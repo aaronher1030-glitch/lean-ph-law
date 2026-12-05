@@ -1,1728 +1,2775 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T50.S0
+import UsLaw.Cfr.T33.S12
+import UsLaw.Cfr.T36.S8
+import UsLaw.Cfr.T40.S34
 import UsLaw.Cfr.T50.S3
 import UsLaw.Cfr.T50.S6
 import UsLaw.Cfr.T50.S7
-import UsLaw.Cfr.T50.S9
-import UsLaw.Usc.T16.S11
-import UsLaw.Usc.T16.S12
-import UsLaw.Usc.T16.S13
-import UsLaw.Usc.T16.S18
-import UsLaw.Usc.T16.S9
-import UsLaw.Usc.T42.S13
-import UsLaw.Usc.T43.S4
-import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T7.S0
+import UsLaw.Usc.T16.S1
+import UsLaw.Usc.T16.S2
+import UsLaw.Usc.T16.S6
 
 namespace UsLaw.Rules.Cfr.T50.N19
 open UsLaw
 
-noncomputable def c_s401_4 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s401.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s401.4», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "finance listed activities under the Act", quote := "may not be financed under the Act." }] }],
-    worded := [none] }
-
-noncomputable def c_s401_5 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s401.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s401.5», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "approve Application For Federal Assistance only after coordinating with States", quote := "The Secretary will approve an Application For" }] }],
-    worded := [none] }
-
-noncomputable def c_s401_6 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s401.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s401.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Cooperator", what := "carry project work to completion acceptable to Secretary with reasonable promptness", quote := "Project work shall be carried through to" },
-        { kind := .effect, who := "project", what := "failure to report or complete satisfactorily causes suspension of Federal assistance", quote := "shall be cause for suspension of Federal" },
-        { kind := .power, who := "Secretary", what := "terminate Federal assistance upon determining satisfactory progress not maintained", quote := "Federal assistance may be terminated upon determination" },
-        { kind := .right, who := "Secretary", what := "inspect and review work at any time", quote := "right to inspect and review work at" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s401.6», "b", some 1⟩, rules := [{ kind := .duty, who := "Cooperator", what := "continuously coordinate research and development work with others", quote := "Research and development work shall be continuously" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s401.6», "c", some 2⟩, rules := [{ kind := .duty, who := "Cooperator", what := "perform all work in accordance with applicable local laws", exc := ["in conflict with Federal laws or regulations"], quote := "All work shall be performed in accordance" },
-        { kind := .effect, who := "project work", what := "Federal laws or regulations prevail over conflicting local laws", cond := ["local laws conflict with Federal laws"], quote := "Federal laws or regulations shall prevail." }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s401_7 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s401.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s401.7», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish legal and authority information to Secretary upon request", when := "before Federal funds obligated", quote := "an applicant shall furnish to the Secretary," }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s401.7», "a", some 0⟩, rules := [{ kind := .permission, who := "authorized individuals", what := "sign project documents under this part", cond := ["authorized under 16 U.S.C. 779-779f or 777-777f"], refs := [⟨UsLaw.Usc.T16.«s779», "", none⟩, ⟨UsLaw.Usc.T16.«s777», "", none⟩], quote := "may likewise sign project documents contemplated in" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s401.7», "b", some 1⟩, rules := [{ kind := .duty, who := "Cooperator", what := "furnish project administration and maintenance information upon Secretary request", quote := "the Cooperators shall furnish, information relating to" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s401_8 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s401.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s401.8», "", none⟩, rules := [{ kind := .power, who := "administering Federal agency", what := "establish period of availability of funds for obligation", quote := "shall be established by the administering Federal" }] }],
-    worded := [none] }
-
-noncomputable def c_s401_9 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s401.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s401.9», "", none⟩, rules := [{ kind := .duty, who := "administering Federal agency", what := "make payments to Cooperators pursuant to awards or agreements", quote := "Payments shall be made to Cooperators in" }] }],
-    worded := [none] }
-
-noncomputable def c_s402_01 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.01»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.01», "a", some 0⟩, rules := [{ kind := .purpose, who := "/us/cfr/t50/pt402", what := "interpret and implement ESA sections 7(a)-(d)", refs := [⟨UsLaw.Usc.T16.«s1536», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s1536», "b", some 5⟩, ⟨UsLaw.Usc.T16.«s1536», "c", some 26⟩, ⟨UsLaw.Usc.T16.«s1536», "d", some 29⟩], quote := "interprets and implements sections 7(a)-(d)" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.01», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal agency", what := "contact NMFS for species under NMFS jurisdiction", cond := ["species cited in 50 CFR 222.23(a) or 227.4"], quote := "Federal agency shall contact the NMFS" },
-        { kind := .duty, who := "Federal agency", what := "contact FWS for other listed species", exc := ["species cited in 50 CFR 222.23(a) or 227.4"], quote := "Federal Agency shall contact the FWS" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s402_02 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.02»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.02», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Endangered Species Act of 1973 as amended", refs := [⟨UsLaw.Usc.T16.«s1531», "", none⟩], quote := "Act means the Endangered Species Act" },
-        { kind := .definition, who := "Action", what := "activities or programs authorized, funded, or carried out", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "Action means all activities or programs" },
-        { kind := .definition, who := "Action area", what := "all areas affected directly or indirectly by action", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Applicant", what := "person requiring formal Federal approval to conduct action", refs := [⟨UsLaw.Usc.T16.«s1532», "13", some 21⟩], quote := "" },
-        { kind := .definition, who := "Biological assessment", what := "information prepared regarding listed species and critical habitat", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Biological opinion", what := "document stating Service opinion on jeopardy or destruction", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Conference", what := "informal discussions under section 7(a)(4) of Act", refs := [⟨UsLaw.Usc.T16.«s1536», "a/4", some 4⟩], quote := "" },
-        { kind := .definition, who := "Conservation recommendations", what := "Service suggestions of discretionary measures to minimize adverse effects", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Critical habitat", what := "area designated as critical habitat in 50 CFR", quote := "" },
-        { kind := .definition, who := "Cumulative effects", what := "effects of future non-Federal activities reasonably certain", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Designated non-Federal representative", what := "person designated by Federal agency to conduct consultation", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Destruction or adverse modification", what := "alteration appreciably diminishing critical habitat value for conservation", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Director", what := "NMFS Assistant Administrator or FWS Director", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Early consultation", what := "process requested by agency on prospective applicant behalf", refs := [⟨UsLaw.Usc.T16.«s1536», "a/3", some 3⟩], quote := "" },
-        { kind := .definition, who := "Effects of the action", what := "consequences to listed species or critical habitat caused", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Environmental baseline", what := "condition of listed species or habitat without proposed action", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Formal consultation", what := "process commencing with request and concluding with opinion", refs := [⟨UsLaw.Usc.T16.«s1536», "a/2", some 2⟩, ⟨UsLaw.Usc.T16.«s1536», "b/3", some 15⟩], quote := "" },
-        { kind := .definition, who := "Framework programmatic action", what := "Federal action approving framework for development of future actions", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Incidental take", what := "takings resulting from, but not purpose of, activity", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Informal consultation", what := "optional process of discussions prior to formal consultation", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Jeopardize the continued existence of", what := "action appreciably reducing likelihood of species survival and recovery", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Listed species", what := "fish, wildlife, or plant determined endangered or threatened", refs := [⟨UsLaw.Usc.T16.«s1533», "", none⟩, ⟨UsLaw.Cfr.T50.«s17.11», "", none⟩, ⟨UsLaw.Cfr.T50.«s17.12», "", none⟩], quote := "" },
-        { kind := .definition, who := "Major construction activity", what := "construction project significantly affecting quality of human environment", quote := "" },
-        { kind := .definition, who := "Mixed programmatic action", what := "Federal action approving actions and framework for future actions", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Preliminary biological opinion", what := "opinion issued as a result of early consultation", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Programmatic consultation", what := "consultation addressing agency's multiple actions on program basis", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Proposed critical habitat", what := "habitat proposed in Federal Register as critical habitat", refs := [⟨UsLaw.Usc.T16.«s1533», "", none⟩], quote := "" },
-        { kind := .definition, who := "Proposed species", what := "species proposed in Federal Register to be listed", refs := [⟨UsLaw.Usc.T16.«s1533», "", none⟩], quote := "" },
-        { kind := .definition, who := "Reasonable and prudent alternatives", what := "feasible alternatives avoiding likelihood of jeopardy or destruction", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Reasonable and prudent measures", what := "actions Director considers necessary to minimize incidental take", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" },
-        { kind := .definition, who := "Recovery", what := "improvement in species status making listing no longer appropriate", refs := [⟨UsLaw.Usc.T16.«s1533», "a/1", some 1⟩], quote := "" },
-        { kind := .definition, who := "Service", what := "FWS or NMFS as appropriate", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.02», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.02», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.02», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.02», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.02», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.02», "d/2", some 5⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s402_03 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.03»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.03», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t50/pt402", what := "applies to actions with discretionary Federal involvement", refs := [⟨UsLaw.Usc.T16.«s1536», "", none⟩], quote := "apply to all actions in which" }] }],
-    worded := [none] }
-
-noncomputable def c_s402_04 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.04»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.04», "", none⟩, rules := [{ kind := .permission, who := "Federal agency", what := "supersede consultation procedures through joint counterpart regulations", quote := "consultation procedures set forth in this part" },
-        { kind := .procedure, who := "Federal agency", what := "publish proposed counterpart regulations for 60-day comment", amt := "60 days", refs := [⟨UsLaw.Cfr.T50.«s402.04», "", none⟩], quote := "published in the Federal Register in proposed" }] }],
-    worded := [none] }
-
-noncomputable def c_s402_05 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.05»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.05», "a", some 0⟩, rules := [{ kind := .permission, who := "Director", what := "conduct consultation informally through alternative emergency procedures", when := "emergency circumstances mandate expedited consultation", refs := [⟨UsLaw.Usc.T16.«s1536», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s1536», "b", some 5⟩, ⟨UsLaw.Usc.T16.«s1536», "c", some 26⟩, ⟨UsLaw.Usc.T16.«s1536», "d", some 29⟩], quote := "consultation may be conducted informally through" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.05», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal agency", what := "initiate formal consultation when emergency is under control", refs := [⟨UsLaw.Cfr.T50.«s402.05», "b", some 1⟩], quote := "Formal consultation shall be initiated as soon" },
-        { kind := .duty, who := "Federal agency", what := "submit emergency action and species impact information", refs := [⟨UsLaw.Cfr.T50.«s402.05», "b", some 1⟩], quote := "Federal agency shall submit information on" },
-        { kind := .duty, who := "Service", what := "evaluate emergency information and issue biological opinion", refs := [⟨UsLaw.Cfr.T50.«s402.05», "b", some 1⟩], quote := "Service will evaluate such information and" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s402_06 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.06»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.06», "a", some 0⟩, rules := [{ kind := .permission, who := "Federal agency", what := "consolidate section 7 procedures with other environmental reviews", refs := [⟨UsLaw.Usc.T16.«s1536», "", none⟩, ⟨UsLaw.Usc.T42.«s4321», "", none⟩, ⟨UsLaw.Usc.T16.«s661», "", none⟩], quote := "Consultation, conference, and biological assessment procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.06», "b", some 1⟩, rules := [{ kind := .procedure, who := "Federal agency", what := "include consolidated review results in other statutory documents", refs := [⟨UsLaw.Cfr.T50.«s402.06», "b", some 1⟩], quote := "results should be included in the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s402_07 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.07»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.07», "", none⟩, rules := [{ kind := .permission, who := "Federal agency", what := "fulfill consultation and conference responsibilities through lead agency", when := "action involves multiple Federal agencies", refs := [⟨UsLaw.Cfr.T50.«s402.07», "", none⟩], quote := "responsibilities may be fulfilled through a" },
-        { kind := .duty, who := "lead agency", what := "notify Director of lead designation in writing", refs := [⟨UsLaw.Cfr.T50.«s402.07», "", none⟩], quote := "Director shall be notified of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s402_08 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.08»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.08», "", none⟩, rules := [{ kind := .permission, who := "Federal agency", what := "designate non-Federal representative by written notice", refs := [⟨UsLaw.Cfr.T50.«s402.08», "", none⟩], quote := "designate a non-Federal representative to conduct" },
-        { kind := .duty, who := "Federal agency", what := "agree with applicant on choice of representative", cond := ["applicant involved and not designated representative"], refs := [⟨UsLaw.Cfr.T50.«s402.08», "", none⟩], quote := "applicant and Federal agency must agree" },
-        { kind := .duty, who := "Federal agency", what := "furnish guidance and independently evaluate representative's assessment", cond := ["biological assessment prepared by designated representative"], refs := [⟨UsLaw.Cfr.T50.«s402.08», "", none⟩], quote := "Federal agency shall furnish guidance and" },
-        { kind := .effect, who := "Federal agency", what := "retains ultimate responsibility for section 7 compliance", refs := [⟨UsLaw.Usc.T16.«s1536», "", none⟩], quote := "ultimate responsibility for compliance with section" }] }],
-    worded := [none] }
-
-noncomputable def c_s402_09 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.09»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.09», "", none⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "make irreversible or irretrievable commitment of resources", when := "during consultation under section 7(a)(2)", refs := [⟨UsLaw.Usc.T16.«s1536», "a/2", some 2⟩], quote := "shall make no irreversible or irretrievable" },
-        { kind := .prohibition, who := "applicant", what := "make irreversible or irretrievable commitment of resources", when := "during consultation under section 7(a)(2)", refs := [⟨UsLaw.Usc.T16.«s1536», "a/2", some 2⟩], quote := "applicant shall make no irreversible or" }] }],
-    worded := [none] }
-
-noncomputable def c_s402_10 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.10», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agency", what := "confer with Service on proposed species or habitat", cond := ["action likely to jeopardize or destroy"], refs := [⟨UsLaw.Cfr.T50.«s402.10», "a", some 0⟩], quote := "Each Federal agency shall confer with" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.10», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal agency", what := "initiate conference with Director", refs := [⟨UsLaw.Cfr.T50.«s402.10», "b", some 1⟩], quote := "Federal agency shall initiate the conference" },
-        { kind := .power, who := "Service", what := "request conference if determined required for action", refs := [⟨UsLaw.Cfr.T50.«s402.10», "b", some 1⟩], quote := "Service may request a conference if" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.10», "c", some 2⟩, rules := [{ kind := .duty, who := "Federal agency", what := "review action for formal consultation", cond := ["proposed species listed or habitat designated"], refs := [⟨UsLaw.Cfr.T50.«s402.10», "c", some 2⟩], quote := "Federal agency must review the action" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.10», "d", some 3⟩, rules := [{ kind := .permission, who := "Service", what := "conduct conference under formal consultation procedures", cond := ["requested by agency and deemed appropriate"], refs := [⟨UsLaw.Cfr.T50.«s402.14», "", none⟩], quote := "conference may be conducted in accordance" },
-        { kind := .power, who := "Service", what := "adopt conference opinion as biological opinion", when := "species listed or critical habitat designated", refs := [⟨UsLaw.Cfr.T50.«s402.10», "d", some 3⟩], quote := "opinion issued at the conclusion of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.10», "e", some 4⟩, rules := [{ kind := .duty, who := "Service", what := "document conference conclusions and provide to agency and applicant", refs := [⟨UsLaw.Cfr.T50.«s402.10», "e", some 4⟩], quote := "documented by the Service and provided" },
-        { kind := .duty, who := "Service", what := "provide conference results with biological opinion", cond := ["formal consultation also required for action"], refs := [⟨UsLaw.Cfr.T50.«s402.10», "e", some 4⟩], quote := "Service will provide the results of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s402_11 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.11», "a", some 0⟩, rules := [{ kind := .purpose, who := "prospective applicant", what := "be involved throughout early consultation process", quote := "prospective applicant should be involved throughout" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.11», "b", some 1⟩, rules := [{ kind := .permission, who := "prospective applicant", what := "request Federal agency enter into early consultation", cond := ["prospective action may affect listed species"], quote := "may request the Federal agency to" },
-        { kind := .duty, who := "prospective applicant", what := "certify proposal outline and intent to implement", quote := "prospective applicant must certify in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.11», "c", some 2⟩, rules := [{ kind := .duty, who := "Federal agency", what := "initiate early consultation with the Service", cond := ["Federal agency receives prospective applicant's certification"], refs := [⟨UsLaw.Cfr.T50.«s402.11», "b", some 1⟩, ⟨UsLaw.Cfr.T50.«s402.12», "", none⟩, ⟨UsLaw.Cfr.T50.«s402.14», "c", some 4⟩], quote := "Federal agency shall initiate early consultation" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.11», "d", some 3⟩, rules := [{ kind := .procedure, who := "Service and Federal agency", what := "follow formal consultation procedures with substituted terms", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c", some 4⟩], quote := "procedures and responsibilities for early consultation" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.11», "e", some 4⟩, rules := [{ kind := .effect, who := "preliminary biological opinion incidental take statement", what := "not constitute authority to take listed species", quote := "does not constitute authority to take" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.11», "f", some 5⟩, rules := [{ kind := .permission, who := "Service", what := "confirm preliminary biological opinion as biological opinion", cond := ["no significant changes in action or information"], quote := "preliminary biological opinion may be confirmed" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.11», "f/1", some 6⟩, rules := [{ kind := .duty, who := "Service", what := "confirm preliminary biological opinion as final biological opinion", when := "within 45 days of receipt of request", refs := [⟨UsLaw.Cfr.T50.«s402.11», "f", some 5⟩], quote := "Confirm that the preliminary biological opinion" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.11», "f/2", some 7⟩, rules := [{ kind := .duty, who := "Service", what := "request Federal agency initiate formal consultation", cond := ["required findings cannot be made"], when := "within 45 days of receipt of request", refs := [⟨UsLaw.Cfr.T50.«s402.11», "f", some 5⟩], quote := "request that the Federal agency initiate" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s402_12 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "a", some 0⟩, rules := [{ kind := .purpose, who := "biological assessment", what := "evaluate effects on listed and proposed species and habitat", refs := [⟨UsLaw.Cfr.T50.«s402.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s402.14», "", none⟩], quote := "biological assessment shall evaluate the potential" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Federal agency", what := "follow biological assessment procedures for major construction activities", exc := ["contract or construction begun on or before 1978-11-10"], quote := "procedures of this section are required" },
-        { kind := .permission, who := "any person", what := "prepare biological assessment under Federal agency supervision", quote := "may prepare a biological assessment under" },
-        { kind := .effect, who := "exemption from section 7(a)(2) of the Act", what := "not permanent unless biological assessment prepared", quote := "exemption from the requirements of section" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Federal agency", what := "complete biological assessment before contract or construction", quote := "biological assessment shall be completed before" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "c", some 4⟩, rules := [{ kind := .duty, who := "Federal agency or non-Federal representative", what := "convey request for species list or notification of included species", quote := "shall convey to the Director either" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "d", some 5⟩, rules := [{ kind := .duty, who := "Director", what := "concur with or revise list or advise on species presence", when := "within 30 days of receipt", refs := [⟨UsLaw.Cfr.T50.«s402.12», "c", some 4⟩], quote := "Director shall either concur with or" },
-        { kind := .definition, who := "candidate species", what := "any species considered for listing not yet proposed", quote := "Candidate species refers to any species" },
-        { kind := .duty, who := "Director", what := "provide list of candidate species", quote := "Director will provide a list of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "d/1", some 6⟩, rules := [{ kind := .exemption, who := "Federal agency", what := "preparing biological assessment and further consultation", cond := ["Director advises no listed species or habitat present"], quote := "Federal agency need not prepare a" },
-        { kind := .duty, who := "Federal agency", what := "confer with Service under § 402.10", cond := ["only proposed species or habitat present"], refs := [⟨UsLaw.Cfr.T50.«s402.10», "", none⟩], quote := "Federal agency must confer with the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "d/2", some 7⟩, rules := [{ kind := .duty, who := "Director", what := "provide species list or concur and provide available information", cond := ["listed species or critical habitat may be present"], quote := "Director will provide a species list" },
-        { kind := .permission, who := "Director", what := "recommend discretionary studies or surveys", quote := "may recommend discretionary studies or surveys" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "e", some 8⟩, rules := [{ kind := .duty, who := "Federal agency or non-Federal representative", what := "verify current accuracy of species list with Service", cond := ["preparation not begun within 90 days"], quote := "must verify (formally or informally) with" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "f", some 9⟩, rules := [{ kind := .permission, who := "Federal agency", what := "include results of on-site inspection", quote := "results of an on-site inspection of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "f/1", some 10⟩, rules := [{ kind := .permission, who := "Federal agency", what := "consider including results of on-site inspection in biological assessment", quote := "The results of an on-site inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "f/2", some 11⟩, rules := [{ kind := .permission, who := "Federal agency", what := "include views of recognized experts", quote := "views of recognized experts on the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "f/3", some 12⟩, rules := [{ kind := .permission, who := "Federal agency", what := "include review of literature and other information", quote := "review of the literature and other" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "f/4", some 13⟩, rules := [{ kind := .permission, who := "Federal agency", what := "include analysis of effects of the action", quote := "analysis of the effects of the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "f/5", some 14⟩, rules := [{ kind := .permission, who := "Federal agency", what := "include analysis of alternate actions considered", quote := "analysis of alternate actions considered by" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "g", some 15⟩, rules := [{ kind := .permission, who := "Federal agency", what := "fulfill requirement by incorporating earlier assessment by reference", cond := ["proposed action identical or very similar"], refs := [⟨UsLaw.Cfr.T50.«s402.12», "g/1", some 16⟩, ⟨UsLaw.Cfr.T50.«s402.12», "g/2", some 17⟩, ⟨UsLaw.Cfr.T50.«s402.12», "g/3", some 18⟩], quote := "may fulfill the biological assessment requirement" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "g/1", some 16⟩, rules := [{ kind := .effect, who := "Federal agency", what := "certify action involves similar impacts to same species", refs := [⟨UsLaw.Cfr.T50.«s402.12», "g", some 15⟩], quote := "proposed action involves similar impacts to" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "g/2", some 17⟩, rules := [{ kind := .effect, who := "Federal agency", what := "certify no new species or habitat listed or proposed", refs := [⟨UsLaw.Cfr.T50.«s402.12», "g", some 15⟩], quote := "No new species have been listed" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "g/3", some 18⟩, rules := [{ kind := .effect, who := "Federal agency", what := "certify assessment supplemented with relevant changes", refs := [⟨UsLaw.Cfr.T50.«s402.12», "g", some 15⟩], quote := "biological assessment has been supplemented with" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "h", some 19⟩, rules := [{ kind := .duty, who := "person conducting biological assessment", what := "obtain section 10 taking permit", cond := ["conducting assessment involves taking listed species"], quote := "permit under section 10 of the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "i", some 20⟩, rules := [{ kind := .duty, who := "Federal agency or non-Federal representative", what := "complete biological assessment within 180 days", exc := ["different period agreed to by Director and agency"], quote := "shall complete the biological assessment within" },
-        { kind := .prohibition, who := "Federal agency", what := "extend 180-day period without written statement to applicant", cond := ["permit or license applicant involved"], when := "before close of 180-day period", quote := "180-day period may not be extended" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "j", some 21⟩, rules := [{ kind := .duty, who := "Federal agency", what := "submit completed biological assessment to Director", quote := "Federal agency shall submit the completed" },
-        { kind := .duty, who := "Director", what := "respond in writing on concurrence with assessment findings", when := "within 30 days of submission", refs := [⟨UsLaw.Cfr.T50.«s402.12», "j", some 21⟩], quote := "Director will respond in writing within" },
-        { kind := .permission, who := "Federal agency", what := "initiate formal consultation concurrently with assessment submission", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c", some 4⟩], quote := "formal consultation may be initiated under" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "k/1", some 23⟩, rules := [{ kind := .duty, who := "Federal agency", what := "use biological assessment to determine consultation or conference need", refs := [⟨UsLaw.Cfr.T50.«s402.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s402.14», "", none⟩], quote := "Federal agency shall use the biological" },
-        { kind := .exemption, who := "Federal agency", what := "formal consultation", cond := ["assessment shows no adverse effect and Director concurs"], refs := [⟨UsLaw.Cfr.T50.«s402.12», "j", some 21⟩], quote := "formal consultation is not required" },
-        { kind := .exemption, who := "Federal agency", what := "conference", cond := ["assessment shows no jeopardy and Director concurs"], quote := "conference is not required" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.12», "k/2", some 24⟩, rules := [{ kind := .permission, who := "Director", what := "use biological assessment results for decisions and opinions", quote := "Director may use the results of" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24] }
-
-noncomputable def c_s402_13 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.13», "a", some 0⟩, rules := [{ kind := .definition, who := "Informal consultation", what := "optional process to assist determining formal consultation necessity", refs := [⟨UsLaw.Cfr.T50.«s402.13», "", none⟩], quote := "Informal consultation is an optional process" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.13», "b", some 1⟩, rules := [{ kind := .permission, who := "Service", what := "suggest modifications to action to avoid adverse effects", quote := "Service may suggest modifications to the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.13», "c", some 2⟩, rules := [{ kind := .effect, who := "consultation process", what := "terminated and no further action necessary", cond := ["agency determines and Service concurs no adverse effect"], quote := "consultation process is terminated, and no" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.13», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include information sufficient for Service concurrence determination", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c/1", some 5⟩], quote := "written request for concurrence with a" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.13», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Service", what := "provide written concurrence or non-concurrence", when := "within 60 days of request receipt", amt := "120 days", refs := [⟨UsLaw.Cfr.T50.«s402.13», "c/1", some 3⟩], quote := "Service shall provide written concurrence or" },
-        { kind := .permission, who := "Service, Federal agency, and applicant", what := "extend 60-day timeframe by mutual consent", amt := "120 days", refs := [⟨UsLaw.Cfr.T50.«s402.13», "c/1", some 3⟩], quote := "60-day timeframe may be extended" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s402_14 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agency", what := "review actions for effects on listed species", quote := "review its actions at the earliest" },
-        { kind := .duty, who := "Federal agency", what := "enter formal consultation", cond := ["action may affect listed species"], exc := ["b/1", "b/2"], quote := "formal consultation is required" },
-        { kind := .power, who := "Director", what := "request Federal agency enter into consultation", cond := ["action may affect listed species"], quote := "request a Federal agency to enter" },
-        { kind := .duty, who := "Director", what := "forward written explanation of request basis", when := "request is made", quote := "forward to the Federal agency" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "Federal agency", what := "not initiate formal consultation", cond := ["action not likely to adversely affect"], refs := [⟨UsLaw.Cfr.T50.«s402.12», "", none⟩, ⟨UsLaw.Cfr.T50.«s402.13», "", none⟩], quote := "need not initiate formal consultation" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "Federal agency", what := "not initiate formal consultation", cond := ["preliminary biological opinion confirmed final"], refs := [⟨UsLaw.Cfr.T50.«s402.11», "", none⟩], quote := "preliminary biological opinion, issued after" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/1/i", some 6⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include action description with mitigation measures", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c/1", some 5⟩], quote := "description of the proposed action" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/1/i/A", some 7⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include action purpose", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c/1", some 5⟩], quote := "The purpose of the action" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/1/i/B", some 8⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include duration and timing of action", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c/1", some 5⟩], quote := "duration and timing of the action" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/1/i/C", some 9⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include location of action", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c/1", some 5⟩], quote := "The location of the action" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/1/i/D", some 10⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include specific components and execution method", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c/1", some 5⟩], quote := "specific components of the action" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/1/i/E", some 11⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include maps drawings blueprints or schematics", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c/1", some 5⟩], quote := "Maps, drawings, blueprints, or similar" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/1/i/F", some 12⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include other available relevant action information", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c/1", some 5⟩], quote := "Any other available information related" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/1/ii", some 13⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include map or description of affected areas", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c/1", some 5⟩, ⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "map or description of all areas" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/1/iii", some 14⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include information on species and habitat", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c/1", some 5⟩, ⟨UsLaw.Cfr.T50.«s402.14», "c/1/ii", some 13⟩], quote := "Information obtained by or in" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/1/iv", some 15⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include action effects and cumulative effects analysis", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c/1", some 5⟩], quote := "description of the effects of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/1/v", some 16⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include summary of relevant applicant information", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c/1", some 5⟩], quote := "summary of any relevant information" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/1/vi", some 17⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include other relevant available effects information", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c/1", some 5⟩], quote := "other relevant available information on" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/2", some 18⟩, rules := [{ kind := .permission, who := "Federal agency", what := "submit existing documents in substitution", quote := "submit existing documents prepared for" },
-        { kind := .duty, who := "Federal agency", what := "accompany substitution with written summary", cond := ["existing documents submitted in substitution"], quote := "substitution shall be accompanied by" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/3", some 19⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "not initiate consultation until assessment completed", refs := [⟨UsLaw.Cfr.T50.«s402.12», "", none⟩], quote := "not be initiated by the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "c/4", some 20⟩, rules := [{ kind := .permission, who := "Federal agency", what := "encompass similar actions programmatic or plans", cond := ["approved by Director"], quote := "encompass, subject to the approval" },
-        { kind := .duty, who := "Federal agency", what := "consider effects of actions as whole", quote := "not relieve the Federal agency" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "d", some 21⟩, rules := [{ kind := .duty, who := "Federal agency", what := "provide best scientific and commercial data", quote := "provide the Service with the best" },
-        { kind := .duty, who := "Federal agency", what := "provide applicant opportunity to submit information", quote := "provide any applicant with the opportunity" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "e", some 22⟩, rules := [{ kind := .procedure, who := "Service", what := "formal consultation concludes within 90 days", when := "90 days after initiation", quote := "concludes within 90 days after" },
-        { kind := .permission, who := "Service and Federal agency", what := "extend consultation for specific time period", cond := ["applicant is not involved"], quote := "mutually agree to extend the" },
-        { kind := .permission, who := "Service and Federal agency", what := "extend consultation if statement submitted", cond := ["applicant is involved"], quote := "mutually agree to extend the consultation" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "e/1", some 23⟩, rules := [{ kind := .duty, who := "Service", what := "state reasons why longer period required", refs := [⟨UsLaw.Cfr.T50.«s402.14», "e", some 22⟩], quote := "reasons why a longer period" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "e/2", some 24⟩, rules := [{ kind := .duty, who := "Service", what := "state information required to complete consultation", refs := [⟨UsLaw.Cfr.T50.«s402.14», "e", some 22⟩], quote := "information that is required to" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "e/3", some 25⟩, rules := [{ kind := .duty, who := "Service", what := "state estimated completion date", refs := [⟨UsLaw.Cfr.T50.«s402.14», "e", some 22⟩], quote := "estimated date on which the" },
-        { kind := .prohibition, who := "Service and Federal agency", what := "not extend over 60 days without applicant consent", cond := ["consultation involves applicant"], quote := "cannot be extended for more" },
-        { kind := .duty, who := "Service", what := "deliver biological opinion within 45 days", when := "within 45 days after concluding", quote := "deliver a biological opinion to" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "f", some 26⟩, rules := [{ kind := .power, who := "Director", what := "request extension and additional data", cond := ["additional data provides better base"], quote := "request an extension of formal" },
-        { kind := .duty, who := "Federal agency", what := "obtain practicable data within extension scope", cond := ["consultation extended by mutual agreement"], refs := [⟨UsLaw.Cfr.T50.«s402.14», "e", some 22⟩], quote := "obtain, to the extent practicable" },
-        { kind := .other, who := "Federal agency and applicant", what := "bear responsibility for conducting funding studies", quote := "responsibility for conducting and funding" },
-        { kind := .duty, who := "Director", what := "issue opinion using best data available", cond := ["no extension is agreed to"], quote := "issue a biological opinion using" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "g", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "g/1", some 28⟩, rules := [{ kind := .duty, who := "Service", what := "review all relevant available information", quote := "Review all relevant information provided" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "g/2", some 29⟩, rules := [{ kind := .duty, who := "Service", what := "evaluate status and baseline of species", quote := "Evaluate the current status and" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "g/3", some 30⟩, rules := [{ kind := .duty, who := "Service", what := "evaluate effects of action and cumulative effects", quote := "Evaluate the effects of the action" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "g/4", some 31⟩, rules := [{ kind := .duty, who := "Service", what := "formulate jeopardy or adverse modification opinion", quote := "formulate the Service's opinion as" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "g/5", some 32⟩, rules := [{ kind := .duty, who := "Service", what := "discuss review evaluation and alternatives with agency", quote := "Discuss with the Federal agency" },
-        { kind := .duty, who := "Service", what := "utilize agency and applicant expertise for alternatives", quote := "utilize the expertise of the" },
-        { kind := .duty, who := "Service", what := "make draft biological opinion available upon request", quote := "make available to the Federal" },
-        { kind := .effect, who := "Service", what := "delivery deadline suspended only with applicant consent", quote := "will not be suspended unless" },
-        { kind := .right, who := "applicant", what := "request copy of draft biological opinion", quote := "applicant may request a copy" },
-        { kind := .procedure, who := "applicant and Federal agency", what := "submit draft opinion comments through agency", quote := "comments on the draft biological" },
-        { kind := .prohibition, who := "Service", what := "not issue opinion during agency draft review", quote := "will not issue its biological" },
-        { kind := .right, who := "Service", what := "receive automatic 10-day deadline extension", cond := ["agency comments within 10 days"], quote := "entitled to an automatic 10-day" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "g/6", some 33⟩, rules := [{ kind := .duty, who := "Service", what := "formulate discretionary conservation recommendations", quote := "Formulate discretionary conservation recommendations, if" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "g/7", some 34⟩, rules := [{ kind := .duty, who := "Service", what := "formulate incidental take statement", cond := ["take reasonably certain to occur"], quote := "Formulate a statement concerning incidental" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "g/8", some 35⟩, rules := [{ kind := .duty, who := "Service", what := "use best data and consider beneficial actions", quote := "use the best scientific and" },
-        { kind := .effect, who := "Federal agency and applicant", what := "mitigation measures need no additional binding plans", quote := "do not require any additional" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "h/1", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "h/1/i", some 38⟩, rules := [{ kind := .duty, who := "Service", what := "include summary of basis information", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/1", some 37⟩], quote := "summary of the information on" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "h/1/ii", some 39⟩, rules := [{ kind := .duty, who := "Service", what := "include detailed environmental baseline discussion", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/1", some 37⟩], quote := "detailed discussion of the environmental" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "h/1/iii", some 40⟩, rules := [{ kind := .duty, who := "Service", what := "include detailed discussion of action effects", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/1", some 37⟩], quote := "detailed discussion of the effects" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "h/1/iv", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "h/1/iv/A", some 42⟩, rules := [{ kind := .duty, who := "Service", what := "state jeopardy biological opinion", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/1", some 37⟩, ⟨UsLaw.Cfr.T50.«s402.14», "h/1/iv", some 41⟩], quote := "Likely to jeopardize the continued" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "h/1/iv/B", some 43⟩, rules := [{ kind := .duty, who := "Service", what := "state no jeopardy biological opinion", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/1", some 37⟩, ⟨UsLaw.Cfr.T50.«s402.14», "h/1/iv", some 41⟩], quote := "Not likely to jeopardize the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "h/2", some 44⟩, rules := [{ kind := .duty, who := "Service", what := "include reasonable and prudent alternatives if jeopardy", quote := "include reasonable and prudent alternatives" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "h/3", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "h/3/i", some 46⟩, rules := [{ kind := .permission, who := "Service", what := "adopt agency initiation package in opinion", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/3", some 45⟩], quote := "adopt all or part of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "h/3/ii", some 47⟩, rules := [{ kind := .permission, who := "Service", what := "adopt section 10(a) permit analysis", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/3", some 45⟩], quote := "adopt all or part of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "h/4", some 48⟩, rules := [{ kind := .permission, who := "Federal agency and Service", what := "agree to optional collaborative adoption process", quote := "agree to follow an optional" },
-        { kind := .duty, who := "Federal agency and Service", what := "consider nature scope and effects for process", cond := ["determining appropriateness for collaborative process"], quote := "consider the nature, size, and" },
-        { kind := .permission, who := "Federal agency and Service", what := "develop coordination procedures facilitating adoption", quote := "develop coordination procedures that would" },
-        { kind := .duty, who := "Service", what := "provide incidental take statement with opinion", cond := ["no violation of 7(a)(2)"], quote := "provide with the biological opinion" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "i", some 50⟩, rules := [{ kind := .duty, who := "Service", what := "specify impact amount or extent of take", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/4", some 48⟩], quote := "Specifies the impact of incidental" },
-        { kind := .permission, who := "Service", what := "use surrogate to express anticipated take", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/4", some 48⟩], quote := "surrogate (e.g., similarly affected species" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "ii", some 51⟩, rules := [{ kind := .duty, who := "Service", what := "specify reasonable and prudent mitigation measures", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/4", some 48⟩], quote := "Specifies those reasonable and prudent" },
-        { kind := .duty, who := "Service", what := "specify marine mammal compliance measures", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/4", some 48⟩], quote := "specifies those measures that are" },
-        { kind := .duty, who := "Service", what := "set terms and conditions including reporting", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/4", some 48⟩], quote := "Sets forth the terms and" },
-        { kind := .duty, who := "Service", what := "specify specimen handling or disposal procedures", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/4", some 48⟩], quote := "Specifies the procedures to be" },
-        { kind := .prohibition, who := "Service", what := "reasonable measures cannot alter basic action design", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/4", some 48⟩], quote := "cannot alter the basic design" },
-        { kind := .procedure, who := "Service", what := "prioritize action area take avoidance or reduction", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/4", some 48⟩], quote := "Priority should be given to" },
-        { kind := .duty, who := "Federal agency or applicant", what := "report action progress and species impacts", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/4", some 48⟩], quote := "must report the progress of" },
-        { kind := .duty, who := "Federal agency", what := "reinitiate consultation immediately if take exceeded", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/4", some 48⟩], quote := "must reinitiate consultation immediately" },
-        { kind := .exemption, who := "person", what := "complying take not prohibited under Act", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/4", some 48⟩], quote := "not a prohibited taking under" },
-        { kind := .exemption, who := "Service", what := "incidental take statement not required for framework", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/4", some 48⟩], quote := "statement is not required at" },
-        { kind := .duty, who := "Service", what := "provide statement for certain mixed programmatic actions", refs := [⟨UsLaw.Cfr.T50.«s402.14», "h/4", some 48⟩], quote := "statement is required at the" },
-        { kind := .permission, who := "Service", what := "provide discretionary conservation recommendations statement", quote := "provide with the biological opinion" },
-        { kind := .effect, who := "Service", what := "conservation recommendations carry no binding legal force", quote := "are not intended to carry" },
-        { kind := .duty, who := "Service", what := "issue opinion on incremental step if requested", cond := ["statute authorizes incremental steps"], quote := "issue a biological opinion on" },
-        { kind := .permission, who := "Federal agency", what := "proceed with incremental steps", cond := ["ii/1", "ii/2", "ii/3", "ii/4", "ii/5"], quote := "proceed with or authorize the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "ii/1", some 52⟩, rules := [{ kind := .other, who := "biological opinion", what := "not conclude step violates section 7(a)(2)", refs := [⟨UsLaw.Cfr.T50.«s402.14», "ii", some 51⟩], quote := "does not conclude that the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "ii/2", some 53⟩, rules := [{ kind := .duty, who := "Federal agency", what := "continue consultation on entire action", refs := [⟨UsLaw.Cfr.T50.«s402.14», "ii", some 51⟩], quote := "continues consultation with respect to" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "ii/3", some 54⟩, rules := [{ kind := .duty, who := "Federal agency", what := "fulfill obligation to obtain sufficient data", refs := [⟨UsLaw.Cfr.T50.«s402.14», "ii", some 51⟩], quote := "fulfills its continuing obligation to" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "ii/4", some 55⟩, rules := [{ kind := .other, who := "incremental step", what := "not violate section 7(d) resource commitments", refs := [⟨UsLaw.Cfr.T50.«s402.14», "ii", some 51⟩], quote := "does not violate section 7(d)" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "ii/5", some 56⟩, rules := [{ kind := .other, who := "entire action", what := "reasonable likelihood of not violating 7(a)(2)", refs := [⟨UsLaw.Cfr.T50.«s402.14», "ii", some 51⟩], quote := "reasonable likelihood that the entire" },
-        { kind := .permission, who := "Federal agency and Service", what := "enter expedited formal consultation by mutual agreement", quote := "" },
-        { kind := .duty, who := "Federal agency and Service", what := "establish expedited timelines upon agreement", refs := [⟨UsLaw.Cfr.T50.«s402.14», "ii/5", some 56⟩], quote := "establish the expedited timelines for" },
-        { kind := .duty, who := "Federal agency", what := "provide initiation information under paragraph (c)", refs := [⟨UsLaw.Cfr.T50.«s402.14», "ii/5", some 56⟩, ⟨UsLaw.Cfr.T50.«s402.14», "c/1", some 5⟩], quote := "provide all the information required" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "ii/5/i", some 57⟩, rules := [{ kind := .duty, who := "Service", what := "provide relevant species information and guidance", refs := [⟨UsLaw.Cfr.T50.«s402.14», "ii/5", some 56⟩], quote := "Provide relevant species information to" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.14», "ii/5/ii", some 58⟩, rules := [{ kind := .duty, who := "Service", what := "conclude consultation and issue opinion within timelines", refs := [⟨UsLaw.Cfr.T50.«s402.14», "ii/5", some 56⟩], quote := "Conclude the consultation and issue" },
-        { kind := .effect, who := "formal consultation", what := "terminates with issuance of biological opinion", quote := "terminated with the issuance of" },
-        { kind := .permission, who := "Federal agency", what := "terminate consultation by written notice", cond := ["proposed action not likely occur"], quote := "terminated by written notice to" },
-        { kind := .effect, who := "formal consultation", what := "terminates when agency determines no adverse effect", cond := ["Director concurs"], quote := "action is not likely to" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58] }
-
-noncomputable def c_s402_15 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.15», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agency", what := "determine manner to proceed following biological opinion", quote := "determine whether and in what" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.15», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal agency", what := "notify Service of final action decision", cond := ["jeopardy biological opinion is issued"], quote := "notify the Service of its" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.15», "c", some 2⟩, rules := [{ kind := .permission, who := "Federal agency", what := "apply for exemption if noncompliant", quote := "apply for an exemption" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s402_16 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.16», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.16», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Federal agency", what := "request reinitiation of consultation", cond := ["take amount or extent exceeded"], refs := [⟨UsLaw.Cfr.T50.«s402.16», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.16», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Federal agency", what := "request reinitiation of consultation", cond := ["new info reveals unconsidered effects"], refs := [⟨UsLaw.Cfr.T50.«s402.16», "a", some 0⟩], quote := "new information reveals effects of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.16», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Federal agency", what := "request reinitiation of consultation", cond := ["action modified causing unconsidered effect"], refs := [⟨UsLaw.Cfr.T50.«s402.16», "a", some 0⟩], quote := "action is subsequently modified in" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.16», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Federal agency", what := "request reinitiation of consultation", cond := ["new species listed or habitat designated"], refs := [⟨UsLaw.Cfr.T50.«s402.16», "a", some 0⟩], quote := "new species is listed or" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.16», "b", some 5⟩, rules := [{ kind := .exemption, who := "Federal agency", what := "not reinitiate consultation for land management plan", cond := ["adopted as of listing designation"], exc := ["b/1", "b/2"], refs := [⟨UsLaw.Usc.T43.«s1712», "", none⟩, ⟨UsLaw.Usc.T16.«s1604», "", none⟩], quote := "not be required to reinitiate" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.16», "b/1", some 6⟩, rules := [{ kind := .other, who := "land management plan", what := "15 years passed since plan adoption", refs := [⟨UsLaw.Cfr.T50.«s402.16», "b", some 5⟩, ⟨UsLaw.Usc.T16.«s1604», "", none⟩], quote := "Fifteen years have passed since" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.16», "b/2", some 7⟩, rules := [{ kind := .other, who := "land management plan", what := "5 years passed since 2018-03-23 or listing", refs := [⟨UsLaw.Cfr.T50.«s402.16», "b", some 5⟩], quote := "Five years have passed since" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s402_30 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.30», "", none⟩, rules := [{ kind := .definition, who := "Action Agency", what := "FS, BIA, BLM, FWS, or NPS", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "Action Agency refers to the" },
-        { kind := .definition, who := "Alternative Consultation Agreement", what := "agreement described in section 402.33", refs := [⟨UsLaw.Cfr.T50.«s402.33», "", none⟩], quote := "Alternative Consultation Agreement (ACA) is" },
-        { kind := .definition, who := "Fire Plan Project", what := "action within scope of NFP", refs := [⟨UsLaw.Cfr.T50.«s402.30», "", none⟩], quote := "Fire Plan Project is an" },
-        { kind := .definition, who := "National Fire Plan", what := "September 8 2000 report to President", quote := "National Fire Plan (NFP) is" },
-        { kind := .definition, who := "Service Director", what := "FWS Director or NOAA Assistant Administrator", quote := "Service Director refers to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s402_31 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.31», "", none⟩, rules := [{ kind := .purpose, who := "Action Agency", what := "enhance efficiency and effectiveness of consultation for Fire Plan Projects", refs := [⟨UsLaw.Cfr.T50.«s402.13», "", none⟩, ⟨UsLaw.Cfr.T50.«s402.14», "b", some 1⟩, ⟨UsLaw.Cfr.T50.«s402.33», "", none⟩], quote := "The purpose of these counterpart regulations" }] }],
-    worded := [none] }
-
-noncomputable def c_s402_32 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.32», "a", some 0⟩, rules := [{ kind := .effect, who := "Action Agency", what := "may determine project is NLAA without formal or informal consultation", refs := [⟨UsLaw.Cfr.T50.«s402.33», "", none⟩], quote := "Section 402.33 establishes a process" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.32», "b", some 1⟩, rules := [{ kind := .effect, who := "Service", what := "section 402.34 establishes oversight responsibility and standard for review", refs := [⟨UsLaw.Cfr.T50.«s402.34», "", none⟩], quote := "Section 402.34 establishes the Service's" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.32», "c", some 2⟩, rules := [{ kind := .permission, who := "Action Agency", what := "initiate early, informal, or formal consultation at its discretion", refs := [⟨UsLaw.Cfr.T50.«s402.11», "", none⟩, ⟨UsLaw.Cfr.T50.«s402.13», "", none⟩, ⟨UsLaw.Cfr.T50.«s402.14», "", none⟩], quote := "Nothing in this subpart C precludes" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.32», "d", some 3⟩, rules := [{ kind := .permission, who := "Action Agency", what := "exercise subpart authority only when party to an ACA", refs := [⟨UsLaw.Cfr.T50.«s402.33», "", none⟩], quote := "The authority granted in this subpart" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s402_33 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.33», "a", some 0⟩, rules := [{ kind := .permission, who := "Action Agency", what := "make NLAA determination without informal consultation or written concurrence", cond := ["Action Agency entered into and implemented ACA"], refs := [⟨UsLaw.Cfr.T50.«s402.14», "", none⟩], quote := "The Action Agency may make an" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.33», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Action Agency", what := "submit written notification to Service Director of intent", quote := "Initiation: The Action Agency submits a" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.33», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.33», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "ACA", what := "list staff positions authorized to make NLAA determinations", quote := "A list or description of the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.33», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "ACA", what := "include procedures and training program for NLAA skills", quote := "Procedures for developing and maintaining the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.33», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "ACA", what := "describe standards applied in assessing effects of the action", quote := "A description of the standards the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.33», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "ACA", what := "provide for incorporating new information and newly listed species", quote := "Provisions for incorporating new information and" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.33», "a/2/v", some 7⟩, rules := [{ kind := .duty, who := "ACA", what := "provide monitoring and periodic program evaluation program", quote := "A mutually agreed upon program for" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.33», "a/2/vi", some 8⟩, rules := [{ kind := .duty, who := "ACA", what := "provide for maintaining list of Fire Plan Projects and records", quote := "Provisions for the Action Agency to" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.33», "a/3", some 9⟩, rules := [{ kind := .duty, who := "Action Agency and Service", what := "implement training program outlined in ACA", when := "upon completion of the ACA", quote := "Training: Upon completion of the ACA" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.33», "b", some 10⟩, rules := [{ kind := .permission, who := "Action Agency", what := "allow trained subunit to implement subpart upon written notification", quote := "The Action Agency may, at its" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.33», "c", some 11⟩, rules := [{ kind := .procedure, who := "Service and Action Agency", what := "make ACA and oversight reports available in Federal Register", quote := "The ACA and any related oversight" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s402_34 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.34», "a", some 0⟩, rules := [{ kind := .duty, who := "Service", what := "determine whether Action Agency implementation is consistent with ESA", quote := "Through the periodic program evaluation set" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.34», "b", some 1⟩, rules := [{ kind := .power, who := "Service Director", what := "recommend changes, suspend subunits, or exclude subunits from ACA", quote := "The Service Director may use the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.34», "c", some 2⟩, rules := [{ kind := .power, who := "Service Director", what := "terminate ACA if Action Agency fails to comply", quote := "The Service Director retains discretion to" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s402_40 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.40», "", none⟩, rules := [{ kind := .effect, who := "subpart", what := "§ 402.02 definitions apply to this subpart", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "The definitions in § 402.02" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.40», "a", some 0⟩, rules := [{ kind := .definition, who := "Alternative consultation agreement", what := "agreement described in § 402.45", refs := [⟨UsLaw.Cfr.T50.«s402.45», "", none⟩], quote := "Alternative consultation agreement is the agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.40», "b", some 1⟩, rules := [{ kind := .definition, who := "Effects determination", what := "written determination by EPA addressing effects of FIFRA action", refs := [⟨UsLaw.Cfr.T50.«s402.14», "c", some 4⟩, ⟨UsLaw.Cfr.T50.«s402.46», "", none⟩, ⟨UsLaw.Cfr.T50.«s402.47», "", none⟩], quote := "Effects determination is a written determination" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.40», "b/1", some 2⟩, rules := [{ kind := .permission, who := "EPA", what := "consider including jeopardy conclusion and reasonable and prudent alternatives", quote := "A conclusion whether or not the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.40», "b/2", some 3⟩, rules := [{ kind := .permission, who := "EPA", what := "consider including incidental take impact and reasonable and prudent measures", quote := "A description of the impact of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.40», "b/3", some 4⟩, rules := [{ kind := .permission, who := "EPA", what := "consider including summary of applicant information or recommendations", quote := "A summary of any information or" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.40», "c", some 5⟩, rules := [{ kind := .definition, who := "FIFRA action", what := "action by EPA to approve, permit, or authorize pesticide", refs := [⟨UsLaw.Usc.T7.«s136», "", none⟩], quote := "FIFRA action is an action by" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.40», "d", some 6⟩, rules := [{ kind := .definition, who := "Listed species", what := "species listed as endangered or threatened under section 4", quote := "Listed species is a species listed" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.40», "e", some 7⟩, rules := [{ kind := .definition, who := "Partial biological opinion", what := "document under § 402.47(a) stating Service opinion pending conclusion", refs := [⟨UsLaw.Cfr.T50.«s402.47», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s402.47», "b", some 1⟩], quote := "Partial biological opinion is the document" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.40», "f", some 8⟩, rules := [{ kind := .definition, who := "Service Director", what := "Director of FWS or NOAA Assistant Administrator for Fisheries", quote := "Service Director refers to the Director" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.40», "g", some 9⟩, rules := [{ kind := .definition, who := "Service Representative", what := "person designated to participate in advance coordination under subpart", quote := "Service Representative is the person or" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s402_41 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.41», "", none⟩, rules := [{ kind := .purpose, who := "Services and EPA", what := "provide additional means to satisfy section 7(a)(2) requirements", refs := [⟨UsLaw.Usc.T16.«s1536», "a/2", some 2⟩], quote := "The purpose of these counterpart regulations" }] }],
-    worded := [none] }
-
-noncomputable def c_s402_42 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.42», "a", some 0⟩, rules := [{ kind := .permission, who := "EPA", what := "employ alternative subpart procedures or standard subpart B procedures", refs := [⟨UsLaw.Cfr.T50.«s402.11», "", none⟩, ⟨UsLaw.Cfr.T50.«s402.13», "", none⟩, ⟨UsLaw.Cfr.T50.«s402.14», "", none⟩], quote := "This subpart describes consultation procedures available" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.42», "a/1", some 1⟩, rules := [{ kind := .effect, who := "EPA and Service", what := "§ 402.43 exchanges and § 402.44 coordination available for any FIFRA action", refs := [⟨UsLaw.Cfr.T50.«s402.43», "", none⟩, ⟨UsLaw.Cfr.T50.«s402.44», "", none⟩], quote := "Interagency exchanges of information under § 402.43" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.42», "a/2", some 2⟩, rules := [{ kind := .effect, who := "EPA", what := "§ 402.45 consultation available if action not likely adversely affect", refs := [⟨UsLaw.Cfr.T50.«s402.45», "", none⟩], quote := "Alternative consultation under § 402.45 is" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.42», "a/3", some 3⟩, rules := [{ kind := .effect, who := "EPA", what := "optional formal consultation under § 402.46 available for FIFRA action", refs := [⟨UsLaw.Cfr.T50.«s402.46», "", none⟩], quote := "Optional formal consultation under § 402.46" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.42», "a/4", some 4⟩, rules := [{ kind := .effect, who := "EPA", what := "§ 402.47 procedures available for unusually complex FIFRA actions", refs := [⟨UsLaw.Cfr.T50.«s402.47», "", none⟩], quote := "The special procedures in § 402.47" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.42», "a/5", some 5⟩, rules := [{ kind := .duty, who := "EPA", what := "engage in consultation regarding all affected listed species and habitat", quote := "EPA shall engage in consultation as" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.42», "a/6", some 6⟩, rules := [{ kind := .duty, who := "EPA", what := "consult on section 18 emergency exemptions affecting species or habitat", refs := [⟨UsLaw.Cfr.T50.«s402.05», "", none⟩, ⟨UsLaw.Cfr.T50.«s402.46», "", none⟩], quote := "EPA shall engage in consultation on" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.42», "a/7", some 7⟩, rules := [{ kind := .duty, who := "EPA", what := "prepare biological assessment for FIFRA action as required by § 402.12", refs := [⟨UsLaw.Cfr.T50.«s402.12», "", none⟩], quote := "EPA must prepare a biological assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.42», "a/8", some 8⟩, rules := [{ kind := .duty, who := "EPA", what := "comply with § 402.15 for all FIFRA actions", refs := [⟨UsLaw.Cfr.T50.«s402.15», "", none⟩], quote := "EPA must comply with § 402.15" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.42», "a/9", some 9⟩, rules := [{ kind := .duty, who := "EPA", what := "reinitiate consultation under § 402.16 when required circumstance occurs", refs := [⟨UsLaw.Cfr.T50.«s402.16», "", none⟩], quote := "After a consultation under this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.42», "b", some 10⟩, rules := [{ kind := .duty, who := "EPA and Services", what := "establish mutually agreeable procedures for scientific information exchanges", quote := "As part of any of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s402_43 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.43», "", none⟩, rules := [{ kind := .permission, who := "EPA", what := "request list of species or critical habitat in affected area", quote := "EPA may convey to the Service" },
-        { kind := .duty, who := "Service", what := "advise EPA in writing within 30 days whether species/habitat present", when := "within 30 days of request", quote := "Within 30 days of receipt of" },
-        { kind := .permission, who := "EPA", what := "request environmental baseline information for affected species or habitat", quote := "EPA may thereafter request the Service" },
-        { kind := .duty, who := "Service", what := "provide environmental baseline information within 30 days of request", when := "within 30 days of request", quote := "and the Service shall provide such" }] }],
-    worded := [none] }
-
-noncomputable def c_s402_44 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.44», "a", some 0⟩, rules := [{ kind := .permission, who := "EPA", what := "request written designation of Service Representative for effects determination", quote := "EPA may request the Service to" },
-        { kind := .duty, who := "Service", what := "advise EPA of designated Service Representative within 14 days", when := "within 14 days of request", quote := "Within 14 days of receiving such" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.44», "b", some 1⟩, rules := [{ kind := .duty, who := "Service Representative", what := "participate with EPA in preparing effects determination", quote := "The Service Representative designated under paragraph" },
-        { kind := .duty, who := "EPA", what := "support and include designated Service Representative and consider timely input", quote := "EPA shall use its best efforts" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s402_45 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.45», "a", some 0⟩, rules := [{ kind := .permission, who := "EPA", what := "determine FIFRA action is NLAA without informal consultation or concurrence", cond := ["alternative consultation agreement is in effect"], quote := "If EPA and the Service have" },
-        { kind := .duty, who := "EPA", what := "include list of concluded species/habitat in subsequent formal consultation request", quote := "As part of any subsequent request" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.45», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.45», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "EPA", what := "submit written notification to Service Director of intent", quote := "Initiation. EPA submits a written notification" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.45», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.45», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "alternative consultation agreement", what := "describe actions ensuring ESA consistency of EPA determinations", quote := "Adequacy of EPA Determinations under the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.45», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "alternative consultation agreement", what := "provide for personnel training and certified EPA reviewer concurrence", quote := "Training. The alternative consultation agreement shall" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.45», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "alternative consultation agreement", what := "describe processes ensuring consideration of new information", quote := "Incorporation of new information. The alternative" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.45», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "alternative consultation agreement", what := "describe processes incorporating relevant scientific advances into methodologies", quote := "Incorporation of scientific advances. The alternative" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.45», "b/2/v", some 8⟩, rules := [{ kind := .duty, who := "alternative consultation agreement", what := "describe oversight program, recordkeeping, and evaluation schedules", quote := "Oversight. The alternative consultation agreement shall" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.45», "b/2/vi", some 9⟩, rules := [{ kind := .duty, who := "alternative consultation agreement", what := "require EPA to maintain list of determinations and necessary records", quote := "Records. The alternative consultation agreement shall" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.45», "b/2/vii", some 10⟩, rules := [{ kind := .duty, who := "alternative consultation agreement", what := "provide for regular review, modification, and case-specific departures", quote := "Review of Alternative Consultation Agreement. The" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.45», "b/3", some 11⟩, rules := [{ kind := .duty, who := "EPA and Service", what := "implement training program to mutual satisfaction after agreement entry", when := "after entering into alternative consultation agreement", quote := "Training. After EPA and the Service" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.45», "b/4", some 12⟩, rules := [{ kind := .procedure, who := "EPA and Service", what := "make alternative consultation agreement and oversight reports available to public", quote := "Public availability. The alternative consultation agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.45», "c", some 13⟩, rules := [{ kind := .duty, who := "Service", what := "determine whether EPA implementation is consistent with ESA", quote := "Through the program evaluations set forth" },
-        { kind := .power, who := "Service Director", what := "recommend changes, or terminate or suspend agreement for noncompliance", quote := "The Service Director may use the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s402_46 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.46», "a", some 0⟩, rules := [{ kind := .permission, who := "EPA", what := "initiate consultation on a FIFRA action by written request", refs := [⟨UsLaw.Cfr.T50.«s402.40», "b", some 1⟩], quote := "EPA may initiate consultation on a FIFRA" },
-        { kind := .duty, who := "EPA", what := "accompany written request with effects determination and reference list", refs := [⟨UsLaw.Cfr.T50.«s402.40», "b", some 1⟩], quote := "written request shall be accompanied by an" },
-        { kind := .duty, who := "EPA", what := "make relied-upon references and data available to Service", quote := "references and data shall be made available" },
-        { kind := .effect, who := "administrative record", what := "includes all references and data relied upon in determination", quote := "shall constitute part of the Service's administrative" },
-        { kind := .procedure, who := "Service", what := "calculate conclusion time from date Service receives EPA request", quote := "time for conclusion of the consultation under" },
-        { kind := .procedure, who := "Service and EPA", what := "conduct subsequent interchanges during consultation", exc := ["EPA withdraws the request for consultation"], quote := "interchanges regarding EPA's submission, including interchanges" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.46», "b", some 1⟩, rules := [{ kind := .power, who := "Service", what := "determine additional available information would provide better base", cond := ["effects determination prepared without advance coordination"], refs := [⟨UsLaw.Cfr.T50.«s402.44», "", none⟩], quote := "Service may determine that additional available" },
-        { kind := .duty, who := "Service Director", what := "notify EPA Administrator within 45 days of receiving determination", when := "within 45 days of receiving effects determination", quote := "Service Director shall notify the EPA Administrator" },
-        { kind := .duty, who := "Service Director", what := "describe additional information and identify means for obtaining it", quote := "notification shall describe such additional information" },
-        { kind := .duty, who := "EPA", what := "provide copy of Service Director's notification to applicant", quote := "EPA shall provide a copy of the" },
-        { kind := .permission, who := "EPA", what := "revise and resubmit effects determination to Service", quote := "EPA may thereafter revise its effects determination" },
-        { kind := .effect, who := "initiation of consultation", what := "deemed withdrawn", cond := ["EPA advises Service it will not resubmit"], quote := "initiation of consultation on the effects determination" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.46», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.46», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "Service", what := "issue written statement adopting effects determination", cond := ["determination meets requirements and action complies with 7(a)(2)"], when := "later of 90 days or 45 days", refs := [⟨UsLaw.Cfr.T50.«s402.40», "b", some 1⟩, ⟨UsLaw.Cfr.T50.«s402.46», "b", some 1⟩], quote := "Service will issue a written statement adopting" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.46», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "Service", what := "provide EPA draft written statement modifying effects determination", when := "later of 90 days or 45 days", refs := [⟨UsLaw.Cfr.T50.«s402.14», "i", some 50⟩, ⟨UsLaw.Cfr.T50.«s402.46», "b", some 1⟩], quote := "Service will provide EPA a draft of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.46», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "Service", what := "provide EPA draft jeopardy biological opinion with alternatives", when := "later of 90 days or 45 days", refs := [⟨UsLaw.Cfr.T50.«s402.46», "b", some 1⟩], quote := "Service will provide EPA a draft of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.46», "c/2", some 7⟩, rules := [{ kind := .duty, who := "EPA", what := "provide applicant copy of draft statement or opinion", cond := ["applicant requests", "Service acts under (c)(1)(ii) or (iii)"], refs := [⟨UsLaw.Cfr.T50.«s402.46», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T50.«s402.46», "c/1/iii", some 6⟩], quote := "EPA shall, on request from an applicant" },
-        { kind := .duty, who := "Service", what := "discuss review, evaluation, and findings basis with parties", cond := ["EPA or applicant requests"], quote := "Service shall at the request of EPA" },
-        { kind := .permission, who := "EPA and applicant", what := "submit written comments within 30 days after draft receipt", exc := ["parties agree to extended deadline"], when := "within 30 days after draft receipt", quote := "EPA and any applicant may submit written" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.46», "c/3", some 8⟩, rules := [{ kind := .duty, who := "Service", what := "issue final written statement or final biological opinion", exc := ["deadline extended under section 7(b)(1)"], when := "within 45 days after draft receipt", quote := "Service will issue a final written statement" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.46», "d", some 9⟩, rules := [{ kind := .effect, who := "written statement or opinion", what := "constitutes Secretary's opinion, incidental take statement, measures, conditions", refs := [⟨UsLaw.Cfr.T50.«s402.46», "c/1", some 3⟩, ⟨UsLaw.Cfr.T50.«s402.46», "c/3", some 8⟩], quote := "shall constitute the opinion of the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.46», "e", some 10⟩, rules := [{ kind := .duty, who := "Service Director", what := "sign modifying written statement or biological opinion", quote := "shall be signed by the Service Director" },
-        { kind := .prohibition, who := "Service Director", what := "delegate signing authority below specified Assistant Director levels", quote := "such authority may not be delegated below" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s402_47 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.47»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.47», "a", some 0⟩, rules := [{ kind := .permission, who := "EPA", what := "address effects through successive effects determinations", cond := ["consultation unusually complex after conferring with Service"], refs := [⟨UsLaw.Cfr.T50.«s402.46», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s402.46», "b", some 1⟩, ⟨UsLaw.Cfr.T50.«s402.46», "c", some 2⟩], quote := "EPA may address the effects of the" },
-        { kind := .effect, who := "Service statement or opinion", what := "constitutes partial biological opinion for subject species or habitats", refs := [⟨UsLaw.Cfr.T50.«s402.46», "c", some 2⟩], quote := "constitutes a partial biological opinion as to" },
-        { kind := .power, who := "EPA", what := "use partial biological opinion in making section 7(d) finding", quote := "EPA retains authority to use such a" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s402.47», "b", some 1⟩, rules := [{ kind := .effect, who := "partial biological opinions", what := "collectively constitute Secretary opinion, incidental take statement, measures, conditions", when := "after conclusion of all consultation", refs := [⟨UsLaw.Cfr.T50.«s402.47», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s402.46», "c", some 2⟩], quote := "shall then collectively constitute the opinion of" },
-        { kind := .duty, who := "Service", what := "advise EPA in writing upon issuing last partial opinion", when := "upon issuance of last partial biological opinion", quote := "Service shall so advise EPA in writing" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s402_48 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s402.48»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s402.48», "", none⟩, rules := [{ kind := .permission, who := "EPA", what := "employ 402.10 procedures to confer on proposed species or habitat", refs := [⟨UsLaw.Cfr.T50.«s402.10», "", none⟩], quote := "EPA may employ the procedures described in" },
-        { kind := .effect, who := "402.46 procedures", what := "deemed permissible form of formal consultation for 402.10(d)", refs := [⟨UsLaw.Cfr.T50.«s402.10», "d", some 3⟩, ⟨UsLaw.Cfr.T50.«s402.46», "", none⟩], quote := "procedures in § 402.46 are a" }] }],
-    worded := [none] }
-
-noncomputable def c_s403_01 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s403.01»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s403.01», "", none⟩, rules := [{ kind := .purpose, who := "regulations", what := "implement MMPA section 109 transfer of management authority", quote := "regulations contained in this part implement section" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.01», "a", some 0⟩, rules := [{ kind := .purpose, who := "regulations", what := "apply procedures, application requirements, agency relationships, revocation rules", quote := "regulations of this part apply the procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.01», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.01», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "government official taking", what := "not prevented by this part", refs := [⟨UsLaw.Cfr.T50.«s18.22», "", none⟩, ⟨UsLaw.Cfr.T50.«s216.22», "", none⟩], quote := "taking of a marine mammal by or" },
-        { kind := .exemption, who := "pre-1972 take state laws", what := "adoption or enforcement not prevented by this part", when := "taken before December 21, 1972", quote := "adoption or enforcement of any state law" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.01», "c", some 3⟩, rules := [{ kind := .exemption, who := "information collection requirements", what := "do not require OMB approval under PRA", refs := [⟨UsLaw.Cfr.T50.«s403.03», "", none⟩, ⟨UsLaw.Cfr.T50.«s403.06», "", none⟩, ⟨UsLaw.Cfr.T50.«s403.07», "", none⟩], quote := "do not require approval by the Office" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s403_02 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s403.02»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s403.02», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.02», "a", some 0⟩, rules := [{ kind := .definition, who := "species", what := "includes any population stock", quote := "term species includes any population stock" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.02», "b", some 1⟩, rules := [{ kind := .definition, who := "Optimum Sustainable Population", what := "population size within range from largest supportable to MNP", quote := "Optimum Sustainable Population or OSP means a" },
-        { kind := .definition, who := "Maximum net productivity", what := "greatest net annual increment from reproduction/growth less mortality", quote := "Maximum net productivity is the greatest net" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.02», "c", some 2⟩, rules := [{ kind := .definition, who := "State management program", what := "existing and proposed authorities forming conservation framework", quote := "State management program means existing and proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.02», "d", some 3⟩, rules := [{ kind := .definition, who := "State regulation", what := "state agency statement designed to implement law or policy", quote := "State regulation means the whole or part" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.02», "e", some 4⟩, rules := [{ kind := .definition, who := "Act", what := "Marine Mammal Protection Act of 1972 as amended", quote := "Act means the Marine Mammal Protection Act" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.02», "f", some 5⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Interior or Secretary of Commerce", quote := "Secretary means the Secretary of the Interior" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.02», "g", some 6⟩, rules := [{ kind := .definition, who := "Service or Services", what := "Fish and Wildlife Service and National Marine Fisheries Service", quote := "Service or Services means the Fish and" },
-        { kind := .duty, who := "Service Director or Assistant Administrator", what := "make determinations or findings required of Service under part", quote := "must be made by the Director of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s403_03 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s403.03»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "a", some 0⟩, rules := [{ kind := .permission, who := "state", what := "request management authority transfer by written request", refs := [⟨UsLaw.Cfr.T50.«s403.03», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s403.03», "a/2", some 2⟩, ⟨UsLaw.Cfr.T50.«s403.03», "a/3", some 3⟩, ⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩, ⟨UsLaw.Cfr.T50.«s403.03», "c", some 23⟩, ⟨UsLaw.Cfr.T50.«s403.03», "d", some 27⟩], quote := "Any state may request the transfer of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "a/1", some 1⟩, rules := [{ kind := .duty, who := "state", what := "include copies of existing and proposed authorities in request", refs := [⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩, ⟨UsLaw.Cfr.T50.«s403.03», "d/1", some 28⟩, ⟨UsLaw.Cfr.T50.«s403.03», "d/2", some 32⟩, ⟨UsLaw.Cfr.T50.«s403.03», "d/3", some 36⟩], quote := "Copies of existing and proposed statutes, regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "a/2", some 2⟩, rules := [{ kind := .duty, who := "state", what := "include narrative discussion of state authorities in request", refs := [⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩, ⟨UsLaw.Cfr.T50.«s403.03», "d", some 27⟩], quote := "narrative discussion of the statutes, regulations, policies" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "a/3", some 3⟩, rules := [{ kind := .duty, who := "state", what := "include supplementary information required by paragraph (c)", refs := [⟨UsLaw.Cfr.T50.«s403.03», "c", some 23⟩], quote := "Supplementary information as required by paragraph (c)" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/1", some 5⟩, rules := [{ kind := .duty, who := "state", what := "include scientific, common names and estimated species range", refs := [⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩], quote := "scientific and common names and estimated range" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/2/i", some 7⟩, rules := [{ kind := .duty, who := "state", what := "provide state law requiring take to be humane", refs := [⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩], quote := "Require that the taking of marine mammals" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/2/ii/A", some 9⟩, rules := [{ kind := .duty, who := "state", what := "provide state law conditioning take on OSP determinations", refs := [⟨UsLaw.Cfr.T50.«s403.04», "", none⟩, ⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩], quote := "determined that the species is at its" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/2/ii/B", some 10⟩, rules := [{ kind := .duty, who := "state", what := "provide state law conditioning take on final OSP implementation", refs := [⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩], quote := "determination as to OSP and maximum take" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/2/ii/C", some 11⟩, rules := [{ kind := .duty, who := "state", what := "provide state law conditioning take on cooperative allocation agreement", refs := [⟨UsLaw.Cfr.T50.«s403.05», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩], quote := "cooperative allocation agreement, if required under § 403.05(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/2/iii", some 12⟩, rules := [{ kind := .duty, who := "state", what := "provide state law barring take exceeding determined maximum", refs := [⟨UsLaw.Cfr.T50.«s403.04», "", none⟩, ⟨UsLaw.Cfr.T50.«s403.03», "d", some 27⟩, ⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩], quote := "not permit take in excess of the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/2/iv", some 13⟩, rules := [{ kind := .duty, who := "state", what := "provide state law barring research or display take exceptions", refs := [⟨UsLaw.Cfr.T50.«s18.31», "", none⟩, ⟨UsLaw.Cfr.T50.«s216.31», "", none⟩, ⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩], quote := "not permit take that is for scientific" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/2/v", some 14⟩, rules := [{ kind := .duty, who := "state", what := "provide state law regulating incidental taking consistent with MMPA", refs := [⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩], quote := "Regulate the incidental taking of the species" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/3", some 15⟩, rules := [{ kind := .duty, who := "state", what := "provide for acquiring OSP data and reevaluating take", refs := [⟨UsLaw.Cfr.T50.«s403.04», "", none⟩, ⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩], quote := "Provisions for annually acquiring and evaluating data" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/4", some 16⟩, rules := [{ kind := .duty, who := "state", what := "provide procedures for resolving differences regarding allocation agreement", refs := [⟨UsLaw.Cfr.T50.«s403.05», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩], quote := "Procedures for the resolution of differences between" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/5", some 17⟩, rules := [{ kind := .duty, who := "state", what := "provide procedures for submitting annual report to Service", refs := [⟨UsLaw.Cfr.T50.«s403.06», "b", some 1⟩, ⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩], quote := "Procedures for the submission of an annual" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/6", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/6/i", some 19⟩, rules := [{ kind := .duty, who := "state", what := "include description of administrative and enforcement office organization", refs := [⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩], quote := "organization of state offices involved in the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/6/ii", some 20⟩, rules := [{ kind := .duty, who := "state", what := "include description of permit system and granting procedures", refs := [⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩], quote := "Any permit system relating to the marine" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/6/iii", some 21⟩, rules := [{ kind := .duty, who := "state", what := "include description of judicial review laws for decisions", refs := [⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩], quote := "State laws relating to judicial review of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "b/6/iv", some 22⟩, rules := [{ kind := .duty, who := "state", what := "include description of administrative rulemaking laws", refs := [⟨UsLaw.Cfr.T50.«s403.03», "b", some 4⟩], quote := "State laws relating to administrative rulemaking as" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "c", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "c/1", some 24⟩, rules := [{ kind := .duty, who := "state", what := "submit summary of anticipated staffing and funding", quote := "anticipated staffing and funding of state offices" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "c/2", some 25⟩, rules := [{ kind := .duty, who := "state", what := "submit summary of anticipated research and enforcement activities", quote := "Anticipated research and enforcement activities relating to" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "c/3", some 26⟩, rules := [{ kind := .duty, who := "state", what := "submit additional materials requested by Service or deemed advisable", quote := "Such other materials and information as the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "d", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "d/1", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "d/1/i", some 29⟩, rules := [{ kind := .duty, who := "State of Alaska", what := "provide law ensuring subsistence is priority consumptive use", scope := "Alaska", quote := "taking of marine mammals species for subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "d/1/ii", some 30⟩, rules := [{ kind := .duty, who := "State of Alaska", what := "provide law basing subsistence restrictions on specified criteria", scope := "Alaska", quote := "restrictions on subsistence uses of the species" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "d/1/iii", some 31⟩, rules := [{ kind := .duty, who := "State of Alaska", what := "provide law ensuring non-wasteful subsistence take", scope := "Alaska", quote := "taking of marine mammal species for subsistence" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "d/2", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "d/2/i", some 33⟩, rules := [{ kind := .duty, who := "State of Alaska", what := "provide law authorizing nonsubsistence only without subsistence impact", scope := "Alaska", quote := "Authorize nonsubsistence consumptive uses of a" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "d/2/ii", some 34⟩, rules := [{ kind := .duty, who := "State of Alaska", what := "provide law regulating nonsubsistence to provide economic opportunities", scope := "Alaska", quote := "Regulate nonsubsistence consumptive uses in a" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "d/2/iii", some 35⟩, rules := [{ kind := .duty, who := "State of Alaska", what := "provide law requiring written record-based findings for authorizations", scope := "Alaska", quote := "Make written findings supporting the authorizations and" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "d/3", some 36⟩, rules := [{ kind := .duty, who := "State of Alaska", what := "provide narrative discussion explaining compliance with section 109(f)", scope := "Alaska", refs := [⟨UsLaw.Cfr.T50.«s403.03», "d/2", some 32⟩], quote := "narrative discussion of the statutes or regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "e", some 37⟩, rules := [{ kind := .duty, who := "Service", what := "make advisory preliminary review of state management program", cond := ["state requests in writing"], quote := "Service will also, at the written request" },
-        { kind := .effect, who := "preliminary review", what := "advisory in nature and not binding on Services", quote := "review will be advisory in nature and" },
-        { kind := .procedure, who := "state management program", what := "subject to final review and approval under (f)-(h)", refs := [⟨UsLaw.Cfr.T50.«s403.03», "f/1", some 39⟩, ⟨UsLaw.Cfr.T50.«s403.03», "f/2", some 40⟩, ⟨UsLaw.Cfr.T50.«s403.03», "g", some 41⟩, ⟨UsLaw.Cfr.T50.«s403.03», "h", some 42⟩], quote := "subject to final review and approval under" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "f/1", some 39⟩, rules := [{ kind := .duty, who := "Service", what := "make initial determination whether state program meets requirements", when := "after receiving request", quote := "Service shall make an initial determination on" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "f/2", some 40⟩, rules := [{ kind := .duty, who := "Service", what := "publish initial determination notice and proposed rule in FR", when := "within 45 days after receiving request", quote := "Service shall publish a general notice of" },
-        { kind := .duty, who := "Service", what := "allow public comments and informal hearing requests within 60-days", when := "within 60 days of publication", quote := "public shall be allowed to submit written" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "g", some 41⟩, rules := [{ kind := .power, who := "Service", what := "conduct informal public hearing after 30 days notice", cond := ["hearing requested"], when := "after 30 days notice", quote := "Service may conduct an informal public hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "h", some 42⟩, rules := [{ kind := .duty, who := "Service", what := "publish final determination in Federal Register after considering comments", when := "after considering all comments", quote := "Service shall publish in the Federal Register" },
-        { kind := .duty, who := "Service", what := "publish final regulation transferring management authority", cond := ["positive final determination", "requirements satisfied"], refs := [⟨UsLaw.Cfr.T50.«s403.03», "h/1", some 43⟩, ⟨UsLaw.Cfr.T50.«s403.03», "h/2", some 44⟩, ⟨UsLaw.Cfr.T50.«s403.03», "h/3", some 45⟩], quote := "Service shall publish with the notice a" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "h/1", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "h/2", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.03», "h/3", some 45⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 39, some 40, some 41, some 42, some 43, some 44, some 45] }
-
-noncomputable def c_s403_04 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s403.04»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "provide process determining OSP and maximum take", quote := "state must provide for a process" },
-        { kind := .prohibition, who := "State", what := "exercise marine mammal management authority", exc := ["state process completed"], quote := "must be completed before the state" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "b", some 1⟩, rules := [{ kind := .permission, who := "State", what := "change regulations within maximum biologically permissible take", quote := "state may change regulations establishing" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "c/1", some 3⟩, rules := [{ kind := .duty, who := "state agency", what := "make initial determinations regarding OSP and maximum take", refs := [⟨UsLaw.Cfr.T50.«s403.04», "c", some 2⟩], quote := "shall make initial determinations on" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "d", some 4⟩, rules := [{ kind := .duty, who := "state agency", what := "provide notice and supporting documentation of initial determinations", quote := "state agency shall provide notice" },
-        { kind := .duty, who := "state agency", what := "indicate inspection location, hours, costs, and hearing request right", quote := "state agency shall indicate" },
-        { kind := .effect, who := "initial determinations", what := "treated as final", cond := ["hearing request not made timely"], quote := "initial determinations shall be treated" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "e", some 5⟩, rules := [{ kind := .duty, who := "state agency", what := "provide notice of hearing at least 30 days in advance", cond := ["hearing request timely made"], quote := "state agency shall provide notice" },
-        { kind := .duty, who := "State", what := "make available witness list and evidence description upon request", quote := "state shall also make available" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "f/1", some 7⟩, rules := [{ kind := .procedure, who := "presiding officer", what := "publicly conduct hearing and report verbatim by official reporter", quote := "hearing shall be publicly conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "f/2", some 8⟩, rules := [{ kind := .duty, who := "State", what := "sponsor written documentation with qualified witnesses", quote := "state shall sponsor all written" },
-        { kind := .prohibition, who := "state agency", what := "call witness or introduce documentation", exc := ["advance notice requirements met", "parties agree"], refs := [⟨UsLaw.Cfr.T50.«s403.04», "e", some 5⟩], quote := "state agency may not call" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "f/3", some 9⟩, rules := [{ kind := .permission, who := "interested person", what := "participate in hearing by testimony or cross-examination", cond := ["notified state agency pursuant to paragraph (e)"], refs := [⟨UsLaw.Cfr.T50.«s403.04», "e", some 5⟩], quote := "may participate in the hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "f/4", some 10⟩, rules := [{ kind := .duty, who := "presiding officer", what := "conduct hearing under appropriate rules of evidence and procedures", quote := "presiding officer(s) shall conduct" },
-        { kind := .power, who := "presiding officer", what := "provide for oral argument or written briefs at hearing end", quote := "presiding officer(s) may provide" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "f/5", some 11⟩, rules := [{ kind := .duty, who := "state agency", what := "support final determinations by best available scientific information", refs := [⟨UsLaw.Cfr.T50.«s403.04», "c", some 2⟩], quote := "must be supported by the best" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "g/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "g/1/i", some 14⟩, rules := [{ kind := .procedure, who := "state agency", what := "provide for hearing record review and recommendations by presiding officer", refs := [⟨UsLaw.Cfr.T50.«s403.04», "g/1", some 13⟩], quote := "Review and evaluation of the hearing record by the presiding officer(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "g/1/ii", some 15⟩, rules := [{ kind := .procedure, who := "state agency", what := "review hearing record without presiding officer recommendations", refs := [⟨UsLaw.Cfr.T50.«s403.04», "g/1", some 13⟩], quote := "Review and evaluation of the hearing record and final determinations by the state agency" },
-        { kind := .duty, who := "state agency", what := "make final determinations solely on hearing record", quote := "must be made solely on the basis" },
-        { kind := .prohibition, who := "state agency", what := "rely on evidence not presented at hearing", quote := "may not rely on oral or written" },
-        { kind := .effect, who := "extra-record information transmitted to decision-makers", what := "treated as ex parte and excluded from decision record", quote := "treated as ex parte communications" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "g/2", some 16⟩, rules := [{ kind := .duty, who := "state agency", what := "make final determinations including findings, conclusions, and basis", refs := [⟨UsLaw.Cfr.T50.«s403.04», "c", some 2⟩], quote := "state agency shall make final" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "g/3", some 17⟩, rules := [{ kind := .duty, who := "state agency", what := "advise Service and public of final determinations and provide records", quote := "state agency shall advise the Service" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.04», "h", some 18⟩, rules := [{ kind := .duty, who := "state agency", what := "support final determinations by substantial evidence in hearing record", quote := "final determinations after a hearing must" },
-        { kind := .duty, who := "State", what := "make opportunity for judicial review available under state law", quote := "Opportunity for judicial review of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s403_05 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s403.05»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s403.05», "a", some 0⟩, rules := [{ kind := .prohibition, who := "State", what := "exercise management authority", exc := ["cooperative allocation agreement signed", "Service transferred authority"], refs := [⟨UsLaw.Cfr.T50.«s403.03», "h", some 42⟩, ⟨UsLaw.Cfr.T50.«s403.04», "", none⟩], quote := "state shall not exercise management" },
-        { kind := .duty, who := "Service", what := "give first priority to incidental take or Alaska subsistence", refs := [⟨UsLaw.Cfr.T50.«s403.04», "", none⟩], quote := "allocation shall give first priority" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.05», "b", some 1⟩, rules := [{ kind := .permission, who := "State", what := "request Service regulate taking within outer zone", quote := "state may request the Service" },
-        { kind := .duty, who := "Service", what := "adopt and enforce consistent state regulatory provisions in zone", cond := ["state requests regulation under paragraph (b)"], refs := [⟨UsLaw.Cfr.T50.«s403.05», "b", some 1⟩], quote := "Service shall adopt and enforce" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.05», "c", some 2⟩, rules := [{ kind := .duty, who := "Service", what := "provide state opportunity to review scientific or display permit requests", quote := "Service shall provide to the state" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.05», "c/1", some 3⟩, rules := [{ kind := .duty, who := "State", what := "inform Service of inconsistency finding within 30 days", when := "within 30 days of receiving application", quote := "state shall so inform the Service" },
-        { kind := .prohibition, who := "Service", what := "issue scientific or public display permit", cond := ["state finds permit inconsistent with management program"], quote := "Service shall not issue the permit" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.05», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Service", what := "provide applicant and state opportunity to reconcile permit application", quote := "Service shall provide to the permit" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.05», "d", some 5⟩, rules := [{ kind := .duty, who := "State", what := "cooperate with Federal authorities in conserving marine mammals", quote := "state and Federal authorities shall cooperate" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s403_06 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s403.06»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s403.06», "a", some 0⟩, rules := [{ kind := .duty, who := "Service", what := "monitor and review approved state management programs", quote := "Service has responsibility to monitor" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.06», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "submit annual report on approved management program", when := "within 120 days after fiscal or calendar year", refs := [⟨UsLaw.Cfr.T50.«s403.06», "b/1", some 2⟩, ⟨UsLaw.Cfr.T50.«s403.06», "b/2", some 3⟩, ⟨UsLaw.Cfr.T50.«s403.06», "b/3", some 4⟩, ⟨UsLaw.Cfr.T50.«s403.06», "b/4", some 5⟩, ⟨UsLaw.Cfr.T50.«s403.06», "b/5", some 6⟩, ⟨UsLaw.Cfr.T50.«s403.06», "b/6", some 7⟩, ⟨UsLaw.Cfr.T50.«s403.06», "b/7", some 8⟩, ⟨UsLaw.Cfr.T50.«s403.06», "b/8", some 9⟩, ⟨UsLaw.Cfr.T50.«s403.06», "b/9", some 10⟩], quote := "shall submit an annual report" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.06», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.06», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.06», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.06», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.06», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.06», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.06», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.06», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.06», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.06», "c", some 11⟩, rules := [{ kind := .duty, who := "State", what := "file report within 45 days of triggering occurrence", when := "not to exceed 45 days", refs := [⟨UsLaw.Cfr.T50.«s403.06», "c/1", some 12⟩, ⟨UsLaw.Cfr.T50.«s403.06», "c/2", some 13⟩], quote := "shall file a report, in a" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.06», "c/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.06», "c/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.06», "d", some 14⟩, rules := [{ kind := .procedure, who := "Service", what := "make state transfer requests and reports available for public inspection", refs := [⟨UsLaw.Cfr.T50.«s403.06», "b", some 1⟩, ⟨UsLaw.Cfr.T50.«s403.06», "c", some 11⟩], quote := "shall be available for inspection" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s403_07 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s403.07»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s403.07», "a", some 0⟩, rules := [{ kind := .duty, who := "Service", what := "review transferred state management and determine continued compliance", quote := "Service shall have responsibility to review" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.07», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Service", what := "determine compliance within 30 days of receiving substantial factual info", when := "not later than 30 days after receipt", quote := "Service shall, as soon as practicable" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.07», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Service", what := "provide written notice of intent to revoke management authority", cond := ["Service determines program noncompliant"], refs := [⟨UsLaw.Cfr.T50.«s403.07», "a/1", some 1⟩], quote := "shall provide written notice to the" },
-        { kind := .duty, who := "Service", what := "publish revocation notice in Federal Register and invite comments", quote := "Service shall publish notice of such" },
-        { kind := .duty, who := "Service", what := "conduct informal public hearing on revocation", cond := ["requested by state or determined necessary"], quote := "shall conduct an informal public hearing" },
-        { kind := .duty, who := "Service", what := "provide opportunity for consultation concerning remedial actions", quote := "Service shall provide to the state" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.07», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Service", what := "revoke transfer of management authority by notice and publication", cond := ["state fails to take necessary remedial measures within 90 days"], when := "within 90 days after notice", refs := [⟨UsLaw.Cfr.T50.«s403.07», "a/2", some 2⟩], quote := "Service shall revoke the transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.07», "b/1", some 5⟩, rules := [{ kind := .duty, who := "State", what := "provide Service notice of intent to voluntarily return management", quote := "shall provide the Service notice of" },
-        { kind := .duty, who := "Service", what := "accept return of management by Federal Register publication", when := "30 to 60 days after notice", refs := [⟨UsLaw.Cfr.T50.«s403.07», "b/1", some 5⟩], quote := "Service shall accept the return" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.07», "b/2", some 6⟩, rules := [{ kind := .duty, who := "State", what := "advise Service of court injunction and effect on program", when := "not more than 30 days after injunction", refs := [⟨UsLaw.Cfr.T50.«s403.07», "b/1", some 5⟩, ⟨UsLaw.Cfr.T50.«s403.06», "c/1", some 12⟩], quote := "state shall advise the Service" },
-        { kind := .power, who := "Service", what := "re-transfer returned management authority to state", quote := "may be re-transferred to the state" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s403.07», "c", some 7⟩, rules := [{ kind := .duty, who := "Service", what := "resume management authority and provide conservation of species", when := "revocation final or voluntary return effective", refs := [⟨UsLaw.Cfr.T50.«s403.07», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s403.07», "b", some 4⟩], quote := "Service shall resume such management" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7] }
-
-noncomputable def c_s403_08 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s403.08»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s403.08», "", none⟩, rules := [] }],
-    worded := [none] }
-
-noncomputable def c_s404_1 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s404.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s404.1», "", none⟩, rules := [{ kind := .purpose, who := "Secretaries of Interior and Commerce", what := "codify Proclamation 8031 governing Northwestern Hawaiian Islands Monument", quote := "The regulations in this part codify" },
-        { kind := .effect, who := "State of Hawaii", what := "jurisdiction not diminished or enlarged by these regulations", scope := "/us/cfr/t50/pt/404", quote := "Nothing in these regulations shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_10 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s404.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "a", some 0⟩, rules := [{ kind := .effect, who := "commercial lobster fishing permit", what := "subject to zero annual harvest limit condition", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "b/2/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "b/2/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "b/3", some 8⟩, rules := [{ kind := .prohibition, who := "any person", what := "commercial fish for bottomfish and associated pelagic species", when := "\"after June 15, 2011\"", scope := "/us/cfr/t50/s404", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "c/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "c/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "c/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "c/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "c/6", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.10», "c/7", some 16⟩, rules := [] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s404_11 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s404.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "a", some 0⟩, rules := [{ kind := .permission, who := "a person", what := "conduct prohibited activity under permit", cond := ["authorized by a permit"], refs := [⟨UsLaw.Cfr.T50.«s404.7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "b", some 1⟩, rules := [{ kind := .duty, who := "applicants for permits", what := "submit applications to specified NOAA office", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "c/1", some 3⟩, rules := [{ kind := .power, who := "the Secretaries", what := "issue permit for research furthering understanding", refs := [⟨UsLaw.Cfr.T50.«s404.11», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "c/2", some 4⟩, rules := [{ kind := .power, who := "the Secretaries", what := "issue permit furthering educational value", refs := [⟨UsLaw.Cfr.T50.«s404.11», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "c/3", some 5⟩, rules := [{ kind := .power, who := "the Secretaries", what := "issue permit assisting conservation and management", refs := [⟨UsLaw.Cfr.T50.«s404.11», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "c/4", some 6⟩, rules := [{ kind := .power, who := "the Secretaries", what := "issue permit allowing Native Hawaiian practices", refs := [⟨UsLaw.Cfr.T50.«s404.11», "c", some 2⟩, ⟨UsLaw.Cfr.T50.«s404.11», "e", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "c/5", some 7⟩, rules := [{ kind := .power, who := "the Secretaries", what := "issue permit allowing special ocean use", refs := [⟨UsLaw.Cfr.T50.«s404.11», "c", some 2⟩, ⟨UsLaw.Cfr.T50.«s404.11», "f/1", some 27⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "c/6", some 8⟩, rules := [{ kind := .power, who := "the Secretaries", what := "issue permit allowing recreational activities", refs := [⟨UsLaw.Cfr.T50.«s404.11», "c", some 2⟩, ⟨UsLaw.Cfr.T50.«s404.11», "g", some 47⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "d", some 9⟩, rules := [{ kind := .prohibition, who := "the Secretaries", what := "issue permit", exc := ["findings in d/1 through d/10 made"], refs := [⟨UsLaw.Cfr.T50.«s404.11», "d/1", some 10⟩, ⟨UsLaw.Cfr.T50.«s404.11», "d/2", some 11⟩, ⟨UsLaw.Cfr.T50.«s404.11», "d/3", some 12⟩, ⟨UsLaw.Cfr.T50.«s404.11», "d/4", some 13⟩, ⟨UsLaw.Cfr.T50.«s404.11», "d/5", some 14⟩, ⟨UsLaw.Cfr.T50.«s404.11», "d/6", some 15⟩, ⟨UsLaw.Cfr.T50.«s404.11», "d/7", some 16⟩, ⟨UsLaw.Cfr.T50.«s404.11», "d/8", some 17⟩, ⟨UsLaw.Cfr.T50.«s404.11», "d/9", some 18⟩, ⟨UsLaw.Cfr.T50.«s404.11», "d/10", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "d/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "d/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "d/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "d/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "d/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "d/6", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "d/7", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "d/8", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "d/9", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "d/10", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "e", some 20⟩, rules := [{ kind := .prohibition, who := "the Secretaries", what := "issue Native Hawaiian practice permit", exc := ["conditions in e/1 through e/5 met"], refs := [⟨UsLaw.Cfr.T50.«s404.11», "c/4", some 6⟩, ⟨UsLaw.Cfr.T50.«s404.11», "d", some 9⟩, ⟨UsLaw.Cfr.T50.«s404.11», "e/1", some 21⟩, ⟨UsLaw.Cfr.T50.«s404.11», "e/2", some 22⟩, ⟨UsLaw.Cfr.T50.«s404.11», "e/3", some 23⟩, ⟨UsLaw.Cfr.T50.«s404.11», "e/4", some 24⟩, ⟨UsLaw.Cfr.T50.«s404.11», "e/5", some 25⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "e/1", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "e/2", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "e/3", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "e/4", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "e/5", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/1", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/1/i", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/1/i/A", some 29⟩, rules := [{ kind := .duty, who := "the Secretaries", what := "authorize activity only if compatible with Monument", refs := [⟨UsLaw.Cfr.T50.«s404.11», "c/5", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/1/i/B", some 30⟩, rules := [{ kind := .prohibition, who := "the Secretaries", what := "authorize activity for over 5 years", exc := ["renewed"], refs := [⟨UsLaw.Cfr.T50.«s404.11», "c/5", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/1/i/C", some 31⟩, rules := [{ kind := .duty, who := "the Secretaries", what := "require activities do not destroy Monument resources", refs := [⟨UsLaw.Cfr.T50.«s404.11», "c/5", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/1/i/D", some 32⟩, rules := [{ kind := .duty, who := "the Secretaries", what := "require liability insurance or bond and hold-harmless", refs := [⟨UsLaw.Cfr.T50.«s404.11», "c/5", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/1/ii", some 33⟩, rules := [{ kind := .duty, who := "person issued permit", what := "submit annual report by December 31", when := "not later than December 31", refs := [⟨UsLaw.Cfr.T50.«s404.11», "c/5", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/2", some 34⟩, rules := [{ kind := .prohibition, who := "the Secretaries", what := "issue special ocean use permit", exc := ["consistent with paragraph f findings"], refs := [⟨UsLaw.Cfr.T50.«s404.11», "d", some 9⟩, ⟨UsLaw.Cfr.T50.«s404.11», "f/1", some 27⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/3", some 35⟩, rules := [{ kind := .effect, who := "category of special ocean use", what := "be restricted and permitted as pilot project", cond := ["permitted for first time"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/4", some 36⟩, rules := [{ kind := .duty, who := "the Secretaries", what := "provide public notice prior to requiring permit", when := "prior to requiring permit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/5", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/5/i", some 38⟩, rules := [{ kind := .power, who := "the Secretaries", what := "issue special ocean use permit in Midway", cond := ["activity furthers conservation", "compatible with Refuge"], scope := "Midway Atoll Special Management Area", refs := [⟨UsLaw.Cfr.T50.«s404.11», "f/5/i/A", some 39⟩, ⟨UsLaw.Cfr.T50.«s404.11», "f/5/i/B", some 40⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/5/i/A", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/5/i/B", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/5/ii", some 41⟩, rules := [{ kind := .permission, who := "vessels", what := "transit Monument as necessary to enter Midway", scope := "Midway Atoll Special Management Area", refs := [⟨UsLaw.Cfr.T50.«s404.11», "f/5", some 37⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/6", some 42⟩, rules := [{ kind := .power, who := "the Secretaries", what := "issue special ocean use permit outside Midway", cond := ["requirements f/6/i through f/6/iv met"], scope := "outside Midway Atoll Special Management Area", refs := [⟨UsLaw.Cfr.T50.«s404.11», "f/6/i", some 43⟩, ⟨UsLaw.Cfr.T50.«s404.11», "f/6/ii", some 44⟩, ⟨UsLaw.Cfr.T50.«s404.11», "f/6/iii", some 45⟩, ⟨UsLaw.Cfr.T50.«s404.11», "f/6/iv", some 46⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/6/i", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/6/ii", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/6/iii", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "f/6/iv", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "g", some 47⟩, rules := [{ kind := .power, who := "the Secretaries", what := "issue recreation permit in Midway Atoll", cond := ["requirements g/1 through g/3 met"], scope := "Midway Atoll Special Management Area", refs := [⟨UsLaw.Cfr.T50.«s404.11», "c/6", some 8⟩, ⟨UsLaw.Cfr.T50.«s404.11», "d", some 9⟩, ⟨UsLaw.Cfr.T50.«s404.3», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.11», "g/1", some 48⟩, ⟨UsLaw.Cfr.T50.«s404.11», "g/2", some 49⟩, ⟨UsLaw.Cfr.T50.«s404.11», "g/3", some 50⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "g/1", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "g/2", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "g/3", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.11», "h", some 51⟩, rules := [{ kind := .permission, who := "the Secretaries", what := "allow sustenance fishing outside Special Preservation Area", exc := ["prohibited in Midway without compatibility determination"], scope := "outside Special Preservation Area", refs := [⟨UsLaw.Cfr.T50.«s404.3», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51] }
-
-noncomputable def c_s404_12 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s404.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s404.12», "", none⟩, rules := [{ kind := .duty, who := "the Secretaries", what := "apply regulations in accordance with international law", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_2 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s404.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s404.2», "", none⟩, rules := [{ kind := .definition, who := "Northwestern Hawaiian Islands Marine National Monument", what := "federally owned or controlled lands and waters within Monument boundaries", quote := "Northwestern Hawaiian Islands Marine National Monument consists of all lands" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_3 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s404.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s404.3», "", none⟩, rules := [{ kind := .definition, who := "Areas to be avoided", what := "four designated areas vessels should avoid during passage", quote := "" },
-        { kind := .definition, who := "Attract or Attracting", what := "luring or attempting to lure a living resource", exc := ["\"mere presence of human beings\""], quote := "" },
-        { kind := .definition, who := "Bottomfish Species", what := "bottomfish management unit species under 50 CFR 665.12", refs := [⟨UsLaw.Cfr.T50.«s665.12», "", none⟩], quote := "" },
-        { kind := .definition, who := "Categories of hazardous cargoes", what := "goods classified in IMDG, IBC, IGC, MARPOL, INF", quote := "" },
-        { kind := .definition, who := "Commercial Bottomfishing", what := "commercial fishing for bottomfish species", quote := "" },
-        { kind := .definition, who := "Commercial passenger vessel", what := "vessel carrying individuals who paid for carriage", quote := "" },
-        { kind := .definition, who := "Commercial pelagic trolling", what := "commercial fishing for pelagic species", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.3», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.3», "1/i", some 1⟩, rules := [{ kind := .definition, who := "Deserting a vessel", what := "leaving vessel aground or adrift without required timely notification", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.3», "1/ii", some 2⟩, rules := [{ kind := .definition, who := "Deserting a vessel", what := "leaving vessel aground or adrift after manifesting intention not to salvage", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.3», "1/iii", some 3⟩, rules := [{ kind := .definition, who := "Deserting a vessel", what := "leaving vessel aground or adrift when Secretaries unable to reach owner", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.3», "2", some 4⟩, rules := [{ kind := .definition, who := "Deserting a vessel", what := "leaving vessel at anchor creating potential danger without timely securing", quote := "" },
-        { kind := .definition, who := "Ecological Reserve", what := "diverse habitat areas identified in Proclamation", scope := "/us/cfr/t50/s404", quote := "" },
-        { kind := .definition, who := "Ecological integrity", what := "condition maintaining function, structure, and abundance of communities", quote := "" },
-        { kind := .definition, who := "Fishing year", what := "year beginning 0001 January 1 and ending 2400 December 31", quote := "" },
-        { kind := .definition, who := "IMO", what := "International Maritime Organization", quote := "" },
-        { kind := .definition, who := "Introduced Species", what := "non-native species or organism with transferred foreign genetic matter", scope := "/us/cfr/t50/s404", quote := "" },
-        { kind := .definition, who := "Landing", what := "offloading fish or causing fish offloading from vessel", quote := "" },
-        { kind := .definition, who := "Midway Atoll Special Management Area", what := "area of Monument surrounding Midway Atoll out to 12 nmi", scope := "/us/cfr/t50/s404", quote := "" },
-        { kind := .definition, who := "Mobile transceiver unit", what := "VMS device installed on vessel used for position transmission", quote := "" },
-        { kind := .definition, who := "Monument", what := "Northwestern Hawaiian Islands Marine National Monument", quote := "" },
-        { kind := .definition, who := "Native Hawaiian Practices", what := "cultural activities perpetuating traditional knowledge and connections", scope := "/us/cfr/t50/s404", quote := "" },
-        { kind := .definition, who := "Ocean-based ecotourism", what := "fee-for-service activities visiting Monument for study, enjoyment, or conservation", scope := "/us/cfr/t50/s404", quote := "" },
-        { kind := .definition, who := "Office for Law Enforcement (OLE)", what := "NOAA, NMFS, Office for Law Enforcement", quote := "" },
-        { kind := .definition, who := "Pelagic Species", what := "Pacific Pelagic Management Unit Species under 50 CFR 665.12", refs := [⟨UsLaw.Cfr.T50.«s665.12», "", none⟩], quote := "" },
-        { kind := .definition, who := "Pono", what := "appropriate, correct, and deemed necessary by Hawaiian traditional standards", quote := "" },
-        { kind := .definition, who := "Proclamation", what := "Presidential Proclamation 8031, dated June 15, 2006", quote := "" },
-        { kind := .definition, who := "Recreational activity", what := "personal enjoyment activity without resource extraction or fee-for-service", scope := "/us/cfr/t50/s404", quote := "" },
-        { kind := .definition, who := "Reporting area", what := "area within coordinates set forth in appendix D", quote := "" },
-        { kind := .definition, who := "Secretaries", what := "Secretary of Commerce and Secretary of the Interior or designees", quote := "" },
-        { kind := .definition, who := "Special Preservation Area (SPA)", what := "discrete biologically important areas identified in Proclamation", scope := "/us/cfr/t50/s404", quote := "" },
-        { kind := .definition, who := "Special ocean use", what := "revenue-generating Monument use not destroying or injuring resources", scope := "/us/cfr/t50/s404", quote := "" },
-        { kind := .definition, who := "Stowed and not available for immediate use", what := "not readily accessible for immediate use", quote := "" },
-        { kind := .definition, who := "Sustenance fishing", what := "bottomfish or pelagic fishing incidental to permit, consumed within Monument", scope := "/us/cfr/t50/s404", quote := "" },
-        { kind := .definition, who := "Vessel monitoring system or VMS", what := "vessel monitoring system or mobile transceiver unit approved by OLE", refs := [⟨UsLaw.Cfr.T50.«s404.5», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s404_4 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s404.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "enter the Monument", exc := ["/us/cfr/t50/s404.8", "/us/cfr/t50/s404.9", "/us/cfr/t50/s404.10", "/us/cfr/t50/s404.11", "b"], refs := [⟨UsLaw.Cfr.T50.«s404.8», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.9», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.11», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.4», "b", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "b", some 4⟩, rules := [{ kind := .effect, who := "any person", what := "subject to prohibitions in §§ 404.5, 404.6, and 404.7", when := "\"passing through the Monument without interruption\"", refs := [⟨UsLaw.Cfr.T50.«s404.5», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.6», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "c", some 5⟩, rules := [{ kind := .duty, who := "vessels described in paragraph (c)", what := "participate in ship reporting system under paragraphs (d) and (e)", exc := ["\"vessels entitled to sovereign immunity\""], when := "\"passing through the Monument without interruption\"", refs := [⟨UsLaw.Cfr.T50.«s404.4», "d", some 9⟩, ⟨UsLaw.Cfr.T50.«s404.4», "e", some 24⟩, ⟨UsLaw.Cfr.T50.«s404.4», "c/1", some 6⟩, ⟨UsLaw.Cfr.T50.«s404.4», "c/2", some 7⟩, ⟨UsLaw.Cfr.T50.«s404.4», "c/3", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "d", some 9⟩, rules := [{ kind := .duty, who := "vessels described in paragraph (c)", what := "e-mail specified entry information to nwhi.notifications@noaa.gov in IMO format", when := "\"Immediately upon entering the reporting area\"", refs := [⟨UsLaw.Cfr.T50.«s404.4», "c", some 5⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/1", some 10⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/2", some 11⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/3", some 12⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/4", some 13⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/5", some 14⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/6", some 15⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/7", some 16⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/8", some 17⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/9", some 18⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/10", some 19⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/11", some 20⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/12", some 21⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/13", some 22⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/14", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "d/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "d/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "d/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "d/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "d/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "d/6", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "d/7", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "d/8", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "d/9", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "d/10", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "d/11", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "d/12", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "d/13", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "d/14", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "e", some 24⟩, rules := [{ kind := .duty, who := "vessels described in paragraph (c)", what := "e-mail specified exit information to nwhi.notifications@noaa.gov in IMO format", when := "\"Immediately upon leaving the reporting area\"", refs := [⟨UsLaw.Cfr.T50.«s404.4», "c", some 5⟩, ⟨UsLaw.Cfr.T50.«s404.4», "e/1", some 25⟩, ⟨UsLaw.Cfr.T50.«s404.4», "e/2", some 26⟩, ⟨UsLaw.Cfr.T50.«s404.4», "e/3", some 27⟩, ⟨UsLaw.Cfr.T50.«s404.4», "e/4", some 28⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "e/1", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "e/2", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "e/3", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "e/4", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "f/1", some 30⟩, rules := [{ kind := .duty, who := "US vessels under 300 GT without email", what := "provide entry information at least 72 hours and departure within 12 hours", refs := [⟨UsLaw.Cfr.T50.«s404.4», "d/1", some 10⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/2", some 11⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/3", some 12⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/6", some 15⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/7", some 16⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/8", some 17⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/9", some 18⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/10", some 19⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/12", some 21⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/13", some 22⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d/14", some 23⟩, ⟨UsLaw.Cfr.T50.«s404.4», "e", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.4», "ii", some 31⟩, rules := [{ kind := .procedure, who := "US vessels under 300 GT without email", what := "provide info in IMO syntax by e-mail, phone, or fax", refs := [⟨UsLaw.Cfr.T50.«s404.4», "f/1", some 30⟩], quote := "" },
-        { kind := .other, who := "all vessels", what := "should participate in ship reporting system", exc := ["c/1", "c/2", "c/3"], when := "\"passing through the Monument without interruption\"", refs := [⟨UsLaw.Cfr.T50.«s404.4», "c/1", some 6⟩, ⟨UsLaw.Cfr.T50.«s404.4», "c/2", some 7⟩, ⟨UsLaw.Cfr.T50.«s404.4», "c/3", some 8⟩, ⟨UsLaw.Cfr.T50.«s404.4», "d", some 9⟩, ⟨UsLaw.Cfr.T50.«s404.4», "e", some 24⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31] }
-
-noncomputable def c_s404_5 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s404.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "ensure vessel has OLE-approved, operating VMS on board", cond := ["\"issued a permit for accessing the Monument\""], scope := "/us/cfr/t50/s404", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "use a VMS not approved by OLE", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "follow procedures on installation and activation checklist from OLE", when := "\"installing and activating the OLE-approved VMS\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "submit to OLE statement certifying compliance with checklist", when := "\"installing and activating the OLE-approved VMS\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "c", some 4⟩, rules := [{ kind := .prohibition, who := "any person", what := "interfere with, tamper with, damage, disable, or impede VMS", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "d", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "immediately contact OLE and follow instructions", when := "\"vessel's VMS is not operating properly\"", quote := "" },
-        { kind := .duty, who := "owner and operator", what := "follow instructions from OLE", when := "\"notified by OLE that a vessel's\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "e", some 6⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "allow OLE, USCG, and authorized designees access to VMS position data", refs := [⟨UsLaw.Cfr.T50.«s404.5», "a", some 0⟩], quote := "" },
-        { kind := .right, who := "Secretaries", what := "access and use collected data for scientific, statistical, and management purposes", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "f", some 7⟩, rules := [{ kind := .power, who := "OLE", what := "authorize connection or order disconnection of equipment to VMS unit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "g", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "g/1", some 9⟩, rules := [{ kind := .prohibition, who := "any person", what := "operate vessel within Monument without OLE type-approved mobile transceiver unit", scope := "/us/cfr/t50/s404", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "g/2", some 10⟩, rules := [{ kind := .prohibition, who := "any person", what := "fail to install, activate, repair, or replace unit prior to leaving port", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "g/3", some 11⟩, rules := [{ kind := .prohibition, who := "any person", what := "fail to operate and maintain unit on board at all times", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "g/4", some 12⟩, rules := [{ kind := .prohibition, who := "any person", what := "tamper with, damage, alter, distort, or render inaccurate VMS or signal", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "g/5", some 13⟩, rules := [{ kind := .prohibition, who := "any person", what := "fail to contact OLE or follow instructions when reporting interrupted", refs := [⟨UsLaw.Cfr.T50.«s404.5», "d", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "g/6", some 14⟩, rules := [{ kind := .prohibition, who := "any person", what := "register VMS or mobile transceiver unit to multiple vessels simultaneously", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "g/7", some 15⟩, rules := [{ kind := .prohibition, who := "any person", what := "connect or leave connected equipment to VMS without prior OLE approval", refs := [⟨UsLaw.Cfr.T50.«s404.5», "f", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.5», "g/8", some 16⟩, rules := [{ kind := .prohibition, who := "any person", what := "make false statement to authorized officer regarding VMS unit or service", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s404_6 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s404.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s404.6», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.6», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "explore for, develop, or produce oil, gas, or minerals", scope := "/us/cfr/t50/s404", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.6», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "use or attempt poisons, electrical charges, or explosives to harvest resources", scope := "/us/cfr/t50/s404", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.6», "c", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "introduce or release introduced species from within or into Monument", scope := "/us/cfr/t50/s404", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.6», "d", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "anchor on or have vessel anchored on living or dead coral", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s404_7 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s404.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s404.7», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.7», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "remove, take, possess, injure, or disturb living or nonliving Monument resources", exc := ["/us/cfr/t50/s404.8", "/us/cfr/t50/s404.9", "/us/cfr/t50/s404.10", "/us/cfr/t50/s404.11"], scope := "/us/cfr/t50/s404", refs := [⟨UsLaw.Cfr.T50.«s404.8», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.9», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.11», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.7», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "drill, dredge, alter submerged lands, or place or abandon structures thereon", exc := ["/us/cfr/t50/s404.8", "/us/cfr/t50/s404.9", "/us/cfr/t50/s404.10", "/us/cfr/t50/s404.11"], scope := "/us/cfr/t50/s404", refs := [⟨UsLaw.Cfr.T50.«s404.8», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.9», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.11», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.7», "c", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "anchor a vessel", exc := ["/us/cfr/t50/s404.8", "/us/cfr/t50/s404.9", "/us/cfr/t50/s404.10", "/us/cfr/t50/s404.11"], scope := "/us/cfr/t50/s404", refs := [⟨UsLaw.Cfr.T50.«s404.8», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.9», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.11», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.7», "d", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "desert a vessel aground, at anchor, or adrift", exc := ["/us/cfr/t50/s404.8", "/us/cfr/t50/s404.9", "/us/cfr/t50/s404.10", "/us/cfr/t50/s404.11"], scope := "/us/cfr/t50/s404", refs := [⟨UsLaw.Cfr.T50.«s404.8», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.9», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.11», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.7», "e", some 4⟩, rules := [{ kind := .prohibition, who := "any person", what := "discharge or deposit material into Special Preservation Areas or Midway Atoll", exc := ["\"cooling water, weather deck runoff, and\""], scope := "/us/cfr/t50/s404", refs := [⟨UsLaw.Cfr.T50.«s404.8», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.9», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.11», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.7», "f", some 5⟩, rules := [{ kind := .prohibition, who := "any person", what := "discharge or deposit material injuring Monument resources", exc := ["\"authorized fishing operations, or discharges incidental\""], refs := [⟨UsLaw.Cfr.T50.«s404.8», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.9», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.11», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.7», "g", some 6⟩, rules := [{ kind := .prohibition, who := "any person", what := "touch living or dead coral", exc := ["/us/cfr/t50/s404.8", "/us/cfr/t50/s404.9", "/us/cfr/t50/s404.10", "/us/cfr/t50/s404.11"], scope := "/us/cfr/t50/s404", refs := [⟨UsLaw.Cfr.T50.«s404.8», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.9», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.11», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.7», "h", some 7⟩, rules := [{ kind := .prohibition, who := "any person", what := "possess fishing gear", exc := ["\"stowed and not available for immediate\""], scope := "/us/cfr/t50/s404", refs := [⟨UsLaw.Cfr.T50.«s404.8», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.9», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.11», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.7», "i", some 8⟩, rules := [{ kind := .prohibition, who := "any person", what := "swim, snorkel, or SCUBA dive in SPAs or Midway Atoll", exc := ["/us/cfr/t50/s404.8", "/us/cfr/t50/s404.9", "/us/cfr/t50/s404.10", "/us/cfr/t50/s404.11"], scope := "/us/cfr/t50/s404", refs := [⟨UsLaw.Cfr.T50.«s404.8», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.9», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.11», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.7», "j", some 9⟩, rules := [{ kind := .prohibition, who := "any person", what := "attract any living Monument resource", exc := ["/us/cfr/t50/s404.8", "/us/cfr/t50/s404.9", "/us/cfr/t50/s404.10", "/us/cfr/t50/s404.11"], scope := "/us/cfr/t50/s404", refs := [⟨UsLaw.Cfr.T50.«s404.8», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.9», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s404.11», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s404_8 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s404.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s404.8», "", none⟩, rules := [{ kind := .exemption, who := "emergency response or law enforcement activities", what := "exempt from prohibitions in part 404", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_9 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s404.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s404.9», "a", some 0⟩, rules := [{ kind := .exemption, who := "activities and exercises of Armed Forces", what := "exempt from prohibitions in part 404", cond := ["\"consistent with applicable laws\""], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.9», "b", some 1⟩, rules := [{ kind := .power, who := "agency", what := "take actions responding to emergencies posing unacceptable threats", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.9», "c", some 2⟩, rules := [{ kind := .duty, who := "Armed Forces", what := "avoid adverse impacts on Monument resources to practicable extent", scope := "/us/cfr/t50/s404", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s404.9», "d", some 3⟩, rules := [{ kind := .duty, who := "Department of Defense or USCG component", what := "promptly coordinate with Secretaries to respond, mitigate, and restore harm", when := "\"threatened or actual destruction of, loss\"", scope := "/us/cfr/t50/s404", refs := [⟨UsLaw.Cfr.T50.«s404.3», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s424_01 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s424.01»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s424.01», "a", some 0⟩, rules := [{ kind := .purpose, who := "Part 424", what := "provides regulations and criteria for species listing and critical habitat", quote := "Part 424 provides regulations for" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.01», "b", some 1⟩, rules := [{ kind := .purpose, who := "part 424 regulations", what := "interpret and implement listing and critical habitat provisions", quote := "The purpose of the regulations in" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s424_02 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s424.02»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s424.02», "", none⟩, rules := [{ kind := .effect, who := "definitions", what := "apply to part 424 unless specifically modified", quote := "definitions contained in the Act and" },
-        { kind := .definition, who := "Candidate", what := "species considered for listing but not yet proposed", quote := "Candidate. Any species being considered by" },
-        { kind := .definition, who := "Conserve, conserving, and conservation", what := "methods and procedures necessary to bring species to recovery", refs := [⟨UsLaw.Cfr.T50.«s402.02», "", none⟩], quote := "Conserve, conserving, and conservation. To use" },
-        { kind := .definition, who := "Geographical area occupied by the species", what := "area delineated around species occurrences as determined by Secretary", quote := "Geographical area occupied by the species." },
-        { kind := .definition, who := "List or lists", what := "Lists of Endangered and Threatened Wildlife and Plants", refs := [⟨UsLaw.Cfr.T50.«s17.11», "h", some 11⟩, ⟨UsLaw.Cfr.T50.«s17.12», "h", some 11⟩], quote := "List or lists. The Lists of" },
-        { kind := .definition, who := "Physical or biological features essential to the conservation of the species", what := "features occurring in specific areas essential to life-history needs", quote := "Physical or biological features essential to" },
-        { kind := .definition, who := "Public hearing", what := "informal hearing providing opportunity for public comment and exchange", quote := "Public hearing. An informal hearing to" },
-        { kind := .definition, who := "Special management considerations or protection", what := "methods or procedures useful in protecting essential features", quote := "Special management considerations or protection. Methods" },
-        { kind := .definition, who := "Species", what := "species, subspecies, or vertebrate distinct population segment, excluding insect pests", quote := "Species. Includes any species or subspecies" },
-        { kind := .definition, who := "Wildlife or fish and wildlife", what := "any member of animal kingdom and any part thereof", quote := "Wildlife or fish and wildlife. Any" }] }],
-    worded := [none] }
-
-noncomputable def c_s424_03 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s424.03»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s424.03», "", none⟩, rules := [{ kind := .exemption, who := "person", what := "need not respond to information collection lacking valid OMB number", quote := "not required to respond to a" }] }],
-    worded := [none] }
-
-noncomputable def c_s424_10 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s424.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s424.10», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "add, delete, reclassify species, critical habitat, or special rules", quote := "Secretary may add a species to" }] }],
-    worded := [none] }
-
-noncomputable def c_s424_11 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s424.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "a", some 0⟩, rules := [{ kind := .effect, who := "species or higher taxon", what := "eligible for listing under Act", cond := ["for higher taxon, all species endangered/threatened"], refs := [⟨UsLaw.Cfr.T50.«s424.02», "", none⟩], quote := "Any species or taxonomic group of" },
-        { kind := .duty, who := "Secretary", what := "rely on standard taxonomic distinctions and biological expertise", quote := "Secretary shall rely on standard taxonomic" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine listing status solely on best available scientific/commercial data", refs := [⟨UsLaw.Cfr.T50.«s424.11», "c", some 2⟩, ⟨UsLaw.Cfr.T50.«s424.11», "d", some 8⟩, ⟨UsLaw.Cfr.T50.«s424.11», "e", some 9⟩], quote := "Secretary shall make any determination required" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "list or reclassify species meeting definition based on factors", refs := [⟨UsLaw.Cfr.T50.«s424.11», "c/1", some 3⟩, ⟨UsLaw.Cfr.T50.«s424.11», "c/2", some 4⟩, ⟨UsLaw.Cfr.T50.«s424.11», "c/3", some 5⟩, ⟨UsLaw.Cfr.T50.«s424.11», "c/4", some 6⟩, ⟨UsLaw.Cfr.T50.«s424.11», "c/5", some 7⟩], quote := "A species shall be listed or" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "d", some 8⟩, rules := [{ kind := .duty, who := "Services", what := "analyze likelihood of species becoming endangered within foreseeable future", quote := "Services must analyze whether the species" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "e", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "delist species if best data substantiates specified grounds", refs := [⟨UsLaw.Cfr.T50.«s424.11», "c", some 2⟩, ⟨UsLaw.Cfr.T50.«s424.11», "e/1", some 10⟩, ⟨UsLaw.Cfr.T50.«s424.11», "e/2", some 11⟩, ⟨UsLaw.Cfr.T50.«s424.11», "e/3", some 12⟩, ⟨UsLaw.Cfr.T50.«s424.11», "e/4", some 13⟩], quote := "Species will be delisted if the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "e/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "e/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "e/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "e/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "f", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider species protected internationally, by States, or foreign nations", quote := "Secretary shall give consideration to any" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.11», "g", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "take into account State or foreign conservation efforts", refs := [⟨UsLaw.Cfr.T50.«s424.11», "c", some 2⟩, ⟨UsLaw.Cfr.T50.«s424.11», "e", some 9⟩], quote := "Secretary shall take into account, in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s424_12 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s424.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "a", some 0⟩, rules := [{ kind := .duty, who := "Services", what := "propose and finalize critical habitat concurrent with listing rules", scope := "to maximum extent prudent and determinable", refs := [⟨UsLaw.Cfr.T50.«s424.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s424.12», "a/2", some 6⟩, ⟨UsLaw.Cfr.T50.«s424.19», "", none⟩], quote := "we will propose and finalize critical" },
-        { kind := .duty, who := "Secretary", what := "state reasons for non-designation in listing rule publications", cond := ["designation is not prudent or not determinable"], quote := "Secretary will state the reasons for" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "a/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "a/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "a/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "b", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify occupied and unoccupied specific areas for critical habitat", cond := ["designation is prudent and determinable"], refs := [⟨UsLaw.Cfr.T50.«s424.12», "b/1", some 10⟩, ⟨UsLaw.Cfr.T50.«s424.12», "b/2", some 15⟩], quote := "Secretary will identify specific areas within" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "b/1", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify specific occupied areas containing essential features requiring protection", refs := [⟨UsLaw.Cfr.T50.«s424.12», "b/1/i", some 11⟩, ⟨UsLaw.Cfr.T50.«s424.12», "b/1/ii", some 12⟩, ⟨UsLaw.Cfr.T50.«s424.12», "b/1/iii", some 13⟩, ⟨UsLaw.Cfr.T50.«s424.12», "b/1/iv", some 14⟩], quote := "Secretary will identify, at a scale" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "b/1/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "b/1/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "b/1/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "b/1/iv", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "b/2", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify specific unoccupied areas essential for species conservation", quote := "Secretary will identify, at a scale" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "c", some 16⟩, rules := [{ kind := .duty, who := "Services", what := "show critical habitat on map and reference to local jurisdictions", quote := "Each critical habitat area will be" },
-        { kind := .prohibition, who := "person", what := "must not use ephemeral reference points to describe boundaries", quote := "Ephemeral reference points (e.g., trees," }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "d", some 17⟩, rules := [{ kind := .power, who := "Secretary", what := "designate inclusive area when proximate habitats satisfy requirements", quote := "Secretary may designate an inclusive area" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "e", some 18⟩, rules := [{ kind := .power, who := "Secretary", what := "designate critical habitat for listed species lacking critical habitat", quote := "Secretary may designate critical habitat for" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "f", some 19⟩, rules := [{ kind := .power, who := "Secretary", what := "revise existing critical habitat designations as new data become available", quote := "Secretary may revise existing designations of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "g", some 20⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "must not designate critical habitat outside United States jurisdiction", quote := "Secretary will not designate critical habitat" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "h", some 21⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "must not designate qualifying DOD lands subject to compliant INRMP", cond := ["written determination of conservation benefit made"], refs := [⟨UsLaw.Cfr.T50.«s424.12», "h/1", some 22⟩, ⟨UsLaw.Cfr.T50.«s424.12», "h/2", some 23⟩, ⟨UsLaw.Cfr.T50.«s424.12», "h/3", some 24⟩, ⟨UsLaw.Cfr.T50.«s424.12», "h/4", some 25⟩], quote := "Secretary will not designate as critical" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "h/1", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "h/2", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "h/3", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.12», "h/4", some 25⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s424_13 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s424.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s424.13», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult with affected States, persons, agencies, foreign countries", when := "considering list revision", quote := "the Secretary shall consult as appropriate" },
-        { kind := .permission, who := "Secretary", what := "review publications, reports, maps, expert info, comments", when := "considering list revision", quote := "Data reviewed by the Secretary may include" }] }],
-    worded := [none] }
-
-noncomputable def c_s424_14 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s424.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "a", some 0⟩, rules := [{ kind := .permission, who := "any interested person", what := "submit written petition requesting action in § 424.10", refs := [⟨UsLaw.Cfr.T50.«s424.10», "", none⟩], quote := "may submit a written petition" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "b", some 1⟩, rules := [{ kind := .duty, who := "petitioners", what := "notify responsible State agency in each occurrence State", exc := ["species does not occur in US"], when := "at least 30 days prior", quote := "petitioners must provide notice to" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include name, signature, contact info, affiliation in petition", refs := [⟨UsLaw.Cfr.T50.«s424.14», "c", some 2⟩], quote := "The name, signature, address, telephone" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include scientific and common name of one species", refs := [⟨UsLaw.Cfr.T50.«s424.14», "c", some 2⟩], quote := "The scientific name and any common" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "petitioner", what := "clearly indicate sought administrative action in petition", refs := [⟨UsLaw.Cfr.T50.«s424.14», "c", some 2⟩], quote := "A clear indication of the administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include detailed narrative justifying recommended action", refs := [⟨UsLaw.Cfr.T50.«s424.14», "c", some 2⟩], quote := "A detailed narrative justifying the recommended" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include specific literature citations in petition", refs := [⟨UsLaw.Cfr.T50.«s424.14», "c", some 2⟩], quote := "Literature citations that are specific enough" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "c/6", some 8⟩, rules := [{ kind := .procedure, who := "petitioner", what := "provide copies or excerpts of supporting materials", refs := [⟨UsLaw.Cfr.T50.«s424.14», "c", some 2⟩], quote := "Electronic or hard copies of supporting" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "c/7", some 9⟩, rules := [{ kind := .procedure, who := "petitioner", what := "provide information whether entity is a species", refs := [⟨UsLaw.Cfr.T50.«s424.14», "c", some 2⟩], quote := "information to establish whether the subject" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "c/8", some 10⟩, rules := [{ kind := .procedure, who := "petitioner", what := "provide info on current and historical geographic range", refs := [⟨UsLaw.Cfr.T50.«s424.14», "c", some 2⟩], quote := "information on the current and historical" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "c/9", some 11⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include copies of state agency notification communications", refs := [⟨UsLaw.Cfr.T50.«s424.14», "c", some 2⟩], quote := "copies of the notification letters or" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "d/1", some 13⟩, rules := [{ kind := .other, who := "Services", what := "consider population status, trends, size, distribution estimates", quote := "Information on current population status and" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "d/2", some 14⟩, rules := [{ kind := .other, who := "Services", what := "consider identification of section 4(a)(1) factors", quote := "Identification of the factors under section" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "d/3", some 15⟩, rules := [{ kind := .other, who := "Services", what := "consider extent section 4(a)(1) factors cause threat", quote := "Whether and to what extent any" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "d/4", some 16⟩, rules := [{ kind := .other, who := "Services", what := "consider adequacy of protections and conservation activities", quote := "Information on adequacy of regulatory protections" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "d/5", some 17⟩, rules := [{ kind := .other, who := "Services", what := "consider complete, balanced representation of relevant facts", quote := "A complete, balanced representation of the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "e", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "e/1", some 19⟩, rules := [{ kind := .other, who := "Services", what := "consider description and maps of critical habitat areas", quote := "A description and map(s) of areas" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "e/2", some 20⟩, rules := [{ kind := .other, who := "Services", what := "consider description of essential physical or biological features", quote := "A description of physical or biological" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "e/3", some 21⟩, rules := [{ kind := .other, who := "Services", what := "consider info on features in occupied added areas", quote := "information indicating that the specific areas" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "e/4", some 22⟩, rules := [{ kind := .other, who := "Services", what := "consider info on lack of features in removed areas", quote := "information indicating that the specific areas" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "e/5", some 23⟩, rules := [{ kind := .other, who := "Services", what := "consider info why unoccupied areas are essential", quote := "information indicating why the petitioned areas" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "e/6", some 24⟩, rules := [{ kind := .other, who := "Services", what := "consider balanced representation of relevant facts", quote := "A complete, balanced representation of the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "f/1", some 26⟩, rules := [{ kind := .procedure, who := "Services", what := "reject noncompliant request and explain, or process if compliant", refs := [⟨UsLaw.Cfr.T50.«s424.14», "c", some 2⟩], quote := "will generally reject the request without" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "f/2", some 27⟩, rules := [{ kind := .duty, who := "Services", what := "acknowledge compliant petition by posting on Service website", refs := [⟨UsLaw.Cfr.T50.«s424.14», "c", some 2⟩], quote := "will acknowledge receipt of the petition" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "g", some 28⟩, rules := [{ kind := .effect, who := "petition", what := "supplemental information creates new petition superseding original", quote := "is treated as a new petition" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "h/1", some 30⟩, rules := [{ kind := .duty, who := "Services", what := "make and publish 90-day finding in Federal Register", when := "within 90 days of receipt", quote := "within 90 days of receiving" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "h/1/i", some 31⟩, rules := [{ kind := .definition, who := "substantial scientific or commercial information", what := "credible info leading reasonable impartial person to conclude action warranted", quote := "refers to credible scientific or commercial" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "h/1/ii", some 32⟩, rules := [{ kind := .procedure, who := "Services", what := "consider specified paragraphs and readily available information", refs := [⟨UsLaw.Cfr.T50.«s424.14», "c", some 2⟩, ⟨UsLaw.Cfr.T50.«s424.14», "d", some 12⟩, ⟨UsLaw.Cfr.T50.«s424.14», "g", some 28⟩, ⟨UsLaw.Cfr.T50.«s424.14», "c/6", some 8⟩], quote := "will consider the information referenced at" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "h/1/iii", some 33⟩, rules := [{ kind := .procedure, who := "Services", what := "evaluate petition in light of prior reviews or findings", quote := "must be applied in light of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "h/2", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "h/2/i", some 35⟩, rules := [{ kind := .duty, who := "Services", what := "publish in Federal Register finding that action not warranted", when := "within 12 months of receipt", quote := "Service shall publish a finding in" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "h/2/ii", some 36⟩, rules := [{ kind := .duty, who := "Services", what := "publish proposed regulation in Federal Register if warranted", when := "within 12 months of receipt", refs := [⟨UsLaw.Cfr.T50.«s424.16», "", none⟩], quote := "shall publish in the Federal Register" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "h/2/iii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "h/2/iii/A", some 38⟩, rules := [{ kind := .effect, who := "Services", what := "petitioned action is precluded by other pending proposals", quote := "proposal and timely promulgation of a" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "h/2/iii/B", some 39⟩, rules := [{ kind := .duty, who := "Services", what := "publish warranted-but-precluded finding and data evaluation", when := "within 12 months of receipt", quote := "such finding will be published in" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "h/3", some 40⟩, rules := [{ kind := .duty, who := "Services", what := "make finding within 12 months of warranted-but-precluded finding", when := "within 12 months of finding", refs := [⟨UsLaw.Cfr.T50.«s424.14», "h/2", some 34⟩, ⟨UsLaw.Cfr.T50.«s424.14», "h/2/iii", some 37⟩], quote := "will, within 12 months of" },
-        { kind := .duty, who := "Services", what := "make and publish 90-day critical habitat finding", when := "within 90 days of receipt", quote := "within 90 days of receiving a" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "i", some 42⟩, rules := [{ kind := .definition, who := "substantial scientific information", what := "credible info leading reasonable impartial person to conclude revision warranted", quote := "refers to credible scientific information in" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.14», "ii", some 43⟩, rules := [{ kind := .procedure, who := "Services", what := "consider paragraphs (c), (e), (g) and available info", refs := [⟨UsLaw.Cfr.T50.«s424.14», "c", some 2⟩, ⟨UsLaw.Cfr.T50.«s424.14», "e", some 18⟩, ⟨UsLaw.Cfr.T50.«s424.14», "g", some 28⟩, ⟨UsLaw.Cfr.T50.«s424.14», "c/6", some 8⟩], quote := "will consider the information referenced at" },
-        { kind := .duty, who := "Services", what := "determine how to proceed and publish notice within 12 months", when := "within 12 months of receipt", refs := [⟨UsLaw.Cfr.T50.«s424.14», "h/2", some 34⟩], quote := "will determine, within 12 months" },
-        { kind := .procedure, who := "Services", what := "review designation or rule petitions under 5 USC 553", refs := [⟨UsLaw.Usc.T5.«s553», "", none⟩], quote := "will conduct a review of petitions" },
-        { kind := .permission, who := "petitioner", what := "withdraw petition at any time in writing", quote := "may withdraw the petition at any" },
-        { kind := .power, who := "Services", what := "discontinue action on withdrawn petition finding at discretion", quote := "Services may, at their discretion, discontinue" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 42, some 43] }
-
-noncomputable def c_s424_15 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s424.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s424.15», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "publish notice of review in Federal Register", refs := [⟨UsLaw.Cfr.T50.«s424.10», "", none⟩], quote := "a notice of review may be" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.15», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary", what := "publish candidate notices of review from time to time", quote := "also may publish notices of review" },
-        { kind := .effect, who := "candidate species", what := "substantive and procedural provisions of Act do not apply", quote := "none of the substantive or procedural" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.15», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "invite comment and notify State, Federal, and foreign governments", when := "at time of publication", quote := "notification in writing will be sent" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s424_16 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s424.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s424.16», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "propose revising the lists as described in § 424.10", refs := [⟨UsLaw.Cfr.T50.«s424.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s424.13», "", none⟩, ⟨UsLaw.Cfr.T50.«s424.14», "", none⟩, ⟨UsLaw.Cfr.T50.«s424.15», "", none⟩, ⟨UsLaw.Cfr.T50.«s424.21», "", none⟩], quote := "Secretary may propose revising the lists" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.16», "b", some 1⟩, rules := [{ kind := .procedure, who := "Secretary", what := "include detailed description, summary of data, and map", refs := [⟨UsLaw.Cfr.T50.«s424.10», "", none⟩], quote := "A notice of a proposed rule" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.16», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.16», "c/i", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish notice of proposed regulation in Federal Register", refs := [⟨UsLaw.Cfr.T50.«s424.16», "c", some 2⟩], quote := "Publish notice of the proposal in" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.16», "c/ii", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "give actual notice and invite comment to affected States and counties", refs := [⟨UsLaw.Cfr.T50.«s424.16», "c", some 2⟩], quote := "Give actual notice of the proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.16», "c/iii", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "give notice to known affected Federal, local, or private entities", refs := [⟨UsLaw.Cfr.T50.«s424.16», "c", some 2⟩], quote := "Give notice of the proposed regulation" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.16», "c/iv", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "give notice to affected foreign nations and invite comments", refs := [⟨UsLaw.Cfr.T50.«s424.16», "c", some 2⟩], quote := "give notice of the proposed regulation" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.16», "c/v", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "give notice to appropriate professional scientific organizations", refs := [⟨UsLaw.Cfr.T50.«s424.16», "c", some 2⟩], quote := "Give notice of the proposed regulation" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.16», "c/vi", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish proposed regulation summary in local newspaper", refs := [⟨UsLaw.Cfr.T50.«s424.16», "c", some 2⟩], quote := "Publish a summary of the proposed" },
-        { kind := .procedure, who := "public", what := "submit comments within at least 60 days for listing/habitat", amt := "60 days", quote := "At least 60 days shall be" },
-        { kind := .procedure, who := "public", what := "submit comments within at least 30 days for other rules", amt := "30 days", quote := "subject to a comment period of" },
-        { kind := .power, who := "Secretary", what := "extend or reopen public comment period for good cause", quote := "Secretary may extend or reopen the" },
-        { kind := .duty, who := "Secretary", what := "hold prompt hearing if requested within 45 days", when := "requested within 45 days", quote := "Secretary shall promptly hold at least" },
-        { kind := .duty, who := "Secretary", what := "publish hearing notice in Federal Register at least 15 days prior", amt := "15 days", quote := "published in the Federal Register not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s424_17 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s424.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s424.17», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.17», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish final rule implementing determination or revision", when := "within 1 year of publication", refs := [⟨UsLaw.Cfr.T50.«s424.17», "a/1", some 1⟩], quote := "A final rule to implement such" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.17», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish finding that revision should not be made", when := "within 1 year of publication", refs := [⟨UsLaw.Cfr.T50.«s424.17», "a/1", some 1⟩], quote := "A finding that such revision should" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.17», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish notice withdrawing proposed rule for insufficient evidence", when := "within 1 year of publication", refs := [⟨UsLaw.Cfr.T50.«s424.17», "a/1", some 1⟩], quote := "A notice withdrawing the proposed rule" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.17», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish notice extending 1-year period up to 6 months", when := "within 1 year of publication", amt := "6 months", refs := [⟨UsLaw.Cfr.T50.«s424.17», "a/1", some 1⟩], quote := "A notice extending such 1-year" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.17», "a/2", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "take action under (a)(1)(i), (ii), or (iii)", when := "within extended period", refs := [⟨UsLaw.Cfr.T50.«s424.17», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T50.«s424.17», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T50.«s424.17», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T50.«s424.17», "a/1/iv", some 5⟩], quote := "Secretary shall, within the extended period" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.17», "a/3", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "set forth basis of withdrawal in notice", refs := [⟨UsLaw.Cfr.T50.«s424.17», "a/1/iii", some 4⟩], quote := "notice of withdrawal shall set forth" },
-        { kind := .prohibition, who := "Secretary", what := "repropose withdrawn rule without sufficient new information", refs := [⟨UsLaw.Cfr.T50.«s424.17», "a/1/iii", some 4⟩], quote := "Secretary shall not again propose a" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.17», "b", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish critical habitat designation concurrently with listing", exc := ["b/1", "b/2"], refs := [⟨UsLaw.Cfr.T50.«s424.12», "", none⟩], quote := "shall to the extent permissible under" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.17», "b/1", some 9⟩, rules := [{ kind := .effect, who := "Secretary", what := "prompt listing is essential to conservation of species", refs := [⟨UsLaw.Cfr.T50.«s424.17», "b", some 8⟩], quote := "essential to the conservation of such" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.17», "b/2", some 10⟩, rules := [{ kind := .power, who := "Secretary", what := "extend habitat proposal period by up to one year", amt := "1 year", refs := [⟨UsLaw.Cfr.T50.«s424.17», "b", some 8⟩, ⟨UsLaw.Cfr.T50.«s424.17», "a/1", some 1⟩], quote := "extend the 1-year period specified" },
-        { kind := .duty, who := "Secretary", what := "publish final critical habitat regulation by end of year", when := "by close of additional year", refs := [⟨UsLaw.Cfr.T50.«s424.17», "b", some 8⟩], quote := "Secretary must publish a final regulation" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s424_18 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s424.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s424.18», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish final rule in Federal Register", quote := "will be published in the Federal Register" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.18», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Service", what := "include critical habitat map in description", scope := "critical habitat rule", quote := "will include a map of the critical" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.18», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "Service", what := "make coordinates and plot points publicly available", scope := "critical habitat rule", refs := [⟨UsLaw.Cfr.T50.«s424.18», "a/1", some 1⟩], quote := "will make the coordinates and/or plot" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.18», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "Service", what := "make additional tools and supporting information available", cond := ["Service concludes additional tools appropriate"], scope := "critical habitat rule", quote := "will, for the convenience of the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.18», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "include description and evaluation of adverse activities", scope := "critical habitat rule", quote := "will, to the maximum extent practicable" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.18», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.18», "b/1", some 6⟩, rules := [{ kind := .effect, who := "final rule", what := "take effect at least 30 days post-publication", exc := ["good cause found and published"], quote := "Not less than 30 days after" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.18», "b/2", some 7⟩, rules := [{ kind := .effect, who := "final rule", what := "take effect at least 90 days post-proposal", quote := "Not less than 90 days after" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.18», "c", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide written justification for inconsistent final rule", cond := ["final rule conflicts with State comments"], refs := [⟨UsLaw.Cfr.T50.«s424.14», "", none⟩], quote := "shall provide such agency with a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s424_19 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s424.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s424.19», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "make draft economic analysis available for comment", when := "publishing proposed critical habitat rule", quote := "will make available for public comment" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.19», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider probable economic, security, and other impacts", when := "prior to finalizing critical habitat designation", quote := "Secretary will consider the probable economic" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.19», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "exclude particular area from critical habitat", exc := ["failure to designate causes extinction"], refs := [⟨UsLaw.Cfr.T50.«s424.19», "b", some 1⟩], quote := "has discretion to exclude any particular" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s424_20 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s424.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s424.20», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "issue emergency regulation posing significant species risk", refs := [⟨UsLaw.Cfr.T50.«s424.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s424.16», "", none⟩, ⟨UsLaw.Cfr.T50.«s424.17», "", none⟩, ⟨UsLaw.Cfr.T50.«s424.18», "", none⟩, ⟨UsLaw.Cfr.T50.«s424.19», "", none⟩], quote := "may at any time issue a" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s424.20», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "withdraw emergency rule lacking substantial evidence", quote := "it shall be withdrawn" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s424_21 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s424.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s424.21», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct review of each listed species", when := "at least once every 5 years", refs := [⟨UsLaw.Cfr.T50.«s424.11», "", none⟩, ⟨UsLaw.Cfr.T50.«s424.14», "", none⟩, ⟨UsLaw.Cfr.T50.«s424.16», "", none⟩, ⟨UsLaw.Cfr.T50.«s424.17», "", none⟩], quote := "Secretary shall conduct a review of" }] }],
-    worded := [none] }
-
-noncomputable def c_s450_01 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s450.01»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s450.01», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Endangered Species Act of 1973", quote := "Act means the Endangered Species Act" }] }],
-    worded := [none] }
-
-noncomputable def c_s451_01 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s451.01»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s451.01», "", none⟩, rules := [{ kind := .definition, who := "definitions in 50 CFR 450.01", what := "definitions apply to this part", refs := [⟨UsLaw.Cfr.T50.«s450.01», "", none⟩], quote := "All definitions contained in 50 CFR" }] }],
-    worded := [none] }
-
-noncomputable def c_s451_02 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s451.02»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "a", some 0⟩, rules := [{ kind := .purpose, who := "Secretary", what := "prescribe application procedures for section 7(a)(2) exemptions", quote := "This section prescribes the application procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "write to Department of the Interior Secretary", quote := "The Secretary, Attention: Endangered Species" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "write to Department of Commerce Secretary", quote := "The Secretary, Department of Commerce, 14th" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "c/1", some 5⟩, rules := [{ kind := .right, who := "applicant", what := "apply to Secretary for an agency action exemption", cond := ["Secretary opinion indicates section 7(a)(2) violation"], quote := "may apply to the Secretary for" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "d/1", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "submit exemption application within 90 days post-consultation", exc := ["agency action involves permit or license"], when := "within 90 days of termination", quote := "must be submitted to the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "d/2", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "submit exemption application within 90 days post-denial", when := "within 90 days of denial", scope := "permit or license application", quote := "must be submitted within 90 days" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "provide prescribed information when submitting application", refs := [⟨UsLaw.Cfr.T50.«s451.02», "e/1", some 10⟩, ⟨UsLaw.Cfr.T50.«s451.02», "e/2", some 11⟩, ⟨UsLaw.Cfr.T50.«s451.02», "e/3", some 21⟩, ⟨UsLaw.Cfr.T50.«s451.02», "e/4", some 32⟩, ⟨UsLaw.Cfr.T50.«s451.02», "e/5", some 42⟩, ⟨UsLaw.Cfr.T50.«s451.02», "e/6", some 49⟩], quote := "Exemption applicants must provide the following" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/1", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "submit contact name, address, and phone number", quote := "Name, mailing address, and phone number" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/2/i", some 12⟩, rules := [{ kind := .duty, who := "Federal agency applicant", what := "submit comprehensive description of proposed action", quote := "A comprehensive description of the proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/2/ii", some 13⟩, rules := [{ kind := .duty, who := "Federal agency applicant", what := "submit description and copy of permit denial", cond := ["license or permit denial involved"], quote := "In the case of a denial" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/2/iii", some 14⟩, rules := [{ kind := .duty, who := "Federal agency applicant", what := "submit description of satisfied or required permits", quote := "A description of all permit(s), license(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/2/iv", some 15⟩, rules := [{ kind := .duty, who := "Federal agency applicant", what := "submit description of consultation process", quote := "A description of the consultation process" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/2/v", some 16⟩, rules := [{ kind := .duty, who := "Federal agency applicant", what := "submit copy of biological assessment", cond := ["biological assessment was prepared"], quote := "A copy of the biological assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/2/vi", some 17⟩, rules := [{ kind := .duty, who := "Federal agency applicant", what := "submit copy of biological opinion", quote := "A copy of the biological opinion" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/2/vii", some 18⟩, rules := [{ kind := .duty, who := "Federal agency applicant", what := "submit description of each considered alternative", quote := "A description of each alternative to" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/2/viii", some 19⟩, rules := [{ kind := .duty, who := "Federal agency applicant", what := "submit statement why action cannot be modified", quote := "A statement describing why the proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/2/ix", some 20⟩, rules := [{ kind := .duty, who := "Federal agency applicant", what := "submit description of post-consultation committed resources", quote := "A description of resources committed by" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/3", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/3/i", some 22⟩, rules := [{ kind := .duty, who := "permit or license applicant", what := "submit comprehensive description of proposed action", quote := "A comprehensive description of the applicant's" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/3/ii", some 23⟩, rules := [{ kind := .duty, who := "permit or license applicant", what := "submit description of permit sought and denial grounds", quote := "A description of the permit or" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/3/iii", some 24⟩, rules := [{ kind := .duty, who := "permit or license applicant", what := "submit description of satisfied or required permits", quote := "A description of all permit(s), license(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/3/iv", some 25⟩, rules := [{ kind := .duty, who := "permit or license applicant", what := "submit copy of permit or license denial", quote := "A copy of the permit or" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/3/v", some 26⟩, rules := [{ kind := .duty, who := "permit or license applicant", what := "submit copy of biological assessment", cond := ["biological assessment was prepared"], quote := "A copy of the biological assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/3/vi", some 27⟩, rules := [{ kind := .duty, who := "permit or license applicant", what := "submit copy of biological opinion", quote := "A copy of the biological opinion" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/3/vii", some 28⟩, rules := [{ kind := .duty, who := "permit or license applicant", what := "submit description of section 7(a) consultation", quote := "A description of the consultation process" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/3/viii", some 29⟩, rules := [{ kind := .duty, who := "permit or license applicant", what := "submit description of each considered alternative", quote := "A description of each alternative to" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/3/ix", some 30⟩, rules := [{ kind := .duty, who := "permit or license applicant", what := "submit statement why action cannot be modified", quote := "A statement describing why the applicant's" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/3/x", some 31⟩, rules := [{ kind := .duty, who := "permit or license applicant", what := "submit description of post-consultation committed resources", quote := "A description of resources committed to" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/4", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/4/i", some 33⟩, rules := [{ kind := .duty, who := "Governor applicant", what := "submit comprehensive description of proposed action", quote := "A comprehensive description of the proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/4/ii", some 34⟩, rules := [{ kind := .duty, who := "Governor applicant", what := "submit description of permit sought and denial grounds", quote := "A description of the permit or" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/4/iii", some 35⟩, rules := [{ kind := .duty, who := "Governor applicant", what := "submit description of satisfied or required permits", quote := "A description of all permit(s), license(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/4/iv", some 36⟩, rules := [{ kind := .duty, who := "Governor applicant", what := "submit copy of biological assessment", cond := ["biological assessment was prepared"], quote := "A copy of the biological assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/4/v", some 37⟩, rules := [{ kind := .duty, who := "Governor applicant", what := "submit copy of biological opinion", quote := "A copy of the biological opinion" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/4/vi", some 38⟩, rules := [{ kind := .duty, who := "Governor applicant", what := "submit description of consultation process", quote := "A description of the consultation process" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/4/vii", some 39⟩, rules := [{ kind := .duty, who := "Governor applicant", what := "submit description of all considered alternatives", quote := "A description of all alternatives considered" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/4/viii", some 40⟩, rules := [{ kind := .duty, who := "Governor applicant", what := "submit statement why action cannot be modified", quote := "A statement describing why the proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/4/ix", some 41⟩, rules := [{ kind := .duty, who := "Governor applicant", what := "submit description of post-consultation committed resources", quote := "A description of resources committed to" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/5", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/5/i", some 43⟩, rules := [{ kind := .duty, who := "applicant", what := "submit statement of benefits of proposed action", quote := "A complete statement of the nature" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/5/ii", some 44⟩, rules := [{ kind := .duty, who := "applicant", what := "submit discussion why benefits outweigh alternatives", quote := "A complete discussion of why the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/5/iii", some 45⟩, rules := [{ kind := .duty, who := "applicant", what := "submit discussion why alternatives not reasonable prudent", quote := "A complete discussion of why none" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/5/iv", some 46⟩, rules := [{ kind := .duty, who := "applicant", what := "submit statement explaining public interest justification", quote := "A complete statement explaining why the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/5/v", some 47⟩, rules := [{ kind := .duty, who := "applicant", what := "submit explanation of regional or national significance", quote := "A complete explanation of why the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/5/vi", some 48⟩, rules := [{ kind := .duty, who := "applicant", what := "submit discussion of proposed mitigation enhancement measures", quote := "A complete discussion of mitigation and" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "e/6", some 49⟩, rules := [{ kind := .duty, who := "applicant", what := "provide copy of application to denying Federal agency", cond := ["applicant is licensee, permittee, or Governor"], when := "at time application is filed", quote := "a copy of the application shall" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "f/1", some 51⟩, rules := [{ kind := .duty, who := "Secretary", what := "review application for compliance with paragraphs (c)-(e)", when := "upon receiving application", refs := [⟨UsLaw.Cfr.T50.«s451.02», "c/1", some 5⟩, ⟨UsLaw.Cfr.T50.«s451.02», "d/1", some 7⟩, ⟨UsLaw.Cfr.T50.«s451.02», "d/2", some 8⟩, ⟨UsLaw.Cfr.T50.«s451.02», "e", some 9⟩], quote := "Secretary shall review the contents thereof" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "f/2", some 52⟩, rules := [{ kind := .duty, who := "Secretary", what := "reject non-compliant application within 10 days of receipt", when := "within 10 days of receiving it", refs := [⟨UsLaw.Cfr.T50.«s451.02», "c/1", some 5⟩, ⟨UsLaw.Cfr.T50.«s451.02», "d/1", some 7⟩, ⟨UsLaw.Cfr.T50.«s451.02», "d/2", some 8⟩, ⟨UsLaw.Cfr.T50.«s451.02», "e", some 9⟩], quote := "Secretary shall reject an application within" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "f/3", some 53⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider compliant application in accordance with part 452", refs := [⟨UsLaw.Cfr.T50.«s451.02», "c/1", some 5⟩, ⟨UsLaw.Cfr.T50.«s451.02», "d/1", some 7⟩, ⟨UsLaw.Cfr.T50.«s451.02», "d/2", some 8⟩, ⟨UsLaw.Cfr.T50.«s451.02», "e", some 9⟩], quote := "he will consider the application in" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "g", some 54⟩, rules := [{ kind := .duty, who := "Secretary", what := "promptly transmit copy of applications to Secretary of State", refs := [⟨UsLaw.Cfr.T50.«s451.02», "", none⟩], quote := "promptly transmit to the Secretary of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "h", some 55⟩, rules := [{ kind := .duty, who := "Secretary", what := "promptly publish notice of application in Federal Register", when := "upon receipt of application", quote := "promptly publish a notice in the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.02», "h/i", some 56⟩, rules := [{ kind := .exemption, who := "information collection requirements", what := "do not require OMB approval under 44 USC 3501", quote := "do not require approval by the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 51, some 52, some 53, some 54, some 55, some 56] }
-
-noncomputable def c_s451_03 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s451.03»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s451.03», "a", some 0⟩, rules := [{ kind := .purpose, who := "Secretary", what := "govern relationship between Secretary and Committee", quote := "This section contains provisions governing the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.03», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify affected State Governors and request recommendations", when := "upon receipt of exemption application", quote := "Secretary shall promptly notify the Governors" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s451.03», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit expert list to President for Committee appointment", cond := ["no State is affected"], when := "within 30 days after application", quote := "Secretary will submit to the President" }] }],
-    worded := [some 0, some 2, some 3] }
-
-noncomputable def c_s452_01 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s452.01»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s452.01», "", none⟩, rules := [{ kind := .purpose, who := "Secretary", what := "prescribe procedures for examining section 7(a)(2) exemption applications", quote := "This part prescribes the procedures to" }] }],
-    worded := [none] }
-
-noncomputable def c_s452_02 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s452.02»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s452.02», "", none⟩, rules := [{ kind := .definition, who := "definitions in 50 CFR 450.01", what := "apply to part 452", refs := [⟨UsLaw.Cfr.T50.«s450.01», "", none⟩], quote := "Definitions applicable to this part are" }] }],
-    worded := [none] }
-
-noncomputable def c_s452_03 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s452.03»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s452.03», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "conclude threshold review within 20 days", when := "within 20 days after receiving application", refs := [⟨UsLaw.Cfr.T50.«s452.03», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s452.03», "a/2", some 2⟩, ⟨UsLaw.Cfr.T50.«s452.03», "a/3", some 3⟩], quote := "Secretary shall conclude his review and" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.03», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine whether required biological assessment was conducted", quote := "Whether any required biological assessment was" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.03», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine whether commitment of resources was refrained from", quote := "whether the Federal agency and permit" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.03», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine whether consultation responsibilities carried out in good faith", quote := "whether the Federal agency and permit" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.03», "b", some 4⟩, rules := [{ kind := .duty, who := "exemption applicant", what := "prove requirements of paragraph (a) have been met", refs := [⟨UsLaw.Cfr.T50.«s452.03», "a", some 0⟩], quote := "applicant has the burden of proving" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.03», "c", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "deny application upon negative threshold determination", refs := [⟨UsLaw.Cfr.T50.«s452.03», "a", some 0⟩], quote := "Secretary shall deny the application and" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.03», "d", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify applicant in writing of positive threshold finding", refs := [⟨UsLaw.Cfr.T50.«s452.03», "a", some 0⟩], quote := "shall notify the exemption applicant in" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.03», "e", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "terminate exemption process immediately upon treaty certification", quote := "Secretary shall terminate the exemption process" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s452_04 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s452.04»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s452.04», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "prepare report for Endangered Species Committee", cond := ["positive finding on each threshold determination"], refs := [⟨UsLaw.Cfr.T50.«s452.04», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s452.04», "a/2", some 2⟩, ⟨UsLaw.Cfr.T50.«s452.04», "a/3", some 3⟩, ⟨UsLaw.Cfr.T50.«s452.04», "a/4", some 4⟩, ⟨UsLaw.Cfr.T50.«s452.04», "a/5", some 5⟩, ⟨UsLaw.Cfr.T50.«s452.04», "a/6", some 6⟩, ⟨UsLaw.Cfr.T50.«s452.04», "a/7", some 7⟩], quote := "he shall proceed to gather information" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.04», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "discuss availability of reasonable prudent alternatives", refs := [⟨UsLaw.Cfr.T50.«s452.04», "a", some 0⟩], quote := "Discussing the availability of reasonable" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.04», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "discuss nature and extent of proposed action benefits", refs := [⟨UsLaw.Cfr.T50.«s452.04», "a", some 0⟩], quote := "Discussing the nature and extent" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.04», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "discuss benefits of conservation-consistent alternative actions", refs := [⟨UsLaw.Cfr.T50.«s452.04», "a", some 0⟩], quote := "Discussing the nature and extent of the benefits of alternative" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.04», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "summarize evidence whether action has national regional significance", refs := [⟨UsLaw.Cfr.T50.«s452.04», "a", some 0⟩], quote := "Summarizing the evidence concerning whether" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.04», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "summarize evidence whether action in public interest", refs := [⟨UsLaw.Cfr.T50.«s452.04», "a", some 0⟩], quote := "Summarizing the evidence concerning whether the proposed action is in" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.04», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "discuss appropriate mitigation and enhancement measures", refs := [⟨UsLaw.Cfr.T50.«s452.04», "a", some 0⟩], quote := "Discussing appropriate and reasonable mitigation" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.04», "a/7", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "discuss whether irreversible irretrievable resource commitment refrained", refs := [⟨UsLaw.Cfr.T50.«s452.04», "a", some 0⟩], quote := "Discussing whether the Federal agency" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.04», "b", some 8⟩, rules := [{ kind := .procedure, who := "Secretary", what := "prepare report per procedures in 452.05 and 452.09", refs := [⟨UsLaw.Cfr.T50.«s452.05», "", none⟩, ⟨UsLaw.Cfr.T50.«s452.09», "", none⟩], quote := "prepared in accordance with procedures" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s452_05 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s452.05»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "hold hearing per 5 USC 554 555 556", refs := [⟨UsLaw.Cfr.T50.«s452.04», "", none⟩], quote := "shall hold a hearing in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "designate Administrative Law Judge and assign technical staff", quote := "designate an Administrative Law Judge" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "establish time periods for hearing and record closing", when := "designating Administrative Law Judge", quote := "may establish time periods for" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "a/4", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "require applicant submit further discussions of required information", refs := [⟨UsLaw.Cfr.T50.«s451.02», "e/5", some 42⟩], quote := "require the applicant to submit" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "b/1", some 6⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "hold prehearing conference on own motion or party motion", refs := [⟨UsLaw.Cfr.T50.«s452.05», "b", some 5⟩], quote := "The Administrative Law Judge may, on" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "b/1/i", some 7⟩, rules := [{ kind := .permission, who := "Administrative Law Judge", what := "hold prehearing conference to consider stipulations and admissions", refs := [⟨UsLaw.Cfr.T50.«s452.05», "b/1", some 6⟩], quote := "hold a prehearing conference to consider" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "b/1/ii", some 8⟩, rules := [{ kind := .permission, who := "Administrative Law Judge", what := "hold prehearing conference to consider witness limits", refs := [⟨UsLaw.Cfr.T50.«s452.05», "b/1", some 6⟩], quote := "The limitation of the number" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "b/1/iii", some 9⟩, rules := [{ kind := .permission, who := "Administrative Law Judge", what := "hold prehearing conference to consider legal questions", refs := [⟨UsLaw.Cfr.T50.«s452.05», "b/1", some 6⟩], quote := "Questions of law which may bear" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "b/1/iv", some 10⟩, rules := [{ kind := .permission, who := "Administrative Law Judge", what := "hold prehearing conference to consider prehearing motions", refs := [⟨UsLaw.Cfr.T50.«s452.05», "b/1", some 6⟩], quote := "Prehearing motions, including motions" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "b/1/v", some 11⟩, rules := [{ kind := .permission, who := "Administrative Law Judge", what := "hold prehearing conference to consider other disposition matters", refs := [⟨UsLaw.Cfr.T50.«s452.05», "b/1", some 6⟩], quote := "Any other matter which may" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "b/2", some 12⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "issue statement of actions and agreements", cond := ["time permits", "necessary to clarify issues"], quote := "shall issue a statement of the actions" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "c", some 13⟩, rules := [{ kind := .procedure, who := "Secretary", what := "announce hearings and prehearing conferences by Federal Register notice", quote := "announced by a notice in the Federal Register" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "d", some 14⟩, rules := [{ kind := .procedure, who := "Administrative Law Judge", what := "admit relevant material reliable evidence and allow motions objections", refs := [⟨UsLaw.Cfr.T50.«s452.05», "d/i", some 15⟩, ⟨UsLaw.Cfr.T50.«s452.05», "d/ii", some 16⟩, ⟨UsLaw.Cfr.T50.«s452.05», "d/iii", some 17⟩], quote := "Relevant, material, and reliable evidence shall be admitted" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "d/i", some 15⟩, rules := [{ kind := .procedure, who := "parties", what := "make timely objections to evidence and state grounds", quote := "Objections to evidence shall be timely" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "d/ii", some 16⟩, rules := [{ kind := .procedure, who := "examining party", what := "make offer of proof if objection sustained", quote := "may make a specific offer" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "d/iii", some 17⟩, rules := [{ kind := .procedure, who := "parties", what := "state relief sought basis and authority in motions", quote := "Motions and petitions shall state" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "e", some 18⟩, rules := [{ kind := .procedure, who := "exemption applicant", what := "bear burden of going forward with exemption evidence", quote := "has the burden of going forward" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "f", some 19⟩, rules := [{ kind := .effect, who := "hearings and hearing records", what := "be open to the public", quote := "All hearings and all hearing records shall be open" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "g/1", some 21⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "request information and issue subpoenas on Committee's behalf", refs := [⟨UsLaw.Cfr.T50.«s452.05», "g/1", some 21⟩], quote := "authorized to exercise the authority" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "h", some 22⟩, rules := [{ kind := .effect, who := "information collection requirements", what := "exempt from OMB approval under 44 USC 3501", refs := [⟨UsLaw.Cfr.T50.«s452.05», "", none⟩], quote := "do not require approval by the Office" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22] }
-
-noncomputable def c_s452_06 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s452.06»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s452.06», "a", some 0⟩, rules := [{ kind := .definition, who := "Parties", what := "exemption applicant, responsible Federal agency, Service, and intervenors", quote := "The parties shall consist of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.06», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "provide opportunity for intervention in hearing", refs := [⟨UsLaw.Cfr.T50.«s452.06», "b/2", some 3⟩], quote := "shall provide an opportunity for intervention" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.06», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "grant leave to intervene", cond := ["intervenor's participation contributes to fair issue determination"], quote := "shall grant leave to intervene" }] }],
-    worded := [some 0, some 2, some 3] }
-
-noncomputable def c_s452_07 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s452.07»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s452.07», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Administrative Law Judge and technical staff", what := "be supervised by consultation participants", quote := "shall not be responsible for or subject" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.07», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "allow consultation participants to advise in determination", exc := ["as witness or counsel in public proceedings"], quote := "shall not allow an agency employee" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.07», "b", some 3⟩, rules := [{ kind := .effect, who := "hearing and report preparation", what := "subject to 5 USC 557(d) ex parte rules", quote := "The provisions of 5 U.S.C. 557(d) apply" }] }],
-    worded := [some 1, some 2, some 3] }
-
-noncomputable def c_s452_08 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s452.08»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s452.08», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "certify and transmit record to Secretary upon closing", refs := [⟨UsLaw.Cfr.T50.«s452.08», "a", some 0⟩], quote := "shall certify the record and transmit" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.08», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report and record to Committee", when := "within 140 days after threshold determinations", refs := [⟨UsLaw.Cfr.T50.«s452.03», "a", some 0⟩], quote := "submit his report and the record" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s452_09 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s452.09»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s452.09», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "consider applications jointly and prepare joint report", cond := ["expedite or simplify consideration"], quote := "may consider them jointly and prepare" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.09», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretaries of Interior and Commerce", what := "consider applications jointly and prepare joint report", cond := ["expedite or simplify consideration"], quote := "may consider them jointly and prepare" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s453_01 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s453.01»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s453.01», "", none⟩, rules := [{ kind := .purpose, who := "Endangered Species Committee", what := "prescribe exemption examination procedures under ESA section 7(a)(2)", quote := "This part prescribes the procedures" }] }],
-    worded := [none] }
-
-noncomputable def c_s453_02 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s453.02»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s453.02», "", none⟩, rules := [{ kind := .effect, who := "Part 453", what := "use definitions contained in 50 CFR 450.01", refs := [⟨UsLaw.Cfr.T50.«s450.01», "", none⟩], quote := "Definitions applicable to this part" }] }],
-    worded := [none] }
-
-noncomputable def c_s453_03 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s453.03»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s453.03», "a", some 0⟩, rules := [{ kind := .duty, who := "Endangered Species Committee", what := "grant exemption by vote of at least five members", cond := ["determinations in (a)(1) and (a)(2) made"], when := "within 30 days of receiving report", refs := [⟨UsLaw.Cfr.T50.«s453.03», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s453.03», "a/2", some 6⟩], quote := "the Committee shall grant an exemption" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.03», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.03», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "Endangered Species Committee", what := "determine no reasonable and prudent alternatives exist", refs := [⟨UsLaw.Cfr.T50.«s453.03», "a", some 0⟩], quote := "There are no reasonable and prudent" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.03», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "Endangered Species Committee", what := "determine action benefits clearly outweigh alternatives and in public interest", refs := [⟨UsLaw.Cfr.T50.«s453.03», "a", some 0⟩], quote := "The benefits of such action clearly outweigh" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.03», "a/1/iii", some 4⟩, rules := [{ kind := .effect, who := "Endangered Species Committee", what := "determine action is of regional or national significance", refs := [⟨UsLaw.Cfr.T50.«s453.03», "a", some 0⟩], quote := "The action is of regional or national" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.03», "a/1/iv", some 5⟩, rules := [{ kind := .effect, who := "Endangered Species Committee", what := "determine no prohibited commitment of resources was made", refs := [⟨UsLaw.Cfr.T50.«s453.03», "a", some 0⟩], quote := "Neither the Federal agency concerned nor" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.03», "a/2", some 6⟩, rules := [{ kind := .duty, who := "Endangered Species Committee", what := "establish reasonable mitigation and enhancement measures paid by applicant", refs := [⟨UsLaw.Cfr.T50.«s453.03», "a", some 0⟩], quote := "It establishes such reasonable mitigation" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.03», "b", some 7⟩, rules := [{ kind := .duty, who := "Endangered Species Committee", what := "document determinations in written decision, order, and publish", quote := "shall be documented in a written decision" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.03», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.03», "c/1", some 9⟩, rules := [{ kind := .effect, who := "exemption granted by Committee", what := "constitute permanent exemption regardless of biological assessment listing", refs := [⟨UsLaw.Cfr.T50.«s453.03», "c/2", some 10⟩], quote := "Regardless of whether the species was identified" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.03», "c/2", some 10⟩, rules := [{ kind := .effect, who := "exemption granted by Committee", what := "constitute permanent exemption only if biological assessment conducted", exc := ["conditions in (i) and (ii) met"], refs := [⟨UsLaw.Cfr.T50.«s453.03», "c/2/i", some 11⟩, ⟨UsLaw.Cfr.T50.«s453.03», "c/2/ii", some 12⟩], quote := "Only if a biological assessment has been conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.03», "c/2/i", some 11⟩, rules := [{ kind := .effect, who := "Secretary", what := "find exemption would result in extinction of unconsulted species", refs := [⟨UsLaw.Cfr.T50.«s453.03», "c/2", some 10⟩], quote := "The Secretary finds, based on the best" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.03», "c/2/ii", some 12⟩, rules := [{ kind := .duty, who := "exemption holder", what := "refrain from action resulting in extinction", when := "during 60 days following Secretary determination", refs := [⟨UsLaw.Cfr.T50.«s453.03», "c/2", some 10⟩], quote := "the holder of the exemption shall refrain" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.03», "d", some 13⟩, rules := [{ kind := .duty, who := "Endangered Species Committee", what := "grant exemption if Defense Secretary finds national security necessity", quote := "the Committee shall grant the exemption notwithstanding" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s453_04 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s453.04»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s453.04», "a", some 0⟩, rules := [{ kind := .duty, who := "Chairman", what := "publish Federal Register notice inviting written submissions", cond := ["Chairman or four members decide submissions necessary"], quote := "the Chairman shall publish a notice" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.04», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Endangered Species Committee", what := "hold public hearing", cond := ["Chairman or four members decide oral presentations necessary"], refs := [⟨UsLaw.Cfr.T50.«s453.04», "b/2", some 3⟩, ⟨UsLaw.Cfr.T50.«s453.04», "b/3", some 4⟩, ⟨UsLaw.Cfr.T50.«s453.04», "b/4", some 5⟩, ⟨UsLaw.Cfr.T50.«s453.04», "b/5", some 6⟩], quote := "a public hearing shall be held" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.04», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "Committee or designated person", what := "conduct public hearing", refs := [⟨UsLaw.Cfr.T50.«s453.04», "b/1", some 2⟩], quote := "The public hearing shall be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.04», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Chairman", what := "publish notice of public hearing in Federal Register", refs := [⟨UsLaw.Cfr.T50.«s453.04», "b/1", some 2⟩], quote := "publish in the Federal Register a general notice" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.04», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "Endangered Species Committee", what := "conduct public hearing openly and informally admitting relevant information", refs := [⟨UsLaw.Cfr.T50.«s453.04», "b/1", some 2⟩], quote := "open to the public and conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.04», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "Endangered Species Committee", what := "record public hearing verbatim and provide public transcript", refs := [⟨UsLaw.Cfr.T50.«s453.04», "b/1", some 2⟩], quote := "recorded verbatim and a transcript thereof" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s453_05 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s453.05»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s453.05», "a", some 0⟩, rules := [{ kind := .procedure, who := "Endangered Species Committee", what := "meet at call of Chairman or five members", quote := "meet at the call of the Chairman" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.05», "b", some 1⟩, rules := [{ kind := .effect, who := "five members or representatives", what := "constitute quorum for Committee functions", exc := ["function involves vote on final determinations"], quote := "constitute a quorum for the transaction" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.05», "c", some 2⟩, rules := [{ kind := .prohibition, who := "representatives", what := "cast vote on behalf of a Committee member", quote := "In no case shall any representative cast" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.05», "d", some 3⟩, rules := [{ kind := .effect, who := "State-appointed Committee members", what := "collectively have one vote", quote := "shall collectively have one vote" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.05», "e", some 4⟩, rules := [{ kind := .effect, who := "Committee meetings and records", what := "be open to the public", quote := "open to the public" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.05», "f", some 5⟩, rules := [{ kind := .duty, who := "Chairman", what := "publish notice of Committee meetings in Federal Register", quote := "publish a notice of all Committee meetings" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s453_06 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s453.06»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s453.06», "a", some 0⟩, rules := [{ kind := .power, who := "Endangered Species Committee", what := "secure information directly from Federal agencies per Privacy Act", quote := "secure information directly from any Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.06», "b", some 1⟩, rules := [{ kind := .power, who := "Endangered Species Committee", what := "issue subpoenas for witness attendance and document production", quote := "may issue subpoenas for the attendance" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.06», "c", some 2⟩, rules := [{ kind := .power, who := "Endangered Species Committee", what := "issue and amend rules and orders", quote := "issue and amend such rules and orders" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s453.06», "d", some 3⟩, rules := [{ kind := .power, who := "Endangered Species Committee", what := "delegate information and subpoena authority to any member", refs := [⟨UsLaw.Cfr.T50.«s453.06», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s453.06», "b", some 1⟩], quote := "delegate its authority under paragraphs (a)" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s501_1 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s501.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s501.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Marine Mammal Commission", what := "fulfill Privacy Act responsibilities by establishing record procedures", refs := [⟨UsLaw.Usc.T5.«s552a», "f", some 89⟩], quote := "The purpose of these rules is" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.1», "b", some 1⟩, rules := [{ kind := .effect, who := "Part 501 rules", what := "apply to records in systems of records", quote := "These rules apply only to “record”" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.1», "c", some 2⟩, rules := [{ kind := .exemption, who := "FOIA requests", what := "excluded from Part 501 rules", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Nothing in these rules shall be construed" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s501_2 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s501.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s501.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.2», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Act", what := "Privacy Act of 1974, 5 U.S.C. 552a", quote := "Act means the Privacy Act of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.2», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Commission", what := "Marine Mammal Commission", quote := "Commission means the Marine Mammal Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.2», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Director", what := "Executive Director of the Marine Mammal Commission", quote := "Director means the Executive Director" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.2», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Privacy Officer", what := "individual designated by Director to receive requests and assist", quote := "Privacy Officer means an individual designated" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.2», "b", some 5⟩, rules := [{ kind := .effect, who := "other terms", what := "use definitions in 5 U.S.C. 552a(a)", refs := [⟨UsLaw.Usc.T5.«s552a», "a", some 0⟩], quote := "accordance with the definitions contained in section 3" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s501_3 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s501.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s501.3», "", none⟩, rules := [{ kind := .duty, who := "Privacy Officer", what := "acknowledge mailed inquiry", exc := ["response prepared and forwarded within 10 days"], when := "within 10 days of receipt", quote := "Receipt of inquiries submitted by mail will be acknowledged" }] }],
-    worded := [none] }
-
-noncomputable def c_s501_4 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s501.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s501.4», "", none⟩, rules := [{ kind := .duty, who := "Privacy Officer", what := "provide assistance, grant immediate access, and determine proof adequacy", refs := [⟨UsLaw.Cfr.T50.«s501.5», "d", some 8⟩, ⟨UsLaw.Cfr.T50.«s501.6», "", none⟩, ⟨UsLaw.Cfr.T50.«s501.8», "", none⟩], quote := "The Privacy Officer shall determine the adequacy" }] }],
-    worded := [none] }
-
-noncomputable def c_s501_5 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s501.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s501.5», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "be given immediate access to review records and obtain a copy", quote := "shall be given immediate access" },
-        { kind := .duty, who := "individual", what := "sign statement authorizing presence of accompanying person", cond := ["access is granted"], quote := "shall be required to sign" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Privacy Officer", what := "acknowledge mail requests and advise on access", when := "within 10 days from receipt", quote := "will be acknowledged within 10 days" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.5», "c", some 2⟩, rules := [{ kind := .duty, who := "Privacy Officer", what := "give written notice of denial", cond := ["Privacy Officer denies access"], when := "within 30 days after acknowledgement", refs := [⟨UsLaw.Cfr.T50.«s501.5», "c/1", some 3⟩, ⟨UsLaw.Cfr.T50.«s501.5», "c/2", some 4⟩, ⟨UsLaw.Cfr.T50.«s501.5», "c/3", some 5⟩, ⟨UsLaw.Cfr.T50.«s501.5», "c/4", some 6⟩, ⟨UsLaw.Cfr.T50.«s501.5», "c/5", some 7⟩], quote := "notice of denial shall be given" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.5», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "Privacy Officer", what := "include precise record denied in denial notice", refs := [⟨UsLaw.Cfr.T50.«s501.5», "c", some 2⟩], quote := "The precise record to which" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.5», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "Privacy Officer", what := "include reason for denial in denial notice", refs := [⟨UsLaw.Cfr.T50.«s501.5», "c", some 2⟩], quote := "The reason for denial, including" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.5», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "Privacy Officer", what := "include statement that denial may be appealed", refs := [⟨UsLaw.Cfr.T50.«s501.5», "c", some 2⟩], quote := "A statement that the denial" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.5», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "Privacy Officer", what := "include statement of steps to perfect appeal", refs := [⟨UsLaw.Cfr.T50.«s501.5», "c", some 2⟩], quote := "A statement of what steps" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.5», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "Privacy Officer", what := "include statement of right to judicial review", refs := [⟨UsLaw.Usc.T5.«s552a», "g/1", some 96⟩], quote := "A statement that the individual" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.5», "d", some 8⟩, rules := [{ kind := .right, who := "individual", what := "administratively appeal initial denial of request for access", quote := "Administrative appeal of an initial denial" },
-        { kind := .permission, who := "individual", what := "appeal by submitting written request for reconsideration", quote := "An individual may appeal by submitting" },
-        { kind := .duty, who := "Director", what := "send final notice of denial stating grounds", cond := ["access is denied on appeal"], when := "within 30 days", quote := "a final notice of denial shall" },
-        { kind := .effect, who := "denial on appeal", what := "deemed final for judicial review purposes", cond := ["access is denied on appeal"], quote := "denial shall then be deemed final" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s501_6 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s501.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s501.6», "a", some 0⟩, rules := [{ kind := .permission, who := "individual", what := "request correction or amendment of record in writing", quote := "Any individual may request the correction" },
-        { kind := .procedure, who := "individual", what := "verify identity as specified in § 501.4", refs := [⟨UsLaw.Cfr.T50.«s501.4», "", none⟩], quote := "Verification of identity required for such" },
-        { kind := .duty, who := "individual", what := "identify records sought to be amended with specificity", quote := "Records sought to be amended must" },
-        { kind := .permission, who := "individual", what := "obtain assistance by contacting Privacy Officer", quote := "Assistance in identifying a record, and" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.6», "b", some 1⟩, rules := [{ kind := .procedure, who := "individual", what := "include deletions, insertions, and basis in amendment request", refs := [⟨UsLaw.Cfr.T50.«s501.6», "b/1", some 2⟩, ⟨UsLaw.Cfr.T50.«s501.6», "b/2", some 3⟩, ⟨UsLaw.Cfr.T50.«s501.6», "b/3", some 4⟩], quote := "A request should, in addition" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.6», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.6», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.6», "b/3", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s501_7 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s501.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Privacy Officer", what := "review and determine request for amendment", when := "within 10 days of receipt", quote := "each request for amendment or correction" },
-        { kind := .duty, who := "Privacy Officer", what := "acknowledge request when insufficient information provided", when := "within 10 days of receipt", quote := "Requests shall be acknowledged within that" },
-        { kind := .duty, who := "Privacy Officer", what := "grant request or make initial decision to deny", when := "within 10 days of receipt", quote := "request shall be granted, or an" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Privacy Officer", what := "make amendment or correction and advise individual", cond := ["decision is to grant"], when := "within 30 days after decision", quote := "Make the requested amendment or correction" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Privacy Officer", what := "advise individual in writing of initial denial", cond := ["decision is to deny"], when := "within 30 days after decision", refs := [⟨UsLaw.Cfr.T50.«s501.7», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T50.«s501.7», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T50.«s501.7», "b/2/iii", some 6⟩], quote := "Advise the individual in writing that" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "b/2/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "c", some 7⟩, rules := [{ kind := .duty, who := "Privacy Officer", what := "consider eight specified criteria in reviewing request", refs := [⟨UsLaw.Cfr.T50.«s501.7», "c/1", some 8⟩, ⟨UsLaw.Cfr.T50.«s501.7», "c/2", some 9⟩, ⟨UsLaw.Cfr.T50.«s501.7», "c/3", some 10⟩, ⟨UsLaw.Cfr.T50.«s501.7», "c/4", some 11⟩, ⟨UsLaw.Cfr.T50.«s501.7», "c/5", some 12⟩, ⟨UsLaw.Cfr.T50.«s501.7», "c/6", some 13⟩, ⟨UsLaw.Cfr.T50.«s501.7», "c/7", some 14⟩, ⟨UsLaw.Cfr.T50.«s501.7», "c/8", some 15⟩], quote := "Privacy Officer shall consider the following" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "c/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "c/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "c/6", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "c/7", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.7», "c/8", some 15⟩, rules := [{ kind := .duty, who := "Privacy Officer", what := "deny request only if propriety not established", cond := ["amendment permissible under relevant statutes"], quote := "request shall be denied only if" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s501_8 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s501.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s501.8», "a", some 0⟩, rules := [{ kind := .permission, who := "individual", what := "appeal initial denial by submitting specified appeal papers", refs := [⟨UsLaw.Cfr.T50.«s501.8», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s501.8», "a/2", some 2⟩, ⟨UsLaw.Cfr.T50.«s501.8», "a/3", some 3⟩], quote := "initial denial of a request for" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.8», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.8», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.8», "a/3", some 3⟩, rules := [{ kind := .duty, who := "individual", what := "sign appeal papers", quote := "The appeal must be signed by" },
-        { kind := .power, who := "Director", what := "add additional information from other sources to record", quote := "Director may add additional information, from" },
-        { kind := .duty, who := "Director", what := "disclose additional information and afford opportunity to comment", cond := ["additional information added to record"], quote := "additional information added to the record" },
-        { kind := .procedure, who := "individual", what := "submit appeal within 90 days after initial denial", when := "within 90 days after initial denial", quote := "Appeals should be submitted to the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.8», "b", some 4⟩, rules := [{ kind := .duty, who := "Director", what := "issue final determination on appeal based on criteria", when := "within 30 days from completed record", refs := [⟨UsLaw.Cfr.T50.«s501.7», "c/1", some 8⟩], quote := "Director shall issue a final determination" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.8», "c", some 5⟩, rules := [{ kind := .duty, who := "Director", what := "specify amendments and transmit copies of favorable determination", cond := ["appeal resolved favorably"], quote := "final determination shall specify the amendments" },
-        { kind := .duty, who := "Privacy Officer", what := "make amendment or correction and advise individual", cond := ["appeal resolved favorably"], quote := "Privacy Officer shall make the requested" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s501.8», "d", some 6⟩, rules := [{ kind := .duty, who := "Director", what := "state reasons and forward denial notice to individual", cond := ["appeal is denied"], refs := [⟨UsLaw.Usc.T5.«s552a», "g/1", some 96⟩], quote := "final determination shall state, with particularity" },
-        { kind := .duty, who := "Privacy Officer", what := "acknowledge statement and provide copies to users", cond := ["individual submits disagreement statement"], quote := "Receipt of any such statement shall" }] }],
+noncomputable def c_s600_740 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.740»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s600.740», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.740», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Magnuson-Stevens Act remedies", what := "remedy includes issuance of a citation", quote := "Issuance of a citation (a type" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.740», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Magnuson-Stevens Act remedies", what := "remedy includes assessment of civil money penalty", quote := "Assessment by the Administrator of a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.740», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Magnuson-Stevens Act remedies", what := "remedy includes judicial forfeiture action against vessel and catch", quote := "judicial forfeiture action against the vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.740», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "NMFS", what := "enforce vigorously and equitably utilizing best suited remedy", quote := "policy of NMFS to enforce vigorously" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.740», "b", some 5⟩, rules := [{ kind := .power, who := "the Agency", what := "pursue other remedies in lieu of or in addition to original action", quote := "Agency may pursue other remedies either" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.740», "c", some 6⟩, rules := [{ kind := .power, who := "NOAA", what := "impose permit sanctions for prohibited offenses", cond := ["permitted fishing vessel used in violation"], quote := "NOAA may impose permit sanctions" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s501_9 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s501.9»,
+noncomputable def c_s600_745 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.745»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s501.9», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "charge fee for copies requested by individual", amt := "$0.10 per page", quote := "fee of $0.10 shall be" },
-        { kind := .prohibition, who := "Commission", what := "charge fee for copies made at Commission initiative", quote := "No fee shall be charged for" },
-        { kind := .power, who := "Privacy Officer", what := "waive total copying fee", cond := ["total copying fee is $2.00 or less"], amt := "$2.00 or less", quote := "fee of $2.00 or less" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "a", some 0⟩, rules := [{ kind := .purpose, who := "all", what := "nothing in this part inhibits scientific research", quote := "Nothing in this part is intended" },
+        { kind := .duty, who := "Regional Administrator or Director", what := "acknowledge notification by issuing Letter of Acknowledgment", quote := "will acknowledge notification of scientific research" },
+        { kind := .duty, who := "Regional Administrator or Director", what := "inform applicant in writing if activity constitutes fishing", quote := "will inform the applicant as soon" },
+        { kind := .duty, who := "Regional Administrator, Director, or designee", what := "consider specified factors in determining fishing versus research", quote := "shall consider: the merits of the" },
+        { kind := .power, who := "Regional Administrator or Director", what := "recommend research plan revisions or requesting EFP", quote := "may also make recommendations to revise" },
+        { kind := .power, who := "Regional Administrator or Director", what := "designate officials to receive plans and issue letters", quote := "may designate a Science and Research" },
+        { kind := .effect, who := "scientific research plan", what := "acknowledged plan presumed to be scientific research activity", quote := "is presumed to be scientific research" },
+        { kind := .power, who := "authorized officer", what := "overcome presumption by showing non-fit or outside scope", quote := "may overcome this presumption by showing" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b", some 1⟩, rules := [{ kind := .power, who := "Regional Administrator or Director", what := "authorize target or incidental harvest otherwise prohibited", quote := "may authorize, for limited testing, public" },
+        { kind := .prohibition, who := "person", what := "conduct exempted fishing without valid EFP", quote := "may not be conducted unless authorized" },
+        { kind := .duty, who := "person", what := "conduct compensation fishing under an EFP", exc := ["authorized under FMP or scientific permit"], quote := "Compensation fishing must be conducted under" },
+        { kind := .duty, who := "person", what := "conduct non-research conservation engineering fishing under EFP", quote := "must be conducted under an EFP" },
+        { kind := .duty, who := "person", what := "permit data collection landing fish under EFP procedures", quote := "must be permitted under exempted fishing" },
+        { kind := .effect, who := "EFP", what := "exempts vessel only from regulations specified in EFP", quote := "exempts a vessel only from those" },
+        { kind := .power, who := "Regional Administrator or Director", what := "charge fee recovering administrative expenses of issuing EFP", quote := "may charge a fee to recover" },
+        { kind := .duty, who := "applicant", what := "submit application at least 60 days before effective date", quote := "shall submit a completed application package" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/2/i", some 4⟩, rules := [{ kind := .procedure, who := "applicant for an EFP", what := "include date of application in application package", refs := [⟨UsLaw.Cfr.T50.«s600.745», "b", some 1⟩], quote := "The date of the application." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/2/ii", some 5⟩, rules := [{ kind := .procedure, who := "applicant for an EFP", what := "include name, mailing address, and telephone number", refs := [⟨UsLaw.Cfr.T50.«s600.745», "b", some 1⟩], quote := "applicant's name, mailing address, and telephone" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/2/iii", some 6⟩, rules := [{ kind := .procedure, who := "applicant for an EFP", what := "include statement of purposes, goals, and justification", refs := [⟨UsLaw.Cfr.T50.«s600.745», "b", some 1⟩], quote := "statement of the purposes and goals" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "provide vessel documentation for each covered vessel", when := "before operations begin under the EFP", quote := "as soon as the information is" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/2/iv/A", some 8⟩, rules := [{ kind := .procedure, who := "applicant for an EFP", what := "provide USCG documentation, state license, or registration", when := "before operations begin under EFP", refs := [⟨UsLaw.Cfr.T50.«s600.745», "b", some 1⟩], quote := "copy of the USCG documentation, state" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/2/iv/B", some 9⟩, rules := [{ kind := .procedure, who := "applicant for an EFP", what := "provide owner and master contact info if omitted", when := "before operations begin under EFP", refs := [⟨UsLaw.Cfr.T50.«s600.745», "b", some 1⟩], quote := "name, address, and telephone number of" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/2/v", some 10⟩, rules := [{ kind := .procedure, who := "applicant for an EFP", what := "include harvest amounts, disposition, and environmental impacts", refs := [⟨UsLaw.Cfr.T50.«s600.745», "b", some 1⟩], quote := "species (target and incidental) expected to" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/2/vi", some 11⟩, rules := [{ kind := .procedure, who := "applicant for an EFP", what := "include times, places, gear type, size, amount", refs := [⟨UsLaw.Cfr.T50.«s600.745», "b", some 1⟩], quote := "approximate time(s) and place(s) fishing" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/2/vii", some 12⟩, rules := [{ kind := .procedure, who := "applicant for an EFP", what := "include signature of the applicant", refs := [⟨UsLaw.Cfr.T50.«s600.745», "b", some 1⟩], quote := "signature of the applicant." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/2/viii", some 13⟩, rules := [{ kind := .power, who := "Regional Administrator or Director", what := "request additional information necessary to make determinations", quote := "may request from an applicant additional" },
+        { kind := .duty, who := "Regional Administrator or Director", what := "not consider incomplete application or unpaid fee until corrected", quote := "will not be considered until corrected" },
+        { kind := .duty, who := "Regional Administrator or Director", what := "notify applicant and affected Councils if application rejected", quote := "both the applicant and the affected" },
+        { kind := .duty, who := "Regional Administrator or Director", what := "publish notification of receipt in Federal Register", quote := "notification of receipt of the application" },
+        { kind := .duty, who := "Regional Administrator or Director", what := "forward copies of application and specified info to agencies", quote := "will also forward copies of the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/3/i/A", some 16⟩, rules := [{ kind := .procedure, who := "Regional Administrator or Director", what := "forward effect on species and TAC to entities", refs := [⟨UsLaw.Cfr.T50.«s600.745», "b", some 1⟩], quote := "effect of the proposed EFP on" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/3/i/B", some 17⟩, rules := [{ kind := .procedure, who := "Regional Administrator or Director", what := "forward citation of prohibiting regulations to entities", refs := [⟨UsLaw.Cfr.T50.«s600.745», "b", some 1⟩], quote := "citation of the regulation or regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/3/i/C", some 18⟩, rules := [{ kind := .procedure, who := "Regional Administrator or Director", what := "forward relevant biological information and environmental impacts", refs := [⟨UsLaw.Cfr.T50.«s600.745», "b", some 1⟩], quote := "Biological information relevant to the proposal" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/3/ii", some 19⟩, rules := [{ kind := .power, who := "Regional Administrator or Director", what := "consult with Councils concerning permit application", quote := "may consult with the appropriate Council(s)" },
+        { kind := .duty, who := "Council(s) or Regional Administrator or Director", what := "notify applicant of public meeting and offer appearance opportunity", quote := "shall notify the applicant in advance" },
+        { kind := .duty, who := "Regional Administrator or Director", what := "issue EFP or notify applicant in writing of denial", quote := "shall issue the EFP or notify" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/3/iii/A", some 21⟩, rules := [{ kind := .effect, who := "Regional Administrator or Director", what := "constitutes ground for denial of an EFP", quote := "failed to disclose material information required" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/3/iii/B", some 22⟩, rules := [{ kind := .effect, who := "Regional Administrator or Director", what := "constitutes ground for denial of an EFP", quote := "detrimentally affect the well-being of the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/3/iii/C", some 23⟩, rules := [{ kind := .effect, who := "Regional Administrator or Director", what := "constitutes ground for denial of an EFP", exc := ["compensation fishing"], quote := "have economic allocation as its sole" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/3/iii/D", some 24⟩, rules := [{ kind := .effect, who := "Regional Administrator or Director", what := "constitutes ground for denial of an EFP", quote := "inconsistent with the intent of this" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/3/iii/E", some 25⟩, rules := [{ kind := .effect, who := "Regional Administrator or Director", what := "constitutes ground for denial of an EFP", quote := "failed to demonstrate a valid justification" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/3/iii/F", some 26⟩, rules := [{ kind := .effect, who := "Regional Administrator or Director", what := "decision to grant or deny EFP is final agency action", quote := "is the final action of NMFS" },
+        { kind := .power, who := "NMFS", what := "publish Federal Register notice describing permit or denial reasons", quote := "NMFS may publish notification in the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/3/v/G", some 35⟩, rules := [{ kind := .other, who := "NMFS", what := "may include data reporting requirements in EFP", quote := "Data reporting requirements necessary to document" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/3/v/H", some 36⟩, rules := [{ kind := .other, who := "NMFS", what := "may include conditions assuring compliance with EFP", quote := "Other conditions as may be necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/3/v/I", some 37⟩, rules := [{ kind := .duty, who := "permit holder", what := "date and sign permit and retain on board vessel", when := "upon receipt of an EFP", quote := "must date and sign the permit" },
+        { kind := .effect, who := "EFP", what := "not valid until signed by permit holder", quote := "is not valid until signed by" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/4/i", some 39⟩, rules := [{ kind := .duty, who := "permit holder", what := "abide by terms, conditions, restrictions, and regulations", when := "upon signing the permit", quote := "Agrees to abide by all terms" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "b/4/ii", some 40⟩, rules := [{ kind := .effect, who := "EFP", what := "valid for no longer than 1 year", exc := ["otherwise specified in EFP or notice"], quote := "is valid for no longer than" },
+        { kind := .effect, who := "EFP", what := "altered, erased, or mutilated permit is invalid", quote := "Any permit that has been altered" },
+        { kind := .duty, who := "permit holder", what := "carry EFP on board vessel and present for inspection", quote := "must be carried on board the" },
+        { kind := .duty, who := "permit holder", what := "accompany retained fish during ex-vessel activities with EFP copy", quote := "must be accompanied, during any ex-vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "c/1", some 47⟩, rules := [{ kind := .other, who := "NMFS", what := "requests submission of research report or publication copy", quote := "NMFS requests that persons conducting" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "c/2", some 48⟩, rules := [{ kind := .duty, who := "person fishing under EFP", what := "submit catch report no later than 6 months post-activity", quote := "must submit a report of their" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.745», "d", some 49⟩, rules := [{ kind := .power, who := "Regional Administrator or Director", what := "authorize target or incidental harvest for educational purposes", quote := "may authorize, for educational purposes, the" },
+        { kind := .prohibition, who := "person", what := "trade, barter, or sell fish taken under educational authorization", quote := "The trade, barter or sale of" },
+        { kind := .effect, who := "Regional Administrator or Director", what := "decision to grant or deny educational authorization is final action", quote := "is the final action of NMFS" },
+        { kind := .prohibition, who := "person", what := "conduct exempted educational activities without written authorization", quote := "may not be conducted unless authorized" },
+        { kind := .duty, who := "applicant", what := "submit written application at least 15 days before effective date", quote := "shall submit to the appropriate Regional" },
+        { kind := .duty, who := "Regional Administrator or Director", what := "notify applicant in writing of decision within 5 working days", quote := "will be notified in writing of" },
+        { kind := .effect, who := "educational authorization", what := "effective for no longer than 1 year", exc := ["otherwise specified"], quote := "is effective for no longer than" },
+        { kind := .effect, who := "educational authorization", what := "altered, erased, or mutilated authorization is invalid", quote := "Any authorization that has been altered" },
+        { kind := .effect, who := "educational authorization", what := "not transferable or assignable", quote := "are not transferable or assignable" },
+        { kind := .duty, who := "person", what := "carry authorization on board or possess and present on request", quote := "must be carried on board the" },
+        { kind := .duty, who := "person", what := "accompany retained fish with authorization copy during ex-vessel activities", quote := "must be accompanied, during any ex-vessel" },
+        { kind := .exemption, who := "NMFS-sanctioned observer or biological technician", what := "exempt from requirement to obtain an EFP", quote := "are exempt from the requirement to" },
+        { kind := .definition, who := "NMFS-sanctioned observers or biological technicians", what := "includes NMFS employees, observers, and contracted or permitted observer employees", quote := "NMFS-sanctioned observers or biological technicians include" }] }],
+    worded := [some 0, some 1, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 35, some 36, some 37, some 39, some 40, some 47, some 48, some 49] }
 
-noncomputable def c_s510_1 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s510.1»,
+noncomputable def c_s600_746 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.746»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s510.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "prescribe guidelines and controls for advisory committees", quote := "regulations prescribed in this part set" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "a", some 0⟩, rules := [{ kind := .effect, who := "fishing vessel", what := "section applies to specified fishing vessels carrying observers", quote := "This section applies to any" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "b", some 1⟩, rules := [{ kind := .prohibition, who := "observer", what := "observer must not be deployed on inadequate vessel", refs := [⟨UsLaw.Cfr.T50.«s600.746», "c", some 2⟩], quote := "An observer will not be deployed" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "c/1", some 3⟩, rules := [{ kind := .effect, who := "fishing vessel", what := "vessel inadequate if failing observer accommodation regulations", refs := [⟨UsLaw.Cfr.T50.«s600.746», "c", some 2⟩], quote := "Does not comply with the applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "c/2", some 4⟩, rules := [{ kind := .effect, who := "fishing vessel", what := "vessel inadequate if failing safety examination", refs := [⟨UsLaw.Cfr.T50.«s600.746», "c", some 2⟩, ⟨UsLaw.Cfr.T50.«s600.746», "g", some 19⟩], quote := "Has not passed a USCG Commercial" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "d", some 5⟩, rules := [{ kind := .duty, who := "fishing vessel", what := "must display or show proof of valid safety decal", refs := [⟨UsLaw.Cfr.T50.«s600.746», "c/2", some 4⟩], quote := "must display or show proof" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "d/1", some 6⟩, rules := [{ kind := .permission, who := "NMFS, observer, observer provider", what := "may accept associated documentation as proof of safety decal", refs := [⟨UsLaw.Cfr.T50.«s600.746», "d", some 5⟩, ⟨UsLaw.Cfr.T50.«s600.746», "d/1/i", some 7⟩, ⟨UsLaw.Cfr.T50.«s600.746», "d/1/ii", some 8⟩, ⟨UsLaw.Cfr.T50.«s600.746», "d/1/iii", some 9⟩], quote := "may accept the following associated documentation" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "d/1/i", some 7⟩, rules := [{ kind := .effect, who := "certificate of compliance", what := "counts as acceptable associated documentation", refs := [⟨UsLaw.Cfr.T50.«s600.746», "d/1", some 6⟩], quote := "A certificate of compliance issued" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "d/1/ii", some 8⟩, rules := [{ kind := .effect, who := "certificate of inspection", what := "counts as acceptable associated documentation", refs := [⟨UsLaw.Cfr.T50.«s600.746», "d/1", some 6⟩], quote := "A certificate of inspection pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "d/1/iii", some 9⟩, rules := [{ kind := .effect, who := "dockside examination report form", what := "counts as acceptable associated documentation", refs := [⟨UsLaw.Cfr.T50.«s600.746», "d/1", some 6⟩, ⟨UsLaw.Cfr.T50.«s600.746», "d/1/i", some 7⟩, ⟨UsLaw.Cfr.T50.«s600.746», "d/1/ii", some 8⟩], quote := "dockside examination report form indicating" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "e", some 10⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "must provide safety information and allow visual examination", quote := "must provide correct information concerning" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "f", some 11⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "must accompany observer in walk-through and safety check", refs := [⟨UsLaw.Cfr.T50.«s600.746», "f/1", some 12⟩, ⟨UsLaw.Cfr.T50.«s600.746», "f/2", some 13⟩, ⟨UsLaw.Cfr.T50.«s600.746», "f/3", some 14⟩, ⟨UsLaw.Cfr.T50.«s600.746», "f/4", some 15⟩, ⟨UsLaw.Cfr.T50.«s600.746», "f/5", some 16⟩, ⟨UsLaw.Cfr.T50.«s600.746», "f/6", some 17⟩, ⟨UsLaw.Cfr.T50.«s600.746», "f/7", some 18⟩], quote := "must accompany the observer in" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "f/1", some 12⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "must check personal flotation devices and immersion suits", refs := [⟨UsLaw.Cfr.T50.«s600.746», "f", some 11⟩], quote := "Personal flotation devices/ immersion suits" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "f/2", some 13⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "must check ring buoys", refs := [⟨UsLaw.Cfr.T50.«s600.746», "f", some 11⟩], quote := "Ring buoys" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "f/3", some 14⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "must check distress signals", refs := [⟨UsLaw.Cfr.T50.«s600.746», "f", some 11⟩], quote := "Distress signals" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "f/4", some 15⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "must check fire extinguishing equipment", refs := [⟨UsLaw.Cfr.T50.«s600.746», "f", some 11⟩], quote := "Fire extinguishing equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "f/5", some 16⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "must check EPIRB registered to documented homeport", refs := [⟨UsLaw.Cfr.T50.«s600.746», "f", some 11⟩], quote := "Emergency position indicating radio beacon" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "f/6", some 17⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "must check survival craft capacity for all persons", refs := [⟨UsLaw.Cfr.T50.«s600.746», "f", some 11⟩], quote := "Survival craft, when required" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "f/7", some 18⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "must check other fishery-area and vessel specific items", refs := [⟨UsLaw.Cfr.T50.«s600.746», "f", some 11⟩], quote := "Other fishery-area and vessel specific" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "g", some 19⟩, rules := [{ kind := .effect, who := "fishing vessel", what := "vessel adequate if passing alternative safety equipment examination", cond := ["under 26 ft", "remote location", "USCG cannot provide exam"], amt := "$0", refs := [⟨UsLaw.Cfr.T50.«s600.746», "c/2", some 4⟩], quote := "the vessel will be adequate" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "h", some 20⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "must comply with section requirements upon notification", when := "from notification through disembarkation", quote := "required to comply with the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "h/i", some 21⟩, rules := [{ kind := .prohibition, who := "fishing vessel", what := "vessel inadequate for observer deployment must not fish", refs := [⟨UsLaw.Cfr.T50.«s600.746», "c", some 2⟩], quote := "is prohibited from fishing without" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
-noncomputable def c_s510_2 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s510.2»,
+noncomputable def c_s600_747 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.747»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s510.2», "", none⟩, rules := [{ kind := .effect, who := "regulations", what := "apply to advisory committees reporting to agency", quote := "regulations shall apply to the operation" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "a", some 0⟩, rules := [{ kind := .purpose, who := "Secretary", what := "prepares list of fisheries and authorized gear", refs := [⟨UsLaw.Cfr.T50.«s600.747», "b", some 1⟩, ⟨UsLaw.Cfr.T50.«s600.747», "c", some 7⟩, ⟨UsLaw.Cfr.T50.«s600.725», "v", some 23⟩], quote := "requires the Secretary to prepare" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Council, Director", what := "compare gear or fishery to authorized list and definitions", refs := [⟨UsLaw.Cfr.T50.«s600.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s600.725», "v", some 23⟩], quote := "initial step in the determination" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "b/2", some 3⟩, rules := [{ kind := .effect, who := "gear", what := "allowable gear does not require notification before use", refs := [⟨UsLaw.Cfr.T50.«s600.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s600.725», "v", some 23⟩], quote := "gear is not considered different" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "b/3", some 4⟩, rules := [{ kind := .duty, who := "person, vessel", what := "must notify Council or Secretary 90 days before use", refs := [⟨UsLaw.Cfr.T50.«s600.747», "b/2", some 3⟩, ⟨UsLaw.Cfr.T50.«s600.747», "c", some 7⟩], quote := "requires Council or Secretarial notification" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "b/4", some 5⟩, rules := [{ kind := .effect, who := "fishery", what := "allowable fishery does not require notification before occurrence", refs := [⟨UsLaw.Cfr.T50.«s600.725», "v", some 23⟩], quote := "fishery is not considered different" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "b/5", some 6⟩, rules := [{ kind := .duty, who := "person, vessel", what := "must provide notification 90 days before fishery can occur", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c", some 7⟩, ⟨UsLaw.Cfr.T50.«s600.725», "v", some 23⟩], quote := "requires notification as described in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/1", some 8⟩, rules := [{ kind := .prohibition, who := "person, vessel", what := "must not use unapproved gear or fishery without 90-day notice", when := "after July 26, 1999", refs := [⟨UsLaw.Cfr.T50.«s600.725», "v", some 23⟩], quote := "no person or vessel may employ" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/2/i", some 10⟩, rules := [{ kind := .effect, who := "return receipt", what := "return receipt date establishes beginning of 90-day period", exc := ["required information in notification is incomplete"], quote := "establishes the beginning of the 90-day" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii/A", some 12⟩, rules := [{ kind := .duty, who := "person submitting notification", what := "must include submitter name, address, and telephone number", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii", some 11⟩], quote := "Name, address, and telephone number" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii/B", some 13⟩, rules := [{ kind := .duty, who := "person submitting notification", what := "must include description of gear", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii", some 11⟩], quote := "Description of the gear." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii/C", some 14⟩, rules := [{ kind := .duty, who := "person submitting notification", what := "must include fishery or fisheries used in", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii", some 11⟩], quote := "The fishery or fisheries in which" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii/D", some 15⟩, rules := [{ kind := .duty, who := "person submitting notification", what := "must include gear diagram, photograph, specifications, and dimensions", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii", some 11⟩], quote := "A diagram and/or photograph" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii/E", some 16⟩, rules := [{ kind := .duty, who := "person submitting notification", what := "must include seasons gear will be fished", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii", some 11⟩], quote := "The season(s) in which the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii/F", some 17⟩, rules := [{ kind := .duty, who := "person submitting notification", what := "must include areas gear will be fished", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii", some 11⟩], quote := "The area(s) in which the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii/G", some 18⟩, rules := [{ kind := .duty, who := "person submitting notification", what := "must include anticipated bycatch species associated with gear", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii", some 11⟩], quote := "The anticipated bycatch species associated" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii/H", some 19⟩, rules := [{ kind := .duty, who := "person submitting notification", what := "must include how gear will be deployed and fished", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c/2/ii", some 11⟩], quote := "How the gear will be deployed" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/2/iii", some 20⟩, rules := [{ kind := .effect, who := "notification", what := "period delayed until accurate and complete information is received", quote := "90-day notification period will not begin" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/3", some 21⟩, rules := [{ kind := .procedure, who := "Council, Regional Administrator, NMFS", what := "review notice and take actions for non-HMS fisheries", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c/3/i/B/1", some 25⟩, ⟨UsLaw.Cfr.T50.«s600.747», "c/3/i/B/2", some 26⟩, ⟨UsLaw.Cfr.T50.«s600.747», "c/3/i/B/3", some 27⟩], quote := "Upon signing a return receipt of" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/3/i/B/1", some 25⟩, rules := [{ kind := .duty, who := "Council", what := "recommend to RA that list be amended", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c/3", some 21⟩], quote := "Recommend to the RA that the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/3/i/B/2", some 26⟩, rules := [{ kind := .duty, who := "Council", what := "provide rationale and supporting analysis for proposed amendment", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c/3", some 21⟩], quote := "Provide rationale and supporting analysis" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/3/i/B/3", some 27⟩, rules := [{ kind := .duty, who := "Council", what := "provide draft proposed rule notifying public and requesting comment", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c/3", some 21⟩], quote := "Provide a draft proposed rule for" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/3/ii/A", some 31⟩, rules := [{ kind := .procedure, who := "NMFS", what := "immediately begin consideration of HMS unlisted fishery notice", quote := "NMFS will immediately begin consideration" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/3/ii/B", some 32⟩, rules := [{ kind := .power, who := "NMFS", what := "determine compromise and publish proposed rule for HMS amendment", quote := "NMFS will make a determination whether" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/3/ii/C", some 33⟩, rules := [{ kind := .duty, who := "NMFS", what := "notify HMS applicant of negative determination or approve/disapprove list", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c/4/i", some 35⟩, ⟨UsLaw.Cfr.T50.«s600.747», "c/4/ii", some 36⟩], quote := "notify the applicant of the negative" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/4/i", some 35⟩, rules := [{ kind := .duty, who := "NMFS", what := "publish final rule in Federal Register and notify applicant", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c/3/ii/C", some 33⟩], quote := "NMFS will publish a final rule" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.747», "c/4/ii", some 36⟩, rules := [{ kind := .duty, who := "NMFS", what := "withdraw proposed rule, notify applicant, and issue regulations", refs := [⟨UsLaw.Cfr.T50.«s600.747», "c/3/ii/C", some 33⟩], quote := "NMFS will withdraw the proposed rule" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 25, some 26, some 27, some 31, some 32, some 33, some 35, some 36] }
 
-noncomputable def c_s510_3 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s510.3»,
+noncomputable def c_s600_748 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.748»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s510.3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s510.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Act", what := "Federal Advisory Committee Act", quote := "term Act means the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s510.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Chairperson", what := "person selected to chair advisory committee", quote := "term Chairperson means each person selected" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s510.3», "c", some 2⟩, rules := [{ kind := .definition, who := "Commission", what := "Marine Mammal Commission", refs := [⟨UsLaw.Usc.T16.«s1401», "a", some 0⟩], quote := "term Commission means the Marine" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s510.3», "d", some 3⟩, rules := [{ kind := .definition, who := "committee", what := "advisory committee reporting to Commission", quote := "term committee means any advisory committee" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s510.3», "e", some 4⟩, rules := [{ kind := .definition, who := "Designee", what := "agency official designated by Commission Chairman", quote := "term Designee means the agency official" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T50.«s600.748», "a", some 0⟩, rules := [{ kind := .duty, who := "NMFS", what := "reference and ensure compliance with minimum observer insurance standards", quote := "NMFS must reference and ensure compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.748», "b/1", some 2⟩, rules := [{ kind := .duty, who := "observer provider", what := "maintain marine general liability insurance of $1 million", amt := "$1000000", refs := [⟨UsLaw.Cfr.T50.«s600.748», "d", some 8⟩], quote := "Marine General Liability ($1 million any" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.748», "b/2", some 3⟩, rules := [{ kind := .duty, who := "observer provider", what := "maintain marine employers liability insurance of $1 million", amt := "$1000000", refs := [⟨UsLaw.Cfr.T50.«s600.748», "d", some 8⟩], quote := "Marine Employers Liability ($1 million any" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.748», "b/3", some 4⟩, rules := [{ kind := .duty, who := "observer provider", what := "maintain state workers compensation insurance as required", quote := "State workers' compensation as required" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.748», "b/4", some 5⟩, rules := [{ kind := .duty, who := "observer provider", what := "maintain US Longshore and Harbor Workers Act coverage", cond := ["required by respective state"], quote := "Longshore and Harbor Workers' Act coverage" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.748», "b/5", some 6⟩, rules := [{ kind := .duty, who := "observer provider", what := "maintain excess or umbrella coverage of $2 million", amt := "$2000000", quote := "Excess or umbrella coverage ($2 million" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.748», "c", some 7⟩, rules := [{ kind := .effect, who := "insurance policy", what := "coverage must extend to injury, liability, and accidental death", quote := "Coverage must extend to injury, liability" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.748», "d", some 8⟩, rules := [{ kind := .permission, who := "observer provider", what := "adjust marine liability amounts if combined coverage is $2 million", amt := "$2000000", refs := [⟨UsLaw.Cfr.T50.«s600.748», "b/1", some 2⟩, ⟨UsLaw.Cfr.T50.«s600.748», "b/2", some 3⟩], quote := "combined coverage for these policies is" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s510_4 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s510.4»,
+noncomputable def c_s600_750 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.750»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s510.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "committee", what := "hold meeting without advance approval of Designee", quote := "No committee shall hold any meeting" },
-        { kind := .duty, who := "committee", what := "state oral approval in published public notice", cond := ["approval is given orally"], refs := [⟨UsLaw.Cfr.T50.«s510.5», "", none⟩], quote := "approval has been given shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s510.4», "b", some 1⟩, rules := [{ kind := .duty, who := "committee", what := "submit agenda to Designee in advance", quote := "An agenda shall be submitted to" },
-        { kind := .duty, who := "committee", what := "conduct meeting in accordance with approved agenda", quote := "meeting shall be conducted in accordance" },
-        { kind := .duty, who := "committee", what := "list matters and indicate closed parts in agenda", refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "agenda shall list all matters to" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s600.750», "", none⟩, rules := [{ kind := .definition, who := "Consensus", what := "unanimous concurrence among members on Fishery Negotiation Panel", exc := ["1", "2"], quote := "Consensus means unanimous concurrence among" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.750», "1", some 0⟩, rules := [{ kind := .definition, who := "Consensus", what := "general but not unanimous concurrence if Panel so agrees", refs := [⟨UsLaw.Cfr.T50.«s600.750», "", none⟩], quote := "Agrees to define such term to" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.750», "2", some 1⟩, rules := [{ kind := .definition, who := "Consensus", what := "another specified definition agreed upon by Panel", refs := [⟨UsLaw.Cfr.T50.«s600.750», "", none⟩], quote := "agrees upon another specified definition" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s600_751 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.751»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s600.751», "", none⟩, rules := [{ kind := .power, who := "Council, NMFS", what := "establish FNP to assist developing conservation and management measures", refs := [⟨UsLaw.Cfr.T50.«s600.751», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s600.751», "b", some 1⟩, ⟨UsLaw.Cfr.T50.«s600.751», "c", some 2⟩, ⟨UsLaw.Cfr.T50.«s600.751», "d", some 5⟩, ⟨UsLaw.Cfr.T50.«s600.751», "e", some 6⟩, ⟨UsLaw.Cfr.T50.«s600.751», "f", some 7⟩, ⟨UsLaw.Cfr.T50.«s600.751», "g", some 8⟩, ⟨UsLaw.Cfr.T50.«s600.751», "h", some 9⟩], quote := "may establish an FNP to assist" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.751», "a", some 0⟩, rules := [{ kind := .duty, who := "Council, NMFS", what := "consider whether specific conservation and management measures are needed", refs := [⟨UsLaw.Cfr.T50.«s600.751», "", none⟩], quote := "There is a need for specific" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.751», "b", some 1⟩, rules := [{ kind := .duty, who := "Council, NMFS", what := "consider whether limited identifiable interests will be significantly affected", refs := [⟨UsLaw.Cfr.T50.«s600.751», "", none⟩], quote := "There are a limited number of" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.751», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.751», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Council, NMFS", what := "consider whether balanced FNP can represent identified interests", refs := [⟨UsLaw.Cfr.T50.«s600.751», "", none⟩, ⟨UsLaw.Cfr.T50.«s600.751», "b", some 1⟩, ⟨UsLaw.Cfr.T50.«s600.751», "c", some 2⟩], quote := "Can adequately represent the interests" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.751», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Council, NMFS", what := "consider whether FNP members will negotiate in good faith", refs := [⟨UsLaw.Cfr.T50.«s600.751», "", none⟩, ⟨UsLaw.Cfr.T50.«s600.751», "c", some 2⟩], quote := "Are willing to negotiate in good" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.751», "d", some 5⟩, rules := [{ kind := .duty, who := "Council, NMFS", what := "consider whether FNP consensus likely within 1 year", refs := [⟨UsLaw.Cfr.T50.«s600.751», "", none⟩], quote := "reach a consensus on a report" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.751», "e", some 6⟩, rules := [{ kind := .duty, who := "Council, NMFS", what := "consider whether FNP will avoid unreasonably delaying rulemaking", refs := [⟨UsLaw.Cfr.T50.«s600.751», "", none⟩], quote := "will not unreasonably delay Council or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.751», "f", some 7⟩, rules := [{ kind := .duty, who := "Council, NMFS", what := "consider whether FNP establishment and operation costs are reasonable", refs := [⟨UsLaw.Cfr.T50.«s600.751», "", none⟩], quote := "The costs of establishment and operation" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.751», "g", some 8⟩, rules := [{ kind := .duty, who := "Council, NMFS", what := "consider adequate resources and willingness to commit resources", refs := [⟨UsLaw.Cfr.T50.«s600.751», "", none⟩], quote := "adequate resources and is willing to" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.751», "h", some 9⟩, rules := [{ kind := .duty, who := "Council, NMFS", what := "consider whether use of FNP is in public interest", refs := [⟨UsLaw.Cfr.T50.«s600.751», "", none⟩], quote := "The use of an FNP is" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s600_752 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.752»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s600.752», "a", some 0⟩, rules := [{ kind := .power, who := "Council, NMFS", what := "use trained convener to conduct discussions and identify interests", refs := [⟨UsLaw.Cfr.T50.«s600.752», "b", some 1⟩], quote := "may use the services of a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.752», "b", some 1⟩, rules := [{ kind := .duty, who := "convener", what := "report findings, make recommendations, and ascertain willing representatives", refs := [⟨UsLaw.Cfr.T50.«s600.752», "a", some 0⟩], quote := "convener shall report findings under" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.752», "c", some 2⟩, rules := [{ kind := .power, who := "Council, NMFS", what := "nominate facilitator for negotiations subject to FNP consensus approval", refs := [⟨UsLaw.Cfr.T50.«s600.752», "a", some 0⟩], quote := "may nominate a person trained in" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.752», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.752», "d/1", some 4⟩, rules := [{ kind := .duty, who := "facilitator", what := "chair meetings of FNP in impartial manner", refs := [⟨UsLaw.Cfr.T50.«s600.752», "d", some 3⟩], quote := "Chair the meetings of the FNP" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.752», "d/2", some 5⟩, rules := [{ kind := .duty, who := "facilitator", what := "impartially assist FNP members in discussions and negotiations", refs := [⟨UsLaw.Cfr.T50.«s600.752», "d", some 3⟩], quote := "Impartially assist the members of the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.752», "d/3", some 6⟩, rules := [{ kind := .duty, who := "facilitator", what := "manage keeping minutes and records under FACA", refs := [⟨UsLaw.Cfr.T50.«s600.752», "d", some 3⟩], quote := "Manage the keeping of minutes and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s600_753 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.753»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s600.753», "a", some 0⟩, rules := [{ kind := .duty, who := "NMFS", what := "publish document of intent to establish FNP in Federal Register", refs := [⟨UsLaw.Cfr.T50.«s600.753», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s600.753», "a/2", some 2⟩, ⟨UsLaw.Cfr.T50.«s600.753», "a/3", some 3⟩, ⟨UsLaw.Cfr.T50.«s600.753», "a/4", some 4⟩, ⟨UsLaw.Cfr.T50.«s600.753», "a/5", some 5⟩, ⟨UsLaw.Cfr.T50.«s600.753», "a/6", some 6⟩, ⟨UsLaw.Cfr.T50.«s600.753», "a/7", some 7⟩, ⟨UsLaw.Cfr.T50.«s600.753», "a/8", some 8⟩], quote := "NMFS shall publish in the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.753», "a/1", some 1⟩, rules := [{ kind := .duty, who := "NMFS", what := "include announcement of intent to establish FNP", refs := [⟨UsLaw.Cfr.T50.«s600.753», "a", some 0⟩], quote := "An announcement that the Council or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.753», "a/2", some 2⟩, rules := [{ kind := .duty, who := "NMFS", what := "include description of subject, scope, and issues", refs := [⟨UsLaw.Cfr.T50.«s600.753», "a", some 0⟩], quote := "A description of the subject and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.753», "a/3", some 3⟩, rules := [{ kind := .duty, who := "NMFS", what := "include list of interests likely to be significantly affected", refs := [⟨UsLaw.Cfr.T50.«s600.753», "a", some 0⟩], quote := "A list of the interests that" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.753», "a/4", some 4⟩, rules := [{ kind := .duty, who := "NMFS", what := "include proposed representatives of interests, Council, and NMFS", refs := [⟨UsLaw.Cfr.T50.«s600.753», "a", some 0⟩], quote := "A list of the persons proposed" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.753», "a/5", some 5⟩, rules := [{ kind := .duty, who := "NMFS", what := "include proposed agenda and schedule for completing work", refs := [⟨UsLaw.Cfr.T50.«s600.753», "a", some 0⟩], quote := "A proposed agenda and schedule for" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.753», "a/6", some 6⟩, rules := [{ kind := .duty, who := "NMFS", what := "include description of administrative and technical support provided", refs := [⟨UsLaw.Cfr.T50.«s600.753», "a", some 0⟩], quote := "A description of administrative support for" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.753», "a/7", some 7⟩, rules := [{ kind := .duty, who := "NMFS", what := "include solicitation for comments on proposal and membership", refs := [⟨UsLaw.Cfr.T50.«s600.753», "a", some 0⟩], quote := "A solicitation for comments on the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.753», "a/8", some 8⟩, rules := [{ kind := .duty, who := "NMFS", what := "include explanation of application and nomination process", refs := [⟨UsLaw.Cfr.T50.«s600.753», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s600.753», "b", some 9⟩], quote := "An explanation of how a person" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.753», "b", some 9⟩, rules := [{ kind := .right, who := "person", what := "apply or nominate person for membership on FNP", refs := [⟨UsLaw.Cfr.T50.«s600.753», "a/4", some 4⟩, ⟨UsLaw.Cfr.T50.«s600.753», "b/1", some 10⟩, ⟨UsLaw.Cfr.T50.«s600.753», "b/2", some 11⟩, ⟨UsLaw.Cfr.T50.«s600.753», "b/3", some 12⟩, ⟨UsLaw.Cfr.T50.«s600.753», "b/4", some 13⟩], quote := "may apply for, or nominate another" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.753», "b/1", some 10⟩, rules := [{ kind := .duty, who := "applicant or nominator", what := "include name and description of represented interests", refs := [⟨UsLaw.Cfr.T50.«s600.753», "b", some 9⟩], quote := "The name of the applicant or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.753», "b/2", some 11⟩, rules := [{ kind := .duty, who := "applicant or nominator", what := "include evidence of authorization to represent related parties", refs := [⟨UsLaw.Cfr.T50.«s600.753», "b", some 9⟩], quote := "Evidence that the applicant or nominee" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.753», "b/3", some 12⟩, rules := [{ kind := .duty, who := "applicant or nominator", what := "include written commitment to actively participate in good faith", refs := [⟨UsLaw.Cfr.T50.«s600.753», "b", some 9⟩], quote := "A written commitment that the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.753», "b/4", some 13⟩, rules := [{ kind := .duty, who := "applicant or nominator", what := "include reasons specified persons do not adequately represent interests", refs := [⟨UsLaw.Cfr.T50.«s600.753», "a/4", some 4⟩, ⟨UsLaw.Cfr.T50.«s600.753», "b", some 9⟩], quote := "The reasons that the persons specified" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.753», "c", some 14⟩, rules := [{ kind := .duty, who := "Council, NMFS", what := "provide at least 30 calendar days for comments", quote := "provide at least 30 calendar days" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s600_754 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.754»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s600.754», "a", some 0⟩, rules := [{ kind := .power, who := "Council, NMFS", what := "establish FNP after considering public comments and applications", refs := [⟨UsLaw.Cfr.T50.«s600.753», "", none⟩], quote := "may establish an FNP." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.754», "b", some 1⟩, rules := [{ kind := .duty, who := "Council, NMFS", what := "promptly publish notice of non-establishment and notify applicants", refs := [⟨UsLaw.Cfr.T50.«s600.753», "", none⟩], quote := "shall promptly publish notification of such" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s510_5 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s510.5»,
+noncomputable def c_s600_755 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.755»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s510.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "publish meeting notice in Federal Register", exc := ["emergency situations"], when := "at least 15 days before meeting", quote := "Notice of each committee meeting shall" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s510.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "include time, place, agenda, and closure reasons", refs := [⟨UsLaw.Cfr.T50.«s510.7», "", none⟩], quote := "notice shall state the time, place" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s600.755», "a/1", some 1⟩, rules := [{ kind := .power, who := "Council", what := "establish an FNP", quote := "A Council may establish an FNP" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.755», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.755», "a/2/i", some 3⟩, rules := [{ kind := .power, who := "NMFS", what := "establish an FNP for rebuilding overfished fisheries", quote := "NMFS may establish an FNP" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.755», "a/2/ii", some 4⟩, rules := [{ kind := .power, who := "NMFS", what := "establish an FNP for highly migratory species", refs := [⟨UsLaw.Usc.T16.«s1854», "g", some 67⟩], quote := "NMFS may establish an FNP" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.755», "a/2/iii", some 5⟩, rules := [{ kind := .power, who := "NMFS", what := "establish an FNP for any fishery", cond := ["approved by appropriate Council"], quote := "Any fishery with the approval" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.755», "b", some 6⟩, rules := [{ kind := .duty, who := "Council or NMFS", what := "comply with FACA regarding FNP", quote := "shall comply with the FACA" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.755», "c", some 7⟩, rules := [{ kind := .duty, who := "interest", what := "be adequately represented on FNP", quote := "each interest must be adequately represented" },
+        { kind := .purpose, who := "Council or NMFS", what := "reflect proper balance and mix of interests", quote := "group that as a whole reflects" },
+        { kind := .duty, who := "FNP representative", what := "agree in writing to negotiate in good faith", quote := "Representatives must agree, in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.755», "d", some 8⟩, rules := [{ kind := .duty, who := "Council or NMFS", what := "limit FNP membership to at most 25", exc := ["greater number necessary for functioning or balance"], amt := "25 members", quote := "shall limit membership on an FNP" },
+        { kind := .duty, who := "FNP", what := "include at least one Council and one NMFS representative", amt := "1 person", quote := "Each FNP shall include at least" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s600_756 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.756»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s600.756», "a", some 0⟩, rules := [{ kind := .duty, who := "FNP", what := "consider proposed issue and attempt consensus report", quote := "Each FNP shall consider the issue" },
+        { kind := .power, who := "FNP", what := "adopt procedures for operation", quote := "An FNP may adopt procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.756», "b", some 1⟩, rules := [{ kind := .right, who := "Council or NMFS representative", what := "participate with same rights and responsibilities as members", quote := "shall participate in the deliberations" },
+        { kind := .power, who := "Council or NMFS representative", what := "fully represent Council or NMFS in discussions and negotiations", quote := "shall be authorized to fully represent" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s510_6 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s510.6»,
+noncomputable def c_s600_757 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.757»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s510.6», "a", some 0⟩, rules := [{ kind := .duty, who := "committee", what := "hold open meetings at reasonable time and accessible place", quote := "All committee meetings, or portions of" },
-        { kind := .duty, who := "committee", what := "select meeting room accommodating public reasonably expected", quote := "meeting room shall be selected which" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s510.6», "b", some 1⟩, rules := [{ kind := .permission, who := "member of the public", what := "file written statement with committee", quote := "member of the public shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s510.6», "c", some 2⟩, rules := [{ kind := .permission, who := "interested persons", what := "speak to agenda items during open meeting", quote := "Opportunities will ordinarily be afforded to" },
-        { kind := .power, who := "committee", what := "require interested persons to serve reasonable notice", quote := "Interested persons may be required to" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s510_7 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s510.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s510.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Chairperson", what := "notify Designee in writing of meeting closure request", when := "at least 30 days before meeting", refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "Chairperson shall notify the Designee at" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s510.7», "b", some 1⟩, rules := [{ kind := .duty, who := "Designee", what := "grant request in writing stating closure reasons", cond := ["request is warranted and consistent with Act"], quote := "request shall be granted" },
-        { kind := .duty, who := "Designee", what := "make closure determination available to public upon request", quote := "Copies of the determination shall be" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s510_8 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s510.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s510.8», "", none⟩, rules := [{ kind := .duty, who := "committee", what := "keep detailed minutes of each committee meeting portion", quote := "Detailed minutes shall be kept of" },
-        { kind := .duty, who := "Chairperson", what := "certify to accuracy of minutes", quote := "Chairperson shall certify to the accuracy" }] }],
-    worded := [none] }
-
-noncomputable def c_s510_9 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s510.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s510.9», "a", some 0⟩, rules := [{ kind := .effect, who := "compensation", what := "fixed under 16 U.S.C. 1401(e), 1403(b), and 1406", scope := "Committee of Scientific Advisors on Marine Mammals", refs := [⟨UsLaw.Usc.T16.«s1401», "e", some 6⟩, ⟨UsLaw.Usc.T16.«s1403», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s1406», "", none⟩], quote := "Compensation of members and staff of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s510.9», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "fix compensation under OMB guidelines pursuant to section 7(d)", scope := "advisory committees other than Scientific Advisors", quote := "Compensation for members and staff of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s520_1 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s520.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s520.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "implement Freedom of Information Act and establish procedures", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "regulations implement the provisions of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s520_2 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s520.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "a", some 0⟩, rules := [{ kind := .effect, who := "regulations", what := "apply to described Commission opinions, orders, policies, records", exc := ["material is exempt under paragraph (b)"], refs := [⟨UsLaw.Cfr.T50.«s520.2», "b", some 1⟩], quote := "regulations shall apply to all final" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Commission", what := "grant requests for inspection and copies of exempt materials", refs := [⟨UsLaw.Cfr.T50.«s520.2», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T50.«s520.2», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T50.«s520.2», "b/2", some 5⟩, ⟨UsLaw.Cfr.T50.«s520.2», "b/3", some 6⟩, ⟨UsLaw.Cfr.T50.«s520.2», "b/4", some 7⟩, ⟨UsLaw.Cfr.T50.«s520.2», "b/5", some 8⟩, ⟨UsLaw.Cfr.T50.«s520.2», "b/6", some 9⟩, ⟨UsLaw.Cfr.T50.«s520.2», "b/7", some 10⟩, ⟨UsLaw.Cfr.T50.«s520.2», "b/8", some 17⟩, ⟨UsLaw.Cfr.T50.«s520.2», "b/9", some 18⟩], quote := "Requests for inspection and copies shall" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/7", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/7/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/7/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/7/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/7/iv", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/7/v", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/7/vi", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/8", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.2», "b/9", some 18⟩, rules := [] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s520_3 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s520.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s520.3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Commission", what := "Marine Mammal Commission", quote := "term Commission means the Marine" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Director", what := "Executive Director of Marine Mammal Commission", quote := "term Director means the Executive Director" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.3», "c", some 2⟩, rules := [{ kind := .definition, who := "exempt materials", what := "materials described in § 520.2(b)", refs := [⟨UsLaw.Cfr.T50.«s520.2», "b", some 1⟩], quote := "term exempt materials means those" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.3», "d", some 3⟩, rules := [{ kind := .definition, who := "non-exempt materials", what := "materials described in § 520.2(a) not in § 520.2(b)", refs := [⟨UsLaw.Cfr.T50.«s520.2», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s520.2», "b", some 1⟩], quote := "term non-exempt materials refers to" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.3», "e", some 4⟩, rules := [{ kind := .definition, who := "General Counsel", what := "General Counsel of Marine Mammal Commission", quote := "term General Counsel means the General" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s520_4 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s520.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s520.4», "a", some 0⟩, rules := [{ kind := .right, who := "public", what := "inspect non-exempt materials during normal business hours", quote := "non-exempt materials shall be available" },
-        { kind := .duty, who := "Commission", what := "make space available to inspect materials", quote := "Space shall be made available at" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.4», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "request inspection and copies in person or in writing", quote := "Requests to inspect, and obtain copies" },
-        { kind := .duty, who := "Commission staff", what := "assist to extent practicable in identifying imprecisely described material", quote := "Commission staff shall assist to the" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.4», "c", some 2⟩, rules := [{ kind := .duty, who := "General Counsel", what := "make initial determination on request", when := "within 10 days after receipt", refs := [⟨UsLaw.Cfr.T50.«s520.2», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s520.2», "b", some 1⟩], quote := "initial determination whether, and to what" },
-        { kind := .duty, who := "General Counsel", what := "notify person immediately of determination", quote := "person making the request shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.4», "d", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "make material available for inspection promptly upon grant", cond := ["determination is made to grant"], quote := "relevant material shall promptly be made" },
-        { kind := .duty, who := "Commission", what := "furnish copies within reasonable time after fee payment", refs := [⟨UsLaw.Cfr.T50.«s520.7», "", none⟩], quote := "Copies of the material disclosed shall" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.4», "e", some 4⟩, rules := [{ kind := .duty, who := "General Counsel", what := "determine that identifying details shall be deleted", cond := ["required to prevent unwarranted invasion of privacy"], quote := "General Counsel or his delegate shall" },
-        { kind := .duty, who := "Commission", what := "excise reasonably segregable exempt portions from disclosed material", refs := [⟨UsLaw.Cfr.T50.«s520.2», "b", some 1⟩], quote := "portions shall be excised from the" },
-        { kind := .duty, who := "Commission", what := "include information specified in § 520.4(f) in notification", cond := ["details deleted or portions excised"], refs := [⟨UsLaw.Cfr.T50.«s520.4», "f", some 5⟩], quote := "notification shall include the information specified" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.4», "f", some 5⟩, rules := [{ kind := .duty, who := "Commission", what := "include reasons, responsible official, and appeal rights in denial", refs := [⟨UsLaw.Cfr.T50.«s520.5», "", none⟩], quote := "notification shall include a statement of" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s600.757», "a", some 0⟩, rules := [{ kind := .power, who := "Council or NMFS", what := "employ or contract convener or facilitator for FNP", refs := [⟨UsLaw.Cfr.T50.«s600.755», "", none⟩], quote := "A Council or NMFS may employ" },
+        { kind := .power, who := "Council or NMFS", what := "use government employee as convener or facilitator", refs := [⟨UsLaw.Cfr.T50.«s600.755», "", none⟩], quote := "may use the services of a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.757», "b", some 1⟩, rules := [{ kind := .duty, who := "Council", what := "pay approved FNP expenses from operating budget", cond := ["FNP established by Councils"], quote := "approved expenses shall be paid out" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.757», "c", some 2⟩, rules := [{ kind := .duty, who := "FNP member", what := "pay own expenses of participation in FNP", exc := ["NMFS or Council pays pursuant to exception"], quote := "Members of an FNP shall be" },
+        { kind := .power, who := "NMFS or Council", what := "pay member travel, per diem, and compensation", cond := ["member certifies lack of financial resources", "participation necessary for adequate representation"], refs := [⟨UsLaw.Cfr.T50.«s600.757», "c/1", some 3⟩, ⟨UsLaw.Cfr.T50.«s600.757», "c/2", some 4⟩], quote := "NMFS or the Council may, in" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.757», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.757», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.757», "d", some 5⟩, rules := [{ kind := .duty, who := "Council or NMFS", what := "provide appropriate administrative support and technical assistance to FNP", quote := "The Council or NMFS shall provide" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s520_5 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s520.5»,
+noncomputable def c_s600_758 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.758»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s520.5», "a", some 0⟩, rules := [{ kind := .permission, who := "requester", what := "appeal denial of access or copies by written request for reconsideration", quote := "An appeal to the Director of any denial" },
-        { kind := .duty, who := "requester", what := "state specific reasons for reconsideration addressing grounds of denial", quote := "Such requests must state specific reasons" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "determine appeal within 20 working days", when := "within 20 days after receipt", quote := "The Director shall make a determination" },
-        { kind := .duty, who := "Director", what := "immediately notify requester by mail of determination", when := "immediately after determination", quote := "The person making such a request shall" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.5», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "make material available and furnish copies", cond := ["initial denial reversed by Director"], refs := [⟨UsLaw.Cfr.T50.«s520.4», "d", some 3⟩], quote := "shall be made available for inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.5», "d", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "include judicial review right and responsible persons in notification", cond := ["denial is upheld in whole or part"], refs := [⟨UsLaw.Usc.T5.«s552», "a/4", some 27⟩], quote := "the Director shall include in the notification" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s600.758», "a", some 0⟩, rules := [{ kind := .permission, who := "FNP", what := "submit report at conclusion of negotiations", refs := [⟨UsLaw.Cfr.T50.«s600.758», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s600.758», "a/2", some 2⟩], quote := "an FNP may submit a report" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.758», "a/1", some 1⟩, rules := [{ kind := .duty, who := "report", what := "specify consensus areas and proposed measures", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.758», "a/2", some 2⟩, rules := [{ kind := .duty, who := "report", what := "specify other information submitted by FNP members", quote := "Any other information submitted by members" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.758», "b", some 3⟩, rules := [{ kind := .duty, who := "Council or NMFS", what := "publish report in Federal Register for comment", when := "upon receipt of report", quote := "shall publish such report in the" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s520_6 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s520.6»,
+noncomputable def c_s600_759 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.759»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s520.6», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "extend determination times by written notice to requester", cond := ["unusual circumstances exist"], amt := "max 10 working days", refs := [⟨UsLaw.Cfr.T50.«s520.6», "b", some 1⟩], quote := "may be extended by written notice" },
-        { kind := .duty, who := "Commission", what := "state reasons for extension and expected determination date", cond := ["time is extended"], quote := "The notice shall set forth the reasons" },
-        { kind := .duty, who := "Commission", what := "utilize extension only to extent reasonably necessary", quote := "shall be utilized only to the extent" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.6», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.6», "b/1", some 2⟩, rules := [{ kind := .definition, who := "unusual circumstances", what := "search and collection of records from separate facilities", refs := [⟨UsLaw.Cfr.T50.«s520.6», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.6», "b/2", some 3⟩, rules := [{ kind := .definition, who := "unusual circumstances", what := "search, collection, and examination of voluminous separate records", refs := [⟨UsLaw.Cfr.T50.«s520.6», "a", some 0⟩], quote := "(2) The need to search for, collect" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.6», "b/3", some 4⟩, rules := [{ kind := .definition, who := "unusual circumstances", what := "consultation with another agency or among agency components", refs := [⟨UsLaw.Cfr.T50.«s520.6», "a", some 0⟩], quote := "(3) The need for consultation, which shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T50.«s600.759», "", none⟩, rules := [{ kind := .permission, who := "Council or NMFS", what := "use all or part of FNP report", refs := [⟨UsLaw.Cfr.T50.«s600.758», "", none⟩], quote := "A Council or NMFS may, at" }] }],
+    worded := [none] }
 
-noncomputable def c_s520_7 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s520.7»,
+noncomputable def c_s600_760 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.760»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s520.7», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "requester", what := "pay standard search charges before access or copies granted", amt := "$4.00 per clerical hour, $8.00 per professional hour", quote := "Search: $4.00 per person-hour for clerical" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "requester", what := "pay duplication charge before access or copies granted", amt := "$0.10 per page", quote := "Duplication: $0.10 per page of photocopied" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s520.7», "b", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "furnish copies without charge or at reduced charge", cond := ["waiver or reduction is in public interest"], quote := "The Commission shall furnish without charge" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s600.760», "a", some 0⟩, rules := [{ kind := .effect, who := "FNP", what := "terminate upon report submission or statement of no consensus", refs := [⟨UsLaw.Cfr.T50.«s600.760», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s600.760», "a/2", some 2⟩, ⟨UsLaw.Cfr.T50.«s600.758», "", none⟩], quote := "An FNP shall terminate upon either" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.760», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.760», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.760», "b", some 3⟩, rules := [{ kind := .prohibition, who := "FNP", what := "exist for longer than 1 year from establishment", exc := ["granted an extension"], amt := "1 year", quote := "In no event shall an FNP" },
+        { kind := .power, who := "Secretary", what := "authorize extension up to 6 months upon written request", cond := ["written request and authorization submitted"], amt := "6 months, 1 extension", quote := "the Secretary may authorize an extension" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s530_1 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s530.1»,
+noncomputable def c_s600_805 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.805»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s530.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "establish NEPA supplement procedures per 40 CFR 1507.3(b)", quote := "The purpose of this part is to" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s600.805», "a", some 0⟩, rules := [{ kind := .purpose, who := "Council and Secretary", what := "provide guidelines for EFH provisions in FMP", quote := "This subpart provides guidelines for Councils" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.805», "b", some 1⟩, rules := [{ kind := .duty, who := "FMP", what := "include all fish species in FMU in EFH", quote := "An EFH provision in an FMP" },
+        { kind := .permission, who := "FMP", what := "describe, identify, and protect non-FMU species habitat", quote := "An FMP may describe, identify, and" },
+        { kind := .effect, who := "non-FMU species habitat", what := "not be considered EFH under Magnuson-Stevens Act", quote := "may not be considered EFH for" },
+        { kind := .permission, who := "Council", what := "describe and identify EFH in US waters and EEZ", refs := [⟨UsLaw.Cfr.T33.«s328.3», "", none⟩, ⟨UsLaw.Cfr.T50.«s600.10», "", none⟩], quote := "EFH may be described and identified" },
+        { kind := .permission, who := "Council", what := "describe, identify, and protect habitats beyond EEZ", quote := "Councils may describe, identify, and protect" },
+        { kind := .effect, who := "habitat beyond EEZ", what := "not be considered EFH under Magnuson-Stevens Act", quote := "such habitat may not be considered" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s600_810 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.810»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s600.810», "a", some 0⟩, rules := [{ kind := .definition, who := "Adverse effect", what := "any impact reducing quality or quantity of EFH", quote := "Adverse effect means any impact that" },
+        { kind := .definition, who := "Council", what := "includes Secretary when preparing certain FMPs or amendments", quote := "Council includes the Secretary, as applicable" },
+        { kind := .definition, who := "Ecosystem", what := "communities of organisms interacting with environment", quote := "Ecosystem means communities of organisms interacting" },
+        { kind := .definition, who := "Habitat areas of particular concern", what := "EFH areas identified pursuant to § 600.815(a)(8)", refs := [⟨UsLaw.Cfr.T50.«s600.815», "a/8", some 37⟩], quote := "Habitat areas of particular concern means" },
+        { kind := .definition, who := "Healthy ecosystem", what := "ecosystem where productive capacity and diversity are preserved", quote := "Healthy ecosystem means an ecosystem where" },
+        { kind := .definition, who := "Overfished", what := "stock reported overfished under section 304(e)(1)", quote := "Overfished means any stock or stock" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.810», "b", some 1⟩, rules := [{ kind := .other, who := "term", what := "used in same manner as in § 600.305(c)", refs := [⟨UsLaw.Cfr.T50.«s600.305», "c", some 8⟩], quote := "are used in the same manner" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s600_815 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.815»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "a", some 0⟩, rules := [{ kind := .duty, who := "FMP", what := "describe and identify EFH in text", quote := "FMPs must describe and identify EFH in text" },
+        { kind := .duty, who := "FMP", what := "identify specific geographic location or extent of habitats described as EFH", quote := "FMPs must identify the specific geographic location" },
+        { kind := .duty, who := "FMP", what := "include maps of geographic locations or boundaries of EFH", quote := "FMPs must include maps of the geographic" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "a/1/ii/A", some 4⟩, rules := [{ kind := .other, who := "FMP", what := "summarize life history information necessary to understand species habitat relationships", quote := "FMPs should summarize the life history" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "a/1/ii/B", some 5⟩, rules := [{ kind := .duty, who := "FMP", what := "demonstrate use of best scientific information available under national standard 2", quote := "FMPs must demonstrate that the best scientific" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "a/1/iii/A/1", some 8⟩, rules := [{ kind := .permission, who := "Council", what := "infer habitat use based on distributions, habitat requirements, or similar species", quote := "habitat use can be inferred on the basis" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "a/1/iii/A/2", some 9⟩, rules := [{ kind := .other, who := "Council", what := "consider temporal changes in habitat availability and utilization", quote := "temporal changes in habitat availability and utilization" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "a/1/iii/A/3", some 10⟩, rules := [{ kind := .effect, who := "habitat", what := "be essential habitat contributing most to productivity if supporting highest rates", quote := "habitats contributing the most to productivity" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "a/1/iii/A/4", some 11⟩, rules := [{ kind := .duty, who := "FMP", what := "describe EFH in text referencing geographic location or extent", quote := "FMPs must describe EFH in text, including" },
+        { kind := .effect, who := "textual description", what := "be determinative of EFH limits if differences exist with maps or tables", quote := "textual description is ultimately determinative of" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "a/1/iv/C", some 16⟩, rules := [{ kind := .permission, who := "Council", what := "consider all currently used habitats and certain historic habitats essential", cond := ["species is overfished", "habitat loss or degradation contributes"], quote := "all habitats currently used by the species" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "a/1/iv/D", some 17⟩, rules := [{ kind := .effect, who := "EFH area", what := "normally be greater than or equal to critical habitat under ESA", refs := [⟨UsLaw.Usc.T16.«s1531», "", none⟩], quote := "normally be greater than or equal to aquatic" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "a/1/iv/E", some 18⟩, rules := [{ kind := .duty, who := "Council", what := "designate EFH for each managed species", quote := "EFH must be designated for each managed" },
+        { kind := .duty, who := "FMP", what := "include justification and scientific rationale if grouping species", cond := ["grouping species or using species assemblages"], quote := "FMPs must include a justification and scientific" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "a/1/iv/F", some 19⟩, rules := [{ kind := .duty, who := "FMP", what := "include maps displaying geographic locations or boundaries of EFH", quote := "FMPs must include maps that display" },
+        { kind := .duty, who := "FMP", what := "contain evaluation of potential adverse effects of fishing on EFH", quote := "Each FMP must contain an evaluation" },
+        { kind := .duty, who := "FMP", what := "describe each fishing activity, review relevant information, and provide conclusions", quote := "FMPs must describe each fishing activity" },
+        { kind := .duty, who := "FMP", what := "minimize to the extent practicable adverse effects from fishing on EFH", quote := "Each FMP must minimize to the extent" },
+        { kind := .duty, who := "Council", what := "act to prevent, mitigate, or minimize adverse effects from fishing", cond := ["fishing adversely affects EFH more than minimally"], quote := "Councils must act to prevent, mitigate, or" },
+        { kind := .duty, who := "FMP", what := "ensure FMP continues to minimize practicable adverse effects caused by fishing", quote := "must ensure that the FMP continues to" },
+        { kind := .duty, who := "FMP", what := "explain reasons for conclusions regarding actions that minimize fishing adverse effects", quote := "FMPs must explain the reasons for" },
+        { kind := .duty, who := "FMP", what := "identify non-Magnuson-Stevens Act fishing activities that may adversely affect EFH", quote := "FMPs must identify any fishing activities" },
+        { kind := .duty, who := "FMP", what := "identify activities other than fishing that may adversely affect EFH", quote := "FMPs must identify activities other than fishing" },
+        { kind := .duty, who := "FMP", what := "identify actions to encourage conservation and enhancement of EFH", quote := "FMPs must identify actions to encourage" },
+        { kind := .duty, who := "NMFS", what := "develop written recommendations to assist each Council regarding EFH", quote := "NMFS will develop written recommendations to" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "a/8/i", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "a/8/ii", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "a/8/iii", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "a/8/iv", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.815», "c", some 45⟩, rules := [{ kind := .duty, who := "NMFS", what := "consider action adverse effect on EFH and provide conservation recommendations", cond := ["state or interstate fishing activity adversely affects EFH"], refs := [⟨UsLaw.Cfr.T50.«s600.815», "a/1/iv/F", some 19⟩], quote := "NMFS will consider that action to be" }] }],
+    worded := [some 0, some 4, some 5, some 8, some 9, some 10, some 11, some 16, some 17, some 18, some 19, some 38, some 39, some 40, some 41, some 45] }
+
+noncomputable def c_s600_905 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.905»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s600.905», "a", some 0⟩, rules := [{ kind := .purpose, who := "Council and NMFS", what := "address coordination, consultation, and recommendation requirements to protect EFH", refs := [⟨UsLaw.Usc.T16.«s1855», "b/1/D", some 14⟩, ⟨UsLaw.Usc.T16.«s1855», "b/2", some 15⟩, ⟨UsLaw.Usc.T16.«s1855», "b/3", some 16⟩, ⟨UsLaw.Usc.T16.«s1855», "b/4", some 19⟩], quote := "These procedures address the coordination, consultation, and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.905», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal agency", what := "consult with Secretary on actions that may adversely affect EFH", refs := [⟨UsLaw.Usc.T16.«s1855», "b/2", some 15⟩], quote := "Section 305(b)(2) requires all Federal agencies" },
+        { kind := .duty, who := "Federal agency", what := "respond in writing to EFH comments", refs := [⟨UsLaw.Usc.T16.«s1855», "b/4/B", some 21⟩], quote := "Section 305(b)(4)(B) requires Federal agencies to" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.905», "c", some 2⟩, rules := [{ kind := .duty, who := "NMFS", what := "work with each Council to share information and coordinate comments", quote := "NMFS will work with each Council to" },
+        { kind := .power, who := "Council and NMFS", what := "act independently regarding EFH comments and recommendations", quote := "NMFS and the Councils also have the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s600_910 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s600.910», "a", some 0⟩, rules := [{ kind := .definition, who := "adverse effect", what := "any impact reducing EFH quality and/or quantity", refs := [⟨UsLaw.Cfr.T50.«s600.10», "", none⟩], quote := "any impact that reduces quality" },
+        { kind := .definition, who := "anadromous fishery resource under Council authority", what := "an anadromous species managed under an FMP", refs := [⟨UsLaw.Cfr.T50.«s600.10», "", none⟩], quote := "anadromous species managed under an FMP" },
+        { kind := .definition, who := "Federal action", what := "any action authorized funded or undertaken by Federal agency", refs := [⟨UsLaw.Cfr.T50.«s600.10», "", none⟩], quote := "any action authorized, funded, or undertaken" },
+        { kind := .definition, who := "Habitat areas of particular concern", what := "EFH areas identified pursuant to section 600.815(a)(8)", refs := [⟨UsLaw.Cfr.T50.«s600.815», "a/8", some 37⟩], quote := "those areas of EFH identified pursuant" },
+        { kind := .definition, who := "State action", what := "any action authorized funded or undertaken by state agency", refs := [⟨UsLaw.Cfr.T50.«s600.10», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.910», "b", some 1⟩, rules := [{ kind := .effect, who := "specified modal words", what := "used in same manner as in section 600.305(c)", refs := [⟨UsLaw.Cfr.T50.«s600.305», "c", some 8⟩], quote := "used in the same manner as" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s600_915 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.915»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s600.915», "", none⟩, rules := [{ kind := .duty, who := "NMFS", what := "compile and make available EFH location information", quote := "NMFS will compile and make available" },
+        { kind := .duty, who := "NMFS", what := "provide information on improving ongoing Federal operations for EFH", quote := "NMFS will also provide information" },
+        { kind := .other, who := "Federal and state agencies", what := "encouraged to contact NMFS and Councils regarding EFH", quote := "are encouraged to contact NMFS and" }] }],
     worded := [none] }
 
-noncomputable def c_s530_2 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s530.2»,
+noncomputable def c_s600_920 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.920»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s530.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s530.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission officials", what := "consider relevant environmental documents evaluating agency action proposals", refs := [⟨UsLaw.Cfr.T50.«s530.2», "", none⟩], quote := "Consider all relevant environmental documents in evaluating" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s530.2», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission officials", what := "ensure environmental documents accompany proposals through review processes", refs := [⟨UsLaw.Cfr.T50.«s530.2», "", none⟩], quote := "Ensure that all relevant environmental documents" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s530.2», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission officials", what := "consider only alternatives in documents for actions significantly affecting environment", refs := [⟨UsLaw.Cfr.T50.«s530.2», "", none⟩], quote := "Consider only those alternatives encompassed by" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s530.2», "d", some 3⟩, rules := [{ kind := .duty, who := "Commission officials", what := "consider specific alternatives in EIS evaluating subject proposal", refs := [⟨UsLaw.Cfr.T50.«s530.2», "", none⟩], quote := "consider the specific alternatives analyzed in the" },
-        { kind := .duty, who := "Commission officials", what := "consider relevant environmental documents and comply with NEPA", cond := ["directly involved in decisions on proposals"], quote := "All Commission officials directly involved in" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "consult with NMFS regarding actions that may adversely affect EFH", exc := ["actions completed prior to approval of EFH designations"], quote := "Federal agencies must consult with NMFS" },
+        { kind := .permission, who := "Federal agencies", what := "consult after-the-fact in emergency response", cond := ["consultation on expedited basis not practicable"], quote := "may consult after-the-fact if consultation" },
+        { kind := .permission, who := "Federal agencies", what := "use one of five approaches to fulfill consultation", refs := [⟨UsLaw.Cfr.T50.«s600.920», "f", some 22⟩, ⟨UsLaw.Cfr.T50.«s600.920», "g", some 29⟩, ⟨UsLaw.Cfr.T50.«s600.920», "h", some 43⟩, ⟨UsLaw.Cfr.T50.«s600.920», "e/4/i", some 16⟩, ⟨UsLaw.Cfr.T50.«s600.920», "j", some 58⟩], quote := "may use one of the five approaches" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "b", some 4⟩, rules := [{ kind := .permission, who := "Federal agency", what := "fulfill consultation requirements through a lead agency", cond := ["more than one agency responsible for action"], refs := [⟨UsLaw.Usc.T16.«s1855», "b/2", some 15⟩, ⟨UsLaw.Usc.T16.«s1855», "b/4", some 19⟩], quote := "may be fulfilled through a lead agency" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "c", some 5⟩, rules := [{ kind := .permission, who := "Federal agency", what := "designate a non-Federal representative to conduct EFH consultation", quote := "designate a non-Federal representative to conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "d", some 6⟩, rules := [{ kind := .duty, who := "Federal agency and NMFS", what := "use best scientific information available regarding action effects on EFH", quote := "must use the best scientific information available" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "e", some 7⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "provide NMFS written assessment of effects on EFH", cond := ["action may adversely affect EFH"], exc := ["determined would not adversely affect EFH"], refs := [⟨UsLaw.Cfr.T50.«s600.920», "g", some 29⟩, ⟨UsLaw.Cfr.T50.«s600.920», "j", some 58⟩], quote := "must provide NMFS with a written assessment" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "e/3/i", some 11⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "include description of action in assessment", refs := [⟨UsLaw.Cfr.T50.«s600.920», "e", some 7⟩], quote := "A description of the action." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "e/3/ii", some 12⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "include analysis of potential adverse effects in assessment", refs := [⟨UsLaw.Cfr.T50.«s600.920», "e", some 7⟩], quote := "An analysis of the potential adverse effects" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "e/3/iii", some 13⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "include agency conclusions regarding effects in assessment", refs := [⟨UsLaw.Cfr.T50.«s600.920», "e", some 7⟩], quote := "The Federal agency's conclusions regarding the effects" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "e/3/iv", some 14⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "include proposed mitigation if applicable in assessment", refs := [⟨UsLaw.Cfr.T50.«s600.920», "e", some 7⟩], quote := "Proposed mitigation, if applicable." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "e/4/i", some 16⟩, rules := [{ kind := .permission, who := "Federal agencies", what := "incorporate by reference completed EFH assessments or environmental documents", refs := [⟨UsLaw.Cfr.T50.«s600.920», "e", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "e/4/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "f/1/i", some 24⟩, rules := [{ kind := .duty, who := "Federal agency", what := "provide NMFS timely notification under existing process", refs := [⟨UsLaw.Cfr.T50.«s600.920», "f", some 22⟩], quote := "existing process must provide NMFS with timely" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "f/1/ii", some 25⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include an EFH assessment meeting paragraph (e) requirements", refs := [⟨UsLaw.Cfr.T50.«s600.920», "e", some 7⟩, ⟨UsLaw.Cfr.T50.«s600.920», "f", some 22⟩], quote := "Notification must include an assessment of the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "f/1/iii", some 26⟩, rules := [{ kind := .power, who := "NMFS", what := "find that existing process satisfies EFH consultation requirements", refs := [⟨UsLaw.Cfr.T50.«s600.920», "f", some 22⟩], quote := "NMFS must have made a finding pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "g/2/i/A", some 33⟩, rules := [{ kind := .duty, who := "NMFS", what := "determine actions are similar in nature and EFH impact", refs := [⟨UsLaw.Cfr.T50.«s600.920», "g", some 29⟩], quote := "actions must be similar in nature and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "g/2/i/B", some 34⟩, rules := [{ kind := .duty, who := "NMFS", what := "determine actions cause no greater than minimal individual adverse effects", refs := [⟨UsLaw.Cfr.T50.«s600.920», "g", some 29⟩], quote := "actions must not cause greater than minimal" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "g/2/i/C", some 35⟩, rules := [{ kind := .duty, who := "NMFS", what := "determine actions cause no greater than minimal cumulative adverse effects", refs := [⟨UsLaw.Cfr.T50.«s600.920», "g", some 29⟩], quote := "must not cause greater than minimal cumulative" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "g/2/iv", some 38⟩, rules := [{ kind := .power, who := "NMFS", what := "request notification and further consultation for General Concurrence actions", refs := [⟨UsLaw.Cfr.T50.«s600.920», "g", some 29⟩], quote := "NMFS may request further consultation for these" },
+        { kind := .duty, who := "Federal agency", what := "submit EFH Assessment at least 60 days prior to final decision", scope := "abbreviated consultation", refs := [⟨UsLaw.Cfr.T50.«s600.920», "h", some 43⟩], quote := "must submit its EFH Assessment to NMFS" },
+        { kind := .duty, who := "NMFS", what := "respond in writing within 30 days", when := "within 30 days", scope := "abbreviated consultation", refs := [⟨UsLaw.Cfr.T50.«s600.920», "h", some 43⟩], quote := "NMFS must respond in writing within 30 days." },
+        { kind := .duty, who := "Federal agencies", what := "use expanded consultation procedures for actions causing substantial adverse effects", refs := [⟨UsLaw.Cfr.T50.«s600.920», "e/4/i", some 16⟩], quote := "Expanded consultation procedures must be used for" },
+        { kind := .duty, who := "Federal agency", what := "submit EFH Assessment at least 90 days prior to final decision", scope := "expanded consultation", refs := [⟨UsLaw.Cfr.T50.«s600.920», "e/4/i", some 16⟩], quote := "must submit its EFH Assessment to NMFS" },
+        { kind := .duty, who := "NMFS", what := "respond within 60 days of submittal of complete EFH Assessment", exc := ["consultation extended by agreement"], when := "within 60 days of submittal", scope := "expanded consultation", refs := [⟨UsLaw.Cfr.T50.«s600.920», "e/4/i", some 16⟩], quote := "NMFS must respond within 60 days of" },
+        { kind := .duty, who := "Federal agency", what := "provide detailed written response within 30 days after receiving recommendations", when := "within 30 days after receipt", refs := [⟨UsLaw.Cfr.T50.«s600.920», "k", some 62⟩, ⟨UsLaw.Usc.T16.«s1855», "b/4/B", some 21⟩], quote := "must provide a detailed response in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.920», "l", some 65⟩, rules := [{ kind := .duty, who := "Federal agency", what := "reinitiate consultation with NMFS upon substantial plan revisions or new information", quote := "must reinitiate consultation with NMFS if the" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 11, some 12, some 13, some 14, some 16, some 17, some 24, some 25, some 26, some 33, some 34, some 35, some 38, some 65] }
 
-noncomputable def c_s530_3 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s530.3»,
+noncomputable def c_s600_925 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.925»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s530.3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s530.3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s530.3», "b", some 1⟩, rules := [{ kind := .effect, who := "Commission activities", what := "categorically excluded from EIS or environmental assessment requirement", exc := ["proposals for legislation initiated by Commission"], quote := "Commission's activities are therefore categorically excluded" },
-        { kind := .duty, who := "Commission", what := "develop environmental assessments or EISs for Commission-initiated legislative proposals", quote := "for which the Commission shall develop" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s530.3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "determine whether EIS or environmental assessment is required", cond := ["proposal not covered by typical classes"], refs := [⟨UsLaw.Cfr.T50.«s530.3», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s530.3», "b", some 1⟩], quote := "The Commission shall independently determine whether" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s530.3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "determine whether EIS or environmental assessment is required", cond := ["extraordinary circumstances indicate different review appropriate"], refs := [⟨UsLaw.Cfr.T50.«s530.3», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s530.3», "b", some 1⟩], quote := "For actions which are covered, the presence" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T50.«s600.925», "a", some 0⟩, rules := [{ kind := .duty, who := "NMFS", what := "provide EFH Conservation Recommendations to agencies", cond := ["action would adversely affect EFH"], refs := [⟨UsLaw.Usc.T16.«s1855», "b/4/A", some 20⟩], quote := "NMFS is required to provide" },
+        { kind := .prohibition, who := "NMFS", what := "recommend actions beyond statutory authority", quote := "NMFS will not recommend that" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.925», "b", some 1⟩, rules := [{ kind := .duty, who := "NMFS", what := "provide recommendations as part of EFH consultations", scope := "Federal actions", refs := [⟨UsLaw.Cfr.T50.«s600.920», "", none⟩], quote := "EFH Conservation Recommendations will be provided" },
+        { kind := .permission, who := "NMFS", what := "request agency initiate EFH consultation", cond := ["action adversely affects EFH", "consultation not initiated"], quote := "NMFS may request that the" },
+        { kind := .duty, who := "NMFS", what := "provide recommendations based on available information", cond := ["action adversely affects EFH", "consultation not initiated", "no request initiated"], quote := "NMFS will provide EFH Conservation" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.925», "c", some 2⟩, rules := [{ kind := .duty, who := "NMFS", what := "use or establish procedures to identify state actions", refs := [⟨UsLaw.Cfr.T50.«s600.920», "", none⟩], quote := "NMFS will use existing coordination" },
+        { kind := .duty, who := "NMFS", what := "provide copies of recommendations to state agencies", cond := ["action authorized or funded by both"], refs := [⟨UsLaw.Cfr.T50.«s600.920», "", none⟩], quote := "NMFS will provide the appropriate" },
+        { kind := .duty, who := "NMFS", what := "seek agreements on sharing information and recommendations", quote := "NMFS will also seek agreements" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.925», "d", some 5⟩, rules := [{ kind := .duty, who := "NMFS", what := "coordinate with Council on intended comments", refs := [⟨UsLaw.Usc.T16.«s1855», "b/3", some 16⟩], quote := "NMFS will coordinate with each" },
+        { kind := .duty, who := "NMFS", what := "share pertinent information with Council", quote := "NMFS will share pertinent information" }] }],
+    worded := [some 0, some 1, some 2, some 5] }
 
-noncomputable def c_s530_4 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s530.4»,
+noncomputable def c_s600_930 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s600.930»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s530.4», "", none⟩, rules := [{ kind := .right, who := "interested persons", what := "contact Office of General Counsel regarding NEPA compliance", quote := "Interested persons may contact the Office of" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s600.930», "", none⟩, rules := [{ kind := .permission, who := "Councils", what := "comment and make recommendations concerning activity", cond := ["activity may affect fishery habitat"], refs := [⟨UsLaw.Usc.T16.«s1855», "b/3", some 16⟩], quote := "Councils may comment on and" },
+        { kind := .duty, who := "Councils", what := "provide comments and recommendations concerning activity", cond := ["activity likely substantially affects anadromous habitat"], quote := "Councils must provide such comments" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.930», "a", some 0⟩, rules := [{ kind := .permission, who := "Councils", what := "receive information by specified methods", quote := "Each Council may receive information" },
+        { kind := .other, who := "Councils", what := "should establish procedures for reviewing actions", quote := "Each Council should establish procedures" },
+        { kind := .other, who := "Councils", what := "should consider establishing abbreviated procedures", quote := "Councils should consider establishing abbreviated" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s600.930», "b", some 1⟩, rules := [{ kind := .other, who := "Councils", what := "should provide comments as early as practicable", quote := "Councils should provide comments and" },
+        { kind := .other, who := "Councils", what := "should provide NMFS copies of recommendations", quote := "Each Council should provide NMFS" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s622_1 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "50 CFR part 622", what := "implement FMPs prepared under Magnuson-Stevens Act listed in Table 1", refs := [⟨UsLaw.Cfr.T50.«s622.1», "d", some 3⟩], quote := "purpose of this part is to" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.1», "b", some 1⟩, rules := [{ kind := .other, who := "50 CFR part 622", what := "govern conservation and management of species included in FMPs", refs := [⟨UsLaw.Cfr.T50.«s622.1», "d", some 3⟩], quote := "This part governs conservation and management" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.1», "c", some 2⟩, rules := [{ kind := .other, who := "50 CFR part 622", what := "govern importation of spiny lobster into Puerto Rico or USVI", quote := "governs the importation of spiny lobster" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.1», "d", some 3⟩, rules := [{ kind := .other, who := "50 CFR part 622", what := "govern importation of spiny lobster into jurisdiction of United States", quote := "governs importation of spiny lobster into" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s622_10 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.10», "", none⟩, rules := [{ kind := .purpose, who := "this section", what := "contains requirements for landing fish intact broadly applicable to finfish", scope := "Gulf EEZ and Caribbean EEZ", quote := "contains requirements for landing fish intact" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.10», "a", some 0⟩, rules := [{ kind := .duty, who := "any person", what := "maintain finfish with head and fins intact", exc := ["specified in paragraphs (b) and (c)"], scope := "Gulf EEZ or Caribbean EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.10», "b", some 1⟩, ⟨UsLaw.Cfr.T50.«s622.10», "c", some 2⟩], quote := "must be maintained with head and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.10», "b", some 1⟩, rules := [{ kind := .exemption, who := "Atlantic highly migratory species", what := "not subject to head and fins intact requirements", refs := [⟨UsLaw.Cfr.T50.«s622.10», "a", some 0⟩], quote := "are not subject to the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.10», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.10», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "bait", what := "exempt from requirement to maintain head and fins intact", scope := "Gulf EEZ or Caribbean EEZ", quote := "Bait is exempt from the requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.10», "c/1/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.10», "c/1/i/A", some 5⟩, rules := [{ kind := .definition, who := "bait", what := "packaged headless fish fillets with skin attached frozen or refrigerated", quote := "Packaged, headless fish fillets that have" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.10», "c/1/i/B", some 6⟩, rules := [{ kind := .definition, who := "bait", what := "headless fish fillets with skin attached held in brine", quote := "Headless fish fillets that have the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.10», "c/1/i/C", some 7⟩, rules := [{ kind := .definition, who := "bait", what := "small pieces or strips with skin attached frozen/refrigerated/in brine", amt := "<= 3 in3 or <= 3 in by 9 in", quote := "Small pieces no larger than 3" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.10», "c/1/ii", some 8⟩, rules := [{ kind := .effect, who := "finfish or part", what := "not bait if sold or purchased as finfish species", scope := "Gulf EEZ or Caribbean EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.10», "c/1/i", some 4⟩], quote := "rather than as bait, is not" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.10», "c/2", some 9⟩, rules := [{ kind := .exemption, who := "legal-sized finfish", what := "exempt from intact requirement if for consumption at sea", cond := ["within bag limit", "parts <= 1.5 lb per person", "vessel equipped to cook"], amt := "1.5 lb per person aboard", scope := "Gulf EEZ or Caribbean EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.10», "c/2/i", some 10⟩, ⟨UsLaw.Cfr.T50.«s622.10», "c/2/ii", some 11⟩, ⟨UsLaw.Cfr.T50.«s622.10», "c/2/iii", some 12⟩], quote := "Legal-sized finfish possessed for consumption at" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.10», "c/2/i", some 10⟩, rules := [{ kind := .duty, who := "person possessing finfish for consumption at sea", what := "ensure finfish do not exceed applicable bag limit", scope := "Gulf EEZ or Caribbean EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.10», "c/2", some 9⟩], quote := "finfish do not exceed any applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.10», "c/2/ii", some 11⟩, rules := [{ kind := .duty, who := "person possessing finfish for consumption at sea", what := "limit finfish parts to 1.5 lb per person", amt := "1.5 lb per person", scope := "Gulf EEZ or Caribbean EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.10», "c/2", some 9⟩], quote := "not exceed 1.5 lb (680 g)" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.10», "c/2/iii", some 12⟩, rules := [{ kind := .duty, who := "person possessing finfish for consumption at sea", what := "equip vessel to cook such finfish on board", scope := "Gulf EEZ or Caribbean EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.10», "c/2", some 9⟩], quote := "vessel is equipped to cook such finfish" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.10», "d", some 13⟩, rules := [{ kind := .duty, who := "operator of a vessel", what := "ensure fish maintained intact on vessel and through offloading", scope := "EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.10», "", none⟩], quote := "operator of a vessel that fishes" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s622_100 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.100», "", none⟩, rules := [{ kind := .purpose, who := "NMFS", what := "provide regulatory structure for aquaculture in Gulf EEZ", scope := "Gulf EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.101», "", none⟩], quote := "" },
+        { kind := .exemption, who := "person conducting aquaculture of live rock", what := "exempt from provisions of subpart", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.100», "a/1", some 1⟩, rules := [{ kind := .duty, who := "participant", what := "access computer and Internet and set up online aquaculture account", quote := "" },
+        { kind := .duty, who := "participant", what := "comply using online system once available", exc := ["alternative methods are specified"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.100», "a/2", some 2⟩, rules := [{ kind := .duty, who := "RA", what := "mail instructions, user identification number, and PIN to permittee", quote := "" },
+        { kind := .duty, who := "permittee", what := "monitor online account and messages and comply with online reporting", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.100», "a/3", some 3⟩, rules := [{ kind := .power, who := "RA", what := "authorize paper-based components and determine catastrophic conditions", when := "during catastrophic conditions only", quote := "" },
+        { kind := .duty, who := "RA", what := "provide timely notice to affected participants", when := "during catastrophic conditions", quote := "" },
+        { kind := .duty, who := "NMFS", what := "provide sequentially coded paper forms and instructions to permittees", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.100», "b", some 4⟩, rules := [] }],
+    worded := [none, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s622_101 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "deploy, operate facility, or sell allowable species", exc := ["Gulf aquaculture permit issued and displayed"], scope := "Gulf EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.104», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/1", some 1⟩, rules := [{ kind := .definition, who := "eligible person", what := "U.S. citizens and lawful permanent resident aliens", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit completed application and documents to RA", when := "at least 180 days prior", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "provide applicant's name, address, and telephone number", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "provide business identifying info, formation date, and corporate structure", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "provide information documenting citizenship or permanent residency", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide GPS coordinates, dimensions, and scaled site map", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/v", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "submit baseline environmental survey consistent with NMFS guidelines", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/vi", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "list allowable species, startup production, and maximum annual poundage", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/vii", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "provide hatchery names, locations, and copies of valid permits", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/viii", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "provide aquaculture and mooring system descriptions and engineering analysis", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/ix", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "describe equipment and methods for handling cultured species", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/x", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "provide documentation or registration for vessels, aircraft, and vehicles", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/xi", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/xi/A", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "certify agreement to remove genetically engineered animals immediately", scope := "Gulf EEZ", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/xi/B", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "certify agreement to remove animals infected with reportable pathogens", scope := "Gulf EEZ", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/xi/C", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "certify agreement to remove systems and animals upon other violations", scope := "Gulf EEZ", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/xii", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "certify assurance bond obtained and establish standby trust fund", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/xiii", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "certify Gulf broodstock harvest origins and individual hatchery tagging", scope := "Gulf EEZ", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/xiv", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "certify no genetically engineered or transgenic animals used", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/xv", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "provide contract copy with aquatic animal health expert", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/xvi", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "provide copy of operator emergency disaster plan", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "a/2/xvii", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "provide other information specified on application form", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "b", some 23⟩, rules := [{ kind := .prohibition, who := "dealer", what := "receive fish cultured in Gulf EEZ", exc := ["dealer obtains Gulf aquaculture dealer permit"], scope := "Gulf EEZ", quote := "" },
+        { kind := .permission, who := "owner or operator", what := "purchase juvenile fish from Gulf EEZ hatchery without permit", scope := "Gulf EEZ", quote := "" },
+        { kind := .duty, who := "applicant", what := "possess valid state wholesaler's license and fixed physical facility", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "b/1", some 24⟩, rules := [{ kind := .duty, who := "owner", what := "submit dealer permit application and documents to RA", when := "at least 30 days prior", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "b/1/i", some 25⟩, rules := [{ kind := .duty, who := "applicant", what := "provide copy of each state wholesaler's license", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "b/1/ii", some 26⟩, rules := [{ kind := .duty, who := "applicant", what := "provide business identifying information and date formed", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "b/1/iii", some 27⟩, rules := [{ kind := .duty, who := "applicant", what := "provide address of fixed facility receiving Gulf EEZ fish", scope := "Gulf EEZ", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "b/1/iv", some 28⟩, rules := [{ kind := .duty, who := "applicant", what := "provide applicant's contact details, identifying info, and official capacity", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "b/1/v", some 29⟩, rules := [{ kind := .duty, who := "applicant", what := "provide other information specified on dealer application form", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "b/2", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "c", some 31⟩, rules := [{ kind := .prohibition, who := "person", what := "conduct listed activities", exc := ["possessing valid signed Gulf aquaculture permit copy"], scope := "Gulf EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.101», "c/1", some 32⟩, ⟨UsLaw.Cfr.T50.«s622.101», "c/2", some 33⟩, ⟨UsLaw.Cfr.T50.«s622.101», "c/3", some 34⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "c/1", some 32⟩, rules := [{ kind := .other, who := "person", what := "possess or transport fish for culture, landing, or sale", scope := "Gulf EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.101», "c", some 31⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "c/2", some 33⟩, rules := [{ kind := .other, who := "person", what := "operate authorized vessel, vehicle, or aircraft supporting aquaculture", scope := "Gulf EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.101», "c", some 31⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "c/3", some 34⟩, rules := [{ kind := .other, who := "person", what := "harvest and retain live wild broodstock on vessel", refs := [⟨UsLaw.Cfr.T50.«s622.101», "c", some 31⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "d", some 35⟩, rules := [{ kind := .duty, who := "applicant", what := "submit administrative fee with permit application or request", quote := "" },
+        { kind := .procedure, who := "RA", what := "review application and publish complete proposal in Federal Register", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "d/2/ii", some 39⟩, rules := [{ kind := .procedure, who := "RA", what := "notify applicant and Council of decision and publish notification", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "d/2/ii/A", some 40⟩, rules := [{ kind := .effect, who := "RA", what := "applicant material non-disclosure or false statements grounds for denial", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "d/2/ii/B", some 41⟩, rules := [{ kind := .effect, who := "RA", what := "significant risk to wild stocks, mammals, or habitat grounds", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "d/2/ii/C", some 42⟩, rules := [{ kind := .effect, who := "RA", what := "proposed activities inconsistent with regulations or law grounds", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.101», "d/2/ii/D", some 43⟩, rules := [{ kind := .effect, who := "RA", what := "site denial under § 622.103(a)(4) grounds for permit denial", refs := [⟨UsLaw.Cfr.T50.«s622.103», "a/4", some 4⟩], quote := "" },
+        { kind := .procedure, who := "RA", what := "notify applicant of deficiency and abandon if uncorrected", when := "within 60 days of notice", quote := "" },
+        { kind := .duty, who := "applicant", what := "submit copies of valid applicable Federal permits prior to issuance", quote := "" },
+        { kind := .procedure, who := "RA", what := "issue initial permit thirty days after notifying applicant of approval", quote := "" },
+        { kind := .effect, who := "Gulf aquaculture permit", what := "issued for 10-year initial period, renewable for 5-year increments", quote := "" },
+        { kind := .effect, who := "dealer permit", what := "valid annually and must be renewed annually", quote := "" },
+        { kind := .duty, who := "permittee", what := "remove all facility components and cultured animals when permit invalid", scope := "Gulf EEZ", quote := "" },
+        { kind := .permission, who := "eligible person", what := "transfer Gulf aquaculture permit if site location remains unchanged", quote := "" },
+        { kind := .prohibition, who := "dealer", what := "transfer aquaculture dealer permit", quote := "" },
+        { kind := .duty, who := "permittee", what := "submit renewal application within specified deadlines", refs := [⟨UsLaw.Cfr.T50.«s622.101», "d/2/ii/D", some 43⟩], quote := "" },
+        { kind := .duty, who := "permittee", what := "display Gulf aquaculture permit prominently and mark access zone", refs := [⟨UsLaw.Cfr.T50.«s622.104», "c", some 2⟩], quote := "" },
+        { kind := .duty, who := "dealer", what := "prominently display dealer permit and accompany receiving vehicles", scope := "Gulf EEZ", quote := "" },
+        { kind := .power, who := "RA", what := "revoke, suspend, modify, or deny permits under 15 CFR 904", quote := "" },
+        { kind := .effect, who := "permit", what := "permit that is altered, erased, or mutilated is invalid", quote := "" },
+        { kind := .permission, who := "RA", what := "issue replacement permit upon application", quote := "" },
+        { kind := .duty, who := "permittee", what := "notify RA within 30 days after change in application information", when := "within 30 days after change", refs := [⟨UsLaw.Cfr.T50.«s622.101», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s622.101», "b", some 23⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 39, some 40, some 41, some 42, some 43] }
+
+noncomputable def c_s622_102 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a", some 0⟩, rules := [{ kind := .duty, who := "participants in Gulf aquaculture activities", what := "keep records and report as specified", quote := "must keep records and report" },
+        { kind := .duty, who := "participants in Gulf aquaculture activities", what := "report electronically via the Web site", exc := ["otherwise specified", "during catastrophic conditions"], refs := [⟨UsLaw.Cfr.T50.«s622.100», "a/3", some 3⟩], quote := "required reporting must be accomplished electronically" },
+        { kind := .permission, who := "participants in Gulf aquaculture activities", what := "maintain recordkeeping electronically or paper-based", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "aquaculture facility owner or operator", what := "report transport of fingerlings or juveniles", when := "at least 72 hours prior to transport", quote := "Report the time, date, species" },
+        { kind := .permission, who := "aquaculture facility owner or operator", what := "submit transport report via Web site or phone", quote := "information may be submitted electronically" },
+        { kind := .duty, who := "permittees", what := "maintain and make available daily records of introductions and removals", when := "for most recent 3 years", quote := "permittees are to maintain and make available" },
+        { kind := .duty, who := "aquaculture facility owner or operator", what := "report major escapement or suspected major escapement", when := "within 24 hours of the event", refs := [⟨UsLaw.Cfr.T50.«s622.102», "a/1/i/B/1", some 5⟩, ⟨UsLaw.Cfr.T50.«s622.102», "a/1/i/B/2", some 6⟩, ⟨UsLaw.Cfr.T50.«s622.102», "a/1/i/B/3", some 7⟩, ⟨UsLaw.Cfr.T50.«s622.102», "a/1/i/B/4", some 8⟩, ⟨UsLaw.Cfr.T50.«s622.102», "a/1/i/B/5", some 9⟩, ⟨UsLaw.Cfr.T50.«s622.102», "a/1/i/B/6", some 10⟩], quote := "Report any major escapement" },
+        { kind := .definition, who := "major escapement", what := "escape of threshold percentages of fish within specified periods", quote := "Major escapement is defined as" },
+        { kind := .permission, who := "aquaculture facility owner or operator", what := "submit major escapement report electronically via Web site", quote := "" },
+        { kind := .duty, who := "aquaculture facility owner or operator", what := "report no major escapement occurred", cond := ["no major escapement occurs during year"], when := "on or before January 31 each year", quote := "an annual report must be submitted via the Web site on or before January 31" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/1/i/B/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/1/i/B/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/1/i/B/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/1/i/B/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/1/i/B/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/1/i/B/6", some 10⟩, rules := [{ kind := .duty, who := "aquaculture facility owner or operator", what := "report pathogen episodes or reportable pathogens", when := "within 24 hours of diagnosis", refs := [⟨UsLaw.Cfr.T50.«s622.108», "a/1", some 1⟩], quote := "Report, within 24 hours of diagnosis" },
+        { kind := .permission, who := "aquaculture facility owner or operator", what := "submit pathogen episode report electronically via Web site", quote := "may be submitted electronically via the Web site" },
+        { kind := .duty, who := "aquaculture facility owner or operator", what := "report no reportable pathogen episode occurred", cond := ["no finding occurs during a year"], when := "on or before January 31 each year", quote := "annual report must be submitted via the Web site on or before January 31 each year indicating no finding" },
+        { kind := .duty, who := "aquaculture facility owner or operator", what := "report fish harvest details", when := "at least 72 hours prior to harvest", quote := "Report the time, date, and weight" },
+        { kind := .permission, who := "aquaculture facility owner or operator", what := "submit harvest notification electronically via Web site or phone", quote := "may be submitted electronically via the Web site or via phone" },
+        { kind := .duty, who := "aquaculture facility owner or operator", what := "report intended landing information for harvested fish", when := "at least 72 hours prior to landing", quote := "Report the intended time, date, and port" },
+        { kind := .permission, who := "aquaculture facility owner or operator", what := "submit landing information electronically via Web site or phone", quote := "may be submitted electronically via the Web site or via phone" },
+        { kind := .duty, who := "person landing cultured animals", what := "validate dealer transaction report entering permit holder PIN", refs := [⟨UsLaw.Cfr.T50.«s622.102», "a/2/i", some 36⟩], quote := "person landing the cultured animals must validate" },
+        { kind := .duty, who := "aquaculture facility owner or operator", what := "report hatchery change and provide updated hatchery details", when := "no later than 30 days after change", quote := "Report any change in hatcheries" },
+        { kind := .permission, who := "aquaculture facility owner or operator", what := "submit hatchery change electronically via Web site", quote := "information may be submitted electronically via the Web site" },
+        { kind := .duty, who := "aquaculture facility owner or operator", what := "report entanglements or interactions with protected species", when := "within 24 hours of the event", quote := "Report any entanglement or interaction" },
+        { kind := .permission, who := "aquaculture facility owner or operator", what := "submit entanglement or interaction report electronically via Web site", quote := "may be submitted electronically via the Web site" },
+        { kind := .duty, who := "aquaculture facility owner or operator", what := "report no entanglement or interaction occurred", cond := ["none occurs during a given year"], when := "on or before January 31 each year", quote := "annual report must be submitted via the Web site on or before January 31 each year indicating no entanglement" },
+        { kind := .duty, who := "permittee", what := "keep feed purchase invoices and make available", when := "for a period of 3 years", quote := "permittee must keep the original purchase invoices" },
+        { kind := .duty, who := "aquaculture facility owner or operator", what := "comply with other reporting requirements specified by RA", quote := "Any other reporting requirements specified by the RA" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/1/ii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/1/ii/A", some 30⟩, rules := [{ kind := .duty, who := "aquaculture facility owner or operator", what := "provide NMFS permit copies and report applicable changes", quote := "Provide NMFS with current copies of all" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/1/ii/B", some 31⟩, rules := [{ kind := .duty, who := "aquaculture facility owner or operator", what := "provide NMFS hatchery permits and report changes", when := "within 30 days", quote := "Provide NMFS with current copies of all valid state and Federal aquaculture permits" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/1/iii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/1/iii/A", some 33⟩, rules := [{ kind := .duty, who := "aquaculture facility owner or operator", what := "maintain and make available monitoring reports", when := "for most recent 3 years", quote := "Maintain for the most recent 3 years" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/1/iii/B", some 34⟩, rules := [{ kind := .duty, who := "aquaculture facility owner or operator", what := "maintain and make available sales records", when := "for most recent 3 years", quote := "Maintain records of all sales" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/2", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/2/i", some 36⟩, rules := [{ kind := .duty, who := "dealer purchasing Gulf EEZ aquaculture fish", what := "complete landing transaction report via Web site", when := "at time of transaction", scope := "Gulf EEZ", quote := "Complete a landing transaction report" },
+        { kind := .duty, who := "dealer purchasing Gulf EEZ aquaculture fish", what := "maintain landing transaction record and make available", when := "at least 3 years after receipt", scope := "Gulf EEZ", quote := "dealer must maintain such record" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "a/2/ii", some 37⟩, rules := [{ kind := .effect, who := "Web site", what := "send transaction approval code to dealer and permit holder", when := "after report submitted and verified", quote := "Web site will send a transaction approval" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.102», "b", some 38⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 5, some 6, some 7, some 8, some 9, some 10, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s622_103 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.103», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "site aquaculture facility in specified protected Gulf EEZ areas", scope := "Gulf EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.2», "", none⟩], quote := "No aquaculture facility may be sited" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.103», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "site aquaculture facility within 1.6 nautical miles of another", amt := "1.6 nautical miles", quote := "No aquaculture facility may be sited within" },
+        { kind := .duty, who := "aquaculture facility owner or operator", what := "keep all associated facility structures within sited boundaries", quote := "all structures associated with the facility must" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.103», "a/3", some 3⟩, rules := [{ kind := .duty, who := "permittee", what := "maintain permitted facility site at least twice aquaculture systems area", quote := "permitted site for the aquaculture facility must" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.103», "a/4", some 4⟩, rules := [{ kind := .duty, who := "RA", what := "evaluate siting criteria for proposed offshore operations case-by-case", refs := [⟨UsLaw.Cfr.T50.«s622.101», "a/2/v", some 7⟩], quote := "RA will evaluate siting criteria" },
+        { kind := .power, who := "RA", what := "deny proposed aquaculture site based on significant risks", quote := "RA may deny use of a proposed" },
+        { kind := .duty, who := "RA", what := "deny Gulf Aquaculture Permit and provide determination if site denied", refs := [⟨UsLaw.Cfr.T50.«s622.101», "d/2/ii", some 39⟩], quote := "RA will deny the Gulf Aquaculture Permit" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.103», "b", some 5⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s622_104 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.104», "a", some 0⟩, rules := [{ kind := .duty, who := "NMFS", what := "establish restricted access zone for each aquaculture facility", quote := "NMFS will establish a restricted access zone" },
+        { kind := .effect, who := "restricted access zone boundaries", what := "correspond with coordinates on approved ACOE Section 10 permit", quote := "boundaries of the restricted access zone will" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.104», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "conduct recreational or commercial fishing in restricted access zone", exc := ["aquaculture"], scope := "restricted access zone", quote := "No recreational fishing or commercial fishing" },
+        { kind := .prohibition, who := "fishing vessel", what := "operate in or transit through restricted access zone", exc := ["vessel has signed aquaculture permit onboard"], scope := "restricted access zone", quote := "No fishing vessel may operate" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.104», "c", some 2⟩, rules := [{ kind := .duty, who := "permittee", what := "mark restricted access zone corners with USCG-authorized floating device", scope := "restricted access zone", quote := "permittee must mark the restricted access zone" },
+        { kind := .duty, who := "permittee", what := "display permit number and restricted access text on floating devices", amt := "at least 6 inches height", quote := "Each floating device must clearly display" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s622_105 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.105», "a", some 0⟩, rules := [{ kind := .duty, who := "RA", what := "evaluate proposed aquaculture systems case-by-case and approve or deny", scope := "Gulf EEZ", quote := "RA will evaluate each proposed aquaculture" },
+        { kind := .power, who := "RA", what := "deny proposed aquaculture system or specify conditions of use", quote := "RA may deny use of a proposed" },
+        { kind := .duty, who := "RA", what := "deny Gulf Aquaculture Permit and provide determination upon denial", refs := [⟨UsLaw.Cfr.T50.«s622.101», "d/2/ii", some 39⟩], quote := "RA will deny the Gulf Aquaculture Permit" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.105», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "culture non-eligible, non-native, or genetically engineered species", scope := "Gulf EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.105», "b/1", some 2⟩, ⟨UsLaw.Cfr.T50.«s622.105», "b/2", some 3⟩, ⟨UsLaw.Cfr.T50.«s622.105», "b/3", some 4⟩, ⟨UsLaw.Cfr.T50.«s622.105», "b/4", some 5⟩], quote := "Only the following federally managed species" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.105», "b/1", some 2⟩, rules := [{ kind := .effect, who := "species of coastal migratory pelagic fish", what := "be allowable aquaculture species", scope := "Gulf EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.2», "", none⟩], quote := "Species of coastal migratory pelagic fish" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.105», "b/2", some 3⟩, rules := [{ kind := .effect, who := "species of Gulf reef fish", what := "be allowable aquaculture species", scope := "Gulf EEZ", quote := "Species of Gulf reef fish" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.105», "b/3", some 4⟩, rules := [{ kind := .effect, who := "red drum", what := "be allowable aquaculture species", scope := "Gulf EEZ", quote := "Red drum, Sciaenops ocellatus" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.105», "b/4", some 5⟩, rules := [{ kind := .effect, who := "spiny lobster", what := "be allowable aquaculture species", scope := "Gulf EEZ", quote := "Spiny lobster, Panulirus argus" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s622_106 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Gulf aquaculture permittee", what := "place 25 percent of systems in water", when := "within 2 years of permit issuance", quote := "At least 25 percent of aquaculture systems" },
+        { kind := .duty, who := "Gulf aquaculture permittee", what := "place allowable species in aquaculture systems", when := "within 3 years of permit issuance", quote := "allowable species for aquaculture must be placed" },
+        { kind := .effect, who := "NMFS", what := "failure to comply grounds for permit revocation", quote := "grounds for revocation of the permit." },
+        { kind := .permission, who := "permittee", what := "request 1-year extension to time schedules", cond := ["in event of catastrophe"], refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/1", some 1⟩], quote := "may request a 1-year extension" },
+        { kind := .procedure, who := "permittee", what := "submit extension request in writing to RA", refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/1", some 1⟩], quote := "Requests must be made in writing and submitted" },
+        { kind := .duty, who := "RA", what := "approve or deny extension request", refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/1", some 1⟩], quote := "The RA will approve or deny the request" },
+        { kind := .duty, who := "RA", what := "provide determination and basis in writing to permittee", refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/1", some 1⟩], quote := "provide the determination and the basis for it," }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/2", some 2⟩, rules := [{ kind := .duty, who := "permittee", what := "maintain electronic locating device on each system", quote := "maintain a minimum of one properly functioning" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "permittee", what := "obtain juvenile animals from non-US hatchery", quote := "may only obtain juvenile animals for grow-out" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "permittee", what := "obtain and submit signed hatchery broodstock marking certification", refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/4/iii", some 7⟩], quote := "obtain and submit to NMFS a signed certification" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "permittee", what := "obtain and submit signed hatchery genetic materials certification", refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/4/iii", some 7⟩], quote := "obtain and submit to NMFS signed certification" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/4/iii", some 7⟩, rules := [{ kind := .procedure, who := "permittee", what := "provide certifications each time broodstock acquired or spawned", refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T50.«s622.106», "a/4/ii", some 6⟩], quote := "must be provided to NMFS by the permittee" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/5", some 8⟩, rules := [{ kind := .duty, who := "permittee", what := "provide copy of compliant health certificate", when := "prior to stocking fish", scope := "Gulf EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.101», "a/2/xv", some 20⟩], quote := "provide NMFS a copy of a health certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/6", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with applicable FDA, EPA, and USDA requirements", quote := "Use of drugs, pesticides, and biologics must comply" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/7", some 10⟩, rules := [{ kind := .duty, who := "permittee", what := "conduct feed monitoring compliant with 40 CFR 451.21", cond := ["applicable to the facility"], refs := [⟨UsLaw.Cfr.T40.«s451.21», "", none⟩], quote := "conduct feed monitoring and management practices in compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/8", some 11⟩, rules := [{ kind := .duty, who := "permittee", what := "monitor and report environmental survey parameters per guidelines", quote := "monitor and report the environmental survey parameters" },
+        { kind := .duty, who := "permittee", what := "comply with ACOE and EPA permit monitoring requirements", quote := "comply with all applicable monitoring and reporting requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/9", some 12⟩, rules := [{ kind := .duty, who := "permittee", what := "regularly inspect systems for entanglements or interactions", quote := "regularly inspect approved aquaculture systems, including mooring" },
+        { kind := .duty, who := "permittee", what := "report observed entanglements or interactions", cond := ["entanglements or interactions are observed"], refs := [⟨UsLaw.Cfr.T50.«s622.102», "a/1/i/G", some 21⟩], quote := "they must be reported as specified in § 622.102(a)(1)(i)(G)." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/10", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/10/i", some 14⟩, rules := [{ kind := .duty, who := "transporting vessel", what := "disconnect gangions and hooks and stow below deck", quote := "all gangions and hooks are disconnected" },
+        { kind := .prohibition, who := "transporting vessel", what := "bait hooks", quote := "Hooks cannot be baited." },
+        { kind := .duty, who := "transporting vessel", what := "disconnect buoys from longline gear", quote := "All buoys must be disconnected from the gear;" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/10/ii", some 15⟩, rules := [{ kind := .duty, who := "transporting vessel", what := "disconnect and secure trawl doors", quote := "trawl doors must be disconnected from the trawl" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/10/iii", some 16⟩, rules := [{ kind := .duty, who := "transporting vessel", what := "leave gillnet on drum and stow additional below deck", quote := "A gillnet must be left on the drum." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/10/iv", some 17⟩, rules := [{ kind := .duty, who := "transporting vessel", what := "stow rod and reel and disconnect terminal gear", quote := "A rod and reel must be removed from" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/10/v", some 18⟩, rules := [{ kind := .duty, who := "transporting vessel", what := "store all other fishing gear below deck or unavailable", quote := "All other fishing gear must be stored below" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/11", some 19⟩, rules := [{ kind := .prohibition, who := "person", what := "possess wild fish within restricted access zone", exc := ["authorized broodstock pursuant to (a)(16)"], refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/16", some 24⟩], quote := "possession of any wild fish at or within" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/12", some 20⟩, rules := [{ kind := .prohibition, who := "person", what := "possess wild fish aboard aquaculture vessels, vehicles, aircraft", exc := ["harvesting broodstock authorized by NMFS"], when := "engaged in aquaculture related activities", quote := "Possession and transport of any wild fish aboard" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/13", some 21⟩, rules := [{ kind := .duty, who := "person", what := "maintain cultured finfish whole until landed", quote := "Cultured finfish must be maintained whole with" },
+        { kind := .permission, who := "person", what := "eviscerate, gill, and scale cultured finfish", quote := "Such fish may be eviscerated, gilled, and scaled," },
+        { kind := .duty, who := "person", what := "maintain spiny lobster whole with tail intact until landed", quote := "Spiny lobster must be maintained whole with the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/14", some 22⟩, rules := [{ kind := .definition, who := "offload", what := "remove cultured animals from vessel following offshore harvest", refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/14", some 22⟩], quote := "offload means to remove cultured animals from" },
+        { kind := .prohibition, who := "person", what := "offload cultured animals outside 6 a.m. to 6 p.m.", refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/14", some 22⟩], quote := "Cultured animals may only be offloaded between" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/15", some 23⟩, rules := [{ kind := .duty, who := "transporter", what := "accompany transported cultured animals with valid bill of lading", quote := "Any cultured animals harvested from an aquaculture facility" },
+        { kind := .duty, who := "bill of lading", what := "include species, quantity, landing date/location, permit, purchaser", refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/15", some 23⟩], quote := "The bill of lading must include species name," }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/16/i", some 25⟩, rules := [{ kind := .duty, who := "permittee", what := "submit broodstock harvest request via Web site", when := "at least 30 days prior to harvest", scope := "Gulf", refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/16/i", some 25⟩], quote := "submit a request to the RA via the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/16/ii", some 26⟩, rules := [{ kind := .definition, who := "allowable methods or gear", what := "§ 600.725 gear, or handline or rod for red drum", scope := "EEZ", refs := [⟨UsLaw.Cfr.T50.«s600.725», "", none⟩], quote := "Allowable methods or gear used for broodstock capture" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/16/iii", some 27⟩, rules := [{ kind := .power, who := "RA", what := "deny or modify request for broodstock harvest", refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/16/i", some 25⟩], quote := "The RA may deny or modify a request" },
+        { kind := .duty, who := "RA", what := "provide broodstock harvest determination in writing to permittee", cond := ["request denied or modified"], refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/16/iii", some 27⟩], quote := "the RA will provide the determination and the" },
+        { kind := .duty, who := "permittee", what := "submit harvest report to RA on Web-based form", cond := ["broodstock collection request is approved"], when := "within 15 days after date of harvest", refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/16/iii", some 27⟩], quote := "submit a report to the RA including the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/16/iv", some 28⟩, rules := [{ kind := .duty, who := "person", what := "comply with state laws for state waters broodstock harvest", scope := "state waters", refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/16", some 24⟩], quote := "must comply with all state laws applicable to" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "a/17", some 29⟩, rules := [{ kind := .duty, who := "permittee", what := "provide NMFS and authorized officers access to facility", scope := "Gulf EEZ", quote := "provide NMFS employees and authorized officers access" },
+        { kind := .power, who := "NMFS", what := "enter agreements, delegate, or contract inspection authority", quote := "NMFS may enter into cooperative agreements with States," },
+        { kind := .power, who := "NMFS", what := "require permittee to contract approved non-Federal third party", quote := "NMFS may also require the permittee to contract" },
+        { kind := .prohibition, who := "non-Federal Government third party", what := "be the same entity as the permittee", refs := [⟨UsLaw.Cfr.T50.«s622.106», "a/17", some 29⟩], quote := "may not be the same entity as the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.106», "b", some 30⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s622_107 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.107», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "produce over 12.8 million lb round weight cultured annually", amt := "12.8 million lb", scope := "Gulf EEZ", quote := "No individual, corporation, or other entity will" },
+        { kind := .exemption, who := "hatchery juvenile fish production in Gulf EEZ", what := "limitation on annual aquaculture production", refs := [⟨UsLaw.Cfr.T50.«s622.107», "", none⟩], quote := "Production of juvenile fish by a hatchery in" }] }],
     worded := [none] }
 
-noncomputable def c_s540_1 : Coverage :=
-  { sec := UsLaw.Cfr.T50.«s540.1»,
+noncomputable def c_s622_108 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.108»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«s540.1», "", none⟩, rules := [{ kind := .purpose, who := "Marine Mammal Commission", what := "act in accordance with Executive Order 12356", quote := "It is the policy of the Marine" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s622.108», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.108», "a/1", some 1⟩, rules := [{ kind := .power, who := "NMFS", what := "order movement restrictions and removal of cultured animals", cond := ["reference lab confirms pathogen and significant threat determined"], quote := "NMFS, in cooperation with USDA's APHIS, may" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.108», "a/2", some 2⟩, rules := [{ kind := .power, who := "NMFS", what := "sample cultured animals to determine genetic lineage", quote := "NMFS may sample cultured animals to determine genetic" },
+        { kind := .duty, who := "NMFS", what := "order removal of all cultured animals of specified species", cond := ["transgenic or genetically engineered animals used or possessed"], quote := "will order the removal of all cultured animals" },
+        { kind := .power, who := "NMFS", what := "enter agreements, delegate, or contract genetic testing authority", quote := "NMFS may enter into cooperative agreements with States," },
+        { kind := .power, who := "NMFS", what := "require permittee to contract approved non-Federal third party", quote := "NMFS may also require the permittee to contract" },
+        { kind := .prohibition, who := "non-Federal Government third party", what := "be the same entity as the permittee", refs := [⟨UsLaw.Cfr.T50.«s622.108», "a/2", some 2⟩], quote := "may not be the same entity as the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.108», "b", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s622_109 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.109», "", none⟩, rules := [{ kind := .power, who := "RA", what := "establish or modify specified offshore marine aquaculture items", scope := "Gulf", refs := [⟨UsLaw.Cfr.T50.«s622.109», "a", some 0⟩], quote := "RA may establish or modify the items in" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.109», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.109», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s622_11 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.11», "", none⟩, rules := [{ kind := .purpose, who := "this section", what := "describes general applicability provisions for bag and possession limits", quote := "describes the general applicability provisions for" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.11», "a/1", some 1⟩, rules := [{ kind := .effect, who := "bag and possession limits", what := "apply for species or species group in or from EEZ", scope := "EEZ", quote := "bag and possession limits apply for" },
+        { kind := .effect, who := "bag limits", what := "apply to a person on a daily basis", exc := ["specified otherwise"], quote := "bag limits apply to a person" },
+        { kind := .effect, who := "a person", what := "limited to single bag limit for trip over one day", exc := ["specified otherwise"], quote := "limited to a single bag limit" },
+        { kind := .effect, who := "possession limits", what := "apply to person on trip after first 24 hours", exc := ["specified otherwise"], quote := "possession limits apply to a person" },
+        { kind := .effect, who := "bag and possession limits", what := "apply to person fishing in EEZ in any manner", exc := ["on permitted commercial vessel not charter/headboat"], scope := "EEZ", quote := "apply to a person who fishes" },
+        { kind := .effect, who := "bag and possession limits", what := "apply when vessel is operating as charter vessel or headboat", quote := "apply when the vessel is operating" },
+        { kind := .prohibition, who := "person who fishes in EEZ", what := "not combine EEZ bag limit with state waters limit", scope := "EEZ", quote := "not combine a bag limit specified" },
+        { kind := .prohibition, who := "any person", what := "not transfer bag limit species taken in EEZ at sea", scope := "EEZ", quote := "not be transferred at sea, regardless" },
+        { kind := .prohibition, who := "any person", what := "not transfer bag limit species taken in EEZ in EEZ", scope := "EEZ", quote := "such fish may not be transferred" },
+        { kind := .duty, who := "operator of a vessel", what := "ensure bag and possession limits are not exceeded", scope := "EEZ", quote := "operator of a vessel that fishes" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.11», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.11», "b", some 3⟩, rules := [] }],
+    worded := [none, some 1, some 2, some 3] }
+
+noncomputable def c_s622_13 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not engage in permitted activity without valid permit, license, endorsement", quote := "Engage in an activity for which" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "not falsify application information for permit, license, or endorsement", quote := "Falsify information on an application for" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "c", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fail to display permit, license, endorsement, or required identification", quote := "Fail to display a permit, license" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "d", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "not falsify or fail to submit info or comply with inspection", quote := "Falsify or fail to maintain, submit" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "e", some 4⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fail to make fish or parts available for inspection", quote := "Fail to make a fish, or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "f", some 5⟩, rules := [{ kind := .prohibition, who := "any person", what := "not falsify or fail to display vessel and gear identification", quote := "Falsify or fail to display and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "g", some 6⟩, rules := [{ kind := .prohibition, who := "any person", what := "not harvest or possess fish if charter/headboat reports not submitted", quote := "Harvest or possess fish if the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "h", some 7⟩, rules := [{ kind := .prohibition, who := "any person", what := "not first receive fish if required reports not submitted", refs := [⟨UsLaw.Cfr.T50.«s622.5», "c", some 9⟩], quote := "First receive fish from federally permitted" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "i", some 8⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fail to comply with ITQ coupon requirements or restrictions", refs := [⟨UsLaw.Cfr.T50.«s622.172», "", none⟩], quote := "Fail to comply with any requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "j", some 9⟩, rules := [{ kind := .prohibition, who := "any person", what := "not possess, receive, or offload wreckfish except as specified", refs := [⟨UsLaw.Cfr.T50.«s622.172», "", none⟩], quote := "Possess wreckfish as specified in § 622.172" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "k", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "k/1", some 11⟩, rules := [{ kind := .prohibition, who := "any person", what := "not transfer wreckfish except as specified", refs := [⟨UsLaw.Cfr.T50.«s622.172», "", none⟩], quote := "A wreckfish, as specified in § 622.172" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "k/2", some 12⟩, rules := [{ kind := .prohibition, who := "any person", what := "not transfer limited-harvest species as specified in part", quote := "A limited-harvest species, as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "k/3", some 13⟩, rules := [{ kind := .prohibition, who := "any person", what := "not transfer species subject to bag limit as specified", quote := "A species/species group subject to a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "k/4", some 14⟩, rules := [{ kind := .prohibition, who := "any person", what := "not transfer snapper-grouper from vessel with unauthorized gear", refs := [⟨UsLaw.Cfr.T50.«s622.188», "", none⟩], quote := "South Atlantic snapper-grouper from a vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "k/5", some 15⟩, rules := [{ kind := .prohibition, who := "any person", what := "not transfer species subject to commercial trip limit", quote := "A species subject to a commercial" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "l", some 16⟩, rules := [{ kind := .prohibition, who := "any person", what := "not use/possess prohibited gear or possess fish associated with it", quote := "Use or possess prohibited gear or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "m", some 17⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fish, harvest, possess prohibited/excess species, molest lobster eggs", quote := "Fish for, harvest, or possess" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "n", some 18⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fish in violation of seasonal and/or area closures", quote := "Fish in violation of the prohibitions" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "o", some 19⟩, rules := [{ kind := .prohibition, who := "any person", what := "not harvest, possess, offload, sell, purchase excess seasonal fish", quote := "Harvest, possess, offload, sell, or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "p", some 20⟩, rules := [{ kind := .prohibition, who := "any person", what := "not possess, fail to release, or trade undersized fish", exc := ["allowed for mackerels and spiny lobster"], quote := "possess undersized fish, fail to release" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "q", some 21⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fail to maintain fish intact through offloading ashore", quote := "Fail to maintain a fish intact" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "r", some 22⟩, rules := [{ kind := .prohibition, who := "any person", what := "not exceed bag or possession limit", quote := "Exceed a bag or possession limit" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "s", some 23⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fail to comply with trap and pot limitations", quote := "Fail to comply with the limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "t", some 24⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fail to comply with species-specific limitations", quote := "Fail to comply with the species-specific" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "u", some 25⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fail to comply with post-closure restrictions", quote := "Fail to comply with the restrictions" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "v", some 26⟩, rules := [{ kind := .prohibition, who := "any person", what := "not possess, land, purchase, or sell excess commercial trip limit", quote := "Possess on board a vessel or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "w", some 27⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fail to comply with sale/purchase restrictions", quote := "Fail to comply with the restrictions" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "x", some 28⟩, rules := [{ kind := .prohibition, who := "any person", what := "not interfere with fishing or obstruct/damage gear or vessel", quote := "Interfere with fishing or obstruct or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "y", some 29⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fail to comply with observer coverage requirements", quote := "Fail to comply with the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "z", some 30⟩, rules := [{ kind := .prohibition, who := "any person", what := "not assault, resist, oppose, impede, intimidate, interfere with observer", quote := "Assault, resist, oppose, impede, intimidate" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "aa", some 31⟩, rules := [{ kind := .prohibition, who := "any person", what := "not prohibit or bar observer from conducting duties aboard vessel", quote := "Prohibit or bar by command, impediment" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "bb", some 32⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fish for or possess golden crab outside permitted zone", scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.241», "", none⟩], quote := "Fish for or possess golden crab" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "cc", some 33⟩, rules := [{ kind := .prohibition, who := "any person", what := "not falsify info regarding BRD testing application or testing", refs := [⟨UsLaw.Cfr.T50.«s622.53», "", none⟩, ⟨UsLaw.Cfr.T50.«s622.207», "", none⟩], quote := "Falsify information submitted regarding an" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "dd", some 34⟩, rules := [{ kind := .prohibition, who := "any person", what := "not make false statement to authorized officer regarding VMS", quote := "Make a false statement, oral or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "ee", some 35⟩, rules := [{ kind := .prohibition, who := "any person", what := "not operate or own required-operator vessel without permitted operator", quote := "Operate or own a vessel that" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "ff", some 36⟩, rules := [{ kind := .prohibition, who := "any person", what := "not operate/own vessel with person whose operator permit is revoked/suspended", quote := "own or operate such vessel with" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "gg", some 37⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fail to comply with VMS provisions", quote := "Fail to comply with any provision" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "hh", some 38⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fail to comply with protected species conservation measure", quote := "Fail to comply with the protected" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "ii", some 39⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fail to comply with Gulf red snapper/grouper/tilefish IFQ programs", refs := [⟨UsLaw.Cfr.T50.«s622.21», "", none⟩, ⟨UsLaw.Cfr.T50.«s622.22», "", none⟩], quote := "Fail to comply with any provision" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "jj", some 40⟩, rules := [{ kind := .prohibition, who := "any person", what := "not falsify info submitted regarding IFQ programs", refs := [⟨UsLaw.Cfr.T50.«s622.21», "", none⟩, ⟨UsLaw.Cfr.T50.«s622.22», "", none⟩], quote := "Falsify any information required to" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "kk", some 41⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fail to comply with spiny lobster import prohibitions", quote := "Fail to comply with the Caribbean" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "ll", some 42⟩, rules := [{ kind := .prohibition, who := "any person", what := "not possess spiny lobster trap in EEZ at unauthorized time", scope := "EEZ", quote := "Possess a Gulf of America or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "mm", some 43⟩, rules := [{ kind := .prohibition, who := "any person", what := "not harvest spiny lobster by diving without measuring device", quote := "Harvest or attempt to harvest a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "nn", some 44⟩, rules := [{ kind := .prohibition, who := "any person", what := "not possess spiny lobsters exceeding net/trawl limits aboard vessel", quote := "Possess Gulf of America or South" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "oo", some 45⟩, rules := [{ kind := .prohibition, who := "any person", what := "not operate vessel fishing/possessing spiny lobsters exceeding cumulative limit", scope := "EEZ", quote := "Operate a vessel that fishes for" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "pp", some 46⟩, rules := [{ kind := .prohibition, who := "any person", what := "not fail to comply with Offshore Marine Aquaculture program", scope := "Gulf of Mexico", quote := "Fail to comply with any provision" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "qq", some 47⟩, rules := [{ kind := .prohibition, who := "any person", what := "not falsify info submitted regarding Offshore Marine Aquaculture program", scope := "Gulf of Mexico", quote := "Falsify any information required to" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "rr", some 48⟩, rules := [{ kind := .prohibition, who := "any person", what := "not land Gulf cultured aquaculture species at non-U.S. ports", exc := ["first landed at U.S. port"], scope := "Gulf of Mexico", quote := "Land allowable aquaculture species cultured" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.13», "ss", some 49⟩, rules := [{ kind := .prohibition, who := "any person", what := "not violate or fail to comply with any provision of part", quote := "Fail to comply with any other" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49] }
+
+noncomputable def c_s622_15 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.15», "", none⟩, rules := [{ kind := .purpose, who := "this section", what := "cross-references coral protective restrictions in Gulf and South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.74», "", none⟩, ⟨UsLaw.Cfr.T50.«s622.224», "", none⟩], quote := "See §§ 622.74 and 622.224, respectively" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s401_4, c_s401_5, c_s401_6, c_s401_7, c_s401_8, c_s401_9, c_s402_01, c_s402_02, c_s402_03, c_s402_04, c_s402_05, c_s402_06, c_s402_07, c_s402_08, c_s402_09, c_s402_10, c_s402_11, c_s402_12, c_s402_13, c_s402_14, c_s402_15, c_s402_16, c_s402_30, c_s402_31, c_s402_32, c_s402_33, c_s402_34, c_s402_40, c_s402_41, c_s402_42, c_s402_43, c_s402_44, c_s402_45, c_s402_46, c_s402_47, c_s402_48, c_s403_01, c_s403_02, c_s403_03, c_s403_04, c_s403_05, c_s403_06, c_s403_07, c_s403_08, c_s404_1, c_s404_10, c_s404_11, c_s404_12, c_s404_2, c_s404_3, c_s404_4, c_s404_5, c_s404_6, c_s404_7, c_s404_8, c_s404_9, c_s424_01, c_s424_02, c_s424_03, c_s424_10, c_s424_11, c_s424_12, c_s424_13, c_s424_14, c_s424_15, c_s424_16, c_s424_17, c_s424_18, c_s424_19, c_s424_20, c_s424_21, c_s450_01, c_s451_01, c_s451_02, c_s451_03, c_s452_01, c_s452_02, c_s452_03, c_s452_04, c_s452_05, c_s452_06, c_s452_07, c_s452_08, c_s452_09, c_s453_01, c_s453_02, c_s453_03, c_s453_04, c_s453_05, c_s453_06, c_s501_1, c_s501_2, c_s501_3, c_s501_4, c_s501_5, c_s501_6, c_s501_7, c_s501_8, c_s501_9, c_s510_1, c_s510_2, c_s510_3, c_s510_4, c_s510_5, c_s510_6, c_s510_7, c_s510_8, c_s510_9, c_s520_1, c_s520_2, c_s520_3, c_s520_4, c_s520_5, c_s520_6, c_s520_7, c_s530_1, c_s530_2, c_s530_3, c_s530_4, c_s540_1]
+noncomputable def c_s622_16 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.16», "", none⟩, rules := [{ kind := .purpose, who := "this section", what := "cross-references fishing and gear restrictions in South Atlantic SMZs", refs := [⟨UsLaw.Cfr.T50.«s622.182», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s622.382», "a/1/v", some 6⟩], quote := "See §§ 622.182(a) and 622.382(a)(1)(v), respectively" }] }],
+    worded := [none] }
+
+noncomputable def c_s622_17 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.17», "", none⟩, rules := [{ kind := .purpose, who := "this section", what := "cross-references Gulf reef fish protective restrictions in Gulf EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.34», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s622.34», "a/3", some 6⟩], quote := "See § 622.34, paragraphs (a)(1)" }] }],
+    worded := [none] }
+
+noncomputable def c_s622_170 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.170»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "a", some 0⟩, rules := [{ kind := .duty, who := "person aboard vessel", what := "have unlimited or trip-limited snapper-grouper permit on board", cond := ["seeking bag-limit exemption, selling, directed tilefish, longlining, pot"], refs := [⟨UsLaw.Cfr.T50.«s622.171», "", none⟩], quote := "either a commercial vessel permit for" },
+        { kind := .effect, who := "vessel with trip-limited commercial permit", what := "limited on any trip to 225 lb of snapper-grouper", amt := "225 lb", quote := "limited on any trip to 225" },
+        { kind := .duty, who := "person aboard vessel", what := "have wreckfish permit and commercial snapper-grouper permit on board", cond := ["bag-limit exemption, fishing under quota, selling wreckfish"], refs := [⟨UsLaw.Cfr.T50.«s622.172», "", none⟩], quote := "commercial vessel permit for wreckfish and" },
+        { kind := .duty, who := "applicant", what := "be wreckfish shareholder and vessel owner or employee of shareholder", cond := ["applying for commercial vessel wreckfish permit"], quote := "applicant must be a wreckfish shareholder" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "b", some 3⟩, rules := [{ kind := .duty, who := "person aboard charter vessel or headboat", what := "have valid charter vessel/headboat permit on board", cond := ["fishing for or possessing South Atlantic snapper-grouper"], refs := [⟨UsLaw.Cfr.T50.«s622.2», "", none⟩], quote := "valid charter vessel/headboat permit for South" },
+        { kind := .permission, who := "charter vessel or headboat", what := "have both charter vessel/headboat and commercial vessel permits", quote := "may have both a charter vessel/headboat" },
+        { kind := .duty, who := "person aboard charter vessel or headboat", what := "adhere to bag limits", when := "operating as charter vessel or headboat", quote := "person aboard must adhere to the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "d", some 9⟩, rules := [{ kind := .other, who := "applicant", what := "follow general permit procedures under § 622.4", refs := [⟨UsLaw.Cfr.T50.«s622.4», "", none⟩], quote := "See § 622.4 for information regarding" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "e", some 10⟩, rules := [{ kind := .duty, who := "person aboard vessel", what := "have valid South Atlantic black sea bass pot endorsement on board", cond := ["using black sea bass pot in EEZ"], quote := "valid South Atlantic black sea bass" },
+        { kind := .effect, who := "expired permit or endorsement", what := "deemed not valid", quote := "permit or endorsement that has expired" },
+        { kind := .duty, who := "holder", what := "renew black sea bass pot endorsement annually", quote := "endorsement must be renewed annually and" },
+        { kind := .power, who := "RA", what := "renew endorsement", cond := ["vessel has valid permit or concurrent renewal"], quote := "may only be renewed if the" },
+        { kind := .prohibition, who := "RA", what := "reissue endorsement", cond := ["revoked or renewal application not received within 1 year"], quote := "RA will not reissue this endorsement" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "e/1", some 11⟩, rules := [{ kind := .duty, who := "person", what := "hold valid snapper-grouper permit with 2,500 lb pot landings average", cond := ["seeking initial black sea bass pot endorsement"], amt := "2500 lb", quote := "averaging at least 2,500 lb" },
+        { kind := .exemption, who := "person", what := "excluded from initial pot endorsement eligibility", cond := ["permit is trip-limited or had no pot landings 2008-2010"], quote := "Excluded from this eligibility, are trip-limited" },
+        { kind := .effect, who := "NMFS", what := "attribute black sea bass landings to current permit owner", quote := "attribute all applicable black sea bass landings" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "e/2", some 12⟩, rules := [{ kind := .duty, who := "RA", what := "mail pot endorsement to eligible permittee via certified mail", when := "on or about June 1, 2012", quote := "RA will mail each eligible permittee" },
+        { kind := .duty, who := "eligible permittee", what := "contact RA to clarify endorsement status", cond := ["endorsement not received"], when := "no later than July 1, 2012", quote := "must contact the RA no later" },
+        { kind := .right, who := "denied permittee", what := "appeal initial eligibility determination to RA", quote := "may appeal to the RA" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "e/3", some 13⟩, rules := [{ kind := .other, who := "appellant", what := "appeal only eligibility, landings accuracy, or landings assignment", quote := "only items subject to appeal are" },
+        { kind := .prohibition, who := "RA", what := "consider hardship factors in appeals", quote := "Appeals based on hardship factors will" },
+        { kind := .procedure, who := "appellant", what := "submit appeal with documentation to RA postmarked by October 1, 2012", when := "postmarked no later than October 1, 2012", quote := "Appeals must be submitted to the" },
+        { kind := .duty, who := "RA", what := "review appeals, render final decisions, and advise appellant", quote := "RA will review all appeals, render" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "e/3/i", some 14⟩, rules := [{ kind := .effect, who := "NMFS snapper-grouper records", what := "deemed sole basis for determining permit ownership", quote := "records of snapper-grouper permits are the" },
+        { kind := .duty, who := "person", what := "document continuity of ownership", cond := ["claiming permit eligibility under different vessel name"], quote := "must document his/her continuity of" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "e/3/ii", some 15⟩, rules := [{ kind := .effect, who := "NMFS logbooks", what := "deemed basis for landings data appeals for 1999-2010", quote := "based on NMFS' logbook records" },
+        { kind := .power, who := "RA", what := "use compliant state landings records submitted by December 31, 2011", cond := ["NMFS logbooks are not available"], quote := "RA may use state landings records" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "e/4", some 16⟩, rules := [{ kind := .permission, who := "entities holding or obtaining unlimited permit", what := "transfer valid or renewable black sea bass pot endorsement", quote := "may be transferred between any two" },
+        { kind := .permission, who := "holder", what := "transfer endorsement independently from unlimited permit", quote := "transferred independently from the South Atlantic" },
+        { kind := .effect, who := "NMFS", what := "attribute black sea bass landings to associated unlimited permit", quote := "attribute black sea bass landings to" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "e/5", some 17⟩, rules := [{ kind := .exemption, who := "applicant", what := "exempt from fee for initial pot endorsement issuance", quote := "No fee applies to initial issuance" },
+        { kind := .duty, who := "applicant", what := "submit calculated administrative fee with renewal or replacement application", quote := "appropriate fee must accompany each application" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "f", some 18⟩, rules := [{ kind := .duty, who := "person aboard vessel", what := "have South Atlantic golden tilefish longline endorsement on board", cond := ["fishing or possessing golden tilefish using longline gear"], quote := "South Atlantic golden tilefish longline endorsement" },
+        { kind := .effect, who := "expired permit or endorsement", what := "deemed not valid", quote := "permit or endorsement that has expired is" },
+        { kind := .duty, who := "holder", what := "renew golden tilefish longline endorsement annually", quote := "endorsement must be renewed annually and" },
+        { kind := .power, who := "RA", what := "renew golden tilefish longline endorsement", cond := ["vessel has valid permit or concurrent renewal"], quote := "may only be renewed if the associated" },
+        { kind := .prohibition, who := "RA", what := "reissue endorsement", cond := ["revoked or renewal application not received within 1 year"], quote := "RA will not reissue this endorsement if" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "f/1", some 19⟩, rules := [{ kind := .duty, who := "person", what := "hold valid snapper-grouper permit with 5,000 lb longline average", cond := ["seeking initial golden tilefish longline endorsement"], amt := "5000 lb", quote := "averaging at least 5,000 lb" },
+        { kind := .effect, who := "NMFS", what := "attribute applicable golden tilefish landings to current permit owner", quote := "attribute all applicable golden tilefish landings" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "f/2", some 20⟩, rules := [{ kind := .duty, who := "RA", what := "mail golden tilefish longline endorsement via certified mail", when := "on or about April 23, 2013", quote := "RA will mail each eligible permittee" },
+        { kind := .duty, who := "eligible permittee", what := "contact RA to clarify endorsement status", cond := ["endorsement not received"], when := "no later than May 23, 2013", quote := "must contact the RA no later than" },
+        { kind := .right, who := "denied permittee", what := "appeal initial eligibility determination to RA", quote := "may appeal to the RA" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "f/3", some 21⟩, rules := [{ kind := .other, who := "appellant", what := "appeal only eligibility, landings accuracy, or landings assignment", quote := "only items subject to appeal are initial" },
+        { kind := .prohibition, who := "RA", what := "consider hardship factors in appeals", quote := "Appeals based on hardship factors will not" },
+        { kind := .procedure, who := "appellant", what := "submit appeal with documentation postmarked by August 21, 2013", when := "postmarked no later than August 21, 2013", quote := "postmarked no later than August 21," },
+        { kind := .duty, who := "National Appeals Office", what := "review, evaluate, and render recommendations on appeals to RA", quote := "National Appeals Office will review, evaluate" },
+        { kind := .duty, who := "RA", what := "review appeal, render final decision, and advise appellant", quote := "RA will then review each appeal" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "f/3/i", some 22⟩, rules := [{ kind := .effect, who := "NMFS snapper-grouper records", what := "deemed sole basis for determining permit ownership", quote := "records of snapper-grouper permits are the sole" },
+        { kind := .duty, who := "person", what := "document continuity of ownership with appeal", cond := ["claiming eligibility under different vessel name"], quote := "must document his or her continuity" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "f/3/ii", some 23⟩, rules := [{ kind := .effect, who := "NMFS logbooks", what := "deemed basis for landings data appeals for 2006-2011", cond := ["submitted on or before October 31, 2012"], quote := "based on NMFS' logbook records, submitted" },
+        { kind := .power, who := "RA", what := "use compliant state landings records submitted by October 31, 2012", cond := ["NMFS logbooks not available"], quote := "RA may use state landings records or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "f/4", some 24⟩, rules := [{ kind := .permission, who := "entities holding or obtaining unlimited permit", what := "transfer valid or renewable golden tilefish endorsement", quote := "may be transferred between any two entities" },
+        { kind := .permission, who := "holder", what := "transfer endorsement independently from unlimited permit", quote := "transferred independently from the South Atlantic snapper-grouper" },
+        { kind := .effect, who := "NMFS", what := "attribute golden tilefish landings to associated unlimited permit", quote := "attribute golden tilefish landings to the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "f/5", some 25⟩, rules := [{ kind := .exemption, who := "applicant", what := "exempt from fee for initial golden tilefish endorsement issuance", quote := "No fee applies to the initial issuance" },
+        { kind := .duty, who := "applicant", what := "submit calculated administrative fee with renewal, replacement, or transfer application", quote := "appropriate fee must accompany each application for" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "c/1", some 7⟩, rules := [{ kind := .duty, who := "dealer", what := "obtain Gulf and South Atlantic dealer permit", cond := ["first receiving South Atlantic snapper-grouper from EEZ"], quote := "Gulf and South Atlantic dealer permit" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.170», "c/2", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "have valid state wholesaler's license and physical fixed-location facility", cond := ["applying for dealer permit or endorsement"], quote := "applicant must have a valid state" }] }],
+    worded := [some 0, some 3, some 6, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s622_171 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.171»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.171», "a", some 0⟩, rules := [{ kind := .effect, who := "commercial vessel permits for South Atlantic snapper-grouper", what := "valid only if issued under limited access criteria in FMP", quote := "only valid commercial vessel permits for" },
+        { kind := .effect, who := "commercial vessel permit for South Atlantic snapper-grouper", what := "classified as transferable commercial permit or trip-limited commercial permit", quote := "permit for South Atlantic snapper-grouper is" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.171», "b", some 1⟩, rules := [{ kind := .effect, who := "snapper-grouper limited access permit", what := "valid only for vessel and owner named on permit", quote := "permit is valid only for the" },
+        { kind := .duty, who := "permit holder", what := "submit application for transfer to RA", cond := ["changing vessel or owner"], quote := "application for transfer must be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.171», "b/1/i", some 3⟩, rules := [{ kind := .permission, who := "owner of vessel with transferable permit", what := "request transfer of permit to another vessel owned by same entity", quote := "may request that the RA transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.171», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.171», "b/1/ii/A", some 5⟩, rules := [{ kind := .permission, who := "owner", what := "transfer permit upon vessel change of ownership between specified family members", quote := "From one to another of the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.171», "b/1/ii/B", some 6⟩, rules := [{ kind := .permission, who := "owner", what := "transfer permit to corporation whose shares are held by individual/family", quote := "From an individual to a corporation" },
+        { kind := .duty, who := "applicant", what := "submit current annual report specifying all shareholders", cond := ["applying for transfer or renewal of permit under (b)(1)(ii)(B)"], refs := [⟨UsLaw.Cfr.T50.«s622.171», "b/1/ii/B", some 6⟩], quote := "must be accompanied by a current" },
+        { kind := .prohibition, who := "RA", what := "renew permit", cond := ["annual report shows new shareholder outside specified family members"], quote := "permit will not be renewed if" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.171», "b/1/iii", some 7⟩, rules := [{ kind := .duty, who := "person", what := "obtain and exchange two permits for one new permit", cond := ["acquiring limited access transferable permit"], exc := ["transfer under (b)(1)(i) or (ii)"], refs := [⟨UsLaw.Cfr.T50.«s622.171», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T50.«s622.171», "b/1/ii", some 4⟩], quote := "must obtain and exchange two such" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.171», "b/1/iv", some 8⟩, rules := [{ kind := .effect, who := "transfer under (b)(1)(ii)", what := "constitutes transfer of vessel's entire catch history to new owner", refs := [⟨UsLaw.Cfr.T50.«s622.171», "b/1/ii", some 4⟩], quote := "constitute a transfer of the vessel's" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.171», "b/2", some 9⟩, rules := [{ kind := .permission, who := "owner of vessel with trip-limited permit", what := "request transfer of permit to another vessel owned by same entity", quote := "may request that the RA transfer the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.171», "c", some 10⟩, rules := [{ kind := .prohibition, who := "NMFS", what := "reissue commercial vessel permit for South Atlantic snapper-grouper", cond := ["revoked or renewal application not received within 1 year"], quote := "NMFS will not reissue a commercial" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s622_172 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.172»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.172», "", none⟩, rules := [{ kind := .effect, who := "wreckfish", what := "section applies to wreckfish in or from South Atlantic EEZ", scope := "South Atlantic EEZ", quote := "apply to wreckfish in or from" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.172», "a", some 0⟩, rules := [{ kind := .procedure, who := "person", what := "percentage shares were assigned at beginning of program", quote := "percentage shares of the quota for" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.172», "a/1/ii", some 3⟩, rules := [{ kind := .procedure, who := "NMFS", what := "redistribute inactive shares proportionately among remaining shareholders", quote := "will be redistributed proportionately among remaining" },
+        { kind := .definition, who := "inactive shares", what := "shares held by shareholders without wreckfish landings during specified period", quote := "Inactive shares are, for purposes" },
+        { kind := .duty, who := "RA", what := "reserve 1.401 percent of wreckfish ITQ shares", when := "during 2012-2013 fishing year", amt := "1.401 percent", refs := [⟨UsLaw.Cfr.T50.«s622.172», "a/1/ii", some 3⟩], quote := "RA will reserve 1.401 percent" },
+        { kind := .duty, who := "NMFS", what := "distribute remaining portion of 1.401-percent share among remaining shareholders", quote := "NMFS will distribute any portion" },
+        { kind := .duty, who := "appellant", what := "submit appeals postmarked no later than January 24, 2013", when := "postmarked no later than January 24, 2013", quote := "Appeals must be submitted to" },
+        { kind := .power, who := "RA", what := "review appeals, render final decisions, and advise appellant", quote := "RA will review and evaluate all" },
+        { kind := .prohibition, who := "RA", what := "consider appeals based on hardship factors", quote := "Appeals based on hardship factors will" },
+        { kind := .duty, who := "RA", what := "determine outcome of appeals based on NMFS logbooks or state records", quote := "RA will determine the outcome" },
+        { kind := .duty, who := "appellant", what := "submit NMFS logbooks or state landings records supporting appeal", quote := "Appellants must submit NMFS' logbooks" },
+        { kind := .permission, who := "person", what := "transfer all or a portion of percentage shares", quote := "All or a portion of a" },
+        { kind := .duty, who := "person", what := "report share transfer on form available from RA", quote := "Transfer of shares must be reported" },
+        { kind := .duty, who := "RA", what := "confirm each transfer of shares in writing", quote := "RA will confirm, in writing" },
+        { kind := .effect, who := "transfer of shares", what := "effective date is confirmation date provided by RA", quote := "effective date of each transfer is" },
+        { kind := .duty, who := "NMFS", what := "charge fee for each transfer of shares", refs := [⟨UsLaw.Cfr.T50.«s622.172», "a/2", some 6⟩], quote := "NMFS charges a fee for each" },
+        { kind := .prohibition, who := "NMFS", what := "charge fee exceeding costs", quote := "fee may not exceed such costs" },
+        { kind := .duty, who := "person", what := "submit appropriate fee with each transfer form", quote := "appropriate fee must accompany each transfer" },
+        { kind := .prohibition, who := "person", what := "hold ITQ shares in excess of 49 percent", amt := "49 percent", quote := "hold ITQ shares in excess of" },
+        { kind := .effect, who := "corporation's total ITQ share", what := "calculated by adding corporation shares to shares in another corporation", quote := "corporation's total ITQ share is determined" },
+        { kind := .effect, who := "individual's total ITQ share", what := "calculated by adding individual shares to equivalent corporate share held", quote := "individual's total ITQ share is determined" },
+        { kind := .duty, who := "corporation", what := "provide RA shareholder identities and share percentages", quote := "corporation must provide the RA" },
+        { kind := .duty, who := "corporation", what := "provide updated information to RA within 30 days of change", when := "within 30 days of change", quote := "provide updated information to the RA" },
+        { kind := .duty, who := "corporation", what := "provide information when commercial wreckfish permit is renewed or transferred", quote := "information must also be provided" },
+        { kind := .duty, who := "RA", what := "provide each shareholder annually with list of shareholders and shares", when := "annually, on or about March 1", quote := "RA will provide each wreckfish" },
+        { kind := .duty, who := "RA", what := "calculate each wreckfish shareholder's ITQ annually", when := "annually, as soon after March 1", quote := "RA will calculate each wreckfish" },
+        { kind := .effect, who := "ITQ", what := "product of TAC, conversion factor, and shareholder percentage share", quote := "Each ITQ is the product of" },
+        { kind := .duty, who := "RA", what := "provide shareholder with ITQ coupons totaling ITQ and calculation copy", quote := "RA will provide each wreckfish shareholder" },
+        { kind := .permission, who := "wreckfish shareholder", what := "transfer ITQ coupon to another shareholder by completing sale endorsement", quote := "ITQ coupon may be transferred from" },
+        { kind := .prohibition, who := "person", what := "possess ITQ coupon unless issued to person, agent, or endorsed transferee", quote := "ITQ coupon may be possessed only" },
+        { kind := .prohibition, who := "person", what := "possess wreckfish exceeding total ITQ coupons on board", refs := [⟨UsLaw.Cfr.T50.«s622.172», "c/4/i", some 14⟩], quote := "In an amount exceeding the total" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.172», "c/4/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.172», "c/4/ii", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "possess wreckfish without required trip logbook forms on board", refs := [⟨UsLaw.Cfr.T50.«s622.176», "a/3/i", some 4⟩], quote := "That does not have on board" },
+        { kind := .duty, who := "person", what := "affix signature and date in ink to ITQ coupons prior to trip termination", when := "prior to termination of a trip", refs := [⟨UsLaw.Cfr.T50.«s622.176», "a/3/i", some 4⟩], quote := "signature and date signed must be" },
+        { kind := .duty, who := "person", what := "separate Fisherman part and submit with required logbook forms", refs := [⟨UsLaw.Cfr.T50.«s622.176», "a/3/i", some 4⟩], quote := "Fisherman” part of each such coupon" },
+        { kind := .duty, who := "person", what := "give Fish House coupon part to dealer receiving wreckfish", refs := [⟨UsLaw.Cfr.T50.«s622.170», "c/1", some 7⟩], quote := "Fish House” part of each such" },
+        { kind := .prohibition, who := "person", what := "transfer wreckfish to other than Gulf and South Atlantic dealer permit holder", refs := [⟨UsLaw.Cfr.T50.«s622.170», "c/1", some 7⟩], quote := "Wreckfish may be transferred only to" },
+        { kind := .prohibition, who := "dealer", what := "first receive wreckfish from vessel lacking commercial wreckfish permit", refs := [⟨UsLaw.Cfr.T50.«s622.170», "a/2", some 2⟩], quote := "dealer may first receive wreckfish only" },
+        { kind := .duty, who := "dealer", what := "receive coupon parts, enter permit and date, sign, and submit with reports", refs := [⟨UsLaw.Cfr.T50.«s622.5», "c", some 9⟩], quote := "dealer must receive the “Fish House" },
+        { kind := .duty, who := "vessel owner, vessel operator, dealer", what := "make all ITQ coupons in possession available to authorized officer", quote := "make available to an authorized officer" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.172», "d/1", some 21⟩, rules := [{ kind := .prohibition, who := "person", what := "transfer wreckfish taken in EEZ at sea or transfer wreckfish in EEZ", scope := "South Atlantic EEZ", quote := "may not be transferred at sea" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.172», "d/2", some 22⟩, rules := [{ kind := .effect, who := "wreckfish", what := "presumed harvested from EEZ unless accompanied by required documentation", exc := ["accompanied by documentation that it was"], scope := "South Atlantic coastal state shoreward", quote := "will be presumed to have been" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.172», "d/3", some 23⟩, rules := [{ kind := .prohibition, who := "person", what := "offload wreckfish except between 8 a.m. and 5 p.m. local time", when := "between 8 a.m. and 5 p.m. local time", quote := "offloaded from a fishing vessel only" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.172», "d/4", some 24⟩, rules := [{ kind := .duty, who := "wreckfish shareholder, vessel operator", what := "advise NMFS Office for Law Enforcement not less than 24 hours before offloading", cond := ["offloaded at location other than dealer's fixed facility"], when := "not less than 24 hours prior", refs := [⟨UsLaw.Cfr.T50.«s622.170», "c/1", some 7⟩], quote := "advise the NMFS Office for Law" }] }],
+    worded := [none, some 0, some 3, some 14, some 15, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s622_176 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.176»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.176», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner, vessel operator", what := "maintain fishing record and submit if selected by SRD", cond := ["selected to report by the SRD"], refs := [⟨UsLaw.Cfr.T50.«s622.176», "a/4", some 6⟩, ⟨UsLaw.Cfr.T50.«s622.170», "a/1", some 1⟩], quote := "must maintain a fishing record on" },
+        { kind := .duty, who := "vessel owner, vessel operator", what := "participate in NMFS-sponsored electronic logbook or video monitoring program", cond := ["selected to report by the SRD"], refs := [⟨UsLaw.Cfr.T50.«s622.170», "a/1", some 1⟩], quote := "participate in the NMFS-sponsored electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.176», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "wreckfish shareholder, vessel operator", what := "maintain fishing record and submit as specified in paragraph (a)(4)", refs := [⟨UsLaw.Cfr.T50.«s622.176», "a/4", some 6⟩, ⟨UsLaw.Cfr.T50.«s622.170», "a/2", some 2⟩, ⟨UsLaw.Cfr.T50.«s622.172», "", none⟩], quote := "Maintain a fishing record on a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.176», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "wreckfish shareholder, vessel operator", what := "make commercial offloading, purchase, and sale records available to authorized officer", refs := [⟨UsLaw.Cfr.T50.«s622.170», "a/2", some 2⟩, ⟨UsLaw.Cfr.T50.«s622.172», "", none⟩], quote := "Make available to an authorized officer" },
+        { kind := .duty, who := "vessel owner, vessel operator", what := "submit completed fishing records postmarked within 7 days after trip", when := "postmarked not later than 7 days", quote := "Completed fishing records required by this" },
+        { kind := .duty, who := "vessel owner, vessel operator", what := "submit no-fishing report postmarked within 7 days after calendar month", cond := ["no fishing occurred during a calendar month"], when := "postmarked not later than 7 days", quote := "report so stating must be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.176», "b", some 7⟩, rules := [{ kind := .duty, who := "charter vessel owner, charter vessel operator", what := "record fish and submit electronic report via approved hardware and software", refs := [⟨UsLaw.Cfr.T50.«s622.176», "b/1/ii", some 10⟩, ⟨UsLaw.Cfr.T50.«s622.170», "b/1", some 4⟩], quote := "record all fish harvested and discarded" },
+        { kind := .exemption, who := "charter vessel owner, charter vessel operator", what := "reporting under more restrictive Federal permit meets requirements", cond := ["issued Federal permit with more restrictive reporting"], refs := [⟨UsLaw.Cfr.T50.«s622.176», "b/1/ii", some 10⟩], quote := "reporting under those more restrictive regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.176», "b/1/ii", some 10⟩, rules := [{ kind := .duty, who := "headboat owner, headboat operator", what := "record fish and submit electronic fishing report via approved systems", refs := [⟨UsLaw.Cfr.T50.«s622.170», "b/1", some 4⟩], quote := "record all fish harvested and discarded" },
+        { kind := .duty, who := "charter vessel owner, charter vessel operator, headboat owner, headboat operator", what := "participate in electronic logbook or video monitoring program if selected", cond := ["selected to report by the SRD"], refs := [⟨UsLaw.Cfr.T50.«s622.170», "b/1", some 4⟩], quote := "participate in the NMFS-sponsored electronic" },
+        { kind := .duty, who := "charter vessel owner, charter vessel operator, headboat owner, headboat operator", what := "submit electronic fishing report by Tuesday following reporting week", when := "by Tuesday following each previous reporting", quote := "submitted to the SRD by the" },
+        { kind := .duty, who := "charter vessel owner, charter vessel operator, headboat owner, headboat operator", what := "submit electronic no-fishing report by Tuesday following week without activity", cond := ["no fishing activity as a charter"], when := "by Tuesday following that reporting week", quote := "electronic report so stating must be" },
+        { kind := .duty, who := "charter vessel owner, charter vessel operator, headboat owner, headboat operator", what := "submit fishing reports weekly or daily as directed by SRD", cond := ["directed by the SRD"], quote := "may be required weekly or daily" },
+        { kind := .permission, who := "charter vessel owner, charter vessel operator, headboat owner, headboat operator", what := "use paper forms for basic reporting functions during catastrophic conditions", when := "during catastrophic conditions only", quote := "provides for use of paper forms" },
+        { kind := .power, who := "RA", what := "determine catastrophic conditions, affected participants, modify deadlines, and authorize paper forms", quote := "RA will determine when catastrophic conditions" },
+        { kind := .duty, who := "charter vessel owner, charter vessel operator, headboat owner, headboat operator", what := "submit electronic reports to NMFS within specified deadlines", quote := "must be submitted and received by" },
+        { kind := .prohibition, who := "charter vessel owner, charter vessel operator, headboat owner, headboat operator", what := "harvest or possess South Atlantic snapper-grouper while delinquent", cond := ["report not received within applicable time"], refs := [⟨UsLaw.Cfr.T50.«s622.170», "b/1", some 4⟩], quote := "prohibited from harvesting or possessing such" },
+        { kind := .duty, who := "charter vessel owner, charter vessel operator, headboat owner, headboat operator", what := "submit electronic reports using NMFS-approved hardware and software", quote := "submit electronic reports using NMFS-approved hardware" },
+        { kind := .duty, who := "dealer", what := "maintain records and submit information as specified in § 622.5(c)", refs := [⟨UsLaw.Cfr.T50.«s622.5», "c", some 9⟩], quote := "maintain records and submit information as" },
+        { kind := .duty, who := "dealer", what := "make offloading, purchase, and sale records available to authorized officer", refs := [⟨UsLaw.Cfr.T50.«s622.170», "c/1", some 7⟩], quote := "make available to an authorized officer" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.176», "d/1", some 22⟩, rules := [{ kind := .duty, who := "vessel owner, vessel operator", what := "maintain monthly trip fishing record and submit or make available", cond := ["selected to report by the SRD"], when := "postmarked not later than 7 days", scope := "South Atlantic EEZ", quote := "Maintain a fishing record for each" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.176», "d/2", some 23⟩, rules := [{ kind := .duty, who := "vessel owner, vessel operator", what := "participate in electronic logbook or video monitoring program if directed", cond := ["selected to report by the SRD"], quote := "Participate in the NMFS-sponsored electronic" }] }],
+    worded := [some 0, some 4, some 5, some 7, some 10, some 22, some 23] }
+
+noncomputable def c_s622_177 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.177»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.177», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "attach valid identification tag issued by RA to sea bass pot", scope := "South Atlantic EEZ between specified latitudes", refs := [⟨UsLaw.Cfr.T50.«s622.170», "", none⟩], quote := "must have a valid identification tag" },
+        { kind := .duty, who := "person", what := "display official number and color code assigned by RA on buoy", cond := ["buoys are used"], scope := "South Atlantic EEZ", quote := "each buoy must display the official" },
+        { kind := .effect, who := "sea bass pot", what := "presumed to be property of most recently documented owner", exc := ["lost or sold and reported within 15 days"], scope := "EEZ", quote := "presumed to be the property of" },
+        { kind := .power, who := "Assistant Administrator, authorized officer", what := "dispose of unmarked deployed sea bass pot or buoy in any manner", scope := "EEZ", quote := "may be disposed of in any" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.177», "b", some 5⟩, rules := [] }],
+    worded := [some 0, some 5] }
+
+noncomputable def c_s622_178 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.178»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.178», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "carry NMFS-approved observer if trip selected by SRD", cond := ["vessel's trip is selected by the SRD"], quote := "must carry a NMFS-approved observer" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.178», "a/2", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "carry NMFS-approved observer if trip selected by SRD", cond := ["vessel's trip is selected by the SRD"], scope := "South Atlantic EEZ", quote := "must carry a NMFS-approved observer, if" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.178», "b", some 3⟩, rules := [{ kind := .duty, who := "vessel owner, vessel operator", what := "advise SRD in writing of trip details not less than 5 days in advance", cond := ["observer coverage is required"], when := "not less than 5 days in advance", refs := [⟨UsLaw.Cfr.T50.«s622.178», "b/1", some 4⟩, ⟨UsLaw.Cfr.T50.«s622.178», "b/2", some 5⟩], quote := "advise the SRD in writing not" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.178», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.178», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.178», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.178», "c/1", some 7⟩, rules := [{ kind := .duty, who := "vessel owner, vessel operator", what := "provide accommodations and food equivalent to crew's to embarked observer", quote := "Provide accommodations and food that are" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.178», "c/2", some 8⟩, rules := [{ kind := .duty, who := "vessel owner, vessel operator", what := "allow observer access to and use of communications equipment and personnel", quote := "Allow the observer access to and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.178», "c/3", some 9⟩, rules := [{ kind := .duty, who := "vessel owner, vessel operator", what := "allow observer access to and use of navigation equipment and personnel", quote := "Allow the observer access to and use of" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.178», "c/4", some 10⟩, rules := [{ kind := .duty, who := "vessel owner, vessel operator", what := "allow observer free and unobstructed access to bridge, decks, and spaces", quote := "Allow the observer free and unobstructed" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.178», "c/5", some 11⟩, rules := [{ kind := .duty, who := "vessel owner, vessel operator", what := "allow observer to inspect and copy vessel logs and catch records", quote := "Allow the observer to inspect and" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s622_179 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.179»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.179», "a", some 0⟩, rules := [{ kind := .duty, who := "South Atlantic snapper-grouper permitted vessel owner or operator", what := "have 2019 Careful Release Protocols document on board", cond := ["vessel has hook-and-line gear on board"], refs := [⟨UsLaw.Cfr.T50.«s622.170», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s622.170», "b/1", some 4⟩], quote := "must have the 2019 version of" },
+        { kind := .duty, who := "South Atlantic snapper-grouper permitted vessel owner or operator", what := "post NMFS sea turtle handling placard on vessel", cond := ["vessel has hook-and-line gear on board"], refs := [⟨UsLaw.Cfr.T50.«s622.170», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s622.170», "b/1", some 4⟩], quote := "placard must be posted inside the wheelhouse" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.179», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "South Atlantic snapper-grouper permitted vessel owner or operator", what := "comply with sea turtle interaction mitigation measures", quote := "must also comply with the sea turtle" },
+        { kind := .duty, who := "South Atlantic snapper-grouper permitted vessel owner or operator", what := "have specified sea turtle release equipment on board", cond := ["freeboard height is 4 ft or less"], quote := "must have on board a net or" },
+        { kind := .duty, who := "South Atlantic snapper-grouper permitted vessel owner or operator", what := "have specified sea turtle release equipment on board", cond := ["freeboard height exceeds 4 ft"], quote := "freeboard height of greater than 4 ft" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.179», "a/2/i", some 7⟩, rules := [{ kind := .duty, who := "South Atlantic snapper-grouper permitted vessel owner or operator", what := "keep incidentally caught smalltooth sawfish in water", quote := "Keep the sawfish in the water at" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.179», "a/2/ii", some 8⟩, rules := [{ kind := .duty, who := "South Atlantic snapper-grouper permitted vessel owner or operator", what := "untangle line wrapped around saw if safely possible", quote := "untangle the line if it is wrapped" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.179», "a/2/iii", some 9⟩, rules := [{ kind := .duty, who := "South Atlantic snapper-grouper permitted vessel owner or operator", what := "cut line as close to hook as possible", quote := "Cut the line as close to the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.179», "a/2/iv", some 10⟩, rules := [{ kind := .prohibition, who := "South Atlantic snapper-grouper permitted vessel owner or operator", what := "handle animal or attempt removing hooks on saw", exc := ["using a long-handled dehooker"], quote := "Not handle the animal or attempt to" },
+        { kind := .other, who := "Director of the Federal Register", what := "standards in paragraph (a)(1) incorporated by reference", refs := [⟨UsLaw.Cfr.T50.«s622.179», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s622.179», "a/1/ii", some 3⟩], quote := "incorporated by reference into this section" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.179», "b/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.179», "b/2", some 15⟩, rules := [] }],
+    worded := [some 0, some 3, some 7, some 8, some 9, some 10, some 12, some 15] }
+
+noncomputable def c_s622_180 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.180»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.180», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.180», "a", some 0⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use poison to fish for South Atlantic snapper-grouper", scope := "South Atlantic EEZ", quote := "poison may not be used to fish" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.180», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person using a rebreather", what := "harvest South Atlantic snapper-grouper with spearfishing gear", scope := "South Atlantic EEZ", quote := "may not harvest South Atlantic snapper-grouper" },
+        { kind := .effect, who := "person in water with rebreather", what := "possession is prima facie evidence of spearfishing harvest", scope := "South Atlantic EEZ", quote := "possession of such snapper-grouper while in" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.180», "c", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use bottom longline to fish for wreckfish", scope := "South Atlantic EEZ", quote := "bottom longline may not be used" },
+        { kind := .prohibition, who := "person aboard vessel with longline on board", what := "retain wreckfish", scope := "South Atlantic EEZ", quote := "may not retain a wreckfish in" },
+        { kind := .definition, who := "vessel considered to have longline on board", what := "power hauler, cable over 1.5 mi, gangions aboard", quote := "considered to have a longline on board" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s622_181 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.181»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.181», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator fishing in EEZ", what := "responsible for limit applicable to vessel", scope := "EEZ", quote := "operator of a vessel that fishes in" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.181», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "harvest or possess Goliath grouper", scope := "South Atlantic EEZ", quote := "Goliath grouper may not be harvested" },
+        { kind := .duty, who := "anyone", what := "release incidentally hooked Goliath grouper immediately by cutting line", scope := "South Atlantic EEZ", quote := "must be released immediately by cutting" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.181», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.181», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "anyone", what := "harvest or possess speckled hind or warsaw grouper", scope := "South Atlantic EEZ", quote := "Speckled hind and warsaw grouper may" },
+        { kind := .duty, who := "anyone", what := "release caught speckled hind and warsaw grouper immediately", scope := "South Atlantic EEZ", quote := "must be released immediately with a minimum" },
+        { kind := .prohibition, who := "person aboard permitted South Atlantic snapper-grouper vessel", what := "harvest or possess speckled hind or warsaw grouper", scope := "South Atlantic", quote := "restrictions also apply in the South Atlantic" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.181», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "anyone", what := "harvest or possess Nassau grouper", scope := "South Atlantic EEZ, Gulf EEZ", quote := "Nassau grouper may not be harvested" },
+        { kind := .duty, who := "anyone", what := "release incidentally hooked Nassau grouper immediately by cutting line", scope := "South Atlantic EEZ, Gulf EEZ", quote := "must be released immediately by cutting" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.181», "c", some 6⟩, rules := [{ kind := .prohibition, who := "person fishing in EEZ", what := "combine paragraph (c) harvest limit with state limit", scope := "EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.181», "c/1", some 7⟩, ⟨UsLaw.Cfr.T50.«s622.181», "c/2", some 8⟩], quote := "may not combine a harvest limitation" },
+        { kind := .prohibition, who := "anyone", what := "transfer paragraph (c) species taken in EEZ at sea", refs := [⟨UsLaw.Cfr.T50.«s622.181», "c/1", some 7⟩, ⟨UsLaw.Cfr.T50.«s622.181», "c/2", some 8⟩], quote := "taken in the EEZ may not" },
+        { kind := .prohibition, who := "anyone", what := "transfer paragraph (c) species in EEZ", scope := "EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.181», "c/1", some 7⟩, ⟨UsLaw.Cfr.T50.«s622.181», "c/2", some 8⟩], quote := "species may not be transferred in" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.181», "c/1", some 7⟩, rules := [{ kind := .prohibition, who := "anyone", what := "harvest over two cubera snapper measuring 30+ inches TL daily", amt := "2 cubera snapper per day", scope := "South Atlantic EEZ off Florida", quote := "No person may harvest more than" },
+        { kind := .prohibition, who := "anyone", what := "possess over two 30+ inch cubera snapper on vessel", amt := "2 cubera snapper", scope := "South Atlantic EEZ off Florida", quote := "no more than two such cubera" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.181», "c/2", some 8⟩, rules := [{ kind := .permission, who := "anyone", what := "harvest or possess red snapper", when := "during commercial or recreational seasons", scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.183», "b/5", some 37⟩, ⟨UsLaw.Cfr.T50.«s622.193», "y", some 186⟩], quote := "may only be harvested or possessed" },
+        { kind := .duty, who := "anyone", what := "release red snapper caught outside specified seasons immediately", scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.193», "y", some 186⟩], quote := "must be released immediately with a" },
+        { kind := .prohibition, who := "person aboard permitted South Atlantic snapper-grouper vessel", what := "harvest or possess red snapper outside seasons", scope := "South Atlantic", refs := [⟨UsLaw.Cfr.T50.«s622.183», "b/5", some 37⟩, ⟨UsLaw.Cfr.T50.«s622.193», "y", some 186⟩], quote := "prohibition on the harvest or possession" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s622_182 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.182»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/vi", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/vii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/viii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/ix", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/x", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xi", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xiii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xiv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xv", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xvi", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xvii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xix", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xx", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xxi", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xxii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xxiv", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xxv", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xxvi", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xxix", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xxx", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xxxi", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xxxv", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xl", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xli", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xlii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xliv", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xlv", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xlvi", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xlix", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/l", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/1/li", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "a/2", some 39⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use powerhead to take South Atlantic snapper-grouper", scope := "SMZs in (a)(1)(i)-(x) and (xxii)-(xxxix)", refs := [⟨UsLaw.Cfr.T50.«s622.182», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T50.«s622.182», "a/1/x", some 11⟩, ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xxii", some 22⟩], quote := "Use of a powerhead to take" },
+        { kind := .effect, who := "person in specified SMZ", what := "possessing powerhead and mutilated snapper-grouper is prima facie evidence", scope := "SMZs in (a)(1)(i)-(x) and (xxii)-(xxxix)", refs := [⟨UsLaw.Cfr.T50.«s622.182», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T50.«s622.182», "a/1/x", some 11⟩, ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xxii", some 22⟩], quote := "constitutes prima facie evidence that such" },
+        { kind := .effect, who := "anyone", what := "harvest and possession limited to bag limits in § 622.187(b)", scope := "SMZs in (a)(1)(i)-(x) and (xxii)-(xxxix)", refs := [⟨UsLaw.Cfr.T50.«s622.187», "b", some 4⟩, ⟨UsLaw.Cfr.T50.«s622.182», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T50.«s622.182», "a/1/x", some 11⟩, ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xxii", some 22⟩], quote := "limited to the bag limits specified" },
+        { kind := .permission, who := "anyone", what := "fish only with handline, rod and reel, spearfishing gear", scope := "SMZs in (a)(1)(i)-(xviii) and (xxii)-(li)", refs := [⟨UsLaw.Cfr.T50.«s622.182», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xxii", some 22⟩, ⟨UsLaw.Cfr.T50.«s622.182», "a/1/li", some 38⟩], quote := "Fishing may only be conducted with" },
+        { kind := .prohibition, who := "anyone", what := "use sea bass pot or bottom longline", scope := "SMZs in (a)(1)(i)-(li)", refs := [⟨UsLaw.Cfr.T50.«s622.182», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T50.«s622.182», "a/1/li", some 38⟩], quote := "sea bass pot or bottom longline" },
+        { kind := .effect, who := "anyone", what := "powerhead-taken snapper-grouper possession limited to bag limits", scope := "SMZs in (a)(1)(xii)-(xviii) and (xl)-(li)", refs := [⟨UsLaw.Cfr.T50.«s622.187», "b", some 4⟩, ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xii", some 13⟩, ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xl", some 30⟩, ⟨UsLaw.Cfr.T50.«s622.182», "a/1/li", some 38⟩], quote := "limited to the bag limits specified" },
+        { kind := .prohibition, who := "anyone", what := "use permanently affixed hydraulic or electric reel", scope := "SMZs in (a)(1)(xix) and (xx)", refs := [⟨UsLaw.Cfr.T50.«s622.182», "a/1/xix", some 19⟩, ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xx", some 20⟩], quote := "permanently affixed to the vessel is" },
+        { kind := .prohibition, who := "anyone", what := "use spearfishing gear", scope := "SMZs in (a)(1)(xix) and (xxi)", refs := [⟨UsLaw.Cfr.T50.«s622.182», "a/1/xix", some 19⟩, ⟨UsLaw.Cfr.T50.«s622.182», "a/1/xxi", some 21⟩], quote := "Use of spearfishing gear is prohibited" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "b", some 40⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use longline to fish for South Atlantic snapper-grouper", scope := "South Atlantic EEZ south of 27°10′ N, or <50 fathoms", quote := "longline may not be used to" },
+        { kind := .effect, who := "person aboard vessel with longline on board", what := "snapper-grouper catch limited to bag limit or zero", scope := "South Atlantic EEZ south of 27°10′ N, or <50 fathoms", refs := [⟨UsLaw.Cfr.T50.«s622.187», "b", some 4⟩], quote := "limited on that trip to the" },
+        { kind := .definition, who := "vessel considered to have longline on board", what := "power hauler, suitable cable or monofilament, gangions aboard", quote := "considered to have a longline on board" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "c", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "d", some 42⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use sea bass pot", scope := "South Atlantic EEZ south of 28°35.1′ N", quote := "sea bass pot may not be" },
+        { kind := .power, who := "Assistant Administrator or authorized officer", what := "dispose of sea bass pot deployed in prohibited EEZ", scope := "South Atlantic EEZ south of 28°35.1′ N", quote := "may be disposed of in any" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "e/1", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "e/2", some 46⟩, rules := [{ kind := .permission, who := "anyone", what := "harvest South Atlantic snapper-grouper only by specified gear", scope := "North Carolina SMZs in paragraph (e)", refs := [⟨UsLaw.Cfr.T50.«s622.182», "e/1", some 45⟩], quote := "permitted only by handline, rod and" },
+        { kind := .effect, who := "anyone", what := "spearfishing harvest limited to recreational bag and possession limits", scope := "North Carolina SMZs in paragraph (e)", refs := [⟨UsLaw.Cfr.T50.«s622.187», "", none⟩, ⟨UsLaw.Cfr.T50.«s622.182», "e/1", some 45⟩], quote := "limited to the applicable recreational bag" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "f/1", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "f/2", some 49⟩, rules := [{ kind := .permission, who := "anyone", what := "harvest snapper-grouper only by handline, rod, reel, spearfishing", scope := "South Carolina SMZs in paragraph (f)", refs := [⟨UsLaw.Cfr.T50.«s622.182», "f/1", some 48⟩, ⟨UsLaw.Cfr.T50.«s622.182», "f/3", some 50⟩], quote := "permitted only by handline, rod and" },
+        { kind := .effect, who := "anyone", what := "harvest by allowable gear limited to recreational bag limits", scope := "South Carolina SMZs in paragraph (f)", refs := [⟨UsLaw.Cfr.T50.«s622.187», "", none⟩, ⟨UsLaw.Cfr.T50.«s622.182», "f/1", some 48⟩, ⟨UsLaw.Cfr.T50.«s622.182», "f/3", some 50⟩], quote := "limited to the applicable recreational bag" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.182», "f/3", some 50⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 45, some 46, some 48, some 49, some 50] }
+
+noncomputable def c_s622_183 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.183»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not fish for or possess South Atlantic snapper-grouper", scope := "an MPA", refs := [⟨UsLaw.Cfr.T50.«s622.183», "a/1/ii", some 11⟩], quote := "" },
+        { kind := .exemption, who := "person aboard a vessel", what := "possess South Atlantic snapper-grouper in an MPA", cond := ["vessel in transit", "gear appropriately stowed"], scope := "an MPA", refs := [⟨UsLaw.Cfr.T50.«s622.183», "a/1/ii", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a/1/i/A", some 3⟩, rules := [{ kind := .definition, who := "Snowy Grouper Wreck MPA", what := "deepwater area bounded by specified rhumb lines", quote := "Snowy Grouper Wreck MPA is bounded" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a/1/i/B", some 4⟩, rules := [{ kind := .definition, who := "Northern South Carolina MPA", what := "deepwater area bounded by specified coordinates", quote := "Northern South Carolina MPA is bounded" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a/1/i/C", some 5⟩, rules := [{ kind := .definition, who := "Edisto MPA", what := "deepwater area bounded by specified coordinates", quote := "Edisto MPA is bounded on the north" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a/1/i/D", some 6⟩, rules := [{ kind := .definition, who := "Charleston Deep Artificial Reef MPA", what := "deepwater area bounded by specified rhumb lines", quote := "Charleston Deep Artificial Reef MPA is" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a/1/i/E", some 7⟩, rules := [{ kind := .definition, who := "Georgia MPA", what := "deepwater area bounded by specified rhumb lines", quote := "Georgia MPA is bounded by rhumb" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a/1/i/F", some 8⟩, rules := [{ kind := .definition, who := "North Florida MPA", what := "deepwater area bounded by specified coordinates", quote := "North Florida MPA is bounded on" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a/1/i/G", some 9⟩, rules := [{ kind := .definition, who := "St. Lucie Hump MPA", what := "deepwater area bounded by specified coordinates", quote := "St. Lucie Hump MPA is bounded" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a/1/i/H", some 10⟩, rules := [{ kind := .definition, who := "East Hump MPA", what := "deepwater area bounded by specified rhumb lines", quote := "East Hump MPA is bounded by" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a/1/ii", some 11⟩, rules := [{ kind := .definition, who := "transit", what := "direct, non-stop progression through the MPA", scope := "an MPA", quote := "transit means direct, non-stop progression" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a/1/ii/A", some 12⟩, rules := [{ kind := .definition, who := "fishing gear appropriately stowed for longline", what := "drum longline without gangions/hooks below deck, unbaited, buoys disconnected", quote := "longline may be left on the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a/1/ii/B", some 13⟩, rules := [{ kind := .definition, who := "fishing gear appropriately stowed for trawl or try net", what := "trawl or try net on deck with doors disconnected and secured", quote := "trawl or try net may remain" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a/1/ii/C", some 14⟩, rules := [{ kind := .definition, who := "fishing gear appropriately stowed for gillnet, stab net, trammel net", what := "net on drum and additional nets stowed below deck", quote := "gillnet, stab net, or trammel" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a/1/ii/D", some 15⟩, rules := [{ kind := .definition, who := "fishing gear appropriately stowed for reel, bandit, buoy gear, handline", what := "terminal gear disconnected and stowed separately; rod stowed", quote := "Terminal gear (i.e., hook, leader, sinker" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a/1/ii/E", some 16⟩, rules := [{ kind := .definition, who := "fishing gear appropriately stowed for crustacean or golden crab trap", what := "trap unbaited and buoys disconnected", quote := "crustacean trap or golden crab trap" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "a/1/ii/F", some 17⟩, rules := [{ kind := .definition, who := "fishing gear appropriately stowed for sea bass pot", what := "pot unbaited; buoy disconnected or on-demand buoy connected", quote := "sea bass pot cannot be baited" },
+        { kind := .prohibition, who := "fishing vessel", what := "not fish for or harvest snapper-grouper unit species", scope := "a spawning SMZ", quote := "Any fishing vessel in a spawning" },
+        { kind := .prohibition, who := "person on board fishing vessel", what := "not anchor or use anchor/grapple and chain", exc := ["in Area 51 or Area 53"], scope := "spawning SMZs in paragraph (a)(2)", quote := "may not anchor, use an anchor" },
+        { kind := .prohibition, who := "person", what := "not fish for, harvest, or possess South Atlantic SASWG", when := "January through April each year", scope := "South Atlantic EEZ or permitted vessel", quote := "no person may fish for, harvest" },
+        { kind := .prohibition, who := "person", what := "not fish for, harvest, or possess South Atlantic red grouper", when := "month of May", scope := "off NC or SC", quote := "no person may fish for, harvest" },
+        { kind := .prohibition, who := "person", what := "not harvest, possess, offload, sell, or purchase wreckfish", exc := ["trade in wreckfish held in cold storage"], when := "January 15 through April 15", scope := "in or from EEZ", quote := "no person may harvest or possess" },
+        { kind := .effect, who := "person", what := "wreckfish bag and possession limit is zero", when := "Jan 1–Jun 30, Sep 1–Dec 31", scope := "South Atlantic EEZ", quote := "recreational sector for wreckfish in or" },
+        { kind := .prohibition, who := "person", what := "not recreational harvest or possess hogfish; limit is zero", when := "Jan–Apr, Nov–Dec each year", scope := "South Atlantic EEZ off FL Keys/east coast", quote := "recreational harvest or possession of hogfish" },
+        { kind := .prohibition, who := "person", what := "not harvest, possess, sell, or purchase red snapper", exc := ["specified in § 622.193(y)"], scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.193», "y", some 186⟩], quote := "sectors for red snapper are closed" },
+        { kind := .power, who := "RA", what := "modify opening and closing dates of red snapper season", cond := ["tropical storm or hurricane conditions exist"], scope := "South Atlantic", quote := "RA may modify the opening and" },
+        { kind := .prohibition, who := "person", what := "not harvest or possess black sea bass with pots", exc := ["permitted vessel in transit with gear stowed"], scope := "closed area within South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.183», "b/6/iii", some 43⟩], quote := "no person may harvest or possess" },
+        { kind := .duty, who := "person", what := "remove sea bass pots from water before closure period", scope := "closed area within South Atlantic EEZ", quote := "sea bass pots must be removed" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "b/6/i", some 41⟩, rules := [{ kind := .prohibition, who := "person", what := "not harvest or possess black sea bass with pots", when := "Nov 1–Nov 30, Apr 1–Apr 30", scope := "South Atlantic EEZ inshore specified lines", quote := "From November 1 through November 30" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "b/6/ii", some 42⟩, rules := [{ kind := .prohibition, who := "person", what := "not harvest or possess black sea bass with pots", when := "December 1 through March 31", scope := "South Atlantic EEZ inshore specified lines", quote := "From December 1 through March 31" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.183», "b/6/iii", some 43⟩, rules := [{ kind := .definition, who := "transit", what := "non-stop progression through the area", scope := "paragraph (b)(6)", quote := "transit means non-stop progression through" },
+        { kind := .definition, who := "fishing gear appropriately stowed for sea bass pots", what := "all pot gear on deck; buoys disconnected or inside pot", scope := "paragraph (b)(6)", quote := "fishing gear appropriately stowed means all" },
+        { kind := .effect, who := "person", what := "blueline tilefish bag and possession limit is zero", when := "Jan 1–Apr 30, Sep 1–Dec 31", scope := "South Atlantic EEZ", quote := "recreational sector for blueline tilefish" },
+        { kind := .effect, who := "person", what := "snowy grouper bag and possession limits are zero", when := "Jan 1–Apr 30, Jul 1–Dec 31", scope := "South Atlantic EEZ", quote := "recreational sector for snowy grouper" },
+        { kind := .effect, who := "person", what := "red porgy bag and possession limits are zero", when := "Jan 1–Apr 30, Jul 1–Dec 31", scope := "South Atlantic EEZ", quote := "recreational sector for red porgy" },
+        { kind := .prohibition, who := "person", what := "not fish for, harvest, possess, sell greater amberjack", when := "April 1 through April 30", scope := "South Atlantic EEZ or permitted vessel", refs := [⟨UsLaw.Cfr.T50.«s622.192», "g", some 6⟩], quote := "no person may fish for, harvest" },
+        { kind := .prohibition, who := "person", what := "not fish for, harvest, possess golden tilefish with longline", when := "January 1 through January 14", scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.191», "a/2/ii", some 4⟩], quote := "golden tilefish commercial longline component" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 41, some 42, some 43] }
+
+noncomputable def c_s622_185 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.185»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.185», "", none⟩, rules := [{ kind := .effect, who := "size limits", what := "all size limits in section are minimum size limits", exc := ["specified otherwise"], scope := "South Atlantic EEZ", quote := "All size limits in this section" },
+        { kind := .prohibition, who := "person", what := "not possess, sell, or purchase noncompliant fish", scope := "in or from South Atlantic EEZ", quote := "A fish not in compliance with" },
+        { kind := .duty, who := "person", what := "release noncompliant fish immediately with minimum harm", quote := "must be released immediately with a" },
+        { kind := .duty, who := "operator of vessel", what := "ensure fish on board comply with size limits", scope := "fishing in the EEZ", quote := "operator of a vessel that fishes" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.185», "a", some 0⟩, rules := [{ kind := .effect, who := "vermilion snapper", what := "minimum size limit is 12 inches TL", amt := "12 inches", quote := "Vermilion snapper—12 inches (30.5 cm" },
+        { kind := .effect, who := "Cubera, gray, and yellowtail snappers", what := "minimum size limit is 12 inches TL", amt := "12 inches", quote := "Cubera, gray, and yellowtail snappers" },
+        { kind := .effect, who := "mutton snapper", what := "minimum size limit is 18 inches TL", amt := "18 inches", quote := "Mutton snapper—18 inches (45.7 cm" },
+        { kind := .effect, who := "lane snapper", what := "minimum size limit is 8 inches TL", amt := "8 inches", quote := "Lane snapper—8 inches (20.3 cm" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.185», "b", some 6⟩, rules := [{ kind := .effect, who := "red, yellowfin, yellowmouth grouper, scamp", what := "minimum size limit is 20 inches TL", amt := "20 inches", quote := "Red, yellowfin, and yellowmouth grouper" },
+        { kind := .effect, who := "black grouper and gag", what := "minimum size limit is 24 inches TL", amt := "24 inches", quote := "Black grouper and gag—24 inches" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.185», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.185», "c/1/i", some 11⟩, rules := [{ kind := .effect, who := "black sea bass", what := "minimum size limit is 13 inches TL", cond := ["person subject to § 622.187(b)(7)"], amt := "13 inches", refs := [⟨UsLaw.Cfr.T50.«s622.187», "b/7", some 23⟩], quote := "bag limit specified in § 622.187(b)(7)—13 inches" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.185», "c/1/ii", some 12⟩, rules := [{ kind := .effect, who := "black sea bass", what := "minimum size limit is 11 inches TL", exc := ["person subject to § 622.187(b)(7)"], amt := "11 inches", refs := [⟨UsLaw.Cfr.T50.«s622.187», "b/7", some 23⟩], quote := "not subject to the bag limit" },
+        { kind := .effect, who := "gray triggerfish", what := "minimum size limit is 12 inches FL", amt := "12 inches", quote := "Gray triggerfish—12 inches (30.5 cm" },
+        { kind := .effect, who := "hogfish", what := "minimum size limit is 17 inches fork length", amt := "17 inches", scope := "South Atlantic EEZ off GA, SC, NC", quote := "off Georgia, South Carolina, and North" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.185», "c/3/ii", some 16⟩, rules := [{ kind := .effect, who := "hogfish", what := "minimum size limit is 16 inches fork length", amt := "16 inches", scope := "South Atlantic EEZ off FL Keys/east coast", quote := "off the Florida Keys and east" },
+        { kind := .effect, who := "red porgy", what := "minimum size limit is 14 inches TL", amt := "14 inches", quote := "Red porgy—14 inches (35.6 cm" },
+        { kind := .effect, who := "greater amberjack", what := "minimum size limit is 28 inches FL", cond := ["person subject to § 622.187(b)(1)"], amt := "28 inches", refs := [⟨UsLaw.Cfr.T50.«s622.187», "b/1", some 5⟩], quote := "person subject to the bag limit" },
+        { kind := .effect, who := "greater amberjack", what := "minimum size limit is 34 inches fork length", exc := ["person subject to § 622.187(b)(1)"], amt := "34 inches", refs := [⟨UsLaw.Cfr.T50.«s622.187», "b/1", some 5⟩], quote := "not subject to the bag limit" },
+        { kind := .effect, who := "almaco jack", what := "minimum size limit is 20 inches FL", exc := ["person subject to § 622.187(b)(8)"], amt := "20 inches", refs := [⟨UsLaw.Cfr.T50.«s622.187», "b/8", some 24⟩], quote := "not subject to the bag limit specified in § 622.187(b)(8)" }] }],
+    worded := [none, some 0, some 6, some 9, some 11, some 12, some 16] }
+
+noncomputable def c_s622_186 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.186»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.186», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "maintain South Atlantic snapper-grouper with head and fins intact", exc := ["specified in paragraph (b)"], scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.186», "b", some 1⟩], quote := "must be maintained with head and" },
+        { kind := .permission, who := "person", what := "eviscerate, gill, and scale South Atlantic snapper-grouper", scope := "South Atlantic EEZ", quote := "may be eviscerated, gilled, and" },
+        { kind := .duty, who := "operator of vessel", what := "ensure fish on vessel are maintained intact through offloading", scope := "vessel fishing in EEZ", quote := "operator of a vessel that fishes" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.186», "b", some 1⟩, rules := [{ kind := .exemption, who := "snapper-grouper", what := "exempt from intact head and fins requirement", cond := ["harvested in Bahamas", "permits, passports, transit conditions met"], scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.187», "a/3", some 3⟩], quote := "snapper-grouper lawfully harvested in Bahamian waters" },
+        { kind := .definition, who := "in transit through South Atlantic EEZ", what := "direct and continuous course through EEZ without fishing", scope := "paragraph (b)", quote := "direct and continuous course through the" },
+        { kind := .definition, who := "fishing gear appropriately stowed", what := "terminal gear disconnected and stowed; downrigger sinkers disconnected", scope := "paragraph (b)", quote := "terminal gear (i.e., hook, leader" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s622_187 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.187»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "a/1", some 1⟩, rules := [{ kind := .effect, who := "person aboard vessel", what := "bag and other limits in § 622.182(b) apply", refs := [⟨UsLaw.Cfr.T50.«s622.182», "b", some 40⟩], quote := "The bag and other limits specified" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person aboard vessel", what := "comply with bag limits in (b)(1) for powerhead-taken snapper-grouper", refs := [⟨UsLaw.Cfr.T50.«s622.187», "b", some 4⟩], quote := "must comply with the bag limits" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "a/3", some 3⟩, rules := [{ kind := .duty, who := "vessel harvesting in Bahamian waters", what := "comply with bag and possession limits in this section", scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.186», "b", some 1⟩], quote := "must comply with the bag and" },
+        { kind := .effect, who := "two fillets of snapper-grouper", what := "equivalent to one snapper-grouper", quote := "is equivalent to one snapper-grouper" },
+        { kind := .duty, who := "vessel harvesting in Bahamian waters", what := "retain intact skin on entire fillet of snapper-grouper carcass", quote := "skin must remain intact on the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "b", some 4⟩, rules := [{ kind := .effect, who := "person fishing", what := "greater amberjack bag limit is one", amt := "1", quote := "Greater amberjack—1" },
+        { kind := .effect, who := "person fishing", what := "grouper and tilefish combined bag limit is three", amt := "3", quote := "Grouper and tilefish, combined—3" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "b/2/i", some 7⟩, rules := [{ kind := .effect, who := "person fishing", what := "gag or black grouper bag limit is one", amt := "1", quote := "No more than one fish may" },
+        { kind := .effect, who := "captain or crew of charter vessel or headboat", what := "bag limit for gag and black grouper is zero", amt := "0", quote := "bag limit for gag and black" },
+        { kind := .effect, who := "bag and vessel limit conflict", what := "more restrictive limit prevails", quote := "more restrictive limit will prevail" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "b/2/i/A", some 8⟩, rules := [{ kind := .effect, who := "private recreational vessel", what := "gag and black grouper vessel limit is two per day", amt := "2 fish per day", quote := "vessel limit for gag and black" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "b/2/i/B", some 9⟩, rules := [{ kind := .effect, who := "charter vessel or headboat", what := "gag and black grouper vessel limit is two per trip", amt := "2 fish per trip", quote := "vessel limit for gag and black" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "b/2/ii", some 10⟩, rules := [{ kind := .effect, who := "vessel", what := "snowy grouper vessel limit is one fish", amt := "1 fish", quote := "No more than one fish per" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "b/2/iii", some 11⟩, rules := [{ kind := .effect, who := "person fishing", what := "golden tilefish bag limit is one fish", amt := "1 fish", quote := "No more than one fish may" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "b/2/iv", some 12⟩, rules := [{ kind := .effect, who := "person fishing", what := "blueline tilefish bag limit is two fish", amt := "2 fish", quote := "No more than two fish may" },
+        { kind := .prohibition, who := "captain or crew of charter vessel or headboat", what := "retain blueline tilefish", amt := "0", quote := "no blueline tilefish may be" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "b/2/v", some 13⟩, rules := [{ kind := .effect, who := "person fishing", what := "scamp or yellowmouth grouper combined bag limit is one", amt := "1", quote := "No more than one fish may" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "b/2/vi", some 14⟩, rules := [{ kind := .prohibition, who := "person fishing", what := "retain goliath grouper or Nassau grouper", quote := "No goliath grouper or Nassau grouper" },
+        { kind := .effect, who := "person fishing", what := "hogfish bag limit is two off GA, SC, and NC", amt := "2", scope := "South Atlantic EEZ off GA, SC, NC", quote := "South Carolina, and North Carolina—2" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "b/3/ii", some 17⟩, rules := [{ kind := .effect, who := "person fishing", what := "hogfish bag limit is one off Florida Keys, east coast, Gulf EEZ", amt := "1", scope := "EEZ off FL Keys, east coast, Gulf", quote := "off the west coast of Florida—1" },
+        { kind := .effect, who := "person fishing", what := "snappers combined bag limit is ten", amt := "10", quote := "Snappers, combined—10" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "b/4/i", some 19⟩, rules := [{ kind := .effect, who := "person fishing", what := "mutton snapper limit is five within snappers limit", amt := "5", quote := "no more than 5 fish may" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "b/4/ii", some 20⟩, rules := [{ kind := .effect, who := "cubera snapper 30 in or larger, red snapper, vermilion snapper", what := "excluded from 10-fish snappers bag limit", refs := [⟨UsLaw.Cfr.T50.«s622.181», "b/2", some 3⟩, ⟨UsLaw.Cfr.T50.«s622.181», "c/1", some 7⟩], quote := "Excluded from this 10-fish bag limit" },
+        { kind := .effect, who := "person fishing", what := "vermilion snapper bag limit is five", amt := "5", quote := "Vermilion snapper—5" },
+        { kind := .effect, who := "person fishing", what := "red porgy bag limit is one", amt := "1", quote := "Red porgy. 1" },
+        { kind := .effect, who := "person fishing", what := "black sea bass bag limit is seven", amt := "7", quote := "Black sea bass—7" },
+        { kind := .effect, who := "person fishing", what := "specified snapper-grouper aggregate bag limit is twenty", amt := "20", quote := "combined—20" },
+        { kind := .effect, who := "specified species", what := "excluded from 20-fish snapper-grouper bag limit", quote := "excluded from this 20-fish bag limit" },
+        { kind := .effect, who := "person fishing", what := "single species limit is ten within 20-fish bag limit", amt := "10", quote := "no more than 10 fish can" },
+        { kind := .effect, who := "person fishing", what := "red snapper bag limit is one", amt := "1", quote := "Red snapper—1" },
+        { kind := .effect, who := "vessel", what := "wreckfish vessel limit is one fish", amt := "1 fish", quote := "No more than one fish per" },
+        { kind := .effect, who := "person aboard vessel with longline", what := "limited to specified bag limits and zero for other snapper-grouper", quote := "limited on that trip to the" },
+        { kind := .definition, who := "vessel having longline on board", what := "power-operated longline hauler, suitable cable/monofilament, and gangions on board", quote := "vessel is considered to have a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "c/1", some 29⟩, rules := [{ kind := .permission, who := "person aboard charter vessel or headboat", what := "possess up to two daily bag limits of non-red porgy", cond := ["trip spans over 24 hours", "passenger has duration receipt"], amt := "2 daily bag limits", quote := "possess no more than two daily" },
+        { kind := .permission, who := "person aboard headboat", what := "possess up to three daily bag limits of non-red porgy", cond := ["trip over 48 hours", "documented fishing on 3+ days", "duration receipt"], amt := "3 daily bag limits", quote := "possess no more than three daily" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.187», "c/2", some 32⟩, rules := [{ kind := .prohibition, who := "person aboard vessel", what := "possess red porgy in excess of one per day or trip", amt := "1 per day or trip", scope := "EEZ", quote := "may not possess red porgy in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 17, some 19, some 20, some 29, some 32] }
+
+noncomputable def c_s622_188 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.188»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "a", some 0⟩, rules := [{ kind := .duty, who := "person harvesting or possessing South Atlantic snapper-grouper", what := "vessel possess and person use specified gear", scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.188», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s622.188», "a/2", some 2⟩], quote := "vessel must possess on board and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel harvesting or possessing South Atlantic snapper-grouper", what := "possess at least one dehooking device meeting specifications", amt := "1", quote := "At least one dehooking device is" },
+        { kind := .duty, who := "person harvesting or possessing South Atlantic snapper-grouper", what := "use dehooking device as needed with minimum damage", quote := "must be used as needed to" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person fishing for South Atlantic snapper-grouper", what := "use non-offset, non-stainless steel circle hooks with natural bait", cond := ["fishing with hook-and-line north of 28° N"], scope := "north of 28° N lat.", quote := "Non-offset, non-stainless steel circle hooks" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "a/3", some 3⟩, rules := [{ kind := .duty, who := "person fishing for South Atlantic snapper-grouper", what := "use non-stainless steel hooks with natural bait", cond := ["fishing with hook-and-line south of 28° N"], scope := "south of 28° N lat.", quote := "Non-stainless steel hooks are required" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "a/4", some 4⟩, rules := [{ kind := .duty, who := "vessel fishing for or possessing South Atlantic snapper-grouper", what := "maintain on board at least one descending device ready for use", amt := "1", quote := "At least one descending device is" },
+        { kind := .definition, who := "descending device", what := "instrument capable of releasing fish at depth with weight and line", amt := "16-oz weight, 60-ft line", quote := "Descending device means an instrument" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "b", some 5⟩, rules := [{ kind := .effect, who := "directed snapper-grouper fishery", what := "only specified gear types are authorized", scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.180», "", none⟩], quote := "following are the only gear types" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "c/1", some 7⟩, rules := [{ kind := .effect, who := "vessel with trawl gear on board", what := "possess at most 200 lb snapper-grouper excluding wreckfish per trip", amt := "200 lb", scope := "EEZ", quote := "possess no more than 200 lb" },
+        { kind := .effect, who := "vessel with over 200 lb snapper-grouper", what := "rebuttably presumed to have harvested fish in EEZ", amt := "200 lb", quote := "rebuttable presumption that a vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "c/2/i", some 9⟩, rules := [{ kind := .effect, who := "person aboard vessel with unauthorized gear other than trawl", what := "limited to bag limit for species with specified bag limit", exc := ["under (d) through (f)"], refs := [⟨UsLaw.Cfr.T50.«s622.187», "", none⟩], quote := "bag limit is specified in § 622.187—the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "c/2/ii", some 10⟩, rules := [{ kind := .effect, who := "person aboard vessel with unauthorized gear other than trawl", what := "limited to zero for other South Atlantic snapper-grouper", exc := ["under (d) through (f)"], amt := "0", quote := "All other South Atlantic snapper-grouper—zero" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "c/3", some 11⟩, rules := [{ kind := .prohibition, who := "person on board vessel with unauthorized gear", what := "transfer South Atlantic snapper-grouper at sea or in EEZ", scope := "at sea and EEZ", quote := "may not be transferred at sea" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "c/4", some 12⟩, rules := [{ kind := .prohibition, who := "vessel", what := "receive South Atlantic snapper-grouper at sea from vessel with unauthorized gear", scope := "at sea", refs := [⟨UsLaw.Cfr.T50.«s622.188», "c/3", some 11⟩], quote := "No vessel may receive at sea" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "d", some 13⟩, rules := [{ kind := .permission, who := "vessel with commercial permit and sink net", what := "retain legal snapper-grouper taken with authorized gear without (c)(2) limits", scope := "EEZ off North Carolina", refs := [⟨UsLaw.Cfr.T50.«s622.188», "c/2", some 8⟩], quote := "may retain, without regard to the" },
+        { kind := .definition, who := "sink net", what := "attached gillnet with stretched mesh of 3 to 4.75 inches", amt := "3 to 4.75 in", quote := "sink net is a gillnet with" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "e", some 14⟩, rules := [{ kind := .permission, who := "vessel with commercial permit and one bait net", what := "retain legal snapper-grouper taken with authorized gear without (c)(2) limits", scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.188», "c/2", some 8⟩], quote := "may retain, without regard to the" },
+        { kind := .definition, who := "bait net", what := "attached gillnet up to 50 ft by 10 ft with 1.5 in mesh", amt := "50 ft length, 10 ft height, 1.5 in mesh", quote := "bait net is a gillnet not" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "f", some 15⟩, rules := [{ kind := .permission, who := "vessel with commercial permit and cast net", what := "retain legal snapper-grouper taken with authorized gear without (c)(2) limits", scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.188», "c/2", some 8⟩], quote := "may retain, without regard to the" },
+        { kind := .definition, who := "cast net", what := "hand-thrown cone-shaped net designed to spread and sink", quote := "cast net is a cone-shaped net" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.188», "g", some 16⟩, rules := [{ kind := .effect, who := "vessel with commercial permit and longline", what := "may possess only six specified snapper-grouper species", scope := "EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.170», "f", some 18⟩], quote := "may possess only the following South" },
+        { kind := .definition, who := "vessel having longline on board", what := "longline hauler, suitable cable on reel, and gangions on board", quote := "vessel is considered to have a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s622_189 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.189»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "a", some 0⟩, rules := [{ kind := .prohibition, who := "unauthorized person", what := "pull or tend sea bass pot", exc := ["authorized officer", "permitted vessel person", "written consent"], scope := "South Atlantic EEZ", quote := "may be pulled or tended only" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person fishing", what := "use or possess sea bass pots in multiple configurations", scope := "South Atlantic EEZ", quote := "may not be used or possessed" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "person using or possessing sea bass pot", what := "include panel or door with degradable fasteners meeting throat size", scope := "South Atlantic EEZ between 35°15.19′ N and 28°35.1′ N", quote := "panel or door with an opening" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "c/1/i/A", some 5⟩, rules := [{ kind := .effect, who := "iron wire hinge or fastener", what := "ungalvanized or uncoated iron wire diameter must not exceed 0.041 in", amt := "<= 0.041 in", quote := "diameter not exceeding 0.041 inches" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "c/1/i/B", some 6⟩, rules := [{ kind := .effect, who := "timed-release hinge or fastener", what := "galvanic timed-release mechanism letter grade must be J or lower", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "c/1/ii", some 7⟩, rules := [{ kind := .duty, who := "person using or possessing sea bass pot", what := "include unobstructed escape vent opening on two opposite vertical sides", scope := "South Atlantic EEZ between 35°15.19′ N and 28°35.1′ N", quote := "unobstructed escape vent opening on at" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "c/1/ii/A", some 8⟩, rules := [{ kind := .effect, who := "rectangular vent opening", what := "minimum dimensions are 1 1/8 by 5 3/4 inches", amt := "1 1/8 by 5 3/4 in", quote := "1 1/8 by 5 3/4 inches" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "c/1/ii/B", some 9⟩, rules := [{ kind := .effect, who := "square vent opening", what := "minimum dimensions are 1.75 by 1.75 inches", amt := "1.75 by 1.75 in", quote := "1.75 by 1.75 inches" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "c/1/ii/C", some 10⟩, rules := [{ kind := .effect, who := "round vent opening", what := "minimum diameter is 2.0 inches", amt := "2.0 in", quote := "2.0-inch (5.1-cm) diameter" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "d/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "d/1/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "d/1/i/A", some 15⟩, rules := [{ kind := .effect, who := "hexagonal side mesh", what := "centerline measurement must be at least 1.5 inches between wrapped sides", amt := ">= 1.5 in", scope := "South Atlantic EEZ", quote := "at least 1.5 inches (3.8" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "d/1/i/B", some 16⟩, rules := [{ kind := .effect, who := "square side mesh", what := "centerline measurement must be at least 1.5 inches between sides", amt := ">= 1.5 in", scope := "South Atlantic EEZ", quote := "at least 1.5 inches (3.8" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "d/1/i/C", some 17⟩, rules := [{ kind := .effect, who := "rectangular side mesh", what := "at least 1 in between longer sides and 2 in shorter", amt := ">= 1 in by 2 in", scope := "South Atlantic EEZ", quote := "at least 1 inch (2.5" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "d/1/ii", some 18⟩, rules := [{ kind := .effect, who := "back panel mesh", what := "centerline measurement must be at least 2 inches between sides", amt := ">= 2 in", scope := "South Atlantic EEZ", quote := "at least 2 inches (5.1" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "d/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "e/1", some 21⟩, rules := [{ kind := .duty, who := "vessel using sea bass pot", what := "remove pot from water and return vessel to dock each trip", scope := "South Atlantic EEZ", quote := "must be removed from the water" },
+        { kind := .permission, who := "vessel using sea bass pot", what := "keep sea bass pots on vessel at conclusion of each trip", quote := "Sea bass pots may remain on" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "e/2", some 22⟩, rules := [{ kind := .duty, who := "person fishing sea bass pot", what := "remove sea bass pot from water when quota is reached", scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/5", some 53⟩], quote := "must be removed from the water" },
+        { kind := .prohibition, who := "vessel with sea bass pot on board", what := "retain black sea bass after closure is in effect", quote := "black sea bass may not be" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "f", some 23⟩, rules := [{ kind := .effect, who := "commercial permit and black sea bass endorsement holder", what := "may possess only 35 black sea bass pots per vessel per year", amt := "35 pots per permit year", scope := "South Atlantic EEZ", quote := "possess only 35 black sea bass" },
+        { kind := .duty, who := "black sea bass pot possessor", what := "attach valid identification tag to each pot", scope := "South Atlantic EEZ", quote := "Each black sea bass pot in" },
+        { kind := .duty, who := "endorsement holder", what := "apply each permit year through NMFS for new replacement tags", quote := "Endorsement holders must apply for new" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.189», "g", some 24⟩, rules := [{ kind := .duty, who := "vessel deploying or carrying sea bass pot buoy line", what := "mark buoy line with 12-inch purple band at top, middle, bottom", when := "Nov 15–Apr 15 or Sep 1–May 31", amt := "12-in band", refs := [⟨UsLaw.Cfr.T50.«s229.32», "b", some 22⟩, ⟨UsLaw.Cfr.T50.«s229.32», "c/6", some 60⟩, ⟨UsLaw.Cfr.T50.«s229.32», "c/9", some 71⟩, ⟨UsLaw.Cfr.T50.«s229.32», "f", some 185⟩], quote := "buoy line must be marked with" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s622_19 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.19», "a", some 0⟩, rules := [{ kind := .procedure, who := "NMFS", what := "publish document in Federal Register to enforce other editions", refs := [⟨UsLaw.Cfr.T50.«s622.19», "b", some 1⟩, ⟨UsLaw.Cfr.T50.«s622.19», "c", some 10⟩], quote := "To enforce any edition other than" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.19», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.19», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.19», "b/2", some 3⟩, rules := [{ kind := .effect, who := "F.A.C. Rule 68B-24.002", what := "incorporated by reference for § 622.400(a)", refs := [⟨UsLaw.Cfr.T50.«s622.400», "a", some 0⟩], quote := "IBR approved for § 622.400(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.19», "b/3", some 4⟩, rules := [{ kind := .effect, who := "F.A.C. Rule 68B-24.005", what := "incorporated by reference for § 622.403(b)", refs := [⟨UsLaw.Cfr.T50.«s622.403», "b", some 1⟩], quote := "IBR approved for § 622.403(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.19», "b/4", some 5⟩, rules := [{ kind := .effect, who := "F.A.C. Rule 68B-24.006", what := "incorporated by reference for §§ 622.402(a), 622.404(f), 622.405(b)", refs := [⟨UsLaw.Cfr.T50.«s622.402», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s622.404», "f", some 5⟩, ⟨UsLaw.Cfr.T50.«s622.405», "b", some 1⟩], quote := "IBR approved for § 622.402(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.19», "b/5", some 6⟩, rules := [{ kind := .effect, who := "F.A.C. Rule 68B-24.007", what := "incorporated by reference for § 622.404(e)", refs := [⟨UsLaw.Cfr.T50.«s622.404», "e", some 4⟩], quote := "IBR approved for § 622.404(e)" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.19», "b/6", some 7⟩, rules := [{ kind := .effect, who := "F.A.C. Rule 68B-38.001", what := "incorporated by reference for § 622.55(e)", refs := [⟨UsLaw.Cfr.T50.«s622.55», "e", some 15⟩], quote := "IBR approved for § 622.55(e)" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.19», "b/7", some 8⟩, rules := [{ kind := .effect, who := "F.A.C. Rule 68B-55.002", what := "incorporated by reference for §§ 622.402(c) and 622.403(b)", refs := [⟨UsLaw.Cfr.T50.«s622.402», "c", some 14⟩, ⟨UsLaw.Cfr.T50.«s622.403», "b", some 1⟩], quote := "IBR approved for §§ 622.402(c) and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.19», "b/8", some 9⟩, rules := [{ kind := .effect, who := "F.A.C. Rule 68B-55.004", what := "incorporated by reference for §§ 622.402(c) and 622.403(b)", refs := [⟨UsLaw.Cfr.T50.«s622.402», "c", some 14⟩, ⟨UsLaw.Cfr.T50.«s622.403», "b", some 1⟩], quote := "IBR approved for §§ 622.402(c) and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.19», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.19», "c/1", some 11⟩, rules := [{ kind := .effect, who := "Florida Statutes Section 379.367", what := "incorporated by reference for § 622.402(a)", refs := [⟨UsLaw.Cfr.T50.«s622.402», "a", some 0⟩], quote := "IBR approved for § 622.402(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.19», "c/2", some 12⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s622_190 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.190»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "", none⟩, rules := [{ kind := .purpose, who := "anyone", what := "provide quotas and closure restrictions for South Atlantic snapper-grouper", refs := [⟨UsLaw.Cfr.T50.«s622.8», "", none⟩], quote := "This section provides quotas and specific" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "a", some 0⟩, rules := [{ kind := .other, who := "anyone", what := "quotas apply to persons not subject to bag limits", refs := [⟨UsLaw.Cfr.T50.«s622.11», "", none⟩], quote := "quotas apply to persons who are not" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "a/1/i/A", some 3⟩, rules := [{ kind := .effect, who := "anyone", what := "snowy grouper quota from Jan 1 through Jun 30", when := "2023", amt := "73,330 lb", quote := "2023—73,330 lb (33,262 kg)." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "a/1/i/B", some 4⟩, rules := [{ kind := .effect, who := "anyone", what := "snowy grouper quota from Jan 1 through Jun 30", when := "2024", amt := "74,322 lb", quote := "2024—74,322 lb (33,712 kg)." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "a/1/i/C", some 5⟩, rules := [{ kind := .effect, who := "anyone", what := "snowy grouper quota from Jan 1 through Jun 30", when := "2025 and subsequent fishing years", amt := "75,312 lb", quote := "2025 and subsequent fishing years—75,312 lb" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "a/1/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "a/1/ii/A", some 7⟩, rules := [{ kind := .effect, who := "anyone", what := "snowy grouper quota from Jul 1 through Dec 31", when := "2023", amt := "31,427 lb", quote := "2023—31,427 lb (14,255 kg)." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "a/1/ii/B", some 8⟩, rules := [{ kind := .effect, who := "anyone", what := "snowy grouper quota from Jul 1 through Dec 31", when := "2024", amt := "31,852 lb", quote := "2024—31,852 lb (14,448 kg)." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "a/1/ii/C", some 9⟩, rules := [{ kind := .effect, who := "anyone", what := "snowy grouper quota from Jul 1 through Dec 31", when := "2025 and subsequent fishing years", amt := "32,277 lb", quote := "2025 and subsequent fishing years—32,277 lb" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "a/2/i/D", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "a/4/i/E", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "b/1/i", some 88⟩, rules := [{ kind := .effect, who := "wreckfish shareholders", what := "wreckfish quota", when := "2015", amt := "411,350 lb", refs := [⟨UsLaw.Cfr.T50.«s622.172», "", none⟩], quote := "For the 2015 fishing year—411,350 lb" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "b/1/ii", some 89⟩, rules := [{ kind := .effect, who := "wreckfish shareholders", what := "wreckfish quota", when := "2016", amt := "402,515 lb", refs := [⟨UsLaw.Cfr.T50.«s622.172», "", none⟩], quote := "For the 2016 fishing year—402,515" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "b/1/iii", some 90⟩, rules := [{ kind := .effect, who := "wreckfish shareholders", what := "wreckfish quota", when := "2017", amt := "393,490 lb", refs := [⟨UsLaw.Cfr.T50.«s622.172», "", none⟩], quote := "For the 2017 fishing year—393,490 lb" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "b/1/iv", some 91⟩, rules := [{ kind := .effect, who := "wreckfish shareholders", what := "wreckfish quota", when := "2018", amt := "385,985 lb", refs := [⟨UsLaw.Cfr.T50.«s622.172», "", none⟩], quote := "For the 2018 fishing year—385,985 lb" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "b/1/v", some 92⟩, rules := [{ kind := .effect, who := "wreckfish shareholders", what := "wreckfish quota", when := "2019", amt := "376,960 lb", refs := [⟨UsLaw.Cfr.T50.«s622.172», "", none⟩], quote := "For the 2019 fishing year—376,960 lb" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "b/1/vi", some 93⟩, rules := [{ kind := .effect, who := "wreckfish shareholders", what := "wreckfish quota", when := "2020 and subsequent fishing years", amt := "369,645 lb", refs := [⟨UsLaw.Cfr.T50.«s622.172», "", none⟩], quote := "For the 2020 and subsequent fishing" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.190», "c", some 95⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not sell or purchase applicable species taken from or possessed in EEZ", exc := ["harvested, landed ashore, sold prior to closure"], scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.187», "b", some 4⟩, ⟨UsLaw.Cfr.T50.«s622.187», "c", some 28⟩], quote := "sale or purchase of the applicable species" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 16, some 45, some 88, some 89, some 90, some 91, some 92, some 93, some 95] }
+
+noncomputable def c_s622_191 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.191»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.191», "", none⟩, rules := [{ kind := .prohibition, who := "person who fishes in the EEZ", what := "not combine specified trip limit with state trip or possession limit", scope := "EEZ", quote := "may not combine a trip limit" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.191», "a", some 0⟩, rules := [{ kind := .effect, who := "anyone", what := "vessel trip limits apply to South Atlantic EEZ trip", exc := ["persons aboard vessel subject to bag limits"], scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.11», "", none⟩, ⟨UsLaw.Cfr.T50.«s622.187», "a", some 0⟩], quote := "the vessel trip limits specified in this" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.191», "a/1", some 1⟩, rules := [{ kind := .effect, who := "vessel with trip-limited permit", what := "trip limit of 225 lb snapper-grouper", amt := "225 lb", quote := "limited to 225 lb (102.1 kg)" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.191», "a/2", some 2⟩, rules := [{ kind := .effect, who := "unlimited permit holders with longline endorsement", what := "trip limit of 4,000 lb gutted weight golden tilefish", when := "until quota specified is reached", amt := "4,000 lb", refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/2/iii", some 22⟩], quote := "4,000 lb (1,814 kg), gutted weight" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.191», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.191», "a/4/i", some 8⟩, rules := [{ kind := .effect, who := "anyone", what := "trip limit of 15 red porgy", when := "Jan 1 through Apr 30", amt := "15 fish", refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/6", some 57⟩], quote := "From January 1 through April 30—15 fish." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.191», "a/4/ii", some 9⟩, rules := [{ kind := .effect, who := "anyone", what := "trip limit of 15 red porgy", when := "May 1 through Dec 31", amt := "15 fish", refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/6", some 57⟩], quote := "From May 1 through December 31—15 fish." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.191», "a/8/iii", some 18⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 8, some 9, some 18] }
+
+noncomputable def c_s622_192 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.192»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "", none⟩, rules := [{ kind := .purpose, who := "anyone", what := "establish restrictions on sale and purchase", refs := [⟨UsLaw.Cfr.T50.«s622.190», "c", some 95⟩], quote := "restrictions in this section are in addition" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "a", some 0⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not sell or purchase unpermitted or bag-limit snapper-grouper", scope := "South Atlantic", refs := [⟨UsLaw.Cfr.T50.«s622.170», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s622.187», "b", some 4⟩], quote := "may not be sold or purchased." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel with commercial permit", what := "sell or transfer snapper-grouper only to permitted dealer", scope := "South Atlantic", refs := [⟨UsLaw.Cfr.T50.«s622.170», "c/1", some 7⟩], quote := "sold or transferred only to a dealer" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "c", some 2⟩, rules := [{ kind := .duty, who := "dealer with permit", what := "first receive EEZ snapper-grouper only from permitted commercial vessel", scope := "EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.170», "a", some 0⟩], quote := "first received by a dealer who has" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "d", some 3⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not sell or purchase warsaw grouper or speckled hind", scope := "South Atlantic EEZ", quote := "warsaw grouper or speckled hind in" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "e", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "not sell or purchase designated species after quota reached", exc := ["landed and sold prior to quota closure"], scope := "South Atlantic", refs := [⟨UsLaw.Cfr.T50.«s622.190», "a", some 0⟩], quote := "No person may sell or purchase a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "g", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "not sell or purchase greater amberjack during April", exc := ["landed and sold prior", "harvested outside South Atlantic"], when := "April", scope := "South Atlantic", refs := [⟨UsLaw.Cfr.T50.«s622.192», "i", some 8⟩], quote := "During April, no person may sell" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "h", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "not sell or purchase shallow-water groupers during January through April", exc := ["landed and sold prior", "harvested outside South Atlantic"], when := "January through April", scope := "South Atlantic", refs := [⟨UsLaw.Cfr.T50.«s622.192», "i", some 8⟩], quote := "During January through April, no person" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "i", some 8⟩, rules := [{ kind := .duty, who := "dealer", what := "documentation supporting purchase or sale must contain specified information", refs := [⟨UsLaw.Cfr.T50.«s622.192», "i/1", some 9⟩, ⟨UsLaw.Cfr.T50.«s622.192», "i/2", some 10⟩, ⟨UsLaw.Cfr.T50.«s622.192», "i/3", some 11⟩, ⟨UsLaw.Cfr.T50.«s622.192», "i/4", some 12⟩], quote := "The documentation supporting a dealer's purchase" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "i/1", some 9⟩, rules := [{ kind := .effect, who := "dealer documentation", what := "must contain part 300 subpart K marking information", quote := "information specified in part 300, subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "i/2", some 10⟩, rules := [{ kind := .effect, who := "dealer documentation", what := "must contain vessel official number, name, and home port", quote := "official number, name, and home port" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "i/3", some 11⟩, rules := [{ kind := .effect, who := "dealer documentation", what := "must contain port and date of vessel offloading", quote := "port and date of offloading from" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "i/4", some 12⟩, rules := [{ kind := .effect, who := "dealer documentation", what := "must contain signed statement that harvest was outside South Atlantic", quote := "statement signed by the dealer attesting" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "j", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "not sell or purchase commercially harvested red snapper", exc := ["NMFS determines limited commercial season allowable"], scope := "South Atlantic", refs := [⟨UsLaw.Cfr.T50.«s622.183», "b/5", some 37⟩], quote := "No person may sell or purchase a red snapper" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.192», "k", some 14⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not sell or purchase snapper-grouper possessed under bag limits", refs := [⟨UsLaw.Cfr.T50.«s622.187», "a/3", some 3⟩], quote := "possessed pursuant to the bag and possession" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s622_193 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.193»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.193», "a", some 0⟩, rules := [{ kind := .duty, who := "AA", what := "file notification closing golden tilefish hook-and-line commercial sector", cond := ["hook-and-line landings reach or projected to reach ACL"], refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/2/ii", some 17⟩], quote := "AA will file a notification with the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.193», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "AA", what := "file notification closing golden tilefish commercial longline component", cond := ["longline landings reach or projected to reach ACL"], refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/2/iii", some 22⟩], quote := "AA will file a notification with the" },
+        { kind := .prohibition, who := "vessel with golden tilefish longline endorsement", what := "fish for or possess golden tilefish", when := "longline component commercial ACL reached or projected", quote := "golden tilefish may not be fished for" },
+        { kind := .duty, who := "AA", what := "file notification reducing golden tilefish commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "overfished"], refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/2/i", some 12⟩, ⟨UsLaw.Cfr.T50.«s622.193», "a/3", some 6⟩], quote := "AA will file a notification with the Office of the Federal Register to reduce" },
+        { kind := .effect, who := "golden tilefish recreational ACL", what := "2,559 fish (2023), 2,635 (2024), 2,694 (2025), 2,741 (2026+)", quote := "recreational ACL for golden tilefish is" },
+        { kind := .duty, who := "NMFS", what := "project golden tilefish recreational season and announce end date", quote := "NMFS will project the length of the" },
+        { kind := .effect, who := "bag and possession limit for golden tilefish", what := "zero in or from South Atlantic EEZ", when := "on and after recreational closure notification", scope := "South Atlantic EEZ", quote := "bag and possession limit for golden tilefish" },
+        { kind := .effect, who := "golden tilefish combined commercial and recreational ACL", what := "435,000 lb (2023), 448,000 lb (2024), 458,000 lb (2025), 466,000 lb (2026+)", quote := "combined commercial and recreational ACL is 435,000" },
+        { kind := .duty, who := "AA", what := "file notification closing snowy grouper commercial sector", cond := ["commercial landings reach or projected to reach ACL"], refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/1", some 1⟩], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector" },
+        { kind := .duty, who := "AA", what := "file notification reducing snowy grouper commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL" },
+        { kind := .effect, who := "snowy grouper recreational ACL", what := "1,668 fish (2023), 1,691 fish (2024), 1,713 fish (2025+)", quote := "recreational ACL for snowy grouper is 1,668" },
+        { kind := .duty, who := "NMFS", what := "reduce snowy grouper recreational fishing season length", cond := ["recreational landings exceed recreational ACL", "reduction is necessary"], quote := "NMFS will reduce the length of the" },
+        { kind := .effect, who := "bag and possession limits for snowy grouper", what := "zero for fish harvested in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for snowy grouper" },
+        { kind := .effect, who := "snowy grouper combined commercial and recreational ACL", what := "119,654 lb (2023), 121,272 lb (2024), 122,889 lb (2025+)", quote := "combined commercial and recreational ACL for snowy" },
+        { kind := .duty, who := "AA", what := "file notification closing gag commercial sector", cond := ["gag commercial landings reach or projected to reach ACL"], refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/7", some 71⟩], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for gag" },
+        { kind := .duty, who := "AA", what := "file notification reducing gag commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "overfished"], refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/7", some 71⟩], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL for that" },
+        { kind := .duty, who := "AA", what := "file notification closing gag recreational sector", cond := ["recreational landings reach or projected to reach ACL"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector" },
+        { kind := .effect, who := "bag and possession limits for gag", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for gag in" },
+        { kind := .effect, who := "gag recreational ACL", what := "amounts specified per year from 2023 through 2032+", quote := "recreational ACL for gag is 90,306" },
+        { kind := .duty, who := "AA", what := "file notification reducing gag recreational fishing season length", cond := ["gag recreational landings exceed recreational ACL"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season by" },
+        { kind := .effect, who := "gag bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for gag in or from the South Atlantic EEZ are zero. (3)" },
+        { kind := .effect, who := "gag combined commercial and recreational ACL", what := "amounts specified per year from 2023 through 2032+", quote := "combined commercial and recreational ACL for gag" },
+        { kind := .duty, who := "AA", what := "file notification closing red grouper commercial sector", cond := ["commercial landings reach or projected to reach commercial ACL"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the remainder of the fishing year. On" },
+        { kind := .prohibition, who := "person", what := "sell or purchase red grouper", when := "on and after commercial closure notification effective date", quote := "all sale or purchase of red grouper" },
+        { kind := .effect, who := "red grouper harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "South Atlantic", quote := "harvest or possession of red grouper in" },
+        { kind := .duty, who := "AA", what := "file notification reducing red grouper commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL in" },
+        { kind := .effect, who := "red grouper commercial ACL", what := "61,160 lb (2018), 66,000 lb (2019), 71,280 lb (2020+)", quote := "commercial ACL for red grouper is 61,160" },
+        { kind := .duty, who := "AA", what := "file notification closing red grouper recreational sector", cond := ["recreational landings projected to reach recreational ACL"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless if the stock is overfished" },
+        { kind := .effect, who := "red grouper bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for red grouper" },
+        { kind := .effect, who := "red grouper recreational ACL", what := "77,840 lb (2018), 84,000 lb (2019), 90,720 lb (2020+)", quote := "recreational ACL for red grouper is 77,840" },
+        { kind := .duty, who := "AA", what := "file notification reducing red grouper recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season and the recreational ACL" },
+        { kind := .effect, who := "red grouper bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for red grouper in or from the South Atlantic EEZ are zero. (3)" },
+        { kind := .effect, who := "red grouper combined commercial and recreational ACL", what := "139,000 lb (2018), 150,000 lb (2019), 162,000 lb (2020+)", quote := "combined commercial and recreational ACL for red" },
+        { kind := .duty, who := "AA", what := "file notification closing black sea bass commercial sector", cond := ["commercial landings reach or projected to reach quota"], refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/5", some 53⟩], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the remainder of the fishing year. (ii)" },
+        { kind := .duty, who := "AA", what := "file notification reducing black sea bass commercial ACL for next year", cond := ["commercial landings exceed quota"], exc := ["SRD determines no overage reduction necessary"], refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/5", some 53⟩], quote := "AA will file a notification with the Office of the Federal Register, at or near the beginning" },
+        { kind := .effect, who := "black sea bass recreational ACL", what := "amounts specified for 2018-2019 through 2021-2022+", quote := "recreational ACL for black sea bass is" },
+        { kind := .duty, who := "NMFS", what := "project black sea bass recreational season and announce end date", quote := "NMFS will project the length of the recreational fishing season based on when" },
+        { kind := .effect, who := "black sea bass bag and possession limit", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic", quote := "bag and possession limit for black sea" },
+        { kind := .duty, who := "AA", what := "file notification closing vermilion snapper commercial sector", cond := ["commercial landings reach or projected to reach commercial ACL"], refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/4/i", some 40⟩, ⟨UsLaw.Cfr.T50.«s622.190», "a/4/ii", some 46⟩], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for that portion" },
+        { kind := .duty, who := "AA", what := "file notification closing vermilion snapper recreational sector", cond := ["recreational landings reach or projected to reach recreational ACL"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for vermilion" },
+        { kind := .effect, who := "vermilion snapper bag and possession limit", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic", quote := "bag and possession limit for vermilion snapper" },
+        { kind := .duty, who := "AA", what := "file notification reducing vermilion snapper recreational ACL for next year", cond := ["combined landings exceed combined ACLs", "overfished"], quote := "AA will file a notification with the Office of the Federal Register, at or near the beginning of the following fishing year to reduce the recreational ACL" },
+        { kind := .procedure, who := "NMFS", what := "evaluate vermilion snapper recreational landings based on moving multi-year average", quote := "Recreational landings will be evaluated relative to" },
+        { kind := .effect, who := "vermilion snapper recreational ACL", what := "amounts specified for 2019 through 2023+", quote := "recreational ACL for vermilion snapper is" },
+        { kind := .duty, who := "AA", what := "file notification closing black grouper commercial sector", cond := ["commercial landings reach or projected to reach 96,844 lb"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the remainder of the fishing year. On and after the effective date of such a notification, all sale" },
+        { kind := .prohibition, who := "person", what := "sell or purchase black grouper", when := "on and after commercial closure notification effective date", quote := "all sale or purchase of black grouper" },
+        { kind := .effect, who := "black grouper harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "South Atlantic", quote := "harvest or possession of black grouper in" },
+        { kind := .duty, who := "AA", what := "file notification reducing black grouper commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL for that following fishing year by the amount of the commercial ACL overage" },
+        { kind := .duty, who := "AA", what := "file notification closing black grouper recreational sector", cond := ["landings reach or projected to reach 165,750 lb", "necessary"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless if the stock is overfished, unless NMFS" },
+        { kind := .effect, who := "black grouper bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for black grouper in or from the South Atlantic EEZ are zero. (ii)" },
+        { kind := .duty, who := "AA", what := "file notification reducing black grouper recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season and the recreational ACL by the amount of the recreational ACL overage, if black grouper are overfished" },
+        { kind := .effect, who := "black grouper bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for black grouper in or from the South Atlantic EEZ are zero. (h)" },
+        { kind := .duty, who := "AA", what := "file notification closing deep-water complex commercial sector", cond := ["commercial landings reach or projected to reach 131,268 lb"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the remainder of the fishing year. On and after the effective date of such a notification, all sale or purchase of deep-water" },
+        { kind := .prohibition, who := "person", what := "sell or purchase deep-water complex species", when := "on and after commercial closure notification effective date", quote := "all sale or purchase of deep-water complex" },
+        { kind := .effect, who := "deep-water complex harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "South Atlantic", quote := "harvest or possession of these species in" },
+        { kind := .duty, who := "AA", what := "file notification reducing deep-water complex commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "species overfished"], quote := "AA will file a notification with the Office of the Federal Register, at or near the beginning of the following fishing year to reduce the commercial ACL for that following year" },
+        { kind := .duty, who := "AA", what := "file notification closing deep-water complex recreational sector", cond := ["recreational landings projected to reach 38,628 lb"], exc := ["RA determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year, unless" },
+        { kind := .effect, who := "deep-water complex bag and possession limits", what := "zero", when := "on and after closure notification effective date", quote := "bag and possession limits are zero. (ii)" },
+        { kind := .duty, who := "AA", what := "file notification reducing deep-water complex recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "species overfished"], exc := ["RA determines no reduction necessary"], quote := "AA will file a notification with the Office of the Federal Register, to reduce the length of the recreational fishing season in the following" },
+        { kind := .effect, who := "deep-water complex bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for the deep-water" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.193», "i", some 59⟩, rules := [{ kind := .duty, who := "AA", what := "file notification closing scamp and yellowmouth grouper commercial sector", cond := ["commercial landings reach or projected to reach commercial ACL"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the remainder of the fishing year. On and after the effective date of such a notification, all sale or purchase of scamp" },
+        { kind := .prohibition, who := "person", what := "sell or purchase scamp or yellowmouth grouper", when := "on and after commercial closure notification effective date", quote := "all sale or purchase of scamp and" },
+        { kind := .effect, who := "scamp and yellowmouth grouper harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "South Atlantic", quote := "harvest or possession of scamp and yellowmouth" },
+        { kind := .effect, who := "scamp and yellowmouth grouper combined commercial ACL", what := "amounts specified per year for 2025 through 2029+", quote := "commercial ACL for scamp and yellowmouth" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.193», "i/1/ii", some 62⟩, rules := [{ kind := .duty, who := "AA", what := "file notification reducing scamp and yellowmouth grouper commercial ACL", cond := ["commercial landings exceed applicable commercial ACL"], quote := "AA will file a notification with the Office of the Federal Register to reduce the applicable commercial ACL" },
+        { kind := .duty, who := "AA", what := "file notification reducing scamp and yellowmouth grouper recreational season", cond := ["recreational landings exceed applicable recreational ACL"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season to ensure" },
+        { kind := .effect, who := "scamp and yellowmouth grouper bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "on and after notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for scamp and" },
+        { kind := .effect, who := "scamp and yellowmouth grouper recreational ACL", what := "amounts specified per year for 2025 through 2029+", quote := "recreational ACL for scamp and yellowmouth" },
+        { kind := .effect, who := "scamp and yellowmouth grouper total ACL", what := "amounts specified per year for 2025 through 2029+", quote := "total ACL for scamp and yellowmouth" },
+        { kind := .duty, who := "AA", what := "file notification closing other SASWG commercial sector", cond := ["commercial landings reach or projected to reach 53,380 lb"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for this complex" },
+        { kind := .prohibition, who := "person", what := "sell or purchase other SASWG complex species", when := "on and after commercial closure notification effective date", quote := "all sale or purchase of red hind," },
+        { kind := .effect, who := "other SASWG complex harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "South Atlantic", quote := "harvest or possession of any of these species in" },
+        { kind := .duty, who := "AA", what := "file notification reducing other SASWG commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "species overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL for that following fishing year by the amount of the commercial ACL overage in the prior fishing year. (2)" },
+        { kind := .duty, who := "AA", what := "file notification closing other SASWG recreational sector", cond := ["recreational landings reach or projected to reach 46,771 lb"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless if any stock in other SASWG" },
+        { kind := .effect, who := "other SASWG bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for any species in the other SASWG combined" },
+        { kind := .duty, who := "AA", what := "file notification reducing other SASWG recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "species overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season and the recreational ACL by the amount of the recreational ACL overage, if at least" },
+        { kind := .effect, who := "other SASWG bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for any species in the other SASWG combined in or from the South Atlantic EEZ are zero. (k)" },
+        { kind := .duty, who := "AA", what := "file notification closing greater amberjack commercial sector", cond := ["commercial landings reach or projected to reach commercial ACL"], refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/3", some 27⟩], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for that portion of the fishing year applicable" },
+        { kind := .duty, who := "AA", what := "file notification reducing greater amberjack commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL in the following fishing year" },
+        { kind := .effect, who := "greater amberjack total commercial ACL", what := "amounts specified for 2023-2024 through 2026-2027+", quote := "total commercial ACL is 1,088,029 lb" },
+        { kind := .duty, who := "AA", what := "file notification closing greater amberjack recreational sector", cond := ["recreational landings reach or projected to reach recreational ACL"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless of whether" },
+        { kind := .effect, who := "greater amberjack bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for greater amberjack" },
+        { kind := .effect, who := "greater amberjack recreational ACL", what := "amounts specified for 2023-2024 through 2026-2027+", quote := "recreational ACL is 2,101,450 lb" },
+        { kind := .duty, who := "AA", what := "file notification reducing greater amberjack recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season and recreational ACL by the amount of the recreational ACL overage, if the species" },
+        { kind := .effect, who := "greater amberjack bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for greater amberjack in or from the South Atlantic EEZ are zero. (3)" },
+        { kind := .effect, who := "greater amberjack combined commercial and recreational ACL", what := "amounts specified for 2023-2024 through 2026-2027+", quote := "combined commercial and recreational ACL for greater" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.193», "l", some 80⟩, rules := [{ kind := .duty, who := "AA", what := "file notification closing other jacks complex commercial sector", cond := ["commercial landings reach or projected to reach 189,422 lb"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the other jacks complex" },
+        { kind := .prohibition, who := "person", what := "sell or purchase lesser amberjack, almaco jack, or banded rudderfish", when := "on and after commercial closure notification effective date", quote := "all sale or purchase of lesser amberjack," },
+        { kind := .effect, who := "other jacks complex harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "South Atlantic", quote := "harvest or possession of any of these species in or from the South Atlantic EEZ is limited" },
+        { kind := .duty, who := "AA", what := "file notification reducing other jacks complex commercial ACL", cond := ["commercial and combined ACLs exceeded", "species overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL for that following fishing year by the amount of the commercial ACL overage in the prior fishing year. (2)" },
+        { kind := .duty, who := "AA", what := "file notification closing other jacks complex recreational sector", cond := ["recreational landings reach or projected to reach 267,799 lb"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless if any stock in the other jacks" },
+        { kind := .effect, who := "other jacks complex bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for any species in the other jacks complex" },
+        { kind := .duty, who := "AA", what := "file notification reducing other jacks recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "species overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season and the recreational ACL by the amount of the recreational ACL overage, if at least one" },
+        { kind := .effect, who := "other jacks complex bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.193», "m", some 87⟩, rules := [{ kind := .duty, who := "AA", what := "file notification closing bar jack commercial sector", cond := ["commercial landings reach or projected to reach 13,228 lb"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the remainder of the fishing year. On and after the effective date of such a notification, all sale or purchase of bar jack" },
+        { kind := .prohibition, who := "person", what := "sell or purchase bar jack", when := "on and after commercial closure notification effective date", quote := "all sale or purchase of bar jack" },
+        { kind := .effect, who := "bar jack harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "South Atlantic", quote := "harvest or possession of bar jack in" },
+        { kind := .duty, who := "AA", what := "file notification reducing bar jack commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL for that following fishing year by the amount of the commercial ACL overage in the prior fishing year. (2)" },
+        { kind := .duty, who := "AA", what := "file notification closing bar jack recreational sector", cond := ["recreational landings reach or projected to reach 49,021 lb"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless if the stock is overfished" },
+        { kind := .effect, who := "bar jack bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for bar jack" },
+        { kind := .duty, who := "AA", what := "file notification reducing bar jack recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season and the recreational ACL by the amount of the recreational ACL overage, if bar jack are overfished" },
+        { kind := .effect, who := "bar jack bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for bar jack in or from the South Atlantic EEZ are zero. (n)" },
+        { kind := .duty, who := "AA", what := "file notification closing yellowtail snapper commercial sector", cond := ["commercial landings reach or projected to reach 1,596,510 lb"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the remainder of the fishing year. On and after the effective date of such a notification, all sale or purchase of yellowtail" },
+        { kind := .prohibition, who := "person", what := "sell or purchase yellowtail snapper", when := "on and after commercial closure notification effective date", quote := "all sale or purchase of yellowtail snapper" },
+        { kind := .effect, who := "yellowtail snapper harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "South Atlantic", quote := "harvest or possession of yellowtail snapper in" },
+        { kind := .duty, who := "AA", what := "file notification reducing yellowtail snapper commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL for that following fishing year by the amount of the commercial ACL overage in the prior fishing year. (2)" },
+        { kind := .duty, who := "AA", what := "file notification closing yellowtail snapper recreational sector", cond := ["recreational landings reach or projected to reach 1,440,990 lb"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless if the stock is overfished, unless" },
+        { kind := .effect, who := "yellowtail snapper bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for yellowtail snapper" },
+        { kind := .duty, who := "AA", what := "file notification reducing yellowtail snapper recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season and the recreational ACL by the amount of the recreational ACL overage, if the species is overfished" },
+        { kind := .effect, who := "yellowtail snapper bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for yellowtail snapper in or from the South Atlantic EEZ are zero. (o)" },
+        { kind := .duty, who := "AA", what := "file notification closing mutton snapper commercial sector", cond := ["commercial landings reach or projected to reach commercial ACL"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the remainder of the fishing year. On and after the effective date of such a notification, all sale or purchase of mutton" },
+        { kind := .prohibition, who := "person", what := "sell or purchase mutton snapper", when := "on and after commercial closure notification effective date", quote := "all sale or purchase of mutton snapper" },
+        { kind := .effect, who := "mutton snapper harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "South Atlantic", quote := "harvest or possession of mutton snapper in" },
+        { kind := .duty, who := "AA", what := "file notification reducing mutton snapper commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL in the following fishing year by the amount" },
+        { kind := .effect, who := "mutton snapper commercial ACL", what := "amounts specified per year for 2017 through 2020+", quote := "commercial ACLs for the following fishing" },
+        { kind := .duty, who := "AA", what := "file notification closing mutton snapper recreational sector", cond := ["recreational landings reach or projected to reach recreational ACL"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless if the stock is overfished, unless NMFS" },
+        { kind := .effect, who := "mutton snapper bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for mutton snapper" },
+        { kind := .duty, who := "AA", what := "file notification reducing mutton snapper recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season and the recreational ACL by the amount of the recreational ACL overage, if the species is overfished" },
+        { kind := .effect, who := "mutton snapper bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for mutton snapper in or from the South Atlantic EEZ are zero. (iii)" },
+        { kind := .effect, who := "mutton snapper recreational ACL", what := "amounts specified per year for 2017 through 2020+", quote := "recreational ACLs for the following fishing" },
+        { kind := .effect, who := "mutton snapper combined commercial and recreational ACL", what := "amounts specified per year for 2017 through 2020+", quote := "combined commercial and recreational ACLs for" },
+        { kind := .duty, who := "AA", what := "file notification closing other snappers complex commercial sector", cond := ["commercial landings reach or projected to reach 344,575 lb"], quote := "AA will file a notification with the Office of the Federal Register, to close the commercial sector for this complex" },
+        { kind := .prohibition, who := "person", what := "sell or purchase cubera, gray, or lane snapper", when := "on and after commercial closure notification effective date", quote := "all sale or purchase of cubera snapper," },
+        { kind := .effect, who := "other snappers complex harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "South Atlantic", quote := "harvest or possession of any of these species in or from the South Atlantic EEZ is limited to the bag and possession" },
+        { kind := .duty, who := "AA", what := "file notification reducing other snappers complex commercial ACL", cond := ["commercial and combined ACLs exceeded", "species overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL for that following year" },
+        { kind := .duty, who := "AA", what := "file notification closing other snappers complex recreational sector", cond := ["recreational landings reach or projected to reach 1,169,308 lb"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless if any stock in the other snappers" },
+        { kind := .effect, who := "other snappers complex bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for any species in the other snappers complex" },
+        { kind := .duty, who := "AA", what := "file notification reducing other snappers recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "species overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register, to reduce the length of the recreational fishing season and the recreational ACL" },
+        { kind := .effect, who := "other snappers complex bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for any species in the other snappers complex in or from the South Atlantic EEZ are zero. (q)" },
+        { kind := .duty, who := "AA", what := "file notification closing gray triggerfish commercial sector", cond := ["commercial landings reach or projected to reach commercial ACL"], refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/8/i", some 83⟩, ⟨UsLaw.Cfr.T50.«s622.190», "a/8/ii", some 84⟩], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the remainder of the fishing year. Applicable restrictions" },
+        { kind := .duty, who := "AA", what := "file notification reducing gray triggerfish commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL for that following fishing year by the amount of the commercial ACL overage in the prior fishing year. (2)" },
+        { kind := .duty, who := "AA", what := "file notification closing gray triggerfish recreational sector", cond := ["recreational landings reach or projected to reach 404,675 lb"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless if the stock is overfished" },
+        { kind := .effect, who := "gray triggerfish bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for gray triggerfish" },
+        { kind := .duty, who := "AA", what := "file notification reducing gray triggerfish recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season and the recreational ACL by the amount of the recreational ACL overage, if gray triggerfish" },
+        { kind := .effect, who := "gray triggerfish bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for gray triggerfish in or from the South Atlantic EEZ are zero. (r)" },
+        { kind := .effect, who := "wreckfish commercial ACL", what := "equal to commercial quota specified in § 622.190(b)", refs := [⟨UsLaw.Cfr.T50.«s622.190», "b", some 86⟩], quote := "commercial ACL for wreckfish is equal" },
+        { kind := .effect, who := "wreckfish combined commercial and recreational ACL", what := "amounts specified per year for 2015 through 2020+", quote := "combined commercial and recreational ACL for wreckfish" },
+        { kind := .duty, who := "AA", what := "file notification closing wreckfish recreational sector", cond := ["recreational landings reach or projected to reach recreational ACL"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless if the stock is overfished" },
+        { kind := .effect, who := "wreckfish bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for wreckfish" },
+        { kind := .duty, who := "AA", what := "file notification reducing wreckfish recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season and the recreational ACL by the amount of the recreational ACL overage, if the species" },
+        { kind := .effect, who := "wreckfish bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for wreckfish in or from the South Atlantic EEZ are zero. (iii)" },
+        { kind := .effect, who := "wreckfish recreational ACL", what := "amounts specified per year for 2015 through 2020+", quote := "recreational ACL for wreckfish is 21,650" },
+        { kind := .duty, who := "AA", what := "file notification closing Atlantic spadefish commercial sector", cond := ["commercial landings reach or projected to reach 150,552 lb"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the remainder of the fishing year. On and after the effective date of such a notification, all sale or purchase of Atlantic" },
+        { kind := .prohibition, who := "person", what := "sell or purchase Atlantic spadefish", when := "on and after commercial closure notification effective date", quote := "all sale or purchase of Atlantic spadefish" },
+        { kind := .effect, who := "Atlantic spadefish harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "South Atlantic", quote := "harvest or possession of Atlantic spadefish in" },
+        { kind := .duty, who := "AA", what := "file notification reducing Atlantic spadefish commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL for that following fishing year by the amount of the commercial ACL overage in the prior fishing year. (2)" },
+        { kind := .duty, who := "AA", what := "file notification closing Atlantic spadefish recreational sector", cond := ["recreational landings reach or projected to reach 661,926 lb"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless if the stock is overfished" },
+        { kind := .effect, who := "Atlantic spadefish bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for Atlantic spadefish" },
+        { kind := .duty, who := "AA", what := "file notification reducing Atlantic spadefish recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season and the recreational ACL by the amount of the recreational ACL overage, if Atlantic spadefish" },
+        { kind := .effect, who := "Atlantic spadefish bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for Atlantic spadefish in or from the South Atlantic EEZ are zero. (u)" },
+        { kind := .duty, who := "AA", what := "file notification closing GA-NC hogfish commercial sector", cond := ["commercial landings reach or projected to reach commercial ACL"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the remainder of the fishing year. On and after the effective date of such a notification, all sale or purchase of hogfish in or from the South Atlantic EEZ off Georgia" },
+        { kind := .prohibition, who := "person", what := "sell or purchase hogfish off GA, SC, or NC", when := "on and after commercial closure notification effective date", scope := "South Atlantic EEZ off GA, SC, NC", quote := "all sale or purchase of hogfish in" },
+        { kind := .effect, who := "GA-NC hogfish harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "South Atlantic EEZ off GA, SC, NC", quote := "harvest or possession of this species is" },
+        { kind := .duty, who := "AA", what := "file notification reducing GA-NC hogfish commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL for the stock in the following fishing year" },
+        { kind := .duty, who := "AA", what := "file notification closing GA-NC hogfish recreational sector", cond := ["recreational landings reach or projected to reach recreational ACL"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless if the stock is overfished" },
+        { kind := .effect, who := "GA-NC hogfish bag and possession limits", what := "zero in or from South Atlantic EEZ off GA, SC, NC", when := "on and after closure notification effective date", scope := "South Atlantic EEZ off GA, SC, NC", quote := "bag and possession limits for hogfish in" },
+        { kind := .duty, who := "AA", what := "file notification reducing GA-NC hogfish recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the following recreational fishing season and recreational ACL" },
+        { kind := .effect, who := "GA-NC hogfish bag and possession limits", what := "zero in or from South Atlantic EEZ off GA, SC, NC", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ off GA, SC, NC", quote := "bag and possession limits for hogfish in or from the South Atlantic EEZ off Georgia, South Carolina, and North Carolina are zero. (iii)" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.193», "u/1/iii/A", some 150⟩, rules := [{ kind := .effect, who := "GA-NC hogfish commercial ACL", what := "23,456 lb (10,639 kg), round weight", quote := "Commercial ACL—23,456 lb (10,639 kg)." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.193», "u/1/iii/B", some 151⟩, rules := [{ kind := .effect, who := "GA-NC hogfish recreational ACL", what := "988 fish", quote := "Recreational ACL—988 fish." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.193», "u/1/iii/C", some 152⟩, rules := [{ kind := .effect, who := "GA-NC hogfish combined commercial and recreational ACL", what := "33,930 lb (15,390 kg)", quote := "combined commercial and recreational ACL for the" },
+        { kind := .duty, who := "AA", what := "file notification closing FL Keys-East FL hogfish commercial sector", cond := ["commercial landings reach or projected to reach commercial ACL"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the remainder of the fishing year. On and after the effective date of such a notification, all sale or purchase of hogfish in or from the EEZ off the Florida Keys" },
+        { kind := .prohibition, who := "person", what := "sell or purchase hogfish in or from FL Keys-East FL EEZ", when := "on and after commercial closure notification effective date", scope := "EEZ off FL Keys, east coast FL, south 25°09′ N", quote := "all sale or purchase of hogfish in or from the EEZ off the Florida Keys" },
+        { kind := .effect, who := "FL Keys-East FL hogfish harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "EEZ off FL Keys, east coast FL, south 25°09′ N", quote := "harvest or possession of this species is limited to the bag and possession" },
+        { kind := .duty, who := "AA", what := "file notification reducing FL Keys-East FL hogfish commercial ACL", cond := ["commercial and combined ACLs exceeded", "overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL for the stock in the following fishing year by the amount of the applicable commercial ACL overage" },
+        { kind := .duty, who := "AA", what := "file notification closing FL Keys-East FL hogfish recreational sector", cond := ["recreational landings reach or projected to reach recreational ACL"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless if the stock is overfished, unless NMFS" },
+        { kind := .effect, who := "FL Keys-East FL hogfish bag and possession limits", what := "zero in or from EEZ off FL Keys and east FL", when := "on and after closure notification effective date", scope := "EEZ off FL Keys, east coast FL, south 25°09′ N", quote := "bag and possession limits for hogfish in or from the EEZ off the Florida Keys" },
+        { kind := .duty, who := "AA", what := "file notification reducing FL Keys-East FL hogfish recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the following applicable recreational fishing season and recreational ACL" },
+        { kind := .effect, who := "FL Keys-East FL hogfish bag and possession limits", what := "zero in or from EEZ off FL Keys and east FL", when := "recreational sector closed by NMFS season reduction", scope := "EEZ off FL Keys, east coast FL, south 25°09′ N", quote := "bag and possession limits for hogfish in or from the EEZ off the Florida Keys and east coast of Florida, and south of 25°09′ N. lat. off the west coast of Florida are zero. (iii)" },
+        { kind := .effect, who := "FL Keys-East FL hogfish commercial ACL", what := "amounts specified by year from 2017 to 2027 in table", quote := "Commercial ACL. See the following table." },
+        { kind := .effect, who := "FL Keys-East FL hogfish recreational ACL", what := "fish counts specified by year from 2017 to 2027 in table", quote := "Recreational ACL. See the following table." },
+        { kind := .effect, who := "FL Keys-East FL hogfish combined ACL", what := "fish counts specified by year from 2017 to 2027 in table", quote := "Combined commercial and recreational ACL. See" },
+        { kind := .duty, who := "AA", what := "file notification closing red porgy commercial sector", cond := ["commercial landings reach or projected to reach commercial ACL"], refs := [⟨UsLaw.Cfr.T50.«s622.190», "a/6", some 57⟩], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the remainder of the fishing year. Applicable restrictions" },
+        { kind := .duty, who := "AA", what := "file notification reducing red porgy commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL in the following fishing year" },
+        { kind := .duty, who := "AA", what := "file notification reducing red porgy recreational season length", cond := ["recreational landings exceed recreational ACL"], exc := ["NMFS determines no reduction necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season by the amount necessary" },
+        { kind := .effect, who := "red porgy bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for red porgy" },
+        { kind := .effect, who := "red porgy recreational ACL", what := "amounts specified per year for 2022 through 2026+", quote := "recreational ACL for red porgy is 35,026" },
+        { kind := .effect, who := "red porgy combined commercial and recreational ACL", what := "amounts specified per year for 2022 through 2026+", quote := "combined commercial and recreational ACL for red" },
+        { kind := .duty, who := "AA", what := "file notification closing other porgies complex commercial sector", cond := ["commercial landings reach or projected to reach 36,348 lb"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the other porgies complex" },
+        { kind := .prohibition, who := "person", what := "sell or purchase other porgies complex species", when := "on and after commercial closure notification effective date", quote := "all sale or purchase of jolthead porgy," },
+        { kind := .effect, who := "other porgies complex harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "South Atlantic", quote := "harvest or possession of any of these species in or from the South Atlantic EEZ is limited to the bag and possession" },
+        { kind := .duty, who := "AA", what := "file notification reducing other porgies complex commercial ACL", cond := ["commercial and combined ACLs exceeded", "species overfished"], quote := "AA will file a notification with the Office of the Federal Register to reduce the commercial ACL for that following fishing year by the amount of the commercial ACL overage in the prior fishing year. (2)" },
+        { kind := .duty, who := "AA", what := "file notification closing other porgies complex recreational sector", cond := ["recreational landings reach or projected to reach 106,914 lb"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless if any stock in the other porgies" },
+        { kind := .effect, who := "other porgies complex bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for any species in the other porgies complex" },
+        { kind := .duty, who := "AA", what := "file notification reducing other porgies recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "species overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season and the recreational ACL by the amount of the recreational ACL overage, if one" },
+        { kind := .effect, who := "other porgies complex bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for any species in the other porgies complex in or from the South Atlantic EEZ are zero. (x)" },
+        { kind := .duty, who := "AA", what := "file notification closing grunts complex commercial sector", cond := ["commercial landings reach or projected to reach 217,903 lb"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for this complex" },
+        { kind := .prohibition, who := "person", what := "sell or purchase white grunt, sailor's choice, tomtate, or margate", when := "on and after commercial closure notification effective date", quote := "all sale or purchase of white grunt," },
+        { kind := .effect, who := "grunts complex harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "South Atlantic", quote := "harvest or possession of these species in" },
+        { kind := .duty, who := "AA", what := "file notification reducing grunts complex commercial ACL for next year", cond := ["commercial and combined ACLs exceeded", "species overfished"], quote := "AA will file a notification with the Office of the Federal Register, at or near the beginning of the following fishing year to reduce the commercial ACL for that following fishing year" },
+        { kind := .duty, who := "AA", what := "file notification closing grunts complex recreational sector", cond := ["recreational landings reach or projected to reach 618,122 lb"], exc := ["NMFS determines no closure necessary"], quote := "AA will file a notification with the Office of the Federal Register to close the recreational sector for the remainder of the fishing year regardless if any stock in the grunts complex" },
+        { kind := .effect, who := "grunts complex bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "on and after closure notification effective date", scope := "South Atlantic EEZ", quote := "bag and possession limits for any species in the grunts complex" },
+        { kind := .duty, who := "AA", what := "file notification reducing grunts complex recreational season and ACL", cond := ["recreational and combined ACLs exceeded", "species overfished", "necessary"], quote := "AA will file a notification with the Office of the Federal Register to reduce the length of the recreational fishing season and the recreational ACL by the amount of the recreational ACL overage, if at least one of the species" },
+        { kind := .effect, who := "grunts complex bag and possession limits", what := "zero in or from South Atlantic EEZ", when := "recreational sector closed by NMFS season reduction", scope := "South Atlantic EEZ", quote := "bag and possession limits for any species in the grunts complex in or from the South Atlantic EEZ are zero. (y)" },
+        { kind := .effect, who := "red snapper commercial ACL", what := "102,951 lb (46,698 kg), round weight", quote := "commercial ACL for red snapper is 102,951" },
+        { kind := .duty, who := "AA", what := "file notification closing red snapper commercial sector", cond := ["commercial landings reach or projected to reach commercial ACL"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for red snapper" },
+        { kind := .prohibition, who := "person", what := "sell or purchase red snapper", when := "on and after closure notification effective date", quote := "all sale or purchase of red snapper" },
+        { kind := .effect, who := "red snapper harvest or possession", what := "limited to recreational bag/possession limits during open season", scope := "South Atlantic", refs := [⟨UsLaw.Cfr.T50.«s622.183», "b/5", some 37⟩], quote := "harvest or possession of red snapper is" },
+        { kind := .effect, who := "red snapper recreational ACL", what := "22,797 fish", quote := "recreational ACL for red snapper is 22,797" },
+        { kind := .duty, who := "AA", what := "file notification announcing red snapper recreational season length", refs := [⟨UsLaw.Cfr.T50.«s622.183», "b/5", some 37⟩], quote := "AA will file a notification with the Office of the Federal Register to announce the length of the recreational" },
+        { kind := .effect, who := "red snapper bag and possession limits", what := "zero", when := "on and after recreational closure notification effective date", quote := "bag and possession limits for red snapper" },
+        { kind := .duty, who := "AA", what := "file notification closing blueline tilefish commercial sector", cond := ["commercial landings reach or projected to reach 117,148 lb"], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the remainder of the fishing year. On and after the effective date of such a notification, all sale or purchase of blueline" },
+        { kind := .prohibition, who := "person", what := "sell or purchase blueline tilefish", when := "on and after commercial closure notification effective date", quote := "all sale or purchase of blueline tilefish" },
+        { kind := .effect, who := "blueline tilefish harvest or possession", what := "limited to bag and possession limits", when := "on and after commercial closure notification effective date", scope := "South Atlantic", quote := "harvest or possession of blueline tilefish in" },
+        { kind := .duty, who := "AA", what := "file notification reducing blueline tilefish commercial ACL for next year", cond := ["commercial and total ACLs exceeded", "overfished"], quote := "AA will file a notification with the Office of the Federal Register, at or near the beginning of the following fishing year to reduce the commercial ACL for that following year by the amount" },
+        { kind := .effect, who := "blueline tilefish recreational ACL", what := "116,820 lb (52,989 kg), round weight", quote := "recreational ACL for blueline tilefish is" },
+        { kind := .duty, who := "NMFS", what := "project blueline tilefish recreational season and announce end date", quote := "NMFS will project the length of the recreational fishing season based on catch" },
+        { kind := .effect, who := "blueline tilefish bag and possession limit", what := "zero in or from South Atlantic EEZ", when := "on and after recreational closure notification", scope := "South Atlantic EEZ", quote := "bag and possession limit for blueline" },
+        { kind := .effect, who := "blueline tilefish combined commercial and recreational ACL", what := "233,968 lb (106,126 kg), round weight", quote := "combined commercial and recreational sector ACL" }] }],
+    worded := [some 0, some 3, some 59, some 62, some 80, some 87, some 150, some 151, some 152] }
+
+noncomputable def c_s622_194 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.194»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.194», "", none⟩, rules := [{ kind := .power, who := "RA", what := "establish or modify specified management measures", refs := [⟨UsLaw.Cfr.T50.«s622.194», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s622.194», "b", some 1⟩], quote := "RA may establish or modify the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.194», "a", some 0⟩, rules := [{ kind := .other, who := "RA", what := "items modifiable for South Atlantic snapper-grouper and wreckfish", refs := [⟨UsLaw.Cfr.T50.«s622.194», "", none⟩], quote := "Biomass levels, age-structured analyses, target" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.194», "b", some 1⟩, rules := [{ kind := .other, who := "RA", what := "items modifiable for sea turtles and other protected species", refs := [⟨UsLaw.Cfr.T50.«s622.194», "", none⟩], quote := "Possession, specifications, and use of required" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s622_2 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.2», "", none⟩, rules := [{ kind := .definition, who := "Accountability measure", what := "management control preventing or mitigating overfishing", quote := "" },
+        { kind := .definition, who := "Actual ex-vessel price", what := "total monetary sale amount received per pound of fish", refs := [⟨UsLaw.Cfr.T50.«s622.22», "", none⟩], quote := "" },
+        { kind := .definition, who := "Allowable chemical", what := "substance used to immobilize marine life captured alive", quote := "" },
+        { kind := .definition, who := "Allowable octocoral", what := "erect nonencrusting Octocorallia subclass species and attached substrate", quote := "" },
+        { kind := .effect, who := "erect nonencrusting Octocorallia with substrate over 1 inch", what := "deemed live rock and not allowable octocoral", amt := "1 inch", quote := "" },
+        { kind := .definition, who := "Annual catch limit (ACL)", what := "level of catch invoking accountability measures", quote := "" },
+        { kind := .definition, who := "Annual catch target (ACT)", what := "amount of annual catch target accounting for uncertainty", quote := "" },
+        { kind := .definition, who := "Aquaculture", what := "activities propagation or rearing allowable aquaculture species in Gulf", scope := "Gulf EEZ", quote := "" },
+        { kind := .definition, who := "Aquaculture facility", what := "installation holding, propagating, rearing allowable species under Gulf permit", scope := "Gulf EEZ", quote := "" },
+        { kind := .definition, who := "Aquaculture system", what := "cage, enclosure, or gear deployed for allowable aquaculture", scope := "Gulf EEZ", quote := "" },
+        { kind := .definition, who := "Aquacultured live rock", what := "live rock harvested under Federal aquacultured live rock permit", refs := [⟨UsLaw.Cfr.T50.«s622.70», "a/2", some 2⟩], quote := "" },
+        { kind := .definition, who := "Aquatic animal health expert", what := "licensed veterinary medicine doctor or certified Fish Pathologist or Inspector", quote := "" },
+        { kind := .definition, who := "Atlantic", what := "North Atlantic, Mid-Atlantic, and South Atlantic", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.2», "1", some 0⟩, rules := [{ kind := .definition, who := "Authorized statistical reporting agent", what := "person designated by the SRD", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.2», "2", some 1⟩, rules := [{ kind := .definition, who := "Authorized statistical reporting agent", what := "person designated by agency head under agreement with Assistant Administrator", quote := "" },
+        { kind := .definition, who := "Automatic reel", what := "attached reel deploying hook line payed retrieved electrically hydraulically", quote := "" },
+        { kind := .definition, who := "Bandit gear", what := "attached rod reel deploying hook line payed retrieved manually electrically", quote := "" },
+        { kind := .definition, who := "Bottom longline", what := "longline deployed or capable of deploying to maintain bottom contact", quote := "" },
+        { kind := .definition, who := "BRD", what := "bycatch reduction device", quote := "" },
+        { kind := .definition, who := "Bully net", what := "circular frame pole supporting conical bag of webbing", quote := "" },
+        { kind := .definition, who := "Buoy gear", what := "single drop line suspended from float with maximum 10 hooks", amt := "10 hooks, 10 lb, 30 ft", quote := "" },
+        { kind := .prohibition, who := "user of buoy gear", what := "use cable or wire drop line", quote := "" },
+        { kind := .duty, who := "user of buoy gear", what := "limit drop line length to twice depth of fished water", amt := "2 times depth", quote := "" },
+        { kind := .duty, who := "user of buoy gear", what := "attach all hooks within 30 feet from weighted terminal end", amt := "30 ft", quote := "" },
+        { kind := .definition, who := "Carapace length", what := "measurement of spiny lobster carapace along middorsal line", quote := "" },
+        { kind := .definition, who := "Caribbean", what := "Caribbean Sea and Atlantic Ocean seaward of Puerto Rico, USVI", quote := "" },
+        { kind := .definition, who := "CFMC", what := "Caribbean Fishery Management Council", quote := "" },
+        { kind := .definition, who := "Charter vessel", what := "vessel under 100 gross tons carrying six or fewer passengers", amt := "100 gross tons", quote := "" },
+        { kind := .effect, who := "charter vessel with commercial permit", what := "deemed operating as charter vessel", cond := ["carries fee-paying passenger", "or more than 3 persons aboard"], exc := ["permitted for Gulf reef fish or South Atlantic snapper-grouper"], amt := "3 persons", quote := "" },
+        { kind := .effect, who := "charter vessel with dual Gulf reef fish or snapper-grouper permit", what := "deemed operating as charter vessel", cond := ["carries fee-paying passenger", "or more than 4 persons aboard"], amt := "4 persons", quote := "" },
+        { kind := .exemption, who := "charter vessel with dual permits and valid USCG COI", what := "exempt from operating as charter vessel status", cond := ["not carrying fee-paying passenger", "meets manning requirements"], amt := "12 hours", quote := "" },
+        { kind := .definition, who := "Circle hook", what := "hook designed with point turned perpendicularly back to form circular shape", quote := "" },
+        { kind := .definition, who := "Coastal migratory pelagic fish", what := "whole or part of cobia, king mackerel, or Spanish mackerel", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.2», "3", some 2⟩, rules := [{ kind := .definition, who := "Commercial fishing", what := "fishing or fishing activities resulting in harvest sold, traded, bartered", scope := "subpart R", quote := "" },
+        { kind := .definition, who := "Coral area", what := "Gulf or South Atlantic EEZ marine habitat where coral abounds", scope := "Gulf or South Atlantic EEZ", quote := "" },
+        { kind := .definition, who := "Cultured animals", what := "animals propagated or reared by humans", quote := "" },
+        { kind := .definition, who := "Dealer", what := "person who first receives rock shrimp, dolphin, or wahoo ashore", refs := [⟨UsLaw.Cfr.T50.«s600.10», "", none⟩], quote := "" },
+        { kind := .definition, who := "Deep-water grouper (DWG)", what := "yellowedge, warsaw, snowy grouper, speckled hind, and scamp under IFQ", scope := "Gulf", refs := [⟨UsLaw.Cfr.T50.«s622.22», "", none⟩], quote := "" },
+        { kind := .definition, who := "Deep-water snapper-grouper (DWSG)", what := "yellowedge, misty, warsaw, snowy grouper, speckled hind, blueline tilefish, snappers", scope := "South Atlantic", quote := "" },
+        { kind := .definition, who := "Dehooking device", what := "device intended to remove embedded hook with minimum fish damage", quote := "" },
+        { kind := .definition, who := "Dolphin", what := "whole or part fish of species Coryphaena equiselis or hippurus", quote := "" },
+        { kind := .definition, who := "Drift gillnet", what := "unattached gillnet other than long gillnet or run-around gillnet", quote := "" },
+        { kind := .definition, who := "Fish trap", what := "trap capable of taking finfish in Caribbean, Gulf, or South Atlantic", quote := "" },
+        { kind := .definition, who := "Florida Keys/East Florida hogfish", what := "hogfish occurring in specified Gulf and South Atlantic EEZ boundary area", refs := [⟨UsLaw.Cfr.T50.«s600.105», "c", some 2⟩], quote := "" },
+        { kind := .definition, who := "Fork length", what := "straight-line distance from snout tip to tail rear center edge", quote := "" },
+        { kind := .definition, who := "Genetically engineered animal", what := "animal modified by rDNA techniques and entire lineage", quote := "" },
+        { kind := .definition, who := "Golden crab", what := "species Chaceon fenneri, or a part thereof", quote := "" },
+        { kind := .definition, who := "Golden crab trap", what := "trap used or possessed for golden crab in South Atlantic", scope := "South Atlantic EEZ", quote := "" },
+        { kind := .definition, who := "Gulf", what := "Gulf of America as defined in § 600.10", refs := [⟨UsLaw.Cfr.T50.«s600.10», "", none⟩, ⟨UsLaw.Cfr.T50.«s600.105», "c", some 2⟩], quote := "" },
+        { kind := .definition, who := "Gulf Fishery Management Council (GFMC) or Gulf Council", what := "Council established under 16 U.S.C. 1852(a)(1)(E)", refs := [⟨UsLaw.Usc.T16.«s1852», "a/1/E", some 6⟩], quote := "" },
+        { kind := .definition, who := "Gulf reef fish", what := "species listed in table 1 in appendix A of part", quote := "" },
+        { kind := .definition, who := "Gulf and South Atlantic prohibited coral", what := "Hydrozoa, Hexacorallia, seafans, coral in reef or HAPC", scope := "Gulf and South Atlantic", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.2», "4", some 3⟩, rules := [{ kind := .definition, who := "Gulf and South Atlantic prohibited coral", what := "coral in a coral reef, except allowable octocoral", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.2», "5", some 4⟩, rules := [{ kind := .definition, who := "Gulf and South Atlantic prohibited coral", what := "coral in an HAPC, including allowable octocoral", quote := "" },
+        { kind := .definition, who := "Handline", what := "line with attached hook(s) tended directly by hand", quote := "" },
+        { kind := .definition, who := "HAPC", what := "habitat area of particular concern", quote := "" },
+        { kind := .definition, who := "Headboat", what := "vessel holding USCG COI carrying over six passengers for hire", amt := "6 passengers", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.2», "5/i", some 5⟩, rules := [{ kind := .effect, who := "headboat with commercial vessel permit", what := "deemed operating as headboat when more persons aboard than COI crew", cond := ["fishing for or possessing South Atlantic snapper-grouper"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.2», "5/ii", some 6⟩, rules := [{ kind := .effect, who := "headboat with commercial vessel permit", what := "deemed operating as headboat when more than three persons aboard", cond := ["fishing or possessing coastal migratory pelagic fish"], amt := "3 persons", quote := "" },
+        { kind := .exemption, who := "vessel with dual headboat/commercial Gulf permits and USCG COI", what := "exempt from operating as headboat status", cond := ["not carrying fee-paying passenger", "meets manning requirements"], amt := "12 hours", quote := "" },
+        { kind := .definition, who := "Headrope length", what := "distance along trawl net forwardmost webbing between net attachment points", quote := "" },
+        { kind := .definition, who := "Hook-and-line gear", what := "automatic reel, bandit gear, buoy gear, handline, longline, rod and reel", quote := "" },
+        { kind := .definition, who := "Hoop net", what := "circular frame supporting shallow bag suspended by line and bridles", quote := "" },
+        { kind := .definition, who := "IFQ", what := "individual fishing quota", quote := "" },
+        { kind := .definition, who := "Import", what := "land on, bring into, introduce, or attempt into specified US areas", refs := [⟨UsLaw.Cfr.T50.«s622.1», "c", some 2⟩, ⟨UsLaw.Cfr.T50.«s622.1», "d", some 3⟩], quote := "" },
+        { kind := .definition, who := "Live rock", what := "living marine organisms attached to hard substrate, dead coral, rock", quote := "" },
+        { kind := .definition, who := "Live well", what := "shaded container holding live lobsters with continuously circulated aerated seawater", quote := "" },
+        { kind := .definition, who := "Long gillnet", what := "gillnet having float line over 1,000 yards in length", amt := "1000 yd", quote := "" },
+        { kind := .definition, who := "Longline", what := "line deployed horizontally to which gangions and hooks are attached", quote := "" },
+        { kind := .definition, who := "MAFMC", what := "Mid-Atlantic Fishery Management Council", quote := "" },
+        { kind := .definition, who := "Mid-Atlantic", what := "Atlantic Ocean between NEFMC/MAFMC boundary and MAFMC/SAFMC boundary", refs := [⟨UsLaw.Cfr.T50.«s600.105», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s600.105», "b", some 1⟩], quote := "" },
+        { kind := .definition, who := "Migratory group", what := "group of king mackerel, Spanish mackerel, cobia treated as stock", refs := [⟨UsLaw.Cfr.T50.«s622.369», "", none⟩], quote := "" },
+        { kind := .definition, who := "MPA", what := "marine protected area", quote := "" },
+        { kind := .definition, who := "North Atlantic", what := "Atlantic Ocean between US/Canada boundary and NEFMC/MAFMC boundary", refs := [⟨UsLaw.Cfr.T50.«s600.105», "a", some 0⟩], quote := "" },
+        { kind := .definition, who := "Off Alabama", what := "Gulf waters between Alabama/Florida boundary and Mississippi/Alabama boundary lines", amt := "87°31.1′ W, 88°23.1′ W", quote := "" },
+        { kind := .definition, who := "Off Florida", what := "Gulf and South Atlantic waters between specified Georgia/Florida and Alabama/Florida boundaries", amt := "30°42′45.6″ N, 87°31′06″ W", quote := "" },
+        { kind := .definition, who := "Off Georgia", what := "South Atlantic waters between South Carolina/Georgia and Georgia/Florida boundaries", amt := "104°, 30°42′45.6″ N", quote := "" },
+        { kind := .definition, who := "Off Louisiana", what := "Gulf waters between South Pass Light line and Louisiana/Texas boundary line", amt := "89°10.0′ W", quote := "" },
+        { kind := .definition, who := "Off Mississippi", what := "Gulf waters between Mississippi/Alabama boundary line and South Pass Light line", amt := "88°23.1′ W, 89°10.0′ W", quote := "" },
+        { kind := .definition, who := "Off Monroe County, Florida", what := "EEZ area between Dade/Monroe boundary and Monroe/Collier boundary lines", amt := "25°20.4′ N, 25°48.0′ N", quote := "" },
+        { kind := .definition, who := "Off North Carolina", what := "South Atlantic waters between Virginia/North Carolina and North Carolina/South Carolina boundaries", amt := "36°34′55″ N, 135°34′55″", quote := "" },
+        { kind := .definition, who := "Off South Carolina", what := "South Atlantic waters between North Carolina/South Carolina and South Carolina/Georgia boundaries", amt := "135°34′55″, 104°", quote := "" },
+        { kind := .definition, who := "Off Texas", what := "Gulf waters west of Louisiana/Texas extension line", amt := "29°32.1′ N, 93°47.7′ W, 26°11.4′ N, 92°53′ W", quote := "" },
+        { kind := .definition, who := "Off the Gulf states, other than Florida", what := "EEZ area between Texas/Mexico border and Alabama/Florida boundary", amt := "87°31′06″ W", quote := "" },
+        { kind := .definition, who := "Off the southern Atlantic states, other than Florida", what := "EEZ area between Virginia/North Carolina and Georgia/Florida boundaries", amt := "36°34′55″ N, 30°42′45.6″ N", quote := "" },
+        { kind := .definition, who := "Official sunrise or official sunset", what := "sunrise or sunset time determined in The Nautical Almanac", quote := "" },
+        { kind := .definition, who := "Pelagic longline", what := "longline suspended by floats and not fixed to ocean bottom", quote := "" },
+        { kind := .definition, who := "Pelagic sargassum", what := "species Sargassum natans or S. fluitans, or part thereof", quote := "" },
+        { kind := .definition, who := "Penaeid shrimp", what := "brown shrimp, pink shrimp, or white shrimp", quote := "" },
+        { kind := .definition, who := "Penaeid shrimp trawler", what := "vessel with trawl nets whose penaeid catch exceeds 1 percent", amt := "1 percent", quote := "" },
+        { kind := .definition, who := "Powerhead", what := "device with explosive charge firing projectile upon contact", quote := "" },
+        { kind := .definition, who := "Processor", what := "person who processes fish or fish products for commercial use", quote := "" },
+        { kind := .definition, who := "Purchase", what := "act or activity of buying, trading, or bartering", quote := "" },
+        { kind := .definition, who := "Recreational fishing", what := "fishing activities resulting in harvest not sold, traded, bartered", scope := "subpart R", quote := "" },
+        { kind := .definition, who := "Red drum", what := "species Sciaenops ocellatus, or a part thereof", quote := "" },
+        { kind := .definition, who := "Red snapper", what := "species Lutjanus xampecnanus, or a part thereof", quote := "" },
+        { kind := .definition, who := "Regional Administrator (RA)", what := "Administrator, Southeast Region, NMFS, or designee", quote := "" },
+        { kind := .definition, who := "Reporting week", what := "period beginning Sunday 12:01 a.m. through following Saturday 11:59 p.m.", amt := "7 days", quote := "" },
+        { kind := .definition, who := "Rod and reel", what := "unit not attached or readily removable from vessel deploying hook line", quote := "" },
+        { kind := .definition, who := "Run-around gillnet", what := "gillnet, other than long gillnet, that encloses water area", quote := "" },
+        { kind := .definition, who := "SAFMC", what := "South Atlantic Fishery Management Council", quote := "" },
+        { kind := .definition, who := "Sale or sell", what := "act of transferring property for money, credit, trade, barter", quote := "" },
+        { kind := .definition, who := "Science and Research Director (SRD)", what := "Science and Research Director, Southeast Fisheries Science Center, NMFS", refs := [⟨UsLaw.Cfr.T50.«s600.502», "", none⟩], quote := "" },
+        { kind := .definition, who := "Sea bass pot", what := "trap having six rectangular sides not exceeding 25 inches dimensions", amt := "25 inches", quote := "" },
+        { kind := .definition, who := "Shallow-water grouper (SWG)", what := "gag, red grouper, black grouper, scamp, yellowfin, and yellowmouth", scope := "Gulf", quote := "" },
+        { kind := .definition, who := "Other shallow-water grouper (Other SWG)", what := "Gulf SWG excluding gag and red grouper; includes hind/warsaw under IFQ", scope := "Gulf", refs := [⟨UsLaw.Cfr.T50.«s622.22», "a/6", some 15⟩], quote := "" },
+        { kind := .definition, who := "Shrimp", what := "brown, white, pink, royal red, or rock shrimp", quote := "" },
+        { kind := .definition, who := "Shrimp trawler", what := "vessel with trawl nets whose shrimp catch exceeds 1 percent", amt := "1 percent", quote := "" },
+        { kind := .definition, who := "Significant risk", what := "likely adverse effect on species, habitat, or public health or safety", quote := "" },
+        { kind := .definition, who := "Smalltooth sawfish", what := "species Pristis pectinata, or a part thereof", quote := "" },
+        { kind := .definition, who := "SMZ", what := "special management zone", quote := "" },
+        { kind := .definition, who := "South Atlantic", what := "Atlantic Ocean between MAFMC/SAFMC boundary and Gulf demarcation line", refs := [⟨UsLaw.Cfr.T50.«s600.105», "b", some 1⟩, ⟨UsLaw.Cfr.T50.«s600.105», "c", some 2⟩], quote := "" },
+        { kind := .definition, who := "South Atlantic shallow-water grouper (SASWG)", what := "gag, black, red, scamp, red hind, rock hind, and others", scope := "South Atlantic", quote := "" },
+        { kind := .definition, who := "South Atlantic snapper-grouper", what := "species listed in table 2 in appendix A of part", quote := "" },
+        { kind := .definition, who := "Spiny lobster", what := "species Panulirus argus, or a part thereof", quote := "" },
+        { kind := .definition, who := "Stab net", what := "gillnet or trammel net whose weight line sinks submerging float line", quote := "" },
+        { kind := .definition, who := "Tail length", what := "lengthwise measurement of spiny lobster tail along top middorsal line", quote := "" },
+        { kind := .definition, who := "Total length (TL)", what := "straight-line distance from snout tip to caudal fin tip lying on side", quote := "" },
+        { kind := .definition, who := "Toxic chemical", what := "substance other than allowable chemical stunning, immobilizing, taking marine life", quote := "" },
+        { kind := .definition, who := "Trammel net", what := "two or more panels suspended vertically with varying mesh sizes", quote := "" },
+        { kind := .definition, who := "Transgenic animal", what := "animal whose genome contains intentionally modified nucleotide sequence and progeny", quote := "" },
+        { kind := .definition, who := "Trip", what := "fishing trip beginning with departure and terminating with return", quote := "" },
+        { kind := .definition, who := "Try net", what := "net pulled by shrimp trawler to test conditions or concentrations", quote := "" },
+        { kind := .definition, who := "Wahoo", what := "species Acanthocybium solandri, or part thereof", scope := "Atlantic", quote := "" },
+        { kind := .definition, who := "Wild fish", what := "fish not propagated or reared by humans", quote := "" },
+        { kind := .definition, who := "Wild live rock", what := "live rock other than aquacultured live rock", quote := "" },
+        { kind := .definition, who := "Wreckfish", what := "species Polyprion americanus, or a part thereof", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s622_20 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "have commercial vessel permit issued and on board", cond := ["person seeks bag limit exemption, quota, or sale"], refs := [⟨UsLaw.Cfr.T50.«s622.39», "", none⟩], quote := "commercial vessel permit for Gulf reef fish" },
+        { kind := .duty, who := "person aboard vessel", what := "comply with more restrictive Federal regulations", cond := ["Federal regulations more restrictive than state"], refs := [⟨UsLaw.Cfr.T50.«s622.20», "a", some 0⟩], quote := "must comply with such Federal regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "a/1/i/A", some 3⟩, rules := [{ kind := .prohibition, who := "RA", what := "accept applications for additional commercial vessel permits", quote := "No applications for additional commercial vessel permits" },
+        { kind := .permission, who := "permit holder", what := "renew existing commercial vessel permit", refs := [⟨UsLaw.Cfr.T50.«s622.20», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T50.«s622.20», "a/1/i/C", some 5⟩], quote := "Existing vessel permits may be renewed" },
+        { kind := .procedure, who := "applicant", what := "verify approved VMS purchase, installation, activation, status", quote := "will not be considered complete until" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "a/1/i/B", some 4⟩, rules := [{ kind := .permission, who := "owner of permitted vessel", what := "transfer commercial permit to another owned vessel", quote := "transfer the commercial vessel permit" },
+        { kind := .permission, who := "permit holder", what := "transfer permit to owner of another vessel", quote := "may also transfer the commercial vessel permit" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "a/1/i/C", some 5⟩, rules := [{ kind := .prohibition, who := "RA", what := "reissue unrenewed or revoked commercial vessel permit", quote := "not renewed or that is revoked" },
+        { kind := .definition, who := "permit not renewed", what := "application not received within 1 year of expiration", quote := "considered to be not renewed" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "a/1/ii", some 6⟩, rules := [{ kind := .procedure, who := "person", what := "submit permit consolidation application to RA", cond := ["person consolidates multiple commercial vessel permits"], quote := "must submit a completed permit consolidation" },
+        { kind := .duty, who := "vessel", what := "have bottom longline endorsement issued and aboard", cond := ["using bottom longline east of 85°30′ W"], quote := "valid eastern Gulf reef fish bottom longline" },
+        { kind := .duty, who := "endorsement holder", what := "renew endorsement annually", cond := ["associated vessel has valid permit or concurrent"], quote := "endorsement must be renewed annually" },
+        { kind := .prohibition, who := "RA", what := "reissue endorsement if revoked or late renewal", cond := ["complete renewal not received within 1 year"], quote := "RA will not reissue this endorsement" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "a/2/i/A", some 9⟩, rules := [{ kind := .permission, who := "vessel owner", what := "transfer endorsement to owner of permitted vessel", quote := "transfer that endorsement to an owner" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "a/2/i/B", some 10⟩, rules := [{ kind := .effect, who := "applicant", what := "fee charged for renewal, transfer, or replacement", amt := "administrative costs", quote := "A fee is charged for each renewal" },
+        { kind := .duty, who := "applicant", what := "submit appropriate fee with each application", quote := "appropriate fee must accompany each application" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "a/2/ii", some 11⟩, rules := [{ kind := .duty, who := "vessel", what := "have valid charter vessel/headboat permit on board", cond := ["operating as charter vessel or headboat"], quote := "valid charter vessel/headboat permit for Gulf" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "b/1", some 13⟩, rules := [{ kind := .prohibition, who := "RA", what := "accept applications for additional charter/headboat permits", quote := "No applications for additional charter vessel/headboat permits" },
+        { kind := .permission, who := "permit holder", what := "renew existing charter vessel/headboat permits", refs := [⟨UsLaw.Cfr.T50.«s622.20», "b/1/i", some 14⟩, ⟨UsLaw.Cfr.T50.«s622.20», "b/1/ii/A", some 19⟩], quote := "Existing permits may be renewed" },
+        { kind := .permission, who := "permit holder", what := "convert permit with historical captain endorsement", refs := [⟨UsLaw.Cfr.T50.«s622.20», "b/1/v", some 27⟩], quote := "may be converted to a charter" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "b/1/i", some 14⟩, rules := [{ kind := .permission, who := "permit holder", what := "transfer permit without historical captain endorsement", quote := "does not have a historical captain" },
+        { kind := .permission, who := "permit holder", what := "transfer permit only to vessel operated by captain", cond := ["permit has historical captain endorsement"], quote := "only be transferred to a vessel operated" },
+        { kind := .procedure, who := "vessel owners", what := "complete transfer info and return permit and application", refs := [⟨UsLaw.Cfr.T50.«s622.4», "f", some 29⟩], quote := "complete the transfer information on the reverse" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "b/1/ii/A", some 19⟩, rules := [{ kind := .duty, who := "permitted vessel or captain", what := "be in active survey frame and report info", cond := ["renewing charter vessel/headboat permit"], refs := [⟨UsLaw.Cfr.T50.«s622.20», "b/1/ii/A/1", some 20⟩, ⟨UsLaw.Cfr.T50.«s622.20», "b/1/ii/A/2", some 21⟩, ⟨UsLaw.Cfr.T50.«s622.20», "b/1/ii/A/3", some 22⟩, ⟨UsLaw.Cfr.T50.«s622.20», "b/1/ii/A/4", some 23⟩], quote := "Renewal of a charter vessel/headboat permit" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "b/1/ii/A/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "b/1/ii/A/2", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "b/1/ii/A/3", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "b/1/ii/A/4", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "b/1/ii/B", some 24⟩, rules := [{ kind := .prohibition, who := "RA", what := "reissue unrenewed or revoked charter/headboat permit", quote := "not renewed or that is revoked" },
+        { kind := .definition, who := "permit not renewed", what := "renewal application not received within 1 year", quote := "considered to be not renewed" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "b/1/iii", some 25⟩, rules := [{ kind := .duty, who := "RA", what := "issue vessel decal upon renewal or transfer", quote := "RA will issue the owner of the" },
+        { kind := .duty, who := "permit holder", what := "display and maintain clearly visible vessel decal", scope := "port side of deckhouse or hull", quote := "decal must be displayed on the port" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "b/1/iv", some 26⟩, rules := [{ kind := .prohibition, who := "vessel", what := "harvest or possess species on permit", cond := ["carrying more passengers than specified on permit"], quote := "prohibited from harvesting or possessing" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "b/1/v", some 27⟩, rules := [{ kind := .permission, who := "permit holder", what := "convert permit with historical captain endorsement", quote := "may be converted to a charter vessel/headboat" },
+        { kind := .effect, who := "converted permit", what := "retains same maximum passenger capacity as replaced permit", quote := "will retain the same vessel permit maximum" },
+        { kind := .procedure, who := "permit holder", what := "submit permit conversion application to RA", when := "by July 30, 2025", quote := "submit a permit application to the RA" },
+        { kind := .effect, who := "permit holder", what := "retains endorsement subject to transfer restrictions", cond := ["no conversion application submitted by July 30, 2025"], refs := [⟨UsLaw.Cfr.T50.«s622.20», "b/1/i", some 14⟩], quote := "will retain a charter vessel/headboat permit" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "b/2", some 28⟩, rules := [{ kind := .permission, who := "vessel", what := "hold both charter vessel/headboat and commercial permits", quote := "may have both a charter vessel/headboat permit" },
+        { kind := .duty, who := "person aboard", what := "adhere to bag limits", cond := ["vessel operating as charter vessel or headboat"], refs := [⟨UsLaw.Cfr.T50.«s622.2», "", none⟩], quote := "person aboard must adhere to the bag" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.20», "b/3", some 29⟩, rules := [{ kind := .duty, who := "person aboard", what := "comply with more restrictive Federal regulations", cond := ["Federal regulations more restrictive than state"], quote := "comply with such Federal regulations regardless of" },
+        { kind := .duty, who := "dealer", what := "obtain Gulf and South Atlantic dealer permit", cond := ["first receiving EEZ Gulf reef fish"], quote := "Gulf and South Atlantic dealer permit must" },
+        { kind := .duty, who := "applicant", what := "have valid state wholesaler's license and fixed facility", cond := ["required by state where dealer operates"], quote := "must have a valid state wholesaler's license" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 9, some 10, some 11, some 13, some 14, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s622_200 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.200», "a", some 0⟩, rules := [{ kind := .duty, who := "person aboard trawler", what := "have valid commercial permit issued and on board", scope := "South Atlantic EEZ", quote := "valid commercial vessel permit for South" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.200», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "person aboard vessel", what := "have valid commercial permit issued and on board", scope := "South Atlantic EEZ off Georgia or Florida", refs := [⟨UsLaw.Cfr.T50.«s622.201», "", none⟩], quote := "Commercial Vessel Permit for Rock Shrimp (South Atlantic EEZ) must be issued" }] }],
+    worded := [some 0, some 4] }
+
+noncomputable def c_s622_201 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.201», "a", some 0⟩, rules := [{ kind := .duty, who := "person aboard vessel", what := "have Commercial Permit for Rock Shrimp on board", scope := "South Atlantic EEZ off Georgia or Florida", quote := "Commercial Permit for Rock Shrimp (South" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.201», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit complete application for transfer to change vessel or owner", refs := [⟨UsLaw.Cfr.T50.«s622.201», "a", some 0⟩], quote := "complete application for transfer must be" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.201», "c", some 2⟩, rules := [{ kind := .prohibition, who := "RA", what := "reissue revoked permit or permit not renewed within 1 year", when := "within 1 year after expiration", refs := [⟨UsLaw.Cfr.T50.«s622.201», "a", some 0⟩], quote := "RA will not reissue a Commercial" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.201», "d", some 3⟩, rules := [{ kind := .prohibition, who := "RA", what := "issue both rock shrimp permits to vessel for same period", refs := [⟨UsLaw.Cfr.T50.«s622.201», "a", some 0⟩], quote := "no such vessel may be issued" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s622_203 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.203», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide information for any fishing trip as requested", when := "not later than 7 days", quote := "must provide information for any fishing" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.203», "b/1", some 4⟩, rules := [{ kind := .duty, who := "dealer", what := "maintain records and submit information as specified", refs := [⟨UsLaw.Cfr.T50.«s622.5», "c", some 9⟩], quote := "must maintain records and submit information" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.203», "b/2", some 5⟩, rules := [{ kind := .duty, who := "permitted dealer", what := "make available records of offloadings, purchases, or sales", when := "on demand", refs := [⟨UsLaw.Cfr.T50.«s622.200», "c/1", some 11⟩], quote := "must make available to an authorized" }] }],
+    worded := [some 0, some 4, some 5] }
+
+noncomputable def c_s622_204 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.204», "a", some 0⟩, rules := [{ kind := .duty, who := "permitted vessel", what := "carry NMFS-approved observer if selected by SRD", quote := "must carry a NMFS-approved observer" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.204», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "advise SRD in writing of departure and landing information", when := "not less than 5 days in advance", refs := [⟨UsLaw.Cfr.T50.«s622.204», "b/1", some 2⟩, ⟨UsLaw.Cfr.T50.«s622.204», "b/2", some 3⟩], quote := "must advise the SRD in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.204», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.204», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.204», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.204», "c/1", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide accommodations and food equivalent to crew's", quote := "Provide accommodations and food that are" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.204», "c/2", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "allow observer access to communications equipment and personnel", quote := "Allow the observer access to and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.204», "c/3", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "allow observer access to navigation equipment and personnel", quote := "Allow the observer access to and use of the vessel's navigation" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.204», "c/4", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "allow observer free access to bridge, decks, and holds", quote := "Allow the observer free and unobstructed" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.204», "c/5", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "allow observer to inspect and copy vessel logs and records", quote := "Allow the observer to inspect and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s622_205 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.205», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "ensure vessel has operating approved VMS on board", scope := "South Atlantic", quote := "must ensure that such vessel has" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.205», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "install VMS by qualified marine electrician and follow checklist", refs := [⟨UsLaw.Cfr.T50.«s622.205», "b/1", some 2⟩, ⟨UsLaw.Cfr.T50.«s622.205», "b/2", some 3⟩, ⟨UsLaw.Cfr.T50.«s622.205», "b/3", some 4⟩], quote := "VMS must be installed by a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.205», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "follow procedures on installation checklist", quote := "Follow procedures indicated on a NMFS-approved" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.205», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "submit statement certifying compliance with checklist", quote := "Submit to NMFS Office for Law Enforcement" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.205», "b/3", some 4⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "submit vendor-completed installation certification checklist", quote := "Submit to NMFS Office for Law Enforcement, Southeast Region, 263 13th Avenue South, St. Petersburg, FL 33701, a vendor-completed" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.205», "c", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "interfere with, tamper with, damage, disable, or impede VMS", quote := "No person may interfere with, tamper" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.205», "d", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "immediately contact NMFS and follow instructions if VMS fails", quote := "must immediately contact NMFS Office for" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.205», "e", some 7⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "allow NMFS and USCG access to VMS position data", quote := "must allow NMFS, the USCG, and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s622_206 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.206»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.206», "a/1", some 1⟩, rules := [{ kind := .power, who := "Assistant Administrator", what := "close adjacent South Atlantic EEZ upon state water closure", quote := "Assistant Administrator may concurrently close the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.206», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.206», "a/2/i", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "trawl for or possess brown, pink, or white shrimp", exc := ["authorized in paragraph (a)(2)(iii)"], scope := "closed portion of EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.206», "a/2/iii", some 5⟩], quote := "No person may trawl for brown" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.206», "a/2/ii", some 4⟩, rules := [{ kind := .prohibition, who := "person aboard vessel", what := "use or possess trawl net with mesh under 4 inches", scope := "within 25 nm of baseline", quote := "trawl net with a mesh size" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.206», "a/2/iii", some 5⟩, rules := [{ kind := .permission, who := "fishing vessel", what := "possess brown, pink, or white shrimp during closure", cond := ["in transit and gear appropriately stowed"], scope := "closed area", quote := "may be possessed on board a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.206», "b", some 6⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s622_207 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.207»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a", some 0⟩, rules := [{ kind := .duty, who := "shrimp trawler", what := "install certified or provisionally certified BRD in rigged nets", exc := ["exempted under (a)(1)(i) through (iii)"], scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.207», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s622.207», "a/1/ii", some 3⟩], quote := "each net that is rigged for" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "shrimp trawler", what := "install BRD in single try net under headrope limits", cond := ["headrope 16 ft or less"], quote := "exempt from the requirement to have" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/1/ii", some 3⟩, rules := [{ kind := .exemption, who := "shrimp trawler", what := "install BRD in up to two rigid-frame roller trawls", cond := ["length is 16 ft or less"], quote := "exempt from the requirement to have a certified or provisionally certified BRD installed in up to two" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/2/i", some 6⟩, rules := [{ kind := .permission, who := "person", what := "test and evaluate new BRD design for up to 60 days", quote := "allows a person to test and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/2/i/A", some 7⟩, rules := [{ kind := .procedure, who := "person", what := "submit application to RA for pre-certification testing", quote := "must submit an application to the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/2/i/B", some 8⟩, rules := [{ kind := .duty, who := "person", what := "carry RA letter of authorization on board during testing", cond := ["RA authorizes pre-certification"], quote := "RA's LOA must be on board" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/2/ii", some 9⟩, rules := [{ kind := .procedure, who := "person", what := "submit application to test BRD for certification", quote := "must submit an application to test" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/2/iii", some 10⟩, rules := [{ kind := .power, who := "RA", what := "provisionally certify BRD meeting reduction criteria", quote := "RA may provisionally certify a BRD" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/2/iv", some 11⟩, rules := [{ kind := .duty, who := "RA", what := "decertify BRD not meeting certification requirements", quote := "RA will decertify a BRD if" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/3/i/A", some 14⟩, rules := [{ kind := .effect, who := "Fisheye", what := "certified for use in South Atlantic EEZ", quote := "Fisheye--see Appendix D to part 622" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/3/i/B", some 15⟩, rules := [{ kind := .effect, who := "Gulf fisheye", what := "certified for use in South Atlantic EEZ", quote := "Gulf fisheye." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/3/i/C", some 16⟩, rules := [{ kind := .effect, who := "Jones-Davis", what := "certified for use in South Atlantic EEZ", quote := "Jones-Davis." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/3/i/D", some 17⟩, rules := [{ kind := .effect, who := "Modified Jones-Davis", what := "certified for use in South Atlantic EEZ", quote := "Modified Jones-Davis." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/3/i/E", some 18⟩, rules := [{ kind := .effect, who := "Expanded mesh", what := "certified for use in South Atlantic EEZ", quote := "Expanded mesh." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/3/i/F", some 19⟩, rules := [{ kind := .effect, who := "Extended funnel", what := "certified for use in South Atlantic EEZ", quote := "Extended funnel." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/3/i/G", some 20⟩, rules := [{ kind := .effect, who := "Cone Fish Deflector Composite Panel", what := "certified for use in South Atlantic EEZ", quote := "Cone Fish Deflector Composite Panel." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.207», "a/3/i/H", some 21⟩, rules := [{ kind := .effect, who := "Square Mesh Panel Composite Panel", what := "certified for use in South Atlantic EEZ", quote := "Square Mesh Panel (SMP) Composite" }] }],
+    worded := [some 0, some 1, some 3, some 6, some 7, some 8, some 9, some 10, some 11, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s622_208 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.208»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.208», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "possess rock shrimp with noncompliant cod end mesh size", scope := "South Atlantic EEZ off Georgia and Florida", quote := "may not possess a rock shrimp" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.208», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s622_209 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.209»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.209», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "transfer, receive, sell, or purchase rock shrimp", cond := ["harvested without valid commercial permit"], scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.200», "a/2", some 2⟩], quote := "may not be transferred, received, sold" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.209», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "sell or transfer rock shrimp to unpermitted dealer", refs := [⟨UsLaw.Cfr.T50.«s622.200», "c/1", some 11⟩], quote := "sold or transferred only to a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.209», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "dealer", what := "first receive rock shrimp from unpermitted vessel", refs := [⟨UsLaw.Cfr.T50.«s622.200», "c/1", some 11⟩], quote := "first received by a dealer who" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.209», "b", some 4⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s622_21 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "a", some 0⟩, rules := [{ kind := .establishment, who := "NMFS", what := "IFQ program for commercial red snapper Gulf reef fish", quote := "establishes an IFQ program for" },
+        { kind := .prohibition, who := "anyone", what := "transfer IFQ shares or allocation to non-US citizen non-permanent-resident", when := "after 2011-12-31", quote := "only be transferred to U.S. citizens" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "a/1", some 1⟩, rules := [{ kind := .effect, who := "red snapper provisions", what := "apply to red snapper in or from Gulf EEZ", scope := "Gulf EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.21», "b/1", some 11⟩, ⟨UsLaw.Cfr.T50.«s622.21», "b/2", some 12⟩], quote := "apply to Gulf red snapper in" },
+        { kind := .effect, who := "red snapper provisions", what := "apply to red snapper wherever harvested or possessed", cond := ["person on IFQ vessel or has dealer endorsement"], refs := [⟨UsLaw.Cfr.T50.«s622.21», "b/1", some 11⟩, ⟨UsLaw.Cfr.T50.«s622.21», "b/2", some 12⟩], quote := "apply to Gulf red snapper regardless" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Gulf red snapper IFQ program", what := "remain in effect until modified or terminated", quote := "remain in effect until it is" },
+        { kind := .duty, who := "Gulf Council", what := "evaluate red snapper IFQ program every 5 years", quote := "evaluated by the Gulf Council every" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "participant", what := "access computer and Internet, establish IFQ account", quote := "must have access to a computer" },
+        { kind := .duty, who := "participant", what := "install current up-to-date browser software", quote := "computer must have current, up-to-date" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "prospective participant", what := "contact IFQ Customer Service before purchasing shares or obtaining endorsement", quote := "must first contact IFQ Customer Service" },
+        { kind := .right, who := "US citizen or permanent resident alien", what := "establish an IFQ account", when := "after 2011-12-31", quote := "eligible to establish an IFQ account" },
+        { kind := .duty, who := "participant", what := "complete and submit application for IFQ Account", when := "after 2011-12-31", refs := [⟨UsLaw.Cfr.T50.«s622.21», "b/11", some 49⟩], quote := "must complete and submit the application" },
+        { kind := .duty, who := "IFQ participant", what := "monitor online account and messages, comply with reporting requirements", quote := "must monitor his/her online account" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "a/3/iii", some 6⟩, rules := [{ kind := .power, who := "RA", what := "determine catastrophic conditions, duration, and affected participants or areas", quote := "RA will determine when catastrophic conditions" },
+        { kind := .duty, who := "RA", what := "provide timely notice and authorize paper-based components", cond := ["catastrophic conditions exist"], quote := "provide timely notice to affected participants" },
+        { kind := .duty, who := "NMFS", what := "provide IFQ dealer paper forms and instructions", cond := ["catastrophic conditions exist"], quote := "NMFS will provide each IFQ dealer" },
+        { kind := .prohibition, who := "anyone", what := "transfer IFQ shares or allocation under paper-based system", when := "during catastrophic conditions", quote := "no mechanism for transfers of IFQ" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "a/4", some 7⟩, rules := [{ kind := .definition, who := "IFQ allocation", what := "pounds gutted weight authorized to possess, land, or sell", quote := "IFQ allocation is the amount of" },
+        { kind := .effect, who := "IFQ allocation", what := "shareholder IFQ share multiplied by annual commercial quota", when := "beginning of each year", quote := "derived at the beginning of each" },
+        { kind := .effect, who := "IFQ allocation increase", what := "shareholder IFQ share multiplied by commercial quota increase", cond := ["quota increased after fishing year starts"], quote := "derived by multiplying a shareholder's IFQ" },
+        { kind := .duty, who := "NMFS", what := "withhold IFQ allocation distribution equal to expected reduction", cond := ["quota reduction expected between Jan 1 and Jun 1"], when := "on January 1", refs := [⟨UsLaw.Cfr.T50.«s622.39», "a/1/i", some 2⟩], quote := "NMFS will withhold distribution of IFQ" },
+        { kind := .duty, who := "NMFS", what := "distribute withheld IFQ allocation based on shareholdings", cond := ["quota reduction final rule not effective by June 1"], quote := "NMFS will distribute withheld IFQ allocation" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "a/5", some 8⟩, rules := [{ kind := .permission, who := "IFQ account holder", what := "close IFQ account by submitting Close IFQ Account Request Form", quote := "may close an IFQ account by" },
+        { kind := .duty, who := "account holder", what := "sign Close IFQ Account Request Form", quote := "must be signed by an account" },
+        { kind := .duty, who := "requesting person", what := "sign form, indicate relationship, provide death certificate", cond := ["sole account holder is deceased"], quote := "must sign the Close IFQ Account" },
+        { kind := .prohibition, who := "IFQ shareholder", what := "close account before all shares and allocation transferred", quote := "may not be closed until all" },
+        { kind := .prohibition, who := "dealer", what := "close account before all cost recovery fees received", quote := "may not be closed until all" },
+        { kind := .power, who := "NMFS IFQ Customer Service staff", what := "close IFQ account if empty, fees paid, inactive 1 year", quote := "staff may close an IFQ account" },
+        { kind := .permission, who := "IFQ account holder", what := "request reopening of account closed by NMFS staff", quote := "may be reopened at the request" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "a/6", some 9⟩, rules := [{ kind := .effect, who := "unactivated IFQ shares", what := "returned permanently to NMFS", when := "on July 12, 2018", quote := "returned permanently to NMFS on July" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b", some 10⟩, rules := [{ kind := .duty, who := "permitted Gulf reef fish vessel person", what := "establish Gulf IFQ vessel account to fish, possess, or land", exc := ["fishing under recreational bag limit"], refs := [⟨UsLaw.Cfr.T50.«s622.38», "b/3", some 10⟩], quote := "Gulf IFQ vessel account for Gulf" },
+        { kind := .permission, who := "permitted vessel owner", what := "establish vessel account through online IFQ account", refs := [⟨UsLaw.Cfr.T50.«s622.21», "a/3/i", some 4⟩], quote := "may establish a vessel account through" },
+        { kind := .duty, who := "permitted vessel owner", what := "contact Customer Service before establishing online IFQ account", cond := ["owner lacks online IFQ account"], quote := "must first contact IFQ Customer Service" },
+        { kind := .effect, who := "vessel account setup fee", what := "zero", amt := "$0", quote := "no fee to set-up an IFQ" },
+        { kind := .effect, who := "vessel accounts per vessel", what := "at most one vessel account under each IFQ program", amt := "1", quote := "Only one vessel account may be" },
+        { kind := .duty, who := "vessel account or linked shareholder account", what := "hold IFQ allocation at least equal to landed gutted weight", when := "advance notice of landing", quote := "must hold sufficient IFQ allocation, at" },
+        { kind := .duty, who := "vessel account", what := "hold sufficient IFQ allocation", exc := ["allowed trip overage applies"], when := "at landing transaction", refs := [⟨UsLaw.Cfr.T50.«s622.21», "b/3/ii", some 15⟩], quote := "holds sufficient IFQ allocation at the" },
+        { kind := .prohibition, who := "vessel account", what := "transfer to another vessel", quote := "vessel account is not transferable to" },
+        { kind := .duty, who := "dealer or direct-selling vessel person", what := "obtain Gulf IFQ dealer endorsement", refs := [⟨UsLaw.Cfr.T50.«s622.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s622.20», "c/1", some 31⟩], quote := "must also have a Gulf IFQ" },
+        { kind := .permission, who := "permitted dealer", what := "download Gulf IFQ dealer endorsement from IFQ website", quote := "can download a Gulf IFQ dealer" },
+        { kind := .duty, who := "endorsement applicant", what := "contact Customer Service before establishing IFQ account", cond := ["applicant lacks IFQ account"], quote := "must first contact IFQ Customer Service" },
+        { kind := .effect, who := "dealer endorsement fee", what := "zero", amt := "$0", quote := "no fee for obtaining this endorsement" },
+        { kind := .prohibition, who := "dealer endorsement holder", what := "transfer endorsement", quote := "endorsement is not transferable" },
+        { kind := .duty, who := "vessel account or linked shareholder account", what := "contain allocation equal to red snapper landed", exc := ["trip overage allowed"], when := "advance notice of landing", refs := [⟨UsLaw.Cfr.T50.«s622.21», "b/3/ii", some 15⟩], quote := "must contain allocation at least equal" },
+        { kind := .duty, who := "vessel account", what := "contain allocation equal to red snapper landed", exc := ["trip overage allowed"], when := "landing transaction", refs := [⟨UsLaw.Cfr.T50.«s622.21», "b/3/ii", some 15⟩], quote := "vessel account must contain allocation at" },
+        { kind := .prohibition, who := "anyone", what := "sell or receive red snapper except through endorsed active dealer", quote := "can be received only by a" },
+        { kind := .duty, who := "dealer and fisherman", what := "report all landings and actual ex-vessel prices via website", quote := "actual ex-vessel prices must be reported" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/3/ii", some 15⟩, rules := [{ kind := .permission, who := "vessel person", what := "exceed remaining allocation by up to 10 percent on last trip", amt := "10%", quote := "legally exceed, by up to 10" },
+        { kind := .effect, who := "landing overage", what := "deducted from shareholder allocation for subsequent fishing year", quote := "deducted from the shareholder's applicable allocation" },
+        { kind := .duty, who := "IFQ shareholder", what := "retain sufficient shares to account for deducted allocation", when := "from overage until Jan 1", quote := "must retain sufficient shares to account" },
+        { kind := .prohibition, who := "IFQ shareholder", what := "transfer shares that would violate share retention requirement", quote := "violate this requirement will be prohibited" },
+        { kind := .duty, who := "dealer", what := "complete landing transaction report via website within 96 hours", exc := ["fish trailered for transport to dealer"], when := "on day of offload", refs := [⟨UsLaw.Cfr.T50.«s622.21», "b/5/i/D", some 30⟩], quote := "must complete a landing transaction report" },
+        { kind := .prohibition, who := "dealer", what := "deduct ice and water weight without determining actual weight", quote := "ice and water weight may not" },
+        { kind := .duty, who := "fisherman", what := "validate dealer transaction report by entering unique PIN", quote := "fisherman must validate the dealer transaction" },
+        { kind := .duty, who := "website", what := "send transaction approval code to dealer and allocation holder", when := "after verified report submission", quote := "Web site will send a transaction" },
+        { kind := .duty, who := "dealer or vessel account holder", what := "initiate and mail signed landing transaction correction form", cond := ["discrepancy exists after approval"], when := "within 15 days of initial transaction", quote := "initiate a landing transaction correction form" },
+        { kind := .duty, who := "RA", what := "collect cost recovery fee", amt := "<= 3% of ex-vessel value", quote := "RA will collect a fee to" },
+        { kind := .effect, who := "initial cost recovery fee", what := "3 percent of actual ex-vessel price per trip", amt := "3%", quote := "fee will be 3 percent of" },
+        { kind := .duty, who := "RA", what := "review cost recovery fee annually", quote := "review the cost recovery fee annually" },
+        { kind := .duty, who := "RA", what := "publish notification of fee adjustment in Federal Register", cond := ["adjustment warranted"], quote := "publish a notification of the fee" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/4/i", some 19⟩, rules := [{ kind := .duty, who := "IFQ allocation holder", what := "pay applicable cost recovery fees", quote := "responsible for payment of the applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/4/ii", some 20⟩, rules := [{ kind := .duty, who := "dealer", what := "collect cost recovery fee from allocation holder for each landing", quote := "responsible for collecting the applicable cost" },
+        { kind := .duty, who := "dealer", what := "submit cost recovery fees to NMFS quarterly via pay.gov", when := "within 30 days after quarter end", quote := "submitting all applicable cost recovery fees" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/4/iii", some 21⟩, rules := [{ kind := .duty, who := "IFQ system", what := "post end-of-quarter statement of cost recovery fees due", quote := "IFQ system will post, on individual" },
+        { kind := .duty, who := "dealer", what := "submit cost recovery fee payments via pay.gov", quote := "responsible for submitting the cost recovery" },
+        { kind := .prohibition, who := "dealer", what := "pay cost recovery fee by check", exc := ["RA determines area or person affected by catastrophe"], quote := "Payment by check will be authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/4/iv", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/4/iv/A", some 23⟩, rules := [{ kind := .duty, who := "RA", what := "send electronic message and mail notice of delinquent fees and suspension", when := "on or about 31st day post-quarter", quote := "RA will send the dealer an" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/4/iv/B", some 24⟩, rules := [{ kind := .duty, who := "RA", what := "refer delinquent fees to authorities for collection", when := "on or about 91st day post-quarter", quote := "refer any delinquent IFQ dealer cost" },
+        { kind := .definition, who := "landing", what := "arriving at a dock, berth, beach, seawall, or ramp", quote := "landing means to arrive at a" },
+        { kind := .duty, who := "vessel owner or operator", what := "contact NMFS 3 to 24 hours before landing with details", when := "3 to 24 hours advance", quote := "NMFS is contacted at least 3" },
+        { kind := .duty, who := "vessel owner or operator", what := "land within 1 hour after time given in notification", exc := ["authorized officer authorizes early landing"], refs := [⟨UsLaw.Cfr.T50.«s622.21», "b/5/i/C", some 29⟩], quote := "land within 1 hour after the" },
+        { kind := .duty, who := "vessel account or linked shareholder account", what := "contain allocation equal to aboard red snapper gutted weight", exc := ["up to 10 percent trip overage"], when := "advance notice of landing", quote := "at least equal to the pounds" },
+        { kind := .permission, who := "vessel owner or operator", what := "submit advance notice via phone, VMS, or website", quote := "Authorized methods for contacting NMFS and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/5/i/C", some 29⟩, rules := [{ kind := .permission, who := "vessel owner or operator", what := "land prior to notification time", cond := ["authorized officer is present, available, and authorizes"], quote := "land prior to the notification time" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/5/i/D", some 30⟩, rules := [{ kind := .permission, who := "vessel owner or operator", what := "submit superseding landing notification to change details", quote := "make changes to the notification by" },
+        { kind := .exemption, who := "vessel owner or operator", what := "3-hour waiting period does not apply", cond := ["superseding notification changes only time (>1 hr late), dealer, or weights"], quote := "does not need to wait an" },
+        { kind := .duty, who := "vessel owner or operator", what := "wait additional 3 hours to land", cond := ["superseding notification changes location, earlier time, or multiple changes"], exc := ["authorized officer authorizes early landing"], refs := [⟨UsLaw.Cfr.T50.«s622.21», "b/5/i/C", some 29⟩], quote := "must wait an additional 3 hours" },
+        { kind := .definition, who := "offloading", what := "removing IFQ red snapper from a vessel", quote := "offloading means to remove IFQ red" },
+        { kind := .duty, who := "vessel owner or operator", what := "offload IFQ red snapper only between 6 a.m. and 6 p.m.", exc := ["authorized officer present at 6 p.m. authorizes continuation"], quote := "offloaded only between 6 a.m. and" },
+        { kind := .prohibition, who := "anyone", what := "transfer IFQ red snapper between vessels at sea or dockside", quote := "dockside transfer of IFQ red snapper" },
+        { kind := .duty, who := "person transporting IFQ red snapper", what := "maintain on-site weighing and online system connection capability", cond := ["offloaded to vehicle or trailered"], quote := "on-site capability to accurately weigh the" },
+        { kind := .duty, who := "person possessing transport red snapper", what := "accompany fish with transaction approval code and dealer endorsement copy", cond := ["offloaded to vehicle or trailered"], quote := "approval code verifying a legal transaction" },
+        { kind := .prohibition, who := "dealer", what := "receive IFQ red snapper transported by vehicle/trailer lacking approval code", quote := "dealer may only receive IFQ red" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/5/v", some 34⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "land IFQ red snapper only at approved landing location", quote := "must be landed at an approved" },
+        { kind := .power, who := "NMFS Office for Law Enforcement", what := "approve landing locations prior to landing", quote := "approved by NMFS Office for Law" },
+        { kind := .permission, who := "anyone", what := "submit proposed landing locations online or by phone at any time", quote := "Proposed landing locations may be submitted" },
+        { kind := .duty, who := "submitter", what := "submit proposed landing location at least 45 days before quarter-end", when := "to be approved by quarter-end", quote := "submitted at least 45 days before" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/5/v/A", some 35⟩, rules := [{ kind := .duty, who := "proposed landing location", what := "have street address or GPS coordinates", quote := "Landing locations must have a street" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/5/v/B", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/5/v/B/1", some 37⟩, rules := [{ kind := .duty, who := "proposed landing location", what := "provide vehicle access via public roads", quote := "access to the site via public" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/5/v/B/2", some 38⟩, rules := [{ kind := .duty, who := "proposed landing location", what := "provide vessel access via navigable waters", quote := "access to the site via navigable" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/5/v/B/3", some 39⟩, rules := [{ kind := .prohibition, who := "proposed landing location", what := "maintain conditions impeding free and immediate law enforcement access", quote := "condition may impede free and immediate" },
+        { kind := .prohibition, who := "anyone", what := "transfer IFQ shares or allocations to non-US citizen non-permanent-resident", when := "after 2011-12-31", quote := "can be transferred only to a" },
+        { kind := .duty, who := "anyone", what := "possess, land, or sell IFQ red snapper only with permit, account, allocation", refs := [⟨UsLaw.Cfr.T50.«s622.21», "b", some 10⟩], quote := "commercial permit for Gulf reef fish" },
+        { kind := .effect, who := "share transfer", what := "permanent; transfers corresponding allocation starting subsequent fishing year", quote := "Share transfers are permanent, i.e.," },
+        { kind := .effect, who := "current-year allocation", what := "remains with share transferor unless transferred separately", quote := "unless the associated allocation is transferred" },
+        { kind := .effect, who := "pending share transfer", what := "cancelled and re-credited after 30 days uncompleted", when := "after 30 days from initiation", quote := "transaction that remains in pending status" },
+        { kind := .duty, who := "IFQ shareholder", what := "accomplish share transfer online via IFQ website", amt := ">= 0.000001% shares", quote := "must be accomplished online via the" },
+        { kind := .prohibition, who := "IFQ shareholder", what := "initiate share transfer", cond := ["subject to 15 CFR part 904 sanction"], quote := "prohibited from initiating a share transfer" },
+        { kind := .duty, who := "IFQ shareholder", what := "disclose pending 15 CFR part 904 sanction to prospective transferee", cond := ["subject to pending sanction"], quote := "disclose in writing to the prospective" },
+        { kind := .right, who := "US citizen or permanent resident alien", what := "eligible share transferee", when := "after initial 5 years", quote := "transferee eligibility will only include U.S." },
+        { kind := .duty, who := "transferee", what := "approve share transfer by electronic signature", quote := "transferee must approve the share transfer" },
+        { kind := .duty, who := "transferor and transferee", what := "complete share transfer and receive approval code before Dec 31 6 p.m.", when := "annually by Dec 31 6 p.m. ET", quote := "received prior to December 31 at" },
+        { kind := .effect, who := "allocation transfer", what := "valid only for remainder of fishing year; does not carry over", quote := "valid only for the remainder of" },
+        { kind := .permission, who := "account holder", what := "transfer allocation to vessel account from any IFQ account", quote := "transferred to a vessel account from" },
+        { kind := .duty, who := "account holder", what := "transfer vessel allocation back only to establishing IFQ account", quote := "only be transferred back to the" },
+        { kind := .duty, who := "IFQ account holder", what := "accomplish allocation transfer online via IFQ website", quote := "transfers must be accomplished online via" },
+        { kind := .prohibition, who := "IFQ allocation holder", what := "initiate allocation transfer", cond := ["subject to 15 CFR part 904 sanction"], quote := "prohibited from initiating an allocation transfer" },
+        { kind := .duty, who := "IFQ allocation holder", what := "disclose pending sanction in writing to prospective transferee", cond := ["subject to pending sanction"], quote := "disclose in writing to the prospective" },
+        { kind := .duty, who := "participant", what := "complete electronic IFQ transactions by December 31 at 6 p.m. ET", when := "annually by Dec 31 6 p.m. ET", quote := "transactions must be completed by December" },
+        { kind := .prohibition, who := "anyone", what := "conduct electronic IFQ transactions during 20-hour maintenance window", when := "Dec 31 6 p.m. to Jan 1 2 p.m. ET", quote := "No electronic IFQ transactions will be" },
+        { kind := .permission, who := "vessel owner or operator", what := "submit advance notice of landing via VMS or phone during maintenance", quote := "may still be submitted during the" },
+        { kind := .prohibition, who := "person or entity", what := "hold IFQ shares in excess of 6.0203 percent", amt := "6.0203%", quote := "hold IFQ shares in excess of" },
+        { kind := .duty, who := "corporation", what := "provide shareholder identities and share percentages to RA within 30 days", when := "within 30 days of change", quote := "provide updated information to the RA" },
+        { kind := .duty, who := "corporation", what := "provide ownership information upon reef fish permit renewal/transfer or account renewal", quote := "provided to the RA any time" },
+        { kind := .duty, who := "RA", what := "redistribute permanently revoked IFQ shares proportionately among remaining shareholders", when := "beginning of subsequent fishing year", quote := "RA will redistribute the IFQ shares" },
+        { kind := .duty, who := "RA", what := "determine revoked shares for redistribution during December", when := "annually in December", quote := "RA will determine the amount of" },
+        { kind := .duty, who := "RA", what := "notify IFQ shareholders of upcoming share and allocation via website", when := "on or about January 1 annually", refs := [⟨UsLaw.Cfr.T50.«s622.21», "b/3/ii", some 15⟩], quote := "notified, via the IFQ Web site" },
+        { kind := .right, who := "US citizen or permanent resident alien", what := "participate in red snapper IFQ program as shareholder/allocation holder", when := "after 2011-12-31", quote := "eligible and may participate in the" },
+        { kind := .duty, who := "current participant", what := "submit application for IFQ Account certifying citizenship", when := "after 2011-12-31", quote := "current participant in the red snapper" },
+        { kind := .duty, who := "IFQ account holder", what := "update and confirm account information every 2 years", when := "every 2 years before validity date", quote := "update and confirm the account information" },
+        { kind := .duty, who := "RA", what := "provide renewal application approximately 2 months prior to validity date", quote := "application approximately 2 months prior to" },
+        { kind := .duty, who := "participant", what := "contact Customer Service for application if not provided 45 days prior", quote := "contact IFQ Customer Service at 1-866-425-7627" },
+        { kind := .effect, who := "IFQ account", what := "suspended until completed application is submitted", cond := ["completed application not submitted by validity date"], quote := "lead to the suspension of the" },
+        { kind := .effect, who := "participant", what := "ineligible to receive shares or allocation through transfer", cond := ["certifies not US citizen or permanent resident"], when := "after 2011-12-31", quote := "ineligible to receive shares or allocation" },
+        { kind := .duty, who := "applicant", what := "complete application with identifying information and citizenship certification", quote := "applicant for an IFQ account under" },
+        { kind := .duty, who := "applicant", what := "submit completed application and documentation to RA", quote := "supporting documentation must be submitted to" },
+        { kind := .effect, who := "IFQ account setup fee", what := "zero", amt := "$0", quote := "no fee to access the Web" },
+        { kind := .duty, who := "RA", what := "contact applicant to correct deficiencies in application", cond := ["application is incomplete"], quote := "contacted by the RA to correct" },
+        { kind := .effect, who := "application", what := "considered abandoned", cond := ["applicant fails to correct deficiency within 30 days"], when := "after 30 days of notice", quote := "application will be considered abandoned" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/11/ii/C", some 56⟩, rules := [{ kind := .duty, who := "RA", what := "mail applicant general instructions, account setup info, user ID, PIN", when := "after completed application submitted", quote := "RA will mail the applicant general" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/11/ii/D", some 57⟩, rules := [{ kind := .duty, who := "participant", what := "notify RA within 30 days of any change in application info", when := "within 30 days of change", quote := "notify the RA within 30 days" },
+        { kind := .effect, who := "IFQ account", what := "void", cond := ["application change not reported within 30 days"], quote := "account is void if any change" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/11/ii/E", some 58⟩, rules := [{ kind := .duty, who := "IFQ account holder", what := "update and confirm account information every 2 years before validity date", when := "every 2 years before validity date", quote := "confirm the account information every 2" },
+        { kind := .duty, who := "RA", what := "mail participant renewal application approximately 2 months prior to validity date", quote := "mail each participant who has established" },
+        { kind := .duty, who := "participant", what := "contact Customer Service for application if not received 45 days prior", quote := "contact IFQ Customer Service at 1-866-425-7627" },
+        { kind := .effect, who := "IFQ account", what := "suspended until completed application submitted", cond := ["completed application not submitted by validity date"], quote := "suspension of the IFQ account until" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/11/ii/F", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.21», "b/11/ii/G", some 60⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 15, some 19, some 20, some 21, some 22, some 23, some 24, some 29, some 30, some 34, some 35, some 36, some 37, some 38, some 39, some 56, some 57, some 58, some 59, some 60] }
+
+noncomputable def c_s622_210 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.210», "", none⟩, rules := [{ kind := .power, who := "RA", what := "establish or modify specified South Atlantic shrimp management measures", refs := [⟨UsLaw.Cfr.T50.«s622.210», "a", some 0⟩], quote := "RA may establish or modify the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.210», "a", some 0⟩, rules := [{ kind := .other, who := "RA", what := "management measures modifiable for South Atlantic shrimp", refs := [⟨UsLaw.Cfr.T50.«s622.210», "", none⟩], quote := "Biomass levels, age-structured analyses, BRD" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.210», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s622_22 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "a", some 0⟩, rules := [{ kind := .establishment, who := "NMFS", what := "IFQ program for commercial sectors of Gulf reef fish fishery", quote := "This section establishes an IFQ program" },
+        { kind := .duty, who := "RA", what := "initially assign eligible participants IFQ shares in five share categories", quote := "RA initially will assign eligible participants" },
+        { kind := .effect, who := "IFQ shares", what := "equivalent to percentage of annual commercial quotas based on historical landings", quote := "IFQ shares are equivalent to a percentage" },
+        { kind := .effect, who := "IFQ shares", what := "determine amount of IFQ allocation authorized in calendar year", quote := "Shares determine the amount of IFQ allocation" },
+        { kind := .effect, who := "IFQ shares and allocation", what := "transferable", quote := "Shares and annual IFQ allocation are transferable." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "a/1", some 1⟩, rules := [{ kind := .effect, who := "provisions of section", what := "apply to Gulf groupers and tilefishes in or from Gulf EEZ", scope := "Gulf EEZ", quote := "apply to Gulf groupers and tilefishes" },
+        { kind := .effect, who := "provisions of section", what := "apply regardless of where harvested or possessed", cond := ["person aboard permitted vessel or with dealer endorsement"], refs := [⟨UsLaw.Cfr.T50.«s622.22», "b/1", some 20⟩, ⟨UsLaw.Cfr.T50.«s622.22», "b/2", some 21⟩], quote := "apply to Gulf groupers and tilefishes regardless" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "a/2", some 2⟩, rules := [{ kind := .effect, who := "IFQ program", what := "remain in effect until modified or terminated", quote := "remain in effect until it is modified" },
+        { kind := .duty, who := "Gulf Council", what := "evaluate the IFQ program every 5 years", quote := "program will be evaluated by the Gulf Council" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "IFQ participant", what := "have computer and Internet access and set up IFQ account", quote := "participant must have access to a computer" },
+        { kind := .duty, who := "IFQ participant", what := "have current, up-to-date browser software installed", quote := "computer must have current, up-to-date browser" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "RA", what := "mail initial shareholders and dealers account setup instructions", quote := "RA will mail initial shareholders and dealers" },
+        { kind := .duty, who := "prospective IFQ participant", what := "contact IFQ Customer Service to set up required IFQ account", quote := "must first contact IFQ Customer Service" },
+        { kind := .duty, who := "current IFQ participant", what := "submit application for IFQ Account certifying citizenship status", refs := [⟨UsLaw.Cfr.T50.«s622.22», "b/11", some 64⟩], quote := "complete and submit the application for an" },
+        { kind := .duty, who := "IFQ participant", what := "monitor online account and messages and comply with reporting requirements", quote := "Each IFQ participant must monitor his/her online" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "RA", what := "determine catastrophic conditions, duration, and deemed affected participants or areas", quote := "RA will determine when catastrophic conditions exist" },
+        { kind := .duty, who := "RA", what := "provide timely notice to affected participants and authorize paper-based components", quote := "RA will provide timely notice to affected" },
+        { kind := .duty, who := "NMFS", what := "provide each IFQ dealer necessary paper forms and instructions", quote := "NMFS will provide each IFQ dealer the" },
+        { kind := .prohibition, who := "IFQ participant", what := "transfer IFQ shares or allocation under paper-based system", when := "during catastrophic conditions", quote := "no mechanism for transfers of IFQ shares" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "a/4", some 7⟩, rules := [{ kind := .definition, who := "IFQ allocation", what := "amount in pounds gutted weight authorized to possess, land, or sell", quote := "IFQ allocation is the amount of Gulf" },
+        { kind := .effect, who := "IFQ allocation", what := "derived by multiplying IFQ share times annual commercial quota", when := "beginning of each year", quote := "derived at the beginning of each year" },
+        { kind := .effect, who := "IFQ allocation", what := "derived by multiplying IFQ share by quota increase amount", cond := ["quota increased after beginning of fishing year"], quote := "derived by multiplying a shareholder's IFQ share" },
+        { kind := .duty, who := "NMFS", what := "withhold IFQ allocation distribution on January 1 equal to expected reduction", cond := ["quota reduction expected between January 1 and June 1"], refs := [⟨UsLaw.Cfr.T50.«s622.39», "a/1", some 1⟩], quote := "NMFS will withhold distribution of IFQ allocation" },
+        { kind := .duty, who := "NMFS", what := "distribute withheld IFQ allocation to current shareholders", cond := ["quota reduction final rule not effective by June 1"], quote := "NMFS will distribute withheld IFQ allocation of" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "a/5", some 8⟩, rules := [{ kind := .duty, who := "NMFS", what := "convert percentage of initial red grouper allocation to multi-use allocation", when := "at time commercial quota is distributed", quote := "percentage of each shareholder's initial red grouper" },
+        { kind := .effect, who := "red grouper multi-use allocation", what := "100 * [Gag ACL − Gag commercial quota] / Red grouper commercial quota", quote := "Red Grouper multi-use allocation (in percent)" },
+        { kind := .permission, who := "IFQ account holder", what := "use red grouper multi-use allocation to possess, land, or sell red grouper", cond := ["red grouper allocation landed, sold, or transferred"], quote := "may be used to possess, land, or sell red grouper" },
+        { kind := .permission, who := "IFQ account holder", what := "use red grouper multi-use allocation for gag", cond := ["gag and gag multi-use allocation landed, sold, or transferred"], quote := "to possess, land, or sell gag, only" },
+        { kind := .effect, who := "red grouper multi-use allocation percentage", what := "zero", cond := ["gag is under a rebuilding plan"], quote := "percentage of red grouper multi-use allocation is equal to zero" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "a/5/ii/A", some 13⟩, rules := [{ kind := .duty, who := "NMFS", what := "convert percentage of initial gag allocation to multi-use allocation", when := "at time commercial quota is distributed", quote := "percentage of each shareholder's initial gag allocation" },
+        { kind := .effect, who := "gag multi-use allocation", what := "100 * [Red grouper ACL − Red grouper commercial quota] / Gag commercial quota", quote := "Gag multi-use allocation (in percent) =" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "a/5/ii/B", some 14⟩, rules := [{ kind := .permission, who := "IFQ account holder", what := "use gag multi-use allocation to possess, land, or sell gag", cond := ["gag allocation landed, sold, or transferred"], quote := "may be used to possess, land, or sell gag only" },
+        { kind := .permission, who := "IFQ account holder", what := "use gag multi-use allocation for red grouper", cond := ["red grouper and red grouper multi-use allocation landed, sold, or transferred"], refs := [⟨UsLaw.Cfr.T50.«s622.22», "b/6/iv", some 53⟩], quote := "to possess, land, or sell red grouper" },
+        { kind := .effect, who := "gag multi-use allocation percentage", what := "zero", cond := ["red grouper is under rebuilding plan"], quote := "percentage of gag multi-use allocation is equal to zero" },
+        { kind := .permission, who := "IFQ account holder", what := "use Other SWG allocation to land and sell warsaw grouper and speckled hind", cond := ["DWG allocation exhausted or account holder has none"], quote := "Other SWG allocation may be used to" },
+        { kind := .permission, who := "IFQ account holder", what := "use DWG allocation to land and sell scamp", cond := ["Other SWG allocation exhausted or account holder has none"], quote := "DWG allocation may be used to land" },
+        { kind := .permission, who := "IFQ account holder", what := "close IFQ account by submitting Close IFQ Account Request Form", quote := "close an IFQ account by completing and" },
+        { kind := .duty, who := "person requesting closure", what := "sign form, indicate relationship, provide death certificate, and provide requested info", cond := ["sole account holder is deceased"], quote := "person requesting the closure must sign the" },
+        { kind := .prohibition, who := "IFQ account holder", what := "close IFQ shareholder account before transferring all shares and allocation", quote := "accounts may not be closed until all" },
+        { kind := .prohibition, who := "IFQ dealer", what := "close dealer account before NMFS receives all cost recovery fees", quote := "Dealer accounts may not be closed until" },
+        { kind := .power, who := "NMFS", what := "close IFQ account inactive for 1 year with zero balance and fees", quote := "IFQ Customer Service staff may close an" },
+        { kind := .permission, who := "IFQ account holder", what := "reopen closed account by contacting IFQ Customer Service", cond := ["account closed by IFQ Customer Service staff"], quote := "may be reopened at the request of" },
+        { kind := .effect, who := "IFQ shares", what := "permanently returned to NMFS on July 12, 2018", cond := ["in accounts never activated since January 1, 2010"], when := "July 12, 2018", quote := "returned permanently to NMFS on July 12" },
+        { kind := .prohibition, who := "person aboard permitted vessel", what := "fish for, possess, or land Gulf groupers or tilefishes", exc := ["Gulf IFQ vessel account established"], refs := [⟨UsLaw.Cfr.T50.«s622.22», "a", some 0⟩], quote := "Gulf IFQ vessel account for the applicable" },
+        { kind := .duty, who := "person aboard permitted vessel", what := "comply with requirements of section", when := "fishing for groupers or tilefishes", refs := [⟨UsLaw.Cfr.T50.«s622.22», "", none⟩], quote := "must comply with the requirements of this" },
+        { kind := .permission, who := "vessel owner", what := "establish vessel account through online IFQ account for permitted vessel", refs := [⟨UsLaw.Cfr.T50.«s622.22», "a/3/i", some 4⟩], quote := "may establish a vessel account through that" },
+        { kind := .duty, who := "vessel owner", what := "contact IFQ Customer Service to establish online IFQ account", cond := ["owner lacks online IFQ account"], quote := "must first contact IFQ Customer Service at" },
+        { kind := .effect, who := "IFQ account setup fee", what := "none", amt := "$0", quote := "There is no fee to set-up an" },
+        { kind := .prohibition, who := "vessel owner", what := "establish more than one vessel account per vessel under each IFQ program", quote := "Only one vessel account may be established" },
+        { kind := .permission, who := "vessel owner", what := "establish multiple vessel accounts under each IFQ account", cond := ["owner has multiple vessels"], quote := "establish multiple vessel accounts under each IFQ" },
+        { kind := .duty, who := "IFQ vessel account or linked shareholder account", what := "hold sufficient IFQ allocation at advance notice of landing", quote := "must hold sufficient IFQ allocation in the" },
+        { kind := .duty, who := "vessel owner", what := "transfer sufficient IFQ allocation to vessel account by landing transaction", exc := ["overage allowed under paragraph (b)(3)(ii)"], refs := [⟨UsLaw.Cfr.T50.«s622.22», "b/3/ii", some 24⟩], quote := "Allocation must be transferred to the vessel" },
+        { kind := .prohibition, who := "vessel owner", what := "transfer vessel account to another vessel", quote := "vessel account is not transferable to another" },
+        { kind := .exemption, who := "person", what := "vessel account requirement for fishing or possessing under bag limit", refs := [⟨UsLaw.Cfr.T50.«s622.38», "b/2", some 9⟩, ⟨UsLaw.Cfr.T50.«s622.38», "b/5", some 12⟩], quote := "do not apply to fishing for or" },
+        { kind := .prohibition, who := "dealer", what := "first receive groupers and tilefishes subject to IFQ program", exc := ["dealer has Gulf IFQ dealer endorsement and dealer permit"], refs := [⟨UsLaw.Cfr.T50.«s622.20», "c/1", some 31⟩, ⟨UsLaw.Cfr.T50.«s622.22», "a/1", some 1⟩], quote := "such persons must also have a Gulf" },
+        { kind := .prohibition, who := "person aboard IFQ vessel", what := "sell groupers and tilefishes directly to non-dealer", exc := ["person has Gulf IFQ dealer endorsement"], quote := "sell such groupers and tilefishes directly to" },
+        { kind := .permission, who := "dealer with permit", what := "download Gulf IFQ dealer endorsement from NMFS IFQ website", quote := "download a Gulf IFQ dealer endorsement from" },
+        { kind := .duty, who := "person lacking IFQ account", what := "contact IFQ Customer Service to access website and establish account", quote := "must first contact IFQ Customer Service at" },
+        { kind := .effect, who := "IFQ dealer endorsement fee", what := "none", amt := "$0", quote := "There is no fee for obtaining this" },
+        { kind := .prohibition, who := "dealer", what := "transfer Gulf IFQ dealer endorsement", quote := "endorsement is not transferable." },
+        { kind := .duty, who := "IFQ vessel account or linked shareholder account", what := "contain allocation equal to landed weight at advance notice of landing", exc := ["overage allowed under (b)(3)(ii)"], refs := [⟨UsLaw.Cfr.T50.«s622.22», "b/3/ii", some 24⟩], quote := "must contain allocation at least equal to" },
+        { kind := .duty, who := "IFQ vessel account", what := "contain allocation equal to landed weight at landing transaction", exc := ["overage allowed under (b)(3)(ii)"], refs := [⟨UsLaw.Cfr.T50.«s622.22», "b/3/ii", some 24⟩], quote := "must contain allocation at least equal to" },
+        { kind := .prohibition, who := "person aboard IFQ vessel", what := "sell IFQ groupers and tilefishes", exc := ["dealer has valid endorsement and active dealer account"], quote := "sold and can be received only by" },
+        { kind := .duty, who := "dealer and seller", what := "report all IFQ landings and ex-vessel prices via IFQ website", quote := "All IFQ landings and their actual ex-vessel" },
+        { kind := .permission, who := "person aboard IFQ vessel", what := "exceed remaining allocation by up to 10 percent on last trip", amt := "10%", refs := [⟨UsLaw.Cfr.T50.«s622.22», "b/3/ii", some 24⟩], quote := "can legally exceed, by up to 10" },
+        { kind := .effect, who := "trip overage", what := "deducted from shareholder's applicable allocation for subsequent fishing year", quote := "overage will be deducted from the shareholder's" },
+        { kind := .duty, who := "IFQ shareholder", what := "retain sufficient shares to account for deducted allocation until January 1", when := "from overage until January 1 subsequent year", quote := "shareholder must retain sufficient shares to account" },
+        { kind := .prohibition, who := "IFQ shareholder", what := "make share transfers that violate retention requirement", quote := "Share transfers that would violate this requirement" },
+        { kind := .duty, who := "dealer", what := "complete landing transaction report via IFQ website within 96 hours", exc := ["fish trailered for transport under (b)(5)(iv)"], refs := [⟨UsLaw.Cfr.T50.«s622.22», "b/5/iv", some 42⟩], quote := "dealer must complete a landing transaction report" },
+        { kind := .prohibition, who := "dealer", what := "deduct ice and water weight during landing transaction", exc := ["actual weight of ice and water can be determined"], quote := "ice and water weight may not be" },
+        { kind := .duty, who := "fisherman", what := "validate dealer transaction report by entering vessel account PIN", quote := "fisherman must validate the dealer transaction report" },
+        { kind := .duty, who := "NMFS", what := "send transaction approval code to dealer and allocation holder upon verification", quote := "system will send a transaction approval code" },
+        { kind := .duty, who := "dealer or vessel account holder", what := "initiate landing transaction correction form on IFQ website for discrepancies", quote := "must initiate a landing transaction correction form" },
+        { kind := .duty, who := "dealer and vessel account holder", what := "print, sign, and mail landing correction form to NMFS", when := "received within 15 days of initial transaction", quote := "dealer must then print out the form" },
+        { kind := .duty, who := "RA", what := "collect fee to recover actual costs of managing and enforcing program", amt := "<= 3% ex-vessel value", quote := "RA will collect a fee to recover" },
+        { kind := .effect, who := "cost recovery fee collections", what := "deposited in Limited Access System Administration Fund", quote := "fees will be deposited in the Limited" },
+        { kind := .effect, who := "initial cost recovery fee", what := "3 percent of actual ex-vessel price landed per trip", amt := "3%", quote := "Initially, the fee will be 3 percent" },
+        { kind := .duty, who := "RA", what := "review cost recovery fee annually to determine if adjustment is warranted", quote := "RA will review the cost recovery fee" },
+        { kind := .duty, who := "RA", what := "publish notification of fee adjustment in Federal Register", cond := ["RA determines fee adjustment is warranted"], quote := "RA will publish a notification of the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "b/4/i", some 28⟩, rules := [{ kind := .duty, who := "IFQ account holder in report", what := "pay applicable cost recovery fees", quote := "responsible for payment of the applicable cost" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "b/4/ii", some 29⟩, rules := [{ kind := .duty, who := "dealer", what := "collect applicable cost recovery fee for each IFQ landing from holder", quote := "responsible for collecting the applicable cost recovery" },
+        { kind := .duty, who := "dealer", what := "submit cost recovery fees quarterly using pay.gov within 30 days of quarter end", when := "within 30 days after quarter end", quote := "submitting all applicable cost recovery fees to" },
+        { kind := .effect, who := "unpaid cost recovery fee", what := "delinquent", when := "after quarterly 30-day deadline", quote := "Fees not received by the deadline are" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "b/4/iii", some 30⟩, rules := [{ kind := .duty, who := "IFQ system", what := "post end-of-quarter statement of cost recovery fees due in dealer accounts", quote := "system will post, in individual IFQ dealer" },
+        { kind := .duty, who := "dealer", what := "submit cost recovery fee payments using pay.gov via credit card, debit, or ACH", quote := "responsible for submitting the cost recovery fee" },
+        { kind := .permission, who := "dealer", what := "pay cost recovery fee by check", cond := ["RA determines geographic area or person affected by catastrophic conditions"], quote := "Payment by check will be authorized only" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "b/4/iv", some 31⟩, rules := [{ kind := .duty, who := "RA", what := "send notice and suspend dealer's IFQ account", cond := ["cost recovery fees are delinquent"], when := "on or about 31st day post-quarter", quote := "RA will send the dealer an electronic" },
+        { kind := .duty, who := "RA", what := "refer delinquent IFQ dealer cost recovery fees to authorities for collection", when := "on or about 91st day post-quarter", quote := "RA will refer any delinquent IFQ dealer" },
+        { kind := .definition, who := "landing", what := "arriving at a dock, berth, beach, seawall, or ramp", quote := "landing means to arrive at a dock" },
+        { kind := .duty, who := "vessel owner or operator", what := "contact NMFS between 3 and 24 hours prior to landing", when := "3 to 24 hours before landing", quote := "NMFS is contacted at least 3 hours" },
+        { kind := .duty, who := "vessel", what := "land within 1 hour after time in landing notification", exc := ["authorized officer permits early landing under (b)(5)(i)(C)"], refs := [⟨UsLaw.Cfr.T50.«s622.22», "b/5/i/C", some 38⟩], quote := "vessel must land within 1 hour after" },
+        { kind := .duty, who := "vessel", what := "have sufficient allocation in vessel or shareholder account at advance notice", exc := ["trip overage up to 10 percent allowed"], amt := "10%", quote := "vessel landing groupers or tilefishes must" },
+        { kind := .permission, who := "vessel owner or operator", what := "contact NMFS via phone, VMS unit, or IFQ website form", quote := "Authorized methods for contacting NMFS and submitting" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "b/5/i/C", some 38⟩, rules := [{ kind := .permission, who := "vessel owner or operator", what := "land prior to notification time", cond := ["authorized officer is present, available, and authorizes early landing"], quote := "land prior to the notification time, only" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "b/5/i/D", some 39⟩, rules := [{ kind := .permission, who := "vessel owner or operator", what := "make changes to landing notification by submitting superseding notification", quote := "make changes to the notification by submitting" },
+        { kind := .exemption, who := "vessel", what := "additional 3-hour waiting period to land", cond := ["superseding notification changes only time (>1 hr late), dealer, or weights"], quote := "vessel does not need to wait an" },
+        { kind := .duty, who := "vessel", what := "wait an additional 3 hours to land", cond := ["superseding notification changes location, specifies earlier time, or is >1 notification"], exc := ["authorized officer permits early landing under (b)(5)(i)(C)"], refs := [⟨UsLaw.Cfr.T50.«s622.22», "b/5/i/C", some 38⟩], quote := "vessel must wait an additional 3 hours" },
+        { kind := .definition, who := "offloading", what := "removing IFQ groupers and tilefishes from a vessel", quote := "offloading means to remove IFQ groupers" },
+        { kind := .prohibition, who := "person", what := "offload IFQ groupers or tilefishes outside 6 a.m. to 6 p.m. local time", exc := ["officer present, available, and authorizes continuation after 6 p.m."], when := "between 6 p.m. and 6 a.m.", quote := "offloaded only between 6 a.m. and" },
+        { kind := .prohibition, who := "person", what := "transfer IFQ groupers or tilefishes from one vessel to another at sea or dockside", quote := "At-sea or dockside transfer of IFQ" },
+        { kind := .duty, who := "person offloading to vehicle or trailered vessel", what := "maintain on-site weighing and online connection capability", quote := "on-site capability to accurately weigh the" },
+        { kind := .duty, who := "possessor of transported IFQ fish", what := "ensure transaction approval code and dealer endorsement copy accompany fish", quote := "transaction approval code verifying a legal transaction" },
+        { kind := .prohibition, who := "dealer", what := "receive IFQ groupers and tilefishes transported by vehicle or trailered vessel", exc := ["accompanied by corresponding transaction approval code"], quote := "dealer may only receive IFQ groupers" },
+        { kind := .duty, who := "vessel", what := "land IFQ groupers and tilefishes at approved landing location", quote := "must be landed at an approved landing" },
+        { kind := .duty, who := "person proposing landing location", what := "submit proposed location at least 45 days before end of quarter", quote := "submitted at least 45 days before the" },
+        { kind := .duty, who := "proposed landing location", what := "have street address or GPS coordinates", quote := "Landing locations must have a street address" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "b/5/v/B/1", some 46⟩, rules := [{ kind := .duty, who := "proposed landing location", what := "be accessible to vehicles via public roads", quote := "Vehicles must have access to the site" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "b/5/v/B/2", some 47⟩, rules := [{ kind := .duty, who := "proposed landing location", what := "be accessible to vessels via navigable water", quote := "Vessels must have access to the site" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "b/5/v/B/3", some 48⟩, rules := [{ kind := .prohibition, who := "proposed landing location", what := "have any condition impeding free and immediate law enforcement access", quote := "No other condition may impede free and" },
+        { kind := .prohibition, who := "person", what := "transfer IFQ shares and allocations to non-citizen or non-permanent resident", when := "after January 1, 2015", quote := "transferred only to a U.S. citizen" },
+        { kind := .prohibition, who := "person", what := "possess, land, or sell Gulf groupers or tilefishes", exc := ["holding valid permit, IFQ vessel account, and allocation"], quote := "commercial permit for Gulf reef fish, an" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "b/6/i", some 50⟩, rules := [{ kind := .effect, who := "share transfer", what := "permanent and transfers subsequent year's allocation automatically", quote := "Share transfers are permanent, i.e., they" },
+        { kind := .effect, who := "share transfer", what := "independent of allocation in year transfer occurs", quote := "transfer of shares and associated allocation are" },
+        { kind := .effect, who := "pending share transfer", what := "cancelled and re-credited after 30 days without approval code", when := "after 30 days from initiation", quote := "after 30 days from the date" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "b/6/ii", some 51⟩, rules := [{ kind := .duty, who := "IFQ shareholder", what := "initiate share transfer online via IFQ website", quote := "Share transfers must be accomplished online via" },
+        { kind := .prohibition, who := "IFQ shareholder", what := "initiate share transfer", cond := ["subject to sanction under 15 CFR part 904"], quote := "subject to a sanction under 15 CFR" },
+        { kind := .duty, who := "IFQ shareholder", what := "disclose pending sanction in writing to transferee at transfer", cond := ["subject to pending sanction under 15 CFR part 904"], quote := "disclose in writing to the prospective transferee" },
+        { kind := .duty, who := "IFQ shareholder", what := "enter required transfer information with minimum 0.000001 percent share", amt := ">= 0.000001%", quote := "minimum of 0.000001 percent; name" },
+        { kind := .duty, who := "transferee", what := "approve share transfer by electronic signature", quote := "transferee must approve the share transfer by" },
+        { kind := .duty, who := "IFQ shareholder and transferee", what := "complete share transfer and receive approval code before December 31 at 6 p.m.", when := "prior to December 31 at 6 p.m.", quote := "completed and the transaction approval code received" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "b/6/iii", some 52⟩, rules := [{ kind := .effect, who := "allocation transfer", what := "valid only for remainder of fishing year and does not carry over", quote := "valid only for the remainder of the" },
+        { kind := .effect, who := "unused IFQ allocation", what := "void at end of fishing year", quote := "unused at the end of the fishing" },
+        { kind := .permission, who := "IFQ account holder", what := "transfer allocation to vessel account from any IFQ account", quote := "Allocation may be transferred to a vessel" },
+        { kind := .prohibition, who := "IFQ account holder", what := "transfer allocation held in vessel account elsewhere", exc := ["transferred back to originating IFQ account"], quote := "only be transferred back to the IFQ" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.22», "b/6/iv", some 53⟩, rules := [{ kind := .duty, who := "IFQ account holder", what := "initiate allocation transfer online via IFQ website and submit electronically", quote := "Allocation transfers must be accomplished online via" },
+        { kind := .prohibition, who := "IFQ allocation holder", what := "initiate allocation transfer", cond := ["subject to sanction under 15 CFR part 904"], quote := "subject to a sanction under 15 CFR" },
+        { kind := .duty, who := "IFQ allocation holder", what := "disclose pending sanction in writing to transferee at transfer", cond := ["subject to pending sanction under 15 CFR part 904"], quote := "disclose in writing to the prospective transferee" },
+        { kind := .prohibition, who := "IFQ account holder", what := "transfer red grouper multi-use allocation", exc := ["all red grouper allocation landed, sold, or transferred"], quote := "Red grouper multi-use allocation may only" },
+        { kind := .prohibition, who := "IFQ account holder", what := "transfer gag multi-use allocation", exc := ["all gag allocation landed, sold, or transferred"], quote := "Gag multi-use allocation may only be" },
+        { kind := .duty, who := "IFQ participant", what := "complete electronic IFQ transactions by December 31 at 6 p.m. eastern time", when := "by December 31 at 6 p.m.", quote := "transactions must be completed by December 31" },
+        { kind := .effect, who := "electronic IFQ transactions", what := "unavailable during 20-hour maintenance window", when := "Dec 31 6 p.m. to Jan 1 2 p.m.", quote := "No electronic IFQ transactions will be available" },
+        { kind := .permission, who := "vessel owner or operator", what := "submit advance notice of landing during maintenance window via VMS or phone", when := "during 20-hour maintenance window", quote := "advance notice of landing may still be" },
+        { kind := .prohibition, who := "person", what := "hold IFQ shares in category exceeding maximum share initially issued", refs := [⟨UsLaw.Cfr.T50.«s622.22», "b/8/i", some 60⟩], quote := "individually or collectively hold IFQ shares in" },
+        { kind := .duty, who := "corporation", what := "provide shareholder identities and share percentages to RA within 30 days of changes", when := "within 30 days of changes", quote := "provide updated information to the RA within" },
+        { kind := .duty, who := "corporation", what := "provide shareholder identities and share percentages to RA upon permit renewal or transfer", quote := "also be provided to the RA any" },
+        { kind := .prohibition, who := "person", what := "hold IFQ allocation cumulatively exceeding total allocation cap in fishing year", refs := [⟨UsLaw.Cfr.T50.«s622.22», "b/8/ii", some 61⟩], quote := "cumulatively during any fishing year, IFQ" },
+        { kind := .duty, who := "RA", what := "redistribute permanently revoked IFQ shares proportionately among remaining shareholders", cond := ["IFQ shares permanently revoked"], quote := "RA will redistribute the IFQ shares proportionately" },
+        { kind := .duty, who := "RA", what := "determine amount of revoked shares to redistribute", when := "during December each year", quote := "RA will determine the amount of revoked" },
+        { kind := .duty, who := "RA", what := "notify shareholders of shares and allocations for upcoming year via website", when := "on or about January 1 each year", quote := "shareholders will be notified, via the IFQ" },
+        { kind := .duty, who := "current participant", what := "complete and submit application for IFQ Account certifying citizenship status", refs := [⟨UsLaw.Cfr.T50.«s622.22», "b/11/i", some 65⟩], quote := "complete and submit the application for an" },
+        { kind := .duty, who := "account holder", what := "update and confirm account information every 2 years before validity date", when := "every 2 years", quote := "update and confirm the account information every" },
+        { kind := .duty, who := "RA", what := "provide account renewal application approximately 2 months prior to validity date", when := "approximately 2 months prior to expiration", quote := "RA will provide each participant who has" },
+        { kind := .duty, who := "participant", what := "contact IFQ Customer Service for application", cond := ["application not provided at least 45 days prior to validity date"], quote := "must contact IFQ Customer Service at 1-866-425-7627" },
+        { kind := .effect, who := "IFQ account access", what := "suspended", cond := ["completed application not submitted prior to validity date"], quote := "lead to the suspension of the participant's" },
+        { kind := .effect, who := "participant", what := "ineligible to receive shares or allocation through transfer", cond := ["certifies not U.S. citizen or permanent resident alien"], quote := "ineligible to receive shares or allocation through" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 13, some 14, some 28, some 29, some 30, some 31, some 38, some 39, some 46, some 47, some 48, some 50, some 51, some 52, some 53] }
+
+noncomputable def c_s622_220 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "", none⟩, rules := [{ kind := .procedure, who := "person", what := "consult general permit procedures", refs := [⟨UsLaw.Cfr.T50.«s622.4», "", none⟩], quote := "See § 622.4 for information regarding" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "a", some 0⟩, rules := [{ kind := .duty, who := "individual", what := "obtain Federal allowable chemical permit", exc := ["organisms landed in Florida"], scope := "coral area", quote := "a Federal allowable chemical permit must" },
+        { kind := .duty, who := "individual", what := "keep allowable chemical permit available", when := "conducting activity or possessing organisms", quote := "Such permit must be available when" },
+        { kind := .duty, who := "individual", what := "obtain Federal allowable octocoral permit", exc := ["octocoral landed in Florida"], scope := "South Atlantic EEZ", quote := "a Federal allowable octocoral permit must" },
+        { kind := .duty, who := "individual", what := "make octocoral permit available for inspection", when := "conducting activity or possessing octocoral", quote := "available for inspection when the permitted" },
+        { kind := .duty, who := "person", what := "obtain Federal aquacultured live rock permit", scope := "South Atlantic EEZ", quote := "a Federal aquacultured live rock permit" },
+        { kind := .duty, who := "vessel", what := "have live rock permit or copy on board", when := "depositing, harvesting, or possessing live rock", quote := "must be on board a vessel" },
+        { kind := .power, who := "NMFS", what := "issue South Atlantic prohibited coral permit", cond := ["scientific research, exempted fishing, educational activity"], refs := [⟨UsLaw.Cfr.T50.«s600.745», "", none⟩], quote := "permit may be issued to take" },
+        { kind := .duty, who := "person", what := "obtain Florida permits and endorsements", cond := ["landing chemical-taken organisms, octocoral, or live rock"], refs := [⟨UsLaw.Cfr.T50.«s622.220», "a/5/i", some 6⟩, ⟨UsLaw.Cfr.T50.«s622.220», "a/5/ii", some 7⟩, ⟨UsLaw.Cfr.T50.«s622.220», "a/5/iii", some 8⟩], quote := "Appropriate Florida permits and endorsements are" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "a/5/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "a/5/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "a/5/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "b/1", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "be individual conducting activity requiring coral permit", quote := "applicant for a coral permit must" },
+        { kind := .duty, who := "applicant", what := "be principal shareholder or general partner", cond := ["corporation or partnership conducting live rock aquaculture"], quote := "applicant must be the principal shareholder" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "b/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "b/2/i", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "provide name, address, phone, and identifying information", quote := "Name, address, telephone number, and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "b/2/ii", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "provide name and address of affiliated entity", quote := "Name and address of any affiliated" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "b/2/iii", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "provide information concerning vessels, gear, and areas", quote := "Information concerning vessels, harvesting gear/methods, or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "b/2/iv", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "provide any other necessary information", quote := "Any other information that may be" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "b/2/v", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "identify vessels, specify landing port, and provide report", cond := ["applying for aquacultured live rock permit"], refs := [⟨UsLaw.Cfr.T50.«s622.220», "b/2/v/A", some 17⟩, ⟨UsLaw.Cfr.T50.«s622.220», "b/2/v/B", some 18⟩, ⟨UsLaw.Cfr.T50.«s622.220», "b/2/v/C", some 19⟩, ⟨UsLaw.Cfr.T50.«s622.220», "b/2/v/D", some 20⟩, ⟨UsLaw.Cfr.T50.«s622.220», "b/2/v/E", some 21⟩], quote := "identification of each vessel that will" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "b/2/v/A", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "provide accurate coordinates of proposed harvesting site", quote := "Provides accurate coordinates of the proposed" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "b/2/v/B", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "show site on chart in sufficient detail", quote := "Shows the site on a chart" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "b/2/v/C", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "discuss possible hazards to navigation, traffic, operations", quote := "Discusses possible hazards to safe navigation" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "b/2/v/D", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "describe naturally occurring bottom habitat at site", quote := "Describes the naturally occurring bottom habitat" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.220», "b/2/v/E", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "specify type and origin of material deposited", quote := "Specifies the type and origin of" }] }],
+    worded := [none, some 0, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s622_221 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.221»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.221», "a/1", some 1⟩, rules := [{ kind := .duty, who := "individual", what := "submit harvest report to SRD", cond := ["holding Federal allowable octocoral permit"], quote := "submit a report of harvest to" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.221», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person", what := "report each deposition of material to RA", cond := ["holding Federal aquacultured live rock permit"], when := "postmarked within 7 days after deposition", refs := [⟨UsLaw.Cfr.T50.«s622.221», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T50.«s622.221», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T50.«s622.221», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T50.«s622.221», "a/2/iv", some 6⟩], quote := "must report to the RA each" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.221», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.221», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.221», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.221», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.221», "a/3", some 7⟩, rules := [{ kind := .duty, who := "person", what := "submit harvest report to RA", cond := ["taking aquacultured live rock"], exc := ["aquacultured live rock landed in Florida"], quote := "submit a report of harvest to" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.221», "b", some 8⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s622_222 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.222»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.222», "", none⟩, rules := [{ kind := .procedure, who := "person", what := "consult additional prohibited gear and methods", refs := [⟨UsLaw.Cfr.T50.«s622.9», "", none⟩], quote := "Also see § 622.9 for" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.222», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "use power-assisted tools", scope := "South Atlantic EEZ", quote := "power-assisted tool may not be used" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.222», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s622_223 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.223»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.223», "a", some 0⟩, rules := [{ kind := .effect, who := "vessel operator", what := "bear responsibility for vessel limit", scope := "EEZ", quote := "operator of a vessel that fishes" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.223», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "return prohibited coral incidental catch immediately to sea", exc := ["unsorted prohibited coral landed ashore"], scope := "South Atlantic EEZ", quote := "must be returned immediately to the" },
+        { kind := .permission, who := "person", what := "land unsorted prohibited coral ashore", cond := ["fishery lands entire catch unsorted"], quote := "unsorted prohibited coral may be landed" },
+        { kind := .prohibition, who := "person", what := "sell or purchase unsorted prohibited coral", quote := "no person may sell or purchase" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.223», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "harvest or possess wild live rock", scope := "South Atlantic EEZ", quote := "Wild live rock may not be" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.223», "d", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "harvest or possess octocoral", scope := "FMP-managed South Atlantic EEZ", quote := "Octocoral may not be harvested or" },
+        { kind := .duty, who := "person", what := "release collected octocoral immediately with minimum harm", scope := "FMP-managed South Atlantic EEZ", quote := "must be released immediately with a" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s622_224 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.224»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not harvest or possess allowable octocoral", scope := "South Atlantic EEZ north of 28°35.1′ N. lat.", quote := "No person may harvest or possess allowable" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "b", some 1⟩, rules := [{ kind := .effect, who := "Oculina Bank HAPC", what := "bounded by rhumb lines connecting specified points", quote := "Oculina Bank HAPC is bounded by rhumb" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "b/1/i/A", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "not use bottom longline, bottom trawl, dredge, pot, or trap", scope := "Oculina Bank HAPC", quote := "Use a bottom longline, bottom trawl, dredge" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "b/1/i/B", some 5⟩, rules := [{ kind := .prohibition, who := "person aboard fishing vessel", what := "not anchor or use anchor or grapple with chain", scope := "Oculina Bank HAPC", quote := "anchor, use an anchor and chain, or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "b/1/i/C", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "not fish for or possess rock shrimp", exc := ["permitted shrimp vessel transiting with gear appropriately stowed"], scope := "Oculina Bank HAPC", quote := "Fish for or possess rock shrimp in or" },
+        { kind := .definition, who := "transit", what := "continuous course maintaining minimum speed of five knots", scope := "Oculina Bank HAPC", quote := "transit means a direct and non-stop continuous" },
+        { kind := .definition, who := "fishing gear appropriately stowed", what := "doors and nets are out of the water", scope := "Oculina Bank HAPC", quote := "fishing gear appropriately stowed means that doors" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "b/1/ii", some 7⟩, rules := [{ kind := .effect, who := "experimental closed area", what := "bounded by specified coordinates", scope := "Oculina Bank HAPC", quote := "experimental closed area is bounded on the north" },
+        { kind := .prohibition, who := "person", what := "not fish for South Atlantic snapper-grouper", scope := "experimental closed area", quote := "No person may fish for South Atlantic snapper-grouper" },
+        { kind := .prohibition, who := "person", what := "not retain South Atlantic snapper-grouper", scope := "experimental closed area", quote := "no person may retain South Atlantic snapper-grouper" },
+        { kind := .duty, who := "person", what := "release incidentally taken snapper-grouper immediately by cutting line", scope := "experimental closed area", quote := "must be released immediately by cutting the line" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/1/i", some 11⟩, rules := [{ kind := .effect, who := "Cape Lookout Lophelia Banks", what := "bounded by rhumb lines connecting specified points", quote := "Cape Lookout Lophelia Banks is bounded by" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/1/ii", some 12⟩, rules := [{ kind := .effect, who := "Cape Fear Lophelia Banks", what := "bounded by rhumb lines connecting specified points", quote := "Cape Fear Lophelia Banks is bounded by" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/1/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/1/iii/A", some 14⟩, rules := [{ kind := .effect, who := "Stetson-Miami Terrace", what := "bounded by rhumb lines connecting specified points", quote := "Stetson Reefs, Savannah and East Florida Lithoherms" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/1/iii/B", some 15⟩, rules := [{ kind := .effect, who := "Stetson-Miami Terrace", what := "bounded northerly by outer boundary of the EEZ", quote := "The outer boundary of the EEZ in" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/1/iv", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/1/iv/A", some 17⟩, rules := [{ kind := .effect, who := "Pourtales Terrace", what := "bounded by rhumb lines connecting specified points", quote := "Pourtales Terrace is bounded by" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/1/iv/B", some 18⟩, rules := [{ kind := .effect, who := "Pourtales Terrace", what := "bounded northerly by outer boundary of the EEZ", quote := "The outer boundary of the EEZ in" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/1/v", some 19⟩, rules := [{ kind := .effect, who := "Blake Ridge Diapir", what := "bounded by rhumb lines connecting specified points", quote := "Blake Ridge Diapir is bounded by rhumb" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/2/i", some 21⟩, rules := [{ kind := .prohibition, who := "person", what := "not use bottom longline, mid-water/bottom trawl, dredge, pot, or trap", scope := "Deepwater Coral HAPCs", refs := [⟨UsLaw.Cfr.T50.«s622.224», "c", some 9⟩], quote := "Use a bottom longline, trawl (mid-water" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/2/ii", some 22⟩, rules := [{ kind := .prohibition, who := "person aboard fishing vessel", what := "not anchor or use anchor or grapple with chain", scope := "Deepwater Coral HAPCs", refs := [⟨UsLaw.Cfr.T50.«s622.224», "c", some 9⟩], quote := "anchor, use an anchor and chain, or" },
+        { kind := .prohibition, who := "person", what := "not fish for or possess coral aboard fishing vessel", scope := "Deepwater Coral HAPCs", refs := [⟨UsLaw.Cfr.T50.«s622.224», "c", some 9⟩], quote := "Fish for coral or possess coral in" },
+        { kind := .permission, who := "owner or operator", what := "may trawl for shrimp in Stetson-Miami Terrace HAPC", cond := ["valid commercial vessel permit for rock shrimp issued"], scope := "Stetson-Miami Terrace Shrimp access areas", refs := [⟨UsLaw.Cfr.T50.«s622.224», "c/2/i", some 21⟩, ⟨UsLaw.Cfr.T50.«s622.224», "c/3/i", some 25⟩, ⟨UsLaw.Cfr.T50.«s622.224», "c/3/ii", some 26⟩, ⟨UsLaw.Cfr.T50.«s622.224», "c/3/iii", some 27⟩, ⟨UsLaw.Cfr.T50.«s622.224», "c/3/iv", some 28⟩], quote := "may trawl for shrimp in the following" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/3/i", some 25⟩, rules := [{ kind := .effect, who := "Shrimp access area 1", what := "bounded by rhumb lines connecting specified points", quote := "Shrimp access area 1 is bounded by" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/3/ii", some 26⟩, rules := [{ kind := .effect, who := "Shrimp access area 2", what := "bounded by rhumb lines connecting specified points", quote := "Shrimp access area 2 is bounded by" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/3/iii", some 27⟩, rules := [{ kind := .effect, who := "Shrimp access area 3", what := "bounded by rhumb lines connecting specified points", quote := "Shrimp access area 3 is bounded by" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/3/iv", some 28⟩, rules := [{ kind := .effect, who := "Shrimp access area 4", what := "bounded by rhumb lines connecting specified points", quote := "Shrimp access area 4 is bounded by" },
+        { kind := .permission, who := "owner or operator", what := "may use trap for golden crab and grapple/chain", cond := ["valid commercial permit for South Atlantic golden crab"], scope := "Stetson-Miami Terrace and Pourtales Terrace HAPCs", refs := [⟨UsLaw.Cfr.T50.«s622.224», "c/2/i", some 21⟩, ⟨UsLaw.Cfr.T50.«s622.224», "c/2/ii", some 22⟩], quote := "may use a trap to fish for golden" },
+        { kind := .effect, who := "golden crab fishery access", what := "contingent on zone being authorized on permit", scope := "Stetson-Miami Terrace and Pourtales Terrace HAPCs", refs := [⟨UsLaw.Cfr.T50.«s622.241», "b", some 5⟩], quote := "Access to an area specified in paragraph" },
+        { kind := .effect, who := "Golden crab northern zone access area", what := "bounded by rhumb lines connecting specified points", quote := "Golden crab northern zone access area is bounded" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/4/ii/A", some 32⟩, rules := [{ kind := .effect, who := "Golden crab middle zone access area A", what := "bounded by rhumb lines connecting specified points", quote := "Golden crab middle zone access area A is" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/4/ii/B", some 33⟩, rules := [{ kind := .effect, who := "Golden crab middle zone access area A", what := "bounded northerly along EEZ boundary to Point 46", quote := "outer boundary of the EEZ in a northerly direction from Point 45" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/4/ii/C", some 34⟩, rules := [{ kind := .effect, who := "Golden crab middle zone access area A", what := "bounded by rhumb lines connecting specified points", quote := "Rhumb lines connecting, in order, the following" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/4/ii/D", some 35⟩, rules := [{ kind := .effect, who := "Golden crab middle zone access area A", what := "bounded northerly along EEZ boundary to Origin", quote := "outer boundary of the EEZ in a northerly direction from Point 50" },
+        { kind := .effect, who := "Golden crab middle zone access area B", what := "bounded by rhumb lines connecting specified points", quote := "Golden crab middle zone access area B is" },
+        { kind := .effect, who := "Golden crab middle zone access area C", what := "bounded by specified rhumb lines and EEZ boundary", quote := "Golden crab middle zone access area C is" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/4/v", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/4/v/A", some 41⟩, rules := [{ kind := .effect, who := "Golden crab southern zone access area", what := "bounded by rhumb lines connecting specified points", quote := "Golden crab southern zone access area is" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.224», "c/4/v/B", some 42⟩, rules := [{ kind := .effect, who := "Golden crab southern zone access area", what := "bounded northerly along EEZ boundary to Origin", quote := "outer boundary of the EEZ in a northerly direction from Point 2" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 25, some 26, some 27, some 28, some 32, some 33, some 34, some 35, some 40, some 41, some 42] }
+
+noncomputable def c_s622_225 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.225»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not harvest aquacultured live rock", exc := ["under permit issued for site to that person"], scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.220», "a/3", some 3⟩], quote := "Aquacultured live rock may be harvested only" },
+        { kind := .exemption, who := "person harvesting aquacultured live rock", what := "exempt from prohibition on taking attached prohibited coral", scope := "South Atlantic EEZ", quote := "exempt from the prohibition on taking prohibited" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/2/i", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "site not exceed 1 acre", amt := "1 acre", scope := "South Atlantic EEZ", quote := "No aquaculture site may exceed 1 acre" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/2/ii/A", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "not place material over reefs, ledges, or vegetated areas", scope := "South Atlantic EEZ", quote := "May not be placed over naturally occurring" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/2/ii/B", some 6⟩, rules := [{ kind := .duty, who := "person", what := "material deposited must be free of contaminants", scope := "South Atlantic EEZ", quote := "Must be free of contaminants." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/2/ii/C", some 7⟩, rules := [{ kind := .duty, who := "person", what := "material deposited must be nontoxic", scope := "South Atlantic EEZ", quote := "Must be nontoxic." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/2/ii/D", some 8⟩, rules := [{ kind := .duty, who := "person", what := "place material by hand or lowered under restraint", scope := "South Atlantic EEZ", quote := "Must be placed on the site by" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/2/ii/E", some 9⟩, rules := [{ kind := .duty, who := "person", what := "place material from an anchored vessel", scope := "South Atlantic EEZ", quote := "Must be placed from a vessel that" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/2/ii/F", some 10⟩, rules := [{ kind := .duty, who := "person", what := "material must be geologically distinguishable from natural substrate", scope := "South Atlantic EEZ", quote := "Must be geologically distinguishable from the naturally" },
+        { kind := .permission, who := "person", what := "may indelibly mark or tag deposited material", scope := "South Atlantic EEZ", quote := "may be indelibly marked or tagged." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/2/iii", some 11⟩, rules := [{ kind := .duty, who := "person", what := "maintain minimum setback of 50 ft from natural habitats", amt := "50 ft", scope := "South Atlantic EEZ", quote := "A minimum setback of at least 50" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/3", some 12⟩, rules := [{ kind := .prohibition, who := "person", what := "not mechanically dredge, drill, or disturb aquacultured live rock", scope := "South Atlantic EEZ", quote := "Mechanically dredging or drilling, or otherwise disturbing" },
+        { kind := .duty, who := "person", what := "harvest aquacultured live rock only by hand", scope := "South Atlantic EEZ", quote := "aquacultured live rock may be harvested only" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/4", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "not chip aquacultured live rock", scope := "EEZ", quote := "Chipping of aquacultured live rock in" },
+        { kind := .prohibition, who := "person", what := "not possess chipped aquacultured live rock", scope := "in or from the EEZ", quote := "possession of chipped aquacultured live rock" },
+        { kind := .prohibition, who := "person", what := "not remove allowable octocoral/prohibited coral from live rock", scope := "in or from the EEZ", quote := "removal of allowable octocoral or prohibited coral" },
+        { kind := .prohibition, who := "person possessing aquacultured live rock", what := "not possess unattached prohibited coral", scope := "EEZ", quote := "possession of prohibited coral not attached to" },
+        { kind := .definition, who := "chipping", what := "breaking up reefs, ledges, or rocks into fragments", quote := "chipping means breaking up reefs, ledges, or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/5", some 14⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide harvest info to NMFS OLE by phone", when := "not less than 24 hours prior to harvest", refs := [⟨UsLaw.Cfr.T50.«s622.225», "a/5/i", some 15⟩, ⟨UsLaw.Cfr.T50.«s622.225», "a/5/ii", some 16⟩, ⟨UsLaw.Cfr.T50.«s622.225», "a/5/iii", some 17⟩], quote := "must provide the following information to the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/5/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/5/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "a/5/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.225», "b", some 18⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s622_226 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.226»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.226», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not sell or purchase wild live rock", exc := ["harvested and landed prior to January 1, 1996"], scope := "in or from South Atlantic EEZ", quote := "Wild live rock in or from the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.226», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s622_227 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.227»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.227», "", none⟩, rules := [{ kind := .power, who := "RA", what := "establish or modify EFH and HAPC definitions", scope := "South Atlantic Region", refs := [⟨UsLaw.Cfr.T50.«s622.227», "a", some 0⟩], quote := "RA may establish or modify the following" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.227», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.227», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s622_23 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.23», "a", some 0⟩, rules := [{ kind := .power, who := "Alabama, Florida, Louisiana, Mississippi, and Texas", what := "manage recreational red snapper harvest by private angling", scope := "Gulf EEZ", quote := "are delegated the authority to manage" },
+        { kind := .effect, who := "red snapper recreational fishery", what := "unmentioned management measures continue to apply", scope := "Gulf EEZ", quote := "continue to apply during state management" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.23», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Gulf states", what := "specify season dates to maintain harvest within ACL", refs := [⟨UsLaw.Cfr.T50.«s622.23», "a/1/ii", some 3⟩], quote := "must specify the red snapper private" },
+        { kind := .duty, who := "Gulf states", what := "specify recreational bag and minimum size limits", amt := "14 to 18 inches", quote := "must also specify a recreational bag" },
+        { kind := .permission, who := "Gulf states", what := "specify maximum size limit", quote := "may specify a maximum size limit" },
+        { kind := .duty, who := "NMFS", what := "publish notice default management measures apply", cond := ["state regulations inconsistent", "required measures not specified"], refs := [⟨UsLaw.Cfr.T50.«s622.23», "a/2", some 9⟩], quote := "NMFS will publish a notice in" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.23», "a/1/i", some 2⟩, rules := [{ kind := .establishment, who := "five Gulf EEZ areas", what := "red snapper private angling state management areas", refs := [⟨UsLaw.Cfr.T50.«s622.2», "", none⟩], quote := "five areas in the Gulf EEZ" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.23», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "red snapper private angling ACLs", what := "ACLs apply round weight per state or federal equivalent", refs := [⟨UsLaw.Cfr.T50.«s622.23», "a/1/ii/A", some 4⟩, ⟨UsLaw.Cfr.T50.«s622.23», "a/1/ii/B", some 5⟩, ⟨UsLaw.Cfr.T50.«s622.23», "a/1/ii/C", some 6⟩, ⟨UsLaw.Cfr.T50.«s622.23», "a/1/ii/D", some 7⟩, ⟨UsLaw.Cfr.T50.«s622.23», "a/1/ii/E", some 8⟩], quote := "All ACLs specified below are in" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.23», "a/1/ii/A", some 4⟩, rules := [{ kind := .effect, who := "Alabama regional management area", what := "component ACL 664,552 lb, federal equivalent 1,212,687 lb", amt := "664552 lb", quote := "Alabama regional management area—664,552 lb" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.23», "a/1/ii/B", some 5⟩, rules := [{ kind := .effect, who := "Florida regional management area", what := "component ACL 2,769,631 lb, federal equivalent 2,066,889 lb", amt := "2769631 lb", quote := "Florida regional management area—2,769,631 lb" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.23», "a/1/ii/C", some 6⟩, rules := [{ kind := .effect, who := "Louisiana regional management area", what := "component ACL 934,587 lb, federal equivalent 881,686 lb", amt := "934587 lb", quote := "Louisiana regional management area—934,587 lb" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.23», "a/1/ii/D", some 7⟩, rules := [{ kind := .effect, who := "Mississippi regional management area", what := "component ACL 82,342 lb, federal equivalent 163,702 lb", amt := "82342 lb", quote := "Mississippi regional management area—82,342 lb" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.23», "a/1/ii/E", some 8⟩, rules := [{ kind := .effect, who := "Texas regional management area", what := "component ACL 286,363 lb", amt := "286363 lb", quote := "Texas regional management area—286,363 lb" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.23», "a/2", some 9⟩, rules := [{ kind := .effect, who := "private angling component", what := "federal default management measures apply in EEZ off state", cond := ["state delegation is suspended"], refs := [⟨UsLaw.Cfr.T50.«s622.34», "b", some 12⟩, ⟨UsLaw.Cfr.T50.«s622.37», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s622.38», "b/3", some 10⟩, ⟨UsLaw.Cfr.T50.«s622.41», "q/2/i", some 52⟩], quote := "Federal management measures for the private" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.23», "b", some 10⟩, rules := [{ kind := .duty, who := "AA", what := "file notification reducing state ACL by overage amount", cond := ["landings exceed component ACL"], exc := ["science determines other overage adjustment"], when := "beginning of following fishing year", refs := [⟨UsLaw.Cfr.T50.«s622.23», "a/1/ii", some 3⟩], quote := "AA will file a notification with" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.23», "c", some 11⟩, rules := [{ kind := .permission, who := "state with active delegation", what := "request NMFS establish EEZ red snapper area closure", quote := "may request that NMFS establish an" },
+        { kind := .duty, who := "NMFS", what := "publish notice implementing closure for fishing year", cond := ["request is within scope of analysis"], quote := "NMFS will publish a notice in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s622_240 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.240»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.240», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person aboard vessel", what := "not fish, possess, off-load, or sell golden crab", exc := ["commercial vessel permit issued to vessel on board"], scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.241», "", none⟩], quote := "commercial vessel permit for golden crab must" },
+        { kind := .effect, who := "golden crab on vessel or off-loaded", what := "rebuttably presumed harvested from South Atlantic EEZ", scope := "South Atlantic", quote := "It is a rebuttable presumption that a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.240», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.240», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.240», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "dealer", what := "not first receive EEZ South Atlantic golden crab", exc := ["Gulf and South Atlantic dealer permit issued"], scope := "South Atlantic EEZ", quote := "a Gulf and South Atlantic dealer permit" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.240», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "have valid state wholesaler's license and physical fixed facility", cond := ["required by state(s) where dealer operates"], quote := "applicant must have a valid state wholesaler's" }] }],
+    worded := [some 0, some 1, some 4] }
+
+noncomputable def c_s622_241 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.241»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.241», "a", some 0⟩, rules := [{ kind := .prohibition, who := "NMFS", what := "issue additional permits", exc := ["for the northern zone"], quote := "No additional permits may be issued" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.241», "a/1", some 1⟩, rules := [{ kind := .duty, who := "RA", what := "issue up to two new vessel permits", amt := "2 permits", scope := "northern zone", quote := "The RA will issue up to two" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.241», "a/2", some 2⟩, rules := [{ kind := .duty, who := "RA", what := "offer permit application opportunity to individuals highest on list", scope := "northern zone", quote := "RA will offer in writing an opportunity" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.241», "a/3", some 3⟩, rules := [{ kind := .duty, who := "individual", what := "submit permit application to RA", when := "within 30 days after acceptance", quote := "must be received by the RA no" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.241», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "permit holder", what := "change vessel permit or successor permit to another zone", refs := [⟨UsLaw.Cfr.T50.«s622.241», "a/1", some 1⟩], quote := "may not be changed to another zone" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.241», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.241», "b/1/i", some 7⟩, rules := [{ kind := .definition, who := "Northern zone", what := "South Atlantic EEZ north of 28° N. lat.", quote := "Northern zone—the South Atlantic EEZ north" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.241», "b/1/ii", some 8⟩, rules := [{ kind := .definition, who := "Middle zone", what := "South Atlantic EEZ from 28° N. to 25° N.", quote := "Middle zone—the South Atlantic EEZ from" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.241», "b/1/iii", some 9⟩, rules := [{ kind := .definition, who := "Southern zone", what := "South Atlantic EEZ south of 25° N. lat.", quote := "Southern zone—the South Atlantic EEZ south" },
+        { kind := .prohibition, who := "permitted vessel", what := "fish outside indicated zone", scope := "northern or middle zone", quote := "may fish only in that zone" },
+        { kind := .permission, who := "permitted vessel", what := "fish in southern zone", cond := ["length overall exceeds 65 feet"], scope := "southern zone", quote := "may fish in that zone" },
+        { kind := .prohibition, who := "vessel", what := "possess golden crab outside authorized zone", exc := ["transiting with advance telephonic notice and no fishing"], quote := "may possess golden crab only in" },
+        { kind := .establishment, who := "NMFS", what := "small-vessel sub-zone within southern zone", scope := "southern zone", quote := "a small-vessel sub-zone is established" },
+        { kind := .prohibition, who := "vessel", what := "fish for golden crab in small-vessel sub-zone", cond := ["length overall exceeds 65 feet"], scope := "small-vessel sub-zone", quote := "No vessel with a documented length" },
+        { kind := .prohibition, who := "permitted vessel", what := "fish for golden crab outside small-vessel sub-zone", cond := ["length overall is 65 feet or less"], scope := "southern zone", quote := "may fish for golden crab only" },
+        { kind := .duty, who := "RA", what := "change permit zone from middle or southern to northern", cond := ["requested by permitted vessel owner with permit"], quote := "RA will change the zone specified" },
+        { kind := .prohibition, who := "permitted vessel owner", what := "change permit zone", exc := ["change from middle or southern to northern zone"], quote := "No other changes in the zone" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.241», "c", some 13⟩, rules := [{ kind := .procedure, who := "vessel owner", what := "request permit transfer to replacement vessel", quote := "request that NMFS transfer an existing" },
+        { kind := .prohibition, who := "vessel owner", what := "transfer permit if replacement length exceeds replaced by over 20%", scope := "middle or southern zone", quote := "may not exceed the documented length" },
+        { kind := .permission, who := "vessel owner", what := "transfer permit back to length based on pre-downsizing vessel", scope := "middle or southern zone", quote := "may subsequently request NMFS transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.241», "c/2/ii", some 17⟩, rules := [{ kind := .exemption, who := "vessel owner", what := "vessel size limitations on permit transfer", scope := "northern zone", quote := "There are no vessel size limitations" },
+        { kind := .prohibition, who := "NMFS", what := "renew commercial vessel permit for South Atlantic golden crab", cond := ["revoked or application not received within 6 months"], quote := "NMFS will not renew a commercial" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 13, some 17] }
+
+noncomputable def c_s622_242 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.242»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.242», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "maintain fishing record on form from SRD", cond := ["selected to report by SRD"], refs := [⟨UsLaw.Cfr.T50.«s622.240», "a", some 0⟩], quote := "must maintain a fishing record on" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.242», "a/2", some 2⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "submit fishing reports postmarked within 30 days of sale", when := "within 30 days of offloaded sale", refs := [⟨UsLaw.Cfr.T50.«s622.242», "a/1", some 1⟩], quote := "postmarked not later than 30 days" },
+        { kind := .duty, who := "vessel owner or operator", what := "submit no-fishing report postmarked within 7 days of month", cond := ["no fishing occurred during calendar month"], when := "within 7 days after month end", refs := [⟨UsLaw.Cfr.T50.«s622.242», "a/1", some 1⟩], quote := "postmarked not later than 7 days" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.242», "b", some 3⟩, rules := [{ kind := .duty, who := "dealer", what := "maintain records and submit info under § 622.5(c)", cond := ["first receiving South Atlantic golden crab"], refs := [⟨UsLaw.Cfr.T50.«s622.5», "c", some 9⟩], quote := "must maintain records and submit information" }] }],
+    worded := [some 1, some 2, some 3] }
+
+noncomputable def c_s622_243 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.243»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.243», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "permanently affix commercial vessel permit number to trap", scope := "South Atlantic EEZ", quote := "must have the commercial vessel permit" },
+        { kind := .duty, who := "vessel owner or operator", what := "display official number assigned by RA on each buoy", cond := ["buoys are used"], scope := "South Atlantic EEZ", quote := "each buoy must display the official" },
+        { kind := .effect, who := "trap owner", what := "golden crab trap presumed property of most recently documented owner", exc := ["loss or sale reported within 15 days"], scope := "South Atlantic EEZ", quote := "will be presumed to be the" },
+        { kind := .penalty, who := "authorized officer", what := "dispose of unmarked golden crab trap or buoy deployed illegally", scope := "South Atlantic EEZ", quote := "may be disposed of in any" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.243», "b", some 5⟩, rules := [] }],
+    worded := [some 0, some 5] }
+
+noncomputable def c_s622_244 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.244»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.244», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "carry NMFS-approved observer", cond := ["trip is selected by SRD"], quote := "must carry a NMFS-approved observer" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.244», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "advise SRD in writing of departure and expected landing", when := "not less than 5 days in advance", refs := [⟨UsLaw.Cfr.T50.«s622.244», "b/1", some 2⟩, ⟨UsLaw.Cfr.T50.«s622.244», "b/2", some 3⟩], quote := "must advise the SRD in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.244», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.244», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.244», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.244», "c/1", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide observer accommodations and food equivalent to crew", quote := "Provide accommodations and food that are" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.244», "c/2", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "allow observer access to communications equipment and personnel", quote := "Allow the observer access to and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.244», "c/3", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "allow observer access to navigation equipment and personnel", quote := "Allow the observer access to and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.244», "c/4", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "allow observer free access to bridge, decks, and holds", quote := "Allow the observer free and unobstructed" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.244», "c/5", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "allow observer to inspect and copy vessel logs and records", quote := "Allow the observer to inspect and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s622_245 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.245»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.245», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure compliance with harvest and possession limits", scope := "South Atlantic EEZ", quote := "operator of a vessel that fishes" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.245», "b", some 1⟩, rules := [{ kind := .prohibition, who := "vessel", what := "retain female golden crabs exceeding 0.5 percent of total", amt := "0.5 percent", scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.250», "a", some 0⟩], quote := "may not exceed 0.5 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.245», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "possess South Atlantic snapper-grouper in whole, gutted, or filleted", cond := ["aboard golden crab vessel or with trap"], exc := ["head, fins, and backbone for bait"], scope := "South Atlantic EEZ", quote := "South Atlantic snapper-grouper may not be" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s622_246 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.246»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.246», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "deploy golden crab trap in waters less than 900 ft", scope := "northern zone", refs := [⟨UsLaw.Cfr.T50.«s622.241», "b/1", some 6⟩], quote := "may not be deployed in waters" },
+        { kind := .prohibition, who := "person", what := "deploy golden crab trap in waters less than 700 ft", scope := "middle and southern zones", refs := [⟨UsLaw.Cfr.T50.«s622.241», "b/1", some 6⟩], quote := "may not be deployed in waters" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.246», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s622_247 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.247»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.247», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure golden crab maintained intact through offloading ashore", scope := "South Atlantic EEZ", quote := "responsible for ensuring that golden crab" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.247», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "maintain golden crab in whole condition through landing ashore", scope := "South Atlantic EEZ", quote := "must be maintained in whole condition" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.247», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s622_248 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.248»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.248», "a", some 0⟩, rules := [{ kind := .effect, who := "directed golden crab fishing", what := "traps are the only authorized fishing gear", scope := "South Atlantic EEZ", quote := "Traps are the only fishing gear" },
+        { kind := .prohibition, who := "vessel", what := "retain golden crab while possessing or using unauthorized gear", scope := "South Atlantic EEZ", quote := "may not be retained on board" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.248», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "use material other than rope for buoy or mainline", scope := "South Atlantic EEZ", quote := "Rope is the only material allowed" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s622_249 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.249»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.249», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "deploy or possess trap exceeding 64 cubic feet", scope := "northern zone", refs := [⟨UsLaw.Cfr.T50.«s622.241», "b/1", some 6⟩], quote := "may not exceed 64 ft 3" },
+        { kind := .prohibition, who := "person", what := "deploy or possess trap exceeding 48 cubic feet", scope := "middle and southern zones", refs := [⟨UsLaw.Cfr.T50.«s622.241», "b/1", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.249», "b/1", some 2⟩, rules := [{ kind := .duty, who := "person", what := "have escape gap or ring on two opposite sides", scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.249», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T50.«s622.249», "b/1/ii", some 4⟩], quote := "must have at least one escape" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.249», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "have slit relaced only with cotton string in webbing trap", scope := "South Atlantic EEZ", quote := "must have an opening (slit) at" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.249», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "person", what := "have non-webbing trap escape door fastened with wire or string", scope := "South Atlantic EEZ", quote := "must have an escape panel or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.249», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.249», "c", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "pull or tend trap", exc := ["authorized officer, permitted vessel crew, or written consent"], scope := "South Atlantic EEZ", quote := "may be pulled or tended only" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s622_25 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.25», "", none⟩, rules := [{ kind := .definition, who := "Gulf groundfish trawling", what := "fishing with bottom trawl whose unsorted catch is ground", scope := "Gulf EEZ", quote := "Gulf groundfish trawling means fishing in" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.25», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.25», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "owner or operator of vessel", what := "exempt from commercial reef fish permit requirement to sell", quote := "exempt from the following requirements and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.25», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "owner or operator of vessel", what := "exempt from minimum size limits for Gulf reef fish", quote := "Minimum size limits for Gulf reef" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.25», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "owner or operator of vessel", what := "exempt from bag limits for Gulf reef fish", quote := "Bag limits for Gulf reef fish." }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.25», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "owner or operator of vessel", what := "exempt from prohibition on sale after quota or ACL closure", quote := "prohibition on sale of Gulf reef" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.25», "b", some 5⟩, rules := [{ kind := .exemption, who := "dealer in a Gulf state", what := "exempt from dealer permit to receive trawled reef fish", quote := "dealer in a Gulf state is" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s622_250 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.250»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.250», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "sell or purchase female golden crab", scope := "South Atlantic EEZ", quote := "may not be sold or purchased" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.250», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "sell or purchase golden crab harvested without valid commercial permit", scope := "South Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.240», "a", some 0⟩], quote := "may not be sold or purchased" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.250», "c", some 2⟩, rules := [{ kind := .prohibition, who := "vessel", what := "sell or transfer golden crab to dealer without valid permit", refs := [⟨UsLaw.Cfr.T50.«s622.240», "b/1", some 2⟩], quote := "sold or transferred only to a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.250», "d", some 3⟩, rules := [{ kind := .prohibition, who := "dealer", what := "first receive EEZ golden crab from unpermitted vessel", refs := [⟨UsLaw.Cfr.T50.«s622.240», "b/1", some 2⟩], quote := "only from a vessel that has" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s622_251 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.251»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.251», "a/1", some 1⟩, rules := [{ kind := .duty, who := "AA", what := "file Federal Register notification closing golden crab fishery", cond := ["commercial landings reach or projected at 2M lb"], amt := "2,000,000 lb", scope := "South Atlantic EEZ", quote := "AA will file a notification with" },
+        { kind := .prohibition, who := "person", what := "harvest, possess, sell, or purchase golden crab", when := "on or after effective date of closure", scope := "South Atlantic EEZ", quote := "all harvest, possession, sale, or" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.251», "a/2", some 2⟩, rules := [{ kind := .duty, who := "AA", what := "file Federal Register notification reducing next year ACL by overage", cond := ["landings exceed ACL and species is overfished"], quote := "AA will file a notification with" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.251», "b", some 3⟩, rules := [] }],
+    worded := [some 1, some 2, some 3] }
+
+noncomputable def c_s622_252 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.252»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.252», "", none⟩, rules := [{ kind := .power, who := "RA", what := "establish or modify specified golden crab management measures", refs := [⟨UsLaw.Cfr.T50.«s622.252», "a", some 0⟩], quote := "RA may establish or modify the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.252», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.252», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s622_26 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.26», "a/1", some 1⟩, rules := [{ kind := .duty, who := "commercial reef fish vessel owner or operator", what := "maintain fishing record on SRD form", cond := ["selected to report by SRD"], refs := [⟨UsLaw.Cfr.T50.«s622.20», "a/1", some 1⟩], quote := "must maintain a fishing record on" },
+        { kind := .procedure, who := "commercial reef fish vessel owner or operator", what := "submit fishing records postmarked within 7 days", when := "within 7 days after trip or month", quote := "postmarked no later than 7 days" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.26», "a/2", some 2⟩, rules := [{ kind := .definition, who := "landing", what := "arriving at dock, berth, beach, seawall, or ramp", quote := "landing means to arrive at a" },
+        { kind := .duty, who := "vessel owner or operator", what := "contact NMFS 3 to 24 hours before landing", when := "3 to 24 hours in advance", quote := "responsible for ensuring that NMFS is" },
+        { kind := .duty, who := "vessel owner or operator", what := "land at approved location within 1 hour of time", exc := ["authorized officer permits earlier landing"], refs := [⟨UsLaw.Cfr.T50.«s622.26», "a/2/ii", some 4⟩], quote := "must land at an approved landing" },
+        { kind := .duty, who := "vessel landing IFQ reef fish", what := "comply with IFQ requirements", refs := [⟨UsLaw.Cfr.T50.«s622.21», "", none⟩, ⟨UsLaw.Cfr.T50.«s622.22», "", none⟩], quote := "must also comply with the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.26», "a/2/ii", some 4⟩, rules := [{ kind := .procedure, who := "vessel owner or operator", what := "submit advance landing notification via VMS or approved method", quote := "Authorized methods for contacting NMFS and" },
+        { kind := .permission, who := "vessel owner or operator", what := "land prior to notification time", cond := ["authorized officer present and authorizes"], quote := "may land prior to the notification" },
+        { kind := .permission, who := "vessel owner or operator", what := "submit superseding landing notification", quote := "may make changes to the notification" },
+        { kind := .duty, who := "vessel owner or operator", what := "wait additional 3 hours to land", cond := ["superseding notification changes location, advances time, or multiple"], exc := ["authorized officer permits earlier landing"], quote := "vessel must wait an additional 3" },
+        { kind := .duty, who := "vessel landing non-IFQ reef fish or hogfish", what := "land at location approved by NOAA OLE", refs := [⟨UsLaw.Cfr.T50.«s622.21», "b/5/v", some 34⟩, ⟨UsLaw.Cfr.T50.«s622.22», "b/5/v", some 43⟩], quote := "must be landed at an approved" },
+        { kind := .procedure, who := "person proposing landing location", what := "submit proposed location at least 45 days before quarter-end", when := "45 days before quarter ends", quote := "submitted at least 45 days before" },
+        { kind := .duty, who := "charter vessel owner or operator", what := "maintain and submit trip fishing records on SRD forms", cond := ["selected to report by SRD"], refs := [⟨UsLaw.Cfr.T50.«s622.20», "b", some 12⟩], quote := "must maintain a fishing record for" },
+        { kind := .duty, who := "headboat owner or operator", what := "submit electronic fishing record via Southeast Region Headboat Survey", cond := ["selected to report by SRD"], refs := [⟨UsLaw.Cfr.T50.«s622.20», "b", some 12⟩], quote := "must submit an electronic fishing record" },
+        { kind := .procedure, who := "charter vessel owner or operator", what := "submit fishing records weekly postmarked within 7 days", when := "within 7 days after Sunday", quote := "postmarked no later than 7 days" },
+        { kind := .procedure, who := "headboat owner or operator", what := "submit electronic fishing records weekly by 11:59 p.m. Sunday", when := "11:59 p.m. Sunday following week", quote := "by 11:59 p.m., local time," },
+        { kind := .procedure, who := "NMFS", what := "provide paper backup forms during catastrophic conditions", cond := ["catastrophic conditions exist"], quote := "provides for use of paper forms" },
+        { kind := .power, who := "RA", what := "determine catastrophic conditions, affected participants, and modify reporting deadlines", quote := "RA will determine when catastrophic conditions" },
+        { kind := .prohibition, who := "headboat owner and operator", what := "harvest or possess reef fish", cond := ["required electronic report is delinquent"], exc := ["all delinquent reports submitted and received"], refs := [⟨UsLaw.Cfr.T50.«s622.20», "b", some 12⟩], quote := "prohibited from harvesting or possessing such" },
+        { kind := .duty, who := "dealer first receiving Gulf reef fish", what := "maintain records and submit information", refs := [⟨UsLaw.Cfr.T50.«s622.5», "c", some 9⟩], quote := "must maintain records and submit information" },
+        { kind := .duty, who := "vehicle operator picking up reef fish", what := "maintain and provide vessel record upon authorized officer request", quote := "operator of a vehicle that is" }] }],
+    worded := [some 1, some 2, some 4] }
+
+noncomputable def c_s622_27 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.27», "a", some 0⟩, rules := [{ kind := .duty, who := "commercial or charter reef fish vessel", what := "carry NMFS-approved observer", cond := ["trip selected by SRD"], quote := "must carry a NMFS-approved observer" },
+        { kind := .effect, who := "vessel permit renewal", what := "renewal is contingent upon observer compliance", refs := [⟨UsLaw.Cfr.T50.«s622.27», "a", some 0⟩], quote := "Vessel permit renewal is contingent upon" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.27», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "advise SRD in writing of trip details", cond := ["observer coverage is required"], when := "not less than 5 days before", refs := [⟨UsLaw.Cfr.T50.«s622.27», "b/1", some 2⟩, ⟨UsLaw.Cfr.T50.«s622.27», "b/2", some 3⟩], quote := "must advise the SRD in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.27», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "report departure port, dock, date, and time", quote := "Departure information (port, dock, date," }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.27», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "report expected landing port, dock, and date", quote := "Expected landing information (port, dock," }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.27», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.27», "c/1", some 5⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "provide observer accommodations and food equivalent to crew", quote := "Provide accommodations and food that are" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.27», "c/2", some 6⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "allow observer access to communications equipment and personnel", quote := "Allow the observer access to and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.27», "c/3", some 7⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "allow observer access to navigation equipment and personnel", quote := "Allow the observer access to and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.27», "c/4", some 8⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "allow observer free unobstructed access to fish areas", quote := "Allow the observer free and unobstructed" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.27», "c/5", some 9⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "allow observer to inspect and copy vessel logs and records", quote := "Allow the observer to inspect and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s622_270 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.270»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.270», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person aboard vessel", what := "sell dolphin or wahoo, or exceed bag limit", exc := ["commercial vessel permit issued and on board"], scope := "Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.270», "a/2", some 2⟩], quote := "commercial vessel permit for Atlantic dolphin" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.270», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "fishing vessel", what := "dolphin and wahoo bag limits and permit requirement to sell", cond := ["vessel holds Federal commercial permit in any fishery"], exc := ["operating as charter vessel or headboat"], refs := [⟨UsLaw.Cfr.T50.«s622.270», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s622.278», "a/3", some 9⟩], quote := "is exempt from the bag and" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.270», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "person aboard charter vessel or headboat", what := "fish for or possess Atlantic dolphin or wahoo", exc := ["valid charter/headboat permit issued and on board"], scope := "Atlantic EEZ", quote := "valid charter vessel/headboat permit for Atlantic" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.270», "b/2", some 5⟩, rules := [{ kind := .duty, who := "person aboard charter vessel or headboat", what := "adhere to bag limits when operating as charter or headboat", refs := [⟨UsLaw.Cfr.T50.«s622.2», "", none⟩], quote := "person aboard must adhere to the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.270», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.270», "d", some 7⟩, rules := [{ kind := .prohibition, who := "dealer", what := "first receive Atlantic dolphin or wahoo harvested in EEZ", exc := ["issued Gulf and South Atlantic dealer permit"], scope := "EEZ", quote := "Gulf and South Atlantic dealer permit" },
+        { kind := .duty, who := "dealer applicant", what := "hold state wholesaler license and fixed physical facility", quote := "applicant must have a valid state" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.270», "e", some 10⟩, rules := [{ kind := .other, who := "person", what := "consult § 622.4 for general permit procedures", refs := [⟨UsLaw.Cfr.T50.«s622.4», "", none⟩], quote := "See § 622.4 for information regarding" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 10] }
+
+noncomputable def c_s622_271 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.271»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.271», "a", some 0⟩, rules := [{ kind := .duty, who := "commercial vessel owner or operator", what := "maintain and submit fishing records to SRD", cond := ["selected to report by SRD"], refs := [⟨UsLaw.Cfr.T50.«s622.270», "a/1", some 1⟩], quote := "must maintain a fishing record on" },
+        { kind := .duty, who := "commercial vessel owner or operator", what := "submit fishing records postmarked within 7 days of trip end", when := "within 7 days after trip end", quote := "postmarked not later than 7 days" },
+        { kind := .duty, who := "commercial vessel owner or operator", what := "submit no-fishing report postmarked within 7 days of month", cond := ["no fishing occurred during calendar month"], when := "within 7 days after month end", quote := "postmarked not later than 7 days" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.271», "b", some 3⟩, rules := [{ kind := .duty, who := "charter vessel owner or operator", what := "record harvest and submit electronic fishing report via approved hardware", when := "within time in paragraph (b)(2)", refs := [⟨UsLaw.Cfr.T50.«s622.270», "b/1", some 4⟩, ⟨UsLaw.Cfr.T50.«s622.271», "b/2", some 7⟩, ⟨UsLaw.Cfr.T50.«s622.271», "b/5", some 10⟩], quote := "record all fish harvested and discarded" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.271», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "headboat owner or operator", what := "submit electronic fishing report to SRD via approved hardware/software", cond := ["vessel operating as headboat"], refs := [⟨UsLaw.Cfr.T50.«s622.270», "b/1", some 4⟩], quote := "must record all fish harvested and" },
+        { kind := .duty, who := "charter vessel or headboat owner or operator", what := "submit electronic fishing report by Tuesday following reporting week", when := "by Tuesday following reporting week", quote := "must be submitted to the SRD" },
+        { kind := .duty, who := "charter vessel or headboat owner or operator", what := "submit electronic no-fishing report by Tuesday following reporting week", cond := ["no fishing activity occurred during reporting week"], when := "by Tuesday following reporting week", quote := "report so stating must be submitted" },
+        { kind := .power, who := "RA", what := "determine catastrophic conditions and authorize paper reporting forms", quote := "RA will determine when catastrophic conditions" },
+        { kind := .prohibition, who := "charter vessel or headboat owner and operator", what := "harvest or possess dolphin or wahoo when reports are delinquent | until: all required delinquent reports submitted and received", quote := "being prohibited from harvesting or possessing" },
+        { kind := .duty, who := "charter vessel or headboat owner and operator", what := "use NMFS-approved hardware and software for electronic reporting", quote := "Owners and operators must submit electronic" },
+        { kind := .duty, who := "dealer", what := "maintain records and submit information under § 622.5(c)", refs := [⟨UsLaw.Cfr.T50.«s622.5», "c", some 9⟩], quote := "must maintain records and submit information" },
+        { kind := .definition, who := "SRD", what := "Science and Research Director, Northeast Fisheries Science Center, NMFS", scope := "ME through VA", refs := [⟨UsLaw.Cfr.T50.«s622.5», "c", some 9⟩], quote := "" },
+        { kind := .duty, who := "dealer", what := "make dolphin and wahoo records available to authorized officer", cond := ["issued dealer permit", "on demand"], refs := [⟨UsLaw.Cfr.T50.«s622.270», "d/1", some 8⟩], quote := "must make available to an authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.271», "b/1", some 4⟩, rules := [{ kind := .duty, who := "charter vessel owner or operator", what := "submit electronic fishing report to SRD via approved hardware/software", cond := ["vessel is operating as charter vessel"], refs := [⟨UsLaw.Cfr.T50.«s622.270», "b/1", some 4⟩], quote := "must record all fish harvested and" }] }],
+    worded := [some 0, some 3, some 6] }
+
+noncomputable def c_s622_272 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.272»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.272», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person aboard vessel", what := "not possess dolphin or wahoo", cond := ["vessel has unauthorized gear aboard"], scope := "Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.272», "a", some 0⟩], quote := "may not possess a dolphin or wahoo" },
+        { kind := .permission, who := "vessel", what := "retain dolphin and wahoo harvested by rod and reel", cond := ["possesses commercial dolphin/wahoo permit", "has permit allowing trap, pot, or buoy gear"], scope := "Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.400», "", none⟩], quote := "is authorized to retain both dolphin" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.272», "b", some 3⟩, rules := [] }],
+    worded := [some 0, some 3] }
+
+noncomputable def c_s622_273 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.273»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.273», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "post sea turtle handling guidelines inside wheelhouse", cond := ["commercial permit issued", "pelagic longline on board"], refs := [⟨UsLaw.Cfr.T50.«s622.270», "a/1", some 1⟩], quote := "must post inside the wheelhouse" },
+        { kind := .duty, who := "owner or operator", what := "comply with sea turtle bycatch mitigation measures", cond := ["commercial permit issued", "pelagic longline on board"], refs := [⟨UsLaw.Cfr.T50.«s635.21», "c/5/i", some 85⟩, ⟨UsLaw.Cfr.T50.«s635.21», "c/5/ii", some 86⟩], quote := "must also comply with the sea turtle" },
+        { kind := .definition, who := "vessel considered to have pelagic longline gear on board", what := "hauler, mainline, floats, and gangions with hooks on board", quote := "vessel is considered to have pelagic" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.273», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s622_274 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.274»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.274», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.274», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person aboard vessel", what := "not fish for or retain dolphin or wahoo", cond := ["pelagic longline gear on board"], when := "June 1 through June 30", scope := "Northeastern United States closed area", quote := "may not fish for or retain" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.274», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person aboard vessel", what := "not fish for or retain dolphin or wahoo", cond := ["pelagic longline gear on board"], when := "February 1 through April 30", scope := "Charleston Bump closed area", quote := "may not fish for or retain" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.274», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person aboard vessel", what := "not fish for or retain dolphin or wahoo", cond := ["pelagic longline gear on board"], when := "year round", scope := "East Florida Coast closed area", quote := "may not fish for or retain" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.274», "b", some 4⟩, rules := [{ kind := .definition, who := "vessel considered to have pelagic longline gear on board", what := "hauler, mainline, floats, and gangions with hooks on board", quote := "vessel is considered to have pelagic" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.274», "c", some 5⟩, rules := [{ kind := .effect, who := "fish on board vessel", what := "rebuttable presumption taken with pelagic longline in area", cond := ["vessel in closed area with longline gear"], refs := [⟨UsLaw.Cfr.T50.«s622.274», "a", some 0⟩], quote := "rebuttable presumption that fish on board" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s622_275 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.275»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.275», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not possess, sell, or purchase noncompliant fish", scope := "Atlantic EEZ", quote := "may not be possessed, sold, or purchased" },
+        { kind := .duty, who := "person", what := "release noncompliant fish immediately with minimum of harm", quote := "must be released immediately with a" },
+        { kind := .duty, who := "vessel operator", what := "ensure fish on board comply with size limits", scope := "EEZ", quote := "responsible for ensuring that fish on board" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.275», "a", some 0⟩, rules := [{ kind := .effect, who := "dolphin", what := "minimum size limit 20 inches fork length", amt := "20 inches", scope := "Atlantic off FL, GA, SC", quote := "20 inches (50.8 cm), fork length" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.275», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s622_276 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.276»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.276», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "maintain dolphin or wahoo with head and fins intact", exc := ["specified in paragraph (b)"], scope := "Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.276», "b", some 1⟩], quote := "must be maintained with head and fins" },
+        { kind := .permission, who := "person", what := "eviscerate, gill, and scale dolphin or wahoo", quote := "may be eviscerated, gilled, and scaled" },
+        { kind := .duty, who := "vessel operator", what := "ensure fish maintained intact through offloading ashore", scope := "EEZ", quote := "responsible for ensuring that fish on that" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.276», "b", some 1⟩, rules := [{ kind := .exemption, who := "person", what := "dolphin or wahoo exempt from intact requirement", cond := ["harvested in Bahamas", "conditions met"], scope := "Atlantic EEZ", quote := "exempt from the requirement that they be" },
+        { kind := .definition, who := "vessel is in transit", what := "direct and continuous course and no one fishes", scope := "Atlantic EEZ", quote := "vessel is in transit through the Atlantic" },
+        { kind := .definition, who := "fishing gear appropriately stowed", what := "terminal gear disconnected and stowed separately", quote := "fishing gear appropriately stowed means that" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s622_277 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.277»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.277», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.277», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.277», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "dolphin", what := "limit 10 per person up to 54 vessel", amt := "10 per person, 54 per vessel", scope := "Atlantic EEZ", quote := "10, not to exceed 54 per" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.277», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "dolphin", what := "limit 10 per person up to 60 vessel", cond := ["lawfully harvested in Bahamian waters"], amt := "10 per person, 60 per vessel", scope := "Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.276», "b", some 1⟩], quote := "10, not to exceed 60 per" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.277», "a/2/i", some 5⟩, rules := [{ kind := .effect, who := "wahoo", what := "limit 2 per person", amt := "2", scope := "Atlantic EEZ", quote := "In the Atlantic EEZ—2" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.277», "a/2/ii", some 6⟩, rules := [{ kind := .effect, who := "wahoo", what := "limit 2 per person", cond := ["lawfully harvested in Bahamian waters"], amt := "2", scope := "Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.276», "b", some 1⟩], quote := "lawfully harvested in Bahamian waters (as per" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.277», "b", some 7⟩, rules := [] }],
+    worded := [none, some 0, some 2, some 3, some 5, some 6, some 7] }
+
+noncomputable def c_s622_278 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.278»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.278», "", none⟩, rules := [{ kind := .prohibition, who := "person who fishes in EEZ", what := "not combine trip limit with state trip limit", scope := "Atlantic EEZ", quote := "may not combine a trip limit" },
+        { kind := .prohibition, who := "person", what := "not transfer subject species at sea or in EEZ", scope := "Atlantic EEZ", quote := "may not be transferred at sea" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.278», "a", some 0⟩, rules := [{ kind := .effect, who := "vessel with commercial permit", what := "trip limit 500 lb wahoo", exc := ["operating as charter vessel or headboat"], amt := "500 lb", scope := "Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.272», "a/1", some 1⟩], quote := "trip limit for wahoo in or from" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.278», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "permitted vessel", what := "trip limit 500 lb wahoo", amt := "500 lb", scope := "Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.272», "a/2", some 2⟩], quote := "trip limit for wahoo in or from the Atlantic EEZ is 500 lb" },
+        { kind := .power, who := "Assistant Administrator", what := "implement 4,000 lb dolphin trip limit by notification", when := "75 percent of ACL reached", amt := "4000 lb", refs := [⟨UsLaw.Cfr.T50.«s622.280», "a/1/i", some 2⟩], quote := "will implement this trip limit by filing" },
+        { kind := .effect, who := "permitted vessel", what := "trip limit 500 lb dolphin gutted weight", amt := "500 lb", scope := "Atlantic EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.272», "a/2", some 2⟩], quote := "trip limit for dolphin in or from" },
+        { kind := .effect, who := "vessel without dolphin/wahoo permit", what := "trip limit 200 lb combined dolphin and wahoo", cond := ["has other Federal commercial permit", "north 39 N"], amt := "200 lb", quote := "trip limit for a vessel that does" }] }],
+    worded := [none, some 0, some 3] }
+
+noncomputable def c_s622_279 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.279»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.279», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "sell or transfer dolphin or wahoo only to permitted dealer", refs := [⟨UsLaw.Cfr.T50.«s622.270», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s622.270», "d/1", some 8⟩, ⟨UsLaw.Cfr.T50.«s622.278», "a/2", some 5⟩], quote := "may be sold or transferred only to" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.279», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not sell dolphin or wahoo possessed under recreational bag limit", cond := ["harvested while operating as charter or headboat"], quote := "may not sell dolphin or wahoo" },
+        { kind := .prohibition, who := "person", what := "not purchase or sell dolphin or wahoo", cond := ["harvested or possessed by charter/headboat vessel"], quote := "may not be purchased or sold" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.279», "c", some 2⟩, rules := [{ kind := .prohibition, who := "dealer", what := "first receive dolphin or wahoo only from authorized vessel", refs := [⟨UsLaw.Cfr.T50.«s622.270», "d/1", some 8⟩, ⟨UsLaw.Cfr.T50.«s622.279», "a", some 0⟩], quote := "may be first received only by" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.279», "d", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "not sell or purchase specified dolphin or wahoo", refs := [⟨UsLaw.Cfr.T50.«s622.277», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T50.«s622.277», "a/2/ii", some 6⟩], quote := "may not be sold or purchased" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s622_28 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.28»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "", none⟩, rules := [{ kind := .effect, who := "VMS requirements", what := "apply throughout the Gulf and adjacent states", scope := "Gulf and adjacent states", quote := "requirements of this section apply throughout" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "a", some 0⟩, rules := [{ kind := .duty, who := "commercial reef fish vessel owner or operator", what := "ensure operating NMFS-approved VMS is on board at all times", exc := ["exempted under power-down provisions"], refs := [⟨UsLaw.Cfr.T50.«s622.28», "d", some 3⟩], quote := "must ensure that such vessel has" },
+        { kind := .effect, who := "vessel owner with delisted VMS unit", what := "considered in compliance until end of unit service life", cond := ["purchased and installed prior to removal"], quote := "considered to be in compliance with" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "ensure VMS transmits position signal at least hourly", exc := ["exempted under in-port or power-down provisions"], refs := [⟨UsLaw.Cfr.T50.«s622.28», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s622.28», "c", some 2⟩, ⟨UsLaw.Cfr.T50.«s622.28», "d", some 3⟩], quote := "transmits a signal indicating the vessel's" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "c", some 2⟩, rules := [{ kind := .exemption, who := "vessel owner or operator", what := "utilize 4-hour reporting feature instead of hourly reporting", cond := ["in port with type-approved 4-hour VMS"], refs := [⟨UsLaw.Cfr.T50.«s622.28», "b", some 1⟩], quote := "utilize the 4-hour reporting feature rather" },
+        { kind := .definition, who := "in port", what := "secured at land facility, or moored or anchored after return", quote := "in port” means secured at a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "d/1", some 4⟩, rules := [{ kind := .effect, who := "vessel owner or operator", what := "eligible for power-down exemption", cond := ["continuously out of water or port over 72 hours"], when := "over 72 consecutive hours", refs := [⟨UsLaw.Cfr.T50.«s622.28», "c", some 2⟩], quote := "out of the water or in" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "d/2", some 5⟩, rules := [{ kind := .procedure, who := "vessel owner or operator", what := "request and obtain power-down authorization via NMFS website", quote := "requests and obtains authorization from NMFS" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "d/3", some 6⟩, rules := [{ kind := .effect, who := "VMS power-down exemption", what := "void if trip declaration submitted before expiration", refs := [⟨UsLaw.Cfr.T50.«s622.28», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s622.28», "e", some 9⟩], quote := "power-down exemption will be void" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "d/4", some 7⟩, rules := [{ kind := .effect, who := "VMS power-down exemption", what := "not transferable; restricted to owner, vessel, and permit number", quote := "approved VMS power-down exemption is" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "d/5", some 8⟩, rules := [{ kind := .effect, who := "single VMS power-down exemption", what := "maximum period is 1 year from NMFS grant date", amt := "1 year", quote := "maximum period for a single approved" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "e", some 9⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "report fishery and gear codes to NMFS prior to departure", when := "prior to departure for each trip", quote := "Prior to departure for each trip," }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "f", some 10⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "use only NMFS-approved VMS installed by qualified marine electrician", quote := "VMS must be installed by a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "g", some 11⟩, rules := [{ kind := .prohibition, who := "any person", what := "interfere with, tamper with, damage, disable, or impede VMS", quote := "No person may interfere with, tamper" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "h", some 12⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "contact NMFS OLE immediately and follow instructions", cond := ["VMS is not operating properly"], quote := "must immediately contact NMFS Office for" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "h/i", some 13⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "allow NMFS, USCG, and designees access to VMS data", quote := "must allow NMFS, the USCG, and" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s622_280 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.280»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.280», "a", some 0⟩, rules := [{ kind := .duty, who := "AA", what := "file notification closing dolphin commercial sector", when := "landings reach or projected commercial ACL", refs := [⟨UsLaw.Cfr.T50.«s622.280», "a", some 0⟩], quote := "AA will file a notification with the" },
+        { kind := .prohibition, who := "person", what := "not sell or purchase Atlantic dolphin", when := "after commercial sector closure effective date", quote := "all sale or purchase of Atlantic dolphin" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.280», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "AA", what := "file notification reducing dolphin commercial ACL", when := "combined ACLs exceeded and overfished", refs := [⟨UsLaw.Cfr.T50.«s622.280», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s622.280», "a/1/ii", some 3⟩], quote := "AA will file a notification with the Office" },
+        { kind := .duty, who := "AA", what := "file notification reducing dolphin recreational season", exc := ["reduction determined unnecessary"], when := "total ACL exceeded in fishing year", refs := [⟨UsLaw.Cfr.T50.«s622.280», "a/1/ii", some 3⟩], quote := "AA will file a notification with the" },
+        { kind := .effect, who := "Atlantic dolphin", what := "total ACL 24,570,764 lb round weight", amt := "24570764 lb", quote := "total ACL, commercial and recreation ACLs combined" },
+        { kind := .duty, who := "AA", what := "file notification closing wahoo commercial sector", when := "landings reach or projected commercial ACL", amt := "70690 lb", refs := [⟨UsLaw.Cfr.T50.«s622.280», "a/1/ii", some 3⟩], quote := "AA will file a notification with the Office of the Federal Register to close the commercial sector for the remainder of the fishing year" },
+        { kind := .prohibition, who := "person", what := "not sell or purchase Atlantic wahoo", when := "after commercial sector closure effective date", quote := "all sale or purchase of Atlantic wahoo" },
+        { kind := .duty, who := "AA", what := "file notification reducing wahoo commercial ACL", when := "combined ACLs exceeded and overfished", refs := [⟨UsLaw.Cfr.T50.«s622.280», "a/1/ii", some 3⟩], quote := "AA will file a notification with the Office of the Federal Register, at or near the beginning of the following fishing year, to reduce" },
+        { kind := .duty, who := "AA", what := "file notification reducing wahoo recreational season", exc := ["reduction determined unnecessary"], when := "3-year mean exceeds recreational ACL", amt := "2814613 lb", refs := [⟨UsLaw.Cfr.T50.«s622.280», "a/1/ii", some 3⟩], quote := "AA will file a notification with the Office of the Federal Register to reduce the length" }] }],
+    worded := [some 0, some 3] }
+
+noncomputable def c_s622_281 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.281»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.281», "", none⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "establish or modify dolphin and wahoo management measures", refs := [⟨UsLaw.Cfr.T50.«s622.281», "a", some 0⟩], quote := "RA may establish or modify the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.281», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.281», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s622_29 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.29», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "have Careful Release Protocols document available on board", refs := [⟨UsLaw.Cfr.T50.«s622.20», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s622.20», "b", some 12⟩], quote := "must have the 2019 version of" },
+        { kind := .duty, who := "owner or operator", what := "post NMFS sea turtle handling placard on vessel", refs := [⟨UsLaw.Cfr.T50.«s622.20», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s622.20», "b", some 12⟩], quote := "placard must be posted inside the" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.29», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with sea turtle interaction mitigation measures", quote := "must also comply with the sea" },
+        { kind := .duty, who := "permitted vessel owner or operator", what := "carry specified sea turtle release equipment", cond := ["freeboard height 4 ft or less"], amt := "4 ft", quote := "must have on board a net" },
+        { kind := .duty, who := "permitted vessel owner or operator", what := "carry specified sea turtle release equipment", cond := ["freeboard height greater than 4 ft"], amt := "4 ft", quote := "must have on board a net" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.29», "a/2/i", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep incidentally caught smalltooth sawfish in water", refs := [⟨UsLaw.Cfr.T50.«s622.20», "a/1", some 1⟩, ⟨UsLaw.Cfr.T50.«s622.20», "b", some 12⟩], quote := "Keep the sawfish in the water" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.29», "a/2/ii", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "untangle line wrapped around saw if safe", quote := "untangle the line if it is" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.29», "a/2/iii", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "cut line as close to hook as possible", quote := "Cut the line as close to" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.29», "a/2/iv", some 10⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "handle animal or attempt hook removal from saw", exc := ["with long-handled dehooker"], quote := "Not handle the animal or attempt" },
+        { kind := .effect, who := "Director of the Federal Register", what := "incorporate standards in paragraph (a)(1) by reference", refs := [⟨UsLaw.Cfr.T50.«s622.29», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s622.29», "a/1/ii", some 3⟩], quote := "are incorporated by reference into this" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.29», "b/1", some 12⟩, rules := [{ kind := .other, who := "National Marine Fisheries Service", what := "provide document for inspection and incorporation", quote := "Careful Release Protocols for Sea Turtle" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.29», "b/2", some 15⟩, rules := [{ kind := .other, who := "National Marine Fisheries Service", what := "provide guidelines for inspection and incorporation", quote := "Sea Turtle Handling/Release Guidelines: Quick" }] }],
+    worded := [some 0, some 3, some 7, some 8, some 9, some 10, some 12, some 15] }
+
+noncomputable def c_s622_3 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.3», "a", some 0⟩, rules := [{ kind := .other, who := "part 622", what := "relation of part to other laws set forth", refs := [⟨UsLaw.Cfr.T50.«s600.705», "", none⟩, ⟨UsLaw.Cfr.T50.«s622.3», "b", some 1⟩, ⟨UsLaw.Cfr.T50.«s622.3», "c", some 8⟩, ⟨UsLaw.Cfr.T50.«s622.3», "d", some 9⟩, ⟨UsLaw.Cfr.T50.«s622.3», "e", some 10⟩], quote := "relation of this part to other laws" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.3», "b", some 1⟩, rules := [{ kind := .effect, who := "part 622", what := "part applies within EEZ sanctuary and park portions", exc := ["sanctuary or park regulations prohibit application", "coral and live rock exception"], quote := "intended to apply within the EEZ" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.3», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "coral and live rock regulations", what := "coral and live rock rules inapplicable in EEZ portions", quote := "do not apply within the EEZ portions" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.3», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "coral and live rock regulations", what := "coral and live rock rules inapplicable in EEZ portions", quote := "do not apply within the EEZ portions" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.3», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "coral and live rock regulations", what := "coral and live rock rules inapplicable in EEZ portions", quote := "do not apply within the EEZ portions" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.3», "b/4", some 5⟩, rules := [{ kind := .exemption, who := "coral and live rock regulations", what := "coral and live rock rules inapplicable in EEZ portions", refs := [⟨UsLaw.Cfr.T36.«s7.45», "", none⟩], quote := "do not apply within the EEZ portions" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.3», "b/5", some 6⟩, rules := [{ kind := .exemption, who := "coral and live rock regulations", what := "coral and live rock rules inapplicable in EEZ portions", refs := [⟨UsLaw.Usc.T16.«s410gg», "", none⟩], quote := "do not apply within the EEZ portions" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.3», "b/6", some 7⟩, rules := [{ kind := .exemption, who := "coral and live rock regulations", what := "coral and live rock rules inapplicable in EEZ portions", refs := [⟨UsLaw.Cfr.T36.«s7.27», "", none⟩], quote := "do not apply within the EEZ portions" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.3», "c", some 8⟩, rules := [{ kind := .duty, who := "person landing allowable octocoral", what := "comply with more restrictive state catch, landing, gear regulation", cond := ["landing octocoral taken from South Atlantic EEZ", "state regulation is more restrictive"], scope := "South Atlantic EEZ", quote := "must comply with the more restrictive" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.3», "d", some 9⟩, rules := [{ kind := .other, who := "person", what := "enforcement, penalty, and policy provisions set forth elsewhere", refs := [⟨UsLaw.Cfr.T50.«s600.730», "", none⟩, ⟨UsLaw.Cfr.T50.«s600.735», "", none⟩, ⟨UsLaw.Cfr.T50.«s600.740», "", none⟩], quote := "set forth in §§ 600.730, 600.735" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.3», "e", some 10⟩, rules := [{ kind := .permission, who := "person", what := "conduct otherwise prohibited activity", cond := ["authorized as research, exempted fishing, educational activity"], refs := [⟨UsLaw.Cfr.T50.«s600.745», "", none⟩], quote := "may be conducted if authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.3», "f", some 11⟩, rules := [{ kind := .power, who := "Alabama, Florida, Louisiana, Mississippi, Texas", what := "specify management measures for private angling red snapper", scope := "Gulf EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.23», "", none⟩], quote := "delegated the authority to specify" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s622_30 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.30», "", none⟩, rules := [{ kind := .duty, who := "person on vessel", what := "have required fishing gear on board and use it", scope := "Gulf EEZ", refs := [⟨UsLaw.Cfr.T50.«s622.30», "a", some 0⟩, ⟨UsLaw.Cfr.T50.«s622.30», "b", some 1⟩], quote := "following fishing gear must be on" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.30», "a", some 0⟩, rules := [{ kind := .duty, who := "person fishing", what := "use non-stainless steel circle hooks with natural baits", exc := ["commercial fishing for yellowtail snapper south of line"], scope := "Gulf EEZ", refs := [⟨UsLaw.Cfr.T50.«s600.105», "c", some 2⟩], quote := "Non-stainless steel circle hooks are required" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.30», "b", some 1⟩, rules := [{ kind := .duty, who := "person fishing", what := "have and use compliant dehooking device", scope := "Gulf EEZ", quote := "At least one dehooking device is" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.30», "c", some 2⟩, rules := [{ kind := .duty, who := "person on vessel", what := "have rigged descending device or venting tool on vessel", when := "effective until January 14, 2026", scope := "Gulf EEZ", quote := "descending device or a venting tool" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.30», "c/1", some 3⟩, rules := [{ kind := .definition, who := "descending device", what := "instrument capable of releasing fish at depth caught", quote := "A descending device is an instrument" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.30», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "descending device", what := "hold fish and release automatically, manually, or escapable", quote := "descending device must be a weighted" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.30», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "descending device", what := "use minimum 16-ounce weight and 60-ft line", amt := "16-ounce, 60-ft", quote := "must use a minimum of a" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.30», "c/2", some 6⟩, rules := [{ kind := .definition, who := "venting tool", what := "device capable of releasing excess gases from fish", quote := "venting tool is a device capable" },
+        { kind := .duty, who := "venting tool", what := "be sharpened hollow tube minimum 16-gauge", amt := "16-gauge", quote := "minimum diameter hollow tube that must" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s622_300 : Coverage :=
+  { sec := UsLaw.Cfr.T50.«s622.300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T50.«s622.300», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "carry NMFS-approved observer", cond := ["harvests or possesses pelagic sargassum"], scope := "South Atlantic EEZ", quote := "must carry a NMFS-approved observer" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.300», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.300», "b", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "advise SRD in writing of departure and landing", when := "not less than 5 days before trip", refs := [⟨UsLaw.Cfr.T50.«s622.300», "b/1", some 4⟩, ⟨UsLaw.Cfr.T50.«s622.300», "b/2", some 5⟩], quote := "must advise the SRD in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.300», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.300», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.300», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.300», "c/1", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide accommodations and food equivalent to crew", quote := "Provide accommodations and food that are" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.300», "c/2", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "allow observer access to communications equipment", quote := "Allow the observer access to and use" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.300», "c/3", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "allow observer access to navigation equipment", quote := "Allow the observer access to and use" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.300», "c/4", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "allow observer unobstructed access to vessel spaces", quote := "Allow the observer free and unobstructed access" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s622.300», "c/5", some 11⟩, rules := [{ kind := .duty, who := "owner or operator", what := "allow observer to inspect and copy vessel logs", quote := "Allow the observer to inspect and copy" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def all : List Coverage := [c_s600_740, c_s600_745, c_s600_746, c_s600_747, c_s600_748, c_s600_750, c_s600_751, c_s600_752, c_s600_753, c_s600_754, c_s600_755, c_s600_756, c_s600_757, c_s600_758, c_s600_759, c_s600_760, c_s600_805, c_s600_810, c_s600_815, c_s600_905, c_s600_910, c_s600_915, c_s600_920, c_s600_925, c_s600_930, c_s622_1, c_s622_10, c_s622_100, c_s622_101, c_s622_102, c_s622_103, c_s622_104, c_s622_105, c_s622_106, c_s622_107, c_s622_108, c_s622_109, c_s622_11, c_s622_13, c_s622_15, c_s622_16, c_s622_17, c_s622_170, c_s622_171, c_s622_172, c_s622_176, c_s622_177, c_s622_178, c_s622_179, c_s622_180, c_s622_181, c_s622_182, c_s622_183, c_s622_185, c_s622_186, c_s622_187, c_s622_188, c_s622_189, c_s622_19, c_s622_190, c_s622_191, c_s622_192, c_s622_193, c_s622_194, c_s622_2, c_s622_20, c_s622_200, c_s622_201, c_s622_203, c_s622_204, c_s622_205, c_s622_206, c_s622_207, c_s622_208, c_s622_209, c_s622_21, c_s622_210, c_s622_22, c_s622_220, c_s622_221, c_s622_222, c_s622_223, c_s622_224, c_s622_225, c_s622_226, c_s622_227, c_s622_23, c_s622_240, c_s622_241, c_s622_242, c_s622_243, c_s622_244, c_s622_245, c_s622_246, c_s622_247, c_s622_248, c_s622_249, c_s622_25, c_s622_250, c_s622_251, c_s622_252, c_s622_26, c_s622_27, c_s622_270, c_s622_271, c_s622_272, c_s622_273, c_s622_274, c_s622_275, c_s622_276, c_s622_277, c_s622_278, c_s622_279, c_s622_28, c_s622_280, c_s622_281, c_s622_29, c_s622_3, c_s622_30, c_s622_300]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s401_4, c_s401_5, c_s401_6, c_s401_7, c_s401_8, c_s401_9, c_s402_01, c_s402_02, c_s402_03, c_s402_04, c_s402_05, c_s402_06, c_s402_07, c_s402_08, c_s402_09, c_s402_10, c_s402_11, c_s402_12, c_s402_13, c_s402_14, c_s402_15, c_s402_16, c_s402_30, c_s402_31, c_s402_32, c_s402_33, c_s402_34, c_s402_40, c_s402_41, c_s402_42, c_s402_43, c_s402_44, c_s402_45, c_s402_46, c_s402_47, c_s402_48, c_s403_01, c_s403_02, c_s403_03, c_s403_04, c_s403_05, c_s403_06].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s403_07, c_s403_08, c_s404_1, c_s404_10, c_s404_11, c_s404_12, c_s404_2, c_s404_3, c_s404_4, c_s404_5, c_s404_6, c_s404_7, c_s404_8, c_s404_9, c_s424_01, c_s424_02, c_s424_03, c_s424_10, c_s424_11, c_s424_12, c_s424_13, c_s424_14, c_s424_15, c_s424_16, c_s424_17, c_s424_18, c_s424_19, c_s424_20, c_s424_21, c_s450_01, c_s451_01, c_s451_02].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s451_03, c_s452_01, c_s452_02, c_s452_03, c_s452_04, c_s452_05, c_s452_06, c_s452_07, c_s452_08, c_s452_09, c_s453_01, c_s453_02, c_s453_03, c_s453_04, c_s453_05, c_s453_06, c_s501_1, c_s501_2, c_s501_3, c_s501_4, c_s501_5, c_s501_6, c_s501_7, c_s501_8, c_s501_9, c_s510_1, c_s510_2, c_s510_3, c_s510_4, c_s510_5, c_s510_6, c_s510_7, c_s510_8, c_s510_9, c_s520_1, c_s520_2, c_s520_3, c_s520_4, c_s520_5, c_s520_6, c_s520_7, c_s530_1, c_s530_2, c_s530_3, c_s530_4, c_s540_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s600_740, c_s600_745, c_s600_746, c_s600_747, c_s600_748, c_s600_750, c_s600_751, c_s600_752, c_s600_753, c_s600_754, c_s600_755, c_s600_756, c_s600_757, c_s600_758, c_s600_759, c_s600_760, c_s600_805, c_s600_810, c_s600_815, c_s600_905, c_s600_910, c_s600_915, c_s600_920, c_s600_925, c_s600_930, c_s622_1, c_s622_10, c_s622_100, c_s622_101, c_s622_102, c_s622_103].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s622_104, c_s622_105, c_s622_106, c_s622_107, c_s622_108, c_s622_109, c_s622_11, c_s622_13, c_s622_15, c_s622_16, c_s622_17, c_s622_170, c_s622_171, c_s622_172, c_s622_176, c_s622_177, c_s622_178, c_s622_179, c_s622_180, c_s622_181, c_s622_182, c_s622_183, c_s622_185, c_s622_186, c_s622_187, c_s622_188, c_s622_189].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s622_19, c_s622_190, c_s622_191, c_s622_192, c_s622_193, c_s622_194, c_s622_2, c_s622_20, c_s622_200, c_s622_201, c_s622_203, c_s622_204, c_s622_205, c_s622_206, c_s622_207, c_s622_208, c_s622_209, c_s622_21, c_s622_210, c_s622_22, c_s622_220, c_s622_221, c_s622_222, c_s622_223, c_s622_224, c_s622_225, c_s622_226, c_s622_227, c_s622_23].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s622_240, c_s622_241, c_s622_242, c_s622_243, c_s622_244, c_s622_245, c_s622_246, c_s622_247, c_s622_248, c_s622_249, c_s622_25, c_s622_250, c_s622_251, c_s622_252, c_s622_26, c_s622_27, c_s622_270, c_s622_271, c_s622_272, c_s622_273, c_s622_274, c_s622_275, c_s622_276, c_s622_277, c_s622_278, c_s622_279, c_s622_28, c_s622_280, c_s622_281, c_s622_29, c_s622_3, c_s622_30, c_s622_300].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T50.N19

@@ -1,2726 +1,1726 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T33.S12
+import UsLaw.Cfr.T37.S0
+import UsLaw.Cfr.T37.S1
 import UsLaw.Cfr.T37.S3
 import UsLaw.Cfr.T37.S4
+import UsLaw.Cfr.T47.S12
+import UsLaw.Usc.T15.S4
+import UsLaw.Usc.T15.S6
 import UsLaw.Usc.T17.S0
-import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T28.S0
+import UsLaw.Usc.T35.S0
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T7.S4
 
 namespace UsLaw.Rules.Cfr.T37.N8
 open UsLaw
 
-noncomputable def c_s205_22 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s205.22»,
+noncomputable def c_s382_1 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s382.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s205.22», "a", some 0⟩, rules := [{ kind := .procedure, who := "requesting party", what := "obtain materials without legal process via public inspection", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.22», "a/1", some 1⟩, rules := [{ kind := .duty, who := "requesting party", what := "serve written demand or subpoena on General Counsel", refs := [⟨UsLaw.Cfr.T37.«s205.2», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.22», "a/2", some 2⟩, rules := [{ kind := .duty, who := "requesting party", what := "accompany demand or subpoena with specified affidavit or declaration", exc := ["Copyright Office is a party"], refs := [⟨UsLaw.Usc.T28.«s1746», "", none⟩, ⟨UsLaw.Cfr.T37.«s205.21», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.22», "b", some 3⟩, rules := [{ kind := .prohibition, who := "Copyright Office employee", what := "give testimony or produce documents without General Counsel authorization", quote := "" },
-        { kind := .prohibition, who := "Copyright Office employee", what := "answer outside inquiries regarding demands without prior approval", quote := "" },
-        { kind := .duty, who := "person", what := "direct inquiries involving demands to General Counsel", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.22», "c", some 4⟩, rules := [{ kind := .duty, who := "Copyright Office employee", what := "immediately notify and forward demand to General Counsel", refs := [⟨UsLaw.Cfr.T37.«s205.2», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.22», "d", some 5⟩, rules := [{ kind := .power, who := "General Counsel", what := "negotiate to refine demand or deny authorization for bad faith", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.22», "e", some 6⟩, rules := [{ kind := .effect, who := "determination", what := "does not assert or waive privilege or grounds for noncompliance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.22», "f/1", some 8⟩, rules := [{ kind := .duty, who := "Copyright Office employee", what := "appear and request stay pending General Counsel instructions", cond := ["General Counsel has not acted"], exc := ["otherwise advised by General Counsel"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.22», "f/2", some 9⟩, rules := [{ kind := .procedure, who := "Copyright Office employee", what := "appear, produce rules, and decline compliance citing Touhy", cond := ["General Counsel denies authorization", "DOJ counsel unavailable"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9] }
-
-noncomputable def c_s205_23 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s205.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Copyright Office employee", what := "limit testimony to personal knowledge and avoid expert testimony", quote := "" },
-        { kind := .prohibition, who := "Copyright Office employee", what := "not testify regarding mental processes, bases, or conclusions", cond := ["authorized to testify regarding involvement"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "a/2", some 2⟩, rules := [{ kind := .power, who := "General Counsel", what := "authorize expert or opinion testimony upon exceptional circumstances showing", refs := [⟨UsLaw.Cfr.T37.«s205.3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "b", some 3⟩, rules := [{ kind := .prohibition, who := "Copyright Office employee", what := "not testify to qualifications, procedures, consultations, or reasoning", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "b/1/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "b/1/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "b/1/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "b/1/iv", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "b/1/iv/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "b/1/iv/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "b/1/iv/C", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "b/1/iv/D", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "b/1/v", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "b/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "b/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.23», "c", some 16⟩, rules := [{ kind := .power, who := "General Counsel", what := "waive paragraph (b) limitations in exceptional circumstances", refs := [⟨UsLaw.Cfr.T37.«s205.23», "b", some 3⟩, ⟨UsLaw.Cfr.T37.«s205.3», "", none⟩], quote := "" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s205_24 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s205.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "a", some 0⟩, rules := [{ kind := .purpose, who := "Copyright Office", what := "provide opportunity to clarify evidence or respond in rulemakings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "b/1", some 2⟩, rules := [{ kind := .definition, who := "ex parte communication", what := "written or oral communication regarding rulemaking substance with public", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "b/2", some 3⟩, rules := [{ kind := .definition, who := "ex parte communication", what := "does not include pre-publication, procedural, governmental, or required communications", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "b/2/i", some 4⟩, rules := [{ kind := .definition, who := "ex parte communication", what := "does not include communications before Federal Register rulemaking document", refs := [⟨UsLaw.Cfr.T37.«s205.24», "b/2", some 3⟩], quote := "Communications made prior to the publication" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "b/2/ii", some 5⟩, rules := [{ kind := .definition, who := "ex parte communication", what := "does not include non-substantive inquiries", refs := [⟨UsLaw.Cfr.T37.«s205.24», "b/2", some 3⟩], quote := "Non-substantive inquiries, such as those" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "b/2/iii", some 6⟩, rules := [{ kind := .definition, who := "ex parte communication", what := "does not include communications from Congress, agencies, judiciary, or governments", refs := [⟨UsLaw.Cfr.T37.«s205.24», "b/2", some 3⟩], quote := "Communications made by members of Congress" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "b/2/iv", some 7⟩, rules := [{ kind := .definition, who := "ex parte communication", what := "does not include communications required by law", refs := [⟨UsLaw.Cfr.T37.«s205.24», "b/2", some 3⟩], quote := "Communications required by law" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "b/3", some 8⟩, rules := [{ kind := .exemption, who := "communications on web pages", what := "not subject to ex parte rules or record", refs := [⟨UsLaw.Cfr.T37.«s205.24», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "c", some 9⟩, rules := [{ kind := .permission, who := "party", what := "request ex parte meeting by written request to specified staff", refs := [⟨UsLaw.Cfr.T37.«s205.24», "c/A", some 10⟩, ⟨UsLaw.Cfr.T37.«s205.24», "c/B", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "c/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "c/B", some 11⟩, rules := [{ kind := .procedure, who := "party", what := "obtain Assistant to General Counsel contact info from Office", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "ii", some 12⟩, rules := [{ kind := .duty, who := "attendee", what := "email summary letter within 5 business days after meeting", exc := ["otherwise directed by Office"], when := "within 5 business days after meeting", quote := "" },
-        { kind := .duty, who := "attendee", what := "submit corrected summary letter within two business days of notification", exc := ["otherwise directed by Office"], when := "within 2 business days of notification", quote := "" },
-        { kind := .duty, who := "Copyright Office employee", what := "attempt to prevent impermissible ex parte communication and report it", cond := ["attempted outside process"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "ii/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "ii/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "ii/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s205.24», "ii/d", some 16⟩, rules := [{ kind := .effect, who := "prohibited ex parte communication", what := "not considered as part of rulemaking record", exc := ["introduced through permitted method", "waived by Office"], quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s205_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s205.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s205.3», "", none⟩, rules := [{ kind := .power, who := "General Counsel", what := "waive or suspend rules of part 205", cond := ["extraordinary situations and interest of justice requires"], quote := "may waive or suspend the rules of this" },
-        { kind := .effect, who := "rule", what := "creates no right or benefit enforceable at law against Office", quote := "does not create any right or benefit, substantive" }] }],
-    worded := [none] }
-
-noncomputable def c_s205_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s205.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s205.4», "", none⟩, rules := [{ kind := .effect, who := "part 205", what := "waives no requirement under Federal Rules of Civil or Criminal Procedure", quote := "Nothing in this part waives any requirement under" }] }],
-    worded := [none] }
-
-noncomputable def c_s205_5 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s205.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s205.5», "", none⟩, rules := [{ kind := .effect, who := "part 205", what := "relates only to proceedings regarding duties under title 17", quote := "relates only to legal proceedings, process, requests" }] }],
-    worded := [none] }
-
-noncomputable def c_s210_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.1», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "prescribes rules for compulsory license royalties and statements of account", refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩, ⟨UsLaw.Cfr.T37.«s201.18», "", none⟩], quote := "" },
-        { kind := .exemption, who := "digital phonorecord delivery", what := "subpart does not apply after license availability date", exc := ["made under individual download license"], refs := [⟨UsLaw.Usc.T17.«s115», "b/3", some 16⟩, ⟨UsLaw.Usc.T17.«s115», "d/4/A/i", some 253⟩, ⟨UsLaw.Cfr.T37.«s210.11», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s210_10 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "", none⟩, rules := [{ kind := .purpose, who := "digital music provider", what := "specify requirements to report and pay royalties", refs := [⟨UsLaw.Usc.T17.«s115», "d/10", some 381⟩], quote := "This section specifies the requirements for" },
-        { kind := .definition, who := "Terms used in this section", what := "meaning given in 17 U.S.C. 115(e)", refs := [⟨UsLaw.Usc.T17.«s115», "e", some 422⟩], quote := "Terms used in this section that are" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "a", some 0⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide statements of account and pay royalties to copyright owner", cond := ["required matching efforts identify copyright owner by month end"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "a", some 0⟩], quote := "the digital music provider shall provide statements" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "b", some 1⟩, rules := [{ kind := .duty, who := "digital music provider", what := "accrue and hold royalties calculated under applicable statutory rate", cond := ["copyright owner not identified by calendar month end"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s210.10», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s210.10», "b/3", some 7⟩], quote := "the digital music provider shall accrue and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "b/1", some 2⟩, rules := [{ kind := .duty, who := "digital music provider", what := "maintain accrued royalties under GAAP", quote := "Accrued royalties shall be maintained by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "digital music provider", what := "pay copyright owner all accrued royalties with cumulative statement", exc := ["voluntary license or relevant agreement applies", "prior to specified period"], when := "within 45 days after month owner identified", refs := [⟨UsLaw.Cfr.T37.«s210.10», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T37.«s210.6», "", none⟩], quote := "Not later than 45 calendar days after" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide Monthly Statements of Account and pay royalties", exc := ["voluntary license or relevant agreement applies", "prior to specified period"], when := "beginning accounting period following month owner identified", quote := "provide Monthly Statements of Account and pay" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "digital music provider", what := "report usage and pay royalties to mechanical licensing collective", exc := ["voluntary license or relevant agreement applies", "prior to specified period"], when := "commencing on license availability date", refs := [⟨UsLaw.Usc.T17.«s115», "d", some 56⟩], quote := "Beginning with the monthly royalty reporting period" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "b/3/i", some 8⟩, rules := [{ kind := .duty, who := "digital music provider", what := "transfer accrued royalties to MLC with certified cumulative statement", cond := ["copyright owner not identified by license availability date"], when := "within 45 days after license availability date", refs := [⟨UsLaw.Cfr.T37.«s210.10», "b/3/i/A", some 9⟩, ⟨UsLaw.Cfr.T37.«s210.10», "b/3/i/B", some 10⟩, ⟨UsLaw.Cfr.T37.«s210.10», "b/3/i/C", some 11⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/5", some 20⟩, ⟨UsLaw.Cfr.T37.«s210.10», "h/i/2", some 53⟩, ⟨UsLaw.Cfr.T37.«s210.10», "k", some 63⟩], quote := "transfer all accrued royalties to the mechanical" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "b/3/i/A", some 9⟩, rules := [{ kind := .duty, who := "digital music provider", what := "include cumulative information covering period from initial use", refs := [⟨UsLaw.Cfr.T37.«s210.10», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c", some 13⟩, ⟨UsLaw.Cfr.T37.«s210.10», "e", some 47⟩], quote := "Includes all of the information required" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "b/3/i/B", some 10⟩, rules := [{ kind := .duty, who := "digital music provider", what := "deliver cumulative statement of account to collective", refs := [⟨UsLaw.Cfr.T37.«s210.10», "b/3/i", some 8⟩], quote := "Is delivered to the mechanical licensing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "b/3/i/C", some 11⟩, rules := [{ kind := .duty, who := "digital music provider", what := "certify cumulative statement of account", refs := [⟨UsLaw.Cfr.T37.«s210.10», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T37.«s210.10», "j", some 54⟩], quote := "Is certified as required by paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "b/3/ii", some 12⟩, rules := [{ kind := .duty, who := "digital music provider", what := "report usage and pay royalties to MLC", cond := ["copyright owner not identified by license availability date"], when := "commencing on license availability date", refs := [⟨UsLaw.Usc.T17.«s115», "d", some 56⟩], quote := "report usage and pay royalties for such" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c", some 13⟩, rules := [{ kind := .duty, who := "digital music provider", what := "include specified identification and information in cumulative statement", refs := [⟨UsLaw.Cfr.T37.«s210.10», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/1", some 14⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/2", some 15⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/3", some 16⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/4", some 17⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/5", some 20⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/6", some 42⟩], quote := "Each cumulative statement of account delivered to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/1", some 14⟩, rules := [{ kind := .duty, who := "digital music provider", what := "include period covered by cumulative statement of account", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c", some 13⟩], quote := "The period (months and years) covered by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/2", some 15⟩, rules := [{ kind := .duty, who := "digital music provider", what := "include full legal name, brand names, and DDEX identifier", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c", some 13⟩], quote := "The full legal name of the digital" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/3", some 16⟩, rules := [{ kind := .duty, who := "digital music provider", what := "include full business address", exc := ["post office box only address usable in geographic location"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "c", some 13⟩], quote := "The full address, including a specific number" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/4", some 17⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide detailed cumulative statement of royalty and recording information", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c", some 13⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/4/i", some 18⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/4/ii", some 19⟩], quote := "a detailed cumulative statement, from which the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/4/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/4/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5", some 20⟩, rules := [{ kind := .duty, who := "digital music provider", what := "include total accrued royalty payable broken down by month and activity", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c", some 13⟩], quote := "The total accrued royalty payable by the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/i", some 21⟩, rules := [{ kind := .permission, who := "digital music provider", what := "use reasonable estimations of total accrued royalties under GAAP", cond := ["belief accrued royalties less than reported", "precise amount cannot be calculated"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/4/i", some 18⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/4/ii", some 19⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/5", some 20⟩, ⟨UsLaw.Usc.T17.«s115», "d/10/B", some 383⟩], quote := "total accrued royalties reported and transferred may" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii", some 22⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide description of voluntary license or agreement relied upon", cond := ["digital music provider uses reasonable estimations"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/i", some 21⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii/A", some 23⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii/B", some 24⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii/C", some 25⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii/D", some 26⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii/E", some 27⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii/F", some 28⟩], quote := "must provide a description of any voluntary" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii/A", some 23⟩, rules := [{ kind := .duty, who := "digital music provider", what := "identify relevant services in agreement description", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii", some 22⟩], quote := "An identification of each of the digital" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii/B", some 24⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide start and end dates in agreement description", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii", some 22⟩], quote := "The start and end dates of each" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii/C", some 25⟩, rules := [{ kind := .duty, who := "digital music provider", what := "identify copyright owner and contact information in agreement description", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii", some 22⟩], quote := "Each applicable musical work copyright owner, identified" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii/D", some 26⟩, rules := [{ kind := .duty, who := "digital music provider", what := "identify catalog exclusions in agreement description", exc := ["list of all covered works provided under (E)"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii", some 22⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii/E", some 27⟩], quote := "A satisfactory identification of any applicable catalog" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii/E", some 27⟩, rules := [{ kind := .permission, who := "digital music provider", what := "provide list of all covered musical works", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii", some 22⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii/D", some 26⟩], quote := "At the digital music provider's option, and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii/F", some 28⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide unique identifier for each agreement", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii", some 22⟩], quote := "A unique identifier for each such agreement." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/iii/A", some 30⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "confirm uses and notify copyright owners of reliance on agreements", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/4/ii", some 19⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/5/ii", some 22⟩], quote := "the mechanical licensing collective shall, among any" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/iii/B/1", some 32⟩, rules := [{ kind := .right, who := "copyright owner", what := "dispute digital music provider's reliance by delivering notice of dispute", when := "within one year after being notified", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/iii/B/1", some 32⟩, ⟨UsLaw.Usc.T17.«s115», "d/3/J", some 217⟩], quote := "A notified copyright owner may dispute whether" },
-        { kind := .duty, who := "mechanical licensing collective", what := "provide digital music provider copy of received notice of dispute", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/iii/B/1", some 32⟩], quote := "The mechanical licensing collective shall promptly provide" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/iii/B/2", some 33⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "deliver invoice or response file to digital music provider", cond := ["notice of dispute received from copyright owner"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/iii/B/1", some 32⟩, ⟨UsLaw.Cfr.T37.«s210.10», "h", some 50⟩, ⟨UsLaw.Usc.T17.«s115», "d/3/H/ii", some 211⟩, ⟨UsLaw.Usc.T17.«s115», "d/3/J/iii/II/dd", some 230⟩], quote := "the mechanical licensing collective shall deliver an" },
-        { kind := .duty, who := "digital music provider", what := "pay invoiced amount", when := "within 14 business days after receipt", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/iii/B/2", some 33⟩], quote := "No later than 14 business days" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/iii/B/3", some 34⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "hold delivered amounts pending dispute resolution", exc := ["directed by mutual agreement or adjudicative order"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/iii/B/2", some 33⟩, ⟨UsLaw.Usc.T17.«s115», "d/3/H/ii/I", some 212⟩], quote := "All amounts delivered to the mechanical licensing" },
-        { kind := .duty, who := "mechanical licensing collective", what := "treat funds as overpayment", cond := ["not directed within one year", "no active dispute resolution"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/iii/B/3", some 34⟩, ⟨UsLaw.Cfr.T37.«s210.10», "k/5", some 72⟩], quote := "the mechanical licensing collective shall treat the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/iii/C", some 35⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "presume digital music provider appropriately relied on identified agreement", exc := ["relevant copyright owner delivered valid dispute notice"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/iii/B/1", some 32⟩], quote := "The mechanical licensing collective shall presume that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/iv/A", some 37⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "deliver invoice or response file for insufficient transferred amounts", cond := ["amount transferred insufficient to cover required distributions"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/iii", some 29⟩, ⟨UsLaw.Cfr.T37.«s210.10», "h", some 50⟩, ⟨UsLaw.Usc.T17.«s115», "d/3/H/ii", some 211⟩], quote := "the mechanical licensing collective shall deliver an" },
-        { kind := .duty, who := "digital music provider", what := "pay invoiced amount", when := "within 14 business days after receipt", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/iv/A", some 37⟩], quote := "No later than 14 business days after receipt of such notice, the digital music provider must pay" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/iv/B", some 38⟩, rules := [{ kind := .permission, who := "digital music provider", what := "remain in compliance for retaining limitation on liability", cond := ["accrued royalties withheld erroneously but in good faith", "paid pursuant to order"], refs := [⟨UsLaw.Usc.T17.«s115», "d/10", some 381⟩], quote := "the digital music provider may remain in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/v", some 39⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "handle estimate overpayment under paragraph (k)(5)", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/i", some 21⟩, ⟨UsLaw.Cfr.T37.«s210.10», "k/5", some 72⟩], quote := "Any overpayment of royalties based upon an" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/vi", some 40⟩, rules := [{ kind := .duty, who := "digital music provider", what := "remedy underpayment of royalties without regard to adjusted limitations period", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5/i", some 21⟩, ⟨UsLaw.Cfr.T37.«s210.10», "d/2", some 45⟩, ⟨UsLaw.Usc.T17.«s115», "d/10/C", some 401⟩], quote := "Any underpayment of royalties shall be remedied" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/5/vii", some 41⟩, rules := [{ kind := .effect, who := "copyright owner", what := "right to challenge limitation on liability satisfaction unaffected", refs := [⟨UsLaw.Usc.T17.«s115», "d/10", some 381⟩], quote := "Nothing in this section shall be construed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "c/6", some 42⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide detailed explanation of difference or estimate basis", cond := ["total accrued royalty unreconciled or employs estimate"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5", some 20⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/5/i", some 21⟩], quote := "a clear and detailed explanation of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "d", some 43⟩, rules := [{ kind := .duty, who := "digital music provider", what := "include detailed accounting and estimation information", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/4/i", some 18⟩, ⟨UsLaw.Cfr.T37.«s210.10», "d/1", some 44⟩, ⟨UsLaw.Cfr.T37.«s210.10», "d/2", some 45⟩, ⟨UsLaw.Cfr.T37.«s210.10», "d/3", some 46⟩], quote := "The royalty payment and accounting information called" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "d/1", some 44⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide detailed step-by-step accounting of royalty calculations", refs := [⟨UsLaw.Cfr.T37.«s210.10», "d", some 43⟩], quote := "A detailed and step-by-step accounting of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "d/2", some 45⟩, rules := [{ kind := .permission, who := "digital music provider", what := "use reasonable estimation of undetermined input outside control under GAAP", refs := [⟨UsLaw.Cfr.T37.«s210.10», "d", some 43⟩, ⟨UsLaw.Cfr.T37.«s210.10», "k", some 63⟩], quote := "a reasonable estimation of such input, determined" },
-        { kind := .duty, who := "digital music provider", what := "identify estimated inputs and provide reasons and basis in cumulative statement", cond := ["estimate permitted by paragraph (d)(2) used"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "d/2", some 45⟩], quote := "A cumulative statement of account containing an" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "d/3", some 46⟩, rules := [{ kind := .duty, who := "digital music provider", what := "make information and calculations in good faith on best knowledge", refs := [⟨UsLaw.Cfr.T37.«s210.10», "d", some 43⟩, ⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "All information and calculations provided pursuant to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "e", some 47⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide referenced information and unique identifiers for sound recordings", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/4/ii", some 19⟩], quote := "the digital music provider shall provide the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "f", some 48⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide intelligible, legible, unambiguous statements without outside incorporation", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c", some 13⟩, ⟨UsLaw.Cfr.T37.«s210.10», "d", some 43⟩, ⟨UsLaw.Cfr.T37.«s210.10», "e", some 47⟩, ⟨UsLaw.Cfr.T37.«s210.10», "k", some 63⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩], quote := "The information required by paragraphs (c), (d)," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "g", some 49⟩, rules := [{ kind := .definition, who := "part 385 of this title", what := "rates and terms in effect based on when use occurred", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c", some 13⟩, ⟨UsLaw.Cfr.T37.«s210.10», "d", some 43⟩, ⟨UsLaw.Cfr.T37.«s210.10», "k", some 63⟩], quote := "References to part 385 of this" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "h", some 50⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "deliver invoice or response file within reasonable period", cond := ["requested by digital music provider"], quote := "the mechanical licensing collective shall deliver an" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "h/i/1", some 52⟩, rules := [{ kind := .duty, who := "digital music provider", what := "deliver cumulative statement and supplemental metadata in machine-readable format", refs := [⟨UsLaw.Cfr.T37.«s210.10», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩], quote := "each cumulative statement of account delivered to" },
-        { kind := .duty, who := "mechanical licensing collective", what := "offer accessible reporting option for smaller digital music providers", quote := "The mechanical licensing collective must offer an" },
-        { kind := .permission, who := "digital music provider", what := "use alternative reporting format pursuant to agreement with MLC", refs := [⟨UsLaw.Cfr.T37.«s210.10», "l/1", some 83⟩], quote := "A digital music provider may use an" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "h/i/2", some 53⟩, rules := [{ kind := .duty, who := "digital music provider", what := "deliver royalties in form determined by MLC and include matching info", refs := [⟨UsLaw.Cfr.T37.«s210.10», "h/i/2", some 53⟩], quote := "Royalty payments shall be delivered to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "j", some 54⟩, rules := [{ kind := .duty, who := "digital music provider", what := "accompany cumulative statement with signatory name, signature, date, title, certifications", refs := [⟨UsLaw.Cfr.T37.«s210.10», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T37.«s210.10», "j/1", some 55⟩, ⟨UsLaw.Cfr.T37.«s210.10», "j/2", some 56⟩, ⟨UsLaw.Cfr.T37.«s210.10», "j/3", some 57⟩, ⟨UsLaw.Cfr.T37.«s210.10», "j/4", some 58⟩, ⟨UsLaw.Cfr.T37.«s210.10», "j/5", some 59⟩, ⟨UsLaw.Cfr.T37.«s210.10», "j/6", some 62⟩], quote := "Each cumulative statement of account delivered to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "j/1", some 55⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide name of person signing and certifying statement", refs := [⟨UsLaw.Cfr.T37.«s210.10», "j", some 54⟩], quote := "The name of the person who is" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "j/2", some 56⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide signature of authorized officer or partner", refs := [⟨UsLaw.Cfr.T37.«s210.10», "j", some 54⟩], quote := "A signature, which in the case of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "j/3", some 57⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide date of signature and certification", refs := [⟨UsLaw.Cfr.T37.«s210.10», "j", some 54⟩], quote := "The date of signature and certification." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "j/4", some 58⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide title or official position of signer", refs := [⟨UsLaw.Cfr.T37.«s210.10», "j", some 54⟩], quote := "the title or official position held in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "j/5", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "j/5/i", some 60⟩, rules := [{ kind := .duty, who := "digital music provider", what := "certify statement one if chosen", exc := ["statement two provided"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "j", some 54⟩, ⟨UsLaw.Cfr.T37.«s210.10», "j/5/ii", some 61⟩], quote := "I certify that (1) I am duly" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "j/5/ii", some 61⟩, rules := [{ kind := .duty, who := "digital music provider", what := "certify statement two if chosen", exc := ["statement one provided"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "j", some 54⟩, ⟨UsLaw.Cfr.T37.«s210.10», "j/5/i", some 60⟩, ⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "I certify that (1) I am duly" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "j/6", some 62⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide officer certification of fulfillment of statutory matching requirements", refs := [⟨UsLaw.Cfr.T37.«s210.10», "j", some 54⟩, ⟨UsLaw.Usc.T17.«s115», "d/10/B/i", some 384⟩, ⟨UsLaw.Usc.T17.«s115», "d/10/B/ii", some 389⟩], quote := "A certification by a duly authorized officer" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/1", some 64⟩, rules := [{ kind := .permission, who := "digital music provider", what := "adjust previously delivered cumulative statement by delivering statement of adjustment", refs := [⟨UsLaw.Cfr.T37.«s210.10», "k/1", some 64⟩], quote := "A digital music provider may adjust its" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/2", some 65⟩, rules := [{ kind := .duty, who := "digital music provider", what := "identify document as Statement of Adjustment of a Cumulative Statement", refs := [⟨UsLaw.Cfr.T37.«s210.10», "k/1", some 64⟩], quote := "A statement of adjustment shall be clearly" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/3", some 66⟩, rules := [{ kind := .duty, who := "digital music provider", what := "include specified identification, changes, sound recordings, and reasons", refs := [⟨UsLaw.Cfr.T37.«s210.10», "k/1", some 64⟩, ⟨UsLaw.Cfr.T37.«s210.10», "k/3/i", some 67⟩, ⟨UsLaw.Cfr.T37.«s210.10», "k/3/ii", some 68⟩, ⟨UsLaw.Cfr.T37.«s210.10», "k/3/iii", some 69⟩, ⟨UsLaw.Cfr.T37.«s210.10», "k/3/iv", some 70⟩], quote := "A statement of adjustment shall include a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/3/i", some 67⟩, rules := [{ kind := .duty, who := "digital music provider", what := "identify previously delivered cumulative statement and royalty payments", refs := [⟨UsLaw.Cfr.T37.«s210.10», "k/3", some 66⟩], quote := "The previously delivered cumulative statement of account," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/3/ii", some 68⟩, rules := [{ kind := .duty, who := "digital music provider", what := "describe specific changes and adjusted royalties payable under regulations", refs := [⟨UsLaw.Cfr.T37.«s210.10», "d/2", some 45⟩, ⟨UsLaw.Cfr.T37.«s210.10», "k/3", some 66⟩], quote := "The specific change(s) to the previously delivered" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/3/iii", some 69⟩, rules := [{ kind := .duty, who := "digital music provider", what := "specify sound recordings and uses to which adjustment applies", refs := [⟨UsLaw.Cfr.T37.«s210.10», "k/3", some 66⟩], quote := "Where applicable, the particular sound recordings and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/3/iv", some 70⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide description of reasons for adjustment", refs := [⟨UsLaw.Cfr.T37.«s210.10», "k/3", some 66⟩], quote := "A description of the reason(s) for the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/4", some 71⟩, rules := [{ kind := .duty, who := "digital music provider", what := "pay difference to mechanical licensing collective for underpayment", refs := [⟨UsLaw.Cfr.T37.«s210.10», "k/1", some 64⟩], quote := "In the case of an underpayment of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/5", some 72⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "credit excess payment or issue refund within reasonable period", cond := ["overpayment of royalties occurs"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "k/1", some 64⟩], quote := "In the case of an overpayment of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/6/i", some 74⟩, rules := [{ kind := .duty, who := "digital music provider", what := "deliver statement of adjustment within 6 months of triggering event", refs := [⟨UsLaw.Cfr.T37.«s210.10», "k/6/ii", some 75⟩], quote := "A statement of adjustment must be delivered" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/6/ii", some 75⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/6/ii/A", some 76⟩, rules := [{ kind := .permission, who := "digital music provider", what := "make statement of adjustment upon newly discovered inaccuracy", exc := ["otherwise provided by paragraph (c)(5)"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/5", some 20⟩, ⟨UsLaw.Cfr.T37.«s210.10», "k/6/i", some 74⟩], quote := "where the digital music provider discovers, or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/6/ii/B", some 77⟩, rules := [{ kind := .permission, who := "digital music provider", what := "make statement of adjustment when adjusting estimated input", refs := [⟨UsLaw.Cfr.T37.«s210.10», "d/2", some 45⟩, ⟨UsLaw.Cfr.T37.«s210.10», "k/6/i", some 74⟩], quote := "When making an adjustment to a previously" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/6/ii/C", some 78⟩, rules := [{ kind := .permission, who := "digital music provider", what := "make statement of adjustment following concluding audit", refs := [⟨UsLaw.Cfr.T37.«s210.10», "k/6/i", some 74⟩], quote := "Following an audit of a digital music" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/6/ii/D", some 79⟩, rules := [{ kind := .permission, who := "digital music provider", what := "make statement of adjustment in response to rate changes", refs := [⟨UsLaw.Cfr.T37.«s210.10», "k/6/i", some 74⟩], quote := "In response to a change in applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/6/ii/E", some 80⟩, rules := [{ kind := .permission, who := "digital music provider", what := "make statement of adjustment for Annual Statement consistency", refs := [⟨UsLaw.Cfr.T37.«s210.10», "k/6/i", some 74⟩, ⟨UsLaw.Cfr.T37.«s210.7», "", none⟩], quote := "To ensure consistency with any adjustments made" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "k/7", some 81⟩, rules := [{ kind := .duty, who := "digital music provider", what := "certify statement of adjustment in same manner as cumulative statement", refs := [⟨UsLaw.Cfr.T37.«s210.10», "j", some 54⟩], quote := "A statement of adjustment must be certified" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "l/1", some 83⟩, rules := [{ kind := .power, who := "digital music provider and MLC", what := "agree in writing to vary or supplement procedures", exc := ["materially prejudices copyright owners", "alters certification or substantive requirements"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "j", some 54⟩, ⟨UsLaw.Usc.T17.«s115», "", none⟩, ⟨UsLaw.Usc.T17.«s115», "d/10", some 381⟩], quote := "may agree in writing to vary or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "l/2", some 84⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "maintain free online list of agreements", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c/1", some 14⟩, ⟨UsLaw.Cfr.T37.«s210.10», "l/1", some 83⟩, ⟨UsLaw.Usc.T17.«s115», "d/3/M/ii", some 250⟩], quote := "The mechanical licensing collective shall maintain a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "m", some 85⟩, rules := [{ kind := .duty, who := "digital music provider", what := "retain supporting records for at least seven years", refs := [⟨UsLaw.Cfr.T37.«s210.10», "d/2", some 45⟩, ⟨UsLaw.Cfr.T37.«s210.10», "m", some 85⟩], quote := "Each digital music provider shall, for a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "n", some 86⟩, rules := [{ kind := .effect, who := "cumulative statement of account or statement of adjustment", what := "harmless errors do not render statement invalid", quote := "Errors in a cumulative statement of account" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, rules := [{ kind := .duty, who := "digital music provider", what := "submit supplemental metadata report with required recording and work information", when := "by June 15, 2021", refs := [⟨UsLaw.Cfr.T37.«s210.10», "c", some 13⟩, ⟨UsLaw.Cfr.T37.«s210.10», "c/4/ii", some 19⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i", some 89⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/1/ii", some 107⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/1/iii/A", some 114⟩], quote := "By June 15, 2021, the digital" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i", some 89⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/A", some 90⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide sound recording names including alternative titles", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩], quote := "Sound recording name(s), including, to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/B", some 91⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide featured artists", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩], quote := "Featured artist(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/C", some 92⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide unique identifier assigned by digital music provider", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩], quote := "Unique identifier assigned by the digital music" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/D", some 93⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide actual playing time where available", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩], quote := "Actual playing time measured from the sound" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/E", some 94⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/E/1", some 95⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide sound recording copyright owners if acquired and practicable", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/2", some 121⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩], quote := "Sound recording copyright owner(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/E/2", some 96⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide producers if acquired and practicable", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩], quote := "Producer(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/E/3", some 97⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide ISRC if acquired and practicable", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩], quote := "International standard recording code(s) (ISRC);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/E/4", some 98⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/E/4/i", some 99⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide catalog numbers if acquired and practicable", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩], quote := "Catalog number(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/E/4/ii", some 100⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide universal product codes if acquired and practicable", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩], quote := "Universal product code(s) (UPC); and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/E/4/iii", some 101⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide distributor-assigned unique identifiers if acquired and practicable", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩], quote := "Unique identifier(s) assigned by any distributor;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/E/5", some 102⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide versions if acquired and practicable", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩], quote := "Version(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/E/6", some 103⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide release dates if acquired and practicable", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩], quote := "Release date(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/E/7", some 104⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide album titles if acquired and practicable", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩], quote := "Album title(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/E/8", some 105⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide label names if acquired and practicable", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩], quote := "Label name(s); and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/E/9", some 106⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide distributors if acquired and practicable", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩], quote := "Distributor(s)." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/ii", some 107⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/ii/A", some 108⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/ii/A/1", some 109⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide songwriters if acquired in metadata and practicable", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩], quote := "Songwriter(s); and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/ii/A/2", some 110⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide ISNI and IPI codes for songwriters if practicable", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩], quote := "International standard name identifier(s) (ISNI) and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/ii/B", some 111⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide ISWC for musical work if practicable", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩], quote := "International standard musical work code(s) (ISWC)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/ii/C", some 112⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide musical work names if acquired and practicable", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩], quote := "Musical work name(s) for the musical" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/iii/A", some 114⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide matched and paid shares and owners for partially matched tracks", refs := [⟨UsLaw.Cfr.T37.«s210.10», "e", some 47⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩], quote := "the digital music provider must provide, for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/iii/B", some 115⟩, rules := [{ kind := .duty, who := "digital music provider", what := "provide aggregate matched share or omit and deliver certification", cond := ["confidential or third-party vendor conditions apply"], refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1/iii/A", some 114⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/1/iii/C", some 116⟩], quote := "the digital music provider must provide alternate" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/iii/C", some 116⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/iii/C/1", some 117⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/iii/C/2", some 118⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/iii/C/3", some 119⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/1/iii/C/4", some 120⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/2", some 121⟩, rules := [{ kind := .permission, who := "digital music provider", what := "satisfy sound recording copyright owner obligations using DDEX fields", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1/i/E/1", some 95⟩], quote := "may be satisfied by reporting the information" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/3", some 122⟩, rules := [{ kind := .definition, who := "practicable to provide the enumerated information", what := "category required by § 210.6(c)(3) or reported under blanket/voluntary license", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3/i", some 123⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3/ii", some 124⟩, ⟨UsLaw.Cfr.T37.«s210.10», "o/3/iii", some 125⟩], quote := "As used in this paragraph (o), it" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/3/i", some 123⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/3/ii", some 124⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/3/iii", some 125⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.10», "o/4", some 126⟩, rules := [{ kind := .effect, who := "supplemental metadata report", what := "not condition for liability limitation or blanket license", refs := [⟨UsLaw.Cfr.T37.«s210.10», "o/1", some 88⟩, ⟨UsLaw.Usc.T17.«s115», "d/10", some 381⟩], quote := "The supplemental metadata report provided for in" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 83, some 84, some 85, some 86, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126] }
-
-noncomputable def c_s210_11 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.11», "", none⟩, rules := [{ kind := .duty, who := "record company", what := "provide statements of account and pay royalties", refs := [⟨UsLaw.Usc.T17.«s115», "b/3", some 16⟩], quote := "shall provide statements of account and pay" }] }],
-    worded := [none] }
-
-noncomputable def c_s210_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Monthly Statement of Account", what := "statement accompanying monthly royalty payments under compulsory license", refs := [⟨UsLaw.Usc.T17.«s115», "c/2/I", some 54⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Annual Statement of Account", what := "statement under 17 U.S.C. 115(c)(2)(I) including Amended Annual Statement", refs := [⟨UsLaw.Usc.T17.«s115», "c/2/I", some 54⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "c", some 2⟩, rules := [{ kind := .definition, who := "digital phonorecord delivery", what := "individual delivery of phonorecord by digital transmission", refs := [⟨UsLaw.Usc.T17.«s115», "e", some 422⟩, ⟨UsLaw.Usc.T17.«s101», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Ringtone", what := "meaning given in 37 CFR 385.2", refs := [⟨UsLaw.Cfr.T37.«s385.2», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "e", some 4⟩, rules := [{ kind := .definition, who := "copyright owner", what := "any one co-owner if work has multiple owners", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "f", some 5⟩, rules := [{ kind := .definition, who := "compulsory licensee", what := "person or entity exercising compulsory license under 17 U.S.C. 115", refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "g/1", some 7⟩, rules := [{ kind := .effect, who := "physical phonorecord", what := "considered distributed when licensee actually first parts with possession", cond := ["relinquished for purposes other than sale"], refs := [⟨UsLaw.Cfr.T37.«s210.2», "g", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "g/2", some 8⟩, rules := [{ kind := .effect, who := "physical phonorecord", what := "considered distributed when licensee actually first parts with possession", cond := ["relinquished for sale without privilege of return"], refs := [⟨UsLaw.Cfr.T37.«s210.2», "g", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "g/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "g/3/i", some 10⟩, rules := [{ kind := .effect, who := "physical phonorecord", what := "considered distributed when revenue from sale is recognized", cond := ["relinquished for sale with privilege of return", "revenue recognized before nine months"], refs := [⟨UsLaw.Cfr.T37.«s210.2», "g", some 6⟩, ⟨UsLaw.Cfr.T37.«s210.2», "g/3/ii", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "g/3/ii", some 11⟩, rules := [{ kind := .effect, who := "physical phonorecord", what := "considered distributed nine months from month licensee first parted with possession", cond := ["relinquished for sale with privilege of return", "earlier than revenue recognition"], refs := [⟨UsLaw.Cfr.T37.«s210.2», "g", some 6⟩, ⟨UsLaw.Cfr.T37.«s210.2», "g/3/i", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "g/4", some 12⟩, rules := [{ kind := .effect, who := "digital phonorecord delivery", what := "considered distributed on date phonorecord is digitally transmitted", refs := [⟨UsLaw.Cfr.T37.«s210.2», "g", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "h", some 13⟩, rules := [{ kind := .definition, who := "phonorecord reserve", what := "reserve of phonorecords relinquished for sale with return privilege", refs := [⟨UsLaw.Cfr.T37.«s210.2», "g/3", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "i", some 14⟩, rules := [{ kind := .definition, who := "negative reserve balance", what := "aggregate returned phonorecords not used to reduce reserve", refs := [⟨UsLaw.Cfr.T37.«s210.2», "g/3", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "j", some 15⟩, rules := [{ kind := .definition, who := "GAAP", what := "US Generally Accepted Accounting Principles or SEC-permitted IFRS", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.2», "k", some 16⟩, rules := [{ kind := .definition, who := "undefined term", what := "meanings set forth in 17 U.S.C. 115(e)", refs := [⟨UsLaw.Usc.T17.«s115», "e", some 422⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s210_21 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.21», "", none⟩, rules := [{ kind := .purpose, who := "Copyright Office", what := "prescribe rules for compulsory blanket licenses under 17 USC 115(d)", refs := [⟨UsLaw.Usc.T17.«s115», "d", some 56⟩], quote := "prescribes rules for the compulsory blanket license" }] }],
-    worded := [none] }
-
-noncomputable def c_s210_22 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "a", some 0⟩, rules := [{ kind := .definition, who := "terms used", what := "meanings set forth in 17 U.S.C. 115(e)", exc := ["otherwise specified"], refs := [⟨UsLaw.Usc.T17.«s115», "e", some 422⟩], quote := "meanings set forth in 17 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "b", some 1⟩, rules := [{ kind := .definition, who := "blanket licensee", what := "digital music provider operating under a blanket license", quote := "digital music provider operating under a blanket" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "c", some 2⟩, rules := [{ kind := .definition, who := "DDEX", what := "Digital Data Exchange, LLC", quote := "means Digital Data Exchange, LLC" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "d", some 3⟩, rules := [{ kind := .definition, who := "derivative works exception", what := "limitations in 17 U.S.C. 203(b)(1) and 304(c)(6)(A)", refs := [⟨UsLaw.Usc.T17.«s203», "b/1", some 13⟩, ⟨UsLaw.Usc.T17.«s304», "c/6/A", some 40⟩], quote := "limitations contained in 17 U.S.C. 203(b)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "e", some 4⟩, rules := [{ kind := .definition, who := "GAAP", what := "US Generally Accepted Accounting Principles or permitted IFRS", quote := "means U.S. Generally Accepted Accounting Principles" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "f", some 5⟩, rules := [{ kind := .definition, who := "historical unmatched royalties", what := "accrued royalties transferred pursuant to 17 USC 115(d)(10) and § 210.10", refs := [⟨UsLaw.Usc.T17.«s115», "d/10", some 381⟩, ⟨UsLaw.Cfr.T37.«s210.10», "", none⟩], quote := "accrued royalties transferred to the mechanical licensing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "g", some 6⟩, rules := [{ kind := .definition, who := "IPI", what := "interested parties information code", quote := "means interested parties information code" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "h", some 7⟩, rules := [{ kind := .definition, who := "ISNI", what := "international standard name identifier", quote := "means international standard name identifier" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "i", some 8⟩, rules := [{ kind := .definition, who := "ISRC", what := "international standard recording code", quote := "means international standard recording code" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "j", some 9⟩, rules := [{ kind := .definition, who := "ISWC", what := "international standard musical work code", quote := "means international standard musical work code" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "k", some 10⟩, rules := [{ kind := .definition, who := "matched historical royalties", what := "historical unmatched royalties attributable to musical work matched post-transfer", quote := "historical unmatched royalties attributable to a musical" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "l", some 11⟩, rules := [{ kind := .definition, who := "payee snapshot", what := "royalty payee information in collective records used for monthly distribution", quote := "royalty payee information in the mechanical licensing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "m", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "m/1", some 13⟩, rules := [{ kind := .definition, who := "pre-termination copyright owner", what := "copyright owner immediately prior to effective date of termination", refs := [⟨UsLaw.Usc.T17.«s203», "", none⟩, ⟨UsLaw.Usc.T17.«s304», "", none⟩], quote := "owner of the relevant copyright immediately prior" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "m/2", some 14⟩, rules := [{ kind := .definition, who := "pre-termination copyright owner", what := "copyright owner immediately prior to purported effective termination date", refs := [⟨UsLaw.Usc.T17.«s203», "", none⟩, ⟨UsLaw.Usc.T17.«s304», "", none⟩], quote := "purported effective date of termination for a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "n", some 15⟩, rules := [{ kind := .definition, who := "producer", what := "primary person contracted to deliver finished sound recording", quote := "primary person(s) contracted by and accountable" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "o", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "o/1", some 17⟩, rules := [{ kind := .definition, who := "terminating party", what := "party entitled and seeking to terminate grant under statutory provisions", refs := [⟨UsLaw.Usc.T17.«s203», "", none⟩, ⟨UsLaw.Usc.T17.«s304», "", none⟩], quote := "entitled under 17 U.S.C. 203 or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "o/2", some 18⟩, rules := [{ kind := .definition, who := "terminating party", what := "party who has effectuated termination of grant under statute", refs := [⟨UsLaw.Usc.T17.«s203», "", none⟩, ⟨UsLaw.Usc.T17.«s304», "", none⟩], quote := "party who has effectuated termination of a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "o/3", some 19⟩, rules := [{ kind := .definition, who := "terminating party", what := "party to whom rights reverted or expect to revert", refs := [⟨UsLaw.Usc.T17.«s203», "", none⟩, ⟨UsLaw.Usc.T17.«s304», "", none⟩], quote := "party to whom rights have reverted or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "o/4", some 20⟩, rules := [{ kind := .definition, who := "terminating party", what := "successor in interest to party identified in (o)(1)–(3)", refs := [⟨UsLaw.Cfr.T37.«s210.22», "o/1", some 17⟩, ⟨UsLaw.Cfr.T37.«s210.22», "o/2", some 18⟩, ⟨UsLaw.Cfr.T37.«s210.22», "o/3", some 19⟩], quote := "successor in interest to a party identified" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.22», "p", some 21⟩, rules := [{ kind := .definition, who := "UPC", what := "universal product code", quote := "means universal product code" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s210_23 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.23», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.23», "a", some 0⟩, rules := [{ kind := .establishment, who := "Mechanical Licensing Collective", what := "designated as the mechanical licensing collective", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/B", some 85⟩], quote := "designated as the mechanical licensing collective" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.23», "b", some 1⟩, rules := [{ kind := .establishment, who := "Digital Licensee Coordinator, Inc.", what := "designated as the digital licensee coordinator", refs := [⟨UsLaw.Usc.T17.«s115», "d/5/B", some 297⟩], quote := "designated as the digital licensee coordinator" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s382.1», "", none⟩, rules := [{ kind := .definition, who := "Collective", what := "collection and distribution organization designated by Copyright Royalty Judges", quote := "Collective means the collection and distribution" },
+        { kind := .definition, who := "Copyright Owners", what := "sound recording copyright owners and rights owners under 17 U.S.C. 1401(l)(2)", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "", none⟩, ⟨UsLaw.Usc.T17.«s1401», "l/2", some 118⟩], quote := "Copyright Owners means sound recording copyright" },
+        { kind := .definition, who := "Digital Audio Transmission", what := "same meaning as in 17 U.S.C. 114(j)(5)", refs := [⟨UsLaw.Usc.T17.«s114», "j/5", some 150⟩], quote := "Digital Audio Transmission has the same meaning" },
+        { kind := .definition, who := "Eligible Transmission", what := "Digital Audio Transmission made by Licensee subject to licensing and royalties", refs := [⟨UsLaw.Usc.T17.«s114», "d/2", some 21⟩], quote := "Eligible Transmission means a Digital Audio Transmission" },
+        { kind := .definition, who := "Ephemeral Recording", what := "same meaning as in 17 U.S.C. 112", refs := [⟨UsLaw.Usc.T17.«s112», "", none⟩], quote := "Ephemeral Recording has the same meaning" },
+        { kind := .definition, who := "GAAP", what := "generally accepted accounting principles in effect on payment due date", quote := "GAAP means generally accepted accounting principles" },
+        { kind := .definition, who := "Licensee", what := "provider of SDARS or PSS licensed under sections 114 and 112(e)", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "", none⟩], quote := "Licensee means the provider of an Satellite" },
+        { kind := .definition, who := "Payor", what := "entity required to make royalty payments or distribute collected royalty fees", refs := [⟨UsLaw.Cfr.T37.«s382.1», "1", some 0⟩, ⟨UsLaw.Cfr.T37.«s382.1», "2", some 1⟩], quote := "Payor means the entity required to make" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.1», "1", some 0⟩, rules := [{ kind := .effect, who := "Licensee", what := "is Payor in relation to Collective", quote := "A Licensee, in relation to the Collective" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.1», "2", some 1⟩, rules := [{ kind := .effect, who := "Collective", what := "is Payor in relation to Copyright Owner or Performer", quote := "The Collective in relation to a Copyright" },
+        { kind := .definition, who := "Performers", what := "independent administrators and parties identified in 17 U.S.C. 114(g)(2)(B)-(D)", refs := [⟨UsLaw.Usc.T17.«s114», "g/2/B", some 108⟩, ⟨UsLaw.Usc.T17.«s114», "g/2/C", some 109⟩, ⟨UsLaw.Usc.T17.«s114», "g/2/D", some 110⟩], quote := "Performers means the independent administrators identified" },
+        { kind := .definition, who := "Preexisting Subscription Service (PSS)", what := "same as 17 U.S.C. 114(j)(11), excluding internet offerings available outside residence", refs := [⟨UsLaw.Usc.T17.«s114», "j/11", some 156⟩], quote := "Preexisting Subscription Service (PSS) has the same" },
+        { kind := .definition, who := "Qualified Auditor", what := "Certified Public Accountant independent under AICPA Code of Professional Conduct", quote := "Qualified Auditor means a Certified Public Accountant" },
+        { kind := .definition, who := "Satellite Digital Audio Radio Service (SDARS)", what := "preexisting satellite digital audio radio services in 17 U.S.C. 114(j)(10)", refs := [⟨UsLaw.Usc.T17.«s114», "j/10", some 155⟩], quote := "Satellite Digital Audio Radio Service (SDARS) means" },
+        { kind := .definition, who := "Transmission", what := "same meaning as in 17 U.S.C. 114(j)(15)", refs := [⟨UsLaw.Usc.T17.«s114», "j/15", some 164⟩], quote := "Transmission has the same meaning as in" },
+        { kind := .definition, who := "Verifying Entity", what := "party requesting audit and giving notice of intent to audit", quote := "Verifying Entity means the party requesting" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s210_24 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.24»,
+noncomputable def c_s382_10 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s382.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "a", some 0⟩, rules := [{ kind := .purpose, who := "Copyright Office", what := "prescribe rules for digital music providers submitting notices of license", refs := [⟨UsLaw.Usc.T17.«s115», "d/2/A", some 70⟩], quote := "prescribes rules under which a digital music" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b", some 1⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "prepare notice per collective formatting instructions with required information", quote := "prepared in accordance with any reasonable formatting" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "include full legal name and brand names in notice", quote := "full legal name of the digital music" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "include full business address in notice", quote := "full address, including a specific number and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "include telephone number and email address for blanket license manager", quote := "telephone number and email address for the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "include online locations where services are or will be available", quote := "website(s), software application(s), or other online" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "describe eligibility and manner of engaging in covered activity", quote := "description sufficient to reasonably establish the digital" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/i/A", some 8⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "state good-faith belief of satisfying blanket license eligibility requirements", refs := [⟨UsLaw.Usc.T17.«s115», "e/8", some 439⟩], quote := "Satisfies all requirements to be eligible for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/i/B", some 9⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "state ability to comply with blanket license responsibilities before initial use", quote := "able to comply with all payments, terms" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/ii", some 10⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "state good-faith intention to engage in activity in reasonable time", quote := "good-faith intention to do so within" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/iii", some 11⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "provide general description of services and phonorecord uses", quote := "general description of the digital music provider's" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/iv", some 12⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "identify digital phonorecord delivery configurations used or sought", quote := "Identification of each of the following digital" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/iv/A", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/iv/B", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/iv/C", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/iv/D", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/iv/E", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/v", some 18⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "identify service types offered or sought", quote := "Identification of each of the following service" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/v/A", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/v/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/v/C", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/v/D", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/v/E", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/v/F", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/5/vi", some 25⟩, rules := [{ kind := .permission, who := "digital music provider", what := "provide any other information", quote := "Any other information the digital music provider" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/6", some 26⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "provide date or expected date of initial musical works use", quote := "date, or expected date, of initial" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/7", some 27⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "identify any amendment and submission date of amended notice", refs := [⟨UsLaw.Cfr.T37.«s210.24», "f", some 39⟩], quote := "Identification of any amendment made pursuant to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/8", some 28⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "describe concurrent voluntary licenses under statutory collective obligations", exc := ["authority to make permanent downloads from sound licensors"], refs := [⟨UsLaw.Usc.T17.«s115», "d/3/G/i/I/bb", some 202⟩], quote := "description of any applicable voluntary license the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/8/i", some 29⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "identify provider services covered by voluntary license", quote := "identification of each of the digital music" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/8/ii", some 30⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "provide start and end dates of voluntary license", quote := "start and end dates" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/8/iii", some 31⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "identify copyright owner and appropriate contact information", quote := "musical work copyright owner, identified by name" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/8/iv", some 32⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "provide satisfactory identification of applicable catalog exclusions", quote := "satisfactory identification of any applicable catalog exclusions" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/8/v", some 33⟩, rules := [{ kind := .permission, who := "digital music provider", what := "provide list of covered musical works in lieu of exclusions", refs := [⟨UsLaw.Cfr.T37.«s210.24», "b/8/iv", some 32⟩], quote := "option, and in lieu of providing the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/8/vi", some 34⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "provide unique identifier for voluntary license", quote := "unique identifier for each such license" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "b/9", some 35⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "describe authority obtained from sound recording licensors for permanent downloads", quote := "description of the extent to which the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "c", some 36⟩, rules := [{ kind := .procedure, who := "digital music provider officer", what := "sign notice of license and certify authority, truth, and completeness", quote := "signed by an appropriate duly authorized officer" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "d", some 37⟩, rules := [{ kind := .procedure, who := "digital music provider", what := "submit notice of license to collective to obtain blanket license", exc := ["provided by 17 U.S.C. 115(d)(9)(A)"], refs := [⟨UsLaw.Usc.T17.«s115», "d/9/A", some 375⟩], quote := "submit a notice of license to the" },
-        { kind := .prohibition, who := "mechanical licensing collective", what := "charge fee for submitting notices of license", quote := "No fee may be charged for submitting" },
-        { kind := .duty, who := "mechanical licensing collective", what := "provide prompt response confirming receipt and date", when := "upon submission of notice", quote := "provided with a prompt response from the" },
-        { kind := .duty, who := "mechanical licensing collective", what := "send notice rejection to street address and email address", quote := "send any rejection of a notice of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "e", some 38⟩, rules := [{ kind := .effect, who := "notice errors", what := "deemed harmless if not materially affecting statutory purposes", when := "made in good faith without intent to deceive", refs := [⟨UsLaw.Usc.T17.«s115», "d", some 56⟩], quote := "deemed harmless, and shall not render the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "f", some 39⟩, rules := [{ kind := .permission, who := "digital music provider", what := "submit amended notice of license to cure deficiency", refs := [⟨UsLaw.Usc.T17.«s115», "d/2/A", some 70⟩], quote := "submit an amended notice of license to" },
-        { kind := .duty, who := "digital music provider", what := "submit new notice of license", when := "within 45 calendar days after information changes", refs := [⟨UsLaw.Cfr.T37.«s210.24», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s210.24», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s210.24», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s210.24», "b/4", some 5⟩, ⟨UsLaw.Cfr.T37.«s210.24», "b/5", some 6⟩, ⟨UsLaw.Cfr.T37.«s210.24», "b/6", some 26⟩], quote := "submit a new notice of license within" },
-        { kind := .duty, who := "mechanical licensing collective", what := "retain copies of prior notices of license submitted", quote := "retain copies of all prior notices of" },
-        { kind := .duty, who := "digital music provider", what := "deliver updated voluntary license info in lieu of amended notice", when := "promptly after paragraph (b)(8) information changes", refs := [⟨UsLaw.Cfr.T37.«s210.24», "b/8", some 28⟩], quote := "promptly deliver updated information to the mechanical" },
-        { kind := .exemption, who := "mechanical licensing collective", what := "relieved of voluntary license obligations if update not timely received", exc := ["otherwise provided by paragraph (b)(8)"], refs := [⟨UsLaw.Cfr.T37.«s210.24», "b/8", some 28⟩], quote := "not be required to undertake any obligations" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "g", some 40⟩, rules := [{ kind := .duty, who := "digital music provider", what := "submit notice to collective to continue automatic blanket license", when := "within 45 days after license availability date", refs := [⟨UsLaw.Usc.T17.«s115», "d/9/A", some 375⟩, ⟨UsLaw.Cfr.T37.«s210.24», "b/8", some 28⟩], quote := "notice of license must be submitted to" },
-        { kind := .duty, who := "mechanical licensing collective", what := "begin accepting notices at least 30 days before license date", quote := "begin accepting such notices at least 30" },
-        { kind := .effect, who := "blanket license", what := "effective as of license availability date", refs := [⟨UsLaw.Usc.T17.«s115», "d/9/A", some 375⟩], quote := "effective as of the license availability date" },
-        { kind := .effect, who := "noncompliance with (g)", what := "does not affect blanket license except potential default and termination", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/E", some 279⟩], quote := "shall not affect an applicable digital music" },
-        { kind := .prohibition, who := "mechanical licensing collective", what := "act under 115(d)(4)(E) before conclusion of review proceedings", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/E", some 279⟩, ⟨UsLaw.Usc.T17.«s115», "d/2/A/iv", some 76⟩, ⟨UsLaw.Usc.T17.«s115», "d/2/A/v", some 77⟩], quote := "not take any action pursuant to 17" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h", some 41⟩, rules := [{ kind := .permission, who := "mechanical licensing collective", what := "seek additional voluntary information not required by section", quote := "seeking additional information from a digital music" },
-        { kind := .prohibition, who := "mechanical licensing collective", what := "represent that additional voluntary information is required", quote := "not represent that such information is required" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h/i", some 42⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "maintain current free searchable public online list of blanket licenses", quote := "maintain a current, free, and publicly" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h/i/1", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h/i/2", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h/i/3", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h/i/4", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h/i/5", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h/i/6", some 48⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
+      { loc := ⟨UsLaw.Cfr.T37.«s382.10», "a", some 0⟩, rules := [{ kind := .duty, who := "Licensees", what := "pay royalty fees of 7.5% Gross Revenues", when := "January 1, 2018 through December 31, 2027", amt := "7.5%", quote := "Licensees must pay royalty fees for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.10», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Ephemeral Recordings fee", what := "constitutes 5% of total fee payable", amt := "5%", refs := [⟨UsLaw.Cfr.T37.«s382.10», "a", some 0⟩], quote := "fee for all Ephemeral Recordings is" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.10», "b/2", some 3⟩, rules := [{ kind := .effect, who := "minimum fee", what := "is $5,000 per year", amt := "$5,000/year", quote := "minimum fee is $5,000 per" }] }],
+    worded := [some 0, some 2, some 3] }
 
-noncomputable def c_s210_25 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.25»,
+noncomputable def c_s382_11 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s382.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "a", some 0⟩, rules := [{ kind := .purpose, who := "significant nonblanket licensee", what := "rules for completing and submitting notice of nonblanket activity", refs := [⟨UsLaw.Usc.T17.«s115», "d/6/A", some 316⟩], quote := "This section prescribes rules under which" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b", some 1⟩, rules := [{ kind := .procedure, who := "significant nonblanket licensee", what := "prepare notice per collective formatting instructions and include required information", quote := "A notice of nonblanket activity shall" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/1", some 2⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "include full legal name and applicable trade or brand names", quote := "The full legal name of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/2", some 3⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "include full address of place of business", exc := ["PO box only usable address in location"], quote := "The full address, including a specific" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/3", some 4⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "include telephone number and email address for responsible individual", quote := "A telephone number and email address" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/4", some 5⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "include online locations where applicable services are or will be available", quote := "Any website(s), software application(s), or other" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/i", some 7⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "state good-faith belief it satisfies statutory qualification requirements", refs := [⟨UsLaw.Usc.T17.«s115», "e/31", some 465⟩], quote := "A statement that the significant nonblanket" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/ii", some 8⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "state good-faith intention to engage in expected activities timely", quote := "A statement that where the significant" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/iii", some 9⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "provide general description of services and phonorecord uses", quote := "A general description of the significant" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/iv/A", some 11⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "identify permanent downloads configuration if applicable", quote := "Permanent downloads." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/iv/B", some 12⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "identify limited downloads configuration if applicable", quote := "Limited downloads." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/iv/C", some 13⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "identify interactive streams configuration if applicable", quote := "Interactive streams." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/iv/D", some 14⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "identify noninteractive streams configuration if applicable", quote := "Noninteractive streams." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/iv/E", some 15⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "identify other configurations with brief description", quote := "Other configurations, accompanied by a brief" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/v", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/v/A", some 17⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "identify subscription service type if applicable", quote := "Subscriptions." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/v/B", some 18⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "identify bundle service type if applicable", quote := "Bundles." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/v/C", some 19⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "identify locker service type if applicable", quote := "Lockers." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/v/D", some 20⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "identify discounted pricing plans service type if applicable", quote := "Services available through discounted pricing plans," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/v/E", some 21⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "identify free-to-the-user service type if applicable", quote := "Free-to-the-user services." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/v/F", some 22⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "identify other applicable service types with brief description", quote := "Other applicable services, accompanied by a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/5/vi", some 23⟩, rules := [{ kind := .permission, who := "significant nonblanket licensee", what := "provide any other information it wishes", quote := "Any other information the significant nonblanket" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/6", some 24⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "acknowledge download licensing authority and maintain recordings or exclusion lists", quote := "Acknowledgement of whether the significant nonblanket" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/7", some 25⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "include date of initial use of musical works", quote := "The date of initial use of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "b/8", some 26⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "identify any amendment and submission date of amended notice", refs := [⟨UsLaw.Cfr.T37.«s210.25», "f", some 30⟩], quote := "Identification of any amendment made pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "c", some 27⟩, rules := [{ kind := .procedure, who := "significant nonblanket licensee", what := "sign notice by authorized officer with specified certifications", quote := "The notice of nonblanket activity shall" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "d", some 28⟩, rules := [{ kind := .procedure, who := "significant nonblanket licensee", what := "submit notice in collective-determined manner without fee", quote := "Notices of nonblanket activity shall be" },
-        { kind := .duty, who := "mechanical licensing collective", what := "provide prompt response confirming receipt and date", quote := "a significant nonblanket licensee shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "e", some 29⟩, rules := [{ kind := .effect, who := "mechanical licensing collective", what := "treat good-faith immaterial submission or content errors as harmless", cond := ["error made in good faith", "no intent to deceive or mislead"], refs := [⟨UsLaw.Usc.T17.«s115», "d", some 56⟩, ⟨UsLaw.Usc.T17.«s115», "d/6/C", some 323⟩], quote := "Errors in the submission or content" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "f", some 30⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "submit amended notice with next usage report when information changes", refs := [⟨UsLaw.Cfr.T37.«s210.25», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s210.25», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s210.25», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s210.25», "b/4", some 5⟩, ⟨UsLaw.Cfr.T37.«s210.25», "b/5", some 6⟩, ⟨UsLaw.Cfr.T37.«s210.25», "b/6", some 24⟩, ⟨UsLaw.Cfr.T37.«s210.25», "b/7", some 25⟩], quote := "A significant nonblanket licensee must submit" },
-        { kind := .duty, who := "mechanical licensing collective", what := "retain copies of all prior notices of nonblanket activity", quote := "The mechanical licensing collective shall retain" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "g", some 31⟩, rules := [{ kind := .effect, who := "digital music provider", what := "deemed not to have operated under statutory blanket license", cond := ["qualifies as nonblanket licensee", "submits notice within 45 days"], refs := [⟨UsLaw.Usc.T17.«s115», "d/9/A", some 375⟩, ⟨UsLaw.Usc.T17.«s115», "d/6/A/i", some 317⟩, ⟨UsLaw.Usc.T17.«s115», "d/2/A", some 70⟩], quote := "such licensee shall not be considered" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "h", some 32⟩, rules := [{ kind := .permission, who := "mechanical licensing collective", what := "seek additional unrequired information from licensee", quote := "Nothing in this section shall be" },
-        { kind := .prohibition, who := "mechanical licensing collective", what := "represent that additional voluntary information is required", quote := "collective may not represent that such" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "h/i", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "h/i/1", some 34⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include all notice information in public online list", quote := "All information contained in each notice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "h/i/2", some 35⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include contact information for all significant nonblanket licensees", quote := "Contact information for all significant nonblanket" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "h/i/3", some 36⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include date of receipt in public online list", quote := "The date of receipt of each" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "h/i/4", some 37⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "indicate amended status and relationship to other notices", quote := "For any amended notice, a clear" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s210_26 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.26», "a", some 0⟩, rules := [{ kind := .purpose, who := "digital music provider", what := "rules for efforts to collect and provide matching information", quote := "This section prescribes rules under which" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.26», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "digital music provider", what := "make periodic efforts to obtain recording and work information", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩, ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/E", some 34⟩, ⟨UsLaw.Cfr.T37.«s210.27», "e/1/ii", some 48⟩], quote := "a digital music provider operating under" },
-        { kind := .duty, who := "digital music provider", what := "keep mechanical licensing collective reasonably informed of efforts", quote := "The digital music provider shall keep" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.26», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "digital music provider", what := "deliver obtained information and updates to collective in usage reports", refs := [⟨UsLaw.Cfr.T37.«s210.26», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T37.«s210.27», "e", some 27⟩], quote := "Any information required by paragraph (b)(1)(i)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.26», "b/2/i", some 6⟩, rules := [{ kind := .permission, who := "digital music provider", what := "satisfy obligations via collective arrangement with authoritative source", cond := ["source reports coverage gaps", "provider lacks notice of gap"], refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩, ⟨UsLaw.Cfr.T37.«s210.26», "b/1/i", some 3⟩, ⟨UsLaw.Usc.T17.«s112», "", none⟩, ⟨UsLaw.Usc.T17.«s114», "", none⟩], quote := "a digital music provider may satisfy" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.26», "b/2/i/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.26», "b/2/i/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.26», "b/2/ii", some 9⟩, rules := [{ kind := .effect, who := "digital music provider", what := "arrangement with authoritative source does not excuse reporting duties", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩, ⟨UsLaw.Cfr.T37.«s210.26», "b/2/i", some 6⟩, ⟨UsLaw.Cfr.T37.«s210.27», "e", some 27⟩], quote := "Satisfying the requirements of 17 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.26», "b/3", some 10⟩, rules := [{ kind := .other, who := "digital music provider", what := "paragraph b requirements do not prejudice court liability determinations", refs := [⟨UsLaw.Cfr.T37.«s210.26», "b", some 1⟩, ⟨UsLaw.Usc.T17.«s115», "d/10", some 381⟩], quote := "The requirements of paragraph (b) of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.26», "c/1", some 12⟩, rules := [{ kind := .duty, who := "musical work copyright owner", what := "engage in commercially reasonable efforts to deliver recording names", cond := ["aware information missing", "copyright owner has missing information"], refs := [⟨UsLaw.Usc.T17.«s115», "d/3/E/iv", some 187⟩], quote := "each musical work copyright owner with" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.26», "c/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.26», "c/2/i", some 14⟩, rules := [{ kind := .definition, who := "information regarding the names of the sound recordings", what := "includes sound recording name and alternative or parenthetical titles", refs := [⟨UsLaw.Cfr.T37.«s210.26», "c/1", some 12⟩], quote := "Sound recording name(s), including any alternative" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.26», "c/2/ii", some 15⟩, rules := [{ kind := .definition, who := "information regarding the names of the sound recordings", what := "includes featured artist or artists", refs := [⟨UsLaw.Cfr.T37.«s210.26», "c/1", some 12⟩], quote := "Featured artist(s); and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.26», "c/2/iii", some 16⟩, rules := [{ kind := .definition, who := "information regarding the names of the sound recordings", what := "includes ISRC", refs := [⟨UsLaw.Cfr.T37.«s210.26», "c/1", some 12⟩], quote := "ISRC(s)." }] }],
-    worded := [some 0, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s210_27 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "a", some 0⟩, rules := [{ kind := .purpose, who := "blanket licensee", what := "prescribe rules for usage reports and royalty payments under blanket license", refs := [⟨UsLaw.Usc.T17.«s115», "d", some 56⟩], quote := "This section prescribes rules for the" },
-        { kind := .duty, who := "blanket licensee", what := "report and pay royalties monthly to mechanical licensing collective", refs := [⟨UsLaw.Usc.T17.«s115», "c/2/I", some 54⟩, ⟨UsLaw.Usc.T17.«s115», "d/4/A", some 252⟩], quote := "shall report and pay royalties to" },
-        { kind := .duty, who := "blanket licensee", what := "report to mechanical licensing collective on an annual basis", refs := [⟨UsLaw.Usc.T17.«s115», "c/2/I", some 54⟩], quote := "shall also report to the mechanical" },
-        { kind := .permission, who := "blanket licensee", what := "make adjustments to reports of usage and royalty payments", quote := "may make adjustments to its reports" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "b/1", some 2⟩, rules := [{ kind := .definition, who := "report of usage", what := "all usage reports required under blanket license, including adjustments", refs := [⟨UsLaw.Usc.T17.«s115», "d/6/A/ii", some 318⟩, ⟨UsLaw.Cfr.T37.«s210.28», "", none⟩], quote := "report of usage, unless otherwise specified," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "b/2", some 3⟩, rules := [{ kind := .definition, who := "monthly report of usage", what := "report of usage accompanying monthly royalty payments under blanket license", refs := [⟨UsLaw.Usc.T17.«s115», "c/2/I", some 54⟩, ⟨UsLaw.Usc.T17.«s115», "d/4/A", some 252⟩], quote := "monthly report of usage is a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "b/3", some 4⟩, rules := [{ kind := .definition, who := "annual report of usage", what := "statement of account required annually under blanket license", refs := [⟨UsLaw.Usc.T17.«s115», "c/2/I", some 54⟩], quote := "annual report of usage is a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "b/4", some 5⟩, rules := [{ kind := .definition, who := "report of adjustment", what := "report adjusting previously delivered monthly or annual usage reports", quote := "report of adjustment is a report" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "c", some 6⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "identify monthly report clearly and include required information", quote := "shall be clearly and prominently identified" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "c/1", some 7⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "state month and year covered by monthly report", quote := "The period (month and year) covered" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "c/2", some 8⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "state legal name, service brand names, and DDEX identifier", quote := "The full legal name of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "c/3", some 9⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "state full physical address of place of business", exc := ["PO box is only usable address"], quote := "The full address, including a specific" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "c/4/i", some 11⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "state royalty payment and accounting information for each sound recording", quote := "The royalty payment and accounting information" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "c/4/ii", some 12⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "state sound recording and musical work information for each recording", quote := "The sound recording and musical work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "c/5/i", some 14⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report voluntary license information required under § 210.24(b)(8)", exc := ["provided separately", "download or voluntary license authority"], refs := [⟨UsLaw.Cfr.T37.«s210.24», "b/8", some 28⟩], quote := "For any voluntary license in effect" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "c/5/ii", some 15⟩, rules := [{ kind := .duty, who := "digital music provider", what := "list sound recordings or catalog exclusions for individual download licenses", exc := ["provided separately with date stated in report"], quote := "For any authority obtained by a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "c/6", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "c/6/i", some 17⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report total royalty payable computed under section and part 385", cond := ["invoice not received prior to delivery"], quote := "The total royalty payable by the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "c/6/ii", some 18⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report amount of late fees included in payment", cond := ["invoice not received prior to delivery"], quote := "The amount of late fees, if" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "d", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "d/1/i", some 21⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "provide step-by-step accounting of royalty calculations", cond := ["invoice not received prior to delivery"], quote := "a detailed and step-by-step accounting" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "d/1/ii", some 22⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "provide information necessary for collective to compute royalties", cond := ["invoice will be received prior delivery"], quote := "all information necessary for the mechanical" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "d/2/i", some 24⟩, rules := [{ kind := .permission, who := "blanket licensee", what := "use reasonable GAAP estimation for input outside its control", quote := "a reasonable estimation of such input," },
-        { kind := .duty, who := "blanket licensee", what := "adjust royalty payments based on estimates after final determination", quote := "Royalty payments based on such estimates" },
-        { kind := .procedure, who := "blanket licensee", what := "identify estimated input and explain basis for estimate", quote := "should identify each input that has" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "d/2/ii", some 25⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "compute royalties using reasonable GAAP estimation of non-blanket deduction", cond := ["invoice not received prior to delivery"], quote := "blanket licensee shall compute the royalties" },
-        { kind := .duty, who := "blanket licensee", what := "adjust payments within 5 days after collective confirms deduction", when := "within 5 calendar days", quote := "Royalty payments based on such estimates" },
-        { kind := .prohibition, who := "blanket licensee", what := "estimate or deduct non-blanket amount in delivered information", cond := ["invoice will be received prior delivery"], quote := "shall not provide an estimate of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "d/3", some 26⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "provide information and calculations in good faith on best knowledge", refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "All information and calculations provided pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/A", some 30⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report sound recording names and parenthetical titles", quote := "Sound recording name(s), including all" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/B", some 31⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report featured artists for sound recording", quote := "Featured artist(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/C", some 32⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report unique identifiers and listening instructions for sound recording", quote := "Unique identifier(s) assigned by the blanket" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/D", some 33⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report actual playing time measured from sound recording file", quote := "Actual playing time measured from the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/E", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/E/1", some 35⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report sound recording copyright owners if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "Sound recording copyright owner(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/E/2", some 36⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report producers of sound recording if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "Producer(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/E/3", some 37⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report ISRCs for sound recording if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "ISRC(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/E/4", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/E/4/i", some 39⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report catalog numbers associated with sound recording if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "Catalog number(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/E/4/ii", some 40⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report UPCs associated with sound recording if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "UPC(s); and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/E/4/iii", some 41⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report unique identifiers assigned by distributor if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "Unique identifier(s) assigned by any" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/E/5", some 42⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report versions of sound recording if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "Version(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/E/6", some 43⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report release dates of sound recording if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "Release date(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/E/7", some 44⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report album titles of sound recording if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "Album title(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/E/8", some 45⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report label names for sound recording if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "Label name(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/E/9", some 46⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report distributors of sound recording if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "Distributor(s); and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/i/E/10", some 47⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report other common industry matching information if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "Other information commonly used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/ii", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/ii/A", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/ii/A/1", some 50⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report songwriters of musical work if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "Songwriter(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/ii/A/2", some 51⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report publishers with applicable US rights if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "Publisher(s) with applicable U.S. rights;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/ii/A/3", some 52⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report musical work copyright owners if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "Musical work copyright owner(s);" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/ii/A/4", some 53⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report ISNIs and IPIs for songwriters and owners if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "ISNI(s) and IPI(s) for each" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/ii/A/5", some 54⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report ownership shares of musical work copyright owners if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "Respective ownership shares of each such" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/ii/B", some 55⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report ISWCs for musical work embodied if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "ISWC(s) for the musical work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/ii/C", some 56⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report musical work names and alternative titles if acquired", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩], quote := "Musical work name(s) for the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/1/iii", some 57⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report whether licensee or affiliate owns copyright in musical work", quote := "Whether the blanket licensee, or any" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/2", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/2/i", some 59⟩, rules := [{ kind := .permission, who := "blanket licensee", what := "report licensor-provided or modified version of modified information", exc := ["unperiodically modified category", "identifiers", "release dates"], quote := "It shall be sufficient for the" },
-        { kind := .prohibition, who := "blanket licensee", what := "report modified version of sound recording name, artist, or album", when := "on and after September 17, 2021", quote := "additionally shall not be sufficient for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/2/ii", some 60⟩, rules := [{ kind := .permission, who := "blanket licensee", what := "report modified information upon certifying unavailability of licensor version", quote := "reporting the modified version of such" },
-        { kind := .procedure, who := "blanket licensee", what := "deliver certification prior to or contemporaneously with first report", quote := "The blanket licensee should deliver this" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/3", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/3/i", some 62⟩, rules := [{ kind := .prohibition, who := "blanket licensee", what := "materially diminish access to recordings via claiming portal", when := "on and after license availability date", quote := "may not impose conditions that materially" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/3/ii", some 63⟩, rules := [{ kind := .exemption, who := "blanket licensee", what := "report identifiers accompanied by instructions waived during transition period", when := "September 17, 2020 through September 17, 2021", quote := "requirement to report such unique identifiers" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/3/iii/A", some 65⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report to Copyright Office regarding user portal audio listening ability", when := "quarterly after December 16, 2020", quote := "shall report to the Copyright Office" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/3/iii/A/1", some 66⟩, rules := [{ kind := .duty, who := "mechanical licensing collective and digital licensee coordinator", what := "report implementation obstacles preventing audio access through portal", refs := [⟨UsLaw.Cfr.T37.«s210.27», "e/3/iii/A", some 65⟩, ⟨UsLaw.Cfr.T37.«s210.27», "e/3/ii", some 63⟩], quote := "Identify any implementation obstacles preventing the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/3/iii/A/2", some 67⟩, rules := [{ kind := .duty, who := "mechanical licensing collective and digital licensee coordinator", what := "report implementation strategy and progress for addressing obstacles", refs := [⟨UsLaw.Cfr.T37.«s210.27», "e/3/iii/A", some 65⟩], quote := "Identify an implementation strategy for addressing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/3/iii/A/3", some 68⟩, rules := [{ kind := .exemption, who := "blanket licensee", what := "reporting unique identifiers for portal access lifted during alternate agreement", quote := "requirement to report unique identifiers that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/3/iii/B", some 69⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "cooperate in good faith with coordinator on portal reports", quote := "shall cooperate in good faith to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/4", some 70⟩, rules := [{ kind := .permission, who := "blanket licensee", what := "report DDEX LabelName and PLine to satisfy copyright owner requirement", quote := "may be satisfied by reporting the" },
-        { kind := .procedure, who := "blanket licensee", what := "report all acquired information identifying relevant sound recording copyright owner", quote := "all such information should be reported." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/5", some 71⟩, rules := [{ kind := .exemption, who := "blanket licensee", what := "reporting certain sound recording and work information during transition period", exc := ["statutory list", "reported under license", "periodically reported"], when := "ending September 17, 2021", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/A/ii/I/aa", some 256⟩, ⟨UsLaw.Usc.T17.«s115», "d/4/A/ii/I/bb", some 257⟩], quote := "need not report information that would" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/5/i", some 72⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report information if expressly required by statutory list", when := "during transition period ending September 17, 2021", refs := [⟨UsLaw.Cfr.T37.«s210.27», "e/5", some 71⟩, ⟨UsLaw.Usc.T17.«s115», "d/4/A/ii/I/aa", some 256⟩, ⟨UsLaw.Usc.T17.«s115», "d/4/A/ii/I/bb", some 257⟩], quote := "It belongs to a category of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/5/ii", some 73⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report information if reported pursuant to voluntary or individual license", when := "during transition period ending September 17, 2021", refs := [⟨UsLaw.Cfr.T37.«s210.27», "e/5", some 71⟩], quote := "It belongs to a category of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "e/5/iii", some 74⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report information if periodically reported prior to license availability date", when := "during transition period ending September 17, 2021", refs := [⟨UsLaw.Cfr.T37.«s210.27», "e/5", some 71⟩], quote := "It belongs to a category of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "f", some 75⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "identify annual report clearly and include required statements", quote := "shall be clearly and prominently identified" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "f/1", some 76⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "state fiscal year covered by annual report", quote := "The fiscal year covered by the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "f/2", some 77⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "state legal name, service brands, and DDEX identifier", quote := "The full legal name of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "f/3", some 78⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "state full physical address of place of business", exc := ["PO box is only usable address"], quote := "The full address, including a specific" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "f/4", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "f/4/i", some 80⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report total royalty payable cumulative and monthly by activity", quote := "The total royalty payable by the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "f/4/ii", some 81⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report total sum paid to collective under blanket license", quote := "The total sum paid to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "f/4/iii", some 82⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report total adjustments made to monthly reports for annual period", quote := "The total adjustment(s) made by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "f/4/iv", some 83⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report total payable units for each sound recording used", quote := "The total number of payable units," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "f/4/v", some 84⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "f/4/v/A", some 85⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report total service provider revenue if applicable to royalty calculation", quote := "Total service provider revenue, as may" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "f/4/v/B", some 86⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report total costs of content if applicable to royalty calculation", quote := "Total costs of content, as may" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "f/4/v/C", some 87⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report total performance royalty deductions if applicable to royalty calculation", quote := "Total deductions of performance royalties, as" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "f/4/v/D", some 88⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report total subscribers if applicable to royalty calculation", quote := "Total subscribers, as may be defined" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "f/5", some 89⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "report late fees included in annual report payment", quote := "The amount of late fees, if" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/1", some 91⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "deliver monthly report and royalty payment within 45 days", when := "no later than 45 calendar days", quote := "must be delivered to the mechanical" },
-        { kind := .duty, who := "mechanical licensing collective", what := "deliver monthly invoice if report received within 15 days", when := "within 40 calendar days", refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "mechanical licensing collective shall deliver an" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/2", some 92⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/2/i", some 93⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "engage in efforts to identify musical works and copyright owners", quote := "shall engage in efforts to identify" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/2/ii/A", some 95⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "engage in efforts to confirm uses under voluntary or download licenses", quote := "shall engage in efforts to confirm" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/2/ii/B", some 96⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/2/ii/B/1", some 97⟩, rules := [{ kind := .effect, who := "derivative works exception", what := "inapplicable to individual download licenses and ownership thereunder", quote := "derivative works exception does not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/2/ii/B/2", some 98⟩, rules := [{ kind := .effect, who := "derivative works exception", what := "inapplicable to voluntary licenses unless directed by dispute resolution or notice", refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/1", some 3⟩], quote := "derivative works exception does not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/2/ii/B/2/i", some 99⟩, rules := [{ kind := .exemption, who := "mechanical licensing collective", what := "may construe copyright owner under derivative works exception upon dispute resolution", refs := [⟨UsLaw.Cfr.T37.«s210.27», "g/2/ii/B/2", some 98⟩], quote := "The resolution of a dispute regarding" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/2/ii/B/2/ii", some 100⟩, rules := [{ kind := .exemption, who := "mechanical licensing collective", what := "may construe copyright owner under derivative works exception upon notice", refs := [⟨UsLaw.Cfr.T37.«s210.27», "g/2/ii/B/2", some 98⟩, ⟨UsLaw.Cfr.T37.«s210.30», "c/1", some 3⟩], quote := "A notice submitted under § 210.30(c)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/2/iii", some 101⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "confirm proper blanket royalty payment when invoice not sent prior", quote := "mechanical licensing collective shall engage in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/2/iv", some 102⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "compute royalties payable when invoice is sent prior to payment", quote := "collective shall engage in efforts to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/2/v", some 103⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "deliver response file and invoice if requested by blanket licensee", when := "within 70 calendar days", refs := [⟨UsLaw.Cfr.T37.«s210.24», "b/8/vi", some 34⟩], quote := "mechanical licensing collective shall deliver a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/3", some 104⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "deliver annual report of usage by 20th of sixth month", when := "by 20th of sixth month", quote := "Each annual report of usage must" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/4", some 105⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/4/i", some 106⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "deliver monthly adjustment after monthly report and before annual report", quote := "must be delivered to the mechanical" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "g/4/ii", some 107⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "deliver annual adjustment within 6 months of triggering event", when := "within 6 months after occurrence", quote := "must be delivered to the mechanical" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "h/1", some 109⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "deliver usage reports in compatible machine-readable format set on website", quote := "Reports of usage shall be delivered" },
-        { kind := .duty, who := "mechanical licensing collective", what := "offer at least two formats, with one dedicated to smaller licensees", quote := "mechanical licensing collective must offer at" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "h/2", some 110⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "deliver royalties in manner determined by collective on website", quote := "Royalty payments shall be delivered to" },
-        { kind := .duty, who := "blanket licensee", what := "provide sufficient matching information if payment delivered separately from report", quote := "payment must include information reasonably sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "h/3", some 111⟩, rules := [{ kind := .power, who := "mechanical licensing collective", what := "modify format and delivery requirements after consulting advisory committee", quote := "mechanical licensing collective may modify the" },
-        { kind := .exemption, who := "blanket licensee", what := "compliance not required before grace period following notice of format change", when := "at least 30 days or year", quote := "shall not be required to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "h/4", some 112⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "establish process for voluntary advance deposits of funds by availability date", quote := "establish an appropriate process by which" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "h/5", some 113⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "deliver monthly report for each month with covered activity", quote := "separate monthly report of usage shall" },
-        { kind := .duty, who := "blanket licensee", what := "deliver annual report for fiscal year requiring at least one monthly report", quote := "An annual report of usage shall" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "h/6/i", some 115⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "act under specified rules when licensee prevented by collective issues", cond := ["licensee met contact, statement, and delivery deadlines"], refs := [⟨UsLaw.Cfr.T37.«s210.27», "h/6", some 114⟩], quote := "then the mechanical licensing collective shall" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "h/6/i/A", some 116⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "fully credit late fee if delivery failed due to collective IT issue", quote := "fully credit the blanket licensee for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "h/6/i/B", some 117⟩, rules := [{ kind := .prohibition, who := "mechanical licensing collective", what := "terminate blanket license based on late delivery due to collective IT issue", quote := "shall not use the untimely delivery" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "h/6/ii", some 118⟩, rules := [{ kind := .right, who := "blanket licensee", what := "receive fee credit and non-termination protections during IT dispute", quote := "receive the protections of paragraphs (h)(6)(i)(A)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "h/7", some 119⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "provide written receipt confirmation within 2 business days of receipt", when := "within 2 business days", quote := "mechanical licensing collective shall provide a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "h/7/i", some 120⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "accompany monthly report with signor name, signature, date, title, statement", quote := "Each monthly report of usage shall" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "i", some 121⟩, rules := [{ kind := .procedure, who := "blanket licensee", what := "certify monthly report of usage using Statement one", quote := "Statement one: I certify that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii", some 122⟩, rules := [{ kind := .procedure, who := "blanket licensee", what := "certify monthly report of usage using Statement two", quote := "Statement two: I certify that" },
-        { kind := .duty, who := "blanket licensee", what := "certify good-faith efforts to obtain sound recording information", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩, ⟨UsLaw.Cfr.T37.«s210.26», "", none⟩], quote := "A certification that the blanket licensee" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/i", some 123⟩, rules := [{ kind := .procedure, who := "blanket licensee", what := "provide signer's name with annual report of usage", quote := "The name of the person who" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/ii", some 124⟩, rules := [{ kind := .procedure, who := "blanket licensee", what := "sign annual report by authorized officer or partner", cond := ["blanket licensee is corporation or partnership"], quote := "A signature, which in the case" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/iii", some 125⟩, rules := [{ kind := .procedure, who := "blanket licensee", what := "provide date of signature on annual report", quote := "The date of signature." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/iv", some 126⟩, rules := [{ kind := .procedure, who := "blanket licensee", what := "provide title or position held by signer", cond := ["blanket licensee is corporation or partnership"], quote := "If the blanket licensee is a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/v", some 127⟩, rules := [{ kind := .procedure, who := "blanket licensee", what := "include statement of authorization to sign annual report", quote := "The following statement: I am duly" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/vi", some 128⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "certify good-faith efforts to obtain information for annual report", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/B", some 265⟩, ⟨UsLaw.Cfr.T37.«s210.26», "", none⟩], quote := "A certification that the blanket licensee" },
-        { kind := .duty, who := "certified public accountant", what := "certify annual report conforming with AICPA standards", exc := ["accountant determines volume makes certification impracticable"], refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/C", some 133⟩], quote := "the accountant shall certify that it" },
-        { kind := .permission, who := "certified public accountant", what := "certify management assertions instead of direct examination", cond := ["accountant determines volume renders direct certification impracticable"], refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/A", some 129⟩], quote := "the accountant may instead certify the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/A", some 129⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/A/1", some 130⟩, rules := [{ kind := .procedure, who := "certified public accountant", what := "certify examination of assertion regarding report conformity", refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/C", some 133⟩], quote := "That the accountant has conducted an" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/A/2", some 131⟩, rules := [{ kind := .procedure, who := "certified public accountant", what := "certify examination of assertion regarding internal controls", quote := "That the internal controls relevant to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/B", some 132⟩, rules := [{ kind := .procedure, who := "certified public accountant", what := "certify examination included testing supporting management assertions", refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/A", some 129⟩], quote := "That such examination included examining, either" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/C", some 133⟩, rules := [{ kind := .procedure, who := "certified public accountant", what := "render opinion on processes conforming with standards", refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/C", some 133⟩], quote := "That the accountant has rendered an" },
-        { kind := .permission, who := "certified public accountant", what := "rely on third-party CPA examination report", cond := ["reliance is disclosed in the certification"], refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/vi", some 128⟩, ⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/A", some 129⟩], quote := "rely on a report and opinion" },
-        { kind := .definition, who := "conforms with the standards of this paragraph (j)", what := "fairly presenting usage, royalties, and relevant statutory calculation data", refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "An annual report of usage conforms" },
-        { kind := .procedure, who := "certified public accountant", what := "sign certificate individually or in firm name", quote := "Each certificate shall be signed by" },
-        { kind := .exemption, who := "certified public accountant", what := "omit certificate number and jurisdiction", cond := ["signed in partnership or professional corporation name"], quote := "The certificate number and jurisdiction are" },
-        { kind := .permission, who := "blanket licensee", what := "deliver electronic facsimile of CPA certification", cond := ["annual report of usage delivered electronically"], quote := "the blanket licensee may deliver an" },
-        { kind := .duty, who := "blanket licensee", what := "retain original CPA certification and provide upon demand", refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/m/1", some 136⟩], quote := "The blanket licensee shall retain the" },
-        { kind := .permission, who := "blanket licensee", what := "adjust monthly or annual reports via report of adjustment", quote := "A blanket licensee may adjust one" },
-        { kind := .permission, who := "blanket licensee", what := "combine adjustment of monthly reports with annual report", quote := "A report of adjustment adjusting one" },
-        { kind := .duty, who := "blanket licensee", what := "satisfy paragraphs (f) and (k) requirements", cond := ["report of adjustment combined with annual report"], refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/C", some 133⟩], quote := "must satisfy the requirements of both" },
-        { kind := .procedure, who := "blanket licensee", what := "identify report of adjustment clearly and prominently", exc := ["combined with an annual report of usage"], quote := "clearly and prominently identified as a" },
-        { kind := .procedure, who := "blanket licensee", what := "identify combined report as an annual report", cond := ["combined with an annual report of usage"], quote := "identified in the same manner as" },
-        { kind := .procedure, who := "blanket licensee", what := "include statement of prior reports, changes, recordings, and reasons", refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/C", some 133⟩], quote := "A report of adjustment shall include" },
-        { kind := .duty, who := "blanket licensee", what := "pay underpayment difference contemporaneously with report or invoice", quote := "the blanket licensee shall pay the" },
-        { kind := .duty, who := "mechanical licensing collective", what := "deliver invoice contemporaneously with response file or reasonably timely", refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/C", some 133⟩], quote := "the mechanical licensing collective shall deliver" },
-        { kind := .procedure, who := "blanket licensee", what := "include information sufficient to match payment to report", cond := ["report and payment delivered separately"], quote := "the payment must include information reasonably" },
-        { kind := .duty, who := "mechanical licensing collective", what := "credit excess payment to account or issue refund", quote := "the mechanical licensing collective shall appropriately" },
-        { kind := .prohibition, who := "blanket licensee", what := "adjust annual report", exc := ["exceptional circumstances, estimated inputs, audits, or rate changes"], refs := [⟨UsLaw.Usc.T17.«s115», "d/4/D", some 269⟩], quote := "A report of adjustment adjusting an" },
-        { kind := .duty, who := "blanket licensee", what := "certify report of adjustment as monthly or annual report", refs := [⟨UsLaw.Cfr.T37.«s210.27», "i", some 121⟩, ⟨UsLaw.Cfr.T37.«s210.27», "ii", some 122⟩, ⟨UsLaw.Cfr.T37.«s210.27», "ii/vi", some 128⟩], quote := "A report of adjustment adjusting a" },
-        { kind := .duty, who := "mechanical licensing collective", what := "deliver response file within 45 or 60 days", cond := ["requested by blanket licensee"], when := "no later than 45 or 60 calendar days", quote := "the mechanical licensing collective shall deliver" },
-        { kind := .permission, who := "mechanical licensing collective", what := "utilize transition period exempt from delivery timeframes", when := "ending 30 days after notice", refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/C", some 133⟩], quote := "may make use of a transition" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/l", some 134⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "provide intelligible, legible, unambiguous statements without incorporation", scope := "reports of usage", quote := "requires intelligible, legible, and unambiguous" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/m/1", some 136⟩, rules := [{ kind := .duty, who := "blanket licensee", what := "retain records supporting report of usage for seven years", when := "period of at least seven years", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/D", some 269⟩], quote := "keep and retain in its possession" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/m/2", some 137⟩, rules := [{ kind := .right, who := "mechanical licensing collective", what := "access supporting records within 30 days of request", refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/m/1", some 136⟩], quote := "shall be entitled to reasonable access" },
-        { kind := .prohibition, who := "mechanical licensing collective", what := "request records more than once per quarter", quote := "entitled to make one request per" },
-        { kind := .effect, who := "total cost of content access", what := "limited to aggregated figure kept on books", quote := "shall be limited to accessing the" },
-        { kind := .prohibition, who := "mechanical licensing collective", what := "access audit records outside of an applicable audit", refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/m/1", some 136⟩], quote := "Neither the mechanical licensing collective nor" },
-        { kind := .duty, who := "blanket licensee", what := "include instructions on requesting access to records", scope := "each report of usage", quote := "Each report of usage must include" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/m/3", some 138⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/m/3/A", some 139⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/m/3/A/1", some 140⟩, rules := [{ kind := .procedure, who := "blanket licensee", what := "report server fixation date", cond := ["reasonably available"], quote := "The date on which the sound" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/m/3/A/2", some 141⟩, rules := [{ kind := .procedure, who := "blanket licensee", what := "report street date", cond := ["reasonably available"], quote := "The date on which the sound" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/m/3/B", some 142⟩, rules := [{ kind := .procedure, who := "blanket licensee", what := "report estimated first distribution date", cond := ["server fixation and street dates not available"], quote := "provides a reasonable estimate of the" },
-        { kind := .duty, who := "blanket licensee", what := "keep record of materially all sound recordings in database", when := "as of effective date of license", quote := "A record of materially all sound" },
-        { kind := .duty, who := "blanket licensee", what := "deliver sound recording date information at least annually", when := "at least annually", refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/m/3", some 138⟩, ⟨UsLaw.Cfr.T37.«s210.27», "ii/m/4/A", some 144⟩, ⟨UsLaw.Cfr.T37.«s210.27», "ii/m/4/B", some 145⟩], quote := "Each blanket licensee must deliver the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/m/4/A", some 144⟩, rules := [{ kind := .procedure, who := "blanket licensee", what := "include recording categories of information with date reporting", refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/m/3/B", some 142⟩], quote := "For each sound recording, the same" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/m/4/B", some 145⟩, rules := [{ kind := .procedure, who := "blanket licensee", what := "identify date type reported", quote := "an identification of which type of" },
-        { kind := .duty, who := "blanket licensee", what := "deliver historical sound recording database record to collective", when := "as soon as commercially reasonable", refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/m/3/B", some 142⟩, ⟨UsLaw.Cfr.T37.«s210.27», "ii/m/3/B", some 142⟩], quote := "deliver the information described in paragraph" },
-        { kind := .right, who := "mechanical licensing collective", what := "access retained sound recording records before delivery", cond := ["needed for distribution directions, instructions, or orders"], refs := [⟨UsLaw.Cfr.T37.«s210.27», "ii/m/3/B", some 142⟩, ⟨UsLaw.Cfr.T37.«s210.27», "ii/m/4/B", some 145⟩], quote := "shall be entitled to reasonable access" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.27», "ii/m/5", some 146⟩, rules := [{ kind := .effect, who := "sound recording reporting", what := "does not alter, limit, or affect termination rights", refs := [⟨UsLaw.Usc.T17.«s203», "", none⟩, ⟨UsLaw.Usc.T17.«s304», "", none⟩], quote := "Nothing in paragraph (m)(3) or" },
-        { kind := .effect, who := "sound recording reporting", what := "not determinative of license grant date for termination", refs := [⟨UsLaw.Usc.T17.«s203», "", none⟩, ⟨UsLaw.Usc.T17.«s304», "", none⟩], quote := "As determinative of the date of" },
-        { kind := .effect, who := "sound recording reporting", what := "does not affect scope of derivative works termination", refs := [⟨UsLaw.Usc.T17.«s203», "", none⟩, ⟨UsLaw.Usc.T17.«s304», "", none⟩], quote := "To affect in any way the" },
-        { kind := .permission, who := "blanket licensee", what := "agree in writing with collective to alter procedures", exc := ["materially prejudicing copyright owners owed royalties"], refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "may agree in writing to vary" },
-        { kind := .prohibition, who := "blanket licensee and collective", what := "alter certification requirements by agreement", refs := [⟨UsLaw.Cfr.T37.«s210.27», "i", some 121⟩, ⟨UsLaw.Cfr.T37.«s210.27», "ii", some 122⟩, ⟨UsLaw.Cfr.T37.«s210.27», "ii/i", some 123⟩, ⟨UsLaw.Cfr.T37.«s210.27», "ii/vi/C", some 133⟩], quote := "certification requirements of paragraphs (i) and" },
-        { kind := .prohibition, who := "mechanical licensing collective", what := "agree to alter substantive requirements", quote := "does not empower the mechanical licensing" },
-        { kind := .duty, who := "mechanical licensing collective", what := "maintain free online list of procedure variation agreements", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/M/ii", some 250⟩], quote := "maintain a current, free, and publicly" },
-        { kind := .duty, who := "mechanical licensing collective", what := "make procedure variation agreements available to requesting owner", scope := "portions altering procedures for owner's works", quote := "only those portions that vary or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 91, some 92, some 93, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 109, some 110, some 111, some 112, some 113, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 127, some 128, some 129, some 130, some 131, some 132, some 133, some 134, some 136, some 137, some 138, some 139, some 140, some 141, some 142, some 144, some 145, some 146] }
-
-noncomputable def c_s210_28 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "a", some 0⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report monthly to mechanical licensing collective", refs := [⟨UsLaw.Usc.T17.«s115», "d/6/A/ii", some 318⟩], quote := "shall report to the mechanical licensing collective" },
-        { kind := .permission, who := "significant nonblanket licensee", what := "make adjustments to reports of usage", quote := "may make adjustments to its reports" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "b/1", some 2⟩, rules := [{ kind := .definition, who := "report of usage", what := "all reports of usage delivered by significant nonblanket licensee", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/A", some 252⟩, ⟨UsLaw.Cfr.T37.«s210.27», "", none⟩], quote := "refers to all reports of usage" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "b/2", some 3⟩, rules := [{ kind := .definition, who := "monthly report of usage", what := "report of usage identified in 17 U.S.C. 115(d)(6)(A)(ii)", refs := [⟨UsLaw.Usc.T17.«s115», "d/6/A/ii", some 318⟩], quote := "is a report of usage identified" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "b/3", some 4⟩, rules := [{ kind := .definition, who := "report of adjustment", what := "report delivered adjusting previously delivered monthly reports of usage", quote := "is a report delivered by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "c", some 5⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "identify monthly report clearly and include required information", quote := "shall be clearly and prominently identified" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "c/1", some 6⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "state month and year covered by monthly report", quote := "The period (month and year) covered" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "c/2", some 7⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "state full legal name, service trade names, DDEX identifier", quote := "The full legal name of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "c/3", some 8⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "state full place of business address", exc := ["only address usable in location"], quote := "The full address, including a specific" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "c/4/i", some 10⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report royalty payment and accounting information", refs := [⟨UsLaw.Cfr.T37.«s210.28», "d", some 15⟩], quote := "The royalty payment and accounting information" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "c/4/ii", some 11⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report sound recording and musical work information", refs := [⟨UsLaw.Cfr.T37.«s210.28», "e", some 18⟩], quote := "The sound recording and musical work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "c/5/i", some 13⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report voluntary license information required under § 210.24(b)(8)", exc := ["provided separately", "individual download license authority"], refs := [⟨UsLaw.Cfr.T37.«s210.24», "b/8", some 28⟩], quote := "the information required under § 210.24(b)(8)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "c/5/ii", some 14⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "list sound recordings or exclusions for download authority", exc := ["provided separately to mechanical licensing collective"], quote := "a list of all sound recordings" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "d", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "d/1", some 16⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report mechanical royalties payable for applicable monthly period", quote := "The mechanical royalties payable by the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "d/2", some 17⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report number of payable units for each sound recording", quote := "The number of payable units" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/A", some 21⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report sound recording names and alternative titles", quote := "Sound recording name(s), including all" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/B", some 22⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report featured artists for sound recording", quote := "Featured artist(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/C", some 23⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report unique identifiers assigned by licensee", cond := ["assigned by licensee"], quote := "Unique identifier(s) assigned by the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/D", some 24⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report actual playing time from audio file", quote := "Actual playing time measured from" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/E", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/E/1", some 26⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report sound recording copyright owners", cond := ["acquired by licensee"], quote := "Sound recording copyright owner(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/E/2", some 27⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report sound recording producers", cond := ["acquired by licensee"], quote := "Producer(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/E/3", some 28⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report sound recording ISRCs", cond := ["acquired by licensee"], quote := "ISRC(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/E/4", some 29⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report other unique identifiers for sound recording or album", cond := ["acquired by licensee"], quote := "Any other unique identifier(s) for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/E/4/i", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/E/4/ii", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/E/4/iii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/E/5", some 33⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report sound recording versions", cond := ["acquired by licensee"], quote := "Version(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/E/6", some 34⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report sound recording release dates", cond := ["acquired by licensee"], quote := "Release date(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/E/7", some 35⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report sound recording album titles", cond := ["acquired by licensee"], quote := "Album title(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/E/8", some 36⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report sound recording label names", cond := ["acquired by licensee"], quote := "Label name(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/E/9", some 37⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report sound recording distributors", cond := ["acquired by licensee"], quote := "Distributor(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/E/10", some 38⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report other commonly used sound recording identification information", cond := ["acquired by licensee"], quote := "Other information commonly used in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/ii", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/ii/A", some 40⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report authorship and ownership info for musical work", cond := ["acquired in metadata from licensors"], quote := "Information concerning authorship and ownership" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/ii/A/1", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/ii/A/2", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/ii/A/3", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/ii/A/4", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/ii/A/5", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/ii/B", some 46⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report ISWCs for embodied musical work", cond := ["acquired in metadata from licensors"], quote := "ISWC(s) for the musical work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/ii/C", some 47⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report musical work names including alternative titles", cond := ["acquired in metadata from licensors"], quote := "Musical work name(s) for the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/1/iii", some 48⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "report whether licensee or affiliate owns musical work copyright", quote := "Whether the significant nonblanket licensee" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/2", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/2/i", some 50⟩, rules := [{ kind := .permission, who := "significant nonblanket licensee", what := "report either licensor-provided or modified version of information", exc := ["modified category not periodically modified", "unique identifier", "release date"], refs := [⟨UsLaw.Cfr.T37.«s210.28», "e/1", some 19⟩], quote := "It shall be sufficient for the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/2/ii", some 51⟩, rules := [{ kind := .permission, who := "significant nonblanket licensee", what := "report modified version if licensor version lost and certified", refs := [⟨UsLaw.Cfr.T37.«s210.28», "e/1", some 19⟩, ⟨UsLaw.Cfr.T37.«s210.28», "e/2/i", some 50⟩], quote := "reporting the modified version of such" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/3", some 52⟩, rules := [{ kind := .permission, who := "significant nonblanket licensee", what := "satisfy copyright owner reporting using DDEX LabelName and PLine", refs := [⟨UsLaw.Cfr.T37.«s210.28», "e/1", some 19⟩], quote := "may be satisfied by reporting" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/4", some 53⟩, rules := [{ kind := .exemption, who := "significant nonblanket licensee", what := "omit reporting certain sound recording or work metadata", exc := ["statutorily required", "reported under license", "periodically reported"], when := "through September 17, 2021", refs := [⟨UsLaw.Cfr.T37.«s210.28», "e/1/i/E", some 25⟩, ⟨UsLaw.Cfr.T37.«s210.28», "e/1/ii", some 39⟩, ⟨UsLaw.Usc.T17.«s115», "d/4/A/ii/I/aa", some 256⟩, ⟨UsLaw.Usc.T17.«s115», "d/4/A/ii/I/bb", some 257⟩], quote := "need not report information that would" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/4/i", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/4/ii", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "e/4/iii", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "f/1", some 58⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "deliver initial report with notice; monthly reports within 45 days", quote := "An initial report of usage must" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "f/2", some 59⟩, rules := [{ kind := .procedure, who := "significant nonblanket licensee", what := "deliver report of adjustment once annually within 6 months post-fiscal-year", quote := "may only be delivered to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "g/1", some 61⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "deliver reports in format accepted for blanket licensees", refs := [⟨UsLaw.Cfr.T37.«s210.27», "h", some 108⟩], quote := "shall be delivered to the mechanical" },
-        { kind := .duty, who := "mechanical licensing collective", what := "follow consultation process and give advance notice for format modifications", refs := [⟨UsLaw.Cfr.T37.«s210.27», "h", some 108⟩], quote := "collective shall follow the consultation process" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "g/2", some 62⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "deliver separate monthly report for each month with covered activity", quote := "A separate monthly report of usage" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "g/3", some 63⟩, rules := [{ kind := .exemption, who := "significant nonblanket licensee", what := "collective and coordinator barred from enforcement for untimely delivery", cond := ["delivery delayed by IT outage", "notice and sworn statement provided"], refs := [⟨UsLaw.Usc.T17.«s115», "d/6/C", some 323⟩], quote := "neither the mechanical licensing collective nor" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "g/4", some 64⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "provide written confirmation of receipt within 2 business days", quote := "shall provide a significant nonblanket licensee" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "h", some 65⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "accompany monthly report with certification details and statement", refs := [⟨UsLaw.Cfr.T37.«s210.28», "h/1", some 66⟩, ⟨UsLaw.Cfr.T37.«s210.28», "h/2", some 67⟩, ⟨UsLaw.Cfr.T37.«s210.28», "h/3", some 68⟩, ⟨UsLaw.Cfr.T37.«s210.28», "h/4", some 69⟩, ⟨UsLaw.Cfr.T37.«s210.28», "h/5", some 70⟩], quote := "Each monthly report of usage shall" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "h/1", some 66⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "provide name of signing and certifying person", quote := "The name of the person who" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "h/2", some 67⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "provide signature of authorized officer or partner", quote := "A signature, which in the case" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "h/3", some 68⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "provide date of signature and certification", quote := "The date of signature and certification" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "h/4", some 69⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "provide title or official position of signer", cond := ["corporation or partnership"], quote := "the title or official position held" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "h/5", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "h/5/i", some 71⟩, rules := [{ kind := .procedure, who := "significant nonblanket licensee", what := "certify under certification statement one", quote := "Statement one: I certify that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "h/5/ii", some 72⟩, rules := [{ kind := .procedure, who := "significant nonblanket licensee", what := "certify under certification statement two", quote := "Statement two: I certify that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "i/1", some 74⟩, rules := [{ kind := .permission, who := "significant nonblanket licensee", what := "adjust previous monthly reports by delivering report of adjustment", quote := "may adjust one or more previously" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "i/2", some 75⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "identify report of adjustment clearly and prominently", quote := "shall be clearly and prominently identified" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "i/3", some 76⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "i/3/i", some 77⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "state previously delivered monthly reports to which adjustment applies", quote := "The previously delivered monthly report(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "i/3/ii", some 78⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "state specific changes to applicable monthly reports", quote := "The specific change(s) to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "i/3/iii", some 79⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "state sound recordings and uses to which adjustment applies", cond := ["applicable"], quote := "Where applicable, the particular sound" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "i/3/iv", some 80⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "describe reasons for adjustment", quote := "A description of the reason(s) for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "i/4", some 81⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "certify report of adjustment as under paragraph (h)", refs := [⟨UsLaw.Cfr.T37.«s210.28», "h", some 65⟩], quote := "must be certified in the same" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "j", some 82⟩, rules := [{ kind := .duty, who := "significant nonblanket licensee", what := "make intelligible, legible, unambiguous statements without incorporation", quote := "requires intelligible, legible, and unambiguous" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "k", some 83⟩, rules := [{ kind := .effect, who := "error in report", what := "deemed harmless and not basis for enforcement", cond := ["made in good faith", "does not materially affect adequacy"], refs := [⟨UsLaw.Usc.T17.«s115», "d", some 56⟩, ⟨UsLaw.Usc.T17.«s115», "d/6/C", some 323⟩], quote := "shall be deemed harmless, and shall" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "l/1", some 85⟩, rules := [{ kind := .permission, who := "significant nonblanket licensee and mechanical licensing collective", what := "agree in writing to vary or supplement procedures", exc := ["alters certification or substantive requirements", "materially prejudices owners"], refs := [⟨UsLaw.Cfr.T37.«s210.28», "h", some 65⟩, ⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "may agree in writing to vary" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.28», "l/2", some 86⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "maintain public online list of procedure-altering agreements", refs := [⟨UsLaw.Cfr.T37.«s210.28», "l/1", some 85⟩, ⟨UsLaw.Usc.T17.«s115», "d/3/M/ii", some 250⟩], quote := "shall maintain a current, free, and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 58, some 59, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 85, some 86] }
-
-noncomputable def c_s210_29 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "a", some 0⟩, rules := [{ kind := .other, who := "mechanical licensing collective", what := "prescribe reporting and payment obligations to copyright owners", refs := [⟨UsLaw.Usc.T17.«s115», "d/1", some 57⟩, ⟨UsLaw.Usc.T17.«s115», "d/3/H/i", some 210⟩], quote := "This section prescribes reporting and payment" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "distribute royalties payable for musical work matched ordinary course", when := "monthly basis", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/G/i/II", some 204⟩], quote := "Royalty distributions shall be made on" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "distribute accrued royalties and proportionate accrued interest", when := "monthly basis", quote := "All accrued royalties for any particular" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "b/2", some 5⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "distribute royalties based on prior period usage adjustments", when := "at least once annually", refs := [⟨UsLaw.Cfr.T37.«s210.27», "f", some 75⟩, ⟨UsLaw.Cfr.T37.«s210.27», "g/3", some 104⟩, ⟨UsLaw.Cfr.T37.«s210.27», "g/4", some 105⟩], quote := "Royalty distributions based on adjustments to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "b/3", some 6⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "accompany royalty distributions with corresponding royalty statements", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "Royalty distributions shall be accompanied by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "b/4/i/A", some 9⟩, rules := [{ kind := .right, who := "copyright owner", what := "receive royalty payments and distributable amounts for period", exc := ["entitlement transferred to another entity"], refs := [⟨UsLaw.Cfr.T37.«s210.29», "b/4/i/B/1", some 11⟩], quote := "The copyright owner of a musical" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "b/4/i/B/1", some 11⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "treat recorded entity at snapshot date as authorized", exc := ["mechanical licensing collective notified otherwise"], quote := "shall treat the individual or entity" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "b/4/i/B/2", some 12⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "engage in reasonable verification and antifraud efforts", refs := [⟨UsLaw.Cfr.T37.«s210.29», "b/4/i/B/1", some 11⟩], quote := "responsibility to engage in reasonable verification" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "b/4/i/B/3", some 13⟩, rules := [{ kind := .effect, who := "any party", what := "distribution does not alter legal entitlement to funds", refs := [⟨UsLaw.Cfr.T37.«s210.29», "b/4/i/B/1", some 11⟩], quote := "No distribution made by the mechanical" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "b/4/i/B/4", some 14⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "promptly correct royalty distribution error caused by its actions", refs := [⟨UsLaw.Cfr.T37.«s210.29», "b/4/i/B/1", some 11⟩], quote := "the mechanical licensing collective shall promptly" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "b/4/i/C", some 15⟩, rules := [{ kind := .prohibition, who := "anyone", what := "construe entity as copyright owner under derivative works exception", quote := "derivative works exception does not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "b/4/ii", some 16⟩, rules := [{ kind := .prohibition, who := "mechanical licensing collective", what := "distribute royalties inconsistently with paragraph (b)(4)(i)", refs := [⟨UsLaw.Cfr.T37.«s210.30», "", none⟩, ⟨UsLaw.Cfr.T37.«s210.29», "b/4/i/A", some 9⟩], quote := "shall not distribute royalties in a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "c/i", some 18⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report covered period and original activity and adjustment dates", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The period (month and year) covered" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "c/ii", some 19⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report name and address of mechanical licensing collective", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The name and address of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "c/iii", some 20⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report name and identification number of copyright owner", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The name and mechanical licensing collective" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "c/iv", some 21⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report ISNI and IPI names and identification numbers", cond := ["provided to mechanical licensing collective"], refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "ISNI and IPI name and identification" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "c/v", some 22⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report administrator name and identification number", cond := ["provided to mechanical licensing collective"], refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The name and mechanical licensing collective" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "c/vi", some 23⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report payment information such as check or wire number", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "Payment information, such as check number," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "c/vii", some 24⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report total royalty payable to copyright owner for month", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The total royalty payable to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "i", some 25⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report musical work name including alternative titles", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The musical work name, including primary" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii", some 26⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report musical work identifiers, songwriters, share, and recordings", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩, ⟨UsLaw.Cfr.T37.«s210.29», "ii/A", some 27⟩, ⟨UsLaw.Cfr.T37.«s210.29», "ii/H", some 34⟩], quote := "ISWC for the musical work, to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/A", some 27⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report sound recording name including known titles", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The sound recording name(s), including all" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/B", some 28⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report featured artists, label names, and ISRCs", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The featured artist(s). (ii) The" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/C", some 29⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report sound recording copyright owners if known", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The sound recording copyright owner(s)." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/D", some 30⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report playing time if known", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "Playing time." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/E", some 31⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report album title or product name if known", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "Album title(s) or product name(s)." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/F", some 32⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report album featured artist if different and known", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "Album or product featured artist(s), if" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/G", some 33⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report distributor if known", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "Distributor(s)." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/H", some 34⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report UPC if known", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "UPC(s). (4) Royalty information. The" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/H/i", some 35⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report blanket licensee name and service brand names", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The name of the blanket licensee" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/H/ii", some 36⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report service tier or service description", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The service tier or service description." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/H/iii", some 37⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report use type", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The use type (download, limited download," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/H/iv", some 38⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report number of payable units", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The number of payable units, including," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/H/v", some 39⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report detailed calculation of royalties under part 385", quote := "A detailed and step-by-step accounting" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/H/vi", some 40⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report royalty rate and amount", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The royalty rate and amount." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/H/vii", some 41⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report interest amount", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The interest amount." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/H/viii", some 42⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report distribution amount", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "The distribution amount." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/H/d/1", some 44⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "provide cumulative statement of account for accrued royalties", refs := [⟨UsLaw.Cfr.T37.«s210.29», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "shall provide a cumulative statement of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/H/d/2", some 45⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "indicate original reporting period and provide alternative reports", refs := [⟨UsLaw.Cfr.T37.«s210.29», "b/2", some 5⟩], quote := "clearly indicate the original reporting period" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/H/d/3", some 46⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "deliver physical statement by mail upon request if payable >= $100", cond := ["total royalty payable >= $100"], amt := "$100", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩], quote := "deliver a physical statement by mail" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/H/d/4", some 47⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "indicate backup withholding amount on statement or distribution", quote := "indicate the amount of such withholding" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.29», "ii/H/d/5", some 48⟩, rules := [{ kind := .permission, who := "parties and mechanical licensing collective", what := "agree to alternative adjustment process", refs := [⟨UsLaw.Cfr.T37.«s210.29», "ii/H/d/4", some 47⟩], quote := "may voluntarily agree to an alternative" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 44, some 45, some 46, some 47, some 48] }
-
-noncomputable def c_s210_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.3», "a", some 0⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "reduce earliest eligible reserve by recognized phonorecords", cond := ["recognized phonorecords smaller than earliest eligible reserve"], refs := [⟨UsLaw.Cfr.T37.«s210.2», "g/3/i", some 10⟩, ⟨UsLaw.Cfr.T37.«s210.2», "g/3/ii", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.3», "b", some 1⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "eliminate earliest eligible reserves and reduce next succeeding reserve", cond := ["recognized count exceeds earliest reserve but is below total"], refs := [⟨UsLaw.Cfr.T37.«s210.2», "g/3/ii", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.3», "c", some 2⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "eliminate all eligible phonorecord reserves", cond := ["recognized phonorecords equal all eligible phonorecord reserves"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.3», "d", some 3⟩, rules := [{ kind := .prohibition, who := "compulsory licensee", what := "not treat digital phonorecord deliveries as returnable or in reserves", refs := [⟨UsLaw.Cfr.T37.«s210.2», "g/3", some 9⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s210_30 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "a", some 0⟩, rules := [{ kind := .purpose, who := "mechanical licensing collective", what := "prescribe rules governing administration of transfers and payee changes", quote := "This section prescribes rules governing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "b", some 1⟩, rules := [{ kind := .prohibition, who := "mechanical licensing collective", what := "implement transfer or payee change", exc := ["paragraph (c) satisfied", "acting in connection with dispute resolution"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d", some 29⟩], quote := "The mechanical licensing collective shall not" },
-        { kind := .duty, who := "mechanical licensing collective", what := "implement transfer or payee change per paragraph (d)", cond := ["requirements of paragraph (c) are satisfied"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d", some 29⟩], quote := "the mechanical licensing collective shall implement" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c", some 2⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "be appropriately notified in writing of transfer or change", refs := [⟨UsLaw.Cfr.T37.«s210.30», "b", some 1⟩], quote := "must be appropriately notified in writing" },
-        { kind := .duty, who := "submitter", what := "comply with reasonable formatting and submission requirements", refs := [⟨UsLaw.Cfr.T37.«s210.30», "b", some 1⟩], quote := "such notice must comply with" },
-        { kind := .prohibition, who := "mechanical licensing collective", what := "charge fee for submitting notice", quote := "No fee may be charged for" },
-        { kind := .duty, who := "mechanical licensing collective", what := "provide prompt response confirming receipt and date", quote := "submitter shall be provided with a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/1/i/A", some 5⟩, rules := [{ kind := .duty, who := "submitter", what := "notify MLC in accordance with reasonable published requirements", exc := ["paragraph (c)(2) applies"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/1/ii", some 8⟩, ⟨UsLaw.Cfr.T37.«s210.30», "c/2", some 11⟩], quote := "shall be notified of such transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/1/i/B", some 6⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "adopt and make requirements available by September 9, 2024", cond := ["not publicly available as of July 9, 2024"], exc := ["Copyright Office allows extension"], when := "no later than September 9, 2024", quote := "shall adopt such requirements and make" },
-        { kind := .duty, who := "mechanical licensing collective", what := "make requirements publicly available at least 30 days before effective", when := "at least 30 calendar days before", quote := "make such requirements publicly available on" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/1/i/C", some 7⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "make amendment publicly available 30 days before effective", exc := ["MLC articulates good cause"], when := "at least 30 calendar days before", quote := "make any amendment to such requirements" },
-        { kind := .effect, who := "amendment to requirements", what := "amendment not effective before being published on MLC website", quote := "In no case shall an amendment" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/1/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/1/ii/A", some 9⟩, rules := [{ kind := .duty, who := "submitter", what := "sign notice after effective date of termination", refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/1/i", some 4⟩], quote := "notice must be signed after the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/1/ii/B", some 10⟩, rules := [{ kind := .duty, who := "submitter", what := "set forth acknowledgement altering royalty payee in plain language", refs := [⟨UsLaw.Cfr.T37.«s210.29», "b/4/i", some 8⟩], quote := "notice must set forth in plain" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/i/A", some 13⟩, rules := [{ kind := .duty, who := "submitter", what := "include copy of signed and as-served termination notice", refs := [⟨UsLaw.Cfr.T37.«s201.10», "", none⟩], quote := "The required notice shall include all" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/i/B", some 14⟩, rules := [{ kind := .duty, who := "submitter", what := "include copy of statement of service if submitted", refs := [⟨UsLaw.Cfr.T37.«s201.10», "", none⟩], quote := "copy of the statement of service" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/i/C", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/i/C/1", some 16⟩, rules := [{ kind := .duty, who := "submitter", what := "provide proof termination notice recorded before effective termination date", refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/2/i/C/2", some 17⟩], quote := "recorded in the Copyright Office before" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/i/C/2", some 17⟩, rules := [{ kind := .duty, who := "submitter", what := "provide proof notice submitted before termination date and later proof", refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/2/i/C/1", some 16⟩], quote := "proof, as to a particular musical" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/i/D", some 18⟩, rules := [{ kind := .duty, who := "submitter", what := "include terminating party identity, contact, and royalty distribution information", quote := "terminating party, identified by name and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/ii", some 19⟩, rules := [{ kind := .exemption, who := "submitter", what := "providing official Copyright Office certification not required", refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/2/i/A", some 13⟩, ⟨UsLaw.Cfr.T37.«s210.30», "c/2/i/B", some 14⟩, ⟨UsLaw.Cfr.T37.«s210.30», "c/2/i/C", some 15⟩], quote := "official Copyright Office certification for any" },
-        { kind := .duty, who := "mechanical licensing collective", what := "seek verification from Copyright Office or request from submitter", cond := ["MLC has good cause to doubt authenticity"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/2/i/A", some 13⟩, ⟨UsLaw.Cfr.T37.«s210.30», "c/2/i/B", some 14⟩, ⟨UsLaw.Cfr.T37.«s210.30», "c/2/i/C", some 15⟩], quote := "shall either seek verification from the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/iii", some 20⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "promptly correspond with parties to obtain minimum necessary information", cond := ["required information is insufficient"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/2/i", some 12⟩], quote := "promptly correspond with the terminating party" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/iv", some 21⟩, rules := [{ kind := .duty, who := "submitter", what := "submit and sign notice accompanied by name, title, date", refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/2/iv/A", some 22⟩, ⟨UsLaw.Cfr.T37.«s210.30», "c/2/iv/B", some 23⟩], quote := "required notice shall be submitted and" },
-        { kind := .permission, who := "submitter", what := "sign notice electronically", quote := "notice may be signed electronically." },
-        { kind := .duty, who := "submitter", what := "certify authority and truth, accuracy, completeness of notice", quote := "person signing the notice shall certify" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/iv/A", some 22⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "notify pre-termination owner within 15 days and alert terminating party", cond := ["notice submitted by terminating party"], when := "within 15 calendar days", quote := "notify the pre-termination copyright owner about" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/iv/B", some 23⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "implement transfer per paragraph (d) if no dispute in 30 days", cond := ["pre-termination owner does not dispute within 30 days"], when := "within 30 calendar days of receiving", refs := [⟨UsLaw.Cfr.T37.«s210.30», "d", some 29⟩, ⟨UsLaw.Cfr.T37.«s210.30», "e", some 48⟩], quote := "shall implement and give effect to" },
-        { kind := .right, who := "pre-termination copyright owner", what := "dispute termination later or challenge in legal proceeding", refs := [⟨UsLaw.Cfr.T37.«s210.30», "e", some 48⟩], quote := "prevent the pre-termination copyright owner from" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/v", some 24⟩, rules := [{ kind := .duty, who := "submitter", what := "include satisfactory identification of ownership shares for each work", cond := ["more than one terminating party or owner"], quote := "include a satisfactory identification of any" },
-        { kind := .effect, who := "notice of transfer", what := "effective only as to terminating parties whose information is provided", refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/2/i/D", some 18⟩], quote := "effective only as to those terminating" },
-        { kind := .effect, who := "signature of notice", what := "signature by any one terminating party is sufficient for all", refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/2/iv", some 21⟩], quote := "signed and certified by any one" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/vi/A", some 26⟩, rules := [{ kind := .permission, who := "submitter", what := "withdraw notice per MLC reasonable publicly available website requirements", refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/2", some 11⟩], quote := "notice submitted to the mechanical licensing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/vi/B", some 27⟩, rules := [{ kind := .permission, who := "submitter", what := "convert notice to paragraph (c)(1) notice per MLC website requirements", refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s210.30», "c/2", some 11⟩], quote := "may be converted into a notice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "c/2/vi/C", some 28⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "comply with paragraphs (c)(1)(i)(B) and (C) for requirements", refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/1/i/B", some 6⟩, ⟨UsLaw.Cfr.T37.«s210.30», "c/1/i/C", some 7⟩], quote := "requirements shall comply with the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/1/i", some 31⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "implement change prospectively by first royalty distribution for reporting period", cond := ["notice received before first day of reporting period"], exc := ["paragraph (d)(1)(ii) applies"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/1/ii", some 32⟩], quote := "shall implement and give effect to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/1/ii", some 32⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "implement prospective change by first distribution if received 45 days prior", cond := ["termination transfer notice received at least 45 days before", "no dispute initiated"], when := "at least 45 calendar days before", refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/2", some 11⟩, ⟨UsLaw.Cfr.T37.«s210.30», "c/2/iv/B", some 23⟩], quote := "shall implement and give effect to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/2/i", some 34⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "implement change prospectively based on snapshot at least 30 days post-notice", cond := ["notice received on or after first day of period"], exc := ["paragraph (d)(2)(ii) applies"], when := "at least 30 calendar days after", refs := [⟨UsLaw.Cfr.T37.«s210.30», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/2/ii", some 35⟩], quote := "shall implement and give effect to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/2/ii", some 35⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "implement change prospectively based on snapshot 30 days post dispute deadline", cond := ["termination notice received less than 45 days before period", "no dispute initiated"], when := "at least 30 calendar days after", refs := [⟨UsLaw.Cfr.T37.«s210.30», "c/2", some 11⟩, ⟨UsLaw.Cfr.T37.«s210.30», "c/2/iv/B", some 23⟩], quote := "shall implement and give effect to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/3", some 36⟩, rules := [{ kind := .effect, who := "timing requirements under paragraphs (d)(1) and (2)", what := "based on date MLC receives last piece of necessary information", cond := ["additional information is required and received after notice"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "d/1", some 30⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/2", some 33⟩], quote := "timing requirements described in paragraphs (d)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/4", some 37⟩, rules := [{ kind := .permission, who := "mechanical licensing collective", what := "make corrective royalty adjustment requested in notice", cond := ["change effective for periods royalties distributed before implementation"], quote := "mechanical licensing collective may, but is" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/5", some 38⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "implement change as soon as practicable, by next regular distribution", cond := ["MLC does not implement change by prescribed deadlines"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "d/1", some 30⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/2", some 33⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/3", some 36⟩], quote := "shall implement and give effect to" },
-        { kind := .duty, who := "mechanical licensing collective", what := "implement change as of original deadline including corrective royalty adjustments", cond := ["MLC does not implement change by prescribed deadlines"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "d/1", some 30⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/2", some 33⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/3", some 36⟩], quote := "implement and give effect to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/6", some 39⟩, rules := [{ kind := .effect, who := "MLC action or inaction", what := "does not alter party royalty rights or collection from others", quote := "alter or prejudice any party's rights" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/7", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/7/i", some 41⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "treat proof of recordation as additional information under paragraph (d)(3)", cond := ["proof of recordation received after initial submission"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "d/3", some 36⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/7", some 40⟩], quote := "treat the proof of recordation as" },
-        { kind := .prohibition, who := "mechanical licensing collective", what := "implement termination unless and until proof of timely recordation received", refs := [⟨UsLaw.Cfr.T37.«s210.30», "d/7", some 40⟩], quote := "shall not implement or give effect" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/7/ii", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/7/ii/A", some 43⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "commence holding royalties by implementation deadline pending recordation proof", when := "no later than the implementation deadline", refs := [⟨UsLaw.Cfr.T37.«s210.30», "d/1", some 30⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/2", some 33⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/3", some 36⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/7/ii", some 42⟩], quote := "commence holding such amount no later" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/7/ii/B", some 44⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "implement termination after receiving proof notice recorded before termination", refs := [⟨UsLaw.Cfr.T37.«s210.30», "d/1", some 30⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/2", some 33⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/3", some 36⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/4", some 37⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/5", some 38⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/7/i", some 41⟩], quote := "shall implement and give effect to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/7/ii/C", some 45⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "release held funds to pre-termination owner after proof recordation failed", refs := [⟨UsLaw.Cfr.T37.«s210.30», "d/7/ii", some 42⟩], quote := "shall release the held funds to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/7/ii/D", some 46⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "request status update from terminating party", cond := ["recordation or rejection proof not received within 6 months"], when := "within 6 months after the mechanical", refs := [⟨UsLaw.Cfr.T37.«s210.30», "d/7/ii/B", some 44⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/7/ii/C", some 45⟩], quote := "shall request that the terminating party" },
-        { kind := .permission, who := "mechanical licensing collective", what := "request periodic updates from terminating party while submission pending", refs := [⟨UsLaw.Cfr.T37.«s210.30», "d/7/ii", some 42⟩], quote := "may continue to request periodic updates" },
-        { kind := .duty, who := "mechanical licensing collective", what := "act per paragraph (d)(7)(ii)(B) or (C) upon receiving proof", refs := [⟨UsLaw.Cfr.T37.«s210.30», "d/7/ii/B", some 44⟩, ⟨UsLaw.Cfr.T37.«s210.30», "d/7/ii/C", some 45⟩], quote := "shall act in accordance with paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "d/7/iii", some 47⟩, rules := [{ kind := .effect, who := "timely recordation determination", what := "determined on a per work basis for multi-work termination notice", refs := [⟨UsLaw.Cfr.T37.«s210.30», "d/7", some 40⟩], quote := "determined on a per work basis" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/1", some 49⟩, rules := [{ kind := .duty, who := "party initiating termination dispute", what := "dispute validity of termination or derivative works exception application", refs := [⟨UsLaw.Cfr.T37.«s210.30», "e", some 48⟩], quote := "dispute must be with regard to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/2", some 50⟩, rules := [{ kind := .right, who := "pre-termination copyright owner", what := "initiate termination dispute with MLC", refs := [⟨UsLaw.Cfr.T37.«s210.30», "e", some 48⟩], quote := "Only a pre-termination copyright owner (or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/3/i", some 52⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "hold applicable accrued royalties and interest pending dispute resolution", cond := ["pre-termination owner initiates dispute and delivers substantiating info"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "e/4", some 57⟩], quote := "hold applicable accrued royalties and accrued" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/3/ii", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/3/ii/A", some 54⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "invoice applicable digital music provider for royalties associated with dispute", refs := [⟨UsLaw.Cfr.T37.«s210.30», "e/3/ii", some 53⟩], quote := "invoice any applicable digital music provider" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/3/ii/B", some 55⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "hold royalties in same manner and rate as 17 USC 115(d)(3)(H)(ii)", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/H/ii", some 211⟩, ⟨UsLaw.Cfr.T37.«s210.30», "e/3/ii", some 53⟩], quote := "hold such royalties in the same" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/3/ii/C", some 56⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include accrued interest if blanket license resolution results in payment", refs := [⟨UsLaw.Cfr.T37.«s210.30», "e/3/ii", some 53⟩], quote := "payment must include any accrued interest." },
-        { kind := .duty, who := "mechanical licensing collective", what := "promptly return held amount and interest to provider upon direct-payment resolution", refs := [⟨UsLaw.Cfr.T37.«s210.30», "e/3/ii", some 53⟩], quote := "promptly return the held amount, including" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/4", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/4/i", some 58⟩, rules := [{ kind := .duty, who := "disputing party", what := "provide cognizable explanation of dispute grounds articulated with specificity", refs := [⟨UsLaw.Cfr.T37.«s210.30», "e", some 48⟩], quote := "cognizable explanation of the grounds for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/4/ii", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/4/ii/A", some 60⟩, rules := [{ kind := .duty, who := "disputing party", what := "deliver true, correct, complete, and legible copy of grant", refs := [⟨UsLaw.Cfr.T37.«s210.30», "e/4/ii", some 59⟩], quote := "true, correct, complete, and legible" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/4/ii/B", some 61⟩, rules := [{ kind := .duty, who := "disputing party", what := "deliver copy of any other agreement supporting dispute grounds", refs := [⟨UsLaw.Cfr.T37.«s210.30», "e/4/ii", some 59⟩], quote := "copy of any other agreement or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/4/ii/C", some 62⟩, rules := [{ kind := .duty, who := "disputing party", what := "deliver other substantiating documentation MLC reasonably requires", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/K", some 235⟩, ⟨UsLaw.Cfr.T37.«s210.30», "e/4/ii", some 59⟩], quote := "Such other documentation or substantiating information" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/4/iii", some 63⟩, rules := [{ kind := .duty, who := "disputing party", what := "deliver satisfactory identification of each musical work in dispute", refs := [⟨UsLaw.Cfr.T37.«s210.30», "e", some 48⟩], quote := "satisfactory identification of each musical work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/4/iv", some 64⟩, rules := [{ kind := .duty, who := "disputing party", what := "certify authority and that dispute information is true, accurate, complete", refs := [⟨UsLaw.Cfr.T37.«s210.30», "e", some 48⟩], quote := "certification that the submitter has appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/4/v", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/4/v/A", some 66⟩, rules := [{ kind := .duty, who := "disputing party", what := "deliver copy of each voluntary license at issue", cond := ["dispute concerns derivative works exception application"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "e/4/v", some 65⟩], quote := "true, correct, complete, and legible" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/4/v/B", some 67⟩, rules := [{ kind := .duty, who := "disputing party", what := "identify each relevant sound recording constituting authorized derivative work", cond := ["dispute concerns derivative works exception application"], refs := [⟨UsLaw.Usc.T17.«s101», "", none⟩, ⟨UsLaw.Cfr.T37.«s210.30», "e/4/v", some 65⟩], quote := "satisfactory identification of each relevant sound" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/4/v/C", some 68⟩, rules := [{ kind := .duty, who := "disputing party", what := "provide date of preparation before termination date for sound recording", cond := ["dispute concerns derivative works exception application"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "e/4/v", some 65⟩], quote := "date of preparation for each such" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/5", some 69⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "disclose all dispute documentation to all parties to dispute", refs := [⟨UsLaw.Cfr.T37.«s210.34», "", none⟩, ⟨UsLaw.Cfr.T37.«s210.30», "e/4", some 57⟩], quote := "shall be disclosed to all parties" },
-        { kind := .duty, who := "mechanical licensing collective", what := "subject disclosure of confidential document to written confidentiality agreement", cond := ["party to dispute not party to confidential document"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "e/5", some 69⟩], quote := "disclosure shall be subject to an" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.30», "e/6", some 70⟩, rules := [{ kind := .effect, who := "dispute initiated under paragraph (e)", what := "limited to musical works identified pursuant to paragraph (e)(4)(iii)", refs := [⟨UsLaw.Cfr.T37.«s210.30», "e/4/iii", some 63⟩], quote := "dispute initiated with the mechanical licensing" },
-        { kind := .effect, who := "existence of dispute", what := "does not affect change implementation for undisputed works in notice", refs := [⟨UsLaw.Cfr.T37.«s210.30», "e", some 48⟩], quote := "existence of such a dispute shall" }] }],
-    worded := [some 0, some 1, some 2, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70] }
-
-noncomputable def c_s210_31 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "a", some 0⟩, rules := [{ kind := .purpose, who := "mechanical licensing collective", what := "provide information in public musical works database", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/E", some 169⟩], quote := "prescribes the rules under which" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include musical work titles for matched works", scope := "musical works database", quote := "Musical work title(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include copyright owner and ownership percentage for matched musical works", scope := "musical works database", quote := "copyright owner of the musical work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include contact information for matched musical work copyright owner", scope := "musical works database", quote := "Contact information for the copyright owner" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include standard identifier for matched musical work", scope := "musical works database", quote := "standard identifier for the musical work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/1/v", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/1/v/A", some 8⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include alternative or parenthetical titles for matched musical work", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "alternative or parenthetical titles" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/1/v/B", some 9⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include ISWC for matched musical work", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "ISWC" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/1/v/C", some 10⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include songwriter names and policy for anonymous or pseudonymous listing", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "develop and make publicly available a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/1/v/D", some 11⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include administrators or authorized licensing entities for matched work", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Administrator(s) or other authorized entity(ies)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/1/v/E", some 12⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include ISNI or IPI for owner, songwriter, and administrator", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "ISNI(s) and/or IPI(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/1/v/F", some 13⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include unique identifier assigned by blanket licensee", cond := ["reported by blanket licensee"], scope := "musical works database", quote := "Unique identifier(s) assigned by the blanket" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/1/v/G", some 14⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include opus and catalog numbers for classical compositions", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "opus and catalog numbers" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/2/i", some 16⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include ISRC for embodied sound recording", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "ISRC" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/2/ii", some 17⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include sound recording names and alternative titles", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Sound recording name(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/2/iii", some 18⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include sound recording copyright owner information excluding DPID numerical identifier", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "LabelName and PLine" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/2/iv", some 19⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include featured artists for embodied sound recording", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Featured artist(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/2/v", some 20⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include playing time for embodied sound recording", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Playing time" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/2/vi", some 21⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include version for embodied sound recording", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Version" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/2/vii", some 22⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include release dates for embodied sound recording", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Release date(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/2/viii", some 23⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include producer for embodied sound recording", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Producer" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/2/ix", some 24⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include UPC for embodied sound recording", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "UPC" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "b/2/x", some 25⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include other useful non-confidential information associating recordings with works", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Other non-confidential information that the MLC" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/1", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/1/i", some 28⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include musical work titles for unmatched musical works", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Musical work title(s), including any" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/1/ii", some 29⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include unowned or unidentified ownership percentage", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "ownership percentage of the musical work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/1/iii", some 30⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include identity and ownership percentage of identified but unlocated owner", cond := ["reasonably available to mechanical licensing collective", "identified but not located"], scope := "musical works database", quote := "identified but not located" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/1/iv", some 31⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include standard identifier for unmatched musical work", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "standard identifier for the musical work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/1/v", some 32⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include ISWC for unmatched musical work", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "ISWC" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/1/vi", some 33⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include songwriter names and policy for anonymous or pseudonymous listing", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "develop and make publicly available a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/1/vii", some 34⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include administrators or authorized licensing entities for unmatched work", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Administrator(s) or other authorized entity(ies)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/1/viii", some 35⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include ISNI or IPI for owner, songwriter, and administrator", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "ISNI(s) and/or IPI(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/1/ix", some 36⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include unique identifier assigned by blanket licensee", cond := ["reported by blanket licensee"], scope := "musical works database", quote := "Unique identifier(s) assigned by the blanket" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/1/x", some 37⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include opus and catalog numbers for classical compositions", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "opus and catalog numbers" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/2", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/2/i", some 39⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include ISRC for sound recording embodying unmatched work", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "ISRC" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/2/ii", some 40⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include sound recording names for unmatched work", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Sound recording name(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/2/iii", some 41⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include sound recording copyright owner information excluding DPID numerical identifier", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "LabelName and PLine" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/2/iv", some 42⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include featured artists for sound recording embodying unmatched work", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Featured artist(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/2/v", some 43⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include playing time for sound recording embodying unmatched work", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Playing time" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/2/vi", some 44⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include version for sound recording embodying unmatched work", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Version" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/2/vii", some 45⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include release dates for sound recording embodying unmatched work", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Release date(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/2/viii", some 46⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include producer for sound recording embodying unmatched work", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Producer" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/2/ix", some 47⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include UPC for sound recording embodying unmatched work", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "UPC" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "c/2/x", some 48⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include other useful non-confidential information assisting in identifying musical works", cond := ["reasonably available to mechanical licensing collective"], scope := "musical works database", quote := "Other non-confidential information that the MLC" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "d", some 49⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "consider industry practices when labeling fields and restrict specific owner labels", scope := "musical works database", quote := "consider industry practices when labeling fields" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "e", some 50⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "identify data source and name digital music providers in database", scope := "musical works database", quote := "identify the source of such information" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "f", some 51⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "maintain historical database records and determine appropriate archiving method", scope := "musical works database", quote := "maintain at regular intervals historical records" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "g", some 52⟩, rules := [{ kind := .prohibition, who := "mechanical licensing collective", what := "include certain sensitive PII in public database and make good-faith exclusion efforts", exc := ["required by law", "required copyright owner contact info"], scope := "musical works database", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/E/ii/III", some 174⟩], quote := "shall not include in the public" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "h", some 53⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include conspicuous disclaimer regarding authority and labeling of sound recording data", scope := "public musical works database", quote := "include in the public-facing version" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "h/i", some 54⟩, rules := [{ kind := .effect, who := "public musical works database data", what := "is public data not owned by collective or its contractors", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/E", some 169⟩], quote := "public data not owned by the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54] }
-
-noncomputable def c_s210_32 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.32», "", none⟩, rules := [{ kind := .purpose, who := "mechanical licensing collective", what := "ensure usability, interoperability, and proper usage of database", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/E", some 169⟩], quote := "prescribes rules under which the mechanical" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.32», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "make database available online in searchable real-time format free of charge", scope := "musical works database", quote := "searchable, real-time, online format, free" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.32», "a/1/i/A", some 3⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "provide bulk machine-readable database free of charge to licensed digital music providers", scope := "musical works database", quote := "authorized vendors, free of charge" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.32», "a/1/i/B", some 4⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "provide bulk machine-readable database free of charge to significant nonblanket licensees", scope := "musical works database", refs := [⟨UsLaw.Usc.T17.«s115», "d/6", some 315⟩], quote := "nonblanket licensees in compliance with their" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.32», "a/1/i/C", some 5⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "provide bulk machine-readable database free of charge to Register of Copyrights", scope := "musical works database", quote := "Register of Copyrights, free of charge" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.32», "a/1/i/D", some 6⟩, rules := [{ kind := .permission, who := "mechanical licensing collective", what := "charge fee not exceeding marginal cost for bulk machine-readable database", scope := "musical works database", quote := "for a fee not to exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.32», "a/1/ii", some 7⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "make bulk database available through application programming interfaces", when := "Starting December 31, 2021", scope := "musical works database", refs := [⟨UsLaw.Cfr.T37.«s210.32», "a/1", some 1⟩], quote := "through application programming interfaces (APIs)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.32», "a/2", some 8⟩, rules := [{ kind := .power, who := "mechanical licensing collective", what := "establish terms of use and suspend access for unlawful activity or evasion", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/E/v/V", some 193⟩, ⟨UsLaw.Cfr.T37.«s210.32», "a/1", some 1⟩], quote := "suspend access to any individual or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.32», "b", some 9⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "designate and publicly disclose point of contact for inquiries and complaints", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/D/ix/I/bb", some 155⟩], quote := "designate a point of contact for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.32», "b/1", some 10⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "make publicly available the single designated point of contact's name or title", quote := "name of the designated point of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.32», "b/2", some 11⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "make publicly available mail address, phone number, and email of contact", quote := "physical mail address (street address or" }] }],
-    worded := [none, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s210_33 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.33», "a", some 0⟩, rules := [{ kind := .purpose, who := "mechanical licensing collective", what := "prescribe annual reporting rules and 2021 update", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/D/vii", some 140⟩], quote := "prescribes the rules under which the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.33», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.33», "b/1", some 2⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report operational and licensing practices", scope := "annual report", quote := "operational and licensing practices of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.33», "b/2", some 3⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report royalty collection and distribution practices and processing times", scope := "annual report", quote := "collects and distributes royalties, including the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.33», "b/3", some 4⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report budgeting and expenditures", scope := "annual report", quote := "Budgeting and expenditures for the mechanical" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.33», "b/4", some 5⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report total costs for preceding calendar year", scope := "annual report", quote := "total costs for the preceding calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.33», "b/5", some 6⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report projected annual budget", scope := "annual report", quote := "projected annual mechanical licensing collective budget" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.33», "b/6", some 7⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report aggregated royalty receipts and payments", scope := "annual report", quote := "Aggregated royalty receipts and payments" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.33», "b/7", some 8⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report expenses exceeding 10 percent of annual budget", scope := "annual report", quote := "Expenses that are more than 10" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.33», "b/8", some 9⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report efforts to locate and identify copyright owners of unmatched works", scope := "annual report", quote := "efforts of the mechanical licensing collective" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.33», "b/9", some 10⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report board member selection criteria used in preceding calendar year", scope := "annual report", quote := "selection of board members and criteria" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.33», "b/10", some 11⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report vendor selections, criteria, performance findings, and RFP/RFI descriptions", scope := "annual report", quote := "selection of new vendors during the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.33», "b/11", some 12⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report interim application of unclaimed accrued royalties to defray costs", scope := "annual report", refs := [⟨UsLaw.Usc.T17.«s115», "d/7/C", some 338⟩], quote := "applied any unclaimed accrued royalties on" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.33», "b/12", some 13⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "report any database access suspensions, identifying entities and reasons", scope := "annual report", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/E/v/V", some 193⟩], quote := "suspended access to the public database" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.33», "c", some 14⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "post and maintain online for 3 years a written update report", when := "No later than December 31, 2021", refs := [⟨UsLaw.Cfr.T37.«s210.33», "b", some 1⟩], quote := "post, and make available online for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s210_34 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "a", some 0⟩, rules := [{ kind := .purpose, who := "mechanical licensing collective and digital licensee coordinator", what := "ensure confidential, private, proprietary, or privileged information not improperly disclosed", refs := [⟨UsLaw.Usc.T17.«s115», "d/12/C", some 418⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Confidential Information", what := "sensitive financial, business, or personal information disclosed to collective or coordinator", refs := [⟨UsLaw.Cfr.T37.«s210.34», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T37.«s210.34», "b/1/ii", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "b/1/i", some 3⟩, rules := [{ kind := .definition, who := "Confidential Information", what := "includes usage data, market share data, calculation data, and designated third-party data", refs := [⟨UsLaw.Cfr.T37.«s210.34», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "b/1/ii/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "b/1/ii/A/1", some 6⟩, rules := [{ kind := .definition, who := "Confidential Information", what := "excludes public information in notices of license, except addenda describing certain licenses", refs := [⟨UsLaw.Cfr.T37.«s210.34», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "b/1/ii/A/2", some 7⟩, rules := [{ kind := .definition, who := "Confidential Information", what := "excludes public nonblanket notices, database info, and collective governance reports", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/E", some 169⟩, ⟨UsLaw.Usc.T17.«s115», "d/3/D/ii", some 124⟩, ⟨UsLaw.Usc.T17.«s115», "d/3/D/vii", some 140⟩, ⟨UsLaw.Usc.T17.«s115», "d/3/D/ix", some 152⟩, ⟨UsLaw.Cfr.T37.«s210.34», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "b/1/ii/B", some 8⟩, rules := [{ kind := .effect, who := "party seeking information", what := "bears burden of proving sought information is matter of public knowledge", refs := [⟨UsLaw.Cfr.T37.«s210.34», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "b/1/ii/C", some 9⟩, rules := [{ kind := .definition, who := "Confidential Information", what := "excludes top-level compilation data in anonymized format", refs := [⟨UsLaw.Cfr.T37.«s210.34», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "b/2", some 10⟩, rules := [{ kind := .definition, who := "MLC Internal Information", what := "sensitive financial or business information created or collected for internal operations", refs := [⟨UsLaw.Cfr.T37.«s210.34», "b/2/i", some 11⟩, ⟨UsLaw.Cfr.T37.«s210.34», "b/2/ii", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "b/2/i", some 11⟩, rules := [{ kind := .definition, who := "MLC Internal Information", what := "excludes public information, public database info, and specified collective transparency reports", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/E", some 169⟩, ⟨UsLaw.Usc.T17.«s115», "d/3/D/ii", some 124⟩, ⟨UsLaw.Usc.T17.«s115», "d/3/D/vii", some 140⟩, ⟨UsLaw.Usc.T17.«s115», "d/3/D/ix", some 152⟩, ⟨UsLaw.Cfr.T37.«s210.34», "b/2", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "b/2/ii", some 12⟩, rules := [{ kind := .effect, who := "party seeking information", what := "bears burden of proving sought information is public knowledge", refs := [⟨UsLaw.Cfr.T37.«s210.34», "b/2", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "b/3", some 13⟩, rules := [{ kind := .definition, who := "DLC Internal Information", what := "sensitive financial or business information created or collected for internal operations", refs := [⟨UsLaw.Cfr.T37.«s210.34», "b/3/i", some 14⟩, ⟨UsLaw.Cfr.T37.«s210.34», "b/3/ii", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "b/3/i", some 14⟩, rules := [{ kind := .definition, who := "DLC Internal Information", what := "excludes public information, public database info, and disclosable DLC bylaws", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/E", some 169⟩, ⟨UsLaw.Cfr.T37.«s210.34», "b/3", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "b/3/ii", some 15⟩, rules := [{ kind := .effect, who := "party seeking information", what := "bears burden of proving sought information is public knowledge", refs := [⟨UsLaw.Cfr.T37.«s210.34», "b/3", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "c/1", some 17⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "limit disclosure of Confidential Information to qualifying personnel under confidentiality agreement", refs := [⟨UsLaw.Usc.T17.«s115», "d", some 56⟩], quote := "" },
-        { kind := .prohibition, who := "mechanical licensing collective", what := "not disclose Confidential Information to board and committee members of collective or coordinator", refs := [⟨UsLaw.Usc.T17.«s115», "d", some 56⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "c/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "c/2/i", some 19⟩, rules := [{ kind := .permission, who := "mechanical licensing collective", what := "provide monthly reports of noncompliant significant nonblanket licensees to coordinator", refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩, ⟨UsLaw.Cfr.T37.«s210.34», "c/1", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "c/2/ii", some 20⟩, rules := [{ kind := .permission, who := "mechanical licensing collective", what := "prepare and deliver minimum royalty statements to musical work copyright owners", refs := [⟨UsLaw.Cfr.T37.«s210.29», "c", some 17⟩, ⟨UsLaw.Cfr.T37.«s210.34», "c/1", some 17⟩], quote := "" },
-        { kind := .permission, who := "copyright owner", what := "use statement or disclose its contents without restriction once received from collective", refs := [⟨UsLaw.Cfr.T37.«s210.34», "c/2/ii", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "c/2/ii/A", some 21⟩, rules := [{ kind := .prohibition, who := "board and committee members of collective", what := "not access musical work copyright owners' royalty statements", exc := ["copyright owner discloses their own royalty statement"], refs := [⟨UsLaw.Cfr.T37.«s210.34», "c/2/ii", some 20⟩], quote := "" },
-        { kind := .permission, who := "board and committee members of collective", what := "access their own royalty statements from the mechanical licensing collective", refs := [⟨UsLaw.Cfr.T37.«s210.34», "c/2/ii", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "c/2/ii/B", some 22⟩, rules := [{ kind := .prohibition, who := "digital licensee coordinator and board and committee members", what := "not access musical work copyright owners' royalty statements", exc := ["copyright owner discloses their own royalty statement"], refs := [⟨UsLaw.Cfr.T37.«s210.34», "c/2/ii", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "c/3", some 23⟩, rules := [{ kind := .duty, who := "digital licensee coordinator", what := "limit disclosure of Confidential Information to qualifying personnel under confidentiality agreement", refs := [⟨UsLaw.Usc.T17.«s115», "d/5/C", some 301⟩], quote := "" },
-        { kind := .prohibition, who := "digital licensee coordinator", what := "not disclose Confidential Information to board or committee members of coordinator or collective", refs := [⟨UsLaw.Usc.T17.«s115», "d/5/C", some 301⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "c/4", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "c/4/i", some 25⟩, rules := [{ kind := .permission, who := "mechanical licensing collective and digital licensee coordinator", what := "disclose Confidential Information to qualified auditor or outside counsel verifying royalties", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/D", some 269⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "c/4/ii", some 26⟩, rules := [{ kind := .permission, who := "mechanical licensing collective and digital licensee coordinator", what := "disclose Confidential Information to qualified auditor or outside counsel verifying collective royalties", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/L", some 239⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "c/4/iii", some 27⟩, rules := [{ kind := .permission, who := "mechanical licensing collective and digital licensee coordinator", what := "disclose Confidential Information to proceeding representatives or under court order or subpoena", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "c/5", some 28⟩, rules := [{ kind := .prohibition, who := "recipient of Confidential Information", what := "not disclose Confidential Information to anyone else", exc := ["expressly permitted in this section"], refs := [⟨UsLaw.Cfr.T37.«s210.34», "c/4", some 24⟩, ⟨UsLaw.Cfr.T37.«s210.34», "c/6", some 29⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "c/6", some 29⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "promptly disclose total amount held for each disputed work to dispute parties", cond := ["collective places amount on hold for dispute"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "e", some 48⟩, ⟨UsLaw.Cfr.T37.«s210.34», "c/1", some 17⟩], quote := "" },
-        { kind := .duty, who := "mechanical licensing collective", what := "provide written update about held amount within reasonable time upon request", exc := ["provided update within prior three months"], refs := [⟨UsLaw.Cfr.T37.«s210.30», "e", some 48⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "d/1", some 31⟩, rules := [{ kind := .prohibition, who := "mechanical licensing collective", what := "not use Confidential Information for unauthorized purposes", refs := [⟨UsLaw.Usc.T17.«s115», "d", some 56⟩], quote := "" },
-        { kind := .prohibition, who := "recipient of Confidential Information", what := "not use Confidential Information except in performing duties or as permitted", refs := [⟨UsLaw.Cfr.T37.«s210.34», "c/4", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "d/2", some 32⟩, rules := [{ kind := .prohibition, who := "digital licensee coordinator", what := "not use Confidential Information for unauthorized purposes", refs := [⟨UsLaw.Usc.T17.«s115», "d/5/C", some 301⟩], quote := "" },
-        { kind := .prohibition, who := "recipient of Confidential Information", what := "not use Confidential Information except in performing duties or as permitted", refs := [⟨UsLaw.Cfr.T37.«s210.34», "c/4", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "e/1", some 34⟩, rules := [{ kind := .permission, who := "mechanical licensing collective", what := "disclose MLC Internal Information to board and committee members under confidentiality agreement", quote := "" },
-        { kind := .permission, who := "mechanical licensing collective", what := "disclose MLC Internal Information to other individuals in discretion under confidentiality policies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "e/2", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "e/2/i", some 36⟩, rules := [{ kind := .permission, who := "representatives of digital licensee coordinator on collective board or committees", what := "share MLC Internal Information with coordinator personnel under confidentiality agreement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "e/2/ii", some 37⟩, rules := [{ kind := .permission, who := "representatives of digital licensee coordinator on collective board or committees", what := "share MLC Internal Information with coordinator or collective board and committee members", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "e/2/iii", some 38⟩, rules := [{ kind := .permission, who := "representatives of digital licensee coordinator on collective board or committees", what := "share MLC Internal Information with individuals employed by coordinator members", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "e/3", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "e/3/i", some 40⟩, rules := [{ kind := .permission, who := "digital licensee coordinator", what := "disclose DLC Internal Information to coordinator board and committee members under confidentiality agreement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "e/3/ii", some 41⟩, rules := [{ kind := .permission, who := "digital licensee coordinator", what := "disclose DLC Internal Information to collective board and committee members under confidentiality agreement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "e/3/iii", some 42⟩, rules := [{ kind := .permission, who := "digital licensee coordinator", what := "disclose DLC Internal Information to other individuals in discretion under confidentiality policies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "f", some 43⟩, rules := [{ kind := .duty, who := "mechanical licensing collective, digital licensee coordinator, and authorized recipient", what := "implement procedures to safeguard against unauthorized access to Confidential Information", quote := "" },
-        { kind := .duty, who := "mechanical licensing collective and digital licensee coordinator", what := "implement and enforce reasonable policies governing confidentiality of records", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "g", some 44⟩, rules := [{ kind := .duty, who := "relevant parties", what := "maintain written confidentiality agreements until seven years after disclosures cease", amt := "7 years", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.34», "h", some 45⟩, rules := [{ kind := .duty, who := "mechanical licensing collective and digital licensee coordinator", what := "use confidentiality agreements consistent with this section", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45] }
-
-noncomputable def c_s210_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.4», "a", some 0⟩, rules := [{ kind := .permission, who := "compulsory licensee", what := "use returned phonorecord to reduce phonorecord reserve", refs := [⟨UsLaw.Cfr.T37.«s210.2», "g/3", some 9⟩, ⟨UsLaw.Cfr.T37.«s210.2», "g", some 6⟩, ⟨UsLaw.Cfr.T37.«s210.2», "h", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.4», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.4», "b/1", some 2⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "reduce earliest eligible reserve by total returned phonorecords", cond := ["returned phonorecords smaller than earliest eligible reserve"], refs := [⟨UsLaw.Cfr.T37.«s210.2», "g/3/ii", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.4», "b/2", some 3⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "eliminate earliest reserves and reduce next succeeding reserve", cond := ["returned count exceeds earliest reserve but is below total"], refs := [⟨UsLaw.Cfr.T37.«s210.2», "g/3/ii", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.4», "b/3", some 4⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "eliminate all eligible phonorecord reserves", cond := ["returned phonorecords equal or exceed all eligible reserves"], refs := [⟨UsLaw.Cfr.T37.«s210.2», "i", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.4», "c", some 5⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "establish separate phonorecord reserve for each month", exc := ["negative reserve balance exists"], refs := [⟨UsLaw.Cfr.T37.«s210.2», "g/3", some 9⟩, ⟨UsLaw.Cfr.T37.«s210.2», "g/3/ii", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.4», "d", some 6⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "accumulate negative reserve balance and credit subsequent relinquishments against it", cond := ["negative reserve balance exists"], refs := [⟨UsLaw.Cfr.T37.«s210.2», "g/3/ii", some 11⟩, ⟨UsLaw.Cfr.T37.«s210.2», "g", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.4», "e", some 7⟩, rules := [{ kind := .prohibition, who := "compulsory licensee", what := "not establish reserve during negative balance nor negative balance before reserves eliminated", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s210_5 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.5», "", none⟩, rules := [{ kind := .effect, who := "phonorecord", what := "permanently parted with possession upon actual first parting", cond := ["final judgment or insolvency finding within 3 years"], refs := [⟨UsLaw.Cfr.T37.«s210.5», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s210.5», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.5», "a", some 0⟩, rules := [{ kind := .definition, who := "compulsory licensee", what := "corporation or director, officer, or 25 percent beneficial owner", scope := "corporation", refs := [⟨UsLaw.Cfr.T37.«s210.5», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.5», "b", some 1⟩, rules := [{ kind := .definition, who := "compulsory licensee", what := "entity or individual owning 25 percent or more beneficial interest", scope := "non-corporation", refs := [⟨UsLaw.Cfr.T37.«s210.5», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s210_6 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "a", some 0⟩, rules := [{ kind := .other, who := "Copyright Office", what := "not provide printed forms for Monthly Statements", quote := "does not provide printed forms" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "b", some 1⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "identify and include required general content", quote := "clearly and prominently identified as" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "b/1", some 2⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state period covered by Monthly Statement", refs := [⟨UsLaw.Cfr.T37.«s210.6», "b", some 1⟩], quote := "period (month and year) covered" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "b/2", some 3⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state full legal name and assumed names", refs := [⟨UsLaw.Cfr.T37.«s210.6», "b", some 1⟩], quote := "full legal name of the compulsory" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "b/3", some 4⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state full place of business address", exc := ["post office box is only address"], refs := [⟨UsLaw.Cfr.T37.«s210.6», "b", some 1⟩], quote := "full address, including a specific" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "b/4", some 5⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "provide detailed statement called for in (c)", refs := [⟨UsLaw.Cfr.T37.«s210.6», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s210.6», "c", some 10⟩], quote := "detailed statement of all of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "b/5", some 6⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state total royalty payable and computation details", refs := [⟨UsLaw.Cfr.T37.«s210.6», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s210.6», "ii/d", some 36⟩], quote := "total royalty payable to the relevant" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "b/6", some 7⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state amount of applicable late fees", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T37.«s210.6», "b", some 1⟩], quote := "amount of late fees, if" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "b/7", some 8⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "describe action or proceeding and judgment date", cond := ["falls within provisions of § 210.5"], refs := [⟨UsLaw.Cfr.T37.«s210.6», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s210.5», "", none⟩], quote := "clear description of the action" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "b/8", some 9⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "provide instructions to request promotional usage records", refs := [⟨UsLaw.Cfr.T37.«s210.6», "b", some 1⟩], quote := "Detailed instructions on how to request" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "c/i", some 11⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list number of phonorecords made during month", refs := [⟨UsLaw.Cfr.T37.«s210.6», "c", some 10⟩], quote := "number of phonorecords made during" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "c/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "c/ii/A", some 13⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list phonorecords relinquished for non-sale purposes", refs := [⟨UsLaw.Cfr.T37.«s210.6», "c", some 10⟩, ⟨UsLaw.Cfr.T37.«s210.6», "c/ii", some 12⟩], quote := "Relinquished from possession for purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "c/ii/B", some 14⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list phonorecords relinquished for sale without return privilege", refs := [⟨UsLaw.Cfr.T37.«s210.6», "c", some 10⟩, ⟨UsLaw.Cfr.T37.«s210.6», "c/ii", some 12⟩], quote := "Relinquished from possession for purposes of sale without" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "c/ii/C", some 15⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list phonorecords relinquished for sale with return privilege", refs := [⟨UsLaw.Cfr.T37.«s210.6», "c", some 10⟩, ⟨UsLaw.Cfr.T37.«s210.6», "c/ii", some 12⟩], quote := "Relinquished from possession for purposes of sale accompanied" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "c/ii/D", some 16⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list phonorecords returned for credit or exchange", refs := [⟨UsLaw.Cfr.T37.«s210.6», "c", some 10⟩, ⟨UsLaw.Cfr.T37.«s210.6», "c/ii", some 12⟩], quote := "Returned to the compulsory licensee" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "c/ii/E", some 17⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list phonorecords placed in phonorecord reserve", refs := [⟨UsLaw.Cfr.T37.«s210.6», "c", some 10⟩, ⟨UsLaw.Cfr.T37.«s210.6», "c/ii", some 12⟩], quote := "Placed in a phonorecord reserve" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "c/iii", some 18⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list earlier relinquished phonorecords recognized or lapsed", refs := [⟨UsLaw.Cfr.T37.«s210.6», "c", some 10⟩, ⟨UsLaw.Cfr.T37.«s210.2», "g/3/i", some 10⟩, ⟨UsLaw.Cfr.T37.«s210.2», "g/3/ii", some 11⟩], quote := "relinquished from possession during a month" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "c/iv", some 19⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list per unit statutory royalty rate", refs := [⟨UsLaw.Cfr.T37.«s210.6», "c", some 10⟩], quote := "per unit statutory royalty rate" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "c/v", some 20⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list total royalty payable for the item", refs := [⟨UsLaw.Cfr.T37.«s210.6», "c", some 10⟩, ⟨UsLaw.Cfr.T37.«s210.6», "ii/d/C", some 39⟩], quote := "total royalty payable for the month" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "c/vi", some 21⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "provide detailed step-by-step percentage-rate royalty accounting", refs := [⟨UsLaw.Cfr.T37.«s210.6», "c", some 10⟩, ⟨UsLaw.Cfr.T37.«s210.6», "ii", some 23⟩], quote := "detailed and step-by-step accounting" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "i", some 22⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state payable units of sound recording", refs := [⟨UsLaw.Cfr.T37.«s210.6», "c/vi", some 21⟩], quote := "number of plays, constructive plays" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii", some 23⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state total monthly royalty payable per work", refs := [⟨UsLaw.Cfr.T37.«s210.6», "c/vi", some 21⟩, ⟨UsLaw.Cfr.T37.«s210.6», "ii/i", some 24⟩], quote := "total royalty payable for the month" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/i", some 24⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state title of nondramatic musical work", refs := [⟨UsLaw.Cfr.T37.«s210.6», "ii", some 23⟩], quote := "title of the nondramatic musical" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/ii", some 25⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "identify Notice of Intention reference number", cond := ["licensee chose to include code"], refs := [⟨UsLaw.Cfr.T37.«s210.6», "ii", some 23⟩], quote := "reference number or code identifying" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/iii", some 26⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "provide ISRC if known and required tracking code", refs := [⟨UsLaw.Cfr.T37.«s210.6», "ii", some 23⟩], quote := "International Standard Recording Code (ISRC)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/iii/A", some 27⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "provide catalog number and label name", refs := [⟨UsLaw.Cfr.T37.«s210.6», "ii/iii", some 26⟩], quote := "catalog number or numbers and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/iii/B", some 28⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "provide Universal Product Code or similar code", refs := [⟨UsLaw.Cfr.T37.«s210.6», "ii/iii", some 26⟩], quote := "Universal Product Code (UPC) or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/iii/C", some 29⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "provide sound recording identification number", refs := [⟨UsLaw.Cfr.T37.«s210.6», "ii/iii", some 26⟩], quote := "sound recording identification number assigned" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/iv", some 30⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "provide names of principal recording artist", refs := [⟨UsLaw.Cfr.T37.«s210.6», "ii", some 23⟩], quote := "names of the principal recording" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/v", some 31⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "provide playing time of sound recording", exc := ["ringtones or no overtime adjustment"], refs := [⟨UsLaw.Cfr.T37.«s210.6», "ii", some 23⟩], quote := "playing time of the relevant" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/vi", some 32⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "provide percentage share paid to co-owner", cond := ["licensee allocates payment between co-owners"], refs := [⟨UsLaw.Cfr.T37.«s210.6», "ii", some 23⟩, ⟨UsLaw.Cfr.T37.«s210.6», "ii/d/C", some 39⟩], quote := "percentage share paid" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/vii", some 33⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "provide writer names or unique writer identifiers", refs := [⟨UsLaw.Cfr.T37.«s210.6», "ii", some 23⟩], quote := "names of the writer or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/viii", some 34⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "provide ISWC or other unique musical work identifier", refs := [⟨UsLaw.Cfr.T37.«s210.6», "ii", some 23⟩], quote := "International Standard Musical Work Code" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/ix", some 35⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "identify phonorecord configuration or offering and distributor", refs := [⟨UsLaw.Cfr.T37.«s210.6», "ii", some 23⟩], quote := "Identification of the relevant phonorecord" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/d", some 36⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "calculate cents-rate Step 1 shipped phonorecords", refs := [⟨UsLaw.Cfr.T37.«s210.6», "b/5", some 6⟩], quote := "Step 1: Compute the number" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/d/A", some 37⟩, rules := [{ kind := .effect, who := "Step 1 subtotal", what := "excludes phonorecords shipped without return privilege", refs := [⟨UsLaw.Cfr.T37.«s210.6», "ii/d", some 36⟩], quote := "Any phonorecords relinquished from possession" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/d/B", some 38⟩, rules := [{ kind := .effect, who := "Step 1 subtotal", what := "excludes phonorecords relinquished for non-sale purposes", refs := [⟨UsLaw.Cfr.T37.«s210.6», "ii/d", some 36⟩], quote := "relinquished from possession for purposes other" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.6», "ii/d/C", some 39⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "perform steps 2 through 5 and percentage-rate calculations", refs := [⟨UsLaw.Cfr.T37.«s210.6», "b/5", some 6⟩, ⟨UsLaw.Cfr.T37.«s210.5», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
-
-noncomputable def c_s210_7 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "a", some 0⟩, rules := [{ kind := .other, who := "Copyright Office", what := "do not provide printed forms for Annual Statements", quote := "does not provide printed forms" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "b", some 1⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "cover full fiscal year in Annual Statement", quote := "shall cover the full fiscal year" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "c/1", some 3⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state fiscal year covered by Annual Statement", quote := "fiscal year covered by the Annual" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "c/2", some 4⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state legal name and fictitious names used", quote := "full legal name of the compulsory" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "c/3", some 5⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state name and title of management official", cond := ["compulsory licensee is a business organization"], quote := "name and title of the chief" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "c/4", some 6⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state full address or place of business", quote := "full address, including a specific number" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "c/5", some 7⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state detailed information called for in paragraph (d)", refs := [⟨UsLaw.Cfr.T37.«s210.7», "d", some 12⟩], quote := "detailed statement of all of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "c/6", some 8⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state total royalty payable and computation calculations", refs := [⟨UsLaw.Cfr.T37.«s210.6», "", none⟩], quote := "total royalty payable for the fiscal" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "c/7", some 9⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state total sum paid under Monthly Statements", quote := "total sum paid under Monthly Statements" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "c/8", some 10⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "describe action or proceeding including final judgment date", cond := ["compulsory license falls within § 210.5"], refs := [⟨UsLaw.Cfr.T37.«s210.5», "", none⟩], quote := "clear description of the action or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "c/9", some 11⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "state any applicable late fees included in payment", quote := "Any late fees, if applicable, included" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "d/i", some 13⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list number of phonorecords made through fiscal year", quote := "number of phonorecords made through the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "d/ii", some 14⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list number of phonorecords never relinquished from possession", quote := "number of phonorecords which have never" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "d/iii", some 15⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list involuntarily relinquished phonorecords and describe facts", quote := "number of phonorecords involuntarily relinquished from" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "d/iv", some 16⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list phonorecords distributed during all earlier years", quote := "number of phonorecords “distributed” by the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "d/v", some 17⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list phonorecords relinquished for sale with return privilege", quote := "number of phonorecords relinquished from possession" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "d/vi", some 18⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list number of phonorecords distributed during fiscal year", quote := "number of phonorecords “distributed” by the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "d/vii", some 19⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list applicable per unit statutory royalty rate", quote := "per unit statutory royalty rate applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "d/viii", some 20⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list total royalty payable for paragraph (d)(1) item", refs := [⟨UsLaw.Cfr.T37.«s210.7», "d", some 12⟩], quote := "total royalty payable for the fiscal" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "d/ix", some 21⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "identify offerings and list payable units under percentage-rate", refs := [⟨UsLaw.Cfr.T37.«s210.7», "d/ix/A", some 22⟩, ⟨UsLaw.Cfr.T37.«s210.7», "d/ix/B", some 23⟩, ⟨UsLaw.Cfr.T37.«s210.7», "ii/i", some 25⟩], quote := "identify each offering for which royalties" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "d/ix/A", some 22⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list total royalty payable for the fiscal year", refs := [⟨UsLaw.Cfr.T37.«s210.7», "ii/i", some 25⟩], quote := "total royalty payable for the fiscal" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "d/ix/B", some 23⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "list phonorecord identification information required by paragraph (d)(3)", refs := [⟨UsLaw.Cfr.T37.«s210.7», "ii/i", some 25⟩], quote := "phonorecord identification information required by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii", some 24⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "serve Amended Annual Statement within six months of determination", cond := ["public performance royalties have been established"], refs := [⟨UsLaw.Cfr.T37.«s210.7», "ii/i", some 25⟩, ⟨UsLaw.Cfr.T37.«s210.7», "ii/ix/C", some 41⟩], quote := "shall serve an Amended Annual Statement" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/i", some 25⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "include title of nondramatic musical work", quote := "title of the nondramatic musical work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/ii", some 26⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "include reference number or code identifying Notice", cond := ["licensee chose to include code on Notice"], quote := "reference number or code identifying the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/iii", some 27⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "include ISRC and at least one specified identifier", refs := [⟨UsLaw.Cfr.T37.«s210.7», "ii/iii/A", some 28⟩, ⟨UsLaw.Cfr.T37.«s210.7», "ii/iii/B", some 29⟩, ⟨UsLaw.Cfr.T37.«s210.7», "ii/iii/C", some 30⟩], quote := "International Standard Recording Code (ISRC) associated" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/iii/A", some 28⟩, rules := [{ kind := .permission, who := "compulsory licensee", what := "provide catalog numbers and label names", quote := "catalog number or numbers and label" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/iii/B", some 29⟩, rules := [{ kind := .permission, who := "compulsory licensee", what := "provide Universal Product Code or similar code", quote := "Universal Product Code (UPC) or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/iii/C", some 30⟩, rules := [{ kind := .permission, who := "compulsory licensee", what := "provide assigned sound recording identification number", quote := "sound recording identification number assigned by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/iv", some 31⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "include names of principal recording artist or group", quote := "names of the principal recording artist" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/v", some 32⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "include playing time of sound recording", exc := ["ringtone or no overtime adjustment applies"], quote := "playing time of the relevant sound" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/vi", some 33⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "include percentage share paid to copyright owner", cond := ["licensee allocates payments between co-owners"], quote := "percentage share paid" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/vii", some 34⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "include writer names or ISNIs if known", quote := "names for the writer or writers" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/viii", some 35⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "include ISWC or other unique identifier if known", quote := "International Standard Work Code (ISWC) or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/ix", some 36⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "certify Annual Statement examination per AICPA attestation standards", exc := ["accountant determines impracticability under paragraph (f)(2)(ii)"], refs := [⟨UsLaw.Cfr.T37.«s210.7», "ii/ix/A", some 37⟩, ⟨UsLaw.Cfr.T37.«s210.7», "ii/ix/C", some 41⟩], quote := "accountant shall certify that it has" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/ix/A", some 37⟩, rules := [{ kind := .duty, who := "accountant", what := "examine management assertions under AICPA attestation standards", cond := ["certified under paragraph (f)(2)(ii)"], refs := [⟨UsLaw.Cfr.T37.«s210.7», "ii/ix/A/1", some 38⟩, ⟨UsLaw.Cfr.T37.«s210.7», "ii/ix/A/2", some 39⟩], quote := "accountant has conducted an examination in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/ix/A/1", some 38⟩, rules := [{ kind := .other, who := "compulsory licensee", what := "assert processes generated compliant Annual Statements", refs := [⟨UsLaw.Cfr.T37.«s210.7», "ii/ix/C", some 41⟩], quote := "processes used by or on behalf" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/ix/A/2", some 39⟩, rules := [{ kind := .other, who := "compulsory licensee", what := "assert relevant internal controls operated effectively", quote := "internal controls relevant to the processes" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/ix/B", some 40⟩, rules := [{ kind := .duty, who := "accountant", what := "examine supporting evidence and perform necessary procedures", cond := ["certifying under paragraph (f)(2)(ii)"], refs := [⟨UsLaw.Cfr.T37.«s210.7», "ii/ix/A", some 37⟩], quote := "examination included examining, either on a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.7», "ii/ix/C", some 41⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "serve Annual Statement on or before specified deadline", when := "on or before 20th day of sixth month", quote := "served on the copyright owner or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
-
-noncomputable def c_s210_8 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.8», "", none⟩, rules := [{ kind := .duty, who := "compulsory licensee", what := "retain records supporting Annual and Monthly Statements", when := "at least five years from service", refs := [⟨UsLaw.Cfr.T37.«s210.7», "", none⟩], quote := "keep and retain in their possession" }] }],
-    worded := [none] }
-
-noncomputable def c_s210_9 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s210.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s210.9», "", none⟩, rules := [{ kind := .effect, who := "errors", what := "deemed harmless if not materially prejudicing copyright owner", refs := [⟨UsLaw.Usc.T17.«s115», "c/2/J", some 55⟩], quote := "deemed harmless, and shall not render" }] }],
-    worded := [none] }
-
-noncomputable def c_s211_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s211.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s211.1», "a", some 0⟩, rules := [{ kind := .procedure, who := "sender", what := "send communications concerning Semiconductor Chip Protection Act to address in § 201.1(b)", refs := [⟨UsLaw.Cfr.T37.«s201.1», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.1», "b", some 1⟩, rules := [{ kind := .effect, who := "Copyright Office", what := "apply § 201.2 and parts 203 and 204 to Semiconductor Chip Protection Act administration", refs := [⟨UsLaw.Cfr.T37.«s201.2», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.1», "c", some 2⟩, rules := [{ kind := .definition, who := "semiconductor chip product, mask work, fixed, commercially exploited, and owner", what := "have meanings set forth in 17 U.S.C. 901", refs := [⟨UsLaw.Usc.T17.«s901», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s211_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s211.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s211.2», "", none⟩, rules := [{ kind := .effect, who := "document pertaining to mask work", what := "recordable under conditions prescribed in § 201.4", refs := [⟨UsLaw.Usc.T17.«s903», "", none⟩, ⟨UsLaw.Cfr.T37.«s201.4», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s211_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s211.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s211.3», "a", some 0⟩, rules := [{ kind := .effect, who := "§ 201.3", what := "prescribes fees established for services relating to mask works", refs := [⟨UsLaw.Cfr.T37.«s201.3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.3», "b", some 1⟩, rules := [{ kind := .effect, who := "§ 201.6", what := "applies to payment and refund of mask work fees", refs := [⟨UsLaw.Cfr.T37.«s201.6», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s211_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s211.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s211.4», "a", some 0⟩, rules := [{ kind := .procedure, who := "Register of Copyrights", what := "prescribe conditions for registration of mask work claims", refs := [⟨UsLaw.Usc.T17.«s908», "", none⟩], quote := "prescribes conditions for the registration" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.4», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Register of Copyrights", what := "designate Form MW for all mask work applications", quote := "designated “Form MW” to be used" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.4», "b/2", some 3⟩, rules := [{ kind := .permission, who := "owner of mask work or agent", what := "submit application for registration of mask work claim", quote := "may be submitted by the owner" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.4», "b/2/i", some 4⟩, rules := [{ kind := .definition, who := "owner of a mask work", what := "includes party obtaining transfer of all exclusive rights", quote := "owner of a mask work includes" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.4», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "owner of the mask work", what := "be initial owner or obtain totality of rights", refs := [⟨UsLaw.Usc.T17.«s902», "a/1/A", some 2⟩], quote := "must be either the initial owner" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.4», "b/3", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "submit application on Form MW with fee and deposit", refs := [⟨UsLaw.Usc.T17.«s908», "", none⟩, ⟨UsLaw.Cfr.T37.«s211.3», "", none⟩, ⟨UsLaw.Cfr.T37.«s211.5», "", none⟩, ⟨UsLaw.Cfr.T37.«s211.4», "b/1", some 2⟩], quote := "shall be submitted on Form MW" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.4», "b/3/i", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "include declaration of authority and correctness in certification", quote := "declaration that the applicant is authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.4», "b/3/ii", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include signature and typed or printed name if handwritten", quote := "signature of the applicant, accompanied" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.4», "c/1", some 10⟩, rules := [{ kind := .effect, who := "Copyright Office", what := "make only one registration per mask work version", exc := ["applicant alleges invalidity and submits signed affidavit"], refs := [⟨UsLaw.Cfr.T37.«s211.4», "c/2", some 11⟩], quote := "only one registration can generally be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.4», "c/2", some 11⟩, rules := [{ kind := .permission, who := "owner of mask work", what := "separately register unpersonalized gate array and custom metallization", quote := "may separately register the entire unpersonalized" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.4», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.4», "d/1", some 13⟩, rules := [{ kind := .effect, who := "unexploited original mask work elements", what := "constitute one work for single registration and fee", cond := ["fixed at filing and owners are same"], refs := [⟨UsLaw.Cfr.T37.«s211.4», "c/2", some 11⟩], quote := "shall be considered one work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.4», "d/2", some 14⟩, rules := [{ kind := .effect, who := "exploited original mask work elements", what := "constitute one work for single registration and fee", cond := ["fixed at first commercial exploitation and owners same"], refs := [⟨UsLaw.Cfr.T37.«s211.4», "c/2", some 11⟩], quote := "All original mask work elements fixed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.4», "e", some 15⟩, rules := [{ kind := .duty, who := "owner seeking registration", what := "submit entire mask work contribution in most complete form", refs := [⟨UsLaw.Cfr.T37.«s211.4», "c/2", some 11⟩], quote := "must submit the entire original mask" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.4», "f", some 16⟩, rules := [{ kind := .prohibition, who := "Copyright Office", what := "make corrections or amplifications to completed registration record", exc := ["errors or omissions made by Copyright Office"], quote := "no corrections or amplifications can be" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s211_5 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s211.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "Register of Copyrights", what := "prescribe rules for deposit of identifying material", refs := [⟨UsLaw.Usc.T17.«s908», "", none⟩], quote := "prescribes rules pertaining to the deposit" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "deposit four chip reproductions accompanied by layer representations", cond := ["commercially exploited mask work"], refs := [⟨UsLaw.Cfr.T37.«s211.5», "c", some 10⟩, ⟨UsLaw.Cfr.T37.«s211.4», "", none⟩], quote := "four reproductions of the mask work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "visually represent each layer using plastic color overlay sheets", quote := "Sets of plastic color overlay sheets" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "visually represent each layer using composite drawings or plots", quote := "Drawings or plots in composite form" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "visually represent each layer using chip layer photographs", quote := "photograph of each layer of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "b/2", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "reproduce visual representations on 8.5x11 format at 20x magnification", amt := "20 times magnification", quote := "reproduced on material which can be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "b/3/i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "deposit visual representation of work and optionally four reproductions", cond := ["unexploited and contribution represents 20 percent or more"], refs := [⟨UsLaw.Cfr.T37.«s211.5», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T37.«s211.5», "b/1/ii", some 4⟩], quote := "visually perceptible representation of the work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "b/3/ii", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "deposit visual representation revealing totality of contribution", cond := ["unexploited and contribution represents under 20 percent"], quote := "visually perceptible representation of the work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "c/1", some 11⟩, rules := [{ kind := .permission, who := "applicant", what := "withhold up to two layers per five if secret", cond := ["mask work commercially exploited"], refs := [⟨UsLaw.Cfr.T37.«s211.5», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s211.5», "b/2", some 6⟩], quote := "no more than two layers of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "c/1/i", some 12⟩, rules := [{ kind := .definition, who := "identifying portions", what := "printout of design data for withheld layer in microform", quote := "printout of the mask work design" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "c/1/ii", some 13⟩, rules := [{ kind := .definition, who := "identifying portions", what := "visual representations with trade secret portions blocked out", refs := [⟨UsLaw.Cfr.T37.«s211.5», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T37.«s211.5», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T37.«s211.5», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T37.«s211.5», "b/2", some 6⟩], quote := "portions containing sensitive information maintained" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "c/2/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "c/2/i/A", some 16⟩, rules := [{ kind := .definition, who := "identifying portions", what := "microform printout of design data with secret information blocked", quote := "design data pertaining to each withheld" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "c/2/i/B", some 17⟩, rules := [{ kind := .definition, who := "identifying portions", what := "visual representations with secret information blocked out", refs := [⟨UsLaw.Cfr.T37.«s211.5», "b/3/i", some 8⟩], quote := "representations in accordance with paragraph (b)(3)(i)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "c/2/ii", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "accompany identifying portions with single photograph of visible layers", quote := "accompanied by a single photograph of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "d", some 19⟩, rules := [{ kind := .power, who := "Register of Copyrights", what := "grant special relief from deposit requirements", quote := "may decide to grant special relief" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "e/1", some 21⟩, rules := [{ kind := .effect, who := "deposited identifying material", what := "constitutes property of the United States Government", quote := "are the property of the United" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.5», "e/2", some 22⟩, rules := [{ kind := .duty, who := "Copyright Office", what := "retain deposited identifying material during protection period", quote := "shall be retained under the control" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 21, some 22] }
-
-noncomputable def c_s211_6 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s211.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s211.6», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Register of Copyrights", what := "specify methods of affixation and placement of notice", refs := [⟨UsLaw.Usc.T17.«s909», "", none⟩], quote := "specifies methods of affixation and placement" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person affixing notice", what := "ensure notice is legible and viewable upon reasonable examination", quote := "depend upon its being legible under" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.6», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.6», "b/1", some 4⟩, rules := [{ kind := .duty, who := "person affixing notice", what := "include words mask work or designated symbol", quote := "words mask work, the symbol “M”" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.6», "b/2", some 5⟩, rules := [{ kind := .duty, who := "person affixing notice", what := "include name of owner or recognized abbreviation", quote := "name of the owner or owners" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.6», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.6», "c/1", some 7⟩, rules := [{ kind := .effect, who := "gummed or imprinted label on receptacle", what := "constitutes acceptable notice location", quote := "label securely affixed or imprinted upon" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s211.6», "c/2", some 8⟩, rules := [{ kind := .effect, who := "notice imprinted on visible layer of product", what := "constitutes acceptable notice location", quote := "notice imprinted or otherwise affixed in" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s211_7 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s211.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s211.7», "", none⟩, rules := [{ kind := .procedure, who := "person requesting reconsideration", what := "follow reconsideration requirements prescribed in 37 CFR 202.5", exc := ["otherwise required by part 211"], refs := [⟨UsLaw.Cfr.T37.«s202.5», "", none⟩], quote := "requirements prescribed in § 202.5 of" }] }],
-    worded := [none] }
-
-noncomputable def c_s212_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s212.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s212.1», "", none⟩, rules := [{ kind := .effect, who := "part 212", what := "applies to protection and registration of vessel designs", quote := "apply to the protection and registration" }] }],
-    worded := [none] }
-
-noncomputable def c_s212_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s212.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s212.2», "", none⟩, rules := [{ kind := .effect, who := "vessel design registration services", what := "subject to fees prescribed in 37 CFR 201.3", refs := [⟨UsLaw.Cfr.T37.«s201.3», "c", some 5⟩, ⟨UsLaw.Cfr.T37.«s201.3», "d", some 6⟩], quote := "subject to fees prescribed in §§ 201.3(c)" }] }],
-    worded := [none] }
-
-noncomputable def c_s212_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s212.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Copyright Office", what := "accept registration for design made public prior to 1998-10-28", quote := "application for registration will not be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Copyright Office", what := "accept registration for design made public over two years earlier", quote := "made public on a date more" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "Copyright Office", what := "accept registration for design ineligible under 17 USC 1302", refs := [⟨UsLaw.Usc.T17.«s1302», "", none⟩], quote := "design ineligible for any of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "b", some 4⟩, rules := [{ kind := .effect, who := "application", what := "considered filed when Form D-VH, deposit, and fee received", quote := "considered filed with the Copyright Office" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "c", some 8⟩, rules := [{ kind := .permission, who := "owner of design or agent", what := "apply for registration of eligible design", quote := "may be made only by the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "d", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "make registration on Form D-VH", quote := "Registration must be made on Form" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "e", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "submit deposit material conforming to specified sheet and drawing rules", refs := [⟨UsLaw.Cfr.T37.«s201.3», "c", some 5⟩, ⟨UsLaw.Usc.T17.«s1306», "", none⟩, ⟨UsLaw.Usc.T17.«s1311», "", none⟩, ⟨UsLaw.Usc.T17.«s1312», "a", some 0⟩, ⟨UsLaw.Usc.T17.«s1312», "b", some 5⟩, ⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "Identification of the design to be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "ii", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "use broken lines solely for illustrative non-claimed structure", quote := "broken lines in drawings depicting the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "ii/1", some 12⟩, rules := [{ kind := .duty, who := "applicant seeking foreign priority", what := "provide foreign application filing date", refs := [⟨UsLaw.Usc.T17.«s1311», "", none⟩], quote := "Identification of the filing date of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "ii/2", some 13⟩, rules := [{ kind := .duty, who := "applicant seeking foreign priority", what := "provide foreign country name", refs := [⟨UsLaw.Usc.T17.«s1311», "", none⟩], quote := "Identification of the foreign country in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "ii/3", some 14⟩, rules := [{ kind := .duty, who := "applicant seeking foreign priority", what := "provide foreign application serial number or identifier", refs := [⟨UsLaw.Usc.T17.«s1311», "", none⟩], quote := "serial number or any other identifying" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "ii/4", some 15⟩, rules := [{ kind := .duty, who := "applicant seeking foreign priority", what := "provide certified copy of foreign application", refs := [⟨UsLaw.Usc.T17.«s1311», "", none⟩], quote := "certified copy of the foreign application" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "ii/5", some 16⟩, rules := [{ kind := .duty, who := "applicant seeking foreign priority", what := "provide English translation and translator statement", cond := ["foreign application in language other than English"], refs := [⟨UsLaw.Usc.T17.«s1311», "", none⟩], quote := "translation of the foreign application and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "ii/6", some 17⟩, rules := [{ kind := .duty, who := "applicant seeking foreign priority", what := "provide proof of reciprocity if requested by Copyright Office", quote := "proof that the foreign country in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.3», "ii/6/i", some 18⟩, rules := [{ kind := .effect, who := "registration of vessel design", what := "effective on date of publication by Copyright Office", quote := "Effective date of registration is the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s212_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s212.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s212.4», "a/1", some 1⟩, rules := [{ kind := .effect, who := "design notice", what := "satisfies requirements of 17 U.S.C. 1306", cond := ["deemed acceptable under this part"], refs := [⟨UsLaw.Usc.T17.«s1306», "", none⟩, ⟨UsLaw.Usc.T17.«s1307», "", none⟩], quote := "notice deemed acceptable under this part" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.4», "a/2", some 2⟩, rules := [{ kind := .effect, who := "design notice", what := "acceptable if legible and viewable upon reasonable examination", quote := "acceptability of a design notice under these regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.4», "b", some 3⟩, rules := [{ kind := .permission, who := "owner of registered design", what := "substitute registration number for year and owner name in notice", cond := ["design has been registered"], quote := "registration number may be included in the design notice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.4», "b/1", some 4⟩, rules := [{ kind := .definition, who := "elements of a design notice", what := "words Protected Design, Prot'd Des., encircled D, or *D*", quote := "words “Protected Design”, the abbreviation “Prot'd Des.”" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.4», "b/2", some 5⟩, rules := [{ kind := .definition, who := "elements of a design notice", what := "year date on which protection for design commenced", quote := "year of the date on which protection" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.4», "b/3", some 6⟩, rules := [{ kind := .definition, who := "elements of a design notice", what := "owner name, recognized abbreviation, or accepted alternative designation", quote := "name of the owner, an abbreviation" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.4», "c", some 7⟩, rules := [{ kind := .permission, who := "owner", what := "use distinctive identification in lieu of name in notice", cond := ["recorded by Register pursuant to § 212.5 before registration"], refs := [⟨UsLaw.Cfr.T37.«s212.5», "", none⟩, ⟨UsLaw.Cfr.T37.«s212.4», "b/3", some 6⟩], quote := "distinctive identification of an owner may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.4», "d", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.4», "d/1", some 9⟩, rules := [{ kind := .effect, who := "design notice", what := "acceptable if in close proximity to 33 CFR 181.23 identification number", refs := [⟨UsLaw.Cfr.T33.«s181.23», "", none⟩], quote := "close proximity to the identification number" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.4», "d/2", some 10⟩, rules := [{ kind := .effect, who := "design notice", what := "acceptable if in close proximity to driver's console in plain view", quote := "close proximity to the driver's console" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.4», "d/3", some 11⟩, rules := [{ kind := .effect, who := "design notice", what := "acceptable if in close proximity to capacity marking", cond := ["vessel length 20 feet or less", "governed by 33 CFR 183.21"], refs := [⟨UsLaw.Cfr.T33.«s183.21», "", none⟩], quote := "close proximity to the capacity marking" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.4», "d/4", some 12⟩, rules := [{ kind := .effect, who := "design notice", what := "acceptable if in close proximity to vessel make or model designation", quote := "close proximity to the make and/or model" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s212_5 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s212.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s212.5», "a", some 0⟩, rules := [{ kind := .permission, who := "owner of a vessel design", what := "record distinctive identification with Register of Copyrights", refs := [⟨UsLaw.Usc.T17.«s1306», "", none⟩], quote := "may record a distinctive identification with the Register" },
-        { kind := .prohibition, who := "owner", what := "use distinctive identification in design notice before recordation with Register", quote := "may not be used in a design notice before" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.5», "b", some 1⟩, rules := [{ kind := .other, who := "Copyright Office", what := "does not provide forms for recording distinctive identifications", quote := "Copyright Office does not provide forms" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.5», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.5», "c/1", some 3⟩, rules := [{ kind := .duty, who := "applicant recording distinctive identification", what := "submit name and address of owner", refs := [⟨UsLaw.Cfr.T37.«s212.5», "c", some 2⟩], quote := "name and address of the owner" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.5», "c/2", some 4⟩, rules := [{ kind := .duty, who := "applicant recording distinctive identification", what := "submit owner's statement of entitlement to use distinctive identification", refs := [⟨UsLaw.Cfr.T37.«s212.5», "c", some 2⟩], quote := "statement of the owner that he/she is entitled" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.5», "c/3", some 5⟩, rules := [{ kind := .duty, who := "applicant recording distinctive identification", what := "submit statement or depiction of identification", refs := [⟨UsLaw.Cfr.T37.«s212.5», "c", some 2⟩], quote := "statement or depiction of the identification" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.5», "c/4", some 6⟩, rules := [{ kind := .duty, who := "applicant recording distinctive identification", what := "submit recordation fee prescribed in § 201.3(c)", refs := [⟨UsLaw.Cfr.T37.«s212.5», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s201.3», "c", some 5⟩], quote := "recordation fee in the amount prescribed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.5», "d", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "mail document to address specified in § 201.1(b)(2)", refs := [⟨UsLaw.Cfr.T37.«s201.1», "b/2", some 3⟩], quote := "document should be mailed to the address" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s212_6 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s212.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s212.6», "", none⟩, rules := [{ kind := .procedure, who := "person recording vessel design document", what := "comply with § 201.4 conditions for recordation of transfers and documents", refs := [⟨UsLaw.Cfr.T37.«s201.4», "", none⟩], quote := "conditions prescribed in § 201.4 of this chapter" }] }],
-    worded := [none] }
-
-noncomputable def c_s212_7 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s212.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s212.7», "", none⟩, rules := [{ kind := .procedure, who := "applicant requesting reconsideration", what := "follow § 202.5 requirements for reconsideration of refusals to register", exc := ["otherwise required by this part"], refs := [⟨UsLaw.Cfr.T37.«s202.5», "", none⟩], quote := "requirements prescribed in § 202.5 of this chapter" }] }],
-    worded := [none] }
-
-noncomputable def c_s212_8 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s212.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Copyright Office", what := "prescribes conditions for correcting clerical or typographical errors in registration", refs := [⟨UsLaw.Usc.T17.«s1319», "", none⟩], quote := "prescribes conditions relating to the correction" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "a/2", some 2⟩, rules := [{ kind := .definition, who := "basic registration", what := "registration of vessel design made under 17 U.S.C. 1310 through 1314", refs := [⟨UsLaw.Usc.T17.«s1310», "", none⟩, ⟨UsLaw.Usc.T17.«s1311», "", none⟩, ⟨UsLaw.Usc.T17.«s1312», "", none⟩, ⟨UsLaw.Usc.T17.«s1313», "", none⟩, ⟨UsLaw.Usc.T17.«s1314», "", none⟩], quote := "basic registration means registration of a vessel design" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "Copyright Office", what := "correct basic registration information except pursuant to § 212.8", exc := ["Copyright Office rectifies its own clerical or typographical error"], refs := [⟨UsLaw.Cfr.T37.«s212.8», "", none⟩], quote := "No correction of the information in a basic registration" },
-        { kind := .effect, who := "basic registration error", what := "only clerical or typographical errors subject to correction", quote := "Correction will be made only of clerical or typographical" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "b", some 4⟩, rules := [{ kind := .duty, who := "Copyright Office", what := "correct clerical or typographical error upon application of owner or agent", when := "at any time after registration", quote := "Copyright Office will correct a clerical or typographical error" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1/i", some 7⟩, rules := [{ kind := .duty, who := "applicant to correct registration", what := "submit make and model of vessel embodying registered design", refs := [⟨UsLaw.Cfr.T37.«s212.8», "c/1", some 6⟩], quote := "make and model of the vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1/ii", some 8⟩, rules := [{ kind := .duty, who := "applicant to correct registration", what := "submit registration number of basic registration", refs := [⟨UsLaw.Cfr.T37.«s212.8», "c/1", some 6⟩], quote := "registration number of the basic registration" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1/iii", some 9⟩, rules := [{ kind := .duty, who := "applicant to correct registration", what := "submit year when basic registration was completed", refs := [⟨UsLaw.Cfr.T37.«s212.8», "c/1", some 6⟩], quote := "year when the basic registration was completed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1/iv", some 10⟩, rules := [{ kind := .duty, who := "applicant to correct registration", what := "submit designer and owner names appearing in basic registration", refs := [⟨UsLaw.Cfr.T37.«s212.8», "c/1", some 6⟩], quote := "name or names of the designer or designers" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1/v", some 11⟩, rules := [{ kind := .duty, who := "applicant to correct registration", what := "submit space number and heading where error occurred", refs := [⟨UsLaw.Cfr.T37.«s212.8», "c/1", some 6⟩], quote := "space number and heading or description" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1/vi", some 12⟩, rules := [{ kind := .duty, who := "applicant to correct registration", what := "submit transcription of erroneous information in basic registration", refs := [⟨UsLaw.Cfr.T37.«s212.8», "c/1", some 6⟩], quote := "transcription of the erroneous information" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1/vii", some 13⟩, rules := [{ kind := .duty, who := "applicant to correct registration", what := "submit statement of correct information as it should have appeared", refs := [⟨UsLaw.Cfr.T37.«s212.8», "c/1", some 6⟩], quote := "statement of the correct information" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1/viii", some 14⟩, rules := [{ kind := .permission, who := "applicant to correct registration", what := "provide explanation of error or correction", refs := [⟨UsLaw.Cfr.T37.«s212.8», "c/1", some 6⟩], quote := "explanation of the error or its correction" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1/ix", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1/ix/A", some 16⟩, rules := [{ kind := .duty, who := "applicant to correct registration", what := "submit name and address for application correspondence", refs := [⟨UsLaw.Cfr.T37.«s212.8», "c/1", some 6⟩], quote := "which the correspondence concerning the application" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1/ix/B", some 17⟩, rules := [{ kind := .duty, who := "applicant to correct registration", what := "submit name and address for mailing certificate of correction", refs := [⟨UsLaw.Cfr.T37.«s212.8», "c/1", some 6⟩], quote := "which the certificate of correction should be mailed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1/x", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1/x/A", some 19⟩, rules := [{ kind := .duty, who := "applicant to correct registration", what := "provide signature of owner or duly authorized agent", refs := [⟨UsLaw.Cfr.T37.«s212.8», "c/1", some 6⟩], quote := "typed, printed, or handwritten signature of the owner" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1/x/B", some 20⟩, rules := [{ kind := .duty, who := "applicant to correct registration", what := "provide signature date and printed name if handwritten", refs := [⟨UsLaw.Cfr.T37.«s212.8», "c/1", some 6⟩], quote := "date of the signature and, if the signature is handwritten" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/1/x/C", some 21⟩, rules := [{ kind := .duty, who := "applicant to correct registration", what := "certify signing authority and correctness to best of knowledge", refs := [⟨UsLaw.Cfr.T37.«s212.8», "c/1", some 6⟩], quote := "statement that the person signing the application" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/2", some 22⟩, rules := [{ kind := .procedure, who := "applicant to correct registration", what := "use Form DC prescribed by Copyright Office", refs := [⟨UsLaw.Cfr.T37.«s212.8», "c/1", some 6⟩], quote := "form prescribed by the Copyright Office for the foregoing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "c/3", some 23⟩, rules := [{ kind := .prohibition, who := "applicant to correct registration", what := "submit copies, phonorecords, or supporting documents with application", quote := "Copies, phonorecords or supporting documents cannot be made part" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s212.8», "d", some 24⟩, rules := [{ kind := .procedure, who := "applicant to correct registration", what := "pay filing fee prescribed in § 201.3(c)", refs := [⟨UsLaw.Cfr.T37.«s201.3», "c", some 5⟩], quote := "filing fee for an application to correct" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s220_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s220.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s220.1», "", none⟩, rules := [{ kind := .other, who := "subchapter", what := "definitions apply for purposes of this subchapter", quote := "For purposes of this subchapter" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.1», "a", some 0⟩, rules := [{ kind := .definition, who := "active proceeding", what := "claim with filed proof of service and no timely opt-out notice", amt := "60 days", quote := "Active proceeding denotes a claim in which" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.1», "b", some 1⟩, rules := [{ kind := .definition, who := "authorized representative", what := "non-attorney authorized under this subchapter to represent party before Board", quote := "Authorized representative means a person, other than legal counsel" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.1», "c", some 2⟩, rules := [{ kind := .definition, who := "bad-faith conduct", what := "pursuing claim, counterclaim, or defense improperly or without reasonable basis", quote := "Bad-faith conduct occurs when a party pursues" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.1», "d", some 3⟩, rules := [{ kind := .definition, who := "default determination", what := "final determination issued under 17 U.S.C. 1506(u) when respondent defaults", refs := [⟨UsLaw.Usc.T17.«s1506», "u", some 91⟩], quote := "Default determination is a final determination issued as part" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.1», "e", some 4⟩, rules := [{ kind := .definition, who := "final determination", what := "binding decision that concludes active Board proceeding", quote := "Final determination is a decision that concludes an active" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.1», "f", some 5⟩, rules := [{ kind := .definition, who := "initial notice", what := "notice described in 17 U.S.C. 1506(g) served on respondent with claim", refs := [⟨UsLaw.Usc.T17.«s1506», "g", some 26⟩], quote := "Initial notice means the notice described in 17 U.S.C. 1506(g)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.1», "g", some 6⟩, rules := [{ kind := .definition, who := "second notice", what := "notice of proceeding sent by Board under 17 U.S.C. 1506(h)", refs := [⟨UsLaw.Usc.T17.«s1506», "h", some 50⟩], quote := "Second notice means the notice of a proceeding sent" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.1», "h", some 7⟩, rules := [{ kind := .definition, who := "standard interrogatories", what := "written questions provided by Board that party must answer in discovery", quote := "Standard interrogatories are written questions provided by the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.1», "h/i", some 8⟩, rules := [{ kind := .definition, who := "standard requests for the production of documents", what := "written requests provided by Board requiring production of documents or evidence", quote := "Standard requests for the production of documents are written requests" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s220_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s220.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s220.2», "", none⟩, rules := [{ kind := .establishment, who := "Copyright Claims Board", what := "alternative forum to Federal court for certain copyright-related claims", quote := "Copyright Claims Board (Board) is an alternative forum" }] }],
-    worded := [none] }
-
-noncomputable def c_s220_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s220.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s220.3», "", none⟩, rules := [{ kind := .power, who := "Copyright Claims Board", what := "issue handbook explaining Board practices and procedures", quote := "Copyright Claims Board may issue a handbook" },
-        { kind := .effect, who := "handbook", what := "will not override any existing statute or regulation", quote := "handbook will not override any existing statute" }] }],
-    worded := [none] }
-
-noncomputable def c_s220_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s220.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s220.4», "", none⟩, rules := [{ kind := .procedure, who := "calculating deadlines", what := "extend deadline start or end date falling on weekend/holiday to next workday", when := "falls on weekend or Federal holiday", scope := "this subchapter", quote := "extended to the next Federal workday" },
-        { kind := .procedure, who := "document subject to deadline", what := "submit to eCCB by 11:59 p.m. ET or dispatch by deadline date", when := "by 11:59 p.m. Eastern Time on deadline", quote := "submitted to the Board's electronic filing system" }] }],
-    worded := [none] }
-
-noncomputable def c_s220_5 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s220.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "submitting party", what := "submit listed requests and responses via eCCB fillable form", exc := ["subchapter provides otherwise", "Board orders otherwise"], refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩], quote := "documents listed under this subsection shall be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "submitting party", what := "limit tier one requests and responses on eCCB to 4,000 characters", amt := "4000 characters", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/v", some 6⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/vi", some 7⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/vii", some 8⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/viii", some 9⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/ix", some 10⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/x", some 11⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xi", some 12⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xii", some 13⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xiii", some 14⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xiv", some 15⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xv", some 16⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xvi", some 17⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xvii", some 18⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xix", some 19⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xx", some 20⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xxi", some 21⟩], quote := "be limited to 4,000 characters" },
-        { kind := .permission, who := "party", what := "submit response to tier one request within seven days of filing", when := "within seven days of filing", quote := "Any party may submit a response to a request" },
-        { kind := .prohibition, who := "Copyright Claims Board", what := "grant tier one request before response time expires", exc := ["request is consented to by all parties"], quote := "Board will not grant a request before the time" },
-        { kind := .prohibition, who := "submitting party", what := "file reply to tier one response absent leave of Board", exc := ["leave of the Board"], quote := "There shall be no replies from a party" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/v", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/vi", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/vii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/viii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/ix", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/x", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xi", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xiii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xiv", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xv", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xvi", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xvii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xix", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xx", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xxi", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩, rules := [{ kind := .procedure, who := "submitting party", what := "limit tier two requests and responses on eCCB to 10,000 characters", amt := "10000 characters", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2/i", some 23⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2/ii", some 24⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2/iii", some 25⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2/iv", some 26⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2/v", some 27⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2/vi", some 28⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2/vii", some 29⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2/viii", some 30⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2/ix", some 31⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2/x", some 32⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2/xi", some 33⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2/xii", some 34⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2/xiii", some 35⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2/xiv", some 36⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2/xv", some 37⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2/xvi", some 38⟩], quote := "be limited to 10,000 characters" },
-        { kind := .permission, who := "party", what := "file response to tier two request within 14 days of filing", when := "within 14 days of filing", quote := "Any party may file a response within 14 days" },
-        { kind := .prohibition, who := "Copyright Claims Board", what := "grant tier two request before response time expires", exc := ["request is consented to by all parties"], quote := "Board will not grant a request before the time to submit" },
-        { kind := .prohibition, who := "submitting party", what := "file reply to tier two response absent leave of Board", exc := ["leave of the Board"], quote := "There shall be no replies from a party that submits" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/i", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/ii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/iii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/iv", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/v", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/vi", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/vii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/viii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/ix", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/x", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/xi", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/xii", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/xiii", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/xiv", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/xv", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "a/2/xvi", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/1", some 40⟩, rules := [{ kind := .procedure, who := "submitting party", what := "upload tier three written submissions to eCCB meeting format requirements", exc := ["Board orders otherwise"], refs := [⟨UsLaw.Cfr.T37.«s220.5», "b/2", some 47⟩], quote := "written submissions not identified as tier one or tier two" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/1/i", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/1/ii", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/1/iii", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/1/iv", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/1/v", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/1/vi", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2/i", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2/ii", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2/iii", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2/iv", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2/v", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2/vi", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2/vii", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2/viii", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2/ix", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2/x", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2/xi", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2/xii", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2/xiii", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2/xiv", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "b/2/xv", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "c", some 63⟩, rules := [{ kind := .prohibition, who := "party", what := "submit replies to responses to requests or written submissions", exc := ["written testimony under § 222.15", "subchapter provides", "Board permits"], refs := [⟨UsLaw.Cfr.T37.«s222.15», "", none⟩], quote := "replies to any responses to requests or written submissions shall not be permitted" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.5», "d", some 64⟩, rules := [{ kind := .procedure, who := "party", what := "submit unlisted request to Board by filing under paragraph (a)(1)", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/1/xxi", some 21⟩], quote := "Any requests to the Board not specified in this part" },
-        { kind := .duty, who := "Copyright Claims Board", what := "advise parties whether unlisted request is permitted and response timing", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1/xxi", some 21⟩], quote := "Board shall advise the parties whether the request" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64] }
-
-noncomputable def c_s221_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s221.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s221.1», "a", some 0⟩, rules := [{ kind := .prohibition, who := "claimant or counterclaimant", what := "assert infringement before Board without completed application, deposit, and fee delivered", exc := ["registration certificate issued or not refused"], quote := "may not be asserted before the Copyright Claims Board" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s221.1», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant or counterclaimant", what := "indicate pending registration on notice and include assigned service request number", cond := ["work has not yet been registered"], quote := "must indicate on its claim or counterclaim notice" },
-        { kind := .power, who := "Copyright Claims Board", what := "hold proceeding in abeyance pending registration", quote := "issue an order holding the proceeding in abeyance" },
-        { kind := .duty, who := "Copyright Claims Board", what := "dismiss proceeding without prejudice if registration application was refused", quote := "must dismiss the proceeding without prejudice if it is notified" },
-        { kind := .power, who := "Copyright Claims Board", what := "dismiss claim or counterclaim without prejudice upon 30 days notice", cond := ["proceeding held in abeyance for more than one year"], amt := "30 days; 1 year", quote := "may dismiss the claim or counterclaim without prejudice" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s221_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s221.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s221.2», "a", some 0⟩, rules := [{ kind := .right, who := "claimant or counterclaimant", what := "expedite copyright registration application under this section", scope := "CCB infringement claims", quote := "is eligible to expedite a copyright" },
-        { kind := .definition, who := "small claims expedited registration", what := "process of expediting copyright registration application under this section", quote := "This process shall be known as" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s221.2», "b", some 1⟩, rules := [{ kind := .procedure, who := "claimant or counterclaimant", what := "initiate small claims expedited registration process", cond := ["completed registration application", "abeyance order with permission or active proceeding"], refs := [⟨UsLaw.Cfr.T37.«s221.1», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s201.3», "d", some 6⟩], quote := "small claims expedited registration process can" },
-        { kind := .duty, who := "qualifying claimant or counterclaimant", what := "make request and pay required fee", refs := [⟨UsLaw.Cfr.T37.«s201.3», "d", some 6⟩], quote := "must make a request and pay" },
-        { kind := .prohibition, who := "parties", what := "not attempt to initiate small claims expedited registration using eCO", quote := "Parties must not attempt to initiate" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s221.2», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "pay small claims expedited registration fee in prescribed amount", refs := [⟨UsLaw.Cfr.T37.«s201.3», "c", some 5⟩], quote := "must be made for the appropriate" },
-        { kind := .effect, who := "small claims expedited registration fee", what := "accelerates registration for qualifying party and does not offset registration fee", quote := "is in addition to, and does" },
-        { kind := .duty, who := "applicant", what := "submit small claims expedited registration fee electronically to Board not eCO", quote := "must be submitted electronically to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s221.2», "ii", some 3⟩, rules := [{ kind := .duty, who := "claimant or counterclaimant", what := "follow website instructions to make electronic payments by Pay.gov", quote := "shall follow instructions on the Copyright" },
-        { kind := .prohibition, who := "applicants", what := "not use deposit account to pay for expedited registration", quote := "Applicants may not use a deposit" },
-        { kind := .effect, who := "small claims expedited registration fee", what := "is not refundable", exc := ["request denied under paragraph (d)"], refs := [⟨UsLaw.Cfr.T37.«s221.2», "c", some 2⟩], quote := "fee is not refundable, unless the" },
-        { kind := .duty, who := "Copyright Office", what := "notify applicant of request denial and regular examination", cond := ["failed to pay fee or unduly burdensome"], quote := "Office will notify the applicant that" },
-        { kind := .duty, who := "Copyright Office", what := "make every attempt to examine application within 10 business days", cond := ["request for expedited registration is granted"], quote := "will make every attempt to examine" },
-        { kind := .duty, who := "Copyright Office", what := "apply same practices and procedures when examining copyright registration claim", quote := "will apply the same practices and" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s222_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.1», "", none⟩, rules := [{ kind := .effect, who := "Board", what := "is not bound by Federal Rules of Civil Procedure or Evidence", quote := "Board is not bound by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s222_10 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "a", some 0⟩, rules := [{ kind := .duty, who := "counterclaim respondent", what := "file response via eCCB using Board form", when := "within 30 days of compliant notification", refs := [⟨UsLaw.Cfr.T37.«s224.1», "", none⟩], quote := "shall file a response to the counterclaim" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "b/1", some 2⟩, rules := [{ kind := .duty, who := "counterclaim respondent", what := "include contact info for each respondent filing", refs := [⟨UsLaw.Cfr.T37.«s222.10», "b", some 1⟩], quote := "The name, mailing address, phone number," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "b/2", some 3⟩, rules := [{ kind := .duty, who := "counterclaim respondent", what := "include statement disputing asserted facts", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T37.«s222.10», "b", some 1⟩], quote := "A short statement, if applicable, disputing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "b/3", some 4⟩, rules := [{ kind := .duty, who := "counterclaim respondent", what := "describe dispute, defenses, and noninfringement reasons", cond := ["infringement counterclaim asserted"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/i", some 7⟩, ⟨UsLaw.Usc.T17.«s107», "", none⟩], quote := "a statement describing in detail the dispute" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "b/4", some 5⟩, rules := [{ kind := .duty, who := "counterclaim respondent", what := "describe dispute, defenses, and infringement reasons", cond := ["declaration of noninfringement counterclaim asserted"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/ii", some 8⟩], quote := "a statement describing in detail the dispute" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "b/5", some 6⟩, rules := [{ kind := .duty, who := "counterclaim respondent", what := "describe dispute, defenses, and why no misrepresentation", cond := ["misrepresentation counterclaim asserted"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/iii", some 9⟩], quote := "a statement describing in detail the dispute" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "b/6", some 7⟩, rules := [{ kind := .duty, who := "counterclaim respondent", what := "describe dispute, defenses, and lack of merit", cond := ["counterclaim arising under agreement asserted"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/iv", some 12⟩], quote := "a statement describing in detail the dispute" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "b/7", some 8⟩, rules := [{ kind := .duty, who := "counterclaim respondent", what := "certify under penalty of perjury with typed signature", refs := [⟨UsLaw.Cfr.T37.«s222.10», "b", some 1⟩], quote := "A certification under penalty of perjury by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "c", some 9⟩, rules := [{ kind := .permission, who := "counterclaim respondent", what := "include material setting forth facts of claim", quote := "counterclaim respondent may also include, as attachments" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "c/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "c/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "c/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "c/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "c/6", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "c/7", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.10», "d", some 17⟩, rules := [{ kind := .effect, who := "failure to file response", what := "may constitute default under 17 U.S.C. 1506(u)", refs := [⟨UsLaw.Usc.T17.«s1506», "u", some 91⟩], quote := "may constitute a default under 17 U.S.C." },
-        { kind := .power, who := "Board", what := "begin default proceedings under part 227", cond := ["failure to timely file counterclaim response"], quote := "the Board may begin default proceedings under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s222_11 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "issue initial scheduling order through eCCB", when := "upon fee payment and 14-day completion", refs := [⟨UsLaw.Cfr.T37.«s201.3», "g", some 9⟩, ⟨UsLaw.Cfr.T37.«s222.7», "", none⟩], quote := "the Board shall issue an initial scheduling" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "include deadline for respondent response to claim", refs := [⟨UsLaw.Cfr.T37.«s222.11», "b", some 1⟩], quote := "Filing of a response to the claim" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "include pre-discovery conference date with Officer", refs := [⟨UsLaw.Cfr.T37.«s222.11», "b", some 1⟩], quote := "A pre-discovery conference with a Copyright Claims" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "include deadline for responses to standard interrogatories", refs := [⟨UsLaw.Cfr.T37.«s222.11», "b", some 1⟩], quote := "Service of responses to standard interrogatories;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "include deadline for document production response", refs := [⟨UsLaw.Cfr.T37.«s222.11», "b", some 1⟩], quote := "Service of documents in response to standard" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "include deadline for additional discovery leave requests", refs := [⟨UsLaw.Cfr.T37.«s222.11», "b", some 1⟩], quote := "Requests for leave to seek additional discovery;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "include date for close of discovery", refs := [⟨UsLaw.Cfr.T37.«s222.11», "b", some 1⟩], quote := "Close of discovery;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "b/7", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "include post-discovery conference date with Officer", refs := [⟨UsLaw.Cfr.T37.«s222.11», "b", some 1⟩], quote := "A post-discovery conference with an Officer to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "b/8", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "include deadline for written testimony and responses", refs := [⟨UsLaw.Cfr.T37.«s222.11», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s222.15», "", none⟩], quote := "Filing of each party's written testimony and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "c", some 10⟩, rules := [{ kind := .power, who := "Board", what := "hold additional conferences", quote := "Board may hold additional conferences, at its" },
-        { kind := .procedure, who := "requesting party", what := "follow conference procedures under § 220.5(a)(1)", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "follow the procedures set forth in § 220.5(a)(1)" },
-        { kind := .procedure, who := "Board", what := "hold all conferences virtually", quote := "All conferences shall be held virtually." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "d/1", some 12⟩, rules := [{ kind := .power, who := "Board", what := "amend scheduling order upon counterclaim clearance", refs := [⟨UsLaw.Cfr.T37.«s224.1», "c/1", some 6⟩], quote := "The Board may amend the initial scheduling" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "d/2", some 13⟩, rules := [{ kind := .power, who := "Board", what := "amend scheduling order upon party request", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "Upon request of one or more of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "d/3", some 14⟩, rules := [{ kind := .power, who := "Board", what := "amend scheduling order for conferences, hearings, stay", refs := [⟨UsLaw.Cfr.T37.«s222.11», "d", some 11⟩], quote := "As necessary to adjust the schedule for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "d/4", some 15⟩, rules := [{ kind := .power, who := "Board", what := "amend scheduling order to facilitate settlement", refs := [⟨UsLaw.Cfr.T37.«s222.18», "", none⟩], quote := "As necessary to facilitate settlement pursuant to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "d/5", some 16⟩, rules := [{ kind := .power, who := "Board", what := "amend scheduling order upon own initiative", refs := [⟨UsLaw.Cfr.T37.«s222.11», "d", some 11⟩], quote := "Upon its own initiative in the interests" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s222_12 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.12», "a", some 0⟩, rules := [{ kind := .right, who := "claimant", what := "amend claim after noncompliance notification", refs := [⟨UsLaw.Cfr.T37.«s224.1», "c/2", some 7⟩, ⟨UsLaw.Usc.T17.«s1506», "f/1/B", some 17⟩], quote := "may freely amend any part of the" },
-        { kind := .right, who := "claimant", what := "amend compliant claim once before service", refs := [⟨UsLaw.Cfr.T37.«s224.1», "c/1", some 6⟩], quote := "may freely amend the claim once as" },
-        { kind := .duty, who := "claimant", what := "submit amended claim for compliance review", refs := [⟨UsLaw.Cfr.T37.«s224.1», "a", some 0⟩], quote := "shall be submitted for compliance review under" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.12», "b", some 1⟩, rules := [{ kind := .prohibition, who := "claimant", what := "amend claim during opt-out period for respondent", quote := "A claimant may not amend a claim" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.12», "c", some 2⟩, rules := [{ kind := .right, who := "counterclaimant", what := "amend counterclaim once before response filed", quote := "may freely amend its counterclaim once as" },
-        { kind := .effect, who := "amended counterclaim filing", what := "suspends time for responding to counterclaim", refs := [⟨UsLaw.Cfr.T37.«s222.12», "c", some 2⟩], quote := "filing of any amended counterclaim shall suspend" },
-        { kind := .duty, who := "counterclaimant", what := "submit amended counterclaim for compliance review", refs := [⟨UsLaw.Cfr.T37.«s224.1», "a", some 0⟩], quote := "counterclaim shall be submitted for compliance review" },
-        { kind := .right, who := "counterclaimant", what := "amend noncompliant counterclaim under 17 U.S.C. 1506(f)(2)", refs := [⟨UsLaw.Cfr.T37.«s224.1», "c/2", some 7⟩, ⟨UsLaw.Usc.T17.«s1506», "f/2", some 21⟩], quote := "may amend any part of the counterclaim" },
-        { kind := .duty, who := "counterclaim respondent", what := "file response within 30 days of approval", refs := [⟨UsLaw.Cfr.T37.«s222.12», "c", some 2⟩], quote := "file a response to the amended counterclaim" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.12», "d", some 3⟩, rules := [{ kind := .permission, who := "party", what := "amend pleading only with Board's leave", quote := "party may amend its pleading only with" },
-        { kind := .duty, who := "amending party", what := "submit amendment for compliance review upon leave", refs := [⟨UsLaw.Cfr.T37.«s224.1», "a", some 0⟩], quote := "amendment shall be submitted for a compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.12», "d/1", some 4⟩, rules := [{ kind := .duty, who := "responding party", what := "respond by remaining time or 30 days", exc := ["Board orders otherwise"], refs := [⟨UsLaw.Cfr.T37.«s222.12», "d/1", some 4⟩], quote := "response to an amended pleading must be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.12», "d/2", some 5⟩, rules := [{ kind := .procedure, who := "party seeking leave", what := "submit request setting forth reasons under § 220.5(a)(2)", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩], quote := "submit a request to the Board setting" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.12», "d/3", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "grant leave to amend if justice requires", refs := [⟨UsLaw.Cfr.T37.«s222.12», "a", some 0⟩], quote := "Board shall grant leave if justice so" },
-        { kind := .effect, who := "granted leave", what := "applies only to specific amendments described", refs := [⟨UsLaw.Cfr.T37.«s222.12», "d/3", some 6⟩], quote := "only be granted regarding the specific amendments" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s222_13 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.13», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "consolidate proceedings for discovery, evidence, or hearings", exc := ["smaller claims proceedings exception under paragraph (e)"], refs := [⟨UsLaw.Cfr.T37.«s222.13», "e", some 4⟩], quote := "Board may consolidate the proceedings for purposes" },
-        { kind := .effect, who := "consolidated proceedings", what := "remain separate for determinations and damages awards", refs := [⟨UsLaw.Cfr.T37.«s222.13», "a", some 0⟩], quote := "Consolidated proceedings shall remain separate for purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.13», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "consolidate proceedings at any time upon notice", refs := [⟨UsLaw.Cfr.T37.«s222.13», "b", some 1⟩], quote := "Board may consolidate proceedings at any time" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.13», "c", some 2⟩, rules := [{ kind := .procedure, who := "party seeking consolidation", what := "submit request and conference request under § 220.5(a)(2)", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩], quote := "party seeking consolidation must submit a request" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.13», "d", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "balance benefits, timeliness, and undue prejudice", refs := [⟨UsLaw.Cfr.T37.«s222.13», "d", some 3⟩], quote := "Board shall balance the need for and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.13», "e", some 4⟩, rules := [{ kind := .power, who := "Officer", what := "hold conference on voluntary consolidation", cond := ["standard and smaller claims proceedings overlap"], refs := [⟨UsLaw.Cfr.T37.«s222.13», "e", some 4⟩], quote := "one or more Officers may hold a" },
-        { kind := .power, who := "Board", what := "consolidate proceedings", cond := ["parties agree and interests of justice met"], refs := [⟨UsLaw.Cfr.T37.«s222.13», "e", some 4⟩], quote := "Board will consolidate proceedings only where the" },
-        { kind := .duty, who := "Board", what := "consider each proceeding separately", cond := ["parties do not agree to consolidate"], refs := [⟨UsLaw.Cfr.T37.«s222.13», "e", some 4⟩], quote := "each proceeding shall be considered separately." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s222_14 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.14», "a", some 0⟩, rules := [{ kind := .definition, who := "necessary party", what := "person whose absence impairs relief or obligations", refs := [⟨UsLaw.Cfr.T37.«s222.14», "a", some 0⟩], quote := "A necessary party is a person or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.14», "b", some 1⟩, rules := [{ kind := .permission, who := "party", what := "file request that case unsuitable for nonjoinder", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩, ⟨UsLaw.Cfr.T37.«s224.2», "c", some 5⟩], quote := "may file a request according to the" },
-        { kind := .permission, who := "party opposing request", what := "file response under §§ 220.5(a)(2) and 224.2(c)", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩, ⟨UsLaw.Cfr.T37.«s224.2», "c", some 5⟩], quote := "party opposing the request may file a" },
-        { kind := .duty, who := "Board", what := "dismiss proceeding without prejudice as unsuitable", cond := ["necessary party has not been joined"], refs := [⟨UsLaw.Cfr.T37.«s224.2», "", none⟩], quote := "shall dismiss the proceeding without prejudice as" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.14», "c", some 2⟩, rules := [{ kind := .permission, who := "third party", what := "file request to intervene as necessary party", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩], quote := "third party seeking to intervene on the" },
-        { kind := .power, who := "Board", what := "hold conference regarding intervention request", refs := [⟨UsLaw.Cfr.T37.«s222.14», "c", some 2⟩], quote := "Board may hold a conference between the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.14», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "deny intervention request and resume proceeding", cond := ["intervening party is not necessary party"], exc := ["all parties agree to joinder"], refs := [⟨UsLaw.Cfr.T37.«s222.14», "d/1", some 4⟩], quote := "shall deny the request and resume the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.14», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.14», "d/2/i", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "permit intervening party to join proceeding", cond := ["necessary party and no party opposed"], refs := [⟨UsLaw.Cfr.T37.«s222.14», "d/2", some 5⟩], quote := "Permit the intervening party to join the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.14», "d/2/ii", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "dismiss proceeding without prejudice", cond := ["necessary party and any party opposed"], refs := [⟨UsLaw.Cfr.T37.«s222.14», "d/2", some 5⟩], quote := "Dismiss the proceeding without prejudice, if any" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s222_15 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "a", some 0⟩, rules := [{ kind := .duty, who := "party asserting claim or counterclaim", what := "file written direct testimony in support of that claim or counterclaim", when := "after close of discovery", refs := [⟨UsLaw.Cfr.T37.«s222.15», "a", some 0⟩], quote := "any party asserting a claim or counterclaim" },
-        { kind := .duty, who := "party responding to claim or counterclaim", what := "file written response testimony", when := "within 45 days after service", refs := [⟨UsLaw.Cfr.T37.«s222.15», "a", some 0⟩], quote := "Any party responding to a claim" },
-        { kind := .permission, who := "party asserting claim or counterclaim", what := "file written reply testimony", when := "within 21 days after service", refs := [⟨UsLaw.Cfr.T37.«s222.15», "a", some 0⟩], quote := "may file written reply testimony within 21" },
-        { kind := .duty, who := "submitting party", what := "upload all written testimony to eCCB", quote := "All written testimony shall be uploaded" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "b", some 1⟩, rules := [{ kind := .duty, who := "direct and response testimony", what := "consist of documentary evidence and party statement; may include witness statements", quote := "Written direct and response testimony shall" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "documentary evidence", what := "accompany by statement listing each document and describing bearing on claim", quote := "Documentary evidence must be accompanied by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "b/1/ii", some 4⟩, rules := [{ kind := .prohibition, who := "submitting party", what := "include documents not served pursuant to scheduling order", exc := ["pursuant to § 227.2 or § 227.4", "leave granted for good cause"], refs := [⟨UsLaw.Cfr.T37.«s227.2», "", none⟩, ⟨UsLaw.Cfr.T37.«s227.4», "", none⟩], quote := "direct or response documentary evidence shall only" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "witness statement", what := "be sworn under penalty of perjury by the witness", quote := "Be sworn under penalty of perjury" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "witness statement", what := "be detailed as to substance and organized into numbered paragraphs", quote := "Be detailed as to the substance" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "b/2/iii", some 8⟩, rules := [{ kind := .duty, who := "witness statement", what := "contain only factual information from personal knowledge; exclude legal argument", quote := "Contain only factual information based on" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "b/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "b/3/i", some 10⟩, rules := [{ kind := .duty, who := "party statement", what := "set forth position on key facts, damages, and law", quote := "Shall set forth the party's position" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "b/3/ii", some 11⟩, rules := [{ kind := .exemption, who := "party statement", what := "does not need table of contents or authorities", quote := "Need not have a table of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "b/3/iii", some 12⟩, rules := [{ kind := .duty, who := "party statement", what := "be limited to 12 pages and meet § 220.5(b) requirements", amt := "12 pages", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "Shall be limited to 12 pages" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "b/3/iv", some 13⟩, rules := [{ kind := .duty, who := "claimant or counterclaimant seeking infringement damages", what := "include statement electing statutory damages or actual damages and profits", quote := "shall include a statement as to whether" },
-        { kind := .permission, who := "claimant or counterclaimant", what := "submit damage election statement under § 220.5(a)(1) at any stage", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "Alternatively, at any stage of the" },
-        { kind := .permission, who := "claimant or counterclaimant", what := "change damage election at any time before final determination", quote := "This election may be changed at" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "b/3/v", some 14⟩, rules := [{ kind := .permission, who := "respondent or counterclaim respondent", what := "include statement agreeing to cease or mitigate unlawful activity", quote := "may include a statement as to whether" },
-        { kind := .duty, who := "respondent or counterclaim respondent", what := "make or change voluntary agreement election no later than party statement", exc := ["at hearing ordered by Board"], quote := "Such an election must be made" },
-        { kind := .power, who := "Board", what := "consider voluntary agreement election in determining damages under 17 USC 1504", refs := [⟨UsLaw.Usc.T17.«s1504», "", none⟩], quote := "Such an election may be considered" },
-        { kind := .prohibition, who := "Board", what := "consider voluntary agreement statement in determination as to liability", quote := "Such a statement will not be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "c", some 15⟩, rules := [{ kind := .duty, who := "written reply testimony", what := "be limited to addressing or rebutting specific response testimony evidence", quote := "Written reply testimony must be limited" },
-        { kind := .permission, who := "written reply testimony", what := "consist of documentary evidence, witness statements, and party statement", refs := [⟨UsLaw.Cfr.T37.«s222.15», "c", some 15⟩], quote := "may consist of documentary evidence, witness" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "c/1", some 16⟩, rules := [{ kind := .duty, who := "reply documentary evidence", what := "be limited to contradicting response evidence; exclude prior direct evidence", refs := [⟨UsLaw.Cfr.T37.«s222.15», "b/1", some 2⟩], quote := "documentary evidence presented by a party" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "c/2", some 17⟩, rules := [{ kind := .duty, who := "reply witness statement", what := "be limited to new facts contradicting or rebutting response testimony", refs := [⟨UsLaw.Cfr.T37.«s222.15», "b/2", some 5⟩], quote := "a reply witness statement must be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "c/3", some 18⟩, rules := [{ kind := .duty, who := "reply party statement", what := "be limited to rebutting response testimony; exclude prior direct discussions", quote := "A party statement in reply must" },
-        { kind := .duty, who := "reply party statement", what := "meet § 220.5(b) requirements and be limited to seven pages", amt := "7 pages", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "A reply party statement shall meet" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "d", some 19⟩, rules := [{ kind := .duty, who := "submitting party", what := "certify that submitted written testimony is accurate and truthful", quote := "All written testimony submitted to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "e", some 20⟩, rules := [{ kind := .permission, who := "party", what := "include in party statement a request for hearing on merits", refs := [⟨UsLaw.Cfr.T37.«s222.16», "", none⟩], quote := "Any party may include in a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.15», "f", some 21⟩, rules := [{ kind := .prohibition, who := "party", what := "submit further written testimony or evidence after reply testimony", exc := ["requested by Board", "leave granted", "appropriate at hearing"], quote := "no further written testimony or evidence" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s222_16 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.16», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "hold hearing following submission of direct, response, and reply testimony", quote := "Board may hold a hearing following" },
-        { kind := .power, who := "Board", what := "hold hearing on own initiative or after party request", quote := "The Board may decide to hold" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.16», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "hold all hearings virtually", quote := "All hearings shall be held virtually" },
-        { kind := .permission, who := "Board", what := "record hearings as deemed necessary", quote := "may be recorded as deemed necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.16», "c", some 2⟩, rules := [{ kind := .permission, who := "party", what := "request hearing in party statement or under § 220.5(a)(1)", when := "within 7 days after reply testimony deadline", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s222.15», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s222.15», "e", some 20⟩], quote := "A request for a hearing on" },
-        { kind := .power, who := "Board", what := "choose whether to hold hearing in its sole discretion", quote := "The Board, in its sole discretion" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.16», "d", some 3⟩, rules := [{ kind := .duty, who := "party requesting hearing", what := "provide short statement of reasons request should be granted", quote := "Any request in a party statement" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.16», "e", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "issue amended scheduling order setting hearing date and deadlines", cond := ["Board determines hearing is appropriate"], quote := "it will issue an amended scheduling" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.16», "f", some 5⟩, rules := [{ kind := .prohibition, who := "party", what := "submit additional written testimony or evidence following hearing", exc := ["Board's specific request", "leave for good cause"], quote := "no additional written testimony or evidence" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s222_17 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.17», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "request withdrawal and dismissal of own claim or counterclaim", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "A party may request to withdraw" },
-        { kind := .duty, who := "party requesting withdrawal", what := "file brief statement seeking dismissal following § 220.5(a)(1) procedures", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "Such written request shall consist of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.17», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "dismiss claim or counterclaim without prejudice", cond := ["withdrawal requested before response filed"], exc := ["parties stipulate in writing to dismissal with prejudice"], quote := "the Board shall dismiss the claim" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.17», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "issue final determination dismissing claim or counterclaim with prejudice", cond := ["withdrawal requested after response filed"], exc := ["interests of justice warrant", "parties stipulate to without prejudice"], quote := "the Board shall issue a final" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.17», "d", some 3⟩, rules := [{ kind := .effect, who := "dismissal of claim or counterclaim", what := "does not affect remaining claims or counterclaims in the proceeding", quote := "Dismissal of a claim or counterclaim" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s222_18 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.18», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "facilitate voluntary settlement of claims or counterclaims", quote := "The Board shall facilitate voluntary settlement" },
-        { kind := .duty, who := "Board", what := "raise settlement conference appropriateness at pre- and post-discovery conferences", refs := [⟨UsLaw.Cfr.T37.«s222.11», "b", some 1⟩], quote := "appropriateness of a settlement conference, at" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.18», "b", some 1⟩, rules := [{ kind := .permission, who := "parties", what := "jointly request conference with Officer to facilitate settlement discussions", when := "at any point in active proceeding", quote := "some or all of the parties" },
-        { kind := .procedure, who := "party requesting settlement conference", what := "make request orally at conference or in writing", quote := "The request can be made orally" },
-        { kind := .duty, who := "party requesting settlement conference", what := "state briefly conference request and joiners if in writing", quote := "the request shall consist of a" },
-        { kind := .permission, who := "parties", what := "include request to stay proceedings while settlement discussions are ongoing", quote := "Parties may also include a request" },
-        { kind := .power, who := "Board", what := "grant request for stay at its discretion", quote := "Granting a request for a stay" },
-        { kind := .procedure, who := "requesting or responding party", what := "follow § 220.5(a)(1) procedures for settlement conference requests and responses", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "Requests for a settlement conference and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.18», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "schedule settlement conference with all parties subject to request", cond := ["request is joint or no response within seven days"], quote := "the Board shall schedule a settlement" },
-        { kind := .power, who := "Board", what := "schedule conference with some or all parties after considering objections", cond := ["one or more parties files response"], quote := "the Board may schedule a conference" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.18», "d", some 3⟩, rules := [{ kind := .duty, who := "participating party", what := "submit position statement to presiding Officer by email", when := "three days prior to conference", quote := "each party participating in the conference" },
-        { kind := .duty, who := "participating party", what := "send position statement to other participating parties outside eCCB", cond := ["there is agreement among parties"], quote := "send such statement to the other" },
-        { kind := .duty, who := "position statement", what := "not exceed five pages and attach at most 20 exhibit pages", exc := ["leave of Officer", "exhibit is necessary contract"], amt := "5 pages, 20 exhibit pages", quote := "The position statement shall not exceed" },
-        { kind := .duty, who := "participating party", what := "meet § 220.5(b) requirements and omit filing statement on eCCB", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "Settlement statements shall meet the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.18», "d/1", some 4⟩, rules := [{ kind := .duty, who := "settlement statement", what := "set forth brief overview of facts and contentions", quote := "A brief overview of the facts" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.18», "d/2", some 5⟩, rules := [{ kind := .duty, who := "settlement statement", what := "set forth relief sought, including damages amount", quote := "The relief sought, including the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.18», "d/3", some 6⟩, rules := [{ kind := .duty, who := "settlement statement", what := "set forth whether or to what extent wrongful conduct is taking place", quote := "Whether or to what extent the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.18», "d/4", some 7⟩, rules := [{ kind := .duty, who := "settlement statement", what := "set forth prior resolution attempts including offers and counteroffers", quote := "Any prior attempts at resolution, including" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.18», "e", some 8⟩, rules := [{ kind := .prohibition, who := "presiding Officer", what := "participate in rendering determination", exc := ["other Officers cannot reach consensus"], quote := "" },
-        { kind := .permission, who := "presiding Officer", what := "review record and attend hearing", quote := "The presiding Officer may review the" },
-        { kind := .prohibition, who := "presiding Officer", what := "actively participate in hearing or substantive discussions concerning proceeding", exc := ["other Officers cannot reach consensus"], quote := "but shall not actively participate in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.18», "f", some 9⟩, rules := [{ kind := .power, who := "Board", what := "stay proceeding for 30 days to pursue settlement", amt := "30 days", quote := "Board in its discretion may stay" },
-        { kind := .permission, who := "parties", what := "request extension of stay in good faith", quote := "The parties may request an extension" },
-        { kind := .procedure, who := "requesting or responding party", what := "follow § 220.5(a)(1) procedures for stay requests and responses", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "Requests to stay or extend a" },
-        { kind := .duty, who := "Board", what := "issue amended scheduling order", cond := ["settlement not reached when stay expires"], quote := "Board shall issue an amended scheduling" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.18», "g", some 10⟩, rules := [{ kind := .permission, who := "settling parties", what := "submit joint request to dismiss claims and counterclaims under § 220.5(a)(1)", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "such parties may submit to the" },
-        { kind := .permission, who := "settling parties", what := "request Board adopt settlement terms in final determination", quote := "The parties may include a request" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.18», "h", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "dismiss claims or counterclaims with prejudice upon joint settlement request", exc := ["parties requested dismissal without prejudice"], quote := "the Board shall dismiss the claims" },
-        { kind := .power, who := "Board", what := "issue final determination incorporating settlement terms", exc := ["Board finds terms clearly unconscionable"], quote := "Board may issue a final determination" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s222_19 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.19», "a", some 0⟩, rules := [{ kind := .duty, who := "discovery material", what := "be governed by standard protective order upon request of any party", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "Board's standard protective order, as described" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.19», "a/1", some 1⟩, rules := [{ kind := .duty, who := "recipient party", what := "use discovery material only in connection with proceeding", quote := "Discovery material received from another party" },
-        { kind := .duty, who := "recipient party", what := "return or dispose of copies within 30 days after specified events", amt := "30 days", quote := "all copies must be returned or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.19», "a/2", some 2⟩, rules := [{ kind := .permission, who := "party", what := "designate discovery material as confidential", cond := ["party reasonably and in good faith believes conditions met"], quote := "Discovery material may be designated as" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.19», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "confidential discovery material", what := "bona fide confidential financial information not previously disclosed to public", quote := "Bona fide confidential financial information previously" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.19», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "confidential discovery material", what := "confidential non-obvious business, product, or marketing plans not disclosed", quote := "Bona fide confidential and non-obvious" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.19», "a/2/iii", some 5⟩, rules := [{ kind := .definition, who := "confidential discovery material", what := "personal or intimate information regarding any individual not known to public", quote := "Any information of a truly personal" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.19», "a/2/iv", some 6⟩, rules := [{ kind := .definition, who := "confidential discovery material", what := "any other category of information granted leave by Board", quote := "Any other category of information that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.19», "a/3", some 7⟩, rules := [{ kind := .duty, who := "party designating confidentiality", what := "make confidentiality determinations document-by-document and avoid bulk designations", quote := "Parties must make confidentiality determinations on" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.19», "a/4", some 8⟩, rules := [{ kind := .procedure, who := "submitting party", what := "submit confidential discovery materials under seal or redacted", quote := "may be submitted to the Board" },
-        { kind := .duty, who := "party filing under seal", what := "accompany confidential document with redacted copy for public record", quote := "confidential document must be accompanied by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.19», "a/5", some 9⟩, rules := [{ kind := .power, who := "Board", what := "remove confidentiality designation after notice and opportunity to respond", quote := "Board in its discretion may remove" },
-        { kind := .duty, who := "parties", what := "attempt to resolve confidentiality disputes before bringing disputes to Board", quote := "Parties must attempt to resolve disputes" },
-        { kind := .procedure, who := "requesting or responding party", what := "follow § 220.5(a)(1) procedures for confidentiality removal requests and responses", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "Requests to remove a confidentiality designation" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.19», "b", some 10⟩, rules := [{ kind := .permission, who := "parties", what := "request entry of negotiated custom protective order", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "The parties may request that the" },
-        { kind := .duty, who := "parties requesting custom protective order", what := "accompany request with explanatory stipulation and attach custom order", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "Such a request must be accompanied" },
-        { kind := .power, who := "Board", what := "decide whether to grant request for custom protective order", quote := "The Board may in its discretion" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.19», "c", some 11⟩, rules := [{ kind := .duty, who := "party filing publicly", what := "redact specified personal information from public filings", quote := "parties must redact social security numbers" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.19», "d", some 12⟩, rules := [{ kind := .effect, who := "protective order violation", what := "may constitute bad-faith conduct pursuant to § 232.3", refs := [⟨UsLaw.Cfr.T37.«s232.3», "", none⟩], quote := "Violations of a protective order may" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s222_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "a", some 0⟩, rules := [{ kind := .permission, who := "claimant", what := "initiate proceeding before Board by submitting claim form and fee", refs := [⟨UsLaw.Cfr.T37.«s222.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s222.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s201.3», "g", some 9⟩], quote := "claimant may initiate a proceeding before" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "b", some 3⟩, rules := [{ kind := .duty, who := "claimant", what := "be registered user of eCCB to submit claim and fee", exc := ["provided otherwise in § 222.5(f)"], quote := "claimant must be a registered user" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c", some 4⟩, rules := [{ kind := .duty, who := "claimant", what := "include required information and certifications in claim", refs := [⟨UsLaw.Cfr.T37.«s222.2», "c/1", some 5⟩, ⟨UsLaw.Cfr.T37.«s222.2», "c/2", some 11⟩, ⟨UsLaw.Cfr.T37.«s222.2», "c/3", some 12⟩, ⟨UsLaw.Cfr.T37.«s222.2», "c/4", some 13⟩, ⟨UsLaw.Cfr.T37.«s222.2», "c/5", some 14⟩, ⟨UsLaw.Cfr.T37.«s222.2», "c/6", some 15⟩, ⟨UsLaw.Cfr.T37.«s222.2», "c/7", some 16⟩, ⟨UsLaw.Cfr.T37.«s222.2», "c/8", some 32⟩, ⟨UsLaw.Cfr.T37.«s222.2», "c/9", some 47⟩, ⟨UsLaw.Cfr.T37.«s222.2», "c/10", some 59⟩, ⟨UsLaw.Cfr.T37.«s222.2», "c/11", some 60⟩, ⟨UsLaw.Cfr.T37.«s222.2», "c/12", some 61⟩], quote := "The claim shall include:" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/1/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/1/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/1/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/1/iii/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/1/iii/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/6", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7/ii/A", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7/ii/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7/ii/C", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7/ii/D", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7/ii/E", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7/iii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7/iii/A", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7/iii/B", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7/iii/C", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7/iii/D", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7/iii/E", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7/iii/F", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/7/iii/G", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/8", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/8/i", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/8/ii", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/8/ii/A", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/8/ii/B", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/8/ii/C", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/8/ii/D", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/8/iii", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/8/iii/A", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/8/iii/B", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/8/iii/C", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/8/iii/D", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/8/iii/E", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/8/iv", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/8/v", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/9", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/9/i", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/9/ii", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/9/iii", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/9/iv", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/9/v", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/9/v/A", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/9/v/B", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/9/v/C", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/9/v/D", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/9/vi", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/9/vii", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/10", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/11", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "c/12", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "d", some 62⟩, rules := [{ kind := .permission, who := "claimant", what := "include attachments or files playing significant role in setting forth facts", refs := [⟨UsLaw.Cfr.T37.«s222.2», "d/1", some 63⟩, ⟨UsLaw.Cfr.T37.«s222.2», "d/2", some 64⟩, ⟨UsLaw.Cfr.T37.«s222.2», "d/3", some 65⟩, ⟨UsLaw.Cfr.T37.«s222.2», "d/4", some 66⟩, ⟨UsLaw.Cfr.T37.«s222.2», "d/5", some 67⟩, ⟨UsLaw.Cfr.T37.«s222.2», "d/6", some 68⟩, ⟨UsLaw.Cfr.T37.«s222.2», "d/7", some 69⟩], quote := "claimant may also include, as attachments" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "d/1", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "d/2", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "d/3", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "d/4", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "d/5", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "d/6", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "d/7", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "e", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "e/1", some 71⟩, rules := [{ kind := .duty, who := "claimant", what := "provide email address and telephone number of represented claimant", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "e/2", some 72⟩, rules := [{ kind := .duty, who := "claimant", what := "provide any further information determined by Board", quote := "Any further information that the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "f", some 73⟩, rules := [{ kind := .effect, who := "claim", what := "not found compliant under 37 CFR 224.1", cond := ["respondent address omitted under (c)(6) and not provided within 60 days"], refs := [⟨UsLaw.Cfr.T37.«s222.2», "c/6", some 15⟩, ⟨UsLaw.Cfr.T37.«s224.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.2», "a", some 0⟩], quote := "shall not be found compliant under" },
-        { kind := .power, who := "Board", what := "dismiss claim without prejudice", cond := ["claimant fails to provide respondent address within 60 days"], quote := "Board may dismiss the claim without" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73] }
-
-noncomputable def c_s222_20 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.20», "a", some 0⟩, rules := [{ kind := .effect, who := "relevant non-repetitious non-privileged evidence", what := "is admissible", quote := "All evidence that is relevant and" },
-        { kind := .effect, who := "evidence with authentication or credibility issues", what := "has weight discounted accordingly", quote := "Evidence which has authentication or credibility" },
-        { kind := .power, who := "Board", what := "discount, exclude, or request clarification on evidence with serious credibility issues", quote := "Board reserves the right to discount" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.20», "b", some 1⟩, rules := [{ kind := .duty, who := "witness testifying at hearing", what := "take oath or affirmation before testifying", quote := "All witnesses testifying at a hearing" },
-        { kind := .power, who := "Board member", what := "administer oaths and affirmations and ask questions of witnesses", quote := "any member of the Board may" },
-        { kind := .right, who := "party", what := "ask questions of each witness and other parties at hearing", quote := "each party shall have the opportunity" },
-        { kind := .duty, who := "Board", what := "manage hearing conduct; may limit witnesses or questioning scope", quote := "The Board shall manage the conduct" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.20», "c", some 2⟩, rules := [{ kind := .effect, who := "documents submitted under § 222.15", what := "are deemed admitted and marked as exhibits", exc := ["specifically excluded by Board"], refs := [⟨UsLaw.Cfr.T37.«s222.15», "", none⟩], quote := "all documents submitted by the parties" },
-        { kind := .permission, who := "presenting party", what := "present and mark allowed additional documents as exhibits at hearing", quote := "such evidence may also be presented" },
-        { kind := .permission, who := "party", what := "present voluminous documentary evidence as chart, summary, or calculation", quote := "contents of voluminous documentary evidence which" },
-        { kind := .duty, who := "party presenting summary exhibit", what := "have produced supporting evidence and disclosed summary seven days before hearing", exc := ["leave of Board"], amt := "7 days", quote := "evidence supporting the summary exhibit must" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.20», "d", some 3⟩, rules := [{ kind := .prohibition, who := "party", what := "use exhibits not submitted in written testimony without Board leave", quote := "Exhibits not submitted as part of" },
-        { kind := .procedure, who := "party requesting leave for new exhibit", what := "request leave before or during hearing following § 220.5(a)(1) procedures", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "Requests to use an exhibit not" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s222_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "prepare initial notice for claimant to serve on each respondent", refs := [⟨UsLaw.Cfr.T37.«s222.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/4", some 4⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/5", some 5⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/6", some 6⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/7", some 7⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/8", some 13⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/9", some 14⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/10", some 15⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/11", some 18⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/12", some 19⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/13", some 20⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/14", some 21⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/15", some 22⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/16", some 23⟩, ⟨UsLaw.Cfr.T37.«s222.3», "a/17", some 24⟩], quote := "Board shall prepare an initial notice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/7/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/7/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/7/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/7/iii/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/7/iii/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/8", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/9", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/10", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/10/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/10/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/11", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/12", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/13", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/14", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/15", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/16", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "a/17", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.3», "b", some 25⟩, rules := [{ kind := .duty, who := "claimant", what := "cause initial notice and required documents to be served on respondent", when := "following notification from Board", refs := [⟨UsLaw.Usc.T17.«s1506», "f/1/A", some 16⟩, ⟨UsLaw.Usc.T17.«s1506», "g", some 26⟩, ⟨UsLaw.Cfr.T37.«s222.5», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s224.1», "", none⟩], quote := "claimant shall cause the initial notice" },
-        { kind := .prohibition, who := "claimant", what := "not accompany served initial notice with additional substantive communications or materials", quote := "shall not be accompanied by any" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s222_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "include specified contents and attachments in second notice to respondent", refs := [⟨UsLaw.Cfr.T37.«s222.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/4", some 4⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/5", some 5⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/6", some 11⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/7", some 12⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/8", some 13⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/9", some 16⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/10", some 17⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/11", some 18⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/12", some 19⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/13", some 20⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/14", some 21⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/15", some 22⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/16", some 23⟩, ⟨UsLaw.Cfr.T37.«s222.4», "a/17", some 24⟩], quote := "second notice to the respondent shall—" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/5/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/5/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/5/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/5/iii/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/5/iii/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/7", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/8", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/8/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/8/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/9", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/10", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/11", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/12", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/13", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/14", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/15", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/16", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "a/17", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.4», "b", some 25⟩, rules := [{ kind := .duty, who := "Board", what := "issue second notice", exc := ["respondent already submitted opt-out notification"], when := "within 20 days after proof of service filed", refs := [⟨UsLaw.Cfr.T37.«s223.1», "", none⟩], quote := "Board shall issue the second notice" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s222_5 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "a", some 0⟩, rules := [{ kind := .duty, who := "party", what := "file all filings in CCB proceedings in eCCB", exc := ["specified otherwise"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "", none⟩], quote := "must be filed in eCCB" },
-        { kind := .effect, who := "document", what := "served on registered party and filed upon submission to eCCB", exc := ["provided elsewhere in this section", "filer learns document did not reach recipient"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "", none⟩], quote := "served on a party who is" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "b", some 1⟩, rules := [{ kind := .permission, who := "claimant", what := "proceed with service of claim", cond := ["claim reviewed and notified compliant under 37 CFR 224.1"], refs := [⟨UsLaw.Cfr.T37.«s224.1», "", none⟩], quote := "may proceed with service of a claim" },
-        { kind := .procedure, who := "server", what := "serve initial notice, claim, and required documents under 17 USC 1506(g)", refs := [⟨UsLaw.Usc.T17.«s1506», "g", some 26⟩], quote := "shall be made as provided under" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii", some 2⟩, rules := [{ kind := .duty, who := "server", what := "serve designated entity by certified mail or specified accepted method", refs := [⟨UsLaw.Usc.T17.«s1506», "g/5/B", some 41⟩, ⟨UsLaw.Cfr.T37.«s222.6», "", none⟩], quote := "service must be made by certified mail" },
-        { kind := .duty, who := "claimant", what := "file completed proof of service form through eCCB", when := "earlier of 7 days post-service or 90 days post-notice", refs := [⟨UsLaw.Cfr.T37.«s222.5», "b", some 1⟩], quote := "claimant shall file a completed proof" },
-        { kind := .effect, who := "claimant's failure to comply with deadline", what := "may constitute exceptional circumstances justifying extension of respondent opt-out period", refs := [⟨UsLaw.Usc.T17.«s1506», "i", some 53⟩], quote := "may constitute exceptional circumstances justifying an" },
-        { kind := .permission, who := "claimant", what := "request respondent waive personal service via first class mail", refs := [⟨UsLaw.Usc.T17.«s1506», "g/6", some 42⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/i", some 3⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/ii", some 4⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/iii", some 5⟩], quote := "may request that a respondent waive" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/i", some 3⟩, rules := [{ kind := .procedure, who := "claimant", what := "deliver completed waiver of personal service form provided on website", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii", some 2⟩], quote := "completed waiver of personal service form" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/ii", some 4⟩, rules := [{ kind := .procedure, who := "claimant", what := "deliver documents described in § 222.3 including initial notice and claim", refs := [⟨UsLaw.Cfr.T37.«s222.3», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii", some 2⟩], quote := "documents described in § 222.3" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/iii", some 5⟩, rules := [{ kind := .procedure, who := "claimant", what := "deliver prepaid envelope addressed to claimant or representative", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii", some 2⟩], quote := "envelope, with postage prepaid and addressed" },
-        { kind := .duty, who := "claimant", what := "prepare waiver of service request using Board form satisfying requirements", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/iv", some 6⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/v", some 7⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/vi", some 8⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/vii", some 9⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/viii", some 10⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/ix", some 11⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/x", some 12⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/xi", some 19⟩], quote := "request for waiver of service shall" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/iv", some 6⟩, rules := [{ kind := .procedure, who := "Board form", what := "contain date of request", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/iii", some 5⟩], quote := "Contain the date of the request" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/v", some 7⟩, rules := [{ kind := .procedure, who := "Board form", what := "notify respondent of commenced legal proceeding before Board", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/iii", some 5⟩], quote := "Notify the respondent that a legal" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/vi", some 8⟩, rules := [{ kind := .procedure, who := "Board form", what := "advise form is not summons or official Board notice", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/iii", some 5⟩], quote := "Advise that the form is not" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/vii", some 9⟩, rules := [{ kind := .procedure, who := "Board form", what := "request respondent waive formal summons service by signing waiver", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/iii", some 5⟩], quote := "Request that respondent waive formal service" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/viii", some 10⟩, rules := [{ kind := .procedure, who := "Board form", what := "state waiver does not waive right to opt out", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/iii", some 5⟩], quote := "State that a waiver of personal" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/ix", some 11⟩, rules := [{ kind := .procedure, who := "Board form", what := "describe effect of agreeing or declining to waive service", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/iii", some 5⟩], quote := "Describe the effect of agreeing or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/x", some 12⟩, rules := [{ kind := .procedure, who := "Board form", what := "include Board waiver form stating opt-out ability unaffected", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/iii", some 5⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/x/A", some 13⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/x/B", some 14⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/x/C", some 15⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/x/D", some 16⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/x/E", some 17⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/x/F", some 18⟩], quote := "Include a waiver of personal service" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/x/A", some 13⟩, rules := [{ kind := .procedure, who := "waiver form", what := "include affirmation that respondent waives service", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/x", some 12⟩], quote := "affirmation that the respondent is waiving" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/x/B", some 14⟩, rules := [{ kind := .procedure, who := "waiver form", what := "include affirmation that respondent may opt out within 60 days", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/x", some 12⟩], quote := "affirmation that the respondent understands that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/x/C", some 15⟩, rules := [{ kind := .procedure, who := "waiver form", what := "include name and mailing address of respondent", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/x", some 12⟩], quote := "name and mailing address of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/x/D", some 16⟩, rules := [{ kind := .procedure, who := "waiver form", what := "include representative name, addresses, and phone number", cond := ["respondent represented by counsel or representative"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/x", some 12⟩], quote := "For a respondent that is represented" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/x/E", some 17⟩, rules := [{ kind := .procedure, who := "waiver form", what := "include email address and telephone number of respondent", cond := ["respondent not represented by counsel or representative"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/x", some 12⟩], quote := "For a respondent that is not" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/x/F", some 18⟩, rules := [{ kind := .procedure, who := "waiver form", what := "include signature and printed name of respondent or representative", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/x", some 12⟩], quote := "typed, printed, or handwritten signature" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/xi", some 19⟩, rules := [{ kind := .prohibition, who := "claimant", what := "accompany waiver request with any other substantive communications", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/iii", some 5⟩], quote := "Not be accompanied by any other" },
-        { kind := .permission, who := "respondent", what := "complete waiver by returning signed waiver by mail or email", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii", some 2⟩], quote := "respondent may complete waiver of service" },
-        { kind := .effect, who := "waiving service", what := "does not affect respondent's ability to opt out", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/xi", some 19⟩], quote := "Waiving service does not affect a" },
-        { kind := .right, who := "respondent", what := "30 days from request date to return waiver form", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/xi", some 19⟩], quote := "respondent has 30 days from the" },
-        { kind := .duty, who := "claimant", what := "submit completed waiver form to Board", when := "earlier of 7 days post-receipt or 90 days post-compliance-notice", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/xi", some 19⟩], quote := "claimant must submit the completed waiver" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/d", some 20⟩, rules := [{ kind := .duty, who := "Copyright Claims Board", what := "serve one copy of all Board documents through eCCB", exc := ["otherwise provided in paragraph (d)"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/d", some 20⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/d/A", some 21⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/d/B", some 22⟩], quote := "Board shall serve one copy of" },
-        { kind := .duty, who := "Copyright Claims Board", what := "serve second notice and documents by mail to respondent address", refs := [⟨UsLaw.Usc.T17.«s1506», "h", some 50⟩, ⟨UsLaw.Cfr.T37.«s222.4», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.3», "b", some 25⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/d/A", some 21⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/d/B", some 22⟩], quote := "Board shall serve the second notice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/d/A", some 21⟩, rules := [{ kind := .procedure, who := "Copyright Claims Board", what := "use designated service agent directory address", cond := ["respondent designated service agent"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/d", some 20⟩], quote := "In the designated service agent directory" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.5», "ii/d/B", some 22⟩, rules := [{ kind := .procedure, who := "Copyright Claims Board", what := "use address provided by claimant", cond := ["respondent has not designated service agent"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/d", some 20⟩], quote := "By the claimant in the claim" },
-        { kind := .duty, who := "Copyright Claims Board", what := "serve second notice by email", cond := ["respondent email provided in directory or by claimant"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/d", some 20⟩], quote := "Board shall also serve the second" },
-        { kind := .duty, who := "Copyright Claims Board", what := "serve § 222.7 orders on non-eCCB registered parties", refs := [⟨UsLaw.Cfr.T37.«s222.7», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.5», "ii/d", some 20⟩], quote := "Board shall serve the orders set" },
-        { kind := .procedure, who := "party", what := "serve discovery requests, responses, and responsive documents by email", exc := ["paragraph (f) applies", "written agreement", "email reasonably impossible"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/d/B", some 22⟩], quote := "discovery requests and responses shall be" },
-        { kind := .duty, who := "party", what := "confer and agree to other arrangements for un-email-able discovery", cond := ["documents cannot reasonably be served by email"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/d/B", some 22⟩], quote := "parties shall confer and agree to" },
-        { kind := .duty, who := "party", what := "serve discovery documents by mail", cond := ["parties unable to agree to other arrangements"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/d/B", some 22⟩], quote := "documents or other evidence shall be" },
-        { kind := .effect, who := "discovery service", what := "complete upon sending but ineffective if sender learns non-receipt", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/d/B", some 22⟩], quote := "Service is complete upon sending, but" },
-        { kind := .duty, who := "party", what := "serve represented party's legal counsel or authorized representative", exc := ["Board orders service on the party"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/d/B", some 22⟩], quote := "service under this paragraph must be" },
-        { kind := .duty, who := "party", what := "serve unrepresented party at address provided in claim/response", refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/d/B", some 22⟩], quote := "service under this paragraph (e)(1)" },
-        { kind := .prohibition, who := "party", what := "file discovery requests and responses with Board", exc := ["Board orders otherwise", "relied on in another filing"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/d/B", some 22⟩], quote := "discovery requests and responses should not" },
-        { kind := .power, who := "Copyright Claims Board", what := "waive electronic filing and service requirements in exceptional circumstances", cond := ["unrepresented individual requests waiver"], quote := "Board waive the electronic filing and" },
-        { kind := .duty, who := "Copyright Claims Board", what := "instruct parties as to filing and service requirements", cond := ["electronic waiver is granted"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "ii/d/B", some 22⟩], quote := "Board shall instruct the parties as" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s222_6 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "a", some 0⟩, rules := [{ kind := .permission, who := "corporation, partnership, or unincorporated association", what := "designate service agent electronically through Board directory", refs := [⟨UsLaw.Usc.T17.«s1506», "g/5/B", some 41⟩], quote := "may designate such an agent by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "b", some 1⟩, rules := [{ kind := .duty, who := "entity", what := "accompany service agent designation with fee set in 37 CFR 201.3", refs := [⟨UsLaw.Cfr.T37.«s201.3», "", none⟩], quote := "designation shall be accompanied by the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "c", some 2⟩, rules := [{ kind := .permission, who := "entity", what := "include up to 50 trade names in designation", amt := "up to 50 trade names", refs := [⟨UsLaw.Cfr.T37.«s222.6», "", none⟩], quote := "may include up to 50 trade" },
-        { kind := .permission, who := "filing entity", what := "include commonly controlled affiliated entities in same designation", cond := ["specified paragraph (d)(1) info is identical"], exc := ["info differs, requiring separate designations"], refs := [⟨UsLaw.Cfr.T37.«s222.6», "d/ii", some 5⟩, ⟨UsLaw.Cfr.T37.«s222.6», "d/iii", some 6⟩, ⟨UsLaw.Cfr.T37.«s222.6», "d/v", some 8⟩, ⟨UsLaw.Cfr.T37.«s222.6», "d/vi", some 9⟩, ⟨UsLaw.Cfr.T37.«s222.6», "d/vii", some 10⟩], quote := "Affiliated corporations, partnerships, or unincorporated" },
-        { kind := .permission, who := "submitter", what := "designate same service agent for multiple entities", refs := [⟨UsLaw.Cfr.T37.«s222.6», "", none⟩], quote := "designate the same service agent for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "d/i", some 4⟩, rules := [{ kind := .procedure, who := "entity", what := "include legal name, business address, email, telephone in submission", refs := [⟨UsLaw.Cfr.T37.«s222.6», "d", some 3⟩], quote := "legal name, business address, email" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "d/ii", some 5⟩, rules := [{ kind := .procedure, who := "entity", what := "include state of principal place of business in submission", refs := [⟨UsLaw.Cfr.T37.«s222.6», "d", some 3⟩], quote := "state in which the principal place" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "d/iii", some 6⟩, rules := [{ kind := .procedure, who := "corporation", what := "include state or territory of incorporation in submission", refs := [⟨UsLaw.Cfr.T37.«s222.6», "d", some 3⟩], quote := "state or territory (including the District" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "d/iv", some 7⟩, rules := [{ kind := .procedure, who := "entity", what := "include up to 50 additional trade or affiliate names in submission", amt := "up to 50 names", refs := [⟨UsLaw.Cfr.T37.«s222.6», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s222.6», "d", some 3⟩], quote := "Up to 50 additional names," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "d/v", some 8⟩, rules := [{ kind := .procedure, who := "entity", what := "include designated service agent name, address, email, and phone", refs := [⟨UsLaw.Cfr.T37.«s222.6», "d", some 3⟩], quote := "name, business address (or, if" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "d/vi", some 9⟩, rules := [{ kind := .procedure, who := "entity", what := "include submitter's name, email address, and telephone number", refs := [⟨UsLaw.Cfr.T37.«s222.6», "d", some 3⟩], quote := "submitter's name, email address, and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "d/vii", some 10⟩, rules := [{ kind := .procedure, who := "entity", what := "include service method election described in paragraph (e)", refs := [⟨UsLaw.Cfr.T37.«s222.6», "e", some 11⟩, ⟨UsLaw.Cfr.T37.«s222.6», "d", some 3⟩], quote := "service method election, as described" },
-        { kind := .duty, who := "submitter", what := "certify authority under penalty of perjury to complete designation", refs := [⟨UsLaw.Cfr.T37.«s222.6», "d", some 3⟩], quote := "certify, under penalty of perjury," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "e", some 11⟩, rules := [{ kind := .duty, who := "designating entity", what := "consent to service by certified or priority mail at identified address", refs := [⟨UsLaw.Cfr.T37.«s222.6», "", none⟩], quote := "consent to receive service upon the" },
-        { kind := .permission, who := "designating entity", what := "consent to service by email at identified email address", refs := [⟨UsLaw.Cfr.T37.«s222.6», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "e/1", some 12⟩, rules := [{ kind := .duty, who := "designating entity", what := "identify US business address or residence of agent for mail service", scope := "United States", refs := [⟨UsLaw.Cfr.T37.«s222.6», "e", some 11⟩], quote := "service agent's place of business" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "e/2/i", some 14⟩, rules := [{ kind := .duty, who := "Copyright Claims Board", what := "display agent's email address on directory", cond := ["entity consents to service by email"], refs := [⟨UsLaw.Cfr.T37.«s222.6», "e", some 11⟩], quote := "designated service agent's email address" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "e/2/ii", some 15⟩, rules := [{ kind := .duty, who := "submitter", what := "affirm under penalty of perjury waiver of non-email personal service", cond := ["designation states service may be made by email"], refs := [⟨UsLaw.Cfr.T37.«s222.6», "e", some 11⟩], quote := "affirm under penalty of perjury that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "f", some 16⟩, rules := [{ kind := .duty, who := "designating entity", what := "maintain current information in directory", refs := [⟨UsLaw.Cfr.T37.«s222.6», "", none⟩], quote := "duty to maintain current information in" },
-        { kind := .permission, who := "designating entity", what := "amend designation by following website directions accompanied by fee", refs := [⟨UsLaw.Cfr.T37.«s201.3», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.6», "d", some 3⟩], quote := "amend a designation of a service" },
-        { kind := .power, who := "Copyright Claims Board", what := "determine whether service was effective", cond := ["current info not timely maintained and directory inaccurate"], refs := [⟨UsLaw.Cfr.T37.«s222.6», "", none⟩], quote := "determine whether service upon that agent" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.6», "g", some 17⟩, rules := [{ kind := .procedure, who := "Board", what := "administer public directory of designated service agents", quote := "After a corporation, partnership, or unincorporated" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s222_7 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Copyright Claims Board", what := "issue order to parties requiring fee and registration within 14 days", when := "proceeding active and 60-day opt-out expired", amt := "14 days", refs := [⟨UsLaw.Usc.T17.«s1506», "i", some 53⟩, ⟨UsLaw.Cfr.T37.«s222.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s222.7», "a/2", some 2⟩], quote := "Board shall issue an order to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "submit second filing fee payment through eCCB within 14 days", when := "within 14 days of order", refs := [⟨UsLaw.Cfr.T37.«s201.3», "g", some 9⟩, ⟨UsLaw.Cfr.T37.«s222.7», "a", some 0⟩], quote := "claimant must submit the second payment" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "party", what := "register for eCCB within 14 days", exc := ["granted waiver pursuant to § 222.5(f)"], when := "within 14 days of order", refs := [⟨UsLaw.Cfr.T37.«s222.7», "a", some 0⟩], quote := "All claimant(s) and respondent(s) must" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.7», "b", some 3⟩, rules := [{ kind := .duty, who := "Copyright Claims Board", what := "issue scheduling order through eCCB", when := "fee received and 14-day period completed", refs := [⟨UsLaw.Cfr.T37.«s201.3», "g", some 9⟩, ⟨UsLaw.Cfr.T37.«s222.7», "a", some 0⟩], quote := "Board shall issue a scheduling order" },
-        { kind := .duty, who := "Copyright Claims Board", what := "accompany scheduling order with registration notice and serve respondent", cond := ["claimant or respondent has not registered for eCCB"], quote := "scheduling order shall be accompanied by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.7», "c", some 4⟩, rules := [{ kind := .duty, who := "Copyright Claims Board", what := "issue 14-day notice of dismissal without prejudice to claimant", cond := ["claimant fails to timely submit second payment"], amt := "14 days", refs := [⟨UsLaw.Cfr.T37.«s201.3», "g", some 9⟩, ⟨UsLaw.Cfr.T37.«s222.7», "a", some 0⟩], quote := "Board shall issue another notice to" },
-        { kind := .duty, who := "Copyright Claims Board", what := "dismiss proceeding without prejudice", cond := ["claimant fails to pay fee within 14 days of notice"], exc := ["Board finds proceeding should not be dismissed"], amt := "14 days", refs := [⟨UsLaw.Cfr.T37.«s222.7», "", none⟩], quote := "Board shall dismiss the proceeding without" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s222_8 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "a", some 0⟩, rules := [{ kind := .duty, who := "respondent", what := "file response through eCCB using Board response form", when := "following receipt of scheduling order in active proceeding", refs := [⟨UsLaw.Cfr.T37.«s222.8», "", none⟩], quote := "each respondent shall file a response" },
-        { kind := .duty, who := "respondent", what := "submit separate response", exc := ["respondents represented by same counsel or authorized representative"], refs := [⟨UsLaw.Cfr.T37.«s222.8», "", none⟩], quote := "each respondent shall submit a separate" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "response", what := "include name and mailing address of respondent and representative", refs := [⟨UsLaw.Cfr.T37.«s222.8», "b", some 1⟩], quote := "name and mailing address of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "b/2/i", some 4⟩, rules := [{ kind := .procedure, who := "response", what := "include phone number and email address of respondent", cond := ["respondent is not represented"], refs := [⟨UsLaw.Cfr.T37.«s222.8», "b", some 1⟩], quote := "phone number and email address of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "b/2/ii", some 5⟩, rules := [{ kind := .procedure, who := "response", what := "include phone number and email address of representative", cond := ["respondent is represented"], refs := [⟨UsLaw.Cfr.T37.«s222.8», "b", some 1⟩], quote := "legal counsel or other authorized representative" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "b/3", some 6⟩, rules := [{ kind := .procedure, who := "response", what := "include short statement disputing asserted facts", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T37.«s222.8», "b", some 1⟩], quote := "short statement, if applicable, disputing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "b/4", some 7⟩, rules := [{ kind := .procedure, who := "response", what := "describe dispute regarding infringement, noninfringement reasons, and defenses", cond := ["infringement claims under 17 USC 1504(c)(1)"], refs := [⟨UsLaw.Usc.T17.«s1504», "c/1", some 5⟩, ⟨UsLaw.Usc.T17.«s107», "", none⟩, ⟨UsLaw.Usc.T17.«s122», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.8», "b", some 1⟩], quote := "statement describing in detail the dispute" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "b/5", some 8⟩, rules := [{ kind := .procedure, who := "response", what := "describe noninfringement dispute, infringement contentions, and defenses", cond := ["noninfringement claims under 17 USC 1504(c)(2)"], refs := [⟨UsLaw.Usc.T17.«s1504», "c/2", some 6⟩, ⟨UsLaw.Cfr.T37.«s222.8», "b", some 1⟩], quote := "statement describing in detail the dispute" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "b/6", some 9⟩, rules := [{ kind := .procedure, who := "response", what := "describe misrepresentation dispute, reasons words not misrepresentation, and defenses", cond := ["misrepresentation claims under 17 USC 1504(c)(3)"], refs := [⟨UsLaw.Usc.T17.«s1504», "c/3", some 7⟩, ⟨UsLaw.Cfr.T37.«s222.8», "b", some 1⟩], quote := "statement describing in detail the dispute" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "b/7", some 10⟩, rules := [{ kind := .procedure, who := "response", what := "include any counterclaims pursuant to § 222.9", refs := [⟨UsLaw.Cfr.T37.«s222.9», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.8», "b", some 1⟩], quote := "Any counterclaims pursuant to § 222.9" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "b/8", some 11⟩, rules := [{ kind := .duty, who := "respondent or representative", what := "certify accuracy of response under penalty of perjury with typed signature", refs := [⟨UsLaw.Cfr.T37.«s222.8», "b", some 1⟩], quote := "certification under penalty of perjury by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "c", some 12⟩, rules := [{ kind := .permission, who := "respondent", what := "include significant relevant materials as attachments to response", refs := [⟨UsLaw.Cfr.T37.«s222.8», "c/1", some 13⟩, ⟨UsLaw.Cfr.T37.«s222.8», "c/2", some 14⟩, ⟨UsLaw.Cfr.T37.«s222.8», "c/3", some 15⟩, ⟨UsLaw.Cfr.T37.«s222.8», "c/4", some 16⟩, ⟨UsLaw.Cfr.T37.«s222.8», "c/5", some 17⟩, ⟨UsLaw.Cfr.T37.«s222.8», "c/6", some 18⟩], quote := "respondent may also include, as attachments" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "c/1", some 13⟩, rules := [{ kind := .permission, who := "respondent", what := "attach copy of copyright registration certificate for work at issue", refs := [⟨UsLaw.Cfr.T37.«s222.8», "c", some 12⟩], quote := "copy of the copyright registration certificate" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "c/2", some 14⟩, rules := [{ kind := .permission, who := "respondent", what := "attach copy of allegedly infringed work with location information", refs := [⟨UsLaw.Cfr.T37.«s222.8», "c", some 12⟩], quote := "copy of the allegedly infringed work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "c/3", some 15⟩, rules := [{ kind := .permission, who := "respondent", what := "attach copy of allegedly infringing material with activity information", refs := [⟨UsLaw.Cfr.T37.«s222.8», "c", some 12⟩], quote := "copy of the allegedly infringing material" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "c/4", some 16⟩, rules := [{ kind := .permission, who := "respondent", what := "attach copy of notification alleged to contain misrepresentation", refs := [⟨UsLaw.Cfr.T37.«s222.8», "c", some 12⟩], quote := "copy of the notification of claimed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "c/5", some 17⟩, rules := [{ kind := .permission, who := "respondent", what := "attach copy of counter notification alleged to contain misrepresentation", refs := [⟨UsLaw.Cfr.T37.«s222.8», "c", some 12⟩], quote := "copy of the counter notification that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "c/6", some 18⟩, rules := [{ kind := .permission, who := "respondent", what := "attach any other exhibits setting forth facts of response", refs := [⟨UsLaw.Cfr.T37.«s222.8», "c", some 12⟩], quote := "Any other exhibits that play a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "d", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "d/1", some 20⟩, rules := [{ kind := .duty, who := "respondent", what := "provide respondent email and phone number not part of response", cond := ["respondent represented by counsel or representative"], refs := [⟨UsLaw.Cfr.T37.«s222.8», "d", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "d/2", some 21⟩, rules := [{ kind := .duty, who := "respondent", what := "provide further information determined by Board", refs := [⟨UsLaw.Cfr.T37.«s222.8», "d", some 19⟩], quote := "Any further information that the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "e", some 22⟩, rules := [{ kind := .right, who := "respondent", what := "30 days from scheduling order issuance to submit response", amt := "30 days", refs := [⟨UsLaw.Cfr.T37.«s222.8», "", none⟩], quote := "respondent has 30 days from the" },
-        { kind := .right, who := "respondent", what := "additional 30 days to submit response", cond := ["respondent waived personal service"], amt := "30 days", refs := [⟨UsLaw.Cfr.T37.«s222.8», "", none⟩], quote := "additional 30 days to submit the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.8», "f", some 23⟩, rules := [{ kind := .effect, who := "failure to file response", what := "may constitute default under 17 USC 1506(u) and trigger part 227 proceedings", refs := [⟨UsLaw.Usc.T17.«s1506», "u", some 91⟩], quote := "failure to file a response within" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s222_9 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s222.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "a/1", some 1⟩, rules := [{ kind := .right, who := "any party", what := "assert counterclaim arising from same transaction", refs := [⟨UsLaw.Cfr.T37.«s222.9», "a", some 0⟩], quote := "Any party can assert a counterclaim" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "a/2", some 2⟩, rules := [{ kind := .right, who := "any party", what := "assert counterclaim under agreement affecting relief", refs := [⟨UsLaw.Cfr.T37.«s222.9», "a", some 0⟩], quote := "Arises under an agreement pertaining" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "b", some 3⟩, rules := [{ kind := .permission, who := "party", what := "submit counterclaim through eCCB using Board form", quote := "may submit a counterclaim through eCCB" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/1", some 5⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "include name of parties against whom asserted", refs := [⟨UsLaw.Cfr.T37.«s222.9», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/2/i", some 7⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "identify counterclaim for copyright infringement", refs := [⟨UsLaw.Cfr.T37.«s222.9», "c", some 4⟩, ⟨UsLaw.Usc.T17.«s106», "", none⟩], quote := "A counterclaim for infringement of an exclusive" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/2/ii", some 8⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "identify counterclaim for declaration of noninfringement", refs := [⟨UsLaw.Cfr.T37.«s222.9», "c", some 4⟩, ⟨UsLaw.Usc.T17.«s106», "", none⟩], quote := "A counterclaim for a declaration of noninfringement" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/2/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/2/iii/A", some 10⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "identify counterclaim for misrepresentation in notification", refs := [⟨UsLaw.Cfr.T37.«s222.9», "c", some 4⟩, ⟨UsLaw.Usc.T17.«s512», "f", some 57⟩], quote := "A notification of claimed infringement; or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/2/iii/B", some 11⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "identify counterclaim for misrepresentation in counter notification", refs := [⟨UsLaw.Cfr.T37.«s222.9», "c", some 4⟩, ⟨UsLaw.Usc.T17.«s512», "f", some 57⟩], quote := "A counter notification seeking to replace" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/2/iv", some 12⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "identify counterclaim arising under agreement affecting relief", refs := [⟨UsLaw.Cfr.T37.«s222.9», "c", some 4⟩, ⟨UsLaw.Usc.T17.«s1504», "c/1", some 5⟩], quote := "arises under an agreement pertaining to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3/i", some 14⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "include ownership of protected work and co-owners", cond := ["infringement counterclaim asserted under (c)(2)(i)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/i", some 7⟩], quote := "counterclaimant is the legal or beneficial owner" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3/ii/A", some 16⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "include title of each work at issue", cond := ["infringement counterclaim asserted under (c)(2)(i)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/i", some 7⟩], quote := "The title of the work;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3/ii/B", some 17⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "include author of each work at issue", cond := ["infringement counterclaim asserted under (c)(2)(i)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/i", some 7⟩], quote := "The author(s) of the work;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3/ii/C", some 18⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "include registration number and effective date", cond := ["copyright registration has issued"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/i", some 7⟩], quote := "the registration number and effective date" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3/ii/D", some 19⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "include SR number and application date", cond := ["application submitted but registration not yet issued"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/i", some 7⟩], quote := "the service request number (SR number)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3/ii/E", some 20⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "include authorship category or brief description", cond := ["infringement counterclaim asserted under (c)(2)(i)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/i", some 7⟩, ⟨UsLaw.Usc.T17.«s102», "", none⟩], quote := "The work of authorship category, as set" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3/iii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3/iii/A", some 22⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "describe exclusive rights at issue", cond := ["infringement counterclaim asserted under (c)(2)(i)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/i", some 7⟩, ⟨UsLaw.Usc.T17.«s106», "", none⟩], quote := "Which exclusive rights provided under 17" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3/iii/B", some 23⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state when alleged infringement began", cond := ["infringement counterclaim asserted under (c)(2)(i)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/i", some 7⟩], quote := "When the alleged infringement began;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3/iii/C", some 24⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state names of alleged participants", cond := ["infringement counterclaim asserted under (c)(2)(i)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/i", some 7⟩], quote := "The name(s) of all person(s) or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3/iii/D", some 25⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state facts leading to belief of infringement", cond := ["infringement counterclaim asserted under (c)(2)(i)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/i", some 7⟩], quote := "The facts leading the counterclaimant to believe" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3/iii/E", some 26⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state whether infringement continued or when ceased", cond := ["infringement counterclaim asserted under (c)(2)(i)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/i", some 7⟩], quote := "Whether the alleged infringement has continued" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3/iii/F", some 27⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state where alleged acts of infringement occurred", cond := ["infringement counterclaim asserted under (c)(2)(i)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/i", some 7⟩], quote := "Where the alleged act(s) of infringement" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/3/iii/G", some 28⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "affirm prior notice and service provider inaction", cond := ["asserted against online service provider"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/i", some 7⟩, ⟨UsLaw.Usc.T17.«s512», "k/1/B", some 108⟩], quote := "an affirmance that the counterclaimant has previously" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/4", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/4/i", some 30⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state names asserting counterclaimant infringed copyright", cond := ["noninfringement counterclaim asserted under (c)(2)(ii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/ii", some 8⟩], quote := "The name(s) of the person(s) or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/4/ii", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/4/ii/A", some 32⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state title of each work allegedly infringed", cond := ["noninfringement counterclaim asserted under (c)(2)(ii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/ii", some 8⟩], quote := "The title;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/4/ii/B", some 33⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state registration number and effective date", cond := ["registration has issued and info known"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/ii", some 8⟩], quote := "the registration number and effective date of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/4/ii/C", some 34⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state SR number and application date", cond := ["application submitted and info known"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/ii", some 8⟩], quote := "the service request number (SR number) and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/4/ii/D", some 35⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state authorship category or brief description", cond := ["noninfringement counterclaim asserted under (c)(2)(ii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/ii", some 8⟩, ⟨UsLaw.Usc.T17.«s102», "", none⟩], quote := "The work of authorship category, as set" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/4/iii", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/4/iii/A", some 37⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "describe exclusive rights that may be implicated", cond := ["noninfringement counterclaim asserted under (c)(2)(ii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/ii", some 8⟩, ⟨UsLaw.Usc.T17.«s106», "", none⟩], quote := "Any exclusive rights provided under 17 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/4/iii/B", some 38⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state when activities began and ended", cond := ["noninfringement counterclaim asserted under (c)(2)(ii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/ii", some 8⟩], quote := "When the activities at issue began and," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/4/iii/C", some 39⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state whether activities continued through filing", cond := ["noninfringement counterclaim asserted under (c)(2)(ii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/ii", some 8⟩], quote := "Whether the activities at issue have continued" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/4/iii/D", some 40⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state names of participating persons or organizations", cond := ["noninfringement counterclaim asserted under (c)(2)(ii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/ii", some 8⟩], quote := "The name(s) of all person(s) or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/4/iii/E", some 41⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state where activities occurred", cond := ["noninfringement counterclaim asserted under (c)(2)(ii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/ii", some 8⟩], quote := "Where the activities at issue occurred;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/4/iv", some 42⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state reasons why no infringement occurred", cond := ["noninfringement counterclaim asserted under (c)(2)(ii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/ii", some 8⟩, ⟨UsLaw.Usc.T17.«s107», "", none⟩], quote := "A brief statement describing the reasons why" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/4/v", some 43⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state reasons why actual controversy exists", cond := ["noninfringement counterclaim asserted under (c)(2)(ii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/ii", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/5", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/5/i", some 45⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state sender of notification", cond := ["misrepresentation counterclaim asserted under (c)(2)(iii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/iii", some 9⟩], quote := "The sender of the notification of claimed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/5/ii", some 46⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state recipient of notification", cond := ["misrepresentation counterclaim asserted under (c)(2)(iii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/iii", some 9⟩], quote := "The recipient of the notification of claimed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/5/iii", some 47⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state date notification was sent, if known", cond := ["misrepresentation counterclaim asserted under (c)(2)(iii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/iii", some 9⟩], quote := "The date the notification of claimed infringement" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/5/iv", some 48⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "include description of notification", cond := ["misrepresentation counterclaim asserted under (c)(2)(iii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/iii", some 9⟩], quote := "A description of the notification;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/5/v", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/5/v/A", some 50⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state sender of counter notification", cond := ["counter notification was sent"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/iii", some 9⟩], quote := "The sender of the counter notification;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/5/v/B", some 51⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state recipient of counter notification", cond := ["counter notification was sent"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/iii", some 9⟩], quote := "The recipient of the counter notification;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/5/v/C", some 52⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state date counter notification was sent", cond := ["counter notification sent and date known"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/iii", some 9⟩], quote := "The date the counter notification was sent," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/5/v/D", some 53⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "include description of counter notification", cond := ["counter notification was sent"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/iii", some 9⟩], quote := "A description of the counter notification;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/5/vi", some 54⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "state words allegedly constituting misrepresentation", cond := ["misrepresentation counterclaim asserted under (c)(2)(iii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/iii", some 9⟩], quote := "The words in the notification or counter" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/5/vii", some 55⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "explain alleged misrepresentation", cond := ["misrepresentation counterclaim asserted under (c)(2)(iii)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/iii", some 9⟩], quote := "An explanation of the alleged misrepresentation;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/6", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/6/i", some 57⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "include description of agreement", cond := ["agreement counterclaim asserted under (c)(2)(iv)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/iv", some 12⟩], quote := "A description of the agreement that the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/6/ii", some 58⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "describe how agreement pertains to infringement claim", cond := ["agreement counterclaim asserted under (c)(2)(iv)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/iv", some 12⟩], quote := "A brief statement describing how the agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/6/iii", some 59⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "describe how agreement could affect relief", cond := ["agreement counterclaim asserted under (c)(2)(iv)"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "c/2/iv", some 12⟩], quote := "A brief statement describing how the agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/7", some 60⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "describe harm suffered and relief sought", cond := ["infringement, misrepresentation, or agreement counterclaim asserted"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "a/2", some 2⟩], quote := "a statement describing the harm suffered by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/8", some 61⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "describe relationship between initial claim and counterclaim", refs := [⟨UsLaw.Cfr.T37.«s222.9», "c", some 4⟩], quote := "A statement describing the relationship between the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "c/9", some 62⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "certify under penalty of perjury with typed signature", refs := [⟨UsLaw.Cfr.T37.«s222.9», "c", some 4⟩], quote := "A certification under penalty of perjury by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "d", some 63⟩, rules := [{ kind := .permission, who := "counterclaimant", what := "include material setting forth facts of counterclaim", quote := "counterclaimant may also include, as attachments" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "d/1", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "d/2", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "d/3", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "d/4", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "d/5", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "d/6", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "d/7", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.9», "e", some 71⟩, rules := [{ kind := .duty, who := "counterclaimant", what := "serve and file counterclaim with response", exc := ["Board permits assertion at subsequent time"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "e", some 71⟩], quote := "must be served and filed with the" },
-        { kind := .power, who := "Board", what := "permit counterclaim assertion at subsequent time", cond := ["good cause shown"], refs := [⟨UsLaw.Cfr.T37.«s222.9», "e", some 71⟩], quote := "unless the Board, for good cause, permits" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71] }
-
-noncomputable def c_s223_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s223.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "a", some 0⟩, rules := [{ kind := .permission, who := "respondent", what := "opt out of a proceeding before Board", refs := [⟨UsLaw.Usc.T17.«s1506», "i", some 53⟩, ⟨UsLaw.Cfr.T37.«s223.1», "", none⟩], quote := "respondent may opt out of a proceeding" },
-        { kind := .effect, who := "respondent's opt-out", what := "result in dismissal of claim without prejudice", quote := "shall result in the dismissal of the claim" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "respondent's opt-out notification", what := "include assigned docket number from notice", quote := "docket number assigned by the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "respondent's opt-out notification", what := "include respondent's name", quote := "The respondent's name" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "respondent's opt-out notification", what := "include respondent's mailing address", quote := "The respondent's mailing address" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "respondent's opt-out notification", what := "include affirmation respondent shall not appear", quote := "respondent shall not appear before the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "respondent's opt-out notification", what := "include certification under penalty of perjury", quote := "certification under penalty of perjury that the individual" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "respondent's opt-out notification", what := "include signature and typed or printed name", quote := "typed, printed, or handwritten signature" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "c/1", some 9⟩, rules := [{ kind := .procedure, who := "respondent", what := "complete opt out online via eCCB", quote := "Completing and submitting the Board's online opt-out" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "c/2/i", some 11⟩, rules := [{ kind := .procedure, who := "respondent", what := "deliver paper opt-out by first-class mail", quote := "First-class mail, or other class of mail" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "c/2/ii", some 12⟩, rules := [{ kind := .procedure, who := "respondent", what := "deliver paper opt-out by commercial carrier", quote := "third party commercial carrier, that guarantees delivery" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "c/3", some 13⟩, rules := [{ kind := .effect, who := "opt-out notification", what := "is not complete without confirmation code", exc := ["confirmation code is included"], quote := "is not complete unless the confirmation code" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "d", some 14⟩, rules := [{ kind := .effect, who := "timely opt-out", what := "be effective despite improper service", cond := ["improperly served under 37 CFR 222.5"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "", none⟩], quote := "timely opt-out will still be effective" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "e", some 15⟩, rules := [{ kind := .right, who := "respondent", what := "have 60 days to provide opt-out notice", amt := "60 days", quote := "has 60 days from the date" },
-        { kind := .effect, who := "deadline", what := "extend to next Federal work day", cond := ["period ends on weekend or Federal holiday"], quote := "extended to the next Federal work day" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "e/1", some 16⟩, rules := [{ kind := .procedure, who := "respondent", what := "submit online notification by 11:59 p.m. ET", when := "last day of opt-out period", quote := "submitted by 11:59 p.m. Eastern Time" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "e/2", some 17⟩, rules := [{ kind := .procedure, who := "respondent", what := "postmark, dispatch, or deliver paper notification", when := "no later than 60-day deadline", quote := "no later than the 60-day deadline" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "f", some 18⟩, rules := [{ kind := .power, who := "Board", what := "extend 60-day opt-out period", cond := ["exceptional circumstances and interests of justice"], amt := "60 days", quote := "Board may extend the 60-day period" },
-        { kind := .permission, who := "respondent or parties", what := "contact Board to request extension", quote := "Either a respondent individually or the parties" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "g", some 19⟩, rules := [{ kind := .duty, who := "each respondent", what := "separately complete opt-out process", cond := ["claims involve multiple respondents"], quote := "must separately complete the opt-out process" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "h", some 20⟩, rules := [{ kind := .duty, who := "Board", what := "notify all parties of completed opt-out", when := "respondent completed opt-out process", quote := "Board shall notify all parties to the proceeding" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "i", some 21⟩, rules := [{ kind := .duty, who := "Board", what := "apply prior opt-out and dismiss refiled claim", exc := ["claimant shows respondent affirmatively agreed to resubmission"], quote := "Board shall apply the prior opt-out election" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.1», "j", some 22⟩, rules := [{ kind := .effect, who := "respondent's opt-out", what := "not be construed as opt-out for unrelated claims", quote := "shall not be construed as an opt-out" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s223_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s223.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s223.2», "a/1", some 1⟩, rules := [{ kind := .permission, who := "library or archives", what := "preemptively opt out of Board proceedings", refs := [⟨UsLaw.Usc.T17.«s1506», "aa", some 108⟩], quote := "library or archives that wishes to preemptively" },
-        { kind := .procedure, who := "opt-out notification", what := "include signed certification under penalty of perjury", refs := [⟨UsLaw.Usc.T17.«s108», "", none⟩], quote := "include a signed certification under penalty" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.2», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "opt-out submission", what := "list name and address of each library", quote := "list the name and physical address" },
-        { kind := .duty, who := "library or archives", what := "provide and update contact information", quote := "must also provide a point of contact" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.2», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "accept stated facts", exc := ["implausible or conflicting with known sources"], quote := "Board will accept the facts stated" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.2», "a/4", some 4⟩, rules := [{ kind := .duty, who := "entity", what := "inform Board of Federal court determination", when := "within 14 days after determination", amt := "14 days", refs := [⟨UsLaw.Usc.T17.«s108», "", none⟩], quote := "entity must inform the Board of that determination" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.2», "a/5", some 5⟩, rules := [{ kind := .effect, who := "opt-out under this section", what := "extends to employee acting within employment scope", quote := "extends to a library's or archives' employee" },
-        { kind := .exemption, who := "employee acting outside employment scope", what := "exempt from opt-out under this section", quote := "does not apply to employees acting outside" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.2», "a/6", some 6⟩, rules := [{ kind := .effect, who := "posting date on Board website", what := "is effective date of preemptive opt-out", exc := ["filed before April 8, 2022"], quote := "will be the effective date of a preemptive" },
-        { kind := .effect, who := "preemptive opt-out", what := "does not compel dismissal of compliant claim", quote := "would not compel dismissal of a claim" },
-        { kind := .procedure, who := "respondent", what := "follow directions in served notice", quote := "follow the directions provided in the served" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.2», "a/7", some 7⟩, rules := [{ kind := .permission, who := "library or archives", what := "rescind preemptive opt-out election", quote := "library or archives may rescind its preemptive" },
-        { kind := .prohibition, who := "library or archives", what := "submit more than one rescission notification per year", amt := "1 per calendar year", quote := "may submit no more than one such rescission" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.2», "a/8", some 8⟩, rules := [{ kind := .procedure, who := "opt-out notification", what := "be submitted in accordance with website instructions", quote := "submitted to the Board in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.2», "a/9", some 9⟩, rules := [{ kind := .effect, who := "blanket opt-out filed before April 8, 2022", what := "become effective on April 8, 2022", when := "April 8, 2022", quote := "become effective on that date" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.2», "b/1", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "maintain public opt-out list on website", quote := "Board will maintain on its website a public list" },
-        { kind := .duty, who := "Office", what := "communicate intent not to add or remove entity", cond := ["Register determines entity does not qualify"], amt := "30 days", quote := "Office will communicate to the point of contact" },
-        { kind := .effect, who := "entity", what := "not be added to or removed from list", cond := ["entity fails to respond or Register determines disqualification"], refs := [⟨UsLaw.Usc.T17.«s108», "", none⟩], quote := "entity will not be added to, or will" },
-        { kind := .effect, who := "entity", what := "be added to or remain on list", cond := ["Register determines entity qualifies under section 108"], refs := [⟨UsLaw.Usc.T17.«s108», "", none⟩], quote := "entity will be added to, or remain" },
-        { kind := .effect, who := "Register's determination", what := "does not constitute legal conclusion for other purpose", refs := [⟨UsLaw.Usc.T17.«s108», "", none⟩, ⟨UsLaw.Usc.T17.«s1506», "aa", some 108⟩], quote := "does not constitute a legal conclusion for any" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.2», "b/2", some 12⟩, rules := [{ kind := .permission, who := "claimant", what := "file claim against library on public list", refs := [⟨UsLaw.Usc.T17.«s1506», "e", some 10⟩], quote := "may file the claim with the Board" },
-        { kind := .procedure, who := "library or archives", what := "provide evidence supporting exemption qualification", refs := [⟨UsLaw.Usc.T17.«s1506», "f", some 14⟩], quote := "given an opportunity to provide evidence supporting" },
-        { kind := .effect, who := "library or archives", what := "remain on list and allegations stricken", cond := ["Register concludes evidence supports exemption"], quote := "will remain on the list and the associated" },
-        { kind := .duty, who := "Board", what := "instruct claimant to serve remaining respondents", cond := ["other respondents included and claim otherwise compliant"], quote := "claimant will be instructed to proceed with service" },
-        { kind := .effect, who := "library or archives", what := "be removed from blanket opt-out list", cond := ["Register concludes evidence fails to support exemption"], quote := "library or archives will be removed from" },
-        { kind := .procedure, who := "Board", what := "review claim for compliance and instruct service", cond := ["found to be compliant"], quote := "claim will then be reviewed for compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.2», "b/3", some 13⟩, rules := [{ kind := .effect, who := "determination under paragraph (b)(1)", what := "constitute final agency action under 5 U.S.C. 704", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "constitute final agency action under 5 U.S.C. 704" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.2», "c", some 14⟩, rules := [{ kind := .power, who := "person authorized in litigation", what := "submit notification under paragraph (a)", quote := "Any person with the authority to take legally" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.2», "d", some 15⟩, rules := [{ kind := .permission, who := "submitter", what := "include multiple libraries or archives in submission", cond := ["each listed separately and submitter has authority"], quote := "may include multiple libraries or archives in the" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s223_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s223.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s223.3», "a", some 0⟩, rules := [{ kind := .duty, who := "party to active proceeding", what := "opt out of class action or seek dismissal", when := "within 14 days of receiving notice", amt := "14 days", quote := "shall either opt out of the class action" },
-        { kind := .duty, who := "Board", what := "dismiss proceeding without prejudice upon written request", cond := ["party seeks written dismissal upon notice"], quote := "Board shall dismiss the proceeding without prejudice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.3», "b", some 1⟩, rules := [{ kind := .duty, who := "party", what := "file opt-out notice copy with Board", when := "within 14 days after court filing", amt := "14 days", quote := "must be filed with the Board within 14 days" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.3», "c", some 2⟩, rules := [{ kind := .power, who := "Board", what := "extend time periods for good cause", quote := "may be extended by the Board for good cause" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s223.3», "d", some 3⟩, rules := [{ kind := .power, who := "Board", what := "take corrective action", cond := ["party fails to make timely election"], quote := "authorized to take corrective action as it deems" },
-        { kind := .power, who := "Board", what := "direct party to show cause", quote := "direct a party to show cause why action" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s224_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s224.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s224.1», "a", some 0⟩, rules := [{ kind := .duty, who := "Copyright Claims Attorney", what := "review claim for statutory and regulatory compliance", refs := [⟨UsLaw.Cfr.T37.«s224.1», "", none⟩], quote := "Copyright Claims Attorney shall review the claim" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s224.1», "b", some 1⟩, rules := [{ kind := .duty, who := "Copyright Claims Attorney", what := "review claim or counterclaim for compliance with legal and formal requirements", quote := "Copyright Claims Attorney shall review" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s224.1», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Copyright Claims Attorney", what := "review claim for compliance with subchapter provisions", quote := "provisions set forth under this subchapter" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s224.1», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Copyright Claims Attorney", what := "review claim for compliance with statutory requirements", refs := [⟨UsLaw.Usc.T17.«s1504», "c", some 4⟩, ⟨UsLaw.Usc.T17.«s1504», "d", some 15⟩, ⟨UsLaw.Usc.T17.«s1504», "e/1", some 21⟩], quote := "requirements set forth in 17 U.S.C. 1504" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s224.1», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Copyright Claims Attorney", what := "review whether allegations fail to state claim", quote := "clearly do not state a claim upon" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s224.1», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s224.1», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Copyright Claims Attorney", what := "notify submitter of compliance and instruct service", refs := [⟨UsLaw.Cfr.T37.«s222.5», "", none⟩, ⟨UsLaw.Usc.T17.«s1506», "f", some 14⟩, ⟨UsLaw.Usc.T17.«s1506», "g", some 26⟩], quote := "claim or counterclaim has been found to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s224.1», "c/2", some 7⟩, rules := [{ kind := .duty, who := "Copyright Claims Attorney", what := "notify submitter of noncompliance and identify issues", refs := [⟨UsLaw.Cfr.T37.«s222.5», "", none⟩, ⟨UsLaw.Usc.T17.«s1506», "f", some 14⟩], quote := "does not comply with the applicable statutory" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s224.1», "d", some 8⟩, rules := [{ kind := .duty, who := "Copyright Claims Attorney", what := "refer second amended noncompliant claim to Officer", quote := "claim shall be referred to a Copyright Claims Officer" },
-        { kind := .duty, who := "Copyright Claims Officer", what := "confirm compliance of second amended claim", quote := "Officer who shall confirm whether the second" },
-        { kind := .effect, who := "proceeding", what := "be dismissed without prejudice", cond := ["Copyright Claims Officer concurs with Attorney"], quote := "proceeding shall be dismissed without prejudice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s224.1», "e", some 9⟩, rules := [{ kind := .effect, who := "compliance finding", what := "does not constitute validity determination", quote := "does not constitute a determination as to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s224.1», "f", some 10⟩, rules := [{ kind := .duty, who := "Copyright Claims Attorney", what := "accept stated facts in claim materials", exc := ["clearly contradicted by materials or records"], quote := "accept the facts stated in the claim" },
-        { kind := .prohibition, who := "Copyright Claims Attorney", what := "conduct investigation or make factual findings", quote := "shall not conduct an investigation or make" },
-        { kind := .permission, who := "Copyright Claims Attorney", what := "take administrative notice of well-known facts", quote := "may take administrative notice of facts or matters" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s382.11», "a", some 0⟩, rules := [{ kind := .definition, who := "Gross revenues", what := "monies derived from operation of Licensee programming service", refs := [⟨UsLaw.Cfr.T37.«s382.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s382.11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s382.11», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s382.11», "a/4", some 4⟩, ⟨UsLaw.Cfr.T37.«s382.11», "a/5", some 5⟩, ⟨UsLaw.Cfr.T37.«s382.11», "a/6", some 6⟩, ⟨UsLaw.Cfr.T37.«s382.11», "a/7", some 7⟩, ⟨UsLaw.Cfr.T37.«s382.11», "a/8", some 8⟩, ⟨UsLaw.Cfr.T37.«s382.11», "a/9", some 9⟩], quote := "Gross revenues are monies derived from" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.11», "a/1", some 1⟩, rules := [{ kind := .effect, who := "monies received from carriers and subscribers", what := "included in Gross revenues", quote := "Monies received by Licensee from Licensee's" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.11», "a/2", some 2⟩, rules := [{ kind := .effect, who := "advertising revenues less commissions up to 15%", what := "included in Gross revenues", amt := "15%", quote := "Licensee's advertising revenues (as billed), or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.11», "a/3", some 3⟩, rules := [{ kind := .effect, who := "monies received for provision of programming time", what := "included in Gross revenues", quote := "Monies received for the provision of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.11», "a/4", some 4⟩, rules := [{ kind := .effect, who := "monies from sale of time to paid programming", what := "included in Gross revenues", quote := "Monies received from the sale of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.11», "a/5", some 5⟩, rules := [{ kind := .effect, who := "fair market value or published rate of merchandise", what := "included in Gross revenues", quote := "Where merchandise, service, or anything of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.11», "a/6", some 6⟩, rules := [{ kind := .effect, who := "monies received from carriers for hardware provision", what := "included in Gross revenues", quote := "Monies or other consideration received by" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.11», "a/7", some 7⟩, rules := [{ kind := .effect, who := "monies received for product or service references", what := "included in Gross revenues", quote := "Monies or other consideration received for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.11», "a/8", some 8⟩, rules := [{ kind := .effect, who := "bad debts recovered regarding paragraphs (a)(1)-(7)", what := "included in Gross revenues", refs := [⟨UsLaw.Cfr.T37.«s382.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s382.11», "a/7", some 7⟩], quote := "Bad debts recovered regarding paragraphs (a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.11», "a/9", some 9⟩, rules := [{ kind := .effect, who := "qualifying revenues paid to parent, subsidiary, or affiliate", what := "included in Gross revenues", refs := [⟨UsLaw.Cfr.T37.«s382.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s382.11», "a/8", some 8⟩], quote := "Revenues described in paragraphs (a)(1) through" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.11», "b", some 10⟩, rules := [{ kind := .effect, who := "returned affiliate revenue and written-off bad debts", what := "excluded from Gross Revenues", quote := "Gross Revenues exclude affiliate revenue returned" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s224_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s224.2»,
+noncomputable def c_s382_2 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s382.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s224.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Copyright Claims Attorney", what := "review claim or counterclaim for unsuitability", refs := [⟨UsLaw.Usc.T17.«s1506», "f/3", some 22⟩, ⟨UsLaw.Cfr.T37.«s224.1», "", none⟩], quote := "shall review the claim or counterclaim for" },
-        { kind := .duty, who := "Copyright Claims Attorney", what := "recommend Board dismiss claim for unsuitability", cond := ["Attorney concludes claim is unsuitable"], refs := [⟨UsLaw.Usc.T17.«s1506», "f/3", some 22⟩], quote := "shall recommend to the Board that the Board dismiss" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s224.2», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "issue order stating intention to dismiss claim", cond := ["Board determines claim or counterclaim is unsuitable"], refs := [⟨UsLaw.Usc.T17.«s1506», "f/3", some 22⟩], quote := "Board shall issue an order stating its" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s224.2», "b/2", some 3⟩, rules := [{ kind := .permission, who := "claimant or counterclaimant", what := "request Board reconsider unsuitability determination", when := "within 30 days following order issuance", amt := "30 days, 7 pages", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "claimant or counterclaimant may request that the Board" },
-        { kind := .permission, who := "respondent or counterclaim respondent", what := "file response to reconsideration request", when := "within 30 days following request filing", amt := "30 days, 7 pages", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "respondent or counterclaim respondent may file a response" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s224.2», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "render final decision regarding unsuitability dismissal", when := "after expiration of response time", quote := "Board shall render its final decision whether" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s224.2», "c", some 5⟩, rules := [{ kind := .permission, who := "party", what := "file request that claim is unsuitable", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩], quote := "any party who believes that a claim" },
-        { kind := .permission, who := "opposing party", what := "file response opposing unsuitability request", when := "within 14 days", amt := "14 days", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩], quote := "opposing party may file a response within 14 days" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s225_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s225.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s225.1», "a", some 0⟩, rules := [{ kind := .effect, who := "discovery in Board proceedings", what := "be limited to methods in part using standard forms", quote := "discovery in proceedings before the Copyright Claims" },
-        { kind := .duty, who := "parties", what := "serve discovery responses and documents on parties", quote := "Discovery responses and documents shall be served" },
-        { kind := .prohibition, who := "parties", what := "file discovery responses with Board", exc := ["part of written testimony or supporting filings"], quote := "shall not be filed with the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "submitting party", what := "include certification in exchanged discovery material", quote := "must include a certification by the party" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.1», "a/1/i", some 2⟩, rules := [{ kind := .procedure, who := "submitting party", what := "certify interrogatory responses or admission requests", quote := "certification shall affirm that the responses are" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.1», "a/1/ii", some 3⟩, rules := [{ kind := .procedure, who := "producing party", what := "certify produced documents are genuine and unaltered", quote := "certification shall affirm that the produced documents" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.1», "a/2", some 4⟩, rules := [{ kind := .permission, who := "party", what := "raise discovery requests during conference or in writing", quote := "Requests to the Board related to discovery" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.1», "a/3", some 5⟩, rules := [{ kind := .duty, who := "parties", what := "make reasonable investigation to respond to discovery", quote := "Parties shall make a reasonable investigation under" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.1», "b", some 6⟩, rules := [{ kind := .duty, who := "parties", what := "exchange discovery within scheduling order deadlines", quote := "exchange of discovery material shall take place" },
-        { kind := .power, who := "Board", what := "modify scheduling order discovery deadlines", quote := "Board may modify the discovery deadlines set" },
-        { kind := .procedure, who := "party", what := "request modification of discovery deadline", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "Written requests for modification of a discovery" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.1», "c", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "hold pre-discovery and post-discovery conferences", refs := [⟨UsLaw.Cfr.T37.«s222.11», "b", some 1⟩], quote := "Board shall hold a pre-discovery conference" },
-        { kind := .power, who := "Board", what := "hold additional conferences to manage discovery", quote := "Board may hold additional conferences to manage" },
-        { kind := .procedure, who := "party", what := "request discovery conference", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩], quote := "Requests for a discovery conference not involving" },
-        { kind := .permission, who := "one or more Copyright Claims Officers", what := "hold discovery conferences", quote := "conferences may be held by one or" },
-        { kind := .duty, who := "Board", what := "hold discovery conferences virtually", quote := "Conferences shall be held virtually" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.1», "d", some 8⟩, rules := [{ kind := .definition, who := "document", what := "tangible information stored in any medium", scope := "/us/cfr/t37/pt225", quote := "term “document” shall refer to any tangible" },
-        { kind := .duty, who := "Board", what := "read document definition broadly", quote := "Board shall read this definition broadly" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s225_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s225.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩, rules := [{ kind := .duty, who := "parties in active proceeding", what := "use standard interrogatories provided on Board website", quote := "Parties in an active proceeding shall use" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "a/1", some 1⟩, rules := [{ kind := .definition, who := "standard interrogatories", what := "information on witness identities, contact info, and subject matter", refs := [⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "identity of witnesses whom the parties plan" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "a/2", some 2⟩, rules := [{ kind := .definition, who := "standard interrogatories", what := "information identifying individuals with material info and contact info", refs := [⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "identity of any other individuals who" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "a/3", some 3⟩, rules := [{ kind := .definition, who := "standard interrogatories", what := "information on agreements or relationships relevant to claim", refs := [⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "agreement or other relationship between the parties" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "a/4", some 4⟩, rules := [{ kind := .definition, who := "standard interrogatories", what := "information on harm suffered or damages sought", refs := [⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "harm suffered or damages sought" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "a/5", some 5⟩, rules := [{ kind := .definition, who := "standard interrogatories", what := "information on known responsive documents not in party's possession", refs := [⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "materially responsive documents that the party is" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "b/1", some 7⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting infringement", what := "information on allegedly infringed work's copyright registration", refs := [⟨UsLaw.Cfr.T37.«s225.2», "b", some 6⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "allegedly infringed work's copyright registration, to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "b/2", some 8⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting infringement", what := "information on extent work complied with formalities", refs := [⟨UsLaw.Cfr.T37.«s225.2», "b", some 6⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "extent the allegedly infringed work complied" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "b/3", some 9⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting infringement", what := "information on ownership of copyright in allegedly infringed work", refs := [⟨UsLaw.Cfr.T37.«s225.2», "b", some 6⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "party's ownership of the copyright in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "b/4", some 10⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting infringement", what := "information on publication of allegedly infringed work", refs := [⟨UsLaw.Cfr.T37.«s225.2», "b", some 6⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "Publication of the allegedly infringed work" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "b/5", some 11⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting infringement", what := "information on creation date and process for infringed work", refs := [⟨UsLaw.Cfr.T37.«s225.2», "b", some 6⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "creation date and creation process for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "b/6", some 12⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting infringement", what := "information on preexisting elements, ownership, and rights", cond := ["work is derivative work"], refs := [⟨UsLaw.Cfr.T37.«s225.2», "b", some 6⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "Where the allegedly infringed work is" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "b/7", some 13⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting infringement", what := "description of belief how alleged infringer gained access", refs := [⟨UsLaw.Cfr.T37.«s225.2», "b", some 6⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "description of how the party believes" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "b/8", some 14⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting infringement", what := "basis for belief opposing party's activities constitute infringement", refs := [⟨UsLaw.Cfr.T37.«s225.2», "b", some 6⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "basis for the party's belief that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "b/9", some 15⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting infringement", what := "information on discovery of opposing party's alleged infringement", refs := [⟨UsLaw.Cfr.T37.«s225.2», "b", some 6⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "discovery of the opposing party's alleged" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "b/10", some 16⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting infringement", what := "description of harm and calculation of requested damages", refs := [⟨UsLaw.Cfr.T37.«s225.2», "b", some 6⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "description of any harm suffered and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "b/11", some 17⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting infringement", what := "information on attempts to cease or mitigate infringement", refs := [⟨UsLaw.Cfr.T37.«s225.2», "b", some 6⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "attempts by the party to cause" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "c", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "c/1", some 19⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting non-infringement", what := "information on party's copyright ownership in infringing material", refs := [⟨UsLaw.Cfr.T37.«s225.2», "c", some 18⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "party's ownership of the copyright in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "c/2", some 20⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting non-infringement", what := "information on dissemination history of allegedly infringing material", refs := [⟨UsLaw.Cfr.T37.«s225.2», "c", some 18⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "dissemination history of the allegedly infringing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "c/3", some 21⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting non-infringement", what := "information on creation date and process of infringing material", refs := [⟨UsLaw.Cfr.T37.«s225.2», "c", some 18⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "creation date and creation process for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "c/4", some 22⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting non-infringement", what := "information on preexisting elements, ownership, and rights", cond := ["material is derivative work"], refs := [⟨UsLaw.Cfr.T37.«s225.2», "c", some 18⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "Where the allegedly infringing material is" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "c/5", some 23⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting non-infringement", what := "information indicating claimant does not own asserted copyright", refs := [⟨UsLaw.Cfr.T37.«s225.2», "c", some 18⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "information indicating that the party alleging" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "c/6", some 24⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting non-infringement", what := "information on all defenses to infringement and detailed basis", refs := [⟨UsLaw.Cfr.T37.«s225.2», "c", some 18⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "All defenses to infringement asserted by" },
-        { kind := .duty, who := "Board", what := "consider defenses in timely answers without requiring amendment", refs := [⟨UsLaw.Cfr.T37.«s225.2», "c", some 18⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "Defenses listed in timely answers and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "c/7", some 25⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting non-infringement", what := "basis for other reasons actions do not constitute infringement", refs := [⟨UsLaw.Cfr.T37.«s225.2», "c", some 18⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "basis for any other reasons the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "c/8", some 26⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting non-infringement", what := "information on continued use or dissemination of material", refs := [⟨UsLaw.Cfr.T37.«s225.2», "c", some 18⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "continued use or dissemination of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "c/9", some 27⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting non-infringement", what := "information on revenues, profits, deductible expenses, and profit elements", cond := ["responding to infringement claim or counterclaim"], refs := [⟨UsLaw.Cfr.T37.«s225.2», "c", some 18⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "revenues and profits the party has" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "d", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "d/1", some 29⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting misrepresentation", what := "information on notification or counter notification allegedly containing misrepresentation", refs := [⟨UsLaw.Cfr.T37.«s225.2», "d", some 28⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "notification or counter notification that allegedly" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "d/2", some 30⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting misrepresentation", what := "identity of internet service provider receiving notification", refs := [⟨UsLaw.Cfr.T37.«s225.2», "d", some 28⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "identity of the internet service provider" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "d/3", some 31⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting misrepresentation", what := "description of communications with service provider, parties, or others", refs := [⟨UsLaw.Cfr.T37.«s225.2», "d", some 28⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "Identification and a description of any" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "d/4", some 32⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting misrepresentation", what := "basis for belief notification included a misrepresentation", refs := [⟨UsLaw.Cfr.T37.«s225.2», "d", some 28⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "basis for the party's belief that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "d/5", some 33⟩, rules := [{ kind := .definition, who := "standard interrogatories for asserting misrepresentation", what := "description and calculation of damages caused by misrepresentation", refs := [⟨UsLaw.Cfr.T37.«s225.2», "d", some 28⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "harm, including a description and calculation" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "e", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "e/1", some 35⟩, rules := [{ kind := .definition, who := "standard interrogatories for responding to misrepresentation", what := "information on all defenses asserted and their basis", refs := [⟨UsLaw.Cfr.T37.«s225.2», "e", some 34⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "All defenses asserted to the misrepresentation" },
-        { kind := .duty, who := "Board", what := "consider defenses in timely answers without requiring amendment", refs := [⟨UsLaw.Cfr.T37.«s225.2», "e", some 34⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "Defenses listed in timely answers and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "e/2", some 36⟩, rules := [{ kind := .definition, who := "standard interrogatories for responding to misrepresentation", what := "basis for other reasons statement was not misrepresentation", refs := [⟨UsLaw.Cfr.T37.«s225.2», "e", some 34⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "basis for any other reasons the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "e/3", some 37⟩, rules := [{ kind := .definition, who := "standard interrogatories for responding to misrepresentation", what := "description of communications with service provider, parties, or others", refs := [⟨UsLaw.Cfr.T37.«s225.2», "e", some 34⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "Identification and a description of any" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "f", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "f/1", some 39⟩, rules := [{ kind := .definition, who := "standard interrogatories for agreement counterclaimant", what := "description of specific terms alleged to have been violated", refs := [⟨UsLaw.Cfr.T37.«s225.2», "f", some 38⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "Identification and a description of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "f/2", some 40⟩, rules := [{ kind := .definition, who := "standard interrogatories for agreement counterclaimant", what := "basis for counterclaimant's belief that agreement was valid", refs := [⟨UsLaw.Cfr.T37.«s225.2», "f", some 38⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "basis for the counterclaimant's belief that the agreement was valid" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "f/3", some 41⟩, rules := [{ kind := .definition, who := "standard interrogatories for agreement counterclaimant", what := "basis for counterclaimant's belief that agreement was violated", refs := [⟨UsLaw.Cfr.T37.«s225.2», "f", some 38⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "basis for the counterclaimant's belief that the agreement was violated" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "f/4", some 42⟩, rules := [{ kind := .definition, who := "standard interrogatories for agreement counterclaimant", what := "basis for belief agreement could affect relief awarded claimant", refs := [⟨UsLaw.Cfr.T37.«s225.2», "f", some 38⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "basis for the counterclaimant's belief that the agreement could affect" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "f/5", some 43⟩, rules := [{ kind := .definition, who := "standard interrogatories for agreement counterclaimant", what := "description of counterclaimant's performance under agreement", refs := [⟨UsLaw.Cfr.T37.«s225.2», "f", some 38⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "description of the counterclaimant's performance under" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "f/6", some 44⟩, rules := [{ kind := .definition, who := "standard interrogatories for agreement counterclaimant", what := "description of inadequacies in counterclaim respondent's performance", refs := [⟨UsLaw.Cfr.T37.«s225.2», "f", some 38⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "description of any inadequacies in performance" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "f/7", some 45⟩, rules := [{ kind := .definition, who := "standard interrogatories for agreement counterclaimant", what := "description of terms and provisions of agreement", cond := ["agreement at issue is oral"], refs := [⟨UsLaw.Cfr.T37.«s225.2», "f", some 38⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "If the agreement at issue in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "g", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "g/1", some 47⟩, rules := [{ kind := .definition, who := "standard interrogatories for agreement counterclaim respondent", what := "information on all defenses asserted and their basis", refs := [⟨UsLaw.Cfr.T37.«s225.2», "g", some 46⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "All defenses asserted to the counterclaim" },
-        { kind := .duty, who := "Board", what := "consider defenses in timely answers without requiring response amendment", refs := [⟨UsLaw.Cfr.T37.«s225.2», "g", some 46⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "Defenses listed in timely answers and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "g/2", some 48⟩, rules := [{ kind := .definition, who := "standard interrogatories for agreement counterclaim respondent", what := "basis for other reasons respondent did not violate agreement", refs := [⟨UsLaw.Cfr.T37.«s225.2», "g", some 46⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "basis for any other reasons the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "g/3", some 49⟩, rules := [{ kind := .definition, who := "standard interrogatories for agreement counterclaim respondent", what := "basis for belief agreement does not affect relief awarded", refs := [⟨UsLaw.Cfr.T37.«s225.2», "g", some 46⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "basis for any belief by the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "g/4", some 50⟩, rules := [{ kind := .definition, who := "standard interrogatories for agreement counterclaim respondent", what := "description of counterclaim respondent's performance under agreement", refs := [⟨UsLaw.Cfr.T37.«s225.2», "g", some 46⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "description of the counterclaim respondent's performance" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "g/5", some 51⟩, rules := [{ kind := .definition, who := "standard interrogatories for agreement counterclaim respondent", what := "description of inadequacies in counterclaimant's performance", refs := [⟨UsLaw.Cfr.T37.«s225.2», "g", some 46⟩, ⟨UsLaw.Cfr.T37.«s225.2», "a", some 0⟩], quote := "description of any inadequacies in performance" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.2», "h", some 52⟩, rules := [{ kind := .duty, who := "party", what := "update interrogatory responses and serve on other parties", when := "as soon as practicable after discovery", quote := "obligation to update its interrogatory responses" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
-
-noncomputable def c_s225_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s225.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩, rules := [{ kind := .duty, who := "parties in active proceeding", what := "use relevant standard requests for production on website", quote := "Parties in an active proceeding shall use" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "a/1", some 1⟩, rules := [{ kind := .definition, who := "standard requests for production", what := "copies of documents likely used to support claims or defenses", refs := [⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "All documents the party is likely" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "a/2", some 2⟩, rules := [{ kind := .definition, who := "standard requests for production", what := "copies of known documents conflicting with claims or defenses", refs := [⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "All other documents of which the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "a/3", some 3⟩, rules := [{ kind := .definition, who := "standard requests for production", what := "copies of documents referred to or used in interrogatory responses", refs := [⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "All documents referred to in, or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "b/1", some 5⟩, rules := [{ kind := .definition, who := "standard production requests for asserting infringement", what := "copies of work, registration, and Copyright Office correspondence", refs := [⟨UsLaw.Cfr.T37.«s225.3», "b", some 4⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "work claimed to be infringed, its" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "b/2", some 6⟩, rules := [{ kind := .definition, who := "standard production requests for asserting infringement", what := "copies of allegedly infringing material", exc := ["not reasonably available"], refs := [⟨UsLaw.Cfr.T37.«s225.3», "b", some 4⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "allegedly infringing material, if reasonably available" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "b/3", some 7⟩, rules := [{ kind := .definition, who := "standard production requests for asserting infringement", what := "copies of documents showing preexisting works, ownership, and rights", cond := ["work is derivative work"], refs := [⟨UsLaw.Cfr.T37.«s225.3», "b", some 4⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Where the allegedly infringed work is" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "b/4", some 8⟩, rules := [{ kind := .definition, who := "standard production requests for asserting infringement", what := "copies of documents related to allegedly infringing material", refs := [⟨UsLaw.Cfr.T37.«s225.3», "b", some 4⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Documents related to the allegedly infringing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "b/5", some 9⟩, rules := [{ kind := .definition, who := "standard production requests for asserting infringement", what := "copies of documents showing or negating ownership or rights", refs := [⟨UsLaw.Cfr.T37.«s225.3», "b", some 4⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Documents showing or negating the ownership" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "b/6", some 10⟩, rules := [{ kind := .definition, who := "standard production requests for asserting infringement", what := "copies of documents sufficient to show damages suffered", refs := [⟨UsLaw.Cfr.T37.«s225.3», "b", some 4⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Documents sufficient to show the damages" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "b/7", some 11⟩, rules := [{ kind := .definition, who := "standard production requests for asserting infringement", what := "copies of documents showing attempts to cause cessation or mitigation", refs := [⟨UsLaw.Cfr.T37.«s225.3», "b", some 4⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Documents showing attempts by the party" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "c/1", some 13⟩, rules := [{ kind := .definition, who := "standard production requests for asserting non-infringement", what := "copies of allegedly infringing material", refs := [⟨UsLaw.Cfr.T37.«s225.3», "c", some 12⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "allegedly infringing material" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "c/2", some 14⟩, rules := [{ kind := .definition, who := "standard production requests for asserting non-infringement", what := "copies of documents related to allegedly infringed work", refs := [⟨UsLaw.Cfr.T37.«s225.3», "c", some 12⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Documents related to the allegedly infringed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "c/3", some 15⟩, rules := [{ kind := .definition, who := "standard production requests for asserting non-infringement", what := "copies of documents related to creation and rights to use", refs := [⟨UsLaw.Cfr.T37.«s225.3», "c", some 12⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Documents related to the creation of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "c/4", some 16⟩, rules := [{ kind := .definition, who := "standard production requests for asserting non-infringement", what := "documents showing revenues, profits, deductible expenses, and profit elements", cond := ["responding to infringement claim or counterclaim"], refs := [⟨UsLaw.Cfr.T37.«s225.3», "c", some 12⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "documents sufficient to show the revenues" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "d", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "d/1", some 18⟩, rules := [{ kind := .definition, who := "standard production requests for asserting misrepresentation", what := "copies of notification or counter notification at issue", refs := [⟨UsLaw.Cfr.T37.«s225.3», "d", some 17⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "notification or counter notification at issue" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "d/2", some 19⟩, rules := [{ kind := .definition, who := "standard production requests for asserting misrepresentation", what := "copies of communications with internet service provider", refs := [⟨UsLaw.Cfr.T37.«s225.3», "d", some 17⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Communications with the internet service provider" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "d/3", some 20⟩, rules := [{ kind := .definition, who := "standard production requests for asserting misrepresentation", what := "copies of documents directly pertaining to truth of representations", refs := [⟨UsLaw.Cfr.T37.«s225.3», "d", some 17⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Documents directly pertaining to the truth" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "d/4", some 21⟩, rules := [{ kind := .definition, who := "standard production requests for asserting misrepresentation", what := "copies of documents sufficient to show damages suffered", refs := [⟨UsLaw.Cfr.T37.«s225.3», "d", some 17⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Documents sufficient to show the damages" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "e", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "e/1", some 23⟩, rules := [{ kind := .definition, who := "standard production requests for responding to misrepresentation", what := "copies of communications with internet service provider", refs := [⟨UsLaw.Cfr.T37.«s225.3», "e", some 22⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Communications with the internet service provider" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "e/2", some 24⟩, rules := [{ kind := .definition, who := "standard production requests for responding to misrepresentation", what := "copies of documents directly pertaining to truth of representations", refs := [⟨UsLaw.Cfr.T37.«s225.3», "e", some 22⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Documents directly pertaining to the truth" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "f", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "f/1", some 26⟩, rules := [{ kind := .definition, who := "standard production requests for agreement counterclaimant", what := "copies of agreement at issue including amendments or revisions", refs := [⟨UsLaw.Cfr.T37.«s225.3», "f", some 25⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "agreement at issue in the counterclaim" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "f/2", some 27⟩, rules := [{ kind := .definition, who := "standard production requests for agreement counterclaimant", what := "copies of documents related to agreement validity and performance", refs := [⟨UsLaw.Cfr.T37.«s225.3», "f", some 25⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Documents related to the agreement at" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "f/3", some 28⟩, rules := [{ kind := .definition, who := "standard production requests for agreement counterclaimant", what := "copies of documents relevant to damages suffered under agreement", refs := [⟨UsLaw.Cfr.T37.«s225.3», "f", some 25⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Documents relevant to damages arising out" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "g", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "g/1", some 30⟩, rules := [{ kind := .definition, who := "standard production requests for agreement counterclaim respondent", what := "copies of agreement at issue including amendments or revisions", refs := [⟨UsLaw.Cfr.T37.«s225.3», "g", some 29⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "agreement at issue in the counterclaim" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "g/2", some 31⟩, rules := [{ kind := .definition, who := "standard production requests for agreement counterclaim respondent", what := "copies of documents related to agreement validity and performance", refs := [⟨UsLaw.Cfr.T37.«s225.3», "g", some 29⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Documents related to the agreement at" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "g/3", some 32⟩, rules := [{ kind := .definition, who := "standard production requests for agreement counterclaim respondent", what := "copies of documents sufficient to show lack of damages", refs := [⟨UsLaw.Cfr.T37.«s225.3», "g", some 29⟩, ⟨UsLaw.Cfr.T37.«s225.3», "a", some 0⟩], quote := "Documents relevant to damages, including documents" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "h", some 33⟩, rules := [{ kind := .duty, who := "each party", what := "conduct reasonable search of files in possession or control", quote := "obligation to conduct a reasonable search" },
-        { kind := .effect, who := "ESI including emails and computer files", what := "deemed included in documents responsive to document requests", quote := "Documents responsive to the standard requests" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "h/i", some 34⟩, rules := [{ kind := .exemption, who := "party", what := "search beyond manual searches easily accomplished by layperson", quote := "ESI searches need not exceed manual" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "h/ii", some 35⟩, rules := [{ kind := .exemption, who := "party", what := "conduct searches reasonably requiring third-party assistance", quote := "Parties need not conduct searches that" },
-        { kind := .prohibition, who := "party", what := "produce responses including large amounts of irrelevant or duplicative material", quote := "Responses to document requests that include" },
-        { kind := .duty, who := "party", what := "preserve material documents and update production of documents", when := "as soon as practicable after discovery", quote := "obligation to preserve all material documents" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.3», "i", some 36⟩, rules := [{ kind := .effect, who := "confidential legal advice communications with counsel", what := "deemed privileged and exempt from production or logging", quote := "shall be considered privileged and need" },
-        { kind := .duty, who := "party", what := "seek leave of Board to withhold additional documents as privileged", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "Parties must seek leave of the" },
-        { kind := .procedure, who := "party", what := "follow procedures in § 220.5(a)(1) to request withholding", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "Requests to withhold additional documents as" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
-
-noncomputable def c_s225_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s225.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "a", some 0⟩, rules := [{ kind := .permission, who := "any party", what := "request additional discovery", when := "within deadlines in scheduling order", quote := "Any party may request additional discovery" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "party requesting additional discovery", what := "tailor request narrowly and meet criteria", exc := ["standard discovery provided in this part"], refs := [⟨UsLaw.Cfr.T37.«s225.4», "a", some 0⟩], quote := "any additional discovery requested must be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "a/2", some 2⟩, rules := [{ kind := .power, who := "the Board", what := "grant request for additional discovery", cond := ["showing of good cause"], refs := [⟨UsLaw.Cfr.T37.«s225.4», "a", some 0⟩], quote := "The Board will grant a request" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "a/3", some 3⟩, rules := [{ kind := .duty, who := "requesting party", what := "make reasonable efforts to secure consent", when := "prior to filing request", refs := [⟨UsLaw.Cfr.T37.«s225.4», "a", some 0⟩], quote := "requesting party should make reasonable efforts" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "requesting party", what := "indicate type of discovery and information", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩, ⟨UsLaw.Cfr.T37.«s225.4», "a/4", some 4⟩], quote := "Specifically indicate the type of additional" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "requesting party", what := "set forth in detail need for request", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩, ⟨UsLaw.Cfr.T37.«s225.4», "a/4", some 4⟩], quote := "Set forth in detail the need" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "a/4/iii", some 7⟩, rules := [{ kind := .duty, who := "requesting party", what := "indicate whether other parties consent or object", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩, ⟨UsLaw.Cfr.T37.«s225.4», "a/4", some 4⟩], quote := "Indicate whether the other parties consent" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "b", some 8⟩, rules := [{ kind := .permission, who := "party", what := "use expert witness in proceeding", cond := ["leave of the Board"], quote := "An expert witness may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "b/1", some 9⟩, rules := [{ kind := .power, who := "the Board", what := "grant request to introduce expert witness", cond := ["exceptional circumstances and showing case cannot proceed"], refs := [⟨UsLaw.Cfr.T37.«s225.4», "b", some 8⟩], quote := "The Board shall grant a request" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "b/2", some 10⟩, rules := [{ kind := .duty, who := "requesting party", what := "include required disclosures in expert request", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩, ⟨UsLaw.Cfr.T37.«s225.4», "b", some 8⟩], quote := "The request must specifically indicate the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "b/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "b/3/i", some 12⟩, rules := [{ kind := .duty, who := "expert witness", what := "submit expert statement sworn under penalty", refs := [⟨UsLaw.Cfr.T37.«s225.4», "b/3", some 11⟩], quote := "Be sworn under penalty of perjury" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "b/3/ii", some 13⟩, rules := [{ kind := .duty, who := "expert witness", what := "organize expert statement into numbered paragraphs", refs := [⟨UsLaw.Cfr.T37.«s225.4», "b/3", some 11⟩], quote := "Be organized into numbered paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "b/3/iii", some 14⟩, rules := [{ kind := .duty, who := "expert witness", what := "provide detailed substance and basis of opinion", refs := [⟨UsLaw.Cfr.T37.«s225.4», "b/3", some 11⟩], quote := "Be detailed as to the substance" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "b/3/iv", some 15⟩, rules := [{ kind := .duty, who := "expert witness", what := "disclose facts or data considered", refs := [⟨UsLaw.Cfr.T37.«s225.4», "b/3", some 11⟩], quote := "Disclose the facts or data considered" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "b/3/v", some 16⟩, rules := [{ kind := .duty, who := "expert witness", what := "describe qualifications including publications and speaking", refs := [⟨UsLaw.Cfr.T37.«s225.4», "b/3", some 11⟩], quote := "Describe the expert witness's qualifications, including" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "b/3/vi", some 17⟩, rules := [{ kind := .duty, who := "expert witness", what := "list other cases testified in past 4 years", refs := [⟨UsLaw.Cfr.T37.«s225.4», "b/3", some 11⟩], quote := "Include a list of all other" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "b/3/vii", some 18⟩, rules := [{ kind := .duty, who := "expert witness", what := "include statement of compensation to be paid", refs := [⟨UsLaw.Cfr.T37.«s225.4», "b/3", some 11⟩], quote := "Include a statement of the compensation" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "b/4", some 19⟩, rules := [{ kind := .duty, who := "the Board", what := "strike unauthorized expert testimony", refs := [⟨UsLaw.Cfr.T37.«s225.4», "b", some 8⟩], quote := "Any expert testimony that is introduced" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "c", some 20⟩, rules := [{ kind := .permission, who := "party", what := "serve requests for admission", cond := ["leave of the Board", "good cause shown"], refs := [⟨UsLaw.Cfr.T37.«s225.4», "a", some 0⟩], quote := "Requests for admission may be served" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "c/1", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "c/1/i", some 22⟩, rules := [{ kind := .permission, who := "party", what := "request admissions on facts law or opinions", refs := [⟨UsLaw.Cfr.T37.«s225.4», "c", some 20⟩], quote := "Facts, the application of law to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "c/1/ii", some 23⟩, rules := [{ kind := .permission, who := "party", what := "request admissions on genuineness of described documents", refs := [⟨UsLaw.Cfr.T37.«s225.4», "c", some 20⟩], quote := "The genuineness of any described documents" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "c/2", some 24⟩, rules := [{ kind := .duty, who := "party serving requests for admission", what := "state each matter separately in numbered paragraph", refs := [⟨UsLaw.Cfr.T37.«s225.4», "c", some 20⟩], quote := "Each matter must be separately stated" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "c/3", some 25⟩, rules := [{ kind := .duty, who := "responding party", what := "serve response to admission request timely", exc := ["Board permits withdrawal or amendment"], refs := [⟨UsLaw.Cfr.T37.«s225.4», "c", some 20⟩], quote := "A response to a request for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "c/4", some 26⟩, rules := [{ kind := .power, who := "the Board", what := "deem matter admitted upon failure to respond", refs := [⟨UsLaw.Usc.T17.«s1506», "n/3", some 63⟩, ⟨UsLaw.Cfr.T37.«s225.5», "", none⟩, ⟨UsLaw.Cfr.T37.«s225.4», "c/3", some 25⟩], quote := "the Board may deem it admitted" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.4», "d", some 27⟩, rules := [{ kind := .prohibition, who := "party", what := "conduct depositions in proceedings before Board", quote := "Depositions shall not be permitted in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s225_5 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s225.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s225.5», "a", some 0⟩, rules := [{ kind := .duty, who := "parties", what := "attempt to resolve discovery disputes without Board", when := "prior to raising dispute with Board", quote := "Parties shall attempt in good faith" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.5», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.5», "b/1", some 2⟩, rules := [{ kind := .duty, who := "party seeking discovery", what := "describe dispute in conference request", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩, ⟨UsLaw.Cfr.T37.«s225.5», "b", some 1⟩], quote := "Describe the dispute" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.5», "b/2", some 3⟩, rules := [{ kind := .duty, who := "party seeking discovery", what := "state party's position in conference request", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩, ⟨UsLaw.Cfr.T37.«s225.5», "b", some 1⟩], quote := "State that party's position with respect" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.5», "b/3", some 4⟩, rules := [{ kind := .duty, who := "party seeking discovery", what := "explain attempts made to resolve dispute", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩, ⟨UsLaw.Cfr.T37.«s225.5», "b", some 1⟩], quote := "Explain the attempts made to resolve" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.5», "b/4", some 5⟩, rules := [{ kind := .duty, who := "party seeking discovery", what := "attach inadequate interrogatory or admission responses", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩, ⟨UsLaw.Cfr.T37.«s225.5», "b", some 1⟩], quote := "Attach any inadequate interrogatory responses or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.5», "c", some 6⟩, rules := [{ kind := .duty, who := "the Board", what := "issue order resolving dispute and compliance deadline", refs := [⟨UsLaw.Cfr.T37.«s225.5», "b", some 1⟩], quote := "the Board shall issue an order" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.5», "d", some 7⟩, rules := [{ kind := .permission, who := "aggrieved party", what := "file request for sanctions with Board", cond := ["noncompliant party fails to comply in 10 days"], refs := [⟨UsLaw.Cfr.T37.«s225.5», "c", some 6⟩], quote := "the aggrieved party may file a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s225.5», "e", some 8⟩, rules := [{ kind := .power, who := "the Board", what := "impose sanctions for discovery noncompliance", cond := ["good cause shown"], refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩, ⟨UsLaw.Cfr.T37.«s225.5», "c", some 6⟩, ⟨UsLaw.Cfr.T37.«s225.5», "d", some 7⟩], quote := "In the Board's sole discretion and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s226_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s226.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s226.1», "", none⟩, rules := [{ kind := .permission, who := "claimant", what := "choose adjudication under smaller claims procedures", cond := ["total monetary relief sought not exceeding $5,000"], amt := "$5,000", refs := [⟨UsLaw.Cfr.T37.«s222.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.10», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.17», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.19», "", none⟩], quote := "the claimant may choose to have" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s226.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s226.2», "", none⟩, rules := [{ kind := .permission, who := "claimant", what := "change smaller claims procedure choice", cond := ["consent of parties and leave of Board"], when := "before service of initial notice", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "The claimant may change its choice" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s226.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s226.3», "", none⟩, rules := [{ kind := .prohibition, who := "respondent", what := "assert counterclaim seeking monetary relief exceeding $5,000", cond := ["claimant chose smaller claims proceeding"], amt := "$5,000", quote := "a respondent only may assert a" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s226.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "a", some 0⟩, rules := [{ kind := .duty, who := "the Board", what := "hear smaller claims proceeding by at least one Officer", exc := ["provided in § 222.13(e)"], refs := [⟨UsLaw.Cfr.T37.«s222.13», "e", some 4⟩], quote := "a smaller claims proceeding shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "b", some 1⟩, rules := [{ kind := .duty, who := "the Board", what := "issue initial scheduling order", when := "proceeding active, fee paid, 14-day period completed", refs := [⟨UsLaw.Cfr.T37.«s201.3», "g", some 9⟩, ⟨UsLaw.Cfr.T37.«s222.7», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.11», "d", some 11⟩], quote := "the Board shall issue an initial" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "c", some 2⟩, rules := [{ kind := .duty, who := "presiding Officer", what := "conduct initial conference and explain proceeding", quote := "presiding Officer shall explain the steps" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "d/i", some 4⟩, rules := [{ kind := .duty, who := "each party", what := "file evidence with presiding Officer", when := "no later than 14 days before conference", refs := [⟨UsLaw.Cfr.T37.«s226.4», "d", some 3⟩], quote := "Shall file with the presiding Officer" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "d/ii", some 5⟩, rules := [{ kind := .permission, who := "party", what := "submit written statement of position", when := "no later than 14 days before conference", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩, ⟨UsLaw.Cfr.T37.«s226.4», "d", some 3⟩], quote := "May submit a written statement that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "d/iii", some 6⟩, rules := [{ kind := .permission, who := "party", what := "submit witness statements", when := "no later than 14 days before conference", refs := [⟨UsLaw.Cfr.T37.«s222.15», "b/2", some 5⟩, ⟨UsLaw.Usc.T17.«s1506», "n/3", some 63⟩, ⟨UsLaw.Cfr.T37.«s226.4», "d", some 3⟩], quote := "May submit witness statements that comply" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "e/1", some 8⟩, rules := [{ kind := .permission, who := "party", what := "submit written response to proposed findings", when := "within 21 days from date served", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩, ⟨UsLaw.Cfr.T37.«s226.4», "e", some 7⟩], quote := "Any party may submit a written" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "e/2", some 9⟩, rules := [{ kind := .duty, who := "claimant or counterclaimant seeking damages", what := "file statement electing statutory or actual damages", when := "within 21 days from date served", refs := [⟨UsLaw.Cfr.T37.«s226.4», "e", some 7⟩], quote := "a claimant or counterclaimant seeking damages" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "e/3", some 10⟩, rules := [{ kind := .permission, who := "respondent or counterclaim respondent", what := "inform Officer of agreement to stop unlawful activities", when := "up to and including merits conference", refs := [⟨UsLaw.Usc.T17.«s1504», "", none⟩, ⟨UsLaw.Cfr.T37.«s226.4», "e", some 7⟩], quote := "A respondent or counterclaim respondent may" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "f/1", some 12⟩, rules := [{ kind := .duty, who := "presiding Officer", what := "issue final determination", refs := [⟨UsLaw.Cfr.T37.«s226.4», "d", some 3⟩], quote := "the presiding Officer shall issue a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "f/2", some 13⟩, rules := [{ kind := .duty, who := "presiding Officer", what := "transfer proceeding to default rules", cond := ["respondent fails to appear or participate"], refs := [⟨UsLaw.Cfr.T37.«s227.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s227.1», "c", some 2⟩], quote := "the presiding Officer shall transfer the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "g", some 14⟩, rules := [{ kind := .power, who := "presiding Officer", what := "hold additional conferences", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "the presiding Officer may hold additional" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "h", some 15⟩, rules := [{ kind := .prohibition, who := "party", what := "submit expert testimony for consideration", quote := "Parties may not submit expert testimony" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s227_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s227.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s227.1», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "issue notice to defaulting party following missed deadline", cond := ["respondent fails to meet requirement"], refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "" },
-        { kind := .procedure, who := "requesting party", what := "follow procedures in § 220.5(a)(1) for notice requests", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "shall follow the procedures set forth" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s227.1», "b", some 1⟩, rules := [{ kind := .procedure, who := "Board", what := "provide required contents and 30 days to cure", refs := [⟨UsLaw.Cfr.T37.«s227.1», "b", some 1⟩], quote := "shall provide the respondent or counterclaim" },
-        { kind := .duty, who := "Board", what := "send second notice if no response within 15 days", when := "15 days after first notice", refs := [⟨UsLaw.Cfr.T37.«s227.1», "b", some 1⟩], quote := "Board shall send a second notice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s227.1», "c", some 2⟩, rules := [{ kind := .procedure, who := "Board", what := "resume proceeding and issue revised scheduling order", cond := ["party timely cures missed deadline"], quote := "proceeding shall resume and the Board" },
-        { kind := .duty, who := "Board", what := "consider response indicating intent to re-engage", cond := ["party fails to timely cure"], refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "Board shall consider the response" },
-        { kind := .duty, who := "Board", what := "require default determination evidence from claimant", cond := ["party fails to cure and respond"], refs := [⟨UsLaw.Cfr.T37.«s227.2», "", none⟩], quote := "Board shall require the claimant" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s227.1», "d", some 3⟩, rules := [{ kind := .right, who := "respondent or counterclaim respondent", what := "cure missed deadline at least twice without default", quote := "may cure a missed deadline according" },
-        { kind := .power, who := "Board", what := "require default evidence directly upon third missed deadline", cond := ["party misses third deadline without cause"], refs := [⟨UsLaw.Cfr.T37.«s227.2», "", none⟩], quote := "Board may, in its discretion, proceed" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s227_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s227.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s227.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "require claimant to submit written direct testimony", cond := ["respondent fails to appear or participate"], refs := [⟨UsLaw.Cfr.T37.«s222.15», "b", some 1⟩], quote := "Board shall require the claimant or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s227.2», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "consider submissions and optionally request additional evidence", refs := [⟨UsLaw.Cfr.T37.«s227.2», "a", some 0⟩], quote := "Board shall consider the claimant's or" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s227_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s227.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s227.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "determine sufficiency of evidence and appropriate relief", refs := [⟨UsLaw.Cfr.T37.«s227.2», "", none⟩], quote := "Board shall review such evidence and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s227.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "prepare proposed default determination", cond := ["evidence sufficient to support finding"], quote := "Board shall prepare a proposed default" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s227.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "prepare proposed dismissal determination without prejudice", cond := ["evidence insufficient to support finding"], refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "Board shall prepare a proposed determination" },
-        { kind := .right, who := "claimant or counterclaimant", what := "submit response within 30 days of notice", when := "within 30 days of notice", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "claimant or counterclaimant may submit a" },
-        { kind := .duty, who := "Board", what := "maintain dismissal or prepare proposed default determination", when := "after considering response", quote := "Board shall either maintain its proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s227.3», "b", some 3⟩, rules := [{ kind := .effect, who := "proposed default determination", what := "includes finding, damages, and dismissal of counterclaims", quote := "proposed default determination shall include a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s227.3», "c", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "provide written notice of pending default determination", refs := [⟨UsLaw.Usc.T17.«s1506», "u/2", some 93⟩, ⟨UsLaw.Cfr.T37.«s227.3», "b", some 3⟩], quote := "Board shall provide written notice to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s227_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s227.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s227.4», "a", some 0⟩, rules := [{ kind := .permission, who := "respondent or counterclaim respondent", what := "submit written evidence in opposition within 30 days", when := "within 30 days of proposed determination", refs := [⟨UsLaw.Cfr.T37.«s222.15», "b", some 1⟩], quote := "may submit in writing any evidence" },
-        { kind := .duty, who := "Board", what := "consider response indicating intent to submit evidence", cond := ["timely evidence not submitted"], quote := "Board shall consider the response and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s227.4», "b", some 1⟩, rules := [{ kind := .right, who := "other parties", what := "submit written reply testimony within 21 days", when := "within 21 days of submission", refs := [⟨UsLaw.Cfr.T37.«s222.15», "c", some 15⟩], quote := "other parties to the proceeding shall" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s227.4», "c", some 2⟩, rules := [{ kind := .power, who := "Board", what := "hold hearing related to default determinations", quote := "Board may hold a hearing related" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s382.2», "a", some 0⟩, rules := [{ kind := .purpose, who := "Copyright Royalty Judges", what := "codify rates and terms for sound recordings in digital audio transmissions", when := "January 1, 2018, through December 31, 2027", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "", none⟩], quote := "This part codifies rates and terms" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.2», "b", some 1⟩, rules := [{ kind := .duty, who := "Licensees", what := "comply with statutory licenses, part 382, and applicable regulations", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "", none⟩], quote := "Licensees relying upon the statutory licenses set" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.2», "c", some 2⟩, rules := [{ kind := .effect, who := "Copyright Owners and Licensees", what := "license agreements may apply in lieu of statutory rates and terms", quote := "rates and terms of any license agreements" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s227_5 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s227.5»,
+noncomputable def c_s382_20 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s382.20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s227.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "issue final determination after considering submissions", cond := ["respondent provides evidence"], refs := [⟨UsLaw.Cfr.T37.«s227.4», "", none⟩, ⟨UsLaw.Usc.T17.«s1508», "c/1/C", some 14⟩, ⟨UsLaw.Usc.T17.«s1506», "w", some 99⟩], quote := "Board then shall maintain or amend" },
-        { kind := .prohibition, who := "respondent or counterclaim respondent", what := "challenge determination under 17 U.S.C. 1508(c)(1)(C)", cond := ["determination issued after evidence submitted"], refs := [⟨UsLaw.Usc.T17.«s1508», "c/1/C", some 14⟩, ⟨UsLaw.Usc.T17.«s1506», "w", some 99⟩], quote := "may not challenge such determination under" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s227.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "issue proposed default determination as final determination", cond := ["respondent fails to respond"], refs := [⟨UsLaw.Usc.T17.«s1508», "c", some 10⟩, ⟨UsLaw.Cfr.T37.«s227.5», "c", some 2⟩], quote := "Board shall issue the proposed default" },
-        { kind := .right, who := "respondent or counterclaim respondent", what := "challenge default determination under 1508(c) or paragraph (c)", refs := [⟨UsLaw.Usc.T17.«s1508», "c", some 10⟩, ⟨UsLaw.Cfr.T37.«s227.5», "c", some 2⟩], quote := "may only challenge such determination to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s227.5», "c", some 2⟩, rules := [{ kind := .permission, who := "respondent or counterclaim respondent", what := "request in writing to vacate default determination", exc := ["proceedings initiated under 1508(c)"], when := "within 30 days of determination", refs := [⟨UsLaw.Usc.T17.«s1508», "c", some 10⟩, ⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "may request in writing that the" },
-        { kind := .procedure, who := "opposing party", what := "file response to vacate request within 30 days", when := "within 30 days of request", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "response to that request must be" },
-        { kind := .power, who := "Board", what := "vacate default determination in interests of justice", refs := [⟨UsLaw.Cfr.T37.«s227.5», "c", some 2⟩], quote := "Board may vacate the default determination" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s228_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s228.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s228.1», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "dismiss respondent not a necessary party without prejudice", cond := ["claimant fails to timely serve respondent"], refs := [⟨UsLaw.Cfr.T37.«s222.14», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s228.1», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "dismiss proceeding without prejudice", cond := ["claimant fails to serve necessary party"], refs := [⟨UsLaw.Cfr.T37.«s222.14», "", none⟩], quote := "Board shall dismiss the proceeding without" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s228.1», "c", some 2⟩, rules := [{ kind := .duty, who := "claimant", what := "complete service on at least one respondent", quote := "claimant must complete service on at" },
-        { kind := .duty, who := "Board", what := "dismiss proceeding without prejudice", cond := ["claimant does not timely file proof"], quote := "Board shall dismiss the proceeding without" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s228_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s228.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s228.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "issue notice following missed deadline or requirement", cond := ["claimant fails to proceed without cause"], refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "Board shall issue a notice following" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s228.2», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Board", what := "provide required contents and 30 days to respond", refs := [⟨UsLaw.Cfr.T37.«s228.2», "a", some 0⟩], quote := "notice shall provide the claimant or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s228.2», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "send second notice if no response within 15 days", when := "15 days after notice", refs := [⟨UsLaw.Cfr.T37.«s228.2», "b/1", some 2⟩], quote := "Board shall send a second notice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s228.2», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "Board", what := "resume proceeding and issue revised scheduling order", cond := ["claimant cures missed deadline within time"], quote := "proceeding shall resume and the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s228.2», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "consider response and provide time or dismiss claims", cond := ["claimant responds indicating intent to re-engage"], refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "Board shall consider the response and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s228.2», "c/3", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "issue determination dismissing claims or counterclaims", cond := ["claimant fails to cure and respond"], quote := "Board shall issue a determination dismissing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s228.2», "d", some 8⟩, rules := [{ kind := .effect, who := "determination dismissing claims or counterclaims", what := "is with prejudice and may include attorneys' fees", refs := [⟨UsLaw.Cfr.T37.«s232.3», "", none⟩, ⟨UsLaw.Usc.T17.«s1508», "c", some 10⟩, ⟨UsLaw.Cfr.T37.«s228.2», "e", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s228.2», "e", some 9⟩, rules := [{ kind := .permission, who := "claimant or counterclaimant", what := "request in writing that determination be vacated", exc := ["proceedings initiated under 1508(c)"], when := "within 30 days of determination", refs := [⟨UsLaw.Usc.T17.«s1508», "c", some 10⟩, ⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "may request in writing that the" },
-        { kind := .procedure, who := "opposing party", what := "file response to vacate request within 30 days", when := "within 30 days of request", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "response to that request must be" },
-        { kind := .power, who := "Board", what := "vacate dismissal determination in interests of justice", refs := [⟨UsLaw.Cfr.T37.«s228.2», "e", some 9⟩], quote := "Board may vacate the determination of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s228.2», "f", some 10⟩, rules := [{ kind := .right, who := "claimant or counterclaimant", what := "cure missed deadline at least twice without dismissal", quote := "may cure a missed deadline according" },
-        { kind := .power, who := "Board", what := "dismiss claims directly upon third missed deadline", cond := ["party misses third deadline without cause"], refs := [⟨UsLaw.Cfr.T37.«s228.2», "d", some 8⟩], quote := "Board may, in its discretion, proceed" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s229_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s229.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s229.1», "a", some 0⟩, rules := [{ kind := .definition, who := "official written record", what := "submissions by parties and documents issued by Board", quote := "shall constitute the official written record" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s229.1», "b", some 1⟩, rules := [{ kind := .right, who := "public", what := "inspect official written record through eCCB", exc := ["materials marked confidential"], refs := [⟨UsLaw.Cfr.T37.«s222.19», "", none⟩], quote := "Any member of the public may" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s229.1», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "attend Board hearing without party/witness status or leave", quote := "Attendance at a Board hearing, including" },
-        { kind := .power, who := "Board", what := "exclude witness from hearing except during questioning", quote := "Board may order that a witness" },
-        { kind := .procedure, who := "party", what := "follow § 220.5(a)(2) for third-party non-witness attendance requests", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩], quote := "Requests for a third-party non-witness to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s229.1», "d", some 3⟩, rules := [{ kind := .power, who := "Board", what := "cause hearing transcript to be made", quote := "Board may cause a transcript of" },
-        { kind := .duty, who := "requesting party", what := "pay reporter directly for transcript cost", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/1", some 1⟩], quote := "requesting party or parties shall pay" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s229_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s229.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s229.2», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "provide certified copy of final determination", when := "upon written request and fee payment", refs := [⟨UsLaw.Cfr.T37.«s201.3», "", none⟩], quote := "Board will provide a certified copy" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s382.20», "", none⟩, rules := [{ kind := .definition, who := "Directly-Licensed Recording", what := "sound recording licensed by Licensee from Copyright Owner", quote := "Directly-Licensed Recording means a sound recording" },
+        { kind := .definition, who := "Reference Channels", what := "internet webcast channels directly corresponding to SDARS channels", quote := "Reference Channels means internet webcast channels" }] }],
     worded := [none] }
 
-noncomputable def c_s230_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s230.1»,
+noncomputable def c_s382_21 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s382.21»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s230.1», "", none⟩, rules := [{ kind := .right, who := "party", what := "request reconsideration for legal, factual, or technical error", quote := "party may request reconsideration according to" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T37.«s382.21», "a", some 0⟩, rules := [{ kind := .duty, who := "Licensees", what := "pay royalty fees of 15.5% Gross Revenues", when := "January 1, 2018 through December 31, 2027", amt := "15.5%", quote := "Licensees must pay royalty fees for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.21», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Ephemeral Recordings fees", what := "constitutes 5% of total fee payable", amt := "5%", refs := [⟨UsLaw.Cfr.T37.«s382.21», "a", some 0⟩], quote := "fee for all Ephemeral Recordings is" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.21», "b/2", some 3⟩, rules := [{ kind := .effect, who := "minimum fee", what := "is $5,000 per year", amt := "$5,000/year", quote := "minimum fee is $5,000 per" }] }],
+    worded := [some 0, some 2, some 3] }
 
-noncomputable def c_s230_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s230.2»,
+noncomputable def c_s382_22 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s382.22»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s230.2», "", none⟩, rules := [{ kind := .right, who := "party", what := "request Board reconsider final determination", when := "within 30 days of determination", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "any party may request that the" },
-        { kind := .definition, who := "final determination", what := "includes an amended final determination", quote := "final determination shall include an amended" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "subscription revenue recognized from U.S. subscribers", what := "included in Gross Revenues", quote := "Subscription revenue recognized by Licensee directly" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "advertising revenues less agency and sales commissions", what := "included in Gross Revenues", quote := "Licensee's advertising revenues, or other monies" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "a/2", some 4⟩, rules := [{ kind := .effect, who := "recognized SDARS revenues paid to parent or subsidiary", what := "included in Gross Revenues", refs := [⟨UsLaw.Cfr.T37.«s382.22», "a/1", some 1⟩], quote := "Revenues set forth above to which" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "b/1", some 6⟩, rules := [{ kind := .effect, who := "equipment and technology sales or licensing consideration", what := "excluded from Gross Revenues", quote := "Monies or other consideration attributable to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "b/2", some 7⟩, rules := [{ kind := .effect, who := "intellectual property royalties paid to Licensee", what := "excluded from Gross Revenues", quote := "Royalties paid to Licensee for intellectual" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "b/3", some 8⟩, rules := [{ kind := .effect, who := "consideration from sale of phonorecords and DPDs", what := "excluded from Gross Revenues", quote := "Monies or other consideration received by" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "b/4", some 9⟩, rules := [{ kind := .effect, who := "sales and use taxes", what := "excluded from Gross Revenues", quote := "Sales and use taxes;" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "b/5", some 10⟩, rules := [{ kind := .effect, who := "subscriber fees reasonably related to Licensee expenses", what := "excluded from Gross Revenues", quote := "Credit card, invoice, activation, swap and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "b/6", some 11⟩, rules := [{ kind := .effect, who := "bad debt expense", what := "excluded from Gross Revenues", quote := "Bad debt expense; and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "b/7", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "b/7/i", some 13⟩, rules := [{ kind := .effect, who := "data services revenue offered for separate charge", what := "excluded from Gross Revenues", quote := "Current and future data services offered" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "b/7/ii", some 14⟩, rules := [{ kind := .effect, who := "revenue from channels with incidental sound recordings", what := "excluded from Gross Revenues", quote := "Channels, programming, products and/or other services" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "b/7/iii", some 15⟩, rules := [{ kind := .effect, who := "revenue from channels or services outside US", what := "excluded from Gross Revenues", scope := "outside of the United States", quote := "Channels, programming, products and/or other services" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.22», "b/7/iv", some 16⟩, rules := [{ kind := .effect, who := "exempt or separately licensed channels and services", what := "excluded from Gross Revenues", quote := "Channels, programming, products and/or other services" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s230_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s230.3»,
+noncomputable def c_s382_23 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s382.23»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s230.3», "", none⟩, rules := [{ kind := .right, who := "opposing party", what := "file response to reconsideration request", when := "within 30 days of service", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "party opposing a request for a" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T37.«s382.23», "a", some 0⟩, rules := [{ kind := .permission, who := "Licensee", what := "reduce royalty fee by Direct License Share percentage", refs := [⟨UsLaw.Cfr.T37.«s382.21», "a", some 0⟩], quote := "royalty fee specified in § 382.21(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.23», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.23», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "Direct License Share reduction", what := "available only if Reference Channels representative", quote := "Reference Channels constitute a large majority" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.23», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "Licensee", what := "provide Copyright Owner list to Collective", when := "by payment due date under § 382.3(d)", refs := [⟨UsLaw.Cfr.T37.«s382.3», "d", some 3⟩], quote := "Licensee provides the Collective, by no" },
+        { kind := .power, who := "Collective", what := "disclose list information to confirm claimed direct license", refs := [⟨UsLaw.Cfr.T37.«s382.6», "", none⟩], quote := "Collective may disclose such information as" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.23», "a/2", some 4⟩, rules := [{ kind := .effect, who := "percentage allocable to Direct License Share", what := "Direct_Plays_Ref / Total_Plays_Ref; <= Direct_SDARS / Total_SDARS", quote := "divide the internet Performances of Directly-Licensed" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.23», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.23», "b/1", some 6⟩, rules := [{ kind := .definition, who := "Performance", what := "instance portion of sound recording is publicly performed", exc := ["incidental use under paragraph (b)(2)"], scope := "United States", refs := [⟨UsLaw.Cfr.T37.«s382.23», "b/2", some 7⟩], quote := "Performance is an instance in which" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.23», "b/2", some 7⟩, rules := [{ kind := .exemption, who := "public performance of sound recording", what := "not a Performance", cond := ["incidental use and under 30 seconds"], refs := [⟨UsLaw.Cfr.T37.«s382.23», "b/2/i", some 8⟩, ⟨UsLaw.Cfr.T37.«s382.23», "b/2/ii", some 9⟩], quote := "not a Performance if it both" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.23», "b/2/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.23», "b/2/ii", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s230_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s230.4»,
+noncomputable def c_s382_3 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s382.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s230.4», "", none⟩, rules := [{ kind := .prohibition, who := "party", what := "submit new evidence in reconsideration filings", exc := ["party demonstrates diligent unavailability by clear evidence"], quote := "Evidence that was not previously submitted" }] }],
-    worded := [none] }
-
-noncomputable def c_s230_5 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s230.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s230.5», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "consider submissions and deny request or amend determination", when := "after response filed or time elapsed", quote := "Board shall consider the request and" }] }],
-    worded := [none] }
-
-noncomputable def c_s231_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s231.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s231.1», "", none⟩, rules := [{ kind := .right, who := "party whose reconsideration was denied", what := "seek review of final determination by Register", when := "within 30 days after denial", refs := [⟨UsLaw.Cfr.T37.«s230.5», "", none⟩], quote := "may seek review of the final" }] }],
-    worded := [none] }
-
-noncomputable def c_s231_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s231.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s231.2», "", none⟩, rules := [{ kind := .prohibition, who := "party", what := "file for Register review without denied reconsideration request", quote := "party may not file for review" },
-        { kind := .right, who := "party requesting reconsideration", what := "request Register review within 30 days of denial", when := "within 30 days of denial", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "may request review of the final" }] }],
-    worded := [none] }
-
-noncomputable def c_s231_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s231.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s231.3», "", none⟩, rules := [{ kind := .right, who := "opposing party", what := "file response to review request within 30 days", when := "within 30 days of service", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "opposing the request for review may" },
-        { kind := .prohibition, who := "party", what := "file reply filings regarding Register review request", quote := "No reply filings shall be permitted" }] }],
-    worded := [none] }
-
-noncomputable def c_s231_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s231.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s231.4», "", none⟩, rules := [{ kind := .prohibition, who := "party", what := "submit new evidence in Register review filings", quote := "Evidence that was not previously submitted" }] }],
-    worded := [none] }
-
-noncomputable def c_s231_5 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s231.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s231.5», "", none⟩, rules := [{ kind := .effect, who := "Register's review", what := "limited to whether Board abused discretion denying reconsideration", quote := "review shall be limited to consideration" }] }],
-    worded := [none] }
-
-noncomputable def c_s231_6 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s231.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s231.6», "", none⟩, rules := [{ kind := .duty, who := "Register", what := "deny review or remand proceeding to Board", when := "after response filed or time elapsed", quote := "Register shall consider the request and" }] }],
-    worded := [none] }
-
-noncomputable def c_s232_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s232.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s232.1», "a", some 0⟩, rules := [{ kind := .definition, who := "participant", what := "all parties, legal counsel, and authorized representatives", quote := "participant includes all parties, including any" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.1», "b", some 1⟩, rules := [{ kind := .duty, who := "all participants", what := "act respectfully, ethically, and truthfully before the Board", quote := "All participants shall act with the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s232_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s232.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s232.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.2», "a", some 0⟩, rules := [{ kind := .duty, who := "participant", what := "certify submission is not presented for improper purpose", quote := "not being presented for any improper" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.2», "b", some 1⟩, rules := [{ kind := .duty, who := "participant", what := "certify legal contentions made in good faith", quote := "legal contentions are made in good" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.2», "c", some 2⟩, rules := [{ kind := .duty, who := "participant", what := "certify factual contentions have or will have support", quote := "factual contentions have evidentiary support or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.2», "d", some 3⟩, rules := [{ kind := .duty, who := "participant", what := "certify factual denials have support or reasonable basis", quote := "denials of factual contentions have evidentiary" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s232_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s232.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s232.3», "a", some 0⟩, rules := [{ kind := .duty, who := "the Board", what := "award costs and attorneys' fees", cond := ["participant engaged in bad-faith conduct"], exc := ["inconsistent with interests of justice"], refs := [⟨UsLaw.Cfr.T37.«s232.3», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.3», "b", some 1⟩, rules := [{ kind := .power, who := "the Board", what := "order a participant to show cause", when := "prior to final determination", quote := "the Board may order a participant" },
-        { kind := .procedure, who := "accused participant", what := "file response within 14 days", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩], quote := "participant accused of bad-faith conduct shall" },
-        { kind := .permission, who := "a party", what := "file request for conference on bad faith", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩], quote := "may file a request for a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.3», "c", some 2⟩, rules := [{ kind := .duty, who := "the Board", what := "decide no bad-faith conduct or schedule conference", when := "response filed or time passed", refs := [⟨UsLaw.Cfr.T37.«s232.3», "b", some 1⟩], quote := "the Board shall either make a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.3», "d", some 3⟩, rules := [{ kind := .procedure, who := "the Board", what := "award attorneys' fees and costs in final determination", exc := ["d/1", "d/2"], amt := "<= $5,000", quote := "award shall be limited to an" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.3», "d/1", some 4⟩, rules := [{ kind := .effect, who := "fee and cost award", what := "limit award to costs of not more than $2,500", cond := ["adversely affected party appeared pro se"], amt := "<= $2,500", quote := "award shall be limited to costs" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.3», "d/2", some 5⟩, rules := [{ kind := .power, who := "the Board", what := "award costs and fees exceeding standard limits", cond := ["extraordinary circumstances are present"], quote := "Board may award costs and attorneys'" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s232_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s232.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s232.4», "a", some 0⟩, rules := [{ kind := .effect, who := "a participant", what := "be subject to penalties in paragraph (d)", cond := ["bad-faith conduct on multiple occasions within 12-month period"], refs := [⟨UsLaw.Cfr.T37.«s232.4», "d", some 3⟩], quote := "shall be subject to the penalties" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.4», "b", some 1⟩, rules := [{ kind := .power, who := "the Board", what := "order participant to show cause", when := "at any point during proceeding", quote := "Board may order a participant to" },
-        { kind := .procedure, who := "accused participant", what := "file response within 14 days", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩], quote := "such participant shall file a response" },
-        { kind := .permission, who := "a party", what := "file request for conference on multiple bad-faith instances", refs := [⟨UsLaw.Cfr.T37.«s220.5», "a/2", some 22⟩], quote := "may file a request for a" },
-        { kind := .effect, who := "respondent request for conference", what := "does not waive right to opt out", cond := ["filed before opt-out expires"], quote := "shall not operate as a waiver" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.4», "c", some 2⟩, rules := [{ kind := .duty, who := "the Board", what := "decide no pattern or schedule conference", when := "response filed or time passed", refs := [⟨UsLaw.Cfr.T37.«s232.4», "b", some 1⟩], quote := "the Board shall either make a" },
-        { kind := .effect, who := "fee or cost award under § 232.3 within prior 12 months", what := "establish instance of bad-faith conduct", refs := [⟨UsLaw.Cfr.T37.«s232.3», "", none⟩], quote := "shall establish an instance of bad-faith" },
-        { kind := .power, who := "the Board", what := "consider other evidence of bad-faith conduct", refs := [⟨UsLaw.Cfr.T37.«s232.3», "", none⟩], quote := "The Board may consider other evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.4», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.4», "d/1", some 4⟩, rules := [{ kind := .penalty, who := "the Board", what := "bar participant or representative for 12 months", cond := ["bad faith on multiple occasions within 12 months"], quote := "barred from initiating a claim" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.4», "d/2", some 5⟩, rules := [{ kind := .penalty, who := "the Board", what := "dismiss pending proceedings without prejudice", cond := ["pattern of bad faith by party"], exc := ["active proceeding lacks respondent consent"], quote := "dismissal without prejudice of any proceeding" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.4», "d/3", some 6⟩, rules := [{ kind := .penalty, who := "the Board", what := "bar representative from representing any party for 12 months", cond := ["pattern of bad faith by representative"], quote := "barred from representing any party before" },
-        { kind := .power, who := "the Board", what := "amend scheduling order or stay pending action", quote := "Whether to amend the scheduling order" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s382.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Licensee", what := "make royalty payments to SoundExchange, Inc.", quote := "Licensee must make the royalty payments due" },
+        { kind := .effect, who := "Licensee", what := "roll due date to next business day if due on weekend/holiday", quote := "payment is due on the first business" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.3», "b", some 1⟩, rules := [{ kind := .duty, who := "Licensee", what := "pay Collective nonrefundable annual advance payment of $100,000 by January 31", when := "by January 31 of each year", amt := "$100,000", quote := "Licensees must pay the Collective an annual" },
+        { kind := .duty, who := "Collective", what := "credit 5% of advance to Ephemeral Recordings and 95% to section 114", amt := "5%, 95%", refs := [⟨UsLaw.Usc.T17.«s114», "", none⟩], quote := "Collective must credit 5% of the advance" },
+        { kind := .effect, who := "advance payment", what := "uncredited portion of advance funds shall not carry over", quote := "Any uncredited portion of the funds shall" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.3», "c", some 2⟩, rules := [{ kind := .duty, who := "Licensee", what := "make minimum annual payment by January 31 of license year", when := "by January 31 of the applicable license year", quote := "Licensee must make any minimum annual payment" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.3», "d", some 3⟩, rules := [{ kind := .duty, who := "Licensee", what := "make royalty payments monthly within 45 days after transmission month", when := "on or before the 45th day", quote := "Licensee must make royalty payments on a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.3», "e", some 4⟩, rules := [{ kind := .duty, who := "Licensee", what := "pay late fee for payments and Statements of Account received late", amt := "1.5% per month", quote := "Licensee must pay a late fee for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.3», "e/1", some 5⟩, rules := [{ kind := .power, who := "Collective", what := "waive or lower late fees for immaterial or inadvertent failures", quote := "Collective may waive or lower late fees" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.3», "e/2", some 6⟩, rules := [{ kind := .duty, who := "Collective", what := "notify Licensee of materially noncompliant Statement of Account within 90 days", when := "within 90 days of discovery", quote := "Collective must notify the Licensee within 90" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s232_5 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s232.5»,
+noncomputable def c_s382_4 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s382.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s232.5», "a", some 0⟩, rules := [{ kind := .duty, who := "legal counsel or representative", what := "file request to link eCCB user account", exc := ["filed claim on claimant's behalf"], quote := "must file a request to link" },
-        { kind := .duty, who := "legal counsel or representative", what := "ensure account accurately contains bar number and contact info", quote := "must make sure that their eCCB" },
-        { kind := .duty, who := "withdrawing legal counsel or representative", what := "file Request to Withdraw Representation", quote := "must file a Request to Withdraw" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.5», "b", some 1⟩, rules := [{ kind := .duty, who := "legal counsel", what := "be member in good standing of specified bar", quote := "must be a member in good" },
-        { kind := .duty, who := "law student representative", what := "qualify under part 234 regulations", quote := "must qualify under regulations governing law" },
-        { kind := .duty, who := "legal counsel or representative", what := "file written statement under perjury of qualifications and authority", quote := "must file with the Board a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.5», "c", some 2⟩, rules := [{ kind := .prohibition, who := "disbarred legal counsel", what := "represent a party before the Board", quote := "shall not be allowed to represent" },
-        { kind := .duty, who := "disbarred legal counsel", what := "report disbarment and withdraw from proceeding", quote := "must report the disbarment to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.5», "d", some 3⟩, rules := [{ kind := .duty, who := "legal counsel or representative", what := "maintain candor, impartiality toward Board, and fairness to parties", quote := "has a duty of candor and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.5», "e", some 4⟩, rules := [{ kind := .power, who := "the Board", what := "bar representative from proceedings for 12 months", cond := ["rules violated or unethical behavior"], quote := "may be barred from representing parties" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s232_6 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s232.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s232.6», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.6», "a", some 0⟩, rules := [{ kind := .definition, who := "business entity", what := "corporation, LLC, partnership, sole proprietorship, or unincorporated association", quote := "business entity is a corporation, limited" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.6», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.6», "b/1", some 2⟩, rules := [{ kind := .permission, who := "business entity", what := "appear through qualified bar member", refs := [⟨UsLaw.Cfr.T37.«s232.6», "", none⟩], quote := "member in good standing of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.6», "b/2", some 3⟩, rules := [{ kind := .permission, who := "business entity", what := "appear through qualifying law student", refs := [⟨UsLaw.Cfr.T37.«s232.6», "", none⟩, ⟨UsLaw.Cfr.T37.«s234.1», "", none⟩], quote := "law student who meets the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.6», "b/3", some 4⟩, rules := [{ kind := .permission, who := "business entity", what := "appear through owner, partner, officer, or member", refs := [⟨UsLaw.Cfr.T37.«s232.6», "", none⟩], quote := "owner, partner, officer, or member" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.6», "b/4", some 5⟩, rules := [{ kind := .permission, who := "business entity", what := "appear through authorized employee", refs := [⟨UsLaw.Cfr.T37.«s232.6», "", none⟩], quote := "An authorized employee." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.6», "c", some 6⟩, rules := [{ kind := .duty, who := "representative under (b)(3) or (b)(4)", what := "certify authorized agency and power to bind", refs := [⟨UsLaw.Cfr.T37.«s232.6», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s232.6», "b/4", some 5⟩], quote := "shall certify that they are an" },
-        { kind := .duty, who := "authorized employee representative under (b)(4)", what := "submit written authorization under penalty of perjury", when := "within 30 days of initial appearance", refs := [⟨UsLaw.Cfr.T37.«s232.6», "b/4", some 5⟩], quote := "representative also must submit written authorization" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s232.6», "d", some 7⟩, rules := [{ kind := .duty, who := "representative appearing under (b)(3) or (4)", what := "comply with standards of conduct", refs := [⟨UsLaw.Cfr.T37.«s232.6», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s232.6», "b/4", some 5⟩], quote := "equally subject to the standards of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s233_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s233.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s233.1», "", none⟩, rules := [{ kind := .purpose, who := "this part", what := "prescribe rules on Board docket management and abuse prevention", quote := "This part prescribes rules pertaining to" }] }],
-    worded := [none] }
-
-noncomputable def c_s233_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s233.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s233.2», "a", some 0⟩, rules := [{ kind := .effect, who := "filed proceeding", what := "count toward numerical limitation upon filing", refs := [⟨UsLaw.Cfr.T37.«s233.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s233.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s233.2», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s224.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s224.2», "", none⟩], quote := "proceeding shall count toward the numerical" },
-        { kind := .effect, who := "claim amendments and counterclaims", what := "do not count as additional claims toward limit", quote := "Neither amendments to a claim, nor" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s233.2», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "a claimant", what := "file more than 30 proceedings in 12-month period", amt := "<= 30 proceedings", quote := "shall file no more than 30" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s233.2», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "sole practitioner or associated counsel", what := "file more than 40 proceedings in 12-month period", amt := "<= 40 proceedings", quote := "file no more than 40 CCB" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s233.2», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "a law firm", what := "file more than 80 proceedings in 12-month period", amt := "<= 80 proceedings", quote := "file no more than 80 CCB" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s233.2», "b", some 4⟩, rules := [{ kind := .duty, who := "the Board", what := "dismiss claim without prejudice", cond := ["claimant files claim exceeding paragraph (a)(1) limit"], refs := [⟨UsLaw.Cfr.T37.«s233.2», "a/1", some 1⟩], quote := "such claim shall be dismissed without" },
-        { kind := .duty, who := "legal counsel or law firm", what := "withdraw from proceeding", cond := ["claim filed exceeds paragraph (a)(2) or (3) limit"], refs := [⟨UsLaw.Cfr.T37.«s233.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s233.2», "a/3", some 3⟩], quote := "shall be ordered to withdraw from" },
-        { kind := .power, who := "the Board", what := "stay proceeding for 60 days to retain counsel", cond := ["counsel or firm ordered to withdraw"], refs := [⟨UsLaw.Cfr.T37.«s233.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s233.2», "a/3", some 3⟩], quote := "Board may stay the proceeding for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s233.2», "c", some 5⟩, rules := [{ kind := .exemption, who := "law students, clinics, and pro bono organizations", what := "section limits on proceeding numbers do not apply", refs := [⟨UsLaw.Cfr.T37.«s233.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s233.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s233.2», "a/3", some 3⟩], quote := "limitations in this section do not" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s233.2», "d", some 6⟩, rules := [{ kind := .exemption, who := "district court referrals", what := "excluded in calculating proceeding limits", refs := [⟨UsLaw.Cfr.T37.«s233.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s233.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s233.2», "a/3", some 3⟩], quote := "claims referred by district courts will" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s233_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s233.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s233.3», "a", some 0⟩, rules := [{ kind := .power, who := "the Board", what := "impose temporary stay on filing claims up to 6 months", cond := ["capacity overwhelmed by pending cases"], quote := "Board may impose a temporary stay" },
-        { kind := .duty, who := "the Board", what := "publish stay announcement on website with date and duration", cond := ["temporary stay imposed"], quote := "Board shall publish an announcement of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s233.3», "b", some 1⟩, rules := [{ kind := .permission, who := "a claimant", what := "file claim with declaration under penalty of perjury", cond := ["statute of limitations will expire during stay"], refs := [⟨UsLaw.Cfr.T37.«s233.3», "a", some 0⟩, ⟨UsLaw.Usc.T17.«s1504», "b", some 1⟩], quote := "claimant may file a claim on" },
-        { kind := .duty, who := "the Board", what := "hold claim in abeyance and conduct review post-stay", cond := ["statute of limitations likely will expire during stay"], refs := [⟨UsLaw.Cfr.T37.«s233.3», "a", some 0⟩], quote := "Board shall hold the claim in" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s234_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s234.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s234.1», "a", some 0⟩, rules := [{ kind := .permission, who := "qualifying law student", what := "appear before Copyright Claims Board on pro bono basis", refs := [⟨UsLaw.Cfr.T37.«s234.1», "a/i", some 1⟩, ⟨UsLaw.Cfr.T37.«s234.1», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T37.«s234.1», "a/iii", some 3⟩], quote := "may appear before the Copyright Claims" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.1», "a/i", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.1», "a/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.1», "a/iii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.1», "b", some 4⟩, rules := [{ kind := .duty, who := "law student representative", what := "obtain client's written consent to appear", quote := "shall have the written consent of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.1», "c", some 5⟩, rules := [{ kind := .duty, who := "supervising attorney", what := "supervise law student under applicable state law and participant rules", refs := [⟨UsLaw.Cfr.T37.«s234.1», "a", some 0⟩], quote := "shall be supervised by an attorney" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.1», "d", some 6⟩, rules := [{ kind := .duty, who := "supervising attorney", what := "confirm law student eligibility under paragraph (a)", refs := [⟨UsLaw.Cfr.T37.«s234.1», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s234.1», "j", some 12⟩], quote := "responsible for confirming the law student's" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.1», "e", some 7⟩, rules := [{ kind := .duty, who := "law student or supervising attorney", what := "sign each document submitted to the Board", quote := "representative or supervising attorney shall electronically" },
-        { kind := .duty, who := "law student representative", what := "identify supervising attorney and certify assent on signed submissions", quote := "law student must certify that the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.1», "f", some 8⟩, rules := [{ kind := .duty, who := "party or representative", what := "file notice of appearance identifying student, supervisor, and affiliation", exc := ["already identified in claim, counterclaim, or response"], quote := "notice of appearance shall be filed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.1», "g", some 9⟩, rules := [{ kind := .duty, who := "law student representative", what := "file documents with knowledge of supervising attorney", quote := "All filings by a law student" },
-        { kind := .duty, who := "supervising attorney and law student", what := "maintain individual eCCB accounts and maintain association", quote := "Supervising attorneys and law students shall" },
-        { kind := .duty, who := "party or representative", what := "file notice of withdrawal and appearance upon change of personnel", quote := "notice of withdrawal, and a notice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.1», "h", some 10⟩, rules := [{ kind := .duty, who := "supervising attorney", what := "accompany law student to hearings and conferences", exc := ["leave of the Board granted"], quote := "supervising attorney shall accompany the law" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.1», "i", some 11⟩, rules := [{ kind := .duty, who := "supervising attorney", what := "maintain responsibility for all case management aspects and continuity", quote := "supervising attorney shall be responsible for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.1», "j", some 12⟩, rules := [{ kind := .duty, who := "law student representative", what := "adhere to rules of participant conduct", quote := "Law student representatives are equally subject" },
-        { kind := .duty, who := "supervising attorney", what := "bear professional responsibility for actions of law student", quote := "supervising attorney has professional responsibility" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s382.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Licensee", what := "accompany payment with Statement of Account containing required information", refs := [⟨UsLaw.Cfr.T37.«s382.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s382.4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s382.4», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s382.4», "a/4", some 7⟩, ⟨UsLaw.Cfr.T37.«s382.4», "a/5", some 8⟩, ⟨UsLaw.Cfr.T37.«s382.4», "a/6", some 9⟩, ⟨UsLaw.Cfr.T37.«s382.4», "a/7", some 10⟩, ⟨UsLaw.Cfr.T37.«s382.4», "a/8", some 11⟩], quote := "Any payment due under this part must" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.4», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Statement of Account", what := "include information necessary to calculate accompanying royalty payment", quote := "Information as is necessary to calculate the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.4», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "Statement of Account", what := "include contact information for person to be contacted", quote := "contact information of the person to be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.4», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.4», "a/3/i", some 4⟩, rules := [{ kind := .procedure, who := "Statement of Account", what := "be signed by Licensee or duly authorized agent", cond := ["Licensee is not partnership or corporation"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.4», "a/3/ii", some 5⟩, rules := [{ kind := .procedure, who := "Statement of Account", what := "be signed by partner or delegate", cond := ["Licensee is a partnership"], quote := "A partner or delegate if the Licensee" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.4», "a/3/iii", some 6⟩, rules := [{ kind := .procedure, who := "Statement of Account", what := "be signed by officer of corporation", cond := ["Licensee is a corporation"], quote := "An officer of the corporation if the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.4», "a/4", some 7⟩, rules := [{ kind := .procedure, who := "Statement of Account", what := "include printed or typewritten name of signer", quote := "printed or typewritten name of the person" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.4», "a/5", some 8⟩, rules := [{ kind := .procedure, who := "Statement of Account", what := "include title or official position of signer", cond := ["Licensee is partnership or corporation"], quote := "title or official position held in the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.4», "a/6", some 9⟩, rules := [{ kind := .procedure, who := "Statement of Account", what := "include certification of capacity of signer", quote := "certification of the capacity of the person" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.4», "a/7", some 10⟩, rules := [{ kind := .procedure, who := "Statement of Account", what := "include date of signature", refs := [⟨UsLaw.Cfr.T37.«s382.4», "a", some 0⟩], quote := "date of signature" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.4», "a/8", some 11⟩, rules := [{ kind := .procedure, who := "Statement of Account", what := "include specified attestation regarding truth, accuracy, and completeness", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "", none⟩], quote := "attestation to the following effect: I, the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.4», "b", some 12⟩, rules := [{ kind := .duty, who := "Licensee's Chief Financial Officer or authorized signer", what := "submit annual signed certification regarding accurate determination and GAAP allocation", quote := "must submit a signed certification on an" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s234_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s234.2»,
+noncomputable def c_s382_5 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s382.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "a", some 0⟩, rules := [{ kind := .duty, who := "the Board", what := "maintain public directory of law school clinics and organizations", quote := "Board shall make a directory available" },
-        { kind := .effect, who := "listing in directory", what := "not required to represent clients in Board proceedings", quote := "Listing in the directory is not" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "b", some 1⟩, rules := [{ kind := .duty, who := "director of clinic or organization", what := "submit form containing specified information for directory inclusion", refs := [⟨UsLaw.Cfr.T37.«s234.2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s234.2», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s234.2», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s234.2», "b/4", some 5⟩, ⟨UsLaw.Cfr.T37.«s234.2», "b/5", some 6⟩, ⟨UsLaw.Cfr.T37.«s234.2», "b/6", some 7⟩, ⟨UsLaw.Cfr.T37.«s234.2», "b/7", some 8⟩, ⟨UsLaw.Cfr.T37.«s234.2», "b/8", some 9⟩, ⟨UsLaw.Cfr.T37.«s234.2», "b/9", some 10⟩, ⟨UsLaw.Cfr.T37.«s234.2», "b/10", some 11⟩, ⟨UsLaw.Cfr.T37.«s234.2», "b/11", some 12⟩], quote := "director of the law school clinic" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "c", some 13⟩, rules := [{ kind := .duty, who := "the Board", what := "include eligible clinic or organization in directory", exc := ["d"], refs := [⟨UsLaw.Cfr.T37.«s234.2», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s234.2», "d", some 14⟩, ⟨UsLaw.Cfr.T37.«s234.1», "a", some 0⟩], quote := "Board will accept for inclusion in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "d", some 14⟩, rules := [{ kind := .power, who := "the Board", what := "remove clinic or organization from directory in its discretion", quote := "Board may, in its discretion, remove" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s234.2», "e", some 15⟩, rules := [{ kind := .duty, who := "participating clinics and organizations", what := "maintain current directory information and confirm annually", quote := "have a duty to maintain current" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T37.«s382.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Collective", what := "promptly distribute royalties to entitled Copyright Owners and Performers", refs := [⟨UsLaw.Cfr.T37.«s370.3», "", none⟩, ⟨UsLaw.Cfr.T37.«s370.4», "", none⟩], quote := "Collective must promptly distribute royalties received" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Collective", what := "use best efforts to identify and locate copyright owners and featured artists", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "d/2", some 21⟩], quote := "Collective must use its best efforts to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.5», "b", some 3⟩, rules := [{ kind := .duty, who := "Collective", what := "retain unclaimed distribution in segregated trust account for three years", when := "for a period of three years", quote := "Collective must retain the required payment in" },
+        { kind := .effect, who := "Copyright Owner or Performer", what := "claim to distribution is invalid after expiration of three-year period", when := "after the expiration of the three-year period", quote := "No claim to distribution shall be valid" },
+        { kind := .duty, who := "Collective", what := "handle unclaimed funds under applicable law after three-year expiration", when := "After expiration of this period", quote := "Collective must handle unclaimed funds in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.5», "c", some 4⟩, rules := [{ kind := .duty, who := "Licensees and the Collective", what := "keep books and records relating to payments/distributions for three years", when := "not less than the prior three calendar years", quote := "Licensees and the Collective shall keep books" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.5», "d/1", some 6⟩, rules := [{ kind := .establishment, who := "Copyright Royalty Judges", what := "designate SoundExchange, Inc. as Collective for statements and royalty distributions", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "g", some 102⟩], quote := "Judges designate SoundExchange, Inc., as the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.5», "d/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.5», "d/2/i", some 8⟩, rules := [{ kind := .procedure, who := "SoundExchange board representatives", what := "vote by majority to recommend successor and file petition with Judges", cond := ["SoundExchange dissolves or loses equal board governance"], quote := "vote by a majority to recommend that" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.5», "d/2/ii", some 9⟩, rules := [{ kind := .duty, who := "Copyright Royalty Judges", what := "issue order designating recommended Collective within 30 days", exc := ["Judges find good cause not to make designation"], when := "Within 30 days of receiving the petition", quote := "Copyright Royalty Judges must issue an order" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s235_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s235.1»,
+noncomputable def c_s382_6 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s382.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s235.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Copyright Claims Board", what := "govern district court referrals and authority to amend regulations", refs := [⟨UsLaw.Usc.T17.«s1509», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s651», "", none⟩], quote := "This section governs circumstances where a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s235.1», "b/1", some 2⟩, rules := [{ kind := .power, who := "Copyright Claims Board", what := "suspend or amend rules governing proceedings", cond := ["district court referred proceeding to Board"], exc := ["identified in paragraph (b)(2)"], refs := [⟨UsLaw.Cfr.T37.«s235.1», "b/2", some 3⟩], quote := "the Board may suspend or amend" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s235.1», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Copyright Claims Board", what := "suspend or amend specified rules", refs := [⟨UsLaw.Cfr.T37.«s220.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s220.4», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s223.3», "", none⟩, ⟨UsLaw.Cfr.T37.«s224.2», "", none⟩], quote := "The Board may not suspend or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s235.1», "c", some 4⟩, rules := [{ kind := .duty, who := "parties", what := "email the Board as soon as possible", cond := ["district court referred proceeding to Board"], quote := "parties to that case should email" },
-        { kind := .duty, who := "Copyright Claims Board", what := "issue instructions on continuing proceedings before Board", cond := ["district court referred proceeding to Board"], quote := "The Board will issue the parties" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s235.1», "d", some 5⟩, rules := [{ kind := .exemption, who := "claimant", what := "not pay fee to initiate claim", cond := ["district court referred proceeding to Board"], quote := "a claimant is not required to" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T37.«s382.6», "a", some 0⟩, rules := [{ kind := .definition, who := "Confidential Information", what := "Statements of Account and designated information, excluding public knowledge", quote := "" },
+        { kind := .duty, who := "party seeking information", what := "prove requested information is in public domain", quote := "shall have the burden of proving to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.6», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Collective", what := "use Confidential Information for purposes other than collection and distribution", quote := "Collective may not use any Confidential Information" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.6», "c", some 2⟩, rules := [{ kind := .duty, who := "Collective", what := "limit access to Confidential Information to specified entities", refs := [⟨UsLaw.Cfr.T37.«s382.6», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s382.6», "c/2", some 4⟩, ⟨UsLaw.Cfr.T37.«s382.6», "c/3", some 7⟩, ⟨UsLaw.Cfr.T37.«s382.6», "c/4", some 8⟩], quote := "Collective shall limit access to Confidential Information" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.6», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Collective", what := "disclose Confidential Information to authorized employees, agents, consultants, and contractors", quote := "Employees, agents, consultants, and independent contractors" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.6», "c/2", some 4⟩, rules := [{ kind := .permission, who := "Collective", what := "disclose Confidential Information to Qualified Auditor or outside counsel for verification", refs := [⟨UsLaw.Cfr.T37.«s382.6», "c/2/i", some 5⟩, ⟨UsLaw.Cfr.T37.«s382.6», "c/2/ii", some 6⟩], quote := "Qualified Auditor or outside counsel who is" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.6», "c/2/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.6», "c/2/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.6», "c/3", some 7⟩, rules := [{ kind := .permission, who := "Collective", what := "disclose Confidential Information to relevant Copyright Owners, Performers, and their agents", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "", none⟩], quote := "Copyright Owners and Performers, including their designated" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.6», "c/4", some 8⟩, rules := [{ kind := .permission, who := "Collective", what := "disclose Confidential Information to attorneys and agents under protective order", refs := [⟨UsLaw.Usc.T17.«s112», "", none⟩, ⟨UsLaw.Usc.T17.«s114», "", none⟩], quote := "Attorneys and other authorized agents of parties" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.6», "d", some 9⟩, rules := [{ kind := .duty, who := "Collective and authorized recipients", what := "implement procedures safeguarding Confidential Information using reasonable care", quote := "implement procedures to safeguard against unauthorized" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s301_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s301.1»,
+noncomputable def c_s382_7 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s382.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s301.1», "", none⟩, rules := [{ kind := .establishment, who := "Copyright Royalty Board", what := "house Copyright Royalty Judges and their staff", refs := [⟨UsLaw.Usc.T17.«s801», "a", some 0⟩], quote := "Copyright Royalty Board is the institutional" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s382.7», "a", some 0⟩, rules := [{ kind := .purpose, who := "entity entitled to receive royalties", what := "verify royalty payments or distributions with independent audit", quote := "prescribes procedures by which any entity" },
+        { kind := .permission, who := "Collective", what := "audit Licensee's payments of royalties to Collective", quote := "Collective may audit a Licensee's payments" },
+        { kind := .permission, who := "Copyright Owner or Performer", what := "audit Collective's distributions of royalties", quote := "Copyright Owner or Performer may audit" },
+        { kind := .permission, who := "Verifying Entity and Payor", what := "agree to verification methods in addition or different", quote := "agreeing to verification methods in addition" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.7», "b", some 1⟩, rules := [{ kind := .permission, who := "Verifying Entity", what := "audit each Payor only once a year", quote := "conduct an audit of each Payor" },
+        { kind := .effect, who := "audit", what := "may cover any or all prior three calendar years", quote := "cover any or all of the" },
+        { kind := .prohibition, who := "Verifying Entity", what := "not audit records for any calendar year repeatedly", quote := "may not audit records for any" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.7», "c", some 2⟩, rules := [{ kind := .duty, who := "Verifying Entity", what := "file notice of intent to audit with Judges", refs := [⟨UsLaw.Cfr.T37.«s382.7», "c", some 2⟩], quote := "must file with the Copyright Royalty" },
+        { kind := .duty, who := "Copyright Royalty Judges", what := "publish notice in Federal Register", when := "within 30 days of filing", refs := [⟨UsLaw.Cfr.T37.«s382.7», "c", some 2⟩], quote := "Judges must publish in the Federal" },
+        { kind := .duty, who := "Verifying Entity", what := "send copy of notice to Payor", when := "simultaneously with filing of notice", refs := [⟨UsLaw.Cfr.T37.«s382.7», "c", some 2⟩], quote := "must send a copy to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.7», "d", some 3⟩, rules := [{ kind := .procedure, who := "Qualified Auditor", what := "conduct audit during regular business hours", exc := ["retained on contingency fee basis"], quote := "must be conducted during regular business" },
+        { kind := .duty, who := "auditor", what := "determine accuracy of royalty payments or distributions", quote := "auditor shall determine the accuracy of" },
+        { kind := .effect, who := "audit of books and records", what := "serves as acceptable verification procedure", cond := ["performed in ordinary course by Qualified Auditor"], quote := "shall serve as an acceptable verification" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.7», "e", some 4⟩, rules := [{ kind := .duty, who := "Payor under audit", what := "use commercially reasonable efforts for third-party record access", quote := "must use commercially reasonable efforts to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.7», "f", some 5⟩, rules := [{ kind := .duty, who := "auditor", what := "produce written report to Verifying Entity", quote := "auditor must produce a written report" },
+        { kind := .duty, who := "auditor", what := "review tentative written findings with Payor agent", cond := ["agent reasonably cooperates with auditor"], exc := ["auditor suspects fraud prejudicing investigation"], quote := "must review tentative written findings of" },
+        { kind := .duty, who := "auditor", what := "include in report information concerning agent cooperation", quote := "must include in the written report" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.7», "g", some 6⟩, rules := [{ kind := .duty, who := "Payor", what := "remit underpayment plus 28 U.S.C. 1961 interest", cond := ["auditor determines Payor underpaid royalties"], refs := [⟨UsLaw.Usc.T28.«s1961», "", none⟩], quote := "Payor shall remit the amount of" },
+        { kind := .duty, who := "Payor", what := "remit promptly entire underpayment to Verifying Entity", exc := ["mutually-agreed payment terms exist"], quote := "shall remit promptly to the Verifying" },
+        { kind := .exemption, who := "Verifying Entity", what := "not required to remit overpayment to Payor", cond := ["auditor determines Payor overpaid royalties"], exc := ["Payor and Verifying Entity agreed otherwise"], quote := "shall not be required to remit" },
+        { kind := .prohibition, who := "Payor", what := "not seek to recoup, offset, or credit overpayment", cond := ["auditor determines Payor overpaid royalties"], exc := ["Payor and Verifying Entity agreed otherwise"], quote := "shall not seek by any means" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.7», "h", some 7⟩, rules := [{ kind := .duty, who := "Verifying Entity", what := "pay cost of audit", exc := ["auditor determines underpayment of 10% or more"], quote := "Verifying Entity must pay the cost" },
+        { kind := .duty, who := "Payor", what := "bear reasonable costs of audit", cond := ["auditor determines underpayment of 10% or more"], quote := "Payor must bear the reasonable costs" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s382.7», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Verifying Entity", what := "retain audit report for at least three years", when := "from date of issuance", quote := "must retain the report of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s383_1 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s383.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s383.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "CRB", what := "establish rates and terms for 2026-2030", when := "January 1, 2026 through December 31, 2030", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "", none⟩], quote := "This part establishes rates and terms" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.1», "b", some 1⟩, rules := [{ kind := .duty, who := "Licensees", what := "comply with statutory license requirements and this part", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "", none⟩], quote := "Licensees relying upon the statutory licenses" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.1», "c", some 2⟩, rules := [{ kind := .effect, who := "voluntary license agreements", what := "apply in lieu of rates and terms", quote := "voluntary license agreements entered into by" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s383_2 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s383.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Bundled Contracts", what := "contracts where Service is not only licensed content", quote := "Bundled Contracts means contracts between the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Collective", what := "collection and distribution organization designated by Judges", quote := "Collective means the collection and distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Copyright Owner", what := "sound recording owner entitled to receive statutory royalties", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "", none⟩, ⟨UsLaw.Usc.T17.«s1401», "l/2", some 118⟩], quote := "Copyright Owner means a sound recording" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "d", some 3⟩, rules := [{ kind := .definition, who := "License Period", what := "period commencing January 1, 2026 through 2030", when := "January 1, 2026 through December 31, 2030", quote := "License Period means the period commencing" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Licensee", what := "person obtaining statutory licenses for Service transmissions", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "", none⟩], quote := "Licensee is a person that has" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Payor", what := "entity required to pay or distribute royalties", refs := [⟨UsLaw.Cfr.T37.«s383.2», "f/1", some 6⟩, ⟨UsLaw.Cfr.T37.«s383.2», "f/2", some 7⟩], quote := "Payor means the entity required to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "f/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "f/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "g", some 8⟩, rules := [{ kind := .definition, who := "Performers", what := "independent administrators and parties under 17 U.S.C. 114(g)(2)", refs := [⟨UsLaw.Usc.T17.«s114», "g/2/B", some 108⟩, ⟨UsLaw.Usc.T17.«s114», "g/2/C", some 109⟩, ⟨UsLaw.Usc.T17.«s114», "g/2/D", some 110⟩], quote := "Performers means the independent administrators identified" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "h", some 9⟩, rules := [{ kind := .definition, who := "Provider", what := "distributor of television programming under 47 CFR 76.1000(e)", refs := [⟨UsLaw.Cfr.T47.«s76.1000», "e", some 9⟩], quote := "Provider means a “multichannel video programming" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "i", some 10⟩, rules := [{ kind := .definition, who := "Qualified auditor", what := "CPA independent under AICPA Code of Professional Conduct", quote := "Qualified auditor means a Certified Public" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "j", some 11⟩, rules := [{ kind := .definition, who := "Service", what := "non-interactive audio-only subscription service transmitted via Provider", refs := [⟨UsLaw.Usc.T17.«s114», "j/7", some 152⟩, ⟨UsLaw.Cfr.T37.«s383.2», "j/1", some 12⟩, ⟨UsLaw.Cfr.T37.«s383.2», "j/2", some 13⟩, ⟨UsLaw.Cfr.T37.«s383.2», "j/3", some 14⟩], quote := "Service is a non-interactive (consistent with" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "j/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "j/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "j/3", some 14⟩, rules := [{ kind := .exemption, who := "Service", what := "tracking incapability requirement inapplicable to certain current contracts", refs := [⟨UsLaw.Cfr.T37.«s383.2», "j/2", some 13⟩], quote := "paragraph (j)(2) of this section shall" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "k", some 15⟩, rules := [{ kind := .definition, who := "Subscriber", what := "residential subscriber receiving Service in month", scope := "United States", quote := "Subscriber means every residential subscriber to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.2», "l", some 16⟩, rules := [{ kind := .definition, who := "Stand-Alone Contracts", what := "contracts where Service is only content licensed", quote := "Stand-Alone Contracts means contracts between the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s383_3 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s383.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s383.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Licensee", what := "pay $0.0241 per Subscriber monthly for Stand-Alone", when := "2026", amt := "$0.0241/Subscriber/month", refs := [⟨UsLaw.Cfr.T37.«s383.3», "b", some 3⟩], quote := "Stand-Alone Contracts, a monthly payment of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Licensee", what := "pay $0.0401 per Subscriber monthly for Bundled", when := "2026", amt := "$0.0401/Subscriber/month", refs := [⟨UsLaw.Cfr.T37.«s383.3», "b", some 3⟩], quote := "Bundled Contracts, a monthly payment of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.3», "b/1", some 4⟩, rules := [{ kind := .power, who := "Copyright Royalty Judges", what := "adjust royalty fees annually based on CPI-U", refs := [⟨UsLaw.Cfr.T37.«s383.3», "b/2", some 5⟩], quote := "Copyright Royalty Judges shall adjust the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.3», "b/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.3», "b/2/i/A", some 7⟩, rules := [{ kind := .effect, who := "adjusted rate for Stand-Alone Contracts", what := "(1 + (Cy - 315.664) / 315.664) * $0.0234", amt := "(1+(Cy-315.664)/315.664)*$0.0234", refs := [⟨UsLaw.Cfr.T37.«s383.3», "b/2/ii", some 9⟩], quote := "For Stand-Alone Contracts, (1 + (Cy−315.664)/315.664)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.3», "b/2/i/B", some 8⟩, rules := [{ kind := .effect, who := "adjusted rate for Bundled Contracts", what := "(1 + (Cy - 315.664) / 315.664) * $0.0390", amt := "(1+(Cy-315.664)/315.664)*$0.0390", refs := [⟨UsLaw.Cfr.T37.«s383.3», "b/2/ii", some 9⟩], quote := "For Bundled Contracts, (1 + (Cy−315.664)/315.664)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.3», "b/2/ii", some 9⟩, rules := [{ kind := .effect, who := "adjusted rate", what := "rounded to the nearest fourth decimal place", quote := "adjusted rate shall be rounded to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.3», "b/3", some 10⟩, rules := [{ kind := .duty, who := "Copyright Royalty Judges", what := "publish notice of adjusted fees in Federal Register", when := "at least 25 days before Jan 1", quote := "Judges shall publish notice of the" },
+        { kind := .effect, who := "adjusted fees", what := "effective on January 1 of each year", when := "January 1", quote := "adjusted fees shall be effective on" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.3», "c", some 11⟩, rules := [{ kind := .duty, who := "Licensee", what := "pay annual minimum fee of $100,000", when := "January 31", amt := "$100,000", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "", none⟩], quote := "Licensee will pay an annual, non-refundable" },
+        { kind := .right, who := "Licensee", what := "credit minimum fee against royalties due for calendar year", quote := "credited against royalties due in the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.3», "d", some 12⟩, rules := [{ kind := .duty, who := "Collective", what := "credit 5% of payments to ephemeral, 95% performance", amt := "5%", refs := [⟨UsLaw.Usc.T17.«s114», "", none⟩], quote := "Collective must credit 5% of all" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s383_4 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s383.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s383.4», "", none⟩, rules := [{ kind := .duty, who := "Collective", what := "promptly distribute royalties to entitled Copyright Owners and Performers", quote := "Collective must promptly distribute royalties received" },
+        { kind := .exemption, who := "Collective", what := "only responsible for distributions to identifiable recipients", quote := "Collective shall only be responsible for" },
+        { kind := .duty, who := "Collective", what := "distribute royalties valuing all usage by Licensee equally", refs := [⟨UsLaw.Cfr.T37.«s370.4», "", none⟩], quote := "Collective must distribute royalties on a" },
+        { kind := .permission, who := "Collective", what := "distribute royalties based on Reports of Use of others", cond := ["board determines seeking missing Report not warranted"], refs := [⟨UsLaw.Cfr.T37.«s370.4», "", none⟩], quote := "Collective may distribute the royalties associated" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s205_22, c_s205_23, c_s205_24, c_s205_3, c_s205_4, c_s205_5, c_s210_1, c_s210_10, c_s210_11, c_s210_2, c_s210_21, c_s210_22, c_s210_23, c_s210_24, c_s210_25, c_s210_26, c_s210_27, c_s210_28, c_s210_29, c_s210_3, c_s210_30, c_s210_31, c_s210_32, c_s210_33, c_s210_34, c_s210_4, c_s210_5, c_s210_6, c_s210_7, c_s210_8, c_s210_9, c_s211_1, c_s211_2, c_s211_3, c_s211_4, c_s211_5, c_s211_6, c_s211_7, c_s212_1, c_s212_2, c_s212_3, c_s212_4, c_s212_5, c_s212_6, c_s212_7, c_s212_8, c_s220_1, c_s220_2, c_s220_3, c_s220_4, c_s220_5, c_s221_1, c_s221_2, c_s222_1, c_s222_10, c_s222_11, c_s222_12, c_s222_13, c_s222_14, c_s222_15, c_s222_16, c_s222_17, c_s222_18, c_s222_19, c_s222_2, c_s222_20, c_s222_3, c_s222_4, c_s222_5, c_s222_6, c_s222_7, c_s222_8, c_s222_9, c_s223_1, c_s223_2, c_s223_3, c_s224_1, c_s224_2, c_s225_1, c_s225_2, c_s225_3, c_s225_4, c_s225_5, c_s226_1, c_s226_2, c_s226_3, c_s226_4, c_s227_1, c_s227_2, c_s227_3, c_s227_4, c_s227_5, c_s228_1, c_s228_2, c_s229_1, c_s229_2, c_s230_1, c_s230_2, c_s230_3, c_s230_4, c_s230_5, c_s231_1, c_s231_2, c_s231_3, c_s231_4, c_s231_5, c_s231_6, c_s232_1, c_s232_2, c_s232_3, c_s232_4, c_s232_5, c_s232_6, c_s233_1, c_s233_2, c_s233_3, c_s234_1, c_s234_2, c_s235_1, c_s301_1]
+noncomputable def c_s383_5 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s383.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s383.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "verifying entity", what := "verify payments or distributions by auditing Payor", quote := "verify payments or distributions by auditing" },
+        { kind := .permission, who := "Collective", what := "audit Licensee's royalty payments to Collective", quote := "may audit a Licensee's payments" },
+        { kind := .permission, who := "Copyright Owner or Performer", what := "audit Collective's distributions to Copyright Owner or Performer", quote := "may audit the Collective's distributions" },
+        { kind := .permission, who := "verifying entity and Payor", what := "agree to verification methods beyond this section", quote := "agreeing to verification methods in addition" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.5», "b", some 1⟩, rules := [{ kind := .permission, who := "verifying entity", what := "audit Licensee once yearly for prior 3 years", quote := "audit of each Licensee only once" },
+        { kind := .prohibition, who := "verifying entity", what := "audit records for any calendar year more than once", quote := "may not audit records for any" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.5», "c", some 2⟩, rules := [{ kind := .duty, who := "verifying entity", what := "file notice of intent to audit Payor", refs := [⟨UsLaw.Cfr.T37.«s383.5», "c", some 2⟩], quote := "must file with the Copyright Royalty" },
+        { kind := .duty, who := "Copyright Royalty Judges", what := "publish notice in Federal Register within 30 days", when := "within 30 days of filing", refs := [⟨UsLaw.Cfr.T37.«s383.5», "c", some 2⟩], quote := "Judges must publish in the Federal" },
+        { kind := .duty, who := "verifying entity", what := "deliver copy of notice to Payor", when := "simultaneously with filing", refs := [⟨UsLaw.Cfr.T37.«s383.5», "c", some 2⟩], quote := "must deliver a copy to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.5», "d", some 3⟩, rules := [{ kind := .procedure, who := "qualified auditor", what := "conduct audit during regular business hours", exc := ["retained on contingency fee basis"], refs := [⟨UsLaw.Cfr.T37.«s383.5», "c", some 2⟩], quote := "must be conducted during regular business" },
+        { kind := .duty, who := "qualified auditor", what := "determine accuracy of royalty payments or distributions", quote := "auditor shall determine the accuracy of" },
+        { kind := .effect, who := "audit of books and records", what := "serves as acceptable verification procedure for all parties", quote := "shall serve as an acceptable verification" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.5», "e", some 4⟩, rules := [{ kind := .duty, who := "Payor", what := "use commercially reasonable efforts for third-party record access", quote := "must use commercially reasonable efforts to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.5», "f", some 5⟩, rules := [{ kind := .duty, who := "qualified auditor", what := "produce written report to verifying entity", quote := "must produce a written report to" },
+        { kind := .duty, who := "qualified auditor", what := "review tentative written findings with Payor agent", exc := ["reasonable basis to suspect fraud prejudices investigation"], quote := "must review tentative written findings of" },
+        { kind := .duty, who := "qualified auditor", what := "include information concerning cooperation in written report", quote := "must include in the written report" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.5», "g", some 6⟩, rules := [{ kind := .duty, who := "Payor", what := "remit underpayment plus interest at 380.2(d) rate", cond := ["auditor determines Payor underpaid royalties"], refs := [⟨UsLaw.Cfr.T37.«s380.2», "d", some 3⟩], quote := "Payor shall remit the amount of" },
+        { kind := .duty, who := "Payor", what := "remit entire underpayment promptly", exc := ["mutually agreed payment terms"], quote := "Payor shall remit promptly to the" },
+        { kind := .exemption, who := "verifying entity", what := "need not remit overpayment to Payor", cond := ["auditor determines Payor overpaid royalties"], exc := ["Payor and verifying entity agreed otherwise"], quote := "shall not be required to remit" },
+        { kind := .prohibition, who := "Payor", what := "seek recoupment, offset, or credit for overpayment", cond := ["auditor determines Payor overpaid royalties"], exc := ["Payor and verifying entity agreed otherwise"], quote := "shall not seek by any means" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.5», "h", some 7⟩, rules := [{ kind := .duty, who := "verifying entity", what := "pay cost of verification procedure", exc := ["net underpayment of 10% or more"], quote := "verifying entity must pay the cost" },
+        { kind := .duty, who := "Payor", what := "bear reasonable costs of verification procedure", cond := ["net underpayment of 10% or more"], quote := "Payor must bear the reasonable costs" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.5», "h/i", some 8⟩, rules := [{ kind := .duty, who := "verifying party", what := "retain audit report for at least three years", when := "not less than three years from date of issuance", quote := "must retain the report of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s383_6 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s383.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s383.6», "a", some 0⟩, rules := [{ kind := .effect, who := "terms governing royalty payments", what := "adopt 380 subpart A terms for Commercial Webcasters", scope := "/us/cfr/t37/pt383", quote := "shall be those adopted by the" },
+        { kind := .definition, who := "Collective", what := "collection and distribution organization designated by Judges", scope := "/us/cfr/t37/pt383", quote := "refers to the collection and distribution" },
+        { kind := .effect, who := "SoundExchange, Inc.", what := "designated sole Collective for License Period", scope := "/us/cfr/t37/pt383", quote := "sole Collective is SoundExchange, Inc." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.6», "b", some 1⟩, rules := [{ kind := .effect, who := "statements of account", what := "do not require reports of performances", quote := "statements of account shall not require" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s383.6», "c", some 2⟩, rules := [{ kind := .effect, who := "applicable regulations", what := "apply to activities subject to this part", scope := "/us/cfr/t37/pt383", quote := "all applicable regulations, including part 370" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s384_1 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s384.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s384.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "part 384", what := "establishes rates and terms for 2024 through 2028", when := "January 1, 2024, through December 31, 2028", scope := "/us/cfr/t37/pt384", refs := [⟨UsLaw.Cfr.T37.«s384.2», "", none⟩, ⟨UsLaw.Usc.T17.«s112», "e", some 17⟩], quote := "establishes rates and terms of royalty" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.1», "b", some 1⟩, rules := [{ kind := .duty, who := "Licensee", what := "comply with statutory license, rates, terms, and regulations", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩], quote := "shall comply with the requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.1», "c", some 2⟩, rules := [{ kind := .effect, who := "license agreements between Copyright Owners and Licensees", what := "apply in lieu of part 384 rates", scope := "/us/cfr/t37/pt384", quote := "shall apply in lieu of the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s384_2 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s384.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s384.2», "", none⟩, rules := [{ kind := .definition, who := "Business Establishment Service", what := "service transmitting sound recordings under 17 U.S.C. 114(d)(1)(C)(iv)", scope := "/us/cfr/t37/pt384", refs := [⟨UsLaw.Usc.T17.«s114», "d/1/C/iv", some 20⟩], quote := "means a service making transmissions of" },
+        { kind := .definition, who := "Collective", what := "collection and distribution organization designated by Judges; SoundExchange", scope := "/us/cfr/t37/pt384", quote := "is the collection and distribution organization" },
+        { kind := .definition, who := "Copyright Owners", what := "sound recording owners entitled under 17 U.S.C. 112(e)", scope := "/us/cfr/t37/pt384", refs := [⟨UsLaw.Usc.T17.«s1401», "l/2", some 118⟩, ⟨UsLaw.Usc.T17.«s112», "e", some 17⟩], quote := "are sound recording copyright owners, and" },
+        { kind := .definition, who := "Ephemeral Recording", what := "phonorecord created to facilitate public performance transmission", scope := "/us/cfr/t37/pt384", refs := [⟨UsLaw.Usc.T17.«s114», "d/1/C/iv", some 20⟩, ⟨UsLaw.Usc.T17.«s112», "e", some 17⟩], quote := "is a phonorecord created for the" },
+        { kind := .definition, who := "Licensee", what := "Business Establishment Service with compulsory license under 112(e)", scope := "/us/cfr/t37/pt384", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩], quote := "is a Business Establishment Service that" },
+        { kind := .definition, who := "Performers", what := "independent administrators and parties identified in 114(g)(2)", scope := "/us/cfr/t37/pt384", refs := [⟨UsLaw.Usc.T17.«s114», "g/2/B", some 108⟩, ⟨UsLaw.Usc.T17.«s114», "g/2/C", some 109⟩, ⟨UsLaw.Usc.T17.«s114», "g/2/D", some 110⟩], quote := "means the independent administrators identified in" },
+        { kind := .definition, who := "Qualified Auditor", what := "certified public accountant", scope := "/us/cfr/t37/pt384", quote := "is a certified public accountant" }] }],
+    worded := [none] }
+
+noncomputable def c_s384_3 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s384.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Licensee", what := "pay specified percentage of Gross Proceeds for recordings", amt := "14% to 15%", refs := [⟨UsLaw.Cfr.T37.«s384.3», "a/2", some 2⟩], quote := "shall pay a royalty equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Gross Proceeds", what := "all fees and payments derived from sound recording use", scope := "/us/cfr/t37/s384.3", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "d/1/C/iv", some 20⟩], quote := "means all fees and payments, including" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "Direct License Share", what := "Performances of Excluded Recordings divided by total Performances", cond := ["transmissions entirely internet or all countable"], quote := "is its Performances of directly licensed" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "Direct License Share", what := "countable Excluded Recordings Performances divided by countable Performances", cond := ["countable transmissions to at least 10% locations"], quote := "is its Performances of Excluded Recordings" },
+        { kind := .effect, who := "total countable Performances", what := "treated as actual total performances for 370.4(d)(2)(vii) reporting", cond := ["Direct License Share calculated under this paragraph"], quote := "shall be treated and reported as" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/3/iii", some 6⟩, rules := [{ kind := .effect, who := "Direct License Share", what := "Excluded Recordings Performances divided by total on Reference Channels", cond := ["paragraphs (a)(3)(i) and (ii) do not apply"], refs := [⟨UsLaw.Cfr.T37.«s384.3», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T37.«s384.3», "a/3/ii", some 5⟩], quote := "is its Performances of Excluded Recordings" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/3/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/3/iv/A", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/3/iv/A/1", some 9⟩, rules := [{ kind := .effect, who := "numerator", what := "play frequency of Excluded Recordings during selected 12 hours", refs := [⟨UsLaw.Cfr.T37.«s370.4», "b", some 1⟩], quote := "play frequency (as defined in § 370.4(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/3/iv/A/2", some 10⟩, rules := [{ kind := .effect, who := "numerator", what := "play frequency of Excluded Recordings from 9am to 9pm", refs := [⟨UsLaw.Cfr.T37.«s370.4», "b", some 1⟩], quote := "during the hours of 9 a.m." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/3/iv/B", some 11⟩, rules := [{ kind := .effect, who := "denominator", what := "total play frequency between same hours as numerator", refs := [⟨UsLaw.Cfr.T37.«s370.4», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s384.3», "a/3/iv/A", some 8⟩], quote := "is the total play frequency (as" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/4", some 12⟩, rules := [{ kind := .permission, who := "Licensee", what := "reduce royalty by Direct License Share", cond := ["list of Copyright Owners provided by due date"], refs := [⟨UsLaw.Cfr.T37.«s384.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s384.4», "c", some 6⟩], quote := "reduction in paragraph (a)(3) of this" },
+        { kind := .permission, who := "Collective", what := "disclose list information to confirm direct license validity", refs := [⟨UsLaw.Cfr.T37.«s384.5», "", none⟩], quote := "Collective may disclose such information as" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/5", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/5/i", some 14⟩, rules := [{ kind := .definition, who := "Performance", what := "public performance of sound recording to subscriber location", exc := ["/us/cfr/t37/s384.3/a/5/ii"], scope := "/us/cfr/t37/s384.3/a/3", quote := "is an instance in which any" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/5/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/5/ii/A", some 16⟩, rules := [{ kind := .exemption, who := "sound recording performance", what := "not a Performance if incidental use under specified conditions", scope := "/us/cfr/t37/s384.3/a/3", quote := "Makes no more than incidental use" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "a/5/ii/B", some 17⟩, rules := [{ kind := .exemption, who := "sound recording performance", what := "not Performance if not entire and under thirty seconds", scope := "/us/cfr/t37/s384.3/a/3", quote := "Does not contain an entire sound" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "b", some 18⟩, rules := [{ kind := .duty, who := "Licensee", what := "pay annual minimum fee of $25,000", amt := "$25,000", refs := [⟨UsLaw.Usc.T17.«s114», "d/1/C/iv", some 20⟩, ⟨UsLaw.Cfr.T37.«s384.3», "a", some 0⟩], quote := "shall pay a minimum fee of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.3», "c", some 19⟩, rules := [{ kind := .effect, who := "part 384", what := "inapplicable to non-Licensees or other ephemeral recordings", scope := "/us/cfr/t37/pt384", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩], quote := "does not apply to persons or" },
+        { kind := .duty, who := "person making other ephemeral recordings", what := "pay royalties under 112(e) or other law", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Cfr.T37.«s384.3», "a", some 0⟩], quote := "must pay royalties, to the extent" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s384_4 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s384.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Licensee", what := "make royalty payments to Collective", refs := [⟨UsLaw.Cfr.T37.«s384.3», "", none⟩], quote := "Licensee shall make the royalty payments" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "b/1", some 2⟩, rules := [{ kind := .effect, who := "SoundExchange, Inc.", what := "designated Collective to receive statements and royalties", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Cfr.T37.«s384.3», "", none⟩], quote := "SoundExchange, Inc., is designated as the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "b/2", some 3⟩, rules := [{ kind := .effect, who := "SoundExchange, Inc.", what := "replaced by successor Collective upon fulfilling paragraph (b)(2)(i)", cond := ["dissolves or board lacks equal representation"], refs := [⟨UsLaw.Cfr.T37.«s384.4», "b/2/i", some 4⟩], quote := "replaced by a successor Collective upon" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "board representatives", what := "file petition designating successor Collective", cond := ["majority vote of 9 owner and 9 performer reps"], refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Cfr.T37.«s384.4», "b/2", some 3⟩], quote := "representatives shall file a petition with" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "Copyright Royalty Judges", what := "publish order designating successor Collective", when := "within 30 days of receipt", refs := [⟨UsLaw.Cfr.T37.«s384.4», "b/2/i", some 4⟩], quote := "Copyright Royalty Judges shall publish in" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "c", some 6⟩, rules := [{ kind := .duty, who := "Licensee", what := "make monthly payments by 45th day after month", when := "on or before the 45th day", refs := [⟨UsLaw.Cfr.T37.«s384.3», "a", some 0⟩], quote := "make any payments due under § 384.3(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "d", some 7⟩, rules := [{ kind := .duty, who := "Licensee", what := "pay minimum fee by January 31", when := "by January 31", refs := [⟨UsLaw.Cfr.T37.«s384.3», "b", some 18⟩], quote := "make any minimum payment due under" },
+        { kind := .duty, who := "new Licensee", what := "pay minimum fee by 45th day after initial month", when := "by 45th day after month", refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Cfr.T37.«s384.3», "b", some 18⟩], quote := "due by the 45th day after" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "e", some 8⟩, rules := [{ kind := .duty, who := "Licensee", what := "pay late fee of 1.0% per month or legal maximum", cond := ["payment or statement received late"], amt := "1.0% per month", quote := "shall pay a late fee of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "f", some 9⟩, rules := [{ kind := .duty, who := "Licensee", what := "include assigned account number on payments, statements, and reports", cond := ["notified of account number by Collective"], refs := [⟨UsLaw.Cfr.T37.«s384.4», "g", some 10⟩, ⟨UsLaw.Cfr.T37.«s370.4», "", none⟩], quote := "Licensee must include that account number" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "g", some 10⟩, rules := [{ kind := .duty, who := "Licensee", what := "deliver monthly statement of account on Collective form", when := "by 45 days after month end", refs := [⟨UsLaw.Cfr.T37.«s384.4», "d", some 7⟩], quote := "deliver to the Collective a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "g/1", some 11⟩, rules := [{ kind := .duty, who := "Licensee", what := "include royalty calculation information in statement", refs := [⟨UsLaw.Cfr.T37.«s384.4», "g", some 10⟩], quote := "information as is necessary to calculate" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "g/2", some 12⟩, rules := [{ kind := .duty, who := "Licensee", what := "include contact person details in statement", refs := [⟨UsLaw.Cfr.T37.«s384.4», "g", some 10⟩], quote := "contact information of the person to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "g/3", some 13⟩, rules := [{ kind := .duty, who := "Licensee", what := "include assigned account number in statement", refs := [⟨UsLaw.Cfr.T37.«s384.4», "g", some 10⟩], quote := "account number assigned to the Licensee" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "g/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "g/4/i", some 15⟩, rules := [{ kind := .duty, who := "Licensee", what := "ensure statement signed by owner or agent", cond := ["Licensee not partnership or corporation"], refs := [⟨UsLaw.Cfr.T37.«s384.4», "g", some 10⟩], quote := "owner of the Licensee or a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "g/4/ii", some 16⟩, rules := [{ kind := .duty, who := "Licensee", what := "ensure statement signed by partner or delegee", cond := ["Licensee is partnership"], refs := [⟨UsLaw.Cfr.T37.«s384.4», "g", some 10⟩], quote := "partner or delegee, if the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "g/4/iii", some 17⟩, rules := [{ kind := .duty, who := "Licensee", what := "ensure statement signed by corporate officer", cond := ["Licensee is corporation"], refs := [⟨UsLaw.Cfr.T37.«s384.4», "g", some 10⟩], quote := "officer of the corporation, if the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "g/5", some 18⟩, rules := [{ kind := .duty, who := "Licensee", what := "include printed or typewritten signer name in statement", refs := [⟨UsLaw.Cfr.T37.«s384.4», "g", some 10⟩], quote := "printed or typewritten name of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "g/6", some 19⟩, rules := [{ kind := .duty, who := "Licensee", what := "include signature date in statement", refs := [⟨UsLaw.Cfr.T37.«s384.4», "g", some 10⟩], quote := "date of signature" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "g/7", some 20⟩, rules := [{ kind := .duty, who := "Licensee", what := "include signer's title or official position in statement", cond := ["Licensee is partnership or corporation"], refs := [⟨UsLaw.Cfr.T37.«s384.4», "g", some 10⟩], quote := "title or official position held in" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "g/8", some 21⟩, rules := [{ kind := .duty, who := "Licensee", what := "include certification of signer's capacity in statement", refs := [⟨UsLaw.Cfr.T37.«s384.4», "g", some 10⟩], quote := "certification of the capacity of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "g/9", some 22⟩, rules := [{ kind := .duty, who := "Licensee", what := "include specified certification statement in statement", refs := [⟨UsLaw.Cfr.T37.«s384.4», "g", some 10⟩], quote := "statement to the following effect: I" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "h", some 23⟩, rules := [{ kind := .duty, who := "Licensee", what := "use ISRCs in Reports of Use where available", quote := "Licensee must use International Standard Recording" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "i/1", some 25⟩, rules := [{ kind := .power, who := "Collective", what := "distribute royalties based on approved proxy data set", cond := ["missing compliant Report of Use"], quote := "Collective may determine that it will" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "i/2", some 26⟩, rules := [{ kind := .effect, who := "royalties", what := "handled under 384.8 if Copyright Owner unlocated", when := "within 3 years from payment date", refs := [⟨UsLaw.Cfr.T37.«s384.8», "", none⟩, ⟨UsLaw.Cfr.T37.«s384.4», "i/1", some 25⟩], quote := "shall be handled in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.4», "j", some 27⟩, rules := [{ kind := .duty, who := "Licensee and Collective", what := "retain royalty records for at least prior 3 years", quote := "kept for a period of not" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27] }
+
+noncomputable def c_s384_5 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s384.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s384.5», "a", some 0⟩, rules := [{ kind := .definition, who := "Confidential Information", what := "statements of account, amounts, and designated confidential information", refs := [⟨UsLaw.Cfr.T37.«s384.5», "", none⟩], quote := "“Confidential Information” shall include the statements" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.5», "b", some 1⟩, rules := [{ kind := .effect, who := "Confidential Information", what := "excludes information that is public knowledge upon delivery", refs := [⟨UsLaw.Cfr.T37.«s384.5», "", none⟩], quote := "Confidential Information shall not include documents" },
+        { kind := .duty, who := "claiming party", what := "prove disclosed information was public knowledge", refs := [⟨UsLaw.Cfr.T37.«s384.5», "b", some 1⟩], quote := "shall have the burden of proving" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.5», "c", some 2⟩, rules := [{ kind := .prohibition, who := "authorized person", what := "use Confidential Information outside royalty collection and distribution", refs := [⟨UsLaw.Cfr.T37.«s384.5», "d", some 3⟩], quote := "In no event shall the Collective" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.5», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.5», "d/1", some 4⟩, rules := [{ kind := .permission, who := "Collective personnel", what := "access Confidential Information subject to confidentiality agreement", refs := [⟨UsLaw.Cfr.T37.«s384.5», "d", some 3⟩], quote := "Access to Confidential Information shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.5», "d/2", some 5⟩, rules := [{ kind := .permission, who := "Collective board and committee members", what := "access monthly statement Confidential Information under confidentiality agreement", refs := [⟨UsLaw.Cfr.T37.«s384.5», "d", some 3⟩, ⟨UsLaw.Cfr.T37.«s384.4», "f", some 9⟩], quote := "Board members of the Collective" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.5», "d/3", some 6⟩, rules := [{ kind := .permission, who := "Qualified Auditor", what := "access Confidential Information under confidentiality agreement for verifications", refs := [⟨UsLaw.Cfr.T37.«s384.5», "d", some 3⟩, ⟨UsLaw.Cfr.T37.«s384.6», "", none⟩, ⟨UsLaw.Cfr.T37.«s384.7», "", none⟩], quote := "An independent and Qualified Auditor" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.5», "d/4", some 7⟩, rules := [{ kind := .permission, who := "Copyright Owners", what := "access monthly statements of account under confidentiality agreement", refs := [⟨UsLaw.Cfr.T37.«s384.5», "d", some 3⟩, ⟨UsLaw.Cfr.T37.«s384.4», "f", some 9⟩, ⟨UsLaw.Usc.T17.«s112», "e", some 17⟩], quote := "Copyright Owners, including their designated agents" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.5», "d/5", some 8⟩, rules := [{ kind := .permission, who := "proceeding agents", what := "access Confidential Information under protective order for proceedings", refs := [⟨UsLaw.Cfr.T37.«s384.5», "d", some 3⟩, ⟨UsLaw.Usc.T17.«s112», "e", some 17⟩], quote := "attorneys, consultants and other authorized agents" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.5», "d/6", some 9⟩, rules := [{ kind := .permission, who := "dispute parties and adjudicators", what := "access Confidential Information under confidentiality agreement or protective order", refs := [⟨UsLaw.Cfr.T37.«s384.5», "d", some 3⟩, ⟨UsLaw.Cfr.T37.«s384.6», "", none⟩, ⟨UsLaw.Cfr.T37.«s384.7», "", none⟩], quote := "In connection with bona fide royalty" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.5», "e", some 10⟩, rules := [{ kind := .duty, who := "Collective and authorized recipients", what := "safeguard Confidential Information using at least reasonable care", refs := [⟨UsLaw.Cfr.T37.«s384.5», "d", some 3⟩], quote := "shall implement procedures to safeguard against" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s384_6 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s384.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s384.6», "a", some 0⟩, rules := [{ kind := .purpose, who := "§ 384.6", what := "prescribes procedures for Collective to verify Licensee payments", refs := [⟨UsLaw.Cfr.T37.«s384.6», "", none⟩], quote := "prescribes procedures by which the Collective" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.6», "b", some 1⟩, rules := [{ kind := .permission, who := "Collective", what := "conduct single audit of Licensee during calendar year", quote := "may conduct a single audit of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.6», "c", some 2⟩, rules := [{ kind := .duty, who := "Collective", what := "file and serve notice of intent to audit", refs := [⟨UsLaw.Cfr.T37.«s384.6», "", none⟩], quote := "The Collective must file with the" },
+        { kind := .duty, who := "Copyright Royalty Judges", what := "publish notice of audit filing in Federal Register", when := "within 30 days of filing", quote := "which shall, within 30 days" },
+        { kind := .effect, who := "audit", what := "conducted by independent Qualified Auditor is binding on parties", refs := [⟨UsLaw.Cfr.T37.«s384.6», "c", some 2⟩], quote := "shall be conducted by an independent" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.6», "d", some 3⟩, rules := [{ kind := .duty, who := "Licensee", what := "use commercially reasonable efforts to provide third-party records", quote := "shall use commercially reasonable efforts to" },
+        { kind := .duty, who := "Collective", what := "retain verification report for at least 3 years", amt := "3 years", quote := "shall retain the report of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.6», "e", some 4⟩, rules := [{ kind := .effect, who := "audit", what := "conducted under GAAS serves as acceptable verification procedure", quote := "shall serve as an acceptable verification" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.6», "f", some 5⟩, rules := [{ kind := .duty, who := "auditor", what := "review tentative written findings with Licensee before report", exc := ["auditor suspects fraud and disclosure prejudices investigation"], quote := "the auditor shall review the tentative" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.6», "g", some 6⟩, rules := [{ kind := .duty, who := "Collective", what := "pay cost of verification procedure", exc := ["final underpayment determination of 10% or more"], quote := "Collective shall pay the cost of" },
+        { kind := .duty, who := "Licensee", what := "pay underpayment amount and reasonable verification costs", cond := ["final underpayment determination is 10% or more"], amt := "10%", quote := "Licensee shall, in addition to paying" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s384_7 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s384.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s384.7», "a", some 0⟩, rules := [{ kind := .purpose, who := "§ 384.7", what := "prescribes procedures for Copyright Owner to verify distributions", exc := ["Copyright Owner and Collective agreed otherwise"], refs := [⟨UsLaw.Cfr.T37.«s384.7», "", none⟩], quote := "prescribes procedures by which any Copyright" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.7», "b", some 1⟩, rules := [{ kind := .permission, who := "Copyright Owner", what := "conduct single audit of Collective during calendar year", quote := "Copyright Owner may conduct a single" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.7», "c", some 2⟩, rules := [{ kind := .duty, who := "Copyright Owner", what := "file and serve notice of intent to audit", refs := [⟨UsLaw.Cfr.T37.«s384.7», "", none⟩], quote := "Copyright Owner must file with the" },
+        { kind := .duty, who := "Copyright Royalty Judges", what := "publish notice of audit filing in Federal Register", when := "within 30 days of filing", quote := "which shall, within 30 days" },
+        { kind := .effect, who := "audit", what := "conducted by independent Qualified Auditor binds all Copyright Owners", refs := [⟨UsLaw.Cfr.T37.«s384.7», "c", some 2⟩], quote := "and shall be binding on all" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.7», "d", some 3⟩, rules := [{ kind := .duty, who := "Collective", what := "use commercially reasonable efforts to provide third-party records", quote := "Collective shall use commercially reasonable efforts" },
+        { kind := .duty, who := "Copyright Owner", what := "retain verification report for at least 3 years", amt := "3 years", quote := "shall retain the report of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.7», "e", some 4⟩, rules := [{ kind := .effect, who := "audit", what := "conducted under GAAS serves as acceptable verification procedure", quote := "shall serve as an acceptable verification" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.7», "f", some 5⟩, rules := [{ kind := .duty, who := "auditor", what := "review tentative written findings with Collective before report", exc := ["auditor suspects fraud and disclosure prejudices investigation"], quote := "the auditor shall review the tentative" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s384.7», "g", some 6⟩, rules := [{ kind := .duty, who := "Copyright Owner", what := "pay cost of verification procedure", exc := ["final underpayment determination of 10% or more"], quote := "Copyright Owner requesting the verification procedure" },
+        { kind := .duty, who := "Collective", what := "pay underpayment amount and reasonable verification costs", cond := ["final underpayment determination is 10% or more"], amt := "10%", quote := "Collective shall, in addition to paying" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s384_8 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s384.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s384.8», "", none⟩, rules := [{ kind := .duty, who := "Collective", what := "retain payment in segregated trust account for 3 years", cond := ["unable to identify or locate Copyright Owner"], when := "for 3 years from distribution", amt := "3 years", quote := "the Collective shall retain the required" },
+        { kind := .effect, who := "claim", what := "invalid after expiration of 3-year period", when := "after expiration of 3-year period", amt := "3 years", refs := [⟨UsLaw.Cfr.T37.«s384.8», "", none⟩], quote := "No claim to such distribution shall" },
+        { kind := .permission, who := "Collective", what := "apply unclaimed funds to offset deductible costs", when := "after expiration of 3-year period", refs := [⟨UsLaw.Cfr.T37.«s384.8», "", none⟩, ⟨UsLaw.Usc.T17.«s114», "g/3", some 111⟩], quote := "Collective may apply the unclaimed funds" },
+        { kind := .effect, who := "§ 384.8", what := "applies notwithstanding any State common law or statutes", refs := [⟨UsLaw.Cfr.T37.«s384.8», "", none⟩], quote := "The foregoing shall apply notwithstanding the" }] }],
+    worded := [none] }
+
+noncomputable def c_s385_1 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s385.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s385.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "part 385", what := "establishes royalty rates and terms for nondramatic musical works", refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "This part establishes rates and terms" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.1», "b", some 1⟩, rules := [{ kind := .duty, who := "Licensees", what := "comply with statutory requirements, part rates, and regulations", refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "Licensees relying on the compulsory license" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.1», "c", some 2⟩, rules := [{ kind := .purpose, who := "part 385", what := "sets rates and terms where copyright rights are implicated", refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "This part is intended only to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.1», "d", some 3⟩, rules := [{ kind := .effect, who := "license agreements", what := "apply in lieu of part rates and terms", quote := "shall apply in lieu of the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s385_10 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s385.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s385.10», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "establishes rates and terms of royalty payments", refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "This subpart establishes rates and terms" }] }],
+    worded := [none] }
+
+noncomputable def c_s385_11 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s385.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s385.11», "a", some 0⟩, rules := [{ kind := .effect, who := "royalty rate", what := "payable for each work embodied in phonorecord", when := "year 2027", amt := "larger of 13.6¢ or 2.62¢/min", quote := "the royalty rate payable for each work" },
+        { kind := .duty, who := "Copyright Royalty Judges", what := "adjust physical and download royalty rates annually", when := "each year", quote := "Copyright Royalty Judges shall adjust the royalty" },
+        { kind := .duty, who := "Copyright Royalty Judges", what := "publish notice of adjusted fees in Federal Register", when := "at least 25 days before Jan 1", quote := "Judges shall publish notice of the adjusted" },
+        { kind := .effect, who := "adjusted fees", what := "become effective on January 1", when := "on January 1", quote := "adjusted fees shall be effective on January" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.11», "b", some 3⟩, rules := [{ kind := .effect, who := "royalty rate", what := "payable for each work embodied in Ringtone", amt := "24 cents", quote := "royalty rate payable for each work embodied" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.11», "c", some 4⟩, rules := [{ kind := .effect, who := "royalty rate", what := "payable for each element of Music Bundle", refs := [⟨UsLaw.Cfr.T37.«s385.11», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s385.11», "b", some 3⟩], quote := "royalty rate for each element of the" }] }],
+    worded := [some 0, some 3, some 4] }
+
+noncomputable def c_s385_2 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s385.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s385.2», "", none⟩, rules := [{ kind := .definition, who := "capitalized terms", what := "meaning given in 17 U.S.C. 115(e)", exc := ["otherwise specified"], refs := [⟨UsLaw.Usc.T17.«s115», "e", some 422⟩], quote := "capitalized terms in this part shall" },
+        { kind := .definition, who := "Accounting Period", what := "monthly period specified in 17 U.S.C. 115(c)(2)(I) and (d)(4)(A)(i)", refs := [⟨UsLaw.Usc.T17.«s115», "c/2/I", some 54⟩, ⟨UsLaw.Usc.T17.«s115», "d/4/A/i", some 253⟩], quote := "Accounting Period means the monthly period" },
+        { kind := .definition, who := "Active Subscriber", what := "End User of Bundled Subscription Offering who made at least one Play", quote := "Active Subscriber means an End User" },
+        { kind := .definition, who := "Affiliate", what := "entity controlling, controlled by, or under common control with another entity", exc := ["affiliate of Sound Recording Company engaging in musical works"], quote := "Affiliate means an entity controlling, controlled" },
+        { kind := .definition, who := "Artificial Accounts", what := "accounts disabled or terminated for User Manipulation or fraud without retained revenues", quote := "Artificial Accounts are accounts that are disabled" },
+        { kind := .definition, who := "Bundle", what := "combination of Subscription Offering and other products or services in single transaction", quote := "Bundle means a combination of a" },
+        { kind := .definition, who := "Bundled Subscription Offering", what := "Subscription Offering providing Eligible Interactive Streams or Downloads within a Bundle", quote := "Bundled Subscription Offering means a Subscription" },
+        { kind := .definition, who := "Copyright Owner(s)", what := "nondramatic musical works copyright owners entitled to compulsory license royalty payments", refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "Copyright Owner(s) are nondramatic musical works" },
+        { kind := .definition, who := "Digital Phonorecord Delivery", what := "meaning given in 17 U.S.C. 115(e)(10)", refs := [⟨UsLaw.Usc.T17.«s115», "e/10", some 444⟩], quote := "Digital Phonorecord Delivery has the same" },
+        { kind := .definition, who := "Eligible Interactive Stream", what := "Stream that is an Interactive Stream under 17 U.S.C. 115(e)(13)", refs := [⟨UsLaw.Usc.T17.«s115», "e/13", some 447⟩], quote := "Eligible Interactive Stream means a Stream" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.2», "1", some 0⟩, rules := [{ kind := .definition, who := "Eligible Limited Download", what := "Limited Download accessible for listening up to specified time limits", refs := [⟨UsLaw.Usc.T17.«s115», "e/16", some 450⟩], quote := "An amount of time not to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.2», "2", some 1⟩, rules := [{ kind := .definition, who := "Eligible Limited Download", what := "Limited Download accessible for listening up to 12 plays", refs := [⟨UsLaw.Usc.T17.«s115», "e/16", some 450⟩], quote := "A number of times not to" },
+        { kind := .definition, who := "End User", what := "unique person paying subscription fee or making at least one Play", quote := "End User means each unique person" },
+        { kind := .definition, who := "Family Plan", what := "discounted Subscription Offering shared by up to six family or household members", quote := "Family Plan means a discounted Subscription Offering" },
+        { kind := .definition, who := "Free Trial Offering", what := "subscription to transmissions of sound recordings embodying musical works meeting trial conditions", quote := "Free Trial Offering means a subscription" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.2», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.2», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.2», "5", some 4⟩, rules := [{ kind := .definition, who := "GAAP", what := "U.S. Generally Accepted Accounting Principles or permitted IFRS", quote := "GAAP means U.S. Generally Accepted" },
+        { kind := .definition, who := "Licensee", what := "entity using compulsory license under 17 U.S.C. 115 for phonorecords", refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "Licensee means any entity availing itself" },
+        { kind := .definition, who := "Licensed Activity", what := "Covered Activity under license as Eligible Interactive Streams, Downloads, or Restricted Downloads", quote := "Licensed Activity as the term is" },
+        { kind := .definition, who := "Locker Service", what := "Offering providing digital access to sound recordings previously purchased or possessed", quote := "Locker Service means an Offering providing" },
+        { kind := .definition, who := "Mixed Service Bundle", what := "Offering providing Licensed Activity combined with products or services meeting specified criteria", quote := "Mixed Service Bundle means an Offering" },
+        { kind := .definition, who := "Music Bundle", what := "two or more physical phonorecords, Permanent Downloads, or Ringtones in one transaction", quote := "Music Bundle means two or more" },
+        { kind := .definition, who := "Offering", what := "Service Provider's engagement in Licensed Activity covered by subparts C and D", quote := "Offering means a Service Provider's engagement" },
+        { kind := .definition, who := "Paid Locker Service", what := "Locker Service for which End User pays a fee", quote := "Paid Locker Service means a Locker" },
+        { kind := .definition, who := "Performance Royalty", what := "license fee payable for right to perform publicly musical works", quote := "Performance Royalty means the license fee" },
+        { kind := .definition, who := "Permanent Download", what := "meaning given in 17 U.S.C. 115(e)(24)", refs := [⟨UsLaw.Usc.T17.«s115», "e/24", some 458⟩], quote := "Permanent Download has the same meaning" },
+        { kind := .definition, who := "Play", what := "Eligible Interactive Stream or Limited Download play lasting 30 seconds or entire track", exc := ["caused by User Manipulation"], quote := "Play means an Eligible Interactive Stream" },
+        { kind := .definition, who := "Promotional Offering", what := "digital transmission promoting sale or use of sound recording or artist meeting conditions", quote := "Promotional Offering means a digital transmission" },
+        { kind := .definition, who := "Purchased Content Locker Service", what := "Locker Service for purchasers of phonorecords at no incremental charge", quote := "Purchased Content Locker Service means a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.2», "5/i", some 5⟩, rules := [{ kind := .definition, who := "Purchased Content Locker Service", what := "Locker Service with qualifying seller agreement creating integrated consumer experience", quote := "The seller of the physical phonorecord" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.2», "5/ii", some 6⟩, rules := [{ kind := .definition, who := "Purchased Content Locker Service", what := "Locker Service with Service Provider agreement creating integrated consumer experience", quote := "The Service Provider has an agreement" },
+        { kind := .definition, who := "Relevant Page", what := "electronic display where Offering comprises 75 percent or more of space", quote := "Relevant Page means an electronic display" },
+        { kind := .definition, who := "Restricted Download", what := "Digital Phonorecord Delivery that cannot be retained and replayed permanently", quote := "Restricted Download means a Digital Phonorecord" },
+        { kind := .definition, who := "Ringtone", what := "phonorecord of part of musical work used to announce incoming communications", quote := "Ringtone means a phonorecord of a" },
+        { kind := .definition, who := "Service Provider", what := "entity governed by subparts C and D meeting specified relationship and reporting criteria", quote := "Service Provider means that entity governed" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.2», "5/iii", some 7⟩, rules := [{ kind := .definition, who := "Service Provider Revenue", what := "recognized revenue, advertising, and sponsorship from Offering subject to specified rules and calculations", quote := "" },
+        { kind := .definition, who := "Sound Recording Company", what := "entity owning copyright, holding pre-1972 rights, exclusive licensee, or authorized distributor", quote := "Sound Recording Company means a person" },
+        { kind := .definition, who := "Standalone Limited Offering", what := "Subscription Offering providing Streams or Downloads with limited selection or non-on-demand", quote := "Standalone Limited Offering means a Subscription" },
+        { kind := .definition, who := "Standalone Non-Portable Subscription Offering—Streaming Only", what := "Subscription Offering allowing streaming only from non-portable device with live connection", quote := "Standalone Non-Portable Subscription Offering—Streaming Only" },
+        { kind := .definition, who := "Standalone Non-Portable Subscription Offering—Mixed", what := "Subscription Offering allowing streams or downloads only from non-portable device", quote := "Standalone Non-Portable Subscription Offering—Mixed" },
+        { kind := .definition, who := "Standalone Portable Subscription Offering", what := "Subscription Offering allowing streams or downloads from a portable device", quote := "Standalone Portable Subscription Offering means" },
+        { kind := .definition, who := "Stream", what := "digital transmission allowing listening substantially at transmission time under performance license", quote := "Stream means the digital transmission of" },
+        { kind := .definition, who := "Streaming Cache Reproduction", what := "local device reproduction solely to replay previous Stream while connected", quote := "Streaming Cache Reproduction means a reproduction" },
+        { kind := .definition, who := "Student Plan", what := "discounted Subscription Offering available on limited basis to students", quote := "Student Plan means a discounted Subscription" },
+        { kind := .definition, who := "Subscription Offering", what := "Offering requiring fee for access for subscription periods of 3 years or less", quote := "Subscription Offering means an Offering for" },
+        { kind := .definition, who := "TCC", what := "total amount expensed under GAAP for rights to make Streams or Downloads", quote := "TCC means the total amount expensed" },
+        { kind := .definition, who := "User Manipulation", what := "behavior that artificially distorts number of Plays", quote := "User Manipulation means any behavior that" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s385_20 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s385.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s385.20», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "establishes rates and terms of royalty payments", refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "This subpart establishes rates and terms" }] }],
+    worded := [none] }
+
+noncomputable def c_s385_21 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s385.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "a", some 0⟩, rules := [{ kind := .duty, who := "Licensees", what := "pay royalties calculated as provided in this section", refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩, ⟨UsLaw.Cfr.T37.«s385.21», "b", some 1⟩], quote := "Licensees that engage in Licensed Activity covered" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "b", some 1⟩, rules := [{ kind := .procedure, who := "Service Provider", what := "calculate royalties separately for each Offering", refs := [⟨UsLaw.Cfr.T37.«s385.21», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s385.21», "b/2", some 5⟩, ⟨UsLaw.Cfr.T37.«s385.21», "b/3", some 6⟩, ⟨UsLaw.Cfr.T37.«s385.21», "b/4", some 9⟩], quote := "royalties must be calculated separately with respect" },
+        { kind := .exemption, who := "Service Provider", what := "not subject same revenue, subscribers, plays to multiple calculations", quote := "Service Provider shall not be required to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "all-in royalty", what := "equals greater of revenue percentage or TCC calculation", exc := ["Mixed Service Bundles"], refs := [⟨UsLaw.Cfr.T37.«s385.21», "b/1/i", some 3⟩], quote := "all-in royalty for each Offering in this" },
+        { kind := .effect, who := "all-in royalty", what := "equals result of TCC Prong Calculation", scope := "Mixed Service Bundles", quote := "For Mixed Service Bundles, the all-in" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "Service Provider", what := "subtract applicable Performance Royalties from step 1 amount", refs := [⟨UsLaw.Cfr.T37.«s385.21», "b/1", some 2⟩], quote := "subtract the total amount of Performance Royalties" },
+        { kind := .duty, who := "Service Provider", what := "allocate performance royalties on basis of Plays", quote := "Service Provider shall make this allocation on" },
+        { kind := .permission, who := "Service Provider", what := "use sound recording allocation methodology or alternative", cond := ["not capable of tracking Play information"], quote := "allocation may instead be accomplished in a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "b/3/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "b/3/ii", some 8⟩, rules := [{ kind := .effect, who := "payable royalty pool", what := "equals greater of step 2 or royalty floor", refs := [⟨UsLaw.Cfr.T37.«s385.21», "b/2", some 5⟩, ⟨UsLaw.Cfr.T37.«s385.21», "d", some 17⟩], quote := "This amount is the greater of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "b/4", some 9⟩, rules := [{ kind := .duty, who := "Mechanical Licensing Collective", what := "calculate per-work royalty allocation", refs := [⟨UsLaw.Cfr.T37.«s385.21», "b/3", some 6⟩, ⟨UsLaw.Cfr.T37.«s385.21», "c", some 10⟩], quote := "allocation shall be accomplished by the Mechanical" },
+        { kind := .permission, who := "Mechanical Licensing Collective", what := "allocate per-work royalties using sound recording methodology", cond := ["Service Provider cannot track Play information"], quote := "per-work royalty allocation may instead be accomplished" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "c/1", some 11⟩, rules := [{ kind := .effect, who := "Play count", what := "adjusted to 1.2 Plays", scope := "5:01 to 6:00 minutes", quote := "5:01 to 6:00 minutes—Each Play" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "c/2", some 12⟩, rules := [{ kind := .effect, who := "Play count", what := "adjusted to 1.4 Plays", scope := "6:01 to 7:00 minutes", quote := "6:01 to 7:00 minutes—Each Play" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "c/3", some 13⟩, rules := [{ kind := .effect, who := "Play count", what := "adjusted to 1.6 Plays", scope := "7:01 to 8:00 minutes", quote := "7:01 to 8:00 minutes—Each Play" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "c/4", some 14⟩, rules := [{ kind := .effect, who := "Play count", what := "adjusted to 1.8 Plays", scope := "8:01 to 9:00 minutes", quote := "8:01 to 9:00 minutes—Each Play" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "c/5", some 15⟩, rules := [{ kind := .effect, who := "Play count", what := "adjusted to 2.0 Plays", scope := "9:01 to 10:00 minutes", quote := "9:01 to 10:00 minutes—EachPlay" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "c/6", some 16⟩, rules := [{ kind := .effect, who := "Play count", what := "add 0.2 Plays for each additional minute", scope := "playing times greater than 10 minutes", quote := "continue to add 0.2 Plays for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "d", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "d/1", some 18⟩, rules := [{ kind := .effect, who := "royalty floor", what := "aggregate of 18 cents per subscriber per period", exc := ["paragraphs (d)(4) and (6) apply"], amt := "18 cents per subscriber", scope := "Standalone Non-Portable Subscription Offerings—Streaming Only", refs := [⟨UsLaw.Cfr.T37.«s385.21», "d/4", some 21⟩, ⟨UsLaw.Cfr.T37.«s385.21», "d/6", some 23⟩], quote := "royalty floor for use in step 3" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "d/2", some 19⟩, rules := [{ kind := .effect, who := "royalty floor", what := "aggregate of 36 cents per subscriber per period", exc := ["paragraphs (d)(4) and (6) apply"], amt := "36 cents per subscriber", scope := "Standalone Non-Portable Subscription Offerings—Mixed", refs := [⟨UsLaw.Cfr.T37.«s385.21», "d/4", some 21⟩, ⟨UsLaw.Cfr.T37.«s385.21», "d/6", some 23⟩], quote := "royalty floor for use in step 3" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "d/3", some 20⟩, rules := [{ kind := .effect, who := "royalty floor", what := "aggregate of 60 cents per subscriber per period", exc := ["paragraphs (d)(4) and (6) apply"], amt := "60 cents per subscriber", scope := "Standalone Portable Subscription Offerings", refs := [⟨UsLaw.Cfr.T37.«s385.21», "d/4", some 21⟩, ⟨UsLaw.Cfr.T37.«s385.21», "d/6", some 23⟩], quote := "royalty floor for use in step 3" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "d/4", some 21⟩, rules := [{ kind := .effect, who := "royalty floor", what := "aggregate of 33 cents per Active Subscriber", amt := "33 cents per Active Subscriber", scope := "Bundled Subscription Offerings", quote := "royalty floor for use in step 3" },
+        { kind := .effect, who := "royalty floor", what := "aggregate of 25 cents per Active Subscriber", cond := ["activity would qualify as Standalone Limited Offering"], amt := "25 cents per Active Subscriber", scope := "Bundled Subscription Offerings", quote := "royalty floor for use in step 3" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "d/5", some 22⟩, rules := [{ kind := .effect, who := "royalty floor", what := "aggregate of 25 cents per Active Subscriber", amt := "25 cents per Active Subscriber", scope := "Mixed Service Bundles", quote := "royalty floor for use in step 3" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "d/6", some 23⟩, rules := [{ kind := .exemption, who := "specified Offerings", what := "not subject to royalty floor in step 3", scope := "Standalone Limited, Lockers, Free nonsubscription", refs := [⟨UsLaw.Cfr.T37.«s385.21», "b/3", some 6⟩], quote := "shall not be subject to a royalty" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.21», "e", some 24⟩, rules := [{ kind := .procedure, who := "Service Provider", what := "calculate total number of subscribers for Accounting Period", refs := [⟨UsLaw.Cfr.T37.«s385.21», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s385.21», "b/3", some 6⟩], quote := "total number of subscribers for the Accounting" },
+        { kind := .effect, who := "Family Plan subscription", what := "treated as 1.75 subscribers per Accounting Period", amt := "1.75 subscribers", quote := "Family Plan subscription shall be treated as" },
+        { kind := .effect, who := "Student Plan subscription", what := "treated as 0.5 subscribers per Accounting Period", amt := "0.5 subscribers", quote := "Student Plan subscription shall be treated as" },
+        { kind := .effect, who := "Bundled Family Plan", what := "treated as having 1.75 Active Subscribers", amt := "1.75 Active Subscribers", quote := "Bundled Subscription Offering containing a Family Plan" },
+        { kind := .effect, who := "Bundled Student Plan", what := "treated as having 0.5 Active Subscribers", amt := "0.5 Active Subscribers", quote := "Bundled Subscription Offering containing a Student Plan" },
+        { kind := .prohibition, who := "Service Provider", what := "count Artificial Accounts as subscribers or End Users", quote := "Artificial Accounts shall not be counted as" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s385_3 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s385.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s385.3», "", none⟩, rules := [{ kind := .duty, who := "Licensee", what := "pay late fee for unpaid amounts", amt := "1.5% per month or highest lawful rate", quote := "A Licensee shall pay a late fee" },
+        { kind := .effect, who := "late fees", what := "accrue from due date until received payment", quote := "Late fees shall accrue from the due" }] }],
+    worded := [none] }
+
+noncomputable def c_s385_30 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s385.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s385.30», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "establishes rates and terms of royalty payments", refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "This subpart establishes rates and terms" }] }],
+    worded := [none] }
+
+noncomputable def c_s385_31 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s385.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s385.31», "a", some 0⟩, rules := [{ kind := .effect, who := "royalty rate", what := "zero for authorized royalty-free Promotional Offerings", amt := "0", scope := "Promotional Offerings", quote := "the royalty rate is zero" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.31», "b", some 1⟩, rules := [{ kind := .effect, who := "royalty rate", what := "zero for Free Trial Offerings", amt := "0", scope := "Free Trial Offerings", quote := "For Free Trial Offerings, the royalty" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.31», "c", some 2⟩, rules := [{ kind := .effect, who := "royalty rate", what := "zero for Purchased Content Locker Services without consideration", amt := "0", scope := "Purchased Content Locker Services", quote := "royalty rate is zero" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s385_4 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s385.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s385.4», "a", some 0⟩, rules := [{ kind := .effect, who := "recordkeeping provisions in this section", what := "apply to Service Providers", exc := ["Copyright Office promulgates superseding regulations"], refs := [⟨UsLaw.Cfr.T37.«s385.4», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s385.4», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s385.4», "d", some 3⟩], quote := "the recordkeeping provisions in this section shall" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Service Provider", what := "keep complete and accurate contemporaneous written records", cond := ["claiming zero royalty rate"], refs := [⟨UsLaw.Usc.T17.«s115», "", none⟩], quote := "shall keep complete and accurate contemporaneous" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.4», "c", some 2⟩, rules := [{ kind := .duty, who := "Service Provider", what := "maintain required records for specified time period", amt := "at least 5 years", quote := "shall maintain the records required by this" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s385.4», "d", some 3⟩, rules := [{ kind := .duty, who := "Service Provider", what := "respond to information request within reasonable time", cond := ["Mechanical Licensing Collective requests information"], quote := "Service Provider shall respond to the request" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s386_1 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s386.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s386.1», "", none⟩, rules := [{ kind := .purpose, who := "Part 386", what := "adjust secondary transmission royalty rates under 17 U.S.C. 119", quote := "adjusts the rates of royalties" }] }],
+    worded := [none] }
+
+noncomputable def c_s386_2 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s386.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Per subscriber per month", what := "each subscriber subscribing to station on last day of given month", quote := "Per subscriber per month shall mean" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "satellite carrier or distributor", what := "paragraph (b) rates apply to each retransmitted digital stream", cond := ["station engaged in digital multicasting"], refs := [⟨UsLaw.Cfr.T37.«s386.2», "b", some 3⟩], quote := "rates set forth in paragraph (b)" },
+        { kind := .exemption, who := "satellite carrier or distributor", what := "no additional royalty paid for carriage of related programming material", quote := "no additional royalty shall be paid" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/i", some 5⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 25 cents per subscriber per month", when := "2010", amt := "$0.25", quote := "25 cents per subscriber per month" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/ii", some 6⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 25 cents per subscriber per month", when := "2011", amt := "$0.25", quote := "25 cents per subscriber per month;" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/iii", some 7⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 26 cents per subscriber per month", when := "2012", amt := "$0.26", quote := "26 cents per subscriber per month;" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/iv", some 8⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 27 cents per subscriber per month", when := "2013", amt := "$0.27", quote := "27 cents per subscriber per month;" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/v", some 9⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 27 cents per subscriber per month", when := "2014", amt := "$0.27", quote := "27 cents per subscriber per month." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/vi", some 10⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 27 cents per subscriber per month", when := "2015", amt := "$0.27", quote := "27 cents per subscriber per month (for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/vii", some 11⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 27 cents per subscriber per month", when := "2016", amt := "$0.27", quote := "27 cents per subscriber per month (for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/viii", some 12⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 27 cents per subscriber per month", when := "2017", amt := "$0.27", quote := "27 cents per subscriber per month." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/ix", some 13⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 28 cents per subscriber per month", when := "2018", amt := "$0.28", quote := "28 cents per subscriber per month." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/x", some 14⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 29 cents per subscriber per month", when := "2019", amt := "$0.29", quote := "29 cents per subscriber per month." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/xi", some 15⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 30 cents per subscriber per month", when := "2020", amt := "$0.30", quote := "30 cents per subscriber per month." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/xii", some 16⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 30 cents per subscriber per month", when := "2021", amt := "$0.30", quote := "30 cents per subscriber per month." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/xiii", some 17⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 32 cents per subscriber per month", when := "2022", amt := "$0.32", quote := "32 cents per subscriber per month." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/xiv", some 18⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 34 cents per subscriber per month", when := "2023", amt := "$0.34", quote := "34 cents per subscriber per month." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/xv", some 19⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 35 cents per subscriber per month", when := "2024", amt := "$0.35", quote := "35 cents per subscriber per month." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/xvi", some 20⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "carriage rate is 36 cents per subscriber per month", when := "2025", amt := "$0.36", quote := "36 cents per subscriber per month." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/1/xvii", some 21⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "private home carriage rate is 37 cents per subscriber monthly", when := "2026", amt := "$0.37", quote := "37 cents per subscriber per month." },
+        { kind := .effect, who := "Satellite Carriers", what := "private home carriage rate is 38 cents per subscriber monthly", when := "2027", amt := "$0.38", quote := "38 cents per subscriber per month." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/2/i", some 23⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "commercial viewing carriage rate is 50 cents per subscriber monthly", when := "2010", amt := "$0.50", quote := "50 cents per subscriber per month" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s386.2», "b/2/ii", some 24⟩, rules := [{ kind := .effect, who := "Satellite Carriers", what := "commercial viewing carriage rate is specified cents per subscriber monthly", when := "2011 to 2027", quote := "51 cents per subscriber per month;" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24] }
+
+noncomputable def c_s387_1 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s387.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s387.1», "", none⟩, rules := [{ kind := .purpose, who := "Part 387", what := "establish adjusted terms and rates for royalty payments under 17 U.S.C. 111", quote := "establishes adjusted terms and rates" },
+        { kind := .right, who := "cable system", what := "statutory license authorizing secondary transmissions of broadcast signals", cond := ["compliant with 17 U.S.C. 111 and part"], quote := "cable system shall be subject to" }] }],
+    worded := [none] }
+
+noncomputable def c_s387_2 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s387.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "a", some 0⟩, rules := [{ kind := .effect, who := "cable systems not subject to (b)", what := "secondary transmission royalty fee rates are established by 17 U.S.C. 111(d)(1)(B)(i)-(iv)", when := "semiannual accounting periods commencing 2015", refs := [⟨UsLaw.Cfr.T37.«s387.2», "b", some 1⟩], quote := "royalty fee rates for secondary transmission" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "b", some 1⟩, rules := [{ kind := .effect, who := "cable systems with certain gross receipts", what := "alternate tiered royalty fee rates are described in 17 U.S.C. 111(d)(1)(E)-(F)", when := "semiannual accounting periods commencing 2015", quote := "alternate tiered royalty fee rates for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "c/3", some 5⟩, rules := [{ kind := .effect, who := "cable systems", what := "royalty rate is 3.75 percent of gross receipts per distant signal equivalent", exc := ["carriage of signals described in (c)(1)-(3)"], when := "semiannual accounting periods commencing 2015", amt := "3.75%", refs := [⟨UsLaw.Cfr.T37.«s387.2», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s387.2», "d", some 6⟩, ⟨UsLaw.Cfr.T37.«s387.2», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s387.2», "c/2", some 4⟩], quote := "royalty rate shall be 3.75 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "d/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "d/1/i", some 8⟩, rules := [{ kind := .effect, who := "cable systems within top 50 television market", what := "surcharge is 0.599 percent of gross receipts for first distant signal equivalent", when := "semiannual accounting periods commencing 2015", amt := "0.599%", refs := [⟨UsLaw.Cfr.T37.«s387.2», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s387.2», "d", some 6⟩], quote := "0.599 percent of such gross receipts" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "d/1/ii", some 9⟩, rules := [{ kind := .effect, who := "cable systems within top 50 television market", what := "surcharge is 0.377 percent of gross receipts per second through fourth equivalent", when := "semiannual accounting periods commencing 2015", amt := "0.377%", refs := [⟨UsLaw.Cfr.T37.«s387.2», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s387.2», "d", some 6⟩], quote := "0.377 percent of such gross receipts" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "d/1/iii", some 10⟩, rules := [{ kind := .effect, who := "cable systems within top 50 television market", what := "surcharge is 0.178 percent of gross receipts for fifth and subsequent equivalents", when := "semiannual accounting periods commencing 2015", amt := "0.178%", refs := [⟨UsLaw.Cfr.T37.«s387.2», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s387.2», "d", some 6⟩], quote := "0.178 percent of such gross receipts" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "d/2/i", some 12⟩, rules := [{ kind := .effect, who := "cable systems within second 50 television market", what := "surcharge is 0.300 percent of gross receipts for first distant signal equivalent", when := "semiannual accounting periods commencing 2015", amt := "0.300%", refs := [⟨UsLaw.Cfr.T37.«s387.2», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s387.2», "d", some 6⟩], quote := "0.300 percent of such gross receipts" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "d/2/ii", some 13⟩, rules := [{ kind := .effect, who := "cable systems within second 50 television market", what := "surcharge is 0.189 percent of gross receipts per second through fourth equivalent", when := "semiannual accounting periods commencing 2015", amt := "0.189%", refs := [⟨UsLaw.Cfr.T37.«s387.2», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s387.2», "d", some 6⟩], quote := "0.189 percent of such gross receipts" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "d/2/iii", some 14⟩, rules := [{ kind := .effect, who := "cable systems within second 50 television market", what := "surcharge is 0.089 percent of gross receipts for fifth and subsequent equivalents", when := "semiannual accounting periods commencing 2015", amt := "0.089%", refs := [⟨UsLaw.Cfr.T37.«s387.2», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s387.2», "d", some 6⟩], quote := "0.089 percent of such gross receipts" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "d/3", some 15⟩, rules := [{ kind := .definition, who := "first 50 major television markets and second 50 major television markets", what := "defined in accordance with FCC rule in 47 CFR 76.51 (1980)", quote := "“first 50 major television markets”" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e", some 16⟩, rules := [{ kind := .effect, who := "affected cable system filing Form SA3", what := "surcharge of 0.025 percent of gross receipts for live sports broadcasts", when := "semiannual accounting periods commencing 2019", amt := "0.025%", refs := [⟨UsLaw.Cfr.T37.«s387.2», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s387.2», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s387.2», "d", some 6⟩], quote := "surcharge of 0.025 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/1", some 17⟩, rules := [{ kind := .definition, who := "cable system", what := "same meaning as in 17 U.S.C. 111(f)(3)", quote := "“cable system” shall have the same" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/2/i", some 19⟩, rules := [{ kind := .definition, who := "affected cable system", what := "community unit under 47 CFR 76.5(dd) meeting (e)(2)(ii) and (e)(2)(iii)", refs := [⟨UsLaw.Cfr.T37.«s387.2», "e/2/ii", some 20⟩, ⟨UsLaw.Cfr.T37.«s387.2», "e/2/iii", some 21⟩], quote := "An “affected cable system”—" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/2/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/2/iii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/3", some 22⟩, rules := [{ kind := .definition, who := "television broadcast", what := "sports event broadcast qualifying as non-network program under 17 U.S.C. 111(d)(3)(A)", quote := "“television broadcast” of a sports event" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/4", some 23⟩, rules := [{ kind := .definition, who := "specified zone", what := "defined in accordance with 47 CFR 76.5(e) (2014)", quote := "“specified zone” shall be defined as" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/5", some 24⟩, rules := [{ kind := .definition, who := "gross receipts", what := "meaning in 17 U.S.C. 111(d)(1)(B), excluding receipts from subscribers in (e)(5)(i)-(iv)", refs := [⟨UsLaw.Cfr.T37.«s387.2», "e/5/i", some 25⟩, ⟨UsLaw.Cfr.T37.«s387.2», "e/5/ii", some 26⟩, ⟨UsLaw.Cfr.T37.«s387.2», "e/5/iii", some 27⟩, ⟨UsLaw.Cfr.T37.«s387.2», "e/5/iv", some 28⟩], quote := "“gross receipts” shall have the same" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/5/i", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/5/ii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/5/iii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/5/iv", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/6", some 29⟩, rules := [{ kind := .definition, who := "FCC Sports Blackout Rule", what := "47 CFR 76.111 in effect as of November 23, 2014", quote := "“FCC Sports Blackout Rule” refers to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/7", some 30⟩, rules := [{ kind := .effect, who := "affected cable system", what := "sports surcharge applies only if broadcast rights holder provided notice and evidence", refs := [⟨UsLaw.Cfr.T37.«s387.2», "e/7/i", some 31⟩, ⟨UsLaw.Cfr.T37.«s387.2», "e/7/ii", some 32⟩, ⟨UsLaw.Cfr.T37.«s387.2», "e/8", some 33⟩], quote := "surcharge will apply to the secondary" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/7/i", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/7/ii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/8", some 33⟩, rules := [{ kind := .effect, who := "affected cable system", what := "collegiate sports surcharge events capped at largest period count under rule", quote := "number of events involving a specific" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "e/9", some 34⟩, rules := [{ kind := .right, who := "copyright owner of live television broadcast", what := "receiving share of royalties paid pursuant to paragraph (e)", refs := [⟨UsLaw.Cfr.T37.«s387.2», "e", some 16⟩], quote := "Nothing herein shall preclude any copyright" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s387.2», "f", some 35⟩, rules := [{ kind := .procedure, who := "cable systems", what := "computation of royalty fees governed by 17 U.S.C. 111(d), (f) and 37 CFR 201.17", quote := "Computation of royalty fees shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_s388_1 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s388.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s388.1», "", none⟩, rules := [{ kind := .purpose, who := "Part 388", what := "establish compulsory license fees for coin-operated phonorecord players from January 1, 1982", quote := "establishes the compulsory license fees for" }] }],
+    worded := [none] }
+
+noncomputable def c_s388_2 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s388.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s388.2», "", none⟩, rules := [{ kind := .definition, who := "coin-operated phonorecord player", what := "machine or device meeting paragraphs (a), (b), (c), and (d)", refs := [⟨UsLaw.Cfr.T37.«s388.2», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s388.2», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s388.2», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s388.2», "d", some 3⟩], quote := "coin-operated phonorecord player is a machine" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s388.2», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s388.2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s388.2», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s388.2», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s388_3 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s388.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s388.3», "a", some 0⟩, rules := [{ kind := .effect, who := "coin-operated phonorecord player operator", what := "annual compulsory license fee is $25", when := "January 1, 1982", amt := "$25", quote := "annual compulsory license fee for a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s388.3», "b", some 1⟩, rules := [{ kind := .effect, who := "coin-operated phonorecord player operator", what := "annual compulsory license fee is $50", when := "January 1, 1984", amt := "$50", quote := "annual compulsory license fee for a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s388.3», "c", some 2⟩, rules := [{ kind := .effect, who := "coin-operated phonorecord player operator", what := "annual compulsory license fee is $63", when := "January 1, 1987", amt := "$63", quote := "annual compulsory license fee for a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s388.3», "d", some 3⟩, rules := [{ kind := .effect, who := "coin-operated phonorecord player operator", what := "compulsory license fee is one half of applicable annual rate", cond := ["performances first made available after July 1 of any year"], refs := [⟨UsLaw.Cfr.T37.«s388.3», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s388.3», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s388.3», "c", some 2⟩], quote := "compulsory license fee for the remainder" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s388.3», "e", some 4⟩, rules := [{ kind := .effect, who := "coin-operated phonorecord player operator", what := "annual compulsory license fee suspended through 1999 or until agreement terminates", when := "commencing January 1, 1990", quote := "annual compulsory license fee for a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s390_1 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s390.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s390.1», "", none⟩, rules := [{ kind := .definition, who := "Administrative assessment", what := "meaning set forth in 17 U.S.C. 115(e)(3)", quote := "Administrative assessment has the meaning set" },
+        { kind := .definition, who := "Aggregate Sound Recordings Count", what := "sum of Unique Sound Recordings Counts of Allocated Licensees over calculation period", quote := "Aggregate Sound Recordings Count means the" },
+        { kind := .definition, who := "Allocated Licensees", what := "licensees set forth in § 390.3(a) allocated additional share of assessments", quote := "Allocated Licensees mean licensees as set" },
+        { kind := .definition, who := "Allocated Licensee Assessment Pool", what := "amount equaling 50% of each Annual Assessment and Quarterly Allocation", amt := "50%", quote := "Allocated Licensee Assessment Pool means an" },
+        { kind := .definition, who := "Annual Assessment", what := "administrative assessment for each calendar year beginning with 2023", quote := "Annual Assessment means the administrative" },
+        { kind := .definition, who := "Annual Calculation Period", what := "calculation period for annual minimum fees set forth in § 390.3(b)", quote := "Annual Calculation Period means the calculation" },
+        { kind := .definition, who := "Annual minimum fee", what := "minimum amount each Licensee shall pay for each Annual Assessment period", quote := "Annual minimum fee means the minimum" },
+        { kind := .definition, who := "Blanket Licensee", what := "digital music provider engaged in covered activities under 17 U.S.C. 115(d)", quote := "Blanket Licensee means a digital music" },
+        { kind := .definition, who := "Covered activity", what := "meaning set forth in 17 U.S.C. 115(e)(7)", quote := "Covered activity has the meaning set" },
+        { kind := .definition, who := "Digital licensee coordinator or DLC", what := "meaning set forth in 17 U.S.C. 115(e)(9)", quote := "Digital licensee coordinator or DLC has" },
+        { kind := .definition, who := "ECI", what := "Employment Cost Index for total compensation, all civilian workers, specified period", quote := "ECI means the Employment Cost Index" },
+        { kind := .definition, who := "Flat Fee Licensees", what := "licensees under § 390.3(a) not allocated additional share beyond minimum fee", quote := "Flat Fee Licensees mean licensees as" },
+        { kind := .definition, who := "License availability date", what := "meaning set forth in 17 U.S.C. 115(e)(15)", quote := "License availability date has the meaning" },
+        { kind := .definition, who := "Licensee", what := "Blanket Licensee or Significant Nonblanket Licensee", quote := "Licensee means either a Blanket Licensee" },
+        { kind := .definition, who := "Mechanical licensing collective or MLC", what := "meaning set forth in 17 U.S.C. 115(e)(18)", quote := "Mechanical licensing collective or MLC has" },
+        { kind := .definition, who := "New Licensee", what := "Licensee that begins engaging in covered activities on or after availability date", quote := "New Licensee means a Licensee that" },
+        { kind := .definition, who := "Notice of license", what := "meaning set forth in 17 U.S.C. 115(e)(22)", quote := "Notice of license has the meaning" },
+        { kind := .definition, who := "Notice of nonblanket activity", what := "meaning set forth in 17 U.S.C. 115(e)(23)", quote := "Notice of nonblanket activity has the" },
+        { kind := .definition, who := "Quarterly Allocation", what := "each of four equal parts of each Annual Assessment paid quarterly", quote := "Quarterly Allocation means each of four" },
+        { kind := .definition, who := "Significant Nonblanket Licensee", what := "meaning set forth in 17 U.S.C. 115(e)(31)", quote := "Significant Nonblanket Licensee has the meaning" },
+        { kind := .definition, who := "Startup Assessment", what := "one-time administrative assessment for startup phase of the MLC", quote := "Startup Assessment means the one-time" },
+        { kind := .definition, who := "Threshold Licensee", what := "Allocated Licensee reporting at least 7.5% of Aggregate Sound Recordings Count", amt := "7.5%", quote := "Threshold Licensee means an Allocated Licensee" },
+        { kind := .definition, who := "Threshold Licensee Assessment Pool", what := "amount equaling 50% of each Annual Assessment and Quarterly Allocation", amt := "50%", quote := "Threshold Licensee Assessment Pool means an" },
+        { kind := .definition, who := "Unique Sound Recordings Count", what := "number of unique sound recordings used and reported per month, monthly average", quote := "Unique Sound Recordings Count means, for" }] }],
+    worded := [none] }
+
+noncomputable def c_s390_2 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s390.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s390.2», "a", some 0⟩, rules := [{ kind := .effect, who := "Licensees", what := "Annual Assessment for calendar year 2023 is $32,900,000", when := "calendar year 2023", amt := "$32,900,000", quote := "Annual Assessment for the calendar year" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.2», "b", some 1⟩, rules := [{ kind := .effect, who := "Licensees", what := "Annual Assessment for calendar year 2024 is $39,050,000", when := "calendar year 2024", amt := "$39,050,000", quote := "Annual Assessment for the calendar year" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.2», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.2», "c/1/i", some 4⟩, rules := [{ kind := .effect, who := "Licensees", what := "Annual Assessment increases by lesser of 3 percent and ECI change", when := "calendar year 2025 and subsequent", amt := "3%", refs := [⟨UsLaw.Cfr.T37.«s390.2», "c/1/ii", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.2», "c/1/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.2», "c/2", some 6⟩, rules := [{ kind := .duty, who := "MLC", what := "publish notice on website of each year's Annual Assessment automatic adjustment", quote := "MLC shall publish notice on its" },
+        { kind := .effect, who := "Licensees", what := "Annual Assessment continues from year to year until adjusted assessment is published", quote := "Annual Assessment shall continue from year" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s390_3 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s390.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "Licensees", what := "pay $2,500 and be Flat Fee Licensees", cond := ["Unique Sound Recordings Count 10,000 or less"], amt := "$2,500", quote := "shall pay $2,500 and shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "Licensees", what := "pay $5,000 and be Flat Fee Licensees", cond := ["Unique Sound Recordings Count between 10,001 and 25,000"], amt := "$5,000", quote := "shall pay $5,000 and shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "Licensees", what := "pay $10,000 and be Flat Fee Licensees", cond := ["count between 25,001 and 50,000", "Annual Assessment for 2024 or earlier"], amt := "$10,000", quote := "shall pay $10,000 and shall be" },
+        { kind := .duty, who := "Licensees", what := "pay $60,000 and be Allocated Licensees", cond := ["count between 25,001 and 50,000"], exc := ["Annual Assessment for 2024 or earlier"], amt := "$60,000", quote := "otherwise such Licensees shall pay $60,000" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "Licensees", what := "pay $20,000 and be Flat Fee Licensees", cond := ["count between 50,001 and 100,000", "Annual Assessment for 2024 or earlier"], amt := "$20,000", quote := "shall pay $20,000 and shall be" },
+        { kind := .duty, who := "Licensees", what := "pay $60,000 and be Allocated Licensees", cond := ["count between 50,001 and 100,000"], exc := ["Annual Assessment for 2024 or earlier"], amt := "$60,000", quote := "otherwise such Licensees shall pay $60,000" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "Licensees", what := "pay annual minimum fee of $60,000 and be Allocated Licensees", cond := ["Unique Sound Recordings Count greater than 100,000"], amt := "$60,000", quote := "shall pay an annual minimum fee of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "a/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "a/2/i", some 8⟩, rules := [{ kind := .duty, who := "download store Licensees", what := "pay $2,500 and be Flat Fee Licensees", cond := ["Unique Sound Recordings Count 50,000 or less"], amt := "$2,500", refs := [⟨UsLaw.Cfr.T37.«s390.3», "a/2", some 7⟩], quote := "$2,500 if the Licensee has a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "a/2/ii", some 9⟩, rules := [{ kind := .duty, who := "download store Licensees", what := "pay $5,000 and be Flat Fee Licensees", cond := ["count between 50,001 to 100,000"], amt := "$5,000", refs := [⟨UsLaw.Cfr.T37.«s390.3», "a/2", some 7⟩], quote := "$5,000 if the Licensee has a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "a/2/iii", some 10⟩, rules := [{ kind := .duty, who := "download store Licensees", what := "pay $10,000 and be Flat Fee Licensees", cond := ["count between 100,001 to 250,000"], amt := "$10,000", refs := [⟨UsLaw.Cfr.T37.«s390.3», "a/2", some 7⟩], quote := "$10,000 if the Licensee has a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "a/2/iv", some 11⟩, rules := [{ kind := .duty, who := "download store Licensees", what := "pay $20,000 and be Flat Fee Licensees", cond := ["count between 250,001 to 500,000"], amt := "$20,000", refs := [⟨UsLaw.Cfr.T37.«s390.3», "a/2", some 7⟩], quote := "$20,000 if the Licensee has a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "a/2/v", some 12⟩, rules := [{ kind := .duty, who := "download store Licensees", what := "pay $60,000 and be Flat Fee Licensees", cond := ["count greater than 500,000"], amt := "$60,000", refs := [⟨UsLaw.Cfr.T37.«s390.3», "a/2", some 7⟩], quote := "$60,000 if the Licensee has a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "b", some 13⟩, rules := [{ kind := .definition, who := "calculation period for annual minimum fees", what := "12-month period ending September 30th preceding assessment period", quote := "calculation period for annual minimum fees shall" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "c", some 14⟩, rules := [{ kind := .duty, who := "MLC", what := "calculate each Licensee's annual minimum fee and send invoices", refs := [⟨UsLaw.Usc.T17.«s115», "d/4", some 251⟩], quote := "MLC will calculate each Licensee's annual" },
+        { kind := .duty, who := "Licensees", what := "pay annual minimum fee invoices by specified later date", when := "by later of c/1 or c/2", refs := [⟨UsLaw.Cfr.T37.«s390.3», "c/1", some 15⟩, ⟨UsLaw.Cfr.T37.«s390.3», "c/2", some 16⟩], quote := "Licensees shall pay the annual minimum fee" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "c/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "c/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "d/1", some 18⟩, rules := [{ kind := .duty, who := "New Licensee", what := "remit lowest annual fee with notice of license or nonblanket activity", refs := [⟨UsLaw.Cfr.T37.«s390.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s390.3», "a/2", some 7⟩], quote := "New Licensee shall remit the lowest annual" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "d/2", some 19⟩, rules := [{ kind := .effect, who := "New Licensee", what := "initially be deemed a Flat Fee Licensee", quote := "New Licensee shall initially be deemed a" },
+        { kind := .duty, who := "MLC", what := "calculate New Licensee's Unique Sound Recording Count for first calculation period", refs := [⟨UsLaw.Cfr.T37.«s390.4», "b", some 3⟩], quote := "MLC shall calculate the New Licensee's" },
+        { kind := .power, who := "MLC", what := "use most recent reporting from New Licensee for calculation", cond := ["New Licensee has not provided timely reporting"], quote := "MLC may instead, in its discretion, use" },
+        { kind := .effect, who := "New Licensee", what := "be deemed an Allocated Licensee and pay quarterly assessments", cond := ["Unique Sound Recordings Count exceeds Flat Fee qualification"], refs := [⟨UsLaw.Cfr.T37.«s390.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s390.4», "", none⟩], quote := "shall be deemed an Allocated Licensee for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.3», "d/3", some 20⟩, rules := [{ kind := .effect, who := "New Licensee", what := "be subject to paragraphs (a) through (d) for following year", refs := [⟨UsLaw.Cfr.T37.«s390.3», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s390.3», "b", some 13⟩, ⟨UsLaw.Cfr.T37.«s390.3», "c", some 14⟩, ⟨UsLaw.Cfr.T37.«s390.3», "d", some 17⟩], quote := "New Licensee shall be subject to the" },
+        { kind := .effect, who := "New Licensee", what := "be treated as having Unique Sound Recordings Count of zero", cond := ["began engaging in activities after Annual Calculation Period"], quote := "treated as having a Unique Sound Recordings" },
+        { kind := .effect, who := "New Licensee deemed Allocated Licensee", what := "be subject to paragraphs (a) through (d) for subsequent years", refs := [⟨UsLaw.Cfr.T37.«s390.3», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s390.3», "b", some 13⟩, ⟨UsLaw.Cfr.T37.«s390.3», "c", some 14⟩, ⟨UsLaw.Cfr.T37.«s390.3», "d", some 17⟩], quote := "subject to the provisions of paragraphs (a)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20] }
+
+noncomputable def c_s390_4 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s390.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s390.4», "a", some 0⟩, rules := [{ kind := .effect, who := "Annual Assessment", what := "be divided into four equal Quarterly Allocations minus flat fees", quote := "Each Annual Assessment shall be divided into" },
+        { kind := .power, who := "MLC", what := "adjust Quarterly Allocations to compensate for flat fee adjustments", quote := "MLC may adjust Quarterly Allocations to compensate" },
+        { kind := .duty, who := "Licensees", what := "allocate and pay each Quarterly Allocation on calendar quarterly basis", quote := "Each Quarterly Allocation shall be allocated and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.4», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Allocated Licensee Assessment Pool", what := "be allocated pro rata based on share of Aggregate Count", quote := "Allocated Licensee Assessment Pool shall be allocated" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.4», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Threshold Licensee Assessment Pool", what := "be allocated pro rata across Threshold Licensees", quote := "Threshold Licensee Assessment Pool shall be allocated" },
+        { kind := .effect, who := "Threshold Licensee Assessment Pool", what := "be payable by all Allocated Licensees like Allocated Pool", cond := ["no Threshold Licensees exist for Quarterly Allocation"], refs := [⟨UsLaw.Cfr.T37.«s390.4», "a/1", some 1⟩], quote := "Threshold Licensee Assessment Pool shall become payable" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.4», "b", some 3⟩, rules := [{ kind := .definition, who := "calculation period for each Quarterly Allocation", what := "three-month period ending three months prior to quarter start", quote := "calculation period for each Quarterly Allocation shall" },
+        { kind := .duty, who := "MLC", what := "make calculations based on received reporting as of calculation time", quote := "MLC shall make all calculations for each" },
+        { kind := .power, who := "MLC", what := "use most recent reporting to determine Unique Sound Recordings Count", cond := ["Licensee has not provided timely reporting"], quote := "MLC may instead use, in its discretion," }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.4», "c", some 4⟩, rules := [{ kind := .duty, who := "Licensees", what := "pay invoices for Quarterly Allocation shares within 45 days", when := "no later than 45 days after receipt", quote := "Invoices from the MLC for Quarterly Allocation" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.4», "c/1/ii", some 7⟩, rules := [{ kind := .effect, who := "invoices from MLC to Licensees", what := "be deemed received on business day after electronic transmission", quote := "Invoices from the MLC to Licensees shall" },
+        { kind := .duty, who := "MLC", what := "include specified minimum information on quarterly invoices", refs := [⟨UsLaw.Cfr.T37.«s390.4», "c/2/i/A", some 10⟩, ⟨UsLaw.Cfr.T37.«s390.4», "c/2/i/B", some 11⟩, ⟨UsLaw.Cfr.T37.«s390.4», "c/2/i/C", some 12⟩, ⟨UsLaw.Cfr.T37.«s390.4», "c/2/i/D", some 13⟩, ⟨UsLaw.Cfr.T37.«s390.4», "c/2/i/E", some 14⟩], quote := "quarterly invoices issued by the MLC shall" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.4», "c/2/i/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.4», "c/2/i/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.4», "c/2/i/C", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.4», "c/2/i/D", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.4», "c/2/i/E", some 14⟩, rules := [{ kind := .duty, who := "MLC", what := "include relevant paragraphs (c)(2)(i)(A)-(F) info and explanation on adjustment invoices", quote := "Invoices issued as a result of an" },
+        { kind := .duty, who := "MLC", what := "promptly notify DLC of known Licensees with late monthly reporting", refs := [⟨UsLaw.Usc.T17.«s115», "d", some 56⟩], quote := "MLC shall promptly notify the DLC of" },
+        { kind := .power, who := "MLC", what := "recalculate allocations and adjust prior invoices with DLC written consent", when := "within twelve months after initial issuance", quote := "MLC may, in its discretion, recalculate" },
+        { kind := .effect, who := "Allocated Licensee's minimum fee", what := "offset against Quarterly Allocation shares with excess pooled and credited", quote := "Each Allocated Licensee's minimum fee will" },
+        { kind := .duty, who := "MLC", what := "report Aggregate Sound Recordings Count for quarter to DLC", when := "no later than 75 days after quarter", quote := "MLC shall report to the DLC no" },
+        { kind := .effect, who := "2023 Annual Assessment", what := "be paid in two separate processes", refs := [⟨UsLaw.Cfr.T37.«s390.4», "h/1", some 21⟩, ⟨UsLaw.Cfr.T37.«s390.4», "h/2", some 22⟩], quote := "2023 Annual Assessment shall be paid in" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.4», "h/1", some 21⟩, rules := [{ kind := .duty, who := "MLC", what := "collect $30,235,650 pursuant to standard procedures for 2023", amt := "$30,235,650", quote := "MLC will collect from Licensees the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s390.4», "h/2", some 22⟩, rules := [{ kind := .duty, who := "MLC", what := "collect $2,664,350 from Allocated Licensees through separate one-time collection", amt := "$2,664,350", refs := [⟨UsLaw.Cfr.T37.«s390.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s390.4», "a/2", some 2⟩], quote := "MLC will collect from Allocated Licensees the" },
+        { kind := .power, who := "MLC", what := "invoice for one-time collection at any time", quote := "MLC may invoice for this collection at" },
+        { kind := .duty, who := "Allocated Licensees", what := "pay one-time collection invoice no later than 45 days after receipt", when := "no later than 45 days after receipt", amt := "$2,664,350", quote := "payment to be due no later than" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 7, some 10, some 11, some 12, some 13, some 14, some 21, some 22] }
+
+noncomputable def c_s4_1 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s4.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s4.1», "", none⟩, rules := [{ kind := .purpose, who := "Office", what := "govern responsibilities under Inventors' Rights Act of 1999 to publish complaints", refs := [⟨UsLaw.Usc.T35.«s297», "", none⟩], quote := "regulations govern the Patent and Trademark" },
+        { kind := .effect, who := "Office", what := "will not conduct independent investigation of invention promoter", quote := "will not conduct any independent investigation" },
+        { kind := .effect, who := "injured party", what := "must pursue statutory civil remedies without Office involvement", refs := [⟨UsLaw.Usc.T35.«s297», "", none⟩], quote := "remedies must be pursued by the" }] }],
+    worded := [none] }
+
+noncomputable def c_s4_2 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s4.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Invention Promoter", what := "entity offering/performing promotion services and advertising through mass media", exc := ["excluded under paragraphs (a)(1) through (a)(5)"], refs := [⟨UsLaw.Cfr.T37.«s4.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s4.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s4.2», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s4.2», "a/4", some 4⟩, ⟨UsLaw.Cfr.T37.«s4.2», "a/5", some 5⟩], quote := "Invention Promoter means any person, firm" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "b", some 6⟩, rules := [{ kind := .definition, who := "Customer", what := "individual entering contract with invention promoter for invention promotion services", quote := "Customer means any individual who enters" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "c", some 7⟩, rules := [{ kind := .definition, who := "Contract for Invention Promotion Services", what := "contract whereby invention promoter undertakes invention promotion services for customer", quote := "Contract for Invention Promotion Services means" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "d", some 8⟩, rules := [{ kind := .definition, who := "Invention Promotion Services", what := "procurement or attempted procurement of entity to develop/market customer's invention", quote := "Invention Promotion Services means the procurement" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s4_3 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s4.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "submit complaint concerning invention promoter with the Office", quote := "may submit a complaint concerning an" },
+        { kind := .prohibition, who := "Office", what := "must not accept complaint requesting confidentiality", quote := "will not accept any complaint that" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b", some 1⟩, rules := [{ kind := .duty, who := "complainant", what := "clearly mark complaint and include required identifying information and signature", refs := [⟨UsLaw.Cfr.T37.«s4.3», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s4.3», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s4.3», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s4.3», "b/4", some 5⟩, ⟨UsLaw.Cfr.T37.«s4.3», "b/5", some 6⟩, ⟨UsLaw.Cfr.T37.«s4.3», "b/6", some 7⟩, ⟨UsLaw.Cfr.T37.«s4.3», "b/7", some 8⟩], quote := "must be clearly marked, or otherwise" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "c", some 9⟩, rules := [{ kind := .procedure, who := "complainant", what := "fairly summarize action, include associated persons, and address to specified destination", quote := "should fairly summarize the action of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "d", some 10⟩, rules := [{ kind := .procedure, who := "Office", what := "return incomplete complaints or destroy complaint if address not provided", refs := [⟨UsLaw.Cfr.T37.«s4.3», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s4.3», "c", some 9⟩], quote := "will be returned. If complainant's" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "e", some 11⟩, rules := [{ kind := .procedure, who := "complainant", what := "omit original documents from complaint", quote := "No originals of documents should be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "f", some 12⟩, rules := [{ kind := .right, who := "complainant or named customer", what := "withdraw complaint at any time prior to publication", quote := "can be withdrawn by the complainant" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s4_4 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s4.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s4.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Office", what := "notify invention promoter and grant 30 days to respond", cond := ["submission meets complaint requirements"], quote := "will be notified of the complaint" },
+        { kind := .duty, who := "Office", what := "make promoter response or complaint publicly available", quote := "will be made available to the" },
+        { kind := .duty, who := "Office", what := "publish replies sent after complaint is made available to public", quote := "Replies sent after the complaint is" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.4», "b", some 1⟩, rules := [{ kind := .duty, who := "invention promoter", what := "mark response clearly and include promoter details, complaint reference, and signature", refs := [⟨UsLaw.Cfr.T37.«s4.4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s4.4», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s4.4», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s4.4», "b/4", some 5⟩], quote := "response must be clearly marked, or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.4», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.4», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.4», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s4.4», "b/4", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s4_5 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s4.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s4.5», "", none⟩, rules := [{ kind := .procedure, who := "USPTO", what := "publish Notice of Complaint Received on USPTO website", cond := ["complaint returned undelivered"], refs := [⟨UsLaw.Cfr.T37.«s4.5», "", none⟩], quote := "" },
+        { kind := .procedure, who := "USPTO", what := "publish Notice of Complaint in Official Gazette or Federal Register", cond := ["complaint returned undelivered", "USPTO website unavailable"], refs := [⟨UsLaw.Cfr.T37.«s4.5», "", none⟩], quote := "" },
+        { kind := .procedure, who := "invention promoter", what := "submit reply to Notice of Complaint", when := "within 30 days from notice", refs := [⟨UsLaw.Cfr.T37.«s4.5», "", none⟩], quote := "" },
+        { kind := .effect, who := "complaint alone", what := "becomes publicly available", cond := ["USPTO does not receive reply within 30 days"], refs := [⟨UsLaw.Cfr.T37.«s4.5», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s4_6 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s4.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s4.6», "", none⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "do not treat complaints against registered attorneys and agents", exc := ["complaint demonstrates invention promotion services involved"], refs := [⟨UsLaw.Cfr.T37.«s4.6», "", none⟩], quote := "" },
+        { kind := .procedure, who := "persons with complaints", what := "contact OED and state licensing bar discipline section", refs := [⟨UsLaw.Cfr.T37.«s4.6», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_1 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s401.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s401.1», "a", some 0⟩, rules := [{ kind := .effect, who := "ownership provisions of these regulations", what := "remain applicable to inventions conceived or reduced to practice in project", quote := "ownership provisions of these regulations would remain" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "inventions made in non-government project", what := "not subject to conditions of these regulations", cond := ["project falls outside planned government activities and doesn't distract"], quote := "inventions made in performance of the non-government" },
+        { kind := .right, who := "performing organization", what := "appeal sponsoring agency challenge to invention status", refs := [⟨UsLaw.Cfr.T37.«s401.11», "d", some 7⟩], quote := "challenge is appealable as described in §" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.1», "a/2", some 2⟩, rules := [{ kind := .effect, who := "invention made outside government research activities", what := "not viewed as a subject invention", quote := "not viewed as a “subject invention” since" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.1», "b", some 3⟩, rules := [{ kind := .other, who := "/us/cfr/t37/p401", what := "implements 35 U.S.C. 202-204 and applies to specified funding agreements", exc := ["agreement made primarily for educational purposes", "directed otherwise"], refs := [⟨UsLaw.Usc.T35.«s201», "", none⟩, ⟨UsLaw.Usc.T35.«s202», "", none⟩, ⟨UsLaw.Usc.T35.«s203», "", none⟩, ⟨UsLaw.Usc.T35.«s204», "", none⟩, ⟨UsLaw.Usc.T35.«s212», "", none⟩], quote := "This part implements 35 U.S.C. 202" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.1», "c", some 4⟩, rules := [{ kind := .effect, who := "this regulation", what := "supersedes OMB Circular A-124 and takes precedence over inconsistent guidance", quote := "regulation supersedes OMB Circular A-124 and" },
+        { kind := .prohibition, who := "contractor", what := "make deviations without approval of Secretary", exc := ["requested by contractor and not inconsistent with Chapter 18"], quote := "Only deviations requested by a contractor and" },
+        { kind := .effect, who := "modifications authorized by § 401.5 or 401.3", what := "not considered deviations requiring Secretary's approval", refs := [⟨UsLaw.Cfr.T37.«s401.5», "", none⟩, ⟨UsLaw.Cfr.T37.«s401.3», "", none⟩, ⟨UsLaw.Cfr.T37.«s401.3», "a/1", some 1⟩], quote := "not considered deviations requiring the Secretary's approval." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.1», "d", some 5⟩, rules := [{ kind := .exemption, who := "/us/cfr/t37/p401", what := "arrangements using government facilities, technical assistance, or contractor employee reimbursement", refs := [⟨UsLaw.Usc.T35.«s201», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s401.2», "a", some 0⟩], quote := "This part is not intended to apply" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s401_10 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s401.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s401.10», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.10», "a/1", some 1⟩, rules := [{ kind := .effect, who := "invention right assignment", what := "make reassignment subject to funding agreement patent rights clause", cond := ["employing agency transfers right acquired from employee"], refs := [⟨UsLaw.Usc.T35.«s202», "e", some 15⟩], quote := "assignment will be made subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.10», "a/2", some 2⟩, rules := [{ kind := .permission, who := "employing agency", what := "submit initial patent application in consultation with contractor", cond := ["contractor retains right to elect title"], refs := [⟨UsLaw.Usc.T35.«s202», "a", some 0⟩], quote := "may submit an initial patent application" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.10», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.10», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "funding agency", what := "notify employing agency of invention report and title election", refs := [⟨UsLaw.Cfr.T37.«s401.10», "a/3", some 3⟩], quote := "funding agency will notify the agency" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.10», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "funding agency", what := "promptly notify employing agency if contractor does not elect", cond := ["contractor does not elect title"], when := "at least 60 days before bar", refs := [⟨UsLaw.Cfr.T37.«s401.10», "a/3/i", some 4⟩], quote := "must promptly provide notice to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.10», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "employing agency", what := "determine government interest in patenting and notify funding agency", refs := [⟨UsLaw.Cfr.T37.«s401.10», "a/3/ii", some 5⟩], quote := "must determine if there is a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.10», "a/3/iv", some 7⟩, rules := [{ kind := .duty, who := "funding agency", what := "provide administrative assistance to employing agency in acquiring rights", cond := ["employing agency determines government interest in patenting"], refs := [⟨UsLaw.Cfr.T37.«s401.10», "a/3/iii", some 6⟩], quote := "funding agency must provide administrative assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.10», "a/3/v", some 8⟩, rules := [{ kind := .right, who := "employing agency", what := "priority for patenting over funding agencies lacking Federal co-inventor", cond := ["contractor has not elected title"], refs := [⟨UsLaw.Cfr.T37.«s401.10», "a/3", some 3⟩], quote := "priority for patenting over funding agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.10», "a/3/vi", some 9⟩, rules := [{ kind := .duty, who := "funding agency and employing agency", what := "consult to ensure programmatic objectives are represented", cond := ["contractor has not elected title"], refs := [⟨UsLaw.Cfr.T37.«s401.10», "a/3", some 3⟩], quote := "shall consult in order to ensure" },
+        { kind := .permission, who := "employing agency", what := "transfer patent management responsibilities to funding agency", refs := [⟨UsLaw.Cfr.T37.«s401.10», "a/3", some 3⟩], quote := "may transfer patent management responsibilities to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.10», "a/4", some 10⟩, rules := [{ kind := .power, who := "employing agency", what := "enter into agreement with contractor to protect rights", refs := [⟨UsLaw.Usc.T35.«s202», "e", some 15⟩], quote := "may enter into an agreement with" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.10», "a/5", some 11⟩, rules := [{ kind := .right, who := "employing agency", what := "retain all ownership rights otherwise entitled to", cond := ["contractor elects to retain title"], refs := [⟨UsLaw.Cfr.T37.«s401.10», "a", some 0⟩], quote := "will retain all ownership rights to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.10», "b", some 12⟩, rules := [{ kind := .power, who := "agency", what := "add additional conditions consistent with 35 U.S.C. 201-206", refs := [⟨UsLaw.Usc.T35.«s201», "", none⟩], quote := "may add additional conditions as long" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.10», "c", some 13⟩, rules := [{ kind := .effect, who := "section", what := "does not supersede inter-institutional jointly-owned invention management agreements", refs := [⟨UsLaw.Cfr.T37.«s401.10», "", none⟩], quote := "Nothing in this section shall supersede" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s401_11 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s401.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s401.11», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "authorized agency official", what := "provide contractor written statement of basis when refusing extension", when := "at time action is taken", refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "shall provide the contractor with a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "authorized agency official", what := "provide written statement of basis when requesting conveyance of title", when := "at time action is taken", refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "shall provide the contractor with a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.11», "a/3", some 3⟩, rules := [{ kind := .duty, who := "authorized agency official", what := "provide written statement of basis when refusing waiver", when := "at time action is taken", refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "shall provide the contractor with a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.11», "a/4", some 4⟩, rules := [{ kind := .duty, who := "authorized agency official", what := "provide written statement of basis when refusing assignment approval", when := "at time action is taken", refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "shall provide the contractor with a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.11», "b", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "establish and publish appeal procedures for paragraph (a) actions", refs := [⟨UsLaw.Usc.T35.«s200», "", none⟩, ⟨UsLaw.Cfr.T37.«s401.11», "a", some 0⟩], quote := "Each agency shall establish and publish" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.11», "c", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "include due process and fact-finding comparable to § 401.6(a)(4)-(6)", cond := ["dispute over factual basis for title conveyance"], refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/4", some 4⟩, ⟨UsLaw.Cfr.T37.«s401.11», "b", some 5⟩], quote := "Appeals procedures established under paragraph (b)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.11», "d", some 7⟩, rules := [{ kind := .effect, who := "Contract Disputes Act procedures", what := "satisfy paragraphs (b) and (c) requirements", cond := ["action subject to appeal under Contract Disputes Act"], refs := [⟨UsLaw.Cfr.T37.«s401.11», "b", some 5⟩, ⟨UsLaw.Cfr.T37.«s401.11», "c", some 6⟩], quote := "procedures under the Act will satisfy" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s401_12 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s401.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s401.12», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "include background patent licensing provision in small entity funding agreement", exc := ["agency head approves and signs written justification"], refs := [⟨UsLaw.Cfr.T37.«s401.12», "a", some 0⟩], quote := "will not contain a provision allowing" },
+        { kind := .duty, who := "Federal agency", what := "state whether licensing required for subject invention or work object", refs := [⟨UsLaw.Cfr.T37.«s401.12», "a", some 0⟩], quote := "provision will clearly state whether the" },
+        { kind := .prohibition, who := "agency head", what := "delegate authority to approve provisions or sign justification", refs := [⟨UsLaw.Cfr.T37.«s401.12», "a", some 0⟩], quote := "agency head may not delegate the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.12», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "require third-party licensing under background provision", exc := ["agency head determines necessity on record after hearing"], refs := [⟨UsLaw.Cfr.T37.«s401.12», "a", some 0⟩], quote := "will not require the licensing of" },
+        { kind := .duty, who := "Federal agency", what := "give contractor prompt notification of determination by mail", refs := [⟨UsLaw.Cfr.T37.«s401.12», "b", some 1⟩], quote := "contractor shall be given prompt notification" },
+        { kind := .procedure, who := "person", what := "commence judicial review within 60 days after determination notification", when := "within sixty days after notification", refs := [⟨UsLaw.Cfr.T37.«s401.12», "b", some 1⟩], quote := "Any action commenced for judicial review" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s401_13 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s401.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s401.13», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.13», "a", some 0⟩, rules := [{ kind := .prohibition, who := "agency", what := "disclose subject invention information under FOIA during patent filing window", exc := ["information previously published"], refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "Agencies shall not disclose to third" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.13», "b", some 1⟩, rules := [{ kind := .prohibition, who := "agency", what := "disclose contractor patent application documents filed with patent offices", exc := ["published by patent office"], refs := [⟨UsLaw.Cfr.T37.«s401.13», "b", some 1⟩], quote := "Agencies shall not disclose or release" },
+        { kind := .exemption, who := "other government agencies", what := "disclose application documents under obligation to maintain confidence", refs := [⟨UsLaw.Cfr.T37.«s401.13», "b", some 1⟩], quote := "prohibition does not extend to disclosure" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.13», "c", some 2⟩, rules := [{ kind := .prohibition, who := "agency", what := "include contractor § 401.14(c) submissions in publications upon contractor notification", cond := ["contractor notifies report contains invention or bar risk"], quote := "agencies shall not include copies of" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s401_14 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s401.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s401.14», "", none⟩, rules := [{ kind := .procedure, who := "funding agency", what := "standard patent rights clause must be used", refs := [⟨UsLaw.Cfr.T37.«s401.3», "a", some 0⟩], quote := "standard patent rights clause to be used" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_16 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s401.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s401.16», "", none⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "report annually to Secretary data on reported subject inventions", when := "annually", quote := "Federal agencies will report annually to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.16», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.16», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.16», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.16», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.16», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.16», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.16», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.16», "h", some 7⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "deliver annual report to Secretary no later than October 31", when := "no later than last day of October", quote := "received by the Secretary no later" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s401_17 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s401.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s401.17», "", none⟩, rules := [{ kind := .procedure, who := "submitter", what := "direct all submissions or inquiries to Chief Counsel for NIST", quote := "All submissions or inquiries should be" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_18 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s401.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s401.18», "", none⟩, rules := [{ kind := .effect, who := "provisions of part", what := "remain in effect if any provision is stayed or invalid", quote := "provisions of this part are separate" }] }],
+    worded := [none] }
+
+noncomputable def c_s401_2 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s401.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "a", some 0⟩, rules := [{ kind := .definition, who := "funding agreement", what := "contract, grant, cooperative agreement, assignment, substitution, or subcontract for federal work", refs := [⟨UsLaw.Usc.T35.«s201», "", none⟩], quote := "term funding agreement means any contract, grant," }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "b", some 1⟩, rules := [{ kind := .definition, who := "contractor", what := "person, small business, nonprofit, or business firm party to funding agreement", quote := "term contractor means any person, small business" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "c", some 2⟩, rules := [{ kind := .definition, who := "invention", what := "invention or discovery patentable under Title 35 or protectable plant variety", refs := [⟨UsLaw.Usc.T7.«s2321», "", none⟩], quote := "term invention means any invention or discovery" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "d", some 3⟩, rules := [{ kind := .definition, who := "subject invention", what := "contractor invention conceived or first reduced to practice under funding agreement", quote := "term subject invention means any invention of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "e", some 4⟩, rules := [{ kind := .definition, who := "practical application", what := "manufacture, practice, or operate under conditions establishing public utilization and benefit", quote := "term practical application means to manufacture in" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "f", some 5⟩, rules := [{ kind := .definition, who := "made", what := "conception or first actual reduction to practice of invention", quote := "term made when used in relation to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "g", some 6⟩, rules := [{ kind := .definition, who := "small business firm", what := "small business concern defined under 15 U.S.C. 632 using 13 CFR 121.5", refs := [⟨UsLaw.Usc.T15.«s632», "", none⟩], quote := "term small business firm means a small" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "h", some 7⟩, rules := [{ kind := .definition, who := "nonprofit organization", what := "higher education institution, 26 U.S.C. 501(c)(3) entity, or state-qualified nonprofit", refs := [⟨UsLaw.Usc.T26.«s501», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "term nonprofit organization means universities and other" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "i", some 8⟩, rules := [{ kind := .definition, who := "Chapter 18", what := "Chapter 18 of Title 35 of the United States Code", quote := "term Chapter 18 means Chapter 18" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "j", some 9⟩, rules := [{ kind := .definition, who := "Secretary", what := "Director of the National Institute of Standards and Technology", quote := "term Secretary means the Director of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "k", some 10⟩, rules := [{ kind := .definition, who := "electronically filed", what := "submission of information transmitted by an electronic system", quote := "term electronically filed means any submission of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "l", some 11⟩, rules := [{ kind := .definition, who := "electronic system", what := "software-based system approved by agency for transmission of information", quote := "term electronic system means a software-based system" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "m", some 12⟩, rules := [{ kind := .definition, who := "patent application", what := "US provisional, US nonprovisional, foreign/international application, or Plant Variety Protection application", refs := [⟨UsLaw.Cfr.T37.«s1.9», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s1.9», "a/3", some 3⟩, ⟨UsLaw.Usc.T35.«s111», "a", some 0⟩, ⟨UsLaw.Usc.T35.«s111», "b", some 8⟩], quote := "patent application or “application for patent” may" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "m/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "m/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "m/3", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "m/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "n", some 17⟩, rules := [{ kind := .definition, who := "initial patent application", what := "first US provisional, nonprovisional, PCT, or Plant Variety Protection application", refs := [⟨UsLaw.Cfr.T37.«s1.9», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s1.9», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s1.9», "b", some 4⟩, ⟨UsLaw.Usc.T35.«s111», "a", some 0⟩, ⟨UsLaw.Usc.T35.«s111», "b", some 8⟩], quote := "term initial patent application means, as to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "n/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "n/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "n/3", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "n/4", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.2», "o", some 22⟩, rules := [{ kind := .definition, who := "statutory period", what := "one-year period before effective filing date with prior art exceptions", refs := [⟨UsLaw.Usc.T35.«s102», "b", some 3⟩], quote := "term statutory period means the one-year period" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s401_3 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s401.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "include clause in § 401.14 with authorized modifications", exc := ["subject to 35 U.S.C. 212"], refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩, ⟨UsLaw.Usc.T35.«s212», "", none⟩], quote := "shall contain the clause found in § 401.14" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "a/1", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "include alternative provisions in funding agreement", cond := ["contractor not located or controlled by foreign government"], quote := "funding agreement may contain alternative provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "a/2", some 2⟩, rules := [{ kind := .permission, who := "agency", what := "include alternative provisions in funding agreement", cond := ["exceptional circumstances promote chapter 18 policies"], quote := "In exceptional circumstances when it is determined" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "a/3", some 3⟩, rules := [{ kind := .permission, who := "agency", what := "include alternative provisions in funding agreement", cond := ["restriction protects intelligence activities security"], quote := "restriction or elimination of the right" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "a/4", some 4⟩, rules := [{ kind := .permission, who := "agency", what := "include alternative provisions in funding agreement", cond := ["operating DOE naval nuclear propulsion or weapons facility"], quote := "funding agreement includes the operation of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "a/5", some 5⟩, rules := [{ kind := .permission, who := "agency", what := "include alternative provisions in funding agreement", cond := ["contract requires work under CRADA pursuant to 15 USC 3710a"], refs := [⟨UsLaw.Usc.T15.«s3710a», "", none⟩], quote := "If any part of the contract may require" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "a/6", some 6⟩, rules := [{ kind := .permission, who := "agency", what := "include alternative provisions in funding agreement", cond := ["contract provides services and contractor non-nonprofit"], refs := [⟨UsLaw.Usc.T35.«s200», "", none⟩], quote := "If the contract provides for services and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "b", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "use § 401.14 clause with only necessary modifications", cond := ["exercising exceptions under (a)(2), (3), (5), or (6)"], exc := ["contracts supporting DOE naval nuclear propulsion program"], refs := [⟨UsLaw.Cfr.T37.«s401.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s401.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s401.3», "a/5", some 5⟩, ⟨UsLaw.Cfr.T37.«s401.3», "a/6", some 6⟩, ⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "it shall use the standard clause at § 401.14" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "c", some 8⟩, rules := [{ kind := .duty, who := "Department of Energy", what := "use standard clause with specified modifications or substitute", cond := ["using alternative provisions under paragraph (a)(4)"], refs := [⟨UsLaw.Cfr.T37.«s401.3», "a/4", some 4⟩, ⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "standard clause at § 401.14 shall be used" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "c/1", some 9⟩, rules := [{ kind := .procedure, who := "Department of Energy", what := "change clause title to Patent Rights to Nonprofit DOE Facility Operators", refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "title of the clause shall be changed" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "c/2", some 10⟩, rules := [{ kind := .procedure, who := "Department of Energy", what := "add paragraphs (c)(1)(A), (B), and (C) to clause", refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s401.15», "", none⟩], quote := "Add an “(A)” after “(1)”" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "c/3", some 11⟩, rules := [{ kind := .duty, who := "Department of Energy", what := "modify paragraph (k)(3) of clause as prescribed at § 401.5(f)", refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s401.5», "f", some 7⟩], quote := "will be modified as prescribed at § 401.5(f)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "d", some 12⟩, rules := [{ kind := .permission, who := "agency", what := "apply exceptions to individual task orders and negotiate modified provisions", refs := [⟨UsLaw.Cfr.T37.«s401.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s401.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s401.3», "c", some 8⟩, ⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "agency may apply the exceptions at paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "e", some 13⟩, rules := [{ kind := .duty, who := "agency", what := "prepare written determination, facts, analysis, and provide copies with notification", refs := [⟨UsLaw.Cfr.T37.«s401.3», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s401.3», "a/2", some 2⟩, ⟨UsLaw.Usc.T35.«s200», "", none⟩, ⟨UsLaw.Cfr.T37.«s401.4», "", none⟩], quote := "agency shall prepare a written determination" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "f", some 14⟩, rules := [{ kind := .duty, who := "agency", what := "provide copies of determination, facts, and analysis to Secretary", exc := ["determinations under paragraph (a)(3)"], when := "within 30 days after funding agreement award", refs := [⟨UsLaw.Cfr.T37.«s401.3», "a/3", some 3⟩], quote := "agency shall also provide copies of each" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "g", some 15⟩, rules := [{ kind := .power, who := "agency", what := "require prospective contractor to certify or furnish evidence of status", quote := "prospective contractor may be required by an agency" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.3», "h", some 16⟩, rules := [{ kind := .duty, who := "agency", what := "replace paragraph (b) of § 401.14 clause with specified text", cond := ["exercising exception under paragraph (a)(5)"], refs := [⟨UsLaw.Cfr.T37.«s401.3», "a/5", some 5⟩, ⟨UsLaw.Cfr.T37.«s401.14», "", none⟩, ⟨UsLaw.Usc.T15.«s3710a», "", none⟩, ⟨UsLaw.Usc.T35.«s203», "", none⟩], quote := "replace paragraph (b) of the basic clause" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s401_4 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s401.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s401.4», "a", some 0⟩, rules := [{ kind := .right, who := "contractor", what := "administrative review of determination to use exceptions under § 401.3(a)", refs := [⟨UsLaw.Usc.T35.«s202», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s401.3», "a", some 0⟩], quote := "contractor has the right to an administrative review" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.4», "b/1", some 2⟩, rules := [{ kind := .permission, who := "contractor", what := "appeal determination by providing written notice to agency", when := "within 30 working days from receipt", quote := "contractor may appeal a determination by providing" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.4», "b/2", some 3⟩, rules := [{ kind := .duty, who := "agency head", what := "decide appeal and undertake or refer matter for fact-finding", quote := "appeal shall be decided by the head" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.4», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "agency", what := "conduct fact-finding under established informal procedures consistent with fairness", quote := "Fact-finding shall be conducted in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.4», "b/4", some 5⟩, rules := [{ kind := .duty, who := "official conducting fact-finding", what := "prepare written findings and transmit them with recommended decision", quote := "official conducting the fact-finding shall prepare" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.4», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "agency", what := "complete fact-finding", when := "within 45 working days from notice", quote := "Fact-finding should be completed within 45" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.4», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "agency head", what := "decide appeal in writing within specified deadlines", when := "within 30 or 45 working days", refs := [⟨UsLaw.Usc.T28.«s1491», "", none⟩], quote := "decision of the agency or designee shall be made" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s401_5 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s401.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s401.5», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "complete blank in (g)(2) or delete (g)(3) for grants", refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "Agencies should complete the blank in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.5», "b", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "complete paragraph (l) designating central contact and include additional info", refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "Agencies should complete paragraph (l) of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.5», "c", some 2⟩, rules := [{ kind := .permission, who := "agency", what := "replace italicized words and phrases with appropriate terms", refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "Agencies may replace the italicized words" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.5», "d/1", some 4⟩, rules := [{ kind := .permission, who := "agency", what := "add sentence to paragraph (b) regarding foreign sublicensing rights", refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "sentence may be added at the end" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.5», "d/2", some 5⟩, rules := [{ kind := .permission, who := "agency", what := "complete blank, use similar language, or modify added language", refs := [⟨UsLaw.Cfr.T37.«s401.5», "d/1", some 4⟩], quote := "blank in the added text in paragraph (d)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.5», "e", some 6⟩, rules := [{ kind := .permission, who := "agency", what := "add language reserving right to unilaterally amend for foreign agreements", cond := ["funding agreement involves performance over extended period"], quote := "following language may also be added" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.5», "f", some 7⟩, rules := [{ kind := .effect, who := "contractor", what := "substitute text in paragraph (k)(3) governing disposition of royalties", cond := ["contract is nonprofit operating GOCO facility"], refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "following will be substituted for the text" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.5», "g", some 8⟩, rules := [{ kind := .permission, who := "agency", what := "add paragraph (f)(5) requiring active invention identification procedures", cond := ["contract is for operating government-owned facility"], refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "agencies may add paragraph (f)(5) to" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s401_6 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s401.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s401.6», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "notify contractor in writing and request informal consultation", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a", some 0⟩], quote := "shall notify the contractor in writing" },
+        { kind := .permission, who := "agency", what := "consider possible alternatives other than exercising march-in rights", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a", some 0⟩], quote := "may also consider possible alternatives" },
+        { kind := .permission, who := "agency", what := "proceed with march-in procedures", cond := ["no contractor response within 30 days"], refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/2", some 2⟩], quote := "may, at its discretion, proceed" },
+        { kind := .duty, who := "agency", what := "notify contractor of initiation or non-pursuit", cond := ["informal consultation occurs"], when := "within 120 days after consultation", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/2", some 2⟩], quote := "shall, within 120 days after" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.6», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "agency", what := "initiate march-in proceeding by written notice", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a", some 0⟩], quote := "shall be initiated by the issuance" },
+        { kind := .duty, who := "agency", what := "include reasons, fields of use, and rights advice", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/2", some 2⟩], quote := "notice shall state the reasons" },
+        { kind := .power, who := "agency head or designee", what := "determine whether to exercise march-in rights", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a", some 0⟩], quote := "determination to exercise march-in rights shall" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.6», "a/3", some 3⟩, rules := [{ kind := .right, who := "contractor", what := "submit information or argument opposing proposed march-in", when := "within 30 days after notice", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/2", some 2⟩], quote := "may submit in person, in writing" },
+        { kind := .duty, who := "agency head or designee", what := "undertake or refer matter for fact-finding", cond := ["genuine dispute over material facts raised"], refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/4", some 4⟩], quote := "shall undertake or refer the matter" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.6», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "agency", what := "conduct fact-finding under informal fair agency procedures", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/3", some 3⟩], quote := "Fact-finding shall be conducted in accordance" },
+        { kind := .duty, who := "agency", what := "make transcribed record available at cost upon request", exc := ["waived by mutual agreement"], refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/4", some 4⟩], quote := "transcribed record shall be made and" },
+        { kind := .duty, who := "agency", what := "close utilization portions of proceeding to public", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/4", some 4⟩], quote := "shall be closed to the public" },
+        { kind := .prohibition, who := "agency", what := "disclose utilization information outside government", exc := ["authorized by contractor or required law"], refs := [⟨UsLaw.Usc.T35.«s202», "c/5", some 10⟩], quote := "agencies shall not disclose any such" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.6», "a/5", some 5⟩, rules := [{ kind := .duty, who := "fact-finding official", what := "prepare written findings and transmit with recommendation promptly", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/4", some 4⟩], quote := "shall prepare or adopt written findings" },
+        { kind := .duty, who := "agency", what := "send copy of findings by registered or certified mail", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/5", some 5⟩], quote := "copy of the findings of fact" },
+        { kind := .right, who := "contractor and agency representatives", what := "submit written arguments within 30 days", when := "within 30 days", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/5", some 5⟩], quote := "will be given 30 days to" },
+        { kind := .duty, who := "agency head or designee", what := "hold oral arguments upon contractor request", cond := ["requested by contractor"], refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/5", some 5⟩], quote := "oral arguments will be held before" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.6», "a/6", some 6⟩, rules := [{ kind := .duty, who := "agency head or designee", what := "base determination on facts, arguments, and record", refs := [⟨UsLaw.Usc.T35.«s200», "", none⟩, ⟨UsLaw.Cfr.T37.«s401.6», "a/5", some 5⟩], quote := "shall base his or her determination" },
+        { kind := .power, who := "agency head or designee", what := "reject only clearly erroneous facts with explicit reasons", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/5", some 5⟩], quote := "may reject only those facts that" },
+        { kind := .duty, who := "agency head or designee", what := "send written determination notice by certified or registered mail", when := "within 90 days after fact-finding/arguments", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/6", some 6⟩], quote := "Written notice of the determination whether" },
+        { kind := .effect, who := "march-in proceeding", what := "terminate proceeding and bar march-in if notice late", when := "after 90-day deadline expires", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a/6", some 6⟩], quote := "will be deemed to have been" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.6», "a/7", some 7⟩, rules := [{ kind := .permission, who := "agency", what := "terminate march-in proceeding at any time", refs := [⟨UsLaw.Cfr.T37.«s401.6», "a", some 0⟩], quote := "may, at any time, terminate a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.6», "b", some 8⟩, rules := [{ kind := .effect, who := "inventor", what := "include inventor receiving title within definition of contractor", refs := [⟨UsLaw.Usc.T35.«s202», "d", some 14⟩, ⟨UsLaw.Cfr.T37.«s401.6», "", none⟩], quote := "term “contractor” as used in this" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.6», "c", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "hold unfavorable determination in abeyance pending appeal exhaustion", refs := [⟨UsLaw.Usc.T35.«s203», "b", some 5⟩, ⟨UsLaw.Cfr.T37.«s401.6», "a/6", some 6⟩], quote := "shall be held in abeyance pending" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.6», "d", some 10⟩, rules := [{ kind := .definition, who := "exclusive licensee", what := "includes a partially exclusive licensee", refs := [⟨UsLaw.Cfr.T37.«s401.6», "", none⟩], quote := "term exclusive licensee includes a partially" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.6», "e", some 11⟩, rules := [{ kind := .power, who := "agency", what := "issue supplemental procedures not inconsistent with this part", refs := [⟨UsLaw.Cfr.T37.«s401.6», "", none⟩], quote := "authorized to issue supplemental procedures not" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s401_9 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s401.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s401.9», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "allow contractor to request greater rights in invention", cond := ["funding agreement contains alternate provisions under §401.3(a)(2)"], refs := [⟨UsLaw.Cfr.T37.«s401.3», "a/2", some 2⟩], quote := "Agencies shall allow a contractor to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "consider validity of original exception under § 401.3(a)", refs := [⟨UsLaw.Cfr.T37.«s401.3», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s401.9», "a", some 0⟩], quote := "agency shall consider if the circumstances" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.9», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "provide contractor opportunity to submit practical application plans", refs := [⟨UsLaw.Usc.T35.«s200», "", none⟩, ⟨UsLaw.Cfr.T37.«s401.9», "a", some 0⟩], quote := "shall provide the contractor the opportunity" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.9», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "assess whether government ownership better promotes 35 USC 200", refs := [⟨UsLaw.Usc.T35.«s200», "", none⟩, ⟨UsLaw.Cfr.T37.«s401.9», "a/1/i", some 2⟩], quote := "shall assess whether government ownership of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.9», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "consider applying standard clause with additional conditions or licenses", refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s401.9», "a", some 0⟩], quote := "shall consider whether to allow the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.9», "a/2", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "reply with determination within 90 days of request", when := "within 90 days after receiving request", refs := [⟨UsLaw.Cfr.T37.«s401.9», "a", some 0⟩], quote := "shall reply to the contractor with" },
+        { kind := .permission, who := "agency", what := "file patent application or authorize contractor filing", cond := ["patenting bar is sooner than 90 days"], refs := [⟨UsLaw.Cfr.T37.«s401.9», "a/2", some 5⟩], quote := "may either file a patent application" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.9», "a/3", some 6⟩, rules := [{ kind := .power, who := "Department of Energy", what := "process deferred determinations under waiver regulations or this section", refs := [⟨UsLaw.Cfr.T37.«s401.9», "", none⟩], quote := "authorized to process deferred determinations either" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s401.9», "b", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "obtain funding agency approval before assigning rights to employee/inventor", refs := [⟨UsLaw.Usc.T35.«s202», "d", some 14⟩], quote := "required to obtain approval from a" },
+        { kind := .duty, who := "agency and contractor", what := "ensure employee/inventor compliance with specified clause conditions", cond := ["employee/inventor retains invention rights"], refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "either the Agency or the contractor" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s404_1 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s404.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s404.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "federally owned invention", what := "licensed pursuant to prescribed terms, conditions, and procedures", exc := ["custody of Tennessee Valley Authority"], quote := "This part prescribes the terms" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.1», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "license", what := "not affected by part", cond := ["in effect prior to April 7, 2006"], quote := "Were in effect prior to April" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.1», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "license", what := "not affected by part", cond := ["exists at acquisition of title"], quote := "May exist at the time of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.1», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "license", what := "not affected by part", cond := ["result of exchange in dispute settlement"], quote := "Are the result of an authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.1», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "license", what := "not affected by part", cond := ["authorized by law or treaty"], refs := [⟨UsLaw.Usc.T35.«s202», "e", some 15⟩, ⟨UsLaw.Usc.T35.«s207», "a/3", some 3⟩, ⟨UsLaw.Usc.T15.«s3710a», "", none⟩], quote := "Are otherwise authorized by law" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.1», "b", some 5⟩, rules := [{ kind := .effect, who := "royalties collected pursuant to part", what := "not intended as alternative to appropriated funding", refs := [⟨UsLaw.Usc.T15.«s3710c», "a/1/B", some 6⟩], quote := "Royalties collected pursuant to this part" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s404_10 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s404.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s404.10», "", none⟩, rules := [{ kind := .duty, who := "Federal agency", what := "furnish licensee 30 days written notice before modification or termination", exc := ["modification or termination is by mutual agreement"], quote := "Before modifying or terminating a license" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_11 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s404.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s404.11», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.11», "a/1", some 1⟩, rules := [{ kind := .right, who := "person whose license application was denied", what := "appeal decision to agency head or designee", quote := "person whose application for a license" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.11», "a/2", some 2⟩, rules := [{ kind := .right, who := "licensee", what := "appeal license modification or termination to agency head", quote := "licensee whose license has been modified" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.11», "a/3", some 3⟩, rules := [{ kind := .right, who := "person filing timely written objection", what := "appeal decision if demonstrating potential damage", quote := "person who timely filed a written" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.11», "b", some 4⟩, rules := [{ kind := .duty, who := "Federal agency", what := "establish procedures for considering appeals", refs := [⟨UsLaw.Cfr.T37.«s404.11», "a", some 0⟩], quote := "Federal agency shall establish appropriate procedures" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s404_12 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s404.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s404.12», "", none⟩, rules := [{ kind := .power, who := "Federal agency", what := "protect and administer rights to Government owned inventions", quote := "Federal agency may take any suitable" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_13 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s404.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s404.13», "", none⟩, rules := [{ kind := .power, who := "Federal agency", what := "transfer custody and administration of invention to another agency", quote := "transfer custody and administration, in whole" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_14 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s404.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s404.14», "", none⟩, rules := [{ kind := .duty, who := "Federal agency", what := "treat submitted plan and report as confidential and privileged", refs := [⟨UsLaw.Usc.T35.«s209», "f", some 19⟩, ⟨UsLaw.Usc.T35.«s209», "d/2", some 12⟩, ⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "shall be treated as commercial or" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_15 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s404.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s404.15», "", none⟩, rules := [{ kind := .effect, who := "provisions of part 404", what := "severable if any provision stayed or invalidated", quote := "provisions of this part are separate" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_2 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s404.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s404.2», "", none⟩, rules := [{ kind := .purpose, who := "this subpart", what := "promote federally funded R&D through patenting and licensing", quote := "policy and objective of this subpart" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_3 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s404.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s404.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Government owned invention", what := "invention or discovery patentable under Title 35 or foreign law", refs := [⟨UsLaw.Usc.T7.«s2321», "", none⟩], quote := "Government owned invention means an invention" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Federal agency", what := "executive or military department, Government corporation, or independent establishment", exc := ["Tennessee Valley Authority"], quote := "Federal agency means an executive department" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.3», "c", some 2⟩, rules := [{ kind := .definition, who := "Small business firm", what := "small business concern defined in 15 U.S.C. 632 and SBA regulations", refs := [⟨UsLaw.Usc.T15.«s632», "", none⟩], quote := "Small business firm means a small" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.3», "d", some 3⟩, rules := [{ kind := .definition, who := "Practical application", what := "manufacture, practice, or operate under conditions establishing public utilization", quote := "Practical application means to manufacture in" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.3», "e", some 4⟩, rules := [{ kind := .definition, who := "United States", what := "United States of America, territories, possessions, DC, and Puerto Rico", quote := "United States means the United States" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s404_4 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s404.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s404.4», "", none⟩, rules := [{ kind := .duty, who := "Federal agency", what := "make federally owned inventions available and notify public", quote := "Federally owned inventions shall be made" },
+        { kind := .power, who := "Federal agency", what := "grant nonexclusive, co-exclusive, partially exclusive, or exclusive licenses", quote := "grant nonexclusive, co-exclusive, partially exclusive" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_5 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s404.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Federal agency", what := "grant license", cond := ["applicant supplied satisfactory development or marketing plan"], quote := "license may be granted only if" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Federal agency", what := "grant U.S. license only to licensee agreeing to substantial domestic manufacture", exc := ["condition waived or modified under specified circumstances"], scope := "United States", quote := "normally be granted only to a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b", some 3⟩, rules := [{ kind := .duty, who := "Federal agency", what := "include terms protecting Federal Government and public interests", quote := "Licenses shall contain such terms and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Federal agency", what := "specify duration of license in license agreement", quote := "duration of the license shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/2", some 5⟩, rules := [{ kind := .permission, who := "Federal agency", what := "grant licensee right of enforcement without joining Federal agency", quote := "may grant the licensee the right" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "licensee", what := "assign license without approval of Federal agency", exc := ["successor of business part pertaining to invention"], quote := "nonassignable without approval of the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/4", some 7⟩, rules := [{ kind := .permission, who := "Federal agency", what := "provide licensee right to grant sublicenses subject to approval", quote := "right to grant sublicenses under the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/5", some 8⟩, rules := [{ kind := .duty, who := "licensee", what := "carry out development plan and bring invention to practical application", quote := "carry out the plan for development" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/6", some 9⟩, rules := [{ kind := .duty, who := "licensee", what := "report periodically on utilization or efforts at obtaining utilization", quote := "report periodically on the utilization or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/7", some 10⟩, rules := [{ kind := .duty, who := "Federal agency", what := "recite domestic manufacture agreement in license", refs := [⟨UsLaw.Cfr.T37.«s404.5», "a/2", some 2⟩], quote := "license shall recite such an agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/8", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/8/i", some 12⟩, rules := [{ kind := .power, who := "Federal agency", what := "terminate license if licensee fails to execute practical application commitment", refs := [⟨UsLaw.Cfr.T37.«s404.5», "b/8", some 11⟩], quote := "The licensee is not executing its" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/8/ii", some 13⟩, rules := [{ kind := .power, who := "Federal agency", what := "terminate license if necessary to meet public use requirements", refs := [⟨UsLaw.Cfr.T37.«s404.5», "b/8", some 11⟩], quote := "Termination is necessary to meet requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/8/iii", some 14⟩, rules := [{ kind := .power, who := "Federal agency", what := "terminate license if licensee willfully made false statement or omission", refs := [⟨UsLaw.Cfr.T37.«s404.5», "b/8", some 11⟩], quote := "willfully made a false statement of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/8/iv", some 15⟩, rules := [{ kind := .power, who := "Federal agency", what := "terminate license if licensee commits substantial breach of provision", refs := [⟨UsLaw.Usc.T35.«s209», "b", some 8⟩, ⟨UsLaw.Cfr.T37.«s404.5», "b/8", some 11⟩], quote := "commits a substantial breach of a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/8/v", some 16⟩, rules := [{ kind := .power, who := "Federal agency", what := "terminate license if licensee violated Federal antitrust laws", refs := [⟨UsLaw.Cfr.T37.«s404.5», "b/8", some 11⟩], quote := "found by a court of competent" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/9", some 17⟩, rules := [{ kind := .permission, who := "Federal agency", what := "modify or terminate license upon mutual agreement with licensee", quote := "modified or terminated, consistent with this" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/10", some 18⟩, rules := [{ kind := .permission, who := "Federal agency", what := "modify or terminate license upon mutual agreement with licensee", quote := "modified or terminated, consistent with this" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.5», "b/11", some 19⟩, rules := [{ kind := .effect, who := "license", what := "not confer antitrust immunity or patent misuse defense", quote := "Nothing relating to the grant of" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s404_6 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s404.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s404.6», "", none⟩, rules := [{ kind := .permission, who := "Federal agency", what := "grant nonexclusive licenses without public notice of prospective license", quote := "Nonexclusive licenses may be granted under" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_7 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s404.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s404.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.7», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Federal agency", what := "grant exclusive, co-exclusive, or partially exclusive license", cond := ["notice published and responses reviewed"], refs := [⟨UsLaw.Usc.T35.«s209», "e", some 18⟩], quote := "Notice of a prospective license identifying" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.7», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.7», "a/2/i", some 3⟩, rules := [{ kind := .permission, who := "Federal agency", what := "grant exclusive, co-exclusive, or partially exclusive license", cond := ["agency determines public will be served"], refs := [⟨UsLaw.Cfr.T37.«s404.7», "a/2", some 2⟩, ⟨UsLaw.Usc.T35.«s209», "e", some 18⟩], quote := "public will be served by the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.7», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "Federal agency", what := "grant exclusive, co-exclusive, or partially exclusive license", cond := ["scope of exclusivity not greater than reasonably necessary"], refs := [⟨UsLaw.Cfr.T37.«s404.7», "a/2", some 2⟩], quote := "proposed scope of exclusivity is not" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.7», "a/2/iii", some 5⟩, rules := [{ kind := .permission, who := "Federal agency", what := "grant exclusive, co-exclusive, or partially exclusive license", cond := ["exclusivity is reasonable and necessary incentive"], refs := [⟨UsLaw.Cfr.T37.«s404.7», "a/2", some 2⟩], quote := "Exclusive, co-exclusive or partially exclusive licensing" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.7», "a/3", some 6⟩, rules := [{ kind := .permission, who := "Federal agency", what := "grant exclusive, co-exclusive, or partially exclusive license", cond := ["grant will not substantially lessen competition"], quote := "will not tend to substantially lessen" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.7», "a/4", some 7⟩, rules := [{ kind := .permission, who := "Federal agency", what := "grant exclusive, co-exclusive, or partially exclusive license", cond := ["agency gave first preference to qualifying small businesses"], quote := "given first preference to any small" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.7», "a/5", some 8⟩, rules := [{ kind := .permission, who := "Federal agency", what := "grant exclusive, co-exclusive, or partially exclusive license", cond := ["U.S. interests in foreign commerce will be enhanced"], quote := "interests of the Federal Government or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.7», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.7», "b/1", some 10⟩, rules := [{ kind := .right, who := "Federal Government", what := "practice or have practiced invention royalty-free", quote := "irrevocable, royalty-free right of the Government" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.7», "b/2", some 11⟩, rules := [{ kind := .right, who := "Federal agency", what := "require licensee to grant sublicenses to fulfill health needs", quote := "require the licensee to grant sublicenses" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.7», "b/3", some 12⟩, rules := [{ kind := .effect, who := "exclusive, co-exclusive, or partially exclusive license", what := "subject to licenses in force at time of grant", quote := "subject to any licenses in force" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.7», "b/4", some 13⟩, rules := [{ kind := .permission, who := "Federal agency", what := "grant licensee right to take actions protecting licensed property", quote := "right to take any suitable and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.7», "c", some 14⟩, rules := [{ kind := .duty, who := "Federal agency", what := "maintain record of determinations to grant exclusive licenses", quote := "Federal agencies shall maintain a record" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s404_8 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s404.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit license application to Federal agency having custody", quote := "An application for a license should" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "include identification of invention in license application", refs := [⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩], quote := "Identification of the invention for which" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "include identification of license type in application", refs := [⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩], quote := "Identification of the type of license" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "include applicant name, address, and citizenship in application", refs := [⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩], quote := "Name and address of the person" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "include representative contact information in license application", refs := [⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩], quote := "Name, address, and telephone number" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "include nature of business and employee count in application", refs := [⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩], quote := "Nature and type of applicant's business" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a/6", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "include source of availability information in license application", refs := [⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩], quote := "Source of information concerning the availability" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a/7", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "include small business firm statement in application", refs := [⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩], quote := "statement indicating whether the applicant is" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a/8/i", some 9⟩, rules := [{ kind := .procedure, who := "applicant", what := "include investment statement in development or marketing plan", refs := [⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s404.8», "a/8", some 8⟩], quote := "statement of the time, nature and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a/8/ii", some 10⟩, rules := [{ kind := .procedure, who := "applicant", what := "include capability statement in development or marketing plan", refs := [⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s404.8», "a/8", some 8⟩], quote := "statement as to applicant's capability" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a/8/iii", some 11⟩, rules := [{ kind := .procedure, who := "applicant", what := "include intended fields of use statement in plan", refs := [⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s404.8», "a/8", some 8⟩], quote := "statement of the fields of use" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a/8/iv", some 12⟩, rules := [{ kind := .procedure, who := "applicant", what := "include geographic areas statement in development or marketing plan", refs := [⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s404.8», "a/8", some 8⟩], quote := "statement of the geographic areas" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a/9", some 13⟩, rules := [{ kind := .procedure, who := "applicant", what := "identify previously granted licenses under federally owned inventions", refs := [⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩], quote := "Identification of licenses previously granted to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a/10", some 14⟩, rules := [{ kind := .procedure, who := "applicant", what := "state extent invention is commercially practiced or available", refs := [⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩], quote := "statement containing applicant's best knowledge" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "a/11", some 15⟩, rules := [{ kind := .procedure, who := "applicant", what := "include any other supporting information in license application", refs := [⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩], quote := "Any other information which applicant believes" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s404.8», "b", some 16⟩, rules := [{ kind := .power, who := "Federal laboratory", what := "treat qualifying executed CRADA as license application", refs := [⟨UsLaw.Cfr.T37.«s404.8», "a", some 0⟩, ⟨UsLaw.Usc.T35.«s209», "", none⟩, ⟨UsLaw.Usc.T15.«s3710a», "b/1", some 4⟩], quote := "may be treated by the Federal" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s41_1 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.1», "a", some 0⟩, rules := [{ kind := .effect, who := "Part 41", what := "governs appeals and interferences before Board; incorporates part 1 rules", refs := [⟨UsLaw.Cfr.T37.«s1.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s1.36», "", none⟩, ⟨UsLaw.Cfr.T37.«s1.181», "", none⟩, ⟨UsLaw.Cfr.T37.«s1.183», "", none⟩], quote := "Part 41 governs appeals and interferences" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.1», "b", some 1⟩, rules := [{ kind := .procedure, who := "Board", what := "construe Part 41 for just, speedy, inexpensive resolution", quote := "shall be construed to secure" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.1», "c", some 2⟩, rules := [{ kind := .duty, who := "each party", what := "act with courtesy and decorum in all proceedings", quote := "Each party must act with courtesy" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s41_10 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.10», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.10», "a", some 0⟩, rules := [{ kind := .procedure, who := "party", what := "mail specified appeal correspondence to Patent Trial and Appeal Board", exc := ["Board otherwise directs"], refs := [⟨UsLaw.Cfr.T37.«s1.1», "a/1/i", some 2⟩], quote := "shall be mailed to: Patent Trial" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.10», "b", some 1⟩, rules := [{ kind := .procedure, who := "party", what := "send mailed interference correspondence to Mail Stop INTERFERENCE", exc := ["Board otherwise directs"], quote := "Mailed correspondence in interference (subpart D" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.10», "c", some 2⟩, rules := [{ kind := .effect, who := "trial correspondence", what := "governed by § 42.6(b) of title 37", refs := [⟨UsLaw.Cfr.T37.«s42.6», "b", some 9⟩], quote := "Correspondence in trial proceedings (part 42" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s41_100 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.100», "", none⟩, rules := [{ kind := .definition, who := "Business day", what := "day other than Saturday, Sunday, or Federal holiday in DC", scope := "this subpart", refs := [⟨UsLaw.Cfr.T37.«s41.2», "", none⟩], quote := "Business day means a day other" }] }],
+    worded := [none] }
+
+noncomputable def c_s41_101 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.101», "a", some 0⟩, rules := [{ kind := .effect, who := "party to proceeding", what := "entry of notice sent to every party initiates proceeding", quote := "entry of the notice initiates the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.101», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "authorize alternative modes of notice", cond := ["unable to provide actual notice via correspondence address"], refs := [⟨UsLaw.Cfr.T37.«s41.101», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s41.101», "b/2", some 3⟩], quote := "Board may authorize other modes of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.101», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.101», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s41_102 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.102», "", none⟩, rules := [{ kind := .procedure, who := "Board", what := "complete examination and require involved patentable claim before initiating contested case", exc := ["Board authorizes otherwise"], refs := [⟨UsLaw.Cfr.T37.«s41.102», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s41.102», "b", some 1⟩], quote := "Before a contested case is initiated" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.102», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.102», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.102», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.102», "b/2", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s41_103 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.103», "", none⟩, rules := [{ kind := .effect, who := "Board", what := "acquires jurisdiction over involved file, suspending other Office proceedings", when := "Board initiates contested case", quote := "Board acquires jurisdiction over any involved" }] }],
+    worded := [none] }
+
+noncomputable def c_s41_104 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.104», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "determine course of conduct and enter non-final administrative orders", quote := "Board may determine a proper course" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.104», "b", some 1⟩, rules := [{ kind := .power, who := "administrative patent judge", what := "waive or suspend rule in subpart subject to conditions", scope := "this subpart", quote := "may waive or suspend in a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.104», "c", some 2⟩, rules := [{ kind := .effect, who := "Board", what := "order times control over rules; non-business-day action due next business day", scope := "this subpart", quote := "time set by order is controlling" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s41_106 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.106», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "party", what := "file on white durable A4 or letter paper without switching", quote := "paper used for filings must be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.106», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.106», "a/2/i", some 3⟩, rules := [{ kind := .procedure, who := "party", what := "use black high-contrast markings and laser-equivalent 12-point or 10-pitch font", quote := "Markings must be in black ink" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.106», "a/2/ii", some 4⟩, rules := [{ kind := .procedure, who := "party", what := "double space text with 1-inch margins on all sides", quote := "Double spacing must be used except" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.106», "b", some 5⟩, rules := [{ kind := .procedure, who := "party", what := "comply with cover sheet, hole punching, no incorporation, and working copy", refs := [⟨UsLaw.Cfr.T37.«s41.154», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s41.106», "b/1/ii", some 8⟩], quote := "cover sheet must include the caption" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.106», "b/1/ii", some 8⟩, rules := [{ kind := .procedure, who := "party", what := "comply with cover sheet color, hole punching, and service certificate rules", refs := [⟨UsLaw.Cfr.T37.«s41.106», "f/3/i", some 25⟩, ⟨UsLaw.Cfr.T37.«s41.106», "f/3/ii", some 26⟩, ⟨UsLaw.Cfr.T37.«s41.106», "f/3/iii", some 27⟩], quote := "cover sheet must be that color" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.106», "f/3/i", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.106», "f/3/ii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.106», "f/3/iii", some 27⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 8, some 25, some 26, some 27] }
+
+noncomputable def c_s41_108 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.108», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "be represented by counsel", quote := "party may be represented by counsel" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.108», "b", some 1⟩, rules := [{ kind := .duty, who := "each party", what := "file notice identifying counsel or party contact information", when := "within 14 days of initiation", refs := [⟨UsLaw.Cfr.T37.«s41.108», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s41.108», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s41.108», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s41.108», "b/4", some 5⟩, ⟨UsLaw.Cfr.T37.«s41.108», "b/5", some 6⟩], quote := "each party must file a separate" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.108», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.108», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.108», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.108», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.108», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.108», "c", some 7⟩, rules := [{ kind := .duty, who := "party", what := "promptly notify Board of any change in contact information", refs := [⟨UsLaw.Cfr.T37.«s41.108», "b", some 1⟩], quote := "party must promptly notify the Board" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s41_109 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.109», "a", some 0⟩, rules := [{ kind := .duty, who := "party", what := "file request with fee identifying records for access or copies", refs := [⟨UsLaw.Cfr.T37.«s1.19», "b", some 4⟩], quote := "Any request from a party for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.109», "b", some 1⟩, rules := [{ kind := .permission, who := "Board", what := "authorize access and copies ordinarily only for specified involved records", refs := [⟨UsLaw.Cfr.T37.«s41.109», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s41.109», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s41.109», "b/3", some 4⟩], quote := "Access and copies will ordinarily only" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.109», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.109», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.109», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.109», "c", some 5⟩, rules := [{ kind := .duty, who := "party", what := "promptly notify Board if complete record copy not received", when := "within 21 days of authorization", quote := "party must promptly notify the Board" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s41_11 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.11», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not engage in ex parte communication about inter partes proceeding", quote := "ex parte communication about an inter" }] }],
+    worded := [none] }
+
+noncomputable def c_s41_110 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.110», "a", some 0⟩, rules := [{ kind := .duty, who := "each party", what := "file clean copy of involved claims and sequences", when := "within 14 days of proceeding initiation", quote := "each party must file a clean" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.110», "b", some 1⟩, rules := [{ kind := .duty, who := "each party", what := "file annotated copy of claims showing limitations or structure", when := "within 28 days of initiation", refs := [⟨UsLaw.Cfr.T37.«s41.110», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s41.110», "b/2", some 3⟩], quote := "each party must:" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.110», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.110», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.110», "c", some 4⟩, rules := [{ kind := .duty, who := "moving party", what := "include clean copy, claim chart, and annotated copy in motion", refs := [⟨UsLaw.Cfr.T37.«s41.110», "c/1", some 5⟩, ⟨UsLaw.Cfr.T37.«s41.110», "c/2", some 6⟩, ⟨UsLaw.Cfr.T37.«s41.110», "c/3", some 7⟩, ⟨UsLaw.Cfr.T37.«s41.110», "b", some 1⟩], quote := "Any motion to add or amend" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.110», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.110», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.110», "c/3", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s41_12 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.12», "a", some 0⟩, rules := [{ kind := .procedure, who := "party", what := "cite to United States Reports for Supreme Court decisions", quote := "citation to the United States Reports" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.12», "b", some 1⟩, rules := [{ kind := .procedure, who := "party", what := "cite to West Reporter System for non-Supreme Court decisions", quote := "citation to the West Reporter System" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.12», "c", some 2⟩, rules := [{ kind := .duty, who := "party", what := "include pinpoint citations whenever specific holding or portion invoked", quote := "Citations to authority must include pinpoint" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.12», "d", some 3⟩, rules := [{ kind := .procedure, who := "party", what := "use non-binding authority sparingly and provide copy if unindexed", quote := "Non-binding authority should be used" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s41_120 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.120», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "require party to provide notice of requested relief and basis", quote := "Board may require a party to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.120», "b", some 1⟩, rules := [{ kind := .effect, who := "party", what := "limited to substantive motions consistent with required notice", refs := [⟨UsLaw.Cfr.T37.«s41.120», "a", some 0⟩], quote := "party will be limited to filing" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.120», "c", some 2⟩, rules := [{ kind := .permission, who := "party", what := "move to correct notice of relief", quote := "party may move to correct its" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s41_121 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.121», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file substantive, responsive, or miscellaneous motions as authorized", refs := [⟨UsLaw.Cfr.T37.«s41.121», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T37.«s41.121», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T37.«s41.121», "a/1/iii", some 4⟩], quote := "party may file a motion" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.121», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.121», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.121», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.121», "b", some 7⟩, rules := [{ kind := .duty, who := "party filing motion", what := "bear burden of proof to establish entitlement to relief", quote := "has the burden of proof to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.121», "c/1", some 9⟩, rules := [{ kind := .duty, who := "moving party", what := "file motion as separate paper with relief, facts, and reasons", refs := [⟨UsLaw.Cfr.T37.«s41.121», "c/1/i", some 10⟩, ⟨UsLaw.Cfr.T37.«s41.121», "c/1/ii", some 11⟩, ⟨UsLaw.Cfr.T37.«s41.121», "c/1/iii", some 12⟩, ⟨UsLaw.Cfr.T37.«s41.121», "d/1", some 16⟩], quote := "Each motion must be filed as" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.121», "c/1/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.121», "c/1/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.121», "c/1/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.121», "c/2", some 13⟩, rules := [{ kind := .duty, who := "moving party", what := "make showings required under part 1 of title", quote := "motion must make any showings required" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.121», "c/3", some 14⟩, rules := [{ kind := .power, who := "Board", what := "order additional showings or explanations for filing motion", quote := "Board may order additional showings or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.121», "d/1", some 16⟩, rules := [{ kind := .duty, who := "moving party", what := "set forth each material fact as separate numbered sentence with citations", quote := "Each material fact shall be set" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.121», "d/2", some 17⟩, rules := [{ kind := .power, who := "Board", what := "require statement of material facts submitted as separate paper", quote := "Board may require that the statement" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.121», "e", some 18⟩, rules := [{ kind := .duty, who := "filing party", what := "append claim charts for comparisons of claims to other matter", quote := "Claim charts must be used in" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.121», "f", some 19⟩, rules := [{ kind := .power, who := "Board", what := "order briefing on any issue raisable by motion", quote := "Board may order briefing on any" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s41_122 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.122», "a", some 0⟩, rules := [{ kind := .duty, who := "party filing opposition or reply", what := "comply with motion requirements and identify disputed facts", quote := "Oppositions and replies must comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.122», "b", some 1⟩, rules := [{ kind := .procedure, who := "party filing reply", what := "respond only to arguments raised in corresponding opposition", quote := "reply may only respond to arguments" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s41_123 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.123», "a", some 0⟩, rules := [{ kind := .procedure, who := "party", what := "file motion according to schedule set by Board", exc := ["motion is miscellaneous motion"], quote := "may only be filed according to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.123», "a/1", some 1⟩, rules := [{ kind := .duty, who := "party", what := "file opposition within 30 days after motion service", quote := "due 30 days after service of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.123», "a/2", some 2⟩, rules := [{ kind := .duty, who := "party", what := "file reply within 30 days after opposition service", quote := "due 30 days after service of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.123», "a/3", some 3⟩, rules := [{ kind := .duty, who := "party", what := "file responsive motion within 30 days after service", quote := "due 30 days after the service" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.123», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.123», "b/1/i", some 6⟩, rules := [{ kind := .duty, who := "movant", what := "consult opposing party prior to filing miscellaneous motion", cond := ["no filing time provided in part or order"], quote := "opposing party must be consulted prior" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.123», "b/1/ii", some 7⟩, rules := [{ kind := .prohibition, who := "movant", what := "file miscellaneous motion without Board authorization", cond := ["opposing party plans to oppose miscellaneous motion"], quote := "may not file the motion without" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.123», "b/2", some 8⟩, rules := [{ kind := .prohibition, who := "party", what := "file opposition without authorization", quote := "opposition may not be filed without" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.123», "b/2/i", some 9⟩, rules := [{ kind := .duty, who := "party", what := "file opposition within five business days of service", quote := "due five business days after service" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.123», "b/2/ii", some 10⟩, rules := [{ kind := .duty, who := "party", what := "file reply within three business days of service", quote := "due three business days after service" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.123», "c", some 11⟩, rules := [{ kind := .duty, who := "party", what := "file and serve exhibit with first citing paper", exc := ["Board otherwise orders"], quote := "Each exhibit must be filed and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s41_124 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.124», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "request oral argument within five business days", quote := "may request an oral argument on" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.124», "b", some 1⟩, rules := [{ kind := .duty, who := "movant", what := "provide three working copies of motion, opposition, reply", cond := ["oral argument set for panel"], quote := "must provide three working copies of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.124», "c", some 2⟩, rules := [{ kind := .right, who := "party", what := "present arguments for 20 minutes total", cond := ["request for oral argument is granted"], quote := "each party will have a total" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.124», "d", some 3⟩, rules := [{ kind := .duty, who := "party", what := "serve demonstratives five days before and file by argument", quote := "Demonstrative exhibits must be served at" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.124», "e", some 4⟩, rules := [{ kind := .duty, who := "party", what := "notify Board in advance and promptly file transcript", cond := ["transcription service used"], quote := "Board must be notified in advance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s41_125 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.125», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "decide motions in any order, grant, deny, dismiss", quote := "Board may take up motions for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.125», "b", some 1⟩, rules := [{ kind := .effect, who := "interlocutory decision", what := "decision without judgment not final for judicial review", quote := "without a judgment is not final" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.125», "c", some 2⟩, rules := [{ kind := .duty, who := "party", what := "file rehearing request within 14 days of decision", quote := "must be filed within fourteen days" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.125», "c/3/i", some 6⟩, rules := [{ kind := .duty, who := "requesting party", what := "identify misapprehended or overlooked matters in request", quote := "All matters the party believes to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.125», "c/3/ii", some 7⟩, rules := [{ kind := .duty, who := "requesting party", what := "identify place previously addressed in paper and obtain authorization", quote := "Neither an opposition nor a reply" }] }],
+    worded := [some 0, some 1, some 2, some 6, some 7] }
+
+noncomputable def c_s41_126 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.126»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "a", some 0⟩, rules := [{ kind := .permission, who := "parties", what := "resort to binding arbitration to determine any issue", quote := "may resort to binding arbitration to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board", what := "authorize arbitration unless all statutory and rule conditions met", quote := "Board will not authorize arbitration unless" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "parties", what := "conduct arbitration according to Title 9", quote := "conducted according to Title 9 of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "b/2", some 3⟩, rules := [{ kind := .duty, who := "parties", what := "notify Board in writing of intention to arbitrate", quote := "notify the Board in writing of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "b/3/i", some 5⟩, rules := [{ kind := .procedure, who := "agreement to arbitrate", what := "be in writing", quote := "Is in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "b/3/ii", some 6⟩, rules := [{ kind := .procedure, who := "agreement to arbitrate", what := "specify issues to be arbitrated", quote := "Specifies the issues to be arbitrated" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "b/3/iii", some 7⟩, rules := [{ kind := .procedure, who := "agreement to arbitrate", what := "name arbitrator or provide selection date within 30 days", amt := "30 days", quote := "Names the arbitrator, or provides a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "b/3/iv", some 8⟩, rules := [{ kind := .procedure, who := "agreement to arbitrate", what := "provide award is binding and Board may enter judgment", quote := "award shall be binding on the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "b/4", some 9⟩, rules := [{ kind := .duty, who := "parties", what := "file copy of agreement within 20 days", amt := "20 days", quote := "filed within 20 days after its" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "b/5", some 10⟩, rules := [{ kind := .duty, who := "parties", what := "complete arbitration within time Board sets", quote := "completed within the time the Board" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "c", some 11⟩, rules := [{ kind := .duty, who := "parties", what := "select arbitrator and conduct proceedings before arbitrator", quote := "parties are solely responsible for the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "d", some 12⟩, rules := [{ kind := .procedure, who := "Board", what := "resolve undisposed issues according to subpart procedures", quote := "Issues not disposed of by the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "e", some 13⟩, rules := [{ kind := .prohibition, who := "Board", what := "consider arbitration award unless all four conditions met", quote := "Board will not consider the arbitration" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "e/1", some 14⟩, rules := [{ kind := .procedure, who := "arbitration award", what := "be binding on the parties", quote := "Is binding on the parties" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "e/2", some 15⟩, rules := [{ kind := .procedure, who := "arbitration award", what := "be in writing", quote := "Is in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "e/3", some 16⟩, rules := [{ kind := .procedure, who := "arbitration award", what := "state arbitrated issues and disposition clearly and definitely", quote := "States in a clear and definite" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "e/4", some 17⟩, rules := [{ kind := .duty, who := "parties", what := "file arbitration award within 20 days of date", amt := "20 days", quote := "filed within 20 days of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.126», "f", some 18⟩, rules := [{ kind := .prohibition, who := "parties", what := "take actions inconsistent with filed award", quote := "may not take actions inconsistent with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s41_127 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.127»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.127», "a", some 0⟩, rules := [{ kind := .effect, who := "judgment", what := "dispose of issues raised or properly raisable by motion", quote := "judgment disposes of all issues that" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.127», "b", some 3⟩, rules := [{ kind := .permission, who := "party", what := "request judgment against itself at any time", quote := "may at any time in the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.127», "b/1", some 4⟩, rules := [{ kind := .effect, who := "abandonment of application", what := "construed as request for adverse judgment", quote := "Abandonment of an involved application such" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.127», "b/2", some 5⟩, rules := [{ kind := .effect, who := "cancellation or disclaimer", what := "construed as request for adverse judgment", quote := "Cancellation or disclaiming of a claim" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.127», "b/3", some 6⟩, rules := [{ kind := .effect, who := "concession", what := "construed as request for adverse judgment", quote := "Concession of priority or unpatentability of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.127», "b/4", some 7⟩, rules := [{ kind := .effect, who := "abandonment of contest", what := "construed as request for adverse judgment", quote := "Abandonment of the contest" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.127», "c", some 8⟩, rules := [{ kind := .duty, who := "examiner", what := "enter and maintain recommended rejection", cond := ["Board recommends rejection of claim"], exc := ["amendment or showing overcomes rejection"], quote := "examiner must enter and maintain the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.127», "d", some 9⟩, rules := [{ kind := .permission, who := "party", what := "file rehearing request within 30 days of judgment", amt := "30 days", quote := "file a request for rehearing within" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s41_128 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.128»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.128», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "impose sanction against party for misconduct", quote := "Board may impose a sanction against" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.128», "a/1", some 1⟩, rules := [{ kind := .effect, who := "noncompliance", what := "constitutes misconduct subject to sanction", quote := "Failure to comply with an applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.128», "a/2", some 2⟩, rules := [{ kind := .effect, who := "frivolous request", what := "constitutes misconduct subject to sanction", quote := "Advancing a misleading or frivolous request" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.128», "a/3", some 3⟩, rules := [{ kind := .effect, who := "dilatory tactics", what := "constitutes misconduct subject to sanction", quote := "Engaging in dilatory tactics" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.128», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.128», "b/1", some 5⟩, rules := [{ kind := .effect, who := "order establishing facts", what := "constitutes an available sanction", quote := "order holding certain facts to have" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.128», "b/2", some 6⟩, rules := [{ kind := .effect, who := "order expunging paper", what := "constitutes an available sanction", quote := "order expunging, or precluding a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.128», "b/3", some 7⟩, rules := [{ kind := .effect, who := "order precluding issue", what := "constitutes an available sanction", quote := "order precluding a party from presenting" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.128», "b/4", some 8⟩, rules := [{ kind := .effect, who := "order precluding discovery", what := "constitutes an available sanction", quote := "order precluding a party from requesting" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.128», "b/5", some 9⟩, rules := [{ kind := .effect, who := "order excluding evidence", what := "constitutes an available sanction", quote := "order excluding evidence" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.128», "b/6", some 10⟩, rules := [{ kind := .effect, who := "order awarding expenses", what := "constitutes an available sanction", quote := "order awarding compensatory expenses, including attorney" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.128», "b/7", some 11⟩, rules := [{ kind := .effect, who := "order requiring terminal disclaimer", what := "constitutes an available sanction", quote := "order requiring terminal disclaimer of patent" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.128», "b/8", some 12⟩, rules := [{ kind := .effect, who := "judgment in contested case", what := "constitutes an available sanction", quote := "Judgment in the contested case" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s41_150 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.150», "a", some 0⟩, rules := [{ kind := .prohibition, who := "party", what := "obtain discovery", exc := ["authorized in subpart or agreed among parties"], quote := "not entitled to discovery except as" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.150», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.150», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "party", what := "serve requested patents, applications, references, standards, and translations", when := "within 21 days of opposing request", amt := "21 days", quote := "Serve a legible copy of every" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.150», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "party", what := "file notice of service of requested materials", when := "within 21 days of opposing request", amt := "21 days", quote := "File with the Board a notice" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.150», "b/2", some 5⟩, rules := [{ kind := .duty, who := "party", what := "serve cited exhibit with citing motion or testimony", exc := ["previously served or Board orders otherwise"], quote := "must be served with the citing" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.150», "c/1", some 7⟩, rules := [{ kind := .permission, who := "party", what := "request additional discovery upon showing interests of justice", quote := "party may request additional discovery" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.150», "c/2", some 8⟩, rules := [{ kind := .permission, who := "party", what := "obtain production during cross-examination or authorized testimony", refs := [⟨UsLaw.Cfr.T37.«s41.156», "", none⟩], quote := "party may obtain production of documents" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8] }
+
+noncomputable def c_s41_151 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.151»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.151», "", none⟩, rules := [{ kind := .effect, who := "improper evidence", what := "inadmissible if not taken, sought, or filed properly", quote := "shall not be admissible" }] }],
+    worded := [none] }
+
+noncomputable def c_s41_152 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.152»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.152», "a", some 0⟩, rules := [{ kind := .effect, who := "Federal Rules of Evidence", what := "apply to contested cases", exc := ["otherwise provided in subpart"], quote := "Federal Rules of Evidence shall apply" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.152», "b", some 1⟩, rules := [{ kind := .exemption, who := "criminal and jury rules", what := "Federal Rules of Evidence excluded from contested cases", quote := "not relevant to proceedings under this" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.152», "c", some 2⟩, rules := [{ kind := .definition, who := "appellate court, civil action, courts, hearing", what := "definitions modifying Federal Rules of Evidence terms", refs := [⟨UsLaw.Usc.T35.«s146», "", none⟩], quote := "following terms of the Federal Rules" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.152», "c/i", some 3⟩, rules := [{ kind := .definition, who := "hearing", what := "time when expert testifies under FRE 703", quote := "time when the expert testifies" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.152», "c/ii", some 4⟩, rules := [{ kind := .definition, who := "hearing", what := "time for taking testimony under FRE 804, 807", quote := "time for taking testimony" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.152», "d", some 5⟩, rules := [{ kind := .power, who := "Board", what := "consider any relevant material or source for foreign law", quote := "may consider any relevant material or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s41_153 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.153»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.153», "", none⟩, rules := [{ kind := .exemption, who := "record of Office", what := "certification not required for admissibility", cond := ["all parties have access"], quote := "Certification is not necessary as a" }] }],
+    worded := [none] }
+
+noncomputable def c_s41_154 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.154»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.154», "a", some 0⟩, rules := [{ kind := .duty, who := "party", what := "submit all evidence as exhibit", quote := "All evidence must be submitted in" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.154», "b", some 1⟩, rules := [{ kind := .duty, who := "party", what := "file English translation and attesting affidavit with foreign document", quote := "translation of the document into English" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.154», "c", some 2⟩, rules := [{ kind := .duty, who := "party", what := "conform exhibit to paper requirements and paragraph rules", refs := [⟨UsLaw.Cfr.T37.«s41.106», "", none⟩], quote := "An exhibit must conform with the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.154», "c/1", some 3⟩, rules := [{ kind := .duty, who := "party", what := "affix label with number, parties, and proceeding number", quote := "Each exhibit must have an exhibit" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.154», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.154», "c/2/i", some 5⟩, rules := [{ kind := .duty, who := "party", what := "uniquely number each page of paper exhibit sequentially", quote := "Each page must be uniquely numbered" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.154», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "party", what := "affix exhibit label to lower right corner", quote := "label must be affixed to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.154», "d", some 7⟩, rules := [{ kind := .duty, who := "party", what := "maintain exhibit list with numbers and brief descriptions", quote := "Each party must maintain an exhibit" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s41_155 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.155», "a", some 0⟩, rules := [{ kind := .duty, who := "party", what := "make deposition objections during deposition", quote := "Objections to deposition evidence must be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.155», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.155», "b/1", some 2⟩, rules := [{ kind := .duty, who := "party", what := "serve objection within five business days of evidence service", amt := "5 business days", quote := "Any objection must be served within" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.155», "b/2", some 3⟩, rules := [{ kind := .permission, who := "party", what := "serve supplemental evidence within ten business days of objection", amt := "10 business days", quote := "serving supplemental evidence within ten business" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.155», "c", some 4⟩, rules := [{ kind := .duty, who := "party", what := "file miscellaneous motion to exclude to preserve objection", quote := "miscellaneous motion to exclude evidence must" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.155», "d", some 5⟩, rules := [{ kind := .permission, who := "party", what := "file miscellaneous motion in limine on admissibility", quote := "may file a miscellaneous motion in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s41_156 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.156»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.156», "a", some 0⟩, rules := [{ kind := .duty, who := "party", what := "file miscellaneous motion for authorization to compel", quote := "must file a miscellaneous motion for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.156», "a/1", some 1⟩, rules := [{ kind := .duty, who := "party", what := "identify witness by name or title", cond := ["compelling testimony"], quote := "identify the witness by name or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.156», "a/2", some 2⟩, rules := [{ kind := .duty, who := "party", what := "describe general nature of document or thing", cond := ["compelling document or thing"], quote := "general nature of the document or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.156», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.156», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "party", what := "identify foreign country, procedures, and estimated time", cond := ["compelling testimony outside US"], scope := "outside the United States", quote := "Identify the foreign country and explain" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.156», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "party", what := "demonstrate reasonable efforts to secure witness agreement", cond := ["compelling testimony outside US"], scope := "outside the United States", quote := "Demonstrate that the party has made" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.156», "b/2/i", some 8⟩, rules := [{ kind := .duty, who := "party", what := "identify foreign country, procedures, and estimated time", cond := ["compelling foreign production"], scope := "outside the United States", quote := "Identify the foreign country and explain" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.156», "b/2/ii", some 9⟩, rules := [{ kind := .procedure, who := "moving party", what := "demonstrate reasonable unsuccessful efforts to obtain agreement to produce in US", refs := [⟨UsLaw.Cfr.T37.«s41.156», "b", some 3⟩], quote := "Demonstrate that the party has made reasonable" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 8, some 9] }
+
+noncomputable def c_s41_157 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.157»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "a", some 0⟩, rules := [{ kind := .duty, who := "party", what := "submit direct testimony as affidavit", exc := ["compelled under 35 U.S.C. 24"], refs := [⟨UsLaw.Usc.T35.«s24», "", none⟩], quote := "Direct testimony must be submitted in" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "b/1", some 2⟩, rules := [{ kind := .permission, who := "party", what := "take uncompelled direct testimony at any time", quote := "Uncompelled direct testimony may be taken" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "b/2/i", some 4⟩, rules := [{ kind := .permission, who := "party", what := "take authorized testimony before disinterested authorized official", exc := ["Board otherwise orders"], scope := "within the United States", quote := "authorized testimony may be taken at" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "b/2/ii", some 5⟩, rules := [{ kind := .prohibition, who := "party", what := "take testimony outside US without specific Board direction", scope := "outside the United States", quote := "Testimony outside the United States may" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "c/1", some 7⟩, rules := [{ kind := .duty, who := "parties", what := "agree on time and place or initiate Board conference", quote := "all parties to the proceeding must" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "c/2", some 8⟩, rules := [{ kind := .procedure, who := "party", what := "conduct cross-examination after supplemental evidence and choose order", quote := "Cross-examination should ordinarily take place after" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "c/3", some 9⟩, rules := [{ kind := .duty, who := "party", what := "serve list and copies or proffers of reliance materials", when := "three business days before conference", amt := "3 business days", refs := [⟨UsLaw.Cfr.T37.«s41.157», "c/1", some 7⟩], quote := "party seeking the direct testimony must" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "c/3/i", some 10⟩, rules := [{ kind := .duty, who := "party", what := "serve list and copy of reliance documents", quote := "list and copy of each document" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "c/3/ii", some 11⟩, rules := [{ kind := .duty, who := "party", what := "serve list and proffer of non-document things", quote := "list of, and proffer of reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "c/4", some 12⟩, rules := [{ kind := .duty, who := "party", what := "file deposition notice at least two business days before", amt := "2 business days", quote := "Notice of the deposition must be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "c/4/i", some 13⟩, rules := [{ kind := .duty, who := "party", what := "list time and place of deposition in notice", quote := "time and place of the deposition" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "c/4/ii", some 14⟩, rules := [{ kind := .duty, who := "party", what := "list name and address of witness in notice", quote := "name and address of the witness" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "c/4/iii", some 15⟩, rules := [{ kind := .duty, who := "party", what := "list exhibits relied upon during deposition in notice", quote := "list of the exhibits to be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "c/4/iv", some 16⟩, rules := [{ kind := .duty, who := "party", what := "describe scope and nature of testimony in notice", quote := "general description of the scope and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "c/5", some 17⟩, rules := [{ kind := .effect, who := "defective notice", what := "objection waived unless miscellaneous motion to quash filed promptly", quote := "Objection to a defect in the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "d", some 18⟩, rules := [{ kind := .duty, who := "calling party", what := "initiate Board conference five business days before foreign-language deposition", amt := "5 business days", quote := "initiate a conference with the Board" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/1", some 20⟩, rules := [{ kind := .duty, who := "officer", what := "administer oath to witness under 35 U.S.C. 23", refs := [⟨UsLaw.Usc.T35.«s23», "", none⟩], quote := "Each witness before giving a deposition" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/2", some 21⟩, rules := [{ kind := .duty, who := "officer", what := "record questions and answers in regular order", exc := ["officer presence waived on record"], quote := "testimony shall be taken in answer" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/3", some 22⟩, rules := [{ kind := .duty, who := "party", what := "number exhibits by case scheme and serve at deposition", quote := "exhibits relied upon must be numbered" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/4", some 23⟩, rules := [{ kind := .duty, who := "officer", what := "note all deposition objections on record", quote := "objection to the proceeding shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/5", some 24⟩, rules := [{ kind := .duty, who := "witness", what := "read and sign deposition transcript affidavit", exc := ["waived on record, agreed, or refuses"], quote := "witness shall read and sign (in" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/5/i", some 25⟩, rules := [{ kind := .exemption, who := "witness", what := "exempt from signing if parties agree or waive", quote := "parties otherwise agree in writing, (ii)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/5/iii", some 26⟩, rules := [{ kind := .exemption, who := "witness", what := "exempt from signing requirement if refusing to read or sign", quote := "witness refuses to read or sign" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/6", some 27⟩, rules := [{ kind := .duty, who := "officer", what := "prepare certified transcript with certificate stating required matters", quote := "officer shall prepare a certified transcript" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/6/i", some 28⟩, rules := [{ kind := .duty, who := "officer", what := "state witness was duly sworn before testimony commenced", quote := "witness was duly sworn by the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/6/ii", some 29⟩, rules := [{ kind := .duty, who := "officer", what := "state transcript is true record of witness testimony", quote := "transcript is a true record of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/6/iii", some 30⟩, rules := [{ kind := .duty, who := "officer", what := "state recorder name and whether recorded before officer", quote := "name of the person who recorded" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/6/iv", some 31⟩, rules := [{ kind := .duty, who := "officer", what := "state presence or absence of any opponent", quote := "presence or absence of any opponent" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/6/v", some 32⟩, rules := [{ kind := .duty, who := "officer", what := "state place, day, and start/end hours of deposition", quote := "place where the deposition was taken" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/6/vi", some 33⟩, rules := [{ kind := .duty, who := "officer", what := "state absence of disqualifying personal or financial interest", quote := "officer has no disqualifying interest, personal" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/6/vii", some 34⟩, rules := [{ kind := .duty, who := "officer", what := "state circumstances of any refusal to read or sign", quote := "circumstances under which the witness refused" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/7", some 35⟩, rules := [{ kind := .duty, who := "officer", what := "provide transcript copy to all parties promptly", quote := "officer must promptly provide a copy" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "e/8", some 36⟩, rules := [{ kind := .effect, who := "deposition objection", what := "waived unless made on record and preserved by motion", quote := "is waived unless made on the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.157», "f", some 37⟩, rules := [{ kind := .duty, who := "proponent of testimony", what := "bear all costs associated with testimony", exc := ["Board orders or parties agree in writing"], quote := "proponent of the testimony shall bear" }] }],
+    worded := [some 0, some 2, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
+
+noncomputable def c_s41_158 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.158»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.158», "a", some 0⟩, rules := [{ kind := .effect, who := "expert testimony", what := "given little or no weight without disclosing underlying facts", quote := "entitled to little or no weight" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.158», "b", some 1⟩, rules := [{ kind := .duty, who := "party", what := "provide explanatory affidavit when relying on technical test or data", quote := "party must provide an affidavit explaining" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.158», "b/1", some 2⟩, rules := [{ kind := .duty, who := "party", what := "explain why test or data is being used", quote := "Why the test or data is" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.158», "b/2", some 3⟩, rules := [{ kind := .duty, who := "party", what := "explain how test was performed and data generated", quote := "How the test was performed and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.158», "b/3", some 4⟩, rules := [{ kind := .duty, who := "party", what := "explain how data determines a value", quote := "How the data is used to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.158», "b/4", some 5⟩, rules := [{ kind := .duty, who := "party", what := "explain how test is regarded in relevant art", quote := "How the test is regarded in" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.158», "b/5", some 6⟩, rules := [{ kind := .duty, who := "party", what := "provide other information necessary to evaluate test", quote := "Any other information necessary for the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s41_2 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.2», "", none⟩, rules := [{ kind := .definition, who := "Affidavit", what := "affidavit, declaration under § 1.68, or statutory declaration under 28 U.S.C. 1746", refs := [⟨UsLaw.Cfr.T37.«s1.68», "", none⟩, ⟨UsLaw.Usc.T28.«s1746», "", none⟩], quote := "Affidavit means affidavit, declaration under" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.2», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.2», "1/i", some 1⟩, rules := [{ kind := .definition, who := "Board", what := "panel of the Board for final appeal or contested case action", quote := "In an appeal or contested case" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.2», "1/ii", some 2⟩, rules := [{ kind := .definition, who := "Board", what := "Chief Administrative Patent Judge or delegate for § 41.3 proceeding", refs := [⟨UsLaw.Cfr.T37.«s41.3», "", none⟩], quote := "Chief Administrative Patent Judge or another official" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.2», "2", some 3⟩, rules := [{ kind := .definition, who := "Board member", what := "designated officials and administrative patent judges", quote := "Board member means the Under Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.2», "3", some 4⟩, rules := [{ kind := .definition, who := "Party", what := "participating entity, including appellant, participant, petitioner, and counsel", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.2», "4", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s41_20 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.20», "a", some 0⟩, rules := [{ kind := .effect, who := "petitioner", what := "fee for filing petition under § 41.3 is $452.00", amt := "$452.00", refs := [⟨UsLaw.Cfr.T37.«s41.3», "", none⟩], quote := "fee for filing petitions to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.20», "b/1", some 2⟩, rules := [{ kind := .effect, who := "appellant", what := "fee for filing notice of appeal from examiner", amt := "$181.00 to $905.00", refs := [⟨UsLaw.Cfr.T37.«s1.27», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s1.29», "", none⟩], quote := "For filing a notice of appeal" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.20», "b/2/i", some 4⟩, rules := [{ kind := .effect, who := "appellant", what := "fee for filing brief in ex parte proceeding is $0.00", amt := "$0.00", quote := "For filing a brief in support" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.20», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "appellant", what := "fee for filing brief in inter partes reexamination appeal", amt := "$452.00 to $2,260.00", refs := [⟨UsLaw.Cfr.T37.«s1.27», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s1.29», "", none⟩], quote := "In addition to the fee for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.20», "b/3", some 6⟩, rules := [{ kind := .effect, who := "appellant", what := "fee for filing request for oral hearing", amt := "$292.00 to $1,460.00", refs := [⟨UsLaw.Usc.T35.«s134», "", none⟩, ⟨UsLaw.Cfr.T37.«s1.27», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s1.29», "", none⟩], quote := "For filing a request for an" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.20», "b/4", some 7⟩, rules := [{ kind := .effect, who := "appellant", what := "fee for forwarding appeal to Board", amt := "$507.00 to $2,535.00", refs := [⟨UsLaw.Cfr.T37.«s1.27», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s1.29», "", none⟩], quote := "for forwarding an appeal in an" }] }],
+    worded := [some 0, some 2, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s41_200 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.200», "a", some 0⟩, rules := [{ kind := .definition, who := "patent interference", what := "contested case subject to subpart D procedures", quote := "patent interference is a contested case" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.200», "b", some 1⟩, rules := [{ kind := .definition, who := "statutory references", what := "references to 102/135 mean March 15 2013 statute", refs := [⟨UsLaw.Usc.T35.«s102», "", none⟩, ⟨UsLaw.Usc.T35.«s135», "", none⟩, ⟨UsLaw.Usc.T35.«s141», "", none⟩, ⟨UsLaw.Usc.T35.«s146», "", none⟩], quote := "refers to the statute in effect" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.200», "c", some 2⟩, rules := [{ kind := .procedure, who := "Board", what := "administer patent interferences for normal pendency under two years", amt := "2 years", quote := "normally no more than two years" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s41_201 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.201», "", none⟩, rules := [{ kind := .definition, who := "accord benefit", what := "Board recognition of proper constructive reduction to practice", scope := "proceedings under this subpart", quote := "" },
+        { kind := .definition, who := "constructive reduction to practice", what := "described and enabled anticipation in a patent application of count subject matter", scope := "proceedings under this subpart", quote := "" },
+        { kind := .definition, who := "earliest constructive reduction to practice", what := "first constructive reduction to practice continuously disclosed through patent application chain", scope := "proceedings under this subpart", refs := [⟨UsLaw.Usc.T35.«s119», "", none⟩, ⟨UsLaw.Usc.T35.«s120», "", none⟩, ⟨UsLaw.Usc.T35.«s121», "", none⟩, ⟨UsLaw.Usc.T35.«s365», "", none⟩, ⟨UsLaw.Usc.T35.«s386», "", none⟩], quote := "" },
+        { kind := .definition, who := "count", what := "Board's description of interfering subject matter setting priority proof scope", scope := "proceedings under this subpart", quote := "" },
+        { kind := .duty, who := "Board", what := "describe a patentably distinct invention in each count", cond := ["there is more than one count"], scope := "proceedings under this subpart", quote := "" },
+        { kind := .definition, who := "involved claim", what := "claim designated as corresponding to the count", scope := "proceedings under this subpart", refs := [⟨UsLaw.Usc.T35.«s135», "a", some 0⟩], quote := "" },
+        { kind := .definition, who := "senior party", what := "party entitled to presumption under § 41.207(a)(1)", scope := "proceedings under this subpart", refs := [⟨UsLaw.Cfr.T37.«s41.207», "a/1", some 1⟩], quote := "" },
+        { kind := .definition, who := "junior party", what := "any party other than the senior party", scope := "proceedings under this subpart", quote := "" },
+        { kind := .definition, who := "threshold issue", what := "issue depriving opponent of interference standing if resolved for movant", scope := "proceedings under this subpart", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.201», "1", some 0⟩, rules := [{ kind := .permission, who := "movant", what := "include no interference-in-fact as a threshold issue", scope := "proceedings under this subpart", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.201», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.201», "2/i", some 2⟩, rules := [{ kind := .permission, who := "movant", what := "include repose under 35 U.S.C. 135(b) as a threshold issue", cond := ["application claim first made after publication or issuance"], scope := "proceedings under this subpart", refs := [⟨UsLaw.Usc.T35.«s135», "b", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.201», "2/ii", some 3⟩, rules := [{ kind := .permission, who := "movant", what := "include unpatentability for lack of written description as threshold issue", cond := ["application claim first made after publication or issuance", "applicant suggested or could have suggested interference"], scope := "proceedings under this subpart", refs := [⟨UsLaw.Usc.T35.«s112», "", none⟩, ⟨UsLaw.Cfr.T37.«s41.202», "a", some 0⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s41_202 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "suggest an interference with another application or a patent", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "provide sufficient information to identify application or patent sought", cond := ["applicant suggests an interference"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "identify interfering claims, propose counts, and show claim correspondence", cond := ["applicant suggests an interference"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "provide claim chart comparing claims and show interference", cond := ["applicant suggests an interference"], refs := [⟨UsLaw.Cfr.T37.«s41.203», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "explain in detail why applicant will prevail on priority", cond := ["applicant suggests an interference"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "provide claim chart showing written description in specification", cond := ["applicant suggests interference", "claim added or amended to provoke interference"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "a/6", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide chart showing where disclosure provides constructive reduction to practice", cond := ["applicant suggests interference", "applicant wishes benefit accorded"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "b", some 7⟩, rules := [{ kind := .prohibition, who := "patentee", what := "suggest an interference under this section", quote := "" },
+        { kind := .permission, who := "patentee", what := "alert examiner to possibility of an interference", scope := "to extent permitted under § 1.291", refs := [⟨UsLaw.Cfr.T37.«s1.291», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "c", some 8⟩, rules := [{ kind := .power, who := "examiner", what := "require applicant to add a claim to provoke interference", quote := "" },
+        { kind := .effect, who := "applicant", what := "failure to satisfy requirement operates as priority concession", when := "within period set by examiner", quote := "" },
+        { kind := .duty, who := "applicant", what := "comply with paragraphs (a)(2) through (a)(6)", cond := ["interference would be with a patent"], refs := [⟨UsLaw.Cfr.T37.«s41.202», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s41.202», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s41.202», "a/4", some 4⟩, ⟨UsLaw.Cfr.T37.«s41.202», "a/5", some 5⟩, ⟨UsLaw.Cfr.T37.«s41.202», "a/6", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "c/1", some 9⟩, rules := [{ kind := .duty, who := "examiner", what := "propose claim patentable to applicant apart from priority question", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "c/2", some 10⟩, rules := [{ kind := .duty, who := "examiner", what := "propose claim drawn to patentable subject matter claimed by another", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "d/1", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "show why it would prevail on priority", cond := ["earliest constructive reduction to practice is later than apparent earliest"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "d/2", some 13⟩, rules := [{ kind := .power, who := "administrative patent judge", what := "declare interference placing applicant under order to show cause", cond := ["applicant fails to show priority under paragraph (d)(1)"], refs := [⟨UsLaw.Cfr.T37.«s41.202», "d/1", some 12⟩], quote := "" },
+        { kind := .prohibition, who := "Board", what := "admit new evidence supporting priority", exc := ["showing of good cause"], quote := "" },
+        { kind := .power, who := "Board", what := "authorize filing motions to redefine subject matter or change benefit", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "e/1", some 15⟩, rules := [{ kind := .effect, who := "priority showing", what := "not sufficient unless unrebutted it supports priority determination", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "e/2", some 16⟩, rules := [{ kind := .duty, who := "party", what := "include required discovery requests and proffer in priority showing", when := "testimony or production unavailable without authorization", refs := [⟨UsLaw.Cfr.T37.«s41.150», "c", some 6⟩, ⟨UsLaw.Cfr.T37.«s41.156», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s41.202», "e/2/i", some 17⟩, ⟨UsLaw.Cfr.T37.«s41.202», "e/2/ii", some 18⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "e/2/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.202», "e/2/ii", some 18⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s41_203 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s41.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s41.203», "a", some 0⟩, rules := [{ kind := .effect, who := "claims", what := "interference exists if subject matter anticipates or renders obvious opposing claim", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.203», "b", some 1⟩, rules := [{ kind := .power, who := "administrative patent judge", what := "declare patent interference on behalf of Director", refs := [⟨UsLaw.Cfr.T37.«s41.203», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s41.203», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s41.203», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s41.203», "b/4", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.203», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.203», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.203», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.203», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.203», "c", some 6⟩, rules := [{ kind := .power, who := "administrative patent judge", what := "redeclare patent interference to change declaration made under paragraph (b)", refs := [⟨UsLaw.Cfr.T37.«s41.203», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s41.203», "d", some 7⟩, rules := [{ kind := .permission, who := "party", what := "suggest addition of patent or application or additional interference declaration", refs := [⟨UsLaw.Cfr.T37.«s41.202», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def all : List Coverage := [c_s382_1, c_s382_10, c_s382_11, c_s382_2, c_s382_20, c_s382_21, c_s382_22, c_s382_23, c_s382_3, c_s382_4, c_s382_5, c_s382_6, c_s382_7, c_s383_1, c_s383_2, c_s383_3, c_s383_4, c_s383_5, c_s383_6, c_s384_1, c_s384_2, c_s384_3, c_s384_4, c_s384_5, c_s384_6, c_s384_7, c_s384_8, c_s385_1, c_s385_10, c_s385_11, c_s385_2, c_s385_20, c_s385_21, c_s385_3, c_s385_30, c_s385_31, c_s385_4, c_s386_1, c_s386_2, c_s387_1, c_s387_2, c_s388_1, c_s388_2, c_s388_3, c_s390_1, c_s390_2, c_s390_3, c_s390_4, c_s4_1, c_s4_2, c_s4_3, c_s4_4, c_s4_5, c_s4_6, c_s401_1, c_s401_10, c_s401_11, c_s401_12, c_s401_13, c_s401_14, c_s401_16, c_s401_17, c_s401_18, c_s401_2, c_s401_3, c_s401_4, c_s401_5, c_s401_6, c_s401_9, c_s404_1, c_s404_10, c_s404_11, c_s404_12, c_s404_13, c_s404_14, c_s404_15, c_s404_2, c_s404_3, c_s404_4, c_s404_5, c_s404_6, c_s404_7, c_s404_8, c_s41_1, c_s41_10, c_s41_100, c_s41_101, c_s41_102, c_s41_103, c_s41_104, c_s41_106, c_s41_108, c_s41_109, c_s41_11, c_s41_110, c_s41_12, c_s41_120, c_s41_121, c_s41_122, c_s41_123, c_s41_124, c_s41_125, c_s41_126, c_s41_127, c_s41_128, c_s41_150, c_s41_151, c_s41_152, c_s41_153, c_s41_154, c_s41_155, c_s41_156, c_s41_157, c_s41_158, c_s41_2, c_s41_20, c_s41_200, c_s41_201, c_s41_202, c_s41_203]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s205_22, c_s205_23, c_s205_24, c_s205_3, c_s205_4, c_s205_5, c_s210_1, c_s210_10, c_s210_11, c_s210_2, c_s210_21, c_s210_22, c_s210_23, c_s210_24, c_s210_25, c_s210_26].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s210_27, c_s210_28, c_s210_29, c_s210_3, c_s210_30].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s210_31, c_s210_32, c_s210_33, c_s210_34, c_s210_4, c_s210_5, c_s210_6, c_s210_7, c_s210_8, c_s210_9, c_s211_1, c_s211_2, c_s211_3, c_s211_4, c_s211_5, c_s211_6, c_s211_7, c_s212_1, c_s212_2, c_s212_3, c_s212_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s212_5, c_s212_6, c_s212_7, c_s212_8, c_s220_1, c_s220_2, c_s220_3, c_s220_4, c_s220_5, c_s221_1, c_s221_2, c_s222_1, c_s222_10, c_s222_11, c_s222_12, c_s222_13, c_s222_14, c_s222_15, c_s222_16, c_s222_17, c_s222_18, c_s222_19, c_s222_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s222_20, c_s222_3, c_s222_4, c_s222_5, c_s222_6, c_s222_7, c_s222_8, c_s222_9, c_s223_1, c_s223_2, c_s223_3, c_s224_1, c_s224_2, c_s225_1, c_s225_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s225_3, c_s225_4, c_s225_5, c_s226_1, c_s226_2, c_s226_3, c_s226_4, c_s227_1, c_s227_2, c_s227_3, c_s227_4, c_s227_5, c_s228_1, c_s228_2, c_s229_1, c_s229_2, c_s230_1, c_s230_2, c_s230_3, c_s230_4, c_s230_5, c_s231_1, c_s231_2, c_s231_3, c_s231_4, c_s231_5, c_s231_6, c_s232_1, c_s232_2, c_s232_3, c_s232_4, c_s232_5, c_s232_6, c_s233_1, c_s233_2, c_s233_3, c_s234_1, c_s234_2, c_s235_1, c_s301_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s382_1, c_s382_10, c_s382_11, c_s382_2, c_s382_20, c_s382_21, c_s382_22, c_s382_23, c_s382_3, c_s382_4, c_s382_5, c_s382_6, c_s382_7, c_s383_1, c_s383_2, c_s383_3, c_s383_4, c_s383_5, c_s383_6, c_s384_1, c_s384_2, c_s384_3, c_s384_4, c_s384_5, c_s384_6, c_s384_7, c_s384_8, c_s385_1, c_s385_10, c_s385_11, c_s385_2, c_s385_20, c_s385_21, c_s385_3, c_s385_30, c_s385_31, c_s385_4, c_s386_1, c_s386_2, c_s387_1, c_s387_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s388_1, c_s388_2, c_s388_3, c_s390_1, c_s390_2, c_s390_3, c_s390_4, c_s4_1, c_s4_2, c_s4_3, c_s4_4, c_s4_5, c_s4_6, c_s401_1, c_s401_10, c_s401_11, c_s401_12, c_s401_13, c_s401_14, c_s401_16, c_s401_17, c_s401_18, c_s401_2, c_s401_3, c_s401_4, c_s401_5, c_s401_6, c_s401_9, c_s404_1, c_s404_10, c_s404_11, c_s404_12, c_s404_13, c_s404_14, c_s404_15, c_s404_2, c_s404_3, c_s404_4, c_s404_5, c_s404_6, c_s404_7, c_s404_8, c_s41_1, c_s41_10, c_s41_100, c_s41_101, c_s41_102, c_s41_103, c_s41_104].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s41_106, c_s41_108, c_s41_109, c_s41_11, c_s41_110, c_s41_12, c_s41_120, c_s41_121, c_s41_122, c_s41_123, c_s41_124, c_s41_125, c_s41_126, c_s41_127, c_s41_128, c_s41_150, c_s41_151, c_s41_152, c_s41_153, c_s41_154, c_s41_155, c_s41_156, c_s41_157, c_s41_158, c_s41_2, c_s41_20, c_s41_200, c_s41_201, c_s41_202, c_s41_203].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T37.N8

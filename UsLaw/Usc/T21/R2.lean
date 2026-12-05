@@ -1,11 +1,13 @@
-import UsLaw.Usc.T18.S2
-import UsLaw.Usc.T20.S1
-import UsLaw.Usc.T21.S0
+import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T20.S0
 import UsLaw.Usc.T21.S1
-import UsLaw.Usc.T28.S2
+import UsLaw.Usc.T21.S2
+import UsLaw.Usc.T28.S1
 import UsLaw.Usc.T35.S0
-import UsLaw.Usc.T42.S0
-import UsLaw.Usc.T42.S1
+import UsLaw.Usc.T42.S13
+import UsLaw.Usc.T42.S14
+import UsLaw.Usc.T42.S15
+import UsLaw.Usc.T42.S16
 import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
 

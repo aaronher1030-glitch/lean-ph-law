@@ -1,9 +1,8 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T10.S12
-import UsLaw.Usc.T10.S9
+import UsLaw.Usc.T10.S10
+import UsLaw.Usc.T10.S13
 import UsLaw.Usc.T24.S0
-import UsLaw.Usc.T42.S6
-import UsLaw.Usc.T42.S7
+import UsLaw.Usc.T42.S4
 import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Usc.T24.N0
@@ -409,7 +408,7 @@ noncomputable def c_s329 : Coverage :=
 noncomputable def c_s34 : Coverage :=
   { sec := UsLaw.Usc.T24.«s34»,
     items := [
-      { loc := ⟨UsLaw.Usc.T24.«s34», "", none⟩, rules := [{ kind := .permission, who := "Secretary of the Navy", what := "provide hospitalization and dispensary service outside continental US and Alaska", quote := "hospitalization and dispensary service may be provided at" }] }],
+      { loc := ⟨UsLaw.Usc.T24.«s34», "", none⟩, rules := [{ kind := .permission, who := "Secretary of the Navy", what := "provide hospitalization and dispensary service outside continental US and Alaska", refs := [⟨UsLaw.Usc.T24.«s32», "", none⟩], quote := "hospitalization and dispensary service may be provided at" }] }],
     worded := [none] }
 
 noncomputable def c_s35 : Coverage :=
@@ -479,7 +478,7 @@ noncomputable def c_s411 : Coverage :=
       { loc := ⟨UsLaw.Usc.T24.«s411», "i/2/B", some 22⟩, rules := [{ kind := .permission, who := "Chief Operating Officer", what := "grant lessee first right to buy if revoked for sale", quote := "may give the lessee the first right" }] },
       { loc := ⟨UsLaw.Usc.T24.«s411», "i/2/C", some 23⟩, rules := [{ kind := .duty, who := "Chief Operating Officer", what := "include lease provision permitting revocation at any time", exc := ["omission promotes purpose, financial stability, or public interest"], quote := "shall permit the Chief Operating Officer to" }] },
       { loc := ⟨UsLaw.Usc.T24.«s411», "i/2/D", some 24⟩, rules := [{ kind := .duty, who := "Chief Operating Officer", what := "require lessee consideration not less than fair market value", quote := "shall provide for the payment" }] },
-      { loc := ⟨UsLaw.Usc.T24.«s411», "i/2/E", some 25⟩, rules := [{ kind := .permission, who := "Chief Operating Officer", what := "provide for lessee alteration, repair, or improvement as consideration", quote := "may provide, notwithstanding [ref] or any" }] },
+      { loc := ⟨UsLaw.Usc.T24.«s411», "i/2/E", some 25⟩, rules := [{ kind := .permission, who := "Chief Operating Officer", what := "provide for lessee alteration, repair, or improvement as consideration", quote := "may provide, notwithstanding section 1302 of title 40 or any" }] },
       { loc := ⟨UsLaw.Usc.T24.«s411», "i/2/F", some 26⟩, rules := [{ kind := .prohibition, who := "Chief Operating Officer", what := "provide for leaseback with annual payment exceeding $100,000", amt := "$100,000", quote := "may not provide for a leaseback" }] },
       { loc := ⟨UsLaw.Usc.T24.«s411», "i/3", some 27⟩, rules := [{ kind := .definition, who := "in-kind consideration", what := "specified property maintenance, construction, provision of facilities, operations, services", refs := [⟨UsLaw.Usc.T24.«s411», "i/3/A", some 28⟩, ⟨UsLaw.Usc.T24.«s411», "i/3/B", some 29⟩, ⟨UsLaw.Usc.T24.«s411», "i/3/C", some 30⟩, ⟨UsLaw.Usc.T24.«s411», "i/3/D", some 31⟩, ⟨UsLaw.Usc.T24.«s411», "i/3/E", some 32⟩], quote := "in-kind consideration accepted with respect to" }] },
       { loc := ⟨UsLaw.Usc.T24.«s411», "i/3/A", some 28⟩, rules := [] },
@@ -610,7 +609,7 @@ noncomputable def c_s415 : Coverage :=
       { loc := ⟨UsLaw.Usc.T24.«s415», "e/1", some 21⟩, rules := [{ kind := .power, who := "Chief Operating Officer", what := "appoint staff to assist in administration", cond := ["approved by Secretary of Defense"], quote := "may, subject to the approval of" }] },
       { loc := ⟨UsLaw.Usc.T24.«s415», "e/2", some 22⟩, rules := [{ kind := .duty, who := "Chief Operating Officer", what := "prescribe rates of pay for staff", refs := [⟨UsLaw.Usc.T24.«s415», "e/1", some 21⟩], quote := "shall prescribe the rates of pay" }] },
       { loc := ⟨UsLaw.Usc.T24.«s415», "e/2/A", some 23⟩, rules := [{ kind := .prohibition, who := "staff member", what := "receive additional pay for administrative staff service", cond := ["active duty military or full-time US employee"], refs := [⟨UsLaw.Usc.T24.«s415», "e/2", some 22⟩], quote := "may not receive additional pay by" }] },
-      { loc := ⟨UsLaw.Usc.T24.«s415», "e/2/B", some 24⟩, rules := [{ kind := .effect, who := "rates of pay", what := "subject to limitations in referenced section", refs := [⟨UsLaw.Usc.T24.«s415», "e/2", some 22⟩], quote := "limitations in [ref], relating to pay" }] },
+      { loc := ⟨UsLaw.Usc.T24.«s415», "e/2/B", some 24⟩, rules := [{ kind := .effect, who := "rates of pay", what := "subject to limitations in referenced section", refs := [⟨UsLaw.Usc.T24.«s415», "e/2", some 22⟩], quote := "limitations in section 5373 of title 5, relating to pay" }] },
       { loc := ⟨UsLaw.Usc.T24.«s415», "f", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T24.«s415», "f/1", some 26⟩, rules := [{ kind := .power, who := "Chief Operating Officer", what := "accept and administer gifts for Retirement Home", quote := "may accept, receive, solicit, hold" }] },
       { loc := ⟨UsLaw.Usc.T24.«s415», "f/2", some 27⟩, rules := [{ kind := .duty, who := "Chief Operating Officer", what := "deposit gift monies in Retirement Home Trust Fund", refs := [⟨UsLaw.Usc.T24.«s419», "", none⟩], quote := "shall be deposited in the Armed" }] }],

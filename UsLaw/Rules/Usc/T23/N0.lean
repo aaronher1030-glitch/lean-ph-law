@@ -1,28 +1,28 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T23.S0
+import UsLaw.Cfr.T23.S1
 import UsLaw.Cfr.T23.S2
-import UsLaw.Cfr.T29.S15
+import UsLaw.Cfr.T29.S5
 import UsLaw.Usc.T23.S0
-import UsLaw.Usc.T25.S7
+import UsLaw.Usc.T25.S6
+import UsLaw.Usc.T26.S2
 import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T26.S4
-import UsLaw.Usc.T26.S5
+import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T28.S2
-import UsLaw.Usc.T33.S3
+import UsLaw.Usc.T33.S0
 import UsLaw.Usc.T41.S0
-import UsLaw.Usc.T42.S13
-import UsLaw.Usc.T42.S15
-import UsLaw.Usc.T42.S18
-import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T42.S1
+import UsLaw.Usc.T42.S12
+import UsLaw.Usc.T42.S24
 import UsLaw.Usc.T42.S25
-import UsLaw.Usc.T42.S9
-import UsLaw.Usc.T49.S0
+import UsLaw.Usc.T42.S29
+import UsLaw.Usc.T42.S30
+import UsLaw.Usc.T42.S8
 import UsLaw.Usc.T49.S1
-import UsLaw.Usc.T49.S2
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T49.S4
+import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T54.S0
-import UsLaw.Usc.T7.S8
+import UsLaw.Usc.T7.S10
 
 namespace UsLaw.Rules.Usc.T23.N0
 open UsLaw
@@ -2956,7 +2956,7 @@ noncomputable def c_s142 : Coverage :=
   { sec := UsLaw.Usc.T23.«s142»,
     items := [
       { loc := ⟨UsLaw.Usc.T23.«s142», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "approve transit-related construction on any Federal-aid highway", quote := "Secretary may approve as a project" },
-        { kind := .appropriation, who := "sums apportioned under [ref]", what := "finance cost of public transit highway projects", quote := "sums apportioned under [ref] shall be" },
+        { kind := .appropriation, who := "sums apportioned under [ref]", what := "finance cost of public transit highway projects", quote := "sums apportioned under section 104(b) of this title shall be" },
         { kind := .prohibition, who := "operator of parking facility", what := "charge fees exceeding maintenance, operation, and shuttle costs", cond := ["fees are charged for use"], quote := "rate thereof shall not be in" }] },
       { loc := ⟨UsLaw.Usc.T23.«s142», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "approve payment from section 104(b)(2) sums for capital transit projects", refs := [⟨UsLaw.Usc.T23.«s104», "b/2", some 14⟩], quote := "Secretary may approve payment from sums" }] },
       { loc := ⟨UsLaw.Usc.T23.«s142», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "approve payment from section 104(b)(2) or (7) for bus corridors", refs := [⟨UsLaw.Usc.T23.«s104», "b/2", some 14⟩, ⟨UsLaw.Usc.T23.«s104», "b/7", some 49⟩, ⟨UsLaw.Usc.T23.«s142», "a/3/A", some 4⟩, ⟨UsLaw.Usc.T23.«s142», "a/3/B", some 5⟩, ⟨UsLaw.Usc.T23.«s142», "a/3/C", some 6⟩, ⟨UsLaw.Usc.T23.«s142», "a/3/D", some 7⟩, ⟨UsLaw.Usc.T23.«s142», "a/3/E", some 8⟩, ⟨UsLaw.Usc.T23.«s142», "a/3/F", some 9⟩], quote := "Secretary may approve payment from sums" }] },
@@ -3432,7 +3432,7 @@ noncomputable def c_s149 : Coverage :=
       { loc := ⟨UsLaw.Usc.T23.«s149», "b/8", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T23.«s149», "b/8/A", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T23.«s149», "b/8/A/i", some 17⟩, rules := [{ kind := .permission, who := "State", what := "obligate apportioned funds for verified motor vehicle diesel retrofits", scope := "nonattainment or maintenance area", refs := [⟨UsLaw.Usc.T23.«s104», "b/4", some 16⟩, ⟨UsLaw.Usc.T42.«s16131», "", none⟩, ⟨UsLaw.Usc.T42.«s7550», "", none⟩], quote := "verified technologies (as defined in section" }] },
-      { loc := ⟨UsLaw.Usc.T23.«s149», "b/8/A/ii", some 18⟩, rules := [{ kind := .permission, who := "State", what := "obligate apportioned funds for verified non-road diesel retrofits", scope := "nonattainment or maintenance area", refs := [⟨UsLaw.Usc.T23.«s104», "b/4", some 16⟩, ⟨UsLaw.Usc.T42.«s16131», "", none⟩, ⟨UsLaw.Usc.T42.«s7550», "", none⟩], quote := "verified technologies (as defined in section 791 of the Energy Policy Act of 2005 ([ref])) for non-road" }] },
+      { loc := ⟨UsLaw.Usc.T23.«s149», "b/8/A/ii", some 18⟩, rules := [{ kind := .permission, who := "State", what := "obligate apportioned funds for verified non-road diesel retrofits", scope := "nonattainment or maintenance area", refs := [⟨UsLaw.Usc.T23.«s104», "b/4", some 16⟩, ⟨UsLaw.Usc.T42.«s16131», "", none⟩, ⟨UsLaw.Usc.T42.«s7550», "", none⟩], quote := "verified technologies (as defined in section 791 of the Energy Policy Act of 2005 (42 U.S.C. 16131)) for non-road" }] },
       { loc := ⟨UsLaw.Usc.T23.«s149», "b/8/A/ii/I", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T23.«s149», "b/8/A/ii/II", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T23.«s149», "b/8/B", some 21⟩, rules := [{ kind := .permission, who := "State", what := "obligate apportioned funds for diesel retrofit outreach activities", scope := "nonattainment or maintenance area", refs := [⟨UsLaw.Usc.T23.«s104», "b/4", some 16⟩], quote := "conduct of outreach activities that are" }] },
@@ -5871,7 +5871,7 @@ noncomputable def c_s210 : Coverage :=
       { loc := ⟨UsLaw.Usc.T23.«s210», "c/2/B", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T23.«s210», "d", some 19⟩, rules := [{ kind := .permission, who := "Secretary", what := "construct certified circumferential highway or radial intracity route", cond := ["project certified by Secretary of Defense"], quote := "such project may be constructed out" }] },
       { loc := ⟨UsLaw.Usc.T23.«s210», "e", some 20⟩, rules := [{ kind := .power, who := "Secretary", what := "acquire, enter, take possession of rights-of-way and convey to State", cond := ["State transportation department unable to obtain prompt possession"], quote := "Secretary is authorized to acquire, enter" }] },
-      { loc := ⟨UsLaw.Usc.T23.«s210», "f", some 21⟩, rules := [{ kind := .effect, who := "defense access roads", what := "subject to referenced provisions", quote := "The provisions of [ref] are applicable" }] },
+      { loc := ⟨UsLaw.Usc.T23.«s210», "f", some 21⟩, rules := [{ kind := .effect, who := "defense access roads", what := "subject to referenced provisions", quote := "The provisions of section 112 of this title are applicable" }] },
       { loc := ⟨UsLaw.Usc.T23.«s210», "g", some 22⟩, rules := [{ kind := .power, who := "Secretary", what := "advance to State Federal share of construction cost", cond := ["necessary for expeditious completion of project"], quote := "Secretary may advance to any State" }] },
       { loc := ⟨UsLaw.Usc.T23.«s210», "h", some 23⟩, rules := [{ kind := .effect, who := "funds appropriated for this section", what := "available to pay cost of highway damage from classified missile facility construction", quote := "shall be available to pay the" }] },
       { loc := ⟨UsLaw.Usc.T23.«s210», "i", some 24⟩, rules := [{ kind := .permission, who := "Secretary", what := "pay cost of repairing environmental damage or risk mitigation infrastructure", cond := ["continued access to defense sites is impacted"], quote := "may be used to pay the" }] }],

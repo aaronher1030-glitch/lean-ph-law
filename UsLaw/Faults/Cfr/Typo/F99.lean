@@ -1,4 +1,5 @@
 import UsLaw.Kernel.Fault
+import UsLaw.Cfr.T48.S10
 import UsLaw.Cfr.T48.S11
 import UsLaw.Cfr.T48.S12
 import UsLaw.Cfr.T48.S13
@@ -7,16 +8,13 @@ import UsLaw.Cfr.T48.S15
 import UsLaw.Cfr.T48.S16
 import UsLaw.Cfr.T48.S17
 import UsLaw.Cfr.T48.S18
-import UsLaw.Cfr.T48.S3
-import UsLaw.Cfr.T48.S33
-import UsLaw.Cfr.T48.S34
-import UsLaw.Cfr.T48.S35
-import UsLaw.Cfr.T48.S36
-import UsLaw.Cfr.T48.S37
-import UsLaw.Cfr.T48.S4
-import UsLaw.Cfr.T48.S5
-import UsLaw.Cfr.T48.S6
-import UsLaw.Cfr.T48.S7
+import UsLaw.Cfr.T48.S19
+import UsLaw.Cfr.T48.S20
+import UsLaw.Cfr.T48.S21
+import UsLaw.Cfr.T48.S22
+import UsLaw.Cfr.T48.S23
+import UsLaw.Cfr.T48.S24
+import UsLaw.Cfr.T48.S9
 
 namespace UsLaw.Faults.Cfr.Typo.F99
 open UsLaw
@@ -64,9 +62,9 @@ noncomputable def f_0def8d50b525 : Fault := { id := "0def8d50b525", kind := .typ
 /-- /us/cfr/t48/s226.570-2/b/3: 'Acquistion' is a typographical error for 'acquisition'. -/
 noncomputable def f_601beca0332d : Fault := { id := "601beca0332d", kind := .typo, site := ⟨UsLaw.Cfr.T48.«s226.570-2», "b/3", some 6⟩, words := "acquistion is at or below", evidence := .reading "acquistion is at or below" "'Acquistion' is a typographical error for 'acquisition'.", note := "'Acquistion' is a typographical error for 'acquisition'." }
 /-- /us/cfr/t48/s227.7103-13/d/6/i: 'a soon as practicable' is a typo for 'as soon as practicable'. -/
-noncomputable def f_70364dcdf073 : Fault := { id := "70364dcdf073", kind := .typo, site := ⟨UsLaw.Cfr.T48.«s227.7103-13», "d/6/i", some 18⟩, words := "issued a soon as practicable", evidence := .reading "issued a soon as practicable" "'a soon as practicable' is a typo for 'as soon as practicable'.", note := "'a soon as practicable' is a typo for 'as soon as practicable'." }
+noncomputable def f_70364dcdf073 : Fault := { id := "70364dcdf073", kind := .typo, site := ⟨UsLaw.Cfr.T48.«s227.7103-13», "d/6/i", some 20⟩, words := "issued a soon as practicable", evidence := .reading "issued a soon as practicable" "'a soon as practicable' is a typo for 'as soon as practicable'.", note := "'a soon as practicable' is a typo for 'as soon as practicable'." }
 /-- /us/cfr/t48/s227.7103-13/d/6/iii: Singular subject 'A contracting officer' requires 'determines' instead of 'determine'. -/
-noncomputable def f_efde7d4849fb : Fault := { id := "efde7d4849fb", kind := .typo, site := ⟨UsLaw.Cfr.T48.«s227.7103-13», "d/6/iii", some 20⟩, words := "contracting officer who determine that", evidence := .reading "contracting officer who determine that" "Singular subject 'A contracting officer' requires 'determines' instead of 'determine'.", note := "Singular subject 'A contracting officer' requires 'determines' instead of 'determine'." }
+noncomputable def f_efde7d4849fb : Fault := { id := "efde7d4849fb", kind := .typo, site := ⟨UsLaw.Cfr.T48.«s227.7103-13», "d/6/iii", some 22⟩, words := "contracting officer who determine that", evidence := .reading "contracting officer who determine that" "Singular subject 'A contracting officer' requires 'determines' instead of 'determine'.", note := "Singular subject 'A contracting officer' requires 'determines' instead of 'determine'." }
 /-- /us/cfr/t48/s227.7103-16/b: Typo in DFARS clause number: 252.227-7103 should be 252.227-7013. -/
 noncomputable def f_b9c04829d513 : Fault := { id := "b9c04829d513", kind := .typo, site := ⟨UsLaw.Cfr.T48.«s227.7103-16», "b", some 1⟩, words := "clause at 252.227-7103, Rights in Technical", evidence := .reading "clause at 252.227-7103, Rights in Technical" "Typo in DFARS clause number: 252.227-7103 should be 252.227-7013.", note := "Typo in DFARS clause number: 252.227-7103 should be 252.227-7013." }
 /-- /us/cfr/t48/s227.7103-4/a: Typo 'under and irrevocable license' instead of 'under an irrevocable license'. -/

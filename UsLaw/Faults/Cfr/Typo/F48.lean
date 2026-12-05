@@ -1,31 +1,27 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T32.S1
-import UsLaw.Cfr.T32.S7
-import UsLaw.Cfr.T32.S8
+import UsLaw.Cfr.T32.S10
+import UsLaw.Cfr.T32.S11
+import UsLaw.Cfr.T32.S12
 import UsLaw.Cfr.T32.S9
-import UsLaw.Cfr.T33.S13
-import UsLaw.Cfr.T33.S15
-import UsLaw.Cfr.T33.S2
-import UsLaw.Cfr.T33.S3
-import UsLaw.Cfr.T33.S4
-import UsLaw.Cfr.T33.S8
-import UsLaw.Cfr.T33.S9
+import UsLaw.Cfr.T33.A0
+import UsLaw.Cfr.T33.S0
+import UsLaw.Cfr.T33.S1
 
 namespace UsLaw.Faults.Cfr.Typo.F48
 open UsLaw
 
 /-- /us/cfr/t32/s68.6/c/8/iv/C: 'the schools accreditation agencies requirements' omits possessive apostrophes and uses plural 'agencies' instead of possessive 'agency's'. -/
 noncomputable def f_fcb7df1e4fa2 : Fault := { id := "fcb7df1e4fa2", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s68.6», "c/8/iv/C", some 121⟩, words := "schools accreditation agencies requirements", evidence := .reading "schools accreditation agencies requirements" "'the schools accreditation agencies requirements' omits possessive apostrophes and uses plural 'agencies' instead of possessive 'agency's'.", note := "'the schools accreditation agencies requirements' omits possessive apostrophes and uses plural 'agencies' instead of possessive 'agency's'." }
-/-- /us/cfr/t32/s70.10/d/iv/C: Extraneous word 'be' in 'must be set forth the reasons'. -/
-noncomputable def f_21ce9ae48363 : Fault := { id := "21ce9ae48363", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s70.10», "d/iv/C", some 21⟩, words := "response to the complaint must be set forth", evidence := .reading "response to the complaint must be set forth" "Extraneous word 'be' in 'must be set forth the reasons'.", note := "Extraneous word 'be' in 'must be set forth the reasons'." }
-/-- /us/cfr/t32/s70.10/d/v/A: Missing period between '32 CFR part 70' and 'Decisional documents'. -/
-noncomputable def f_70a64ea42a67 : Fault := { id := "70a64ea42a67", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s70.10», "d/v/A", some 25⟩, words := "in 32 CFR part 70 Decisional documents", evidence := .reading "in 32 CFR part 70 Decisional documents" "Missing period between '32 CFR part 70' and 'Decisional documents'.", note := "Missing period between '32 CFR part 70' and 'Decisional documents'." }
-/-- /us/cfr/t32/s70.10/d/v/G: Typo 'fact' instead of 'face' in 'apparent on the fact of the decisional document'. -/
-noncomputable def f_8bbd9b771fd8 : Fault := { id := "8bbd9b771fd8", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s70.10», "d/v/G", some 31⟩, words := "apparent on the fact of the decisional document", evidence := .reading "apparent on the fact of the decisional document" "Typo 'fact' instead of 'face' in 'apparent on the fact of the decisional document'.", note := "Typo 'fact' instead of 'face' in 'apparent on the fact of the decisional document'." }
+/-- /us/cfr/t32/s70.10/d/1/iv/C: Extraneous word 'be' in 'must be set forth the reasons'. -/
+noncomputable def f_21ce9ae48363 : Fault := { id := "21ce9ae48363", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s70.10», "d/1/iv/C", some 25⟩, words := "response to the complaint must be set forth", evidence := .reading "response to the complaint must be set forth" "Extraneous word 'be' in 'must be set forth the reasons'.", note := "Extraneous word 'be' in 'must be set forth the reasons'." }
+/-- /us/cfr/t32/s70.10/d/1/v/A: Missing period between '32 CFR part 70' and 'Decisional documents'. -/
+noncomputable def f_70a64ea42a67 : Fault := { id := "70a64ea42a67", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s70.10», "d/1/v/A", some 29⟩, words := "in 32 CFR part 70 Decisional documents", evidence := .reading "in 32 CFR part 70 Decisional documents" "Missing period between '32 CFR part 70' and 'Decisional documents'.", note := "Missing period between '32 CFR part 70' and 'Decisional documents'." }
+/-- /us/cfr/t32/s70.10/d/1/v/G: Typo 'fact' instead of 'face' in 'apparent on the fact of the decisional document'. -/
+noncomputable def f_8bbd9b771fd8 : Fault := { id := "8bbd9b771fd8", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s70.10», "d/1/v/G", some 35⟩, words := "apparent on the fact of the decisional document", evidence := .reading "apparent on the fact of the decisional document" "Typo 'fact' instead of 'face' in 'apparent on the fact of the decisional document'.", note := "Typo 'fact' instead of 'face' in 'apparent on the fact of the decisional document'." }
 /-- /us/cfr/t32/s705.11/e: Typographical error: 'Inquires' should be 'Inquiries'. -/
 noncomputable def f_ef7baaabfc3a : Fault := { id := "ef7baaabfc3a", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s705.11», "e", some 4⟩, words := "Inquires regarding the sale of", evidence := .reading "Inquires regarding the sale of" "Typographical error: 'Inquires' should be 'Inquiries'.", note := "Typographical error: 'Inquires' should be 'Inquiries'." }
-/-- /us/cfr/t32/s705.16/ii/B/3/c/1: "appropirate" is a clear typographical error for "appropriate". -/
-noncomputable def f_ea819fdbb239 : Fault := { id := "ea819fdbb239", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s705.16», "ii/B/3/c/1", some 10⟩, words := "will assure that appropirate news", evidence := .reading "will assure that appropirate news" "\"appropirate\" is a clear typographical error for \"appropriate\".", note := "\"appropirate\" is a clear typographical error for \"appropriate\"." }
+/-- /us/cfr/t32/s705.16/c/1: "appropirate" is a clear typographical error for "appropriate". -/
+noncomputable def f_ea819fdbb239 : Fault := { id := "ea819fdbb239", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s705.16», "c/1", some 25⟩, words := "will assure that appropirate news", evidence := .reading "will assure that appropirate news" "\"appropirate\" is a clear typographical error for \"appropriate\".", note := "\"appropirate\" is a clear typographical error for \"appropriate\"." }
 /-- /us/cfr/t32/s705.18/e/4: "reltaions" is a clear typographical error for "relations". -/
 noncomputable def f_6be13233cf60 : Fault := { id := "6be13233cf60", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s705.18», "e/4", some 17⟩, words := "support for a community reltaions program", evidence := .reading "support for a community reltaions program" "\"reltaions\" is a clear typographical error for \"relations\".", note := "\"reltaions\" is a clear typographical error for \"relations\"." }
 /-- /us/cfr/t32/s705.21/b: "resoures" is a clear typographical error for "resources" (and "Request" should be plural "Requests"). -/
@@ -96,8 +92,8 @@ noncomputable def f_7103840e13b9 : Fault := { id := "7103840e13b9", kind := .typ
 noncomputable def f_33fab4ebb605 : Fault := { id := "33fab4ebb605", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s724.903», "c/2/iii", some 24⟩, words := "in authority which constiute a clear", evidence := .reading "in authority which constiute a clear" "\"constiute\" is a clear typographical error for \"constitute\".", note := "\"constiute\" is a clear typographical error for \"constitute\"." }
 /-- /us/cfr/t32/s725.3/a: Opening bracket before 'hereafter' has no matching closing bracket. -/
 noncomputable def f_cc47ab66c58e : Fault := { id := "cc47ab66c58e", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s725.3», "a", some 0⟩, words := "their respective delegates [hereafter “determining authorities”", evidence := .reading "their respective delegates [hereafter “determining authorities”" "Opening bracket before 'hereafter' has no matching closing bracket.", note := "Opening bracket before 'hereafter' has no matching closing bracket." }
-/-- /us/cfr/t32/s725.6/ii: 'CFR 257.5(c)' omits the required CFR title number (32). -/
-noncomputable def f_09c2cd21e4e4 : Fault := { id := "09c2cd21e4e4", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s725.6», "ii", some 11⟩, words := "CFR 257.5(c)", evidence := .reading "CFR 257.5(c)" "'CFR 257.5(c)' omits the required CFR title number (32).", note := "'CFR 257.5(c)' omits the required CFR title number (32)." }
+/-- /us/cfr/t32/s725.6/d/1/ii: 'CFR 257.5(c)' omits the required CFR title number (32). -/
+noncomputable def f_09c2cd21e4e4 : Fault := { id := "09c2cd21e4e4", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s725.6», "d/1/ii", some 13⟩, words := "CFR 257.5(c)", evidence := .reading "CFR 257.5(c)" "'CFR 257.5(c)' omits the required CFR title number (32).", note := "'CFR 257.5(c)' omits the required CFR title number (32)." }
 /-- /us/cfr/t32/s73.4/c/1: 'to a panels' contains an extraneous singular article before a plural noun. -/
 noncomputable def f_deaea424e24a : Fault := { id := "deaea424e24a", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s73.4», "c/1", some 8⟩, words := "Appoint DARB members to a panels", evidence := .reading "Appoint DARB members to a panels" "'to a panels' contains an extraneous singular article before a plural noun.", note := "'to a panels' contains an extraneous singular article before a plural noun." }
 /-- /us/cfr/t32/s73.6/a/4: The preposition 'to' is missing in 'returned the Military Department's BCM/NR'. -/
@@ -122,8 +118,8 @@ noncomputable def f_b46576b3d064 : Fault := { id := "b46576b3d064", kind := .typ
 noncomputable def f_37ecc20f6306 : Fault := { id := "37ecc20f6306", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s79.6», "c/4/i/A/1", some 54⟩, words := "multidisciplinary inspection whose team that includes parent", evidence := .reading "multidisciplinary inspection whose team that includes parent" "The phrase 'whose team that includes' contains an ungrammatical extra 'that'.", note := "The phrase 'whose team that includes' contains an ungrammatical extra 'that'." }
 /-- /us/cfr/t32/s842.112/b/7: 'thirty party's' is an obvious typographical error for 'third party's'. -/
 noncomputable def f_d1604380d4e5 : Fault := { id := "d1604380d4e5", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s842.112», "b/7", some 19⟩, words := "virtually all of the thirty party's assets", evidence := .reading "virtually all of the thirty party's assets" "'thirty party's' is an obvious typographical error for 'third party's'.", note := "'thirty party's' is an obvious typographical error for 'third party's'." }
-/-- /us/cfr/t32/s842.25/h/4/i: "abandonmnet" is a misspelling of "abandonment". -/
-noncomputable def f_7c41235c14de : Fault := { id := "7c41235c14de", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s842.25», "h/4/i", some 44⟩, words := "surrender or abandonmnet of", evidence := .reading "surrender or abandonmnet of" "\"abandonmnet\" is a misspelling of \"abandonment\".", note := "\"abandonmnet\" is a misspelling of \"abandonment\"." }
+/-- /us/cfr/t32/s842.25/i: "abandonmnet" is a misspelling of "abandonment". -/
+noncomputable def f_7c41235c14de : Fault := { id := "7c41235c14de", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s842.25», "i", some 44⟩, words := "surrender or abandonmnet of", evidence := .reading "surrender or abandonmnet of" "\"abandonmnet\" is a misspelling of \"abandonment\".", note := "\"abandonmnet\" is a misspelling of \"abandonment\"." }
 /-- /us/cfr/t32/s842.33/a: Extraneous word "is" in "A claim is must be filed". -/
 noncomputable def f_a1d1d8839cf9 : Fault := { id := "a1d1d8839cf9", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s842.33», "a", some 0⟩, words := "A claim is must be filed", evidence := .reading "A claim is must be filed" "Extraneous word \"is\" in \"A claim is must be filed\".", note := "Extraneous word \"is\" in \"A claim is must be filed\"." }
 /-- /us/cfr/t32/s842.54/b: Paragraphs (b)(1) and (b)(2) duplicate paragraphs (a)(1) and (a)(2) almost verbatim. -/
@@ -156,8 +152,8 @@ noncomputable def f_ccba6e2dbde7 : Fault := { id := "ccba6e2dbde7", kind := .typ
 noncomputable def f_3555abf949fa : Fault := { id := "3555abf949fa", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s865.112», "f/3/vi", some 21⟩, words := "statute or regulation is a particular", evidence := .reading "statute or regulation is a particular" "\"is a particular\" is a typo for \"in a particular\".", note := "\"is a particular\" is a typo for \"in a particular\"." }
 /-- /us/cfr/t32/s865.113/b: 'dicharge' is a typo for 'discharge'. -/
 noncomputable def f_35e0346723ef : Fault := { id := "35e0346723ef", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s865.113», "b", some 1⟩, words := "categories of dicharge review requests", evidence := .reading "categories of dicharge review requests" "'dicharge' is a typo for 'discharge'.", note := "'dicharge' is a typo for 'discharge'." }
-/-- /us/cfr/t32/s865.113/ii: 'Master' is a typo for 'Matter', as used elsewhere in the section ('matter adopted'). -/
-noncomputable def f_c182f951bbeb : Fault := { id := "c182f951bbeb", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s865.113», "ii", some 21⟩, words := "Included in Master Adopted From", evidence := .reading "Included in Master Adopted From" "'Master' is a typo for 'Matter', as used elsewhere in the section ('matter adopted').", note := "'Master' is a typo for 'Matter', as used elsewhere in the section ('matter adopted')." }
+/-- /us/cfr/t32/s865.113/i/2/ii: 'Master' is a typo for 'Matter', as used elsewhere in the section ('matter adopted'). -/
+noncomputable def f_c182f951bbeb : Fault := { id := "c182f951bbeb", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s865.113», "i/2/ii", some 21⟩, words := "Included in Master Adopted From", evidence := .reading "Included in Master Adopted From" "'Master' is a typo for 'Matter', as used elsewhere in the section ('matter adopted').", note := "'Master' is a typo for 'Matter', as used elsewhere in the section ('matter adopted')." }
 /-- /us/cfr/t32/s865.114/b: "decument" is a typo for "document". -/
 noncomputable def f_adcea34c8b4e : Fault := { id := "adcea34c8b4e", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s865.114», "b", some 1⟩, words := "decisional decument shall contain", evidence := .reading "decisional decument shall contain" "\"decument\" is a typo for \"document\".", note := "\"decument\" is a typo for \"document\"." }
 /-- /us/cfr/t32/s865.120/d: The word 'blind' is an obvious typographical error for 'bind'. -/
@@ -208,12 +204,12 @@ noncomputable def f_798c025f4e3d : Fault := { id := "798c025f4e3d", kind := .typ
 noncomputable def f_5ee0b7ea4c41 : Fault := { id := "5ee0b7ea4c41", kind := .typo, site := ⟨UsLaw.Cfr.T33.«s110.130», "a/2", some 2⟩, words := "thence to copied 44°24′11″ N", evidence := .reading "thence to copied 44°24′11″ N" "The stray word \"copied\" erroneously appears before the coordinate.", note := "The stray word \"copied\" erroneously appears before the coordinate." }
 /-- /us/cfr/t33/s110.136/a/1: "Longtitude" is a misspelling of "Longitude". -/
 noncomputable def f_d38ca7b6eefd : Fault := { id := "d38ca7b6eefd", kind := .typo, site := ⟨UsLaw.Cfr.T33.«s110.136», "a/1", some 1⟩, words := "Latitude Longtitude 44°28′26.9″ N", evidence := .reading "Latitude Longtitude 44°28′26.9″ N" "\"Longtitude\" is a misspelling of \"Longitude\".", note := "\"Longtitude\" is a misspelling of \"Longitude\"." }
-/-- /us/cfr/t33/s110.157/ii: The words 'to the' are erroneously doubled in 'thence south to the to the north edge'. -/
-noncomputable def f_bb7eebc823a0 : Fault := { id := "bb7eebc823a0", kind := .typo, site := ⟨UsLaw.Cfr.T33.«s110.157», "ii", some 1⟩, words := "thence south to the to the north edge", evidence := .reading "thence south to the to the north edge" "The words 'to the' are erroneously doubled in 'thence south to the to the north edge'.", note := "The words 'to the' are erroneously doubled in 'thence south to the to the north edge'." }
+/-- /us/cfr/t33/s110.157/a/8/ii: The words 'to the' are erroneously doubled in 'thence south to the to the north edge'. -/
+noncomputable def f_bb7eebc823a0 : Fault := { id := "bb7eebc823a0", kind := .typo, site := ⟨UsLaw.Cfr.T33.«s110.157», "a/8/ii", some 10⟩, words := "thence south to the to the north edge", evidence := .reading "thence south to the to the north edge" "The words 'to the' are erroneously doubled in 'thence south to the to the north edge'.", note := "The words 'to the' are erroneously doubled in 'thence south to the to the north edge'." }
 /-- /us/cfr/t33/s110.159/a: "Longtitude" is a misspelling of "Longitude". -/
 noncomputable def f_2e6f83385f6a : Fault := { id := "2e6f83385f6a", kind := .typo, site := ⟨UsLaw.Cfr.T33.«s110.159», "a", some 0⟩, words := "Latitude Longtitude 38°58′37.3″ N", evidence := .reading "Latitude Longtitude 38°58′37.3″ N" "\"Longtitude\" is a misspelling of \"Longitude\".", note := "\"Longtitude\" is a misspelling of \"Longitude\"." }
 /-- /us/cfr/t33/s110.159/b/1: 'boundry' is a misspelling of 'boundary'. -/
-noncomputable def f_2ee7537af3dd : Fault := { id := "2ee7537af3dd", kind := .typo, site := ⟨UsLaw.Cfr.T33.«s110.159», "b/1", some 2⟩, words := "southern boundry of the cable area", evidence := .reading "southern boundry of the cable area" "'boundry' is a misspelling of 'boundary'.", note := "'boundry' is a misspelling of 'boundary'." }
+noncomputable def f_2ee7537af3dd : Fault := { id := "2ee7537af3dd", kind := .typo, site := ⟨UsLaw.Cfr.T33.«s110.159», "b/1", some 7⟩, words := "southern boundry of the cable area", evidence := .reading "southern boundry of the cable area" "'boundry' is a misspelling of 'boundary'.", note := "'boundry' is a misspelling of 'boundary'." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
 theorem ok0 : [f_fcb7df1e4fa2, f_21ce9ae48363, f_70a64ea42a67, f_8bbd9b771fd8, f_ef7baaabfc3a, f_ea819fdbb239, f_6be13233cf60, f_8354b734906d, f_e36938cc796d, f_45d902717e6a].all Fault.ok = true := by decide +kernel

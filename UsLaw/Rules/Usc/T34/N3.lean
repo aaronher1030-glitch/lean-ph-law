@@ -2,17 +2,17 @@ import UsLaw.Kernel.Norm
 import UsLaw.Usc.T18.S0
 import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T18.S2
-import UsLaw.Usc.T22.S9
-import UsLaw.Usc.T25.S7
-import UsLaw.Usc.T26.S1
-import UsLaw.Usc.T29.S1
+import UsLaw.Usc.T22.S11
+import UsLaw.Usc.T25.S4
+import UsLaw.Usc.T25.S6
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T29.S3
 import UsLaw.Usc.T34.S0
 import UsLaw.Usc.T34.S1
-import UsLaw.Usc.T42.S1
-import UsLaw.Usc.T42.S20
+import UsLaw.Usc.T42.S0
+import UsLaw.Usc.T42.S16
 import UsLaw.Usc.T42.S21
-import UsLaw.Usc.T42.S3
-import UsLaw.Usc.T43.S3
+import UsLaw.Usc.T43.S1
 
 namespace UsLaw.Rules.Usc.T34.N3
 open UsLaw
@@ -137,7 +137,7 @@ noncomputable def c_s12291 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s12291», "a/32/B/ii", some 97⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s12291», "a/32/C", some 98⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s12291», "a/33", some 99⟩, rules := [{ kind := .definition, who := "rural State", what := "State with density <= 57 per sq mi or largest county < 250,000", quote := "State that has a population density of 57" }] },
-      { loc := ⟨UsLaw.Usc.T34.«s12291», "a/34", some 100⟩, rules := [{ kind := .definition, who := "sex trafficking", what := "conduct proscribed by referenced section regardless of jurisdictional hook", refs := [⟨UsLaw.Usc.T18.«s1591», "", none⟩], quote := "any conduct proscribed by [ref], whether or" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s12291», "a/34", some 100⟩, rules := [{ kind := .definition, who := "sex trafficking", what := "conduct proscribed by referenced section regardless of jurisdictional hook", refs := [⟨UsLaw.Usc.T18.«s1591», "", none⟩], quote := "any conduct proscribed by section 1591 of title 18, whether or" }] },
       { loc := ⟨UsLaw.Usc.T34.«s12291», "a/35", some 101⟩, rules := [{ kind := .definition, who := "sexual assault", what := "nonconsensual sexual act proscribed by Federal, tribal, or State law", quote := "any nonconsensual sexual act proscribed by Federal" }] },
       { loc := ⟨UsLaw.Usc.T34.«s12291», "a/36", some 102⟩, rules := [{ kind := .definition, who := "stalking", what := "course of conduct causing reasonable fear for safety or substantial distress", quote := "engaging in a course of conduct directed at" }] },
       { loc := ⟨UsLaw.Usc.T34.«s12291», "a/36/A", some 103⟩, rules := [] },
@@ -236,7 +236,7 @@ noncomputable def c_s12291 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s12291», "b/15/A/v/I", some 196⟩, rules := [{ kind := .duty, who := "Attorney General", what := "deposit improperly awarded grant amount into Treasury General Fund", cond := ["entity awarded funds during 2-year barred period"], quote := "deposit an amount equal to the grant funds" }] },
       { loc := ⟨UsLaw.Usc.T34.«s12291», "b/15/A/v/II", some 197⟩, rules := [{ kind := .duty, who := "Attorney General", what := "seek to recoup repayment costs from erroneously awarded grant recipient", cond := ["entity awarded funds during 2-year barred period"], quote := "seek to recoup the costs of the repayment" }] },
       { loc := ⟨UsLaw.Usc.T34.«s12291», "b/15/B", some 198⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T34.«s12291», "b/15/B/i", some 199⟩, rules := [{ kind := .definition, who := "nonprofit organization", what := "organization described in 26 U.S.C. 501(c)(3) exempt under 501(a)", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩], quote := "organization that is described in [ref] and is" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s12291», "b/15/B/i", some 199⟩, rules := [{ kind := .definition, who := "nonprofit organization", what := "organization described in 26 U.S.C. 501(c)(3) exempt under 501(a)", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩], quote := "organization that is described in section 501(c)(3) of title 26 and is" }] },
       { loc := ⟨UsLaw.Usc.T34.«s12291», "b/15/B/ii", some 200⟩, rules := [{ kind := .prohibition, who := "Attorney General", what := "award grant under this Act to nonprofit holding offshore accounts to avoid 26 U.S.C. 511 tax", refs := [⟨UsLaw.Usc.T26.«s511», "", none⟩], quote := "The Attorney General may not award a grant" }] },
       { loc := ⟨UsLaw.Usc.T34.«s12291», "b/15/B/iii", some 201⟩, rules := [{ kind := .duty, who := "nonprofit organization", what := "disclose compensation process in grant application if using rebuttable presumption procedures", quote := "Each nonprofit organization that is awarded a grant" }] },
       { loc := ⟨UsLaw.Usc.T34.«s12291», "b/15/C", some 202⟩, rules := [] },
@@ -462,7 +462,7 @@ noncomputable def c_s12361 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s12361», "e/1", some 9⟩, rules := [{ kind := .effect, who := "person", what := "not entitled to cause of action for random acts", refs := [⟨UsLaw.Usc.T34.«s12361», "c", some 2⟩, ⟨UsLaw.Usc.T34.«s12361», "d", some 3⟩], quote := "Nothing in this section entitles a" }] },
       { loc := ⟨UsLaw.Usc.T34.«s12361», "e/2", some 10⟩, rules := [{ kind := .effect, who := "claimant", what := "no prior criminal action required for cause of action", refs := [⟨UsLaw.Usc.T34.«s12361», "c", some 2⟩], quote := "Nothing in this section requires a" }] },
       { loc := ⟨UsLaw.Usc.T34.«s12361», "e/3", some 11⟩, rules := [{ kind := .effect, who := "Federal and State courts", what := "concurrent jurisdiction over actions brought pursuant to part", quote := "Federal and State courts shall have" }] },
-      { loc := ⟨UsLaw.Usc.T34.«s12361», "e/4", some 12⟩, rules := [{ kind := .effect, who := "courts of United States", what := "no supplemental jurisdiction over divorce, alimony, custody", refs := [⟨UsLaw.Usc.T34.«s12361», "c", some 2⟩], quote := "Neither [ref] nor subsection (c)" }] }],
+      { loc := ⟨UsLaw.Usc.T34.«s12361», "e/4", some 12⟩, rules := [{ kind := .effect, who := "courts of United States", what := "no supplemental jurisdiction over divorce, alimony, custody", refs := [⟨UsLaw.Usc.T34.«s12361», "c", some 2⟩], quote := "Neither section 1367 of title 28 nor subsection (c)" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s12371 : Coverage :=
@@ -1569,7 +1569,7 @@ noncomputable def c_s12554 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s12554», "b/1", some 4⟩, rules := [{ kind := .duty, who := "State plan", what := "contain interagency cooperation assurances", quote := "contain assurances that the lead agency" }] },
       { loc := ⟨UsLaw.Usc.T34.«s12554», "b/2", some 5⟩, rules := [{ kind := .duty, who := "State plan", what := "contain assurances State will advertise assistance", quote := "contain assurances that the State shall advertise" }] },
       { loc := ⟨UsLaw.Usc.T34.«s12554», "b/3", some 6⟩, rules := [{ kind := .duty, who := "State plan", what := "contain assurances State will screen and select personnel", quote := "contain assurances that the State shall screen" }] },
-      { loc := ⟨UsLaw.Usc.T34.«s12554», "b/4", some 7⟩, rules := [{ kind := .duty, who := "State plan", what := "meet requirements of referenced provision", quote := "meet the requirements of [ref]." }] }],
+      { loc := ⟨UsLaw.Usc.T34.«s12554», "b/4", some 7⟩, rules := [{ kind := .duty, who := "State plan", what := "meet requirements of referenced provision", quote := "meet the requirements of section 12559 of this title." }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
 noncomputable def c_s12555 : Coverage :=
@@ -2520,7 +2520,7 @@ noncomputable def c_s20123 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s20123», "e", some 22⟩, rules := [{ kind := .procedure, who := "eligible entity", what := "submit grant application to OVW Director", quote := "shall submit an application to the" }] },
       { loc := ⟨UsLaw.Usc.T34.«s20123», "f", some 23⟩, rules := [{ kind := .duty, who := "recipient of grant", what := "submit report describing activities to OVW Director", quote := "shall submit to the Director of" }] },
       { loc := ⟨UsLaw.Usc.T34.«s20123», "g", some 24⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize additional appropriations for underserved populations grants", when := "fiscal years 2023 through 2027", amt := "$6,000,000 per fiscal year", refs := [⟨UsLaw.Usc.T34.«s20123», "a/1", some 1⟩], quote := "authorized to be appropriated to carry" }] },
-      { loc := ⟨UsLaw.Usc.T34.«s20123», "h", some 25⟩, rules := [{ kind := .other, who := "this section", what := "apply definitions and grant conditions from reference", quote := "definitions and grant conditions in [ref]" }] }],
+      { loc := ⟨UsLaw.Usc.T34.«s20123», "h", some 25⟩, rules := [{ kind := .other, who := "this section", what := "apply definitions and grant conditions from reference", quote := "definitions and grant conditions in section 12291 of this title" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_s20124 : Coverage :=

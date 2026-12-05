@@ -1,7 +1,7 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Usc.T26.S5
-import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T29.S0
+import UsLaw.Usc.T28.S0
+import UsLaw.Usc.T29.S1
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T31.S1
 import UsLaw.Usc.T40.S0
@@ -175,7 +175,7 @@ noncomputable def c_s3708 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T41.«s3708», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s3708», "a/1", some 1⟩, rules := [{ kind := .duty, who := "procuring activity", what := "establish protest file and provide reasonable access to actual or prospective offerors", cond := ["protest filed under title 31 chapter 35 subchapter V", "actual or prospective offeror requests"], quote := "file of the protest shall be established" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s3708», "a/2", some 2⟩, rules := [{ kind := .permission, who := "procuring activity", what := "redact exempt information in protest file", exc := ["applicable protective order provides otherwise"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T41.«s3708», "a/1", some 1⟩], quote := "Information exempt from disclosure under [ref] may" }] },
+      { loc := ⟨UsLaw.Usc.T41.«s3708», "a/2", some 2⟩, rules := [{ kind := .permission, who := "procuring activity", what := "redact exempt information in protest file", exc := ["applicable protective order provides otherwise"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T41.«s3708», "a/1", some 1⟩], quote := "Information exempt from disclosure under section 552 of title 5 may" }] },
       { loc := ⟨UsLaw.Usc.T41.«s3708», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s3708», "b/1", some 4⟩, rules := [{ kind := .power, who := "head of an executive agency", what := "take actions in 31 U.S.C. 3554(b)(1)(A)–(F) upon unlawful procurement determination", refs := [⟨UsLaw.Usc.T31.«s3554», "b/1", some 6⟩], quote := "take any action set out in" }] },
       { loc := ⟨UsLaw.Usc.T41.«s3708», "b/2", some 5⟩, rules := [{ kind := .power, who := "head of an executive agency", what := "pay costs under 31 U.S.C. 3554(c)(1) within limits in 3554(c)(2)", refs := [⟨UsLaw.Usc.T31.«s3554», "c/1", some 18⟩, ⟨UsLaw.Usc.T31.«s3554», "c/2", some 21⟩], quote := "pay costs described in paragraph (1)" }] }],
@@ -306,7 +306,7 @@ noncomputable def c_s4103 : Coverage :=
       { loc := ⟨UsLaw.Usc.T41.«s4103», "d/1", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s4103», "d/1/A", some 8⟩, rules := [{ kind := .power, who := "head of an executive agency", what := "award a single task or delivery order contract", quote := "award a single task or delivery" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4103», "d/1/B", some 9⟩, rules := [{ kind := .power, who := "head of an executive agency", what := "award separate task or delivery order contracts to multiple sources", cond := ["solicitation states option to do so"], quote := "award separate task or delivery order" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s4103», "d/2", some 10⟩, rules := [{ kind := .effect, who := "award of multiple task or delivery order contracts", what := "requires no determination under referenced law", refs := [⟨UsLaw.Usc.T41.«s4103», "d/1/B", some 9⟩], quote := "No determination under [ref] is required" }] },
+      { loc := ⟨UsLaw.Usc.T41.«s4103», "d/2", some 10⟩, rules := [{ kind := .effect, who := "award of multiple task or delivery order contracts", what := "requires no determination under referenced law", refs := [⟨UsLaw.Usc.T41.«s4103», "d/1/B", some 9⟩], quote := "No determination under section 3303 of this title is required" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4103», "d/3", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s4103», "d/3/A", some 12⟩, rules := [{ kind := .prohibition, who := "head of an executive agency", what := "not award task or delivery contract over $100,000,000 to single source", exc := ["written determination of specified condition"], amt := "$100,000,000", quote := "No task or delivery order contract" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4103», "d/3/A/i", some 13⟩, rules := [] },
@@ -347,7 +347,7 @@ noncomputable def c_s4105 : Coverage :=
       { loc := ⟨UsLaw.Usc.T41.«s4105», "b/1", some 2⟩, rules := [{ kind := .power, who := "head of an executive agency", what := "enter into task order contract for advisory and assistance services", quote := "head of an executive agency may enter" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4105», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "head of an executive agency", what := "enter into advisory task order contract only under this section", quote := "services only under this section." }] },
       { loc := ⟨UsLaw.Usc.T41.«s4105», "c", some 4⟩, rules := [{ kind := .prohibition, who := "head of an executive agency", what := "task order contract period must not exceed 5 years", exc := ["longer period specifically authorized in law"], amt := "5 years", quote := "may not exceed 5 years unless" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s4105», "d", some 5⟩, rules := [{ kind := .duty, who := "notice", what := "reasonably describe scope, magnitude, and duration of proposed contract", quote := "notice required by [ref] and section" }] },
+      { loc := ⟨UsLaw.Usc.T41.«s4105», "d", some 5⟩, rules := [{ kind := .duty, who := "notice", what := "reasonably describe scope, magnitude, and duration of proposed contract", quote := "notice required by section 1708 of this title and section" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4105», "e", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T41.«s4105», "e/1", some 7⟩, rules := [{ kind := .duty, who := "solicitation", what := "include required services information", quote := "solicitation shall include the information" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4105», "e/2", some 8⟩, rules := [{ kind := .duty, who := "task order contract", what := "contain same information required in solicitation", refs := [⟨UsLaw.Usc.T41.«s4105», "e/1", some 7⟩], quote := "contract entered into under this section" }] },
@@ -519,7 +519,7 @@ noncomputable def c_s4307 : Coverage :=
 noncomputable def c_s4308 : Coverage :=
   { sec := UsLaw.Usc.T41.«s4308»,
     items := [
-      { loc := ⟨UsLaw.Usc.T41.«s4308», "", none⟩, rules := [{ kind := .penalty, who := "contractor", what := "be subject to statutory penalties for knowingly submitting unallowable costs", quote := "is subject to [ref] and [ref]" }] }],
+      { loc := ⟨UsLaw.Usc.T41.«s4308», "", none⟩, rules := [{ kind := .penalty, who := "contractor", what := "be subject to statutory penalties for knowingly submitting unallowable costs", quote := "is subject to section 287 of title 18 and section 3729 of title 31" }] }],
     worded := [none] }
 
 noncomputable def c_s4309 : Coverage :=
@@ -586,7 +586,7 @@ noncomputable def c_s4502 : Coverage :=
 noncomputable def c_s4503 : Coverage :=
   { sec := UsLaw.Usc.T41.«s4503»,
     items := [
-      { loc := ⟨UsLaw.Usc.T41.«s4503», "", none⟩, rules := [{ kind := .permission, who := "executive agency", what := "make advance payments", cond := ["adequate security obtained", "agency head determines public interest"], quote := "Advance payments under [ref] may be" }] }],
+      { loc := ⟨UsLaw.Usc.T41.«s4503», "", none⟩, rules := [{ kind := .permission, who := "executive agency", what := "make advance payments", cond := ["adequate security obtained", "agency head determines public interest"], quote := "Advance payments under section 4501 of this title may be" }] }],
     worded := [none] }
 
 noncomputable def c_s4504 : Coverage :=
@@ -600,10 +600,10 @@ noncomputable def c_s4504 : Coverage :=
 noncomputable def c_s4505 : Coverage :=
   { sec := UsLaw.Usc.T41.«s4505»,
     items := [
-      { loc := ⟨UsLaw.Usc.T41.«s4505», "a", some 0⟩, rules := [{ kind := .permission, who := "head of the executive agency", what := "make payments under terms customary in commercial marketplace", quote := "Payments under [ref] for commercial products" }] },
+      { loc := ⟨UsLaw.Usc.T41.«s4505», "a", some 0⟩, rules := [{ kind := .permission, who := "head of the executive agency", what := "make payments under terms customary in commercial marketplace", quote := "Payments under section 4501 of this title for commercial products" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4505», "b", some 1⟩, rules := [{ kind := .duty, who := "head of the executive agency", what := "obtain adequate security for payments", quote := "The head of the executive agency" },
         { kind := .effect, who := "lien in favor of the Federal Government", what := "lien is paramount to all others and effective immediately", cond := ["security is lien in Federal Government favor"], quote := "the lien is paramount to all" }] },
-      { loc := ⟨UsLaw.Usc.T41.«s4505», "c", some 2⟩, rules := [{ kind := .permission, who := "head of the executive agency", what := "make advance payments before performance of contract work", amt := "not more than 15 percent", quote := "Advance payments made under [ref] for" }] },
+      { loc := ⟨UsLaw.Usc.T41.«s4505», "c", some 2⟩, rules := [{ kind := .permission, who := "head of the executive agency", what := "make advance payments before performance of contract work", amt := "not more than 15 percent", quote := "Advance payments made under section 4501 of this title for" }] },
       { loc := ⟨UsLaw.Usc.T41.«s4505», "d", some 3⟩, rules := [{ kind := .exemption, who := "head of the executive agency", what := "exempt contract from conditions of sections 4503 and 4504", cond := ["inconsistent with commercial terms and conditions"], refs := [⟨UsLaw.Usc.T41.«s4503», "", none⟩, ⟨UsLaw.Usc.T41.«s4504», "", none⟩], quote := "need not be applied if they" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 

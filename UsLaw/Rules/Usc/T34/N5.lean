@@ -1,9 +1,9 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T28.S1
+import UsLaw.Usc.T18.S2
+import UsLaw.Usc.T18.S4
+import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T34.S2
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T5.S2
 
 namespace UsLaw.Rules.Usc.T34.N5
@@ -1800,7 +1800,7 @@ noncomputable def c_s40742 : Coverage :=
 noncomputable def c_s40743 : Coverage :=
   { sec := UsLaw.Usc.T34.«s40743»,
     items := [
-      { loc := ⟨UsLaw.Usc.T34.«s40743», "", none⟩, rules := [{ kind := .effect, who := "DNA profile or data", what := "expungement requirements apply to DNA collected pursuant to this subchapter", quote := "expungement requirements under [ref] shall" }] }],
+      { loc := ⟨UsLaw.Usc.T34.«s40743», "", none⟩, rules := [{ kind := .effect, who := "DNA profile or data", what := "expungement requirements apply to DNA collected pursuant to this subchapter", quote := "expungement requirements under section 12592(d) of this title shall" }] }],
     worded := [none] }
 
 noncomputable def c_s40744 : Coverage :=

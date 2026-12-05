@@ -1,42 +1,43 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T28.S3
 import UsLaw.Cfr.T28.S4
 import UsLaw.Cfr.T28.S5
-import UsLaw.Cfr.T28.S9
-import UsLaw.Cfr.T29.S0
+import UsLaw.Cfr.T28.S7
+import UsLaw.Cfr.T28.S8
+import UsLaw.Cfr.T29.A0
+import UsLaw.Cfr.T29.S1
+import UsLaw.Cfr.T29.S11
 import UsLaw.Cfr.T29.S12
 import UsLaw.Cfr.T29.S13
-import UsLaw.Cfr.T29.S14
-import UsLaw.Cfr.T29.S15
-import UsLaw.Cfr.T29.S16
-import UsLaw.Cfr.T29.S17
 import UsLaw.Cfr.T29.S18
-import UsLaw.Cfr.T29.S19
 import UsLaw.Cfr.T29.S2
-import UsLaw.Cfr.T29.S20
-import UsLaw.Cfr.T29.S21
+import UsLaw.Cfr.T29.S3
+import UsLaw.Cfr.T29.S4
+import UsLaw.Cfr.T29.S5
 import UsLaw.Cfr.T29.S6
+import UsLaw.Cfr.T29.S8
+import UsLaw.Cfr.T29.S9
 import UsLaw.Cfr.T30.S0
 import UsLaw.Cfr.T30.S1
 import UsLaw.Cfr.T30.S11
-import UsLaw.Cfr.T30.S13
-import UsLaw.Cfr.T30.S15
-import UsLaw.Cfr.T30.S18
-import UsLaw.Cfr.T30.S19
+import UsLaw.Cfr.T30.S12
+import UsLaw.Cfr.T30.S16
+import UsLaw.Cfr.T30.S4
+import UsLaw.Cfr.T30.S5
 import UsLaw.Cfr.T31.S0
-import UsLaw.Cfr.T31.S1
-import UsLaw.Cfr.T31.S17
+import UsLaw.Cfr.T31.S16
+import UsLaw.Cfr.T31.S2
 import UsLaw.Cfr.T31.S3
 import UsLaw.Cfr.T31.S4
+import UsLaw.Cfr.T31.S7
+import UsLaw.Cfr.T32.A0
+import UsLaw.Cfr.T32.S0
+import UsLaw.Cfr.T32.S10
 import UsLaw.Cfr.T32.S11
-import UsLaw.Cfr.T32.S12
 import UsLaw.Cfr.T32.S2
 import UsLaw.Cfr.T32.S3
-import UsLaw.Cfr.T32.S5
+import UsLaw.Cfr.T32.S4
 import UsLaw.Cfr.T32.S6
-import UsLaw.Cfr.T32.S7
 import UsLaw.Cfr.T32.S8
-import UsLaw.Cfr.T32.S9
 
 namespace UsLaw.Faults.Cfr.StaleName.F3
 open UsLaw
@@ -100,7 +101,7 @@ noncomputable def f_3f7184f4b3f9 : Fault := { id := "3f7184f4b3f9", kind := .sta
 /-- /us/cfr/t29/s1956.10/g: The U.S. Civil Service Commission was abolished by the Civil Service Reform Act of 1978. -/
 noncomputable def f_b794dbd4c284 : Fault := { id := "b794dbd4c284", kind := .staleName, site := ⟨UsLaw.Cfr.T29.«s1956.10», "g", some 11⟩, words := "U.S. Civil Service Commission", evidence := .reading "U.S. Civil Service Commission" "The U.S. Civil Service Commission was abolished by the Civil Service Reform Act of 1978.", note := "The U.S. Civil Service Commission was abolished by the Civil Service Reform Act of 1978." }
 /-- /us/cfr/t29/s1990.152/b: The Department of Health, Education, and Welfare was redesignated as the Department of Health and Human Services in 1979. -/
-noncomputable def f_d2e93a638319 : Fault := { id := "d2e93a638319", kind := .staleName, site := ⟨UsLaw.Cfr.T29.«s1990.152», "b", some 4⟩, words := "U.S. Department of Health, Education and Welfare", evidence := .reading "U.S. Department of Health, Education and Welfare" "The Department of Health, Education, and Welfare was redesignated as the Department of Health and Human Services in 1979.", note := "The Department of Health, Education, and Welfare was redesignated as the Department of Health and Human Services in 1979." }
+noncomputable def f_d2e93a638319 : Fault := { id := "d2e93a638319", kind := .staleName, site := ⟨UsLaw.Cfr.T29.«s1990.152», "b", some 6⟩, words := "U.S. Department of Health, Education and Welfare", evidence := .reading "U.S. Department of Health, Education and Welfare" "The Department of Health, Education, and Welfare was redesignated as the Department of Health and Human Services in 1979.", note := "The Department of Health, Education, and Welfare was redesignated as the Department of Health and Human Services in 1979." }
 /-- /us/cfr/t29/s2520.102-3/t/2: The Pension and Welfare Benefits Administration was renamed the Employee Benefits Security Administration in 2003, yet appears as current in the model statement. -/
 noncomputable def f_cb913ca2cb52 : Fault := { id := "cb913ca2cb52", kind := .staleName, site := ⟨UsLaw.Cfr.T29.«s2520.102-3», "t/2", some 36⟩, words := "Pension and Welfare Benefit Administration", evidence := .reading "Pension and Welfare Benefit Administration" "The Pension and Welfare Benefits Administration was renamed the Employee Benefits Security Administration in 2003, yet appears as current in the model statement.", note := "The Pension and Welfare Benefits Administration was renamed the Employee Benefits Security Administration in 2003, yet appears as current in the model statement." }
 /-- /us/cfr/t29/s2580.412-30: The Federal Home Loan Bank Board was abolished in 1989 by FIRREA. -/
@@ -135,18 +136,18 @@ noncomputable def f_f24f2c761aa4 : Fault := { id := "f24f2c761aa4", kind := .sta
 noncomputable def f_1411b5b1dbb6 : Fault := { id := "1411b5b1dbb6", kind := .staleName, site := ⟨UsLaw.Cfr.T30.«s715.18», "b/2", some 3⟩, words := "Mining Enforcement and Safety Administration", evidence := .reading "Mining Enforcement and Safety Administration" "The Mining Enforcement and Safety Administration was abolished and replaced by the Mine Safety and Health Administration (MSHA) in 1978.", note := "The Mining Enforcement and Safety Administration was abolished and replaced by the Mine Safety and Health Administration (MSHA) in 1978." }
 /-- /us/cfr/t30/s715.18/b/4: The Mining Enforcement and Safety Administration was abolished and replaced by the Mine Safety and Health Administration (MSHA) in 1978. -/
 noncomputable def f_cb6487a4b164 : Fault := { id := "cb6487a4b164", kind := .staleName, site := ⟨UsLaw.Cfr.T30.«s715.18», "b/4", some 14⟩, words := "Mining Enforcement and Safety Administration", evidence := .reading "Mining Enforcement and Safety Administration" "The Mining Enforcement and Safety Administration was abolished and replaced by the Mine Safety and Health Administration (MSHA) in 1978.", note := "The Mining Enforcement and Safety Administration was abolished and replaced by the Mine Safety and Health Administration (MSHA) in 1978." }
-/-- /us/cfr/t30/s715.19/ii/C: The Mining Enforcement and Safety Administration was abolished and replaced by the Mine Safety and Health Administration (MSHA) in 1978. -/
-noncomputable def f_4e2592ad5af3 : Fault := { id := "4e2592ad5af3", kind := .staleName, site := ⟨UsLaw.Cfr.T30.«s715.19», "ii/C", some 24⟩, words := "Mining Enforcement and Safety Administration", evidence := .reading "Mining Enforcement and Safety Administration" "The Mining Enforcement and Safety Administration was abolished and replaced by the Mine Safety and Health Administration (MSHA) in 1978.", note := "The Mining Enforcement and Safety Administration was abolished and replaced by the Mine Safety and Health Administration (MSHA) in 1978." }
+/-- /us/cfr/t30/s715.19/e/1/vii/C: The Mining Enforcement and Safety Administration was abolished and replaced by the Mine Safety and Health Administration (MSHA) in 1978. -/
+noncomputable def f_4e2592ad5af3 : Fault := { id := "4e2592ad5af3", kind := .staleName, site := ⟨UsLaw.Cfr.T30.«s715.19», "e/1/vii/C", some 31⟩, words := "Mining Enforcement and Safety Administration", evidence := .reading "Mining Enforcement and Safety Administration" "The Mining Enforcement and Safety Administration was abolished and replaced by the Mine Safety and Health Administration (MSHA) in 1978.", note := "The Mining Enforcement and Safety Administration was abolished and replaced by the Mine Safety and Health Administration (MSHA) in 1978." }
 /-- /us/cfr/t30/s717.18/b/2: The Mining Enforcement and Safety Administration was replaced by the Mine Safety and Health Administration in 1978 under the 1977 Act. -/
 noncomputable def f_ee6d0e86db24 : Fault := { id := "ee6d0e86db24", kind := .staleName, site := ⟨UsLaw.Cfr.T30.«s717.18», "b/2", some 3⟩, words := "Mining Enforcement and Safety Administration", evidence := .reading "Mining Enforcement and Safety Administration" "The Mining Enforcement and Safety Administration was replaced by the Mine Safety and Health Administration in 1978 under the 1977 Act.", note := "The Mining Enforcement and Safety Administration was replaced by the Mine Safety and Health Administration in 1978 under the 1977 Act." }
-/-- /us/cfr/t30/s717.18/ii: The Mining Enforcement and Safety Administration was replaced by the Mine Safety and Health Administration in 1978 under the 1977 Act. -/
-noncomputable def f_b149dce6ede7 : Fault := { id := "b149dce6ede7", kind := .staleName, site := ⟨UsLaw.Cfr.T30.«s717.18», "ii", some 5⟩, words := "Mining Enforcement, and Safety Administration", evidence := .reading "Mining Enforcement, and Safety Administration" "The Mining Enforcement and Safety Administration was replaced by the Mine Safety and Health Administration in 1978 under the 1977 Act.", note := "The Mining Enforcement and Safety Administration was replaced by the Mine Safety and Health Administration in 1978 under the 1977 Act." }
+/-- /us/cfr/t30/s717.18/b/3: The Mining Enforcement and Safety Administration was replaced by the Mine Safety and Health Administration in 1978 under the 1977 Act. -/
+noncomputable def f_b149dce6ede7 : Fault := { id := "b149dce6ede7", kind := .staleName, site := ⟨UsLaw.Cfr.T30.«s717.18», "b/3", some 4⟩, words := "Mining Enforcement, and Safety Administration", evidence := .reading "Mining Enforcement, and Safety Administration" "The Mining Enforcement and Safety Administration was replaced by the Mine Safety and Health Administration in 1978 under the 1977 Act.", note := "The Mining Enforcement and Safety Administration was replaced by the Mine Safety and Health Administration in 1978 under the 1977 Act." }
 /-- /us/cfr/t30/s800.21/a/4: The Federal Savings and Loan Insurance Corporation was abolished by FIRREA in 1989. -/
 noncomputable def f_aa5323ab39b7 : Fault := { id := "aa5323ab39b7", kind := .staleName, site := ⟨UsLaw.Cfr.T30.«s800.21», "a/4", some 4⟩, words := "Federal Savings and Loan Insurance Corporation", evidence := .reading "Federal Savings and Loan Insurance Corporation" "The Federal Savings and Loan Insurance Corporation was abolished by FIRREA in 1989.", note := "The Federal Savings and Loan Insurance Corporation was abolished by FIRREA in 1989." }
 /-- /us/cfr/t30/s800.21/d/4: The Federal Savings and Loan Insurance Corporation was abolished by FIRREA in 1989. -/
 noncomputable def f_f370ce3e6286 : Fault := { id := "f370ce3e6286", kind := .staleName, site := ⟨UsLaw.Cfr.T30.«s800.21», "d/4", some 20⟩, words := "Federal Savings and Loan Insurance Corporation", evidence := .reading "Federal Savings and Loan Insurance Corporation" "The Federal Savings and Loan Insurance Corporation was abolished by FIRREA in 1989.", note := "The Federal Savings and Loan Insurance Corporation was abolished by FIRREA in 1989." }
 /-- /us/cfr/t30/s816.200/c/iii: The Soil Conservation Service (named in c/i and c/ii) was renamed the Natural Resources Conservation Service in 1994. -/
-noncomputable def f_faa37f2cb49a : Fault := { id := "faa37f2cb49a", kind := .staleName, site := ⟨UsLaw.Cfr.T30.«s816.200», "c/iii", some 4⟩, words := "Soil Conservation Service", evidence := .reading "Soil Conservation Service" "The Soil Conservation Service (named in c/i and c/ii) was renamed the Natural Resources Conservation Service in 1994.", note := "The Soil Conservation Service (named in c/i and c/ii) was renamed the Natural Resources Conservation Service in 1994." }
+noncomputable def f_faa37f2cb49a : Fault := { id := "faa37f2cb49a", kind := .staleName, site := ⟨UsLaw.Cfr.T30.«s816.200», "c/iii", some 5⟩, words := "Soil Conservation Service", evidence := .reading "Soil Conservation Service" "The Soil Conservation Service (named in c/i and c/ii) was renamed the Natural Resources Conservation Service in 1994.", note := "The Soil Conservation Service (named in c/i and c/ii) was renamed the Natural Resources Conservation Service in 1994." }
 /-- /us/cfr/t31/s1010.100/r/4: The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act of 2010. -/
 noncomputable def f_3fa3edcd4b85 : Fault := { id := "3fa3edcd4b85", kind := .staleName, site := ⟨UsLaw.Cfr.T31.«s1010.100», "r/4", some 38⟩, words := "Office of Thrift Supervision", evidence := .reading "Office of Thrift Supervision" "The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act of 2010.", note := "The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act of 2010." }
 /-- /us/cfr/t31/s1010.350/f: The Office of Thrift Supervision was abolished in July 2011 under the Dodd-Frank Act. -/
@@ -215,16 +216,16 @@ noncomputable def f_271a6e79bd31 : Fault := { id := "271a6e79bd31", kind := .sta
 noncomputable def f_74ebb4d9004a : Fault := { id := "74ebb4d9004a", kind := .staleName, site := ⟨UsLaw.Cfr.T32.«s339.4», "a", some 0⟩, words := "Chief Management Officer, Department of Defense", evidence := .reading "Chief Management Officer, Department of Defense" "The DoD Chief Management Officer position was abolished by Pub. L. 116-283 § 901 on January 1, 2021.", note := "The DoD Chief Management Officer position was abolished by Pub. L. 116-283 § 901 on January 1, 2021." }
 /-- /us/cfr/t32/s339.7/c: Executive Orders 13771 and 13777 were revoked by Executive Order 13992 on January 20, 2021. -/
 noncomputable def f_70bc155a8192 : Fault := { id := "70bc155a8192", kind := .staleName, site := ⟨UsLaw.Cfr.T32.«s339.7», "c", some 6⟩, words := "E.O. 13771, and E.O. 13777", evidence := .reading "E.O. 13771, and E.O. 13777" "Executive Orders 13771 and 13777 were revoked by Executive Order 13992 on January 20, 2021.", note := "Executive Orders 13771 and 13777 were revoked by Executive Order 13992 on January 20, 2021." }
-/-- /us/cfr/t32/s552.18/ii: The Department of Health, Education, and Welfare was split into HHS and the Department of Education in 1979. -/
-noncomputable def f_e111d0952b24 : Fault := { id := "e111d0952b24", kind := .staleName, site := ⟨UsLaw.Cfr.T32.«s552.18», "ii", some 15⟩, words := "the Department of Health, Education, and Welfare", evidence := .reading "the Department of Health, Education, and Welfare" "The Department of Health, Education, and Welfare was split into HHS and the Department of Education in 1979.", note := "The Department of Health, Education, and Welfare was split into HHS and the Department of Education in 1979." }
+/-- /us/cfr/t32/s552.18/i/1/ii: The Department of Health, Education, and Welfare was split into HHS and the Department of Education in 1979. -/
+noncomputable def f_e111d0952b24 : Fault := { id := "e111d0952b24", kind := .staleName, site := ⟨UsLaw.Cfr.T32.«s552.18», "i/1/ii", some 15⟩, words := "the Department of Health, Education, and Welfare", evidence := .reading "the Department of Health, Education, and Welfare" "The Department of Health, Education, and Welfare was split into HHS and the Department of Education in 1979.", note := "The Department of Health, Education, and Welfare was split into HHS and the Department of Education in 1979." }
 /-- /us/cfr/t32/s623.1/g/3: The Federal Disaster Assistance Administration was abolished in 1979 (EO 12148) and its functions transferred to FEMA. -/
 noncomputable def f_4f5c2310367c : Fault := { id := "4f5c2310367c", kind := .staleName, site := ⟨UsLaw.Cfr.T32.«s623.1», "g/3", some 60⟩, words := "Federal Disaster Assistance Administration (FDAA)", evidence := .reading "Federal Disaster Assistance Administration (FDAA)" "The Federal Disaster Assistance Administration was abolished in 1979 (EO 12148) and its functions transferred to FEMA.", note := "The Federal Disaster Assistance Administration was abolished in 1979 (EO 12148) and its functions transferred to FEMA." }
-/-- /us/cfr/t32/s623.3/ii/C/2/ii: DCPA was abolished and merged into FEMA in 1979 under Executive Order 12127, yet is listed as a current office. -/
-noncomputable def f_d4e2716fa139 : Fault := { id := "d4e2716fa139", kind := .staleName, site := ⟨UsLaw.Cfr.T32.«s623.3», "ii/C/2/ii", some 48⟩, words := "Defense Civil Preparedness Agency (DCPA)", evidence := .reading "Defense Civil Preparedness Agency (DCPA)" "DCPA was abolished and merged into FEMA in 1979 under Executive Order 12127, yet is listed as a current office.", note := "DCPA was abolished and merged into FEMA in 1979 under Executive Order 12127, yet is listed as a current office." }
-/-- /us/cfr/t32/s623.4/ii/C: The Federal Disaster Assistance Administration (FDAA) was abolished in 1979 and its functions transferred to FEMA. -/
-noncomputable def f_9def40848862 : Fault := { id := "9def40848862", kind := .staleName, site := ⟨UsLaw.Cfr.T32.«s623.4», "ii/C", some 30⟩, words := "FDAA Regional Director", evidence := .reading "FDAA Regional Director" "The Federal Disaster Assistance Administration (FDAA) was abolished in 1979 and its functions transferred to FEMA.", note := "The Federal Disaster Assistance Administration (FDAA) was abolished in 1979 and its functions transferred to FEMA." }
-/-- /us/cfr/t32/s750.34/ii: The General Accounting Office was renamed the Government Accountability Office in 2004. -/
-noncomputable def f_17130fca843d : Fault := { id := "17130fca843d", kind := .staleName, site := ⟨UsLaw.Cfr.T32.«s750.34», "ii", some 10⟩, words := "United States General Accounting Office (GAO)", evidence := .reading "United States General Accounting Office (GAO)" "The General Accounting Office was renamed the Government Accountability Office in 2004.", note := "The General Accounting Office was renamed the Government Accountability Office in 2004." }
+/-- /us/cfr/t32/s623.3/d/2/ii: DCPA was abolished and merged into FEMA in 1979 under Executive Order 12127, yet is listed as a current office. -/
+noncomputable def f_d4e2716fa139 : Fault := { id := "d4e2716fa139", kind := .staleName, site := ⟨UsLaw.Cfr.T32.«s623.3», "d/2/ii", some 65⟩, words := "Defense Civil Preparedness Agency (DCPA)", evidence := .reading "Defense Civil Preparedness Agency (DCPA)" "DCPA was abolished and merged into FEMA in 1979 under Executive Order 12127, yet is listed as a current office.", note := "DCPA was abolished and merged into FEMA in 1979 under Executive Order 12127, yet is listed as a current office." }
+/-- /us/cfr/t32/s623.4/e/2/ii/C: The Federal Disaster Assistance Administration (FDAA) was abolished in 1979 and its functions transferred to FEMA. -/
+noncomputable def f_9def40848862 : Fault := { id := "9def40848862", kind := .staleName, site := ⟨UsLaw.Cfr.T32.«s623.4», "e/2/ii/C", some 36⟩, words := "FDAA Regional Director", evidence := .reading "FDAA Regional Director" "The Federal Disaster Assistance Administration (FDAA) was abolished in 1979 and its functions transferred to FEMA.", note := "The Federal Disaster Assistance Administration (FDAA) was abolished in 1979 and its functions transferred to FEMA." }
+/-- /us/cfr/t32/s750.34/c/2/ii: The General Accounting Office was renamed the Government Accountability Office in 2004. -/
+noncomputable def f_17130fca843d : Fault := { id := "17130fca843d", kind := .staleName, site := ⟨UsLaw.Cfr.T32.«s750.34», "c/2/ii", some 15⟩, words := "United States General Accounting Office (GAO)", evidence := .reading "United States General Accounting Office (GAO)" "The General Accounting Office was renamed the Government Accountability Office in 2004.", note := "The General Accounting Office was renamed the Government Accountability Office in 2004." }
 /-- /us/cfr/t32/s750.9: The General Accounting Office was renamed the Government Accountability Office in 2004. -/
 noncomputable def f_6567bdd60a24 : Fault := { id := "6567bdd60a24", kind := .staleName, site := ⟨UsLaw.Cfr.T32.«s750.9», "", none⟩, words := "disbursing office or the General Accounting Office", evidence := .reading "disbursing office or the General Accounting Office" "The General Accounting Office was renamed the Government Accountability Office in 2004.", note := "The General Accounting Office was renamed the Government Accountability Office in 2004." }
 /-- /us/cfr/t32/s761.4/b: The Defense Nuclear Agency was renamed in 1996 and merged into the Defense Threat Reduction Agency in 1998. -/

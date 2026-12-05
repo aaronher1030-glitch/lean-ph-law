@@ -1,2590 +1,1855 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T15.S2
 import UsLaw.Cfr.T15.S3
-import UsLaw.Cfr.T15.S4
-import UsLaw.Cfr.T22.S2
-import UsLaw.Cfr.T22.S3
-import UsLaw.Cfr.T27.S12
-import UsLaw.Cfr.T31.S8
-import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T18.S3
-import UsLaw.Usc.T22.S6
-import UsLaw.Usc.T42.S10
-import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T50.S4
-import UsLaw.Usc.T8.S0
+import UsLaw.Cfr.T32.S3
+import UsLaw.Usc.T13.S0
+import UsLaw.Usc.T15.S0
+import UsLaw.Usc.T15.S5
+import UsLaw.Usc.T16.S0
+import UsLaw.Usc.T16.S1
+import UsLaw.Usc.T16.S12
+import UsLaw.Usc.T16.S13
+import UsLaw.Usc.T16.S15
+import UsLaw.Usc.T16.S16
+import UsLaw.Usc.T16.S18
+import UsLaw.Usc.T16.S2
+import UsLaw.Usc.T16.S3
+import UsLaw.Usc.T16.S4
+import UsLaw.Usc.T16.S5
+import UsLaw.Usc.T19.S1
+import UsLaw.Usc.T19.S4
+import UsLaw.Usc.T22.S11
+import UsLaw.Usc.T22.S12
+import UsLaw.Usc.T22.S2
+import UsLaw.Usc.T22.S8
+import UsLaw.Usc.T28.S1
+import UsLaw.Usc.T30.S0
+import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T42.S2
+import UsLaw.Usc.T42.S25
+import UsLaw.Usc.T42.S31
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T50.S1
+import UsLaw.Usc.T50.S3
+import UsLaw.Usc.T50.S5
+import UsLaw.Usc.T51.S0
 
 namespace UsLaw.Rules.Cfr.T15.N8
 open UsLaw
 
-noncomputable def c_s719_6 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s719.6»,
+noncomputable def c_s4a_4 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s4a.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s719.6», "a", some 0⟩, rules := [{ kind := .duty, who := "respondent", what := "request hearing in writing", when := "within 15 business days from postmarked NOVA date", refs := [⟨UsLaw.Cfr.T15.«s719.8», "", none⟩], quote := "" },
-        { kind := .duty, who := "respondent", what := "answer NOVA, file with ALJ, and serve Office of Chief Counsel", when := "within 30 days from hearing request date", refs := [⟨UsLaw.Cfr.T15.«s719.8», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s719.6», "b", some 1⟩, rules := [{ kind := .duty, who := "respondent", what := "answer responsively, admit or deny allegations, and set forth defenses", quote := "" },
-        { kind := .effect, who := "unaddressed allegation", what := "deemed admitted", quote := "" },
-        { kind := .effect, who := "omitted defense", what := "deemed waived", exc := ["good cause shown"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s719.6», "c", some 2⟩, rules := [{ kind := .duty, who := "submitter", what := "submit request for hearing, answer, and papers in English", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s719.6», "d", some 3⟩, rules := [{ kind := .effect, who := "failure to file hearing request and answer", what := "waives right to appear and contest allegations", quote := "" },
-        { kind := .effect, who := "proposed order", what := "becomes final and unappealable", cond := ["no hearing requested and no answer provided"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.4», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Commerce and specifically delegated officials", what := "originally classify information as Secret or Confidential", quote := "" },
+        { kind := .prohibition, who := "Department of Commerce official", what := "originally classify information as Top Secret", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "limit original classification authority delegations to minimum required", quote := "" },
+        { kind := .duty, who := "Secretary of Commerce", what := "ensure designated subordinates have demonstrable and continuing need", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.4», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "make delegations of original classification authority in writing", quote := "" },
+        { kind := .prohibition, who := "delegated official", what := "redelegate original classification authority", exc := ["provided in E.O. 13526"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.4», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "identify delegated official by name or position", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.4», "e", some 4⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "report or make available delegations to ISOO Director", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.4», "f", some 5⟩, rules := [{ kind := .duty, who := "original classification authorities and their designates", what := "receive proper classification and declassification training", when := "at least once a calendar year", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s4a_5 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s4a.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.5», "a", some 0⟩, rules := [{ kind := .effect, who := "classified information", what := "remain classified no longer than ten years", exc := ["OCA determines sensitivity requires up to 25 years"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.5», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.5», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "declassify information when standards under EO 13526 not met", scope := "indefinite duration with incomplete/missing instructions", refs := [⟨UsLaw.Cfr.T15.«s4a.5», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.5», "b/2", some 3⟩, rules := [{ kind := .effect, who := "classified information", what := "declassify after 10 years from original classification", cond := ["standards for classification under EO 13526 met"], exc := ["OCA determines sensitivity requires up to 25 years"], scope := "indefinite duration with incomplete/missing instructions", refs := [⟨UsLaw.Cfr.T15.«s4a.5», "b", some 1⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s719_7 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s719.7»,
+noncomputable def c_s4a_6 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s4a.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s719.7», "", none⟩, rules := [{ kind := .permission, who := "respondent", what := "appear and participate personally, by officer, employee, partner, or counsel", quote := "" },
-        { kind := .duty, who := "counsel", what := "be good standing bar member or licensed in country of residence", cond := ["respondent represented by counsel"], quote := "" },
-        { kind := .duty, who := "respondent or representative", what := "file notice of appearance with ALJ or Office of Chief Counsel", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.6», "", none⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "declassify or downgrade information when national security permits", quote := "" },
+        { kind := .permission, who := "Department of Commerce", what := "exempt declassified information under FOIA or other law", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s719_8 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s719.8»,
+noncomputable def c_s4a_7 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s4a.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s719.8», "a", some 0⟩, rules := [{ kind := .procedure, who := "filer", what := "address ALJ papers to designated title and address", quote := "" },
-        { kind := .duty, who := "filer", what := "simultaneously serve copy of each filed paper on all parties", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s719.8», "b", some 1⟩, rules := [{ kind := .procedure, who := "server", what := "serve papers by mail, delivery service, facsimile, or hand delivery", quote := "" },
-        { kind := .effect, who := "service on counsel", what := "constitutes service on party", when := "party has appeared by counsel or representative", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s719.8», "c", some 2⟩, rules := [{ kind := .effect, who := "date of filing or service", what := "day deposited in mail, delivered, or faxed", quote := "" },
-        { kind := .effect, who := "refusal of service", what := "considered effective service as of refusal date", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s719.8», "d", some 3⟩, rules := [{ kind := .duty, who := "serving party", what := "accompany filed and served paper with signed certificate of service", exc := ["paper is NOVA and proposed order"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s719.8», "e", some 4⟩, rules := [{ kind := .procedure, who := "party", what := "compute time excluding start day and extending over weekends/holidays", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "a", some 0⟩, rules := [{ kind := .right, who := "requester", what := "subject Department classified information to declassification review", cond := ["written request describes info with sufficient specificity"], refs := [⟨UsLaw.Cfr.T32.«s2001.33», "", none⟩], quote := "" },
+        { kind := .procedure, who := "requester", what := "submit declassification review request to Director for Security", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "classified information", what := "exempt from mandatory review for declassification", cond := ["reviewed for declassification within past two years"], refs := [⟨UsLaw.Cfr.T15.«s4a.7», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "classified information", what := "exempt from mandatory review for declassification", cond := ["subject of pending litigation"], refs := [⟨UsLaw.Cfr.T15.«s4a.7», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "classified information", what := "exempt from mandatory review for declassification", cond := ["originated by incumbent President or presidential advisory entities"], refs := [⟨UsLaw.Cfr.T15.«s4a.7», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "b/4", some 5⟩, rules := [{ kind := .exemption, who := "classified information", what := "exempt from mandatory review for declassification", cond := ["specifically exempt from review by law"], refs := [⟨UsLaw.Cfr.T15.«s4a.7», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "c/1", some 7⟩, rules := [{ kind := .duty, who := "Director for Security or designate", what := "acknowledge receipt of declassification review request to requester", exc := ["request received from NARA"], quote := "" },
+        { kind := .duty, who := "Director for Security or designate", what := "notify requester that additional information is needed", cond := ["request does not adequately describe information"], refs := [⟨UsLaw.Cfr.T15.«s4a.7», "a", some 0⟩], quote := "" },
+        { kind := .duty, who := "Director for Security or designate", what := "forward request to originating or primary interest component", quote := "" },
+        { kind := .duty, who := "assigned component", what := "review information in accordance with paragraphs (c)(2)-(4)", when := "within twenty working days", refs := [⟨UsLaw.Cfr.T15.«s4a.7», "c/2", some 8⟩, ⟨UsLaw.Cfr.T15.«s4a.7», "c/3", some 9⟩, ⟨UsLaw.Cfr.T15.«s4a.7», "c/4", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "c/2", some 8⟩, rules := [{ kind := .duty, who := "assigned component", what := "determine whether document or portions may be declassified", quote := "" },
+        { kind := .duty, who := "designated declassification authority", what := "accomplish declassification of the information", quote := "" },
+        { kind := .duty, who := "assigned component", what := "remark information upon declassification", quote := "" },
+        { kind := .duty, who := "reviewing official", what := "provide reasons for denial citing EO 13526", cond := ["information is not partially or entirely declassified"], quote := "" },
+        { kind := .duty, who := "assigned component", what := "provide derivative classification information to originator for review", cond := ["classification derived from another agency's source material"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "c/3", some 9⟩, rules := [{ kind := .duty, who := "assigned component", what := "determine whether declassified information is FOIA-releasable", cond := ["information is declassified"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" },
+        { kind := .duty, who := "assigned component", what := "advise Director for Security of FOIA exemption", cond := ["declassified information is not FOIA-releasable"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "c/4", some 10⟩, rules := [{ kind := .duty, who := "assigned component", what := "notify requester of right and procedures to appeal", cond := ["declassification request is denied in whole/part"], when := "within sixty calendar days to appeal", quote := "" },
+        { kind := .duty, who := "assigned component", what := "advise requester of FOIA appellate procedures", cond := ["declassified info remains exempt under FOIA"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "d", some 11⟩, rules := [{ kind := .duty, who := "assigned component", what := "calculate anticipated fees to be charged", cond := ["request requires services for which fees chargeable"], refs := [⟨UsLaw.Usc.T5.«s552», "a/4/A", some 28⟩, ⟨UsLaw.Usc.T5.«s552a», "f/5", some 94⟩], quote := "" },
+        { kind := .permission, who := "assigned component", what := "require willingness to pay charges before taking further action", cond := ["request requires services for which fees chargeable"], refs := [⟨UsLaw.Usc.T5.«s552», "a/4/A", some 28⟩, ⟨UsLaw.Usc.T5.«s552a», "f/5", some 94⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "e/1", some 13⟩, rules := [{ kind := .right, who := "requester", what := "appeal to Director for Security", cond := ["requested info not completely declassified/released after time limits"], refs := [⟨UsLaw.Cfr.T15.«s4a.7», "e/1/i", some 14⟩, ⟨UsLaw.Cfr.T15.«s4a.7», "e/1/ii", some 15⟩, ⟨UsLaw.Cfr.T15.«s4a.7», "e/1/iii", some 16⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "e/1/i", some 14⟩, rules := [{ kind := .duty, who := "Director for Security", what := "determine whether continued classification is required", when := "within 30 working days of appeal", refs := [⟨UsLaw.Cfr.T15.«s4a.7», "e/1", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "e/1/ii", some 15⟩, rules := [{ kind := .duty, who := "Director for Security", what := "determine whether declassified info is FOIA-releasable", cond := ["information is declassified"], when := "within 30 working days of appeal", refs := [⟨UsLaw.Cfr.T15.«s4a.7», "e/1", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "e/1/iii", some 16⟩, rules := [{ kind := .duty, who := "Director for Security", what := "notify requester and make releasable info available", when := "within 30 working days of appeal", refs := [⟨UsLaw.Cfr.T15.«s4a.7», "e/1", some 13⟩], quote := "" },
+        { kind := .duty, who := "Director for Security", what := "notify requester of denial reasons and ISCAP appeal right", cond := ["continued classification required under Manual for Security"], when := "within 30 working days of appeal", refs := [⟨UsLaw.Cfr.T15.«s4a.7», "e/1", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.7», "e/2", some 17⟩, rules := [{ kind := .power, who := "Director for Security", what := "overrule previous declassification determinations in whole or part", cond := ["continued national security protection no longer required"], quote := "" },
+        { kind := .duty, who := "Director for Security", what := "declassify and release info to requester", cond := ["determines info no longer requires classification"], exc := ["exempt from disclosure under FOIA"], quote := "" },
+        { kind := .duty, who := "Director for Security", what := "advise original reviewing component of appeal decision", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17] }
 
-noncomputable def c_s719_9 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s719.9»,
+noncomputable def c_s4a_8 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s4a.8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s719.9», "", none⟩, rules := [{ kind := .power, who := "ALJ", what := "render summary decision disposing of proceeding", cond := ["no genuine issue of material fact", "entitled as matter of law"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s720_1 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s720.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s720.1», "", none⟩, rules := [{ kind := .power, who := "BIS", what := "deny export privileges after notice and hearing opportunity", cond := ["convicted of knowingly committing specified chemical weapons offenses"], refs := [⟨UsLaw.Cfr.T15.«s720.1», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s720.1», "b", some 1⟩, ⟨UsLaw.Usc.T18.«s229», "", none⟩], quote := "may be denied export privileges after notice" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s720.1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s720.1», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s720_2 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s720.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s720.2», "a", some 0⟩, rules := [{ kind := .duty, who := "BIS", what := "notify person convicted under 18 U.S.C. 229 of intent", refs := [⟨UsLaw.Usc.T18.«s229», "", none⟩], quote := "BIS will notify any person convicted" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s720.2», "b", some 1⟩, rules := [{ kind := .effect, who := "failure to file timely hearing request", what := "constitutes waiver of right to contest denial", quote := "constitutes a waiver of the person's right" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s720.2», "c", some 2⟩, rules := [{ kind := .duty, who := "Assistant Secretary for Export Enforcement", what := "order export privileges denied as in notice letter", cond := ["no hearing is requested"], quote := "will order that export privileges be denied" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s720_3 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s720.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s720.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "ALJ", what := "conduct hearing under § 719.14 procedures", refs := [⟨UsLaw.Cfr.T15.«s719.14», "", none⟩], quote := "shall be conducted in accordance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s720.3», "b", some 1⟩, rules := [{ kind := .duty, who := "ALJ", what := "issue initial decision and order by preponderance of evidence", quote := "will issue an initial decision and order" },
-        { kind := .procedure, who := "BIS", what := "publish initial decision in Federal Register as final decision", exc := ["appeal filed under paragraph (c)"], when := "30 days after service", refs := [⟨UsLaw.Cfr.T15.«s720.3», "c/1", some 3⟩], quote := "will be published in the Federal Register" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s720.3», "c/1", some 3⟩, rules := [{ kind := .right, who := "party", what := "petition Under Secretary for review of initial decision", when := "within 30 days of initial decision", refs := [⟨UsLaw.Cfr.T15.«s720.3», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T15.«s720.3», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T15.«s720.3», "c/1/iii", some 6⟩, ⟨UsLaw.Cfr.T15.«s720.3», "c/1/iv", some 7⟩], quote := "may, within 30 days of the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s720.3», "c/1/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s720.3», "c/1/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s720.3», "c/1/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s720.3», "c/1/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s720.3», "c/2", some 8⟩, rules := [{ kind := .procedure, who := "appellant", what := "specify appeal grounds and order provisions appealed", quote := "appeal must specify the grounds on which" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s720.3», "d", some 9⟩, rules := [{ kind := .procedure, who := "appellant", what := "file full written statement and serve on parties", quote := "written statement in support of the appeal" },
-        { kind := .right, who := "party served with appeal", what := "file reply", when := "within 30 days from service", quote := "shall have 30 days from service" },
-        { kind := .power, who := "Under Secretary", what := "accept new submissions", quote := "may accept new submissions, but will not" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s720.3», "e", some 10⟩, rules := [{ kind := .procedure, who := "Under Secretary", what := "issue written decision and order affirming, modifying, reversing, remanding", quote := "decision will be in writing and will" },
-        { kind := .procedure, who := "Under Secretary", what := "publish export denial order in Federal Register", quote := "will be published in the Federal Register" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s720_4 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s720.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s720.4», "", none⟩, rules := [{ kind := .effect, who := "person denied export privileges", what := "considered person denied export privileges under EAR", quote := "shall be considered a “person denied export" }] }],
-    worded := [none] }
-
-noncomputable def c_s721_1 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s721.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s721.1», "", none⟩, rules := [{ kind := .duty, who := "person subject to CWCR", what := "permit access and copying of compliance records on request", quote := "you must permit access to and copying" }] }],
-    worded := [none] }
-
-noncomputable def c_s721_2 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s721.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s721.2», "a", some 0⟩, rules := [{ kind := .duty, who := "reporting entity", what := "retain supporting materials used for declaration, report, or notification", quote := "must retain all supporting materials and documentation" },
-        { kind := .duty, who := "facility subject to inspection", what := "retain movement records of declared chemicals and feedstock", quote := "must retain all supporting materials and documentation" },
-        { kind := .duty, who := "previous owner of declared facility", what := "retain un-transferred supporting materials and documentation", cond := ["declared facility is sold"], refs := [⟨UsLaw.Cfr.T15.«s716.4», "", none⟩], quote := "previous owner of the facility must retain" },
-        { kind := .duty, who := "current owner of declared facility", what := "retain supporting materials and documentation transferred", cond := ["declared facility is sold"], quote := "current owner of the facility is responsible" },
-        { kind := .duty, who := "previous owner of declared facility", what := "inform BIS of subsequent address and contact changes", cond := ["previous owner retains supporting materials"], refs := [⟨UsLaw.Cfr.T15.«s716.4», "", none⟩], quote := "owner must inform BIS of any subsequent" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s721.2», "b", some 1⟩, rules := [{ kind := .duty, who := "person required to keep records", what := "retain supporting materials for five years", when := "later of due date or submission date", amt := "5 years", refs := [⟨UsLaw.Cfr.T15.«s721.2», "a", some 0⟩], quote := "must be retained for five years from" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s721.2», "c", some 2⟩, rules := [{ kind := .procedure, who := "facility subject to inspection", what := "maintain records at facility or electronically accessible at facility", quote := "must be maintained at the facility or" },
-        { kind := .procedure, who := "facility not subject to inspection", what := "maintain records accessible to authorized U.S. government agents", refs := [⟨UsLaw.Cfr.T15.«s721.1», "", none⟩], quote := "records retained under this section may be" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s721.2», "d/1", some 4⟩, rules := [{ kind := .permission, who := "recordkeeper", what := "maintain reproductions instead of original records", cond := ["paragraph (b) requirements met"], refs := [⟨UsLaw.Cfr.T15.«s721.2», "b", some 1⟩], quote := "You may maintain reproductions instead of the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s721.2», "d/2", some 5⟩, rules := [{ kind := .permission, who := "recordkeeper", what := "use imaging or reproduction process meeting specified standards", refs := [⟨UsLaw.Cfr.T15.«s721.2», "d/2/i", some 6⟩, ⟨UsLaw.Cfr.T15.«s721.2», "d/2/ii", some 7⟩, ⟨UsLaw.Cfr.T15.«s721.2», "d/2/iii", some 8⟩, ⟨UsLaw.Cfr.T15.«s721.2», "d/2/iv", some 9⟩, ⟨UsLaw.Cfr.T15.«s721.2», "d/2/v", some 10⟩, ⟨UsLaw.Cfr.T15.«s721.2», "d/2/vi", some 11⟩], quote := "you may use any photostatic, miniature" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s721.2», "d/2/i", some 6⟩, rules := [{ kind := .duty, who := "reproduction system", what := "capable of reproducing all records on paper", quote := "system must be capable of reproducing all" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s721.2», "d/2/ii", some 7⟩, rules := [{ kind := .duty, who := "reproduction system", what := "record and reproduce all original marks and characteristics", quote := "system must record and be able to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s721.2», "d/2/iii", some 8⟩, rules := [{ kind := .duty, who := "reproduction system", what := "exhibit high degree of legibility and readability", quote := "records must exhibit a high degree of" },
-        { kind := .definition, who := "legible", what := "quality enabling observer to identify letter or numeral positively", quote := "legible and legibility mean the quality of" },
-        { kind := .definition, who := "readable", what := "quality of letters or numerals recognized as words/numbers", quote := "Readable and readability mean the quality of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s721.2», "d/2/iv", some 9⟩, rules := [{ kind := .duty, who := "reproduction system", what := "preserve initial image and record changes immutably", quote := "system must preserve the initial image" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s721.2», "d/2/v", some 10⟩, rules := [{ kind := .duty, who := "recordkeeper", what := "establish written procedures identifying system operators and maintainers", quote := "You must establish written procedures to identify" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s721.2», "d/2/vi", some 11⟩, rules := [{ kind := .duty, who := "recordkeeper", what := "keep log of where, when, who, equipment used", quote := "You must keep a record of where" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s721.2», "d/3", some 12⟩, rules := [{ kind := .duty, who := "digital image storage system", what := "provide accessibility and original-organization retrieval", quote := "system must provide accessibility to any digital" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s721.2», "d/4", some 13⟩, rules := [{ kind := .duty, who := "photographic reproduction system", what := "maintain index organized by original record criteria", quote := "records must be maintained according to an" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s721_3 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s721.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s721.3», "", none⟩, rules := [{ kind := .prohibition, who := "recordkeeper", what := "destroy or dispose of requested records without written authorization", cond := ["BIS or agency requests record"], quote := "may not be destroyed or disposed of" }] }],
-    worded := [none] }
-
-noncomputable def c_s730_1 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s730.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s730.1», "", none⟩, rules := [{ kind := .definition, who := "Export Administration Regulations", what := "15 CFR chapter VII, subchapter C", quote := "references to the Export Administration Regulations (EAR)" }] }],
-    worded := [none] }
-
-noncomputable def c_s730_10 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s730.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s730.10», "", none⟩, rules := [{ kind := .effect, who := "part 730", what := "not modify, interpret other language, or limit authority of BIS", quote := "The content of this part is not" }] }],
-    worded := [none] }
-
-noncomputable def c_s730_2 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s730.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s730.2», "", none⟩, rules := [{ kind := .purpose, who := "BIS", what := "EAR primarily implement Export Administration Act of 1979", quote := "designed primarily to implement the Export Administration" }] }],
-    worded := [none] }
-
-noncomputable def c_s730_3 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s730.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s730.3», "", none⟩, rules := [{ kind := .definition, who := "dual-use item", what := "item with civil and military or WMD applications", quote := "A “dual-use” item is one that" },
-        { kind := .effect, who := "EAR scope", what := "controls items not exclusively controlled by other agency or excluded", refs := [⟨UsLaw.Cfr.T15.«s734.3», "", none⟩, ⟨UsLaw.Cfr.T15.«s734.3», "b", some 8⟩], quote := "EAR control any item warranting control" }] }],
-    worded := [none] }
-
-noncomputable def c_s730_4 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s730.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s730.4», "", none⟩, rules := [{ kind := .other, who := "OFAC and other departments", what := "administer controls over narrower classes of exports and reexports", quote := "other departments and agencies have jurisdiction over" }] }],
-    worded := [none] }
-
-noncomputable def c_s730_5 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s730.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s730.5», "", none⟩, rules := [{ kind := .other, who := "EAR", what := "covers exports, reexports, foreign products, and certain activities", refs := [⟨UsLaw.Cfr.T15.«s730.5», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s730.5», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s730.5», "c", some 2⟩, ⟨UsLaw.Cfr.T15.«s730.5», "d", some 3⟩], quote := "core of the export control provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.5», "a", some 0⟩, rules := [{ kind := .effect, who := "exported commodities, software, and technology", what := "generally subject to EAR with respect to reexport", quote := "generally subject to the EAR with respect" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.5», "b", some 1⟩, rules := [{ kind := .effect, who := "items produced outside U.S.", what := "subject to EAR under de minimis or direct product rules", refs := [⟨UsLaw.Cfr.T15.«s734.4», "", none⟩, ⟨UsLaw.Cfr.T15.«s736.2», "b/3", some 16⟩], quote := "subject to the EAR when they contain" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.5», "c", some 2⟩, rules := [{ kind := .effect, who := "technology release to foreign national in U.S.", what := "deemed an export subject to EAR", quote := "United States through such means as demonstration" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.5», "d", some 3⟩, rules := [{ kind := .effect, who := "EAR", what := "restricts specified proliferation and military-intelligence activities of U.S. persons", refs := [⟨UsLaw.Cfr.T15.«s744.6», "", none⟩], quote := "EAR restrict specific activities of “U.S." }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s730_6 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s730.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s730.6», "", none⟩, rules := [{ kind := .purpose, who := "EAR controls", what := "serve national security, foreign policy, and nonproliferation interests", quote := "intended to serve the national security, foreign" }] }],
-    worded := [none] }
-
-noncomputable def c_s730_7 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s730.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s730.7», "", none⟩, rules := [{ kind := .exemption, who := "transaction under license exception or not requiring license", what := "requires no license application to BIS", quote := "In such cases no application need be" }] }],
-    worded := [none] }
-
-noncomputable def c_s730_8 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s730.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "a", some 0⟩, rules := [{ kind := .procedure, who := "person", what := "review titles and introductory sections of EAR parts", quote := "review the titles and the introductory sections" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "a/1", some 1⟩, rules := [{ kind := .other, who := "BIS", what := "provide steps to determine obligations under the EAR", quote := "Part 732 of the EAR provides steps" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "a/2", some 2⟩, rules := [{ kind := .other, who := "BIS", what := "define items and activities subject to the EAR", quote := "Part 734 of the EAR defines" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "a/3", some 3⟩, rules := [{ kind := .other, who := "BIS", what := "list all prohibitions contained in the EAR", quote := "Part 736 of the EAR lists" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "a/4/i", some 5⟩, rules := [{ kind := .other, who := "BIS", what := "require license if item listed on CCL and Country Chart", quote := "The EAR may require a license" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "a/4/ii", some 6⟩, rules := [{ kind := .other, who := "BIS", what := "describe end-use or end-user license requirements and policies", quote := "Part 744 of the EAR describes" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "a/4/iii", some 7⟩, rules := [{ kind := .other, who := "BIS", what := "describe license requirements and policies for embargoed destinations", quote := "Part 746 of the EAR describes" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "a/4/iv", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "not engage in transaction knowing violation is about to occur", quote := "you may not engage in a transaction" },
-        { kind := .prohibition, who := "person", what := "not violate any orders, terms, and conditions under the EAR", quote := "or violate any orders, terms, and" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "a/5", some 9⟩, rules := [{ kind := .other, who := "BIS", what := "provide information on license submission, processing, and appeals", quote := "Parts 748 and 750 of the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "a/6", some 10⟩, rules := [{ kind := .other, who := "BIS", what := "describe requirements for clearance of exports", quote := "Part 758 of the EAR describes" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "a/7", some 11⟩, rules := [{ kind := .other, who := "BIS", what := "deal with restrictive trade practices and boycotts", quote := "Part 760 of the EAR deals" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "a/8", some 12⟩, rules := [{ kind := .other, who := "BIS", what := "set out recordkeeping requirements and enforcement proceedings", quote := "Part 762 of the EAR sets" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "a/9", some 13⟩, rules := [{ kind := .other, who := "BIS", what := "provide rules for determining foreign availability", quote := "Part 768 of the EAR provides" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "a/10", some 14⟩, rules := [{ kind := .other, who := "BIS", what := "contain interpretations and definitions used in EAR", quote := "Part 770 of the EAR contains" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "b", some 15⟩, rules := [{ kind := .purpose, who := "BIS", what := "explain rationale for detailed nature of the EAR", quote := "BIS believes, however, that such detail" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.8», "c", some 16⟩, rules := [{ kind := .other, who := "Office of Export Services", what := "provide general information and assistance at designated locations", quote := "General information including assistance in understanding" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "a", some 0⟩, rules := [{ kind := .permission, who := "qualifying industrial educational and commercial entities", what := "receive classified information under NISPOM procedures", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "b", some 1⟩, rules := [{ kind := .permission, who := "component head", what := "authorize historical researcher or former Presidential appointee access", cond := ["conditions in paragraphs (b)(1) through (b)(5) met"], refs := [⟨UsLaw.Cfr.T15.«s4a.8», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s4a.8», "b/2", some 6⟩, ⟨UsLaw.Cfr.T15.«s4a.8», "b/3", some 10⟩, ⟨UsLaw.Cfr.T15.«s4a.8», "b/4", some 11⟩, ⟨UsLaw.Cfr.T15.«s4a.8», "b/5", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "b/1", some 2⟩, rules := [{ kind := .duty, who := "component head", what := "make written findings under (b)(1)(i)-(iii)", refs := [⟨UsLaw.Cfr.T15.«s4a.8», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s4a.8», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T15.«s4a.8», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T15.«s4a.8», "b/1/iii", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "b/2", some 6⟩, rules := [{ kind := .duty, who := "component head", what := "obtain written consent agreement and research description", refs := [⟨UsLaw.Cfr.T15.«s4a.8», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s4a.8», "b/2/i", some 7⟩, ⟨UsLaw.Cfr.T15.«s4a.8», "b/2/ii", some 8⟩, ⟨UsLaw.Cfr.T15.«s4a.8», "b/2/iii", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "b/2/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "b/2/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "b/2/iii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "b/3", some 10⟩, rules := [{ kind := .duty, who := "component head", what := "ensure custody maintained at a Department facility", refs := [⟨UsLaw.Cfr.T15.«s4a.8», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "b/4", some 11⟩, rules := [{ kind := .duty, who := "component head", what := "limit appointee access to items originated, reviewed, signed, received", refs := [⟨UsLaw.Cfr.T15.«s4a.8», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "b/5", some 12⟩, rules := [{ kind := .duty, who := "component head", what := "receive trustworthiness determination and approval from Director for Security", refs := [⟨UsLaw.Cfr.T15.«s4a.8», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s4a.8», "b/5/i", some 13⟩, ⟨UsLaw.Cfr.T15.«s4a.8», "b/5/ii", some 14⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "b/5/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "b/5/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "c", some 15⟩, rules := [{ kind := .duty, who := "responsible component", what := "notify individual in advance of chargeable fees", cond := ["requested access requires chargeable services"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s4a.8», "d", some 16⟩, rules := [{ kind := .other, who := "s4a.8", what := "applies only to Department-originated or sole-custody classified info", refs := [⟨UsLaw.Cfr.T15.«s4a.8», "", none⟩], quote := "" },
+        { kind := .duty, who := "Department of Commerce", what := "refer individual to classifying agency", exc := ["information originated by or in sole custody of Department"], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s730_9 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s730.9»,
+noncomputable def c_s50_1 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s50.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s730.9», "", none⟩, rules := [{ kind := .establishment, who := "Under Secretary for Industry and Security", what := "head the Bureau of Industry and Security", quote := "The head of the Bureau of Industry" },
-        { kind := .other, who := "Bureau of Industry and Security", what := "carry out public-facing principal functions through two units", quote := "The principal functions of the Bureau" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.9», "a", some 0⟩, rules := [{ kind := .establishment, who := "Assistant Secretary for Export Administration", what := "head Export Administration with six sub-units", quote := "Export Administration is headed by the Assistant" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.9», "b", some 1⟩, rules := [{ kind := .establishment, who := "Assistant Secretary for Export Enforcement", what := "head Export Enforcement with three sub-units", quote := "Export Enforcement is headed by the Assistant" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s730.9», "c", some 2⟩, rules := [{ kind := .establishment, who := "technical advisory committees", what := "assist BIS pursuant to supplement No. 2 to this part", refs := [⟨UsLaw.Cfr.T15.«p730/app-Supplement-No-2-to-Part-730», "", none⟩], quote := "BIS is also assisted in its work" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s732_1 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s732.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "the EAR", what := "15 CFR chapter VII subchapter C", quote := "references to the EAR are references" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "a/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "a/3", some 7⟩, rules := [{ kind := .effect, who := "any provision of part 732", what := "does not alter any other federal authority or enforcement measure", quote := "Nothing in this part shall be construed" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "b/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "b/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "b/3", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport item to bad end-user", quote := "cannot be a bad end-user" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "b/4", some 12⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport item for bad end-use", quote := "cannot be a bad end-use" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "b/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "c", some 14⟩, rules := [{ kind := .exemption, who := "person", what := "need not comply with EAR obligations", cond := ["item or activity not subject to EAR"], quote := "you have no obligations under the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "d", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "d/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "d/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "d/iii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "d/iv", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "d/v", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "d/vi", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "d/vii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "d/viii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "d/ix", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "d/x", some 25⟩, rules := [{ kind := .permission, who := "person", what := "skip Steps 7 through 11 and go to Step 12", scope := "Cuba, Iran, North Korea, Syria", quote := "may skip Steps 7 through 11" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "e", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.1», "f", some 27⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s732_2 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s732.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "person", what := "comply with regulations of exclusive-jurisdiction Federal agency", cond := ["item subject to exclusive jurisdiction of another Federal agency"], refs := [⟨UsLaw.Cfr.T15.«s734.3», "", none⟩], quote := "comply with the regulations of that agency" },
-        { kind := .exemption, who := "person", what := "need not comply with EAR", cond := ["item subject to exclusive jurisdiction of another Federal agency"], refs := [⟨UsLaw.Cfr.T15.«s734.3», "", none⟩], quote := "You need not comply with the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "person", what := "proceed to Step 2", cond := ["item not under exclusive jurisdiction of another federal agency"], refs := [⟨UsLaw.Cfr.T15.«s732.2», "b", some 3⟩], quote := "proceed to Step 2" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "b", some 3⟩, rules := [{ kind := .effect, who := "encryption software under ECCN 5D002", what := "subject to EAR even if publicly available", exc := ["object code meets § 740.13(e) criteria"], quote := "subject to the EAR even if publicly" },
-        { kind := .effect, who := "firearm production software or technology", what := "subject to EAR under ECCNs 0A501 0A506 0A507 0A509", refs := [⟨UsLaw.Cfr.T15.«s734.7», "c", some 10⟩], quote := "remains subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "b/1", some 4⟩, rules := [{ kind := .permission, who := "non-U.S. person", what := "proceed with export or reexport", cond := ["technology or software is publicly available"], quote := "you may proceed with the export or" },
-        { kind := .procedure, who := "U.S. person", what := "go to Step 15", cond := ["technology or software is publicly available"], refs := [⟨UsLaw.Cfr.T15.«s732.3», "j", some 20⟩], quote := "go to Step 15 at § 732.3(j)" },
-        { kind := .permission, who := "U.S. person", what := "proceed with export or reexport", cond := ["technology or software publicly available", "General Prohibition Seven does not apply"], quote := "may proceed with the export or reexport" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "exporter from US", what := "skip to Step 7", cond := ["technology or software not publicly available"], refs := [⟨UsLaw.Cfr.T15.«s732.3», "b", some 1⟩], quote := "skip to the Step 7" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "b/3", some 6⟩, rules := [{ kind := .procedure, who := "exporter from foreign country", what := "proceed to Step 3", cond := ["technology or software not publicly available"], refs := [⟨UsLaw.Cfr.T15.«s732.2», "c", some 7⟩], quote := "proceed to Step 3" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "c", some 7⟩, rules := [{ kind := .procedure, who := "reexporter", what := "skip to Step 7", cond := ["item is of U.S. origin"], refs := [⟨UsLaw.Cfr.T15.«s732.3», "b", some 1⟩], quote := "skip to Step 7 in § 732.3(b)" },
-        { kind := .procedure, who := "reexporter", what := "proceed to Step 4", cond := ["item is not of U.S. origin"], refs := [⟨UsLaw.Cfr.T15.«s732.2», "d", some 8⟩], quote := "proceed to Step 4" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "d", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "d/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "d/2", some 10⟩, rules := [{ kind := .effect, who := "foreign-made item", what := "not subject to EAR by reason of de minimis rules", cond := ["controlled US content equal to or below de minimis level"], refs := [⟨UsLaw.Cfr.T15.«s734.4», "", none⟩], quote := "not subject to the EAR by reason" },
-        { kind := .procedure, who := "person", what := "go on to consider Step 6", cond := ["foreign item incorporates U.S. content below de minimis"], refs := [⟨UsLaw.Cfr.T15.«s732.2», "f", some 13⟩], quote := "go on to consider Step 6" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "d/3", some 11⟩, rules := [{ kind := .effect, who := "foreign-made item", what := "subject to EAR", cond := ["incorporates more than de minimis level of U.S. items"], refs := [⟨UsLaw.Cfr.T15.«s734.4», "", none⟩], quote := "item is subject to the EAR" },
-        { kind := .procedure, who := "person", what := "skip to Step 7", cond := ["foreign-made item incorporates more than de minimis U.S. content"], refs := [⟨UsLaw.Cfr.T15.«s732.3», "", none⟩], quote := "skip to Step 7 at § 732.3" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "e", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "f", some 13⟩, rules := [{ kind := .effect, who := "foreign direct product items", what := "subject to EAR", cond := ["conditions of General Prohibition Three are met"], refs := [⟨UsLaw.Cfr.T15.«s736.2», "b/3", some 16⟩], quote := "may be subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "f/1", some 14⟩, rules := [{ kind := .effect, who := "foreign item", what := "subject to EAR", cond := ["captured by direct product rule"], refs := [⟨UsLaw.Cfr.T15.«s736.2», "b/3", some 16⟩], quote := "item is subject to the EAR" },
-        { kind := .permission, who := "person", what := "skip remaining steps", cond := ["foreign item not captured by General Prohibition Three"], refs := [⟨UsLaw.Cfr.T15.«s736.2», "b/3", some 16⟩], quote := "may skip the remaining steps" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "f/1/i", some 15⟩, rules := [{ kind := .effect, who := "U.S.-origin item outside US", what := "subject to EAR", exc := ["controlled exclusively by another agency", "publicly available"], quote := "subject to the EAR when they are" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "f/1/ii", some 16⟩, rules := [{ kind := .effect, who := "foreign-origin item outside US", what := "subject to EAR", cond := ["within scope of General Prohibition Two or Three"], exc := ["controlled exclusively by another agency", "publicly available tech or software"], refs := [⟨UsLaw.Cfr.T15.«s732.2», "b", some 3⟩], quote := "subject to the EAR when they are" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.2», "f/2", some 17⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s732_3 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s732.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "person", what := "consider each of ten general prohibitions", cond := ["item or activity subject to EAR"], quote := "consider each of the ten general prohibitions" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "exporter, reexporter, or transferor", what := "correctly classify items in transaction", quote := "correctly classifying the items in a transaction" },
-        { kind := .effect, who := "person", what := "failure to classify correctly does not relieve license obligation", quote := "does not relieve the person of the obligation" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "b/2", some 3⟩, rules := [{ kind := .right, who := "person", what := "request applicable classification of item from BIS", quote := "right to request the applicable classification" },
-        { kind := .duty, who := "BIS", what := "provide classification of item to requester", quote := "duty to provide that classification to you" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "b/3", some 4⟩, rules := [{ kind := .definition, who := "proper classification", what := "EAR99 for items subject to EAR not on CCL", quote := "proper classification is EAR99" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "b/4", some 5⟩, rules := [{ kind := .effect, who := "items subject to temporary CCL controls", what := "classified under ECCN 0Y521 series", quote := "classified under the ECCN 0Y521 series" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "c", some 6⟩, rules := [{ kind := .procedure, who := "person", what := "determine country of ultimate destination", quote := "determine the country of ultimate destination" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "d", some 7⟩, rules := [{ kind := .procedure, who := "person", what := "determine whether license required using ECCN and Country Chart", refs := [⟨UsLaw.Cfr.T15.«s738.4», "", none⟩], quote := "determine whether an “X” is marked" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "d/i", some 8⟩, rules := [{ kind := .effect, who := "person", what := "license required if X marked in relevant cell", refs := [⟨UsLaw.Cfr.T15.«s736.2», "b/1", some 7⟩, ⟨UsLaw.Cfr.T15.«s736.2», "b/2", some 10⟩, ⟨UsLaw.Cfr.T15.«s736.2», "b/3", some 16⟩], quote := "indicates that a license is required" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "d/ii", some 9⟩, rules := [{ kind := .effect, who := "person", what := "license required if cell marked X", exc := ["qualifying for License Exception under part 740"], quote := "license is required unless you qualify" },
-        { kind := .effect, who := "person", what := "license not required under CCL if cell lacks X", quote := "license is not required under the CCL" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "d/iii", some 10⟩, rules := [{ kind := .procedure, who := "exporter from United States", what := "proceed directly to Step 12 in paragraph (g)", refs := [⟨UsLaw.Cfr.T15.«s732.3», "g/1", some 14⟩], quote := "Proceed directly to Step 12" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "e", some 11⟩, rules := [{ kind := .effect, who := "foreign-made item abroad", what := "subject to EAR", cond := ["controlled US content exceeds de minimis levels"], refs := [⟨UsLaw.Cfr.T15.«s734.4», "", none⟩], quote := "subject to the EAR if the U.S.-origin" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "f", some 12⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "subject to EAR", cond := ["meeting conditions of General Prohibition Three"], refs := [⟨UsLaw.Cfr.T15.«s736.2», "b/3", some 16⟩], quote := "subject to the EAR if they meet" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "g/1", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "engage in activity violating terms or conditions of denial order", quote := "violation of the EAR to engage" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "g/2", some 15⟩, rules := [{ kind := .exemption, who := "person denied export privileges prohibition", what := "overcome only by specific authorization from BIS", quote := "overcome only by a specific authorization" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "h/1", some 17⟩, rules := [{ kind := .effect, who := "license requirements of General Prohibition Five", what := "apply to all items subject to EAR", exc := ["otherwise indicated"], quote := "apply to all items subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "h/2", some 18⟩, rules := [{ kind := .exemption, who := "operation, sales technology, and software updates", what := "overcome General Prohibition Five under License Exception TSU", cond := ["exporter or reexporter meets all terms"], refs := [⟨UsLaw.Cfr.T15.«s740.13», "", none⟩], quote := "overcome General Prohibition Five" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "h/2/i", some 19⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer contrary to part 746 without license", exc := ["exporting only published items", "qualifying for part 746 License Exception"], refs := [⟨UsLaw.Cfr.T15.«s734.7», "", none⟩], quote := "may not make an export, reexport" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "j", some 20⟩, rules := [{ kind := .prohibition, who := "U.S. person", what := "engage in prohibited activities in support of WMD or military-intelligence", refs := [⟨UsLaw.Cfr.T15.«s744.6», "", none⟩, ⟨UsLaw.Cfr.T15.«s772.1», "", none⟩], quote := "activity prohibited by General Prohibition Seven" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "k", some 21⟩, rules := [{ kind := .prohibition, who := "shippers and operators of vessels or aircraft", what := "unlade or ship certain items in-transit in prohibited countries", quote := "may not unladen or ship certain items" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "l", some 22⟩, rules := [{ kind := .prohibition, who := "person", what := "violate orders, terms, and conditions imposed under EAR", quote := "prohibits the violation of any orders" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "m", some 23⟩, rules := [{ kind := .prohibition, who := "person", what := "proceed with transaction knowing EAR violation occurred or will occur", quote := "prohibits anyone from proceeding with a transaction" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "n", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "n/1", some 25⟩, rules := [{ kind := .exemption, who := "exporter from United States", what := "license from BIS not required", cond := ["none of ten general prohibitions applies"], refs := [⟨UsLaw.Cfr.T15.«s732.4», "", none⟩, ⟨UsLaw.Cfr.T15.«s732.5», "", none⟩], quote := "no license from BIS is required" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "n/2", some 26⟩, rules := [{ kind := .exemption, who := "reexporter or exporter from abroad", what := "license not required", cond := ["none of ten general prohibitions applies"], quote := "no license is required and you should" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.3», "n/3", some 27⟩, rules := [{ kind := .procedure, who := "person", what := "continue with remaining steps", cond := ["one or more general prohibitions apply"], quote := "continue with the remaining steps" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s732_4 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s732.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s732.4», "a", some 0⟩, rules := [{ kind := .procedure, who := "person", what := "consider steps in paragraph (b)", cond := ["export or reexport subject to EAR and GP 1-3"], refs := [⟨UsLaw.Cfr.T15.«s732.4», "b", some 1⟩], quote := "consider the steps listed in paragraph (b)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.4», "b", some 1⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain license or refrain from export or reexport", cond := ["any restriction in s740.2 applies"], refs := [⟨UsLaw.Cfr.T15.«s740.2», "", none⟩, ⟨UsLaw.Cfr.T15.«s736.2», "b", some 6⟩], quote := "must either obtain a license or refrain" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.4», "ii", some 2⟩, rules := [{ kind := .permission, who := "exporter or reexporter", what := "review broadest first and use any available License Exception", refs := [⟨UsLaw.Cfr.T15.«s743.1», "", none⟩, ⟨UsLaw.Cfr.T15.«s743.4», "", none⟩], quote := "use any License Exception available to you" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.4», "ii/i", some 3⟩, rules := [{ kind := .effect, who := "License Exceptions", what := "do not apply to embargoed destinations", exc := ["otherwise indicated in exception or part 746"], quote := "do not apply to any exports or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.4», "ii/ii", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use part 740 License Exceptions for CCL short supply items", quote := "No License Exceptions described in part 740" },
-        { kind := .duty, who := "exporter or reexporter", what := "meet all terms and conditions of authorizing License Exception", quote := "must meet all the terms and conditions" },
-        { kind := .duty, who := "exporter or reexporter", what := "obtain license or refrain from export or reexport", cond := ["no License Exception is available"], quote := "must either obtain a license before proceeding" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s732_5 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s732.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s732.5», "a", some 0⟩, rules := [{ kind := .permission, who := "reexporters and firms exporting from abroad", what := "skip Steps 27 through 29 and proceed to § 732.6", refs := [⟨UsLaw.Cfr.T15.«s732.6», "", none⟩], quote := "may skip Steps 27 through 29" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "filer", what := "report correct license code on EEI filing", refs := [⟨UsLaw.Cfr.T15.«s758.1», "g", some 26⟩], quote := "must report the correct license code" },
-        { kind := .effect, who := "filer", what := "reporting license code certifies transaction meets criteria or NLR", quote := "you are certifying that your transaction" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "exporter", what := "report license number on EEI filing", cond := ["exporting under authority of a license"], quote := "must report the license number on" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.5», "a/3", some 3⟩, rules := [{ kind := .duty, who := "filer", what := "report required item description on EEI filing", refs := [⟨UsLaw.Cfr.T15.«s758.1», "g", some 26⟩], quote := "must report an item description identical" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.5», "a/4", some 4⟩, rules := [{ kind := .duty, who := "filer", what := "report correct ECCN or EAR99 on EEI filing", exc := ["return of unwanted foreign origin items under TMP"], refs := [⟨UsLaw.Cfr.T15.«s758.1», "g", some 26⟩], quote := "must report the correct Export Control" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.5», "b", some 5⟩, rules := [{ kind := .duty, who := "document preparer", what := "enter Destination Control Statement on specified accompanying export documents", cond := ["exports from US of Commerce Control List items"], exc := ["items classified as EAR99", "reexports"], refs := [⟨UsLaw.Cfr.T15.«s758.6», "", none⟩], quote := "must be entered on the invoice" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.5», "c", some 6⟩, rules := [{ kind := .duty, who := "regulated party", what := "maintain records of transactions subject to EAR for five years", amt := "5 years", quote := "must be maintained for five years" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s732_6 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s732.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s732.6», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.6», "a", some 0⟩, rules := [{ kind := .other, who := "regulated party", what := "requirements relating to use of license apply", refs := [⟨UsLaw.Cfr.T15.«s758.4», "", none⟩], quote := "Requirements relating to the use of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.6», "b", some 1⟩, rules := [{ kind := .duty, who := "carriers, forwarders, exporters, and others", what := "take steps and deliver documents to assure authorized delivery", refs := [⟨UsLaw.Cfr.T15.«s758.1», "", none⟩, ⟨UsLaw.Cfr.T15.«s758.6», "", none⟩], quote := "Obligations of carriers, forwarders, exporters and" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.6», "c", some 2⟩, rules := [{ kind := .duty, who := "carriers", what := "return or unload shipments at direction of US officials", refs := [⟨UsLaw.Cfr.T15.«s758.8», "", none⟩], quote := "Duty of carriers to return or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.6», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.6», "e", some 4⟩, rules := [{ kind := .other, who := "regulated party", what := "recordkeeping requirements apply", quote := "Recordkeeping requirements imposed in part 762" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.6», "f", some 5⟩, rules := [{ kind := .duty, who := "regulated party", what := "disclose facts coming to attention after filing or statements", quote := "disclose facts that may come to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s732.6», "g", some 6⟩, rules := [{ kind := .duty, who := "regulated party", what := "comply with obligations and prohibitions regarding foreign boycott requests", quote := "Certain obligations imposed by part 760" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s734_1 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.1», "a", some 0⟩, rules := [{ kind := .definition, who := "EAR", what := "references to EAR mean 15 CFR chapter VII subchapter C", quote := "references to the Export Administration Regulations" },
-        { kind := .purpose, who := "BIS", what := "describes scope of EAR and key principles and terms", quote := "describes the scope of the Export" },
-        { kind := .exemption, who := "unregulated party", what := "relieved of obligations under EAR", cond := ["neither item nor activity is subject to EAR"], quote := "not have any obligations under the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.1», "b", some 1⟩, rules := [{ kind := .other, who := "BIS", what := "part 734 does not address part 760 restrictive trade practices", quote := "does not address any of the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.1», "c", some 2⟩, rules := [{ kind := .other, who := "BIS", what := "part 734 sets extent legal authority is exercised through EAR", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s734_10 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.10», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.10», "a/1", some 1⟩, rules := [{ kind := .effect, who := "“Technology”", what := "is not subject to the EAR", cond := ["contained in a patent or open application"], quote := "“Technology” is not subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.10», "a/2", some 2⟩, rules := [{ kind := .effect, who := "“Technology”", what := "is not subject to the EAR", cond := ["in published patent prepared from foreign-origin technology"], quote := "prepared wholly from foreign-origin “technology”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.10», "a/3", some 3⟩, rules := [{ kind := .effect, who := "“Technology”", what := "is not subject to the EAR", cond := ["in patent application authorized for foreign filing"], quote := "authorized for filing in a foreign country" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.10», "a/4", some 4⟩, rules := [{ kind := .effect, who := "“Technology”", what := "is not subject to the EAR", cond := ["sent abroad to obtain inventor signature"], when := "within six months after US filing", quote := "for the purpose of obtaining the signature" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.10», "b", some 5⟩, rules := [{ kind := .effect, who := "“technology” or “software”", what := "is not subject to the EAR", cond := ["released for a standards-related activity", "meets condition in (b)(1) and (b)(2)"], refs := [⟨UsLaw.Cfr.T15.«s734.10», "b/1", some 6⟩, ⟨UsLaw.Cfr.T15.«s734.10», "b/2", some 11⟩], quote := "is not subject to the EAR provided" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.10», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.10», "b/1/i", some 7⟩, rules := [{ kind := .definition, who := "condition", what := "“technology” or “software” is designated EAR99", scope := "b", quote := "Designated EAR99" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.10», "b/1/ii", some 8⟩, rules := [{ kind := .definition, who := "condition", what := "“technology” or “software” is controlled for anti-terrorism reasons only", scope := "b", quote := "Controlled on the CCL for anti-terrorism" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.10», "b/1/iii", some 9⟩, rules := [{ kind := .definition, who := "condition", what := "items-level cryptographic “technology” or “software” under specified ECCNs", scope := "b", quote := "specifically for the “development,” “production,” or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.10», "b/1/iv", some 10⟩, rules := [{ kind := .definition, who := "condition", what := "specified software under 9D515 or technology under 9E515", scope := "b", quote := "“Software” that is classified under ECCN 9D515" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.10», "b/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.10», "b/2/i", some 12⟩, rules := [{ kind := .definition, who := "condition", what := "activity is for a published standard", scope := "b", quote := "Is for a “published” standard" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.10», "b/2/ii", some 13⟩, rules := [{ kind := .definition, who := "condition", what := "activity occurs with intent standard will be published", scope := "b", quote := "with the intent that the resulting standard" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s734_11 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.11», "", none⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "undertake activities outside the United States under ECRA", refs := [⟨UsLaw.Usc.T50.«s4801», "", none⟩], quote := "to undertake activities outside the United States" }] }],
-    worded := [none] }
-
-noncomputable def c_s734_12 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.12», "", none⟩, rules := [{ kind := .effect, who := "person", what := "compliance with EAR does not relieve foreign law obligations", quote := "not relieved of the responsibility of complying" }] }],
-    worded := [none] }
-
-noncomputable def c_s734_13 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.13», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.13», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Export", what := "shipment or transmission out of the United States", exc := ["set forth in § 734.17 or § 734.18"], refs := [⟨UsLaw.Cfr.T15.«s734.17», "", none⟩, ⟨UsLaw.Cfr.T15.«s734.18», "", none⟩], quote := "An actual shipment or transmission out of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.13», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Export", what := "releasing technology or source code to foreign person in US", exc := ["set forth in § 734.17 or § 734.18"], refs := [⟨UsLaw.Cfr.T15.«s734.17», "", none⟩, ⟨UsLaw.Cfr.T15.«s734.18», "", none⟩], quote := "Releasing or otherwise transferring “technology” or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.13», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.13», "a/3/i", some 4⟩, rules := [{ kind := .definition, who := "Export", what := "transferring registration, control, or ownership of non-STA spacecraft", exc := ["set forth in § 734.17 or § 734.18"], refs := [⟨UsLaw.Cfr.T15.«s734.17», "", none⟩, ⟨UsLaw.Cfr.T15.«s734.18», "", none⟩], quote := "Transferring by a person in the United" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.13», "a/3/ii", some 5⟩, rules := [{ kind := .definition, who := "Export", what := "transferring registration, control, or ownership of spacecraft to D:5", exc := ["set forth in § 734.17 or § 734.18"], refs := [⟨UsLaw.Cfr.T15.«s734.17», "", none⟩, ⟨UsLaw.Cfr.T15.«s734.18», "", none⟩], quote := "Any other spacecraft subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.13», "b", some 6⟩, rules := [{ kind := .effect, who := "release in US", what := "deemed export to recipient's most recent citizenship or residency", quote := "deemed export to the foreign person's most" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.13», "c", some 7⟩, rules := [{ kind := .effect, who := "transit export", what := "deemed to be export to final destination", quote := "deemed to be an export to that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s734_14 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.14», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.14», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Reexport", what := "shipment or transmission of item between foreign countries", exc := ["set forth in §§ 734.18 and 734.20"], refs := [⟨UsLaw.Cfr.T15.«s734.18», "", none⟩, ⟨UsLaw.Cfr.T15.«s734.20», "", none⟩], quote := "actual shipment or transmission of an item" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.14», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Reexport", what := "releasing technology or source code to foreign person abroad", exc := ["set forth in §§ 734.18 and 734.20"], refs := [⟨UsLaw.Cfr.T15.«s734.18», "", none⟩, ⟨UsLaw.Cfr.T15.«s734.20», "", none⟩], quote := "Releasing or otherwise transferring “technology” or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.14», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.14», "a/3/i", some 4⟩, rules := [{ kind := .definition, who := "Reexport", what := "transferring outside US registration, control, or ownership of non-STA spacecraft", exc := ["set forth in §§ 734.18 and 734.20"], refs := [⟨UsLaw.Cfr.T15.«s734.18», "", none⟩, ⟨UsLaw.Cfr.T15.«s734.20», "", none⟩], quote := "spacecraft subject to the EAR that is" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.14», "a/3/ii", some 5⟩, rules := [{ kind := .definition, who := "Reexport", what := "transferring outside US registration, control, or ownership of spacecraft to D:5", exc := ["set forth in §§ 734.18 and 734.20"], refs := [⟨UsLaw.Cfr.T15.«s734.18», "", none⟩, ⟨UsLaw.Cfr.T15.«s734.20», "", none⟩], quote := "Any other spacecraft subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.14», "b", some 6⟩, rules := [{ kind := .effect, who := "release outside US", what := "deemed reexport to recipient's most recent citizenship or residency", exc := ["described in § 734.20"], refs := [⟨UsLaw.Cfr.T15.«s734.20», "", none⟩], quote := "deemed reexport to the foreign person's most" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.14», "c", some 7⟩, rules := [{ kind := .effect, who := "transit reexport", what := "deemed to be reexport to final destination", quote := "deemed to be a reexport to that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s734_15 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.15», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.15», "a/1", some 1⟩, rules := [{ kind := .definition, who := "“released”", what := "visual or other inspection revealing technology or source code", exc := ["set forth in §§ 734.18 and 734.19"], refs := [⟨UsLaw.Cfr.T15.«s734.18», "", none⟩, ⟨UsLaw.Cfr.T15.«s734.19», "", none⟩], quote := "Visual or other inspection by a foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.15», "a/2", some 2⟩, rules := [{ kind := .definition, who := "“released”", what := "oral or written exchanges with foreign person", exc := ["set forth in §§ 734.18 and 734.19"], refs := [⟨UsLaw.Cfr.T15.«s734.18», "", none⟩, ⟨UsLaw.Cfr.T15.«s734.19», "", none⟩], quote := "Oral or written exchanges with a foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.15», "b", some 3⟩, rules := [{ kind := .duty, who := "person", what := "obtain authorization before causing release of technology or software", quote := "requires an authorization to the same extent" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s50.1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.1», "b", some 1⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "establish fee structure for special statistical surveys and studies", quote := "fee structure is hereby established" },
+        { kind := .prohibition, who := "Department of Commerce", what := "furnish record transcript violating confidentiality acts", quote := "No transcript of any record will be furnished" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.1», "c", some 2⟩, rules := [{ kind := .procedure, who := "requester", what := "address age search and citizenship requests to Personal Census Search Unit", quote := "Requests for age search and citizenship" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.1», "d", some 3⟩, rules := [{ kind := .procedure, who := "requester", what := "submit requested additional search info within 90 days", quote := "must be received within 90 days" },
+        { kind := .effect, who := "Census Bureau", what := "consider case closed if additional info not received in 90 days", when := "after 90 days", quote := "case will be considered closed" },
+        { kind := .effect, who := "requester", what := "accompany post-90-day info with new fee as new request", when := "after 90 days", quote := "accompanied by a new fee and" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s734_16 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.16»,
+noncomputable def c_s50_10 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s50.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.16», "", none⟩, rules := [{ kind := .definition, who := "Transfer (in-country)", what := "change in end use or end user within foreign country", exc := ["set forth in § 734.18(a)(3)"], refs := [⟨UsLaw.Cfr.T15.«s734.18», "a/3", some 3⟩], quote := "change in end use or end user" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s50.10», "", none⟩, rules := [{ kind := .power, who := "Bureau of the Census", what := "conduct special population censuses at community request and expense", quote := "authorized to conduct special population censuses" },
+        { kind := .procedure, who := "community official", what := "write letter to Associate Director requesting census and stating population", quote := "authorized official of the community should write" },
+        { kind := .duty, who := "Associate Director for Demographic Fields", what := "reply giving cost estimate and pertinent information", quote := "Associate Director will reply giving" },
+        { kind := .duty, who := "community", what := "pay actual or estimated cost of special census", refs := [⟨UsLaw.Usc.T13.«s196», "", none⟩], quote := "requires payment to the Bureau of" }] }],
     worded := [none] }
 
-noncomputable def c_s734_17 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.17»,
+noncomputable def c_s50_5 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s50.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.17», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.17», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Export", what := "shipment, transfer, or transmission out of United States", scope := "encryption source code and object code", quote := "An actual shipment, transfer, or transmission" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.17», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Export", what := "transfer in US to foreign embassy or affiliate", scope := "encryption source code and object code", quote := "transfer of such “software” in the United" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.17», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.17», "b/1", some 4⟩, rules := [{ kind := .effect, who := "export of 5D002 EI software", what := "includes downloading to locations outside the US", quote := "Downloading, or causing the downloading of, such" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.17», "b/2", some 5⟩, rules := [{ kind := .effect, who := "export of 5D002 EI software", what := "includes making available for transfer outside US without adequate precautions", quote := "Making such “software” available for transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.17», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.17», "c/1", some 7⟩, rules := [{ kind := .duty, who := "person", what := "check requesting system address and verify no foreign government domain", cond := ["transferring eligible encryption products over Internet"], quote := "checks the address of every system outside" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.17», "c/2", some 8⟩, rules := [{ kind := .duty, who := "person", what := "provide notice that transfer includes cryptographic software subject to EAR", cond := ["transferring eligible encryption products over Internet"], quote := "provides every requesting or receiving party with" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.17», "c/3", some 9⟩, rules := [{ kind := .duty, who := "requesting or receiving party", what := "affirmatively acknowledge software not for government end user", cond := ["receiving Internet transfer of eligible encryption products"], quote := "must acknowledge affirmatively that the “software” is" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T15.«s50.5», "", none⟩, rules := [{ kind := .effect, who := "Census Bureau", what := "charge specified fees for age search and citizenship information", amt := "$155.00, $2.00, $10.00", quote := "" }] }],
+    worded := [none] }
 
-noncomputable def c_s734_18 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.18»,
+noncomputable def c_s50_50 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s50.50»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.18», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.18», "a/1", some 1⟩, rules := [{ kind := .effect, who := "activity", what := "is not an export, reexport, or transfer", cond := ["launching item into space"], quote := "Launching a spacecraft, launch vehicle, payload" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.18», "a/2", some 2⟩, rules := [{ kind := .effect, who := "activity", what := "is not an export, reexport, or transfer", cond := ["transferring to non-foreign person in US"], quote := "Transmitting or otherwise transferring “technology” or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.18», "a/3", some 3⟩, rules := [{ kind := .effect, who := "activity", what := "is not an export, reexport, or transfer", cond := ["in-country transfer between non-foreign persons without foreign release"], quote := "Transmitting or otherwise making a transfer (in-country)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.18», "a/4", some 4⟩, rules := [{ kind := .effect, who := "activity", what := "is not an export, reexport, or transfer", cond := ["moving items among US territories, dependencies, or possessions"], quote := "Shipping, moving, or transferring items between" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.18», "a/5", some 5⟩, rules := [{ kind := .effect, who := "activity", what := "is not an export, reexport, or transfer", cond := ["sending or storing unclassified technology secured by end-to-end encryption"], quote := "Sending, taking, or storing “technology” or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.18», "a/5/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.18», "a/5/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.18», "a/5/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.18», "a/5/iv", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.18», "b", some 10⟩, rules := [{ kind := .definition, who := "End-to-end encryption", what := "cryptographic protection between endpoints where third party lacks decryption means", quote := "provision of cryptographic protection of data" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.18», "c", some 11⟩, rules := [{ kind := .effect, who := "ability to access", what := "does not constitute release or export", cond := ["technology or software is encrypted satisfying (a)(5)"], refs := [⟨UsLaw.Cfr.T15.«s734.18», "a/5", some 5⟩], quote := "does not constitute the release or export" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s734_19 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.19», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "obtain comparable authorization to transfer access information", cond := ["done with knowledge it results in unauthorized release"], quote := "comparable authorization is required to transfer “access" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.19», "b", some 1⟩, rules := [{ kind := .effect, who := "software keys", what := "controlled under same ECCNs as corresponding software or hardware", quote := "classified and controlled under the same ECCNs" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s734_2 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.2», "a/1", some 1⟩, rules := [{ kind := .definition, who := "“Subject to the EAR”", what := "items and activities over which BIS exercises regulatory jurisdiction", quote := "is a term used in the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "items and activities subject to EAR", what := "may also be controlled under export programs of other agencies", quote := "may also be controlled under export-related" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.2», "a/3", some 3⟩, rules := [{ kind := .effect, who := "items or activities subject to EAR", what := "not automatically subject to license or other requirement", quote := "does not mean that a license" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.2», "b", some 4⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s734_20 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "a", some 0⟩, rules := [{ kind := .effect, who := "release by entity outside US", what := "is not a deemed reexport", cond := ["entity authorized to receive item", "foreign national from authorized country"], refs := [⟨UsLaw.Cfr.T15.«s734.20», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s734.20», "a/2", some 2⟩], quote := "Release of “technology” or source code" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "b", some 3⟩, rules := [{ kind := .effect, who := "release by entity outside US", what := "is not a deemed reexport", cond := ["foreign person is A:5 employee", "release within A:5 or US"], refs := [⟨UsLaw.Cfr.T15.«s734.20», "b/1", some 4⟩, ⟨UsLaw.Cfr.T15.«s734.20», "b/2", some 5⟩, ⟨UsLaw.Cfr.T15.«s734.20», "b/3", some 6⟩, ⟨UsLaw.Cfr.T15.«s734.20», "b/4", some 7⟩], quote := "release of “technology” or source code" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c", some 8⟩, rules := [{ kind := .effect, who := "release by entity outside US", what := "is not a deemed reexport", cond := ["foreign person is employee", "release in entity country", "(c)(5) applies"], refs := [⟨UsLaw.Cfr.T15.«s734.20», "c/1", some 9⟩, ⟨UsLaw.Cfr.T15.«s734.20», "c/2", some 10⟩, ⟨UsLaw.Cfr.T15.«s734.20», "c/3", some 11⟩, ⟨UsLaw.Cfr.T15.«s734.20», "c/4", some 12⟩, ⟨UsLaw.Cfr.T15.«s734.20», "c/5", some 13⟩], quote := "release of “technology” or source code" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/5/i", some 14⟩, rules := [{ kind := .definition, who := "situation", what := "employee has host nation government security clearance", scope := "c/5", quote := "security clearance approved by the host nation" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/5/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/5/ii/A", some 16⟩, rules := [{ kind := .duty, who := "entity", what := "screen employee and have employee execute non-disclosure agreement", scope := "c/5/ii", quote := "process to screen the foreign person employee" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/5/ii/B", some 17⟩, rules := [{ kind := .duty, who := "entity", what := "screen employee for substantive contacts with Country Group D:5", scope := "c/5/ii", quote := "Screens the employee for substantive contacts with" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/5/ii/C", some 18⟩, rules := [{ kind := .duty, who := "entity", what := "maintain technology security or clearance plan with screening procedures", scope := "c/5/ii", quote := "Maintains a technology security or clearance plan" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/5/ii/D", some 19⟩, rules := [{ kind := .duty, who := "entity", what := "maintain screening records for longer of 5 years or employment", amt := "5 years", scope := "c/5/ii", quote := "Maintains records of such screenings for the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/5/ii/E", some 20⟩, rules := [{ kind := .duty, who := "entity", what := "make screening plans and records available to BIS upon request", scope := "c/5/ii", quote := "make such plans and records available to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/5/iii", some 21⟩, rules := [{ kind := .definition, who := "situation", what := "UK entity implementing 22 CFR 126.18 under Exchange of Notes", scope := "c/5", refs := [⟨UsLaw.Cfr.T22.«s126.18», "", none⟩], quote := "U.K. entity implementing § 126.18 of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/5/iv", some 22⟩, rules := [{ kind := .definition, who := "situation", what := "Canadian entity implementing 22 CFR 126.18 under Exchange of Letters", scope := "c/5", refs := [⟨UsLaw.Cfr.T22.«s126.18», "", none⟩], quote := "Canadian entity implementing § 126.18 of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/5/v", some 23⟩, rules := [{ kind := .definition, who := "situation", what := "Australian entity implementing ITAR Agreements Guidelines paragraph 3.7b", scope := "c/5", quote := "Australian entity implementing the exemption at paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "c/5/vi", some 24⟩, rules := [{ kind := .definition, who := "situation", what := "Dutch entity implementing ITAR Agreements Guidelines paragraph 3.7c", scope := "c/5", quote := "Dutch entity implementing the exemption at paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "d", some 25⟩, rules := [{ kind := .definition, who := "Substantive contacts", what := "travel, contacts, allegiance, business, residence, compensation from D:5 countries", quote := "Substantive contacts include regular travel to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "d/i", some 26⟩, rules := [{ kind := .definition, who := "Permanent and regular employee", what := "individual permanently employed by entity for not less than a year", amt := "1 year", scope := "d", quote := "permanently (i.e., for not less than" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "d/ii", some 27⟩, rules := [{ kind := .definition, who := "Permanent and regular employee", what := "contract employee meeting relationship, control, full-time, and nondisclosure criteria", scope := "d", refs := [⟨UsLaw.Cfr.T15.«s734.20», "d/ii/A", some 28⟩, ⟨UsLaw.Cfr.T15.«s734.20», "d/ii/B", some 29⟩, ⟨UsLaw.Cfr.T15.«s734.20», "d/ii/C", some 30⟩, ⟨UsLaw.Cfr.T15.«s734.20», "d/ii/D", some 31⟩], quote := "contract employee who" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "d/ii/A", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "d/ii/B", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "d/ii/C", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.20», "d/ii/D", some 31⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s734_3 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "items in the United States", what := "subject to the EAR", exc := ["excluded in paragraph (b)"], refs := [⟨UsLaw.Cfr.T15.«s734.3», "b", some 8⟩], quote := "All items in the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "a/2", some 2⟩, rules := [{ kind := .effect, who := "U.S. origin items wherever located", what := "subject to the EAR", exc := ["excluded in paragraph (b)"], refs := [⟨UsLaw.Cfr.T15.«s734.3», "b", some 8⟩], quote := "All U.S. origin items wherever" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "specified foreign-made commodities, software, and technology", what := "subject to the EAR in any quantity", exc := ["excluded in paragraph (b)"], refs := [⟨UsLaw.Cfr.T15.«s734.3», "b", some 8⟩, ⟨UsLaw.Cfr.T15.«s734.4», "a", some 0⟩], quote := "In any quantity, as described in" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "specified foreign-made commodities, software, and technology", what := "subject to the EAR in quantities exceeding de minimis", exc := ["excluded in paragraph (b)"], refs := [⟨UsLaw.Cfr.T15.«s734.3», "b", some 8⟩, ⟨UsLaw.Cfr.T15.«s734.4», "c", some 19⟩, ⟨UsLaw.Cfr.T15.«s734.4», "d", some 23⟩], quote := "In quantities exceeding the de minimis" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "a/4", some 6⟩, rules := [{ kind := .effect, who := "foreign-produced direct products of specified technology and software", what := "subject to the EAR as described in § 734.9", exc := ["excluded in paragraph (b)"], refs := [⟨UsLaw.Cfr.T15.«s734.3», "b", some 8⟩, ⟨UsLaw.Cfr.T15.«s734.9», "", none⟩], quote := "Certain foreign-produced “direct products” of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "a/5", some 7⟩, rules := [{ kind := .effect, who := "foreign-produced products of plant that is direct product", what := "subject to the EAR as described in § 734.9", exc := ["excluded in paragraph (b)"], refs := [⟨UsLaw.Cfr.T15.«s734.3», "b", some 8⟩, ⟨UsLaw.Cfr.T15.«s734.9», "", none⟩], quote := "Certain foreign-produced products of a" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b/1/i", some 10⟩, rules := [{ kind := .exemption, who := "items exclusively controlled by State Department", what := "not subject to the EAR", refs := [⟨UsLaw.Cfr.T15.«s734.3», "b/1/vi", some 15⟩], quote := "The International Traffic in Arms Regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b/1/ii", some 11⟩, rules := [{ kind := .exemption, who := "items exclusively controlled by OFAC", what := "not subject to the EAR", quote := "Regulations administered by OFAC implement broad" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b/1/iii", some 12⟩, rules := [{ kind := .exemption, who := "items exclusively controlled by NRC", what := "not subject to the EAR", quote := "Regulations administered by NRC control the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b/1/iv", some 13⟩, rules := [{ kind := .exemption, who := "technology exclusively controlled by DOE", what := "not subject to the EAR", quote := "Regulations administered by DOE control the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b/1/v", some 14⟩, rules := [{ kind := .exemption, who := "unclassified patent technology exported under PTO regulations", what := "not subject to the EAR", quote := "Regulations administered by PTO provide for" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b/1/vi", some 15⟩, rules := [{ kind := .exemption, who := "items transferred by DoD under FMS Program", what := "not subject to the EAR", quote := "are not “subject to the EAR,”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b/2", some 16⟩, rules := [{ kind := .exemption, who := "specified prerecorded records, printed materials, and media", what := "not subject to the EAR", quote := "Prerecorded phonograph records reproducing in whole" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b/3/i", some 18⟩, rules := [{ kind := .exemption, who := "information and software published under § 734.7", what := "not subject to the EAR", refs := [⟨UsLaw.Cfr.T15.«s734.7», "", none⟩], quote := "Are published, as described in §" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b/3/ii", some 19⟩, rules := [{ kind := .exemption, who := "information and software arising from fundamental research", what := "not subject to the EAR", refs := [⟨UsLaw.Cfr.T15.«s734.8», "", none⟩], quote := "Arise during, or result from, fundamental" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b/3/iii", some 20⟩, rules := [{ kind := .exemption, who := "information and software released by catalog instruction", what := "not subject to the EAR", quote := "Are released by instruction in a" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b/3/iv", some 21⟩, rules := [{ kind := .exemption, who := "patent information and standards information under § 734.10", what := "not subject to the EAR", exc := ["covered by an invention secrecy order"], refs := [⟨UsLaw.Cfr.T15.«s734.10», "", none⟩], quote := "Appear in patents or open (published)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b/3/v", some 22⟩, rules := [{ kind := .exemption, who := "non-proprietary system descriptions", what := "not subject to the EAR", quote := "Are non-proprietary system descriptions" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "b/3/vi", some 23⟩, rules := [{ kind := .exemption, who := "specified telemetry data", what := "not subject to the EAR", quote := "Are telemetry data as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "c", some 24⟩, rules := [{ kind := .effect, who := "items subject to the EAR", what := "consist of CCL items and other meeting definition", quote := "consist of the items listed on" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "d", some 25⟩, rules := [{ kind := .effect, who := "BIS determinations and advisory opinions", what := "are not determinations that items are subject to EAR", refs := [⟨UsLaw.Cfr.T15.«s748.3», "", none⟩], quote := "are not, and may not be" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.3», "e", some 26⟩, rules := [{ kind := .permission, who := "exporter", what := "may export items under State Department licenses or approvals", refs := [⟨UsLaw.Cfr.T22.«s120.5», "b", some 1⟩, ⟨UsLaw.Cfr.T22.«s126.6», "c", some 5⟩], quote := "may be exported, reexported, or transferred" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s734_4 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "a/1", some 1⟩, rules := [{ kind := .effect, who := "specified foreign-made computers", what := "have no de minimis level", quote := "There is no de minimis level" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "a/2", some 2⟩, rules := [{ kind := .effect, who := "foreign encryption technology incorporating ECCN 5E002", what := "subject to EAR regardless of U.S. content", quote := "is subject to the EAR regardless" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "a/3", some 3⟩, rules := [{ kind := .effect, who := "equipment meeting ECCN 3B993.f.1 for advanced-node ICs", what := "has no de minimis level", exc := ["exporting country specifies commodity on control list"], refs := [⟨UsLaw.Cfr.T15.«s772.1», "", none⟩], quote := "There is no de minimis level for equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "a/4", some 4⟩, rules := [{ kind := .effect, who := "specified ECCN 9E003 technology commingled abroad", what := "has no de minimis level", quote := "There is no de minimis level for U.S.-origin" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "a/5", some 5⟩, rules := [{ kind := .effect, who := "foreign military commodities incorporating ECCN 0A919.a.1", what := "have no de minimis level", cond := ["destined for Country Group D:5 country"], quote := "There is no de minimis level for foreign-made" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "a/6/i", some 7⟩, rules := [{ kind := .effect, who := "foreign items incorporating 9x515 or 600 series .a-.x items", what := "have no de minimis level", cond := ["destined for Country Group D:5 country"], quote := "There is no de minimis level for foreign-made items that incorporate U.S.-origin 9x515 or “600 series” items" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "a/6/ii", some 8⟩, rules := [{ kind := .effect, who := "foreign items incorporating 9x515 or 600 series .y items", what := "have no de minimis level", cond := ["destined for E:1, E:2, Belarus, PRC, Russia"], quote := "There is no de minimis level for foreign-made items that incorporate U.S.-origin 9x515 or “600 series” .y" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "a/7", some 9⟩, rules := [{ kind := .effect, who := "de minimis rules", what := "do not relieve U.S. persons of nonproliferation obligations", refs := [⟨UsLaw.Cfr.T15.«s744.6», "", none⟩], quote := "do not relieve U.S. persons of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "a/8", some 10⟩, rules := [{ kind := .effect, who := "specified Category 3B commodities containing U.S. ICs", what := "have no de minimis level", cond := ["destined for Macau or Country Group D:5"], exc := ["excluded from specified license requirements"], refs := [⟨UsLaw.Cfr.T15.«s742.4», "a/4", some 4⟩], quote := "There is no de minimis level related" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "a/9", some 11⟩, rules := [{ kind := .effect, who := "specified Category 3B items containing U.S. ICs", what := "have no de minimis level", cond := ["destined for Footnote 5 entity or specified facility"], quote := "there is no de minimis level for an" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "b", some 12⟩, rules := [{ kind := .effect, who := "non-U.S. items incorporating paragraph (b) items", what := "subject to EAR", exc := ["meeting de minimis and paragraph (b) requirements"], refs := [⟨UsLaw.Cfr.T15.«s734.4», "c", some 19⟩, ⟨UsLaw.Cfr.T15.«s734.4», "d", some 23⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b/1", some 13⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b/2", some 18⟩], quote := "Non-U.S.-made items that incorporate U.S.-origin" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "b/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "b/1/i", some 14⟩, rules := [{ kind := .exemption, who := "publicly available encryption source code under ECCN 5D002", what := "excluded from U.S.-origin content in de minimis calculation", refs := [⟨UsLaw.Cfr.T15.«s734.3», "b/3", some 17⟩, ⟨UsLaw.Cfr.T15.«s742.15», "b", some 1⟩], quote := "does not have to be counted as" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "b/1/ii", some 15⟩, rules := [{ kind := .effect, who := "U.S. commodities or software under ECCN 5A002/5B002/5D002/5A004", what := "qualify under (b)", cond := ["authorized for License Exception ENC under § 740.17(b)(3)"], quote := "Authorized for License Exception ENC by BIS" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "b/1/iii", some 16⟩, rules := [{ kind := .effect, who := "U.S. commodities or software under ECCN 5A002/5B002/5D002/5A004", what := "qualify under (b)", cond := ["authorized under § 740.17(b)(2)", "not sent to E:1/E:2"], quote := "Authorized for License Exception ENC by BIS after classification pursuant to § 740.17(b)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "b/1/iv", some 17⟩, rules := [{ kind := .effect, who := "U.S. commodities or software under ECCN 5A002/5B002/5D002/5A004", what := "qualify under (b)", cond := ["authorized for License Exception ENC under § 740.17(b)(1)"], quote := "Authorized for License Exception ENC pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "b/2", some 18⟩, rules := [{ kind := .effect, who := "U.S.-origin encryption items under 5A992, 5D992, 5E992.b", what := "qualify under (b)", quote := "The U.S.-origin encryption items are classified" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "c", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "c/1", some 20⟩, rules := [{ kind := .exemption, who := "reexports of foreign commodities with <= 10% U.S. content", what := "not subject to the EAR worldwide", amt := "<= 10% total value", refs := [⟨UsLaw.Cfr.T15.«s734.4», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b/1/i", some 14⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b/1/ii", some 15⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b/1/iii", some 16⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b/2", some 18⟩], quote := "valued at 10% or less of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "c/2", some 21⟩, rules := [{ kind := .exemption, who := "reexports of foreign software with <= 10% U.S. content", what := "not subject to the EAR worldwide", amt := "<= 10% total value", refs := [⟨UsLaw.Cfr.T15.«s734.4», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b/1/i", some 14⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b/1/ii", some 15⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b/1/iii", some 16⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b/2", some 18⟩], quote := "valued at 10% or less of the total value of the foreign-made software" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "c/3", some 22⟩, rules := [{ kind := .exemption, who := "reexports of foreign technology with <= 10% U.S. content", what := "not subject to the EAR worldwide", amt := "<= 10% total value", refs := [⟨UsLaw.Cfr.T15.«s734.4», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b/1/i", some 14⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b/1/ii", some 15⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b/1/iii", some 16⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b/2", some 18⟩], quote := "valued at 10% or less of the total value of the foreign technology" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "d", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "d/1", some 24⟩, rules := [{ kind := .exemption, who := "reexports of foreign commodities with <= 25% U.S. content", what := "not subject to the EAR outside E:1 and E:2", amt := "<= 25% total value", refs := [⟨UsLaw.Cfr.T15.«s734.4», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b", some 12⟩], quote := "valued at 25% or less of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "d/2", some 25⟩, rules := [{ kind := .exemption, who := "reexports of foreign software with <= 25% U.S. content", what := "not subject to the EAR outside E:1 and E:2", amt := "<= 25% total value", refs := [⟨UsLaw.Cfr.T15.«s734.4», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b", some 12⟩], quote := "valued at 25% or less of the total value of the foreign-made software" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "d/3", some 26⟩, rules := [{ kind := .exemption, who := "reexports of foreign technology with <= 25% U.S. content", what := "not subject to the EAR outside E:1 and E:2", amt := "<= 25% total value", refs := [⟨UsLaw.Cfr.T15.«s734.4», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s734.4», "b", some 12⟩], quote := "valued at 25% or less of the total value of the foreign technology" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "e", some 27⟩, rules := [{ kind := .duty, who := "exporter", what := "calculate whether de minimis provisions apply", quote := "You are responsible for making the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "f", some 28⟩, rules := [{ kind := .other, who := "exporter", what := "see § 770.3 for commingled technology and software principles", refs := [⟨UsLaw.Cfr.T15.«s770.3», "", none⟩], quote := "See § 770.3 of the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.4», "g", some 29⟩, rules := [{ kind := .duty, who := "person determining percentage of U.S. content", what := "document and retain method of calculation in records", quote := "The method by which you determined" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s734_5 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.5», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.5», "a", some 0⟩, rules := [{ kind := .effect, who := "proliferation-related activities of U.S. persons", what := "subject to the EAR", refs := [⟨UsLaw.Cfr.T15.«s744.6», "", none⟩], quote := "Specific activities of “U.S. persons,” wherever" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.5», "b", some 1⟩, rules := [{ kind := .effect, who := "activities of persons prohibited by EAR orders", what := "subject to the EAR", quote := "Activities of U.S. or foreign persons" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s734_6 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.6», "a", some 0⟩, rules := [{ kind := .permission, who := "person unsure of EAR licensing", what := "may ask BIS for advisory opinion or commodity classification", refs := [⟨UsLaw.Cfr.T22.«s120.3», "", none⟩, ⟨UsLaw.Cfr.T22.«s120.4», "", none⟩, ⟨UsLaw.Cfr.T22.«s120.6», "", none⟩, ⟨UsLaw.Cfr.T22.«s121.1», "", none⟩], quote := "you may ask BIS for an" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.6», "b", some 1⟩, rules := [{ kind := .power, who := "BIS", what := "solely determines whether item or activity is subject to EAR", quote := "BIS is the only agency that" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.6», "c", some 2⟩, rules := [{ kind := .permission, who := "person needing licensing assistance", what := "may ask BIS for help under § 748.3 procedures", refs := [⟨UsLaw.Cfr.T15.«s748.3», "", none⟩], quote := "you may ask BIS for help" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s734_7 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.7», "a", some 0⟩, rules := [{ kind := .exemption, who := "unclassified technology or software made available to the public", what := "not subject to the EAR", exc := ["set forth in paragraphs (b) and (c)"], refs := [⟨UsLaw.Cfr.T15.«s734.7», "b", some 9⟩, ⟨UsLaw.Cfr.T15.«s734.7», "c", some 10⟩], quote := "unclassified “technology” or “software” is “published,”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.7», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.7», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.7», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.7», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.7», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.7», "a/5/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.7», "a/5/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.7», "a/5/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.7», "b", some 9⟩, rules := [{ kind := .effect, who := "published encryption software under ECCN 5D002", what := "remains subject to EAR unless object code with compliant source", refs := [⟨UsLaw.Cfr.T15.«s742.15», "b", some 1⟩], quote := "Published encryption software classified under ECCN" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.7», "c", some 10⟩, rules := [{ kind := .effect, who := "firearm production software or technology posted on internet", what := "remains subject to the EAR", quote := "The following remains subject to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s734_8 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.8», "a", some 0⟩, rules := [{ kind := .exemption, who := "fundamental research technology or software intended for publication", what := "not subject to the EAR", quote := "arises during, or results from, fundamental" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.8», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.8», "b/1", some 2⟩, rules := [{ kind := .effect, who := "research technology or software", what := "deemed intended to be published despite patent prepublication review", quote := "Prepublication review is conducted solely to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.8», "b/2", some 3⟩, rules := [{ kind := .effect, who := "research technology or software", what := "deemed intended to be published despite proprietary prepublication review", quote := "Prepublication review is conducted by a" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.8», "b/3", some 4⟩, rules := [{ kind := .effect, who := "Federal or FFRDC research technology or software", what := "deemed intended to be published despite agency prepublication review", quote := "the review is conducted within any" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.8», "c", some 5⟩, rules := [{ kind := .definition, who := "Fundamental research", what := "research in science, engineering, or mathematics shared broadly", quote := "Fundamental research means research in science," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s734_9 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s734.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "", none⟩, rules := [{ kind := .effect, who := "foreign-produced items located outside United States", what := "subject to the EAR", quote := "Foreign-produced items located outside the United" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "a/i", some 1⟩, rules := [{ kind := .definition, who := "Major component", what := "equipment essential to production of an item, including testing equipment", quote := "Major component of a plant located" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "a/ii", some 2⟩, rules := [{ kind := .permission, who := "Exporters, reexporters, and transferors", what := "may obtain a written certification from a supplier", quote := "may obtain a written certification from" },
-        { kind := .power, who := "BIS", what := "may inform persons foreign-produced items are subject to EAR", quote := "BIS may inform persons, either individually" },
-        { kind := .duty, who := "BIS", what := "must follow oral notice with signed written notice", when := "within two working days", quote := "will be followed by written notice" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "b", some 3⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "subject to EAR", cond := ["meets product scope and country scope"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "b/1", some 4⟩, ⟨UsLaw.Cfr.T15.«s734.9», "b/2", some 11⟩], quote := "foreign-produced item is subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "b/1/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "b/1/i/A", some 6⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["direct product of specified technology requiring written assurance"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "b/1/i/B", some 7⟩], quote := "foreign-produced item is the “direct product”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "b/1/i/B", some 7⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["subject to CCL national security controls"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "b/1/i/A", some 6⟩], quote := "subject to national security controls as" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "b/1/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "b/1/ii/A", some 9⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["direct product of plant direct product of specified technology"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "b/1/ii/B", some 10⟩], quote := "direct product” of a complete plant" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "b/1/ii/B", some 10⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["subject to CCL national security controls"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "b/1/ii/A", some 9⟩], quote := "subject to national security controls as" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "b/2", some 11⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets country scope", cond := ["destination listed in Country Group D:1, E:1, or E:2"], quote := "destination is listed in Country Group" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "c", some 12⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "subject to EAR", cond := ["meets product scope and country scope"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "c/1", some 13⟩, ⟨UsLaw.Cfr.T15.«s734.9», "c/2", some 20⟩], quote := "foreign-produced item is subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "c/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "c/1/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "c/1/i/A", some 15⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["direct product of technology specified in 9D515 or 9E515"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "c/1/i/B", some 16⟩], quote := "direct product” of U.S.-origin “technology”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "c/1/i/B", some 16⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["specified in a 9x515 ECCN"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "c/1/i/A", some 15⟩], quote := "foreign-produced item is specified in a" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "c/1/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "c/1/ii/A", some 18⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["direct product of plant direct product of 9E515 technology"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "c/1/ii/B", some 19⟩], quote := "direct product” of a complete plant" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "c/1/ii/B", some 19⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["specified in a 9x515 ECCN"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "c/1/ii/A", some 18⟩], quote := "foreign-produced item is specified in a" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "c/2", some 20⟩, rules := [{ kind := .effect, who := "foreign produced item", what := "meets country scope", cond := ["destination listed in Country Group D:5, E:1, or E:2"], quote := "destination is listed in Country Group" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "d", some 21⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "subject to EAR", cond := ["meets product scope and country scope"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "d/1", some 22⟩, ⟨UsLaw.Cfr.T15.«s734.9», "d/2", some 29⟩], quote := "foreign-produced item is subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "d/1", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "d/1/i", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "d/1/i/A", some 24⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["direct product of technology specified in 600 series ECCN"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "d/1/i/B", some 25⟩], quote := "direct product” of U.S.-origin “technology”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "d/1/i/B", some 25⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["specified in 600 series ECCN or ECCN 0A919"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "d/1/i/A", some 24⟩], quote := "specified in a “600 series”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "d/1/ii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "d/1/ii/A", some 27⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["direct product of plant direct product of 600 series technology"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "d/1/ii/B", some 28⟩], quote := "direct product” of a complete plant" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "d/1/ii/B", some 28⟩, rules := [{ kind := .effect, who := "foreign produced item", what := "meets product scope", cond := ["specified in a 600 series ECCN"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "d/1/ii/A", some 27⟩], quote := "foreign produced item is specified in a" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "d/2", some 29⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets country scope", cond := ["destined to Country Group D:1, D:3, D:4, D:5, E:1, E:2"], quote := "destined to a country listed in" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e", some 30⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "subject to EAR", cond := ["meets product and end-user scope under footnote 1, 4, or 5"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "e/1", some 31⟩, ⟨UsLaw.Cfr.T15.«s734.9», "e/2", some 38⟩, ⟨UsLaw.Cfr.T15.«s734.9», "e/3", some 45⟩], quote := "foreign-produced item is subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/1", some 31⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "subject to EAR", cond := ["meets product scope and end-user scope"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "e/1/i", some 32⟩, ⟨UsLaw.Cfr.T15.«s734.9», "e/1/ii", some 35⟩], quote := "foreign-produced item is subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/1/i", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/1/i/A", some 33⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["direct product of specified CCL technology or software"], quote := "direct product” of “technology” or “software”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/1/i/B", some 34⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["produced by plant direct product of specified technology or software"], quote := "produced by any complete plant or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/1/ii", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/1/ii/A", some 36⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets end-user scope", cond := ["knowledge item incorporated into or used by footnote 1 entity"], quote := "will be incorporated into, or will" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/1/ii/B", some 37⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets end-user scope", cond := ["knowledge footnote 1 entity is party to transaction"], quote := "footnote 1 designation in the license" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/2", some 38⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "subject to EAR", cond := ["meets product scope and end-user scope"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "e/2/i", some 39⟩, ⟨UsLaw.Cfr.T15.«s734.9», "e/2/ii", some 42⟩], quote := "foreign-produced item is subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/2/i", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/2/i/A", some 40⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["direct product of specified CCL technology or software"], quote := "direct product” of “technology” or “software”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/2/i/B", some 41⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["produced by plant direct product of specified technology or software"], quote := "produced by any complete plant or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/2/ii", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/2/ii/A", some 43⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets end-user scope", cond := ["knowledge item incorporated into or used by footnote 4 entity"], quote := "will be incorporated into, or will" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/2/ii/B", some 44⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets end-user scope", cond := ["knowledge footnote 4 entity is party to transaction"], quote := "footnote 4 designation in the license" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/3", some 45⟩, rules := [{ kind := .effect, who := "foreign-produced commodity", what := "subject to EAR", cond := ["meets product scope and end-user scope"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "e/3/i", some 46⟩, ⟨UsLaw.Cfr.T15.«s734.9», "e/3/ii", some 51⟩], quote := "foreign-produced commodity is subject to the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/3/i", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/3/i/A", some 47⟩, rules := [{ kind := .effect, who := "foreign-produced commodity", what := "meets product scope", cond := ["specified in listed ECCNs and direct product of specified technology"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "e/3/i", some 46⟩], quote := "direct product” of “technology” or “software”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/3/i/B", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/3/i/B/1", some 49⟩, rules := [{ kind := .effect, who := "foreign-produced commodity", what := "meets product scope", cond := ["specified in listed ECCNs and produced by specified direct-product plant"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "e/3/i", some 46⟩], quote := "produced by any complete plant or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/3/i/B/2", some 50⟩, rules := [{ kind := .effect, who := "foreign-produced commodity", what := "meets product scope", cond := ["specified in listed ECCNs and contains product of direct-product plant"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "e/3/i", some 46⟩], quote := "Contains a commodity produced by any" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/3/ii", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/3/ii/A", some 52⟩, rules := [{ kind := .effect, who := "foreign-produced commodity", what := "meets end-user scope", cond := ["knowledge item incorporated by footnote 5 entity or specified facility"], quote := "will be incorporated into any “part,”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "e/3/ii/B", some 53⟩, rules := [{ kind := .effect, who := "foreign-produced commodity", what := "meets end-user scope", cond := ["knowledge footnote 5 entity or specified facility is party"], quote := "party to any transaction involving the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "f", some 54⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "subject to EAR", cond := ["meets product scope and destination scope"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "f/1", some 55⟩, ⟨UsLaw.Cfr.T15.«s734.9», "f/2", some 62⟩], quote := "foreign-produced item is subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "f/1", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "f/1/i", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "f/1/i/A", some 57⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["direct product of CCL product group D/E technology"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "f/1/i/B", some 58⟩], quote := "direct product” of U.S.-origin “technology”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "f/1/i/B", some 58⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["specified in CCL or part 746 supplement 6 or 7"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "f/1/i/A", some 57⟩], quote := "specified in any ECCN on the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "f/1/ii", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "f/1/ii/A", some 60⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["produced by plant direct product of group D/E technology"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "f/1/ii/B", some 61⟩], quote := "produced by any complete plant or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "f/1/ii/B", some 61⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["specified in CCL or part 746 supplement 6 or 7"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "f/1/ii/A", some 60⟩], quote := "specified in any ECCN on the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "f/2", some 62⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets destination scope", cond := ["knowledge destined to Russia, Belarus, Crimea or incorporated therein"], quote := "destined to Russia, Belarus, or the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "g", some 63⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "subject to EAR", cond := ["meets product scope and end-user scope"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "g/1", some 64⟩, ⟨UsLaw.Cfr.T15.«s734.9», "g/2", some 67⟩], quote := "foreign-produced item is subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "g/1", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "g/1/i", some 65⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["direct product of CCL product groups D or E"], quote := "direct product” of “technology” or “software”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "g/1/ii", some 66⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["produced by plant direct product of groups D or E"], quote := "produced by any complete plant or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "g/2", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "g/2/i", some 68⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets end-user scope", cond := ["knowledge incorporated into or used by footnote 3 entity"], quote := "will be incorporated into, or used" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "g/2/ii", some 69⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets end-user scope", cond := ["knowledge footnote 3 entity is transaction party"], quote := "footnote 3 designation in the license" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "h", some 70⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "subject to EAR", cond := ["meets product scope and destination scope"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "h/1", some 71⟩, ⟨UsLaw.Cfr.T15.«s734.9», "h/2", some 82⟩], quote := "foreign-produced item is subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "h/1", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "h/1/i", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "h/1/i/A", some 73⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["direct product of specified CCL technology or software"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "h/1/i/B", some 74⟩], quote := "direct product” of “technology” or “software”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "h/1/i/B", some 74⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "h/1/i/B/1", some 75⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["specified in 3A090, 3E001, 4A090, or 4E001"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "h/1/i/A", some 73⟩], quote := "Specified in ECCN 3A090, 3E001" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "h/1/i/B/2", some 76⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["item specified in listed .z ECCNs"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "h/1/i/A", some 73⟩], quote := "integrated circuit, computer, “electronic assembly,”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "h/1/ii", some 77⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "h/1/ii/A", some 78⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["produced by plant direct product of specified technology/software"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "h/1/ii/B", some 79⟩], quote := "produced by any complete plant or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "h/1/ii/B", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "h/1/ii/B/1", some 80⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["specified in 3A090, 3E001, 4A090, or 4E001"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "h/1/ii/A", some 78⟩], quote := "Specified in ECCN 3A090, 3E001" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "h/1/ii/B/2", some 81⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["item specified in listed .z ECCNs"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "h/1/ii/A", some 78⟩], quote := "integrated circuit, computer, “electronic assembly,”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "h/2", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "h/2/i", some 83⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets destination scope", cond := ["knowledge destined worldwide or incorporated into non-EAR99 item worldwide"], quote := "Destined to any location worldwide or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "h/2/ii", some 84⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets destination scope", cond := ["technology developed by Macau/D:5 entity for mask/wafer/die production"], quote := "Technology” “developed” by an entity headquartered" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "i", some 85⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "subject to EAR", cond := ["meets product scope and country and end-use scope"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "i/1", some 86⟩, ⟨UsLaw.Cfr.T15.«s734.9», "i/2", some 89⟩], quote := "foreign-produced item is subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "i/1", some 86⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "i/1/i", some 87⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["direct product of specified CCL technology or software"], quote := "direct product” of “technology” or “software”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "i/1/ii", some 88⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["produced by plant direct product of specified technology/software"], quote := "produced by any complete plant or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "i/2", some 89⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "i/2/i", some 90⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets country and end-use scope", cond := ["knowledge used for supercomputer located in/destined to PRC/Macau"], quote := "Used in the design, “development,” “production,”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "i/2/ii", some 91⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets country and end-use scope", cond := ["knowledge incorporated/used in part for supercomputer in PRC/Macau"], quote := "Incorporated into, or used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "j", some 92⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "subject to EAR", cond := ["meets product scope and destination/end-use or end-user scope"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "j/1", some 93⟩, ⟨UsLaw.Cfr.T15.«s734.9», "j/2", some 100⟩, ⟨UsLaw.Cfr.T15.«s734.9», "j/3", some 103⟩], quote := "foreign-produced item is subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "j/1", some 93⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "j/1/i", some 94⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "j/1/i/A", some 95⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["direct product of CCL Categories 3-9 D/E technology/software"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "j/1/i/B", some 96⟩], quote := "direct product” of U.S.-origin “technology”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "j/1/i/B", some 96⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["identified in supplement 7 or CCL Categories 3-9"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "j/1/i/A", some 95⟩], quote := "identified in supplement no. 7 to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "j/1/ii", some 97⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "j/1/ii/A", some 98⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["produced by plant direct product of Categories 3-9 D/E"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "j/1/ii/B", some 99⟩], quote := "produced by any plant or `major" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "j/1/ii/B", some 99⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets product scope", cond := ["identified in supplement 7 or CCL Categories 3-9"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "j/1/ii/A", some 98⟩], quote := "identified in supplement no. 7 to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "j/2", some 100⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "j/2/i", some 101⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets scope", cond := ["knowledge destined to Iran"], quote := "destined to Iran; or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "j/2/ii", some 102⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets scope", cond := ["knowledge incorporated/used in item in/destined to Iran"], quote := "incorporated into or used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "j/3", some 103⟩, rules := [{ kind := .effect, who := "transaction", what := "meets end-user scope", cond := ["knowledge Government of Iran is party to transaction"], quote := "Government of Iran is a party" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "k", some 104⟩, rules := [{ kind := .effect, who := "foreign-produced commodity", what := "subject to EAR", cond := ["meets product scope and destination scope"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "k/1", some 105⟩, ⟨UsLaw.Cfr.T15.«s734.9», "k/2", some 110⟩], quote := "foreign-produced commodity is subject to the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "k/1", some 105⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "k/1/i", some 106⟩, rules := [{ kind := .effect, who := "foreign-produced commodity", what := "meets product scope", cond := ["direct product of CCL 3D992 or 3E992"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "k/1", some 105⟩], quote := "direct product” of “technology” or “software”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "k/1/ii", some 107⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "k/1/ii/A", some 108⟩, rules := [{ kind := .effect, who := "foreign-produced commodity", what := "meets product scope", cond := ["produced by plant direct product of specified technology/software"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "k/1", some 105⟩], quote := "produced by any complete plant or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "k/1/ii/B", some 109⟩, rules := [{ kind := .effect, who := "foreign-produced commodity", what := "meets product scope", cond := ["contains commodity produced by direct-product plant"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "k/1", some 105⟩], quote := "Contains a commodity produced by any" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s734.9», "k/2", some 110⟩, rules := [{ kind := .effect, who := "foreign-produced item", what := "meets destination scope", cond := ["knowledge destined to Macau or Country Group D:5"], quote := "destined to Macau or a destination" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110] }
-
-noncomputable def c_s736_1 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s736.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s736.1», "", none⟩, rules := [{ kind := .permission, who := "person", what := "undertake transactions subject to EAR without license", exc := ["regulations affirmatively state requirement"], quote := "A person may undertake transactions subject to the EAR" },
-        { kind := .duty, who := "exporter from United States", what := "document export and clear through customs", quote := "you must document your export as described" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.1», "b", some 3⟩, rules := [{ kind := .effect, who := "person subject to EAR", what := "obligations depend on five types of information and general prohibitions", refs := [⟨UsLaw.Cfr.T15.«s736.2», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s736.2», "b", some 6⟩], quote := "Your obligations under the ten general prohibitions" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.1», "c", some 4⟩, rules := [{ kind := .penalty, who := "violator", what := "subject to sanctions in part 764", quote := "you will be subject to the sanctions described" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s736_2 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s736.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "a person", what := "determine EAR obligations by classification of item", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "a person", what := "determine EAR obligations by country of ultimate destination", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "a person", what := "determine EAR obligations by ultimate end user", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "a person", what := "determine EAR obligations by ultimate end-use", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "a person", what := "determine EAR obligations by proliferation or military-intelligence conduct", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "b", some 6⟩, rules := [{ kind := .prohibition, who := "a person", what := "not engage in specified conduct subject to EAR", exc := ["licensed by BIS", "qualifies for part 740 license exception"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "b/1", some 7⟩, rules := [{ kind := .prohibition, who := "a person", what := "not export or reexport controlled item", cond := ["b/1/i", "b/1/ii"], exc := ["licensed", "qualifies for license exception"], refs := [⟨UsLaw.Cfr.T15.«s736.2», "b/1/i", some 8⟩, ⟨UsLaw.Cfr.T15.«s736.2», "b/1/ii", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "b/1/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "b/1/ii", some 9⟩, rules := [{ kind := .effect, who := "a part 740 License Exception", what := "supersedes General Prohibition One", refs := [⟨UsLaw.Cfr.T15.«s736.2», "b/1", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "b/2/i", some 11⟩, rules := [{ kind := .prohibition, who := "a person", what := "not reexport or export foreign-made items with U.S. content", cond := ["b/2/i/A", "b/2/i/B", "b/2/i/C"], exc := ["licensed", "qualifies for license exception"], refs := [⟨UsLaw.Cfr.T15.«s736.2», "b/2/i/A", some 12⟩, ⟨UsLaw.Cfr.T15.«s736.2», "b/2/i/B", some 13⟩, ⟨UsLaw.Cfr.T15.«s736.2», "b/2/i/C", some 14⟩, ⟨UsLaw.Cfr.T15.«s734.4», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "b/2/i/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "b/2/i/B", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "b/2/i/C", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "b/2/ii", some 15⟩, rules := [{ kind := .effect, who := "a part 740 License Exception", what := "supersedes General Prohibition Two", refs := [⟨UsLaw.Cfr.T15.«s736.2», "b/2/i", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "b/3", some 16⟩, rules := [{ kind := .prohibition, who := "a person", what := "not export abroad, reexport, or transfer foreign direct products", cond := ["subject to specified EAR license requirements"], exc := ["licensed", "qualifies for license exception"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "ii", some 17⟩, rules := [{ kind := .effect, who := "a part 740 license exception", what := "supersedes General Prohibition Three", exc := ["restricted under § 740.2 or § 744.11(a)"], refs := [⟨UsLaw.Cfr.T15.«s736.2», "b/3", some 16⟩, ⟨UsLaw.Cfr.T15.«s740.2», "", none⟩, ⟨UsLaw.Cfr.T15.«s744.11», "a", some 0⟩], quote := "" },
-        { kind := .prohibition, who := "a person", what := "not take action prohibited by denial order under part 766", quote := "" },
-        { kind := .power, who := "BIS", what := "authorize activity otherwise prohibited by denial order", refs := [⟨UsLaw.Cfr.T15.«s764.3», "a/2", some 5⟩], quote := "" },
-        { kind := .prohibition, who := "a person", what := "not knowingly export, reexport, or transfer to prohibited end-users/uses", exc := ["licensed"], quote := "" },
-        { kind := .prohibition, who := "a person", what := "not export, reexport, or transfer items to embargoed destinations", exc := ["licensed", "authorized by part 746 exception"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "ii/A", some 18⟩, rules := [{ kind := .prohibition, who := "a U.S. person", what := "not engage in activities supporting prohibited proliferation or military-intelligence projects", cond := ["known or informed by BIS to support ii/A/1–5"], exc := ["licensed by BIS"], refs := [⟨UsLaw.Cfr.T15.«s744.6», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c", some 12⟩, ⟨UsLaw.Cfr.T15.«s772.1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "ii/A/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "ii/A/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "ii/A/3", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "ii/A/4", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "ii/A/5", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "ii/B", some 24⟩, rules := [{ kind := .prohibition, who := "a U.S. person", what := "not export Schedule 1 chemical without complying with regulations", refs := [⟨UsLaw.Cfr.T15.«s742.18», "", none⟩, ⟨UsLaw.Cfr.T15.«s745.1», "", none⟩, ⟨UsLaw.Cfr.T15.«s772.1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s736.2», "ii/C", some 25⟩, rules := [{ kind := .prohibition, who := "a U.S. person", what := "not export Schedule 3 chemical to unlisted destination without certificate", refs := [⟨UsLaw.Cfr.T15.«s745.2», "", none⟩, ⟨UsLaw.Cfr.T15.«s772.1», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "a person", what := "not export, reexport, or transit through listed countries", exc := ["authorized by exception, license, or eligible without license"], quote := "" },
-        { kind := .prohibition, who := "a person", what := "not violate order, license terms, or License Exception conditions", quote := "" },
-        { kind := .prohibition, who := "a person", what := "not service or engage with items knowing EAR violation occurred/intended", quote := "" },
-        { kind := .prohibition, who := "a person", what := "not rely upon license or exception after notice of suspension/revocation", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s738_1 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s738.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s738.1», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "BIS", what := "Commerce Control List within Export Administration Regulations", quote := "BIS) maintains the Commerce Control List" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.1», "a/2", some 2⟩, rules := [{ kind := .effect, who := "CCL and Notes", what := "contained in supplements no. 1 and no. 2", refs := [⟨UsLaw.Cfr.T15.«p774/app-Supplement-No-1-to-Part-774», "", none⟩, ⟨UsLaw.Cfr.T15.«p774/app-Supplement-No-2-to-Part-774», "", none⟩], quote := "CCL is contained in supplement no." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.1», "a/3", some 3⟩, rules := [{ kind := .effect, who := "items subject to temporary CCL controls", what := "classified under ECCN 0Y521 series", quote := "classified under the ECCN 0Y521 series" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.1», "b", some 4⟩, rules := [{ kind := .establishment, who := "BIS", what := "Commerce Country Chart in supplement no. 1 to part 738", refs := [⟨UsLaw.Cfr.T15.«p738/app-Supplement-No-1-to-Part-738», "", none⟩], quote := "BIS also maintains the Commerce Country" }] }],
-    worded := [some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s738_2 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s738.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "a", some 0⟩, rules := [{ kind := .effect, who := "Commerce Control List", what := "divided into 10 categories numbered 0 through 9", quote := "CCL is divided into 10 categories" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "b", some 1⟩, rules := [{ kind := .effect, who := "Commerce Control List", what := "contains five groups identified by letters A through E", quote := "arranged by group. Each category contains" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "c", some 2⟩, rules := [{ kind := .procedure, who := "classifier", what := "follow steps in supplement no. 4 to part 774", scope := "items subject to EAR", quote := "supplement establishes the steps" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "d", some 3⟩, rules := [{ kind := .effect, who := "ECCN", what := "composed of category digit, group letter, control digits, sequential digit", quote := "consists of a set of digits" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "d/i", some 4⟩, rules := [{ kind := .effect, who := "Reasons for Control", what := "not mutually exclusive and assigned in order of precedence", quote := "Reasons for Control are not mutually exclusive" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "d/ii", some 5⟩, rules := [{ kind := .effect, who := "second or third digit", what := "differentiates between multilateral, plurilateral, and unilateral entries", quote := "serve to differentiate between multilateral, plurilateral" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "d/iii", some 6⟩, rules := [{ kind := .effect, who := "last digit", what := "used for sequential numbering to differentiate entries", quote := "used for the sequential numbering of ECCNs" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "d/iv", some 7⟩, rules := [{ kind := .effect, who := "last two characters", what := "track WAML categories for 600 series ECCNs", quote := "generally track the Wassenaar Arrangement Munitions" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "i", some 8⟩, rules := [{ kind := .effect, who := "ECCN heading", what := "provides description of items controlled", quote := "description of the items controlled is provided" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "ii", some 9⟩, rules := [{ kind := .effect, who := "License Requirements section", what := "contains reasons for control, Controls column, and Country Chart column", quote := "contains a separate line identifying all possible" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "ii/A", some 10⟩, rules := [{ kind := .effect, who := "Controls header", what := "identifies applicable Reasons for Control in order of restrictiveness", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "ii/B", some 11⟩, rules := [{ kind := .effect, who := "Country Chart header", what := "identifies reason column name and number directing to Country Chart", quote := "identifies, for each applicable Reason for Control" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "ii/C", some 12⟩, rules := [{ kind := .effect, who := "items paragraph", what := "contains exclusive list when heading uses see List of Items Controlled", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "ii/C/1", some 13⟩, rules := [{ kind := .effect, who := "items paragraph", what := "must be reviewed when phrase appears at heading end", quote := "items paragraphs must be reviewed to determine" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "ii/C/2", some 14⟩, rules := [{ kind := .effect, who := "post-phrase heading text", what := "lists controlled items in addition to items paragraph list", quote := "follow the phrase “(see List of Items Controlled)”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.2», "ii/C/3", some 15⟩, rules := [{ kind := .effect, who := "items paragraph", what := "directs to heading when all items listed in heading", quote := "generally included in the “items” paragraph" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s738_3 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s738.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s738.3», "a", some 0⟩, rules := [{ kind := .effect, who := "Commerce Country Chart", what := "determines CCL export and reexport license requirements", quote := "allows you to determine the Commerce Control" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "exporter", what := "obtain license for all destinations for specified ECCN entries", refs := [⟨UsLaw.Cfr.T15.«s740.2», "a/3", some 3⟩, ⟨UsLaw.Cfr.T15.«s742.11», "", none⟩, ⟨UsLaw.Cfr.T15.«s742.13», "", none⟩], quote := "license is required for all destinations" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.3», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.3», "b", some 3⟩, rules := [{ kind := .effect, who := "unlisted destination", what := "receives licensing treatment of governing country", scope := "territory, possession, dependency, department", quote := "accords your destination the same licensing treatment" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.3», "c", some 4⟩, rules := [{ kind := .effect, who := "column identifier", what := "consists of two-letter Reason for Control and column number", quote := "consists of the two letter Reason" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.3», "d", some 5⟩, rules := [{ kind := .effect, who := "cell marked X", what := "denotes license requirement for reason and destination combination", quote := "transactions subject to that particular Reason for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s738_4 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s738.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s738.4», "a", some 0⟩, rules := [{ kind := .duty, who := "exporter", what := "consult ECCN License Requirements section and Country Chart", quote := "must use information contained in the “License" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.4», "a/i", some 1⟩, rules := [{ kind := .procedure, who := "exporter", what := "examine ECCN to identify single or multiple Reasons for Control", quote := "Examine the appropriate ECCN in the CCL" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.4», "a/i/A", some 2⟩, rules := [{ kind := .procedure, who := "exporter", what := "identify single Reason for Control and Country Chart column identifier", quote := "identify the single Reason for Control" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.4», "a/i/B", some 3⟩, rules := [{ kind := .procedure, who := "exporter", what := "identify Country Chart column identifier for each applicable Reason", quote := "identify the Country Chart column identifier" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.4», "a/ii", some 4⟩, rules := [{ kind := .procedure, who := "exporter", what := "locate identifier on Country Chart and check cell for X", quote := "determine whether an “X” is marked" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.4», "a/ii/A", some 5⟩, rules := [{ kind := .duty, who := "exporter", what := "submit license application for destination unless License Exception applies", cond := ["X is marked in cell"], quote := "license application must be submitted based on" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.4», "a/ii/B", some 6⟩, rules := [{ kind := .exemption, who := "exporter", what := "license not required based on Reason for Control and destination", cond := ["X is not marked", "General Prohibitions Four through Ten do not apply"], quote := "license is not required based on the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s738.4», "b", some 7⟩, rules := [{ kind := .other, who := "BIS", what := "provides sample CCL entry and analysis for illustration", quote := "sample entry and related analysis is provided" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s740_1 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.1», "", none⟩, rules := [{ kind := .definition, who := "EAR", what := "15 CFR chapter VII, subchapter C", quote := "references to the EAR are references" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.1», "a", some 0⟩, rules := [{ kind := .definition, who := "License Exception", what := "authorization allowing export or reexport under stated conditions", refs := [⟨UsLaw.Cfr.T15.«p774/app-Supplement-No-1-to-Part-774», "", none⟩], quote := "A “License Exception” is an authorization" },
-        { kind := .effect, who := "license exception", what := "authorizes in-country transfers if reexport conditions are met", quote := "Any license exception authorizing reexports also" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.1», "b", some 1⟩, rules := [{ kind := .effect, who := "person using License Exception", what := "certifies terms, provisions, and conditions have been met", quote := "By using any of the License" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.1», "c", some 2⟩, rules := [{ kind := .effect, who := "License Exception", what := "bears three letter symbol for export clearance", refs := [⟨UsLaw.Cfr.T15.«s740.1», "d", some 3⟩], quote := "Each License Exception bears a three" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.1», "d", some 3⟩, rules := [{ kind := .duty, who := "exporter", what := "enter correct License Code and ECCN on required EEI", exc := ["meeting provisions of License Exception TMP"], refs := [⟨UsLaw.Cfr.T15.«s758.1», "", none⟩], quote := "You must enter on any required" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.1», "e", some 4⟩, rules := [{ kind := .duty, who := "exporter", what := "enter appropriate Destination Control Statement on commercial documents", when := "required by section 758.6 of EAR", refs := [⟨UsLaw.Cfr.T15.«s758.6», "", none⟩], quote := "You may be required to enter" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.1», "f", some 5⟩, rules := [{ kind := .duty, who := "exporter", what := "maintain records of transactions under any License Exceptions", quote := "Records of transactions involving exports under" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s740_10 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "", none⟩, rules := [{ kind := .permission, who := "exporter", what := "export and reexport associated with one-for-one replacement", quote := "License Exception RPL authorizes exports" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "a", some 0⟩, rules := [{ kind := .definition, who := "replacement parts, components, accessories, or attachments", what := "parts, components, accessories, attachments needed for immediate repair", quote := "The terms replacement parts, components" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "ii", some 1⟩, rules := [{ kind := .procedure, who := "exporter", what := "export parts only to replace contained parts on one-for-one basis", quote := "Parts, components, accessories, and attachments may" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "ii/i", some 2⟩, rules := [{ kind := .definition, who := "Servicing", what := "inspection, testing, calibration or repair including overhaul and reconditioning", quote := "“Servicing” as used in this section" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "ii/ii", some 3⟩, rules := [{ kind := .permission, who := "exporter", what := "include replacement or rebuilt parts with returned serviced commodity", quote := "When the serviced commodity or software" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "ii/iii", some 4⟩, rules := [{ kind := .permission, who := "exporter", what := "return serviced commodities sent from Country Group D:1 except PRC", cond := ["exporter is original licensee", "end use and user have not changed"], quote := "Commodities and software legally exported or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "ii/iii/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "ii/iii/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "ii/iv", some 7⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export or reexport repaired commodity to Country Group E:1", quote := "No repaired commodity or software may" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "ii/iv/A", some 8⟩, rules := [{ kind := .effect, who := "commodity or software", what := "must be subject to the EAR", quote := "The commodity or software is “subject" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "ii/iv/B", some 9⟩, rules := [{ kind := .effect, who := "commodity or software", what := "must have been previously exported under license or authorization", quote := "The commodity or software to be replaced" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "ii/iv/C", some 10⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export items to replace normally worn equipment or as spares", quote := "No commodity or software may be exported" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "ii/iv/D", some 11⟩, rules := [{ kind := .prohibition, who := "exporter", what := "improve basic characteristics of equipment with replacement item", quote := "The replacement item may not improve" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "ii/iv/E", some 12⟩, rules := [{ kind := .prohibition, who := "exporter", what := "ship replacements to Country Group E:1 or to their nationals", quote := "No shipment may be made to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "ii/iv/F", some 13⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export 9x515 or 600 series items to Country Group D:5", quote := "Commodities or “software” “subject to the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "ii/c/1", some 15⟩, rules := [{ kind := .duty, who := "exporter", what := "maintain specified records for listed ECCN and 600 Series items", quote := "exporters are required to maintain records" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.10», "ii/c/2", some 16⟩, rules := [{ kind := .procedure, who := "BIS official", what := "request records maintained pursuant to this section at any time", refs := [⟨UsLaw.Cfr.T15.«s762.7», "", none⟩], quote := "Records maintained pursuant to this section" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16] }
-
-noncomputable def c_s740_11 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "", none⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport under License Exception GOV", quote := "" },
-        { kind := .effect, who := "commodities in ECCNs 0A501, 0A506, 0A507, 0A508, 0A509", what := "eligible only for transactions in (b)(2)(i) and (ii)", refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii", some 7⟩], quote := "" },
-        { kind := .effect, who := "item in 0x5zz ECCN", what := "eligible for E:1 only for (b)(2)(i)-(ii) official use", refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter, IAEA, Euratom", what := "export or reexport items for official international safeguards use", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "a/i", some 1⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport items consigned to IAEA", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "a/ii", some 2⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport items consigned to Euratom Safeguards", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "a/iii", some 3⟩, rules := [{ kind := .permission, who := "IAEA, Euratom", what := "reexport consigned items to any country for safeguards use", cond := ["IAEA or Euratom maintains control", "returns items to specified locations when obsolete"], refs := [⟨UsLaw.Cfr.T15.«s740.11», "a/i", some 1⟩, ⟨UsLaw.Cfr.T15.«s740.11», "a/ii", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "a/iv", some 4⟩, rules := [{ kind := .permission, who := "contractor or DOE National Laboratory", what := "make commodity or software shipments to IAEA or Euratom", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "a/v", some 5⟩, rules := [{ kind := .exemption, who := "IAEA and Euratom monitoring functions", what := "exempt from EAR 744.2(a)(3) nuclear activities restrictions", refs := [⟨UsLaw.Cfr.T15.«s744.2», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "a/vi", some 6⟩, rules := [{ kind := .permission, who := "possessor", what := "dispose of consigned items by destruction, reexport, or transfer", when := "items no longer in official safeguards use", quote := "" },
-        { kind := .prohibition, who := "person", what := "export, reexport, or transfer Sensitive List items under (a)", exc := ["to Country Group A:5 countries"], refs := [⟨UsLaw.Cfr.T15.«s740.11», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer Very Sensitive List items under (a)", refs := [⟨UsLaw.Cfr.T15.«s740.11», "a", some 0⟩], quote := "" },
-        { kind := .prohibition, who := "person", what := "export, reexport, or transfer EI encryption items under (a)", refs := [⟨UsLaw.Cfr.T15.«s740.11», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s740.17», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "Country Group E:1 national", what := "access certain GOV-enhanced computers without BIS authorization", quote := "" },
-        { kind := .prohibition, who := "person", what := "export or reexport 600 series items under (a)", exc := ["to Country Group A:5 countries"], refs := [⟨UsLaw.Cfr.T15.«s740.11», "a", some 0⟩], quote := "" },
-        { kind := .definition, who := "Agency of the U.S. Government", what := "civilian and military departments, branches, missions, and government-owned corporations", quote := "" },
-        { kind := .prohibition, who := "exporter", what := "ship to non-governmental national or international agencies", exc := ["to U.S. representatives under (b)(2)(i)"], refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii", some 7⟩], quote := "" },
-        { kind := .effect, who := "Space Act Agreement with NASA", what := "meets criteria of authorized by law and Presidential control", refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii", some 7⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/2", some 9⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4", some 11⟩], quote := "" },
-        { kind := .permission, who := "U.S. personnel, families, and household employees", what := "export items in quantities sufficient only for personal use", quote := "" },
-        { kind := .permission, who := "department or agency of U.S. Government", what := "export, reexport, or transfer items for official use", exc := ["otherwise prohibited by administrative provisions or statute"], quote := "" },
-        { kind := .effect, who := "contractor support personnel", what := "eligible for (b)(2)(ii) authorization when performing duties", refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii", some 7⟩], quote := "" },
-        { kind := .definition, who := "contractor support personnel", what := "persons providing support under contract to U.S. agency", quote := "" },
-        { kind := .effect, who := "private security contractors", what := "not contractor support personnel for (b)(2)(ii) purposes", refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii", some 7⟩], quote := "" },
-        { kind := .prohibition, who := "department or agency of U.S. Government", what := "use authorization when acting as transmittal agent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/1", some 8⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, or transfer items for U.S. agency use", cond := ["items destined to U.S. person", "pursuant to contract with U.S. agency"], refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii", some 7⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/2", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/2", some 9⟩, rules := [{ kind := .permission, who := "exporter, reexporter, transferor", what := "export, reexport, or transfer items for cooperative program", cond := ["agreement in force", "written authorization obtained", "contract with agency", "not CW or CB controlled"], refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/3", some 10⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4", some 11⟩], quote := "" },
-        { kind := .duty, who := "exporter, reexporter, transferor", what := "include scope, end users, consignees, restrictions in authorization", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4", some 11⟩, rules := [{ kind := .permission, who := "exporter, reexporter, transferor", what := "temporarily export, reexport, or transfer items for foreign assistance", cond := ["pursuant to contract with agency", "written authorization obtained"], quote := "" },
-        { kind := .permission, who := "exporter, reexporter, transferor", what := "export, reexport, or transfer items for ACSA", cond := ["ACSA in force", "contract with agency", "written authorization obtained"], quote := "" },
-        { kind := .permission, who := "U.S. Government contractor", what := "export, reexport, or transfer Government Furnished Equipment", cond := ["not provided to foreign person", "contract with agency", "required statement in shipment documents"], quote := "" },
-        { kind := .duty, who := "exporter", what := "file EEI in AES for export under (b)(2)(iii)", refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii", some 7⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/1", some 8⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/2", some 9⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/3", some 10⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4", some 11⟩], quote := "" },
-        { kind := .duty, who := "exporter", what := "annotate AES Internal Transaction Number on shipping documents", quote := "" },
-        { kind := .duty, who := "exporter, reexporter, transferor", what := "obtain authorization before disposing of item to other end-user", exc := ["transfer under AECA or FAA", "item destroyed or rendered useless"], refs := [⟨UsLaw.Usc.T22.«s2751», "", none⟩], quote := "" },
-        { kind := .permission, who := "person", what := "export, reexport, or transfer items per official written request", cond := ["requested by DOD or DOE department or agency"], quote := "" },
-        { kind := .permission, who := "person", what := "export, reexport, or transfer items sold, leased, loaned by DOD", cond := ["delivered in US", "transported via foreign military transport or DTS"], quote := "" },
-        { kind := .permission, who := "exporter", what := "transfer technology in furtherance of contract with U.S. agency", cond := ["contract provides for technology"], exc := ["development or production technology for 600 series"], quote := "" },
-        { kind := .permission, who := "exporter, reexporter, transferor", what := "export, reexport, or transfer microelectronics under contract", cond := ["contract provides for such export, reexport, or transfer"], quote := "" },
-        { kind := .definition, who := "agency of a cooperating government", what := "civilian and military departments, branches, missions, and other agencies", quote := "" },
-        { kind := .definition, who := "cooperating governments", what := "national governments in Country Group A:1, Singapore, and Taiwan", quote := "" },
-        { kind := .permission, who := "person", what := "export, reexport, or transfer items for official use in cooperating territory", exc := ["items excluded by paragraph (c)(3)"], refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/i", some 14⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/ii", some 15⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/iii", some 16⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/iv", some 17⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/v", some 18⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/vi", some 19⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/vii", some 20⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/viii", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/A", some 12⟩, rules := [{ kind := .permission, who := "person", what := "export, reexport, or transfer items for military end use", exc := ["items excluded by paragraph (c)(3)"], refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/i", some 14⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/ii", some 15⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/iii", some 16⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/iv", some 17⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/v", some 18⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/vi", some 19⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/vii", some 20⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/viii", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B", some 13⟩, rules := [{ kind := .permission, who := "person", what := "export, reexport, or transfer items for official NATO agency use", exc := ["items excluded by paragraph (c)(3)"], refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/i", some 14⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/ii", some 15⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/iii", some 16⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/iv", some 17⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/v", some 18⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/vi", some 19⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/vii", some 20⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/viii", some 21⟩], quote := "" },
-        { kind := .permission, who := "person", what := "export items for cooperating diplomatic or consular mission in Country Group B", exc := ["items excluded by paragraph (c)(3)"], refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/i", some 14⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/ii", some 15⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/iii", some 16⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/iv", some 17⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/v", some 18⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/vi", some 19⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/vii", some 20⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/viii", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/i", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer Sensitive List items under (c)", exc := ["to Country Group A:5 or NATO agency"], refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/ii", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer Very Sensitive List items under (c)", refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/iii", some 16⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer EI encryption items under (c)", refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4", some 11⟩, ⟨UsLaw.Cfr.T15.«s740.17», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/iv", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer specified regional stability items under (c)", refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/v", some 18⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer 600 series items under (c)", exc := ["to Country Group A:5 or NATO agency"], refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/vi", some 19⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer NP controlled items under (c)", refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/vii", some 20⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer STA-ineligible items under (c)", refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/viii", some 21⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer cybersecurity items under (c)", refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4", some 11⟩, ⟨UsLaw.Cfr.T15.«s740.22», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/d/1", some 23⟩, rules := [{ kind := .permission, who := "person", what := "export or reexport items to OPCW for CWC verification", quote := "" },
-        { kind := .permission, who := "OPCW", what := "export or reexport items for official inspection and verification", quote := "" },
-        { kind := .duty, who := "OPCW", what := "maintain effective control of consigned commodities, software, and technology", quote := "" },
-        { kind := .permission, who := "person", what := "export or reexport controlled technology for training OPCW inspectorate", quote := "" },
-        { kind := .permission, who := "person", what := "release controlled technology relating to CWC inspection site", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/C", some 24⟩, rules := [{ kind := .duty, who := "person", what := "strictly protect confidentiality of business information under (d)", refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/d/1", some 23⟩], quote := "" },
-        { kind := .prohibition, who := "Country Group E:1 national", what := "access certain GOV-enhanced computers without BIS authorization", quote := "" },
-        { kind := .permission, who := "exporter, reexporter", what := "export or reexport ECCN 9A004 commodities for ISS supply", cond := ["required on short notice", "eligible destination", "eligible SLV"], refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4/C", some 24⟩], quote := "" },
-        { kind := .permission, who := "possessor", what := "retain commodity at or near launch site up to 6 months", when := "launch delay occurs", quote := "" },
-        { kind := .permission, who := "exporter, reexporter, possessor", what := "request one-time 6-month extension to retain commodity abroad", cond := ["delay exceeds 6-month deadline", "written notification submitted"], quote := "" },
-        { kind := .effect, who := "extension request", what := "deemed granted", cond := ["requestor not contacted within 30 days of postmark", "notification meets requirements"], quote := "" },
-        { kind := .duty, who := "exporter, reexporter, possessor", what := "submit license application 90 days before extension expiration", cond := ["retaining commodity abroad beyond 6-month extension period"], refs := [⟨UsLaw.Cfr.T15.«s748.1», "", none⟩, ⟨UsLaw.Cfr.T15.«s748.4», "", none⟩, ⟨UsLaw.Cfr.T15.«s748.6», "", none⟩], quote := "" },
-        { kind := .duty, who := "exporter, reexporter", what := "note failed launch commodity destruction in records", refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4/C", some 24⟩], quote := "" },
-        { kind := .permission, who := "exporter, reexporter", what := "reexport commodity to alternate launch country", cond := ["launch country changed for mechanical or weather reasons"], quote := "" },
-        { kind := .prohibition, who := "person", what := "transfer ISS commodities to E:1 nationals or restricted persons", quote := "" },
-        { kind := .duty, who := "exporter, reexporter", what := "maintain records of ISS exports, reexports, notifications, and launches", quote := "" },
-        { kind := .permission, who := "person", what := "return, destroy, or transfer defective ISS parts", exc := ["return to Country Group E:1 or restricted persons"], quote := "" },
-        { kind := .definition, who := "defective or worn out part or component", what := "part or component that no longer performs its intended function", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/C/i", some 25⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport CWC inspection samples collected in U.S.", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/C/ii", some 26⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport items no longer in OPCW official use", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/C/iii", some 27⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport 600 series items under paragraph (d)", exc := ["to Country Group A:5 countries"], refs := [⟨UsLaw.Cfr.T15.«s740.11», "ii/4/B/d/1", some 23⟩, ⟨UsLaw.Cfr.T15.«s740.11», "ii/4/C", some 24⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s740_12 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.12», "a", some 0⟩, rules := [{ kind := .permission, who := "individual donor", what := "export or reexport gift parcels to eligible donee", quote := "authorize exports and reexports of gift parcels" },
-        { kind := .effect, who := "payment of handling charges or import fees", what := "is not considered a cost to the donee", quote := "is not considered to be a cost" },
-        { kind := .prohibition, who := "donor", what := "include in gift parcel to Cuba non-§ 740.19(b) CCL items", scope := "Cuba", refs := [⟨UsLaw.Cfr.T15.«s740.19», "b", some 1⟩], quote := "no items listed on the Commerce Control" },
-        { kind := .prohibition, who := "donor", what := "include in gift parcel items controlled for CB, MT, NS, NP, EI", quote := "no items controlled for chemical and biological" },
-        { kind := .prohibition, who := "donor", what := "include military wearing apparel in gift parcel to D:1 or E:2", scope := "Country Group D:1 or E:2", quote := "military wearing apparel may not be included" },
-        { kind := .prohibition, who := "donor", what := "include gold bullion, taels, bars, or resale/reexport items in parcel", quote := "Gold bullion, gold taels, and gold" },
-        { kind := .duty, who := "donor", what := "ensure gift parcel items are in normal gift quantities", quote := "must be in quantities normally given" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.12», "ii", some 1⟩, rules := [{ kind := .duty, who := "donor", what := "ensure commodities are acceptable by recipient country for import as gifts", quote := "must be acceptable in type and quantity" },
-        { kind := .prohibition, who := "donor", what := "include commodities exceeding recipient country import limits", quote := "Commodities exceeding the import limits may not" },
-        { kind := .prohibition, who := "donor", what := "send more than one gift parcel to same donee per month", exc := ["food to Cuba"], quote := "not more than one gift parcel may" },
-        { kind := .prohibition, who := "donor", what := "exceed $800 total domestic retail value per gift parcel", exc := ["food sent to Cuba"], amt := "$800", quote := "may not exceed $800" },
-        { kind := .prohibition, who := "donor", what := "send gift parcel to listed Cuban government officials", scope := "Cuba", quote := "No gift parcel may be sent to" },
-        { kind := .prohibition, who := "donor", what := "send gift parcel to any member of the Politburo", quote := "No gift parcel may be sent to any member" },
-        { kind := .prohibition, who := "donor", what := "send gift parcel to Cuban Government or Party controlled organizations", quote := "No gift parcel may be sent to organizations" },
-        { kind := .duty, who := "donor", what := "send parcel directly or via forwarding service showing names and addresses", quote := "must be sent directly to the donee" },
-        { kind := .duty, who := "donor", what := "write license notation on parcel and GFT on customs declaration", quote := "must have the notation “GIFT—Export License" },
-        { kind := .permission, who := "groups or organizations", what := "export or reexport donations to meet basic human needs", cond := ["experienced in verifiable distribution system"], quote := "authorize exports or reexports by groups" },
-        { kind := .definition, who := "basic human needs", what := "requirements essential to individual well-being", quote := "defined as those requirements essential to individual" },
-        { kind := .duty, who := "donor", what := "provide humanitarian donation items free of charge to beneficiary", quote := "items must be provided free of charge" },
-        { kind := .effect, who := "payment of handling charges or import fees", what := "is not considered a cost to the beneficiary", quote := "is not considered to be a cost to the beneficiary" },
-        { kind := .prohibition, who := "exporter", what := "export humanitarian donations of items controlled for NS, CB, NP, MT, CC", quote := "not eligible: (i) Commodities and software controlled" },
-        { kind := .prohibition, who := "exporter", what := "export humanitarian donations for large-scale economic growth projects", quote := "Exports for large-scale projects of the" },
-        { kind := .prohibition, who := "exporter", what := "export to Cuba medical items excluded by § 746.2(b)(1)", scope := "Cuba", refs := [⟨UsLaw.Cfr.T15.«s746.2», "b/1", some 18⟩], quote := "Exports to Cuba of medical items excluded" },
-        { kind := .duty, who := "donor", what := "maintain specified records regarding donative programs", quote := "donors must keep records containing the following" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.12», "ii/i", some 2⟩, rules := [{ kind := .other, who := "donor", what := "maintain permanent staff in recipient country to monitor distribution", quote := "permanent staff maintained in the recipient country" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.12», "ii/ii", some 3⟩, rules := [{ kind := .other, who := "donor", what := "conduct periodic spot-checks in recipient country by staff", quote := "Periodic spot-checks in the recipient country" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.12», "ii/iii", some 4⟩, rules := [{ kind := .other, who := "donor", what := "agree to utilize monitoring services of a charitable organization", quote := "An agreement to utilize the services" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.12», "ii/iv", some 5⟩, rules := [{ kind := .other, who := "donor", what := "record specific classes of beneficiaries of particular donated goods", quote := "Specific class(es) of beneficiaries of particular" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.12», "ii/v", some 6⟩, rules := [{ kind := .other, who := "donor", what := "record funding sources and projected annual value of donations", quote := "Information concerning the source of funding" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s740_13 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "", none⟩, rules := [{ kind := .permission, who := "exporter", what := "export and reexport specified technology and software", quote := "authorizes exports and reexports of operation technology" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "a", some 0⟩, rules := [{ kind := .definition, who := "operation technology", what := "minimum technology necessary for installation, operation, maintenance, or repair", quote := "is the minimum technology necessary for the" },
-        { kind := .permission, who := "exporter", what := "export or reexport operation technology and software and provide training", quote := "permit exports and reexports of operation technology" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "a/A", some 1⟩, rules := [{ kind := .other, who := "operation software", what := "must be minimum necessary to operate authorized equipment", quote := "minimum necessary to operate equipment authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "a/B", some 2⟩, rules := [{ kind := .other, who := "operation software", what := "must be in object code", quote := "operation software is in object code" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "ii", some 3⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport operation software and technology to authorized destinations", quote := "may be exported or reexported to any destination" },
-        { kind := .definition, who := "sales technology", what := "data supporting prospective or actual quotation, bid, or offer", quote := "is data supporting a prospective or actual" },
-        { kind := .permission, who := "exporter", what := "export or reexport sales technology to any destination", quote := "may be exported or reexported to any destination" },
-        { kind := .permission, who := "exporter", what := "export or reexport bug fix software updates to original consignee", quote := "authorize exports and reexports of software updates" },
-        { kind := .permission, who := "exporter", what := "export or reexport mass market software subject to GSN", exc := ["Country Group E:1", "MT reasons", "certain EI/encryption"], scope := "not Country Group E:1", quote := "authorize exports and reexports of mass market software" },
-        { kind := .permission, who := "U.S. university", what := "release EAR technology and source code to bona fide regular employees", cond := ["permanent residence in US", "not Country Group D:5 national", "written notice given"], scope := "in the United States", quote := "authorizes the release in the United States" },
-        { kind := .definition, who := "regular employee", what := "individual permanently employed or in specified long-term contractual relationship", quote := "individual permanently and directly employed by the" },
-        { kind := .prohibition, who := "U.S. university", what := "release technology or source code to Part 744 controlled foreign nationals", quote := "No “technology” or source code may be released" },
-        { kind := .prohibition, who := "U.S. university", what := "release technology or source code controlled for EI or MT", quote := "No “technology” controlled for “EI” (encryption)" },
-        { kind := .permission, who := "exporter", what := "export, reexport, or transfer copies of previously authorized technology", quote := "authorizes the export, reexport, or transfer" },
-        { kind := .duty, who := "exporter", what := "maintain special records for ECCNs 2D983, 2D984, 2E983, 2E984", refs := [⟨UsLaw.Cfr.T15.«s762.7», "", none⟩], quote := "required to maintain records, as specified" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "ii/A", some 4⟩, rules := [{ kind := .other, who := "sales technology", what := "must be customarily transmitted with quotation, bid, or offer", quote := "customarily transmitted with a prospective or actual" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "ii/B", some 5⟩, rules := [{ kind := .other, who := "sales technology", what := "must not disclose detailed design, production, or manufacture technology", quote := "will disclose the detailed design, production" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "ii/B/1", some 6⟩, rules := [{ kind := .other, who := "mass market software", what := "sold from stock at retail selling points over the counter", quote := "Over the counter transactions" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "ii/B/2", some 7⟩, rules := [{ kind := .other, who := "mass market software", what := "sold from stock at retail selling points via mail order", quote := "Mail order transactions" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "ii/B/3", some 8⟩, rules := [{ kind := .other, who := "mass market software", what := "sold from stock at retail selling points via telephone call", quote := "Telephone call transactions" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "ii/B/3/i", some 9⟩, rules := [{ kind := .other, who := "employee", what := "permanent residence throughout employment is in the U.S.", quote := "permanent residence throughout the period of employment" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "ii/B/3/ii", some 10⟩, rules := [{ kind := .other, who := "employee", what := "must not be a national of Country Group D:5", quote := "not a national of a destination listed" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "ii/B/3/iii", some 11⟩, rules := [{ kind := .other, who := "university", what := "inform employee in writing against unauthorized transfer", quote := "university informs the individual in writing that" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "ii/B/3/iii/1", some 12⟩, rules := [{ kind := .other, who := "revised technology copy", what := "pertains to the identical item", quote := "technology pertains to is the identical item" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "ii/B/3/iii/2", some 13⟩, rules := [{ kind := .other, who := "revised technology copy", what := "revisions are solely editorial without adding content", quote := "revisions to the technology are solely editorial" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "ii/B/3/iii/3", some 14⟩, rules := [{ kind := .other, who := "exporter", what := "has no reason to believe recipient used technology in violation", quote := "has no reason to believe the same" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "ii/B/3/iii/4", some 15⟩, rules := [{ kind := .other, who := "recordkeeper", what := "record name and address of end-user", quote := "name and address of the end-user" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "ii/B/3/iii/5", some 16⟩, rules := [{ kind := .other, who := "recordkeeper", what := "record quantity of software shipped", quote := "quantity of software shipped" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.13», "ii/B/3/iii/6", some 17⟩, rules := [{ kind := .other, who := "recordkeeper", what := "record location of equipment including country of destination", quote := "location of the equipment for which the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s740_14 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "a", some 0⟩, rules := [{ kind := .power, who := "BIS", what := "authorize individuals and crew to take personal baggage to destinations", quote := "authorizes individuals leaving the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "b", some 1⟩, rules := [{ kind := .permission, who := "individuals leaving the United States", what := "export or reexport eligible commodities or software for personal use", refs := [⟨UsLaw.Cfr.T15.«s740.14», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s740.14», "b/2", some 3⟩, ⟨UsLaw.Cfr.T15.«s740.14», "b/3", some 4⟩, ⟨UsLaw.Cfr.T15.«s740.14», "b/4", some 5⟩], quote := "may export or reexport any" },
-        { kind := .permission, who := "U.S. persons leaving the United States", what := "export or reexport technology as a tool of trade", cond := ["for personal use of traveler or family", "family members are also U.S. persons"], refs := [⟨UsLaw.Cfr.T15.«s740.14», "b/4", some 5⟩, ⟨UsLaw.Cfr.T15.«s740.14», "b/4/i", some 6⟩], quote := "may export or reexport technology" },
-        { kind := .effect, who := "technology exports and reexports", what := "may be made as shipments, transmissions, or releases", refs := [⟨UsLaw.Cfr.T15.«s740.14», "b/4", some 5⟩], quote := "may be made as actual shipments" },
-        { kind := .duty, who := "individuals leaving the United States temporarily", what := "bring back items exported and reexported under License Exception", exc := ["consumed abroad", "authorized disposal under the EAR"], quote := "must bring back items exported" },
-        { kind := .permission, who := "crew members", what := "export or reexport only commodities and software under (b)(1)-(2)", refs := [⟨UsLaw.Cfr.T15.«s740.14», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s740.14», "b/2", some 3⟩], quote := "may export or reexport only commodities" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "b/1", some 2⟩, rules := [{ kind := .definition, who := "personal effects", what := "usual and reasonable personal use apparel, adornment, medicinal, food, games", quote := "Usual and reasonable kinds and quantities" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "b/2", some 3⟩, rules := [{ kind := .definition, who := "household effects", what := "usual and reasonable personal use furniture, furnishings, and containers", quote := "Usual and reasonable kinds and quantities" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "b/3", some 4⟩, rules := [{ kind := .definition, who := "vehicles", what := "usual and reasonable vehicles such as cars, trucks, motorcycles, perambulators", quote := "Usual and reasonable kinds and quantities" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "b/4", some 5⟩, rules := [{ kind := .definition, who := "tools of trade", what := "usual and reasonable tools, instruments, equipment, and technology for trade/hobby", refs := [⟨UsLaw.Cfr.T15.«s740.14», "e", some 14⟩, ⟨UsLaw.Cfr.T15.«s740.14», "f", some 28⟩, ⟨UsLaw.Cfr.T15.«s740.14», "g", some 31⟩, ⟨UsLaw.Cfr.T15.«s740.14», "h", some 39⟩], quote := "Usual and reasonable kinds and quantities" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "b/4/i", some 6⟩, rules := [{ kind := .definition, who := "U.S. person", what := "US citizen, lawful permanent resident, or protected individual", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩, ⟨UsLaw.Usc.T8.«s1324b», "a/3", some 8⟩], quote := "U.S. person is defined as" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "b/4/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "c", some 8⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export items if kind or quantity exceeds section limits", refs := [⟨UsLaw.Cfr.T15.«s740.14», "c/1", some 9⟩, ⟨UsLaw.Cfr.T15.«s740.14», "c/2", some 10⟩, ⟨UsLaw.Cfr.T15.«s740.14», "c/3", some 11⟩, ⟨UsLaw.Cfr.T15.«s740.14», "c/4", some 12⟩], quote := "limited or prohibited, if the kind" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "c/1", some 9⟩, rules := [{ kind := .duty, who := "exporter", what := "own items on dates departing the United States", quote := "Owned by the individuals (or by" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "c/2", some 10⟩, rules := [{ kind := .duty, who := "exporter", what := "intend items as necessary and appropriate for traveler/crew use", quote := "Intended for and necessary and appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "c/3", some 11⟩, rules := [{ kind := .duty, who := "exporter", what := "not intend items for sale or other disposal", quote := "Not intended for sale or other" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "c/4", some 12⟩, rules := [{ kind := .duty, who := "crew members", what := "not export items under bill of lading as cargo", quote := "Not exported under a bill of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "d", some 13⟩, rules := [{ kind := .permission, who := "individuals departing the United States", what := "ship unaccompanied baggage", quote := "may ship unaccompanied baggage" },
-        { kind := .prohibition, who := "crew members of exporting carriers", what := "ship unaccompanied baggage", quote := "may not ship unaccompanied baggage" },
-        { kind := .duty, who := "shippers", what := "clearly mark unaccompanied shipments as BAGGAGE", quote := "shall be clearly marked “BAGGAGE.”" },
-        { kind := .permission, who := "shippers", what := "make unaccompanied baggage shipments within reasonable time around departure", quote := "Shipments of unaccompanied baggage may be" },
-        { kind := .duty, who := "shippers", what := "ship CB, MT, NS, EI, NP baggage within 3 months of departure", quote := "must be shipped within 3 months" },
-        { kind := .prohibition, who := "shippers", what := "export CB, MT, NS, EI, or NP baggage to specified Country Groups", scope := "Country Groups D:1, D:2, D:3, D:4, E:1", quote := "may not be exported under this" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "e/1", some 15⟩, rules := [{ kind := .permission, who := "US citizen or permanent resident alien", what := "export or reexport specified shotguns, parts, components, accessories, attachments, shells", refs := [⟨UsLaw.Cfr.T15.«s740.14», "e/1/i", some 16⟩, ⟨UsLaw.Cfr.T15.«s740.14», "e/1/ii", some 17⟩, ⟨UsLaw.Cfr.T15.«s740.14», "e/1/iii", some 18⟩, ⟨UsLaw.Cfr.T15.«s740.14», "e/1/iv", some 19⟩], quote := "may export or reexport shotguns" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "e/1/i", some 16⟩, rules := [{ kind := .prohibition, who := "US citizen or permanent resident alien", what := "take more than three firearms on any one trip", amt := "3 firearms", quote := "Not more than three firearms may" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "e/1/ii", some 17⟩, rules := [{ kind := .duty, who := "exporter", what := "limit parts and accessories to reasonable quantities for maintenance/activities", refs := [⟨UsLaw.Cfr.T15.«s740.14», "e/1/iv", some 19⟩], quote := "must be of a kind and" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "e/1/iii", some 18⟩, rules := [{ kind := .duty, who := "exporter", what := "keep commodities with the person's baggage", quote := "commodities must be with the person's" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "e/1/iv", some 19⟩, rules := [{ kind := .duty, who := "exporter", what := "use commodities exclusively for hunting, sporting, scientific, or personal protection", exc := ["as provided in paragraph (e)(2)"], refs := [⟨UsLaw.Cfr.T15.«s740.14», "e/2", some 20⟩], quote := "must be for the person's exclusive" },
-        { kind := .prohibition, who := "exporter", what := "export permanently shotguns, parts, components, accessories, or attachments", exc := ["as provided in paragraph (e)(2)"], refs := [⟨UsLaw.Cfr.T15.«s740.14», "e/2", some 20⟩], quote := "may not be exported permanently under" },
-        { kind := .duty, who := "exporter", what := "return all specified shotguns, parts, components, and unused shells", quote := "must be returned to the United" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "e/2", some 20⟩, rules := [{ kind := .permission, who := "nonresident alien leaving the US", what := "export or reexport only shotguns and shells brought in under 27 CFR 478.115(d)", refs := [⟨UsLaw.Cfr.T27.«s478.115», "d", some 3⟩], quote := "may export or reexport under this" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "e/3", some 21⟩, rules := [{ kind := .permission, who := "US citizen or permanent resident alien", what := "export specified firearms, parts, components, accessories, attachments, and ammunition", refs := [⟨UsLaw.Cfr.T15.«s740.14», "e/3/i", some 22⟩, ⟨UsLaw.Cfr.T15.«s740.14», "e/3/ii", some 23⟩, ⟨UsLaw.Cfr.T15.«s740.14», "e/3/iii", some 24⟩, ⟨UsLaw.Cfr.T15.«s740.14», "e/3/iv", some 25⟩, ⟨UsLaw.Cfr.T15.«s740.14», "e/3/v", some 26⟩], quote := "may export under this License Exception" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "e/3/i", some 22⟩, rules := [{ kind := .prohibition, who := "US citizen or permanent resident alien", what := "take more than 3 firearms or 1,000 rounds per trip", amt := "3 firearms, 1000 rounds", quote := "Not more than three firearms may" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "e/3/ii", some 23⟩, rules := [{ kind := .duty, who := "exporter", what := "limit parts and accessories to reasonable or routine maintenance quantities", refs := [⟨UsLaw.Cfr.T15.«s740.14», "e/3/iv", some 25⟩], quote := "must be of a kind and" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "e/3/iii", some 24⟩, rules := [{ kind := .duty, who := "exporter", what := "keep commodities with the person's baggage", quote := "commodities must be with the person's" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "e/3/iv", some 25⟩, rules := [{ kind := .duty, who := "exporter", what := "use commodities exclusively and not for resale or transfer", exc := ["as provided in paragraph (e)(4)"], refs := [⟨UsLaw.Cfr.T15.«s740.14», "e/4", some 27⟩], quote := "must be for the person's exclusive" },
-        { kind := .prohibition, who := "exporter", what := "export permanently firearms, parts, components, accessories, attachments, and ammunition", exc := ["as provided in paragraph (e)(4)"], refs := [⟨UsLaw.Cfr.T15.«s740.14», "e/4", some 27⟩], quote := "may not be exported permanently under" },
-        { kind := .duty, who := "exporter", what := "return all specified firearms, parts, components, and unused ammunition", quote := "must be returned to the United" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "e/3/v", some 26⟩, rules := [{ kind := .duty, who := "travelers leaving temporarily", what := "declare firearms and ammunition to CBP and present for inspection", quote := "required to declare the firearms, “parts,”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "e/4", some 27⟩, rules := [{ kind := .permission, who := "nonimmigrant alien leaving the US", what := "export or reexport only firearms and ammunition brought in under 27 CFR part 478", quote := "may export or reexport under this" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "f/1", some 29⟩, rules := [{ kind := .permission, who := "US citizen or permanent resident alien", what := "export or reexport encryption commodities and software", exc := ["destination in Country Group E:1"], refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩], quote := "may use this license exception to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "f/2", some 30⟩, rules := [{ kind := .permission, who := "non-US person", what := "export or reexport encryption commodities and software", exc := ["national of Country Group E:1 non-US-person", "destination in Country Group E:1"], refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩], quote := "may also use this license exception" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "g", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "g/1", some 32⟩, rules := [{ kind := .duty, who := "exporter", what := "ensure technology used overseas solely by U.S. person travelers/family", refs := [⟨UsLaw.Cfr.T15.«s740.14», "b/4/i", some 6⟩], quote := "used overseas solely by individuals or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "g/2", some 33⟩, rules := [{ kind := .duty, who := "exporting party and recipient", what := "take adequate security precautions against unauthorized access to technology", refs := [⟨UsLaw.Cfr.T15.«s740.14», "g/2/i", some 34⟩, ⟨UsLaw.Cfr.T15.«s740.14», "g/2/ii", some 35⟩, ⟨UsLaw.Cfr.T15.«s740.14», "g/2/iii", some 36⟩], quote := "take adequate security precautions to protect" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "g/2/i", some 34⟩, rules := [{ kind := .effect, who := "secure connections", what := "constitute example of adequate security precautions for IT network access", quote := "Use of secure connections, such as" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "g/2/ii", some 35⟩, rules := [{ kind := .effect, who := "password systems", what := "constitute example of adequate security precautions on devices", quote := "Use of password systems on electronic" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "g/2/iii", some 36⟩, rules := [{ kind := .effect, who := "personal firewalls", what := "constitute example of adequate security precautions on devices", quote := "Use of personal firewalls on electronic" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "g/3", some 37⟩, rules := [{ kind := .prohibition, who := "traveler", what := "use technology for foreign production or technical assistance", exc := ["authorized by BIS"], quote := "may not be used for foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "g/4", some 38⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export or reexport ECCN 5E002 encryption item to Country Group E:1", scope := "Country Group E:1", quote := "is not exported or reexported to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "h", some 39⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "export, reexport, or transfer 1 set body armor or gear", cond := ["destination not in Country Group D:5", "requirements in (h)(i)-(ii) met"], amt := "1 set", refs := [⟨UsLaw.Cfr.T15.«s740.14», "h/i", some 40⟩, ⟨UsLaw.Cfr.T15.«s740.14», "h/ii", some 41⟩], quote := "U.S. persons may export, reexport," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "h/i", some 40⟩, rules := [{ kind := .duty, who := "U.S. person", what := "keep items with baggage or effects (not mailed)", quote := "items are with the U.S." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "h/ii", some 41⟩, rules := [{ kind := .duty, who := "U.S. person", what := "keep items for exclusive use without transfer of ownership", exc := ["reexported or transferred to another U.S. person"], quote := "items are for that person's exclusive" },
-        { kind := .permission, who := "U.S. persons", what := "export, reexport, or transfer 1 set body armor or gear to Iraq", cond := ["personal use", "affiliated with USG on official/contract business or authorized by Iraq"], amt := "1 set", refs := [⟨UsLaw.Cfr.T15.«s740.14», "h/i", some 40⟩, ⟨UsLaw.Cfr.T15.«s740.14», "h/ii", some 41⟩], quote := "U.S. persons may export, reexport," },
-        { kind := .duty, who := "U.S. person", what := "include English translation for direct authorization from Government of Iraq", cond := ["traveling under direct authorization by Iraq"], quote := "Documentation regarding direct authorization from the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.14», "ii", some 42⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "export, reexport, or transfer 1 set body armor or gear to Country Group D:5", cond := ["personal use", "affiliated with USG on official/contract business", "requirements in (h)(1) met"], amt := "1 set", scope := "Country Group D:5 (except Iraq)", refs := [⟨UsLaw.Cfr.T15.«s740.14», "h/i", some 40⟩, ⟨UsLaw.Cfr.T15.«s740.14», "h/ii", some 41⟩], quote := "U.S. persons may export, reexport," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
-
-noncomputable def c_s740_15 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "", none⟩, rules := [{ kind := .permission, who := "exporter", what := "depart, export, or reexport under License Exception AVS", quote := "This License Exception authorizes departure" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "a", some 0⟩, rules := [{ kind := .permission, who := "foreign registry civil aircraft", what := "depart from US under own power for any destination", cond := ["on temporary sojourn in US"], refs := [⟨UsLaw.Cfr.T15.«s740.15», "a/i", some 1⟩, ⟨UsLaw.Cfr.T15.«s740.15», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T15.«s740.15», "a/iii", some 3⟩], quote := "depart from the United States under its" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "a/i", some 1⟩, rules := [{ kind := .definition, who := "condition", what := "no sale or transfer of control to E:1/E:2 national", quote := "No sale or transfer of operational control" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "a/ii", some 2⟩, rules := [{ kind := .definition, who := "condition", what := "not departing to transfer control to E:1/E:2 national", quote := "not departing for the purpose of sale" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "a/iii", some 3⟩, rules := [{ kind := .permission, who := "certified U.S. civil aircraft", what := "depart from US under own power for any destination", cond := ["meets FAA certification or operating rules"], exc := ["carries item requiring ungranted license"], refs := [⟨UsLaw.Cfr.T15.«s740.15», "a/iii/A", some 4⟩, ⟨UsLaw.Cfr.T15.«s740.15», "a/iii/B", some 5⟩, ⟨UsLaw.Cfr.T15.«s740.15», "a/iii/C", some 6⟩, ⟨UsLaw.Cfr.T15.«s740.15», "a/iii/D", some 7⟩], quote := "may depart from the United States under" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "a/iii/A", some 4⟩, rules := [{ kind := .definition, who := "condition", what := "not departing for disposition to foreign party", quote := "does not depart for the purpose of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "a/iii/B", some 5⟩, rules := [{ kind := .definition, who := "condition", what := "US registration not changed while abroad", quote := "aircraft's U.S. registration will not be" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "a/iii/C", some 6⟩, rules := [{ kind := .definition, who := "condition", what := "not used in foreign military activity abroad", quote := "not to be used in any foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "a/iii/D", some 7⟩, rules := [{ kind := .definition, who := "condition", what := "carries no item requiring ungranted license", quote := "does not carry from the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii", some 8⟩, rules := [{ kind := .permission, who := "other U.S. civil aircraft", what := "depart from US under own power for permitted destinations", exc := ["destination in Country Group E:1 or E:2"], refs := [⟨UsLaw.Cfr.T15.«s740.15», "ii/A", some 9⟩, ⟨UsLaw.Cfr.T15.«s740.15», "ii/B", some 10⟩, ⟨UsLaw.Cfr.T15.«s740.15», "ii/C", some 11⟩, ⟨UsLaw.Cfr.T15.«s740.15», "ii/D", some 12⟩, ⟨UsLaw.Cfr.T15.«s740.15», "ii/E", some 13⟩], quote := "Any other operating civil aircraft of U.S." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/A", some 9⟩, rules := [{ kind := .definition, who := "condition", what := "not departing for disposition to foreign party", quote := "does not depart for the purpose of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/B", some 10⟩, rules := [{ kind := .definition, who := "condition", what := "US registration not changed while abroad", quote := "aircraft's U.S. registration will not be" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/C", some 11⟩, rules := [{ kind := .definition, who := "condition", what := "not used in foreign military activity abroad", quote := "not to be used in any foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/D", some 12⟩, rules := [{ kind := .definition, who := "condition", what := "carries no item requiring ungranted license", quote := "does not carry from the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E", some 13⟩, rules := [{ kind := .definition, who := "condition", what := "operated abroad by US licensed pilot", exc := ["domestic foreign flight by foreign-licensed pilot"], quote := "operated while abroad by a U.S. licensed" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/i", some 14⟩, rules := [{ kind := .definition, who := "indicia of control", what := "right to hire and fire cockpit crew", quote := "Right to hire and fire the cockpit" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/ii", some 15⟩, rules := [{ kind := .definition, who := "indicia of control", what := "right to dispatch aircraft", quote := "Right to dispatch the aircraft." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/iii", some 16⟩, rules := [{ kind := .definition, who := "indicia of control", what := "right to determine aircraft routes", exc := ["contractual commitments for specifically designated routes"], quote := "Right to determine the aircraft's routes" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/iv", some 17⟩, rules := [{ kind := .definition, who := "indicia of control", what := "right to perform principal maintenance outside E:1/E:2 destinations", quote := "Right to perform or obtain the principal" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/v", some 18⟩, rules := [{ kind := .definition, who := "indicia of control", what := "spares not located in E:1 or E:2 destination", quote := "Spares are not located in a destination" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/vi", some 19⟩, rules := [{ kind := .definition, who := "indicia of control", what := "registration not changed to E:1 or E:2 destination", quote := "place of registration is not changed to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/vii", some 20⟩, rules := [{ kind := .definition, who := "indicia of control", what := "no technology transferred to E:1/E:2 national", exc := ["minimum necessary for safe-departure flightline servicing"], quote := "No technology is transferred to a national" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/viii", some 21⟩, rules := [{ kind := .definition, who := "indicia of control", what := "does not bear E:1/E:2 national's livery, colors, logos", quote := "aircraft does not bear the livery, colors" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/ix", some 22⟩, rules := [{ kind := .definition, who := "indicia of control", what := "does not fly under E:1/E:2 national's flight number", quote := "does not fly under a flight number" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/x", some 23⟩, rules := [{ kind := .permission, who := "legally exported civil aircraft", what := "reexport under section", cond := ["paragraph (a) restrictions met", "commodities and destinations meet requirements"], refs := [⟨UsLaw.Cfr.T15.«s740.15», "a", some 0⟩], quote := "Civil aircraft legally exported from the United" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/c", some 24⟩, rules := [{ kind := .permission, who := "exporter", what := "export paragraph (c)(3) commodities to specified vessels or airline installations", exc := ["destined to Cuba or Country Group D:1"], quote := "Export may be made of the commodities" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/d", some 25⟩, rules := [{ kind := .permission, who := "vessel", what := "depart or reexport under temporary sojourn provisions", exc := ["to Country Group E:1"], refs := [⟨UsLaw.Cfr.T15.«s740.15», "ii/E/d/1", some 26⟩, ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/d/2", some 27⟩], quote := "A foreign flagged vessel in the United" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/d/1", some 26⟩, rules := [{ kind := .definition, who := "condition", what := "transit vessel or aircraft exported under License Exception AVS", refs := [⟨UsLaw.Cfr.T15.«s740.15», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/d", some 25⟩], quote := "aircraft or vessel is exported or reexported" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/d/2", some 27⟩, rules := [{ kind := .permission, who := "accredited U.S. institution of higher learning", what := "export commodities subject to EAR fabricated for research", cond := ["research and non-D:5 destination requirements met"], refs := [⟨UsLaw.Cfr.T15.«s740.15», "ii/E/d/3", some 28⟩], quote := "authorizes the export by accredited U.S." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.15», "ii/E/d/3", some 28⟩, rules := [{ kind := .definition, who := "condition", what := "satellite platform exclusively for fundamental research launched from non-D:5", quote := "platform or system into which the commodity" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s740_16 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "", none⟩, rules := [{ kind := .permission, who := "exporter", what := "make permissive reexports", refs := [⟨UsLaw.Cfr.T15.«s740.16», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s740.16», "b/1", some 7⟩, ⟨UsLaw.Cfr.T15.«s740.16», "c", some 18⟩, ⟨UsLaw.Cfr.T15.«s740.16», "d", some 19⟩, ⟨UsLaw.Cfr.T15.«s740.16», "e", some 20⟩, ⟨UsLaw.Cfr.T15.«s740.16», "f", some 21⟩, ⟨UsLaw.Cfr.T15.«s740.16», "h", some 23⟩, ⟨UsLaw.Cfr.T15.«s740.16», "j", some 25⟩], quote := "allows the following reexports:" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "a/1", some 1⟩, rules := [{ kind := .definition, who := "condition", what := "reexport conforms to government authorization of reexporting country", quote := "in accordance with the conditions of an" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "a/2", some 2⟩, rules := [{ kind := .definition, who := "condition", what := "commodities not controlled for specified reasons or ECCNs", quote := "commodities being reexported are not controlled for" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "a/3/i", some 4⟩, rules := [{ kind := .permission, who := "reexporter", what := "reexport from Country Group A:1 to eligible Country Group B destination", cond := ["meets national security control criteria"], refs := [⟨UsLaw.Cfr.T15.«s740.16», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s740.16», "a/2", some 2⟩], quote := "country in Country Group B that is" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "a/3/ii", some 5⟩, rules := [{ kind := .permission, who := "reexporter", what := "reexport from Country Group A:1 to eligible Country Group D:1 destination", cond := ["controlled for national security reasons"], exc := ["destined to North Korea"], refs := [⟨UsLaw.Cfr.T15.«s740.16», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s740.16», "a/2", some 2⟩], quote := "country in Country Group D:1 (National Security)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "b/1", some 7⟩, rules := [{ kind := .permission, who := "reexporter", what := "reexport eligible commodities to and among Country Group A:1", exc := ["commodities listed in paragraph (b)(2)"], refs := [⟨UsLaw.Cfr.T15.«s740.16», "b/2", some 8⟩], quote := "Eligible commodities may be reexported to and" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "b/2/i", some 9⟩, rules := [{ kind := .definition, who := "excluded commodity", what := "commodities controlled for nuclear nonproliferation or missile technology", quote := "controlled for nuclear nonproliferation or missile technology" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "b/2/ii", some 10⟩, rules := [{ kind := .definition, who := "excluded commodity", what := "commodities in 3A001.b.2, b.3, or .z", exc := ["reexported for civil telecommunications applications"], quote := "Commodities in 3A001.b.2, b.3 (except those" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "b/2/iii", some 11⟩, rules := [{ kind := .definition, who := "excluded commodity", what := "military commodities described in ECCN 0A919", quote := "“Military commodities” described in ECCN 0A919" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "b/2/iv", some 12⟩, rules := [{ kind := .definition, who := "excluded commodity", what := "ECCN 0A504 commodities incorporating image intensifier tube", quote := "Commodities described in ECCN 0A504 that" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "b/2/v", some 13⟩, rules := [{ kind := .definition, who := "excluded commodity", what := "commodities described in ECCN 6A002", quote := "Commodities described in ECCN 6A002" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "b/2/vi", some 14⟩, rules := [{ kind := .definition, who := "excluded commodity", what := "commodities classified under a 0x5zz ECCN", quote := "Commodities classified under a 0x5zz ECCN." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "b/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "b/3/i", some 16⟩, rules := [{ kind := .permission, who := "exporter or reexporter", what := "export or reexport 6A003 cameras to Country Group A:1", cond := ["fully packaged for consumer ready civil use"], quote := "fully packaged for use as consumer ready" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "b/3/ii", some 17⟩, rules := [{ kind := .permission, who := "exporter or reexporter", what := "export or reexport 6A003 cameras to Country Group A:1", cond := ["under 111,000 elements to embed in civil products"], amt := "<= 111000 elements", quote := "with not more than 111,000 elements" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "c", some 18⟩, rules := [{ kind := .permission, who := "reexporter", what := "reexport under unused outstanding direct license terms", quote := "direct shipment from the United States is" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "d", some 19⟩, rules := [{ kind := .permission, who := "reexporter", what := "reexport item from Australia, Canada, or UK", cond := ["direct US export allowed under License Exception"], quote := "Reexports of any item from Australia, Canada," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "e", some 20⟩, rules := [{ kind := .permission, who := "reexporter", what := "reexport item as return to United States", quote := "Reexports (return) to the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "f", some 21⟩, rules := [{ kind := .permission, who := "reexporter", what := "reexport from foreign destination to Australia, Canada, or UK", cond := ["item exportable to them without license"], quote := "Reexports from a foreign destination to Australia," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "g", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "h", some 23⟩, rules := [{ kind := .permission, who := "exporter", what := "accompany foreign-made products with U.S.-origin controlled spare parts", cond := ["spare parts do not exceed 10 percent value"], amt := "<= 10 %", refs := [⟨UsLaw.Cfr.T15.«s734.4», "", none⟩], quote := "Shipments of foreign-made products that incorporate" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "i", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "j", some 25⟩, rules := [{ kind := .permission, who := "reexporter", what := "reexport NP Column 1 items to, among, from A:4", exc := ["excluded under paragraphs (j)(1) or (j)(2)"], refs := [⟨UsLaw.Cfr.T15.«s740.16», "j/1", some 26⟩, ⟨UsLaw.Cfr.T15.«s740.16», "j/2", some 27⟩], quote := "Reexports of items controlled by NP Column" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "j/1", some 26⟩, rules := [{ kind := .prohibition, who := "reexporter", what := "reexport NS-controlled items from non-A:1 country to D:1", quote := "Reexports from countries that are not identified" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.16», "j/2", some 27⟩, rules := [{ kind := .prohibition, who := "reexporter", what := "reexport NP Column 1 items to E:2 or D:2", quote := "Reexports to destinations in Country Group E:2" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s740_17 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "", none⟩, rules := [{ kind := .permission, who := "exporter, reexporter, or transferor", what := "export, reexport, and transfer specified encryption items", exc := ["to Country Groups E:1 or E:2"], quote := "License Exception ENC authorizes export, reexport" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter, reexporter, or transferor", what := "export, reexport, or transfer items without classification or reports", refs := [⟨UsLaw.Cfr.T15.«s740.17», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s740.17», "ii", some 2⟩, ⟨UsLaw.Cfr.T15.«s740.17», "ii/C", some 5⟩], quote := "License Exception ENC authorizes the export, reexport" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "a/1", some 1⟩, rules := [{ kind := .permission, who := "private sector end users", what := "export, reexport, and transfer items for internal development", cond := ["headquartered in supplement no. 3 country"], quote := "authorizes certain exports, reexports, and transfers" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii", some 2⟩, rules := [{ kind := .permission, who := "private sector end users", what := "export, reexport, transfer non-US-origin items for internal use", cond := ["party criteria satisfied", "item EAR after produced", "capabilities not enhanced"], refs := [⟨UsLaw.Cfr.T15.«s740.17», "ii/A", some 3⟩, ⟨UsLaw.Cfr.T15.«s740.17», "ii/B", some 4⟩, ⟨UsLaw.Cfr.T15.«s740.17», "ii/C", some 5⟩], quote := "authorizes exports, reexports, and transfers (in-country) of non-U.S.-origin items" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/A", some 3⟩, rules := [{ kind := .effect, who := "item", what := "condition that item became subject to EAR after production", quote := "item became subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/B", some 4⟩, rules := [{ kind := .effect, who := "transaction parties", what := "subsidiaries of same parent company in supplement 3 country", quote := "subsidiaries of the same parent company headquartered" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/C", some 5⟩, rules := [{ kind := .effect, who := "existing item", what := "capabilities not enhanced unless authorized", quote := "characteristics or capabilities of the existing item" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/C/1", some 6⟩, rules := [{ kind := .permission, who := "exporter, reexporter, or transferor", what := "immediately export, reexport, and transfer self-classified commodities and software", cond := ["self-classification report submitted under paragraph (e)(3)"], exc := ["described in paragraph (b)(2) or (3)"], quote := "authorizes the exports, reexports, and transfers (in-country)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2", some 7⟩, rules := [{ kind := .permission, who := "exporter, reexporter, or transferor", what := "export, reexport, and transfer specified items 30 days post-request", cond := ["30 days after classification request submitted"], refs := [⟨UsLaw.Cfr.T15.«s740.17», "ii/H/d", some 26⟩, ⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2/i", some 8⟩], quote := "Thirty (30) days after the submission" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2/i", some 8⟩, rules := [{ kind := .permission, who := "exporter, reexporter, or transferor", what := "export, reexport, and transfer cryptographic commodities, software, and components", refs := [⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2/i/1", some 9⟩, ⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2/i/3", some 11⟩, ⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2/i/4", some 12⟩, ⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2/i/5", some 13⟩, ⟨UsLaw.Cfr.T15.«s740.17», "ii/D", some 16⟩, ⟨UsLaw.Cfr.T15.«s740.17», "ii/F", some 18⟩, ⟨UsLaw.Cfr.T15.«s740.17», "ii/G", some 19⟩, ⟨UsLaw.Cfr.T15.«s740.17», "ii/H", some 20⟩], quote := "authorizes exports, reexports, and transfers (in-country) of the items" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2/i/1", some 9⟩, rules := [{ kind := .effect, who := "network infrastructure", what := "aggregate encrypted throughput equal to or greater than 250 Mbps", quote := "equal to or greater than 250 Mbps" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2/i/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2/i/3", some 11⟩, rules := [{ kind := .effect, who := "satellite infrastructure", what := "transmission over satellite at data rates exceeding 10 Mbps", quote := "Transmission over satellite at data rates exceeding" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2/i/4", some 12⟩, rules := [{ kind := .effect, who := "media gateways and UC infrastructure", what := "media encryption or encrypted signaling to over 2,500 endpoints", quote := "Media (voice/video/data) encryption or encrypted signaling" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2/i/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2/i/5/i", some 14⟩, rules := [{ kind := .effect, who := "terrestrial wireless infrastructure", what := "maximum transmission data rates exceeding 10 Mbps beyond 1,000m", quote := "Maximum transmission data rates exceeding 10 Mbps" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2/i/5/ii", some 15⟩, rules := [{ kind := .effect, who := "terrestrial wireless infrastructure", what := "maximum concurrent full-duplex voice channels exceeding 30", quote := "Maximum number of concurrent full-duplex voice channels" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/D", some 16⟩, rules := [{ kind := .effect, who := "quantum cryptography", what := "ECCN 5A002.c, z.3, or 5D002 quantum cryptography items", quote := "quantum cryptography” commodities or software" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/E", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/F", some 18⟩, rules := [{ kind := .effect, who := "network penetration tools", what := "commodities and software providing penetration capabilities impairing cyber infrastructure", quote := "provide penetration capabilities that are capable of attacking" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/G", some 19⟩, rules := [{ kind := .effect, who := "public safety radio", what := "public safety or first responder radio implementing specified standards", quote := "Public safety/first responder radio (e.g., implementing" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/H", some 20⟩, rules := [{ kind := .effect, who := "ultra-wideband and spread spectrum items", what := "encryption commodities and software under ECCN 5A002.d, .e, 5D002", quote := "classified under ECCNs 5A002.d or .e" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/H/i", some 21⟩, rules := [{ kind := .effect, who := "non-mass market components and toolkits", what := "specified components, libraries, modules, and kits", refs := [⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2", some 7⟩, ⟨UsLaw.Cfr.T15.«s740.17», "ii/H/ii", some 22⟩], quote := "Specified components classified under ECCN 5A002.a" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/H/ii", some 22⟩, rules := [{ kind := .effect, who := "non-standard cryptography items", what := "commodities, software, components performing non-standard cryptography", refs := [⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2", some 7⟩], quote := "provide or perform “non-standard cryptography”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/H/iii", some 23⟩, rules := [{ kind := .effect, who := "network analysis and forensics items", what := "commodities and software performing automated analysis or digital forensics", refs := [⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2", some 7⟩], quote := "provide or perform vulnerability analysis, network forensics" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/H/iv", some 24⟩, rules := [{ kind := .effect, who := "cryptographic activation items", what := "commodities, components, and software classified under 5A002.b, z.2, 5D002.b, z.5", refs := [⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2", some 7⟩, ⟨UsLaw.Cfr.T15.«s740.17», "ii/H/i", some 21⟩], quote := "Commodities, components, and software classified under ECCNs" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/H/c", some 25⟩, rules := [{ kind := .prohibition, who := "distributors, resellers, and other entities", what := "transferring paragraph (b)(2) encryption items to government end users", exc := ["otherwise authorized by license or license exception"], refs := [⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2", some 7⟩], quote := "Transfers of encryption items listed in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/H/d", some 26⟩, rules := [{ kind := .duty, who := "applicant", what := "submit classification requests and reports per specified procedures", refs := [⟨UsLaw.Cfr.T15.«s740.17», "ii/C/2", some 7⟩, ⟨UsLaw.Cfr.T15.«s740.17», "ii/H", some 20⟩], quote := "must submit an application to BIS in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/H/d/1", some 27⟩, rules := [{ kind := .procedure, who := "applicant", what := "mail self-classification reports on disks/CDs to BIS Room 2099B", scope := "United States", quote := "Office of National Security and Technology Transfer Controls" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/H/d/2", some 28⟩, rules := [{ kind := .procedure, who := "applicant", what := "mail self-classification reports on disks/CDs to ENC Coordinator", scope := "United States", quote := "Attn: ENC Encryption Request Coordinator, 9800" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/H/d/2/1", some 29⟩, rules := [{ kind := .prohibition, who := "exporter, reexporter, or transferor", what := "using License Exception ENC for cryptanalytic items for unauthorized access", cond := ["knows or has reason to know unauthorized use"], quote := "Cryptanalytic items,” classified in ECCN 5A004.a" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/H/d/2/2", some 30⟩, rules := [{ kind := .prohibition, who := "exporter, reexporter, or transferor", what := "using License Exception ENC for network penetration tools for unauthorized access", cond := ["knows or has reason to know unauthorized use"], refs := [⟨UsLaw.Cfr.T15.«s740.17», "ii/F", some 18⟩], quote := "Network penetration tools described in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.17», "ii/H/d/2/3", some 31⟩, rules := [{ kind := .prohibition, who := "exporter, reexporter, or transferor", what := "using License Exception ENC for vulnerability analysis tools for unauthorized access", cond := ["knows or has reason to know unauthorized use"], refs := [⟨UsLaw.Cfr.T15.«s740.17», "ii/H/iii", some 23⟩], quote := "Automated network vulnerability analysis and response tools" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s740_18 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.18», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport agricultural commodities to Cuba under License Exception AGR", cond := ["transaction meets all specified criteria"], refs := [⟨UsLaw.Cfr.T15.«s740.18», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s740.18», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s740.18», "a/3", some 3⟩, ⟨UsLaw.Cfr.T15.«s740.18», "a/4", some 4⟩, ⟨UsLaw.Cfr.T15.«s740.18», "a/5", some 5⟩], quote := "License Exception AGR permits the export" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.18», "a/1", some 1⟩, rules := [{ kind := .effect, who := "commodity", what := "must meet definition of agricultural commodities in part 772", quote := "commodity meets the definition of “agricultural" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.18», "a/2", some 2⟩, rules := [{ kind := .duty, who := "exporter", what := "obtain official commodity classification of EAR99 from BIS", cond := ["commodity is fertilizers, western red cedar, live horses"], when := "before submitting notification", refs := [⟨UsLaw.Cfr.T15.«s748.3», "", none⟩], quote := "You must have an official commodity" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.18», "a/3", some 3⟩, rules := [{ kind := .duty, who := "exporter", what := "export or reexport pursuant to written contract", exc := ["donations and commercial samples"], quote := "export or reexport is made pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.18», "a/4", some 4⟩, rules := [{ kind := .duty, who := "exporter", what := "export or reexport within 12 months", amt := "12 months", quote := "export or reexport is made within" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.18», "a/5", some 5⟩, rules := [{ kind := .duty, who := "exporter", what := "notify BIS prior to exporting or reexporting", refs := [⟨UsLaw.Cfr.T15.«s740.18», "c", some 10⟩], quote := "You notify BIS prior to exporting" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.18», "b/1", some 7⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export or reexport to Specially Designated Terrorist or FTO", quote := "No export or reexport to any" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.18», "b/2", some 8⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export or reexport for biological, chemical, nuclear warfare activities", quote := "No export or reexport to or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.18», "b/3", some 9⟩, rules := [{ kind := .prohibition, who := "U.S.-owned or controlled foreign firm", what := "export from abroad to Cuba foreign commodity exceeding 25% U.S. content", exc := ["specific license from BIS and OFAC"], amt := "25%", quote := "No U.S.-owned or controlled foreign firm" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.18», "c", some 10⟩, rules := [{ kind := .procedure, who := "exporter", what := "submit prior notification in accordance with EAR application requirements", refs := [⟨UsLaw.Cfr.T15.«s748.1», "", none⟩], quote := "You must notify BIS prior to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.18», "d/1", some 12⟩, rules := [{ kind := .permission, who := "donor", what := "export and reexport donations of agricultural commodities to Cuba", exc := ["written contract requirement"], quote := "Donations of agricultural commodities are eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.18», "d/2", some 13⟩, rules := [{ kind := .other, who := "exporter", what := "note donations of food items may be eligible under GFT", refs := [⟨UsLaw.Cfr.T15.«s740.12», "", none⟩], quote := "Donations of food items to non-governmental" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 12, some 13] }
-
-noncomputable def c_s740_19 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "export, reexport, or transfer commodities and software", exc := ["unauthorized reexport of foreign commodities to Cuba"], scope := "Belarus, Cuba, Russia, Syria", refs := [⟨UsLaw.Cfr.T31.«s515.559», "", none⟩], quote := "authorizes the export, reexport, or transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b", some 1⟩, rules := [{ kind := .effect, who := "commodities and software", what := "eligibility under paragraphs (b)(1) through (18) determined by country", refs := [⟨UsLaw.Cfr.T15.«s740.19», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/2", some 3⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/3", some 4⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/4", some 5⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/5", some 6⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/6", some 7⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/7", some 8⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/8", some 9⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/9", some 10⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/10", some 11⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/11", some 12⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/12", some 13⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/13", some 14⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/14", some 15⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/15", some 16⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/16", some 17⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/17", some 18⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/18", some 19⟩], quote := "Eligible commodities and software." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/1", some 2⟩, rules := [{ kind := .effect, who := "item", what := "eligible consumer computers, tablets, and peripherals", scope := "Belarus, Cuba, Russia, Syria", quote := "Consumer computers, tablets, and peripherals including" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/2", some 3⟩, rules := [{ kind := .effect, who := "item", what := "eligible mobile phones, accessories, drivers, and connectivity software", scope := "Belarus, Cuba, Russia, Syria", quote := "Mobile phones, including cellular and satellite" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/3", some 4⟩, rules := [{ kind := .effect, who := "item", what := "eligible monitors", scope := "Belarus, Cuba, Russia, Syria", quote := "Monitors classified under ECCN 5A992.c or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/4", some 5⟩, rules := [{ kind := .effect, who := "item", what := "eligible printers", scope := "Belarus, Cuba, Russia, Syria", quote := "Printers, including multifunctional printers, classified under" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/5", some 6⟩, rules := [{ kind := .effect, who := "item", what := "eligible keyboards, mice, and similar devices", scope := "Belarus, Cuba, Russia, Syria", quote := "Keyboards, mice, and similar devices designated" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/6", some 7⟩, rules := [{ kind := .effect, who := "item", what := "eligible batteries, chargers, carrying cases, and accessories", scope := "Belarus, Cuba, Russia, Syria", refs := [⟨UsLaw.Cfr.T15.«s740.19», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/2", some 3⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/3", some 4⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/4", some 5⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/5", some 6⟩], quote := "Batteries, chargers, carrying cases, and accessories" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/7", some 8⟩, rules := [{ kind := .effect, who := "item", what := "eligible consumer information security equipment and software", scope := "Belarus, Cuba, Russia, Syria", quote := "Consumer “information security” equipment, “software”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/8", some 9⟩, rules := [{ kind := .effect, who := "item", what := "eligible consumer software used for equipment in (b)(1) through (16)", scope := "Belarus, Cuba, Russia, Syria", refs := [⟨UsLaw.Cfr.T15.«s740.19», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/2", some 3⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/3", some 4⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/4", some 5⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/5", some 6⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/6", some 7⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/7", some 8⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/8", some 9⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/9", some 10⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/10", some 11⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/11", some 12⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/12", some 13⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/13", some 14⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/14", some 15⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/15", some 16⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/16", some 17⟩], quote := "Consumer “software” (except “encryption source code”)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/9", some 10⟩, rules := [{ kind := .effect, who := "item", what := "eligible consumer disk drives and solid-state storage equipment", scope := "Cuba, Syria", quote := "Consumer disk drives and solid-state storage" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/10", some 11⟩, rules := [{ kind := .effect, who := "item", what := "eligible graphics accelerators and graphics coprocessors", scope := "Cuba, Syria", quote := "Graphics accelerators and graphics coprocessors designated" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/11", some 12⟩, rules := [{ kind := .effect, who := "item", what := "eligible network interface equipment and connectivity software", scope := "Cuba, Syria", quote := "Modems, network interface cards, routers, switches," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/12", some 13⟩, rules := [{ kind := .effect, who := "item", what := "eligible network access and communications channel controllers", scope := "Cuba, Syria", quote := "Network access controllers and communications channel" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/13", some 14⟩, rules := [{ kind := .effect, who := "item", what := "eligible memory devices", scope := "Cuba, Syria", quote := "Memory devices classified under ECCN 5A992.c" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/14", some 15⟩, rules := [{ kind := .effect, who := "item", what := "eligible digital cameras and memory cards", scope := "Cuba, Syria", quote := "Digital cameras (including webcams) and memory" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/15", some 16⟩, rules := [{ kind := .effect, who := "item", what := "eligible receivers, set top boxes, decoders, and antennas", scope := "Cuba, Syria", quote := "Television and radio receivers, set top" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/16", some 17⟩, rules := [{ kind := .effect, who := "item", what := "eligible recording devices", scope := "Cuba, Syria", quote := "Recording devices classified under ECCN 5A992" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/17", some 18⟩, rules := [{ kind := .effect, who := "item", what := "eligible commodities described under 3A991.p or 4A994.l", scope := "Cuba, Syria", quote := "Commodities described under 3A991.p or 4A994.l;" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "b/18", some 19⟩, rules := [{ kind := .effect, who := "item", what := "eligible batteries, chargers, carrying cases, and accessories", scope := "Cuba, Syria", refs := [⟨UsLaw.Cfr.T15.«s740.19», "b/8", some 9⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/9", some 10⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/10", some 11⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/11", some 12⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/12", some 13⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/13", some 14⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/14", some 15⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/15", some 16⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/16", some 17⟩, ⟨UsLaw.Cfr.T15.«s740.19», "b/17", some 18⟩], quote := "Batteries, chargers, carrying cases, and accessories" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "c", some 20⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, or transfer to eligible organizations or individuals", refs := [⟨UsLaw.Cfr.T15.«s740.19», "ii", some 21⟩, ⟨UsLaw.Cfr.T15.«s740.19», "ii/i", some 22⟩, ⟨UsLaw.Cfr.T15.«s740.19», "ii/ii", some 23⟩, ⟨UsLaw.Cfr.T15.«s740.19», "ii/iii", some 24⟩, ⟨UsLaw.Cfr.T15.«s740.19», "ii/iv", some 25⟩], quote := "Eligible and ineligible end users" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "ii", some 21⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export, reexport, or transfer to specified government entities or listed officials", refs := [⟨UsLaw.Cfr.T15.«s740.19», "ii/i", some 22⟩, ⟨UsLaw.Cfr.T15.«s740.19», "ii/ii", some 23⟩, ⟨UsLaw.Cfr.T15.«s740.19», "ii/iii", some 24⟩, ⟨UsLaw.Cfr.T15.«s740.19», "ii/iv", some 25⟩], quote := "are not eligible end users." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "ii/i", some 22⟩, rules := [{ kind := .effect, who := "person", what := "ineligible Cuban Government officials defined", quote := "Ineligible Cuban Government officials. Ministers and" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "ii/ii", some 23⟩, rules := [{ kind := .effect, who := "person", what := "ineligible Cuban Communist Party officials defined", quote := "Ineligible Cuban Communist Party officials. Members" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "ii/iii", some 24⟩, rules := [{ kind := .effect, who := "person", what := "ineligible Russian Government officials defined", quote := "Ineligible Russian Government officials. The President," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.19», "ii/iv", some 25⟩, rules := [{ kind := .effect, who := "person", what := "ineligible Belarusian Government officials defined", quote := "Ineligible Belarusian Government officials. Alyaksandr Lukashenko;" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s740_2 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exception", cond := ["authorization suspended or revoked", "intended export does not qualify"], quote := "may not use any License Exception" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exception", cond := ["subject to General Prohibition", "not eligible", "not authorized by BIS"], quote := "may not use any License Exception" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exception", cond := ["item is wiretapping item", "not consigned to US agency"], exc := ["consigned to US Government agency"], quote := "unless the item is consigned to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/4/i", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exception", cond := ["subject to 742.7", "not to Australia India Japan NZ NATO"], refs := [⟨UsLaw.Cfr.T15.«s742.7», "", none⟩, ⟨UsLaw.Cfr.T15.«s772.1», "", none⟩], quote := "Being made to Australia, India, Japan" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/4/ii", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exception", cond := ["subject to 742.7", "not authorized by 740.11(b)(2)(ii)"], refs := [⟨UsLaw.Cfr.T15.«s742.7», "", none⟩], quote := "Authorized by § 740.11(b)(2)(ii)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/4/iii", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exception", cond := ["subject to 742.7", "not authorized by 740.14(e)"], refs := [⟨UsLaw.Cfr.T15.«s740.14», "e", some 14⟩, ⟨UsLaw.Cfr.T15.«s742.7», "", none⟩], quote := "Authorized by § 740.14(e) of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/4/iv", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exception", cond := ["subject to 742.7", "not authorized by 740.20"], refs := [⟨UsLaw.Cfr.T15.«s740.20», "", none⟩, ⟨UsLaw.Cfr.T15.«s742.7», "", none⟩], quote := "Authorized by § 740.20 of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/5/i", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "export MT items under other license exceptions", cond := ["destination not in Country Groups D:4/D:5"], scope := "destinations other than D:4 or D:5", quote := "Only the following license exceptions may" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/5/i/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/5/i/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/5/i/C", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/5/i/D", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/5/i/E", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/5/i/F", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/5/i/G", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/5/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/5/ii/A", some 19⟩, rules := [{ kind := .permission, who := "person", what := "export, reexport, or transfer MT items", cond := ["part of vehicle or replacement parts", "terms and conditions met"], scope := "destinations in Country Groups D:4/D:5", refs := [⟨UsLaw.Cfr.T15.«s740.9», "a/4", some 15⟩, ⟨UsLaw.Cfr.T15.«s740.10», "", none⟩, ⟨UsLaw.Cfr.T15.«s740.13», "", none⟩], quote := "may be exported, reexported, or transferred" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/5/ii/B", some 20⟩, rules := [{ kind := .permission, who := "person", what := "export, reexport, or transfer MT commodities", cond := ["one-for-one replacement for legally exported equipment"], scope := "destinations in Country Groups D:4/D:5", refs := [⟨UsLaw.Cfr.T15.«s740.9», "a/4", some 15⟩, ⟨UsLaw.Cfr.T15.«s740.10», "", none⟩], quote := "may be exported, reexported, or transferred" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/6", some 21⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport under license exception", cond := ["to sanctioned destination", "license required under limited sanction"], exc := ["exception specifically listed in part 746"], quote := "The export or reexport is to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/7", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/7/i", some 23⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exceptions for detector IRFPA technology", exc := ["using License Exception GOV"], quote := "license exceptions are not available for" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/7/ii", some 24⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exceptions for image tube technology", exc := ["using License Exception GOV"], quote := "license exceptions are not available for" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/8", some 25⟩, rules := [{ kind := .prohibition, who := "person", what := "export under exception other than listed", cond := ["item controlled under listed 2x983/2x984 ECCNs"], refs := [⟨UsLaw.Cfr.T15.«s740.2», "a/8/i", some 26⟩, ⟨UsLaw.Cfr.T15.«s740.2», "a/8/ii", some 27⟩, ⟨UsLaw.Cfr.T15.«s740.2», "a/8/iii", some 28⟩], quote := "the License Exception is other than" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/8/i", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/8/ii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/8/iii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/9/i", some 30⟩, rules := [{ kind := .prohibition, who := "person", what := "export under exception other than GOV", cond := ["controlled under listed 3B/3D/3E ECCNs", "to Macau or Country Group D:5"], quote := "license exception is other than License" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/9/ii", some 31⟩, rules := [{ kind := .prohibition, who := "person", what := "export under exception other than listed", cond := ["item in (a)(9)(ii)(A) or (B)", "to 742.6(a)(6)(iii)(A) or D:5/Macau headquarter"], refs := [⟨UsLaw.Cfr.T15.«s740.2», "a/9/ii/A", some 32⟩, ⟨UsLaw.Cfr.T15.«s740.2», "a/9/ii/B", some 33⟩], quote := "license exception is other than: TMP" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/9/ii/A", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/9/ii/B", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/10", some 34⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport under license exception", cond := ["commodity subject to 742.11 license requirements"], refs := [⟨UsLaw.Cfr.T15.«s742.11», "", none⟩], quote := "subject to the license requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/11", some 35⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exception for military commodity", cond := ["item subject to ECCN 0A919"], exc := ["reexported in accordance with 740.11(b)(2)(ii)"], quote := "item is a “military commodity” subject" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/12", some 36⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exceptions for 9x515/600-series", cond := ["destined to, from, made in D:5/Hong Kong"], exc := ["eligible under (a)(12)(i) or (a)(12)(ii)"], refs := [⟨UsLaw.Cfr.T15.«s740.2», "a/12/i", some 37⟩, ⟨UsLaw.Cfr.T15.«s740.2», "a/12/ii", some 38⟩], quote := "is described in a 9x515 or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/12/i", some 37⟩, rules := [{ kind := .permission, who := "person", what := "use License Exception GOV", cond := ["items destined to, or in, D:5"], quote := "eligible for License Exception GOV (§ 740.11(b)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/12/ii", some 38⟩, rules := [{ kind := .permission, who := "person", what := "use TMP or BAG", cond := ["1A613.c or .d items in D:5"], refs := [⟨UsLaw.Cfr.T15.«s740.9», "a/11", some 31⟩], quote := "eligible for License Exception TMP" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/13", some 39⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer under STA", cond := ["600-series item controlled for MT reasons"], exc := ["ECCN 9A610.a"], refs := [⟨UsLaw.Cfr.T15.«s740.20», "", none⟩], quote := "may not be exported, reexported, or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/13/i", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/13/ii", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/13/iii", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/13/iv", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/13/v", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/13/vi", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/13/vii", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/14", some 47⟩, rules := [{ kind := .prohibition, who := "person", what := "authorize 0Y521 items except as specified", exc := ["authorized by GOV or item-specific exception"], quote := "may only be authorized by License" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/15", some 48⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exception for 600-series", cond := ["contract includes $14,000,000+ MDE", "destination not Country Group A:5"], exc := ["to US Government users under GOV"], amt := "$14,000,000", refs := [⟨UsLaw.Cfr.T15.«s772.1», "", none⟩], quote := "not eligible for any license exception" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/16", some 49⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exception for 600-series", cond := ["contract includes $25,000,000+ MDE", "destination in Country Group A:5"], exc := ["to US Government users under GOV"], amt := "$25,000,000", refs := [⟨UsLaw.Cfr.T15.«s772.1», "", none⟩], quote := "not eligible for any license exception" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/17", some 50⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exception", cond := ["transaction party listed on Unverified List"], refs := [⟨UsLaw.Cfr.T15.«s744.15», "", none⟩, ⟨UsLaw.Cfr.T15.«s748.5», "", none⟩], quote := "listed on the Unverified List in" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/18", some 51⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer under STA", cond := ["9x515 item controlled for MT reasons"], refs := [⟨UsLaw.Cfr.T15.«s740.20», "", none⟩], quote := "may not be exported, reexported, or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/19", some 52⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport to Hong Kong", cond := ["CCL controlled for NS/MT/NP1/CB", "exporter has not received required document"], refs := [⟨UsLaw.Cfr.T15.«s740.2», "a/19/i", some 53⟩, ⟨UsLaw.Cfr.T15.«s740.2», "a/19/ii", some 54⟩], quote := "has not received one of the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/19/i", some 53⟩, rules := [{ kind := .right, who := "exporter or reexporter", what := "satisfy document condition by Hong Kong import license", quote := "copy of an import license issued" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/19/ii", some 54⟩, rules := [{ kind := .right, who := "exporter or reexporter", what := "satisfy document condition by written exemption statement", quote := "copy of a written statement issued" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/20", some 55⟩, rules := [{ kind := .prohibition, who := "person", what := "reexport from Hong Kong", cond := ["CCL controlled for NS/MT/NP1/CB", "reexporter has not received required document"], refs := [⟨UsLaw.Cfr.T15.«s740.2», "a/20/i", some 56⟩, ⟨UsLaw.Cfr.T15.«s740.2», "a/20/ii", some 57⟩], quote := "has not received one of the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/20/i", some 56⟩, rules := [{ kind := .right, who := "reexporter", what := "satisfy document condition by Hong Kong export license", quote := "export license issued by the Government" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/20/ii", some 57⟩, rules := [{ kind := .right, who := "reexporter", what := "satisfy document condition by written exemption statement", quote := "copy of a written statement issued" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/21", some 58⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exceptions for specified firearms", cond := ["incorporates ITAR foreign defense article", "or knowledge defense article incorporated"], exc := ["License Exception GOV"], refs := [⟨UsLaw.Cfr.T22.«s120.31», "", none⟩, ⟨UsLaw.Cfr.T22.«s120.39», "", none⟩], quote := "no license exceptions are available except" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/22", some 59⟩, rules := [{ kind := .prohibition, who := "person", what := "use exception other than IEC/TMP/RPL/GOV/TSU", cond := ["item eligible for 740.24"], refs := [⟨UsLaw.Cfr.T15.«s740.24», "", none⟩], quote := "license exception is other than IEC" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/23", some 60⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exceptions for semi-automatic firearms", cond := ["contract or export includes $4,000,000+", "items controlled under 0A506/0A507/0A508"], exc := ["to US Government", "NATO use", "or Group A:5/A:6 destination"], amt := "$4,000,000", quote := "not eligible for any license exceptions" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/24", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/25", some 62⟩, rules := [{ kind := .prohibition, who := "person", what := "use license exception to/within Pakistan", cond := ["items controlled under listed ECCNs"], exc := ["TMP, RPL, or GOV under specified limits"], refs := [⟨UsLaw.Cfr.T15.«s740.9», "", none⟩, ⟨UsLaw.Cfr.T15.«s740.10», "", none⟩, ⟨UsLaw.Cfr.T15.«s740.11», "", none⟩], quote := "No license exception is available for" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "a/26", some 63⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer under STA", cond := ["destined to UAE", "consignee/user not on approved list"], scope := "UAE", quote := "destined to or within the UAE" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "b", some 64⟩, rules := [{ kind := .power, who := "BIS", what := "stop shipment or export, reexport, or transfer", quote := "BIS may stop a shipment or" },
-        { kind := .power, who := "BIS", what := "order return or unloading of en route shipment", cond := ["shipment is already en route"], quote := "BIS may order the return or" },
-        { kind := .effect, who := "all License Exceptions", what := "subject to revision, suspension, or revocation without notice", quote := "subject to revision, suspension, or revocation" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "c", some 65⟩, rules := [{ kind := .power, who := "BIS", what := "suspend or revoke License Exception by informing exporter", quote := "suspend or revoke any License Exception" },
-        { kind := .power, who := "BIS", what := "require notice before using License Exception", quote := "BIS may inform an exporter, that" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.2», "d", some 66⟩, rules := [{ kind := .effect, who := "license exception transfers", what := "subject to 746.3 restrictions on Iraq transfers", scope := "Iraq", refs := [⟨UsLaw.Cfr.T15.«s746.3», "", none⟩], quote := "See § 746.3 for restrictions on" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66] }
-
-noncomputable def c_s740_20 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, or transfer items without part 742 license", quote := "authorizes exports, reexports, and transfers" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "address all control reasons in an authorizing paragraph", quote := "All of the reasons for control" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii", some 2⟩, rules := [{ kind := .duty, who := "person", what := "comply with all requirements in paragraph (d)", refs := [⟨UsLaw.Cfr.T15.«s740.20», "ii/d", some 31⟩], quote := "comply with all of the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/i", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "use STA for Part 744 or Part 746 license requirements", quote := "may not be used in lieu" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/ii/A", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "use STA for items controlled under specified firearms ECCNs", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/ii/B", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "use STA for short-barreled shotguns under 0A502 or 0A508", quote := "Shotguns with barrel length less than" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/iii", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "use STA for items controlled for EI, SS, SL, CW, or MT", exc := ["specified MT-controlled items under paragraph (c)(1)(ii)"], refs := [⟨UsLaw.Cfr.T15.«s740.20», "ii/c", some 28⟩], quote := "controlled for reason of encryption items" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/iv", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "use STA for items under exclusive jurisdiction of another agency", quote := "subject to the exclusive export control" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/v", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "use STA for items controlled by specified chemical/biological ECCNs", quote := "controlled by ECCN 1C351.a, .b, .c" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/vi", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/vii", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "use STA for 7E004 technology", exc := ["technology controlled under 7E004.a.7"], quote := "may not be used for 7E004" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/viii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/viii/A", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "use STA for 9B001 when destined to Country Group A:6", quote := "when destined to a country in" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/viii/B", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/viii/B/1", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "use STA for 9D001 or 9D002 software for engine components", quote := "9D001 or 9D002 “software” that is “specially designed”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/viii/B/2", some 16⟩, rules := [{ kind := .prohibition, who := "person", what := "use STA for 9D001 or 9D002 software for 9B001 equipment", quote := "Equipment controlled by 9B001." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/viii/C", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "use STA for 9D001 software developing specified 9E003 technology", quote := "9D001 “software” that is “specially designed”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/viii/D", some 18⟩, rules := [{ kind := .prohibition, who := "person", what := "use STA for 9D004.f or 9D004.g software", quote := "may not be used for 9D004.f" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/viii/E", some 19⟩, rules := [{ kind := .prohibition, who := "person", what := "use STA for technology in specified 9E003 paragraphs", exc := ["technology for fan or power turbines"], quote := "may not be used for “technology”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/ix", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/x", some 21⟩, rules := [{ kind := .prohibition, who := "person", what := "use STA for items controlled by specified Category 6 ECCNs", quote := "may not be used for items controlled" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/xi", some 22⟩, rules := [{ kind := .prohibition, who := "person", what := "use STA for specified 3A001 and 3E001 items", exc := ["exported or reexported for civil telecommunications"], quote := "controlled by ECCN 3A001.b.2 or b.3" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/xi/A", some 23⟩, rules := [{ kind := .permission, who := "person", what := "export 600 series items to Country Group A:5 or US", cond := ["ultimate end user is armed forces or government agency"], quote := "ultimate end user for such items" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/xi/B", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/xi/B/1", some 25⟩, rules := [{ kind := .permission, who := "person", what := "export 600 series items for item development or production", cond := ["ultimately used by A:5 government or US Government"], quote := "Ultimately to be used by any" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/xi/B/2", some 26⟩, rules := [{ kind := .permission, who := "person", what := "export 600 series items for item development or production", cond := ["sent to US person not for transit export"], quote := "Sent to a person in the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/xi/C", some 27⟩, rules := [{ kind := .permission, who := "person", what := "export 600 series items", cond := ["US Government authorized end use and consignee verified"], quote := "United States Government has otherwise authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/c", some 28⟩, rules := [{ kind := .permission, who := "person", what := "export items controlled for NS, CB, NP, RS, CC, SI", cond := ["destined to Country Group A:5 destinations or nationals"], quote := "authorized for destinations in or nationals" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/c/A", some 29⟩, rules := [{ kind := .permission, who := "person", what := "export MT-controlled UAVs and airships to Country Group A:5", cond := ["payload under 500 kg or range under 300 km"], refs := [⟨UsLaw.Cfr.T15.«s740.20», "ii/d", some 31⟩], quote := "Unmanned aerial vehicles (UAVs) and unmanned" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/c/B", some 30⟩, rules := [{ kind := .permission, who := "person", what := "export items controlled only for NS to Country Group A:6", cond := ["item is not designated in STA paragraph"], quote := "authorized for destinations in or nationals of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/d", some 31⟩, rules := [{ kind := .duty, who := "exporter", what := "furnish ECCN of each exported item to consignee", refs := [⟨UsLaw.Cfr.T15.«s772.1», "", none⟩], quote := "must furnish to the consignee the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/d/A", some 32⟩, rules := [{ kind := .duty, who := "consignee", what := "certify end user is government agency of A:5 or US", quote := "ultimate end user for such items is" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/d/B", some 33⟩, rules := [{ kind := .duty, who := "consignee", what := "certify development or production purpose for A:5 or US", quote := "development,” “production,” operation, installation, maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.20», "ii/d/C", some 34⟩, rules := [{ kind := .duty, who := "consignee", what := "verify and provide US Government authorization identifier", quote := "United States Government has otherwise authorized" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s740_21 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "a", some 0⟩, rules := [{ kind := .purpose, who := "exporter", what := "authorize exports to support Cuban people", quote := "This License Exception authorizes certain exports" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "b/1", some 2⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport items for Cuban private sector", cond := ["items are EAR99 or AT-only controlled", "items are for private sector economic activities"], exc := ["items used to generate revenue or operate state"], refs := [⟨UsLaw.Cfr.T15.«s740.21», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T15.«s740.21», "b/1/ii", some 4⟩], quote := "Items for use by the Cuban" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "b/2", some 5⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport items sold directly to individuals", cond := ["items are EAR99 or AT-only controlled", "sold directly to individuals in Cuba"], exc := ["buyer is official in (d)(4)(ii) or (iii)"], refs := [⟨UsLaw.Cfr.T15.«s740.21», "d/4/ii", some 27⟩, ⟨UsLaw.Cfr.T15.«s740.21», "d/4/iii", some 28⟩], quote := "Items sold directly to individuals in" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "c/1", some 7⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport donated items for eligible activities", cond := ["items are EAR99 or AT-only controlled", "supports eligible activities independent of Cuban government"], exc := ["donated to government or communist party entities", "relates to prohibited Munitions or CCL activities"], quote := "The export or reexport to Cuba" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "c/2/i", some 9⟩, rules := [{ kind := .duty, who := "traveler", what := "ensure research relates directly to traveler's profession", quote := "The research must be directly related" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "c/2/ii", some 10⟩, rules := [{ kind := .prohibition, who := "traveler", what := "export items relating to development or operation", exc := ["only reason for control is anti-terrorism"], quote := "The activities or research may not" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "c/2/iii", some 11⟩, rules := [{ kind := .duty, who := "traveler", what := "maintain items under traveler's effective control", quote := "The items must remain under the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "c/2/iv", some 12⟩, rules := [{ kind := .duty, who := "traveler", what := "return items to US within two years", exc := ["items consumed in Cuba", "BIS grants license extending stay"], refs := [⟨UsLaw.Cfr.T15.«s740.21», "c/2/iv/A", some 13⟩, ⟨UsLaw.Cfr.T15.«s740.21», "c/2/iv/B", some 14⟩], quote := "Items authorized for temporary export by" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "c/2/iv/A", some 13⟩, rules := [{ kind := .exemption, who := "traveler", what := "retain items in Cuba if consumed", quote := "The items are consumed in Cuba" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "c/2/iv/B", some 14⟩, rules := [{ kind := .exemption, who := "traveler", what := "retain items in Cuba under BIS license", cond := ["license received prior to two-year expiration"], quote := "The exporter applies for and receives" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "c/2/v", some 15⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export items if knowing they remain past two years", quote := "does not authorize exports if, at" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "c/3", some 16⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport items to human rights organizations", cond := ["items are EAR99 or AT-only controlled", "recipient promotes independent civil society activity"], quote := "The export or reexport to Cuba" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "d", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "d/1", some 18⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport telecommunications infrastructure items", cond := ["items are EAR99 or AT-only controlled", "connects individual Cubans or private sector only"], quote := "The export or reexport to Cuba" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "d/2", some 19⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport items to qualified news media", cond := ["items are EAR99 or AT-only controlled", "recipient meets employment or freelance criteria"], refs := [⟨UsLaw.Cfr.T15.«s740.21», "d/2/i", some 20⟩, ⟨UsLaw.Cfr.T15.«s740.21», "d/2/ii", some 21⟩, ⟨UsLaw.Cfr.T15.«s740.21», "d/2/iii", some 22⟩, ⟨UsLaw.Cfr.T15.«s740.21», "d/2/iv", some 23⟩], quote := "The export or reexport to Cuba" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "d/2/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "d/2/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "d/2/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "d/2/iv", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "d/3", some 24⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport items to U.S. news bureaus", cond := ["items are EAR99 or AT-only controlled", "engaged in disseminating news to general public"], quote := "The export or reexport to Cuba" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "d/4", some 25⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport items to develop software", cond := ["items are EAR99 or AT-only controlled", "used by individuals or private sector entities"], exc := ["end-user is listed ineligible entity or official"], refs := [⟨UsLaw.Cfr.T15.«s740.21», "d/4/i", some 26⟩, ⟨UsLaw.Cfr.T15.«s740.21», "d/4/ii", some 27⟩, ⟨UsLaw.Cfr.T15.«s740.21», "d/4/iii", some 28⟩], quote := "The export or reexport to Cuba" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "d/4/i", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "d/4/ii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "d/4/iii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "e", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "e/1", some 30⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport items to OFAC-authorized persons", cond := ["items are EAR99 or AT-only controlled", "recipient authorized under OFAC regulations or license"], refs := [⟨UsLaw.Cfr.T31.«s515.573», "", none⟩], quote := "The export or reexport to Cuba" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "e/2", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "f", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "f/1", some 33⟩, rules := [{ kind := .permission, who := "exporter", what := "temporarily export or reexport tools of trade", cond := ["items are EAR99 or AT-only controlled", "used for installation, servicing, or repair"], exc := ["exporter knows item remains over one year", "order received before shipment", "for subsequent lease"], quote := "Commodities or software to be used" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "f/1/i", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "f/1/ii", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "f/1/iii", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "f/2", some 37⟩, rules := [{ kind := .permission, who := "exporter", what := "temporarily export or reexport technology for tools", cond := ["exporter or reexporter is U.S. person", "recipient employee authorized to receive technology"], exc := ["exporter knows item remains over one year"], refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩, ⟨UsLaw.Usc.T8.«s1324b», "a/3", some 8⟩], quote := "Technology to be used by a" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "f/2/i", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "f/2/ii", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "f/2/iii", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "f/3", some 41⟩, rules := [{ kind := .permission, who := "exporter", what := "temporarily export or reexport replacement part kits", cond := ["items are EAR99 or AT-only controlled", "kits remain under effective control", "parts returned or replaced under RPL"], refs := [⟨UsLaw.Cfr.T15.«s740.10», "a", some 0⟩], quote := "Kits consisting of replacement “parts” or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "f/3/i", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "f/3/ii", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "f/4", some 44⟩, rules := [{ kind := .permission, who := "exporter", what := "temporarily export items for exhibition or demonstration", cond := ["items remain under effective control", "not exhibited over 30 days per location"], quote := "Commodities or software for exhibition or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.21», "f/5", some 45⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport necessary shipping containers", cond := ["containers are necessary for authorized shipment"], quote := "Containers that would require a license" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45] }
-
-noncomputable def c_s740_22 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, or transfer cybersecurity items", exc := ["restricted under paragraph (c)"], refs := [⟨UsLaw.Cfr.T15.«s740.22», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s740.22», "c", some 18⟩, ⟨UsLaw.Cfr.T15.«s740.11», "", none⟩, ⟨UsLaw.Cfr.T15.«s740.9», "a/1", some 1⟩], quote := "License Exception ACE authorizes export, reexport," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Cybersecurity Items", what := "specified ECCNs including 4A005, 4D004, and others", quote := "'Cybersecurity Items' are ECCNs 4A005," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Digital artifacts", what := "items found on information systems showing activity", quote := "'Digital artifacts' are items (e.g.," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Favorable treatment cybersecurity end user", what := "U.S. subsidiaries, financial services, insurance, or medical institutions", refs := [⟨UsLaw.Cfr.T15.«s740.22», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T15.«s740.22», "b/3/ii", some 6⟩, ⟨UsLaw.Cfr.T15.«s740.22», "b/3/iii", some 7⟩, ⟨UsLaw.Cfr.T15.«s740.22», "b/3/iv", some 8⟩], quote := "'Favorable treatment cybersecurity end user' is" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/3/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/3/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/3/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/3/iv", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/4", some 9⟩, rules := [{ kind := .definition, who := "Government end user", what := "department, agency, or entity providing governmental function", exc := ["is favorable treatment cybersecurity end user"], refs := [⟨UsLaw.Cfr.T15.«s740.22», "b/3", some 4⟩, ⟨UsLaw.Cfr.T15.«s740.22», "b/4/i", some 10⟩, ⟨UsLaw.Cfr.T15.«s740.22», "b/4/ii", some 11⟩, ⟨UsLaw.Cfr.T15.«s740.22», "b/4/iii", some 12⟩, ⟨UsLaw.Cfr.T15.«s740.22», "b/4/iv", some 13⟩, ⟨UsLaw.Cfr.T15.«s740.22», "b/4/v", some 14⟩, ⟨UsLaw.Cfr.T15.«s740.22», "b/4/vi", some 15⟩, ⟨UsLaw.Cfr.T15.«s740.22», "b/4/vii", some 16⟩], quote := "'Government end user,' for the purpose" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/4/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/4/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/4/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/4/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/4/v", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/4/vi", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/4/vii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "b/5", some 17⟩, rules := [{ kind := .definition, who := "partially operated or owned by a government or governmental authority", what := "government beneficially owns 25 percent or appoints majority", quote := "'partially operated or owned by a" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "c", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "c/1", some 19⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export cybersecurity items to Country Group E:1/E:2", refs := [⟨UsLaw.Cfr.T15.«s740.22», "b/1", some 2⟩], quote := "To a destination that is listed" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "c/2", some 20⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export cybersecurity items to Country Group D government", exc := ["digital artifacts to A:6 police/judicial bodies", "items to A:6 national incident response teams"], refs := [⟨UsLaw.Cfr.T15.«s740.22», "b/4", some 9⟩, ⟨UsLaw.Cfr.T15.«s740.22», "c/2/i", some 21⟩, ⟨UsLaw.Cfr.T15.«s740.22», "c/2/ii", some 22⟩], quote := "To a 'government end user', as" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "c/2/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "c/2/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "c/3", some 23⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export for vulnerability disclosure or cyber incident response", cond := ["destination or recipient restricted under (c)(1) or (2)"], refs := [⟨UsLaw.Cfr.T15.«s740.22», "c/1", some 19⟩, ⟨UsLaw.Cfr.T15.«s740.22», "c/2", some 20⟩], quote := "The restrictions in paragraphs (c)(1) and" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "c/4", some 24⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export cybersecurity items to Country Group D:1/D:5 non-government", exc := ["specified ECCNs to favorable end user", "vulnerability disclosure/response", "deemed exports"], refs := [⟨UsLaw.Cfr.T15.«s740.22», "c/4/i", some 25⟩, ⟨UsLaw.Cfr.T15.«s740.22», "c/4/ii", some 26⟩, ⟨UsLaw.Cfr.T15.«s740.22», "c/4/iii", some 27⟩], quote := "To a non-'government end user' located" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "c/4/i", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "c/4/ii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "c/4/iii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.22», "c/5", some 28⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export cybersecurity items if known unauthorized use intended", cond := ["known item used to affect confidentiality, integrity, availability"], quote := "If the exporter, reexporter, or transferor" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s740_23 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.23», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, or transfer designated medical devices and parts", refs := [⟨UsLaw.Cfr.T15.«s740.23», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s740.23», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s746.6», "", none⟩], quote := "License Exception MED authorizes the export" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.23», "a/1", some 1⟩, rules := [{ kind := .effect, who := "exporter", what := "replacement item is solely to replace broken part or maintenance", refs := [⟨UsLaw.Cfr.T15.«s740.23», "a", some 0⟩], quote := "solely to replace a broken or nonoperational" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.23», "a/2", some 2⟩, rules := [{ kind := .effect, who := "exporter", what := "quantity of replacements does not exceed operational parts in use", quote := "does not exceed the number of corresponding" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.23», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.23», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export, reexport, or transfer item to proscribed person", refs := [⟨UsLaw.Cfr.T15.«s744.17», "e", some 4⟩, ⟨UsLaw.Cfr.T15.«s744.21», "g", some 18⟩, ⟨UsLaw.Cfr.T15.«s748.5», "c", some 2⟩], quote := "does not authorize the export, reexport," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.23», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export, reexport, or transfer item destined to production facility", quote := "Destined to a “production” “facility;” or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.23», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export, reexport, or transfer item intended to develop/produce items", quote := "When you have “knowledge” that the item" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.23», "c", some 7⟩, rules := [{ kind := .duty, who := "exporters, reexporters, and transferors", what := "maintain distribution system preventing delivery to proscribed persons or production", quote := "Exporters, reexporters, and transferors must maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.23», "d", some 8⟩, rules := [{ kind := .duty, who := "exporters, reexporters, and transferors", what := "maintain verification records for 5 years and provide upon request", amt := "5 years", refs := [⟨UsLaw.Cfr.T15.«s740.23», "c", some 7⟩], quote := "must maintain records of verification, as specified" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s740_24 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.24», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, or transfer in accordance with IEC list", refs := [⟨UsLaw.Cfr.T15.«s740.24», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s740.24», "c", some 2⟩], quote := "License Exception Implemented Export Controls (IEC) authorizes" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.24», "b", some 1⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, or transfer specified items to specified destinations", refs := [⟨UsLaw.Cfr.T15.«s740.24», "c", some 2⟩], quote := "License Exception IEC authorizes specified items to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.24», "c", some 2⟩, rules := [{ kind := .effect, who := "exporter", what := "IEC Eligible Items and Destinations list is incorporated by reference", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "is incorporated by reference into this section" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s740_25 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, or transfer 3A090.c items if terms met", quote := "License Exception High Bandwidth Memory (HBM) authorizes" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "b", some 1⟩, rules := [{ kind := .duty, who := "exporter, reexporter, or transferor", what := "be headquartered in US or Group A:5 without D:5 parent", refs := [⟨UsLaw.Cfr.T15.«p740/app-Supplement-No-1-to-Part-740», "", none⟩], quote := "must be headquartered in the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "c/1", some 3⟩, rules := [{ kind := .duty, who := "exporter, reexporter, or transferor", what := "ensure 3A090.c items directly purchased by co-packaged commodity designer", cond := ["density less than 3.3 GB/s/mm^2"], refs := [⟨UsLaw.Cfr.T15.«p740/app-Supplement-No-1-to-Part-740», "", none⟩], quote := "must be directly purchased by the designer" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "c/2", some 4⟩, rules := [{ kind := .duty, who := "exporter, reexporter, or transferor", what := "export, reexport, or transfer 3A090.c items directly to packaging site", cond := ["density less than 3.3 GB/s/mm^2"], quote := "must be exported, reexported, or transferred" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "c/2/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "c/2/i/A", some 6⟩, rules := [{ kind := .duty, who := "packaging site", what := "confirm in writing packaging and transfer to specified designer", quote := "packaging site must confirm in writing to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "c/2/i/B", some 7⟩, rules := [{ kind := .prohibition, who := "packaging site", what := "exceed technical thresholds in ECCN 3A090 unless permitted under TGL", refs := [⟨UsLaw.Cfr.T15.«p736/app-Supplement-No-1-to-Part-736», "", none⟩], quote := "commodities must not exceed the technical thresholds" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "c/2/ii", some 8⟩, rules := [{ kind := .duty, who := "packaging site", what := "send finished co-packaged commodities back to exporter for purchaser transfer", quote := "commodities must be sent back to the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "c/2/ii/A", some 9⟩, rules := [{ kind := .duty, who := "exporter, reexporter, transferor", what := "confirm number of received 3A090.c units matches exported units", quote := "must confirm the number of 3A090.c" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "c/2/ii/B", some 10⟩, rules := [{ kind := .prohibition, who := "exporter, reexporter, transferor", what := "exceed technical thresholds in ECCN 3A090.a or 3A090.b", quote := "commodities must not exceed the technical thresholds in ECCN 3A090.a" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "d/1", some 12⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export, reexport, or transfer 3A090.c items to distributors", quote := "not authorized under this License Exception HBM:" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "d/2", some 13⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export, reexport, or transfer 3A090.c items to intermediate consignees", exc := ["hired by packaging site for freight/customs"], quote := "To intermediate consignees, unless hired by" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "d/3", some 14⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export, reexport, or transfer to co-packaging at advanced-node facility", refs := [⟨UsLaw.Cfr.T15.«p740/app-Supplement-No-1-to-Part-740», "", none⟩], quote := "To co-packaging at a “facility” located" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "e", some 15⟩, rules := [{ kind := .duty, who := "exporter, reexporter, or transferor", what := "resolve Red Flag discrepancy before transfers, or report within 60 days", amt := "60 days", refs := [⟨UsLaw.Cfr.T15.«s740.25», "c/2/ii", some 8⟩, ⟨UsLaw.Cfr.T15.«s740.25», "e/1/i", some 17⟩, ⟨UsLaw.Cfr.T15.«s740.25», "e/2", some 23⟩], quote := "this generates a 'Red Flag' that must" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "e/1/i", some 17⟩, rules := [{ kind := .effect, who := "exporter, reexporter, or transferor", what := "report includes shipment date, quantities, consignee, facility, use, measures", refs := [⟨UsLaw.Cfr.T15.«s740.25», "e/1/ii", some 18⟩, ⟨UsLaw.Cfr.T15.«s740.25», "e/1/iii", some 19⟩, ⟨UsLaw.Cfr.T15.«s740.25», "e/1/iv", some 20⟩, ⟨UsLaw.Cfr.T15.«s740.25», "e/1/v", some 21⟩, ⟨UsLaw.Cfr.T15.«s740.25», "e/1/vi", some 22⟩], quote := "Information required. (i) Date of shipment;" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "e/1/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "e/1/iii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "e/1/iv", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "e/1/v", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "e/1/vi", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.25», "e/2", some 23⟩, rules := [{ kind := .duty, who := "submitters", what := "submit discrepancy reports electronically to designated BIS email address", quote := "Reports must be provided in electronic form." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s740_26 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.26», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, export from abroad, or transfer non-specified items", quote := "License Exception Restricted Fabrication “Facility” (RFF) authorizes" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.26», "b", some 1⟩, rules := [{ kind := .definition, who := "restricted fabrication “facility”", what := "Entity List entity with section 740.26 in license requirement column", refs := [⟨UsLaw.Cfr.T15.«p744/app-Supplement-No-4-to-Part-744», "", none⟩, ⟨UsLaw.Cfr.T15.«s740.26», "", none⟩], quote := "restricted fabrication “facility” is an entity that" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.26», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.26», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "use items for operation/repair of specified items at restricted facility", quote := "Items may not be used for the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.26», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use item to produce advanced-node integrated circuits", quote := "item may not be used to produce" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.26», "d", some 5⟩, rules := [{ kind := .procedure, who := "person", what := "send notifications to designated BIS email with specified subject line", refs := [⟨UsLaw.Cfr.T15.«s740.26», "d/1", some 6⟩, ⟨UsLaw.Cfr.T15.«s740.26», "d/2", some 7⟩], quote := "Notifications must be sent to EARReports@bis.doc.gov." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.26», "d/1", some 6⟩, rules := [{ kind := .duty, who := "person", what := "send notification to BIS 45 days prior to eligible transfer", amt := "45 days", quote := "45 days prior to exporting, reexporting," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.26», "d/2", some 7⟩, rules := [{ kind := .duty, who := "person", what := "notify BIS within one business day if end use changes", amt := "1 business day", quote := "you must notify BIS within one business" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.26», "e", some 8⟩, rules := [{ kind := .procedure, who := "submitters", what := "submit reports electronically to designated BIS email address", refs := [⟨UsLaw.Cfr.T15.«s740.26», "e/1", some 9⟩, ⟨UsLaw.Cfr.T15.«s740.26», "e/2", some 10⟩], quote := "Reports must be provided in electronic form." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.26», "e/1", some 9⟩, rules := [{ kind := .duty, who := "person", what := "submit installation report to BIS within 30 days of installation", amt := "30 days", quote := "Within 30 days of installation of semiconductor" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.26», "e/2", some 10⟩, rules := [{ kind := .duty, who := "exporter, reexporter, or transferor", what := "submit annual end-use confirmation report to BIS on February 1", amt := "5 years", quote := "On February 1 of each year that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s740_28 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.28», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, and transfer eligible items to private sector end users", refs := [⟨UsLaw.Cfr.T15.«s740.28», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«p740/app-Supplement-No-1-to-Part-740», "", none⟩], quote := "License Exception ACM authorizes the export, reexport," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.28», "b", some 1⟩, rules := [{ kind := .effect, who := "commodities, software, and technology", what := "eligible items include specified ECCN items", quote := "Commodities, “software,” and “technology” eligible for" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.28», "c", some 2⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export, reexport, or transfer items to Macau or Group D:5", refs := [⟨UsLaw.Cfr.T15.«p740/app-Supplement-No-1-to-Part-740», "", none⟩], quote := "does not authorize the export, reexport," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.28», "d", some 3⟩, rules := [{ kind := .definition, who := "private sector end user", what := "individual not acting for government, or non-governmentally controlled commercial firm", quote := "private sector end user' is either an" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.28», "e", some 4⟩, rules := [{ kind := .duty, who := "exporters, reexporters, and transferors", what := "maintain distribution accounting system updated every six months or more", amt := "6 months", quote := "Exporters, reexporters, and transferors must maintain" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s50.50», "a", some 0⟩, rules := [{ kind := .power, who := "Census Bureau", what := "certify statistical materials upon request", quote := "Census Bureau certifies certain statistical materials" },
+        { kind := .duty, who := "customer", what := "pay preset fee based on certification type and difficulty", amt := "$70 to $240", quote := "charges customers a preset fee for" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.50», "b", some 1⟩, rules := [{ kind := .effect, who := "certification forms", what := "available as Impressed Documents and Attestation", quote := "There are two forms of certification available" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.50», "b/1", some 2⟩, rules := [{ kind := .definition, who := "impressed document", what := "document certified by impressing Census Bureau seal on document itself", refs := [⟨UsLaw.Usc.T13.«s3», "", none⟩], quote := "impressed document is one that is" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.50», "b/2", some 3⟩, rules := [{ kind := .definition, who := "attestation", what := "signed statement of authenticity followed by signed statement witnessing authority", quote := "Attestation is a more formal process" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.50», "c", some 4⟩, rules := [{ kind := .procedure, who := "requester", what := "submit Form BC-1868(EF) or qualifying letter by fax or e-mail", quote := "Requests for certification should be submitted" },
+        { kind := .prohibition, who := "Census Bureau", what := "process certification request without payment of required fee", quote := "No certification request will be processed" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s740_3 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.3»,
+noncomputable def c_s50_60 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s50.60»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.3», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "export and reexport eligible commodities in single shipment", quote := "authorizes the export and reexport in" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.3», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use LVS for Country Group B destinations", cond := ["net value under entry limit"], scope := "Country Group B", quote := "available for all destinations in Country" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.3», "c", some 2⟩, rules := [{ kind := .definition, who := "order", what := "communication from foreign person expressing intent to import", quote := "The term order as used in" },
-        { kind := .definition, who := "Net value: for LVS shipments", what := "actual selling price less shipping charges, or US market price", quote := "actual selling price of the commodities" },
-        { kind := .definition, who := "Single shipment", what := "all commodities moving at same time to one consignee", quote := "All commodities moving at the same" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.3», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.3», "d/i", some 4⟩, rules := [{ kind := .duty, who := "person", what := "limit eligible order to applicable LVS dollar value", quote := "Orders must not exceed the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.3», "d/ii", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "split or misrepresent orders to meet LVS limits", quote := "Orders may not be split to" },
-        { kind := .permission, who := "person", what := "split compliant order among multiple shipments", cond := ["order meets all LVS requirements"], quote := "an order that meets all the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.3», "d/iii", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "exceed calendar year consignee limit per ECCN", amt := "12 * LVS value limit per calendar year", quote := "may not exceed 12 times the" },
-        { kind := .prohibition, who := "person", what := "structure or adjust orders to meet LVS limits", quote := "structure or adjust orders to meet" },
-        { kind := .prohibition, who := "person", what := "engage in activity evading license requirements", quote := "Any activity involving the use of" },
-        { kind := .duty, who := "person", what := "destination-support prior commodity for 5A002 parts", cond := ["components controlled for EI under 5A002"], quote := "must be destined to support a" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.3», "e", some 7⟩, rules := [{ kind := .permission, who := "person", what := "reexport commodities under LVS", cond := ["items could be exported from US under LVS"], quote := "Commodities may be reexported under this" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.3», "f", some 8⟩, rules := [{ kind := .effect, who := "LVS exports", what := "subject to 743.1 reporting requirements", refs := [⟨UsLaw.Cfr.T15.«s743.1», "", none⟩], quote := "See § 743.1 of the EAR" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "a", some 0⟩, rules := [{ kind := .duty, who := "Census Bureau", what := "certify population and housing counts reflecting legal boundary updates", quote := "Census Bureau certifies population and housing" },
+        { kind := .power, who := "Census Bureau", what := "temporarily suspend boundary certification service for decennial censuses", quote := "service will be a permanent process" },
+        { kind := .duty, who := "Census Bureau", what := "issue Federal Register notices regarding suspension and resumption", quote := "Census Bureau will issue notices in" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "a/1", some 1⟩, rules := [{ kind := .duty, who := "customer", what := "pay preset fee plus $35 per additional original certificate", amt := "$693 to $9,075, $35.00", quote := "charges customers a preset fee for" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "b/1", some 4⟩, rules := [{ kind := .right, who := "governmental unit reporting in survey", what := "obtain annual population and housing certification around October 1", when := "annually around October 1", quote := "Annual population and housing certification is" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "b/1/i", some 5⟩, rules := [{ kind := .right, who := "standard governmental unit not in survey", what := "obtain annual certification by drafting updates on Census maps", quote := "annual certification service also is available" },
+        { kind := .procedure, who := "standard governmental unit not in survey", what := "submit annotated census maps to Census Bureau by April 1", when := "by April 1", quote := "Census Bureau must receive the census" },
+        { kind := .duty, who := "Census Bureau", what := "verify boundary update information and attestation", quote := "Census Bureau will determine that the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "b/1/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "b/2/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "b/2/i/A", some 9⟩, rules := [{ kind := .effect, who := "customer", what := "qualify for expedited certification for updates effective after January 1", cond := ["updates legally effective after January 1"], quote := "updates legally effective after January 1" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "b/2/i/B", some 10⟩, rules := [{ kind := .effect, who := "customer", what := "qualify for expedited certification for updates reported after April 1", cond := ["updates reported after April 1"], quote := "updates reported to the Census Bureau" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "b/2/i/C", some 11⟩, rules := [{ kind := .effect, who := "customer", what := "qualify for expedited certification for certification requested before October 1", cond := ["certification before October 1"], quote := "updates by the Census Bureau before" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "b/2/ii", some 12⟩, rules := [{ kind := .procedure, who := "governmental unit", what := "submit annotated census maps at least three months before requested date", when := "no later than three months before", quote := "receive acceptable census maps annotated with" },
+        { kind := .duty, who := "Census Bureau", what := "verify legal boundary updates and attestation on submitted maps", quote := "Census Bureau will determine that the legal" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "c/1", some 14⟩, rules := [{ kind := .effect, who := "American Indian reservation or trust land entity", what := "eligible for Geographically Updated Population Certification Program", scope := "/us/cfr/t15/s50.60", quote := "eligible for the Geographically Updated Population" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "c/2", some 15⟩, rules := [{ kind := .effect, who := "county or statistically equivalent entity", what := "eligible for Geographically Updated Population Certification Program", scope := "/us/cfr/t15/s50.60", quote := "Counties and statistically equivalent entities, including" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "c/3", some 16⟩, rules := [{ kind := .effect, who := "minor civil division in 28 listed states", what := "eligible for Geographically Updated Population Certification Program", scope := "/us/cfr/t15/s50.60", quote := "Minor civil divisions as recognized in" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "c/4", some 17⟩, rules := [{ kind := .effect, who := "incorporated place", what := "eligible for Geographically Updated Population Certification Program", scope := "/us/cfr/t15/s50.60", quote := "Incorporated places, including the following" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "c/5", some 18⟩, rules := [{ kind := .effect, who := "consolidated city", what := "eligible for Geographically Updated Population Certification Program", scope := "/us/cfr/t15/s50.60", quote := "Consolidated cities." }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "c/6", some 19⟩, rules := [{ kind := .effect, who := "school district", what := "eligible for Geographically Updated Population Certification Program", scope := "/us/cfr/t15/s50.60", quote := "School districts." }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "d", some 20⟩, rules := [{ kind := .effect, who := "applicant", what := "denied certification for non-standard geographic areas or individual blocks", quote := "Certifications for population and housing counts" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s50.60», "e", some 21⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit certification request on Form BC-1869(EF) or qualifying letter", quote := "Submit requests for certifications on Form" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
-noncomputable def c_s740_4 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.4»,
+noncomputable def c_s6_1 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s6.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.4», "", none⟩, rules := [{ kind := .permission, who := "person", what := "export and reexport eligible commodities to Country Group B", cond := ["license required for NS only", "identified by GBS—Yes"], exc := ["to Sudan or Ukraine"], scope := "Country Group B except Sudan and Ukraine", refs := [⟨UsLaw.Cfr.T15.«s743.1», "", none⟩], quote := "authorizes exports and reexports to Country" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s6.1», "a", some 0⟩, rules := [{ kind := .definition, who := "The Department of Commerce", what := "United States Department of Commerce", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.1», "b", some 1⟩, rules := [{ kind := .definition, who := "Civil Monetary Penalty", what := "sanction meeting criteria under paragraphs (b)(1), (b)(2), and (b)(3)", refs := [⟨UsLaw.Cfr.T15.«s6.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s6.1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T15.«s6.1», "b/3", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.1», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.1», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.1», "b/3", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s6_2 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s6.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s6.2», "", none⟩, rules := [{ kind := .purpose, who := "Department of Commerce", what := "adjust civil monetary penalties for inflation", refs := [⟨UsLaw.Usc.T28.«s2461», "", none⟩], quote := "purpose of this part is to make adjustments" }] }],
     worded := [none] }
 
-noncomputable def c_s740_5 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.5»,
+noncomputable def c_s6_3 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s6.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.5», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter or reexporter", what := "export or reexport EAR99 items to Syria", scope := "to Syria", quote := "authorizes the export or reexport of all items" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.5», "b", some 1⟩, rules := [{ kind := .prohibition, who := "exporter or reexporter", what := "export or reexport under License Exception SPP", cond := ["requires license under part 744 end-use control"], exc := ["authorized by OFAC or exempt"], refs := [⟨UsLaw.Cfr.T15.«s744.8», "", none⟩], quote := "does not authorize exports or reexports, which otherwise" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Department of Commerce", what := "adjust maximum penalty to $14,308", amt := "$14308", refs := [⟨UsLaw.Usc.T31.«s3802», "a/1", some 1⟩], quote := "maximum from $13,946 to $14,308" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Department of Commerce", what := "adjust maximum penalty to $14,308", amt := "$14308", refs := [⟨UsLaw.Usc.T31.«s3802», "a/2", some 9⟩], quote := "maximum from $13,946 to $14,308" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Department of Commerce", what := "adjust minimum to $14,308 and maximum to $28,619", amt := "min $14308, max $28619", refs := [⟨UsLaw.Usc.T31.«s3729», "a/1/G", some 8⟩], quote := "minimum from $13,946 to $14,308" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "b", some 4⟩, rules := [{ kind := .effect, who := "Bureau of Economic Analysis", what := "adjust minimum to $5,911 and maximum to $59,114", amt := "min $5911, max $59114", refs := [⟨UsLaw.Usc.T22.«s3105», "a", some 0⟩], quote := "minimum from $5,761 to $5,911" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "c/1", some 6⟩, rules := [{ kind := .effect, who := "Bureau of Industry and Security", what := "adjust maximum penalty to $59,114", amt := "$59114", refs := [⟨UsLaw.Usc.T15.«s5408», "b/1", some 4⟩], quote := "maximum from $57,617 to $59,114" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "c/2", some 7⟩, rules := [{ kind := .effect, who := "Bureau of Industry and Security", what := "adjust maximum penalty to $48,119", amt := "$48119", refs := [⟨UsLaw.Usc.T22.«s6761», "a/1/A", some 2⟩], quote := "maximum from $46,901 to $48,119" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "c/3", some 8⟩, rules := [{ kind := .effect, who := "Bureau of Industry and Security", what := "adjust maximum penalty to $9,624", amt := "$9624", refs := [⟨UsLaw.Usc.T22.«s6761», "a/1/B", some 3⟩], quote := "maximum from $9,380 to $9,624" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "c/4", some 9⟩, rules := [{ kind := .effect, who := "Bureau of Industry and Security", what := "adjust maximum penalty to $377,700", amt := "$377700", refs := [⟨UsLaw.Usc.T50.«s1705», "b", some 1⟩], quote := "maximum from $368,136 to $377,700" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "c/5", some 10⟩, rules := [{ kind := .effect, who := "Bureau of Industry and Security", what := "adjust maximum penalty to $39,106", amt := "$39106", refs := [⟨UsLaw.Usc.T22.«s8142», "a", some 0⟩], quote := "maximum from $38,116 to $39,106" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "c/6", some 11⟩, rules := [{ kind := .effect, who := "Bureau of Industry and Security", what := "adjust maximum penalty to $374,474", amt := "$374474", refs := [⟨UsLaw.Usc.T50.«s4819», "", none⟩], quote := "maximum from $364,992 to $374,474" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "d/1", some 13⟩, rules := [{ kind := .effect, who := "Census Bureau", what := "adjust daily penalty to $1,740 and max to $17,412", amt := "daily $1740, max $17412", refs := [⟨UsLaw.Usc.T13.«s304», "", none⟩], quote := "from $1,696 to $1,740" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "d/2", some 14⟩, rules := [{ kind := .effect, who := "Census Bureau", what := "adjust maximum penalty to $17,412", amt := "$17412", refs := [⟨UsLaw.Usc.T13.«s305», "b", some 7⟩], quote := "maximum from $16,971 to $17,412" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "e/1", some 16⟩, rules := [{ kind := .effect, who := "International Trade Administration", what := "adjust maximum penalty to $3,650", amt := "$3650", refs := [⟨UsLaw.Usc.T19.«s81s», "", none⟩], quote := "maximum from $3,558 to $3,650" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "e/2", some 17⟩, rules := [{ kind := .effect, who := "International Trade Administration", what := "adjust maximum penalty to $262,614", amt := "$262614", refs := [⟨UsLaw.Usc.T19.«s1677f», "f/4", some 53⟩], quote := "maximum from $255,964 to $262,614" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/1", some 19⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $14,432", amt := "$14432", refs := [⟨UsLaw.Usc.T51.«s60123», "a", some 0⟩], quote := "maximum from $14,067 to $14,432" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/2", some 20⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $14,432", amt := "$14432", refs := [⟨UsLaw.Usc.T51.«s60148», "c", some 4⟩], quote := "maximum from $14,067 to $14,432" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/3", some 21⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $302,161", amt := "$302161", refs := [⟨UsLaw.Usc.T16.«s773f», "a", some 0⟩], quote := "maximum from $294,510 to $302,161" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/4", some 22⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $2,158", amt := "$2158", refs := [⟨UsLaw.Usc.T16.«s783», "", none⟩], quote := "maximum from $2,103 to $2,158" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/5", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/5/i", some 24⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $107,836", amt := "$107836", refs := [⟨UsLaw.Usc.T16.«s957», "a", some 0⟩], quote := "maximum from $105,105 to $107,836" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/5/ii", some 25⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $232,261", amt := "$232261", refs := [⟨UsLaw.Usc.T16.«s957», "a", some 0⟩], quote := "maximum from $226,380 to $232,261" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/5/iii", some 26⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $3,650", amt := "$3650", refs := [⟨UsLaw.Usc.T16.«s957», "b", some 1⟩], quote := "maximum from $3,558 to $3,650" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/5/iv", some 27⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $21,568", amt := "$21568", refs := [⟨UsLaw.Usc.T16.«s957», "b", some 1⟩], quote := "maximum from $21,022 to $21,568" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/5/v", some 28⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $464,524", amt := "$464524", refs := [⟨UsLaw.Usc.T16.«s957», "c", some 2⟩], quote := "maximum from $452,761 to $464,524" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/6", some 29⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s957», "i", some 8⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/7", some 30⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s959», "", none⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/8", some 31⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s971f», "a", some 0⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/9", some 32⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $656,533", amt := "$656533", refs := [⟨UsLaw.Usc.T16.«s973f», "a", some 0⟩], quote := "maximum from $639,908 to $656,533" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/10", some 33⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $31,252", amt := "$31252", refs := [⟨UsLaw.Usc.T16.«s1174», "b", some 1⟩], quote := "maximum from $30,461 to $31,252" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/11", some 34⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $36,498", amt := "$36498", refs := [⟨UsLaw.Usc.T16.«s1375», "a/1", some 1⟩], quote := "maximum from $35,574 to $36,498" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/12", some 35⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s1385», "e", some 38⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/13", some 36⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $222,609", amt := "$222609", refs := [⟨UsLaw.Usc.T16.«s1437», "d/1", some 14⟩], quote := "maximum from $216,972 to $222,609" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/14", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/14/i", some 38⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $65,653", amt := "$65653", refs := [⟨UsLaw.Usc.T16.«s1540», "a/1", some 1⟩], quote := "maximum from $63,991 to $65,653" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/14/ii", some 39⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $31,513", amt := "$31513", refs := [⟨UsLaw.Usc.T16.«s1540», "a/1", some 1⟩], quote := "maximum from $30,715 to $31,513" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/14/iii", some 40⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $2,158", amt := "$2158", refs := [⟨UsLaw.Usc.T16.«s1540», "a/1", some 1⟩], quote := "maximum from $2,103 to $2,158" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/15", some 41⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s1858», "a", some 0⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/16", some 42⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s2437», "a", some 0⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/17", some 43⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s2465», "a", some 0⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/18", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/18/i", some 45⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $33,798", amt := "$33798", refs := [⟨UsLaw.Usc.T16.«s3373», "a/1", some 1⟩], quote := "maximum from $32,942 to $33,798" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/18/ii", some 46⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $844", amt := "$844", refs := [⟨UsLaw.Usc.T16.«s3373», "a/2", some 2⟩], quote := "maximum from $823 to $844" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/19", some 47⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s3606», "b/1", some 4⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/20", some 48⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s3637», "b", some 7⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/21", some 49⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust minimum to $1,430 and maximum to $14,308", amt := "min $1430, max $14308", refs := [⟨UsLaw.Usc.T16.«s4016», "b/1/B", some 10⟩], quote := "minimum from $1,394 to $1,430" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/22", some 50⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s5010», "", none⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/23", some 51⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s5103», "b/2", some 5⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/24", some 52⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s5154», "c/1", some 7⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/25", some 53⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $205,375", amt := "$205375", refs := [⟨UsLaw.Usc.T16.«s5507», "a", some 0⟩], quote := "maximum from $200,174 to $205,375" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/26", some 54⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s5606», "b", some 7⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/27", some 55⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s6905», "c", some 10⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/28", some 56⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s7009», "c", some 5⟩, ⟨UsLaw.Usc.T16.«s7009», "d", some 6⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/29", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/29/i", some 58⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $36,498", amt := "$36498", refs := [⟨UsLaw.Usc.T22.«s1978», "e", some 12⟩], quote := "maximum from $35,574 to $36,498" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/29/ii", some 59⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $107,836", amt := "$107836", refs := [⟨UsLaw.Usc.T22.«s1978», "e", some 12⟩], quote := "maximum from $105,105 to $107,836" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/30", some 60⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $93,058", amt := "$93058", refs := [⟨UsLaw.Usc.T30.«s1462», "a", some 0⟩], quote := "maximum, from $90,702 to $93,058" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/31", some 61⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $93,058", amt := "$93058", refs := [⟨UsLaw.Usc.T42.«s9152», "c", some 7⟩], quote := "maximum from $90,702 to $93,058" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/32", some 62⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s1827a», "", none⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/33", some 63⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s7407», "b", some 4⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/34", some 64⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s1826g», "f", some 37⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/35", some 65⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s7705», "", none⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/36", some 66⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s7805», "", none⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "f/37", some 67⟩, rules := [{ kind := .effect, who := "National Oceanic and Atmospheric Administration", what := "adjust maximum penalty to $236,451", amt := "$236451", refs := [⟨UsLaw.Usc.T16.«s1857», "", none⟩], quote := "maximum from $230,464 to $236,451" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "g", some 68⟩, rules := [{ kind := .effect, who := "National Technical Information Service", what := "adjust minimum to $1,227 and annual maximum to $306,652", amt := "min $1227, max $306652", refs := [⟨UsLaw.Usc.T42.«s1306c», "c", some 14⟩], quote := "minimum from $1,196 to $1,227" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s6.3», "h", some 69⟩, rules := [{ kind := .effect, who := "Office of the Under Secretary for Economic Affairs", what := "adjust maximum penalty to $5,296", amt := "$5296", refs := [⟨UsLaw.Usc.T15.«s113», "", none⟩], quote := "maximum from $5,162 to $5,296" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69] }
 
-noncomputable def c_s740_6 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.6»,
+noncomputable def c_s6_4 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s6.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.6», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter or reexporter", what := "export or reexport eligible technology and software under TSR", cond := ["license required for national security reasons only", "identified by TSR—Yes on CCL", "destined to Country Group B", "written assurance obtained from consignee"], exc := ["destined to Sudan or Ukraine"], refs := [⟨UsLaw.Cfr.T15.«s740.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s740.6», "a/2", some 6⟩, ⟨UsLaw.Cfr.T15.«s740.6», "a/3", some 9⟩], quote := "permits exports and reexports of technology and software" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.6», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.6», "a/1/i", some 2⟩, rules := [{ kind := .prohibition, who := "exporter or reexporter", what := "export or reexport technology under TSR", exc := ["received written assurance against prohibited release to specified countries"], refs := [⟨UsLaw.Cfr.T15.«s740.6», "a/3", some 9⟩], quote := "may not export or reexport technology under this" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.6», "a/1/ii", some 3⟩, rules := [{ kind := .prohibition, who := "exporter or reexporter", what := "export or reexport technology under TSR", exc := ["received assurance against exporting direct product under NS control"], refs := [⟨UsLaw.Cfr.T15.«s736.2», "b/3", some 16⟩, ⟨UsLaw.Cfr.T15.«s740.6», "a/3", some 9⟩], quote := "may not export or reexport technology under this" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.6», "a/1/iii", some 4⟩, rules := [{ kind := .prohibition, who := "exporter or reexporter", what := "export or reexport technology under TSR", exc := ["received assurance against exporting direct product of plant"], refs := [⟨UsLaw.Cfr.T15.«s740.6», "a/3", some 9⟩], quote := "may not export or reexport technology under this" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.6», "a/1/iv", some 5⟩, rules := [{ kind := .prohibition, who := "exporter or reexporter", what := "export or reexport technology under TSR", exc := ["received assurance against reexport or release of 3E069 technology"], refs := [⟨UsLaw.Cfr.T15.«s740.6», "a/3", some 9⟩], quote := "may not export or reexport technology under this" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.6», "a/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.6», "a/2/i", some 7⟩, rules := [{ kind := .prohibition, who := "exporter or reexporter", what := "export or reexport software under TSR", exc := ["received assurance against releasing software or source code"], refs := [⟨UsLaw.Cfr.T15.«s740.6», "a/3", some 9⟩], quote := "may not export or reexport software under this" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.6», "a/2/ii", some 8⟩, rules := [{ kind := .prohibition, who := "exporter or reexporter", what := "export or reexport software under TSR", exc := ["received assurance against exporting direct product of software"], refs := [⟨UsLaw.Cfr.T15.«s736.2», "b/3", some 16⟩, ⟨UsLaw.Cfr.T15.«s740.6», "a/3", some 9⟩], quote := "may not export or reexport software under this" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.6», "a/3", some 9⟩, rules := [{ kind := .effect, who := "importer", what := "written assurance may be letter, facsimile, or licensing agreement", quote := "required assurance may be made in the form" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.6», "a/4", some 10⟩, rules := [{ kind := .exemption, who := "exporter", what := "requirements in TSR do not apply under other exceptions", refs := [⟨UsLaw.Cfr.T15.«s740.6», "a", some 0⟩], quote := "requirements in this License Exception do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.6», "b", some 11⟩, rules := [{ kind := .procedure, who := "exporter", what := "follow reporting requirements of § 743.1 of EAR", refs := [⟨UsLaw.Cfr.T15.«s743.1», "", none⟩], quote := "See § 743.1 of the EAR for reporting" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T15.«s6.4», "", none⟩, rules := [{ kind := .effect, who := "Department of Commerce", what := "apply 2025 civil monetary penalty inflation adjustments", when := "assessed after 2025-01-15 and before future adjustments", refs := [⟨UsLaw.Cfr.T15.«s6.3», "", none⟩, ⟨UsLaw.Cfr.T15.«s6.5», "", none⟩], quote := "are effective on January 15, 2025" }] }],
+    worded := [none] }
 
-noncomputable def c_s740_7 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.7»,
+noncomputable def c_s6_5 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s6.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.7», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter or reexporter", what := "export, reexport, or transfer eligible computers and technology under APP", scope := "to Computer Tier countries", refs := [⟨UsLaw.Cfr.T15.«s740.7», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s740.7», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T15.«s740.7», "b/3", some 6⟩, ⟨UsLaw.Cfr.T15.«s740.7», "b/4", some 7⟩, ⟨UsLaw.Cfr.T15.«s740.7», "b/5", some 8⟩, ⟨UsLaw.Cfr.T15.«s740.7», "b/6", some 9⟩, ⟨UsLaw.Cfr.T15.«s740.7», "c", some 10⟩, ⟨UsLaw.Cfr.T15.«s740.7», "ii", some 11⟩], quote := "License Exception APP authorizes exports, reexports and transfers" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.7», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "exporter or reexporter", what := "export or reexport specified equipment separately from eligible computers", refs := [⟨UsLaw.Cfr.T15.«s740.7», "a", some 0⟩], quote := "Related equipment controlled under ECCN 4A003.g, z.2, or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.7», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.7», "b/2/ii", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "release eligible technology or source code to specified nationals", quote := "may not be released to nationals of Cuba" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.7», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "reexport or transfer eligible items without prior BIS authorization", refs := [⟨UsLaw.Cfr.T15.«s758.6», "", none⟩, ⟨UsLaw.Cfr.T15.«s740.7», "b/5", some 8⟩], quote := "may not be reexported or transferred (in country)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.7», "b/4", some 7⟩, rules := [{ kind := .prohibition, who := "exporter or reexporter", what := "export or reexport items known to enhance APP limit", quote := "may not use this License Exception to export" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.7», "b/5", some 8⟩, rules := [{ kind := .prohibition, who := "exporter or reexporter", what := "export, reexport, or transfer for prohibited end-users or end-uses", refs := [⟨UsLaw.Cfr.T15.«s744.2», "", none⟩, ⟨UsLaw.Cfr.T15.«s744.3», "", none⟩, ⟨UsLaw.Cfr.T15.«s744.4», "", none⟩, ⟨UsLaw.Cfr.T15.«s744.5», "", none⟩], quote := "does not authorize exports, reexports and transfers" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.7», "b/6", some 9⟩, rules := [{ kind := .prohibition, who := "foreign national in expired visa status", what := "receive deemed exports of technology or source code", quote := "Foreign nationals in an expired visa status are" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.7», "c", some 10⟩, rules := [{ kind := .permission, who := "exporter or reexporter", what := "export or reexport eligible computers and technology to Tier 1", scope := "to Computer Tier 1 destinations", refs := [⟨UsLaw.Cfr.T15.«s740.7», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s740.7», "ii", some 11⟩], quote := "destinations that are eligible to receive exports" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.7», "ii", some 11⟩, rules := [{ kind := .permission, who := "exporter or reexporter", what := "deemed export eligible technology or source code under limits", refs := [⟨UsLaw.Cfr.T15.«s740.7», "b", some 1⟩], quote := "eligible for deemed exports under License Exception APP" }] }],
-    worded := [some 0, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T15.«s6.5», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Commerce or designee", what := "make subsequent annual inflation adjustments to penalties by regulation", when := "annually, effective not later than January 15", refs := [⟨UsLaw.Usc.T5.«s553», "", none⟩], quote := "shall make subsequent adjustments for inflation" }] }],
+    worded := [none] }
 
-noncomputable def c_s740_8 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.8»,
+noncomputable def c_s700_1 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.8», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter or reexporter", what := "export, reexport, or transfer eligible advanced computing items", refs := [⟨UsLaw.Cfr.T15.«s740.8», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s740.8», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s740.8», "ii", some 3⟩], quote := "License Exception NAC authorizes the export and reexport" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.8», "a/1", some 1⟩, rules := [{ kind := .duty, who := "exporter, reexporter, or transferor", what := "obtain written purchase order prior to export, reexport, transfer", exc := ["transaction involves commercial samples"], when := "prior to export, reexport, transfer", refs := [⟨UsLaw.Cfr.T15.«s740.8», "a/2", some 2⟩], quote := "you must obtain a written purchase order unless" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.8», "a/2", some 2⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "notify BIS prior to exports or reexports under NAC", when := "prior to export or reexport", refs := [⟨UsLaw.Cfr.T15.«s740.8», "ii", some 3⟩, ⟨UsLaw.Cfr.T15.«s740.8», "ii/i", some 4⟩, ⟨UsLaw.Cfr.T15.«s740.8», "ii/ii", some 5⟩, ⟨UsLaw.Cfr.T15.«s740.8», "ii/iii", some 6⟩, ⟨UsLaw.Cfr.T15.«s740.8», "ii/iv", some 7⟩, ⟨UsLaw.Cfr.T15.«s740.8», "ii/v", some 8⟩, ⟨UsLaw.Cfr.T15.«s740.8», "ii/vi", some 9⟩], quote := "exporter or reexporter must notify BIS in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.8», "ii", some 3⟩, rules := [{ kind := .procedure, who := "exporter or reexporter", what := "notify BIS at least 25 calendar days prior", when := "at least 25 calendar days prior", refs := [⟨UsLaw.Cfr.T15.«s748.1», "", none⟩, ⟨UsLaw.Cfr.T15.«s740.8», "ii/i", some 4⟩, ⟨UsLaw.Cfr.T15.«s740.8», "ii/ii", some 5⟩, ⟨UsLaw.Cfr.T15.«s740.8», "ii/iii", some 6⟩, ⟨UsLaw.Cfr.T15.«s740.8», "ii/iv", some 7⟩, ⟨UsLaw.Cfr.T15.«s740.8», "ii/v", some 8⟩, ⟨UsLaw.Cfr.T15.«s740.8», "ii/vi", some 9⟩], quote := "you must provide prior notification under License Exception" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.8», "ii/i", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "include Total Processing Performance in NAC submission", refs := [⟨UsLaw.Cfr.T15.«s740.8», "ii", some 3⟩], quote := "Total Processing Performance of the item" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.8», "ii/ii", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "include performance density of the item in NAC submission", refs := [⟨UsLaw.Cfr.T15.«s740.8», "ii", some 3⟩], quote := "Performance density of the item, as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.8», "ii/iii", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "include data sheet showing design and marketing in submission", refs := [⟨UsLaw.Cfr.T15.«s740.8», "ii", some 3⟩], quote := "Data sheet or other documentation showing how" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.8», "ii/iv", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "include past 12 months NAC and license approvals", refs := [⟨UsLaw.Cfr.T15.«s740.8», "ii", some 3⟩], quote := "All NAC and license approvals to the end-user" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.8», "ii/v", some 8⟩, rules := [{ kind := .procedure, who := "applicant", what := "include memory bandwidth of the item in NAC submission", refs := [⟨UsLaw.Cfr.T15.«s740.8», "ii", some 3⟩], quote := "Memory bandwidth of the item(s); and" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.8», "ii/vi", some 9⟩, rules := [{ kind := .procedure, who := "applicant", what := "state if items destined for computing cluster", refs := [⟨UsLaw.Cfr.T15.«s740.8», "ii/vi/A", some 10⟩, ⟨UsLaw.Cfr.T15.«s740.8», "ii/vi/B/1", some 12⟩, ⟨UsLaw.Cfr.T15.«s740.8», "ii/vi/B/2", some 13⟩], quote := "Whether the items are destined for use in" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.8», "ii/vi/A", some 10⟩, rules := [{ kind := .procedure, who := "applicant", what := "state aggregate computing power of computing cluster", refs := [⟨UsLaw.Cfr.T15.«s740.8», "ii/vi", some 9⟩], quote := "The computing power of the computing cluster" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.8», "ii/vi/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.8», "ii/vi/B/1", some 12⟩, rules := [{ kind := .procedure, who := "applicant", what := "state if cluster is exclusively for internal use", refs := [⟨UsLaw.Cfr.T15.«s740.8», "ii/vi", some 9⟩], quote := "Exclusively for internal use by a company headquartered" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.8», "ii/vi/B/2", some 13⟩, rules := [{ kind := .procedure, who := "applicant", what := "state if cluster is used by others or externally", refs := [⟨UsLaw.Cfr.T15.«s740.8», "ii/vi", some 9⟩], quote := "Used by any other companies not headquartered in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T15.«s700.1», "", none⟩, rules := [{ kind := .purpose, who := "Department of Commerce", what := "implement Defense Priorities and Allocations System pursuant to DPA and EO 13603", refs := [⟨UsLaw.Usc.T50.«s4501», "", none⟩, ⟨UsLaw.Usc.T42.«s5121», "", none⟩], quote := "implements the Defense Priorities and Allocations System" }] }],
+    worded := [none] }
 
-noncomputable def c_s740_9 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s740.9»,
+noncomputable def c_s700_10 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "", none⟩, rules := [{ kind := .purpose, who := "License Exception TMP", what := "authorize temporary exports, reexports, temporary U.S. imports, and beta test software", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a", some 0⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, or transfer items temporarily abroad under TMP", exc := ["purchase order received before shipment", "prior knowledge item stays beyond TMP", "item for lease or rental abroad"], refs := [⟨UsLaw.Cfr.T15.«s740.2», "", none⟩, ⟨UsLaw.Cfr.T15.«s758.1», "b/9", some 10⟩, ⟨UsLaw.Cfr.T15.«s758.1», "g/4", some 30⟩, ⟨UsLaw.Cfr.T15.«s740.9», "ii/iv/C", some 45⟩], quote := "" },
-        { kind := .prohibition, who := "exporter", what := "export more than 75 firearms per shipment under paragraph (a)", amt := "75 firearms", quote := "" },
-        { kind := .duty, who := "exporter or its agent", what := "provide firearm serial number, make, model, and caliber in EEI AES", refs := [⟨UsLaw.Cfr.T15.«s758.1», "b/9", some 10⟩, ⟨UsLaw.Cfr.T15.«s758.1», "g/4", some 30⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/1", some 1⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, or transfer tools of trade for temporary use", cond := ["tools remain under effective control of exporter or employee"], exc := ["destination is Country Group E:1", "MT items to D:4 or D:5"], quote := "" },
-        { kind := .duty, who := "exporter", what := "protect software used as a tool of trade against unauthorized access", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/2", some 5⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport specified firearms and related commodities as tools of trade", exc := ["destination is Country Group E:1"], refs := [⟨UsLaw.Cfr.T15.«s740.9», "a/2/i", some 6⟩, ⟨UsLaw.Cfr.T15.«s740.9», "a/2/ii", some 7⟩, ⟨UsLaw.Cfr.T15.«s740.9», "a/2/iii", some 8⟩, ⟨UsLaw.Cfr.T15.«s740.9», "a/2/iv", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/2/i", some 6⟩, rules := [{ kind := .prohibition, who := "exporter", what := "export, reexport, or transfer more than 3 firearms or 1,000 rounds", amt := "3 firearms, 1000 rounds", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/2/ii", some 7⟩, rules := [{ kind := .duty, who := "exporter", what := "limit parts, components, accessories, attachments to reasonable and necessary quantities", refs := [⟨UsLaw.Cfr.T15.«s740.9», "a/2/iii", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/2/iii", some 8⟩, rules := [{ kind := .duty, who := "exporter", what := "use commodities exclusively for legitimate business purposes and return them", cond := ["commodity remains under effective control of owner or employee"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/2/iv", some 9⟩, rules := [{ kind := .duty, who := "traveler", what := "declare and present firearms, parts, and ammunition to CBP before departure", when := "prior to departure from the United States", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/3", some 10⟩, rules := [{ kind := .permission, who := "U.S. person", what := "export, reexport, or transfer technology by or to authorized persons", refs := [⟨UsLaw.Cfr.T15.«s740.9», "a/3/i", some 11⟩, ⟨UsLaw.Cfr.T15.«s740.9», "a/3/ii", some 12⟩, ⟨UsLaw.Cfr.T15.«s740.9», "a/3/iii", some 13⟩, ⟨UsLaw.Cfr.T15.«s740.9», "a/3/iv", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/3/i", some 11⟩, rules := [{ kind := .prohibition, who := "foreign person", what := "export, reexport, transfer, or receive technology without independent authorization", exc := ["authorized through license, non-TMP exception, or NLR"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/3/ii", some 12⟩, rules := [{ kind := .duty, who := "person", what := "possess technology only by authorized persons and take sufficient security precautions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/3/iii", some 13⟩, rules := [{ kind := .duty, who := "individual", what := "be employed directly by U.S. person or U.S. Government", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/3/iv", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "use authorized technology for foreign production purposes or technical assistance", exc := ["authorized through license or exception other than TMP"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/4", some 15⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, or transfer replacement parts or components kits", exc := ["destination is Country Group E:1"], refs := [⟨UsLaw.Cfr.T15.«s740.9», "a/4/i", some 16⟩, ⟨UsLaw.Cfr.T15.«s740.9», "a/4/ii", some 17⟩, ⟨UsLaw.Cfr.T15.«s740.9», "a/4/iii", some 18⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/4/i", some 16⟩, rules := [{ kind := .duty, who := "exporter", what := "ensure parts and components qualify if exported as one-for-one replacements", refs := [⟨UsLaw.Cfr.T15.«s740.9», "a/4/iii", some 18⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/4/ii", some 17⟩, rules := [{ kind := .duty, who := "exporter", what := "maintain effective control of replacement parts kits", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/4/iii", some 18⟩, rules := [{ kind := .duty, who := "exporter", what := "return all kit parts and components or return replaced defective parts", refs := [⟨UsLaw.Cfr.T15.«s740.10», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/5", some 19⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, or transfer commodities and software for exhibition or demonstration", exc := ["destination is Country Group E:1", "exhibited over 120 days at site"], quote := "" },
-        { kind := .duty, who := "exporter", what := "show exporter as ultimate consignee in care of controlling person abroad", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/6", some 20⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, or transfer commodities for inspection, test, calibration, or repair", exc := ["destination is Country Group E:1"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/7", some 21⟩, rules := [{ kind := .permission, who := "exporter", what := "export, reexport, or transfer containers necessary for shipment", cond := ["another license exception is not available"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/8", some 22⟩, rules := [{ kind := .permission, who := "exporter", what := "export commodities to Mexico for IMMEX processing, assembly, or incorporation", cond := ["end-products or commodities are returned within four years"], when := "within 4 years after export or reexport", amt := "4 years", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/9/i", some 24⟩, rules := [{ kind := .permission, who := "news-gathering firm", what := "export, reexport, or transfer commodities and software for accredited news media", cond := ["retained under effective control, physical possession, and removed at trip end"], scope := "Belarus, Cuba, North Korea, Russia, Syria, Crimea/covered Ukraine", refs := [⟨UsLaw.Cfr.T15.«s740.9», "a/9/i/A", some 25⟩, ⟨UsLaw.Cfr.T15.«s740.9», "a/9/i/B", some 26⟩, ⟨UsLaw.Cfr.T15.«s740.9», "a/9/i/C", some 27⟩, ⟨UsLaw.Cfr.T15.«s746.6», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/9/i/A", some 25⟩, rules := [{ kind := .duty, who := "news-gathering firm", what := "retain effective control of commodities in destination country", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/9/i/B", some 26⟩, rules := [{ kind := .definition, who := "physical possession", what := "maintaining effective measures to prevent unauthorized access", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/9/i/C", some 27⟩, rules := [{ kind := .duty, who := "news media personnel", what := "remove commodities at the end of the trip", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/9/ii", some 28⟩, rules := [{ kind := .duty, who := "exporter", what := "email copy of packing list to bis.compliance@bis.doc.gov", when := "when exporting from the United States", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/9/iii", some 29⟩, rules := [{ kind := .duty, who := "exporter", what := "export news-gathering items to other destinations under tools of trade provision", refs := [⟨UsLaw.Cfr.T15.«s740.9», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/10", some 30⟩, rules := [{ kind := .permission, who := "U.S. person", what := "export components, parts, tools, accessories, or test equipment to foreign facility", exc := ["transferred or reexported from facility without prior BIS authorization"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/11", some 31⟩, rules := [{ kind := .permission, who := "U.S. person", what := "export or reexport one body armor set or chemical-biological protective gear", exc := ["destination is Country Group D:5"], refs := [⟨UsLaw.Cfr.T15.«s740.9», "a/11/A", some 32⟩, ⟨UsLaw.Cfr.T15.«s740.9», "a/11/B", some 33⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/11/A", some 32⟩, rules := [{ kind := .duty, who := "U.S. person", what := "keep items with baggage or effects without mailing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "a/11/B", some 33⟩, rules := [{ kind := .duty, who := "U.S. person", what := "keep items for exclusive use without transfer except to U.S. person", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "ii", some 34⟩, rules := [{ kind := .permission, who := "U.S. person", what := "export or reexport body armor or chemical-biological protective gear to D:5", cond := ["requirements of (a)(11)(i) met", "affiliated with USG or authorized by Iraq"], scope := "Iraq or Country Group D:5", refs := [⟨UsLaw.Cfr.T15.«s740.9», "a/11", some 31⟩, ⟨UsLaw.Cfr.T15.«s740.9», "a/11/A", some 32⟩, ⟨UsLaw.Cfr.T15.«s740.9», "a/11/B", some 33⟩], quote := "" },
-        { kind := .duty, who := "U.S. person", what := "return paragraph (a)(11) items if not consumed or destroyed", when := "within 4 years after export, reexport, or transfer", amt := "4 years", quote := "" },
-        { kind := .definition, who := "U.S. person", what := "US citizen, lawful permanent resident, protected individual, or domestic juridical entity", refs := [⟨UsLaw.Usc.T8.«s1101», "a/2", some 2⟩, ⟨UsLaw.Usc.T8.«s1324b», "a/3", some 8⟩], quote := "" },
-        { kind := .effect, who := "destination restrictions", what := "apply to vessels, aircraft, or territory under control of specified country", quote := "" },
-        { kind := .duty, who := "exporter", what := "return items exported under section if not consumed or destroyed", exc := ["items under paragraphs (a)(8) or (a)(11)"], when := "within 1 year after export, reexport, or transfer", amt := "1 year", refs := [⟨UsLaw.Cfr.T15.«s740.9», "a/8", some 22⟩, ⟨UsLaw.Cfr.T15.«s740.9», "a/11", some 31⟩, ⟨UsLaw.Cfr.T15.«s740.9», "ii", some 34⟩], quote := "" },
-        { kind := .prohibition, who := "exporter", what := "export firearms under paragraph (b) other than under (b)(3), (4), or (5)", refs := [⟨UsLaw.Cfr.T15.«s740.9», "ii/iv/C", some 45⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "ii/i", some 35⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "apply for license under part 748 to dispose of items abroad", refs := [⟨UsLaw.Cfr.T15.«s748.1», "", none⟩, ⟨UsLaw.Cfr.T15.«s748.4», "", none⟩, ⟨UsLaw.Cfr.T15.«s748.6», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "ii/ii", some 36⟩, rules := [{ kind := .permission, who := "exporter", what := "use outstanding license to dispose of paragraph (a) items", cond := ["license authorizes direct shipment to same consignee or end-user"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "ii/iii", some 37⟩, rules := [{ kind := .procedure, who := "exporter", what := "apply to BIS for license extension at least 90 days before expiration", when := "at least 90 days prior to 1-year expiration", refs := [⟨UsLaw.Cfr.T15.«s748.1», "", none⟩, ⟨UsLaw.Cfr.T15.«s748.4», "", none⟩, ⟨UsLaw.Cfr.T15.«s748.6», "", none⟩, ⟨UsLaw.Cfr.T15.«s740.9», "ii/i", some 35⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "ii/iii/1", some 38⟩, rules := [{ kind := .permission, who := "exporter", what := "export items in transit through United States under T.&E. or I.E. entry", exc := ["NS/NP/CB/MT items to D:1-D:4", "to E:1", "Form BIS-645P", "1C350", "sea horses"], refs := [⟨UsLaw.Cfr.T15.«s740.9», "ii/iii/1/A", some 39⟩, ⟨UsLaw.Cfr.T15.«s740.9», "ii/iii/1/B", some 40⟩, ⟨UsLaw.Cfr.T15.«s740.9», "ii/iii/1/C", some 41⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "ii/iii/1/A", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "ii/iii/1/B", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "ii/iii/1/C", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "ii/iv", some 42⟩, rules := [{ kind := .permission, who := "exporter", what := "export Canadian in-transit shipments through United States to any foreign destination", quote := "" },
-        { kind := .permission, who := "exporter", what := "export items imported for marketing, display, exhibition, or trade fair under bond", exc := ["originally imported from Cuba without license", "to E:1", "non-origin D:1-D:4"], refs := [⟨UsLaw.Cfr.T15.«s740.9», "ii/iv/A", some 43⟩, ⟨UsLaw.Cfr.T15.«s740.9», "ii/iv/B", some 44⟩, ⟨UsLaw.Cfr.T15.«s740.9», "ii/iv/C", some 45⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "ii/iv/A", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "ii/iv/B", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "ii/iv/C", some 45⟩, rules := [{ kind := .permission, who := "exporter", what := "return foreign-origin item to country of import if unchanged", exc := ["item returned to Cuba"], quote := "" },
-        { kind := .permission, who := "exporter", what := "return shipments refused entry by U.S. agencies to country of origin", exc := ["to Cuba", "or refused under OFAC regulations without OFAC license"], quote := "" },
-        { kind := .permission, who := "exporter", what := "export up to 75 temporarily imported firearms or short-barrel shotguns per shipment", when := "temporarily in U.S. for not exceeding 1 year", amt := "75 firearms per shipment", refs := [⟨UsLaw.Cfr.T15.«s740.9», "ii/v", some 46⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "ii/v", some 46⟩, rules := [{ kind := .duty, who := "exporter or its agent", what := "provide firearm temporary import documentation to CBP at time of export", when := "at the time of export", refs := [⟨UsLaw.Cfr.T15.«s740.9», "ii/iv/C", some 45⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s740.9», "ii/c", some 47⟩, rules := [{ kind := .permission, who := "exporter", what := "export or reexport eligible beta test software to eligible countries", refs := [⟨UsLaw.Cfr.T15.«s740.17», "", none⟩, ⟨UsLaw.Cfr.T15.«s742.15», "b", some 1⟩], quote := "" },
-        { kind := .prohibition, who := "exporter", what := "export or reexport 5D002 software to E:1, or beta software to Cuba/Iran", scope := "Country Group E:1, Cuba, Iran", quote := "" },
-        { kind := .duty, who := "exporter or reexporter", what := "obtain importer statement from testing consignee prior to export or reexport", when := "prior to exporting or reexporting", quote := "" },
-        { kind := .duty, who := "exporter", what := "destroy abroad or return beta test software within 30 days", when := "within 30 days of end of test period", amt := "30 days", quote := "" },
-        { kind := .duty, who := "exporter", what := "submit non-standard cryptography information to BIS and ENC Coordinator", when := "by the time of export or reexport", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47] }
+      { loc := ⟨UsLaw.Cfr.T15.«s700.10», "a", some 0⟩, rules := [{ kind := .effect, who := "Secretary of Commerce", what := "holds delegated presidential priorities and allocations authorities for industrial resources", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.10», "b", some 1⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "authorize Delegate Agencies to assign priority ratings to industrial orders", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.10», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.10», "c/1/i", some 4⟩, rules := [{ kind := .exemption, who := "provisions of this part", what := "do not apply to food and agricultural resources", exc := ["otherwise agreed to by concerned agencies"], refs := [⟨UsLaw.Cfr.T15.«s700.10», "c/1", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.10», "c/1/ii", some 5⟩, rules := [{ kind := .exemption, who := "provisions of this part", what := "do not apply to all forms of energy", exc := ["otherwise agreed to by concerned agencies"], refs := [⟨UsLaw.Cfr.T15.«s700.10», "c/1", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.10», "c/1/iii", some 6⟩, rules := [{ kind := .exemption, who := "provisions of this part", what := "do not apply to health resources", exc := ["otherwise agreed to by concerned agencies"], refs := [⟨UsLaw.Cfr.T15.«s700.10», "c/1", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.10», "c/1/iv", some 7⟩, rules := [{ kind := .exemption, who := "provisions of this part", what := "do not apply to all forms of civil transportation", exc := ["otherwise agreed to by concerned agencies"], refs := [⟨UsLaw.Cfr.T15.«s700.10», "c/1", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.10», "c/1/v", some 8⟩, rules := [{ kind := .exemption, who := "provisions of this part", what := "do not apply to water resources", exc := ["otherwise agreed to by concerned agencies"], refs := [⟨UsLaw.Cfr.T15.«s700.10», "c/1", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.10», "c/2", some 9⟩, rules := [{ kind := .prohibition, who := "anyone", what := "apply priorities and allocations authority to certain communications services", quote := "" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s742_1 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.1»,
+noncomputable def c_s700_11 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.1», "", none⟩, rules := [{ kind := .definition, who := "Export Administration Regulations (EAR)", what := "15 CFR chapter VII, subchapter C", quote := "references to the Export Administration Regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.1», "b/1", some 2⟩, rules := [{ kind := .effect, who := "ECCNs subject to short supply controls", what := "refer exporter to part 754 of the EAR", quote := "refer the exporter to part 754" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.1», "b/2", some 3⟩, rules := [{ kind := .effect, who := "CCL entries subject to UN sanctions", what := "refer exporter to part 746 for supplemental controls", quote := "will refer the exporter to part" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.1», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.1», "d", some 5⟩, rules := [{ kind := .duty, who := "Secretaries of Commerce and State", what := "notify congressional committees before issuing EAA 6(j) license", when := "30 days before issuing license", scope := "to North Korea, Iran, Syria", quote := "are required to notify appropriate Committees" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.1», "e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.1», "f", some 7⟩, rules := [{ kind := .effect, who := "license application", what := "reviewed under all applicable licensing policies", quote := "Your application for a license will" },
-        { kind := .effect, who := "license", what := "issued only if application can be approved under all applicable policies", quote := "license will be issued only if" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s742_11 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.11», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "export ECCN 0A981 commodity without a license", scope := "to all destinations", quote := "a license is required to export any commodity controlled by ECCN 0A983" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.11», "b", some 1⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny license applications for ECCN 0A983", scope := "to all destinations", quote := "Applications for such licenses will generally be denied to all destinations" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.11», "c", some 2⟩, rules := [{ kind := .effect, who := "contract sanctity", what := "factor only for NATO, Japan, Australia, New Zealand applications", when := "contract sanctity date November 9, 1995", quote := "Contract sanctity will be a factor in considering only applications" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.11», "d", some 3⟩, rules := [{ kind := .purpose, who := "United States", what := "consider international human rights norms in maintaining torture controls", quote := "the United States considers international norms regarding human rights" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s742_13 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.13», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "export SL reason-for-control items without a license", scope := "to all destinations", refs := [⟨UsLaw.Usc.T18.«s2512», "", none⟩], quote := "a license is required for all destinations, including Australia, Canada" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.13», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Communications intercepting devices", what := "electronic, mechanical, or other devices primarily useful for surreptitious listening", quote := "“Communications intercepting devices” are electronic, mechanical, or other" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.13», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.13», "b/1/i", some 5⟩, rules := [{ kind := .power, who := "BIS", what := "generally approve SL license for wire or electronic communication services provider", exc := ["license required for both SL and AT reasons"], refs := [⟨UsLaw.Cfr.T15.«s742.13», "b/1", some 4⟩], quote := "A provider of wire or electronic communication services" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.13», "b/1/ii", some 6⟩, rules := [{ kind := .power, who := "BIS", what := "generally approve SL license for officer, agent, employee of government", exc := ["license required for both SL and AT reasons"], refs := [⟨UsLaw.Cfr.T15.«s742.13», "b/1", some 4⟩], quote := "An officer, agent, or employee of, or a person under contract" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.13», "b/2", some 7⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny other SL-reason export or reexport license applications", quote := "Other license applications will generally be denied for exports or reexports" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.13», "c", some 8⟩, rules := [{ kind := .effect, who := "contract sanctity", what := "not available for communications interception devices applications", quote := "Contract sanctity provisions are not available for license applications" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.13», "d", some 9⟩, rules := [{ kind := .purpose, who := "United States government", what := "maintain ECCN 5A980, 5D980, 5E980 controls for foreign policy purposes", quote := "are maintained by the United States government for foreign policy purposes" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s742_14 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.14», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport SI reason-for-control items without a license", exc := ["destination is Australia, Canada, or United Kingdom"], scope := "all destinations except Australia, Canada, United Kingdom", quote := "Licenses are required for all destinations, except Australia, Canada" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.14», "b", some 1⟩, rules := [{ kind := .duty, who := "BIS", what := "review SI export and reexport applications on a case-by-case basis", refs := [⟨UsLaw.Cfr.T15.«s742.14», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s742.14», "b/2", some 3⟩, ⟨UsLaw.Cfr.T15.«s742.14», "b/3", some 4⟩, ⟨UsLaw.Cfr.T15.«s742.14», "b/4", some 5⟩, ⟨UsLaw.Cfr.T15.«s742.14», "b/5", some 6⟩], quote := "Applications for export and reexport to all destinations will be reviewed" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.14», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.14», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.14», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.14», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.14», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.14», "c", some 7⟩, rules := [{ kind := .effect, who := "contract sanctity", what := "not available for license applications reviewed under section 742.14", refs := [⟨UsLaw.Cfr.T15.«s742.14», "", none⟩], quote := "Contract sanctity provisions are not available for license applications reviewed" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.14», "d", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s742_15 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.15», "", none⟩, rules := [{ kind := .purpose, who := "United States", what := "control export and reexport of encryption items", quote := "responsibility to maintain control over the export" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.15», "a", some 0⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain license for specified encryption items", exc := ["destination is Canada"], quote := "license is required to export or reexport encryption" },
-        { kind := .duty, who := "applicant", what := "submit application for authorization under license or ELA", cond := ["not eligible for license exception"], refs := [⟨UsLaw.Cfr.T15.«s740.17», "", none⟩], quote := "must submit an application to obtain authorization" },
-        { kind := .procedure, who := "BIS", what := "review applications on a case-by-case basis", quote := "reviewed on a case-by-case basis by BIS" },
-        { kind := .power, who := "BIS", what := "authorize ELAs for encryption commodities and software", exc := ["destination in Country Group E:1 or E:2"], quote := "Encryption Licensing Arrangements (ELAs) may be authorized" },
-        { kind := .effect, who := "ELA", what := "valid for four years and may require pre-shipment notification", quote := "ELAs are valid for four years" },
-        { kind := .duty, who := "applicant", what := "specify sales territory on license applications for ELAs", quote := "must specify the sales territory on their license" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.15», "b", some 1⟩, rules := [{ kind := .exemption, who := "publicly available encryption source code", what := "not subject to the EAR", cond := ["classified under ECCN 5D002"], refs := [⟨UsLaw.Cfr.T15.«s742.15», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s734.3», "b/3", some 17⟩], quote := "classified under ECCN 5D002 is not subject" },
-        { kind := .duty, who := "person", what := "notify BIS and ENC Encryption Request Coordinator", cond := ["provides or performs non-standard cryptography"], quote := "you must notify BIS and the ENC" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s742_17 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.17», "a", some 0⟩, rules := [{ kind := .duty, who := "BIS", what := "maintain licensing system for firearms exports to OAS member countries", quote := "BIS maintains a licensing system for the export" },
-        { kind := .duty, who := "exporter", what := "obtain license for export to designated country", cond := ["FC Column 1 indicated for destination"], quote := "license is required for export to that destination" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.17», "b", some 1⟩, rules := [{ kind := .procedure, who := "BIS", what := "approve applications supported by FC Import Certificate", exc := ["items linked to drug trafficking, terrorism, crime"], quote := "will generally be approved, except there is" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.17», "c", some 2⟩, rules := [{ kind := .prohibition, who := "applicant", what := "assert contract sanctity provisions for license applications", refs := [⟨UsLaw.Cfr.T15.«s742.17», "", none⟩], quote := "Contract sanctity provisions are not available for" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.17», "d", some 3⟩, rules := [{ kind := .purpose, who := "OAS member countries", what := "combat illicit manufacturing and trafficking in firearms", quote := "designed by OAS member countries to combat" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.17», "e", some 4⟩, rules := [{ kind := .definition, who := "OAS member countries", what := "listed member countries under this section", quote := "OAS member countries include: Antigua and Barbuda" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.17», "f", some 5⟩, rules := [{ kind := .definition, who := "Items requiring a license under this section", what := "specified firearms and components under ECCNs", quote := "Items requiring a license under this section are" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.17», "g", some 6⟩, rules := [{ kind := .effect, who := "license", what := "generally valid for a period of four years", quote := "licenses generally will be valid for a period" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s742_18 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.18», "", none⟩, rules := [{ kind := .purpose, who := "United States", what := "subject toxic chemicals and precursors to trade restrictions", quote := "United States is subjecting certain toxic chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.18», "a", some 0⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain CW license for Schedule 1 chemicals", refs := [⟨UsLaw.Cfr.T15.«s745.1», "", none⟩], quote := "license is required for CW reasons to export" },
-        { kind := .exemption, who := "exporter or reexporter", what := "no CW license or End-Use Certificate required", scope := "States Parties to CWC", quote := "Neither a license nor an End-Use Certificate" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.18», "ii", some 1⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain CW license for Schedule 2 chemicals", scope := "States not Party to CWC", quote := "license is required for CW reasons to export or reexport Schedule 2" },
-        { kind := .duty, who := "exporter", what := "obtain CW license for Schedule 3 chemicals", exc := ["exporter obtains and submits End-Use Certificate"], scope := "States not Party to CWC", refs := [⟨UsLaw.Cfr.T15.«s745.2», "", none⟩], quote := "license is required for CW reasons to export Schedule 3" },
-        { kind := .exemption, who := "reexporter", what := "no CW license or End-Use Certificate required", scope := "from States Parties to non-Parties", quote := "Neither a license nor an End-Use Certificate is required for CW reasons to reexport Schedule 3" },
-        { kind := .duty, who := "reexporter", what := "obtain CW license for Schedule 3 chemicals", scope := "between States not Party to CWC", quote := "license is required for CW reasons to reexport Schedule 3" },
-        { kind := .duty, who := "exporter or reexporter", what := "obtain CW license for ECCN 1E355 technology", exc := ["destination is Israel or Taiwan"], scope := "States not Party to CWC", quote := "license is required for CW reasons to export or reexport technology" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.18», "ii/i", some 2⟩, rules := [{ kind := .procedure, who := "BIS", what := "deny export applications for Schedule 1 chemicals", exc := ["ii/i/A", "ii/i/B", "ii/i/C", "ii/i/D"], quote := "generally will be denied, unless all of the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.18», "ii/i/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.18», "ii/i/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.18», "ii/i/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.18», "ii/i/D", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.18», "ii/ii", some 7⟩, rules := [{ kind := .procedure, who := "BIS", what := "deny applications to export Schedule 1 chemicals", scope := "States not Party to CWC", quote := "generally will be denied, consistent with U.S. obligations under the CWC to prohibit exports of these chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.18», "ii/iii", some 8⟩, rules := [{ kind := .procedure, who := "BIS", what := "deny applications to reexport Schedule 1 chemicals", quote := "generally will be denied to all destinations" },
-        { kind := .procedure, who := "BIS", what := "deny applications for Schedule 2 chemicals", scope := "States not Party to CWC", quote := "generally will be denied, consistent with U.S. obligations under the CWC to prohibit exports of these chemicals to States" },
-        { kind := .procedure, who := "BIS", what := "deny applications to export Schedule 3 chemicals", scope := "States not Party to CWC", quote := "generally will be denied. (ii) Reexports" },
-        { kind := .procedure, who := "BIS", what := "deny applications to reexport Schedule 3 chemicals", scope := "from State not Party to CWC", quote := "generally will be denied. (4) Technology controlled" },
-        { kind := .procedure, who := "BIS", what := "review technology exports and reexports case-by-case", quote := "will be reviewed on a case-by-case basis" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.18», "ii/c", some 9⟩, rules := [{ kind := .prohibition, who := "applicant", what := "assert contract sanctity provisions for license applications", refs := [⟨UsLaw.Cfr.T15.«s742.18», "", none⟩], quote := "Contract sanctity provisions are not available" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s742_19 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "a/1", some 1⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain license for export or reexport to North Korea", cond := ["item is on CCL controlled for anti-terrorism"], quote := "require a license for export or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "a/2", some 2⟩, rules := [{ kind := .other, who := "Secretary of State", what := "designate North Korea as repeated supporter of international terrorism", quote := "designated North Korea as a country" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "a/3", some 3⟩, rules := [{ kind := .duty, who := "BIS", what := "maintain two types of anti-terrorism controls on items", refs := [⟨UsLaw.Cfr.T15.«p742/app-Supplement-No-2-to-Part-742», "", none⟩], quote := "maintains two types of anti-terrorism controls" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "item", what := "controlled under section 6(j) of EAA", cond := ["described in paragraphs (c)(1)-(5)", "destined to military, police, intelligence or sensitive end-users"], refs := [⟨UsLaw.Cfr.T15.«p742/app-Supplement-No-2-to-Part-742», "", none⟩], quote := "controlled under section 6(j) of the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "item", what := "controlled to North Korea under section 6(a) of EAA", cond := ["described in (c)(1)-(5) non-sensitive, or (c)(6)-(45)"], refs := [⟨UsLaw.Cfr.T15.«p742/app-Supplement-No-2-to-Part-742», "", none⟩], quote := "controlled to North Korea under section 6(a)" },
-        { kind := .duty, who := "BIS", what := "review section 6(a) license applications for section 6(j) applicability", quote := "reviewed to determine the applicability of" },
-        { kind := .duty, who := "Secretaries of State and Commerce", what := "notify Congress 30 days prior to license issuance", cond := ["export makes significant military contribution or terrorism support"], when := "30 days prior to license issuance", quote := "notify the Congress 30 days prior" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/i", some 8⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["item controlled for chemical and biological weapons proliferation"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/ii", some 9⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["item controlled for missile proliferation reasons"], quote := "Items controlled for missile proliferation reasons" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/iii", some 10⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["item controlled for nuclear weapons proliferation reasons"], quote := "Items controlled for nuclear weapons proliferation" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/iv", some 11⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["item controlled for national security reasons"], quote := "Items controlled for national security reasons" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/v", some 12⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["military-related item controlled for national security reasons"], quote := "Military-related items controlled for national" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/vi", some 13⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["aircraft, helicopters, engines, or related spare parts"], exc := ["parts and components for safety-of-flight"], refs := [⟨UsLaw.Cfr.T15.«s742.19», "b/2", some 30⟩], quote := "All aircraft (powered and unpowered), helicopters" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/vii", some 14⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["cryptographic, cryptoanalytic, or crypto-logic item"], quote := "Cryptographic, cryptoanalytic, and crypto-logic items" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/viii", some 15⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["submersible system controlled under ECCN 8A992"], quote := "Submersible systems controlled under ECCN 8A992" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/ix", some 16⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["scuba gear and related equipment under ECCN 8A992"], quote := "Scuba gear and related equipment controlled" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/x", some 17⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["pressurized aircraft breathing equipment under ECCN 9A991"], quote := "Pressurized aircraft breathing equipment controlled" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/xi", some 18⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["explosives detection equipment controlled under ECCN 2A983"], quote := "Explosives detection equipment controlled under" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/xii", some 19⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["software under ECCN 2D983 for 2A983 equipment"], quote := "Software” (ECCN 2D983) specially designed" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/xiii", some 20⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["technology under ECCN 2E983 for 2A983 equipment"], quote := "Technology” (ECCN 2E983) specially designed" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/xiv", some 21⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["commercial charges and devices under ECCN 1C992"], quote := "Commercial charges and devices controlled under" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/xv", some 22⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["computer numerically controlled machine tools under ECCN 2B991"], quote := "Computer numerically controlled machine tools" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/xvi", some 23⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["aircraft skin and spar milling machines under 2B991"], quote := "Aircraft skin and spar milling machines" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/xvii", some 24⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["semiconductor manufacturing equipment under ECCN 3B991"], quote := "Semiconductor manufacturing equipment controlled under" },
-        { kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["digital computers exceeding 0.0004 WT"], quote := "Digital computers with an Adjusted Peak" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/xix", some 25⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["microprocessors with processing speed 0.5 GFLOPS or above"], quote := "Microprocessors with a processing speed" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/xx", some 26⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["ammonium nitrate controlled under ECCN 1C997"], quote := "Ammonium nitrate, including certain fertilizers" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/xxi", some 27⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["CWC Schedule 2 and 3 technology under 1E355"], quote := "Technology for the production of Chemical" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/xxii", some 28⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["concealed object detection equipment under ECCN 2A984"], quote := "Concealed object detection equipment controlled" },
-        { kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["software under ECCN 2D984 required for 2A984 equipment"], quote := "Software” (ECCN 2D984) “required” for" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/1/xxiv", some 29⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["technology under ECCN 2E984 for 2A984 or 2D984"], quote := "Technology” (ECCN 2E984) “required” for" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/2", some 30⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["other item described in (a)", "destined to military end-user or use"], refs := [⟨UsLaw.Cfr.T15.«s742.19», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s742.19», "b/1", some 7⟩], quote := "generally be denied if the export" },
-        { kind := .effect, who := "license application", what := "considered on case-by-case basis", cond := ["other item in (a)", "destined to non-military end-users or uses"], refs := [⟨UsLaw.Cfr.T15.«s742.19», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s742.19», "b/1", some 7⟩], quote := "considered on a case-by-case basis" },
-        { kind := .effect, who := "license application", what := "generally approved", cond := ["humanitarian items, UN support, agricultural commodities, or medical devices"], quote := "will generally be approved" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/3", some 31⟩, rules := [{ kind := .effect, who := "license application", what := "generally denied for export and reexport to North Korea", cond := ["items in specified supplement 2 paragraphs", "destined to nuclear end-users or uses"], refs := [⟨UsLaw.Cfr.T15.«p742/app-Supplement-No-2-to-Part-742», "", none⟩], quote := "generally be denied if the export" },
-        { kind := .effect, who := "license application", what := "considered on case-by-case basis", cond := ["items in specified supplement 2 paragraphs", "destined to non-nuclear end-users or uses"], exc := ["items described in (c)(24)(iv)(A) of supplement 2"], refs := [⟨UsLaw.Cfr.T15.«p742/app-Supplement-No-2-to-Part-742», "", none⟩], quote := "non-nuclear end-uses, excluding items described" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.19», "b/4", some 32⟩, rules := [{ kind := .duty, who := "BIS", what := "review section 6(a) license applications for section 6(j) applicability", quote := "reviewed to determine the applicability of" },
-        { kind := .duty, who := "Secretaries of State and Commerce", what := "notify Congress 30 days prior to license issuance", cond := ["export makes significant military contribution or terrorism support"], when := "30 days prior to license issuance", quote := "notify the Congress 30 days prior" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s742_2 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain license for specified toxins, genetic elements, and technology", cond := ["CB Column 1 indicated in ECCN"], scope := "all destinations", refs := [⟨UsLaw.Cfr.T15.«s742.2», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T15.«s742.2», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T15.«s742.2», "a/1/iii", some 4⟩], quote := "a license is required to all destinations" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2", some 5⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain license for listed chemicals, pathogens, equipment, software, technology", cond := ["CB Column 2 indicated in ECCN"], exc := ["destined to Country Group A:3"], refs := [⟨UsLaw.Cfr.T15.«s742.2», "a/2/i", some 6⟩, ⟨UsLaw.Cfr.T15.«s742.2», "a/2/ii", some 12⟩, ⟨UsLaw.Cfr.T15.«s742.2», "a/2/iii", some 13⟩, ⟨UsLaw.Cfr.T15.«s742.2», "a/2/iv", some 14⟩, ⟨UsLaw.Cfr.T15.«s742.2», "a/2/v", some 15⟩, ⟨UsLaw.Cfr.T15.«s742.2», "a/2/vi", some 21⟩, ⟨UsLaw.Cfr.T15.«s742.2», "a/2/vii", some 24⟩, ⟨UsLaw.Cfr.T15.«s742.2», "a/2/viii", some 25⟩, ⟨UsLaw.Cfr.T15.«s742.2», "a/2/ix", some 26⟩, ⟨UsLaw.Cfr.T15.«s742.2», "a/2/x", some 29⟩, ⟨UsLaw.Cfr.T15.«s742.2», "a/2/xi", some 30⟩, ⟨UsLaw.Cfr.T15.«s742.2», "a/2/xii", some 33⟩], quote := "a license is required to all destinations" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/i/A", some 7⟩, rules := [{ kind := .effect, who := "ECCN 1C350 license requirement", what := "includes chemical mixtures in ECCN 1C350.b, .c, or .d", exc := ["specified in License Requirements Note 2"], quote := "requirement includes chemical mixtures identified in" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/i/B", some 8⟩, rules := [{ kind := .effect, who := "ECCN 1C350 licensing requirement", what := "excludes chemical compounds created with ECCN 1C350 chemicals", exc := ["compounds are also identified in ECCN 1C350"], quote := "licensing requirement does not include chemical" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/i/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/i/C/1", some 10⟩, rules := [{ kind := .exemption, who := "qualifying CWC test kit containing 300g or less chemical", what := "exempt from ECCN 1C350 licensing requirement", cond := ["destined for CWC States Parties"], amt := "<= 300 g", quote := "licensing requirement does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/i/C/2", some 11⟩, rules := [{ kind := .exemption, who := "qualifying non-CWC test kit containing 300g or less chemical", what := "exempt from ECCN 1C350 licensing requirement", amt := "<= 300 g", quote := "licensing requirement does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/iv", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/v", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/v/A", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/v/B", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/v/C", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/v/D", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/v/E", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/vi", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/vi/A", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/vi/B", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/vii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/viii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/ix", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/ix/A", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/ix/B", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/x", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/xi", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/xi/A", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/xi/B", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/2/xii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/3", some 34⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain license for medical products in ECCN 1C991.c", cond := ["CB Column 3 indicated in ECCN"], scope := "Country Group D:3", quote := "a license is required to Country Group" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "a/4", some 35⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain license for 1C395.a mixtures and 1C395.b test kits", scope := "States not Party to CWC", quote := "A license is required, to States not" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/1", some 37⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider license applications case-by-case and deny if material contribution", quote := "will be considered on a case-by-case" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/2", some 38⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider enumerated factors to determine action on applications", refs := [⟨UsLaw.Cfr.T15.«s742.2», "b/2/i", some 39⟩, ⟨UsLaw.Cfr.T15.«s742.2», "b/2/ii", some 40⟩, ⟨UsLaw.Cfr.T15.«s742.2», "b/2/iii", some 41⟩, ⟨UsLaw.Cfr.T15.«s742.2», "b/2/iv", some 42⟩, ⟨UsLaw.Cfr.T15.«s742.2», "b/2/v", some 43⟩, ⟨UsLaw.Cfr.T15.«s742.2», "b/2/vi", some 44⟩, ⟨UsLaw.Cfr.T15.«s742.2», "b/2/vii", some 48⟩, ⟨UsLaw.Cfr.T15.«s742.2», "b/2/viii", some 49⟩, ⟨UsLaw.Cfr.T15.«s742.2», "b/2/ix", some 50⟩, ⟨UsLaw.Cfr.T15.«s742.2», "b/2/x", some 51⟩], quote := "following factors are among those that will" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/2/i", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/2/ii", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/2/iii", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/2/iv", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/2/v", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/2/vi", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/2/vi/A", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/2/vi/B", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/2/vi/C", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/2/vii", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/2/viii", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/2/ix", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/2/x", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/3", some 52⟩, rules := [{ kind := .duty, who := "BIS", what := "review license applications for non-paragraph (a) items meeting conditions", cond := ["requires license not for short supply", "destined for CBW use or facility"], refs := [⟨UsLaw.Cfr.T15.«s742.2», "b/1", some 37⟩], quote := "BIS will review license applications in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/3/i", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/3/ii", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "b/4", some 55⟩, rules := [{ kind := .duty, who := "BIS", what := "apply specific licensing policies for China, Russia, and Belarus", refs := [⟨UsLaw.Cfr.T15.«s746.8», "", none⟩], quote := "reviewed under a policy of denial" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "c", some 56⟩, rules := [{ kind := .procedure, who := "license applicant", what := "submit documentation sufficient to establish preexisting contract", when := "wishing preexisting contract be considered", quote := "must submit documentation sufficient to establish" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "d", some 57⟩, rules := [{ kind := .other, who := "BIS", what := "maintain controls consistent with Australia Group common control lists", quote := "Controls on items listed in paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.2», "e", some 58⟩, rules := [{ kind := .other, who := "license applicant", what := "consult supplement no. 2 to part 748 paragraph (a)", quote := "Unique application and submission requirements for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58] }
-
-noncomputable def c_s742_3 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "a", some 0⟩, rules := [{ kind := .definition, who := "The Nuclear Referral List", what := "items subject to EAR that could have nuclear significance", quote := "These items are referred to as “The" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain license for items with NP Column 1 indicated", exc := ["destination listed in Country Group A:4"], scope := "all destinations", quote := "a license is required to all destinations" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain license for items with NP Column 2 indicated", scope := "Country Group D:2, China, or Macau", quote := "a license is required when the item" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "a/3", some 3⟩, rules := [{ kind := .other, who := "BIS", what := "reference additional nuclear license requirements in sections 744.2 and 744.5", refs := [⟨UsLaw.Cfr.T15.«s744.2», "", none⟩, ⟨UsLaw.Cfr.T15.«s744.5», "", none⟩], quote := "Other nuclear-related license requirements are described" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider enumerated factors on individual applications", refs := [⟨UsLaw.Cfr.T15.«s742.3», "b/1/i", some 6⟩, ⟨UsLaw.Cfr.T15.«s742.3», "b/1/ii", some 7⟩, ⟨UsLaw.Cfr.T15.«s742.3», "b/1/iii", some 8⟩, ⟨UsLaw.Cfr.T15.«s742.3», "b/1/iv", some 9⟩, ⟨UsLaw.Cfr.T15.«s742.3», "b/1/v", some 10⟩, ⟨UsLaw.Cfr.T15.«s742.3», "b/1/vi", some 11⟩, ⟨UsLaw.Cfr.T15.«s742.3», "b/1/vii", some 12⟩, ⟨UsLaw.Cfr.T15.«s742.3», "b/1/viii", some 13⟩, ⟨UsLaw.Cfr.T15.«s742.3», "b/1/ix", some 20⟩], quote := "following factors are among those used to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1/iv", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1/v", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1/vi", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1/vii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1/viii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1/viii/A", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1/viii/B", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1/viii/C", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1/viii/D", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1/viii/E", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1/viii/F", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/1/ix", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/2", some 21⟩, rules := [{ kind := .duty, who := "BIS", what := "review license applications for non-Referral items meeting criteria", cond := ["required not for short supply", "intended for nuclear end-use/user"], refs := [⟨UsLaw.Cfr.T15.«s742.3», "b/1", some 5⟩], quote := "BIS will review license applications in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/2/i", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/2/ii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/3", some 24⟩, rules := [{ kind := .effect, who := "BIS licensing policy", what := "extended review or denial for PRC direct nuclear contributions", scope := "People's Republic of China", quote := "general licensing policy for applications for those" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "b/4", some 25⟩, rules := [{ kind := .duty, who := "BIS", what := "apply specific review policies for China, Russia, and Belarus", quote := "reviewed under a policy of denial" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "c", some 26⟩, rules := [{ kind := .effect, who := "license applicant", what := "contract sanctity provisions are unavailable", quote := "Contract sanctity provisions are not available" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.3», "d", some 27⟩, rules := [{ kind := .other, who := "BIS", what := "note relation of controls to Nuclear Suppliers Group guidelines", quote := "Nuclear Suppliers Guidelines, have agreed to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s742_4 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "a", some 0⟩, rules := [{ kind := .purpose, who := "United States", what := "restrict export and reexport of items detrimental to national security", quote := "policy of the United States to restrict" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "exporter", what := "obtain license for NS:1 items to destinations except Australia, Canada, UK", exc := ["destination is Australia, Canada, or United Kingdom"], quote := "A license is required for exports and" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "exporter", what := "obtain license for NS:2 items to destinations outside Country Group A:1", exc := ["destination in Country Group A:1", "camera has <= 111,000 elements and <= 60 Hz"], quote := "A license is required to all destinations" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "a/3", some 3⟩, rules := [{ kind := .duty, who := "exporter", what := "obtain license for specified 6A003.b.4.b cameras and authorized cameras", exc := ["destination specified in Country Group A:1"], refs := [⟨UsLaw.Cfr.T15.«s742.6», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T15.«s742.6», "a/2/v", some 7⟩], quote := "A license is required to all destinations" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "a/4", some 4⟩, rules := [{ kind := .duty, who := "exporter", what := "obtain license for specified semiconductor equipment, software, technology to Macau or D:5", scope := "Macau or Country Group D:5", quote := "A license is required for exports, reexports," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/A", some 6⟩, rules := [{ kind := .exemption, who := "exporter", what := "paragraph a/4 license requirements do not apply to deemed exports or reexports", refs := [⟨UsLaw.Cfr.T15.«s742.4», "a/4", some 4⟩], quote := "Deemed exports or deemed reexports." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/B", some 7⟩, rules := [{ kind := .exemption, who := "foreign entity", what := "paragraph a/4 license requirements do not apply to certain foreign reexports", cond := ["item subject to EAR under § 734.4(a)(8) or § 734.9(k)", "entity located in supp. 4 country", "entity not headquartered in Macau or D:5"], refs := [⟨UsLaw.Cfr.T15.«s742.4», "a/4", some 4⟩, ⟨UsLaw.Cfr.T15.«s734.4», "a/8", some 10⟩, ⟨UsLaw.Cfr.T15.«s734.9», "k", some 104⟩], quote := "An item subject to the EAR pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/C", some 8⟩, rules := [{ kind := .exemption, who := "foreign entity", what := "paragraph a/4 license requirements do not apply if equivalent foreign controls exist", cond := ["item subject to EAR under § 734.4(a)(8) or § 734.9(k)", "entity in country with equivalent controls", "entity not headquartered in Macau or D:5"], refs := [⟨UsLaw.Cfr.T15.«s742.4», "a/4", some 4⟩, ⟨UsLaw.Cfr.T15.«s734.4», "a/8", some 10⟩, ⟨UsLaw.Cfr.T15.«s734.9», "k", some 104⟩, ⟨UsLaw.Cfr.T15.«s748.3», "c", some 5⟩], quote := "An item subject to the EAR pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/C/1/i", some 10⟩, rules := [{ kind := .power, who := "BIS", what := "approve non-D:1 applications unless diversion risk; approve D:1 applications for civilian use", exc := ["risk of diversion to Country Group D:1"], quote := "policy for national security-controlled items exported" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/C/1/ii", some 11⟩, rules := [{ kind := .power, who := "BIS", what := "review 9x515 and 600 series items under ITAR 126.1; deny 9x515 to PRC or E:1", refs := [⟨UsLaw.Cfr.T22.«s126.1», "", none⟩], quote := "reviewed consistent with United States arms embargo" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/C/2", some 12⟩, rules := [{ kind := .power, who := "BIS", what := "review paragraph a/4 applications under § 744.23(d) or case-by-case basis", refs := [⟨UsLaw.Cfr.T15.«s742.4», "a/4", some 4⟩], quote := "License applications for items specified in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/C/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/C/4", some 14⟩, rules := [{ kind := .effect, who := "application", what := "CCL Advisory Notes items are more likely to be approved", quote := "Advisory Notes on the Commerce Control List" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/C/5", some 15⟩, rules := [{ kind := .effect, who := "application", what := "Kazakhstan and Mongolia receive enhanced favorable consideration licensing treatment", quote := "Kazakhstan and Mongolia are accorded enhanced favorable" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/C/6", some 16⟩, rules := [{ kind := .power, who := "BIS", what := "approve Laos applications for authorized civilian use without diversion risk", quote := "general policy for Laos is to approve" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/C/7/i", some 18⟩, rules := [{ kind := .power, who := "BIS", what := "approve civil end uses; presume denial for weapons systems contributions", scope := "Burma, Cambodia, China, Nicaragua, Venezuela", quote := "presumption of denial for license applications" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/C/7/ii", some 19⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider listed factors when reviewing applications for Burma, Cambodia, PRC, Nicaragua, Venezuela", refs := [⟨UsLaw.Cfr.T15.«s742.4», "ii/C/7/i", some 18⟩, ⟨UsLaw.Cfr.T15.«s744.21», "g", some 18⟩], quote := "factors are among those that will be" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/D", some 20⟩, rules := [{ kind := .procedure, who := "BIS", what := "assess reliability of parties to the transaction", refs := [⟨UsLaw.Cfr.T15.«s742.4», "ii/C/7/ii", some 19⟩], quote := "reliability of the parties to the transaction," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/D/1", some 21⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider prior license application denials", refs := [⟨UsLaw.Cfr.T15.«s742.4», "ii/D", some 20⟩], quote := "application has previously been denied;" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/D/2", some 22⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider past unlawful procurement or diversion activities", refs := [⟨UsLaw.Cfr.T15.«s742.4», "ii/D", some 20⟩], quote := "engaged in unlawful procurement or diversion" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/D/3", some 23⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider capability to securely handle and store items", refs := [⟨UsLaw.Cfr.T15.«s742.4», "ii/D", some 20⟩], quote := "capable of securely handling and storing" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/D/4", some 24⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider whether end-use checks have been or may be conducted", refs := [⟨UsLaw.Cfr.T15.«s742.4», "ii/D", some 20⟩], quote := "End-use checks have been and may" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/E", some 25⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider involvement of party in military activities", refs := [⟨UsLaw.Cfr.T15.«s742.4», "ii/C/7/ii", some 19⟩], quote := "involvement of any party to the transaction" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/F", some 26⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider government diversion strategies from civil to military end use", refs := [⟨UsLaw.Cfr.T15.«s742.4», "ii/C/7/ii", some 19⟩], quote := "Government strategies and policies that support" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.4», "ii/G", some 27⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider scope and effectiveness of importing country's export controls", refs := [⟨UsLaw.Cfr.T15.«s742.4», "ii/C/7/ii", some 19⟩, ⟨UsLaw.Usc.T50.«s4815», "d/3", some 8⟩], quote := "scope and effectiveness of the export control" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s742_5 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "exporter", what := "obtain license for MT Column 1 items to destinations except Australia, Canada, UK", exc := ["destination is Australia, Canada, or United Kingdom"], quote := "A license is required to export and" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "a/2", some 2⟩, rules := [{ kind := .definition, who := "missiles", what := "rocket and unmanned aerial vehicle systems meeting 500 kg payload and 300 km range", refs := [⟨UsLaw.Cfr.T15.«s746.3», "", none⟩], quote := "term “missiles” is defined as rocket" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "b/1", some 4⟩, rules := [{ kind := .power, who := "BIS", what := "review MT Column 1 applications case-by-case; deny if material contribution to proliferation", quote := "considered on a case-by-case basis to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider factors in reviewing individual MT applications", refs := [⟨UsLaw.Cfr.T15.«s742.5», "b/1", some 4⟩], quote := "factors are among those that will be" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "b/2/i", some 6⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider specific nature of end-use", refs := [⟨UsLaw.Cfr.T15.«s742.5», "b/2", some 5⟩], quote := "specific nature of the end-use;" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "b/2/ii", some 7⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider significance of contribution to missile proliferation", refs := [⟨UsLaw.Cfr.T15.«s742.5», "b/2", some 5⟩], quote := "contribution to the design, development, production," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "b/2/iii", some 8⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider capabilities and objectives of recipient missile programs", refs := [⟨UsLaw.Cfr.T15.«s742.5», "b/2", some 5⟩], quote := "capabilities and objectives of the missile" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "b/2/iv", some 9⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider nonproliferation credentials of importing country", refs := [⟨UsLaw.Cfr.T15.«s742.5», "b/2", some 5⟩], quote := "nonproliferation credentials of the importing country;" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "b/2/v", some 10⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider assurances or guarantees against missile proliferation", refs := [⟨UsLaw.Cfr.T15.«s742.5», "b/2", some 5⟩], quote := "assurances or guarantees against design, development," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "b/2/vi", some 11⟩, rules := [{ kind := .procedure, who := "BIS", what := "consider existence of preexisting contract", refs := [⟨UsLaw.Cfr.T15.«s742.5», "b/2", some 5⟩], quote := "existence of a preexisting contract." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "b/3/i", some 13⟩, rules := [{ kind := .effect, who := "BIS license", what := "approval of MT item authorizes minimum software, technology, and defect-correcting software", exc := ["license contains condition excluding § 750.7(c)(1)(x)"], refs := [⟨UsLaw.Cfr.T15.«s750.7», "c/1/x", some 21⟩, ⟨UsLaw.Cfr.T15.«s742.5», "b/3/ii", some 14⟩], quote := "approval of any item controlled for MT" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "b/3/ii", some 14⟩, rules := [{ kind := .exemption, who := "applicant", what := "applicant need not provide support documentation for minimum software or technology", refs := [⟨UsLaw.Cfr.T15.«s750.7», "c/1/x", some 21⟩, ⟨UsLaw.Cfr.T15.«s742.5», "b/3/i", some 13⟩], quote := "not required to identify or provide any" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "b/4", some 15⟩, rules := [{ kind := .power, who := "BIS", what := "review applications for non-MT items that could aid missile proliferation", refs := [⟨UsLaw.Cfr.T15.«s742.5», "b/1", some 4⟩, ⟨UsLaw.Cfr.T15.«s742.5», "b/4/i", some 16⟩, ⟨UsLaw.Cfr.T15.«s742.5», "b/4/ii", some 17⟩], quote := "review license applications, in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "b/4/i", some 16⟩, rules := [{ kind := .effect, who := "item", what := "condition that item requires validated license for non-short-supply reasons", refs := [⟨UsLaw.Cfr.T15.«s742.5», "b/4", some 15⟩], quote := "Require a validated license for reasons" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "b/4/ii", some 17⟩, rules := [{ kind := .effect, who := "item", what := "condition that item could be destined for missile design, development, or production", refs := [⟨UsLaw.Cfr.T15.«s742.5», "b/4", some 15⟩], quote := "Could be destined for the design, development," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "b/5", some 18⟩, rules := [{ kind := .power, who := "BIS", what := "review PRC applications under § 742.4(b)(7); deny Russia and Belarus except civil space", refs := [⟨UsLaw.Cfr.T15.«s742.5», "b/1", some 4⟩, ⟨UsLaw.Cfr.T15.«s742.4», "ii/C/7/i", some 18⟩], quote := "reviewed under a policy of denial." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "c", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "c/1", some 20⟩, rules := [{ kind := .power, who := "BIS", what := "consider ECCN 1B117 batch mixer contracts prior to January 19, 1990 case-by-case", when := "contract entered into prior to January 19, 1990", refs := [⟨UsLaw.Cfr.T15.«s742.5», "c/3", some 22⟩], quote := "involving contracts that were entered into" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "c/2", some 21⟩, rules := [{ kind := .power, who := "BIS", what := "consider ECCN 1B115.b or .c contracts prior to March 7, 1991 case-by-case", when := "contract entered into prior to March 7, 1991", refs := [⟨UsLaw.Cfr.T15.«s742.5», "c/3", some 22⟩], quote := "involve a contract entered into prior" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "c/3", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "submit documentation sufficient to establish pre-existing contract", refs := [⟨UsLaw.Cfr.T15.«s742.5», "c/1", some 20⟩, ⟨UsLaw.Cfr.T15.«s742.5», "c/2", some 21⟩], quote := "must submit documentation sufficient to establish" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.5», "d", some 23⟩, rules := [{ kind := .other, who := "MTCR items", what := "items controlled under paragraph (a) are consistent with MTCR Annex", refs := [⟨UsLaw.Cfr.T15.«s742.5», "a/1", some 1⟩], quote := "Controls on items identified in paragraph (a)" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s742_6 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain license for items with RS Column 1 on CCL", exc := ["destination is Australia, Canada, or United Kingdom"], refs := [⟨UsLaw.Cfr.T15.«s742.6», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s742.6», "a/3", some 8⟩], quote := "license is required for exports and reexports" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain license for 6A003.b.4.b cameras with frame rate over 60 Hz", exc := ["destination is Australia, Canada, or United Kingdom"], quote := "require a license to all destinations" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain license for specified 6A003.b.4.b thermal imaging cameras", exc := ["destination is Australia, Canada, or United Kingdom"], refs := [⟨UsLaw.Cfr.T15.«s742.6», "a/2/iii", some 5⟩], quote := "require a license to all destinations other" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "a/2/iii", some 5⟩, rules := [{ kind := .power, who := "BIS", what := "issue licenses authorizing license-free exports or reexports to civil end-users", cond := ["destination in Country Group A:1"], refs := [⟨UsLaw.Cfr.T15.«s742.6», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T15.«s744.17», "d", some 3⟩], quote := "BIS may issue licenses for cameras subject" },
-        { kind := .exemption, who := "exporter or reexporter", what := "license requirements of paragraph (a)(2) do not apply to authorized exports", refs := [⟨UsLaw.Cfr.T15.«s742.6», "a/2", some 2⟩], quote := "license requirements of this paragraph (a)(2) shall" },
-        { kind := .definition, who := "civil end-user", what := "entity not armed service, police, intelligence, reconnaissance, or military supporter", refs := [⟨UsLaw.Cfr.T15.«s744.17», "d", some 3⟩], quote := "term “civil end-user” means any entity" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain license for specified cameras exported to embed in civil product", exc := ["destination is Australia, Canada, or United Kingdom"], refs := [⟨UsLaw.Cfr.T15.«s742.6», "a/2/v", some 7⟩], quote := "require a license to all destinations other than" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "a/2/v", some 7⟩, rules := [{ kind := .power, who := "BIS", what := "issue licenses authorizing exports to authorized embedding companies for A:1 distribution", refs := [⟨UsLaw.Cfr.T15.«s742.6», "a/2/iv", some 6⟩], quote := "BIS may also issue licenses for the" },
-        { kind := .exemption, who := "exporter or reexporter", what := "license requirements of paragraph (a)(2) do not apply to authorized transactions", refs := [⟨UsLaw.Cfr.T15.«s742.6», "a/2", some 2⟩], quote := "requirements of this paragraph (a)(2) shall not" },
-        { kind := .definition, who := "authorized companies", what := "previously licensed companies meeting production and low-diversion criteria without recent enforcement", quote := "term “authorized companies” means companies that have" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "a/3", some 8⟩, rules := [{ kind := .duty, who := "reexporter", what := "obtain license for reexport of ECCN 0A919 military commodities", exc := ["destination Australia, Canada, UK", "or deployment by US or A:1 unit"], quote := "license is required for reexports to all" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "a/4", some 9⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain license for RS Column 2 items", exc := ["destination in Country Group A:1 or India (except 6A003.b.4.b and 9A515.e)"], quote := "license is required to any destination except those" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "ii", some 10⟩, rules := [{ kind := .duty, who := "exporter or reexporter", what := "obtain license for specified consumer-ready civil 6A003.b.4.b thermal cameras", exc := ["destination in Country Group A:1"], quote := "license is required to any destination except a" },
-        { kind := .duty, who := "exporter or reexporter", what := "obtain license to export, reexport, or transfer specified items to Iraq", quote := "license is required for the export or reexport" },
-        { kind := .duty, who := "exporter, reexporter, or transferor", what := "obtain license for specified semiconductor equipment, software, technology to Macau or D:5", refs := [⟨UsLaw.Cfr.T15.«s742.6», "ii/i", some 11⟩, ⟨UsLaw.Cfr.T15.«s742.6», "ii/ii", some 12⟩, ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii", some 13⟩], quote := "license is required for exports, reexports, and" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "ii/i", some 11⟩, rules := [{ kind := .exemption, who := "exporter or reexporter", what := "license requirements in paragraph (a)(6)(i)(A) do not apply to deemed exports", quote := "Deemed exports or deemed reexports." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "ii/ii", some 12⟩, rules := [{ kind := .exemption, who := "entity", what := "license requirement does not apply to reexports from specified foreign countries", cond := ["entity is not headquartered and has no parent in D:5/Macau"], refs := [⟨UsLaw.Cfr.T15.«s734.4», "a/8", some 10⟩, ⟨UsLaw.Cfr.T15.«s734.9», "k", some 104⟩], quote := "item subject to the EAR pursuant to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii", some 13⟩, rules := [{ kind := .exemption, who := "entity", what := "license requirement does not apply to reexports from countries with equivalent controls", cond := ["entity is not headquartered and has no parent in D:5/Macau"], refs := [⟨UsLaw.Cfr.T15.«s734.4», "a/8", some 10⟩, ⟨UsLaw.Cfr.T15.«s734.9», "k", some 104⟩, ⟨UsLaw.Cfr.T15.«s748.3», "c", some 5⟩], quote := "item subject to the EAR pursuant to § 734.4(a)(8) or § 734.9(k) if the item is reexported" },
-        { kind := .definition, who := "equivalent", what := "item is on country's control list and country applies same review policy", quote := "'equivalent' means the item is listed on" },
-        { kind := .duty, who := "exporter, reexporter, or transferor", what := "obtain license for High Bandwidth Memory items to Macau or D:5", exc := ["deemed exports or deemed reexports"], quote := "license is required for items specified in" },
-        { kind := .duty, who := "exporter", what := "obtain license for export from abroad originating in Macau or D:5", exc := ["destination specified in Country Group A:5 or A:6"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "h/1/i/B/1", some 75⟩, ⟨UsLaw.Cfr.T15.«s734.9», "h/2/ii", some 84⟩], quote := "license is also required for the export" },
-        { kind := .duty, who := "exporter, reexporter, or transferor", what := "obtain license for advanced computing items to destinations in (a)(6)(iii)(A)(1)-(2)", refs := [⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/1", some 14⟩, ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2", some 15⟩], quote := "license is required for items specified in ECCNs 3A001.z" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/1", some 14⟩, rules := [{ kind := .other, who := "exporter, reexporter, or transferor", what := "apply (a)(6)(iii)(A) license requirement to Indonesia, Malaysia, Singapore, Brazil, and Thailand", quote := "Indonesia, Malaysia, Singapore, Brazil, and Thailand." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2", some 15⟩, rules := [{ kind := .other, who := "exporter, reexporter, or transferor", what := "apply (a)(6)(iii)(A) requirement to D:1, D:4, D:5, UAE with approved-entity exception", exc := ["ultimate consignee and end users are approved UAE entities"], quote := "destination in Country Groups D:1, D:4," },
-        { kind := .exemption, who := "exporter or reexporter", what := "license requirements in (a)(6)(i)-(iii) do not apply to deemed exports", quote := "license requirements in paragraphs (a)(6)(i) through (iii)" },
-        { kind := .duty, who := "exporter or reexporter", what := "obtain license to export or reexport .y items to China, Russia, Venezuela", exc := ["exports or reexports to Russia for use in/with/for ISS"], quote := "license is required to export or reexport" },
-        { kind := .other, who := "Commerce Department", what := "classify emerging items under 0Y521 ECCNs with Defense and State concurrence", quote := "classified under ECCNs 0A521, 0B521, 0C521," },
-        { kind := .effect, who := "item", what := "0Y521 classification expires and becomes EAR99 after one year without action", quote := "classification under an ECCN 0Y521 entry" },
-        { kind := .power, who := "BIS", what := "extend item's 0Y521 classification for two one-year periods upon multilateral proposal", quote := "BIS may extend an item's ECCN 0Y521" },
-        { kind := .power, who := "Under Secretary for Industry and Security", what := "extend 0Y521 classification beyond three years for national security or foreign policy", quote := "Further extension beyond three years may occur" },
-        { kind := .duty, who := "Commerce Department", what := "publish any 0Y521 extension in Federal Register", quote := "shall be published in the Federal Register." },
-        { kind := .duty, who := "exporter or reexporter", what := "obtain license for specified 9A515/9E515 spacecraft items to all destinations", exc := ["Australia, Canada, or United Kingdom"], quote := "license is required for all destinations, except" },
-        { kind := .duty, who := "exporter or reexporter", what := "obtain license to export or reexport items with RS referencing (a)(10)", quote := "license is required for regional stability reasons" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2/A", some 16⟩, rules := [{ kind := .exemption, who := "employer or contractor", what := "deemed export license requirement in (a)(10)(i) does not apply to grandfathered persons", exc := ["3E905 technology to D:1 or D:5 citizens or permanent residents"], when := "employed as of September 6, 2024", refs := [⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2", some 15⟩, ⟨UsLaw.Cfr.T15.«s734.20», "d", some 25⟩], quote := "do not apply to deemed exports or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2/B", some 17⟩, rules := [{ kind := .exemption, who := "employer or contractor", what := "limited deemed export exclusion applies for specified ECCNs", exc := ["foreign persons whose most recent citizenship or residency is D:1/D:5"], refs := [⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2", some 15⟩], quote := "limited deemed export or deemed reexport exclusion" },
-        { kind := .exemption, who := "employer or contractor", what := "full deemed export exclusion in (a)(6)(iv) conveys to (a)(10) for specified etch equipment", refs := [⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2", some 15⟩], quote := "full deemed export and reexport exclusion in" },
-        { kind := .duty, who := "exporter, reexporter, or transferor", what := "obtain license to export, reexport, or transfer specified ECCNs to Footnote 5 entities", exc := ["item is subject to EAR under § 734.4(a)(9) or § 734.9(e)(3)"], refs := [⟨UsLaw.Cfr.T15.«s734.4», "a/9", some 11⟩, ⟨UsLaw.Cfr.T15.«s734.9», "e/3", some 45⟩], quote := "license is required for the export, reexport," },
-        { kind := .duty, who := "exporter, reexporter, or transferor", what := "obtain license to export, reexport, or transfer specified items to Pakistan", quote := "license is required to export, reexport, or" },
-        { kind := .duty, who := "exporter or reexporter", what := "obtain license for ECCN 0A502.f commodities", exc := ["NATO states, Australia, Austria, India, Ireland, Japan, Liechtenstein, NZ, SK, Switzerland"], quote := "license is required for the export or reexport of commodities specified in ECCN 0A502.f" },
-        { kind := .procedure, who := "BIS", what := "review specified firearms and 600-series applications case-by-case", quote := "will be reviewed on a case-by-case basis to determine" },
-        { kind := .procedure, who := "BIS", what := "review other applications described in (a)(1), (2), (6), (8) case-by-case", refs := [⟨UsLaw.Cfr.T15.«s742.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s742.6», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s742.6», "ii", some 10⟩, ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2", some 15⟩], quote := "Other applications for exports and reexports described" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2/C", some 18⟩, rules := [{ kind := .procedure, who := "BIS", what := "review reexport applications in (a)(3) under ITAR commodity policies", refs := [⟨UsLaw.Cfr.T15.«s742.6», "a/3", some 8⟩], quote := "reviewed applying the policies for similar commodities" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2/D", some 19⟩, rules := [{ kind := .procedure, who := "BIS", what := "review applications destined to Country Group D:5 consistent with ITAR arms embargoes", refs := [⟨UsLaw.Cfr.T15.«s742.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2", some 15⟩, ⟨UsLaw.Cfr.T22.«s126.1», "", none⟩], quote := "reviewed consistent with United States arms embargo" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2/E", some 20⟩, rules := [{ kind := .procedure, who := "BIS", what := "generally deny export or reexport applications for F-14 aircraft parts", quote := "F-14 aircraft will generally be denied." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2/F", some 21⟩, rules := [{ kind := .procedure, who := "BIS", what := "apply policy of denial for specified firearms and 9x515 items to China or E:1", quote := "subject to a policy of denial, when" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2/G", some 22⟩, rules := [{ kind := .procedure, who := "BIS", what := "apply policy of denial when transaction involves criminal organizations or disruptive groups", quote := "subject to a policy of denial when there" },
-        { kind := .procedure, who := "BIS", what := "review focal plane array development/production technology to D:5 under presumption of denial", quote := "reviewed with a presumption of denial." },
-        { kind := .procedure, who := "BIS", what := "consider favorably RS Column 2 applications unless contributing significantly to destabilization", exc := ["described in (b)(2)(ii)"], refs := [⟨UsLaw.Cfr.T15.«s742.6», "a/4", some 9⟩], quote := "generally be considered favorably on a case-by-case" },
-        { kind := .procedure, who := "BIS", what := "review 2A984, 2D984, 2E984 applications under presumption of approval for specified countries", cond := ["exported to government end-user or contract designee"], quote := "reviewed under a presumption of approval when" },
-        { kind := .duty, who := "license applicant", what := "include statement from government end-user confirming contract designation", quote := "must include a statement from the government" },
-        { kind := .procedure, who := "BIS", what := "apply terrorist-designated country licensing policies found in parts 742 and 746", quote := "applicable licensing policies are found in parts" },
-        { kind := .procedure, who := "BIS", what := "apply licensing policies in § 746.3(b) for RS items to Iraq", refs := [⟨UsLaw.Cfr.T15.«s746.3», "b", some 8⟩], quote := "See § 746.3(b) of the EAR for" },
-        { kind := .duty, who := "license applicant", what := "provide approved technology control plans and DOD monitoring for non-NATO spacecraft launch", cond := ["country is not NATO or major non-NATO ally"], refs := [⟨UsLaw.Cfr.T22.«s120.31», "", none⟩, ⟨UsLaw.Cfr.T22.«s120.32», "", none⟩], quote := "will require a technology transfer control plan" },
-        { kind := .power, who := "BIS", what := "require control plans or DOD monitoring for NATO or major non-NATO spacecraft launch", cond := ["country is NATO or major non-NATO ally"], refs := [⟨UsLaw.Cfr.T22.«s120.31», "", none⟩, ⟨UsLaw.Cfr.T22.«s120.32», "", none⟩], quote := "may require a technology transfer control plan" },
-        { kind := .power, who := "US Government", what := "require government-to-government agreement for remote sensing spacecraft items", quote := "may require a government-to-government agreement at" },
-        { kind := .procedure, who := "BIS", what := "apply general policy of approval for applications to India meeting non-WMD conditions", quote := "general policy of approval for license applications" },
-        { kind := .procedure, who := "BIS", what := "review (a)(7) applications to China or Venezuela case-by-case and apply denial for 9x515.y", refs := [⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2", some 15⟩, ⟨UsLaw.Cfr.T22.«s126.1», "", none⟩], quote := "Applications to export or reexport items described in paragraph (a)(7) of this section to China or Venezuela" },
-        { kind := .procedure, who := "BIS", what := "review (a)(7) applications to Russia or Belarus pursuant to § 746.8(b) and ITAR § 126.1", refs := [⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2", some 15⟩, ⟨UsLaw.Cfr.T22.«s126.1», "", none⟩], quote := "reviewed pursuant to the licensing policy set" },
-        { kind := .procedure, who := "BIS", what := "review (a)(6)(i)(A) and (ii) applications consistent with § 744.23(d) or case-by-case", refs := [⟨UsLaw.Cfr.T15.«s742.6», "ii", some 10⟩, ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii", some 13⟩], quote := "reviewed consistent with license review policies in" },
-        { kind := .procedure, who := "BIS", what := "apply presumption of approval or denial for (a)(6)(i)(B) HBM applications", refs := [⟨UsLaw.Cfr.T15.«s742.6», "ii/iii", some 13⟩], quote := "presumption of approval review policy for license" },
-        { kind := .procedure, who := "BIS", what := "review (a)(6)(iii)(A)(1) applications case-by-case", refs := [⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/1", some 14⟩], quote := "reviewed on a case-by-case basis to" },
-        { kind := .procedure, who := "BIS", what := "apply specified review policies for Country Groups D:1, D:4, D:5, UAE", refs := [⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2", some 15⟩], quote := "case-by-case license review policy for license" },
-        { kind := .procedure, who := "BIS", what := "apply presumption of approval, denial, or case-by-case for (a)(10) items by destination", refs := [⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2", some 15⟩], quote := "reviewed with a presumption of approval." },
-        { kind := .procedure, who := "BIS", what := "review (a)(11) items as specified in Entity List license review policy column", refs := [⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2/B", some 17⟩], quote := "reviewed as specified in the license review" },
-        { kind := .procedure, who := "BIS", what := "review (a)(12) applications for Pakistan case-by-case and deny unacceptable diversion risks", refs := [⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2/B", some 17⟩], quote := "reviewed on a case-by-case basis to determine whether the proposed export" },
-        { kind := .procedure, who := "BIS", what := "review (a)(14) applications pursuant to paragraph (b)(1)(i) license review policy", refs := [⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2/B", some 17⟩, ⟨UsLaw.Cfr.T15.«s742.6», "ii/iii/2/B", some 17⟩], quote := "reviewed pursuant to the license review policy" },
-        { kind := .effect, who := "contract sanctity date", what := "March 21, 2003 sanctity date applies to ECCNs 2A983, 2D983, 2E983 non-E countries", when := "contract sanctity date: March 21, 2003", quote := "contract sanctity date applies only to items" },
-        { kind := .effect, who := "contract sanctity date", what := "March 19, 2010 sanctity date applies to ECCNs 2A984, 2D984, 2E984 non-E countries", when := "contract sanctity date: March 19, 2010", quote := "contract sanctity date applies only to items controlled under ECCNs 2A984" },
-        { kind := .other, who := "United States", what := "regional stability controls are maintained only by United States", quote := "controls are maintained only by the United" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s742_7 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.7», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.7», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport CC Column 1 items without a license", scope := "to CC Column 1 countries", quote := "A license is required to countries listed in CC Column 1" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.7», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport 24-inch shotguns without a license", scope := "to CC Column 2 countries", quote := "regardless of end user to countries listed in CC Column 2" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.7», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport 24-inch shotguns without a license", cond := ["for sale or resale to police or law enforcement"], scope := "to CC Column 3 countries", quote := "only if for sale or resale to police" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.7», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport ECCN 0A981 execution items without a license", scope := "to all destinations", quote := "require a license to all destinations including Australia, Canada" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.7», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport designated crime control items without a license", exc := ["destination is Canada"], scope := "to all destinations except Canada", quote := "require a license to all destinations except Canada" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.7», "a/6", some 6⟩, rules := [{ kind := .other, who := "exporter", what := "see EAR 742.11 for ECCN 0A983 license requirements", refs := [⟨UsLaw.Cfr.T15.«s742.11», "", none⟩], quote := "See § 742.11 of the EAR for further information" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.7», "b/1", some 8⟩, rules := [{ kind := .power, who := "BIS", what := "generally consider crime control license applications favorably", exc := ["civil disorder exists", "risk of human rights violations or abuses"], quote := "Applications for items controlled under this section will generally be considered favorably" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.7», "b/2", some 9⟩, rules := [{ kind := .duty, who := "BIS", what := "review non-crime-control human-rights-risk license applications under paragraph b 1", refs := [⟨UsLaw.Cfr.T15.«s742.7», "b/1", some 8⟩], quote := "BIS will review license applications in accordance with the licensing policy" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.7», "c", some 10⟩, rules := [{ kind := .effect, who := "contract sanctity", what := "applies only to ECCNs 0A982, 0A503, 0E982 non-CC Column 1 items", when := "contract before August 22, 2000", quote := "Contract sanctity applies only to items controlled under ECCNs" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.7», "d", some 11⟩, rules := [{ kind := .purpose, who := "United States", what := "consider international norms when maintaining crime control controls", quote := "the United States considers international norms regarding human rights" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s742_8 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.8», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport AT items to Iran without a license", scope := "to Iran", refs := [⟨UsLaw.Cfr.T15.«s746.7», "", none⟩, ⟨UsLaw.Cfr.T15.«s742.8», "a/5", some 7⟩], quote := "A license is required for anti-terrorism purposes to export or reexport" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.8», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.8», "a/3", some 3⟩, rules := [{ kind := .other, who := "Secretary of State", what := "has designated Iran as repeatedly supporting international terrorism", quote := "Secretary of State has designated Iran as a country whose Government" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.8», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.8», "a/4/i", some 5⟩, rules := [{ kind := .prohibition, who := "BIS", what := "issue section 6 j license to Iran before 30-day congressional notification", quote := "BIS may not issue a license for a transaction subject to section 6(j)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.8», "a/4/ii", some 6⟩, rules := [{ kind := .effect, who := "section 6 a anti-terrorism controls", what := "apply to exports and reexports described in paragraph a 1", refs := [⟨UsLaw.Cfr.T15.«s742.8», "a/1", some 1⟩], quote := "Section 6(a) requirements apply to all exports and reexports" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.8», "a/5", some 7⟩, rules := [{ kind := .effect, who := "OFAC authorization", what := "constitutes authorization under EAR requiring no separate BIS license", quote := "authorization from OFAC constitutes authorization under the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.8», "b/1", some 9⟩, rules := [{ kind := .duty, who := "BIS", what := "deny licenses for national security or foreign policy items to Iran", exc := ["contract sanctity applies", "Presidential waiver"], quote := "requires BIS to deny licenses for items controlled to Iran" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.8», "b/2", some 10⟩, rules := [{ kind := .duty, who := "Secretaries of State and Commerce", what := "notify Congress 30 days prior to license issuance", cond := ["contribution to military potential", "enhance ability to support terrorism"], quote := "Secretaries of State and Commerce will notify the Congress 30 days prior" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.8», "c", some 11⟩, rules := [{ kind := .duty, who := "license applicant", what := "include evidence of pre-existing contract with license application", cond := ["seeking consideration under pre-existing requirements or policy"], quote := "must include evidence of the pre-existing contract with their license applications" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.8», "d", some 12⟩, rules := [{ kind := .purpose, who := "United States", what := "maintain anti-terrorism controls solely at this time", quote := "at this time these controls are maintained only by the United States" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s742_9 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s742.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport AT Column 1 items to Syria without a license", scope := "to Syria", quote := "a license is required for export and reexport to Syria" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "a/2", some 2⟩, rules := [{ kind := .other, who := "Secretary of State", what := "has designated Syria as repeatedly supporting international terrorism", quote := "Secretary of State has designated Syria as a country whose government" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "specified items destined to sensitive Syria end-users", what := "are controlled under section 6 j of the EAA", quote := "controlled under section 6(j) of the Export Administration Act" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "specified items destined to other Syria end-users", what := "are controlled to Syria under section 6 a of the EAA", quote := "controlled to Syria under section 6(a) of the EAA" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/1/i", some 8⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny export and reexport of CB-controlled items to Syria", scope := "to Syria", refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩], quote := "Items that are controlled for chemical and biological weapons proliferation" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/1/ii", some 9⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny military-related NS-controlled items to Syria", scope := "to Syria", refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩], quote := "Military-related items controlled for national security reasons to any destination" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/1/iii", some 10⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny MT-controlled items to Syria", scope := "to Syria", refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩], quote := "Items that are controlled for missile proliferation reasons to any destination" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/1/iv", some 11⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny aircraft, helicopters, engines, and parts to Syria", exc := ["civil aviation safety or commercial passenger safe operation parts"], scope := "to Syria", refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩], quote := "All aircraft (powered and unpowered), helicopters, engines, and related" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/1/v", some 12⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny cryptographic, cryptoanalytic, and cryptologic items to Syria", scope := "to Syria", refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩], quote := "Cryptographic, cryptoanalytic, and cryptologic items controlled to any destination" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/1/vi", some 13⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny ECCN 2A983 explosives detection equipment to Syria", scope := "to Syria", refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩], quote := "Explosives detection equipment controlled under ECCN 2A983" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/1/vii", some 14⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny ECCN 2D983 software to Syria", scope := "to Syria", refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩], quote := "“Software” (ECCN 2D983) specially designed or modified" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/1/viii", some 15⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny ECCN 2E983 technology to Syria", scope := "to Syria", refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩], quote := "“Technology” (ECCN 2E983) specially designed or modified" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/1/ix", some 16⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny commercial charges and devices to Syria", scope := "to Syria", refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩], quote := "Commercial charges and devices controlled under ECCN 1C992" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/1/x", some 17⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny ammonium nitrate items to Syria", scope := "to Syria", refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩], quote := "Ammonium nitrate, including certain fertilizers containing ammonium nitrate" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/1/xi", some 18⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny CWC Schedule 2 and 3 production technology to Syria", scope := "to Syria", refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩], quote := "Technology for the production of Chemical Weapons Convention" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/1/xii", some 19⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny concealed object detection equipment to Syria", scope := "to Syria", refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩], quote := "Concealed object detection equipment controlled under ECCN 2A984" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/1/xiii", some 20⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny ECCN 2D984 software to Syria", scope := "to Syria", refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩], quote := "“Software” (ECCN 2D984) “required” for the “development”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/1/xiv", some 21⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny ECCN 2E984 technology to Syria", scope := "to Syria", refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩], quote := "“Technology” (ECCN 2E984) “required” for the “development”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/2", some 22⟩, rules := [{ kind := .power, who := "BIS", what := "generally deny other paragraph a items for military end-user or use", refs := [⟨UsLaw.Cfr.T15.«s742.9», "a/1", some 1⟩], quote := "will generally be denied if the export or reexport is destined" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/3", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/3/i", some 24⟩, rules := [{ kind := .power, who := "BIS", what := "consider Syria application case-by-case", cond := ["reexport where Syria not intended destination at original US export", "export occurred prior to contract sanctity date"], refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩, ⟨UsLaw.Cfr.T15.«s742.9», "b/2", some 22⟩], quote := "The transaction involves the reexport to Syria of items" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/3/ii", some 25⟩, rules := [{ kind := .power, who := "BIS", what := "consider Syria application case-by-case", cond := ["US content of foreign commodities is 20 percent or less"], amt := "<= 20%", refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩, ⟨UsLaw.Cfr.T15.«s742.9», "b/2", some 22⟩], quote := "The U.S. content of foreign-produced commodities is 20% or less" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/3/iii", some 26⟩, rules := [{ kind := .power, who := "BIS", what := "consider Syria application case-by-case", cond := ["commodities are medical items"], refs := [⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩, ⟨UsLaw.Cfr.T15.«s742.9», "b/2", some 22⟩], quote := "The commodities are medical items" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "b/4", some 27⟩, rules := [{ kind := .duty, who := "Secretaries of State and Commerce", what := "notify Congress 30 days prior to license issuance", cond := ["contribution to military potential", "enhance ability to support terrorism"], quote := "Secretaries of State and Commerce will notify the Congress 30 days prior" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "c", some 28⟩, rules := [{ kind := .duty, who := "applicant", what := "submit documentation establishing contract existence for pre-existing contract consideration", quote := "must submit sufficient documentation to establish the existence of a contract" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "d", some 29⟩, rules := [{ kind := .purpose, who := "United States", what := "maintain anti-terrorism controls solely at this time", quote := "at this time these controls are maintained only by the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s742.9», "e", some 30⟩, rules := [{ kind := .effect, who := "EAR 746.9", what := "supersedes paragraphs a through d of section 742.9", refs := [⟨UsLaw.Cfr.T15.«s746.9», "", none⟩, ⟨UsLaw.Cfr.T15.«s742.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s742.9», "b/1", some 7⟩, ⟨UsLaw.Cfr.T15.«s742.9», "c", some 28⟩, ⟨UsLaw.Cfr.T15.«s742.9», "d", some 29⟩], quote := "Section 746.9 supersedes the provisions of paragraphs (a) through (d)" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
-
-noncomputable def c_s743_1 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s743.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "a", some 0⟩, rules := [{ kind := .duty, who := "exporter", what := "submit reports semiannually to BIS and keep records under part 762", refs := [⟨UsLaw.Cfr.T15.«s743.1», "f", some 14⟩], quote := "Such reports must be submitted to BIS" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "b", some 1⟩, rules := [{ kind := .duty, who := "exporter", what := "submit two copies of each report and maintain accurate supporting records", refs := [⟨UsLaw.Cfr.T15.«s743.1», "c", some 6⟩, ⟨UsLaw.Cfr.T15.«s762.2», "b", some 13⟩], quote := "You must submit two (2) copies" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "b/1", some 2⟩, rules := [{ kind := .other, who := "exporter", what := "reports apply to exports under GBS, CIV, TSR, LVS, APP, and GOV", quote := "Exports authorized under License Exceptions GBS," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "b/3", some 4⟩, rules := [{ kind := .other, who := "exporter", what := "reports apply to exports under Validated End-User authorization", refs := [⟨UsLaw.Cfr.T15.«s748.15», "", none⟩], quote := "Exports authorized under the Validated End-User" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "b/4", some 5⟩, rules := [{ kind := .other, who := "exporter", what := "reports apply to exports under License Exception STA", refs := [⟨UsLaw.Cfr.T15.«s740.20», "", none⟩], quote := "Exports authorized under License Exception STA" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "c", some 6⟩, rules := [{ kind := .duty, who := "exporter", what := "submit reports only for exports of items on Sensitive List", refs := [⟨UsLaw.Cfr.T15.«p774/app-Supplement-No-6-to-Part-774», "", none⟩], quote := "You must submit reports to BIS" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "d", some 7⟩, rules := [{ kind := .exemption, who := "exporter", what := "reporting under this section", cond := ["exports to Wassenaar member countries"], refs := [⟨UsLaw.Cfr.T15.«p743/app-Supplement-No-1-to-Part-743», "", none⟩], quote := "except for exports to Wassenaar member" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "e/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "e/1/i", some 10⟩, rules := [{ kind := .duty, who := "exporter", what := "include ECCN and paragraph reference on Commerce Control List in report", quote := "Export Control Classification Number and paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "e/1/ii", some 11⟩, rules := [{ kind := .duty, who := "exporter", what := "include number of units in shipment in report", quote := "Number of units in the shipment;" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "e/1/iii", some 12⟩, rules := [{ kind := .duty, who := "exporter", what := "include country of ultimate destination in report", quote := "Country of ultimate destination." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "e/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "f", some 14⟩, rules := [{ kind := .duty, who := "exporter", what := "submit reports semiannually labeled with company name and address", quote := "You must submit reports subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "f/1", some 15⟩, rules := [{ kind := .duty, who := "exporter", what := "submit first report to BIS", when := "by August 1, 1998", quote := "The first report must be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "f/2", some 16⟩, rules := [{ kind := .duty, who := "exporter", what := "submit report for period ending June 30 to BIS", when := "no later than August 1", quote := "Reports for the reporting period ending" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "f/3", some 17⟩, rules := [{ kind := .duty, who := "exporter", what := "submit report for period ending December 31 to BIS", when := "no later than February 1", quote := "Reports for the reporting period ending" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "g", some 18⟩, rules := [{ kind := .permission, who := "exporter", what := "submit reports by email, courier delivery of two copies, or fax", quote := "Where to submit Wassenaar reports" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.1», "h", some 19⟩, rules := [{ kind := .other, who := "Office of National Security and Technology Transfer Controls", what := "provide general information concerning Wassenaar Arrangement and reporting", quote := "General information concerning the Wassenaar Arrangement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s743_10 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s743.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "a", some 0⟩, rules := [{ kind := .effect, who := "Regional Stability license requirements", what := "do not apply if reporting requirements of this section followed", quote := "do not apply to exports, reexports, and transfers" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "b", some 1⟩, rules := [{ kind := .duty, who := "reporting party", what := "include information specified in paragraphs (b)(1) through (4)", refs := [⟨UsLaw.Cfr.T15.«s743.10», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s743.10», "b/2", some 9⟩, ⟨UsLaw.Cfr.T15.«s743.10», "b/3", some 10⟩, ⟨UsLaw.Cfr.T15.«s743.10», "b/4", some 15⟩], quote := "must be included in each report to BIS" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "b/1/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "b/1/v", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "b/1/vi", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "b/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "b/3/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "b/3/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "b/3/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "b/3/iv", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "b/4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "c", some 16⟩, rules := [{ kind := .procedure, who := "reporting party", what := "submit notifications to BIS using specified URL", quote := "Notifications to BIS under this section must be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "d", some 17⟩, rules := [{ kind := .duty, who := "reporting party", what := "submit monthly reports covering eligible transactions on or after November 19, 2026", when := "no later than first business day of following month", quote := "You must submit monthly reports regarding any transactions" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.10», "e", some 18⟩, rules := [{ kind := .other, who := "person", what := "direct general information or questions to specified office", quote := "General information or questions about these reports" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s743_2 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s743.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s743.2», "a", some 0⟩, rules := [{ kind := .procedure, who := "exporter", what := "submit post-shipment reports under this section", refs := [⟨UsLaw.Cfr.T15.«s743.2», "", none⟩], quote := "Post-shipment reports must be submitted" },
-        { kind := .duty, who := "exporter", what := "keep relevant records under part 762", quote := "all relevant records of such exports must be kept" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.2», "b", some 1⟩, rules := [{ kind := .duty, who := "exporter", what := "file post-shipment reports and keep records", cond := ["exports to Tier 3 destinations", "APP exceeds ECCN 4A003.b limit"], quote := "Exporters must file post-shipment reports" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.2», "c", some 2⟩, rules := [{ kind := .procedure, who := "exporter", what := "submit report information to BIS", when := "no later than last day of following month", refs := [⟨UsLaw.Cfr.T15.«s743.2», "c/1", some 3⟩, ⟨UsLaw.Cfr.T15.«s743.2», "c/2", some 4⟩, ⟨UsLaw.Cfr.T15.«s743.2», "c/3", some 5⟩, ⟨UsLaw.Cfr.T15.«s743.2», "c/4", some 6⟩, ⟨UsLaw.Cfr.T15.«s743.2», "c/5", some 7⟩, ⟨UsLaw.Cfr.T15.«s743.2», "c/6", some 8⟩, ⟨UsLaw.Cfr.T15.«s743.2», "c/7", some 9⟩, ⟨UsLaw.Cfr.T15.«s743.2», "c/8", some 10⟩, ⟨UsLaw.Cfr.T15.«s743.2», "d", some 11⟩], quote := "the exporter must submit the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.2», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.2», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.2», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.2», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.2», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.2», "c/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.2», "c/7", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.2», "c/8", some 10⟩, rules := [{ kind := .duty, who := "exporter", what := "certify report accuracy to best of knowledge", refs := [⟨UsLaw.Cfr.T15.«s743.2», "c", some 2⟩], quote := "The exporter must certify that the information" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.2», "d", some 11⟩, rules := [{ kind := .procedure, who := "exporter", what := "deliver report copy via courier to specified address", refs := [⟨UsLaw.Cfr.T15.«s743.2», "b", some 1⟩], quote := "shall be delivered, via courier, to" },
-        { kind := .prohibition, who := "BIS", what := "accept reports sent C.O.D.", quote := "BIS will not accept reports sent C.O.D." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s743_3 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s743.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s743.3», "a", some 0⟩, rules := [{ kind := .duty, who := "exporter", what := "report exports of thermal imaging cameras to BIS", refs := [⟨UsLaw.Cfr.T15.«s743.3», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s743.3», "c", some 2⟩, ⟨UsLaw.Cfr.T15.«s743.3», "d", some 3⟩, ⟨UsLaw.Cfr.T15.«s743.3», "e", some 4⟩, ⟨UsLaw.Cfr.T15.«s743.3», "f", some 5⟩], quote := "Exports of thermal imaging cameras must be reported" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.3», "b", some 1⟩, rules := [{ kind := .duty, who := "exporter", what := "report exports of over 100 thermal imaging cameras", cond := ["not authorized by individually validated license", "cameras controlled by ECCN 6A003.b.4.b", "destination in Country Group A:1"], exc := ["destination is Australia, Canada, or United Kingdom"], quote := "must be reported to BIS" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.3», "c", some 2⟩, rules := [{ kind := .duty, who := "exporter", what := "ensure required reports are submitted to BIS", refs := [⟨UsLaw.Cfr.T15.«s772.1», "", none⟩], quote := "must ensure the reports required by this section" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.3», "d", some 3⟩, rules := [{ kind := .procedure, who := "exporter", what := "include specified transaction details in each report", refs := [⟨UsLaw.Cfr.T15.«s743.3», "b", some 1⟩], quote := "the report must identify" },
-        { kind := .duty, who := "exporter", what := "provide technical specifications to BIS upon request", when := "after any such request", quote := "must be provided to BIS after any such request" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.3», "e", some 4⟩, rules := [{ kind := .procedure, who := "exporter", what := "submit reports via email to UTICreport@bis.doc.gov", quote := "Submit the reports via e-mail" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.3», "f", some 5⟩, rules := [{ kind := .effect, who := "this reporting requirement", what := "apply to exports on or after May 22, 2009", when := "on or after May 22, 2009", quote := "applies to exports made on or after May 22, 2009" },
-        { kind := .procedure, who := "exporter", what := "report exports within one month of reporting period", when := "no later than last day of month following period", quote := "Exports in each reporting period must be reported" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s743_4 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s743.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s743.4», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "require no additional reporting directly to BIS", refs := [⟨UsLaw.Cfr.T15.«s758.1», "b/9", some 10⟩, ⟨UsLaw.Cfr.T15.«s758.1», "g/4/ii", some 32⟩], quote := "No additional reporting to BIS is required" },
-        { kind := .prohibition, who := "BIS", what := "submit reports for reexports or in-country transfers", quote := "BIS does not submit reports for reexports" },
-        { kind := .prohibition, who := "BIS", what := "include exports to Wassenaar member countries in reports", refs := [⟨UsLaw.Cfr.T15.«p743/app-Supplement-No-1-to-Part-743», "", none⟩], quote := "BIS does not include exports to Wassenaar member countries" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.4», "b", some 1⟩, rules := [{ kind := .effect, who := "BIS reports", what := "include specified authorizations, ECCNs, quantities, and recipient states", refs := [⟨UsLaw.Cfr.T15.«s748.15», "", none⟩], quote := "Exports authorized under BIS licenses" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.4», "c", some 2⟩, rules := [{ kind := .other, who := "person", what := "obtain information from NFPC", refs := [⟨UsLaw.Cfr.T15.«s743.4», "b", some 1⟩], quote := "Information concerning the reporting requirements for items" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s743_5 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s743.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s743.5», "a", some 0⟩, rules := [{ kind := .duty, who := "BIS", what := "notify Congress before issuing licenses for 600 series MDE", refs := [⟨UsLaw.Cfr.T15.«s743.5», "b", some 3⟩, ⟨UsLaw.Cfr.T15.«s743.5», "c", some 4⟩], quote := "will be notified to Congress as provided in this section" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.5», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "export to US Government end user", what := "exempt from Congressional notification requirement", quote := "do not require such notification" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.5», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "export notified under Arms Export Control Act", what := "exempt from Congressional notification requirement by BIS", quote := "do not require such notification by BIS" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.5», "b", some 3⟩, rules := [{ kind := .duty, who := "BIS", what := "notify Congress prior to issuing license", cond := ["country outside Country Group A:5", "contract includes $14,000,000 or more MDE"], amt := "$14,000,000", quote := "BIS will notify Congress prior to issuing a license" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.5», "c", some 4⟩, rules := [{ kind := .duty, who := "BIS", what := "notify Congress prior to issuing license", cond := ["country in Country Group A:5", "contract includes $25,000,000 or more MDE"], amt := "$25,000,000", quote := "BIS will notify Congress prior to issuing a license" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.5», "d", some 5⟩, rules := [{ kind := .duty, who := "exporter", what := "include copy of signed contract with export application", cond := ["proposed export described in paragraphs (b) or (c)"], refs := [⟨UsLaw.Cfr.T15.«s743.5», "b", some 3⟩, ⟨UsLaw.Cfr.T15.«s743.5», "c", some 4⟩], quote := "the exporter must include a copy of the signed contract" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.5», "e", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "send communications to Munitions Control Division email address", quote := "Munitions Control Division at mcd_compliance@bis.doc.gov" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s743_7 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s743.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s743.7», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "submit annual reports for ECCN 3E905 GAAFET General License", cond := ["authorized pursuant to GAAFET General License General Order 6"], quote := "Annual reports are required for any export" },
-        { kind := .duty, who := "company", what := "report termination of Country Group D:1/D:5 foreign employees", when := "within 30 days of termination", quote := "must report to BIS the voluntary or involuntary termination" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.7», "b", some 1⟩, rules := [{ kind := .duty, who := "exporting entity", what := "ensure reports required by this section are submitted", quote := "must ensure the reports required by this section" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.7», "c", some 2⟩, rules := [{ kind := .procedure, who := "exporter", what := "include specified technology and collaboration details in report", refs := [⟨UsLaw.Cfr.T15.«s743.7», "c/i", some 3⟩, ⟨UsLaw.Cfr.T15.«s743.7», "c/ii", some 4⟩, ⟨UsLaw.Cfr.T15.«s743.7», "c/iii", some 5⟩], quote := "The annual report must include the following" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.7», "c/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.7», "c/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.7», "c/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.7», "i", some 6⟩, rules := [{ kind := .procedure, who := "company", what := "include foreign person name in termination report", quote := "Name of foreign person" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.7», "ii", some 7⟩, rules := [{ kind := .procedure, who := "company", what := "include host company, destination, and employer details in termination report", when := "annual reports due by February 1", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s743_8 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s743.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s743.8», "a", some 0⟩, rules := [{ kind := .duty, who := "exporter", what := "submit report for quantum deemed export or reexport", cond := ["release to Country Group D:1 or D:5 employee", "software or technology in listed ECCNs"], quote := "A report must be submitted to BIS" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.8», "b", some 1⟩, rules := [{ kind := .duty, who := "releasing entity", what := "ensure reports required by this section are properly submitted", quote := "must ensure the reports required by this section" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.8», "c", some 2⟩, rules := [{ kind := .procedure, who := "releasing entity", what := "include specified information in reports", refs := [⟨UsLaw.Cfr.T15.«s743.8», "c/1", some 3⟩, ⟨UsLaw.Cfr.T15.«s743.8», "c/2", some 4⟩, ⟨UsLaw.Cfr.T15.«s743.8», "c/3", some 5⟩, ⟨UsLaw.Cfr.T15.«s743.8», "c/4", some 6⟩, ⟨UsLaw.Cfr.T15.«s743.8», "c/5", some 7⟩], quote := "The report must include the following" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.8», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.8», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.8», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.8», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.8», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.8», "d/1", some 9⟩, rules := [{ kind := .procedure, who := "exporter", what := "submit annual reports according to paragraph (d)(2)", refs := [⟨UsLaw.Cfr.T15.«s743.8», "d/2", some 10⟩], quote := "Thereafter, reports are due according to the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.8», "d/2", some 10⟩, rules := [{ kind := .duty, who := "exporter", what := "ensure BIS receives reports no later than February 1", when := "no later than February 1", quote := "must be received by BIS no later than February 1" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.8», "e", some 11⟩, rules := [{ kind := .duty, who := "employer or academic institution", what := "report foreign person leaving employment or institution", when := "within 30 days of foreign person's last day", refs := [⟨UsLaw.Cfr.T15.«s743.8», "a", some 0⟩], quote := "you must report the name, host company" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.8», "f", some 12⟩, rules := [{ kind := .procedure, who := "exporter", what := "email reports to EAR.Reports@bis.doc.gov with specified subject line", quote := "Report may be emailed to EAR.Reports@bis.doc.gov" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.8», "g", some 13⟩, rules := [{ kind := .other, who := "person", what := "obtain information from Office of National Security Controls", quote := "General information concerning the “Quantum General License Report”" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s743_9 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s743.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "a", some 0⟩, rules := [{ kind := .duty, who := "front-end fabricator", what := "submit reports to BIS for producing specified integrated circuits", quote := "must submit reports to BIS in accordance with this section" },
-        { kind := .exemption, who := "front-end fabricator", what := "omit exports, reexports, or transfers to approved and authorized designers", quote := "Reports need not, however, include information" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "b", some 1⟩, rules := [{ kind := .duty, who := "front-end fabricator", what := "collect and include specified information in report", refs := [⟨UsLaw.Cfr.T15.«s743.9», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s743.9», "b/2", some 3⟩, ⟨UsLaw.Cfr.T15.«s743.9», "b/3", some 4⟩, ⟨UsLaw.Cfr.T15.«s743.9», "b/4", some 5⟩, ⟨UsLaw.Cfr.T15.«p743/app-Supplement-No-2-to-Part-743-Authorized-Integrated-Circuit-De», "", none⟩], quote := "must be collected by the “front-end fabricator”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "b/4/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "b/4/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "b/4/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "c/1", some 10⟩, rules := [{ kind := .procedure, who := "front-end fabricator", what := "submit subsequent reports according to paragraph (c)(2)", refs := [⟨UsLaw.Cfr.T15.«s743.9», "c/2/i", some 12⟩, ⟨UsLaw.Cfr.T15.«s743.9», "c/2/ii", some 17⟩], quote := "Thereafter, reports are due according to the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "c/2/i", some 12⟩, rules := [{ kind := .duty, who := "front-end fabricator", what := "submit report for each of four quarterly reporting periods", refs := [⟨UsLaw.Cfr.T15.«s743.9», "c/2/i/A", some 13⟩, ⟨UsLaw.Cfr.T15.«s743.9», "c/2/i/B", some 14⟩, ⟨UsLaw.Cfr.T15.«s743.9», "c/2/i/C", some 15⟩, ⟨UsLaw.Cfr.T15.«s743.9», "c/2/i/D", some 16⟩, ⟨UsLaw.Cfr.T15.«s743.9», "c/2/ii", some 17⟩], quote := "you must submit a report for each reporting period" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "c/2/i/A", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "c/2/i/B", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "c/2/i/C", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "c/2/i/D", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "c/2/ii", some 17⟩, rules := [{ kind := .duty, who := "front-end fabricator", what := "submit report no later than 30 days after period", when := "no later than 30 days after period", refs := [⟨UsLaw.Cfr.T15.«s743.9», "c/2/i", some 12⟩], quote := "Each report is due no later than 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "d", some 18⟩, rules := [{ kind := .procedure, who := "front-end fabricator", what := "email reports to EAR.Reports@bis.doc.gov with specified subject line", quote := "Reports may be emailed to EAR.Reports@bis.doc.gov" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s743.9», "e", some 19⟩, rules := [{ kind := .other, who := "person", what := "direct general information or questions to specified office", quote := "General information or questions about these reports" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s744_1 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s744.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s744.1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "the EAR", what := "15 CFR chapter VII, subchapter C", quote := "references to the EAR are references" },
-        { kind := .purpose, who := "BIS", what := "part 744 outlines prohibitions on exports, reexports, transfers to certain users", quote := "This part contains prohibitions against exports" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.1», "a/2", some 2⟩, rules := [{ kind := .effect, who := "license requirements", what := "determined based on all applicable sections when multiple controls apply", cond := ["controls under more than one section apply"], quote := "license requirements for such a person will" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.1», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.1», "b/1", some 4⟩, rules := [{ kind := .procedure, who := "exporter", what := "review each end-use and end-user prohibition described in this part", quote := "review each end-use and end-user prohibition" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.1», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "exporter", what := "determine whether end-use or end-user prohibitions apply to planned activity", quote := "determine whether any of the end-use" },
-        { kind := .prohibition, who := "exporter", what := "proceed further with in-transit transaction without obtaining license from BIS", cond := ["informed by BIS that license is required"], exc := ["first obtain a license from BIS"], quote := "may not proceed any further with" },
-        { kind := .exemption, who := "license applicant", what := "15 CFR 748.4(d)(2) does not apply to notification while in transit", quote := "provisions of § 748.4(d)(2) of the EAR" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s700.11», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "this regulation", what := "establishes two priority levels identified by symbols DO and DX", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.11», "a/2", some 2⟩, rules := [{ kind := .effect, who := "DO rated orders", what := "have equal priority with each other and precede unrated orders", quote := "" },
+        { kind := .effect, who := "DX rated orders", what := "have equal priority with each other and precede DO orders", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.11», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Directive issued by Commerce", what := "takes preference over any DX, DO, or unrated order", refs := [⟨UsLaw.Cfr.T15.«s700.62», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.11», "b", some 4⟩, rules := [{ kind := .effect, who := "program identification symbols", what := "indicate approved program supported and connote no priority in themselves", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.11», "c", some 5⟩, rules := [{ kind := .effect, who := "priority rating", what := "consists of rating symbol and program identification symbol", quote := "" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s744_11 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s744.11»,
+noncomputable def c_s700_12 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "", none⟩, rules := [{ kind := .power, who := "BIS", what := "impose Entity List license requirements, exceptions limitations, review policies", refs := [⟨UsLaw.Cfr.T15.«s744.16», "f", some 7⟩], quote := "BIS may impose foreign policy export" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "export, reexport, or transfer items without a license", cond := ["listed entity or address is party to transaction"], exc := ["authorized or excluded in this section"], refs := [⟨UsLaw.Cfr.T15.«s748.5», "c", some 2⟩], quote := "A license is required, to the extent" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "a/1", some 1⟩, rules := [{ kind := .effect, who := "foreign entity", what := "subject to Entity List license requirements and restrictions", cond := ["owned 50 percent or more by listed entities"], exc := ["entities at listed address not specifically identified"], refs := [⟨UsLaw.Cfr.T15.«s744.8», "a/1", some 1⟩], quote := "Entity List license requirements and other Entity" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "reexport, export from abroad, or transfer items without license", exc := ["license exception terms met"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "e/1", some 31⟩, ⟨UsLaw.Cfr.T15.«s740.2», "", none⟩], quote := "You may not, without a license" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "reexport, export from abroad, or transfer items without license", refs := [⟨UsLaw.Cfr.T15.«s734.9», "e/2", some 38⟩, ⟨UsLaw.Cfr.T15.«s734.4», "a/9", some 11⟩, ⟨UsLaw.Cfr.T15.«s734.9», "e/3", some 45⟩], quote := "You may not, without a license, reexport" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii/1", some 4⟩, rules := [{ kind := .prohibition, who := "any person", what := "export from abroad or reexport specified commodities without license", cond := ["exporter or parent headquartered in Macau or Group D:5"], quote := "A license is required for commodities specified" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii/2", some 5⟩, rules := [{ kind := .prohibition, who := "any person", what := "export from abroad or reexport ECCN 3B993 commodities without license", cond := ["exported from specified Group A:5 country", "commodity not subject to equivalent country controls"], quote := "A license is required for the export" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii/3/i", some 7⟩, rules := [{ kind := .prohibition, who := "any person", what := "export from abroad or reexport specified commodities without license", cond := ["from non-A:5 country", "entity headquartered in non-part 742 supplement 4 country"], quote := "A license is required for commodities specified" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii/3/ii", some 8⟩, rules := [{ kind := .prohibition, who := "any person", what := "export from abroad or reexport ECCN 3B993 commodities without license", cond := ["from non-A:5 country", "entity headquartered in part 742 supplement 4 country"], quote := "A license is required for commodities specified" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii/4/i", some 10⟩, rules := [{ kind := .prohibition, who := "any person", what := "transfer specified commodities in-country without license", cond := ["parent headquartered in non-part 742 supplement 4 country"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "e/3/ii", some 51⟩], quote := "the entity is transferring a commodity specified" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii/4/ii", some 11⟩, rules := [{ kind := .prohibition, who := "any person", what := "transfer ECCN 3B993 commodities in-country without license", cond := ["parent headquartered in part 742 supplement 4 destination"], refs := [⟨UsLaw.Cfr.T15.«s734.9», "e/3/ii", some 51⟩], quote := "entity is transferring a commodity specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii/4/ii/1", some 12⟩, rules := [{ kind := .purpose, who := "BIS", what := "consider supporting persons engaged in terror when revising Entity List", quote := "Supporting persons engaged in acts of terror." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii/4/ii/2", some 13⟩, rules := [{ kind := .purpose, who := "BIS", what := "consider actions enhancing terrorist state military capability", quote := "Actions that could enhance the military capability" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii/4/ii/3", some 14⟩, rules := [{ kind := .purpose, who := "BIS", what := "consider transferring conventional weapons contrary to US interests", quote := "Transferring, developing, servicing, repairing or producing" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii/4/ii/4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii/4/ii/4/i", some 16⟩, rules := [{ kind := .purpose, who := "BIS", what := "consider entity or address precluding or evading end use check", quote := "precluding access to; refusing to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii/4/ii/4/ii", some 17⟩, rules := [{ kind := .purpose, who := "BIS", what := "consider host government sustained lack of cooperation on end-use checks", refs := [⟨UsLaw.Cfr.T15.«s744.15», "", none⟩], quote := "A sustained lack of cooperation by the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.11», "ii/4/ii/5", some 18⟩, rules := [{ kind := .power, who := "BIS", what := "inform persons of license requirement for specified transactions", quote := "BIS may inform persons, either individually" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+      { loc := ⟨UsLaw.Cfr.T15.«s700.12», "a/1", some 1⟩, rules := [{ kind := .duty, who := "person placing rated order", what := "include appropriate priority rating and program identification symbol", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.12», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person placing rated order", what := "specify a required delivery date or dates", quote := "" },
+        { kind := .effect, who := "purchase orders under requirements contracts", what := "are considered rated as of receipt date by supplier", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.12», "a/3", some 3⟩, rules := [{ kind := .duty, who := "person placing rated order", what := "include signature or name of authorized individual", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.12», "a/4", some 4⟩, rules := [{ kind := .duty, who := "person placing rated order", what := "include mandatory national defense certification statement", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.12», "b", some 5⟩, rules := [{ kind := .duty, who := "person placing rated order", what := "include emergency preparedness acceptance/rejection statement", cond := ["expedited action necessary for emergency preparedness"], refs := [⟨UsLaw.Cfr.T15.«s700.13», "d/2", some 16⟩], quote := "" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s744_15 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s744.15»,
+noncomputable def c_s700_13 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "a", some 0⟩, rules := [{ kind := .duty, who := "any person", what := "conduct transaction in accordance with paragraph (b)", cond := ["party to transaction is listed on Unverified List"], refs := [⟨UsLaw.Cfr.T15.«s744.15», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s758.1», "b/8", some 9⟩, ⟨UsLaw.Cfr.T15.«s740.2», "a/17", some 50⟩], quote := "must be made in accordance with paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "b", some 1⟩, rules := [{ kind := .duty, who := "exporter, reexporter, or transferor", what := "obtain and retain UVL statement before proceeding with transaction", cond := ["party listed on Unverified List", "transaction not subject to license requirement"], refs := [⟨UsLaw.Cfr.T15.«s748.5», "", none⟩], quote := "must obtain a UVL statement from such" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "b/1", some 2⟩, rules := [{ kind := .permission, who := "exporter, reexporter, and transferor", what := "use one UVL statement for multiple transactions", cond := ["same items and parties", "party names, descriptions, and ECCNs are correct"], quote := "One UVL statement may be used for" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "b/2", some 3⟩, rules := [{ kind := .duty, who := "UVL party", what := "provide signed written UVL statement containing required elements", quote := "The UVL statement must be in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "UVL party", what := "state contact information, physical address, and individual's name and title", quote := "complete physical address, to include shipping" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "UVL party", what := "agree not to use, reexport, or transfer item for prohibited uses", quote := "Agrees not to use the item(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "UVL party", what := "declare end use, end user, and country of ultimate destination", quote := "Declares that the end use, end user" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "UVL party", what := "agree to cooperate with BIS end-use checks for five-year transactions", amt := "5 years", quote := "Agrees to cooperate with end-use checks" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "b/2/v", some 8⟩, rules := [{ kind := .duty, who := "UVL party", what := "agree to provide copies of UVL statement and retained records", quote := "Agrees to provide copies of this document" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "b/2/vi", some 9⟩, rules := [{ kind := .duty, who := "signing individual", what := "certify sufficient legal authority to bind party", quote := "Certifies that the individual signing the UVL" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "c/1", some 11⟩, rules := [{ kind := .power, who := "BIS", what := "add foreign person to Unverified List if bona fides unverifiable", quote := "Foreign persons who are parties to an" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "c/1/i", some 12⟩, rules := [{ kind := .purpose, who := "BIS", what := "consider inability of check subject to demonstrate item disposition", quote := "subject of the check is unable to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "c/1/ii", some 13⟩, rules := [{ kind := .purpose, who := "BIS", what := "consider failure to verify existence or authenticity of check subject", quote := "existence or authenticity of the subject of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "c/1/iii", some 14⟩, rules := [{ kind := .purpose, who := "BIS", what := "consider host government lack of cooperation preventing end-use check", quote := "Lack of cooperation by the host government" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "c/2", some 15⟩, rules := [{ kind := .duty, who := "BIS", what := "remove person from Unverified List upon verifying bona fides", refs := [⟨UsLaw.Cfr.T15.«s744.15», "d", some 16⟩], quote := "BIS will remove a person from the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "d", some 16⟩, rules := [{ kind := .right, who := "person listed on Unverified List", what := "request listing amendment or removal", refs := [⟨UsLaw.Cfr.T15.«s744.15», "d/1", some 17⟩], quote := "Any person listed on the Unverified List" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "d/1", some 17⟩, rules := [{ kind := .procedure, who := "requester", what := "submit written removal request with verifying information to specified address", quote := "must be in writing and sent to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.15», "d/2", some 18⟩, rules := [{ kind := .procedure, who := "Deputy Assistant Secretary for Export Enforcement", what := "review removal request and convey written decision to requester", quote := "will review such requests and will convey" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "a/1", some 1⟩, rules := [{ kind := .duty, who := "person", what := "accept every received rated order and fill it", exc := ["otherwise specified in this section"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "discriminate against rated orders in any manner", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "accept rated order for specific date if unable to fill", exc := ["otherwise directed by Commerce"], refs := [⟨UsLaw.Cfr.T15.«s700.13», "b", some 3⟩], quote := "" },
+        { kind := .duty, who := "person", what := "inform customer of earliest possible date and offer acceptance", cond := ["unable to fill by specific date"], exc := ["otherwise directed by Commerce"], refs := [⟨UsLaw.Cfr.T15.«s700.13», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "accept DO order interfering with previously accepted DO/DX orders", exc := ["otherwise directed by Commerce"], refs := [⟨UsLaw.Cfr.T15.«s700.13», "b", some 3⟩], quote := "" },
+        { kind := .duty, who := "person", what := "offer to accept DO order based on earliest date possible", exc := ["otherwise directed by Commerce"], refs := [⟨UsLaw.Cfr.T15.«s700.13», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "accept DX order interfering with previously accepted DX orders", exc := ["otherwise directed by Commerce"], refs := [⟨UsLaw.Cfr.T15.«s700.13», "b", some 3⟩], quote := "" },
+        { kind := .duty, who := "person", what := "offer to accept DX order based on earliest date possible", exc := ["otherwise directed by Commerce"], refs := [⟨UsLaw.Cfr.T15.«s700.13», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "b/4", some 7⟩, rules := [{ kind := .duty, who := "person", what := "accept fillable orders by earliest dates and reject remainder", cond := ["unable to fill all same-day equal priority orders"], exc := ["otherwise directed by Commerce"], refs := [⟨UsLaw.Cfr.T15.«s700.13», "b", some 3⟩], quote := "" },
+        { kind := .duty, who := "person", what := "offer to accept rejected orders based on earliest delivery dates", cond := ["equal priority orders rejected"], exc := ["otherwise directed by Commerce"], refs := [⟨UsLaw.Cfr.T15.«s700.13», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "c/1", some 9⟩, rules := [{ kind := .permission, who := "supplier", what := "reject rated order", cond := ["customer unwilling or unable to meet sales terms"], exc := ["otherwise directed by Commerce", "customer discriminated against"], refs := [⟨UsLaw.Cfr.T15.«s700.13», "c", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "c/2", some 10⟩, rules := [{ kind := .permission, who := "supplier", what := "reject rated order", cond := ["order is for item or service not supplied"], exc := ["otherwise directed by Commerce", "customer discriminated against"], refs := [⟨UsLaw.Cfr.T15.«s700.13», "c", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "c/3", some 11⟩, rules := [{ kind := .permission, who := "supplier", what := "reject rated order", cond := ["item produced solely for own use unfilled for 2y"], exc := ["otherwise directed by Commerce", "customer discriminated against"], refs := [⟨UsLaw.Cfr.T15.«s700.13», "c", some 8⟩], quote := "" },
+        { kind := .duty, who := "supplier", what := "accept rated orders up to past two-year sales quantity", cond := ["supplier previously sold some own-use items"], refs := [⟨UsLaw.Cfr.T15.«s700.13», "c", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "c/4", some 12⟩, rules := [{ kind := .permission, who := "supplier", what := "reject rated order", cond := ["non-governmental customer makes item or performs service ordered"], exc := ["otherwise directed by Commerce", "customer discriminated against"], refs := [⟨UsLaw.Cfr.T15.«s700.13», "c", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "c/5", some 13⟩, rules := [{ kind := .permission, who := "supplier", what := "reject rated order", cond := ["acceptance or performance violates Commerce regulation or order"], exc := ["otherwise directed by Commerce", "customer discriminated against"], refs := [⟨UsLaw.Cfr.T15.«s700.13», "c", some 8⟩, ⟨UsLaw.Cfr.T15.«s700.75», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "d/1", some 15⟩, rules := [{ kind := .duty, who := "person", what := "accept or reject DO order within 15 working days", exc := ["paragraph (d)(2) applies"], when := "within 15 working days after receipt", refs := [⟨UsLaw.Cfr.T15.«s700.13», "d/2", some 16⟩], quote := "" },
+        { kind := .duty, who := "person", what := "accept or reject DX order within 10 working days", exc := ["paragraph (d)(2) applies"], when := "within 10 working days after receipt", refs := [⟨UsLaw.Cfr.T15.«s700.13», "d/2", some 16⟩], quote := "" },
+        { kind := .duty, who := "person", what := "provide written or electronic reasons for rejecting rated order", cond := ["order is rejected"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "d/2", some 16⟩, rules := [{ kind := .duty, who := "person", what := "accept or reject emergency preparedness order within specified order time", cond := ["expedited action necessary and contains emergency statement"], refs := [⟨UsLaw.Cfr.T15.«s700.12», "b", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.13», "d/3", some 17⟩, rules := [{ kind := .duty, who := "person", what := "notify customer immediately of delay and advise new date", cond := ["accepted rated order shipment or performance delayed"], quote := "" },
+        { kind := .duty, who := "person", what := "provide written or electronic confirmation of verbal notice", cond := ["delay notification was given verbally"], when := "within 1 working day of verbal notice", quote := "" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17] }
 
-noncomputable def c_s744_16 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s744.16»,
+noncomputable def c_s700_14 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.14»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s744.16», "", none⟩, rules := [{ kind := .purpose, who := "BIS", what := "identify persons or addresses involved in activities contrary to national security", quote := "identifies persons or addresses of persons" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.16», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not export, reexport, or transfer specified items without license", cond := ["entity or high diversion address is transaction party"], refs := [⟨UsLaw.Cfr.T15.«s748.5», "c", some 2⟩, ⟨UsLaw.Cfr.T15.«s748.5», "d", some 3⟩, ⟨UsLaw.Cfr.T15.«s748.5», "e", some 4⟩, ⟨UsLaw.Cfr.T15.«s748.5», "f", some 5⟩], quote := "you may not, without a license" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.16», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "not use license exceptions for exports to listed entities or addresses", exc := ["safety of civil aviation exception applies", "specified on the Entity List"], refs := [⟨UsLaw.Cfr.T15.«s740.2», "a/5", some 9⟩, ⟨UsLaw.Cfr.T15.«s744.20», "", none⟩], quote := "No license exceptions are available" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.16», "c", some 2⟩, rules := [{ kind := .effect, who := "BIS", what := "license review policy is as identified on the Entity List", quote := "license review policy for each listed entity" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.16», "d", some 3⟩, rules := [{ kind := .power, who := "End-User Review Committee", what := "make decisions regarding additions to, removals from, or modifications to Entity List", quote := "generally makes decisions regarding additions" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.16», "e", some 4⟩, rules := [{ kind := .right, who := "listed entity or address owner", what := "request that listing be removed or modified", quote := "may request that its listing be" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.16», "e/1", some 5⟩, rules := [{ kind := .procedure, who := "End-User Review Committee", what := "review removal or modification requests under supplement no. 5", quote := "The ERC will review such requests" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.16», "e/2", some 6⟩, rules := [{ kind := .procedure, who := "Deputy Assistant Secretary for Export Administration", what := "convey decision on request in writing as final agency action", quote := "will convey the decision on the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.16», "f", some 7⟩, rules := [{ kind := .power, who := "BIS", what := "determine address presents high diversion risk and publish on Entity List", quote := "BIS may determine that such an address" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T15.«s700.14», "a", some 0⟩, rules := [{ kind := .duty, who := "a person", what := "schedule operations timely to satisfy delivery requirements of rated orders", quote := "must schedule operations, including the acquisition" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.14», "b", some 1⟩, rules := [{ kind := .duty, who := "a person", what := "give DO rated orders production preference over unrated orders", cond := ["necessary to meet required delivery dates"], quote := "DO rated orders must be given" },
+        { kind := .duty, who := "a person", what := "give DX rated orders preference over DO and unrated orders", quote := "DX rated orders must be given preference" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.14», "c/1", some 3⟩, rules := [{ kind := .duty, who := "a person", what := "give preference to conflicting orders by delivery sequence", cond := ["delivery or performance against accepted rated orders conflicts"], refs := [⟨UsLaw.Cfr.T15.«s700.14», "c/1", some 3⟩], quote := "person shall give preference to the conflicting" },
+        { kind := .duty, who := "a person", what := "give preference to orders having earliest receipt dates", cond := ["conflicting orders are scheduled on same day"], refs := [⟨UsLaw.Cfr.T15.«s700.14», "c/1", some 3⟩], quote := "person shall give preference to those orders" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.14», "c/2", some 4⟩, rules := [{ kind := .duty, who := "a person", what := "notify customer as provided in § 700.13(d)(3)", when := "delivery or performance will be delayed", refs := [⟨UsLaw.Cfr.T15.«s700.13», "d/3", some 17⟩], quote := "person must notify the customer as provided" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.14», "d", some 5⟩, rules := [{ kind := .duty, who := "a person", what := "fill rated order using inventoried production items", cond := ["unable to purchase needed items in time"], refs := [⟨UsLaw.Cfr.T15.«s700.17», "b", some 5⟩], quote := "person must fill the rated order by" },
+        { kind := .permission, who := "a person", what := "replace used inventoried items with a rated order", refs := [⟨UsLaw.Cfr.T15.«s700.17», "b", some 5⟩], quote := "may replace those items with the use" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5] }
 
-noncomputable def c_s744_17 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s744.17»,
+noncomputable def c_s700_15 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.15»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s744.17», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not export, reexport, or transfer specified microprocessors without license", cond := ["item intended for military end use or user in Group D:1"], refs := [⟨UsLaw.Cfr.T15.«s744.17», "d", some 3⟩, ⟨UsLaw.Cfr.T15.«s744.17», "e", some 4⟩], quote := "you may not export, reexport or transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.17», "b", some 1⟩, rules := [{ kind := .power, who := "BIS", what := "inform exporter that license is required due to diversion risk", quote := "BIS may inform an exporter, reexporter" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.17», "c", some 2⟩, rules := [{ kind := .effect, who := "BIS", what := "presume denial for applications subject to this section", quote := "There is a presumption of denial" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.17», "d", some 3⟩, rules := [{ kind := .definition, who := "military end use", what := "incorporation into USML, Wassenaar, A018, or 600 series items or support items", quote := "the phrase `military end use' means" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.17», "e", some 4⟩, rules := [{ kind := .definition, who := "military end user", what := "national armed services, national guard, police, intelligence, or supporting entities", refs := [⟨UsLaw.Cfr.T15.«s744.17», "d", some 3⟩], quote := "the term 'military end user' means" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.17», "f", some 5⟩, rules := [{ kind := .exemption, who := "any person", what := "section does not apply to official use by US or cooperating agencies", refs := [⟨UsLaw.Cfr.T15.«s740.11», "", none⟩], quote := "this license requirement does not apply" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s744_19 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s744.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s744.19», "", none⟩, rules := [{ kind := .duty, who := "BIS", what := "deny export or reexport license application", cond := ["transaction party subject to specified sanctions"], refs := [⟨UsLaw.Cfr.T15.«s744.19», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s744.19», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s744.19», "c", some 2⟩, ⟨UsLaw.Cfr.T15.«s744.19», "d", some 3⟩, ⟨UsLaw.Cfr.T15.«s744.19», "e", some 4⟩], quote := "BIS will deny any export or reexport" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.19», "a", some 0⟩, rules := [{ kind := .other, who := "BIS", what := "sanction under Iran-Iraq Arms Nonproliferation Act of 1992 triggers denial", quote := "A sanction issued pursuant to the Iran-Iraq" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.19», "b", some 1⟩, rules := [{ kind := .other, who := "BIS", what := "sanction under Iran, North Korea, and Syria Nonproliferation Act triggers denial", quote := "A sanction issued pursuant to the Iran" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.19», "c", some 2⟩, rules := [{ kind := .other, who := "BIS", what := "sanction under section 11B(b)(1)(B)(ii) of EAA triggers denial", quote := "A sanction issued pursuant to section 11B(b)(1)(B)(ii)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.19», "d", some 3⟩, rules := [{ kind := .other, who := "BIS", what := "sanction under section 11B(b)(1)(B)(i) of EAA triggers MT license denial", quote := "A sanction issued pursuant to section 11B(b)(1)(B)(i)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.19», "e", some 4⟩, rules := [{ kind := .other, who := "BIS", what := "sanction under Iran Sanctions Act of 1996 triggers denial", quote := "A sanction issued pursuant to the Iran" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s744_2 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s744.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer in-country item without license", cond := ["known item used in nuclear activities under (a)(1), (a)(2), or (a)(3)"], exc := ["destination is in supplement no. 3"], refs := [⟨UsLaw.Cfr.T15.«s744.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s744.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s744.2», "a/3", some 3⟩], quote := "you may not export, reexport, or transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "activities", what := "includes research, development, design, manufacture, testing, or maintenance of nuclear explosives", quote := "Nuclear explosive activities, including research on" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "activities", what := "includes research, development, manufacture, or maintenance of unsafeguarded nuclear facilities", quote := "Activities including research on, or development" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "a/3", some 3⟩, rules := [{ kind := .effect, who := "activities", what := "includes research, development, manufacture, operation, or maintenance of listed fuel-cycle facilities", refs := [⟨UsLaw.Cfr.T15.«s744.2», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T15.«s744.2», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T15.«s744.2», "a/3/iii", some 6⟩, ⟨UsLaw.Cfr.T15.«s744.2», "a/3/iv", some 7⟩], quote := "Safeguarded and unsafeguarded nuclear fuel cycle" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "facility", what := "facilities for chemical processing of irradiated special nuclear or source material", quote := "Facilities for the chemical processing of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "facility", what := "facilities for the production of heavy water", quote := "Facilities for the production of heavy" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "a/3/iii", some 6⟩, rules := [{ kind := .effect, who := "facility", what := "facilities for separation of isotopes of source and special nuclear material", quote := "Facilities for the separation of isotopes" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "a/3/iv", some 7⟩, rules := [{ kind := .effect, who := "facility", what := "facilities for fabrication of nuclear reactor fuel containing plutonium", quote := "Facilities for the fabrication of nuclear" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "b", some 8⟩, rules := [{ kind := .power, who := "BIS", what := "inform persons individually or by EAR amendment that license is required", quote := "BIS may inform persons, either individually" },
-        { kind := .procedure, who := "Deputy Assistant Secretary for Export Administration", what := "follow oral notice with written notice within two working days", when := "notice is provided orally", quote := "followed by a written notice within" },
-        { kind := .duty, who := "person", what := "comply with license requirements regardless of lack of notification", quote := "absence of any such notification does" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "c", some 9⟩, rules := [{ kind := .permission, who := "exporter", what := "export technology under TSU operation or sales technology provisions", scope := "supplement no. 3 to part 744", refs := [⟨UsLaw.Cfr.T15.«s740.13», "a", some 0⟩], quote := "you may export technology subject to" },
-        { kind := .effect, who := "License Exception TSU", what := "overcomes General Prohibition Five only for supplement no. 3 countries", refs := [⟨UsLaw.Cfr.T15.«s740.13», "a", some 0⟩], quote := "will only overcome General Prohibition Five" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d/1", some 11⟩, rules := [{ kind := .other, who := "United States", what := "consider whether commodities, software, or technology are appropriate for end-use", quote := "Whether the commodities, software, or technology" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d/2", some 12⟩, rules := [{ kind := .other, who := "United States", what := "consider significance for nuclear purposes of commodity, software, or technology", quote := "significance for nuclear purposes of the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d/3", some 13⟩, rules := [{ kind := .other, who := "United States", what := "consider whether items are used in reprocessing or enrichment facilities", quote := "used in research on or for" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d/4", some 14⟩, rules := [{ kind := .other, who := "United States", what := "consider assurances or guarantees given against use for nuclear explosive purposes", quote := "types of assurances or guarantees given" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d/5", some 15⟩, rules := [{ kind := .other, who := "United States", what := "consider whether end-user engaged in clandestine or illegal procurement activities", quote := "Whether the end-user has been engaged" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d/6", some 16⟩, rules := [{ kind := .other, who := "United States", what := "consider whether end-user was previously denied or diverted items", quote := "Whether an application for a license" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d/7", some 17⟩, rules := [{ kind := .other, who := "United States", what := "consider whether export presents unacceptable risk of diversion", refs := [⟨UsLaw.Cfr.T15.«s744.2», "a", some 0⟩], quote := "present an unacceptable risk of diversion" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d/8", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d/8/i", some 19⟩, rules := [{ kind := .other, who := "United States", what := "consider whether importing country is party to NPT or Tlatelolco Treaty", quote := "party to the Nuclear Non-Proliferation Treaty" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d/8/ii", some 20⟩, rules := [{ kind := .other, who := "United States", what := "consider whether importing country has nuclear activities under IAEA safeguards", quote := "operational, being designed, or under construction" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d/8/iii", some 21⟩, rules := [{ kind := .other, who := "United States", what := "consider agreement for cooperation in civil atomic energy with U.S.", quote := "agreement for cooperation in the civil" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d/8/iv", some 22⟩, rules := [{ kind := .other, who := "United States", what := "consider whether importing country government supports nuclear nonproliferation", quote := "actions, statements, and policies of the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d/8/v", some 23⟩, rules := [{ kind := .other, who := "United States", what := "consider degree importing country cooperates in nonproliferation policy", quote := "degree to which the government of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d/8/vi", some 24⟩, rules := [{ kind := .other, who := "United States", what := "consider intelligence data on importing country's nuclear intentions and activities", quote := "Intelligence data on the importing country's" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.2», "d/9", some 25⟩, rules := [{ kind := .other, who := "United States", what := "consider whether recipient state has sufficient national export controls", refs := [⟨UsLaw.Cfr.T15.«s744.2», "a", some 0⟩], quote := "recipient state has sufficient national export" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s744_21 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s744.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "not export, reexport, or transfer supplement 2 items without license", cond := ["intended for military end use or user in specified countries"], refs := [⟨UsLaw.Cfr.T15.«s744.21», "f", some 17⟩, ⟨UsLaw.Cfr.T15.«s744.21», "g", some 18⟩], quote := "you may not export, reexport, or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "not export, reexport, or transfer EAR items without license", cond := ["intended for military end use or user in Belarus or Russia"], refs := [⟨UsLaw.Cfr.T15.«s744.21», "f", some 17⟩, ⟨UsLaw.Cfr.T15.«s744.21», "g", some 18⟩], quote := "Any item subject to the EAR without" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "a/3", some 3⟩, rules := [{ kind := .effect, who := "foreign affiliate", what := "subject to MEU and Entity List restrictions if 50 percent owned", refs := [⟨UsLaw.Cfr.T15.«s744.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s744.21», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s744.8», "a/1", some 1⟩], quote := "MEU List and Entity List restrictions extend" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "b", some 4⟩, rules := [{ kind := .power, who := "BIS", what := "inform that license is required due to risk of military end use", quote := "BIS may inform you either individually" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "b/1", some 5⟩, rules := [{ kind := .power, who := "BIS", what := "notify public of additional prohibition following ERC determination", refs := [⟨UsLaw.Cfr.T15.«s744.21», "b", some 4⟩], quote := "BIS may inform and provide notice" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "b/1/i", some 6⟩, rules := [{ kind := .power, who := "End-User Review Committee", what := "make decisions regarding additions, removals, or modifications to lists", quote := "makes all decisions regarding additions" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "b/1/ii", some 7⟩, rules := [{ kind := .duty, who := "any person", what := "obtain license for transactions involving listed military end user parties", refs := [⟨UsLaw.Cfr.T15.«s744.21», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s748.5», "c", some 2⟩, ⟨UsLaw.Cfr.T15.«s748.5», "d", some 3⟩, ⟨UsLaw.Cfr.T15.«s748.5», "e", some 4⟩, ⟨UsLaw.Cfr.T15.«s748.5», "f", some 5⟩], quote := "a license is required for the export" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "b/2", some 8⟩, rules := [{ kind := .right, who := "listed entity or 50 percent owned entity", what := "request removal or modification of listing", quote := "may request that its listing be removed" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "b/2/i", some 9⟩, rules := [{ kind := .procedure, who := "End-User Review Committee", what := "review removal or modification requests under supplement no. 5", quote := "The ERC will review such requests" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "b/2/ii", some 10⟩, rules := [{ kind := .procedure, who := "Deputy Assistant Secretary for Export Administration", what := "convey decision in writing as final agency action", quote := "will convey the decision on the request" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "c", some 11⟩, rules := [{ kind := .exemption, who := "any person", what := "may export, reexport, or transfer items under License Exception GOV", refs := [⟨UsLaw.Cfr.T15.«s744.21», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s744.21», "b", some 4⟩], quote := "you may export, reexport, or transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "d", some 12⟩, rules := [{ kind := .procedure, who := "license applicant", what := "state required notice and information in additional information block", refs := [⟨UsLaw.Cfr.T15.«s744.21», "a/3", some 3⟩], quote := "you must state in the “additional" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "e/1", some 14⟩, rules := [{ kind := .effect, who := "BIS", what := "apply presumption of denial or policy of denial to license applications", refs := [⟨UsLaw.Cfr.T15.«s744.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s744.21», "a/2", some 2⟩], quote := "will be reviewed with a presumption of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "e/2", some 15⟩, rules := [{ kind := .power, who := "BIS", what := "review applications under proliferation review policies", refs := [⟨UsLaw.Cfr.T15.«s742.2», "b/4", some 55⟩, ⟨UsLaw.Cfr.T15.«s742.3», "b/4", some 25⟩, ⟨UsLaw.Cfr.T15.«s742.5», "b/4", some 15⟩], quote := "Applications may be reviewed under chemical and" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "e/3", some 16⟩, rules := [{ kind := .effect, who := "BIS", what := "subject applications for items destined for military end use to review policy", refs := [⟨UsLaw.Cfr.T15.«s744.21», "e/1", some 14⟩], quote := "also will be subject to the review" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "f", some 17⟩, rules := [{ kind := .definition, who := "military end use", what := "incorporation into or support of USML, A018, or 600 series items", quote := "'military end use' means: Incorporation into" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "g", some 18⟩, rules := [{ kind := .definition, who := "military end user", what := "national armed services, police, intelligence, or supporting entities", refs := [⟨UsLaw.Cfr.T15.«s744.21», "f", some 17⟩, ⟨UsLaw.Cfr.T15.«s744.22», "f/2", some 7⟩], quote := "the term 'military end user' means" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.21», "h", some 19⟩, rules := [{ kind := .exemption, who := "any person", what := "section does not apply to Venezuela transactions under pre-November 7, 2014 contracts", when := "contracts signed prior to November 7, 2014", quote := "are not subject to the provisions of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s744_22 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s744.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not export, reexport, or transfer EAR items to military-intelligence end users", cond := ["destined for specified military-intelligence end-uses or end-users"], refs := [⟨UsLaw.Cfr.T15.«s744.22», "f/2", some 7⟩], quote := "you may not export, reexport, or transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "b", some 1⟩, rules := [{ kind := .power, who := "BIS", what := "require license by notice for military-intelligence end use risk", quote := "BIS may inform you either individually by specific notice" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "c", some 2⟩, rules := [{ kind := .permission, who := "person", what := "export, reexport, or transfer under License Exception GOV", quote := "you may export, reexport, or transfer (in-country)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "d", some 3⟩, rules := [{ kind := .procedure, who := "license applicant", what := "state required statement and known information in application", quote := "you must state in the “additional information” block" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "e", some 4⟩, rules := [{ kind := .effect, who := "BIS", what := "review license applications with presumption of denial", refs := [⟨UsLaw.Cfr.T15.«s744.22», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s744.22», "b", some 1⟩], quote := "will be reviewed with a presumption of denial" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "f/1", some 6⟩, rules := [{ kind := .definition, who := "'military-intelligence end use'", what := "specified activities involving USML or 600 series items for users", refs := [⟨UsLaw.Cfr.T15.«s744.22», "f/2", some 7⟩], quote := "'Military-intelligence end use' means the “development,”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "f/2", some 7⟩, rules := [{ kind := .definition, who := "'military-intelligence end user'", what := "intelligence or reconnaissance organization of armed services or national guard", refs := [⟨UsLaw.Cfr.T15.«s744.21», "", none⟩], quote := "'Military-intelligence end user' means any intelligence" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "f/2/i", some 8⟩, rules := [{ kind := .definition, who := "'military-intelligence end user'", what := "OCMSA and the Directorate of Signal in Burma", scope := "Burma", quote := "Office of Chief of Military Security Affairs" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "f/2/ii", some 9⟩, rules := [{ kind := .definition, who := "'military-intelligence end user'", what := "GDRI in Cambodia", scope := "Cambodia", quote := "General Department of Research and Intelligence (GDRI)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "f/2/iii", some 10⟩, rules := [{ kind := .definition, who := "'military-intelligence end user'", what := "DIM and CIM in Cuba", scope := "Cuba", quote := "Directorate of Military Intelligence (DIM) and Directorate" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "f/2/iv", some 11⟩, rules := [{ kind := .definition, who := "'military-intelligence end user'", what := "Intelligence Bureau of the Joint Staff Department in PRC", scope := "China", quote := "Intelligence Bureau of the Joint Staff Department" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "f/2/v", some 12⟩, rules := [{ kind := .definition, who := "'military-intelligence end user'", what := "IRGC-IO and Artesh Directorate for Intelligence in Iran", scope := "Iran", quote := "Islamic Revolutionary Guard Corps Intelligence Organization" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "f/2/vi", some 13⟩, rules := [{ kind := .definition, who := "'military-intelligence end user'", what := "RGB in North Korea", scope := "North Korea", quote := "Reconnaissance General Bureau (RGB)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "f/2/vii", some 14⟩, rules := [{ kind := .definition, who := "'military-intelligence end user'", what := "GRU in Russia", scope := "Russia", quote := "Main Intelligence Directorate (GRU)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "f/2/viii", some 15⟩, rules := [{ kind := .definition, who := "'military-intelligence end user'", what := "Military Intelligence Service in Syria", scope := "Syria", quote := "Military Intelligence Service" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "f/2/ix", some 16⟩, rules := [{ kind := .definition, who := "'military-intelligence end user'", what := "DGCIM in Venezuela", scope := "Venezuela", quote := "General Directorate of Military Counterintelligence (DGCIM)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "f/2/x", some 17⟩, rules := [{ kind := .definition, who := "'military-intelligence end user'", what := "Main Intelligence Directorate of General Staff of Belarus", scope := "Belarus", quote := "The Main Intelligence Directorate of the General Staff" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.22», "f/2/xi", some 18⟩, rules := [{ kind := .effect, who := "BIS", what := "apply f/2/ix reference to entities in other countries", refs := [⟨UsLaw.Cfr.T15.«s744.22», "f/2/ix", some 16⟩, ⟨UsLaw.Cfr.T15.«s744.22», "f/2/i", some 8⟩, ⟨UsLaw.Cfr.T15.«s744.22», "f/2/x", some 17⟩], quote := "Paragraph (f)(2)(ix) of this section identifies" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s744_23 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s744.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s744.23», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not export, reexport, or transfer specified items without license", exc := ["excluded by paragraph (a)(5)"], refs := [⟨UsLaw.Cfr.T15.«s744.23», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s744.23», "ii/A", some 3⟩, ⟨UsLaw.Cfr.T15.«s744.23», "ii/B", some 4⟩, ⟨UsLaw.Cfr.T15.«s744.23», "ii/C", some 5⟩, ⟨UsLaw.Cfr.T15.«s744.23», "ii/D", some 6⟩, ⟨UsLaw.Cfr.T15.«s744.23», "ii/D/i", some 7⟩, ⟨UsLaw.Cfr.T15.«s744.23», "ii/D/ii", some 8⟩], quote := "you may not export, reexport, or transfer (in-country)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.23», "a/1", some 1⟩, rules := [{ kind := .effect, who := "item", what := "specify supercomputer items subject to EAR controls", refs := [⟨UsLaw.Cfr.T15.«s744.23», "a", some 0⟩], quote := "An integrated circuit (IC) subject to the EAR" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.23», "ii/A", some 3⟩, rules := [{ kind := .effect, who := "activity", what := "specify supercomputer destination and end-use scope in D:5 destinations", refs := [⟨UsLaw.Cfr.T15.«s744.23», "a", some 0⟩], quote := "The “development,” “production,” operation, installation" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.23», "ii/B", some 4⟩, rules := [{ kind := .effect, who := "activity", what := "specify IC, supercomputer, advanced computing item end-use restrictions", refs := [⟨UsLaw.Cfr.T15.«s744.23», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«p740/app-Supplement-No-1-to-Part-740», "", none⟩], quote := "The incorporation into, or the “development” or “production”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.23», "ii/C", some 5⟩, rules := [{ kind := .effect, who := "activity", what := "specify advanced logic IC export restrictions by fabricators or OSAT", refs := [⟨UsLaw.Cfr.T15.«p740/app-Supplement-No-6-to-Part-740», "", none⟩], quote := "An “applicable advanced logic integrated circuit” that is" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.23», "ii/D", some 6⟩, rules := [{ kind := .effect, who := "activity", what := "specify 3E001 technology controls and SME license requirement", refs := [⟨UsLaw.Cfr.T15.«s744.23», "ii/D/i", some 7⟩, ⟨UsLaw.Cfr.T15.«s744.23», "ii/D/ii", some 8⟩], quote := "The “technology” is for the “production” of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.23», "ii/D/i", some 7⟩, rules := [{ kind := .effect, who := "activity", what := "specify SME items destined to Macau and Country Group D:5", refs := [⟨UsLaw.Cfr.T15.«p740/app-Supplement-No-1-to-Part-740», "", none⟩], quote := "Any item subject to the EAR and specified" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.23», "ii/D/ii", some 8⟩, rules := [{ kind := .power, who := "BIS", what := "notify persons that license required for specific export or transfer", quote := "BIS may inform persons, either individually by specific" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.23», "ii/D/c", some 9⟩, rules := [{ kind := .exemption, who := "person", what := "overcome prohibitions only via specified license exceptions", refs := [⟨UsLaw.Cfr.T15.«s740.2», "a/9/i", some 30⟩, ⟨UsLaw.Cfr.T15.«s740.2», "a/9/ii", some 31⟩], quote := "No license exceptions may overcome the prohibition" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.23», "ii/D/d", some 10⟩, rules := [{ kind := .effect, who := "BIS", what := "consider specified factors during license review", quote := "License review will consider several factors including" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.23», "ii/D/d/1", some 11⟩, rules := [{ kind := .effect, who := "BIS", what := "review applications with presumption of denial for D:5 destinations", exc := ["paragraph (d)(2) or (3) applies"], refs := [⟨UsLaw.Cfr.T15.«s744.23», "ii/D/d/2", some 12⟩, ⟨UsLaw.Cfr.T15.«s744.23», "ii/D/d/3", some 13⟩], quote := "Applications will be reviewed with a presumption of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.23», "ii/D/d/2", some 12⟩, rules := [{ kind := .effect, who := "BIS", what := "review applications with presumption of approval for US or A:5/A:6", refs := [⟨UsLaw.Cfr.T15.«p740/app-Supplement-No-1-to-Part-740», "", none⟩], quote := "Applications will be reviewed with a presumption of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.23», "ii/D/d/3", some 13⟩, rules := [{ kind := .effect, who := "BIS", what := "review specified license applications on case-by-case basis", quote := "There is a case-by-case license review policy" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s744_24 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s744.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s744.24», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not export, reexport, or transfer specified computing items without license", quote := "you may not export, reexport, or transfer (in-county)" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.24», "b/1", some 2⟩, rules := [{ kind := .effect, who := "BIS", what := "bar license exceptions except when destination is designated", refs := [⟨UsLaw.Cfr.T15.«s744.24», "a", some 0⟩], quote := "No license exceptions may overcome the prohibition" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.24», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "person", what := "exempt commercial recommender system compute power upon required submission", refs := [⟨UsLaw.Cfr.T15.«s744.24», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T15.«s744.24», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T15.«s744.24», "b/2/iii", some 6⟩], quote := "The prohibitions under this section do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.24», "b/2/i", some 4⟩, rules := [{ kind := .procedure, who := "submitter", what := "submit name of company headquartered in Macau or Group D:5", refs := [⟨UsLaw.Cfr.T15.«s744.24», "b/2", some 3⟩], quote := "The name of the company headquartered in" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.24», "b/2/ii", some 5⟩, rules := [{ kind := .procedure, who := "submitter", what := "submit sum of total processing performance of provided items", refs := [⟨UsLaw.Cfr.T15.«s744.24», "b/2", some 3⟩], quote := "The sum of the total processing performance" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.24», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "data center", what := "obtain license within 90 days of IFR effective date", when := "within 90 days of effective date", refs := [⟨UsLaw.Cfr.T15.«s744.24», "b/2", some 3⟩], quote := "must obtain a license with 90 days" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.24», "c", some 7⟩, rules := [{ kind := .effect, who := "BIS", what := "review license applications on a case-by-case basis", refs := [⟨UsLaw.Cfr.T15.«s744.24», "a", some 0⟩], quote := "will be reviewed on a case-by-case basis" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.24», "d", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.24», "d/1", some 9⟩, rules := [{ kind := .definition, who := "commercial recommender system", what := "Super Intelligence tool exclusively used to suggest commercial items", quote := "A commercial recommender system means a Super Intelligence" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.24», "d/2", some 10⟩, rules := [{ kind := .definition, who := "'linked data center'", what := "data center using networking infrastructure linking multiple data centers", quote := "'linked data center' means a data center that" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.24», "e", some 11⟩, rules := [{ kind := .duty, who := "exporter, reexporter, or transferor", what := "inform recipient of authorization requirements for subsequent changes", when := "on or after November 19, 2026", refs := [⟨UsLaw.Cfr.T15.«p732/app-Supplement-No-3-to-Part-732», "", none⟩], quote := "must inform the recipient that a BIS authorization" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s744_3 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s744.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer in-country item without license", cond := ["known item used for 300km rocket systems or UAVs in Country Group D:4"], quote := "you may not export, reexport, or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer in-country item without license", cond := ["known item used for chemical, biological, or nuclear weapon delivery"], exc := ["governmental programs for delivery of NPT Nuclear Weapons States in NATO"], quote := "Will be used anywhere in the world" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer in-country item without license", cond := ["known item used for rocket systems or UAVs in Country Group D:4", "unable to determine range capabilities or weapon delivery use"], refs := [⟨UsLaw.Cfr.T15.«s744.3», "a/2", some 2⟩], quote := "Will be used in the design, “development,”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "a/3/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "a/3/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "b", some 6⟩, rules := [{ kind := .power, who := "BIS", what := "inform persons individually or by EAR amendment that license is required", quote := "BIS may inform persons, either individually" },
-        { kind := .procedure, who := "Deputy Assistant Secretary for Export Administration", what := "follow oral notice with written notice within two working days", when := "notice is provided orally", quote := "followed by a written notice within" },
-        { kind := .duty, who := "person", what := "comply with license requirements regardless of lack of notification", refs := [⟨UsLaw.Cfr.T15.«s744.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s744.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s744.3», "a/3", some 3⟩], quote := "absence of any such notification does" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "c", some 7⟩, rules := [{ kind := .exemption, who := "person", what := "License Exceptions do not apply to prohibitions in paragraphs (a) and (b)", refs := [⟨UsLaw.Cfr.T15.«s744.3», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s744.3», "b", some 6⟩], quote := "No License Exceptions apply to the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "d/1", some 9⟩, rules := [{ kind := .duty, who := "BIS", what := "deny license when export, reexport, or transfer makes material contribution", quote := "When an export, reexport or transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "d/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "d/2/i", some 11⟩, rules := [{ kind := .other, who := "BIS", what := "consider specific nature of end use", quote := "specific nature of the end use" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "d/2/ii", some 12⟩, rules := [{ kind := .other, who := "BIS", what := "consider significance of export in terms of contribution to systems", quote := "significance of the export, reexport or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "d/2/iii", some 13⟩, rules := [{ kind := .other, who := "BIS", what := "consider capabilities and objectives of rocket systems or UAVs", quote := "capabilities and objectives of the rocket" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "d/2/iv", some 14⟩, rules := [{ kind := .other, who := "BIS", what := "consider nonproliferation credentials of importing country", quote := "nonproliferation credentials of the importing country" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "d/2/v", some 15⟩, rules := [{ kind := .other, who := "BIS", what := "consider types of assurances or guarantees against delivery purposes", quote := "types of assurances or guarantees against" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.3», "d/2/vi", some 16⟩, rules := [{ kind := .other, who := "BIS", what := "consider existence of pre-existing contract", quote := "existence of a pre-existing contract" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s744_4 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s744.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s744.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer in-country item without license", cond := ["known item used for chemical or biological weapons worldwide"], quote := "you may not export, reexport, or transfer" },
-        { kind := .prohibition, who := "person", what := "export, reexport, or transfer in-country item without license", cond := ["known item used for whole plant making ECCN 1C350 precursors outside Group A:3"], quote := "of a whole plant to make" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.4», "b", some 1⟩, rules := [{ kind := .power, who := "BIS", what := "inform persons individually or by EAR amendment that license is required", quote := "BIS may inform persons, either individually" },
-        { kind := .procedure, who := "Deputy Assistant Secretary for Export Administration", what := "follow oral notice with written notice within two working days", when := "notice is provided orally", quote := "followed by a written notice within" },
-        { kind := .duty, who := "person", what := "comply with license requirements regardless of lack of notification", refs := [⟨UsLaw.Cfr.T15.«s744.4», "a", some 0⟩], quote := "absence of any such notification does" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.4», "c", some 2⟩, rules := [{ kind := .exemption, who := "person", what := "License Exceptions do not apply to prohibitions in paragraphs (a) and (b)", refs := [⟨UsLaw.Cfr.T15.«s744.4», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s744.4», "b", some 1⟩], quote := "No License Exceptions apply to the" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.4», "d/1", some 4⟩, rules := [{ kind := .duty, who := "BIS", what := "deny license when export, reexport, or transfer makes material contribution", quote := "When an export, reexport, or transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.4», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.4», "d/2/i", some 6⟩, rules := [{ kind := .other, who := "BIS", what := "consider specific nature of end-use", quote := "specific nature of the end-use" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.4», "d/2/ii", some 7⟩, rules := [{ kind := .other, who := "BIS", what := "consider significance of contribution to chemical or biological weapons", quote := "significance of the export, reexport, or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.4», "d/2/iii", some 8⟩, rules := [{ kind := .other, who := "BIS", what := "consider nonproliferation credentials of importing country or transfer country", quote := "nonproliferation credentials of the importing country" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.4», "d/2/iv", some 9⟩, rules := [{ kind := .other, who := "BIS", what := "consider types of assurances or guarantees against proliferation activities", quote := "types of assurances or guarantees against" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.4», "d/2/v", some 10⟩, rules := [{ kind := .other, who := "BIS", what := "consider existence of pre-existing contract", quote := "existence of a pre-existing contract" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s744_5 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s744.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s744.5», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "export, reexport, or transfer in-country technology without license", cond := ["known item is for foreign maritime nuclear propulsion project"], quote := "you may not export, reexport, or" },
-        { kind := .effect, who := "technology", what := "covers technology relating to maritime nuclear propulsion plants and special facilities", quote := "prohibition applies to any technology relating" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.5», "b", some 1⟩, rules := [{ kind := .exemption, who := "person", what := "part 740 license exceptions do not apply to paragraph (a)", refs := [⟨UsLaw.Cfr.T15.«s744.5», "a", some 0⟩], quote := "exceptions provided in part 740 of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.5», "c", some 2⟩, rules := [{ kind := .purpose, who := "United States Government", what := "foreign naval nuclear propulsion participation is not authorized absent § 123(d) agreement", refs := [⟨UsLaw.Usc.T42.«s2153», "d", some 12⟩], quote := "policy of the United States Government" },
-        { kind := .purpose, who := "United States Government", what := "encourage civil maritime nuclear propulsion participation in friendly countries without naval disclosure", quote := "policy of the United States Government to encourage" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s700.15», "a", some 0⟩, rules := [{ kind := .duty, who := "a person", what := "use rated orders with suppliers for needed industrial resources", refs := [⟨UsLaw.Cfr.T15.«s700.12», "", none⟩, ⟨UsLaw.Cfr.T15.«s700.17», "", none⟩], quote := "must use rated orders with suppliers to" },
+        { kind := .duty, who := "a person", what := "include on rated order all elements in section 700.12", refs := [⟨UsLaw.Cfr.T15.«s700.12», "", none⟩], quote := "All elements of a rated order outlined" },
+        { kind := .duty, who := "a person", what := "use priority rating indicated on customer's rated order", exc := ["otherwise provided in this part or Commerce directed"], refs := [⟨UsLaw.Cfr.T15.«s700.17», "", none⟩], quote := "must use the priority rating indicated on" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.15», "b", some 1⟩, rules := [{ kind := .duty, who := "a person", what := "include required elements on each successive order throughout chain", refs := [⟨UsLaw.Cfr.T15.«s700.12», "", none⟩], quote := "required elements of a rated order outlined" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.15», "c", some 2⟩, rules := [{ kind := .duty, who := "a person", what := "use rated orders to obtain resources for emergency preparedness", quote := "must use rated orders with suppliers to" },
+        { kind := .duty, who := "a person", what := "require supplier acceptance or rejection within order's time limit", quote := "must require acceptance or rejection, and transmission" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s744_6 : Coverage :=
-  { sec := UsLaw.Cfr.T15.«s744.6»,
+noncomputable def c_s700_16 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.16»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "a", some 0⟩, rules := [{ kind := .effect, who := "U.S. persons", what := "section applies only if underlying activities not subject to other federal license", quote := "apply only to the extent" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "U.S. person", what := "support nuclear explosive device activities in unlisted country without license", refs := [⟨UsLaw.Cfr.T15.«s744.6», "b/6", some 7⟩], quote := "No “U.S. person” may, without" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "U.S. person", what := "support missile activities in D:4 or E:2 country without license", refs := [⟨UsLaw.Cfr.T15.«s744.6», "b/6", some 7⟩], quote := "No “U.S. person” may, without" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "U.S. person", what := "support chemical or biological weapons activities worldwide without license", refs := [⟨UsLaw.Cfr.T15.«s744.6», "b/6", some 7⟩], quote := "No “U.S. person” may, without" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "U.S. person", what := "support whole plant chemical precursor facilities without license", refs := [⟨UsLaw.Cfr.T15.«s744.6», "b/6", some 7⟩], quote := "No “U.S. person” may, without" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "b/5", some 6⟩, rules := [{ kind := .prohibition, who := "U.S. person", what := "support military-intelligence end use or user without license", refs := [⟨UsLaw.Cfr.T15.«s744.6», "b/6", some 7⟩, ⟨UsLaw.Cfr.T15.«s744.22», "f", some 5⟩], quote := "No “U.S. person” may, without" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "b/6/i", some 8⟩, rules := [{ kind := .definition, who := "support", what := "shipping foreign items known for prohibited end uses or users", refs := [⟨UsLaw.Cfr.T15.«s744.6», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/2", some 3⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/3", some 4⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/4", some 5⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/5", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "b/6/ii", some 9⟩, rules := [{ kind := .definition, who := "support", what := "transferring foreign items in-country known for prohibited end uses", refs := [⟨UsLaw.Cfr.T15.«s744.6», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/2", some 3⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/3", some 4⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/4", some 5⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/5", some 6⟩], quote := "Transferring (in-country) any item not" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "b/6/iii", some 10⟩, rules := [{ kind := .definition, who := "support", what := "facilitating foreign shipment, transmission, or transfer", refs := [⟨UsLaw.Cfr.T15.«s744.6», "b/6/i", some 8⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/6/ii", some 9⟩], quote := "Facilitating such shipment, transmission, or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "b/6/iv", some 11⟩, rules := [{ kind := .definition, who := "support", what := "performing contracts, service, or employment assisting prohibited end uses", refs := [⟨UsLaw.Cfr.T15.«s744.6», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/2", some 3⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/3", some 4⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/4", some 5⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/5", some 6⟩], quote := "Performing any contract, service, or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "c/1", some 13⟩, rules := [{ kind := .power, who := "BIS", what := "inform U.S. persons that license is required for potential support", refs := [⟨UsLaw.Cfr.T15.«s744.6», "b/6", some 7⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/2", some 3⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/3", some 4⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/4", some 5⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/5", some 6⟩], quote := "BIS may inform “U.S. persons,”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "c/2", some 14⟩, rules := [{ kind := .duty, who := "U.S. person", what := "obtain license for specified advanced IC or semiconductor equipment activities", refs := [⟨UsLaw.Cfr.T15.«s744.6», "c/2/i", some 15⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/ii", some 16⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/iii", some 17⟩], quote := "license is required for shipping," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "c/2/i", some 15⟩, rules := [{ kind := .effect, who := "U.S. person", what := "advanced-node IC development or production items require license", quote := "To or within Macau or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "c/2/ii", some 16⟩, rules := [{ kind := .effect, who := "U.S. person", what := "category 3 CCL items for IC development or production require license", quote := "Category 3 items for “development”" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "c/2/iii", some 17⟩, rules := [{ kind := .effect, who := "U.S. person", what := "semiconductor manufacturing equipment items require license", quote := "Semiconductor manufacturing equipment. To or within" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "c/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "c/3/A", some 19⟩, rules := [{ kind := .effect, who := "person", what := "controls apply to authorizing shipment, transmittal, or transfer", refs := [⟨UsLaw.Cfr.T15.«s744.6», "c/2/i", some 15⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/ii", some 16⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/iii", some 17⟩], quote := "Authorize the shipment, transmittal, or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "c/3/B", some 20⟩, rules := [{ kind := .effect, who := "person", what := "controls apply to conducting delivery of items", refs := [⟨UsLaw.Cfr.T15.«s744.6», "c/2/i", some 15⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/ii", some 16⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/iii", some 17⟩], quote := "Conduct the delivery, by shipment," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "c/3/C", some 21⟩, rules := [{ kind := .effect, who := "person", what := "controls apply to servicing items", refs := [⟨UsLaw.Cfr.T15.«s744.6», "c/2/i", some 15⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/ii", some 16⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/iii", some 17⟩], quote := "Service, including maintaining, repairing, overhauling," }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "ii", some 22⟩, rules := [{ kind := .exemption, who := "U.S. persons", what := "no license exceptions apply to specified prohibitions", refs := [⟨UsLaw.Cfr.T15.«s744.6», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/2", some 3⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/3", some 4⟩, ⟨UsLaw.Cfr.T15.«s744.6», "b/4", some 5⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2", some 14⟩], quote := "No license exceptions apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "ii/1", some 23⟩, rules := [{ kind := .exemption, who := "U.S. person", what := "administrative, clerical, published, fundamental research, or law enforcement activities excluded", refs := [⟨UsLaw.Cfr.T15.«s744.6», "c/2/i", some 15⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/ii", some 16⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/iii", some 17⟩], quote := "do not extend to “U.S." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "ii/2", some 24⟩, rules := [{ kind := .exemption, who := "U.S. person", what := "government employees and contractors may support military-intelligence end uses officially", refs := [⟨UsLaw.Cfr.T15.«s744.6», "b/5", some 6⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/iii", some 17⟩], quote := "“U.S. persons” who are employees" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "ii/3", some 25⟩, rules := [{ kind := .exemption, who := "production", what := "term does not apply to non-altering back-end steps", refs := [⟨UsLaw.Cfr.T15.«s744.6», "c/2/i", some 15⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/ii", some 16⟩], quote := "does not apply to back-end" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "ii/4/i", some 27⟩, rules := [{ kind := .exemption, who := "natural U.S. person", what := "working for qualifying U.S. or allied company excluded", refs := [⟨UsLaw.Cfr.T15.«s744.6», "c/2/i", some 15⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/ii", some 16⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/iii", some 17⟩], quote := "do not apply to a" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "ii/4/ii", some 28⟩, rules := [{ kind := .duty, who := "natural U.S. person", what := "comply with controls when working for non-qualifying company", refs := [⟨UsLaw.Cfr.T15.«s744.6», "ii/4/i", some 27⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/i", some 15⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/ii", some 16⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/iii", some 17⟩], quote := "must comply with the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "ii/5", some 29⟩, rules := [{ kind := .exemption, who := "U.S. person", what := "servicing excluded unless at advanced-node integrated circuit production facility", refs := [⟨UsLaw.Cfr.T15.«s744.6», "c/2/iii", some 17⟩, ⟨UsLaw.Cfr.T15.«s744.6», "c/2/i", some 15⟩], quote := "does not apply to servicing" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "ii/5/i", some 30⟩, rules := [{ kind := .effect, who := "BIS", what := "presume denial for specified Macau or D:5 destination applications", exc := ["ii/5/ii"], refs := [⟨UsLaw.Cfr.T15.«s744.6», "c/2", some 14⟩], quote := "reviewed with a presumption of" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "ii/5/ii", some 31⟩, rules := [{ kind := .effect, who := "BIS", what := "review license applications case-by-case under specified conditions", refs := [⟨UsLaw.Cfr.T15.«s744.6», "ii/5/ii/A", some 32⟩, ⟨UsLaw.Cfr.T15.«s744.6», "ii/5/ii/B", some 33⟩, ⟨UsLaw.Cfr.T15.«s744.6», "ii/5/ii/C", some 34⟩], quote := "reviewed with a case-by-case policy" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "ii/5/ii/A", some 32⟩, rules := [{ kind := .effect, who := "BIS", what := "review specified item applications case-by-case", quote := "For items specified in ECCN" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "ii/5/ii/B", some 33⟩, rules := [{ kind := .effect, who := "BIS", what := "review functionally equivalent item applications case-by-case", refs := [⟨UsLaw.Cfr.T15.«s744.6», "c/2", some 14⟩], quote := "where there is an item" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s744.6», "ii/5/ii/C", some 34⟩, rules := [{ kind := .effect, who := "BIS", what := "review other non-presumption applications case-by-case", refs := [⟨UsLaw.Cfr.T15.«s744.6», "ii/5/i", some 30⟩, ⟨UsLaw.Cfr.T15.«s744.6», "ii/5/ii/A", some 32⟩, ⟨UsLaw.Cfr.T15.«s744.6», "ii/5/ii/B", some 33⟩], quote := "For all other applications not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
+      { loc := ⟨UsLaw.Cfr.T15.«s700.16», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.16», "a/1", some 1⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "change or cancel priority rating on rated order by official action", refs := [⟨UsLaw.Cfr.T15.«s700.16», "a", some 0⟩], quote := "An official action of the Department of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.16», "a/2", some 2⟩, rules := [{ kind := .power, who := "person placing rated order", what := "change or cancel priority rating on rated order by written notice", refs := [⟨UsLaw.Cfr.T15.«s700.16», "a", some 0⟩], quote := "Written notification from the person who placed" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.16», "b", some 3⟩, rules := [{ kind := .duty, who := "supplier", what := "give appropriate preferential treatment as of receipt date of change", when := "unrated becomes rated or DO changes to DX", quote := "supplier must give the appropriate preferential treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.16», "c", some 4⟩, rules := [{ kind := .effect, who := "amendment significantly altering production or delivery schedule", what := "constitutes a new rated order as of date of receipt", refs := [⟨UsLaw.Cfr.T15.«s700.13», "", none⟩], quote := "shall constitute a new rated order as" },
+        { kind := .duty, who := "supplier", what := "accept or reject amended order according to § 700.13", refs := [⟨UsLaw.Cfr.T15.«s700.13», "", none⟩], quote := "supplier must accept or reject the amended" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.16», "d", some 5⟩, rules := [{ kind := .effect, who := "listed amendment", what := "does not constitute a new rated order", quote := "following amendments do not constitute a new" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.16», "e", some 6⟩, rules := [{ kind := .duty, who := "person", what := "cancel placed rated orders or ratings when items no longer needed", quote := "must cancel any rated orders that the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.16», "f", some 7⟩, rules := [{ kind := .duty, who := "person", what := "promptly notify suppliers of rating addition, change, or cancellation", when := "adding, changing, or cancelling rating", quote := "promptly notify all suppliers to whom the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def all : List Coverage := [c_s719_6, c_s719_7, c_s719_8, c_s719_9, c_s720_1, c_s720_2, c_s720_3, c_s720_4, c_s721_1, c_s721_2, c_s721_3, c_s730_1, c_s730_10, c_s730_2, c_s730_3, c_s730_4, c_s730_5, c_s730_6, c_s730_7, c_s730_8, c_s730_9, c_s732_1, c_s732_2, c_s732_3, c_s732_4, c_s732_5, c_s732_6, c_s734_1, c_s734_10, c_s734_11, c_s734_12, c_s734_13, c_s734_14, c_s734_15, c_s734_16, c_s734_17, c_s734_18, c_s734_19, c_s734_2, c_s734_20, c_s734_3, c_s734_4, c_s734_5, c_s734_6, c_s734_7, c_s734_8, c_s734_9, c_s736_1, c_s736_2, c_s738_1, c_s738_2, c_s738_3, c_s738_4, c_s740_1, c_s740_10, c_s740_11, c_s740_12, c_s740_13, c_s740_14, c_s740_15, c_s740_16, c_s740_17, c_s740_18, c_s740_19, c_s740_2, c_s740_20, c_s740_21, c_s740_22, c_s740_23, c_s740_24, c_s740_25, c_s740_26, c_s740_28, c_s740_3, c_s740_4, c_s740_5, c_s740_6, c_s740_7, c_s740_8, c_s740_9, c_s742_1, c_s742_11, c_s742_13, c_s742_14, c_s742_15, c_s742_17, c_s742_18, c_s742_19, c_s742_2, c_s742_3, c_s742_4, c_s742_5, c_s742_6, c_s742_7, c_s742_8, c_s742_9, c_s743_1, c_s743_10, c_s743_2, c_s743_3, c_s743_4, c_s743_5, c_s743_7, c_s743_8, c_s743_9, c_s744_1, c_s744_11, c_s744_15, c_s744_16, c_s744_17, c_s744_19, c_s744_2, c_s744_21, c_s744_22, c_s744_23, c_s744_24, c_s744_3, c_s744_4, c_s744_5, c_s744_6]
+noncomputable def c_s700_17 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "a/1", some 1⟩, rules := [{ kind := .duty, who := "person", what := "use rated orders to obtain physically incorporated items and scrap", refs := [⟨UsLaw.Cfr.T15.«s700.17», "a", some 0⟩], quote := "Items which will be physically incorporated into" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person", what := "use rated orders to obtain packaging materials for finished items", refs := [⟨UsLaw.Cfr.T15.«s700.17», "a", some 0⟩], quote := "Containers or other packaging materials required to" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "a/3", some 3⟩, rules := [{ kind := .duty, who := "person", what := "use rated orders to obtain non-employment services needed", refs := [⟨UsLaw.Cfr.T15.«s700.17», "a", some 0⟩], quote := "Services, other than contracts of employment, needed" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "a/4", some 4⟩, rules := [{ kind := .duty, who := "person", what := "use rated orders to obtain MRO needed to produce finished items", refs := [⟨UsLaw.Cfr.T15.«s700.17», "a", some 0⟩], quote := "MRO needed to produce the finished items" },
+        { kind := .duty, who := "person", what := "include symbol H7 along with customer rating symbol for MRO", refs := [⟨UsLaw.Cfr.T15.«s700.17», "a", some 0⟩], quote := "priority rating used must contain the program" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "b/1", some 6⟩, rules := [{ kind := .duty, who := "person", what := "place inventory replacement order within ninety days of inventory use", when := "replacing inventory used for rated order", amt := "90 days", refs := [⟨UsLaw.Cfr.T15.«s700.17», "b", some 5⟩], quote := "order must be placed within ninety (90)" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "b/2", some 7⟩, rules := [{ kind := .duty, who := "person", what := "use DO symbol and customer program symbol on inventory order", refs := [⟨UsLaw.Cfr.T15.«s700.17», "b", some 5⟩], quote := "DO rating symbol and the program identification" },
+        { kind := .prohibition, who := "person", what := "use DX rating symbol for inventory replacement", refs := [⟨UsLaw.Cfr.T15.«s700.17», "b", some 5⟩], quote := "DX rating symbol may not be used" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "b/3", some 8⟩, rules := [{ kind := .permission, who := "person", what := "combine rated orders using symbol H1 if program symbols differ", refs := [⟨UsLaw.Cfr.T15.«s700.17», "b", some 5⟩], quote := "rated orders may be combined. In this" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "c", some 9⟩, rules := [{ kind := .permission, who := "person", what := "combine DX and DO rated orders if items identified separately", refs := [⟨UsLaw.Cfr.T15.«s700.17», "c", some 9⟩], quote := "may combine DX and DO rated orders" },
+        { kind := .duty, who := "person", what := "use program symbol H1 if different symbols on equal priority", refs := [⟨UsLaw.Cfr.T15.«s700.17», "c", some 9⟩], quote := "person must use the program identification symbol" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "d/1", some 11⟩, rules := [{ kind := .permission, who := "person", what := "combine rated and unrated order quantities on one purchase order", cond := ["rated quantities identified", "§ 700.12 elements included"], refs := [⟨UsLaw.Cfr.T15.«s700.17», "d/1/i", some 12⟩, ⟨UsLaw.Cfr.T15.«s700.17», "d/1/ii", some 13⟩, ⟨UsLaw.Cfr.T15.«s700.12», "", none⟩], quote := "may combine rated and unrated order quantities" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "d/1/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "d/1/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "d/2", some 14⟩, rules := [{ kind := .duty, who := "supplier", what := "accept or reject rated portion of combined order under § 700.13", refs := [⟨UsLaw.Cfr.T15.«s700.13», "", none⟩], quote := "supplier must accept or reject the rated" },
+        { kind := .duty, who := "supplier", what := "give preferential treatment only to rated quantities", quote := "give preferential treatment only to the rated" },
+        { kind := .prohibition, who := "person", what := "use part to give preferential treatment to unrated portion", quote := "part may not be used to give" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "d/3", some 15⟩, rules := [{ kind := .right, who := "supplier", what := "submit request for adjustment or exception under § 700.80", refs := [⟨UsLaw.Cfr.T15.«s700.80», "", none⟩], quote := "may submit a request for adjustment or" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "e", some 16⟩, rules := [{ kind := .permission, who := "person", what := "place rated order for minimum commercially procurable quantity", quote := "may place a rated order for the" },
+        { kind := .duty, who := "person", what := "combine rated orders if possible to obtain minimum procurable quantities", refs := [⟨UsLaw.Cfr.T15.«s700.17», "c", some 9⟩], quote := "must combine rated orders as provided in" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.17», "f", some 17⟩, rules := [{ kind := .exemption, who := "person", what := "not required to place priority rating on order under threshold", cond := ["timely delivery obtainable without rating"], amt := "$125,000", quote := "not required to place a priority rating" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s700_18 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "place rated order", exc := ["recipient of order, explicitly authorized, or permitted by part"], quote := "person may not place a rated order" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "a/2/i", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "use rated order for delivery earlier than needed", refs := [⟨UsLaw.Cfr.T15.«s700.18», "a/2", some 2⟩], quote := "Delivery on a date earlier than needed" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "a/2/ii", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use rated order for greater quantity than needed", exc := ["to obtain minimum procurable quantity"], refs := [⟨UsLaw.Cfr.T15.«s700.18», "a/2", some 2⟩], quote := "greater quantity of the item than needed" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "a/2/iii", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "use rated order for items in advance of order receipt", exc := ["specifically authorized by Commerce"], refs := [⟨UsLaw.Cfr.T15.«s700.18», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s700.51», "c", some 7⟩], quote := "Items in advance of the receipt of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "a/2/iv/A", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "use rated order for plant improvement items", exc := ["physically incorporated into rated construction project", "specific rating authority obtained"], refs := [⟨UsLaw.Cfr.T15.«s700.18», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s700.18», "a/2/iv", some 6⟩], quote := "Items for plant improvement, expansion, or construction" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "a/2/iv/B", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "use rated order for production or construction equipment", exc := ["specific rating authority obtained"], refs := [⟨UsLaw.Cfr.T15.«s700.18», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s700.18», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T15.«s700.51», "", none⟩], quote := "Production or construction equipment or items to" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "a/2/v", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "use rated order for chemical or biological warfare items", exc := ["authorized by President or Secretary of Defense"], refs := [⟨UsLaw.Cfr.T15.«s700.18», "a/2", some 2⟩], quote := "Any items related to the development" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "a/3", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "place separate rated orders solely for minimum quantities covering multiples", quote := "Separate rated orders may not be placed" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "b", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "place rated order for listed specific items", exc := ["authorized by Commerce official action"], refs := [⟨UsLaw.Cfr.T15.«s700.18», "b/1", some 12⟩, ⟨UsLaw.Cfr.T15.«s700.18», "b/2", some 13⟩, ⟨UsLaw.Cfr.T15.«s700.18», "b/3", some 14⟩, ⟨UsLaw.Cfr.T15.«s700.18», "b/4", some 15⟩, ⟨UsLaw.Cfr.T15.«s700.18», "b/5", some 16⟩, ⟨UsLaw.Cfr.T15.«s700.18», "b/6", some 17⟩, ⟨UsLaw.Cfr.T15.«s700.18», "b/7", some 18⟩, ⟨UsLaw.Cfr.T15.«s700.18», "b/8", some 19⟩], quote := "no person may place a rated order" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "b/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "b/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "b/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "b/4", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "b/5", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "b/6", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "b/7", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.18», "b/8", some 19⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s700_2 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.2», "a", some 0⟩, rules := [{ kind := .effect, who := "national defense and energy programs", what := "eligible for priorities and allocations support as determined by Determination Department", quote := "eligible for priorities and allocations support" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.2», "b", some 1⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "exercise priorities and allocations authority to ensure timely delivery", quote := "exercise priorities and allocations authority to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.2», "c", some 2⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "delegate authority to place priority ratings to government agencies", quote := "delegated authority to place priority ratings" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s700_20 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.20», "a", some 0⟩, rules := [{ kind := .power, who := "Defense Production Act section 101(c)", what := "authorize priority ratings for projects maximizing domestic energy supplies", quote := "authorizes the use of priority ratings for" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.20», "b", some 1⟩, rules := [{ kind := .definition, who := "projects which maximize domestic energy supplies", what := "projects maintaining or furthering energy operations, conservation, or facilities construction", quote := "Projects which maximize domestic energy supplies include" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s700_21 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.21», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "request priority rating authority from DOE for energy supplies", quote := "person may request priority rating authority for" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.21», "b", some 1⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "determine scarcity and need for priorities authority", when := "DOE notifies Commerce that project qualifies", quote := "Department of Commerce will determine whether the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.21», "b/1", some 2⟩, rules := [{ kind := .definition, who := "scarcity", what := "unusual difficulty in obtaining supplies timely for energy project", quote := "Scarcity implies an unusual difficulty in" },
+        { kind := .power, who := "Department of Commerce", what := "consider listed factors in determining scarcity", refs := [⟨UsLaw.Cfr.T15.«s700.21», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T15.«s700.21», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T15.«s700.21», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T15.«s700.21», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T15.«s700.21», "b/1/v", some 7⟩, ⟨UsLaw.Cfr.T15.«s700.21», "b/1/vi", some 8⟩, ⟨UsLaw.Cfr.T15.«s700.21», "b/1/vii", some 9⟩, ⟨UsLaw.Cfr.T15.«s700.21», "b/1/viii", some 10⟩], quote := "Department of Commerce may consider factors such" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.21», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.21», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.21», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.21», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.21», "b/1/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.21», "b/1/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.21», "b/1/vii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.21», "b/1/viii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.21», "b/2", some 11⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "consider alternative supply solutions and other measures", quote := "Department of Commerce may consider alternative supply" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.21», "c", some 12⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "advise DOE whether two findings have been satisfied | after: Commerce conducts its analysis", refs := [⟨UsLaw.Cfr.T15.«s700.21», "c", some 12⟩], quote := "advise the Department of Energy whether" },
+        { kind := .power, who := "Department of Commerce", what := "authorize DOE to grant priority rating to applicant", cond := ["findings are satisfied"], refs := [⟨UsLaw.Cfr.T15.«s700.21», "c", some 12⟩], quote := "authorize the Department of Energy to grant" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.21», "d", some 13⟩, rules := [{ kind := .other, who := "Department of Energy", what := "published procedures and criteria for findings in 10 CFR part 216", quote := "regulation setting forth the procedures and criteria" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s700_3 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.3», "a", some 0⟩, rules := [{ kind := .effect, who := "rated orders", what := "take precedence over all unrated orders to meet delivery dates", quote := "take precedence over all unrated orders" },
+        { kind := .effect, who := "DX rated orders", what := "take precedence over DO rated orders", quote := "DX rated orders take precedence over DO" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.3», "b", some 1⟩, rules := [{ kind := .duty, who := "persons receiving rated orders", what := "give rated orders preferential treatment as required by this part", quote := "give them preferential treatment as required" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.3», "c", some 2⟩, rules := [{ kind := .duty, who := "persons filling rated orders", what := "schedule rated orders to ensure delivery by required date", quote := "scheduled to the extent possible to" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.3», "d", some 3⟩, rules := [{ kind := .duty, who := "persons receiving rated orders", what := "place rated orders with suppliers for needed industrial resources", quote := "place rated orders with their suppliers" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.3», "e", some 4⟩, rules := [{ kind := .prohibition, who := "persons", what := "place priority rating on orders", exc := ["received rated order, explicitly authorized, or permitted by part"], quote := "place a priority rating on orders only" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s700_30 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.30», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.30», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Department of Commerce", what := "use allocation orders", exc := ["supply insufficient for defense or prolonged disruption caused"], refs := [⟨UsLaw.Cfr.T15.«s700.30», "a", some 0⟩], quote := "Be used only when there is insufficient" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.30», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Department of Commerce", what := "use allocation orders to ration materials or services at retail", refs := [⟨UsLaw.Cfr.T15.«s700.30», "a", some 0⟩], quote := "Not be used to ration materials or" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.30», "b", some 3⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "distribute allocation orders equitably among suppliers", when := "allocation orders are used", refs := [⟨UsLaw.Cfr.T15.«s700.30», "b", some 3⟩], quote := "distributed equitably among the suppliers of the" },
+        { kind := .prohibition, who := "Department of Commerce", what := "require person to relinquish disproportionate share of civilian market", when := "allocation orders are used", refs := [⟨UsLaw.Cfr.T15.«s700.30», "b", some 3⟩], quote := "not require any person to relinquish a" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s700_31 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.31», "", none⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "develop plan before using allocations authority for supply problem", refs := [⟨UsLaw.Cfr.T15.«s700.31», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s700.31», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s700.31», "c", some 2⟩, ⟨UsLaw.Cfr.T15.«s700.31», "d", some 3⟩, ⟨UsLaw.Cfr.T15.«s700.31», "e", some 4⟩, ⟨UsLaw.Cfr.T15.«s700.31», "f", some 5⟩, ⟨UsLaw.Cfr.T15.«s700.31», "g", some 6⟩, ⟨UsLaw.Cfr.T15.«s700.31», "h", some 7⟩], quote := "Before the Department of Commerce uses its" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.31», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.31», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.31», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.31», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.31», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.31», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.31», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.31», "h", some 7⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s700_32 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.32», "", none⟩, rules := [{ kind := .prohibition, who := "Department of Commerce", what := "use allocation action to control civilian market material distribution", exc := ["conditions of paragraphs (a), (b), (c) met"], refs := [⟨UsLaw.Cfr.T15.«s700.32», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s700.32», "b", some 3⟩, ⟨UsLaw.Cfr.T15.«s700.32», "c", some 4⟩], quote := "No allocation action by the Department of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.32», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "make written finding of scarce essential material and dislocation hardship", refs := [⟨UsLaw.Cfr.T15.«s700.32», "", none⟩, ⟨UsLaw.Cfr.T15.«s700.32», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s700.32», "a/2", some 2⟩], quote := "Secretary has made a written finding that" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.32», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.32», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.32», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit finding for President's approval through designated Assistants", refs := [⟨UsLaw.Cfr.T15.«s700.32», "", none⟩], quote := "Secretary has submitted the finding for the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.32», "c", some 4⟩, rules := [{ kind := .effect, who := "President", what := "must approve finding before civilian distribution allocation action", refs := [⟨UsLaw.Cfr.T15.«s700.32», "", none⟩], quote := "President has approved the finding" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.32», "d", some 5⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Commerce or designee", scope := "/us/cfr/t15/s700.32", quote := "“Secretary” means the Secretary of Commerce or" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s700_33 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.33», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.33», "a", some 0⟩, rules := [{ kind := .definition, who := "set-aside", what := "official action requiring person reserve capacity for rated orders", quote := "set-aside is an official action that requires" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.33», "b", some 1⟩, rules := [{ kind := .definition, who := "directive", what := "official action requiring person take or refrain from certain actions", quote := "directive is an official action that requires" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.33», "c", some 2⟩, rules := [{ kind := .definition, who := "allotment", what := "official action specifying maximum quantity authorized for defense use", quote := "allotment is an official action that specifies" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s700_34 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.34», "", none⟩, rules := [{ kind := .permission, who := "Department of Commerce", what := "issue allocation orders directly, by constructive notice, or temporary rule", quote := "Allocation orders may be issued directly to" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.34», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "include detailed description of required allocation action in order", refs := [⟨UsLaw.Cfr.T15.«s700.34», "a/1", some 1⟩], quote := "detailed description of the required allocation" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.34», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "include specific start and end calendar dates in order", refs := [⟨UsLaw.Cfr.T15.«s700.34», "a/2", some 2⟩], quote := "Specific start and end calendar dates for" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.34», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "include national defense certification statement in directly issued order", refs := [⟨UsLaw.Cfr.T15.«s700.34», "b/1", some 4⟩], quote := "statement that reads in substance: “This is" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.34», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "include signature or name of authorized official on direct order", refs := [⟨UsLaw.Cfr.T15.«s700.34», "b/2", some 5⟩], quote := "written signature on a manually placed order" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.34», "c", some 6⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "include certification statement and signature in published notice order", refs := [⟨UsLaw.Cfr.T15.«s700.34», "c", some 6⟩], quote := "Elements to be included in an allocation" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.34», "d", some 7⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "include statement, signature, and listed elements in temporary final rule", refs := [⟨UsLaw.Cfr.T15.«s700.34», "d", some 7⟩, ⟨UsLaw.Cfr.T15.«s700.34», "d/i", some 8⟩, ⟨UsLaw.Cfr.T15.«s700.34», "d/ii", some 9⟩, ⟨UsLaw.Cfr.T15.«s700.34», "d/iii", some 10⟩, ⟨UsLaw.Cfr.T15.«s700.34», "d/iv", some 11⟩], quote := "Elements to include in an allocation order" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.34», "d/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.34», "d/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.34», "d/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.34», "d/iv", some 11⟩, rules := [] }],
+    worded := [none, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s700_35 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.35», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "accept and comply with every allocation order received", exc := ["otherwise specified in section"], refs := [⟨UsLaw.Cfr.T15.«s700.35», "", none⟩], quote := "person shall accept and comply with every" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.35», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "discriminate against an allocation order in any manner", quote := "person shall not discriminate against an allocation" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.35», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "immediately notify Office and explain when unable to comply fully", cond := ["unable to comply fully with allocation order"], refs := [⟨UsLaw.Cfr.T15.«s700.35», "c", some 2⟩], quote := "person must notify the Office of Strategic" },
+        { kind := .duty, who := "person", what := "provide written or electronic confirmation within one working day", cond := ["notification is given verbally"], amt := "1 working day", refs := [⟨UsLaw.Cfr.T15.«s700.35», "c", some 2⟩], quote := "confirmation must be provided within one working" },
+        { kind := .duty, who := "person", what := "comply with allocation order to fullest extent possible | until: notified by Commerce order changed or cancelled", refs := [⟨UsLaw.Cfr.T15.«s700.35», "c", some 2⟩], quote := "complying with the order to the fullest" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s700_36 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.36», "", none⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "change or cancel allocation order by official action", refs := [⟨UsLaw.Cfr.T15.«s700.36», "", none⟩], quote := "allocation order may be changed or cancelled" },
+        { kind := .permission, who := "Department of Commerce", what := "provide notice of change or cancellation directly or via Federal Register", refs := [⟨UsLaw.Cfr.T15.«s700.36», "", none⟩], quote := "Notice of such changes or cancellations may" }] }],
+    worded := [none] }
+
+noncomputable def c_s700_50 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.50», "a", some 0⟩, rules := [{ kind := .procedure, who := "person", what := "contact contract administration officer or DOC", when := "problems occur", quote := "should immediately contact the appropriate contract" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.50», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "person", what := "seek special priorities assistance from Delegate Agency", cond := ["order placed by Delegate Agency"], quote := "should be sought from the Delegate" },
+        { kind := .power, who := "Delegate Agency", what := "forward request to Department of Commerce", cond := ["unable to resolve problem", "additional assistance warranted"], quote := "may forward the request to the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.50», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "person", what := "seek special priorities assistance from Department of Commerce", cond := ["order placed by other authorized persons"], quote := "should be sought from the Department" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.50», "b", some 3⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "provide special priorities assistance consistent with this part", quote := "may be provided for any reason" },
+        { kind := .power, who := "Department of Commerce", what := "forward request to another agency for action", cond := ["unable to resolve problem", "additional assistance warranted"], refs := [⟨UsLaw.Cfr.T15.«s700.10», "c", some 2⟩], quote := "may forward the request to another" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.50», "c", some 4⟩, rules := [{ kind := .procedure, who := "person", what := "submit request on Form BIS-999 to representative or DOC", refs := [⟨UsLaw.Cfr.T15.«s700.50», "c", some 4⟩], quote := "must be submitted on Form BIS-999" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s700_51 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "a", some 0⟩, rules := [{ kind := .right, who := "person", what := "request authority to use priority rating", cond := ["rated order likely delayed", "items not normally rated"], quote := "may request the authority to use" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "b", some 4⟩, rules := [{ kind := .right, who := "person", what := "request authority to use priority rating", cond := ["lacking rating authority", "unable to ensure timely delivery"], quote := "may request the authority to use" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "person", what := "submit request on Form BIS-999 to DOC", refs := [⟨UsLaw.Cfr.T15.«s700.50», "c", some 4⟩], quote := "must be submitted on Form BIS-999" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "b/2", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "use priority rating authority request for unapproved programs", refs := [⟨UsLaw.Cfr.T15.«s700.55», "", none⟩, ⟨UsLaw.Cfr.T15.«s700.57», "", none⟩, ⟨UsLaw.Cfr.T15.«s700.58», "", none⟩], quote := "may be used only to support" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "c/1", some 8⟩, rules := [{ kind := .procedure, who := "person", what := "submit request for equipment authority to Delegate Agency or DOC", quote := "must be submitted to the appropriate" },
+        { kind := .procedure, who := "person", what := "submit request on Form DD 691 to DOD", cond := ["supporting DOD approved programs"], quote := "should be submitted to the Department" },
+        { kind := .procedure, who := "person", what := "submit request on Form BIS-999", exc := ["supporting DOD approved programs"], quote := "All other requests should be submitted" },
+        { kind := .power, who := "Delegate Agency", what := "forward request to Department of Commerce", cond := ["unable to resolve problem or authorize"], quote := "may forward the request to the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "c/2", some 9⟩, rules := [{ kind := .permission, who := "person", what := "use rated order to purchase or lease equipment", cond := ["priority rating authorized for equipment"], quote := "may be used either to purchase" },
+        { kind := .prohibition, who := "person", what := "lease equipment from unauthorized persons", cond := ["priority rating used to lease equipment"], exc := ["lessor engages in leasing", "willing to lease"], quote := "may be leased only from a" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "d/1", some 11⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "authorize priority rating in advance of rated prime contract", cond := ["to promote national defense", "upon specific request"], quote := "may authorize a person to place" },
+        { kind := .duty, who := "person", what := "obtain sponsorship of advance rating request", cond := ["requesting advance rating authority"], quote := "must obtain sponsorship of the request" },
+        { kind := .duty, who := "person", what := "assume business risk associated with advance rated orders", quote := "shall also assume any business risk" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "d/2", some 12⟩, rules := [{ kind := .duty, who := "person", what := "state specified liability and commitment disclaimer in request", quote := "must state the following in the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "d/3", some 13⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "consider specified criteria when reviewing advance requests", quote := "will consider, among other things, the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "d/3/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "d/3/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "d/3/iii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "d/3/iv", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "d/3/v", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "d/4", some 19⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "require periodic reports on use of advance rating authority", quote := "may require periodic reports on the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.51», "d/5", some 20⟩, rules := [{ kind := .duty, who := "person", what := "promptly notify suppliers that advance priority rating is cancelled", cond := ["rated prime contract not issued"], quote := "shall promptly notify all suppliers who" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s700_52 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.52», "a", some 0⟩, rules := [{ kind := .other, who := "Department of Commerce", what := "provides special priorities assistance in specified situations", refs := [⟨UsLaw.Cfr.T15.«s700.55», "", none⟩, ⟨UsLaw.Cfr.T15.«s700.57», "", none⟩, ⟨UsLaw.Cfr.T15.«s700.58», "", none⟩], quote := "usually provided in situations where" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.52», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.52», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.52», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.52», "b", some 4⟩, rules := [{ kind := .other, who := "Department of Commerce", what := "provides other specified examples of assistance", quote := "Other examples of special priorities assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.52», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.52», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.52», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.52», "b/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.52», "b/5", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s700_53 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.53», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "establish urgent need and reasonable effort in timely request", quote := "must establish that" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.53», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.53», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s700_54 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.54», "", none⟩, rules := [{ kind := .power, who := "Determination Departments, Delegate Agencies, DOC", what := "provide special priorities assistance at discretion", quote := "provided at the discretion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.54», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.54», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.54», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.54», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.54», "e", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s700_55 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.55», "a", some 0⟩, rules := [{ kind := .procedure, who := "person", what := "submit written determination request to FEMA", cond := ["supporting homeland security, emergency, or infrastructure"], quote := "should submit a request for a" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.55», "b", some 1⟩, rules := [{ kind := .procedure, who := "person", what := "submit written determination request to DOD", cond := ["supporting military, civil transportation, defense stockpiles, space"], quote := "should submit a request for a" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.55», "c", some 2⟩, rules := [{ kind := .procedure, who := "person", what := "submit written determination request to DOE", cond := ["supporting energy production, construction, distribution, or use"], quote := "should submit a request for a" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s700_56 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.56», "a", some 0⟩, rules := [{ kind := .purpose, who := "Department of Commerce", what := "authorize priority ratings to Canada and informal assistance", scope := "United States and Canada", quote := "To promote military assistance to Canada" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.56», "b", some 1⟩, rules := [{ kind := .purpose, who := "Department of Commerce", what := "establish mutual defense industry assistance with Canada", quote := "The joint United States-Canadian military arrangements" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.56», "c", some 2⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "coordinate with Public Works and Government Services Canada", quote := "coordinates with Public Works and Government" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.56», "d", some 3⟩, rules := [{ kind := .procedure, who := "person", what := "inform Canadian supplier of rated order and contact procedures", cond := ["ordering defense items in Canada"], quote := "should inform the Canadian supplier that" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.56», "e", some 4⟩, rules := [{ kind := .right, who := "person in Canada", what := "obtain priority rating authority by applying to PWGSC", cond := ["producing defense items for Canadian government"], quote := "may also obtain priority rating authority" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.56», "f", some 5⟩, rules := [{ kind := .right, who := "person in Canada", what := "apply to PWGSC for special priorities assistance", quote := "may apply to Public Works and" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.56», "g", some 6⟩, rules := [{ kind := .procedure, who := "person in United States", what := "submit request on Form BIS-999 to DOC", cond := ["requiring assistance in obtaining Canadian items"], quote := "must submit a request to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s700_57 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.57», "a", some 0⟩, rules := [{ kind := .purpose, who := "Department of Commerce", what := "authorize ratings and describe informal assistance with foreign nations", quote := "this section provides for authorizing priority" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.57», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "person in foreign nation or international organization", what := "submit assistance or rating authority request to DOD", exc := ["Canada"], quote := "should submit a request for such" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.57», "b/1/i", some 3⟩, rules := [{ kind := .procedure, who := "person", what := "submit request to DOD through US contract representative", cond := ["end product acquired by US Government agency"], quote := "should be submitted to the Department" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.57», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "person", what := "obtain foreign government or international organization sponsorship", cond := ["end product acquired by foreign/international entity"], when := "prior to submission to DOD", quote := "must be sponsored prior to its" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.57», "b/2", some 5⟩, rules := [{ kind := .effect, who := "Department of Defense", what := "forward endorsed request to Department of Commerce", cond := ["request endorsed by DOD"], quote := "will be forwarded to the Department" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.57», "c/1", some 7⟩, rules := [{ kind := .effect, who := "Department of Defense", what := "may request priority delivery under bilateral security arrangements", quote := "allow the Department of Defense to" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.57», "c/2", some 8⟩, rules := [{ kind := .procedure, who := "person in United States", what := "contact DOD DPA Title I Lead for assistance", cond := ["requiring priority delivery in signatory nation"], quote := "should contact the Department of Defense" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.57», "c/3", some 9⟩, rules := [{ kind := .procedure, who := "person in signatory foreign nation", what := "request assistance pursuant to paragraph (b)(1)", refs := [⟨UsLaw.Cfr.T15.«s700.57», "b/1", some 2⟩], quote := "should request assistance in accordance with" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8, some 9] }
+
+noncomputable def c_s700_58 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.58»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.58», "a", some 0⟩, rules := [{ kind := .purpose, who := "Department of Commerce", what := "authorize priority ratings to foreign nations or international organizations", quote := "this section provides for authorizing priority" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.58», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "person in foreign nation or international organization", what := "submit priority rating authority request on BIS-999", cond := ["supporting critical infrastructure protection and restoration"], refs := [⟨UsLaw.Cfr.T15.«s700.50», "c", some 4⟩], quote := "should submit a request for priority" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.58», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "person in foreign nation or international organization", what := "submit national defense determination request to FEMA", cond := ["supporting critical infrastructure protection and restoration"], quote := "should submit a request for a" }] }],
+    worded := [some 0, some 2, some 3] }
+
+noncomputable def c_s700_60 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.60», "a", some 0⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "take official actions to implement or enforce this part", quote := "may, from time-to-time, take specific" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.60», "b", some 1⟩, rules := [{ kind := .other, who := "Department of Commerce", what := "describes official actions and cross-references them", refs := [⟨UsLaw.Cfr.T15.«s700.71», "c", some 4⟩, ⟨UsLaw.Cfr.T15.«s700.62», "", none⟩], quote := "Some of these official actions" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s700_61 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.61», "a", some 0⟩, rules := [{ kind := .definition, who := "rating authorization", what := "official action granting specific priority rating authority", refs := [⟨UsLaw.Cfr.T15.«s700.61», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s700.61», "a/2", some 2⟩], quote := "is an official action granting specific" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.61», "a/1", some 1⟩, rules := [{ kind := .effect, who := "rating authorization", what := "permits person to place priority rating on item order", quote := "Permits a person to place a" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.61», "a/2", some 2⟩, rules := [{ kind := .effect, who := "rating authorization", what := "authorizes person to modify priority rating on orders", quote := "Authorizes a person to modify a" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.61», "b", some 3⟩, rules := [{ kind := .other, who := "person", what := "refers to § 700.51 to request rating authority", refs := [⟨UsLaw.Cfr.T15.«s700.51», "", none⟩], quote := "To request priority rating authority, see" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s700_62 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.62», "a", some 0⟩, rules := [{ kind := .definition, who := "directive", what := "official action requiring person to act or refrain", quote := "is an official action which requires" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.62», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "comply with each directive issued", quote := "must comply with each directive issued" },
+        { kind := .prohibition, who := "person", what := "use or extend directive to obtain items from supplier", exc := ["expressly authorized in directive"], quote := "may not use or extend a" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.62», "c", some 2⟩, rules := [{ kind := .effect, who := "directive", what := "takes precedence over DX, DO, and unrated orders", exc := ["contrary instruction appears in directive"], quote := "take precedence over all DX rated" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s700_63 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.63»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.63», "a", some 0⟩, rules := [{ kind := .definition, who := "letter of understanding", what := "official action reflecting agreement reached by all parties", quote := "is an official action that may" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.63», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Department of Commerce", what := "use letter of understanding to alter scheduling or authorize ratings", quote := "is not used to alter scheduling" },
+        { kind := .effect, who := "letter of understanding", what := "confirms schedules not requiring modifications to rated orders", quote := "used to confirm production or shipping" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s700_70 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.70», "a", some 0⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "take compliance actions to enforce Defense Production Act", quote := "Compliance actions may be taken for" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.70», "b", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "criminal penalty under sections 103 and 705", cond := ["willful violation of specified provisions or actions"], quote := "is a criminal act, punishable as" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s700_71 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.71», "a", some 0⟩, rules := [{ kind := .definition, who := "audits and investigations", what := "examination of books records documents and info", quote := "Audits and investigations are official actions" },
+        { kind := .permission, who := "Department of Commerce", what := "include interviews and systems evaluation", quote := "may also include interviews and a" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.71», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.71», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "define scope and purpose in official action", when := "undertaking audit, investigation, or inquiry", quote := "Define the scope and purpose in" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.71», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "ascertain data not available from other agency", when := "undertaking audit, investigation, or inquiry", quote := "Have ascertained that the information sought" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.71», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.71», "c/1", some 5⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "issue administrative subpoenas requiring appearance and production", refs := [⟨UsLaw.Cfr.T15.«s700.71», "c", some 4⟩], quote := "An administrative subpoena requires a person" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.71», "c/2", some 6⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "issue demand for information", refs := [⟨UsLaw.Cfr.T15.«s700.71», "c", some 4⟩], quote := "A demand for information requires a" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.71», "c/3", some 7⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "issue inspection authorizations", refs := [⟨UsLaw.Cfr.T15.«s700.71», "c", some 4⟩], quote := "An inspection authorization requires a person" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.71», "d", some 8⟩, rules := [{ kind := .exemption, who := "person", what := "produce material only where usually kept", cond := ["certified copies furnished or stipulation entered"], refs := [⟨UsLaw.Cfr.T15.«s700.71», "c/1", some 5⟩, ⟨UsLaw.Cfr.T15.«s700.71», "c/2", some 6⟩], quote := "will not be required at any" },
+        { kind := .permission, who := "person", what := "enter into stipulation as to material content", refs := [⟨UsLaw.Cfr.T15.«s700.71», "c/1", some 5⟩, ⟨UsLaw.Cfr.T15.«s700.71», "c/2", some 6⟩], quote := "may enter into a stipulation with" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.71», "e", some 9⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "include person evidence and relevance in document", refs := [⟨UsLaw.Cfr.T15.«s700.71», "c/1", some 5⟩, ⟨UsLaw.Cfr.T15.«s700.71», "c/2", some 6⟩, ⟨UsLaw.Cfr.T15.«s700.71», "c/3", some 7⟩], quote := "shall include the name, title or" },
+        { kind := .duty, who := "Department of Commerce", what := "describe persons material or property with particularity", cond := ["interviews production or inspections sought"], refs := [⟨UsLaw.Cfr.T15.«s700.71», "c/1", some 5⟩, ⟨UsLaw.Cfr.T15.«s700.71», "c/2", some 6⟩, ⟨UsLaw.Cfr.T15.«s700.71», "c/3", some 7⟩], quote := "will describe them with particularity." }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.71», "f", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.71», "f/1", some 11⟩, rules := [{ kind := .procedure, who := "Department of Commerce", what := "serve demand or authorization personally or certified", refs := [⟨UsLaw.Cfr.T15.«s700.71», "c/2", some 6⟩, ⟨UsLaw.Cfr.T15.«s700.71», "c/3", some 7⟩], quote := "Service of a demand for information" },
+        { kind := .procedure, who := "Department of Commerce", what := "serve administrative subpoena personally", refs := [⟨UsLaw.Cfr.T15.«s700.71», "c/1", some 5⟩], quote := "Service of an administrative subpoena shall" },
+        { kind := .procedure, who := "Department of Commerce", what := "leave copy with adult at dwelling/business", refs := [⟨UsLaw.Cfr.T15.«s700.71», "c/1", some 5⟩, ⟨UsLaw.Cfr.T15.«s700.71», "c/2", some 6⟩, ⟨UsLaw.Cfr.T15.«s700.71», "c/3", some 7⟩], quote := "Personal service may also be made" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.71», "f/2", some 12⟩, rules := [{ kind := .procedure, who := "Department of Commerce", what := "serve partner officer or authorized agent", when := "service upon other than an individual", refs := [⟨UsLaw.Cfr.T15.«s700.71», "c/1", some 5⟩, ⟨UsLaw.Cfr.T15.«s700.71», "c/2", some 6⟩, ⟨UsLaw.Cfr.T15.«s700.71», "c/3", some 7⟩], quote := "Service upon other than an individual" },
+        { kind := .duty, who := "Department of Commerce", what := "mail copy of document to named person", cond := ["agent is served"], refs := [⟨UsLaw.Cfr.T15.«s700.71», "f/2", some 12⟩], quote := "a copy of the document shall" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.71», "f/3", some 13⟩, rules := [{ kind := .permission, who := "individual", what := "serve administrative subpoena demand or inspection authorization", cond := ["18 years of age or older"], refs := [⟨UsLaw.Cfr.T15.«s700.71», "c/1", some 5⟩, ⟨UsLaw.Cfr.T15.«s700.71», "c/2", some 6⟩, ⟨UsLaw.Cfr.T15.«s700.71», "c/3", some 7⟩], quote := "Any individual 18 years of age" },
+        { kind := .duty, who := "individual", what := "prepare and return affidavit to issuing officer", when := "personal service is made", refs := [⟨UsLaw.Cfr.T15.«s700.71», "f/3", some 13⟩], quote := "shall prepare an affidavit as to" },
+        { kind := .duty, who := "individual", what := "state reasons for failure on original document", when := "failure to make service", refs := [⟨UsLaw.Cfr.T15.«s700.71», "f/3", some 13⟩], quote := "reasons for the failure shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s700_72 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.72», "a", some 0⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "seek compulsory process", cond := ["person refuses access to premises or info"], quote := "the Department of Commerce may seek" },
+        { kind := .definition, who := "compulsory process", what := "institution of appropriate legal action", quote := "Compulsory process means the institution of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.72», "b", some 1⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "seek compulsory process in advance of inquiry", cond := ["belief person will refuse or desirable"], refs := [⟨UsLaw.Cfr.T15.«s700.72», "a", some 0⟩], quote := "Compulsory process may be sought in" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s700_73 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.73», "a", some 0⟩, rules := [{ kind := .permission, who := "Department of Commerce", what := "inform person in writing of noncompliance", quote := "may inform the person in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.73», "b", some 1⟩, rules := [{ kind := .permission, who := "Department of Commerce", what := "inform person in writing of corrective action", cond := ["failure to comply was inadvertent"], quote := "the person may be informed in" },
+        { kind := .effect, who := "failure to take corrective action", what := "construed as willful violation", cond := ["failure was inadvertent and informed"], quote := "Failure to take corrective action may" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s700_74 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.74»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.74», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fine or imprisonment or both", cond := ["willful violation of specified provisions"], quote := "may be punished by fine or" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.74», "b", some 1⟩, rules := [{ kind := .power, who := "government", what := "seek injunction to prohibit violation or enforce", quote := "The government may also seek an" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.74», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.74», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "solicit influence or permit prohibited act or omission", quote := "No person may solicit, influence or" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.74», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "conspire or act in concert to violate", quote := "No person may conspire or act" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.74», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "deliver item if believing violation will occur", quote := "No person shall deliver any item" },
+        { kind := .duty, who := "person", what := "immediately notify Department of Commerce of nondelivery", cond := ["delivery withheld under this section"], refs := [⟨UsLaw.Cfr.T15.«s700.74», "c/3", some 5⟩], quote := "must immediately notify the Department of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s700_75 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.75», "", none⟩, rules := [{ kind := .duty, who := "person", what := "immediately notify Department of Commerce of conflict", cond := ["compliance would prevent filling rated order"], quote := "must immediately notify the Department of" }] }],
+    worded := [none] }
+
+noncomputable def c_s700_8 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.8», "", none⟩, rules := [{ kind := .definition, who := "Allocation", what := "control of distribution deemed necessary for national defense", quote := "" },
+        { kind := .definition, who := "Allocation order", what := "official action to control distribution for national defense", quote := "" },
+        { kind := .definition, who := "Allotment", what := "official action specifying maximum quantity authorized for defense", quote := "" },
+        { kind := .definition, who := "Approved program", what := "program determined in writing as necessary for defense support", quote := "" },
+        { kind := .definition, who := "Construction", what := "erection, addition, extension, or alteration using integral materials", quote := "" },
+        { kind := .definition, who := "Critical infrastructure", what := "vital systems and assets whose destruction would debilitate security", quote := "" },
+        { kind := .definition, who := "Defense Production Act", what := "Defense Production Act of 1950, as amended", refs := [⟨UsLaw.Usc.T50.«s4501», "", none⟩], quote := "" },
+        { kind := .definition, who := "Delegate Agency", what := "government agency authorized by Commerce to place priority ratings", quote := "" },
+        { kind := .definition, who := "Determination Department", what := "Federal department head delegated authority under EO 13603 section 202", refs := [⟨UsLaw.Cfr.T15.«s700.8», "1", some 0⟩, ⟨UsLaw.Cfr.T15.«s700.8», "2", some 1⟩, ⟨UsLaw.Cfr.T15.«s700.8», "3", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.8», "1", some 0⟩, rules := [{ kind := .definition, who := "Determination Department", what := "Secretary of Defense for military, foreign assistance, space activities", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.8», "2", some 1⟩, rules := [{ kind := .definition, who := "Determination Department", what := "Secretary of Energy for energy production, construction, use activities", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.8», "3", some 2⟩, rules := [{ kind := .definition, who := "Determination Department", what := "Secretary of Homeland Security for other national defense programs", quote := "" },
+        { kind := .definition, who := "Directive", what := "official action requiring person to take or refrain actions", quote := "" },
+        { kind := .definition, who := "Emergency preparedness", what := "activities to prepare for, minimize, or repair hazard effects", quote := "" },
+        { kind := .definition, who := "Facilities", what := "buildings, real property improvements, and related services, excluding dwellings", quote := "" },
+        { kind := .definition, who := "Hazard", what := "emergency or disaster resulting from natural or man-caused event", quote := "" },
+        { kind := .definition, who := "Homeland security", what := "efforts preventing attacks, reducing vulnerability, and minimizing attack damage", refs := [⟨UsLaw.Cfr.T15.«s700.8», "4", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.8», "4", some 3⟩, rules := [{ kind := .definition, who := "Homeland security", what := "efforts to recover from a terrorist attack in US", quote := "" },
+        { kind := .definition, who := "Industrial resources", what := "materials, services, facilities whose authority is not otherwise delegated", quote := "" },
+        { kind := .definition, who := "Maintenance and repair and/or operating supplies (MRO)", what := "upkeep, restoration, and operating supplies, excluding improvements and replacements", quote := "" },
+        { kind := .definition, who := "Materials", what := "raw materials, commodities, components, products, and ancillary technical information", quote := "" },
+        { kind := .definition, who := "National defense", what := "military, energy, infrastructure assistance, homeland security, and preparedness programs", refs := [⟨UsLaw.Usc.T42.«s5121», "", none⟩], quote := "" },
+        { kind := .definition, who := "Official action", what := "action taken by Commerce under Defense Production Act authority", refs := [⟨UsLaw.Usc.T50.«s4501», "", none⟩, ⟨UsLaw.Usc.T50.«s3816», "", none⟩], quote := "" },
+        { kind := .definition, who := "Person", what := "individual, corporation, partnership, association, government entity, or legal successor", quote := "" },
+        { kind := .definition, who := "Priorities authority", what := "Commerce authority to require priority performance for industrial resources", refs := [⟨UsLaw.Usc.T50.«s4501», "", none⟩], quote := "" },
+        { kind := .definition, who := "Priority rating", what := "identifying code of rating and program symbols assigned to orders", quote := "" },
+        { kind := .definition, who := "Production equipment", what := "capital equipment used in production costing $2,500+ lasting over year", amt := "$2,500", quote := "" },
+        { kind := .definition, who := "Program identification symbols", what := "abbreviations used to indicate approved program supported by order", quote := "" },
+        { kind := .definition, who := "Rated order", what := "contract or purchase order supporting approved program under part", quote := "" },
+        { kind := .definition, who := "Resource Department", what := "Federal department head delegated authority under EO 13603 section 201", refs := [⟨UsLaw.Cfr.T15.«s700.8», "5", some 4⟩, ⟨UsLaw.Cfr.T15.«s700.8», "6", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.8», "5", some 4⟩, rules := [{ kind := .definition, who := "Resource Department", what := "Secretary of Defense with respect to water resources", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.8», "6", some 5⟩, rules := [{ kind := .definition, who := "Resource Department", what := "Secretary of Commerce with respect to all other resources", quote := "" },
+        { kind := .definition, who := "Selective Service Act", what := "section 18 of the Selective Service Act of 1948", refs := [⟨UsLaw.Usc.T50.«s3816», "", none⟩], quote := "" },
+        { kind := .definition, who := "Services", what := "effort needed for resource use, construction, or defense activities", quote := "" },
+        { kind := .definition, who := "Set-aside", what := "official action requiring reservation of capacity anticipating rated orders", quote := "" },
+        { kind := .definition, who := "Stafford Act", what := "Title VI of Robert T. Stafford Disaster Relief Act", refs := [⟨UsLaw.Usc.T42.«s5121», "", none⟩], quote := "" },
+        { kind := .definition, who := "Working day", what := "any day that order recipient is open for business", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s700_80 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.80», "", none⟩, rules := [{ kind := .other, who := "adjustment or exception", what := "applies to part 700 and official actions", exc := ["Directive Allocation Orders by temporary final rule"], quote := "The adjustments or exceptions described in" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.80», "a", some 0⟩, rules := [{ kind := .right, who := "person", what := "submit request for adjustment or exception", refs := [⟨UsLaw.Cfr.T15.«s700.80», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s700.80», "a/2", some 2⟩], quote := "A person may submit a request" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.80», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.80», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.80», "b", some 3⟩, rules := [{ kind := .duty, who := "person", what := "submit adjustment request in writing with facts", refs := [⟨UsLaw.Cfr.T15.«s700.80», "a", some 0⟩], quote := "Each request for adjustment or exception" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.80», "c", some 4⟩, rules := [{ kind := .effect, who := "request for adjustment or exception", what := "does not relieve obligation to comply", exc := ["interim relief granted in writing"], refs := [⟨UsLaw.Cfr.T15.«s700.80», "a", some 0⟩], quote := "shall not relieve any person from" },
+        { kind := .duty, who := "Office of Strategic Industries and Economic Security", what := "respond to requests within twenty-five days", refs := [⟨UsLaw.Cfr.T15.«s700.80», "a", some 0⟩], quote := "shall respond to requests for adjustment" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.80», "d", some 5⟩, rules := [{ kind := .right, who := "person", what := "appeal decision to Assistant Secretary", refs := [⟨UsLaw.Cfr.T15.«s700.81», "", none⟩], quote := "A decision of the Office of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s700_81 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.81», "a", some 0⟩, rules := [{ kind := .right, who := "person", what := "appeal denied adjustment request to Assistant Secretary", refs := [⟨UsLaw.Cfr.T15.«s700.80», "", none⟩], quote := "Any person who has had a" },
+        { kind := .duty, who := "Assistant Secretary for Export Administration", what := "review and reconsider denial of adjustment request", refs := [⟨UsLaw.Cfr.T15.«s700.81», "a", some 0⟩], quote := "who shall review and reconsider the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.81», "b", some 1⟩, rules := [{ kind := .duty, who := "appellant", what := "ensure appeal received within forty-five days", refs := [⟨UsLaw.Cfr.T15.«s700.81», "a", some 0⟩], quote := "must be received by the Assistant" },
+        { kind := .power, who := "Assistant Secretary for Export Administration", what := "accept appeal after forty-five day period", refs := [⟨UsLaw.Cfr.T15.«s700.81», "b", some 1⟩], quote := "an appeal may be accepted at" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.81», "c", some 2⟩, rules := [{ kind := .duty, who := "appellant", what := "submit appeal in writing with facts", refs := [⟨UsLaw.Cfr.T15.«s700.81», "a", some 0⟩], quote := "Each appeal must be in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.81», "d", some 3⟩, rules := [{ kind := .right, who := "appellant", what := "request in writing an informal hearing", refs := [⟨UsLaw.Cfr.T15.«s700.81», "a", some 0⟩], quote := "may request, in writing, an" },
+        { kind := .power, who := "Assistant Secretary for Export Administration", what := "grant or deny informal hearing request", refs := [⟨UsLaw.Cfr.T15.«s700.81», "d", some 3⟩], quote := "may be granted or denied at" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.81», "e", some 4⟩, rules := [{ kind := .power, who := "Assistant Secretary for Export Administration", what := "designate employee to conduct hearing and report", cond := ["hearing is granted"], refs := [⟨UsLaw.Cfr.T15.«s700.81», "d", some 3⟩], quote := "may designate an employee of the" },
+        { kind := .power, who := "hearing officer", what := "determine procedural questions and impose reasonable limitations", cond := ["hearing is granted"], refs := [⟨UsLaw.Cfr.T15.«s700.81», "e", some 4⟩], quote := "The hearing officer shall determine all" },
+        { kind := .duty, who := "appellant", what := "bear all expenses of printed transcript", cond := ["hearing officer decides transcript necessary"], refs := [⟨UsLaw.Cfr.T15.«s700.81», "e", some 4⟩], quote := "all expenses shall be borne by" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.81», "f", some 5⟩, rules := [{ kind := .permission, who := "Assistant Secretary for Export Administration", what := "consider submissions reports or consult others", refs := [⟨UsLaw.Cfr.T15.«s700.81», "a", some 0⟩], quote := "may consider all information submitted during" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.81», "g", some 6⟩, rules := [{ kind := .effect, who := "submission of appeal", what := "does not relieve obligation to comply", exc := ["relief is granted in writing"], refs := [⟨UsLaw.Cfr.T15.«s700.81», "a", some 0⟩], quote := "shall not relieve any person from" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.81», "h", some 7⟩, rules := [{ kind := .duty, who := "Assistant Secretary for Export Administration", what := "issue written decision with reasons", when := "within a reasonable time after receipt", refs := [⟨UsLaw.Cfr.T15.«s700.81», "a", some 0⟩], quote := "The decision of the Assistant Secretary" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s700_90 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.90»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.90», "", none⟩, rules := [{ kind := .exemption, who := "person", what := "not liable for damages or penalties", cond := ["resulting from compliance with regulation/action"], quote := "shall not be held liable for" }] }],
+    worded := [none] }
+
+noncomputable def c_s700_91 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.91»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.91», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "make and preserve transaction records three years", quote := "make and preserve for at least" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.91», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "maintain records in sufficient detail for determination", refs := [⟨UsLaw.Cfr.T15.«s700.91», "a", some 0⟩], quote := "Records must be maintained in sufficient" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.91», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "make records available for examination on demand", refs := [⟨UsLaw.Cfr.T15.«s700.91», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s700.71», "", none⟩], quote := "must be made available for examination" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.91», "d", some 3⟩, rules := [{ kind := .duty, who := "person", what := "develop maintain and submit required records reports", quote := "persons must develop, maintain, and submit" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.91», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Department of Commerce", what := "publish or disclose confidential submitted information", exc := ["President determines or required by law"], quote := "shall not be published or disclosed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s700_92 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.92»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.92», "a", some 0⟩, rules := [{ kind := .other, who := "part 700 and official actions", what := "transactions in any state territory possession DC", exc := ["specifically stated otherwise"], quote := "apply to transactions in any state," }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.92», "b", some 1⟩, rules := [{ kind := .other, who := "part 700 and official actions", what := "applies to affiliate subsidiary and branch deliveries", quote := "apply not only to deliveries to" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.92», "c", some 2⟩, rules := [{ kind := .effect, who := "prior administrative actions and orders", what := "continue in full force and effect", exc := ["modified or terminated by proper authority"], quote := "Such actions, contracts, or orders shall" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s700.92», "d", some 3⟩, rules := [{ kind := .effect, who := "repeal of prior regulations", what := "does not extinguish accrued penalty or liability", quote := "shall not have the effect to" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s700_93 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s700.93»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s700.93», "", none⟩, rules := [{ kind := .permission, who := "person", what := "address general communications to specified office", quote := "may be addressed to the Office" },
+        { kind := .duty, who := "person", what := "submit assistance adjustments or appeals as specified", refs := [⟨UsLaw.Cfr.T15.«s700.50», "", none⟩, ⟨UsLaw.Cfr.T15.«s700.80», "", none⟩, ⟨UsLaw.Cfr.T15.«s700.81», "", none⟩], quote := "must be submitted in the manner" }] }],
+    worded := [none] }
+
+noncomputable def c_s701_1 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s701.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s701.1», "", none⟩, rules := [{ kind := .purpose, who := "BIS", what := "aggregate and use offset transaction data to determine economic impacts", refs := [⟨UsLaw.Usc.T50.«s4559», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s701_2 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s701.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Offsets", what := "compensation practices required as condition of purchase in military sales", refs := [⟨UsLaw.Cfr.T15.«s701.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s701.2», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "b", some 3⟩, rules := [{ kind := .definition, who := "Military Export Sales", what := "exports that are FMS or commercial sales of covered articles", refs := [⟨UsLaw.Cfr.T15.«s701.2», "b/1", some 4⟩, ⟨UsLaw.Cfr.T15.«s701.2», "b/2", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "c", some 6⟩, rules := [{ kind := .definition, who := "Prime Contractor", what := "firm having sales contract with foreign entity or US government", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "d", some 7⟩, rules := [{ kind := .definition, who := "United States", what := "50 states, District of Columbia, Puerto Rico, and U.S. territories", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "e", some 8⟩, rules := [{ kind := .definition, who := "Offset Agreement", what := "any agreed offset to conclude military export sales contract", refs := [⟨UsLaw.Cfr.T15.«s701.2», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "f", some 9⟩, rules := [{ kind := .definition, who := "Offset Transaction", what := "activity for which credit is claimed under offset agreement", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "f/1", some 10⟩, rules := [{ kind := .other, who := "Company A and foreign firm transaction", what := "categorized as direct co-production offset transaction", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "f/2", some 11⟩, rules := [{ kind := .other, who := "Company A and foreign firm transaction", what := "categorized as direct technology transfer offset transaction", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "f/3", some 12⟩, rules := [{ kind := .other, who := "Company A and foreign firm transaction", what := "categorized as direct subcontracting offset transaction", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "f/4", some 13⟩, rules := [{ kind := .other, who := "Company A and foreign firm transaction", what := "categorized as indirect credit assistance offset transaction", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "f/5", some 14⟩, rules := [{ kind := .other, who := "Company A and foreign firm transaction", what := "categorized as direct training offset transaction", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "f/6", some 15⟩, rules := [{ kind := .other, who := "Company A and foreign firm transaction", what := "categorized as direct licensed production offset transaction", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "f/7", some 16⟩, rules := [{ kind := .other, who := "Company A and foreign firm transaction", what := "categorized as direct investment offset transaction", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "f/8", some 17⟩, rules := [{ kind := .other, who := "Company A and foreign firm transaction", what := "categorized as indirect purchase offset transaction", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "g", some 18⟩, rules := [{ kind := .definition, who := "Direct Offset", what := "offset transaction directly related to exported articles or services", refs := [⟨UsLaw.Cfr.T15.«s701.2», "f/1", some 10⟩, ⟨UsLaw.Cfr.T15.«s701.2», "f/2", some 11⟩, ⟨UsLaw.Cfr.T15.«s701.2», "f/3", some 12⟩, ⟨UsLaw.Cfr.T15.«s701.2», "f/5", some 14⟩, ⟨UsLaw.Cfr.T15.«s701.2», "f/6", some 15⟩, ⟨UsLaw.Cfr.T15.«s701.2», "f/7", some 16⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.2», "h", some 19⟩, rules := [{ kind := .definition, who := "Indirect Offset", what := "offset transaction unrelated to exported articles or services", refs := [⟨UsLaw.Cfr.T15.«s701.2», "f/4", some 13⟩, ⟨UsLaw.Cfr.T15.«s701.2», "f/8", some 17⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s701_3 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s701.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s701.3», "a", some 0⟩, rules := [{ kind := .effect, who := "part 701", what := "applies to U.S. firms entering contracts exceeding $5,000,000 with offsets", amt := "$5,000,000", refs := [⟨UsLaw.Cfr.T15.«s701.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s701.3», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.3», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.3», "b", some 3⟩, rules := [{ kind := .effect, who := "part 701", what := "applies to completed offset transactions with claimed credit of $250,000+", when := "completed since January 1, 1993", amt := "$250,000", quote := "" },
+        { kind := .effect, who := "part 701", what := "applies to new offset agreements entered into since January 1, 1993", when := "entered into since January 1, 1993", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s701_4 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s701.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of Commerce", what := "publish notice annually in Federal Register reminding public of reporting", quote := "publishes a notice in the Federal Register" },
+        { kind := .duty, who := "U.S. firms", what := "report annually on defense-related contracts subject to offsets over $5,000,000", when := "no later than June 15", amt := "$5,000,000", quote := "required to report annually on contracts" },
+        { kind := .duty, who := "U.S. firms", what := "report annually on offset transactions claiming credit of $250,000 or more", when := "no later than June 15", amt := "$250,000", quote := "report annually on offset transactions completed" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "b/1", some 2⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "only report on offset agreements entered into with foreign customer", quote := "must only report on offset agreements" },
+        { kind := .duty, who := "U.S. firms", what := "report offset transactions directly responsible for reporting to foreign customer", quote := "must report offset transactions that they" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "b/2", some 3⟩, rules := [{ kind := .duty, who := "submitters", what := "submit reports in hardcopy and as email attachment", refs := [⟨UsLaw.Cfr.T15.«s701.4», "a", some 0⟩], quote := "Reports must be submitted in hardcopy" },
+        { kind := .duty, who := "submitters", what := "include report information in computerized spreadsheet or database format", quote := "must include the information in a" },
+        { kind := .duty, who := "submitters", what := "include point of contact and submit by authorized company official", quote := "All submissions must include a point" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c", some 4⟩, rules := [{ kind := .duty, who := "submitters", what := "footnote and supply necessary comments or explanations on separate sheets", quote := "shall be footnoted and supplied on" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/1", some 5⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "provide itemized list of new offset agreements entered into", refs := [⟨UsLaw.Cfr.T15.«s701.4», "c/1/i", some 6⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/1/ii", some 7⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/1/iii", some 8⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/1/iv", some 14⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/1/v", some 15⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/1/vi", some 16⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/1/vii", some 17⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/1/viii", some 18⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/1/ix", some 19⟩], quote := "shall provide an itemized list of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/1/i", some 6⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "identify country of foreign entity in military export sale", quote := "Identify the country of the foreign" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/1/ii", some 7⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "provide name and description of defense article or service and date", quote := "Provide a name and description of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/1/iii", some 8⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "identify six-digit NAICS codes associated with military export sale", refs := [⟨UsLaw.Cfr.T15.«s701.4», "c/1/iii/A", some 9⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/1/iii/B", some 10⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/1/iii/C", some 11⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/1/iii/D", some 12⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/1/iii/E", some 13⟩], quote := "Identify the six-digit North American Industry" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/1/iii/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/1/iii/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/1/iii/C", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/1/iii/D", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/1/iii/E", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/1/iv", some 14⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "identify foreign government agency or branch signatory to offset agreement", quote := "Identify the foreign government agency or" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/1/v", some 15⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "provide US dollar value of military export sale", quote := "Provide the U.S. dollar value of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/1/vi", some 16⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "provide US dollar value of offset agreement", quote := "Provide the U.S. dollar value of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/1/vii", some 17⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "identify term of offset agreement in months", quote := "Identify the term of the offset" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/1/viii", some 18⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "identify category describing offset agreement performance measures", quote := "Identify each category that describes the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/1/ix", some 19⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "identify category describing offset agreement penalties for non-performance", quote := "Identify each category that describes the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2", some 20⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "provide itemized list of offset transactions completed during period", refs := [⟨UsLaw.Cfr.T15.«s701.4», "c/2/i", some 21⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/2/ii", some 22⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/2/iii", some 23⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/2/iv", some 24⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/2/v", some 30⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/2/vi", some 31⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/2/vii", some 32⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/2/viii", some 33⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/2/ix", some 34⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/2/x", some 35⟩], quote := "shall provide an itemized list of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2/i", some 21⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "identify country of foreign entity in military export sale", quote := "Identify the country of the foreign" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2/ii", some 22⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "provide name and description of defense article or service and date", quote := "Provide a name and description of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2/iii", some 23⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "identify category describing offset transaction", quote := "Identify each category that describes the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2/iv", some 24⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "identify six-digit NAICS codes associated with offset transaction", refs := [⟨UsLaw.Cfr.T15.«s701.4», "c/2/iv/A", some 25⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/2/iv/B", some 26⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/2/iv/C", some 27⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/2/iv/D", some 28⟩, ⟨UsLaw.Cfr.T15.«s701.4», "c/2/iv/E", some 29⟩], quote := "Identify the six-digit NAICS code(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2/iv/A", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2/iv/B", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2/iv/C", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2/iv/D", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2/iv/E", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2/v", some 30⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "identify offset transaction type", quote := "Identify the offset transaction as a" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2/vi", some 31⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "identify name of entity performing offset transaction", quote := "Identify, by name, the entity performing" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2/vii", some 32⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "identify foreign entity receiving benefits from offset transaction", quote := "Identify the foreign entity receiving benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2/viii", some 33⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "provide US dollar value of offset transaction", quote := "Provide the U.S. dollar value of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2/ix", some 34⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "provide US dollar value credits claimed by offset performing entity", quote := "Provide the U.S. dollar value credits" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.4», "c/2/x", some 35⟩, rules := [{ kind := .duty, who := "U.S. firms", what := "name country where offset transaction was fulfilled", quote := "Name the country where each offset" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_s701_5 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s701.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s701.5», "a", some 0⟩, rules := [{ kind := .prohibition, who := "BIS", what := "publicly disclose information received under this part", exc := ["firm furnishing information subsequently specifically authorizes public disclosure"], quote := "BIS shall not publicly disclose the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.5», "b", some 1⟩, rules := [{ kind := .procedure, who := "firm official", what := "authorize public disclosure in writing", quote := "must be authorized in writing by" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.5», "c", some 2⟩, rules := [{ kind := .permission, who := "BIS", what := "use aggregated data in summary report to Congress described in § 701.1", refs := [⟨UsLaw.Cfr.T15.«s701.1», "", none⟩], quote := "Nothing in this provision shall prevent" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s701_6 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s701.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s701.6», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "fine, up to one year imprisonment, or both for willful violation", amt := "$10,000", quote := "Willful violation of the Defense Production" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s701.6», "b", some 1⟩, rules := [{ kind := .right, who := "Government", what := "seek injunction from appropriate court to prohibit violation or enforce compliance", quote := "The Government may seek an injunction" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s702_1 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s702.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s702.1», "", none⟩, rules := [{ kind := .power, who := "BIS", what := "inspect, subpoena, take testimony, administer oaths, and collect survey data", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s702_2 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s702.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s702.2», "a", some 0⟩, rules := [{ kind := .prohibition, who := "BIS", what := "send survey unless scope and purpose established, consistent with DPA, nonduplicative", quote := "BIS will not send any survey" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.2», "b", some 1⟩, rules := [{ kind := .duty, who := "BIS personnel", what := "ensure requirements of paragraph (a) are met", refs := [⟨UsLaw.Cfr.T15.«s702.2», "a", some 0⟩], quote := "BIS personnel of appropriate competence and" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.2», "c", some 2⟩, rules := [{ kind := .effect, who := "BIS", what := "section does not limit survey criteria or modify Paperwork Reduction Act", refs := [⟨UsLaw.Cfr.T15.«s702.2», "", none⟩], quote := "This section shall not be construed" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s702_3 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s702.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s702.3», "", none⟩, rules := [{ kind := .purpose, who := "BIS", what := "section implements section 705(d) of the DPA", quote := "This section implements section 705(d)" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.3», "a", some 0⟩, rules := [{ kind := .effect, who := "BIS", what := "deem all survey response information confidential", quote := "BIS deems all information submitted in" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.3», "b", some 1⟩, rules := [{ kind := .right, who := "survey respondent", what := "request confidential treatment of submitted survey information", quote := "may request confidential treatment of that" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.3», "c", some 2⟩, rules := [{ kind := .prohibition, who := "BIS", what := "publish or disclose confidential survey information", exc := ["Under Secretary determines withholding is contrary to national defense interest"], refs := [⟨UsLaw.Cfr.T15.«s702.3», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s702.3», "b", some 1⟩], quote := "shall not be published or disclosed" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.3», "d", some 3⟩, rules := [{ kind := .penalty, who := "violator", what := "fine up to $10,000, imprisonment up to one year, or both", cond := ["convicted of willfully violating paragraph (c) prohibition"], amt := "$10,000", refs := [⟨UsLaw.Cfr.T15.«s702.3», "c", some 2⟩], quote := "may be fined not more than" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s702_4 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s702.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s702.4», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "submit complete and adequate response to BIS within stated time frame", exc := ["exempt under paragraph (b)", "granted extension under paragraph (c)"], refs := [⟨UsLaw.Cfr.T15.«s702.4», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s702.4», "c", some 10⟩], quote := "must submit a complete and adequate" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.4», "b/1", some 2⟩, rules := [{ kind := .power, who := "BIS", what := "grant exemption from survey response requirements under specified criteria", refs := [⟨UsLaw.Cfr.T15.«s702.4», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T15.«s702.4», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T15.«s702.4», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T15.«s702.4», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T15.«s702.4», "b/1/v", some 7⟩], quote := "An exemption from the requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.4», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.4», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.4», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.4», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.4», "b/1/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.4», "b/2", some 8⟩, rules := [{ kind := .power, who := "BIS", what := "grant exemption if compliance impractical or unduly time intensive", quote := "BIS may also grant an exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.4», "b/3", some 9⟩, rules := [{ kind := .effect, who := "recipient", what := "private NDA or sharing agreement does not exempt recipient from survey", quote := "does not exempt a person from" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.4», "c", some 10⟩, rules := [{ kind := .power, who := "BIS", what := "grant extension of time to submit survey response", quote := "BIS may grant such an extension" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.4», "d", some 11⟩, rules := [{ kind := .procedure, who := "recipient", what := "submit exemption or extension request to BIS contact with adequate documentation", refs := [⟨UsLaw.Cfr.T15.«s702.4», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s702.4», "c", some 10⟩], quote := "Requests for exemptions or extensions of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.4», "e", some 12⟩, rules := [{ kind := .power, who := "BIS", what := "return incomplete or inadequate responses for prompt completion within specified period", quote := "BIS may return responses that are" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s702_5 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s702.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s702.5», "a", some 0⟩, rules := [{ kind := .power, who := "BIS", what := "issue subpoena upon failure to comply with § 702.4", refs := [⟨UsLaw.Cfr.T15.«s702.4», "", none⟩], quote := "BIS may issue a subpoena requiring" },
+        { kind := .power, who := "U.S. Government", what := "apply for district court order compelling completed survey upon contumacy", quote := "U.S. Government may apply for an" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.5», "b", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "fine up to $10,000, imprisonment up to one year, or both", cond := ["willful failure to comply with § 702.4"], amt := "$10,000", refs := [⟨UsLaw.Cfr.T15.«s702.4», "", none⟩], quote := "fined not more than $10,000" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s702_6 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s702.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s702.6», "", none⟩, rules := [{ kind := .definition, who := "Confidential", what := "description of information subject to DPA disclosure prohibitions", quote := "description of information that is subject" },
+        { kind := .definition, who := "Initial distribution letter", what := "letter sent by BIS to identified supplier or customer describing survey", quote := "A letter that BIS sends to" },
+        { kind := .definition, who := "Person", what := "entity defined in paragraphs (1) through (3)", refs := [⟨UsLaw.Cfr.T15.«s702.6», "1", some 0⟩, ⟨UsLaw.Cfr.T15.«s702.6», "2", some 1⟩, ⟨UsLaw.Cfr.T15.«s702.6», "3", some 2⟩], quote := "The term “person” includes:" },
+        { kind := .definition, who := "Survey", what := "questionnaire collecting data supporting industrial sector assessment and study", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.6», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.6», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s702.6», "3", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s705_1 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s705.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s705.1», "", none⟩, rules := [{ kind := .definition, who := "Department", what := "Department of Commerce including Secretary and designees", quote := "Department means the United States Department" },
+        { kind := .definition, who := "Secretary", what := "Secretary of Commerce or the Secretary's designees", quote := "Secretary means the Secretary of Commerce" },
+        { kind := .definition, who := "Applicant", what := "person or entity submitting request or application", quote := "Applicant means the person or entity submitting" }] }],
+    worded := [none] }
+
+noncomputable def c_s705_10 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s705.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s705.10», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "promptly prepare report when investigation is completed", quote := "report of the investigation shall be promptly" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.10», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "report findings and recommendations to President within 270 days", when := "within 270 days after beginning investigation", quote := "Secretary shall report to the President the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.10», "c", some 2⟩, rules := [{ kind := .duty, who := "Department", what := "publish non-classified Executive Summary of report in Federal Register", quote := "Executive Summary of the Secretary's report to" },
+        { kind := .right, who := "public", what := "inspect and copy full non-classified report at specified facility", quote := "Copies of the full report, excluding any" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s705_11 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s705.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s705.11», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "determine concurrence and adjustment action within 90 days of report", when := "within 90 days after receiving report", refs := [⟨UsLaw.Cfr.T15.«s705.10», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s705.11», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T15.«s705.11», "a/1/ii", some 3⟩], quote := "President shall determine:" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.11», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.11», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.11», "a/2", some 4⟩, rules := [{ kind := .duty, who := "President", what := "take action no later than 15 days after determination", cond := ["President determines to take action"], when := "within 15 days after making determination", refs := [⟨UsLaw.Cfr.T15.«s705.11», "a/1", some 1⟩], quote := "such action must be taken no later" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.11», "a/3", some 5⟩, rules := [{ kind := .duty, who := "President", what := "submit written statement of reasons to Congress within 30 days", when := "within 30 days after making determinations", refs := [⟨UsLaw.Cfr.T15.«s705.11», "a/1", some 1⟩], quote := "President shall submit to the Congress a" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.11», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.11», "b/1", some 7⟩, rules := [{ kind := .power, who := "President", what := "take other action to adjust imports and publish notice", cond := ["agreement not entered within 180 days or ineffective"], refs := [⟨UsLaw.Cfr.T15.«s705.11», "b", some 6⟩], quote := "Take such other action as deemed necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.11», "b/2", some 8⟩, rules := [{ kind := .permission, who := "President", what := "take no additional action and publish determination and reasons", cond := ["agreement not entered within 180 days or ineffective"], refs := [⟨UsLaw.Cfr.T15.«s705.11», "b", some 6⟩], quote := "Not take any additional action. This determination" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s705_12 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s705.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s705.12», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report of disposition to Congress and publish in Federal Register", quote := "a report of such disposition shall" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.12», "b", some 1⟩, rules := [{ kind := .duty, who := "President", what := "submit annual report on operation of part to Congress", refs := [⟨UsLaw.Usc.T19.«s1862», "c", some 15⟩], quote := "the President shall submit to the Congress" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s705_2 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s705.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s705.2», "", none⟩, rules := [{ kind := .purpose, who := "Department", what := "set procedures to investigate import effects on security", quote := "These regulations set forth the procedures" },
+        { kind := .duty, who := "Secretary", what := "report and recommend to President regarding import adjustment", quote := "Secretary shall make a report and recommendation" }] }],
+    worded := [none] }
+
+noncomputable def c_s705_3 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s705.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s705.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "immediately conduct investigation on imports' national security effect", refs := [⟨UsLaw.Cfr.T15.«s705.1», "", none⟩], quote := "Department shall immediately conduct an investigation" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.3», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "immediately provide notice of initiated investigation to Secretary of Defense", quote := "Secretary shall immediately provide notice to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s705_4 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s705.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s705.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "consider quantity, import circumstances, and specified defense factors", refs := [⟨UsLaw.Cfr.T15.«s705.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s705.4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s705.4», "a/3", some 3⟩, ⟨UsLaw.Cfr.T15.«s705.4», "a/4", some 4⟩, ⟨UsLaw.Cfr.T15.«s705.4», "a/5", some 5⟩], quote := "Department shall consider the quantity of" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.4», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.4», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.4», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.4», "b", some 6⟩, rules := [{ kind := .duty, who := "Department", what := "consider foreign competition impact, domestic displacement, and economic factors", refs := [⟨UsLaw.Cfr.T15.«s705.4», "b/1", some 7⟩, ⟨UsLaw.Cfr.T15.«s705.4», "b/2", some 8⟩, ⟨UsLaw.Cfr.T15.«s705.4», "b/3", some 9⟩], quote := "Department shall also, with regard for" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.4», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.4», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.4», "b/3", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s705_5 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s705.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s705.5», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "file written request with Director, including PDF to specified email", refs := [⟨UsLaw.Cfr.T15.«s705.6», "", none⟩], quote := "A request or application for an investigation" },
+        { kind := .duty, who := "applicant", what := "include public version summarizing business confidential information", cond := ["submitting confidential information"], refs := [⟨UsLaw.Cfr.T15.«s705.6», "", none⟩], quote := "must also include a public version" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.5», "b", some 1⟩, rules := [{ kind := .power, who := "Department", what := "consolidate subsequent related request with ongoing investigation or reject it", refs := [⟨UsLaw.Cfr.T15.«s705.7», "e", some 4⟩, ⟨UsLaw.Cfr.T15.«s705.10», "", none⟩], quote := "may be either consolidated with the investigation" },
+        { kind := .duty, who := "Department", what := "promptly give applicant explanation for consolidation or rejection", refs := [⟨UsLaw.Cfr.T15.«s705.1», "", none⟩], quote := "explanation for taking such action shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.5», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "describe security effects and include listed information to fullest extent", refs := [⟨UsLaw.Cfr.T15.«s705.5», "c/1", some 3⟩, ⟨UsLaw.Cfr.T15.«s705.5», "c/2", some 4⟩, ⟨UsLaw.Cfr.T15.«s705.5», "c/3", some 5⟩, ⟨UsLaw.Cfr.T15.«s705.5», "c/4", some 6⟩, ⟨UsLaw.Cfr.T15.«s705.5», "c/5", some 7⟩, ⟨UsLaw.Cfr.T15.«s705.5», "c/6", some 8⟩, ⟨UsLaw.Cfr.T15.«s705.5», "c/7", some 9⟩, ⟨UsLaw.Cfr.T15.«s705.5», "c/8", some 10⟩, ⟨UsLaw.Cfr.T15.«s705.5», "c/9", some 11⟩, ⟨UsLaw.Cfr.T15.«s705.5», "c/10", some 12⟩, ⟨UsLaw.Cfr.T15.«s705.5», "c/11", some 13⟩], quote := "Requests or applications shall describe how" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.5», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.5», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.5», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.5», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.5», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.5», "c/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.5», "c/7", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.5», "c/8", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.5», "c/9", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.5», "c/10", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.5», "c/11", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.5», "d", some 14⟩, rules := [{ kind := .procedure, who := "applicant", what := "present statistical material on calendar-year basis indicating trends if possible", quote := "Statistical material presented should be, if possible" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s705_6 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s705.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s705.6», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "submitter", what := "mark and submit classified information under 32 CFR part 2001", quote := "shall be marked and submitted to the" },
+        { kind := .duty, who := "submitter", what := "contact BIS for handling instructions before sending classified information", quote := "must contact BIS for any additional handling" },
+        { kind := .duty, who := "submitter", what := "accompany classified submission with statement of degree, authority, and identity", quote := "must be accompanied at the time of" },
+        { kind := .exemption, who := "submitter", what := "classified national security information does not require a public version", quote := "described in this paragraph (a)(1) does not" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "submitter", what := "mark business confidential pages clearly and file justification statement", refs := [⟨UsLaw.Cfr.T15.«s705.5», "", none⟩], quote := "Any page containing business confidential information" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.6», "a/3", some 3⟩, rules := [{ kind := .effect, who := "United States Government communications", what := "communications from US agencies generally not made available to public", refs := [⟨UsLaw.Cfr.T15.«s705.5», "", none⟩], quote := "will generally not be made available to" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.6», "b", some 4⟩, rules := [{ kind := .power, who := "Department", what := "refuse information considered not intended to be protected", refs := [⟨UsLaw.Cfr.T15.«s705.6», "a/2", some 2⟩], quote := "Department may refuse to accept as business" },
+        { kind := .duty, who := "Department", what := "promptly return refused confidential material to submitter without consideration", quote := "Any such information or material so refused" },
+        { kind := .permission, who := "submitter", what := "resubmit refused material as non-confidential for public record", quote := "information or material may be resubmitted" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s705_7 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s705.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s705.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "publish Federal Register notice soliciting comments with 6 copies", cond := ["determining appropriate to afford parties opportunity"], refs := [⟨UsLaw.Cfr.T15.«s705.8», "", none⟩], quote := "public notice shall be published in the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.7», "b", some 1⟩, rules := [{ kind := .right, who := "public", what := "inspect and copy requests, applications, and submitted materials", exc := ["material is classified or determined confidential"], refs := [⟨UsLaw.Cfr.T15.«s705.6», "", none⟩], quote := "will be available for public inspection and" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.7», "c", some 2⟩, rules := [{ kind := .power, who := "Department", what := "request further information through questionnaires, correspondence, or other means", quote := "Further information may be requested by the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.7», "d", some 3⟩, rules := [{ kind := .duty, who := "Department", what := "seek information and advice from appropriate officers of United States", quote := "Department shall, as part of an investigation" },
+        { kind := .duty, who := "Department", what := "consult with Secretary of Defense on methodological and policy questions", quote := "Department shall also consult with the Secretary" },
+        { kind := .duty, who := "Secretary of Defense", what := "provide Secretary assessment of defense requirements upon request", quote := "Secretary of Defense shall provide the Secretary" },
+        { kind := .prohibition, who := "Department", what := "make communications from US or foreign governments available for inspection", quote := "foreign governments will not be made available" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.7», "e", some 4⟩, rules := [{ kind := .power, who := "Department", what := "consolidate concurrent related request or application with initiating proceeding", quote := "may be consolidated with the request, application" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s705_8 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s705.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s705.8», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.8», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Department", what := "publish hearing notice in Federal Register specifying date, time, place", cond := ["Department deems public hearing appropriate"], refs := [⟨UsLaw.Cfr.T15.«s705.8», "a", some 0⟩], quote := "notice of hearing shall be published in" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.8», "a/2", some 2⟩, rules := [{ kind := .duty, who := "presiding officer", what := "close hearing to persons lacking security clearance if classified presented", quote := "presiding officer at the hearing shall close" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.8», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.8», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Department", what := "appoint the presiding officer for the hearing", quote := "Department shall appoint the presiding officer" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.8», "b/2", some 5⟩, rules := [{ kind := .power, who := "presiding officer", what := "determine all procedural matters during the hearing", quote := "presiding officer shall determine all procedural matters" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.8», "b/3", some 6⟩, rules := [{ kind := .right, who := "interested parties", what := "appear in person or by representation to produce information", quote := "Interested parties may appear, either in person" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.8», "b/4", some 7⟩, rules := [{ kind := .effect, who := "hearing", what := "constitutes fact-finding proceeding without formal pleadings, parties, or evidence rules", quote := "Hearings will be fact-finding proceedings without formal" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.8», "b/5", some 8⟩, rules := [{ kind := .power, who := "presiding officer", what := "question witness and pose submitted written questions to witness", quote := "presiding officer may question the witness" },
+        { kind := .prohibition, who := "interested parties", what := "cross examine any witness at the hearing", quote := "No cross examination of any witness by" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s705.8», "b/6", some 9⟩, rules := [{ kind := .duty, who := "Department", what := "stenographically report each hearing", quote := "Each hearing will be stenographically reported" },
+        { kind := .right, who := "public", what := "purchase transcripts at duplication cost and inspect non-classified transcripts", quote := "Transcripts of the hearing, excluding any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s705_9 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s705.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s705.9», "", none⟩, rules := [{ kind := .power, who := "Department", what := "vary or dispense with investigation procedures", cond := ["emergency situation or national security interests require"], refs := [⟨UsLaw.Cfr.T15.«s705.7», "", none⟩], quote := "Department may vary or dispense with any" }] }],
+    worded := [none] }
+
+noncomputable def c_s710_1 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s710.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s710.1», "", none⟩, rules := [{ kind := .definition, who := "Act (The)", what := "Chemical Weapons Convention Implementation Act of 1998", refs := [⟨UsLaw.Usc.T22.«s6701», "", none⟩], quote := "" },
+        { kind := .definition, who := "Advance Notification", what := "notice informing BIS of intention to export or import Schedule 1", quote := "" },
+        { kind := .duty, who := "company", what := "submit advance notification to BIS", exc := ["transfer of 5 milligrams or less saxitoxin"], when := "at least 45 days prior to export or import", quote := "" },
+        { kind := .duty, who := "company", what := "submit advance notification to BIS", cond := ["transfer of 5 milligrams or less saxitoxin"], when := "at least 3 days prior to export or import", quote := "" },
+        { kind := .duty, who := "BIS", what := "inform company in writing of earliest shipment date", quote := "" },
+        { kind := .definition, who := "Bureau of Industry and Security (BIS)", what := "Bureau of Industry and Security of United States Department of Commerce", quote := "" },
+        { kind := .definition, who := "By-product", what := "chemical substance or mixture produced without separate commercial intent", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.1», "1", some 0⟩, rules := [{ kind := .definition, who := "Chemical Weapon", what := "toxic chemicals and their precursors", exc := ["intended for purposes not prohibited under CWC"], refs := [⟨UsLaw.Cfr.T15.«s710.1», "2", some 1⟩, ⟨UsLaw.Cfr.T15.«s710.1», "3", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.1», "2", some 1⟩, rules := [{ kind := .definition, who := "Chemical Weapon", what := "munitions and devices specifically designed to cause death or harm", refs := [⟨UsLaw.Cfr.T15.«s710.1», "1", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.1», "3", some 2⟩, rules := [{ kind := .definition, who := "Chemical Weapon", what := "equipment specifically designed for direct use with specified munitions", refs := [⟨UsLaw.Cfr.T15.«s710.1», "2", some 1⟩], quote := "" },
+        { kind := .definition, who := "Chemical Weapons Convention (CWC or Convention)", what := "Convention opened for signature on January 13, 1993", quote := "" },
+        { kind := .definition, who := "Chemical Weapons Convention Regulations (CWCR)", what := "regulations contained in 15 CFR parts 710 through 729", quote := "" },
+        { kind := .definition, who := "Consumption", what := "conversion of a chemical into another chemical via chemical reaction", quote := "" },
+        { kind := .duty, who := "facility", what := "account for unreacted material as waste or recycled starting material", quote := "" },
+        { kind := .definition, who := "Declaration or report form", what := "multi-purpose form submitted to BIS regarding specified chemical activities", quote := "" },
+        { kind := .definition, who := "Declared facility or plant site", what := "facility submitting declarations involving specified chemicals above threshold quantities", quote := "" },
+        { kind := .definition, who := "Discrete organic chemical", what := "chemical compound consisting of carbon except oxides, sulfides, and carbonates", quote := "" },
+        { kind := .definition, who := "Domestic transfer", what := "movement of chemical outside facility boundary to destination within United States", quote := "" },
+        { kind := .definition, who := "EAR", what := "Export Administration Regulations", quote := "" },
+        { kind := .definition, who := "Explosive", what := "chemical or mixture included in UN Class 1 hazard system", quote := "" },
+        { kind := .definition, who := "Facility", what := "any plant site, plant or unit", quote := "" },
+        { kind := .definition, who := "Facility Agreement", what := "written agreement between State Party and Organization relating to specific facility", quote := "" },
+        { kind := .definition, who := "Host Team", what := "U.S. Government team accompanying inspection team from OPCW", quote := "" },
+        { kind := .definition, who := "Host Team Leader", what := "Department of Commerce representative heading U.S. Government team", quote := "" },
+        { kind := .definition, who := "Hydrocarbon", what := "organic compound containing only carbon and hydrogen", quote := "" },
+        { kind := .definition, who := "Impurity", what := "chemical substance unintentionally present with another substance or mixture", quote := "" },
+        { kind := .definition, who := "Inspection Notification", what := "written announcement to plant site of impending inspection under Convention", quote := "" },
+        { kind := .definition, who := "Inspection Site", what := "facility or area at which an inspection is carried out", quote := "" },
+        { kind := .definition, who := "Inspection Team", what := "inspectors and inspection assistants assigned by Director-General of Technical Secretariat", quote := "" },
+        { kind := .definition, who := "Intermediate", what := "chemical formed through reaction subsequently reacted to form another chemical", quote := "" },
+        { kind := .definition, who := "ITAR", what := "International Traffic in Arms Regulations", quote := "" },
+        { kind := .definition, who := "Organization for the Prohibition of Chemical Weapons (OPCW)", what := "international organization in The Hague that administers the CWC", quote := "" },
+        { kind := .definition, who := "Person", what := "any individual, entity, or governmental body located in United States", quote := "" },
+        { kind := .definition, who := "Plant", what := "relatively self-contained area, structure or building containing units with infrastructure", refs := [⟨UsLaw.Cfr.T15.«s710.1», "4", some 3⟩, ⟨UsLaw.Cfr.T15.«s710.1», "5", some 4⟩, ⟨UsLaw.Cfr.T15.«s710.1», "6", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.1», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.1», "5", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.1», "6", some 5⟩, rules := [{ kind := .definition, who := "Plant site", what := "local integration of plants under one operational control with common infrastructure", refs := [⟨UsLaw.Cfr.T15.«s710.1», "7", some 6⟩, ⟨UsLaw.Cfr.T15.«s710.1», "8", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.1», "7", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.1», "8", some 7⟩, rules := [{ kind := .definition, who := "Precursor", what := "chemical reactant taking part in production of a toxic chemical", quote := "" },
+        { kind := .definition, who := "Processing", what := "physical process in which chemical is not converted into another chemical", quote := "" },
+        { kind := .definition, who := "Production", what := "formation of chemical through chemical, biochemical or biologically mediated reaction", quote := "" },
+        { kind := .definition, who := "Production by synthesis", what := "production of a chemical from its reactants", quote := "" },
+        { kind := .definition, who := "Protective purposes in relation to Schedule 1 chemicals", what := "purpose directly related to protection against toxic chemicals or chemical weapons", quote := "" },
+        { kind := .definition, who := "Purposes not prohibited by the CWC", what := "peaceful, protective, non-chemical military, or law enforcement purposes", quote := "" },
+        { kind := .definition, who := "Report", what := "information due to BIS on exports and imports above applicable thresholds", quote := "" },
+        { kind := .definition, who := "Schedules of Chemicals", what := "specific lists of toxic chemicals, groups, and precursors in CWC", quote := "" },
+        { kind := .definition, who := "State Party", what := "country for which the CWC is in force", quote := "" },
+        { kind := .definition, who := "Storage", what := "quantity of Schedule 1 chemical not accounted for under specified categories", quote := "" },
+        { kind := .definition, who := "Technical Secretariat", what := "organ of OPCW charged with administrative, technical support, and verification functions", quote := "" },
+        { kind := .definition, who := "Toxic Chemical", what := "chemical causing death, incapacitation, or harm through action on life processes", quote := "" },
+        { kind := .definition, who := "Trading company", what := "person involved in export or import above thresholds but not production", quote := "" },
+        { kind := .duty, who := "trading company", what := "be principal party in interest and not delegate CWC reporting", quote := "" },
+        { kind := .definition, who := "Transient intermediate", what := "chemical in transition state existing only briefly and impossible to isolate", quote := "" },
+        { kind := .definition, who := "Undeclared facility or plant site", what := "facility not subject to declaration requirements due to sub-threshold activities", quote := "" },
+        { kind := .definition, who := "Unit", what := "combination of equipment items necessary for production, processing or consumption", quote := "" },
+        { kind := .definition, who := "United States", what := "several States, DC, commonwealths, territories, possessions, and places under US jurisdiction", quote := "" },
+        { kind := .definition, who := "United States National Authority (USNA)", what := "Department of State serving as national focal point with interagency group", quote := "" },
+        { kind := .definition, who := "Unscheduled chemical", what := "chemical not contained in Schedule 1, Schedule 2, or Schedule 3", quote := "" },
+        { kind := .definition, who := "Unscheduled Discrete Organic Chemical (UDOC)", what := "discrete organic chemical not in Schedules subject to declaration under part 715", quote := "" },
+        { kind := .definition, who := "You", what := "any person having obligation to report activities under CWCR", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s710_2 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s710.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s710.2», "", none⟩, rules := [{ kind := .purpose, who := "United States", what := "implement obligations under Chemical Weapons Convention through CWCR", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "CWCR", what := "apply to all persons and facilities located in United States", exc := ["excluded U.S. Government facilities"], scope := "United States", refs := [⟨UsLaw.Cfr.T15.«s710.2», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T15.«s710.2», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T15.«s710.2», "a/1/iii", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.2», "a/1/i", some 2⟩, rules := [{ kind := .exemption, who := "Department of Defense facilities", what := "CWCR does not apply", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.2», "a/1/ii", some 3⟩, rules := [{ kind := .exemption, who := "Department of Energy facilities", what := "CWCR does not apply", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.2», "a/1/iii", some 4⟩, rules := [{ kind := .exemption, who := "U.S. Government agency facilities", what := "CWCR does not apply", cond := ["agency notifies USNA of decision to be excluded"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.2», "a/2", some 5⟩, rules := [{ kind := .definition, who := "United States Government facilities", what := "facilities owned or leased and operated by a U.S. Government agency", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.2», "b", some 6⟩, rules := [{ kind := .effect, who := "CWCR", what := "applies to activities involving chemicals described in parts 712 through 715", exc := ["inorganic chemicals not scheduled, or exempted unscheduled chemicals"], quote := "" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s710_3 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s710.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s710.3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.3», "a/1/i", some 2⟩, rules := [{ kind := .prohibition, who := "United States and States Parties", what := "develop, produce, acquire, stockpile, retain, or transfer chemical weapons", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.3», "a/1/ii", some 3⟩, rules := [{ kind := .prohibition, who := "United States and States Parties", what := "use chemical weapons", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.3», "a/1/iii", some 4⟩, rules := [{ kind := .prohibition, who := "United States and States Parties", what := "engage in military preparations to use chemical weapons", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.3», "a/1/iv", some 5⟩, rules := [{ kind := .prohibition, who := "United States and States Parties", what := "assist, encourage or induce anyone to engage in prohibited activity", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.3», "a/2", some 6⟩, rules := [{ kind := .purpose, who := "United States and States Parties", what := "submit declarations and permit international inspections to verify compliance", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.3», "b", some 7⟩, rules := [{ kind := .purpose, who := "CWCR", what := "fulfill United States obligations by prohibiting activities and compelling information submission", quote := "" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s710_4 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s710.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "", none⟩, rules := [{ kind := .purpose, who := "CWCR", what := "provide non-exhaustive examples of affected industries", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "c/1/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "c/1/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "c/1/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "c/1/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "c/1/v", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "c/1/vi", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "c/1/vii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "c/1/viii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "c/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s710.4», "d", some 19⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s710_5 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s710.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s710.5», "", none⟩, rules := [{ kind := .purpose, who := "Department of Commerce", what := "implement CWC under delegated statutory authority and Executive Order 13128", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s710_6 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s710.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s710.6», "", none⟩, rules := [{ kind := .effect, who := "US Government", what := "CWC export and import obligations implemented through listed regulations", quote := "obligations on exports are implemented in the Export Administration Regulations" }] }],
+    worded := [none] }
+
+noncomputable def c_s711_1 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s711.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s711.1», "", none⟩, rules := [{ kind := .permission, who := "person", what := "obtain appropriate declaration and reporting forms by contacting BIS", refs := [⟨UsLaw.Cfr.T15.«s711.6», "", none⟩], quote := "may obtain the appropriate forms by" }] }],
+    worded := [none] }
+
+noncomputable def c_s711_2 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s711.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s711.2», "", none⟩, rules := [{ kind := .duty, who := "facility owner, operator, or senior management official", what := "submit all required documents in accordance with CWCR provisions", quote := "is responsible for the submission of" }] }],
+    worded := [none] }
+
+noncomputable def c_s711_3 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s711.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s711.3», "", none⟩, rules := [{ kind := .duty, who := "person or facility", what := "provide response to BIS compliance request", when := "within 30 working days of receipt", quote := "will be required to provide a response" }] }],
+    worded := [none] }
+
+noncomputable def c_s711_4 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s711.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s711.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "requester", what := "submit written chemical determination request via facsimile, email, or mail", refs := [⟨UsLaw.Cfr.T15.«s711.4», "a/2", some 2⟩], quote := "submit your written request for a" },
+        { kind := .duty, who := "BIS", what := "provide written response to chemical determination request", when := "within 10 working days of receipt", quote := "BIS will provide a written response" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.4», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "requester", what := "include date of request in chemical determination request", quote := "Date of request;" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.4», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "requester", what := "include company name and street address in request", quote := "Company name and complete street address;" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.4», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "requester", what := "include point of contact in request", quote := "Point of contact;" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.4», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "requester", what := "include phone and facsimile number of contact in request", quote := "Phone and facsimile number of contact;" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.4», "a/2/v", some 7⟩, rules := [{ kind := .duty, who := "requester", what := "include email address of contact", cond := ["acknowledgment of receipt via email desired"], quote := "E-mail address of contact, if you" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.4», "a/2/vi", some 8⟩, rules := [{ kind := .duty, who := "requester", what := "include chemical name in request", quote := "Chemical Name;" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.4», "a/2/vii", some 9⟩, rules := [{ kind := .duty, who := "requester", what := "include structural formula", cond := ["chemical not specifically identified by name and CAS"], quote := "Structural formula of the chemical, if" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.4», "a/2/viii", some 10⟩, rules := [{ kind := .duty, who := "requester", what := "include CAS registry number", cond := ["assigned"], quote := "Chemical Abstract Service registry number, if" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.4», "b", some 11⟩, rules := [{ kind := .duty, who := "inquirer", what := "submit detailed written request explaining question to specified address or email", cond := ["written response required from BIS"], refs := [⟨UsLaw.Cfr.T15.«s711.4», "a", some 0⟩], quote := "submit a detailed request to BIS that" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s711_5 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s711.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s711.5», "", none⟩, rules := [{ kind := .duty, who := "submitter", what := "provide numerical information per rounding rules with achievable reasonable precision", quote := "is to be provided per applicable" }] }],
+    worded := [none] }
+
+noncomputable def c_s711_6 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s711.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s711.6», "a", some 0⟩, rules := [{ kind := .right, who := "person", what := "obtain declaration and report forms from BIS or via download", quote := "Forms to complete declarations and reports" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.6», "b", some 1⟩, rules := [{ kind := .permission, who := "submitter", what := "submit multiple copies of forms", cond := ["information required exceeds form space"], quote := "multiple copies of forms may be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s711_7 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s711.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s711.7», "", none⟩, rules := [{ kind := .duty, who := "submitter", what := "send declarations, reports, and notifications by fax, mail, or courier", quote := "Declarations, reports and advance notifications required" }] }],
+    worded := [none] }
+
+noncomputable def c_s711_8 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s711.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "a", some 0⟩, rules := [{ kind := .duty, who := "submitter", what := "submit electronic declarations and reports through Web-DESI", cond := ["submitting by electronic means"], quote := "all such electronic submissions must be" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "b", some 1⟩, rules := [{ kind := .permission, who := "facility, plant site, or trading company with USC Number", what := "submit declarations and reports electronically", cond := ["authorization received from BIS"], quote := "may submit declarations and reports electronically," },
+        { kind := .power, who := "BIS", what := "limit or withdraw authorization to submit electronically", when := "at any time", quote := "may be limited or withdrawn by" },
+        { kind := .power, who := "BIS", what := "direct that any electronic declaration or report be resubmitted in writing", quote := "may direct, for any reason, that" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "b/1", some 2⟩, rules := [{ kind := .duty, who := "requester", what := "submit written request containing specified facility and certifying official information", refs := [⟨UsLaw.Cfr.T15.«s711.6», "", none⟩], quote := "must submit a written request to" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "authorized person, facility, plant site, or trading company", what := "use assigned USC password in conjunction with USC Number", quote := "must be used in conjunction with" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "b/2/ii", some 5⟩, rules := [{ kind := .prohibition, who := "company", what := "reveal USC password to unauthorized individuals", exc := ["recipient is authorized user, supervisor, or commercially justified employee"], quote := "may reveal the facility, plant site" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "b/2/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "b/2/iii/A", some 7⟩, rules := [{ kind := .prohibition, who := "authorized Web-DESI account user", what := "disclose user name or password to anyone", quote := "Disclose your user name or password" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "b/2/iii/B", some 8⟩, rules := [{ kind := .prohibition, who := "authorized Web-DESI account user", what := "record user name or password in writing or electronically", quote := "Record your user name or password," }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "b/2/iii/C", some 9⟩, rules := [{ kind := .prohibition, who := "authorized Web-DESI account user", what := "authorize another person to use user name or password", quote := "Authorize another person to use your" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "b/2/iii/D", some 10⟩, rules := [{ kind := .prohibition, who := "authorized Web-DESI account user", what := "use user name or password following authorization termination", quote := "Use your user name or password" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "b/2/iv", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "b/2/iv/A", some 12⟩, rules := [{ kind := .duty, who := "company and user", what := "report compromised account information by phone immediately", quote := "must report the loss, theft or" },
+        { kind := .duty, who := "company and user", what := "submit written confirmation to BIS at § 711.6 address", when := "within two business days of report", refs := [⟨UsLaw.Cfr.T15.«s711.6», "", none⟩], quote := "must submit written confirmation to BIS" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "b/2/iv/B", some 13⟩, rules := [{ kind := .duty, who := "company", what := "immediately notify BIS when Web-DESI user departs or loses authorization", quote := "is responsible for immediately notifying BIS" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "b/2/v", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "use, copy, appropriate, or compromise another person's Web-DESI credentials", quote := "No person may use, copy," },
+        { kind := .prohibition, who := "person", what := "use, copy, steal, or compromise USC password", exc := ["authorized access by company"], quote := "No person, except a person authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "c", some 15⟩, rules := [{ kind := .effect, who := "electronic declaration or report", what := "constitutes official document and binds company as if signed in writing", quote := "will constitute an official document as" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s711.8», "d", some 18⟩, rules := [{ kind := .duty, who := "approved company", what := "promptly notify BIS of change in name, ownership, or address", quote := "must promptly notify BIS of any" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 18] }
+
+noncomputable def c_s712_1 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s712.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s712.1», "", none⟩, rules := [{ kind := .exemption, who := "facility producing, exporting, or importing minor aggregate mixtures", what := "round Schedule 1 content to zero and exempt from part 712", cond := ["unavoidable Schedule 1 aggregate content is under 0.5%"], amt := "< 0.5%", quote := "may round to zero and are" }] }],
+    worded := [none] }
+
+noncomputable def c_s712_2 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s712.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s712.2», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "produce Schedule 1 chemicals for protective purposes", quote := "You may not produce Schedule 1" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.2», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "import any Schedule 1 chemical", exc := ["all conditions under paragraphs (b)(1) through (b)(4) met"], refs := [⟨UsLaw.Cfr.T15.«s712.2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T15.«s712.2», "b/2", some 3⟩, ⟨UsLaw.Cfr.T15.«s712.2», "b/3", some 4⟩, ⟨UsLaw.Cfr.T15.«s712.2», "b/4", some 5⟩], quote := "You may not import any Schedule" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.2», "b/1", some 2⟩, rules := [{ kind := .duty, who := "importer", what := "import from a State Party", quote := "The import is from a State" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.2», "b/2", some 3⟩, rules := [{ kind := .duty, who := "importer", what := "import for research, medical, pharmaceutical, or protective purposes", quote := "The import is for research, medical," }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.2», "b/3", some 4⟩, rules := [{ kind := .duty, who := "importer", what := "strictly limit types and quantities to justified purposes", quote := "strictly limited to those that can" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.2», "b/4", some 5⟩, rules := [{ kind := .duty, who := "importer", what := "notify BIS pursuant to § 712.6", when := "at least 45 calendar days prior to import", amt := ">= 45 calendar days", refs := [⟨UsLaw.Cfr.T15.«s712.6», "", none⟩], quote := "notified BIS at least 45 calendar" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.2», "c/1", some 7⟩, rules := [{ kind := .exemption, who := "US entity or authorized person", what := "paragraphs (a) and (b) do not apply", when := "pending destruction of chemical", refs := [⟨UsLaw.Cfr.T15.«s712.2», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s712.2», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s712.2», "c/2", some 8⟩], quote := "provisions of paragraphs (a) and (b)" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.2», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.2», "c/2/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.2», "c/2/ii", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s712_3 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s712.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s712.3», "", none⟩, rules := [{ kind := .duty, who := "facility planner", what := "submit amended initial declaration to BIS", cond := ["planning change or amendment to facility technical description"], when := "200 calendar days prior to change", amt := "200 calendar days", refs := [⟨UsLaw.Cfr.T15.«s712.5», "b/1/ii", some 6⟩], quote := "must submit an amended initial declaration" }] }],
+    worded := [none] }
+
+noncomputable def c_s712_4 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s712.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s712.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "facility", what := "provide initial declaration with detailed technical description to BIS", cond := ["facility undeclared or withdrawn and producing >100g aggregate yearly"], when := "no less than 200 calendar days before production", amt := "> 100 grams; >= 200 calendar days", refs := [⟨UsLaw.Cfr.T15.«s712.5», "", none⟩, ⟨UsLaw.Cfr.T15.«s712.5», "g", some 13⟩], quote := "must provide an initial declaration (with" },
+        { kind := .effect, who := "qualifying facility", what := "deemed new Schedule 1 production facility subject to initial inspection", when := "within 200 calendar days of initial declaration", amt := "200 calendar days", quote := "considered to be “new Schedule 1" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.4», "a/2", some 2⟩, rules := [{ kind := .effect, who := "new Schedule 1 production facility", what := "deemed approved Schedule 1 production facility", exc := ["notified otherwise by BIS within 30 days of receipt"], amt := "30 days", refs := [⟨UsLaw.Cfr.T15.«s712.4», "a/1", some 1⟩], quote := "considered approved Schedule 1 production facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.4», "b", some 3⟩, rules := [{ kind := .duty, who := "new Schedule 1 production facility", what := "complete Certification Form, Form 1-1, Form A, description, and diagram", cond := ["producing in excess of 100 grams aggregate Schedule 1 chemicals"], amt := "> 100 grams", quote := "must complete the Certification Form, Form" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.4», "c", some 4⟩, rules := [{ kind := .effect, who := "new Schedule 1 production facility", what := "subject to specified declaration requirements", when := "200 days after submitting initial declaration", amt := "200 days", refs := [⟨UsLaw.Cfr.T15.«s712.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s712.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s712.5», "b/1/ii", some 6⟩], quote := "is subject to the declaration requirements" }] }],
+    worded := [some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s712_5 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s712.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s712.5», "a", some 0⟩, rules := [{ kind := .duty, who := "producer of Schedule 1 chemicals", what := "complete forms specified in paragraph (b)(2)", cond := ["produced over 100 grams aggregate", "in previous calendar year"], refs := [⟨UsLaw.Cfr.T15.«s712.5», "b/2", some 7⟩], quote := "You must complete the forms specified" },
+        { kind := .duty, who := "declared Schedule 1 facility", what := "declare each precursor used to produce declared chemical", refs := [⟨UsLaw.Cfr.T15.«s712.5», "a", some 0⟩], quote := "you must also declare any Schedule" },
+        { kind := .duty, who := "declared Schedule 1 facility", what := "declare each Schedule 1 chemical used, stored, or transferred", when := "during the previous calendar year", refs := [⟨UsLaw.Cfr.T15.«s712.5», "a", some 0⟩], quote := "You must further declare each Schedule" },
+        { kind := .duty, who := "prospective Schedule 1 producer", what := "complete forms specified in paragraph (b)(3)", cond := ["anticipate producing over 100 grams aggregate", "in next calendar year"], refs := [⟨UsLaw.Cfr.T15.«s712.5», "b/3", some 8⟩], quote := "You must complete the forms specified in paragraph (b)(3)" },
+        { kind := .duty, who := "undeclared facility", what := "complete initial declaration 200 days before operations", cond := ["commencing operations or increasing production", "resulting in over 100 grams"], when := "200 calendar days before commencing operations", refs := [⟨UsLaw.Cfr.T15.«s712.4», "", none⟩], quote := "you must complete an initial declaration" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.5», "b", some 3⟩, rules := [{ kind := .duty, who := "Schedule 1 producer", what := "complete Certification Form, Form 1-1, and Form A", cond := ["produced over 100 grams aggregate", "in calendar years 1997, 1998, 1999"], quote := "You must have completed the Certification" },
+        { kind := .duty, who := "Schedule 1 producer", what := "provide detailed current technical description of facility", cond := ["produced over 100 grams aggregate", "in calendar years 1997, 1998, 1999"], quote := "You must have provided a detailed" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.5», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "facility changing technical description", what := "submit amended initial declaration to BIS", cond := ["planning to change facility technical description"], when := "200 calendar days prior to change", refs := [⟨UsLaw.Cfr.T15.«s712.3», "", none⟩, ⟨UsLaw.Cfr.T15.«s712.4», "", none⟩, ⟨UsLaw.Cfr.T15.«s712.7», "", none⟩], quote := "you must submit an amended initial" },
+        { kind := .procedure, who := "facility changing technical description", what := "amend declaration by completing Certification Form, 1-1, and A", refs := [⟨UsLaw.Cfr.T15.«s712.5», "b/1/ii", some 6⟩], quote := "Such amendments to your initial declaration" },
+        { kind := .duty, who := "facility subject to paragraph (a)(1)", what := "complete Certification Form, Forms 1-1, 1-2, 1-2A, 1-2B, A", cond := ["facility produced Schedule 1 chemicals", "in previous calendar year"], refs := [⟨UsLaw.Cfr.T15.«s712.5», "a/1", some 1⟩], quote := "you must complete the Certification Form" },
+        { kind := .permission, who := "facility subject to paragraph (a)(1)", what := "submit Form B", refs := [⟨UsLaw.Cfr.T15.«s712.5», "b/1/ii", some 6⟩], quote := "Form B is optional." },
+        { kind := .duty, who := "prospective Schedule 1 producer", what := "complete Certification Form, Forms 1-1, 1-4, and Form A", cond := ["anticipate producing over 100 grams aggregate", "in next calendar year"], refs := [⟨UsLaw.Cfr.T15.«s712.5», "b/1/ii", some 6⟩], quote := "you must complete the Certification Form and Forms 1-1" },
+        { kind := .permission, who := "prospective Schedule 1 producer", what := "submit Form B", refs := [⟨UsLaw.Cfr.T15.«s712.5», "b/1/ii", some 6⟩], quote := "Form B is optional." },
+        { kind := .duty, who := "Schedule 1 producer", what := "declare entire quantity of production rounded to nearest gram", cond := ["produced over 100 grams aggregate", "in previous calendar year"], amt := ">100 g", refs := [⟨UsLaw.Cfr.T15.«s712.5», "b/1/ii", some 6⟩], quote := "you must declare the entire quantity" },
+        { kind := .duty, who := "Schedule 1 producer", what := "declare precursor quantities rounded to nearest gram", refs := [⟨UsLaw.Cfr.T15.«s712.5», "b/1/ii", some 6⟩], quote := "You must also declare the quantity" },
+        { kind := .duty, who := "Schedule 1 facility", what := "declare consumed, stored, or transferred quantities rounded nearest gram", refs := [⟨UsLaw.Cfr.T15.«s712.5», "b/1/ii", some 6⟩], quote := "You must further declare the quantity" },
+        { kind := .procedure, who := "Schedule 1 facility", what := "count only Schedule 1 chemical amount in mixture", refs := [⟨UsLaw.Cfr.T15.«s712.5», "b/1/ii", some 6⟩], quote := "count only the amount of the" },
+        { kind := .duty, who := "person determining declaration requirements", what := "declare intermediate Schedule 1 chemical", exc := ["chemical is a transient intermediate"], refs := [⟨UsLaw.Cfr.T15.«s712.5», "b/1/ii", some 6⟩], quote := "you must declare a Schedule 1" },
+        { kind := .definition, who := "declared Schedule 1 facilities", what := "facilities submitting declaration under (a)(1), (a)(2), or § 712.4", refs := [⟨UsLaw.Cfr.T15.«s712.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s712.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s712.4», "", none⟩], quote := "Only facilities that submitted a declaration" },
+        { kind := .effect, who := "declared Schedule 1 facility", what := "facility is subject to initial and routine OPCW inspection", quote := "is subject to initial and routine" },
+        { kind := .effect, who := "declaring facility", what := "deemed approved Schedule 1 production facility for CWC purposes", exc := ["notified by BIS within 30 days"], when := "within 30 days of receipt", refs := [⟨UsLaw.Cfr.T15.«s712.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s712.5», "a/2", some 2⟩], quote := "considered approved Schedule 1 production facilities" },
+        { kind := .exemption, who := "low-volume facility", what := "no approval by BIS is required", cond := ["not producing over 100 grams aggregate"], amt := "<=100 g", refs := [⟨UsLaw.Cfr.T15.«s712.5», "b/1/ii", some 6⟩], quote := "no approval by BIS is required." },
+        { kind := .permission, who := "facility subject to §§ 712.3, 712.4, 712.5", what := "withdraw initial declaration at any time in writing", refs := [⟨UsLaw.Cfr.T15.«s712.3», "", none⟩, ⟨UsLaw.Cfr.T15.«s712.4», "", none⟩, ⟨UsLaw.Cfr.T15.«s711.6», "", none⟩], quote := "may withdraw its initial declaration at" },
+        { kind := .procedure, who := "facility withdrawing declaration", what := "send notification on company letterhead to specified address", refs := [⟨UsLaw.Cfr.T15.«s711.6», "", none⟩], quote := "notification requesting the withdrawal of the" },
+        { kind := .duty, who := "BIS", what := "acknowledge receipt of initial declaration withdrawal", refs := [⟨UsLaw.Cfr.T15.«s712.5», "b/1/ii", some 6⟩], quote := "BIS will acknowledge receipt of the" },
+        { kind := .prohibition, who := "withdrawing facility", what := "produce over 100 grams aggregate within calendar year", exc := ["pursuant to § 712.4"], amt := ">100 g", refs := [⟨UsLaw.Cfr.T15.«s712.4», "", none⟩], quote := "may not produce subsequently in excess" }] }],
+    worded := [some 0, some 3, some 6] }
+
+noncomputable def c_s712_6 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s712.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "", none⟩, rules := [{ kind := .duty, who := "exporter or importer of Schedule 1 chemical", what := "notify BIS in advance and complete annual report", cond := ["planning to export or import chemical"], refs := [⟨UsLaw.Cfr.T15.«s712.6», "", none⟩], quote := "you must notify BIS in advance" },
+        { kind := .effect, who := "United States", what := "transmits advance notifications and annual declaration to OPCW", refs := [⟨UsLaw.Cfr.T15.«s712.6», "", none⟩], quote := "The United States will transmit to" },
+        { kind := .effect, who := "declared facility", what := "subject to initial and routine inspections under part 716", refs := [⟨UsLaw.Cfr.T15.«s712.5», "e", some 11⟩], quote := "are subject to initial and routine" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "a", some 0⟩, rules := [{ kind := .duty, who := "exporter or importer", what := "notify BIS at least 45 days prior to shipment", exc := ["exporting or importing 5 mg or less Saxitoxin-B(7)"], when := "at least 45 calendar days prior", amt := "<=5 mg", refs := [⟨UsLaw.Cfr.T15.«s712.6», "a", some 0⟩], quote := "You must notify BIS at least" },
+        { kind := .duty, who := "exporter or importer of Saxitoxin-B(7)", what := "submit advance notification to BIS", cond := ["5 mg or less for medical/diagnostic purposes"], when := "at least 3 calendar days prior", amt := "<=5 mg", refs := [⟨UsLaw.Cfr.T15.«s712.6», "a", some 0⟩], quote := "must be submitted to BIS at" },
+        { kind := .procedure, who := "exporter of Schedule 1 chemical", what := "submit advance notifications separately from license applications", refs := [⟨UsLaw.Cfr.T15.«s712.6», "a", some 0⟩], quote := "advance notifications must be submitted separately" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "advance notification submitter", what := "provide specified contact and chemical identification information", refs := [⟨UsLaw.Cfr.T15.«s712.6», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T15.«s712.6», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T15.«s712.6», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T15.«s712.6», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T15.«s712.6», "a/1/v", some 6⟩, ⟨UsLaw.Cfr.T15.«s712.6», "a/1/vi", some 7⟩, ⟨UsLaw.Cfr.T15.«s712.6», "a/1/vii", some 8⟩, ⟨UsLaw.Cfr.T15.«s712.6», "a/1/viii", some 9⟩, ⟨UsLaw.Cfr.T15.«s712.6», "a/1/ix", some 10⟩, ⟨UsLaw.Cfr.T15.«s712.6», "a/1/x", some 11⟩], quote := "Advance notifications should be on company" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "a/1/vi", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "a/1/vii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "a/1/viii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "a/1/ix", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "a/1/x", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "a/2", some 12⟩, rules := [{ kind := .procedure, who := "advance notification submitter", what := "send advance notification by fax, mail, or courier", refs := [⟨UsLaw.Cfr.T15.«s712.6», "a/2", some 12⟩], quote := "Send the advance notification either by" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "a/3", some 13⟩, rules := [{ kind := .duty, who := "BIS", what := "inform exporter or importer of earliest shipment date", when := "upon receipt of the advance notification", refs := [⟨UsLaw.Cfr.T15.«s712.6», "a/3", some 13⟩], quote := "BIS will inform the exporter or" },
+        { kind := .duty, who := "exporter of Schedule 1 chemical", what := "apply for and obtain export license", cond := ["chemical subject to export license requirement"], refs := [⟨UsLaw.Cfr.T15.«s742.2», "", none⟩, ⟨UsLaw.Cfr.T15.«s742.18», "", none⟩], quote := "exporter must have applied for and" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "b", some 14⟩, rules := [{ kind := .duty, who := "exporter or importer", what := "report Schedule 1 chemical exports and imports", cond := ["exported or imported during previous calendar year"], refs := [⟨UsLaw.Cfr.T15.«s712.6», "b", some 14⟩], quote := "has a reporting requirement under this" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "b/1", some 15⟩, rules := [{ kind := .duty, who := "exporter or importer", what := "submit annual report on exports and imports", cond := ["exported or imported during previous calendar year"], refs := [⟨UsLaw.Cfr.T15.«s712.6», "b/1", some 15⟩], quote := "must submit an annual report on" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "b/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "b/2/i/A/1", some 19⟩, rules := [{ kind := .duty, who := "declared Schedule 1 facility exporting declared chemical", what := "report export or import via combined report or separate", cond := ["exported or imported produced chemical"], refs := [⟨UsLaw.Cfr.T15.«s712.6», "b/2/i/A/1", some 19⟩], quote := "you must report the export or" },
+        { kind := .permission, who := "declared Schedule 1 facility exporting declared chemical", what := "submit Form B", refs := [⟨UsLaw.Cfr.T15.«s712.6», "b/2/i/A/1", some 19⟩], quote := "Form B is optional." },
+        { kind := .duty, who := "declared Schedule 1 facility exporting different chemical", what := "report export or import via combined report or separate", cond := ["exported or imported different chemical"], refs := [⟨UsLaw.Cfr.T15.«s712.6», "b/2/i/A/1", some 19⟩, ⟨UsLaw.Cfr.T15.«s712.6», "b/2/2", some 22⟩], quote := "you must report the export or import by submitting either: (1)" },
+        { kind := .permission, who := "declared Schedule 1 facility exporting different chemical", what := "submit Form B", refs := [⟨UsLaw.Cfr.T15.«s712.6», "b/2/i/A/1", some 19⟩], quote := "Form B is optional; or" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.6», "b/2/2", some 22⟩, rules := [{ kind := .procedure, who := "declared Schedule 1 facility exporting different chemical", what := "submit Certification Form, Form 1-1, and Form 1-3", refs := [⟨UsLaw.Cfr.T15.«s712.6», "b/2/2", some 22⟩], quote := "Submit, separately from your declaration," },
+        { kind := .permission, who := "declared Schedule 1 facility exporting different chemical", what := "submit Form B", refs := [⟨UsLaw.Cfr.T15.«s712.6», "b/2/2", some 22⟩], quote := "Form B is optional." },
+        { kind := .duty, who := "undeclared facility, trading company, or person", what := "report export or import with Certification Form, 1-1, 1-3", cond := ["exported or imported any amount"], refs := [⟨UsLaw.Cfr.T15.«s712.6», "b/2/2", some 22⟩], quote := "you must report the export or" },
+        { kind := .permission, who := "undeclared facility, trading company, or person", what := "submit Form B", refs := [⟨UsLaw.Cfr.T15.«s712.6», "b/2/2", some 22⟩], quote := "Form B is optional." },
+        { kind := .exemption, who := "person or activity under § 712.2(b)", what := "paragraph (a) does not apply", refs := [⟨UsLaw.Cfr.T15.«s712.6», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s712.2», "b", some 1⟩], quote := "Paragraph (a) of this section does" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 19, some 22] }
+
+noncomputable def c_s712_7 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s712.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "", none⟩, rules := [{ kind := .effect, who := "amended declaration or report", what := "required under circumstances described in section", refs := [⟨UsLaw.Cfr.T15.«s712.7», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s712.7», "b", some 5⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c", some 12⟩, ⟨UsLaw.Cfr.T15.«s712.7», "d", some 46⟩], quote := "amended declarations or reports will be" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "a", some 0⟩, rules := [{ kind := .duty, who := "declared facility", what := "submit amended declaration or report to BIS", when := "within 15 days of any change", refs := [⟨UsLaw.Cfr.T15.«s712.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s712.7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s712.7», "a/3", some 3⟩, ⟨UsLaw.Cfr.T15.«s712.7», "a/4", some 4⟩], quote := "You must submit an amended declaration" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "b", some 5⟩, rules := [{ kind := .duty, who := "undeclared facility, trading company, or person", what := "submit amended report or amended combined declaration", when := "within 15 days of any change", refs := [⟨UsLaw.Cfr.T15.«s712.7», "b/1", some 6⟩, ⟨UsLaw.Cfr.T15.«s712.7», "b/2", some 7⟩, ⟨UsLaw.Cfr.T15.«s712.7», "b/3", some 8⟩, ⟨UsLaw.Cfr.T15.«s712.7», "b/4", some 9⟩, ⟨UsLaw.Cfr.T15.«s712.7», "b/5", some 10⟩, ⟨UsLaw.Cfr.T15.«s712.7», "b/6", some 11⟩], quote := "You must submit an amended report" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "b/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "b/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "b/6", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c", some 12⟩, rules := [{ kind := .duty, who := "reporting facility or entity", what := "submit amended declaration or report to BIS", when := "within 30 days of any change", refs := [⟨UsLaw.Cfr.T15.«s712.7», "c/1/i", some 14⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/1/ii", some 15⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/1/iii", some 16⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/1/iv", some 17⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/1/v", some 18⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/1/vi", some 19⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/1/vii", some 20⟩], quote := "You must submit an amended declaration or report to BIS within 30 days" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/1/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/1/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/1/iii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/1/iv", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/1/v", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/1/vi", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/1/vii", some 20⟩, rules := [{ kind := .duty, who := "seller or purchaser of facility or company", what := "submit amended declaration or report to BIS", when := "before or within 30 days after", refs := [⟨UsLaw.Cfr.T15.«s712.7», "c/1/vii", some 20⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i", some 22⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii", some 33⟩], quote := "you must submit an amended declaration" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i", some 22⟩, rules := [{ kind := .procedure, who := "company selling declared facility", what := "submit specified seller information to BIS", refs := [⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/A", some 23⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/B", some 24⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/C", some 25⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/D", some 26⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/E", some 27⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/F", some 28⟩], quote := "Information that must be submitted to" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/A", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/B", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/C", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/D", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/E", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/F", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/F/1", some 29⟩, rules := [{ kind := .duty, who := "new facility owner", what := "possess previous owner's records for period of year", cond := ["responsible for submitting declaration for entire year"], refs := [⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/F/1", some 29⟩], quote := "it must have in its possession" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/F/2", some 30⟩, rules := [{ kind := .duty, who := "previous owner and new owner", what := "submit part-year declarations to BIS indicating below-threshold quantities", cond := ["submitting separate declarations", "activities below threshold at transfer"], refs := [⟨UsLaw.Cfr.T15.«s712.4», "", none⟩, ⟨UsLaw.Cfr.T15.«s712.5», "", none⟩], quote := "must still submit declarations to BIS" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/F/3", some 31⟩, rules := [{ kind := .duty, who := "BIS", what := "return declarations without action as set forth in § 712.8", cond := ["combined part-year declarations do not exceed threshold"], refs := [⟨UsLaw.Cfr.T15.«s712.4», "", none⟩, ⟨UsLaw.Cfr.T15.«s712.5», "", none⟩, ⟨UsLaw.Cfr.T15.«s712.8», "", none⟩], quote := "BIS will return the declarations without" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/i/F/4", some 32⟩, rules := [{ kind := .duty, who := "BIS", what := "submit both part-year reports to OPCW", cond := ["part-year reports submitted as required in § 712.5"], refs := [⟨UsLaw.Cfr.T15.«s712.5», "", none⟩], quote := "BIS will submit both reports in" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii", some 33⟩, rules := [{ kind := .procedure, who := "company purchasing declared facility", what := "submit specified purchaser information to BIS", refs := [⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/A", some 34⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/B", some 35⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/C", some 36⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/D", some 37⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/E", some 38⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/F", some 39⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/G", some 40⟩, ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/H", some 41⟩], quote := "Information that must be submitted to" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/A", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/B", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/C", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/D", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/E", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/F", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/G", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/H", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/H/1", some 42⟩, rules := [{ kind := .duty, who := "new facility owner", what := "possess previous owner's records for period of year", cond := ["taking responsibility for entire current year declaration"], refs := [⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/H/1", some 42⟩], quote := "it must have in its possession" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/H/2", some 43⟩, rules := [{ kind := .duty, who := "previous owner and new owner", what := "submit part-year declarations to BIS indicating below-threshold quantities", cond := ["submitting separate declarations", "activities below threshold at transfer"], refs := [⟨UsLaw.Cfr.T15.«s712.4», "", none⟩, ⟨UsLaw.Cfr.T15.«s712.5», "", none⟩], quote := "must still submit declarations to BIS" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/H/3", some 44⟩, rules := [{ kind := .duty, who := "BIS", what := "return declarations without action as set forth in § 712.8", cond := ["combined part-year declarations do not exceed threshold"], refs := [⟨UsLaw.Cfr.T15.«s712.4», "", none⟩, ⟨UsLaw.Cfr.T15.«s712.5», "", none⟩, ⟨UsLaw.Cfr.T15.«s712.8», "", none⟩], quote := "BIS will return the declarations without" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/H/4", some 45⟩, rules := [{ kind := .duty, who := "BIS", what := "submit both part-year reports to OPCW", cond := ["part-year reports submitted as required in § 712.5"], refs := [⟨UsLaw.Cfr.T15.«s712.5», "", none⟩], quote := "BIS will submit both reports to" },
+        { kind := .duty, who := "inspected facility", what := "submit amended declaration to BIS", cond := ["required following completion of inspection"], when := "within 45 days of receiving letter", refs := [⟨UsLaw.Cfr.T15.«s716.10», "", none⟩, ⟨UsLaw.Cfr.T15.«s717.5», "", none⟩], quote := "You must submit an amended declaration" },
+        { kind := .exemption, who := "facility with typographical errors", what := "not required to submit amended declaration or report", cond := ["discovering non-substantive typographical errors"], refs := [⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/H/4", some 45⟩], quote := "you are not required to submit" },
+        { kind := .permission, who := "facility with typographical errors", what := "correct typographical errors in subsequent declaration or report", refs := [⟨UsLaw.Cfr.T15.«s712.7», "c/2/ii/H/4", some 45⟩], quote := "you may correct these errors in" },
+        { kind := .duty, who := "person submitting amended declaration or report", what := "submit letter or new Certification Form plus specific forms", refs := [⟨UsLaw.Cfr.T15.«s712.7», "f/1", some 49⟩, ⟨UsLaw.Cfr.T15.«s712.7», "f/2", some 50⟩], quote := "you must submit either" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "f/1", some 49⟩, rules := [{ kind := .procedure, who := "person amending declaration or report", what := "submit letter containing all corrected information", refs := [⟨UsLaw.Cfr.T15.«s712.7», "f/1", some 49⟩], quote := "A letter containing all of the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "f/2", some 50⟩, rules := [{ kind := .procedure, who := "person amending declaration or report", what := "submit new Certification Form and specific forms", refs := [⟨UsLaw.Cfr.T15.«s712.7», "f/2/i", some 51⟩, ⟨UsLaw.Cfr.T15.«s712.7», "f/2/ii", some 52⟩], quote := "Both of the following" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "f/2/i", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.7», "f/2/ii", some 52⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 49, some 50, some 51, some 52] }
+
+noncomputable def c_s712_8 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s712.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s712.8», "", none⟩, rules := [{ kind := .duty, who := "BIS", what := "return original declaration or report with explanatory letter", cond := ["BIS determines information is not required"], refs := [⟨UsLaw.Cfr.T15.«s712.8», "", none⟩], quote := "BIS will return the original declaration" },
+        { kind := .prohibition, who := "BIS", what := "maintain copy of returned declaration or report", refs := [⟨UsLaw.Cfr.T15.«s712.8», "", none⟩], quote := "BIS will not maintain a copy" },
+        { kind := .duty, who := "BIS", what := "maintain copy of RWA letter", refs := [⟨UsLaw.Cfr.T15.«s712.8», "", none⟩], quote := "BIS will maintain a copy of" }] }],
+    worded := [none] }
+
+noncomputable def c_s712_9 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s712.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s712.9», "", none⟩, rules := [{ kind := .duty, who := "submitting entity", what := "postmark required filings by appropriate date in supplement 2", refs := [⟨UsLaw.Cfr.T15.«s712.9», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s712.9», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s712.9», "c", some 2⟩, ⟨UsLaw.Cfr.T15.«s712.9», "d", some 3⟩, ⟨UsLaw.Cfr.T15.«s712.9», "e", some 4⟩, ⟨UsLaw.Cfr.T15.«s712.9», "f", some 5⟩, ⟨UsLaw.Cfr.T15.«s712.9», "g", some 6⟩], quote := "must be postmarked by the appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.9», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.9», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.9», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.9», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.9», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.9», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s712.9», "g", some 6⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s713_1 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s713.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s713.1», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "export or import any Schedule 2 chemical to or from non-States Parties", exc := ["/us/cfr/t15/s713.1/b"], refs := [⟨UsLaw.Cfr.T15.«s713.1», "b", some 1⟩], quote := "You may not export any Schedule 2" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.1», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "department, agency, entity, or authorized person", what := "export or import Schedule 2 chemical to or from non-State Party", refs := [⟨UsLaw.Cfr.T15.«s713.1», "a", some 0⟩], quote := "export or import of a Schedule 2" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.1», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "person", what := "export or import mixture containing 1% or less Schedule 2A chemicals", refs := [⟨UsLaw.Cfr.T15.«s713.1», "a", some 0⟩], quote := "Mixtures containing Schedule 2A chemicals, if" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.1», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "person", what := "export or import mixture containing 10% or less Schedule 2B chemicals", refs := [⟨UsLaw.Cfr.T15.«s713.1», "a", some 0⟩], quote := "Mixtures containing Schedule 2B chemicals if" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.1», "b/4", some 5⟩, rules := [{ kind := .exemption, who := "person", what := "export or import consumer goods packaged for retail personal or individual use", refs := [⟨UsLaw.Cfr.T15.«s713.1», "a", some 0⟩], quote := "Products identified as consumer goods packaged" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s713_2 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s713.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s713.2», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "complete declaration forms for Schedule 2 chemical production, processing, or consumption", cond := ["involved in activities specified in this section"], refs := [⟨UsLaw.Cfr.T15.«s713.2», "b", some 18⟩], quote := "You must complete the forms specified" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.2», "a/1/i/A", some 3⟩, rules := [{ kind := .effect, who := "plant site", what := "triggers past activity declaration if plant exceeded thresholds in previous three years", quote := "Annual declaration on past activities. (A)" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.2», "a/1/i/A/1", some 4⟩, rules := [{ kind := .effect, who := "threshold quantity", what := "1 kilogram of chemical BZ", amt := "1 kg", quote := "1 kilogram of chemical BZ: 3-Quinuclidinyl" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.2», "a/1/i/A/2", some 5⟩, rules := [{ kind := .effect, who := "threshold quantity", what := "100 kilograms of PFIB or Amiton", amt := "100 kg", quote := "100 kilograms of chemical PFIB: 1,1,3,3,3-Pentafluoro-2(trifluoromethyl)-1-propene" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.2», "a/1/i/A/3", some 6⟩, rules := [{ kind := .effect, who := "threshold quantity", what := "1 metric ton of any Schedule 2 Part B chemical", amt := "1 t", quote := "1 metric ton of any chemical" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.2», "a/1/i/B", some 7⟩, rules := [{ kind := .effect, who := "plant site", what := "threshold must be exceeded for that particular activity during prior three years", quote := "plant on your plant site must" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.2», "a/1/ii", some 8⟩, rules := [{ kind := .duty, who := "person", what := "submit annual declaration on anticipated activities exceeding declaration thresholds next year", quote := "Annual declaration on anticipated activities. You" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.2», "a/2/ii", some 11⟩, rules := [{ kind := .duty, who := "person", what := "declare intermediate Schedule 2 chemical, but not transient intermediate chemical", quote := "you must declare an intermediate Schedule" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.2», "a/3/i/A", some 14⟩, rules := [{ kind := .duty, who := "person", what := "count Schedule 2A chemical in mixture if concentration is 10% or more", quote := "Schedule 2A chemicals in mixtures. The" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.2», "a/3/i/B", some 15⟩, rules := [{ kind := .duty, who := "person", what := "count Schedule 2B chemical in mixture if concentration is 30% or more", quote := "Schedule 2B chemicals in mixtures. The" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 11, some 14, some 15] }
+
+noncomputable def c_s713_3 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s713.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s713.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Schedule 2 plant site", what := "submit export and import information as part of declaration", cond := ["declared under paragraph (b)", "exported or imported same Schedule 2 chemical above threshold"], refs := [⟨UsLaw.Cfr.T15.«s713.3», "b", some 7⟩], quote := "must submit export and import information" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.3», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "declared plant site", what := "submit report", cond := ["exported or imported different Schedule 2 chemical above threshold"], refs := [⟨UsLaw.Cfr.T15.«s713.3», "b", some 7⟩], quote := "must submit a report if they individually exported" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.3», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "undeclared plant site", what := "submit report", cond := ["exported or imported Schedule 2 chemical above threshold"], refs := [⟨UsLaw.Cfr.T15.«s713.3», "b", some 7⟩], quote := "must submit a report if they individually exported" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.3», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "trading company", what := "submit report", cond := ["exported or imported Schedule 2 chemical above threshold"], refs := [⟨UsLaw.Cfr.T15.«s713.3», "b", some 7⟩], quote := "must submit a report if they individually exported" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.3», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "any other person subject to CWCR", what := "submit report", cond := ["exported or imported Schedule 2 chemical above threshold"], refs := [⟨UsLaw.Cfr.T15.«s713.3», "b", some 7⟩], quote := "must submit a report if they individually exported" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.3», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.3», "b/1/i", some 9⟩, rules := [{ kind := .duty, who := "person", what := "complete forms specified in paragraph (d)", cond := ["exported or imported BZ in excess of 1 kilogram"], amt := "1 kg", refs := [⟨UsLaw.Cfr.T15.«s713.3», "b/2/ii", some 16⟩], quote := "You have a declaration or reporting requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.3», "b/1/ii", some 10⟩, rules := [{ kind := .duty, who := "person", what := "complete forms specified in paragraph (d)", cond := ["exported or imported PFIB or Amiton in excess of 100 kilograms"], amt := "100 kg", refs := [⟨UsLaw.Cfr.T15.«s713.3», "b/2/ii", some 16⟩], quote := "You have a declaration or reporting requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.3», "b/1/iii", some 11⟩, rules := [{ kind := .duty, who := "person", what := "complete forms specified in paragraph (d)", cond := ["exported or imported Schedule 2 Part B chemical in excess of 1 metric ton"], amt := "1 metric ton", refs := [⟨UsLaw.Cfr.T15.«s713.3», "b/2/ii", some 16⟩], quote := "You have a declaration or reporting requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.3», "b/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.3», "b/2/i/A", some 14⟩, rules := [{ kind := .effect, who := "quantity of each Schedule 2A chemical", what := "counted for declaration or reporting", cond := ["concentration in mixture is 10 percent or more"], amt := "10%", quote := "The quantity of each Schedule 2 chemical" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.3», "b/2/i/B", some 15⟩, rules := [{ kind := .effect, who := "quantity of each Schedule 2B chemical", what := "counted for declaration or reporting", cond := ["concentration in mixture is 30 percent or more"], amt := "30%", quote := "The quantity of each Schedule 2 chemical" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.3», "b/2/ii", some 16⟩, rules := [{ kind := .duty, who := "person", what := "count separately quantity of each chemical in mixture", refs := [⟨UsLaw.Cfr.T15.«s713.3», "b/1/i", some 9⟩, ⟨UsLaw.Cfr.T15.«s713.3», "b/1/ii", some 10⟩, ⟨UsLaw.Cfr.T15.«s713.3», "b/1/iii", some 11⟩], quote := "You must count, separately, the quantity" },
+        { kind := .prohibition, who := "person", what := "count total weight of mixture", quote := "Do not count the total weight of a mixture." },
+        { kind := .other, who := "concentration thresholds for Schedule 2A and 2B mixtures", what := "apply only for declaration and reporting purposes under CWCR", refs := [⟨UsLaw.Cfr.T15.«s713.3», "b/2/i/A", some 14⟩, ⟨UsLaw.Cfr.T15.«s713.3», "b/2/i/B", some 15⟩], quote := "apply only for the declaration and reporting purposes" },
+        { kind := .duty, who := "plant site described in paragraph (a)(1)", what := "declare export or import of same Schedule 2 chemical", cond := ["amount exceeded applicable threshold in paragraph (b)"], refs := [⟨UsLaw.Cfr.T15.«s713.3», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s713.3», "b", some 7⟩], quote := "also must declare the export and/or import" },
+        { kind := .duty, who := "person described in paragraph (a)(2)", what := "submit annual report on exports or imports", cond := ["exported or imported Schedule 2 chemical in excess of thresholds"], refs := [⟨UsLaw.Cfr.T15.«s713.3», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T15.«s713.3», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T15.«s713.3», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T15.«s713.3», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T15.«s713.3», "b", some 7⟩], quote := "must submit an annual report on such exports" },
+        { kind := .duty, who := "declared Schedule 2 plant site", what := "complete Form 2-3B in addition to forms required by § 713.2(b)(1)", refs := [⟨UsLaw.Cfr.T15.«s713.3», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s713.2», "b/1", some 19⟩], quote := "you must complete Form 2-3B" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.3», "d/2/i/A", some 25⟩, rules := [{ kind := .permission, who := "declared plant site", what := "fulfill reporting requirements by submitting Form 2-3B with annual declaration", refs := [⟨UsLaw.Cfr.T15.«s713.3», "a/2/i", some 3⟩], quote := "you may fulfill your annual reporting requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.3», "d/2/i/B", some 26⟩, rules := [{ kind := .permission, who := "declared plant site", what := "fulfill reporting requirements by submitting Certification Form, Form 2-1, Form 2-3B separately", refs := [⟨UsLaw.Cfr.T15.«s713.3», "a/2/i", some 3⟩], quote := "Submitting, separately from your annual declaration" },
+        { kind := .duty, who := "undeclared plant site, trading company, or other person", what := "complete Certification Form, Form 2-1, and Form 2-3B", refs := [⟨UsLaw.Cfr.T15.«s713.3», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T15.«s713.3», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T15.«s713.3», "a/2/iv", some 6⟩], quote := "you must complete the Certification Form" },
+        { kind := .duty, who := "exporter or importer", what := "declare or report exports and imports by country of destination or origin", cond := ["exported or imported more than applicable threshold"], quote := "you must declare or report all exports" },
+        { kind := .procedure, who := "person", what := "round BZ to hundredth of kilogram, PFIB/Amiton to 1 kg, others to 10 kg", quote := "you must total all exports and imports" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 25, some 26] }
+
+noncomputable def c_s713_4 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s713.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "person", what := "declare additionally planned production, processing, or consumption", cond := ["plan undeclared plant will exceed applicable declaration threshold"], refs := [⟨UsLaw.Cfr.T15.«s713.2», "a/1/ii", some 8⟩], quote := "You must declare additionally planned production" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "person", what := "declare additionally planned production, processing, or consumption", cond := ["plan declared plant will produce, process, consume additional chemical above threshold"], refs := [⟨UsLaw.Cfr.T15.«s713.2», "a/1/ii", some 8⟩], quote := "You must declare additionally planned production" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "person", what := "declare additionally planned production, processing, or consumption", cond := ["plan additional activity at declared plant above declaration threshold"], refs := [⟨UsLaw.Cfr.T15.«s713.2», "a/1/ii", some 8⟩], quote := "You must declare additionally planned production" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "person", what := "declare additionally planned production, processing, or consumption", cond := ["plan increase from above declaration threshold to above inspection threshold"], refs := [⟨UsLaw.Cfr.T15.«s713.2», "a/1/ii", some 8⟩, ⟨UsLaw.Cfr.T15.«s716.1», "b/2", some 5⟩], quote := "You must declare additionally planned production" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "person", what := "declare additionally planned production, processing, or consumption", cond := ["plan change starting or ending date by more than three months"], refs := [⟨UsLaw.Cfr.T15.«s713.2», "a/1/ii", some 8⟩], quote := "You must declare additionally planned production" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "a/1/vi", some 7⟩, rules := [{ kind := .duty, who := "person", what := "declare additionally planned production, processing, or consumption", cond := ["plan increase chemical by declared plant site by 20 percent or more"], amt := "20%", refs := [⟨UsLaw.Cfr.T15.«s713.2», "a/1/ii", some 8⟩], quote := "You must declare additionally planned production" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "a/2", some 8⟩, rules := [{ kind := .permission, who := "person submitting additionally planned activities declaration", what := "declare changes relating to specified non-quantitative activities", refs := [⟨UsLaw.Cfr.T15.«s713.4», "a/2/i", some 9⟩, ⟨UsLaw.Cfr.T15.«s713.4», "a/2/ii", some 10⟩, ⟨UsLaw.Cfr.T15.«s713.4», "a/2/iii", some 11⟩, ⟨UsLaw.Cfr.T15.«s713.4», "a/2/iv", some 12⟩, ⟨UsLaw.Cfr.T15.«s713.4», "a/2/v", some 13⟩, ⟨UsLaw.Cfr.T15.«s713.4», "a/2/vi", some 14⟩, ⟨UsLaw.Cfr.T15.«s713.4», "a/2/vii", some 15⟩], quote := "you also should declare changes to your declaration" },
+        { kind := .exemption, who := "person", what := "submitting additionally planned declaration", cond := ["only changing specified non-quantitative activities"], refs := [⟨UsLaw.Cfr.T15.«s713.4», "a/2/i", some 9⟩, ⟨UsLaw.Cfr.T15.«s713.4», "a/2/ii", some 10⟩, ⟨UsLaw.Cfr.T15.«s713.4», "a/2/iii", some 11⟩, ⟨UsLaw.Cfr.T15.«s713.4», "a/2/iv", some 12⟩, ⟨UsLaw.Cfr.T15.«s713.4», "a/2/v", some 13⟩, ⟨UsLaw.Cfr.T15.«s713.4», "a/2/vi", some 14⟩, ⟨UsLaw.Cfr.T15.«s713.4», "a/2/vii", some 15⟩], quote := "You do not have to submit an additionally" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "a/2/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "a/2/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "a/2/iii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "a/2/iv", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "a/2/v", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "a/2/vi", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "a/2/vii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.4», "b", some 16⟩, rules := [{ kind := .duty, who := "person required to declare additionally planned activities", what := "complete Certification Form and Forms 2-1, 2-2, 2-3, and 2-3C", when := "at least 15 days prior to beginning additional activity", refs := [⟨UsLaw.Cfr.T15.«s713.4», "a/1", some 1⟩], quote := "you must complete the Certification Form" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s713_5 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s713.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "", none⟩, rules := [{ kind := .other, who := "amended declarations or reports under section", what := "apply to declarations for past 3 years, reports/declarations for prior/current year", exc := ["specified otherwise in final inspection report"], quote := "This section applies only to annual declarations" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "a", some 0⟩, rules := [{ kind := .duty, who := "declared plant site", what := "submit amended declaration or report to BIS", cond := ["change in information listed in paragraphs (a)(1) through (a)(9)"], when := "within 15 days of change", refs := [⟨UsLaw.Cfr.T15.«s713.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s713.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s713.5», "a/3", some 3⟩, ⟨UsLaw.Cfr.T15.«s713.5», "a/4", some 4⟩, ⟨UsLaw.Cfr.T15.«s713.5», "a/5", some 5⟩, ⟨UsLaw.Cfr.T15.«s713.5», "a/6", some 6⟩, ⟨UsLaw.Cfr.T15.«s713.5», "a/7", some 7⟩, ⟨UsLaw.Cfr.T15.«s713.5», "a/8", some 8⟩, ⟨UsLaw.Cfr.T15.«s713.5», "a/9", some 9⟩], quote := "You must submit an amended declaration or report" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "b", some 10⟩, rules := [{ kind := .duty, who := "undeclared plant site, trading company, or U.S. person", what := "submit amended report or amended combined declaration and report to BIS", cond := ["change in export or import information in paragraphs (b)(1)-(4)"], when := "within 15 days of change", refs := [⟨UsLaw.Cfr.T15.«s713.5», "b/1", some 11⟩, ⟨UsLaw.Cfr.T15.«s713.5», "b/2", some 12⟩, ⟨UsLaw.Cfr.T15.«s713.5», "b/3", some 13⟩, ⟨UsLaw.Cfr.T15.«s713.5», "b/4", some 14⟩], quote := "You must submit an amended report or amended" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "b/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "b/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "b/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "b/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c", some 15⟩, rules := [{ kind := .duty, who := "person", what := "submit amended declaration or report to BIS", cond := ["change in company or plant site info in paragraphs (c)(1)(i)-(x)"], when := "within 30 days of change", refs := [⟨UsLaw.Cfr.T15.«s713.5», "c/1/i", some 17⟩, ⟨UsLaw.Cfr.T15.«s713.5», "c/1/ii", some 18⟩, ⟨UsLaw.Cfr.T15.«s713.5», "c/1/iii", some 19⟩, ⟨UsLaw.Cfr.T15.«s713.5», "c/1/iv", some 20⟩, ⟨UsLaw.Cfr.T15.«s713.5», "c/1/v", some 21⟩, ⟨UsLaw.Cfr.T15.«s713.5», "c/1/vi", some 22⟩, ⟨UsLaw.Cfr.T15.«s713.5», "c/1/vii", some 23⟩, ⟨UsLaw.Cfr.T15.«s713.5», "c/1/viii", some 24⟩, ⟨UsLaw.Cfr.T15.«s713.5», "c/1/ix", some 25⟩, ⟨UsLaw.Cfr.T15.«s713.5», "c/1/x", some 26⟩], quote := "You must submit an amended declaration or report" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/1/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/1/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/1/iii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/1/iv", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/1/v", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/1/vi", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/1/vii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/1/viii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/1/ix", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/1/x", some 26⟩, rules := [{ kind := .duty, who := "seller or purchaser of declared plant site, plant, or trading company", what := "submit amended declaration or report to BIS", when := "before effective date or within 30 days after", quote := "you must submit an amended declaration or report" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/i", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/i/A", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/i/B", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/i/C", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/i/D", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/i/E", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/i/F", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/i/F/1", some 35⟩, rules := [{ kind := .duty, who := "new owner responsible for current year declaration or report", what := "possess records for period previous owner owned plant site", quote := "it must have in its possession the records" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/i/F/2", some 36⟩, rules := [{ kind := .duty, who := "previous owner and new owner", what := "submit declarations to BIS with below threshold quantities indicated", cond := ["submitting separate declarations and previous owner below thresholds at transfer"], refs := [⟨UsLaw.Cfr.T15.«s713.2», "a/1/i/A/1", some 4⟩, ⟨UsLaw.Cfr.T15.«s713.3», "b/1/i", some 9⟩], quote := "must still submit declarations to BIS with the" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/i/F/3", some 37⟩, rules := [{ kind := .duty, who := "BIS", what := "return declarations without action", cond := ["combined part-year declarations not above declaration thresholds"], refs := [⟨UsLaw.Cfr.T15.«s713.2», "a/1/i/A/1", some 4⟩, ⟨UsLaw.Cfr.T15.«s713.6», "", none⟩], quote := "BIS will return the declarations without action" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/i/F/4", some 38⟩, rules := [{ kind := .duty, who := "BIS", what := "return reports without action", cond := ["combined part-year reports not above thresholds"], refs := [⟨UsLaw.Cfr.T15.«s713.3», "b/1/i", some 9⟩, ⟨UsLaw.Cfr.T15.«s713.6», "", none⟩], quote := "BIS will return the reports without action" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii/A", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii/B", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii/C", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii/D", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii/E", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii/F", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii/G", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii/H", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii/I", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii/J", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii/K", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii/L", some 51⟩, rules := [{ kind := .duty, who := "BIS", what := "notify person in writing of information required", cond := ["amended declaration required following inspection based on final report"], refs := [⟨UsLaw.Cfr.T15.«s716.10», "", none⟩, ⟨UsLaw.Cfr.T15.«s717.5», "", none⟩], quote := "BIS will notify you in writing of the" },
+        { kind := .duty, who := "person", what := "submit amended declaration to BIS", when := "within 45 days after receiving post-inspection letter", refs := [⟨UsLaw.Cfr.T15.«s716.10», "", none⟩, ⟨UsLaw.Cfr.T15.«s717.5», "", none⟩], quote := "You must submit an amended declaration to BIS" },
+        { kind := .exemption, who := "person discovering non-substantive typographical errors", what := "submitting amended declaration or report to BIS", quote := "you are not required to submit an amended" },
+        { kind := .permission, who := "person discovering non-substantive typographical errors", what := "correct errors in subsequent declaration or report", quote := "you may correct these errors in a subsequent" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "f/1", some 55⟩, rules := [{ kind := .procedure, who := "person submitting amended declaration or report", what := "submit letter containing all corrected information", refs := [⟨UsLaw.Cfr.T15.«s713.5», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s713.5», "b", some 10⟩, ⟨UsLaw.Cfr.T15.«s713.5», "c", some 15⟩, ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii/L", some 51⟩], quote := "A letter containing all of the corrected" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "f/2", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "f/2/i", some 57⟩, rules := [{ kind := .procedure, who := "person submitting amended declaration or report", what := "submit new Certification Form", refs := [⟨UsLaw.Cfr.T15.«s713.5», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s713.5», "b", some 10⟩, ⟨UsLaw.Cfr.T15.«s713.5», "c", some 15⟩, ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii/L", some 51⟩], quote := "A new Certification Form" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.5», "f/2/ii", some 58⟩, rules := [{ kind := .procedure, who := "person submitting amended declaration or report", what := "submit specific declaration or report forms containing corrected information", refs := [⟨UsLaw.Cfr.T15.«s713.5», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s713.5», "b", some 10⟩, ⟨UsLaw.Cfr.T15.«s713.5», "c", some 15⟩, ⟨UsLaw.Cfr.T15.«s713.5», "c/2/ii/L", some 51⟩], quote := "The specific forms required for the declaration" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 55, some 56, some 57, some 58] }
+
+noncomputable def c_s713_6 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s713.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s713.6», "", none⟩, rules := [{ kind := .duty, who := "BIS", what := "return original declaration or report without action accompanied by letter", cond := ["BIS determines information contained therein not required by CWCR"], quote := "BIS will return the original declaration or report" },
+        { kind := .prohibition, who := "BIS", what := "maintain copy of declaration or report returned without action", quote := "BIS will not maintain a copy of any" },
+        { kind := .duty, who := "BIS", what := "maintain copy of RWA letter", quote := "BIS will maintain a copy of the RWA" }] }],
+    worded := [none] }
+
+noncomputable def c_s713_7 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s713.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s713.7», "", none⟩, rules := [{ kind := .procedure, who := "declarations, reports, and amendments required under part 713", what := "postmarked by appropriate date identified in supplement no. 2", refs := [⟨UsLaw.Cfr.T15.«s713.7», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s713.7», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s713.7», "c", some 2⟩, ⟨UsLaw.Cfr.T15.«s713.7», "d", some 3⟩, ⟨UsLaw.Cfr.T15.«s713.7», "e", some 4⟩, ⟨UsLaw.Cfr.T15.«s713.7», "f", some 5⟩], quote := "must be postmarked by the appropriate date" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.7», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.7», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.7», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.7», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s713.7», "f", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s714_1 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s714.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s714.1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.1», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "person", what := "complete specified forms for past Schedule 3 chemical production", cond := ["produced over 30 metric tons during previous year"], refs := [⟨UsLaw.Cfr.T15.«s714.1», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s714.1», "a/2/ii", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.1», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "person", what := "complete specified forms for anticipated Schedule 3 chemical production", cond := ["anticipate producing over 30 metric tons next year"], refs := [⟨UsLaw.Cfr.T15.«s714.1», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s714.1», "a/2/ii", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.1», "a/2/ii", some 6⟩, rules := [{ kind := .duty, who := "person", what := "declare intermediate Schedule 3 chemical", exc := ["chemical is a transient intermediate Schedule 3 chemical"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.1», "e/1", some 18⟩, rules := [{ kind := .effect, who := "declared Schedule 3 plant site", what := "subject to routine OPCW inspection", cond := ["declared plants produced over 200 metric tons aggregate"], refs := [⟨UsLaw.Cfr.T15.«s714.1», "a/2/ii", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.1», "e/2", some 19⟩, rules := [{ kind := .effect, who := "declared Schedule 3 plant site", what := "subject to routine OPCW inspection", cond := ["anticipate declared plants producing over 200 metric tons aggregate"], refs := [⟨UsLaw.Cfr.T15.«s714.1», "a/2/ii", some 6⟩], quote := "" }] }],
+    worded := [some 0, some 2, some 3, some 6, some 18, some 19] }
+
+noncomputable def c_s714_2 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s714.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s714.2», "a", some 0⟩, rules := [{ kind := .duty, who := "person subject to CWCR", what := "report export or import exceeding 30 metric tons of Schedule 3 chemical", refs := [⟨UsLaw.Cfr.T15.«s714.2», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "declared plant site, undeclared site, trading company, or person", what := "submit annual report on Schedule 3 chemical exports and imports", cond := ["exported or imported in excess of 30 metric tons"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "person subject to CWCR", what := "count chemical in mixture only if concentration is 80% or more", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.2», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.2», "b/1/i/A", some 6⟩, rules := [{ kind := .permission, who := "declared Schedule 3 plant site", what := "report export or import by completing question 3-3.3 on Form 3-3", refs := [⟨UsLaw.Cfr.T15.«s714.2», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.2», "b/1/i/B", some 7⟩, rules := [{ kind := .permission, who := "declared Schedule 3 plant site", what := "submit separately Certification Form, Form 3-1, and Form 3-3", refs := [⟨UsLaw.Cfr.T15.«s714.2», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.2», "b/1/ii", some 8⟩, rules := [{ kind := .duty, who := "undeclared plant site, trading company, or other person", what := "submit Certification Form, Form 3-1, and Form 3-3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.2», "b/1/ii/A", some 9⟩, rules := [{ kind := .permission, who := "declared Schedule 3 plant site", what := "submit with declaration Form 3-3 completing question 3-3.3", refs := [⟨UsLaw.Cfr.T15.«s714.2», "b/1/ii", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.2», "b/1/ii/B", some 10⟩, rules := [{ kind := .permission, who := "declared Schedule 3 plant site", what := "submit separately Certification Form, Form 3-1, and Form 3.3", refs := [⟨UsLaw.Cfr.T15.«s714.2», "b/1/ii", some 8⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s714_3 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s714.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s714.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "person", what := "declare additionally planned production of Schedule 3 chemicals", when := "after annual anticipated activities declaration delivered to BIS", refs := [⟨UsLaw.Cfr.T15.«s714.3», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T15.«s714.3», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T15.«s714.3», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T15.«s714.3», "a/1/iv", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.3», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "person", what := "condition triggering advance declaration requirement applies", refs := [⟨UsLaw.Cfr.T15.«s714.1», "a/1/ii", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.3», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "person", what := "condition triggering advance declaration requirement applies", refs := [⟨UsLaw.Cfr.T15.«s714.1», "a/1/ii", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.3», "a/1/iii", some 4⟩, rules := [{ kind := .effect, who := "person", what := "condition triggering advance declaration requirement applies", refs := [⟨UsLaw.Cfr.T15.«s716.1», "b/3", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.3», "a/1/iv", some 5⟩, rules := [{ kind := .effect, who := "person", what := "condition triggering advance declaration requirement applies", refs := [⟨UsLaw.Cfr.T15.«s714.1», "a/1/ii", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.3», "a/2", some 6⟩, rules := [{ kind := .exemption, who := "person", what := "need not submit declaration on additionally planned activities", cond := ["only changing purposes of production or product group codes"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.3», "b", some 7⟩, rules := [{ kind := .duty, who := "person required to declare additionally planned activities", what := "complete Certification Form and Forms 3-1, 3-2, 3-3", when := "at least 15 days in advance", refs := [⟨UsLaw.Cfr.T15.«s714.3», "a/1", some 1⟩], quote := "" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s714_4 : Coverage :=
+  { sec := UsLaw.Cfr.T15.«s714.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "", none⟩, rules := [{ kind := .other, who := "amended declarations or reports under section", what := "applies to past annual declarations/reports and current anticipated declarations", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "a", some 0⟩, rules := [{ kind := .duty, who := "declared plant site", what := "submit amended declaration or report to BIS", when := "within 15 days of determining change", refs := [⟨UsLaw.Cfr.T15.«s714.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s714.4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T15.«s714.4», "a/3", some 3⟩, ⟨UsLaw.Cfr.T15.«s714.4», "a/4", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "b", some 5⟩, rules := [{ kind := .duty, who := "undeclared plant site, trading company, or U.S. person", what := "submit amended report or amended combined declaration and report", when := "within 15 days of change", refs := [⟨UsLaw.Cfr.T15.«s714.4», "b/1", some 6⟩, ⟨UsLaw.Cfr.T15.«s714.4», "b/2", some 7⟩, ⟨UsLaw.Cfr.T15.«s714.4», "b/3", some 8⟩, ⟨UsLaw.Cfr.T15.«s714.4», "b/4", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "b/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "c", some 10⟩, rules := [{ kind := .duty, who := "person", what := "submit amended declaration or report to BIS", when := "within 30 days of change", refs := [⟨UsLaw.Cfr.T15.«s714.4», "c/1/i", some 12⟩, ⟨UsLaw.Cfr.T15.«s714.4», "c/1/ii", some 13⟩, ⟨UsLaw.Cfr.T15.«s714.4», "c/1/iii", some 14⟩, ⟨UsLaw.Cfr.T15.«s714.4», "c/1/iv", some 15⟩, ⟨UsLaw.Cfr.T15.«s714.4», "c/1/v", some 16⟩, ⟨UsLaw.Cfr.T15.«s714.4», "c/1/vi", some 17⟩, ⟨UsLaw.Cfr.T15.«s714.4», "c/1/vii", some 18⟩, ⟨UsLaw.Cfr.T15.«s714.4», "c/1/viii", some 19⟩, ⟨UsLaw.Cfr.T15.«s714.4», "c/1/xi", some 20⟩, ⟨UsLaw.Cfr.T15.«s714.4», "x", some 21⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "c/1/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "c/1/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "c/1/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "c/1/iv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "c/1/v", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "c/1/vi", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "c/1/vii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "c/1/viii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "c/1/xi", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x", some 21⟩, rules := [{ kind := .duty, who := "person selling or purchasing declared company, plant site, or plant", what := "submit amended declaration or report to BIS", when := "before effective date or within 30 days after", refs := [⟨UsLaw.Cfr.T15.«s714.4», "x/i", some 22⟩, ⟨UsLaw.Cfr.T15.«s714.4», "x/ii", some 33⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/i", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/i/A", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/i/B", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/i/C", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/i/D", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/i/E", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/i/F", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/i/F/1", some 29⟩, rules := [{ kind := .duty, who := "new owner", what := "possess previous owner's records for period owned", cond := ["responsible for submitting entire current year declaration or report"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/i/F/2", some 30⟩, rules := [{ kind := .duty, who := "previous owner and new owner", what := "submit declarations indicating below-threshold quantities", cond := ["submitting separate declarations and activities are below thresholds"], refs := [⟨UsLaw.Cfr.T15.«s714.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s714.2», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/i/F/3", some 31⟩, rules := [{ kind := .duty, who := "BIS", what := "return part-year declarations without action", cond := ["combined declarations not above declaration threshold"], refs := [⟨UsLaw.Cfr.T15.«s714.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s714.5», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/i/F/4", some 32⟩, rules := [{ kind := .duty, who := "BIS", what := "return part-year reports without action", cond := ["combined reports not above reporting threshold"], refs := [⟨UsLaw.Cfr.T15.«s714.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s714.5», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/ii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/ii/A", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/ii/B", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/ii/C", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/ii/D", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/ii/E", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/ii/F", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/ii/G", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/ii/H", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/ii/I", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/ii/J", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/ii/K", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/d", some 45⟩, rules := [{ kind := .duty, who := "recipient of post-inspection letter", what := "submit amended declaration to BIS", when := "no later than 45 days after receiving letter", refs := [⟨UsLaw.Cfr.T15.«s716.10», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/d/1", some 46⟩, rules := [{ kind := .permission, who := "person required to submit amended declaration or report", what := "submit letter containing all corrected information", refs := [⟨UsLaw.Cfr.T15.«s714.4», "x/d", some 45⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "x/d/2", some 47⟩, rules := [{ kind := .permission, who := "person required to submit amended declaration or report", what := "submit new Certification Form and required specific forms", refs := [⟨UsLaw.Cfr.T15.«s714.4», "x/d", some 45⟩, ⟨UsLaw.Cfr.T15.«s714.4», "ii", some 48⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T15.«s714.4», "ii", some 48⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
+
+noncomputable def all : List Coverage := [c_s4a_4, c_s4a_5, c_s4a_6, c_s4a_7, c_s4a_8, c_s50_1, c_s50_10, c_s50_5, c_s50_50, c_s50_60, c_s6_1, c_s6_2, c_s6_3, c_s6_4, c_s6_5, c_s700_1, c_s700_10, c_s700_11, c_s700_12, c_s700_13, c_s700_14, c_s700_15, c_s700_16, c_s700_17, c_s700_18, c_s700_2, c_s700_20, c_s700_21, c_s700_3, c_s700_30, c_s700_31, c_s700_32, c_s700_33, c_s700_34, c_s700_35, c_s700_36, c_s700_50, c_s700_51, c_s700_52, c_s700_53, c_s700_54, c_s700_55, c_s700_56, c_s700_57, c_s700_58, c_s700_60, c_s700_61, c_s700_62, c_s700_63, c_s700_70, c_s700_71, c_s700_72, c_s700_73, c_s700_74, c_s700_75, c_s700_8, c_s700_80, c_s700_81, c_s700_90, c_s700_91, c_s700_92, c_s700_93, c_s701_1, c_s701_2, c_s701_3, c_s701_4, c_s701_5, c_s701_6, c_s702_1, c_s702_2, c_s702_3, c_s702_4, c_s702_5, c_s702_6, c_s705_1, c_s705_10, c_s705_11, c_s705_12, c_s705_2, c_s705_3, c_s705_4, c_s705_5, c_s705_6, c_s705_7, c_s705_8, c_s705_9, c_s710_1, c_s710_2, c_s710_3, c_s710_4, c_s710_5, c_s710_6, c_s711_1, c_s711_2, c_s711_3, c_s711_4, c_s711_5, c_s711_6, c_s711_7, c_s711_8, c_s712_1, c_s712_2, c_s712_3, c_s712_4, c_s712_5, c_s712_6, c_s712_7, c_s712_8, c_s712_9, c_s713_1, c_s713_2, c_s713_3, c_s713_4, c_s713_5, c_s713_6, c_s713_7, c_s714_1, c_s714_2, c_s714_3, c_s714_4]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s719_6, c_s719_7, c_s719_8, c_s719_9, c_s720_1, c_s720_2, c_s720_3, c_s720_4, c_s721_1, c_s721_2, c_s721_3, c_s730_1, c_s730_10, c_s730_2, c_s730_3, c_s730_4, c_s730_5, c_s730_6, c_s730_7, c_s730_8, c_s730_9, c_s732_1, c_s732_2, c_s732_3, c_s732_4, c_s732_5, c_s732_6, c_s734_1, c_s734_10, c_s734_11, c_s734_12, c_s734_13, c_s734_14, c_s734_15, c_s734_16, c_s734_17, c_s734_18, c_s734_19, c_s734_2, c_s734_20, c_s734_3, c_s734_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s734_5, c_s734_6, c_s734_7, c_s734_8, c_s734_9, c_s736_1, c_s736_2, c_s738_1, c_s738_2, c_s738_3, c_s738_4, c_s740_1, c_s740_10, c_s740_11, c_s740_12, c_s740_13, c_s740_14].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s740_15, c_s740_16, c_s740_17, c_s740_18, c_s740_19, c_s740_2, c_s740_20, c_s740_21, c_s740_22].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s740_23, c_s740_24, c_s740_25, c_s740_26, c_s740_28, c_s740_3, c_s740_4, c_s740_5, c_s740_6, c_s740_7, c_s740_8, c_s740_9, c_s742_1, c_s742_11, c_s742_13, c_s742_14, c_s742_15, c_s742_17, c_s742_18, c_s742_19, c_s742_2, c_s742_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s742_4, c_s742_5, c_s742_6, c_s742_7, c_s742_8, c_s742_9, c_s743_1, c_s743_10, c_s743_2, c_s743_3, c_s743_4, c_s743_5, c_s743_7, c_s743_8, c_s743_9, c_s744_1, c_s744_11, c_s744_15, c_s744_16, c_s744_17, c_s744_19, c_s744_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s744_21, c_s744_22, c_s744_23, c_s744_24, c_s744_3, c_s744_4, c_s744_5, c_s744_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s4a_4, c_s4a_5, c_s4a_6, c_s4a_7, c_s4a_8, c_s50_1, c_s50_10, c_s50_5, c_s50_50, c_s50_60, c_s6_1, c_s6_2, c_s6_3, c_s6_4, c_s6_5, c_s700_1, c_s700_10, c_s700_11, c_s700_12, c_s700_13, c_s700_14, c_s700_15, c_s700_16, c_s700_17, c_s700_18, c_s700_2, c_s700_20, c_s700_21, c_s700_3, c_s700_30, c_s700_31, c_s700_32, c_s700_33, c_s700_34, c_s700_35].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s700_36, c_s700_50, c_s700_51, c_s700_52, c_s700_53, c_s700_54, c_s700_55, c_s700_56, c_s700_57, c_s700_58, c_s700_60, c_s700_61, c_s700_62, c_s700_63, c_s700_70, c_s700_71, c_s700_72, c_s700_73, c_s700_74, c_s700_75, c_s700_8, c_s700_80, c_s700_81, c_s700_90, c_s700_91, c_s700_92, c_s700_93, c_s701_1, c_s701_2, c_s701_3, c_s701_4, c_s701_5, c_s701_6, c_s702_1, c_s702_2, c_s702_3, c_s702_4, c_s702_5, c_s702_6, c_s705_1, c_s705_10, c_s705_11, c_s705_12, c_s705_2, c_s705_3, c_s705_4, c_s705_5, c_s705_6, c_s705_7, c_s705_8, c_s705_9, c_s710_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s710_2, c_s710_3, c_s710_4, c_s710_5, c_s710_6, c_s711_1, c_s711_2, c_s711_3, c_s711_4, c_s711_5, c_s711_6, c_s711_7, c_s711_8, c_s712_1, c_s712_2, c_s712_3, c_s712_4, c_s712_5, c_s712_6, c_s712_7, c_s712_8, c_s712_9, c_s713_1, c_s713_2, c_s713_3, c_s713_4, c_s713_5, c_s713_6, c_s713_7, c_s714_1, c_s714_2, c_s714_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s714_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T15.N8

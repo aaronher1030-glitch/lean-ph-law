@@ -1,17 +1,13 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T45.S0
-import UsLaw.Cfr.T45.S1
 import UsLaw.Cfr.T45.S10
 import UsLaw.Cfr.T45.S11
+import UsLaw.Cfr.T45.S12
+import UsLaw.Cfr.T45.S13
+import UsLaw.Cfr.T45.S14
+import UsLaw.Cfr.T45.S15
 import UsLaw.Cfr.T45.S16
 import UsLaw.Cfr.T45.S17
 import UsLaw.Cfr.T45.S18
-import UsLaw.Cfr.T45.S19
-import UsLaw.Cfr.T45.S2
-import UsLaw.Cfr.T45.S3
-import UsLaw.Cfr.T45.S6
-import UsLaw.Cfr.T45.S7
-import UsLaw.Cfr.T45.S8
 import UsLaw.Cfr.T45.S9
 
 namespace UsLaw.Faults.Cfr.Typo.F90
@@ -84,7 +80,7 @@ noncomputable def f_19d21704a2d7 : Fault := { id := "19d21704a2d7", kind := .typ
 /-- /us/cfr/t45/s32.2: 'I-Iealth and 1—luman Services' is a clear typographical error for 'Health and Human Services'. -/
 noncomputable def f_719256c644a2 : Fault := { id := "719256c644a2", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s32.2», "", none⟩, words := "Department of I-Iealth and 1—luman Services", evidence := .reading "Department of I-Iealth and 1—luman Services" "'I-Iealth and 1—luman Services' is a clear typographical error for 'Health and Human Services'.", note := "'I-Iealth and 1—luman Services' is a clear typographical error for 'Health and Human Services'." }
 /-- /us/cfr/t45/s33.6/d/1: Typo in 'Boards's'; should be singular possessive 'Board's' referring to the Departmental Appeals Board. -/
-noncomputable def f_ca7ca7d7ad91 : Fault := { id := "ca7ca7d7ad91", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s33.6», "d/1", some 17⟩, words := "to not jeopardize the Boards's ability", evidence := .reading "to not jeopardize the Boards's ability" "Typo in 'Boards's'; should be singular possessive 'Board's' referring to the Departmental Appeals Board.", note := "Typo in 'Boards's'; should be singular possessive 'Board's' referring to the Departmental Appeals Board." }
+noncomputable def f_ca7ca7d7ad91 : Fault := { id := "ca7ca7d7ad91", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s33.6», "d/1", some 21⟩, words := "to not jeopardize the Boards's ability", evidence := .reading "to not jeopardize the Boards's ability" "Typo in 'Boards's'; should be singular possessive 'Board's' referring to the Departmental Appeals Board.", note := "Typo in 'Boards's'; should be singular possessive 'Board's' referring to the Departmental Appeals Board." }
 /-- /us/cfr/t45/s34.9/a/1: Words are missing between 'delivery or' and 'should have been made', breaking the grammar of the filing deadline. -/
 noncomputable def f_824107d54186 : Fault := { id := "824107d54186", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s34.9», "a/1", some 1⟩, words := "delivery or should have been made", evidence := .reading "delivery or should have been made" "Words are missing between 'delivery or' and 'should have been made', breaking the grammar of the filing deadline.", note := "Words are missing between 'delivery or' and 'should have been made', breaking the grammar of the filing deadline." }
 /-- /us/cfr/t45/s34.9/a/2: Missing sentence punctuation between 'responsible carrier' and 'if more than one contract was issued'. -/
@@ -121,8 +117,8 @@ noncomputable def f_abcb1795cb99 : Fault := { id := "abcb1795cb99", kind := .typ
 noncomputable def f_4abff48b7cdb : Fault := { id := "4abff48b7cdb", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s50.5», "b", some 1⟩, words := "no more than12 months", evidence := .reading "no more than12 months" "Missing space between 'than' and '12' in 'no more than12 months'.", note := "Missing space between 'than' and '12' in 'no more than12 months'." }
 /-- /us/cfr/t45/s5b.11/b/1/iv: Omits 'a' from '5 U.S.C. 552a(e)(3)', erroneously citing FOIA (5 U.S.C. 552) instead of the Privacy Act. -/
 noncomputable def f_57dfa01dcfdc : Fault := { id := "57dfa01dcfdc", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s5b.11», "b/1/iv", some 6⟩, words := "5 U.S.C. 552(e)(3)", evidence := .reading "5 U.S.C. 552(e)(3)" "Omits 'a' from '5 U.S.C. 552a(e)(3)', erroneously citing FOIA (5 U.S.C. 552) instead of the Privacy Act.", note := "Omits 'a' from '5 U.S.C. 552a(e)(3)', erroneously citing FOIA (5 U.S.C. 552) instead of the Privacy Act." }
-/-- /us/cfr/t45/s5b.6/ii: Template states records 'have not been sent' despite the rule requiring they be sent in all cases. -/
-noncomputable def f_7bf092cf5ea6 : Fault := { id := "7bf092cf5ea6", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s5b.6», "ii", some 2⟩, words := "they have not been sent to", evidence := .reading "they have not been sent to" "Template states records 'have not been sent' despite the rule requiring they be sent in all cases.", note := "Template states records 'have not been sent' despite the rule requiring they be sent in all cases." }
+/-- /us/cfr/t45/s5b.6/b/1/ii: Template states records 'have not been sent' despite the rule requiring they be sent in all cases. -/
+noncomputable def f_7bf092cf5ea6 : Fault := { id := "7bf092cf5ea6", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s5b.6», "b/1/ii", some 4⟩, words := "they have not been sent to", evidence := .reading "they have not been sent to" "Template states records 'have not been sent' despite the rule requiring they be sent in all cases.", note := "Template states records 'have not been sent' despite the rule requiring they be sent in all cases." }
 /-- /us/cfr/t45/s60.5/h: 'actions of decisions' is a clear typographical error for 'actions or decisions'. -/
 noncomputable def f_56dc86d0560f : Fault := { id := "56dc86d0560f", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s60.5», "h", some 7⟩, words := "Other adjudicated actions of decisions", evidence := .reading "Other adjudicated actions of decisions" "'actions of decisions' is a clear typographical error for 'actions or decisions'.", note := "'actions of decisions' is a clear typographical error for 'actions or decisions'." }
 /-- /us/cfr/t45/s60.7/a: The clause 'in the state in which the act or omission upon which the medical malpractice claim was based' is missing its verb ('occurred'). -/
@@ -157,10 +153,10 @@ noncomputable def f_1e6e054b9765 : Fault := { id := "1e6e054b9765", kind := .typ
 noncomputable def f_1df7fa606336 : Fault := { id := "1df7fa606336", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s690.111», "a/8", some 12⟩, words := "§ 690.104(d)(7))", evidence := .reading "§ 690.104(d)(7))" "The cross-reference '§ 690.104(d)(7))' has an unmatched extra closing parenthesis.", note := "The cross-reference '§ 690.104(d)(7))' has an unmatched extra closing parenthesis." }
 /-- /us/cfr/t45/s705.13/a/1: 'identify' is a clear typographical error for 'identity'. -/
 noncomputable def f_d27f70c50bfd : Fault := { id := "d27f70c50bfd", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s705.13», "a/1", some 1⟩, words := "reveal the identify of a source", evidence := .reading "reveal the identify of a source" "'identify' is a clear typographical error for 'identity'.", note := "'identify' is a clear typographical error for 'identity'." }
-/-- /us/cfr/t45/s707.8/ii/iv: Typo: 'official response for implementation' should be 'official responsible for implementation'. -/
-noncomputable def f_e390dce1dddb : Fault := { id := "e390dce1dddb", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s707.8», "ii/iv", some 8⟩, words := "Indicate the official response for implementation", evidence := .reading "Indicate the official response for implementation" "Typo: 'official response for implementation' should be 'official responsible for implementation'.", note := "Typo: 'official response for implementation' should be 'official responsible for implementation'." }
-/-- /us/cfr/t45/s707.9/ii: Copy-paste error in paragraph (d)(2) refers to requesting 'interpreter services' instead of 'reader or taping services'. -/
-noncomputable def f_170614d2d77a : Fault := { id := "170614d2d77a", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s707.9», "ii", some 3⟩, words := "call to request interpreter services. (e) Nothing in this section", evidence := .reading "call to request interpreter services. (e) Nothing in this section" "Copy-paste error in paragraph (d)(2) refers to requesting 'interpreter services' instead of 'reader or taping services'.", note := "Copy-paste error in paragraph (d)(2) refers to requesting 'interpreter services' instead of 'reader or taping services'." }
+/-- /us/cfr/t45/s707.8/b/5/iv: Typo: 'official response for implementation' should be 'official responsible for implementation'. -/
+noncomputable def f_e390dce1dddb : Fault := { id := "e390dce1dddb", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s707.8», "b/5/iv", some 15⟩, words := "Indicate the official response for implementation", evidence := .reading "Indicate the official response for implementation" "Typo: 'official response for implementation' should be 'official responsible for implementation'.", note := "Typo: 'official response for implementation' should be 'official responsible for implementation'." }
+/-- /us/cfr/t45/s707.9/c: Copy-paste error in paragraph (d)(2) refers to requesting 'interpreter services' instead of 'reader or taping services'. -/
+noncomputable def f_170614d2d77a : Fault := { id := "170614d2d77a", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s707.9», "c", some 2⟩, words := "call to request interpreter services. (e) Nothing in this section", evidence := .reading "call to request interpreter services. (e) Nothing in this section" "Copy-paste error in paragraph (d)(2) refers to requesting 'interpreter services' instead of 'reader or taping services'.", note := "Copy-paste error in paragraph (d)(2) refers to requesting 'interpreter services' instead of 'reader or taping services'." }
 /-- /us/cfr/t45/s708.9/a/5: Words are missing after 'written notification to the agency', leaving an ungrammatical clause that obscures the required notice. -/
 noncomputable def f_0d11c9871bea : Fault := { id := "0d11c9871bea", kind := .typo, site := ⟨UsLaw.Cfr.T45.«s708.9», "a/5", some 5⟩, words := "written notification to the agency has been rendered in favor of the Commission.", evidence := .reading "written notification to the agency has been rendered in favor of the Commission." "Words are missing after 'written notification to the agency', leaving an ungrammatical clause that obscures the required notice.", note := "Words are missing after 'written notification to the agency', leaving an ungrammatical clause that obscures the required notice." }
 /-- /us/cfr/t45/s79.13/a: 'parities' is a typographical error for 'parties'. -/

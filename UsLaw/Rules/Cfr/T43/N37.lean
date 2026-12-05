@@ -1,1179 +1,1589 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T14.S13
-import UsLaw.Cfr.T43.S0
+import UsLaw.Cfr.T25.S8
 import UsLaw.Cfr.T43.S6
 import UsLaw.Cfr.T43.S7
-import UsLaw.Usc.T16.S9
-import UsLaw.Usc.T38.S0
-import UsLaw.Usc.T43.S0
-import UsLaw.Usc.T43.S2
-import UsLaw.Usc.T43.S3
-import UsLaw.Usc.T43.S4
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T30.S0
+import UsLaw.Usc.T30.S1
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T43.N37
 open UsLaw
 
-noncomputable def c_s2568_78 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2568.78»,
+noncomputable def c_s3175_134 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.134»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.78», "", none⟩, rules := [{ kind := .effect, who := "application filing", what := "segregate lands described sufficiently", refs := [⟨UsLaw.Cfr.T43.«s2091.0-5», "b", some 1⟩], quote := "filing of an application with a sufficient" },
-        { kind := .definition, who := "Segregation", what := "same meaning as in 43 CFR 2091.0-5(b)", refs := [⟨UsLaw.Cfr.T43.«s2091.0-5», "b", some 1⟩], quote := "“Segregation” has the same meaning as in" }] }],
-    worded := [none] }
-
-noncomputable def c_s2568_79 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2568.79»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.79», "", none⟩, rules := [{ kind := .permission, who := "applicant", what := "apply for one or two parcels totaling at most 160 acres", amt := "<= 160 acres", quote := "You may apply for one or two" },
-        { kind := .duty, who := "applicant", what := "ensure each applied parcel is reasonably compact", quote := "Each parcel must be reasonably compact." }] }],
-    worded := [none] }
-
-noncomputable def c_s2568_80 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2568.80»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.80», "", none⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "ensure applied land surveyed before conveyance", quote := "land in your application must be surveyed" },
-        { kind := .duty, who := "Bureau of Land Management", what := "survey allotment at no charge", exc := ["applicant obtains private survey"], quote := "BLM will survey your allotment at no" },
-        { kind := .duty, who := "Bureau of Land Management", what := "approve private survey before conveyance", cond := ["survey done by private surveyor"], quote := "BLM must approve the survey if it" }] }],
-    worded := [none] }
-
-noncomputable def c_s2568_81 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2568.81»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.81», "", none⟩, rules := [{ kind := .effect, who := "application", what := "considered filed on time once corrected", cond := ["filed during 18-month period and correctable errors corrected"], quote := "will consider the application as having been" },
-        { kind := .duty, who := "Bureau of Land Management", what := "send notice of correctable errors and give at least 60 days", amt := ">= 60 days", quote := "BLM will send you a notice advising" },
-        { kind := .duty, who := "applicant", what := "make corrections within specified time", quote := "You must make corrections within the specified" },
-        { kind := .effect, who := "Bureau of Land Management", what := "reject application", cond := ["applicant fails to make corrections within specified time"], quote := "or BLM will reject your application." }] }],
-    worded := [none] }
-
-noncomputable def c_s2568_82 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2568.82»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.82», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "reject application without opportunity for hearing on use", quote := "BLM will not reject your application without" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.82», "b", some 1⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "send notice and give at least 60 days for evidence", cond := ["cannot determine applicant met use and occupancy"], amt := ">= 60 days", quote := "will send you a notice saying that" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.82», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.82», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "issue formal contest complaint stating rejection reasons", cond := ["applicant fails to submit additional evidence or evidence insufficient"], quote := "BLM will issue a formal contest complaint" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.82», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "request Administrative Law Judge preside over hearing", cond := ["applicant answers complaint requesting hearing"], quote := "BLM will ask an Administrative Law Judge" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.82», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "evaluate written evidence and oral testimony and issue decision", quote := "ALJ will evaluate all the written evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.82», "c/4", some 6⟩, rules := [{ kind := .right, who := "applicant", what := "appeal ALJ decision to Interior Board of Land Appeals", quote := "You can appeal this decision to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s2568_90 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2568.90»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.90», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.90», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.90», "a/1", some 1⟩, rules := [{ kind := .right, who := "qualified applicant", what := "receive title to Federal land", cond := ["currently owned by Federal government"], quote := "Is currently owned by the Federal government" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.90», "a/2", some 2⟩, rules := [{ kind := .right, who := "qualified applicant", what := "receive title to Federal land", cond := ["vacant, unappropriated, and unreserved when first used"], quote := "Was vacant, unappropriated, and unreserved when" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.90», "a/3", some 3⟩, rules := [{ kind := .right, who := "qualified applicant", what := "receive title to Federal land", cond := ["not continuously withdrawn since before applicant's sixth birthday"], quote := "Has not been continuously withdrawn since before" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.90», "a/4", some 4⟩, rules := [{ kind := .right, who := "qualified applicant", what := "receive title to Federal land", cond := ["started using before December 14, 1968"], when := "before December 14, 1968", quote := "You started using before December 14" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.90», "a/5", some 5⟩, rules := [{ kind := .right, who := "qualified applicant", what := "receive title to Federal land", cond := ["proved substantially continuous, independent use for 5+ years"], amt := ">= 5 years", quote := "You prove by a preponderance of the" },
-        { kind := .definition, who := "Preponderance of evidence", what := "evidence more convincing than evidence offered in opposition", quote := "“Preponderance of evidence” means evidence which" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.90», "b", some 6⟩, rules := [{ kind := .right, who := "qualified applicant", what := "receive title to substitute land", refs := [⟨UsLaw.Cfr.T43.«s2568.110», "", none⟩], quote := "Substitute land explained in 43 CFR 2568.110." }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s2568_91 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2568.91»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment containing regularly used non-applicant campsite", quote := "You cannot receive an allotment containing any" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on land selected by but not conveyed to Alaska", exc := ["State relinquishes selection"], amt := "<= 160 acres", quote := "Land presently selected by, but not conveyed" },
-        { kind := .permission, who := "State of Alaska", what := "relinquish up to 160 acres of selection for Native veteran", amt := "<= 160 acres", quote := "State may relinquish up to 160" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on land selected by Native corporation", exc := ["Native corporation relinquishes selection"], amt := "<= 160 acres", refs := [⟨UsLaw.Usc.T43.«s1602», "m", some 12⟩, ⟨UsLaw.Usc.T43.«s1621», "j/2", some 25⟩], quote := "Land presently selected by, but not conveyed" },
-        { kind := .permission, who := "Native corporation", what := "relinquish up to 160 acres of selection for Native veteran", exc := ["causes corporation to become underselected"], amt := "<= 160 acres", refs := [⟨UsLaw.Usc.T43.«s1602», "m", some 12⟩, ⟨UsLaw.Usc.T43.«s1621», "j/2", some 25⟩], quote := "Native corporation may relinquish up to 160" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on statutory wilderness land", quote := "Land designated as wilderness by statute" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on land acquired through gift, purchase, or exchange", quote := "Land acquired by the Federal government through" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "f", some 5⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on land containing third-party or government development", quote := "Land containing any development owned or controlled" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "g", some 6⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on national defense withdrawals or reservations", exc := ["National Petroleum Reserve-Alaska"], quote := "Land withdrawn or reserved for national defense" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "h", some 7⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on National Forest land", quote := "National Forest land; or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "h/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "h/i/1", some 9⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on land within recorded mining claim", quote := "Land within a recorded mining claim" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "h/i/2", some 10⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on home sites claimed under public land law", quote := "Home sites;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "h/i/3", some 11⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on trade and manufacturing sites", quote := "Trade and manufacturing sites;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "h/i/4", some 12⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on reindeer and headquarters sites", quote := "Reindeer sites and headquarters sites;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "h/i/5", some 13⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on cemetery sites", quote := "Cemetery sites." }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s2568_93 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2568.93»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.93», "", none⟩, rules := [{ kind := .effect, who := "allotment", what := "normally limited to half-mile water frontage along navigable water", amt := "<= 0.5 mile", quote := "normally be limited to a half-mile" },
-        { kind := .effect, who := "application extending over half-mile", what := "treated as request to waive water frontage limitation", quote := "BLM will treat your application as a" },
-        { kind := .power, who := "Bureau of Land Management", what := "waive half-mile limitation if not needed for landings and harmless", refs := [⟨UsLaw.Cfr.T43.«s2094.2», "", none⟩], quote := "BLM can waive the half-mile limitation" }] }],
-    worded := [none] }
-
-noncomputable def c_s2568_94 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2568.94»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.94», "", none⟩, rules := [{ kind := .power, who := "Bureau of Land Management", what := "convey allotment valuable for coal, oil, or gas", quote := "BLM can convey an allotment that is" },
-        { kind := .effect, who := "Federal government", what := "retain ownership of coal, oil, or gas in conveyed allotment", quote := "ownership of these minerals remains with the" },
-        { kind := .prohibition, who := "Bureau of Land Management", what := "convey land valuable for other minerals to applicant", quote := "BLM cannot convey to you land valuable" },
-        { kind := .effect, who := "allottee", what := "own all minerals except those expressly reserved to United States", quote := "allottee owns all minerals in the land" }] }],
-    worded := [none] }
-
-noncomputable def c_s2568_95 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2568.95»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.95», "", none⟩, rules := [{ kind := .effect, who := "Bureau of Land Management", what := "lack authority to reacquire former Federal land for Native veterans", quote := "does not give BLM the authority to" }] }],
-    worded := [none] }
-
-noncomputable def c_s2569_100 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.100», "", none⟩, rules := [{ kind := .purpose, who := "Secretary of the Interior", what := "implement Dingell Act allowing allotments to Eligible Individuals", amt := "2.5 to 160 acres", scope := "Alaska", refs := [⟨UsLaw.Usc.T43.«s1629g–1», "", none⟩], quote := "purpose of this subpart is to implement" }] }],
-    worded := [none] }
-
-noncomputable def c_s2569_101 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.101», "", none⟩, rules := [{ kind := .purpose, who := "Secretary of the Interior", what := "execute legal authority under 43 U.S.C. 1629g-1(b)(2)", refs := [⟨UsLaw.Usc.T43.«s1629g–1», "b/2", some 36⟩], quote := "legal authority for this subpart is 43" }] }],
-    worded := [none] }
-
-noncomputable def c_s2569_201 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "a", some 0⟩, rules := [{ kind := .definition, who := "Allotment", what := "allocation to Alaska Native deemed homestead inalienable and nontaxable", quote := "Allotment is an allocation" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "b", some 1⟩, rules := [{ kind := .definition, who := "Available Federal lands", what := "land in Alaska meeting statutory requirements and certified contamination-free", refs := [⟨UsLaw.Usc.T43.«s1629g–1», "a/1", some 1⟩], quote := "Available Federal lands means land" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "c", some 2⟩, rules := [{ kind := .definition, who := "Eligible Individual", what := "qualified Native Veteran who has not received specified prior allotments", refs := [⟨UsLaw.Usc.T43.«s1629g–1», "a/2", some 20⟩, ⟨UsLaw.Usc.T43.«s1613», "h/5", some 72⟩, ⟨UsLaw.Usc.T43.«s1629g», "", none⟩], quote := "Eligible Individual means a Native" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "d", some 3⟩, rules := [{ kind := .definition, who := "Mineral", what := "coal, oil, gas, leasable, locatable, and certain saleable minerals", quote := "Mineral means coal, oil, natural" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "e", some 4⟩, rules := [{ kind := .definition, who := "Native", what := "person meeting qualifications in ANCSA section 3(b)", refs := [⟨UsLaw.Usc.T43.«s1602», "b", some 1⟩], quote := "Native means a person who" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "f", some 5⟩, rules := [{ kind := .definition, who := "Native corporation", what := "regional corporation or village corporation defined in ANCSA", refs := [⟨UsLaw.Usc.T43.«s1602», "g", some 6⟩, ⟨UsLaw.Usc.T43.«s1602», "j", some 9⟩], quote := "Native corporation means a regional" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "g", some 6⟩, rules := [{ kind := .definition, who := "Realty Service Provider", what := "Tribe or Tribal organization providing Trust Real Estate Services", quote := "Realty Service Provider means a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "h", some 7⟩, rules := [{ kind := .definition, who := "Receipt date", what := "date allotment application physically received by BLM Alaska State Office", quote := "Receipt date means the date" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "i", some 8⟩, rules := [{ kind := .definition, who := "Segregate", what := "meaning given in 43 CFR 2091.0-5(b)", refs := [⟨UsLaw.Cfr.T43.«s2091.0-5», "b", some 1⟩], quote := "Segregate has the same meaning" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "j", some 9⟩, rules := [{ kind := .definition, who := "Selection", what := "area of land identified in allotment application under part", quote := "Selection means an area of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "k", some 10⟩, rules := [{ kind := .definition, who := "State", what := "State of Alaska", quote := "State means the State of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "l", some 11⟩, rules := [{ kind := .definition, who := "State or Native corporation selected land", what := "land selected by State or Native corporation not conveyed", refs := [⟨UsLaw.Usc.T43.«s1611», "", none⟩, ⟨UsLaw.Usc.T43.«s1613», "", none⟩], quote := "State or Native corporation selected" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "m", some 12⟩, rules := [{ kind := .definition, who := "Substantive error", what := "error or omission of information immediately necessary to determine eligibility", refs := [⟨UsLaw.Cfr.T43.«s2569.404», "", none⟩], quote := "Substantive error means an error" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "n", some 13⟩, rules := [{ kind := .definition, who := "Technical error", what := "error not rising to level of substantive error or uncorrectable defect", quote := "Technical error means types of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "o", some 14⟩, rules := [{ kind := .definition, who := "Uncorrectable defect", what := "application information showing obvious evidence applicant is not qualified", quote := "Uncorrectable defect means information" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "p", some 15⟩, rules := [{ kind := .definition, who := "Valid relinquishment", what := "signed document terminating rights in Native corporation or State selected land", quote := "Valid relinquishment means a signed" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.201», "q", some 16⟩, rules := [{ kind := .definition, who := "Veteran", what := "person meeting 38 U.S.C. 101(2) who served during specified period", refs := [⟨UsLaw.Usc.T38.«s101», "2", some 1⟩], quote := "Veteran means a person who" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s2569_301 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.301», "", none⟩, rules := [{ kind := .duty, who := "BLM", what := "inform presumed Eligible Individual by letter at last address of record", cond := ["BLM identifies individual as presumed Eligible Individual"], quote := "it will inform you by letter" },
-        { kind := .duty, who := "applicant", what := "certify in application that applicant meets Dingell Act criteria", quote := "you still must certify in the" }] }],
-    worded := [none] }
-
-noncomputable def c_s2569_302 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.302»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.302», "", none⟩, rules := [{ kind := .permission, who := "individual", what := "apply for allotment under subpart", exc := ["notified by BLM that individual is presumed Eligible Individual"], refs := [⟨UsLaw.Cfr.T43.«s2569.404», "b", some 7⟩], quote := "you may still apply for an" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.302», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "provide Certificate of Degree of Indian Blood or BIA documentation", exc := ["notified by BLM of eligibility"], quote := "documentation from the BIA to verify" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.302», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "provide Form DD-214 or other DoD military service documentation", exc := ["notified by BLM of eligibility"], quote := "documentation from DoD to verify your" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s2569_303 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.303»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.303», "a", some 0⟩, rules := [{ kind := .permission, who := "personal representative of estate", what := "apply for allotment for benefit of Eligible Individual's estate", cond := ["appointed by appropriate Alaska State court"], quote := "personal representative of the estate of" },
-        { kind := .effect, who := "Certificate of Allotment", what := "issue in name of deceased Eligible Individual's heirs, devisees, or assigns", when := "applied for by personal representative", quote := "Certificate of Allotment will be issued" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.303», "b", some 1⟩, rules := [{ kind := .permission, who := "attorney-in-fact, guardian, or conservator", what := "apply for allotment for benefit of Eligible Individual", quote := "may apply for an allotment for" },
-        { kind := .effect, who := "Certificate of Allotment", what := "issue in name of Eligible Individual", when := "applied for by attorney-in-fact, guardian, or conservator", quote := "issued in the name of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.134», "a", some 0⟩, rules := [{ kind := .duty, who := "test facility", what := "fully document each required test and include recorded data", refs := [⟨UsLaw.Cfr.T43.«s3175.131», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.132», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.133», "", none⟩], quote := "Each test required by §§ 3175.131 through" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.134», "b", some 1⟩, rules := [{ kind := .duty, who := "test facility", what := "submit test report to PMT", refs := [⟨UsLaw.Cfr.T43.«s3175.131», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.132», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.133», "", none⟩], quote := "report must be submitted to the PMT." },
+        { kind := .power, who := "PMT", what := "recommend approval and posting of transducer device", cond := ["testing was completed as required"], refs := [⟨UsLaw.Cfr.T43.«s3175.131», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.132», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.133», "", none⟩], quote := "it will make a recommendation that the" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s2569_401 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.401»,
+noncomputable def c_s3175_135 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.135»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.401», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "apply for allotment", when := "between December 28, 2020 and December 29, 2025", quote := "You can apply between December 28," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.401», "a/1", some 1⟩, rules := [{ kind := .effect, who := "application", what := "deemed timely filed and held until application period begins", cond := ["submitted prior to beginning of application period"], quote := "held until the application period begins" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.401», "a/2", some 2⟩, rules := [{ kind := .effect, who := "post-mark date", what := "used to determine if application submitted by mail was timely filed", cond := ["application is submitted by mail"], quote := "BLM will use the post-mark" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.401», "b", some 3⟩, rules := [{ kind := .permission, who := "applicant", what := "submit corrected, completed, or substitute application within 60 days of notice", refs := [⟨UsLaw.Cfr.T43.«s2569.410», "", none⟩, ⟨UsLaw.Cfr.T43.«s2569.502», "b", some 5⟩, ⟨UsLaw.Cfr.T43.«s2569.503», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s2569.507», "c", some 2⟩], quote := "submit a corrected, completed, or substitute" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.401», "c", some 4⟩, rules := [{ kind := .duty, who := "BLM", what := "issue decision rejecting application received after December 29, 2025", exc := ["permitted under paragraphs (a) or (b)"], refs := [⟨UsLaw.Cfr.T43.«s2569.401», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s2569.401», "b", some 3⟩], quote := "BLM will issue a decision rejecting" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s2569_402 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.402», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "complete and sign BLM Form AK-2569-1004-0216", quote := "You must complete and sign the" }] }],
-    worded := [none] }
-
-noncomputable def c_s2569_403 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.403»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.403», "", none⟩, rules := [{ kind := .duty, who := "BLM", what := "mail application form to individual determined to be Eligible Individual", refs := [⟨UsLaw.Cfr.T43.«s2569.301», "", none⟩], quote := "BLM will mail you an application" },
-        { kind := .permission, who := "individual", what := "obtain application form at BIA, Realty Service Provider, BLM, or online", quote := "you can also obtain the form" }] }],
-    worded := [none] }
-
-noncomputable def c_s2569_404 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.404»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.404», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.404», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.404», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "draw selection on map in sufficient detail to locate on ground", quote := "selection must be drawn on a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.404», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "draw selection on topographic map or BLM mapping tool printout", quote := "draw your selection on a map" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.404», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.404», "a/2/i", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "include section, township, range, and meridian in written land description", quote := "Section, township, range, and meridian" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.404», "a/2/ii", some 6⟩, rules := [{ kind := .effect, who := "submitted map", what := "given preference over conflicting written description", exc := ["applicant specifies otherwise"], quote := "submitted map will be given preference" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.404», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.404», "b/1", some 8⟩, rules := [{ kind := .duty, who := "unnotified applicant", what := "provide proof of eligibility under paragraphs (b)(1)(i) and (ii)", refs := [⟨UsLaw.Cfr.T43.«s2569.301», "", none⟩, ⟨UsLaw.Cfr.T43.«s2569.404», "b/1/i", some 9⟩, ⟨UsLaw.Cfr.T43.«s2569.404», "b/1/ii", some 10⟩], quote := "you must provide proof that you" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.404», "b/1/i", some 9⟩, rules := [{ kind := .duty, who := "unnotified applicant", what := "provide CDIB or BIA documentation of Alaska Native status", quote := "verify that you (or the person" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.404», "b/1/ii", some 10⟩, rules := [{ kind := .duty, who := "unnotified applicant", what := "provide DD-214 or DoD documentation of qualifying military service", quote := "verify that you (or the person" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.404», "b/2", some 11⟩, rules := [{ kind := .duty, who := "estate applicant", what := "provide proof of Alaska State court appointment and non-expiration affidavit", quote := "provide proof that you have been" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.404», "b/3", some 12⟩, rules := [{ kind := .duty, who := "guardian or conservator", what := "provide proof of court appointment and non-expiration affidavit", quote := "provide proof that you have been" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.404», "b/4", some 13⟩, rules := [{ kind := .duty, who := "attorney-in-fact", what := "provide legally valid and current qualifying power of attorney", quote := "provide a legally valid and current" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.404», "c", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "sign application certifying truth, completeness, correctness, and good faith", quote := "You must sign the application, certifying" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s2569_405 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.405»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.405», "a", some 0⟩, rules := [{ kind := .duty, who := "BLM", what := "receive valid relinquishment covering selection from State or Native corporation", exc := ["selection consists of land under blanket conditional relinquishment"], quote := "BLM must receive a valid relinquishment" },
-        { kind := .duty, who := "BLM", what := "contact State or Native corporation to request relinquishment", cond := ["application does not include valid relinquishment", "blanket relinquishment does not apply"], quote := "BLM will contact the State or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.405», "b", some 1⟩, rules := [{ kind := .prohibition, who := "State or Native corporation", what := "execute relinquishment causing Native corporation to become underselected", refs := [⟨UsLaw.Usc.T43.«s1621», "j/2", some 25⟩], quote := "No such relinquishment may cause a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.405», "c", some 2⟩, rules := [{ kind := .effect, who := "application", what := "segregate land from future entries once BLM receives valid relinquishment", quote := "segregate the land from any future" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.405», "d", some 3⟩, rules := [{ kind := .duty, who := "BLM", what := "issue decision finding selection unavailable and follow § 2569.503 procedures", cond := ["State or Native corporation unable or unwilling to relinquish"], refs := [⟨UsLaw.Cfr.T43.«s2569.503», "", none⟩], quote := "BLM will issue a decision finding" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s2569_406 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.406»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.406», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "apply for only one parcel", quote := "You may apply for only one" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.406», "b", some 1⟩, rules := [{ kind := .prohibition, who := "applicant", what := "select parcel of less than 2.5 acres or over 160 acres", amt := "2.5 to 160 acres", quote := "parcel cannot be less than 2.5" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s2569_407 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.407»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.407», "", none⟩, rules := [{ kind := .effect, who := "application extending over 160 rods along shore", what := "treated as request to waive water frontage limitation", quote := "BLM will treat your application as" },
-        { kind := .power, who := "BLM", what := "waive half-mile water frontage limitation", cond := ["land not needed for wharf/harborage and public interest unharmed"], refs := [⟨UsLaw.Cfr.T43.«s2094.2», "", none⟩], quote := "BLM can waive the half-mile" },
-        { kind := .duty, who := "BLM", what := "issue decision finding land unavailable and follow § 2569.503 procedures", cond := ["BLM determines it cannot waive limitation"], refs := [⟨UsLaw.Cfr.T43.«s2569.503», "", none⟩], quote := "BLM will issue a decision finding" }] }],
-    worded := [none] }
-
-noncomputable def c_s2569_408 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.408»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.408», "", none⟩, rules := [{ kind := .exemption, who := "applicant", what := "exempt from paying fee to file application", quote := "You do not need to pay" }] }],
-    worded := [none] }
-
-noncomputable def c_s2569_409 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.409»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.409», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "file application with BLM Alaska State Office by mail or in person", refs := [⟨UsLaw.Cfr.T43.«s2569.409», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s2569.409», "b", some 1⟩], quote := "You must file your application with" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.409», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.409», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s2569_410 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.410»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.410», "a", some 0⟩, rules := [{ kind := .duty, who := "BLM", what := "send notice identifying correctable errors or omissions and classification", cond := ["error is found in application"], quote := "BLM will send you a notice" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.410», "a/1", some 1⟩, rules := [{ kind := .right, who := "applicant", what := "60 days from notice receipt to correct errors or provide omissions", quote := "have 60 days from the date" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.410», "a/2", some 2⟩, rules := [{ kind := .duty, who := "BLM", what := "reject application and require new application if corrections not timely submitted", cond := ["applicant fails to submit corrections within 60 days"], quote := "BLM will issue a decision rejecting" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.410», "b", some 3⟩, rules := [{ kind := .effect, who := "application", what := "not deemed received until substantive errors are corrected", cond := ["application contains substantive error"], quote := "application will not be deemed received" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.410», "c", some 4⟩, rules := [{ kind := .effect, who := "application", what := "deemed received as of receipt date despite technical error", cond := ["application contains technical error"], quote := "application will be deemed received as" },
-        { kind := .power, who := "BLM", what := "reject application containing technical error if not corrected within 60 days", quote := "application may still be rejected if" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.410», "d", some 5⟩, rules := [{ kind := .duty, who := "BLM", what := "issue decision rejecting application containing uncorrectable defect", cond := ["applicant has uncorrectable defect"], quote := "BLM will issue a decision rejecting" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s2569_411 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.411»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.411», "a", some 0⟩, rules := [{ kind := .effect, who := "application free from substantive errors", what := "deemed received on receipt date or December 28, 2020", quote := "deemed received on the receipt date" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.411», "b", some 1⟩, rules := [{ kind := .effect, who := "application with substantive errors", what := "deemed received on receipt date of last required correction", quote := "deemed received on the receipt date" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.411», "c", some 2⟩, rules := [{ kind := .effect, who := "substitute selection application", what := "deemed received on receipt date of substitute selection application", refs := [⟨UsLaw.Cfr.T43.«s2569.502», "", none⟩, ⟨UsLaw.Cfr.T43.«s2569.503», "", none⟩, ⟨UsLaw.Cfr.T43.«s2569.504», "", none⟩], quote := "substitute application will be deemed received" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s2569_412 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.412»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.412», "", none⟩, rules := [{ kind := .permission, who := "applicant", what := "receive help with application from listed entities", refs := [⟨UsLaw.Cfr.T43.«s2569.412», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s2569.412», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s2569.412», "c", some 4⟩, ⟨UsLaw.Cfr.T43.«s2569.412», "d", some 8⟩], quote := "You can receive help with your" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.412», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.412», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.412», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.412», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.412», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.412», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.412», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.412», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.412», "d", some 8⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s2569_413 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.413»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.413», "a", some 0⟩, rules := [{ kind := .duty, who := "BLM", what := "provide all Notices and Decisions by Certified Mail with Return Receipt", quote := "BLM will provide all Notices and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.413», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.413», "b/1", some 2⟩, rules := [{ kind := .effect, who := "notice or decision receipt date", what := "deemed date Return Receipt was signed", cond := ["applicant signs Return Receipt"], quote := "date on which you received the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.413», "b/2", some 3⟩, rules := [{ kind := .duty, who := "BLM", what := "make second delivery attempt by alternative method", cond := ["notice returned undelivered or Return Receipt signature refused"], quote := "BLM will make a second attempt" },
-        { kind := .effect, who := "notice or decision receipt date", what := "deemed date delivered per mail tracking system", cond := ["second delivery attempt succeeds"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.413», "b/3", some 4⟩, rules := [{ kind := .power, who := "BLM", what := "issue decision rejecting application", cond := ["notice or decision returned undelivered after second attempt"], quote := "BLM may issue a decision rejecting" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.413», "c", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "keep address and contact information up to date with BLM", refs := [⟨UsLaw.Cfr.T43.«s2569.409», "a", some 0⟩], quote := "You have a duty to keep" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.413», "d", some 6⟩, rules := [{ kind := .effect, who := "response to Notice or Decision", what := "deemed received upon physical receipt, mailing post-mark date, or email transmission date", quote := "Any responses to Notices or Decisions" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s2569_414 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.414»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.414», "", none⟩, rules := [{ kind := .power, who := "BLM", what := "allow reasonable extensions of deadlines in Notices for good cause", quote := "BLM will allow reasonable extensions of" },
-        { kind := .duty, who := "Eligible Individual", what := "submit extension request with reason prior to end of 60-day period", quote := "request for the extension must be" }] }],
-    worded := [none] }
-
-noncomputable def c_s2569_501 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.501»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "a", some 0⟩, rules := [{ kind := .duty, who := "BLM", what := "enter selection onto Master Title Plat", refs := [⟨UsLaw.Cfr.T43.«s2569.411», "", none⟩], quote := "BLM will enter your selection onto" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "b", some 1⟩, rules := [{ kind := .duty, who := "BLM", what := "determine land availability, applicant conflicts, and valid existing rights", quote := "BLM will then determine whether the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "c", some 2⟩, rules := [{ kind := .power, who := "BLM", what := "make minor adjustments to selection shape, description, and acreage up to 160", amt := "up to 160 acres", quote := "BLM may make minor adjustments to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "d", some 3⟩, rules := [{ kind := .duty, who := "BLM", what := "send Notice of Survey containing required descriptions, imagery, and draft plan", refs := [⟨UsLaw.Cfr.T43.«s2569.501», "d/1", some 4⟩, ⟨UsLaw.Cfr.T43.«s2569.501», "d/2", some 5⟩, ⟨UsLaw.Cfr.T43.«s2569.501», "d/3", some 6⟩, ⟨UsLaw.Cfr.T43.«s2569.501», "d/4", some 7⟩, ⟨UsLaw.Cfr.T43.«s2569.501», "d/5", some 8⟩], quote := "BLM will send you a Notice" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "d/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "d/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "e", some 9⟩, rules := [{ kind := .right, who := "applicant", what := "challenge Draft Plan of Survey in writing within 60 days", quote := "provide you an opportunity to challenge" },
-        { kind := .effect, who := "Draft Plan of Survey", what := "deemed accepted", cond := ["no written challenge received within 60 days"], quote := "BLM will deem the Draft Plan" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "f", some 10⟩, rules := [{ kind := .duty, who := "BLM", what := "finalize Plan of Survey based on draft or timely applicant adjustment", refs := [⟨UsLaw.Cfr.T43.«s2569.501», "e", some 9⟩], quote := "BLM will finalize the Plan of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "g", some 11⟩, rules := [{ kind := .duty, who := "BLM", what := "survey selection based on Plan of Survey", quote := "BLM will survey the selection based" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "h", some 12⟩, rules := [{ kind := .duty, who := "BLM", what := "mail applicant Conformance to Plat of Survey document after survey", refs := [⟨UsLaw.Cfr.T43.«s2569.501», "h/1", some 13⟩, ⟨UsLaw.Cfr.T43.«s2569.501», "h/2", some 14⟩, ⟨UsLaw.Cfr.T43.«s2569.501», "h/3", some 15⟩], quote := "BLM will mail you a document" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "h/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "h/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "h/3", some 15⟩, rules := [{ kind := .right, who := "applicant", what := "dispute survey in writing within 60 days of Conformance receipt", quote := "provide an opportunity to dispute the" },
-        { kind := .effect, who := "survey", what := "deemed accepted", cond := ["no notice of dispute received within 60 days"], quote := "BLM will deem the survey to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "i", some 16⟩, rules := [{ kind := .duty, who := "BLM", what := "issue Certificate of Allotment", quote := "BLM will issue a Certificate of" },
-        { kind := .effect, who := "right or title in selection", what := "does not vest until Certificate of Allotment is issued", quote := "No right or title of any" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.501», "j", some 17⟩, rules := [{ kind := .duty, who := "BLM", what := "remove selection from MTP upon rejection of application", quote := "BLM will remove the corresponding selection" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s2569_502 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.502»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.502», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.502», "a/1", some 1⟩, rules := [{ kind := .duty, who := "BLM", what := "give preference to earliest receipt date", cond := ["two or more select same lands"], quote := "Give preference to the application" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.502», "a/2", some 2⟩, rules := [{ kind := .duty, who := "BLM", what := "give preference to earliest postmark or shipping date", cond := ["receipt dates tied", "postmark or shipping date legible"], quote := "give preference to the application with" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.502», "a/3", some 3⟩, rules := [{ kind := .duty, who := "BLM", what := "assign numbers and run random number generator", cond := ["applications remain tied after criteria applied"], refs := [⟨UsLaw.Cfr.T43.«s2569.502», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s2569.502», "a/2", some 2⟩], quote := "Assign to any applications for the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.502», "a/4", some 4⟩, rules := [{ kind := .effect, who := "application", what := "deemed received postmarked or shipped on December 28 2020", cond := ["received postmarked shipped before December 28 2020"], refs := [⟨UsLaw.Cfr.T43.«s2569.502», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s2569.502», "a/2", some 2⟩], quote := "deemed to have been received, postmarked" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.502», "b", some 5⟩, rules := [{ kind := .duty, who := "BLM", what := "issue preference decision to all conflicting applicants", quote := "The BLM will issue a decision" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.502», "b/1", some 6⟩, rules := [{ kind := .procedure, who := "applicant without preference", what := "provide BLM substitute selection within 60 days", when := "within 60 days of BLM decision", refs := [⟨UsLaw.Cfr.T43.«s2569.411», "c", some 2⟩], quote := "Provide the BLM a substitute selection" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.502», "b/2", some 7⟩, rules := [{ kind := .permission, who := "applicant without preference", what := "request adjudication of non-conflicting selection portion", cond := ["only portion of selection in conflict"], when := "within 60 days of BLM decision", quote := "the applicant may request that the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.502», "c", some 8⟩, rules := [{ kind := .duty, who := "BLM", what := "provide option of selecting substitute parcel", cond := ["application conflicts with technically erroneous application"], refs := [⟨UsLaw.Cfr.T43.«s2569.502», "b/1", some 6⟩], quote := "BLM will provide you the option" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.502», "d", some 9⟩, rules := [{ kind := .duty, who := "BLM", what := "issue decision rejecting application", cond := ["BLM receives no choice within 60 days"], when := "within 60 days of notice receipt", refs := [⟨UsLaw.Cfr.T43.«s2569.502», "b", some 5⟩], quote := "BLM will issue a decision rejecting" },
-        { kind := .permission, who := "applicant", what := "file new application for different lands", cond := ["application is rejected"], when := "before end of five-year period", quote := "you may file a new application" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.135», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.135», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Maximum error (Ei)", what := "maximum difference between input value and corresponding output in percent span", quote := "maximum difference between any input value from" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.135», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Hysteresis (Hi)", what := "maximum difference between ascending and descending values for single input value", refs := [⟨UsLaw.Cfr.T43.«s3175.132», "", none⟩], quote := "Hysteresis is the maximum difference between" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.135», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Repeatability (Ri)", what := "maximum difference between values of 3 ascending or 3 descending points", refs := [⟨UsLaw.Cfr.T43.«s3175.132», "", none⟩], quote := "Repeatability is the maximum difference between the value" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.135», "b", some 4⟩, rules := [{ kind := .effect, who := "Ur,i", what := "reference uncertainty of transducer determined from Ei, Hi, and Ri", refs := [⟨UsLaw.Cfr.T43.«s3175.135», "a", some 0⟩], quote := "Reference uncertainty of a transducer." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.135», "c", some 5⟩, rules := [{ kind := .effect, who := "Ur", what := "Ur = s × tdist", quote := "Ur = s × tdist" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.135», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.135», "d/1", some 7⟩, rules := [{ kind := .effect, who := "Ezero,n,i", what := "zero-based errors of each transducer determined by formula", refs := [⟨UsLaw.Cfr.T43.«s3175.133», "", none⟩], quote := "Zero-based errors from each influence test must" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.135», "d/2", some 8⟩, rules := [{ kind := .effect, who := "Espan,n,i", what := "span-based errors of each transducer determined by formula", refs := [⟨UsLaw.Cfr.T43.«s3175.133», "", none⟩], quote := "Span-based errors from each influence effect must" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.135», "d/3", some 9⟩, rules := [{ kind := .effect, who := "Ez,n and Es,n", what := "Ez,n = sz,n × tdist and Es,n = ss,n × tdist", refs := [⟨UsLaw.Cfr.T43.«s3175.133», "", none⟩], quote := "Ez,n = sz,n × tdist" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s2569_503 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.503»,
+noncomputable def c_s3175_140 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.140»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.503», "a", some 0⟩, rules := [{ kind := .duty, who := "BLM", what := "issue decision informing applicant and giving choices", cond := ["selection includes unavailable Federal lands"], quote := "BLM will issue you a decision" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.503», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "provide BLM substitute selection within 60 days", when := "within 60 days of decision receipt", refs := [⟨UsLaw.Cfr.T43.«s2569.411», "c", some 2⟩], quote := "Provide the BLM a substitute selection" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.503», "a/2", some 2⟩, rules := [{ kind := .permission, who := "applicant", what := "request BLM adjudicate portion within available Federal lands", cond := ["only portion of selection is unavailable"], when := "within 60 days of decision receipt", quote := "you may request that the BLM" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.503», "b", some 3⟩, rules := [{ kind := .duty, who := "BLM", what := "issue decision rejecting application", cond := ["BLM receives no choice within 60 days"], when := "within 60 days of notice receipt", refs := [⟨UsLaw.Cfr.T43.«s2569.503», "a", some 0⟩], quote := "BLM will issue a decision rejecting" },
-        { kind := .permission, who := "applicant", what := "file new application for different lands", cond := ["application is rejected"], when := "before end of five-year period", quote := "you may file a new application" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s2569_504 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.504»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.504», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "amend selection within 60 days after Notice", when := "until 60 days after Notice receipt", refs := [⟨UsLaw.Cfr.T43.«s2569.411», "", none⟩, ⟨UsLaw.Cfr.T43.«s2569.411», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s2569.501», "e", some 9⟩], quote := "you will only be allowed to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.504», "b", some 1⟩, rules := [{ kind := .prohibition, who := "applicant", what := "change selection", exc := ["as set forth in referenced sections"], refs := [⟨UsLaw.Cfr.T43.«s2569.502», "", none⟩, ⟨UsLaw.Cfr.T43.«s2569.503», "", none⟩], quote := "you will not be allowed to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.504», "c", some 2⟩, rules := [{ kind := .right, who := "applicant", what := "submit new application for new selection", cond := ["relinquished after 60 days", "original selection unavailable"], when := "more than 60 days after Notice", refs := [⟨UsLaw.Cfr.T43.«s2569.501», "e", some 9⟩], quote := "applicant will only be able to" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s2569_505 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.505», "", none⟩, rules := [{ kind := .duty, who := "BLM", what := "survey land selection before conveying", refs := [⟨UsLaw.Cfr.T43.«s2569.501», "g", some 11⟩], quote := "The land in your selection must" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.140», "", none⟩, rules := [{ kind := .power, who := "BLM", what := "approve flow-computer software version for specific make and model", cond := ["testing meets standards in §§ 3175.141 through 3175.144"], refs := [⟨UsLaw.Cfr.T43.«s3175.141», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.144», "", none⟩], quote := "BLM will approve a particular version of" },
+        { kind := .duty, who := "operator", what := "type-test software version affecting calculation of flow variables", quote := "Type-testing is required for each software version" },
+        { kind := .exemption, who := "operator", what := "software changes not affecting listed calculation items need no BLM approval", quote := "Software updates or changes that do not" }] }],
     worded := [none] }
 
-noncomputable def c_s2569_506 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.506»,
+noncomputable def c_s3175_141 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.141»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.506», "a", some 0⟩, rules := [{ kind := .duty, who := "BLM", what := "issue Certificate of Allotment with specified terms", quote := "The BLM will issue a Certificate" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.506», "b", some 1⟩, rules := [{ kind := .effect, who := "Certificate of Allotment", what := "issued subject to valid existing rights", quote := "Certificate of Allotment will be issued" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.506», "c", some 2⟩, rules := [{ kind := .effect, who := "United States", what := "reserve to itself all minerals", quote := "United States will reserve to itself" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.506», "d", some 3⟩, rules := [{ kind := .effect, who := "Certificate of Allotment", what := "issued in name of heirs devisees assigns", cond := ["Eligible Individual is deceased"], quote := "Certificate of Allotment will be issued" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.141», "a", some 0⟩, rules := [{ kind := .duty, who := "flow-computer manufacturer", what := "have testing performed by unaffiliated qualified test facility", quote := "All testing must be performed by a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.141», "b/1", some 2⟩, rules := [{ kind := .duty, who := "flow-computer manufacturer", what := "test software version identical to version installed at FMPs", quote := "Each software version tested must be identical" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.141», "b/2", some 3⟩, rules := [{ kind := .duty, who := "flow-computer manufacturer", what := "assign unique identifier to each software version", quote := "Each software version must have a unique" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.141», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.141», "c/1", some 5⟩, rules := [{ kind := .permission, who := "test facility", what := "apply input variables directly to hardware registers", quote := "Applied directly to the hardware registers; or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.141», "c/2", some 6⟩, rules := [{ kind := .permission, who := "test facility", what := "apply input variables physically to a transducer", quote := "Applied physically to a transducer." },
+        { kind := .duty, who := "test facility", what := "record values received by hardware registers", cond := ["input variables applied physically to transducer"], quote := "values received by the hardware registers from" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.141», "d/1", some 8⟩, rules := [{ kind := .duty, who := "test facility", what := "compare calculated values against BLM-approved reference software", refs := [⟨UsLaw.Cfr.T43.«s3175.142», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "", none⟩], quote := "value(s) required to be calculated by the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.141», "d/2", some 9⟩, rules := [{ kind := .prohibition, who := "operator", what := "use software under test at FMP", exc := ["difference < 0.005% and test results satisfactory to PMT"], refs := [⟨UsLaw.Cfr.T43.«s3175.142», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "", none⟩], quote := "software under test may be used at" },
+        { kind := .duty, who := "BLM", what := "identify approved software version on website", cond := ["test results are satisfactory to PMT"], quote := "BLM will identify the software version tested" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9] }
 
-noncomputable def c_s2569_507 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.507»,
+noncomputable def c_s3175_142 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.142»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.507», "a", some 0⟩, rules := [{ kind := .permission, who := "individual", what := "continue application process as personal representative", cond := ["Eligible Individual dies during application process"], refs := [⟨UsLaw.Cfr.T43.«s2569.404», "b/2", some 11⟩], quote := "another individual may continue the application" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.507», "b", some 1⟩, rules := [{ kind := .permission, who := "individual", what := "continue process as guardian conservator or attorney-in-fact", cond := ["Eligible Individual becomes incapacitated during process"], refs := [⟨UsLaw.Cfr.T43.«s2569.404», "b/3", some 12⟩, ⟨UsLaw.Cfr.T43.«s2569.404», "b/4", some 13⟩], quote := "another individual may continue the application" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.507», "c", some 2⟩, rules := [{ kind := .permission, who := "notice recipient", what := "request extension of 60-day response period", cond := ["Eligible Individual deceased or incapacitated without representative"], refs := [⟨UsLaw.Cfr.T43.«s2569.410», "", none⟩, ⟨UsLaw.Cfr.T43.«s2569.501», "e", some 9⟩, ⟨UsLaw.Cfr.T43.«s2569.501», "h/3", some 15⟩, ⟨UsLaw.Cfr.T43.«s2569.502», "b", some 5⟩, ⟨UsLaw.Cfr.T43.«s2569.503», "a", some 0⟩], quote := "may respond to the notice in" },
-        { kind := .duty, who := "BLM", what := "extend 60-day period up to two years", when := "upon qualified request", amt := "up to 2 years", quote := "BLM will extend a 60-day period" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.507», "d", some 3⟩, rules := [{ kind := .exemption, who := "estate of deceased Eligible Individual", what := "need not have personal representative appointed", cond := ["survey completed and estate does not dispute"], refs := [⟨UsLaw.Cfr.T43.«s2569.501», "d", some 3⟩, ⟨UsLaw.Cfr.T43.«s2569.501», "e", some 9⟩, ⟨UsLaw.Cfr.T43.«s2569.501», "g", some 11⟩, ⟨UsLaw.Cfr.T43.«s2569.501», "h", some 12⟩], quote := "BLM will not require a personal" },
-        { kind := .duty, who := "BLM", what := "continue to process application", cond := ["conditions of paragraph (d) met"], quote := "BLM will continue to process the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.507», "e", some 4⟩, rules := [{ kind := .prohibition, who := "BLM", what := "accept correspondence without required materials", exc := ["as provided in paragraphs (b) (c) (d)"], refs := [⟨UsLaw.Cfr.T43.«s2569.507», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s2569.507», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s2569.507», "d", some 3⟩, ⟨UsLaw.Cfr.T43.«s2569.404», "b/2", some 11⟩, ⟨UsLaw.Cfr.T43.«s2569.404», "b/3", some 12⟩, ⟨UsLaw.Cfr.T43.«s2569.404», "b/4", some 13⟩], quote := "BLM will not accept any correspondence" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.142», "a", some 0⟩, rules := [{ kind := .duty, who := "flow-computer software", what := "meet criteria in § 3175.141(d) for instantaneous flow rate", refs := [⟨UsLaw.Cfr.T43.«s3175.141», "d", some 7⟩], quote := "instantaneous flow rates must meet the criteria" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.142», "b/1", some 2⟩, rules := [{ kind := .duty, who := "test facility", what := "apply fixed input values from test 2 for >= 24 hours", quote := "Fixed input values from test 2 in" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.142», "b/2", some 3⟩, rules := [{ kind := .duty, who := "flow-computer software", what := "meet criteria in § 3175.141(d) for listed hourly and daily values", when := "at conclusion of 24-hour period", refs := [⟨UsLaw.Cfr.T43.«s3175.141», "d", some 7⟩, ⟨UsLaw.Cfr.T43.«s3175.142», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T43.«s3175.142», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T43.«s3175.142», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T43.«s3175.142», "b/2/iv", some 7⟩, ⟨UsLaw.Cfr.T43.«s3175.142», "b/2/v", some 8⟩, ⟨UsLaw.Cfr.T43.«s3175.142», "b/2/vi", some 9⟩], quote := "hourly and daily values must meet the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.142», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.142», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.142», "b/2/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.142», "b/2/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.142», "b/2/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.142», "b/2/vi", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.142», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.142», "c/1", some 11⟩, rules := [{ kind := .duty, who := "test facility", what := "change each configuration log parameter to ensure event log recording", refs := [⟨UsLaw.Cfr.T43.«s3175.104», "c", some 9⟩], quote := "Each parameter of the configuration log must" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.142», "c/2", some 12⟩, rules := [{ kind := .duty, who := "test facility", what := "input simulating 15% and 150% over-range to verify alarms", quote := "Inputs simulating a 15 percent and 150" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s2569_601 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.601»,
+noncomputable def c_s3175_143 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.143»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.601», "", none⟩, rules := [{ kind := .right, who := "applicant", what := "receive title only to available Federal land", quote := "You may receive title only to" },
-        { kind := .procedure, who := "applicant", what := "request physical map by calling or in person", quote := "physical copy of the map of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.601», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.601», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "a", some 0⟩, rules := [{ kind := .duty, who := "test facility", what := "apply pressures and temperatures to software under test for >= 60 minutes", quote := "pressures and temperatures must be applied to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "a/1", some 1⟩, rules := [{ kind := .duty, who := "test facility", what := "cycle differential pressure in square wave pattern", quote := "differential pressure must be cycled from a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "a/2", some 2⟩, rules := [{ kind := .duty, who := "test facility", what := "cycle static pressure between 20% and 80% upper calibrated limit", quote := "static pressure must be cycled between approximately" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "a/3", some 3⟩, rules := [{ kind := .duty, who := "test facility", what := "cycle temperature between 20 °F and 100 °F", quote := "temperature must be cycled between approximately 20" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "a/4", some 4⟩, rules := [{ kind := .duty, who := "flow-computer software", what := "meet § 3175.141(d) criteria for hourly values after 1 hour", refs := [⟨UsLaw.Cfr.T43.«s3175.141», "d", some 7⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "a/4/ii", some 6⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "a/4/iii", some 7⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "a/4/iv", some 8⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "a/4/v", some 9⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "a/4/vi", some 10⟩], quote := "following hourly values must meet the criteria" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "a/4/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "a/4/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "a/4/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "a/4/v", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "a/4/vi", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "b", some 11⟩, rules := [{ kind := .duty, who := "test facility", what := "apply pressures and temperatures to software under test for 24 hours", quote := "pressures and temperatures must be applied to the software revision under test for 24 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "b/1", some 12⟩, rules := [{ kind := .duty, who := "test facility", what := "cycle differential pressure in sawtooth pattern 3 to 10 cycles/hour", quote := "differential pressure must be cycled from a low value" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "b/2", some 13⟩, rules := [{ kind := .duty, who := "test facility", what := "cycle static pressure in sawtooth pattern 3 to 10 cycles/hour", quote := "static pressure must be cycled between approximately 20 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "b/3", some 14⟩, rules := [{ kind := .duty, who := "test facility", what := "cycle temperature in sawtooth pattern 3 to 10 cycles/hour", quote := "temperature must be cycled between approximately 20 °F" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "b/4", some 15⟩, rules := [{ kind := .duty, who := "flow-computer software", what := "meet § 3175.141(d) criteria for hourly and daily values", when := "at conclusion of 24-hour period", refs := [⟨UsLaw.Cfr.T43.«s3175.141», "d", some 7⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "b/4/i", some 16⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "b/4/ii", some 17⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "b/4/iii", some 18⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "b/4/iv", some 19⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "b/4/v", some 20⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "b/4/vi", some 21⟩], quote := "hourly and daily values must meet the criteria in § 3175.141(d)" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "b/4/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "b/4/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "b/4/iii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "b/4/iv", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "b/4/v", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "b/4/vi", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "c", some 22⟩, rules := [{ kind := .duty, who := "test facility", what := "apply random pressures and temperatures for 24 hours", quote := "pressures and temperatures must be applied to the software revision under test for 24 hours as follows" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "c/1", some 23⟩, rules := [{ kind := .duty, who := "test facility", what := "apply differential-pressure random values", quote := "Differential-pressure random values must range from" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "c/2", some 24⟩, rules := [{ kind := .duty, who := "test facility", what := "apply static-pressure random values from 20% to 80% upper limit", quote := "Static-pressure random values must range from" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "c/3", some 25⟩, rules := [{ kind := .duty, who := "test facility", what := "apply temperature random values from 20 °F to 100 °F", quote := "Temperature random values must range from approximately" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "c/4", some 26⟩, rules := [{ kind := .duty, who := "flow-computer software", what := "meet § 3175.141(d) criteria for hourly values after 24 hours", refs := [⟨UsLaw.Cfr.T43.«s3175.141», "d", some 7⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "c/4/i", some 27⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "c/4/ii", some 28⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "c/4/iii", some 29⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "c/4/iv", some 30⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "c/4/v", some 31⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "c/4/vi", some 32⟩], quote := "following hourly values must meet the criteria in § 3175.141(d)" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "c/4/i", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "c/4/ii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "c/4/iii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "c/4/iv", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "c/4/v", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "c/4/vi", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "d/1", some 34⟩, rules := [{ kind := .duty, who := "test facility", what := "apply fixed inputs simulating > 500,000 Mcf/day for >= 7 days", amt := "> 500,000 Mcf/day", quote := "Fixed inputs of differential pressure, static pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.143», "d/2", some 35⟩, rules := [{ kind := .duty, who := "flow-computer software", what := "meet criteria in § 3175.141(d) for accumulated volume", when := "at end of 7-day period", refs := [⟨UsLaw.Cfr.T43.«s3175.141», "d", some 7⟩], quote := "accumulated volume must meet the criteria in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35] }
 
-noncomputable def c_s2569_602 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.602»,
+noncomputable def c_s3175_144 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.144»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.602», "", none⟩, rules := [{ kind := .duty, who := "BLM", what := "review land for contamination using listed databases", quote := "BLM will review land for contamination" },
-        { kind := .effect, who := "land", what := "not available for selection", cond := ["found to have possible contamination"], quote := "Any land found to have possible" }] }],
-    worded := [none] }
-
-noncomputable def c_s2569_603 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.603»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.603», "", none⟩, rules := [{ kind := .effect, who := "minerals", what := "reserved to United States and not conveyed", quote := "minerals will be reserved to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s2569_604 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.604»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.604», "a", some 0⟩, rules := [{ kind := .duty, who := "BLM", what := "review additional available lands for contaminants", when := "as additional lands become available", refs := [⟨UsLaw.Cfr.T43.«s2569.602», "", none⟩], quote := "BLM will review the lands to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.604», "b", some 1⟩, rules := [{ kind := .duty, who := "BLM", what := "update online web maps to include lands", when := "during five-year application period", quote := "BLM will update the online web" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.144», "a", some 0⟩, rules := [{ kind := .duty, who := "test facility", what := "fully document each required software test and include recorded data", refs := [⟨UsLaw.Cfr.T43.«s3175.141», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.142», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.143», "", none⟩], quote := "test facility performing the tests must fully" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.144», "b", some 1⟩, rules := [{ kind := .duty, who := "operator or manufacturer", what := "submit software test report to AO", quote := "report must be submitted to the AO" },
+        { kind := .power, who := "PMT", what := "recommend approval and website posting of software version", cond := ["PMT determines testing completed as required"], quote := "it will make a recommendation that the BLM approve" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s2569_701 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.701»,
+noncomputable def c_s3175_150 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.150»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.701», "", none⟩, rules := [{ kind := .effect, who := "Certificate of Allotment", what := "subject to laws governing Refuge", scope := "within National Wildlife Refuge", quote := "Certificate of Allotment for lands within" }] }],
-    worded := [none] }
-
-noncomputable def c_s2569_801 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2569.801»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.801», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "appeal Decisions to Interior Board of Land Appeals", quote := "You may appeal all Decisions to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.801», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.801», "b/1", some 2⟩, rules := [{ kind := .duty, who := "BLM", what := "continue processing conflicting preference applications", exc := ["BLM decision is stayed on appeal"], refs := [⟨UsLaw.Cfr.T43.«s4.21», "", none⟩, ⟨UsLaw.Cfr.T43.«s2569.502», "b", some 5⟩], quote := "BLM will continue to process the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.801», "b/2", some 3⟩, rules := [{ kind := .right, who := "losing applicant", what := "exercise option to select substitute parcel", when := "within 60 days of appeal decision", refs := [⟨UsLaw.Cfr.T43.«s2569.502», "b", some 5⟩], quote := "losing applicant may exercise one of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.801», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.801», "c/1", some 5⟩, rules := [{ kind := .duty, who := "BLM", what := "lift segregation of selection", exc := ["BLM decision is stayed on appeal"], refs := [⟨UsLaw.Cfr.T43.«s4.21», "", none⟩, ⟨UsLaw.Cfr.T43.«s2569.503», "a", some 0⟩], quote := "BLM will lift the segregation of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2569.801», "c/2", some 6⟩, rules := [{ kind := .effect, who := "selection", what := "considered received as of appeal decision date", cond := ["appellant wins appeal and decision not stayed"], refs := [⟨UsLaw.Cfr.T43.«s2569.502», "a", some 0⟩], quote := "selection will be considered received as" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s2610_0_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2610.0-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-2», "", none⟩, rules := [{ kind := .purpose, who := "Carey Act", what := "aid public land States in desert land reclamation", refs := [⟨UsLaw.Usc.T43.«s641», "", none⟩], quote := "objective of section 4 of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s2610_0_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2610.0-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-3», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "contract to grant and patent desert lands", amt := "not to exceed 1,000,000 acres", quote := "Carey Act authorizes the Secretary of" },
-        { kind := .effect, who := "lands", what := "segregated from public domain for 3 to 15 years", when := "after State application approved", amt := "3 to 15 years", quote := "lands are segregated from the public" },
-        { kind := .effect, who := "entries", what := "limited to 160 acres to each actual settler", amt := "160 acres", quote := "Entries are limited to 160" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-3», "b", some 1⟩, rules := [{ kind := .power, who := "United States", what := "create liens and permit patents without settlement", refs := [⟨UsLaw.Usc.T43.«s642», "", none⟩], quote := "authorizes liens on the land for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-3», "c", some 2⟩, rules := [{ kind := .effect, who := "Carey Act provisions", what := "extended to former Southern Ute Indian Reservation", scope := "Colorado", quote := "extends the provisions of the Carey" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-3», "d", some 3⟩, rules := [{ kind := .power, who := "United States", what := "grant Idaho an additional 1,000,000 acres", amt := "1,000,000 acres", scope := "Idaho", quote := "authorizes grants to the State of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-3», "e", some 4⟩, rules := [{ kind := .power, who := "United States", what := "grant Idaho and Wyoming additional 1,000,000 acres", amt := "1,000,000 acres", scope := "Idaho and Wyoming", refs := [⟨UsLaw.Usc.T43.«s645», "", none⟩], quote := "authorizes grants of an additional 1,000,000" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-3», "f", some 5⟩, rules := [{ kind := .effect, who := "Carey Act provisions", what := "extended to former Ute Indian Reservation", scope := "Colorado", refs := [⟨UsLaw.Usc.T43.«s647», "", none⟩], quote := "extends the provisions of the Carey" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-3», "g", some 6⟩, rules := [{ kind := .effect, who := "Carey Act provisions", what := "extended to former Fort Bridger Military Reservation", scope := "Wyoming", quote := "extends the Carey Act to the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-3», "h", some 7⟩, rules := [{ kind := .permission, who := "Bureau of Reclamation", what := "sell surplus water for Carey Act lands", quote := "permits the sale of surplus water" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-3», "i", some 8⟩, rules := [{ kind := .power, who := "United States", what := "grant Nevada an additional 1,000,000 acres", amt := "1,000,000 acres", scope := "Nevada", refs := [⟨UsLaw.Usc.T43.«s645», "", none⟩], quote := "authorizes grants to the State of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-3», "j", some 9⟩, rules := [{ kind := .power, who := "United States", what := "grant Colorado an additional 1,000,000 acres", amt := "1,000,000 acres", scope := "Colorado", refs := [⟨UsLaw.Usc.T43.«s645», "", none⟩], quote := "authorizes grants to the State of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s2610_0_4 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2610.0-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-4», "a", some 0⟩, rules := [{ kind := .power, who := "Director of BLM", what := "approve applications provided for in this part", quote := "authority of the Secretary of the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-4», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "sign grant contract", quote := "grant contact must be signed by" },
-        { kind := .duty, who := "President", what := "approve grant contract", quote := "approved by the President." }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.150», "a", some 0⟩, rules := [{ kind := .effect, who := "BLM", what := "noncompliance warrants immediate assessments upon discovery without precluding other enforcement", quote := "Certain instances of noncompliance warrant the imposition" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.150», "b", some 1⟩, rules := [{ kind := .duty, who := "BLM", what := "issue assessments for listed violations", quote := "BLM will issue the assessments for the" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s2610_0_5 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2610.0-5»,
+noncomputable def c_s3175_20 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-5», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-5», "a", some 0⟩, rules := [{ kind := .definition, who := "Actual settler", what := "person establishing primary residence on the land", quote := "Actual settler means a person who" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-5», "b", some 1⟩, rules := [{ kind := .definition, who := "Cultivation", what := "tilling or preparing land requiring irrigation", quote := "Cultivation means tilling or otherwise preparing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-5», "c", some 2⟩, rules := [{ kind := .definition, who := "Desert lands", what := "unreclaimed lands not producing crops without irrigation", quote := "Desert lands means unreclaimed lands which" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-5», "d", some 3⟩, rules := [{ kind := .definition, who := "Economic feasibility", what := "entry capability providing economic return to settler", quote := "Economic feasibility means the capability of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-5», "e", some 4⟩, rules := [{ kind := .definition, who := "Grant contract", what := "contract between State and US setting patent terms", quote := "Grant contract means the contract between" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-5», "f", some 5⟩, rules := [{ kind := .definition, who := "Irrigation", what := "application of water for growing crops", quote := "Irrigation means the application of water" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-5», "g", some 6⟩, rules := [{ kind := .definition, who := "Ordinary agricultural crops", what := "adapted agricultural product returning fair reward", quote := "Ordinary agricultural crops means any agricultural" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-5», "h", some 7⟩, rules := [{ kind := .definition, who := "Reclamation", what := "establishment of works conducting water to land", quote := "Reclamation means the establishment of works" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-5», "i", some 8⟩, rules := [{ kind := .definition, who := "Segregation", what := "action reserving lands from public domain", refs := [⟨UsLaw.Usc.T43.«s641», "", none⟩], quote := "Segregation means the action under the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-5», "j", some 9⟩, rules := [{ kind := .definition, who := "Smallest legal subdivision", what := "quarter quarter section (40 acres)", amt := "40 acres", quote := "Smallest legal subdivision means a quarter" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s2610_0_7 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2610.0-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-7», "", none⟩, rules := [{ kind := .purpose, who := "Carey Act", what := "authorize grant and patenting of desert lands", amt := "up to 3 million acres", quote := "Carey Act authorizes the Secretary of" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.20», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "measure gas at FMP complying with standards", exc := ["approved under § 3170.6"], refs := [⟨UsLaw.Cfr.T43.«s3170.6», "", none⟩], quote := "Measurement of all gas at an FMP" }] }],
     worded := [none] }
 
-noncomputable def c_s2610_0_8 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2610.0-8»,
+noncomputable def c_s3175_30 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.30»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-8», "a", some 0⟩, rules := [{ kind := .effect, who := "lands subject to application", what := "unreclaimed desert lands capable of producing crops", quote := "lands shall be unreclaimed desert lands" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-8», "b", some 1⟩, rules := [{ kind := .effect, who := "lands subject to application", what := "nonmineral except if subject to mineral reservation", quote := "lands shall be nonmineral, except that" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-8», "c", some 2⟩, rules := [{ kind := .effect, who := "lands subject to application", what := "subject to provisions of referenced sections", quote := "subject to the provisions of §§" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2610.0-8», "d", some 3⟩, rules := [{ kind := .permission, who := "project or individual entry", what := "consist of 2 or more noncontiguous parcels", quote := "project or individual entry may consist" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "comply with all incorporated standards and material", refs := [⟨UsLaw.Cfr.T43.«s3175.30», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3175.30», "c", some 4⟩, ⟨UsLaw.Cfr.T43.«s3175.30», "d", some 13⟩, ⟨UsLaw.Cfr.T43.«s3175.30», "e", some 18⟩], quote := "Operators must comply with all incorporated standards" },
+        { kind := .duty, who := "BLM", what := "publish rule in Federal Register to enforce other edition", quote := "To enforce any edition other than that" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "b/1", some 2⟩, rules := [{ kind := .effect, who := "AGA Report No. 3 (1985)", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T43.«s3175.61», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3175.61», "b", some 6⟩, ⟨UsLaw.Cfr.T43.«s3175.80», "k", some 33⟩, ⟨UsLaw.Cfr.T43.«s3175.94», "a", some 0⟩], quote := "IBR approved for §§ 3175.61(a) and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "b/2", some 3⟩, rules := [{ kind := .effect, who := "AGA Report No. 8", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T43.«s3175.103», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3175.120», "d", some 28⟩], quote := "IBR approved for §§ 3175.103(a) and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "c/1", some 5⟩, rules := [{ kind := .effect, who := "API 14.1", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T43.«s3175.112», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3175.112», "c", some 4⟩, ⟨UsLaw.Cfr.T43.«s3175.113», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3175.114», "b", some 6⟩], quote := "IBR approved for §§ 3175.112(b) and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "c/2", some 6⟩, rules := [{ kind := .effect, who := "API 14.3.1", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T43.«s3175.31», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3175.80», "", none⟩], quote := "IBR approved for § 3175.31(a) and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "c/3", some 7⟩, rules := [{ kind := .effect, who := "API 14.3.2", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T43.«s3175.46», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3175.46», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3175.61», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3175.80», "", none⟩], quote := "IBR approved for §§ 3175.46(b) and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "c/4", some 8⟩, rules := [{ kind := .effect, who := "API 14.3.3", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T43.«s3175.94», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3175.103», "a", some 0⟩], quote := "IBR approved for §§ 3175.94(a) and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "c/5", some 9⟩, rules := [{ kind := .effect, who := "API 14.3.3 (1992)", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T43.«s3175.61», "b", some 6⟩], quote := "IBR approved for § 3175.61(b)." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "c/6", some 10⟩, rules := [{ kind := .effect, who := "API 14.5", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T43.«s3175.120», "c", some 27⟩, ⟨UsLaw.Cfr.T43.«s3175.125», "a", some 0⟩], quote := "IBR approved for §§ 3175.120(c) and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "c/7", some 11⟩, rules := [{ kind := .effect, who := "API 21.1", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T43.«s3175.100», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.101», "e", some 35⟩, ⟨UsLaw.Cfr.T43.«s3175.102», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.103», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.104», "", none⟩], quote := "IBR approved for Table 1 to § 3175.100" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "c/8", some 12⟩, rules := [{ kind := .effect, who := "API 22.2", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T43.«s3175.47», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3175.47», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3175.47», "d", some 3⟩], quote := "IBR approved for § 3175.47(b) through" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "d", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "d/1", some 14⟩, rules := [{ kind := .effect, who := "GPA 2166-05", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T43.«s3175.113», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.114», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3175.117», "a", some 0⟩], quote := "IBR approved for §§ 3175.113(c) and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "d/2", some 15⟩, rules := [{ kind := .effect, who := "GPA 2261-13", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T43.«s3175.118», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3175.118», "c", some 2⟩], quote := "IBR approved for § 3175.118(a) and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "d/3", some 16⟩, rules := [{ kind := .effect, who := "GPA 2198-03", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T43.«s3175.118», "c", some 2⟩], quote := "IBR approved for § 3175.118(c)." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "d/4", some 17⟩, rules := [{ kind := .effect, who := "GPA 2286-14", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T43.«s3175.118», "e", some 23⟩], quote := "IBR approved for § 3175.118(e)." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "e", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "e/1", some 19⟩, rules := [{ kind := .effect, who := "PRCI NX 19", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T43.«s3175.61», "b", some 6⟩], quote := "IBR approved for § 3175.61(b)." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.30», "e/2", some 20⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
-noncomputable def c_s2611_1_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2611.1-1»,
+noncomputable def c_s3175_31 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.31»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.1-1», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "file application with BLM State office", quote := "first step in obtaining segregation of" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.31», "a/1", some 1⟩, rules := [{ kind := .duty, who := "measuring equipment", what := "achieve overall flow rate uncertainty within ±3 percent", amt := "±3 percent", scope := "high-volume FMPs", quote := "must achieve an overall flow rate measurement" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.31», "a/2", some 2⟩, rules := [{ kind := .duty, who := "measuring equipment", what := "achieve overall flow rate uncertainty within ±2 percent", amt := "±2 percent", scope := "very-high-volume FMPs", quote := "must achieve an overall flow rate measurement" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.31», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.31», "a/3/i", some 4⟩, rules := [{ kind := .procedure, who := "BLM", what := "determine flowing parameters from most recent daily QTR", cond := ["available to BLM at uncertainty determination"], refs := [⟨UsLaw.Cfr.T43.«s3175.31», "a/3", some 3⟩], quote := "The average flowing parameters listed on the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.31», "a/3/ii", some 5⟩, rules := [{ kind := .procedure, who := "BLM", what := "determine flowing parameters from previous day", scope := "differential meters", refs := [⟨UsLaw.Cfr.T43.«s3175.31», "a/3", some 3⟩, ⟨UsLaw.Cfr.T43.«s3175.101», "b/4", some 11⟩], quote := "The average flowing parameters from the previous" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.31», "a/4", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "calculate uncertainty under API 14.3.1 or approved methods", refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩], quote := "The uncertainty must be calculated under API" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.31», "b/1", some 8⟩, rules := [{ kind := .duty, who := "measuring equipment", what := "achieve annual average heating value uncertainty within ±2 percent", amt := "±2 percent", scope := "high-volume FMPs", quote := "must achieve an annual average heating value" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.31», "b/2", some 9⟩, rules := [{ kind := .duty, who := "measuring equipment", what := "achieve annual average heating value uncertainty within ±1 percent", amt := "±1 percent", scope := "very-high-volume FMPs", quote := "must achieve an annual average heating value" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.31», "b/3", some 10⟩, rules := [{ kind := .procedure, who := "operator", what := "determine average annual heating value uncertainty as specified", exc := ["otherwise approved by AO"], quote := "average annual heating value uncertainty must be" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.31», "c", some 11⟩, rules := [{ kind := .duty, who := "measuring equipment", what := "achieve measurement without statistically significant bias", scope := "low-, high-, and very-high-volume FMPs", quote := "must achieve measurement without statistically significant" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.31», "d", some 12⟩, rules := [{ kind := .prohibition, who := "operator", what := "not use equipment lacking independently verifiable accuracy and validity", quote := "An operator may not use measurement" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s3175_40 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.40», "", none⟩, rules := [{ kind := .effect, who := "measurement equipment", what := "approved for use at FMPs under stated conditions", refs := [⟨UsLaw.Cfr.T43.«s3175.41», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.42», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.43», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.44», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.45», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.46», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.47», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.48», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.49», "", none⟩], quote := "The measurement equipment described in §§ 3175.41" }] }],
     worded := [none] }
 
-noncomputable def c_s2611_1_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2611.1-2»,
+noncomputable def c_s3175_41 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.41»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.1-2», "", none⟩, rules := [{ kind := .duty, who := "authorized officer", what := "evaluate suitability and availability for Carey Act", quote := "authorized officer shall evaluate the suitability" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.41», "", none⟩, rules := [{ kind := .effect, who := "flange-tapped orifice plates", what := "approved for use", cond := ["constructed, installed, operated, and maintained per § 3175.80"], refs := [⟨UsLaw.Cfr.T43.«s3175.80», "", none⟩], quote := "Flange-tapped orifice plates that are constructed" }] }],
     worded := [none] }
 
-noncomputable def c_s2611_1_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2611.1-3»,
+noncomputable def c_s3175_42 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.42»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.1-3», "", none⟩, rules := [{ kind := .duty, who := "State", what := "submit plan and contract in duplicate", cond := ["lands determined suitable and available"], quote := "State shall submit the following, in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.1-3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.1-3», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "State", what := "include report on economic feasibility and water", quote := "report on the economic feasibility of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.1-3», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "State", what := "include environmental avoidance mitigation and rehabilitation procedures", quote := "Procedures for avoiding or mitigating adverse" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.1-3», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "State", what := "include certified map showing major irrigation works", quote := "map in sufficient detail to show" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.1-3», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "State", what := "include additional plan data required by officer", quote := "Additional data concerning the specifics of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.1-3», "b", some 5⟩, rules := [{ kind := .procedure, who := "State", what := "file signed duplicate grant contract with authority", quote := "grant contract in a form prescribed" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s2611_1_4 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2611.1-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.1-4», "a", some 0⟩, rules := [{ kind := .power, who := "authorized officer", what := "approve plan and modify plan in agreement", quote := "authorized officer may approve the plan." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.1-4», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "sign grant contract", when := "upon approval of plan", quote := "grant contract may be signed by" },
-        { kind := .duty, who := "Secretary of the Interior", what := "publish notice of contract and segregation", when := "contract signed", quote := "notice that the contract has been" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.1-4», "c", some 2⟩, rules := [{ kind := .effect, who := "contract", what := "not final and binding until approved", quote := "contract is not final and binding" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.1-4», "d", some 3⟩, rules := [{ kind := .permission, who := "State", what := "enter lands for reclamation and residency", when := "after plan approved and contract approved", quote := "lands may be entered by the" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s2611_1_5 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2611.1-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.1-5», "", none⟩, rules := [{ kind := .effect, who := "Carey Act applications", what := "have priority over later filed agricultural applications", refs := [⟨UsLaw.Cfr.T43.«s2611.1-1», "", none⟩, ⟨UsLaw.Cfr.T43.«s2611.1-3», "", none⟩], quote := "shall have priority over any subsequently" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.42», "", none⟩, rules := [{ kind := .effect, who := "chart recorders", what := "approved for low-volume and very-low-volume FMPs only", cond := ["installed, operated, maintained per § 3175.90"], refs := [⟨UsLaw.Cfr.T43.«s3175.90», "", none⟩], quote := "Chart recorders used in conjunction with" },
+        { kind := .prohibition, who := "operator", what := "not use chart recorders for high-volume or very-high-volume FMPs", quote := "are not approved for high-volume or" }] }],
     worded := [none] }
 
-noncomputable def c_s2611_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2611.2»,
+noncomputable def c_s3175_43 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.43»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.2», "a", some 0⟩, rules := [{ kind := .right, who := "the States", what := "cause segregated lands to be reclaimed", when := "within 10 years of contract signing", quote := "States are allowed 10 years" },
-        { kind := .power, who := "State Director", what := "extend period for up to 5 years", cond := ["State fails to reclaim within 10 years"], quote := "State Director may, in his discretion, extend" },
-        { kind := .power, who := "State Director", what := "restore lands to public domain", cond := ["State fails to reclaim within period"], quote := "restore the lands to the public domain" },
-        { kind := .power, who := "State Director", what := "extend actual construction commencement period", amt := "up to 3 years", quote := "further period not exceeding 3 years" },
-        { kind := .power, who := "State Director", what := "restore lands to public domain", cond := ["construction not commenced within allowed period"], quote := "restore the lands to the public domain." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.2», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit extension applications to State Director", quote := "must be submitted to the State Director." },
-        { kind := .procedure, who := "State Director", what := "entertain extension application only on specified showing", quote := "will be entertained only upon the showing" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.43», "a", some 0⟩, rules := [{ kind := .effect, who := "transducer", what := "approved for differential meters at high/very-high FMPs", cond := ["type-tested, documentation submitted, and BLM-approved"], refs := [⟨UsLaw.Cfr.T43.«s3175.43», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s3175.43», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s3175.43», "a/3", some 3⟩, ⟨UsLaw.Cfr.T43.«s3175.130», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.134», "", none⟩], quote := "A transducer of a specific make, model" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.43», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.43», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.43», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.43», "b", some 4⟩, rules := [{ kind := .effect, who := "existing transducer", what := "approved for continued use at FMP", cond := ["supporting data submitted to PMT and BLM-approved"], when := "in use before January 17, 2017", refs := [⟨UsLaw.Cfr.T43.«s3175.43», "b/1", some 5⟩, ⟨UsLaw.Cfr.T43.«s3175.43», "b/2", some 6⟩], quote := "in use at an FMP before" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.43», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.43», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.43», "c", some 7⟩, rules := [{ kind := .effect, who := "transducers", what := "approved for use at very-low- and low-volume FMPs", quote := "All transducers are approved for use at" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s2611_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2611.3»,
+noncomputable def c_s3175_44 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.44»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2611.3», "", none⟩, rules := [{ kind := .duty, who := "proposed constructor", what := "file application for right-of-way separately", cond := ["facilities located on non-applied public lands"], refs := [⟨UsLaw.Usc.T43.«s1761», "", none⟩], quote := "shall be filed separately by the proposed constructor." },
-        { kind := .duty, who := "Bureau of Land Management", what := "approve rights-of-way simultaneously with plan approval", quote := "Rights-of-way shall be approved simultaneously" },
-        { kind := .effect, who := "right-of-way approval", what := "conditioned on approval of the contract", quote := "conditioned on approval of the contract." }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.44», "a", some 0⟩, rules := [{ kind := .effect, who := "flow computer and software", what := "approved for high- and very-high-volume FMPs", cond := ["documentation submitted, type-tested, and BLM-approved"], refs := [⟨UsLaw.Cfr.T43.«s3175.44», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s3175.44», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s3175.44», "a/3", some 3⟩, ⟨UsLaw.Cfr.T43.«s3175.44», "b", some 4⟩, ⟨UsLaw.Cfr.T43.«s3175.140», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.144», "", none⟩], quote := "A flow computer of a particular make" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.44», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.44», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.44», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.44», "b/1", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "type-test software revisions affecting flow rate, volume, or heating value", scope := "high- and very-high-volume FMPs", refs := [⟨UsLaw.Cfr.T43.«s3175.140», "", none⟩], quote := "Software revisions that affect or have the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.44», "b/2", some 6⟩, rules := [{ kind := .exemption, who := "operator", what := "exempt from type-testing for non-affecting software revisions", refs := [⟨UsLaw.Cfr.T43.«s3175.44», "b/1", some 5⟩], quote := "are not required to be type-tested" },
+        { kind := .duty, who := "operator", what := "provide list of versions and change descriptions to BLM", cond := ["software revisions do not affect flow calculations"], quote := "operator must provide the BLM with a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.44», "c", some 7⟩, rules := [{ kind := .effect, who := "software versions", what := "approved for use at low- and very-low-volume FMPs", exc := ["otherwise required by BLM"], quote := "All software versions are approved for use" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7] }
+
+noncomputable def c_s3175_45 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.45», "", none⟩, rules := [{ kind := .effect, who := "gas chromatographs", what := "approved for use", cond := ["meeting standards in §§ 3175.117 and 3175.118"], refs := [⟨UsLaw.Cfr.T43.«s3175.117», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.118», "", none⟩], quote := "GCs that meet the standards in" }] }],
     worded := [none] }
 
-noncomputable def c_s2612_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2612.1»,
+noncomputable def c_s3175_46 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.46»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2612.1», "", none⟩, rules := [{ kind := .duty, who := "State", what := "file list of lands and officer certificate", when := "patents are desired for segregated lands", quote := "State shall file in the BLM State Office" },
-        { kind := .duty, who := "State", what := "include assignees names, tracts, and cultivation certification", cond := ["patents to issue directly to assignees"], quote := "list shall include their names" },
-        { kind := .duty, who := "State", what := "fully state unreclaimable portions", cond := ["portions cannot be reclaimed"], quote := "nature, extent, location, and area" },
-        { kind := .duty, who := "State", what := "relinquish legal subdivision", cond := ["under 5 acres reclaimable and nonessential"], quote := "legal subdivision must be relinquished" },
-        { kind := .effect, who := "legal subdivision", what := "restored to public domain per published notice", cond := ["under 5 acres reclaimable and nonessential"], quote := "shall be restored to the public domain" }] }],
-    worded := [none] }
-
-noncomputable def c_s2612_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2612.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2612.2», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "accompany patent list with duplicate publication notice", when := "list for patents is filed", quote := "" },
-        { kind := .duty, who := "State", what := "publish notice weekly for 5 consecutive weeks", quote := "State shall cause this notice to be published" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2612.2», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "file proof of publication and payment", when := "at expiration of publication period", quote := "State shall file in the State Office" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s2612_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2612.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2612.3», "", none⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "take required action and patent qualifying tracts", when := "upon receipt of proof of publication", quote := "all tracts that are free from valid protest" },
-        { kind := .duty, who := "State", what := "assure lands are cultivated and settled", cond := ["patent issues to the State"], quote := "responsibility of the State to assure" },
-        { kind := .power, who := "United States", what := "take action to revest title", cond := ["State fails to dispose properly within 5 years"], quote := "action may be taken to revest title" }] }],
-    worded := [none] }
-
-noncomputable def c_s2613_0_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2613.0-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2613.0-3», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "allow preference right of entry to entryman", when := "upon restoration of Carey Act lands", refs := [⟨UsLaw.Usc.T43.«s644», "", none⟩], quote := "Secretary is authorized, in his discretion, to allow" }] }],
-    worded := [none] }
-
-noncomputable def c_s2613_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2613.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2613.1», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "ascertain status of State Carey Act entries", when := "prior to restoration of segregated lands", quote := "Bureau of Land Management shall ascertain" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2613.1», "b", some 1⟩, rules := [{ kind := .effect, who := "Act of February 14, 1920", what := "inapplicable to restoration of lands", cond := ["no entries under State law"], refs := [⟨UsLaw.Usc.T43.«s644», "", none⟩], quote := "shall not be considered applicable to the restoration" },
-        { kind := .procedure, who := "Bureau of Land Management", what := "restore lands as provided in published notice", cond := ["no entries under State law"], quote := "Lands shall be restored as provided" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2613.1», "c", some 2⟩, rules := [{ kind := .power, who := "authorized officer", what := "limit filings in restoration order to preference rights", cond := ["entries under State law exist"], refs := [⟨UsLaw.Usc.T43.«s644», "", none⟩], quote := "authorized officer may, in his discretion, allow" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s2613_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2613.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2613.2», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "file application within 90 days of order", refs := [⟨UsLaw.Usc.T43.«s644», "", none⟩], quote := "shall be filed within 90 days" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2613.2», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit sworn application on approved form showing qualifications", quote := "Applications shall be on a form approved" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2613.2», "c", some 2⟩, rules := [{ kind := .definition, who := "qualified applicant", what := "good faith entryman seeking title under Carey Act", refs := [⟨UsLaw.Usc.T43.«s644», "", none⟩], quote := "applies only to cases of entries" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2613.2», "d", some 3⟩, rules := [{ kind := .definition, who := "not qualified applicant", what := "entryman whose entry was canceled or forfeited", exc := ["failure resulted from project elimination"], refs := [⟨UsLaw.Usc.T43.«s644», "", none⟩], quote := "does not apply to cases where" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s2613_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2613.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2613.3», "", none⟩, rules := [{ kind := .procedure, who := "approved applicant", what := "submit application for entry within 90 days", quote := "such person shall have 90 days" },
-        { kind := .right, who := "approved applicant", what := "preference right of entry under other law", cond := ["lands determined suitable for entry"], quote := "entitled to a preference right of entry" }] }],
-    worded := [none] }
-
-noncomputable def c_s2621_0_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2621.0-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.0-2», "", none⟩, rules := [{ kind := .effect, who := "school grant", what := "attaches on survey acceptance or later admission date", quote := "attach to a school sections on the date" },
-        { kind := .right, who := "State", what := "indemnity for school lands appropriated before grant attaches", quote := "State is entitled to indemnity therefor" }] }],
-    worded := [none] }
-
-noncomputable def c_s2621_0_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2621.0-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.0-3», "a", some 0⟩, rules := [{ kind := .power, who := "public land States except Alaska", what := "select equal acreage indemnity lands or mineral estate", refs := [⟨UsLaw.Usc.T43.«s851», "", none⟩, ⟨UsLaw.Usc.T43.«s852», "", none⟩], quote := "authorize the public land States except Alaska" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.0-3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.0-3», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "State", what := "select mineral lands", exc := ["selection made as indemnity for mineral lands"], quote := "No lands mineral in character may be selected" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.0-3», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "State", what := "select producing oil or gas field lands", exc := ["selection made for lands on such structure"], quote := "No lands on a known geologic structure" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.0-3», "c", some 4⟩, rules := [{ kind := .permission, who := "State", what := "select lands subject to mineral lease", cond := ["lands nonproducing and otherwise available"], quote := "lands subject to a mineral lease or permit" },
-        { kind := .permission, who := "State", what := "select designated mineral lands with federal mineral reservation", quote := "permits the selection of lands withdrawn, classified" },
-        { kind := .prohibition, who := "State", what := "select withdrawn or reserved lands generally", quote := "does not permit the selection of withdrawn" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.0-3», "d", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "set principles of adjustment for fractional townships", refs := [⟨UsLaw.Usc.T43.«s852», "b", some 6⟩], quote := "sets forth the principles of adjustment" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s2621_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2621.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.1», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "file selection application and petition on approved forms", exc := ["lands already classified and opened"], quote := "Applications for selection must be made" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.1», "b", some 1⟩, rules := [{ kind := .duty, who := "selecting agent of the State", what := "file duplicate selection applications in proper office", quote := "will be made by the proper selecting" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.1», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.1», "c/1", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "accompany application with reference to 1958 Act", quote := "reference to the Act of August 27, 1958" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.1», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.1», "c/2/i", some 5⟩, rules := [{ kind := .duty, who := "selecting agent", what := "certify facts regarding medicinal or hot springs", exc := ["application involves mineral estate only"], quote := "All facts relative to medicinal or hot springs" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.1», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "selecting agent", what := "certify indemnity not previously granted or pending", quote := "That indemnity has not been previously granted" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.1», "c/3", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "submit statement describing mineral character of subdivisions", quote := "statement describing the mineral or nonmineral character" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.1», "c/4", some 8⟩, rules := [{ kind := .duty, who := "school land officer", what := "certify no instrument incumbering base land issued", quote := "certificate by the officer or officers charged" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.1», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.1», "d/1", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "describe lands according to survey plats or rules", quote := "selected land and base lands must be described" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.1», "d/2", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "assign separate bases prior to final approval", quote := "separate base or bases shall be assigned." },
-        { kind := .effect, who := "base assignment", what := "elects indemnity and waives rights to subdivision", quote := "Assignment of the smallest actual or probable legal" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.1», "d/3", some 12⟩, rules := [{ kind := .effect, who := "protracted section", what := "considered smallest legal subdivision for unsurveyed land", exc := ["State Director finds otherwise"], quote := "protracted section shall be considered to be" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.1», "d/4", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "specifically state cause of loss of base lands", quote := "cause of loss of the base lands" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s2621_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2621.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.2», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "publish adverse claims notice at own expense", quote := "State will be required to publish once" },
-        { kind := .duty, who := "protestant", what := "serve objections on State and file evidence", quote := "protestant must serve on the State" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.2», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "file publisher statement and copy of notice", quote := "State must file a statement of the publisher" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s2621_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2621.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "issue certifications for approved selections", quote := "Certifications will be issued for all selections" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.3», "b", some 1⟩, rules := [{ kind := .effect, who := "State", what := "succeed to position of United States under lease", cond := ["all lands in lease certified to State"], quote := "State shall succeed to the position of" },
-        { kind := .effect, who := "United States", what := "retain leased minerals for lease duration", cond := ["portion of leased lands certified to State"], quote := "United States shall retain for the duration" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s2621_4 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2621.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.4», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized officer", what := "reject application for selection of unsurveyed lands", cond := ["survey costs grossly excessive or administration impaired"], quote := "authorized officer will reject any application" },
-        { kind := .definition, who := "remaining public lands", what := "public lands from which applied lands separated", quote := "term remaining public lands means" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2621.4», "b", some 1⟩, rules := [{ kind := .effect, who := "unsurveyed land selection applications", what := "subject to subpart 2400 provisions", quote := "subject to the provisions of subpart 2400." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s2622_0_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2622.0-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2622.0-1», "a", some 0⟩, rules := [{ kind := .other, who := "/us/cfr/t43/pt2620/s2622", what := "quantity and special grants to non-Alaska States", quote := "apply generally to quantity and special grants" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2622.0-1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2622.0-1», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "quantity and special grant selections", what := "exempt from base land and mineral estate rules", refs := [⟨UsLaw.Cfr.T43.«s2621.1», "c/4", some 8⟩, ⟨UsLaw.Cfr.T43.«s2621.1», "d/3", some 12⟩, ⟨UsLaw.Cfr.T43.«s2621.1», "d/4", some 13⟩, ⟨UsLaw.Cfr.T43.«s2621.4», "b", some 1⟩], quote := "base lands and to mineral estate do not apply." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2622.0-1», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "follow modified selection rules for quantity grants", refs := [⟨UsLaw.Cfr.T43.«s2621.1», "", none⟩], quote := "modified to require reference to the appropriate" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s2622_0_8 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2622.0-8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2622.0-8», "", none⟩, rules := [{ kind := .permission, who := "State", what := "make selections from vacant unappropriated nonmineral surveyed lands", scope := "quantity and special grants", quote := "Selections made in satisfaction of quantity" },
-        { kind := .permission, who := "State", what := "select withdrawn mineral lands with mineral reservation", quote := "States may select lands which are withdrawn" }] }],
-    worded := [none] }
-
-noncomputable def c_s2623_0_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2623.0-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.0-3», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "extend school section grants to mineral sections", refs := [⟨UsLaw.Usc.T43.«s870», "", none⟩], quote := "extended to embrace numbered school sections" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.0-3», "b", some 1⟩, rules := [{ kind := .other, who := "/us/cfr/t43/pt2620/s2623", what := "named Western States and Florida school sections", quote := "beneficiaries of this grant are the States" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.0-3», "c", some 2⟩, rules := [{ kind := .other, who := "/us/cfr/t43/pt2620/s2623", what := "school sections known to be mineral on effective date", quote := "applies to school-section lands known" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.0-3», "d", some 3⟩, rules := [{ kind := .effect, who := "prior administrative mineral exception decisions", what := "do not prevent title vesting under 1927 Act", quote := "do not, of themselves, prevent" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.0-3», "e", some 4⟩, rules := [{ kind := .effect, who := "mineral section grant", what := "vests title in States subject to adverse rights", refs := [⟨UsLaw.Usc.T43.«s870», "a", some 0⟩], quote := "title to such numbered mineral sections shall vest" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s2623_0_7 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2623.0-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.0-7», "", none⟩, rules := [{ kind := .other, who := "user", what := "cross reference to national parks and petroleum reserves", quote := "For national forests and national parks" }] }],
-    worded := [none] }
-
-noncomputable def c_s2623_0_8 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2623.0-8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.0-8», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Act of January 25, 1927", what := "does not affect State rights under other grants", refs := [⟨UsLaw.Usc.T43.«s871», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.0-8», "a/2", some 2⟩, rules := [{ kind := .permission, who := "States", what := "may assign new base or withdraw pending unapproved selections", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.0-8», "b/1", some 4⟩, rules := [{ kind := .effect, who := "Act of January 25, 1927", what := "excludes existing reservations, waterpower lands, suits, and Alaska", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.0-8», "b/2", some 5⟩, rules := [{ kind := .effect, who := "Act of January 25, 1927", what := "excludes school-section lands in reservations, waterpower, suits, Alaska", refs := [⟨UsLaw.Cfr.T43.«s2623.4», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.0-8», "b/3", some 6⟩, rules := [{ kind := .definition, who := "existing reservation", what := "includes Indian, military, naval, forest reserves and Executive withdrawals", refs := [⟨UsLaw.Usc.T43.«s142», "", none⟩], quote := "" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6] }
-
-noncomputable def c_s2623_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2623.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.1», "", none⟩, rules := [{ kind := .effect, who := "grant of school lands in place", what := "vests title upon statute approval, admission, or survey acceptance", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s2623_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2623.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.2», "a", some 0⟩, rules := [{ kind := .procedure, who := "BLM", what := "adjudicates adverse mineral school-section claims and attaches grant upon cancellation", refs := [⟨UsLaw.Cfr.T43.«s2623.0-8», "b/1", some 4⟩], quote := "" }] }],
-    worded := [some 0] }
-
-noncomputable def c_s2623_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2623.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.3», "a", some 0⟩, rules := [{ kind := .duty, who := "States", what := "must reserve coal and minerals and forfeit lands unlawfully disposed", refs := [⟨UsLaw.Cfr.T43.«s2623.3», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.3», "b", some 1⟩, rules := [{ kind := .duty, who := "States", what := "must dispose of granted lands and minerals per statutory restrictions", refs := [⟨UsLaw.Cfr.T43.«s2623.3», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s2623_4 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2623.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.4», "a", some 0⟩, rules := [{ kind := .effect, who := "Act of January 25, 1927", what := "excludes mineral school sections embraced within existing reservations", refs := [⟨UsLaw.Usc.T43.«s870», "", none⟩, ⟨UsLaw.Usc.T43.«s871», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.4», "b", some 1⟩, rules := [{ kind := .effect, who := "grant to State", what := "becomes effective upon restoration of lands from reservation", refs := [⟨UsLaw.Usc.T43.«s870», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2623.4», "c", some 2⟩, rules := [{ kind := .duty, who := "adjudicator", what := "must govern adjudications of State school title by 1932 Act", refs := [⟨UsLaw.Cfr.T43.«s2623.4», "b", some 1⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s2625_0_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2625.0-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2625.0-3», "a", some 0⟩, rules := [{ kind := .other, who := "States", what := "elect method for designating swamp lands granted under 1850 Act", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2625.0-3», "b", some 1⟩, rules := [{ kind := .effect, who := "swamp land grant", what := "operates as grant in praesenti", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2625.0-3», "c", some 2⟩, rules := [{ kind := .effect, who := "Act of September 28, 1850", what := "did not grant swamp lands to subsequently admitted States", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2625.0-3», "d", some 3⟩, rules := [{ kind := .effect, who := "State and Government", what := "are bound by elected field notes and plats of survey", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2625.0-3», "e", some 4⟩, rules := [{ kind := .effect, who := "Swamp-Land Acts", what := "contain no exception or reservation of mineral lands", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s2625_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2625.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2625.1», "a", some 0⟩, rules := [{ kind := .duty, who := "BLM", what := "must compare selected lands with records and approve nonconflicting lists", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2625.1», "b", some 1⟩, rules := [{ kind := .duty, who := "BLM", what := "must transmit approved list to governor and district authorizing officer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2625.1», "c", some 2⟩, rules := [{ kind := .duty, who := "BLM", what := "must issue patents for nonconflicting lands upon governor's request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2625.1», "d", some 3⟩, rules := [{ kind := .effect, who := "certified copy of list", what := "has force and effect of patent for Louisiana", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s2625_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2625.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2625.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2625.2», "a", some 0⟩, rules := [{ kind := .duty, who := "BLM", what := "must reject adverse applications unless accompanied by non-swamp showing", cond := ["swamp-land claims based on survey returns"], scope := "States using survey returns", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2625.2», "b", some 1⟩, rules := [{ kind := .procedure, who := "adverse applicant", what := "must support claim by sworn statement corroborated by two witnesses", refs := [⟨UsLaw.Cfr.T43.«s2625.2», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2625.2», "c", some 2⟩, rules := [{ kind := .procedure, who := "BLM", what := "may receive and suspend junior applications supported by corroborated affidavits", scope := "States not using survey returns", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2625.2», "d", some 3⟩, rules := [{ kind := .procedure, who := "BLM", what := "must apply contest Rules of Practice where hearings are ordered", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.46», "", none⟩, rules := [{ kind := .duty, who := "BLM", what := "list approved isolating flow conditioners on www.blm.gov", quote := "The BLM will list on www.blm.gov" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.46», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "perform testing at unaffiliated qualified test facility", quote := "All testing required under this section must" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.46», "b", some 1⟩, rules := [{ kind := .duty, who := "operator or manufacturer", what := "test flow conditioner under API 14.3.2 Annex D", refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩], quote := "The operator or manufacturer must test the" },
+        { kind := .duty, who := "operator or manufacturer", what := "submit all test data to the BLM", quote := "submit all test data to the BLM." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.46», "c", some 2⟩, rules := [{ kind := .duty, who := "PMT", what := "review test data and recommend approval status to BLM", refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩], quote := "The PMT will review the test data" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.46», "d", some 3⟩, rules := [{ kind := .power, who := "BLM", what := "add approved make, model, and conditions to website", cond := ["approved"], quote := "the BLM will add the approved make" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s2627_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2627.1»,
+noncomputable def c_s3175_47 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.47»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.1», "a", some 0⟩, rules := [{ kind := .right, who := "State of Alaska", what := "may select up to 800,000 acres for community purposes", when := "within 25 years after January 3, 1959", amt := "800,000 acres", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.1», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "must accompany national forest selection with Agriculture approval statement", refs := [⟨UsLaw.Cfr.T43.«s2627.3», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s2627.3», "b", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.1», "c", some 2⟩, rules := [{ kind := .duty, who := "authorized officer of BLM", what := "must approve selection outside national forests satisfying expansion or community criteria", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.47», "", none⟩, rules := [{ kind := .effect, who := "make, model, and size of differential primary device", what := "approved for use", cond := ["listed at www.blm.gov", "installed, operated, and maintained per conditions"], quote := "approved for use if it" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.47», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "perform testing at qualified test facility not affiliated with manufacturer", refs := [⟨UsLaw.Cfr.T43.«s3175.47», "", none⟩], quote := "must be performed at a qualified" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.47», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "test primary device under API 22.2", refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩], quote := "must be tested under API 22.2" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.47», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "submit all required test data under API 22.2 to BLM", exc := ["manufacturer submits such information"], refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩], quote := "operator must submit to the BLM" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.47», "d", some 3⟩, rules := [{ kind := .duty, who := "PMT", what := "review test data and make recommendation to BLM", refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.31», "c", some 11⟩, ⟨UsLaw.Cfr.T43.«s3175.31», "d", some 12⟩], quote := "PMT will review the test" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.47», "e", some 4⟩, rules := [{ kind := .duty, who := "BLM", what := "add approved make, model, and conditions to list at www.blm.gov", cond := ["primary device is approved by BLM"], quote := "BLM will add the approved" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s2627_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2627.2»,
+noncomputable def c_s3175_48 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.48»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.2», "a", some 0⟩, rules := [{ kind := .right, who := "State of Alaska", what := "may select unsatisfied portion of 100,000 acres for University", amt := "100,000 acres", refs := [⟨UsLaw.Usc.T43.«s852», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.2», "b/1", some 2⟩, rules := [{ kind := .duty, who := "selecting agent of Alaska", what := "must file selection application in proper district office", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.2», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "must give notice and publication of selection", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.2», "b/3", some 4⟩, rules := [{ kind := .duty, who := "selecting agent of Alaska", what := "must include statutory reference and state law certificate in list", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.2», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "selecting agent of Alaska", what := "must not select more than 6,400 acres in one list", amt := "6,400 acres", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.2», "b/5", some 6⟩, rules := [{ kind := .duty, who := "selecting agent of Alaska", what := "must certify total selected acreage does not exceed 100,000 acres", amt := "100,000 acres", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.2», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.2», "c/1", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "must show lands are unoccupied, unimproved, unappropriated, and non-mineral", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.2», "c/2", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "must show land does not extend over 160 rods along shore", amt := "160 rods", refs := [⟨UsLaw.Cfr.T43.«s2094.2», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.2», "c/3", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "must state all facts regarding medicinal, hot springs, or other waters", quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.48», "", none⟩, rules := [{ kind := .effect, who := "make, model, and size of linear measurement device", what := "approved for use", cond := ["listed at www.blm.gov", "installed, operated, and maintained per conditions"], quote := "approved for use if it" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.48», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "test device at qualified facility not affiliated with manufacturer", quote := "must be tested at a qualified" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.48», "b", some 1⟩, rules := [{ kind := .duty, who := "operator or manufacturer", what := "submit to BLM all test data required by PMT", quote := "operator or manufacturer must submit" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.48», "c", some 2⟩, rules := [{ kind := .duty, who := "PMT", what := "review test data and make recommendation to BLM", refs := [⟨UsLaw.Cfr.T43.«s3175.31», "c", some 11⟩, ⟨UsLaw.Cfr.T43.«s3175.31», "d", some 12⟩], quote := "PMT will review the test" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.48», "d", some 3⟩, rules := [{ kind := .duty, who := "BLM", what := "add approved make, model, and conditions to list at www.blm.gov", cond := ["linear measurement device is approved"], quote := "BLM will add the approved" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s2627_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2627.3»,
+noncomputable def c_s3175_49 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.49»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.3», "a/1", some 1⟩, rules := [{ kind := .right, who := "State of Alaska", what := "select up to 102,550,000 acres of vacant unappropriated unreserved public lands", when := "within 25 years from January 3, 1959", amt := "102,550,000 acres", scope := "Alaska", quote := "grants to the State of Alaska the right" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.3», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "State of Alaska", what := "not make selection north and west of line", exc := ["approved by President or designated representative"], scope := "Alaska", quote := "no selection shall be made in the area" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.3», "b/1", some 4⟩, rules := [{ kind := .effect, who := "Mineral leasing act leases", what := "withdraw subject lands from State selection", scope := "Alaska", quote := "shall have the effect of withdrawing the lands" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.3», "b/2", some 5⟩, rules := [{ kind := .permission, who := "State of Alaska", what := "select vacant unappropriated unreserved public lands", scope := "Alaska", quote := "the State may select any vacant, unappropriated" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.3», "b/3", some 6⟩, rules := [{ kind := .duty, who := "authorized officer of BLM", what := "issue patents for approved selections", when := "exterior boundaries officially surveyed", scope := "Alaska", quote := "Patents will be issued for all selections approved" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.3», "b/4", some 7⟩, rules := [{ kind := .effect, who := "patent", what := "convey all mineral deposits and outstanding lease interests to State", cond := ["State selects all lands in mineral lease"], scope := "Alaska", quote := "patent issued under the act will convey" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.3», "ii", some 8⟩, rules := [{ kind := .effect, who := "patent", what := "reserve minerals subject to lease to United States", cond := ["State selects portion of lands under lease"], scope := "Alaska", quote := "patent issued under the act shall reserve" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.3», "ii/i", some 9⟩, rules := [{ kind := .procedure, who := "State selecting agent", what := "include reference to Act and cumulative acreage statement in application", amt := "102,550,000 acres", scope := "Alaska", quote := "A reference to the Act of July 7" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.3», "ii/ii", some 10⟩, rules := [{ kind := .procedure, who := "State selecting agent", what := "include certified statements regarding authority, acreage, occupancy, and shoreline", scope := "Alaska", quote := "A certificate by the selecting agent showing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.3», "ii/iii", some 11⟩, rules := [{ kind := .procedure, who := "State selecting agent", what := "provide legal description from official survey plats", cond := ["selected lands are surveyed"], scope := "Alaska", quote := "legal description of the lands in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.3», "ii/iv", some 12⟩, rules := [{ kind := .procedure, who := "State selecting agent", what := "describe unsurveyed lands by approved protraction diagrams", cond := ["unsurveyed and protraction diagrams exist"], scope := "Alaska", quote := "such description is required" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.3», "ii/v", some 13⟩, rules := [{ kind := .procedure, who := "State selecting agent", what := "provide land description and duplicate maps", cond := ["unsurveyed and no protraction diagrams"], scope := "Alaska", quote := "a description of the lands and a map" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.3», "ii/d", some 14⟩, rules := [{ kind := .power, who := "State of Alaska", what := "execute conditional leases and sales of tentatively approved selections", when := "selection tentatively approved by authorized officer", scope := "Alaska", quote := "State is authorized to execute conditional leases" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.49», "", none⟩, rules := [{ kind := .effect, who := "accounting system name and version", what := "approved for reporting logs and records to BLM", cond := ["listed at www.blm.gov", "compatible with flow computer make and model"], quote := "approved for use in reporting" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.49», "a", some 0⟩, rules := [{ kind := .duty, who := "operator or vendor", what := "submit daily QTRs from accounting system and flow computer to BLM", amt := "at least 6 consecutive monthly reporting periods", refs := [⟨UsLaw.Cfr.T43.«s3175.104», "a", some 0⟩], quote := "operator or vendor must submit" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.49», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "submit hourly QTRs from accounting system and flow computer to BLM", exc := ["vendor submits on behalf of operator"], amt := "at least 15 consecutive daily reporting periods", refs := [⟨UsLaw.Cfr.T43.«s3175.104», "a", some 0⟩], quote := "operator must submit hourly QTRs" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.49», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "submit at least 10 configuration logs to BLM", exc := ["vendor submits on behalf of operator"], amt := "10 logs; span of at least 6 months", refs := [⟨UsLaw.Cfr.T43.«s3175.104», "b", some 4⟩], quote := "operator must submit at least" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.49», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "submit event log containing at least 50 events to BLM", exc := ["vendor submits on behalf of operator"], amt := "at least 50 events", refs := [⟨UsLaw.Cfr.T43.«s3175.104», "c", some 9⟩], quote := "operator must submit an event" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.49», "e", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "submit alarm log containing at least 50 alarm conditions to BLM", exc := ["vendor submits on behalf of operator"], amt := "at least 50 alarm conditions", refs := [⟨UsLaw.Cfr.T43.«s3175.104», "d", some 10⟩], quote := "operator must submit an alarm" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.49», "f", some 5⟩, rules := [{ kind := .power, who := "BLM", what := "require additional tests and records to determine software compliance", refs := [⟨UsLaw.Cfr.T43.«s3175.104», "a", some 0⟩], quote := "BLM may require additional tests" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.49», "g", some 6⟩, rules := [{ kind := .duty, who := "operator or vendor", what := "provide unedited records retrieved directly from flow computer", refs := [⟨UsLaw.Cfr.T43.«s3175.49», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3175.49», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3175.49», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3175.49», "d", some 3⟩], quote := "records retrieved directly from the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.49», "h", some 7⟩, rules := [{ kind := .duty, who := "operator or vendor", what := "include edited and unedited versions for records retrieved from accounting system", refs := [⟨UsLaw.Cfr.T43.«s3175.49», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3175.49», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3175.49», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3175.49», "d", some 3⟩], quote := "records retrieved from the accounting" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.49», "h/i", some 8⟩, rules := [{ kind := .duty, who := "BLM", what := "approve accounting system name and version and add to list", cond := ["requirements of (1) and (2) are met"], refs := [⟨UsLaw.Cfr.T43.«s3175.49», "h/i/1", some 9⟩, ⟨UsLaw.Cfr.T43.«s3175.49», "h/i/2", some 10⟩], quote := "BLM will approve the accounting" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.49», "h/i/1", some 9⟩, rules := [{ kind := .effect, who := "BLM", what := "finds no significant discrepancies comparing direct and unedited records", quote := "there are no significant discrepancies" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.49», "h/i/2", some 10⟩, rules := [{ kind := .effect, who := "BLM", what := "finds edited records indicate changes and reasons and are distinguishable", quote := "all changes are clearly indicated" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s2627_4 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2627.4»,
+noncomputable def c_s3175_60 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.60»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.4», "a/1", some 1⟩, rules := [{ kind := .right, who := "State of Alaska", what := "preferred right of selection during at least 90-day period", when := "upon revocation of withdrawal order", amt := "not less than 90 days", scope := "Alaska", refs := [⟨UsLaw.Cfr.T43.«s2627.3», "a", some 0⟩], quote := "preferred right of selection under the acts" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.4», "a/2", some 2⟩, rules := [{ kind := .effect, who := "revocation order", what := "not provide preference", cond := ["State selecting agent files written waiver"], scope := "Alaska", refs := [⟨UsLaw.Cfr.T43.«s2627.4», "a/1", some 1⟩], quote := "order affecting such revocation will not provide" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.4», "b", some 3⟩, rules := [{ kind := .effect, who := "State application", what := "segregate desired lands from appropriations", exc := ["State fails to publish notice within 60 days"], scope := "Alaska", refs := [⟨UsLaw.Cfr.T43.«s2627.4», "c", some 4⟩], quote := "Lands desired by the State under the regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.4», "c/1", some 5⟩, rules := [{ kind := .duty, who := "State of Alaska", what := "publish adverse claims notice once weekly for five consecutive weeks", quote := "State will be required to publish once a week" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2627.4», "c/2", some 6⟩, rules := [{ kind := .duty, who := "State of Alaska", what := "file publisher statement and published notice copy", scope := "Alaska", quote := "State must file a statement of the publisher" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "comply with subpart requirements upon installation for new FMPs", exc := ["allowed in paragraphs (a)(2) through (4)"], when := "on or after January 17, 2017", refs := [⟨UsLaw.Cfr.T43.«s3175.60», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s3175.60», "a/3", some 3⟩, ⟨UsLaw.Cfr.T43.«s3175.60», "a/4", some 4⟩], quote := "must comply with all of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "comply with gas analysis reporting requirements", when := "beginning January 17, 2019", refs := [⟨UsLaw.Cfr.T43.«s3175.120», "e", some 29⟩, ⟨UsLaw.Cfr.T43.«s3175.120», "f", some 30⟩], quote := "requirements of § 3175.120(e) and (f)" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "comply with sampling frequency requirements", when := "starting January 17, 2019", scope := "high- and very-high-volume FMPs", refs := [⟨UsLaw.Cfr.T43.«s3175.115», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3175.110», "", none⟩], quote := "High- and very-high-volume FMPs must" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "a/4", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "obtain equipment approvals", when := "after January 17, 2019", refs := [⟨UsLaw.Cfr.T43.«s3175.43», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.44», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.46», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.47», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.48», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.49», "", none⟩], quote := "Equipment approvals required in §§" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "b/1", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "comply with subpart requirements within specified timeframes for existing FMPs", exc := ["allowed in § 3175.61"], refs := [⟨UsLaw.Cfr.T43.«s3175.61», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.60», "b/2", some 7⟩, ⟨UsLaw.Cfr.T43.«s3175.60», "b/3", some 11⟩, ⟨UsLaw.Cfr.T43.«s3175.60», "b/4", some 12⟩], quote := "must comply with the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "b/2/i", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "comply with subpart requirements except as specified", when := "by January 17, 2018", scope := "high- and very-high-volume FMPs", refs := [⟨UsLaw.Cfr.T43.«s3175.60», "b/2/ii", some 9⟩, ⟨UsLaw.Cfr.T43.«s3175.60», "b/2/iii", some 10⟩], quote := "All of the requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "b/2/ii", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "comply with gas analysis reporting requirements", when := "starting January 17, 2019", scope := "high- and very-high-volume FMPs", refs := [⟨UsLaw.Cfr.T43.«s3175.120», "e", some 29⟩, ⟨UsLaw.Cfr.T43.«s3175.120», "f", some 30⟩], quote := "gas analysis reporting requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "b/2/iii", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "obtain required equipment approvals", when := "starting January 17, 2019", scope := "high- and very-high-volume FMPs", refs := [⟨UsLaw.Cfr.T43.«s3175.43», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.44», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.46», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.47», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.48», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.49», "", none⟩], quote := "Equipment approvals required in §§" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "b/3", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "comply with all subpart requirements", when := "by January 17, 2019", scope := "low-volume FMPs", quote := "Low-volume FMPs must comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "b/4", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "comply with all subpart requirements", when := "by January 17, 2020", scope := "very-low-volume FMPs", quote := "Very-low-volume FMPs must comply" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "c", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "comply with pre-rule requirements during phase-in timeframes", when := "during phase-in timeframes in (b)", refs := [⟨UsLaw.Cfr.T43.«s3175.60», "b", some 5⟩], quote := "must comply with the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "d/1", some 15⟩, rules := [{ kind := .effect, who := "Onshore Oil and Gas Order No. 5 and related orders", what := "rescinded", when := "as of January 17, 2018", scope := "high- and very-high-volume FMPs", refs := [⟨UsLaw.Cfr.T43.«s3175.60», "d", some 14⟩], quote := "January 17, 2018 for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "d/2", some 16⟩, rules := [{ kind := .effect, who := "Onshore Oil and Gas Order No. 5 and related orders", what := "rescinded", when := "as of January 17, 2019", scope := "low-volume FMPs", refs := [⟨UsLaw.Cfr.T43.«s3175.60», "d", some 14⟩], quote := "January 17, 2019 for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.60», "d/3", some 17⟩, rules := [{ kind := .effect, who := "Onshore Oil and Gas Order No. 5 and related orders", what := "rescinded", when := "as of January 17, 2020", scope := "very-low-volume FMPs", refs := [⟨UsLaw.Cfr.T43.«s3175.60», "d", some 14⟩], quote := "January 17, 2020 for" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
-noncomputable def c_s2631_0_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2631.0-3»,
+noncomputable def c_s3175_61 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.61»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2631.0-3», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "issue patents for benefit of innocent purchasers of railroad lands", quote := "authorizes the issuance of patents for the benefit" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.61», "a", some 0⟩, rules := [{ kind := .exemption, who := "meter tubes installed before January 17, 2017", what := "exempt from specified API 14.3.2 and regulatory meter tube requirements", scope := "high- and low-volume FMPs", refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.80», "f", some 12⟩, ⟨UsLaw.Cfr.T43.«s3175.80», "k", some 33⟩, ⟨UsLaw.Cfr.T43.«s3175.31», "a", some 0⟩], quote := "are exempt from the meter" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.61», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "comply with AGA Report No. 3 orifice plate eccentricity", refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩], quote := "Orifice plate eccentricity must comply" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.61», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "comply with AGA Report No. 3 meter tube construction", refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩], quote := "Meter tube construction and condition" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.61», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "comply with AGA Report No. 3 meter tube lengths", refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩], quote := "Meter tube lengths must comply" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.61», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "comply with § 3175.80(g) for flow conditioner installation", cond := ["upstream tube contains 19-tube bundle or isolating conditioner"], refs := [⟨UsLaw.Cfr.T43.«s3175.80», "g", some 13⟩], quote := "installation must comply with §" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.61», "b/1", some 7⟩, rules := [{ kind := .exemption, who := "EGM software installed before January 17, 2017", what := "exempt from § 3175.103(a)(1) requirements", scope := "very-low-volume FMPs", refs := [⟨UsLaw.Cfr.T43.«s3175.103», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩], quote := "is exempt from the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.61», "b/2", some 8⟩, rules := [{ kind := .exemption, who := "EGM software installed before January 17, 2017", what := "exempt from § 3175.103(a)(1)(i) requirements", cond := ["differential-pressure to static-pressure ratio is less than table xi"], scope := "low-volume FMPs", refs := [⟨UsLaw.Cfr.T43.«s3175.103», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩], quote := "is exempt from the requirements" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 7, some 8] }
 
-noncomputable def c_s2631_0_8 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2631.0-8»,
+noncomputable def c_s3175_70 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.70»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2631.0-8», "", none⟩, rules := [{ kind := .effect, who := "Transportation Act section 321(b)", what := "authorize confirming patents for lands sold to innocent purchasers", cond := ["carrier released claims by September 18, 1941"], refs := [⟨UsLaw.Usc.T43.«s315f», "", none⟩], quote := "authorizing the issuance of such patents is not" }] }],
-    worded := [none] }
-
-noncomputable def c_s2631_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2631.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2631.1», "", none⟩, rules := [{ kind := .procedure, who := "railroad carrier", what := "file patent application with supporting evidence and service charge", amt := "$10", quote := "Application, and supporting evidence, must be filed" }] }],
-    worded := [none] }
-
-noncomputable def c_s2631_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2631.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2631.2», "", none⟩, rules := [{ kind := .duty, who := "authorizing officer", what := "direct publication of notice of the application", quote := "authorizing officer shall direct the publication" }] }],
-    worded := [none] }
-
-noncomputable def c_s2631_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2631.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2631.3», "", none⟩, rules := [{ kind := .duty, who := "railroad carrier", what := "pay survey cost and half of segregation survey cost", refs := [⟨UsLaw.Usc.T43.«s881», "", none⟩], quote := "carrier must pay the cost of the survey" }] }],
-    worded := [none] }
-
-noncomputable def c_s2631_4 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2631.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2631.4», "", none⟩, rules := [{ kind := .duty, who := "Department of the Interior", what := "issue patent in name of railroad grantee upon carrier payment", cond := ["all found regular and conforming"], quote := "patent shall be issued in the name" }] }],
-    worded := [none] }
-
-noncomputable def c_s2640_0_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2640.0-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2640.0-1», "", none⟩, rules := [{ kind := .purpose, who := "Department of the Interior", what := "set forth procedures for conveying lands to public airport agencies", quote := "This subpart sets forth procedures for the" }] }],
-    worded := [none] }
-
-noncomputable def c_s2640_0_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2640.0-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2640.0-3», "", none⟩, rules := [{ kind := .other, who := "Department of the Interior", what := "note statutory authority under Airport and Airway Improvement Act", quote := "Section 516 of the Airport and Airway" }] }],
-    worded := [none] }
-
-noncomputable def c_s2640_0_5 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2640.0-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2640.0-5», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2640.0-5», "a", some 0⟩, rules := [{ kind := .definition, who := "Act", what := "section 516 of Airport and Airway Improvement Act of 1982", quote := "Act means section 516 of the Airport" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2640.0-5», "b", some 1⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Interior", quote := "Secretary means the Secretary of the Interior" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2640.0-5», "c", some 2⟩, rules := [{ kind := .definition, who := "Authorized officer", what := "BLM employee delegated authority to perform duties in this subpart", quote := "Authorized officer means any employee of the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2640.0-5», "d", some 3⟩, rules := [{ kind := .definition, who := "Administrator", what := "person authorized by Secretary of Transportation to administer the Act", quote := "Administrator means the person authorized by the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2640.0-5», "e", some 4⟩, rules := [{ kind := .definition, who := "Applicant", what := "public agency submitting conveyance application under the Act", refs := [⟨UsLaw.Cfr.T14.«s153.3», "", none⟩], quote := "Applicant means any public agency as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2640.0-5», "f", some 5⟩, rules := [{ kind := .definition, who := "Property interest", what := "title or interest in lands or easement in airspace", quote := "Property interest means the title to or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2640.0-5», "g", some 6⟩, rules := [{ kind := .definition, who := "Conveyance document", what := "patent, deed, or instrument transferring title to lands or interests", quote := "Conveyance document means a patent, deed or" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s2640_0_7 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2640.0-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2640.0-7», "", none⟩, rules := [{ kind := .other, who := "Federal Aviation Administration", what := "cross reference regulations found in 14 CFR part 153", quote := "The regulations of the Federal Aviation Administration" }] }],
-    worded := [none] }
-
-noncomputable def c_s2641_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2641.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2641.1», "", none⟩, rules := [{ kind := .procedure, who := "Administrator", what := "file conveyance request in duplicate with State BLM Office", quote := "Each request by the Administrator in behalf" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2641.1», "a", some 0⟩, rules := [{ kind := .procedure, who := "Administrator", what := "include copy of public agency application in request", refs := [⟨UsLaw.Cfr.T43.«s2641.1», "", none⟩], quote := "A copy of the application filed by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2641.1», "b", some 1⟩, rules := [{ kind := .procedure, who := "Administrator", what := "describe surveyed lands by legal subdivisions or unsurveyed by bounds", refs := [⟨UsLaw.Cfr.T43.«s2641.1», "", none⟩], quote := "A description of the lands or interests" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s2641_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2641.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2641.2», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized officer", what := "determine consistency with Interior needs and notify Administrator", when := "within 4 months after receiving request", quote := "determine whether the requested conveyance is inconsistent" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2641.2», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Department of the Interior", what := "not convey Federal lands in parks, refuges, wilderness, or reservations", exc := ["otherwise specifically provided by law"], quote := "no conveyance shall be made of Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2641.2», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit deposit determined by authorized officer for processing costs", when := "upon request by authorized officer", quote := "applicant shall, upon request by the authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2641.2», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "pay cost of notice publication in Federal Register and newspaper", quote := "Each applicant also shall pay the cost" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s2641_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2641.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2641.3», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized officer", what := "publish notice of realty action providing 45-day comment period", when := "prior to issuance of conveyance document", amt := "45 days", quote := "authorized officer shall publish a notice of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2641.3», "b", some 1⟩, rules := [{ kind := .power, who := "authorized officer", what := "segregate lands proposed for conveyance from public land laws", when := "for up to 1 year or until conveyance", amt := "1 year", quote := "notice of realty action may segregate" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2641.3», "c", some 2⟩, rules := [{ kind := .duty, who := "authorized officer", what := "send grant or denial determination to applicant and commenters", quote := "determination concerning the granting or denial of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2641.3», "d", some 3⟩, rules := [{ kind := .duty, who := "authorized officer", what := "advise applicant of payment balance due or refund excess deposit", quote := "authorized officer shall advise the applicant whether" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s2641_4 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2641.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2641.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of the Interior", what := "include requested covenants, terms, conditions, and reservations in conveyance", quote := "Each conveyance document shall contain appropriate covenants" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2641.4», "b", some 1⟩, rules := [{ kind := .duty, who := "authorized officer", what := "decide application, submit document to Attorney General, and issue", when := "upon payment receipt and Attorney General approval", refs := [⟨UsLaw.Cfr.T43.«s2641.2», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s2641.2», "d", some 3⟩], quote := "authorized officer shall make a decision upon" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.70», "a", some 0⟩, rules := [{ kind := .prohibition, who := "operator", what := "commingle produced gas before royalty measurement", exc := ["prior approval obtained under 43 CFR subpart 3173"], quote := "may not be commingled with" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.70», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "measure gas on lease, unit, or CA", exc := ["off-lease measurement approved under 43 CFR subpart 3173"], quote := "Gas must be measured on" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s2641_5 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2641.5»,
+noncomputable def c_s3175_80 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.80»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2641.5», "", none⟩, rules := [{ kind := .effect, who := "conveyance", what := "subject to reversion to United States at Administrator option", cond := ["lands unused for airport purposes or used inconsistently"], quote := "conveyance shall be made only on the" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "follow flange-tapped orifice plate standards and Table 1", exc := ["grandfathered under § 3175.61 or stated in section"], refs := [⟨UsLaw.Cfr.T43.«s3175.61», "", none⟩], quote := "apply to all flange-tapped orifice" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "maintain Beta ratio between 0.10 and 0.75", amt := "0.10 to 0.75", quote := "Beta ratio must be no" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "maintain orifice bore diameter of at least 0.45 inches", amt := "at least 0.45 inches", quote := "bore diameter must be no" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "inspect orifice plate upon installation and every 2 weeks", cond := ["well is newly producing or re-fractured"], refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.80», "d", some 3⟩], quote := "operator must inspect the orifice" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "pull and inspect orifice plate per Table 1 and replace noncompliant plates", refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩], quote := "operator must pull and inspect" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "e", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "retain inspection documentation and include in verification report", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "d", some 39⟩, ⟨UsLaw.Cfr.T43.«s3175.102», "e", some 26⟩, ⟨UsLaw.Cfr.T43.«s3175.80», "e/1", some 5⟩, ⟨UsLaw.Cfr.T43.«s3175.80», "e/2", some 6⟩, ⟨UsLaw.Cfr.T43.«s3175.80», "e/3", some 7⟩, ⟨UsLaw.Cfr.T43.«s3175.80», "e/4", some 8⟩, ⟨UsLaw.Cfr.T43.«s3175.80», "e/5", some 9⟩, ⟨UsLaw.Cfr.T43.«s3175.80», "e/6", some 10⟩, ⟨UsLaw.Cfr.T43.«s3175.80», "e/7", some 11⟩], quote := "operator must retain documentation for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "e/1", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "include information required in § 3170.7(g) in inspection documentation", refs := [⟨UsLaw.Cfr.T43.«s3170.7», "g", some 12⟩], quote := "information required in § 3170.7(g)" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "e/2", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "include plate orientation in inspection documentation", quote := "Plate orientation (bevel upstream or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "e/3", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "include measured orifice bore diameter in inspection documentation", quote := "Measured orifice bore diameter" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "e/4", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "include plate condition compliance in inspection documentation", refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩], quote := "Plate condition (compliance with API" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "e/5", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "include presence of contaminants in inspection documentation", quote := "presence of oil, grease, paraffin" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "e/6", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "include time and date of inspection in documentation", quote := "Time and date of inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "e/7", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "include whether or not plate was replaced in inspection documentation", quote := "Whether or not the plate" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "f", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "comply with API 14.3.2 Subsections 5.1 through 5.4 for meter tubes", refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩], quote := "Meter tubes must meet the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "g", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "use only approved isolating-flow conditioners or conforming 19-tube-bundle straighteners", cond := ["flow conditioners are used"], refs := [⟨UsLaw.Cfr.T43.«s3175.46», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩], quote := "flow conditioners are used, they" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "h", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "h/1", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "perform basic meter tube inspection within Table 1 timeframe", quote := "Perform a basic inspection of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "h/2", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "conduct basic inspection capable of identifying obstructions, pitting, and foreign substances", quote := "Conduct a basic inspection that" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "h/3", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "notify AO 72 hours in advance or submit inspection schedule", amt := "72 hours", quote := "Notify the AO at least" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "h/4", some 18⟩, rules := [{ kind := .duty, who := "operator", what := "conduct additional inspections as required by AO", cond := ["warranted by conditions"], quote := "Conduct additional inspections, as the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "h/5", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "h/5/i", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "maintain documentation of basic inspection including § 3170.7(g) information", refs := [⟨UsLaw.Cfr.T43.«s3170.7», "g", some 12⟩], quote := "information required in § 3170.7(g)" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "h/5/ii", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "record time and date of basic inspection in documentation", quote := "time and date of inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "h/5/iii", some 22⟩, rules := [{ kind := .duty, who := "operator", what := "record equipment used for basic inspection in documentation", quote := "type of equipment used to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "h/5/iv", some 23⟩, rules := [{ kind := .duty, who := "operator", what := "record description of basic inspection findings in documentation", quote := "description of findings, including location" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "h/6", some 24⟩, rules := [{ kind := .duty, who := "operator", what := "complete first inspection after January 17, 2017 within Table 1 timeframes", when := "after January 17, 2017", quote := "Complete the first inspection after" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "i/1/i", some 27⟩, rules := [{ kind := .duty, who := "operator", what := "clean tube within 30 days of basic inspection showing defects", amt := "30 days", scope := "low-volume FMPs", quote := "clean the meter tube of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.80», "i/1/ii", some 28⟩, rules := [{ kind := .duty, who := "operator", what := "inspect and repair or replace tube within 30 days", exc := ["extension requested under (iii)"], amt := "30 days", scope := "high- and very-high-volume FMPs", refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.61», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3170.7», "g", some 12⟩, ⟨UsLaw.Cfr.T43.«s3175.112», "b", some 1⟩], quote := "physically measure and inspect the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 27, some 28] }
 
-noncomputable def c_s2650_0_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.0-1»,
+noncomputable def c_s3175_90 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.90»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-1», "", none⟩, rules := [{ kind := .purpose, who := "Department of the Interior", what := "provide procedures implementing Alaska Native Claims Settlement Act land selections", refs := [⟨UsLaw.Usc.T43.«s1601», "", none⟩], quote := "purpose of the regulations in this part" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.90», "a", some 0⟩, rules := [{ kind := .permission, who := "operator", what := "use mechanical recorder as secondary device", scope := "very-low-volume and low-volume FMPs", quote := "may use a mechanical recorder" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.90», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "follow Table 1 standards for mechanical recorders", quote := "standards that the operator must" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s2650_0_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.0-2»,
+noncomputable def c_s3175_91 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.91»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-2», "", none⟩, rules := [{ kind := .purpose, who := "Secretary of the Interior", what := "implement settlement rapidly, fairly, without litigation, and with Native participation", quote := "program of the Secretary is to implement" }] }],
-    worded := [none] }
-
-noncomputable def c_s2650_0_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.0-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-3», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "issue and publish regulations under ANCSA pursuant to APA", refs := [⟨UsLaw.Usc.T5.«s551», "", none⟩], quote := "authorizes the Secretary of the Interior to" }] }],
-    worded := [none] }
-
-noncomputable def c_s2650_0_5 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.0-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "a", some 0⟩, rules := [{ kind := .definition, who := "Act", what := "Alaska Native Claims Settlement Act of 1971 and amendments", quote := "Act means the Alaska Native Claims" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "b", some 1⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Interior or authorized delegate", quote := "Secretary means the Secretary of the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "c", some 2⟩, rules := [{ kind := .definition, who := "Native", what := "Native as defined in section 3(b) of Act", refs := [⟨UsLaw.Usc.T43.«s1602», "b", some 1⟩], quote := "Native means a Native as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "d", some 3⟩, rules := [{ kind := .definition, who := "Native village", what := "specified Alaska Native entity defined in section 3(c)", refs := [⟨UsLaw.Usc.T43.«s1602», "c", some 2⟩], quote := "Native village means any tribe, band," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "e", some 4⟩, rules := [{ kind := .definition, who := "Village corporation", what := "eligible Alaska Native village corporation organized under section 8", refs := [⟨UsLaw.Cfr.T43.«s2651.2», "", none⟩, ⟨UsLaw.Usc.T43.«s1607», "", none⟩], quote := "Village corporation means a profit or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "f", some 5⟩, rules := [{ kind := .definition, who := "Regional corporation", what := "Alaska Native regional corporation organized under section 7", refs := [⟨UsLaw.Usc.T43.«s1606», "", none⟩], quote := "Regional corporation means an Alaska Native" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "g/1", some 7⟩, rules := [{ kind := .definition, who := "Public lands", what := "Federal lands in Alaska excluding specified Federal installation tracts", quote := "Public lands means all Federal lands" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "g/2", some 8⟩, rules := [{ kind := .definition, who := "Public lands", what := "Federal lands in Alaska excluding specified State selections", exc := ["/us/cfr/t43/s2651.4/a/1"], refs := [⟨UsLaw.Cfr.T43.«s2651.4», "a/1", some 1⟩], quote := "Land selections of the State of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "h", some 9⟩, rules := [{ kind := .definition, who := "Interim conveyance", what := "conveyance granting legal title to unsurveyed lands with reservations", quote := "Interim conveyance as used in these" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "i", some 10⟩, rules := [{ kind := .definition, who := "Patent", what := "original conveyance of surveyed lands or boundary confirmation document", quote := "Patent as used in these regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "j", some 11⟩, rules := [{ kind := .definition, who := "Conveyance", what := "transfer of title under act by interim conveyance or patent", quote := "Conveyance as used in these regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "k", some 12⟩, rules := [{ kind := .definition, who := "National Wildlife Refuge System", what := "lands and waters administered as wildlife refuges on 1971-12-18", refs := [⟨UsLaw.Usc.T16.«s668dd», "", none⟩], quote := "National Wildlife Refuge System means all" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "l", some 13⟩, rules := [{ kind := .definition, who := "Protraction diagram", what := "approved BLM mathematical plan diagram extending public land surveys", quote := "Protraction diagram means the approved diagram" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "m", some 14⟩, rules := [{ kind := .definition, who := "Date of filing", what := "date of postmark or date of receipt if unpostmarked", quote := "Date of filing shall be the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "n", some 15⟩, rules := [{ kind := .definition, who := "LUPC", what := "Joint Federal-State Land Use Planning Commission for Alaska", quote := "LUPC means the Joint Federal-State Land" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "o", some 16⟩, rules := [{ kind := .definition, who := "Major waterway", what := "river, stream, or lake with significant liquid watercraft use", quote := "Major waterway means any river, stream," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "p", some 17⟩, rules := [{ kind := .definition, who := "Present existing use", what := "public or government entity use on or before specified date", quote := "Present existing use means use by" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "q", some 18⟩, rules := [{ kind := .definition, who := "Public easement", what := "easement reserved under section 17(b) of Act and criteria", refs := [⟨UsLaw.Usc.T43.«s1616», "b", some 1⟩], quote := "Public easement means any easement reserved" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "r", some 19⟩, rules := [{ kind := .definition, who := "Publicly owned lands", what := "Federal, State, or municipal lands and interests in Alaska", refs := [⟨UsLaw.Usc.T43.«s1301», "", none⟩], quote := "Publicly owned lands means all Federal," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "s", some 20⟩, rules := [{ kind := .definition, who := "Director", what := "Director, Bureau of Land Management", quote := "Director means the Director, Bureau of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "t", some 21⟩, rules := [{ kind := .definition, who := "Isolated tract", what := "publicly owned land tract separated from other publicly owned lands", quote := "Isolated tract means a tract of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "u", some 22⟩, rules := [{ kind := .definition, who := "State", what := "State of Alaska", quote := "State means the State of Alaska." }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-5», "v", some 23⟩, rules := [{ kind := .definition, who := "Native corporation", what := "Regional Corporation, Village Corporation, Urban Corporation, or Native Group", quote := "Native corporation means any Regional Corporation," }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "maintain gauge line nominal diameter of at least 3/8 inch", amt := "not less than 3/8 inch", quote := "nominal diameter of not less" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "slope gauge lines upward from pressure taps with no visible sag", amt := "minimum pitch 1 inch per foot", quote := "sloped upwards from the pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "maintain same gauge line internal diameter along entire length", quote := "same internal diameter along their" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "operator", what := "include tees in gauge lines", exc := ["static-pressure line"], quote := "Not include tees, except for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "operator", what := "connect gauge line to multiple bellows/elements or other devices", quote := "Not be connected to more" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "a/6", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "maintain gauge line length at 6 feet or less", amt := "no longer than 6 feet", quote := "Be no longer than 6" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "b", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "record differential-pressure pen at minimum 10 percent of range", exc := ["inverted charts"], amt := "at least 10 percent", quote := "differential-pressure pen must record at" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "c", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "continuously record flowing temperature and use in volume calculations", refs := [⟨UsLaw.Cfr.T43.«s3175.94», "a/1", some 1⟩], quote := "flowing temperature of the gas" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "d", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "maintain required information legible at FMP accessible to AO", refs := [⟨UsLaw.Cfr.T43.«s3170.7», "g", some 12⟩, ⟨UsLaw.Cfr.T43.«s3175.91», "d/1", some 10⟩, ⟨UsLaw.Cfr.T43.«s3175.91», "d/2", some 11⟩, ⟨UsLaw.Cfr.T43.«s3175.91», "d/3", some 12⟩, ⟨UsLaw.Cfr.T43.«s3175.91», "d/4", some 13⟩, ⟨UsLaw.Cfr.T43.«s3175.91», "d/5", some 14⟩, ⟨UsLaw.Cfr.T43.«s3175.91», "d/6", some 15⟩, ⟨UsLaw.Cfr.T43.«s3175.91», "d/7", some 16⟩, ⟨UsLaw.Cfr.T43.«s3175.91», "d/8", some 17⟩, ⟨UsLaw.Cfr.T43.«s3175.91», "d/9", some 18⟩, ⟨UsLaw.Cfr.T43.«s3175.91», "d/10", some 19⟩, ⟨UsLaw.Cfr.T43.«s3175.91», "d/11", some 20⟩, ⟨UsLaw.Cfr.T43.«s3175.91», "d/12", some 21⟩, ⟨UsLaw.Cfr.T43.«s3175.91», "d/13", some 22⟩], quote := "information must be maintained at" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "d/1", some 10⟩, rules := [{ kind := .other, who := "operator", what := "maintain differential-pressure-bellows range information", refs := [⟨UsLaw.Cfr.T43.«s3175.91», "d", some 9⟩], quote := "Differential-pressure-bellows range" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "d/2", some 11⟩, rules := [{ kind := .other, who := "operator", what := "maintain static-pressure-element range information", refs := [⟨UsLaw.Cfr.T43.«s3175.91», "d", some 9⟩], quote := "Static-pressure-element range" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "d/3", some 12⟩, rules := [{ kind := .other, who := "operator", what := "maintain temperature-element range information", refs := [⟨UsLaw.Cfr.T43.«s3175.91», "d", some 9⟩], quote := "Temperature-element range" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "d/4", some 13⟩, rules := [{ kind := .other, who := "operator", what := "maintain relative density of gas information", refs := [⟨UsLaw.Cfr.T43.«s3175.91», "d", some 9⟩], quote := "Relative density (specific gravity) of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "d/5", some 14⟩, rules := [{ kind := .other, who := "operator", what := "maintain static-pressure units of measure information", refs := [⟨UsLaw.Cfr.T43.«s3175.91», "d", some 9⟩], quote := "Static-pressure units of measure" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "d/6", some 15⟩, rules := [{ kind := .other, who := "operator", what := "maintain meter elevation information", refs := [⟨UsLaw.Cfr.T43.«s3175.91», "d", some 9⟩], quote := "Meter elevation" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "d/7", some 16⟩, rules := [{ kind := .other, who := "operator", what := "maintain meter-tube inside diameter information", refs := [⟨UsLaw.Cfr.T43.«s3175.91», "d", some 9⟩], quote := "Meter-tube inside diameter" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "d/8", some 17⟩, rules := [{ kind := .other, who := "operator", what := "maintain primary device type information", refs := [⟨UsLaw.Cfr.T43.«s3175.91», "d", some 9⟩], quote := "Primary device type" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "d/9", some 18⟩, rules := [{ kind := .other, who := "operator", what := "maintain primary-device dimensions information", refs := [⟨UsLaw.Cfr.T43.«s3175.91», "d", some 9⟩], quote := "Orifice-bore or other primary-device dimensions" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "d/10", some 19⟩, rules := [{ kind := .other, who := "operator", what := "maintain make, model, and location of isolating flow conditioners", refs := [⟨UsLaw.Cfr.T43.«s3175.91», "d", some 9⟩], quote := "Make, model, and location of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "d/11", some 20⟩, rules := [{ kind := .other, who := "operator", what := "maintain location of 19-tube-bundle flow straighteners", refs := [⟨UsLaw.Cfr.T43.«s3175.91», "d", some 9⟩], quote := "Location of the downstream end" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "d/12", some 21⟩, rules := [{ kind := .other, who := "operator", what := "maintain date of last primary-device inspection", refs := [⟨UsLaw.Cfr.T43.«s3175.91», "d", some 9⟩], quote := "Date of last primary-device inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "d/13", some 22⟩, rules := [{ kind := .other, who := "operator", what := "maintain date of last meter verification", refs := [⟨UsLaw.Cfr.T43.«s3175.91», "d", some 9⟩], quote := "Date of last meter verification" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.91», "e", some 23⟩, rules := [{ kind := .duty, who := "operator", what := "operate elements between lower- and upper-calibrated limits", quote := "elements must be operated between" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
-noncomputable def c_s2650_0_7 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.0-7»,
+noncomputable def c_s3175_92 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.92»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-7», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "follow Native enrollment procedures in 25 CFR part 43h", quote := "Native enrollment procedures are contained in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-7», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "follow withdrawal procedures in part 2300 of this chapter", quote := "Withdrawal procedures are contained in part" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-7», "c", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "follow application procedures in subpart 1821 of this chapter", quote := "Application procedures are contained in subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-7», "d", some 3⟩, rules := [{ kind := .procedure, who := "appellant", what := "follow appeals procedures in 43 CFR part 4 subpart E", quote := "Appeals procedures are contained in 43" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-7», "e", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "follow mineral patent application procedures in part 3860", quote := "Mineral patent application procedures are contained" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "perform a leak test", when := "before performing verification", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "a/1/iii", some 4⟩], quote := "the operator must perform a leak test" },
+        { kind := .prohibition, who := "operator", what := "proceed with verification", cond := ["leaks are present"], quote := "The verification must not proceed if leaks" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "detect leaks in all secondary device connections", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/1", some 1⟩], quote := "All connections and fittings of the secondary" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "detect leaks in isolation valves", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/1", some 1⟩], quote := "The isolation valves; and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "detect leaks in equalizer valves", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/1", some 1⟩], quote := "The equalizer valves." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/2", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "adjust differential and static pen time lag", cond := ["necessary"], amt := "1/96 of chart rotation period", quote := "The operator must adjust the time lag" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/3", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "duplicate test chart time arc and adjust", cond := ["necessary"], quote := "The meter's differential pen arc must" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/4", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "verify as-left values against certified pressure device", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/4/i", some 8⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "a/4/ii", some 9⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "a/4/iii", some 10⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "a/4/iv", some 11⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "a/4/v", some 12⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "a/4/vi", some 13⟩], quote := "The as-left values must be verified" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/4/i", some 8⟩, rules := [{ kind := .procedure, who := "operator", what := "verify zero vented to atmosphere", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/4", some 7⟩], quote := "Zero (vented to atmosphere);" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/4/ii", some 9⟩, rules := [{ kind := .procedure, who := "operator", what := "verify 50 percent of element range", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/4", some 7⟩], quote := "50 percent of element range;" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/4/iii", some 10⟩, rules := [{ kind := .procedure, who := "operator", what := "verify 100 percent of element range", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/4", some 7⟩], quote := "100 percent of element range;" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/4/iv", some 11⟩, rules := [{ kind := .procedure, who := "operator", what := "verify 80 percent of element range", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/4", some 7⟩], quote := "80 percent of element range;" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/4/v", some 12⟩, rules := [{ kind := .procedure, who := "operator", what := "verify 20 percent of element range", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/4", some 7⟩], quote := "20 percent of element range; and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/4/vi", some 13⟩, rules := [{ kind := .procedure, who := "operator", what := "verify zero vented to atmosphere", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/4", some 7⟩], quote := "Zero (vented to atmosphere)." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/5", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "verify as-left temperatures in water bath", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/5/i", some 15⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "a/5/ii", some 16⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "a/5/iii", some 17⟩], quote := "The following as-left temperatures must be" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/5/i", some 15⟩, rules := [{ kind := .procedure, who := "operator", what := "verify temperature 10 °F below lowest expected", amt := "10 °F", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/5", some 14⟩], quote := "Approximately 10 °F below the lowest" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/5/ii", some 16⟩, rules := [{ kind := .procedure, who := "operator", what := "verify temperature 10 °F above highest expected", amt := "10 °F", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/5", some 14⟩], quote := "Approximately 10 °F above the highest" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/5/iii", some 17⟩, rules := [{ kind := .procedure, who := "operator", what := "verify temperature at expected average flowing temperature", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/5", some 14⟩], quote := "At the expected average flowing temperature." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/6", some 18⟩, rules := [{ kind := .duty, who := "operator", what := "replace and verify element outside tolerances", cond := ["readings vary beyond Table 1 tolerances"], when := "before returning meter to service", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/4", some 7⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "a/5", some 14⟩], quote := "the operator must replace and verify the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/7", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/7/i", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "calculate atmospheric pressure under appendix A", cond := ["static-pressure pen is offset"], quote := "The atmospheric pressure must be calculated under" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "a/7/ii", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "offset pen prior to obtaining as-left values", cond := ["static-pressure pen is offset"], when := "prior to obtaining as-left values", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/4", some 7⟩], quote := "The pen must be offset prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "b", some 22⟩, rules := [{ kind := .duty, who := "operator", what := "verify differential, static, and temperature elements", refs := [⟨UsLaw.Cfr.T43.«s3175.90», "", none⟩], quote := "The differential pressure, static pressure, and temperature" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "c/1", some 24⟩, rules := [{ kind := .duty, who := "operator", what := "perform leak test under paragraph (a)(1)", when := "before performing routine verification", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/1", some 1⟩], quote := "the operator must perform a leak test" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "c/2", some 25⟩, rules := [{ kind := .prohibition, who := "operator", what := "adjust pens or linkages | until: as-found verification is obtained", quote := "No adjustments to the pens or linkages" },
+        { kind := .prohibition, who := "operator", what := "reset static pen to zero | until: as-found verification is obtained", cond := ["static pen offset for atmospheric pressure"], quote := "the static pen must not be reset" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "c/3", some 26⟩, rules := [{ kind := .duty, who := "operator", what := "obtain as-found differential and static pressure values", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/4", some 7⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "c/3/i", some 27⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "c/3/ii", some 28⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "c/3/iii", some 29⟩], quote := "The operator must obtain the as-found values" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "c/3/i", some 27⟩, rules := [{ kind := .duty, who := "operator", what := "obtain as-found value at normal operating points", cond := ["sufficient data on site exists"], refs := [⟨UsLaw.Cfr.T43.«s3175.92», "c/3", some 26⟩], quote := "the operator must also obtain an as-found" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "c/3/ii", some 28⟩, rules := [{ kind := .duty, who := "operator", what := "obtain as-found values at 5% and 10%", cond := ["insufficient data on site exists"], amt := "5%, 10%", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "c/3", some 26⟩], quote := "the operator must also obtain as-found values" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "c/3/iii", some 29⟩, rules := [{ kind := .effect, who := "static-pressure element range", what := "range is in units of psia", cond := ["static pen offset for atmospheric pressure"], refs := [⟨UsLaw.Cfr.T43.«s3175.92», "c/3", some 26⟩], quote := "the static-pressure element range is in units" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "c/4", some 30⟩, rules := [{ kind := .duty, who := "operator", what := "take as-found temperature in test well", cond := ["flow occurs and well is equipped"], quote := "The as-found value for temperature must be" },
+        { kind := .duty, who := "operator", what := "verify temperature probe in insulated water bath", cond := ["no flow or no test well equipped"], quote := "the temperature probe must be verified by" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "c/5", some 31⟩, rules := [{ kind := .duty, who := "operator", what := "calibrate element according to manufacturer specifications", cond := ["as-found values exceed Table 1 tolerances"], refs := [⟨UsLaw.Cfr.T43.«s3175.92», "c/3", some 26⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "c/4", some 30⟩], quote := "The element undergoing verification must be calibrated" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "c/6", some 32⟩, rules := [{ kind := .duty, who := "operator", what := "adjust differential and static pen time lag", cond := ["necessary"], amt := "1/96 of chart rotation period", quote := "The operator must adjust the time lag" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "c/7", some 33⟩, rules := [{ kind := .duty, who := "operator", what := "duplicate test chart time arc and adjust", cond := ["necessary"], quote := "The meter's differential pen arc must" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "c/8", some 34⟩, rules := [{ kind := .duty, who := "operator", what := "perform as-left verification on adjusted elements", cond := ["any adjustment was made"], refs := [⟨UsLaw.Cfr.T43.«s3175.92», "c/3", some 26⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "c/4", some 30⟩], quote := "the operator must perform an as-left verification" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "c/9", some 35⟩, rules := [{ kind := .duty, who := "operator", what := "replace and verify element outside tolerances", cond := ["as-left readings exceed Table 1 tolerances"], when := "before returning meter to service", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "c/3", some 26⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "c/4", some 30⟩], quote := "any element which has readings that are" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "c/10", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "c/10/i", some 37⟩, rules := [{ kind := .duty, who := "operator", what := "calculate atmospheric pressure under appendix A", cond := ["static-pressure pen is offset"], quote := "The atmospheric pressure must be calculated under" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "c/10/ii", some 38⟩, rules := [{ kind := .duty, who := "operator", what := "offset pen prior to obtaining as-left values", cond := ["static-pressure pen is offset"], when := "prior to obtaining as-left values", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "c/3", some 26⟩], quote := "The pen must be offset prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "d", some 39⟩, rules := [{ kind := .duty, who := "operator", what := "retain verification documentation and submit upon request", refs := [⟨UsLaw.Cfr.T43.«s3170.7», "g", some 12⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "d/1", some 40⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "d/2", some 41⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "d/3", some 42⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "d/4", some 43⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "d/5", some 44⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "d/6", some 45⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "d/7", some 46⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "d/8", some 47⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "d/9", some 48⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "d/10", some 49⟩], quote := "The operator must retain documentation of each" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "d/1", some 40⟩, rules := [{ kind := .duty, who := "operator", what := "include verification time, date, and prior date", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "d", some 39⟩], quote := "The time and date of the verification" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "d/2", some 41⟩, rules := [{ kind := .duty, who := "operator", what := "include primary-device data in documentation", cond := ["orifice plate is pulled and inspected"], refs := [⟨UsLaw.Cfr.T43.«s3175.92», "d", some 39⟩], quote := "Primary-device data (meter-tube inside diameter and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "d/3", some 42⟩, rules := [{ kind := .duty, who := "operator", what := "include tap type and location in documentation", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "d", some 39⟩], quote := "The type and location of taps (flange" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "d/4", some 43⟩, rules := [{ kind := .duty, who := "operator", what := "include atmospheric pressure used in documentation", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T43.«s3175.92», "d", some 39⟩], quote := "Atmospheric pressure used to offset the static-pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "d/5", some 44⟩, rules := [{ kind := .duty, who := "operator", what := "include mechanical recorder data in documentation", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "d", some 39⟩], quote := "Mechanical recorder data (make, model, and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "d/6", some 45⟩, rules := [{ kind := .duty, who := "operator", what := "include normal operating points in documentation", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "d", some 39⟩], quote := "The normal operating points for differential pressure," }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "d/7", some 46⟩, rules := [{ kind := .duty, who := "operator", what := "include as-found and applied verification points", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "d", some 39⟩], quote := "Verification points (as-found and applied) for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "d/8", some 47⟩, rules := [{ kind := .duty, who := "operator", what := "include as-left and applied verification points", cond := ["calibration was performed"], refs := [⟨UsLaw.Cfr.T43.«s3175.92», "d", some 39⟩], quote := "Verification points (as-left and applied) for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "d/9", some 48⟩, rules := [{ kind := .duty, who := "operator", what := "include names, contact info, and affiliations", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "d", some 39⟩], quote := "Names, contact information, and affiliations of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "d/10", some 49⟩, rules := [{ kind := .duty, who := "operator", what := "include remarks in documentation", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "d", some 39⟩], quote := "Remarks, if any." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "e/1", some 51⟩, rules := [{ kind := .duty, who := "operator", what := "notify AO at least 72 hours before", when := "at least 72 hours before", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "a/1", some 1⟩], quote := "the operator must notify the AO at" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "e/2", some 52⟩, rules := [{ kind := .duty, who := "operator", what := "notify AO or submit verification schedule", when := "at least 72 hours before", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "b", some 22⟩], quote := "the operator must notify the AO at" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "f", some 53⟩, rules := [{ kind := .duty, who := "operator", what := "correct OGOR and ONRR royalty reported volumes", cond := ["combined errors exceed 2% or 2 Mcf/day"], amt := "2%, 2 Mcf/day", quote := "the volumes reported on the OGOR and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "g", some 54⟩, rules := [{ kind := .duty, who := "operator", what := "certify FMP test equipment at least biennially", when := "at least every 2 years", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "g/1", some 55⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "g/2", some 56⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "g/3", some 57⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "g/4", some 58⟩], quote := "Test equipment used to verify or calibrate" },
+        { kind := .duty, who := "operator", what := "keep recertification documentation on-site during verifications", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "g/1", some 55⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "g/2", some 56⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "g/3", some 57⟩, ⟨UsLaw.Cfr.T43.«s3175.92», "g/4", some 58⟩], quote := "Documentation of the recertification must be on-site" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "g/1", some 55⟩, rules := [{ kind := .duty, who := "operator", what := "document test equipment serial number, make, model", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "g", some 54⟩], quote := "Test equipment serial number, make, and model;" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "g/2", some 56⟩, rules := [{ kind := .duty, who := "operator", what := "document recertification date", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "g", some 54⟩], quote := "The date on which the recertification took" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "g/3", some 57⟩, rules := [{ kind := .duty, who := "operator", what := "document test equipment measurement range", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "g", some 54⟩], quote := "The test equipment measurement range; and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.92», "g/4", some 58⟩, rules := [{ kind := .duty, who := "operator", what := "document recertification uncertainty", refs := [⟨UsLaw.Cfr.T43.«s3175.92», "g", some 54⟩], quote := "The uncertainty determined or verified as part" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58] }
+
+noncomputable def c_s3175_93 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.93»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "retain unedited integration statement and make available", refs := [⟨UsLaw.Cfr.T43.«s3175.93», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "d", some 3⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "e", some 4⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "f", some 7⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "g", some 8⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "h", some 9⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "i", some 10⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "j", some 11⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "k", some 12⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "l", some 13⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "m", some 14⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "n", some 15⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "o", some 16⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "p", some 17⟩, ⟨UsLaw.Cfr.T43.«s3175.93», "q", some 18⟩], quote := "An unedited integration statement must be retained" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "include information required in § 3170.7(g)", refs := [⟨UsLaw.Cfr.T43.«s3170.7», "g", some 12⟩], quote := "The information required in § 3170.7(g) of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "include company name performing integration", quote := "The name of the company performing the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "include month and year of integration statement", quote := "The month and year for which the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "include meter-tube inside diameter", quote := "Meter-tube inside diameter (inches);" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "e/i", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "include orifice bore diameter in inches", cond := ["applicable"], quote := "Orifice bore diameter (inches); or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "e/ii", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "include beta ratio, discharge coefficient, flow information", cond := ["applicable"], quote := "Beta or area ratio, discharge coefficient, and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "f", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "include relative density", quote := "Relative density (specific gravity);" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "g", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "include CO2 content in mole percent", quote := "CO2 content (mole percent);" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "h", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "include N2 content in mole percent", quote := "N2 content (mole percent);" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "i", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "include heating value calculated under § 3175.125", refs := [⟨UsLaw.Cfr.T43.«s3175.125», "", none⟩], quote := "Heating value calculated under § 3175.125 (Btu/standard" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "j", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "include atmospheric pressure or elevation at FMP", quote := "Atmospheric pressure or elevation at the FMP;" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "k", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "include pressure base", quote := "Pressure base;" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "l", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "include temperature base", quote := "Temperature base;" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "m", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "include static-pressure tap location", quote := "Static-pressure tap location (upstream or downstream);" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "n", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "include chart rotation", quote := "Chart rotation (hours or days);" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "o", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "include differential-pressure bellows range", quote := "Differential-pressure bellows range (inches of water);" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "p", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "include static-pressure element range", quote := "Static-pressure element range (psi); and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "q", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "q/i", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "include time and date on and off", quote := "The time and date on and time" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "q/ii", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "include average differential pressure", quote := "Average differential pressure (inches of water);" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "q/iii", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "include average static pressure", quote := "Average static pressure;" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "q/iv", some 22⟩, rules := [{ kind := .duty, who := "operator", what := "include static-pressure units of measure", quote := "Static-pressure units of measure (psia or psig);" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "q/v", some 23⟩, rules := [{ kind := .duty, who := "operator", what := "include average temperature", quote := "Average temperature ( °F);" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "q/vi", some 24⟩, rules := [{ kind := .duty, who := "operator", what := "include integrator counts or extension", quote := "Integrator counts or extension;" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "q/vii", some 25⟩, rules := [{ kind := .duty, who := "operator", what := "include hours of flow", quote := "Hours of flow; and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.93», "q/viii", some 26⟩, rules := [{ kind := .duty, who := "operator", what := "include volume in Mcf", quote := "Volume (Mcf)." }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s3175_94 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3175.94»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.94», "a", some 0⟩, rules := [{ kind := .effect, who := "reported volume", what := "V = IMV × IV", refs := [⟨UsLaw.Cfr.T43.«s3175.94», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s3175.94», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s3175.94», "a/3", some 3⟩], quote := "The volume for each chart integrated must" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.94», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "calculate IMV using specified formula", cond := ["primary device is flange-tapped orifice plate"], refs := [⟨UsLaw.Cfr.T43.«s3175.30», "", none⟩], quote := "a single IMV must be calculated for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.94», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "calculate IMV using BLM-approved PMT procedures", cond := ["other types of primary devices used"], quote := "the IMV must be calculated using the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.94», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "use average differential, static, temperature variables", quote := "Variables that are functions of differential pressure," }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3175.94», "b", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "determine atmospheric pressure under appendix A", refs := [⟨UsLaw.Cfr.T43.«s3175.94», "a", some 0⟩], quote := "Atmospheric pressure used to convert static pressure" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s2650_0_8 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.0-8»,
+noncomputable def c_s3176_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3176.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.0-8», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "waive any nonstatutory requirement of these regulations", quote := "The Secretary may, in his discretion," }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.1», "", none⟩, rules := [{ kind := .purpose, who := "BLM", what := "subpart implements mineral leasing statutes, FOGRMA, and 43 CFR 3160", refs := [⟨UsLaw.Cfr.T43.«s3162.1», "", none⟩, ⟨UsLaw.Cfr.T43.«s3162.5-1», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3162.5-1», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3162.5-1», "d", some 3⟩, ⟨UsLaw.Cfr.T43.«s3162.5-2», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3162.5-3», "", none⟩], quote := "subpart is established pursuant to the authority" }] }],
     worded := [none] }
 
-noncomputable def c_s2650_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.1»,
+noncomputable def c_s3176_10 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3176.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Interior, Secretary of Agriculture", what := "administer withdrawn public lands prior to conveyance under Act", when := "prior to conveyance", refs := [⟨UsLaw.Usc.T43.«s1610», "", none⟩, ⟨UsLaw.Usc.T43.«s1613», "", none⟩, ⟨UsLaw.Usc.T43.«s1615», "", none⟩, ⟨UsLaw.Usc.T43.«s1618», "", none⟩, ⟨UsLaw.Usc.T43.«s1621», "i", some 22⟩], quote := "all public lands withdrawn pursuant to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.1», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "obtain and consider views of concerned regions or villages", exc := ["a/2/ii"], quote := "the views of the concerned regions" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.1», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "obtain consent of representatives of Natives living on those lands", refs := [⟨UsLaw.Usc.T43.«s1618», "b", some 1⟩], quote := "Secretary shall obtain the consent of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.1», "b", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "administer lands withdrawn under section 17(d) under applicable laws", refs := [⟨UsLaw.Usc.T43.«s1616», "d", some 6⟩], quote := "any lands withdrawn pursuant to section" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.1», "c", some 6⟩, rules := [{ kind := .duty, who := "United States", what := "continue forest fire protection services at no cost", cond := ["no substantial revenues accrue", "not subject to property taxes"], refs := [⟨UsLaw.Usc.T43.«s1620», "e", some 6⟩], quote := "such lands shall continue to receive" }] }],
-    worded := [some 1, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s2650_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.2», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "file land selection applications on approved forms under subpart 1821", quote := "Applications for land selections must be" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.2», "b", some 1⟩, rules := [{ kind := .procedure, who := "regional corporation", what := "submit authorizing resolution with initial application", quote := "Each regional corporation shall submit with" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.2», "c", some 2⟩, rules := [{ kind := .procedure, who := "village corporation", what := "submit incorporation certificate, regional approval evidence, and authorization copy", quote := "Each village corporation under subpart 2651" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.2», "d/1", some 4⟩, rules := [{ kind := .procedure, who := "regional corporation, village corporation", what := "refer only to serial number of initial filing", quote := "need only refer to the serial" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.2», "d/2", some 5⟩, rules := [{ kind := .procedure, who := "corporation", what := "promptly submit change of authorized officer to BLM office", quote := "Any change of the officer authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.2», "e/1", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "use legal description per official survey plats for surveyed lands", cond := ["lands applied for are surveyed"], quote := "legal description of the lands in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.2», "e/2", some 8⟩, rules := [{ kind := .procedure, who := "applicant", what := "describe unsurveyed lands by protraction diagrams", cond := ["lands applied for are unsurveyed"], quote := "they shall be described by protraction" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.2», "e/3", some 9⟩, rules := [{ kind := .procedure, who := "applicant", what := "describe unsurveyed lands not covered by protraction diagrams by metes-and-bounds", cond := ["lands not surveyed and lack protraction"], quote := "they must be described by metes" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.2», "e/4", some 10⟩, rules := [{ kind := .procedure, who := "applicant", what := "use specified USGS quadrangle maps with protraction diagrams", quote := "Where 1:63,360 U.S.G.S. quadrangle maps with" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.2», "e/5", some 11⟩, rules := [{ kind := .effect, who := "applicant", what := "map delineation controls over conflicting written application description", quote := "delineation shown on the map shall" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.2», "f", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "adjust selected areas with applicant consent and application amendment", cond := ["adjustment will not exceed entitlement"], quote := "selected areas may be adjusted by" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s2650_3_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.3-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.3-1», "a", some 0⟩, rules := [{ kind := .effect, who := "United States", what := "conveyances exclude perfected lawful entries but include temporary valid rights", refs := [⟨UsLaw.Usc.T43.«s1613», "g", some 49⟩, ⟨UsLaw.Usc.T43.«s1621», "b", some 1⟩], quote := "conveyances issued under the act shall" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.3-1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.3-1», "b/1", some 2⟩, rules := [{ kind := .right, who := "lawful occupant", what := "right of use and occupancy initiated before 1971-08-31 is protected", cond := ["occupancy maintained per public land law", "entry complied with PLO 4582"], quote := "right of use and occupancy of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.3-1», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.3-1», "c", some 4⟩, rules := [{ kind := .right, who := "grantee, successor", what := "acquire reverted excluded land by exchange under section 22(f)", refs := [⟨UsLaw.Usc.T43.«s1621», "f", some 15⟩, ⟨UsLaw.Cfr.T43.«s2650.3-1», "a", some 0⟩], quote := "grantee or his successor in interest" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s2650_3_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.3-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.3-2», "a", some 0⟩, rules := [{ kind := .right, who := "mining claimant", what := "possessory rights in valid mining claim shall not be challenged", cond := ["initiated before 1971-08-31", "requirements of mining laws met"], refs := [⟨UsLaw.Usc.T43.«s1621», "c", some 2⟩], quote := "shall not be challenged by the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.3-2», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "file acceptable mineral patent application by 1976-12-18", when := "not later than December 18, 1976", quote := "An acceptable mineral patent application must" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.3-2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "mineral survey applicant", what := "application for mineral survey constitutes acceptable mineral patent application", cond := ["mineral survey cannot complete by 1976-12-18"], when := "not later than December 18, 1976", quote := "will constitute an acceptable mineral patent" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.3-2», "b/2", some 3⟩, rules := [{ kind := .penalty, who := "applicant", what := "loss of section 22(c) benefits for failure to prosecute diligently", refs := [⟨UsLaw.Usc.T43.«s1621», "c", some 2⟩], quote := "result in the loss of benefits" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.3-2», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "give notice of patent application to corporation with selection rights", quote := "appropriate office of the Bureau of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.3-2», "c", some 5⟩, rules := [{ kind := .duty, who := "Department of the Interior", what := "reject mineral patent applications filed after 1976-12-18 on conveyed land", when := "after December 18, 1976", quote := "Any mineral patent application filed after" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s2650_4_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.4-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-1», "", none⟩, rules := [{ kind := .effect, who := "grantee", what := "conveyance of rights is subject to existing leases, permits, easements", quote := "Any conveyance issued for surface and" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.10», "", none⟩, rules := [{ kind := .right, who := "operator", what := "request approval of variance in writing", refs := [⟨UsLaw.Cfr.T43.«s3176.5», "", none⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "", none⟩], quote := "An operator may request the authorized" },
+        { kind := .power, who := "authorized officer", what := "approve requested variance meeting or exceeding objectives", refs := [⟨UsLaw.Cfr.T43.«s3176.5», "", none⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "", none⟩], quote := "The authorized officer, after considering all" }] }],
     worded := [none] }
 
-noncomputable def c_s2650_4_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.4-2»,
+noncomputable def c_s3176_11 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3176.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-2», "", none⟩, rules := [{ kind := .right, who := "grantee", what := "succeed to all interests of Alaska or US as grantor", refs := [⟨UsLaw.Usc.T43.«s1613», "g", some 49⟩], quote := "grantee thereunder shall succeed and become" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.11», "", none⟩, rules := [{ kind := .effect, who := "specified material", what := "incorporated by reference with Director approval", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Certain material is incorporated by reference" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.11», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.11», "a/1", some 1⟩, rules := [{ kind := .effect, who := "ANSI Standard Z88.2-1992", what := "incorporated by reference for § 3176.8", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "", none⟩], quote := "ANSI Standard Z88.2-1992 for Respiratory" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.11», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.11», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.11», "b/1", some 4⟩, rules := [{ kind := .effect, who := "API Recommended Practice 49", what := "incorporated by reference for § 3176.8", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "", none⟩], quote := "API Recommended Practice 49—Recommended Practice" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.11», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.11», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.11», "c/1", some 7⟩, rules := [{ kind := .effect, who := "ANSI/NACE MR0175-2021/ISO 15156-1:2020", what := "incorporated by reference for §§ 3176.8 and 3176.9", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "", none⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "", none⟩], quote := "ANSI/NACE MR0175-2021/ISO 15156-1:2020; Petroleum and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.11», "c/2", some 8⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s3176_2 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3176.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.2», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "protect public health, safety, and well-control personnel from H2S and SO2", quote := "purpose of this subpart is to protect" }] }],
     worded := [none] }
 
-noncomputable def c_s2650_4_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.4-3»,
+noncomputable def c_s3176_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3176.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-3», "", none⟩, rules := [{ kind := .duty, who := "State of Alaska, United States", what := "administer preexisting leases, permits, or easements unless administration waived", quote := "Leases, contracts, permits, rights-of-way, or" }] }],
-    worded := [none] }
-
-noncomputable def c_s2650_4_5 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.4-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-5», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-5», "a", some 0⟩, rules := [{ kind := .effect, who := "timber seller", what := "timber export subject to national forest export restrictions", when := "until December 18, 1976", scope := "conveyed national forest lands", quote := "sale of any timber from the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-5», "b", some 1⟩, rules := [{ kind := .effect, who := "landowner", what := "manage land under sustained yield and national forest environmental practices", when := "until December 18, 1983", scope := "conveyed national forest lands", quote := "land shall be managed under the" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s2650_4_6 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.4-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-6», "a", some 0⟩, rules := [{ kind := .right, who := "United States", what := "right of first refusal for 120 days on purchase offer", scope := "conveyed wildlife refuge lands", quote := "United States has the right of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-6», "b", some 1⟩, rules := [{ kind := .effect, who := "landowner", what := "refuge lands remain subject to refuge use and development laws", scope := "conveyed wildlife refuge lands", refs := [⟨UsLaw.Usc.T43.«s1613», "", none⟩], quote := "lands shall remain subject to the" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.3», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to onshore Federal and Indian leases conducting hazardous operations", exc := ["H2S known or expected < 100 ppm", "Osage Tribe"], amt := "< 100 ppm", quote := "subpart is applicable to all onshore Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.3», "b", some 1⟩, rules := [{ kind := .effect, who := "operator", what := "subpart does not relieve operator from more stringent requirements", quote := "requirements and minimum standards in this subpart" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s2650_4_7 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.4-7»,
+noncomputable def c_s3176_4 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3176.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "United States", what := "reserve only public easements reasonably necessary for access or treaty obligations", quote := "Only public easements which are reasonably" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "United States", what := "assess in writing the use and purpose accommodated", quote := "assessment shall be made in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "a/3", some 3⟩, rules := [{ kind := .duty, who := "United States", what := "assess and reserve alternative routes where available", cond := ["adverse impacts on Native culture are likely"], quote := "alternative routes shall be assessed and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "a/4", some 4⟩, rules := [{ kind := .duty, who := "United States", what := "make reserved public easements specific as to use, location, and size", quote := "All public easements which are reserved" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "a/5", some 5⟩, rules := [{ kind := .duty, who := "United States", what := "combine transportation, communication, and utility easements where reasonable", quote := "utility easements shall be combined where" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "a/6", some 6⟩, rules := [{ kind := .permission, who := "United States", what := "reserve public easements to provide access to existing government sites", quote := "Public easements may be reserved to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "a/7", some 7⟩, rules := [{ kind := .prohibition, who := "United States", what := "reserve scenic easements, recreation easements, or hunting and fishing easements", quote := "Scenic easements or easements for recreation" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "a/8", some 8⟩, rules := [{ kind := .duty, who := "United States", what := "include participation by appropriate Natives, corporations, LUPC, State, and public", quote := "identification of needed easements and major" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "a/9", some 9⟩, rules := [{ kind := .duty, who := "Director", what := "tentatively determine easements and major waterways and issue notice", quote := "Director shall tentatively determine which easements" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "a/10", some 10⟩, rules := [{ kind := .duty, who := "Director", what := "afford State and LUPC 90 days after notice for recommendations", quote := "State and the LUPC shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "a/11", some 11⟩, rules := [{ kind := .duty, who := "Director", what := "review recommendations prior to determining public easements to reserve", quote := "Director shall review the recommendations of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "a/12", some 12⟩, rules := [{ kind := .duty, who := "Director", what := "prepare decision to convey and notify LUPC of variances", quote := "Director, after such review, shall prepare" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "a/13", some 13⟩, rules := [{ kind := .duty, who := "Director", what := "terminate public easement if not timely used for reserved purpose", quote := "Director shall terminate a public easement" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/i", some 16⟩, rules := [{ kind := .duty, who := "United States", what := "reserve across Native lands only if no reasonable public alternative", quote := "Be reserved across Native lands only" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/ii", some 17⟩, rules := [{ kind := .duty, who := "United States", what := "limit easements in number and avoid duplication", quote := "be limited in number and not" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/iii", some 18⟩, rules := [{ kind := .duty, who := "United States", what := "subject easements only to specific uses and sizes in documents", quote := "Be subject only to specific uses" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/iv", some 19⟩, rules := [{ kind := .duty, who := "United States", what := "follow existing routes of travel", exc := ["variance is otherwise justified"], quote := "Follow existing routes of travel unless" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/v", some 20⟩, rules := [{ kind := .duty, who := "United States", what := "reserve for future roads only if site-specific and planned within 5 years", quote := "Be reserved for future roads, including" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/vi", some 21⟩, rules := [{ kind := .duty, who := "United States", what := "reserve in topographically suitable locations", when := "not determined by existing route or site", quote := "Be reserved in topographically suitable locations" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/vii", some 22⟩, rules := [{ kind := .duty, who := "United States", what := "reserve along coastline only to preserve primary travel routes", quote := "Be reserved along the marine coastline" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/viii", some 23⟩, rules := [{ kind := .duty, who := "United States", what := "reserve from uplands to coastline only if significant existing use below tide", exc := ["isolated tracts with no other reasonable route"], quote := "Be reserved from publicly owned uplands" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/ix", some 24⟩, rules := [{ kind := .duty, who := "United States", what := "reserve along major waterways only for short portages or obstruction bypasses", quote := "Be reserved along major waterways only" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/x", some 25⟩, rules := [{ kind := .prohibition, who := "United States", what := "reserve on beds of major waterways except for travel transitions or portages", quote := "Not be reserved on the beds" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/xi", some 26⟩, rules := [{ kind := .prohibition, who := "United States", what := "reserve on beds of nonmajor waterways except for road or trail purposes", quote := "Not be reserved on the beds" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/xii", some 27⟩, rules := [{ kind := .prohibition, who := "United States", what := "reserve simply to reflect patterns of Native use", quote := "Not be reserved simply to reflect" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/xiii", some 28⟩, rules := [{ kind := .prohibition, who := "United States", what := "reserve to protect Native stockholders from their corporations", quote := "Not be reserved for the purpose" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/xiv", some 29⟩, rules := [{ kind := .prohibition, who := "United States", what := "reserve based on inter-village subsistence use", quote := "Not be reserved on the basis" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/2", some 30⟩, rules := [{ kind := .duty, who := "United States", what := "limit transportation easements to access-related roads and sites", quote := "Transportation easements shall be limited to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/2/i", some 31⟩, rules := [{ kind := .duty, who := "United States", what := "limit trail easement width to at most 25 feet", amt := "<= 25 feet", quote := "width of a trail easement shall" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/2/ii", some 32⟩, rules := [{ kind := .duty, who := "United States", what := "limit large ATV or 4-wheel drive trail easement to 50 feet", amt := "<= 50 feet", refs := [⟨UsLaw.Cfr.T43.«s2650.4-7», "b/2/i", some 31⟩], quote := "width of a trail easement shall" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/2/iii", some 33⟩, rules := [{ kind := .duty, who := "United States", what := "limit road easement width to standard sizes subject to exceptions", refs := [⟨UsLaw.Cfr.T43.«s2650.4-7», "b/2/i", some 31⟩, ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/2/ii", some 32⟩], quote := "width of an existing road easement" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/2/iv", some 34⟩, rules := [{ kind := .duty, who := "United States", what := "make proposed railroad easement width 100 feet each side of centerline", amt := "100 feet", quote := "width of a proposed railroad easement" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/3", some 35⟩, rules := [{ kind := .duty, who := "United States", what := "limit temporary camping, loading, or unloading on site easements to 24 hours", amt := "<= 24 hours", quote := "Temporary camping, loading, or unloading shall" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/3/i", some 36⟩, rules := [{ kind := .duty, who := "United States", what := "apply transportation restrictions to site easements", refs := [⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/ii", some 17⟩, ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/iii", some 18⟩, ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/vi", some 21⟩, ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/xii", some 27⟩, ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/xiii", some 28⟩, ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/1/xiv", some 29⟩], quote := "Be subject to the provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/3/ii", some 37⟩, rules := [{ kind := .duty, who := "United States", what := "limit site easements to one acre and existing sites", exc := ["variance is justified"], amt := "<= 1 acre", quote := "Be no larger than one acre" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/3/iii", some 38⟩, rules := [{ kind := .duty, who := "United States", what := "reserve coastal site easements only at periodic points facilitating travel", quote := "Be reserved on the marine coastline" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/3/iv", some 39⟩, rules := [{ kind := .duty, who := "United States", what := "reserve waterway site easements only at periodic travel points", quote := "Be reserved only at periodic points" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "b/3/v", some 40⟩, rules := [{ kind := .duty, who := "United States", what := "reserve landing strip site easements only for significant present use access", quote := "Be reserved for aircraft landing strips" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "c", some 41⟩, rules := [{ kind := .duty, who := "United States", what := "limit miscellaneous easements in number and size reasonably necessary", quote := "public easements shall be limited in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "c/1", some 42⟩, rules := [{ kind := .permission, who := "United States", what := "reserve utility public easements based on present use or planned within 5 years", quote := "Public easements which are for utility" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "c/2", some 43⟩, rules := [{ kind := .permission, who := "United States", what := "reserve air light or visibility easements to ensure safety or use", quote := "Easements for air light or visibility" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "c/3", some 44⟩, rules := [{ kind := .permission, who := "United States", what := "reserve public easements to guarantee treaties or implement corporation agreements", quote := "Public easements may be reserved to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "d/1", some 46⟩, rules := [{ kind := .duty, who := "United States", what := "place public easement provisions in interim conveyances and patents", quote := "Public easement provisions shall be placed" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "d/2", some 47⟩, rules := [{ kind := .duty, who := "United States", what := "list permissible easement uses and prohibit unlisted uses in conveyance documents", quote := "Permissible uses of a specific easement" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "d/3", some 48⟩, rules := [{ kind := .duty, who := "United States", what := "identify easements on maps included in conveyance documents", quote := "easements shall be identified on appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "d/4", some 49⟩, rules := [{ kind := .effect, who := "United States", what := "public easements are reserved to United States subject to applicable regulations", quote := "All public easement shall be reserved" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.4-7», "d/5", some 50⟩, rules := [{ kind := .duty, who := "United States", what := "include valid existing rights access provision in all conveyance documents", quote := "All conveyance documents shall contain a" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 46, some 47, some 48, some 49, some 50] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.4», "", none⟩, rules := [{ kind := .definition, who := "Authorized officer", what := "employee of BLM authorized to perform specified duties", quote := "" },
+        { kind := .definition, who := "Christmas tree", what := "assembly of valves and fittings used to control production", quote := "" },
+        { kind := .definition, who := "Dispersion technique", what := "mathematical representation of transport, dilution, and transformation of emitted H2S", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.4», "1", some 0⟩, rules := [{ kind := .effect, who := "production facility", what := "escape rate calculated using maximum daily gas rate or best estimate", refs := [⟨UsLaw.Cfr.T43.«s3176.4», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.4», "2", some 1⟩, rules := [{ kind := .effect, who := "gas wells", what := "escape rate calculated using current daily absolute open-flow rate", refs := [⟨UsLaw.Cfr.T43.«s3176.4», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.4», "3", some 2⟩, rules := [{ kind := .effect, who := "oil wells", what := "escape rate calculated by multiplying gas/oil ratio by maximum rate", refs := [⟨UsLaw.Cfr.T43.«s3176.4», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.4», "4", some 3⟩, rules := [{ kind := .permission, who := "well being drilled in developed area", what := "determine escape rate using completed offset wells in interval", refs := [⟨UsLaw.Cfr.T43.«s3176.4», "", none⟩], quote := "" },
+        { kind := .definition, who := "Essential personnel", what := "on-site personnel directly associated with operation and necessary for control", quote := "" },
+        { kind := .definition, who := "Exploratory well", what := "any well drilled beyond known producing limits of pool", quote := "" },
+        { kind := .definition, who := "Gas well", what := "well where energy equivalent of produced gas exceeds produced oil", quote := "" },
+        { kind := .definition, who := "H2S Drilling Operations Plan", what := "written plan providing safety of essential personnel and well control", quote := "" },
+        { kind := .definition, who := "Lessee", what := "person or entity holding record title in Federal lease", refs := [⟨UsLaw.Cfr.T43.«s3160.0-5», "", none⟩], quote := "" },
+        { kind := .definition, who := "Major violation", what := "noncompliance causing or threatening immediate, substantial, adverse impacts", refs := [⟨UsLaw.Cfr.T43.«s3160.0-5», "", none⟩], quote := "" },
+        { kind := .definition, who := "Minor violation", what := "noncompliance not rising to level of major violation", refs := [⟨UsLaw.Cfr.T43.«s3160.0-5», "", none⟩], quote := "" },
+        { kind := .definition, who := "Oil well", what := "well where energy equivalent of produced oil exceeds produced gas", quote := "" },
+        { kind := .definition, who := "Operating rights owner", what := "person or entity holding operating rights in Federal lease", refs := [⟨UsLaw.Cfr.T43.«s3160.0-5», "", none⟩], quote := "" },
+        { kind := .definition, who := "Operator", what := "person or entity stating in writing responsibility for lease operations", refs := [⟨UsLaw.Cfr.T43.«s3160.0-5», "", none⟩], quote := "" },
+        { kind := .definition, who := "Potentially hazardous volume", what := "gas volume resulting in 100 ppm or 500 ppm ambient exposures", quote := "" },
+        { kind := .definition, who := "Production facilities", what := "wellhead, flowline, treating equipment, plant prior to approved measurement point", quote := "" },
+        { kind := .definition, who := "Prompt correction", what := "immediate correction of violations, with operation suspended if required", quote := "" },
+        { kind := .definition, who := "Public Protection Plan", what := "written plan providing safety of potentially affected public", quote := "" },
+        { kind := .effect, who := "Radius of exposure", what := "calculation using Pasquill-Gifford equation or other approved method", quote := "" },
+        { kind := .permission, who := "operator", what := "elect radius of exposure covering larger area when multiple sources present", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.4», "5", some 4⟩, rules := [{ kind := .effect, who := "well being drilled", what := "assume 100 ppm radius of exposure equal to 3,000 feet", cond := ["insufficient data exists", "H2S expected over 100 ppm"], amt := "3000 feet", quote := "" },
+        { kind := .definition, who := "Zones known not to contain H2S", what := "formations confirmed by prior operations to lack 100 ppm H2S", quote := "" },
+        { kind := .definition, who := "Zones known to contain H2S", what := "formations confirmed by prior operations to contain 100 ppm H2S", quote := "" },
+        { kind := .definition, who := "Zones which can reasonably be expected to contain H2S", what := "undrilled formations where basin drilling indicates potential for 100 ppm H2S", quote := "" },
+        { kind := .definition, who := "Zones which cannot reasonably be expected to contain H2S", what := "undrilled formations where basin drilling indicates no 100 ppm H2S potential", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s2650_5_1 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.5-1»,
+noncomputable def c_s3176_5 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3176.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.5-1», "a", some 0⟩, rules := [{ kind := .duty, who := "United States", what := "survey selected areas as provided in section 13 of Act", quote := "Selected areas are to be surveyed" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.5-1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.5-1», "b/1", some 2⟩, rules := [{ kind := .duty, who := "United States", what := "recalculate chargeable acreage at no cost to conform to 1973 instructions", quote := "chargeable acreage shall, at no cost" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.5-1», "b/2", some 3⟩, rules := [{ kind := .duty, who := "United States", what := "meander and segregate water bodies in surveys approved after December 5, 1983", when := "after December 5, 1983", quote := "water bodies shall be meandered and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.5-1», "b/3", some 4⟩, rules := [{ kind := .duty, who := "United States", what := "charge non-vested small lakes, rivers, or streams against Native entitlement", quote := "shall not be meandered and shall" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.5-1», "b/4", some 5⟩, rules := [{ kind := .exemption, who := "United States", what := "determinations of meanders do not require ground monumentation", exc := ["specifically required by law or good cause"], quote := "shall not require monumentation on the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s2650_5_2 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.5-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.5-2», "", none⟩, rules := [{ kind := .permission, who := "United States", what := "apply rule of approximation to acreage limitations on conveyances and surveys", quote := "rule of approximation may be applied" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.5», "", none⟩, rules := [{ kind := .purpose, who := "this subpart", what := "establish minimum acceptable standards and classify violations for H2S operations", quote := "" },
+        { kind := .power, who := "authorized officer", what := "require reasonable and necessary standards, corrective actions, and abatement periods", quote := "" },
+        { kind := .right, who := "affected party", what := "seek review of varied standards, actions, or abatement periods", refs := [⟨UsLaw.Cfr.T43.«s3165.3», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s2650_5_3 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.5-3»,
+noncomputable def c_s3176_6 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3176.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.5-3», "", none⟩, rules := [{ kind := .duty, who := "United States", what := "group contiguous regional selections and survey as one tract", quote := "Lands to be conveyed to a" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit H2S Drilling Operations Plan and applicable Public Protection Plan in APD", refs := [⟨UsLaw.Cfr.T43.«s3176.7», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3176.7», "b", some 4⟩], quote := "" },
+        { kind := .permission, who := "applicant", what := "submit single H2S plan and Public Protection Plan for multiple filings", quote := "" },
+        { kind := .effect, who := "APD", what := "APD deemed incomplete upon failure to submit required plans", refs := [⟨UsLaw.Cfr.T43.«s3162.3-1», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "submit statement that all personnel receive proper H2S training", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c/1", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "submit legible well site diagram of accurate scale showing specified features", refs := [⟨UsLaw.Cfr.T43.«s3176.6», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T43.«s3176.6», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T43.«s3176.6», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T43.«s3176.6», "b/2/iv", some 7⟩, ⟨UsLaw.Cfr.T43.«s3176.6», "b/2/v", some 8⟩, ⟨UsLaw.Cfr.T43.«s3176.6», "b/2/vi", some 9⟩, ⟨UsLaw.Cfr.T43.«s3176.6», "b/2/vii", some 10⟩, ⟨UsLaw.Cfr.T43.«s3176.6», "b/2/viii", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/2/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/2/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/2/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/2/vi", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/2/vii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/2/viii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/3/i/A", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "describe well control equipment including flare lines and ignition", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/3/i/B", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "describe remote controlled choke in H2S Drilling Operations Plan", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/3/i/C", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "describe flare gun and flares in H2S Drilling Operations Plan", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/3/i/D", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "describe mud-gas separator and rotating head", cond := ["exploratory well"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/3/ii/A", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "describe location, type, storage, and maintenance of breathing apparatus", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/3/ii/B", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "describe means of communication when using protective breathing apparatus", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/3/iii", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "describe H2S detection sensors, alarms, and portable monitors", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/3/iv/A", some 23⟩, rules := [{ kind := .duty, who := "operator", what := "describe visual warning systems including wind indicators, signs, and flags", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/3/v/A", some 25⟩, rules := [{ kind := .duty, who := "operator", what := "describe mud program including system, additives, and degassing system", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/3/vi", some 26⟩, rules := [{ kind := .duty, who := "operator", what := "describe metallurgical properties of tubular goods and exposed well control equipment", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "d/3", some 48⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/3/vii", some 27⟩, rules := [{ kind := .duty, who := "operator", what := "describe means of communication from wellsite", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "b/4", some 28⟩, rules := [{ kind := .duty, who := "operator", what := "submit plans for well testing in H2S Drilling Operations Plan", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "c/1", some 30⟩, rules := [{ kind := .duty, who := "operator", what := "submit radii calculations and Public Protection Plan within 60 days", when := "within 60 days after completion", refs := [⟨UsLaw.Cfr.T43.«s3176.7», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3176.7», "b/2", some 9⟩], quote := "" },
+        { kind := .penalty, who := "violator", what := "failure to submit required information is minor violation abatable in 20-40 days", amt := "20 to 40 days", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "c/2", some 31⟩, rules := [{ kind := .duty, who := "operator", what := "test H2S concentration initially and provide results upon request", quote := "" },
+        { kind := .penalty, who := "violator", what := "failure to test gas is minor violation abatable in 20-40 days", amt := "20 to 40 days", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "c/3", some 32⟩, rules := [{ kind := .duty, who := "operator", what := "notify authorized officer within 60 days of specified 5 percent increase", when := "within 60 days after identification", amt := "5 percent", refs := [⟨UsLaw.Cfr.T43.«s3176.6», "c/1", some 30⟩], quote := "" },
+        { kind := .penalty, who := "violator", what := "failure to submit notice is minor violation abatable in 20-40 days", amt := "20 to 40 days", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "d/1", some 34⟩, rules := [{ kind := .duty, who := "operator", what := "review plans annually and submit necessary revisions upon request", quote := "" },
+        { kind := .penalty, who := "violator", what := "failure to submit plan revisions is minor violation abatable in 20-40 days", amt := "20 to 40 days", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.6», "d/2", some 35⟩, rules := [{ kind := .duty, who := "operator", what := "report release of potentially hazardous H2S volume within 24 hours", when := "no later than 24 hours following identification", amt := "24 hours", quote := "" },
+        { kind := .penalty, who := "violator", what := "failure to report release is minor violation abatable in 24 hours", amt := "24 hours", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 23, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 34, some 35] }
+
+noncomputable def c_s3176_7 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3176.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "determine H2S radius of exposure on all subject wells and facilities", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "a/1", some 1⟩, rules := [{ kind := .effect, who := "operator", what := "Public Protection Plan required if 100 ppm radius includes public areas", cond := ["100 ppm radius > 50 feet"], amt := "50 feet", refs := [⟨UsLaw.Cfr.T43.«s3176.7», "b", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "a/2", some 2⟩, rules := [{ kind := .effect, who := "operator", what := "Public Protection Plan required if 500 ppm radius includes public road", cond := ["500 ppm radius > 50 feet"], amt := "50 feet", refs := [⟨UsLaw.Cfr.T43.«s3176.7», "b", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "a/3", some 3⟩, rules := [{ kind := .effect, who := "operator", what := "Public Protection Plan required if 100 ppm radius is >= 3,000 feet", cond := ["100 ppm radius >= 3000 feet", "facilities or roads maintained for public use"], amt := "3000 feet", refs := [⟨UsLaw.Cfr.T43.«s3176.7», "b", some 4⟩, ⟨UsLaw.Cfr.T43.«s3176.8», "", none⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "submit Public Protection Plan when applicability criteria met", refs := [⟨UsLaw.Cfr.T43.«s3176.7», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3176.6», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3176.6», "c", some 29⟩, ⟨UsLaw.Cfr.T43.«s3176.6», "d", some 33⟩], quote := "" },
+        { kind := .permission, who := "operator", what := "submit one Public Protection Plan per well, lease, agreement, unit, or field", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/1/ii", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "activate Public Protection Plan immediately upon detecting potentially hazardous H2S release", quote := "" },
+        { kind := .penalty, who := "violator", what := "failure to activate Plan immediately is major violation requiring prompt correction", quote := "" },
+        { kind := .duty, who := "operator", what := "maintain copy of Public Protection Plan available at site or facility", quote := "" },
+        { kind := .penalty, who := "violator", what := "failure to make Plan available is minor violation abatable within specified period", amt := "24 hours, 5 to 7 days", quote := "" },
+        { kind := .power, who := "authorized officer", what := "require more stringent public protection plans in high density or special cases", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/A", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "include key personnel duties and public alerting instructions in Plan", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/B", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "include contact list of residents and building safety managers in Plan", refs := [⟨UsLaw.Cfr.T43.«s3176.7», "a", some 0⟩], quote := "" },
+        { kind := .duty, who := "operator", what := "ensure individuals at greatest risk are notified first", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/C", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "include emergency services telephone call list and required responses in Plan", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/D", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "include legible radius plat of dwellings, schools, roads, and public areas", amt := "3000 feet", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/E", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "provide advance briefings on H2S hazards and emergency steps", refs := [⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/B", some 13⟩, ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/E/1", some 17⟩, ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/E/2", some 18⟩, ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/E/3", some 19⟩, ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/E/4", some 20⟩, ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/E/5", some 21⟩, ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/E/6", some 22⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/E/1", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/E/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/E/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/E/4", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/E/5", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/E/6", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/F", some 23⟩, rules := [{ kind := .duty, who := "operator", what := "include gas ignition guidelines designating authorized personnel and ignition conditions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/G", some 24⟩, rules := [{ kind := .duty, who := "operator", what := "include post-release containment measures in Public Protection Plan", refs := [⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/G/1", some 25⟩, ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/G/2", some 26⟩, ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/G/3", some 27⟩, ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/G/4", some 28⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/G/1", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/G/2", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/G/3", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/G/4", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.7», "b/2/ii/H", some 29⟩, rules := [{ kind := .duty, who := "operator", what := "include description of H2S detection system for production facilities", scope := "production facilities", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 7, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s3176_8 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3176.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "keep H2S Drilling Operations Plan available at well site", when := "operation subject to subpart", quote := "A copy of the H2S Drilling" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "complete initial H2S training and install, test, operate safety equipment", when := "500 feet above or 3 days prior", quote := "Initial H2S training shall be completed" },
+        { kind := .exemption, who := "operator", what := "submit specific H2S operations plan for completion and workovers", quote := "A specific H2S operations plan for" },
+        { kind := .duty, who := "operator", what := "complete training and operate required equipment before completion/workover operations", quote := "all required equipment and warning systems" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "control well, suspend drilling ahead, obtain compliant materials and equipment", cond := ["H2S encountered in excess of 100 ppm"], exc := ["detrimental to well control"], refs := [⟨UsLaw.Cfr.T43.«s3176.8», "a/3", some 3⟩], quote := "The operator shall immediately ensure control" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "notify authorized officer of event and mitigating steps", when := "as soon as possible, no later next business day", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "a/3", some 3⟩], quote := "The operator shall notify the authorized" },
+        { kind := .duty, who := "operator", what := "notify authorized officer of drilling resumption date", cond := ["notification subsequent to drilling resumption"], when := "no later than the next business day", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "a/3", some 3⟩], quote := "If said notification is subsequent to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "meet subpart requirements prior to resuming drilling ahead", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "a/3", some 3⟩], quote := "It is the operator's responsibility to" },
+        { kind := .exemption, who := "operator", what := "suspend drilling ahead pending receipt of written plans", cond := ["complete copies filed within 5 business days"], refs := [⟨UsLaw.Cfr.T43.«s3176.8», "a/3", some 3⟩], quote := "Drilling ahead operations will not be" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "b/1", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "establish 2 roads at location where practical", quote := "Where practical, 2 roads shall be" },
+        { kind := .duty, who := "operator", what := "provide clearly marked footpath to safe area", cond := ["alternate road is not practical"], refs := [⟨UsLaw.Cfr.T43.«s3176.8», "b/1", some 8⟩], quote := "a clearly marked footpath shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "b/2", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "keep alternate escape route passable at all times", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "b/1", some 8⟩], quote := "The alternate escape route shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "b/3", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "designate secondary means of egress for workovers", quote := "For workovers, a secondary means of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "c", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "ensure all personnel trained in H2S drilling and contingency procedures", refs := [⟨UsLaw.Cfr.T43.«s3176.11», "", none⟩], quote := "operator shall ensure that all personnel" },
+        { kind := .duty, who := "operator", what := "accomplish training before well comes under terms of subpart", quote := "operator also shall ensure that the" },
+        { kind := .duty, who := "operator", what := "conduct initial training session and weekly drills for each crew", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c", some 11⟩], quote := "a minimum of an initial training" },
+        { kind := .duty, who := "operator", what := "review site-specific Drilling Operations Plan during initial training session", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c", some 11⟩], quote := "The initial training session for each" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "c/1/i", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "record all training sessions and drills on driller's log", quote := "All training sessions and drills shall" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "c/1/ii", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "designate at least 2 briefing areas 150 feet from wellbore", quote := "at least 2 briefing areas shall" },
+        { kind := .effect, who := "primary briefing area", what := "designate briefing area located most normally upwind as primary", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c/1/ii", some 14⟩], quote := "The briefing area located most normally" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "c/1/iii", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "designate person primarily responsible for safety and training programs", quote := "One person (by job title) shall" },
+        { kind := .duty, who := "operator", what := "implement proper respiratory protection equipment program per ANSI Z88.2-1992", refs := [⟨UsLaw.Cfr.T43.«s3176.11», "", none⟩], quote := "operator shall ensure that proper respiratory" },
+        { kind := .duty, who := "operator", what := "provide accessible breathing apparatus to essential personnel", quote := "Proper protective breathing apparatus shall be" },
+        { kind := .duty, who := "operator", what := "provide escape and pressure-demand working equipment for essential personnel", quote := "Escape and pressure-demand type working equipment" },
+        { kind := .duty, who := "essential personnel", what := "obtain continuous seal to face with pressure-demand equipment", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c/1/iii", some 15⟩], quote := "essential personnel shall be able to" },
+        { kind := .duty, who := "operator", what := "ensure service companies have proper respiratory protection equipment", quote := "operator shall ensure that service companies" },
+        { kind := .duty, who := "operator", what := "provide accessible lightweight escape-type SCBA at derrickman location", amt := "minimum 5-minute supply", quote := "Lightweight, escape-type, self-contained breathing apparatus" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "c/2/ii", some 18⟩, rules := [{ kind := .duty, who := "operator", what := "plan storage and maintenance to provide 1 apparatus per person", quote := "Storage and maintenance of protective breathing" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "c/2/iii/A", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "provide effective means of communication when using protective breathing apparatus", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c/2/ii", some 18⟩], quote := "Effective means of communication when using" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "c/2/iii/B", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "provide flare gun and flares to ignite the well", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c/2/ii", some 18⟩], quote := "Flare gun and flares to ignite" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "c/2/iii/C", some 22⟩, rules := [{ kind := .duty, who := "operator", what := "provide telephone, radio, or communication device at safe area where practical", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c/2/ii", some 18⟩], quote := "Telephone, radio, mobile phone, or" },
+        { kind := .duty, who := "operator", what := "install automated H2S detection and monitoring system with alarms", amt := "10 and 15 ppm", quote := "Each drilling/completion site shall have an" },
+        { kind := .duty, who := "operator", what := "install, calibrate, test, and maintain detection system per manufacturer recommendations", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c/2/iii/C", some 22⟩], quote := "The detection system shall be installed," },
+        { kind := .duty, who := "operator", what := "record all tests of H2S monitoring system on driller's log", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c/2/iii/C", some 22⟩], quote := "All tests of the H2S monitoring" },
+        { kind := .duty, who := "operator", what := "locate 1 operational sensing point close to wellbore for workovers", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c/2/iii/C", some 22⟩], quote := "operational sensing point shall be located" },
+        { kind := .duty, who := "operator", what := "install wind direction indicators visible at all times during drilling", quote := "Equipment to indicate wind direction at" },
+        { kind := .duty, who := "operator", what := "provide wind direction indicator at each briefing area if necessary", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c/2/iii/C", some 22⟩], quote := "wind direction indicator at each of" },
+        { kind := .duty, who := "operator", what := "display operational danger or caution signs along controlled accesses", when := "terms of subpart in effect", quote := "operational danger or caution sign(s) shall" },
+        { kind := .duty, who := "operator", what := "paint signs high visibility red, black and white, or yellow", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c/2/iii/C", some 22⟩], quote := "Each sign shall be painted a" },
+        { kind := .duty, who := "operator", what := "place legible signs 200 to 500 feet from well site", amt := "200 feet to 500 feet", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c/2/iii/C", some 22⟩], quote := "The sign(s) shall be legible and" },
+        { kind := .duty, who := "operator", what := "format sign wording to prescribed text or approved equivalent", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c/2/iii/C", some 22⟩], quote := "The sign(s) shall read: “DANGER—POISON" },
+        { kind := .duty, who := "operator", what := "ensure signs and flags visible under normal lighting and weather", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c/2/iii/C", some 22⟩], quote := "All sign(s) and, when appropriate," },
+        { kind := .duty, who := "operator", what := "display red flags", when := "H2S detected in excess of 10 ppm", amt := "10 ppm", quote := "When H2S is detected in excess" },
+        { kind := .duty, who := "operator", what := "move non-essential personnel to safe area and mask-up essential personnel", when := "H2S detected in excess of 10 ppm", amt := "10 ppm", quote := "non-essential personnel shall be moved to" },
+        { kind := .permission, who := "operator", what := "proceed with operations once warning response accomplished", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "c/2/iii/C", some 22⟩], quote := "Once accomplished, operations may proceed." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "d/1/i", some 35⟩, rules := [{ kind := .duty, who := "operator", what := "kill well with mud when H2S exceeds 100 ppm during nonmud drilling", amt := "100 ppm", quote := "well shall be killed with a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "d/1/ii", some 36⟩, rules := [{ kind := .duty, who := "operator", what := "design and install flare system to safely burn H2S gas", quote := "A flare system shall be designed" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "d/1/iii", some 37⟩, rules := [{ kind := .duty, who := "operator", what := "locate flare lines far from site and mouth at least 150 feet from wellbore", exc := ["otherwise approved by authorized officer"], amt := "150 feet", quote := "Flare lines shall be located as" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "d/1/iv", some 38⟩, rules := [{ kind := .duty, who := "operator", what := "equip flare system with suitable and safe means of ignition", quote := "The flare system shall be equipped" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "d/1/v", some 39⟩, rules := [{ kind := .duty, who := "operator", what := "provide supplemental fuel to flare system when flaring noncombustible gas", quote := "system shall be provided supplemental fuel" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "d/1/vi", some 40⟩, rules := [{ kind := .duty, who := "operator", what := "provide SO2 portable detection equipment at wellsite where SO2 may release", quote := "make SO2, portable detection equipment available" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "d/1/vii", some 41⟩, rules := [{ kind := .duty, who := "operator", what := "implement Public Protection Plan", cond := ["flare impact area reaches 2 ppm SO2 in public areas"], amt := "2 ppm", quote := "Public Protection Plan shall be implemented." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "d/1/viii", some 42⟩, rules := [{ kind := .duty, who := "operator", what := "install remote controlled choke for H2S drilling and completion where feasible", quote := "remote controlled choke shall be installed" },
+        { kind := .permission, who := "operator", what := "use remote-controlled valve in lieu of choke for completion operations", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "d/1/viii", some 42⟩], quote := "A remote-controlled valve may be used" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.8», "d/1/ix", some 43⟩, rules := [{ kind := .duty, who := "operator", what := "install and operate mud-gas separators and rotating heads on exploratory wells", quote := "Mud-gas separators and rotating heads shall" },
+        { kind := .duty, who := "operator", what := "maintain pH of 10 or above in freshwater-base mud system", exc := ["authorized officer approves lesser pH"], amt := "10", quote := "A pH of 10 or above" },
+        { kind := .duty, who := "operator", what := "degas drilling mud and pipe gases into flare system", refs := [⟨UsLaw.Cfr.T43.«s3176.11», "", none⟩], quote := "Drilling mud containing H2S gas shall" },
+        { kind := .duty, who := "operator", what := "maintain sufficient mud additives on location to scavenge H2S", cond := ["formation pressures are unknown"], quote := "Sufficient quantities of mud additives shall" },
+        { kind := .duty, who := "operator", what := "ensure all equipment potentially exposed to H2S is suitable", quote := "All equipment that has the potential" },
+        { kind := .duty, who := "operator", what := "construct equipment conforming to NACE MR 0175-2021", refs := [⟨UsLaw.Cfr.T43.«s3176.11», "", none⟩], quote := "properties of the materials used shall" },
+        { kind := .effect, who := "manufacturer's verification of design", what := "constitute sufficient verification of suitable service in H2S environment", refs := [⟨UsLaw.Cfr.T43.«s3176.8», "d/1/ix", some 43⟩], quote := "The manufacturer's verification of design for" },
+        { kind := .duty, who := "operator", what := "conduct testing with minimum personnel in immediate vicinity", quote := "Testing shall be performed with a" },
+        { kind := .duty, who := "operator", what := "conduct drill-stem testing only during daylight without surface flow", exc := ["prior approval by authorized officer"], quote := "drill-stem testing of H2S zones" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 18, some 20, some 21, some 22, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43] }
+
+noncomputable def c_s3176_9 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3176.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "existing production facilities", what := "bring into conformance with section", when := "within 1 year after January 22, 1991", quote := "shall be brought into conformance within" },
+        { kind := .exemption, who := "existing equipment in safe working condition", what := "exempt from metallurgical requirements in paragraph (c)(7)", when := "as of January 22, 1991", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c/7", some 19⟩], quote := "is specifically exempt from the metallurgical" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "a/2", some 2⟩, rules := [{ kind := .duty, who := "production facilities constructed post-1991", what := "meet requirements and minimum standards in section", when := "after January 22, 1991", quote := "shall be designed, constructed, and operated" },
+        { kind := .duty, who := "operator", what := "obtain authorized officer approval for variations", refs := [⟨UsLaw.Cfr.T43.«s3176.10», "", none⟩], quote := "shall be approved by the authorized" },
+        { kind := .duty, who := "operator", what := "determine radius of exposure under § 3176.4", exc := ["for storage tanks"], refs := [⟨UsLaw.Cfr.T43.«s3176.4», "", none⟩], quote := "a determination of the radius of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "collect or reduce vapors from system", cond := ["sustained ambient H2S exceeds 10 ppm"], quote := "the operator shall collect or reduce" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "b/1", some 5⟩, rules := [{ kind := .right, who := "operator", what := "need not determine radius of exposure", scope := "storage tanks", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "b", some 4⟩], quote := "No determination of a radius of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "b/2", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "chain or mark stairs or ladders", scope := "storage tanks", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "b", some 4⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "b/6", some 10⟩], quote := "All stairs/ladders leading to the top" },
+        { kind := .permission, who := "operator", what := "post danger sign at gates instead", cond := ["storage tanks require fencing"], scope := "storage tanks", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "b", some 4⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "b/6", some 10⟩], quote := "a danger sign posted at the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "b/3", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "post danger sign on or within 50 feet", scope := "storage tanks", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "b", some 4⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "b/6", some 10⟩], quote := "A danger sign shall be posted" },
+        { kind := .permission, who := "operator", what := "post danger sign at locked gates instead", cond := ["storage tanks require fencing"], scope := "storage tanks", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "b", some 4⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "b/6", some 10⟩], quote := "a danger sign posted at the locked" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "b/4", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "paint sign in high-visibility red black white", scope := "storage tanks", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "b", some 4⟩], quote := "The sign(s) shall be painted in" },
+        { kind := .duty, who := "operator", what := "use specified warning text or approved equivalent", scope := "storage tanks", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "b", some 4⟩], quote := "The sign(s) shall read: “DANGER—POISON" },
+        { kind := .duty, who := "operator", what := "use bilingual or multilingual signs where appropriate", scope := "storage tanks", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "b", some 4⟩], quote := "Where appropriate, bilingual or multilingual warning" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "b/5", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "install at least 1 wind direction indicator", scope := "storage tanks", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "b", some 4⟩], quote := "At least 1 permanent wind direction" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "b/6", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "provide fence and gate restricting public access", cond := ["located within 1/4 mile of specified areas"], scope := "storage tanks", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "b", some 4⟩], quote := "A minimum 5-foot chain-link, 5-strand" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "b/7", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "lock required gates when unattended", scope := "storage tanks", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "b", some 4⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "b/6", some 10⟩], quote := "shall be locked when unattended by" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "c/1", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "post danger signs on or within 50 feet", scope := "production facilities", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "b/4", some 8⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "b/6", some 10⟩], quote := "Danger signs as specified in paragraph" },
+        { kind := .permission, who := "operator", what := "post one danger sign", cond := ["storage tanks and production facilities collocated"], scope := "production facilities", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩], quote := "1 such danger sign shall suffice." },
+        { kind := .permission, who := "operator", what := "post one danger sign at gate instead", cond := ["facilities require fencing"], scope := "production facilities", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "b/6", some 10⟩], quote := "1 such danger sign at the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "c/2", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "post legible owner-identifying danger signs at road crossings", scope := "well flowlines and lease gathering lines", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "b/4", some 8⟩], quote := "Danger signs, as specified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "c/3", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "fence and gate production facilities", cond := ["within 1/4 mile of specified areas"], exc := ["flowlines"], scope := "production facilities", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "b/6", some 10⟩], quote := "Fencing and gate(s), as specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "c/4", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "lock required gates when unattended", scope := "production facilities", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "c/3", some 15⟩], quote := "shall be locked when unattended by" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "c/5", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "install wind direction indicator", exc := ["flowlines"], scope := "production facilities", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "b/5", some 9⟩], quote := "Wind direction indicator(s) as specified in" },
+        { kind := .permission, who := "operator", what := "install one wind indicator", cond := ["storage tanks and production facilities collocated"], scope := "production facilities", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩], quote := "1 such indicator shall suffice." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "c/6", some 18⟩, rules := [{ kind := .duty, who := "operator", what := "provide secondary immediate well control equipment", exc := ["produced by artificial lift"], scope := "wells", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩], quote := "All wells, unless produced by artificial" },
+        { kind := .duty, who := "operator", what := "install minimum 2 master valves", cond := ["criteria in § 3176.7(a) are met"], scope := "wells", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩, ⟨UsLaw.Cfr.T43.«s3176.7», "a", some 0⟩], quote := "a minimum of 2 master valves" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "c/7", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "select equipment considering H2S environment and stresses", scope := "production facilities", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩, ⟨UsLaw.Cfr.T43.«s3176.11», "", none⟩], quote := "All equipment shall be chosen with" },
+        { kind := .duty, who := "operator", what := "use NACE MR 0175-2021 for metallic equipment", scope := "production facilities", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩, ⟨UsLaw.Cfr.T43.«s3176.11», "", none⟩], quote := "NACE MR 0175-2021 (incorporated by" },
+        { kind := .effect, who := "NACE MR 0175-90 through MR 0175-2021", what := "complies with paragraph (c)(7) requirements", scope := "production facilities", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩], quote := "The use of NACE MR 0175-90" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "c/8", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "install automatic safety valves or shut-in controls", cond := ["100 ppm radius includes specified areas"], scope := "production facilities", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩], quote := "the operator shall install automatic safety" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "c/9", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "set safety valves to activate upon release", scope := "production facilities", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩, ⟨UsLaw.Cfr.T43.«s3176.9», "c/8", some 20⟩], quote := "The automatic safety valves or shutdowns," }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "c/10", some 22⟩, rules := [{ kind := .duty, who := "operator", what := "modify production facility as approved by officer", cond := ["venting or flaring reaches specified concentrations"], scope := "production facilities", refs := [⟨UsLaw.Cfr.T43.«s3176.9», "c", some 12⟩], quote := "the operator shall modify the production" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3176.9», "d", some 23⟩, rules := [{ kind := .duty, who := "operator", what := "submit Public Protection Plan under § 3176.7(b)(1)", cond := ["conditions defined in § 3176.7(a) exist"], refs := [⟨UsLaw.Cfr.T43.«s3176.7», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3176.7», "b/1", some 5⟩, ⟨UsLaw.Cfr.T43.«s3176.7», "b/2", some 9⟩], quote := "a Public Protection Plan for producing" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s3177_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3177.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.1», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "established pursuant to mineral leasing statutes authority", quote := "This subpart is established pursuant to" },
+        { kind := .power, who := "Secretary of Agriculture", what := "regulate surface-disturbing activities on National Forest lands", scope := "National Forest lands", quote := "the Secretary of Agriculture shall regulate" }] }],
     worded := [none] }
 
-noncomputable def c_s2650_5_4 : Coverage :=
-  { sec := UsLaw.Cfr.T43.«s2650.5-4»,
+noncomputable def c_s3177_10 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3177.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.5-4», "a", some 0⟩, rules := [{ kind := .duty, who := "United States", what := "survey only exterior boundaries of contiguous village entitlements after total selection", quote := "Only the exterior boundaries of contiguous" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.5-4», "b", some 1⟩, rules := [{ kind := .duty, who := "United States", what := "survey tracts required to be conveyed under section 14(c) of Act", quote := "Surveys will be made within the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2650.5-4», "c", some 2⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.10», "", none⟩, rules := [{ kind := .procedure, who := "authorized officer", what := "conduct inspections during pit construction and operation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.10», "a", some 0⟩, rules := [{ kind := .effect, who := "unapproved disposal method", what := "considered incident of noncompliance subject to shut-in or penalties", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.10», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "notify authorized officer to inspect leak detection system", when := "\"at least 2 business days prior\"", amt := "2 business days", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.10», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "notify authorized officer of pit completion", when := "\"at least 2 business days prior\"", amt := "2 business days", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.10», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "maintain and operate lined pit to prevent unauthorized subsurface discharge", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.10», "e", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "maintain pit as designed to prevent surface water entrance", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.10», "f", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "maintain and operate pit to prevent unauthorized surface discharge", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.10», "g", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "maintain outside levee walls to minimize erosion", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.10», "h", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "keep pit reasonably free from surface liquid hydrocarbons", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.10», "i", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "inspect leak detection system monthly and keep records", amt := "1 month", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.10», "j", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "submit Sundry Notice for approval prior to abandonment", exc := ["\"previously approved\""], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.10», "k", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "submit Sundry Notice amending pit design upon water change", when := "\"causes the pit no longer to meet\"", refs := [⟨UsLaw.Cfr.T43.«s3177.8», "b/1", some 8⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s3177_11 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3177.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.11», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish NPDES permit, water quality analysis, and Sundry Notice", when := "\"applying to use the surface discharge disposal\"", quote := "" },
+        { kind := .effect, who := "BLM", what := "jurisdiction over operations from point of origin to discharge", quote := "" },
+        { kind := .effect, who := "EPA or primacy State", what := "jurisdiction over operations from discharge downstream", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.11», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.11», "c", some 2⟩, rules := [] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def all : List Coverage := [c_s2568_78, c_s2568_79, c_s2568_80, c_s2568_81, c_s2568_82, c_s2568_90, c_s2568_91, c_s2568_93, c_s2568_94, c_s2568_95, c_s2569_100, c_s2569_101, c_s2569_201, c_s2569_301, c_s2569_302, c_s2569_303, c_s2569_401, c_s2569_402, c_s2569_403, c_s2569_404, c_s2569_405, c_s2569_406, c_s2569_407, c_s2569_408, c_s2569_409, c_s2569_410, c_s2569_411, c_s2569_412, c_s2569_413, c_s2569_414, c_s2569_501, c_s2569_502, c_s2569_503, c_s2569_504, c_s2569_505, c_s2569_506, c_s2569_507, c_s2569_601, c_s2569_602, c_s2569_603, c_s2569_604, c_s2569_701, c_s2569_801, c_s2610_0_2, c_s2610_0_3, c_s2610_0_4, c_s2610_0_5, c_s2610_0_7, c_s2610_0_8, c_s2611_1_1, c_s2611_1_2, c_s2611_1_3, c_s2611_1_4, c_s2611_1_5, c_s2611_2, c_s2611_3, c_s2612_1, c_s2612_2, c_s2612_3, c_s2613_0_3, c_s2613_1, c_s2613_2, c_s2613_3, c_s2621_0_2, c_s2621_0_3, c_s2621_1, c_s2621_2, c_s2621_3, c_s2621_4, c_s2622_0_1, c_s2622_0_8, c_s2623_0_3, c_s2623_0_7, c_s2623_0_8, c_s2623_1, c_s2623_2, c_s2623_3, c_s2623_4, c_s2625_0_3, c_s2625_1, c_s2625_2, c_s2627_1, c_s2627_2, c_s2627_3, c_s2627_4, c_s2631_0_3, c_s2631_0_8, c_s2631_1, c_s2631_2, c_s2631_3, c_s2631_4, c_s2640_0_1, c_s2640_0_3, c_s2640_0_5, c_s2640_0_7, c_s2641_1, c_s2641_2, c_s2641_3, c_s2641_4, c_s2641_5, c_s2650_0_1, c_s2650_0_2, c_s2650_0_3, c_s2650_0_5, c_s2650_0_7, c_s2650_0_8, c_s2650_1, c_s2650_2, c_s2650_3_1, c_s2650_3_2, c_s2650_4_1, c_s2650_4_2, c_s2650_4_3, c_s2650_4_5, c_s2650_4_6, c_s2650_4_7, c_s2650_5_1, c_s2650_5_2, c_s2650_5_3, c_s2650_5_4]
+noncomputable def c_s3177_12 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3177.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.12», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "report unauthorized discharge or spills to authorized officer", refs := [⟨UsLaw.Cfr.T43.«s3177.12», "", none⟩], quote := "All unauthorized discharge or spills from disposal" }] }],
+    worded := [none] }
+
+noncomputable def c_s3177_13 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3177.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.13», "", none⟩, rules := [{ kind := .permission, who := "operator", what := "request variance from prescribed requirements or standards", refs := [⟨UsLaw.Cfr.T43.«s3177.5», "", none⟩, ⟨UsLaw.Cfr.T43.«s3177.12», "", none⟩], quote := "An operator may request that the authorized" },
+        { kind := .duty, who := "operator", what := "submit variance request in writing with required information", quote := "All such requests shall be submitted in" },
+        { kind := .duty, who := "authorized officer", what := "approve requested variance", cond := ["proposed alternative meets standard or exemption justified"], quote := "will approve the requested variance(s) if" },
+        { kind := .effect, who := "variance granted by BLM", what := "limited to BLM statutory or regulatory authority", quote := "Variances granted by BLM under this section" }] }],
+    worded := [none] }
+
+noncomputable def c_s3177_2 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3177.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.2», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "specify requirements for produced water disposal applications", quote := "The purpose of this subpart is" }] }],
+    worded := [none] }
+
+noncomputable def c_s3177_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3177.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.3», "", none⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to produced water from completed wells", scope := "Federal and Indian oil and gas leases", quote := "This subpart is applicable to disposal" },
+        { kind := .exemption, who := "disposal facilities on other lands", what := "exempt from subpart", quote := "It does not apply to approval" },
+        { kind := .exemption, who := "disposal method covered under approved enhanced recovery", what := "exempt from separate approval under subpart", quote := "Separate approval under this subpart is" }] }],
+    worded := [none] }
+
+noncomputable def c_s3177_4 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3177.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.4», "", none⟩, rules := [{ kind := .definition, who := "Authorized officer", what := "employee of BLM authorized under regulations", quote := "Authorized officer means any employee of" },
+        { kind := .definition, who := "Federal lands", what := "all lands and interests owned by United States", quote := "Federal lands means all lands and" },
+        { kind := .definition, who := "Free-board", what := "vertical distance from fluid surface to lowest point", quote := "Free-board means the vertical distance from" },
+        { kind := .definition, who := "Injection well", what := "well used for produced water or enhanced recovery", quote := "Injection well means a well used" },
+        { kind := .definition, who := "Lease", what := "contract or agreement authorizing exploration or extraction", refs := [⟨UsLaw.Cfr.T43.«s3160.0-5», "", none⟩], quote := "Lease means any contract, profit share" },
+        { kind := .definition, who := "Lessee", what := "person or entity holding record title in lease", refs := [⟨UsLaw.Cfr.T43.«s3160.0-5», "", none⟩], quote := "Lessee means a person or entity" },
+        { kind := .definition, who := "Lined pit", what := "excavated or bermed area lined to prevent seepage", quote := "Lined pit means an excavated and/or" },
+        { kind := .definition, who := "Major violation", what := "noncompliance causing or threatening immediate substantial adverse impacts", refs := [⟨UsLaw.Cfr.T43.«s3160.0-5», "", none⟩], quote := "Major violation means noncompliance that causes" },
+        { kind := .definition, who := "Minor violation", what := "noncompliance not rising to major violation", refs := [⟨UsLaw.Cfr.T43.«s3160.0-5», "", none⟩], quote := "Minor violation means noncompliance that does" },
+        { kind := .definition, who := "Natural Pollutant Discharge Elimination System (NPDES)", what := "program requiring permits for pollutant discharge", quote := "Natural Pollutant Discharge Elimination System (NPDES)" },
+        { kind := .definition, who := "Operator", what := "person or entity responsible under lease terms", refs := [⟨UsLaw.Cfr.T43.«s3160.0-5», "", none⟩], quote := "Operator means any person or entity," },
+        { kind := .definition, who := "Produced water", what := "water produced in conjunction with production", quote := "Produced water means water produced in" },
+        { kind := .definition, who := "Toxic constituents", what := "substances having harmful effects in plant animal life", quote := "Toxic constituents means substances in produced" },
+        { kind := .definition, who := "Underground Injection Control (UIC) program", what := "program ensuring subsurface injection does not endanger drinking", quote := "Underground Injection Control (UIC) program means" },
+        { kind := .definition, who := "Unlined pit", what := "excavated or bermed area not required lined", quote := "Unlined pit means an excavated and/or" }] }],
+    worded := [none] }
+
+noncomputable def c_s3177_5 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3177.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.5», "a", some 0⟩, rules := [{ kind := .duty, who := "operators", what := "comply with requirements and standards of subpart", scope := "onshore Federal and Indian leases", quote := "Operators of onshore Federal and Indian" },
+        { kind := .prohibition, who := "operator", what := "dispose of produced water without authorized officer approval", exc := ["as provided under § 3177.8(c)"], refs := [⟨UsLaw.Cfr.T43.«s3177.8», "c", some 29⟩], quote := "the operator may not dispose of" },
+        { kind := .duty, who := "operator", what := "dispose produced water by approved injection, pits, discharge", quote := "All produced water from Federal/Indian leases" },
+        { kind := .effect, who := "EPA or State approval", what := "does not grant approval without BLM approval", quote := "The approval of the Environmental Protection" },
+        { kind := .duty, who := "applicants", what := "supplement or resubmit pending NTL-2B applications", cond := ["applications do not meet standards of subpart"], quote := "Applications filed pursuant to NTL-2B" },
+        { kind := .duty, who := "authorized officer", what := "approve disposal methods in writing", quote := "The disposal methods shall be approved" },
+        { kind := .effect, who := "existing NTL-2B approvals", what := "remain valid", quote := "Existing NTL-2B approvals will remain valid." },
+        { kind := .power, who := "authorized officer", what := "impose conditions or revoke previously approved disposal permit", quote := "the authorized officer may impose additional" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.5», "b", some 1⟩, rules := [{ kind := .permission, who := "operator", what := "temporarily dispose produced water into reserve pits", exc := ["prohibited by authorized officer"], when := "up to 90 days", quote := "produced water from newly completed wells" },
+        { kind := .duty, who := "operator", what := "obtain documented approval for time extension beyond 90 days", quote := "Any extension of time beyond this" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.5», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.5», "c/1/i", some 4⟩, rules := [{ kind := .power, who := "authorized officer", what := "approve application as submitted or with modifications", when := "within 30 days of completed application", quote := "Approve the application as submitted or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.5», "c/1/ii", some 5⟩, rules := [{ kind := .power, who := "authorized officer", what := "return application with written disapproval reasons", when := "within 30 days of completed application", quote := "Return the application and advise the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.5», "c/1/iii", some 6⟩, rules := [{ kind := .power, who := "authorized officer", what := "advise applicant in writing of delay reasons", when := "within 30 days of completed application", quote := "Advise the applicant in writing of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.5», "c/2", some 7⟩, rules := [{ kind := .effect, who := "BLM water disposal approval", what := "terminates immediately upon revocation or suspension by permitting agency", quote := "the BLM water disposal approval is" },
+        { kind := .duty, who := "operator", what := "propose alternative disposal method", cond := ["facility approval revoked or suspended"], quote := "the operator is required to propose" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s3177_6 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3177.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.6», "a", some 0⟩, rules := [{ kind := .effect, who := "authorized officer", what := "approval of disposal method usually granted with disposal facility", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "submit Sundry Notice Form 3160-5 for on-lease injection well", when := "\"approval is requested for on-lease disposal\"", refs := [⟨UsLaw.Cfr.T43.«s3177.6», "a", some 0⟩], quote := "" },
+        { kind := .duty, who := "authorized officer", what := "accept UIC permit info satisfying BLM responsibilities and subpart", refs := [⟨UsLaw.Cfr.T43.«s3177.6», "a", some 0⟩], quote := "" },
+        { kind := .power, who := "authorized officer", what := "determine reference to receiving facility approval document is sufficient", cond := ["\"authorized officer has on file a copy\""], refs := [⟨UsLaw.Cfr.T43.«s3177.6», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "submit Sundry Notice Form 3160-5 for disposal in pit", when := "\"approval is requested for disposal of produced\"", refs := [⟨UsLaw.Cfr.T43.«s3177.6», "a", some 0⟩], quote := "" },
+        { kind := .duty, who := "operator", what := "comply with BLM pit requirements and standards in this subpart", refs := [⟨UsLaw.Cfr.T43.«s3177.6», "a", some 0⟩], quote := "" },
+        { kind := .prohibition, who := "authorized officer", what := "not approve pit proposal without Forest Service prior approval", cond := ["\"proposed pit location creates new surface disturbance\""], scope := "\"National Forest lands\"", refs := [⟨UsLaw.Cfr.T43.«s3177.6», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.6», "b", some 3⟩, rules := [{ kind := .purpose, who := "off-lease disposal approval process", what := "ensure proper removal and authorized facility disposal of produced water", quote := "" },
+        { kind := .duty, who := "operator", what := "submit Sundry Notice Form 3160-5 with disposal facility authorization", refs := [⟨UsLaw.Cfr.T43.«s3177.6», "b", some 3⟩], quote := "" },
+        { kind := .power, who := "authorized officer", what := "determine reference to receiving facility approval document is sufficient", cond := ["\"authorized officer has a copy of\""], refs := [⟨UsLaw.Cfr.T43.«s3177.6», "b", some 3⟩], quote := "" },
+        { kind := .permission, who := "operator", what := "incorporate right-of-way authorization info into Sundry Notice", cond := ["\"associated right-of-way authorization is required\""], refs := [⟨UsLaw.Cfr.T43.«s3177.6», "b", some 3⟩], quote := "" },
+        { kind := .duty, who := "Bureau of Land Management", what := "process both authorizations simultaneously for Bureau lands", cond := ["\"associated right-of-way authorization is required\""], refs := [⟨UsLaw.Cfr.T43.«s3177.6», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.6», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "submit Sundry Notice Form 3160-5 with UIC permit copy", exc := ["\"well is authorized by rule under 40\""], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.6», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "submit Sundry Notice Form 3160-5 to authorized officer", when := "\"approval is requested for removing water\"", refs := [⟨UsLaw.Cfr.T43.«s3177.6», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.6», "b/1/iii", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "obtain BLM or surface management agency authorization for pit/well disposal", quote := "" },
+        { kind := .duty, who := "operator or responsible party", what := "obtain right-of-way authorization for transporting produced water", quote := "" },
+        { kind := .duty, who := "operator", what := "submit Sundry Notice Form 3160-5 and UIC permit copy", when := "\"approval is requested for removing water\"", refs := [⟨UsLaw.Cfr.T43.«s3177.6», "b", some 3⟩], quote := "" },
+        { kind := .duty, who := "authorized officer", what := "accept UIC permit and grant removal approval", exc := ["\"states in writing that such approval will\""], refs := [⟨UsLaw.Cfr.T43.«s3177.6», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.6», "b/2/ii", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "submit Sundry Notice Form 3160-5 and pit permit copy", when := "\"approval is requested for removing water\"", refs := [⟨UsLaw.Cfr.T43.«s3177.6», "b", some 3⟩], quote := "" },
+        { kind := .duty, who := "authorized officer", what := "accept pit permit and grant removal approval", exc := ["\"states in writing that such approval will\""], refs := [⟨UsLaw.Cfr.T43.«s3177.6», "b", some 3⟩], quote := "" },
+        { kind := .effect, who := "authorized officer", what := "deny requested removal of produced water", cond := ["\"such a permit is not issued by\""], refs := [⟨UsLaw.Cfr.T43.«s3177.6», "b", some 3⟩], quote := "" },
+        { kind := .duty, who := "operator of disposal facility or responsible party", what := "obtain BLM or surface management agency right-of-way authorization", cond := ["\"transported over off-lease Federal or Indian lands\""], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 10] }
+
+noncomputable def c_s3177_7 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3177.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.7», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "obtain UIC permit under 40 CFR parts 144 and 146", scope := "\"Federal or Indian leases\"", quote := "" },
+        { kind := .duty, who := "operator", what := "comply with APD or Sundry Notice requirements in subpart 3171", quote := "" },
+        { kind := .duty, who := "operator", what := "design and drill or condition injection well per subpart 3172", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s3177_8 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3177.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "file application on Sundry Notice Form 3160-5 with specified data", when := "\"request approval for disposal of produced water\"", quote := "" },
+        { kind := .duty, who := "operator", what := "take all samples for water analysis at current discharge point", quote := "" },
+        { kind := .duty, who := "operator", what := "submit reclamation plan detailing closure procedures", when := "\"prior to pit abandonment\"", quote := "" },
+        { kind := .duty, who := "operator", what := "submit emergency contingency plan under 43 CFR 3162.5-1(d)", cond := ["\"requested by the authorized officer\""], refs := [⟨UsLaw.Cfr.T43.«s3162.5-1», "d", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "a", some 0⟩, rules := [{ kind := .prohibition, who := "authorized officer", what := "not consider lined pit application unless operator provides listed info", refs := [⟨UsLaw.Cfr.T43.«s3177.8», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s3177.8», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s3177.8», "a/3", some 3⟩, ⟨UsLaw.Cfr.T43.«s3177.8», "a/4", some 4⟩, ⟨UsLaw.Cfr.T43.«s3177.8», "a/5", some 5⟩, ⟨UsLaw.Cfr.T43.«s3177.8», "a/6", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/1", some 8⟩, rules := [{ kind := .power, who := "authorized officer", what := "consider approval for unlined pit disposal meeting specified criteria", refs := [⟨UsLaw.Cfr.T43.«s3177.8», "b/1/i", some 9⟩, ⟨UsLaw.Cfr.T43.«s3177.8», "b/1/ii", some 10⟩, ⟨UsLaw.Cfr.T43.«s3177.8», "b/1/iii/A", some 12⟩, ⟨UsLaw.Cfr.T43.«s3177.8», "b/1/iv", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/1/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/1/ii", some 10⟩, rules := [{ kind := .effect, who := "produced water", what := "water uses for irrigation livestock or wildlife watering considered beneficial", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/1/iii/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/1/iii/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/1/iii/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/1/iv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/i/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/i/B", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "submit water quality analysis unless waived", exc := ["\"under criterion in paragraph (b)(1)(iv)\""], refs := [⟨UsLaw.Cfr.T43.«s3177.8», "b/1/iv", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/i/C", some 20⟩, rules := [{ kind := .effect, who := "applicant", what := "average annual data acceptable for paragraph (b)(1)(iv) applications", refs := [⟨UsLaw.Cfr.T43.«s3177.8», "b/1/iv", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/i/D", some 21⟩, rules := [{ kind := .power, who := "authorized officer", what := "require percolation tests using accepted test procedures", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/i/E", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/ii", some 23⟩, rules := [{ kind := .duty, who := "operator", what := "submit written confirmation from users with application", cond := ["\"beneficial use (criterion in paragraph (b)(1)(ii)\""], refs := [⟨UsLaw.Cfr.T43.«s3177.8», "b/1/ii", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/iii", some 24⟩, rules := [{ kind := .duty, who := "operator", what := "submit additional water and hydrologic info with application", cond := ["\"application is made on the basis that\""], refs := [⟨UsLaw.Cfr.T43.«s3177.8», "b/1/iii/A", some 12⟩, ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/iii/A", some 25⟩, ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/iii/B", some 26⟩, ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/iii/C", some 27⟩, ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/iii/D", some 28⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/iii/A", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/iii/B", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/iii/C", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "b/2/iii/D", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.8», "c", some 29⟩, rules := [{ kind := .duty, who := "operator", what := "submit Sundry Notice Form 3160-5 for emergency pit", exc := ["\"approved in conjunction with a previously approved\""], quote := "" },
+        { kind := .power, who := "authorized officer", what := "establish emergency pit design criteria on case-by-case basis", quote := "" },
+        { kind := .duty, who := "operator", what := "report emergency pit use per NTL-3A and empty within 48h", exc := ["\"time is extended by the authorized officer\""], amt := "48 hours", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s3177_9 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3177.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.9», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "design pits to meet specified standards", exc := ["\"unlined pits approved under criterion in §\""], refs := [⟨UsLaw.Cfr.T43.«s3177.8», "b/1/iv", some 15⟩, ⟨UsLaw.Cfr.T43.«s3177.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s3177.9», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s3177.9», "a/3", some 3⟩, ⟨UsLaw.Cfr.T43.«s3177.9», "a/4", some 4⟩, ⟨UsLaw.Cfr.T43.«s3177.9», "a/5", some 5⟩, ⟨UsLaw.Cfr.T43.«s3177.9», "a/6", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.9», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.9», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "provide minimum of 2 feet of free-board", amt := "2 feet", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.9», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "operator", what := "not construct fences on levees", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.9», "a/4", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "construct inside grade no steeper 1:2 and outside 1:3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.9», "a/5", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "construct levee top level and at least 18 inches wide", amt := "18 inches", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.9», "a/6", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "reclaim pit location per surface management agency standards", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.9», "b", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "design lined pits to meet specified liner and detection requirements", refs := [⟨UsLaw.Cfr.T43.«s3177.9», "b/1", some 8⟩, ⟨UsLaw.Cfr.T43.«s3177.9», "b/2", some 9⟩, ⟨UsLaw.Cfr.T43.«s3177.9», "b/3", some 10⟩, ⟨UsLaw.Cfr.T43.«s3177.9», "b/4", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.9», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.9», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.9», "b/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.9», "b/4", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "include underlying leak detection system in lined pits", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3177.9», "c", some 12⟩, rules := [{ kind := .effect, who := "proposal", what := "proposal disapproved or modified for failure to meet requirements", exc := ["\"request for variance is approved by the\""], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s3178_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3178.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.1», "", none⟩, rules := [{ kind := .purpose, who := "subpart 3178", what := "address royalty-free use of produced oil or gas", quote := "The purpose of this subpart is to" },
+        { kind := .effect, who := "subpart 3178", what := "supersedes portions of NTL-4A on beneficial use", quote := "This subpart supersedes those portions of Notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s3178_10 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3178.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.10», "", none⟩, rules := [{ kind := .exemption, who := "operator", what := "not required to own or lease using equipment", quote := "The operator is not required to own" },
+        { kind := .duty, who := "operator", what := "obtain authorizations and measure and report production", quote := "The operator is responsible for obtaining all" }] }],
+    worded := [none] }
+
+noncomputable def c_s3178_2 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3178.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.2», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "subpart 3178", what := "applies to onshore Federal and Indian leases and units", exc := ["otherwise provided in this subpart"], quote := "All onshore Federal and Indian (other than" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "subpart 3178", what := "applies to IMDA oil and gas agreements", exc := ["specifically excluded or inconsistent with agreement"], quote := "Indian Mineral Development Act (IMDA) oil" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.2», "a/3", some 3⟩, rules := [{ kind := .effect, who := "subpart 3178", what := "applies to tribal energy resource development agreements", exc := ["specifically excluded in lease, agreement, or TERA"], quote := "Leases and other business agreements and contracts" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.2», "a/4", some 4⟩, rules := [{ kind := .effect, who := "subpart 3178", what := "applies to committed State or private tracts", quote := "Committed State or private tracts in a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.2», "a/5", some 5⟩, rules := [{ kind := .effect, who := "subpart 3178", what := "applies to onshore wells, equipment, and compressors", quote := "All onshore wells, and production equipment located" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.2», "b", some 6⟩, rules := [{ kind := .definition, who := "lease", what := "includes IMDA agreements", quote := "the term “lease” also includes IMDA" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s3178_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3178.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.3», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "operator", what := "no royalty due on oil or gas used onsite", refs := [⟨UsLaw.Cfr.T43.«s3178.4», "", none⟩, ⟨UsLaw.Cfr.T43.«s3178.5», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.3», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "operator", what := "no royalty due on unit PA production used on-unit", refs := [⟨UsLaw.Cfr.T43.«s3178.4», "", none⟩, ⟨UsLaw.Cfr.T43.«s3178.5», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.3», "b", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "obtain prior written BLM approval for § 3178.5 uses", refs := [⟨UsLaw.Cfr.T43.«s3178.5», "", none⟩], quote := "the operator must obtain prior written BLM" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3178_4 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3178.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.4», "a", some 0⟩, rules := [{ kind := .permission, who := "operator", what := "use produced oil or gas royalty-free without approval", refs := [⟨UsLaw.Cfr.T43.«s3178.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s3178.4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s3178.4», "a/3", some 3⟩, ⟨UsLaw.Cfr.T43.«s3178.4», "a/4", some 4⟩, ⟨UsLaw.Cfr.T43.«s3178.4», "a/5", some 5⟩, ⟨UsLaw.Cfr.T43.«s3178.4», "a/6", some 6⟩, ⟨UsLaw.Cfr.T43.«s3178.4», "a/7", some 7⟩, ⟨UsLaw.Cfr.T43.«s3178.4», "a/8", some 8⟩, ⟨UsLaw.Cfr.T43.«s3178.4», "a/9", some 9⟩, ⟨UsLaw.Cfr.T43.«s3178.4», "a/10", some 10⟩], quote := "Oil or gas produced from a lease," }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.4», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.4», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.4», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.4», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.4», "a/7", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "document removal of oil from tank or pipeline", refs := [⟨UsLaw.Cfr.T43.«s3178.4», "a", some 0⟩], quote := "The operator must document the removal of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.4», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.4», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.4», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.4», "b", some 11⟩, rules := [{ kind := .prohibition, who := "operator", what := "must not exceed reasonably necessary fuel volume", amt := "reasonably necessary fuel volume", quote := "The volume to be treated as royalty" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s3178_5 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3178.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.5», "a", some 0⟩, rules := [{ kind := .permission, who := "operator", what := "use oil or gas royalty-free with BLM approval", refs := [⟨UsLaw.Cfr.T43.«s3178.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s3178.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s3178.5», "a/3", some 3⟩], quote := "may also be used royalty-free for the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.5», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.5», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.5», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.5», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "operator", what := "submit Form 3160-5 containing § 3178.9 information", refs := [⟨UsLaw.Cfr.T43.«s3178.9», "", none⟩, ⟨UsLaw.Cfr.T43.«s3178.5», "a", some 0⟩], quote := "The operator must obtain BLM approval to" },
+        { kind := .duty, who := "operator", what := "pay royalties on disapproved volumes", cond := ["BLM disapproves request for royalty-free treatment"], quote := "the operator must pay royalties on such" },
+        { kind := .effect, who := "BLM approval", what := "deemed effective from date request was filed", cond := ["BLM approves request for royalty-free treatment"], quote := "approval will be deemed effective from the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.5», "b/2", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "measure volume of oil or gas used", refs := [⟨UsLaw.Cfr.T43.«s3178.5», "a/1", some 1⟩], quote := "the operator must measure the volume of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.5», "b/3", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "measure any gas returned under approval", refs := [⟨UsLaw.Cfr.T43.«s3178.5», "a/2", some 2⟩], quote := "the operator must measure any gas returned" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7] }
+
+noncomputable def c_s3178_6 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3178.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.6», "", none⟩, rules := [{ kind := .exemption, who := "operator", what := "moved oil or gas treated royalty-free without approval", cond := ["meets § 3178.4 criteria", "transported within lease or directional wellpad"], refs := [⟨UsLaw.Cfr.T43.«s3178.4», "", none⟩, ⟨UsLaw.Cfr.T43.«s3178.6», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3178.6», "b", some 1⟩], quote := "Oil or gas used after being moved" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.6», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.6», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s3178_7 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3178.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.7», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "pay royalty on oil or gas used off-lease", exc := ["provided in § 3178.6(b) or § 3178.7(b)"], refs := [⟨UsLaw.Cfr.T43.«s3178.6», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3178.7», "b", some 1⟩], quote := "royalty is owed on all oil or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.7», "b", some 1⟩, rules := [{ kind := .power, who := "BLM", what := "approve off-lease royalty-free use", cond := ["listed in § 3178.4(a)/3178.5(a)", "off-lease for accessibility/protection", "upstream of FMP"], refs := [⟨UsLaw.Cfr.T43.«s3178.4», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3178.5», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3178.7», "b/1", some 2⟩, ⟨UsLaw.Cfr.T43.«s3178.7», "b/2", some 3⟩], quote := "The BLM may grant prior written approval" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.7», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.7», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.7», "c", some 4⟩, rules := [{ kind := .procedure, who := "operator", what := "submit Sundry Notice containing § 3178.9 information", refs := [⟨UsLaw.Cfr.T43.«s3178.9», "", none⟩, ⟨UsLaw.Cfr.T43.«s3178.7», "b", some 1⟩], quote := "The operator must obtain BLM approval under" },
+        { kind := .duty, who := "operator", what := "pay royalties on disapproved volumes", cond := ["BLM disapproves request for royalty-free treatment"], quote := "the operator must pay royalties on such" },
+        { kind := .effect, who := "BLM approval", what := "deemed effective from date request was filed", cond := ["BLM approves request for royalty-free treatment"], quote := "approval will be deemed effective from the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.7», "d", some 5⟩, rules := [{ kind := .effect, who := "other measurement or commingling approval", what := "does not constitute approval of off-lease royalty-free use", quote := "Approval of measurement or commingling off the" },
+        { kind := .duty, who := "operator or lessee", what := "expressly request and justify off-lease royalty-free use", quote := "The operator or lessee must expressly request," }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.7», "e", some 6⟩, rules := [{ kind := .permission, who := "operator", what := "report royalty-free only properly allocable fuel portion", exc := ["otherwise authorized by BLM under this section"], quote := "the operator may report as royalty free" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s3178_8 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3178.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.8», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "measure or estimate upstream royalty-free gas volumes", quote := "The operator must measure or estimate the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.8», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "measure downstream royalty-free gas volumes", refs := [⟨UsLaw.Cfr.T43.«s3178.4», "", none⟩, ⟨UsLaw.Cfr.T43.«s3178.7», "", none⟩], quote := "The operator must measure the volume of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.8», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "measure and document royalty-free oil volumes", refs := [⟨UsLaw.Cfr.T43.«s3178.4», "", none⟩, ⟨UsLaw.Cfr.T43.«s3178.7», "", none⟩], quote := "The operator must measure the volume of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.8», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "apply for FMP to measure removed oil/gas", cond := ["operator removes oil or gas downstream FMP"], refs := [⟨UsLaw.Cfr.T43.«s3173.12», "", none⟩, ⟨UsLaw.Cfr.T43.«s3178.4», "", none⟩, ⟨UsLaw.Cfr.T43.«s3178.7», "", none⟩], quote := "the operator must apply for an FMP" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.8», "e", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "use best available information when estimating gas", quote := "the operator must use the best available" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.8», "f", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "report measured or estimated volumes following ONRR requirements", quote := "Each of the volumes required to be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s3178_9 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3178.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.9», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "include specified information in Sundry Notice request", refs := [⟨UsLaw.Cfr.T43.«s3178.5», "", none⟩, ⟨UsLaw.Cfr.T43.«s3178.7», "", none⟩, ⟨UsLaw.Cfr.T43.«s3178.9», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3178.9», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3178.9», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3178.9», "d", some 3⟩], quote := "the operator must submit a Sundry Notice" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.9», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.9», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.9», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3178.9», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3179_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.1», "", none⟩, rules := [{ kind := .purpose, who := "subpart 3179", what := "prevent waste, protect safety, and conserve resources", quote := "The purpose of this subpart is to" },
+        { kind := .effect, who := "subpart 3179", what := "supersedes portions of NTL-4A on venting/flaring", quote := "This subpart supersedes those portions of Notice" }] }],
+    worded := [none] }
+
+noncomputable def c_s3179_10 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.10», "", none⟩, rules := [{ kind := .definition, who := "Automatic ignition system", what := "automatic ignitor and continuous pilot flame when necessary", quote := "Automatic ignition system means an automatic ignitor" },
+        { kind := .definition, who := "Capture", what := "physical containment of natural gas for transportation/use", quote := "Capture means the physical containment of natural" },
+        { kind := .definition, who := "Compressor station", what := "permanent combination of compressors moving gas through pipelines", quote := "Compressor station means any permanent combination of" },
+        { kind := .definition, who := "Gas-to-oil ratio (GOR)", what := "ratio of gas to oil in production stream", quote := "Gas-to-oil ratio (GOR) means the ratio" },
+        { kind := .definition, who := "Gas well", what := "well whose produced gas energy equivalent exceeds oil", quote := "Gas well means a well for which" },
+        { kind := .definition, who := "High-pressure flare", what := "flare stack or pit for gas going to sales", quote := "High-pressure flare means an open-air flare" },
+        { kind := .definition, who := "Liquids unloading", what := "removal of liquid hydrocarbons or water from gas wellbore", quote := "" },
+        { kind := .definition, who := "Lost oil or lost gas", what := "produced oil or gas escaping containment or flared", quote := "" },
+        { kind := .definition, who := "Low-pressure flare", what := "any flare not meeting high-pressure flare definition", quote := "" },
+        { kind := .definition, who := "Pneumatic controller", what := "automated instrument for maintaining process condition", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.10», "1", some 0⟩, rules := [{ kind := .definition, who := "Leak", what := "hydrocarbon emission detected by optical-gas-imaging instrument", quote := "A hydrocarbon emission detected by use of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.10», "2", some 1⟩, rules := [{ kind := .definition, who := "Leak", what := "at least 500 ppm hydrocarbon detected by instrument", amt := "500 ppm", quote := "At least 500 ppm of hydrocarbon" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.10», "3", some 2⟩, rules := [{ kind := .definition, who := "Leak", what := "detected via audio/visual/olfactory means or soap bubbles", quote := "A hydrocarbon emission detected via audio, visual," }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s3179_100 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.100», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "maintain BLM administrative statewide LDAR program", refs := [⟨UsLaw.Cfr.T43.«s3179.100», "b", some 1⟩], quote := "operator must maintain a BLM administrative statewide LDAR" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.100», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "submit statewide LDAR program in writing to BLM state office", refs := [⟨UsLaw.Cfr.T43.«s3179.100», "b/1", some 2⟩, ⟨UsLaw.Cfr.T43.«s3179.100», "b/2", some 3⟩, ⟨UsLaw.Cfr.T43.«s3179.100», "b/3", some 7⟩], quote := "submit a statewide LDAR program to the BLM state office" },
+        { kind := .duty, who := "new operator", what := "update LDAR program on annual update timeline upon transfer", quote := "new operator must update the LDAR program" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.100», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "identify leases, unit PAs, and CAs by geographic State", quote := "Identification of the leases, unit PAs, CAs" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.100», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "identify method and frequency of leak detection inspections", refs := [⟨UsLaw.Cfr.T43.«s3179.100», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T43.«s3179.100», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T43.«s3179.100», "b/2/iii", some 6⟩], quote := "Identification of the method and frequency of leak" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.100», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "conduct quarterly AVO inspections on wellhead-only pads", quote := "quarterly Audio-Visual-Olfactory (AVO) inspections for leak" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.100», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "conduct bimonthly AVO and quarterly OGI on equipment/storage pads", quote := "AVO inspections every other month and quarterly optical" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.100», "b/2/iii", some 6⟩, rules := [{ kind := .permission, who := "operator", what := "use other BLM-acceptable leak detection methods and frequency", quote := "Other leak detection inspection methods and frequency" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.100», "b/3", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "identify recordkeeping process for leak detection and repair", refs := [⟨UsLaw.Cfr.T43.«s3179.102», "", none⟩], quote := "operator's recordkeeping process for leak detection and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.100», "c", some 8⟩, rules := [{ kind := .duty, who := "BLM", what := "review LDAR program and notify operator if inadequate", quote := "BLM will review the operator's LDAR program" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.100», "d", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "submit statewide LDAR program by December 10, 2026", when := "no later than December 10, 2026", quote := "submit a statewide LDAR program to the state office no later than December 10, 2026" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.100», "e", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "review and update LDAR program annually", when := "annually in month of initial submission", quote := "review and update submitted LDAR programs on an annual basis" },
+        { kind := .duty, who := "operator", what := "notify BLM if LDAR program requires no changes", quote := "operator must notify the BLM state office that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s3179_101 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.101», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "repair leak as soon as practicable, within 30 calendar days", exc := ["good cause exists to delay repair"], amt := "<= 30 calendar days", quote := "repair any leak as soon as practicable, and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.101», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "notify BLM of delay cause by Sundry Notice", cond := ["good cause exists for delaying repair > 30 days"], quote := "notify the BLM of the cause by Sundry" },
+        { kind := .duty, who := "operator", what := "complete repair at earliest opportunity", quote := "complete the repair at the earliest opportunity" },
+        { kind := .prohibition, who := "BLM", what := "approve repair delay of more than 2 years", amt := "> 2 years", quote := "In no case will the BLM approve a delay of more than 2 years" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.101», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "verify repair effectiveness via follow-up inspection", when := "<= 30 calendar days after repair completion", amt := "<= 30 calendar days", quote := "verify the effectiveness of the repair by conducting" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.101», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "complete additional repairs within 15 days if ineffective", when := "within 15 calendar days", amt := "15 calendar days", quote := "complete additional repairs within 15 calendar days" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3179_102 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.102», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.102», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.102», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "document inspection date", refs := [⟨UsLaw.Cfr.T43.«s3179.100», "", none⟩, ⟨UsLaw.Cfr.T43.«s3162.4-1», "d", some 6⟩], quote := "The date of the inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.102», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "document site where inspection was conducted", refs := [⟨UsLaw.Cfr.T43.«s3179.100», "", none⟩, ⟨UsLaw.Cfr.T43.«s3162.4-1», "d", some 6⟩], quote := "The site where the inspection was" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.102», "a/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "maintain records of monitoring methods used", refs := [⟨UsLaw.Cfr.T43.«s3162.4-1», "d", some 6⟩], quote := "The monitoring method(s) used to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.102», "a/3", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "maintain list of leak components where leaks found", refs := [⟨UsLaw.Cfr.T43.«s3162.4-1», "d", some 6⟩], quote := "A list of leak components on" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.102», "a/4", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "maintain records of date each leak repaired", refs := [⟨UsLaw.Cfr.T43.«s3162.4-1», "d", some 6⟩], quote := "The date each leak was repaired" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.102», "a/5", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "maintain date and result of follow-up inspections", refs := [⟨UsLaw.Cfr.T43.«s3179.101», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3162.4-1», "d", some 6⟩], quote := "The date and result of the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.102», "b", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.102», "b/1", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "report number of sites inspected annually", refs := [⟨UsLaw.Cfr.T43.«s3179.100», "e", some 10⟩], quote := "The number of sites inspected" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.102», "b/2", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "report total leaks identified by component type", refs := [⟨UsLaw.Cfr.T43.«s3179.100», "e", some 10⟩], quote := "The total number of leaks identified" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.102», "b/3", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "report unrepaired leaks and estimated repair date", refs := [⟨UsLaw.Cfr.T43.«s3179.100», "e", some 10⟩], quote := "The total number of leaks that" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.102», "c", some 12⟩, rules := [{ kind := .exemption, who := "operator", what := "need not document AVO checks", exc := ["leak requiring repair is found"], quote := "AVO checks are not required to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s3179_11 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.11», "", none⟩, rules := [{ kind := .effect, who := "subpart 3179", what := "remainder unaffected if any provision held invalid", quote := "If a court holds any provisions of" }] }],
+    worded := [none] }
+
+noncomputable def c_s3179_2 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.2», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "subpart 3179", what := "applies to onshore Federal and Indian leases/units", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T43.«s3179.2», "b", some 5⟩], quote := "All onshore Federal and Indian (other than" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "subpart 3179", what := "applies to IMDA agreements", exc := ["specifically excluded or inconsistent with agreement"], quote := "Indian Mineral Development Act (IMDA) agreements," }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.2», "a/3", some 3⟩, rules := [{ kind := .effect, who := "subpart 3179", what := "applies to Tribal energy resource agreements/contracts", exc := ["specifically excluded in lease, agreement, or TERA"], quote := "Leases and other business agreements and contracts" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.2», "a/4", some 4⟩, rules := [{ kind := .effect, who := "subpart 3179", what := "applies to committed State or private tracts", quote := "Wells, equipment, and operations on State or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.2», "b", some 5⟩, rules := [{ kind := .effect, who := "specified sections", what := "apply only to Federal or Indian surface estate", refs := [⟨UsLaw.Cfr.T43.«s3179.50», "", none⟩, ⟨UsLaw.Cfr.T43.«s3179.90», "", none⟩, ⟨UsLaw.Cfr.T43.«s3179.100», "", none⟩, ⟨UsLaw.Cfr.T43.«s3179.101», "", none⟩, ⟨UsLaw.Cfr.T43.«s3179.102», "", none⟩], quote := "Sections 3179.50, 3179.90, and 3179.100 through" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.2», "c", some 6⟩, rules := [{ kind := .definition, who := "lease", what := "includes IMDA agreements", quote := "the term “lease” also includes IMDA" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s3179_200 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.200», "", none⟩, rules := [{ kind := .penalty, who := "operator", what := "pay immediate assessment per violation", amt := "$1,000", quote := "Flare is not combusting gas sent" }] }],
+    worded := [none] }
+
+noncomputable def c_s3179_30 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.30», "", none⟩, rules := [{ kind := .procedure, who := "BLM", what := "publish rule to enforce non-specified IBR edition", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "To enforce any edition other than that" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.30», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.30», "a/1", some 1⟩, rules := [{ kind := .effect, who := "API 22.3", what := "incorporated by reference for § 3179.71(c)", refs := [⟨UsLaw.Cfr.T43.«s3179.71», "c", some 2⟩], quote := "API Manual of Petroleum Measurement Standards Chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.30», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.30», "b", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3179_40 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.40», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "use all reasonable precautions to prevent waste", quote := "Operators must use all reasonable precautions to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.40», "b", some 1⟩, rules := [{ kind := .power, who := "Authorized Officer", what := "specify reasonable waste prevention measures in APD", quote := "The Authorized Officer may specify reasonable measures" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.40», "c", some 2⟩, rules := [{ kind := .power, who := "Authorized Officer", what := "order additional reasonable waste prevention measures", when := "after APD is approved", quote := "the Authorized Officer may order an operator" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.40», "d", some 3⟩, rules := [{ kind := .effect, who := "reasonable measures to prevent waste", what := "may reflect advances in technology and industry practice", quote := "Reasonable measures to prevent waste may reflect" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3179_41 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "a", some 0⟩, rules := [{ kind := .definition, who := "unavoidably lost", what := "lost oil where reasonable steps taken and rules complied", quote := "Lost oil is “unavoidably lost” if" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "b", some 1⟩, rules := [{ kind := .definition, who := "unavoidably lost", what := "lost gas where steps taken, rules complied, from sources", refs := [⟨UsLaw.Cfr.T43.«s3179.41», "b/1", some 2⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b/2", some 3⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b/3", some 4⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b/4", some 5⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b/5", some 6⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b/6", some 7⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b/7", some 8⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b/8", some 9⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b/9", some 10⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b/10", some 11⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b/11", some 12⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b/12", some 13⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b/13", some 14⟩], quote := "Lost gas is “unavoidably lost” if" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.41», "c", some 15⟩, rules := [{ kind := .definition, who := "avoidably lost", what := "lost oil or gas not unavoidably lost", refs := [⟨UsLaw.Cfr.T43.«s3179.41», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b", some 1⟩], quote := "Lost oil or gas that is not" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s3179_42 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.42», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "pay royalty on all avoidably lost oil/gas", refs := [⟨UsLaw.Cfr.T43.«s3179.41», "c", some 15⟩], quote := "Royalty is due on all avoidably lost" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.42», "b", some 1⟩, rules := [{ kind := .exemption, who := "operator", what := "no royalty due on unavoidably lost oil/gas", refs := [⟨UsLaw.Cfr.T43.«s3179.41», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b", some 1⟩], quote := "Royalty is not due on any unavoidably" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3179_43 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.43», "a", some 0⟩, rules := [{ kind := .procedure, who := "operator", what := "submit Sundry Notice for summarized actions", refs := [⟨UsLaw.Cfr.T43.«s3179.43», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b/12", some 13⟩, ⟨UsLaw.Cfr.T43.«s3179.71», "d/3", some 12⟩, ⟨UsLaw.Cfr.T43.«s3179.71», "e/2", some 15⟩, ⟨UsLaw.Cfr.T43.«s3179.80», "", none⟩, ⟨UsLaw.Cfr.T43.«s3179.81», "e", some 7⟩, ⟨UsLaw.Cfr.T43.«s3179.82», "", none⟩, ⟨UsLaw.Cfr.T43.«s3179.83», "c", some 7⟩, ⟨UsLaw.Cfr.T43.«s3179.101», "b", some 1⟩], quote := "Table 1 is a summary of the Sundry Notice" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.43», "b", some 1⟩, rules := [{ kind := .procedure, who := "operator", what := "provide summarized information to AO upon request", refs := [⟨UsLaw.Cfr.T43.«s3179.43», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3179.71», "c/2/i", some 5⟩, ⟨UsLaw.Cfr.T43.«s3179.71», "c/2/ii", some 6⟩, ⟨UsLaw.Cfr.T43.«s3179.72», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3179.102», "a", some 0⟩], quote := "Table 2 summarizes the locations in this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.43», "c", some 2⟩, rules := [{ kind := .procedure, who := "operator", what := "submit initial and annual LDAR program information", refs := [⟨UsLaw.Cfr.T43.«s3179.43», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3179.100», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3179.100», "d", some 9⟩, ⟨UsLaw.Cfr.T43.«s3179.100», "e", some 10⟩], quote := "Table 3 summarizes the initial LDAR program submission" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s3179_50 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.50», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "flare rather than vent any uncaptured gas", exc := ["a/1", "a/2", "a/3", "a/4", "a/5", "a/6", "a/7", "a/8"], quote := "The operator must flare, rather than vent" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.50», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "operator", what := "venting permitted if flaring is technically infeasible", quote := "Flaring the gas is technically infeasible" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.50», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "operator", what := "venting permitted if loss uncontrollable or for safety", when := "emergency conditions", quote := "Under emergency conditions, the loss of gas" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.50», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "operator", what := "venting permitted through natural-gas-activated controller or pump", quote := "The gas is vented through normal operation" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.50», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "operator", what := "venting permitted from an oil storage tank", quote := "The gas is vented from an oil storage" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.50», "a/5", some 5⟩, rules := [{ kind := .exemption, who := "operator", what := "venting permitted during downhole maintenance or liquids unloading", refs := [⟨UsLaw.Cfr.T43.«s3179.91», "", none⟩], quote := "The gas is vented during downhole well maintenance" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.50», "a/6", some 6⟩, rules := [{ kind := .exemption, who := "operator", what := "venting permitted through a leak", quote := "The gas is vented through a leak" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.50», "a/7", some 7⟩, rules := [{ kind := .exemption, who := "operator", what := "venting permitted to allow non-routine facility and pipeline maintenance", quote := "Venting is necessary to allow non-routine facility" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.50», "a/8", some 8⟩, rules := [{ kind := .exemption, who := "operator", what := "venting permitted if flaring prohibited by law or permit", quote := "flaring is prohibited by Federal, State, local" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.50», "b", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "equip flare or combustion device with automatic/on-demand ignition", quote := "All flares or combustion devices must be equipped" },
+        { kind := .penalty, who := "BLM", what := "assess operator $1,000 per violation", when := "upon discovery of flare venting instead of combusting", amt := "$1,000", quote := "subject the operator to an immediate assessment" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.50», "c", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "locate flare sufficient distance from containment area and structures", quote := "The flare must be placed a sufficient distance" },
+        { kind := .duty, who := "operator", what := "consider prevailing wind direction when locating flare", quote := "prevailing wind direction must be taken into consideration" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s3179_60 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.60», "", none⟩, rules := [{ kind := .prohibition, who := "operator", what := "flare or vent gas-well gas", exc := ["unavoidably lost under § 3179.41(b)"], refs := [⟨UsLaw.Cfr.T43.«s3179.41», "b", some 1⟩], quote := "Gas-well gas may not be flared or vented" }] }],
+    worded := [none] }
+
+noncomputable def c_s3179_70 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.70», "a", some 0⟩, rules := [{ kind := .definition, who := "oil-well gas", what := "unavoidably lost under specified regulations", cond := ["flaring due to capacity constraints or processing failures"], refs := [⟨UsLaw.Cfr.T43.«s3162.3-1», "j", some 17⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "b/11", some 12⟩, ⟨UsLaw.Cfr.T43.«s3179.42», "", none⟩, ⟨UsLaw.Cfr.T43.«s3179.70», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s3179.70», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s3179.70», "a/3", some 3⟩, ⟨UsLaw.Cfr.T43.«s3179.70», "a/4", some 4⟩], quote := "oil-well gas is “unavoidably lost” for the purposes" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.70», "a/1", some 1⟩, rules := [{ kind := .effect, who := "oil-well gas", what := "flaring limit is 0.08 Mcf per barrel monthly", when := "July 1, 2024 to July 1, 2025", amt := "0.08 Mcf per barrel oil", quote := "Flaring of 0.08 Mcf per barrel of oil" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.70», "a/2", some 2⟩, rules := [{ kind := .effect, who := "oil-well gas", what := "flaring limit is 0.07 Mcf per barrel monthly", when := "beginning July 1, 2025", amt := "0.07 Mcf per barrel oil", quote := "flaring limit of 0.07 Mcf per barrel of oil produced per month will begin on July 1, 2025" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.70», "a/3", some 3⟩, rules := [{ kind := .effect, who := "oil-well gas", what := "flaring limit is 0.06 Mcf per barrel monthly", when := "beginning July 1, 2026", amt := "0.06 Mcf per barrel oil", quote := "flaring limit of 0.06 Mcf per barrel of oil produced per month will begin on July 1, 2026" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.70», "a/4", some 4⟩, rules := [{ kind := .effect, who := "oil-well gas", what := "flaring limit is 0.05 Mcf per barrel monthly", when := "beginning July 1, 2027", amt := "0.05 Mcf per barrel oil", quote := "flaring limit of 0.05 Mcf per barrel of oil produced per month will begin on July 1, 2027" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.70», "b", some 5⟩, rules := [{ kind := .power, who := "BLM", what := "order operator to curtail or shut-in production", when := "flaring >1 Mcf/bbl for 3 consecutive months ongoing", amt := ">1 Mcf per barrel oil", quote := "order the operator to curtail or shut-in production" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.70», "c", some 6⟩, rules := [{ kind := .power, who := "BLM", what := "curtail or shut-in mixed interests only under agreement authorization", cond := ["BLM order would adversely affect non-Federal/Indian interests"], refs := [⟨UsLaw.Cfr.T43.«s3179.70», "b", some 5⟩], quote := "BLM may issue such an order only to" },
+        { kind := .procedure, who := "BLM", what := "request State regulatory authority to limit waste of gas", cond := ["BLM lacks authorization to regulate production rate"], refs := [⟨UsLaw.Cfr.T43.«s3179.70», "b", some 5⟩], quote := "BLM will contact the State regulatory authority having" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s3179_71 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "a", some 0⟩, rules := [{ kind := .permission, who := "operator", what := "commingle flared gas to common high-pressure flare without approval", refs := [⟨UsLaw.Cfr.T43.«s3179.71», "h", some 18⟩], quote := "commingle flared gas from more than one lease" },
+        { kind := .duty, who := "operator", what := "indicate commingled flare and list contributing sources on diagram", refs := [⟨UsLaw.Cfr.T43.«s3173.11», "", none⟩], quote := "site facility diagram required under § 3173.11 must" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "measure flared gas for high-pressure flares", when := "volume >= 1,050 Mcf/month over averaging period", amt := ">= 1,050 Mcf per month", quote := "operator must measure flared gas for high-pressure flares" },
+        { kind := .permission, who := "operator", what := "estimate volume flared as described in paragraph (g)", when := "measuring < 1,050 Mcf/month over averaging period", amt := "< 1,050 Mcf per month", refs := [⟨UsLaw.Cfr.T43.«s3179.71», "g", some 17⟩], quote := "operators may estimate the volume flared" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "use orifice plates and tubes or ultrasonic meters", quote := "High-pressure flares requiring measurement must use" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "c/1", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "comply with low-volume requirements for orifice metering systems", refs := [⟨UsLaw.Cfr.T43.«s3175.80», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.100», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.110», "", none⟩, ⟨UsLaw.Cfr.T43.«s3179.71», "d", some 9⟩, ⟨UsLaw.Cfr.T43.«s3179.71», "e", some 13⟩], quote := "Orifice metering systems must comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "c/2/i", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "test ultrasonic meter pursuant to API 22.3 and provide report", refs := [⟨UsLaw.Cfr.T43.«s3179.30», "", none⟩], quote := "Each ultrasonic meter make and model must be" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "install, operate, and provide ultrasonic meter specifications", quote := "Ultrasonic meters must be installed and operated" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "c/2/iii", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "comply with low-volume electronic and sampling analysis requirements", refs := [⟨UsLaw.Cfr.T43.«s3175.100», "", none⟩, ⟨UsLaw.Cfr.T43.«s3175.110», "", none⟩, ⟨UsLaw.Cfr.T43.«s3179.71», "d", some 9⟩, ⟨UsLaw.Cfr.T43.«s3179.71», "e", some 13⟩], quote := "Ultrasonic metering systems must comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "c/3", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "evaluate production facility for safe flare measurement type", quote := "Operators must evaluate the production facility" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "d", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "take gas sample from specified location for single tract", refs := [⟨UsLaw.Cfr.T43.«s3179.71», "d/1", some 10⟩, ⟨UsLaw.Cfr.T43.«s3179.71», "d/2", some 11⟩, ⟨UsLaw.Cfr.T43.«s3179.71», "d/3", some 12⟩], quote := "gas sample must be taken from one of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "d/1", some 10⟩, rules := [{ kind := .permission, who := "operator", what := "take gas sample at the flare meter", quote := "At the flare meter;" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "d/2", some 11⟩, rules := [{ kind := .permission, who := "operator", what := "take gas sample at gas FMP if composition identical", quote := "At the gas FMP, if there is" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "d/3", some 12⟩, rules := [{ kind := .permission, who := "operator", what := "take gas sample at AO-approved location via Sundry Notice", quote := "At another location approved by the AO" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "e", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "take gas sample from specified location for commingled flare", refs := [⟨UsLaw.Cfr.T43.«s3179.71», "e/1", some 14⟩, ⟨UsLaw.Cfr.T43.«s3179.71», "e/2", some 15⟩], quote := "gas sample must be taken from one of" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "e/1", some 14⟩, rules := [{ kind := .permission, who := "operator", what := "take gas sample at the flare meter", quote := "At the flare meter; or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "e/2", some 15⟩, rules := [{ kind := .permission, who := "operator", what := "take gas sample at AO-approved location via Sundry Notice", quote := "At another location approved by the AO" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "f", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "install meters and sample from locations by phased deadlines", refs := [⟨UsLaw.Cfr.T43.«s3179.71», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3179.71», "d", some 9⟩, ⟨UsLaw.Cfr.T43.«s3179.71», "e", some 13⟩], quote := "Appropriate meters must be installed at all high-pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "g", some 17⟩, rules := [{ kind := .effect, who := "operator", what := "formula for estimated flared gas volume: Vf = (Vop×GORr)-VLU-Vs", quote := "Vf = (Vop × GORr)−VLU−Vs" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "h", some 18⟩, rules := [{ kind := .effect, who := "operator", what := "formula for allocated flared volumes from common flare", refs := [⟨UsLaw.Cfr.T43.«s3179.71», "h", some 18⟩], quote := "allocate flared volumes based on the oil production" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.71», "h/i", some 19⟩, rules := [{ kind := .effect, who := "measurement point", what := "measurement points for flared volumes are not FMPs", quote := "Measurement points for flared volumes are not FMPs" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s3179_72 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.72», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "report all flared volumes per ONRR requirements", quote := "operator must report all flared volumes" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.72», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "report flared gas quality in Btu on OGOR", refs := [⟨UsLaw.Cfr.T43.«s3179.71», "d", some 9⟩, ⟨UsLaw.Cfr.T43.«s3179.71», "e", some 13⟩], quote := "operator must report the flared gas quality" },
+        { kind := .duty, who := "operator", what := "report same Btu content for all contributing sources", quote := "report the same Btu content from a common" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.72», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "maintain flared/vented records and make available to AO", when := "starting September 10, 2024", refs := [⟨UsLaw.Cfr.T43.«s3179.72», "c/1", some 3⟩, ⟨UsLaw.Cfr.T43.«s3179.72», "c/2", some 4⟩, ⟨UsLaw.Cfr.T43.«s3179.72», "c/3", some 5⟩], quote := "operators must maintain the following records" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.72», "c/1", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "record date, time, reason, and disposition for flaring", quote := "Date and time when oil or gas-well flaring" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.72», "c/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "record date, time, reason, method, and disposition for emergency", quote := "Date and time when an emergency begins" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.72», "c/3", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "record date, time, and disposition for unloading or purging", quote := "Date and time when manual downhole liquids unloading" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s3179_73 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.73», "a", some 0⟩, rules := [{ kind := .effect, who := "approval", what := "pre-existing royalty-free flaring approvals continue until November 1, 2024", when := "until November 1, 2024", quote := "Approvals to flare royalty free, which are" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.73», "b", some 1⟩, rules := [{ kind := .effect, who := "determination", what := "subpart does not affect royalty-bearing determinations for flaring before 2024-06-10", when := "flaring prior to June 10, 2024", quote := "do not affect any determination made by" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3179_80 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.80», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "notify BLM within 24 hours of well control loss", when := "within 24 hours of event start", quote := "notify the BLM within 24 hours" },
+        { kind := .duty, who := "operator", what := "submit Sundry Notice describing event within 15 days of conclusion", when := "within 15 days of event conclusion", quote := "submit to the BLM a Sundry Notice" },
+        { kind := .power, who := "BLM", what := "determine whether well control loss was due to negligence", quote := "BLM will determine whether the loss of well" },
+        { kind := .effect, who := "oil or gas", what := "loss is avoidably lost if caused by operator negligence", quote := "avoidably lost if the BLM determines that" },
+        { kind := .duty, who := "BLM", what := "notify operator in writing of avoidable loss determination", quote := "BLM will notify the operator in writing when" }] }],
+    worded := [none] }
+
+noncomputable def c_s3179_81 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.81», "a", some 0⟩, rules := [{ kind := .right, who := "operator", what := "flare gas royalty-free following completion or recompletion | until: 30 days elapse; 20,000 Mcf flared; or routed to separator", refs := [⟨UsLaw.Cfr.T43.«s3179.41», "b/2", some 3⟩, ⟨UsLaw.Cfr.T43.«s3179.42», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3179.81», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s3179.81», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s3179.81», "a/3", some 3⟩], quote := "Gas flared following well completion or recompletion is" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.81», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.81», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.81», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.81», "b", some 4⟩, rules := [{ kind := .power, who := "BLM", what := "extend 30-day flowback period by up to 60 days", amt := "up to 60 days", refs := [⟨UsLaw.Cfr.T43.«s3179.81», "a/1", some 1⟩], quote := "BLM may extend the period specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.81», "c", some 5⟩, rules := [{ kind := .power, who := "BLM", what := "increase volume limit by up to 30,000 Mcf for exploratory wells", amt := "up to 30,000 Mcf", refs := [⟨UsLaw.Cfr.T43.«s3179.81», "a/2", some 2⟩], quote := "BLM may increase the limit specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.81», "d", some 6⟩, rules := [{ kind := .effect, who := "operator", what := "30-day period extended to 90 days for exploratory CBM well", amt := "90 days", refs := [⟨UsLaw.Cfr.T43.«s3179.81», "a/1", some 1⟩], quote := "30-day period specified in paragraph (a)(1) of this section is extended to 90 days" },
+        { kind := .power, who := "BLM", what := "approve up to two 90-day evaluation period extensions", amt := "up to 2 extensions, <= 90 days each", quote := "BLM may approve up to two extensions" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.81», "e", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "submit extension request using a Sundry Notice", refs := [⟨UsLaw.Cfr.T43.«s3179.81», "b", some 4⟩, ⟨UsLaw.Cfr.T43.«s3179.81», "c", some 5⟩, ⟨UsLaw.Cfr.T43.«s3179.81», "d", some 6⟩], quote := "operator must submit its request for an extension" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s3179_82 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.82»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.82», "", none⟩, rules := [{ kind := .permission, who := "operator", what := "flare gas royalty-free during subsequent well tests <= 24 hours", exc := ["BLM approves or requires longer period"], amt := "<= 24 hours", refs := [⟨UsLaw.Cfr.T43.«s3179.41», "b/3", some 4⟩], quote := "flare gas royalty free under § 3179.41(b)(3) for no more than 24 hours" },
+        { kind := .duty, who := "operator", what := "submit request for longer test period via Sundry Notice", quote := "operator must submit any such request using" }] }],
+    worded := [none] }
+
+noncomputable def c_s3179_83 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.83»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.83», "a", some 0⟩, rules := [{ kind := .permission, who := "operator", what := "flare or vent gas royalty-free for <= 48 hours", when := "during emergency situation", amt := "<= 48 hours", refs := [⟨UsLaw.Cfr.T43.«s3179.41», "b/5", some 6⟩], quote := "flare or, if flaring is not feasible" },
+        { kind := .definition, who := "emergency situation", what := "temporary, infrequent, unavoidable situation where loss prevents human/environmental danger", quote := "“emergency situation” is a temporary, infrequent, and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.83», "b", some 1⟩, rules := [{ kind := .exemption, who := "event", what := "specified occurrences do not constitute emergency situations", refs := [⟨UsLaw.Cfr.T43.«s3179.83», "b/1", some 2⟩, ⟨UsLaw.Cfr.T43.«s3179.83», "b/2", some 3⟩, ⟨UsLaw.Cfr.T43.«s3179.83», "b/3", some 4⟩, ⟨UsLaw.Cfr.T43.«s3179.83», "b/4", some 5⟩, ⟨UsLaw.Cfr.T43.«s3179.83», "b/5", some 6⟩], quote := "following examples do not constitute emergency situations" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.83», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.83», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.83», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.83», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.83», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.83», "c", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "report flared/vented volumes and emergency details via Sundry Notice", when := "within 45 days of emergency start", refs := [⟨UsLaw.Cfr.T43.«s3179.83», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3179.41», "", none⟩], quote := "estimate and report to the AO by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s3179_90 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.90»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.90», "a", some 0⟩, rules := [{ kind := .prohibition, who := "operator", what := "keep oil storage tank hatch open beyond operational necessity", quote := "hatch on an oil storage tank may be open only" },
+        { kind := .duty, who := "operator", what := "ensure all oil storage tanks, hatches, and access points are vapor tight", quote := "hatches, connections, and other access points must be vapor tight" },
+        { kind := .penalty, who := "BLM", what := "impose $1,000 assessment for open/unlatched unattended hatch", amt := "$1,000", quote := "BLM will impose an immediate assessment of $1,000" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.90», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "flare rather than vent gas released from tank where practical and safe", quote := "gas released from an oil storage tank must be flared" },
+        { kind := .permission, who := "operator", what := "commingle storage tank vapors to single flare without BLM approval", quote := "commingle vapors from multiple storage tanks to a single flare" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3179_91 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.91»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.91», "a", some 0⟩, rules := [{ kind := .right, who := "operator", what := "vent or flare gas royalty-free during downhole maintenance <= 24 hours", cond := ["paragraphs (b) through (d) met"], amt := "<= 24 hours per event", refs := [⟨UsLaw.Cfr.T43.«s3179.91», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3179.91», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3179.91», "d", some 3⟩], quote := "royalty free for a period not to exceed 24 hours" },
+        { kind := .right, who := "operator", what := "vent or flare gas royalty-free from plunger lift / automated control", cond := ["paragraphs (b) and (c) met"], refs := [⟨UsLaw.Cfr.T43.«s3179.91», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3179.91», "c", some 2⟩], quote := "plunger lift system and/or an automated well control system is royalty free" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.91», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "minimize gas loss from downhole maintenance and liquids unloading", quote := "operator must minimize the loss of gas associated" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.91», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "optimize plunger lift / automated system operation to minimize loss", refs := [⟨UsLaw.Cfr.T43.«s3179.91», "b", some 1⟩], quote := "optimizing the operation of the system to minimize" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.91», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "ensure person conducting manual purging remains on-site", quote := "ensure that the person conducting the well purging" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.91», "e", some 4⟩, rules := [{ kind := .definition, who := "well purging", what := "blowing accumulated liquids out of wellbore by reservoir pressure", quote := "“well purging” means blowing accumulated liquids out" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s3179_92 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3179.92»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3179.92», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "ensure production and processing equipment is of sufficient size", quote := "Production and processing equipment must be of sufficient" }] }],
+    worded := [none] }
+
+noncomputable def c_s3180_0_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3180.0-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3180.0-1», "", none⟩, rules := [{ kind := .purpose, who := "BLM", what := "prescribe procedures for operating under unit plans", refs := [⟨UsLaw.Cfr.T43.«s3160.0-5», "", none⟩], quote := "The regulations in this part prescribe" }] }],
+    worded := [none] }
+
+noncomputable def c_s3180_0_2 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3180.0-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3180.0-2», "", none⟩, rules := [{ kind := .power, who := "authorized officer", what := "administer regulations under jurisdiction and supervisory authority", quote := "administration of the regulations in this" }] }],
+    worded := [none] }
+
+noncomputable def c_s3180_0_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3180.0-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3180.0-3», "", none⟩, rules := [{ kind := .other, who := "BLM", what := "cite statutory authority and transfer orders", refs := [⟨UsLaw.Usc.T30.«s181», "", none⟩, ⟨UsLaw.Usc.T30.«s189», "", none⟩, ⟨UsLaw.Usc.T30.«s226», "e", some 38⟩, ⟨UsLaw.Usc.T30.«s226», "j", some 43⟩], quote := "The Mineral Leasing Act, as amended" }] }],
+    worded := [none] }
+
+noncomputable def c_s3180_0_5 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3180.0-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3180.0-5», "", none⟩, rules := [{ kind := .definition, who := "Federal lease", what := "lease issued under specified leasing acts", refs := [⟨UsLaw.Usc.T30.«s181», "", none⟩, ⟨UsLaw.Usc.T30.«s351», "", none⟩], quote := "Federal lease. A lease issued under" }] }],
+    worded := [none] }
+
+noncomputable def c_s3181_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3181.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3181.1», "", none⟩, rules := [{ kind := .permission, who := "unit proponent", what := "use non-Federal unit agreement", cond := ["Federal lands constitute under 10 percent"], quote := "Where Federal lands constitute less than" }] }],
+    worded := [none] }
+
+noncomputable def c_s3181_2 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3181.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3181.2», "", none⟩, rules := [{ kind := .procedure, who := "proponent", what := "file application for unit area designation", quote := "An application for designation of an" }] }],
+    worded := [none] }
+
+noncomputable def c_s3181_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3181.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3181.3», "", none⟩, rules := [{ kind := .duty, who := "proponent", what := "invite owners of unitized deposits to join", quote := "All such parties must be invited" }] }],
+    worded := [none] }
+
+noncomputable def c_s3181_4 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3181.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3181.4», "a", some 0⟩, rules := [{ kind := .duty, who := "proponent", what := "obtain State official approval before final submission", cond := ["State-owned land is to be unitized"], scope := "State-owned land", quote := "approval of the agreement by appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3181.4», "b", some 1⟩, rules := [{ kind := .duty, who := "proponent", what := "obtain BIA approval prior to final approval", cond := ["Indian lands are included"], scope := "Indian lands", quote := "Approval of an agreement containing Indian" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3181_5 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3181.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3181.5», "", none⟩, rules := [{ kind := .duty, who := "unit proponent", what := "provide for compensatory royalty payment for unleased land", quote := "The unit agreement submitted by the" }] }],
+    worded := [none] }
+
+noncomputable def c_s3182_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3182.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3182.1», "", none⟩, rules := [{ kind := .duty, who := "unit operator", what := "qualify as to citizenship under subpart 3102", quote := "A unit operator must qualify as" }] }],
+    worded := [none] }
+
+noncomputable def c_s3183_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3183.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3183.1», "", none⟩, rules := [{ kind := .procedure, who := "submitter", what := "file all papers in proper BLM office", quote := "All papers, instruments, documents, and" }] }],
+    worded := [none] }
+
+noncomputable def c_s3183_2 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3183.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3183.2», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "file unit area designation application in duplicate", quote := "An application for designation of a" }] }],
+    worded := [none] }
+
+noncomputable def c_s3183_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3183.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3183.3», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "file minimum of four signed agreement counterparts", quote := "Where a duly executed agreement is" }] }],
+    worded := [none] }
+
+noncomputable def c_s3183_4 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3183.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3183.4», "a", some 0⟩, rules := [{ kind := .power, who := "authorized officer", what := "approve unit agreement in public interest", quote := "A unit agreement shall be approved" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3183.4», "b", some 1⟩, rules := [{ kind := .effect, who := "BLM", what := "approval and lease extensions become invalid", cond := ["terminated or expired without drilling"], quote := "approval of that agreement by the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3183.4», "c", some 2⟩, rules := [{ kind := .duty, who := "parties", what := "obtain prior approval of authorized officer", cond := ["modifying approved agreement"], quote := "Any modification of an approved agreement" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s3183_5 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3183.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3183.5», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit two counterparts of substantiating geologic report", quote := "Two counterparts of a substantiating geologic" }] }],
+    worded := [none] }
+
+noncomputable def c_s3183_6 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3183.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3183.6», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit three counterparts of development plans", quote := "Three counterparts of all plans of" }] }],
+    worded := [none] }
+
+noncomputable def c_s3183_7 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3183.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3183.7», "", none⟩, rules := [{ kind := .procedure, who := "authorized officer", what := "return one approved counterpart to unit operator", quote := "One approved counterpart of each instrument" }] }],
+    worded := [none] }
+
+noncomputable def c_s3185_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3185.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3185.1», "", none⟩, rules := [{ kind := .right, who := "adversely affected party", what := "request administrative review or appeal decision", refs := [⟨UsLaw.Cfr.T43.«s3165.3», "", none⟩], quote := "Any party adversely affected by an" }] }],
+    worded := [none] }
+
+noncomputable def c_s3190_0_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3190.0-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.0-1», "", none⟩, rules := [{ kind := .purpose, who := "Department of the Interior", what := "provide procedures for delegations, cooperative agreements, and contracts", scope := "/us/cfr/t43/p3190", refs := [⟨UsLaw.Usc.T30.«s1701», "", none⟩], quote := "The purpose of the part is" }] }],
+    worded := [none] }
+
+noncomputable def c_s3190_0_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3190.0-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.0-3», "", none⟩, rules := [{ kind := .purpose, who := "Department of the Interior", what := "cite authority for part 3190", scope := "/us/cfr/t43/p3190", refs := [⟨UsLaw.Usc.T30.«s1701», "", none⟩], quote := "The Federal Oil and Gas Royalty Management Act" }] }],
+    worded := [none] }
+
+noncomputable def c_s3190_0_4 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3190.0-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.0-4», "", none⟩, rules := [{ kind := .purpose, who := "Department of the Interior", what := "assure agreements and delegations are carried out under the Act", scope := "/us/cfr/t43/p3190", refs := [⟨UsLaw.Usc.T30.«s1701», "", none⟩], quote := "The objective of this part is" }] }],
+    worded := [none] }
+
+noncomputable def c_s3190_0_5 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3190.0-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.0-5», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.0-5», "a", some 0⟩, rules := [{ kind := .definition, who := "Inspection", what := "examination of lease sites, records, or documentation for compliance", refs := [⟨UsLaw.Usc.T30.«s1701», "", none⟩], quote := "Inspection means the examination of oil" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.0-5», "b", some 1⟩, rules := [{ kind := .definition, who := "Investigation", what := "inquiry into action by or for lessee, operator, or transporter", quote := "Investigation means any inquiry into any" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.0-5», "c", some 2⟩, rules := [{ kind := .definition, who := "Contractor", what := "individual or entity contracted to carry out part activities", scope := "/us/cfr/t43/p3190", quote := "Contractor means any individual, corporation, association" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.0-5», "d", some 3⟩, rules := [{ kind := .definition, who := "Enforcement", what := "action taken to obtain compliance with applicable regulations and orders", refs := [⟨UsLaw.Usc.T30.«s1701», "", none⟩], quote := "Enforcement means action taken by an" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.0-5», "e", some 4⟩, rules := [{ kind := .definition, who := "Indian lands", what := "lands or interests held in trust or restricted against alienation", quote := "Indian lands means any lands or" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.0-5», "f", some 5⟩, rules := [{ kind := .definition, who := "Proprietary data", what := "lessee information constituting trade secrets, privileged commercial data, or withholdable under FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "Proprietary data means information obtained from" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s3190_0_7 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3190.0-7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.0-7», "a", some 0⟩, rules := [{ kind := .other, who := "Department of the Interior", what := "cross-reference 25 CFR 211.18, 212.24, and 213.34", refs := [⟨UsLaw.Cfr.T25.«s212.24», "", none⟩, ⟨UsLaw.Cfr.T25.«s213.34», "", none⟩], quote := "25 CFR 211.18; 212.24; 213.34." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.0-7», "b", some 1⟩, rules := [{ kind := .other, who := "Department of the Interior", what := "cross-reference 30 CFR part 229", quote := "30 CFR part 229." }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.0-7», "c", some 2⟩, rules := [{ kind := .other, who := "Department of the Interior", what := "cross-reference 43 CFR part 3160", quote := "43 CFR part 3160." }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s3190_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3190.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.1», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "make proprietary data available to State or Indian tribe", cond := ["State or tribe satisfies conditions", "pursuant to cooperative agreement"], refs := [⟨UsLaw.Usc.T30.«s1732», "", none⟩, ⟨UsLaw.Cfr.T43.«s3190.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T43.«s3190.1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T43.«s3190.1», "a/3", some 3⟩, ⟨UsLaw.Cfr.T43.«s3190.1», "a/4", some 4⟩], quote := "Proprietary data shall be made available" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State or Indian tribe", what := "consent in writing to restrict dissemination of proprietary data", refs := [⟨UsLaw.Usc.T30.«s1732», "", none⟩], quote := "Consents in writing to restrict the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State or Indian tribe", what := "agree in writing to accept liability for wrongful disclosure", quote := "Agrees in writing to accept liability" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.1», "a/3", some 3⟩, rules := [{ kind := .duty, who := "State", what := "demonstrate proprietary data is essential to investigation or litigation", refs := [⟨UsLaw.Usc.T30.«s1734», "", none⟩], quote := "demonstrates that such information is essential" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.1», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Indian tribe", what := "demonstrate information is essential and waive sovereign immunity for wrongful disclosure", quote := "demonstrates that such information is essential to the conduct of an audit" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.1», "b/1", some 6⟩, rules := [{ kind := .effect, who := "person or State obtaining proprietary data", what := "subject to same disclosure laws as US officers or employees", scope := "/us/cfr/t43/p3190", quote := "is subject to the same provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.1», "b/2", some 7⟩, rules := [{ kind := .prohibition, who := "any person", what := "compel disclosure of proprietary data under State law", scope := "/us/cfr/t43/p3190", quote := "Disclosure of proprietary data obtained pursuant" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 6, some 7] }
+
+noncomputable def c_s3190_2_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3190.2-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.2-1», "a", some 0⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "identify required records and accounts in delegation, agreement, or contract", quote := "Records and accounts relating to activities" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.2-1», "b", some 1⟩, rules := [{ kind := .duty, who := "State, Indian Tribe or contractor", what := "maintain records relating to delegation, agreement, or contract for 6 years", when := "for 6 years from generation date", quote := "All records and other materials relating" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3190_2_2 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3190.2-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.2-2», "a", some 0⟩, rules := [{ kind := .duty, who := "States and Tribes", what := "provide adequate funding for administration and execution of activities", quote := "States and Tribes shall provide adequate" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.2-2», "b", some 1⟩, rules := [{ kind := .effect, who := "State, Indian tribe or contractor", what := "reimbursement for allowable costs is as negotiated within limitations", refs := [⟨UsLaw.Cfr.T43.«s3190.2-2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T43.«s3190.2-2», "b/2", some 3⟩], quote := "Reimbursement for allowable costs incurred by" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.2-2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "State", what := "limit reimbursement up to 100 percent for delegation", amt := "up to 100%", quote := "Up to 100 percent for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.2-2», "b/2", some 3⟩, rules := [{ kind := .effect, who := "State or Indian tribe", what := "limit reimbursement up to 100 percent for cooperative agreement", amt := "up to 100%", quote := "Up to 100 percent for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.2-2», "c", some 4⟩, rules := [{ kind := .effect, who := "State, Indian tribe or contractor", what := "funding is subject to availability of funds", quote := "Funding shall be subject to the" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.2-2», "d", some 5⟩, rules := [{ kind := .duty, who := "States, Indian tribes or contractors", what := "maintain financial records of funds received and expended as specified", quote := "States, Indian tribes or contractors shall" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.2-2», "e", some 6⟩, rules := [{ kind := .procedure, who := "States, Indian tribes or contractors", what := "submit invoice or request to authorized officer for quarterly reimbursement", when := "at least quarterly", quote := "Reimbursement shall be at least quarterly" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s3190_2_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3190.2-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.2-3», "", none⟩, rules := [{ kind := .duty, who := "States, Indian tribes and contractors", what := "comply with GAAP and DOI/BLM audit requirements", quote := "States, Indian tribes and contractors shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s3190_3 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3190.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.3», "", none⟩, rules := [{ kind := .effect, who := "State or Indian tribe", what := "receive 50 percent of civil penalty collected, deducted from compensation", amt := "50%", quote := "Fifty percent of any civil penalty" }] }],
+    worded := [none] }
+
+noncomputable def c_s3190_4 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3190.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3190.4», "", none⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "provide necessary information to States and Indian tribes", refs := [⟨UsLaw.Cfr.T43.«s3190.1», "", none⟩], quote := "Information in the possession of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s3191_1_1 : Coverage :=
+  { sec := UsLaw.Cfr.T43.«s3191.1-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T43.«s3191.1-1», "", none⟩, rules := [{ kind := .permission, who := "Governor or authorized State official", what := "request Director delegate inspection, enforcement, and investigation authority", quote := "The Governor or other authorized official" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s3175_134, c_s3175_135, c_s3175_140, c_s3175_141, c_s3175_142, c_s3175_143, c_s3175_144, c_s3175_150, c_s3175_20, c_s3175_30, c_s3175_31, c_s3175_40, c_s3175_41, c_s3175_42, c_s3175_43, c_s3175_44, c_s3175_45, c_s3175_46, c_s3175_47, c_s3175_48, c_s3175_49, c_s3175_60, c_s3175_61, c_s3175_70, c_s3175_80, c_s3175_90, c_s3175_91, c_s3175_92, c_s3175_93, c_s3175_94, c_s3176_1, c_s3176_10, c_s3176_11, c_s3176_2, c_s3176_3, c_s3176_4, c_s3176_5, c_s3176_6, c_s3176_7, c_s3176_8, c_s3176_9, c_s3177_1, c_s3177_10, c_s3177_11, c_s3177_12, c_s3177_13, c_s3177_2, c_s3177_3, c_s3177_4, c_s3177_5, c_s3177_6, c_s3177_7, c_s3177_8, c_s3177_9, c_s3178_1, c_s3178_10, c_s3178_2, c_s3178_3, c_s3178_4, c_s3178_5, c_s3178_6, c_s3178_7, c_s3178_8, c_s3178_9, c_s3179_1, c_s3179_10, c_s3179_100, c_s3179_101, c_s3179_102, c_s3179_11, c_s3179_2, c_s3179_200, c_s3179_30, c_s3179_40, c_s3179_41, c_s3179_42, c_s3179_43, c_s3179_50, c_s3179_60, c_s3179_70, c_s3179_71, c_s3179_72, c_s3179_73, c_s3179_80, c_s3179_81, c_s3179_82, c_s3179_83, c_s3179_90, c_s3179_91, c_s3179_92, c_s3180_0_1, c_s3180_0_2, c_s3180_0_3, c_s3180_0_5, c_s3181_1, c_s3181_2, c_s3181_3, c_s3181_4, c_s3181_5, c_s3182_1, c_s3183_1, c_s3183_2, c_s3183_3, c_s3183_4, c_s3183_5, c_s3183_6, c_s3183_7, c_s3185_1, c_s3190_0_1, c_s3190_0_3, c_s3190_0_4, c_s3190_0_5, c_s3190_0_7, c_s3190_1, c_s3190_2_1, c_s3190_2_2, c_s3190_2_3, c_s3190_3, c_s3190_4, c_s3191_1_1]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s2568_78, c_s2568_79, c_s2568_80, c_s2568_81, c_s2568_82, c_s2568_90, c_s2568_91, c_s2568_93, c_s2568_94, c_s2568_95, c_s2569_100, c_s2569_101, c_s2569_201, c_s2569_301, c_s2569_302, c_s2569_303, c_s2569_401, c_s2569_402, c_s2569_403, c_s2569_404, c_s2569_405, c_s2569_406, c_s2569_407, c_s2569_408, c_s2569_409, c_s2569_410, c_s2569_411, c_s2569_412, c_s2569_413, c_s2569_414, c_s2569_501, c_s2569_502, c_s2569_503, c_s2569_504, c_s2569_505, c_s2569_506, c_s2569_507, c_s2569_601, c_s2569_602, c_s2569_603, c_s2569_604, c_s2569_701, c_s2569_801, c_s2610_0_2, c_s2610_0_3, c_s2610_0_4, c_s2610_0_5, c_s2610_0_7, c_s2610_0_8, c_s2611_1_1, c_s2611_1_2, c_s2611_1_3, c_s2611_1_4, c_s2611_1_5, c_s2611_2, c_s2611_3, c_s2612_1, c_s2612_2, c_s2612_3, c_s2613_0_3, c_s2613_1, c_s2613_2, c_s2613_3, c_s2621_0_2, c_s2621_0_3, c_s2621_1, c_s2621_2, c_s2621_3, c_s2621_4, c_s2622_0_1, c_s2622_0_8, c_s2623_0_3, c_s2623_0_7, c_s2623_0_8, c_s2623_1, c_s2623_2, c_s2623_3, c_s2623_4, c_s2625_0_3, c_s2625_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s2625_2, c_s2627_1, c_s2627_2, c_s2627_3, c_s2627_4, c_s2631_0_3, c_s2631_0_8, c_s2631_1, c_s2631_2, c_s2631_3, c_s2631_4, c_s2640_0_1, c_s2640_0_3, c_s2640_0_5, c_s2640_0_7, c_s2641_1, c_s2641_2, c_s2641_3, c_s2641_4, c_s2641_5, c_s2650_0_1, c_s2650_0_2, c_s2650_0_3, c_s2650_0_5, c_s2650_0_7, c_s2650_0_8, c_s2650_1, c_s2650_2, c_s2650_3_1, c_s2650_3_2, c_s2650_4_1, c_s2650_4_2, c_s2650_4_3, c_s2650_4_5, c_s2650_4_6, c_s2650_4_7, c_s2650_5_1, c_s2650_5_2, c_s2650_5_3, c_s2650_5_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s3175_134, c_s3175_135, c_s3175_140, c_s3175_141, c_s3175_142, c_s3175_143, c_s3175_144, c_s3175_150, c_s3175_20, c_s3175_30, c_s3175_31, c_s3175_40, c_s3175_41, c_s3175_42, c_s3175_43, c_s3175_44, c_s3175_45, c_s3175_46, c_s3175_47, c_s3175_48, c_s3175_49, c_s3175_60, c_s3175_61, c_s3175_70, c_s3175_80, c_s3175_90, c_s3175_91, c_s3175_92, c_s3175_93].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s3175_94, c_s3176_1, c_s3176_10, c_s3176_11, c_s3176_2, c_s3176_3, c_s3176_4, c_s3176_5, c_s3176_6, c_s3176_7, c_s3176_8, c_s3176_9, c_s3177_1, c_s3177_10, c_s3177_11, c_s3177_12, c_s3177_13, c_s3177_2, c_s3177_3, c_s3177_4, c_s3177_5, c_s3177_6, c_s3177_7, c_s3177_8, c_s3177_9, c_s3178_1, c_s3178_10, c_s3178_2, c_s3178_3, c_s3178_4, c_s3178_5, c_s3178_6, c_s3178_7, c_s3178_8, c_s3178_9, c_s3179_1, c_s3179_10, c_s3179_100, c_s3179_101, c_s3179_102, c_s3179_11, c_s3179_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s3179_200, c_s3179_30, c_s3179_40, c_s3179_41, c_s3179_42, c_s3179_43, c_s3179_50, c_s3179_60, c_s3179_70, c_s3179_71, c_s3179_72, c_s3179_73, c_s3179_80, c_s3179_81, c_s3179_82, c_s3179_83, c_s3179_90, c_s3179_91, c_s3179_92, c_s3180_0_1, c_s3180_0_2, c_s3180_0_3, c_s3180_0_5, c_s3181_1, c_s3181_2, c_s3181_3, c_s3181_4, c_s3181_5, c_s3182_1, c_s3183_1, c_s3183_2, c_s3183_3, c_s3183_4, c_s3183_5, c_s3183_6, c_s3183_7, c_s3185_1, c_s3190_0_1, c_s3190_0_3, c_s3190_0_4, c_s3190_0_5, c_s3190_0_7, c_s3190_1, c_s3190_2_1, c_s3190_2_2, c_s3190_2_3, c_s3190_3, c_s3190_4, c_s3191_1_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T43.N37

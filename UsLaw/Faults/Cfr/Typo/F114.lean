@@ -1,9 +1,10 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T7.S44
-import UsLaw.Cfr.T7.S45
-import UsLaw.Cfr.T7.S46
-import UsLaw.Cfr.T7.S47
-import UsLaw.Cfr.T7.S48
+import UsLaw.Cfr.T7.S14
+import UsLaw.Cfr.T7.S15
+import UsLaw.Cfr.T7.S16
+import UsLaw.Cfr.T7.S17
+import UsLaw.Cfr.T7.S18
+import UsLaw.Cfr.T7.S19
 
 namespace UsLaw.Faults.Cfr.Typo.F114
 open UsLaw
@@ -66,16 +67,16 @@ noncomputable def f_74eb82f2a859 : Fault := { id := "74eb82f2a859", kind := .typ
 noncomputable def f_32f687d978d0 : Fault := { id := "32f687d978d0", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1740.26», "d/4", some 21⟩, words := "public notice response months.", evidence := .reading "public notice response months." "Extraneous word 'months' at the end of paragraph (d)(4) makes the sentence ungrammatical.", note := "Extraneous word 'months' at the end of paragraph (d)(4) makes the sentence ungrammatical." }
 /-- /us/cfr/t7/s1740.60/c/2: Contains the extraneous word 'be' in 'is not be limited to'. -/
 noncomputable def f_5babf3e3a09e : Fault := { id := "5babf3e3a09e", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1740.60», "c/2", some 6⟩, words := "includes, but is not be limited to", evidence := .reading "includes, but is not be limited to" "Contains the extraneous word 'be' in 'is not be limited to'.", note := "Contains the extraneous word 'be' in 'is not be limited to'." }
-/-- /us/cfr/t7/s1744.66/ii: Paragraph (g) says 'corporate officer of manager' instead of 'corporate officer or manager'. -/
-noncomputable def f_4b908869dc8c : Fault := { id := "4b908869dc8c", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1744.66», "ii", some 3⟩, words := "corporate officer of manager authorized", evidence := .reading "corporate officer of manager authorized" "Paragraph (g) says 'corporate officer of manager' instead of 'corporate officer or manager'.", note := "Paragraph (g) says 'corporate officer of manager' instead of 'corporate officer or manager'." }
+/-- /us/cfr/t7/s1744.66/b/1/ii: Paragraph (g) says 'corporate officer of manager' instead of 'corporate officer or manager'. -/
+noncomputable def f_4b908869dc8c : Fault := { id := "4b908869dc8c", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1744.66», "b/1/ii", some 4⟩, words := "corporate officer of manager authorized", evidence := .reading "corporate officer of manager authorized" "Paragraph (g) says 'corporate officer of manager' instead of 'corporate officer or manager'.", note := "Paragraph (g) says 'corporate officer of manager' instead of 'corporate officer or manager'." }
 /-- /us/cfr/t7/s1752.29: Missing closing parenthesis after '(1996)' in the Public Law 104-104 citation. -/
 noncomputable def f_daffaa40c34d : Fault := { id := "daffaa40c34d", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1752.29», "", none⟩, words := "(Pub. L. 104-104, 110 Stat. 56 (1996), and", evidence := .reading "(Pub. L. 104-104, 110 Stat. 56 (1996), and" "Missing closing parenthesis after '(1996)' in the Public Law 104-104 citation.", note := "Missing closing parenthesis after '(1996)' in the Public Law 104-104 citation." }
 /-- /us/cfr/t7/s1752.5: "Current Ration" is a typographical error for "Current Ratio". -/
 noncomputable def f_69d8e28c7ae5 : Fault := { id := "69d8e28c7ae5", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1752.5», "", none⟩, words := "Current Ration, Debt Service Coverage Ratio", evidence := .reading "Current Ration, Debt Service Coverage Ratio" "\"Current Ration\" is a typographical error for \"Current Ratio\".", note := "\"Current Ration\" is a typographical error for \"Current Ratio\"." }
 /-- /us/cfr/t7/s1753.2: Contract boilerplate ('Schedule 1 hereto') was copied into the CFR definition even though part 1753 has no Schedule 1. -/
 noncomputable def f_962e8a0c95fa : Fault := { id := "962e8a0c95fa", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1753.2», "", none⟩, words := "Schedule 1 hereto", evidence := .reading "Schedule 1 hereto" "Contract boilerplate ('Schedule 1 hereto') was copied into the CFR definition even though part 1753 has no Schedule 1.", note := "Contract boilerplate ('Schedule 1 hereto') was copied into the CFR definition even though part 1753 has no Schedule 1." }
-/-- /us/cfr/t7/s1753.68/ii: There is an unmatched opening parenthesis before 'Upon completion of the installation'. -/
-noncomputable def f_8512e12c4092 : Fault := { id := "8512e12c4092", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1753.68», "ii", some 16⟩, words := "(Upon completion of the installation", evidence := .reading "(Upon completion of the installation" "There is an unmatched opening parenthesis before 'Upon completion of the installation'.", note := "There is an unmatched opening parenthesis before 'Upon completion of the installation'." }
+/-- /us/cfr/t7/s1753.68/b/2/ii: There is an unmatched opening parenthesis before 'Upon completion of the installation'. -/
+noncomputable def f_8512e12c4092 : Fault := { id := "8512e12c4092", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1753.68», "b/2/ii", some 19⟩, words := "(Upon completion of the installation", evidence := .reading "(Upon completion of the installation" "There is an unmatched opening parenthesis before 'Upon completion of the installation'.", note := "There is an unmatched opening parenthesis before 'Upon completion of the installation'." }
 /-- /us/cfr/t7/s1753.7/f/3/i: Missing the word 'part' before '1788' in '7 CFR 1788', unlike paragraph (f)(3)(ii). -/
 noncomputable def f_94668d2ddf3c : Fault := { id := "94668d2ddf3c", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1753.7», "f/3/i", some 11⟩, words := "7 CFR 1788", evidence := .reading "7 CFR 1788" "Missing the word 'part' before '1788' in '7 CFR 1788', unlike paragraph (f)(3)(ii).", note := "Missing the word 'part' before '1788' in '7 CFR 1788', unlike paragraph (f)(3)(ii)." }
 /-- /us/cfr/t7/s1753.78/c: The citation transposes 'CFR' and 'part', reading '7 part CFR 1788' instead of '7 CFR part 1788'. -/
@@ -92,8 +93,8 @@ noncomputable def f_ec546c2b3725 : Fault := { id := "ec546c2b3725", kind := .typ
 noncomputable def f_1e5fa8516342 : Fault := { id := "1e5fa8516342", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1755.403», "d/6/ii/C", some 58⟩, words := "[1 + 0.0022 × t − 68)]", evidence := .reading "[1 + 0.0022 × t − 68)]" "Missing opening parenthesis before 't' in '[1 + 0.0022 × t − 68)]', leaving an unmatched closing parenthesis.", note := "Missing opening parenthesis before 't' in '[1 + 0.0022 × t − 68)]', leaving an unmatched closing parenthesis." }
 /-- /us/cfr/t7/s1755.406/b/1: The word 'either' appears without a corresponding 'or' alternative in the sentence; the alternative is placed in the following sentence. -/
 noncomputable def f_199352e07b03 : Fault := { id := "199352e07b03", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1755.406», "b/1", some 2⟩, words := "The measurement shall be made either on", evidence := .reading "The measurement shall be made either on" "The word 'either' appears without a corresponding 'or' alternative in the sentence; the alternative is placed in the following sentence.", note := "The word 'either' appears without a corresponding 'or' alternative in the sentence; the alternative is placed in the following sentence." }
-/-- /us/cfr/t7/s1755.703/ii/l/2: The phrase 'in accordance with' is erroneously duplicated in paragraph (l)(2). -/
-noncomputable def f_06e38908e6a2 : Fault := { id := "06e38908e6a2", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1755.703», "ii/l/2", some 38⟩, words := "in accordance with in accordance with", evidence := .reading "in accordance with in accordance with" "The phrase 'in accordance with' is erroneously duplicated in paragraph (l)(2).", note := "The phrase 'in accordance with' is erroneously duplicated in paragraph (l)(2)." }
+/-- /us/cfr/t7/s1755.703/l/2: The phrase 'in accordance with' is erroneously duplicated in paragraph (l)(2). -/
+noncomputable def f_06e38908e6a2 : Fault := { id := "06e38908e6a2", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1755.703», "l/2", some 71⟩, words := "in accordance with in accordance with", evidence := .reading "in accordance with in accordance with" "The phrase 'in accordance with' is erroneously duplicated in paragraph (l)(2).", note := "The phrase 'in accordance with' is erroneously duplicated in paragraph (l)(2)." }
 /-- /us/cfr/t7/s1755.704/a/2/v: 'nonpropriety' is a clear misspelling of 'nonproprietary'. -/
 noncomputable def f_24974129675c : Fault := { id := "24974129675c", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1755.704», "a/2/v", some 7⟩, words := "any other nonpropriety data deemed", evidence := .reading "any other nonpropriety data deemed" "'nonpropriety' is a clear misspelling of 'nonproprietary'.", note := "'nonpropriety' is a clear misspelling of 'nonproprietary'." }
 /-- /us/cfr/t7/s1755.704/a/4: 'should be addresses to' is a clear typo for 'should be addressed to'. -/
@@ -197,7 +198,7 @@ noncomputable def f_075a51b44c4d : Fault := { id := "075a51b44c4d", kind := .typ
 /-- /us/cfr/t7/s1924.9/a: The words 'inspections' and 'are' are run together as 'inspectionsare'. -/
 noncomputable def f_bf573867d455 : Fault := { id := "bf573867d455", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1924.9», "a", some 0⟩, words := "Agency inspectionsare not to assure", evidence := .reading "Agency inspectionsare not to assure" "The words 'inspections' and 'are' are run together as 'inspectionsare'.", note := "The words 'inspections' and 'are' are run together as 'inspectionsare'." }
 /-- /us/cfr/t7/s1927.57/b: 'mortgages' is misspelled as 'morgages'. -/
-noncomputable def f_c5524bd50568 : Fault := { id := "c5524bd50568", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1927.57», "b", some 2⟩, words := "agency morgages", evidence := .reading "agency morgages" "'mortgages' is misspelled as 'morgages'.", note := "'mortgages' is misspelled as 'morgages'." }
+noncomputable def f_c5524bd50568 : Fault := { id := "c5524bd50568", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1927.57», "b", some 3⟩, words := "agency morgages", evidence := .reading "agency morgages" "'mortgages' is misspelled as 'morgages'.", note := "'mortgages' is misspelled as 'morgages'." }
 /-- /us/cfr/t7/s1940.560/b/3: The State Factor formula repeats "criterion No. 1" three times instead of using criteria Nos. 1, 2, and 3. -/
 noncomputable def f_987c18dffabb : Fault := { id := "987c18dffabb", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1940.560», "b/3", some 4⟩, words := "(criterion No. 1 × weight of 40%) + (criterion No. 1 × weight of 40%) + (criterion No. 1 × weight of 20%)", evidence := .reading "(criterion No. 1 × weight of 40%) + (criterion No. 1 × weight of 40%) + (criterion No. 1 × weight of 20%)" "The State Factor formula repeats \"criterion No. 1\" three times instead of using criteria Nos. 1, 2, and 3.", note := "The State Factor formula repeats \"criterion No. 1\" three times instead of using criteria Nos. 1, 2, and 3." }
 /-- /us/cfr/t7/s1940.563/j: "State Director's" erroneously uses a possessive apostrophe instead of the plural "State Directors". -/

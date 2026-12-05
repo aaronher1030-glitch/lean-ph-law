@@ -1,1556 +1,1589 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T5.S0
-import UsLaw.Cfr.T5.S1
+import UsLaw.Cfr.T5.S10
 import UsLaw.Cfr.T5.S11
-import UsLaw.Cfr.T5.S4
+import UsLaw.Cfr.T5.S12
+import UsLaw.Cfr.T5.S3
+import UsLaw.Cfr.T5.S5
 import UsLaw.Cfr.T5.S6
-import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T2.S2
+import UsLaw.Usc.T10.S0
+import UsLaw.Usc.T10.S2
+import UsLaw.Usc.T20.S0
+import UsLaw.Usc.T22.S12
+import UsLaw.Usc.T22.S2
+import UsLaw.Usc.T26.S6
 import UsLaw.Usc.T28.S2
-import UsLaw.Usc.T29.S0
-import UsLaw.Usc.T29.S1
-import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T42.S9
+import UsLaw.Usc.T31.S1
+import UsLaw.Usc.T38.S2
+import UsLaw.Usc.T39.S0
 import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T5.S2
+import UsLaw.Usc.T5.S3
 
 namespace UsLaw.Rules.Cfr.T5.N35
 open UsLaw
 
-noncomputable def c_s720_304 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s720.304»,
+noncomputable def c_s307_101 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s307.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "a", some 0⟩, rules := [{ kind := .duty, who := "Department, agency, or instrumentality", what := "maintain up-to-date affirmative action plan for disabled veterans", scope := "\"executive branch\"", refs := [⟨UsLaw.Usc.T29.«s791», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "review and update disabled veteran affirmative action plan annually", quote := "" },
-        { kind := .duty, who := "agency operating component or field installation", what := "review and update separate plans annually", cond := ["\"required to develop separate plans\""], refs := [⟨UsLaw.Cfr.T5.«s720.304», "b", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "a/2", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "cover at least one year and specify period covered", amt := "\"not less than one year\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "a/3", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "develop and put in effect initial plan for fiscal 1983", when := "\"by January 30, 1983\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "b/1", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "maintain agencywide plan assigning responsibilities to components", quote := "" },
-        { kind := .duty, who := "agency", what := "inform OPM when headquarters requires field or installation plans", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "b/2", some 6⟩, rules := [{ kind := .duty, who := "agency operating component or field installation", what := "maintain copy of plan and implement responsibilities", quote := "" },
-        { kind := .power, who := "Office of Personnel Management", what := "require operating components and field installations to develop separate plans", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "c", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "submit affirmative action plans to OPM upon request", quote := "" },
-        { kind := .duty, who := "Office of Personnel Management", what := "review a selection of agency plans each fiscal year", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "d", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "certify up-to-date plan to OPM indicating effective date", when := "\"by December 1 of each year\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "e", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "e/1", some 10⟩, rules := [{ kind := .duty, who := "agency", what := "include policy statement regarding disabled veterans in action plan", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "e/2", some 11⟩, rules := [{ kind := .duty, who := "agency", what := "include name and title of responsible official in action plan", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "e/3", some 12⟩, rules := [{ kind := .duty, who := "agency", what := "include assessment of disabled veteran employment status in plan", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "e/4", some 13⟩, rules := [{ kind := .duty, who := "agency", what := "include description of disabled veteran recruiting methods in plan", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "e/5", some 14⟩, rules := [{ kind := .duty, who := "agency", what := "include description of internal advancement opportunities in plan", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "e/6", some 15⟩, rules := [{ kind := .duty, who := "agency", what := "include description of regular notice to components of responsibilities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.304», "e/7", some 16⟩, rules := [{ kind := .duty, who := "agency", what := "include description of monitoring, review, and evaluation in plan", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Cfr.T5.«s307.101», "", none⟩, rules := [{ kind := .purpose, who := "this part", what := "implement 38 U.S.C. 4214 and Executive Order 11521", refs := [⟨UsLaw.Usc.T38.«s4214», "", none⟩], quote := "This part implements 38 U.S.C." }] }],
+    worded := [none] }
 
-noncomputable def c_s720_305 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s720.305»,
+noncomputable def c_s307_102 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s307.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s720.305», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "submit annual disabled veterans accomplishment report to OPM", when := "\"Not later than December 1 of\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.305», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.305», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "describe recruitment and employment methods in accomplishment report", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.305», "b/2", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "describe internal advancement methods in accomplishment report", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.305», "b/3", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "describe monitoring and evaluation of components in accomplishment report", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.305», "b/4", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "explain plan implementation progress or cite lack of progress reasons", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T5.«s307.102», "", none⟩, rules := [{ kind := .definition, who := "agency", what := "agency of Federal Government or DC", refs := [⟨UsLaw.Usc.T38.«s4211», "5", some 10⟩, ⟨UsLaw.Usc.T5.«s105», "", none⟩], quote := "Agency, as defined in 38 U.S.C." },
+        { kind := .definition, who := "covered veterans", what := "disabled, campaign, AFSM, or recently separated veterans", refs := [⟨UsLaw.Usc.T38.«s4212», "a/3", some 6⟩, ⟨UsLaw.Cfr.T5.«s307.102», "1", some 0⟩, ⟨UsLaw.Cfr.T5.«s307.102», "2", some 1⟩, ⟨UsLaw.Cfr.T5.«s307.102», "3", some 2⟩, ⟨UsLaw.Cfr.T5.«s307.102», "4", some 3⟩], quote := "Covered veterans, as defined in 38" },
+        { kind := .definition, who := "disabled veteran", what := "veteran entitled to VA compensation or discharged for disability", refs := [⟨UsLaw.Usc.T38.«s4211», "", none⟩], quote := "" },
+        { kind := .definition, who := "qualified", what := "able to perform essential functions with/without accommodation", refs := [⟨UsLaw.Usc.T38.«s4212», "a/3", some 6⟩], quote := "" },
+        { kind := .definition, who := "recently separated veteran", what := "veteran within 3-year period following discharge or release", refs := [⟨UsLaw.Usc.T38.«s4211», "6", some 11⟩], quote := "" },
+        { kind := .definition, who := "substantially continuous service", what := "substantially continuous service under 5 CFR 315.201(b)(3)", refs := [⟨UsLaw.Cfr.T5.«s315.201», "b/3", some 21⟩], quote := "" },
+        { kind := .definition, who := "war", what := "armed conflict declared by Congress as such", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s307.102», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s307.102», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s307.102», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s307.102», "4", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s720_306 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s720.306»,
+noncomputable def c_s307_103 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s307.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s720.306», "a", some 0⟩, rules := [{ kind := .duty, who := "OPM", what := "monitor agency program implementation", quote := "OPM will monitor agency program implementation" },
-        { kind := .power, who := "OPM", what := "conduct onsite evaluations of program effectiveness", quote := "OPM will conduct onsite evaluations" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.306», "b", some 1⟩, rules := [{ kind := .duty, who := "The Office of Personnel Management", what := "provide technical assistance, guidance, and information", quote := "will provide technical assistance, guidance" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.306», "c", some 2⟩, rules := [{ kind := .duty, who := "OPM", what := "publish semiannual reports on Government-wide progress", quote := "publish reports on Government-wide progress" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.306», "d", some 3⟩, rules := [{ kind := .duty, who := "OPM", what := "report to Congress each year on program", quote := "report to Congress each year" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s307.103», "", none⟩, rules := [{ kind := .effect, who := "VRA", what := "excepted appointment without competition to competitive service position", quote := "VRAs are excepted appointments, made without" },
+        { kind := .power, who := "agency", what := "appoint qualified covered veterans up to GS-11 equivalent", cond := ["separated under honorable conditions", "meets qualification standards"], refs := [⟨UsLaw.Cfr.T5.«s307.102», "", none⟩], quote := "may be appointed to any position" },
+        { kind := .effect, who := "military service", what := "qualifying at GS-3 level or equivalent for VRA", quote := "any military service is qualifying at" },
+        { kind := .duty, who := "agency", what := "convert VRA incumbent to career or career-conditional appointment", when := "upon completing 2 years substantially continuous service", refs := [⟨UsLaw.Cfr.T5.«s307.102», "", none⟩], quote := "incumbent's VRA must be converted to" },
+        { kind := .permission, who := "covered veteran", what := "receive more than one VRA appointment", cond := ["meets covered veteran definition at appointment"], refs := [⟨UsLaw.Cfr.T5.«s307.102», "", none⟩], quote := "An individual may receive more than" }] }],
+    worded := [none] }
+
+noncomputable def c_s307_104 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s307.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s307.104», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "reassign, promote, demote, or transfer VRA incumbents", quote := "incumbents, like competitive service employees, may" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s307.104», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "prescribe training or education for veteran under 15 years education", cond := ["veteran has under 15 years education"], quote := "must receive training or education prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s307.104», "c", some 2⟩, rules := [{ kind := .effect, who := "disqualifying rule", what := "disqualifies person for VRA if disqualifying for competitive service", quote := "also disqualifies a person for a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s307.104», "d", some 3⟩, rules := [{ kind := .prohibition, who := "agency", what := "make VRA appointment after 3-year eligibility period or extend", amt := "3 years", scope := "recently separated veteran", quote := "appointment date for a recently separated" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s720_307 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s720.307»,
+noncomputable def c_s307_105 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s307.105»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s720.307», "", none⟩, rules := [{ kind := .other, who := "reports contained in this regulation", what := "have been cleared and assigned control number", quote := "have been cleared in accordance" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s307.105», "", none⟩, rules := [{ kind := .right, who := "VRA incumbent", what := "appeal rights of excepted service employees under parts 432/752", quote := "have the same appeal rights as" },
+        { kind := .right, who := "terminated VRA incumbent", what := "career-conditional first-year termination appeal rights", cond := ["terminated within 1 year after appointment date"], amt := "1 year", quote := "has the same right to appeal" }] }],
     worded := [none] }
 
-noncomputable def c_s720_901 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s720.901»,
+noncomputable def c_s308_101 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s308.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s720.901», "a", some 0⟩, rules := [{ kind := .prohibition, who := "an appointing officer", what := "not discriminate on political affiliations or marital status", exc := ["required by statute"], quote := "shall not discriminate on the basis" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.901», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.901», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "an agency", what := "not take adverse action or reassign probationer", cond := ["for political reasons"], exc := ["required by statute"], refs := [⟨UsLaw.Cfr.T5.«s315.907», "", none⟩], quote := "may not take an adverse action" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s720.901», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "an agency", what := "not take adverse action or reassign probationer", cond := ["because of marital status"], refs := [⟨UsLaw.Cfr.T5.«s315.907», "", none⟩], quote := "Because of marital status." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s723_101 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s723.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s723.101», "", none⟩, rules := [{ kind := .purpose, who := "this regulation", what := "effectuate section 119 of Rehabilitation Amendments", quote := "The purpose of this regulation is" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s308.101», "", none⟩, rules := [{ kind := .definition, who := "student", what := "individual enrolled not less than half-time in educational institution", quote := "Student is an individual who is" },
+        { kind := .definition, who := "volunteer service under the act", what := "uncompensated service by student providing educational experience", quote := "Volunteer Service under the Act is" }] }],
     worded := [none] }
 
-noncomputable def c_s723_102 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s723.102»,
+noncomputable def c_s308_102 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s308.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s723.102», "", none⟩, rules := [{ kind := .effect, who := "this regulation", what := "applies to all programs or activities conducted by agency", exc := ["conducted outside US without US individuals"], scope := "/us/cfr/t5/s723.101-723.170", quote := "applies to all programs or activities" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s308.102», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "select students conforming to youth employment laws", quote := "The selection of students to participate" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s308.102», "b", some 1⟩, rules := [{ kind := .effect, who := "student volunteer", what := "not Federal employee except for injury compensation/FTCA", quote := "is not considered to be a" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s308_103 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s308.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s308.103», "", none⟩, rules := [{ kind := .power, who := "agency", what := "establish educational nonpay work assignment programs for students", quote := "authorized Federal departments and agencies to" }] }],
     worded := [none] }
 
-noncomputable def c_s723_103 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s723.103»,
+noncomputable def c_s310_101 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s310.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s723.103», "", none⟩, rules := [{ kind := .definition, who := "Assistant Attorney General", what := "Assistant Attorney General, Civil Rights Division, Department of Justice", quote := "Assistant Attorney General means the Assistant" },
-        { kind := .definition, who := "Auxiliary aids", what := "services or devices enabling equal opportunity to participate and benefit", quote := "Auxiliary aids means services or devices" },
-        { kind := .definition, who := "Complete complaint", what := "written statement describing alleged discriminatory action in sufficient detail", quote := "Complete complaint means a written statement" },
-        { kind := .duty, who := "complainant or authorized representative", what := "sign complete complaint", quote := "It shall be signed by the" },
-        { kind := .duty, who := "class or third-party complainant", what := "describe or identify alleged victims of discrimination", quote := "Complaints filed on behalf of classes" },
-        { kind := .definition, who := "Facility", what := "all or portion of buildings, structures, equipment, or property", quote := "Facility means all or any portion" },
-        { kind := .definition, who := "Historic preservation programs", what := "agency programs having preservation of historic properties as primary purpose", quote := "Historic preservation programs means programs conducted" },
-        { kind := .definition, who := "Historic properties", what := "properties listed or eligible for National Register or designated historic", quote := "Historic properties means those properties that" },
-        { kind := .definition, who := "Individual with handicaps", what := "person having, recorded having, or regarded having substantial impairment", quote := "Individual with handicaps means any person" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.103», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.103», "1/i", some 1⟩, rules := [{ kind := .definition, who := "Physical or mental impairment", what := "physiological disorder, cosmetic disfigurement, or anatomical loss affecting body systems", quote := "Any physiological disorder or condition" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.103», "1/ii", some 2⟩, rules := [{ kind := .definition, who := "Physical or mental impairment", what := "mental or psychological disorder or listed diseases and conditions", quote := "Any mental or psychological disorder" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.103», "2", some 3⟩, rules := [{ kind := .definition, who := "Major life activities", what := "functions such as caring for self, walking, seeing, working", quote := "Major life activities includes functions such" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.103», "3", some 4⟩, rules := [{ kind := .definition, who := "Has a record of such an impairment", what := "history of or misclassification as having substantially limiting impairment", quote := "Has a record of such an impairment" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.103», "4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.103», "4/i", some 6⟩, rules := [{ kind := .definition, who := "Is regarded as having an impairment", what := "having nonlimiting impairment treated by agency as substantially limiting", quote := "Has a physical or mental impairment" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.103», "4/ii", some 7⟩, rules := [{ kind := .definition, who := "Is regarded as having an impairment", what := "having impairment substantially limiting only due to attitudes of others", quote := "Has a physical or mental impairment" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.103», "4/iii", some 8⟩, rules := [{ kind := .definition, who := "Is regarded as having an impairment", what := "having no impairment but treated by agency as having one", quote := "Has none of the impairments defined" },
-        { kind := .definition, who := "Qualified individual with handicaps", what := "qualified person per educational, eligibility, or employment standards", refs := [⟨UsLaw.Cfr.T5.«s723.140», "", none⟩], quote := "Qualified individual with handicaps means" },
-        { kind := .definition, who := "Section 504", what := "section 504 of the Rehabilitation Act of 1973", quote := "Section 504 means section 504" },
-        { kind := .definition, who := "Substantial impairment", what := "significant loss of finished materials integrity, design, or character", quote := "Substantial impairment means a significant loss" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T5.«s310.101», "", none⟩, rules := [{ kind := .other, who := "5 U.S.C. 3110", what := "sets forth legal restrictions on employment of relatives", refs := [⟨UsLaw.Usc.T5.«s3110», "", none⟩], quote := "sets forth the legal restrictions on" }] }],
+    worded := [none] }
 
-noncomputable def c_s723_110 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s723.110»,
+noncomputable def c_s310_102 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s310.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s723.110», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "evaluate policies and practices and make necessary modifications", when := "by September 6, 1989", quote := "agency shall, by September 6, 1989" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.110», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "permit interested persons to submit comments on self-evaluation", quote := "agency shall provide an opportunity to" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.110», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "maintain on file and make public self-evaluation records", when := "for at least three years", refs := [⟨UsLaw.Cfr.T5.«s723.110», "c/1", some 3⟩, ⟨UsLaw.Cfr.T5.«s723.110», "c/2", some 4⟩], quote := "agency shall, for at least three" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.110», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "agency", what := "maintain description of areas examined and problems identified", refs := [⟨UsLaw.Cfr.T5.«s723.110», "c", some 2⟩], quote := "A description of areas examined and" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.110», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "agency", what := "maintain description of any modifications made", refs := [⟨UsLaw.Cfr.T5.«s723.110», "c", some 2⟩], quote := "A description of any modifications made" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s310.102», "", none⟩, rules := [{ kind := .permission, who := "public official", what := "employ relatives without regard to 5 U.S.C. 3110 restrictions", cond := ["necessary for urgent threat or national emergency"], refs := [⟨UsLaw.Usc.T5.«s3110», "", none⟩, ⟨UsLaw.Cfr.T5.«s230.402», "a/1", some 1⟩], quote := "a public official may employ relatives" },
+        { kind := .prohibition, who := "public official", what := "make emergency appointment of relative exceeding 30 days", amt := "30 days", quote := "appointments are temporary and may not" },
+        { kind := .power, who := "agency", what := "extend emergency appointment of relative for 30 additional days", cond := ["emergency need still exists at extension"], amt := "30 days", quote := "may extend such an appointment for" }] }],
+    worded := [none] }
+
+noncomputable def c_s3101_101 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s3101.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.101», "a", some 0⟩, rules := [{ kind := .duty, who := "employees of the Department of the Treasury", what := "comply with 5 CFR part 2635, this part, and bureau guidance", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.101», "b", some 1⟩, rules := [{ kind := .power, who := "bureaus of the Department of the Treasury", what := "issue explanatory instructions and procedures with DAEO concurrence", refs := [⟨UsLaw.Cfr.T5.«s2635.105», "c", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.101», "c", some 2⟩, rules := [{ kind := .definition, who := "agency designee", what := "employee delegated authority by bureau instruction under paragraph (b)", refs := [⟨UsLaw.Cfr.T5.«s3101.101», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s2635.102», "b", some 1⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s3101_102 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s3101.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.102», "", none⟩, rules := [{ kind := .effect, who := "designated Treasury components", what := "each designated as separate agency for gift and speaking/writing rules", refs := [⟨UsLaw.Cfr.T5.«s2635.203», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s2635.807», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.102», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.102», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.102», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.102», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.102», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.102», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.102», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.102», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.102», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.102», "j", some 9⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s3101_103 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s3101.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.103», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employee of the Department of the Treasury", what := "purchasing property owned by Government under bureau's control or supervision", exc := ["b", "c"], refs := [⟨UsLaw.Cfr.T5.«s3101.103», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s3101.103», "b", some 3⟩, ⟨UsLaw.Cfr.T5.«s3101.103», "c", some 4⟩], quote := "" },
+        { kind := .prohibition, who := "employee of the Department of the Treasury", what := "purchasing property sold under direction or incident to bureau functions", exc := ["b", "c"], refs := [⟨UsLaw.Cfr.T5.«s3101.103», "a/2", some 2⟩, ⟨UsLaw.Cfr.T5.«s3101.103», "b", some 3⟩, ⟨UsLaw.Cfr.T5.«s3101.103», "c", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.103», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.103», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.103», "b", some 3⟩, rules := [{ kind := .exemption, who := "employee of the Department of the Treasury", what := "purchasing Government securities or public fixed-price items", refs := [⟨UsLaw.Cfr.T5.«s3101.103», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s7342», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.103», "c", some 4⟩, rules := [{ kind := .power, who := "agency designee", what := "grant written waiver of purchase prohibition with DAEO or legal clearance", refs := [⟨UsLaw.Cfr.T5.«s3101.103», "a", some 0⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s723_111 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s723.111»,
+noncomputable def c_s3101_104 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s3101.104»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s723.111», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "make discrimination protection information available to participants and others", quote := "agency shall make available to employees" }] }],
-    worded := [none] }
-
-noncomputable def c_s723_130 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s723.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "a", some 0⟩, rules := [{ kind := .prohibition, who := "agency", what := "discriminate against qualified individual with handicaps based on handicap", quote := "No qualified individual with handicaps shall" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/1/i", some 3⟩, rules := [{ kind := .prohibition, who := "agency", what := "deny opportunity to participate in or benefit from aid", quote := "Deny a qualified individual with handicaps" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/1/ii", some 4⟩, rules := [{ kind := .prohibition, who := "agency", what := "afford unequal opportunity to participate in or benefit from aid", quote := "Afford a qualified individual with handicaps" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/1/iii", some 5⟩, rules := [{ kind := .prohibition, who := "agency", what := "provide aid not as effective in affording equal opportunity", quote := "Provide a qualified individual with handicaps" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/1/iv", some 6⟩, rules := [{ kind := .prohibition, who := "agency", what := "provide different or separate aid unless necessary for effectiveness", exc := ["necessary to provide aid as effective"], quote := "Provide different or separate aid, benefits" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/1/v", some 7⟩, rules := [{ kind := .prohibition, who := "agency", what := "deny opportunity to participate on planning or advisory boards", quote := "Deny a qualified individual with handicaps" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/1/vi", some 8⟩, rules := [{ kind := .prohibition, who := "agency", what := "limit enjoyment of rights or privileges enjoyed by others", quote := "Otherwise limit a qualified individual with" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/2", some 9⟩, rules := [{ kind := .prohibition, who := "agency", what := "deny opportunity to participate in non-separate programs", quote := "agency may not deny a qualified" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/3/i", some 11⟩, rules := [{ kind := .prohibition, who := "agency", what := "use administrative criteria subjecting qualified individuals to handicap discrimination", quote := "Subject qualified individuals with handicaps to" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/3/ii", some 12⟩, rules := [{ kind := .prohibition, who := "agency", what := "use administrative criteria defeating or substantially impairing program objectives", quote := "Defeat or substantially impair accomplishment of" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/4/i", some 14⟩, rules := [{ kind := .prohibition, who := "agency", what := "select facility site that discriminates against individuals with handicaps", quote := "Exclude individuals with handicaps from, deny" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/4/ii", some 15⟩, rules := [{ kind := .prohibition, who := "agency", what := "select facility site defeating program objectives for individuals with handicaps", quote := "Defeat or substantially impair the accomplishment" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/5", some 16⟩, rules := [{ kind := .prohibition, who := "agency", what := "use procurement contractor selection criteria that discriminate on handicap", quote := "agency, in the selection of procurement" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "b/6", some 17⟩, rules := [{ kind := .prohibition, who := "agency", what := "administer licensing or certification programs in discriminatory manner", quote := "agency may not administer a licensing" },
-        { kind := .other, who := "programs of licensed or certified entities", what := "not covered by this regulation", quote := "programs or activities of entities that" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "c", some 18⟩, rules := [{ kind := .exemption, who := "exclusion of nonhandicapped persons", what := "allowed if program limited to individuals with handicaps by law", quote := "exclusion of nonhandicapped persons from the" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.130», "d", some 19⟩, rules := [{ kind := .duty, who := "agency", what := "administer programs in most integrated setting appropriate", quote := "agency shall administer programs and activities" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s723_140 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s723.140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s723.140», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "discriminate in employment based on handicap under agency programs", quote := "No qualified individual with handicaps shall" },
-        { kind := .effect, who := "federally conducted programs or activities", what := "section 501 definitions and EEOC procedures apply to employment", quote := "definitions, requirements, and procedures of section" }] }],
-    worded := [none] }
-
-noncomputable def c_s723_149 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s723.149»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s723.149», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "discriminate under programs because agency facilities are inaccessible", exc := ["otherwise provided in § 723.150"], refs := [⟨UsLaw.Cfr.T5.«s723.150», "", none⟩], quote := "Except as otherwise provided in §" }] }],
-    worded := [none] }
-
-noncomputable def c_s723_150 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s723.150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s723.150», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "operate each program so it is readily accessible and usable", refs := [⟨UsLaw.Cfr.T5.«s723.150», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s723.150», "a/2", some 2⟩, ⟨UsLaw.Cfr.T5.«s723.150», "a/3", some 3⟩], quote := "agency shall operate each program or" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.150», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "agency", what := "not required to make each existing facility accessible and usable", refs := [⟨UsLaw.Cfr.T5.«s723.150», "a", some 0⟩], quote := "Necessarily require the agency to make" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.150», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "historic preservation programs", what := "not required to substantially impair significant historic features", refs := [⟨UsLaw.Cfr.T5.«s723.150», "a", some 0⟩], quote := "require the agency to take any" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.150», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "agency", what := "not required to take actions fundamentally altering program or burdening", refs := [⟨UsLaw.Cfr.T5.«s723.150», "a", some 0⟩], quote := "Require the agency to take any" },
-        { kind := .duty, who := "agency head or designee", what := "make alteration decision considering all resources with written explanation", quote := "decision that compliance would result in" },
-        { kind := .duty, who := "agency", what := "take other actions ensuring benefits if alteration or burden occurs", quote := "agency shall take any other action" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.150», "b", some 4⟩, rules := [{ kind := .permission, who := "agency", what := "comply through redesign, reassignment, aides, alterations, or other methods", quote := "agency may comply with the requirements" },
-        { kind := .exemption, who := "agency", what := "not required to make structural changes where other methods work", quote := "agency is not required to make" },
-        { kind := .duty, who := "agency", what := "meet Architectural Barriers Act accessibility standards when altering existing buildings", quote := "agency, in making alterations to existing" },
-        { kind := .duty, who := "agency", what := "give priority to methods offering most integrated setting appropriate", quote := "agency shall give priority to those" },
-        { kind := .duty, who := "agency", what := "give priority to physical access methods in historic preservation", scope := "historic preservation programs", quote := "agency shall give priority to methods" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.150», "b/i", some 5⟩, rules := [{ kind := .permission, who := "agency", what := "use audio-visual materials to depict inaccessible historic property portions", refs := [⟨UsLaw.Cfr.T5.«s723.150», "b", some 4⟩], quote := "Using audio-visual materials and devices to" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.150», "b/ii", some 6⟩, rules := [{ kind := .permission, who := "agency", what := "assign guides through inaccessible portions of historic properties", refs := [⟨UsLaw.Cfr.T5.«s723.150», "b", some 4⟩], quote := "Assigning persons to guide individuals with" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.150», "b/iii", some 7⟩, rules := [{ kind := .permission, who := "agency", what := "adopt other innovative methods for historic property access", refs := [⟨UsLaw.Cfr.T5.«s723.150», "b", some 4⟩], quote := "Adopting other innovative methods." }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.150», "c", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "comply with obligations under this section", exc := ["structural changes undertaken"], when := "by November 7, 1988", quote := "agency shall comply with the obligations" },
-        { kind := .duty, who := "agency", what := "complete structural changes as expeditiously as possible", when := "by September 6, 1991", quote := "changes shall be made by September" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.150», "d", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "develop transition plan if structural changes will be undertaken", when := "by March 6, 1989", refs := [⟨UsLaw.Cfr.T5.«s723.150», "d/1", some 10⟩, ⟨UsLaw.Cfr.T5.«s723.150», "d/2", some 11⟩, ⟨UsLaw.Cfr.T5.«s723.150», "d/3", some 12⟩, ⟨UsLaw.Cfr.T5.«s723.150», "d/4", some 13⟩], quote := "agency shall develop, by March 6" },
-        { kind := .duty, who := "agency", what := "provide public opportunity to comment on transition plan", quote := "agency shall provide an opportunity to" },
-        { kind := .duty, who := "agency", what := "make copy of transition plan available for public inspection", quote := "copy of the transition plan shall" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.150», "d/1", some 10⟩, rules := [{ kind := .duty, who := "agency", what := "identify physical obstacles limiting program accessibility in plan", refs := [⟨UsLaw.Cfr.T5.«s723.150», "d", some 9⟩], quote := "Identify physical obstacles in the agency's" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.150», "d/2", some 11⟩, rules := [{ kind := .duty, who := "agency", what := "describe detailed methods to make facilities accessible in plan", refs := [⟨UsLaw.Cfr.T5.«s723.150», "d", some 9⟩], quote := "Describe in detail the methods that" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.150», "d/3", some 12⟩, rules := [{ kind := .duty, who := "agency", what := "specify schedule and yearly steps in transition plan", refs := [⟨UsLaw.Cfr.T5.«s723.150», "d", some 9⟩], quote := "Specify the schedule for taking the" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.150», "d/4", some 13⟩, rules := [{ kind := .duty, who := "agency", what := "indicate official responsible for implementation in transition plan", refs := [⟨UsLaw.Cfr.T5.«s723.150», "d", some 9⟩], quote := "Indicate the official responsible for implementation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s723_151 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s723.151»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s723.151», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "design, construct, or alter buildings to be readily accessible", quote := "Each building or part of a" },
-        { kind := .effect, who := "covered buildings", what := "Architectural Barriers Act standards in 41 CFR 101-19 apply", quote := "definitions, requirements, and standards of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s723_160 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s723.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s723.160», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "take appropriate steps to ensure effective communication", refs := [⟨UsLaw.Cfr.T5.«s723.160», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s723.160», "a/2", some 4⟩], quote := "agency shall take appropriate steps to" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.160», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "furnish appropriate auxiliary aids to afford equal opportunity", quote := "agency shall furnish appropriate auxiliary aids" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.160», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "give primary consideration to requests of individual with handicaps", quote := "agency shall give primary consideration to" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.160», "a/1/ii", some 3⟩, rules := [{ kind := .exemption, who := "agency", what := "not required to provide individually prescribed or personal devices", quote := "agency need not provide individually prescribed" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.160», "a/2", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "use TDDs or effective systems when communicating by telephone", quote := "telecommunication devices for deaf persons (TDD's)" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.160», "b", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "ensure interested persons can obtain accessibility information", quote := "agency shall ensure that interested persons" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.160», "c", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "provide signage at primary entrance of inaccessible facilities", quote := "agency shall provide signage at a" },
-        { kind := .duty, who := "agency", what := "use international accessibility symbol at accessible facility entrances", quote := "international symbol for accessibility shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.160», "d", some 7⟩, rules := [{ kind := .exemption, who := "agency", what := "not required to take actions fundamentally altering program or burdening", quote := "section does not require the agency" },
-        { kind := .duty, who := "agency head or designee", what := "make alteration decision considering all resources with written explanation", quote := "decision that compliance would result in" },
-        { kind := .duty, who := "agency", what := "take alternative action ensuring benefits to maximum extent possible", quote := "agency shall take any other action" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s723_170 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s723.170»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s723.170», "a", some 0⟩, rules := [{ kind := .other, who := "§ 723.170", what := "applies to all handicap discrimination allegations in conducted programs", exc := ["employment complaints under paragraph (b)"], refs := [⟨UsLaw.Cfr.T5.«s723.170», "b", some 1⟩], quote := "section applies to all allegations of" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.170», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "process employment complaints under 29 CFR part 1613 procedures", quote := "agency shall process complaints alleging violations" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.170», "c", some 2⟩, rules := [{ kind := .duty, who := "Assistant Director for Personnel and EEO", what := "coordinate implementation of compliance procedures", quote := "Assistant Director for Personnel and EEO" },
-        { kind := .permission, who := "complainant", what := "send complaints to Assistant Director for Personnel and EEO", quote := "Complaints may be sent to the" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.170», "d", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "accept and investigate all complete complaints within jurisdiction", quote := "agency shall accept and investigate all" },
-        { kind := .duty, who := "complainant", what := "file complete complaint within 180 days of discrimination", when := "within 180 days", quote := "All complete complaints must be filed" },
-        { kind := .power, who := "agency", what := "extend complaint filing deadline for good cause", quote := "agency may extend this time period" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.170», "e", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "promptly notify complainant and refer nonjurisdictional complaint", quote := "agency receives a complaint over which" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.170», "f", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "notify Architectural and Transportation Barriers Board of facility complaints", quote := "agency shall notify the Architectural and" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.170», "g", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "notify complainant of investigation results by letter within deadline", when := "within 180 days of receipt", refs := [⟨UsLaw.Cfr.T5.«s723.170», "g/1", some 7⟩, ⟨UsLaw.Cfr.T5.«s723.170», "g/2", some 8⟩, ⟨UsLaw.Cfr.T5.«s723.170», "g/3", some 9⟩], quote := "Within 180 days of the" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.170», "g/1", some 7⟩, rules := [{ kind := .procedure, who := "agency", what := "include findings of fact and conclusions of law", refs := [⟨UsLaw.Cfr.T5.«s723.170», "g", some 6⟩], quote := "Findings of fact and conclusions of" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.170», "g/2", some 8⟩, rules := [{ kind := .procedure, who := "agency", what := "include description of remedy for each violation found", refs := [⟨UsLaw.Cfr.T5.«s723.170», "g", some 6⟩], quote := "A description of a remedy for" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.170», "g/3", some 9⟩, rules := [{ kind := .procedure, who := "agency", what := "include notice of right to appeal", refs := [⟨UsLaw.Cfr.T5.«s723.170», "g", some 6⟩], quote := "A notice of the right to" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.170», "h", some 10⟩, rules := [{ kind := .duty, who := "complainant", what := "file appeal within 90 days of letter receipt", when := "within 90 days of receipt", refs := [⟨UsLaw.Cfr.T5.«s723.170», "g", some 6⟩], quote := "Appeals of the findings of fact" },
-        { kind := .power, who := "agency", what := "extend appeal filing time for good cause", quote := "agency may extend this time for" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.170», "i", some 11⟩, rules := [{ kind := .duty, who := "head of the agency", what := "accept and process timely appeals", quote := "Timely appeals shall be accepted and" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.170», "j", some 12⟩, rules := [{ kind := .duty, who := "head of the agency", what := "notify complainant of appeal results within 60 days", when := "within 60 days of receipt", quote := "head of the agency shall notify" },
-        { kind := .duty, who := "head of the agency", what := "determine appeal within 60 days of additional information", cond := ["additional information is needed"], when := "within 60 days of information", quote := "have 60 days from the date" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.170», "k", some 13⟩, rules := [{ kind := .power, who := "Assistant Attorney General", what := "extend time limits in paragraphs (g) and (j)", refs := [⟨UsLaw.Cfr.T5.«s723.170», "g", some 6⟩, ⟨UsLaw.Cfr.T5.«s723.170», "j", some 12⟩], quote := "time limits cited in paragraphs (g)" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s723.170», "l", some 14⟩, rules := [{ kind := .power, who := "agency", what := "delegate authority to conduct investigations to other Federal agencies", quote := "agency may delegate its authority for" },
-        { kind := .prohibition, who := "agency", what := "delegate authority for making final determination to another agency", quote := "authority for making the final determination" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s724_101 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s724.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s724.101», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implements Title II of No FEAR Act for Judgment Fund reimbursement", quote := "subpart implements Title II of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s724_102 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s724.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s724.102», "", none⟩, rules := [{ kind := .definition, who := "Agency", what := "Executive agency, USPS, or Postal Rate Commission", refs := [⟨UsLaw.Usc.T5.«s105», "", none⟩], quote := "" },
-        { kind := .definition, who := "Antidiscrimination Laws", what := "specified statutory provisions barring discrimination", refs := [⟨UsLaw.Usc.T5.«s2302», "b/1", some 29⟩, ⟨UsLaw.Usc.T5.«s2302», "b/9", some 55⟩, ⟨UsLaw.Usc.T29.«s206», "d", some 10⟩, ⟨UsLaw.Usc.T29.«s631», "", none⟩, ⟨UsLaw.Usc.T29.«s633a», "", none⟩, ⟨UsLaw.Usc.T29.«s791», "", none⟩, ⟨UsLaw.Usc.T42.«s2000e–16», "", none⟩], quote := "" },
-        { kind := .definition, who := "Applicant for Federal employment", what := "individual applying for employment in or under Federal agency", quote := "" },
-        { kind := .definition, who := "Discipline", what := "reprimand, suspension without pay, reduction, or removal", quote := "" },
-        { kind := .definition, who := "Employee", what := "individual employed in or under a Federal agency", quote := "" },
-        { kind := .definition, who := "Former Employee", what := "individual formerly employed in or under Federal agency", quote := "" },
-        { kind := .definition, who := "Judgment Fund", what := "Judgment Fund established by 31 U.S.C. 1304", refs := [⟨UsLaw.Usc.T31.«s1304», "", none⟩], quote := "" },
-        { kind := .definition, who := "No FEAR Act", what := "Notification and Federal Employee Antidiscrimination and Retaliation Act", quote := "" },
-        { kind := .definition, who := "Notice", what := "written agency information about rights under specified laws", quote := "" },
-        { kind := .definition, who := "Payment", what := "Judgment Fund disbursement on or after October 1, 2003", when := "on or after October 1, 2003", refs := [⟨UsLaw.Usc.T28.«s2414», "", none⟩, ⟨UsLaw.Usc.T28.«s2517», "", none⟩, ⟨UsLaw.Usc.T28.«s2672», "", none⟩, ⟨UsLaw.Usc.T28.«s2677», "", none⟩, ⟨UsLaw.Usc.T31.«s1304», "", none⟩, ⟨UsLaw.Usc.T5.«s2302», "b/1", some 29⟩, ⟨UsLaw.Usc.T5.«s2302», "b/8", some 43⟩, ⟨UsLaw.Usc.T5.«s2302», "b/9", some 55⟩, ⟨UsLaw.Usc.T29.«s206», "d", some 10⟩, ⟨UsLaw.Usc.T29.«s631», "", none⟩, ⟨UsLaw.Usc.T29.«s633a», "", none⟩, ⟨UsLaw.Usc.T29.«s791», "", none⟩, ⟨UsLaw.Usc.T42.«s2000e–16», "", none⟩], quote := "" },
-        { kind := .definition, who := "Training", what := "process of instructing employees regarding applicable rights and remedies", quote := "" },
-        { kind := .definition, who := "Whistleblower Protection Laws", what := "5 U.S.C. 2302(b)(8) and applied 2302(b)(9) provisions", refs := [⟨UsLaw.Usc.T5.«s2302», "b/8", some 43⟩, ⟨UsLaw.Usc.T5.«s2302», "b/9", some 55⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s724_103 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s724.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s724.103», "", none⟩, rules := [{ kind := .duty, who := "Federal agency", what := "reimburse Judgment Fund for payments covered by Act", refs := [⟨UsLaw.Cfr.T5.«s724.104», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s724_104 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s724.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s724.104», "a", some 0⟩, rules := [{ kind := .procedure, who := "agencies", what := "use FMS prescribed procedures in Chapter 3100 TFM", refs := [⟨UsLaw.Cfr.T5.«s724.104», "b", some 1⟩], quote := "" },
-        { kind := .effect, who := "Judgment Fund reimbursements", what := "expected to be fully collectible from the agency", quote := "" },
-        { kind := .duty, who := "FMS", what := "provide written notice to agency CFO within 15 business days", when := "within 15 business days after payment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.104», "b", some 1⟩, rules := [{ kind := .duty, who := "agencies", what := "reimburse Judgment Fund or contact FMS in writing", when := "within 45 business days of notice", refs := [⟨UsLaw.Cfr.T5.«s724.104», "a", some 0⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.104», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of the Treasury employees", what := "obtain prior written approval before engaging in outside employment or business", exc := ["exempted by bureau issuance under paragraph (b)"], refs := [⟨UsLaw.Cfr.T5.«s3101.104», "b", some 1⟩], quote := "" },
+        { kind := .procedure, who := "employing bureau", what := "grant approval only if activity not expected to involve prohibited conduct", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.104», "b", some 1⟩, rules := [{ kind := .duty, who := "each bureau", what := "issue instructions governing requests for approval and designating acting officials", quote := "" },
+        { kind := .power, who := "each bureau", what := "exempt categories of employment or activities from prior approval requirement", refs := [⟨UsLaw.Cfr.T5.«s3101.104», "a", some 0⟩], quote := "" },
+        { kind := .permission, who := "bureaus", what := "include examples of permissible or impermissible outside activities in instructions", quote := "" },
+        { kind := .duty, who := "bureaus", what := "retain all approval requests in employees' Official Personnel Folders", quote := "" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s724_105 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s724.105»,
+noncomputable def c_s3101_105 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s3101.105»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s724.105», "", none⟩, rules := [{ kind := .effect, who := "agency failure", what := "recorded annually and posted on FMS website", refs := [⟨UsLaw.Cfr.T5.«s724.104», "", none⟩], quote := "" },
-        { kind := .effect, who := "recording", what := "eliminated no later than next annual posting process", cond := ["agency meets requirements of § 724.104"], refs := [⟨UsLaw.Cfr.T5.«s724.104», "", none⟩], quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.105», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.105», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employee of TTB, or spouse or minor child", what := "having any direct or indirect financial interest in regulated industries", exc := ["waived under paragraph (b)"], refs := [⟨UsLaw.Cfr.T5.«s3101.105», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s2635.403», "c", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.105», "b", some 1⟩, rules := [{ kind := .power, who := "agency designee", what := "grant written waiver of financial interest prohibition", refs := [⟨UsLaw.Cfr.T5.«s3101.105», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s7214», "b", some 10⟩], quote := "" }] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s724_106 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s724.106»,
+noncomputable def c_s3101_106 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s3101.106»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s724.106», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "effective on October 1, 2003", when := "on October 1, 2003", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s724_201 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s724.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s724.201», "a", some 0⟩, rules := [{ kind := .purpose, who := "OPM", what := "implements Title II of No FEAR Act concerning notice and training", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.201», "b", some 1⟩, rules := [{ kind := .effect, who := "No FEAR Act and notice", what := "do not create, expand, or reduce any rights", refs := [⟨UsLaw.Usc.T5.«s2302», "d", some 91⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s724_202 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s724.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s724.202», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "provide notice of rights and remedies to covered individuals", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.202», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "title notice “No FEAR Act Notice”", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.202», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "provide initial notice within 60 days of September 18, 2006", when := "within 60 calendar days after September 18, 2006", quote := "" },
-        { kind := .duty, who := "agency", what := "provide notice by end of each fiscal year", when := "by end of each successive fiscal year", quote := "" },
-        { kind := .duty, who := "agency", what := "maintain posted materials until replaced or revised", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.202», "d", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "provide notice to new employees within 90 days", when := "within 90 calendar days of entering on duty", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.202», "e", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "provide notice to employees in paper or electronic form", quote := "" },
-        { kind := .duty, who := "agency", what := "publish initial notice in Federal Register", quote := "" },
-        { kind := .duty, who := "agency", what := "post notice on internet website in compliance with section 508", cond := ["agency has Internet Web site"], quote := "" },
-        { kind := .duty, who := "agency", what := "make notice available via hyperlinks from component and parent sites", cond := ["agency has components that operate Internet Web sites"], quote := "" },
-        { kind := .permission, who := "agency", what := "satisfy notice obligation to former employees and applicants by specified publications", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.202», "f", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "provide notice in alternative accessible formats upon request", cond := ["requested by employees, former employees, or applicants"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.202», "g", some 6⟩, rules := [{ kind := .effect, who := "minimum text of notice", what := "contains specified model paragraphs unless exempt", exc := ["agency is exempt from cited statutory provisions"], quote := "" },
-        { kind := .permission, who := "agency", what := "incorporate additional information within model paragraphs", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s724_203 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s724.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s724.203», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "develop written plan to train all employees", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.203», "b", some 1⟩, rules := [{ kind := .power, who := "agency", what := "develop instructional materials and method of training plan", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.203», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "describe instructional materials and training method in plan", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.203», "b/2", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "describe training schedule in plan", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.203», "b/3", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "describe means of documenting completion in plan", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.203», "c", some 5⟩, rules := [{ kind := .permission, who := "agency", what := "contact EEOC or OSC for training assistance", quote := "" },
-        { kind := .prohibition, who := "EEOC and OSC", what := "review or approve agency training plan under this regulation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.203», "d", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "complete initial training for all employees by December 17, 2006", when := "by December 17, 2006", quote := "" },
-        { kind := .duty, who := "agency", what := "train all employees at least every 2 years", when := "training cycle no longer than every 2 years", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.203», "e", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "train new employees as part of orientation or other program", quote := "" },
-        { kind := .duty, who := "agency", what := "train new employees within 90 days of appointment", exc := ["agency uses new employee orientation program"], when := "within 90 calendar days of new employees' appointment", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s724_301 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s724.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s724.301», "", none⟩, rules := [{ kind := .purpose, who := "OPM", what := "implements Title II No FEAR Act reporting obligations", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s724_302 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s724.302»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "report required items within 180 days of fiscal year end", exc := ["paragraph (b) applies"], when := "no later than 180 calendar days after fiscal year end", refs := [⟨UsLaw.Cfr.T5.«s724.302», "b", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "report number of pending or resolved court cases by provision", refs := [⟨UsLaw.Cfr.T5.«s724.102», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "report aggregate status or disposition of court cases", refs := [⟨UsLaw.Cfr.T5.«s724.302», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "report aggregate Judgment Fund reimbursements required", refs := [⟨UsLaw.Cfr.T5.«s724.102», "", none⟩, ⟨UsLaw.Cfr.T5.«s724.302», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "report aggregate Judgment Fund reimbursements for attorney fees", refs := [⟨UsLaw.Cfr.T5.«s724.302», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/3", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "report number disciplined and nature of discipline in court cases", refs := [⟨UsLaw.Cfr.T5.«s724.102», "", none⟩, ⟨UsLaw.Cfr.T5.«s724.302», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/4", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "report final year-end discrimination complaint data posted under 29 CFR subpart G", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/5", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "report number disciplined under agency policy and nature of discipline", refs := [⟨UsLaw.Cfr.T5.«s724.102», "", none⟩, ⟨UsLaw.Cfr.T5.«s724.302», "a/6", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/6", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "provide detailed description of agency disciplinary policy", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/7", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/7/i", some 11⟩, rules := [{ kind := .duty, who := "agency", what := "provide analysis including examination of trends", refs := [⟨UsLaw.Cfr.T5.«s724.302», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s724.302», "a/6", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/7/ii", some 12⟩, rules := [{ kind := .duty, who := "agency", what := "provide analysis including causal analysis", refs := [⟨UsLaw.Cfr.T5.«s724.302», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s724.302», "a/6", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/7/iii", some 13⟩, rules := [{ kind := .duty, who := "agency", what := "provide analysis including practical knowledge gained", refs := [⟨UsLaw.Cfr.T5.«s724.302», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s724.302», "a/6", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/7/iv", some 14⟩, rules := [{ kind := .duty, who := "agency", what := "provide analysis including actions planned or taken to improve programs", refs := [⟨UsLaw.Cfr.T5.«s724.302», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s724.302», "a/6", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/8", some 15⟩, rules := [{ kind := .duty, who := "agency", what := "report any budget adjustments needed or made for reimbursement obligations", refs := [⟨UsLaw.Cfr.T5.«s724.103», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "a/9", some 16⟩, rules := [{ kind := .duty, who := "agency", what := "report agency written training plan developed under § 724.203(a)", refs := [⟨UsLaw.Cfr.T5.«s724.203», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "b", some 17⟩, rules := [{ kind := .duty, who := "agency", what := "provide prior five years data in first report", quote := "" },
-        { kind := .duty, who := "agency", what := "submit reports annually on March 30", when := "annually on March 30th", quote := "" },
-        { kind := .duty, who := "agency", what := "include data elements 1 through 9 in future reports", refs := [⟨UsLaw.Cfr.T5.«s724.302», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "c", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "c/1", some 19⟩, rules := [{ kind := .duty, who := "agency", what := "provide report copy to Speaker of House of Representatives", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "c/2", some 20⟩, rules := [{ kind := .duty, who := "agency", what := "provide report copy to President Pro Tempore of Senate", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "c/3", some 21⟩, rules := [{ kind := .duty, who := "agency", what := "provide report copy to Senate Committee on Governmental Affairs", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "c/4", some 22⟩, rules := [{ kind := .duty, who := "agency", what := "provide report copy to House Committee on Government Reform", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "c/5", some 23⟩, rules := [{ kind := .duty, who := "agency", what := "provide report copy to each Congressional committee with agency jurisdiction", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "c/6", some 24⟩, rules := [{ kind := .duty, who := "agency", what := "provide report copy to Chair of EEOC", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "c/7", some 25⟩, rules := [{ kind := .duty, who := "agency", what := "provide report copy to Attorney General", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.302», "c/8", some 26⟩, rules := [{ kind := .duty, who := "agency", what := "provide report copy to Director of OPM", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s724_401 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s724.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s724.401», "", none⟩, rules := [{ kind := .purpose, who := "OPM", what := "implements Title II regarding disciplinary study and advisory guidelines", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s724_402 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s724.402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s724.402», "a", some 0⟩, rules := [{ kind := .duty, who := "OPM", what := "conduct executive branch study to identify best disciplinary practices", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.402», "b", some 1⟩, rules := [{ kind := .duty, who := "OPM", what := "include agency policy discussions reported under § 724.302 in study", refs := [⟨UsLaw.Cfr.T5.«s724.302», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s724_403 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s724.403»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s724.403», "", none⟩, rules := [{ kind := .duty, who := "OPM", what := "issue advisory guidelines incorporating best practices identified under § 724.402", refs := [⟨UsLaw.Cfr.T5.«s724.402», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s724_404 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s724.404»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s724.404», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.404», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "state in writing whether it adopted and will follow guidelines", when := "within 30 working days of issuance", refs := [⟨UsLaw.Cfr.T5.«s724.403», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.404», "a/2", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "describe reasons for non-adoption of guidelines in written statement", cond := ["agency has not adopted guidelines"], when := "within 30 working days of issuance", refs := [⟨UsLaw.Cfr.T5.«s724.403», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.404», "a/3", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "describe reasons and extent of non-compliance with guidelines", cond := ["agency will not fully follow guidelines"], when := "within 30 working days of issuance", refs := [⟨UsLaw.Cfr.T5.«s724.403», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.404», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.404», "b/1", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "provide written statement to Speaker of House of Representatives", when := "within 30 working days of issuance", refs := [⟨UsLaw.Cfr.T5.«s724.404», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.404», "b/2", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "provide written statement to President Pro Tempore of Senate", when := "within 30 working days of issuance", refs := [⟨UsLaw.Cfr.T5.«s724.404», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.404», "b/3", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "provide written statement to Chair of EEOC", when := "within 30 working days of issuance", refs := [⟨UsLaw.Cfr.T5.«s724.404», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.404», "b/4", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "provide written statement to Attorney General", when := "within 30 working days of issuance", refs := [⟨UsLaw.Cfr.T5.«s724.404», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s724.404», "b/5", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "provide written statement to Director of OPM", when := "within 30 working days of issuance", refs := [⟨UsLaw.Cfr.T5.«s724.404», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s730_101 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s730.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s730.101», "", none⟩, rules := [{ kind := .purpose, who := "OPM", what := "implements 5 U.S.C. 7302 notice requirement for post-employment restrictions", refs := [⟨UsLaw.Usc.T5.«s7302», "", none⟩, ⟨UsLaw.Usc.T18.«s207», "c", some 17⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s730_102 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s730.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s730.102», "", none⟩, rules := [{ kind := .definition, who := "Agency", what := "Executive agency as defined in 5 U.S.C. 105 excluding GAO", refs := [⟨UsLaw.Usc.T5.«s105», "", none⟩], quote := "" },
-        { kind := .definition, who := "Senior executive", what := "member of the Senior Executive Service", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s730_103 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s730.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s730.103», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s730.103», "a/1", some 1⟩, rules := [{ kind := .effect, who := "individual paid at least 86.5 percent of Executive Schedule Level II", what := "subject to post-employment restrictions in 18 U.S.C. 207(c)", refs := [⟨UsLaw.Usc.T18.«s207», "c", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s730.103», "a/2", some 2⟩, rules := [{ kind := .effect, who := "individual paid at least level 5 SES as of November 2003", what := "subject to post-employment restrictions through November 24, 2005", when := "through November 24, 2005", amt := "$134,000", refs := [⟨UsLaw.Usc.T18.«s207», "c", some 17⟩, ⟨UsLaw.Usc.T5.«s5304», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s730.103», "b", some 3⟩, rules := [{ kind := .effect, who := "individuals serving in positions under 18 U.S.C. 207(c)(2)(A)(i), (iii), (iv), or (v)", what := "unaffected by this part", refs := [⟨UsLaw.Usc.T18.«s207», "c/2/A/i", some 21⟩, ⟨UsLaw.Usc.T18.«s207», "c/2/A/iii", some 23⟩, ⟨UsLaw.Usc.T18.«s207», "c/2/A/iv", some 24⟩, ⟨UsLaw.Usc.T18.«s207», "c/2/A/v", some 25⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s730_104 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s730.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s730.104», "a", some 0⟩, rules := [{ kind := .duty, who := "Agencies", what := "provide written notification of post-employment restrictions to covered individuals", when := "before or during affecting personnel action", refs := [⟨UsLaw.Usc.T18.«s207», "c/2/A/ii", some 22⟩, ⟨UsLaw.Usc.T18.«s207», "c/1", some 18⟩], quote := "" },
-        { kind := .duty, who := "Agencies", what := "provide copy of notice simultaneously to Designated Agency Ethics Official", quote := "" },
-        { kind := .duty, who := "Agencies", what := "include penalties, injunctions, and 18 U.S.C. 207(f) information in notice", refs := [⟨UsLaw.Usc.T18.«s216», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s216», "b", some 3⟩, ⟨UsLaw.Usc.T18.«s216», "c", some 4⟩, ⟨UsLaw.Usc.T18.«s207», "c", some 17⟩, ⟨UsLaw.Usc.T18.«s207», "f", some 76⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s730.104», "b", some 1⟩, rules := [{ kind := .effect, who := "18 U.S.C. 207(c) post-employment restrictions", what := "apply to covered employees regardless of agency written notice", refs := [⟨UsLaw.Usc.T18.«s207», "c", some 17⟩, ⟨UsLaw.Cfr.T5.«s730.104», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s730_105 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s730.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s730.105», "", none⟩, rules := [{ kind := .effect, who := "post-employment restrictions applicable prior to specified 2004 pay period", what := "remain in effect", when := "prior to first pay period on or after January 1, 2004", refs := [⟨UsLaw.Usc.T18.«s207», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s731_101 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.101», "a", some 0⟩, rules := [{ kind := .definition, who := "Applicant", what := "individual considered for competitive service or career SES employment", quote := "Applicant means an individual who" },
-        { kind := .definition, who := "Appointee", what := "individual in first year of competitive or career SES employment", quote := "Appointee means an individual who" },
-        { kind := .definition, who := "Competitive service or career Senior Executive Service", what := "competitive service position, convertible excepted position, or career SES", quote := "Competitive service or career Senior Executive Service" },
-        { kind := .definition, who := "Contractor employee", what := "individual performing work under contract requiring federal asset access", quote := "Contractor employee means an individual who" },
-        { kind := .definition, who := "Core duty", what := "continuing responsibility of particular importance to position or mission", quote := "Core duty means a continuing responsibility" },
-        { kind := .definition, who := "Days", what := "calendar days unless otherwise noted", quote := "Days means calendar days unless" },
-        { kind := .definition, who := "Employee", what := "individual completing first year of appointment subject to investigation", quote := "Employee means an individual who has completed" },
-        { kind := .definition, who := "Employment subject to investigation", what := "competitive, career SES, excepted, contractor, or nonappropriated fund employment", quote := "Employment subject to investigation, except as" },
-        { kind := .definition, who := "Excepted service", what := "executive branch position excepted from competitive or not SES", exc := ["/us/cfr/t5/s731.101/a/1", "/us/cfr/t5/s731.101/a/3"], quote := "Excepted service means any position of" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.101», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.101», "a/1/i", some 2⟩, rules := [{ kind := .exemption, who := "intelligence community position", what := "excepted service definition does not include intelligence community position", exc := ["subject to OPM appointing authorities"], refs := [⟨UsLaw.Cfr.T5.«s731.101», "a", some 0⟩], quote := "Any position in an element of" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.101», "a/1/ii", some 3⟩, rules := [{ kind := .exemption, who := "precluded standard position", what := "excepted service definition excludes positions where OPM statutorily precluded", refs := [⟨UsLaw.Cfr.T5.«s731.101», "a", some 0⟩], quote := "Any position where OPM is statutorily" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.101», "a/1/iii", some 4⟩, rules := [{ kind := .exemption, who := "political appointment position", what := "excepted service definition excludes positions filled by political appointment", refs := [⟨UsLaw.Cfr.T5.«s731.101», "a", some 0⟩], quote := "Any position when filled by political" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.101», "a/2", some 5⟩, rules := [{ kind := .exemption, who := "SES noncareer and limited appointments", what := "SES noncareer and limited appointments exempt from suitability actions", quote := "Senior Executive Service noncareer, limited term" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.101», "a/3", some 6⟩, rules := [{ kind := .exemption, who := "noncompetitively convertible position", what := "excepted service excludes executive branch positions convertible to competitive", refs := [⟨UsLaw.Cfr.T5.«s731.101», "a", some 0⟩], quote := "Excepted service does not mean any" },
-        { kind := .definition, who := "Fitness", what := "level of character or conduct necessary to perform work", quote := "Fitness is the level of character" },
-        { kind := .definition, who := "Fitness determination", what := "agency decision whether individual has required character and conduct", quote := "Fitness determination means a decision by" },
-        { kind := .definition, who := "Material", what := "statement affecting or having natural tendency to affect decisions", quote := "Material means, in reference to a" },
-        { kind := .definition, who := "Nonappropriated fund employee", what := "employee paid from armed forces instrumentality nonappropriated funds", refs := [⟨UsLaw.Usc.T5.«s2105», "", none⟩], quote := "Nonappropriated fund employee means an employee" },
-        { kind := .definition, who := "Political appointment", what := "presidential appointments, Executive Schedule, White House Fellow, Schedule C", refs := [⟨UsLaw.Usc.T5.«s5312», "", none⟩], quote := "Political appointment means an appointment by" },
-        { kind := .definition, who := "Suitability action", what := "cancellation of eligibility, removal, cancellation of reinstatement, or debarment", refs := [⟨UsLaw.Cfr.T5.«s731.101», "a/4", some 7⟩], quote := "Suitability action means one or more" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.101», "a/4", some 7⟩, rules := [{ kind := .definition, who := "Suitability determination", what := "decision by OPM or agency whether individual is suitable", quote := "Suitability determination means a decision by OPM" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.101», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.101», "b/1", some 9⟩, rules := [{ kind := .purpose, who := "OPM", what := "establish investigation, continuous vetting, and reciprocity requirements", quote := "To establish investigation, continuous vetting, and" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.101», "b/2", some 10⟩, rules := [{ kind := .purpose, who := "OPM", what := "establish suitability criteria for competitive/SES and minimum fitness standards", quote := "To establish the criteria for making" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.101», "b/3", some 11⟩, rules := [{ kind := .purpose, who := "OPM", what := "establish procedures for suitability actions for competitive or career SES", quote := "To establish the procedures for taking" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.101», "c", some 12⟩, rules := [{ kind := .duty, who := "Agency", what := "exercise due regard to part and guidance in fitness determinations", quote := "An Agency shall exercise due regard" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.101», "d", some 13⟩, rules := [{ kind := .effect, who := "determination or action under part", what := "distinct from objections, pass overs, and national security eligibility", refs := [⟨UsLaw.Usc.T5.«s3318», "", none⟩, ⟨UsLaw.Cfr.T5.«s332.406», "", none⟩], quote := "Any determination made and action taken under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s731_102 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.102», "a", some 0⟩, rules := [{ kind := .prohibition, who := "agency conducting investigation", what := "must not use investigation except per SORN and E.O. 13467", quote := "An investigation conducted under this part may" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.102», "b", some 1⟩, rules := [{ kind := .power, who := "OPM", what := "set forth policy, procedure, criteria, standard, and guidance", quote := "OPM may set forth any policy" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.102», "c", some 2⟩, rules := [{ kind := .duty, who := "OPM and agencies", what := "apply suitability determinations and actions consistent with statutory principles", refs := [⟨UsLaw.Usc.T5.«s2301», "", none⟩, ⟨UsLaw.Usc.T5.«s2302», "b", some 28⟩], quote := "Suitability determinations and actions under this part" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s731_103 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.103», "a", some 0⟩, rules := [{ kind := .power, who := "agency head", what := "make suitability determinations and take suitability actions for applicants/appointees", exc := ["/us/cfr/t5/s731.103/c", "/us/cfr/t5/s731.103/e", "/us/cfr/t5/s731.103/g"], refs := [⟨UsLaw.Cfr.T5.«s731.205», "", none⟩], quote := "OPM delegates to the head of" },
-        { kind := .duty, who := "agency head", what := "consider appointee converted in prior appointment to be an employee", cond := ["converted to employee in prior appointment"], quote := "agency heads must consider the individual" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.103», "b", some 1⟩, rules := [{ kind := .permission, who := "employing agency head or designee", what := "refer employee to OPM if conduct appears to warrant unfavorability", refs := [⟨UsLaw.Cfr.T5.«s731.102», "b", some 1⟩], quote := "head of the employee's employing agency" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.103», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "refer case to OPM when governmentwide debarment may be appropriate", when := "after sufficient resolution of suitability issues", refs := [⟨UsLaw.Cfr.T5.«s731.204», "a", some 0⟩], quote := "it must refer the case to" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.103», "d", some 3⟩, rules := [{ kind := .duty, who := "agency exercising delegated authority", what := "adhere to OPM requirements, implement policies, and maintain records", refs := [⟨UsLaw.Cfr.T5.«s731.102», "b", some 1⟩], quote := "An agency exercising authority under this" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.103», "e", some 4⟩, rules := [{ kind := .power, who := "OPM", what := "undertake suitability determination based on examination or appointment falsification or fraud", quote := "OPM reserves the right to undertake" },
-        { kind := .duty, who := "agency", what := "inform OPM in cases of material false statements or fraud", quote := "OPM must be informed in all" },
-        { kind := .duty, who := "OPM", what := "take suitability action where warranted for false statements or fraud", quote := "OPM will take a suitability action" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.103», "f", some 5⟩, rules := [{ kind := .power, who := "OPM", what := "revoke agency delegation if agency fails to conform", refs := [⟨UsLaw.Cfr.T5.«s731.102», "b", some 1⟩], quote := "OPM may revoke an agency's delegation" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.103», "g", some 6⟩, rules := [{ kind := .power, who := "OPM", what := "exercise sole jurisdiction for fraud, overthrow activities, or post-appointment conduct", refs := [⟨UsLaw.Cfr.T5.«s731.105», "d", some 5⟩], quote := "OPM retains sole jurisdiction to make" },
-        { kind := .duty, who := "agency", what := "refer fraud or government-overthrow cases to OPM", quote := "An agency must refer these cases" },
-        { kind := .duty, who := "agency", what := "notify OPM when taking action under own authority in specified cases", quote := "notification to OPM is required if" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s731_104 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.104», "a", some 0⟩, rules := [{ kind := .duty, who := "individual in employment subject to investigation", what := "undergo investigation by authorized agency", exc := ["/us/cfr/t5/s731.104/a/1", "/us/cfr/t5/s731.104/a/2", "/us/cfr/t5/s731.104/a/3"], refs := [⟨UsLaw.Cfr.T5.«s731.101», "a", some 0⟩], quote := "requires the individual to undergo investigation" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.104», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "reciprocally accept prior background investigation upon transfer without break", exc := ["new employment is at higher risk"], quote := "An agency must reciprocally accept a" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.104», "a/2", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "reciprocally accept prior background investigation matching required level with break", exc := ["new information calls suitability into question"], refs := [⟨UsLaw.Cfr.T5.«s731.202», "", none⟩], quote := "An agency must reciprocally accept a" },
-        { kind := .duty, who := "agency", what := "request checks specified in guidance and enroll individuals into continuous vetting", refs := [⟨UsLaw.Cfr.T5.«s731.106», "d", some 6⟩], quote := "Agencies must request such checks as" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.104», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "intermittent, per diem, or temporary positions", what := "exempt from background investigation for suitability or fitness", amt := "not to exceed aggregate 180 days", quote := "Positions that are intermittent, per diem" },
-        { kind := .duty, who := "employing agency", what := "conduct appropriate checks and required vetting under OPM issuances", quote := "The employing agency, however, must" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.104», "b", some 4⟩, rules := [{ kind := .effect, who := "individual subject to investigation", what := "not required to serve new probationary period nor extended", quote := "An individual does not have to" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.104», "c", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "make suitability determination for competitive/SES and fitness determination for excepted", exc := ["/us/cfr/t5/s731.104/c/2"], quote := "A suitability determination must be made" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.104», "c/1", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "review prior reciprocally accepted investigation if CVS lacks favorable determination", quote := "the agency must review the prior" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.104», "c/2", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "accept prior favorable adjudication", exc := ["/us/cfr/t5/s731.104/c/2/i", "/us/cfr/t5/s731.104/c/2/ii"], quote := "the agency must accept the prior" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.104», "c/2/i", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "make new determination when investigative record shows incompatible conduct", quote := "The investigative record on file for" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.104», "c/2/ii", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "conduct adjudication using only additional prescribed factors", refs := [⟨UsLaw.Cfr.T5.«s731.202», "b", some 1⟩], quote := "the agency must conduct an adjudication" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.104», "d", some 10⟩, rules := [{ kind := .effect, who := "continuous vetting requirements", what := "continuous vetting requirements under § 731.106 unaffected by section", refs := [⟨UsLaw.Cfr.T5.«s731.106», "", none⟩], quote := "Continuous vetting requirements under § 731.106" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s731_105 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.105», "a", some 0⟩, rules := [{ kind := .power, who := "OPM or agency", what := "take suitability action in connection with application or appointment", quote := "OPM or an agency acting under" },
-        { kind := .power, who := "OPM or agency", what := "consider pre-appointment or post-appointment conduct for appointee suitability action", quote := "In the case of an appointee" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.105», "a/1", some 1⟩, rules := [{ kind := .power, who := "OPM or agency", what := "complete suitability action after application withdrawal, offer withdrawal, or separation", quote := "OPM's or an agency's authority to" },
-        { kind := .power, who := "OPM", what := "complete suitability action after employee separates from employment", quote := "OPM's authority to complete a suitability" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.105», "a/2", some 2⟩, rules := [{ kind := .power, who := "OPM or agency", what := "take suitability action when prior investigation is reciprocally accepted", refs := [⟨UsLaw.Cfr.T5.«s731.104», "a", some 0⟩], quote := "OPM's or an agency's authority to take" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.105», "b", some 3⟩, rules := [{ kind := .power, who := "OPM", what := "take suitability action against applicant or appointee based on criteria", refs := [⟨UsLaw.Cfr.T5.«s731.202», "", none⟩], quote := "OPM may take a suitability action" },
-        { kind := .power, who := "OPM", what := "take suitability action against appointee for post-appointment conduct upon referral", cond := ["proper and sufficient referral by agency"], quote := "When the basis for the action" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.105», "c", some 4⟩, rules := [{ kind := .power, who := "agency", what := "take suitability action against applicant or appointee", exc := ["/us/cfr/t5/s731.103/c", "/us/cfr/t5/s731.103/e", "/us/cfr/t5/s731.103/g"], refs := [⟨UsLaw.Cfr.T5.«s731.202», "", none⟩], quote := "an agency, exercising delegated authority, may" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.105», "d", some 5⟩, rules := [{ kind := .power, who := "OPM", what := "take suitability action against employee based on criteria", refs := [⟨UsLaw.Cfr.T5.«s731.202», "", none⟩], quote := "Only OPM may take a suitability" },
-        { kind := .power, who := "OPM", what := "take suitability action against employee for post-appointment conduct upon referral", cond := ["proper and sufficient referral by agency"], quote := "When the basis for the action is" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.105», "e", some 6⟩, rules := [{ kind := .prohibition, who := "agency", what := "must not take suitability action against employee", quote := "An agency may not take a" },
-        { kind := .permission, who := "agency head or designee", what := "refer employee conduct to OPM", refs := [⟨UsLaw.Cfr.T5.«s731.102», "b", some 1⟩], quote := "the head of the agency, or" },
-        { kind := .power, who := "OPM", what := "review referral and take suitability action against employee if warranted", quote := "OPM will review the referral and" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.105», "f", some 7⟩, rules := [{ kind := .permission, who := "agency", what := "take adverse action under part 752 or terminate probationer", quote := "Nothing in this part precludes an" },
-        { kind := .duty, who := "agency", what := "notify OPM when taking action under chapter authorities", refs := [⟨UsLaw.Cfr.T5.«s731.103», "e", some 4⟩, ⟨UsLaw.Cfr.T5.«s731.103», "g", some 6⟩], quote := "An agency must notify OPM to" },
-        { kind := .power, who := "OPM", what := "take suitability action even if agency adjudicates under another authority", quote := "OPM retains the right to take" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s731_106 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.106»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "a", some 0⟩, rules := [{ kind := .duty, who := "agency head", what := "designate position at high, moderate, or low risk level", refs := [⟨UsLaw.Cfr.T5.«s731.102», "b", some 1⟩], quote := "an agency head must designate the position" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "b", some 1⟩, rules := [{ kind := .definition, who := "public trust position", what := "position at high or moderate risk level", quote := "designated as a “public trust” position" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "c/1", some 3⟩, rules := [{ kind := .duty, who := "individual entering employment", what := "undergo background investigation described in § 731.104", refs := [⟨UsLaw.Cfr.T5.«s731.104», "", none⟩], quote := "must undergo a background investigation as described" },
-        { kind := .power, who := "OPM", what := "establish minimum investigative requirements correlating to risk level", quote := "OPM establishes minimum investigative requirements correlating" },
-        { kind := .duty, who := "agency", what := "initiate investigation as soon as possible", cond := ["agency does not timely initiate investigation"], quote := "it must do so as soon as possible" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "c/2", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "assign sensitivity designation of appropriate level to position", refs := [⟨UsLaw.Cfr.T5.«s731.102», "b", some 1⟩], quote := "must also receive a sensitivity designation" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "c/3", some 5⟩, rules := [{ kind := .permission, who := "OPM or agency", what := "request investigation sufficient to resolve suitability or fitness issue", quote := "OPM or the agency may request investigation" },
-        { kind := .prohibition, who := "OPM or agency", what := "inquire into criminal or credit history | until: conditional offer has been made", refs := [⟨UsLaw.Cfr.T5.«s731.106», "g", some 12⟩], quote := "inquiries into criminal or credit history cannot occur" },
-        { kind := .permission, who := "agency", what := "take suitability action for competitive or career SES positions", cond := ["warranted"], quote := "agency may also take suitability action" },
-        { kind := .duty, who := "agency", what := "conduct minimum level of investigation under paragraph (c)(1)", cond := ["individual is appointed or employed"], refs := [⟨UsLaw.Cfr.T5.«s731.106», "c/1", some 3⟩], quote := "minimum level of investigation must be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "d/1", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "ensure continuous vetting check conducted and continued employment determined", refs := [⟨UsLaw.Cfr.T5.«s731.102», "b", some 1⟩], quote := "agency must ensure that each continuous vetting check" },
-        { kind := .prohibition, who := "agency", what := "subject individual to continuous vetting", exc := ["individual signed release authorization for continuous vetting"], quote := "subjected to continuous vetting only if they have signed" },
-        { kind := .effect, who := "continuous vetting", what := "satisfies periodic reinvestigation requirement for public trust position", quote := "satisfies the requirement for a periodic reinvestigation" },
-        { kind := .permission, who := "agency", what := "take suitability action on appointee", cond := ["unfavorable determination made from continuous vetting check"], refs := [⟨UsLaw.Cfr.T5.«s731.103», "c", some 2⟩, ⟨UsLaw.Cfr.T5.«s731.103», "e", some 4⟩, ⟨UsLaw.Cfr.T5.«s731.103», "g", some 6⟩], quote := "agency may take a suitability action subject" },
-        { kind := .permission, who := "agency", what := "refer matter to OPM for suitability review and action", cond := ["continuous vetting check discovers employee post-appointment conduct"], quote := "refer the matter to OPM for review" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "d/2", some 8⟩, rules := [{ kind := .effect, who := "individual continually vetted to Security Executive Agent standards", what := "meets continuous vetting requirements for public trust position", quote := "meets the continuous vetting requirements for a public" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "d/3", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "notify each covered employee of continuous vetting requirements", refs := [⟨UsLaw.Cfr.T5.«s731.106», "d/1", some 7⟩], quote := "agency must notify each employee covered" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "e", some 10⟩, rules := [{ kind := .permission, who := "individual", what := "remain in or encumber position upon risk level upgrade", quote := "individual may remain in or encumber the position" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "f", some 11⟩, rules := [{ kind := .effect, who := "completed investigation or continuous vetting check", what := "supports agency determination regarding referral to OPM or agency action", refs := [⟨UsLaw.Cfr.T5.«s731.106», "c", some 2⟩, ⟨UsLaw.Cfr.T5.«s731.106», "d", some 6⟩, ⟨UsLaw.Cfr.T5.«s731.106», "e", some 10⟩, ⟨UsLaw.Cfr.T5.«s731.103», "", none⟩, ⟨UsLaw.Cfr.T5.«s731.105», "", none⟩], quote := "supports a determination by the employing agency" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "g", some 12⟩, rules := [{ kind := .prohibition, who := "hiring agency", what := "make specific inquiries concerning applicant's criminal background", exc := ["conditional offer of employment made", "position excepted under 5 CFR 920.201(b)"], refs := [⟨UsLaw.Cfr.T5.«s920.201», "b", some 4⟩], quote := "hiring agency may not make specific inquiries concerning" },
-        { kind := .prohibition, who := "hiring agency", what := "make specific credit inquiries for competitive or SES applicant", exc := ["hiring agency made conditional offer of employment"], quote := "hiring agency may not make specific inquiries concerning an applicant's credit" },
-        { kind := .permission, who := "hiring agency", what := "request exception to prohibition on advance credit inquiries", quote := "Agencies may request an exception to the provision" },
-        { kind := .permission, who := "agency", what := "inquire into Selective Service, military, citizenship, or work history | before: making conditional offer of employment", quote := "Agencies may make an inquiry into an applicant's" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "h", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "h/1", some 14⟩, rules := [{ kind := .duty, who := "agency", what := "ensure record used is accurate, relevant, timely, and complete", when := "making suitability or fitness determination", refs := [⟨UsLaw.Cfr.T5.«s731.106», "h", some 13⟩], quote := "Ensure that any record used in making" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "h/2", some 15⟩, rules := [{ kind := .duty, who := "agency", what := "ensure all applicable administrative procedural requirements have been observed", when := "making suitability or fitness determination", refs := [⟨UsLaw.Cfr.T5.«s731.106», "h", some 13⟩, ⟨UsLaw.Cfr.T5.«s731.102», "b", some 1⟩], quote := "Ensure that all applicable administrative procedural requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "h/3", some 16⟩, rules := [{ kind := .duty, who := "agency", what := "consider all available information in final decision", exc := ["information furnished by non-corroborated confidential source"], when := "making suitability or fitness determination", refs := [⟨UsLaw.Cfr.T5.«s731.106», "h", some 13⟩], quote := "Consider all available information in reaching its final" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.106», "h/4", some 17⟩, rules := [{ kind := .duty, who := "agency", what := "keep records of determination or action required by issuances", when := "making suitability or fitness determination", refs := [⟨UsLaw.Cfr.T5.«s731.106», "h", some 13⟩, ⟨UsLaw.Cfr.T5.«s731.102», "b", some 1⟩], quote := "Keep any record of the agency determination" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s731_201 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.201», "", none⟩, rules := [{ kind := .definition, who := "standard for suitability and fitness determination and suitability action", what := "action will protect integrity or promote efficiency of service", refs := [⟨UsLaw.Cfr.T5.«s731.203», "", none⟩], quote := "action will protect the integrity or promote" }] }],
-    worded := [none] }
-
-noncomputable def c_s731_202 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "a", some 0⟩, rules := [{ kind := .duty, who := "OPM or delegated agency", what := "base suitability determination on specific factors in paragraph (b)", refs := [⟨UsLaw.Cfr.T5.«s731.202», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s731.102», "b", some 1⟩], quote := "must base its suitability determination on the presence" },
-        { kind := .duty, who := "agency", what := "apply paragraph (b) factors as minimum fitness determination standards", scope := "excepted service", refs := [⟨UsLaw.Cfr.T5.«s731.202», "b", some 1⟩], quote := "must apply the specific factors in paragraph (b)" },
-        { kind := .duty, who := "agency", what := "verify individual's identity", cond := ["using factors to make PIV Credential determination"], quote := "must also ensure they have verified the individual's" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "b", some 1⟩, rules := [{ kind := .power, who := "OPM", what := "take suitability action considering factors in paragraph (b)(3) or (b)(8)", refs := [⟨UsLaw.Cfr.T5.«s731.202», "b/3", some 6⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/8", some 11⟩], quote := "Only OPM may take a suitability action" },
-        { kind := .prohibition, who := "agency", what := "use factor in paragraph (b)(10) in employee cases", refs := [⟨UsLaw.Cfr.T5.«s731.202», "b/10", some 13⟩], quote := "but not employee cases" },
-        { kind := .power, who := "agency", what := "use factor in paragraph (b)(10) in applicant and appointee cases", refs := [⟨UsLaw.Cfr.T5.«s731.202», "b/10", some 13⟩], quote := "Agencies may use the factor in paragraph (b)(10)" },
-        { kind := .power, who := "OPM", what := "use paragraph (b)(10) or any factor in employee cases", refs := [⟨UsLaw.Cfr.T5.«s731.202», "b/10", some 13⟩], quote := "OPM may use this or any factor" },
-        { kind := .duty, who := "OPM or agency", what := "consider only specific factors in determining suitability", refs := [⟨UsLaw.Cfr.T5.«s731.202», "b/1", some 2⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/2", some 5⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/3", some 6⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/4", some 7⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/5", some 8⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/6", some 9⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/7", some 10⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/8", some 11⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/9", some 12⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/10", some 13⟩], quote := "consider only the following factors to determine" },
-        { kind := .duty, who := "agency", what := "consider all factors as minimum standard for fitness determinations", refs := [⟨UsLaw.Cfr.T5.«s731.202», "b/1", some 2⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/2", some 5⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/3", some 6⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/4", some 7⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/5", some 8⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/6", some 9⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/7", some 10⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/8", some 11⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/9", some 12⟩, ⟨UsLaw.Cfr.T5.«s731.202», "b/10", some 13⟩], quote := "must consider all of the following factors" },
-        { kind := .power, who := "agency", what := "prescribe additional fitness factors job-related and consistent with necessity", quote := "it may prescribe additional factors to protect" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "b/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "b/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "b/7", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "b/8", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "b/9", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "b/10", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "c", some 14⟩, rules := [{ kind := .duty, who := "OPM and agency", what := "consider additional considerations deemed pertinent in sole discretion", refs := [⟨UsLaw.Cfr.T5.«s731.202», "c/1", some 15⟩, ⟨UsLaw.Cfr.T5.«s731.202», "c/2", some 16⟩, ⟨UsLaw.Cfr.T5.«s731.202», "c/3", some 17⟩, ⟨UsLaw.Cfr.T5.«s731.202», "c/4", some 18⟩, ⟨UsLaw.Cfr.T5.«s731.202», "c/5", some 19⟩, ⟨UsLaw.Cfr.T5.«s731.202», "c/6", some 20⟩, ⟨UsLaw.Cfr.T5.«s731.202», "c/7", some 21⟩], quote := "OPM and an agency must consider any" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "c/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "c/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "c/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "c/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "c/5", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "c/6", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "c/7", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.202», "d", some 22⟩, rules := [{ kind := .duty, who := "suitability adjudicators", what := "be trained in accordance with national training standards", refs := [⟨UsLaw.Cfr.T5.«s731.102», "b", some 1⟩], quote := "All persons responsible for suitability screening, review" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s731_203 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.203», "a", some 0⟩, rules := [{ kind := .effect, who := "section", what := "applies only to competitive service or career Senior Executive Service", refs := [⟨UsLaw.Cfr.T5.«s731.101», "", none⟩], quote := "pertains only to the competitive service or career" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.203», "b", some 1⟩, rules := [{ kind := .power, who := "OPM or agency with delegated authority", what := "take suitability action under procedures in subparts C and D", quote := "suitability action may be taken only by OPM" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.203», "c", some 2⟩, rules := [{ kind := .effect, who := "non-selection or cancellation of eligibility under 5 CFR 332.406", what := "is not a suitability action", refs := [⟨UsLaw.Cfr.T5.«s332.406», "", none⟩, ⟨UsLaw.Cfr.T5.«s731.202», "", none⟩], quote := "is not a suitability action even if it" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.203», "d", some 3⟩, rules := [{ kind := .power, who := "OPM or delegated agency", what := "take suitability action against applicant or appointee found unsuitable", refs := [⟨UsLaw.Cfr.T5.«s731.202», "", none⟩, ⟨UsLaw.Cfr.T5.«s731.103», "c", some 2⟩, ⟨UsLaw.Cfr.T5.«s731.103», "e", some 4⟩, ⟨UsLaw.Cfr.T5.«s731.103», "g", some 6⟩], quote := "suitability action may be taken against an applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.203», "e", some 4⟩, rules := [{ kind := .power, who := "OPM", what := "require agency to execute suitability action against covered individual", refs := [⟨UsLaw.Cfr.T5.«s731.105», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s731.105», "d", some 5⟩, ⟨UsLaw.Cfr.T5.«s5.3», "", none⟩], quote := "OPM may require an agency to execute" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.203», "f", some 5⟩, rules := [{ kind := .power, who := "OPM", what := "cancel reinstatement eligibility obtained from determination under § 731.202", refs := [⟨UsLaw.Cfr.T5.«s731.202», "", none⟩], quote := "OPM may cancel any reinstatement eligibility obtained" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.203», "g", some 6⟩, rules := [{ kind := .effect, who := "removal for suitability under this part", what := "is not an action under 5 CFR part 11, 359, or 752", quote := "not an action under 5 CFR part" },
-        { kind := .permission, who := "agency", what := "take action under 5 CFR part 11, 359, or 752", quote := "agency may take the action under 5" },
-        { kind := .duty, who := "agency", what := "notify OPM if it wants to take or took action", refs := [⟨UsLaw.Cfr.T5.«s731.103», "g", some 6⟩], quote := "agency must notify OPM to the extent" },
-        { kind := .right, who := "OPM", what := "take action under this part", quote := "OPM reserves the right to also take" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.203», "h", some 7⟩, rules := [{ kind := .exemption, who := "agency", what := "approval from OPM before taking unfavorable suitability action", quote := "agency does not need approval from OPM" },
-        { kind := .duty, who := "agency", what := "report unfavorable suitability action to Central Verification System or successor", when := "within 30 days after taking action", quote := "required to report to the Central Verification" },
-        { kind := .duty, who := "agency", what := "report suitability determination to Central Verification System or successor", when := "no later than 90 days after receiving report", quote := "suitability determination based on an investigation must be reported" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s731_204 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.204»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.204», "a", some 0⟩, rules := [{ kind := .power, who := "OPM", what := "deny individual competitive examination, appointment, and career SES appointment", cond := ["OPM finds individual unsuitable under § 731.202"], when := "up to 3 calendar years from determination", refs := [⟨UsLaw.Cfr.T5.«s731.202», "", none⟩], quote := "OPM, in its discretion, may, for" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.204», "b", some 1⟩, rules := [{ kind := .power, who := "OPM", what := "impose additional debarment period", cond := ["individual again becomes subject to OPM suitability jurisdiction"], quote := "OPM may impose an additional period of" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.204», "c", some 2⟩, rules := [{ kind := .power, who := "OPM", what := "determine duration of any debarment period imposed under section", quote := "OPM, in its sole discretion, determines the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s731_205 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.205», "a", some 0⟩, rules := [{ kind := .power, who := "agency", what := "deny individual examination for and appointment to competitive and SES positions", cond := ["agency finds applicant or appointee unsuitable under § 731.202"], when := "not more than 3 years from determination", refs := [⟨UsLaw.Cfr.T5.«s731.103», "", none⟩, ⟨UsLaw.Cfr.T5.«s731.202», "", none⟩], quote := "agency may, for a period of not" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.205», "b", some 1⟩, rules := [{ kind := .power, who := "agency", what := "impose additional debarment period", cond := ["individual again becomes subject to agency suitability jurisdiction"], quote := "agency may impose an additional period of" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.205», "c", some 2⟩, rules := [{ kind := .power, who := "agency", what := "determine duration of any debarment period imposed under section", quote := "agency, in its sole discretion, determines the" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.205», "d", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "enforce period of debarment and take appropriate action against applicants", quote := "agency is responsible for enforcing the period" },
-        { kind := .right, who := "OPM", what := "exercise jurisdiction and take appropriate action regarding debarment", quote := "This responsibility does not limit OPM's authority" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s731_206 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.206»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.206», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "report background investigations, decisions, and continuous vetting to Central Verification System", quote := "An agency must report to the Central" },
-        { kind := .duty, who := "agency", what := "report suitability determination and action based on internal investigation to CVS", quote := "agency must also report to the Central" }] }],
-    worded := [none] }
-
-noncomputable def c_s731_301 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.301», "", none⟩, rules := [{ kind := .effect, who := "subpart C", what := "covers OPM-initiated and OPM-referred suitability actions in competitive service and SES", quote := "This subpart covers OPM-initiated suitability actions" }] }],
-    worded := [none] }
-
-noncomputable def c_s731_302 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.302»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.302», "a", some 0⟩, rules := [{ kind := .duty, who := "OPM", what := "notify respondent in writing of proposed action, charges, and review rights", quote := "OPM will notify the applicant, appointee," }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.302», "b", some 1⟩, rules := [{ kind := .duty, who := "OPM", what := "inform respondent of right to designated representative in writing", quote := "notice will inform the respondent that he" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.302», "c", some 2⟩, rules := [{ kind := .duty, who := "OPM", what := "serve notice upon respondent by mail, secure email, or delivery", when := "no less than 30 days prior to action", quote := "OPM will serve the notice of proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.302», "d", some 3⟩, rules := [{ kind := .right, who := "respondent", what := "retained in pay status during notice period", cond := ["respondent encumbers covered position on date of service"], quote := "respondent is entitled to be retained in" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.302», "e", some 4⟩, rules := [{ kind := .duty, who := "OPM", what := "send copy of notice to any employing agency involved", quote := "OPM will send a copy of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s731_303 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.303»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.303», "a", some 0⟩, rules := [{ kind := .right, who := "respondent", what := "answer charges in writing and furnish documentation or affidavits", when := "no more than 30 days after notice date", quote := "respondent may answer the charges in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.303», "b", some 1⟩, rules := [{ kind := .permission, who := "employing agency", what := "answer notice of proposed action", when := "within 30 days from date of notice", quote := "employing agency may also answer the notice" },
-        { kind := .duty, who := "OPM", what := "consider agency answer in reaching decision", quote := "OPM will consider any answer the agency" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s731_304 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.304»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.304», "a", some 0⟩, rules := [{ kind := .power, who := "OPM Director or designee", what := "make final decision whether to take suitability action", quote := "OPM Director, or designee, will make" },
-        { kind := .duty, who := "OPM", what := "ensure independence between proposing employee and final decision-maker", cond := ["Director delegates decision-making authority"], quote := "there must be appropriate independence between the" },
-        { kind := .prohibition, who := "OPM official making final decision", what := "consult with proposing employee concerning merits without notice to respondent", refs := [⟨UsLaw.Usc.T5.«s557», "d", some 10⟩], quote := "OPM official authorized to make the final decision may not consult" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.304», "b", some 1⟩, rules := [{ kind := .duty, who := "OPM Director or designee", what := "instruct agency to remove individual or process different suitability action", cond := ["final decision is that action shall be taken"], quote := "OPM Director or designee will instruct the" },
-        { kind := .duty, who := "OPM Director or designee", what := "issue final suitability action decision in writing and dated", quote := "decision regarding the final suitability action must" },
-        { kind := .duty, who := "employing agency", what := "remove appointee or employee from rolls", cond := ["decision requires removal"], when := "within 5 workdays of receipt of decision", quote := "employing agency must remove the appointee" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s731_401 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.401», "", none⟩, rules := [{ kind := .effect, who := "subpart D", what := "covers agency-initiated suitability actions against applicant or appointee", quote := "This subpart covers agency-initiated suitability actions" }] }],
-    worded := [none] }
-
-noncomputable def c_s731_402 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.402», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "notify respondent in writing of proposed action, charges, and review rights", quote := "agency must notify the applicant or appointee" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.402», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "inform respondent of right to designated representative in writing", quote := "notice must inform the respondent that he" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.402», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "serve notice upon respondent by mail, secure email, or delivery", when := "no less than 30 days prior to action", quote := "agency must serve the notice of proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.402», "d", some 3⟩, rules := [{ kind := .right, who := "respondent", what := "retained in pay status during notice period", cond := ["respondent is employed in covered position on service date"], quote := "respondent is entitled to be retained in" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s731_403 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.403»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.403», "", none⟩, rules := [{ kind := .right, who := "respondent", what := "answer charges in writing and furnish documentation or affidavits", when := "no more than 30 days after notice date", quote := "respondent may answer the charges in writing" }] }],
-    worded := [none] }
-
-noncomputable def c_s731_404 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.404»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.404», "a", some 0⟩, rules := [{ kind := .power, who := "agency head, or designee", what := "make final decision on suitability action", quote := "makes the final decision as to" },
-        { kind := .duty, who := "agency", what := "ensure independence between proposing and deciding employees", cond := ["decision-making authority is delegated"], quote := "there must be appropriate independence between" },
-        { kind := .prohibition, who := "deciding official", what := "consult, advise, or communicate with proposing employee", exc := ["on notice and in record"], quote := "may not consult with, receive advice" },
-        { kind := .prohibition, who := "deciding official", what := "engage in ex parte communications", refs := [⟨UsLaw.Usc.T5.«s557», "d", some 10⟩], quote := "prohibited from ex parte communications consistent" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.404», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "issue dated written decision informing of reasons and appeal rights", quote := "must be in writing, be dated" },
-        { kind := .duty, who := "employing agency", what := "remove appointee from rolls", cond := ["decision requires removal"], when := "within 5 workdays of decision", quote := "must remove the appointee from the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s731_501 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.501»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.501», "a", some 0⟩, rules := [{ kind := .right, who := "applicant, appointee, or employee", what := "appeal suitability action to OPM", quote := "may appeal to OPM a suitability" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.501», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.501», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "appellant", what := "demonstrate timeliness of written appeal by preponderance", quote := "appellant bears the burden to demonstrate" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.501», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "appellant", what := "demonstrate OPM jurisdiction by preponderance", quote := "OPM possesses jurisdiction over the appeal" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.501», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "appellant", what := "demonstrate failure to provide procedural protections", cond := ["appellant challenges action for improper procedure"], quote := "failed to provide one or more" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.501», "b/2", some 6⟩, rules := [{ kind := .duty, who := "responsible agency", what := "establish charges and substantive propriety by preponderance", cond := ["appellant contests determination", "appellant establishes timeliness and jurisdiction"], refs := [⟨UsLaw.Cfr.T5.«s731.501», "b/1/iii", some 5⟩], quote := "responsible agency bears the burden to" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.501», "c", some 7⟩, rules := [{ kind := .right, who := "appellant", what := "contest unsuitability determination", refs := [⟨UsLaw.Cfr.T5.«s731.202», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s731.101», "a", some 0⟩], quote := "appellant may contest the determination that" },
-        { kind := .right, who := "appellant", what := "challenge failure to provide procedural protections", refs := [⟨UsLaw.Cfr.T5.«s731.501», "c/i", some 8⟩, ⟨UsLaw.Cfr.T5.«s731.501», "c/ii", some 9⟩, ⟨UsLaw.Cfr.T5.«s731.501», "c/iii", some 10⟩, ⟨UsLaw.Cfr.T5.«s731.501», "c/iv", some 11⟩], quote := "may challenge whether the responsible agency" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.501», "c/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.501», "c/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.501», "c/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.501», "c/iv", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.501», "d", some 12⟩, rules := [{ kind := .prohibition, who := "applicant, appointee, or employee", what := "appeal determination not resulting in suitability action", refs := [⟨UsLaw.Cfr.T5.«s731.101», "a", some 0⟩], quote := "may not appeal an unfavorable suitability" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.501», "e", some 13⟩, rules := [{ kind := .procedure, who := "appellant", what := "follow subpart procedures as sole appeal means", quote := "sole means of appealing a suitability" },
-        { kind := .prohibition, who := "party", what := "obtain judicial review of subpart decision", quote := "cannot obtain judicial review of a" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s731_502 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.502»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.502», "a", some 0⟩, rules := [{ kind := .duty, who := "appellant or authorized representative", what := "utilize electronic filing system on OPM website", exc := ["party demonstrates good cause and seeks approval"], quote := "must utilize the electronic filing system" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.502», "b", some 1⟩, rules := [{ kind := .permission, who := "appellant", what := "file appeal within 30 calendar days of action", when := "within 30 calendar days", quote := "may file an appeal within 30" },
-        { kind := .effect, who := "appeal", what := "deemed timely if electronically filed by 11:59 p.m. ET", when := "by 11:59 p.m. Eastern Time", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.502», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "OPM", what := "compute filing days starting day after effective date", quote := "first day counted is the day" },
-        { kind := .procedure, who := "applicant", what := "add 10 calendar days to deadline", cond := ["notice of final action served by mail"], amt := "10 calendar days", quote := "10 calendar days are added to" },
-        { kind := .procedure, who := "appellant", what := "extend filing period to first workday", cond := ["last day is weekend or Federal holiday"], quote := "filing period will include the first" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.502», "b/2", some 3⟩, rules := [{ kind := .duty, who := "OPM", what := "dismiss appeal as untimely", exc := ["individual demonstrates good cause"], quote := "will be dismissed as untimely filed" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.502», "c/1", some 5⟩, rules := [{ kind := .duty, who := "all parties and their representatives", what := "register using unique email address", quote := "must register as instructed by OPM" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.502», "c/2", some 6⟩, rules := [{ kind := .effect, who := "registration as e-filer", what := "constitutes consent to accept electronic service", quote := "constitutes consent to accept electronic service" },
-        { kind := .prohibition, who := "party", what := "file electronically or access appeal", exc := ["registered as e-filer or exempted"], refs := [⟨UsLaw.Cfr.T5.«s731.502», "c/7", some 11⟩], quote := "No party may electronically file any" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.502», "c/3", some 7⟩, rules := [{ kind := .duty, who := "OPM", what := "make documents available for viewing and downloading", quote := "will be made available for viewing" },
-        { kind := .effect, who := "document access", what := "limited to registered e-filer parties and representatives", quote := "Access to documents is limited to" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.502», "c/4", some 8⟩, rules := [{ kind := .duty, who := "all parties and their representatives", what := "follow website instructions for filing documents", quote := "must follow the instructions on OPM's" },
-        { kind := .power, who := "OPM", what := "strike document for failure to follow instructions", cond := ["e-filer repeatedly fails following show cause"], quote := "may strike a document where an" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.502», "c/5", some 9⟩, rules := [{ kind := .duty, who := "each e-filer", what := "promptly update profile and notify of changes", quote := "must promptly update their profile in" },
-        { kind := .duty, who := "e-filers", what := "monitor case activity regularly", quote := "responsible for monitoring case activity regularly" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.502», "c/6", some 10⟩, rules := [{ kind := .permission, who := "party or representative", what := "withdraw registration as e-filer", quote := "may withdraw their registration as an" },
-        { kind := .effect, who := "withdrawal of registration", what := "terminates electronic service and electronic case access", quote := "no longer be served on that" },
-        { kind := .power, who := "OPM", what := "process appeal after party withdraws as e-filer", quote := "may still process an appeal or" },
-        { kind := .effect, who := "withdrawal of registration", what := "not good cause for staying a case", quote := "not be considered good cause for" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.502», "c/7", some 11⟩, rules := [{ kind := .power, who := "OPM", what := "exempt party or representative from registering", cond := ["good cause shown"], quote := "may exempt a party or representative" },
-        { kind := .duty, who := "party or representative", what := "request exemption before appeal or reconsideration deadline", quote := "must promptly contact OPM as instructed" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.502», "c/8", some 12⟩, rules := [{ kind := .effect, who := "document filed", what := "deemed received on date of electronic submission", quote := "deemed received on the date of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s731_503 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.503»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.503», "a", some 0⟩, rules := [{ kind := .duty, who := "appellant", what := "file written appeal stating required details and documentation", quote := "appeal must be in writing and" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.503», "b/1", some 2⟩, rules := [{ kind := .duty, who := "OPM", what := "notify responsible agency of appeal upon receipt", quote := "OPM will notify the agency responsible" },
-        { kind := .duty, who := "responsible agency", what := "file response to appeal within 30 days", exc := ["OPM adjudicator provides otherwise"], when := "within 30 calendar days of notification", quote := "must file its response to an" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.503», "b/2", some 3⟩, rules := [{ kind := .definition, who := "responsible agency", what := "employing agency or responsible OPM office or component", quote := "responsible agency means the employing agency" },
-        { kind := .duty, who := "OPM", what := "separate adjudicative function from participating office or official", cond := ["OPM is the responsible agency"], quote := "adjudicative function must be separated from" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.503», "b/3", some 4⟩, rules := [{ kind := .duty, who := "OPM", what := "notify employing agency of appeal", cond := ["OPM is responsible agency and not employing"], quote := "will also notify the employing agency" },
-        { kind := .duty, who := "employing agency", what := "furnish documents to OPM and participate in response", refs := [⟨UsLaw.Cfr.T5.«s731.503», "b/2", some 3⟩], quote := "must furnish to OPM, within the" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.503», "c", some 5⟩, rules := [{ kind := .duty, who := "responsible agency", what := "file complete, indexed, paginated, certified record with OPM", refs := [⟨UsLaw.Cfr.T5.«s731.503», "c/1", some 6⟩, ⟨UsLaw.Cfr.T5.«s731.503», "c/2", some 7⟩, ⟨UsLaw.Cfr.T5.«s731.503», "c/3", some 8⟩, ⟨UsLaw.Cfr.T5.«s731.503», "c/4", some 9⟩, ⟨UsLaw.Cfr.T5.«s731.503», "c/5", some 10⟩, ⟨UsLaw.Cfr.T5.«s731.503», "c/6", some 11⟩], quote := "must file a complete, indexed, paginated" },
-        { kind := .duty, who := "employing agency", what := "furnish documents within scope of record", cond := ["responsible agency is not employing agency"], quote := "must furnish to the responsible agency" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.503», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.503», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.503», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.503», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.503», "c/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.503», "c/6", some 11⟩, rules := [{ kind := .duty, who := "responsible agency", what := "include completeness certification and serve appellant", quote := "certification that the submitted record is" },
-        { kind := .duty, who := "responsible agency", what := "identify withheld, redacted, or privileged documents in log", exc := ["identifying document is prohibited by law"], quote := "must identify any withheld, redacted, or" },
-        { kind := .power, who := "OPM", what := "require summary, substitute disclosure, or protective procedure", quote := "may require a summary, substitute disclosure" },
-        { kind := .prohibition, who := "OPM", what := "rely on nondisclosed material to affirm suitability action", exc := ["appellant had notice and opportunity, or authorized"], quote := "No nondisclosed material may be relied" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.503», "d", some 12⟩, rules := [{ kind := .permission, who := "appellant", what := "file reply within 15 days of response", exc := ["OPM adjudicator provides otherwise"], when := "within 15 calendar days", quote := "may file a reply to an" },
-        { kind := .prohibition, who := "appellant", what := "raise new allegations of error in reply", exc := ["first disclosed in response or leave granted"], quote := "reply may not raise new allegations" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.503», "e", some 13⟩, rules := [{ kind := .right, who := "parties", what := "inspect OPM appellate record on request", quote := "parties may inspect OPM's appellate record" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.503», "f", some 14⟩, rules := [{ kind := .duty, who := "parties", what := "serve submitted information on other parties with certificate", quote := "parties will serve on each other" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.503», "g", some 15⟩, rules := [{ kind := .power, who := "OPM", what := "accept untimely filings upon showing of good cause", quote := "Untimely filings may be accepted upon" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s731_504 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.504»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.504», "a", some 0⟩, rules := [{ kind := .right, who := "appellant", what := "select representative of choice in writing", quote := "may select a representative of his" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.504», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Federal employee representative", what := "perform representational functions in duty status", refs := [⟨UsLaw.Usc.T5.«s7131», "", none⟩], quote := "may not perform such representational functions" },
-        { kind := .prohibition, who := "Federal employee representative", what := "claim agency reimbursement for expenses incurred", quote := "nor may the representative claim agency" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.504», "c", some 2⟩, rules := [{ kind := .power, who := "OPM or responsible agency", what := "disallow chosen representative causing conflict of interest", cond := ["representative is employee of agency or OPM"], quote := "may, in its sole and exclusive" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s731_505 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.505», "a", some 0⟩, rules := [{ kind := .duty, who := "OPM", what := "assign OPM personnel to adjudicate appeal", cond := ["appellant is of agency other than OPM"], quote := "OPM will assign OPM personnel" },
-        { kind := .duty, who := "OPM", what := "insulate adjudicators from participating officials", quote := "shall be insulated from officials who" },
-        { kind := .prohibition, who := "OPM adjudicators", what := "consider material ex parte communications", quote := "adjudicators shall not consider material ex" },
-        { kind := .duty, who := "OPM", what := "place communication summary in record and allow response", cond := ["ex parte communication occurs"], exc := ["disclosure is prohibited by law"], quote := "will place a summary of the" },
-        { kind := .prohibition, who := "OPM employee", what := "be assigned to adjudicate appeal", cond := ["prior relationship, involvement, or conflict exists"], quote := "no OPM employee may be assigned" },
-        { kind := .power, who := "OPM", what := "assign administrative law judge to adjudicate appeal", cond := ["necessary"], quote := "may assign an administrative law judge" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.505», "b", some 1⟩, rules := [{ kind := .duty, who := "OPM", what := "assign administrative law judge to adjudicate appeal", cond := ["appellant is OPM applicant, appointee, employee"], quote := "will assign an administrative law judge" },
-        { kind := .prohibition, who := "OPM", what := "disturb initial ALJ decision", exc := ["harmful procedural irregularity, clear legal error, factual error"], quote := "will not disturb initial decisions in" },
-        { kind := .definition, who := "harmful procedural irregularity", what := "procedural irregularity likely causing different conclusion", quote := "harmful procedural irregularity means an irregularity" },
-        { kind := .effect, who := "assignment of administrative law judge", what := "does not make 5 U.S.C. 554, 556, 557 applicable", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩, ⟨UsLaw.Usc.T5.«s556», "", none⟩, ⟨UsLaw.Usc.T5.«s557», "", none⟩, ⟨UsLaw.Cfr.T5.«s731.505», "a", some 0⟩], quote := "does not make 5 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.505», "c", some 2⟩, rules := [{ kind := .duty, who := "OPM employees and administrative law judges", what := "complete qualifying suitability adjudicator training", quote := "must have completed training that complies" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.505», "d/1", some 4⟩, rules := [{ kind := .power, who := "OPM", what := "require additional info and investigate underlying facts", cond := ["record insufficient and investigation likely productive"], quote := "may require either party, or the" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.505», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.505», "d/2/i", some 6⟩, rules := [{ kind := .duty, who := "OPM", what := "inform parties of investigation and nature of information", cond := ["OPM conducts investigation under paragraph (d)"], refs := [⟨UsLaw.Cfr.T5.«s731.505», "d/1", some 4⟩], quote := "Inform the appellant, the appellant's representative" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.505», "d/2/ii", some 7⟩, rules := [{ kind := .duty, who := "OPM", what := "provide results of investigation and opportunity to respond", cond := ["OPM conducts investigation under paragraph (d)"], refs := [⟨UsLaw.Cfr.T5.«s731.505», "d/1", some 4⟩], quote := "Provide the appellant, the appellant's representative" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.505», "d/3", some 8⟩, rules := [{ kind := .duty, who := "OPM", what := "base review solely on developed written record", exc := ["written record insufficiently developed to resolve facts"], quote := "review of an unfavorable suitability determination" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.505», "d/4", some 9⟩, rules := [{ kind := .duty, who := "OPM", what := "assign administrative judge to preside over hearing", cond := ["credibility evaluation needed or record insufficient"], quote := "will assign an administrative judge to" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.505», "e", some 10⟩, rules := [{ kind := .power, who := "OPM", what := "impose sanctions for failure to participate", cond := ["party fails to participate"], exc := ["prohibited by law"], refs := [⟨UsLaw.Cfr.T5.«s731.505», "d", some 3⟩, ⟨UsLaw.Cfr.T5.«s731.506», "b/1", some 2⟩, ⟨UsLaw.Cfr.T5.«s731.506», "b/2", some 3⟩, ⟨UsLaw.Cfr.T5.«s731.506», "b/3", some 4⟩], quote := "may, except when prohibited by law" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.505», "f/1", some 12⟩, rules := [{ kind := .power, who := "OPM", what := "issue initial decision affirming, reversing, modifying, remanding", quote := "may issue an initial decision that" },
-        { kind := .duty, who := "OPM", what := "notify parties in writing of initial decision", quote := "will notify the appellant, the responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.505», "f/2", some 13⟩, rules := [{ kind := .duty, who := "OPM", what := "make findings on each material charge, specification, factor", quote := "initial decision must make findings on" },
-        { kind := .power, who := "OPM", what := "determine if sustained grounds support action and decide", cond := ["fewer than all charges sustained"], quote := "will determine whether the sustained grounds" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.505», "g/1", some 15⟩, rules := [{ kind := .duty, who := "OPM", what := "order appropriate legal relief", cond := ["appellant is prevailing party"], quote := "will order appropriate relief authorized by" },
-        { kind := .prohibition, who := "appellant", what := "receive compensatory damages or unauthorized relief", quote := "appellant is not entitled to compensatory" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.505», "g/2", some 16⟩, rules := [{ kind := .duty, who := "responsible agency", what := "continue to provide ordered relief", cond := ["reopening requested or initiated"], exc := ["OPM issues order staying relief"], quote := "must continue to provide ordered relief" },
-        { kind := .prohibition, who := "OPM", what := "order stay depriving individual of pay and benefits", when := "while initial decision is pending reconsideration", quote := "No such stay may be ordered" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 15, some 16] }
-
-noncomputable def c_s731_506 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.506»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.506», "a", some 0⟩, rules := [{ kind := .power, who := "OPM", what := "issue protective order or cease-and-desist directive", refs := [⟨UsLaw.Cfr.T5.«s731.502», "c", some 4⟩], quote := "" },
-        { kind := .procedure, who := "party requesting order", what := "file request using e-filing procedures", refs := [⟨UsLaw.Cfr.T5.«s731.502», "c", some 4⟩], quote := "" },
-        { kind := .duty, who := "party requesting order", what := "include statement of reasons and documentary evidence", quote := "" },
-        { kind := .prohibition, who := "OPM", what := "issue protective order broader than reasonably necessary", quote := "" },
-        { kind := .prohibition, who := "OPM", what := "restrict lawful communications protected by law", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.506», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.506», "b/1", some 2⟩, rules := [{ kind := .power, who := "OPM", what := "draw inferences against noncompliant party", cond := ["party fails to comply with order"], exc := ["prohibited by law"], refs := [⟨UsLaw.Cfr.T5.«s731.506», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.506», "b/2", some 3⟩, rules := [{ kind := .power, who := "OPM", what := "prohibit noncompliant party from introducing evidence or record", cond := ["party fails to comply with order"], exc := ["prohibited by law"], refs := [⟨UsLaw.Cfr.T5.«s731.506», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.506», "b/3", some 4⟩, rules := [{ kind := .power, who := "OPM", what := "eliminate appropriate filings of noncompliant party", cond := ["party fails to comply with order"], exc := ["prohibited by law"], refs := [⟨UsLaw.Cfr.T5.«s731.506», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.506», "c", some 5⟩, rules := [{ kind := .prohibition, who := "OPM", what := "issue sanction disproportionate or broader than necessary", refs := [⟨UsLaw.Cfr.T5.«s731.506», "b", some 1⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s731_507 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.507»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.507», "a", some 0⟩, rules := [{ kind := .power, who := "OPM", what := "reopen and reconsider initial decision", cond := ["request from either party"], quote := "" },
-        { kind := .right, who := "party", what := "request reopening and reconsideration of initial decision", when := "within 30 days from issuance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.507», "b", some 1⟩, rules := [{ kind := .procedure, who := "party", what := "file request using OPM website e-filing system", quote := "" },
-        { kind := .duty, who := "party", what := "explain how ground relied on affected outcome", quote := "" },
-        { kind := .procedure, who := "party", what := "file related documents when request submitted", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.507», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.507», "c/1", some 3⟩, rules := [{ kind := .effect, who := "initial decision", what := "ground for reopening if erroneous material fact finding", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.507», "c/2", some 4⟩, rules := [{ kind := .effect, who := "initial decision", what := "ground for reopening if erroneous legal interpretation or application", quote := "" },
-        { kind := .duty, who := "party", what := "explain how legal error affected outcome", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.507», "c/3", some 5⟩, rules := [{ kind := .effect, who := "initial decision", what := "ground for reopening if new material evidence available", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.507», "c/4", some 6⟩, rules := [{ kind := .effect, who := "initial decision", what := "ground for reopening if OPM finds good cause", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.507», "d", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.507», "d/1", some 8⟩, rules := [{ kind := .power, who := "OPM", what := "issue decision affirming, reversing, modifying, or vacating", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.507», "d/2", some 9⟩, rules := [{ kind := .power, who := "OPM", what := "require parties to submit argument and evidence", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.507», "d/3", some 10⟩, rules := [{ kind := .power, who := "OPM", what := "take any other action necessary for final disposition", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.507», "d/4", some 11⟩, rules := [{ kind := .power, who := "OPM", what := "issue order with date for compliance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.507», "e", some 12⟩, rules := [{ kind := .right, who := "party", what := "no further administrative appeal from R&R decision", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s731_508 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.508»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.508», "", none⟩, rules := [{ kind := .power, who := "Director", what := "reopen and reconsider initial or R&R decision", when := "before decision becomes final under § 731.509", refs := [⟨UsLaw.Cfr.T5.«s731.507», "d", some 7⟩, ⟨UsLaw.Cfr.T5.«s731.509», "", none⟩], quote := "" },
-        { kind := .effect, who := "party", what := "creates no right to request Director review", quote := "" },
-        { kind := .power, who := "Director", what := "take any action described in § 731.507(d)", refs := [⟨UsLaw.Cfr.T5.«s731.507», "d", some 7⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s731_509 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s731.509»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s731.509», "a", some 0⟩, rules := [{ kind := .effect, who := "initial decision", what := "becomes OPM final decision 30 days after issuance", exc := ["timely request under § 731.507 or Director reopens"], refs := [⟨UsLaw.Cfr.T5.«s731.507», "", none⟩, ⟨UsLaw.Cfr.T5.«s731.508», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.509», "b", some 1⟩, rules := [{ kind := .effect, who := "timely request", what := "suspends finality", refs := [⟨UsLaw.Cfr.T5.«s731.507», "", none⟩], quote := "" },
-        { kind := .effect, who := "initial decision", what := "becomes final 30 days after denial or dismissal", cond := ["OPM denies or dismisses request without reopening"], exc := ["Director reopens under § 731.508"], refs := [⟨UsLaw.Cfr.T5.«s731.508», "", none⟩], quote := "" },
-        { kind := .effect, who := "R&R decision", what := "becomes final 30 days after issuance", cond := ["OPM grants request"], exc := ["Director reopens under § 731.508"], refs := [⟨UsLaw.Cfr.T5.«s731.508», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.509», "c", some 2⟩, rules := [{ kind := .effect, who := "untimely request", what := "does not suspend or affect finality", refs := [⟨UsLaw.Cfr.T5.«s731.507», "", none⟩], quote := "" },
-        { kind := .effect, who := "R&R decision", what := "becomes final as provided in paragraph (b)", cond := ["OPM grants untimely request for good cause"], refs := [⟨UsLaw.Cfr.T5.«s731.509», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.509», "d", some 3⟩, rules := [{ kind := .effect, who := "decision by OPM Director", what := "is OPM final decision effective upon issuance", cond := ["decision disposes of appeal"], refs := [⟨UsLaw.Cfr.T5.«s731.508», "", none⟩], quote := "" },
-        { kind := .effect, who := "resulting decision", what := "becomes final under this section", cond := ["Director remands appeal or directs further proceedings"], refs := [⟨UsLaw.Cfr.T5.«s731.509», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.509», "e", some 4⟩, rules := [{ kind := .right, who := "party", what := "no further right of appeal of OPM decision", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s731.509», "f", some 5⟩, rules := [{ kind := .duty, who := "OPM", what := "make publicly available final decisions or summaries", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" },
-        { kind := .duty, who := "OPM", what := "identify posture, factors, disposition, and remedy in summaries", quote := "" },
-        { kind := .duty, who := "OPM", what := "make final decision available to specified requesting parties", refs := [⟨UsLaw.Cfr.T5.«s731.504», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s732_101 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s732.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s732.101», "", none⟩, rules := [{ kind := .purpose, who := "agency", what := "observe requirements for determining national security positions", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s732_102 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s732.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s732.102», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.102», "a/1", some 1⟩, rules := [{ kind := .definition, who := "national security position", what := "positions involving activities protecting nation from aggression/espionage", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.102», "a/2", some 2⟩, rules := [{ kind := .definition, who := "national security position", what := "positions requiring regular use of or access to classifieds", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.102», "b", some 3⟩, rules := [{ kind := .other, who := "requirement of this part", what := "competitive service and career Senior Executive Service positions", scope := "Executive Branch", quote := "" },
-        { kind := .permission, who := "agencies", what := "apply part requirements to excepted service positions", scope := "Executive Branch", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s732_201 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s732.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s732.201», "a", some 0⟩, rules := [{ kind := .duty, who := "head of each agency", what := "designate sensitive positions at one of three levels", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.201», "b", some 1⟩, rules := [{ kind := .effect, who := "investigative requirements", what := "provided in OPM issuances for each sensitivity level", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s732_202 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s732.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s732.202», "a", some 0⟩, rules := [{ kind := .power, who := "head of department or agency", what := "make temporary waiver of preappointment investigation", cond := ["emergency", "necessary in national interest", "in records"], refs := [⟨UsLaw.Cfr.T5.«s732.202», "ii", some 1⟩], quote := "" },
-        { kind := .prohibition, who := "head of department or agency", what := "waive preappointment investigation for Special-Sensitive positions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.202», "ii", some 1⟩, rules := [{ kind := .duty, who := "department or agency", what := "show decision made on prewaiver checks in records", scope := "Critical-Sensitive positions", refs := [⟨UsLaw.Cfr.T5.«s732.202», "a", some 0⟩], quote := "" },
-        { kind := .permission, who := "department or agency", what := "apply waiver restriction optionally for Noncritical-Sensitive positions", scope := "Noncritical-Sensitive positions", quote := "" },
-        { kind := .duty, who := "department or agency", what := "initiate required investigation within 14 days of placement", cond := ["waiver is authorized"], when := "within 14 days of placement", amt := "14 days", quote := "" },
-        { kind := .exemption, who := "position", what := "exempt from E.O. 10450 investigative requirements", cond := ["agency conducts appropriate checks"], refs := [⟨UsLaw.Cfr.T5.«s732.202», "ii/i", some 2⟩, ⟨UsLaw.Cfr.T5.«s732.202», "ii/ii", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.202», "ii/i", some 2⟩, rules := [{ kind := .effect, who := "position", what := "exempt if intermittent, temporary not exceeding 180 days", amt := "180 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.202», "ii/ii", some 3⟩, rules := [{ kind := .effect, who := "position", what := "exempt if filled by aliens employed abroad", quote := "" },
-        { kind := .power, who := "OPM", what := "exempt other positions upon agency head written request", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s732_203 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s732.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s732.203», "", none⟩, rules := [{ kind := .duty, who := "incumbent", what := "submit to periodic reinvestigation every 5 years", when := "5 years after placement; succeeding 5", amt := "5 years", quote := "" },
-        { kind := .duty, who := "employing agency", what := "use periodic reinvestigation results to determine retention consistency", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s732_301 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s732.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s732.301», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.301», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "insure records used are accurate, relevant, timely, complete", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.301», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "comply with all applicable administrative due process requirements", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.301», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.301», "c/1", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "provide individual notice of specific reasons for decision", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.301», "c/2", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "provide individual an opportunity to respond", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.301», "c/3", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "provide individual notice of appeal rights", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.301», "d", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "consider all available information in reaching final decision", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.301», "e", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "keep any record of agency action required", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.106», "", none⟩, rules := [{ kind := .effect, who := "IRS and TIGTA employees", what := "additional rules apply to employees", refs := [⟨UsLaw.Cfr.T5.«s3101.101», "", none⟩, ⟨UsLaw.Cfr.T5.«s3101.102», "", none⟩, ⟨UsLaw.Cfr.T5.«s3101.103», "", none⟩, ⟨UsLaw.Cfr.T5.«s3101.104», "", none⟩], quote := "The following rules apply" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.106», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employees of IRS or TIGTA", what := "not recommend, refer, or suggest attorney, accountant, or firm", quote := "Employees of the IRS or TIGTA" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.106», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.106», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "employee of IRS or TIGTA", what := "not perform legal services involving tax matters", refs := [⟨UsLaw.Cfr.T5.«s2635.802», "", none⟩], quote := "Performance of legal services involving" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.106», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "employee of IRS or TIGTA", what := "not appear on behalf of taxpayer involving tax matter", exc := ["written authorization of Commissioner or TIGTA"], refs := [⟨UsLaw.Cfr.T5.«s2635.802», "", none⟩], quote := "Appearing on behalf of any taxpayer" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.106», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "employee of IRS or TIGTA", what := "not engage in accounting involving tax matters", refs := [⟨UsLaw.Cfr.T5.«s2635.802», "", none⟩], quote := "Engaging in accounting, or the use" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.106», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "employee of IRS or TIGTA", what := "not engage in bookkeeping directly related to tax determination", refs := [⟨UsLaw.Cfr.T5.«s2635.802», "", none⟩], quote := "Engaging in bookkeeping, the recording" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.106», "b/5", some 6⟩, rules := [{ kind := .prohibition, who := "employee of IRS or TIGTA", what := "not prepare tax returns for compensation, gift, or favor", refs := [⟨UsLaw.Cfr.T5.«s2635.802», "", none⟩], quote := "Engaging in the preparation of tax returns" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.106», "c", some 7⟩, rules := [{ kind := .permission, who := "seasonal employees of IRS", what := "engage in non-prohibited outside employment without prior permission", when := "while in non-duty status", refs := [⟨UsLaw.Cfr.T5.«s3101.106», "b", some 1⟩], quote := "Seasonal employees of the IRS" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s732_302 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s732.302»,
+noncomputable def c_s3101_107 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s3101.107»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s732.302», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "notify OPM when investigation is initiated", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.302», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "report action taken on investigated individual to OPM", when := "within 90 days after final report", amt := "90 days", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.107», "", none⟩, rules := [{ kind := .effect, who := "Legal Division employees", what := "additional rules apply to employees", refs := [⟨UsLaw.Cfr.T5.«s3101.101», "", none⟩, ⟨UsLaw.Cfr.T5.«s3101.102», "", none⟩, ⟨UsLaw.Cfr.T5.«s3101.103», "", none⟩, ⟨UsLaw.Cfr.T5.«s3101.104», "", none⟩], quote := "The following rules apply" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.107», "a", some 0⟩, rules := [{ kind := .effect, who := "employees in Legal Division", what := "covered by rules applicable to assigned bureau or office", refs := [⟨UsLaw.Cfr.T5.«s3101.107», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s3101.101», "b", some 1⟩], quote := "employees in the Legal Division shall be covered" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.107», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.107», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "attorney employed in Legal Division", what := "not engage in outside practice conflicting with Treasury interests", refs := [⟨UsLaw.Cfr.T5.«s2635.802», "", none⟩], quote := "Take a position that is" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.107», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "attorney employed in Legal Division", what := "not outside interpret statute, regulation, or rule administered by Department", refs := [⟨UsLaw.Cfr.T5.«s2635.802», "", none⟩], quote := "Interpret any statute, regulation or rule" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3101_108 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s3101.108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "", none⟩, rules := [{ kind := .effect, who := "OCC employees", what := "additional rules apply to OCC employees", refs := [⟨UsLaw.Cfr.T5.«s3101.101», "", none⟩, ⟨UsLaw.Cfr.T5.«s3101.102», "", none⟩, ⟨UsLaw.Cfr.T5.«s3101.103», "", none⟩, ⟨UsLaw.Cfr.T5.«s3101.104», "", none⟩], quote := "The following rules apply" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "OCC employee, spouse, or minor child", what := "not own securities of specified financial institutions", exc := ["as provided in (a)(3) or (g)"], refs := [⟨UsLaw.Cfr.T5.«s3101.108», "a/3", some 3⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "f/2/ii", some 52⟩], quote := "no OCC employee, or spouse" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "a/2", some 2⟩, rules := [{ kind := .definition, who := "securities", what := "all interests in debt or equity instruments", refs := [⟨UsLaw.Cfr.T5.«s3101.108», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "a/3", some 3⟩], quote := "the term “securities” includes all interests" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "a/3/i", some 4⟩, rules := [{ kind := .exemption, who := "OCC employee, spouse, or minor child", what := "may own interest in non-concentrated pooled investment fund", refs := [⟨UsLaw.Cfr.T5.«s3101.108», "a/1", some 1⟩], quote := "Owning an interest in a publicly traded" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "a/3/ii/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "a/3/ii/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "a/3/ii/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "a/3/ii/D", some 9⟩, rules := [{ kind := .exemption, who := "OCC employee, spouse, or minor child", what := "may own securities in qualified public company owning institutions", cond := ["bank ownership does not cause BHC status", "thrift ownership is under 15 percent assets", "company is on OCC list", "employee does not supervise owned institution"], refs := [⟨UsLaw.Cfr.T5.«s3101.108», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "a/3/ii/A", some 6⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "a/3/ii/B", some 7⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "a/3/ii/C", some 8⟩], quote := "Owning securities in a publicly traded" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "a/3/iii", some 10⟩, rules := [{ kind := .exemption, who := "OCC employee, spouse, or minor child", what := "may own securities of foreign bank without US institutions", cond := ["employee does not regulate its Federal branch or agency"], refs := [⟨UsLaw.Cfr.T5.«s3101.108», "a/1", some 1⟩], quote := "Owning the securities of a foreign bank" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "a/3/iv", some 11⟩, rules := [{ kind := .exemption, who := "OCC employee, spouse, or minor child", what := "may use commercial bank or savings association as custodian or trustee", refs := [⟨UsLaw.Cfr.T5.«s3101.108», "a/1", some 1⟩], quote := "Using a commercial bank, a savings association" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "a/3/v", some 12⟩, rules := [{ kind := .exemption, who := "OCC employee, spouse, or minor child", what := "may own security pursuant to waiver", refs := [⟨UsLaw.Cfr.T5.«s3101.108», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "f/2/ii", some 52⟩], quote := "Owning any security pursuant to a waiver" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/1", some 14⟩, rules := [{ kind := .prohibition, who := "covered OCC employee", what := "not seek or obtain credit from national bank or Federal savings association", refs := [⟨UsLaw.Cfr.T5.«s3101.108», "b/4/i/C", some 26⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "b/4/ii/C", some 30⟩], quote := "no covered OCC employee shall seek" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/2/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/2/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/2/iii", some 18⟩, rules := [{ kind := .prohibition, who := "spouse or minor child of covered OCC employee", what := "not seek or obtain credit from covered lenders", exc := ["supported by independent means", "public terms", "employee does not participate"], refs := [⟨UsLaw.Cfr.T5.«s3101.108», "b/1", some 14⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "b/2/i", some 16⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "b/2/ii", some 17⟩], quote := "The prohibition in paragraph (b)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/3/i", some 20⟩, rules := [{ kind := .definition, who := "covered OCC employee", what := "OCC examiner", refs := [⟨UsLaw.Cfr.T5.«s3101.108», "b/1", some 14⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "b/2/iii", some 18⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/3/ii", some 21⟩, rules := [{ kind := .definition, who := "covered OCC employee", what := "OCC employee designated to ensure public confidence in OCC programs", refs := [⟨UsLaw.Cfr.T5.«s3101.108», "b/1", some 14⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "b/2/iii", some 18⟩], quote := "Any other OCC employee specified" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/4", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/4/i/A", some 24⟩, rules := [{ kind := .permission, who := "covered OCC employee, spouse, or minor child", what := "may seek, obtain, or hold credit card from covered lenders", cond := ["applicant satisfies general financial requirements"], refs := [⟨UsLaw.Cfr.T5.«s3101.108», "b/1", some 14⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "b/2/iii", some 18⟩], quote := "may seek, obtain or hold a credit card" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/4/i/B", some 25⟩, rules := [{ kind := .effect, who := "credit card terms and conditions", what := "must be no more favorable generally than offered to other cardholders", refs := [⟨UsLaw.Cfr.T5.«s3101.108», "b/4/i/A", some 24⟩], quote := "The terms and conditions applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/4/i/C", some 26⟩, rules := [{ kind := .duty, who := "employee holding credit card", what := "submit written recusal notice if involved in adversarial dispute", when := "upon involvement in adversarial dispute", refs := [⟨UsLaw.Cfr.T5.«s3101.108», "b/4/i/A", some 24⟩], quote := "must submit a written recusal notice" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/4/ii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/4/ii/A", some 28⟩, rules := [{ kind := .permission, who := "covered OCC employee, spouse, or minor child", what := "may seek and obtain residential real property loan from covered lender", cond := ["loan secured by principal residence"], refs := [⟨UsLaw.Cfr.T5.«s3101.108», "b/1", some 14⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "b/2/iii", some 18⟩], quote := "A covered OCC employee or the spouse" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/4/ii/B", some 29⟩, rules := [{ kind := .effect, who := "residential real property loan borrower", what := "must satisfy general financial requirements set by lender", refs := [⟨UsLaw.Cfr.T5.«s3101.108», "b/4/ii/A", some 28⟩], quote := "The applicant must satisfy all financial requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "b/4/ii/C", some 30⟩, rules := [{ kind := .effect, who := "residential real property loan terms", what := "must be no more favorable than terms offered to comparable borrowers", refs := [⟨UsLaw.Cfr.T5.«s3101.108», "b/4/ii/A", some 28⟩], quote := "The terms and conditions applicable with respect to the residential" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "c/1", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "c/2", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "c/3", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "c/4", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "c/5", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "c/6", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "c/7", some 45⟩, rules := [{ kind := .duty, who := "OCC employee", what := "promptly report covered third-party interests; comply with Chief Counsel actions", refs := [⟨UsLaw.Cfr.T5.«s3101.108», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "b/1", some 14⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "c/1", some 39⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "c/2", some 40⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "c/3", some 41⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "c/4", some 42⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "c/5", some 43⟩, ⟨UsLaw.Cfr.T5.«s3101.108», "c/6", some 44⟩], quote := "the employee shall promptly report" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "f/2/i", some 51⟩, rules := [{ kind := .definition, who := "covered OCC employee", what := "an OCC examiner", scope := "/us/cfr/t5/s3101.108/f/1", refs := [⟨UsLaw.Cfr.T5.«s3101.108», "f/1", some 49⟩], quote := "An OCC examiner" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s3101.108», "f/2/ii", some 52⟩, rules := [{ kind := .power, who := "agency designee", what := "grant written waiver from any provision of section", quote := "An agency designee may grant a written waiver" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 51, some 52] }
+
+noncomputable def c_s315_201 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "a", some 0⟩, rules := [{ kind := .effect, who := "person", what := "appointed as career or career-conditional employee", scope := "competitive service", refs := [⟨UsLaw.Cfr.T5.«s315.201», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "A person employed in the competitive service" },
+        { kind := .duty, who := "employee", what := "serve at least 3 years creditable service", exc := ["excepted under paragraph (c)"], amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.201», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "an employee must serve at least 3 years" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b", some 1⟩, rules := [{ kind := .duty, who := "employee", what := "include specified service totaling at least 3 years", exc := ["otherwise approved by OPM"], amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.201», "b/1", some 2⟩], quote := "service required for career tenure must include" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/i", some 3⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with nontemporary appointment", quote := "3 years of service must begin" },
+        { kind := .power, who := "OPM", what := "determine whether obsolete authority provides creditable service basis", quote := "Determinations of whether an obsolete authority provides" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/ii", some 4⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with nontemporary excepted appointment", cond := ["position brought into competitive service", "acquired competitive status or converted"], quote := "Nontemporary appointment to an excepted position" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/iii", some 5⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with NAF appointment", cond := ["position brought into competitive service", "acquired competitive status or converted"], quote := "Nontemporary appointment to a nonappropriated fund" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/iv", some 6⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with excepted or NAF appointment", cond := ["appointed to competitive service under interchange agreement or EO"], refs := [⟨UsLaw.Cfr.T5.«s6.7», "", none⟩], quote := "Nontemporary excepted or nonappropriated fund appointment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/v", some 7⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with White House appointment", cond := ["service continuous", "appointed to competitive service under § 315.602"], refs := [⟨UsLaw.Cfr.T5.«s315.602», "", none⟩], quote := "date of appointment to a position on" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/vi", some 8⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with SCEP appointment", cond := ["converted under EO 12015 or 13562", "without break in service of one day"], refs := [⟨UsLaw.Cfr.T5.«s213.3202», "b", some 1⟩], quote := "date of nontemporary excepted appointment under" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/vii", some 9⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with VRA appointment date", cond := ["converted under § 315.705 or appointed without break"], refs := [⟨UsLaw.Cfr.T5.«s315.705», "", none⟩], quote := "date of veterans recruitment appointment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/viii", some 10⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with postal appointment date", cond := ["appointed under 39 U.S.C. 1006"], when := "after July 1, 1971", refs := [⟨UsLaw.Usc.T39.«s1006», "", none⟩], quote := "date of nontemporary appointment to the Postal" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/ix", some 11⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with Schedule A appointment", cond := ["converted to career or career-conditional under § 315.709"], refs := [⟨UsLaw.Cfr.T5.«s213.3102», "u", some 32⟩, ⟨UsLaw.Cfr.T5.«s315.709», "", none⟩], quote := "date of nontemporary appointment under Schedule A" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/x", some 12⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with PMF appointment date", cond := ["converted without break under § 315.708 or EO 13562"], refs := [⟨UsLaw.Cfr.T5.«s315.708», "", none⟩], quote := "date of appointment in the Presidential Management" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/xi", some 13⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with active Merchant Marine service", quote := "starting date of active service as an" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/xii", some 14⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with career intern appointment", cond := ["converted under § 315.712"], refs := [⟨UsLaw.Cfr.T5.«s213.3202», "o", some 20⟩, ⟨UsLaw.Cfr.T5.«s315.712», "", none⟩], quote := "Appointment as a career intern under Schedule" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/xiii", some 15⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with Internship Program appointment", cond := ["converted under § 315.713(a)", "without break in service of one day"], refs := [⟨UsLaw.Cfr.T5.«s213.3402», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.713», "a", some 0⟩], quote := "date of appointment as a Pathways Participant" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/xiv", some 16⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with Recent Graduates appointment", cond := ["converted under § 315.713(b)", "without break in service of one day"], refs := [⟨UsLaw.Cfr.T5.«s213.3402», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s315.713», "b", some 3⟩], quote := "date of appointment as a Pathways Participant" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/xv", some 17⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with PMF Pathways appointment", cond := ["converted under § 315.713(a)(3)", "without break in service of one day"], quote := "date of appointment as a Pathways Participant" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/xvi", some 18⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with DC Government employment", cond := ["on rolls Dec 31, 1979", "converted Jan 1, 1980", "nontemporary competitive appointment"], when := "after January 1, 1980", quote := "Employment with the District of Columbia Government" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/xvii", some 19⟩, rules := [{ kind := .permission, who := "employee", what := "begin 3 years creditable service with post-secondary student appointment", cond := ["converted under part 316, subpart I"], quote := "date of a time-limited post-secondary student" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/2", some 20⟩, rules := [{ kind := .effect, who := "individual", what := "attain career tenure only in permanent competitive service appointment", quote := "individual may attain career tenure only when" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/i/A", some 23⟩, rules := [{ kind := .effect, who := "service", what := "counted as calendar time from appointment to separation", when := "full-time, or part-time on or after 1962-07-01", quote := "counted as calendar time from the date" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/i/B", some 24⟩, rules := [{ kind := .effect, who := "intermittent service", what := "counted as 1 day per day in pay status", when := "on or after July 1, 1962", quote := "counted as 1 day for each day" },
+        { kind := .prohibition, who := "agency", what := "satisfy service requirement in less than 3 calendar years", amt := "3 years", quote := "service requirement may not be satisfied in" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/ii/A", some 26⟩, rules := [{ kind := .duty, who := "agency", what := "credit first 30 days of each nonpay period", amt := "30 days", quote := "Credit the first 30 calendar days" },
+        { kind := .prohibition, who := "agency", what := "credit nonpay status in excess of 30 days", amt := "30 days", quote := "Nonpay status in excess of 30 days" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/ii/B", some 27⟩, rules := [{ kind := .duty, who := "agency", what := "credit nonpay status and time off rolls for military", cond := ["reemployed during restoration or reemployment rights period"], quote := "Credit periods of nonpay status and time" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/ii/C", some 28⟩, rules := [{ kind := .duty, who := "agency", what := "credit nonpay status and time off for international transfer", cond := ["reemployed under subpart C of part 352"], quote := "Credit periods of nonpay status and time" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/ii/D", some 29⟩, rules := [{ kind := .duty, who := "agency", what := "credit nonpay status and time off rolls during compensation", cond := ["reemployed under part 353 for time off"], quote := "Credit periods of nonpay status during which" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/ii/E", some 30⟩, rules := [{ kind := .duty, who := "agency", what := "credit up to 30 days off rolls following RIF", cond := ["reemployed during reemployment priority period"], amt := "30 days", quote := "Credit up to 30 calendar days for" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/ii/F", some 31⟩, rules := [{ kind := .duty, who := "agency", what := "credit up to 30 days off rolls following separation", cond := ["employed under interchange agreement during eligibility"], amt := "30 days", refs := [⟨UsLaw.Cfr.T5.«s6.7», "", none⟩], quote := "Credit up to 30 calendar days for" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/ii/G", some 32⟩, rules := [{ kind := .duty, who := "agency", what := "credit nonpay status incident to intergovernmental assignment", cond := ["employee returns under 5 U.S.C. ch. 33, subch. VI"], quote := "Credit periods of nonpay status incident to" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/iii", some 33⟩, rules := [{ kind := .effect, who := "employee", what := "receives full calendar time credit on improper action finding", cond := ["eligible to receive back pay"], when := "finding on or after March 30, 1966", quote := "receives full calendar time credit for the" },
+        { kind := .effect, who := "intervening periods of nonpay status", what := "credited in accordance with other provisions", when := "restored later than original adverse action", quote := "credit for intervening periods of nonpay status" },
+        { kind := .prohibition, who := "agency", what := "extend correction and service credit beyond proper separation date", cond := ["properly separated before finding"], quote := "correction and additional service credit given the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/iv", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/iv/A", some 35⟩, rules := [{ kind := .duty, who := "agency", what := "credit intervening service in executive excepted service", quote := "in nonappropriated fund positions in or under" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/iv/B", some 36⟩, rules := [{ kind := .duty, who := "agency", what := "credit intervening service under nonpermanent competitive service employment", quote := "Under temporary, term, or other nonpermanent" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/iv/C", some 37⟩, rules := [{ kind := .duty, who := "agency", what := "credit intervening service in Senior Executive Service", quote := "In the Senior Executive Service" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/iv/D", some 38⟩, rules := [{ kind := .duty, who := "agency", what := "credit intervening service in Federal legislative branch", quote := "In the Federal legislative branch" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/iv/E", some 39⟩, rules := [{ kind := .duty, who := "agency", what := "credit intervening service in Federal judicial branch", quote := "In the Federal judicial branch" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/iv/F", some 40⟩, rules := [{ kind := .duty, who := "agency", what := "credit intervening service in armed forces", quote := "In the armed forces" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/iv/G", some 41⟩, rules := [{ kind := .duty, who := "agency", what := "credit intervening service in DC Government through December 31, 1979", when := "through December 31, 1979", quote := "In the District of Columbia Government through" },
+        { kind := .duty, who := "agency", what := "credit intervening DC Government service through September 25, 1980", cond := ["on DC rolls December 31, 1979", "converted January 1, 1980"], when := "between January 1, 1980, and September 25, 1980", quote := "credit is also given for service between" },
+        { kind := .prohibition, who := "agency", what := "credit intervening DC Government service on or after January 1, 1980", exc := ["converted employee serving through September 25, 1980"], when := "on or after January 1, 1980", quote := "service in the District of Columbia Government" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "b/3/iv/H", some 42⟩, rules := [{ kind := .duty, who := "agency", what := "credit intervening service performed overseas by family members", refs := [⟨UsLaw.Cfr.T5.«s315.608», "", none⟩], quote := "Performed overseas by family members, as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "c/1", some 44⟩, rules := [{ kind := .exemption, who := "career tenure service requirement", what := "does not apply to appointment to permanent position", refs := [⟨UsLaw.Cfr.T5.«s315.201», "a", some 0⟩], quote := "An appointment to a position required by" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "c/2", some 45⟩, rules := [{ kind := .exemption, who := "career tenure service requirement", what := "does not apply to appointment of person previously completing requirement", refs := [⟨UsLaw.Cfr.T5.«s315.201», "a", some 0⟩], quote := "An appointment from a register of a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "c/3", some 46⟩, rules := [{ kind := .exemption, who := "career tenure service requirement", what := "does not apply to appointment of qualifying Canal Zone employee", refs := [⟨UsLaw.Cfr.T5.«s315.601», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.201», "a", some 0⟩], quote := "An appointment under § 315.601 of" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.201», "c/4", some 47⟩, rules := [{ kind := .exemption, who := "career tenure service requirement", what := "does not apply to reinstatement of person previously completing requirement", refs := [⟨UsLaw.Cfr.T5.«s315.201», "a", some 0⟩], quote := "reinstatement of a person who once completed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47] }
+
+noncomputable def c_s315_202 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.202», "", none⟩, rules := [{ kind := .effect, who := "career-conditional employee", what := "becomes career employee automatically on completing service requirement", refs := [⟨UsLaw.Cfr.T5.«s315.201», "", none⟩], quote := "becomes a career employee automatically on completion" }] }],
+    worded := [none] }
+
+noncomputable def c_s315_301 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.301», "a", some 0⟩, rules := [{ kind := .effect, who := "eligible", what := "becomes career-conditional employee on appointment from register", exc := ["excepted under paragraph (b)"], refs := [⟨UsLaw.Cfr.T5.«s315.301», "b", some 1⟩], quote := "eligible appointed from a register for other" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.301», "b", some 1⟩, rules := [{ kind := .effect, who := "eligible", what := "becomes career employee on appointment from register", when := "excepted under § 315.201(c)", refs := [⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "becomes a career employee when he is" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s732_401 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s732.401»,
+noncomputable def c_s315_302 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.302»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s732.401», "a", some 0⟩, rules := [{ kind := .right, who := "former employee", what := "request OPM determine eligibility for employment in Government", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.401», "b/1", some 2⟩, rules := [{ kind := .duty, who := "OPM", what := "determine and notify former employee of employment eligibility", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s732.401», "b/2", some 3⟩, rules := [{ kind := .power, who := "OPM", what := "cancel reinstatement eligibility and debar up to 3 years", cond := ["eligibility resulted from last employment via fraud"], amt := "3 years", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s315.302», "", none⟩, rules := [{ kind := .effect, who := "employee", what := "acquires competitive status automatically on completion of probation", refs := [⟨UsLaw.Cfr.T5.«s315.301», "", none⟩], quote := "acquires a competitive status automatically on completion" }] }],
+    worded := [none] }
+
+noncomputable def c_s315_401 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "a", some 0⟩, rules := [{ kind := .power, who := "agency", what := "reinstate person previously employed under career or career-conditional appointment", refs := [⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩], quote := "agency may appoint by reinstatement to a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩, rules := [{ kind := .exemption, who := "preference eligible or career-tenure person", what := "has no time limit on reinstatement eligibility", quote := "no time limit on the reinstatement eligibility" },
+        { kind := .power, who := "agency", what := "reinstate nonpreference eligible only within 3 years of separation", exc := ["extended under paragraph (c)"], amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.401», "c", some 2⟩], quote := "reinstate a nonpreference eligible who has not" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "c/1", some 3⟩, rules := [{ kind := .effect, who := "3-year reinstatement limit", what := "extended by nonpermanent Federal competitive service employment", amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩], quote := "Employment in Federal competitive service positions under" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "c/2", some 4⟩, rules := [{ kind := .effect, who := "3-year reinstatement limit", what := "extended by executive branch excepted, NAF, or SES employment", amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩], quote := "Employment in Federal excepted, nonappropriated fund" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "c/3", some 5⟩, rules := [{ kind := .effect, who := "3-year reinstatement limit", what := "extended by Federal judicial branch or insular possession employment", amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩], quote := "Employment in the Federal judicial branch or" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "c/4", some 6⟩, rules := [{ kind := .effect, who := "3-year reinstatement limit", what := "extended by Federal legislative branch employment", amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩], quote := "Employment in Federal legislative branch" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "c/5", some 7⟩, rules := [{ kind := .effect, who := "3-year reinstatement limit", what := "extended by intergovernmental or foreign government service with training", amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩], quote := "Employment in an international governmental organization or" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "c/6", some 8⟩, rules := [{ kind := .effect, who := "3-year reinstatement limit", what := "extended by substantially full-time training course acquiring valuable experience", amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩], quote := "substantially full-time training course in any" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "c/7", some 9⟩, rules := [{ kind := .effect, who := "3-year reinstatement limit", what := "extended by compulsory work of national importance under MSSA", amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩], quote := "Compulsory service on work of national importance" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "c/8", some 10⟩, rules := [{ kind := .effect, who := "3-year reinstatement limit", what := "extended by active military duty terminated honorably", amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩], quote := "Active military duty terminated under honorable conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "c/9", some 11⟩, rules := [{ kind := .effect, who := "3-year reinstatement limit", what := "extended by DC Government service prior to 1980 or continuous", amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩], quote := "Service with the District of Columbia Government" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "c/10", some 12⟩, rules := [{ kind := .effect, who := "3-year reinstatement limit", what := "extended by periods of nonemployment eligible for OWCP compensation", amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩], quote := "Periods of nonemployment during which a person" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "c/11", some 13⟩, rules := [{ kind := .effect, who := "3-year reinstatement limit", what := "extended by periods of nonemployment receiving disability retirement", amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩], quote := "Periods of nonemployment during which a person" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "c/12", some 14⟩, rules := [{ kind := .effect, who := "3-year reinstatement limit", what := "extended by nonfederal employment following transferred function", amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩], quote := "Employment by a nonfederal organization when the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "c/13", some 15⟩, rules := [{ kind := .effect, who := "3-year reinstatement limit", what := "extended by volunteer service and training with Peace Corps, VISTA", cond := ["begins within period eligible for reinstatement"], amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩], quote := "Volunteer service and training required prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.401», "c/14", some 16⟩, rules := [{ kind := .effect, who := "3-year reinstatement limit", what := "extended by overseas residence accompanying military member or civilian employee", amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.401», "b", some 1⟩], quote := "Periods of overseas residence during which a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s315_402 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.402»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.402», "a", some 0⟩, rules := [{ kind := .effect, who := "person", what := "becomes career-conditional employee upon reinstatement", exc := ["completed service requirement or excepted under paragraph (b)"], refs := [⟨UsLaw.Cfr.T5.«s315.402», "b", some 1⟩], quote := "person who is reinstated becomes a career-conditional" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.402», "b", some 1⟩, rules := [{ kind := .effect, who := "person", what := "becomes career employee upon reinstatement", cond := ["completed service requirement or excepted by § 315.201(c)"], refs := [⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "becomes a career employee when he has" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s315_403 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.403», "", none⟩, rules := [{ kind := .effect, who := "reinstated person", what := "acquires competitive status automatically on completion of probation", refs := [⟨UsLaw.Cfr.T5.«s315.401», "", none⟩], quote := "acquires a competitive status automatically on completion" }] }],
+    worded := [none] }
+
+noncomputable def c_s315_501 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.501», "", none⟩, rules := [{ kind := .power, who := "agency", what := "appoint by transfer current career or career-conditional employee | without: break in service of single workday", quote := "agency may appoint by transfer to a" }] }],
+    worded := [none] }
+
+noncomputable def c_s315_502 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.502»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.502», "a", some 0⟩, rules := [{ kind := .effect, who := "transferring employee", what := "remains career employee or career-conditional employee", exc := ["excepted under paragraph (b)"], refs := [⟨UsLaw.Cfr.T5.«s315.502», "b/1", some 2⟩, ⟨UsLaw.Cfr.T5.«s315.502», "b/2", some 3⟩], quote := "career employee who transfers remains a career" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.502», "b/1", some 2⟩, rules := [{ kind := .effect, who := "career-conditional employee", what := "becomes career employee upon transfer to permanent position", quote := "transfers to a position required by law" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.502», "b/2", some 3⟩, rules := [{ kind := .effect, who := "career employee", what := "becomes career-conditional employee upon transfer from permanent position", exc := ["completed service requirement for career tenure"], refs := [⟨UsLaw.Cfr.T5.«s315.201», "", none⟩], quote := "transfers from a position required by law" }] }],
     worded := [some 0, some 2, some 3] }
 
-noncomputable def c_s733_101 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s733.101»,
+noncomputable def c_s315_503 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.503»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s733.101», "", none⟩, rules := [{ kind := .definition, who := "Accept", what := "come into possession officially for candidate, party, or group", quote := "" },
-        { kind := .definition, who := "Candidate", what := "individual who seeks nomination or election to elective office", quote := "" },
-        { kind := .definition, who := "Campaign", what := "acts done by candidate and adherents to obtain votes", quote := "" },
-        { kind := .definition, who := "Election", what := "primary, special, runoff, or general election", quote := "" },
-        { kind := .definition, who := "Employee", what := "individual employed or holding office in specified agencies/positions", refs := [⟨UsLaw.Cfr.T5.«s733.101», "1", some 0⟩, ⟨UsLaw.Cfr.T5.«s733.101», "2", some 1⟩, ⟨UsLaw.Cfr.T5.«s733.101», "3", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.101», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.101», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.101», "3", some 2⟩, rules := [{ kind := .definition, who := "On Duty", what := "period when employee in pay status or representing agency", quote := "" },
-        { kind := .definition, who := "Partisan", what := "related to a political party", quote := "" },
-        { kind := .definition, who := "Partisan political group", what := "committee, club, or organization affiliated with party or candidate", quote := "" },
-        { kind := .definition, who := "Partisan political office", what := "office for which candidate represents presidential elector party", quote := "" },
-        { kind := .definition, who := "Person", what := "individual, government, corporation, or any organization or institution", quote := "" },
-        { kind := .definition, who := "Political activity", what := "activity directed toward success/failure of party, candidate, group", quote := "" },
-        { kind := .definition, who := "Political contribution", what := "gift, loan, or deposit for political purpose, including services", refs := [⟨UsLaw.Cfr.T5.«s733.101», "3/i", some 3⟩, ⟨UsLaw.Cfr.T5.«s733.101», "3/ii", some 4⟩, ⟨UsLaw.Cfr.T5.«s733.101», "3/iii", some 5⟩], quote := "" },
-        { kind := .definition, who := "Political management", what := "direction or supervision of partisan political group or campaign", quote := "" },
-        { kind := .definition, who := "Political party", what := "national political party, State political party, or affiliated organization", quote := "" },
-        { kind := .definition, who := "Political purpose", what := "objective of promoting or opposing party, candidate, or group", quote := "" },
-        { kind := .definition, who := "Receive", what := "come into possession officially for candidate, party, or group", quote := "" },
-        { kind := .definition, who := "Room or building occupied in the discharge of official duties", what := "federally owned or leased space where employees perform duties", quote := "" },
-        { kind := .definition, who := "Solicit", what := "request expressly of another to contribute to candidate/party/group", quote := "" },
-        { kind := .definition, who := "Subordinate", what := "employee under supervisory authority, control or direction of other", quote := "" },
-        { kind := .definition, who := "Uniformed services", what := "uniformed services as defined in 5 U.S.C. 2101(3)", refs := [⟨UsLaw.Usc.T5.«s2101», "3", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.101», "3/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.101», "3/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.101», "3/iii", some 5⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s733_102 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s733.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s733.102», "", none⟩, rules := [{ kind := .exemption, who := "employee", what := "excluded from coverage of this part", exc := ["appointed by President with Senate advice"], scope := "Criminal Division and National Security Division", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s315.503», "", none⟩, rules := [{ kind := .effect, who := "employee", what := "acquires competitive status automatically on completion of probation", refs := [⟨UsLaw.Cfr.T5.«s315.501», "", none⟩], quote := "acquires a competitive status automatically on completion" }] }],
     worded := [none] }
 
-noncomputable def c_s733_103 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s733.103»,
+noncomputable def c_s315_601 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.601»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s733.103», "a", some 0⟩, rules := [{ kind := .exemption, who := "individual", what := "exempt from section", exc := ["appointed by President with Senate advice"], scope := "agency or position in § 733.105(a)", refs := [⟨UsLaw.Cfr.T5.«s733.105», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.103», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.103», "b/1", some 2⟩, rules := [{ kind := .permission, who := "employees", what := "run as independent candidates for local partisan political office", scope := "designated municipality or political subdivision", refs := [⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.103», "b/2", some 3⟩, rules := [{ kind := .permission, who := "employees", what := "solicit, accept, or receive contribution for independent candidate", scope := "designated municipality or political subdivision", refs := [⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.103», "b/3", some 4⟩, rules := [{ kind := .permission, who := "employees", what := "accept or receive contribution for party local candidate", refs := [⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.103», "b/4", some 5⟩, rules := [{ kind := .permission, who := "employees", what := "solicit, accept, receive uncompensated services for independent candidate", refs := [⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.103», "b/5", some 6⟩, rules := [{ kind := .permission, who := "employees", what := "solicit, accept, receive uncompensated services for party local candidate", refs := [⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s315.601», "a", some 0⟩, rules := [{ kind := .power, who := "agency", what := "appoint noncompetitively separated qualifying Canal Zone or Panama employee", scope := "competitive service", quote := "agency to appoint noncompetitively, for other" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.601», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "appoint former employee only after one year qualifying continuous service", amt := "1 year", quote := "only when, immediately prior to separation from" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.601», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.601», "c/1/i", some 4⟩, rules := [{ kind := .exemption, who := "employee", what := "has no time limit on noncompetitive appointment", cond := ["preference eligible"], quote := "is a preference eligible; or" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.601», "c/1/ii", some 5⟩, rules := [{ kind := .exemption, who := "employee", what := "has no time limit on noncompetitive appointment", cond := ["completed at least 3 years service without break over 30 days"], amt := "3 years", quote := "completed at least 3 years of service" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.601», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.601», "c/2/i", some 7⟩, rules := [{ kind := .power, who := "agency", what := "appoint employee within 3 years after qualifying system separation", amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.601», "c/1", some 3⟩], quote := "no more than 3 years have elapsed" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.601», "c/2/ii", some 8⟩, rules := [{ kind := .power, who := "agency", what := "appoint employee within 3 years after excluded Panama service separation", amt := "3 years", refs := [⟨UsLaw.Cfr.T5.«s315.601», "c/1", some 3⟩], quote := "separation from service in Panama in a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.601», "d", some 9⟩, rules := [{ kind := .effect, who := "former Canal Zone or Panama employee", what := "becomes career or career-conditional employee based on past service", refs := [⟨UsLaw.Cfr.T5.«s315.601», "a", some 0⟩], quote := "On appointment under paragraph (a) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.601», "e", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.601», "e/1", some 11⟩, rules := [{ kind := .effect, who := "appointee", what := "acquires competitive status on appointment", cond := ["completed 1-year probation under Canal Zone/Panama system"], amt := "1 year", refs := [⟨UsLaw.Cfr.T5.«s315.601», "a", some 0⟩], quote := "On appointment, if he or she has" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.601», "e/2", some 12⟩, rules := [{ kind := .effect, who := "appointee", what := "acquires competitive status on probation completion under § 315.801(a)(3)", cond := ["had not completed 1-year probation"], refs := [⟨UsLaw.Cfr.T5.«s315.601», "a", some 0⟩], quote := "On satisfactory completion of probation in accordance" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s315_602 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.602»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.602», "a", some 0⟩, rules := [{ kind := .power, who := "agency", what := "appoint noncompetitively person serving 2 years in Presidential Office | without: break in service of 1 full workday", amt := "2 years", quote := "agency may appoint noncompetitively a person" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.602», "b/1", some 2⟩, rules := [{ kind := .effect, who := "person", what := "becomes career-conditional employee on appointment", exc := ["excepted under paragraph (b)(2)"], refs := [⟨UsLaw.Cfr.T5.«s315.602», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.602», "b/2", some 3⟩], quote := "person appointed under paragraph (a) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.602», "b/2", some 3⟩, rules := [{ kind := .effect, who := "person", what := "becomes career employee on appointment", cond := ["completed service requirement or excepted under § 315.201(c)"], refs := [⟨UsLaw.Cfr.T5.«s315.602», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "becomes a career employee when he or" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.602», "c", some 4⟩, rules := [{ kind := .effect, who := "person", what := "acquires competitive status automatically on appointment", refs := [⟨UsLaw.Cfr.T5.«s315.602», "a", some 0⟩], quote := "acquires a competitive status automatically on appointment" }] }],
+    worded := [some 0, some 2, some 3, some 4] }
+
+noncomputable def c_s315_603 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.603»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.603», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "appoint former incumbent of permanent excepted position", cond := ["position brought into competitive service", "left after June 30 1950 for military"], refs := [⟨UsLaw.Cfr.T5.«s315.603», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T5.«s315.603», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T5.«s315.603», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T5.«s315.603», "a/1/iv", some 5⟩], quote := "An agency may appoint a former incumbent" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.603», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.603», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.603», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.603», "a/1/iv", some 5⟩, rules := [{ kind := .permission, who := "agency", what := "appoint former incumbent separated thereafter", cond := ["recommended within 315.701(c) limits", "performed 6 months satisfactory service"], exc := ["OPM excepted particular case"], refs := [⟨UsLaw.Cfr.T5.«s315.603», "a/2/i", some 7⟩, ⟨UsLaw.Cfr.T5.«s315.603», "a/2/ii", some 8⟩, ⟨UsLaw.Cfr.T5.«s315.701», "c", some 4⟩], quote := "An agency may appoint a former incumbent" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.603», "a/2/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.603», "a/2/ii", some 8⟩, rules := [{ kind := .permission, who := "agency", what := "appoint former incumbent recovered from compensable injury", cond := ["entitled to 5 USC 8151 restoration", "criteria met"], refs := [⟨UsLaw.Cfr.T5.«s315.603», "a/3/i", some 10⟩, ⟨UsLaw.Cfr.T5.«s315.603», "a/3/ii", some 11⟩, ⟨UsLaw.Cfr.T5.«s315.603», "a/3/iii", some 12⟩, ⟨UsLaw.Cfr.T5.«s315.603», "a/3/iv", some 13⟩, ⟨UsLaw.Usc.T5.«s8151», "", none⟩], quote := "An agency may appoint a former incumbent" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.603», "a/3/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.603», "a/3/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.603», "a/3/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.603», "a/3/iv", some 13⟩, rules := [{ kind := .duty, who := "agencies", what := "establish procedures for reviewing disapproved appointment recommendations", cond := ["review requested within 6 months of disapproval"], when := "requested within 6 months", quote := "Agencies shall establish procedures for reviewing" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.603», "c/1", some 16⟩, rules := [{ kind := .effect, who := "appointed person", what := "becomes career-conditional employee", exc := ["provided in paragraph (c)(2)"], refs := [⟨UsLaw.Cfr.T5.«s315.603», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.603», "c/2", some 17⟩], quote := "becomes a career-conditional employee" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.603», "c/2", some 17⟩, rules := [{ kind := .effect, who := "appointed person", what := "becomes career employee", cond := ["completed service requirement or excepted by 315.201(c)"], refs := [⟨UsLaw.Cfr.T5.«s315.603», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "becomes a career employee when he has" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.603», "d/1", some 19⟩, rules := [{ kind := .effect, who := "person appointed under (a)(1)", what := "acquires competitive status automatically on appointment", refs := [⟨UsLaw.Cfr.T5.«s315.603», "a", some 0⟩], quote := "acquires a competitive status automatically on appointment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.603», "d/2", some 20⟩, rules := [{ kind := .effect, who := "person appointed under (a)(2) or (a)(3)", what := "acquires competitive status automatically on completion of probation", refs := [⟨UsLaw.Cfr.T5.«s315.603», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T5.«s315.603», "a/2/ii", some 8⟩], quote := "acquires a competitive status automatically on completion" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8, some 10, some 11, some 12, some 13, some 16, some 17, some 19, some 20] }
+
+noncomputable def c_s315_604 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.604»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.604», "a", some 0⟩, rules := [{ kind := .permission, who := "any agency", what := "appoint disabled veteran noncompetitively", cond := ["satisfactorily completed approved training course"], quote := "any agency may appoint the veteran noncompetitively" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.604», "b", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "convert person appointed under (a) to career-conditional", refs := [⟨UsLaw.Cfr.T5.«s315.604», "a", some 0⟩], quote := "An agency may convert to career" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.604», "c", some 2⟩, rules := [{ kind := .effect, who := "disqualifying law rule or regulation", what := "disqualifies applicant for conversion under section", refs := [⟨UsLaw.Cfr.T5.«s315.604», "b", some 1⟩], quote := "also disqualifies him or her for conversion" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.604», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.604», "d/1", some 4⟩, rules := [{ kind := .effect, who := "converted employee", what := "becomes career-conditional employee", exc := ["provided in paragraph (d)(2)"], refs := [⟨UsLaw.Cfr.T5.«s315.604», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s315.604», "d/2", some 5⟩], quote := "A career-conditional employee, except as provided" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.604», "d/2", some 5⟩, rules := [{ kind := .effect, who := "converted employee", what := "becomes career employee", cond := ["completed service requirement or excepted under 315.201(c)"], refs := [⟨UsLaw.Cfr.T5.«s315.604», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.604», "e", some 6⟩, rules := [{ kind := .effect, who := "converted person", what := "acquires competitive status automatically on conversion", refs := [⟨UsLaw.Cfr.T5.«s315.604», "b", some 1⟩], quote := "acquires a competitive status automatically on conversion" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s733_104 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s733.104»,
+noncomputable def c_s315_605 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.605»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s733.104», "a", some 0⟩, rules := [{ kind := .exemption, who := "individual", what := "exempt from section", exc := ["appointed by President with Senate advice"], scope := "agency or position in § 733.105(a)", refs := [⟨UsLaw.Cfr.T5.«s733.105», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.104», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.104», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "employees", what := "run as representative of political party for local office", scope := "designated municipality or political subdivision", refs := [⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.104», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "employees", what := "solicit political contribution on behalf of party local candidate", scope := "designated municipality or political subdivision", refs := [⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.104», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "employees", what := "knowingly solicit political contribution from any Federal employee", exc := ["permitted under 5 U.S.C. 7323(a)(2)(A)-(C)"], refs := [⟨UsLaw.Usc.T5.«s7323», "a/2/A", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.104», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "employees", what := "accept or receive political contribution from subordinate", scope := "designated municipality or political subdivision", refs := [⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.104», "b/5", some 6⟩, rules := [{ kind := .prohibition, who := "employees", what := "solicit, accept, receive uncompensated services from subordinate", scope := "designated municipality or political subdivision", refs := [⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.104», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.104», "c/1", some 8⟩, rules := [{ kind := .prohibition, who := "employee", what := "participate in political activities while on duty", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.104», "c/2", some 9⟩, rules := [{ kind := .prohibition, who := "employee", what := "participate in political activities while wearing official uniform/badge", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.104», "c/3", some 10⟩, rules := [{ kind := .prohibition, who := "employee", what := "participate in political activities in official room or building", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.104», "c/4", some 11⟩, rules := [{ kind := .prohibition, who := "employee", what := "participate in political activities while using official vehicle", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.104», "d", some 12⟩, rules := [{ kind := .permission, who := "employee described in 5 U.S.C. 7324(b)(2)", what := "participate in political activity otherwise prohibited by § 733.104(c)", cond := ["costs not paid by U.S. Treasury"], refs := [⟨UsLaw.Cfr.T5.«s733.104», "c", some 7⟩, ⟨UsLaw.Usc.T5.«s7324», "b/2", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.104», "e", some 13⟩, rules := [{ kind := .prohibition, who := "employee", what := "neglect duties or create conflicts through candidacy/service", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s315.605», "a", some 0⟩, rules := [{ kind := .permission, who := "executive branch agency", what := "appoint certified former volunteer noncompetitively", cond := ["certified satisfactory service", "qualifying service totals 1 year"], refs := [⟨UsLaw.Usc.T22.«s2051», "", none⟩], quote := "An agency in the executive branch may" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.605», "b", some 1⟩, rules := [{ kind := .permission, who := "executive branch agency", what := "extend appointment period up to 3 years total", cond := ["in military higher education or warranted activity"], refs := [⟨UsLaw.Cfr.T5.«s315.605», "b/1", some 2⟩, ⟨UsLaw.Cfr.T5.«s315.605», "b/2", some 3⟩, ⟨UsLaw.Cfr.T5.«s315.605», "b/3", some 4⟩], quote := "an agency may extend the period" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.605», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.605», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.605», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.605», "c", some 5⟩, rules := [{ kind := .effect, who := "disqualifying law rule or regulation", what := "disqualifies applicant for appointment under section", refs := [⟨UsLaw.Cfr.T5.«s315.605», "a", some 0⟩], quote := "also disqualifies an applicant for appointment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.605», "d/1", some 7⟩, rules := [{ kind := .effect, who := "appointed person", what := "becomes career-conditional employee", exc := ["provided in paragraph (d)(2)"], refs := [⟨UsLaw.Cfr.T5.«s315.605», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.605», "d/2", some 8⟩], quote := "becomes a career-conditional employee" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.605», "d/2", some 8⟩, rules := [{ kind := .effect, who := "appointed person", what := "becomes career employee", cond := ["excepted from service requirement by 315.201(c)"], refs := [⟨UsLaw.Cfr.T5.«s315.605», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "becomes a career employee if excepted" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.605», "e", some 9⟩, rules := [{ kind := .effect, who := "appointed person", what := "acquires competitive status automatically on completion of probation", refs := [⟨UsLaw.Cfr.T5.«s315.605», "a", some 0⟩], quote := "acquires a competitive status automatically on completion" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9] }
+
+noncomputable def c_s315_606 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.606»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.606», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "appoint present or former Foreign Service personnel noncompetitively", cond := ["qualifies under EO 11219", "OPM concurred in agency plan"], refs := [⟨UsLaw.Cfr.T5.«s315.606», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.606», "b", some 1⟩, ⟨UsLaw.Usc.T22.«s801», "", none⟩], quote := "an agency may appoint noncompetitively a present" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.606», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.606», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s315_607 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.607»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.607», "a", some 0⟩, rules := [{ kind := .permission, who := "executive branch agency", what := "appoint former Peace Corps staff noncompetitively", cond := ["continuous service completed", "certified", "meets OPM standards", "not volunteer"], refs := [⟨UsLaw.Cfr.T5.«s315.607», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s315.607», "a/2", some 2⟩, ⟨UsLaw.Cfr.T5.«s315.607», "a/3", some 3⟩, ⟨UsLaw.Cfr.T5.«s315.607», "a/4", some 4⟩], quote := "An agency in the executive branch may" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.607», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.607», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.607», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.607», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.607», "b/1", some 6⟩, rules := [{ kind := .effect, who := "individual's eligibility", what := "extends until later of Sept 30 1982 or 3 years", refs := [⟨UsLaw.Cfr.T5.«s315.607», "a", some 0⟩], quote := "individual's eligibility under this section extends" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.607», "b/2", some 7⟩, rules := [{ kind := .prohibition, who := "agency", what := "extend the appointment eligibility period", refs := [⟨UsLaw.Cfr.T5.«s315.607», "b/1", some 6⟩], quote := "An agency may not extend this period." }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.607», "c", some 8⟩, rules := [{ kind := .effect, who := "disqualifying law rule or regulation", what := "disqualifies applicant for appointment under section", refs := [⟨UsLaw.Cfr.T5.«s315.607», "a", some 0⟩], quote := "also disqualifies an applicant for appointment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.607», "d", some 9⟩, rules := [{ kind := .effect, who := "appointed person", what := "acquires competitive status automatically upon completion of probation", refs := [⟨UsLaw.Cfr.T5.«s315.607», "a", some 0⟩], quote := "acquires competitive status automatically upon completion" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.607», "e/1", some 11⟩, rules := [{ kind := .effect, who := "appointed person", what := "becomes career-conditional employee", exc := ["provided in paragraph (e)(2)"], refs := [⟨UsLaw.Cfr.T5.«s315.607», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.607», "e/2", some 12⟩], quote := "becomes a career-conditional employee" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.607», "e/2", some 12⟩, rules := [{ kind := .effect, who := "appointed person", what := "becomes career employee", cond := ["excepted from service requirement by 315.201(c)"], refs := [⟨UsLaw.Cfr.T5.«s315.607», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "becomes a career employee if excepted" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 11, some 12] }
+
+noncomputable def c_s315_608 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.608»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "a", some 0⟩, rules := [{ kind := .permission, who := "executive branch agency", what := "noncompetitively appoint qualifying individual to competitive service", cond := ["completed 52 weeks creditable overseas service", "within limits"], refs := [⟨UsLaw.Cfr.T5.«s315.608», "b", some 3⟩, ⟨UsLaw.Cfr.T5.«s315.608», "d", some 5⟩], quote := "An executive branch agency may noncompetitively" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "a/1", some 1⟩, rules := [{ kind := .effect, who := "appointed person", what := "becomes career-conditional employee", exc := ["satisfied career tenure requirements or exempt under 315.201"], refs := [⟨UsLaw.Cfr.T5.«s315.608», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.201», "", none⟩], quote := "becomes a career-conditional employee unless he" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "a/2", some 2⟩, rules := [{ kind := .effect, who := "appointed person", what := "acquires competitive status automatically upon completion of probation", refs := [⟨UsLaw.Cfr.T5.«s315.608», "a", some 0⟩], quote := "acquires competitive status automatically upon completion" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "b", some 3⟩, rules := [{ kind := .definition, who := "creditable service", what := "appropriated fund position service by family member overseas", refs := [⟨UsLaw.Cfr.T5.«s315.608», "e/1", some 9⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/2", some 10⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/3", some 15⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/4", some 16⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/5", some 22⟩], quote := "creditable service is service in an appropriated" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "c", some 4⟩, rules := [{ kind := .effect, who := "agency head", what := "waive up to 26 weeks overseas service requirement", cond := ["nonpersonal situation necessitated relocation", "certified"], amt := "up to 26 weeks", refs := [⟨UsLaw.Cfr.T5.«s315.608», "b", some 3⟩], quote := "Up to 26 weeks of the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "d", some 5⟩, rules := [{ kind := .permission, who := "agency", what := "extend appointment eligibility beyond 3 years", cond := ["accompanying sponsor without opportunity or incapacitated"], refs := [⟨UsLaw.Cfr.T5.«s315.608», "d/1", some 6⟩, ⟨UsLaw.Cfr.T5.«s315.608», "d/2", some 7⟩], quote := "An agency may extend an individual's" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "d/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/1", some 9⟩, rules := [{ kind := .definition, who := "Family member", what := "unmarried child under age 23 spouse or domestic partner", refs := [⟨UsLaw.Cfr.T5.«s315.608», "e/6", some 23⟩], quote := "An unmarried child under age 23," }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/2", some 10⟩, rules := [{ kind := .definition, who := "Sponsor", what := "Federal civilian employee nonappropriated fund employee or uniformed member", refs := [⟨UsLaw.Cfr.T5.«s315.608», "e/2/ii", some 12⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/2/iii", some 13⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/2/iv", some 14⟩], quote := "A Federal civilian employee, a Federal nonappropriated" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/2/i", some 11⟩, rules := [{ kind := .definition, who := "Officially assigned", what := "active orders issued by the United States Government", quote := "Under active orders issued by the United" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/2/ii", some 12⟩, rules := [{ kind := .definition, who := "Federal civilian employee", what := "employee of Federal branch serving in appropriated fund position", quote := "An employee of the executive, judicial, or" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/2/iii", some 13⟩, rules := [{ kind := .definition, who := "Nonappropriated fund employee", what := "employee paid from specified nonappropriated military exchange funds", quote := "An employee paid from nonappropriated funds of" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/2/iv", some 14⟩, rules := [{ kind := .definition, who := "Member of a uniformed service", what := "personnel of US Armed Forces PHS NOAA", quote := "Personnel of the U.S. Armed Forces" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/3", some 15⟩, rules := [{ kind := .definition, who := "Accompanying", what := "family member resided in overseas area while sponsor assigned", refs := [⟨UsLaw.Cfr.T5.«s315.608», "e/1", some 9⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/2", some 10⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/5", some 22⟩], quote := "The family member resided in the overseas" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/4", some 16⟩, rules := [{ kind := .definition, who := "Local hire appointment", what := "nonpermanent appointment made from individuals residing overseas", refs := [⟨UsLaw.Cfr.T5.«s315.608», "e/4/i", some 17⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/4/ii", some 18⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/4/iii", some 19⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/4/iv", some 20⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/4/v", some 21⟩], quote := "An appointment that is not actually or" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/4/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/4/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/4/iii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/4/iv", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/4/v", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/5", some 22⟩, rules := [{ kind := .definition, who := "Overseas", what := "location outside 50 States DC Guam PR Virgin Islands", quote := "A location outside the 50 States" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/6", some 23⟩, rules := [{ kind := .definition, who := "Domestic partner", what := "person in domestic partnership with same sex sponsor", refs := [⟨UsLaw.Cfr.T5.«s315.608», "e/2", some 10⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/7", some 24⟩], quote := "A person in a domestic partnership with" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/7", some 24⟩, rules := [{ kind := .definition, who := "Domestic partnership", what := "committed relationship between two same-sex adults satisfying listed criteria", refs := [⟨UsLaw.Cfr.T5.«s315.608», "e/7/i", some 25⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/7/ii", some 26⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/7/iii", some 27⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/7/iv", some 28⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/7/v", some 29⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/7/vi", some 30⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/7/vii", some 31⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/7/viii", some 32⟩, ⟨UsLaw.Cfr.T5.«s315.608», "e/7/ix", some 33⟩], quote := "A committed relationship between two adults, of" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/7/i", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/7/ii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/7/iii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/7/iv", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/7/v", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/7/vi", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/7/vii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/7/viii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.608», "e/7/ix", some 33⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s315_609 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.609»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.609», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "appoint qualifying citizen noncompetitively", cond := ["served nontemporary appointment in continuing career position"], refs := [⟨UsLaw.Cfr.T5.«s315.609», "b", some 1⟩], quote := "An agency may appoint noncompetitively, for" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.609», "b", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "appoint individual under section", cond := ["served continuously for at least 1 year immediately prior"], refs := [⟨UsLaw.Cfr.T5.«s315.609», "a", some 0⟩], quote := "An agency may appoint such an individual" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.609», "c/1", some 3⟩, rules := [{ kind := .effect, who := "preference eligible or 3-year service employee", what := "subject to no time limit on appointment", refs := [⟨UsLaw.Cfr.T5.«s315.609», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.609», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T5.«s315.609», "c/1/ii", some 5⟩], quote := "There is no time limit on the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.609», "c/1/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.609», "c/1/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.609», "c/2", some 6⟩, rules := [{ kind := .permission, who := "agency", what := "appoint employee not meeting (c)(1) conditions", cond := ["no more than 3 years elapsed since separation"], refs := [⟨UsLaw.Cfr.T5.«s315.609», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.609», "c/1", some 3⟩], quote := "An agency may appoint under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.609», "d/1", some 8⟩, rules := [{ kind := .effect, who := "appointed individual", what := "becomes career employee", cond := ["qualifying service totals 3 years without 30-day break"], refs := [⟨UsLaw.Cfr.T5.«s315.609», "a", some 0⟩], quote := "becomes a career employee." }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.609», "d/2", some 9⟩, rules := [{ kind := .effect, who := "appointed individual not qualifying under (d)(1)", what := "becomes career-conditional employee", refs := [⟨UsLaw.Cfr.T5.«s315.609», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.609», "d/1", some 8⟩], quote := "All other individuals appointed under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.609», "e", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.609», "e/1", some 11⟩, rules := [{ kind := .effect, who := "appointed person", what := "acquires competitive status automatically on appointment", cond := ["satisfactorily completed 1-year trial period during qualifying employment"], refs := [⟨UsLaw.Cfr.T5.«s315.609», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.609», "e/2", some 12⟩, rules := [{ kind := .effect, who := "appointed person", what := "acquires competitive status automatically on completing probation", cond := ["had not previously completed 1-year trial period"], refs := [⟨UsLaw.Cfr.T5.«s315.609», "a", some 0⟩], quote := "On satisfactory completion of probation if he" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s315_610 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.610»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.610», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "appoint National Guard technician noncompetitively", cond := ["involuntarily separated", "served 3 years", "qualified", "within 1 year"], refs := [⟨UsLaw.Cfr.T5.«s315.610», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s315.610», "a/2", some 2⟩, ⟨UsLaw.Cfr.T5.«s315.610», "a/3", some 3⟩, ⟨UsLaw.Cfr.T5.«s315.610», "a/4", some 4⟩], quote := "An agency may appoint noncompetitively a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.610», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.610», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.610», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.610», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.610», "b", some 5⟩, rules := [{ kind := .effect, who := "noncompetitive appointing authority", what := "applies to technicians separated before October 29 1986", cond := ["appointed within 1 year of separation"], refs := [⟨UsLaw.Cfr.T5.«s315.610», "a", some 0⟩], quote := "The noncompetitive appointing authority also applies to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s315_611 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.611»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.611», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "appoint qualifying preference eligible or veteran", cond := ["selected under merit promotion", "honorable separation"], refs := [⟨UsLaw.Cfr.T5.«s315.611», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s315.611», "a/2", some 2⟩, ⟨UsLaw.Cfr.T5.«s315.611», "b", some 3⟩], quote := "An agency may appoint a preference eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.611», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.611», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.611», "b", some 3⟩, rules := [{ kind := .definition, who := "Agency", what := "executive agency as defined in 5 U.S.C. 105", refs := [⟨UsLaw.Usc.T5.«s105», "", none⟩], quote := "“Agency” in this context means an executive" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s315_612 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.612»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "a", some 0⟩, rules := [{ kind := .power, who := "agency head", what := "appoint noncompetitively certain military spouses", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s315.612», "c", some 10⟩, ⟨UsLaw.Cfr.T5.«s315.612», "d", some 21⟩, ⟨UsLaw.Cfr.T5.«s315.612», "e", some 29⟩], quote := "an agency head may appoint noncompetitively" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "b", some 1⟩, rules := [{ kind := .definition, who := "Active duty", what := "full-time duty in the armed forces", quote := "Active duty means full-time duty" },
+        { kind := .definition, who := "Armed forces", what := "meaning given that term in 10 U.S.C. 101", refs := [⟨UsLaw.Usc.T10.«s101», "", none⟩], quote := "Armed forces has the meaning given" },
+        { kind := .definition, who := "Duty station", what := "permanent location assigned for duty specified on PCS", quote := "Duty station means the permanent location" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "b/4/i", some 6⟩, rules := [{ kind := .definition, who := "Member of the armed forces", what := "individual serving on active duty or ordered over 180 days", quote := "Is serving on active duty" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "b/4/ii", some 7⟩, rules := [{ kind := .definition, who := "Member of the armed forces", what := "individual separated from active duty with 100 percent disability", quote := "Retired or was released or discharged" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "b/4/iii", some 8⟩, rules := [{ kind := .definition, who := "Member of the armed forces", what := "individual killed while serving on active duty", quote := "Was killed while serving on active" },
+        { kind := .definition, who := "Spouse", what := "husband or wife of armed forces member", quote := "Spouse means the husband or wife" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "c/1/i", some 12⟩, rules := [{ kind := .duty, who := "spouse of active duty member", what := "be currently married to the member", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/i", some 6⟩], quote := "must be currently married to the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "c/1/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "c/1/ii/A", some 14⟩, rules := [{ kind := .duty, who := "member of armed forces", what := "receive orders authorizing permanent change of station", when := "on or after January 1, 2029", quote := "member of the armed forces must" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "c/1/ii/B", some 15⟩, rules := [{ kind := .duty, who := "spouse", what := "marry member on or prior to orders date", when := "on or after January 1, 2029", quote := "spouse must have married the member" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "c/1/ii/C", some 16⟩, rules := [{ kind := .duty, who := "spouse", what := "relocate or be relocating to new duty station", when := "on or after January 1, 2029", quote := "spouse must have relocated or is" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "c/2", some 17⟩, rules := [{ kind := .duty, who := "spouse of disabled service member", what := "be currently married to the member", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/ii", some 7⟩], quote := "must be currently married to the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "c/3", some 18⟩, rules := [{ kind := .duty, who := "spouse of deceased service member", what := "be un-remarried widow or widower of member", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/iii", some 8⟩], quote := "must be the un-remarried widow" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "c/4", some 19⟩, rules := [{ kind := .effect, who := "noncompetitive appointment of eligible spouses", what := "not restricted to a geographical location", exc := ["c/5"], quote := "are not restricted to a geographical" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "c/5", some 20⟩, rules := [{ kind := .effect, who := "appointment of relocating spouse", what := "limited to geographic area of permanent duty station", exc := ["no agency position within geographic area"], when := "beginning January 1, 2029", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/i", some 6⟩], quote := "limited to the geographic area of" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "d/1", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "d/1/i", some 23⟩, rules := [{ kind := .right, who := "spouse", what := "eligible for appointment from marriage documentation date", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/i", some 6⟩], quote := "From the date of documentation verifying" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "d/1/ii", some 24⟩, rules := [{ kind := .right, who := "spouse", what := "eligible for appointment from disability documentation date", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/ii", some 7⟩], quote := "From the date of documentation verifying" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "d/1/iii", some 25⟩, rules := [{ kind := .right, who := "spouse", what := "eligible for appointment from death documentation date", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/iii", some 8⟩], quote := "From the date of documentation verifying" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "d/2", some 26⟩, rules := [{ kind := .right, who := "spouse of active duty member", what := "receive unlimited noncompetitive appointments to permanent positions", when := "through December 31, 2028", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/i", some 6⟩], quote := "may receive unlimited noncompetitive appointments" },
+        { kind := .right, who := "spouse of active duty member", what := "receive one noncompetitive appointment per permanent change", when := "beginning January 1, 2029", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/i", some 6⟩], quote := "limited to one such appointment per" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "d/3", some 27⟩, rules := [{ kind := .effect, who := "spouse of disabled or deceased member", what := "may receive only one permanent noncompetitive appointment", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/ii", some 7⟩, ⟨UsLaw.Cfr.T5.«s315.612», "b/4/iii", some 8⟩], quote := "may receive only one noncompetitive appointment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "d/4", some 28⟩, rules := [{ kind := .effect, who := "disqualifying law, order, or regulation", what := "disqualifies spouse for appointment under this section", quote := "disqualifies an applicant for appointment also" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "e/1/i", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "e/1/i/A", some 32⟩, rules := [{ kind := .duty, who := "spouse of active duty member", what := "submit copies verifying active duty status", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/i", some 6⟩], quote := "submit to the employing agency copies" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "e/1/i/B", some 33⟩, rules := [{ kind := .duty, who := "spouse of active duty member", what := "submit copies verifying marriage to member", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/i", some 6⟩], quote := "Documentation verifying marriage to the member" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "e/1/ii", some 34⟩, rules := [{ kind := .duty, who := "spouse of active duty member", what := "submit copy of PCS orders dated 2029+", when := "on or after January 1, 2029", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/i", some 6⟩], quote := "spouse must also submit to the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "e/2", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "e/2/i", some 36⟩, rules := [{ kind := .duty, who := "spouse of disabled service member", what := "submit copies showing retirement or discharge with 100% disability", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/ii", some 7⟩], quote := "Documentation showing the member of the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "e/2/ii", some 37⟩, rules := [{ kind := .duty, who := "spouse of disabled service member", what := "submit copies verifying marriage to member", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/ii", some 7⟩], quote := "Documentation verifying marriage to the member" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "e/3", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "e/3/i", some 39⟩, rules := [{ kind := .duty, who := "surviving spouse", what := "submit documentation showing discharge due to death", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/iii", some 8⟩], quote := "Documentation showing the member was released" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "e/3/ii", some 40⟩, rules := [{ kind := .duty, who := "surviving spouse", what := "submit documentation verifying death on active duty", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/iii", some 8⟩], quote := "Documentation verifying the member of the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "e/3/iii", some 41⟩, rules := [{ kind := .duty, who := "surviving spouse", what := "submit documentation verifying marriage to member", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/iii", some 8⟩], quote := "Documentation verifying the widow or widower's" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "e/3/iv", some 42⟩, rules := [{ kind := .duty, who := "surviving spouse", what := "submit certification statement of un-remarried status", refs := [⟨UsLaw.Cfr.T5.«s315.612», "b/4/iii", some 8⟩], quote := "A statement certifying that the individual" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "f", some 43⟩, rules := [{ kind := .effect, who := "person appointed under paragraph (a)", what := "acquires competitive status automatically upon completion of probation", refs := [⟨UsLaw.Cfr.T5.«s315.612», "a", some 0⟩], quote := "acquires competitive status automatically upon completion" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "g", some 44⟩, rules := [{ kind := .effect, who := "appointment under paragraph (a)", what := "career-conditional unless already satisfied career tenure or exempt", refs := [⟨UsLaw.Cfr.T5.«s315.612», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.201», "", none⟩], quote := "appointment under paragraph (a) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "h/1", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "h/1/i", some 47⟩, rules := [{ kind := .duty, who := "agency", what := "report annually to OPM and DOL on available positions", when := "annually by December 31st", quote := "The number of positions made available" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "h/1/ii", some 48⟩, rules := [{ kind := .duty, who := "agency", what := "report annually to OPM and DOL on submitted applications", when := "annually by December 31st", quote := "The number of applications submitted under" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "h/1/iii", some 49⟩, rules := [{ kind := .duty, who := "agency", what := "report annually to OPM and DOL on appointed spouses", when := "annually by December 31st", quote := "The number of military spouses appointed" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "h/1/iv", some 50⟩, rules := [{ kind := .duty, who := "agency", what := "report annually to OPM and DOL on advertising actions", when := "annually by December 31st", quote := "Actions taken to advertise the military" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "h/2", some 51⟩, rules := [{ kind := .procedure, who := "agency", what := "send reports electronically to OPM Employee Services VETS", refs := [⟨UsLaw.Cfr.T5.«s315.612», "h/1", some 46⟩], quote := "Agencies must send their reports electronically" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.612», "h/3", some 52⟩, rules := [{ kind := .procedure, who := "agency", what := "send reports separately and directly to DOL", refs := [⟨UsLaw.Cfr.T5.«s315.612», "h/1", some 46⟩], quote := "send their reports separately and directly" }] }],
+    worded := [some 0, some 1, some 6, some 7, some 8, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
+
+noncomputable def c_s315_613 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.613»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "a/1/i", some 2⟩, rules := [{ kind := .power, who := "agency", what := "appoint current land management eligible to permanent position", cond := ["selected from best qualified under external competition"], quote := "May appoint a land management eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "a/1/ii", some 3⟩, rules := [{ kind := .power, who := "agency", what := "appoint former land management eligible to permanent position", cond := ["applied within 2 years", "selected from best qualified"], refs := [⟨UsLaw.Cfr.T5.«s315.613», "a/1/ii/A", some 4⟩, ⟨UsLaw.Cfr.T5.«s315.613», "a/1/ii/B", some 5⟩], quote := "May appoint a land management eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "a/1/ii/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "a/1/ii/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "a/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "a/2/i", some 7⟩, rules := [{ kind := .power, who := "land management agency", what := "appoint current time-limited employee to permanent position", cond := ["selected from best qualified under internal competition"], quote := "May appoint a land management eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "a/2/ii", some 8⟩, rules := [{ kind := .power, who := "land management agency", what := "appoint former time-limited employee to permanent position", cond := ["applied within 2 years", "same agency", "internal competition"], refs := [⟨UsLaw.Cfr.T5.«s315.613», "a/2/ii/A", some 9⟩, ⟨UsLaw.Cfr.T5.«s315.613», "a/2/ii/B", some 10⟩, ⟨UsLaw.Cfr.T5.«s315.613», "a/2/ii/C", some 11⟩], quote := "May appoint a land management eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "a/2/ii/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "a/2/ii/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "a/2/ii/C", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b", some 12⟩, rules := [{ kind := .definition, who := "Agency", what := "meaning in 5 U.S.C. 105 or major subdivision", refs := [⟨UsLaw.Usc.T5.«s105», "", none⟩], quote := "Agency has the meaning given in" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/2/i", some 15⟩, rules := [{ kind := .definition, who := "Land management agency", what := "Forest Service of U.S. Department of Agriculture", quote := "The Forest Service of the U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/2/ii", some 16⟩, rules := [{ kind := .definition, who := "Land management agency", what := "Bureau of Land Management of Interior Department", quote := "The Bureau of Land Management of" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/2/iii", some 17⟩, rules := [{ kind := .definition, who := "Land management agency", what := "National Park Service of Interior Department", quote := "The National Park Service of the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/2/iv", some 18⟩, rules := [{ kind := .definition, who := "Land management agency", what := "Fish and Wildlife Service of Interior Department", quote := "The Fish and Wildlife Service of" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/2/v", some 19⟩, rules := [{ kind := .definition, who := "Land management agency", what := "Bureau of Indian Affairs of Interior Department", quote := "The Bureau of Indian Affairs of" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/2/vi", some 20⟩, rules := [{ kind := .definition, who := "Land management agency", what := "Bureau of Reclamation of Interior Department", quote := "The Bureau of Reclamation of the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/3/i", some 22⟩, rules := [{ kind := .definition, who := "Land management eligible", what := "current employee hired competitively serving over 24 months", refs := [⟨UsLaw.Cfr.T5.«s315.613», "b/3/i/A", some 23⟩, ⟨UsLaw.Cfr.T5.«s315.613», "b/3/i/B", some 24⟩, ⟨UsLaw.Cfr.T5.«s315.613», "b/3/i/C", some 25⟩], quote := "An individual currently serving in a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/3/i/A", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/3/i/B", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/3/i/C", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/3/ii", some 26⟩, rules := [{ kind := .definition, who := "Land management eligible", what := "former employee who served over 24 months without misconduct", refs := [⟨UsLaw.Cfr.T5.«s315.613», "b/3/ii/A", some 27⟩, ⟨UsLaw.Cfr.T5.«s315.613», "b/3/ii/B", some 28⟩, ⟨UsLaw.Cfr.T5.«s315.613», "b/3/ii/C", some 29⟩, ⟨UsLaw.Cfr.T5.«s315.613», "b/3/ii/D", some 30⟩, ⟨UsLaw.Cfr.T5.«s315.613», "b/3/ii/E", some 31⟩], quote := "An individual who previously served in" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/3/ii/A", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/3/ii/B", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/3/ii/C", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/3/ii/D", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.613», "b/3/ii/E", some 31⟩, rules := [{ kind := .effect, who := "former land management eligible", what := "deemed time-limited employee of most recently separated agency", quote := "deemed a time-limited employee of the" },
+        { kind := .definition, who := "Time-limited appointment", what := "temporary or term appointment under part 316", quote := "Time-limited appointment means a temporary" },
+        { kind := .duty, who := "agency", what := "consider eligible's application and waive unessential age requirements", quote := "must waive any age requirement unless" },
+        { kind := .effect, who := "person appointed under paragraph (a)", what := "acquires competitive status automatically upon appointment", refs := [⟨UsLaw.Cfr.T5.«s315.613», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s315.613», "a/2", some 6⟩], quote := "acquires competitive status automatically upon appointment" },
+        { kind := .effect, who := "appointment under paragraph (a)", what := "career-conditional unless already satisfied tenure or exempt", refs := [⟨UsLaw.Cfr.T5.«s315.613», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s315.613», "a/2", some 6⟩, ⟨UsLaw.Cfr.T5.«s315.201», "", none⟩], quote := "appointment under paragraph (a) of this" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
+
+noncomputable def c_s315_614 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.614»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "a", some 0⟩, rules := [{ kind := .power, who := "agency", what := "appoint noncompetitively eligible college graduate to GS-11 or below", refs := [⟨UsLaw.Cfr.T5.«s315.614», "b", some 1⟩, ⟨UsLaw.Usc.T5.«s3309», "", none⟩, ⟨UsLaw.Usc.T5.«s3319», "", none⟩, ⟨UsLaw.Usc.T5.«s3330», "", none⟩], quote := "agency may appoint noncompetitively an eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "b/1/i", some 3⟩, rules := [{ kind := .definition, who := "eligible college graduate", what := "degree recipient applying within two years of degree", refs := [⟨UsLaw.Usc.T20.«s1001», "a", some 0⟩], quote := "Not later than two years after" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "b/1/ii", some 4⟩, rules := [{ kind := .definition, who := "eligible college graduate", what := "degree recipient applying within two years of discharge", quote := "Not later than two years after" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "b/2", some 5⟩, rules := [{ kind := .definition, who := "eligible college graduate", what := "individual meeting OPM prescribed or approved qualification standards", quote := "Meets the qualification standards prescribed or" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "c", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "evaluate college graduates using OPM-prescribed or OPM-approved qualification standards", quote := "Agencies must evaluate eligible college graduates" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "d", some 7⟩, rules := [{ kind := .permission, who := "agency", what := "make initial appointment to GS-11 or below positions", quote := "may make an initial appointment of" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "e", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "publicly advertise position and notify OPM before filling", refs := [⟨UsLaw.Usc.T5.«s3327», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s315.614», "e/1", some 9⟩, ⟨UsLaw.Cfr.T5.«s315.614», "e/2", some 10⟩, ⟨UsLaw.Cfr.T5.«s315.614», "e/3", some 11⟩, ⟨UsLaw.Cfr.T5.«s315.614», "e/4", some 12⟩, ⟨UsLaw.Cfr.T5.«s315.614», "e/5", some 13⟩, ⟨UsLaw.Cfr.T5.«s315.614», "e/6", some 14⟩, ⟨UsLaw.Cfr.T5.«s315.614», "e/7", some 15⟩, ⟨UsLaw.Cfr.T5.«s315.614», "e/8", some 16⟩, ⟨UsLaw.Cfr.T5.«s315.614», "e/9", some 17⟩], quote := "must publicly advertise the position in" },
+        { kind := .permission, who := "agency", what := "use USAJOBS for advertising position", quote := "may, but is not required to," },
+        { kind := .duty, who := "agency", what := "provide job announcement or link on public-facing homepage", quote := "agency may either provide an actual" },
+        { kind := .duty, who := "agency", what := "provide OPM position information if USAJOBS not used", refs := [⟨UsLaw.Usc.T5.«s3327», "b", some 1⟩], quote := "satisfy the requirements of 5 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "e/1", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "include position title, series, and grade in announcement", refs := [⟨UsLaw.Cfr.T5.«s315.614», "e", some 8⟩], quote := "position title, series, grade level" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "e/2", some 10⟩, rules := [{ kind := .duty, who := "agency", what := "include geographic location in announcement", refs := [⟨UsLaw.Cfr.T5.«s315.614», "e", some 8⟩], quote := "geographic location where the position will" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "e/3", some 11⟩, rules := [{ kind := .duty, who := "agency", what := "include starting salary in announcement", refs := [⟨UsLaw.Cfr.T5.«s315.614», "e", some 8⟩], quote := "starting salary of the position" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "e/4", some 12⟩, rules := [{ kind := .duty, who := "agency", what := "include minimum qualifications in announcement", refs := [⟨UsLaw.Cfr.T5.«s315.614», "e", some 8⟩], quote := "minimum qualifications of the position" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "e/5", some 13⟩, rules := [{ kind := .duty, who := "agency", what := "include promotion potential in announcement", refs := [⟨UsLaw.Cfr.T5.«s315.614», "e", some 8⟩], quote := "Whether the position has promotion protentional" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "e/6", some 14⟩, rules := [{ kind := .duty, who := "agency", what := "include other relevant position information in announcement", refs := [⟨UsLaw.Cfr.T5.«s315.614», "e", some 8⟩], quote := "other relevant information about the position" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "e/7", some 15⟩, rules := [{ kind := .duty, who := "agency", what := "include application instructions in announcement", refs := [⟨UsLaw.Cfr.T5.«s315.614», "e", some 8⟩], quote := "Specific information instructing applicants on how" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "e/8", some 16⟩, rules := [{ kind := .duty, who := "agency", what := "include equal employment opportunity statement in announcement", refs := [⟨UsLaw.Cfr.T5.«s315.614», "e", some 8⟩], quote := "Equal employment opportunity statement (Agencies may" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "e/9", some 17⟩, rules := [{ kind := .duty, who := "agency", what := "include reasonable accommodation statement in announcement", refs := [⟨UsLaw.Cfr.T5.«s315.614», "e", some 8⟩], quote := "Reasonable accommodation statement." }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "f", some 18⟩, rules := [{ kind := .effect, who := "college graduates", what := "appointed to career or career-conditional permanent positions", quote := "appointed to career or career-conditional permanent" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "g", some 19⟩, rules := [{ kind := .effect, who := "appointee", what := "acquires competitive status upon completion of probationary period", quote := "acquires competitive status upon completion of" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "h", some 20⟩, rules := [{ kind := .effect, who := "person appointed under paragraph (a)", what := "becomes career-conditional employee unless already career or excepted", refs := [⟨UsLaw.Cfr.T5.«s315.614», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "becomes a career-conditional employee unless the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "i/1", some 22⟩, rules := [{ kind := .prohibition, who := "agency", what := "appointments during FY exceeding 15 percent of competitive appointments", amt := "15 percent", refs := [⟨UsLaw.Cfr.T5.«s315.614», "i/2", some 23⟩], quote := "may not exceed 15 percent of" },
+        { kind := .prohibition, who := "agency", what := "count direct hire, non-competitive, excepted, or merit selections", quote := "may not count appointments made using" },
+        { kind := .procedure, who := "agency", what := "round cap limitation to nearest whole number", quote := "round up or down to the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "i/2", some 23⟩, rules := [{ kind := .power, who := "OPM", what := "establish lower limitation on college graduate appointments", refs := [⟨UsLaw.Cfr.T5.«s315.614», "i/1", some 22⟩], quote := "OPM may establish a lower limitation" },
+        { kind := .duty, who := "OPM", what := "notify agencies of changes to numerical limitation", refs := [⟨UsLaw.Cfr.T5.«s315.614», "i/1", some 22⟩], quote := "OPM shall notify agencies via the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.614», "j", some 24⟩, rules := [{ kind := .exemption, who := "Department of Defense", what := "section does not apply during effectiveness of designated statutes", refs := [⟨UsLaw.Usc.T10.«s1580», "", none⟩], quote := "section does not apply to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24] }
+
+noncomputable def c_s315_701 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.701»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.701», "a", some 0⟩, rules := [{ kind := .effect, who := "employee retained under §§ 316.701 and 316.702", what := "covered by this section", refs := [⟨UsLaw.Cfr.T5.«s315.701», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s315.701», "a/2", some 2⟩, ⟨UsLaw.Cfr.T5.«s316.701», "", none⟩, ⟨UsLaw.Cfr.T5.«s316.702», "", none⟩], quote := "This section applies to an employee" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.701», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.701», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.701», "b", some 3⟩, rules := [{ kind := .permission, who := "agency", what := "convert covered employee to career or career-conditional employment", refs := [⟨UsLaw.Cfr.T5.«s315.701», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.701», "c", some 4⟩], quote := "may be converted to career or" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.701», "c", some 4⟩, rules := [{ kind := .procedure, who := "agency", what := "initiate conversion within 6 months after position enters competitive", exc := ["c/1", "c/2", "c/3", "c/4"], quote := "Conversion may be initiated under paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.701», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "agency", what := "submit recommendation within 6 months of OPM determination", refs := [⟨UsLaw.Cfr.T5.«s316.701», "", none⟩, ⟨UsLaw.Cfr.T5.«s316.702», "", none⟩], quote := "submitted within 6 months after OPM" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.701», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "agency", what := "initiate conversion within 6 months of return from assignment", quote := "initiated within 6 months after the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.701», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "agency", what := "initiate conversion within 6 months of return from LWOP", quote := "initiated within 6 months of the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.701», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "agency", what := "initiate conversion within time limits prescribed by § 315.603", refs := [⟨UsLaw.Cfr.T5.«s315.603», "", none⟩], quote := "initiated within the time limits prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.701», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.701», "d/1", some 10⟩, rules := [{ kind := .effect, who := "converted employee", what := "becomes career-conditional employee", exc := ["d/2"], refs := [⟨UsLaw.Cfr.T5.«s315.701», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.701», "d/2", some 11⟩, rules := [{ kind := .effect, who := "converted employee", what := "becomes career employee upon completing service requirement or exception", refs := [⟨UsLaw.Cfr.T5.«s315.701», "b", some 3⟩, ⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "A career employee when he has" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.701», "e", some 12⟩, rules := [{ kind := .effect, who := "converted person", what := "acquires competitive status automatically on completion of probation", quote := "acquires a competitive status automatically on" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.701», "f", some 13⟩, rules := [{ kind := .duty, who := "agency", what := "establish procedures for reviewing conversion disapprovals requested within 6 months", quote := "Agencies shall establish procedures for reviewing" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s733_105 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s733.105»,
+noncomputable def c_s315_702 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.702»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/10", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/11", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/12", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/13", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/14", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/15", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/16", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/17", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/18", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "a/19", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "b", some 20⟩, rules := [{ kind := .exemption, who := "Presidential appointees with Senate consent", what := "this section does not apply", refs := [⟨UsLaw.Cfr.T5.«s733.105», "a", some 0⟩], quote := "This section does not apply to individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "c", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "c/1", some 22⟩, rules := [{ kind := .permission, who := "covered employees", what := "run as independent candidates for local office", refs := [⟨UsLaw.Cfr.T5.«s733.105», "c", some 21⟩, ⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "Run as independent candidates for election" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "c/2", some 23⟩, rules := [{ kind := .permission, who := "covered employees", what := "solicit, accept, or receive contributions for independent candidate", refs := [⟨UsLaw.Cfr.T5.«s733.105», "c", some 21⟩, ⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "Solicit, accept, or receive a political" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "c/3", some 24⟩, rules := [{ kind := .permission, who := "covered employees", what := "solicit, accept, receive uncompensated volunteer services", refs := [⟨UsLaw.Cfr.T5.«s733.105», "c", some 21⟩, ⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "Solicit, accept, or receive uncompensated" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.105», "c/4", some 25⟩, rules := [{ kind := .permission, who := "covered employees", what := "take active part in campaigns for independent candidate", refs := [⟨UsLaw.Cfr.T5.«s733.105», "c", some 21⟩, ⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "Take an active part in other" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s733_106 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s733.106»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s733.106», "a", some 0⟩, rules := [{ kind := .exemption, who := "Presidential appointees with Senate advice and consent", what := "this section does not apply", refs := [⟨UsLaw.Cfr.T5.«s733.105», "a", some 0⟩], quote := "This section does not apply to individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.106», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.106», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "covered employees", what := "run as political party representative for local office", refs := [⟨UsLaw.Cfr.T5.«s733.106», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s733.105», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "Run as the representative of a political" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.106», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "covered employees", what := "solicit, accept, receive contribution for party candidate", refs := [⟨UsLaw.Cfr.T5.«s733.106», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s733.105», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "Solicit, accept, or receive a political" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.106», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "covered employees", what := "knowingly solicit a political contribution from Federal employee", refs := [⟨UsLaw.Cfr.T5.«s733.106», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s733.105», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "Knowingly solicit a political contribution from any" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.106», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "covered employees", what := "accept or receive political contribution from subordinate", refs := [⟨UsLaw.Cfr.T5.«s733.106», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s733.105», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "Accept or receive a political contribution from" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.106», "b/5", some 6⟩, rules := [{ kind := .prohibition, who := "covered employees", what := "solicit, accept, receive volunteer services for party candidate", refs := [⟨UsLaw.Cfr.T5.«s733.106», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s733.105», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "Solicit, accept, or receive uncompensated volunteer" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.106», "b/6", some 7⟩, rules := [{ kind := .prohibition, who := "covered employees", what := "solicit, accept, receive volunteer services from subordinate", refs := [⟨UsLaw.Cfr.T5.«s733.106», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s733.105», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "solicit, accept, or receive uncompensated volunteer" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.106», "b/7", some 8⟩, rules := [{ kind := .prohibition, who := "covered employees", what := "take active part on behalf of political party", refs := [⟨UsLaw.Cfr.T5.«s733.106», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s733.105», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s733.107», "", none⟩], quote := "Take an active part in other political" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.106», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.106», "c/1", some 10⟩, rules := [{ kind := .prohibition, who := "covered employee", what := "participate in political activities while on duty", refs := [⟨UsLaw.Cfr.T5.«s733.106», "c", some 9⟩], quote := "While he or she is on duty" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.106», "c/2", some 11⟩, rules := [{ kind := .prohibition, who := "covered employee", what := "participate in political activities while wearing official insignia", refs := [⟨UsLaw.Cfr.T5.«s733.106», "c", some 9⟩], quote := "While he or she is wearing a" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.106», "c/3", some 12⟩, rules := [{ kind := .prohibition, who := "covered employee", what := "participate in political activities in official Federal room", refs := [⟨UsLaw.Cfr.T5.«s733.106», "c", some 9⟩], quote := "While he or she is in any" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.106», "c/4", some 13⟩, rules := [{ kind := .prohibition, who := "covered employee", what := "participate in political activities using Government vehicle", refs := [⟨UsLaw.Cfr.T5.«s733.106», "c", some 9⟩], quote := "While using a Government-owned or leased" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.106», "d", some 14⟩, rules := [{ kind := .prohibition, who := "covered employee", what := "candidacy or service causing duty neglect or conflict", quote := "shall not result in neglect of, or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s733_107 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s733.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s733.107», "a", some 0⟩, rules := [{ kind := .power, who := "OPM", what := "specify designated locality for employee participation", cond := ["special or unusual circumstances", "in domestic interest of employees"], quote := "OPM may specify as a designated locality" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.107», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.107», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.107», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.107», "b", some 4⟩, rules := [{ kind := .duty, who := "General Counsel of OPM", what := "furnish documentation info supporting designation request upon request", quote := "Information as to the documentation required" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s733.107», "c", some 5⟩, rules := [{ kind := .effect, who := "specified municipalities and subdivisions", what := "designated under this section", quote := "The following municipalities and political subdivisions have" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s734_101 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.101», "", none⟩, rules := [{ kind := .definition, who := "Accept", what := "come into possession officially for candidate or party", quote := "Accept means to come into possession" },
-        { kind := .definition, who := "Candidate", what := "individual seeking nomination or election to elective office", quote := "Candidate means an individual who seeks nomination" },
-        { kind := .definition, who := "Campaign", what := "all acts to obtain majority or plurality votes", quote := "Campaign means all acts done by a" },
-        { kind := .definition, who := "Election", what := "primary, special, runoff, or general election", quote := "Election includes a primary, special, runoff, or" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.101», "1", some 0⟩, rules := [{ kind := .definition, who := "Employee", what := "individual employed or holding office in Executive agency", exc := ["President, Vice President, or uniformed services"], refs := [⟨UsLaw.Cfr.T5.«s734.101», "", none⟩], quote := "An Executive agency other than the General" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.101», "2", some 1⟩, rules := [{ kind := .definition, who := "Employee", what := "competitive service position not in an Executive agency", exc := ["President, Vice President, or uniformed services"], refs := [⟨UsLaw.Cfr.T5.«s734.101», "", none⟩], quote := "A position within the competitive service which" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.101», "3", some 2⟩, rules := [{ kind := .definition, who := "Employee", what := "individual in Postal Service or Postal Rate Commission", exc := ["President, Vice President, or uniformed services"], refs := [⟨UsLaw.Cfr.T5.«s734.101», "", none⟩], quote := "The United States Postal Service or the" },
-        { kind := .definition, who := "Employing office", what := "meaning given by covered agency head", quote := "Employing office shall have the meaning given" },
-        { kind := .duty, who := "agency or instrumentality", what := "identify appropriate employing offices through internal notice", quote := "Each agency or instrumentality shall provide notice" },
-        { kind := .definition, who := "Federal employee organization", what := "lawful nonprofit organization composed of Federal employees", quote := "Federal employee organization means any lawful nonprofit" },
-        { kind := .definition, who := "Federal labor organization", what := "organization defined in 5 U.S.C. 7103(a)(4)", refs := [⟨UsLaw.Usc.T5.«s7103», "a/4", some 19⟩], quote := "Federal labor organization means an organization defined" },
-        { kind := .definition, who := "Multicandidate political committee", what := "organization defined in 2 U.S.C. 441a(a)(4)", quote := "Multicandidate political committee means an organization defined" },
-        { kind := .definition, who := "Nonpartisan election", what := "election without party candidate or on ballot question", quote := "Nonpartisan election means" },
-        { kind := .definition, who := "Occasional", what := "occurring infrequently at irregular intervals without fixed scheme", quote := "Occasional means occurring infrequently, at irregular" },
-        { kind := .definition, who := "Office", what := "U.S. Office of Personnel Management", quote := "Office means the U.S. Office of" },
-        { kind := .definition, who := "On Duty", what := "pay status non-leave or representing Government officially", quote := "On Duty means the time period when" },
-        { kind := .definition, who := "Partisan", what := "related to a political party", quote := "Partisan when used as an adjective means" },
-        { kind := .definition, who := "Partisan political group", what := "organization affiliated with party, candidate, or partisan purpose", quote := "Partisan political group means any committee, club" },
-        { kind := .definition, who := "Partisan political office", what := "office for party candidate whose elector received votes", exc := ["office within political party or affiliate"], quote := "Partisan political office means any office for" },
-        { kind := .definition, who := "Person", what := "individual, government entity, corporation, company, or association", quote := "Person means an individual; a State, local" },
-        { kind := .definition, who := "Political Action Committee", what := "organization accepting contributions or expenditures to influence election", quote := "Political Action Committee means any committee, association" },
-        { kind := .definition, who := "Political activity", what := "activity toward success or failure of party or candidate", quote := "Political activity means an activity directed toward" },
-        { kind := .definition, who := "Political contribution", what := "gift, loan, or deposit of value for political purpose", quote := "Political contribution means any gift, subscription, loan" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.101», "3/a", some 3⟩, rules := [{ kind := .effect, who := "Political contribution", what := "includes agreements, third-party service compensation, personal services", refs := [⟨UsLaw.Cfr.T5.«s734.101», "3", some 2⟩], quote := "A political contribution includes" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.101», "3/b", some 4⟩, rules := [{ kind := .exemption, who := "Political contribution", what := "does not include value of uncompensated volunteer services", refs := [⟨UsLaw.Cfr.T5.«s734.101», "3", some 2⟩], quote := "A political contribution does not include the" },
-        { kind := .definition, who := "Political management", what := "direction or supervision of partisan group or campaign", quote := "Political management means the direction or supervision" },
-        { kind := .definition, who := "Political party", what := "national political party, State party, or affiliated organization", quote := "Political party means a national political party" },
-        { kind := .definition, who := "Political purpose", what := "objective of promoting or opposing party, candidate, or group", quote := "Political purpose means an objective of promoting" },
-        { kind := .definition, who := "Receive", what := "come into possession officially for candidate or party", quote := "Receive means to come into possession" },
-        { kind := .definition, who := "Recurrent", what := "occurring frequently, or periodically on regular basis", quote := "Recurrent means occurring frequently, or periodically" },
-        { kind := .definition, who := "Room or building occupied in discharge of official duties", what := "federally owned or leased official space; excludes residence areas", quote := "Room or building occupied in the discharge" },
-        { kind := .definition, who := "Solicit", what := "request expressly contribution to candidate, campaign, party, group", quote := "Solicit means to request expressly of another" },
-        { kind := .definition, who := "Subordinate", what := "employee relationship under supervisory authority, control, or direction", quote := "Subordinate refers to the relationship between two" },
-        { kind := .definition, who := "Uniformed services", what := "uniformed services as defined in 5 U.S.C. 2101(3)", refs := [⟨UsLaw.Usc.T5.«s2101», "3", some 2⟩], quote := "Uniformed services means uniformed services as defined" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s734_102 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.102», "a", some 0⟩, rules := [{ kind := .power, who := "United States Office of Special Counsel", what := "investigate, prosecute violations, and render advisory opinions", refs := [⟨UsLaw.Usc.T5.«s1212», "", none⟩, ⟨UsLaw.Usc.T5.«s1216», "", none⟩], quote := "exclusive authority to investigate allegations of political" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.102», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "requester", what := "request advice by letter to designated address", refs := [⟨UsLaw.Cfr.T5.«s734.102», "a", some 0⟩], quote := "By letter addressed to the Office of" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.102», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "requester", what := "request advice by telephone", refs := [⟨UsLaw.Cfr.T5.«s734.102», "a", some 0⟩], quote := "By telephone on (202) 254-3650" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.102», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "requester", what := "request advice by fax", refs := [⟨UsLaw.Cfr.T5.«s734.102», "a", some 0⟩], quote := "By fax on (202) 254-3700" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.102», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "requester", what := "request advice by email", refs := [⟨UsLaw.Cfr.T5.«s734.102», "a", some 0⟩], quote := "By email at Hatchact@osc.gov" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.102», "b", some 5⟩, rules := [{ kind := .power, who := "Merit Systems Protection Board", what := "determine violations and impose specified disciplinary penalties", amt := "civil penalty <= $1,000", refs := [⟨UsLaw.Usc.T5.«s1204», "", none⟩, ⟨UsLaw.Usc.T5.«s7326», "", none⟩], quote := "exclusive authority to determine whether a violation" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.102», "c", some 6⟩, rules := [{ kind := .power, who := "Office of Personnel Management", what := "issue regulations describing permitted and prohibited political activities", refs := [⟨UsLaw.Usc.T5.«s1103», "", none⟩, ⟨UsLaw.Usc.T5.«s1104», "", none⟩, ⟨UsLaw.Usc.T5.«s7325», "", none⟩], quote := "authorized to issue regulations describing the political" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s734_103 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.103», "a", some 0⟩, rules := [{ kind := .duty, who := "multicandidate political committee of Federal labor organization", what := "provide verifying information and identifying connection to Office", refs := [⟨UsLaw.Usc.T5.«s7103», "a/4", some 19⟩, ⟨UsLaw.Cfr.T5.«s734.103», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s734.103», "a/2", some 2⟩, ⟨UsLaw.Cfr.T5.«s734.103», "a/3", some 3⟩], quote := "must provide to the Office the following" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.103», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.103», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.103», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.103», "b", some 4⟩, rules := [{ kind := .duty, who := "multicandidate political committee of Federal employee organization", what := "provide verifying information, connection, and 1993 existence", refs := [⟨UsLaw.Cfr.T5.«s734.103», "b/1", some 5⟩, ⟨UsLaw.Cfr.T5.«s734.103», "b/2", some 6⟩, ⟨UsLaw.Cfr.T5.«s734.103», "b/3", some 7⟩], quote := "must provide to the Office the following" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.103», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.103», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.103», "b/3", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s734_104 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.104», "", none⟩, rules := [{ kind := .prohibition, who := "employing authorities", what := "impose further political proscriptions or restrictions on employees", exc := ["a", "b", "c", "d", "e"], quote := "No further proscriptions or restrictions may be" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.104», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.104», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.104», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.104», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.104», "e", some 4⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s734_201 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.201», "", none⟩, rules := [{ kind := .exemption, who := "employees in subpart D agencies and positions", what := "this subpart does not apply", quote := "This subpart does not apply to employees" }] }],
-    worded := [none] }
-
-noncomputable def c_s734_202 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.202», "", none⟩, rules := [{ kind := .permission, who := "employees", what := "take active part in political activities and campaigns", exc := ["expressly prohibited by law or this part"], quote := "Employees may take an active part in" }] }],
-    worded := [none] }
-
-noncomputable def c_s734_203 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.203», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.203», "a", some 0⟩, rules := [{ kind := .permission, who := "employee", what := "express opinion privately and publicly on political subjects", quote := "Express his or her opinion privately and" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.203», "b", some 1⟩, rules := [{ kind := .permission, who := "employee", what := "be politically active regarding nonpartisan questions", quote := "Be politically active in connection with a" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.203», "c", some 2⟩, rules := [{ kind := .permission, who := "employee", what := "participate in nonpartisan organizational activities", quote := "Participate in the nonpartisan activities of a" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.203», "d", some 3⟩, rules := [{ kind := .permission, who := "employee", what := "participate fully in public affairs", exc := ["prohibited by other Federal law", "compromises efficiency, integrity, or neutrality"], quote := "Participate fully in public affairs, except as" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s734_204 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.204»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.204», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.204», "a", some 0⟩, rules := [{ kind := .permission, who := "employee", what := "be member of and participate in political group", quote := "Be a member of a political party" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.204», "b", some 1⟩, rules := [{ kind := .permission, who := "employee", what := "serve as officer, committee member, or candidate", quote := "Serve as an officer of a political" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.204», "c", some 2⟩, rules := [{ kind := .permission, who := "employee", what := "attend and participate in party nominating caucuses", quote := "Attend and participate fully in the business" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.204», "d", some 3⟩, rules := [{ kind := .permission, who := "employee", what := "organize or reorganize political party or group", quote := "Organize or reorganize a political party organization" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.204», "e", some 4⟩, rules := [{ kind := .permission, who := "employee", what := "participate in political convention, rally, or gathering", quote := "Participate in a political convention, rally, or" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.204», "f", some 5⟩, rules := [{ kind := .permission, who := "employee", what := "serve as delegate, alternate, or proxy", quote := "Serve as a delegate, alternate, or proxy" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s734_205 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.205», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.205», "a", some 0⟩, rules := [{ kind := .permission, who := "employee", what := "display partisan political pictures, signs, stickers, badges, buttons", refs := [⟨UsLaw.Cfr.T5.«s734.306», "", none⟩], quote := "Display pictures, signs, stickers, badges" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.205», "b", some 1⟩, rules := [{ kind := .permission, who := "employee", what := "initiate or circulate partisan political nominating petition", refs := [⟨UsLaw.Cfr.T5.«s734.306», "", none⟩], quote := "Initiate or circulate a nominating petition" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.205», "c", some 2⟩, rules := [{ kind := .permission, who := "employee", what := "canvass for votes for partisan candidates", refs := [⟨UsLaw.Cfr.T5.«s734.306», "", none⟩], quote := "Canvass for votes in support" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.205», "d", some 3⟩, rules := [{ kind := .permission, who := "employee", what := "endorse or oppose partisan political candidates in media", refs := [⟨UsLaw.Cfr.T5.«s734.306», "", none⟩], quote := "Endorse or oppose a partisan political" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.205», "e", some 4⟩, rules := [{ kind := .permission, who := "employee", what := "address gathering of political party or group", refs := [⟨UsLaw.Cfr.T5.«s734.306», "", none⟩], quote := "Address a convention, caucus, rally" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.205», "f", some 5⟩, rules := [{ kind := .permission, who := "employee", what := "take active part in managing political campaign", refs := [⟨UsLaw.Cfr.T5.«s734.306», "", none⟩], quote := "Take an active part in managing" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s734_206 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.206»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.206», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.206», "a", some 0⟩, rules := [{ kind := .permission, who := "employee", what := "register and vote in any election", quote := "Register and vote in any election" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.206», "b", some 1⟩, rules := [{ kind := .permission, who := "employee", what := "act as recorder, watcher, or challenger at polls", quote := "Act as recorder, watcher, challenger" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.206», "c", some 2⟩, rules := [{ kind := .permission, who := "employee", what := "serve as election judge or clerk", quote := "Serve as an election judge or" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.206», "d", some 3⟩, rules := [{ kind := .permission, who := "employee", what := "drive voters to polling places", quote := "Drive voters to polling places" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s734_207 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.207», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.207», "a", some 0⟩, rules := [{ kind := .permission, who := "employee", what := "run as independent candidate in covered partisan election", quote := "Run as an independent candidate" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.207», "b", some 1⟩, rules := [{ kind := .permission, who := "employee", what := "run as candidate in nonpartisan election", quote := "Run as a candidate in a" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s734_208 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.208»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.208», "a", some 0⟩, rules := [{ kind := .permission, who := "employee", what := "make political contribution to specified political entities", quote := "make a political contribution to" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.208», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.208», "b/1", some 2⟩, rules := [{ kind := .permission, who := "employee", what := "attend political fundraiser", refs := [⟨UsLaw.Cfr.T5.«s734.303», "", none⟩], quote := "Attend a political fundraiser" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.208», "b/2", some 3⟩, rules := [{ kind := .permission, who := "employee", what := "accept and receive political contributions in partisan election", refs := [⟨UsLaw.Cfr.T5.«s734.303», "", none⟩], quote := "Accept and receive political contributions" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.208», "b/3", some 4⟩, rules := [{ kind := .permission, who := "employee", what := "solicit, accept, or receive uncompensated volunteer services", refs := [⟨UsLaw.Cfr.T5.«s734.303», "", none⟩], quote := "Solicit, accept, or receive uncompensated" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.208», "b/4", some 5⟩, rules := [{ kind := .permission, who := "employee", what := "solicit, accept, or receive political contributions", cond := ["b/4/i", "b/4/ii", "b/4/iii"], refs := [⟨UsLaw.Cfr.T5.«s734.303», "", none⟩], quote := "Solicit, accept, or receive political" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.208», "b/4/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.208», "b/4/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.208», "b/4/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.208», "c", some 9⟩, rules := [{ kind := .permission, who := "employee", what := "make financial contribution to PAC through voluntary allotment", cond := ["agency head permits such allotments"], refs := [⟨UsLaw.Cfr.T5.«s734.306», "", none⟩, ⟨UsLaw.Cfr.T5.«s550.311», "b", some 8⟩], quote := "make a financial contribution to a" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.208», "d", some 10⟩, rules := [{ kind := .permission, who := "employee", what := "process direct deposit forms for voluntary PAC allotments", refs := [⟨UsLaw.Cfr.T5.«s550.311», "b", some 8⟩], quote := "process the completed direct deposit forms" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s734_301 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.301», "", none⟩, rules := [{ kind := .exemption, who := "employee in subpart D agencies or positions", what := "subpart C does not apply", quote := "This subpart does not apply to" }] }],
-    worded := [none] }
-
-noncomputable def c_s734_302 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.302»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.302», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employee", what := "not use official authority to interfere with election", quote := "may not use his or her" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.302», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.302», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "employee", what := "not use official title while participating in political activity", refs := [⟨UsLaw.Cfr.T5.«s734.302», "a", some 0⟩], quote := "Using his or her official title" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.302», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "employee", what := "not use authority to coerce political activity participation", refs := [⟨UsLaw.Cfr.T5.«s734.302», "a", some 0⟩], quote := "Using his or her authority to" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.302», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "employee", what := "not solicit, accept, or receive uncompensated volunteer services from subordinate", refs := [⟨UsLaw.Cfr.T5.«s734.302», "a", some 0⟩], quote := "Soliciting, accepting, or receiving uncompensated" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s315.702», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "recommend to OPM converting employee after 1 year satisfactory", refs := [⟨UsLaw.Cfr.T5.«s316.601», "", none⟩], quote := "An agency may recommend to OPM" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.702», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.702», "b/1", some 2⟩, rules := [{ kind := .effect, who := "employee", what := "becomes career-conditional employee upon OPM approval", exc := ["b/2"], refs := [⟨UsLaw.Cfr.T5.«s315.702», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.702», "b/2", some 3⟩, rules := [{ kind := .effect, who := "employee", what := "becomes career employee upon completing service requirement or exception", refs := [⟨UsLaw.Cfr.T5.«s315.702», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "A career employee when he has" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.702», "c", some 4⟩, rules := [{ kind := .effect, who := "converted person", what := "acquires competitive status automatically on conversion", quote := "acquires a competitive status automatically on" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s734_303 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.303»,
+noncomputable def c_s315_703 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.703»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.303», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.303», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employee", what := "not knowingly personally solicit, accept, or receive political contribution", exc := ["specified in § 734.208(b)"], refs := [⟨UsLaw.Cfr.T5.«s734.208», "b", some 1⟩], quote := "Personally solicit, accept or receive" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.303», "b", some 1⟩, rules := [{ kind := .prohibition, who := "employee", what := "not knowingly personally solicit political contributions in speech at fundraiser", quote := "Personally solicit political contributions in" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.303», "c", some 2⟩, rules := [{ kind := .prohibition, who := "employee", what := "not knowingly allow official title used with fundraising", quote := "Allow his or her official title" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.303», "d", some 3⟩, rules := [{ kind := .prohibition, who := "employee", what := "not knowingly solicit, accept, or receive volunteer services from subordinate", quote := "Solicit, accept, or receive uncompensated" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T5.«s315.703», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "convert employee to career or career-conditional employment", cond := ["a/1", "a/2", "a/3", "a/4", "a/5"], quote := "may be converted to career" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.703», "a/1", some 1⟩, rules := [{ kind := .effect, who := "employee", what := "certificate or register reconstruction confirms reach", quote := "was included on an appropriate certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.703», "a/2", some 2⟩, rules := [{ kind := .effect, who := "register", what := "register used for career appointments when reached", quote := "was being used for career" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.703», "a/3", some 3⟩, rules := [{ kind := .effect, who := "employee", what := "continuous employment maintained since being reached", quote := "continuously employed since being reached" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.703», "a/4", some 4⟩, rules := [{ kind := .effect, who := "agency", what := "conversion initiated before expiration or continuous service", quote := "Conversion is initiated either before" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.703», "a/5", some 5⟩, rules := [{ kind := .effect, who := "OPM or agency", what := "reasons determined for passover of preference eligible", cond := ["nonpreference eligible reached after February 1 1955"], quote := "determines that satisfactory reasons existed" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.703», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.703», "b/1", some 7⟩, rules := [{ kind := .effect, who := "converted employee", what := "employee becomes career-conditional employee", exc := ["b/2"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.703», "b/2", some 8⟩, rules := [{ kind := .effect, who := "converted employee", what := "employee becomes career employee", cond := ["completed service requirement or excepted under 315.201(c)"], refs := [⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.703», "c", some 9⟩, rules := [{ kind := .effect, who := "converted employee", what := "employee acquires competitive status on completing probation", quote := "acquires a competitive status automatically" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s734_304 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.304»,
+noncomputable def c_s315_704 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.704»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.304», "", none⟩, rules := [{ kind := .prohibition, who := "employee", what := "not run for nomination or candidate for partisan political office", exc := ["specified in § 734.207"], refs := [⟨UsLaw.Cfr.T5.«s734.207», "", none⟩], quote := "may not run for the nomination" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T5.«s315.704», "a", some 0⟩, rules := [{ kind := .right, who := "qualifying employee", what := "entitled to conversion to career employment", cond := ["a/1", "a/2", "a/3"], exc := ["serving under overseas limited appointment", "position above GS-15 or equivalent"], when := "serving after February 7 1968", quote := "acquire competitive status and are entitled" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.704», "a/1", some 1⟩, rules := [{ kind := .effect, who := "employee", what := "completes 3 years qualifying service", quote := "Complete a total of at least" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.704», "a/2", some 2⟩, rules := [{ kind := .effect, who := "employee", what := "renders 12 months satisfactory service before conversion", quote := "Have rendered satisfactory service for" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.704», "a/3", some 3⟩, rules := [{ kind := .effect, who := "employee", what := "meets qualification requirements and career eligibility", quote := "Meet applicable qualification requirements for" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.704», "b/1", some 5⟩, rules := [{ kind := .effect, who := "military period", what := "military absence period is creditable", cond := ["reemployed within 120 days under honorable conditions"], refs := [⟨UsLaw.Cfr.T5.«s315.704», "a", some 0⟩], quote := "is creditable" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.704», "b/2", some 6⟩, rules := [{ kind := .duty, who := "OPM", what := "publish creditable employment conditions in manuals", refs := [⟨UsLaw.Cfr.T5.«s315.704», "a", some 0⟩], quote := "The Office shall publish in" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.704», "c", some 7⟩, rules := [{ kind := .duty, who := "employing agency", what := "terminate non-qualifying employee within 90 days", refs := [⟨UsLaw.Cfr.T5.«s315.704», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.704», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s315.704», "a/2", some 2⟩, ⟨UsLaw.Cfr.T5.«s315.704», "a/3", some 3⟩], quote := "An employing agency shall terminate" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.704», "d", some 8⟩, rules := [{ kind := .permission, who := "employing agency", what := "effect conversion retroactive to requirement date", cond := ["non-conversion caused by administrative error"], refs := [⟨UsLaw.Cfr.T5.«s315.704», "a/1", some 1⟩], quote := "may effect the employee's conversion" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s734_305 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.305»,
+noncomputable def c_s315_705 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.705»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.305», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employee", what := "not knowingly solicit or discourage political participation of pending applicant", quote := "knowingly solicit or discourage the participation" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.305», "b", some 1⟩, rules := [{ kind := .prohibition, who := "employee", what := "not knowingly solicit or discourage political participation of audit subject", quote := "knowingly solicit or discourage the participation" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.305», "c", some 2⟩, rules := [{ kind := .power, who := "agency or instrumentality", what := "determine when matter is pending and ongoing within employing offices", quote := "determine when a matter is pending" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s315.705», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "convert employee after approved education or training", when := "within 90 calendar days", quote := "An agency shall convert the employment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.705», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employing agency", what := "convert employee completing service and training programs", when := "within 30 calendar days", quote := "the employing agency shall convert his" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.705», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.705», "b/1", some 4⟩, rules := [{ kind := .effect, who := "converted employee", what := "employee becomes career-conditional employee", exc := ["b/2"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.705», "b/2", some 5⟩, rules := [{ kind := .effect, who := "converted employee", what := "employee becomes career employee", cond := ["completed service requirement or excepted under 315.201(c)"], refs := [⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.705», "c", some 6⟩, rules := [{ kind := .effect, who := "converted employee", what := "acquires competitive status automatically on conversion", quote := "acquires a competitive status automatically" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s315_706 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.706»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.706», "a", some 0⟩, rules := [{ kind := .power, who := "OPM", what := "convert nonpermanent DOE employee to career or career-conditional", cond := ["recommended by DOE", "performing continuing functions"], quote := "may be converted to career" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.706», "b", some 1⟩, rules := [{ kind := .effect, who := "converted employee", what := "employee becomes career-conditional employee", exc := ["completed service requirement for career tenure"], quote := "become career-conditional employees unless" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.706», "c", some 2⟩, rules := [{ kind := .effect, who := "converted employee", what := "acquires competitive status automatically", quote := "acquires competitive status automatically" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s734_306 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.306»,
+noncomputable def c_s315_707 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.707»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.306», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.306», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "employee", what := "not participate in political activities while on duty", refs := [⟨UsLaw.Cfr.T5.«s734.306», "b", some 5⟩], quote := "While he or she is on" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.306», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "employee", what := "not participate in political activities while wearing uniform or identifying insignia", refs := [⟨UsLaw.Cfr.T5.«s734.306», "b", some 5⟩], quote := "While he or she is wearing" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.306», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "employee", what := "not participate in political activities in official room or building", refs := [⟨UsLaw.Cfr.T5.«s734.306», "b", some 5⟩], quote := "While he or she is in" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.306», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "employee", what := "not participate in political activities while using Government or official vehicle", refs := [⟨UsLaw.Cfr.T5.«s734.306», "b", some 5⟩], quote := "While using a Government-owned or leased" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.306», "b", some 5⟩, rules := [{ kind := .exemption, who := "employees covered under subpart E", what := "paragraph (a) prohibitions do not apply", refs := [⟨UsLaw.Cfr.T5.«s734.306», "a", some 0⟩], quote := "prohibitions in paragraph (a) of this" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T5.«s315.707», "a/1", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "convert eligible disabled veteran to career appointment", cond := ["meets a/2 conditions", "meets OPM qualification and probation requirements"], quote := "may convert the employment of" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.707», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.707», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "disabled veteran", what := "eligible if military retired with 30-plus percent disability", quote := "Have been retired from active" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.707», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "disabled veteran", what := "eligible if rated 30-plus percent compensable disability", quote := "Have been rated by the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.707», "a/2/iii", some 5⟩, rules := [{ kind := .effect, who := "disabled veteran", what := "eligible if rated during preceding qualifying appointment", quote := "Have been so rated by" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.707», "b/1", some 7⟩, rules := [{ kind := .effect, who := "converted person", what := "person becomes career-conditional employee", exc := ["b/2"], refs := [⟨UsLaw.Cfr.T5.«s315.707», "a", some 0⟩], quote := "becomes a career-conditional employee" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.707», "b/2", some 8⟩, rules := [{ kind := .effect, who := "converted person", what := "person becomes career employee", cond := ["excepted under 315.201(c)"], refs := [⟨UsLaw.Cfr.T5.«s315.707», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "becomes a career employee if" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.707», "c", some 9⟩, rules := [{ kind := .effect, who := "converted person", what := "acquires competitive status on completion of probation", refs := [⟨UsLaw.Cfr.T5.«s315.707», "a", some 0⟩], quote := "acquires a competitive status automatically" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9] }
 
-noncomputable def c_s734_307 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.307»,
+noncomputable def c_s315_709 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.709»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.307», "", none⟩, rules := [{ kind := .effect, who := "employee spouse or family member of candidate", what := "subject to same prohibitions as other covered employees", quote := "subject to the same prohibitions as" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T5.«s315.709», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "convert employee appointed under 213.3102(u) to career", cond := ["a/1", "a/2", "a/3", "a/4"], refs := [⟨UsLaw.Cfr.T5.«s213.3102», "u", some 32⟩], quote := "may have his or her appointment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.709», "a/1", some 1⟩, rules := [{ kind := .effect, who := "employee", what := "completes 2 years satisfactory nontemporary service", refs := [⟨UsLaw.Cfr.T5.«s213.3102», "u", some 32⟩], quote := "Completes 2 or more years" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.709», "a/2", some 2⟩, rules := [{ kind := .effect, who := "supervisor", what := "recommends employee for conversion", quote := "Is recommended for such conversion" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.709», "a/3", some 3⟩, rules := [{ kind := .effect, who := "employee", what := "meets career appointment requirements except competition and medical", quote := "Meets all requirements and conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.709», "a/4", some 4⟩, rules := [{ kind := .effect, who := "employee", what := "converted without break in service of one workday", quote := "Is converted without a break" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.709», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.709», "b/1", some 6⟩, rules := [{ kind := .effect, who := "converted employee", what := "employee becomes career-conditional employee", exc := ["b/2"], refs := [⟨UsLaw.Cfr.T5.«s315.709», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.709», "b/2", some 7⟩, rules := [{ kind := .effect, who := "converted employee", what := "employee becomes career employee", cond := ["completed service requirement or excepted under 315.201(c)"], refs := [⟨UsLaw.Cfr.T5.«s315.709», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s213.3102», "u", some 32⟩, ⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.709», "c", some 8⟩, rules := [{ kind := .effect, who := "converted person", what := "acquires competitive status automatically on conversion", quote := "acquires a competitive status automatically" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s734_401 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.401»,
+noncomputable def c_s315_710 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.710»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart D", what := "applies to employees in listed agencies and positions", refs := [⟨UsLaw.Cfr.T5.«s734.401», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/2", some 2⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/3", some 3⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/4", some 4⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/5", some 5⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/6", some 6⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/7", some 7⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/8", some 8⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/9", some 9⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/10", some 10⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/11", some 11⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/12", some 12⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/13", some 13⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/14", some 14⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/15", some 15⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/16", some 16⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/17", some 17⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/18", some 18⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/19", some 19⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/20", some 20⟩, ⟨UsLaw.Cfr.T5.«s734.401», "a/21", some 21⟩], quote := "This subpart applies to employees in" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/10", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/11", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/12", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/13", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/14", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/15", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/16", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/17", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/18", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/19", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/20", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "a/21", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "b", some 22⟩, rules := [{ kind := .exemption, who := "PAS appointee in described agencies and positions", what := "excluded from coverage under subpart D", refs := [⟨UsLaw.Cfr.T5.«s734.401», "a", some 0⟩], quote := "excluded from coverage under this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.401», "c", some 23⟩, rules := [{ kind := .right, who := "employee covered under subpart D", what := "engage in political activity consistent with legal restrictions", quote := "free to engage in political activity" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+      { loc := ⟨UsLaw.Cfr.T5.«s315.710», "a", some 0⟩, rules := [{ kind := .duty, who := "OPM", what := "publish listing of PAC occupations", scope := "PAC occupations", quote := "OPM will publish a listing" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.710», "b", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "convert Schedule B employee to GS-9 appointment", cond := ["b/1", "b/2", "b/3", "b/4", "b/5"], refs := [⟨UsLaw.Cfr.T5.«s213.3202», "l", some 11⟩], quote := "may, but is not required" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.710», "b/1", some 2⟩, rules := [{ kind := .effect, who := "employee", what := "completes 1 year GS-7 Schedule B service", quote := "Complete at least 1 year" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.710», "b/2", some 3⟩, rules := [{ kind := .effect, who := "employee", what := "demonstrates performance warranting conversion at GS-9", quote := "Demonstrate performance that warrants conversion" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.710», "b/3", some 4⟩, rules := [{ kind := .effect, who := "employee", what := "meets requirements except competitive selection from register", quote := "Meet all requirements and conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.710», "b/4", some 5⟩, rules := [{ kind := .effect, who := "employee", what := "converted without break in service of workday", quote := "Are converted without a break" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.710», "b/5", some 6⟩, rules := [{ kind := .effect, who := "management", what := "conversion results from deliberate management decision", quote := "Are converted as a result" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.710», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.710», "c/1", some 8⟩, rules := [{ kind := .effect, who := "converted employee", what := "employee becomes career-conditional employee", exc := ["c/2"], refs := [⟨UsLaw.Cfr.T5.«s315.710», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.710», "c/2", some 9⟩, rules := [{ kind := .effect, who := "converted employee", what := "employee becomes career employee", cond := ["completed service requirement or excepted under 315.201(c)"], refs := [⟨UsLaw.Cfr.T5.«s315.710», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s213.3202», "l", some 11⟩, ⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.710», "d", some 10⟩, rules := [{ kind := .effect, who := "converted person", what := "acquires competitive status automatically on conversion", quote := "acquires a competitive status automatically" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s734_402 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.402»,
+noncomputable def c_s315_711 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.711»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.402», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.402», "a", some 0⟩, rules := [{ kind := .right, who := "employee covered under this subpart", what := "express individual opinion privately and publicly on political subjects and candidates", exc := ["activity performed in concert with political party, group, or candidate"], quote := "Express his or her opinion" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.402», "b", some 1⟩, rules := [{ kind := .right, who := "employee covered under this subpart", what := "display a political picture, sign, sticker, badge, or button", cond := ["displayed in accordance with § 734.406"], exc := ["activity performed in concert with political party, group, or candidate"], refs := [⟨UsLaw.Cfr.T5.«s734.406», "", none⟩], quote := "Display a political picture, sign" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.402», "c", some 2⟩, rules := [{ kind := .right, who := "employee covered under this subpart", what := "sign a political petition as an individual", exc := ["activity performed in concert with political party, group, or candidate"], quote := "Sign a political petition as an individual" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.402», "d", some 3⟩, rules := [{ kind := .right, who := "employee covered under this subpart", what := "be politically active regarding questions not identified with political parties", exc := ["activity performed in concert with political party, group, or candidate"], quote := "Be politically active in connection with" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.402», "e", some 4⟩, rules := [{ kind := .right, who := "employee covered under this subpart", what := "participate fully in public affairs", exc := ["prohibited by other Federal law", "compromises efficiency, integrity, or neutrality", "activity performed in concert with political party, group, or candidate"], quote := "Otherwise participate fully in public affairs" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T5.«s315.711», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "convert Schedule A reader interpreter or assistant", cond := ["a/1", "a/2"], quote := "may convert noncompetitively to career" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.711», "a/1", some 1⟩, rules := [{ kind := .effect, who := "assistant", what := "completes 1 year satisfactory service under appointment", refs := [⟨UsLaw.Cfr.T5.«s213.3102», "ll", some 61⟩], quote := "Who completed at least 1" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.711», "a/2", some 2⟩, rules := [{ kind := .effect, who := "agency", what := "position no longer necessary beyond management control", quote := "Whose employment in such a position" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.711», "b/1", some 4⟩, rules := [{ kind := .effect, who := "appointed person", what := "person becomes career-conditional employee", exc := ["b/2"], refs := [⟨UsLaw.Cfr.T5.«s315.711», "a", some 0⟩], quote := "becomes a career-conditional employee" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.711», "b/2", some 5⟩, rules := [{ kind := .effect, who := "appointed person", what := "person becomes career employee", cond := ["completed service requirement or excepted under 315.201(c)"], refs := [⟨UsLaw.Cfr.T5.«s315.711», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "becomes a career employee when" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.711», "c", some 6⟩, rules := [{ kind := .effect, who := "appointed person", what := "acquires competitive status automatically on appointment", refs := [⟨UsLaw.Cfr.T5.«s315.711», "a", some 0⟩], quote := "acquires a competitive status automatically" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
 
-noncomputable def c_s734_403 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.403»,
+noncomputable def c_s315_713 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.713»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.403», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.403», "a", some 0⟩, rules := [{ kind := .right, who := "employee covered under this subpart", what := "register and vote in any election", quote := "Register and vote in any election" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.403», "b", some 1⟩, rules := [{ kind := .right, who := "employee covered under this subpart", what := "take an active part in a nonpartisan election", quote := "Take an active part, as a candidate" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.403», "c", some 2⟩, rules := [{ kind := .right, who := "employee covered under this subpart", what := "serve as election judge or clerk performing nonpartisan duties", quote := "Serve as an election judge or clerk" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s734_404 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.404»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.404», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.404», "a/1", some 1⟩, rules := [{ kind := .right, who := "employee covered under this subpart", what := "participate in nonpartisan activities of civic, community, social, or labor organizations", quote := "Participate in the nonpartisan activities" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.404», "a/2", some 2⟩, rules := [{ kind := .right, who := "employee covered under this subpart", what := "be a member of and participate in political party activities", cond := ["consistent with other Federal law"], quote := "Be a member of a political party" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.404», "a/3", some 3⟩, rules := [{ kind := .right, who := "employee covered under this subpart", what := "attend a political gathering, convention, rally, or fund-raising function", quote := "Attend a political convention, rally" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.404», "a/4", some 4⟩, rules := [{ kind := .right, who := "employee covered under this subpart", what := "make financial contributions to political parties, groups, or partisan candidate committees", quote := "Make a financial contribution to a political" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.404», "b", some 5⟩, rules := [{ kind := .permission, who := "employee covered under this subpart", what := "make financial contribution to political action committee through voluntary allotment", cond := ["agency head permits such allotments", "in accordance with § 734.406"], refs := [⟨UsLaw.Cfr.T5.«s734.406», "", none⟩, ⟨UsLaw.Cfr.T5.«s550.311», "b", some 8⟩], quote := "may make a financial contribution" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.404», "c", some 6⟩, rules := [{ kind := .permission, who := "covered payroll official", what := "process completed direct deposit forms for permitted voluntary PAC allotments", refs := [⟨UsLaw.Cfr.T5.«s550.311», "b", some 8⟩], quote := "may process the completed direct deposit" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s315.713», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "convert Pathways Participants without further competition", cond := ["a/1 or a/2"], scope := "competitive service", quote := "may convert to a career" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.713», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Intern", what := "completed Internship Program and meets conversion eligibility", quote := "satisfactorily completed the Internship Program" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.713», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Recent Graduate", what := "completed Recent Graduates Program and conversion eligibility", quote := "satisfactorily completed the Recent Graduates" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.713», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.713», "b/1", some 4⟩, rules := [{ kind := .effect, who := "converted employee", what := "employee becomes career-conditional employee", exc := ["b/2"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.713», "b/2", some 5⟩, rules := [{ kind := .effect, who := "converted employee", what := "employee becomes career employee", cond := ["completed service requirement or excepted under 315.201(c)"], refs := [⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.713», "c", some 6⟩, rules := [{ kind := .effect, who := "Pathways Participant", what := "acquires competitive status upon completion of probation", scope := "competitive service", quote := "acquires competitive status upon completion" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s734_405 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.405»,
+noncomputable def c_s315_714 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.714»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.405», "", none⟩, rules := [{ kind := .permission, who := "covered employee spouse or family member of candidate", what := "appear in family photographs in political advertisements and attend political functions", quote := "may appear in photographs of the" },
-        { kind := .prohibition, who := "covered employee spouse or family member of candidate", what := "distribute campaign literature or solicit, accept, or receive political contributions", quote := "may not distribute campaign literature" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s315.714», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.714», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "convert post-secondary student from time-limited appointment", quote := "may convert to a career" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.714», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.714», "b/1", some 2⟩, rules := [{ kind := .effect, who := "student", what := "completed baccalaureate or graduate degree study", quote := "Have completed the course of" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.714», "b/2", some 3⟩, rules := [{ kind := .effect, who := "student", what := "completed at least 640 hours employment", amt := ">= 640 hours", refs := [⟨UsLaw.Cfr.T5.«s316.902», "", none⟩], quote := "completed not less than 640" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.714», "b/3", some 4⟩, rules := [{ kind := .effect, who := "student", what := "meets OPM qualification standards for conversion position", quote := "Meet the OPM qualification standards" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.714», "b/4", some 5⟩, rules := [{ kind := .effect, who := "student", what := "meets time-in-grade requirements", quote := "Meet the time-in-grade requirements in" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.714», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.714», "c/1", some 7⟩, rules := [{ kind := .effect, who := "converted employee", what := "employee becomes career-conditional employee", exc := ["c/2"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.714», "c/2", some 8⟩, rules := [{ kind := .effect, who := "converted employee", what := "employee becomes career employee", cond := ["completed service requirement or excepted under 315.201(c)"], refs := [⟨UsLaw.Cfr.T5.«s315.201», "c", some 43⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.714», "d", some 9⟩, rules := [{ kind := .effect, who := "post-secondary student", what := "acquires competitive status on completing probation", refs := [⟨UsLaw.Cfr.T5.«s11.2», "", none⟩, ⟨UsLaw.Cfr.T5.«s11.4», "", none⟩, ⟨UsLaw.Cfr.T5.«s11.5», "", none⟩], quote := "acquires competitive status upon completion" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s315_725 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.725»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.725», "", none⟩, rules := [{ kind := .effect, who := "disqualified applicant", what := "appointment disqualification grounds also disqualify for conversion", scope := "this subpart", quote := "which would disqualify an applicant" }] }],
     worded := [none] }
 
-noncomputable def c_s734_406 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.406»,
+noncomputable def c_s315_901 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.901»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.406», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.406», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "participate in political activities while on duty", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.406», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "participate in political activities while wearing official identifying uniform, badge, or insignia", quote := "While he or she is wearing" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.406», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "participate in political activities in rooms or buildings occupied for official duties", quote := "While he or she is in" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.406», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "participate in political activities while using Government vehicles or vehicles for official duties", quote := "While using a Government-owned or leased" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.406», "b", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s734_407 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.407»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.407», "", none⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "use official authority or influence to interfere with or affect election results", quote := "may not use his or her official" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s315.901», "", none⟩, rules := [{ kind := .purpose, who := "OPM", what := "regulations implement statutory supervisory managerial probation requirements", refs := [⟨UsLaw.Usc.T5.«s3321», "", none⟩], quote := "This subpart contains OPM regulations" }] }],
     worded := [none] }
 
-noncomputable def c_s734_408 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.408»,
+noncomputable def c_s315_902 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.902»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.408», "", none⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "take an active part in political management or political campaigns", exc := ["permitted by subpart D of this part"], quote := "may not take an active part" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s315.902», "", none⟩, rules := [{ kind := .definition, who := "supervisory position and managerial position", what := "meanings given by General Schedule Supervisory Guide", scope := "this subpart", quote := "have the meaning given them" }] }],
     worded := [none] }
 
-noncomputable def c_s734_409 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.409»,
+noncomputable def c_s315_903 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.903»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.409», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.409», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "serve as or be candidate for officer or committee member of party", quote := "Serve as an officer of a" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.409», "b", some 1⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "organize or reorganize a political party organization or partisan political group", quote := "Organize or reorganize a political party" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.409», "c", some 2⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "serve as a delegate, alternate, or proxy to political party convention", quote := "Serve as a delegate, alternate, or" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.409», "d", some 3⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "address party gathering in support/opposition to candidates in concert with them", quote := "Address a convention, caucus, rally" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T5.«s315.903», "", none⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to non-time-limited competitive positions | permission: agencies may apply to time-limited; unless: Senior Executive Service", quote := "This subpart applies to appointments" }] }],
+    worded := [none] }
 
-noncomputable def c_s734_410 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.410»,
+noncomputable def c_s315_904 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.904»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.410», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.410», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "solicit, accept, or receive political contributions", quote := "Solicit, accept, or receive political" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.410», "b", some 1⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "organize, sell tickets to, promote, or actively participate in partisan fundraising", quote := "Organize, sell tickets to, promote" }] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T5.«s315.904», "a", some 0⟩, rules := [{ kind := .duty, who := "employee", what := "serve agency-prescribed probationary period upon initial appointment", quote := "required to serve a probationary" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.904», "b", some 1⟩, rules := [{ kind := .duty, who := "employee", what := "complete single supervisory and single managerial probation | permission: agency may except experienced supervisor from manager probation", quote := "required to complete a single" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.904», "c", some 2⟩, rules := [{ kind := .exemption, who := "serving supervisory or managerial employees", what := "exempt from requirement upon effective date", exc := ["supervisors assigned to managerial positions required by agency"], quote := "are exempt from its provisions" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s734_411 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.411»,
+noncomputable def c_s315_905 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.905»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.411», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.411», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "actively manage campaign of candidate for partisan political or party office", quote := "Take an active part in managing" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.411», "b", some 1⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "campaign for partisan political office", quote := "Campaign for partisan political office" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.411», "c", some 2⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "canvass for votes regarding candidates if done in concert with them", quote := "Canvass for votes in support of" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.411», "d", some 3⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "endorse or oppose candidates in media if done in concert with them", quote := "Endorse or oppose a candidate for" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.411», "e", some 4⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "initiate or circulate a partisan nominating petition", quote := "Initiate or circulate a partisan nominating" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T5.«s315.905», "", none⟩, rules := [{ kind := .power, who := "head of each agency", what := "determine length of supervisory managerial probationary period", quote := "authority to determine the length" }] }],
+    worded := [none] }
 
-noncomputable def c_s734_412 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.412»,
+noncomputable def c_s315_906 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.906»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.412», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.412», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "be a candidate for partisan political office", quote := "Be a candidate for partisan political" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.412», "b", some 1⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "act as polling place officer in concert with party, group, or candidate", quote := "Act as recorder, watcher, challenger" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.412», "c", some 2⟩, rules := [{ kind := .prohibition, who := "employee covered under this subpart", what := "drive voters to polling places in concert with party, group, or candidate", quote := "Drive voters to polling places in" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T5.«s315.906», "a", some 0⟩, rules := [{ kind := .effect, who := "employee", what := "prior service counts toward new probation", cond := ["reassigned transferred or promoted during probation"], quote := "counts toward completion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.906», "b", some 1⟩, rules := [{ kind := .effect, who := "employee service", what := "supervisory or managerial details or promotions creditable", exc := ["service in nonsupervisory or nonmanagerial position"], quote := "creditable toward completion of probation" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.906», "c", some 2⟩, rules := [{ kind := .effect, who := "nonpay status", what := "nonpay status creditable up to 22 days", exc := ["compensable injury or military duty fully creditable"], amt := "<= 22 workdays", quote := "creditable up to a total" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.906», "d", some 3⟩, rules := [{ kind := .effect, who := "prior service", what := "performance-separated probationary service not creditable on reappointment", quote := "does not count toward completion" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.906», "e", some 4⟩, rules := [{ kind := .effect, who := "temporary service", what := "temporary supervisory service creditable under agency policy", quote := "creditable as determined by agency" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s734_413 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.413»,
+noncomputable def c_s315_907 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.907»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.413», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employee of the Federal Election Commission", what := "request, receive, or give political contributions to employees, Members, or uniformed officers", quote := "may not request or receive from" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.413», "b", some 1⟩, rules := [{ kind := .exemption, who := "PAS appointee to the Federal Election Commission", what := "prohibition in § 734.413(a)", refs := [⟨UsLaw.Cfr.T5.«s734.413», "a", some 0⟩], quote := "does not cover employee of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s315.907», "a", some 0⟩, rules := [{ kind := .right, who := "unsuccessful probationary employee", what := "entitled to agency position of no lower grade", exc := ["b"], quote := "entitled to be assigned, except" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.907», "b", some 1⟩, rules := [{ kind := .right, who := "demoted employee", what := "entitled to assignment at probation grade and pay", refs := [⟨UsLaw.Cfr.T5.«s315.904», "", none⟩], quote := "entitled to be assigned to" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.907», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "notify employee in writing of assignment", refs := [⟨UsLaw.Cfr.T5.«s315.907», "", none⟩], quote := "The agency must notify the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s315_908 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.908»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s315.908», "a", some 0⟩, rules := [{ kind := .prohibition, who := "assigned employee", what := "no right of appeal under subpart", scope := "this subpart", quote := "has no appeal right" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.908», "b", some 1⟩, rules := [{ kind := .right, who := "employee alleging political or marital bias", what := "may appeal to OPM under part 751", scope := "this subpart", quote := "may appeal to the Office" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s734_501 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.501»,
+noncomputable def c_s315_909 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s315.909»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.501», "", none⟩, rules := [{ kind := .effect, who := "PAS-appointed employees", what := "subject to subparts B and C of part 734", exc := ["otherwise specified in part 734"], quote := "are subject to the provisions of" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s315.909», "a", some 0⟩, rules := [{ kind := .effect, who := "concurrent probation", what := "competitive appointment probation takes precedence over this subpart", quote := "the latter takes precedence and" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s315.909», "b", some 1⟩, rules := [{ kind := .effect, who := "demotion below former grade or other reasons", what := "governed by part 432 or 752 procedures", refs := [⟨UsLaw.Cfr.T5.«s751.101», "e", some 22⟩], quote := "governed by procedures under part" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s316_301 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.301», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "make term appointment for nonpermanent positions", amt := "1 to 4 years", quote := "may make a term appointment for a period" },
+        { kind := .permission, who := "agency", what := "extend appointments up to 4-year limit", amt := "up to 4 years", quote := "may extend appointments made for more than" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.301», "b", some 1⟩, rules := [{ kind := .power, who := "OPM", what := "authorize exceptions beyond 4-year limit", cond := ["extension is clearly justified and statutory"], quote := "OPM may authorize exceptions beyond the 4-year limit" },
+        { kind := .duty, who := "employing office", what := "initiate and send extension requests to OPM service center", quote := "must be initiated by the employing office" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.301», "c/1", some 3⟩, rules := [{ kind := .permission, who := "agency", what := "make term appointment to covered position", amt := "1 to 10 years", refs := [⟨UsLaw.Cfr.T5.«s316.301», "c/2", some 4⟩], quote := "may make a term appointment for a period" },
+        { kind := .permission, who := "agency", what := "extend appointment to covered position up to 10-year limit", amt := "up to 10 years", quote := "may extend an appointment made for more" },
+        { kind := .duty, who := "agency", what := "state option to extend term appointment in vacancy announcement", quote := "vacancy announcement must state that the agency" },
+        { kind := .prohibition, who := "agency", what := "continue appointment longer than 10 years from initial appointment", amt := "10 years", quote := "No appointment made under this section may last" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.301», "c/2", some 4⟩, rules := [{ kind := .permission, who := "agency", what := "make term appointment to specified occupational series or groups", amt := "1 to 10 years", refs := [⟨UsLaw.Cfr.T5.«s316.301», "c/2/i", some 5⟩, ⟨UsLaw.Cfr.T5.«s316.301», "c/2/ii", some 6⟩, ⟨UsLaw.Cfr.T5.«s316.301», "c/2/iii", some 7⟩, ⟨UsLaw.Cfr.T5.«s316.301», "c/2/iv", some 8⟩, ⟨UsLaw.Cfr.T5.«s316.301», "c/2/v", some 9⟩, ⟨UsLaw.Cfr.T5.«s316.301», "c/2/vi", some 10⟩, ⟨UsLaw.Cfr.T5.«s316.301», "c/2/vii", some 11⟩, ⟨UsLaw.Cfr.T5.«s316.301», "c/2/viii", some 12⟩, ⟨UsLaw.Cfr.T5.«s316.301», "c/2/ix", some 13⟩], quote := "may make a term appointment for more" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.301», "c/2/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.301», "c/2/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.301», "c/2/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.301», "c/2/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.301», "c/2/v", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.301», "c/2/vi", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.301», "c/2/vii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.301», "c/2/viii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.301», "c/2/ix", some 13⟩, rules := [] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s316_302 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.302»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.302», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "make term appointment using competitive or direct-hire procedures", quote := "may make a term appointment under part 332" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.302», "b", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "give noncompetitive term appointment to qualified eligible individual", refs := [⟨UsLaw.Cfr.T5.«s316.302», "b/1", some 2⟩, ⟨UsLaw.Cfr.T5.«s316.302», "b/2", some 3⟩, ⟨UsLaw.Cfr.T5.«s316.302», "b/3", some 4⟩, ⟨UsLaw.Cfr.T5.«s316.302», "b/4", some 5⟩, ⟨UsLaw.Cfr.T5.«s316.302», "b/5", some 6⟩, ⟨UsLaw.Cfr.T5.«s316.302», "b/6", some 7⟩, ⟨UsLaw.Cfr.T5.«s316.302», "b/7", some 8⟩, ⟨UsLaw.Cfr.T5.«s316.302», "b/8", some 9⟩], quote := "may give a noncompetitive term appointment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.302», "b/1", some 2⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive term appointment through reinstatement eligibility", refs := [⟨UsLaw.Cfr.T5.«s315.401», "", none⟩], quote := "Reinstatement under § 315.401 of this chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.302», "b/2", some 3⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive term appointment through VRA eligibility", refs := [⟨UsLaw.Cfr.T5.«s307.103», "", none⟩], quote := "Veterans recruitment appointment (VRA) under § 307.103" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.302», "b/3", some 4⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive term appointment through career-conditional appointment eligibility", refs := [⟨UsLaw.Cfr.T5.«s315.601», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.604», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.605», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.606», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.607», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.608», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.609», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.612», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.711», "", none⟩], quote := "Career-conditional appointment under § 315.601" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.302», "b/4", some 5⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive term appointment under 5 USC 3112", refs := [⟨UsLaw.Usc.T5.«s3112», "", none⟩], quote := "Appointment under 5 U.S.C. 3112" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.302», "b/5", some 6⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive term appointment under 31 USC 732(g)", refs := [⟨UsLaw.Usc.T31.«s732», "g", some 44⟩], quote := "Appointment under 31 U.S.C. 732(g)" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.302», "b/6", some 7⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive term appointment under 28 USC 602", refs := [⟨UsLaw.Usc.T28.«s602», "", none⟩], quote := "Appointment under 28 U.S.C. 602" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.302», "b/7", some 8⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive reappointment to same agency position", refs := [⟨UsLaw.Cfr.T5.«s316.301», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s316.301», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s316.301», "c", some 2⟩], quote := "Reappointment on the basis of having left" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.302», "b/8", some 9⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive conversion from temporary appointment", quote := "Conversion in the same agency from a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.302», "c", some 10⟩, rules := [{ kind := .right, who := "term employee", what := "receive extension of appointment despite loss of noncompetitive eligibility", refs := [⟨UsLaw.Cfr.T5.«s316.301», "", none⟩], quote := "eligible for an extension of their appointment" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s316_303 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.303», "a", some 0⟩, rules := [{ kind := .prohibition, who := "term employee", what := "acquire competitive status based on term appointment", quote := "does not acquire a competitive status" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.303», "b", some 1⟩, rules := [{ kind := .effect, who := "employment of a term employee", what := "ends automatically upon expiration of term appointment", exc := ["separated earlier in accordance with chapter"], quote := "ends automatically on the expiration of his" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s316_304 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.304»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.304», "a", some 0⟩, rules := [{ kind := .effect, who := "first year of service of a term employee", what := "constitutes probationary period", amt := "1 year", refs := [⟨UsLaw.Cfr.T5.«s11.4», "", none⟩], quote := "is a probationary period regardless of the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.304», "b", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "terminate term employee at any time during probationary period", quote := "may terminate a term employee at any" },
+        { kind := .right, who := "term employee", what := "receive procedures prescribed under § 11.6", refs := [⟨UsLaw.Cfr.T5.«s11.6», "", none⟩], quote := "entitled to the procedures prescribed by the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s316_401 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.401», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "make temporary limited appointment for short-term or placement needs", refs := [⟨UsLaw.Cfr.T5.«s316.401», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s316.401», "a/2", some 2⟩, ⟨UsLaw.Cfr.T5.«s316.401», "a/3", some 3⟩], quote := "may make a temporary limited appointment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.401», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.401», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.401», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.401», "b", some 4⟩, rules := [{ kind := .duty, who := "supervisor of position", what := "certify employment need is temporary and meets limits", refs := [⟨UsLaw.Cfr.T5.«s316.401», "c/1", some 6⟩, ⟨UsLaw.Cfr.T5.«s316.401», "c/2", some 7⟩], quote := "must certify that the employment need is" },
+        { kind := .duty, who := "agency", what := "state reasons for temporary limited appointment on documenting form", quote := "must be stated on the form documenting" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.401», "c/1", some 6⟩, rules := [{ kind := .permission, who := "agency", what := "make temporary appointment for period not exceeding 1 year", amt := "up to 1 year", quote := "may make a temporary appointment for a" },
+        { kind := .permission, who := "agency", what := "extend temporary appointment up to maximum 1 additional year", amt := "up to 1 year", quote := "may be extended up to a maximum" },
+        { kind := .effect, who := "appointment to successor or same-duty position", what := "constitutes extension of original appointment", quote := "is considered to be an extension of" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.401», "c/2", some 7⟩, rules := [{ kind := .prohibition, who := "agency", what := "fill position by temporary appointment if filled 24 months in 3 years", amt := "24 months in 3 years", quote := "may not fill a position by temporary" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.401», "d/1", some 9⟩, rules := [{ kind := .permission, who := "agency", what := "make and extend temporary appointments for intermittent or seasonal work", refs := [⟨UsLaw.Cfr.T5.«s316.401», "d/1/i", some 10⟩, ⟨UsLaw.Cfr.T5.«s316.401», "d/1/ii", some 11⟩], quote := "may make and extend temporary appointments" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.401», "d/1/i", some 10⟩, rules := [{ kind := .duty, who := "agency", what := "make appointments and extensions in increments of 1 year or less", amt := "1 year or less", quote := "Appointments and extensions are made in increments" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.401», "d/1/ii", some 11⟩, rules := [{ kind := .duty, who := "agency", what := "limit employment in position to less than 6 months per service year", amt := "less than 1,040 hours", quote := "totals less than 6 months (1,040" },
+        { kind := .permission, who := "agency", what := "employ individual for training up to 120 days or 2 weeks yearly", amt := "up to 120 days", quote := "may be employed for training for up" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.401», "d/2", some 12⟩, rules := [{ kind := .power, who := "OPM", what := "authorize exceptions to temporary time limits for unusual circumstances", quote := "OPM will authorize exceptions to the limits" },
+        { kind := .duty, who := "agency", what := "submit agencywide exception requests at headquarters level", quote := "must be made by an official at" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s316_402 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.402»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.402», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "make temporary appointment under competitive or direct-hire procedures", refs := [⟨UsLaw.Cfr.T5.«s316.401», "", none⟩], quote := "may make a temporary appointment under part" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.402», "b", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "give noncompetitive temporary appointment to qualified eligible individual", refs := [⟨UsLaw.Cfr.T5.«s316.401», "", none⟩, ⟨UsLaw.Cfr.T5.«s316.402», "b/1", some 2⟩, ⟨UsLaw.Cfr.T5.«s316.402», "b/2", some 3⟩, ⟨UsLaw.Cfr.T5.«s316.402», "b/3", some 4⟩, ⟨UsLaw.Cfr.T5.«s316.402», "b/4", some 5⟩, ⟨UsLaw.Cfr.T5.«s316.402», "b/5", some 6⟩, ⟨UsLaw.Cfr.T5.«s316.402», "b/6", some 7⟩, ⟨UsLaw.Cfr.T5.«s316.402», "b/7", some 8⟩, ⟨UsLaw.Cfr.T5.«s316.402», "b/8", some 9⟩], quote := "may give a noncompetitive temporary appointment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.402», "b/1", some 2⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive temporary appointment through reinstatement eligibility", refs := [⟨UsLaw.Cfr.T5.«s315.401», "", none⟩], quote := "Reinstatement under § 315.401 of this chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.402», "b/2", some 3⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive temporary appointment through VRA eligibility", refs := [⟨UsLaw.Cfr.T5.«s307.103», "", none⟩], quote := "Veterans recruitment appointment under § 307.103" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.402», "b/3", some 4⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive temporary appointment through career-conditional eligibility", refs := [⟨UsLaw.Cfr.T5.«s315.601», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.604», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.605», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.606», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.607», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.608», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.609», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.612», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.703», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.711», "", none⟩], quote := "Career-conditional appointment under § 315.601" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.402», "b/4", some 5⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive temporary appointment under 5 USC 3112", refs := [⟨UsLaw.Usc.T5.«s3112», "", none⟩], quote := "Appointment under 5 U.S.C. 3112" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.402», "b/5", some 6⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive temporary appointment under 31 USC 732(g)", refs := [⟨UsLaw.Usc.T31.«s732», "g", some 44⟩], quote := "Appointment under 31 U.S.C. 732(g)" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.402», "b/6", some 7⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive temporary appointment under 28 USC 602", refs := [⟨UsLaw.Usc.T28.«s602», "", none⟩], quote := "Appointment under 28 U.S.C. 602" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.402», "b/7", some 8⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive temporary reappointment as former temporary employee", refs := [⟨UsLaw.Cfr.T5.«s316.401», "", none⟩], quote := "Reappointment on the basis of being a" },
+        { kind := .prohibition, who := "agency", what := "reappoint former temporary employee who served maximum time allowed", refs := [⟨UsLaw.Cfr.T5.«s316.401», "", none⟩], quote := "may not reappoint a former temporary employee" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.402», "b/8", some 9⟩, rules := [{ kind := .effect, who := "individual", what := "qualify for noncompetitive temporary reappointment following compensable injury", amt := "minimum of 120 days", quote := "Reappointment on the basis of being a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.402», "c", some 10⟩, rules := [{ kind := .right, who := "individual", what := "receive temporary appointment extension despite loss of noncompetitive eligibility", refs := [⟨UsLaw.Cfr.T5.«s316.401», "", none⟩], quote := "will be eligible for an extension in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s316_403 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.403», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "designate temporary appointment as provisional appointment", cond := ["continuing position", "current authority", "conversion intention documented"], refs := [⟨UsLaw.Cfr.T5.«s316.403», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s316.403», "a/2", some 2⟩, ⟨UsLaw.Cfr.T5.«s316.403», "a/3", some 3⟩], quote := "may designate a temporary appointment as a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.403», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.403», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.403», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.403», "b", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "make provisional appointments under established legal authority", refs := [⟨UsLaw.Cfr.T5.«s316.403», "b/1", some 5⟩, ⟨UsLaw.Cfr.T5.«s316.403», "b/2", some 6⟩, ⟨UsLaw.Cfr.T5.«s316.403», "b/3", some 7⟩, ⟨UsLaw.Cfr.T5.«s316.403», "b/4", some 8⟩, ⟨UsLaw.Cfr.T5.«s316.403», "b/5", some 9⟩], quote := "Provisional appointments must be made under an" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.403», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.403», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.403», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.403», "b/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.403», "b/5", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s316_601 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.601», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "make appointment without competitive examination in rare cases", cond := ["open competition infeasible", "person qualified", "Office authorizes"], refs := [⟨UsLaw.Cfr.T5.«s316.601», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s316.601», "a/2", some 2⟩, ⟨UsLaw.Cfr.T5.«s316.601», "a/3", some 3⟩], quote := "may make an appointment without competitive" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.601», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.601», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.601», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.601», "b", some 4⟩, rules := [{ kind := .prohibition, who := "person appointed under paragraph (a)", what := "acquire competitive status based on appointment", refs := [⟨UsLaw.Cfr.T5.«s316.601», "a", some 0⟩], quote := "does not acquire a competitive status" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.601», "c", some 5⟩, rules := [{ kind := .permission, who := "agency", what := "fill vacancy under paragraph (a) by another appointment", cond := ["conditions of paragraph (a)(3) are met"], refs := [⟨UsLaw.Cfr.T5.«s316.601», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s316.601», "a/3", some 3⟩], quote := "may fill the vacancy by another appointment" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s316_701 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.701»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.701», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "retain incumbent when Government takes over public or private enterprise", quote := "agency may retain the incumbent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.701», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "give retained employee status quo appointment and decide conversion", refs := [⟨UsLaw.Cfr.T5.«s316.701», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s315.701», "", none⟩], quote := "gives the employee a status quo appointment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.701», "b/2", some 3⟩, rules := [{ kind := .permission, who := "agency", what := "retain employee as status quo employee if conversion not effected", refs := [⟨UsLaw.Cfr.T5.«s315.701», "", none⟩], quote := "may retain the employee as a status" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.701», "c", some 4⟩, rules := [{ kind := .permission, who := "agency", what := "retain employee under temporary appointment in noncontinuing position", amt := "not to exceed 1 year", refs := [⟨UsLaw.Cfr.T5.«s316.701», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s316.402», "", none⟩], quote := "may retain an employee under paragraph (a)" }] }],
+    worded := [some 0, some 2, some 3, some 4] }
+
+noncomputable def c_s316_702 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.702»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.702», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "retain incumbent when excepted position is brought into competitive service", refs := [⟨UsLaw.Cfr.T5.«s6.6», "", none⟩], quote := "agency may retain the incumbent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.702», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "give retained employee status quo appointment", refs := [⟨UsLaw.Cfr.T5.«s316.702», "a", some 0⟩], quote := "gives the employee a status quo appointment" },
+        { kind := .permission, who := "agency", what := "convert status quo employee appointment to career or career-conditional", refs := [⟨UsLaw.Cfr.T5.«s315.701», "", none⟩], quote := "may convert that employee's appointment to" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.702», "b/2", some 3⟩, rules := [{ kind := .permission, who := "agency", what := "retain employee as status quo employee if conversion not effected", refs := [⟨UsLaw.Cfr.T5.«s315.701», "", none⟩], quote := "may retain the employee as a status" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.702», "c", some 4⟩, rules := [{ kind := .permission, who := "agency", what := "retain employee under temporary appointment until scheduled expiration date", refs := [⟨UsLaw.Cfr.T5.«s316.702», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s316.402», "", none⟩], quote := "may be retained as a temporary employee" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.702», "d", some 5⟩, rules := [{ kind := .permission, who := "agency", what := "retain employee under term appointment if prior term exceeded year", quote := "may be retained under a term appointment" },
+        { kind := .effect, who := "service under excepted appointment", what := "does not count against competitive service term limit", quote := "Service under excepted appointment does not count" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s316_703 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.703»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.703», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.703», "a/1", some 1⟩, rules := [{ kind := .effect, who := "status quo employee", what := "becomes indefinite employee upon non-overseas position change", refs := [⟨UsLaw.Cfr.T5.«s316.703», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.703», "a/2", some 2⟩, rules := [{ kind := .effect, who := "status quo employee", what := "becomes overseas limited employee upon overseas position change", refs := [⟨UsLaw.Cfr.T5.«s316.703», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.703», "b", some 3⟩, rules := [{ kind := .effect, who := "employee changed back to status quo position", what := "becomes status quo employee", refs := [⟨UsLaw.Cfr.T5.«s316.703», "a", some 0⟩], quote := "becomes a status quo employee" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s316_901 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.901»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.901», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "appoint post-secondary student to competitive position GS-11 or below", amt := "GS-11 or below", refs := [⟨UsLaw.Usc.T5.«s3309», "", none⟩, ⟨UsLaw.Usc.T5.«s3319», "", none⟩, ⟨UsLaw.Usc.T5.«s3330», "", none⟩], quote := "may make a time-limited appointment of" },
+        { kind := .permission, who := "agency", what := "appoint post-secondary student for initial period not exceeding 1 year", amt := "up to 1 year", refs := [⟨UsLaw.Cfr.T5.«s316.401», "c/1", some 6⟩], quote := "appoint an individual for an initial period" },
+        { kind := .permission, who := "agency", what := "appoint post-secondary student for period from 1 to 4 years", amt := "1 to 4 years", refs := [⟨UsLaw.Cfr.T5.«s316.301», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s316.301», "b", some 1⟩], quote := "for an initial period expected to last" },
+        { kind := .permission, who := "agency", what := "appoint post-secondary student for period from 1 to 10 years", amt := "1 to 10 years", refs := [⟨UsLaw.Cfr.T5.«s316.301», "c", some 2⟩], quote := "for a period of more than 1" },
+        { kind := .permission, who := "agency", what := "extend or seek OPM extension to permit degree completion", quote := "may extend or seek extension from OPM" }] }],
     worded := [none] }
 
-noncomputable def c_s734_502 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.502»,
+noncomputable def c_s316_902 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.902»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.502», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.502», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.502», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.502», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.502», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.502», "b", some 5⟩, rules := [{ kind := .power, who := "agency head", what := "determine normal duty hours and normal duty post for this subpart", quote := "will be determined by the head" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.502», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.502», "c/1", some 7⟩, rules := [{ kind := .permission, who := "employee described in paragraph (a)", what := "participate in political activities while on duty", refs := [⟨UsLaw.Cfr.T5.«s734.502», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s734.104», "", none⟩], quote := "While he or she is on" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.502», "c/2", some 8⟩, rules := [{ kind := .permission, who := "employee described in paragraph (a)", what := "participate in political activities while wearing official identifying uniform, badge, or insignia", refs := [⟨UsLaw.Cfr.T5.«s734.502», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s734.104», "", none⟩], quote := "While he or she is wearing" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.502», "c/3", some 9⟩, rules := [{ kind := .permission, who := "employee described in paragraph (a)", what := "participate in political activities in official rooms or buildings", refs := [⟨UsLaw.Cfr.T5.«s734.502», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s734.104», "", none⟩], quote := "While he or she is in" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.502», "c/4", some 10⟩, rules := [{ kind := .permission, who := "employee described in paragraph (a)", what := "participate in political activities while using Government vehicles or vehicles for duties", refs := [⟨UsLaw.Cfr.T5.«s734.502», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s734.104», "", none⟩], quote := "While using a Government-owned or leased" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.502», "d", some 11⟩, rules := [{ kind := .permission, who := "employee not on duty and exempt from subpart E", what := "participate in political activities in designated White House or Vice President residence areas", quote := "may participate in political activities in" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s316.902», "", none⟩, rules := [{ kind := .definition, who := "post-secondary student", what := "individual enrolled in higher education pursuing degree meeting qualifications", refs := [⟨UsLaw.Cfr.T5.«s316.902», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s316.902», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s316.902», "c", some 2⟩], quote := "post-secondary student means an individual who" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.902», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.902», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.902», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s316_903 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.903»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.903», "", none⟩, rules := [{ kind := .duty, who := "agencies", what := "evaluate eligible post-secondary students using prescribed or approved standards", quote := "Agencies must evaluate eligible post-secondary students" }] }],
+    worded := [none] }
+
+noncomputable def c_s316_904 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.904»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.904», "", none⟩, rules := [{ kind := .duty, who := "agencies", what := "classify post-secondary student General Schedule positions to -99 series", quote := "must be classified to the -99" },
+        { kind := .duty, who := "agencies", what := "classify Federal Wage System student positions to -01 series", quote := "must be classified to the -01" },
+        { kind := .permission, who := "agencies", what := "attach career ladders or promotion potential beyond GS-11", amt := "beyond GS-11", quote := "may also attach career ladders or" }] }],
+    worded := [none] }
+
+noncomputable def c_s316_905 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.905»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.905», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "provide public notification recruiting qualified individuals", when := "before filling position under subpart", quote := "must provide public notification in a manner" },
+        { kind := .permission, who := "agency", what := "use USAJOBS for public notification", quote := "may, but is not required to, use" },
+        { kind := .duty, who := "agency", what := "publicly display position information on public facing home page", exc := ["agency uses USAJOBS"], quote := "must, at a minimum, publicly display information" },
+        { kind := .permission, who := "agency", what := "provide job announcement or link on public facing home page", quote := "may, alternatively, provide an actual job announcement" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.905», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "include position title series grade level in announcement", exc := ["agency uses USAJOBS"], quote := "The position title, series, grade level" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.905», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "include geographic location where position filled in announcement", exc := ["agency uses USAJOBS"], quote := "The geographic location where the position" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.905», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "include starting salary of position in announcement", exc := ["agency uses USAJOBS"], quote := "The starting salary of the position" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.905», "d", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "include minimum qualifications in announcement", exc := ["agency uses USAJOBS"], quote := "The minimum qualifications of the position" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.905», "e", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "state promotion eligibility both while student and upon conversion", exc := ["agency uses USAJOBS"], quote := "Whether individual in the position will be" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.905», "f", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "state time-limit and option of extending term appointment", exc := ["agency uses USAJOBS"], quote := "The time-limit applicable to the position" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.905», "g", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "state potential for conversion to permanent workforce", exc := ["agency uses USAJOBS"], quote := "The potential for conversion to the agency's" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.905», "h", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "include other relevant information about position", exc := ["agency uses USAJOBS"], quote := "Any other relevant information about the position" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.905», "i", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "include specific instructions on how to apply", exc := ["agency uses USAJOBS"], quote := "Specific information instructing applicants on how" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.905», "j", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "include EEO and reasonable accommodation statements", exc := ["agency uses USAJOBS"], quote := "Equal employment opportunity and reasonable accommodation" },
+        { kind := .permission, who := "agency", what := "use recommended statements on OPM USAJOBS website", quote := "Agencies may use the recommended statements" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s316_906 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.906»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.906», "", none⟩, rules := [{ kind := .effect, who := "student appointed under § 316.901", what := "acquires competitive status only upon completion of probationary period", refs := [⟨UsLaw.Cfr.T5.«s316.901», "", none⟩], quote := "acquires competitive status only upon completion of" },
+        { kind := .effect, who := "time spent on time-limited appointment", what := "counts toward fulfillment of probationary period", quote := "may count toward fulfillment of such probationary" }] }],
+    worded := [none] }
+
+noncomputable def c_s316_907 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.907»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.907», "", none⟩, rules := [{ kind := .effect, who := "individual appointed under § 316.901", what := "becomes career-conditional employee upon completion of requirements and conversion", exc := ["already satisfied career tenure", "exempt under § 315.201"], refs := [⟨UsLaw.Cfr.T5.«s316.901», "", none⟩, ⟨UsLaw.Cfr.T5.«s316.910», "", none⟩, ⟨UsLaw.Cfr.T5.«s315.201», "", none⟩], quote := "becomes a career-conditional employee upon completion" }] }],
+    worded := [none] }
+
+noncomputable def c_s316_908 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.908»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.908», "", none⟩, rules := [{ kind := .definition, who := "break in program", what := "period student unable to attend school or neither attends nor works", quote := "break in program is defined as" },
+        { kind := .power, who := "agency", what := "approve or deny request for break in program", quote := "may use its discretion to approve or" },
+        { kind := .power, who := "agency", what := "establish policies on duration, number, and criteria of breaks", quote := "may also establish policies that address the" }] }],
+    worded := [none] }
+
+noncomputable def c_s316_909 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.909»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.909», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.909», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "promote student appointed for more than 1 but under 4 years", cond := ["student qualified", "meets time-in-grade", "notification stated promotion ladder"], quote := "An agency may promote a student who" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.909», "b", some 1⟩, rules := [{ kind := .prohibition, who := "agency", what := "promote student appointed for initial period up to one year", quote := "An agency may not promote a student" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.909», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.909», "c/1", some 3⟩, rules := [{ kind := .right, who := "student", what := "eligible for non-competitive promotion upon conversion", cond := ["agency established career ladder or promotion potential", "notification stated promotion and career ladder", "student met time-in-grade requirements"], refs := [⟨UsLaw.Cfr.T5.«s316.909», "c/2", some 4⟩, ⟨UsLaw.Cfr.T5.«s316.909», "c/3", some 5⟩], quote := "may be eligible for non-competitive promotions" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.909», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.909», "c/3", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s316_910 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.910», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "convert student to permanent competitive service position without competition", cond := ["completed degree", "completed 640 hours", "meets OPM standards", "meets time-in-grade"], when := "prior to expiration date of appointment", refs := [⟨UsLaw.Cfr.T5.«s316.910», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s316.910», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s316.910», "c", some 2⟩, ⟨UsLaw.Cfr.T5.«s316.910», "d", some 3⟩, ⟨UsLaw.Cfr.T5.«s316.902», "", none⟩], quote := "An agency may convert a student serving" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.910», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.910», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.910», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.910», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s316_911 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.911»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.911», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.911», "a", some 0⟩, rules := [{ kind := .effect, who := "student with initial appointment 1 year or less", what := "not assigned tenure group and does not compete in RIF", quote := "are not assigned a tenure group and" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.911», "b", some 1⟩, rules := [{ kind := .effect, who := "student with initial appointment over 1 year", what := "placed in competitive service tenure group upon completing probation", quote := "placed in the competitive service tenure group" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s316_912 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.912»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.912», "a", some 0⟩, rules := [{ kind := .effect, who := "appointment under subpart", what := "expires on not-to-exceed date", exc := ["agency extends appointment prior to expiration"], quote := "expires on the not-to-exceed date" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.912», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "terminate student without regard to chapter 35 or 75", cond := ["student fails eligibility", "student not converted"], refs := [⟨UsLaw.Cfr.T5.«s316.912», "b/1", some 2⟩, ⟨UsLaw.Cfr.T5.«s316.912», "b/2", some 3⟩], quote := "An agency must terminate any student without" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.912», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.912», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s316_913 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.913»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.913», "a", some 0⟩, rules := [{ kind := .prohibition, who := "agency", what := "appoint students exceeding 15 percent of prior fiscal year appointments", amt := "15 percent", refs := [⟨UsLaw.Cfr.T5.«s316.913», "b", some 1⟩], quote := "may not exceed the number equal to" },
+        { kind := .permission, who := "agency", what := "count student appointments under designated authorities toward limit calculation", refs := [⟨UsLaw.Cfr.T5.«s213.3402», "a", some 0⟩], quote := "appointing agency may count Pathways Internship Program" },
+        { kind := .prohibition, who := "agency", what := "count direct hire, other non-competitive, or merit promotion appointments", quote := "agency may not count appointments made using" },
+        { kind := .procedure, who := "agency", what := "round decimal places to nearest whole number", quote := "agencies must round up or down to" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s316.913», "b", some 1⟩, rules := [{ kind := .power, who := "OPM", what := "establish lower appointment limitation for an agency", refs := [⟨UsLaw.Cfr.T5.«s316.913», "a", some 0⟩], quote := "OPM may establish a lower limitation" },
+        { kind := .duty, who := "OPM", what := "notify agencies of changes to numerical limitations", quote := "OPM shall notify agencies via the OPM" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s316_914 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s316.914»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s316.914», "", none⟩, rules := [{ kind := .exemption, who := "Department of Defense", what := "subpart does not apply", when := "during period section 1106 of PL 114-328 is effective", refs := [⟨UsLaw.Usc.T10.«s1580», "", none⟩], quote := "This subpart does not apply to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s317_1001 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.1001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.1001», "", none⟩, rules := [{ kind := .power, who := "OPM", what := "require agency take appropriate corrective action", refs := [⟨UsLaw.Cfr.T5.«s317.1001», "", none⟩], quote := "may require the agency to take appropriate" }] }],
+    worded := [none] }
+
+noncomputable def c_s317_201 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.201», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.201», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.201», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.201», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s317_202 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.202», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "conduct criminal history inquiries in accordance with chapter 92", quote := "Agency inquiries regarding criminal history must be" }] }],
+    worded := [none] }
+
+noncomputable def c_s317_301 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "a/2", some 2⟩, rules := [{ kind := .power, who := "OPM", what := "determine effective date of conversions following revocation of Presidential exclusion", refs := [⟨UsLaw.Usc.T5.«s3132», "e", some 37⟩], quote := "Office of Personnel Management shall determine the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "a/3", some 3⟩, rules := [{ kind := .power, who := "OPM", what := "determine effective date of conversions following statutory extension of coverage", exc := ["otherwise provided by law"], refs := [⟨UsLaw.Usc.T5.«s3132», "a/1", some 1⟩], quote := "Office of Personnel Management shall determine the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "a/5", some 5⟩, rules := [{ kind := .effect, who := "conversion under reemployment right", what := "effective date is prescribed by § 317.302(d)(5)", refs := [⟨UsLaw.Cfr.T5.«s317.302», "d/5", some 30⟩], quote := "The effective date of a conversion under" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "b/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "b/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "b/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "b/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "c/1", some 14⟩, rules := [{ kind := .exemption, who := "employee serving under time-limited appointment terminating before SES operational date", what := "excluded from subpart and not entitled to SES conversion", quote := "are excluded from coverage of this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.301», "c/2", some 15⟩, rules := [{ kind := .exemption, who := "employee under temporary promotion, detail, or temporary assignment", what := "excluded from subpart and not entitled to SES conversion", exc := ["permanent encumbered position was designated SES"], quote := "serving under a temporary promotion, detail, or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s317_302 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.302»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "give written notice containing required information to covered employees", refs := [⟨UsLaw.Cfr.T5.«s317.302», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T5.«s317.302», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T5.«s317.302», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T5.«s317.302», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T5.«s317.302», "a/1/v", some 6⟩, ⟨UsLaw.Cfr.T5.«s317.302», "a/1/vi", some 7⟩, ⟨UsLaw.Cfr.T5.«s317.302», "a/1/vii", some 8⟩, ⟨UsLaw.Cfr.T5.«s317.302», "a/1/viii", some 9⟩, ⟨UsLaw.Cfr.T5.«s317.302», "a/1/ix", some 10⟩], quote := "shall be given a written notice which" },
+        { kind := .right, who := "employee", what := "make election on conversion within 90 calendar days", when := "within 90 days from notice receipt", quote := "shall have 90 calendar days from" },
+        { kind := .effect, who := "employee SES rate", what := "determined under 5 CFR part 534, subpart D", quote := "employee's SES rate will be determined under" },
+        { kind := .prohibition, who := "employing agency", what := "influence employee decision through coercion, intimidation, or duress", quote := "The employing agency shall not attempt to" },
+        { kind := .duty, who := "employee", what := "signify in writing decision to accept or decline appointment", when := "on or before end of notice period", quote := "employee shall signify in writing his/her decision" },
+        { kind := .effect, who := "employee failure to respond", what := "deemed a declination", quote := "Failure to respond shall be deemed a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "a/1/vi", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "a/1/vii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "a/1/viii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "a/1/ix", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "b", some 14⟩, rules := [{ kind := .duty, who := "employee", what := "accept conversion to Senior Executive Service", when := "appointed after designation but before operational date", quote := "shall be required to accept conversion to" },
+        { kind := .duty, who := "agency", what := "advise individual of SES conversion requirement", when := "prior to appointment or personnel action", quote := "agency shall advise the individual of this" },
+        { kind := .duty, who := "agency", what := "give employee written notice identifying position, pay, and appointment", when := "at personnel action or 90 days before operational date", quote := "agency shall give the employee a written" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "c", some 18⟩, rules := [{ kind := .duty, who := "agency", what := "give written notice of non-designation and appeal right", refs := [⟨UsLaw.Cfr.T5.«s317.301», "b/5", some 11⟩], quote := "shall be given a written notice advising" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "d", some 19⟩, rules := [{ kind := .duty, who := "agency", what := "give written notice with required info upon exercise of reemployment right", refs := [⟨UsLaw.Cfr.T5.«s317.302», "d/1/i", some 21⟩, ⟨UsLaw.Cfr.T5.«s317.302», "d/1/ii", some 22⟩, ⟨UsLaw.Cfr.T5.«s317.302», "d/1/iii", some 23⟩, ⟨UsLaw.Cfr.T5.«s317.302», "d/1/iv", some 24⟩, ⟨UsLaw.Cfr.T5.«s317.302», "d/1/v", some 25⟩, ⟨UsLaw.Cfr.T5.«s317.302», "d/1/vi", some 26⟩], quote := "agency shall give the employee a written" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "d/1/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "d/1/ii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "d/1/iii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "d/1/iv", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "d/1/v", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.302», "d/1/vi", some 26⟩, rules := [{ kind := .effect, who := "employee SES rate", what := "determined under 5 CFR part 534, subpart D", quote := "employee's SES rate will be determined under" },
+        { kind := .prohibition, who := "employing agency", what := "influence employee decision through coercion, intimidation, or duress", quote := "employing agency shall not attempt to influence" },
+        { kind := .duty, who := "employee appointed under reemployment right", what := "signify in writing decision to accept or decline", when := "on or before end of notice period", quote := "employee shall signify in writing his/her decision" },
+        { kind := .effect, who := "employee failure to respond", what := "deemed a declination", quote := "Failure to respond shall be deemed a" },
+        { kind := .effect, who := "conversion to SES under reemployment right", what := "becomes effective at end of notice period", quote := "shall become effective at the end of" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 14, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s317_303 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.303», "a", some 0⟩, rules := [{ kind := .right, who := "employee declining voluntary conversion", what := "remain in current appointment and pay system and retain rights", refs := [⟨UsLaw.Cfr.T5.«s317.302», "a/4", some 13⟩, ⟨UsLaw.Cfr.T5.«s317.302», "d/4", some 29⟩], quote := "shall remain in his/her current appointment" },
+        { kind := .permission, who := "employee declining voluntary conversion", what := "continue in current SES position or be reassigned", quote := "may continue in the current SES position" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.303», "b", some 1⟩, rules := [{ kind := .prohibition, who := "agency", what := "reassign declining employee causing separation or reduction of another employee", quote := "shall not result in the separation or" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.303», "c", some 2⟩, rules := [{ kind := .effect, who := "agency right to terminate limited executive appointment", what := "unaffected by regulations", quote := "Nothing in these regulations affects an agency's" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s317_304 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.304»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.304», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.304», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.304», "a/2", some 2⟩, rules := [{ kind := .definition, who := "career-type appointment", what := "appointment in excepted service other than specified noncareer appointments", refs := [⟨UsLaw.Cfr.T5.«s317.304», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T5.«s317.304», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T5.«s317.304», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T5.«s317.304», "a/2/iv", some 6⟩], quote := "career-type appointment is an appointment in" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.304», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.304», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.304», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.304», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.304», "b", some 7⟩, rules := [{ kind := .effect, who := "covered career appointee", what := "converted to Senior Executive Service career appointment", quote := "converted to a Senior Executive Service career" },
+        { kind := .permission, who := "agency", what := "assign covered employee to general or career reserved position", quote := "may be assigned to either a “general”" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s317_305 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.305»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.305», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.305», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.305», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.305», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.305», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.305», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.305», "b/1", some 6⟩, rules := [{ kind := .power, who := "agency", what := "convert general position employee to SES noncareer appointment", cond := ["position designated general"], quote := "agency may convert the employee to a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.305», "b/2", some 7⟩, rules := [{ kind := .power, who := "agency", what := "convert career reserved employee to SES noncareer in general position", cond := ["position designated career reserved"], quote := "agency may convert the employee to a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.305», "b/3", some 8⟩, rules := [{ kind := .right, who := "excepted employee with reinstatement eligibility or career service", what := "request conversion to career appointment", when := "on or before end of notice period", refs := [⟨UsLaw.Cfr.T5.«s317.302», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s317.302», "d", some 19⟩, ⟨UsLaw.Cfr.T5.«s317.304», "a/2", some 2⟩], quote := "employee may request conversion to a career" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.305», "b/3/i", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "convert employee to SES career appointment upon OPM approval", refs := [⟨UsLaw.Cfr.T5.«s317.305», "b/3", some 8⟩], quote := "agency will convert the employee to a" },
+        { kind := .duty, who := "agency", what := "publish name and approval basis in Federal Register", quote := "must be published in the Federal Register" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.305», "b/3/ii", some 10⟩, rules := [{ kind := .duty, who := "agency", what := "convert employee to SES noncareer appointment in general position", exc := ["request for conversion to career is approved"], quote := "agency will convert the employee to a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.305», "b/4", some 11⟩, rules := [{ kind := .power, who := "agency", what := "separate covered employee from civil service in lieu of conversion", refs := [⟨UsLaw.Cfr.T5.«s317.305», "b/1", some 6⟩, ⟨UsLaw.Cfr.T5.«s317.305», "b/2", some 7⟩, ⟨UsLaw.Cfr.T5.«s317.305», "b/3", some 8⟩], quote := "agency may separate the employee from the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s734_503 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.503»,
+noncomputable def c_s317_306 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.306»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.503», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "pay costs of § 734.502(c) political activities with Treasury money", refs := [⟨UsLaw.Cfr.T5.«s734.502», "c", some 6⟩], quote := "may not be paid for by" },
-        { kind := .effect, who := "Treasury", what := "costs deemed not Treasury-paid if reimbursed within reasonable period", quote := "deemed not to be paid for" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.503», "b", some 1⟩, rules := [{ kind := .definition, who := "costs associated with a political activity", what := "costs Government would not have incurred regardless of whether activity was political", quote := "do not include any costs that" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.503», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.503», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.503», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.503», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.503», "c/1", some 7⟩, rules := [{ kind := .duty, who := "employee covered under this subpart", what := "apportion costs of mixed travel based on official vs political activity time", quote := "must apportion the costs of mixed" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.503», "c/2", some 8⟩, rules := [{ kind := .duty, who := "employee covered under this subpart", what := "apply allocation method to all relevant costs of mixed travel", refs := [⟨UsLaw.Cfr.T5.«s734.503», "c/1", some 7⟩], quote := "allocation method must be applied to" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.503», "c/3", some 9⟩, rules := [{ kind := .duty, who := "employee covered under this subpart", what := "treat exclusively political or official expenses as purely political or official", quote := "Expenses that are associated specifically with" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.503», "c/4", some 10⟩, rules := [{ kind := .procedure, who := "employee covered under this subpart", what := "apply allocation formula for non-air travel to any Government expenditure maximum", quote := "should be applied to any Government" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.503», "c/5", some 11⟩, rules := [{ kind := .procedure, who := "employee covered under this subpart", what := "base proper allocation amount on involved facts and circumstances", quote := "must be based on the facts" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.503», "c/6", some 12⟩, rules := [{ kind := .effect, who := "employee covered under this subpart", what := "treat trip as wholly official or political if incidental portion under 3%", quote := "entire trip should be treated as" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.503», "d", some 13⟩, rules := [{ kind := .duty, who := "employee", what := "use FECA or PECFA allocation methods in lieu of paragraph (c)", cond := ["costs required to be reported under FECA or PECFA"], refs := [⟨UsLaw.Cfr.T5.«s734.503», "c", some 6⟩], quote := "shall use the same method of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T5.«s317.306», "a", some 0⟩, rules := [{ kind := .definition, who := "covered employee", what := "employee under limited executive assignment or similar excepted service appointment", quote := "This section covers employees serving under" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.306», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.306», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.306», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.306», "b/1", some 4⟩, rules := [{ kind := .power, who := "agency", what := "convert employee to SES limited term appointment", cond := ["position terminates within three years"], quote := "the agency may convert the employee" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.306», "b/2", some 5⟩, rules := [{ kind := .power, who := "agency", what := "convert employee to SES noncareer appointment in general position", cond := ["position will not terminate within three years"], quote := "may convert the employee to a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.306», "b/3", some 6⟩, rules := [{ kind := .right, who := "employee", what := "request conversion to a career appointment", cond := ["meets reinstatement eligibility or service criteria"], when := "on or before end of notice period", refs := [⟨UsLaw.Cfr.T5.«s317.304», "a/2", some 2⟩], quote := "employee may request conversion to a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.306», "b/3/i", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "convert employee to SES career appointment", cond := ["employee requests conversion to career"], refs := [⟨UsLaw.Cfr.T5.«s317.306», "b/3", some 6⟩], quote := "the agency will convert the employee" },
+        { kind := .power, who := "agency", what := "assign employee to general or career reserved position", refs := [⟨UsLaw.Cfr.T5.«s317.306», "b/3/i", some 7⟩], quote := "may be assigned to a “general”" },
+        { kind := .duty, who := "agency", what := "publish individual's name and approval basis in Federal Register", refs := [⟨UsLaw.Cfr.T5.«s317.306», "b/3/i", some 7⟩], quote := "must be published in the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.306», "b/3/ii", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "convert employee under paragraph (b)(1) or (2)", cond := ["employee does not request conversion to career"], refs := [⟨UsLaw.Cfr.T5.«s317.306», "b/1", some 4⟩, ⟨UsLaw.Cfr.T5.«s317.306», "b/2", some 5⟩], quote := "the agency will convert the employee" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.306», "b/4", some 9⟩, rules := [{ kind := .power, who := "agency", what := "separate employee from civil service", quote := "the agency may separate the employee" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s734_504 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.504»,
+noncomputable def c_s317_401 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.401»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.504», "", none⟩, rules := [{ kind := .prohibition, who := "employee described in § 734.502(a)", what := "contribute financially to a PAC through voluntary allotment", refs := [⟨UsLaw.Cfr.T5.«s734.502», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s550.311», "b", some 8⟩], quote := "may not financially contribute to a" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s317.401», "a", some 0⟩, rules := [{ kind := .duty, who := "agency head", what := "establish qualifications standards for SES positions", quote := "responsible for establishing qualifications standards for" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.401», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "establish written qualification standard before making appointment", quote := "written qualification standard must be established" },
+        { kind := .duty, who := "agency", what := "establish qualification standard before announcing position competitively", cond := ["position is being filled competitively"], quote := "standard must be established before the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s317_402 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.402»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.402», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "ensure qualifications standard is written and identifies required competencies", quote := "qualifications standard must be in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.402», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "ensure standard is specific enough to rate and rank applicants", cond := ["position is filled competitively"], quote := "standard must be specific enough to" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.402», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "ensure each qualifications criterion is job related", quote := "Each qualifications criterion in the standard" },
+        { kind := .prohibition, who := "agency", what := "emphasize agency experience to preclude outside well-qualified candidates", quote := "standard may not emphasize agency-related" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.402», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.402», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "agency", what := "include minimum experience length exceeding General Schedule standards", quote := "A minimum length of experience requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.402», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "agency", what := "include minimum education requirement exceeding General Schedule standards", quote := "A minimum education requirement beyond that" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.402», "d/3", some 6⟩, rules := [{ kind := .prohibition, who := "agency", what := "include any criterion prohibited by law or regulation", quote := "Any criterion prohibited by law or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s317_403 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.403», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "apply criteria in § 317.402 for general positions", refs := [⟨UsLaw.Cfr.T5.«s317.402», "", none⟩], quote := "may apply the criteria in § 317.402" },
+        { kind := .duty, who := "agency", what := "consult OPM before developing general position standard", exc := ["agency applies criteria in § 317.402"], refs := [⟨UsLaw.Cfr.T5.«s317.402», "", none⟩], quote := "OPM must be consulted before the" }] }],
     worded := [none] }
 
-noncomputable def c_s734_601 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.601»,
+noncomputable def c_s317_404 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.404»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.601», "", none⟩, rules := [{ kind := .effect, who := "irregular employee or special Government employee", what := "subject to applicable subpart of part 734 when on duty", refs := [⟨UsLaw.Usc.T18.«s202», "a", some 0⟩], quote := "is subject to the provisions of" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s317.404», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "retain former qualifications standard for 2 years", cond := ["standard is changed or position cancelled"], quote := "former standard shall be retained for" }] }],
     worded := [none] }
 
-noncomputable def c_s734_701 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.701»,
+noncomputable def c_s317_501 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.501»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.701», "", none⟩, rules := [{ kind := .purpose, who := "Congress or Office of Personnel Management", what := "note non-comprehensive list in § 734.702 of standards governing political activity", refs := [⟨UsLaw.Cfr.T5.«s734.702», "", none⟩], quote := "In addition to the provisions regulating" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s317.501», "a", some 0⟩, rules := [{ kind := .duty, who := "agency head", what := "appoint one or more ERBs", quote := "head of each agency shall appoint" },
+        { kind := .duty, who := "ERB", what := "conduct merit staffing process for initial SES career appointment", quote := "ERB shall, in accordance with the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.501», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "include all qualified civil service individuals as recruitment source", refs := [⟨UsLaw.Usc.T5.«s2101», "", none⟩], quote := "source of recruitment to fill a" },
+        { kind := .permission, who := "agency", what := "include qualified individuals outside civil service in recruitment", quote := "may also include qualified individuals outside" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.501», "b/2", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "post vacancy announcement in USAJOBS for at least 14 days", when := "before filling vacancy by career appointment", amt := "14 calendar days", quote := "post a vacancy announcement in USAJOBS" },
+        { kind := .duty, who := "agency", what := "comply with criteria in § 330.707 for vacancy announcement", refs := [⟨UsLaw.Cfr.T5.«s330.707», "", none⟩], quote := "announcement must comply with criteria in" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.501», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.501», "c/1", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "ensure fair and open competition based solely on qualifications", quote := "competition be fair and open, that" },
+        { kind := .permission, who := "agency", what := "consider current SES career appointee or reinstatement eligible noncompetitively", quote := "consider the candidate either competitively or" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.501», "c/2", some 6⟩, rules := [{ kind := .duty, who := "ERB", what := "consider executive and technical qualifications of eligible candidates", quote := "ERB consider the executive and technical" },
+        { kind := .power, who := "ERB", what := "delegate preliminary qualifications screening, rating, and ranking", quote := "ranking of candidates may be delegated" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.501», "c/3", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "ensure rating procedures sufficiently differentiate among eligible candidates", quote := "rating procedures sufficiently differentiate among eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.501», "c/4", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "document record to show basis of qualifications, rating, and ranking", quote := "record be adequately documented to show" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.501», "c/5", some 9⟩, rules := [{ kind := .duty, who := "ERB", what := "make written recommendations to appointing authority and identify best qualified", quote := "ERB make written recommendations to the" },
+        { kind := .duty, who := "ERB", what := "certify list of candidates in writing to appointing authority", quote := "ERB must certify in writing the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.501», "c/6", some 10⟩, rules := [{ kind := .duty, who := "appointing authority", what := "select from candidates identified as best qualified by ERB", quote := "appointing authority select from among the" },
+        { kind := .duty, who := "appointing authority", what := "certify selected candidate's executive and technical qualifications", quote := "certify the candidate's executive and technical" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.501», "c/7", some 11⟩, rules := [{ kind := .duty, who := "appointing authority or ERB", what := "certify in writing that appropriate merit staffing procedures were followed", quote := "certify in writing that appropriate merit" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.501», "d", some 12⟩, rules := [{ kind := .duty, who := "agency", what := "keep OPM-prescribed merit staffing documentation for 2 years", amt := "2 years", quote := "keep such documentation as OPM prescribes" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.501», "e", some 13⟩, rules := [{ kind := .right, who := "individual", what := "obtain recruitment and selection process information from agency", quote := "Individuals are entitled to obtain information" },
+        { kind := .duty, who := "agency", what := "inform applicant upon request whether qualified and referred", when := "upon request", quote := "applicants must be told whether they" },
+        { kind := .right, who := "applicant", what := "access written materials regarding own qualifications excluding confidential sources", quote := "may have access to questionnaires or" },
+        { kind := .prohibition, who := "applicant", what := "appeal SES staffing actions to OPM", quote := "no right of appeal by applicants" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.501», "f", some 14⟩, rules := [{ kind := .power, who := "OPM", what := "review proposed career appointments for merit staffing compliance", quote := "OPM may review proposed career appointments" },
+        { kind := .duty, who := "agency", what := "take action required by OPM to correct unlawful actions", quote := "agency shall take such action as" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s317_502 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.502»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.502», "a", some 0⟩, rules := [{ kind := .duty, who := "QRB", what := "certify candidate's executive qualifications before initial SES career appointment", quote := "QRB) convened by OPM must certify" },
+        { kind := .duty, who := "OPM", what := "ensure more than one-half of QRB members are SES career appointees", quote := "More than one-half of the members" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.502», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "include OPM-prescribed information and required certifications in QRB requests", quote := "Agency requests for certification of a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.502», "c", some 2⟩, rules := [{ kind := .duty, who := "QRB", what := "base executive qualifications certification on experience, candidate program, or unique qualities", quote := "certification of executive qualifications must be" },
+        { kind := .effect, who := "previously approved certification", what := "time limit on previously approved QRB certification is removed", quote := "time limit on a previously approved" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.502», "d", some 3⟩, rules := [{ kind := .power, who := "OPM", what := "determine disposition of pending agency QRB requests during leadership transitions", quote := "OPM may determine the disposition of" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.502», "e", some 4⟩, rules := [{ kind := .prohibition, who := "agency", what := "forward action converting noncareer-type employee to career SES to QRB", quote := "will not be forwarded to a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.502», "f", some 5⟩, rules := [{ kind := .duty, who := "individual", what := "obtain new QRB certification for reappointment as SES career appointee", cond := ["removed during probationary period or ineligible for reinstatement"], refs := [⟨UsLaw.Cfr.T5.«s317.502», "f/1", some 6⟩, ⟨UsLaw.Cfr.T5.«s317.502», "f/2", some 7⟩], quote := "new QRB certification is required for" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.502», "f/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.502», "f/2", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s317_503 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.503»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.503», "a", some 0⟩, rules := [{ kind := .effect, who := "initial SES career appointment", what := "appointment becomes final upon 1-year probation, assessment, and certification", amt := "1 year", quote := "initial appointment as an SES career" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.503», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "address identified executive development activities in probationary assessment", cond := ["certification was based on special or unique qualities"], refs := [⟨UsLaw.Cfr.T5.«s317.502», "c", some 2⟩], quote := "probationary assessment must address any executive" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.503», "c", some 2⟩, rules := [{ kind := .effect, who := "probationary period", what := "begins on appointment effective date and ends one calendar year later", amt := "1 calendar year", quote := "probationary period begins on the effective" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.503», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.503», "d/1", some 4⟩, rules := [{ kind := .effect, who := "paid leave time", what := "credited towards completion of probationary period", quote := "Time on leave with pay while" },
+        { kind := .effect, who := "lump-sum compensated leave", what := "not credited towards probationary period", quote := "Earned leave for which the employee" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.503», "d/2", some 5⟩, rules := [{ kind := .effect, who := "nonpay status time", what := "credited towards probationary period up to 30 calendar days", amt := "30 calendar days", quote := "Time in a nonpay status while" },
+        { kind := .effect, who := "probationary period", what := "extended by nonpay status time exceeding 30 calendar days", cond := ["nonpay status exceeds 30 calendar days"], quote := "probationary period is extended by adding" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.503», "d/3", some 6⟩, rules := [{ kind := .effect, who := "military or compensable injury absence", what := "credited towards probation upon restoration without other break in service", quote := "Time absent on military duty or" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.503», "d/4", some 7⟩, rules := [{ kind := .effect, who := "transfer time", what := "credited towards probation without starting new probationary period", quote := "Time following transfer to an SES" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.503», "e", some 8⟩, rules := [{ kind := .other, who := "agency", what := "removal of career appointee during probation is covered by part 359", quote := "Removal of a career appointee during" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.503», "f", some 9⟩, rules := [{ kind := .prohibition, who := "former career appointee", what := "receive another SES career appointment without selection under merit staffing", cond := ["separated before completing probation"], quote := "may not receive another SES career" },
+        { kind := .exemption, who := "former career appointee", what := "recertification by QRB not required upon reappointment", exc := ["removed for performance or disciplinary reasons"], quote := "need not be recertified by a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.503», "g", some 10⟩, rules := [{ kind := .duty, who := "reappointed individual", what := "serve new 1-year probationary period without prior credit", cond := ["separated during probation and out over 30 days"], exc := ["covered by paragraph (g)(1), (2), or (3)"], amt := "1 year", refs := [⟨UsLaw.Cfr.T5.«s317.503», "g/1", some 11⟩, ⟨UsLaw.Cfr.T5.«s317.503», "g/2", some 12⟩, ⟨UsLaw.Cfr.T5.«s317.503», "g/3", some 13⟩], quote := "must serve a new 1-year probationary" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.503», "g/1", some 11⟩, rules := [{ kind := .exemption, who := "reappointed individual", what := "only complete remainder of probationary period", cond := ["left for Presidential appointment and exercises reinstatement rights"], refs := [⟨UsLaw.Usc.T5.«s3593», "b", some 3⟩], quote := "exercising reinstatement rights under 5 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.503», "g/2", some 12⟩, rules := [{ kind := .exemption, who := "reappointed individual", what := "only complete remainder of probationary period", cond := ["left for civilian employment with SES reemployment rights"], quote := "provides a statutory or regulatory reemployment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.503», "g/3", some 13⟩, rules := [{ kind := .exemption, who := "reappointed individual", what := "only complete remainder of probationary period", cond := ["break resulted from military duty or compensable injury"], refs := [⟨UsLaw.Cfr.T5.«s317.503», "d/3", some 6⟩], quote := "break in SES service was the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s317_601 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.601», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "make noncareer or limited appointment only to a general position", quote := "make a noncareer or limited appointment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.601», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "obtain individual OPM approval for each noncareer appointment authority", quote := "Each use of a noncareer appointment" },
+        { kind := .effect, who := "noncareer appointment authority", what := "reverts to OPM upon departure of incumbent", quote := "authority reverts to the Office upon" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.601», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.601», "c/1", some 3⟩, rules := [{ kind := .establishment, who := "agency", what := "pool of limited appointment authorities equal to 3 percent or 1", amt := "3 percent", quote := "provided a pool of limited appointment" },
+        { kind := .power, who := "agency", what := "use pool to make limited appointment of certain permanent civil service employees", quote := "may use the pool to make" },
+        { kind := .power, who := "OPM", what := "suspend agency use of limited appointment pool authority", quote := "Office of Personnel Management may suspend" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.601», "c/2", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "obtain individual OPM approval for limited appointments outside pool", quote := "must be approved individually by the" },
+        { kind := .effect, who := "non-pool limited appointment authority", what := "reverts to OPM upon departure of incumbent", quote := "authority reverts to the Office upon" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s317_602 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.602»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.602», "a", some 0⟩, rules := [{ kind := .effect, who := "limited appointment", what := "deemed provisional appointment for benefits if meeting specified criteria", refs := [⟨UsLaw.Cfr.T5.«s316.401», "", none⟩, ⟨UsLaw.Cfr.T5.«s316.403», "", none⟩], quote := "may be deemed provisional appointments for" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.602», "b", some 1⟩, rules := [{ kind := .effect, who := "limited appointment", what := "is not renewable", quote := "limited appointment is not renewable" },
+        { kind := .power, who := "agency", what := "extend limited appointment to maximum authorized period without OPM approval", quote := "agency may extend the appointment to" },
+        { kind := .duty, who := "agency", what := "notify OPM of limited appointment extension", refs := [⟨UsLaw.Cfr.T5.«s317.602», "b", some 1⟩], quote := "Office must be notified of the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.602», "c", some 2⟩, rules := [{ kind := .prohibition, who := "individual", what := "hold limited appointment if serving over 36 of prior 48 months", amt := "36 months", quote := "may not be appointed to, or" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s317_603 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.603»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.603», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "make noncareer or limited appointment without merit staffing procedures", quote := "make a noncareer or limited appointment" },
+        { kind := .duty, who := "appointing authority", what := "determine in writing that appointee meets position qualification requirements", quote := "determined in writing by the appointing" }] }],
     worded := [none] }
 
-noncomputable def c_s734_702 : Coverage :=
-  { sec := UsLaw.Cfr.T5.«s734.702»,
+noncomputable def c_s317_604 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.604»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "a", some 0⟩, rules := [{ kind := .other, who := "person", what := "note prohibition against offering value to procure appointive office", refs := [⟨UsLaw.Usc.T18.«s210», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "b", some 1⟩, rules := [{ kind := .other, who := "person", what := "note prohibition against solicitation or acceptance to obtain public office", refs := [⟨UsLaw.Usc.T18.«s211», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "c", some 2⟩, rules := [{ kind := .other, who := "person", what := "note prohibition against intimidating voters in Federal elections", refs := [⟨UsLaw.Usc.T18.«s594», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "d", some 3⟩, rules := [{ kind := .other, who := "person", what := "note prohibition against using official authority to interfere with election", refs := [⟨UsLaw.Usc.T18.«s595», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "e", some 4⟩, rules := [{ kind := .other, who := "person", what := "note prohibition against promise of employment for political activity", refs := [⟨UsLaw.Usc.T18.«s600», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "f", some 5⟩, rules := [{ kind := .other, who := "person", what := "note prohibition against deprivation of employment for political contributions", refs := [⟨UsLaw.Usc.T18.«s601», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "g", some 6⟩, rules := [{ kind := .other, who := "person", what := "note prohibition against soliciting political contributions", refs := [⟨UsLaw.Usc.T18.«s602», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "h", some 7⟩, rules := [{ kind := .other, who := "person", what := "note prohibition against making certain political contributions", refs := [⟨UsLaw.Usc.T18.«s603», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "i", some 8⟩, rules := [{ kind := .other, who := "person", what := "note prohibition against soliciting contributions from persons on relief", refs := [⟨UsLaw.Usc.T18.«s604», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "j", some 9⟩, rules := [{ kind := .other, who := "person", what := "note prohibition against disclosing lists of persons on relief", refs := [⟨UsLaw.Usc.T18.«s605», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "k", some 10⟩, rules := [{ kind := .other, who := "person", what := "note prohibition against intimidating employees to give political contribution", refs := [⟨UsLaw.Usc.T18.«s606», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "l", some 11⟩, rules := [{ kind := .other, who := "person", what := "note prohibition against soliciting contributions in navy yards, forts, arsenals", refs := [⟨UsLaw.Usc.T18.«s607», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "m", some 12⟩, rules := [{ kind := .other, who := "person", what := "note prohibition against coercing employees regarding political activity", refs := [⟨UsLaw.Usc.T18.«s610», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "n", some 13⟩, rules := [{ kind := .other, who := "person", what := "note prohibition against certain personnel practices", refs := [⟨UsLaw.Usc.T5.«s2302», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "o", some 14⟩, rules := [{ kind := .other, who := "person", what := "note prohibition against political recommendations", refs := [⟨UsLaw.Usc.T5.«s3303», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "p", some 15⟩, rules := [{ kind := .other, who := "person", what := "note prohibitions against misuse of a Government vehicle", refs := [⟨UsLaw.Usc.T31.«s1344», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "q", some 16⟩, rules := [{ kind := .other, who := "person", what := "note requirements and prohibitions in Federal Election Campaign Act", refs := [⟨UsLaw.Usc.T2.«s431», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "r", some 17⟩, rules := [{ kind := .other, who := "person", what := "note prohibitions regarding gifts to superiors and from subordinates", refs := [⟨UsLaw.Usc.T5.«s7351», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "s", some 18⟩, rules := [{ kind := .other, who := "person", what := "note prohibitions against soliciting gifts from specified persons", refs := [⟨UsLaw.Usc.T5.«s7353», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s734.702», "t", some 19⟩, rules := [{ kind := .other, who := "person", what := "note prohibitions and requirements under Ethics in Government Act", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+      { loc := ⟨UsLaw.Cfr.T5.«s317.604», "a", some 0⟩, rules := [{ kind := .prohibition, who := "agency", what := "reassign noncareer appointee without prior OPM approval", quote := "reassign a noncareer appointee only" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.604», "b", some 1⟩, rules := [{ kind := .power, who := "agency", what := "reassign qualified limited appointees without prior OPM approval", refs := [⟨UsLaw.Cfr.T5.«s317.604», "b/1", some 2⟩, ⟨UsLaw.Cfr.T5.«s317.604», "b/2", some 3⟩], quote := "make the following reassignments of" },
+        { kind := .duty, who := "agency", what := "notify OPM of limited appointee reassignment", quote := "Office must be notified of the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.604», "b/1", some 2⟩, rules := [{ kind := .power, who := "agency", what := "reassign limited emergency appointee to another urgent general position", amt := "18 months", scope := "max 18 months service", quote := "reassign a limited emergency appointee" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.604», "b/2", some 3⟩, rules := [{ kind := .power, who := "agency", what := "reassign limited term appointee to another 3-year general position", amt := "3 years", scope := "max 3 years service", quote := "reassign a limited term appointee" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def all : List Coverage := [c_s720_304, c_s720_305, c_s720_306, c_s720_307, c_s720_901, c_s723_101, c_s723_102, c_s723_103, c_s723_110, c_s723_111, c_s723_130, c_s723_140, c_s723_149, c_s723_150, c_s723_151, c_s723_160, c_s723_170, c_s724_101, c_s724_102, c_s724_103, c_s724_104, c_s724_105, c_s724_106, c_s724_201, c_s724_202, c_s724_203, c_s724_301, c_s724_302, c_s724_401, c_s724_402, c_s724_403, c_s724_404, c_s730_101, c_s730_102, c_s730_103, c_s730_104, c_s730_105, c_s731_101, c_s731_102, c_s731_103, c_s731_104, c_s731_105, c_s731_106, c_s731_201, c_s731_202, c_s731_203, c_s731_204, c_s731_205, c_s731_206, c_s731_301, c_s731_302, c_s731_303, c_s731_304, c_s731_401, c_s731_402, c_s731_403, c_s731_404, c_s731_501, c_s731_502, c_s731_503, c_s731_504, c_s731_505, c_s731_506, c_s731_507, c_s731_508, c_s731_509, c_s732_101, c_s732_102, c_s732_201, c_s732_202, c_s732_203, c_s732_301, c_s732_302, c_s732_401, c_s733_101, c_s733_102, c_s733_103, c_s733_104, c_s733_105, c_s733_106, c_s733_107, c_s734_101, c_s734_102, c_s734_103, c_s734_104, c_s734_201, c_s734_202, c_s734_203, c_s734_204, c_s734_205, c_s734_206, c_s734_207, c_s734_208, c_s734_301, c_s734_302, c_s734_303, c_s734_304, c_s734_305, c_s734_306, c_s734_307, c_s734_401, c_s734_402, c_s734_403, c_s734_404, c_s734_405, c_s734_406, c_s734_407, c_s734_408, c_s734_409, c_s734_410, c_s734_411, c_s734_412, c_s734_413, c_s734_501, c_s734_502, c_s734_503, c_s734_504, c_s734_601, c_s734_701, c_s734_702]
+noncomputable def c_s317_605 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.605»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.605», "a", some 0⟩, rules := [{ kind := .effect, who := "noncareer or limited appointee", what := "does not acquire status within Senior Executive Service", quote := "does not acquire status within the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.605», "b", some 1⟩, rules := [{ kind := .power, who := "agency", what := "terminate noncareer or limited appointment at any time", exc := ["covered under 5 CFR 752.601(c)(2)"], refs := [⟨UsLaw.Cfr.T5.«s752.601», "c/2", some 9⟩], quote := "may terminate a noncareer or limited" },
+        { kind := .duty, who := "agency", what := "provide written notice at least 1 day before removal", amt := "1 day", quote := "written notice at least 1 day" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.605», "c", some 2⟩, rules := [{ kind := .effect, who := "limited appointment", what := "ends automatically upon expiration", quote := "employment of a limited appointee ends" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.605», "d", some 3⟩, rules := [{ kind := .right, who := "employee", what := "placement in former or equivalent position upon non-fault termination", cond := ["appointed without break from permanent position outside SES"], quote := "entitled to be placed in his/her" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s317_701 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.701»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.701», "", none⟩, rules := [{ kind := .power, who := "agency", what := "reinstate former SES career appointee without merit staffing", refs := [⟨UsLaw.Cfr.T5.«s317.702», "", none⟩, ⟨UsLaw.Cfr.T5.«s317.703», "", none⟩, ⟨UsLaw.Cfr.T5.«s317.501», "c", some 4⟩], quote := "agency may reinstate a former SES" }] }],
+    worded := [none] }
+
+noncomputable def c_s317_702 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.702»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.702», "a", some 0⟩, rules := [{ kind := .right, who := "former SES career appointee", what := "eligibility for general reinstatement", cond := ["completed probation and separation was not for disqualifying reasons"], refs := [⟨UsLaw.Cfr.T5.«s317.702», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s317.702», "a/2", some 2⟩], quote := "is eligible for reinstatement under this" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.702», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.702», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.702», "b", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "apply for reinstatement directly to hiring agency", quote := "Application for reinstatement under this section" },
+        { kind := .effect, who := "reinstatement", what := "no time limit applies to reinstatement under this section", quote := "no time limit for reinstatement under" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.702», "c", some 4⟩, rules := [{ kind := .duty, who := "individual", what := "meet qualification requirements of position to which reinstated", quote := "individual must meet the qualification requirements" },
+        { kind := .power, who := "agency", what := "determine whether reinstated individual meets qualification requirements", quote := "The agency makes this determination." }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.702», "d", some 5⟩, rules := [{ kind := .effect, who := "reinstated individual", what := "becomes an SES career appointee", quote := "reinstated under § 317.702 becomes an" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s317_703 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.703»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "a/1", some 1⟩, rules := [{ kind := .right, who := "former SES career appointee", what := "be reinstated to the SES", exc := ["left appointment for misconduct, neglect, or malfeasance"], refs := [⟨UsLaw.Cfr.T5.«s317.703», "a/1", some 1⟩], quote := "is entitled by law to be reinstated" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "a/2", some 2⟩, rules := [{ kind := .right, who := "appointee with reinstatement entitlement", what := "be reinstated following termination of second appointment", when := "receiving second Presidential appointment without break", refs := [⟨UsLaw.Cfr.T5.«s317.703», "a/2", some 2⟩], quote := "continues to be entitled to be reinstated" },
+        { kind := .duty, who := "individual", what := "be reinstated as SES career appointee before second appointment", cond := ["interim period between two Presidential appointments"], refs := [⟨UsLaw.Cfr.T5.«s317.703», "a/2", some 2⟩], quote := "must be reinstated as an SES career" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "apply in writing to OPM within 90 days after separation", exc := ["direct negotiations under paragraph (d)"], refs := [⟨UsLaw.Cfr.T5.«s317.703», "d", some 15⟩], quote := "must be made to OPM within 90 days" },
+        { kind := .permission, who := "applicant", what := "submit application when resignation requested or submitted", refs := [⟨UsLaw.Cfr.T5.«s317.703», "b", some 3⟩], quote := "may be submitted as soon as" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "c/1", some 5⟩, rules := [{ kind := .duty, who := "OPM", what := "direct reinstatement within 45 days", refs := [⟨UsLaw.Cfr.T5.«s317.703», "c/1", some 5⟩], quote := "will direct reinstatement within 45 days" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "c/2/i", some 7⟩, rules := [{ kind := .duty, who := "OPM", what := "use agency last served as SES career appointee first", refs := [⟨UsLaw.Cfr.T5.«s317.703», "c/2", some 6⟩], quote := "The agency in which the individual last served" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "c/2/ii", some 8⟩, rules := [{ kind := .duty, who := "OPM", what := "use successor agency second", refs := [⟨UsLaw.Cfr.T5.«s317.703», "c/2", some 6⟩], quote := "The successor agency to the one" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "c/2/iii", some 9⟩, rules := [{ kind := .duty, who := "OPM", what := "use agency served as Presidential appointee third", refs := [⟨UsLaw.Cfr.T5.«s317.703», "c/2", some 6⟩], quote := "The agency or agencies in which the individual served" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "c/2/iv", some 10⟩, rules := [{ kind := .duty, who := "OPM", what := "use any other Executive branch agency with SES positions fourth", refs := [⟨UsLaw.Cfr.T5.«s317.703», "c/2", some 6⟩], quote := "Any other agency in the Executive branch" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "c/3", some 11⟩, rules := [{ kind := .duty, who := "directed agency", what := "assign individual to position for which qualified", refs := [⟨UsLaw.Cfr.T5.«s317.703», "c/3", some 11⟩], quote := "responsible for assigning the individual to a position" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "c/4", some 12⟩, rules := [{ kind := .power, who := "OPM", what := "allocate an additional SES space authority to the agency", refs := [⟨UsLaw.Cfr.T5.«s317.703», "c/4", some 12⟩], quote := "may, as appropriate, allocate an additional" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "c/5", some 13⟩, rules := [{ kind := .power, who := "employing agency", what := "place appointee on SES limited term or emergency appointment", when := "appointee tenders resignation, pending reinstatement", refs := [⟨UsLaw.Cfr.T5.«s317.703», "c/5", some 13⟩], quote := "may place the appointee as an interim measure" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "c/6", some 14⟩, rules := [{ kind := .duty, who := "individual", what := "be reinstated as SES career appointee before new appointment", exc := ["service as Presidential appointee continuous"], refs := [⟨UsLaw.Cfr.T5.«s317.703», "c/6", some 14⟩], quote := "must be reinstated to an appropriate position" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "d/1", some 16⟩, rules := [{ kind := .permission, who := "qualifying Presidential appointee", what := "initiate direct negotiations with agency regarding reinstatement", refs := [⟨UsLaw.Cfr.T5.«s317.703», "a", some 0⟩], quote := "may initiate direct negotiations with an agency" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "d/2", some 17⟩, rules := [{ kind := .power, who := "agency", what := "voluntarily reinstate former Presidential appointee without OPM order", refs := [⟨UsLaw.Cfr.T5.«s317.703», "d/2", some 17⟩], quote := "may voluntarily reinstate a former Presidential appointee" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "d/3", some 18⟩, rules := [{ kind := .duty, who := "agency", what := "assign individual to position for which qualified", refs := [⟨UsLaw.Cfr.T5.«s317.703», "d/3", some 18⟩], quote := "responsible for assigning the individual to a position" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "d/4", some 19⟩, rules := [{ kind := .effect, who := "direct negotiations", what := "do not extend paragraph (b) time limit", refs := [⟨UsLaw.Cfr.T5.«s317.703», "b", some 3⟩], quote := "do not extend the time limit stated" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "d/5", some 20⟩, rules := [{ kind := .power, who := "OPM", what := "allocate additional SES space authority to reinstating agency", refs := [⟨UsLaw.Cfr.T5.«s317.703», "d/5", some 20⟩], quote := "may, when appropriate and upon request" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "d/6", some 21⟩, rules := [{ kind := .right, who := "individual reinstated under paragraph (d)", what := "not entitled to further OPM assistance", refs := [⟨UsLaw.Cfr.T5.«s317.703», "d", some 15⟩], quote := "not entitled to further assistance by OPM" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "e/1", some 23⟩, rules := [{ kind := .effect, who := "individual reinstated under § 317.703", what := "becomes an SES career appointee", refs := [⟨UsLaw.Cfr.T5.«s317.703», "", none⟩], quote := "becomes an SES career appointee" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "e/2", some 24⟩, rules := [{ kind := .duty, who := "reinstated individual", what := "complete 1-year SES probationary period", cond := ["serving probationary period at Presidential appointment"], refs := [⟨UsLaw.Cfr.T5.«s317.703», "", none⟩], quote := "required to complete the 1-year SES probationary" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "f/1", some 26⟩, rules := [{ kind := .duty, who := "agency", what := "comply with OPM reinstatement order within 30 days", amt := "30 calendar days", refs := [⟨UsLaw.Cfr.T5.«s317.703», "f/1", some 26⟩], quote := "must comply with an order to reinstate" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "f/2", some 27⟩, rules := [{ kind := .duty, who := "agency", what := "notify OPM within 5 workdays of reinstatement effective date", amt := "5 workdays", refs := [⟨UsLaw.Cfr.T5.«s317.703», "f/2", some 27⟩], quote := "will notify OPM of a reinstatement action" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.703», "f/3", some 28⟩, rules := [{ kind := .right, who := "individual declining ordered reinstatement", what := "not entitled to further OPM placement assistance", refs := [⟨UsLaw.Cfr.T5.«s317.703», "f/3", some 28⟩], quote := "not entitled to further placement assistance" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 26, some 27, some 28] }
+
+noncomputable def c_s317_801 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.801»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.801», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.801», "a/1", some 1⟩, rules := [{ kind := .effect, who := "subpart coverage", what := "covers career appointee appointed by President with Senate consent", cond := ["basic pay at or above Executive Level V"], refs := [⟨UsLaw.Cfr.T5.«s317.801», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.801», "a/2", some 2⟩, rules := [{ kind := .effect, who := "subpart coverage", what := "covers career appointee appointed to Executive Schedule position", when := "on or after November 1, 1986", refs := [⟨UsLaw.Cfr.T5.«s317.801», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.801», "b/1", some 4⟩, rules := [{ kind := .right, who := "covered appointee", what := "elect to retain specified SES provisions", when := "at time of appointment", refs := [⟨UsLaw.Cfr.T5.«s317.801», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s5307», "", none⟩], quote := "may elect to retain some, all, or" },
+        { kind := .effect, who := "election", what := "remains in effect for no less than 1 year", exc := ["appointee leaves position sooner"], amt := "1 year", refs := [⟨UsLaw.Cfr.T5.«s317.801», "b/1", some 4⟩], quote := "will remain in effect for no less than" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.801», "b/2", some 5⟩, rules := [{ kind := .duty, who := "appointing agency", what := "advise appointee of election opportunity", refs := [⟨UsLaw.Cfr.T5.«s317.801», "b/2", some 5⟩], quote := "responsible for advising the appointee of the" },
+        { kind := .duty, who := "appointee", what := "make election decision in writing", refs := [⟨UsLaw.Cfr.T5.«s317.801», "b/2", some 5⟩], quote := "election decision must be in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.801», "c", some 6⟩, rules := [{ kind := .permission, who := "career appointee", what := "change election no more than once per twelve-month period", exc := ["paragraph (b) provides otherwise"], amt := "12-month period", refs := [⟨UsLaw.Cfr.T5.«s317.801», "b", some 3⟩], quote := "permitted to make an election for purposes" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
+
+noncomputable def c_s317_901 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.901»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.901», "a", some 0⟩, rules := [{ kind := .definition, who := "reassignment", what := "permanent assignment to another SES position within same agency", refs := [⟨UsLaw.Usc.T5.«s105», "", none⟩, ⟨UsLaw.Usc.T5.«s102», "", none⟩], quote := "reassignment means a permanent assignment to another" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.901», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.901», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "provide written notice at least 15 days before reassignment", exc := ["appointee consents in writing"], amt := "15 days", refs := [⟨UsLaw.Cfr.T5.«s317.901», "b/1", some 2⟩], quote := "must receive a written notice at least" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.901», "b/2", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "consult appointee and provide 60-day written notice with reasons", exc := ["appointee consents in writing"], amt := "60 days", refs := [⟨UsLaw.Cfr.T5.«s317.901», "b/2", some 3⟩], quote := "must provide the appointee a written notice" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.901», "c", some 4⟩, rules := [{ kind := .prohibition, who := "agency", what := "involuntarily reassign career appointee within 120-day moratorium period", amt := "120 days", refs := [⟨UsLaw.Cfr.T5.«s317.901», "c", some 4⟩], quote := "may not be involuntarily reassigned within" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.901», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.901», "c/1/i", some 6⟩, rules := [{ kind := .definition, who := "Head of an agency", what := "head of executive or military department or independent establishment", refs := [⟨UsLaw.Cfr.T5.«s317.901», "c/1/i", some 6⟩], quote := "Head of an agency means the head" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.901», "c/1/ii", some 7⟩, rules := [{ kind := .definition, who := "Noncareer appointee", what := "SES noncareer or limited, Schedule C, or uncompetitive Executive Schedule", refs := [⟨UsLaw.Cfr.T5.«s317.901», "c/1/ii", some 7⟩], quote := "Noncareer appointee includes an SES noncareer" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.901», "c/2", some 8⟩, rules := [{ kind := .exemption, who := "agency", what := "120-day moratorium does not apply to Unsatisfactory rating reassignment", cond := ["rating issued before appointment of new head or supervisor"], refs := [⟨UsLaw.Usc.T5.«s4314», "b/3", some 11⟩, ⟨UsLaw.Cfr.T5.«s317.901», "c/1", some 5⟩], quote := "These restrictions do not apply to the" },
+        { kind := .duty, who := "agency", what := "complete existing moratorium before effecting Unsatisfactory reassignment", cond := ["moratorium underway when final rating is issued"], refs := [⟨UsLaw.Cfr.T5.«s317.901», "c/2", some 8⟩], quote := "moratorium must be completed before the reassignment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.901», "c/3", some 9⟩, rules := [{ kind := .permission, who := "agency and appointee", what := "execute voluntary reassignment during 120-day period", cond := ["appointee agrees in writing before reassignment"], amt := "120 days", refs := [⟨UsLaw.Cfr.T5.«s317.901», "c/3", some 9⟩], quote := "voluntary reassignment during the 120-day period" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.901», "c/4", some 10⟩, rules := [{ kind := .effect, who := "120-day period calculation", what := "detail days up to 60 not counted; excess counted", amt := "60 days", refs := [⟨UsLaw.Cfr.T5.«s317.901», "c/4", some 10⟩], quote := "not to exceed a total of 60" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.901», "c/5", some 11⟩, rules := [{ kind := .power, who := "agency", what := "apply involuntary reassignment moratorium to details of acting heads/supervisors", refs := [⟨UsLaw.Cfr.T5.«s317.901», "c/5", some 11⟩], quote := "may be applied by an agency, at" },
+        { kind := .effect, who := "120-day moratorium", what := "includes acting days upon subsequent permanent appointment without break", amt := "120 days", refs := [⟨UsLaw.Cfr.T5.«s317.901», "c/5", some 11⟩], quote := "shall include any days spent in the" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.901», "d", some 12⟩, rules := [{ kind := .permission, who := "agency", what := "issue paragraph (b) advance notice during 120-day moratorium", refs := [⟨UsLaw.Cfr.T5.«s317.901», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s317.901», "c", some 4⟩], quote := "advance notice described in paragraph (b) of" },
+        { kind := .prohibition, who := "agency", what := "effect involuntary reassignment until moratorium has ended", refs := [⟨UsLaw.Cfr.T5.«s317.901», "d", some 12⟩], quote := "may not be effected until the moratorium" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s317_902 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.902»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.902», "a", some 0⟩, rules := [{ kind := .definition, who := "transfer", what := "permanent assignment or appointment to SES position in different agency", refs := [⟨UsLaw.Cfr.T5.«s317.902», "a", some 0⟩], quote := "transfer means a permanent assignment or appointment" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.902», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "obtain consent of appointee and gaining agency for transfer", exc := ["transfer connected with transfer of functions"], refs := [⟨UsLaw.Cfr.T5.«s317.902», "b", some 1⟩], quote := "cannot occur without the consent of the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s317_903 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.903»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.903», "a", some 0⟩, rules := [{ kind := .definition, who := "detail", what := "temporary assignment to another position with expected return", refs := [⟨UsLaw.Cfr.T5.«s317.903», "a", some 0⟩], quote := "detail means the temporary assignment of an" },
+        { kind := .effect, who := "detailed employee", what := "continues to encumber position from which detailed for pay/benefits", refs := [⟨UsLaw.Cfr.T5.«s317.903», "a", some 0⟩], quote := "continues to encumber the position from which" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.903», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "make internal details in increments of at most 120 days", amt := "120 days", refs := [⟨UsLaw.Cfr.T5.«s317.903», "b/1", some 2⟩], quote := "must be made in no more than" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.903», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "agency", what := "detail SES employee to unclassified duties over 240 days", amt := "240 days", refs := [⟨UsLaw.Cfr.T5.«s317.903», "b/2", some 3⟩], quote := "may not detail an SES employee to" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.903», "b/3", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "use competitive procedures for non-SES detail over 240 days", exc := ["employee eligible for noncompetitive career SES appointment"], amt := "240 days", refs := [⟨UsLaw.Cfr.T5.«s317.903», "b/3", some 4⟩], quote := "must use competitive procedures when detailing" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.903», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.903», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "obtain OPM approval for non-SES detail supervising SES over 240 days", amt := "240 days", refs := [⟨UsLaw.Cfr.T5.«s317.903», "b/4", some 5⟩], quote := "must obtain OPM approval for a detail" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.903», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "obtain OPM approval for SES detail to GS-15/below over 240 days", amt := "240 days", refs := [⟨UsLaw.Cfr.T5.«s317.903», "b/4", some 5⟩], quote := "must obtain OPM approval for a detail" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.903», "c", some 8⟩, rules := [{ kind := .prohibition, who := "agency", what := "detail person not career SES or career-type non-SES to reserved position", refs := [⟨UsLaw.Cfr.T5.«s317.903», "c", some 8⟩], quote := "Only a career SES appointee or a" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s317.903», "d", some 9⟩, rules := [{ kind := .permission, who := "agency", what := "detail any SES or non-SES appointee to general position", refs := [⟨UsLaw.Cfr.T5.«s317.903», "d", some 9⟩], quote := "Any SES appointee or non-SES appointee" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s317_904 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s317.904»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s317.904», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "require career appointee accept noncareer or limited appointment", refs := [⟨UsLaw.Cfr.T5.«s317.904», "", none⟩], quote := "may not require a career SES appointee" },
+        { kind := .duty, who := "agency", what := "document voluntary nature of noncareer/limited acceptance before effective date", refs := [⟨UsLaw.Cfr.T5.«s317.904», "", none⟩], quote := "must be documented in writing before the" },
+        { kind := .duty, who := "agency", what := "retain voluntary acceptance documentation permanently in Official Personnel Folder", refs := [⟨UsLaw.Cfr.T5.«s317.904», "", none⟩], quote := "must be retained permanently in the appointee's" }] }],
+    worded := [none] }
+
+noncomputable def c_s319_101 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s319.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s319.101», "a", some 0⟩, rules := [{ kind := .effect, who := "part coverage", what := "covers SL and ST positions above GS-15 paid under 5376", refs := [⟨UsLaw.Usc.T5.«s5376», "", none⟩], quote := "covers senior-level (SL) and scientific and" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s319.101», "b", some 1⟩, rules := [{ kind := .prohibition, who := "agency", what := "place SES-qualifying position in SL or ST system", refs := [⟨UsLaw.Usc.T5.«s3132», "a", some 0⟩], quote := "may not be placed in the SL" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s319_102 : Coverage :=
+  { sec := UsLaw.Cfr.T5.«s319.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T5.«s319.102», "a", some 0⟩, rules := [{ kind := .definition, who := "SL positions", what := "positions classified above GS-15 under 5108 not covered elsewhere", refs := [⟨UsLaw.Usc.T5.«s5108», "", none⟩], quote := "SL positions are positions classified above" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s319.102», "b", some 1⟩, rules := [{ kind := .exemption, who := "agency positions", what := "excluded chapter 51 positions excluded from SL system", refs := [⟨UsLaw.Usc.T5.«s5102», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s5102», "c", some 28⟩], quote := "are excluded from the SL system" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s319.102», "c", some 2⟩, rules := [{ kind := .effect, who := "executive branch SL positions", what := "in competitive service unless specifically excepted", refs := [⟨UsLaw.Cfr.T5.«s319.102», "c", some 2⟩], quote := "are in the competitive service unless" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def all : List Coverage := [c_s307_101, c_s307_102, c_s307_103, c_s307_104, c_s307_105, c_s308_101, c_s308_102, c_s308_103, c_s310_101, c_s310_102, c_s3101_101, c_s3101_102, c_s3101_103, c_s3101_104, c_s3101_105, c_s3101_106, c_s3101_107, c_s3101_108, c_s315_201, c_s315_202, c_s315_301, c_s315_302, c_s315_401, c_s315_402, c_s315_403, c_s315_501, c_s315_502, c_s315_503, c_s315_601, c_s315_602, c_s315_603, c_s315_604, c_s315_605, c_s315_606, c_s315_607, c_s315_608, c_s315_609, c_s315_610, c_s315_611, c_s315_612, c_s315_613, c_s315_614, c_s315_701, c_s315_702, c_s315_703, c_s315_704, c_s315_705, c_s315_706, c_s315_707, c_s315_709, c_s315_710, c_s315_711, c_s315_713, c_s315_714, c_s315_725, c_s315_901, c_s315_902, c_s315_903, c_s315_904, c_s315_905, c_s315_906, c_s315_907, c_s315_908, c_s315_909, c_s316_301, c_s316_302, c_s316_303, c_s316_304, c_s316_401, c_s316_402, c_s316_403, c_s316_601, c_s316_701, c_s316_702, c_s316_703, c_s316_901, c_s316_902, c_s316_903, c_s316_904, c_s316_905, c_s316_906, c_s316_907, c_s316_908, c_s316_909, c_s316_910, c_s316_911, c_s316_912, c_s316_913, c_s316_914, c_s317_1001, c_s317_201, c_s317_202, c_s317_301, c_s317_302, c_s317_303, c_s317_304, c_s317_305, c_s317_306, c_s317_401, c_s317_402, c_s317_403, c_s317_404, c_s317_501, c_s317_502, c_s317_503, c_s317_601, c_s317_602, c_s317_603, c_s317_604, c_s317_605, c_s317_701, c_s317_702, c_s317_703, c_s317_801, c_s317_901, c_s317_902, c_s317_903, c_s317_904, c_s319_101, c_s319_102]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s720_304, c_s720_305, c_s720_306, c_s720_307, c_s720_901, c_s723_101, c_s723_102, c_s723_103, c_s723_110, c_s723_111, c_s723_130, c_s723_140, c_s723_149, c_s723_150, c_s723_151, c_s723_160, c_s723_170, c_s724_101, c_s724_102, c_s724_103, c_s724_104, c_s724_105, c_s724_106, c_s724_201, c_s724_202, c_s724_203, c_s724_301, c_s724_302, c_s724_401, c_s724_402, c_s724_403, c_s724_404, c_s730_101, c_s730_102, c_s730_103, c_s730_104, c_s730_105, c_s731_101, c_s731_102, c_s731_103, c_s731_104, c_s731_105, c_s731_106, c_s731_201, c_s731_202, c_s731_203, c_s731_204, c_s731_205, c_s731_206, c_s731_301, c_s731_302, c_s731_303, c_s731_304, c_s731_401, c_s731_402, c_s731_403, c_s731_404].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s731_501, c_s731_502, c_s731_503, c_s731_504, c_s731_505, c_s731_506, c_s731_507, c_s731_508, c_s731_509, c_s732_101, c_s732_102, c_s732_201, c_s732_202, c_s732_203, c_s732_301, c_s732_302, c_s732_401, c_s733_101, c_s733_102, c_s733_103, c_s733_104, c_s733_105, c_s733_106, c_s733_107, c_s734_101, c_s734_102, c_s734_103, c_s734_104, c_s734_201, c_s734_202, c_s734_203, c_s734_204, c_s734_205, c_s734_206, c_s734_207, c_s734_208, c_s734_301, c_s734_302, c_s734_303, c_s734_304, c_s734_305, c_s734_306, c_s734_307, c_s734_401, c_s734_402].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s734_403, c_s734_404, c_s734_405, c_s734_406, c_s734_407, c_s734_408, c_s734_409, c_s734_410, c_s734_411, c_s734_412, c_s734_413, c_s734_501, c_s734_502, c_s734_503, c_s734_504, c_s734_601, c_s734_701, c_s734_702].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s307_101, c_s307_102, c_s307_103, c_s307_104, c_s307_105, c_s308_101, c_s308_102, c_s308_103, c_s310_101, c_s310_102, c_s3101_101, c_s3101_102, c_s3101_103, c_s3101_104, c_s3101_105, c_s3101_106, c_s3101_107, c_s3101_108, c_s315_201, c_s315_202, c_s315_301, c_s315_302, c_s315_401, c_s315_402, c_s315_403, c_s315_501, c_s315_502, c_s315_503, c_s315_601, c_s315_602, c_s315_603, c_s315_604, c_s315_605, c_s315_606, c_s315_607, c_s315_608, c_s315_609, c_s315_610, c_s315_611, c_s315_612].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s315_613, c_s315_614, c_s315_701, c_s315_702, c_s315_703, c_s315_704, c_s315_705, c_s315_706, c_s315_707, c_s315_709, c_s315_710, c_s315_711, c_s315_713, c_s315_714, c_s315_725, c_s315_901, c_s315_902, c_s315_903, c_s315_904, c_s315_905, c_s315_906, c_s315_907, c_s315_908, c_s315_909, c_s316_301, c_s316_302, c_s316_303, c_s316_304, c_s316_401, c_s316_402, c_s316_403, c_s316_601, c_s316_701, c_s316_702, c_s316_703, c_s316_901, c_s316_902, c_s316_903, c_s316_904, c_s316_905, c_s316_906, c_s316_907, c_s316_908, c_s316_909, c_s316_910, c_s316_911, c_s316_912, c_s316_913, c_s316_914, c_s317_1001, c_s317_201, c_s317_202, c_s317_301].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s317_302, c_s317_303, c_s317_304, c_s317_305, c_s317_306, c_s317_401, c_s317_402, c_s317_403, c_s317_404, c_s317_501, c_s317_502, c_s317_503, c_s317_601, c_s317_602, c_s317_603, c_s317_604, c_s317_605, c_s317_701, c_s317_702, c_s317_703, c_s317_801, c_s317_901, c_s317_902, c_s317_903, c_s317_904, c_s319_101, c_s319_102].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T5.N35

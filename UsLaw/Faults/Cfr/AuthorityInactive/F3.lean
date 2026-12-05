@@ -1,61 +1,104 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T20.S12
-import UsLaw.Cfr.T22.S2
+import UsLaw.Cfr.T22.S0
+import UsLaw.Cfr.T22.S10
+import UsLaw.Cfr.T22.S11
+import UsLaw.Cfr.T22.S4
+import UsLaw.Cfr.T22.S5
+import UsLaw.Cfr.T22.S7
+import UsLaw.Cfr.T22.S8
+import UsLaw.Cfr.T22.S9
 import UsLaw.Cfr.T23.S0
-import UsLaw.Cfr.T23.S2
 import UsLaw.Cfr.T23.S3
-import UsLaw.Cfr.T25.S0
 import UsLaw.Cfr.T25.S1
+import UsLaw.Cfr.T25.S10
 import UsLaw.Cfr.T25.S11
 import UsLaw.Cfr.T25.S12
 import UsLaw.Cfr.T25.S13
+import UsLaw.Cfr.T25.S14
 import UsLaw.Cfr.T25.S15
 import UsLaw.Cfr.T25.S2
 import UsLaw.Cfr.T25.S3
 import UsLaw.Cfr.T25.S4
 import UsLaw.Cfr.T25.S5
-import UsLaw.Cfr.T25.S6
 import UsLaw.Cfr.T25.S7
+import UsLaw.Cfr.T25.S8
 import UsLaw.Cfr.T25.S9
-import UsLaw.Cfr.T26.S0
-import UsLaw.Cfr.T26.S1
-import UsLaw.Cfr.T26.S12
-import UsLaw.Cfr.T26.S15
-import UsLaw.Cfr.T26.S16
-import UsLaw.Cfr.T26.S17
-import UsLaw.Cfr.T26.S19
-import UsLaw.Cfr.T26.S2
-import UsLaw.Cfr.T26.S9
-import UsLaw.Cfr.T27.S10
 import UsLaw.Cfr.T27.S11
-import UsLaw.Cfr.T27.S12
-import UsLaw.Cfr.T27.S6
-import UsLaw.Cfr.T38.S8
-import UsLaw.Cfr.T42.S5
+import UsLaw.Cfr.T27.S8
+import UsLaw.Cfr.T27.S9
+import UsLaw.Cfr.T38.S7
+import UsLaw.Cfr.T42.S1
 import UsLaw.Cfr.T43.S16
-import UsLaw.Cfr.T43.S4
-import UsLaw.Cfr.T48.S21
-import UsLaw.Cfr.T49.S0
-import UsLaw.Cfr.T5.S16
-import UsLaw.Cfr.T7.S22
-import UsLaw.Usc.T22.S11
+import UsLaw.Cfr.T48.S30
+import UsLaw.Cfr.T48.S31
+import UsLaw.Cfr.T48.S32
+import UsLaw.Cfr.T49.S29
+import UsLaw.Cfr.T5.S9
+import UsLaw.Cfr.T7.S48
 import UsLaw.Usc.T22.S12
+import UsLaw.Usc.T22.S13
 import UsLaw.Usc.T22.S5
 import UsLaw.Usc.T23.S0
 import UsLaw.Usc.T25.S0
-import UsLaw.Usc.T25.S1
-import UsLaw.Usc.T25.S2
+import UsLaw.Usc.T25.S3
 import UsLaw.Usc.T25.S4
-import UsLaw.Usc.T26.S0
-import UsLaw.Usc.T26.S1
-import UsLaw.Usc.T26.S2
-import UsLaw.Usc.T26.S3
-import UsLaw.Usc.T26.S4
-import UsLaw.Usc.T26.S7
+import UsLaw.Usc.T25.S5
+import UsLaw.Usc.T25.S6
+import UsLaw.Usc.T25.S7
 
 namespace UsLaw.Faults.Cfr.AuthorityInactive.F3
 open UsLaw
 
+/-- /us/cfr/t22/s19.1: authority cites a statute section the Code marks repealed -/
+noncomputable def f_d13365248465 : Fault := { id := "d13365248465", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s19.1», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s191.1: authority cites a statute section the Code marks repealed -/
+noncomputable def f_4fdf70532c46 : Fault := { id := "4fdf70532c46", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s191.1», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s2.1: authority cites a statute section the Code marks repealed -/
+noncomputable def f_f2f6ae4f5d59 : Fault := { id := "f2f6ae4f5d59", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s2.1», "", none⟩, words := "22 U.S.C. 2658, 2666", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s2.2: authority cites a statute section the Code marks repealed -/
+noncomputable def f_4bcc4dffd965 : Fault := { id := "4bcc4dffd965", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s2.2», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s2.3: authority cites a statute section the Code marks repealed -/
+noncomputable def f_8dd3a3e9cce6 : Fault := { id := "8dd3a3e9cce6", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s2.3», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s2.4: authority cites a statute section the Code marks repealed -/
+noncomputable def f_86e9e2a70864 : Fault := { id := "86e9e2a70864", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s2.4», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s2.5: authority cites a statute section the Code marks repealed -/
+noncomputable def f_d1a7af8574bf : Fault := { id := "d1a7af8574bf", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s2.5», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s21.1: authority cites a statute section the Code marks repealed -/
+noncomputable def f_31c172c5050e : Fault := { id := "31c172c5050e", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s21.1», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s218.01: authority cites a statute section the Code marks repealed -/
+noncomputable def f_96d987c7e0ac : Fault := { id := "96d987c7e0ac", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s218.01», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s3a.1: authority cites a statute section the Code marks repealed -/
+noncomputable def f_11a64604f579 : Fault := { id := "11a64604f579", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s3a.1», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s503.1: authority cites a statute section the Code marks repealed -/
+noncomputable def f_9b0228e53486 : Fault := { id := "9b0228e53486", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s503.1», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s521.1: authority cites a statute section the Code marks repealed -/
+noncomputable def f_bc0e121a9a4c : Fault := { id := "bc0e121a9a4c", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s521.1», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s63.1: authority cites a statute section the Code marks repealed -/
+noncomputable def f_71f6023bf25a : Fault := { id := "71f6023bf25a", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s63.1», "", none⟩, words := "22 U.S.C. 2658, 2451", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s91.1: authority cites a statute section the Code marks repealed -/
+noncomputable def f_121e5e54c443 : Fault := { id := "121e5e54c443", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s91.1», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s93.1: authority cites a statute section the Code marks repealed -/
+noncomputable def f_286944437a4d : Fault := { id := "286944437a4d", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s93.1», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s93.1: authority cites a statute section the Code marks repealed -/
+noncomputable def f_06d3cb93ef7c : Fault := { id := "06d3cb93ef7c", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s93.1», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s93.2: authority cites a statute section the Code marks repealed -/
+noncomputable def f_b8fbe56fee54 : Fault := { id := "b8fbe56fee54", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s93.2», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s9b.1: authority cites a statute section the Code marks repealed -/
+noncomputable def f_a076ac45b34f : Fault := { id := "a076ac45b34f", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s9b.1», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t48/s602.101: authority cites a statute section the Code marks repealed -/
+noncomputable def f_69f44b13697c : Fault := { id := "69f44b13697c", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T48.«s602.101», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t48/s611.002: authority cites a statute section the Code marks repealed -/
+noncomputable def f_e8c720a5932d : Fault := { id := "e8c720a5932d", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T48.«s611.002», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t48/s614.201: authority cites a statute section the Code marks repealed -/
+noncomputable def f_8226bf52e550 : Fault := { id := "8226bf52e550", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T48.«s614.201», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t48/s624.203: authority cites a statute section the Code marks repealed -/
+noncomputable def f_59624afa85fe : Fault := { id := "59624afa85fe", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T48.«s624.203», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t48/s625.103: authority cites a statute section the Code marks repealed -/
+noncomputable def f_6b1291951ae6 : Fault := { id := "6b1291951ae6", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T48.«s625.103», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t48/s629.101: authority cites a statute section the Code marks repealed -/
+noncomputable def f_011898a5c20a : Fault := { id := "011898a5c20a", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T48.«s629.101», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t48/s634.003: authority cites a statute section the Code marks repealed -/
+noncomputable def f_a1bfc184810b : Fault := { id := "a1bfc184810b", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T48.«s634.003», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
 /-- /us/cfr/t48/s639.107: authority cites a statute section the Code marks repealed -/
 noncomputable def f_1d8e6410cb09 : Fault := { id := "1d8e6410cb09", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T48.«s639.107», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
 /-- /us/cfr/t48/s641.201: authority cites a statute section the Code marks repealed -/
@@ -68,6 +111,8 @@ noncomputable def f_40840cf45b94 : Fault := { id := "40840cf45b94", kind := .aut
 noncomputable def f_54df27bc0f52 : Fault := { id := "54df27bc0f52", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T48.«s651.7001», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
 /-- /us/cfr/t48/s653.000: authority cites a statute section the Code marks repealed -/
 noncomputable def f_2bd88509a915 : Fault := { id := "2bd88509a915", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T48.«s653.000», "", none⟩, words := "22 U.S.C. 2658", evidence := .inactive UsLaw.Usc.T22.«s2658» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t22/s2.1: cites a section the Code lists as repealed -/
+noncomputable def f_0fe1d7b8d215 : Fault := { id := "0fe1d7b8d215", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s2.1», "", none⟩, words := "22 U.S.C. 2658, 2666", evidence := .inactive UsLaw.Usc.T22.«s2666» "", note := "cites a section the Code lists as repealed" }
 /-- /us/cfr/t22/s101.1: authority cites a statute section the Code marks repealed -/
 noncomputable def f_fdb270523896 : Fault := { id := "fdb270523896", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T22.«s101.1», "", none⟩, words := "22 U.S.C. 842", evidence := .inactive UsLaw.Usc.T22.«s842» "", note := "authority cites a statute section the Code marks repealed" }
 /-- /us/cfr/t22/s92.65: authority cites a statute section the Code marks repealed -/
@@ -96,6 +141,10 @@ noncomputable def f_97d89037b8d4 : Fault := { id := "97d89037b8d4", kind := .aut
 noncomputable def f_d431599db4ab : Fault := { id := "d431599db4ab", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T23.«s940.1», "", none⟩, words := "23 U.S.C. 101, 106, 109, 133, 315, and 508", evidence := .inactive UsLaw.Usc.T23.«s508» "", note := "authority cites a statute section the Code marks repealed" }
 /-- /us/cfr/t25/s61.1: authority cites a statute section the Code marks omitted -/
 noncomputable def f_56c06e8c4d6d : Fault := { id := "56c06e8c4d6d", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T25.«s61.1», "", none⟩, words := "25 U.S.C. 2 and 9, 1300d-3(b), 1401", evidence := .inactive UsLaw.Usc.T25.«s1300d–3» "", note := "authority cites a statute section the Code marks omitted" }
+/-- /us/cfr/t25/s31.3: cites a section the Code lists as repealed -/
+noncomputable def f_429240a8bac5 : Fault := { id := "429240a8bac5", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T25.«s31.3», "", none⟩, words := "25 U.S.C. 288, 289, 297", evidence := .inactive UsLaw.Usc.T25.«s288» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t25/s31.3: cites a section the Code lists as repealed -/
+noncomputable def f_c96bfc2006da : Fault := { id := "c96bfc2006da", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T25.«s31.3», "", none⟩, words := "25 U.S.C. 288, 289, 297", evidence := .inactive UsLaw.Usc.T25.«s289» "", note := "cites a section the Code lists as repealed" }
 /-- /us/cfr/t25/s31.3: authority cites a statute section the Code marks repealed -/
 noncomputable def f_68a259105021 : Fault := { id := "68a259105021", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T25.«s31.3», "", none⟩, words := "25 U.S.C. 288, 289, 297", evidence := .inactive UsLaw.Usc.T25.«s297» "", note := "authority cites a statute section the Code marks repealed" }
 /-- /us/cfr/t25/s122.1: authority cites a statute section the Code marks repealed -/
@@ -194,82 +243,26 @@ noncomputable def f_c85cb157f8e6 : Fault := { id := "c85cb157f8e6", kind := .aut
 noncomputable def f_b709a321a816 : Fault := { id := "b709a321a816", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T25.«s168.1», "", none⟩, words := "25 U.S.C. 2, 640d-8, and 640d-18", evidence := .inactive UsLaw.Usc.T25.«s640d–18» "", note := "authority cites a statute section the Code marks omitted" }
 /-- /us/cfr/t25/s168.1: authority cites a statute section the Code marks omitted -/
 noncomputable def f_562f8ea074d7 : Fault := { id := "562f8ea074d7", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T25.«s168.1», "", none⟩, words := "25 U.S.C. 2, 640d-8, and 640d-18", evidence := .inactive UsLaw.Usc.T25.«s640d–8» "", note := "authority cites a statute section the Code marks omitted" }
-/-- /us/cfr/t26/s1.0-1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_8d007f8f197a : Fault := { id := "8d007f8f197a", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.0-1», "", none⟩, words := "26 U.S.C. 103A(j)", evidence := .inactive UsLaw.Usc.T26.«s103A» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s6a.103A-1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_6972f0ab8928 : Fault := { id := "6972f0ab8928", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s6a.103A-1», "", none⟩, words := "26 U.S.C. 103A(j)", evidence := .inactive UsLaw.Usc.T26.«s103A» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s6a.103A-2: authority cites a statute section the Code marks repealed -/
-noncomputable def f_d5ef408f7ea9 : Fault := { id := "d5ef408f7ea9", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s6a.103A-2», "", none⟩, words := "26 U.S.C. 103A(j)", evidence := .inactive UsLaw.Usc.T26.«s103A» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s6a.103A-3: authority cites a statute section the Code marks repealed -/
-noncomputable def f_7524348b8e88 : Fault := { id := "7524348b8e88", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s6a.103A-3», "", none⟩, words := "26 U.S.C. 103A(j)", evidence := .inactive UsLaw.Usc.T26.«s103A» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t20/s615.1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_922fef23bdcc : Fault := { id := "922fef23bdcc", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T20.«s615.1», "", none⟩, words := "26 U.S.C. 1102", evidence := .inactive UsLaw.Usc.T26.«s1102» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s301.269B-1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_1d511dd503f2 : Fault := { id := "1d511dd503f2", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s301.269B-1», "", none⟩, words := "26 U.S.C. 1103", evidence := .inactive UsLaw.Usc.T26.«s1103» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.120-3: authority cites a statute section the Code marks repealed -/
-noncomputable def f_2e6882608bc7 : Fault := { id := "2e6882608bc7", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.120-3», "", none⟩, words := "26 U.S.C. 120(c)(4), 7805", evidence := .inactive UsLaw.Usc.T26.«s120» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.0-1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_afa6a7eca920 : Fault := { id := "afa6a7eca920", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.0-1», "", none⟩, words := "26 U.S.C. 1397E", evidence := .inactive UsLaw.Usc.T26.«s1397E» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s301.9100-12T: authority cites a statute section the Code marks repealed -/
-noncomputable def f_ec0857d3dd09 : Fault := { id := "ec0857d3dd09", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s301.9100-12T», "", none⟩, words := "26 U.S.C. 191(b)", evidence := .inactive UsLaw.Usc.T26.«s191» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.1041-1T: authority cites a statute section the Code marks repealed -/
-noncomputable def f_b90f27130f84 : Fault := { id := "b90f27130f84", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.1041-1T», "", none⟩, words := "26 U.S.C. 215(c)", evidence := .inactive UsLaw.Usc.T26.«s215» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.215-1T: authority cites a statute section the Code marks repealed -/
-noncomputable def f_69298810b4fb : Fault := { id := "69298810b4fb", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.215-1T», "", none⟩, words := "26 U.S.C. 215(c)", evidence := .inactive UsLaw.Usc.T26.«s215» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.71-1T: authority cites a statute section the Code marks repealed -/
-noncomputable def f_1527ab19ac77 : Fault := { id := "1527ab19ac77", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.71-1T», "", none⟩, words := "26 U.S.C. 152(e)(2)(A), 215(c)", evidence := .inactive UsLaw.Usc.T26.«s215» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.71-1T: authority cites a statute section the Code marks repealed -/
-noncomputable def f_1b166efadad2 : Fault := { id := "1b166efadad2", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.71-1T», "", none⟩, words := "26 U.S.C. 215(c)", evidence := .inactive UsLaw.Usc.T26.«s215» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.0-1: authority cites a statute section the Code marks renumbered -/
-noncomputable def f_ebb7ace045ef : Fault := { id := "ebb7ace045ef", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.0-1», "", none⟩, words := "26 U.S.C. 28(d)(5)", evidence := .inactive UsLaw.Usc.T26.«s28» "", note := "authority cites a statute section the Code marks renumbered" }
-/-- /us/cfr/t26/s1.0-1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_cc154e002559 : Fault := { id := "cc154e002559", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.0-1», "", none⟩, words := "26 U.S.C. 30(d)(2)", evidence := .inactive UsLaw.Usc.T26.«s30» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.0-1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_879f467c563b : Fault := { id := "879f467c563b", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.0-1», "", none⟩, words := "26 U.S.C. 30", evidence := .inactive UsLaw.Usc.T26.«s30» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s48.4221-2: authority cites a statute section the Code marks repealed -/
-noncomputable def f_ee3236c1cbce : Fault := { id := "ee3236c1cbce", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s48.4221-2», "", none⟩, words := "26 U.S.C. 4051, 4052, 4061, and 7805", evidence := .inactive UsLaw.Usc.T26.«s4061» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s48.4222(c)-1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_e524c420d043 : Fault := { id := "e524c420d043", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s48.4222(c)-1», "", none⟩, words := "26 U.S.C. 4051, 4052, 4061, and 7805", evidence := .inactive UsLaw.Usc.T26.«s4061» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s48.0-1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_da6253594689 : Fault := { id := "da6253594689", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s48.0-1», "", none⟩, words := "26 U.S.C. 4191", evidence := .inactive UsLaw.Usc.T26.«s4191» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s48.0-1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_d93eab246e0f : Fault := { id := "d93eab246e0f", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s48.0-1», "", none⟩, words := "26 U.S.C. 4191(b)(2)", evidence := .inactive UsLaw.Usc.T26.«s4191» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.44B-1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_715d6d5ab2ed : Fault := { id := "715d6d5ab2ed", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.44B-1», "", none⟩, words := "26 U.S.C. 44B", evidence := .inactive UsLaw.Usc.T26.«s44B» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.52-1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_af03fdbe964a : Fault := { id := "af03fdbe964a", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.52-1», "", none⟩, words := "26 U.S.C. 44B", evidence := .inactive UsLaw.Usc.T26.«s44B» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.52-2: authority cites a statute section the Code marks repealed -/
-noncomputable def f_7f057abcac67 : Fault := { id := "7f057abcac67", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.52-2», "", none⟩, words := "26 U.S.C. 44B", evidence := .inactive UsLaw.Usc.T26.«s44B» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.52-3: authority cites a statute section the Code marks repealed -/
-noncomputable def f_6614ffa32dae : Fault := { id := "6614ffa32dae", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.52-3», "", none⟩, words := "26 U.S.C. 44B", evidence := .inactive UsLaw.Usc.T26.«s44B» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.53-1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_6e84e6f776c2 : Fault := { id := "6e84e6f776c2", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.53-1», "", none⟩, words := "26 U.S.C. 44B", evidence := .inactive UsLaw.Usc.T26.«s44B» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.53-2: authority cites a statute section the Code marks repealed -/
-noncomputable def f_c55ec09a2e79 : Fault := { id := "c55ec09a2e79", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.53-2», "", none⟩, words := "26 U.S.C. 44B", evidence := .inactive UsLaw.Usc.T26.«s44B» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.53-3: authority cites a statute section the Code marks repealed -/
-noncomputable def f_9772f7e6cf05 : Fault := { id := "9772f7e6cf05", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.53-3», "", none⟩, words := "26 U.S.C. 44B", evidence := .inactive UsLaw.Usc.T26.«s44B» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s301.269B-1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_ce9d4f33b62f : Fault := { id := "ce9d4f33b62f", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s301.269B-1», "", none⟩, words := "26 U.S.C. 42, 48, 56, 83, 141, 142, 143, 145, 147, 165, 168, 216, 263, 263A, 448, 453C, 468B, 469, 474, 585, 616, 617, 1", evidence := .inactive UsLaw.Usc.T26.«s453C» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s301.269B-1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_585e06591ab1 : Fault := { id := "585e06591ab1", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s301.269B-1», "", none⟩, words := "26 U.S.C. 463(d)", evidence := .inactive UsLaw.Usc.T26.«s463» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t26/s1.0-1: authority cites a statute section the Code marks repealed -/
-noncomputable def f_b327c2729834 : Fault := { id := "b327c2729834", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T26.«s1.0-1», "", none⟩, words := "26 U.S.C. 466", evidence := .inactive UsLaw.Usc.T26.«s466» "", note := "authority cites a statute section the Code marks repealed" }
-/-- /us/cfr/t27/s26.126: authority cites a statute section the Code marks repealed -/
-noncomputable def f_8d9b6df25f12 : Fault := { id := "8d9b6df25f12", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T27.«s26.126», "", none⟩, words := "26 U.S.C. 5061, 5205", evidence := .inactive UsLaw.Usc.T26.«s5205» "", note := "authority cites a statute section the Code marks repealed" }
+/-- /us/cfr/t25/s166.1: cites a section the Code lists as repealed -/
+noncomputable def f_e8b720363782 : Fault := { id := "e8b720363782", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T25.«s166.1», "", none⟩, words := "25 U.S.C. 68", evidence := .inactive UsLaw.Usc.T25.«s68» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t25/s213.3: cites a section the Code lists as repealed -/
+noncomputable def f_87ef299c6829 : Fault := { id := "87ef299c6829", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T25.«s213.3», "", none⟩, words := "25 U.S.C. 68", evidence := .inactive UsLaw.Usc.T25.«s68» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t25/s227.3: cites a section the Code lists as repealed -/
+noncomputable def f_93f4d3c6444e : Fault := { id := "93f4d3c6444e", kind := .authorityInactive, site := ⟨UsLaw.Cfr.T25.«s227.3», "", none⟩, words := "25 U.S.C. 68", evidence := .inactive UsLaw.Usc.T25.«s68» "", note := "cites a section the Code lists as repealed" }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_1d8e6410cb09, f_1204ad636da6, f_4e3950d93a8b, f_40840cf45b94, f_54df27bc0f52, f_2bd88509a915, f_fdb270523896, f_eedc9c1061fe, f_5edd82d5a2eb, f_7122676b6d28].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_3f341c009f67, f_ed840c938711, f_c45f2200c52e, f_aef4a0a8adb5, f_f2397d4b2ad6, f_0d7043d8dffc, f_72055d2d827f, f_97d89037b8d4, f_d431599db4ab, f_56c06e8c4d6d].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_68a259105021, f_8ecd52c4bfce, f_b52fd43c4d4c, f_220056d80a05, f_358789d55345, f_e6f7234b0ce6, f_29885398cb59, f_09e30baf2d41, f_ead34c5fd6cf, f_24cdd81a9bc7].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_278d16089679, f_995cbb7af8f9, f_4979628e8a48, f_09657a80b0e6, f_3ffd845e5d6d, f_198f082a0e1e, f_e36e3be04be7, f_8d0705663fcd, f_e023c6f4a327, f_0f36cbad4268].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_5d30ecaade9c, f_611cb88b9e83, f_a7843ab28123, f_8f8ef29f02ff, f_a63c6a71ad91, f_411a49ea68c5, f_4d7a9c35f558, f_7e1e17bbdf62, f_e31200737328, f_f83b2d334242].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_277b8cdd0bac, f_7d32dcc55168, f_6ca90c671a60, f_c6a5fed4e4ee, f_ee354ba7f8af, f_b6c2e856fe0b, f_b19935f6b8d5, f_1cb657930d4b, f_6cdb694088cd, f_b90abfd951ed].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_75b91fa7d6e7, f_770d6e17a715, f_27c2d414308c, f_47dcec921dab, f_fc8a410a64f5, f_954efeeefa6b, f_c85cb157f8e6, f_b709a321a816, f_562f8ea074d7, f_8d007f8f197a].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_6972f0ab8928, f_d5ef408f7ea9, f_7524348b8e88, f_922fef23bdcc, f_1d511dd503f2, f_2e6882608bc7, f_afa6a7eca920, f_ec0857d3dd09, f_b90f27130f84, f_69298810b4fb].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_1527ab19ac77, f_1b166efadad2, f_ebb7ace045ef, f_cc154e002559, f_879f467c563b, f_ee3236c1cbce, f_e524c420d043, f_da6253594689, f_d93eab246e0f, f_715d6d5ab2ed].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_af03fdbe964a, f_7f057abcac67, f_6614ffa32dae, f_6e84e6f776c2, f_c55ec09a2e79, f_9772f7e6cf05, f_ce9d4f33b62f, f_585e06591ab1, f_b327c2729834, f_8d9b6df25f12].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_1d8e6410cb09, f_1204ad636da6, f_4e3950d93a8b, f_40840cf45b94, f_54df27bc0f52, f_2bd88509a915, f_fdb270523896, f_eedc9c1061fe, f_5edd82d5a2eb, f_7122676b6d28, f_3f341c009f67, f_ed840c938711, f_c45f2200c52e, f_aef4a0a8adb5, f_f2397d4b2ad6, f_0d7043d8dffc, f_72055d2d827f, f_97d89037b8d4, f_d431599db4ab, f_56c06e8c4d6d, f_68a259105021, f_8ecd52c4bfce, f_b52fd43c4d4c, f_220056d80a05, f_358789d55345, f_e6f7234b0ce6, f_29885398cb59, f_09e30baf2d41, f_ead34c5fd6cf, f_24cdd81a9bc7, f_278d16089679, f_995cbb7af8f9, f_4979628e8a48, f_09657a80b0e6, f_3ffd845e5d6d, f_198f082a0e1e, f_e36e3be04be7, f_8d0705663fcd, f_e023c6f4a327, f_0f36cbad4268, f_5d30ecaade9c, f_611cb88b9e83, f_a7843ab28123, f_8f8ef29f02ff, f_a63c6a71ad91, f_411a49ea68c5, f_4d7a9c35f558, f_7e1e17bbdf62, f_e31200737328, f_f83b2d334242, f_277b8cdd0bac, f_7d32dcc55168, f_6ca90c671a60, f_c6a5fed4e4ee, f_ee354ba7f8af, f_b6c2e856fe0b, f_b19935f6b8d5, f_1cb657930d4b, f_6cdb694088cd, f_b90abfd951ed, f_75b91fa7d6e7, f_770d6e17a715, f_27c2d414308c, f_47dcec921dab, f_fc8a410a64f5, f_954efeeefa6b, f_c85cb157f8e6, f_b709a321a816, f_562f8ea074d7, f_8d007f8f197a, f_6972f0ab8928, f_d5ef408f7ea9, f_7524348b8e88, f_922fef23bdcc, f_1d511dd503f2, f_2e6882608bc7, f_afa6a7eca920, f_ec0857d3dd09, f_b90f27130f84, f_69298810b4fb, f_1527ab19ac77, f_1b166efadad2, f_ebb7ace045ef, f_cc154e002559, f_879f467c563b, f_ee3236c1cbce, f_e524c420d043, f_da6253594689, f_d93eab246e0f, f_715d6d5ab2ed, f_af03fdbe964a, f_7f057abcac67, f_6614ffa32dae, f_6e84e6f776c2, f_c55ec09a2e79, f_9772f7e6cf05, f_ce9d4f33b62f, f_585e06591ab1, f_b327c2729834, f_8d9b6df25f12]
+theorem ok0 : [f_d13365248465, f_4fdf70532c46, f_f2f6ae4f5d59, f_4bcc4dffd965, f_8dd3a3e9cce6, f_86e9e2a70864, f_d1a7af8574bf, f_31c172c5050e, f_96d987c7e0ac, f_11a64604f579].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_9b0228e53486, f_bc0e121a9a4c, f_71f6023bf25a, f_121e5e54c443, f_286944437a4d, f_06d3cb93ef7c, f_b8fbe56fee54, f_a076ac45b34f, f_69f44b13697c, f_e8c720a5932d].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_8226bf52e550, f_59624afa85fe, f_6b1291951ae6, f_011898a5c20a, f_a1bfc184810b, f_1d8e6410cb09, f_1204ad636da6, f_4e3950d93a8b, f_40840cf45b94, f_54df27bc0f52].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_2bd88509a915, f_0fe1d7b8d215, f_fdb270523896, f_eedc9c1061fe, f_5edd82d5a2eb, f_7122676b6d28, f_3f341c009f67, f_ed840c938711, f_c45f2200c52e, f_aef4a0a8adb5].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_f2397d4b2ad6, f_0d7043d8dffc, f_72055d2d827f, f_97d89037b8d4, f_d431599db4ab, f_56c06e8c4d6d, f_429240a8bac5, f_c96bfc2006da, f_68a259105021, f_8ecd52c4bfce].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_b52fd43c4d4c, f_220056d80a05, f_358789d55345, f_e6f7234b0ce6, f_29885398cb59, f_09e30baf2d41, f_ead34c5fd6cf, f_24cdd81a9bc7, f_278d16089679, f_995cbb7af8f9].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_4979628e8a48, f_09657a80b0e6, f_3ffd845e5d6d, f_198f082a0e1e, f_e36e3be04be7, f_8d0705663fcd, f_e023c6f4a327, f_0f36cbad4268, f_5d30ecaade9c, f_611cb88b9e83].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_a7843ab28123, f_8f8ef29f02ff, f_a63c6a71ad91, f_411a49ea68c5, f_4d7a9c35f558, f_7e1e17bbdf62, f_e31200737328, f_f83b2d334242, f_277b8cdd0bac, f_7d32dcc55168].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_6ca90c671a60, f_c6a5fed4e4ee, f_ee354ba7f8af, f_b6c2e856fe0b, f_b19935f6b8d5, f_1cb657930d4b, f_6cdb694088cd, f_b90abfd951ed, f_75b91fa7d6e7, f_770d6e17a715].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_27c2d414308c, f_47dcec921dab, f_fc8a410a64f5, f_954efeeefa6b, f_c85cb157f8e6, f_b709a321a816, f_562f8ea074d7, f_e8b720363782, f_87ef299c6829, f_93f4d3c6444e].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_d13365248465, f_4fdf70532c46, f_f2f6ae4f5d59, f_4bcc4dffd965, f_8dd3a3e9cce6, f_86e9e2a70864, f_d1a7af8574bf, f_31c172c5050e, f_96d987c7e0ac, f_11a64604f579, f_9b0228e53486, f_bc0e121a9a4c, f_71f6023bf25a, f_121e5e54c443, f_286944437a4d, f_06d3cb93ef7c, f_b8fbe56fee54, f_a076ac45b34f, f_69f44b13697c, f_e8c720a5932d, f_8226bf52e550, f_59624afa85fe, f_6b1291951ae6, f_011898a5c20a, f_a1bfc184810b, f_1d8e6410cb09, f_1204ad636da6, f_4e3950d93a8b, f_40840cf45b94, f_54df27bc0f52, f_2bd88509a915, f_0fe1d7b8d215, f_fdb270523896, f_eedc9c1061fe, f_5edd82d5a2eb, f_7122676b6d28, f_3f341c009f67, f_ed840c938711, f_c45f2200c52e, f_aef4a0a8adb5, f_f2397d4b2ad6, f_0d7043d8dffc, f_72055d2d827f, f_97d89037b8d4, f_d431599db4ab, f_56c06e8c4d6d, f_429240a8bac5, f_c96bfc2006da, f_68a259105021, f_8ecd52c4bfce, f_b52fd43c4d4c, f_220056d80a05, f_358789d55345, f_e6f7234b0ce6, f_29885398cb59, f_09e30baf2d41, f_ead34c5fd6cf, f_24cdd81a9bc7, f_278d16089679, f_995cbb7af8f9, f_4979628e8a48, f_09657a80b0e6, f_3ffd845e5d6d, f_198f082a0e1e, f_e36e3be04be7, f_8d0705663fcd, f_e023c6f4a327, f_0f36cbad4268, f_5d30ecaade9c, f_611cb88b9e83, f_a7843ab28123, f_8f8ef29f02ff, f_a63c6a71ad91, f_411a49ea68c5, f_4d7a9c35f558, f_7e1e17bbdf62, f_e31200737328, f_f83b2d334242, f_277b8cdd0bac, f_7d32dcc55168, f_6ca90c671a60, f_c6a5fed4e4ee, f_ee354ba7f8af, f_b6c2e856fe0b, f_b19935f6b8d5, f_1cb657930d4b, f_6cdb694088cd, f_b90abfd951ed, f_75b91fa7d6e7, f_770d6e17a715, f_27c2d414308c, f_47dcec921dab, f_fc8a410a64f5, f_954efeeefa6b, f_c85cb157f8e6, f_b709a321a816, f_562f8ea074d7, f_e8b720363782, f_87ef299c6829, f_93f4d3c6444e]
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_1d8e6410cb09, f_1204ad636da6, f_4e3950d93a8b, f_40840cf45b94, f_54df27bc0f52, f_2bd88509a915, f_fdb270523896, f_eedc9c1061fe, f_5edd82d5a2eb, f_7122676b6d28, f_3f341c009f67, f_ed840c938711, f_c45f2200c52e, f_aef4a0a8adb5, f_f2397d4b2ad6, f_0d7043d8dffc, f_72055d2d827f, f_97d89037b8d4, f_d431599db4ab, f_56c06e8c4d6d, f_68a259105021, f_8ecd52c4bfce, f_b52fd43c4d4c, f_220056d80a05, f_358789d55345, f_e6f7234b0ce6, f_29885398cb59, f_09e30baf2d41, f_ead34c5fd6cf, f_24cdd81a9bc7, f_278d16089679, f_995cbb7af8f9, f_4979628e8a48, f_09657a80b0e6, f_3ffd845e5d6d, f_198f082a0e1e, f_e36e3be04be7, f_8d0705663fcd, f_e023c6f4a327, f_0f36cbad4268, f_5d30ecaade9c, f_611cb88b9e83, f_a7843ab28123, f_8f8ef29f02ff, f_a63c6a71ad91, f_411a49ea68c5, f_4d7a9c35f558, f_7e1e17bbdf62, f_e31200737328, f_f83b2d334242, f_277b8cdd0bac, f_7d32dcc55168, f_6ca90c671a60, f_c6a5fed4e4ee, f_ee354ba7f8af, f_b6c2e856fe0b, f_b19935f6b8d5, f_1cb657930d4b, f_6cdb694088cd, f_b90abfd951ed, f_75b91fa7d6e7, f_770d6e17a715, f_27c2d414308c, f_47dcec921dab, f_fc8a410a64f5, f_954efeeefa6b, f_c85cb157f8e6, f_b709a321a816, f_562f8ea074d7, f_8d007f8f197a, f_6972f0ab8928, f_d5ef408f7ea9, f_7524348b8e88, f_922fef23bdcc, f_1d511dd503f2, f_2e6882608bc7, f_afa6a7eca920, f_ec0857d3dd09, f_b90f27130f84, f_69298810b4fb, f_1527ab19ac77, f_1b166efadad2, f_ebb7ace045ef, f_cc154e002559, f_879f467c563b, f_ee3236c1cbce, f_e524c420d043, f_da6253594689, f_d93eab246e0f, f_715d6d5ab2ed, f_af03fdbe964a, f_7f057abcac67, f_6614ffa32dae, f_6e84e6f776c2, f_c55ec09a2e79, f_9772f7e6cf05, f_ce9d4f33b62f, f_585e06591ab1, f_b327c2729834, f_8d9b6df25f12].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_d13365248465, f_4fdf70532c46, f_f2f6ae4f5d59, f_4bcc4dffd965, f_8dd3a3e9cce6, f_86e9e2a70864, f_d1a7af8574bf, f_31c172c5050e, f_96d987c7e0ac, f_11a64604f579, f_9b0228e53486, f_bc0e121a9a4c, f_71f6023bf25a, f_121e5e54c443, f_286944437a4d, f_06d3cb93ef7c, f_b8fbe56fee54, f_a076ac45b34f, f_69f44b13697c, f_e8c720a5932d, f_8226bf52e550, f_59624afa85fe, f_6b1291951ae6, f_011898a5c20a, f_a1bfc184810b, f_1d8e6410cb09, f_1204ad636da6, f_4e3950d93a8b, f_40840cf45b94, f_54df27bc0f52, f_2bd88509a915, f_0fe1d7b8d215, f_fdb270523896, f_eedc9c1061fe, f_5edd82d5a2eb, f_7122676b6d28, f_3f341c009f67, f_ed840c938711, f_c45f2200c52e, f_aef4a0a8adb5, f_f2397d4b2ad6, f_0d7043d8dffc, f_72055d2d827f, f_97d89037b8d4, f_d431599db4ab, f_56c06e8c4d6d, f_429240a8bac5, f_c96bfc2006da, f_68a259105021, f_8ecd52c4bfce, f_b52fd43c4d4c, f_220056d80a05, f_358789d55345, f_e6f7234b0ce6, f_29885398cb59, f_09e30baf2d41, f_ead34c5fd6cf, f_24cdd81a9bc7, f_278d16089679, f_995cbb7af8f9, f_4979628e8a48, f_09657a80b0e6, f_3ffd845e5d6d, f_198f082a0e1e, f_e36e3be04be7, f_8d0705663fcd, f_e023c6f4a327, f_0f36cbad4268, f_5d30ecaade9c, f_611cb88b9e83, f_a7843ab28123, f_8f8ef29f02ff, f_a63c6a71ad91, f_411a49ea68c5, f_4d7a9c35f558, f_7e1e17bbdf62, f_e31200737328, f_f83b2d334242, f_277b8cdd0bac, f_7d32dcc55168, f_6ca90c671a60, f_c6a5fed4e4ee, f_ee354ba7f8af, f_b6c2e856fe0b, f_b19935f6b8d5, f_1cb657930d4b, f_6cdb694088cd, f_b90abfd951ed, f_75b91fa7d6e7, f_770d6e17a715, f_27c2d414308c, f_47dcec921dab, f_fc8a410a64f5, f_954efeeefa6b, f_c85cb157f8e6, f_b709a321a816, f_562f8ea074d7, f_e8b720363782, f_87ef299c6829, f_93f4d3c6444e].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Cfr.AuthorityInactive.F3

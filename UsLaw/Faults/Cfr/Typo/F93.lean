@@ -1,26 +1,24 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T46.S0
+import UsLaw.Cfr.T46.S19
+import UsLaw.Cfr.T46.S20
+import UsLaw.Cfr.T46.S21
+import UsLaw.Cfr.T46.S22
+import UsLaw.Cfr.T46.S23
+import UsLaw.Cfr.T46.S24
+import UsLaw.Cfr.T46.S25
 import UsLaw.Cfr.T46.S26
 import UsLaw.Cfr.T46.S27
 import UsLaw.Cfr.T46.S28
-import UsLaw.Cfr.T46.S4
-import UsLaw.Cfr.T46.S5
-import UsLaw.Cfr.T46.S6
-import UsLaw.Cfr.T46.S7
-import UsLaw.Cfr.T46.S8
-import UsLaw.Cfr.T46.S9
+import UsLaw.Cfr.T47.A0
 import UsLaw.Cfr.T47.S0
 import UsLaw.Cfr.T47.S1
-import UsLaw.Cfr.T47.S11
-import UsLaw.Cfr.T47.S16
 import UsLaw.Cfr.T47.S2
-import UsLaw.Cfr.T47.S7
 
 namespace UsLaw.Faults.Cfr.Typo.F93
 open UsLaw
 
-/-- /us/cfr/t46/s390.8/ii: Garbled text conflates commercial paper and junior securities ratings, making the alternative guarantor criterion unworkable. -/
-noncomputable def f_904088b7decd : Fault := { id := "904088b7decd", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s390.8», "ii", some 6⟩, words := "or “B” junior securities are rated", evidence := .reading "or “B” junior securities are rated" "Garbled text conflates commercial paper and junior securities ratings, making the alternative guarantor criterion unworkable.", note := "Garbled text conflates commercial paper and junior securities ratings, making the alternative guarantor criterion unworkable." }
+/-- /us/cfr/t46/s390.8/b/3/ii: Garbled text conflates commercial paper and junior securities ratings, making the alternative guarantor criterion unworkable. -/
+noncomputable def f_904088b7decd : Fault := { id := "904088b7decd", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s390.8», "b/3/ii", some 9⟩, words := "or “B” junior securities are rated", evidence := .reading "or “B” junior securities are rated" "Garbled text conflates commercial paper and junior securities ratings, making the alternative guarantor criterion unworkable.", note := "Garbled text conflates commercial paper and junior securities ratings, making the alternative guarantor criterion unworkable." }
 /-- /us/cfr/t46/s391.4/e: Typo 'ordinary income accounts' uses the plural, though the fund has only one ordinary income account. -/
 noncomputable def f_7b1bd3b16d22 : Fault := { id := "7b1bd3b16d22", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s391.4», "e", some 13⟩, words := "ordinary income accounts is to be", evidence := .reading "ordinary income accounts is to be" "Typo 'ordinary income accounts' uses the plural, though the fund has only one ordinary income account.", note := "Typo 'ordinary income accounts' uses the plural, though the fund has only one ordinary income account." }
 /-- /us/cfr/t46/s391.5/a/1: Paragraph (a)(1) cites section 670(f)(1), a clear transposition typo for section 607(f)(1) as correctly cited in paragraph (d). -/
@@ -31,8 +29,8 @@ noncomputable def f_e4bfc27360b4 : Fault := { id := "e4bfc27360b4", kind := .typ
 noncomputable def f_969b3b94ab2f : Fault := { id := "969b3b94ab2f", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s42.03-5», "b/1/ii", some 12⟩, words := "operating pursuant to 46 U.S.C. 2113.", evidence := .reading "operating pursuant to 46 U.S.C. 2113." "The parenthetical sentence beginning '(This exception includes...' lacks a closing parenthesis.", note := "The parenthetical sentence beginning '(This exception includes...' lacks a closing parenthesis." }
 /-- /us/cfr/t46/s42.07-50/c: Paragraph (c) is truncated, ending mid-sentence with the word 'and'. -/
 noncomputable def f_9431b92b9654 : Fault := { id := "9431b92b9654", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s42.07-50», "c", some 7⟩, words := "violation is a separate violation’ and", evidence := .reading "violation is a separate violation’ and" "Paragraph (c) is truncated, ending mid-sentence with the word 'and'.", note := "Paragraph (c) is truncated, ending mid-sentence with the word 'and'." }
-/-- /us/cfr/t46/s42.13-15/h/i/1: 'discontinuance freeboard deck' uses the noun 'discontinuance' instead of the adjective 'discontinuous'. -/
-noncomputable def f_e599f65faa3e : Fault := { id := "e599f65faa3e", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s42.13-15», "h/i/1", some 12⟩, words := "having a discontinuance freeboard deck", evidence := .reading "having a discontinuance freeboard deck" "'discontinuance freeboard deck' uses the noun 'discontinuance' instead of the adjective 'discontinuous'.", note := "'discontinuance freeboard deck' uses the noun 'discontinuance' instead of the adjective 'discontinuous'." }
+/-- /us/cfr/t46/s42.13-15/i/1: 'discontinuance freeboard deck' uses the noun 'discontinuance' instead of the adjective 'discontinuous'. -/
+noncomputable def f_e599f65faa3e : Fault := { id := "e599f65faa3e", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s42.13-15», "i/1", some 12⟩, words := "having a discontinuance freeboard deck", evidence := .reading "having a discontinuance freeboard deck" "'discontinuance freeboard deck' uses the noun 'discontinuance' instead of the adjective 'discontinuous'.", note := "'discontinuance freeboard deck' uses the noun 'discontinuance' instead of the adjective 'discontinuous'." }
 /-- /us/cfr/t46/s42.15-25/e/1: "are use" is a clear typographical error for "are used". -/
 noncomputable def f_f0783648a178 : Fault := { id := "f0783648a178", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s42.15-25», "e/1", some 15⟩, words := "rolling types of beams are use", evidence := .reading "rolling types of beams are use" "\"are use\" is a clear typographical error for \"are used\".", note := "\"are use\" is a clear typographical error for \"are used\"." }
 /-- /us/cfr/t46/s42.15-80/b/2: "separates crew accommodations" is a clear typographical error for "separate crew accommodations". -/
@@ -51,8 +49,8 @@ noncomputable def f_ce4d0121c23a : Fault := { id := "ce4d0121c23a", kind := .typ
 noncomputable def f_a65beb9c5f79 : Fault := { id := "a65beb9c5f79", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s502.211», "a", some 0⟩, words := "time and place the person", evidence := .reading "time and place the person" "A comma is missing after \"place\" in the list of items the hearing notice must designate.", note := "A comma is missing after \"place\" in the list of items the hearing notice must designate." }
 /-- /us/cfr/t46/s502.502: 'reinbursement' is a misspelling of 'reimbursement'. -/
 noncomputable def f_79135fa0d98f : Fault := { id := "79135fa0d98f", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s502.502», "", none⟩, words := "any expenses for which reinbursement is", evidence := .reading "any expenses for which reinbursement is" "'reinbursement' is a misspelling of 'reimbursement'.", note := "'reinbursement' is a misspelling of 'reimbursement'." }
-/-- /us/cfr/t46/s502.603/ii/B: There is a stray closing parenthesis after '§ 502.604'. -/
-noncomputable def f_82f7d5918150 : Fault := { id := "82f7d5918150", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s502.603», "ii/B", some 11⟩, words := "§ 502.604).", evidence := .reading "§ 502.604)." "There is a stray closing parenthesis after '§ 502.604'.", note := "There is a stray closing parenthesis after '§ 502.604'." }
+/-- /us/cfr/t46/s502.603/b/2/ii/B: There is a stray closing parenthesis after '§ 502.604'. -/
+noncomputable def f_82f7d5918150 : Fault := { id := "82f7d5918150", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s502.603», "b/2/ii/B", some 14⟩, words := "§ 502.604).", evidence := .reading "§ 502.604)." "There is a stray closing parenthesis after '§ 502.604'.", note := "There is a stray closing parenthesis after '§ 502.604'." }
 /-- /us/cfr/t46/s502.62/b/6/i: Typo 'as provide for' instead of 'as provided for'. -/
 noncomputable def f_addfbe849155 : Fault := { id := "addfbe849155", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s502.62», "b/6/i", some 28⟩, words := "as provide for in 46 CFR 502.65", evidence := .reading "as provide for in 46 CFR 502.65" "Typo 'as provide for' instead of 'as provided for'.", note := "Typo 'as provide for' instead of 'as provided for'." }
 /-- /us/cfr/t46/s502.63/d/1/i: Paragraphs (d)(1)(i)-(iii) lack a lead-in clause after (d)(1) ends with a period and '[Rule 63.]'. -/
@@ -75,8 +73,8 @@ noncomputable def f_1307d8f724e0 : Fault := { id := "1307d8f724e0", kind := .typ
 noncomputable def f_201dfafddd5d : Fault := { id := "201dfafddd5d", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s507.130», "b/3", some 10⟩, words := "contractual or other arrangments, utilize", evidence := .reading "contractual or other arrangments, utilize" "'arrangments' is a misspelling of 'arrangements'.", note := "'arrangments' is a misspelling of 'arrangements'." }
 /-- /us/cfr/t46/s52.01-100/b: Paragraph (b) ends with "under any of the following conditions:" with no conditions listed, leaving the exception incomplete. -/
 noncomputable def f_120d61022260 : Fault := { id := "120d61022260", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s52.01-100», "b", some 1⟩, words := "under any of the following conditions:", evidence := .reading "under any of the following conditions:" "Paragraph (b) ends with \"under any of the following conditions:\" with no conditions listed, leaving the exception incomplete.", note := "Paragraph (b) ends with \"under any of the following conditions:\" with no conditions listed, leaving the exception incomplete." }
-/-- /us/cfr/t46/s520.13/d/2/ii/2: Extraneous definite article "the" before "subtitle IV". -/
-noncomputable def f_faff62f0c9c0 : Fault := { id := "faff62f0c9c0", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s520.13», "d/2/ii/2", some 26⟩, words := "provisions of the subtitle IV", evidence := .reading "provisions of the subtitle IV" "Extraneous definite article \"the\" before \"subtitle IV\".", note := "Extraneous definite article \"the\" before \"subtitle IV\"." }
+/-- /us/cfr/t46/s520.13/d/2/ii/A/2: Extraneous definite article "the" before "subtitle IV". -/
+noncomputable def f_faff62f0c9c0 : Fault := { id := "faff62f0c9c0", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s520.13», "d/2/ii/A/2", some 29⟩, words := "provisions of the subtitle IV", evidence := .reading "provisions of the subtitle IV" "Extraneous definite article \"the\" before \"subtitle IV\".", note := "Extraneous definite article \"the\" before \"subtitle IV\"." }
 /-- /us/cfr/t46/s54.05-16/a: 'required be § 54.25-15' is a typo for 'required by § 54.25-15'. -/
 noncomputable def f_298eb87e23ae : Fault := { id := "298eb87e23ae", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s54.05-16», "a", some 0⟩, words := "is all that is required be § 54.25-15", evidence := .reading "is all that is required be § 54.25-15" "'required be § 54.25-15' is a typo for 'required by § 54.25-15'.", note := "'required be § 54.25-15' is a typo for 'required by § 54.25-15'." }
 /-- /us/cfr/t46/s54.05-5/c/1: Typo 'of' instead of 'or' before 'when the value for one specimen'. -/
@@ -185,8 +183,8 @@ noncomputable def f_df03b700de4d : Fault := { id := "df03b700de4d", kind := .typ
 noncomputable def f_26ce9af9ea49 : Fault := { id := "26ce9af9ea49", kind := .typo, site := ⟨UsLaw.Cfr.T47.«s1.1950», "a/1", some 1⟩, words := "principle amount of the debt", evidence := .reading "principle amount of the debt" "Misspells 'principal' as 'principle' in 'principle amount of the debt'.", note := "Misspells 'principal' as 'principle' in 'principle amount of the debt'." }
 /-- /us/cfr/t47/s1.21002/b/1/i: 'has communicated with and will communicate neither with' is ungrammatical and garbles the intended negative certification. -/
 noncomputable def f_fcfbfe7c23ff : Fault := { id := "fcfbfe7c23ff", kind := .typo, site := ⟨UsLaw.Cfr.T47.«s1.21002», "b/1/i", some 5⟩, words := "communicated with and will communicate neither with", evidence := .reading "communicated with and will communicate neither with" "'has communicated with and will communicate neither with' is ungrammatical and garbles the intended negative certification.", note := "'has communicated with and will communicate neither with' is ungrammatical and garbles the intended negative certification." }
-/-- /us/cfr/t47/s1.2110/ii/d/C: The parenthetical '(47 U.S.C. 923(g)(2)' in (f)(3)(v) is missing its closing parenthesis. -/
-noncomputable def f_3348bdd14cb1 : Fault := { id := "3348bdd14cb1", kind := .typo, site := ⟨UsLaw.Cfr.T47.«s1.2110», "ii/d/C", some 35⟩, words := "47 U.S.C. 923(g)(2", evidence := .reading "47 U.S.C. 923(g)(2" "The parenthetical '(47 U.S.C. 923(g)(2)' in (f)(3)(v) is missing its closing parenthesis.", note := "The parenthetical '(47 U.S.C. 923(g)(2)' in (f)(3)(v) is missing its closing parenthesis." }
+/-- /us/cfr/t47/s1.2110/f/2/i/C: The parenthetical '(47 U.S.C. 923(g)(2)' in (f)(3)(v) is missing its closing parenthesis. -/
+noncomputable def f_3348bdd14cb1 : Fault := { id := "3348bdd14cb1", kind := .typo, site := ⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/C", some 94⟩, words := "47 U.S.C. 923(g)(2", evidence := .reading "47 U.S.C. 923(g)(2" "The parenthetical '(47 U.S.C. 923(g)(2)' in (f)(3)(v) is missing its closing parenthesis.", note := "The parenthetical '(47 U.S.C. 923(g)(2)' in (f)(3)(v) is missing its closing parenthesis." }
 /-- /us/cfr/t47/s1.319/c/3: The sentence 'The presiding officer shall thereafter reduce his ruling to writing.' is duplicated verbatim. -/
 noncomputable def f_375c4930366f : Fault := { id := "375c4930366f", kind := .typo, site := ⟨UsLaw.Cfr.T47.«s1.319», "c/3", some 5⟩, words := "The presiding officer shall thereafter reduce his ruling to writing. The presiding officer shall thereafter reduce his ruling to writing.", evidence := .reading "The presiding officer shall thereafter reduce his ruling to writing. The presiding officer shall thereafter reduce his ruling to writing." "The sentence 'The presiding officer shall thereafter reduce his ruling to writing.' is duplicated verbatim.", note := "The sentence 'The presiding officer shall thereafter reduce his ruling to writing.' is duplicated verbatim." }
 /-- /us/cfr/t47/s1.323/e: 'As order' is a clear typo for 'An order'. -/
@@ -212,7 +210,7 @@ noncomputable def f_74554d00613c : Fault := { id := "74554d00613c", kind := .typ
 /-- /us/cfr/t47/s1.88: Typo 'invesigation' instead of 'investigation'. -/
 noncomputable def f_6723d9f2512d : Fault := { id := "6723d9f2512d", kind := .typo, site := ⟨UsLaw.Cfr.T47.«s1.88», "", none⟩, words := "result of the invesigation.", evidence := .reading "result of the invesigation." "Typo 'invesigation' instead of 'investigation'.", note := "Typo 'invesigation' instead of 'investigation'." }
 /-- /us/cfr/t47/s1.929/k: The parenthetical '(see § 1.947(b).' is missing its closing parenthesis. -/
-noncomputable def f_c41f56f5eda2 : Fault := { id := "c41f56f5eda2", kind := .typo, site := ⟨UsLaw.Cfr.T47.«s1.929», "k", some 66⟩, words := "(see § 1.947(b).", evidence := .reading "(see § 1.947(b)." "The parenthetical '(see § 1.947(b).' is missing its closing parenthesis.", note := "The parenthetical '(see § 1.947(b).' is missing its closing parenthesis." }
+noncomputable def f_c41f56f5eda2 : Fault := { id := "c41f56f5eda2", kind := .typo, site := ⟨UsLaw.Cfr.T47.«s1.929», "k", some 68⟩, words := "(see § 1.947(b).", evidence := .reading "(see § 1.947(b)." "The parenthetical '(see § 1.947(b).' is missing its closing parenthesis.", note := "The parenthetical '(see § 1.947(b).' is missing its closing parenthesis." }
 /-- /us/cfr/t47/s1.957: 'sucessful' is a clear misspelling of 'successful'. -/
 noncomputable def f_24eab7f960bb : Fault := { id := "24eab7f960bb", kind := .typo, site := ⟨UsLaw.Cfr.T47.«s1.957», "", none⟩, words := "certificate for sucessful completion", evidence := .reading "certificate for sucessful completion" "'sucessful' is a clear misspelling of 'successful'.", note := "'sucessful' is a clear misspelling of 'successful'." }
 /-- /us/cfr/t47/s101.101: The phrase 'administrative provisions' is inadvertently duplicated. -/

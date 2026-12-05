@@ -1,6 +1,6 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T25.S7
+import UsLaw.Usc.T18.S4
+import UsLaw.Usc.T25.S6
 import UsLaw.Usc.T34.S0
 import UsLaw.Usc.T34.S1
 
@@ -595,7 +595,7 @@ noncomputable def c_s10464 : Coverage :=
 noncomputable def c_s10465 : Coverage :=
   { sec := UsLaw.Usc.T34.«s10465»,
     items := [
-      { loc := ⟨UsLaw.Usc.T34.«s10465», "", none⟩, rules := [{ kind := .effect, who := "definitions and grant conditions in [ref]", what := "apply in this subchapter", quote := "definitions and grant conditions in [ref] shall" }] }],
+      { loc := ⟨UsLaw.Usc.T34.«s10465», "", none⟩, rules := [{ kind := .effect, who := "definitions and grant conditions in [ref]", what := "apply in this subchapter", quote := "definitions and grant conditions in section 12291 of this title shall" }] }],
     worded := [none] }
 
 noncomputable def c_s10471 : Coverage :=

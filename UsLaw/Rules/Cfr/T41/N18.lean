@@ -1,963 +1,1054 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T22.S2
+import UsLaw.Cfr.T41.S2
 import UsLaw.Cfr.T41.S7
-import UsLaw.Cfr.T41.S8
+import UsLaw.Usc.T10.S5
 import UsLaw.Usc.T18.S0
+import UsLaw.Usc.T18.S2
+import UsLaw.Usc.T28.S1
+import UsLaw.Usc.T29.S3
 import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T49.S0
-import UsLaw.Usc.T49.S2
+import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T5.S2
+import UsLaw.Usc.T5.S3
 
 namespace UsLaw.Rules.Cfr.T41.N18
 open UsLaw
 
-noncomputable def c_s109_40_103_3 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.103-3»,
+noncomputable def c_s301_11_1 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.103-3», "", none⟩, rules := [{ kind := .other, who := "DOE", what := "see 49 U.S.C. 41102 for certificate required in nonuse of U.S. flag carriers", refs := [⟨UsLaw.Usc.T49.«s41102», "", none⟩], quote := "See 49 U.S.C. 41102 for a" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.103-3», "a", some 0⟩, rules := [{ kind := .duty, who := "DOE", what := "arrange ocean transport in accordance with Merchant Marine Act section 901(b)", quote := "Arrangements for international ocean transportation services" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.103-3», "b", some 1⟩, rules := [{ kind := .duty, who := "DOE", what := "arrange international air transport using U.S.-flag certificated air carriers", refs := [⟨UsLaw.Usc.T49.«s40118», "", none⟩], quote := "Arrangements for international air transportation services" }] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.1», "", none⟩, rules := [{ kind := .right, who := "employees", what := "receive reimbursement of per diem or actual subsistence expenses", cond := ["a", "b", "c"], quote := "Employees are eligible for reimbursement of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.1», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s109_40_104 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.104»,
+noncomputable def c_s301_11_10 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.104», "", none⟩, rules := [{ kind := .permission, who := "DOE", what := "use Government vehicles to meet emergencies and unfulfillable program objectives", quote := "Government vehicles may be used when" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.10», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "reimburse non-refundable pre-paid lodging expenses", cond := ["assignment curtailed canceled or interrupted", "employee minimized costs"], quote := "the employee may be reimbursed for" }] }],
     worded := [none] }
 
-noncomputable def c_s109_40_109 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.109»,
+noncomputable def c_s301_11_11 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.109», "", none⟩, rules := [{ kind := .duty, who := "HQ DOE Manager, Transportation Operations and Traffic", what := "distribute information on special transportation agreements to field offices", quote := "distribute information on such agreements to" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.11», "", none⟩, rules := [{ kind := .effect, who := "actual elapsed travel time", what := "computes subsistence entitlement rather than calendar days", cond := ["crossing international dateline"], quote := "actual elapsed travel time will be" }] }],
     worded := [none] }
 
-noncomputable def c_s109_40_110_1 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.110-1»,
+noncomputable def c_s301_11_12 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.110-1», "", none⟩, rules := [{ kind := .duty, who := "DOE", what := "place with small businesses a fair proportion of transportation purchases", quote := "DOE shall place with small business" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_40_110_2 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.110-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.110-2», "", none⟩, rules := [{ kind := .duty, who := "DOE", what := "identify transportation-related minority enterprises and encourage their service provision", quote := "DOE shall identify transportation-related minority enterprises" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_40_112 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.112», "", none⟩, rules := [{ kind := .duty, who := "DOE", what := "evaluate transportation rates, charges, and services prior to facility siting", quote := "commercial carrier transportation services shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_40_113 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.113»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.113», "", none⟩, rules := [{ kind := .other, who := "DOE", what := "Government commercial carrier property insurance policy is in 41 CFR 1-19.107", quote := "property while in the possession of" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_40_301 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.301», "", none⟩, rules := [{ kind := .procedure, who := "field traffic offices", what := "accomplish DOE traffic management functions under directives and Headquarters supervision", quote := "DOE traffic management functions are accomplished" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_40_302 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.302»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.302», "a", some 0⟩, rules := [{ kind := .duty, who := "DOE", what := "route shipments using mode or carrier with lowest overall delivered cost", quote := "Shipments shall be routed using the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.302», "b", some 1⟩, rules := [{ kind := .duty, who := "DOE", what := "distribute traffic equitably among modes and carriers when service and cost equal", quote := "traffic shall be distributed as equitably" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s109_40_303_3 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.303-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.303-3», "", none⟩, rules := [{ kind := .duty, who := "shipping official", what := "select carrier or mode determined most fuel efficient", cond := ["multiple modes or carriers satisfy requirements at lowest aggregate delivered cost"], quote := "the carrier/mode determined to be the most fuel efficient will be selected" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_40_304 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.304»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.304», "", none⟩, rules := [{ kind := .permission, who := "common carriers", what := "submit tenders containing rates lower than published tariff rates", refs := [⟨UsLaw.Usc.T49.«s10721», "", none⟩], quote := "common carriers are permitted to submit to the Government tenders" },
-        { kind := .permission, who := "shipper", what := "apply rate tenders to non-Government shipments", cond := ["total benefits accrue to the Government"], quote := "rates tenders may be applied to shipments other than those made" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_40_306_1 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.306-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.306-1», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "consider rate tenders not submitted by carriers in writing", quote := "Only those rate tenders which have been submitted by the carriers in writing shall be considered" },
-        { kind := .effect, who := "ambiguous rate tender", what := "resolve in favor of the Government", quote := "Rate tenders that are ambiguous in meaning shall be resolved in favor" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_40_306_2 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.306-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.306-2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.306-2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "shipper", what := "ship property on Government bills of lading", cond := ["qualifying for transportation under section 10721 rates"], refs := [⟨UsLaw.Usc.T49.«s10721», "", none⟩], quote := "Government bills of lading" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.306-2», "a/2", some 2⟩, rules := [{ kind := .duty, who := "shipper", what := "ship on commercial bills endorsed for conversion to Government bills", cond := ["qualifying for transportation under section 10721 rates"], refs := [⟨UsLaw.Usc.T49.«s10721», "", none⟩], quote := "Commercial bills of lading endorsed to show that these bills of lading" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.306-2», "a/3", some 3⟩, rules := [{ kind := .duty, who := "shipper", what := "ship on commercial bills showing Government consignor/consignee and required statement", cond := ["qualifying for transportation under section 10721 rates"], refs := [⟨UsLaw.Usc.T49.«s10721», "", none⟩], quote := "Commercial bills of lading showing that the Government is either the consignor" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.306-2», "b", some 4⟩, rules := [{ kind := .duty, who := "shipper", what := "use specified endorsement on covering commercial bills of lading", when := "rate tender used for transportation under cost-reimbursable contract", quote := "the following endorsement shall be used on covering commercial bills" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.306-2», "c", some 5⟩, rules := [{ kind := .duty, who := "issuing officer", what := "show applicable rate tender number and carrier identification on bills", quote := "the issuing officer shall show on the bills of lading covering such shipments" },
-        { kind := .duty, who := "issuing officer", what := "endorse commercial bills of lading as specified", cond := ["commercial bills of lading are used"], refs := [⟨UsLaw.Cfr.T41.«s109-40.306-2», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s109-40.306-2», "b", some 4⟩], quote := "if commercial bills of lading are used, they shall be endorsed" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.12», "a", some 0⟩, rules := [{ kind := .power, who := "agency", what := "authorize rest period not exceeding 24 hours", cond := ["a/1", "a/2", "a/3", "a/4"], amt := "<= 24 hours", refs := [⟨UsLaw.Cfr.T41.«s301-11.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s301-11.12», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s301-11.12», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s301-11.12», "a/4", some 4⟩], quote := "The agency may authorize a rest" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.12», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.12», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.12», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.12», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.12», "b", some 5⟩, rules := [{ kind := .effect, who := "applicable per diem rate", what := "is the rate for authorized rest stop location", cond := ["rest stop is authorized"], quote := "the applicable per diem rate is" },
+        { kind := .power, who := "agency", what := "authorize rest period exceeding 24 hours", cond := ["no scheduled departure departs within 24 hours"], quote := "The agency may authorize a rest" },
+        { kind := .duty, who := "agency", what := "determine reasonable additional length for rest periods over 24 hours", quote := "The agency will determine a reasonable" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s109_40_306_3 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.306-3»,
+noncomputable def c_s301_11_13 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.306-3», "", none⟩, rules := [{ kind := .duty, who := "agency receiving rate tenders", what := "submit promptly one signed copy to WIT GSA", quote := "Each agency receiving rate tenders shall promptly submit one signed copy" },
-        { kind := .duty, who := "agency receiving rate tenders", what := "submit promptly two copies including one signed copy to TA GSA", quote := "two copies (including at least one signed copy) shall be promptly submitted" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_40_5000 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.5000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.5000», "", none⟩, rules := [{ kind := .purpose, who := "DOE", what := "set forth requirements for using commercial or Government bills of lading", quote := "This subpart sets forth the requirements under which commercial or Government bills" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_40_5001 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.5001»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.5001», "", none⟩, rules := [{ kind := .power, who := "contracting officer", what := "authorize cost-type contractors to use Government bills of lading", cond := ["advantageous to the Government"], quote := "Cost-type contractors may be authorized by the contracting officer to use Government bills" },
-        { kind := .duty, who := "contracting officer", what := "coordinate GBL authorizations with HQ DOE Manager Transportation Operations", quote := "Such authorizations shall be coordinated with the HQ DOE Manager" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_40_5002 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.5002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.5002», "", none⟩, rules := [{ kind := .purpose, who := "DOE", what := "apply subpart policies and procedures when cost-type contractors use commercial bills", quote := "The policy and procedures set forth in this subpart shall be applied" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_40_5003 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.5003»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.5003», "a", some 0⟩, rules := [{ kind := .duty, who := "DOE cost-type contractors", what := "include specified statement on all commercial bills of lading", when := "making shipments for the account of DOE", quote := "DOE's cost-type contractors using commercial bills of lading in making shipments for the account of DOE shall include" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.5003», "b", some 1⟩, rules := [{ kind := .permission, who := "cost-type contractors", what := "vary paragraph (a) language without materially changing substance", refs := [⟨UsLaw.Cfr.T41.«s109-40.5003», "a", some 0⟩], quote := "The language in paragraph (a) of this section may be varied without materially changing" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.5003», "c", some 2⟩, rules := [{ kind := .duty, who := "cost-type contractors", what := "provide consignment to DOE c/o contractor or by contractor for DOE", cond := ["practicable"], quote := "Where practicable, commercial bills of lading shall provide for consignment" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.5003», "d", some 3⟩, rules := [{ kind := .duty, who := "cost-type contractors", what := "annotate commercial bills with specified Equal Employment Opportunity statement", amt := "> $10,000", quote := "Commercial bills of lading exceeding $10,000 issued by cost-type contractors shall be annotated" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s109_40_5004 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.5004»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.5004», "", none⟩, rules := [{ kind := .power, who := "contracting officer", what := "authorize specific employees of cost-type contractors to issue Government bills", when := "cost-type contractors authorized to use Government bills", quote := "specific employees of cost-type contractors will be authorized by the contracting officer to issue" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_40_5005 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.5005»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.5005», "a", some 0⟩, rules := [{ kind := .duty, who := "shipper", what := "describe shipment on shipping document per freight classification, tariff, or tender", quote := "Each shipment shall be described on the bill of lading or other shipping document" },
-        { kind := .prohibition, who := "shipper", what := "use trade names or general terms as bill of lading descriptions", quote := "Trade names such as “Foamite” or “Formica,” or general terms such as “vehicles,” “furniture,” or “Government supplies,” shall not be used" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.5005», "b", some 1⟩, rules := [{ kind := .duty, who := "shipper", what := "prepare and describe hazardous materials shipment per DOT regulations", quote := "A shipment containing hazardous materials, such as explosives, radioactive materials, flammable liquids, flammable solids, oxidizers, or poison A or poison B, shall be prepared" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.13», "a", some 0⟩, rules := [{ kind := .right, who := "employees", what := "receive reimbursement for subsistence expenses on non-workdays", cond := ["status requires staying at TDY or traveling"], quote := "Employees will generally be reimbursed for" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.13», "b", some 1⟩, rules := [{ kind := .effect, who := "part 301-30 rules", what := "apply to emergency travel for illness or injury", quote := "the rules in part 301-30 of" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s109_40_5100 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.5100»,
+noncomputable def c_s301_11_14 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.14»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.5100», "", none⟩, rules := [{ kind := .purpose, who := "DOE", what := "set forth policy for Price-Anderson coverage certifications for nuclear shipments", quote := "This subpart sets forth the policy for issuance of certifications regarding Price-Anderson" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_40_5101 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-40.5101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-40.5101», "", none⟩, rules := [{ kind := .duty, who := "authorized representative of DOE", what := "issue Price-Anderson indemnity certification to requesting carrier", when := "upon request of a carrier", quote := "an appropriate certification will be issued by an authorized representative of the DOE" },
-        { kind := .duty, who := "Field Manager or DOE cost-type contractor", what := "provide copies of Price-Anderson certifications to HQ DOE Manager", cond := ["certification performed by Field Manager or contractor"], quote := "Copies of such certifications, if performed by a Field Manager or a DOE cost-type contractor, shall be provided" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_42_1100_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-42.1100.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-42.1100.50», "", none⟩, rules := [{ kind := .purpose, who := "DOE", what := "set policies for disposal outside DOE of contaminated excess personal property", quote := "This subpart sets forth policies and procedures for the utilization and disposal" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_42_1100_51 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-42.1100.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-42.1100.51», "", none⟩, rules := [{ kind := .duty, who := "DOE", what := "dispose of contaminated personal property per Federal exposure/contamination regulations", when := "holding organization determines appropriate to dispose", quote := "it shall be disposed of by DOE in accordance with appropriate Federal regulations" },
-        { kind := .duty, who := "DOE", what := "follow state and local regulations", when := "Federal regulations do not exist or apply", quote := "In special cases where Federal regulations do not exist or apply, appropriate state and local regulations shall be followed" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_42_1102_51 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-42.1102-51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-42.1102-51», "a", some 0⟩, rules := [{ kind := .effect, who := "excess personal property", what := "considered suspect if used where contamination may occur", quote := "Excess personal property (including scrap) having a history of use in an area where radioactive or chemical contamination may occur shall be considered suspect" },
-        { kind := .duty, who := "qualified personnel", what := "monitor suspect personal property using appropriate instruments and techniques", quote := "shall be monitored using appropriate instruments and techniques by qualified personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-42.1102-51», "b", some 1⟩, rules := [{ kind := .duty, who := "DOE office or contractor", what := "make every effort to reduce contamination to lowest practicable level", quote := "every effort shall be made to reduce the level of contamination" },
-        { kind := .prohibition, who := "person", what := "utilize or dispose outside DOE contaminated property exceeding standards", quote := "Contaminated personal property that exceeds applicable contamination standards shall not be utilized or disposed" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-42.1102-51», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "utilize or dispose outside DOE suspected contaminated property impossible to test", quote := "If contamination is suspected and the property is of such size, construction, or location as to make testing for contamination impossible, the property shall not be utilized" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s109_42_1102_52 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-42.1102-52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-42.1102-52», "", none⟩, rules := [{ kind := .permission, who := "person", what := "utilize and dispose of monitored property as uncontaminated property", cond := ["contamination does not exceed applicable standards", "guidance in § 109-45.5005-1(a) considered"], refs := [⟨UsLaw.Cfr.T41.«s109-45.5005-1», "a", some 0⟩], quote := "it may be utilized and disposed of in the same manner as uncontaminated personal property" },
-        { kind := .duty, who := "transferor", what := "advise recipients where radioactive contamination levels require DOT shipment controls", quote := "recipients shall be advised where levels of radioactive contamination require specific controls" },
-        { kind := .duty, who := "disposing entity", what := "plainly indicate kind and degree of contamination on pertinent documents", when := "contaminated property screened, reported to GSA, or disposed", quote := "the kind and degree of contamination must be plainly indicated on all pertinent documents" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_42_1102_8 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-42.1102-8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-42.1102-8», "", none⟩, rules := [{ kind := .duty, who := "Program Secretarial Officer", what := "determine combat material and military property demilitarization requirements", quote := "Program Secretarial Officer (PSO) shall determine demilitarization requirements regarding combat material" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_43_001 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.001»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.001», "", none⟩, rules := [{ kind := .definition, who := "DOE screening period", what := "period reportable existing personal property is screened in DOE and LEDP", quote := "DOE screening period means the period of time that reportable existing personal property is screened" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_43_101 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.101», "", none⟩, rules := [{ kind := .duty, who := "DOE offices and designated contractors", what := "continuously survey property under control to assure maximum use", quote := "DOE offices and designated contractors are responsible for continuously surveying property" },
-        { kind := .duty, who := "DOE offices and designated contractors", what := "promptly identify excess property and make it available for use", quote := "shall promptly identify property that is excess to their needs and make it available for use" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_43_103 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.103», "", none⟩, rules := [{ kind := .effect, who := "Property Executive", what := "designated as DOE National Utilization Officer", quote := "The Property Executive is designated as the DOE National Utilization Officer" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_43_302_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.302-50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.302-50», "", none⟩, rules := [{ kind := .power, who := "Program Secretarial Officer", what := "authorize designated contractors to perform excess personal property utilization functions", cond := ["designated contractors have written policies and procedures"], quote := "Program Secretarial Officer (PSO) may authorize designated contractors to perform the functions" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_43_304_1_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.304-1.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.304-1.50», "a", some 0⟩, rules := [{ kind := .duty, who := "DOE", what := "process personal property through electronic internal screening before GSA reporting", quote := "Personal property must be processed through DOE electronic internal screening prior to reporting" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.304-1.50», "b", some 1⟩, rules := [{ kind := .duty, who := "DOE", what := "allocate additional 30-day screening period for LEDP eligible items", amt := "30 days", quote := "An additional 30-day screening period shall be allocated for items eligible for screening" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.304-1.50», "c", some 2⟩, rules := [{ kind := .effect, who := "FSCG 66, 70, and 99 items", what := "deemed reportable", quote := "Items in FSCG 66 (Instruments and Laboratory Equipment), 70 (General Purpose Information Processing Equipment (including firmware)), and 99 (Miscellaneous) are reportable" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.304-1.50», "d", some 3⟩, rules := [{ kind := .power, who := "DOE National Utilization Officer", what := "authorize alternative excess property screening in critical exceptional cases", quote := "The Department of Energy National Utilization Officer (NUO) may authorize in exceptional or unusual cases" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.304-1.50», "e", some 4⟩, rules := [{ kind := .prohibition, who := "DOE", what := "conduct concurrent DOE and Federal agency screening", quote := "Concurrent DOE and Federal agency screening shall not be conducted" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s109_43_305_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.305-50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.305-50», "", none⟩, rules := [{ kind := .effect, who := "nuclear-related and proliferation-sensitive personal property", what := "deemed not reportable", quote := "Nuclear-related and proliferation-sensitive property is not reportable" },
-        { kind := .prohibition, who := "person", what := "formally screen nuclear-related/proliferation-sensitive property in DOE or report to GSA", quote := "shall not be formally screened within DOE or reported to GSA" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_43_307_2_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.307-2.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.307-2.50», "", none⟩, rules := [{ kind := .duty, who := "environmental, safety, and health officials", what := "check hazardous or suspected hazardous personal property for contamination", quote := "all hazardous or suspected hazardous personal property shall be checked for contamination" },
-        { kind := .duty, who := "environmental, safety, and health officials", what := "tag contamination-free personal property with certification tag authorizing release", quote := "Contamination-free personal property will be tagged with a certification tag" },
-        { kind := .duty, who := "environmental, safety, and health officials", what := "refer contaminated personal property back to program office", quote := "Contaminated personal property will be referred back to the program office" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_43_307_2_51 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.307-2.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.307-2.51», "", none⟩, rules := [{ kind := .prohibition, who := "holding entity", what := "commingle excess or surplus hazardous property with non-hazardous property", when := "waiting disposition action", quote := "Excess or surplus hazardous personal property shall not be commingled with non-hazardous personal property" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_43_307_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.307-50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.307-50», "a", some 0⟩, rules := [{ kind := .duty, who := "DOE or DOE contractor", what := "obtain necessary export license", when := "directly exporting personal property subject to export controls", quote := "DOE or the DOE contractor must obtain the necessary export license" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.307-50», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.307-50», "b/1", some 2⟩, rules := [{ kind := .duty, who := "transferor", what := "inform recipients in writing property is subject to export controls", when := "transferring export-controlled property under specified programs", quote := "The property is subject to export controls" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.307-50», "b/2", some 3⟩, rules := [{ kind := .duty, who := "transferor", what := "inform recipients in writing of responsibility for obtaining export licenses", when := "transferring export-controlled property under specified programs", quote := "They are responsible for obtaining export licenses or authorizations" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.307-50», "b/3", some 4⟩, rules := [{ kind := .duty, who := "transferor", what := "inform recipients in writing to pass on export control guidance", when := "transferring export-controlled property under specified programs", quote := "They are required to pass on export control guidance if they transfer the property" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s109_43_307_51 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.307-51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.307-51», "", none⟩, rules := [{ kind := .duty, who := "cognizant program office", what := "declassify excess classified personal property prior to any disposition action", quote := "Classified personal property which is excess to DOE needs shall be stripped of all characteristics" },
-        { kind := .duty, who := "cognizant program office", what := "certify that appropriate action has been taken to declassify property", quote := "The cognizant program office shall certify that appropriate action has been taken" },
-        { kind := .duty, who := "cognizant program office", what := "accomplish declassification to preserve civilian utility or commercial value", cond := ["practicable"], quote := "Declassification shall be accomplished in a manner which will preserve, so far as practicable" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_43_307_52 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.307-52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.307-52», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized program official", what := "physically tag excess nuclear-related/proliferation-sensitive personal property with signed certification", when := "at time determined excess", quote := "all such personal property shall be physically tagged with a certification signed by an authorized program official" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.307-52», "b", some 1⟩, rules := [{ kind := .duty, who := "cognizant program office", what := "strip nuclear-related or proliferation-sensitive characteristics prior to disposal", quote := "Nuclear-related and proliferation-sensitive personal property which is excess to DOE needs shall be stripped of all characteristics" },
-        { kind := .duty, who := "cognizant program office", what := "certify actions taken or provide property disposal office instructions", quote := "The cognizant program office shall certify that appropriate actions have been taken to strip the personal property as required, or shall provide the property disposal office with adequate instructions" },
-        { kind := .duty, who := "cognizant program office", what := "accomplish stripping to preserve civilian utility or commercial value", cond := ["practicable"], quote := "Such action shall be accomplished in a manner which will preserve, so far as practicable" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s109_43_307_53 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.307-53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.307-53», "", none⟩, rules := [{ kind := .duty, who := "designated computer support personnel", what := "sanitize all IT before transferring into excess", quote := "All IT shall be sanitized before being transferred into excess" },
-        { kind := .duty, who := "designated computer support personnel", what := "attach certification tag indicating IT equipment has been sanitized", quote := "Designated computer support personnel must indicate that the equipment has been sanitized by attaching a certification tag" },
-        { kind := .duty, who := "property disposal personnel", what := "utilize and dispose of sanitized IT per FPMR/FMR provisions", quote := "Sanitized IT will be utilized and disposed in accordance with the provisions of the FPMR/FMR" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_43_307_54 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.307-54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.307-54», "", none⟩, rules := [{ kind := .duty, who := "shipper", what := "mutilate defective or unsafe personal property prior to shipment", quote := "Personal property that is considered defective or unsafe must be mutilated prior to shipment" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_43_312 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.312»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.312», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.312», "b", some 1⟩, rules := [{ kind := .exemption, who := "cost-reimbursement contracts", what := "determination required in 41 CFR 101-43.312(b) does not apply", quote := "the determination required in 41 CFR 101-43.312(b) does not apply to such contracts" },
-        { kind := .exemption, who := "DOE official", what := "DOE official not required to execute contractor transfer orders", quote := "a DOE official is not required to execute transfer orders for authorized designated contractors" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s109_43_313 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.313»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.313», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.313», "d", some 1⟩, rules := [{ kind := .duty, who := "Program Secretarial Officer", what := "ensure required cooperative agreement excess property records maintained currently", quote := "Program Secretarial Officer (PSO) shall ensure that required records are maintained in a current status" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s109_43_314 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.314»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.314», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.314», "f", some 1⟩, rules := [{ kind := .duty, who := "Program Secretarial Officer", what := "ensure records required by 41 CFR 101-43.314(f) are maintained", quote := "Program Secretarial Officer (PSO) shall ensure that the records required by 41 CFR 101-43.314(f) are maintained" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s109_43_4701 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.4701»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.4701», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.4701», "c", some 1⟩, rules := [{ kind := .duty, who := "DOE", what := "furnish annual non-Federal property transfer report to GSA", quote := "The annual report of personal property furnished (e.g., transfers, gifts, loans, leases, license agreements, and sales) to non-Federal recipients, including elementary and secondary schools, is furnished to GSA" },
-        { kind := .duty, who := "DOE components", what := "submit internal personal property reports to Office of Management", when := "at date determined by Property Executive", quote := "Internal DOE personal property reports must be submitted to the Office of Management at the date determined by the Property Executive" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s109_43_5000 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.5000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.5000», "", none⟩, rules := [{ kind := .purpose, who := "DOE", what := "supplement 41 CFR part 101-43 for property of standby facilities", quote := "This subpart supplements 41 CFR part 101-43 by providing policies and procedures" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_43_5001 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.5001»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.5001», "", none⟩, rules := [{ kind := .definition, who := "Facility in standby", what := "complete plant or section of plant neither in service nor excess", quote := "Facility in standby means a complete plant or section of a plant, which is neither in service or declared excess" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_43_5002 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.5002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.5002», "", none⟩, rules := [{ kind := .duty, who := "facility management", what := "conduct initial review of items when plant placed in standby", when := "plant placed in standby", quote := "Procedures and practices shall require an initial review at the time the plant is placed in standby" },
-        { kind := .duty, who := "facility management", what := "conduct reviews to determine retention of property no less than biennially", when := "periodic, at least biennially", quote := "periodic reviews (no less than biennially) to determine need for continued retention" },
-        { kind := .duty, who := "facility management", what := "conduct special reviews when start-up time changes or circumstances warrant", when := "start-up time changed or circumstances warrant", quote := "special reviews when a change in start-up time is made or when circumstances warrant" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.5002», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.5002», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.5002», "c", some 2⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.14», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.14», "a", some 0⟩, rules := [{ kind := .power, who := "agency", what := "authorize subsistence and transportation for periodic return travel", cond := ["agency requires return to perform official business"], quote := "The agency may authorize per diem" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.14», "b", some 1⟩, rules := [{ kind := .power, who := "agency", what := "authorize subsistence and transportation for periodic return travel", cond := ["agency will realize substantial cost savings"], quote := "The agency will realize substantial cost" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.14», "c", some 2⟩, rules := [{ kind := .power, who := "agency", what := "authorize subsistence and transportation for periodic return travel", cond := ["justified as part of extended TDY"], quote := "Periodic return travel home is justified" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s109_43_502 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-43.502»,
+noncomputable def c_s301_11_15 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.15»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.502», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-43.502», "b", some 1⟩, rules := [{ kind := .duty, who := "holding foreign facility", what := "report remaining foreign excess property for return consideration", cond := ["property remains excess after foreign area utilization screening"], quote := "Property which remains excess after utilization screening within the general foreign geographical area where the property is located shall be reported" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.15», "", none⟩, rules := [{ kind := .effect, who := "maximum reimbursement for voluntary return travel", what := "limited to allowance had employee remained at TDY", cond := ["employee voluntarily returns home on non-workdays"], quote := "the maximum reimbursement for round-trip transportation" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_11_16 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.16», "a", some 0⟩, rules := [{ kind := .right, who := "employee", what := "receive reimbursement for CONUS and non-foreign OCONUS lodging taxes", amt := "<= taxes on reimbursable lodging costs", scope := "CONUS and non-foreign OCONUS", quote := "lodging taxes paid by the employee" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.16», "b", some 1⟩, rules := [{ kind := .prohibition, who := "employee", what := "claim separate reimbursement for foreign lodging taxes", scope := "foreign areas", quote := "separate claims for lodging taxes are" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s109_44_701 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-44.701»,
+noncomputable def c_s301_11_17 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.17»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-44.701», "", none⟩, rules := [{ kind := .duty, who := "Office of Management and Program Secretarial Officer", what := "appoint officials to make required donation findings and reviews", quote := "The Office of Management and Program Secretarial Officer (PSO) shall appoint officials" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_44_702_3 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-44.702-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-44.702-3», "", none⟩, rules := [{ kind := .duty, who := "Office of Management and Heads of field organizations", what := "ensure safeguards, notifications, certifications, and compliance for hazardous materials", quote := "The Office of Management and Heads of field organizations) shall be responsible for the safeguards" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_1002 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.1002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.1002», "", none⟩, rules := [{ kind := .duty, who := "Office of Management and Program Secretarial Officer", what := "establish precious metals recovery program", quote := "The Office of Management and Program" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_1002_3 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.1002-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.1002-3», "", none⟩, rules := [{ kind := .duty, who := "Office of Management", what := "serve as precious metals recovery program monitor", quote := "The Office of Management shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_1003 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.1003»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.1003», "", none⟩, rules := [{ kind := .duty, who := "Office of Management and Program Secretarial Officer", what := "establish and maintain silver recovery program", quote := "The Office of Management and Program" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_1004 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.1004»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.1004», "", none⟩, rules := [{ kind := .other, who := "DOE", what := "operates precious metals pool without DOD program", refs := [⟨UsLaw.Cfr.T41.«s109-27.5106», "", none⟩], quote := "DOE operates its own precious metals" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_105_3 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.105-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.105-3», "", none⟩, rules := [{ kind := .exemption, who := "DOE designated contractors", what := "contractor inventory exempted from GSA conducted sales provisions", quote := "GSA, by letter dated May 28, 1965, exempted contractor inventory held by DOE designated contractors" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_300_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.300-50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.300-50», "", none⟩, rules := [{ kind := .power, who := "Program Secretarial Officer", what := "determine designated contractors conduct surplus contractor inventory sales", quote := "Sales of surplus contractor inventory will be conducted by designated contractors when Program Secretarial Officer (PSO) determine" },
-        { kind := .duty, who := "OPMOs and appropriate program officials", what := "oversee sales of surplus contractor inventory requiring special handling", quote := "OPMOs and appropriate program officials shall perform sufficient oversight over these sales" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_301_51 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.301-51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.301-51», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include specified export/import clause in all sales invitations for bid", quote := "The following clause shall be included in all sales invitations for bid" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_302_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.302-50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.302-50», "a", some 0⟩, rules := [{ kind := .right, who := "DOE and designated contractor employees", what := "acquire Government personal property under same opportunity as public", cond := ["employee provides specified written warranty prior to award"], refs := [⟨UsLaw.Cfr.T41.«s109-45.302-50», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s109-45.302-50», "a/2", some 2⟩], quote := "DOE employees and employees of designated contractors shall be given the same opportunity to acquire Government personal property" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.302-50», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.302-50», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.302-50», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.302-50», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.302-50», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.302-50», "b", some 6⟩, rules := [{ kind := .permission, who := "holding organization", what := "sell exclusive-use clothing and personal property to individual employee", cond := ["property no longer required or employee terminated"], quote := "Excess or otherwise unusable special, fitted clothing and other articles of personal property, acquired for the exclusive use of an individual employee, may be sold to the employee" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s109_45_303_3 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.303-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.303-3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.303-3», "c", some 1⟩, rules := [{ kind := .other, who := "DOE", what := "cross-reference vehicle title certificate guidelines in subpart 109-38.7", quote := "Guidelines for signature authorization and control of blank copies of Standard Form 97" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s109_45_304_2 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.304-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2», "a/2", some 2⟩, rules := [{ kind := .duty, who := "head of each field organization", what := "designate responsible person to approve direct operations negotiated sales", quote := "The head of each field organization shall designate a responsible person to approve negotiated sales" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2», "a/3", some 3⟩, rules := [{ kind := .duty, who := "field organization", what := "submit direct operations negotiated sale requests to OPMO for GSA forwarding", quote := "Requests for prior approval of negotiated sales by DOE direct operations shall be submitted with justification to the OPMO" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2», "b", some 4⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s109_45_304_2_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.304-2.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "a", some 0⟩, rules := [{ kind := .permission, who := "designated contractors", what := "make negotiated sales of surplus contractor inventory", cond := ["contracting officer determines and documents justification based on enumerated circumstances"], refs := [⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "a/4", some 4⟩, ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "a/5", some 5⟩, ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "a/6", some 6⟩], quote := "Negotiated sales by designated contractors of surplus contractor inventory may be made" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "b", some 7⟩, rules := [{ kind := .power, who := "Program Secretarial Officer", what := "authorize fixed-price surplus contractor inventory sales by designated contractors", cond := ["in best interests of Government", "conditions (1)-(4) met"], amt := "<= $15,000", refs := [⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "b/1", some 8⟩, ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "b/2", some 9⟩, ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "b/3", some 10⟩, ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "b/4", some 11⟩], quote := "Program Secretarial Officer (PSO) may authorize fixed-price sales of surplus contractor inventory by designated contractors" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "b/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-2.50», "b/4", some 11⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s109_45_304_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.304-50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-50», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "apply 48 CFR 14.4 and 914.4 procedures to bids and awards", quote := "The procedures established in 48 CFR 14.4 and 48 CFR 914.4 shall be made applicable" },
-        { kind := .duty, who := "contracting officer", what := "determine award by high bids most advantageous to Government", quote := "disposal under conditions most advantageous to the Government based on high bids received shall be the determining factor" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_304_51 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.304-51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "", none⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "contain copies of all necessary documents", quote := "Files pertaining to surplus property sales" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "a", some 0⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "contain bid request copy and item list", cond := ["written request or invitation is employed"], quote := "A copy of the request/invitation for" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "b", some 1⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "contain copy of advertising literature distributed", quote := "A copy of the advertising literature" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "c", some 2⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "contain list of prospective bidders solicited", quote := "A list of prospective bidders solicited." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "d", some 3⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "contain abstract of bids received", quote := "An abstract of bids received." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "e", some 4⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "contain copies of bids and Standard Form 119", quote := "Copies of bids received, including Standard" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "f", some 5⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "contain statement on reasonable return basis", quote := "A statement concerning the basis for" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "g", some 6⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "contain justification for not advertising sale", cond := ["fair market value exceeds $1,000"], amt := "$1,000", quote := "full and adequate justification for not" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "h", some 7⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "contain justification for award not to high bidder", quote := "A justification concerning any award made" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "i", some 8⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "contain approval of reviewing authority", when := "required", quote := "The approval of the reviewing authority" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "j", some 9⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "contain copy of notice of award", quote := "A copy of the notice of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "k", some 10⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "contain all related correspondence", quote := "All related correspondence." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "l", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "l/1", some 12⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "include summary listing of advertising used", scope := "auction or spot bid sales", refs := [⟨UsLaw.Cfr.T41.«s109-45.304-51», "l", some 11⟩], quote := "A summary listing of the advertising" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "l/2", some 13⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "include names of attending prospective bidders", scope := "auction or spot bid sales", refs := [⟨UsLaw.Cfr.T41.«s109-45.304-51», "l", some 11⟩], quote := "The names of the prospective bidders" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "l/3", some 14⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "include copy of auctioneering contract and documents", scope := "auction or spot bid sales", refs := [⟨UsLaw.Cfr.T41.«s109-45.304-51», "l", some 11⟩], quote := "A copy of any pertinent contract" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-51», "l/4", some 15⟩, rules := [{ kind := .duty, who := "files pertaining to surplus property sales", what := "include reference to deposit and payment files", scope := "auction or spot bid sales", refs := [⟨UsLaw.Cfr.T41.«s109-45.304-51», "l", some 11⟩], quote := "A reference to files containing record" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s109_45_304_6 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.304-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.304-6», "", none⟩, rules := [{ kind := .effect, who := "reviewing authority", what := "may consist of persons designated by head of field organization", quote := "The reviewing authority may consist of one or more persons designated by the head of the field organization" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_309_2_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.309-2.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.309-2.50», "", none⟩, rules := [{ kind := .prohibition, who := "DOE", what := "make hazardous property available for sale", exc := ["review and certification requirements are met"], refs := [⟨UsLaw.Cfr.T41.«s109-43.307-2.50», "", none⟩], quote := "Hazardous property shall be made available" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_309_51 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.309-51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.309-51», "", none⟩, rules := [{ kind := .prohibition, who := "DOE", what := "make export controlled property available for sale", exc := ["export license requirements are met"], refs := [⟨UsLaw.Cfr.T41.«s109-43.307-50», "", none⟩], quote := "Export controlled property shall be made" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_309_52 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.309-52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.309-52», "", none⟩, rules := [{ kind := .prohibition, who := "DOE", what := "make classified property available for sale", exc := ["declassification requirements are met"], refs := [⟨UsLaw.Cfr.T41.«s109-43.307-51», "", none⟩], quote := "Classified property shall be made available" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_309_53 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.309-53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.309-53», "", none⟩, rules := [{ kind := .prohibition, who := "DOE", what := "make nuclear-related property available for sale", exc := ["stripping and certification requirements are met"], refs := [⟨UsLaw.Cfr.T41.«s109-43.307-52», "", none⟩], quote := "Nuclear-related or proliferation-sensitive property shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_309_54 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.309-54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.309-54», "", none⟩, rules := [{ kind := .prohibition, who := "DOE", what := "make IT available for sale", exc := ["sanitizing and certification requirements are met"], refs := [⟨UsLaw.Cfr.T41.«s109-43.307-53», "", none⟩], quote := "IT shall be made available for" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_310 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.310», "", none⟩, rules := [{ kind := .duty, who := "DOE offices", what := "submit proposed intellectual property or large sales", amt := "$3,000,000", quote := "DOE offices shall submit to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_317 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.317»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.317», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.317», "b", some 1⟩, rules := [{ kind := .duty, who := "head of the field organization", what := "make determination required in 41 CFR 101-45.317(b)", quote := "The head of the field organization" },
-        { kind := .prohibition, who := "head of the field organization", what := "redelegate determination authority", quote := "This authority cannot be redelegated." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s109_45_4702 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.4702»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.4702», "", none⟩, rules := [{ kind := .duty, who := "DOE offices", what := "submit report of negotiated sales to GSA", quote := "The report of negotiated sales shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_5005_1 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.5005-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5005-1», "a", some 0⟩, rules := [{ kind := .prohibition, who := "DOE", what := "dispose of sensitive or classified personal property", exc := ["approved by cognizant program office"], refs := [⟨UsLaw.Cfr.T41.«s109-43.307-50», "", none⟩, ⟨UsLaw.Cfr.T41.«s109-43.307-51», "", none⟩, ⟨UsLaw.Cfr.T41.«s109-43.307-52», "", none⟩], quote := "Nuclear-related, proliferation-sensitive, low level contaminated property," }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5005-1», "b", some 1⟩, rules := [{ kind := .duty, who := "DOE", what := "mutilate defective or unsafe property before shipment", quote := "Personal property that is considered defective" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s109_45_5100 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.5100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5100», "", none⟩, rules := [{ kind := .purpose, who := "DOE", what := "govern disposal of foreign excess and surplus", quote := "This subpart sets forth policies and" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_5101 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.5101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5101», "", none⟩, rules := [{ kind := .duty, who := "head of the agency", what := "conform foreign disposals to United States foreign policy", quote := "directs that the head of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_5102 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.5102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5102», "", none⟩, rules := [{ kind := .duty, who := "DOE organizations or contractors", what := "dispose of foreign property efficiently and per policy", quote := "Disposal of Government-owned personal property in" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_5103 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.5103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5103», "", none⟩, rules := [{ kind := .definition, who := "Foreign", what := "outside specified United States jurisdictions", quote := "Foreign means outside the United States," },
-        { kind := .definition, who := "Foreign service post", what := "local diplomatic or consular post in excess area", quote := "Foreign service post means the local" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_5104_1 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.5104-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5104-1», "", none⟩, rules := [{ kind := .effect, who := "foreign excess personal property", what := "surplus if not required for transfer", exc := ["personal property identified in § 109-45.5005-1(a)"], refs := [⟨UsLaw.Cfr.T41.«s109-45.5005-1», "a", some 0⟩], quote := "shall be considered surplus and may" },
-        { kind := .permission, who := "owning agency", what := "dispose of surplus foreign property by specified methods", exc := ["personal property identified in § 109-45.5005-1(a)"], refs := [⟨UsLaw.Cfr.T41.«s109-45.5005-1», "a", some 0⟩], quote := "may be disposed of by transfer," },
-        { kind := .permission, who := "owning agency", what := "donate, abandon, or destroy surplus foreign property", quote := "Such personal property may also be" },
-        { kind := .duty, who := "owning agency", what := "contact State Department regarding customs and foreign issues", quote := "The State Department shall be contacted" },
-        { kind := .duty, who := "owning agency", what := "refer Washington State Department requests through International Affairs", when := "issue presented to State Department in DC", quote := "it shall be referred through appropriate" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_5104_2 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.5104-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "seller", what := "conduct foreign surplus sales under competitive bid process", exc := ["advantageous and more practicable not to"], refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a", some 0⟩], quote := "Generally, all sales of foreign surplus" },
-        { kind := .duty, who := "seller", what := "make reasonable inquiry of prospective purchasers", when := "competitive bids are not solicited", refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a", some 0⟩], quote := "reasonable inquiry of prospective purchasers shall" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "seller", what := "sell foreign property without importation restriction condition", refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a", some 0⟩], quote := "In no event shall any personal" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a/3", some 3⟩, rules := [{ kind := .duty, who := "sales documents", what := "provide buyer pays import duties outside purchase price", refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a", some 0⟩], quote := "Sales documents shall provide that the" },
-        { kind := .duty, who := "buyer", what := "pay seller duties and furnish receipts before release", cond := ["levy is placed upon seller by law"], refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a", some 0⟩], quote := "buyer will be required to pay" },
-        { kind := .duty, who := "seller", what := "collect and turn over duties to foreign government", cond := ["foreign government will not accept buyer payment"], refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a", some 0⟩], quote := "seller will collect the duties or" },
-        { kind := .duty, who := "seller", what := "coordinate duty collection accounting with foreign service post", cond := ["foreign government will not accept buyer payment"], refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a", some 0⟩], quote := "Accounting for the amounts collected shall" },
-        { kind := .prohibition, who := "disposal officer", what := "release property to purchaser before satisfied on taxes", refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a", some 0⟩], quote := "The property shall not be released" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a/4", some 4⟩, rules := [{ kind := .duty, who := "seller", what := "obtain advance State Department approval for munitions sales", refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a", some 0⟩], quote := "Advance approval must be obtained from" },
-        { kind := .duty, who := "seller", what := "consult foreign service post before selling Munitions items", refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a", some 0⟩], quote := "prior to the sale of any" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a/5", some 5⟩, rules := [{ kind := .duty, who := "head of the DOE foreign office", what := "discuss proposed high-impact sales with foreign post", refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "a", some 0⟩], quote := "All proposed sales, regardless of the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5104-2», "b", some 6⟩, rules := [{ kind := .duty, who := "seller", what := "exercise foreign exchange or lease authority only appropriately", quote := "authority shall be exercised only when" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5104-2», "c/1", some 8⟩, rules := [{ kind := .permission, who := "owning agency", what := "donate, abandon, or destroy foreign excess property", cond := ["no commercial value or care exceeds proceeds", "written finding approved by International Affairs"], refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "c/1/i", some 9⟩, ⟨UsLaw.Cfr.T41.«s109-45.5104-2», "c/1/ii", some 10⟩], quote := "Foreign excess or surplus personal property" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5104-2», "c/1/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5104-2», "c/1/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5104-2», "c/2", some 11⟩, rules := [{ kind := .prohibition, who := "owning agency", what := "abandon or destroy personal property if donation feasible", refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "c/1", some 8⟩], quote := "No personal property shall be abandoned" },
-        { kind := .permission, who := "owning agency", what := "donate excess foreign property to authorized recipients", cond := ["donation feasible"], refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "c/1", some 8⟩], quote := "Donations under these conditions may be" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5104-2», "c/3", some 12⟩, rules := [{ kind := .permission, who := "owning agency", what := "abandon or destroy property for military or health", cond := ["written statement and International Affairs approval"], refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "c/1", some 8⟩], quote := "Foreign excess personal property may also" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5104-2», "c/4", some 13⟩, rules := [{ kind := .prohibition, who := "owning agency", what := "abandon or destroy property endangering health or safety", refs := [⟨UsLaw.Cfr.T41.«s109-45.5104-2», "c/1", some 8⟩], quote := "Property shall not be abandoned or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s109_45_5105 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.5105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5105», "a", some 0⟩, rules := [{ kind := .duty, who := "seller", what := "include all pertinent data in proposed sales", refs := [⟨UsLaw.Cfr.T41.«s109-45.5105», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/2", some 6⟩, ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/3", some 7⟩, ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/4", some 8⟩, ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/5", some 9⟩, ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/6", some 10⟩, ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/7", some 11⟩], quote := "Proposed sales of foreign surplus personal" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/1", some 1⟩, rules := [{ kind := .duty, who := "seller", what := "include description of personal property to be sold", refs := [⟨UsLaw.Cfr.T41.«s109-45.5105», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T22.«s121.1», "", none⟩], quote := "The description of personal property to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/2", some 6⟩, rules := [{ kind := .duty, who := "seller", what := "include proposed method of sale", refs := [⟨UsLaw.Cfr.T41.«s109-45.5105», "a", some 0⟩], quote := "The proposed method of sale (e.g.," }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/3", some 7⟩, rules := [{ kind := .duty, who := "seller", what := "include currency to be received and payment provisions", refs := [⟨UsLaw.Cfr.T41.«s109-45.5105», "a", some 0⟩], quote := "Any currency to be received and" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/4", some 8⟩, rules := [{ kind := .duty, who := "seller", what := "include any restrictions on use of property", refs := [⟨UsLaw.Cfr.T41.«s109-45.5105», "a", some 0⟩], quote := "Any restrictions on use of personal" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/5", some 9⟩, rules := [{ kind := .duty, who := "seller", what := "include any special terms or conditions of sale", refs := [⟨UsLaw.Cfr.T41.«s109-45.5105», "a", some 0⟩], quote := "Any special terms or conditions of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/6", some 10⟩, rules := [{ kind := .duty, who := "seller", what := "include categories of prospective purchasers", refs := [⟨UsLaw.Cfr.T41.«s109-45.5105», "a", some 0⟩], quote := "The categories of prospective purchasers (e.g.," }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5105», "a/7", some 11⟩, rules := [{ kind := .duty, who := "seller", what := "include how taxes and duties will be handled", refs := [⟨UsLaw.Cfr.T41.«s109-45.5105», "a", some 0⟩], quote := "How taxes, excises, duties, etc.," }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.5105», "b", some 12⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s109_45_901 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.901»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.901», "", none⟩, rules := [{ kind := .permission, who := "DOE offices or designated contractors", what := "abandon or destroy personal property", cond := ["written OPMO/PA determination is made"], quote := "Personal property in the possession of" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_45_902_2 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-45.902-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-45.902-2», "", none⟩, rules := [{ kind := .duty, who := "head of the field organization", what := "designate official to make notice-free abandonment findings", quote := "The head of the field organization" },
-        { kind := .duty, who := "OPMO/PA", what := "review and coordinate on the findings", quote := "The OPMO/PA shall review and coordinate" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_46_000_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-46.000-50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-46.000-50», "a", some 0⟩, rules := [{ kind := .exemption, who := "designated contractors", what := "FPMR/FMR part 101-46 and part 109-46", exc := ["paragraphs (a)(1) through (5) apply"], refs := [⟨UsLaw.Cfr.T41.«s109-46.000-50», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s109-46.000-50», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s109-46.000-50», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s109-46.000-50», "a/4", some 4⟩, ⟨UsLaw.Cfr.T41.«s109-46.000-50», "a/5", some 5⟩], quote := "the requirements of FPMR/FMR part 101-46" },
-        { kind := .duty, who := "designated contractors", what := "comply with enumerated FPMR/FMR provisions", refs := [⟨UsLaw.Cfr.T41.«s109-46.000-50», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s109-46.000-50», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s109-46.000-50», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s109-46.000-50», "a/4", some 4⟩, ⟨UsLaw.Cfr.T41.«s109-46.000-50», "a/5", some 5⟩], quote := "Designated contractors shall comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-46.000-50», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-46.000-50», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-46.000-50», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-46.000-50», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-46.000-50», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-46.000-50», "b", some 6⟩, rules := [{ kind := .prohibition, who := "DOE", what := "process listed FSCGs under exchange/sale provision", exc := ["waiver processed through DPMO to GSA"], quote := "Items in the following Federal Supply" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s109_46_202 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-46.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-46.202», "a", some 0⟩, rules := [{ kind := .duty, who := "Office of Management and PSO", what := "designate official to make continuing valid requirement certification", quote := "designate an official to make the" },
-        { kind := .power, who := "Program Secretarial Officer", what := "make determination concerning demilitarization of combat material", quote := "Program Secretarial Officer (PSO) shall make" }] }],
-    worded := [some 0] }
-
-noncomputable def c_s109_46_203 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-46.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-46.203», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-46.203», "b", some 1⟩, rules := [{ kind := .duty, who := "Office of Management and Program Secretarial Officer", what := "designate official to certify historic items exchange", quote := "designate an official to make the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s109_48_000_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-48.000-50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-48.000-50», "", none⟩, rules := [{ kind := .effect, who := "part 109-48", what := "applies to contractor operations on Government premises", quote := "This part is applicable to contractor" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_48_101_6 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-48.101-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-48.101-6», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-48.101-6», "d", some 1⟩, rules := [{ kind := .duty, who := "transferring official", what := "forward beverage transfer orders for DPMO signature", quote := "Transfer orders for forfeited or voluntarily" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-48.101-6», "e", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-48.101-6», "f", some 3⟩, rules := [{ kind := .duty, who := "transferring official", what := "forward drug paraphernalia transfer orders for Property Executive", quote := "Transfer orders for reportable forfeited drug" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s109_50_000 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.000», "", none⟩, rules := [{ kind := .purpose, who := "DOE", what := "provide guidance on disposal under special authorities", quote := "This part provides guidance on the" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_50_001 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.001»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.001», "", none⟩, rules := [{ kind := .effect, who := "part 109-50", what := "applies to contractors only when specifically provided", quote := "The provisions of this part apply" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_50_100 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.100», "", none⟩, rules := [{ kind := .definition, who := "energy-oriented program", what := "academic research activity dealing primarily in energy topics", quote := "An energy-oriented program is defined as" },
-        { kind := .effect, who := "Laboratory Equipment Donation Program eligibility", what := "limited to accredited post-graduate degree-granting US institutions", quote := "LEDP is limited to accredited, post" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_50_101 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.101», "", none⟩, rules := [{ kind := .effect, who := "subpart 109-50.1", what := "applies to DOE offices and designated contractors", quote := "This subpart is applicable to DOE" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_50_102 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.102», "", none⟩, rules := [{ kind := .permission, who := "DOE", what := "award used energy-related equipment grants before GSA screening", quote := "grants of used energy-related equipment excess" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_50_103 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.103», "", none⟩, rules := [{ kind := .definition, who := "Book value", what := "acquisition cost less depreciation", quote := "Book value means acquisition cost less" },
-        { kind := .definition, who := "DOE Financial Assistance Rules (10 CFR part 600)", what := "regulation establishing uniform system for assistance awards", quote := "DOE Financial Assistance Rules (10 CFR" },
-        { kind := .definition, who := "Eligible institution", what := "nonprofit higher education institution interested in energy programs", quote := "Eligible institution means any nonprofit educational" },
-        { kind := .definition, who := "Energy-oriented education program", what := "program dealing partially or entirely in energy topics", quote := "Energy-oriented education program means one that" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_50_104 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.104», "", none⟩, rules := [{ kind := .permission, who := "DOE", what := "grant FSCG 66 items under LEDP", quote := "Generally, equipment items classified in FSCG" },
-        { kind := .permission, who := "DOE", what := "grant other items designated by WDTS and OPMO", quote := "Other selected items designated by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_6_400 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-6.400»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400», "a", some 0⟩, rules := [{ kind := .exemption, who := "designated contractors", what := "subpart provisions and 41 CFR part 102-5", exc := ["§ 109-6.400-50"], refs := [⟨UsLaw.Cfr.T41.«s109-6.400-50», "", none⟩], quote := "With the exception of § 109-6.400-50," }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400», "b", some 1⟩, rules := [{ kind := .permission, who := "fleet manager", what := "issue Government motor vehicle at close of day", cond := ["employee authorized TDY travel departs before hours"], quote := "a Government motor vehicle may be issued" },
-        { kind := .duty, who := "employee on temporary duty", what := "submit authorization to fleet manager", cond := ["vehicle issued before or returned after hours"], quote := "Such authorizations must be submitted to the" },
-        { kind := .permission, who := "employee on temporary duty", what := "return motor vehicle next regular working day", cond := ["scheduled return after close of working hours"], quote := "the motor vehicle may be returned the" },
-        { kind := .effect, who := "vehicle use", what := "not regarded as prohibited by 31 U.S.C. 1344", refs := [⟨UsLaw.Usc.T31.«s1344», "", none⟩], quote := "This use of a Government motor vehicle" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s109_6_400_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-6.400-50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400-50», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400-50», "a", some 0⟩, rules := [{ kind := .duty, who := "DOE offices", what := "inform operators motor vehicles used only officially", refs := [⟨UsLaw.Cfr.T41.«s109-6.400-50», "", none⟩], quote := "Government motor vehicles shall be used only" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400-50», "b", some 1⟩, rules := [{ kind := .duty, who := "DOE offices", what := "inform operators of personal responsibility for safe driving", refs := [⟨UsLaw.Cfr.T41.«s109-6.400-50», "", none⟩], quote := "Personal responsibility for safe driving and operation" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400-50», "c", some 2⟩, rules := [{ kind := .duty, who := "DOE offices", what := "inform operators of license and ID requirement", refs := [⟨UsLaw.Cfr.T41.«s109-6.400-50», "", none⟩], quote := "The need to possess a valid state," }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400-50», "d", some 3⟩, rules := [{ kind := .duty, who := "DOE offices", what := "inform operators of unauthorized vehicle use penalties", refs := [⟨UsLaw.Cfr.T41.«s109-6.400-50», "", none⟩], quote := "The penalties for unauthorized use of Government" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400-50», "e", some 4⟩, rules := [{ kind := .duty, who := "DOE offices", what := "inform operators of prohibition on transporting hitchhikers", refs := [⟨UsLaw.Cfr.T41.«s109-6.400-50», "", none⟩], quote := "The prohibition against providing transportation to strangers" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400-50», "f", some 5⟩, rules := [{ kind := .duty, who := "DOE offices", what := "inform operators of card and key care responsibilities", refs := [⟨UsLaw.Cfr.T41.«s109-6.400-50», "", none⟩], quote := "The proper care, control and use of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400-50», "g", some 6⟩, rules := [{ kind := .duty, who := "DOE offices", what := "inform operators of mandatory seat belt use", refs := [⟨UsLaw.Cfr.T41.«s109-6.400-50», "", none⟩], quote := "Mandatory use of seat belts by each" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400-50», "h", some 7⟩, rules := [{ kind := .duty, who := "DOE offices", what := "inform operators of tobacco prohibition in IFMS vehicles", refs := [⟨UsLaw.Cfr.T41.«s109-6.400-50», "", none⟩], quote := "The prohibition against the use of tobacco" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400-50», "i", some 8⟩, rules := [{ kind := .duty, who := "DOE offices", what := "inform operators of assigned vehicle duties and responsibilities", refs := [⟨UsLaw.Cfr.T41.«s109-6.400-50», "", none⟩], quote := "Any other duties and responsibilities assigned to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400-50», "j", some 9⟩, rules := [{ kind := .duty, who := "DOE offices", what := "inform operators of potential home-to-work tax liability", refs := [⟨UsLaw.Cfr.T41.«s109-6.400-50», "", none⟩], quote := "The potential income tax liability when they" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400-50», "k", some 10⟩, rules := [{ kind := .duty, who := "DOE offices", what := "inform operators of Federal Tort Claims Act protections", refs := [⟨UsLaw.Cfr.T41.«s109-6.400-50», "", none⟩], quote := "Protection for DOE employees under the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400-50», "l", some 11⟩, rules := [{ kind := .duty, who := "DOE offices", what := "inform operators of prohibition on text messaging while driving", refs := [⟨UsLaw.Cfr.T41.«s109-6.400-50», "", none⟩], quote := "The prohibition against text messaging while operating" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.400-50», "m", some 12⟩, rules := [{ kind := .duty, who := "DOE offices", what := "inform operators of allowable use while on travel", refs := [⟨UsLaw.Cfr.T41.«s109-6.400-50», "", none⟩, ⟨UsLaw.Usc.T31.«s1344», "", none⟩, ⟨UsLaw.Cfr.T41.«s301-10.201», "", none⟩], quote := "See 31 U.S.C. 1344 and 41" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s109_6_402 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-6.402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.402», "a", some 0⟩, rules := [{ kind := .duty, who := "Office of Management and Program Secretarial Officer", what := "establish controls for home-to-work transportation in vehicles", quote := "The Office of Management and Program Secretarial" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.402», "b", some 1⟩, rules := [{ kind := .permission, who := "DOE employee", what := "share space in Government motor vehicle for home-to-work", quote := "space in a Government motor vehicle used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s109_6_450 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-6.450»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.450», "a", some 0⟩, rules := [{ kind := .penalty, who := "officer or employee of the Government", what := "suspension without compensation or summary removal", cond := ["willfully using passenger motor vehicle non-officially"], amt := ">= 1 month suspension", refs := [⟨UsLaw.Usc.T31.«s1349», "b", some 1⟩], quote := "shall be suspended from duty by the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-6.450», "b", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "criminal prosecution, fines, or imprisonment", cond := ["knowingly misusing Government property"], refs := [⟨UsLaw.Usc.T18.«s641», "", none⟩], quote := "may be subject to criminal prosecution and," }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_p301_11_app_Appendix_A_to_Part_301_11 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«p301-11/app-Appendix-A-to-Part-301-11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«p301-11/app-Appendix-A-to-Part-301-11», "a", some 0⟩, rules := [{ kind := .procedure, who := "traveler or agency", what := "consult FTR Per Diem Rate Bulletins", quote := "see applicable FTR Per Diem Rate" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«p301-11/app-Appendix-A-to-Part-301-11», "b", some 1⟩, rules := [{ kind := .procedure, who := "traveler or agency", what := "consult DoD Per Diem Rate Bulletins", quote := "see applicable Per Diem Rate Bulletins" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«p301-11/app-Appendix-A-to-Part-301-11», "c", some 2⟩, rules := [{ kind := .procedure, who := "traveler or agency", what := "consult State Department per diem supplement", quote := "see per diem rate supplement" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.17», "a", some 0⟩, rules := [{ kind := .permission, who := "employees", what := "request actual expense reimbursement up to 300 percent per diem", amt := "<= 300 percent of per diem rate", quote := "Employees may request reimbursement of their" },
+        { kind := .prohibition, who := "agency", what := "authorize actual expense reimbursement exceeding 300 percent per diem", amt := "<= 300 percent of per diem rate", quote := "There is no authority to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.17», "b", some 1⟩, rules := [{ kind := .power, who := "agencies", what := "authorize per diem rate for alternative lodging location", cond := ["advantageous to Government"], quote := "Agencies may authorize the per diem" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.17», "c", some 2⟩, rules := [{ kind := .power, who := "agency", what := "approve reimbursement above per diem or at alternative location", quote := "Approval for reimbursement above the per" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s109_50_105 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.105»,
+noncomputable def c_s301_11_18 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.18»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.105», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.105», "a", some 0⟩, rules := [{ kind := .prohibition, who := "DOE", what := "grant equipment intended for contractual research projects", refs := [⟨UsLaw.Cfr.T41.«s109-50.105», "", none⟩], quote := "Equipment intended by the DOE institution" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.105», "b", some 1⟩, rules := [{ kind := .prohibition, who := "DOE", what := "grant furniture under LEDP", exc := ["essential attached component of energy laboratory system"], refs := [⟨UsLaw.Cfr.T41.«s109-50.105», "", none⟩], quote := "Furniture, such as desks, tables, chairs," }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.105», "c", some 2⟩, rules := [{ kind := .prohibition, who := "DOE", what := "grant general supplies under LEDP", refs := [⟨UsLaw.Cfr.T41.«s109-50.105», "", none⟩], quote := "General supplies." }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s109_50_106 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.106»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.106», "a", some 0⟩, rules := [{ kind := .duty, who := "DOE", what := "extract eligible items from EADS for WDTS", when := "after utilization screening", quote := "items eligible for LEDP grants are" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.106», "b", some 1⟩, rules := [{ kind := .procedure, who := "Office of Workforce Development for Teachers and Scientists", what := "transmit to prospective grantees through automated system", quote := "to prospective grantees through an automated system" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.106», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.106», "c/1", some 3⟩, rules := [{ kind := .effect, who := "equipment", what := "remains available 30 days for earmarking", quote := "Thirty days from the date DOE" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.106», "c/2", some 4⟩, rules := [{ kind := .effect, who := "equipment", what := "remains available additional 30 days for proposal", quote := "An additional thirty days after the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.106», "d", some 5⟩, rules := [{ kind := .duty, who := "DOE", what := "issue grant upon approval and completion", quote := "a grant will be issued to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.106», "e", some 6⟩, rules := [{ kind := .duty, who := "DOE", what := "use copy of completed grant for title transfer", quote := "A copy of the completed grant," }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.106», "f", some 7⟩, rules := [{ kind := .duty, who := "receiving institution", what := "pay care and handling costs", quote := "The cost of care and handling" },
-        { kind := .duty, who := "recipient institution", what := "bear repair and modification costs", when := "appropriate", quote := "where appropriate, the cost of any" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s109_50_107 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.107», "a", some 0⟩, rules := [{ kind := .duty, who := "DOE", what := "include gifts in annual non-Federal transfer report", refs := [⟨UsLaw.Cfr.T41.«s109-43.4701», "c", some 1⟩], quote := "Gifts made under this program shall" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.107», "b", some 1⟩, rules := [{ kind := .duty, who := "DOE", what := "forward equipment agreement copy to Office Director", quote := "A copy of each equipment agreement" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s109_50_200 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.200», "", none⟩, rules := [{ kind := .purpose, who := "DOE", what := "provide guidance on educational equipment gifts", quote := "This subpart provides guidance on providing" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.18», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "reimburse required advance room deposit", quote := "The agency may reimburse an advance" },
+        { kind := .duty, who := "employee", what := "repay forfeited advance room deposit to Government", cond := ["failed travel for reasons unacceptable to agency"], quote := "the employee is indebted to the" }] }],
     worded := [none] }
 
-noncomputable def c_s109_50_201 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.201»,
+noncomputable def c_s301_11_19 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.19»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.201», "", none⟩, rules := [{ kind := .effect, who := "subpart 109-50.2", what := "applies to DOE offices and designated contractors", quote := "The provisions of this subpart are" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.19», "", none⟩, rules := [{ kind := .right, who := "employees", what := "receive reimbursement for actual and necessary overnight lodging", amt := "<= applicable lodging per diem rate", quote := "Employees are reimbursed for actual and" }] }],
     worded := [none] }
 
-noncomputable def c_s109_50_202 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.202»,
+noncomputable def c_s301_11_2 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.202», "", none⟩, rules := [{ kind := .definition, who := "DOE Field Organizations", what := "DOE Federal management activities staffed by Federal employees", quote := "DOE Field Organizations means the DOE" },
-        { kind := .definition, who := "Education-related and Federal research equipment", what := "DOE property in specified FSCGs and related equipment", quote := "Education-related and Federal research equipment includes" },
-        { kind := .definition, who := "Elementary and secondary schools", what := "K-12 educational institutions and public school districts", quote := "Elementary and secondary schools means individual" },
-        { kind := .definition, who := "Eligible recipient", what := "local elementary and secondary schools and nonprofit organizations", quote := "Eligible recipient means local elementary and" },
-        { kind := .definition, who := "Facilities under DOE Field Organization cognizance", what := "contractor-managed laboratories, production plants, and project sites", quote := "Facilities under DOE Field Organization cognizance" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_50_203 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.203», "a", some 0⟩, rules := [{ kind := .effect, who := "education-related and research equipment", what := "includes items in enumerated FSCG categories", quote := "Education-related and research equipment will include," }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.203», "b", some 1⟩, rules := [{ kind := .permission, who := "DOE", what := "provide other equipment if approved by Director", quote := "Other related equipment may be provided" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s109_50_204 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.204»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.204», "a", some 0⟩, rules := [{ kind := .effect, who := "excess and/or surplus equipment", what := "is eligible for transfer as a gift under this program", quote := "is eligible for transfer as" },
-        { kind := .duty, who := "DOE Field Organizations and cognizant facilities", what := "consider safety, environmental, and health matters", quote := "safety, environmental, and health matters must" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.204», "b", some 1⟩, rules := [{ kind := .effect, who := "title to the equipment", what := "will transfer upon recipient's written acknowledgement of receipt", when := "recipient's written acknowledgement of receipt", quote := "Title to the equipment will transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.204», "c", some 2⟩, rules := [{ kind := .power, who := "WDTS", what := "authorize gifts of excess and/or surplus equipment", cond := ["item book value exceeds $25,000", "cumulative book value exceeds $25,000"], amt := ">$25,000", quote := "(WDTS) may authorize gifts of excess" },
-        { kind := .power, who := "HCA or designee", what := "authorize gifts of excess and/or surplus equipment", cond := ["lesser individual and cumulative book value"], quote := "HCA or designee may authorize gifts" },
-        { kind := .procedure, who := "HCA", what := "delegate authority in writing to specific individual for specified period", quote := "Delegations by the HCA to authorize" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.204», "d", some 3⟩, rules := [{ kind := .duty, who := "gifts", what := "be serviceable and in working order", quote := "Gifts shall be serviceable and in" },
-        { kind := .effect, who := "Disposal Condition Codes 1 and 4", what := "meet criteria of serviceable and working order", quote := "meet this criteria. Serviceability of equipment" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s109_50_205 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.205», "a", some 0⟩, rules := [{ kind := .duty, who := "DOE facility", what := "set aside appropriate amount of excess or surplus equipment", quote := "DOE facility will set aside an" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.205», "b", some 1⟩, rules := [{ kind := .duty, who := "DOE facility", what := "prepare and distribute list of available equipment", quote := "will be prepared and distributed to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.205», "c", some 2⟩, rules := [{ kind := .right, who := "Precollege institutions with DOE partnership arrangements", what := "receive gifts of equipment in support of partnership", quote := "may receive gifts of equipment in" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.205», "d", some 3⟩, rules := [{ kind := .right, who := "Precollege institutions not in partnership with DOE", what := "receive equipment at recommendation of chief State School Board Officer", quote := "Precollege institutions not in a partnership" },
-        { kind := .power, who := "Chief State School Board Officer", what := "determine which schools within state receive which equipment", refs := [⟨UsLaw.Cfr.T41.«s109-50.205», "d/1", some 4⟩, ⟨UsLaw.Cfr.T41.«s109-50.205», "d/2", some 5⟩], quote := "Chief State School Board Officer will" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.205», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.205», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.205», "e", some 6⟩, rules := [{ kind := .right, who := "Eligible recipients", what := "have 30 days to select and freeze items", refs := [⟨UsLaw.Cfr.T41.«s109-50.205», "e/1", some 7⟩, ⟨UsLaw.Cfr.T41.«s109-50.205», "e/2", some 8⟩], quote := "Eligible recipients will have 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.205», "e/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.205», "e/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.205», "f", some 9⟩, rules := [{ kind := .duty, who := "DOE", what := "keep shipping cost minimal and not more than actual equipment value", amt := "<= actual equipment value", quote := "cost of shipping should be minimal" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.205», "g", some 10⟩, rules := [{ kind := .duty, who := "DOE", what := "prepare and use Equipment Gift Agreement to provide gift", refs := [⟨UsLaw.Cfr.T41.«s109-50.4801», "", none⟩], quote := "Equipment Gift Agreement will be prepared" },
-        { kind := .procedure, who := "DOE and eligible recipient", what := "number for control and sign Equipment Gift Agreement", refs := [⟨UsLaw.Cfr.T41.«s109-50.4801», "", none⟩], quote := "agreement shall be numbered for control" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s109_50_206 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.206»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.206», "a", some 0⟩, rules := [{ kind := .duty, who := "DOE", what := "include gifts in annual report of property transferred", refs := [⟨UsLaw.Cfr.T41.«s109-43.4701», "c", some 1⟩], quote := "Gifts made under this program shall" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.206», "b", some 1⟩, rules := [{ kind := .duty, who := "DOE", what := "forward copy of each equipment agreement to WDTS", quote := "copy of each equipment agreement shall" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s109_50_400 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.400»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.400», "", none⟩, rules := [{ kind := .purpose, who := "§", what := "contain policy for transferring DOE personal property in mixed facility", quote := "This subpart contains policy to be" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_50_401 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.401», "", none⟩, rules := [{ kind := .definition, who := "Contractor", what := "operator of the mixed facility", quote := "Contractor means the operator of the" },
-        { kind := .definition, who := "DOE property", what := "DOE-owned personal property located in a mixed facility", quote := "DOE property means DOE-owned personal property" },
-        { kind := .definition, who := "Mixed facility", what := "partly DOE-owned and partly contractor-owned facility", exc := ["operated under basic research contract"], quote := "Mixed facility means a partly DOE-owned" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_50_402 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.402», "", none⟩, rules := [{ kind := .procedure, who := "DOE program organization", what := "forward proposal for programmatic disposal to Property Executive", refs := [⟨UsLaw.Cfr.T41.«s109-50.402», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s109-50.402», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s109-50.402», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s109-50.402», "d", some 3⟩, ⟨UsLaw.Cfr.T41.«s109-50.402», "e", some 4⟩], quote := "Proposals involving programmatic disposals of DOE" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.402», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.402», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.402», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.402», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.402», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.402», "e/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.402», "e/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.402», "e/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.402», "e/4", some 8⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s109_50_403 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.403»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.403», "", none⟩, rules := [{ kind := .duty, who := "proposer", what := "establish that programmatic disposal benefits a DOE program", refs := [⟨UsLaw.Cfr.T41.«s109-50.403», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s109-50.403», "b", some 1⟩], quote := "it must be established that the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.403», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.403», "b", some 1⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.2», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "pay per diem allowance or actual subsistence expenses", exc := ["a", "b"], refs := [⟨UsLaw.Cfr.T41.«s301-11.2», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s301-11.2», "b", some 1⟩], quote := "The agency must pay subsistence expenses" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.2», "a", some 0⟩, rules := [{ kind := .exemption, who := "agency", what := "excused from paying subsistence expenses", cond := ["training event travel and employee agrees non-payment"], refs := [⟨UsLaw.Usc.T5.«s4101», "", none⟩], quote := "The travel is to a training" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.2», "b", some 1⟩, rules := [{ kind := .exemption, who := "agency", what := "excused from paying subsistence expenses", cond := ["pre-employment interview travel and agency does not authorize"], quote := "The travel is for a pre-employment" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s109_50_4800 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.4800»,
+noncomputable def c_s301_11_20 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.4800», "", none⟩, rules := [{ kind := .purpose, who := "§", what := "exhibit information referenced elsewhere in part 109-50", quote := "This subpart exhibits information referenced in" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_50_4801 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s109-50.4801»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.4801», "a", some 0⟩, rules := [{ kind := .procedure, who := "DOE", what := "use specified Equipment Gift Agreement format for gifts", quote := "following Equipment Gift Agreement format will" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-50.4801», "b", some 1⟩, rules := [{ kind := .duty, who := "DOE", what := "include specified identifying information in list of gifts", refs := [⟨UsLaw.Cfr.T41.«s109-50.4801», "a", some 0⟩], quote := "list of gifts that accompanies the" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.20», "a", some 0⟩, rules := [{ kind := .right, who := "employees", what := "receive 75 percent of M&IE rate", cond := ["travel is 12 to 24 hours"], exc := ["b"], amt := "75% M&IE rate", refs := [⟨UsLaw.Cfr.T41.«s301-11.20», "b", some 1⟩], quote := "employees receive a per diem allowance" },
+        { kind := .right, who := "employees", what := "receive 75 percent M&IE rate on departure and return days", cond := ["travel is 24 hours or more"], exc := ["b"], amt := "75% M&IE rate", refs := [⟨UsLaw.Cfr.T41.«s301-11.20», "b", some 1⟩], quote := "they receive 75 percent of the" },
+        { kind := .right, who := "employees", what := "receive 100 percent M&IE rate on full travel days", cond := ["travel is 24 hours or more"], exc := ["b"], amt := "100% M&IE rate", refs := [⟨UsLaw.Cfr.T41.«s301-11.20», "b", some 1⟩], quote := "Full days of travel are reimbursed" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.20», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "determine appropriate M&IE rate for travel by ship", cond := ["travel by commercial or Government ship"], amt := "<= applicable M&IE rate", quote := "the agency will determine an appropriate" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s114_51_100 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s114-51.100»,
+noncomputable def c_s301_11_21 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.21»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s114-51.100», "", none⟩, rules := [{ kind := .duty, who := "Officials responsible for quarters administration", what := "implement and comply with DQH provisions and ensure availability", quote := "Officials responsible for administration and management" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.21», "a", some 0⟩, rules := [{ kind := .duty, who := "employees", what := "deduct specified meal amounts from M&IE reimbursement", cond := ["meals are provided"], exc := ["c", "d"], refs := [⟨UsLaw.Cfr.T41.«s301-11.21», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s301-11.21», "d", some 3⟩], quote := "employees must adjust the amount reimbursed" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.21», "b", some 1⟩, rules := [{ kind := .duty, who := "employees", what := "deduct allocated meal cost from decreased departure/return M&IE rate", amt := "leaving >= incidental expenses allowance", quote := "employees must deduct the entire allocated" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.21», "c", some 2⟩, rules := [{ kind := .exemption, who := "employees", what := "excused from deducting meals provided by common carrier or hotel", quote := "Employees do not need to deduct" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.21», "d", some 3⟩, rules := [{ kind := .power, who := "agencies", what := "allow employee to claim full M&IE amount", cond := ["d/1", "d/2"], refs := [⟨UsLaw.Cfr.T41.«s301-11.21», "d/1", some 4⟩, ⟨UsLaw.Cfr.T41.«s301-11.21», "d/2", some 5⟩], quote := "Agencies may allow employees to claim" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.21», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.21», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.21», "d/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.21», "d/2/ii", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s301_11_22 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.22», "", none⟩, rules := [{ kind := .power, who := "agency", what := "prescribe reduced per diem rate lower than prescribed rate", cond := ["a", "b"], refs := [⟨UsLaw.Cfr.T41.«s301-11.22», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s301-11.22», "b", some 1⟩], quote := "An agency may prescribe a reduced" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.22», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.22», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "state reduced rate in authorization or give sufficient notice", quote := "The lowest authorized rate must be" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s301_11_23 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.23», "", none⟩, rules := [{ kind := .duty, who := "employees", what := "itemize all expenses under actual expense method", quote := "Employees must itemize all expenses, including" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.23», "a", some 0⟩, rules := [{ kind := .duty, who := "employees", what := "provide receipts for all lodging under actual expense method", quote := "Lodging, regardless of amount; and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.23», "b", some 1⟩, rules := [{ kind := .duty, who := "employees", what := "provide receipts for individual meals exceeding $75", amt := "> $75", quote := "Any individual meal exceeding $75 in" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s301_11_3 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.3», "", none⟩, rules := [{ kind := .power, who := "agencies", what := "allow different subsistence reimbursement method each calendar day", quote := "Agencies may allow a different method" }] }],
     worded := [none] }
 
-noncomputable def c_s115_1_100 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s115-1.100»,
+noncomputable def c_s301_11_4 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s115-1.100», "", none⟩, rules := [{ kind := .establishment, who := "§", what := "establishes Environmental Protection Agency Property Management Regulations", quote := "This subpart establishes the Environmental Protection" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.4», "", none⟩, rules := [{ kind := .effect, who := "temporary duty location", what := "determines per diem reimbursement rate", quote := "Generally, the temporary duty (TDY) location" },
+        { kind := .power, who := "agency", what := "authorize per diem rate for alternate lodging location", cond := ["advantageous to the government"], quote := "the agency may authorize or approve" },
+        { kind := .permission, who := "employee", what := "claim lodging cost for preceding calendar day", cond := ["arriving at lodging facility after 12 midnight"], quote := "an employee may claim the lodging" }] }],
     worded := [none] }
 
-noncomputable def c_s115_1_103_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s115-1.103-50»,
+noncomputable def c_s301_11_5 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s115-1.103-50», "", none⟩, rules := [{ kind := .procedure, who := "EPA", what := "publish temporary changes as EPPMR-Temporary Regulations", quote := "temporary changes will be published as" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.5», "", none⟩, rules := [{ kind := .effect, who := "subsistence expense entitlement period", what := "starts on departure day and ends on return day", quote := "The period for subsistence expense entitlement" }] }],
     worded := [none] }
 
-noncomputable def c_s115_1_104_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s115-1.104-50»,
+noncomputable def c_s301_11_6 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s115-1.104-50», "a", some 0⟩, rules := [{ kind := .effect, who := "most EPPMR material", what := "not be published in the Federal Register", quote := "most EPPMR material will not be" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s115-1.104-50», "b", some 1⟩, rules := [{ kind := .definition, who := "arrows printed in page margin", what := "indicate material changed, deleted, or added", quote := "Arrows printed in the margin of" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.6», "a", some 0⟩, rules := [{ kind := .duty, who := "employees", what := "make lodging reservations through agency's travel management service", quote := "Employees must make their lodging reservations" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.6», "b", some 1⟩, rules := [{ kind := .procedure, who := "employees", what := "stay in facility meeting fire safety requirements", refs := [⟨UsLaw.Usc.T5.«s5707a», "", none⟩], quote := "Employees should always stay in a" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.6», "c", some 2⟩, rules := [{ kind := .procedure, who := "employees", what := "give first consideration to Government lodging agreement programs", quote := "first consideration should be given to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.6», "d", some 3⟩, rules := [{ kind := .exemption, who := "government of the District of Columbia", what := "5 USC 5707a does not apply", refs := [⟨UsLaw.Usc.T5.«s5707a», "", none⟩], quote := "Section 5707a of title 5," }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s301_11_601 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.601», "", none⟩, rules := [{ kind := .definition, who := "taxable extended TDY assignment", what := "TDY continuing long enough that employee is no longer temporarily away", quote := "A taxable extended TDY assignment is" },
+        { kind := .effect, who := "extended TDY status change", what := "becomes effective when employee or agency recognizes duration exceeds year", quote := "The status change becomes effective on" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.601», "a", some 0⟩, rules := [{ kind := .duty, who := "employee or agency", what := "notify the other party", when := "recognizing assignment will exceed one year", quote := "The recognizing party must notify the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.601», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "immediately change employee's status", when := "recognizing assignment will exceed one year", quote := "The agency must immediately change the" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s301_11_602 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.602»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.602», "a", some 0⟩, rules := [{ kind := .effect, who := "travel allowances reimbursements and payments", what := "become taxable income", cond := ["taxable extended TDY recognized over year"], quote := "all travel expense allowances, reimbursements, and" },
+        { kind := .duty, who := "agency", what := "reimburse employee for substantially all resulting income taxes", cond := ["taxable extended TDY assignment"], refs := [⟨UsLaw.Cfr.T41.«s301-11.602», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s301-11.602», "a/2", some 2⟩], quote := "The agency will reimburse the employee" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.602», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.602», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.602», "b", some 3⟩, rules := [{ kind := .effect, who := "WTA and ETTRA", what := "cover only TDY benefits described in this subchapter", quote := "The WTA and ETTRA cover only" },
+        { kind := .exemption, who := "employee", what := "ineligible for relocation benefits during extended TDY", quote := "the employee is not eligible for" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s301_11_603 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.603»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.603», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.603», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "withhold WTA", cond := ["agency knows from beginning assignment is taxable"], quote := "Withhold a WTA;" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.603», "a/2", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "pay WTA to IRS until assignment ends", cond := ["agency knows from beginning assignment is taxable"], quote := "Pay the WTA as withholding tax" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.603», "a/3", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "gross-up WTA to reimburse employee for additional taxes", cond := ["agency knows from beginning assignment is taxable"], quote := "Increase (or “gross-up”) the WTA" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.603», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.603», "b/1", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "compute WTA for taxable benefits received since recognition", cond := ["agency realizes during assignment taxes incurred"], quote := "Compute the WTA for all taxable" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.603», "b/2", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "pay computed WTA amount to IRS", cond := ["agency realizes during assignment taxes incurred"], quote := "Pay the computed amount to the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.603», "b/3", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "pay WTA to IRS until extended TDY ends", cond := ["agency realizes during assignment taxes incurred"], quote := "Begin paying WTA to the IRS" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.603», "c", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "use chosen RITA one-year or two-year process for ETTRA", quote := "the agency will use the same" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.603», "d", some 9⟩, rules := [{ kind := .effect, who := "WTA", what := "is optional for employee if agency offers choice", quote := "the WTA is optional for the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s301_11_604 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.604»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.604», "", none⟩, rules := [{ kind := .procedure, who := "employees", what := "provide tax information required by agency for ETTRA calculation", quote := "Employees should provide the information their" },
+        { kind := .procedure, who := "employees", what := "submit tax info at start of TDY or upon realization", quote := "Employees should submit this information at" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_11_7 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "reimburse conventional lodging at single occupancy rate", quote := "Reimbursed at the single occupancy rate." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "reimburse fee or service charge paid for Government quarters", quote := "Reimbursed for the fee or service" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.7», "a/3", some 3⟩, rules := [{ kind := .permission, who := "agency", what := "reimburse additional costs host incurred to accommodate employee", cond := ["substantiated and deemed reasonable by agency"], quote := "May be reimbursed for additional costs" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.7», "a/4", some 4⟩, rules := [{ kind := .right, who := "employees", what := "receive reimbursement for nonconventional lodging", cond := ["conventional lodging unavailable or in short supply"], quote := "Reimbursable when no conventional lodging is" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.7», "a/5", some 5⟩, rules := [{ kind := .right, who := "employees", what := "receive reimbursement for specified RV parking and utility fees", quote := "Reimbursable for expenses such as parking" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.7», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.7», "b/1", some 7⟩, rules := [{ kind := .prohibition, who := "agency", what := "reimburse lodging expenses for staying at personal residence", exc := ["during an authorized relocation"], quote := "No lodging expenses for staying at" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.7», "b/2", some 8⟩, rules := [{ kind := .prohibition, who := "agency", what := "reimburse expenses of purchasing selling or paying for RV", quote := "No expenses associated with purchasing, selling," }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s301_11_8 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.8», "", none⟩, rules := [{ kind := .procedure, who := "employee", what := "divide total lodging cost by entitled days of occupancy", cond := ["obtaining lodging on long-term basis"], amt := "<= daily per diem rate", quote := "the daily lodging rate is computed" },
+        { kind := .effect, who := "daily lodging rate", what := "may not exceed daily per diem rate for TDY location", cond := ["obtaining lodging on long-term basis"], quote := "The daily rate may not exceed" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_11_9 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-11.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.9», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.9», "a", some 0⟩, rules := [{ kind := .effect, who := "rental cost of furnished or unfurnished dwelling and appliances", what := "may be considered part of long-term lodging cost", quote := "Rental cost for a furnished dwelling." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.9», "b", some 1⟩, rules := [{ kind := .effect, who := "costs of connecting disconnecting and using utilities", what := "may be considered part of long-term lodging cost", quote := "Costs of connecting, disconnecting, and using" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.9», "c", some 2⟩, rules := [{ kind := .effect, who := "reasonable maid fees and cleaning charges", what := "may be considered part of long-term lodging cost", quote := "Reasonable maid fees and cleaning charges;" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.9», "d", some 3⟩, rules := [{ kind := .effect, who := "monthly telephone use fee excluding installation and long-distance", what := "may be considered part of long-term lodging cost", quote := "Monthly telephone use fee (excluding installation" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.9», "e", some 4⟩, rules := [{ kind := .effect, who := "monthly internet and wifi use fee excluding installation", what := "may be considered part of long-term lodging cost", quote := "Monthly internet/wifi use fee (excluding installation);" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-11.9», "f", some 5⟩, rules := [{ kind := .effect, who := "other costs typically included in local hotel room price", what := "may be considered part of long-term lodging cost", quote := "Other costs typically included in a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s301_12_1 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-12.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-12.1», "", none⟩, rules := [{ kind := .definition, who := "Miscellaneous expenses", what := "costs related to official travel necessary and not specifically covered", quote := "Miscellaneous expenses are costs related" },
+        { kind := .duty, who := "agency", what := "reimburse authorized or approved miscellaneous expenses", quote := "will be reimbursed as miscellaneous expenses" },
+        { kind := .effect, who := "lodging taxes", what := "taxes for reimbursable lodging are approved when lodging is authorized", quote := "considered approved when the lodging" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_12_2 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-12.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-12.2», "", none⟩, rules := [{ kind := .power, who := "agency", what := "approve reimbursement of carrier fees for one checked bag", quote := "approve reimbursement of common carrier fees" },
+        { kind := .power, who := "agency", what := "approve additional baggage under agency internal policies", quote := "approve additional baggage in accordance with" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_13_1 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-13.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-13.1», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "pay additional travel expenses to accommodate special physical need", cond := ["need is clearly visible", "or substantiated in writing by medical authority"], refs := [⟨UsLaw.Usc.T29.«s701», "", none⟩, ⟨UsLaw.Usc.T5.«s3102», "", none⟩], quote := "will pay additional travel expenses when" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_13_2 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-13.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-13.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-13.2», "a", some 0⟩, rules := [{ kind := .power, who := "agency approving official", what := "pay transportation and per diem for required family or attendant", quote := "Transportation and per diem expenses for" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-13.2», "b", some 1⟩, rules := [{ kind := .power, who := "agency approving official", what := "pay specialized transportation to, from, and at TDY location", quote := "Specialized transportation to, from, and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-13.2», "c", some 2⟩, rules := [{ kind := .power, who := "agency approving official", what := "pay specialized services from common carrier", quote := "Specialized services from a common carrier" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-13.2», "d", some 3⟩, rules := [{ kind := .power, who := "agency approving official", what := "pay baggage handling costs resulting from special need", quote := "Baggage handling costs directly resulting from" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-13.2», "e", some 4⟩, rules := [{ kind := .power, who := "agency approving official", what := "pay renting and transporting wheelchair", quote := "Renting and transporting a wheelchair" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-13.2», "f", some 5⟩, rules := [{ kind := .power, who := "agency approving official", what := "pay other than coach class accommodations", quote := "Other than coach class accommodations to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-13.2», "g", some 6⟩, rules := [{ kind := .power, who := "agency approving official", what := "pay services of attendant necessary to accommodate special need", quote := "Services of an attendant when necessary" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s301_2_1 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-2.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-2.1», "", none⟩, rules := [{ kind := .duty, who := "Employees", what := "obtain written or electronic authorization before incurring travel expense", exc := ["advance authorization not practicable or possible"], quote := "must have written or electronic authorization" },
+        { kind := .power, who := "agency", what := "approve reimbursement for specific travel expenses after travel", cond := ["not practicable to obtain advance authorization"], quote := "may approve reimbursement for specific" },
+        { kind := .duty, who := "Employees", what := "obtain written or electronic advance authorization for listed items", refs := [⟨UsLaw.Cfr.T41.«s301-2.3», "", none⟩], quote := "advance authorization is required for specific" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_2_2 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-2.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-2.2», "", none⟩, rules := [{ kind := .power, who := "Agencies", what := "pay only expenses essential to official business", quote := "pay only those expenses essential" },
+        { kind := .prohibition, who := "Agencies", what := "pay expenses over reimbursement limits or for unjustified routes or services", quote := "will not pay for expenses" },
+        { kind := .duty, who := "Employees", what := "exercise prudent person care in incurring travel expenses", quote := "exercise the same care in incurring" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_2_3 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-2.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-2.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-2.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "traveler", what := "obtain specific authorization or prior approval", quote := "Specific authorization or prior approval is" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-2.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "traveler", what := "obtain specific authorization or prior approval", quote := "Use of a foreign air carrier" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-2.3», "a/3", some 3⟩, rules := [{ kind := .duty, who := "traveler", what := "obtain specific authorization or prior approval", quote := "Payment of a reduced per diem" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-2.3», "a/4", some 4⟩, rules := [{ kind := .duty, who := "traveler", what := "obtain specific authorization or prior approval", quote := "Use of cash to pay" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-2.3», "a/5", some 5⟩, rules := [{ kind := .duty, who := "traveler", what := "obtain specific authorization or prior approval", quote := "Travel expenses related to emergency" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-2.3», "a/6", some 6⟩, rules := [{ kind := .duty, who := "traveler", what := "obtain specific authorization or prior approval", quote := "Acceptance of payment from a non-Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-2.3», "a/7", some 7⟩, rules := [{ kind := .duty, who := "traveler", what := "obtain specific authorization or prior approval", quote := "Travel expenses related to conference" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-2.3», "a/8", some 8⟩, rules := [{ kind := .duty, who := "traveler", what := "obtain specific authorization or prior approval", quote := "Use of a Government aircraft" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-2.3», "a/9", some 9⟩, rules := [{ kind := .duty, who := "traveler", what := "obtain specific authorization or prior approval", quote := "Use of extra-fare train service" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-2.3», "a/10", some 10⟩, rules := [{ kind := .duty, who := "traveler", what := "obtain specific authorization or prior approval", quote := "Travel by ship; and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-2.3», "a/11", some 11⟩, rules := [{ kind := .duty, who := "traveler", what := "obtain specific authorization or prior approval", quote := "Use of a rental car" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-2.3», "b", some 12⟩, rules := [{ kind := .duty, who := "traveler", what := "obtain written or electronic advance authorization", refs := [⟨UsLaw.Cfr.T41.«s301-2.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s301-2.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s301-2.3», "a/6", some 6⟩, ⟨UsLaw.Cfr.T41.«s301-2.3», "a/7", some 7⟩], quote := "require a written or electronic advance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s301_30_1 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-30.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-30.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-30.1», "a", some 0⟩, rules := [{ kind := .definition, who := "Employee emergency travel", what := "travel resulting from incapacitation by illness or injury", exc := ["due to employee's own misconduct"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-30.1», "b", some 1⟩, rules := [{ kind := .definition, who := "Employee emergency travel", what := "travel resulting from death or serious illness of immediate family", refs := [⟨UsLaw.Cfr.T41.«s300-1.1», "", none⟩], quote := "death or serious illness of a" },
+        { kind := .power, who := "agency", what := "expand definition of immediate family for emergency travel", quote := "expand the definition of “immediate family”" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-30.1», "c", some 2⟩, rules := [{ kind := .definition, who := "Employee emergency travel", what := "travel resulting from catastrophic occurrence directly affecting employee's home", quote := "catastrophic occurrence or impending disaster" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s301_30_2 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-30.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-30.2», "", none⟩, rules := [{ kind := .duty, who := "employee", what := "contact travel authorizing official for instructions", when := "needing to interrupt or discontinue TDY", quote := "must contact their travel authorizing/approving official" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_30_3 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-30.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-30.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-30.3», "a", some 0⟩, rules := [{ kind := .power, who := "agency", what := "pay per diem during leave for incapacitating illness or injury", amt := "<= per diem rate at location; generally <= 14 calendar days", quote := "Per diem expenses while the employee" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-30.3», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-30.3», "b/1", some 2⟩, rules := [{ kind := .power, who := "agency", what := "pay transportation and per diem for travel to alternate medical treatment", when := "TDY discontinued due to illness or injury", quote := "Transportation and per diem expenses for" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-30.3», "b/2", some 3⟩, rules := [{ kind := .power, who := "agency", what := "pay transportation and per diem to return to official station", when := "TDY discontinued due to illness or injury", quote := "Transportation and per diem expenses to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-30.3», "b/3", some 4⟩, rules := [{ kind := .power, who := "agency", what := "pay transportation costs for medically necessary attendant", when := "TDY discontinued due to illness or injury", quote := "Transportation costs for a medically necessary" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s301_30_4 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-30.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-30.4», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-30.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "agency", what := "pay expenses when employee confined to proximate medical facility", quote := "confined to a medical facility within" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-30.4», "b", some 1⟩, rules := [{ kind := .prohibition, who := "agency", what := "pay expenses when Government provides or reimburses hospitalization under statute", exc := ["hospitalization covered under FEHBP"], refs := [⟨UsLaw.Usc.T5.«s8901», "", none⟩], quote := "Government provides or reimburses the employee" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-30.4», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "collect expenses paid to employee by mistake", quote := "must be collected from the employee" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s301_31_1 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-31.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-31.1», "", none⟩, rules := [{ kind := .purpose, who := "agency", what := "protect threatened law enforcement or investigative employees and immediate family", refs := [⟨UsLaw.Cfr.T41.«s300-1.1», "", none⟩], quote := "protect law enforcement/investigative employees and" },
+        { kind := .power, who := "agency", what := "expand immediate family definition to extended family on case-by-case basis", quote := "expand the definition of “immediate family”" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_31_2 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-31.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-31.2», "", none⟩, rules := [{ kind := .exemption, who := "agency", what := "agency is not required to pay transportation and subsistence expenses", quote := "not required to pay transportation and" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_31_3 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-31.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-31.3», "", none⟩, rules := [{ kind := .power, who := "agency", what := "designate lodging area for threatened employee and immediate family", quote := "designates the area where the employee" },
+        { kind := .permission, who := "employee and immediate family", what := "occupy lodging at different locations", cond := ["authorized by agency"], quote := "may occupy lodging at different locations" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_31_4 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-31.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-31.4», "", none⟩, rules := [{ kind := .power, who := "agency", what := "pay transportation expenses to or from temporary location", quote := "may pay transportation expenses authorized" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_31_5 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-31.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-31.5», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-31.5», "a", some 0⟩, rules := [{ kind := .power, who := "agency", what := "pay meals and laundry/cleaning expenses", cond := ["accommodations lack kitchen or laundry facilities"], quote := "do not have kitchen or laundry" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-31.5», "b", some 1⟩, rules := [{ kind := .power, who := "agency", what := "pay meals and laundry/cleaning expenses", cond := ["extenuating circumstances necessitate payment"], quote := "extenuating circumstances exist which necessitate payment" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s301_31_6 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-31.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-31.6», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "pay per diem allowance instead of actual expenses", quote := "may not pay a per diem" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_31_7 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-31.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-31.7», "", none⟩, rules := [{ kind := .duty, who := "employee", what := "track actual expenses and provide required receipts or documentation", quote := "must keep track of actual expenses" },
+        { kind := .power, who := "agency head", what := "waive documentation requirements if security might be compromised", quote := "head of the agency may waive" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_31_8 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-31.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-31.8», "", none⟩, rules := [{ kind := .permission, who := "employee", what := "receive travel advance for allowable expenses", amt := "<= maximum allowable amount; up to 30-day period", refs := [⟨UsLaw.Cfr.T41.«s301-51.200», "", none⟩], quote := "may receive a travel advance under" },
+        { kind := .duty, who := "employee", what := "reimburse agency for disallowed or unspent portion of advance", quote := "reimburse the agency for any portion" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_50_1 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-50.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-50.1», "", none⟩, rules := [{ kind := .duty, who := "employee", what := "arrange TDY travel using ETS online booking tool", exc := ["extenuating circumstances prevent use"], refs := [⟨UsLaw.Cfr.T41.«s300-1.1», "", none⟩], quote := "must arrange all TDY travel using" },
+        { kind := .duty, who := "employee", what := "use agency TMS", cond := ["exception to ETS use granted"], quote := "employees must use their agency's TMS" },
+        { kind := .duty, who := "employee", what := "arrange travel in accordance with agency TMS", scope := "DoD, legislative branch, DC government", quote := "arrange travel in accordance with their" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_50_2 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-50.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-50.2», "a", some 0⟩, rules := [{ kind := .power, who := "agency head or designee", what := "grant individual case exception to required ETS, TMC, or TMS use", refs := [⟨UsLaw.Cfr.T41.«s301-50.2», "b", some 1⟩], quote := "may grant an individual case exception" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-50.2», "b", some 1⟩, rules := [{ kind := .power, who := "Administrator of General Services or designee", what := "grant agency-wide exception from required ETS use", quote := "may grant an agency-wide exception" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-50.2», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "conduct annual reviews and provide data to ETS PMO", when := "granted exception under paragraph (b)", quote := "must agree to conduct annual business" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-50.2», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "agency", what := "address exception requests to Administrator with justification", quote := "Requests for exceptions should be addressed" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s301_50_3 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-50.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-50.3», "", none⟩, rules := [{ kind := .effect, who := "employee", what := "responsible for additional costs from failing to use ETS, TMS, TMC", exc := ["employee has exception"], quote := "responsible for any additional costs resulting" },
+        { kind := .power, who := "agency", what := "take disciplinary action for failure to use ETS, TMS, TMC", quote := "agency may take appropriate disciplinary actions" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_51_1 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-51.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.1», "", none⟩, rules := [{ kind := .duty, who := "employee", what := "use Government contractor-issued travel charge card for official travel", refs := [⟨UsLaw.Cfr.T41.«s301-51.2», "", none⟩], quote := "required to use the Government contractor-issued" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.1», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s301_51_100 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-51.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.100», "", none⟩, rules := [{ kind := .duty, who := "employee", what := "use card, CBA, GTR, or authorized method for common carrier", quote := "must use a Government contractor-issued individually" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_51_101 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-51.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.101», "a", some 0⟩, rules := [{ kind := .definition, who := "equivalent of cash", what := "personal credit cards, ATM withdrawals from travel card, and checks", quote := "payment methods are considered the equivalent" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.101», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.101», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.101», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.101», "b", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "comply with 41 CFR 102-118.30 limiting transportation payments to EFT", refs := [⟨UsLaw.Cfr.T41.«s102-118.30», "", none⟩], quote := "must comply with § 102-118.30" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s301_51_102 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-51.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.102», "", none⟩, rules := [{ kind := .power, who := "agency", what := "limit reimbursement for unauthorized cash purchases to authorized payment cost", quote := "may limit reimbursement to the cost" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.102», "a", some 0⟩, rules := [{ kind := .effect, who := "employee", what := "cash reimbursement limited to cost under government provided payment resource", when := "cash payment made under non-emergency circumstances", quote := "reimbursement to the traveler is limited" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.102», "b", some 1⟩, rules := [{ kind := .power, who := "agency", what := "make full cash reimbursement when circumstances justify", quote := "may choose to make full payment" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s301_51_103 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-51.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.103», "", none⟩, rules := [{ kind := .effect, who := "employee", what := "liable for expenditures caused by negligence in safeguarding GTR or tickets", quote := "liable for any Government expenditure that" },
+        { kind := .prohibition, who := "employee", what := "use GTR recovered after having been reported lost or stolen", quote := "should not use a GTR recovered" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_51_2 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-51.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.2», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "exempt payment, person, or class from travel card mandate", quote := "exempts from mandatory use of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.2», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.2», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.2», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.2», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.2», "a/4/i", some 5⟩, rules := [{ kind := .exemption, who := "employee", what := "exempted from travel card mandate", when := "employee has pending card application", quote := "pending application for the Government contractor-issued" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.2», "a/4/ii", some 6⟩, rules := [{ kind := .exemption, who := "employee", what := "exempted from travel card mandate", when := "card issuance adversely affects mission or employee safety", quote := "adversely affect the mission or put" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.2», "a/4/iii", some 7⟩, rules := [{ kind := .exemption, who := "employee", what := "exempted from travel card mandate", when := "employee is not eligible to receive card", quote := "not eligible to receive a Government" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.2», "b", some 8⟩, rules := [{ kind := .power, who := "agency head or designee", what := "exempt payment, person, or class from travel card mandate", quote := "may exempt any payment, person, type" },
+        { kind := .duty, who := "agency", what := "notify GSA Office of Government-wide Policy within 30 days of exemption", quote := "must notify the Administrator of General" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s301_51_200 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-51.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.200», "", none⟩, rules := [{ kind := .permission, who := "employee", what := "receive travel advance for necessary expenses", quote := "may receive a travel advance for" },
+        { kind := .power, who := "agency", what := "authorize advances for non-cash transaction expenses under internal policies", quote := "non-cash transaction expenses may be authorized" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_51_201 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-51.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.201», "", none⟩, rules := [{ kind := .effect, who := "travel advance", what := "cash advance limited to estimated cash expenses; non-cash generally zero", refs := [⟨UsLaw.Cfr.T41.«s301-51.200», "", none⟩], quote := "may not exceed the following amounts" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_51_202 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-51.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.202», "", none⟩, rules := [{ kind := .duty, who := "employee", what := "account for advance by filing travel claim after assignment", quote := "must account for their travel advance" },
+        { kind := .power, who := "agency", what := "reimburse full travel expenses without deducting advance until final voucher", when := "employee in continuous travel or periodic voucher status", quote := "reimburse the full amount of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.202», "a", some 0⟩, rules := [{ kind := .right, who := "employee", what := "reimbursement of net amount when advance is less than voucher", quote := "will be reimbursed the net amount" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.202», "b", some 1⟩, rules := [{ kind := .duty, who := "employee", what := "refund excess advance immediately", cond := ["advance exceeds reimbursable amount"], quote := "must immediately refund the excess" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s301_51_203 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-51.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.203», "", none⟩, rules := [{ kind := .duty, who := "employee", what := "notify officials and refund advance", when := "trip canceled or postponed indefinitely", quote := "must notify the appropriate agency officials" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_51_3 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-51.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.3», "", none⟩, rules := [{ kind := .permission, who := "employee", what := "use Government travel charge card voluntarily for official travel", when := "granted exemption", quote := "does not prevent the employee from" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_51_4 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-51.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.4», "", none⟩, rules := [{ kind := .power, who := "agency", what := "authorize personal funds, travel advances, or GTR", when := "employee receives exemption from travel card use", quote := "may authorize use of personal funds" },
+        { kind := .exemption, who := "City Pair Program contractors", what := "contractors not required to accept personal funds or advances", quote := "not required to accept payment by" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_51_5 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-51.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-51.5», "", none⟩, rules := [{ kind := .prohibition, who := "employee", what := "use Government travel charge card for personal reasons", quote := "may not use the Government contractor-issued" },
+        { kind := .power, who := "agency", what := "take action if employee fails to activate card or misuses card", when := "within 60 days of receipt", quote := "Appropriate action may be taken pursuant" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_52_1 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-52.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.1», "a", some 0⟩, rules := [{ kind := .duty, who := "employee", what := "file travel claim with receipts for lodging and expenses over $75", amt := "> $75", quote := "Receipts for any lodging expenses and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.1», "a/1", some 1⟩, rules := [{ kind := .permission, who := "employee", what := "aggregate local TDY transit, telephone, and parking expenses under $75", amt := "<= $75", quote := "aggregate official travel-related expenses incurred at" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employee", what := "state authorized reduced daily lodging rate in claim", when := "authorized reduced rate", quote := "state the reduced daily rate the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.1», "a/3", some 3⟩, rules := [{ kind := .duty, who := "employee", what := "state authorized reduced daily M&IE rate in claim", when := "authorized reduced rate", quote := "state the reduced daily rate the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.1», "a/4", some 4⟩, rules := [{ kind := .power, who := "agency", what := "choose whether to require M&IE itemization for reduced rate", quote := "choose whether or not to require" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.1», "a/5", some 5⟩, rules := [{ kind := .duty, who := "traveler or agency", what := "retain receipts for 6 years", quote := "Receipts must be retained for 6" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.1», "a/6", some 6⟩, rules := [{ kind := .duty, who := "employee", what := "submit travel claim within 5 days or every 30 days", when := "within 5 working days; or every 30 days continuous", quote := "must submit a travel claim within" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.1», "a/7", some 7⟩, rules := [{ kind := .power, who := "agency", what := "exempt confidential expenditure from receipt requirement", quote := "exempt an expenditure from the receipt" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.1», "b", some 8⟩, rules := [{ kind := .duty, who := "employee", what := "provide type and hours of leave on claim", quote := "Type of leave and the number" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.1», "c", some 9⟩, rules := [{ kind := .duty, who := "employee", what := "provide dates of arrival and departure from TDY station", quote := "date of arrival and departure from" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.1», "d", some 10⟩, rules := [{ kind := .duty, who := "employee", what := "provide evidence of necessary travel expenses and authorizations", quote := "Evidence of the employee's necessary travel" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s301_52_10 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-52.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.10», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.10», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "calculate late fee using Prompt Payment Act Interest Rate", when := "starting 31st day until payment date", quote := "prevailing Prompt Payment Act Interest Rate" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.10», "a/2", some 2⟩, rules := [{ kind := .power, who := "agency", what := "reimburse flat late fee not less than prompt payment amount", quote := "Reimburse a flat fee of not" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.10», "b", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "pay amount equivalent to card contractor late payment charge", refs := [⟨UsLaw.Cfr.T41.«s301-52.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s301-52.10», "a/2", some 2⟩], quote := "also pay an amount equivalent to" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s301_52_11 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-52.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.11», "", none⟩, rules := [{ kind := .effect, who := "late payment fee", what := "payable only when computed fee is $1.00 or greater", amt := ">= $1.00", quote := "only be paid when the computed" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_52_12 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-52.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.12», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "report late payment fee as wages on Form W-2", quote := "will not be reported as wages" },
+        { kind := .duty, who := "agency", what := "report late payment fee in accordance with IRS guidelines", quote := "report payments in accordance with IRS" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_52_13 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-52.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.13», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "report card contractor equivalent late fee as wages on W-2", quote := "report payment of the additional fee" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_52_14 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-52.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.14», "", none⟩, rules := [{ kind := .penalty, who := "employee", what := "forfeits reimbursement pursuant to 28 U.S.C. 2514", cond := ["employee attempts to defraud Government"], refs := [⟨UsLaw.Usc.T28.«s2514», "", none⟩], quote := "forfeits reimbursement pursuant to 28 U.S.C." },
+        { kind := .penalty, who := "employee", what := "fine of <= $10,000, imprisonment <= 5 years, or both", cond := ["employee attempts to defraud Government"], amt := "fine <= $10,000; prison <= 5 years", refs := [⟨UsLaw.Usc.T18.«s287», "", none⟩, ⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "subject under 18 U.S.C. 287" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.14», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.14», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s301_52_2 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-52.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.2», "", none⟩, rules := [{ kind := .duty, who := "employee", what := "use ETS format to file travel claims", exc := ["agency or employee granted exception under § 301-50.2"], refs := [⟨UsLaw.Cfr.T41.«s301-50.2», "", none⟩], quote := "must use the format prescribed by" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_52_3 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-52.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.3», "", none⟩, rules := [{ kind := .power, who := "agency", what := "disallow payment of claimed item", cond := ["missing itemization, documentation, or authorization"], quote := "disallow payment of a claimed item" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.3», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.3», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s301_52_4 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-52.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.4», "", none⟩, rules := [{ kind := .permission, who := "employee", what := "request reconsideration of claim disallowance", cond := ["employee has additional supporting facts or documentation"], quote := "may request reconsideration of the agency's" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.4», "a", some 0⟩, rules := [{ kind := .procedure, who := "employee", what := "file a new claim", when := "challenging disallowed claim", quote := "File a new claim." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.4», "b", some 1⟩, rules := [{ kind := .procedure, who := "employee", what := "provide full itemization for reclaimed items", when := "challenging disallowed claim", quote := "Provide full itemization for all disallowed" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.4», "c", some 2⟩, rules := [{ kind := .procedure, who := "employee", what := "provide receipts for reclaimed items requiring receipts", exc := ["agency already has receipt"], when := "challenging disallowed claim", quote := "Provide receipts for all disallowed items" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.4», "d", some 3⟩, rules := [{ kind := .procedure, who := "employee", what := "provide copy of disallowance notice", when := "challenging disallowed claim", quote := "Provide a copy of the notice" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.4», "e", some 4⟩, rules := [{ kind := .procedure, who := "employee", what := "state proper authority when challenging legal application", when := "challenging disallowed claim", quote := "State the proper authority for the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.4», "f", some 5⟩, rules := [{ kind := .procedure, who := "employee", what := "follow agency procedures for challenging disallowed claims", when := "challenging disallowed claim", quote := "Follow the agency's procedures for challenging" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.4», "g", some 6⟩, rules := [{ kind := .permission, who := "employee", what := "submit denied claim to Civilian Board of Contract Appeals", when := "claim still denied after reconsideration", quote := "submit the claim for adjudication to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s301_52_5 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-52.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.5», "", none⟩, rules := [{ kind := .duty, who := "employee", what := "account for outstanding travel advance on travel claim", quote := "must account for any travel advance" },
+        { kind := .duty, who := "agency", what := "ensure collection of outstanding travel advances", quote := "responsible for ensuring the collection of" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_52_6 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-52.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.6», "", none⟩, rules := [{ kind := .duty, who := "employee", what := "submit unused tickets and refund evidence to agency", quote := "must submit any unused tickets or" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_52_7 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-52.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.7», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "reimburse employee within 30 calendar days of proper claim", when := "within 30 calendar days", quote := "must reimburse the employee within 30" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.7», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.7», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.7», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.7», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.7», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.7», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.7», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.7», "h/i", some 8⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s301_52_8 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-52.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.8», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "notify employee of claim errors within 7 working days", when := "within 7 working days", quote := "notify the employee in seven working" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_52_9 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-52.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.9», "", none⟩, rules := [{ kind := .right, who := "employee", what := "receive late payment fee", when := "reimbursement exceeds 30 calendar days", quote := "will receive a late payment fee" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_53_1 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-53.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-53.1», "", none⟩, rules := [{ kind := .permission, who := "employee", what := "retain promotional benefits for subsequent official travel or personal use", exc := ["obtained in planning conference or group travel"], quote := "may be retained for subsequent official" },
+        { kind := .effect, who := "group promotional benefits", what := "conference or group travel benefits are Government property", when := "offered in connection with planning conference", quote := "considered property of the Government and" },
+        { kind := .permission, who := "employee", what := "accept group promotional benefits on behalf of Government", when := "for use on official travel", quote := "accepted on behalf of the Government" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_53_2 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-53.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-53.2», "", none⟩, rules := [{ kind := .duty, who := "employee", what := "use travel service provider for which agency is mandatory user", quote := "must use the travel service provider" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_53_3 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-53.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-53.3», "", none⟩, rules := [{ kind := .definition, who := "denied boarding benefit", what := "not a promotional item given by an airline", refs := [⟨UsLaw.Cfr.T41.«s301-10.122», "", none⟩, ⟨UsLaw.Cfr.T41.«s301-10.123», "", none⟩], quote := "denied boarding benefit is not a" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_70_1 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.1», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "limit authorization and payment to necessary travel expenses", quote := "Must consider the need for travel" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.1», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "book travel as far in advance as possible", when := "at least 30 days for conference/training", quote := "Must ensure that travel is booked" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.1», "c", some 2⟩, rules := [{ kind := .procedure, who := "agency", what := "consider most cost-effective routing and means of travel", quote := "Should consider the most cost effective" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.1», "d", some 3⟩, rules := [{ kind := .procedure, who := "agency", what := "consider employee travel plans and leave", quote := "Should consider the employee's travel plans" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.1», "e", some 4⟩, rules := [{ kind := .procedure, who := "agency", what := "consider budget constraints, policies, and expense reasonableness", quote := "Should give consideration to budget constraints" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.1», "f", some 5⟩, rules := [{ kind := .procedure, who := "agency", what := "consider alternatives to travel prior to authorization", quote := "Should always consider alternatives to travel" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.1», "g", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "require employees to use ETS for authorizations and claims", exc := ["exception granted under § 301-50.2"], refs := [⟨UsLaw.Cfr.T41.«s301-50.2», "", none⟩], quote := "Must require employees to use the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s301_70_100 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.100», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.100», "a", some 0⟩, rules := [{ kind := .duty, who := "Agencies", what := "limit transportation expense authorization and payment to greatest advantage", quote := "Limit authorization and payment of transportation" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.100», "b", some 1⟩, rules := [{ kind := .duty, who := "Agencies", what := "ensure travel is by most expeditious means practicable", quote := "Ensure that travel is by the" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s301_70_101 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.101», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.101», "a", some 0⟩, rules := [{ kind := .duty, who := "agencies", what := "consider total cost to Government including specified factors", refs := [⟨UsLaw.Usc.T5.«s5733», "", none⟩], quote := "The total cost to the Government," }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.101», "b", some 1⟩, rules := [{ kind := .prohibition, who := "agencies", what := "determine transportation method advantageous based on personal preference or traveler inconvenience", quote := "will not be made on the basis" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.101», "c", some 2⟩, rules := [{ kind := .prohibition, who := "agencies", what := "mandate employees use POV for official reasons", quote := "cannot mandate employees to use their" },
+        { kind := .duty, who := "agencies", what := "obtain employee agreement before authorizing POV use", quote := "the employee must agree to it" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s301_70_102 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "a", some 0⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who selects more advantageous transportation method", quote := "Who will determine what method of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who approves non-coach accommodations", refs := [⟨UsLaw.Cfr.T41.«s301-10.100», "", none⟩], quote := "Use of other than coach class" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who approves special-reduced, group, or charter fares", quote := "Use of a special-reduced fare or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who approves extra-fare train service", refs := [⟨UsLaw.Cfr.T41.«s301-10.160», "", none⟩], quote := "Use of an extra-fare train" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who approves ship service", quote := "Use of ship service" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who approves foreign ship use", quote := "Use of a foreign ship" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who approves foreign air carrier use", quote := "Use of a foreign air carrier" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "c", some 8⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies governing when Government vehicle on TDY is authorized", quote := "When the agency will authorize use" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "d", some 9⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies governing when POV use is considered advantageous", quote := "When the agency considers the use" },
+        { kind := .duty, who := "the agency", what := "consider total POV cost compared to rental vehicle total cost", cond := ["determining if POV to TDY location is advantageous"], quote := "the agency must consider the total" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "e", some 10⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies and procedures for claiming POV reimbursement", quote := "Procedures for claiming POV reimbursement" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "f", some 11⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish procedures for allowing special conveyance use", refs := [⟨UsLaw.Cfr.T41.«s301-10.450», "", none⟩], quote := "Procedures for allowing the use of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "g", some 12⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish procedures for indirect route travel or travel interruption", quote := "What procedures employees must follow when" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "h", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "h/1", some 14⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish reimbursement policy between office and other business place", quote := "Office or duty point and another" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "h/2", some 15⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish reimbursement policy between places of business", quote := "Places of business; and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "h/3", some 16⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish reimbursement policy between residence and non-office business place", quote := "Residence and place of business other" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.102», "h/3/i", some 17⟩, rules := [{ kind := .duty, who := "Agencies", what := "develop internal guidance on mission criteria justifying non-coach or non-compact", refs := [⟨UsLaw.Cfr.T41.«s301-10.100», "k", some 10⟩, ⟨UsLaw.Cfr.T41.«s301-10.450», "c", some 2⟩], quote := "Develop and issue internal guidance on" },
+        { kind := .duty, who := "Agencies", what := "note justification criteria on traveler's authorization", quote := "justification criteria shall be noted on" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s301_70_103 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.103», "", none⟩, rules := [{ kind := .prohibition, who := "Agencies", what := "prohibit an employee from using a POV on official travel", quote := "Agencies may not prohibit an employee" },
+        { kind := .duty, who := "agencies", what := "limit reimbursement to constructive cost of authorized method", cond := ["employee elects POV over authorized method"], refs := [⟨UsLaw.Cfr.T41.«s301-10.305», "", none⟩], quote := "limit reimbursement to the constructive cost" },
+        { kind := .duty, who := "agencies", what := "charge leave for duty hours missed resulting from POV travel", cond := ["employee elects POV over authorized method"], quote := "charge leave for any duty hours" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_70_200 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.200», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.200», "a", some 0⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies governing who authorizes a rest period", quote := "Who will authorize a rest period" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.200», "b", some 1⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies governing circumstances allowing prolonged travel rest period", refs := [⟨UsLaw.Cfr.T41.«s301-11.12», "", none⟩], quote := "Circumstances allowing a rest period during" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.200», "c", some 2⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies governing what constitutes rest period upon TDY arrival", quote := "What constitutes a rest period upon" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.200», "d", some 3⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies governing employee return to official station on non-workdays", quote := "if, and in what instances, the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.200», "e", some 4⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who decides station return case-by-case", quote := "Who will determine if an employee" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.200», "f", some 5⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who decides reduced per diem rate instances", quote := "Who will determine in what instances" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.200», "g", some 6⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who and when to issue disaster authorization", refs := [⟨UsLaw.Cfr.T41.«s301-70.201», "", none⟩], quote := "Who will determine, and in what" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.200», "h", some 7⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies governing circumstances necessitating blanket actual expense extension", refs := [⟨UsLaw.Cfr.T41.«s301-70.201», "", none⟩], quote := "What circumstances necessitate the extension of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.200», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies governing who may submit per diem review requests", quote := "Who may submit requests for per" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s301_70_201 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.201», "", none⟩, rules := [{ kind := .power, who := "Agencies", what := "issue blanket authorization for actual expenses up to 300% per diem", cond := ["TDY assigned in Presidentially-Declared Disaster area"], amt := "up to 300% of per diem rate", quote := "Agencies may issue a blanket authorization" },
+        { kind := .duty, who := "Agencies", what := "limit blanket authorization to a specific Declaration", quote := "These authorizations must apply to a" },
+        { kind := .effect, who := "blanket authorization", what := "expire one year from Declaration issuance date", exc := ["agency head or designee extends for necessity"], quote := "will expire one year from the" },
+        { kind := .power, who := "agency head or their designee", what := "extend blanket authorization based on necessity determination", quote := "agency head or their designee extends" },
+        { kind := .exemption, who := "travel under chapter 302 of this subtitle", what := "blanket authorization under this section", quote := "shall not apply to any travel" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_70_202 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.202», "", none⟩, rules := [{ kind := .permission, who := "agency senior travel official or authorized employee", what := "submit per diem rate review request containing cost data", cond := ["travelers frequent location with insufficient per diem"], quote := "may submit a request, containing pertinent" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_70_300 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.300», "", none⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who approves miscellaneous expense reimbursement", quote := "Agencies must establish policies and procedures" },
+        { kind := .duty, who := "Agencies", what := "limit miscellaneous expense reimbursement to necessary and Government interest", quote := "should be limited to only those" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_70_500 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.500», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.500», "a", some 0⟩, rules := [{ kind := .duty, who := "Each agency", what := "establish policies determining when emergency travel is authorized", quote := "When the agency will authorize employee" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.500», "b", some 1⟩, rules := [{ kind := .duty, who := "Each agency", what := "establish policies determining who decides emergency travel expense payment", quote := "Who will determine if an employee's" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.500», "c", some 2⟩, rules := [{ kind := .duty, who := "Each agency", what := "establish policies determining when and who authorizes alternate location travel", quote := "When and by whom travel to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.500», "d", some 3⟩, rules := [{ kind := .duty, who := "Each agency", what := "establish policies determining who extends immediate family definition", quote := "Who will determine when and if" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s301_70_501 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.501», "", none⟩, rules := [{ kind := .duty, who := "The agency", what := "not continue trip-by-trip authorization after trip interruption", cond := ["interrupted trip authorized trip-by-trip"], quote := "The agency should not continue using" },
+        { kind := .effect, who := "return to TDY location", what := "is considered a new travel assignment at Government expense", cond := ["agency decides return after health restored"], quote := "such return is considered to be" },
+        { kind := .permission, who := "The agency", what := "continue interrupted trip under open authorization without further authorization", cond := ["trip authorized under open authorization"], quote := "may be continued without further authorization" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_70_502 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.502»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.502», "a", some 0⟩, rules := [{ kind := .permission, who := "the agency", what := "reimburse excess travel costs to alternate location for medical services", cond := ["employee interrupts TDY for illness or injury"], refs := [⟨UsLaw.Cfr.T41.«s301-70.502», "b", some 1⟩], quote := "the agency may reimburse certain excess" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.502», "b", some 1⟩, rules := [{ kind := .definition, who := "alternate location", what := "destination other than official station or point of interruption", exc := ["nearest hospital capable of treating illness"], quote := "An alternate location is a destination" },
+        { kind := .exemption, who := "nearest capable hospital or medical facility", what := "classification as an alternate location", quote := "will not, however, be considered" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s115_1_106 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s115-1.106»,
+noncomputable def c_s301_70_503 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.503»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s115-1.106», "", none⟩, rules := [{ kind := .duty, who := "all EPA activities", what := "comply with FPMR", exc := ["otherwise specified", "deviation is approved"], quote := "FPMR apply to all EPA activities" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.503», "a", some 0⟩, rules := [{ kind := .definition, who := "Actual cost of travel", what := "transportation incurred plus en route per diem expenses actually performed", quote := "Actual cost of travel will be" },
+        { kind := .prohibition, who := "agency", what := "allow per diem expenses while confined to medical facility", cond := ["confined to medical facility at alternate location"], quote := "No per diem expenses are allowed" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.503», "b", some 1⟩, rules := [{ kind := .definition, who := "Constructive cost", what := "sum of reasonable round-trip expenses between station and alternate location", quote := "Constructive cost is the sum of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s301_70_504 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.504»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.504», "", none⟩, rules := [{ kind := .permission, who := "The agency", what := "authorize return transportation and en route per diem expenses", cond := ["appropriate agency official approves discontinuance for personal emergency"], quote := "The agency, with the approval of" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s109_40_103_3, c_s109_40_104, c_s109_40_109, c_s109_40_110_1, c_s109_40_110_2, c_s109_40_112, c_s109_40_113, c_s109_40_301, c_s109_40_302, c_s109_40_303_3, c_s109_40_304, c_s109_40_306_1, c_s109_40_306_2, c_s109_40_306_3, c_s109_40_5000, c_s109_40_5001, c_s109_40_5002, c_s109_40_5003, c_s109_40_5004, c_s109_40_5005, c_s109_40_5100, c_s109_40_5101, c_s109_42_1100_50, c_s109_42_1100_51, c_s109_42_1102_51, c_s109_42_1102_52, c_s109_42_1102_8, c_s109_43_001, c_s109_43_101, c_s109_43_103, c_s109_43_302_50, c_s109_43_304_1_50, c_s109_43_305_50, c_s109_43_307_2_50, c_s109_43_307_2_51, c_s109_43_307_50, c_s109_43_307_51, c_s109_43_307_52, c_s109_43_307_53, c_s109_43_307_54, c_s109_43_312, c_s109_43_313, c_s109_43_314, c_s109_43_4701, c_s109_43_5000, c_s109_43_5001, c_s109_43_5002, c_s109_43_502, c_s109_44_701, c_s109_44_702_3, c_s109_45_1002, c_s109_45_1002_3, c_s109_45_1003, c_s109_45_1004, c_s109_45_105_3, c_s109_45_300_50, c_s109_45_301_51, c_s109_45_302_50, c_s109_45_303_3, c_s109_45_304_2, c_s109_45_304_2_50, c_s109_45_304_50, c_s109_45_304_51, c_s109_45_304_6, c_s109_45_309_2_50, c_s109_45_309_51, c_s109_45_309_52, c_s109_45_309_53, c_s109_45_309_54, c_s109_45_310, c_s109_45_317, c_s109_45_4702, c_s109_45_5005_1, c_s109_45_5100, c_s109_45_5101, c_s109_45_5102, c_s109_45_5103, c_s109_45_5104_1, c_s109_45_5104_2, c_s109_45_5105, c_s109_45_901, c_s109_45_902_2, c_s109_46_000_50, c_s109_46_202, c_s109_46_203, c_s109_48_000_50, c_s109_48_101_6, c_s109_50_000, c_s109_50_001, c_s109_50_100, c_s109_50_101, c_s109_50_102, c_s109_50_103, c_s109_50_104, c_s109_6_400, c_s109_6_400_50, c_s109_6_402, c_s109_6_450, c_p301_11_app_Appendix_A_to_Part_301_11, c_s109_50_105, c_s109_50_106, c_s109_50_107, c_s109_50_200, c_s109_50_201, c_s109_50_202, c_s109_50_203, c_s109_50_204, c_s109_50_205, c_s109_50_206, c_s109_50_400, c_s109_50_401, c_s109_50_402, c_s109_50_403, c_s109_50_4800, c_s109_50_4801, c_s114_51_100, c_s115_1_100, c_s115_1_103_50, c_s115_1_104_50, c_s115_1_106]
+noncomputable def c_s301_70_505 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.505»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.505», "", none⟩, rules := [{ kind := .permission, who := "The agency", what := "reimburse excess travel costs for alternate location emergency travel", refs := [⟨UsLaw.Cfr.T41.«s301-30.3», "a", some 0⟩], quote := "The agency may reimburse certain excess" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_70_506 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.506»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.506», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.506», "a", some 0⟩, rules := [{ kind := .duty, who := "Agencies", what := "consider extent of emergency case-by-case for immediate family", quote := "The extent of the emergency;" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.506», "b", some 1⟩, rules := [{ kind := .duty, who := "Agencies", what := "consider employee relationship to individual involved case-by-case", quote := "The employee's relationship to the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.506», "c", some 2⟩, rules := [{ kind := .duty, who := "Agencies", what := "consider degree of employee responsibility for individual case-by-case", quote := "The degree of the employee's responsibility" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s301_70_600 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.600»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.600», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.600», "a", some 0⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies governing when threatened employee expenses are paid", quote := "When the agency will pay transportation" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.600», "b", some 1⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who assesses degree and seriousness of threat", quote := "Who will determine the degree, legitimacy," }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.600», "c", some 2⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who decides protective action to take", quote := "Who will determine what protective action" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.600», "d", some 3⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who reevaluates situation and frequency", quote := "Who will reevaluate the situation to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.600», "e", some 4⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish procedures required to obtain threatened employee expense authorization", quote := "What procedures must be followed to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.600», "f", some 5⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish special procedures employee must follow to claim expenses", quote := "What special procedures must an employee" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s301_70_601 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.601», "", none⟩, rules := [{ kind := .duty, who := "Agencies", what := "reevaluate threatened employee expense payment every 30 days", when := "every 30 days", quote := "Agencies must reevaluate the payment of" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_70_800 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.800»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.800», "a", some 0⟩, rules := [{ kind := .duty, who := "Agencies", what := "ensure travel on Government aircraft is most cost-effective alternative", quote := "Agencies must ensure that travel on" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.800», "a/1", some 1⟩, rules := [{ kind := .duty, who := "designated travel approving official", what := "compare cost of all travel alternatives", refs := [⟨UsLaw.Cfr.T41.«s301-70.800», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T41.«s301-70.800», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T41.«s301-70.800», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T41.«s301-70.800», "a/1/iv", some 5⟩], quote := "Compare the cost of all travel" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.800», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.800», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.800», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.800», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.800», "a/2", some 6⟩, rules := [{ kind := .duty, who := "designated travel approving official", what := "approve only most cost-effective alternative meeting agency needs", quote := "Approve only the most cost-effective alternative" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.800», "a/3", some 7⟩, rules := [{ kind := .duty, who := "designated travel approving official", what := "consider non-productive work time cost when comparing aircraft alternatives", quote := "Consider the cost of non-productive or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.800», "b", some 8⟩, rules := [{ kind := .duty, who := "aircraft management office", what := "provide travel-approving official cost estimates for Government aircraft", quote := "must provide the employee's designated travel-approving" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.800», "c", some 9⟩, rules := [{ kind := .effect, who := "space available official passenger travel", what := "presumed to result in cost savings", cond := ["aircraft operated for non-travel function or required use"], quote := "is presumed to result in cost" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s301_70_801 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.801»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.801», "", none⟩, rules := [{ kind := .duty, who := "Agencies", what := "retain Government aircraft authorizations and cost comparisons for two years", quote := "Agencies must retain all travel authorizations" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_70_802 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.802»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.802», "", none⟩, rules := [{ kind := .exemption, who := "travel by President, Vice President, or supporting individuals", what := "rules in part 301-70 and sections 301-10.260 through 301-10.265", refs := [⟨UsLaw.Cfr.T41.«s301-10.260», "", none⟩, ⟨UsLaw.Cfr.T41.«s301-10.265», "", none⟩], quote := "do not apply to travel on" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_70_900 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.900»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.900», "", none⟩, rules := [{ kind := .permission, who := "Agencies", what := "use Government aircraft to carry travelers under applicable rules", quote := "Agencies may use Government aircraft, i.e.," }] }],
+    worded := [none] }
+
+noncomputable def c_s301_70_901 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.901»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.901», "", none⟩, rules := [{ kind := .duty, who := "agency head or their designee", what := "approve in writing use of Government aircraft for travel", quote := "The agency head or their designee" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_70_902 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.902»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.902», "", none⟩, rules := [{ kind := .duty, who := "the agency", what := "certify in writing space-available aircraft performs bona fide function", exc := ["travel authorized under 10 U.S.C. 2648"], refs := [⟨UsLaw.Usc.T10.«s2648», "", none⟩], quote := "the agency must certify in writing" },
+        { kind := .duty, who := "the agency", what := "certify space available causes neither larger aircraft nor cost", exc := ["travel authorized under 10 U.S.C. 2648"], refs := [⟨UsLaw.Usc.T10.«s2648», "", none⟩], quote := "must also certify that carrying a" },
+        { kind := .duty, who := "agency's aircraft management office", what := "retain space-available certification for two years", quote := "aircraft management office must retain this" },
+        { kind := .permission, who := "the agency", what := "use prior verbal approval with subsequent written certification", cond := ["in an emergency situation"], quote := "prior verbal approval with an after-the-fact" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_70_903 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.903»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.903», "", none⟩, rules := [{ kind := .duty, who := "agency's aircraft management office", what := "calculate trip cost and submit to travel-approving official", quote := "must calculate the cost of a" },
+        { kind := .duty, who := "designated travel-approving official", what := "compare Government aircraft cost with commercial airline and other modes", quote := "designated travel-approving official must use" },
+        { kind := .effect, who := "space available official travel", what := "presumed to result in cost savings", cond := ["aircraft operated for non-travel function or required use"], quote := "is presumed to result in cost" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_70_904 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.904»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.904», "", none⟩, rules := [{ kind := .duty, who := "traveler on Government aircraft", what := "obtain written travel authorization from authorizing executive agency", quote := "Every traveler on one of the" },
+        { kind := .duty, who := "traveler on Government aircraft", what := "present travel authorization before flight to aircraft management office", quote := "they must present that authorization, before" },
+        { kind := .definition, who := "travelers", what := "passengers plus crewmembers and qualified non-crewmembers being transported point-to-point", quote := "are considered travelers and must also" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_70_905 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.905»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.905», "a", some 0⟩, rules := [{ kind := .duty, who := "Agencies", what := "retain travel authorizations for senior and non-Federal travelers 2 years", quote := "retain for two years copies of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.905», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.905», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Agencies", what := "retain tail number for each Government aircraft flight 2 years", quote := "The tail number of the Government" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.905», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Agencies", what := "retain dates used for travel for two years", quote := "The dates used for travel" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.905», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Agencies", what := "retain names of pilots, crewmembers, and qualified non-crewmembers 2 years", quote := "The name(s) of pilot(s), other" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.905», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Agencies", what := "retain flight purpose for two years", quote := "The purpose(s) of the flight" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.905», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Agencies", what := "retain routes flown for two years", quote := "The route(s) flown" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.905», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Agencies", what := "retain names of all passengers for two years", quote := "The names of all passengers" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s301_70_906 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.906»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.906», "a", some 0⟩, rules := [{ kind := .duty, who := "agencies owning or hiring Government aircraft", what := "report senior Federal and non-Federal travel uses to GSA", exc := ["trips are classified", "travel authorized under 10 U.S.C. 2648"], refs := [⟨UsLaw.Usc.T10.«s2648», "", none⟩], quote := "report to the General Services Administration" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.906», "b", some 1⟩, rules := [{ kind := .duty, who := "agencies owning or hiring Government aircraft", what := "submit semi-annual report to GSA within 30 days post-period", when := "within 30 days after close of reporting period", refs := [⟨UsLaw.Cfr.T41.«s301-70.906», "b/1", some 2⟩, ⟨UsLaw.Cfr.T41.«s301-70.906», "b/2", some 3⟩, ⟨UsLaw.Cfr.T41.«s301-70.906», "b/3", some 4⟩, ⟨UsLaw.Cfr.T41.«s301-70.906», "b/4", some 5⟩, ⟨UsLaw.Cfr.T41.«s301-70.906», "b/5", some 6⟩, ⟨UsLaw.Cfr.T41.«s301-70.906», "b/6", some 7⟩, ⟨UsLaw.Cfr.T41.«s301-70.906», "b/7", some 8⟩, ⟨UsLaw.Cfr.T41.«s301-70.906», "b/8", some 9⟩], quote := "A report is due to GSA" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.906», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.906», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.906», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.906», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.906», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.906», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.906», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.906», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.906», "c", some 10⟩, rules := [{ kind := .duty, who := "aircraft management office", what := "provide crewmember and non-crewmember information and cost share", refs := [⟨UsLaw.Cfr.T41.«s301-70.906», "b/2", some 3⟩, ⟨UsLaw.Cfr.T41.«s301-70.906», "b/8", some 9⟩], quote := "The aircraft management office must provide" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s301_70_907 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-70.907»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.907», "", none⟩, rules := [{ kind := .duty, who := "Agencies", what := "give each person aboard aircraft copy of disclosure statement", quote := "Agencies must give each person aboard" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_71_1 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-71.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "agency travel accounting system", what := "pay authorized and allowable travel expenses of employees", quote := "Pay authorized and allowable travel expenses" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "agency travel accounting system", what := "provide standard data necessary for managing official travel", quote := "Provide standard data necessary for managing" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.1», "c", some 2⟩, rules := [{ kind := .purpose, who := "agency travel accounting system", what := "ensure comprehensive accounting for all travel expenses", quote := "Ensure comprehensive accounting for all travel" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s301_71_100 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-71.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.100», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.100», "a", some 0⟩, rules := [{ kind := .purpose, who := "travel authorization process", what := "inform employees about authorized expenses", quote := "Inform employees about authorized expenses" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.100», "b", some 1⟩, rules := [{ kind := .purpose, who := "travel authorization process", what := "provide travel service vendors with documentation for programs", quote := "Provide travel service vendors with documentation" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.100», "c", some 2⟩, rules := [{ kind := .purpose, who := "travel authorization process", what := "generate financial information for budgetary planning", quote := "Generate financial information for budgetary planning" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.100», "d", some 3⟩, rules := [{ kind := .purpose, who := "travel authorization process", what := "identify specific purpose of travel", quote := "Identify the specific purpose of travel" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s301_71_101 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-71.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.101», "", none⟩, rules := [{ kind := .permission, who := "Agencies", what := "issue single travel authorization for employee group", cond := ["traveling together on same trip"], quote := "may issue a single travel authorization" },
+        { kind := .duty, who := "the agency", what := "attach a list of all travelers to authorization", quote := "must attach a list of all travelers" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_71_102 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-71.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.102», "", none⟩, rules := [{ kind := .prohibition, who := "Agencies", what := "open authorization of other than coach class", exc := ["traveler has documented disability or special need"], refs := [⟨UsLaw.Cfr.T41.«s301-10.100», "", none⟩], quote := "accommodations is prohibited and shall be authorized" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_71_103 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-71.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.103», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.103», "a", some 0⟩, rules := [{ kind := .duty, who := "Travel authorizations", what := "include name or names of employees", quote := "Name(s) of employee(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.103», "b", some 1⟩, rules := [{ kind := .duty, who := "Travel authorizations", what := "include signature of proper authorizing official", quote := "Signature of the proper authorizing official" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.103», "c", some 2⟩, rules := [{ kind := .duty, who := "Travel authorizations", what := "include purpose of travel", quote := "Purpose of travel" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.103», "d", some 3⟩, rules := [{ kind := .duty, who := "Travel authorizations", what := "include conditions or limitations of the authorization", quote := "Conditions or limitations of the authorization" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.103», "f", some 4⟩, rules := [{ kind := .duty, who := "Travel authorizations", what := "include estimated travel costs", quote := "Estimated travel costs (including estimated costs" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.103», "g", some 5⟩, rules := [{ kind := .duty, who := "Travel authorizations", what := "include statement confirming employee authorized to travel", quote := "statement confirming the employee(s) is/are authorized" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s301_71_104 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-71.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.104», "", none⟩, rules := [{ kind := .duty, who := "agency head or their delegate", what := "sign the travel authorization", quote := "must be signed by the agency head" },
+        { kind := .power, who := "agency head", what := "delegate authority to sign travel authorization", quote := "authority may be delegated" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_71_105 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-71.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.105», "", none⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish guidelines for travel authorizations and signing criteria", quote := "Agencies must establish clear guidelines" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_71_2 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-71.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.2», "", none⟩, rules := [{ kind := .duty, who := "Agencies", what := "include standard data elements on employee travel claim forms", quote := "these elements must be on any" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_71_200 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-71.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.200», "", none⟩, rules := [{ kind := .duty, who := "travel authorizing/approving official or designated representative", what := "review and sign travel claims", quote := "Travel claims must be reviewed and signed" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_71_201 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-71.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.201», "", none⟩, rules := [{ kind := .duty, who := "The reviewing official", what := "have full knowledge of employee activities", quote := "must have full knowledge of the employee's" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.201», "a", some 0⟩, rules := [{ kind := .duty, who := "The reviewing official", what := "ensure claim is properly prepared", quote := "claim is properly prepared in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.201», "b", some 1⟩, rules := [{ kind := .duty, who := "The reviewing official", what := "ensure copy of travel authorization is provided", quote := "copy of authorization for travel is provided" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.201», "c", some 2⟩, rules := [{ kind := .duty, who := "The reviewing official", what := "ensure claimed expense types are authorized and allowable", quote := "types of expenses claimed are authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.201», "d", some 3⟩, rules := [{ kind := .duty, who := "The reviewing official", what := "ensure amounts claimed are accurate", quote := "amounts claimed are accurate" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.201», "e", some 4⟩, rules := [{ kind := .duty, who := "The reviewing official", what := "ensure required receipts, statements, and justifications are attached", quote := "required receipts, statements, justifications, etc., are" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s301_71_202 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-71.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.202», "", none⟩, rules := [{ kind := .permission, who := "Agencies", what := "pay travel claim without corresponding authorization", cond := ["signed by approving/authorizing official"], exc := ["travel arrangements at § 301-2.3(a), (c), (f), (g)"], refs := [⟨UsLaw.Cfr.T41.«s301-2.3», "a", some 0⟩], quote := "may pay a travel claim without" }] }],
+    worded := [none] }
+
+noncomputable def c_s301_71_203 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s301-71.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.203», "", none⟩, rules := [{ kind := .effect, who := "certifying official", what := "assumes ultimate responsibility under 31 USC 3528", refs := [⟨UsLaw.Usc.T31.«s3528», "", none⟩], quote := "assumes ultimate responsibility under 31 U.S.C." },
+        { kind := .duty, who := "certifying official", what := "certify voucher within travel accounting system before payment", when := "prior to authorizing voucher for payment", quote := "certifies the voucher within the agency travel" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.203», "a", some 0⟩, rules := [{ kind := .duty, who := "The traveler", what := "ensure expenses prudent and necessary and submit claim", quote := "traveler must ensure all travel expenses" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s301-71.203», "b", some 1⟩, rules := [{ kind := .duty, who := "authorizing/approving official", what := "review completed claim before authorizing for payment", when := "prior to authorizing it for payment", quote := "authorizing/approving official shall review the completed" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def all : List Coverage := [c_s301_11_1, c_s301_11_10, c_s301_11_11, c_s301_11_12, c_s301_11_13, c_s301_11_14, c_s301_11_15, c_s301_11_16, c_s301_11_17, c_s301_11_18, c_s301_11_19, c_s301_11_2, c_s301_11_20, c_s301_11_21, c_s301_11_22, c_s301_11_23, c_s301_11_3, c_s301_11_4, c_s301_11_5, c_s301_11_6, c_s301_11_601, c_s301_11_602, c_s301_11_603, c_s301_11_604, c_s301_11_7, c_s301_11_8, c_s301_11_9, c_s301_12_1, c_s301_12_2, c_s301_13_1, c_s301_13_2, c_s301_2_1, c_s301_2_2, c_s301_2_3, c_s301_30_1, c_s301_30_2, c_s301_30_3, c_s301_30_4, c_s301_31_1, c_s301_31_2, c_s301_31_3, c_s301_31_4, c_s301_31_5, c_s301_31_6, c_s301_31_7, c_s301_31_8, c_s301_50_1, c_s301_50_2, c_s301_50_3, c_s301_51_1, c_s301_51_100, c_s301_51_101, c_s301_51_102, c_s301_51_103, c_s301_51_2, c_s301_51_200, c_s301_51_201, c_s301_51_202, c_s301_51_203, c_s301_51_3, c_s301_51_4, c_s301_51_5, c_s301_52_1, c_s301_52_10, c_s301_52_11, c_s301_52_12, c_s301_52_13, c_s301_52_14, c_s301_52_2, c_s301_52_3, c_s301_52_4, c_s301_52_5, c_s301_52_6, c_s301_52_7, c_s301_52_8, c_s301_52_9, c_s301_53_1, c_s301_53_2, c_s301_53_3, c_s301_70_1, c_s301_70_100, c_s301_70_101, c_s301_70_102, c_s301_70_103, c_s301_70_200, c_s301_70_201, c_s301_70_202, c_s301_70_300, c_s301_70_500, c_s301_70_501, c_s301_70_502, c_s301_70_503, c_s301_70_504, c_s301_70_505, c_s301_70_506, c_s301_70_600, c_s301_70_601, c_s301_70_800, c_s301_70_801, c_s301_70_802, c_s301_70_900, c_s301_70_901, c_s301_70_902, c_s301_70_903, c_s301_70_904, c_s301_70_905, c_s301_70_906, c_s301_70_907, c_s301_71_1, c_s301_71_100, c_s301_71_101, c_s301_71_102, c_s301_71_103, c_s301_71_104, c_s301_71_105, c_s301_71_2, c_s301_71_200, c_s301_71_201, c_s301_71_202, c_s301_71_203]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s109_40_103_3, c_s109_40_104, c_s109_40_109, c_s109_40_110_1, c_s109_40_110_2, c_s109_40_112, c_s109_40_113, c_s109_40_301, c_s109_40_302, c_s109_40_303_3, c_s109_40_304, c_s109_40_306_1, c_s109_40_306_2, c_s109_40_306_3, c_s109_40_5000, c_s109_40_5001, c_s109_40_5002, c_s109_40_5003, c_s109_40_5004, c_s109_40_5005, c_s109_40_5100, c_s109_40_5101, c_s109_42_1100_50, c_s109_42_1100_51, c_s109_42_1102_51, c_s109_42_1102_52, c_s109_42_1102_8, c_s109_43_001, c_s109_43_101, c_s109_43_103, c_s109_43_302_50, c_s109_43_304_1_50, c_s109_43_305_50, c_s109_43_307_2_50, c_s109_43_307_2_51, c_s109_43_307_50, c_s109_43_307_51, c_s109_43_307_52, c_s109_43_307_53, c_s109_43_307_54, c_s109_43_312, c_s109_43_313, c_s109_43_314, c_s109_43_4701, c_s109_43_5000, c_s109_43_5001, c_s109_43_5002, c_s109_43_502, c_s109_44_701, c_s109_44_702_3, c_s109_45_1002, c_s109_45_1002_3, c_s109_45_1003, c_s109_45_1004, c_s109_45_105_3, c_s109_45_300_50, c_s109_45_301_51, c_s109_45_302_50, c_s109_45_303_3, c_s109_45_304_2, c_s109_45_304_2_50, c_s109_45_304_50, c_s109_45_304_51, c_s109_45_304_6, c_s109_45_309_2_50, c_s109_45_309_51, c_s109_45_309_52, c_s109_45_309_53, c_s109_45_309_54, c_s109_45_310, c_s109_45_317, c_s109_45_4702, c_s109_45_5005_1, c_s109_45_5100, c_s109_45_5101, c_s109_45_5102, c_s109_45_5103, c_s109_45_5104_1, c_s109_45_5104_2, c_s109_45_5105, c_s109_45_901, c_s109_45_902_2, c_s109_46_000_50, c_s109_46_202, c_s109_46_203, c_s109_48_000_50, c_s109_48_101_6, c_s109_50_000, c_s109_50_001, c_s109_50_100, c_s109_50_101, c_s109_50_102, c_s109_50_103, c_s109_50_104, c_s109_6_400, c_s109_6_400_50, c_s109_6_402, c_s109_6_450, c_p301_11_app_Appendix_A_to_Part_301_11, c_s109_50_105, c_s109_50_106, c_s109_50_107, c_s109_50_200, c_s109_50_201, c_s109_50_202, c_s109_50_203, c_s109_50_204, c_s109_50_205, c_s109_50_206, c_s109_50_400, c_s109_50_401, c_s109_50_402, c_s109_50_403, c_s109_50_4800, c_s109_50_4801, c_s114_51_100, c_s115_1_100, c_s115_1_103_50, c_s115_1_104_50, c_s115_1_106].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s301_11_1, c_s301_11_10, c_s301_11_11, c_s301_11_12, c_s301_11_13, c_s301_11_14, c_s301_11_15, c_s301_11_16, c_s301_11_17, c_s301_11_18, c_s301_11_19, c_s301_11_2, c_s301_11_20, c_s301_11_21, c_s301_11_22, c_s301_11_23, c_s301_11_3, c_s301_11_4, c_s301_11_5, c_s301_11_6, c_s301_11_601, c_s301_11_602, c_s301_11_603, c_s301_11_604, c_s301_11_7, c_s301_11_8, c_s301_11_9, c_s301_12_1, c_s301_12_2, c_s301_13_1, c_s301_13_2, c_s301_2_1, c_s301_2_2, c_s301_2_3, c_s301_30_1, c_s301_30_2, c_s301_30_3, c_s301_30_4, c_s301_31_1, c_s301_31_2, c_s301_31_3, c_s301_31_4, c_s301_31_5, c_s301_31_6, c_s301_31_7, c_s301_31_8, c_s301_50_1, c_s301_50_2, c_s301_50_3, c_s301_51_1, c_s301_51_100, c_s301_51_101, c_s301_51_102, c_s301_51_103, c_s301_51_2, c_s301_51_200, c_s301_51_201, c_s301_51_202, c_s301_51_203, c_s301_51_3, c_s301_51_4, c_s301_51_5, c_s301_52_1, c_s301_52_10, c_s301_52_11, c_s301_52_12, c_s301_52_13, c_s301_52_14, c_s301_52_2, c_s301_52_3, c_s301_52_4, c_s301_52_5, c_s301_52_6, c_s301_52_7, c_s301_52_8, c_s301_52_9, c_s301_53_1, c_s301_53_2, c_s301_53_3, c_s301_70_1, c_s301_70_100, c_s301_70_101, c_s301_70_102, c_s301_70_103, c_s301_70_200, c_s301_70_201, c_s301_70_202, c_s301_70_300, c_s301_70_500, c_s301_70_501, c_s301_70_502, c_s301_70_503, c_s301_70_504, c_s301_70_505, c_s301_70_506, c_s301_70_600, c_s301_70_601, c_s301_70_800].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s301_70_801, c_s301_70_802, c_s301_70_900, c_s301_70_901, c_s301_70_902, c_s301_70_903, c_s301_70_904, c_s301_70_905, c_s301_70_906, c_s301_70_907, c_s301_71_1, c_s301_71_100, c_s301_71_101, c_s301_71_102, c_s301_71_103, c_s301_71_104, c_s301_71_105, c_s301_71_2, c_s301_71_200, c_s301_71_201, c_s301_71_202, c_s301_71_203].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T41.N18

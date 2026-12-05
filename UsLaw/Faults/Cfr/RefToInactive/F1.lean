@@ -1,65 +1,133 @@
 import UsLaw.Kernel.Fault
+import UsLaw.Cfr.T10.S4
 import UsLaw.Cfr.T10.S9
-import UsLaw.Cfr.T15.S0
-import UsLaw.Cfr.T18.S2
-import UsLaw.Cfr.T18.S6
-import UsLaw.Cfr.T21.S26
-import UsLaw.Cfr.T22.S9
-import UsLaw.Cfr.T24.S2
-import UsLaw.Cfr.T25.S10
-import UsLaw.Cfr.T25.S11
-import UsLaw.Cfr.T25.S13
-import UsLaw.Cfr.T25.S4
-import UsLaw.Cfr.T25.S9
-import UsLaw.Cfr.T26.S15
+import UsLaw.Cfr.T12.S11
+import UsLaw.Cfr.T12.S13
+import UsLaw.Cfr.T12.S6
+import UsLaw.Cfr.T12.S7
+import UsLaw.Cfr.T12.S8
+import UsLaw.Cfr.T12.S9
+import UsLaw.Cfr.T15.A0
+import UsLaw.Cfr.T15.S2
+import UsLaw.Cfr.T16.S5
+import UsLaw.Cfr.T18.S1
+import UsLaw.Cfr.T18.S3
+import UsLaw.Cfr.T19.S3
+import UsLaw.Cfr.T21.S3
+import UsLaw.Cfr.T26.S18
+import UsLaw.Cfr.T28.A0
 import UsLaw.Cfr.T28.S0
-import UsLaw.Cfr.T30.S14
-import UsLaw.Cfr.T30.S16
-import UsLaw.Cfr.T30.S17
-import UsLaw.Cfr.T30.S18
-import UsLaw.Cfr.T32.S3
-import UsLaw.Cfr.T32.S8
-import UsLaw.Cfr.T33.S7
-import UsLaw.Cfr.T34.S6
-import UsLaw.Cfr.T36.S0
-import UsLaw.Cfr.T36.S1
-import UsLaw.Cfr.T36.S2
+import UsLaw.Cfr.T30.S0
+import UsLaw.Cfr.T33.S11
+import UsLaw.Cfr.T33.S9
+import UsLaw.Cfr.T34.S5
 import UsLaw.Cfr.T36.S3
 import UsLaw.Cfr.T36.S4
 import UsLaw.Cfr.T36.S5
-import UsLaw.Cfr.T40.S0
-import UsLaw.Cfr.T40.S69
-import UsLaw.Cfr.T43.S15
+import UsLaw.Cfr.T36.S7
+import UsLaw.Cfr.T36.S9
+import UsLaw.Cfr.T40.S14
+import UsLaw.Cfr.T40.S49
+import UsLaw.Cfr.T40.S77
+import UsLaw.Cfr.T43.S1
+import UsLaw.Cfr.T43.S11
+import UsLaw.Cfr.T43.S12
 import UsLaw.Cfr.T43.S17
-import UsLaw.Cfr.T43.S2
-import UsLaw.Cfr.T43.S3
-import UsLaw.Cfr.T43.S4
 import UsLaw.Cfr.T49.S0
-import UsLaw.Cfr.T49.S21
-import UsLaw.Cfr.T49.S22
-import UsLaw.Cfr.T49.S23
 import UsLaw.Cfr.T49.S24
-import UsLaw.Cfr.T7.S1
-import UsLaw.Cfr.T7.S19
-import UsLaw.Cfr.T7.S2
-import UsLaw.Cfr.T7.S51
+import UsLaw.Cfr.T49.S25
+import UsLaw.Cfr.T49.S26
+import UsLaw.Cfr.T49.S27
+import UsLaw.Cfr.T7.S21
+import UsLaw.Usc.T12.S2
+import UsLaw.Usc.T12.S4
+import UsLaw.Usc.T12.S5
+import UsLaw.Usc.T12.S7
+import UsLaw.Usc.T14.S1
 import UsLaw.Usc.T15.S0
-import UsLaw.Usc.T15.S10
 import UsLaw.Usc.T15.S2
-import UsLaw.Usc.T15.S5
-import UsLaw.Usc.T15.S9
+import UsLaw.Usc.T15.S3
+import UsLaw.Usc.T15.S4
+import UsLaw.Usc.T15.S7
 import UsLaw.Usc.T16.S0
-import UsLaw.Usc.T16.S13
-import UsLaw.Usc.T16.S14
-import UsLaw.Usc.T16.S17
-import UsLaw.Usc.T16.S18
-import UsLaw.Usc.T16.S4
-import UsLaw.Usc.T16.S5
-import UsLaw.Usc.T16.S7
+import UsLaw.Usc.T16.S1
+import UsLaw.Usc.T16.S2
 
 namespace UsLaw.Faults.Cfr.RefToInactive.F1
 open UsLaw
 
+/-- /us/cfr/t12/s3.701/b: 12 U.S.C. 178 was repealed; live CFR definition still excludes it. -/
+noncomputable def f_cdd5a654c982 : Fault := { id := "cdd5a654c982", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s3.701», "b", some 1⟩, words := "12 U.S.C. 101, 177, and 178", evidence := .inactive UsLaw.Usc.T12.«s178» "", note := "12 U.S.C. 178 was repealed; live CFR definition still excludes it." }
+/-- /us/cfr/t12/s211.25/f: 12 U.S.C. 1831p was transferred to 12 U.S.C. 1831r-1. -/
+noncomputable def f_51aea1511537 : Fault := { id := "51aea1511537", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s211.25», "f", some 17⟩, words := "12 U.S.C. 1831p", evidence := .inactive UsLaw.Usc.T12.«s1831p» "", note := "12 U.S.C. 1831p was transferred to 12 U.S.C. 1831r-1." }
+/-- /us/cfr/t12/s204.128/b: 12 U.S.C. 371a was repealed; Federal Reserve regulations still cite it as live. -/
+noncomputable def f_91963262df7f : Fault := { id := "91963262df7f", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s204.128», "b", some 1⟩, words := "12 U.S.C. 371a", evidence := .inactive UsLaw.Usc.T12.«s371a» "", note := "12 U.S.C. 371a was repealed; Federal Reserve regulations still cite it as live." }
+/-- /us/cfr/t12/s204.2/b/3/iii: 12 U.S.C. 371a was repealed; Federal Reserve regulations still cite it as live. -/
+noncomputable def f_395d06a83fa8 : Fault := { id := "395d06a83fa8", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s204.2», "b/3/iii", some 47⟩, words := "12 U.S.C. 371a", evidence := .inactive UsLaw.Usc.T12.«s371a» "", note := "12 U.S.C. 371a was repealed; Federal Reserve regulations still cite it as live." }
+/-- /us/cfr/t12/s204.2/e/3: 12 U.S.C. 371a was repealed; Federal Reserve regulations still cite it as live. -/
+noncomputable def f_a716b617b29f : Fault := { id := "a716b617b29f", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s204.2», "e/3", some 73⟩, words := "12 U.S.C. 371a", evidence := .inactive UsLaw.Usc.T12.«s371a» "", note := "12 U.S.C. 371a was repealed; Federal Reserve regulations still cite it as live." }
+/-- /us/cfr/t12/s225.125/a: 12 U.S.C. 377 (Glass-Steagall sec. 20) was repealed in 1999; CFR still cites it as live. -/
+noncomputable def f_936012994bc9 : Fault := { id := "936012994bc9", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s225.125», "a", some 0⟩, words := "12 U.S.C. 24, 377, 378, 78", evidence := .inactive UsLaw.Usc.T12.«s377» "", note := "12 U.S.C. 377 (Glass-Steagall sec. 20) was repealed in 1999; CFR still cites it as live." }
+/-- /us/cfr/t12/s225.200/a: 12 U.S.C. 377 (Glass-Steagall sec. 20) was repealed in 1999; CFR still cites it as live. -/
+noncomputable def f_4efb40dab71d : Fault := { id := "4efb40dab71d", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s225.200», "a", some 0⟩, words := "12 U.S.C. 377", evidence := .inactive UsLaw.Usc.T12.«s377» "", note := "12 U.S.C. 377 (Glass-Steagall sec. 20) was repealed in 1999; CFR still cites it as live." }
+/-- /us/cfr/t12/s250.220/a: 12 U.S.C. 377 (Glass-Steagall sec. 20) was repealed in 1999; CFR still cites it as live. -/
+noncomputable def f_96b843e0c6ac : Fault := { id := "96b843e0c6ac", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s250.220», "a", some 0⟩, words := "12 U.S.C. 377", evidence := .inactive UsLaw.Usc.T12.«s377» "", note := "12 U.S.C. 377 (Glass-Steagall sec. 20) was repealed in 1999; CFR still cites it as live." }
+/-- /us/cfr/t12/s250.221/d: 12 U.S.C. 377 (Glass-Steagall sec. 20) was repealed in 1999; CFR still cites it as live. -/
+noncomputable def f_3f111876e4c1 : Fault := { id := "3f111876e4c1", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s250.221», "d", some 3⟩, words := "12 U.S.C. 377", evidence := .inactive UsLaw.Usc.T12.«s377» "", note := "12 U.S.C. 377 (Glass-Steagall sec. 20) was repealed in 1999; CFR still cites it as live." }
+/-- /us/cfr/t12/s250.403/a: 12 U.S.C. 377 (Glass-Steagall sec. 20) was repealed in 1999; CFR still cites it as live. -/
+noncomputable def f_7d985a9069f2 : Fault := { id := "7d985a9069f2", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s250.403», "a", some 0⟩, words := "12 U.S.C. 377 and 78", evidence := .inactive UsLaw.Usc.T12.«s377» "", note := "12 U.S.C. 377 (Glass-Steagall sec. 20) was repealed in 1999; CFR still cites it as live." }
+/-- /us/cfr/t12/s1777.12: 12 U.S.C. 4619 was repealed in 2008; live reference cannot be followed. -/
+noncomputable def f_7b4fa599c84a : Fault := { id := "7b4fa599c84a", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s1777.12», "", none⟩, words := "12 U.S.C. 4619(a)", evidence := .inactive UsLaw.Usc.T12.«s4619» "", note := "12 U.S.C. 4619 was repealed in 2008; live reference cannot be followed." }
+/-- /us/cfr/t12/s1777.2/c: 12 U.S.C. 4619 was repealed in 2008; live reference cannot be followed. -/
+noncomputable def f_6fb07d7e4a2d : Fault := { id := "6fb07d7e4a2d", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s1777.2», "c", some 2⟩, words := "12 U.S.C. 4619(a)(1)", evidence := .inactive UsLaw.Usc.T12.«s4619» "", note := "12 U.S.C. 4619 was repealed in 2008; live reference cannot be followed." }
+/-- /us/cfr/t12/s1777.1/c: 12 U.S.C. 4619 was repealed; OFHEO regulations still cite 12 U.S.C. 4619(b) as live. -/
+noncomputable def f_9797d548b9e3 : Fault := { id := "9797d548b9e3", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s1777.1», "c", some 2⟩, words := "12 U.S.C. 4614 through 4618, 4619(b)", evidence := .inactive UsLaw.Usc.T12.«s4619» "", note := "12 U.S.C. 4619 was repealed; OFHEO regulations still cite 12 U.S.C. 4619(b) as live." }
+/-- /us/cfr/t12/s1777.27/a/2: 12 U.S.C. 4619 was repealed; OFHEO regulations still cite 12 U.S.C. 4619(b) as live. -/
+noncomputable def f_51b7a9a8ed9c : Fault := { id := "51b7a9a8ed9c", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s1777.27», "a/2", some 2⟩, words := "12 U.S.C. 4619(b)", evidence := .inactive UsLaw.Usc.T12.«s4619» "", note := "12 U.S.C. 4619 was repealed; OFHEO regulations still cite 12 U.S.C. 4619(b) as live." }
+/-- /us/cfr/t12/s1777.28/c: 12 U.S.C. 4619 was repealed; OFHEO regulations still cite 12 U.S.C. 4619(b) as live. -/
+noncomputable def f_46de198ddd3d : Fault := { id := "46de198ddd3d", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s1777.28», "c", some 8⟩, words := "12 U.S.C. 4619(b)", evidence := .inactive UsLaw.Usc.T12.«s4619» "", note := "12 U.S.C. 4619 was repealed; OFHEO regulations still cite 12 U.S.C. 4619(b) as live." }
+/-- /us/cfr/t12/s225.125/a: 12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law. -/
+noncomputable def f_fbdc473a516c : Fault := { id := "fbdc473a516c", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s225.125», "a", some 0⟩, words := "12 U.S.C. 24, 377, 378, 78", evidence := .inactive UsLaw.Usc.T12.«s78» "", note := "12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law." }
+/-- /us/cfr/t12/s250.401/a: 12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law. -/
+noncomputable def f_e644825d3b64 : Fault := { id := "e644825d3b64", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s250.401», "a", some 0⟩, words := "12 U.S.C. 78", evidence := .inactive UsLaw.Usc.T12.«s78» "", note := "12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law." }
+/-- /us/cfr/t12/s250.403/a: 12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law. -/
+noncomputable def f_5d75e81ff7a6 : Fault := { id := "5d75e81ff7a6", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s250.403», "a", some 0⟩, words := "12 U.S.C. 377 and 78", evidence := .inactive UsLaw.Usc.T12.«s78» "", note := "12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law." }
+/-- /us/cfr/t12/s250.404/a: 12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law. -/
+noncomputable def f_1d8866ed0b88 : Fault := { id := "1d8866ed0b88", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s250.404», "a", some 0⟩, words := "12 U.S.C. 78", evidence := .inactive UsLaw.Usc.T12.«s78» "", note := "12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law." }
+/-- /us/cfr/t12/s250.405/a: 12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law. -/
+noncomputable def f_08a2b2f05212 : Fault := { id := "08a2b2f05212", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s250.405», "a", some 0⟩, words := "12 U.S.C. 78", evidence := .inactive UsLaw.Usc.T12.«s78» "", note := "12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law." }
+/-- /us/cfr/t12/s250.406/b: 12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law. -/
+noncomputable def f_d87c693346f6 : Fault := { id := "d87c693346f6", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s250.406», "b", some 1⟩, words := "12 U.S.C. 78", evidence := .inactive UsLaw.Usc.T12.«s78» "", note := "12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law." }
+/-- /us/cfr/t12/s250.407/a: 12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law. -/
+noncomputable def f_7af91c18c545 : Fault := { id := "7af91c18c545", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s250.407», "a", some 0⟩, words := "12 U.S.C. 78", evidence := .inactive UsLaw.Usc.T12.«s78» "", note := "12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law." }
+/-- /us/cfr/t12/s250.408/a: 12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law. -/
+noncomputable def f_604560c90d5f : Fault := { id := "604560c90d5f", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s250.408», "a", some 0⟩, words := "12 U.S.C. 78", evidence := .inactive UsLaw.Usc.T12.«s78» "", note := "12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law." }
+/-- /us/cfr/t12/s250.411/a: 12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law. -/
+noncomputable def f_b11927b3f555 : Fault := { id := "b11927b3f555", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s250.411», "a", some 0⟩, words := "12 U.S.C. 78", evidence := .inactive UsLaw.Usc.T12.«s78» "", note := "12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law." }
+/-- /us/cfr/t12/s250.413: 12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law. -/
+noncomputable def f_24a37d936b55 : Fault := { id := "24a37d936b55", kind := .refToInactive, site := ⟨UsLaw.Cfr.T12.«s250.413», "", none⟩, words := "12 U.S.C. 78", evidence := .inactive UsLaw.Usc.T12.«s78» "", note := "12 U.S.C. 78 was repealed in 1999; Federal Reserve interpretations still cite it as live law." }
+/-- /us/cfr/t33/s165.9/d: 14 U.S.C. 503 was transferred. -/
+noncomputable def f_4e4dc036c738 : Fault := { id := "4e4dc036c738", kind := .refToInactive, site := ⟨UsLaw.Cfr.T33.«s165.9», "d", some 3⟩, words := "14 U.S.C. 503 and 527", evidence := .inactive UsLaw.Usc.T14.«s503» "", note := "14 U.S.C. 503 was transferred." }
+/-- /us/cfr/t33/s3.01-5: 14 U.S.C. 503 was transferred. -/
+noncomputable def f_46a73f371b1e : Fault := { id := "46a73f371b1e", kind := .refToInactive, site := ⟨UsLaw.Cfr.T33.«s3.01-5», "", none⟩, words := "14 U.S.C. 503", evidence := .inactive UsLaw.Usc.T14.«s503» "", note := "14 U.S.C. 503 was transferred." }
+/-- /us/cfr/t15/s6.3/h: 15 U.S.C. 113 is repealed; Concrete Masonry Products Act is at 15 U.S.C. 8701 et seq. -/
+noncomputable def f_14c4057cb764 : Fault := { id := "14c4057cb764", kind := .refToInactive, site := ⟨UsLaw.Cfr.T15.«s6.3», "h", some 69⟩, words := "15 U.S.C. 113", evidence := .inactive UsLaw.Usc.T15.«s113» "", note := "15 U.S.C. 113 is repealed; Concrete Masonry Products Act is at 15 U.S.C. 8701 et seq." }
+/-- /us/cfr/t40/s85.1903/a/1: 15 U.S.C. 1381 et seq. was repealed and recodified at 49 U.S.C. 30101 et seq. -/
+noncomputable def f_511a333a0155 : Fault := { id := "511a333a0155", kind := .refToInactive, site := ⟨UsLaw.Cfr.T40.«s85.1903», "a/1", some 1⟩, words := "15 U.S.C. 1381", evidence := .inactive UsLaw.Usc.T15.«s1381» "", note := "15 U.S.C. 1381 et seq. was repealed and recodified at 49 U.S.C. 30101 et seq." }
+/-- /us/cfr/t49/s510.3/a: 15 U.S.C. 1381 et seq. was repealed and recodified at 49 U.S.C. 30101 et seq. -/
+noncomputable def f_59af81634011 : Fault := { id := "59af81634011", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s510.3», "a", some 0⟩, words := "15 U.S.C. 1381", evidence := .inactive UsLaw.Usc.T15.«s1381» "", note := "15 U.S.C. 1381 et seq. was repealed and recodified at 49 U.S.C. 30101 et seq." }
+/-- /us/cfr/t19/s12.80/b/1/viii: cites a section the Code lists as repealed -/
+noncomputable def f_df0a5441f20a : Fault := { id := "df0a5441f20a", kind := .refToInactive, site := ⟨UsLaw.Cfr.T19.«s12.80», "b/1/viii", some 10⟩, words := "15 U.S.C. 1391", evidence := .inactive UsLaw.Usc.T15.«s1391» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t49/s569.3/a: cites a section the Code lists as repealed -/
+noncomputable def f_1ec3888d1de9 : Fault := { id := "1ec3888d1de9", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s569.3», "a", some 0⟩, words := "15 U.S.C. 1391", evidence := .inactive UsLaw.Usc.T15.«s1391» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t49/s587.4: cites a section the Code lists as repealed -/
+noncomputable def f_16f960793767 : Fault := { id := "16f960793767", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s587.4», "", none⟩, words := "15 U.S.C. 1391", evidence := .inactive UsLaw.Usc.T15.«s1391» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t49/s588.4/a: cites a section the Code lists as repealed -/
+noncomputable def f_6ea1ae9699f5 : Fault := { id := "6ea1ae9699f5", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s588.4», "a", some 0⟩, words := "15 U.S.C. 1391", evidence := .inactive UsLaw.Usc.T15.«s1391» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t49/s593.4: cites a section the Code lists as repealed -/
+noncomputable def f_7247a5c07866 : Fault := { id := "7247a5c07866", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s593.4», "", none⟩, words := "15 U.S.C. 1391", evidence := .inactive UsLaw.Usc.T15.«s1391» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t19/s12.80/a: cites a section the Code lists as repealed -/
+noncomputable def f_347a170c85a8 : Fault := { id := "347a170c85a8", kind := .refToInactive, site := ⟨UsLaw.Cfr.T19.«s12.80», "a", some 0⟩, words := "15 U.S.C. 1392, 1407", evidence := .inactive UsLaw.Usc.T15.«s1392» "", note := "cites a section the Code lists as repealed" }
 /-- /us/cfr/t49/s510.5/f: 15 U.S.C. 1412 was repealed and recodified at 49 U.S.C. 30118 in 1994. -/
 noncomputable def f_9516b8c14b11 : Fault := { id := "9516b8c14b11", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s510.5», "f", some 7⟩, words := "15 U.S.C. 1412, 1416", evidence := .inactive UsLaw.Usc.T15.«s1412» "", note := "15 U.S.C. 1412 was repealed and recodified at 49 U.S.C. 30118 in 1994." }
 /-- /us/cfr/t49/s510.5/f: 15 U.S.C. 1416 was repealed and recodified in 49 U.S.C. ch. 301. -/
@@ -72,20 +140,66 @@ noncomputable def f_b28ff401ddde : Fault := { id := "b28ff401ddde", kind := .ref
 noncomputable def f_c6c2dc1b0ffc : Fault := { id := "c6c2dc1b0ffc", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s510.3», "a", some 0⟩, words := "15 U.S.C. 1901", evidence := .inactive UsLaw.Usc.T15.«s1901» "", note := "15 U.S.C. 1901 et seq. was repealed and recodified at 49 U.S.C. 32101 et seq." }
 /-- /us/cfr/t49/s510.1: 15 U.S.C. 1914 was repealed and recodified at 49 U.S.C. 32505 in 1994. -/
 noncomputable def f_700e85b31cba : Fault := { id := "700e85b31cba", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s510.1», "", none⟩, words := "15 U.S.C. 1914, 1944, 1990d, and 2005", evidence := .inactive UsLaw.Usc.T15.«s1914» "", note := "15 U.S.C. 1914 was repealed and recodified at 49 U.S.C. 32505 in 1994." }
+/-- /us/cfr/t49/s582.1: 15 U.S.C. 1941(e) was repealed and recodified at 49 U.S.C. 32302 in 1994. -/
+noncomputable def f_268702dda8a1 : Fault := { id := "268702dda8a1", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s582.1», "", none⟩, words := "15 U.S.C. 1941(e)", evidence := .inactive UsLaw.Usc.T15.«s1941» "", note := "15 U.S.C. 1941(e) was repealed and recodified at 49 U.S.C. 32302 in 1994." }
 /-- /us/cfr/t49/s510.1: 15 U.S.C. 1944 was repealed and recodified at 49 U.S.C. 32307 in 1994. -/
 noncomputable def f_cdef5f2078a4 : Fault := { id := "cdef5f2078a4", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s510.1», "", none⟩, words := "15 U.S.C. 1914, 1944, 1990d, and 2005", evidence := .inactive UsLaw.Usc.T15.«s1944» "", note := "15 U.S.C. 1944 was repealed and recodified at 49 U.S.C. 32307 in 1994." }
 /-- /us/cfr/t28/s0.45/j: Cites 15 U.S.C. 1981 et seq., which was recodified in 49 U.S.C. 32701 et seq. -/
 noncomputable def f_3c5a97429210 : Fault := { id := "3c5a97429210", kind := .refToInactive, site := ⟨UsLaw.Cfr.T28.«s0.45», "j", some 9⟩, words := "15 U.S.C. 1981", evidence := .inactive UsLaw.Usc.T15.«s1981» "", note := "Cites 15 U.S.C. 1981 et seq., which was recodified in 49 U.S.C. 32701 et seq." }
+/-- /us/cfr/t49/s580.10/a: 15 U.S.C. 1988(d) was repealed and recodified at 49 U.S.C. 32705 in 1994. -/
+noncomputable def f_52467301fee8 : Fault := { id := "52467301fee8", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s580.10», "a", some 0⟩, words := "15 U.S.C. 1988(d)", evidence := .inactive UsLaw.Usc.T15.«s1988» "", note := "15 U.S.C. 1988(d) was repealed and recodified at 49 U.S.C. 32705 in 1994." }
 /-- /us/cfr/t18/s356.3: Live CFR record retention schedule cites repealed 15 U.S.C. 20. -/
 noncomputable def f_2557520ff4f8 : Fault := { id := "2557520ff4f8", kind := .refToInactive, site := ⟨UsLaw.Cfr.T18.«s356.3», "", none⟩, words := "15 U.S.C. 20", evidence := .inactive UsLaw.Usc.T15.«s20» "", note := "Live CFR record retention schedule cites repealed 15 U.S.C. 20." }
+/-- /us/cfr/t26/s48.4064-1/b/3/iv: cites a section the Code lists as repealed -/
+noncomputable def f_74054787a378 : Fault := { id := "74054787a378", kind := .refToInactive, site := ⟨UsLaw.Cfr.T26.«s48.4064-1», "b/3/iv", some 18⟩, words := "15 U.S.C. 2001", evidence := .inactive UsLaw.Usc.T15.«s2001» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t40/s2.311/b: cites a section the Code lists as repealed -/
+noncomputable def f_1c56d9305a98 : Fault := { id := "1c56d9305a98", kind := .refToInactive, site := ⟨UsLaw.Cfr.T40.«s2.311», "b", some 7⟩, words := "15 U.S.C. 2001 through 2012", evidence := .inactive UsLaw.Usc.T15.«s2001» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t40/s85.1510/f: cites a section the Code lists as repealed -/
+noncomputable def f_9c08abed64b5 : Fault := { id := "9c08abed64b5", kind := .refToInactive, site := ⟨UsLaw.Cfr.T40.«s85.1510», "f", some 23⟩, words := "15 U.S.C. 2001", evidence := .inactive UsLaw.Usc.T15.«s2001» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t49/s526.1/a: cites a section the Code lists as repealed -/
+noncomputable def f_ef3ce29971db : Fault := { id := "ef3ce29971db", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s526.1», "a", some 0⟩, words := "15 U.S.C. 2001", evidence := .inactive UsLaw.Usc.T15.«s2001» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t49/s529.1: cites a section the Code lists as repealed -/
+noncomputable def f_9299a4b60df4 : Fault := { id := "9299a4b60df4", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s529.1», "", none⟩, words := "15 U.S.C. 2001", evidence := .inactive UsLaw.Usc.T15.«s2001» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t16/s305.2/k: cites a section the Code lists as repealed -/
+noncomputable def f_e225136abd4c : Fault := { id := "e225136abd4c", kind := .refToInactive, site := ⟨UsLaw.Cfr.T16.«s305.2», "k", some 10⟩, words := "15 U.S.C. 2001(1)", evidence := .inactive UsLaw.Usc.T15.«s2001» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t40/s2.311/a/6: cites a section the Code lists as repealed -/
+noncomputable def f_e59c5fe66ea1 : Fault := { id := "e59c5fe66ea1", kind := .refToInactive, site := ⟨UsLaw.Cfr.T40.«s2.311», "a/6", some 6⟩, words := "15 U.S.C. 2001(11)", evidence := .inactive UsLaw.Usc.T15.«s2001» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t40/s2.311/a/2: cites a section the Code lists as repealed -/
+noncomputable def f_343e6262c33f : Fault := { id := "343e6262c33f", kind := .refToInactive, site := ⟨UsLaw.Cfr.T40.«s2.311», "a/2", some 2⟩, words := "15 U.S.C. 2001(4)", evidence := .inactive UsLaw.Usc.T15.«s2001» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t40/s2.311/a/3: cites a section the Code lists as repealed -/
+noncomputable def f_0436a5ebe8eb : Fault := { id := "0436a5ebe8eb", kind := .refToInactive, site := ⟨UsLaw.Cfr.T40.«s2.311», "a/3", some 3⟩, words := "15 U.S.C. 2001(6)", evidence := .inactive UsLaw.Usc.T15.«s2001» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t40/s2.311/a/5: cites a section the Code lists as repealed -/
+noncomputable def f_4524aeb9b849 : Fault := { id := "4524aeb9b849", kind := .refToInactive, site := ⟨UsLaw.Cfr.T40.«s2.311», "a/5", some 5⟩, words := "15 U.S.C. 2001(9)", evidence := .inactive UsLaw.Usc.T15.«s2001» "", note := "cites a section the Code lists as repealed" }
+/-- /us/cfr/t49/s525.1: cites a section the Code lists as repealed -/
+noncomputable def f_5ae5d83055c7 : Fault := { id := "5ae5d83055c7", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s525.1», "", none⟩, words := "15 U.S.C. 2002", evidence := .inactive UsLaw.Usc.T15.«s2002» "", note := "cites a section the Code lists as repealed" }
 /-- /us/cfr/t40/s600.510-12/d: 15 U.S.C. 2003 was repealed and recodified at 49 U.S.C. 32904. -/
 noncomputable def f_69eccfa66304 : Fault := { id := "69eccfa66304", kind := .refToInactive, site := ⟨UsLaw.Cfr.T40.«s600.510-12», "d", some 41⟩, words := "15 U.S.C. 2003", evidence := .inactive UsLaw.Usc.T15.«s2003» "", note := "15 U.S.C. 2003 was repealed and recodified at 49 U.S.C. 32904." }
+/-- /us/cfr/t40/s2.311/a/4: 15 U.S.C. 2003 was repealed and recodified at 49 U.S.C. 32904. -/
+noncomputable def f_39bb1d160b39 : Fault := { id := "39bb1d160b39", kind := .refToInactive, site := ⟨UsLaw.Cfr.T40.«s2.311», "a/4", some 4⟩, words := "15 U.S.C. 2003(d)", evidence := .inactive UsLaw.Usc.T15.«s2003» "", note := "15 U.S.C. 2003 was repealed and recodified at 49 U.S.C. 32904." }
 /-- /us/cfr/t49/s510.1: 15 U.S.C. 2005 was repealed and recodified at 49 U.S.C. 32910 in 1994. -/
 noncomputable def f_80a260dcfc72 : Fault := { id := "80a260dcfc72", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s510.1», "", none⟩, words := "15 U.S.C. 1914, 1944, 1990d, and 2005", evidence := .inactive UsLaw.Usc.T15.«s2005» "", note := "15 U.S.C. 2005 was repealed and recodified at 49 U.S.C. 32910 in 1994." }
-/-- /us/cfr/t26/s48.4064-1/ii/iv: 15 U.S.C. 2006 was repealed and recodified at 49 U.S.C. 32908 in 1994. -/
-noncomputable def f_5372edfcb838 : Fault := { id := "5372edfcb838", kind := .refToInactive, site := ⟨UsLaw.Cfr.T26.«s48.4064-1», "ii/iv", some 5⟩, words := "15 U.S.C. 2006", evidence := .inactive UsLaw.Usc.T15.«s2006» "", note := "15 U.S.C. 2006 was repealed and recodified at 49 U.S.C. 32908 in 1994." }
+/-- /us/cfr/t10/s490.601: 15 U.S.C. 2005 was repealed and recodified at 49 U.S.C. 32910. -/
+noncomputable def f_cc0a7886034c : Fault := { id := "cc0a7886034c", kind := .refToInactive, site := ⟨UsLaw.Cfr.T10.«s490.601», "", none⟩, words := "15 U.S.C. 2005(b)(1)", evidence := .inactive UsLaw.Usc.T15.«s2005» "", note := "15 U.S.C. 2005 was repealed and recodified at 49 U.S.C. 32910." }
+/-- /us/cfr/t49/s511.66: 15 U.S.C. 2005(d) was repealed and recodified at 49 U.S.C. 32910(c) in 1994. -/
+noncomputable def f_208a985235f2 : Fault := { id := "208a985235f2", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s511.66», "", none⟩, words := "15 U.S.C. 2005(d)", evidence := .inactive UsLaw.Usc.T15.«s2005» "", note := "15 U.S.C. 2005(d) was repealed and recodified at 49 U.S.C. 32910(c) in 1994." }
+/-- /us/cfr/t49/s537.5/c/7/ii: 15 U.S.C. 2005 was repealed and recodified at 49 U.S.C. 32910. -/
+noncomputable def f_9f706cb35edd : Fault := { id := "9f706cb35edd", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s537.5», "c/7/ii", some 14⟩, words := "15 U.S.C. 2005(d)(1)", evidence := .inactive UsLaw.Usc.T15.«s2005» "", note := "15 U.S.C. 2005 was repealed and recodified at 49 U.S.C. 32910." }
+/-- /us/cfr/t49/s537.5/d/5: 15 U.S.C. 2005 was repealed and recodified at 49 U.S.C. 32910. -/
+noncomputable def f_8c3fb3500242 : Fault := { id := "8c3fb3500242", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s537.5», "d/5", some 24⟩, words := "15 U.S.C. 2005(d)(1)", evidence := .inactive UsLaw.Usc.T15.«s2005» "", note := "15 U.S.C. 2005 was repealed and recodified at 49 U.S.C. 32910." }
+/-- /us/cfr/t26/s48.4064-1/b/6: 15 U.S.C. 2006 was repealed and recodified at 49 U.S.C. 32908 in 1994. -/
+noncomputable def f_04bc1cfe644e : Fault := { id := "04bc1cfe644e", kind := .refToInactive, site := ⟨UsLaw.Cfr.T26.«s48.4064-1», "b/6", some 21⟩, words := "15 U.S.C. 2006", evidence := .inactive UsLaw.Usc.T15.«s2006» "", note := "15 U.S.C. 2006 was repealed and recodified at 49 U.S.C. 32908 in 1994." }
 /-- /us/cfr/t49/s583.5/d/1: 15 U.S.C. 2006 was repealed and recodified at 49 U.S.C. 32908 in 1994. -/
 noncomputable def f_f22e19c12b6c : Fault := { id := "f22e19c12b6c", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s583.5», "d/1", some 10⟩, words := "15 U.S.C. 2006", evidence := .inactive UsLaw.Usc.T15.«s2006» "", note := "15 U.S.C. 2006 was repealed and recodified at 49 U.S.C. 32908 in 1994." }
+/-- /us/cfr/t49/s511.61: 15 U.S.C. 2007 was repealed and recodified at 49 U.S.C. 32911 in 1994. -/
+noncomputable def f_10205221073d : Fault := { id := "10205221073d", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s511.61», "", none⟩, words := "15 U.S.C. section 2007(1)(2)", evidence := .inactive UsLaw.Usc.T15.«s2007» "", note := "15 U.S.C. 2007 was repealed and recodified at 49 U.S.C. 32911 in 1994." }
+/-- /us/cfr/t49/s511.11/b/4: 15 U.S.C. 2007 was repealed and recodified at 49 U.S.C. 32911. -/
+noncomputable def f_ef8bdf380990 : Fault := { id := "ef8bdf380990", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s511.11», "b/4", some 5⟩, words := "15 U.S.C. 2007(3)", evidence := .inactive UsLaw.Usc.T15.«s2007» "", note := "15 U.S.C. 2007 was repealed and recodified at 49 U.S.C. 32911." }
+/-- /us/cfr/t49/s511.26/a: 15 U.S.C. 2007 was repealed and recodified at 49 U.S.C. 32911. -/
+noncomputable def f_aa540dcbfa3e : Fault := { id := "aa540dcbfa3e", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s511.26», "a", some 0⟩, words := "15 U.S.C. section 2007(3)", evidence := .inactive UsLaw.Usc.T15.«s2007» "", note := "15 U.S.C. 2007 was repealed and recodified at 49 U.S.C. 32911." }
+/-- /us/cfr/t49/s511.63/c: 15 U.S.C. 2008 was repealed and recodified at 49 U.S.C. 32912-32913. -/
+noncomputable def f_71a044dd8970 : Fault := { id := "71a044dd8970", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s511.63», "c", some 2⟩, words := "15 U.S.C. section 2008(b)(4)", evidence := .inactive UsLaw.Usc.T15.«s2008» "", note := "15 U.S.C. 2008 was repealed and recodified at 49 U.S.C. 32912-32913." }
+/-- /us/cfr/t49/s511.64/b/4/i: 15 U.S.C. 2008 was repealed and recodified at 49 U.S.C. 32912-32913. -/
+noncomputable def f_cf495eea1b4b : Fault := { id := "cf495eea1b4b", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s511.64», "b/4/i", some 8⟩, words := "15 U.S.C. 2008(b)(4)", evidence := .inactive UsLaw.Usc.T15.«s2008» "", note := "15 U.S.C. 2008 was repealed and recodified at 49 U.S.C. 32912-32913." }
 /-- /us/cfr/t49/s543.1: 15 U.S.C. 2025 was repealed and recodified at 49 U.S.C. 33106 in 1994. -/
 noncomputable def f_97600d87c01d : Fault := { id := "97600d87c01d", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s543.1», "", none⟩, words := "15 U.S.C. 2025", evidence := .inactive UsLaw.Usc.T15.«s2025» "", note := "15 U.S.C. 2025 was repealed and recodified at 49 U.S.C. 33106 in 1994." }
 /-- /us/cfr/t15/p8/app-Appendix-A-to-Part-8: 15 U.S.C. 311 is omitted from the Code. -/
@@ -118,8 +232,8 @@ noncomputable def f_59cff5c45863 : Fault := { id := "59cff5c45863", kind := .ref
 noncomputable def f_2a82cc2e9cd6 : Fault := { id := "2a82cc2e9cd6", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s51.1», "", none⟩, words := "16 U.S.C. 1", evidence := .inactive UsLaw.Usc.T16.«s1» "", note := "16 U.S.C. 1 was repealed and recodified at 54 U.S.C. 100101." }
 /-- /us/cfr/t43/s37.11/d: 16 U.S.C. 1 was repealed and recodified at 54 U.S.C. 100101. -/
 noncomputable def f_6a1b931fbf63 : Fault := { id := "6a1b931fbf63", kind := .refToInactive, site := ⟨UsLaw.Cfr.T43.«s37.11», "d", some 12⟩, words := "16 U.S.C. 1", evidence := .inactive UsLaw.Usc.T16.«s1» "", note := "16 U.S.C. 1 was repealed and recodified at 54 U.S.C. 100101." }
-/-- /us/cfr/t28/p0/app-Appendix-to-Subpart-Y-of-Part-0/ii: 16 U.S.C. 1021 was repealed. -/
-noncomputable def f_f1dad5f8c368 : Fault := { id := "f1dad5f8c368", kind := .refToInactive, site := ⟨UsLaw.Cfr.T28.«p0/app-Appendix-to-Subpart-Y-of-Part-0», "ii", some 40⟩, words := "16 U.S.C. 1021", evidence := .inactive UsLaw.Usc.T16.«s1021» "", note := "16 U.S.C. 1021 was repealed." }
+/-- /us/cfr/t28/p0/app-Appendix-to-Subpart-Y-of-Part-0/i: 16 U.S.C. 1021 was repealed. -/
+noncomputable def f_c13ee2ce5f76 : Fault := { id := "c13ee2ce5f76", kind := .refToInactive, site := ⟨UsLaw.Cfr.T28.«p0/app-Appendix-to-Subpart-Y-of-Part-0», "i", some 39⟩, words := "16 U.S.C. 1021", evidence := .inactive UsLaw.Usc.T16.«s1021» "", note := "16 U.S.C. 1021 was repealed." }
 /-- /us/cfr/t36/s242.25/k: 16 U.S.C. 1187 was omitted from the Code; the CFR still cites it as live law. -/
 noncomputable def f_52530ba78261 : Fault := { id := "52530ba78261", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s242.25», "k", some 55⟩, words := "16 U.S.C. 1187", evidence := .inactive UsLaw.Usc.T16.«s1187» "", note := "16 U.S.C. 1187 was omitted from the Code; the CFR still cites it as live law." }
 /-- /us/cfr/t43/s51.25/k: 16 U.S.C. 1187 was omitted from the Code; the CFR still cites it as live law. -/
@@ -127,13 +241,13 @@ noncomputable def f_3f5b50fad91b : Fault := { id := "3f5b50fad91b", kind := .ref
 /-- /us/cfr/t7/s2.20/a/2/xiii: 16 U.S.C. 1649 was repealed; USDA delegation rules still cite it as active. -/
 noncomputable def f_ee5c6e7ff535 : Fault := { id := "ee5c6e7ff535", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s2.20», "a/2/xiii", some 32⟩, words := "16 U.S.C. 582a-8, 1643-1645, 1649", evidence := .inactive UsLaw.Usc.T16.«s1649» "", note := "16 U.S.C. 1649 was repealed; USDA delegation rules still cite it as active." }
 /-- /us/cfr/t7/s2.21/a/1/civ: 16 U.S.C. 1649 was repealed; USDA delegation rules still cite it as active. -/
-noncomputable def f_55d6094c9855 : Fault := { id := "55d6094c9855", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s2.21», "a/1/civ", some 62⟩, words := "16 U.S.C. 1649", evidence := .inactive UsLaw.Usc.T16.«s1649» "", note := "16 U.S.C. 1649 was repealed; USDA delegation rules still cite it as active." }
+noncomputable def f_55d6094c9855 : Fault := { id := "55d6094c9855", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s2.21», "a/1/civ", some 65⟩, words := "16 U.S.C. 1649", evidence := .inactive UsLaw.Usc.T16.«s1649» "", note := "16 U.S.C. 1649 was repealed; USDA delegation rules still cite it as active." }
 /-- /us/cfr/t7/s2.60/a/13: 16 U.S.C. 1649 was repealed; USDA delegation rules still cite it as active. -/
 noncomputable def f_9032cffb9bc1 : Fault := { id := "9032cffb9bc1", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s2.60», "a/13", some 19⟩, words := "16 U.S.C. 582a-8, 1643-1645, 1649", evidence := .inactive UsLaw.Usc.T16.«s1649» "", note := "16 U.S.C. 1649 was repealed; USDA delegation rules still cite it as active." }
 /-- /us/cfr/t7/s2.66/a/52: 16 U.S.C. 1649 was repealed; USDA delegation rules still cite it as active. -/
-noncomputable def f_6864ea716e0a : Fault := { id := "6864ea716e0a", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s2.66», "a/52", some 47⟩, words := "16 U.S.C. 1649", evidence := .inactive UsLaw.Usc.T16.«s1649» "", note := "16 U.S.C. 1649 was repealed; USDA delegation rules still cite it as active." }
-/-- /us/cfr/t49/s1.25/ii: 16 U.S.C. 18b was transferred. -/
-noncomputable def f_446755e0752c : Fault := { id := "446755e0752c", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s1.25», "ii", some 12⟩, words := "16 U.S.C. 18b", evidence := .inactive UsLaw.Usc.T16.«s18b» "", note := "16 U.S.C. 18b was transferred." }
+noncomputable def f_6864ea716e0a : Fault := { id := "6864ea716e0a", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s2.66», "a/52", some 52⟩, words := "16 U.S.C. 1649", evidence := .inactive UsLaw.Usc.T16.«s1649» "", note := "16 U.S.C. 1649 was repealed; USDA delegation rules still cite it as active." }
+/-- /us/cfr/t49/s1.25/i/7: 16 U.S.C. 18b was transferred. -/
+noncomputable def f_e8edc67f1a96 : Fault := { id := "e8edc67f1a96", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s1.25», "i/7", some 21⟩, words := "16 U.S.C. 18b", evidence := .inactive UsLaw.Usc.T16.«s18b» "", note := "16 U.S.C. 18b was transferred." }
 /-- /us/cfr/t49/s1.25a/b/6/vii: 16 U.S.C. 18b was transferred. -/
 noncomputable def f_571bd38d5417 : Fault := { id := "571bd38d5417", kind := .refToInactive, site := ⟨UsLaw.Cfr.T49.«s1.25a», "b/6/vii", some 31⟩, words := "16 U.S.C. 18b", evidence := .inactive UsLaw.Usc.T16.«s18b» "", note := "16 U.S.C. 18b was transferred." }
 /-- /us/cfr/t43/s20.102/a/4: 16 U.S.C. 18g was repealed and recodified as 54 U.S.C. 102301. -/
@@ -142,138 +256,20 @@ noncomputable def f_872ce3038be2 : Fault := { id := "872ce3038be2", kind := .ref
 noncomputable def f_6c964b531f61 : Fault := { id := "6c964b531f61", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s9.2», "g", some 6⟩, words := "16 U.S.C. 1901", evidence := .inactive UsLaw.Usc.T16.«s1901» "", note := "16 U.S.C. 1901 et seq. was repealed and recodified at 54 U.S.C. 100731 et seq." }
 /-- /us/cfr/t43/s3811.2-2: 16 U.S.C. 1901 et seq. was repealed and recodified at 54 U.S.C. 100731 et seq. -/
 noncomputable def f_794ef321e3ae : Fault := { id := "794ef321e3ae", kind := .refToInactive, site := ⟨UsLaw.Cfr.T43.«s3811.2-2», "", none⟩, words := "16 U.S.C. 1901", evidence := .inactive UsLaw.Usc.T16.«s1901» "", note := "16 U.S.C. 1901 et seq. was repealed and recodified at 54 U.S.C. 100731 et seq." }
-/-- /us/cfr/t36/s62.6/e: 16 U.S.C. 1908 was repealed and recodified in Title 54 (54 U.S.C. 100734). -/
-noncomputable def f_f0a590649a12 : Fault := { id := "f0a590649a12", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s62.6», "e", some 9⟩, words := "16 U.S.C. 1908", evidence := .inactive UsLaw.Usc.T16.«s1908» "", note := "16 U.S.C. 1908 was repealed and recodified in Title 54 (54 U.S.C. 100734)." }
-/-- /us/cfr/t36/s62.6/b: 16 U.S.C. 1a-5 was repealed and recodified at 54 U.S.C. 100507. -/
-noncomputable def f_0b9c8f26aa68 : Fault := { id := "0b9c8f26aa68", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s62.6», "b", some 1⟩, words := "16 U.S.C. 1a-5", evidence := .inactive UsLaw.Usc.T16.«s1a–5» "", note := "16 U.S.C. 1a-5 was repealed and recodified at 54 U.S.C. 100507." }
-/-- /us/cfr/t36/s65.7/b: 16 U.S.C. 1a-5 was repealed and recodified at 54 U.S.C. 100507. -/
-noncomputable def f_6499dd4a0da0 : Fault := { id := "6499dd4a0da0", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s65.7», "b", some 1⟩, words := "16 U.S.C. 1a-5", evidence := .inactive UsLaw.Usc.T16.«s1a–5» "", note := "16 U.S.C. 1a-5 was repealed and recodified at 54 U.S.C. 100507." }
-/-- /us/cfr/t36/s13.315/c: 16 U.S.C. 20 (Concessions Policy Act) was repealed in 1998. -/
-noncomputable def f_4f32b93b8d5e : Fault := { id := "4f32b93b8d5e", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s13.315», "c", some 2⟩, words := "16 U.S.C. 20", evidence := .inactive UsLaw.Usc.T16.«s20» "", note := "16 U.S.C. 20 (Concessions Policy Act) was repealed in 1998." }
-/-- /us/cfr/t7/s2.65/a/95: 16 U.S.C. 2005b was repealed. -/
-noncomputable def f_ca602155cb92 : Fault := { id := "ca602155cb92", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s2.65», "a/95", some 114⟩, words := "16 U.S.C. 2005b", evidence := .inactive UsLaw.Usc.T16.«s2005b» "", note := "16 U.S.C. 2005b was repealed." }
-/-- /us/cfr/t7/s2.66/a/113: 16 U.S.C. 2005b was repealed. -/
-noncomputable def f_7c3a847e05a0 : Fault := { id := "7c3a847e05a0", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s2.66», "a/113", some 96⟩, words := "16 U.S.C. 2005b", evidence := .inactive UsLaw.Usc.T16.«s2005b» "", note := "16 U.S.C. 2005b was repealed." }
-/-- /us/cfr/t7/s610.31/a: 16 U.S.C. 2005b was repealed. -/
-noncomputable def f_1428f4ab05f5 : Fault := { id := "1428f4ab05f5", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s610.31», "a", some 0⟩, words := "16 U.S.C. 2005b", evidence := .inactive UsLaw.Usc.T16.«s2005b» "", note := "16 U.S.C. 2005b was repealed." }
-/-- /us/cfr/t7/s14.2/a/8: 16 U.S.C. 2103 has been repealed. -/
-noncomputable def f_c81c03d53794 : Fault := { id := "c81c03d53794", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s14.2», "a/8", some 8⟩, words := "16 U.S.C. 2103", evidence := .inactive UsLaw.Usc.T16.«s2103» "", note := "16 U.S.C. 2103 has been repealed." }
-/-- /us/cfr/t36/s30.1/f: 16 U.S.C. 3 was repealed and recodified in Title 54 (54 U.S.C. 100751). -/
-noncomputable def f_0542f7379255 : Fault := { id := "0542f7379255", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s30.1», "f", some 5⟩, words := "16 U.S.C. 3", evidence := .inactive UsLaw.Usc.T16.«s3» "", note := "16 U.S.C. 3 was repealed and recodified in Title 54 (54 U.S.C. 100751)." }
-/-- /us/cfr/t7/s2.21/a/1/cl: 16 U.S.C. 3830 was repealed. -/
-noncomputable def f_aad74ab1e701 : Fault := { id := "aad74ab1e701", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s2.21», "a/1/cl", some 80⟩, words := "16 U.S.C. 3830", evidence := .inactive UsLaw.Usc.T16.«s3830» "", note := "16 U.S.C. 3830 was repealed." }
-/-- /us/cfr/t7/s2.65/a/96: 16 U.S.C. 3830 was repealed. -/
-noncomputable def f_1f988bf3bd05 : Fault := { id := "1f988bf3bd05", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s2.65», "a/96", some 115⟩, words := "16 U.S.C. 3830", evidence := .inactive UsLaw.Usc.T16.«s3830» "", note := "16 U.S.C. 3830 was repealed." }
-/-- /us/cfr/t7/s2.66/a/114: 16 U.S.C. 3830 was repealed. -/
-noncomputable def f_b0155e0f25f9 : Fault := { id := "b0155e0f25f9", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s2.66», "a/114", some 97⟩, words := "16 U.S.C. 3830", evidence := .inactive UsLaw.Usc.T16.«s3830» "", note := "16 U.S.C. 3830 was repealed." }
-/-- /us/cfr/t32/s767.27/f: Live regulations cite repealed 16 U.S.C. 431, recodified at 54 U.S.C. 320301 et seq. -/
-noncomputable def f_6a176753a373 : Fault := { id := "6a176753a373", kind := .refToInactive, site := ⟨UsLaw.Cfr.T32.«s767.27», "f", some 5⟩, words := "16 U.S.C. 431", evidence := .inactive UsLaw.Usc.T16.«s431» "", note := "Live regulations cite repealed 16 U.S.C. 431, recodified at 54 U.S.C. 320301 et seq." }
-/-- /us/cfr/t36/s251.53/c: Live regulations cite repealed 16 U.S.C. 431, recodified at 54 U.S.C. 320301 et seq. -/
-noncomputable def f_92a445937211 : Fault := { id := "92a445937211", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s251.53», "c", some 2⟩, words := "16 U.S.C. 431", evidence := .inactive UsLaw.Usc.T16.«s431» "", note := "Live regulations cite repealed 16 U.S.C. 431, recodified at 54 U.S.C. 320301 et seq." }
-/-- /us/cfr/t7/s3100.41/a: Live regulations cite repealed 16 U.S.C. 431, recodified at 54 U.S.C. 320301 et seq. -/
-noncomputable def f_5174971b305e : Fault := { id := "5174971b305e", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s3100.41», "a", some 0⟩, words := "16 U.S.C. 431", evidence := .inactive UsLaw.Usc.T16.«s431» "", note := "Live regulations cite repealed 16 U.S.C. 431, recodified at 54 U.S.C. 320301 et seq." }
-/-- /us/cfr/t18/s1312.5/b/3: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_4ecfc97f0c2b : Fault := { id := "4ecfc97f0c2b", kind := .refToInactive, site := ⟨UsLaw.Cfr.T18.«s1312.5», "b/3", some 4⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t18/s1312.5/b/4: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_dfdcc80c5f94 : Fault := { id := "dfdcc80c5f94", kind := .refToInactive, site := ⟨UsLaw.Cfr.T18.«s1312.5», "b/4", some 5⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t18/s1312.5/b/5: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_9524e0375c28 : Fault := { id := "9524e0375c28", kind := .refToInactive, site := ⟨UsLaw.Cfr.T18.«s1312.5», "b/5", some 6⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t22/s1104.4/b/3: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_f88026eb48fd : Fault := { id := "f88026eb48fd", kind := .refToInactive, site := ⟨UsLaw.Cfr.T22.«s1104.4», "b/3", some 4⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t25/s700.809/b/3: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_cb0452094144 : Fault := { id := "cb0452094144", kind := .refToInactive, site := ⟨UsLaw.Cfr.T25.«s700.809», "b/3", some 4⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t25/s700.809/b/4: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_b6e728596e22 : Fault := { id := "b6e728596e22", kind := .refToInactive, site := ⟨UsLaw.Cfr.T25.«s700.809», "b/4", some 5⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t25/s700.809/b/5: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_dfe4d6bf0c4a : Fault := { id := "dfe4d6bf0c4a", kind := .refToInactive, site := ⟨UsLaw.Cfr.T25.«s700.809», "b/5", some 6⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t32/s229.5/b/3: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_1d7119c8df3e : Fault := { id := "1d7119c8df3e", kind := .refToInactive, site := ⟨UsLaw.Cfr.T32.«s229.5», "b/3", some 4⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t32/s229.5/b/4: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_8997c6485f69 : Fault := { id := "8997c6485f69", kind := .refToInactive, site := ⟨UsLaw.Cfr.T32.«s229.5», "b/4", some 5⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t32/s229.5/b/5: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_a89965bcb328 : Fault := { id := "a89965bcb328", kind := .refToInactive, site := ⟨UsLaw.Cfr.T32.«s229.5», "b/5", some 6⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t36/s296.5/b/3: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_a84208324914 : Fault := { id := "a84208324914", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s296.5», "b/3", some 4⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t36/s296.5/b/4: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_09221301de20 : Fault := { id := "09221301de20", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s296.5», "b/4", some 5⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t36/s296.5/b/5: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_ccd55620e5bb : Fault := { id := "ccd55620e5bb", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s296.5», "b/5", some 6⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t43/s7.5/b/3: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_a1fab786985e : Fault := { id := "a1fab786985e", kind := .refToInactive, site := ⟨UsLaw.Cfr.T43.«s7.5», "b/3", some 4⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t43/s7.5/b/4: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_71d0d11c0172 : Fault := { id := "71d0d11c0172", kind := .refToInactive, site := ⟨UsLaw.Cfr.T43.«s7.5», "b/4", some 5⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t43/s7.5/b/5: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_1362f343cd82 : Fault := { id := "1362f343cd82", kind := .refToInactive, site := ⟨UsLaw.Cfr.T43.«s7.5», "b/5", some 6⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t7/p15/app-Appendix-to-Subpart-A-of-Part-15: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_bdc0ae4c8038 : Fault := { id := "bdc0ae4c8038", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«p15/app-Appendix-to-Subpart-A-of-Part-15», "", none⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t7/p15b/app-Appendix-A-to-Part-15b: 16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302. -/
-noncomputable def f_21e5b0b6dcd3 : Fault := { id := "21e5b0b6dcd3", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«p15b/app-Appendix-A-to-Part-15b», "", none⟩, words := "16 U.S.C. 432", evidence := .inactive UsLaw.Usc.T16.«s432» "", note := "16 U.S.C. 432 was repealed and recodified at 54 U.S.C. 320302." }
-/-- /us/cfr/t18/s1312.1/a: 16 U.S.C. 433 was repealed and recodified at 18 U.S.C. 1866(b). -/
-noncomputable def f_fa9b4624a0de : Fault := { id := "fa9b4624a0de", kind := .refToInactive, site := ⟨UsLaw.Cfr.T18.«s1312.1», "a", some 0⟩, words := "16 U.S.C. 433", evidence := .inactive UsLaw.Usc.T16.«s433» "", note := "16 U.S.C. 433 was repealed and recodified at 18 U.S.C. 1866(b)." }
-/-- /us/cfr/t18/s1312.22: 16 U.S.C. 433 was repealed and recodified at 18 U.S.C. 1866(b). -/
-noncomputable def f_e0d8bddc5f40 : Fault := { id := "e0d8bddc5f40", kind := .refToInactive, site := ⟨UsLaw.Cfr.T18.«s1312.22», "", none⟩, words := "16 U.S.C. 433", evidence := .inactive UsLaw.Usc.T16.«s433» "", note := "16 U.S.C. 433 was repealed and recodified at 18 U.S.C. 1866(b)." }
-/-- /us/cfr/t33/s148.737: 16 U.S.C. 433 was repealed and recodified at 18 U.S.C. 1866(b). -/
-noncomputable def f_0fafdee2ea79 : Fault := { id := "0fafdee2ea79", kind := .refToInactive, site := ⟨UsLaw.Cfr.T33.«s148.737», "", none⟩, words := "16 U.S.C. 433", evidence := .inactive UsLaw.Usc.T16.«s433» "", note := "16 U.S.C. 433 was repealed and recodified at 18 U.S.C. 1866(b)." }
-/-- /us/cfr/t36/s73.7/b/1/iii: 16 U.S.C. 433 was repealed and recodified at 18 U.S.C. 1866(b). -/
-noncomputable def f_9ade5defcdbd : Fault := { id := "9ade5defcdbd", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s73.7», "b/1/iii", some 5⟩, words := "16 U.S.C. 433", evidence := .inactive UsLaw.Usc.T16.«s433» "", note := "16 U.S.C. 433 was repealed and recodified at 18 U.S.C. 1866(b)." }
-/-- /us/cfr/t36/s327.23/a: 16 U.S.C. 460l was repealed and recodified at 54 U.S.C. 200101 et seq. -/
-noncomputable def f_c38533f1cb4c : Fault := { id := "c38533f1cb4c", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s327.23», "a", some 0⟩, words := "16 U.S.C. 460l", evidence := .inactive UsLaw.Usc.T16.«s460l» "", note := "16 U.S.C. 460l was repealed and recodified at 54 U.S.C. 200101 et seq." }
-/-- /us/cfr/t43/p17/app-Appendix-A-to-Subpart-A-of-Part-17/c: 16 U.S.C. 460l was repealed and recodified at 54 U.S.C. 200101 et seq. -/
-noncomputable def f_386615f58f8d : Fault := { id := "386615f58f8d", kind := .refToInactive, site := ⟨UsLaw.Cfr.T43.«p17/app-Appendix-A-to-Subpart-A-of-Part-17», "c", some 1⟩, words := "16 U.S.C. 460l", evidence := .inactive UsLaw.Usc.T16.«s460l» "", note := "16 U.S.C. 460l was repealed and recodified at 54 U.S.C. 200101 et seq." }
-/-- /us/cfr/t36/s327.23/b: 16 U.S.C. 460l-6a was repealed, yet the CFR still cites it as live authority. -/
-noncomputable def f_1aade4608d8d : Fault := { id := "1aade4608d8d", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s327.23», "b", some 1⟩, words := "16 U.S.C. 460l-6a", evidence := .inactive UsLaw.Usc.T16.«s460l–6a» "", note := "16 U.S.C. 460l-6a was repealed, yet the CFR still cites it as live authority." }
-/-- /us/cfr/t43/s9268.3/ii/E/d: 16 U.S.C. 460l-6a was repealed, yet the CFR still cites it as live authority. -/
-noncomputable def f_f2d22688ee61 : Fault := { id := "f2d22688ee61", kind := .refToInactive, site := ⟨UsLaw.Cfr.T43.«s9268.3», "ii/E/d", some 14⟩, words := "16 U.S.C. 460l-6a", evidence := .inactive UsLaw.Usc.T16.«s460l–6a» "", note := "16 U.S.C. 460l-6a was repealed, yet the CFR still cites it as live authority." }
-/-- /us/cfr/t36/s65.1/a: 16 U.S.C. 461 et seq. was repealed and recodified at 54 U.S.C. 320101 et seq. -/
-noncomputable def f_f52a450f9208 : Fault := { id := "f52a450f9208", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s65.1», "a", some 0⟩, words := "16 U.S.C. 461", evidence := .inactive UsLaw.Usc.T16.«s461» "", note := "16 U.S.C. 461 et seq. was repealed and recodified at 54 U.S.C. 320101 et seq." }
-/-- /us/cfr/t36/s65.3/i: 16 U.S.C. 461 et seq. was repealed and recodified at 54 U.S.C. 320101 et seq. -/
-noncomputable def f_7cdf8b617ff3 : Fault := { id := "7cdf8b617ff3", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s65.3», "i", some 8⟩, words := "16 U.S.C. 461", evidence := .inactive UsLaw.Usc.T16.«s461» "", note := "16 U.S.C. 461 et seq. was repealed and recodified at 54 U.S.C. 320101 et seq." }
-/-- /us/cfr/t36/s73.7/b/1/i: 16 U.S.C. 461 et seq. was repealed and recodified at 54 U.S.C. 320101 et seq. -/
-noncomputable def f_485f268f4e38 : Fault := { id := "485f268f4e38", kind := .refToInactive, site := ⟨UsLaw.Cfr.T36.«s73.7», "b/1/i", some 3⟩, words := "16 U.S.C. 461", evidence := .inactive UsLaw.Usc.T16.«s461» "", note := "16 U.S.C. 461 et seq. was repealed and recodified at 54 U.S.C. 320101 et seq." }
-/-- /us/cfr/t7/s3100.41/b: 16 U.S.C. 461 et seq. was repealed and recodified at 54 U.S.C. 320101 et seq. -/
-noncomputable def f_62f5199a4e19 : Fault := { id := "62f5199a4e19", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s3100.41», "b", some 1⟩, words := "16 U.S.C. 461", evidence := .inactive UsLaw.Usc.T16.«s461» "", note := "16 U.S.C. 461 et seq. was repealed and recodified at 54 U.S.C. 320101 et seq." }
-/-- /us/cfr/t24/s50.4/a/3: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
-noncomputable def f_c7c7b93cd463 : Fault := { id := "c7c7b93cd463", kind := .refToInactive, site := ⟨UsLaw.Cfr.T24.«s50.4», "a/3", some 3⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
-/-- /us/cfr/t24/s58.5/a/4: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
-noncomputable def f_e57aed929092 : Fault := { id := "e57aed929092", kind := .refToInactive, site := ⟨UsLaw.Cfr.T24.«s58.5», "a/4", some 6⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
-/-- /us/cfr/t25/s101.9/a: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
-noncomputable def f_cfea75cdbd65 : Fault := { id := "cfea75cdbd65", kind := .refToInactive, site := ⟨UsLaw.Cfr.T25.«s101.9», "a", some 0⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
-/-- /us/cfr/t25/s211.7/b: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
-noncomputable def f_50ce5c2725ad : Fault := { id := "50ce5c2725ad", kind := .refToInactive, site := ⟨UsLaw.Cfr.T25.«s211.7», "b", some 1⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
-/-- /us/cfr/t25/s225.24/b: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
-noncomputable def f_b88ee7102398 : Fault := { id := "b88ee7102398", kind := .refToInactive, site := ⟨UsLaw.Cfr.T25.«s225.24», "b", some 1⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
-/-- /us/cfr/t25/s286.10: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
-noncomputable def f_5302887e3e13 : Fault := { id := "5302887e3e13", kind := .refToInactive, site := ⟨UsLaw.Cfr.T25.«s286.10», "", none⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
-/-- /us/cfr/t30/p948/app-Appendix-A-to-Part-948: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
-noncomputable def f_cd5dcbf34635 : Fault := { id := "cd5dcbf34635", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«p948/app-Appendix-A-to-Part-948», "", none⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
-/-- /us/cfr/t30/s773.5: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
-noncomputable def f_e19941f238d1 : Fault := { id := "e19941f238d1", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s773.5», "", none⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
-/-- /us/cfr/t30/s901.30: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
-noncomputable def f_86a685b8878c : Fault := { id := "86a685b8878c", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s901.30», "", none⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
-/-- /us/cfr/t30/s903.773/b: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
-noncomputable def f_f3cdcf200877 : Fault := { id := "f3cdcf200877", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s903.773», "b", some 1⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
-/-- /us/cfr/t30/s906.30: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
-noncomputable def f_c11cbe980c75 : Fault := { id := "c11cbe980c75", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s906.30», "", none⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
-/-- /us/cfr/t30/s917.30: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
-noncomputable def f_88dec578e548 : Fault := { id := "88dec578e548", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s917.30», "", none⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
-/-- /us/cfr/t30/s926.30: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
-noncomputable def f_194e239a91b7 : Fault := { id := "194e239a91b7", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s926.30», "", none⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
-/-- /us/cfr/t30/s931.30: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
-noncomputable def f_aa4b82972e07 : Fault := { id := "aa4b82972e07", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s931.30», "", none⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_9516b8c14b11, f_6cbf69cb04a1, f_35a81cf120d8, f_b28ff401ddde, f_c6c2dc1b0ffc, f_700e85b31cba, f_cdef5f2078a4, f_3c5a97429210, f_2557520ff4f8, f_69eccfa66304].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_80a260dcfc72, f_5372edfcb838, f_f22e19c12b6c, f_97600d87c01d, f_152f76f06ba2, f_089dd9dff27e, f_dd8e1639b377, f_cdc87d06cdeb, f_9bfc1d032ad0, f_09ccb839c759].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_37bfa0632fb9, f_d7c13c26c24d, f_3e1c8712305c, f_834facf9a740, f_4f0dfa9954fc, f_bbd41e55c1e8, f_59cff5c45863, f_2a82cc2e9cd6, f_6a1b931fbf63, f_f1dad5f8c368].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_52530ba78261, f_3f5b50fad91b, f_ee5c6e7ff535, f_55d6094c9855, f_9032cffb9bc1, f_6864ea716e0a, f_446755e0752c, f_571bd38d5417, f_872ce3038be2, f_6c964b531f61].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_794ef321e3ae, f_f0a590649a12, f_0b9c8f26aa68, f_6499dd4a0da0, f_4f32b93b8d5e, f_ca602155cb92, f_7c3a847e05a0, f_1428f4ab05f5, f_c81c03d53794, f_0542f7379255].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_aad74ab1e701, f_1f988bf3bd05, f_b0155e0f25f9, f_6a176753a373, f_92a445937211, f_5174971b305e, f_4ecfc97f0c2b, f_dfdcc80c5f94, f_9524e0375c28, f_f88026eb48fd].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_cb0452094144, f_b6e728596e22, f_dfe4d6bf0c4a, f_1d7119c8df3e, f_8997c6485f69, f_a89965bcb328, f_a84208324914, f_09221301de20, f_ccd55620e5bb, f_a1fab786985e].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_71d0d11c0172, f_1362f343cd82, f_bdc0ae4c8038, f_21e5b0b6dcd3, f_fa9b4624a0de, f_e0d8bddc5f40, f_0fafdee2ea79, f_9ade5defcdbd, f_c38533f1cb4c, f_386615f58f8d].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_1aade4608d8d, f_f2d22688ee61, f_f52a450f9208, f_7cdf8b617ff3, f_485f268f4e38, f_62f5199a4e19, f_c7c7b93cd463, f_e57aed929092, f_cfea75cdbd65, f_50ce5c2725ad].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_b88ee7102398, f_5302887e3e13, f_cd5dcbf34635, f_e19941f238d1, f_86a685b8878c, f_f3cdcf200877, f_c11cbe980c75, f_88dec578e548, f_194e239a91b7, f_aa4b82972e07].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_9516b8c14b11, f_6cbf69cb04a1, f_35a81cf120d8, f_b28ff401ddde, f_c6c2dc1b0ffc, f_700e85b31cba, f_cdef5f2078a4, f_3c5a97429210, f_2557520ff4f8, f_69eccfa66304, f_80a260dcfc72, f_5372edfcb838, f_f22e19c12b6c, f_97600d87c01d, f_152f76f06ba2, f_089dd9dff27e, f_dd8e1639b377, f_cdc87d06cdeb, f_9bfc1d032ad0, f_09ccb839c759, f_37bfa0632fb9, f_d7c13c26c24d, f_3e1c8712305c, f_834facf9a740, f_4f0dfa9954fc, f_bbd41e55c1e8, f_59cff5c45863, f_2a82cc2e9cd6, f_6a1b931fbf63, f_f1dad5f8c368, f_52530ba78261, f_3f5b50fad91b, f_ee5c6e7ff535, f_55d6094c9855, f_9032cffb9bc1, f_6864ea716e0a, f_446755e0752c, f_571bd38d5417, f_872ce3038be2, f_6c964b531f61, f_794ef321e3ae, f_f0a590649a12, f_0b9c8f26aa68, f_6499dd4a0da0, f_4f32b93b8d5e, f_ca602155cb92, f_7c3a847e05a0, f_1428f4ab05f5, f_c81c03d53794, f_0542f7379255, f_aad74ab1e701, f_1f988bf3bd05, f_b0155e0f25f9, f_6a176753a373, f_92a445937211, f_5174971b305e, f_4ecfc97f0c2b, f_dfdcc80c5f94, f_9524e0375c28, f_f88026eb48fd, f_cb0452094144, f_b6e728596e22, f_dfe4d6bf0c4a, f_1d7119c8df3e, f_8997c6485f69, f_a89965bcb328, f_a84208324914, f_09221301de20, f_ccd55620e5bb, f_a1fab786985e, f_71d0d11c0172, f_1362f343cd82, f_bdc0ae4c8038, f_21e5b0b6dcd3, f_fa9b4624a0de, f_e0d8bddc5f40, f_0fafdee2ea79, f_9ade5defcdbd, f_c38533f1cb4c, f_386615f58f8d, f_1aade4608d8d, f_f2d22688ee61, f_f52a450f9208, f_7cdf8b617ff3, f_485f268f4e38, f_62f5199a4e19, f_c7c7b93cd463, f_e57aed929092, f_cfea75cdbd65, f_50ce5c2725ad, f_b88ee7102398, f_5302887e3e13, f_cd5dcbf34635, f_e19941f238d1, f_86a685b8878c, f_f3cdcf200877, f_c11cbe980c75, f_88dec578e548, f_194e239a91b7, f_aa4b82972e07]
+theorem ok0 : [f_cdd5a654c982, f_51aea1511537, f_91963262df7f, f_395d06a83fa8, f_a716b617b29f, f_936012994bc9, f_4efb40dab71d, f_96b843e0c6ac, f_3f111876e4c1, f_7d985a9069f2].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_7b4fa599c84a, f_6fb07d7e4a2d, f_9797d548b9e3, f_51b7a9a8ed9c, f_46de198ddd3d, f_fbdc473a516c, f_e644825d3b64, f_5d75e81ff7a6, f_1d8866ed0b88, f_08a2b2f05212].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_d87c693346f6, f_7af91c18c545, f_604560c90d5f, f_b11927b3f555, f_24a37d936b55, f_4e4dc036c738, f_46a73f371b1e, f_14c4057cb764, f_511a333a0155, f_59af81634011].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_df0a5441f20a, f_1ec3888d1de9, f_16f960793767, f_6ea1ae9699f5, f_7247a5c07866, f_347a170c85a8, f_9516b8c14b11, f_6cbf69cb04a1, f_35a81cf120d8, f_b28ff401ddde].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_c6c2dc1b0ffc, f_700e85b31cba, f_268702dda8a1, f_cdef5f2078a4, f_3c5a97429210, f_52467301fee8, f_2557520ff4f8, f_74054787a378, f_1c56d9305a98, f_9c08abed64b5].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_ef3ce29971db, f_9299a4b60df4, f_e225136abd4c, f_e59c5fe66ea1, f_343e6262c33f, f_0436a5ebe8eb, f_4524aeb9b849, f_5ae5d83055c7, f_69eccfa66304, f_39bb1d160b39].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_80a260dcfc72, f_cc0a7886034c, f_208a985235f2, f_9f706cb35edd, f_8c3fb3500242, f_04bc1cfe644e, f_f22e19c12b6c, f_10205221073d, f_ef8bdf380990, f_aa540dcbfa3e].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_71a044dd8970, f_cf495eea1b4b, f_97600d87c01d, f_152f76f06ba2, f_089dd9dff27e, f_dd8e1639b377, f_cdc87d06cdeb, f_9bfc1d032ad0, f_09ccb839c759, f_37bfa0632fb9].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_d7c13c26c24d, f_3e1c8712305c, f_834facf9a740, f_4f0dfa9954fc, f_bbd41e55c1e8, f_59cff5c45863, f_2a82cc2e9cd6, f_6a1b931fbf63, f_c13ee2ce5f76, f_52530ba78261].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_3f5b50fad91b, f_ee5c6e7ff535, f_55d6094c9855, f_9032cffb9bc1, f_6864ea716e0a, f_e8edc67f1a96, f_571bd38d5417, f_872ce3038be2, f_6c964b531f61, f_794ef321e3ae].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_cdd5a654c982, f_51aea1511537, f_91963262df7f, f_395d06a83fa8, f_a716b617b29f, f_936012994bc9, f_4efb40dab71d, f_96b843e0c6ac, f_3f111876e4c1, f_7d985a9069f2, f_7b4fa599c84a, f_6fb07d7e4a2d, f_9797d548b9e3, f_51b7a9a8ed9c, f_46de198ddd3d, f_fbdc473a516c, f_e644825d3b64, f_5d75e81ff7a6, f_1d8866ed0b88, f_08a2b2f05212, f_d87c693346f6, f_7af91c18c545, f_604560c90d5f, f_b11927b3f555, f_24a37d936b55, f_4e4dc036c738, f_46a73f371b1e, f_14c4057cb764, f_511a333a0155, f_59af81634011, f_df0a5441f20a, f_1ec3888d1de9, f_16f960793767, f_6ea1ae9699f5, f_7247a5c07866, f_347a170c85a8, f_9516b8c14b11, f_6cbf69cb04a1, f_35a81cf120d8, f_b28ff401ddde, f_c6c2dc1b0ffc, f_700e85b31cba, f_268702dda8a1, f_cdef5f2078a4, f_3c5a97429210, f_52467301fee8, f_2557520ff4f8, f_74054787a378, f_1c56d9305a98, f_9c08abed64b5, f_ef3ce29971db, f_9299a4b60df4, f_e225136abd4c, f_e59c5fe66ea1, f_343e6262c33f, f_0436a5ebe8eb, f_4524aeb9b849, f_5ae5d83055c7, f_69eccfa66304, f_39bb1d160b39, f_80a260dcfc72, f_cc0a7886034c, f_208a985235f2, f_9f706cb35edd, f_8c3fb3500242, f_04bc1cfe644e, f_f22e19c12b6c, f_10205221073d, f_ef8bdf380990, f_aa540dcbfa3e, f_71a044dd8970, f_cf495eea1b4b, f_97600d87c01d, f_152f76f06ba2, f_089dd9dff27e, f_dd8e1639b377, f_cdc87d06cdeb, f_9bfc1d032ad0, f_09ccb839c759, f_37bfa0632fb9, f_d7c13c26c24d, f_3e1c8712305c, f_834facf9a740, f_4f0dfa9954fc, f_bbd41e55c1e8, f_59cff5c45863, f_2a82cc2e9cd6, f_6a1b931fbf63, f_c13ee2ce5f76, f_52530ba78261, f_3f5b50fad91b, f_ee5c6e7ff535, f_55d6094c9855, f_9032cffb9bc1, f_6864ea716e0a, f_e8edc67f1a96, f_571bd38d5417, f_872ce3038be2, f_6c964b531f61, f_794ef321e3ae]
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_9516b8c14b11, f_6cbf69cb04a1, f_35a81cf120d8, f_b28ff401ddde, f_c6c2dc1b0ffc, f_700e85b31cba, f_cdef5f2078a4, f_3c5a97429210, f_2557520ff4f8, f_69eccfa66304, f_80a260dcfc72, f_5372edfcb838, f_f22e19c12b6c, f_97600d87c01d, f_152f76f06ba2, f_089dd9dff27e, f_dd8e1639b377, f_cdc87d06cdeb, f_9bfc1d032ad0, f_09ccb839c759, f_37bfa0632fb9, f_d7c13c26c24d, f_3e1c8712305c, f_834facf9a740, f_4f0dfa9954fc, f_bbd41e55c1e8, f_59cff5c45863, f_2a82cc2e9cd6, f_6a1b931fbf63, f_f1dad5f8c368, f_52530ba78261, f_3f5b50fad91b, f_ee5c6e7ff535, f_55d6094c9855, f_9032cffb9bc1, f_6864ea716e0a, f_446755e0752c, f_571bd38d5417, f_872ce3038be2, f_6c964b531f61, f_794ef321e3ae, f_f0a590649a12, f_0b9c8f26aa68, f_6499dd4a0da0, f_4f32b93b8d5e, f_ca602155cb92, f_7c3a847e05a0, f_1428f4ab05f5, f_c81c03d53794, f_0542f7379255, f_aad74ab1e701, f_1f988bf3bd05, f_b0155e0f25f9, f_6a176753a373, f_92a445937211, f_5174971b305e, f_4ecfc97f0c2b, f_dfdcc80c5f94, f_9524e0375c28, f_f88026eb48fd, f_cb0452094144, f_b6e728596e22, f_dfe4d6bf0c4a, f_1d7119c8df3e, f_8997c6485f69, f_a89965bcb328, f_a84208324914, f_09221301de20, f_ccd55620e5bb, f_a1fab786985e, f_71d0d11c0172, f_1362f343cd82, f_bdc0ae4c8038, f_21e5b0b6dcd3, f_fa9b4624a0de, f_e0d8bddc5f40, f_0fafdee2ea79, f_9ade5defcdbd, f_c38533f1cb4c, f_386615f58f8d, f_1aade4608d8d, f_f2d22688ee61, f_f52a450f9208, f_7cdf8b617ff3, f_485f268f4e38, f_62f5199a4e19, f_c7c7b93cd463, f_e57aed929092, f_cfea75cdbd65, f_50ce5c2725ad, f_b88ee7102398, f_5302887e3e13, f_cd5dcbf34635, f_e19941f238d1, f_86a685b8878c, f_f3cdcf200877, f_c11cbe980c75, f_88dec578e548, f_194e239a91b7, f_aa4b82972e07].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_cdd5a654c982, f_51aea1511537, f_91963262df7f, f_395d06a83fa8, f_a716b617b29f, f_936012994bc9, f_4efb40dab71d, f_96b843e0c6ac, f_3f111876e4c1, f_7d985a9069f2, f_7b4fa599c84a, f_6fb07d7e4a2d, f_9797d548b9e3, f_51b7a9a8ed9c, f_46de198ddd3d, f_fbdc473a516c, f_e644825d3b64, f_5d75e81ff7a6, f_1d8866ed0b88, f_08a2b2f05212, f_d87c693346f6, f_7af91c18c545, f_604560c90d5f, f_b11927b3f555, f_24a37d936b55, f_4e4dc036c738, f_46a73f371b1e, f_14c4057cb764, f_511a333a0155, f_59af81634011, f_df0a5441f20a, f_1ec3888d1de9, f_16f960793767, f_6ea1ae9699f5, f_7247a5c07866, f_347a170c85a8, f_9516b8c14b11, f_6cbf69cb04a1, f_35a81cf120d8, f_b28ff401ddde, f_c6c2dc1b0ffc, f_700e85b31cba, f_268702dda8a1, f_cdef5f2078a4, f_3c5a97429210, f_52467301fee8, f_2557520ff4f8, f_74054787a378, f_1c56d9305a98, f_9c08abed64b5, f_ef3ce29971db, f_9299a4b60df4, f_e225136abd4c, f_e59c5fe66ea1, f_343e6262c33f, f_0436a5ebe8eb, f_4524aeb9b849, f_5ae5d83055c7, f_69eccfa66304, f_39bb1d160b39, f_80a260dcfc72, f_cc0a7886034c, f_208a985235f2, f_9f706cb35edd, f_8c3fb3500242, f_04bc1cfe644e, f_f22e19c12b6c, f_10205221073d, f_ef8bdf380990, f_aa540dcbfa3e, f_71a044dd8970, f_cf495eea1b4b, f_97600d87c01d, f_152f76f06ba2, f_089dd9dff27e, f_dd8e1639b377, f_cdc87d06cdeb, f_9bfc1d032ad0, f_09ccb839c759, f_37bfa0632fb9, f_d7c13c26c24d, f_3e1c8712305c, f_834facf9a740, f_4f0dfa9954fc, f_bbd41e55c1e8, f_59cff5c45863, f_2a82cc2e9cd6, f_6a1b931fbf63, f_c13ee2ce5f76, f_52530ba78261, f_3f5b50fad91b, f_ee5c6e7ff535, f_55d6094c9855, f_9032cffb9bc1, f_6864ea716e0a, f_e8edc67f1a96, f_571bd38d5417, f_872ce3038be2, f_6c964b531f61, f_794ef321e3ae].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Cfr.RefToInactive.F1

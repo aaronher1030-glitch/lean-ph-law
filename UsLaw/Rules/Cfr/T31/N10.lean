@@ -1,935 +1,1203 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T15.S3
+import UsLaw.Cfr.T31.S11
 import UsLaw.Cfr.T31.S12
 import UsLaw.Cfr.T31.S7
-import UsLaw.Usc.T12.S3
-import UsLaw.Usc.T15.S0
-import UsLaw.Usc.T21.S0
+import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T21.S1
 import UsLaw.Usc.T44.S0
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T50.S1
-import UsLaw.Usc.T7.S0
 import UsLaw.Usc.T7.S7
-import UsLaw.Usc.T8.S0
 
 namespace UsLaw.Rules.Cfr.T31.N10
 open UsLaw
 
-noncomputable def c_s561_315 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.315»,
+noncomputable def c_s558_504 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s558.504»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.315», "", none⟩, rules := [{ kind := .definition, who := "person", what := "individual or entity", quote := "person means an individual or entity" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s558.504», "", none⟩, rules := [{ kind := .duty, who := "U.S. financial institution", what := "block payment of funds or transfer of credit", cond := ["person blocked under § 558.201 has interest"], refs := [⟨UsLaw.Cfr.T31.«s558.201», "", none⟩], quote := "must be blocked in an account" },
+        { kind := .permission, who := "U.S. financial institution", what := "may transfer funds between blocked accounts in branches", exc := ["account outside U.S.", "different account name"], quote := "between blocked accounts in its branches" }] }],
     worded := [none] }
 
-noncomputable def c_s561_316 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.316»,
+noncomputable def c_s558_505 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s558.505»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.316», "", none⟩, rules := [{ kind := .definition, who := "entity", what := "partnership, association, trust, joint venture, corporation, or other organization", quote := "entity means a partnership, association, trust" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_317 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.317»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.317», "", none⟩, rules := [{ kind := .definition, who := "money service businesses", what := "agent, agency, branch, or office acting in specified 31 CFR capacities", quote := "money service businesses means any agent" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_318 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.318»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.318», "", none⟩, rules := [{ kind := .definition, who := "petroleum", what := "mixture of hydrocarbons in liquid phase in underground reservoirs", quote := "petroleum (also known as crude oil)" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_319 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.319»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.319», "", none⟩, rules := [{ kind := .definition, who := "petroleum products", what := "listed fuels and products processed from crude oil, excluding non-petroleum fuels", quote := "petroleum products includes unfinished oils, liquefied" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_320 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.320»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.320», "", none⟩, rules := [{ kind := .definition, who := "Iranian financial institution", what := "entity organized under Iranian law or owned/controlled by Iran engaged in finance", quote := "Iranian financial institution means any entity" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_321 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.321»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.321», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.321», "a", some 0⟩, rules := [{ kind := .definition, who := "Government of Iran", what := "state, Government of Iran, political subdivision, agency, or instrumentality thereof", quote := "state and the Government of Iran" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.321», "b", some 1⟩, rules := [{ kind := .definition, who := "Government of Iran", what := "entity owned or controlled directly or indirectly by Government of Iran", refs := [⟨UsLaw.Cfr.T31.«s561.321», "a", some 0⟩], quote := "entity owned or controlled directly or" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.321», "c", some 2⟩, rules := [{ kind := .definition, who := "Government of Iran", what := "person acting or purporting to act directly or indirectly on behalf", refs := [⟨UsLaw.Cfr.T31.«s561.321», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s561.321», "b", some 1⟩], quote := "person to the extent that such" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.321», "d", some 3⟩, rules := [{ kind := .definition, who := "Government of Iran", what := "person or entity identified by Secretary of Treasury under part 560", quote := "person or entity identified by the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s561_322 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.322»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.322», "", none⟩, rules := [{ kind := .definition, who := "entity owned or controlled by the Government of Iran", what := "entity in which Government of Iran owns 50-plus percent or control", quote := "entity owned or controlled by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_323 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.323»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.323», "", none⟩, rules := [{ kind := .definition, who := "foreign financial institution owned or controlled by the government of a foreign country", what := "foreign financial institution wherein foreign government owns 50-plus percent or control", quote := "foreign financial institution owned or controlled" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_324 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.324»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.324», "", none⟩, rules := [{ kind := .definition, who := "designated Iranian financial institution", what := "Iranian financial institution blocked under IEEPA and on SDN List", exc := ["blocked solely pursuant to Executive Order 13599"], refs := [⟨UsLaw.Usc.T50.«s1701», "", none⟩], quote := "designated Iranian financial institution means any" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_325 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.325»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.325», "", none⟩, rules := [{ kind := .definition, who := "financial transaction", what := "any transfer of value involving a financial institution", quote := "financial transaction means any transfer of" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_326 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.326»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.326», "", none⟩, rules := [{ kind := .definition, who := "privately owned foreign financial institution", what := "foreign financial institution not owned or controlled by foreign government", quote := "privately owned foreign financial institution means" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_327 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.327»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.327», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.327», "a/1", some 1⟩, rules := [{ kind := .definition, who := "agricultural commodities", what := "products not on CCL falling within Agricultural Trade Act definition", refs := [⟨UsLaw.Usc.T7.«s5602», "", none⟩], quote := "Products not listed on the Commerce" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.327», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.327», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "agricultural commodities", what := "non-CCL products for use in Iran as food for humans/animals", quote := "Food for humans (including raw, processed" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.327», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "agricultural commodities", what := "non-CCL products for use in Iran as seeds for food crops", quote := "Seeds for food crops;" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.327», "a/2/iii", some 5⟩, rules := [{ kind := .definition, who := "agricultural commodities", what := "non-CCL products for use in Iran as fertilizers", quote := "Fertilizers or organic fertilizers;" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.327», "a/2/iv", some 6⟩, rules := [{ kind := .definition, who := "agricultural commodities", what := "non-CCL products for use in Iran as food animal reproductive materials", quote := "Reproductive materials (such as live animals" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.327», "b", some 7⟩, rules := [{ kind := .definition, who := "food", what := "items consumed by and providing nutrition to humans or animals", exc := ["alcoholic beverages, cigarettes, gum, fertilizer, or listed excluded food items"], refs := [⟨UsLaw.Cfr.T31.«s561.327», "b/1", some 8⟩, ⟨UsLaw.Cfr.T31.«s561.327», "b/2", some 9⟩], quote := "items that are intended to be" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.327», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.327», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.327», "c", some 10⟩, rules := [{ kind := .definition, who := "medicine", what := "drug under section 201 of FD&C Act, excluding CCL items", refs := [⟨UsLaw.Usc.T21.«s321», "", none⟩], quote := "medicine has the same meaning given" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.327», "d", some 11⟩, rules := [{ kind := .definition, who := "medical devices", what := "device under section 201 of FD&C Act, excluding CCL items", refs := [⟨UsLaw.Usc.T21.«s321», "", none⟩], quote := "medical devices has the meaning given" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s561_328 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.328»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.328», "", none⟩, rules := [{ kind := .definition, who := "reduce significantly, significantly reduced, and significant reduction", what := "reduction in Iran petroleum purchases in price/volume toward complete cessation", quote := "reduce significantly, significantly reduced, and significant" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_329 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.329»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.329», "", none⟩, rules := [{ kind := .definition, who := "Iran", what := "Government of Iran and territory or marine area claimed and controlled/benefited", quote := "Iran means the Government of Iran" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_330 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.330»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.330», "", none⟩, rules := [{ kind := .definition, who := "petrochemical products", what := "any aromatic, olefin, and synthesis gas, and any of their derivatives", quote := "petrochemical products includes any aromatic, olefin" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_331 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.331»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.331», "", none⟩, rules := [{ kind := .definition, who := "aluminum, aluminum products", what := "raw, semi-fabricated, fabricated, or finished form of aluminum or aluminum alloy", quote := "aluminum and aluminum products mean any" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_332 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.332»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.332», "", none⟩, rules := [{ kind := .definition, who := "aluminum sector of Iran", what := "mining, refining, processing, or manufacturing of aluminum in Iran", quote := "aluminum sector of Iran means the" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_333 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.333»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.333», "", none⟩, rules := [{ kind := .definition, who := "copper, copper products", what := "raw, semi-fabricated, fabricated, or finished form of copper or copper alloy", quote := "copper and copper products mean any" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_334 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.334»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.334», "", none⟩, rules := [{ kind := .definition, who := "copper sector of Iran", what := "mining, refining, processing, or manufacturing of copper in Iran", quote := "copper sector of Iran means the" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_335 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.335»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.335», "", none⟩, rules := [{ kind := .definition, who := "iron, iron products, steel, steel products", what := "raw, semi-fabricated, fabricated, or finished form of iron or steel", quote := "iron, iron products, steel, and steel" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_336 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.336»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.336», "", none⟩, rules := [{ kind := .definition, who := "iron sector of Iran", what := "mining, refining, processing, or manufacturing of iron in Iran", quote := "iron sector of Iran means the" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_337 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.337»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.337», "", none⟩, rules := [{ kind := .definition, who := "steel sector of Iran", what := "iron-ore smelting, ferrous-scrap melting, refining, processing, or manufacturing steel in Iran", quote := "steel sector of Iran means the" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_401 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.401», "", none⟩, rules := [{ kind := .effect, who := "reference to provision, regulation, ruling, order, instruction, directive, license", what := "refers to the provision as currently amended", exc := ["otherwise specified"], quote := "refers to the same as currently" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_402 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.402», "", none⟩, rules := [{ kind := .effect, who := "amendment, modification, or revocation of provision or OFAC action", what := "does not affect prior acts, proceedings, liabilities, penalties, or forfeitures", exc := ["otherwise specifically provided"], quote := "does not affect any act done" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_403 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.403»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.403», "", none⟩, rules := [{ kind := .definition, who := "facilitate or facilitated", what := "provision of assistance by foreign financial institution for covered transactions", refs := [⟨UsLaw.Cfr.T31.«s561.201», "", none⟩, ⟨UsLaw.Cfr.T31.«s561.203», "", none⟩, ⟨UsLaw.Cfr.T31.«s561.204», "", none⟩, ⟨UsLaw.Cfr.T31.«s561.205», "", none⟩], quote := "facilitate or facilitated used with respect" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_404 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.404»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.404», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "may consider totality of facts and circumstances determining significance", refs := [⟨UsLaw.Cfr.T31.«s561.201», "a/5", some 9⟩, ⟨UsLaw.Cfr.T31.«s561.203», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s561.204», "b", some 5⟩, ⟨UsLaw.Cfr.T31.«s561.205», "b", some 5⟩], quote := "Secretary of the Treasury may consider" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.404», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary of the Treasury", what := "may consider size, number, and frequency of transactions over time", quote := "size, number, and frequency of" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.404», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary of the Treasury", what := "may consider nature, type, complexity, and commercial purpose", quote := "nature of the transaction(s), financial services" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.404», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Secretary of the Treasury", what := "may consider level of management involvement and pattern of conduct", quote := "performed with the involvement or approval" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.404», "d", some 4⟩, rules := [{ kind := .permission, who := "Secretary of the Treasury", what := "may consider proximity between foreign financial institution and blocked/designated person", refs := [⟨UsLaw.Cfr.T31.«s561.201», "a/5", some 9⟩, ⟨UsLaw.Cfr.T31.«s561.203», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s561.204», "b", some 5⟩, ⟨UsLaw.Cfr.T31.«s561.324», "", none⟩], quote := "proximity between the foreign financial institution" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.404», "e", some 5⟩, rules := [{ kind := .permission, who := "Secretary of the Treasury", what := "may consider impact of transaction on relevant sanctions objectives", refs := [⟨UsLaw.Cfr.T31.«s561.404», "e/1", some 6⟩, ⟨UsLaw.Cfr.T31.«s561.404», "e/2", some 7⟩, ⟨UsLaw.Cfr.T31.«s561.404», "e/3", some 8⟩], quote := "impact of the transaction(s) or financial" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.404», "e/1", some 6⟩, rules := [{ kind := .permission, who := "Secretary of the Treasury", what := "may consider economic benefit conferred on blocked/designated persons", refs := [⟨UsLaw.Cfr.T31.«s561.201», "a/5", some 9⟩, ⟨UsLaw.Cfr.T31.«s561.204», "b/2", some 7⟩, ⟨UsLaw.Cfr.T31.«s561.204», "b/3", some 8⟩], quote := "economic or other benefit conferred or" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.404», "e/2", some 7⟩, rules := [{ kind := .permission, who := "Secretary of the Treasury", what := "may consider proliferation, terrorism support, human rights, or oil revenue impact", quote := "contributes to the proliferation of weapons" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.404», "e/3", some 8⟩, rules := [{ kind := .permission, who := "Secretary of the Treasury", what := "may consider whether transaction supports humanitarian activity or sales", quote := "supports humanitarian activity or involves the" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.404», "f", some 9⟩, rules := [{ kind := .permission, who := "Secretary of the Treasury", what := "may consider whether transaction involves deceptive practices or sanctions evasion", refs := [⟨UsLaw.Cfr.T31.«s561.201», "a/5", some 9⟩, ⟨UsLaw.Cfr.T31.«s561.324», "", none⟩], quote := "attempt to obscure or conceal the" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.404», "g", some 10⟩, rules := [{ kind := .permission, who := "Secretary of the Treasury", what := "may consider passive holdings, settlement, currency exchanges, or ODA repayment", quote := "passive holding of Central Bank of" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.404», "h", some 11⟩, rules := [{ kind := .permission, who := "Secretary of the Treasury", what := "may consider other relevant factors deemed relevant case-by-case", quote := "other factors that the Secretary deems" }] }],
-    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s561_405 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.405»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.405», "", none⟩, rules := [{ kind := .effect, who := "property of entity 50-plus percent owned by blocked person", what := "blocked pursuant to IEEPA, and entity deemed blocked person", refs := [⟨UsLaw.Usc.T50.«s1701», "", none⟩], quote := "property and interests in property of" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_406 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.406»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.406», "", none⟩, rules := [{ kind := .definition, who := "country", what := "jurisdiction with own central bank or separate financial sector authority", refs := [⟨UsLaw.Cfr.T31.«s561.204», "f", some 18⟩], quote := "" },
-        { kind := .effect, who := "foreign financial institution", what := "institution is under country's primary jurisdiction", cond := ["organized under laws of country or any jurisdiction within"], refs := [⟨UsLaw.Cfr.T31.«s561.204», "f", some 18⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_407 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.407»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.407», "", none⟩, rules := [{ kind := .effect, who := "foreign financial institution", what := "conducts or facilitates financial transaction with Central Bank or designated institution", cond := ["maintains account for or transacts directly or indirectly with entity"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_408 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.408»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.408», "a", some 0⟩, rules := [{ kind := .definition, who := "Goods originating in a country", what := "goods grown, produced, manufactured, extracted, processed, or substantially transformed therein", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.408», "b", some 1⟩, rules := [{ kind := .definition, who := "Services originating in a country", what := "services performed in country or exported by resident citizen, national, resident", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.408», "c", some 2⟩, rules := [{ kind := .definition, who := "services originating in a country", what := "excludes brokering export transactions of goods or services not originating therein", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s561_501 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.501»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.501», "", none⟩, rules := [{ kind := .effect, who := "licensing actions under part 501", what := "considered actions taken pursuant to this part", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_502 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.502»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.502», "a", some 0⟩, rules := [{ kind := .prohibition, who := "license or authorization", what := "validate transaction effected prior to issuance", exc := ["specifically provided in license or authorization"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.502», "b", some 1⟩, rules := [{ kind := .prohibition, who := "regulation, ruling, instruction, or license", what := "authorize prohibited transaction", exc := ["issued by OFAC and specifically refers to this part"], quote := "" },
-        { kind := .prohibition, who := "regulation, ruling, instruction, or license", what := "authorize transaction prohibited by other parts", exc := ["regulation, ruling, instruction, or license specifically refers to part"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.502», "c", some 2⟩, rules := [{ kind := .effect, who := "regulation, ruling, instruction, or license", what := "removes prohibition only to extent specifically stated by terms", quote := "" },
-        { kind := .effect, who := "regulation, ruling, instruction, or license", what := "does not create property rights unless specifying otherwise", exc := ["regulation, ruling, instruction, or license specifies otherwise"], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s561_503 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.503»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.503», "", none⟩, rules := [{ kind := .power, who := "Office of Foreign Assets Control", what := "exclude person, property, or transaction or restrict applicability of license", quote := "" },
-        { kind := .effect, who := "exclusions or restrictions", what := "binding upon actual or constructive notice", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s561_504 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.504»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.504», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.504», "a/1", some 1⟩, rules := [{ kind := .permission, who := "U.S. financial institutions", what := "process or permit transactions necessary for closing correspondent or payable-through account", when := "during 10-day period from effective date of prohibition", refs := [⟨UsLaw.Cfr.T31.«s561.504», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s561.201», "c", some 19⟩, ⟨UsLaw.Cfr.T31.«s561.203», "c/2", some 13⟩, ⟨UsLaw.Cfr.T31.«s561.204», "c/2", some 11⟩, ⟨UsLaw.Cfr.T31.«s561.205», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s561.205», "c", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.504», "a/2", some 2⟩, rules := [{ kind := .permission, who := "U.S. financial institutions", what := "transfer remaining funds to foreign account and close correspondent or payable-through account", when := "during 10-day period from effective date of prohibition", refs := [⟨UsLaw.Cfr.T31.«s561.504», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s561.201», "c", some 19⟩, ⟨UsLaw.Cfr.T31.«s561.203», "c/2", some 13⟩, ⟨UsLaw.Cfr.T31.«s561.204», "c/2", some 11⟩, ⟨UsLaw.Cfr.T31.«s561.205», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s561.205», "c", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.504», "b", some 3⟩, rules := [{ kind := .duty, who := "U.S. financial institutions", what := "report full details of account closure and transactions to OFAC", when := "within 30 days of closure of account", refs := [⟨UsLaw.Cfr.T31.«s561.504», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.504», "c", some 4⟩, rules := [{ kind := .power, who := "Office of Foreign Assets Control", what := "issue specific licenses for transactions outside scope or period of paragraph (a)", refs := [⟨UsLaw.Cfr.T31.«s561.504», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s501.801», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s561.504», "d", some 5⟩, rules := [{ kind := .prohibition, who := "U.S. financial institutions", what := "open correspondent or payable-through account for foreign financial institution on CAPTA List", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s561_505 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s561.505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s561.505», "", none⟩, rules := [{ kind := .permission, who := "employees, grantees, or contractors of United States Government", what := "conduct prohibited transactions for official business of United States Government", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_101 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.101», "", none⟩, rules := [{ kind := .effect, who := "this part", what := "separate from and independent of other parts except parts 501 and 505", quote := "" },
-        { kind := .effect, who := "actions under parts 501 and 505", what := "considered actions taken pursuant to this part", quote := "" },
-        { kind := .prohibition, who := "license under other parts or laws", what := "authorize any transaction prohibited by this part", quote := "" },
-        { kind := .effect, who := "license issued pursuant to this part", what := "does not relieve parties from complying with other laws or regulations", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_102 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.102», "", none⟩, rules := [{ kind := .effect, who := "recordkeeping and reporting requirements under part 501", what := "considered requirements arising pursuant to this part", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_103 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.103», "", none⟩, rules := [{ kind := .other, who := "person", what := "follow part 501 subpart E procedures for licenses, decisions, rulemaking, FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_104 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.104», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "conduct or sponsor collection of information without displaying valid OMB control number", refs := [⟨UsLaw.Cfr.T31.«s501.901», "", none⟩, ⟨UsLaw.Usc.T44.«s3507», "", none⟩], quote := "" },
-        { kind := .exemption, who := "person", what := "responding to collection of information without valid OMB control number", refs := [⟨UsLaw.Cfr.T31.«s501.901», "", none⟩, ⟨UsLaw.Usc.T44.«s3507», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_105 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.105», "a", some 0⟩, rules := [{ kind := .other, who := "Secretary of the Treasury", what := "penalize violations pursuant to part 505 subpart D", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.105», "b", some 1⟩, rules := [{ kind := .other, who := "person", what := "violations of this part subject to other applicable laws", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s558.505», "a", some 0⟩, rules := [{ kind := .permission, who := "U.S. financial institution", what := "may debit blocked account for normal service charges", quote := "authorized to debit any blocked account" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.505», "b", some 1⟩, rules := [{ kind := .definition, who := "normal service charges", what := "charges for interest, communications, custody, adjustments, and similar items", quote := "term normal service charges shall include" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s562_106 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.106»,
+noncomputable def c_s558_506 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s558.506»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.106», "", none⟩, rules := [{ kind := .power, who := "Director of OFAC or delegee", what := "take any action Secretary of Treasury may take under specified orders", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s558.506», "", none⟩, rules := [{ kind := .permission, who := "U.S. financial institutions", what := "may invest and reinvest assets blocked under § 558.201", refs := [⟨UsLaw.Cfr.T31.«s558.201», "", none⟩, ⟨UsLaw.Cfr.T31.«s558.203», "", none⟩, ⟨UsLaw.Cfr.T31.«s558.506», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s558.506», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s558.506», "c", some 2⟩], quote := "authorized to invest and reinvest assets" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.506», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.506», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.506», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s558_507 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s558.507»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s558.507», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "may provide specified legal services to blocked person", refs := [⟨UsLaw.Cfr.T31.«s558.201», "", none⟩, ⟨UsLaw.Cfr.T31.«s558.508», "", none⟩, ⟨UsLaw.Cfr.T31.«s558.507», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s558.507», "a/2", some 2⟩, ⟨UsLaw.Cfr.T31.«s558.507», "a/3", some 3⟩, ⟨UsLaw.Cfr.T31.«s558.507», "a/4", some 4⟩, ⟨UsLaw.Cfr.T31.«s558.507», "a/5", some 5⟩], quote := "The provision of the following legal services" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.507», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.507», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.507», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.507», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.507», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.507», "b", some 6⟩, rules := [{ kind := .duty, who := "person", what := "obtain specific license for other legal services", refs := [⟨UsLaw.Cfr.T31.«s558.201», "", none⟩], quote := "requires the issuance of a specific license" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.507», "c", some 7⟩, rules := [{ kind := .exemption, who := "U.S. persons", what := "specific authorization not needed for ordinarily incident related services", refs := [⟨UsLaw.Cfr.T31.«s558.507», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s558.404», "", none⟩], quote := "do not need to obtain specific authorization" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.507», "d", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "must not transfer or alter blocked property via judicial process", exc := ["licensed pursuant to this part"], refs := [⟨UsLaw.Cfr.T31.«s558.201», "", none⟩], quote := "judicial process purporting to transfer or otherwise" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s558_508 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s558.508»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s558.508», "a/1", some 1⟩, rules := [{ kind := .permission, who := "person", what := "may receive payment from foreign funds for legal services", cond := ["authorized under § 558.507(a)"], exc := ["funds originate from U.S. person or blocked person"], refs := [⟨UsLaw.Cfr.T31.«s558.507», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s558.201», "", none⟩], quote := "Receipt of payment of professional fees" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.508», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.508», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.508», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.508», "a/2", some 5⟩, rules := [{ kind := .effect, who := "paragraph (a)", what := "does not authorize payments using third-party blocked funds", refs := [⟨UsLaw.Cfr.T31.«s558.201», "", none⟩, ⟨UsLaw.Cfr.T31.«s558.508», "a/1", some 1⟩], quote := "Nothing in this paragraph (a) authorizes payments" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.508», "b", some 6⟩, rules := [{ kind := .duty, who := "U.S. persons", what := "retain records of payments for ten years", refs := [⟨UsLaw.Cfr.T31.«s558.508», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s501.601», "", none⟩, ⟨UsLaw.Cfr.T31.«s501.602», "", none⟩, ⟨UsLaw.Cfr.T31.«s558.508», "b/1", some 7⟩, ⟨UsLaw.Cfr.T31.«s558.508», "b/2", some 8⟩], quote := "must retain for ten years from the date" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.508», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.508», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.508», "b/2/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.508», "b/2/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.508», "b/2/iii", some 11⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s558_509 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s558.509»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s558.509», "", none⟩, rules := [{ kind := .permission, who := "person", what := "may provide and receive nonscheduled emergency medical services", quote := "provision and receipt of nonscheduled emergency medical" }] }],
     worded := [none] }
 
-noncomputable def c_s562_201 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.201»,
+noncomputable def c_s558_510 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s558.510»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.201», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "engage in transactions prohibited pursuant to Executive Order 13553", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.201», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "engage in transactions prohibited pursuant to sections 1 and 6 of Executive Order 13871", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s562_202 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.202», "a", some 0⟩, rules := [{ kind := .effect, who := "transfer violating this part involving blocked property", what := "null and void and creates no rights", when := "after effective date", refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.202», "b", some 1⟩, rules := [{ kind := .prohibition, who := "transfer before effective date", what := "basis for assertion or recognition of rights in blocked property", exc := ["holder had prior written notice or written evidence of transfer"], refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.202», "c", some 2⟩, rules := [{ kind := .effect, who := "OFAC license or authorization", what := "validates transfer or makes it enforceable", exc := ["otherwise provided"], refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.202», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.202», "d/1", some 4⟩, rules := [{ kind := .exemption, who := "holder of property", what := "transfer not deemed null and void as to holder", cond := ["transfer did not represent willful violation by holder", "conditions of (d)(2) and (d)(3) met"], refs := [⟨UsLaw.Cfr.T31.«s562.202», "d", some 3⟩, ⟨UsLaw.Cfr.T31.«s562.202», "d/2", some 5⟩, ⟨UsLaw.Cfr.T31.«s562.202», "d/3", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.202», "d/2", some 5⟩, rules := [{ kind := .exemption, who := "holder of property", what := "transfer not deemed null and void as to holder", cond := ["holder had no reasonable cause to know license required or fraudulent", "(d)(1),(d)(3) met"], refs := [⟨UsLaw.Cfr.T31.«s562.202», "d", some 3⟩, ⟨UsLaw.Cfr.T31.«s562.202», "d/1", some 4⟩, ⟨UsLaw.Cfr.T31.«s562.202», "d/3", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.202», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.202», "d/3/i", some 7⟩, rules := [{ kind := .exemption, who := "holder of property", what := "transfer not deemed null and void as to holder", cond := ["holder filed report promptly upon discovering violation", "(d)(1),(d)(2) met"], refs := [⟨UsLaw.Cfr.T31.«s562.202», "d", some 3⟩, ⟨UsLaw.Cfr.T31.«s562.202», "d/1", some 4⟩, ⟨UsLaw.Cfr.T31.«s562.202», "d/2", some 5⟩, ⟨UsLaw.Cfr.T31.«s562.202», "d/3", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.202», "d/3/ii", some 8⟩, rules := [{ kind := .exemption, who := "holder of property", what := "transfer not deemed null and void as to holder", cond := ["holder filed report promptly upon discovering lack of license", "(d)(1),(d)(2) met"], refs := [⟨UsLaw.Cfr.T31.«s562.202», "d", some 3⟩, ⟨UsLaw.Cfr.T31.«s562.202», "d/1", some 4⟩, ⟨UsLaw.Cfr.T31.«s562.202», "d/2", some 5⟩, ⟨UsLaw.Cfr.T31.«s562.202», "d/3", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.202», "d/3/iii", some 9⟩, rules := [{ kind := .exemption, who := "holder of property", what := "transfer not deemed null and void as to holder", cond := ["holder filed report promptly upon discovering license fraudulently obtained", "(d)(1),(d)(2) met"], refs := [⟨UsLaw.Cfr.T31.«s562.202», "d", some 3⟩, ⟨UsLaw.Cfr.T31.«s562.202», "d/1", some 4⟩, ⟨UsLaw.Cfr.T31.«s562.202», "d/2", some 5⟩, ⟨UsLaw.Cfr.T31.«s562.202», "d/3", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.202», "e", some 10⟩, rules := [{ kind := .effect, who := "judicial process", what := "null and void as to property interest of blocked person", exc := ["licensed pursuant to this part"], refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s562_203 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.203», "a", some 0⟩, rules := [{ kind := .duty, who := "U.S. person", what := "hold funds subject to § 562.201 in blocked interest-bearing U.S. account", exc := ["provided in (c) or (d), or otherwise directed by OFAC"], refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩, ⟨UsLaw.Cfr.T31.«s562.203», "c", some 7⟩, ⟨UsLaw.Cfr.T31.«s562.203», "d", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.203», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.203», "b/1/i", some 3⟩, rules := [{ kind := .definition, who := "blocked interest-bearing account", what := "account in federally-insured U.S. bank, thrift, or credit union earning commercially reasonable interest", refs := [⟨UsLaw.Cfr.T31.«s562.203», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.203», "b/1/ii", some 4⟩, rules := [{ kind := .definition, who := "blocked interest-bearing account", what := "account with SEC-registered broker-dealer invested in money market or Treasury bills", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.203», "b/2", some 5⟩, rules := [{ kind := .definition, who := "commercially reasonable", what := "rate currently offered to depositors on comparable deposits or instruments", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.203», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "invest funds in instruments exceeding 180 days maturity", refs := [⟨UsLaw.Cfr.T31.«s562.203», "b/1", some 2⟩], quote := "" },
-        { kind := .duty, who := "holder of account", what := "maintain identical account party name on each account when crediting interest", refs := [⟨UsLaw.Cfr.T31.«s562.203», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.203», "c", some 7⟩, rules := [{ kind := .permission, who := "holder of blocked funds", what := "hold instruments exceeding 180 days until maturity", cond := ["interest, earnings, or proceeds are paid into blocked interest-bearing account"], refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩, ⟨UsLaw.Cfr.T31.«s562.203», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s562.203», "d", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.203», "d", some 8⟩, rules := [{ kind := .permission, who := "holder of blocked funds", what := "hold funds in accounts or instruments outside U.S.", cond := ["funds earn interest at rates commercially reasonable"], refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.203», "e", some 9⟩, rules := [{ kind := .exemption, who := "holder of blocked tangible property or other blocked property", what := "no obligation to sell or liquidate blocked property", quote := "" },
-        { kind := .power, who := "Office of Foreign Assets Control", what := "issue licenses permitting or directing sales or liquidation of blocked property", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.203», "f", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "hold or invest funds providing immediate benefit to blocked person", refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "holder of funds", what := "cooperate in or facilitate pledging or use as collateral of blocked assets", refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s562_301 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.301», "", none⟩, rules := [{ kind := .definition, who := "blocked account", what := "account subject to prohibitions in § 562.201 held by blocked person", refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩], quote := "" },
-        { kind := .definition, who := "blocked property", what := "property subject to prohibitions in § 562.201 in which blocked person has interest", refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s558.510», "", none⟩, rules := [{ kind := .permission, who := "employees, grantees, or contractors of United States government", what := "may conduct official business of the United States government", quote := "official business of the United States government" }] }],
     worded := [none] }
 
-noncomputable def c_s562_302 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.302»,
+noncomputable def c_s558_511 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s558.511»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.302», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.302», "a/1", some 1⟩, rules := [{ kind := .definition, who := "effective date", what := "12:01 a.m. EDT, September 29, 2010 for person in Annex to E.O. 13553", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.302», "a/2", some 2⟩, rules := [{ kind := .definition, who := "effective date", what := "earlier of actual or constructive notice for person otherwise blocked under E.O. 13553", refs := [⟨UsLaw.Cfr.T31.«s562.302», "b", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.302», "a/3", some 3⟩, rules := [{ kind := .definition, who := "effective date", what := "earlier of actual or constructive notice for person blocked under E.O. 13871", refs := [⟨UsLaw.Cfr.T31.«s562.302», "b", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.302», "b", some 4⟩, rules := [{ kind := .definition, who := "constructive notice", what := "date notice of blocking is published in the Federal Register", refs := [⟨UsLaw.Cfr.T31.«s562.302», "a/2", some 2⟩, ⟨UsLaw.Cfr.T31.«s562.302», "a/3", some 3⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s562_303 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.303»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.303», "", none⟩, rules := [{ kind := .definition, who := "entity", what := "partnership, association, trust, joint venture, corporation, group, subgroup, or other organization", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_304 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.304»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.304», "", none⟩, rules := [{ kind := .definition, who := "interest", what := "interest of any nature whatsoever, direct or indirect", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_305 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.305», "a", some 0⟩, rules := [{ kind := .definition, who := "license", what := "license or authorization contained in or issued pursuant to this part", exc := ["otherwise specified"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.305», "b", some 1⟩, rules := [{ kind := .definition, who := "general license", what := "license or authorization set forth in subpart E of this part", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.305», "c", some 2⟩, rules := [{ kind := .definition, who := "specific license", what := "license or authorization issued pursuant to part but not in subpart E", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s562_306 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.306»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.306», "", none⟩, rules := [{ kind := .definition, who := "person", what := "individual or entity", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_307 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.307»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.307», "", none⟩, rules := [{ kind := .definition, who := "property", what := "property and property interest of any kind, real, personal, mixed, tangible, intangible", quote := "" },
-        { kind := .definition, who := "property interest", what := "property and property interest of any kind, real, personal, mixed, tangible, intangible", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_308 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.308»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.308», "", none⟩, rules := [{ kind := .definition, who := "transfer", what := "act or transaction creating, surrendering, releasing, conveying, transferring, or altering property rights", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_309 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.309»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.309», "", none⟩, rules := [{ kind := .definition, who := "United States", what := "United States, territories, possessions, and areas under jurisdiction or authority thereof", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_310 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.310», "", none⟩, rules := [{ kind := .definition, who := "U.S. financial institution", what := "U.S. entity or domestic foreign-institution branch engaged in specified financial business", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_311 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.311»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.311», "", none⟩, rules := [{ kind := .definition, who := "United States person", what := "citizen, permanent resident alien, entity organized in U.S., or person in U.S.", quote := "" },
-        { kind := .definition, who := "U.S. person", what := "citizen, permanent resident alien, entity organized in U.S., or person in U.S.", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_312 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.312»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.312», "", none⟩, rules := [{ kind := .definition, who := "aluminum", what := "form of aluminum or aluminum alloy described in this section", quote := "" },
-        { kind := .definition, who := "aluminum products", what := "form of aluminum or aluminum alloy described in this section", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_313 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.313»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.313», "", none⟩, rules := [{ kind := .definition, who := "aluminum sector of Iran", what := "mining, refining, processing, or manufacturing of aluminum or aluminum products in Iran", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_314 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.314»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.314», "", none⟩, rules := [{ kind := .definition, who := "copper", what := "form of copper or copper alloy described in this section", quote := "" },
-        { kind := .definition, who := "Copper products", what := "form of copper or copper alloy described in this section", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_315 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.315»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.315», "", none⟩, rules := [{ kind := .definition, who := "copper sector of Iran", what := "mining, refining, processing, or manufacturing copper or copper products in Iran", quote := "The term copper sector of Iran means" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_316 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.316»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.316», "", none⟩, rules := [{ kind := .definition, who := "iron, iron products, steel, and steel products", what := "specified raw, semi-fabricated, fabricated, or finished forms of iron or steel", quote := "terms iron, iron products, steel, and steel" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_317 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.317»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.317», "", none⟩, rules := [{ kind := .definition, who := "iron sector of Iran", what := "mining, refining, processing, or manufacturing iron or iron products in Iran", quote := "The term iron sector of Iran means" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_318 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.318»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.318», "", none⟩, rules := [{ kind := .definition, who := "steel sector of Iran", what := "iron-ore smelting, ferrous-scrap melting, refining, processing, or manufacturing steel in Iran", quote := "The term steel sector of Iran means" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_402 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.402», "", none⟩, rules := [{ kind := .effect, who := "person", what := "amendment, modification, or revocation does not affect prior acts or proceedings", exc := ["otherwise specifically provided"], quote := "does not affect any act done or omitted" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_403 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.403»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.403», "a", some 0⟩, rules := [{ kind := .effect, who := "property", what := "no longer deemed blocked pursuant to § 562.201", cond := ["authorized transaction results in transfer away from person"], exc := ["another blocked interest exists in the property"], refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩], quote := "shall no longer be deemed to be property" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.403», "b", some 1⟩, rules := [{ kind := .effect, who := "property", what := "deemed property in which transferee has an interest and therefore blocked", cond := ["transferred or attempted transfer to blocked person"], exc := ["otherwise specifically provided in license or authorization"], refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩], quote := "shall be deemed to be property in which" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s562_404 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.404»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.404», "", none⟩, rules := [{ kind := .permission, who := "person", what := "perform transaction ordinarily incident to licensed transaction and necessary thereto", exc := ["a", "b"], quote := "Any transaction ordinarily incident to a licensed" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.404», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.404», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s562_405 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.405»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.405», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "effect setoff against blocked property", cond := ["effected after the effective date"], refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩], quote := "A setoff against blocked property" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_406 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.406»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.406», "", none⟩, rules := [{ kind := .effect, who := "entity", what := "property and interests in property are blocked pursuant to § 562.201", cond := ["blocked persons own 50 percent or greater interest"], refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩], quote := "The property and interests in property of such" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_407 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.407»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.407», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "consider totality of facts and circumstances in determining significant transaction", refs := [⟨UsLaw.Cfr.T31.«s562.407», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s562.407», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s562.407», "c/1", some 3⟩, ⟨UsLaw.Cfr.T31.«s562.407», "c/2", some 4⟩, ⟨UsLaw.Cfr.T31.«s562.407», "d", some 5⟩, ⟨UsLaw.Cfr.T31.«s562.407», "e", some 6⟩, ⟨UsLaw.Cfr.T31.«s562.407», "f", some 7⟩, ⟨UsLaw.Cfr.T31.«s562.407», "g", some 8⟩], quote := "Secretary of the Treasury may consider the" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.407», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.407», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.407», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.407», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.407», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.407», "e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.407», "f", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.407», "g", some 8⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s562_503 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.503»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.503», "", none⟩, rules := [{ kind := .power, who := "Office of Foreign Assets Control", what := "exclude person, property, or transaction from license or restrict applicability", quote := "reserves the right to exclude any person" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_504 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.504»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.504», "", none⟩, rules := [{ kind := .duty, who := "U.S. financial institution", what := "block payments or transfers in which blocked person has an interest", quote := "must be blocked in an account on the" },
-        { kind := .permission, who := "U.S. financial institution", what := "transfer funds or credit between blocked accounts in its branches", cond := ["not transferred outside US", "to same name"], quote := "transfer of funds or credit by a" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_505 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.505», "a", some 0⟩, rules := [{ kind := .permission, who := "U.S. financial institution", what := "debit blocked account for normal service charges owed it", quote := "is authorized to debit any blocked account" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.505», "b", some 1⟩, rules := [{ kind := .definition, who := "normal service charges", what := "specified charges for interest, communications, postage, custody, and similar fees", refs := [⟨UsLaw.Cfr.T31.«s562.505», "a", some 0⟩], quote := "the term normal service charges shall include" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s562_506 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.506»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.506», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "provide specified legal services to or for blocked persons", cond := ["receipts of payment and reimbursement are specifically licensed"], refs := [⟨UsLaw.Cfr.T31.«s562.506», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s562.506», "a/2", some 2⟩, ⟨UsLaw.Cfr.T31.«s562.506», "a/3", some 3⟩, ⟨UsLaw.Cfr.T31.«s562.506», "a/4", some 4⟩, ⟨UsLaw.Cfr.T31.«s562.506», "a/5", some 5⟩], quote := "The provision of the following legal services" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.506», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.506», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.506», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.506», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.506», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.506», "b", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "provide other legal services to blocked persons", exc := ["authorized by specific license"], quote := "The provision of any other legal services" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.506», "c", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "enter settlement or enforce judgment transferring blocked property", exc := ["licensed pursuant to this part"], refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩], quote := "Entry into a settlement agreement or the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s562_507 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.507»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.507», "", none⟩, rules := [{ kind := .permission, who := "person", what := "provide nonscheduled emergency medical services in US to blocked persons", cond := ["receipt of payment is specifically licensed"], refs := [⟨UsLaw.Cfr.T31.«s562.201», "", none⟩], quote := "provision of nonscheduled emergency medical services in" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_508 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.508»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.508», "", none⟩, rules := [{ kind := .permission, who := "employees, grantees, or contractors of United States Government", what := "conduct official business of the United States Government", quote := "transactions prohibited by this part that are for" }] }],
-    worded := [none] }
-
-noncomputable def c_s562_509 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.509»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.509», "", none⟩, rules := [{ kind := .permission, who := "employees, grantees, or contractors of specified international entities", what := "conduct official business of specified international entities", refs := [⟨UsLaw.Cfr.T31.«s562.509», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s562.509», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s562.509», "c", some 2⟩, ⟨UsLaw.Cfr.T31.«s562.509», "d", some 3⟩, ⟨UsLaw.Cfr.T31.«s562.509», "e", some 4⟩], quote := "transactions prohibited by this part that are for" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.509», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.509», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.509», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.509», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.509», "e", some 4⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s558.511», "", none⟩, rules := [{ kind := .permission, who := "employees, grantees, or contractors of specified international organizations", what := "may conduct official business of specified international entities", refs := [⟨UsLaw.Cfr.T31.«s558.511», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s558.511», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s558.511», "c", some 2⟩, ⟨UsLaw.Cfr.T31.«s558.511», "d", some 3⟩, ⟨UsLaw.Cfr.T31.«s558.511», "e", some 4⟩], quote := "official business of the following entities" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.511», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.511», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.511», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.511», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.511», "e", some 4⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s562_510 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.510»,
+noncomputable def c_s558_512 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s558.512»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.510», "a", some 0⟩, rules := [{ kind := .permission, who := "nongovernmental organization", what := "engage in transactions ordinarily incident and necessary to specified activities", exc := ["c", "NGO is a blocked person"], refs := [⟨UsLaw.Cfr.T31.«s562.510», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s562.510», "c", some 8⟩], quote := "transactions prohibited by this part that are ordinarily" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.510», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.510», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.510», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.510», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.510», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.510», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.510», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.510», "c", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "transfer funds intended for blocked beneficiary under this section", exc := ["paying taxes, fees, duties, or public utility services"], refs := [⟨UsLaw.Cfr.T31.«s562.510», "a", some 0⟩], quote := "This section does not authorize funds transfers" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.510», "d", some 9⟩, rules := [{ kind := .power, who := "Office of Foreign Assets Control", what := "issue specific licenses for activities directly benefiting civilian population", quote := "Specific licenses may be issued on a case-by-case" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s558.512», "a", some 0⟩, rules := [{ kind := .permission, who := "nongovernmental organization", what := "may conduct transactions incident to specified activities", exc := ["blocked pursuant to this part", "barred under (c)"], refs := [⟨UsLaw.Cfr.T31.«s558.512», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s558.512», "c", some 8⟩], quote := "nongovernmental organization are authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.512», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.512», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.512», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.512», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.512», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.512», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.512», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.512», "c", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "must not transfer funds intended for blocked beneficiary", exc := ["paying taxes, fees, permits, licenses, or utilities"], quote := "does not authorize funds transfers initiated" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.512», "d", some 9⟩, rules := [{ kind := .power, who := "OFAC", what := "may issue specific licenses for other civilian-benefiting activities", quote := "Specific licenses may be issued on a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s562_511 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s562.511»,
+noncomputable def c_s558_513 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s558.513»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s562.511», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "provide agricultural commodities, medicine, or medical devices to blocked individual", cond := ["items consistent with personal, non-commercial use"], refs := [⟨UsLaw.Cfr.T31.«s562.511», "b/1", some 2⟩, ⟨UsLaw.Cfr.T31.«s562.511», "b/2", some 9⟩, ⟨UsLaw.Cfr.T31.«s562.511», "b/3", some 10⟩], quote := "All transactions prohibited by this part that are" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.511», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.511», "b/1", some 2⟩, rules := [{ kind := .definition, who := "agricultural commodities", what := "products meeting 7 U.S.C. 5602 definition and intended for specified uses", refs := [⟨UsLaw.Cfr.T31.«s562.511», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T31.«s562.511», "b/1/ii/A", some 5⟩, ⟨UsLaw.Cfr.T31.«s562.511», "b/1/ii/B", some 6⟩, ⟨UsLaw.Cfr.T31.«s562.511», "b/1/ii/C", some 7⟩, ⟨UsLaw.Cfr.T31.«s562.511», "b/1/ii/D", some 8⟩, ⟨UsLaw.Usc.T7.«s5602», "", none⟩], quote := "agricultural commodities are" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.511», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.511», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.511», "b/1/ii/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.511», "b/1/ii/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.511», "b/1/ii/C", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.511», "b/1/ii/D", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.511», "b/2", some 9⟩, rules := [{ kind := .definition, who := "medicine", what := "item falling within definition of drug in 21 U.S.C. 321", refs := [⟨UsLaw.Usc.T21.«s321», "", none⟩], quote := "medicine is an item that falls within" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s562.511», "b/3", some 10⟩, rules := [{ kind := .definition, who := "medical devices", what := "item falling within definition of device in 21 U.S.C. 321", refs := [⟨UsLaw.Usc.T21.«s321», "", none⟩], quote := "a medical device is an item that" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s558.513», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "may provide agricultural commodities, medicine, or medical devices", cond := ["quantities consistent with personal, non-commercial use"], refs := [⟨UsLaw.Cfr.T31.«s558.513», "b/1", some 2⟩, ⟨UsLaw.Cfr.T31.«s558.513», "b/2", some 9⟩, ⟨UsLaw.Cfr.T31.«s558.513», "b/3", some 10⟩], quote := "are authorized are authorized, provided the items" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.513», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.513», "b/1", some 2⟩, rules := [{ kind := .definition, who := "agricultural commodities", what := "defined under 7 U.S.C. 5602 for food, feed, fertilizer", refs := [⟨UsLaw.Usc.T7.«s5602», "", none⟩], quote := "Agricultural commodities. For the purposes of this" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.513», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.513», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.513», "b/1/ii/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.513», "b/1/ii/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.513», "b/1/ii/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.513», "b/1/ii/D", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.513», "b/2", some 9⟩, rules := [{ kind := .definition, who := "medicine", what := "item falling within definition of drug in 21 U.S.C. 321", refs := [⟨UsLaw.Usc.T21.«s321», "", none⟩], quote := "Medicine. For the purposes of this section" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s558.513», "b/3", some 10⟩, rules := [{ kind := .definition, who := "medical devices", what := "item falling within definition of device in 21 U.S.C. 321", refs := [⟨UsLaw.Usc.T21.«s321», "", none⟩], quote := "Medical devices. For the purposes of this" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s566_102 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.102»,
+noncomputable def c_s56_1 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s56.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.102», "", none⟩, rules := [{ kind := .effect, who := "recordkeeping and reporting requirements", what := "considered requirements arising pursuant to part 566", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s56.1», "", none⟩, rules := [{ kind := .duty, who := "General Services Administration", what := "conduct periodic sales of silver under competitive bidding procedures", refs := [⟨UsLaw.Cfr.T31.«s56.1», "", none⟩], quote := "General Services Administration, as agent for the Treasury" }] }],
     worded := [none] }
 
-noncomputable def c_s566_103 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.103»,
+noncomputable def c_s56_2 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s56.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.103», "", none⟩, rules := [{ kind := .other, who := "license and administrative procedures", what := "governed by part 501 subpart E", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s56.2», "", none⟩, rules := [{ kind := .effect, who := "sales price", what := "prices offered through competitive bidding and accepted by GSA", refs := [⟨UsLaw.Cfr.T31.«s56.2», "", none⟩, ⟨UsLaw.Cfr.T31.«s56.1», "", none⟩], quote := "Sales of silver will be at prices offered" }] }],
     worded := [none] }
 
-noncomputable def c_s566_104 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.104»,
+noncomputable def c_s560_101 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.104», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "not conduct or sponsor collection of information lacking valid OMB control number", quote := "" },
-        { kind := .exemption, who := "any person", what := "need not respond to collection lacking valid OMB control number", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s560.101», "", none⟩, rules := [{ kind := .effect, who := "this part", what := "is separate and independent from other parts of chapter", quote := "separate from, and independent of, the other" }] }],
     worded := [none] }
 
-noncomputable def c_s566_105 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.105»,
+noncomputable def c_s560_102 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.105», "a", some 0⟩, rules := [{ kind := .procedure, who := "person", what := "see part 505 subpart D for penalties and findings", quote := "see part 505, subpart D" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.105», "b", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "subject to civil penalty under 50 U.S.C. 1705(b)", cond := ["violates, attempts, conspires, or causes violation of part"], refs := [⟨UsLaw.Usc.T50.«s1705», "b", some 1⟩], quote := "civil penalty not to exceed the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.105», "c", some 2⟩, rules := [{ kind := .penalty, who := "person", what := "fined not more than $1,000,000 or imprisoned up to 20 years", cond := ["willfully commits, attempts, or conspires violation"], amt := "$1,000,000; 20 years", quote := "fined not more than $1,000,000" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.105», "d", some 3⟩, rules := [{ kind := .effect, who := "violation", what := "may also be subject to other applicable laws", quote := "subject to other applicable laws" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s566_106 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.106»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.106», "", none⟩, rules := [{ kind := .power, who := "Director of OFAC or delegate", what := "may take any action authorized under HIFPA", quote := "may be taken by the Director" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s560.102», "", none⟩, rules := [{ kind := .duty, who := "person", what := "comply with recordkeeping and reporting requirements of part 501", quote := "Recordkeeping and reporting requirements imposed by part" }] }],
     worded := [none] }
 
-noncomputable def c_s566_201 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.201»,
+noncomputable def c_s560_103 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.201», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "may impose strict conditions or prohibit accounts", cond := ["foreign financial institution engages in specified activities"], refs := [⟨UsLaw.Cfr.T31.«s566.201», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s566.201», "b", some 5⟩, ⟨UsLaw.Cfr.T31.«s566.201», "c", some 11⟩], quote := "may, as set forth in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.201», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.201», "a/1", some 1⟩, rules := [{ kind := .definition, who := "foreign financial institution", what := "facilitates significant transactions for Hizballah", refs := [⟨UsLaw.Cfr.T31.«s566.311», "", none⟩], quote := "Facilitates a significant transaction or transactions" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.201», "a/2", some 2⟩, rules := [{ kind := .definition, who := "foreign financial institution", what := "facilitates significant transactions of specified SDN List person", refs := [⟨UsLaw.Usc.T50.«s1701», "", none⟩], quote := "Facilitates a significant transaction or transactions of" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.201», "a/3", some 3⟩, rules := [{ kind := .definition, who := "foreign financial institution", what := "engages in money laundering to carry out specified activity", refs := [⟨UsLaw.Cfr.T31.«s566.201», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s566.201», "a/2", some 2⟩], quote := "Engages in money laundering to carry" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.201», "a/4", some 4⟩, rules := [{ kind := .definition, who := "foreign financial institution", what := "facilitates transactions or provides services for specified activity", refs := [⟨UsLaw.Cfr.T31.«s566.201», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s566.201», "a/2", some 2⟩, ⟨UsLaw.Cfr.T31.«s566.201», "a/3", some 3⟩], quote := "Facilitates a significant transaction or transactions or" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.201», "b", some 5⟩, rules := [{ kind := .prohibition, who := "U.S. financial institution", what := "must not open or maintain account inconsistently with strict conditions", exc := ["authorized pursuant to this part"], refs := [⟨UsLaw.Cfr.T31.«s566.201», "a", some 0⟩], quote := "shall not open or maintain a" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.201», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.201», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.201», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.201», "b/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.201», "b/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.201», "c", some 11⟩, rules := [{ kind := .prohibition, who := "U.S. financial institution", what := "must not open or maintain account if prohibited", exc := ["authorized pursuant to this part"], refs := [⟨UsLaw.Cfr.T31.«s566.201», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s566.201», "b", some 5⟩], quote := "shall not open or maintain a" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T31.«s560.103», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "follow license application and procedural rules in part 501", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "For license application procedures and procedures relating" }] }],
+    worded := [none] }
 
-noncomputable def c_s566_202 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.202»,
+noncomputable def c_s560_104 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.104»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.202», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "must not evade, avoid, cause, or attempt violation", when := "on or after effective date", quote := "Any transaction on or after the effective" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.202», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "must not form conspiracy to violate part prohibitions", quote := "Any conspiracy formed to violate any" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s560.104», "", none⟩, rules := [{ kind := .effect, who := "agency", what := "cannot conduct information collection without valid OMB control number", refs := [⟨UsLaw.Cfr.T31.«s501.901», "", none⟩, ⟨UsLaw.Usc.T44.«s3507», "", none⟩], quote := "displays a valid control number assigned by" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_105 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.105», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "subject to penalties in part 505 subpart D", quote := "see part 505, subpart D" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.105», "b", some 1⟩, rules := [{ kind := .penalty, who := "United States person", what := "civil penalty up to IEEPA section 206 limit", cond := ["owned foreign entity violates or attempts violation"], exc := ["divested or terminated business by February 6, 2013"], refs := [⟨UsLaw.Cfr.T31.«s560.215», "", none⟩], quote := "civil penalty not to exceed the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.105», "c", some 2⟩, rules := [{ kind := .duty, who := "United States government", what := "detain unlawful import and export shipments related to Iran", refs := [⟨UsLaw.Cfr.T31.«s560.201», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.204», "", none⟩], quote := "shall be detained. No such import, export" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.105», "d", some 3⟩, rules := [{ kind := .penalty, who := "U.S. person", what := "fine under title 18 or imprisonment up to 10 years", cond := ["knowingly engages in financial transaction with terrorist state"], refs := [⟨UsLaw.Usc.T18.«s2332d», "", none⟩], quote := "fined under title 18, United States" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.105», "e", some 4⟩, rules := [{ kind := .effect, who := "violator", what := "may be subject to other applicable laws", quote := "also be subject to other applicable laws" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s560_106 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.106», "", none⟩, rules := [{ kind := .power, who := "Director of OFAC", what := "may take any action authorized to Secretary under listed E.O.s", quote := "may be taken by the Director of" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_201 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.201», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "must not import Iranian-origin goods or services into U.S.", exc := ["authorized by this part", "informational materials under IEEPA"], refs := [⟨UsLaw.Usc.T50.«s1702», "b/3", some 13⟩], quote := "importation into the United States of any" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_203 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.203», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "must not evade, avoid, cause, or attempt prohibited transactions", quote := "evades or avoids, has the purpose of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.203», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "must not conspire to violate prohibitions of this part", quote := "conspiracy formed to violate any of the" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s566_203 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.203»,
+noncomputable def c_s560_204 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.204»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.203», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.203», "a", some 0⟩, rules := [{ kind := .exemption, who := "United States", what := "sanctions not imposed for authorized intelligence, enforcement, security activities", refs := [⟨UsLaw.Cfr.T31.«s566.201», "", none⟩], quote := "Any authorized intelligence, law enforcement, or" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.203», "b", some 1⟩, rules := [{ kind := .exemption, who := "person", what := "sanctions not imposed for transactions complying with specified treaties", refs := [⟨UsLaw.Cfr.T31.«s566.201», "", none⟩], quote := "Any transaction necessary to comply with" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s560.204», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "must not export, reexport, sell, or supply goods or services to Iran", exc := ["authorized pursuant to this part"], refs := [⟨UsLaw.Cfr.T31.«s560.204», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.204», "b", some 1⟩], quote := "exportation, reexportation, sale, or supply" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.204», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.204», "b", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s566_300 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.300»,
+noncomputable def c_s560_205 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.205»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.300», "", none⟩, rules := [{ kind := .effect, who := "definitions in this subpart", what := "apply throughout this entire part", quote := "apply throughout the entire part" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T31.«s560.205», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person other than a United States person", what := "not reexport US-origin goods, tech, or services to Iran", cond := ["a/1", "a/2"], exc := ["b"], refs := [⟨UsLaw.Cfr.T31.«s560.205», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.205», "a/2", some 2⟩, ⟨UsLaw.Cfr.T31.«s560.205», "b", some 3⟩], quote := "the reexportation from a third country" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.205», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.205», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.205», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.205», "b/1", some 4⟩, rules := [{ kind := .exemption, who := "goods or technology", what := "exempt from paragraph (a) reexport prohibitions", cond := ["substantially transformed into foreign product outside US"], refs := [⟨UsLaw.Cfr.T31.«s560.205», "a", some 0⟩], quote := "Substantially transformed into a foreign-made product" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.205», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "goods or technology", what := "exempt from paragraph (a) reexport prohibitions", cond := ["incorporated outside US and under 10 percent total value"], amt := "< 10%", refs := [⟨UsLaw.Cfr.T31.«s560.205», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.205», "a/2", some 2⟩], quote := "constitutes less than 10 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.205», "c", some 6⟩, rules := [{ kind := .other, who := "person", what := "note that other sections govern reexportation by US persons", refs := [⟨UsLaw.Cfr.T31.«s560.204», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.206», "", none⟩], quote := "Reexportation by United States persons or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s566_301 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.301»,
+noncomputable def c_s560_206 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.206»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.301», "", none⟩, rules := [{ kind := .definition, who := "agent", what := "includes entity established to conduct transactions concealing person's identity", quote := "includes an entity established by a" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_302 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.302»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.302», "", none⟩, rules := [{ kind := .definition, who := "correspondent account", what := "account established to receive deposits, make payments, handle transactions", quote := "means an account established to receive" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_303 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.303»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.303», "", none⟩, rules := [{ kind := .definition, who := "covered financial institution", what := "registered broker-dealer, FCM, introducing broker, or mutual fund", exc := ["registered pursuant to specified exception sections"], refs := [⟨UsLaw.Usc.T15.«s78a», "", none⟩, ⟨UsLaw.Usc.T7.«s1», "", none⟩], quote := "means a broker or dealer in" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_304 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.304»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.304», "", none⟩, rules := [{ kind := .definition, who := "effective date", what := "earlier date U.S. financial institution receives notice", refs := [⟨UsLaw.Cfr.T31.«s566.201», "", none⟩], quote := "is the earlier of the date" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_305 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.305», "", none⟩, rules := [{ kind := .definition, who := "entity", what := "partnership, association, trust, joint venture, corporation, or organization", quote := "means a partnership, association, trust" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_306 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.306»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "a", some 0⟩, rules := [{ kind := .definition, who := "financial institution", what := "insured bank under 12 U.S.C. 1813(h)", refs := [⟨UsLaw.Usc.T12.«s1813», "h", some 33⟩], quote := "An insured bank (as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "b", some 1⟩, rules := [{ kind := .definition, who := "financial institution", what := "commercial bank or trust company", quote := "A commercial bank or trust company" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "c", some 2⟩, rules := [{ kind := .definition, who := "financial institution", what := "private banker", quote := "A private banker" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "d", some 3⟩, rules := [{ kind := .definition, who := "financial institution", what := "agency or branch of foreign bank in United States", scope := "United States", quote := "An agency or branch of a" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "e", some 4⟩, rules := [{ kind := .definition, who := "financial institution", what := "credit union", quote := "Any credit union" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "f", some 5⟩, rules := [{ kind := .definition, who := "financial institution", what := "thrift institution", quote := "A thrift institution" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "g", some 6⟩, rules := [{ kind := .definition, who := "financial institution", what := "registered broker or dealer under 1934 Act", refs := [⟨UsLaw.Usc.T15.«s78a», "", none⟩], quote := "A broker or dealer registered with" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "h", some 7⟩, rules := [{ kind := .definition, who := "financial institution", what := "broker or dealer in securities or commodities", quote := "A broker or dealer in securities" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "i", some 8⟩, rules := [{ kind := .definition, who := "financial institution", what := "investment banker or investment company", quote := "An investment banker or investment company" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "j", some 9⟩, rules := [{ kind := .definition, who := "financial institution", what := "currency exchange", quote := "A currency exchange" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "k", some 10⟩, rules := [{ kind := .definition, who := "financial institution", what := "issuer, redeemer, or cashier of checks or money orders", quote := "An issuer, redeemer, or cashier" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "l", some 11⟩, rules := [{ kind := .definition, who := "financial institution", what := "insurance company", quote := "An insurance company" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "m", some 12⟩, rules := [{ kind := .definition, who := "financial institution", what := "dealer in precious metals, stones, or jewels", quote := "A dealer in precious metals, stones" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "n", some 13⟩, rules := [{ kind := .definition, who := "financial institution", what := "loan or finance company", quote := "A loan or finance company" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "o", some 14⟩, rules := [{ kind := .definition, who := "financial institution", what := "licensed money sender or funds transmission business", quote := "A licensed sender of money or" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "p", some 15⟩, rules := [{ kind := .definition, who := "financial institution", what := "business engaged in vehicle sales", quote := "A business engaged in vehicle sales" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "q", some 16⟩, rules := [{ kind := .definition, who := "financial institution", what := "business engaged in activity Secretary determines similar by regulation", quote := "Any business or agency which engages" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.306», "r", some 17⟩, rules := [{ kind := .definition, who := "financial institution", what := "business designated by Secretary with useful cash transactions", quote := "Any other business designated by the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s566_307 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.307»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.307», "", none⟩, rules := [{ kind := .definition, who := "financial services", what := "includes loans, transfers, accounts, insurance, investments, and foreign exchange", quote := "includes loans, transfers, accounts, insurance" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_308 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.308»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.308», "", none⟩, rules := [{ kind := .definition, who := "financial transaction", what := "any transfer of value involving a financial institution", quote := "means any transfer of value involving" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_309 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.309»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.309», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.309», "a/1", some 1⟩, rules := [{ kind := .definition, who := "foreign financial institution", what := "foreign bank", quote := "A foreign bank" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.309», "a/2", some 2⟩, rules := [{ kind := .definition, who := "foreign financial institution", what := "branch or office outside US of covered financial institution", scope := "outside the United States", refs := [⟨UsLaw.Cfr.T31.«s566.303», "", none⟩], quote := "Any branch or office located outside" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.309», "a/3", some 3⟩, rules := [{ kind := .definition, who := "foreign financial institution", what := "foreign entity that would be covered financial institution in US", refs := [⟨UsLaw.Cfr.T31.«s566.303», "", none⟩], quote := "Any other person organized under foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.309», "a/4", some 4⟩, rules := [{ kind := .definition, who := "foreign financial institution", what := "foreign entity dealer in foreign exchange or money transmitter", refs := [⟨UsLaw.Cfr.T31.«s566.309», "b", some 5⟩], quote := "Any person organized under foreign law" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.309», "b", some 5⟩, rules := [{ kind := .effect, who := "person", what := "not engaged in business if transactions merely incidental", refs := [⟨UsLaw.Cfr.T31.«s566.309», "a/4", some 4⟩], quote := "merely incidental to the person's business" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s566_310 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.310», "", none⟩, rules := [{ kind := .definition, who := "HIFPA", what := "Hizballah International Financing Prevention Act of 2015", quote := "means the Hizballah International Financing Prevention" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_311 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.311»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.311», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.311», "a", some 0⟩, rules := [{ kind := .definition, who := "Hizballah", what := "entity designated as foreign terrorist organization under 8 U.S.C. 1189", refs := [⟨UsLaw.Usc.T8.«s1189», "", none⟩], quote := "The entity known as Hizballah and" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.311», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.311», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Hizballah", what := "person blocked under IEEPA and on SDN List as affiliate", refs := [⟨UsLaw.Cfr.T31.«s566.311», "b/2", some 3⟩, ⟨UsLaw.Usc.T50.«s1701», "", none⟩], quote := "The property and interests in property" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.311», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Hizballah", what := "person on SDN List as agent, instrumentality, or affiliate", refs := [⟨UsLaw.Cfr.T31.«s566.311», "b/1", some 2⟩], quote := "Who is identified on the Specially" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s566_312 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.312»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.312», "", none⟩, rules := [{ kind := .definition, who := "knowingly", what := "actual knowledge, or should have known", quote := "actual knowledge, or should have known" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_313 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.313»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.313», "a", some 0⟩, rules := [{ kind := .definition, who := "license", what := "license or authorization contained in or issued pursuant to part", exc := ["otherwise provided in this part"], quote := "means any license or authorization contained" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.313», "b", some 1⟩, rules := [{ kind := .definition, who := "general license", what := "license whose terms are in subpart E or OFAC website", quote := "means any license or authorization the" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.313», "c", some 2⟩, rules := [{ kind := .definition, who := "specific license", what := "license issued pursuant to part not in subpart E/website", quote := "means any license or authorization issued" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s566_314 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.314»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.314», "", none⟩, rules := [{ kind := .definition, who := "money laundering", what := "movement of illicit cash proceeds into, out of, or through", quote := "includes the movement of illicit cash" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_315 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.315»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.315», "", none⟩, rules := [{ kind := .definition, who := "OFAC", what := "Department of the Treasury's Office of Foreign Assets Control", quote := "means the Department of the Treasury's" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_316 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.316»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.316», "", none⟩, rules := [{ kind := .definition, who := "payable-through account", what := "account at depository institution permitting foreign customers banking activities", refs := [⟨UsLaw.Cfr.T31.«s566.318», "", none⟩], quote := "means an account, including a transaction" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_317 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.317»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.317», "", none⟩, rules := [{ kind := .definition, who := "person", what := "individual or entity", quote := "means an individual or entity" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_318 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.318»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.318», "", none⟩, rules := [{ kind := .definition, who := "transaction account", what := "deposit or account permitting withdrawals by negotiable instrument or transfer", quote := "means a deposit or account on" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_319 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.319»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.319», "", none⟩, rules := [{ kind := .definition, who := "United States", what := "United States, territories, possessions, and areas under its jurisdiction", scope := "United States", quote := "means the United States, its territories" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_320 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.320»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.320», "", none⟩, rules := [{ kind := .definition, who := "U.S. financial institution", what := "financial institution located in or organized under United States laws", scope := "United States", quote := "means a financial institution located in" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_401 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.401», "", none⟩, rules := [{ kind := .effect, who := "reference", what := "refers to provision, appendix, or directive as currently amended", exc := ["otherwise provided in this part"], quote := "refers to the same as currently" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_402 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.402», "", none⟩, rules := [{ kind := .effect, who := "amendment, modification, or revocation", what := "does not affect prior acts, proceedings, liabilities, or penalties", exc := ["otherwise specifically provided"], quote := "does not affect any act done" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_403 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.403»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.403», "", none⟩, rules := [{ kind := .definition, who := "facilitate", what := "provision of assistance by foreign financial institution for specified efforts", refs := [⟨UsLaw.Cfr.T31.«s566.201», "", none⟩], quote := "refers to the provision of assistance" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_404 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.404»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.404», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "may consider totality of circumstances in determining transaction significance", refs := [⟨UsLaw.Cfr.T31.«s566.201», "a", some 0⟩], quote := "may consider the totality of the" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.404», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.404», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.404», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.404», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.404», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.404», "e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.404», "e/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.404», "e/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.404», "f", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.404», "g", some 10⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s566_501 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.501»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.501», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "see part 501 subpart E for licensing procedures", quote := "see part 501, subpart E" }] }],
-    worded := [none] }
-
-noncomputable def c_s566_502 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.502»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.502», "a", some 0⟩, rules := [{ kind := .effect, who := "license or authorization", what := "does not authorize or validate transactions effected prior to issuance", exc := ["specifically provided in license or authorization"], quote := "authorizes or validates any transaction or" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.502», "b", some 1⟩, rules := [{ kind := .effect, who := "regulation, ruling, instruction, or license", what := "authorizes transaction only if issued by OFAC and refers specifically", quote := "No regulation, ruling, instruction, or license" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.502», "c", some 2⟩, rules := [{ kind := .effect, who := "regulation, ruling, instruction, or license", what := "removes prohibition only to extent stated without creating property rights", exc := ["regulation, ruling, instruction, or license specifies"], quote := "has the effect of removing a" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.502», "d", some 3⟩, rules := [{ kind := .effect, who := "part", what := "does not supersede other laws or relieve licensing requirements", quote := "Nothing contained in this part shall" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s560.206», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.206», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "United States person", what := "not engage in trade-related transactions regarding Iranian-origin items", quote := "no United States person, wherever located" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.206», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "United States person", what := "not engage in transactions for supply to Iran", quote := "Goods, technology, or services for exportation" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.206», "b", some 3⟩, rules := [{ kind := .definition, who := "transaction or dealing", what := "includes purchasing, selling, transporting, swapping, brokering, approving, financing, facilitating, or guaranteeing", refs := [⟨UsLaw.Cfr.T31.«s560.206», "a", some 0⟩], quote := "includes but is not limited to" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s566_503 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.503»,
+noncomputable def c_s560_207 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.207»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.503», "", none⟩, rules := [{ kind := .power, who := "OFAC", what := "may exclude persons or property from license applicability", quote := "reserves the right to exclude any" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s560.207», "", none⟩, rules := [{ kind := .prohibition, who := "United States person", what := "not make new investment in Iran or Iranian-owned property", quote := "any new investment by a United States" }] }],
     worded := [none] }
 
-noncomputable def c_s566_504 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s566.504»,
+noncomputable def c_s560_208 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.208»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s566.504», "a", some 0⟩, rules := [{ kind := .permission, who := "U.S. financial institution", what := "authorized to execute transactions closing account and transfer funds", when := "during 10-day period from effective date", refs := [⟨UsLaw.Cfr.T31.«s566.201», "c", some 11⟩, ⟨UsLaw.Cfr.T31.«s566.504», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s566.504», "a/2", some 2⟩], quote := "U.S. financial institutions that maintain correspondent" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.504», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.504», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.504», "b", some 3⟩, rules := [{ kind := .duty, who := "U.S. financial institution", what := "must file account closing report with OFAC", when := "within 30 days of closure", quote := "A report must be filed with" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.504», "c", some 4⟩, rules := [{ kind := .power, who := "OFAC", what := "may issue specific licenses on case-by-case basis", refs := [⟨UsLaw.Cfr.T31.«s566.504», "a", some 0⟩], quote := "Specific licenses may be issued on" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s566.504», "d", some 5⟩, rules := [{ kind := .prohibition, who := "U.S. financial institution", what := "must not open account for foreign institution on CAPTA List", quote := "Nothing in this section authorizes the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s569_101 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s569.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s569.101», "", none⟩, rules := [{ kind := .effect, who := "OFAC", what := "parts 501 and 505 apply to this part", quote := "both of which apply to this part" },
-        { kind := .effect, who := "actions under parts 501 and 505", what := "deemed actions taken pursuant to this part", quote := "considered actions taken pursuant to this part" },
-        { kind := .effect, who := "license under other chapter parts", what := "does not authorize transactions prohibited by this part", quote := "No license or authorization contained in" },
-        { kind := .effect, who := "license under other laws", what := "does not authorize transactions prohibited by this part", quote := "No license or authorization contained in or issued pursuant to any other" },
-        { kind := .effect, who := "license under this part", what := "does not relieve compliance with other applicable laws", quote := "No license or authorization contained in or issued pursuant to this part relieves" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s560.208», "", none⟩, rules := [{ kind := .prohibition, who := "United States person", what := "not approve, finance, facilitate, or guarantee prohibited foreign transaction", quote := "no United States person, wherever located" }] }],
     worded := [none] }
 
-noncomputable def c_s569_102 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s569.102»,
+noncomputable def c_s560_209 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.209»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s569.102», "", none⟩, rules := [{ kind := .effect, who := "recordkeeping and reporting requirements", what := "deemed requirements arising pursuant to this part", quote := "considered requirements arising pursuant to this part" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T31.«s560.209», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.209», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.209», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "United States person", what := "not enter, perform, or approve management contract for Iranian petroleum", refs := [⟨UsLaw.Cfr.T31.«s560.209», "", none⟩], quote := "A contract that includes overall supervision" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.209», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "United States person", what := "not enter, perform, or approve guaranty of Iranian petroleum management", refs := [⟨UsLaw.Cfr.T31.«s560.209», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.209», "a/1", some 1⟩], quote := "A guaranty of another person's performance" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.209», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.209», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "United States person", what := "not enter, perform, or approve financing contract for Iranian petroleum", refs := [⟨UsLaw.Cfr.T31.«s560.209», "", none⟩], quote := "A contract for the financing of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.209», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "United States person", what := "not enter, perform, or approve guaranty of Iranian petroleum financing", refs := [⟨UsLaw.Cfr.T31.«s560.209», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.209», "b/1", some 4⟩], quote := "A guaranty of another person's performance" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s569_103 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s569.103»,
+noncomputable def c_s560_210 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.210»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s569.103», "", none⟩, rules := [{ kind := .procedure, who := "interested person", what := "license, rulemaking, and FOIA procedures governed by part 501 subpart E", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "see part 501, subpart E" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T31.«s560.210», "a", some 0⟩, rules := [{ kind := .exemption, who := "personal communication", what := "exempt from part prohibitions if not transferring value", quote := "do not apply to any postal" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.210», "b", some 1⟩, rules := [{ kind := .exemption, who := "United States person", what := "exempt from §§ 560.204 and 560.206 for humanitarian donations", refs := [⟨UsLaw.Cfr.T31.«s560.204», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.206», "", none⟩], quote := "do not apply to donations by" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.210», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "information or informational materials", what := "exempt from part prohibitions for import and export", refs := [⟨UsLaw.Cfr.T31.«s560.315», "", none⟩], quote := "do not apply to the importation" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.210», "c/2", some 4⟩, rules := [{ kind := .effect, who := "transaction", what := "non-exempt if materials not existing, or altered, or marketing services", refs := [⟨UsLaw.Cfr.T31.«s560.210», "c/1", some 3⟩], quote := "This section does not exempt from" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.210», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "not export transmission items or capacity to Iran or blocked persons", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "The exportation of such items or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.210», "d", some 6⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from part prohibitions for travel-related transactions", quote := "do not apply to transactions ordinarily" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.210», "e", some 7⟩, rules := [{ kind := .exemption, who := "employee, grantee, or contractor", what := "exempt from specified § 560.211 prohibitions for Federal official business", refs := [⟨UsLaw.Cfr.T31.«s560.211», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.211», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.211», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T31.«s560.211», "c/1/ii", some 5⟩], quote := "do not apply to transactions for" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.210», "f", some 8⟩, rules := [{ kind := .exemption, who := "Government of Iran", what := "exempt from § 560.211 for property subject to EO 12281 directives", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "do not apply to property and" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.210», "g", some 9⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from § 560.211(c)(1)(iii) for agricultural, food, or medicine transactions", refs := [⟨UsLaw.Cfr.T31.«s560.211», "c/1/iii", some 8⟩], quote := "do not apply with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.210», "h", some 10⟩, rules := [{ kind := .exemption, who := "employee, grantee, or contractor", what := "exempt from § 560.211(c)(1)(iii) for United Nations official business", refs := [⟨UsLaw.Cfr.T31.«s560.211», "c/1/iii", some 8⟩], quote := "do not apply to transactions for" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s569_104 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s569.104»,
+noncomputable def c_s560_211 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.211»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s569.104», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "must not conduct collection without valid OMB control number", refs := [⟨UsLaw.Usc.T44.«s3507», "", none⟩, ⟨UsLaw.Cfr.T31.«s501.901», "", none⟩], quote := "An agency may not conduct or sponsor" },
-        { kind := .exemption, who := "person", what := "need not respond to collection lacking valid OMB control number", refs := [⟨UsLaw.Usc.T44.«s3507», "", none⟩, ⟨UsLaw.Cfr.T31.«s501.901», "", none⟩], quote := "person is not required to respond to" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not deal in blocked Government of Iran property", quote := "are blocked and may not be" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not deal in blocked Iranian financial institution property", quote := "are blocked and may not be" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "c/1/i", some 4⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "determine owned, controlled, or acting for blocked persons", refs := [⟨UsLaw.Cfr.T31.«s560.211», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.211», "b", some 1⟩], quote := "Any person determined by the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "c/1/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "c/1/ii/A", some 6⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "determine persons materially assisting Iranian banknote or metal acquisitions", when := "on or after August 7, 2018", quote := "Any person determined by the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "c/1/ii/B", some 7⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "determine persons materially assisting NIOC, NICO, or Central Bank", when := "on or after November 5, 2018", quote := "Any person determined by the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "c/1/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "c/1/iii/A", some 9⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "determine sectors of the Iranian economy", quote := "as may be determined by the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "c/1/iii/B", some 10⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "determine persons engaging in significant sector-related transactions", when := "on or after January 10, 2020", refs := [⟨UsLaw.Cfr.T31.«s560.211», "c/1/iii/A", some 9⟩], quote := "Any person determined by the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "c/1/iii/C", some 11⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "determine persons materially assisting persons blocked under paragraph (c)(1)(iii)", refs := [⟨UsLaw.Cfr.T31.«s560.211», "c/1/iii", some 8⟩], quote := "Any person determined by the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "c/1/iii/D", some 12⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "determine persons owned, controlled, or acting for paragraph (c)(1)(iii) blocked persons", refs := [⟨UsLaw.Cfr.T31.«s560.211», "c/1/iii", some 8⟩], quote := "Any person determined by the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "c/2", some 13⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from paragraph (c)(1)(ii) for specified Azerbaijan natural gas project", cond := ["c/2/i", "c/2/ii", "c/2/iii"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T31.«s560.211», "c/2/i", some 14⟩, ⟨UsLaw.Cfr.T31.«s560.211», "c/2/ii", some 15⟩, ⟨UsLaw.Cfr.T31.«s560.211», "c/2/iii", some 16⟩], quote := "shall not apply with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "c/2/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "c/2/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "c/2/iii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "d", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "d/1", some 18⟩, rules := [{ kind := .prohibition, who := "person", what := "not make contributions or provide funds, goods, or services to blocked persons", refs := [⟨UsLaw.Cfr.T31.«s560.211», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.211», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.211», "c/1", some 3⟩], quote := "The making of any contribution or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "d/2", some 19⟩, rules := [{ kind := .prohibition, who := "person", what := "not receive contributions, funds, goods, or services from blocked persons", refs := [⟨UsLaw.Cfr.T31.«s560.211», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.211», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.211», "c/1", some 3⟩], quote := "The receipt of any contribution or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "e", some 20⟩, rules := [{ kind := .prohibition, who := "person", what := "not deal in securities linked to blocked persons", quote := "any dealing in any security" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.211», "f", some 21⟩, rules := [{ kind := .effect, who := "prohibition", what := "prohibitions apply notwithstanding prior contracts or licenses unless authorized", refs := [⟨UsLaw.Cfr.T31.«s560.211», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.211», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.211», "c/1", some 3⟩], quote := "apply except to the extent transactions" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
-noncomputable def c_s569_105 : Coverage :=
-  { sec := UsLaw.Cfr.T31.«s569.105»,
+noncomputable def c_s560_212 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.212»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s569.105», "a", some 0⟩, rules := [{ kind := .effect, who := "violator", what := "penalties and findings of violation governed by part 505 subpart D", quote := "see part 505, subpart D" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s569.105», "b", some 1⟩, rules := [{ kind := .effect, who := "violator", what := "violations may also be subject to other applicable laws", quote := "may also be subject to other applicable" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s560.212», "a", some 0⟩, rules := [{ kind := .effect, who := "transfer violating part involving blocked property", what := "null and void and creates no rights or remedies", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "is null and void and shall" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.212», "b", some 1⟩, rules := [{ kind := .effect, who := "transfer before effective date", what := "no basis for assertion of rights without prior written notice", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "No transfer before the effective date" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.212», "c", some 2⟩, rules := [{ kind := .effect, who := "OFAC license or authorization", what := "validates transfer to extent valid but for this part", quote := "shall validate such transfer or make" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.212», "d", some 3⟩, rules := [{ kind := .exemption, who := "holder of property", what := "transfer not deemed null and void if requirements met", cond := ["d/1", "d/2", "d/3"], refs := [⟨UsLaw.Cfr.T31.«s560.212», "d/1", some 4⟩, ⟨UsLaw.Cfr.T31.«s560.212», "d/2", some 5⟩, ⟨UsLaw.Cfr.T31.«s560.212», "d/3", some 6⟩], quote := "shall not be deemed to be" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.212», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.212», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.212», "d/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.212», "d/3/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.212», "d/3/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.212», "d/3/iii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.212», "e", some 10⟩, rules := [{ kind := .effect, who := "judicial process", what := "null and void as to blocked property unless licensed", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "any attachment, judgment, decree, lien" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s560_213 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.213»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.213», "a", some 0⟩, rules := [{ kind := .duty, who := "U.S. person holding blocked funds", what := "hold or place funds in blocked US interest-bearing account", exc := ["e", "f"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.213», "e", some 8⟩, ⟨UsLaw.Cfr.T31.«s560.213», "f", some 9⟩], quote := "shall hold or place such funds" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.213», "b/1", some 2⟩, rules := [{ kind := .definition, who := "blocked interest-bearing account", what := "blocked account in Federally-insured institution or registered broker-dealer", refs := [⟨UsLaw.Cfr.T31.«s560.213», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T31.«s560.213», "b/1/ii", some 4⟩], quote := "blocked interest-bearing account means a blocked" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.213», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.213», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.213», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "not invest blocked funds in instruments exceeding 180-day maturity", refs := [⟨UsLaw.Cfr.T31.«s560.213», "a", some 0⟩], quote := "may not be invested in" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.213», "c", some 6⟩, rules := [{ kind := .definition, who := "commercially reasonable", what := "rate currently offered to depositors on comparable deposits", quote := "commercially reasonable if it is the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.213», "d", some 7⟩, rules := [{ kind := .duty, who := "account holder", what := "ensure account party name matches if interest credited separately", quote := "name of the account party on" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.213», "e", some 8⟩, rules := [{ kind := .permission, who := "holder of blocked funds", what := "continue holding instruments exceeding 180 days until maturity", cond := ["interest and proceeds paid into blocked interest-bearing account"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.213», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.213», "f", some 9⟩], quote := "may continue to be held until" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.213», "f", some 9⟩, rules := [{ kind := .permission, who := "holder of blocked funds", what := "continue holding foreign accounts or instruments earning commercially reasonable interest", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "may continue to be held in" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.213», "g", some 10⟩, rules := [{ kind := .effect, who := "holder of blocked property", what := "no affirmative duty to sell or liquidate blocked non-fund property", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "does not create an affirmative obligation" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.213», "h", some 11⟩, rules := [{ kind := .prohibition, who := "holder of blocked funds", what := "not provide immediate benefit to blocked person or facilitate collateral pledging", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "may not be held, invested" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s560_214 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.214»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.214», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator of blocked physical property", what := "bear maintenance expenses without using blocked funds", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "shall be the responsibility of the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.214», "b", some 1⟩, rules := [{ kind := .power, who := "Office of Foreign Assets Control", what := "sell or liquidate blocked property and deposit net proceeds", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "in the discretion of the Office" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s561_315, c_s561_316, c_s561_317, c_s561_318, c_s561_319, c_s561_320, c_s561_321, c_s561_322, c_s561_323, c_s561_324, c_s561_325, c_s561_326, c_s561_327, c_s561_328, c_s561_329, c_s561_330, c_s561_331, c_s561_332, c_s561_333, c_s561_334, c_s561_335, c_s561_336, c_s561_337, c_s561_401, c_s561_402, c_s561_403, c_s561_404, c_s561_405, c_s561_406, c_s561_407, c_s561_408, c_s561_501, c_s561_502, c_s561_503, c_s561_504, c_s561_505, c_s562_101, c_s562_102, c_s562_103, c_s562_104, c_s562_105, c_s562_106, c_s562_201, c_s562_202, c_s562_203, c_s562_301, c_s562_302, c_s562_303, c_s562_304, c_s562_305, c_s562_306, c_s562_307, c_s562_308, c_s562_309, c_s562_310, c_s562_311, c_s562_312, c_s562_313, c_s562_314, c_s562_315, c_s562_316, c_s562_317, c_s562_318, c_s562_402, c_s562_403, c_s562_404, c_s562_405, c_s562_406, c_s562_407, c_s562_503, c_s562_504, c_s562_505, c_s562_506, c_s562_507, c_s562_508, c_s562_509, c_s562_510, c_s562_511, c_s566_102, c_s566_103, c_s566_104, c_s566_105, c_s566_106, c_s566_201, c_s566_202, c_s566_203, c_s566_300, c_s566_301, c_s566_302, c_s566_303, c_s566_304, c_s566_305, c_s566_306, c_s566_307, c_s566_308, c_s566_309, c_s566_310, c_s566_311, c_s566_312, c_s566_313, c_s566_314, c_s566_315, c_s566_316, c_s566_317, c_s566_318, c_s566_319, c_s566_320, c_s566_401, c_s566_402, c_s566_403, c_s566_404, c_s566_501, c_s566_502, c_s566_503, c_s566_504, c_s569_101, c_s569_102, c_s569_103, c_s569_104, c_s569_105]
+noncomputable def c_s560_215 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.215»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.215», "a", some 0⟩, rules := [{ kind := .prohibition, who := "foreign entity owned or controlled by U.S. person", what := "not knowingly engage in transaction with Government of Iran or subject person", refs := [⟨UsLaw.Cfr.T31.«s560.215», "b/1", some 2⟩, ⟨UsLaw.Cfr.T31.«s560.215», "b/2", some 6⟩, ⟨UsLaw.Cfr.T31.«s560.215», "b/3", some 7⟩], quote := "is prohibited from knowingly engaging" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.215», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.215», "b/1/i", some 3⟩, rules := [{ kind := .definition, who := "owned or controlled", what := "holding 50 percent or greater equity interest by vote or value", amt := ">= 50%", refs := [⟨UsLaw.Cfr.T31.«s560.215», "a", some 0⟩], quote := "Holds a 50 percent or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.215», "b/1/ii", some 4⟩, rules := [{ kind := .definition, who := "owned or controlled", what := "holding a majority of seats on board of directors", refs := [⟨UsLaw.Cfr.T31.«s560.215», "a", some 0⟩], quote := "Holds a majority of seats on" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.215», "b/1/iii", some 5⟩, rules := [{ kind := .definition, who := "owned or controlled", what := "otherwise controlling actions, policies, or personnel decisions", refs := [⟨UsLaw.Cfr.T31.«s560.215», "a", some 0⟩], quote := "Otherwise controls the actions, policies" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.215», "b/2", some 6⟩, rules := [{ kind := .definition, who := "knowingly", what := "engaging in transaction with actual knowledge or reason to know", refs := [⟨UsLaw.Cfr.T31.«s560.215», "a", some 0⟩], quote := "knowingly means that the person engages" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.215», "b/3", some 7⟩, rules := [{ kind := .definition, who := "subject to the jurisdiction of the Government of Iran", what := "organized, ordinarily resident, or located in Iran, or owned thereby", refs := [⟨UsLaw.Cfr.T31.«s560.215», "a", some 0⟩], quote := "subject to the jurisdiction of the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.215», "c", some 8⟩, rules := [{ kind := .exemption, who := "entity owned or controlled by U.S. person", what := "exempt from paragraph (a) for specified Azerbaijan natural gas project", cond := ["c/1", "c/2", "c/3"], refs := [⟨UsLaw.Cfr.T31.«s560.215», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.215», "c/1", some 9⟩, ⟨UsLaw.Cfr.T31.«s560.215», "c/2", some 10⟩, ⟨UsLaw.Cfr.T31.«s560.215», "c/3", some 11⟩], quote := "does not apply to any activity" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.215», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.215», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.215», "c/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.215», "d", some 12⟩, rules := [{ kind := .exemption, who := "United States Government", what := "exempt from paragraph (a) for authorized intelligence activities", refs := [⟨UsLaw.Cfr.T31.«s560.215», "a", some 0⟩], quote := "does not apply to the authorized" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s560_301 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.301», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.301», "a", some 0⟩, rules := [{ kind := .definition, who := "effective date", what := "12:01 a.m. EDT August 20, 1997", refs := [⟨UsLaw.Cfr.T31.«s560.201», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.204», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.205», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.206», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.207», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.208», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.209», "", none⟩], quote := "12:01 a.m., Eastern Daylight Time, August 20, 1997" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.301», "b", some 1⟩, rules := [{ kind := .definition, who := "effective date", what := "12:01 a.m. EST February 6, 2012", refs := [⟨UsLaw.Cfr.T31.«s560.304», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.324», "", none⟩], quote := "12:01 a.m. eastern standard time, February 6, 2012" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.301», "c", some 2⟩, rules := [{ kind := .definition, who := "effective date", what := "earlier of actual or constructive notice date", refs := [⟨UsLaw.Cfr.T31.«s560.211», "c", some 2⟩], quote := "earlier of the date of actual or constructive notice" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s560_303 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.303», "a", some 0⟩, rules := [{ kind := .definition, who := "Iran", what := "territory and claimed waters under Iranian de facto control or benefit", exc := ["b"], quote := "territory of Iran and any other territory" },
+        { kind := .definition, who := "Iranian", what := "pertaining to Iran as defined in paragraph (a)", refs := [⟨UsLaw.Cfr.T31.«s560.303», "a", some 0⟩], quote := "pertaining to Iran as defined in this paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.303», "b", some 1⟩, rules := [{ kind := .definition, who := "Iran", what := "Government of Iran and territory under Iranian control or benefit", scope := "/us/cfr/t31/s560.210/g, /us/cfr/t31/s560.211/c/1/iii", refs := [⟨UsLaw.Cfr.T31.«s560.210», "g", some 9⟩, ⟨UsLaw.Cfr.T31.«s560.211», "c/1/iii", some 8⟩], quote := "Government of Iran and the territory of Iran" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s560_304 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.304»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.304», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.304», "a", some 0⟩, rules := [{ kind := .definition, who := "Government of Iran", what := "state, government, political subdivisions, agencies, and Central Bank of Iran", quote := "state and the Government of Iran" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.304», "b", some 1⟩, rules := [{ kind := .definition, who := "Government of Iran", what := "any person owned or controlled by the foregoing", refs := [⟨UsLaw.Cfr.T31.«s560.304», "a", some 0⟩], quote := "Any person owned or controlled, directly or indirectly" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.304», "c", some 2⟩, rules := [{ kind := .definition, who := "Government of Iran", what := "person acting or purporting to act for the foregoing", refs := [⟨UsLaw.Cfr.T31.«s560.304», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.304», "b", some 1⟩], quote := "acting or purporting to act, directly or indirectly" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.304», "d", some 3⟩, rules := [{ kind := .definition, who := "Government of Iran", what := "person determined by OFAC to be included", refs := [⟨UsLaw.Cfr.T31.«s560.304», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.304», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.304», "c", some 2⟩], quote := "Any other person determined by the Office" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s560_305 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.305»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.305», "a", some 0⟩, rules := [{ kind := .definition, who := "person", what := "an individual or entity", refs := [⟨UsLaw.Cfr.T31.«s560.305», "b", some 1⟩], quote := "individual or entity" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.305», "b", some 1⟩, rules := [{ kind := .definition, who := "entity", what := "partnership, association, trust, joint venture, corporation, group, or other organization", quote := "partnership, association, trust, joint venture, corporation" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s560_306 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.306»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "a/1", some 1⟩, rules := [{ kind := .definition, who := "goods of Iranian origin and Iranian-origin goods", what := "goods grown, produced, manufactured, extracted, or processed in Iran", exc := ["b"], refs := [⟨UsLaw.Cfr.T31.«s560.303», "", none⟩], quote := "Goods grown, produced, manufactured, extracted, or processed" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "a/2", some 2⟩, rules := [{ kind := .definition, who := "goods of Iranian origin and Iranian-origin goods", what := "goods that have entered into Iranian commerce", exc := ["b"], quote := "entered into Iranian commerce" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "b/1", some 4⟩, rules := [{ kind := .exemption, who := "goods of Iranian origin and Iranian-origin goods", what := "authorized exports to Iran subsequently reexported and located outside Iran", exc := ["a/1"], quote := "subsequently been reexported from and are located outside" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "goods of Iranian origin and Iranian-origin goods", what := "goods or conveyances transiting Iran without otherwise contacting Iran", exc := ["a/1"], quote := "passed though Iranian territorial waters or stopped" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "c/1", some 7⟩, rules := [{ kind := .definition, who := "services of Iranian origin and Iranian-origin services", what := "services performed in Iran, by Iranian entities, or Iranian residents", exc := ["e"], quote := "Services performed in Iran or by an entity" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "c/2", some 8⟩, rules := [{ kind := .definition, who := "services of Iranian origin and Iranian-origin services", what := "services performed outside Iran by Iranian residents or Iranian entities", exc := ["e"], quote := "Services performed outside Iran by a citizen" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "d/1", some 10⟩, rules := [{ kind := .definition, who := "goods or services owned or controlled by the Government of Iran", what := "goods produced by or in possession or control of Iran", quote := "Goods grown, produced, manufactured, extracted or processed" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "d/2", some 11⟩, rules := [{ kind := .definition, who := "goods or services owned or controlled by the Government of Iran", what := "services performed by the Government of Iran", exc := ["e"], refs := [⟨UsLaw.Cfr.T31.«s560.304», "", none⟩], quote := "Services performed by the Government of Iran" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "e", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "e/1", some 13⟩, rules := [{ kind := .exemption, who := "services of Iranian-origin and services owned or controlled by the Government of Iran", what := "diplomatic and consular services performed for the Government of Iran", quote := "Diplomatic and consular services performed by or on" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "e/2", some 14⟩, rules := [{ kind := .exemption, who := "services of Iranian-origin and services owned or controlled by the Government of Iran", what := "diplomatic and consular services performed for the United States", quote := "Diplomatic and consular services performed by or on" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.306», "e/3", some 15⟩, rules := [{ kind := .exemption, who := "services of Iranian-origin and services owned or controlled by the Government of Iran", what := "services outside Iran by Iranian residents in US or third country", exc := ["d/2", "c/1"], quote := "Services performed outside Iran by an Iranian citizen" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s560_307 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.307»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.307», "", none⟩, rules := [{ kind := .definition, who := "United States", what := "the United States, its territories, possessions, and jurisdictional areas", quote := "United States, its territories and possessions, and all" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_308 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.308»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.308», "", none⟩, rules := [{ kind := .definition, who := "importation", what := "bringing goods into United States, with unlading intent for vessels", quote := "bringing of any goods into the United States" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_310 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.310»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.310», "", none⟩, rules := [{ kind := .definition, who := "license", what := "any license or authorization contained in or issued pursuant hereto", quote := "license or authorization contained in or issued pursuant" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_311 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.311»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.311», "", none⟩, rules := [{ kind := .definition, who := "general license", what := "any license or authorization set forth in subpart E", quote := "terms of which are set forth in subpart" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_312 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.312»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.312», "", none⟩, rules := [{ kind := .definition, who := "specific license", what := "any license or authorization issued hereunder not in subpart E", quote := "not set forth in subpart E of this" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_313 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.313»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.313», "", none⟩, rules := [{ kind := .definition, who := "entity owned or controlled by the Government of Iran", what := "entity with 50 percent or greater, controlling, or other Iranian control", refs := [⟨UsLaw.Cfr.T31.«s560.304», "", none⟩], quote := "50 percent or greater interest or a controlling" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_314 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.314»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.314», "", none⟩, rules := [{ kind := .definition, who := "United States person", what := "US citizen, permanent resident alien, US-organized entity, or person in US", refs := [⟨UsLaw.Cfr.T31.«s560.305», "", none⟩], quote := "United States citizen, permanent resident alien, entity" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_315 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.315»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.315», "a", some 0⟩, rules := [{ kind := .definition, who := "information or informational materials", what := "publications, films, photographs, recordings, software media, artworks, and news feeds", exc := ["b"], quote := "publications, films, posters, phonograph records, photographs" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.315», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.315», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "information or informational materials", what := "export items controlled under EAA section 5 or antiterrorism/nonproliferation section 6", scope := "exports", quote := "controlled for export pursuant to section 5" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.315», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "information or informational materials", what := "items with respect to which acts are prohibited by 18 USC 37", scope := "exports", quote := "acts are prohibited by 18 U.S.C. chapter" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s560_316 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.316»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.316», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.316», "a", some 0⟩, rules := [{ kind := .definition, who := "new investment", what := "transaction after May 7, 1995 constituting commitment of funds or assets", when := "after 12:01 EDT May 7, 1995", quote := "commitment or contribution of funds or other assets" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.316», "b", some 1⟩, rules := [{ kind := .definition, who := "new investment", what := "transaction after May 7, 1995 constituting loan or credit extension", when := "after 12:01 EDT May 7, 1995", refs := [⟨UsLaw.Cfr.T31.«s560.317», "", none⟩], quote := "loan or other extension of credit, as defined" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s560_317 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.317»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.317», "", none⟩, rules := [{ kind := .definition, who := "credits or loans", what := "transfer or extension of funds or credit with repayment obligation", refs := [⟨UsLaw.Cfr.T31.«s560.304», "", none⟩], quote := "transfer or extension of funds or credit on" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_319 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.319»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.319», "", none⟩, rules := [{ kind := .definition, who := "United States depository institution", what := "US-organized entity or US branch of foreign entity primarily banking", quote := "engaged primarily in the business of banking" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_320 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.320»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.320», "", none⟩, rules := [{ kind := .definition, who := "Iranian accounts", what := "accounts of Iranian residents, Iranian Government, or blocked persons at US institutions", exc := ["ordinarily resident in Iran but not located there"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.304», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.319», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.321», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.324», "", none⟩], quote := "accounts of persons who are ordinarily resident in" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_321 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.321»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.321», "", none⟩, rules := [{ kind := .definition, who := "United States registered broker or dealer in securities", what := "US person or US branch broker/dealer holding accounts registered with SEC", refs := [⟨UsLaw.Cfr.T31.«s560.321», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.321», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.321», "c", some 2⟩], quote := "United States registered broker or dealer in securities" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.321», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.321», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.321», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s560_322 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.322»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.322», "", none⟩, rules := [{ kind := .definition, who := "blocked account and blocked property", what := "account or property subject to 560.211 prohibitions requiring OFAC license", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "subject to the prohibitions in § 560.211 held" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_323 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.323»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.323», "", none⟩, rules := [{ kind := .definition, who := "interest", what := "an interest of any nature whatsoever, direct or indirect", quote := "interest of any nature whatsoever, direct or indirect" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_324 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.324»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.324», "", none⟩, rules := [{ kind := .definition, who := "Iranian financial institution", what := "entity organized under Iranian law, owned by Iran, or engaging in finance", refs := [⟨UsLaw.Cfr.T31.«s560.304», "", none⟩], quote := "engaged in the business of accepting deposits, making" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_325 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.325»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.325», "", none⟩, rules := [{ kind := .definition, who := "property and property interest", what := "all forms of real, personal, mixed, tangible, intangible, or contingent interests", quote := "property, real, personal, or mixed, tangible or" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_326 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.326»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.326», "", none⟩, rules := [{ kind := .definition, who := "transfer", what := "act or transaction creating, surrendering, conveying, transferring, or altering property rights", quote := "act or transaction, whether or not evidenced by" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_327 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.327»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.327», "", none⟩, rules := [{ kind := .definition, who := "U.S. financial institution", what := "US entity or US branch of foreign entity engaged in banking/finance", quote := "engaged in the business of accepting deposits, making" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_401 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.401», "", none⟩, rules := [{ kind := .effect, who := "reference to provision, order, directive, or license", what := "refers to the same as currently amended", quote := "refers to the same as currently amended" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_402 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.402»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.402», "", none⟩, rules := [{ kind := .effect, who := "amendment, modification, or revocation", what := "does not affect prior acts, proceedings, or continued liabilities", quote := "does not affect any act done or omitted" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_403 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.403», "", none⟩, rules := [{ kind := .effect, who := "prohibitions in 560.204, 560.206, and 560.208", what := "apply to transactions requiring transshipment or transit through Iran", refs := [⟨UsLaw.Cfr.T31.«s560.204», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.206», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.208», "", none⟩], quote := "apply to export, reexport or supply transactions" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_405 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.405»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.405», "", none⟩, rules := [{ kind := .permission, who := "person engaging in licensed transaction", what := "perform transactions ordinarily incident and necessary to give effect thereto", exc := ["a", "b", "c", "d", "e", "f"], quote := "ordinarily incident to a licensed transaction and necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.405», "a", some 0⟩, rules := [{ kind := .exemption, who := "transaction ordinarily incident to a licensed transaction", what := "debit to blocked account or transfer of blocked property", quote := "debit to a blocked account or a transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.405», "b", some 1⟩, rules := [{ kind := .exemption, who := "transaction ordinarily incident to a licensed transaction", what := "payments or transfers of funds", quote := "Payments or transfers of funds" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.405», "c", some 2⟩, rules := [{ kind := .exemption, who := "transaction ordinarily incident to a licensed transaction", what := "unauthorized transportation services to or from Iran", exc := ["loading, transporting, discharging licensed or exempt cargo"], quote := "Provision of any transportation services to or from" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.405», "d", some 3⟩, rules := [{ kind := .exemption, who := "transaction ordinarily incident to a licensed transaction", what := "distribution or leasing in Iran of US-owned containers", refs := [⟨UsLaw.Cfr.T31.«s560.314», "", none⟩], quote := "Distribution or leasing in Iran of any containers" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.405», "e", some 4⟩, rules := [{ kind := .exemption, who := "transaction ordinarily incident to a licensed transaction", what := "financing of authorized sales of agricultural commodities, medicine, medical devices", refs := [⟨UsLaw.Cfr.T31.«s560.530», "", none⟩], quote := "Financing of sales for the exportation or reexportation" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.405», "f", some 5⟩, rules := [{ kind := .exemption, who := "transaction ordinarily incident to a licensed transaction", what := "letter of credit services relating to transactions authorized in 560.534", refs := [⟨UsLaw.Cfr.T31.«s560.534», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.535», "a", some 0⟩], quote := "Letter of credit services relating to transactions authorized" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s560_406 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.406»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.406», "a", some 0⟩, rules := [{ kind := .effect, who := "prohibitions in 560.201", what := "apply to transshipment or transit of Iranian goods through US", refs := [⟨UsLaw.Cfr.T31.«s560.201», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.304», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.306», "", none⟩], quote := "apply to the importation into the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.406», "b", some 1⟩, rules := [{ kind := .effect, who := "prohibitions in 560.204", what := "apply to transshipment or transit through US destined for Iran", refs := [⟨UsLaw.Cfr.T31.«s560.204», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.304», "", none⟩], quote := "apply to the transshipment or transit of foreign" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.406», "c", some 2⟩, rules := [{ kind := .effect, who := "goods with blocked Iranian interest imported into or transshipped through US", what := "subject to prohibitions in 560.211", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.304», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.324», "", none⟩], quote := "subject to the prohibitions in § 560.211" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s560_407 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.407»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.407», "a", some 0⟩, rules := [{ kind := .exemption, who := "person importing third-country goods with Iranian components", what := "prohibitions in 560.201 and 560.206 do not apply", cond := ["incorporated or substantially transformed by non-US person"], refs := [⟨UsLaw.Cfr.T31.«s560.201», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.206», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.314», "", none⟩], quote := "not prohibited by § 560.201 or § 560.206" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.407», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "engage in transactions in Iranian-origin goods not substantially transformed abroad", refs := [⟨UsLaw.Cfr.T31.«s560.306», "", none⟩], quote := "not been incorporated into manufactured products or substantially" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s560_408 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.408»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.408», "", none⟩, rules := [{ kind := .effect, who := "prohibitions in 560.201", what := "apply to importation into US bonded warehouse or foreign trade zone", refs := [⟨UsLaw.Cfr.T31.«s560.201», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.307», "", none⟩], quote := "apply to importation into a bonded warehouse or" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_410 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.410»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.410», "a", some 0⟩, rules := [{ kind := .effect, who := "prohibition in 560.204 on services", what := "applies to services for Iran performed in US or by US person", refs := [⟨UsLaw.Cfr.T31.«s560.204», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.304», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.314», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.410», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.410», "a/2", some 2⟩], quote := "applies to services performed on behalf of a" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.410», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.410», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.410», "b", some 3⟩, rules := [{ kind := .effect, who := "services performed anywhere for Government of Iran", what := "presumed to be received in Iran", refs := [⟨UsLaw.Cfr.T31.«s560.304», "", none⟩], quote := "presumed to be received in Iran" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.410», "c", some 4⟩, rules := [{ kind := .effect, who := "prohibitions in 560.211", what := "apply to services in US or by US persons for blocked persons", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.304», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.314», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.324», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.410», "c/1", some 5⟩, ⟨UsLaw.Cfr.T31.«s560.410», "c/2", some 6⟩], quote := "apply to services performed in the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.410», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.410», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.410», "d", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s560_412 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.412»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.412», "a", some 0⟩, rules := [{ kind := .effect, who := "prohibitions in 560.204 and 560.207", what := "apply to unauthorized renewal or rescheduling of existing credits or loans", refs := [⟨UsLaw.Cfr.T31.«s560.204», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.207», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.317», "", none⟩], quote := "unauthorized renewal or rescheduling of credits or loans" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.412», "b", some 1⟩, rules := [{ kind := .effect, who := "prohibitions in 560.209", what := "apply to unauthorized renewal or rescheduling of existing credits or loans", refs := [⟨UsLaw.Cfr.T31.«s560.209», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.317», "", none⟩], quote := "unauthorized renewal or rescheduling of credits or loans" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.412», "c", some 2⟩, rules := [{ kind := .effect, who := "prohibitions in 560.204, 560.207, and 560.209", what := "apply to credits or loans in any currency", refs := [⟨UsLaw.Cfr.T31.«s560.204», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.207», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.209», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.317», "", none⟩], quote := "apply to, among other things, credits or" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s560_414 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.414»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.414», "", none⟩, rules := [{ kind := .exemption, who := "person reexporting pre-May 7, 1995 US goods or technology", what := "prohibitions on reexportation in 560.205 do not apply", cond := ["not property of US person on May 7, 1995", "not subject to prior reexport license requirement"], refs := [⟨UsLaw.Cfr.T31.«s560.205», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.414», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.414», "b", some 1⟩], quote := "prohibitions on reexportation in § 560.205 do" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.414», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.414», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s560_416 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.416»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.416», "a", some 0⟩, rules := [{ kind := .effect, who := "services in 560.201, 560.204, 560.205, 560.206, and 560.208", what := "includes performing a brokering function", refs := [⟨UsLaw.Cfr.T31.«s560.201», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.204», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.205», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.206», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.208», "", none⟩], quote := "includes performing a brokering function" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.416», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.416», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "person within the US or US person", what := "act as broker for goods, services, or technology to/from Iran", refs := [⟨UsLaw.Cfr.T31.«s560.304», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.314», "", none⟩], quote := "Act as broker for the provision of goods" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.416», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "person within the US or US person", what := "act as broker for purchase or swap of Iranian crude oil", refs := [⟨UsLaw.Cfr.T31.«s560.304», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.306», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.314», "", none⟩], quote := "Act as broker for the purchase or swap" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.416», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "person within the US or US person", what := "act as broker for financing or credit to Iran", refs := [⟨UsLaw.Cfr.T31.«s560.304», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.314», "", none⟩], quote := "Act as broker for the provision of financing" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.416», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "person within the US or US person", what := "act as broker for financing to construct or operate Iranian facility", refs := [⟨UsLaw.Cfr.T31.«s560.304», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.314», "", none⟩], quote := "enable that person to construct or operate a" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.416», "b/5", some 6⟩, rules := [{ kind := .prohibition, who := "person within the US or US person", what := "act as broker for financing to provide goods or services to Iran", refs := [⟨UsLaw.Cfr.T31.«s560.304», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.314», "", none⟩], quote := "enable that person to provide goods, services" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s560_417 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.417»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.417», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.417», "a", some 0⟩, rules := [{ kind := .effect, who := "prohibited facilitation or approval under 560.208", what := "includes altering policies allowing foreign affiliate to contract involving Iran", refs := [⟨UsLaw.Cfr.T31.«s560.208», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.304», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.314», "", none⟩], quote := "Alters its operating policies or procedures, or those" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.417», "b", some 1⟩, rules := [{ kind := .effect, who := "prohibited facilitation or approval under 560.208", what := "includes referring prohibited Iranian business opportunities to foreign person", refs := [⟨UsLaw.Cfr.T31.«s560.208», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.304», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.314», "", none⟩], quote := "Refers to a foreign person purchase orders, requests" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.417», "c", some 2⟩, rules := [{ kind := .effect, who := "prohibited facilitation or approval under 560.208", what := "includes changing affiliate policies specifically to facilitate otherwise prohibited transactions", refs := [⟨UsLaw.Cfr.T31.«s560.208», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.314», "", none⟩], quote := "Changes the operating policies and procedures of a" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s560_418 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.418»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.418», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "not release technology or software intended for Iran", cond := ["made with knowledge technology is intended for Iran"], exc := ["technology or software meets definition in § 560.315"], scope := "United States or by US person", refs := [⟨UsLaw.Cfr.T31.«s560.315», "", none⟩], quote := "The release of technology or software" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_419 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.419»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.419», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "not hire Iranian national resident in Iran", exc := ["authorized pursuant to § 560.505"], refs := [⟨UsLaw.Cfr.T31.«s560.201», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.505», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.418», "", none⟩], quote := "The prohibitions in § 560.201 make" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_420 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.420»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.420», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.420», "a", some 0⟩, rules := [{ kind := .effect, who := "U.S.-origin goods", what := "must comprise less than 10 percent total value", amt := "< 10%", refs := [⟨UsLaw.Cfr.T31.«s560.205», "b/2", some 5⟩, ⟨UsLaw.Cfr.T31.«s560.205», "", none⟩], quote := "U.S.-origin goods (excluding software) falling within" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.420», "b", some 1⟩, rules := [{ kind := .effect, who := "U.S.-origin software", what := "must comprise less than 10 percent total value", amt := "< 10%", refs := [⟨UsLaw.Cfr.T31.«s560.205», "b/2", some 5⟩, ⟨UsLaw.Cfr.T31.«s560.205», "", none⟩], quote := "U.S.-origin software falling within the definition" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.420», "c", some 2⟩, rules := [{ kind := .effect, who := "U.S.-origin technology", what := "must comprise less than 10 percent total value", amt := "< 10%", refs := [⟨UsLaw.Cfr.T31.«s560.205», "b/2", some 5⟩, ⟨UsLaw.Cfr.T31.«s560.205», "", none⟩], quote := "U.S.-origin technology falling within the definition" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.420», "d", some 3⟩, rules := [{ kind := .effect, who := "aggregate U.S.-origin goods and technology", what := "must be less than 10 percent product value", cond := ["involving complex product of goods and technology"], amt := "< 10%", refs := [⟨UsLaw.Cfr.T31.«s560.205», "b/2", some 5⟩, ⟨UsLaw.Cfr.T31.«s560.205», "", none⟩], quote := "In cases involving a complex product" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s560_421 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.421»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.421», "", none⟩, rules := [{ kind := .effect, who := "setoff against blocked property", what := "constitutes a prohibited transfer under § 560.211", cond := ["effected after the effective date"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "A setoff against blocked property (including" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_422 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.422»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.422», "a", some 0⟩, rules := [{ kind := .effect, who := "transferred property", what := "deemed no longer blocked under § 560.211", cond := ["authorized transfer away from blocked person"], exc := ["another blocked interest exists in the property"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "such property shall no longer be deemed" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.422», "b", some 1⟩, rules := [{ kind := .effect, who := "transferred property", what := "deemed property in which transferee has interest and blocked", cond := ["transferred or attempted to be transferred to blocked person"], exc := ["specifically provided in a license or authorization"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "such property shall be deemed to be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s560_423 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.423»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.423», "", none⟩, rules := [{ kind := .effect, who := "§ 560.211 prohibitions", what := "apply to offshore transactions by US persons involving blocked property", scope := "outside the United States", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "The prohibitions in § 560.211 on" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_424 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.424»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.424», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "not debit blocked account to pay obligations", exc := ["authorized by or pursuant to this part"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "no debits may be made to" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_425 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.425»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.425», "a", some 0⟩, rules := [{ kind := .effect, who := "entity directly or indirectly 50 percent owned by blocked person", what := "property is blocked and entity is blocked person", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "The property and interests in property of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.425», "b", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "does not limit definition of Government of Iran", refs := [⟨UsLaw.Cfr.T31.«s560.304», "", none⟩], quote := "in no way limits the definition of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s560_426 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.426»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.426», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "not make or receive charitable contribution involving blocked persons", exc := ["specifically authorized by OFAC pursuant to this part"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "no charitable contribution of funds, goods, services," }] }],
+    worded := [none] }
+
+noncomputable def c_s560_427 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.427»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.427», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.427», "a/1", some 1⟩, rules := [{ kind := .effect, who := "§ 560.204 prohibition", what := "applies to fund transfers to Iran or Iranian Government", refs := [⟨UsLaw.Cfr.T31.«s560.204», "", none⟩], quote := "The transfer of funds, directly or indirectly," }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.427», "a/2", some 2⟩, rules := [{ kind := .effect, who := "§ 560.204 prohibition", what := "applies to provision of financial services to Iran", refs := [⟨UsLaw.Cfr.T31.«s560.204», "", none⟩], quote := "The provision, directly or indirectly, to Iran" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.427», "b", some 3⟩, rules := [{ kind := .prohibition, who := "US depository institutions and registered broker-dealers", what := "not perform services with respect to Iranian accounts", refs := [⟨UsLaw.Cfr.T31.«s560.204», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.320», "", none⟩], quote := "United States depository institutions and United States" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s560_428 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.428»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.428», "", none⟩, rules := [{ kind := .prohibition, who := "U.S. financial institutions", what := "not perform under credit agreements issued to blocked persons", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "prohibits U.S. financial institutions from performing" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_501 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.501», "", none⟩, rules := [{ kind := .procedure, who := "any person", what := "look to part 501 subpart E for licensing procedures", quote := "For provisions relating to licensing procedures, see" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_502 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.502»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.502», "a", some 0⟩, rules := [{ kind := .effect, who := "license or authorization", what := "does not validate transaction effected prior to issuance", exc := ["specifically provided in such license or authorization"], quote := "No license or other authorization contained in" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.502», "b", some 1⟩, rules := [{ kind := .effect, who := "regulation, ruling, instruction, or license", what := "authorizes transaction only if issued by OFAC referencing part", quote := "No regulation, ruling, instruction, or license" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.502», "c", some 2⟩, rules := [{ kind := .effect, who := "authorizing regulation, ruling, instruction, or license", what := "removes prohibition only to extent specifically stated", quote := "has the effect of removing a prohibition" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.502», "d", some 3⟩, rules := [{ kind := .permission, who := "any person", what := "engage in transactions authorized under specific licenses issued pre-February 6, 2012", cond := ["licenses have expiration date or issued with part 535"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "All transactions involving property and interests in" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.502», "e", some 4⟩, rules := [{ kind := .effect, who := "this part", what := "does not supersede other laws or relieve agency authorization requirements", refs := [⟨UsLaw.Cfr.T31.«s560.105», "d", some 3⟩], quote := "Nothing contained in this part shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.502», "f", some 5⟩, rules := [{ kind := .effect, who := "license or authorization", what := "does not authorize transfers from blocked property unless explicit", quote := "No license or other authorization contained in" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.502», "g", some 6⟩, rules := [{ kind := .procedure, who := "any person", what := "should reference OFAC license on payment through US financial system", quote := "Any payment relating to a transaction authorized" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s560_503 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.503»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.503», "", none⟩, rules := [{ kind := .power, who := "Office of Foreign Assets Control", what := "exclude person, property, or transaction from any license", quote := "reserves the right to exclude any person," }] }],
+    worded := [none] }
+
+noncomputable def c_s560_505 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.505»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "a/1", some 1⟩, rules := [{ kind := .permission, who := "eligible nonimmigrants under listed categories", what := "carry out authorized visa activities in the United States", scope := "United States", quote := "Persons otherwise eligible for non-immigrant classification" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "a/2", some 2⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "export services to Iran for listed nonimmigrant visa applications", refs := [⟨UsLaw.Cfr.T31.«s560.505», "a/1", some 1⟩], quote := "U.S. persons are authorized to export services" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "b/1", some 4⟩, rules := [{ kind := .permission, who := "eligible E-2, H, L nonimmigrants and all immigrants", what := "carry out authorized visa activities in the United States", exc := ["working as agent, employee, or contractor of Iranian entity"], scope := "United States", quote := "Persons otherwise eligible for nonimmigrant classification under" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "b/2", some 5⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "export services to Iran for listed visa category applications", refs := [⟨UsLaw.Cfr.T31.«s560.505», "b/1", some 4⟩], quote := "U.S. persons are authorized to export services" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "c/1", some 7⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "export financial services for E-2 or EB-5 visa applications", cond := ["transfer of funds is effected under § 560.516"], refs := [⟨UsLaw.Cfr.T31.«s560.516», "", none⟩], quote := "U.S. persons are authorized to engage" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "c/2", some 8⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "transfer escrowed funds back to applicant upon visa denial", cond := ["transfer of funds is effected under § 560.516"], refs := [⟨UsLaw.Cfr.T31.«s560.505», "c/1", some 7⟩, ⟨UsLaw.Cfr.T31.«s560.516», "", none⟩], quote := "U.S. persons are authorized to transfer," }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "c/3/i", some 10⟩, rules := [{ kind := .effect, who := "paragraph (c)(1)", what := "does not authorize financial services unrelated to visa funds", refs := [⟨UsLaw.Cfr.T31.«s560.505», "c/1", some 7⟩], quote := "The exportation of financial services by U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "c/3/ii", some 11⟩, rules := [{ kind := .effect, who := "paragraph (c)(1)", what := "does not authorize investment in Iran by US person", refs := [⟨UsLaw.Cfr.T31.«s560.505», "c/1", some 7⟩], quote := "Any investment in Iran by a U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "c/3/iii", some 12⟩, rules := [{ kind := .effect, who := "paragraph (c)(1)", what := "does not authorize exporting goods or technology to Iran", refs := [⟨UsLaw.Cfr.T31.«s560.505», "c/1", some 7⟩], quote := "The exportation or reexportation to Iran of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "c/3/iv", some 13⟩, rules := [{ kind := .effect, who := "paragraph (c)(1)", what := "does not authorize services to persons working for Iranian entity", refs := [⟨UsLaw.Cfr.T31.«s560.505», "c/1", some 7⟩], quote := "The provision of services to any persons" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "d", some 14⟩, rules := [{ kind := .permission, who := "any person", what := "release technology or software to Iranian students in United States", cond := ["requirements in (d)(1) through (d)(4) are met"], scope := "United States", refs := [⟨UsLaw.Cfr.T31.«s560.505», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.505», "d/1", some 15⟩, ⟨UsLaw.Cfr.T31.«s560.505», "d/2", some 16⟩, ⟨UsLaw.Cfr.T31.«s560.505», "d/3", some 17⟩, ⟨UsLaw.Cfr.T31.«s560.505», "d/4", some 18⟩], quote := "authorizes the release of technology or software" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "d/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "d/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "d/3", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.505», "d/4", some 18⟩, rules := [] }],
+    worded := [some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s560_506 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.506»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.506», "", none⟩, rules := [{ kind := .permission, who := "any person", what := "import or export qualifying gifts valued at not more than $100", cond := ["of type normally given", "not CB, MT, NS, NP controlled"], amt := "$100", quote := "The importation into the United States of" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_508 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.508»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.508», "a", some 0⟩, rules := [{ kind := .permission, who := "any person", what := "engage in telecommunications transactions involving Iran", exc := ["provision of equipment, technology, or transmission capacity"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "All transactions with respect to the receipt" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.508», "b", some 1⟩, rules := [{ kind := .effect, who := "paragraph (a)", what := "does not authorize transactions prohibited under § 560.215", refs := [⟨UsLaw.Cfr.T31.«s560.508», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.215», "", none⟩], quote := "does not authorize any transaction by an" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.508», "c", some 2⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "engage in transactions incident to mail receipt or transmission", cond := ["mail limited to personal communications without value"], refs := [⟨UsLaw.Cfr.T31.«s560.215», "", none⟩], quote := "All transactions by U.S. persons, including" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s560_509 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.509»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.509», "a", some 0⟩, rules := [{ kind := .permission, who := "any person", what := "engage in transactions connected to intellectual property protection", refs := [⟨UsLaw.Cfr.T31.«s560.509», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.509», "a/2", some 2⟩, ⟨UsLaw.Cfr.T31.«s560.509», "a/3", some 3⟩, ⟨UsLaw.Cfr.T31.«s560.509», "a/4", some 4⟩], quote := "All of the following transactions in connection" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.509», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.509», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.509», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.509», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.509», "b", some 5⟩, rules := [{ kind := .permission, who := "any person", what := "pay intellectual property fees due to governments or representatives", exc := ["payment is made from a blocked account"], refs := [⟨UsLaw.Cfr.T31.«s560.509», "a", some 0⟩], quote := "This section authorizes the payment of fees" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.509», "c", some 6⟩, rules := [{ kind := .effect, who := "this section", what := "does not authorize transactions prohibited under § 560.215", refs := [⟨UsLaw.Cfr.T31.«s560.215», "", none⟩], quote := "This section does not authorize any transaction" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s560_510 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.510»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.510», "a", some 0⟩, rules := [{ kind := .power, who := "OFAC", what := "may issue specific licenses for dispute-resolution-related transactions", refs := [⟨UsLaw.Cfr.T31.«s560.510», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.510», "a/2", some 2⟩, ⟨UsLaw.Cfr.T31.«s560.510», "a/3", some 3⟩, ⟨UsLaw.Cfr.T31.«s560.510», "a/4", some 4⟩], quote := "specific licenses may be issued" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.510», "a/1", some 1⟩, rules := [{ kind := .permission, who := "applicant", what := "import Iranian-origin or Iranian-government goods or services", quote := "Importation into the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.510», "a/2", some 2⟩, rules := [{ kind := .permission, who := "applicant", what := "export or reexport goods, technology, or services to Iran", exc := ["prohibited by law under export licensing requirements"], refs := [⟨UsLaw.Cfr.T31.«s560.510», "a", some 0⟩], quote := "Exportation or reexportation to Iran" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.510», "a/3", some 3⟩, rules := [{ kind := .permission, who := "applicant", what := "conduct financial transactions related to tribunal disputes", refs := [⟨UsLaw.Cfr.T31.«s560.510», "a", some 0⟩], quote := "Financial transactions related to the resolution" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.510», "a/4", some 4⟩, rules := [{ kind := .permission, who := "applicant", what := "engage in transactions necessary to implement awards or agreements", refs := [⟨UsLaw.Cfr.T31.«s560.510», "a", some 0⟩], quote := "Other transactions otherwise prohibited by this" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.510», "b", some 5⟩, rules := [{ kind := .power, who := "OFAC", what := "may license storage, maintenance costs, and title transfers", cond := ["goods are in United States", "goods subject to tribunal proceeding"], quote := "Specific licenses may be issued on" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.510», "c/1", some 7⟩, rules := [{ kind := .permission, who := "person", what := "import Iranian-origin goods and services necessary for legal proceedings", quote := "All transactions are authorized with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.510», "c/2", some 8⟩, rules := [{ kind := .power, who := "OFAC", what := "may license exports of goods and services for proceedings", exc := ["exportation is subject to prohibited export licensing"], refs := [⟨UsLaw.Cfr.T31.«s560.525», "", none⟩], quote := "Specific licenses may be issued on" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.510», "c/3", some 9⟩, rules := [{ kind := .exemption, who := "person", what := "representation against Iran in legal proceedings is not prohibited", refs := [⟨UsLaw.Cfr.T31.«s560.525», "", none⟩], quote := "Representation of United States persons or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.510», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.510», "d/1", some 11⟩, rules := [{ kind := .permission, who := "person", what := "pay awards of Iran-United States Claims Tribunal against Iran", quote := "All transactions related to payment of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.510», "d/2", some 12⟩, rules := [{ kind := .permission, who := "person", what := "pay and implement awards or settlements involving US Government", exc := ["exports subject to other agencies' licensing"], quote := "All transactions necessary to the payment" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.510», "e", some 13⟩, rules := [{ kind := .effect, who := "section", what := "does not authorize foreign entity transactions prohibited by § 560.215", refs := [⟨UsLaw.Cfr.T31.«s560.215», "", none⟩], quote := "This section does not authorize any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s560_512 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.512»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.512», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "import or provide goods or services to Iranian diplomatic missions", cond := ["for official business or personal use", "not real property purchase or sale", "not prohibited by law", "through specifically licensed US financial institution account"], refs := [⟨UsLaw.Cfr.T31.«s560.512», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.512», "a/2", some 2⟩, ⟨UsLaw.Cfr.T31.«s560.512», "a/3", some 3⟩, ⟨UsLaw.Cfr.T31.«s560.512», "a/4", some 4⟩], quote := "The importation of goods or services" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.512», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.512», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.512», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.512», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.512», "b", some 5⟩, rules := [{ kind := .permission, who := "person", what := "import or provide goods or services to Iranian mission employees", cond := ["for personal use and not for resale", "not otherwise prohibited by law"], refs := [⟨UsLaw.Cfr.T31.«s560.512», "b/1", some 6⟩, ⟨UsLaw.Cfr.T31.«s560.512», "b/2", some 7⟩], quote := "The importation of goods or services" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.512», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.512», "b/2", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s560_516 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.516»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.516», "a", some 0⟩, rules := [{ kind := .permission, who := "United States depository institutions", what := "process fund transfers to, from, or benefiting Iran", cond := ["incident to authorized underlying transaction", "does not debit or credit Iranian account"], quote := "United States depository institutions are authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.516», "b", some 1⟩, rules := [{ kind := .permission, who := "United States registered brokers or dealers", what := "process fund transfers to, from, or benefiting Iran", cond := ["incident to authorized underlying transaction", "does not debit or credit Iranian account"], quote := "United States registered brokers or dealers" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s560_517 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.517»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.517», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.517», "a/1", some 1⟩, rules := [{ kind := .permission, who := "United States depository institutions", what := "maintain non-blocked Iranian accounts and charge fees", refs := [⟨UsLaw.Cfr.T31.«s560.322», "", none⟩], quote := "The maintenance of Iranian accounts other" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.517», "a/2", some 2⟩, rules := [{ kind := .permission, who := "United States depository institutions", what := "close non-blocked Iranian accounts and transfer remaining funds", exc := ["account party is blocked person"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.322», "", none⟩], quote := "the closing of Iranian accounts other" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.517», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.517», "b/1", some 4⟩, rules := [{ kind := .permission, who := "United States registered brokers or dealers", what := "provide limited maintenance for non-blocked Iranian accounts", refs := [⟨UsLaw.Cfr.T31.«s560.322», "", none⟩], quote := "The limited maintenance of an Iranian" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.517», "b/2", some 5⟩, rules := [{ kind := .permission, who := "United States registered brokers or dealers", what := "close non-blocked Iranian accounts by liquidation and transfer", exc := ["account party is blocked person"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.322», "", none⟩], quote := "the closing of Iranian accounts other" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.517», "c", some 6⟩, rules := [{ kind := .power, who := "OFAC", what := "may issue specific licenses for specified Iranian accounts", refs := [⟨UsLaw.Cfr.T31.«s560.517», "c/1", some 7⟩, ⟨UsLaw.Cfr.T31.«s560.517», "c/2", some 8⟩], quote := "Specific licenses may be issued with" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.517», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.517», "c/2", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s560_518 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.518»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.518», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.518», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "engage in domestic transactions with US-located Iranian-origin goods", exc := ["goods blocked pursuant to § 560.211"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "All domestic transactions with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.518», "b", some 1⟩, rules := [{ kind := .permission, who := "United States person", what := "transact with third-country nationals for storage of Iranian-origin goods", cond := ["goods owned prior to May 7, 1995", "or acquired consistent with this part"], quote := "Transactions by a United States person" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.518», "c", some 2⟩, rules := [{ kind := .permission, who := "person", what := "export Iranian-origin personal effects incident to relocation abroad", quote := "Exportation of Iranian-origin household and personal" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.518», "d", some 3⟩, rules := [{ kind := .permission, who := "United States person", what := "use or dispose of foreign Iranian-origin personal effects", cond := ["acquired in transactions not prohibited"], quote := "The use or disposition by a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s560_519 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.519»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.519», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.519», "a/1", some 1⟩, rules := [{ kind := .permission, who := "US news reporting organizations and employees", what := "hire and compensate support staff in Iran", refs := [⟨UsLaw.Cfr.T31.«s560.519», "c", some 8⟩, ⟨UsLaw.Cfr.T31.«s560.519», "a", some 0⟩], quote := "Hiring and compensating support staff in" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.519», "a/2", some 2⟩, rules := [{ kind := .permission, who := "US news reporting organizations and employees", what := "lease or rent office space in Iran", refs := [⟨UsLaw.Cfr.T31.«s560.519», "c", some 8⟩, ⟨UsLaw.Cfr.T31.«s560.519», "a", some 0⟩], quote := "Leasing or renting office space" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.519», "a/3", some 3⟩, rules := [{ kind := .permission, who := "US news reporting organizations and employees", what := "buy, lease, sell, or import Iranian-origin goods and services", exc := ["sold to Government of Iran"], refs := [⟨UsLaw.Cfr.T31.«s560.519», "c", some 8⟩, ⟨UsLaw.Cfr.T31.«s560.519», "a", some 0⟩], quote := "Purchasing, leasing, or renting Iranian-origin" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.519», "a/4", some 4⟩, rules := [{ kind := .permission, who := "US news reporting organizations and employees", what := "rent and use telecommunications facilities in Iran", refs := [⟨UsLaw.Cfr.T31.«s560.519», "c", some 8⟩, ⟨UsLaw.Cfr.T31.«s560.519», "a", some 0⟩], quote := "Renting and using telecommunications facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.519», "a/5", some 5⟩, rules := [{ kind := .permission, who := "US news reporting organizations and employees", what := "export, use, and reexport EAR99 journalistic equipment", cond := ["designated as EAR99", "reexported from Iran when unneeded"], refs := [⟨UsLaw.Cfr.T31.«s560.519», "c", some 8⟩, ⟨UsLaw.Cfr.T31.«s560.519», "a", some 0⟩], quote := "Exporting and reexporting to Iran," }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.519», "a/6", some 6⟩, rules := [{ kind := .permission, who := "US news reporting organizations and employees", what := "pay expenses ordinarily incident to journalistic activities", refs := [⟨UsLaw.Cfr.T31.«s560.519», "c", some 8⟩, ⟨UsLaw.Cfr.T31.«s560.519», "a", some 0⟩], quote := "Paying for all expenses ordinarily incident" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.519», "b", some 7⟩, rules := [{ kind := .permission, who := "US news reporting organizations", what := "establish and operate news bureaus in Iran", refs := [⟨UsLaw.Cfr.T31.«s560.519», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.519», "c", some 8⟩], quote := "news reporting organizations that are United" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.519», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.519», "c/1", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "export CCL or ITAR-controlled items without OFAC authorization", refs := [⟨UsLaw.Cfr.T31.«s560.519», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.519», "b", some 7⟩], quote := "No goods, technology, or software" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.519», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.519», "c/2/i", some 11⟩, rules := [{ kind := .duty, who := "United States person", what := "maintain ownership and control of EAR99 equipment in Iran", refs := [⟨UsLaw.Cfr.T31.«s560.519», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.519», "b", some 7⟩], quote := "Must maintain ownership and control of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.519», "c/2/ii", some 12⟩, rules := [{ kind := .duty, who := "United States person", what := "submit export and reexport reports within 10 business days", when := "within 10 business days", refs := [⟨UsLaw.Cfr.T31.«s560.519», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.519», "b", some 7⟩], quote := "Must submit a report to the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.519», "c/3", some 13⟩, rules := [{ kind := .effect, who := "section", what := "does not authorize unneeded goods, technology, or services", quote := "This section does not authorize the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.519», "d", some 14⟩, rules := [{ kind := .definition, who := "news reporting organization", what := "entity primarily gathering and disseminating news to public", quote := "the term news reporting organization means" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s560_521 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.521»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.521», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.521», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "import or export diplomatic pouches and contents with Iran", quote := "The importation into the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.521», "b", some 1⟩, rules := [{ kind := .permission, who := "U.S. person", what := "supply or ship goods to Iran via diplomatic pouch", quote := "The exportation, reexportation, sale, or" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s560_522 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.522»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.522», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "pay Iranian overflight or emergency landing charges", quote := "Payments to Iran of charges for" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.522», "b", some 1⟩, rules := [{ kind := .effect, who := "section", what := "does not authorize foreign entity transactions prohibited by § 560.215", refs := [⟨UsLaw.Cfr.T31.«s560.215», "", none⟩], quote := "This section does not authorize any" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s560_523 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.523»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.523», "", none⟩, rules := [{ kind := .power, who := "OFAC", what := "may issue specific licenses for news wire feeds equipment", quote := "Specific licenses may be issued on" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_524 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.524»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.524», "a", some 0⟩, rules := [{ kind := .permission, who := "departing persons", what := "export used personal effects when relocating to Iran", exc := ["intended for others or sale", "otherwise prohibited from exportation"], refs := [⟨UsLaw.Cfr.T31.«s560.518», "c", some 2⟩], quote := "The exportation from the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.524», "b", some 1⟩, rules := [{ kind := .permission, who := "arriving persons", what := "import used Iranian-origin personal effects into United States", exc := ["intended for others or sale", "otherwise prohibited from importation"], quote := "The importation of Iranian-origin household and" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s560_525 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.525»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "provide specified legal services to Iranian or blocked persons", cond := ["payment authorized pursuant to paragraph (d)"], refs := [⟨UsLaw.Cfr.T31.«s560.525», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.525», "a/2", some 2⟩, ⟨UsLaw.Cfr.T31.«s560.525», "a/3", some 3⟩, ⟨UsLaw.Cfr.T31.«s560.525», "a/4", some 4⟩, ⟨UsLaw.Cfr.T31.«s560.525», "a/5", some 5⟩, ⟨UsLaw.Cfr.T31.«s560.525», "a/6", some 9⟩, ⟨UsLaw.Cfr.T31.«s560.525», "a/7", some 10⟩, ⟨UsLaw.Cfr.T31.«s560.525», "d", some 13⟩], quote := "The provision of the following legal" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "a/5/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "a/5/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "a/5/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "a/6", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "a/7", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "b", some 11⟩, rules := [{ kind := .duty, who := "person", what := "obtain specific license to provide other legal services", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "requires the issuance of a specific" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "c", some 12⟩, rules := [{ kind := .prohibition, who := "person", what := "enforce liens or settlements affecting blocked property", exc := ["specifically licensed in accordance with § 560.212(e)"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.212», "e", some 10⟩], quote := "Entry into a settlement agreement or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "d/1", some 14⟩, rules := [{ kind := .duty, who := "payee", what := "obtain specific license for legal payments from blocked persons", refs := [⟨UsLaw.Cfr.T31.«s560.525», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.211», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.553», "", none⟩], quote := "must be specifically licensed or otherwise" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "d/2", some 15⟩, rules := [{ kind := .permission, who := "payee", what := "receive payments for legal services from unblocked persons", exc := ["debits blocked account or transfers blocked property"], refs := [⟨UsLaw.Cfr.T31.«s560.525», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.525», "d/1", some 14⟩], quote := "All receipts of payment of professional" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.525», "e", some 16⟩, rules := [{ kind := .effect, who := "section", what := "does not authorize foreign entity transactions prohibited by § 560.215", refs := [⟨UsLaw.Cfr.T31.«s560.215», "", none⟩], quote := "This section does not authorize any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16] }
+
+noncomputable def c_s560_527 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.527»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.527», "", none⟩, rules := [{ kind := .power, who := "OFAC", what := "may license rescheduling existing loans and charging interest", cond := ["no new funds or credits transferred"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "Specific licenses may be issued on" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_528 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.528»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.528», "", none⟩, rules := [{ kind := .power, who := "OFAC", what := "may license exports for civil aviation and aircraft safety", quote := "Specific licenses may be issued on" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_529 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.529»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.529», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "provide bunkers, emergency repairs, or unanticipated services to non-Iranian carrier", exc := ["transport of goods to or from blocked persons"], refs := [⟨UsLaw.Cfr.T31.«s560.529», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.529», "a/2", some 2⟩, ⟨UsLaw.Cfr.T31.«s560.529», "a/3", some 3⟩, ⟨UsLaw.Cfr.T31.«s560.529», "b", some 4⟩], quote := "goods or services provided in the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.529», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.529», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.529», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.529», "b", some 4⟩, rules := [{ kind := .effect, who := "section", what := "does not authorize services for transport of blocked goods", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "This section does not authorize the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s560_530 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.530»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "person", what := "export or reexport non-covered items only under one-year specific license", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T31.«s560.530», "a/2", some 8⟩, ⟨UsLaw.Cfr.T31.«s560.530», "a/3", some 16⟩, ⟨UsLaw.Cfr.T31.«s560.530», "a/4", some 25⟩], quote := "shall only be made pursuant to" },
+        { kind := .prohibition, who := "OFAC", what := "grant specific license to terrorism, narcotics, or WMD-affiliated entities", quote := "No specific license will be granted" },
+        { kind := .effect, who := "executory contract under (b)(2)", what := "deemed signed on date of one-year license issuance", refs := [⟨UsLaw.Cfr.T31.«s560.530», "b/2", some 42⟩], quote := "deemed to have been signed on" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/1/ii/A", some 4⟩, rules := [{ kind := .definition, who := "agricultural commodities, medicine, and medical devices that are not covered by the general licenses in paragraphs (a)(2) through (4) of this section", what := "excluded agricultural commodities under (a)(2)(ii)", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/2/ii", some 10⟩], quote := "excluded agricultural commodities specified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/1/ii/B", some 5⟩, rules := [{ kind := .definition, who := "agricultural commodities, medicine, and medical devices that are not covered by the general licenses in paragraphs (a)(2) through (4) of this section", what := "excluded medicines under (a)(3)(iii)", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/3/iii", some 19⟩], quote := "excluded medicines specified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/1/ii/C", some 6⟩, rules := [{ kind := .definition, who := "agricultural commodities, medicine, and medical devices that are not covered by the general licenses in paragraphs (a)(2) through (4) of this section", what := "excluded medical devices under (a)(3)(ii)", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/3/ii", some 18⟩], quote := "excluded medical devices specified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/1/ii/D", some 7⟩, rules := [{ kind := .definition, who := "agricultural commodities, medicine, and medical devices that are not covered by the general licenses in paragraphs (a)(2) through (4) of this section", what := "commodities, medicine, and devices to military, intelligence, or law enforcement purchasers", refs := [⟨UsLaw.Cfr.T31.«s560.530», "d/6", some 55⟩, ⟨UsLaw.Cfr.T31.«s560.530», "e/1/ii/D", some 63⟩], quote := "to military, intelligence, or law enforcement" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/2/i", some 9⟩, rules := [{ kind := .permission, who := "covered person", what := "export or reexport authorized agricultural commodities and conduct related transactions", exc := ["a/2/ii", "a/2/iii"], refs := [⟨UsLaw.Cfr.T31.«s560.530», "d/6", some 55⟩, ⟨UsLaw.Cfr.T31.«s560.530», "e/1/ii/D", some 63⟩, ⟨UsLaw.Cfr.T31.«s560.532», "", none⟩], quote := "are hereby authorized, provided that" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/2/ii", some 10⟩, rules := [{ kind := .exemption, who := "specified agricultural commodities", what := "excluded from general license in (a)(2)(i)", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/2/i", some 9⟩], quote := "does not authorize the exportation or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/2/iii", some 11⟩, rules := [{ kind := .exemption, who := "covered person", what := "general license does not authorize exports to military, intelligence, or police", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/2/i", some 9⟩], quote := "does not authorize the exportation or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/2/iv", some 12⟩, rules := [{ kind := .permission, who := "covered person", what := "provide training necessary and incident to safe use of agricultural commodities", cond := ["a/2/iv/A", "a/2/iv/B", "a/2/iv/C"], refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/2/iv/A", some 13⟩, ⟨UsLaw.Cfr.T31.«s560.530», "a/2/iv/B", some 14⟩, ⟨UsLaw.Cfr.T31.«s560.530», "a/2/iv/C", some 15⟩, ⟨UsLaw.Cfr.T31.«s560.530», "a/2/i", some 9⟩], quote := "related training. The provision by a" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/2/iv/A", some 13⟩, rules := [{ kind := .effect, who := "covered person", what := "payment terms limited to those authorized by § 560.532", refs := [⟨UsLaw.Cfr.T31.«s560.532», "", none⟩], quote := "limited to, and consistent with, those" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/2/iv/B", some 14⟩, rules := [{ kind := .effect, who := "covered person", what := "technology released must be designated as EAR99", quote := "designated as EAR99; and" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/2/iv/C", some 15⟩, rules := [{ kind := .prohibition, who := "covered person", what := "provide training to military, intelligence, or law enforcement entity", quote := "not provided to any military, intelligence" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/3/i", some 17⟩, rules := [{ kind := .permission, who := "covered person", what := "export or reexport authorized medicine and medical devices", exc := ["a/3/ii", "a/3/iii", "a/3/iv"], refs := [⟨UsLaw.Cfr.T31.«s560.530», "e/1/ii/D", some 63⟩, ⟨UsLaw.Cfr.T31.«s560.532», "", none⟩], quote := "are hereby authorized, provided that" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/3/ii", some 18⟩, rules := [{ kind := .exemption, who := "covered person", what := "excluded medical devices on OFAC List require specific authorization", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/3/i", some 17⟩], quote := "does not authorize the exportation or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/3/iii", some 19⟩, rules := [{ kind := .exemption, who := "covered person", what := "excluded medicines listed are not authorized under general license", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/3/i", some 17⟩], quote := "does not authorize the exportation or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/3/iv", some 20⟩, rules := [{ kind := .exemption, who := "covered person", what := "general license does not authorize exports to military, intelligence, or police", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/3/i", some 17⟩], quote := "does not authorize the exportation or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/3/v", some 21⟩, rules := [{ kind := .permission, who := "covered person", what := "provide training necessary and incident to safe use of medicine and devices", cond := ["a/3/v/A", "a/3/v/B", "a/3/v/C"], refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/3/v/A", some 22⟩, ⟨UsLaw.Cfr.T31.«s560.530», "a/3/v/B", some 23⟩, ⟨UsLaw.Cfr.T31.«s560.530», "a/3/v/C", some 24⟩, ⟨UsLaw.Cfr.T31.«s560.530», "a/3/i", some 17⟩], quote := "related training. The provision by a" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/3/v/A", some 22⟩, rules := [{ kind := .effect, who := "covered person", what := "payment terms limited to those authorized by § 560.532", refs := [⟨UsLaw.Cfr.T31.«s560.532», "", none⟩], quote := "limited to, and consistent with, those" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/3/v/B", some 23⟩, rules := [{ kind := .effect, who := "covered person", what := "technology released must be designated as EAR99", quote := "designated as EAR99; and" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/3/v/C", some 24⟩, rules := [{ kind := .prohibition, who := "covered person", what := "provide training to military, intelligence, or law enforcement entity", quote := "not provided to any military, intelligence" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/4/i", some 26⟩, rules := [{ kind := .permission, who := "covered person", what := "export or reexport medical device replacement parts and conduct related transactions", cond := ["a/4/i/A", "a/4/i/B", "a/4/i/C", "a/4/i/D"], exc := ["a/4/ii"], refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T31.«s560.530», "a/3/i", some 17⟩, ⟨UsLaw.Cfr.T31.«s560.532», "", none⟩], quote := "are hereby authorized, provided that" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/4/i/A", some 27⟩, rules := [{ kind := .effect, who := "replacement parts", what := "must be designated as EAR99 or equivalent", quote := "designated as EAR99, or, in the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/4/i/B", some 28⟩, rules := [{ kind := .effect, who := "replacement parts", what := "must replace broken component or be for preventative maintenance", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/3/i", some 17⟩], quote := "to replace a broken or nonoperational" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/4/i/C", some 29⟩, rules := [{ kind := .effect, who := "replacement parts", what := "stored parts must not exceed number of operational parts in use", quote := "does not exceed the number of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/4/i/D", some 30⟩, rules := [{ kind := .duty, who := "supplier", what := "promptly export or provide broken parts to non-Iranian entity outside Iran", quote := "promptly exported, reexported, or otherwise provided" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/4/ii", some 31⟩, rules := [{ kind := .exemption, who := "covered person", what := "replacement parts authorization excludes military, intelligence, or law enforcement", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/4/i", some 26⟩], quote := "does not authorize the exportation or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/5", some 32⟩, rules := [{ kind := .permission, who := "covered person", what := "export or reexport operational software for authorized medical devices or parts", exc := ["ii"], refs := [⟨UsLaw.Cfr.T31.«s560.530», "e/1/ii/D", some 63⟩, ⟨UsLaw.Cfr.T31.«s560.532», "", none⟩], quote := "Operational software. Except as provided in" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "a/5/ii", some 34⟩, rules := [{ kind := .permission, who := "covered person", what := "export or reexport software updates to original end user", exc := ["ii"], refs := [⟨UsLaw.Cfr.T31.«s560.530», "e/1/ii/D", some 63⟩, ⟨UsLaw.Cfr.T31.«s560.532», "", none⟩], quote := "Software updates. Except as provided in" },
+        { kind := .permission, who := "covered person", what := "export or reexport maintenance and repair services for medical devices", exc := ["ii"], refs := [⟨UsLaw.Cfr.T31.«s560.530», "e/1/ii/D", some 63⟩, ⟨UsLaw.Cfr.T31.«s560.532», "", none⟩], quote := "Maintenance and Repair Services. Except as" },
+        { kind := .exemption, who := "covered person", what := "software and services authorization excludes military, intelligence, or law enforcement", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/5", some 32⟩, ⟨UsLaw.Cfr.T31.«s560.530», "a/5/ii", some 34⟩], quote := "Excluded persons. Paragraphs (a)(5)(i) through" },
+        { kind := .permission, who := "person", what := "import broken, defective, recalled U.S.-origin items previously exported under section", exc := ["ii"], quote := "importation into the United States of" },
+        { kind := .exemption, who := "person", what := "importation authorization excludes items from military, intelligence, or law enforcement", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/5/ii", some 34⟩], quote := "does not authorize the importation into" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "c/1", some 44⟩, rules := [{ kind := .procedure, who := "applicant", what := "provide full legal name and jurisdiction information", quote := "applicant's full legal name (and, if" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "c/2", some 45⟩, rules := [{ kind := .procedure, who := "applicant", what := "provide mailing and street address and responsible contact information", quote := "applicant's mailing and street address (and" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "c/3", some 46⟩, rules := [{ kind := .procedure, who := "applicant", what := "provide names, contact info, and affiliations of all interested transaction parties", quote := "names, mailing addresses, and, if available" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "c/4", some 47⟩, rules := [{ kind := .procedure, who := "applicant", what := "provide description, EAR99 statement, and verification documentation for items", refs := [⟨UsLaw.Cfr.T31.«s560.530», "c/5", some 48⟩], quote := "description of all items to be" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "c/5", some 48⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit BIS Official Commodity Classification certifying EAR99 for specified items", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/3/ii", some 18⟩, ⟨UsLaw.Cfr.T15.«s748.3», "", none⟩], quote := "Official Commodity Classification of EAR99 issued" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "d/6", some 55⟩, rules := [{ kind := .prohibition, who := "person", what := "export or reexport items not designated as EAR99 or EAR99-equivalent", quote := "authorizes the exportation or reexportation of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "e/1/i", some 58⟩, rules := [{ kind := .definition, who := "agricultural commodities", what := "EAR99 products falling within 7 U.S.C. 5602", refs := [⟨UsLaw.Usc.T7.«s5602», "", none⟩], quote := "term “agricultural commodity” as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "e/1/ii", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "e/1/ii/A", some 60⟩, rules := [{ kind := .definition, who := "agricultural commodities", what := "EAR99 products intended for ultimate use in Iran as human or animal food", quote := "Food for humans (including raw, processed" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "e/1/ii/B", some 61⟩, rules := [{ kind := .definition, who := "agricultural commodities", what := "EAR99 seeds for food crops intended for ultimate use in Iran", quote := "Seeds for food crops;" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "e/1/ii/C", some 62⟩, rules := [{ kind := .definition, who := "agricultural commodities", what := "EAR99 fertilizers or organic fertilizers intended for ultimate use in Iran", quote := "Fertilizers or organic fertilizers; or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.530», "e/1/ii/D", some 63⟩, rules := [{ kind := .definition, who := "agricultural commodities", what := "EAR99 reproductive materials for production of food animals in Iran", quote := "Reproductive materials (such as live animals" }] }],
+    worded := [some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 44, some 45, some 46, some 47, some 48, some 55, some 58, some 59, some 60, some 61, some 62, some 63] }
+
+noncomputable def c_s560_532 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.532»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.532», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.532», "a/1", some 1⟩, rules := [{ kind := .permission, who := "any person", what := "pay cash in advance", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a", some 0⟩], quote := "Payment of cash in advance" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.532», "a/2", some 2⟩, rules := [{ kind := .permission, who := "any person", what := "sell on open account", exc := ["credit extended account receivable is transferred"], refs := [⟨UsLaw.Cfr.T31.«s560.530», "a", some 0⟩], quote := "Sales on open account, provided that" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.532», "a/3", some 3⟩, rules := [{ kind := .permission, who := "third-country financial institutions", what := "finance sales pursuant to § 560.530(a)", exc := ["US person or owned foreign entity", "Iranian financial institution or Iranian Government"], refs := [⟨UsLaw.Cfr.T31.«s560.530», "a", some 0⟩], quote := "Financing by third-country financial institutions" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.532», "a/4", some 4⟩, rules := [{ kind := .permission, who := "Iranian financial institution", what := "issue letter of credit", cond := ["property blocked solely under this part", "advised by eligible third-country institution first"], refs := [⟨UsLaw.Cfr.T31.«s560.530», "a", some 0⟩], quote := "Letter of credit issued by an" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.532», "b", some 5⟩, rules := [{ kind := .power, who := "OFAC", what := "issue specific licenses for alternate payment terms", refs := [⟨UsLaw.Cfr.T31.«s560.530», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.532», "a", some 0⟩], quote := "Specific licenses may be issued on" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.532», "c/1", some 7⟩, rules := [{ kind := .prohibition, who := "any person", what := "debit an account blocked pursuant to this part", quote := "Nothing in this section authorizes payment" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.532», "c/2", some 8⟩, rules := [{ kind := .prohibition, who := "any person", what := "debit or credit Iranian accounts", refs := [⟨UsLaw.Cfr.T31.«s560.320», "", none⟩], quote := "Nothing in this section authorizes payment" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.532», "d", some 9⟩, rules := [{ kind := .prohibition, who := "any person", what := "commercially export to Iran with US Government assistance", exc := ["Presidential waiver"], quote := "no commercial exportation to Iran may" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.532», "e", some 10⟩, rules := [{ kind := .prohibition, who := "foreign entity owned or controlled by US person", what := "engage in transaction prohibited by other parts", cond := ["prohibited if engaged by US person"], refs := [⟨UsLaw.Cfr.T31.«s560.215», "", none⟩], quote := "Nothing in this section authorizes any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s560_533 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.533»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.533», "a", some 0⟩, rules := [{ kind := .permission, who := "United States persons", what := "provide brokerage services on behalf of US persons", cond := ["authorized by license under § 560.530"], refs := [⟨UsLaw.Cfr.T31.«s560.530», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T31.«s560.530», "a/2", some 8⟩, ⟨UsLaw.Cfr.T31.«s560.530», "a/3", some 16⟩, ⟨UsLaw.Cfr.T31.«s560.530», "a/4", some 25⟩], quote := "United States persons are authorized to" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.533», "b", some 1⟩, rules := [{ kind := .power, who := "OFAC", what := "issue specific licenses for non-US person brokerage", refs := [⟨UsLaw.Cfr.T31.«s560.530», "", none⟩], quote := "Specific licenses may be issued on" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.533», "c", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "debit or credit Iranian accounts for brokerage fee", refs := [⟨UsLaw.Cfr.T31.«s560.320», "", none⟩], quote := "Payment for any brokerage fee earned" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.533», "d", some 3⟩, rules := [{ kind := .other, who := "any person", what := "attend to recordkeeping and reporting requirements", refs := [⟨UsLaw.Cfr.T31.«s501.601», "", none⟩, ⟨UsLaw.Cfr.T31.«s501.602», "", none⟩], quote := "Attention is drawn to the recordkeeping" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s560_534 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.534»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.534», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.534», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.534», "a/1/i", some 2⟩, rules := [{ kind := .permission, who := "any person", what := "import Iranian-origin specified foodstuffs into the US", exc := ["under seizure or forfeiture proceedings"], when := "through 11:59 pm EDT August 6, 2018", refs := [⟨UsLaw.Cfr.T31.«s560.534», "b", some 5⟩, ⟨UsLaw.Cfr.T31.«s560.534», "c", some 6⟩], quote := "Foodstuffs intended for human consumption that" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.534», "a/1/ii", some 3⟩, rules := [{ kind := .permission, who := "any person", what := "import Iranian-origin specified carpets into the US", exc := ["under seizure or forfeiture proceedings"], when := "through 11:59 pm EDT August 6, 2018", refs := [⟨UsLaw.Cfr.T31.«s560.534», "b", some 5⟩, ⟨UsLaw.Cfr.T31.«s560.534», "c", some 6⟩], quote := "Carpets and other textile floor coverings" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.534», "a/2", some 4⟩, rules := [{ kind := .permission, who := "United States persons", what := "engage in transactions related to specified goods", exc := ["involves export to blocked person"], when := "through 11:59 pm EDT August 6, 2018", refs := [⟨UsLaw.Cfr.T31.«s560.534», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.211», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.405», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.516», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.534», "b", some 5⟩, ⟨UsLaw.Cfr.T31.«s560.534», "c", some 6⟩], quote := "United States persons, wherever located, engaging" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.534», "b", some 5⟩, rules := [{ kind := .prohibition, who := "any person", what := "import seized, detained, or forfeited goods", exc := ["conditions satisfied or CBP auction disposition"], quote := "This general license does not authorize" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.534», "c", some 6⟩, rules := [{ kind := .prohibition, who := "any person", what := "debit or credit Iranian accounts", refs := [⟨UsLaw.Cfr.T31.«s560.320», "", none⟩], quote := "Nothing in this section authorizes debits" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s560_535 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.535»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.535», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.535», "a/1", some 1⟩, rules := [{ kind := .permission, who := "United States depository institutions", what := "issue letters of credit for Iranian purchases", exc := ["advised or confirmed by blocked person"], when := "through 11:59 pm EDT August 6, 2018", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.534», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.535», "b", some 4⟩], quote := "United States depository institutions issuing letters" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.535», "a/2", some 2⟩, rules := [{ kind := .permission, who := "United States depository institutions", what := "handle letters of credit for third-country goods", exc := ["purchase from or handled by blocked person"], when := "through 11:59 pm EDT August 6, 2018", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.534», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.535», "b", some 4⟩], quote := "United States depository institutions issuing, advising," }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.535», "a/3", some 3⟩, rules := [{ kind := .permission, who := "United States persons", what := "act as brokers for specified Iranian-origin goods", exc := ["goods exported or supplied to blocked person"], when := "through 11:59 pm EDT August 6, 2018", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.534», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.535», "b", some 4⟩], quote := "United States persons, wherever located, acting" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.535», "b", some 4⟩, rules := [{ kind := .prohibition, who := "any person", what := "debit or credit Iranian accounts", refs := [⟨UsLaw.Cfr.T31.«s560.320», "", none⟩], quote := "Nothing in this section authorizes debits" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s560_536 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.536»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.536», "a", some 0⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "engage in wind down of contingent contract negotiations", when := "through 11:59 pm EDT August 6, 2018", refs := [⟨UsLaw.Cfr.T31.«s560.536», "b", some 1⟩], quote := "U.S. persons engaging in all transactions" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.536», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "export goods or technology to blocked persons", refs := [⟨UsLaw.Cfr.T31.«s560.536», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "Nothing in paragraph (a) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.536», "c", some 2⟩, rules := [{ kind := .definition, who := "contingent contract", what := "contract whose performance is expressly contingent on OFAC license", quote := "the term “contingent contract” means" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s560_537 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.537»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "a", some 0⟩, rules := [{ kind := .permission, who := "U.S.-owned or -controlled foreign entity", what := "engage in wind down of transactions with Iran", exc := ["transactions specified in paragraph (c)"], when := "through 11:59 pm EST November 4, 2018", refs := [⟨UsLaw.Cfr.T31.«s560.215», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.537», "c", some 4⟩], quote := "an entity owned or controlled by" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "b/1", some 2⟩, rules := [{ kind := .permission, who := "United States person", what := "establish or alter operating policies and procedures", when := "through 11:59 pm EST November 4, 2018", refs := [⟨UsLaw.Cfr.T31.«s560.537», "a", some 0⟩], quote := "Activities related to the establishment or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "b/2", some 3⟩, rules := [{ kind := .permission, who := "United States person", what := "make available automated globally integrated business systems", when := "through 11:59 pm EST November 4, 2018", refs := [⟨UsLaw.Cfr.T31.«s560.537», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.537», "d/3", some 16⟩], quote := "Activities to make available to those" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "U.S.-owned or -controlled foreign entity", what := "engage in unauthorized exports or reexports", refs := [⟨UsLaw.Cfr.T31.«s560.204», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.205», "", none⟩], quote := "The exportation, reexportation, sale, or supply," }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "c/2", some 6⟩, rules := [{ kind := .prohibition, who := "U.S.-owned or -controlled foreign entity", what := "transfer funds through US depository institution or broker", quote := "Any transfer of funds to, from," }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "c/3", some 7⟩, rules := [{ kind := .prohibition, who := "U.S.-owned or -controlled foreign entity", what := "transact with SDN or commit prohibited activity", quote := "Any person on OFAC's list of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "c/4", some 8⟩, rules := [{ kind := .prohibition, who := "U.S.-owned or -controlled foreign entity", what := "transact with person on Foreign Sanctions Evaders list", quote := "Any person identified on the List" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "c/5", some 9⟩, rules := [{ kind := .prohibition, who := "U.S.-owned or -controlled foreign entity", what := "transact involving EAR-prohibited items or denied persons", quote := "Any activity involving any item (including" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "c/6", some 10⟩, rules := [{ kind := .prohibition, who := "U.S.-owned or -controlled foreign entity", what := "transact with Iranian military or security entity", quote := "Any military, paramilitary, intelligence, or law" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "c/7", some 11⟩, rules := [{ kind := .prohibition, who := "U.S.-owned or -controlled foreign entity", what := "engage in activity sanctionable under specified Executive orders", quote := "Any activity that is sanctionable under" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "c/8", some 12⟩, rules := [{ kind := .prohibition, who := "U.S.-owned or -controlled foreign entity", what := "engage in unapproved nuclear activity involving Iran", quote := "Any nuclear activity involving Iran that" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "d/1", some 14⟩, rules := [{ kind := .definition, who := "automated", what := "system operating passively without human intervention", refs := [⟨UsLaw.Cfr.T31.«s560.537», "b/2", some 3⟩], quote := "the term “automated” refers to" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "d/2", some 15⟩, rules := [{ kind := .definition, who := "globally integrated", what := "system available to global organization in general use", refs := [⟨UsLaw.Cfr.T31.«s560.537», "b/2", some 3⟩], quote := "the term “globally integrated” refers" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.537», "d/3", some 16⟩, rules := [{ kind := .prohibition, who := "United States person", what := "use automated systems for US financial fund transfers", refs := [⟨UsLaw.Cfr.T31.«s560.537», "b/2", some 3⟩], quote := "Paragraph (b)(2) of this section does" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16] }
+
+noncomputable def c_s560_538 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.538»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "engage in transactions incident to written publications", exc := ["transaction parties include Government of Iran"], refs := [⟨UsLaw.Cfr.T31.«s560.538», "b", some 10⟩, ⟨UsLaw.Cfr.T31.«s560.538», "c", some 15⟩, ⟨UsLaw.Cfr.T31.«s560.538», "d", some 16⟩], quote := "U.S. persons are authorized to engage" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "a/1", some 1⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "commission and make advance payments for written publications", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "Commissioning and making advance payments for" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "a/2", some 2⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "collaborate on creating and enhancing written publications", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "Collaborating on the creation and enhancement" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "a/3/i", some 4⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "augment written publications with artwork, translation, or software", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "Augmenting written publications through the addition" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "a/3/ii", some 5⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "export embedded reading software designated EAR99 or exempt", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "Exporting embedded software necessary for reading," }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "a/4", some 6⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "substantively edit written publications", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "Substantive editing of written publications;" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "a/5", some 7⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "pay royalties for written publications", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "Payment of royalties for written publications;" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "a/6", some 8⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "create or undertake marketing campaign for written publication", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "Creating or undertaking a marketing campaign" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "a/7", some 9⟩, rules := [{ kind := .permission, who := "U.S. persons", what := "engage in other transactions incident to written publications", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "Other transactions necessary and ordinarily incident" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "b/1", some 11⟩, rules := [{ kind := .prohibition, who := "U.S. persons", what := "provide or receive non-incident individualized or customized services", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "To provide or receive individualized or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "b/2", some 12⟩, rules := [{ kind := .prohibition, who := "U.S. persons", what := "market non-publications or market for Government of Iran", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "To create or undertake for any" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "b/3", some 13⟩, rules := [{ kind := .prohibition, who := "U.S. persons", what := "export or import goods to or from Iran", exc := ["embedded software authorized in paragraph (a)(3)(ii)"], refs := [⟨UsLaw.Cfr.T31.«s560.538», "a/3/ii", some 5⟩], quote := "To engage in the exportation or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "b/4", some 14⟩, rules := [{ kind := .prohibition, who := "U.S. persons", what := "operate publishing house, outlet, or office in Iran", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "To operate a publishing house, sales" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "c", some 15⟩, rules := [{ kind := .prohibition, who := "U.S. persons", what := "engage Iranian publishing houses or translators", exc := ["primarily for dissemination of written publications in Iran"], quote := "This section does not authorize U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "d", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "d/1", some 17⟩, rules := [{ kind := .prohibition, who := "any person", what := "export or import software development, production, design services", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "The exportation from or importation into" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "d/2", some 18⟩, rules := [{ kind := .prohibition, who := "any person", what := "transact for ITAR, EAR, or DOE controlled technology", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "Transactions for the development, production, design," }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "d/3", some 19⟩, rules := [{ kind := .prohibition, who := "any person", what := "export restricted nuclear information or technology", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "The exportation of information or technology" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "d/4", some 20⟩, rules := [{ kind := .prohibition, who := "U.S. persons", what := "export EAR items for prohibited uses or users", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "The exportation of any item (including" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.538», "d/5", some 21⟩, rules := [{ kind := .prohibition, who := "any person", what := "export ITAR licensed or agency-regulated information", refs := [⟨UsLaw.Cfr.T31.«s560.538», "a", some 0⟩], quote := "The exportation of information subject to" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s560_539 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.539»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.539», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.539», "a/1", some 1⟩, rules := [{ kind := .permission, who := "employees, grantees, or contractors of the UN", what := "conduct official business of the United Nations", exc := ["involving the Iranian Red Crescent Society"], refs := [⟨UsLaw.Cfr.T31.«s560.539», "b", some 6⟩], quote := "The United Nations, including its Programmes," }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.539», "a/2", some 2⟩, rules := [{ kind := .permission, who := "employees, grantees, or contractors of ICSID or MIGA", what := "conduct official business of ICSID or MIGA", exc := ["involving the Iranian Red Crescent Society"], refs := [⟨UsLaw.Cfr.T31.«s560.539», "b", some 6⟩], quote := "The International Centre for Settlement of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.539», "a/3", some 3⟩, rules := [{ kind := .permission, who := "employees, grantees, or contractors of specified regional development banks", what := "conduct official business of specified regional development banks", exc := ["involving the Iranian Red Crescent Society"], refs := [⟨UsLaw.Cfr.T31.«s560.539», "b", some 6⟩], quote := "The African Development Bank Group, the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.539», "a/4", some 4⟩, rules := [{ kind := .permission, who := "employees, grantees, or contractors of ICRC or IFRC", what := "conduct official business of ICRC or IFRC", exc := ["involving the Iranian Red Crescent Society"], refs := [⟨UsLaw.Cfr.T31.«s560.539», "b", some 6⟩], quote := "The International Committee of the Red" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.539», "a/5", some 5⟩, rules := [{ kind := .permission, who := "employees, grantees, or contractors of Global Fund or Gavi", what := "conduct official business of Global Fund or Gavi", exc := ["involving the Iranian Red Crescent Society"], refs := [⟨UsLaw.Cfr.T31.«s560.539», "b", some 6⟩], quote := "The Global Fund to Fight AIDS," }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.539», "b", some 6⟩, rules := [{ kind := .prohibition, who := "any person", what := "engage in transactions involving Iranian Red Crescent Society", refs := [⟨UsLaw.Cfr.T31.«s560.539», "a", some 0⟩], quote := "This section does not authorize any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s560_540 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.540»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.540», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.540», "a/1", some 1⟩, rules := [{ kind := .permission, who := "person", what := "export or reexport communications services to Iran", refs := [⟨UsLaw.Cfr.T31.«s560.540», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/1", some 16⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/2", some 17⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/3", some 18⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/4", some 19⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/5", some 20⟩], quote := "The exportation or reexportation, directly or" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.540», "a/2", some 2⟩, rules := [{ kind := .permission, who := "person", what := "export or provide certain software subject to EAR to Iran", refs := [⟨UsLaw.Cfr.T31.«s560.540», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/1", some 16⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/2", some 17⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/3", some 18⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/4", some 19⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/5", some 20⟩], quote := "The exportation, reexportation, or provision," }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.540», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "U.S. person", what := "export or provide foreign origin non-EAR software to Iran", refs := [⟨UsLaw.Cfr.T31.«s560.540», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/1", some 16⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/2", some 17⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/3", some 18⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/4", some 19⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/5", some 20⟩], quote := "The exportation, reexportation, or provision, directly" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.540», "a/3/i", some 6⟩, rules := [{ kind := .permission, who := "person", what := "export or provide EAR items on specified List to Iran", refs := [⟨UsLaw.Cfr.T31.«s560.540», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/1", some 16⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/2", some 17⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/3", some 18⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/4", some 19⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/5", some 20⟩], quote := "In the case of hardware and software" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.540», "a/3/ii", some 7⟩, rules := [{ kind := .permission, who := "U.S. person", what := "export or provide non-EAR items on List to Iran", refs := [⟨UsLaw.Cfr.T31.«s560.540», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/1", some 16⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/2", some 17⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/3", some 18⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/4", some 19⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/5", some 20⟩], quote := "In the case of hardware and" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.540», "a/3/iii", some 8⟩, rules := [{ kind := .permission, who := "person", what := "export or provide non-EAR 734.3(b)(3) software on List", refs := [⟨UsLaw.Cfr.T31.«s560.540», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/1", some 16⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/2", some 17⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/3", some 18⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/4", some 19⟩, ⟨UsLaw.Cfr.T31.«s560.540», "b/5", some 20⟩], quote := "In the case of software not subject" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.540», "b/1", some 16⟩, rules := [{ kind := .prohibition, who := "person", what := "export communications items intended for Government of Iran or blocked persons", exc := ["authorized under (a)(6)"], refs := [⟨UsLaw.Cfr.T31.«s560.304», "", none⟩], quote := "The exportation, reexportation, or provision, directly" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.540», "b/2", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "export commercial-grade internet connectivity or telecommunications transmission facilities", quote := "The exportation or reexportation, directly or indirectly, of commercial-grade" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.540», "b/3", some 18⟩, rules := [{ kind := .prohibition, who := "person", what := "export certain web-hosting or domain registration services", refs := [⟨UsLaw.Cfr.T31.«s560.304», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "The exportation or reexportation, directly or indirectly, of web-hosting" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.540», "b/4", some 19⟩, rules := [{ kind := .prohibition, who := "U.S.-owned or -controlled foreign entity", what := "engage in transaction prohibited by other parts of chapter V", refs := [⟨UsLaw.Cfr.T31.«s560.215», "", none⟩], quote := "Any transaction by a U.S.-owned or -controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.540», "b/5", some 20⟩, rules := [{ kind := .prohibition, who := "person", what := "act without Commerce authorization where EAR license is required", quote := "Any action or activity involving any item" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.540», "c", some 21⟩, rules := [{ kind := .permission, who := "U.S. financial institution", what := "process funds transfers in furtherance of authorized transaction", cond := ["consistent with § 560.516"], refs := [⟨UsLaw.Cfr.T31.«s560.516», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.540», "a", some 0⟩], quote := "Transfers of funds from Iran or for" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.540», "d", some 22⟩, rules := [{ kind := .power, who := "OFAC", what := "issue specific licenses for communications services, software, hardware", quote := "Specific licenses may be issued on a" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 6, some 7, some 8, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s560_541 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.541»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.541», "", none⟩, rules := [{ kind := .permission, who := "U.S. depository institution or registered broker or dealer", what := "process funds transfers for third-country missions in Iran", cond := ["consistent with § 560.516"], refs := [⟨UsLaw.Cfr.T31.«s560.516», "", none⟩], quote := "United States depository institutions and United States" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_542 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.542»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.542», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "import human remains and receptacles from Iran", quote := "The importation into the United States of" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.542», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "import finished tombstones or grave markers for non-commercial purposes", quote := "The importation into the United States for" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.542», "c", some 2⟩, rules := [{ kind := .permission, who := "person", what := "export human remains and receptacles to Iran", quote := "The direct or indirect exportation from the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.542», "d", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "import Iranian-origin cultural property or archaeological items", quote := "This section does not authorize the importation" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s560_543 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.543»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.543», "a", some 0⟩, rules := [{ kind := .permission, who := "individual who is a U.S. person", what := "sell certain property in Iran and transfer proceeds", cond := ["acquired before U.S. personhood or inherited"], quote := "Individuals who are U.S. persons are" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.543», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.543», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "wind down commercial enterprises in Iran", quote := "The wind-down of commercial enterprises in Iran" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.543», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "reinvest property sale proceeds in Iran", refs := [⟨UsLaw.Cfr.T31.«s560.543», "a", some 0⟩], quote := "The re-investment in Iran of the" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.543», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "export goods or technology to Iran", quote := "The exportation or reexportation to Iran of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s560_544 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.544»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "a/1", some 1⟩, rules := [{ kind := .permission, who := "U.S. undergraduate institution", what := "hire faculty and staff ordinarily resident in Iran", exc := ["restricted by paragraph (c)"], refs := [⟨UsLaw.Cfr.T31.«s560.544», "c", some 15⟩], quote := "Recruit, hire, and employ faculty and" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "a/2", some 2⟩, rules := [{ kind := .permission, who := "U.S. undergraduate institution", what := "enroll students ordinarily resident in Iran", exc := ["restricted by paragraph (c)"], refs := [⟨UsLaw.Cfr.T31.«s560.544», "c", some 15⟩], quote := "Recruit, enroll, and educate students who" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "a/3", some 3⟩, rules := [{ kind := .permission, who := "U.S. undergraduate institution", what := "enter and perform exchange agreements with Iranian universities", exc := ["restricted by paragraph (c)"], refs := [⟨UsLaw.Cfr.T31.«s560.544», "c", some 15⟩], quote := "Enter into and perform exchange agreements with" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "a/4", some 4⟩, rules := [{ kind := .permission, who := "U.S. undergraduate institution", what := "provide scholarships to students ordinarily resident in Iran", exc := ["restricted by paragraph (c)"], refs := [⟨UsLaw.Cfr.T31.«s560.544», "c", some 15⟩], quote := "Provide scholarships to students ordinarily resident" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "a/5", some 5⟩, rules := [{ kind := .permission, who := "U.S. undergraduate institution", what := "recruit Iran-resident individuals for events and provide compensation", exc := ["restricted by paragraph (c)"], refs := [⟨UsLaw.Cfr.T31.«s560.544», "c", some 15⟩], quote := "Recruit individuals ordinarily resident in Iran," }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "b/1", some 7⟩, rules := [{ kind := .permission, who := "U.S. undergraduate institution", what := "release technology or software to Iran-resident students", cond := ["incident to program", "EAR99 or educational", "no Commerce license needed"], exc := ["student is agent of Government of Iran"], refs := [⟨UsLaw.Cfr.T31.«s560.544», "c", some 15⟩, ⟨UsLaw.Cfr.T15.«s734.9», "", none⟩], quote := "Paragraph (a)(2) of this section authorizes" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "b/1/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "b/1/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "b/1/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "b/1/iv", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "b/2", some 12⟩, rules := [{ kind := .permission, who := "student ordinarily resident in Iran", what := "enroll in certain math, science, or engineering courses", cond := ["required for humanities, social sciences, law, or business"], refs := [⟨UsLaw.Cfr.T31.«s560.544», "b/2/i", some 13⟩, ⟨UsLaw.Cfr.T31.«s560.544», "b/2/ii", some 14⟩], quote := "This section authorizes enrollment in undergraduate" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "b/2/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "b/2/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "c", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "export goods or technology to Iran or Government", exc := ["expressly authorized in paragraph (b)"], refs := [⟨UsLaw.Cfr.T31.«s560.544», "b", some 6⟩, ⟨UsLaw.Cfr.T31.«s560.418», "", none⟩], quote := "This section does not authorize the exportation" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.544», "d", some 16⟩, rules := [{ kind := .power, who := "OFAC", what := "issue specific licenses for third-country graduate educational programs", quote := "Specific licenses may be issued on a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s560_545 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.545»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.545», "a", some 0⟩, rules := [{ kind := .power, who := "OFAC", what := "issue specific licenses to U.S. entities for human rights and democracy", refs := [⟨UsLaw.Cfr.T31.«s560.545», "a/1", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.545», "a/2", some 2⟩], quote := "Specific licenses may be issued on a" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.545», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.545», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.545», "b", some 3⟩, rules := [{ kind := .power, who := "OFAC", what := "issue specific licenses to U.S. persons for beneficial projects", refs := [⟨UsLaw.Cfr.T31.«s560.545», "b/1", some 4⟩, ⟨UsLaw.Cfr.T31.«s560.545», "b/2", some 5⟩, ⟨UsLaw.Cfr.T31.«s560.545», "b/3", some 6⟩, ⟨UsLaw.Cfr.T31.«s560.545», "b/4", some 7⟩], quote := "Specific licenses may be issued on a case-by-case basis to authorize U.S. persons" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.545», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.545», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.545», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.545», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.545», "c", some 8⟩, rules := [{ kind := .effect, who := "OFAC", what := "specific licenses generally exclude CCL-listed goods and technology", quote := "Specific licenses issued pursuant to this section" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s560_546 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.546»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.546», "", none⟩, rules := [{ kind := .duty, who := "U.S. financial institution", what := "block payments or credit transfers involving blocked persons", refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "Any payment of funds or transfer of" },
+        { kind := .permission, who := "U.S. financial institution", what := "transfer funds between blocked accounts in same name", exc := ["transfer made from U.S. to outside U.S."], quote := "A transfer of funds or credit by" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_547 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.547»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.547», "a", some 0⟩, rules := [{ kind := .permission, who := "U.S. financial institution", what := "debit blocked account for normal service charges", quote := "A U.S. financial institution is authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.547», "b", some 1⟩, rules := [{ kind := .definition, who := "normal service charges", what := "fees, costs, interest, and charges listed in subsection", quote := "the term normal service charges shall include" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s560_548 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.548»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.548», "", none⟩, rules := [{ kind := .permission, who := "U.S. financial institution", what := "invest and reinvest blocked assets", cond := ["conditions in paragraphs (a) through (c) met"], refs := [⟨UsLaw.Cfr.T31.«s560.213», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.211», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.548», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.548», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.548», "c", some 2⟩], quote := "U.S. financial institutions are authorized to" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.548», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.548», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.548», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s560_549 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.549»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.549», "", none⟩, rules := [{ kind := .power, who := "OFAC", what := "issue specific licenses for Iranian news bureau offices", quote := "Specific licenses may be issued on a" }] }],
+    worded := [none] }
+
+noncomputable def c_s560_550 : Coverage :=
+  { sec := UsLaw.Cfr.T31.«s560.550»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T31.«s560.550», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "transfer noncommercial personal remittances to or from Iran", cond := ["processed by U.S. depository institution/broker", "no Iranian account debited/credited", "not through Government"], refs := [⟨UsLaw.Cfr.T31.«s560.211», "", none⟩, ⟨UsLaw.Cfr.T31.«s560.304», "", none⟩], quote := "the transfer of funds to or from" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.550», "b", some 1⟩, rules := [{ kind := .definition, who := "Noncommercial, personal remittances", what := "noncommercial remittances excluding charitable donations and business support", quote := "Noncommercial, personal remittances do not include" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.550», "c", some 2⟩, rules := [{ kind := .permission, who := "transferring institution", what := "rely on originator compliance absent reason to know otherwise", refs := [⟨UsLaw.Cfr.T31.«s560.550», "a", some 0⟩], quote := "The transferring institutions identified in paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s560.550», "d", some 3⟩, rules := [{ kind := .permission, who := "individual who is a U.S. person", what := "carry noncommercial personal remittance funds to Iran", cond := ["carrying funds on own behalf"], refs := [⟨UsLaw.Cfr.T31.«s560.550», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s560.550», "b", some 1⟩, ⟨UsLaw.Cfr.T31.«s560.211», "", none⟩], quote := "An individual who is a U.S. person" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def all : List Coverage := [c_s558_504, c_s558_505, c_s558_506, c_s558_507, c_s558_508, c_s558_509, c_s558_510, c_s558_511, c_s558_512, c_s558_513, c_s56_1, c_s56_2, c_s560_101, c_s560_102, c_s560_103, c_s560_104, c_s560_105, c_s560_106, c_s560_201, c_s560_203, c_s560_204, c_s560_205, c_s560_206, c_s560_207, c_s560_208, c_s560_209, c_s560_210, c_s560_211, c_s560_212, c_s560_213, c_s560_214, c_s560_215, c_s560_301, c_s560_303, c_s560_304, c_s560_305, c_s560_306, c_s560_307, c_s560_308, c_s560_310, c_s560_311, c_s560_312, c_s560_313, c_s560_314, c_s560_315, c_s560_316, c_s560_317, c_s560_319, c_s560_320, c_s560_321, c_s560_322, c_s560_323, c_s560_324, c_s560_325, c_s560_326, c_s560_327, c_s560_401, c_s560_402, c_s560_403, c_s560_405, c_s560_406, c_s560_407, c_s560_408, c_s560_410, c_s560_412, c_s560_414, c_s560_416, c_s560_417, c_s560_418, c_s560_419, c_s560_420, c_s560_421, c_s560_422, c_s560_423, c_s560_424, c_s560_425, c_s560_426, c_s560_427, c_s560_428, c_s560_501, c_s560_502, c_s560_503, c_s560_505, c_s560_506, c_s560_508, c_s560_509, c_s560_510, c_s560_512, c_s560_516, c_s560_517, c_s560_518, c_s560_519, c_s560_521, c_s560_522, c_s560_523, c_s560_524, c_s560_525, c_s560_527, c_s560_528, c_s560_529, c_s560_530, c_s560_532, c_s560_533, c_s560_534, c_s560_535, c_s560_536, c_s560_537, c_s560_538, c_s560_539, c_s560_540, c_s560_541, c_s560_542, c_s560_543, c_s560_544, c_s560_545, c_s560_546, c_s560_547, c_s560_548, c_s560_549, c_s560_550]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s561_315, c_s561_316, c_s561_317, c_s561_318, c_s561_319, c_s561_320, c_s561_321, c_s561_322, c_s561_323, c_s561_324, c_s561_325, c_s561_326, c_s561_327, c_s561_328, c_s561_329, c_s561_330, c_s561_331, c_s561_332, c_s561_333, c_s561_334, c_s561_335, c_s561_336, c_s561_337, c_s561_401, c_s561_402, c_s561_403, c_s561_404, c_s561_405, c_s561_406, c_s561_407, c_s561_408, c_s561_501, c_s561_502, c_s561_503, c_s561_504, c_s561_505, c_s562_101, c_s562_102, c_s562_103, c_s562_104, c_s562_105, c_s562_106, c_s562_201, c_s562_202, c_s562_203, c_s562_301, c_s562_302, c_s562_303, c_s562_304, c_s562_305, c_s562_306, c_s562_307, c_s562_308, c_s562_309, c_s562_310, c_s562_311, c_s562_312, c_s562_313, c_s562_314, c_s562_315, c_s562_316, c_s562_317, c_s562_318, c_s562_402, c_s562_403, c_s562_404, c_s562_405, c_s562_406, c_s562_407, c_s562_503, c_s562_504, c_s562_505, c_s562_506, c_s562_507, c_s562_508, c_s562_509, c_s562_510, c_s562_511, c_s566_102, c_s566_103, c_s566_104, c_s566_105, c_s566_106, c_s566_201, c_s566_202, c_s566_203, c_s566_300, c_s566_301, c_s566_302, c_s566_303, c_s566_304, c_s566_305, c_s566_306, c_s566_307, c_s566_308, c_s566_309, c_s566_310, c_s566_311, c_s566_312, c_s566_313, c_s566_314, c_s566_315, c_s566_316, c_s566_317, c_s566_318, c_s566_319, c_s566_320, c_s566_401, c_s566_402, c_s566_403, c_s566_404, c_s566_501, c_s566_502, c_s566_503, c_s566_504, c_s569_101, c_s569_102, c_s569_103, c_s569_104, c_s569_105].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s558_504, c_s558_505, c_s558_506, c_s558_507, c_s558_508, c_s558_509, c_s558_510, c_s558_511, c_s558_512, c_s558_513, c_s56_1, c_s56_2, c_s560_101, c_s560_102, c_s560_103, c_s560_104, c_s560_105, c_s560_106, c_s560_201, c_s560_203, c_s560_204, c_s560_205, c_s560_206, c_s560_207, c_s560_208, c_s560_209, c_s560_210, c_s560_211, c_s560_212, c_s560_213, c_s560_214, c_s560_215, c_s560_301, c_s560_303, c_s560_304, c_s560_305, c_s560_306, c_s560_307, c_s560_308, c_s560_310, c_s560_311, c_s560_312, c_s560_313, c_s560_314, c_s560_315, c_s560_316, c_s560_317, c_s560_319, c_s560_320, c_s560_321, c_s560_322, c_s560_323, c_s560_324, c_s560_325, c_s560_326, c_s560_327, c_s560_401, c_s560_402, c_s560_403, c_s560_405, c_s560_406, c_s560_407, c_s560_408, c_s560_410, c_s560_412, c_s560_414, c_s560_416, c_s560_417, c_s560_418, c_s560_419, c_s560_420, c_s560_421, c_s560_422, c_s560_423, c_s560_424, c_s560_425, c_s560_426, c_s560_427, c_s560_428, c_s560_501, c_s560_502, c_s560_503, c_s560_505].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s560_506, c_s560_508, c_s560_509, c_s560_510, c_s560_512, c_s560_516, c_s560_517, c_s560_518, c_s560_519, c_s560_521, c_s560_522, c_s560_523, c_s560_524, c_s560_525, c_s560_527, c_s560_528, c_s560_529, c_s560_530, c_s560_532, c_s560_533, c_s560_534, c_s560_535, c_s560_536, c_s560_537, c_s560_538, c_s560_539, c_s560_540, c_s560_541, c_s560_542, c_s560_543, c_s560_544, c_s560_545, c_s560_546, c_s560_547, c_s560_548, c_s560_549, c_s560_550].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T31.N10

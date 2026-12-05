@@ -1,11 +1,11 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T9.S0
-import UsLaw.Cfr.T9.S1
 import UsLaw.Cfr.T9.S2
+import UsLaw.Cfr.T9.S3
 import UsLaw.Cfr.T9.S4
 import UsLaw.Cfr.T9.S5
 import UsLaw.Cfr.T9.S6
 import UsLaw.Cfr.T9.S7
+import UsLaw.Cfr.T9.S8
 
 namespace UsLaw.Faults.Cfr.Typo.F122
 open UsLaw
@@ -23,7 +23,7 @@ noncomputable def f_751f79b41d89 : Fault := { id := "751f79b41d89", kind := .typ
 /-- /us/cfr/t9/s317.313/m/1/ii/E: The cross-reference uses the letter 'l' instead of the digit '1' in 'paragraph (m)(l)(ii)(A)'. -/
 noncomputable def f_67ddde8124a5 : Fault := { id := "67ddde8124a5", kind := .typo, site := ⟨UsLaw.Cfr.T9.«s317.313», "m/1/ii/E", some 62⟩, words := "paragraph (m)(l)(ii)(A) through (D)", evidence := .reading "paragraph (m)(l)(ii)(A) through (D)" "The cross-reference uses the letter 'l' instead of the digit '1' in 'paragraph (m)(l)(ii)(A)'.", note := "The cross-reference uses the letter 'l' instead of the digit '1' in 'paragraph (m)(l)(ii)(A)'." }
 /-- /us/cfr/t9/s317.8/b/39: Extraneous singular article 'a' appears before plural 'multiple cuts'. -/
-noncomputable def f_2a3657166a23 : Fault := { id := "2a3657166a23", kind := .typo, site := ⟨UsLaw.Cfr.T9.«s317.8», "b/39", some 49⟩, words := "from a multiple cuts", evidence := .reading "from a multiple cuts" "Extraneous singular article 'a' appears before plural 'multiple cuts'.", note := "Extraneous singular article 'a' appears before plural 'multiple cuts'." }
+noncomputable def f_2a3657166a23 : Fault := { id := "2a3657166a23", kind := .typo, site := ⟨UsLaw.Cfr.T9.«s317.8», "b/39", some 51⟩, words := "from a multiple cuts", evidence := .reading "from a multiple cuts" "Extraneous singular article 'a' appears before plural 'multiple cuts'.", note := "Extraneous singular article 'a' appears before plural 'multiple cuts'." }
 /-- /us/cfr/t9/s318.19/b/2: 'prok' is a clear misspelling of 'pork'. -/
 noncomputable def f_251a76670e27 : Fault := { id := "251a76670e27", kind := .typo, site := ⟨UsLaw.Cfr.T9.«s318.19», "b/2", some 14⟩, words := "Cured prok products shall", evidence := .reading "Cured prok products shall" "'prok' is a clear misspelling of 'pork'.", note := "'prok' is a clear misspelling of 'pork'." }
 /-- /us/cfr/t9/s318.22/a/3: 'Gorup' is a clear misspelling of 'Group'. -/
@@ -92,8 +92,8 @@ noncomputable def f_89e18452f206 : Fault := { id := "89e18452f206", kind := .typ
 noncomputable def f_7ec1f1109beb : Fault := { id := "7ec1f1109beb", kind := .typo, site := ⟨UsLaw.Cfr.T9.«s77.31», "", none⟩, words := "may not be moved interstate only if", evidence := .reading "may not be moved interstate only if" "\"may not be moved interstate only if\" inverts the intended rule (\"may be moved interstate only if\" or \"unless\").", note := "\"may not be moved interstate only if\" inverts the intended rule (\"may be moved interstate only if\" or \"unless\")." }
 /-- /us/cfr/t9/s77.36/c/2: Paragraph (c) governs additions to a qualified herd, so 'premises of the accredited herd' in (c)(2) is a clear copy-paste error for 'qualified herd'. -/
 noncomputable def f_b3518fb622d5 : Fault := { id := "b3518fb622d5", kind := .typo, site := ⟨UsLaw.Cfr.T9.«s77.36», "c/2", some 10⟩, words := "to the premises of the accredited herd", evidence := .reading "to the premises of the accredited herd" "Paragraph (c) governs additions to a qualified herd, so 'premises of the accredited herd' in (c)(2) is a clear copy-paste error for 'qualified herd'.", note := "Paragraph (c) governs additions to a qualified herd, so 'premises of the accredited herd' in (c)(2) is a clear copy-paste error for 'qualified herd'." }
-/-- /us/cfr/t9/s77.39/ii/B/3: Doubled modal verbs 'will must' in 'the receiving herd will must be retested'. -/
-noncomputable def f_1225a5270f6a : Fault := { id := "1225a5270f6a", kind := .typo, site := ⟨UsLaw.Cfr.T9.«s77.39», "ii/B/3", some 14⟩, words := "receiving herd will must be retested", evidence := .reading "receiving herd will must be retested" "Doubled modal verbs 'will must' in 'the receiving herd will must be retested'.", note := "Doubled modal verbs 'will must' in 'the receiving herd will must be retested'." }
+/-- /us/cfr/t9/s77.39/e/3: Doubled modal verbs 'will must' in 'the receiving herd will must be retested'. -/
+noncomputable def f_1225a5270f6a : Fault := { id := "1225a5270f6a", kind := .typo, site := ⟨UsLaw.Cfr.T9.«s77.39», "e/3", some 24⟩, words := "receiving herd will must be retested", evidence := .reading "receiving herd will must be retested" "Doubled modal verbs 'will must' in 'the receiving herd will must be retested'.", note := "Doubled modal verbs 'will must' in 'the receiving herd will must be retested'." }
 /-- /us/cfr/t9/s78.10/c: Paragraph (c) contains the typo 'inder' instead of 'under'. -/
 noncomputable def f_f3d309c39c28 : Fault := { id := "f3d309c39c28", kind := .typo, site := ⟨UsLaw.Cfr.T9.«s78.10», "c", some 2⟩, words := "4 inder § 78.9(d)(3)", evidence := .reading "4 inder § 78.9(d)(3)" "Paragraph (c) contains the typo 'inder' instead of 'under'.", note := "Paragraph (c) contains the typo 'inder' instead of 'under'." }
 /-- /us/cfr/t9/s78.31/a/2: Paragraph (a)(2) contains the typo 'eatablishment' instead of 'establishment'. -/
@@ -116,8 +116,8 @@ noncomputable def f_eed4fc2a7074 : Fault := { id := "eed4fc2a7074", kind := .typ
 noncomputable def f_374656a058c3 : Fault := { id := "374656a058c3", kind := .typo, site := ⟨UsLaw.Cfr.T9.«s93.504», "c/4", some 20⟩, words := "evidence of foot-and-foot mouth disease", evidence := .reading "evidence of foot-and-foot mouth disease" "Typo 'foot-and-foot mouth disease' doubles 'foot' instead of 'foot-and-mouth disease'.", note := "Typo 'foot-and-foot mouth disease' doubles 'foot' instead of 'foot-and-mouth disease'." }
 /-- /us/cfr/t9/s94.1/d/2: "in a container that which was sealed" contains a doubled relative pronoun. -/
 noncomputable def f_ea1c8ac81841 : Fault := { id := "ea1c8ac81841", kind := .typo, site := ⟨UsLaw.Cfr.T9.«s94.1», "d/2", some 11⟩, words := "in a container that which was sealed", evidence := .reading "in a container that which was sealed" "\"in a container that which was sealed\" contains a doubled relative pronoun.", note := "\"in a container that which was sealed\" contains a doubled relative pronoun." }
-/-- /us/cfr/t9/s94.5/ii/B/iii: "therefore" is a misspelling of "therefor" (meaning "for that"), which is spelled correctly earlier in the same paragraph. -/
-noncomputable def f_52ca3d2e5326 : Fault := { id := "52ca3d2e5326", kind := .typo, site := ⟨UsLaw.Cfr.T9.«s94.5», "ii/B/iii", some 15⟩, words := "the reasons therefore and an opportunity", evidence := .reading "the reasons therefore and an opportunity" "\"therefore\" is a misspelling of \"therefor\" (meaning \"for that\"), which is spelled correctly earlier in the same paragraph.", note := "\"therefore\" is a misspelling of \"therefor\" (meaning \"for that\"), which is spelled correctly earlier in the same paragraph." }
+/-- /us/cfr/t9/s94.5/c/4/iii: "therefore" is a misspelling of "therefor" (meaning "for that"), which is spelled correctly earlier in the same paragraph. -/
+noncomputable def f_52ca3d2e5326 : Fault := { id := "52ca3d2e5326", kind := .typo, site := ⟨UsLaw.Cfr.T9.«s94.5», "c/4/iii", some 27⟩, words := "the reasons therefore and an opportunity", evidence := .reading "the reasons therefore and an opportunity" "\"therefore\" is a misspelling of \"therefor\" (meaning \"for that\"), which is spelled correctly earlier in the same paragraph.", note := "\"therefore\" is a misspelling of \"therefor\" (meaning \"for that\"), which is spelled correctly earlier in the same paragraph." }
 /-- /us/cfr/t9/s95.10/e: A comma is missing between "(b)" and "(c)" in the list "paragraph (b) (c), or (d)". -/
 noncomputable def f_9b377a3d82a9 : Fault := { id := "9b377a3d82a9", kind := .typo, site := ⟨UsLaw.Cfr.T9.«s95.10», "e", some 6⟩, words := "paragraph (b) (c), or (d)", evidence := .reading "paragraph (b) (c), or (d)" "A comma is missing between \"(b)\" and \"(c)\" in the list \"paragraph (b) (c), or (d)\".", note := "A comma is missing between \"(b)\" and \"(c)\" in the list \"paragraph (b) (c), or (d)\"." }
 /-- /us/cfr/t9/s95.19/a: "I. T. on in-bond shipments" is a typo for "I. T. or in-bond shipments", as used in paragraph (b). -/

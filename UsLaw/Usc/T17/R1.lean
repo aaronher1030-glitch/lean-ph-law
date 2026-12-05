@@ -1,11 +1,12 @@
 import UsLaw.Usc.T17.S0
+import UsLaw.Usc.T18.S0
 import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T18.S2
-import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T28.S1
 import UsLaw.Usc.T28.S2
 import UsLaw.Usc.T47.S0
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T47.S1
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Usc.T17.Refs1
 open UsLaw

@@ -1,6 +1,5 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T15.S2
-import UsLaw.Usc.T15.S7
+import UsLaw.Usc.T15.S6
 
 namespace UsLaw.Faults.Usc.Typo.F8
 open UsLaw

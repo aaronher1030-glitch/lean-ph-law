@@ -1,6 +1,6 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T42.S15
-import UsLaw.Usc.T46.S3
+import UsLaw.Usc.T42.S25
+import UsLaw.Usc.T46.S2
 import UsLaw.Usc.T6.S1
 
 namespace UsLaw.Rules.Usc.T6.N4

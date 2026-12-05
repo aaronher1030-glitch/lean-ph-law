@@ -1,1732 +1,1467 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T25.S12
-import UsLaw.Usc.T25.S6
-import UsLaw.Usc.T5.S0
+import UsLaw.Cfr.T25.S13
+import UsLaw.Cfr.T31.S17
+import UsLaw.Cfr.T31.S3
+import UsLaw.Cfr.T5.S9
+import UsLaw.Usc.T15.S0
+import UsLaw.Usc.T18.S4
+import UsLaw.Usc.T25.S3
+import UsLaw.Usc.T26.S5
+import UsLaw.Usc.T28.S0
+import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T44.S0
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T25.N11
 open UsLaw
 
-noncomputable def c_s543_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s543.4»,
+noncomputable def c_s502_14 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.14»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "a", some 0⟩, rules := [{ kind := .exemption, who := "small gaming operations", what := "this part does not apply", cond := ["TGRA permits exempt", "annual gross revenue <= $3M", "operation complies with alternate procedures"], refs := [⟨UsLaw.Cfr.T25.«s543.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s543.4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s543.4», "a/3", some 3⟩], quote := "This part does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "a/3/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "a/3/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "a/3/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "b", some 7⟩, rules := [{ kind := .exemption, who := "charitable gaming operations", what := "this part does not apply", cond := ["proceeds for charity", "TGRA exempts", "wholly charitable agents", "revenue <= $3M", "complies with alternate procedures"], refs := [⟨UsLaw.Cfr.T25.«s543.4», "b/1", some 8⟩, ⟨UsLaw.Cfr.T25.«s543.4», "b/2", some 9⟩, ⟨UsLaw.Cfr.T25.«s543.4», "b/3", some 10⟩, ⟨UsLaw.Cfr.T25.«s543.4», "b/4", some 11⟩, ⟨UsLaw.Cfr.T25.«s543.4», "b/5", some 12⟩], quote := "part does not apply to charitable" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "b/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "b/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "b/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "b/5/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "b/5/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "b/5/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.4», "c", some 16⟩, rules := [{ kind := .effect, who := "gaming operations by independent operators", what := "not exempted under this section", refs := [⟨UsLaw.Cfr.T25.«s543.4», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s543.4», "b", some 7⟩], quote := "Nothing in this section exempts gaming" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Cfr.T25.«s502.14», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.14», "a", some 0⟩, rules := [{ kind := .definition, who := "Key employee", what := "person performing specified operational, security, gaming system, or surveillance functions", refs := [⟨UsLaw.Cfr.T25.«s547.2», "", none⟩], quote := "performs one or more of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.14», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.14», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.14», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.14», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.14», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.14», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.14», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.14», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.14», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.14», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.14», "b", some 11⟩, rules := [{ kind := .definition, who := "Key employee", what := "employee authorized for unescorted access to designated secured gaming areas", quote := "employee authorized by the gaming operation" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.14», "c", some 12⟩, rules := [{ kind := .definition, who := "Key employee", what := "four most highly compensated persons of gaming operation if unlicensed", quote := "four persons most highly compensated by" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.14», "d", some 13⟩, rules := [{ kind := .definition, who := "Key employee", what := "other employee documented by tribe as key employee", quote := "documented by the tribe as a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s543_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s543.5»,
+noncomputable def c_s502_15 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.15»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s543.5», "a/1", some 1⟩, rules := [{ kind := .power, who := "TGRA", what := "approve alternate standard achieving sufficient security and integrity", quote := "TGRA may approve an alternate standard" },
-        { kind := .permission, who := "gaming operation", what := "implement alternate standard upon TGRA approval", refs := [⟨UsLaw.Cfr.T25.«s543.5», "b", some 6⟩], quote := "operation may implement an alternate standard" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "TGRA", what := "submit detailed report to Chair within 30 days", when := "within 30 days of alternate standard approval", refs := [⟨UsLaw.Cfr.T25.«s543.5», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T25.«s543.5», "a/2/ii", some 4⟩], quote := "must submit to the Chair within" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.5», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.5», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.5», "a/3", some 5⟩, rules := [{ kind := .permission, who := "TGRA or tribal government", what := "submit alternate standard request directly to Chair for review", quote := "may do so without the approval" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.5», "b/1", some 7⟩, rules := [{ kind := .power, who := "Chair", what := "approve or object to alternate standard", quote := "Chair may approve or object to" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.5», "b/2", some 8⟩, rules := [{ kind := .permission, who := "Tribe", what := "continue using alternate standard if Chair approves", quote := "Tribe may continue to use it" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.5», "b/3", some 9⟩, rules := [{ kind := .duty, who := "gaming operation", what := "cease using alternate standard and follow MICS if Chair objects", quote := "operation may no longer use the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.5», "b/4", some 10⟩, rules := [{ kind := .duty, who := "Chair", what := "state objection in writing with reasons", quote := "Any objection by the Chair must" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.5», "b/5", some 11⟩, rules := [{ kind := .effect, who := "alternate standard", what := "considered approved by Chair if no decision within 60 days", when := "60 days after complete submission receipt", quote := "considered approved by the Chair" },
-        { kind := .power, who := "Chair", what := "extend review deadline an additional 60 days", quote := "Chair may, upon notification to the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.5», "c", some 12⟩, rules := [{ kind := .right, who := "TGRA", what := "appeal Chair decision under subchapter H", quote := "TGRA may appeal the Chair's decision" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s543_8 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s543.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "a", some 0⟩, rules := [{ kind := .duty, who := "gaming operation", what := "provide supervision as needed for bingo operations", quote := "Supervision must be provided as needed" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "gaming operation", what := "control inventory so bingo cards can be accounted for", quote := "bingo card inventory can be accounted" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "gaming operation", what := "control inventory so bingo cards are not marked", quote := "cards have not been marked, altered" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "authorized agent", what := "inspect, count, inventory, and secure received bingo cards", quote := "it must be inspected (without breaking" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "gaming operation", what := "record date, quantities received, and inspector's name", quote := "records must include the date received" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/3/i", some 9⟩, rules := [{ kind := .duty, who := "gaming operation", what := "maintain bingo cards in secure location with surveillance", quote := "must be maintained in a secure" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/3/ii", some 10⟩, rules := [{ kind := .permission, who := "Tier A operation", what := "store bingo card inventory in separate secured cabinet", scope := "Tier A operations", quote := "bingo card inventory may be stored" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/4/i", some 12⟩, rules := [{ kind := .duty, who := "issuer and recipient", what := "sign inventory issuance and return records", quote := "Records signed by the issuer and" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/4/i/A", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/4/i/B", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/4/i/C", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/4/i/D", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/4/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/5/i", some 19⟩, rules := [{ kind := .duty, who := "gaming operation", what := "cancel flawed cards and log removed cards", quote := "must be cancelled to ensure that" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/5/ii", some 20⟩, rules := [{ kind := .duty, who := "gaming operation", what := "retain intact cards associated with an investigation", quote := "must be retained intact outside of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/6/i", some 22⟩, rules := [{ kind := .duty, who := "gaming operation", what := "track and log bingo card inventory until removal", quote := "must be tracked and logged from" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/6/ii", some 23⟩, rules := [{ kind := .duty, who := "gaming operation", what := "include specified items in bingo card inventory records", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/6/ii/A", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/6/ii/B", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/6/ii/C", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/6/ii/D", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/6/ii/E", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/6/ii/F", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/6/ii/G", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/6/ii/H", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/6/ii/I", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "b/6/ii/J", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/1", some 35⟩, rules := [{ kind := .prohibition, who := "bingo card seller", what := "be sole verifier of bingo cards for payouts", quote := "must not be the sole verifier" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/2", some 36⟩, rules := [{ kind := .duty, who := "gaming operation", what := "document specified sales information for manual sales", quote := "following information must be documented:" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/2/i", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/2/ii", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/2/iii", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/2/iv", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/2/v", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/2/vi", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/3", some 43⟩, rules := [{ kind := .duty, who := "gaming operation", what := "process voids per game rules and established controls", quote := "voids must be processed in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/3/i", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/3/ii", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/3/iii", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/3/iv", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/3/v", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/4", some 49⟩, rules := [{ kind := .duty, who := "gaming operation", what := "document specified sales information from server", exc := ["system does not track the information"], quote := "following information must be documented from" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/4/i", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/4/ii", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/4/iii", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/4/iv", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "c/4/v", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "d/1", some 56⟩, rules := [{ kind := .duty, who := "two agents", what := "verify physical objects before start of first game", quote := "Verification of physical objects must be" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "d/2", some 57⟩, rules := [{ kind := .effect, who := "certification per 25 CFR 547.14", what := "satisfies verification requirements for electronic aid draw", refs := [⟨UsLaw.Cfr.T25.«s547.14», "", none⟩, ⟨UsLaw.Cfr.T25.«s543.8», "d/1", some 56⟩], quote := "satisfies the requirements of paragraph (d)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "d/3", some 58⟩, rules := [{ kind := .duty, who := "gaming operation", what := "implement recall method of draw for dispute resolution", quote := "provide a method of recall of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "d/4", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "d/4/i", some 60⟩, rules := [{ kind := .duty, who := "gaming operation", what := "accurately record and transmit identity of drawn objects", quote := "identity of each object drawn is" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "d/4/ii", some 61⟩, rules := [{ kind := .duty, who := "gaming operation", what := "record and maintain objects drawn for 24 hours", when := "game offers prize of $1,200+", amt := ">= $1,200", quote := "immediately recorded and maintained for a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/1", some 63⟩, rules := [{ kind := .duty, who := "gaming operation", what := "implement controls for cash or cash equivalents payouts", quote := "Controls must be established and procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/1/i", some 64⟩, rules := [{ kind := .duty, who := "TGRA or gaming operation", what := "establish controls identifying agent authorized by position for payouts", quote := "Identification of the agent authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/1/ii", some 65⟩, rules := [{ kind := .duty, who := "TGRA or gaming operation", what := "establish predetermined payout authorization levels by position", quote := "Predetermined payout authorization levels" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/1/iii", some 66⟩, rules := [{ kind := .duty, who := "TGRA or gaming operation", what := "implement documentation procedures ensuring separate control of cash accountability", quote := "Documentation procedures ensuring separate control" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/2/i", some 68⟩, rules := [{ kind := .duty, who := "gaming operation", what := "implement controls to verify validity before payout", refs := [⟨UsLaw.Usc.T25.«s2703», "7/A", some 11⟩], quote := "Controls must be established and procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/2/i/A", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/2/i/B", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/2/i/C", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/2/ii", some 72⟩, rules := [{ kind := .duty, who := "two agents", what := "verify card, objects drawn, and pattern are valid", exc := ["automated verification method is available"], quote := "least two agents must verify that" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/2/iii", some 73⟩, rules := [{ kind := .permission, who := "gaming operation", what := "verify winning prize validity using automated method", quote := "verification by such method is acceptable." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/3/i", some 75⟩, rules := [{ kind := .duty, who := "two agents", what := "determine validity of claim prior to manual payout", quote := "least two agents must determine the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/3/ii", some 76⟩, rules := [{ kind := .permission, who := "Class II gaming system", what := "serve as sole validator of claim", when := "automated payouts", quote := "system may serve as the sole" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/4/i", some 78⟩, rules := [{ kind := .duty, who := "two agents", what := "verify winning pattern achieved prior to manual payout", quote := "least two agents must verify that" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/4/ii", some 79⟩, rules := [{ kind := .permission, who := "Class II gaming system", what := "serve as sole verifier that pattern achieved", when := "automated payouts", quote := "system may serve as the sole" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/5/i", some 81⟩, rules := [{ kind := .duty, who := "two agents", what := "authorize, sign, and witness manual prize payouts", when := "manual payout exceeds $1,200 threshold", amt := "> $1,200", quote := "authorize, sign, and witness all" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/5/ii", some 82⟩, rules := [{ kind := .duty, who := "supervisory or management employee", what := "provide one signature and verification independent of bingo", when := "manual payout exceeds specified threshold", refs := [⟨UsLaw.Cfr.T25.«s543.8», "e/5/ii/A", some 83⟩, ⟨UsLaw.Cfr.T25.«s543.8», "e/5/ii/B", some 84⟩, ⟨UsLaw.Cfr.T25.«s543.8», "e/5/ii/C", some 85⟩, ⟨UsLaw.Cfr.T25.«s543.8», "e/5/ii/D", some 86⟩], quote := "require one of the two signatures" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/5/ii/A", some 83⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/5/ii/B", some 84⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/5/ii/C", some 85⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/5/ii/D", some 86⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/5/iii", some 87⟩, rules := [{ kind := .duty, who := "gaming operation", what := "document and maintain management-authorized, TGRA-approved thresholds", quote := "thresholds, whether set at the MICS" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/5/iv", some 88⟩, rules := [{ kind := .permission, who := "Class II gaming system", what := "substitute for one non-supervisory authorization or signature", quote := "may substitute for one authorization/signature verifying" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/6", some 89⟩, rules := [{ kind := .duty, who := "gaming operation", what := "include specified information in payout records", quote := "Payout records, including manual payout" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/6/i", some 90⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/6/ii", some 91⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/6/iii", some 92⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/6/iv", some 93⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/6/iv/A", some 94⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/6/iv/B", some 95⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/6/iv/C", some 96⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/6/iv/D", some 97⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "e/6/iv/E", some 98⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "f/1", some 100⟩, rules := [{ kind := .duty, who := "two agents", what := "independently count and reconcile exchanged cash or equivalents", quote := "counted independently by at least two" },
-        { kind := .prohibition, who := "gaming operation", what := "make unverified transfers of cash or cash equivalents", quote := "Unverified transfers of cash or cash" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "f/2", some 101⟩, rules := [{ kind := .duty, who := "gaming operation", what := "implement cash control procedures including specified documentation", quote := "Procedures must be implemented to control" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "f/2/i", some 102⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "f/2/ii", some 103⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "f/2/iii", some 104⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "f/2/iv", some 105⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "f/3", some 106⟩, rules := [{ kind := .duty, who := "two agents", what := "independently count, record, and reconcile cash changes", quote := "cash or cash equivalents be counted" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g", some 107⟩, rules := [{ kind := .duty, who := "gaming operation", what := "implement controls safeguarding technologic aids integrity", quote := "safeguard the integrity of technologic aids" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/1", some 108⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/1/i", some 109⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/1/i/A", some 110⟩, rules := [{ kind := .duty, who := "gaming operation", what := "provide notification of pending shipments to TGRA", quote := "Notification of pending shipments must be" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/1/i/B", some 111⟩, rules := [{ kind := .duty, who := "gaming operation", what := "obtain certification in accordance with 25 CFR 547", quote := "Certification in accordance with 25 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/1/i/C", some 112⟩, rules := [{ kind := .duty, who := "supplier", what := "notify TGRA or gaming operation of shipping date", quote := "Notification from the supplier to the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/1/i/C/1", some 113⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/1/i/C/2", some 114⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/1/i/C/3", some 115⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/1/i/C/4", some 116⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/1/i/C/5", some 117⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/1/i/C/6", some 118⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/1/ii", some 119⟩, rules := [{ kind := .duty, who := "gaming operation", what := "implement procedures for exchanging Class II components", quote := "Procedures must be implemented for the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/1/iii", some 120⟩, rules := [{ kind := .duty, who := "gaming operation", what := "ship Class II gaming system components securely", quote := "components must be shipped in a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/1/iv", some 121⟩, rules := [{ kind := .duty, who := "TGRA or designee", what := "receive components and verify against shipping notification", quote := "receive all Class II gaming system" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/2/i", some 123⟩, rules := [{ kind := .duty, who := "gaming operation", what := "establish controls restricting access to system components", refs := [⟨UsLaw.Cfr.T25.«s543.20», "", none⟩], quote := "restrict access to the Class II" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/2/ii", some 124⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/3/i", some 126⟩, rules := [{ kind := .duty, who := "gaming operation", what := "maintain specified records for servers and interfaces", quote := "operation must maintain the following records" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/3/i/A", some 127⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/3/i/B", some 128⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/3/i/C", some 129⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/3/i/D", some 130⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/3/i/E", some 131⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/3/i/F", some 132⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/3/i/G", some 133⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/3/i/H", some 134⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/3/i/I", some 135⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/3/ii", some 136⟩, rules := [{ kind := .duty, who := "gaming operation", what := "implement procedures for auditing records per § 543.23", refs := [⟨UsLaw.Cfr.T25.«s543.23», "", none⟩], quote := "auditing such records in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/4/i", some 138⟩, rules := [{ kind := .duty, who := "gaming operation", what := "implement system software verifications comparing signatures", refs := [⟨UsLaw.Cfr.T25.«s547.8», "", none⟩], quote := "Procedures must be implemented for system" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/4/ii", some 139⟩, rules := [{ kind := .duty, who := "independent agent", what := "perform system software signature verifications", quote := "An agent independent of the bingo" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/4/iii", some 140⟩, rules := [{ kind := .duty, who := "gaming operation", what := "implement procedures investigating software verification variances", quote := "Procedures must be implemented for investigating" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/4/iv", some 141⟩, rules := [{ kind := .duty, who := "gaming operation", what := "conduct and document internal audits per § 543.23", refs := [⟨UsLaw.Cfr.T25.«s543.23», "", none⟩], quote := "Internal audits must be conducted as" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/5/i", some 143⟩, rules := [{ kind := .duty, who := "gaming operation", what := "complete installation testing of player interfaces", quote := "Testing must be completed during the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/5/i/A", some 144⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/5/i/B", some 145⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/5/i/C", some 146⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/5/i/D", some 147⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/5/i/E", some 148⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/5/i/F", some 149⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/5/i/G", some 150⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/5/i/H", some 151⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/5/i/I", some 152⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/5/i/J", some 153⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/5/i/K", some 154⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/5/ii", some 155⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/6", some 156⟩, rules := [{ kind := .duty, who := "TGRA or operation", what := "verify game rules and disclaimers are available", quote := "verify that all game rules and" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/7", some 157⟩, rules := [{ kind := .duty, who := "gaming operation", what := "obtain TGRA approval of aids before play", quote := "TGRA approval of all technologic aids" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/8", some 158⟩, rules := [{ kind := .duty, who := "gaming operation", what := "ensure Class II gaming equipment complies with part 547", quote := "equipment must comply with 25 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "g/9", some 159⟩, rules := [{ kind := .duty, who := "gaming operation", what := "establish dispute resolution procedures", quote := "Dispute resolution." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "h", some 160⟩, rules := [{ kind := .duty, who := "gaming operation", what := "implement procedures to investigate and resolve malfunctions", quote := "Procedures must be implemented to investigate" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "h/i", some 161⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "h/ii", some 162⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "h/iii", some 163⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "h/iv", some 164⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "i", some 165⟩, rules := [{ kind := .duty, who := "gaming operation", what := "implement procedures for cash-accepting interfaces and components", quote := "For player interfaces and components that" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "i/A", some 166⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "i/B", some 167⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "i/C", some 168⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "i/D", some 169⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "ii", some 170⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "ii/A", some 171⟩, rules := [{ kind := .duty, who := "gaming operation", what := "purge or return software components to license holder", quote := "Purge and/or return the software" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "ii/B", some 172⟩, rules := [{ kind := .duty, who := "gaming operation", what := "document software removal, secure equipment, and document", quote := "Document the removal." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "ii/C", some 173⟩, rules := [{ kind := .duty, who := "gaming operation", what := "document all destroyed Class II components", quote := "Documentation of all components destroyed" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "ii/D", some 174⟩, rules := [{ kind := .duty, who := "destroying agent", what := "sign attestation of destruction of components", quote := "Signatures of agent(s) destroying components" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "ii/D/i/1", some 176⟩, rules := [{ kind := .duty, who := "gaming operation", what := "establish controls to verify authenticity of redeemed vouchers", quote := "Verify the authenticity of each voucher" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "ii/D/ii", some 177⟩, rules := [{ kind := .duty, who := "gaming operation", what := "verify patron is paid appropriate voucher amount", cond := ["voucher is valid"], quote := "verify that the patron is paid" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "ii/D/iii", some 178⟩, rules := [{ kind := .duty, who := "gaming operation", what := "document payment of unvalidated or unavailable vouchers", quote := "Document the payment of a claim" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "ii/D/iv", some 179⟩, rules := [{ kind := .duty, who := "gaming operation", what := "retain voucher payment documentation for reconciliation", quote := "Retain payment documentation for reconciliation purposes." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "ii/D/v", some 180⟩, rules := [{ kind := .duty, who := "supervisory employee", what := "verify validity of voucher of $500+ before payment", when := "manual voucher payment >= $500", amt := ">= $500", refs := [⟨UsLaw.Cfr.T25.«s543.20», "", none⟩, ⟨UsLaw.Cfr.T25.«s543.24», "", none⟩], quote := "supervisory employee to verify the validity" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.8», "ii/D/l", some 181⟩, rules := [{ kind := .duty, who := "gaming operation", what := "establish TGRA-approved threshold for investigating variances", refs := [⟨UsLaw.Cfr.T25.«s547.4», "", none⟩], quote := "establish, as approved by the TGRA" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 56, some 57, some 58, some 59, some 60, some 61, some 63, some 64, some 65, some 66, some 68, some 69, some 70, some 71, some 72, some 73, some 75, some 76, some 78, some 79, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 123, some 124, some 126, some 127, some 128, some 129, some 130, some 131, some 132, some 133, some 134, some 135, some 136, some 138, some 139, some 140, some 141, some 143, some 144, some 145, some 146, some 147, some 148, some 149, some 150, some 151, some 152, some 153, some 154, some 155, some 156, some 157, some 158, some 159, some 160, some 161, some 162, some 163, some 164, some 165, some 166, some 167, some 168, some 169, some 170, some 171, some 172, some 173, some 174, some 176, some 177, some 178, some 179, some 180, some 181] }
-
-noncomputable def c_s543_9 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s543.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "a", some 0⟩, rules := [{ kind := .duty, who := "gaming operation", what := "provide supervision as needed for pull tab operations", quote := "Supervision must be provided as needed" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "b/1", some 2⟩, rules := [{ kind := .duty, who := "gaming operation", what := "restrict access to pull tabs to authorized agents", quote := "Access to pull tabs is restricted" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "b/2", some 3⟩, rules := [{ kind := .duty, who := "gaming operation", what := "control pull tab inventory with sales-independent agents", quote := "controlled by agents independent of pull" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "b/3", some 4⟩, rules := [{ kind := .duty, who := "gaming operation", what := "secure and independently control exchanged pull tabs", quote := "exchanged between agents are secured and" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "b/4", some 5⟩, rules := [{ kind := .duty, who := "gaming operation", what := "record, track, and reconcile pull tab inventory changes", quote := "inventory are recorded, tracked, and reconciled" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "b/5", some 6⟩, rules := [{ kind := .duty, who := "gaming operation", what := "maintain pull tabs in secure location with surveillance", quote := "maintained in a secure location, accessible" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "c/1", some 8⟩, rules := [{ kind := .duty, who := "gaming operation", what := "record, track, and reconcile sales and voids", quote := "record, track, and reconcile all" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "c/2", some 9⟩, rules := [{ kind := .duty, who := "independent agent", what := "verify total pull tab sales when recorded manually", quote := "total sales must be verified by" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "c/3", some 10⟩, rules := [{ kind := .prohibition, who := "any person", what := "have unrestricted access to pull tab sales records", quote := "No person may have unrestricted access" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "d/1", some 12⟩, rules := [{ kind := .duty, who := "gaming operation", what := "record, track, and reconcile redeemed tabs and payouts", quote := "record, track, and reconcile all" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "d/2", some 13⟩, rules := [{ kind := .duty, who := "gaming operation", what := "deface redeemed pull tabs", exc := ["redeemed, stored, and destroyed by kiosk"], refs := [⟨UsLaw.Cfr.T25.«s543.9», "d/3", some 14⟩], quote := "redeemed pull tabs must be defaced" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "d/3", some 14⟩, rules := [{ kind := .permission, who := "gaming operation", what := "redeem, reconcile, and store machine-readable tabs via kiosks", quote := "may be redeemed, reconciled, and stored" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "d/4", some 15⟩, rules := [{ kind := .duty, who := "two agents", what := "document and verify prize payouts above $600 threshold", amt := "> $600", quote := "document and verify all prize payouts" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "d/4/i", some 16⟩, rules := [{ kind := .permission, who := "gaming operation", what := "substitute automated method for one verification", quote := "automated method may substitute for one" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "d/4/ii", some 17⟩, rules := [{ kind := .duty, who := "gaming operation", what := "document and maintain management-authorized, TGRA-approved payout threshold", quote := "predetermined threshold must be authorized by" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "d/5", some 18⟩, rules := [{ kind := .duty, who := "gaming operation", what := "calculate and record total payout by shift", quote := "Total payout must be calculated and" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "e/1", some 20⟩, rules := [{ kind := .duty, who := "gaming operation", what := "account for, record operating funds, and verify transfers", quote := "All funds used to operate the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "e/2", some 21⟩, rules := [{ kind := .duty, who := "two agents", what := "independently count, verify, and reconcile operating funds per shift", quote := "independently counted and verified by at" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "f/1", some 23⟩, rules := [{ kind := .duty, who := "gaming operation", what := "maintain statistical records comparing actual to expected hold percentage", quote := "Statistical records must be maintained, including" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "f/2", some 24⟩, rules := [{ kind := .duty, who := "independent manager", what := "review statistics, investigate unusual fluctuations, and report to TGRA", quote := "manager independent of the pull tab" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "g", some 25⟩, rules := [{ kind := .effect, who := "/us/cfr/t25/s543.24", what := "standards for pull tabs revenue audit are contained therein", refs := [⟨UsLaw.Cfr.T25.«s543.24», "", none⟩], quote := "Standards for revenue audit of pull" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s543.9», "h", some 26⟩, rules := [{ kind := .duty, who := "gaming operation", what := "establish TGRA-approved threshold for variance reviews and document", quote := "operation must establish, as approved by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s547_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "establish minimum technical standards for Class II gaming aids", refs := [⟨UsLaw.Usc.T25.«s2703», "7/A/i", some 12⟩], quote := "establishes the minimum technical standards governing the" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s502.15», "", none⟩, rules := [{ kind := .definition, who := "Management contract", what := "contract or agreement providing for management of gaming operation", quote := "provides for the management of all" }] }],
     worded := [none] }
 
-noncomputable def c_s547_10 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.10»,
+noncomputable def c_s502_16 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.16»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.10», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "be capable of recording specified fault events", quote := "fault events that must be capable of being recorded" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.10», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "record occurrence of any specified fault event", refs := [⟨UsLaw.Cfr.T25.«s547.10», "a/1", some 1⟩], quote := "The occurrence of any event identified in paragraph (a)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.10», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.10», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "record that fault condition has been cleared", when := "upon clearing any specified fault event", refs := [⟨UsLaw.Cfr.T25.«s547.10», "a/1", some 1⟩], quote := "Record that the fault condition has been cleared" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.10», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "ensure integrity of all related accounting data", when := "upon clearing any specified fault event", refs := [⟨UsLaw.Cfr.T25.«s547.10», "a/1", some 1⟩], quote := "Ensure the integrity of all related accounting data" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.10», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "return player's wager according to game rules", cond := ["malfunction occurred"], when := "upon clearing any specified fault event", refs := [⟨UsLaw.Cfr.T25.«s547.10», "a/1", some 1⟩], quote := "In the case of a malfunction, return a player's" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.10», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.10», "b/1/i", some 9⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "indicate sensored door state changes between open and closed", when := "sensored door open event occurs", quote := "Indicate that the state of a sensored door changes" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.10», "b/1/ii", some 10⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "disable all financial instrument acceptance", exc := ["test mode entered"], when := "sensored door open event occurs", quote := "Disable all financial instrument acceptance, unless a test mode" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.10», "b/1/iii", some 11⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "disable game play on affected player interface", when := "sensored door open event occurs", quote := "Disable game play on the affected player interface" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.10», "b/1/iv", some 12⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "disable player inputs on affected player interface", exc := ["test mode entered"], when := "sensored door open event occurs", quote := "Disable player inputs on the affected player interface" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.10», "b/1/v", some 13⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "disable all financial instrument disbursement", exc := ["test mode entered"], when := "sensored door open event occurs", quote := "Disable all financial instrument disbursement, unless a test mode" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.10», "b/2", some 14⟩, rules := [{ kind := .permission, who := "Class II gaming system", what := "return component to ready to play state", when := "all sensored doors are closed", quote := "may return the component to a ready to play state" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.10», "c", some 15⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "report power lost, power on, or storage component removal", quote := "Non-fault events. The following non-fault events are to be acted upon" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s547_11 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "register correct number of credits on player's credit balance", when := "upon any credit acceptance", quote := "must register the correct number of credits on the player's" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "reject financial instruments deemed invalid", quote := "must reject financial instruments deemed invalid." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/1", some 4⟩, rules := [{ kind := .right, who := "player", what := "cash out and redeem cashable credits at player interface", exc := ["interface in game, audit/recall/test, door open, updating, or fault"], refs := [⟨UsLaw.Cfr.T25.«s547.11», "b/1/i", some 5⟩, ⟨UsLaw.Cfr.T25.«s547.11», "b/1/ii", some 6⟩, ⟨UsLaw.Cfr.T25.«s547.11», "b/1/iii", some 7⟩, ⟨UsLaw.Cfr.T25.«s547.11», "b/1/iv", some 8⟩, ⟨UsLaw.Cfr.T25.«s547.11», "b/1/v", some 9⟩], quote := "players must be allowed to cash out and/or redeem" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/1/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/1/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/1/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/1/iv", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/1/v", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/2", some 10⟩, rules := [{ kind := .right, who := "player", what := "cash out and redeem cashable credits not on interface", when := "at any time", quote := "player must be allowed to cash out and/or redeem those credits at any time." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/3", some 11⟩, rules := [{ kind := .prohibition, who := "Class II gaming system", what := "automatically pay award subject to mandatory tax reporting/withholding", quote := "must not automatically pay an award subject to mandatory" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/4/i", some 13⟩, rules := [{ kind := .permission, who := "Class II gaming system", what := "redeem credits by issuing voucher or coupon validating with voucher system", quote := "may redeem credits by issuing a voucher or coupon" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/4/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/4/ii/A", some 15⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "maintain electronic record of required voucher information", exc := ["generates two identical copies under b/4/ii/B"], refs := [⟨UsLaw.Cfr.T25.«s547.11», "b/5/ii", some 19⟩, ⟨UsLaw.Cfr.T25.«s547.11», "b/5/vi", some 23⟩], quote := "Maintain an electronic record of all information required" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/4/ii/B", some 16⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "generate two identical voucher copies for player and audit", exc := ["maintains electronic record under b/4/ii/A"], quote := "Generate two identical copies of each voucher or coupon" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/5", some 17⟩, rules := [{ kind := .duty, who := "voucher system", what := "include specified information on valid vouchers and coupons", refs := [⟨UsLaw.Cfr.T25.«s547.11», "b/5/i", some 18⟩, ⟨UsLaw.Cfr.T25.«s547.11», "b/5/ii", some 19⟩, ⟨UsLaw.Cfr.T25.«s547.11», "b/5/iii", some 20⟩, ⟨UsLaw.Cfr.T25.«s547.11», "b/5/iv", some 21⟩, ⟨UsLaw.Cfr.T25.«s547.11», "b/5/v", some 22⟩, ⟨UsLaw.Cfr.T25.«s547.11», "b/5/vi", some 23⟩, ⟨UsLaw.Cfr.T25.«s547.11», "b/5/vii", some 26⟩, ⟨UsLaw.Cfr.T25.«s547.11», "b/5/viii", some 27⟩, ⟨UsLaw.Cfr.T25.«s547.11», "b/5/ix", some 28⟩], quote := "Valid vouchers and coupons from a voucher system must contain" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/5/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/5/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/5/iii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/5/iv", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/5/v", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/5/vi", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/5/vi/A", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/5/vi/B", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/5/vii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/5/viii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/5/ix", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/6", some 29⟩, rules := [{ kind := .prohibition, who := "person", what := "transfer amounts exceeding balance of account", quote := "Transfers from an account may not exceed the balance" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/7", some 30⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "reject transfers not even multiples of system denomination", cond := ["not using dollars and cents nor odd cents accounting"], quote := "must reject any transfers from voucher systems or cashless" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.11», "b/8", some 31⟩, rules := [{ kind := .duty, who := "voucher system", what := "include ability to report redemptions per location or user", quote := "Voucher systems must include the ability to report" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s547_12 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.12», "a/1", some 1⟩, rules := [{ kind := .effect, who := "download", what := "is acceptable means of transporting approved content", quote := "Downloads are an acceptable means of transporting approved content" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.12», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "use secure methodologies delivering download data without alteration", refs := [⟨UsLaw.Cfr.T25.«s547.15», "a", some 0⟩], quote := "Downloads must use secure methodologies that will deliver" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.12», "a/3", some 3⟩, rules := [{ kind := .duty, who := "person conducting download", what := "perform download in manner not affecting game play", when := "during operational periods", quote := "Downloads conducted during operational periods must be performed" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.12», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "Class II gaming system", what := "allow downloads to affect integrity of accounting data", quote := "Downloads must not affect the integrity of accounting data." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.12», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "be capable of providing specified download details", refs := [⟨UsLaw.Cfr.T25.«s547.12», "a/5/i", some 6⟩, ⟨UsLaw.Cfr.T25.«s547.12», "a/5/ii", some 7⟩, ⟨UsLaw.Cfr.T25.«s547.12», "a/5/iii", some 8⟩, ⟨UsLaw.Cfr.T25.«s547.12», "a/5/iv", some 9⟩, ⟨UsLaw.Cfr.T25.«s547.12», "a/5/v", some 10⟩, ⟨UsLaw.Cfr.T25.«s547.12», "a/5/vi", some 11⟩], quote := "Class II gaming system must be capable of providing" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.12», "a/5/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.12», "a/5/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.12», "a/5/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.12», "a/5/iv", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.12», "a/5/v", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.12», "a/5/vi", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.12», "b", some 12⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "be capable of verifying downloaded software using 547.8(f) method", refs := [⟨UsLaw.Cfr.T25.«s547.8», "f", some 47⟩], quote := "Downloaded software on a Class II gaming system must be capable" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s547_13 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.13», "a", some 0⟩, rules := [{ kind := .duty, who := "removable program storage media", what := "maintain internal checksum or signature of contents", quote := "removable program storage media must maintain an internal checksum" },
-        { kind := .duty, who := "Class II gaming system", what := "perform checksum or signature verification after restart", when := "after every restart", quote := "Verification of this checksum or signature is to be performed" },
-        { kind := .duty, who := "Class II gaming system component", what := "lock up and enter fault state", cond := ["checksum or signature verification fails"], quote := "component(s) must lock up and enter a fault state." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.13», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "fit covers over erasure windows of EPROMs and PLDs", quote := "erasure windows must be fitted with covers over their erasure windows." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.13», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "write unused areas of EPROMs with inverse, random, or repeat", quote := "All unused areas of EPROMs must be written" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.13», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "write-protect Flash memory storage intended as ROM", quote := "Flash memory storage components intended to have the same logical function as ROM, must be write-protected" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.13», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "close or finish write cycle for all CD-ROMs", quote := "write cycle must be closed or finished for all CD-ROMs" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.13», "b/5", some 6⟩, rules := [{ kind := .permission, who := "Class II gaming system", what := "use write protected hard disks viewable and sealable", quote := "Write protected hard disks are permitted if the hardware means" },
-        { kind := .permission, who := "Class II gaming system", what := "use hard disks with verifiable software write protection", quote := "Write protected hard disks are permitted using software write protection" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.13», "c/1", some 8⟩, rules := [{ kind := .permission, who := "Class II gaming system", what := "use writable and rewritable program storage verifiable under 547.8(f)", refs := [⟨UsLaw.Cfr.T25.«s547.8», "f", some 47⟩], quote := "Writable and rewritable program storage, such as hard disk" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.13», "c/2", some 9⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "structure program storage with verifiable separation of fixed and variable", quote := "Program storage must be structured so there is a verifiable separation" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.13», "d", some 10⟩, rules := [{ kind := .duty, who := "program storage media", what := "uniquely display manufacturer, program ID, version, and location", exc := ["rewritable in circuit"], refs := [⟨UsLaw.Cfr.T25.«s547.13», "d/1", some 11⟩, ⟨UsLaw.Cfr.T25.«s547.13», "d/2", some 12⟩, ⟨UsLaw.Cfr.T25.«s547.13», "d/3", some 13⟩, ⟨UsLaw.Cfr.T25.«s547.13», "d/4", some 14⟩], quote := "program storage media that is not rewritable in circuit, (EPROM, CD-ROM) must be uniquely identified" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.13», "d/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.13», "d/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.13», "d/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.13», "d/4", some 14⟩, rules := [] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s547_14 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "a", some 0⟩, rules := [{ kind := .duty, who := "all RNGs", what := "produce output having statistical randomness, unpredictability, and non-repeatability", refs := [⟨UsLaw.Cfr.T25.«s547.14», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s547.14», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s547.14», "a/3", some 3⟩], quote := "All RNGs must produce output" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "b/1", some 5⟩, rules := [{ kind := .duty, who := "RNG output", what := "be statistically random individually and in combinations used under game rules", quote := "must be statistically random individually" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "b/2", some 6⟩, rules := [{ kind := .duty, who := "RNG output", what := "pass statistical randomness tests to 99 percent confidence level", refs := [⟨UsLaw.Cfr.T25.«s547.14», "b/2/i", some 7⟩, ⟨UsLaw.Cfr.T25.«s547.14», "b/2/ii", some 8⟩, ⟨UsLaw.Cfr.T25.«s547.14», "b/2/iii", some 9⟩, ⟨UsLaw.Cfr.T25.«s547.14», "b/2/iv", some 10⟩, ⟨UsLaw.Cfr.T25.«s547.14», "b/2/v", some 11⟩, ⟨UsLaw.Cfr.T25.«s547.14», "b/2/vi", some 12⟩, ⟨UsLaw.Cfr.T25.«s547.14», "b/2/vii", some 13⟩, ⟨UsLaw.Cfr.T25.«s547.14», "b/2/viii", some 14⟩, ⟨UsLaw.Cfr.T25.«s547.14», "b/2/ix", some 15⟩, ⟨UsLaw.Cfr.T25.«s547.14», "b/2/x", some 16⟩], quote := "must pass the statistical tests" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "b/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "b/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "b/2/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "b/2/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "b/2/v", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "b/2/vi", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "b/2/vii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "b/2/viii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "b/2/ix", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "b/2/x", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "c/1", some 18⟩, rules := [{ kind := .prohibition, who := "person", what := "predict future outputs of an RNG", quote := "must not be feasible to predict" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "c/2", some 19⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "ensure unpredictability by reseeding or cycling and sufficient states", quote := "Unpredictability must be ensured by" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "c/3", some 20⟩, rules := [{ kind := .permission, who := "Class II gaming system", what := "use reseeding", cond := ["reseeding input is statistically random and independent"], quote := "Re-seeding may be used where" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "d", some 21⟩, rules := [{ kind := .prohibition, who := "RNG", what := "be initialized to reproduce previous output stream or match another instance", refs := [⟨UsLaw.Cfr.T25.«s547.14», "d/1", some 22⟩, ⟨UsLaw.Cfr.T25.«s547.14», "d/2", some 23⟩], quote := "may not be initialized to reproduce" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "d/1", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "d/2", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "e/1", some 25⟩, rules := [{ kind := .duty, who := "software", what := "immediately use RNG output returned in accordance with game rules", quote := "must immediately use the output returned" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "e/2", some 26⟩, rules := [{ kind := .permission, who := "Class II gaming system", what := "use multiple RNGs", cond := ["they operate in accordance with this section"], quote := "The use of multiple RNGs is" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "e/3", some 27⟩, rules := [{ kind := .prohibition, who := "Class II gaming system", what := "arbitrarily discard or select RNG outputs", quote := "RNG outputs must not be arbitrarily" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "e/4", some 28⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "use whole sequence in order generated", cond := ["a sequence of outputs is required"], quote := "the whole of the sequence in" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "e/5", some 29⟩, rules := [{ kind := .prohibition, who := "Class II gaming system", what := "adjust RNG based on prize history or use reflexive software", quote := "Class II gaming system must neither" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "f", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "f/1", some 31⟩, rules := [{ kind := .duty, who := "scaled RNG", what := "be independent and uniform over the range", refs := [⟨UsLaw.Cfr.T25.«s547.14», "f", some 30⟩], quote := "Be independent and uniform over the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "f/2", some 32⟩, rules := [{ kind := .duty, who := "scaled RNG", what := "provide numbers scaled to ranges required by game rules", refs := [⟨UsLaw.Cfr.T25.«s547.14», "e/3", some 27⟩], quote := "Provide numbers scaled to the ranges" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "f/3", some 33⟩, rules := [{ kind := .duty, who := "scaled RNG", what := "be capable of producing every possible game outcome under rules", refs := [⟨UsLaw.Cfr.T25.«s547.14», "f", some 30⟩], quote := "Be capable of producing every possible" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.14», "f/4", some 34⟩, rules := [{ kind := .duty, who := "scaled RNG", what := "use an unbiased algorithm with measured bias at most 1 in 50,000,000", amt := "1 in 50000000", refs := [⟨UsLaw.Cfr.T25.«s547.14», "f", some 30⟩], quote := "Use an unbiased algorithm. A scaling" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s547_15 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "a", some 0⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "secure sensitive data communication from eavesdropping, access, tampering, or alteration", refs := [⟨UsLaw.Cfr.T25.«s547.15», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s547.15», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s547.15», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s547.15», "a/4", some 4⟩, ⟨UsLaw.Cfr.T25.«s547.15», "a/5", some 5⟩, ⟨UsLaw.Cfr.T25.«s547.15», "a/6", some 6⟩, ⟨UsLaw.Cfr.T25.«s547.15», "a/7", some 7⟩, ⟨UsLaw.Cfr.T25.«s547.15», "a/8", some 8⟩, ⟨UsLaw.Cfr.T25.«s547.15», "a/9", some 9⟩], quote := "Communication of sensitive data must be" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "b/1", some 11⟩, rules := [{ kind := .prohibition, who := "general public", what := "access wireless access points", quote := "Wireless access points must not be" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "b/2", some 12⟩, rules := [{ kind := .prohibition, who := "Class II gaming system", what := "use open or unsecured wireless communications", quote := "Open or unsecured wireless communications are" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "b/3", some 13⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "secure wireless communications making eavesdropping or tampering impractical", quote := "Wireless communications must be secured using" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "c", some 14⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "use methodologies ensuring reliable transfer and detecting data corruption", quote := "Methodologies must be used that will" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "d", some 15⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "record detectable unauthorized access or intrusion attempts", quote := "Class II gaming systems must record" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "e", some 16⟩, rules := [{ kind := .permission, who := "Class II gaming system", what := "allow remote communications", cond := ["authorized by TGRA", "default state is disabled"], quote := "Remote communications may only be allowed" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "f", some 17⟩, rules := [{ kind := .prohibition, who := "data communications failure", what := "affect the integrity of critical memory", quote := "Failure of data communications must not" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.15», "g", some 18⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "log establishment, loss, and re-establishment of sensitive data communications", quote := "must log the establishment, loss, and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s547_16 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.16», "a", some 0⟩, rules := [{ kind := .duty, who := "player interface", what := "display or make readily available rules, options, denominations, and prize schedule", refs := [⟨UsLaw.Cfr.T25.«s547.16», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s547.16», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s547.16», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s547.16», "a/4", some 4⟩], quote := "must at all times be displayed" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.16», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.16», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.16», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.16», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.16», "a/4/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.16», "a/4/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.16», "a/4/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.16», "a/4/iv", some 8⟩, rules := [{ kind := .exemption, who := "prize schedule", what := "state that subsets of winning patterns are not awarded additional prizes", exc := ["there are exceptions"], refs := [⟨UsLaw.Cfr.T25.«s547.16», "a/4", some 4⟩], quote := "need not state that subsets of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.16», "b", some 9⟩, rules := [{ kind := .duty, who := "player interface", what := "continually display required malfunction and entertainment disclaimers", refs := [⟨UsLaw.Cfr.T25.«s547.16», "b/1", some 10⟩, ⟨UsLaw.Cfr.T25.«s547.16», "b/2", some 11⟩], quote := "Player Interface must continually display" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.16», "b/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.16», "b/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.16», "c", some 12⟩, rules := [{ kind := .duty, who := "player interface", what := "display odds exceed notification", cond := ["odds of winning advertised top prize exceed 100,000,000 to one"], amt := "100000000 to 1", quote := "Player Interface must display: “Odds of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s547_17 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.17», "a/1", some 1⟩, rules := [{ kind := .power, who := "TGRA", what := "approve alternate minimum standard achieving sufficient security and integrity", refs := [⟨UsLaw.Cfr.T25.«s547.17», "b/1", some 7⟩], quote := "TGRA may approve an alternate standard" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.17», "a/2", some 2⟩, rules := [{ kind := .duty, who := "TGRA", what := "submit detailed report to Chair within 30 days of approval", when := "within 30 days of approval", refs := [⟨UsLaw.Cfr.T25.«s547.17», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T25.«s547.17», "a/2/ii", some 4⟩], quote := "must submit to the Chair within" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.17», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.17», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.17», "a/3", some 5⟩, rules := [{ kind := .permission, who := "TGRA or tribal government", what := "submit alternate standard request directly to Chair without prior approval", refs := [⟨UsLaw.Cfr.T25.«s547.17», "a/1", some 1⟩], quote := "TGRA or tribal government may do" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.17», "b/1", some 7⟩, rules := [{ kind := .power, who := "Chair", what := "approve or object to alternate standard approved by TGRA", quote := "Chair may approve or object to" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.17», "b/2", some 8⟩, rules := [{ kind := .right, who := "Tribe", what := "continue using alternate standard", cond := ["Chair approves alternate standard"], quote := "Tribe may continue to use it" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.17», "b/3", some 9⟩, rules := [{ kind := .prohibition, who := "gaming operation", what := "use alternate standard objected to by Chair", cond := ["Chair objects"], quote := "operation may no longer use the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.17», "b/4", some 10⟩, rules := [{ kind := .duty, who := "Chair", what := "state objection in writing explaining insufficient security or integrity", when := "objecting to alternate standard", quote := "Any objection by the Chair must" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.17», "b/5", some 11⟩, rules := [{ kind := .effect, who := "alternate standard", what := "deemed approved", when := "Chair fails to act within 60 days of receipt", quote := "alternate standard is considered approved by" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.17», "c", some 12⟩, rules := [{ kind := .right, who := "TGRA", what := "appeal decision of Chair pursuant to subchapter H", quote := "TGRA may appeal the Chair's decision" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s547_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.2», "", none⟩, rules := [{ kind := .definition, who := "Account access component", what := "component reading account media enabling patron interaction with account", quote := "Account access component. A component within a" },
-        { kind := .definition, who := "Account access medium", what := "medium interacting with account access component for account interaction", quote := "Account access medium. A magnetic stripe card" },
-        { kind := .definition, who := "Advertised top prize", what := "highest single prize available per prize schedule and help", quote := "Advertised top prize. The highest single prize" },
-        { kind := .definition, who := "Agent", what := "person authorized by tribal gaming operation to act", quote := "Agent. A person authorized by the tribal" },
-        { kind := .definition, who := "Audit mode", what := "mode viewing gaming system accounting functions and statistics", quote := "Audit mode. The mode in which it" },
-        { kind := .definition, who := "Cancel credit", what := "action removing player credits by attendant to pay player", quote := "Cancel credit. An action initiated by the" },
-        { kind := .definition, who := "Cashless system", what := "system performing cashless transactions and maintaining transaction records", quote := "Cashless system. A system that performs cashless" },
-        { kind := .definition, who := "Cashless transaction", what := "movement of funds electronically from one component to another", quote := "Cashless transaction. A movement of funds electronically" },
-        { kind := .definition, who := "CD-ROM", what := "Compact Disc—Read Only Memory", quote := "CD-ROM. Compact Disc—Read Only Memory." },
-        { kind := .definition, who := "Chair", what := "Chair of the National Indian Gaming Commission", quote := "Chair. The Chair of the National Indian" },
-        { kind := .definition, who := "Class II gaming", what := "meaning defined in 25 U.S.C. 2703(7)(A)", refs := [⟨UsLaw.Usc.T25.«s2703», "7/A", some 11⟩], quote := "Class II gaming has the same meaning" },
-        { kind := .definition, who := "Class II gaming system", what := "components functioning together to aid play of Class II games", quote := "Class II gaming system. All components, whether" },
-        { kind := .definition, who := "Commission", what := "National Indian Gaming Commission established by IGRA", refs := [⟨UsLaw.Usc.T25.«s2701», "", none⟩], quote := "Commission. The National Indian Gaming Commission established" },
-        { kind := .definition, who := "Coupon", what := "financial instrument of fixed wagering value acquiring non-cashable credits", quote := "Coupon. A financial instrument of fixed wagering" },
-        { kind := .definition, who := "Critical memory", what := "memory locations storing data essential to gaming system functionality", quote := "Critical memory. Memory locations storing data essential" },
-        { kind := .definition, who := "DLL", what := "Dynamic-Link Library file", quote := "DLL. A Dynamic-Link Library file." },
-        { kind := .definition, who := "Download package", what := "approved data sent to gaming component to change software", quote := "Download package. Approved data sent to a" },
-        { kind := .definition, who := "DVD", what := "Digital Video Disk or Digital Versatile Disk", quote := "DVD. Digital Video Disk or Digital Versatile" },
-        { kind := .definition, who := "Electromagnetic interference", what := "disruption of electronic device operation by external electromagnetic field", quote := "Electromagnetic interference. The disruption of operation of" },
-        { kind := .definition, who := "Electrostatic discharge", what := "single event rapid transfer of electrostatic charge between objects", quote := "Electrostatic discharge. A single event, rapid transfer" },
-        { kind := .definition, who := "Enroll", what := "process identifying and communicating with component for live gaming", quote := "Enroll. The process by which a Class" },
-        { kind := .definition, who := "EPROM", what := "Erasable Programmable Read Only Memory non-volatile storage chip", quote := "EPROM. Erasable Programmable Read Only Memory—a" },
-        { kind := .definition, who := "Fault", what := "detected event causing discontinuance of game play or functions", quote := "Fault. An event that, when detected by" },
-        { kind := .definition, who := "Financial instrument", what := "tangible item of value tendered in Class II game", quote := "Financial instrument. Any tangible item of value" },
-        { kind := .definition, who := "Financial instrument acceptor", what := "component that accepts financial instruments", quote := "Financial instrument acceptor. Any component that accepts" },
-        { kind := .definition, who := "Financial instrument dispenser", what := "component that dispenses financial instruments", quote := "Financial instrument dispenser. Any component that dispenses" },
-        { kind := .definition, who := "Financial instrument storage component", what := "component that stores financial instruments", quote := "Financial instrument storage component. Any component that" },
-        { kind := .definition, who := "Flash memory", what := "non-volatile memory retained on power-off and electronically reprogrammable", quote := "Flash memory. Non-volatile memory that retains its" },
-        { kind := .definition, who := "Game software", what := "program governing play, display of results, or prize awards", quote := "Game software. The operational program or programs" },
-        { kind := .definition, who := "Gaming equipment", what := "physical components utilized in play of Class II games", quote := "Gaming equipment. All electronic, electro-mechanical, mechanical," },
-        { kind := .definition, who := "Hardware", what := "gaming equipment", quote := "Hardware. Gaming equipment." },
-        { kind := .definition, who := "Interruption", what := "form of mis-operation, component failure, or equipment interference", quote := "Interruption. Any form of mis-operation, component" },
-        { kind := .definition, who := "Modification", what := "revision to hardware or software used in gaming system", quote := "Modification. A revision to any hardware or" },
-        { kind := .definition, who := "Non-cashable credit", what := "operator-provided credits activating play but not convertible to cash", quote := "Non-cashable credit. Credits given by an operator" },
-        { kind := .definition, who := "Patron", what := "customer or guest interacting with Class II game", quote := "Patron. A person who is a customer" },
-        { kind := .definition, who := "Patron deposit account", what := "account maintaining cashable funds for interacting with gaming activity", quote := "Patron deposit account. An account maintained on" },
-        { kind := .definition, who := "Player interface", what := "component of gaming system directly enabling player interaction", quote := "Player interface. Any component(s) of a Class" },
-        { kind := .definition, who := "Prize schedule", what := "set of prizes available for achieving pre-designated patterns", quote := "Prize schedule. The set of prizes available" },
-        { kind := .definition, who := "Program storage media", what := "electronic data storage component storing and reading software", quote := "Program storage media. An electronic data storage" },
-        { kind := .definition, who := "Progressive prize", what := "prize increasing by selectable or predefined amount from play", quote := "Progressive prize. A prize that increases by" },
-        { kind := .definition, who := "Random number generator (RNG)", what := "module producing outputs that are effectively random", quote := "Random number generator (RNG). A software module," },
-        { kind := .definition, who := "Reflexive software", what := "software manipulating outcome to change Class II game results", quote := "Reflexive software. Any software that has the" },
-        { kind := .definition, who := "Removable/rewritable storage media", what := "storage components removable from and writable by gaming equipment", quote := "Removable/rewritable storage media. Program or data" },
-        { kind := .definition, who := "Server", what := "computer controlling applications or environments in gaming system", quote := "Server. A computer that controls one or" },
-        { kind := .definition, who := "Test/diagnostics mode", what := "component mode allowing tests on gaming hardware and software", quote := "Test/diagnostics mode. A mode on a" },
-        { kind := .definition, who := "Testing laboratory", what := "organization recognized by a TGRA pursuant to § 547.5(f)", refs := [⟨UsLaw.Cfr.T25.«s547.5», "f", some 58⟩], quote := "Testing laboratory. An organization recognized by a" },
-        { kind := .definition, who := "TGRA", what := "tribal gaming regulatory authority regulating IGRA gaming", quote := "TGRA. Tribal gaming regulatory authority, which is" },
-        { kind := .definition, who := "Unenroll", what := "process disconnecting enrolled component disallowing live gaming activity", quote := "Unenroll. The process by which a Class" },
-        { kind := .definition, who := "Voucher", what := "instrument of fixed wagering value acquiring equivalent cashable credits", quote := "Voucher. A financial instrument of fixed wagering" },
-        { kind := .definition, who := "Voucher system", what := "gaming system component maintaining voucher and coupon records", quote := "Voucher system. A component of the Class" }] }],
-    worded := [none] }
-
-noncomputable def c_s547_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.3», "a", some 0⟩, rules := [{ kind := .power, who := "TGRA", what := "establish non-conflicting additional technical standards", quote := "TGRA may establish and implement additional technical" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.3», "b", some 1⟩, rules := [{ kind := .purpose, who := "tribal gaming operation", what := "permit technology use not specifically referenced", quote := "should not be interpreted to limit the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.3», "c", some 2⟩, rules := [{ kind := .duty, who := "tribal gaming operation", what := "ensure gaming equipment and software meet applicable requirements", quote := "Gaming equipment and software must meet all" },
-        { kind := .exemption, who := "associated equipment", what := "technical standards of this part do not apply", quote := "These standards do not apply to associated" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.3», "d", some 3⟩, rules := [{ kind := .effect, who := "state", what := "no grant of jurisdiction over Class II or III gaming", quote := "Nothing in this part should be construed" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s547_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Class II gaming system", what := "cheat or mislead users", quote := "No Class II gaming system may cheat" },
-        { kind := .duty, who := "Class II gaming system", what := "ensure all advertised prizes are available to win", quote := "All prizes advertised must be available to" },
-        { kind := .duty, who := "test laboratory", what := "calculate or verify mathematical expectations of game play", quote := "test laboratory must calculate and/or verify the" },
-        { kind := .duty, who := "test laboratory", what := "include calculation results in report to TGRA", quote := "results must be included in the test" },
-        { kind := .duty, who := "manufacturer", what := "submit mathematical expectations of game play to TGRA", cond := ["requested by TGRA"], quote := "manufacturer must also submit the mathematical expectations" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.4», "b", some 1⟩, rules := [{ kind := .duty, who := "tribal gaming operation", what := "use only equipment and software identical to tested prototype", refs := [⟨UsLaw.Cfr.T25.«s547.5», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s547.5», "b", some 14⟩, ⟨UsLaw.Cfr.T25.«s547.5», "c", some 30⟩], quote := "must be identical in all respects to" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.4», "c", some 2⟩, rules := [{ kind := .duty, who := "tribal gaming operation", what := "ensure equipment and software perform per manufacturer specifications", quote := "must perform according to the manufacturer's design" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s547_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "a/1", some 1⟩, rules := [{ kind := .permission, who := "tribal gaming operation", what := "make Class II gaming system available for use", cond := ["manufactured before November 10, 2008", "compliant with paragraphs (a)(1)(i) through (vii)"], exc := ["compliant with paragraph (b)"], refs := [⟨UsLaw.Cfr.T25.«s547.5», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T25.«s547.5», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T25.«s547.5», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T25.«s547.5», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T25.«s547.5», "a/1/v", some 6⟩, ⟨UsLaw.Cfr.T25.«s547.5», "a/1/vi", some 7⟩, ⟨UsLaw.Cfr.T25.«s547.5», "a/1/vii", some 8⟩, ⟨UsLaw.Cfr.T25.«s547.5», "b", some 14⟩], quote := "may be made available for use" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "a/1/i", some 2⟩, rules := [{ kind := .procedure, who := "submitter", what := "submit software and signature verification to testing lab", when := "within 120 days after specified dates", refs := [⟨UsLaw.Cfr.T25.«s547.8», "f", some 47⟩], quote := "was submitted to a testing laboratory" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "test submission to standards in specified sections", refs := [⟨UsLaw.Cfr.T25.«s547.8», "b", some 9⟩, ⟨UsLaw.Cfr.T25.«s547.8», "f", some 47⟩, ⟨UsLaw.Cfr.T25.«s547.14», "", none⟩], quote := "tested the submission to the standards" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "provide TGRA formal written report certifying findings", quote := "provided the TGRA with a formal" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "TGRA", what := "provide certificate finding Class II system is compliant", refs := [⟨UsLaw.Cfr.T25.«s547.8», "b", some 9⟩, ⟨UsLaw.Cfr.T25.«s547.8», "f", some 47⟩, ⟨UsLaw.Cfr.T25.«s547.14», "", none⟩], quote := "made a finding, in the form" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "TGRA", what := "transmit notice of approval to Commission", quote := "transmitted its notice of that approval" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "a/1/vi", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "allow remote communications with Class II gaming system", exc := ["authorized by the TGRA"], quote := "only allowed if authorized by the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "a/1/vii", some 8⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "exhibit player interface information per rules", refs := [⟨UsLaw.Cfr.T25.«s547.7», "d", some 5⟩], quote := "exhibit information consistent with § 547.7(d)" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "a/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "a/2/i", some 10⟩, rules := [{ kind := .duty, who := "TGRA", what := "retain testing report, compliance certificate, and approval", when := "system made available under paragraph (a)", refs := [⟨UsLaw.Cfr.T25.«s547.5», "a", some 0⟩], quote := "Retain copies of the testing laboratory's" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "a/2/ii", some 11⟩, rules := [{ kind := .duty, who := "TGRA", what := "maintain records identifying gaming system and current components", when := "system made available under paragraph (a)", refs := [⟨UsLaw.Cfr.T25.«s547.5», "a", some 0⟩], quote := "Maintain records identifying the Class II" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "a/2/iii", some 12⟩, rules := [{ kind := .duty, who := "TGRA", what := "annually review lab reports and make required findings", when := "system made available under paragraph (a)", refs := [⟨UsLaw.Cfr.T25.«s547.5», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s547.5», "b/1/v", some 23⟩], quote := "Annually review the testing laboratory reports" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "a/3", some 13⟩, rules := [{ kind := .effect, who := "a", what := "not apply to Class II gaming system", cond := ["approved by TGRA pursuant to paragraph (b)(1)(v)"], refs := [⟨UsLaw.Cfr.T25.«s547.5», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s547.5», "b", some 14⟩, ⟨UsLaw.Cfr.T25.«s547.5», "b/1/v", some 23⟩], quote := "this paragraph (a) no longer applies" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "b/1", some 15⟩, rules := [{ kind := .prohibition, who := "TGRA", what := "permit use of Class II gaming system", exc := ["exempt under (a) or conditions (i)-(v) met"], refs := [⟨UsLaw.Cfr.T25.«s547.5», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s547.5», "b/1/i", some 16⟩, ⟨UsLaw.Cfr.T25.«s547.5», "b/1/ii", some 17⟩, ⟨UsLaw.Cfr.T25.«s547.5», "b/1/iii", some 21⟩, ⟨UsLaw.Cfr.T25.«s547.5», "b/1/iv", some 22⟩, ⟨UsLaw.Cfr.T25.«s547.5», "b/1/v", some 23⟩], quote := "may not permit the use of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "b/1/i", some 16⟩, rules := [{ kind := .procedure, who := "submitter", what := "submit Class II gaming system to testing laboratory", quote := "has been submitted to a testing" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "b/1/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "b/1/ii/A", some 18⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "test submission to standards established by this part", quote := "tests the submission to the standards" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "b/1/ii/B", some 19⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "test submission to testable provisions of part 543", quote := "Any applicable provisions of part 543" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "b/1/ii/C", some 20⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "test submission to standards established by TGRA", quote := "The TGRA" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "b/1/iii", some 21⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "provide formal written report certifying findings to submitter", refs := [⟨UsLaw.Cfr.T25.«s547.5», "b/1/ii/C", some 20⟩], quote := "provides a formal written report to" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "b/1/iv", some 22⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "certify player interface prototype resists specified interference", quote := "written report confirms that the operation" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "b/1/v", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "b/1/v/A", some 24⟩, rules := [{ kind := .duty, who := "TGRA", what := "find Class II system conforms to this part", quote := "makes a finding that the Class" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "b/1/v/B", some 25⟩, rules := [{ kind := .duty, who := "TGRA", what := "find system conforms to testable part 543 provisions", quote := "Any applicable provisions of part 543" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "b/1/v/C", some 26⟩, rules := [{ kind := .duty, who := "TGRA", what := "find Class II system conforms to TGRA standards", quote := "The TGRA." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "b/2", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "b/2/i", some 28⟩, rules := [{ kind := .duty, who := "TGRA", what := "retain copy of testing laboratory's report", when := "system made available under paragraph (b)", refs := [⟨UsLaw.Cfr.T25.«s547.5», "b", some 14⟩], quote := "Retain a copy of the testing" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "b/2/ii", some 29⟩, rules := [{ kind := .duty, who := "TGRA", what := "maintain records identifying gaming system and current components", when := "system made available under paragraph (b)", refs := [⟨UsLaw.Cfr.T25.«s547.5», "b", some 14⟩], quote := "Maintain records identifying the Class II" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "c/1", some 31⟩, rules := [{ kind := .permission, who := "tribal gaming operation", what := "repair or replace individual hardware or software components", cond := ["permitted by the TGRA"], quote := "may be repaired or replaced to" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "c/2", some 32⟩, rules := [{ kind := .prohibition, who := "TGRA", what := "permit modification of Class II gaming system", exc := ["conditions (i) through (iv) are met"], refs := [⟨UsLaw.Cfr.T25.«s547.5», "c/2/i", some 33⟩, ⟨UsLaw.Cfr.T25.«s547.5», "c/2/ii", some 34⟩, ⟨UsLaw.Cfr.T25.«s547.5», "c/2/iii", some 38⟩, ⟨UsLaw.Cfr.T25.«s547.5», "c/2/iv", some 39⟩], quote := "may not permit the modification of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "c/2/i", some 33⟩, rules := [{ kind := .procedure, who := "submitter", what := "submit Class II gaming system modification to laboratory", quote := "modification has been submitted to a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "c/2/ii", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "c/2/ii/A", some 35⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "test modification submission to standards of this part", quote := "tests the submission to the standards" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "c/2/ii/B", some 36⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "test modification to testable provisions of part 543", quote := "Any applicable provisions of part 543" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "c/2/ii/C", some 37⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "test modification submission to standards of TGRA", quote := "The TGRA;" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "c/2/iii", some 38⟩, rules := [{ kind := .duty, who := "testing laboratory", what := "provide formal written report certifying findings to submitter", refs := [⟨UsLaw.Cfr.T25.«s547.5», "c/2/ii/C", some 37⟩], quote := "provides a formal written report to" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "c/2/iv", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "c/2/iv/A", some 40⟩, rules := [{ kind := .duty, who := "TGRA", what := "find modification maintains or advances system compliance", quote := "The modification will maintain or advance" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "c/2/iv/B", some 41⟩, rules := [{ kind := .duty, who := "TGRA", what := "find modification will not prejudice functioning or integrity", quote := "The modification will not detract from," }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "c/3", some 42⟩, rules := [{ kind := .duty, who := "TGRA", what := "maintain record of modification and laboratory report", when := "system remains available to public", refs := [⟨UsLaw.Cfr.T25.«s547.5», "c", some 30⟩], quote := "must maintain a record of the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "d/1", some 44⟩, rules := [{ kind := .power, who := "TGRA", what := "permit modification of previously approved components without testing", cond := ["necessary for problem or unrelated to play"], refs := [⟨UsLaw.Cfr.T25.«s547.5», "d/1/i", some 45⟩, ⟨UsLaw.Cfr.T25.«s547.5», "d/1/ii", some 46⟩], quote := "may permit the modification of previously" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "d/1/i", some 45⟩, rules := [{ kind := .other, who := "TGRA", what := "condition modification on correcting fairness, security, or integrity", quote := "Necessary to correct a problem affecting" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "d/1/ii", some 46⟩, rules := [{ kind := .other, who := "TGRA", what := "condition modification on being unrelated to game play", quote := "Unrelated to game play, an accounting" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "d/2", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "d/2/i", some 48⟩, rules := [{ kind := .duty, who := "TGRA", what := "require manufacturer to immediately advise other users", when := "emergency modification authorized under paragraph (d)", refs := [⟨UsLaw.Cfr.T25.«s547.5», "d/1", some 44⟩], quote := "Immediately advise other users of the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "d/2/ii", some 49⟩, rules := [{ kind := .duty, who := "TGRA", what := "require manufacturer to immediately submit components for testing", when := "emergency modification authorized under paragraph (d)", refs := [⟨UsLaw.Cfr.T25.«s547.5», "d/1", some 44⟩], quote := "Immediately submit the new or modified" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "d/2/iii", some 50⟩, rules := [{ kind := .duty, who := "TGRA", what := "require manufacturer to provide software signature verification tool", when := "emergency modification authorized under paragraph (d)", refs := [⟨UsLaw.Cfr.T25.«s547.5», "d/1", some 44⟩, ⟨UsLaw.Cfr.T25.«s547.8», "f", some 47⟩], quote := "Immediately provide the TGRA with a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "d/3", some 51⟩, rules := [{ kind := .duty, who := "TGRA", what := "maintain record of modification and laboratory report", when := "system remains available to public", refs := [⟨UsLaw.Cfr.T25.«s547.5», "d", some 43⟩], quote := "must maintain a record of the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "e", some 52⟩, rules := [{ kind := .exemption, who := "charitable gaming operation", what := "this part", cond := ["requirements (1) through (5) are met"], refs := [⟨UsLaw.Cfr.T25.«s547.5», "e/1", some 53⟩, ⟨UsLaw.Cfr.T25.«s547.5», "e/2", some 54⟩, ⟨UsLaw.Cfr.T25.«s547.5», "e/3", some 55⟩, ⟨UsLaw.Cfr.T25.«s547.5», "e/4", some 56⟩, ⟨UsLaw.Cfr.T25.«s547.5», "e/5", some 57⟩], quote := "This part does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "e/1", some 53⟩, rules := [{ kind := .other, who := "tribal government", what := "determine sponsoring organization is charitable organization", quote := "tribal government determines that the organization" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "e/2", some 54⟩, rules := [{ kind := .other, who := "charitable gaming operation", what := "ensure all proceeds benefit charitable organization", quote := "All proceeds of the charitable gaming" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "e/3", some 55⟩, rules := [{ kind := .other, who := "TGRA", what := "permit charitable organization exemption from this part", quote := "TGRA permits the charitable organization to" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "e/4", some 56⟩, rules := [{ kind := .other, who := "charitable gaming operation", what := "ensure operation is wholly run by employees or volunteers", quote := "operated wholly by the charitable organization's" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "e/5", some 57⟩, rules := [{ kind := .other, who := "charitable gaming operation", what := "restrict annual gross gaming revenue", amt := "<= $3,000,000", quote := "gross gaming revenue of the charitable" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "f/1", some 59⟩, rules := [{ kind := .permission, who := "testing laboratory", what := "provide examination, testing, evaluating, and reporting functions", cond := ["requirements (i) through (v) met"], refs := [⟨UsLaw.Cfr.T25.«s547.5», "f/1/i", some 60⟩, ⟨UsLaw.Cfr.T25.«s547.5», "f/1/ii", some 61⟩, ⟨UsLaw.Cfr.T25.«s547.5», "f/1/iii", some 62⟩, ⟨UsLaw.Cfr.T25.«s547.5», "f/1/iv", some 63⟩, ⟨UsLaw.Cfr.T25.«s547.5», "f/1/v", some 66⟩], quote := "may provide the examination, testing, evaluating" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "f/1/i", some 60⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "demonstrate integrity, independence, and financial stability to TGRA", quote := "demonstrates its integrity, independence and financial" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "f/1/ii", some 61⟩, rules := [{ kind := .procedure, who := "testing laboratory", what := "demonstrate technical skill and capability to TGRA", quote := "demonstrates its technical skill and capability" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "f/1/iii", some 62⟩, rules := [{ kind := .duty, who := "tribe-affiliated testing laboratory", what := "remain independent from manufacturer and gaming operator", quote := "must be independent from the manufacturer" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "f/1/iv", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "f/1/iv/A", some 64⟩, rules := [{ kind := .duty, who := "TGRA", what := "determine suitability using standards no less stringent than specified", refs := [⟨UsLaw.Cfr.T25.«s533.6», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T25.«s533.6», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T25.«s533.6», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T25.«s533.6», "b/1/v", some 7⟩, ⟨UsLaw.Cfr.T25.«s537.1», "", none⟩], quote := "Makes a suitability determination of the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "f/1/iv/B", some 65⟩, rules := [{ kind := .power, who := "TGRA", what := "accept suitability determination by other US regulatory authority", quote := "Accepts, in its discretion, a determination" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "f/1/v", some 66⟩, rules := [{ kind := .duty, who := "TGRA", what := "determine testing laboratory is qualified after reviewing suitability", quote := "determines that the testing laboratory is" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "f/2", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "f/2/i", some 68⟩, rules := [{ kind := .duty, who := "TGRA", what := "maintain record of suitability determinations", when := "for a minimum of 3 years", refs := [⟨UsLaw.Cfr.T25.«s547.5», "f/1/iii", some 62⟩, ⟨UsLaw.Cfr.T25.«s547.5», "f/1/iv", some 63⟩], quote := "Maintain a record of all determinations" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "f/2/ii", some 69⟩, rules := [{ kind := .duty, who := "TGRA", what := "place laboratory under obligation to notify of adverse actions", quote := "Place the testing laboratory under a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "f/2/iii", some 70⟩, rules := [{ kind := .duty, who := "TGRA", what := "require testing laboratory to notify of material changes", quote := "Require the testing laboratory to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.5», "g", some 71⟩, rules := [{ kind := .duty, who := "person", what := "make required records available to Commission upon request", quote := "Records required to be maintained under" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71] }
-
-noncomputable def c_s547_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.6», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "provide method to enroll and unenroll components", quote := "Enroll and unenroll Class II gaming" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "provide method to enable and disable specific components", quote := "Enable and disable specific Class II" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.6», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.6», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "ensure only enrolled and enabled components participate", quote := "Ensure that only enrolled and enabled" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.6», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "ensure default condition of components is unenrolled and disabled", quote := "Ensure that the default condition for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s547_7 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "printed circuit board", what := "display unique identifier updated for new revisions", cond := ["affects game outcome/integrity", "proprietary/custom"], quote := "must display a unique identifier such" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "circuit board switch or jumper", what := "be capable of being sealed", cond := ["affects outcome, integrity, accounting, or transactions"], quote := "must be capable of being sealed." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "b", some 3⟩, rules := [{ kind := .duty, who := "Class II gaming system component", what := "resist human body electrostatic discharges without damage or failure", amt := "±15 kV air, ±7.5 kV contact", scope := "components accessible to public", quote := "must be constructed so that they" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "c", some 4⟩, rules := [{ kind := .duty, who := "physical enclosure", what := "resist determined illegal entry and unauthorized removal of attachments", quote := "Physical enclosures must be of a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "d", some 5⟩, rules := [{ kind := .duty, who := "player interface", what := "exhibit serial number and date of manufacture", quote := "player interface must exhibit a serial" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "d/1", some 6⟩, rules := [{ kind := .duty, who := "player interface", what := "include method or means to display information to player", quote := "Display information to a player; and" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "d/2", some 7⟩, rules := [{ kind := .duty, who := "player interface", what := "include method or means to allow player interaction", quote := "Allow the player to interact with" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "e", some 8⟩, rules := [{ kind := .duty, who := "account access component", what := "be located within secure, locked robust cabinet", quote := "must be located within a secure" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "e/1", some 9⟩, rules := [{ kind := .duty, who := "account access component", what := "be constructed so tampering leaves evidence", quote := "constructed so that physical tampering leaves" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "e/2", some 10⟩, rules := [{ kind := .duty, who := "account access component", what := "provide method to interpret and act on inputs/errors", quote := "provide a method to enable the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "f", some 11⟩, rules := [{ kind := .duty, who := "financial instrument storage component", what := "be located within secure, locked robust cabinet", cond := ["managed by Class II gaming system software"], quote := "must be located within a secure" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "g/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "g/1/i", some 14⟩, rules := [{ kind := .duty, who := "financial instrument acceptor", what := "be located within secure, locked robust cabinet", cond := ["not operated under direct control of agent"], quote := "located within a secure and locked" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "g/1/ii", some 15⟩, rules := [{ kind := .duty, who := "financial instrument acceptor", what := "detect instruments and provide method to interpret inputs or errors", cond := ["not operated under direct control of agent"], quote := "able to detect the entry of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "g/1/iii", some 16⟩, rules := [{ kind := .duty, who := "financial instrument acceptor", what := "permit communication of required accounting information to system", cond := ["not operated under direct control of agent"], refs := [⟨UsLaw.Cfr.T25.«s547.9», "a", some 0⟩], quote := "constructed to permit communication with the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "g/2", some 17⟩, rules := [{ kind := .prohibition, who := "tribal gaming operation", what := "make monetary amount available for play", when := "prior to completion of valid transaction", quote := "no monetary amount related to that" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "g/3", some 18⟩, rules := [{ kind := .duty, who := "tribal gaming operation", what := "record monetary amount related to valid transactions", refs := [⟨UsLaw.Cfr.T25.«s547.9», "a", some 0⟩], quote := "monetary amount related to all valid" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "h/1", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "h/1/i", some 21⟩, rules := [{ kind := .duty, who := "financial instrument dispenser", what := "be located in secure locked tamper-evident cabinet", cond := ["not operated under direct control of agent"], quote := "located within a secure, locked and" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "h/1/ii", some 22⟩, rules := [{ kind := .duty, who := "financial instrument dispenser", what := "provide method to interpret and act on inputs/errors", cond := ["not operated under direct control of agent"], quote := "Provide a method to enable the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "h/1/iii", some 23⟩, rules := [{ kind := .duty, who := "financial instrument dispenser", what := "permit communication of accounting information with system", cond := ["not operated under direct control of agent"], refs := [⟨UsLaw.Cfr.T25.«s547.9», "a", some 0⟩], quote := "constructed to permit communication with the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "h/2", some 24⟩, rules := [{ kind := .duty, who := "tribal gaming operation", what := "record monetary amount of valid dispenser transactions", refs := [⟨UsLaw.Cfr.T25.«s547.9», "a", some 0⟩], quote := "monetary amount related to all valid" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "i", some 25⟩, rules := [{ kind := .duty, who := "logic component", what := "be located within secure locked tamper-evident cabinet", cond := ["affects game outcome", "not directly controlled by agent"], quote := "logic components that affect the game" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "j", some 26⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "include secure sensor or method to monitor open door", cond := ["components locked to meet part requirements"], quote := "include a sensor or other methods" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.7», "k", some 27⟩, rules := [{ kind := .permission, who := "tribal gaming operation", what := "include access/storage/acceptor/dispenser components together or separately", quote := "Nothing herein prohibits the account access" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s547_8 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "player interface", what := "display purchase or wager amount", exc := ["otherwise provided to player"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "player interface", what := "display game results", exc := ["otherwise provided to player"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "player interface", what := "display any player credit balance", exc := ["otherwise provided to player"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "a/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "a/2/i", some 6⟩, rules := [{ kind := .duty, who := "player interface", what := "display total wager, prizes, credits won for last game", exc := ["otherwise provided to player"], when := "between plays until next play or new option", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "a/2/ii", some 7⟩, rules := [{ kind := .duty, who := "player interface", what := "display final results for last game played", exc := ["otherwise provided to player"], when := "between plays until next play or new option", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "a/2/iii", some 8⟩, rules := [{ kind := .duty, who := "player interface", what := "display any default wager amount for next play", exc := ["otherwise provided to player"], when := "between plays until next play or new option", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "b/1", some 10⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "follow constant set of rules provided per 547.16", refs := [⟨UsLaw.Cfr.T25.«s547.16», "", none⟩], quote := "must follow and not deviate from a constant set" },
-        { kind := .prohibition, who := "Class II gaming system", what := "make undisclosed changes of rules", quote := "There must be no undisclosed changes of rules." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "b/2", some 11⟩, rules := [{ kind := .prohibition, who := "Class II gaming system", what := "alter or allow alteration of card permutations", exc := ["specifically chosen by player prior to commitment"], quote := "may not alter or allow to be altered" },
-        { kind := .prohibition, who := "Class II gaming system", what := "sell duplicate cards for any common draw", quote := "No duplicate cards may be sold for any common draw." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "b/3", some 12⟩, rules := [{ kind := .prohibition, who := "Class II gaming system", what := "commence game play or accept credit on affected interface", when := "fault condition affecting outcome or test/audit/lock-up mode", quote := "No game play may commence, and no financial instrument" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "b/4", some 13⟩, rules := [{ kind := .duty, who := "player", what := "initiate his or her participation in game play", quote := "Each player must initiate his or her participation" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "c/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "c/1/i", some 16⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "provide all accounting functions required", cond := ["audit mode is provided"], refs := [⟨UsLaw.Cfr.T25.«s547.9», "", none⟩], quote := "Provide all accounting functions required by § 547.9" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "c/1/ii", some 17⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "display player interface identification", cond := ["audit mode is provided"], quote := "Display player interface identification" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "c/1/iii", some 18⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "display software version or game identification", cond := ["audit mode is provided"], quote := "Display software version or game identification." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "c/2", some 19⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "make audit mode accessible by secure method", quote := "Audit mode must be accessible by a secure method" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "c/3", some 20⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "make accounting function data accessible by agent", exc := ["during payout, handpay, or play"], when := "at any time", quote := "Accounting function data must be accessible by an agent" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "c/4", some 21⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "disable financial instrument acceptance on affected interface", exc := ["during financial instrument acceptance testing"], when := "while in audit mode", quote := "must disable financial instrument acceptance on the affected" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/1", some 23⟩, rules := [{ kind := .duty, who := "last game recall function", what := "be retrievable at all times", exc := ["recall component involved in game play"], quote := "Be retrievable at all times, other than" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/2", some 24⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display results of recalled games", quote := "Display the results of recalled games as originally displayed" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/3", some 25⟩, rules := [{ kind := .duty, who := "last game recall function", what := "allow recall component to restore affected display", when := "upon return to normal game play mode", quote := "Allow the Class II gaming system component providing" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/i", some 27⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display play start time, end time, and date", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/ii", some 28⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display total number of credits at start of play", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/iii", some 29⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display purchase or wager amount", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/iv", some 30⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display total number of credits at end of play", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/v", some 31⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display credits won and progressive prizes in dollars and cents", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/vi", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/vi/A", some 33⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display card(s) used by player", scope := "bingo and similar games", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/vi/B", some 34⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display identifier of bingo game played", scope := "bingo and similar games", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/vi/C", some 35⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display numbers or designations drawn in order drawn", scope := "bingo and similar games", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/vi/D", some 36⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display numbers and prize patterns covered on each card", scope := "bingo and similar games", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/vi/E", some 37⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display all prizes won including winning patterns", scope := "bingo and similar games", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/vi/F", some 38⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display unique identifier of card winning prizes", scope := "bingo and similar games", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/vii", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/vii/A", some 40⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display pull-tab result in same pattern as tangible pull-tab", scope := "pull-tab games", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/vii/B", some 41⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display all prizes won by player", scope := "pull-tab games", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/vii/C", some 42⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display unique identifier of each pull tab", scope := "pull-tab games", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "d/4/vii/D", some 43⟩, rules := [{ kind := .duty, who := "last game recall function", what := "display other information necessary to fully reconstruct plays", scope := "pull-tab games", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "e", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "e/1", some 45⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "display voucher information specified in 547.11(b)(5)(ii) through (vi)", refs := [⟨UsLaw.Cfr.T25.«s547.11», "b/5/ii", some 19⟩, ⟨UsLaw.Cfr.T25.«s547.11», "b/5/vi", some 23⟩], quote := "Display the information specified in § 547.11(b)(5)(ii) through (vi)" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "e/2", some 46⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "display transaction history for last five cashless transactions", quote := "Display a complete transaction history for the last five" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "f", some 47⟩, rules := [{ kind := .duty, who := "manufacturer or developer", what := "provide industry-standard software verification methodology to laboratory and TGRA", quote := "manufacturer or developer of the Class II gaming system must provide" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "g", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "g/1", some 49⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "clearly indicate when component is in test/diagnostic/demonstration mode", cond := ["test, diagnostic, or demonstration modes provided"], quote := "Clearly indicate when that component is in the test" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "g/2", some 50⟩, rules := [{ kind := .prohibition, who := "Class II gaming system", what := "alter financial data on component other than temporary data", cond := ["test, diagnostic, or demonstration modes provided"], quote := "Not alter financial data on that component other than" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "g/3", some 51⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "be available only after entering specific mode", cond := ["test, diagnostic, or demonstration modes provided"], quote := "Only be available after entering a specific mode" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "g/4", some 52⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "disable credit acceptance and payment", cond := ["test, diagnostic, or demonstration modes provided"], exc := ["credit acceptance or payment is being tested"], quote := "Disable credit acceptance and payment unless credit acceptance" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "g/5", some 53⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "terminate mode-specific functions upon exiting mode", cond := ["test, diagnostic, or demonstration modes provided"], quote := "Terminate all mode-specific functions upon exiting a mode." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "h", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "h/1", some 55⟩, rules := [{ kind := .duty, who := "player interface", what := "display available games", cond := ["multiple games offered for player selection"], quote := "Provide a display of available games" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "h/2", some 56⟩, rules := [{ kind := .duty, who := "player interface", what := "provide means of selecting among available games", cond := ["multiple games offered for player selection"], quote := "Provide the means of selecting among them" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "h/3", some 57⟩, rules := [{ kind := .duty, who := "player interface", what := "display full amount of player's credit balance", cond := ["multiple games offered for player selection"], quote := "Display the full amount of the player's credit balance" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "h/4", some 58⟩, rules := [{ kind := .duty, who := "player interface", what := "identify game selected or being played", cond := ["multiple games offered for player selection"], quote := "Identify the game selected or being played" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "h/5", some 59⟩, rules := [{ kind := .prohibition, who := "player interface", what := "force play of game after its selection", cond := ["multiple games offered for player selection"], quote := "Not force the play of a game after its selection." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "h/5/i", some 60⟩, rules := [{ kind := .duty, who := "Class II gaming system software", what := "be designed to return to known state upon resumption", when := "upon resumption following interruption", quote := "Is able to return to a known state" },
-        { kind := .duty, who := "Class II gaming system software", what := "check for fault condition upon resumption", when := "upon resumption following interruption", quote := "Must check for any fault condition" },
-        { kind := .duty, who := "Class II gaming system software", what := "verify integrity of data stored in critical memory", when := "upon resumption following interruption", quote := "Must verify the integrity of data stored in critical" },
-        { kind := .duty, who := "Class II gaming system software", what := "return wager amount in accordance with game rules", when := "upon resumption following interruption", quote := "Must return the purchase or wager amount to the player" },
-        { kind := .duty, who := "Class II gaming system software", what := "detect change or corruption in gaming system software", when := "upon resumption following interruption", quote := "Must detect any change or corruption in the Class II" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "j", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "j/1", some 62⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "conduct progressive parameters modification in secure manner TGRA approves", refs := [⟨UsLaw.Cfr.T25.«s547.8», "j/1/i", some 63⟩, ⟨UsLaw.Cfr.T25.«s547.8», "j/1/ii", some 64⟩, ⟨UsLaw.Cfr.T25.«s547.8», "j/1/iii", some 65⟩, ⟨UsLaw.Cfr.T25.«s547.8», "j/1/iv", some 66⟩, ⟨UsLaw.Cfr.T25.«s547.8», "j/1/v", some 67⟩], quote := "Modification of progressive parameters must be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "j/1/i", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "j/1/ii", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "j/1/iii", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "j/1/iv", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "j/1/v", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "j/2", some 68⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "provide means of creating progressive balancing report for each link", refs := [⟨UsLaw.Cfr.T25.«s547.8», "j/2/i", some 69⟩, ⟨UsLaw.Cfr.T25.«s547.8», "j/2/ii", some 70⟩, ⟨UsLaw.Cfr.T25.«s547.8», "j/2/iii", some 71⟩, ⟨UsLaw.Cfr.T25.«s547.8», "j/2/iv", some 72⟩], quote := "must provide a means of creating a progressive balancing report" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "j/2/i", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "j/2/ii", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "j/2/iii", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "j/2/iv", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/1", some 74⟩, rules := [{ kind := .definition, who := "critical memory", what := "memory maintaining specified accounting, recall, software, or financial data", refs := [⟨UsLaw.Cfr.T25.«s547.8», "k/1/i", some 75⟩, ⟨UsLaw.Cfr.T25.«s547.8», "k/1/ii", some 76⟩, ⟨UsLaw.Cfr.T25.«s547.8», "k/1/iii", some 77⟩, ⟨UsLaw.Cfr.T25.«s547.8», "k/1/iv", some 78⟩, ⟨UsLaw.Cfr.T25.«s547.8», "k/1/v", some 79⟩, ⟨UsLaw.Cfr.T25.«s547.8», "k/1/vi", some 80⟩, ⟨UsLaw.Cfr.T25.«s547.8», "k/1/vii", some 81⟩, ⟨UsLaw.Cfr.T25.«s547.8», "k/1/viii", some 82⟩, ⟨UsLaw.Cfr.T25.«s547.8», "k/1/ix", some 83⟩, ⟨UsLaw.Cfr.T25.«s547.8», "k/1/x", some 84⟩, ⟨UsLaw.Cfr.T25.«s547.8», "k/1/xi", some 85⟩, ⟨UsLaw.Cfr.T25.«s547.8», "k/1/xii", some 86⟩], quote := "Critical memory is any memory that maintains" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/1/i", some 75⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/1/ii", some 76⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/1/iii", some 77⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/1/iv", some 78⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/1/v", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/1/vi", some 80⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/1/vii", some 81⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/1/viii", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/1/ix", some 83⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/1/x", some 84⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/1/xi", some 85⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/1/xii", some 86⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/2", some 87⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "maintain critical memory using error identification methodology", quote := "Critical memory must be maintained using a methodology" },
-        { kind := .duty, who := "Class II gaming system", what := "verify all accounting and recall functions", quote := "All accounting and recall functions must be verified" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/3", some 88⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "check validity of affected critical memory data", when := "after restart, attendant win, door closure, reconfiguration", refs := [⟨UsLaw.Cfr.T25.«s547.8», "k/3/i", some 89⟩, ⟨UsLaw.Cfr.T25.«s547.8», "k/3/ii", some 90⟩, ⟨UsLaw.Cfr.T25.«s547.8», "k/3/iii", some 91⟩, ⟨UsLaw.Cfr.T25.«s547.8», "k/3/iv", some 92⟩, ⟨UsLaw.Cfr.T25.«s547.8», "k/3/v", some 93⟩], quote := "The validity of affected data stored in critical memory must be checked" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/3/i", some 89⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/3/ii", some 90⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/3/iii", some 91⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/3/iv", some 92⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "k/3/v", some 93⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.8», "l", some 94⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "include user account lockout after predetermined consecutive failed logon attempts", cond := ["system uses logon or secured access"], quote := "must include a user account lockout after a predetermined" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94] }
-
-noncomputable def c_s547_9 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s547.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "maintain Amount In accounting data per instrument acceptor", quote := "Amount In: The total value of all financial instruments" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "maintain Amount Out accounting data per instrument dispenser", quote := "Amount Out: The total value of all financial instruments" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "store accounting data with at least eight decimal digits", cond := ["system electronically maintains accounting data"], quote := "Accounting data must be stored with at least eight" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "maintain credit balances with sufficient digits for game design", cond := ["system electronically maintains accounting data"], quote := "Credit balances must have sufficient digits to accommodate" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "b/3", some 6⟩, rules := [{ kind := .permission, who := "Class II gaming system", what := "increment or decrement displayed accounting data using visual effects", cond := ["system electronically maintains accounting data"], quote := "displayed to the player may be incremented or decremented" },
-        { kind := .duty, who := "Class II gaming system", what := "immediately update internal storage of accounting data in full", cond := ["system electronically maintains accounting data"], quote := "internal storage of this data must be immediately updated" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "b/4", some 7⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "update accounting data upon occurrence of relevant accounting event", cond := ["system electronically maintains accounting data"], quote := "Accounting data must be updated upon the occurrence" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "b/5", some 8⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "record and report accounting data modifications and person modifying", cond := ["system electronically maintains accounting data"], quote := "Modifications to accounting data must be recorded" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "c", some 9⟩, rules := [{ kind := .prohibition, who := "Class II gaming system", what := "corrupt data when accounting data rolls over to zero", quote := "that rolls over to zero must not corrupt data." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "d/1", some 11⟩, rules := [{ kind := .duty, who := "player interface", what := "prominently display any credit balance at all times", exc := ["in audit/config/recall/test modes, or during entertaining displays"], refs := [⟨UsLaw.Cfr.T25.«s547.9», "d/1/i", some 12⟩, ⟨UsLaw.Cfr.T25.«s547.9», "d/1/ii", some 13⟩], quote := "Any credit balance maintained at the player interface must be prominently displayed" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "d/1/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "d/1/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "d/2", some 14⟩, rules := [{ kind := .permission, who := "Class II gaming system", what := "add progressive prizes to player's credit balance", cond := ["conditions in d/2/i, d/2/ii, or d/2/iii are met"], refs := [⟨UsLaw.Cfr.T25.«s547.9», "d/2/i", some 15⟩, ⟨UsLaw.Cfr.T25.«s547.9», "d/2/ii", some 16⟩, ⟨UsLaw.Cfr.T25.«s547.9», "d/2/iii", some 17⟩], quote := "Progressive prizes may be added to the player's credit balance" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "d/2/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "d/2/ii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "d/2/iii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s547.9», "d/3", some 18⟩, rules := [{ kind := .duty, who := "Class II gaming system", what := "display fractional credit when credit balance drops below one", cond := ["balance includes fractional credits but displays in credits"], quote := "must display the fractional credit when the player credit balance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s556_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s556.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s556.1», "", none⟩, rules := [{ kind := .effect, who := "part 556", what := "applies to primary management officials and key employees in gaming", exc := ["compact assigns sole jurisdiction elsewhere", "license expires within 90 days"], quote := "requirements of this part apply to" }] }],
-    worded := [none] }
-
-noncomputable def c_s556_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s556.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s556.2», "a", some 0⟩, rules := [{ kind := .duty, who := "tribe", what := "place prescribed Privacy Act notice on license application form", when := "before form is filled out", quote := "tribe shall place the following notice" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.2», "b", some 1⟩, rules := [{ kind := .duty, who := "tribe", what := "notify in writing existing key employees and primary management officials to complete notice", refs := [⟨UsLaw.Cfr.T25.«s556.2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s556.2», "b/2", some 3⟩], quote := "tribe shall notify in writing existing" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.2», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.2», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.2», "c", some 4⟩, rules := [{ kind := .duty, who := "tribe", what := "use license application forms complying with this section", when := "after August 24, 2013", quote := "application forms used one-hundred eighty (180)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s556_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s556.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s556.3», "a", some 0⟩, rules := [{ kind := .duty, who := "tribe", what := "place false statement notice on license application form", when := "before form is filled out", quote := "tribe shall place the following notice" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.3», "b", some 1⟩, rules := [{ kind := .duty, who := "tribe", what := "notify existing key employees and primary management officials to complete false statement notice", refs := [⟨UsLaw.Cfr.T25.«s556.3», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s556.3», "b/2", some 3⟩], quote := "tribe shall notify in writing existing" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.3», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.3», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.3», "c", some 4⟩, rules := [{ kind := .duty, who := "tribe", what := "use license application forms complying with this section", when := "after August 24, 2013", quote := "application forms used 180 days" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s556_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s556.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "", none⟩, rules := [{ kind := .duty, who := "tribe", what := "perform background investigation for each primary management official and key employee", quote := "Tribe shall perform a background investigation" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "a", some 0⟩, rules := [{ kind := .duty, who := "tribe", what := "request listed personal, employment, and criminal background information from applicant", refs := [⟨UsLaw.Cfr.T25.«s556.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s556.4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s556.4», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s556.4», "a/4", some 4⟩, ⟨UsLaw.Cfr.T25.«s556.4», "a/5", some 5⟩, ⟨UsLaw.Cfr.T25.«s556.4», "a/6", some 6⟩, ⟨UsLaw.Cfr.T25.«s556.4», "a/7", some 7⟩, ⟨UsLaw.Cfr.T25.«s556.4», "a/8", some 8⟩, ⟨UsLaw.Cfr.T25.«s556.4», "a/9", some 9⟩, ⟨UsLaw.Cfr.T25.«s556.4», "a/10", some 10⟩, ⟨UsLaw.Cfr.T25.«s556.4», "a/11", some 11⟩, ⟨UsLaw.Cfr.T25.«s556.4», "a/12", some 12⟩, ⟨UsLaw.Cfr.T25.«s556.4», "a/13", some 13⟩, ⟨UsLaw.Cfr.T25.«s556.4», "a/14", some 14⟩], quote := "tribe shall request from each primary" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "a/10", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "a/11", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "a/12", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "a/13", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "a/14", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "b", some 15⟩, rules := [{ kind := .permission, who := "tribe", what := "rely on earlier investigative materials and update investigation", cond := ["notice of results on file with NIGC and access available"], refs := [⟨UsLaw.Cfr.T25.«s556.6», "b/1", some 2⟩], quote := "tribe may rely on those materials" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.4», "c", some 16⟩, rules := [{ kind := .duty, who := "tribe or its agents", what := "keep confidential identity of each person interviewed during investigation", quote := "keep confidential the identity of each" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s556_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s556.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s556.5», "", none⟩, rules := [{ kind := .duty, who := "tribe", what := "conduct investigation sufficient to make eligibility determination", quote := "tribe shall conduct an investigation sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.5», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized tribal official", what := "review prior activities, criminal record, and reputation to determine eligibility", refs := [⟨UsLaw.Cfr.T25.«s556.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s556.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s556.5», "a/3", some 3⟩], quote := "authorized tribal official shall review a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.5», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.5», "b", some 4⟩, rules := [{ kind := .prohibition, who := "authorized tribal official", what := "license person determined to pose threat or danger under ordinance", quote := "tribal official shall not license that" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s556_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s556.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "a", some 0⟩, rules := [{ kind := .duty, who := "tribe", what := "maintain applicant information under § 556.4(a)(1) through (14) upon licensing", refs := [⟨UsLaw.Cfr.T25.«s556.4», "a", some 0⟩], quote := "Tribe shall maintain the information listed" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "b/1", some 2⟩, rules := [{ kind := .duty, who := "tribe", what := "create and maintain investigative report containing steps, results, and conclusions", when := "before issuing license", refs := [⟨UsLaw.Cfr.T25.«s556.6», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T25.«s556.6», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T25.«s556.6», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T25.«s556.6», "b/1/iv", some 6⟩], quote := "Create and maintain an investigative report" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "b/1/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "b/2", some 7⟩, rules := [{ kind := .duty, who := "tribe", what := "submit notice of results of background investigation to Commission", when := "within 60 days after applicant begins work", refs := [⟨UsLaw.Cfr.T25.«s556.6», "b/2/i", some 8⟩, ⟨UsLaw.Cfr.T25.«s556.6», "b/2/ii", some 9⟩, ⟨UsLaw.Cfr.T25.«s556.6», "b/2/iii", some 10⟩, ⟨UsLaw.Cfr.T25.«s556.6», "b/2/iv", some 15⟩], quote := "Submit a notice of results of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "b/2/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "b/2/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "b/2/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "b/2/iii/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "b/2/iii/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "b/2/iii/C", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "b/2/iii/D", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.6», "b/2/iv", some 15⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s556_7 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s556.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s556.7», "a", some 0⟩, rules := [{ kind := .procedure, who := "person", what := "provide all notices under this part to appropriate Regional office", quote := "All notices under this part shall" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s556.7», "b", some 1⟩, rules := [{ kind := .procedure, who := "tribe", what := "contact Regional office for guidance on electronic document submission", quote := "should contact the appropriate Regional office" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s556_8 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s556.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s556.8», "", none⟩, rules := [{ kind := .exemption, who := "tribal gaming ordinances approved before September 14, 2023", what := "need to be amended to comply with this part", quote := "do not need to be amended" }] }],
-    worded := [none] }
-
-noncomputable def c_s558_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s558.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s558.1», "", none⟩, rules := [{ kind := .effect, who := "tribal authority", what := "is licensing authority for class II or III gaming", exc := ["compact assigns responsibility to another entity", "license expires within 90 days"], quote := "licensing authority for class II or" }] }],
-    worded := [none] }
-
-noncomputable def c_s558_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s558.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s558.2», "a", some 0⟩, rules := [{ kind := .power, who := "Chair", what := "request additional information and object", when := "within 30 days of receiving notice", refs := [⟨UsLaw.Cfr.T25.«s556.6», "b/2", some 7⟩], quote := "Chair has 30 days to" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.2», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "notify tribe of no objection to license issuance", when := "within 30 days of receiving notice", refs := [⟨UsLaw.Cfr.T25.«s556.6», "b/2", some 7⟩], quote := "Commission has no objection to issuance" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.2», "c", some 2⟩, rules := [{ kind := .duty, who := "tribe", what := "reconsider application taking into account Commission objections", when := "statement of objections provided within 30 days", refs := [⟨UsLaw.Cfr.T25.«s558.2», "a", some 0⟩], quote := "tribe shall reconsider the application, taking" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.2», "d", some 3⟩, rules := [{ kind := .duty, who := "tribe", what := "provide notice and hearing to licensee", cond := ["license issued before receiving statement of objections"], refs := [⟨UsLaw.Cfr.T25.«s558.4», "", none⟩], quote := "notice and hearing shall be provided" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s558_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s558.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s558.3», "a", some 0⟩, rules := [{ kind := .permission, who := "tribe", what := "license primary management official or key employee", when := "after providing notice of results to Commission", quote := "tribe may license a primary management" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.3», "b", some 1⟩, rules := [{ kind := .duty, who := "tribe", what := "notify Commission of license issuance", when := "within 30 days after issuance", quote := "within 30 days after the issuance" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.3», "c", some 2⟩, rules := [{ kind := .prohibition, who := "unlicensed key employee or official", what := "perform duties of position", when := "after 90 days without license", quote := "shall not be permitted to perform" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.3», "d", some 3⟩, rules := [{ kind := .duty, who := "tribe", what := "notify Commission and forward eligibility determination and notice of results", cond := ["tribe does not license applicant"], refs := [⟨UsLaw.Cfr.T25.«s556.6», "b/2", some 7⟩, ⟨UsLaw.Cfr.T25.«s558.3», "d/1", some 4⟩, ⟨UsLaw.Cfr.T25.«s558.3», "d/2", some 5⟩], quote := "If a tribe does not license" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.3», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.3», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.3», "e", some 6⟩, rules := [{ kind := .duty, who := "tribe", what := "notify Commission and forward license revocation decision", cond := ["tribe revokes license"], refs := [⟨UsLaw.Cfr.T25.«s558.3», "e/1", some 7⟩, ⟨UsLaw.Cfr.T25.«s558.3», "e/2", some 8⟩], quote := "If a tribe revokes a key" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.3», "e/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.3», "e/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.3», "f", some 9⟩, rules := [{ kind := .duty, who := "tribe", what := "retain listed application, investigation, and notice documents for inspection", when := "for at least three years from termination", refs := [⟨UsLaw.Cfr.T25.«s558.3», "f/1", some 10⟩, ⟨UsLaw.Cfr.T25.«s558.3», "f/2", some 11⟩, ⟨UsLaw.Cfr.T25.«s558.3», "f/3", some 12⟩, ⟨UsLaw.Cfr.T25.«s558.3», "f/4", some 13⟩, ⟨UsLaw.Cfr.T25.«s558.3», "f/5", some 14⟩], quote := "tribe shall retain the following for" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.3», "f/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.3», "f/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.3», "f/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.3», "f/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.3», "f/5", some 14⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s558_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s558.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s558.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "notify issuing tribe of reliable information impacting licensee eligibility", refs := [⟨UsLaw.Cfr.T25.«s556.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s558.3», "", none⟩], quote := "Commission shall notify the issuing tribe" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.4», "b", some 1⟩, rules := [{ kind := .duty, who := "tribe", what := "immediately suspend license and provide written notice of suspension and revocation", when := "upon receipt of Commission notification", refs := [⟨UsLaw.Cfr.T25.«s558.4», "a", some 0⟩], quote := "tribe shall immediately suspend the license" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.4», "c", some 2⟩, rules := [{ kind := .duty, who := "tribe", what := "notify licensee of time and place for revocation hearing", quote := "tribe shall notify the licensee of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.4», "d", some 3⟩, rules := [{ kind := .right, who := "licensee", what := "right to revocation hearing", when := "upon receipt of license or earlier tribal law", quote := "right to a revocation hearing shall" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.4», "e", some 4⟩, rules := [{ kind := .duty, who := "tribe", what := "decide whether to revoke or reinstate and notify Commission within 45 days", when := "within 45 days of receiving notice", refs := [⟨UsLaw.Cfr.T25.«s558.4», "a", some 0⟩], quote := "tribe shall decide to revoke or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s558_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s558.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s558.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "person", what := "provide all notices under this part to appropriate Regional office", quote := "All notices under this part shall" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s558.5», "b", some 1⟩, rules := [{ kind := .procedure, who := "tribe", what := "contact Regional office for guidance on electronic document submission", quote := "should contact the appropriate Regional office" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s558_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s558.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s558.6», "", none⟩, rules := [{ kind := .exemption, who := "tribal gaming ordinances approved before September 14, 2023", what := "need to be amended to comply with this part", quote := "do not need to be amended" }] }],
-    worded := [none] }
-
-noncomputable def c_s559_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s559.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s559.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Commission", what := "ensure gaming facilities meet Indian lands and safety standards", quote := "purpose of this part is to ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s559.1», "b", some 1⟩, rules := [{ kind := .effect, who := "gaming place", what := "subject to the requirements of this part", quote := "subject to the requirements of this part" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s559_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s559.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s559.2», "a", some 0⟩, rules := [{ kind := .duty, who := "tribe", what := "submit notice facility license is under consideration", when := "at least 120 days before opening", refs := [⟨UsLaw.Cfr.T25.«s559.2», "b", some 3⟩], quote := "shall submit to the Chair a notice" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s559.2», "a/1", some 1⟩, rules := [{ kind := .permission, who := "tribe", what := "request expedited review of 60 days", refs := [⟨UsLaw.Cfr.T25.«s559.2», "a", some 0⟩], quote := "may request an expedited review of 60" },
-        { kind := .duty, who := "Chair", what := "respond to expedited review request within 30 days", when := "within 30 days", refs := [⟨UsLaw.Cfr.T25.«s559.2», "a/1", some 1⟩], quote := "Chair shall respond to the tribe's request" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s559.2», "a/2", some 2⟩, rules := [{ kind := .permission, who := "tribe", what := "request written confirmation from the Chair", quote := "may request written confirmation from the Chair" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s559.2», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s559.2», "b/1", some 4⟩, rules := [{ kind := .duty, who := "tribe", what := "include legal description of property in notice", refs := [⟨UsLaw.Cfr.T25.«s559.2», "a", some 0⟩], quote := "legal description of the property" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s559.2», "b/2", some 5⟩, rules := [{ kind := .duty, who := "tribe", what := "include tract number assigned by BIA if any", refs := [⟨UsLaw.Cfr.T25.«s559.2», "a", some 0⟩], quote := "tract number for the property" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s559.2», "b/3", some 6⟩, rules := [{ kind := .duty, who := "tribe", what := "submit deed copy or explanation if not BIA-maintained", cond := ["not maintained by BIA", "deed not maintained by BIA"], refs := [⟨UsLaw.Cfr.T25.«s559.2», "a", some 0⟩], quote := "copy of the trust or other deed(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s559.2», "b/4", some 7⟩, rules := [{ kind := .duty, who := "tribe", what := "submit property ownership documentation if not BIA-maintained", cond := ["not maintained by BIA"], refs := [⟨UsLaw.Cfr.T25.«s559.2», "a", some 0⟩], quote := "documentation of property ownership" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s559.2», "c", some 8⟩, rules := [{ kind := .exemption, who := "tribe", what := "need not submit notice for occasional charitable events", when := "lasting not more than one week", refs := [⟨UsLaw.Cfr.T25.«s559.2», "a", some 0⟩], quote := "does not need to submit to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s559_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s559.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s559.3», "", none⟩, rules := [{ kind := .duty, who := "tribe", what := "submit copy of facility license to Chair", when := "within 30 days of issuance", quote := "must submit to the Chair a copy" }] }],
-    worded := [none] }
-
-noncomputable def c_s559_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s559.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s559.4», "", none⟩, rules := [{ kind := .duty, who := "tribe", what := "submit attestation certifying environmental and health and safety protection", refs := [⟨UsLaw.Cfr.T25.«s559.3», "", none⟩], quote := "shall submit to the Chair with each" }] }],
-    worded := [none] }
-
-noncomputable def c_s559_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s559.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s559.5», "", none⟩, rules := [{ kind := .duty, who := "tribe", what := "notify Chair within 30 days of license or facility change", exc := ["seasonal closures or temporary closures under 180 days"], when := "within 30 days", quote := "must notify the Chair within 30 days" }] }],
-    worded := [none] }
-
-noncomputable def c_s559_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s559.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s559.6», "", none⟩, rules := [{ kind := .duty, who := "tribe", what := "provide requested Indian lands or environmental and safety documentation", quote := "shall provide applicable and available Indian lands" }] }],
-    worded := [none] }
-
-noncomputable def c_s559_7 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s559.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s559.7», "", none⟩, rules := [{ kind := .permission, who := "tribe", what := "submit documents required by this part electronically", quote := "wishing to submit documents electronically should contact" }] }],
-    worded := [none] }
-
-noncomputable def c_s571_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s571.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s571.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "set forth procedures governing monitoring and investigations of gaming", quote := "sets forth general procedures governing Commission" }] }],
-    worded := [none] }
-
-noncomputable def c_s571_10 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s571.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s571.10», "", none⟩, rules := [{ kind := .effect, who := "witness attendance and document production", what := "may be required from any place in United States", scope := "United States", quote := "may be required from any place in" }] }],
-    worded := [none] }
-
-noncomputable def c_s571_11 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s571.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s571.11», "a", some 0⟩, rules := [{ kind := .procedure, who := "party", what := "file request to depose witness", quote := "party wishing to depose a witness shall" },
-        { kind := .power, who := "Commissioner or presiding official", what := "order testimony taken by deposition for good cause", refs := [⟨UsLaw.Cfr.T25.«s571.11», "a", some 0⟩], quote := "order testimony to be taken by deposition" },
-        { kind := .prohibition, who := "party", what := "question Commission personnel by deposition for discovery", refs := [⟨UsLaw.Cfr.T25.«s571.11», "a", some 0⟩], quote := "Commission personnel may not be questioned by" },
-        { kind := .permission, who := "party", what := "question Commission personnel by authorized written interrogatories", refs := [⟨UsLaw.Cfr.T25.«s571.11», "a", some 0⟩], quote := "may be questioned by written interrogatories as" },
-        { kind := .effect, who := "Commission records", what := "not subject to discovery under this chapter", refs := [⟨UsLaw.Cfr.T25.«s571.3», "", none⟩, ⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Commission records are not subject to discovery" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.11», "b", some 1⟩, rules := [{ kind := .duty, who := "deponent proponent", what := "give reasonable notice of deposition to Commission and parties", refs := [⟨UsLaw.Cfr.T25.«s571.11», "a", some 0⟩], quote := "shall give reasonable notice to the Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.11», "c", some 2⟩, rules := [{ kind := .duty, who := "deponent examiner", what := "notify deposed person of right to counsel", when := "during deposition", refs := [⟨UsLaw.Cfr.T25.«s571.11», "a", some 0⟩], quote := "notified of his or her right to" },
-        { kind := .duty, who := "deponent", what := "swear or affirm to testify to whole truth", refs := [⟨UsLaw.Cfr.T25.«s571.11», "a", some 0⟩], quote := "shall be required to swear or affirm" },
-        { kind := .duty, who := "deponent", what := "subscribe written reduction of testimony", refs := [⟨UsLaw.Cfr.T25.«s571.11», "a", some 0⟩], quote := "Testimony shall be reduced to writing and" },
-        { kind := .duty, who := "deponent examiner", what := "promptly file deposition with Commission or presiding official", refs := [⟨UsLaw.Cfr.T25.«s571.11», "a", some 0⟩], quote := "Depositions shall be filed promptly with the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.11», "d", some 3⟩, rules := [{ kind := .right, who := "deponent and deposition officer", what := "receive same fees paid for like services in federal courts", refs := [⟨UsLaw.Cfr.T25.«s571.11», "", none⟩], quote := "shall be severally entitled to the same" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s571_12 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s571.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "a", some 0⟩, rules := [{ kind := .duty, who := "tribe", what := "prepare comparative financial statements for each gaming operation annually", when := "for each fiscal year", quote := "Each tribe shall prepare comparative financial" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "b", some 1⟩, rules := [{ kind := .duty, who := "tribe", what := "engage independent CPA to conduct annual audit meeting standards", when := "for each fiscal year", refs := [⟨UsLaw.Cfr.T25.«s571.12», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s571.12», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s571.12», "b/3", some 4⟩], quote := "engage an independent certified public accountant to" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "b/1", some 2⟩, rules := [{ kind := .duty, who := "independent certified public accountant", what := "be licensed by state board of accountancy", refs := [⟨UsLaw.Cfr.T25.«s571.12», "b", some 1⟩], quote := "must be licensed by a state board" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "b/2", some 3⟩, rules := [{ kind := .effect, who := "financial statements and annual audit", what := "conform to GAAP and GAAS", refs := [⟨UsLaw.Cfr.T25.«s571.12», "b", some 1⟩], quote := "conform to generally accepted accounting principles and" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "b/3", some 4⟩, rules := [{ kind := .duty, who := "independent certified public accountant", what := "express opinion on financial statements", refs := [⟨UsLaw.Cfr.T25.«s571.12», "b", some 1⟩], quote := "expresses an opinion on the financial statements" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "b/3/i", some 5⟩, rules := [{ kind := .effect, who := "adverse opinion", what := "satisfies audit requirement if state or local government GAAP used", refs := [⟨UsLaw.Cfr.T25.«s571.12», "b", some 1⟩], quote := "result of the gaming operation meeting the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "b/3/ii", some 6⟩, rules := [{ kind := .effect, who := "adverse opinion", what := "satisfies audit requirement if consolidated and non-adverse operations identified", refs := [⟨UsLaw.Cfr.T25.«s571.12», "d", some 11⟩], quote := "adverse opinion pertains to a consolidated audit" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "c", some 7⟩, rules := [{ kind := .effect, who := "annual audit requirement", what := "satisfied by accountant review if gross revenues under $2,000,000", cond := ["gross revenues under $2,000,000 prior fiscal year"], amt := "$2,000,000", refs := [⟨UsLaw.Cfr.T25.«s571.12», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s571.12», "c/1", some 8⟩, ⟨UsLaw.Cfr.T25.«s571.12», "c/2", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "c/1", some 8⟩, rules := [{ kind := .duty, who := "independent certified public accountant", what := "complete review conforming to SSARS", refs := [⟨UsLaw.Cfr.T25.«s571.12», "c", some 7⟩], quote := "completes a review of the financial statements" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "c/2", some 9⟩, rules := [{ kind := .permission, who := "tribe or TGRA", what := "permit gaming operation to submit review under paragraph (c)", refs := [⟨UsLaw.Cfr.T25.«s571.12», "c", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "c/3", some 10⟩, rules := [{ kind := .power, who := "Chair", what := "require additional information or full audit", refs := [⟨UsLaw.Cfr.T25.«s571.12», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s571.12», "c", some 7⟩], quote := "require any gaming operation subject to this" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "d", some 11⟩, rules := [{ kind := .permission, who := "tribe", what := "satisfy audit requirement with consolidated audit", cond := ["tribe owns all facilities and conditions met"], refs := [⟨UsLaw.Cfr.T25.«s571.12», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s571.12», "d/1", some 12⟩, ⟨UsLaw.Cfr.T25.«s571.12», "d/2", some 13⟩, ⟨UsLaw.Cfr.T25.«s571.12», "d/3", some 14⟩, ⟨UsLaw.Cfr.T25.«s571.12», "d/4", some 15⟩], quote := "satisfy the annual audit requirement of paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "d/1", some 12⟩, rules := [{ kind := .effect, who := "consolidated audit", what := "conditioned on tribal ownership of all facilities", refs := [⟨UsLaw.Cfr.T25.«s571.12», "d", some 11⟩], quote := "tribe is the owner of all the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "d/2", some 13⟩, rules := [{ kind := .duty, who := "independent certified public accountant", what := "complete GAAS audit of consolidated financial statements", refs := [⟨UsLaw.Cfr.T25.«s571.12», "d", some 11⟩], quote := "completes an audit conforming to generally accepted" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "d/3", some 14⟩, rules := [{ kind := .duty, who := "tribe", what := "include consolidating schedules for each facility in statements", refs := [⟨UsLaw.Cfr.T25.«s571.12», "d", some 11⟩], quote := "consolidated financial statements include consolidating schedules" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "d/4", some 15⟩, rules := [{ kind := .duty, who := "independent certified public accountant", what := "express opinion on consolidated statements and subject information to procedures", refs := [⟨UsLaw.Cfr.T25.«s571.12», "d", some 11⟩], quote := "expresses an opinion on the consolidated financial" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "e", some 16⟩, rules := [{ kind := .effect, who := "annual audit requirement", what := "satisfied by consolidated review if all operations under $2,000,000", cond := ["each operation under $2,000,000 prior year"], amt := "$2,000,000", refs := [⟨UsLaw.Cfr.T25.«s571.12», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s571.12», "e/1", some 17⟩, ⟨UsLaw.Cfr.T25.«s571.12», "e/2", some 18⟩, ⟨UsLaw.Cfr.T25.«s571.12», "e/3", some 19⟩, ⟨UsLaw.Cfr.T25.«s571.12», "e/4", some 20⟩], quote := "multiple gaming operations on a tribe's Indian" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "e/1", some 17⟩, rules := [{ kind := .permission, who := "tribe", what := "consolidate financial statements of qualifying gaming operations", refs := [⟨UsLaw.Cfr.T25.«s571.12», "e", some 16⟩], quote := "chooses to consolidate the financial statements of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "e/2", some 18⟩, rules := [{ kind := .duty, who := "tribe", what := "include consolidating schedules for each operation in statements", refs := [⟨UsLaw.Cfr.T25.«s571.12», "e", some 16⟩], quote := "include consolidating schedules for each operation" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "e/3", some 19⟩, rules := [{ kind := .duty, who := "independent certified public accountant", what := "complete review of schedules conforming to SSARS", refs := [⟨UsLaw.Cfr.T25.«s571.12», "e", some 16⟩], quote := "completes a review of the consolidated schedules" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "e/4", some 20⟩, rules := [{ kind := .duty, who := "independent certified public accountant", what := "express opinion on consolidated statements and subject schedules to procedures", refs := [⟨UsLaw.Cfr.T25.«s571.12», "e", some 16⟩], quote := "expresses an opinion on the consolidated financial statements" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/1", some 22⟩, rules := [{ kind := .effect, who := "annual audit requirement", what := "satisfied if gross revenues under $50,000 and conditions met", cond := ["gross revenues under $50,000 prior fiscal year"], amt := "$50,000", refs := [⟨UsLaw.Cfr.T25.«s571.12», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s571.12», "f/1/i", some 23⟩, ⟨UsLaw.Cfr.T25.«s571.12», "f/1/ii", some 24⟩, ⟨UsLaw.Cfr.T25.«s571.12», "f/1/iii", some 33⟩, ⟨UsLaw.Cfr.T25.«s571.12», "f/1/iv", some 34⟩], quote := "tribal or charitable gaming operation has gross" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/1/i", some 23⟩, rules := [{ kind := .duty, who := "gaming operation", what := "create, prepare, and maintain records in accordance with GAAP", refs := [⟨UsLaw.Cfr.T25.«s571.12», "f/1", some 22⟩], quote := "creates, prepares, and maintains records in" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/1/ii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/1/ii/A", some 25⟩, rules := [{ kind := .duty, who := "gaming operation", what := "provide tribe or TGRA monthly list of gaming occasions", when := "on a monthly basis", refs := [⟨UsLaw.Cfr.T25.«s571.12», "f/1", some 22⟩], quote := "Each occasion when gaming was offered in" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/1/ii/B", some 26⟩, rules := [{ kind := .duty, who := "gaming operation", what := "provide tribe or TGRA monthly gross gaming revenue", when := "on a monthly basis", refs := [⟨UsLaw.Cfr.T25.«s571.12», "f/1", some 22⟩], quote := "Gross gaming revenue for each month" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/1/ii/C", some 27⟩, rules := [{ kind := .duty, who := "gaming operation", what := "provide tribe or TGRA monthly prize amounts paid", when := "on a monthly basis", refs := [⟨UsLaw.Cfr.T25.«s571.12», "f/1", some 22⟩], quote := "Amounts paid out as, or paid for" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/1/ii/D", some 28⟩, rules := [{ kind := .duty, who := "gaming operation", what := "provide tribe or TGRA detailed monthly operating expenses", when := "on a monthly basis", refs := [⟨UsLaw.Cfr.T25.«s571.12», "f/1", some 22⟩], quote := "Amounts paid as operating expenses, providing each" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/1/ii/E", some 29⟩, rules := [{ kind := .duty, who := "gaming operation", what := "provide tribe or TGRA monthly deposits of gaming revenue", when := "on a monthly basis", refs := [⟨UsLaw.Cfr.T25.«s571.12», "f/1", some 22⟩], quote := "All deposits of gaming revenue" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/1/ii/F", some 30⟩, rules := [{ kind := .duty, who := "gaming operation", what := "provide tribe or TGRA monthly withdrawals of gaming revenue", when := "on a monthly basis", refs := [⟨UsLaw.Cfr.T25.«s571.12», "f/1", some 22⟩], quote := "All withdrawals of gaming revenue" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/1/ii/G", some 31⟩, rules := [{ kind := .duty, who := "gaming operation", what := "provide tribe or TGRA detailed monthly net gaming revenue expenditures", when := "on a monthly basis", refs := [⟨UsLaw.Cfr.T25.«s571.12», "f/1", some 22⟩], quote := "All expenditures of net gaming revenues, including" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/1/ii/H", some 32⟩, rules := [{ kind := .duty, who := "gaming operation", what := "provide tribe or TGRA names and compensation of personnel", when := "on a monthly basis", refs := [⟨UsLaw.Cfr.T25.«s571.12», "f/1", some 22⟩], quote := "names of each employee and volunteer, and" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/1/iii", some 33⟩, rules := [{ kind := .duty, who := "tribe or TGRA", what := "inform NIGC in writing of permission for small operation", refs := [⟨UsLaw.Cfr.T25.«s571.12», "f/1", some 22⟩], quote := "tribe or TGRA informs the NIGC in" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/1/iv", some 34⟩, rules := [{ kind := .duty, who := "tribe or TGRA", what := "provide certification to NIGC within 30 days of fiscal year end", when := "within 30 days of fiscal year end", refs := [⟨UsLaw.Cfr.T25.«s571.12», "f/1", some 22⟩], quote := "provides a certification to the NIGC that" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/2", some 35⟩, rules := [{ kind := .duty, who := "gaming operation", what := "comply with annual audit requirement if certification not provided", when := "within 30 days of fiscal year end", refs := [⟨UsLaw.Cfr.T25.«s571.12», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s571.12», "f/1/iv", some 34⟩], quote := "must otherwise comply with the annual audit" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/3", some 36⟩, rules := [{ kind := .power, who := "tribe or TGRA", what := "impose additional financial reporting requirements on qualifying gaming operations", refs := [⟨UsLaw.Cfr.T25.«s571.12», "f/1", some 22⟩], quote := "may impose additional financial reporting requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/4", some 37⟩, rules := [{ kind := .power, who := "Chair", what := "require additional information or full audit of small operation", refs := [⟨UsLaw.Cfr.T25.«s571.12», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s571.12», "f", some 21⟩], quote := "Chair may, at his or her discretion" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.12», "f/5", some 38⟩, rules := [{ kind := .effect, who := "paragraph (f)", what := "does not affect other statutory or regulatory requirements", refs := [⟨UsLaw.Cfr.T25.«s571.12», "f", some 21⟩], quote := "does not affect other requirements of IGRA" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
-
-noncomputable def c_s571_13 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s571.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s571.13», "a", some 0⟩, rules := [{ kind := .duty, who := "tribe", what := "submit audit reports and statements to Commission", when := "within 120 days after fiscal year end", refs := [⟨UsLaw.Cfr.T25.«s571.12», "", none⟩], quote := "prepare and submit to the Commission two" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.13», "b", some 1⟩, rules := [{ kind := .duty, who := "tribe", what := "submit audit reports for stub period upon fiscal year change", when := "within 120 days after stub period end", refs := [⟨UsLaw.Cfr.T25.«s571.12», "", none⟩], quote := "submit to the Commission two paper copies" },
-        { kind := .permission, who := "tribe", what := "incorporate stub period results in statements for new business year", refs := [⟨UsLaw.Cfr.T25.«s571.13», "b", some 1⟩], quote := "incorporate the financial results of the stub" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.13», "c", some 2⟩, rules := [{ kind := .duty, who := "tribe", what := "submit final audit reports to Commission when gaming ceases", when := "within 120 days after cessation or fiscal year", refs := [⟨UsLaw.Cfr.T25.«s571.12», "", none⟩, ⟨UsLaw.Cfr.T25.«s559.6», "", none⟩], quote := "prepare and submit to the Commission two paper copies or" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s571_14 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s571.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s571.14», "", none⟩, rules := [{ kind := .duty, who := "tribe", what := "reconcile fee assessment reports with financial statements and make available", quote := "shall reconcile its Commission fee assessment reports" }] }],
-    worded := [none] }
-
-noncomputable def c_s571_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s571.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s571.2», "", none⟩, rules := [{ kind := .definition, who := "Commission's authorized representative", what := "person authorized to act for Commission", quote := "Commission's authorized representative means any persons who" },
-        { kind := .definition, who := "Day", what := "calendar day unless otherwise specified", quote := "Day means calendar day unless otherwise specified" },
-        { kind := .definition, who := "Hearing", what := "proceeding part involving submission of evidence to presiding official", quote := "Hearing means that part of a proceeding" },
-        { kind := .definition, who := "Party", what := "Chairman, respondent, and any person named or admitted", quote := "Party means the Chairman, the respondent(s)" },
-        { kind := .definition, who := "Person", what := "individual, tribe, corporation, partnership, or other entity", quote := "Person means an individual, Indian tribe" },
-        { kind := .definition, who := "Presiding official", what := "designated qualified person authorized to conduct hearing and administer oaths", quote := "Presiding official means a person designated" },
-        { kind := .definition, who := "Respondent", what := "person against whom Commission seeks civil penalties under 25 USC 2713", refs := [⟨UsLaw.Usc.T25.«s2713», "", none⟩], quote := "Respondent means a person against whom" },
-        { kind := .definition, who := "Violation", what := "violation of applicable federal or tribal laws or resolutions", quote := "Violation means a violation of applicable federal" }] }],
-    worded := [none] }
-
-noncomputable def c_s571_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s571.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s571.3», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "treat qualifying received information as confidential", exc := ["confidentiality waived", "indicates violation of federal, state, or tribal law"], refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩, ⟨UsLaw.Usc.T5.«s552», "b/7", some 130⟩], quote := "shall treat as confidential any and all" },
-        { kind := .duty, who := "Commission", what := "provide violation information to appropriate law enforcement officials", cond := ["information indicates violation of law"], quote := "Commission shall provide such information to appropriate" }] }],
-    worded := [none] }
-
-noncomputable def c_s571_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s571.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s571.4», "", none⟩, rules := [{ kind := .permission, who := "Commission's authorized representative", what := "advise party by letter that investigation has been completed", quote := "may advise the party by letter that" },
-        { kind := .effect, who := "investigation completion letter", what := "does not constitute finding of no violation nor preclude enforcement", refs := [⟨UsLaw.Cfr.T25.«s571.4», "", none⟩], quote := "does not constitute a finding that no" }] }],
-    worded := [none] }
-
-noncomputable def c_s571_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s571.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s571.5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.5», "a/1", some 1⟩, rules := [{ kind := .power, who := "Commission's authorized representative", what := "enter premises to inspect, photocopy, and audit class II gaming records", quote := "may enter the premises of an Indian" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.5», "a/2", some 2⟩, rules := [{ kind := .power, who := "Commission's authorized representative", what := "enter premises to inspect, photocopy, audit records for statutory duties", quote := "Any other matters necessary to carry out" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.5», "b", some 3⟩, rules := [{ kind := .duty, who := "Commission's authorized representative", what := "present official identification upon entering gaming operation", when := "upon entering a gaming operation", quote := "shall present official identification upon entering" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s571_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s571.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s571.6», "a", some 0⟩, rules := [{ kind := .duty, who := "gaming operation", what := "provide authorized representative access to records upon identification", cond := ["authorized representative presents proper identification"], refs := [⟨UsLaw.Cfr.T25.«s571.5», "b", some 3⟩], quote := "gaming operation shall provide the authorized representative" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.6», "b", some 1⟩, rules := [{ kind := .duty, who := "gaming operation", what := "make records available at convenient time and place", cond := ["records not available at gaming operation location"], quote := "gaming operation shall make them available at" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.6», "c", some 2⟩, rules := [{ kind := .duty, who := "gaming operation", what := "photocopy or allow representative to photocopy requested records", cond := ["requested by authorized representative"], quote := "gaming operation shall photocopy, or allow the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s571_7 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s571.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s571.7», "a", some 0⟩, rules := [{ kind := .duty, who := "gaming operation", what := "keep permanent books of account and records", quote := "gaming operation shall keep permanent books of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.7», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.7», "b/1", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "require statements, reports, accountings, or records to determine fee liability", quote := "require a gaming operation to submit statements" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.7», "b/2", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "require statements, reports, accountings, or records regarding monitored matters", quote := "keep specific records, that will enable the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.7», "c", some 4⟩, rules := [{ kind := .duty, who := "gaming operation", what := "keep records available for inspection and retain at least 5 years", amt := "5 years", quote := "kept at all times available for inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s571.7», "d", some 5⟩, rules := [{ kind := .duty, who := "gaming operation", what := "maintain copies of all tribal or state enforcement actions", quote := "maintain copies of all enforcement actions that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s571_8 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s571.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s571.8», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "authorize Chairman by majority vote to subpoena witnesses", quote := "By majority vote the Commission may authorize" },
-        { kind := .right, who := "witness", what := "receive same fees and mileage paid in federal courts", refs := [⟨UsLaw.Cfr.T25.«s571.8», "", none⟩], quote := "Witnesses so summoned shall be paid the" }] }],
-    worded := [none] }
-
-noncomputable def c_s571_9 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s571.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s571.9», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "authorize Chairman by majority vote to subpoena documents and items", quote := "By majority vote the Commission may authorize" }] }],
-    worded := [none] }
-
-noncomputable def c_s573_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s573.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s573.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "set forth rules for voluntary compliance and graduated enforcement", quote := "Voluntary compliance is the goal of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s573_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s573.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s573.2», "a", some 0⟩, rules := [{ kind := .permission, who := "NIGC staff", what := "provide letter of concern detailing compliance issues prior to enforcement", quote := "letter of concern may be provided by" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.2», "b", some 1⟩, rules := [{ kind := .effect, who := "letter of concern", what := "does not constitute agency action", refs := [⟨UsLaw.Cfr.T25.«s573.2», "a", some 0⟩], quote := "does not constitute agency action" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.2», "c", some 2⟩, rules := [{ kind := .duty, who := "NIGC staff", what := "specify response time period in letter of concern", refs := [⟨UsLaw.Cfr.T25.«s573.2», "a", some 0⟩], quote := "must provide a time period for the" },
-        { kind := .permission, who := "NIGC staff", what := "send investigation completion letter if concern resolved", refs := [⟨UsLaw.Cfr.T25.«s571.4», "", none⟩], quote := "staff may send an investigation completion letter" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.2», "d", some 3⟩, rules := [{ kind := .effect, who := "Chair enforcement discretion", what := "not limited or constrained by this section", refs := [⟨UsLaw.Cfr.T25.«s573.2», "", none⟩], quote := "Chair's discretion to take an enforcement action" },
-        { kind := .duty, who := "Chair", what := "state reasons in enforcement action when omitting letter of concern", cond := ["Chair takes enforcement action before letter issued"], refs := [⟨UsLaw.Cfr.T25.«s573.2», "a", some 0⟩], quote := "enforcement action must state the reasons for" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s573_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s573.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s573.3», "a", some 0⟩, rules := [{ kind := .power, who := "Chair", what := "issue notice of violation to any person for violations", quote := "Chair may issue a notice of violation" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Chair", what := "include citation to violated requirement in notice of violation", refs := [⟨UsLaw.Cfr.T25.«s573.3», "a", some 0⟩], quote := "citation to the federal or tribal requirement" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Chair", what := "include concise description of circumstances in notice of violation", refs := [⟨UsLaw.Cfr.T25.«s573.3», "a", some 0⟩], quote := "description of the circumstances surrounding the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.3», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Chair", what := "include corrective measures required in notice of violation", refs := [⟨UsLaw.Cfr.T25.«s573.3», "a", some 0⟩], quote := "Measures required to correct the violation" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.3», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Chair", what := "include reasonable time for correction if not immediate", refs := [⟨UsLaw.Cfr.T25.«s573.3», "a", some 0⟩], quote := "reasonable time for correction, if the respondent" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.3», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Chair", what := "include notice of appeal rights in notice of violation", refs := [⟨UsLaw.Cfr.T25.«s573.3», "a", some 0⟩], quote := "Notice of rights of appeal" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s573_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s573.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a", some 0⟩, rules := [{ kind := .power, who := "Chair", what := "issue order of temporary closure", cond := ["substantial violations are present"], refs := [⟨UsLaw.Cfr.T25.«s573.3», "", none⟩], quote := "Chair may issue an order of temporary" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "substantial violation", what := "respondent fails to correct violations within NOV time", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "substantial violation", what := "respondent fails to correct violations within reasonable time", quote := "A reasonable time after a tribe is" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a/2", some 4⟩, rules := [{ kind := .definition, who := "substantial violation", what := "gaming operation fails to pay annual fee", quote := "fails to pay the annual fee required" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a/3", some 5⟩, rules := [{ kind := .definition, who := "substantial violation", what := "gaming operation operates without approved tribal ordinance", quote := "operates for business without a tribal ordinance" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a/4", some 6⟩, rules := [{ kind := .definition, who := "substantial violation", what := "gaming operation operates without tribal license", quote := "operates for business without a license from" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a/5", some 7⟩, rules := [{ kind := .definition, who := "substantial violation", what := "operates without background investigations or tribal licenses", refs := [⟨UsLaw.Cfr.T25.«s558.3», "b", some 1⟩], quote := "operates for business without either background investigations" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a/6", some 8⟩, rules := [{ kind := .definition, who := "substantial violation", what := "clear and convincing evidence operation defrauds tribe", quote := "clear and convincing evidence that a gaming" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a/7", some 9⟩, rules := [{ kind := .definition, who := "substantial violation", what := "management contractor operates without approved contract", quote := "operates for business without a contract that" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a/8", some 10⟩, rules := [{ kind := .definition, who := "substantial violation", what := "person knowingly submits false or misleading information", quote := "knowingly submits false or misleading information to" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a/9", some 11⟩, rules := [{ kind := .definition, who := "substantial violation", what := "gaming operation refuses authorized entry or inspection", refs := [⟨UsLaw.Cfr.T25.«s571.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s571.6», "", none⟩], quote := "refuses to allow an authorized representative of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a/10", some 12⟩, rules := [{ kind := .definition, who := "substantial violation", what := "tribe fails to suspend disqualified official's license", refs := [⟨UsLaw.Cfr.T25.«s556.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s558.4», "", none⟩], quote := "tribe fails to suspend a license upon" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a/11", some 13⟩, rules := [{ kind := .definition, who := "substantial violation", what := "operates class III games without effective compact", refs := [⟨UsLaw.Usc.T25.«s2710», "d", some 60⟩], quote := "operates class III games in the absence" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a/12", some 14⟩, rules := [{ kind := .definition, who := "substantial violation", what := "facility threatens environment or public health and safety", quote := "facility is constructed, maintained, or operated" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "a/13", some 15⟩, rules := [{ kind := .definition, who := "substantial violation", what := "gaming facility operates on ineligible Indian lands", quote := "operates on Indian lands not eligible for" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "b", some 16⟩, rules := [{ kind := .duty, who := "operator of an Indian gaming operation", what := "close operation upon service of temporary closure order", exc := ["the order provides otherwise"], when := "upon service of order", quote := "shall close the operation upon service" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "c", some 17⟩, rules := [{ kind := .permission, who := "respondent", what := "request informal expedited review by Chair", when := "within 7 days after service", quote := "respondent may request, orally or in writing," }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "c/1", some 18⟩, rules := [{ kind := .duty, who := "Chair", what := "complete expedited review", when := "within 2 days after receipt of request", quote := "Chair shall complete the expedited review provided" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "c/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "c/2/i", some 20⟩, rules := [{ kind := .duty, who := "Chair", what := "decide whether to continue temporary closure order", when := "within 2 days after expedited review", quote := "Decide whether to continue an order of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "c/2/ii", some 21⟩, rules := [{ kind := .duty, who := "Chair", what := "provide explanation of basis for decision", when := "within 2 days after expedited review", quote := "Provide the respondent with an explanation of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.4», "c/3", some 22⟩, rules := [{ kind := .permission, who := "respondent", what := "appeal temporary closure order to Commission", when := "within 30 days after order service", quote := "respondent may appeal the order to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s573_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s573.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s573.5», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.5», "a", some 0⟩, rules := [{ kind := .effect, who := "enforcement action", what := "becomes final agency action and Commission final order", cond := ["respondent fails to appeal", "no settlement agreement entered"], quote := "become final agency action and a final" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s573.5», "b", some 1⟩, rules := [{ kind := .effect, who := "enforcement action", what := "becomes final agency action and Commission final order", cond := ["respondent enters into total settlement agreement"], quote := "enters into a settlement agreement resolving the" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s502.16», "", none⟩, rules := [{ kind := .definition, who := "Net revenues", what := "gross gaming revenues less prizes and operating expenses excluding management fees", quote := "gross gaming revenues of an Indian" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.16», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.16», "b", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s575_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s575.1»,
+noncomputable def c_s502_17 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.17»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s575.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "addresses civil fines under 25 U.S.C. 2713(a)", refs := [⟨UsLaw.Usc.T25.«s2713», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s573.3», "", none⟩], quote := "addresses the assessment of civil fines under" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s502.17», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.17», "a", some 0⟩, rules := [{ kind := .definition, who := "Person having direct or indirect financial interest in a management contract", what := "person with direct financial interest when party to contract", quote := "any person having a direct financial" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.17», "b", some 1⟩, rules := [{ kind := .definition, who := "Person having direct or indirect financial interest in a management contract", what := "beneficiary or trustee when trust is party", quote := "any beneficiary or trustee;" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.17», "c", some 2⟩, rules := [{ kind := .definition, who := "Person having direct or indirect financial interest in a management contract", what := "partner when partnership is party", quote := "any partner;" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.17», "d", some 3⟩, rules := [{ kind := .definition, who := "Person having direct or indirect financial interest in a management contract", what := "director or qualifying shareholder when corporation is party", quote := "director or who holds at least" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.17», "e", some 4⟩, rules := [{ kind := .definition, who := "Person having direct or indirect financial interest in a management contract", what := "all parties of non-natural entity holding interest in party", quote := "all parties of that entity are" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.17», "f", some 5⟩, rules := [{ kind := .definition, who := "Person having direct or indirect financial interest in a management contract", what := "recipient of portion of interest through attribution, grant, pledge, gift", quote := "receive a portion of the direct" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s502_18 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s502.18», "", none⟩, rules := [{ kind := .definition, who := "Person having management responsibility for a management contract", what := "person designated by contract as having management responsibility", quote := "designated by the management contract as" }] }],
     worded := [none] }
 
-noncomputable def c_s575_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s575.3»,
+noncomputable def c_s502_19 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.19»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s575.3», "", none⟩, rules := [{ kind := .duty, who := "Chairman", what := "review notice of violation and closure order", refs := [⟨UsLaw.Cfr.T25.«s575.4», "", none⟩], quote := "Chairman shall review each notice of violation" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s502.19», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.19», "a", some 0⟩, rules := [{ kind := .definition, who := "Primary management official", what := "person having management responsibility for management contract", quote := "management responsibility for a management contract;" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.19», "b", some 1⟩, rules := [{ kind := .definition, who := "Primary management official", what := "person with authority to hire/fire or establish policy", quote := "hire and fire employees of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.19», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.19», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.19», "c", some 4⟩, rules := [{ kind := .definition, who := "Primary management official", what := "chief financial officer or similar position", quote := "The chief financial officer or a" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.19», "d", some 5⟩, rules := [{ kind := .definition, who := "Primary management official", what := "general manager or similar position", quote := "The general manager or a position" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.19», "e", some 6⟩, rules := [{ kind := .definition, who := "Primary management official", what := "other employed management official documented by Tribe", quote := "documented by the Tribe as a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s502_2 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s502.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Class I gaming", what := "social games played solely for prizes of minimal value", quote := "Social games played solely for prizes" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Class I gaming", what := "traditional Indian gaming played in tribal ceremonies or celebrations", quote := "Traditional forms of Indian gaming when" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s502_20 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s502.20», "", none⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Interior", quote := "Secretary of the Interior." }] }],
     worded := [none] }
 
-noncomputable def c_s575_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s575.4»,
+noncomputable def c_s502_21 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.21»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s575.4», "", none⟩, rules := [{ kind := .power, who := "Chairman", what := "assess civil fine per notice of violation", amt := "up to $65,655 per violation", refs := [⟨UsLaw.Cfr.T25.«s573.3», "", none⟩], quote := "Chairman may assess a civil fine, not" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Chairman", what := "consider economic benefit and likelihood of escaping detection", quote := "Chairman shall consider the extent to which" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.4», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Chairman", what := "consider documented benefits or rely on reasonable assumptions", quote := "Chairman may consider the documented benefits derived" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.4», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Chairman", what := "treat each daily illegal act as separate violation", cond := ["noncompliance continues for more than one day"], quote := "Chairman may treat each daily illegal act" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.4», "b", some 3⟩, rules := [{ kind := .permission, who := "Chairman", what := "adjust civil fine to reflect violation seriousness", quote := "Chairman may adjust the amount of a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.4», "c", some 4⟩, rules := [{ kind := .permission, who := "Chairman", what := "adjust civil fine reflecting five-year violation history", quote := "Chairman may adjust a civil fine by" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.4», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "Chairman", what := "consider violation unless associated notice is final order", quote := "violation cited by the Chairman shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.4», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Chairman", what := "consider each violation whether leading to fine or not", quote := "Each violation shall be considered whether or" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.4», "d", some 7⟩, rules := [{ kind := .permission, who := "Chairman", what := "adjust civil fine based on fault degree", quote := "Chairman may adjust the amount of a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.4», "e", some 8⟩, rules := [{ kind := .permission, who := "Chairman", what := "reduce civil fine based on good faith degree", quote := "Chairman may reduce the amount of a" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s575_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s575.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s575.5», "a", some 0⟩, rules := [{ kind := .permission, who := "respondent", what := "submit written information about violation to Chairman", when := "within 15 days after notice service", quote := "respondent may submit written information about the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Chairman", what := "serve copy of proposed assessment on respondent", when := "within 30 days after notice issued", quote := "Chairman shall serve a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.5», "c", some 2⟩, rules := [{ kind := .permission, who := "Chairman", what := "review and reassess civil fine", cond := ["necessary to consider newly available facts"], quote := "Chairman may review and reassess any civil" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s575_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s575.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s575.6», "a/1", some 1⟩, rules := [{ kind := .power, who := "Chairman", what := "reduce or waive civil fine", cond := ["fine is demonstrably unjust"], when := "upon written request before notice of appeal", quote := "Chairman may reduce or waive a civil" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.6», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.6», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "petitioner", what := "include detailed description of violation in petition", quote := "All petitions for reduction or waiver shall" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.6», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "petitioner", what := "include detailed facts supporting demonstrably unjust finding", quote := "All petitions for reduction or waiver shall" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.6», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "respondent and counsel", what := "sign and date required perjury declaration", quote := "declaration, signed and dated by the respondent" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.6», "a/3", some 6⟩, rules := [{ kind := .duty, who := "Chairman", what := "serve written notice of determination with grounds", refs := [⟨UsLaw.Cfr.T25.«s575.6», "a/1", some 1⟩], quote := "Chairman shall serve the respondent with written" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.6», "b", some 7⟩, rules := [{ kind := .permission, who := "Chairman and respondent", what := "agree to settle enforcement action", when := "prior to filing notice of appeal", quote := "Chairman and the respondent may agree to" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s575_7 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s575.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s575.7», "a", some 0⟩, rules := [{ kind := .effect, who := "proposed civil fine assessment", what := "becomes final order of Commission", cond := ["respondent fails to request hearing"], quote := "proposed civil fine assessment shall become a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.7», "b", some 1⟩, rules := [{ kind := .duty, who := "person assessed", what := "pay civil fine without treating as operating expense", quote := "Civil fines assessed under this part shall" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s575.7», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "transfer civil fines paid to U.S. Treasury", quote := "Commission shall transfer civil fines paid under" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s580_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s580.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s580.1», "", none⟩, rules := [{ kind := .definition, who := "Day", what := "calendar day", quote := "Day: A calendar day." },
-        { kind := .definition, who := "De novo review", what := "standard where Commission reviews matter anew", quote := "De novo review: A standard of review" },
-        { kind := .definition, who := "Limited participant", what := "party successfully petitioning limited participation in ordinance appeal", refs := [⟨UsLaw.Cfr.T25.«s582.5», "", none⟩], quote := "Limited participant: A party who successfully petitions" },
-        { kind := .definition, who := "Preponderance of the evidence", what := "relevant evidence sufficient to find contested fact likely", quote := "Preponderance of the evidence: The degree of" },
-        { kind := .definition, who := "Presiding official", what := "individual presiding over hearing and issuing recommended decision", quote := "Presiding official: The individual who presides" },
-        { kind := .definition, who := "Proceeding", what := "all or part of appeal heard and decided", quote := "Proceeding: All or part of an appeal" },
-        { kind := .definition, who := "Summary proceeding", what := "ordinance appeals and management contract and amendment appeals", quote := "Summary proceeding: Ordinance appeals and management contract" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s502.21», "", none⟩, rules := [{ kind := .definition, who := "Tribal-State compact", what := "agreement between tribe and state about class III gaming", refs := [⟨UsLaw.Usc.T25.«s2710», "d", some 60⟩], quote := "agreement between a tribe and a" }] }],
     worded := [none] }
 
-noncomputable def c_s580_10 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s580.10»,
+noncomputable def c_s502_23 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.23»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s580.10», "", none⟩, rules := [{ kind := .effect, who := "Commission's final decision", what := "is final agency action for judicial review", quote := "Commission's final decision is a final agency" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s502.23», "", none⟩, rules := [{ kind := .definition, who := "Facility license", what := "separate license issued by tribe to place allowing class II/III gaming", quote := "separate license issued by a tribe" }] }],
     worded := [none] }
 
-noncomputable def c_s580_11 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s580.11»,
+noncomputable def c_s502_24 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.24»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s580.11», "", none⟩, rules := [{ kind := .effect, who := "Chair's decision", what := "constitutes Commission final decision without majority decision", exc := ["subject of appeal is temporary closure order"], quote := "Chair's decision shall constitute the final decision" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s502.24», "", none⟩, rules := [{ kind := .definition, who := "Enforcement action", what := "action taken by Chair under 25 U.S.C. 2713; excludes staff actions", refs := [⟨UsLaw.Usc.T25.«s2710», "", none⟩, ⟨UsLaw.Usc.T25.«s2712», "", none⟩, ⟨UsLaw.Usc.T25.«s2713», "", none⟩, ⟨UsLaw.Cfr.T25.«s573.2», "", none⟩], quote := "action taken by the Chair under" }] }],
     worded := [none] }
 
-noncomputable def c_s580_12 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s580.12»,
+noncomputable def c_s502_25 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.25»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s580.12», "", none⟩, rules := [{ kind := .duty, who := "appellant", what := "comply with Chair's decision pending appeal outcome", exc := ["otherwise provided under 25 CFR 522.5 or 522.7"], refs := [⟨UsLaw.Cfr.T25.«s522.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s522.7», "", none⟩], quote := "appellant must comply with the Chair's decision" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s502.25», "", none⟩, rules := [{ kind := .definition, who := "Gaming Enterprise", what := "entities through which Tribe conducts, regulates, and secures gaming under IGRA", scope := "Indian lands", quote := "entities through which Tribe conducts, regulates," }] }],
     worded := [none] }
 
-noncomputable def c_s580_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s580.2»,
+noncomputable def c_s502_26 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.26»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s580.2», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "waive procedural provisions of parts 580 through 585", exc := ["extending time for filing notice of appeal"], quote := "procedural provisions of parts 580 through" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s502.26», "", none⟩, rules := [{ kind := .definition, who := "Tribal Gaming Regulatory Authority (TGRA)", what := "entity authorized by Tribal law to regulate gaming under IGRA", quote := "entity authorized by Tribal law to" }] }],
     worded := [none] }
 
-noncomputable def c_s580_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s580.3»,
+noncomputable def c_s502_3 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s580.3», "", none⟩, rules := [{ kind := .permission, who := "party or limited participant", what := "appear in person, by attorney, or representative", quote := "party or limited participant may appear in" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Class II gaming", what := "bingo or lotto played for prizes with matching cards", quote := "Bingo or lotto (whether or not" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "b", some 4⟩, rules := [{ kind := .definition, who := "Class II gaming", what := "pull-tabs, punch boards, tip jars, instant bingo at bingo location", quote := "pull-tabs, punch boards, tip jars," }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "c", some 5⟩, rules := [{ kind := .definition, who := "Class II gaming", what := "nonbanking card games authorized or not prohibited by state law", quote := "Nonbanking card games that:" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "d", some 8⟩, rules := [{ kind := .definition, who := "Class II gaming", what := "card games in MI, ND, SD, WA operated on/before 5/1/1988", when := "on or before May 1, 1988", quote := "Card games played in the states" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "d/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "d/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "e", some 11⟩, rules := [{ kind := .definition, who := "Class II gaming", what := "individually owned class II operations meeting statutory criteria", refs := [⟨UsLaw.Usc.T25.«s2710», "b/4/B", some 31⟩], quote := "Individually owned class II gaming operations" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "e/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "e/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "e/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.3», "e/4", some 15⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s502_4 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s502.4», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.4», "a", some 0⟩, rules := [{ kind := .definition, who := "Class III gaming", what := "house banking card and casino games", quote := "Any house banking game, including but" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.4», "b", some 3⟩, rules := [{ kind := .definition, who := "Class III gaming", what := "slot machines and electronic or electromechanical facsimiles", refs := [⟨UsLaw.Usc.T15.«s1171», "a/1", some 1⟩], quote := "Any slot machines as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.4», "c", some 4⟩, rules := [{ kind := .definition, who := "Class III gaming", what := "sports betting and parimutuel wagering", quote := "Any sports betting and parimutuel wagering" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.4», "d", some 5⟩, rules := [{ kind := .definition, who := "Class III gaming", what := "lotteries", quote := "Lotteries." }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s502_5 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s502.5», "", none⟩, rules := [{ kind := .definition, who := "Collateral agreement", what := "contract related to management contract or created rights, duties, or obligations", quote := "contract, whether or not in writing," }] }],
     worded := [none] }
 
-noncomputable def c_s580_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s580.4»,
+noncomputable def c_s502_6 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s580.4», "a", some 0⟩, rules := [{ kind := .duty, who := "appellant", what := "serve notice of appeal on Commission", quote := "appellant shall serve its notice of appeal" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s580.4», "b", some 1⟩, rules := [{ kind := .procedure, who := "appellant", what := "file notice copies personally, or by registered/certified mail", quote := "Copies of the notice of appeal shall" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s580.4», "c", some 2⟩, rules := [{ kind := .duty, who := "filing party", what := "serve Commission and concurrently serve all parties", when := "all documents filed after notice of appeal", quote := "All documents filed after the notice of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s580.4», "d", some 3⟩, rules := [{ kind := .effect, who := "service of copies", what := "complete at personal service or upon transmittal", quote := "Service of copies of all documents is" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s580.4», "e", some 4⟩, rules := [{ kind := .duty, who := "serving party", what := "serve representative after appearance entered", quote := "service thereafter shall be made upon the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s580.4», "f", some 5⟩, rules := [{ kind := .power, who := "Commission", what := "extend time for filing or serving any document", exc := ["notice of appeal"], quote := "Commission may extend the time for filing" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s580.4», "f/1", some 6⟩, rules := [{ kind := .procedure, who := "requesting party", what := "file extension request within original allowed time", quote := "request for an extension of time must" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s580.4», "f/2", some 7⟩, rules := [{ kind := .power, who := "Commission", what := "grant extension of time on own motion", cond := ["good cause"], quote := "Commission may grant an extension of time" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s580.4», "g", some 8⟩, rules := [{ kind := .procedure, who := "Chair or Commission", what := "serve documents pursuant to part 519", quote := "Rules governing service of documents by the" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s502.6», "", none⟩, rules := [{ kind := .definition, who := "Commission", what := "National Indian Gaming Commission", quote := "National Indian Gaming Commission." }] }],
+    worded := [none] }
+
+noncomputable def c_s502_7 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s502.7», "a", some 0⟩, rules := [{ kind := .definition, who := "Electronic, computer or other technologic aid", what := "machine assisting play, not a facsimile, compliant with federal communications law", quote := "any machine or device that:" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.7», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.7», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.7», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.7», "b", some 4⟩, rules := [{ kind := .other, who := "Electronic, computer or other technologic aid", what := "includes machines broadening participation, facilitating communication, or enabling multiplayer play", quote := "include, but are not limited to," }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.7», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.7», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.7», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s502.7», "c", some 8⟩, rules := [{ kind := .other, who := "Electronic, computer or other technologic aid", what := "examples include dispensers, readers, telephones, screens, blowers, player stations, cards", quote := "Examples of electronic, computer or other" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s580_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s580.5»,
+noncomputable def c_s502_8 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s580.5», "a", some 0⟩, rules := [{ kind := .effect, who := "appellant", what := "waives right to appeal by failing timely filing", quote := "Failure to file an appeal within the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s580.5», "b", some 1⟩, rules := [{ kind := .effect, who := "moving party", what := "waives right to file by missing motion deadline", quote := "Failure to meet any deadline for the" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s502.8», "", none⟩, rules := [{ kind := .definition, who := "Electronic or electromechanical facsimile", what := "game replicate format, except multiplayer bingo/lotto broadening participation", quote := "replicates a game of chance by" }] }],
+    worded := [none] }
+
+noncomputable def c_s502_9 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s502.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s502.9», "", none⟩, rules := [{ kind := .definition, who := "Other games similar to bingo", what := "non-house-banked variant on bingo permitting competition for common prize", refs := [⟨UsLaw.Usc.T25.«s2703», "7/A/i", some 12⟩], quote := "any game played in the same" }] }],
+    worded := [none] }
+
+noncomputable def c_s503_1 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s503.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s503.1», "", none⟩, rules := [{ kind := .purpose, who := "25 CFR part 503", what := "displays OMB control numbers and expiration dates for NIGC collections", refs := [⟨UsLaw.Usc.T44.«s3501», "", none⟩], quote := "displays the control numbers and expiration" }] }],
+    worded := [none] }
+
+noncomputable def c_s503_2 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s503.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s503.2», "", none⟩, rules := [{ kind := .other, who := "NIGC", what := "displays OMB control numbers and expiration dates for Title 25 requirements", refs := [⟨UsLaw.Cfr.T25.«s514.1», "", none⟩, ⟨UsLaw.Cfr.T25.«s515.3», "", none⟩, ⟨UsLaw.Cfr.T25.«s515.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s515.7», "", none⟩, ⟨UsLaw.Cfr.T25.«s522.2», "", none⟩, ⟨UsLaw.Cfr.T25.«s522.3», "", none⟩, ⟨UsLaw.Cfr.T25.«s522.12», "", none⟩, ⟨UsLaw.Cfr.T25.«s533.3», "", none⟩, ⟨UsLaw.Cfr.T25.«s533.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s535.1», "", none⟩, ⟨UsLaw.Cfr.T25.«s556.4», "", none⟩, ⟨UsLaw.Cfr.T25.«s556.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s571.7», "", none⟩, ⟨UsLaw.Cfr.T25.«s571.12», "", none⟩, ⟨UsLaw.Cfr.T25.«s571.13», "", none⟩, ⟨UsLaw.Cfr.T25.«s571.14», "", none⟩, ⟨UsLaw.Cfr.T25.«s575.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s575.6», "", none⟩], quote := "Part or section number of title" }] }],
+    worded := [none] }
+
+noncomputable def c_s513_1 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrative offset", what := "withholding of funds to satisfy a debt", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "Administrative offset means the withholding of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "b", some 1⟩, rules := [{ kind := .definition, who := "Agency", what := "department, agency, court, office, or instrumentality", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "Agency means a department, agency, court" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "c", some 2⟩, rules := [{ kind := .definition, who := "Chairman", what := "Chairman of the Commission or designee", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "Chairman means the Chairman of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "d", some 3⟩, rules := [{ kind := .definition, who := "Commission", what := "National Indian Gaming Commission", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "Commission means the National Indian Gaming" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "e", some 4⟩, rules := [{ kind := .definition, who := "Creditor agency", what := "Federal agency that is owed a debt", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "Creditor agency means a Federal agency" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "f", some 5⟩, rules := [{ kind := .definition, who := "Day", what := "calendar day, counting last day unless weekend or holiday", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "Day means calendar day. To count" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "g", some 6⟩, rules := [{ kind := .definition, who := "Debt and claim", what := "fines, fees, and penalties due United States", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩, ⟨UsLaw.Usc.T31.«s3716», "", none⟩], quote := "Debt and claim are synonymous and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "h", some 7⟩, rules := [{ kind := .definition, who := "Debtor", what := "person, contractor, Tribe, or entity owing debt", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "Debtor means a person, contractor, Tribe" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "i", some 8⟩, rules := [{ kind := .definition, who := "Delinquent debt", what := "debt not paid within prescribed time limit", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "Delinquent debt means a debt that" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "j", some 9⟩, rules := [{ kind := .definition, who := "Disposable pay", what := "employee pay remaining after legally required deductions", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "Disposable pay means the part of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "k", some 10⟩, rules := [{ kind := .definition, who := "Employee", what := "current employee or Armed Forces member", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "Employee means a current employee of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "l", some 11⟩, rules := [{ kind := .definition, who := "DOJ", what := "U.S. Department of Justice", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "DOJ means the U.S. Department of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "m", some 12⟩, rules := [{ kind := .definition, who := "FCCS", what := "Federal Claims Collection Standards at 31 CFR 900-904", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "FCCS means the Federal Claims Collection" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "n", some 13⟩, rules := [{ kind := .definition, who := "FMS", what := "Federal Management Service of Treasury Department", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "FMS means the Federal Management Service" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "o", some 14⟩, rules := [{ kind := .definition, who := "Paying agency", what := "agency making payment to debtor individual", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "Paying agency means the agency that" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "p", some 15⟩, rules := [{ kind := .definition, who := "Payroll office", what := "office primarily responsible for payroll records and coordination", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "Payroll office means the office in" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "q", some 16⟩, rules := [{ kind := .definition, who := "Person", what := "entity owing debt to US, excluding United States", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "Person includes a natural person or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "r", some 17⟩, rules := [{ kind := .definition, who := "Salary offset", what := "payroll procedure deducting debt from employee pay", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩, ⟨UsLaw.Usc.T5.«s5514», "", none⟩, ⟨UsLaw.Usc.T31.«s3716», "", none⟩], quote := "Salary offset means a payroll procedure" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.1», "s", some 18⟩, rules := [{ kind := .definition, who := "Tax refund offset", what := "reduction of tax refund by past-due debt", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "Tax refund offset means the reduction" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s513_2 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s513.2», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "issue regulations under designated debt collection authorities", refs := [⟨UsLaw.Usc.T25.«s2713», "a/1", some 1⟩, ⟨UsLaw.Usc.T31.«s3711», "", none⟩, ⟨UsLaw.Usc.T31.«s3716», "", none⟩, ⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "Commission has authority to issue these" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.2», "b", some 1⟩, rules := [{ kind := .effect, who := "Commission", what := "adopts provisions of the FCCS", quote := "Commission hereby adopts the provisions of" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s580_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s580.6»,
+noncomputable def c_s513_20 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s580.6», "", none⟩, rules := [{ kind := .procedure, who := "computing party", what := "exclude first day and include last business day", quote := "In computing any period of time prescribed" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T25.«s513.20», "a", some 0⟩, rules := [{ kind := .permission, who := "Commission", what := "refer past-due nonjudgment debt to Treasury for offset", cond := ["delinquent 3 months to 10 years", "debt at least $25 or Treasury amount"], refs := [⟨UsLaw.Cfr.T25.«s513.20», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s513.20», "a/2", some 2⟩], quote := "Commission may refer any past due" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.20», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.20», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.20», "b", some 3⟩, rules := [{ kind := .permission, who := "Commission", what := "refer debts reduced to judgment for tax refund offset", when := "at any time", refs := [⟨UsLaw.Cfr.T25.«s513.20», "a", some 0⟩], quote := "Debts reduced to judgment may be" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s580_7 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s580.7»,
+noncomputable def c_s513_21 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.21»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s580.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Chair", what := "support action or decision by preponderance of evidence", quote := "Chair bears the burden of proof to" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s580.7», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "review Chair's actions or decisions de novo", quote := "Commission shall review the Chair's actions or" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s580_8 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s580.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s580.8», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "affirm, modify, reverse decision or remove certificate", refs := [⟨UsLaw.Cfr.T25.«s580.8», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s580.8», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s580.8», "c", some 2⟩], quote := "Commission may affirm, modify, or reverse," }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s580.8», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s580.8», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s580.8», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s580_9 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s580.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s580.9», "", none⟩, rules := [{ kind := .effect, who := "Commission's final decision", what := "effective immediately", exc := ["Commission provides otherwise in decision"], quote := "Commission's final decision is effective immediately unless" }] }],
-    worded := [none] }
-
-noncomputable def c_s581_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s581.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s581.1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s581.1», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Commission", what := "part 581 governs motion practice in ordinance appeals", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s581.1», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Commission", what := "part 581 governs motion practice in contract appeals", quote := "Part 583 of this subchapter relating" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s581.1», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Commission", what := "part 581 governs motion practice before presiding official", quote := "Part 584 of this subchapter relating" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s581.1», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Commission", what := "part 581 governs motion practice in Commission appeals", quote := "Part 585 of this subchapter relating" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s581.1», "b", some 5⟩, rules := [{ kind := .purpose, who := "Commission", what := "part 581 governs motion practice in § 535.3 hearings", refs := [⟨UsLaw.Cfr.T25.«s535.3», "", none⟩], quote := "governs motion practice in hearings under §" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s581_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s581.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s581.2», "", none⟩, rules := [{ kind := .procedure, who := "entity other than a tribe", what := "request limited participation in ordinance appeals under § 582.5", refs := [⟨UsLaw.Cfr.T25.«s582.5», "", none⟩], quote := "Requests for limited participation in ordinance appeals" }] }],
-    worded := [none] }
-
-noncomputable def c_s581_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s581.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s581.3», "", none⟩, rules := [{ kind := .procedure, who := "moving party", what := "file motions to intervene under § 584.5 or § 585.5", refs := [⟨UsLaw.Cfr.T25.«s584.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s585.5», "", none⟩], quote := "Motions to intervene in appeals before a" }] }],
-    worded := [none] }
-
-noncomputable def c_s581_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s581.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s581.4», "", none⟩, rules := [{ kind := .procedure, who := "moving party", what := "conduct motion practice before presiding official under § 584.4", refs := [⟨UsLaw.Cfr.T25.«s584.4», "", none⟩], quote := "Motion practice before a presiding official on" }] }],
-    worded := [none] }
-
-noncomputable def c_s581_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s581.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s581.5», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "allow submission of additional evidence", quote := "Commission may allow the submission of additional" },
-        { kind := .permission, who := "party", what := "file motion to submit additional evidence before decision", quote := "party may file a motion for leave" }] }],
-    worded := [none] }
-
-noncomputable def c_s581_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s581.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s581.6», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file motion for reconsideration of final decisions", refs := [⟨UsLaw.Cfr.T25.«s581.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s581.6», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s581.6», "a/3", some 3⟩], quote := "Motions for reconsideration may be made only" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s581.6», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s581.6», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s581.6», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s581.6», "b", some 4⟩, rules := [{ kind := .procedure, who := "party", what := "file reconsideration motion within 30 days of decision", when := "within 30 days of decision", quote := "motion for reconsideration and accompanying brief shall" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s581.6», "c", some 5⟩, rules := [{ kind := .prohibition, who := "party", what := "file more than one reconsideration motion and brief", quote := "party may file only one motion and" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s581.6», "d", some 6⟩, rules := [{ kind := .procedure, who := "opposing party", what := "file opposition brief within 20 days after motion", when := "within 20 days after motion filed", quote := "Opposition briefs shall be filed within 20" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s581.6», "e", some 7⟩, rules := [{ kind := .procedure, who := "moving party", what := "file reply brief within 15 days of service", when := "within 15 days of opposition service", quote := "reply brief to the brief in opposition" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s581.6», "f", some 8⟩, rules := [{ kind := .duty, who := "Commission", what := "issue reconsideration decision within 30 days", when := "within 30 days of reply or deadline", quote := "Commission shall issue a decision on reconsideration" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s581.6», "g", some 9⟩, rules := [{ kind := .power, who := "Commission", what := "reverse, modify decision or remand to Chair", cond := ["Commission grants reconsideration motion"], quote := "Commission grants the motion, it may reverse" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s581.6», "h", some 10⟩, rules := [{ kind := .effect, who := "motion for reconsideration", what := "does not stay effect or finality of decision", exc := ["so ordered by the Commission"], quote := "filing of a motion for reconsideration will" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s582_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s582.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s582.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "part 582 applies to appeals of ordinance disapprovals", quote := "This part applies to appeals from the" }] }],
-    worded := [none] }
-
-noncomputable def c_s582_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s582.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s582.2», "", none⟩, rules := [{ kind := .right, who := "tribe", what := "appeal disapproval of gaming ordinance, resolution, or amendment", quote := "Only the tribe whose gaming ordinance, resolution," }] }],
-    worded := [none] }
-
-noncomputable def c_s582_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s582.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s582.3», "", none⟩, rules := [{ kind := .duty, who := "appellant", what := "file notice of appeal with Commission", when := "within 30 days after Chair serves disapproval", refs := [⟨UsLaw.Cfr.T25.«s580.4», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s582.6», "", none⟩], quote := "appellant must file with the Commission a" }] }],
-    worded := [none] }
-
-noncomputable def c_s582_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s582.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s582.4», "", none⟩, rules := [{ kind := .prohibition, who := "party", what := "file motions other than specified permitted motions", refs := [⟨UsLaw.Cfr.T25.«s580.4», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s582.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s581.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s581.6», "", none⟩], quote := "Only motions for extension of time under" }] }],
-    worded := [none] }
-
-noncomputable def c_s582_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s582.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s582.5», "a", some 0⟩, rules := [{ kind := .permission, who := "non-tribe individual or entity", what := "request limited participation within 10 days of appeal", when := "within 10 days of notice filing", refs := [⟨UsLaw.Cfr.T25.«s582.2», "", none⟩], quote := "may request to participate in an appeal" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s582.5», "b", some 1⟩, rules := [{ kind := .duty, who := "submitter", what := "state interest and reasons regarding ordinance requirements", refs := [⟨UsLaw.Cfr.T25.«s522.4», "", none⟩, ⟨UsLaw.Cfr.T25.«s522.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s522.6», "", none⟩, ⟨UsLaw.Cfr.T25.«s522.7», "", none⟩], quote := "submission may contain supporting documentation, and shall" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s582.5», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s582.5», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s582.5», "c", some 4⟩, rules := [{ kind := .duty, who := "submitter", what := "serve submission concurrently on tribe under § 580.4", refs := [⟨UsLaw.Cfr.T25.«s580.4», "", none⟩], quote := "submission shall be served concurrently on the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s582.5», "d", some 5⟩, rules := [{ kind := .permission, who := "party to appeal", what := "file response brief within 10 days after service", when := "within 10 days after service", quote := "any party to the appeal may file" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s582.5», "e", some 6⟩, rules := [{ kind := .duty, who := "Commission", what := "notify submitter and tribe in writing of decision", when := "within 10 days of response filing", refs := [⟨UsLaw.Cfr.T25.«s582.5», "d", some 5⟩], quote := "Commission will notify the submitter in writing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s582_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s582.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s582.6», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "transmit Chair record to tribe within 10 days", when := "within 10 days of notice filing", quote := "record on which the Chair relied will" }] }],
-    worded := [none] }
-
-noncomputable def c_s582_7 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s582.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s582.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "issue final decision within 90 days", when := "within 90 days after triggering event", refs := [⟨UsLaw.Cfr.T25.«s582.5», "", none⟩], quote := "Commission shall issue its final decision." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s582.7», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "notify tribe and limited participant of final decision", quote := "Commission shall notify the tribe and any" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s583_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s583.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s583.1», "", none⟩, rules := [{ kind := .purpose, who := "National Indian Gaming Commission", what := "scope of part 583", scope := "/us/cfr/t25/p583", quote := "This part applies to appeals" }] }],
-    worded := [none] }
-
-noncomputable def c_s583_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s583.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s583.2», "", none⟩, rules := [{ kind := .right, who := "party to management contract or amendment", what := "appeal Chair's approval or disapproval", quote := "Only a party to the management" }] }],
-    worded := [none] }
-
-noncomputable def c_s583_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s583.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s583.3», "a", some 0⟩, rules := [{ kind := .duty, who := "appellant", what := "file notice of appeal with Commission and serve parties", when := "within 30 days after Chair serves determination", refs := [⟨UsLaw.Cfr.T25.«s580.4», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s583.5», "", none⟩], quote := "appellant must file a notice of appeal" },
-        { kind := .duty, who := "appellant", what := "file appeal brief", exc := ["Commission extended time under § 580.4(f)"], when := "within 30 days of service of record", refs := [⟨UsLaw.Cfr.T25.«s580.4», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s583.5», "", none⟩], quote := "appeal brief must be filed within" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s583.3», "b", some 1⟩, rules := [{ kind := .permission, who := "party to management contract", what := "oppose appeal by filing opposition brief with Commission", when := "within 20 days after service of appellant's brief", quote := "may oppose the appeal by filing" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s583.3», "c", some 2⟩, rules := [{ kind := .permission, who := "appellant", what := "file reply brief", when := "within 15 days of service of opposition brief", quote := "appellant may file a reply brief" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s583_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s583.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s583.4», "", none⟩, rules := [{ kind := .permission, who := "party", what := "file specified motions only", refs := [⟨UsLaw.Cfr.T25.«s580.4», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s581.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s581.6», "", none⟩], quote := "Only motions for an extension of" }] }],
-    worded := [none] }
-
-noncomputable def c_s583_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s583.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s583.5», "", none⟩, rules := [{ kind := .duty, who := "National Indian Gaming Commission", what := "transmit record to all parties", when := "within 10 days of notice of appeal filing", quote := "record will be transmitted to all" }] }],
-    worded := [none] }
-
-noncomputable def c_s583_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s583.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s583.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "issue final decision", when := "within 90 days after brief or briefing conclusion", quote := "Commission shall issue its final decision" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s583.6», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "notify tribe and management contractor of final decision", quote := "Commission shall notify the tribe and" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s584_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s584.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s584.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "National Indian Gaming Commission", what := "scope of part 584 where hearing is elected", scope := "/us/cfr/t25/p584", refs := [⟨UsLaw.Cfr.T25.«s584.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s584.1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s584.1», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s584.1», "a/4", some 4⟩, ⟨UsLaw.Cfr.T25.«s584.1», "a/5", some 5⟩, ⟨UsLaw.Cfr.T25.«s584.1», "a/6", some 6⟩, ⟨UsLaw.Cfr.T25.«s584.1», "a/7", some 7⟩, ⟨UsLaw.Cfr.T25.«s584.1», "a/8", some 8⟩], quote := "This part applies to appeals" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.1», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.1», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.1», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.1», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.1», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.1», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.1», "b", some 9⟩, rules := [{ kind := .procedure, who := "appellant", what := "file written-record appeals without hearing pursuant to part 585", quote := "filed pursuant to part 585" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s584_10 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s584.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s584.10», "a", some 0⟩, rules := [{ kind := .permission, who := "parties", what := "jointly move to defer hearing for settlement negotiations", when := "at least 5 days before scheduled hearing", refs := [⟨UsLaw.Cfr.T25.«s584.6», "", none⟩], quote := "parties may jointly move to defer" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.10», "b", some 1⟩, rules := [{ kind := .duty, who := "parties", what := "provide specified waivers and certification terms in consent agreement", refs := [⟨UsLaw.Cfr.T25.«s584.10», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s584.10», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s584.10», "b/3", some 4⟩], quote := "Any agreement containing consent findings and" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.10», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.10», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.10», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.10», "c", some 5⟩, rules := [{ kind := .permission, who := "parties", what := "submit agreement, notify of settlement, or inform agreement cannot be reached", when := "before expiration of negotiation time", refs := [⟨UsLaw.Cfr.T25.«s584.10», "c/1", some 6⟩, ⟨UsLaw.Cfr.T25.«s584.10», "c/2", some 7⟩, ⟨UsLaw.Cfr.T25.«s584.10», "c/3", some 8⟩], quote := "parties or their authorized representatives may" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.10», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.10», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.10», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.10», "d", some 9⟩, rules := [{ kind := .duty, who := "presiding official", what := "certify findings and agreement", cond := ["full or partial settlement agreement submitted within time"], when := "within 30 days after receipt", quote := "presiding official shall certify such findings" },
-        { kind := .effect, who := "settlement certification", what := "constitutes dismissal of appeal and final agency action", quote := "certification shall constitute full or partial" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s584_11 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s584.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s584.11», "", none⟩, rules := [{ kind := .duty, who := "National Indian Gaming Commission", what := "record oral presentations verbatim and provide transcripts on request", quote := "shall be recorded verbatim and transcripts" },
-        { kind := .duty, who := "each party", what := "pay own transcript fees", quote := "Each party shall pay its own" }] }],
-    worded := [none] }
-
-noncomputable def c_s584_12 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s584.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s584.12», "a", some 0⟩, rules := [{ kind := .duty, who := "presiding official", what := "issue recommended decision", when := "within 30 days after record closes (20 if closure)", refs := [⟨UsLaw.Cfr.T25.«s573.4», "", none⟩], quote := "presiding official shall issue his or" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.12», "b", some 1⟩, rules := [{ kind := .duty, who := "presiding official", what := "issue written recommended decision based on whole record with required contents", refs := [⟨UsLaw.Cfr.T25.«s584.12», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s584.12», "b/2", some 3⟩], quote := "recommended decision shall be in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.12», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.12», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.12», "c", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "review recommended decision and issue final decision", quote := "Commission issues the final decision" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s513.21», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "give debtor written notice before initiating offset", when := "before initiating the offset", refs := [⟨UsLaw.Cfr.T25.«s513.21», "b", some 1⟩], quote := "Commission will give the debtor written" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.21», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "state debt amount and give specified offset notices", refs := [⟨UsLaw.Cfr.T25.«s513.21», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s513.21», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s513.21», "b/3", some 4⟩], quote := "notice will state the amount of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.21», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.21», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.21», "b/3", some 4⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s584_13 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s584.13»,
+noncomputable def c_s513_3 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s584.13», "", none⟩, rules := [{ kind := .permission, who := "party", what := "file objections to recommended decision with Commission", exc := ["recommended decision concerns temporary closure order"], when := "within 20 days after service of decision", refs := [⟨UsLaw.Cfr.T25.«s573.4», "", none⟩], quote := "any party may file objections with" },
-        { kind := .duty, who := "party", what := "file objections to recommended decision", cond := ["recommended decision is to dissolve or make permanent closure order"], when := "within 5 days after service of decision", refs := [⟨UsLaw.Cfr.T25.«s573.4», "", none⟩], quote := "objections to the recommended decision must" }] }],
-    worded := [none] }
-
-noncomputable def c_s584_14 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s584.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s584.14», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "issue final decision", exc := ["recommended decision concerns temporary closure order"], when := "within 90 days of decision, objections, or briefing", refs := [⟨UsLaw.Cfr.T25.«s573.4», "", none⟩], quote := "Commission shall issue its final decision" },
-        { kind := .duty, who := "Commission", what := "issue final decision", cond := ["recommended decision concerns temporary closure order"], when := "within 30 days of recommended decision", refs := [⟨UsLaw.Cfr.T25.«s573.4», "", none⟩], quote := "Commission shall issue its decision within" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.14», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "serve final decision upon parties", quote := "Commission shall serve its final decision" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s584_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s584.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s584.2», "a", some 0⟩, rules := [{ kind := .right, who := "tribe or action recipient", what := "appeal notices of violation, civil fines, closure orders, proposals, fees", refs := [⟨UsLaw.Cfr.T25.«s584.1», "a", some 0⟩], quote := "may only be brought by the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.2», "b", some 1⟩, rules := [{ kind := .right, who := "party to management contract", what := "appeal Chair decisions to void or modify management contract", quote := "may only be brought by a party" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.2», "c", some 2⟩, rules := [{ kind := .right, who := "tribal gaming regulatory authority", what := "appeal Chair decisions regarding alternate standards", quote := "may only be brought by the tribal" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s513.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "collect debts in accordance with part regulations", quote := "Commission will collect debts in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.3», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "transfer debt delinquent 180+ days to Treasury", when := "delinquent 180 days or more", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩, ⟨UsLaw.Usc.T26.«s6402», "", none⟩, ⟨UsLaw.Usc.T31.«s3711», "", none⟩, ⟨UsLaw.Usc.T31.«s3716», "", none⟩, ⟨UsLaw.Cfr.T5.«s550.1108», "", none⟩], quote := "Commission will transfer to the Department" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.3», "c", some 2⟩, rules := [{ kind := .permission, who := "Commission", what := "transfer debt delinquent under 180 days to Treasury", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩, ⟨UsLaw.Usc.T26.«s6402», "", none⟩, ⟨UsLaw.Usc.T31.«s3711», "", none⟩, ⟨UsLaw.Usc.T31.«s3716», "", none⟩, ⟨UsLaw.Cfr.T5.«s550.1108», "", none⟩], quote := "Commission may transfer any past due" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s584_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s584.3»,
+noncomputable def c_s513_30 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.30»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s584.3», "a", some 0⟩, rules := [{ kind := .duty, who := "appellant", what := "file notice of appeal with Commission referencing action", when := "within 30 days after action or decision served", quote := "appellant must file a notice of appeal" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "appellant", what := "file proposed witness list with hearing details", when := "within 10 days after filing notice of appeal", quote := "appellant shall file with the Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "appellant", what := "file brief stating relief sought and grounds", when := "within 10 days after filing notice of appeal", quote := "A brief that states succinctly" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.3», "c", some 4⟩, rules := [{ kind := .permission, who := "party filing notice of appeal", what := "waive oral hearing right and elect Commission determination on written submissions", quote := "waive the right to an oral hearing" },
-        { kind := .effect, who := "proceeding", what := "entire matter proceeds before presiding official", cond := ["any party electing hearing filed notice of appeal"], quote := "entire matter will proceed before a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.3», "d", some 5⟩, rules := [{ kind := .permission, who := "Chair", what := "file response brief and proposed witness list", when := "within 10 days after service of appellate brief", quote := "Chair may file a response brief" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s584_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s584.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s584.4», "", none⟩, rules := [{ kind := .permission, who := "party", what := "file motions to intervene under § 584.5", refs := [⟨UsLaw.Cfr.T25.«s584.5», "", none⟩], quote := "Motions to intervene under § 584.5" },
-        { kind := .power, who := "Commission", what := "decide extension of time motions filed before presiding official appointment", quote := "shall be decided by the Commission" },
-        { kind := .power, who := "presiding official", what := "schedule and hear all other motions at discretion", quote := "All other motions may be scheduled" }] }],
-    worded := [none] }
-
-noncomputable def c_s584_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s584.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "a", some 0⟩, rules := [{ kind := .permission, who := "entity or individual", what := "participate as party upon presiding official findings", cond := ["criteria in paragraphs (a)(1) through (a)(4) met"], refs := [⟨UsLaw.Cfr.T25.«s584.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s584.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s584.5», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s584.5», "a/4", some 4⟩], quote := "may be permitted to participate as" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "b", some 5⟩, rules := [{ kind := .right, who := "tribe with jurisdiction over gaming operation lands", what := "intervene as of right", exc := ["tribe already a party"], quote := "may intervene as a matter of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "c", some 6⟩, rules := [{ kind := .duty, who := "moving party", what := "submit motion to intervene to presiding official and serve parties", when := "within 10 days of notice of appeal", refs := [⟨UsLaw.Cfr.T25.«s584.5», "c/1", some 7⟩, ⟨UsLaw.Cfr.T25.«s584.5», "c/2", some 8⟩, ⟨UsLaw.Cfr.T25.«s584.5», "c/3", some 9⟩, ⟨UsLaw.Cfr.T25.«s584.5», "c/4", some 10⟩, ⟨UsLaw.Cfr.T25.«s584.5», "c/5", some 11⟩], quote := "motion to intervene shall be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "d", some 12⟩, rules := [{ kind := .duty, who := "party", what := "file objections to motion to intervene", when := "within 10 days after service of motion", quote := "Objections to the motion must be" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "e", some 13⟩, rules := [{ kind := .permission, who := "moving party", what := "file reply brief to brief in opposition", when := "within 5 days of service of opposition brief", quote := "reply brief to the brief in" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "f", some 14⟩, rules := [{ kind := .power, who := "presiding official", what := "request designation of single representative or recognize one or more movants", quote := "presiding official may request all such" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.5», "g", some 15⟩, rules := [{ kind := .duty, who := "presiding official", what := "give written notice of decision on motion stating reasons or grounds", quote := "presiding official shall give each movant" },
-        { kind := .permission, who := "presiding official", what := "allow movant to participate as amicus curiae", quote := "presiding official may allow the movant" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s584_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s584.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s584.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "designate presiding official", quote := "Commission shall designate a presiding official" },
-        { kind := .duty, who := "presiding official", what := "commence hearing", exc := ["appellant requests waiver of requirement upon designation"], when := "within 30 days after Commission receives timely notice", quote := "who shall commence a hearing within" },
-        { kind := .power, who := "presiding official", what := "waive 30-day hearing requirement upon designation", cond := ["requested by appellant"], quote := "presiding official may waive the 30-day" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.6», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "designate presiding official", cond := ["appeal concerns making permanent or dissolving temporary closure order"], when := "within 7 days of timely notice filing", quote := "presiding official shall be designated within" },
-        { kind := .duty, who := "presiding official", what := "conclude hearing within 30 days after timely notice received", cond := ["appeal concerns temporary closure order"], exc := ["appellant waives right"], quote := "hearing shall be concluded within 30" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s584_7 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s584.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s584.7», "", none⟩, rules := [{ kind := .duty, who := "National Indian Gaming Commission", what := "transmit record on which Chair relied to parties", when := "within 10 days of notice of appeal", quote := "record on which the Chair relied" },
-        { kind := .duty, who := "National Indian Gaming Commission", what := "transmit record to parties", cond := ["appeal deals with temporary closure orders"], when := "within 5 days of timely notice filing", quote := "record will be transmitted within 5" },
-        { kind := .duty, who := "Commission", what := "transmit agency record to presiding official", when := "upon designation of presiding official", quote := "Commission shall transmit the agency record" }] }],
-    worded := [none] }
-
-noncomputable def c_s584_8 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s584.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s584.8», "a", some 0⟩, rules := [{ kind := .duty, who := "presiding official", what := "schedule matter for hearing", when := "once designated by Commission", quote := "presiding official shall schedule the matter" },
-        { kind := .permission, who := "appellant", what := "appear personally, through counsel, or through authorized representative", refs := [⟨UsLaw.Cfr.T25.«s580.3», "", none⟩], quote := "appellant may appear at the hearing" },
-        { kind := .right, who := "appellant, Chair, and intervenor", what := "introduce relevant written materials and present oral argument", quote := "shall have the right to introduce" },
-        { kind := .power, who := "presiding official", what := "include opportunity to submit evidence and cross-examine witnesses", quote := "At the discretion of the presiding" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.8», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.8», "b/1", some 2⟩, rules := [{ kind := .duty, who := "presiding official", what := "administer oaths and affirmations", quote := "Administer oaths and affirmations" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.8», "b/2", some 3⟩, rules := [{ kind := .duty, who := "presiding official", what := "issue subpoenas authorized by Commission", quote := "Issue subpoenas authorized by the Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.8», "b/3", some 4⟩, rules := [{ kind := .duty, who := "presiding official", what := "rule on offers of proof and receive relevant evidence", quote := "Rule on offers of proof and" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.8», "b/4", some 5⟩, rules := [{ kind := .duty, who := "presiding official", what := "authorize exchanges of information to expedite proceeding", quote := "Authorize exchanges of information" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.8», "b/5", some 6⟩, rules := [{ kind := .duty, who := "presiding official", what := "establish and administer course of hearing", quote := "Establish and administer the course of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.8», "b/6", some 7⟩, rules := [{ kind := .duty, who := "presiding official", what := "hold conferences for settlement or simplification of issues when appropriate", quote := "hold conferences for the settlement or" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.8», "b/7", some 8⟩, rules := [{ kind := .duty, who := "presiding official", what := "require attendance of authorized settlement representative from each party at conference", refs := [⟨UsLaw.Cfr.T25.«s584.8», "b/6", some 7⟩], quote := "require the attendance of at least" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.8», "b/8", some 9⟩, rules := [{ kind := .duty, who := "presiding official", what := "dispose of procedural requests or similar matters", quote := "Dispose of procedural requests or similar" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.8», "b/9", some 10⟩, rules := [{ kind := .duty, who := "presiding official", what := "recommend decisions in accordance with § 584.12", refs := [⟨UsLaw.Cfr.T25.«s584.12», "", none⟩], quote := "Recommend decisions in accordance with § 584.12" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.8», "b/10", some 11⟩, rules := [{ kind := .duty, who := "presiding official", what := "take other authorized actions consistent with part", quote := "Take other actions consistent with this" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.8», "c", some 12⟩, rules := [{ kind := .power, who := "presiding official", what := "order record kept open after hearing", amt := "maximum 10 days if temporary closure order", refs := [⟨UsLaw.Cfr.T25.«s573.4», "", none⟩], quote := "presiding official may order the record" },
-        { kind := .effect, who := "proceeding", what := "record closed and hearing deemed concluded", when := "after post-hearing period expires", quote := "record shall be closed and the" },
-        { kind := .duty, who := "presiding official", what := "issue recommended decision", when := "within 30 days after record closes (20 days if closure)", refs := [⟨UsLaw.Cfr.T25.«s573.4», "", none⟩, ⟨UsLaw.Cfr.T25.«s584.12», "", none⟩], quote := "presiding official shall issue a recommended" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s584_9 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s584.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s584.9», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.9», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.9», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.9», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.9», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "submitter claiming confidentiality", what := "indicate exemption of document or segregate exempt information", refs := [⟨UsLaw.Cfr.T25.«s584.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s584.9», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s584.9», "a/3", some 3⟩], quote := "Indicate that the whole document is" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.9», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "submitter claiming confidentiality", what := "request non-disclosure and serve request on parties", refs := [⟨UsLaw.Cfr.T25.«s584.9», "b", some 8⟩, ⟨UsLaw.Cfr.T25.«s571.3», "", none⟩, ⟨UsLaw.Cfr.T25.«s584.9», "a/3/ii/A", some 6⟩, ⟨UsLaw.Cfr.T25.«s584.9», "a/3/ii/B", some 7⟩], quote := "Request that the presiding official not" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.9», "a/3/ii/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.9», "a/3/ii/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.9», "b", some 8⟩, rules := [{ kind := .duty, who := "presiding official", what := "inform all parties if confidential treatment not warranted", quote := "presiding official shall so inform all" },
-        { kind := .right, who := "submitter", what := "withdraw document or disclose voluntarily", cond := ["confidential treatment not warranted"], quote := "person requesting confidential treatment then shall" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.9», "c", some 9⟩, rules := [{ kind := .duty, who := "presiding official", what := "inform all parties if confidential treatment is warranted", quote := "presiding official shall so inform all parties" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.9», "d", some 10⟩, rules := [{ kind := .permission, who := "party", what := "request presiding official direct submitter to provide confidential information", cond := ["presiding official determines confidential treatment warranted"], quote := "party to a proceeding may request" },
-        { kind := .power, who := "presiding official", what := "direct submitter to provide confidential information to requesting party", cond := ["party agrees under oath and in writing to restrictions"], refs := [⟨UsLaw.Cfr.T25.«s584.9», "d/1", some 11⟩, ⟨UsLaw.Cfr.T25.«s584.9», "d/2", some 12⟩], quote := "presiding official may so direct if" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.9», "d/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.9», "d/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.9», "e", some 13⟩, rules := [{ kind := .effect, who := "submitter", what := "presumed not to object to disclosure in entirety", cond := ["submitter does not claim confidentiality under paragraph (a)"], refs := [⟨UsLaw.Cfr.T25.«s584.9», "a", some 0⟩], quote := "presiding official may assume that there" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s584.9», "f", some 14⟩, rules := [{ kind := .duty, who := "presiding official", what := "state evidence basis under seal when relying on non-record evidence", quote := "decision shall so state, specifying the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s585_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s585.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s585.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "National Indian Gaming Commission", what := "scope of part 585 for written submission appeals", scope := "/us/cfr/t25/p585", refs := [⟨UsLaw.Cfr.T25.«s585.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s585.1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s585.1», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s585.1», "a/4", some 4⟩, ⟨UsLaw.Cfr.T25.«s585.1», "a/5", some 5⟩, ⟨UsLaw.Cfr.T25.«s585.1», "a/6", some 6⟩, ⟨UsLaw.Cfr.T25.«s585.1», "a/7", some 7⟩, ⟨UsLaw.Cfr.T25.«s585.1», "a/8", some 8⟩], quote := "This part applies to appeals" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.1», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.1», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.1», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.1», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.1», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.1», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.1», "b", some 9⟩, rules := [{ kind := .procedure, who := "appellant", what := "bring appeals involving presiding official hearing under part 584", quote := "brought under part 584 of this" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s585_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s585.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s585.2», "a", some 0⟩, rules := [{ kind := .right, who := "tribe or action recipient", what := "appeal notices of violation, civil fines, closure orders, proposals, fees", refs := [⟨UsLaw.Cfr.T25.«s585.1», "a", some 0⟩], quote := "may only be brought by the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.2», "b", some 1⟩, rules := [{ kind := .right, who := "party to management contract", what := "appeal Chair's decision to void or modify management contract", quote := "may only be brought by a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.2», "c", some 2⟩, rules := [{ kind := .right, who := "tribal gaming regulatory authority", what := "appeal Chair's decisions regarding alternate standards", quote := "may only be brought by the tribal" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s585_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s585.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s585.3», "", none⟩, rules := [{ kind := .duty, who := "appellant", what := "file notice of appeal with waiver and election", when := "within 30 days after action or decision served", quote := "appellant must file a notice of appeal" },
-        { kind := .duty, who := "appellant", what := "file appeal brief", exc := ["Commission extended time pursuant to § 580.4(f)"], when := "within 30 days of service of record", refs := [⟨UsLaw.Cfr.T25.«s580.4», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s585.6», "", none⟩], quote := "appeal brief must be filed within" }] }],
-    worded := [none] }
-
-noncomputable def c_s585_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s585.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s585.4», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file specified motions only", refs := [⟨UsLaw.Cfr.T25.«s580.4», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s581.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s585.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s581.6», "", none⟩], quote := "Only motions for extension of time" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.4», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Chair", what := "file or respond to motions", quote := "Chair shall not, either individually or" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s585_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s585.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "a", some 0⟩, rules := [{ kind := .permission, who := "non-appealing entity or individual", what := "participate as party to pending appeal", cond := ["Commission makes required findings"], refs := [⟨UsLaw.Cfr.T25.«s585.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s585.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s585.5», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s585.5», "a/4", some 4⟩], quote := "may be permitted to participate" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "b", some 5⟩, rules := [{ kind := .right, who := "tribe with jurisdiction", what := "intervene as of right", exc := ["tribe is already party"], quote := "may intervene as a matter of right" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "c", some 6⟩, rules := [{ kind := .procedure, who := "movant to intervene", what := "submit motion within 10 days of notice", refs := [⟨UsLaw.Cfr.T25.«s585.5», "c/1", some 7⟩, ⟨UsLaw.Cfr.T25.«s585.5», "c/2", some 8⟩, ⟨UsLaw.Cfr.T25.«s585.5», "c/3", some 9⟩, ⟨UsLaw.Cfr.T25.«s585.5», "c/4", some 10⟩, ⟨UsLaw.Cfr.T25.«s585.5», "c/5", some 11⟩], quote := "shall be submitted to the Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "d", some 12⟩, rules := [{ kind := .procedure, who := "any party", what := "file objections within 10 days after service", quote := "must be filed by any party" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "e", some 13⟩, rules := [{ kind := .permission, who := "party", what := "file reply brief within 5 days", quote := "may be filed within 5 days" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "f", some 14⟩, rules := [{ kind := .power, who := "Commission", what := "request single representative or recognize movants", when := "movants share common interests", quote := "Commission may request all such movants" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.5», "g", some 15⟩, rules := [{ kind := .duty, who := "Commission", what := "give written notice of motion decision", refs := [⟨UsLaw.Cfr.T25.«s585.5», "g", some 15⟩], quote := "shall give each movant and party" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s585_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s585.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s585.6», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "transmit record to appellant", when := "within 10 days of notice", quote := "record will be transmitted to the appellant" }] }],
-    worded := [none] }
-
-noncomputable def c_s585_7 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s585.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s585.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "issue decision within specified time", refs := [⟨UsLaw.Cfr.T25.«s573.4», "", none⟩], quote := "Commission shall issue its decision within" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.7», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "serve final decision upon appellants", quote := "shall serve the final decision upon" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s585_8 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s585.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s585.8», "a", some 0⟩, rules := [{ kind := .permission, who := "parties", what := "move jointly to stay proceeding", when := "before scheduled final decision date", refs := [⟨UsLaw.Cfr.T25.«s585.7», "", none⟩], quote := "parties may jointly move to stay" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.8», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.8», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agreement disposing of proceeding", what := "provide waiver of further Commission proceedings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.8», "b/2", some 3⟩, rules := [{ kind := .duty, who := "agreement disposing of proceeding", what := "provide dismissal, final order, and agency action", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.8», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.8», "c/1", some 5⟩, rules := [{ kind := .permission, who := "parties", what := "notify Commission of settlement and agreed dismissal", when := "before expiration of negotiation time", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.8», "c/2", some 6⟩, rules := [{ kind := .permission, who := "parties", what := "inform Commission agreement cannot be reached", when := "before expiration of negotiation time", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s585.8», "d", some 7⟩, rules := [{ kind := .effect, who := "settlement agreement", what := "constitutes dismissal, final order, and agency action", cond := ["parties enter settlement agreement"], quote := "shall constitute: full or partial dismissal" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s513.30», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "collect debts owed by employees via salary offset", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩, ⟨UsLaw.Usc.T31.«s3716», "", none⟩, ⟨UsLaw.Cfr.T31.«s285.7», "", none⟩], quote := "Commission collects debts owed by employees" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.30», "b", some 1⟩, rules := [{ kind := .effect, who := "collection actions", what := "compromise, suspension, or termination not precluded", quote := "Nothing in the regulations in this" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.30», "c", some 2⟩, rules := [{ kind := .effect, who := "levy under Internal Revenue Code", what := "takes precedence over salary offset under subpart", refs := [⟨UsLaw.Usc.T5.«s5514», "d", some 16⟩, ⟨UsLaw.Usc.T31.«s3716», "", none⟩], quote := "levy pursuant to the Internal Revenue" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.30», "d", some 3⟩, rules := [{ kind := .exemption, who := "salary offset regulations", what := "do not apply where salary offset explicitly prohibited", quote := "regulations in this subpart do not" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.30», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.30», "e/1", some 5⟩, rules := [{ kind := .exemption, who := "salary offset notice and hearing regulations", what := "do not apply to routine pay adjustments", amt := "$50 or less", quote := "regulations covering notice, hearing, written responses" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.30», "e/2", some 6⟩, rules := [{ kind := .exemption, who := "salary offset notice and hearing regulations", what := "do not apply to benefits election pay adjustments", quote := "Any negative adjustment to pay that" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.30», "f", some 7⟩, rules := [{ kind := .effect, who := "involuntary payment through salary offset", what := "not construed as waiver of employee rights", exc := ["statutory or contractual provisions contrary"], quote := "involuntary payment of all or any" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def all : List Coverage := [c_s543_4, c_s543_5, c_s543_8, c_s543_9, c_s547_1, c_s547_10, c_s547_11, c_s547_12, c_s547_13, c_s547_14, c_s547_15, c_s547_16, c_s547_17, c_s547_2, c_s547_3, c_s547_4, c_s547_5, c_s547_6, c_s547_7, c_s547_8, c_s547_9, c_s556_1, c_s556_2, c_s556_3, c_s556_4, c_s556_5, c_s556_6, c_s556_7, c_s556_8, c_s558_1, c_s558_2, c_s558_3, c_s558_4, c_s558_5, c_s558_6, c_s559_1, c_s559_2, c_s559_3, c_s559_4, c_s559_5, c_s559_6, c_s559_7, c_s571_1, c_s571_10, c_s571_11, c_s571_12, c_s571_13, c_s571_14, c_s571_2, c_s571_3, c_s571_4, c_s571_5, c_s571_6, c_s571_7, c_s571_8, c_s571_9, c_s573_1, c_s573_2, c_s573_3, c_s573_4, c_s573_5, c_s575_1, c_s575_3, c_s575_4, c_s575_5, c_s575_6, c_s575_7, c_s580_1, c_s580_10, c_s580_11, c_s580_12, c_s580_2, c_s580_3, c_s580_4, c_s580_5, c_s580_6, c_s580_7, c_s580_8, c_s580_9, c_s581_1, c_s581_2, c_s581_3, c_s581_4, c_s581_5, c_s581_6, c_s582_1, c_s582_2, c_s582_3, c_s582_4, c_s582_5, c_s582_6, c_s582_7, c_s583_1, c_s583_2, c_s583_3, c_s583_4, c_s583_5, c_s583_6, c_s584_1, c_s584_10, c_s584_11, c_s584_12, c_s584_13, c_s584_14, c_s584_2, c_s584_3, c_s584_4, c_s584_5, c_s584_6, c_s584_7, c_s584_8, c_s584_9, c_s585_1, c_s585_2, c_s585_3, c_s585_4, c_s585_5, c_s585_6, c_s585_7, c_s585_8]
+noncomputable def c_s513_31 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s513.31», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Commission", what := "make salary deductions without 30-day prior written Notice", refs := [⟨UsLaw.Cfr.T25.«s513.31», "b", some 1⟩], quote := "Deductions from a debtor's salary will" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.31», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "include specified notices and information in Notice", refs := [⟨UsLaw.Cfr.T25.«s513.31», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s513.31», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s513.31», "b/3", some 4⟩, ⟨UsLaw.Cfr.T25.«s513.31», "b/4", some 5⟩, ⟨UsLaw.Cfr.T25.«s513.31», "b/5", some 6⟩, ⟨UsLaw.Cfr.T25.«s513.31», "b/6", some 7⟩, ⟨UsLaw.Cfr.T25.«s513.31», "b/7", some 8⟩, ⟨UsLaw.Cfr.T25.«s513.31», "b/8", some 9⟩, ⟨UsLaw.Cfr.T25.«s513.31», "b/9", some 10⟩, ⟨UsLaw.Cfr.T25.«s513.31», "b/10", some 11⟩, ⟨UsLaw.Cfr.T25.«s513.31», "b/11", some 12⟩], quote := "Notice of Intent will include the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.31», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.31», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.31», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.31», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.31», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.31», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.31», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.31», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.31», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.31», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.31», "b/11", some 12⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s513_32 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s513.32», "a", some 0⟩, rules := [{ kind := .procedure, who := "debtor", what := "request hearing by filing signed petition within 15 days", when := "within 15 days of notice receipt", quote := "To request a hearing, the debtor" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.32», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "provide prompt hearing before external hearing official", refs := [⟨UsLaw.Cfr.T25.«s513.32», "a", some 0⟩], quote := "Commission will provide a prompt and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.32», "c", some 2⟩, rules := [{ kind := .procedure, who := "hearing official", what := "conduct hearing according to 31 CFR 901.3(e)", refs := [⟨UsLaw.Cfr.T31.«s901.3», "e", some 44⟩], quote := "hearing will be conducted according to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.32», "d", some 3⟩, rules := [{ kind := .duty, who := "hearing official", what := "issue written decision on debt existence and schedule", exc := ["employee requests and official grants delay"], when := "within 60 days after petition", refs := [⟨UsLaw.Cfr.T25.«s513.32», "d/1", some 4⟩, ⟨UsLaw.Cfr.T25.«s513.32», "d/2", some 5⟩], quote := "within 60 days after the petition" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.32», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.32», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.32», "e", some 6⟩, rules := [{ kind := .permission, who := "Commission", what := "seek debt collection through other means", cond := ["salary offset denied but debt valid"], refs := [⟨UsLaw.Cfr.T25.«s513.32», "d", some 3⟩], quote := "Commission may seek collection of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.32», "f", some 7⟩, rules := [{ kind := .duty, who := "hearing official", what := "follow review requirements and provide required decision contents", refs := [⟨UsLaw.Cfr.T25.«s513.7», "", none⟩], quote := "form of hearings, written responses, and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s513_33 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s513.33», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "submit certification to Treasury or paying agency", when := "upon completion of subpart procedures", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "Commission will submit a certification to" }] }],
+    worded := [none] }
+
+noncomputable def c_s513_34 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s513.34», "a", some 0⟩, rules := [{ kind := .right, who := "employee", what := "propose voluntary debt repayment in lieu of offset", when := "within 15 days after notice sent", refs := [⟨UsLaw.Cfr.T25.«s513.31», "", none⟩], quote := "employee may propose to repay the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.34», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "notify employee whether proposed schedule is acceptable", refs := [⟨UsLaw.Cfr.T25.«s513.34», "a", some 0⟩], quote := "Commission will notify the employee whether" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.34», "c", some 2⟩, rules := [{ kind := .right, who := "employee", what := "file request for hearing", cond := ["proposed repayment schedule unacceptable"], when := "within 15 days from decision receipt", refs := [⟨UsLaw.Cfr.T25.«s513.34», "b", some 1⟩], quote := "employee will have 15 calendar days" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.34», "d", some 3⟩, rules := [{ kind := .procedure, who := "Commission and employee", what := "reduce accepted repayment agreement to writing and sign", cond := ["schedule acceptable or modification agreed"], refs := [⟨UsLaw.Cfr.T25.«s513.34», "b", some 1⟩], quote := "agreement will be put in writing" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s513_35 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s513.35», "a/1", some 1⟩, rules := [{ kind := .right, who := "employee", what := "request special review of salary offset or repayment", refs := [⟨UsLaw.Cfr.T25.«s513.35», "a/2", some 2⟩], quote := "An employee subject to salary offset" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.35», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "employee", what := "include alternative schedule and extreme financial hardship statement", refs := [⟨UsLaw.Cfr.T25.«s513.35», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s513.35», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T25.«s513.35», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T25.«s513.35», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T25.«s513.35», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T25.«s513.35», "a/2/v", some 7⟩, ⟨UsLaw.Cfr.T25.«s513.35», "a/2/vi", some 8⟩, ⟨UsLaw.Cfr.T25.«s513.35», "a/2/vii", some 9⟩], quote := "request for special review must include" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.35», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.35», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.35», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.35», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.35», "a/2/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.35», "a/2/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.35», "a/2/vii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.35», "b", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "evaluate hardship and notify employee within 30 days", when := "within 30 days of determination", refs := [⟨UsLaw.Cfr.T25.«s513.35», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s513.35», "a/2", some 2⟩], quote := "Commission will evaluate the statement and" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s513_36 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s513.36», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "promptly refund amount deducted under 5 U.S.C. 5514", cond := ["debt not owed or refund ordered"], refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩, ⟨UsLaw.Cfr.T25.«s513.36», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s513.36», "a/2", some 2⟩], quote := "Commission will promptly refund any amount" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.36», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.36», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.36», "b", some 3⟩, rules := [{ kind := .prohibition, who := "Commission", what := "pay interest on refunds under section", exc := ["required or permitted by law or contract"], refs := [⟨UsLaw.Cfr.T25.«s513.36», "a", some 0⟩], quote := "refunds under this section will not" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s513_37 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "send employee written notice of salary offset", when := "certification received from compliant creditor agency", refs := [⟨UsLaw.Cfr.T5.«s550.1109», "", none⟩, ⟨UsLaw.Cfr.T25.«s513.37», "c", some 2⟩], quote := "Commission will send the employee a" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "return incomplete certification from creditor agency", cond := ["certification incomplete"], refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩, ⟨UsLaw.Cfr.T5.«s550.1104», "", none⟩], quote := "Commission will return the certification with" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "include specified debt details in debtor notice", refs := [⟨UsLaw.Cfr.T25.«s513.37», "c/1", some 3⟩, ⟨UsLaw.Cfr.T25.«s513.37», "c/2", some 4⟩, ⟨UsLaw.Cfr.T25.«s513.37», "c/3", some 5⟩], quote := "Notice to a debtor will include" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "d", some 6⟩, rules := [{ kind := .duty, who := "Commission", what := "provide copy of salary offset notice to agency", refs := [⟨UsLaw.Cfr.T25.«s513.37», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s513.37», "c", some 2⟩], quote := "Commission will provide a copy of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "e", some 7⟩, rules := [{ kind := .duty, who := "Commission", what := "coordinate salary deductions under subpart as appropriate", quote := "Commission will coordinate salary deductions under" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "f", some 8⟩, rules := [{ kind := .duty, who := "Commission payroll officer", what := "determine disposable pay amount and implement salary offset", refs := [⟨UsLaw.Cfr.T25.«s513.1», "", none⟩], quote := "Commission's payroll officer will determine the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "g", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "g/1", some 10⟩, rules := [{ kind := .procedure, who := "Commission", what := "collect debt via lump sum offset", cond := ["debt 15 percent or less disposable pay"], amt := "<= 15 percent disposable pay", refs := [⟨UsLaw.Cfr.T25.«s513.37», "g", some 9⟩], quote := "debt generally will be collected through" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "g/2", some 11⟩, rules := [{ kind := .duty, who := "Commission", what := "limit installment deductions to 15 percent disposable pay", exc := ["debtor agrees in writing to greater"], amt := "<= 15 percent disposable pay", refs := [⟨UsLaw.Cfr.T25.«s513.37», "g", some 9⟩], quote := "amount deducted from any period will" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "g/3", some 12⟩, rules := [{ kind := .permission, who := "Commission", what := "deduct over 15 percent from final salary check", refs := [⟨UsLaw.Usc.T31.«s3716», "", none⟩, ⟨UsLaw.Cfr.T25.«s513.37», "g", some 9⟩], quote := "deduction exceeding the 15 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "g/4", some 13⟩, rules := [{ kind := .permission, who := "Commission", what := "offset later payments against remaining debt balance", refs := [⟨UsLaw.Usc.T31.«s3716», "", none⟩, ⟨UsLaw.Cfr.T25.«s513.37», "g", some 9⟩], quote := "Commission may offset later payments of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "h", some 14⟩, rules := [{ kind := .power, who := "Commission payroll office", what := "determine whether debts should be offset simultaneously", cond := ["multiple creditor agencies seek offsets"], refs := [⟨UsLaw.Cfr.T25.«s513.37», "g/2", some 11⟩], quote := "Commission's payroll office may, in" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "h/i", some 15⟩, rules := [{ kind := .prohibition, who := "Commission", what := "review merits of certified debt validity or amount", refs := [⟨UsLaw.Cfr.T25.«s513.37», "a", some 0⟩], quote := "Commission is not authorized to review" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s513_4 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s513.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Chairman", what := "send written Notice informing debtor of required matters", when := "debt determined owed to Commission", refs := [⟨UsLaw.Cfr.T25.«s513.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s513.4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s513.4», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s513.4», "a/4", some 4⟩, ⟨UsLaw.Cfr.T25.«s513.4», "a/5", some 5⟩, ⟨UsLaw.Cfr.T25.«s513.4», "a/6", some 6⟩, ⟨UsLaw.Cfr.T25.«s513.4», "a/7", some 7⟩, ⟨UsLaw.Cfr.T25.«s513.4», "a/8", some 8⟩], quote := "Chairman will send a written notice" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.4», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.4», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.4», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.4», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.4», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.4», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.4», "b", some 9⟩, rules := [{ kind := .prohibition, who := "debtor", what := "relitigate matters subject of final Commission order", quote := "may not re-litigate matters that were" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s513_40 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s513.40», "", none⟩, rules := [{ kind := .effect, who := "Commission", what := "adopts administrative wage garnishment and employee garnishment rules", refs := [⟨UsLaw.Usc.T31.«s3720D», "", none⟩, ⟨UsLaw.Cfr.T31.«s285.11», "", none⟩], quote := "part adopts all the provisions of" }] }],
+    worded := [none] }
+
+noncomputable def c_s513_5 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s513.5», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "assess interest on delinquent debts", exc := ["prohibited by statute, regulation, or contract"], refs := [⟨UsLaw.Cfr.T25.«s513.5», "a/2", some 2⟩], quote := "Commission will assess interest on all" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "assess interest at Treasury rate accruing from delinquency", refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "Interest begins to accrue on all" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.5», "b", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "assess penalty charge on delinquent debt portion", amt := "6 percent a year", quote := "Commission will assess a penalty charge" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.5», "c", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "assess charges covering administrative delinquency costs", quote := "Commission will assess charges to cover" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.5», "d", some 5⟩, rules := [{ kind := .effect, who := "interest, penalties, and administrative costs", what := "continue to accrue throughout appeal process", refs := [⟨UsLaw.Cfr.T25.«s513.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s513.5», "b", some 3⟩, ⟨UsLaw.Cfr.T25.«s513.5», "c", some 4⟩], quote := "Interest, penalties, and administrative costs will" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.5», "e", some 6⟩, rules := [{ kind := .procedure, who := "debtor partial or installment payment", what := "apply first penalties, second administrative, third interest, fourth principal", quote := "A partial or installment payment by" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.5», "f", some 7⟩, rules := [{ kind := .permission, who := "Commission", what := "assess interest, penalties, and costs under common law", cond := ["debts not subject to 31 U.S.C. 3717"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "Commission may assess interest, penalty charges" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.5», "g", some 8⟩, rules := [{ kind := .power, who := "Chairman", what := "waive collection of accrued interest, penalties, or costs", when := "before debt is paid", quote := "Chairman may decide to waive collection" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s513_6 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s513.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "provide reasonable opportunity for oral hearing", cond := ["reconsideration requested", "question unresolved by documentary evidence"], quote := "Commission will provide the debtor with" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.6», "b", some 1⟩, rules := [{ kind := .effect, who := "oral hearing", what := "not required to be formal evidentiary hearing", exc := ["otherwise required by law"], quote := "oral hearing is not required to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s513.6», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "review reconsideration request on written record", when := "oral hearing not required", refs := [⟨UsLaw.Cfr.T25.«s513.6», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s513.6», "b", some 1⟩], quote := "Commission will review the request for" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s513_7 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s513.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s513.7», "", none⟩, rules := [{ kind := .power, who := "Chairman", what := "revoke debtor ability to participate in Indian gaming", cond := ["debtor inexcusably or willfully fails to pay"], quote := "Chairman of the Commission may revoke" }] }],
+    worded := [none] }
+
+noncomputable def c_s514_1 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.1», "", none⟩, rules := [{ kind := .duty, who := "gaming operation under Commission jurisdiction", what := "pay annual fees established by the Commission", quote := "shall pay to the Commission annual" },
+        { kind := .duty, who := "Commission", what := "adopt rates of fees by vote of at least two members", quote := "shall adopt the rates of fees" }] }],
+    worded := [none] }
+
+noncomputable def c_s514_10 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.10», "", none⟩, rules := [{ kind := .effect, who := "late submissions", what := "statements or payments over 90 days late constitute failure to pay", refs := [⟨UsLaw.Usc.T25.«s2717», "a/4", some 8⟩, ⟨UsLaw.Cfr.T25.«s573.4», "a/2", some 4⟩], quote := "Statements and/or fee payments over ninety" },
+        { kind := .effect, who := "failure to pay fees", what := "grounds for Chair revocation of approval of license, ordinance, resolution", refs := [⟨UsLaw.Usc.T25.«s2717», "a/4", some 8⟩], quote := "failure to pay fees shall be" },
+        { kind := .power, who := "Chair of the Commission", what := "issue notice of violation and temporary closure order", cond := ["failure to pay annual fee"], refs := [⟨UsLaw.Cfr.T25.«s573.4», "a/2", some 4⟩], quote := "Chair may issue a notice of" }] }],
+    worded := [none] }
+
+noncomputable def c_s514_11 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.11», "a", some 0⟩, rules := [{ kind := .right, who := "recipient", what := "appeal proposed late fee under subchapter H of this chapter", quote := "Proposed late fees assessed by the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.11», "b", some 1⟩, rules := [{ kind := .power, who := "Chair and recipient", what := "settle notice of late submission prior to notice of appeal", quote := "Chair and the recipient may agree" },
+        { kind := .duty, who := "Chair and recipient", what := "prepare and execute settlement agreement upon reaching settlement", cond := ["settlement is reached"], quote := "settlement agreement shall be prepared and" },
+        { kind := .effect, who := "recipient", what := "deemed to have waived further review upon settlement execution", exc := ["otherwise provided in settlement agreement"], quote := "recipient shall be deemed to have" },
+        { kind := .permission, who := "recipient", what := "contest proposed late fee before Commission under subchapter H", cond := ["absence of settlement"], quote := "recipient may contest the proposed late" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s514_12 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.12», "", none⟩, rules := [{ kind := .effect, who := "notice and proposed late fee", what := "become final order and final agency action if no appeal filed", cond := ["recipient fails to appeal"], quote := "notice and the proposed late fee" }] }],
+    worded := [none] }
+
+noncomputable def c_s514_13 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.13», "a", some 0⟩, rules := [{ kind := .duty, who := "assessed person or entity", what := "pay late fees assessed under this part", quote := "Late fees assessed under this part" },
+        { kind := .prohibition, who := "assessed person or entity", what := "treat late fee as operating expense of gaming operation", quote := "shall not be treated as an" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.13», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "transfer late fee paid under this subchapter to U.S. Treasury", quote := "Commission shall transfer the late fee" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.13», "c", some 2⟩, rules := [{ kind := .effect, who := "unpaid amounts", what := "interest assessed at rates established by Secretary of the Treasury", quote := "Interest shall be assessed at rates" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s514_14 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.14», "a", some 0⟩, rules := [{ kind := .effect, who := "total fees imposed", what := "total fees imposed during fiscal year cannot exceed statutory maximum", quote := "total amount of all fees imposed" },
+        { kind := .duty, who := "Commission", what := "credit excess fees collected pro-rata against amounts otherwise due", quote := "Commission shall credit pro-rata any fees" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.14», "b", some 1⟩, rules := [{ kind := .effect, who := "unexpended fee revenue", what := "unexpended or uncommitted fee revenues remain available until expended", refs := [⟨UsLaw.Cfr.T25.«s514.2», "", none⟩], quote := "such funds shall remain available until" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s514_15 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.15», "", none⟩, rules := [{ kind := .permission, who := "tribes", what := "submit fingerprint cards to Commission for FBI processing", quote := "Tribes may submit fingerprint cards to" },
+        { kind := .power, who := "Commission", what := "charge fee to process fingerprint cards for tribes", quote := "Commission may charge a fee to" }] }],
+    worded := [none] }
+
+noncomputable def c_s514_16 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.16», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "review costs annually and adopt fingerprint fee by November 1st", when := "by November 1st each year", quote := "Commission shall review annually the costs" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.16», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "publish fingerprint processing fee in Federal Register notice", quote := "Commission shall publish the fingerprint processing" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.16», "c", some 2⟩, rules := [{ kind := .effect, who := "fingerprint processing fee", what := "based on FBI fees and Commission operational costs", quote := "fingerprint processing fee shall be based" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s514_17 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.17», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "bill fingerprint card processing fees monthly to each tribe", quote := "Fees for processing fingerprint cards will" },
+        { kind := .duty, who := "tribe", what := "pay amount billed within 45 days of bill date", when := "within 45 days of date", quote := "Tribes shall pay the amount billed" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.17», "b", some 1⟩, rules := [{ kind := .power, who := "Chair of the Commission", what := "suspend fingerprint card processing for tribe with bill overdue >45 days", cond := ["bill unpaid for >45 days"], amt := "> 45 days", quote := "Chair may suspend fingerprint card processing" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.17», "c", some 2⟩, rules := [{ kind := .procedure, who := "sender", what := "send remittances and communications by Federal Register notice methods", quote := "Remittances and other communications about fingerprint" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s514_2 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "adopt rates of fees no later than November 1st annually", when := "by November 1st each year", quote := "shall adopt the rates of fees no" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.2», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "publish rates of fees in Federal Register notice", quote := "shall publish the rates of fees in" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s514_3 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "fee rate", what := "at most 2.5% of first $1,500,000 assessable gross revenues", amt := "2.5% of first $1,500,000", quote := "No more than 2.5% of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.3», "a/2", some 2⟩, rules := [{ kind := .effect, who := "fee rate", what := "at most 5% of excess over first $1,500,000", amt := "5% of excess over $1,500,000", quote := "No more than 5% of amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.3», "b", some 3⟩, rules := [{ kind := .effect, who := "fee rate", what := "at most 0.25% on class II assessable gross revenues", cond := ["tribe has certificate of self-regulation"], amt := "0.25%", quote := "shall be no more than 0.25%" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.3», "c", some 4⟩, rules := [{ kind := .effect, who := "total fees", what := "total fees imposed shall not exceed 0.08% gross gaming revenues", amt := "0.08%", scope := "during any fiscal year", quote := "shall not exceed 0.08% of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s514_4 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.4», "a", some 0⟩, rules := [{ kind := .procedure, who := "gaming operation", what := "compute annual fees using recent adopted rates and assessed revenues", refs := [⟨UsLaw.Cfr.T25.«s514.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s514.4», "a/2", some 2⟩], quote := "amount of annual fees owed shall" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.4», "b", some 3⟩, rules := [{ kind := .definition, who := "Assessed fiscal year", what := "gaming operation's fiscal year ending prior to fee adoption year", quote := "Assessed fiscal year means the gaming" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.4», "c", some 4⟩, rules := [{ kind := .definition, who := "assessable gross revenues", what := "wagers plus entries less prizes, promotional credits, and structure allowance", quote := "assessable gross revenues for each gaming" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.4», "d", some 5⟩, rules := [{ kind := .definition, who := "Tier 1 assessable gross revenues", what := "first $1,500,000 of assessable gross revenues from gaming operation", amt := "$1,500,000", quote := "Tier 1 assessable gross revenues are" },
+        { kind := .definition, who := "Tier 2 assessable gross revenues", what := "amounts in excess of first $1,500,000 of assessable gross revenues", amt := "> $1,500,000", quote := "Tier 2 assessable gross revenues are" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.4», "e", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.4», "e/1", some 7⟩, rules := [{ kind := .effect, who := "allowance for capital expenditures", what := "at most 5% full-year structure cost plus 2.5% partial-year cost", amt := "<= 5% and 2.5%", quote := "An amount not to exceed 5%" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.4», "e/2", some 8⟩, rules := [{ kind := .effect, who := "allowance for capital expenditures", what := "at most 10% of depreciation expenses for assessed fiscal year", amt := "<= 10%", quote := "An amount not to exceed 10%" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.4», "f", some 9⟩, rules := [{ kind := .duty, who := "gaming operation", what := "use generally accepted accounting principles", exc := ["otherwise provided by regulation"], quote := "generally accepted accounting principles shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s514_5 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.5», "a", some 0⟩, rules := [{ kind := .effect, who := "annual fees", what := "payable to the Commission quarterly, optionally in full in first payment", quote := "Annual fees are payable to the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.5», "b", some 1⟩, rules := [{ kind := .duty, who := "gaming operation", what := "calculate, remit fees with quarterly statement at 3, 6, 9, 12 months", when := "3, 6, 9, 12 months", refs := [⟨UsLaw.Cfr.T25.«s514.6», "", none⟩], quote := "Each gaming operation shall calculate the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s514_6 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.6», "a", some 0⟩, rules := [{ kind := .duty, who := "gaming operation", what := "file quarterly statements showing assessable gross revenues for assessed fiscal year", quote := "Each gaming operation shall file with" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.6», "b", some 1⟩, rules := [{ kind := .duty, who := "quarterly statement", what := "show amounts by game type and deductions for prizes and structures", quote := "These statements shall show the amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.6», "c", some 2⟩, rules := [{ kind := .duty, who := "quarterly statement", what := "identify contact individuals including telephone number and email address", quote := "quarterly statements shall identify an individual" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.6», "d", some 3⟩, rules := [{ kind := .procedure, who := "gaming operation", what := "compute fees payable according to specified calculation steps", refs := [⟨UsLaw.Cfr.T25.«s514.6», "d/1", some 4⟩, ⟨UsLaw.Cfr.T25.«s514.6», "d/2", some 5⟩, ⟨UsLaw.Cfr.T25.«s514.6», "d/3", some 6⟩, ⟨UsLaw.Cfr.T25.«s514.6», "d/4", some 7⟩, ⟨UsLaw.Cfr.T25.«s514.6», "d/5", some 8⟩, ⟨UsLaw.Cfr.T25.«s514.6», "d/6", some 9⟩], quote := "Each quarterly statement shall include the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.6», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.6», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.6», "d/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.6», "d/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.6», "d/5", some 8⟩, rules := [{ kind := .duty, who := "gaming operation", what := "provide detailed justification for adjustment for prior amounts and credits", quote := "gaming operation shall provide a detailed" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.6», "d/6", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.6», "e", some 10⟩, rules := [{ kind := .duty, who := "quarterly statement", what := "be reconciled with audited or reviewed financial statements for each location", quote := "quarterly statements must be reconciled with" },
+        { kind := .duty, who := "tribe", what := "make reconciliations available upon request of authorized Commission representative", quote := "reconciliations must be made available upon" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s514_7 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.7», "a", some 0⟩, rules := [{ kind := .duty, who := "gaming operation", what := "notify Commission of fiscal year change within 30 days", when := "within 30 days", quote := "shall notify the Commission of the" },
+        { kind := .power, who := "Commission", what := "request fees and statements for transitional period", quote := "Commission may request that the gaming" },
+        { kind := .duty, who := "gaming operation", what := "submit requested fees and statements within 90 days of request", when := "within 90 days of request", quote := "submission must be sent to the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.7», "b", some 1⟩, rules := [{ kind := .duty, who := "gaming operation", what := "notify Commission within 30 days of ceasing operations", when := "within 30 days", quote := "shall notify the Commission within (30)" },
+        { kind := .power, who := "Commission", what := "request fees and statements for period up to cessation date", quote := "Commission may request that the gaming" },
+        { kind := .duty, who := "gaming operation", what := "submit requested cessation fees and statements within 90 days", when := "within 90 days of request", quote := "submission must be sent to the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s514_8 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.8», "", none⟩, rules := [{ kind := .procedure, who := "sender", what := "send remittances, statements, and fee communications by Federal Register notice methods", quote := "Remittances, quarterly statements, and other communications" }] }],
+    worded := [none] }
+
+noncomputable def c_s514_9 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s514.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s514.9», "a", some 0⟩, rules := [{ kind := .power, who := "Chair of the Commission", what := "issue notice specifying due date, days late, violations, actions, appeals", cond := ["late submission of fee or statement"], refs := [⟨UsLaw.Cfr.T25.«s514.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s514.9», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s514.9», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s514.9», "a/4", some 4⟩, ⟨UsLaw.Cfr.T25.«s514.9», "a/5", some 5⟩], quote := "Chair of the Commission may issue" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.9», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.9», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.9», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.9», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.9», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.9», "b", some 6⟩, rules := [{ kind := .permission, who := "notice recipient", what := "submit written information about notice to Chair within 15 days", when := "within 15 days of service", quote := "recipient may submit written information about" },
+        { kind := .duty, who := "Chair of the Commission", what := "consider submitted information and recipient's five-year filing history", quote := "Chair shall consider any information submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.9», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.9», "c/1", some 8⟩, rules := [{ kind := .power, who := "Chair of the Commission", what := "propose late fee up to 10% for 1-30 days late", amt := "<= 10%", refs := [⟨UsLaw.Cfr.T25.«s514.9», "a", some 0⟩], quote := "Chair may propose a late fee" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.9», "c/2", some 9⟩, rules := [{ kind := .power, who := "Chair of the Commission", what := "propose late fee up to 15% for 31-60 days late", amt := "<= 15%", refs := [⟨UsLaw.Cfr.T25.«s514.9», "a", some 0⟩], quote := "Chair may propose a late fee" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s514.9», "c/3", some 10⟩, rules := [{ kind := .power, who := "Chair of the Commission", what := "propose late fee up to 20% for 61-90 days late", amt := "<= 20%", refs := [⟨UsLaw.Cfr.T25.«s514.9», "a", some 0⟩], quote := "Chair may propose a late fee" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s515_1 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s515.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s515.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "implement Privacy Act of 1974 for systems of records", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "part contains the regulations the National" },
+        { kind := .duty, who := "Commission", what := "process Privacy Act access requests under FOIA and part 517", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Commission shall also process all Privacy" }] }],
+    worded := [none] }
+
+noncomputable def c_s515_10 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s515.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s515.10», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "charge record duplication fees under section 517.9", refs := [⟨UsLaw.Cfr.T25.«s517.9», "", none⟩], quote := "" },
+        { kind := .prohibition, who := "Commission", what := "charge search or review fee for any record", quote := "" },
+        { kind := .prohibition, who := "Commission", what := "charge cost of copy made for review or granting access", quote := "" },
+        { kind := .permission, who := "Commission", what := "charge fee sufficient to cover record duplication cost", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s515_11 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s515.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s515.11», "", none⟩, rules := [{ kind := .penalty, who := "person making false statement", what := "penalties prescribed in 18 USC 494 and 495", refs := [⟨UsLaw.Usc.T18.«s494», "", none⟩, ⟨UsLaw.Usc.T18.«s495», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s515_13 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s515.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s515.13», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.13», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Indian Gaming Individuals Records System", what := "exempt from 5 USC 552a(c)(3), (d), (e)(1) and (f)", refs := [⟨UsLaw.Cfr.T25.«s515.13», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s552a», "c/3", some 51⟩, ⟨UsLaw.Usc.T5.«s552a», "d", some 53⟩, ⟨UsLaw.Usc.T5.«s552a», "e/1", some 64⟩, ⟨UsLaw.Usc.T5.«s552a», "f", some 89⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.13», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Management Contract Individuals Record System", what := "exempt from 5 USC 552a(c)(3), (d), (e)(1) and (f)", refs := [⟨UsLaw.Cfr.T25.«s515.13», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s552a», "c/3", some 51⟩, ⟨UsLaw.Usc.T5.«s552a», "d", some 53⟩, ⟨UsLaw.Usc.T5.«s552a», "e/1", some 64⟩, ⟨UsLaw.Usc.T5.«s552a», "f", some 89⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.13», "b", some 3⟩, rules := [{ kind := .effect, who := "exemptions under paragraph (a)", what := "apply only to extent information subject to 5 USC 552a(k)(2)", refs := [⟨UsLaw.Cfr.T25.«s515.13», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s552a», "k/2", some 121⟩], quote := "" },
+        { kind := .power, who := "Commission", what := "waive applicable exemption", cond := ["compliance would not interfere with Commission licensing or suitability responsibilities"], refs := [⟨UsLaw.Cfr.T25.«s515.13», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.13», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.13», "c/1", some 5⟩, rules := [{ kind := .purpose, who := "Commission", what := "justification for exemption from 5 USC 552a(c)(3)", refs := [⟨UsLaw.Usc.T5.«s552a», "c/3", some 51⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.13», "c/2", some 6⟩, rules := [{ kind := .purpose, who := "Commission", what := "justification for exemption from 5 USC 552a(d), (e)(1), and (f)", refs := [⟨UsLaw.Usc.T5.«s552a», "d", some 53⟩, ⟨UsLaw.Usc.T5.«s552a», "e/1", some 64⟩, ⟨UsLaw.Usc.T5.«s552a», "f", some 89⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.13», "c/3", some 7⟩, rules := [{ kind := .purpose, who := "Commission", what := "justification for exemption from 5 USC 552a(d)(2)", refs := [⟨UsLaw.Usc.T5.«s552a», "d/2", some 55⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.13», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.13», "c/4/i", some 9⟩, rules := [{ kind := .purpose, who := "Commission", what := "justification regarding relevance in early stages of investigation", refs := [⟨UsLaw.Cfr.T25.«s515.13», "c/4", some 8⟩, ⟨UsLaw.Usc.T5.«s552a», "e/1", some 64⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.13», "c/4/ii", some 10⟩, rules := [{ kind := .purpose, who := "Commission", what := "justification regarding relevance assessment timing", refs := [⟨UsLaw.Cfr.T25.«s515.13», "c/4", some 8⟩, ⟨UsLaw.Usc.T5.«s552a», "e/1", some 64⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.13», "c/4/iii", some 11⟩, rules := [{ kind := .purpose, who := "Commission", what := "justification regarding receipt of violations under other agency jurisdiction", refs := [⟨UsLaw.Cfr.T25.«s515.13», "c/4", some 8⟩, ⟨UsLaw.Usc.T5.«s552a», "e/1", some 64⟩, ⟨UsLaw.Usc.T25.«s2716», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.13», "c/4/iv", some 12⟩, rules := [{ kind := .purpose, who := "Commission", what := "justification regarding evidence relevant to other Commission investigations", refs := [⟨UsLaw.Cfr.T25.«s515.13», "c/4", some 8⟩, ⟨UsLaw.Usc.T5.«s552a», "e/1", some 64⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s515_2 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s515.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s515.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Individual", what := "citizen of United States or alien lawfully admitted for permanent residence", quote := "Individual means a citizen of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Maintain", what := "store, collect, use, or disseminate", quote := "Maintain means store, collect, use, or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Record", what := "grouping of personal information maintained by Commission containing individual identifier", quote := "Record means any item, collection, or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.2», "d", some 3⟩, rules := [{ kind := .definition, who := "System of records", what := "records under Commission control retrieved by individual identifier", quote := "System of records means a group" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Routine use", what := "use of record for purpose compatible with collection purpose", quote := "Routine use means use of a" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Working day", what := "Federal workday excluding Saturdays, Sundays, or Federal holidays", quote := "Working day means a Federal workday" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s515_3 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s515.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s515.3», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "request access to Commission records about oneself", refs := [⟨UsLaw.Cfr.T25.«s515.3», "a", some 0⟩], quote := "Any individual may make a request" },
+        { kind := .procedure, who := "requester", what := "submit access request in person, by mail, or via email", quote := "request may be made in person" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.3», "b", some 1⟩, rules := [{ kind := .duty, who := "requester", what := "describe records sought with sufficient detail to locate system", quote := "Each request for access to records" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.3», "c", some 2⟩, rules := [{ kind := .duty, who := "requester", what := "state maximum fee willing to pay and send acknowledgment", quote := "Requests shall also include a statement" },
+        { kind := .effect, who := "request", what := "considered incomplete and administratively closed absent timely fee acknowledgment", quote := "Absent such an acknowledgment within the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.3», "d", some 3⟩, rules := [{ kind := .duty, who := "individual seeking access", what := "provide verification of identity under oath or notary", refs := [⟨UsLaw.Usc.T28.«s1746», "", none⟩], quote := "individual seeking access must provide verification" },
+        { kind := .permission, who := "requester", what := "include social security number to assist in record search", quote := "request may also, at the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.3», "e", some 4⟩, rules := [{ kind := .duty, who := "parent or guardian", what := "establish identity, parental or guardian relationship, and authority", refs := [⟨UsLaw.Cfr.T25.«s515.3», "e/1", some 5⟩, ⟨UsLaw.Cfr.T25.«s515.3», "e/2", some 6⟩, ⟨UsLaw.Cfr.T25.«s515.3», "e/3", some 7⟩, ⟨UsLaw.Cfr.T25.«s515.3», "e/4", some 8⟩, ⟨UsLaw.Cfr.T25.«s515.3», "d", some 3⟩], quote := "request must establish:" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.3», "e/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.3», "e/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.3», "e/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.3», "e/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.3», "f", some 9⟩, rules := [{ kind := .permission, who := "individual", what := "authorize third party to act as agent to receive records", refs := [⟨UsLaw.Cfr.T25.«s515.3», "d", some 3⟩], quote := "Any individual who desires to have" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.3», "g", some 10⟩, rules := [{ kind := .permission, who := "requester", what := "have person of own choosing accompany during in-person disclosure", quote := "may have a person of his" },
+        { kind := .duty, who := "requester", what := "authorize in writing record discussion in presence of accompanying person", cond := ["accompanied by another individual"], quote := "requester shall be required to authorize" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s515_4 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s515.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s515.4», "a", some 0⟩, rules := [{ kind := .effect, who := "Commission", what := "ordinarily includes records in possession as of date search begins", quote := "Commission ordinarily will include only records" },
+        { kind := .duty, who := "Privacy Act Officer", what := "inform requester of date if search cut-off date differs", cond := ["other date is used"], quote := "Privacy Act Officer shall inform the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.4», "b", some 1⟩, rules := [{ kind := .power, who := "Privacy Act Officer", what := "make initial determinations to grant or deny access to records", quote := "Privacy Act Officer shall make initial" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.4», "c", some 2⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "determine if another federal agency is better able to decide exemption", quote := "Privacy Act Officer shall determine whether" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.4», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "respond after consulting with best-suited or interested agency", cond := ["Commission not best able"], quote := "Respond to the request regarding that" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.4», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "refer request response responsibility to better-suited or originating agency", cond := ["Commission not best able"], quote := "Refer the responsibility for responding to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.4», "d", some 5⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "ordinarily notify requester of referral details upon referral", quote := "Privacy Act Officer refers all or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s515_5 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s515.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s515.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "ordinarily send acknowledgement letter within 20 working days of receipt", when := "within 20 working days", refs := [⟨UsLaw.Cfr.T25.«s515.9», "", none⟩], quote := "Privacy Act Officer ordinarily shall, within" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "notify requester in writing upon granting access in whole/part", refs := [⟨UsLaw.Cfr.T25.«s515.9», "", none⟩], quote := "shall notify the requester in writing" },
+        { kind := .duty, who := "Privacy Act Officer", what := "promptly disclose records upon payment of applicable fee", refs := [⟨UsLaw.Cfr.T25.«s515.9», "", none⟩], quote := "disclose records to the requester promptly" },
+        { kind := .duty, who := "Privacy Act Officer", what := "directly disclose in-person records with written record of grant", cond := ["request is made in person"], quote := "disclose the records to the requester" },
+        { kind := .duty, who := "requester", what := "authorize in writing record discussion if accompanied by another individual", cond := ["accompanied by another individual"], quote := "requester shall be required to authorize" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.5», "c", some 2⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "notify requester in writing of adverse access determination", refs := [⟨UsLaw.Cfr.T25.«s515.5», "c/1", some 3⟩, ⟨UsLaw.Cfr.T25.«s515.5», "c/2", some 4⟩, ⟨UsLaw.Cfr.T25.«s515.5», "c/3", some 5⟩, ⟨UsLaw.Cfr.T25.«s515.7», "", none⟩], quote := "shall notify the requester of that" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.5», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.5», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.5», "c/3", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s515_6 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s515.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s515.6», "a", some 0⟩, rules := [{ kind := .permission, who := "individual", what := "request amendment or correction to Commission record", refs := [⟨UsLaw.Cfr.T25.«s515.3», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.6», "b", some 1⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "acknowledge receipt and notify if granted or denied", when := "not later than 10 working days after receipt", quote := "" },
+        { kind := .duty, who := "Privacy Act Officer", what := "describe amendment and advise of right to copy", cond := ["request is granted in whole or in part"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.6», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "send signed letter stating reason for denial", cond := ["request is denied in whole or in part"], refs := [⟨UsLaw.Cfr.T25.«s515.6», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.6», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "state procedure for appeal under paragraph (c)", cond := ["request is denied in whole or in part"], refs := [⟨UsLaw.Cfr.T25.«s515.6», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s515.6», "c", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.6», "c", some 4⟩, rules := [{ kind := .permission, who := "requester", what := "appeal denial of request for amendment or correction", refs := [⟨UsLaw.Cfr.T25.«s515.7», "", none⟩], quote := "" },
+        { kind := .duty, who := "Commission", what := "advise requester of right to file disagreement and judicial review", cond := ["appeal is denied"], refs := [⟨UsLaw.Cfr.T25.«s515.6», "d", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.6», "d", some 5⟩, rules := [{ kind := .right, who := "requester", what := "file Statement of Disagreement stating reasons for disagreeing", cond := ["appeal is denied in whole or in part"], quote := "" },
+        { kind := .procedure, who := "requester", what := "submit concise Statement of Disagreement identifying disputed parts", quote := "" },
+        { kind := .duty, who := "Commission", what := "place Statement in system and mark disputed record", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.6», "e", some 6⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "notify prior recipients that record was amended or corrected", when := "within 30 working days of amendment or correction", quote := "" },
+        { kind := .duty, who := "Commission", what := "append Statement of Disagreement whenever record is disclosed", cond := ["Statement of Disagreement was filed"], quote := "" },
+        { kind := .permission, who := "Commission", what := "append concise statement of reasons for denying amendment request", cond := ["Statement of Disagreement was filed"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.6», "f", some 7⟩, rules := [{ kind := .effect, who := "records listed in 515.13", what := "exempt from amendment or correction", refs := [⟨UsLaw.Cfr.T25.«s515.13», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s515_7 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s515.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s515.7», "a", some 0⟩, rules := [{ kind := .definition, who := "adverse determination", what := "withholding, nonexistence, non-subject status, non-amendment, accounting denial, fee dispute, or expedited denial", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.7», "b", some 1⟩, rules := [{ kind := .permission, who := "requester", what := "file written notice of appeal", cond := ["Privacy Act Officer issues adverse determination"], refs := [⟨UsLaw.Cfr.T25.«s515.3», "", none⟩], quote := "" },
+        { kind := .procedure, who := "requester", what := "submit appeal with required attachments and markings within 90 days", when := "no later than 90 calendar days after letter date", refs := [⟨UsLaw.Cfr.T25.«s515.3», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.7», "c", some 2⟩, rules := [{ kind := .duty, who := "Privacy Act Appeals Officer", what := "decide appeal in writing within 20 working days", when := "within 20 working days of receipt", quote := "" },
+        { kind := .power, who := "Privacy Act Appeals Officer", what := "extend 20 working day period", cond := ["good cause shown"], quote := "" },
+        { kind := .duty, who := "Privacy Act Appeals Officer", what := "promptly notify requester of extension and anticipated date", cond := ["extension is taken"], quote := "" },
+        { kind := .duty, who := "Privacy Act Appeals Officer", what := "state reasons and exemptions applied when affirming adverse determination", cond := ["affirming adverse determination in whole or part"], quote := "" },
+        { kind := .duty, who := "Privacy Act Appeals Officer", what := "notify requester in writing and reprocess request", cond := ["adverse determination reversed or modified"], quote := "" },
+        { kind := .duty, who := "Privacy Act Appeals Officer", what := "advise requester of right to institute civil action", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.7», "d", some 3⟩, rules := [{ kind := .duty, who := "requester", what := "appeal adverse determination under this section before civil action", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s515_8 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s515.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s515.8», "a", some 0⟩, rules := [{ kind := .permission, who := "individual", what := "request accounting of Commission disclosures of individual's record", exc := ["exception in paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T25.«s515.8», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s515.3», "", none⟩], quote := "" },
+        { kind := .procedure, who := "individual", what := "identify record and submit request in writing to Privacy Act Officer", refs := [⟨UsLaw.Cfr.T25.«s515.3», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.8», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.8», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "Commission", what := "need not provide accounting for intra-agency need or FOIA disclosures", refs := [⟨UsLaw.Cfr.T25.«s515.8», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.8», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "Commission", what := "need not provide accounting for authorized law enforcement disclosures", refs := [⟨UsLaw.Cfr.T25.«s515.8», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.8», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "Commission", what := "need not provide accounting for exempt law enforcement systems disclosures", refs := [⟨UsLaw.Cfr.T25.«s515.8», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.8», "c", some 5⟩, rules := [{ kind := .permission, who := "requester", what := "appeal denial of accounting request", refs := [⟨UsLaw.Cfr.T25.«s515.7», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.8», "d", some 6⟩, rules := [{ kind := .duty, who := "Commission", what := "retain accountings for at least five years or life of record", amt := "at least 5 years", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s515_9 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s515.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s515.9», "a", some 0⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "make reasonable efforts to provide notice of court-ordered disclosure", exc := ["disclosure from exempt criminal law enforcement system"], quote := "" },
+        { kind := .procedure, who := "Privacy Act Officer", what := "mail notice with order copy and info description to last address", exc := ["disclosure from exempt criminal law enforcement system"], when := "reasonable time after receipt, or after public", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s515.9», "b", some 1⟩, rules := [{ kind := .duty, who := "Privacy Act Officer", what := "notify individual of emergency disclosure affecting health or safety", when := "within a reasonable time", quote := "" },
+        { kind := .procedure, who := "Privacy Act Officer", what := "mail notice to last known address detailing disclosure facts", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s516_1 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s516.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s516.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "National Indian Gaming Commission", what := "promulgate regulations regarding release of information and testimony in litigation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s516.1», "b", some 1⟩, rules := [{ kind := .effect, who := "this part", what := "applies to litigation-related requests for testimony, statements, or documents", exc := ["document requests covered by parts 515 and 517"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s516.1», "c", some 2⟩, rules := [{ kind := .effect, who := "this part", what := "applies to Commissioners, employees, former Commissioners, and former employees", cond := ["request seeks official information or documents"], quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s516_2 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s516.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s516.2», "a", some 0⟩, rules := [{ kind := .prohibition, who := "covered person", what := "provide testimony, make statement, or submit to interview", exc := ["authorized by Chairman or General Counsel"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s516.2», "b", some 1⟩, rules := [{ kind := .duty, who := "covered person served with subpoena", what := "appear and respectfully decline to testify", exc := ["authorized by Chairman or General Counsel"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s516.2», "c", some 2⟩, rules := [{ kind := .permission, who := "person desiring testimony", what := "make written verified request to Chairman", quote := "" },
+        { kind := .exemption, who := "official of federal, state, or tribal entity", what := "need not verify request by oath", cond := ["acting in official capacity"], quote := "" },
+        { kind := .power, who := "Chairman or General Counsel", what := "grant request for statement or testimony", cond := ["determined to be in public interest"], quote := "" },
+        { kind := .power, who := "Chairman or General Counsel", what := "authorize or designate covered persons to appear and testify", cond := ["request for statement or testimony is granted"], quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s516_3 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s516.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s516.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "person handling records request", what := "handle requests pursuant to parts 515 and 517", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s516.3», "b", some 1⟩, rules := [{ kind := .duty, who := "covered person served with subpoena duces tecum", what := "forward subpoena to General Counsel", quote := "" },
+        { kind := .duty, who := "covered person commanded to appear", what := "decline to produce record and state Chairman or Counsel determines", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s516_4 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s516.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s516.4», "a", some 0⟩, rules := [{ kind := .power, who := "records custodian", what := "certify authenticity of copies of records to be released", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s516.4», "b", some 1⟩, rules := [{ kind := .procedure, who := "requester", what := "send certification or authentication request to designated NIGC address", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s517_1 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s517.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s517.1», "", none⟩, rules := [{ kind := .purpose, who := "National Indian Gaming Commission", what := "implement Freedom of Information Act procedures", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" },
+        { kind := .procedure, who := "Commission", what := "process individual records requests under Privacy Act and FOIA regulations", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s517_2 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s517.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s517.2», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "make maintained records available for public inspection and copying", scope := "90 K Street NE, Suite 200, Washington, DC 20002", quote := "" },
+        { kind := .duty, who := "Commission", what := "make reading room records created on or after Nov 1, 1996 available electronically", when := "created on or after November 1, 1996", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s517_3 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s517.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s517.3», "a", some 0⟩, rules := [{ kind := .definition, who := "commercial use requester", what := "requester seeking information furthering commercial, trade, or profit interests", quote := "" },
+        { kind := .duty, who := "FOIA Officer", what := "determine use and contact requester for clarification when use unclear", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.3», "b", some 1⟩, rules := [{ kind := .definition, who := "confidential commercial information", what := "records or info from submitter arguably exempt under FOIA Exemption 4", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.3», "c", some 2⟩, rules := [{ kind := .definition, who := "direct costs", what := "actual expenditures incurred in searching, duplicating, and reviewing records", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.3», "d", some 3⟩, rules := [{ kind := .definition, who := "duplication", what := "process of making copy of record necessary to respond to request", quote := "" },
+        { kind := .duty, who := "Commission", what := "provide copies in reasonably usable form", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.3», "e", some 4⟩, rules := [{ kind := .definition, who := "educational institution", what := "preschool, school, or institute operating scholarly research program", quote := "" },
+        { kind := .procedure, who := "requester", what := "demonstrate request authorized by qualifying institution for non-commercial scholarly research", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Freedom of Information Act Officer", what := "person designated by Chairman to administer FOIA", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.3», "g", some 6⟩, rules := [{ kind := .definition, who := "non-commercial scientific institution", what := "non-commercial institution operated solely for non-promotional scientific research", refs := [⟨UsLaw.Cfr.T25.«s517.3», "a", some 0⟩], quote := "" },
+        { kind := .procedure, who := "requester", what := "show request authorized by qualifying institution for non-commercial scholarly research", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.3», "h", some 7⟩, rules := [{ kind := .definition, who := "record", what := "agency record created or obtained and under control at FOIA request", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.3», "i", some 8⟩, rules := [{ kind := .definition, who := "representative of the news media", what := "person or entity gathering news, editing raw materials, and distributing work", quote := "" },
+        { kind := .definition, who := "news", what := "information about current events or of current public interest", quote := "" },
+        { kind := .procedure, who := "freelance journalist", what := "demonstrate publication contract or past publication record", quote := "" },
+        { kind := .effect, who := "request supporting news-dissemination", what := "not considered commercial use", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.3», "j", some 9⟩, rules := [{ kind := .definition, who := "requester", what := "any non-Federal-agency person or entity requesting access to Commission records", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.3», "k", some 10⟩, rules := [{ kind := .definition, who := "review", what := "process of examining and processing record regarding FOIA Exemptions", refs := [⟨UsLaw.Cfr.T25.«s517.7», "c", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.3», "l", some 11⟩, rules := [{ kind := .definition, who := "search", what := "time spent looking for and retrieving responsive material", quote := "" },
+        { kind := .duty, who := "FOIA Officer", what := "ensure searches conducted in most efficient and least expensive manner", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.3», "m", some 12⟩, rules := [{ kind := .definition, who := "submitter", what := "person or entity providing information directly or indirectly to Commission", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.3», "n", some 13⟩, rules := [{ kind := .definition, who := "working day", what := "Federal workday excluding Saturdays, Sundays, or Federal holidays", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s517_4 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s517.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s517.4», "a", some 0⟩, rules := [{ kind := .procedure, who := "requester", what := "make FOIA request in writing", quote := "must be in writing" },
+        { kind := .permission, who := "requester", what := "mail, drop off in person, or fax request", quote := "may be mailed, dropped off" },
+        { kind := .permission, who := "requester", what := "submit request via email or Commission website", quote := "may also be sent via electronic mail" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.4», "b", some 1⟩, rules := [{ kind := .duty, who := "requester", what := "provide verification of identity", cond := ["making request about himself or herself"], refs := [⟨UsLaw.Cfr.T25.«s515.3», "", none⟩], quote := "must provide verification of identity" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.4», "c", some 2⟩, rules := [{ kind := .permission, who := "requester", what := "submit authorization, declaration, or proof of death", cond := ["making request for records about another individual"], refs := [⟨UsLaw.Usc.T28.«s1746», "", none⟩], quote := "may receive greater access by submitting" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.4», "d", some 3⟩, rules := [{ kind := .duty, who := "requester", what := "describe records with as much specificity as possible", quote := "shall describe the records requested" },
+        { kind := .permission, who := "requester", what := "contact FOIA contact or Liaison to discuss records", quote := "may contact the Commission's FOIA contact" },
+        { kind := .duty, who := "FOIA Officer", what := "inform requester of needed info or insufficiency", cond := ["records not reasonably described"], quote := "must inform the requester of what additional" },
+        { kind := .permission, who := "requester", what := "discuss modified request with FOIA contact or Liaison", quote := "may discuss their request with" },
+        { kind := .effect, who := "NIGC", what := "agency response to request may be delayed", cond := ["request does not reasonably describe records"], quote := "response to the request may be delayed" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.4», "e", some 4⟩, rules := [{ kind := .duty, who := "requester", what := "include maximum fee willingness or fee waiver request", quote := "Requests shall also include a statement" },
+        { kind := .duty, who := "requester", what := "include justification for fee waiver or reduction", cond := ["requesting fee waiver or reduction"], refs := [⟨UsLaw.Cfr.T25.«s517.9», "c", some 7⟩], quote := "must include justification for such waiver" },
+        { kind := .duty, who := "NIGC", what := "notify requester of fee waiver denial and assessment", cond := ["request for fee waiver is denied"], quote := "will be notified of this decision" },
+        { kind := .duty, who := "requester", what := "send acknowledgment indicating willingness to pay fees", cond := ["fee waiver denied"], quote := "must send an acknowledgment to the" },
+        { kind := .effect, who := "NIGC", what := "request considered incomplete, work stopped, and administratively closed", exc := ["timely acknowledgment sent"], quote := "will be considered incomplete, no further" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.4», "f", some 5⟩, rules := [{ kind := .permission, who := "requester", what := "specify preferred form or format for records sought", quote := "may specify their preferred form" },
+        { kind := .duty, who := "Commission", what := "accommodate form or format requests", cond := ["record is readily reproducible in that format"], quote := "will accommodate such requests where" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.4», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.4», "g/1", some 7⟩, rules := [{ kind := .exemption, who := "Commission", what := "need not compile or create records for request", quote := "does not require the Commission to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.4», "g/2", some 8⟩, rules := [{ kind := .exemption, who := "Commission", what := "need not provide records not yet in existence", quote := "Provide records not yet in existence" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.4», "g/3", some 9⟩, rules := [{ kind := .exemption, who := "Commission", what := "need not restore destroyed or disposed records", quote := "Restore records destroyed or otherwise disposed" },
+        { kind := .duty, who := "FOIA Officer", what := "notify requester that records were destroyed or disposed", cond := ["requested records destroyed or disposed of"], quote := "must notify the requester that the requested" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s517_5 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s517.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s517.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "Commission", what := "include records in possession on search commencement date", quote := "ordinarily will include only records in its" },
+        { kind := .duty, who := "FOIA Officer", what := "inform requester of search cutoff date", cond := ["other date than search start used"], quote := "shall inform the requester of that date" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.5», "b", some 1⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "make initial determinations to grant or deny requests", quote := "shall make initial determinations either to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.5», "c", some 2⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "notify requester in writing and provide copies", cond := ["records determined to be available"], quote := "shall notify the requester in writing" },
+        { kind := .duty, who := "FOIA Officer", what := "mark disclosed records with exemption and withheld amount", exc := ["marking harms interest protected by exemption"], quote := "shall be marked or annotated to show" },
+        { kind := .duty, who := "FOIA Officer", what := "disclose all reasonably segregable nonexempt material", cond := ["record contains exempted and nonexempt material"], quote := "all reasonable segregable material shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.5», "d", some 3⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "notify requester of adverse determination in writing", cond := ["adverse determination made"], quote := "must notify the requester of that adverse" },
+        { kind := .definition, who := "adverse determinations", what := "adverse determinations include enumerated denial categories", quote := "Adverse determinations include decisions that" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.5», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.5», "e/1", some 5⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "include brief statement of reasons and applied exemptions", exc := ["doing so harms protected interest"], scope := "adverse determination", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.5», "e/2", some 6⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "include estimate of volume of withheld records", exc := ["volume marked or estimate harms protected interest"], scope := "adverse determination", quote := "An estimate of the volume of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.5», "e/3", some 7⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "include statement of appeal right and requirements", scope := "adverse determination", refs := [⟨UsLaw.Cfr.T25.«s517.8», "", none⟩], quote := "statement that the adverse determination may" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.5», "e/4", some 8⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "include statement of liaison assistance and OGIS services", scope := "adverse determination", quote := "statement notifying the requester of the assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.5», "f", some 9⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "proceed by consultation, referral, or coordination", cond := ["another agency better able to determine exemption"], quote := "must proceed in one of the following" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.5», "f/1", some 10⟩, rules := [{ kind := .procedure, who := "FOIA Officer", what := "consult with interested agency before making release determination", cond := ["records contain other agency information"], quote := "should typically consult with that other" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.5», "f/2/i", some 12⟩, rules := [{ kind := .procedure, who := "FOIA Officer", what := "refer response responsibility to best able agency", exc := ["jointly agreed to handle as consultation"], quote := "should typically refer the responsibility for" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.5», "f/2/ii", some 13⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "document referral, keep copy, and notify requester", cond := ["responsibility referred to another agency"], quote := "must document the referral, maintain a copy" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.5», "f/2/iii", some 14⟩, rules := [{ kind := .duty, who := "agency receiving referral", what := "make disclosure determination and respond directly to requester", quote := "shall make a disclosure determination and respond" },
+        { kind := .effect, who := "requester", what := "referral confers no adverse determination or appeal rights", quote := "referral of a record is not an" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.5», "f/3", some 15⟩, rules := [{ kind := .procedure, who := "FOIA Officer", what := "coordinate with originating agency instead of referral", cond := ["referral identity disclosure could harm protected interest"], quote := "should coordinate with the originating agency to" },
+        { kind := .procedure, who := "FOIA Officer", what := "convey release determination to requester after coordination", quote := "should then convey the determination as to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s517_6 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s517.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s517.6», "a", some 0⟩, rules := [{ kind := .procedure, who := "FOIA Officer", what := "respond to requests according to order of receipt", quote := "ordinarily shall respond to requests according" },
+        { kind := .procedure, who := "requester", what := "timelines commence upon receipt by designated HQ office", refs := [⟨UsLaw.Cfr.T25.«s517.4», "a", some 0⟩], quote := "timelines will commence on the date that" },
+        { kind := .procedure, who := "requester", what := "misdirected request response time commences upon receipt", when := "at most 10 working days", quote := "no later than 10 working days" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.6», "b/1", some 2⟩, rules := [{ kind := .power, who := "FOIA Officer", what := "use multi-track processing in responding to requests", quote := "may use multi-track processing in responding" },
+        { kind := .definition, who := "Multi-track processing", what := "placing simple requests in one track, complex in others", quote := "Multi-track processing means placing simple requests" },
+        { kind := .procedure, who := "FOIA Officer", what := "process requests in either track first-in first-out", quote := "processed on a first-in/first-out basis" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.6», "b/2", some 3⟩, rules := [{ kind := .permission, who := "FOIA Officer", what := "provide slower track requesters opportunity to limit scope", quote := "may provide requesters in its slower" },
+        { kind := .duty, who := "FOIA Officer", what := "advise requester of Public Liaison and OGIS services", cond := ["providing opportunity to limit scope"], quote := "shall also advise the requester of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.6», "c/1", some 5⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "make initial determination and notify requester", when := "within 20 working days after receipt", quote := "notify the requester within twenty (20)" },
+        { kind := .duty, who := "FOIA Officer", what := "promptly notify requester of extension and reasons", cond := ["extension necessary due to unusual circumstances"], quote := "shall promptly notify the requester of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.6», "c/1/i", some 6⟩, rules := [{ kind := .definition, who := "Unusual circumstances", what := "need to search field facilities or separate establishments", quote := "need to search for and collect the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.6», "c/1/ii", some 7⟩, rules := [{ kind := .definition, who := "Unusual circumstances", what := "need to search and examine voluminous records", quote := "need to search for, collect, and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.6», "c/1/iii", some 8⟩, rules := [{ kind := .definition, who := "Unusual circumstances", what := "need for consultation with another interested agency", quote := "need for consultation with another agency having" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.6», "c/2", some 9⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "notify requester of delay reasons and estimated date", cond := ["initial determination cannot be reached within limits"], refs := [⟨UsLaw.Cfr.T25.«s517.6», "c/1", some 5⟩], quote := "shall notify the requester of the reasons" },
+        { kind := .right, who := "requester", what := "modify request or arrange alternative time frame", cond := ["determination delayed beyond time limits"], quote := "will then have the opportunity to modify" },
+        { kind := .duty, who := "FOIA Officer", what := "advise requester of Public Liaison and OGIS services", cond := ["determination cannot be reached within limits"], quote := "shall advise the requester of the availability" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.6», "c/3", some 10⟩, rules := [{ kind := .right, who := "requester", what := "appeal action to FOIA Appeals Officer", cond := ["no determination made at end of period"], refs := [⟨UsLaw.Cfr.T25.«s517.6», "c/1", some 5⟩], quote := "requester may appeal the action to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.6», "d/1", some 12⟩, rules := [{ kind := .right, who := "requester", what := "request expedited processing at any time", quote := "may make a request for expedited processing" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.6», "d/2", some 13⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "determine whether to grant expedited processing", when := "within 10 calendar days of receipt", quote := "must determine whether to grant the request" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.6», "d/2/i", some 14⟩, rules := [{ kind := .effect, who := "requester", what := "qualifies for expedited processing", cond := ["failure could threaten life or physical safety"], quote := "could reasonably be expected to pose" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.6», "d/2/ii", some 15⟩, rules := [{ kind := .effect, who := "requester", what := "qualifies for expedited processing", cond := ["primarily engaged in information dissemination and urgency"], quote := "primarily engaged in disseminating information and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.6», "d/3", some 16⟩, rules := [{ kind := .duty, who := "requester", what := "submit certified detailed statement explaining basis for expediting", exc := ["FOIA Officer waives formal certification requirement"], quote := "must submit a statement, certified to" },
+        { kind := .power, who := "FOIA Officer", what := "waive formal certification requirement for expedited processing", quote := "FOIA Officer may waive the formal" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.6», "d/4", some 17⟩, rules := [{ kind := .duty, who := "FOIA Appeals Officer", what := "give expeditious consideration to expedited processing appeals", quote := "will be given expeditious consideration" },
+        { kind := .right, who := "requester", what := "obtain judicial review if denial of expediting upheld", cond := ["denial upheld by FOIA Appeals Officer"], quote := "decision is immediately subject to judicial" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s517_7 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s517.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s517.7», "a", some 0⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "provide submitter prompt notice of request or appeal", cond := ["Commission may be required to disclose information"], quote := "shall, to the extent permitted by law," },
+        { kind := .duty, who := "FOIA Officer", what := "notify requester of notice and opportunity to object", quote := "shall also notify the requester that notice" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.7», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "provide notice to submitter", cond := ["information designated by submitter as confidential"], quote := "Notice shall be given to a submitter" },
+        { kind := .duty, who := "submitter", what := "use good faith efforts to designate protected portions", quote := "shall use good faith efforts to designate" },
+        { kind := .effect, who := "submitter", what := "designation deemed expired ten years after submission date", exc := ["requester provides reasonable justification for longer period"], quote := "deemed to have expired ten years after" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.7», "b/2", some 3⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "provide notice to submitter", cond := ["reason to believe info protected under Exemption 4"], quote := "has reason to believe that the information" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.7», "c", some 4⟩, rules := [{ kind := .power, who := "FOIA Officer", what := "provide submitter notice and opportunity to object", cond := ["reason to believe info protected under other exemption"], quote := "FOIA Officer may, in his or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.7», "d", some 5⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "afford submitter reasonable time to submit written objection", quote := "shall afford a submitter a reasonable period" },
+        { kind := .duty, who := "submitter", what := "specify grounds and demonstrate confidential commercial status", scope := "objection statement", quote := "statement shall specify all grounds for withholding" },
+        { kind := .effect, who := "submitter", what := "deemed to have no objection to disclosure", cond := ["submitter fails to respond in specified time"], quote := "will be considered to have no objection" },
+        { kind := .prohibition, who := "FOIA Officer", what := "must not consider submitter information received after decision", quote := "received after the disclosure decision has been" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.7», "e", some 6⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "consider submitter objections and nondisclosure grounds", quote := "shall carefully consider a submitter's objections" },
+        { kind := .duty, who := "FOIA Officer", what := "provide submitter written notice of intent to disclose", cond := ["disclosure determined appropriate"], when := "reasonable days prior to disclosure", quote := "provide the submitter with written notice" },
+        { kind := .duty, who := "FOIA Officer", what := "notify requester that requested records will be available", cond := ["disclosure determined appropriate"], quote := "shall also notify the requester that the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.7», "f", some 7⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "promptly notify submitter of lawsuit seeking disclosure", cond := ["requester files lawsuit to compel disclosure"], quote := "shall promptly notify the submitter of" },
+        { kind := .duty, who := "FOIA Officer", what := "notify requester of lawsuit seeking to prevent disclosure", cond := ["submitter files lawsuit to prevent disclosure"], quote := "shall notify the requester" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.7», "g", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.7», "g/1", some 9⟩, rules := [{ kind := .exemption, who := "FOIA Officer", what := "notice requirements do not apply", cond := ["info determined not disclosable under FOIA exemptions"], refs := [⟨UsLaw.Cfr.T25.«s517.7», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s517.7», "b", some 1⟩], quote := "notice requirements under paragraphs (a) and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.7», "g/2", some 10⟩, rules := [{ kind := .exemption, who := "FOIA Officer", what := "notice requirements do not apply", cond := ["information published or officially made publicly available"], refs := [⟨UsLaw.Cfr.T25.«s517.7», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s517.7», "b", some 1⟩], quote := "lawfully has been published or officially" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.7», "g/3", some 11⟩, rules := [{ kind := .exemption, who := "FOIA Officer", what := "notice requirements do not apply", cond := ["disclosure required by law other than FOIA"], refs := [⟨UsLaw.Cfr.T25.«s517.7», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s517.7», "b", some 1⟩], quote := "required by law (other than the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.7», "g/4", some 12⟩, rules := [{ kind := .exemption, who := "FOIA Officer", what := "notice requirements do not apply", cond := ["info not designated", "unless substantial reason for harm"], refs := [⟨UsLaw.Cfr.T25.«s517.7», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s517.7», "b", some 1⟩], quote := "information requested is not designated by" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.7», "g/5", some 13⟩, rules := [{ kind := .exemption, who := "FOIA Officer", what := "notice requirements do not apply", cond := ["submitter designation appears obviously frivolous"], refs := [⟨UsLaw.Cfr.T25.«s517.7», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s517.7», "b", some 1⟩], quote := "designation made by the submitter in" },
+        { kind := .duty, who := "FOIA Officer", what := "provide submitter written notice of final disclosure determination", cond := ["submitter frivolous in designating information"], when := "reasonable days prior to disclosure", quote := "must provide the submitter with written" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s517_8 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s517.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s517.8», "a", some 0⟩, rules := [{ kind := .right, who := "requester", what := "appeal adverse determination to FOIA Appeals Officer", quote := "right to appeal to the FOIA Appeals" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.8», "b", some 1⟩, rules := [{ kind := .procedure, who := "requester", what := "postmark or transmit appeal within 90 calendar days", when := "within 90 calendar days after response", quote := "no later than ninety (90) calendar" },
+        { kind := .duty, who := "requester", what := "pay all outstanding FOIA fees in full", when := "prior to submitting an appeal", quote := "outstanding fees associated with FOIA requests" },
+        { kind := .procedure, who := "requester", what := "initiate appeal by filing written notice with copies", quote := "initiated by filing a written notice of" },
+        { kind := .permission, who := "requester", what := "submit appeals by mail, facsimile, or electronically", quote := "Requesters may submit appeals by mail" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.8», "c", some 4⟩, rules := [{ kind := .duty, who := "FOIA Appeals Officer", what := "issue final written determination stating decision basis", when := "within 20 working days after receipt", quote := "shall issue a final written determination, stating" },
+        { kind := .duty, who := "FOIA Officer", what := "make records immediately available to requester", cond := ["determination is to provide access"], quote := "shall make those records immediately available to" },
+        { kind := .duty, who := "FOIA Appeals Officer", what := "notify requester of decision, mediation, and court review", cond := ["adverse determination upheld"], quote := "shall notify the requester of the determination" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.8», "d", some 5⟩, rules := [{ kind := .duty, who := "requester", what := "submit timely administrative appeal before seeking judicial review", quote := "generally must first submit a timely administrative" }] }],
+    worded := [some 0, some 1, some 4, some 5] }
+
+noncomputable def c_s517_9 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s517.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "assess FOIA fees under paragraph (b)", refs := [⟨UsLaw.Cfr.T25.«s517.9», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s517.9», "d", some 14⟩, ⟨UsLaw.Cfr.T25.«s517.9», "e", some 19⟩, ⟨UsLaw.Cfr.T25.«s517.9», "c", some 7⟩], quote := "Fees pursuant to the FOIA shall" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "assess specified fees responding to records requests", exc := ["fee waiver or reduction granted"], refs := [⟨UsLaw.Cfr.T25.«s517.9», "c", some 7⟩], quote := "The following fees shall be assessed" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "b/1", some 2⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "honor requester preference for record form or format", cond := ["can readily reproduce in that format"], quote := "The FOIA Officer will honor a" },
+        { kind := .duty, who := "FOIA Officer", what := "charge 15 cents per page for photocopies", amt := "$0.15/page", quote := "FOIA Officer shall charge $0.15 per" },
+        { kind := .duty, who := "FOIA Officer", what := "charge direct costs for non-paper reproduction media", quote := "FOIA Officer shall charge the direct" },
+        { kind := .duty, who := "requester", what := "pay direct costs associated with scanning paper documents", cond := ["requester prefers electronic format"], quote := "requester must also pay the direct" },
+        { kind := .duty, who := "FOIA Officer", what := "charge actual direct costs for other reproduction methods", quote := "FOIA Officer shall charge the actual" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "b/2", some 3⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "charge search at employee salary rate plus 16%", cond := ["feasible"], exc := ["homogenous class of personnel used exclusively"], amt := "16%", quote := "FOIA Officer will charge at the" },
+        { kind := .duty, who := "FOIA Officer", what := "charge $4.45 clerical or $7.75 professional quarter-hour", cond := ["homogenous class used exclusively"], amt := "$4.45/quarter-hour, $7.75/quarter-hour", quote := "FOIA Officer shall charge $4.45 per" },
+        { kind := .effect, who := "search charges", what := "assess in quarter-hour increments for partial hours", quote := "Charges for search time less than" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "charge actual direct costs of computer searches", quote := "FOIA Officer will charge the actual" },
+        { kind := .duty, who := "Commission", what := "charge direct costs of creating new computer program", cond := ["program required to locate records"], quote := "Commission will charge the direct costs" },
+        { kind := .duty, who := "FOIA Officer", what := "notify requester of program creation costs", cond := ["new computer program required"], quote := "FOIA Officer must notify the requester" },
+        { kind := .duty, who := "requester", what := "agree to pay program creation costs before incurrence", cond := ["new computer program required"], quote := "requester must agree to pay the" },
+        { kind := .duty, who := "FOIA Officer", what := "assess review fees only for commercial use requesters", refs := [⟨UsLaw.Cfr.T25.«s517.9», "c/6", some 13⟩], quote := "Review fees shall be assessed only" },
+        { kind := .effect, who := "review fee rates", what := "equal rates listed under paragraph (b)(2)(i)", refs := [⟨UsLaw.Cfr.T25.«s517.9», "b/2", some 3⟩], quote := "Review fees shall be assessed at" },
+        { kind := .effect, who := "review fees", what := "apply only to initial record review", quote := "Review fees shall be assessed only" },
+        { kind := .prohibition, who := "Commission", what := "assess charge at administrative appeal level for exemption", quote := "No charge shall be assessed at" },
+        { kind := .duty, who := "Commission", what := "furnish documents without charge or at reduced charge", cond := ["disclosure is in public interest"], refs := [⟨UsLaw.Cfr.T25.«s517.9», "b", some 1⟩], quote := "Documents shall be furnished without charge" },
+        { kind := .duty, who := "FOIA Officer", what := "consider six listed factors determining public interest", refs := [⟨UsLaw.Cfr.T25.«s517.9», "c/1", some 8⟩, ⟨UsLaw.Cfr.T25.«s517.9», "c/2", some 9⟩, ⟨UsLaw.Cfr.T25.«s517.9», "c/3", some 10⟩, ⟨UsLaw.Cfr.T25.«s517.9», "c/4", some 11⟩, ⟨UsLaw.Cfr.T25.«s517.9», "c/5", some 12⟩, ⟨UsLaw.Cfr.T25.«s517.9», "c/6", some 13⟩], quote := "FOIA Officer shall consider the following" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "c/1", some 8⟩, rules := [{ kind := .procedure, who := "FOIA Officer", what := "consider whether subject concerns government operations", quote := "Whether the subject of the requested" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "c/2", some 9⟩, rules := [{ kind := .procedure, who := "FOIA Officer", what := "consider whether disclosure contributes to understanding operations", quote := "Whether the disclosure is likely to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "c/3", some 10⟩, rules := [{ kind := .procedure, who := "FOIA Officer", what := "consider whether disclosure contributes to public understanding", quote := "Whether disclosure of the requested information" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "c/4", some 11⟩, rules := [{ kind := .procedure, who := "FOIA Officer", what := "consider significance of contribution to public understanding", quote := "Whether the disclosure is likely to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "c/5", some 12⟩, rules := [{ kind := .procedure, who := "FOIA Officer", what := "consider existence and magnitude of requester commercial interest", quote := "Whether the requester has a commercial" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "c/6", some 13⟩, rules := [{ kind := .procedure, who := "FOIA Officer", what := "consider whether commercial interest exceeds public interest", quote := "Whether the magnitude of the identified" },
+        { kind := .duty, who := "FOIA Officer", what := "charge commercial requesters full direct search, review, duplication", quote := "FOIA Officer shall charge commercial use" },
+        { kind := .duty, who := "FOIA Officer", what := "charge educational and noncommercial scientific requesters duplication only", quote := "FOIA Officer shall charge educational and" },
+        { kind := .exemption, who := "educational and noncommercial scientific requesters", what := "first 100 pages provided without charge", amt := "100 pages", quote := "first 100 pages of copies" },
+        { kind := .duty, who := "FOIA Officer", what := "charge news media requesters document duplication costs only", quote := "FOIA Officer shall charge news media" },
+        { kind := .exemption, who := "news media requesters", what := "first 100 paper pages provided without charge", amt := "100 pages", quote := "first 100 pages of paper" },
+        { kind := .duty, who := "FOIA Officer", what := "charge other requesters full search and reproduction costs", cond := ["total costs exceed $15.00"], amt := "$15.00", quote := "FOIA Officer shall charge requesters who" },
+        { kind := .exemption, who := "all other requesters", what := "first 100 pages and 2 search hours free", amt := "100 pages, 2 hours", quote := "first 100 pages and the" },
+        { kind := .procedure, who := "FOIA Officer", what := "assess computer search charges after 2-hour equivalent cost", amt := "2 hours", quote := "When the cost of the search" },
+        { kind := .prohibition, who := "Commission", what := "assess charges when records not found or withheld exempt", exc := ["requester notified and advised specifically"], quote := "Ordinarily, no charges will be assessed" },
+        { kind := .prohibition, who := "Commission", what := "charge search or noncommercial duplication fees on untimely response", cond := ["Commission fails to comply with time limits"], exc := ["paragraphs (e)(2)(i)-(iii) apply"], refs := [⟨UsLaw.Cfr.T25.«s517.9», "e/2/i", some 22⟩, ⟨UsLaw.Cfr.T25.«s517.9», "e/2/ii", some 23⟩, ⟨UsLaw.Cfr.T25.«s517.9», "e/2/iii", some 26⟩], quote := "it may not charge search fees" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "e/2/i", some 22⟩, rules := [{ kind := .effect, who := "statutory time limit", what := "excused for additional 10 days upon timely notice", cond := ["unusual circumstances apply and notice given"], amt := "10 days", quote := "failure to comply with the statutory" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "e/2/ii", some 23⟩, rules := [{ kind := .permission, who := "Commission", what := "charge search and duplication fees despite delay", cond := ["unusual circumstances apply and records exceed 5000 pages"], amt := "5000 pages", refs := [⟨UsLaw.Cfr.T25.«s517.9», "e/2/ii/A", some 24⟩, ⟨UsLaw.Cfr.T25.«s517.9», "e/2/ii/B", some 25⟩], quote := "Commission may charge search fees and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "e/2/ii/A", some 24⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "provide timely written notice of unusual circumstances", quote := "Provide timely written notice of unusual" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "e/2/ii/B", some 25⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "discuss or attempt 3 times to limit request scope", amt := "3 attempts", refs := [⟨UsLaw.Usc.T5.«s552», "a/6/B/ii", some 76⟩], quote := "Discuss with the requester via written" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s517.9», "e/2/iii", some 26⟩, rules := [{ kind := .effect, who := "statutory time limits", what := "excused for length of time provided by court order", cond := ["court determines exceptional circumstances exist"], quote := "failure to comply with the time" },
+        { kind := .power, who := "FOIA Officer", what := "assess interest on unpaid bill starting day 31", when := "starting 31st day after bill sent", quote := "FOIA Officer may assess interest charges" },
+        { kind := .effect, who := "accrual of interest", what := "stayed upon receipt of fee by FOIA Officer", quote := "A fee received by the FOIA" },
+        { kind := .duty, who := "Commission", what := "follow Debt Collection Act and 25 CFR part 513", quote := "Commission shall follow the provisions of" },
+        { kind := .prohibition, who := "requester", what := "submit multiple requests simultaneously solely to avoid fees", quote := "requester or a group of requesters" },
+        { kind := .power, who := "FOIA Officer", what := "aggregate multiple requests to evade fees and charge accordingly", cond := ["officer reasonably believes requester evades fees"], quote := "FOIA Officer may aggregate such request" },
+        { kind := .permission, who := "requester", what := "pay fees upon provision of requested records", exc := ["advance payment required"], quote := "Fees may be paid upon provision" },
+        { kind := .duty, who := "requester", what := "pay in advance", cond := ["previously failed to pay or fee exceeds $250"], amt := "$250.00", refs := [⟨UsLaw.Cfr.T25.«s517.6», "", none⟩], quote := "payment may be required prior to" },
+        { kind := .effect, who := "time limits under § 517.6", what := "toll until FOIA Officer receives advance payment", cond := ["advance payment required"], refs := [⟨UsLaw.Cfr.T25.«s517.6», "", none⟩], quote := "time limits prescribed in § 517.6" },
+        { kind := .duty, who := "FOIA Officer", what := "promptly notify requester of anticipated fee and confer", cond := ["cost exceeds $25.00 without advance agreement"], amt := "$25.00", quote := "FOIA Officer shall promptly notify the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 8, some 9, some 10, some 11, some 12, some 13, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s518_1 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s518.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s518.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "set forth requirements for Class II gaming self-regulation certificate", refs := [⟨UsLaw.Usc.T25.«s2710», "c", some 39⟩], quote := "This part sets forth requirements for" },
+        { kind := .effect, who := "certificate of self-regulation", what := "issued to tribe and applies to all tribal Class II", refs := [⟨UsLaw.Usc.T25.«s2710», "c", some 39⟩], quote := "certificate is issued to the tribe" }] }],
+    worded := [none] }
+
+noncomputable def c_s518_10 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s518.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s518.10», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.10», "a", some 0⟩, rules := [{ kind := .duty, who := "self-regulating tribe", what := "submit annual independent audit to Commission", refs := [⟨UsLaw.Cfr.T25.«s571.13», "", none⟩, ⟨UsLaw.Usc.T25.«s2710», "b/2/C", some 15⟩], quote := "An annual independent audit, to be" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.10», "b", some 1⟩, rules := [{ kind := .duty, who := "self-regulating tribe", what := "submit resume for newly hired licensed regulatory employees", refs := [⟨UsLaw.Cfr.T25.«s571.13», "", none⟩], quote := "complete resume for all employees of" },
+        { kind := .penalty, who := "Commission", what := "revoke certificate of self-regulation for failure to submit info", quote := "may result in revocation of a" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s518_11 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s518.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s518.11», "", none⟩, rules := [{ kind := .duty, who := "self-regulating tribe", what := "advise Office of Self-Regulation of material changes in circumstances", when := "within 10 business days", refs := [⟨UsLaw.Cfr.T25.«s518.5», "", none⟩], quote := "has a continuing duty to advise" },
+        { kind := .penalty, who := "Commission", what := "revoke certificate for failure to advise of material changes", quote := "is grounds for revocation of a" }] }],
+    worded := [none] }
+
+noncomputable def c_s518_12 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s518.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s518.12», "", none⟩, rules := [{ kind := .exemption, who := "self-regulating tribe", what := "investigative and enforcement powers inapplicable during self-regulation", refs := [⟨UsLaw.Usc.T25.«s2706», "b/1", some 7⟩, ⟨UsLaw.Usc.T25.«s2706», "b/2", some 8⟩, ⟨UsLaw.Usc.T25.«s2706», "b/3", some 9⟩, ⟨UsLaw.Usc.T25.«s2706», "b/4", some 10⟩], quote := "powers of the Commission, as set" }] }],
+    worded := [none] }
+
+noncomputable def c_s518_13 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s518.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s518.13», "", none⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "prepare written recommendation and notify tribe of hearing/appeal rights", cond := ["tribe noncompliant with criteria or requirements"], refs := [⟨UsLaw.Cfr.T25.«s518.3», "", none⟩, ⟨UsLaw.Cfr.T25.«s518.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s518.10», "", none⟩, ⟨UsLaw.Cfr.T25.«s518.11», "", none⟩], quote := "shall prepare a written recommendation to" },
+        { kind := .power, who := "Commission", what := "revoke certificate by majority vote after hearing opportunity", cond := ["tribe fails criteria or requirements"], refs := [⟨UsLaw.Cfr.T25.«s518.3», "", none⟩, ⟨UsLaw.Cfr.T25.«s518.5», "", none⟩, ⟨UsLaw.Cfr.T25.«s518.10», "", none⟩, ⟨UsLaw.Cfr.T25.«s518.11», "", none⟩], quote := "revoke a certificate of self-regulation by" }] }],
+    worded := [none] }
+
+noncomputable def c_s518_14 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s518.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s518.14», "", none⟩, rules := [{ kind := .right, who := "tribe", what := "request hearing on proposed revocation of self-regulation certificate", quote := "may request a hearing regarding the" },
+        { kind := .effect, who := "failure to request hearing", what := "constitute waiver of right to a hearing", quote := "shall constitute a waiver of the" },
+        { kind := .procedure, who := "Office of Self-Regulation", what := "bear burden of proof by preponderance of the evidence", quote := "bears the burden of proof to" },
+        { kind := .effect, who := "revocation decision", what := "constitute final agency action appealable to Federal District Court", refs := [⟨UsLaw.Usc.T25.«s2714», "", none⟩], quote := "is a final agency action and" }] }],
+    worded := [none] }
+
+noncomputable def c_s518_2 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s518.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s518.2», "", none⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "administer self-regulation program for Commission", quote := "self-regulation program will be administered by" },
+        { kind := .duty, who := "Chair", what := "appoint Director to administer Office of Self-Regulation", quote := "Chair shall appoint a Director to" }] }],
+    worded := [none] }
+
+noncomputable def c_s518_3 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s518.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s518.3», "", none⟩, rules := [{ kind := .right, who := "tribe", what := "petition Commission for Class II self-regulation certificate", cond := ["requirements in paragraphs (a) through (e) met 3 years"], when := "3-year period preceding petition date", amt := "3 years", refs := [⟨UsLaw.Cfr.T25.«s518.3», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s518.3», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s518.3», "c", some 2⟩, ⟨UsLaw.Cfr.T25.«s518.3», "d", some 3⟩, ⟨UsLaw.Cfr.T25.«s518.3», "e", some 4⟩], quote := "A tribe is eligible to petition" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.3», "a", some 0⟩, rules := [{ kind := .duty, who := "tribe", what := "continuously conduct Class II gaming for 3 years", amt := "3 years", quote := "tribe has continuously conducted such gaming" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.3», "b", some 1⟩, rules := [{ kind := .duty, who := "tribe", what := "locate all gaming within permitting State under Federal law", refs := [⟨UsLaw.Usc.T25.«s2710», "b/1/A", some 5⟩], quote := "located within a State that permits" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.3», "c", some 2⟩, rules := [{ kind := .duty, who := "governing body of the tribe", what := "adopt gaming ordinance or resolution approved by Chair", refs := [⟨UsLaw.Usc.T25.«s2710», "b/1/B", some 6⟩], quote := "governing body of the tribe has" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.3», "d", some 3⟩, rules := [{ kind := .duty, who := "tribe", what := "comply with provisions of 25 U.S.C. 2710", refs := [⟨UsLaw.Usc.T25.«s2710», "", none⟩], quote := "tribe has otherwise complied with the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.3», "e", some 4⟩, rules := [{ kind := .duty, who := "tribe", what := "maintain all records supporting petition for 3 years", when := "3 years immediately preceding petition date", amt := "3 years", quote := "maintained all records required to support" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s518_4 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s518.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s518.4», "", none⟩, rules := [{ kind := .effect, who := "petition for certificate of self-regulation", what := "complete when containing items in paragraphs (a) through (c)", refs := [⟨UsLaw.Cfr.T25.«s518.4», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s518.4», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s518.4», "c", some 2⟩], quote := "A petition for a certificate of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.4», "a", some 0⟩, rules := [{ kind := .duty, who := "petitioning tribe", what := "submit two copies on 8.5x11 paper approved and certified", amt := "2 copies", quote := "Two copies on 8 1/2″ ×" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.4», "b", some 1⟩, rules := [{ kind := .duty, who := "petitioning tribe", what := "submit description of how tribe meets eligibility criteria", refs := [⟨UsLaw.Cfr.T25.«s518.3», "", none⟩], quote := "A description of how the tribe" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.4», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.4», "c/1", some 3⟩, rules := [{ kind := .duty, who := "petitioning tribe", what := "submit brief history and closure periods of operations", quote := "brief history of each gaming operation(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.4», "c/2", some 4⟩, rules := [{ kind := .duty, who := "petitioning tribe", what := "submit organizational chart of tribal regulatory body", quote := "organizational chart of the tribal regulatory" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.4», "c/3", some 5⟩, rules := [{ kind := .duty, who := "petitioning tribe", what := "submit description of employment criteria for tribal regulators", quote := "brief description of the criteria tribal" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.4», "c/4", some 6⟩, rules := [{ kind := .duty, who := "petitioning tribe", what := "submit funding process and levels for preceding 3 years", amt := "3 years", quote := "funding level for the three years" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.4», "c/5", some 7⟩, rules := [{ kind := .duty, who := "petitioning tribe", what := "submit list, resumes, titles, and dates of regulators", quote := "list of the current regulators and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.4», "c/6", some 8⟩, rules := [{ kind := .duty, who := "petitioning tribe", what := "submit description of gaming operation revenue accounting systems", quote := "brief description of the accounting system(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.4», "c/7", some 9⟩, rules := [{ kind := .duty, who := "petitioning tribe", what := "submit list of gaming activity internal controls", quote := "list of gaming activity internal controls" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.4», "c/8", some 10⟩, rules := [{ kind := .duty, who := "petitioning tribe", what := "submit description of 3-year violation record keeping systems", amt := "3 years", quote := "description of the record keeping system(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.4», "c/9", some 11⟩, rules := [{ kind := .duty, who := "petitioning tribe", what := "submit current gaming regulations if not in approved ordinance", quote := "tribe's current set of gaming regulations" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s518_5 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s518.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "issue certificate of self-regulation", cond := ["criteria in (a)(1) through (a)(4) met for 3 years"], amt := "3 years", refs := [⟨UsLaw.Cfr.T25.«s518.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s518.5», "a/2", some 5⟩, ⟨UsLaw.Cfr.T25.«s518.5», "a/3", some 6⟩, ⟨UsLaw.Cfr.T25.«s518.5», "a/4", some 7⟩], quote := "Commission shall issue a certificate of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "tribe", what := "conduct gaming resulting in effective honest revenue accounting", quote := "effective and honest accounting of all" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "tribe", what := "conduct gaming resulting in reputation for safe, fair operation", quote := "reputation for safe, fair, and honest" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "tribe", what := "conduct gaming generally free of criminal or dishonest activity", quote := "generally free of evidence of criminal" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "a/2", some 5⟩, rules := [{ kind := .duty, who := "tribe", what := "conduct gaming operation on fiscally and economically sound basis", quote := "Conducted its gaming operation on a" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "a/3", some 6⟩, rules := [{ kind := .duty, who := "tribe", what := "conduct gaming in compliance with IGRA, regulations, and ordinances", quote := "Conducted its gaming activity in compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "a/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "a/4/i", some 8⟩, rules := [{ kind := .duty, who := "tribe", what := "adopt and implement adequate revenue accounting systems", quote := "Accounting of all revenues from the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "a/4/ii", some 9⟩, rules := [{ kind := .duty, who := "tribe", what := "adopt and implement employee investigating, licensing, monitoring systems", quote := "Investigating, licensing and monitoring of all" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "a/4/iii", some 10⟩, rules := [{ kind := .duty, who := "tribe", what := "adopt and implement violation investigating, enforcing, prosecuting systems", quote := "Investigating, enforcing, prosecuting, or referring" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "a/4/iv", some 11⟩, rules := [{ kind := .duty, who := "tribe", what := "adopt and implement criminal activity prosecution or referral systems", quote := "Prosecuting criminal or dishonest activity or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b", some 12⟩, rules := [{ kind := .permission, who := "tribe", what := "illustrate criteria satisfaction by addressing listed factors", refs := [⟨UsLaw.Cfr.T25.«s518.5», "b/1", some 13⟩, ⟨UsLaw.Cfr.T25.«s518.5», "b/2", some 14⟩, ⟨UsLaw.Cfr.T25.«s518.5», "b/3", some 15⟩, ⟨UsLaw.Cfr.T25.«s518.5», "b/4", some 16⟩, ⟨UsLaw.Cfr.T25.«s518.5», "b/5", some 17⟩, ⟨UsLaw.Cfr.T25.«s518.5», "b/6", some 30⟩, ⟨UsLaw.Cfr.T25.«s518.5», "b/7", some 31⟩, ⟨UsLaw.Cfr.T25.«s518.5», "b/8", some 32⟩, ⟨UsLaw.Cfr.T25.«s518.5», "b/9", some 33⟩], quote := "tribe may illustrate that it has" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/1", some 13⟩, rules := [{ kind := .other, who := "tribe", what := "adopt Commission-equivalent minimum internal control standards", quote := "minimum internal control standards which are" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/2", some 14⟩, rules := [{ kind := .other, who := "tribe", what := "require regulators meet suitability requirements of key employees", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/3", some 15⟩, rules := [{ kind := .other, who := "tribe", what := "utilize adequate system for Class II revenue accounting", quote := "gaming operation utilizes an adequate system" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/4", some 16⟩, rules := [{ kind := .other, who := "tribe", what := "maintain and implement customer dispute resolution process", quote := "dispute resolution process for gaming operation" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/5", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/5/i", some 18⟩, rules := [{ kind := .other, who := "tribal regulatory body", what := "monitor gaming activities for compliance with laws", quote := "Monitors gaming activities to ensure compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/5/ii", some 19⟩, rules := [{ kind := .other, who := "tribal regulatory body", what := "monitor revenue accounting system for continued effectiveness", quote := "Monitors the gaming revenues accounting system" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/5/iii", some 20⟩, rules := [{ kind := .other, who := "tribal regulatory body", what := "perform routine audits of Class II gaming activities", quote := "Performs routine operational or other audits" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/5/iv", some 21⟩, rules := [{ kind := .other, who := "tribal regulatory body", what := "routinely receive and review gaming revenue accounting information", quote := "Routinely receives and reviews gaming revenue" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/5/v", some 22⟩, rules := [{ kind := .power, who := "tribal regulatory body", what := "inspect, examine, photocopy, and audit gaming records", quote := "access to, and may inspect, examine" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/5/vi", some 23⟩, rules := [{ kind := .other, who := "tribal regulatory body", what := "monitor gaming operation minimum internal control standards compliance", quote := "Monitors compliance with minimum internal control" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/5/vii", some 24⟩, rules := [{ kind := .other, who := "tribal regulatory body", what := "implement adequate employee investigating, licensing, and monitoring system", quote := "investigating, licensing, and monitoring of all" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/5/viii", some 25⟩, rules := [{ kind := .duty, who := "tribal regulatory body", what := "maintain records on licensees and denied or prohibited persons", quote := "Maintains records on licensees and on" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/5/ix", some 26⟩, rules := [{ kind := .power, who := "tribal regulatory body", what := "establish vendor standards and issue vendor licenses", quote := "Establishes standards for, and issues, vendor" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/5/x", some 27⟩, rules := [{ kind := .duty, who := "tribal regulatory body", what := "establish or approve Class II rules and require posting", quote := "Establishes or approves the rules governing" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/5/xi", some 28⟩, rules := [{ kind := .duty, who := "tribal regulatory body", what := "investigate possible violations and take enforcement actions", quote := "investigation of possible violations of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/5/xii", some 29⟩, rules := [{ kind := .power, who := "tribal regulatory body", what := "take testimony and conduct hearings on regulatory matters", quote := "Takes testimony and conducts hearings on" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/6", some 30⟩, rules := [{ kind := .duty, who := "tribe", what := "allocate and appropriate permanent stable regulatory body funding", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/7", some 31⟩, rules := [{ kind := .duty, who := "tribe", what := "adopt and implement regulator conflict of interest policy", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/8", some 32⟩, rules := [{ kind := .duty, who := "tribe", what := "adopt and implement system for ordinance violation prosecution", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "b/9", some 33⟩, rules := [{ kind := .duty, who := "tribe", what := "demonstrate operation adequately protects environment, health, and safety", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "c", some 34⟩, rules := [{ kind := .duty, who := "tribe", what := "assist Commission with access and information during certification", quote := "tribe assists the Commission with access" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.5», "d", some 35⟩, rules := [{ kind := .effect, who := "burden of proof", what := "rests upon tribe filing petition", quote := "burden of establishing self-regulation is upon" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_s518_6 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s518.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s518.6», "", none⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "direct and coordinate certification process", quote := "Office of Self-Regulation shall be responsible" },
+        { kind := .duty, who := "Office of Self-Regulation", what := "provide report and recommendation to Commission and tribe", quote := "provide a written report and recommendation" }] }],
+    worded := [none] }
+
+noncomputable def c_s518_7 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s518.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "a", some 0⟩, rules := [{ kind := .duty, who := "tribe", what := "submit petition for self-regulation to Office", quote := "Petitions for self-regulation shall be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "review petition completeness within 30 days of receipt", when := "within 30 days of receipt", amt := "30 days", refs := [⟨UsLaw.Cfr.T25.«s518.4», "", none⟩], quote := "Within 30 days of receipt of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "notify tribe by letter of incomplete petition deficiencies", cond := ["petition is incomplete"], quote := "Office of Self-Regulation shall notify the" },
+        { kind := .permission, who := "tribe", what := "submit additional information within 30 days of notice", when := "within 30 days of notice", amt := "30 days", quote := "submit additional information and/or clarification within" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "notify tribe in writing if petition is complete", cond := ["petition is complete"], quote := "Office of Self-Regulation shall notify the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "b", some 4⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "conduct review for eligibility and approval criteria compliance", when := "once petition is complete", refs := [⟨UsLaw.Cfr.T25.«s518.3», "", none⟩, ⟨UsLaw.Cfr.T25.«s518.5», "", none⟩], quote := "conduct a review to determine whether" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "b/1", some 5⟩, rules := [{ kind := .power, who := "Office of Self-Regulation", what := "request additional material deemed necessary from tribe", quote := "request from the tribe any additional" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "coordinate on-site review and verification of submitted info", quote := "coordinate an on-site review and verification" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "c", some 7⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "provide report and recommendation within 120 days", when := "within 120 days of complete notice", amt := "120 days", refs := [⟨UsLaw.Cfr.T25.«s518.4», "", none⟩], quote := "Within 120 days of notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "c/1", some 8⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "recommend issuing certificate if tribe satisfies criteria", cond := ["tribe satisfies criteria"], quote := "recommend to the Commission that a" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "c/2", some 9⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "recommend denying certificate if tribe fails criteria", cond := ["tribe fails criteria"], quote := "recommend to the Commission that it" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "c/3", some 10⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "make relied information available to tribe for response", refs := [⟨UsLaw.Usc.T25.«s2716», "a", some 0⟩], quote := "make all information, on which it" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "c/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "c/4/i", some 12⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "include eligibility findings and basis summary in report", quote := "Findings as to whether each of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "c/4/ii", some 13⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "include approval findings and basis summary in report", quote := "Findings as to whether each of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "c/4/iii", some 14⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "include certificate recommendation to Commission in report", quote := "recommendation to the Commission as to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "c/4/iv", some 15⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "include list of supporting documents in report", quote := "list of any documents and other" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "c/5", some 16⟩, rules := [{ kind := .right, who := "tribe", what := "submit response to report within 30 days", when := "within 30 days from issuance", amt := "30 days", quote := "tribe shall have 30 days from" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "d", some 17⟩, rules := [{ kind := .duty, who := "Commission", what := "issue preliminary findings within 45 days of report", when := "within 45 days of receipt", amt := "45 days", quote := "Commission shall issue preliminary findings as" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "e", some 18⟩, rules := [{ kind := .right, who := "tribe", what := "request in writing a hearing before Commission", when := "upon receipt of preliminary findings", refs := [⟨UsLaw.Cfr.T25.«s518.8», "", none⟩], quote := "tribe can request, in writing, a" },
+        { kind := .duty, who := "tribe", what := "specify issues and proposed testimony in hearing request", cond := ["hearing requested"], quote := "Hearing requests shall be made to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "f", some 19⟩, rules := [{ kind := .duty, who := "Commission", what := "issue final determination within 30 days", when := "within 30 days after waiver or hearing", amt := "30 days", quote := "Commission shall issue a final determination" },
+        { kind := .effect, who := "Commission decision", what := "constitutes final agency action", quote := "decision of the Commission to approve" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.7», "g", some 20⟩, rules := [{ kind := .permission, who := "tribe", what := "withdraw and resubmit petition prior to final determination", when := "prior to issuance of final determination", quote := "tribe may withdraw its petition and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s518_8 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s518.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s518.8», "a", some 0⟩, rules := [{ kind := .duty, who := "Office of Self-Regulation", what := "notify tribe of hearing date, place, schedule, and time", when := "within 10 days of receipt", quote := "shall notify the tribe of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.8», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Commission", what := "schedule hearing within 60 days and issue schedule 30 days prior", quote := "will be scheduled not later than" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.8», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.8», "b", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "issue decision setting forth findings on self-regulation standards", when := "within 30 days after hearing's conclusion", refs := [⟨UsLaw.Cfr.T25.«s518.9», "", none⟩], quote := "shall issue a decision on the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s518.8», "c", some 4⟩, rules := [{ kind := .effect, who := "Commission decision", what := "constitute final agency action approving or denying petition", quote := "shall be a final agency action" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s518_9 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s518.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s518.9», "", none⟩, rules := [{ kind := .effect, who := "certificate of self-regulation", what := "become effective on January 1 of year following determination", quote := "shall become effective on January 1" },
+        { kind := .procedure, who := "Commission", what := "review petitions in chronological order of receipt date", quote := "Petitions will be reviewed in chronological" }] }],
+    worded := [none] }
+
+noncomputable def c_s519_1 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s519.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s519.1», "", none⟩, rules := [{ kind := .duty, who := "tribe", what := "designate agent for service by written notification to Commission", quote := "shall designate an agent for service" }] }],
+    worded := [none] }
+
+noncomputable def c_s519_2 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s519.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s519.2», "", none⟩, rules := [{ kind := .duty, who := "management contractor or tribal operator", what := "designate agent for service by written notification to Commission", quote := "shall designate an agent for service" }] }],
+    worded := [none] }
+
+noncomputable def c_s519_3 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s519.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s519.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s519.3», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Chairman", what := "serve determination, order, or notice by delivery to agent", quote := "Delivering a copy to a designated" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s519.3», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Chairman", what := "serve determination, order, or notice by delivery to subject", quote := "Delivering a copy to the person" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s519.3», "a/3", some 3⟩, rules := [{ kind := .permission, who := "Chairman", what := "serve by delivery to individual appearing in charge", quote := "Delivering a copy to the individual" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s519.3», "a/4", some 4⟩, rules := [{ kind := .permission, who := "Chairman", what := "serve by mail to subject or designated agent", quote := "Mailing to the person who is" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s519.3», "a/5", some 5⟩, rules := [{ kind := .permission, who := "Chairman", what := "serve by facsimile to subject or designated agent", quote := "Transmitting a facsimile to the person" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s519.3», "b", some 6⟩, rules := [{ kind := .definition, who := "Delivery of a copy", what := "methods of handing over or leaving service document", quote := "Delivery of a copy means: Handing" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s519.3», "c", some 7⟩, rules := [{ kind := .effect, who := "service", what := "remain complete despite refusal to accept", quote := "Service shall not be deemed incomplete" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s519_4 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s519.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s519.4», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "transmit copy of determination, order, or notice expeditiously", refs := [⟨UsLaw.Cfr.T25.«s519.1», "", none⟩], quote := "shall transmit a copy of any" },
+        { kind := .effect, who := "service", what := "not depend on transmission of copy under this section", refs := [⟨UsLaw.Cfr.T25.«s519.3», "", none⟩], quote := "Service under § 519.3 shall not" }] }],
+    worded := [none] }
+
+noncomputable def c_s522_1 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s522.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s522.1», "", none⟩, rules := [{ kind := .other, who := "class II or class III gaming ordinance or resolution", what := "subject to provisions of this part", quote := "This part applies to any class" }] }],
+    worded := [none] }
+
+noncomputable def c_s522_10 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s522.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s522.10», "", none⟩, rules := [{ kind := .effect, who := "unacted ordinance, resolution, or amendment", what := "be deemed approved by Chair to extent consistent with IGRA", when := "after 90 days without action", refs := [⟨UsLaw.Cfr.T25.«s522.2», "", none⟩, ⟨UsLaw.Cfr.T25.«s522.3», "", none⟩], quote := "considered to have been approved by" }] }],
+    worded := [none] }
+
+noncomputable def c_s522_11 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s522.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s522.11», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.11», "a", some 0⟩, rules := [{ kind := .other, who := "tribal ordinance", what := "require individually owned gaming be licensed under approved ordinance", refs := [⟨UsLaw.Cfr.T25.«s522.12», "", none⟩], quote := "gaming operation be licensed and regulated" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.11», "b", some 1⟩, rules := [{ kind := .other, who := "tribal ordinance", what := "restrict tribal income from gaming to § 522.5(b)(2) purposes", refs := [⟨UsLaw.Cfr.T25.«s522.4», "b/2", some 5⟩], quote := "used only for the purposes listed" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.11», "c", some 2⟩, rules := [{ kind := .other, who := "tribal ordinance", what := "require not less than 60 percent net revenues to tribe", amt := "60%", quote := "not less than 60 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.11», "d", some 3⟩, rules := [{ kind := .other, who := "tribal ordinance", what := "require owner to pay Commission assessment", refs := [⟨UsLaw.Cfr.T25.«s514.1», "", none⟩], quote := "owner pay an assessment to the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.11», "e", some 4⟩, rules := [{ kind := .other, who := "tribal ordinance", what := "require licensing standards at least as restrictive as State law", quote := "standards that are at least as" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.11», "f", some 5⟩, rules := [{ kind := .other, who := "tribal ordinance", what := "require denial of license to State-ineligible persons or entities", quote := "Denial of a license for any" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s522_12 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s522.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s522.12», "", none⟩, rules := [{ kind := .other, who := "tribal ordinance", what := "contain § 522.11(a) through (d) requirements for pre-September 1986 operations", refs := [⟨UsLaw.Cfr.T25.«s502.3», "e", some 11⟩, ⟨UsLaw.Cfr.T25.«s522.11», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s522.11», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s522.11», "c", some 2⟩, ⟨UsLaw.Cfr.T25.«s522.11», "d", some 3⟩], quote := "contain the same requirements as those" }] }],
+    worded := [none] }
+
+noncomputable def c_s522_13 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s522.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s522.13», "", none⟩, rules := [{ kind := .power, who := "tribal governing body", what := "adopt ordinance or resolution revoking class III gaming authorization", quote := "may adopt an ordinance or resolution" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.13», "a", some 0⟩, rules := [{ kind := .duty, who := "tribe", what := "submit certified copy of revocation ordinance or resolution", quote := "shall submit to the Chair one" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.13», "b", some 1⟩, rules := [{ kind := .duty, who := "Chairman", what := "publish revocation ordinance or resolution in Federal Register", quote := "Chairman shall publish such ordinance or" },
+        { kind := .effect, who := "revocation", what := "take effect on date of Federal Register publication", quote := "take effect on the date of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.13», "c", some 2⟩, rules := [{ kind := .permission, who := "class III gaming operator", what := "continue operation under tribal-state compact for one year", when := "one-year period from publication", refs := [⟨UsLaw.Cfr.T25.«s522.13», "b", some 1⟩], quote := "continue to operate such operation in" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.13», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.13», "d/1", some 4⟩, rules := [{ kind := .effect, who := "revocation", what := "not affect civil action arising during one-year post-publication period", when := "during one-year period following publication", quote := "Any civil action that arises during" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.13», "d/2", some 5⟩, rules := [{ kind := .effect, who := "revocation", what := "not affect crime committed during one-year post-publication period", when := "during one-year period following publication", quote := "Any crime that is committed during" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s522_2 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s522.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s522.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.2», "a", some 0⟩, rules := [{ kind := .duty, who := "tribe", what := "submit certified copy of gaming ordinance or resolution", refs := [⟨UsLaw.Cfr.T25.«s522.5», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s522.7», "", none⟩], quote := "One copy of an ordinance or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.2», "b", some 1⟩, rules := [{ kind := .duty, who := "tribe", what := "submit background investigation and Privacy Act notice procedures", refs := [⟨UsLaw.Cfr.T25.«s556.2», "", none⟩], quote := "copy of the procedures to conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.2», "c", some 2⟩, rules := [{ kind := .duty, who := "tribe", what := "submit tribal licensing procedures for key employees and managers", refs := [⟨UsLaw.Cfr.T25.«s558.3», "", none⟩], quote := "copy of the procedures to issue" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.2», "d", some 3⟩, rules := [{ kind := .duty, who := "tribe", what := "submit approved tribal-state compact or class III procedures", cond := ["ordinance or resolution concerns class III"], quote := "copy of any approved tribal-state compact" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.2», "e", some 4⟩, rules := [{ kind := .duty, who := "tribe", what := "submit copy of agent designation for service", refs := [⟨UsLaw.Cfr.T25.«s519.1», "", none⟩], quote := "copy of the designation of an" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.2», "f", some 5⟩, rules := [{ kind := .duty, who := "tribe", what := "submit fingerprint entity identification and FBI criminal check procedures", quote := "Identification of the entity that will" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.2», "g", some 6⟩, rules := [{ kind := .duty, who := "tribe", what := "provide requested documentation within 30 days of request", quote := "tribe shall have 30 days from" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s522_3 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s522.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s522.3», "a", some 0⟩, rules := [{ kind := .duty, who := "tribe", what := "submit ordinance or resolution amendment for Chair's approval", when := "within 15 days after adoption", quote := "shall submit for the Chair's approval" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.3», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "tribe", what := "submit certified copy of amendment with approval request", quote := "One copy of the amendment certified" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "tribe", what := "submit modified background, licensing, compact, agent, or fingerprint items", refs := [⟨UsLaw.Cfr.T25.«s522.2», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s522.2», "c", some 2⟩, ⟨UsLaw.Cfr.T25.«s522.2», "d", some 3⟩, ⟨UsLaw.Cfr.T25.«s522.2», "e", some 4⟩, ⟨UsLaw.Cfr.T25.«s522.2», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s522.2», "g", some 6⟩], quote := "Any submission under § 522.2(b) through" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.3», "b/3", some 4⟩, rules := [{ kind := .duty, who := "tribe", what := "submit conforming copy of entire ordinance or resolution", quote := "conforming copy of the entire ordinance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s522_4 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s522.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s522.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Chair", what := "approve class II amendment", cond := ["requirements of § 522.3(b) and § 522.5(b) met"], when := "no later than 90 days after submission", refs := [⟨UsLaw.Cfr.T25.«s522.3», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s522.5», "b", some 1⟩], quote := "Chair shall approve the amendment if" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.4», "b", some 3⟩, rules := [{ kind := .power, who := "Chair", what := "disapprove class II amendment", cond := ["tribe fails § 522.3 or amendment fails § 522.5(b)"], when := "no later than 90 days after submission", refs := [⟨UsLaw.Cfr.T25.«s522.3», "", none⟩, ⟨UsLaw.Cfr.T25.«s522.5», "b", some 1⟩], quote := "Chair may disapprove the amendment if" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.4», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.4», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.4», "c", some 6⟩, rules := [{ kind := .duty, who := "Chair", what := "approve class III amendment", cond := ["requirements of § 522.3(b) and § 522.7(b), (c) met"], when := "no later than 90 days after submission", refs := [⟨UsLaw.Cfr.T25.«s522.3», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s522.7», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s522.7», "c", some 2⟩], quote := "Chair shall approve the amendment if" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.4», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.4», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.4», "d", some 9⟩, rules := [{ kind := .power, who := "Chair", what := "disapprove class III amendment", cond := ["adoption noncompliant, violates standards, or unduly influenced"], when := "no later than 90 days after submission", refs := [⟨UsLaw.Cfr.T25.«s522.7», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s522.7», "c", some 2⟩], quote := "Chair may disapprove the amendment if" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.4», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.4», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.4», "d/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.4», "e", some 13⟩, rules := [{ kind := .duty, who := "Chair", what := "notify tribe of right to appeal disapproval", quote := "Chair shall notify a tribe of" },
+        { kind := .effect, who := "disapproval", what := "become effective immediately unless appealed", quote := "disapproval shall be effective immediately unless" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s522_5 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s522.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "", none⟩, rules := [{ kind := .duty, who := "Chair", what := "approve class II ordinance or resolution", cond := ["submission and content requirements met"], when := "no later than 90 days after submission", refs := [⟨UsLaw.Cfr.T25.«s522.2», "", none⟩, ⟨UsLaw.Cfr.T25.«s522.5», "b", some 1⟩], quote := "Chair shall approve the class II" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "b/1", some 2⟩, rules := [{ kind := .other, who := "class II ordinance or resolution", what := "provide tribe sole proprietary interest unless individually owned", refs := [⟨UsLaw.Cfr.T25.«s522.11», "", none⟩, ⟨UsLaw.Cfr.T25.«s522.12», "", none⟩], quote := "sole proprietary interest in and responsibility" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "b/2", some 3⟩, rules := [{ kind := .other, who := "class II ordinance or resolution", what := "restrict net gaming revenues to specified governmental purposes", refs := [⟨UsLaw.Usc.T25.«s2710», "b/3", some 24⟩], quote := "use net revenues from any tribal" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "b/2/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "b/2/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "b/2/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "b/3", some 9⟩, rules := [{ kind := .other, who := "class II ordinance or resolution", what := "require annual independent audits submitted to Commission", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "b/4", some 10⟩, rules := [{ kind := .other, who := "class II ordinance or resolution", what := "include contracts over $25,000 within annual audit scope", amt := "$25,000", refs := [⟨UsLaw.Cfr.T25.«s522.5», "b/3", some 9⟩], quote := "contracts that result in purchases of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "b/5", some 11⟩, rules := [{ kind := .other, who := "class II ordinance or resolution", what := "require background checks and licenses meeting federal standards", quote := "perform background investigations and issue licenses" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "b/6", some 12⟩, rules := [{ kind := .other, who := "class II ordinance or resolution", what := "require separate license for each gaming place or facility", quote := "issue a separate license to each" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "b/7", some 13⟩, rules := [{ kind := .other, who := "class II ordinance or resolution", what := "require facility environmental, public health, and safety protection", quote := "construct, maintain and operate a gaming" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.5», "c", some 14⟩, rules := [{ kind := .duty, who := "tribe", what := "submit resolution withdrawing and resubmitting pending amended ordinance", quote := "shall also provide an authentic resolution" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s522_6 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s522.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s522.6», "a", some 0⟩, rules := [{ kind := .power, who := "Chair", what := "disapprove class II ordinance", cond := ["tribe fails requirements of § 522.2 or § 522.5(b)"], when := "no later than 90 days after submission", refs := [⟨UsLaw.Cfr.T25.«s522.2», "", none⟩, ⟨UsLaw.Cfr.T25.«s522.5», "b", some 1⟩], quote := "Chair may disapprove an ordinance if" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.6», "b", some 1⟩, rules := [{ kind := .duty, who := "Chair", what := "notify tribe of right to appeal disapproval", quote := "Chair shall notify a tribe of" },
+        { kind := .effect, who := "disapproval", what := "become effective immediately unless appealed", quote := "disapproval shall be effective immediately unless" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s522_7 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s522.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s522.7», "", none⟩, rules := [{ kind := .duty, who := "Chair", what := "approve class III ordinance or resolution", cond := ["submission, general, and proprietary requirements met"], when := "no later than 90 days after submission", refs := [⟨UsLaw.Cfr.T25.«s522.2», "", none⟩, ⟨UsLaw.Cfr.T25.«s522.7», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s522.7», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s522.7», "c", some 2⟩], quote := "Chair shall approve the class III" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.7», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.7», "c", some 2⟩, rules := [{ kind := .other, who := "class III ordinance or resolution", what := "provide tribe sole proprietary interest unless individually owned", refs := [⟨UsLaw.Cfr.T25.«s522.11», "", none⟩], quote := "sole proprietary interest in and responsibility" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s522_8 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s522.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s522.8», "a", some 0⟩, rules := [{ kind := .duty, who := "Chair", what := "disapprove class III ordinance or resolution", cond := ["adoption noncompliant with tribal documents or unduly influenced"], when := "no later than 90 days after submission", refs := [⟨UsLaw.Cfr.T25.«s522.2», "", none⟩, ⟨UsLaw.Cfr.T25.«s522.7», "", none⟩], quote := "Chair shall disapprove an ordinance or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.8», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.8», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s522.8», "b", some 3⟩, rules := [{ kind := .duty, who := "Chair", what := "notify tribe of right to appeal disapproval", quote := "Chair shall notify a tribe of" },
+        { kind := .effect, who := "disapproval", what := "become effective immediately unless appealed", quote := "disapproval shall be effective immediately unless" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s522_9 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s522.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s522.9», "", none⟩, rules := [{ kind := .duty, who := "Chair", what := "publish notice of approval of class III ordinance in Federal Register", quote := "Chair shall publish notice of approval" }] }],
+    worded := [none] }
+
+noncomputable def c_s531_1 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s531.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "a", some 0⟩, rules := [{ kind := .other, who := "management contract", what := "provide that gaming complies with IGRA and tribal ordinances", quote := "Provide that all gaming covered by" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b", some 1⟩, rules := [{ kind := .other, who := "management contract", what := "enumerate parties' responsibilities for identifiable operational functions", refs := [⟨UsLaw.Cfr.T25.«s571.12», "", none⟩], quote := "Enumerate the responsibilities of each of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/14", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/15", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "b/16", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "c", some 18⟩, rules := [{ kind := .other, who := "management contract", what := "provide satisfactory accounting systems and internal controls", refs := [⟨UsLaw.Cfr.T25.«s514.1», "", none⟩], quote := "establishment and maintenance of satisfactory accounting" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "c/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "c/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "c/3", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "c/4", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "c/5", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "c/6", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "d", some 25⟩, rules := [{ kind := .other, who := "management contract", what := "require contractor to provide monthly verifiable financial reports", quote := "not less frequently than monthly with" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "e", some 26⟩, rules := [{ kind := .other, who := "management contract", what := "provide tribal officials immediate access to books and records", quote := "provide immediate access to the gaming" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "e/1", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "e/2", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "f", some 29⟩, rules := [{ kind := .other, who := "management contract", what := "provide minimum guaranteed monthly payment to tribe with preference", quote := "minimum guaranteed monthly payment to the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "g", some 30⟩, rules := [{ kind := .other, who := "management contract", what := "provide agreed maximum recoupment dollar amount for development costs", quote := "maximum dollar amount for the recoupment" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "h", some 31⟩, rules := [{ kind := .other, who := "management contract", what := "limit term to five years unless Chairman authorizes seven", amt := "5 years, 7 years", quote := "term not to exceed five (5)" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "i", some 32⟩, rules := [{ kind := .other, who := "management contract", what := "detail compensation and cap percentage fee at 30 or 40 percent", amt := "30%, 40%", quote := "Detail the method of compensating and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "i/1", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "i/2", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "j", some 35⟩, rules := [{ kind := .other, who := "management contract", what := "provide grounds and mechanisms for amending or terminating contract", quote := "Provide the grounds and mechanisms for" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "k", some 36⟩, rules := [{ kind := .other, who := "management contract", what := "contain mechanisms to resolve customer, tribe, and employee disputes", quote := "Contain a mechanism to resolve disputes" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "k/1", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "k/2", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "k/3", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "l", some 40⟩, rules := [{ kind := .other, who := "management contract", what := "indicate permissibility and extent of assignments and subcontracting", quote := "Indicate whether and to what extent" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "m", some 41⟩, rules := [{ kind := .other, who := "management contract", what := "indicate whether ownership interest changes require advance tribal approval", quote := "changes in the ownership interest in" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s531.1», "n", some 42⟩, rules := [{ kind := .other, who := "management contract", what := "state contract ineffective until approved by Chairman", quote := "not be effective unless and until" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
+
+noncomputable def c_s531_2 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s531.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s531.2», "", none⟩, rules := [{ kind := .prohibition, who := "management contract", what := "convey interest in real property unless statutorily authorized and specified", quote := "shall not transfer or, in any" }] }],
+    worded := [none] }
+
+noncomputable def c_s533_1 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s533.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s533.1», "", none⟩, rules := [{ kind := .permission, who := "Indian tribe", what := "enter into class II or class III management contract", quote := "may enter into a management contract" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.1», "a", some 0⟩, rules := [{ kind := .effect, who := "management contract", what := "become effective upon approval by Chairman", quote := "become effective upon approval by the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.1», "b", some 1⟩, rules := [{ kind := .effect, who := "contract approval", what := "be valid only when evidenced by signed Commission document", quote := "evidenced by a Commission document dated" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s533_2 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s533.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s533.2», "", none⟩, rules := [{ kind := .duty, who := "tribe or management contractor", what := "submit management contract to Chairman for review", when := "within 60 days of execution", quote := "shall submit a management contract to" },
+        { kind := .duty, who := "Chairman", what := "notify parties of right to appeal under part 583", quote := "shall notify the parties of their right" }] }],
+    worded := [none] }
+
+noncomputable def c_s533_3 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s533.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s533.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tribe", what := "include contract with original signatures of authorized officials", refs := [⟨UsLaw.Cfr.T25.«s533.3», "", none⟩], quote := "Original signatures of an authorized official" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "tribe", what := "include contract representation that submission is entire agreement", refs := [⟨UsLaw.Cfr.T25.«s533.3», "", none⟩], quote := "A representation that the contract as submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.3», "b", some 3⟩, rules := [{ kind := .duty, who := "tribe", what := "include tribal chairman's letter setting authorized official's authority", refs := [⟨UsLaw.Cfr.T25.«s533.3», "", none⟩], quote := "A letter, signed by the tribal chairman" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.3», "c", some 4⟩, rules := [{ kind := .duty, who := "tribe", what := "include documents evidencing authority under paragraph (b)", refs := [⟨UsLaw.Cfr.T25.«s533.3», "b", some 3⟩], quote := "Copies of documents evidencing the authority" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.3», "d", some 5⟩, rules := [{ kind := .duty, who := "tribe", what := "include list of persons and entities in referenced sections", refs := [⟨UsLaw.Cfr.T25.«s537.1», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s537.1», "c/1", some 25⟩], quote := "A list of all persons and entities" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.3», "d/1", some 6⟩, rules := [{ kind := .duty, who := "tribe", what := "include required background information for classes II and III", refs := [⟨UsLaw.Cfr.T25.«s537.1», "b/1", some 7⟩, ⟨UsLaw.Cfr.T25.«s537.1», "b/1/i", some 8⟩], quote := "The information required under § 537.1(b)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.3», "d/2", some 7⟩, rules := [{ kind := .duty, who := "tribe", what := "include dates on which information was previously submitted", quote := "The dates on which the information was" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.3», "e/1", some 9⟩, rules := [{ kind := .duty, who := "tribe", what := "include 3-year business plan for new contracts and operations", quote := "a three (3)-year business plan which" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.3», "e/2", some 10⟩, rules := [{ kind := .duty, who := "tribe", what := "include 3-year business plan and financial statements", quote := "a three (3)-year business plan which" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.3», "f", some 11⟩, rules := [{ kind := .duty, who := "tribe", what := "include justification for term limit exceeding 5 years", refs := [⟨UsLaw.Cfr.T25.«s531.1», "h", some 31⟩], quote := "a justification, consistent with the provisions of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.3», "g", some 12⟩, rules := [{ kind := .duty, who := "tribe", what := "include justification for fee exceeding 30 percent", refs := [⟨UsLaw.Cfr.T25.«s531.1», "i", some 32⟩], quote := "a justification, consistent with the provisions of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.3», "h", some 13⟩, rules := [{ kind := .duty, who := "tribe", what := "include legal description of gaming operation site", quote := "A legal description for the site on" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s533_4 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s533.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s533.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Chairman", what := "approve or disapprove management contract", exc := ["Chairman notifies parties of extension up to 90 days"], when := "within 180 days of complete submission", refs := [⟨UsLaw.Cfr.T25.«s533.6», "", none⟩, ⟨UsLaw.Cfr.T25.«s533.3», "", none⟩], quote := "The Chairman shall approve or disapprove a" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.4», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.4», "b/1", some 2⟩, rules := [{ kind := .right, who := "tribe", what := "bring U.S. district court action compelling Chairman action", cond := ["Chairman does not act within 180 days"], when := "after 180 days from complete submission", quote := "A tribe may bring an action in" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.4», "b/2", some 3⟩, rules := [{ kind := .right, who := "tribe", what := "bring U.S. district court action compelling Chairman action", cond := ["Chairman requested extension and did not act"], when := "after 270 days from complete submission", quote := "After 270 days following the Chairman's" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s533_6 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s533.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s533.6», "a", some 0⟩, rules := [{ kind := .power, who := "Chairman", what := "approve management contract meeting part 531 and section 533.3 standards", refs := [⟨UsLaw.Cfr.T25.«s533.3», "", none⟩], quote := "Chairman may approve a management contract if" },
+        { kind := .power, who := "Chairman", what := "disapprove management contract failing part 531 or section 533.3 standards", refs := [⟨UsLaw.Cfr.T25.«s533.3», "", none⟩], quote := "Failure to comply with the standards of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.6», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.6», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.6», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "Chairman", what := "disapprove class II contract if financial or management person is tribal governing official", refs := [⟨UsLaw.Cfr.T25.«s533.6», "b", some 1⟩], quote := "Is an elected member of the governing" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.6», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "Chairman", what := "disapprove class II contract if financial or management person convicted of felony or gaming misdemeanor", refs := [⟨UsLaw.Cfr.T25.«s533.6», "b", some 1⟩], quote := "Has been convicted of any felony or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.6», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "Chairman", what := "disapprove class II contract if financial or management person gave materially false information", refs := [⟨UsLaw.Cfr.T25.«s533.6», "b", some 1⟩], quote := "Has knowingly and willfully provided materially false" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.6», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "Chairman", what := "disapprove class II contract if financial or management person refused Chairman's questions", refs := [⟨UsLaw.Cfr.T25.«s533.6», "b", some 1⟩], quote := "Has refused to respond to questions asked" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.6», "b/1/v", some 7⟩, rules := [{ kind := .duty, who := "Chairman", what := "disapprove class II contract if financial or management person poses threat to public interest", refs := [⟨UsLaw.Cfr.T25.«s533.6», "b", some 1⟩], quote := "Is determined by the Chairman to be" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.6», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Chairman", what := "disapprove class II contract if contractor unduly interfered with tribal government decision", refs := [⟨UsLaw.Cfr.T25.«s533.6», "b", some 1⟩], quote := "The management contractor or its agents have" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.6», "b/3", some 9⟩, rules := [{ kind := .duty, who := "Chairman", what := "disapprove class II contract if contractor deliberately or substantially failed to follow terms", refs := [⟨UsLaw.Cfr.T25.«s533.6», "b", some 1⟩], quote := "deliberately or substantially failed to follow the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.6», "b/4", some 10⟩, rules := [{ kind := .duty, who := "Chairman", what := "disapprove class II contract if trustee would not approve contract", refs := [⟨UsLaw.Cfr.T25.«s533.6», "b", some 1⟩], quote := "A trustee, exercising the skill and diligence" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s533.6», "c", some 11⟩, rules := [{ kind := .power, who := "Chairman", what := "disapprove class III contract if interested person poses threat to public interest", quote := "The Chairman may disapprove a management contract" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def all : List Coverage := [c_s502_14, c_s502_15, c_s502_16, c_s502_17, c_s502_18, c_s502_19, c_s502_2, c_s502_20, c_s502_21, c_s502_23, c_s502_24, c_s502_25, c_s502_26, c_s502_3, c_s502_4, c_s502_5, c_s502_6, c_s502_7, c_s502_8, c_s502_9, c_s503_1, c_s503_2, c_s513_1, c_s513_2, c_s513_20, c_s513_21, c_s513_3, c_s513_30, c_s513_31, c_s513_32, c_s513_33, c_s513_34, c_s513_35, c_s513_36, c_s513_37, c_s513_4, c_s513_40, c_s513_5, c_s513_6, c_s513_7, c_s514_1, c_s514_10, c_s514_11, c_s514_12, c_s514_13, c_s514_14, c_s514_15, c_s514_16, c_s514_17, c_s514_2, c_s514_3, c_s514_4, c_s514_5, c_s514_6, c_s514_7, c_s514_8, c_s514_9, c_s515_1, c_s515_10, c_s515_11, c_s515_13, c_s515_2, c_s515_3, c_s515_4, c_s515_5, c_s515_6, c_s515_7, c_s515_8, c_s515_9, c_s516_1, c_s516_2, c_s516_3, c_s516_4, c_s517_1, c_s517_2, c_s517_3, c_s517_4, c_s517_5, c_s517_6, c_s517_7, c_s517_8, c_s517_9, c_s518_1, c_s518_10, c_s518_11, c_s518_12, c_s518_13, c_s518_14, c_s518_2, c_s518_3, c_s518_4, c_s518_5, c_s518_6, c_s518_7, c_s518_8, c_s518_9, c_s519_1, c_s519_2, c_s519_3, c_s519_4, c_s522_1, c_s522_10, c_s522_11, c_s522_12, c_s522_13, c_s522_2, c_s522_3, c_s522_4, c_s522_5, c_s522_6, c_s522_7, c_s522_8, c_s522_9, c_s531_1, c_s531_2, c_s533_1, c_s533_2, c_s533_3, c_s533_4, c_s533_6]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s543_4, c_s543_5, c_s543_8, c_s543_9, c_s547_1, c_s547_10, c_s547_11, c_s547_12, c_s547_13, c_s547_14].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s547_15, c_s547_16, c_s547_17, c_s547_2, c_s547_3, c_s547_4, c_s547_5, c_s547_6, c_s547_7, c_s547_8, c_s547_9, c_s556_1, c_s556_2, c_s556_3, c_s556_4, c_s556_5, c_s556_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s556_7, c_s556_8, c_s558_1, c_s558_2, c_s558_3, c_s558_4, c_s558_5, c_s558_6, c_s559_1, c_s559_2, c_s559_3, c_s559_4, c_s559_5, c_s559_6, c_s559_7, c_s571_1, c_s571_10, c_s571_11, c_s571_12, c_s571_13, c_s571_14, c_s571_2, c_s571_3, c_s571_4, c_s571_5, c_s571_6, c_s571_7, c_s571_8, c_s571_9, c_s573_1, c_s573_2, c_s573_3, c_s573_4, c_s573_5, c_s575_1, c_s575_3, c_s575_4, c_s575_5, c_s575_6, c_s575_7, c_s580_1, c_s580_10, c_s580_11, c_s580_12, c_s580_2, c_s580_3, c_s580_4, c_s580_5, c_s580_6, c_s580_7, c_s580_8, c_s580_9, c_s581_1, c_s581_2, c_s581_3, c_s581_4, c_s581_5, c_s581_6, c_s582_1, c_s582_2, c_s582_3, c_s582_4, c_s582_5, c_s582_6, c_s582_7, c_s583_1, c_s583_2, c_s583_3, c_s583_4, c_s583_5, c_s583_6, c_s584_1, c_s584_10, c_s584_11, c_s584_12, c_s584_13, c_s584_14, c_s584_2, c_s584_3, c_s584_4, c_s584_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s584_6, c_s584_7, c_s584_8, c_s584_9, c_s585_1, c_s585_2, c_s585_3, c_s585_4, c_s585_5, c_s585_6, c_s585_7, c_s585_8].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s502_14, c_s502_15, c_s502_16, c_s502_17, c_s502_18, c_s502_19, c_s502_2, c_s502_20, c_s502_21, c_s502_23, c_s502_24, c_s502_25, c_s502_26, c_s502_3, c_s502_4, c_s502_5, c_s502_6, c_s502_7, c_s502_8, c_s502_9, c_s503_1, c_s503_2, c_s513_1, c_s513_2, c_s513_20, c_s513_21, c_s513_3, c_s513_30, c_s513_31, c_s513_32, c_s513_33, c_s513_34, c_s513_35, c_s513_36, c_s513_37, c_s513_4, c_s513_40, c_s513_5, c_s513_6, c_s513_7, c_s514_1, c_s514_10, c_s514_11, c_s514_12, c_s514_13, c_s514_14, c_s514_15, c_s514_16, c_s514_17, c_s514_2, c_s514_3, c_s514_4, c_s514_5, c_s514_6, c_s514_7, c_s514_8, c_s514_9, c_s515_1, c_s515_10, c_s515_11, c_s515_13, c_s515_2, c_s515_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s515_4, c_s515_5, c_s515_6, c_s515_7, c_s515_8, c_s515_9, c_s516_1, c_s516_2, c_s516_3, c_s516_4, c_s517_1, c_s517_2, c_s517_3, c_s517_4, c_s517_5, c_s517_6, c_s517_7, c_s517_8, c_s517_9, c_s518_1, c_s518_10, c_s518_11, c_s518_12, c_s518_13, c_s518_14, c_s518_2, c_s518_3, c_s518_4, c_s518_5, c_s518_6, c_s518_7, c_s518_8, c_s518_9, c_s519_1, c_s519_2, c_s519_3, c_s519_4, c_s522_1, c_s522_10, c_s522_11, c_s522_12, c_s522_13, c_s522_2, c_s522_3, c_s522_4, c_s522_5, c_s522_6, c_s522_7].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s522_8, c_s522_9, c_s531_1, c_s531_2, c_s533_1, c_s533_2, c_s533_3, c_s533_4, c_s533_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T25.N11

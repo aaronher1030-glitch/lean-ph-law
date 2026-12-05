@@ -1,43 +1,43 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T40.S23
-import UsLaw.Cfr.T40.S28
-import UsLaw.Cfr.T40.S30
-import UsLaw.Cfr.T40.S32
-import UsLaw.Cfr.T40.S34
-import UsLaw.Cfr.T40.S36
-import UsLaw.Cfr.T40.S37
-import UsLaw.Cfr.T40.S80
-import UsLaw.Cfr.T40.S81
-import UsLaw.Cfr.T42.S10
-import UsLaw.Cfr.T42.S11
-import UsLaw.Cfr.T42.S23
+import UsLaw.Cfr.T40.S55
+import UsLaw.Cfr.T40.S58
+import UsLaw.Cfr.T40.S59
+import UsLaw.Cfr.T40.S61
+import UsLaw.Cfr.T40.S73
+import UsLaw.Cfr.T40.S74
+import UsLaw.Cfr.T40.S77
+import UsLaw.Cfr.T40.S78
+import UsLaw.Cfr.T42.S20
+import UsLaw.Cfr.T42.S3
 import UsLaw.Cfr.T42.S6
-import UsLaw.Cfr.T43.S5
-import UsLaw.Cfr.T44.S2
-import UsLaw.Cfr.T45.S7
-import UsLaw.Cfr.T45.S8
-import UsLaw.Cfr.T46.S10
+import UsLaw.Cfr.T42.S7
+import UsLaw.Cfr.T43.S15
+import UsLaw.Cfr.T44.S0
+import UsLaw.Cfr.T45.S12
+import UsLaw.Cfr.T45.S13
+import UsLaw.Cfr.T46.S0
 import UsLaw.Cfr.T46.S12
-import UsLaw.Cfr.T46.S16
-import UsLaw.Cfr.T46.S17
-import UsLaw.Cfr.T46.S21
-import UsLaw.Cfr.T47.S0
+import UsLaw.Cfr.T46.S3
+import UsLaw.Cfr.T46.S7
+import UsLaw.Cfr.T46.S8
+import UsLaw.Cfr.T47.S1
 import UsLaw.Cfr.T47.S11
-import UsLaw.Cfr.T47.S14
-import UsLaw.Cfr.T47.S6
-import UsLaw.Cfr.T49.S17
-import UsLaw.Cfr.T49.S2
-import UsLaw.Cfr.T49.S24
-import UsLaw.Cfr.T5.S11
-import UsLaw.Cfr.T50.S10
-import UsLaw.Cfr.T50.S5
+import UsLaw.Cfr.T47.S15
+import UsLaw.Cfr.T47.S5
+import UsLaw.Cfr.T49.S18
+import UsLaw.Cfr.T49.S19
+import UsLaw.Cfr.T49.S26
+import UsLaw.Cfr.T5.S0
+import UsLaw.Cfr.T50.S3
 import UsLaw.Cfr.T50.S7
+import UsLaw.Cfr.T50.S8
 import UsLaw.Cfr.T50.S9
+import UsLaw.Cfr.T7.A0
+import UsLaw.Cfr.T7.S10
+import UsLaw.Cfr.T7.S17
+import UsLaw.Cfr.T7.S19
+import UsLaw.Cfr.T7.S39
 import UsLaw.Cfr.T7.S41
-import UsLaw.Cfr.T7.S46
-import UsLaw.Cfr.T7.S49
-import UsLaw.Cfr.T7.S7
-import UsLaw.Cfr.T7.S9
 import UsLaw.Cfr.T9.S0
 import UsLaw.Cfr.T9.S2
 
@@ -52,16 +52,16 @@ noncomputable def f_c609d4e02448 : Fault := { id := "c609d4e02448", kind := .num
 noncomputable def f_a061cc0a7a8b : Fault := { id := "a061cc0a7a8b", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s63.7083», "h/2", some 15⟩, words := "construction or reconstruction after July 16, 2024, then the compliance date for HCl, mercury, total organic HAP, and D/F emissions limitations is January 5, 2023", evidence := .reading "construction or reconstruction after July 16, 2024, then the compliance date for HCl, mercury, total organic HAP, and D/F emissions limitations is January 5, 2023" "Sets a January 5, 2023 compliance date for sources commencing construction after July 16, 2024, transposing the dates.", note := "Sets a January 5, 2023 compliance date for sources commencing construction after July 16, 2024, transposing the dates." }
 /-- /us/cfr/t40/s63.9055/b: Paragraph (b) requires keeping records specified in (b)(1) through (5), omitting enacted paragraph (b)(6). -/
 noncomputable def f_2defcf9ae4b3 : Fault := { id := "2defcf9ae4b3", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s63.9055», "b", some 1⟩, words := "specified in paragraphs (b)(1) through (5)", evidence := .reading "specified in paragraphs (b)(1) through (5)" "Paragraph (b) requires keeping records specified in (b)(1) through (5), omitting enacted paragraph (b)(6).", note := "Paragraph (b) requires keeping records specified in (b)(1) through (5), omitting enacted paragraph (b)(6)." }
-/-- /us/cfr/t40/s751.315/ii: Table 1 states exposure is above the interim ECEL (0.2 ppm) but writes '<0.2 ppm' instead of '>0.2 ppm'. -/
-noncomputable def f_11e302989184 : Fault := { id := "11e302989184", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s751.315», "ii", some 19⟩, words := "exposure is above the interim ECEL (<0.2 ppm", evidence := .reading "exposure is above the interim ECEL (<0.2 ppm" "Table 1 states exposure is above the interim ECEL (0.2 ppm) but writes '<0.2 ppm' instead of '>0.2 ppm'.", note := "Table 1 states exposure is above the interim ECEL (0.2 ppm) but writes '<0.2 ppm' instead of '>0.2 ppm'." }
+/-- /us/cfr/t40/s751.315/b/3/ii: Table 1 states exposure is above the interim ECEL (0.2 ppm) but writes '<0.2 ppm' instead of '>0.2 ppm'. -/
+noncomputable def f_11e302989184 : Fault := { id := "11e302989184", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s751.315», "b/3/ii", some 28⟩, words := "exposure is above the interim ECEL (<0.2 ppm", evidence := .reading "exposure is above the interim ECEL (<0.2 ppm" "Table 1 states exposure is above the interim ECEL (0.2 ppm) but writes '<0.2 ppm' instead of '>0.2 ppm'.", note := "Table 1 states exposure is above the interim ECEL (0.2 ppm) but writes '<0.2 ppm' instead of '>0.2 ppm'." }
 /-- /us/cfr/t40/s761.347/b/4: A 50 cm square has an area of 2,500 cm², not 250 cm² (which at 30 cm depth is only 7.5 liters, not 76). -/
 noncomputable def f_90dd64ff7f74 : Fault := { id := "90dd64ff7f74", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s761.347», "b/4", some 7⟩, words := "square having a side of 50 cm (or other shape having an area of 250 cm 2)", evidence := .reading "square having a side of 50 cm (or other shape having an area of 250 cm 2)" "A 50 cm square has an area of 2,500 cm², not 250 cm² (which at 30 cm depth is only 7.5 liters, not 76).", note := "A 50 cm square has an area of 2,500 cm², not 250 cm² (which at 30 cm depth is only 7.5 liters, not 76)." }
 /-- /us/cfr/t40/s79.55/g/2: Paragraph (g)(2) caps propane base fuel sulfur (after odorant) at 120 ppm by weight, whereas Table F94-6 in (g)(3) specifies 123 ppmw. -/
 noncomputable def f_85580edf34a3 : Fault := { id := "85580edf34a3", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s79.55», "g/2", some 27⟩, words := "no more than 120 ppm sulfur by weight", evidence := .reading "no more than 120 ppm sulfur by weight" "Paragraph (g)(2) caps propane base fuel sulfur (after odorant) at 120 ppm by weight, whereas Table F94-6 in (g)(3) specifies 123 ppmw.", note := "Paragraph (g)(2) caps propane base fuel sulfur (after odorant) at 120 ppm by weight, whereas Table F94-6 in (g)(3) specifies 123 ppmw." }
-/-- /us/cfr/t40/s799.3300/ii/F: The triggered subchronic neurotoxicity deadline for one isomer (July 15, 1990) precedes the triggering acute neurotoxicity deadline (September 15, 1990). -/
-noncomputable def f_d06cae2ba79b : Fault := { id := "d06cae2ba79b", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s799.3300», "ii/F", some 14⟩, words := "reporting deadline is July 15, 1990", evidence := .reading "reporting deadline is July 15, 1990" "The triggered subchronic neurotoxicity deadline for one isomer (July 15, 1990) precedes the triggering acute neurotoxicity deadline (September 15, 1990).", note := "The triggered subchronic neurotoxicity deadline for one isomer (July 15, 1990) precedes the triggering acute neurotoxicity deadline (September 15, 1990)." }
-/-- /us/cfr/t40/s799.6784/ii/C: Flask method is listed as higher solubilities (≤10−2 g/L), contradicting 'higher' and earlier text specifying above 10−2 g/L. -/
-noncomputable def f_7e88420062cb : Fault := { id := "7e88420062cb", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s799.6784», "ii/C", some 5⟩, words := "low solubilities (<10−2 g/L)", evidence := .reading "low solubilities (<10−2 g/L)" "Flask method is listed as higher solubilities (≤10−2 g/L), contradicting 'higher' and earlier text specifying above 10−2 g/L.", note := "Flask method is listed as higher solubilities (≤10−2 g/L), contradicting 'higher' and earlier text specifying above 10−2 g/L." }
+/-- /us/cfr/t40/s799.3300/c/1/ii/F: The triggered subchronic neurotoxicity deadline for one isomer (July 15, 1990) precedes the triggering acute neurotoxicity deadline (September 15, 1990). -/
+noncomputable def f_d06cae2ba79b : Fault := { id := "d06cae2ba79b", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s799.3300», "c/1/ii/F", some 21⟩, words := "reporting deadline is July 15, 1990", evidence := .reading "reporting deadline is July 15, 1990" "The triggered subchronic neurotoxicity deadline for one isomer (July 15, 1990) precedes the triggering acute neurotoxicity deadline (September 15, 1990).", note := "The triggered subchronic neurotoxicity deadline for one isomer (July 15, 1990) precedes the triggering acute neurotoxicity deadline (September 15, 1990)." }
+/-- /us/cfr/t40/s799.6784/c/1/ii/C: Flask method is listed as higher solubilities (≤10−2 g/L), contradicting 'higher' and earlier text specifying above 10−2 g/L. -/
+noncomputable def f_7e88420062cb : Fault := { id := "7e88420062cb", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s799.6784», "c/1/ii/C", some 16⟩, words := "low solubilities (<10−2 g/L)", evidence := .reading "low solubilities (<10−2 g/L)" "Flask method is listed as higher solubilities (≤10−2 g/L), contradicting 'higher' and earlier text specifying above 10−2 g/L.", note := "Flask method is listed as higher solubilities (≤10−2 g/L), contradicting 'higher' and earlier text specifying above 10−2 g/L." }
 /-- /us/cfr/t40/s86.159-00/f/1: 8.0 miles equals approximately 12.87 km (12.9 km), not 1.29 km. -/
 noncomputable def f_02acc6aa8385 : Fault := { id := "02acc6aa8385", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s86.159-00», "f/1", some 15⟩, words := "8.0 miles (1.29 km)", evidence := .reading "8.0 miles (1.29 km)" "8.0 miles equals approximately 12.87 km (12.9 km), not 1.29 km.", note := "8.0 miles equals approximately 12.87 km (12.9 km), not 1.29 km." }
 /-- /us/cfr/t40/s86.159-08/f/1: 8.0 miles equals approximately 12.87 km (12.9 km), not 1.29 km. -/
@@ -114,14 +114,14 @@ noncomputable def f_d232931317a1 : Fault := { id := "d232931317a1", kind := .num
 noncomputable def f_951a45475a58 : Fault := { id := "951a45475a58", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T49.«s572.164», "b/1", some 2⟩, words := "minimum required 38.0 mm (1.46 in)", evidence := .reading "minimum required 38.0 mm (1.46 in)" "38.0 mm is 1.50 in (as stated earlier in the same paragraph), not 1.46 in.", note := "38.0 mm is 1.50 in (as stated earlier in the same paragraph), not 1.46 in." }
 /-- /us/cfr/t5/s1201.27/b: One sentence gives 30 days to file an individual appeal after denial, while the next calls it 'the additional 35-day period'. -/
 noncomputable def f_7c33ea4725da : Fault := { id := "7c33ea4725da", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T5.«s1201.27», "b", some 1⟩, words := "within the additional 35-day period", evidence := .reading "within the additional 35-day period" "One sentence gives 30 days to file an individual appeal after denial, while the next calls it 'the additional 35-day period'.", note := "One sentence gives 30 days to file an individual appeal after denial, while the next calls it 'the additional 35-day period'." }
-/-- /us/cfr/t50/s229.34/b/ii/F: 48 inches equals 121.92 cm, not 18.90 cm; the conversion divided instead of multiplied by 2.54. -/
-noncomputable def f_bb5cdf3c8ac4 : Fault := { id := "bb5cdf3c8ac4", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T50.«s229.34», "b/ii/F", some 11⟩, words := "48 inches (18.90 cm)", evidence := .reading "48 inches (18.90 cm)" "48 inches equals 121.92 cm, not 18.90 cm; the conversion divided instead of multiplied by 2.54.", note := "48 inches equals 121.92 cm, not 18.90 cm; the conversion divided instead of multiplied by 2.54." }
-/-- /us/cfr/t50/s229.34/ii/F: 48 inches equals 121.92 cm, not 18.90 cm (which results from dividing rather than multiplying by 2.54). -/
-noncomputable def f_d26d7632a318 : Fault := { id := "d26d7632a318", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T50.«s229.34», "ii/F", some 26⟩, words := "48 inches (18.90 cm)", evidence := .reading "48 inches (18.90 cm)" "48 inches equals 121.92 cm, not 18.90 cm (which results from dividing rather than multiplying by 2.54).", note := "48 inches equals 121.92 cm, not 18.90 cm (which results from dividing rather than multiplying by 2.54)." }
-/-- /us/cfr/t50/s622.37/ii: 14 inches equals 35.6 cm, not 40.6 cm (which is 16 inches), creating conflicting size limits for hogfish. -/
-noncomputable def f_5272f6530495 : Fault := { id := "5272f6530495", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T50.«s622.37», "ii", some 2⟩, words := "14 inches (40.6 cm)", evidence := .reading "14 inches (40.6 cm)" "14 inches equals 35.6 cm, not 40.6 cm (which is 16 inches), creating conflicting size limits for hogfish.", note := "14 inches equals 35.6 cm, not 40.6 cm (which is 16 inches), creating conflicting size limits for hogfish." }
+/-- /us/cfr/t50/s229.34/b/1/ii/F: 48 inches equals 121.92 cm, not 18.90 cm; the conversion divided instead of multiplied by 2.54. -/
+noncomputable def f_bb5cdf3c8ac4 : Fault := { id := "bb5cdf3c8ac4", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T50.«s229.34», "b/1/ii/F", some 12⟩, words := "48 inches (18.90 cm)", evidence := .reading "48 inches (18.90 cm)" "48 inches equals 121.92 cm, not 18.90 cm; the conversion divided instead of multiplied by 2.54.", note := "48 inches equals 121.92 cm, not 18.90 cm; the conversion divided instead of multiplied by 2.54." }
+/-- /us/cfr/t50/s229.34/b/2/ii/F: 48 inches equals 121.92 cm, not 18.90 cm (which results from dividing rather than multiplying by 2.54). -/
+noncomputable def f_d26d7632a318 : Fault := { id := "d26d7632a318", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T50.«s229.34», "b/2/ii/F", some 28⟩, words := "48 inches (18.90 cm)", evidence := .reading "48 inches (18.90 cm)" "48 inches equals 121.92 cm, not 18.90 cm (which results from dividing rather than multiplying by 2.54).", note := "48 inches equals 121.92 cm, not 18.90 cm (which results from dividing rather than multiplying by 2.54)." }
+/-- /us/cfr/t50/s622.37/b/2/ii: 14 inches equals 35.6 cm, not 40.6 cm (which is 16 inches), creating conflicting size limits for hogfish. -/
+noncomputable def f_5272f6530495 : Fault := { id := "5272f6530495", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T50.«s622.37», "b/2/ii", some 10⟩, words := "14 inches (40.6 cm)", evidence := .reading "14 inches (40.6 cm)" "14 inches equals 35.6 cm, not 40.6 cm (which is 16 inches), creating conflicting size limits for hogfish.", note := "14 inches equals 35.6 cm, not 40.6 cm (which is 16 inches), creating conflicting size limits for hogfish." }
 /-- /us/cfr/t50/s660.72/o: 60 fathoms equals 110 meters (as in paragraph (p)), whereas 91 meters equals 50 fathoms. -/
-noncomputable def f_bbb5e811d8b7 : Fault := { id := "bbb5e811d8b7", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T50.«s660.72», "o", some 588⟩, words := "The 60 fm (91 m) depth contour", evidence := .reading "The 60 fm (91 m) depth contour" "60 fathoms equals 110 meters (as in paragraph (p)), whereas 91 meters equals 50 fathoms.", note := "60 fathoms equals 110 meters (as in paragraph (p)), whereas 91 meters equals 50 fathoms." }
+noncomputable def f_bbb5e811d8b7 : Fault := { id := "bbb5e811d8b7", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T50.«s660.72», "o", some 596⟩, words := "The 60 fm (91 m) depth contour", evidence := .reading "The 60 fm (91 m) depth contour" "60 fathoms equals 110 meters (as in paragraph (p)), whereas 91 meters equals 50 fathoms.", note := "60 fathoms equals 110 meters (as in paragraph (p)), whereas 91 meters equals 50 fathoms." }
 /-- /us/cfr/t50/s660.79/zz/7: The introductory northern boundary coordinate (34°02.65' N, 120°54.25' W) disagrees with paragraph (bbb)(1)(i) (34°02.68' N, 120°54.30' W). -/
 noncomputable def f_1d25bc6f3e2a : Fault := { id := "1d25bc6f3e2a", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T50.«s660.79», "zz/7", some 511⟩, words := "120°54.25′ W long. And 34°23.09′", evidence := .reading "120°54.25′ W long. And 34°23.09′" "The introductory northern boundary coordinate (34°02.65' N, 120°54.25' W) disagrees with paragraph (bbb)(1)(i) (34°02.68' N, 120°54.30' W).", note := "The introductory northern boundary coordinate (34°02.65' N, 120°54.25' W) disagrees with paragraph (bbb)(1)(i) (34°02.68' N, 120°54.30' W)." }
 /-- /us/cfr/t50/s665.812/a/7/v/A: 5/16 inch equals 7.94 mm, not 7.94 cm (a tenfold unit error). -/

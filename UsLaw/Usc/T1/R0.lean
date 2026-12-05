@@ -1,7 +1,7 @@
 import UsLaw.Usc.T1.S0
-import UsLaw.Usc.T22.S4
+import UsLaw.Usc.T22.S3
 import UsLaw.Usc.T50.S2
-import UsLaw.Usc.T7.S3
+import UsLaw.Usc.T7.S2
 
 namespace UsLaw.Usc.T1.Refs0
 open UsLaw

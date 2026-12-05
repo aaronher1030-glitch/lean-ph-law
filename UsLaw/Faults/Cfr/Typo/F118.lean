@@ -1,14 +1,12 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T7.S18
-import UsLaw.Cfr.T7.S19
-import UsLaw.Cfr.T7.S54
-import UsLaw.Cfr.T7.S55
-import UsLaw.Cfr.T7.S56
-import UsLaw.Cfr.T7.S57
-import UsLaw.Cfr.T7.S6
-import UsLaw.Cfr.T7.S7
-import UsLaw.Cfr.T7.S8
-import UsLaw.Cfr.T7.S9
+import UsLaw.Cfr.T7.S33
+import UsLaw.Cfr.T7.S34
+import UsLaw.Cfr.T7.S35
+import UsLaw.Cfr.T7.S36
+import UsLaw.Cfr.T7.S37
+import UsLaw.Cfr.T7.S38
+import UsLaw.Cfr.T7.S39
+import UsLaw.Cfr.T7.S40
 
 namespace UsLaw.Faults.Cfr.Typo.F118
 open UsLaw
@@ -116,7 +114,7 @@ noncomputable def f_1de33322d99c : Fault := { id := "1de33322d99c", kind := .typ
 /-- /us/cfr/t7/s4285.58/c/6/ii: 'martial status' is a clear typo for 'marital status'. -/
 noncomputable def f_4cf199d10e6e : Fault := { id := "4cf199d10e6e", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s4285.58», "c/6/ii", some 25⟩, words := "martial status", evidence := .reading "martial status" "'martial status' is a clear typo for 'marital status'.", note := "'martial status' is a clear typo for 'marital status'." }
 /-- /us/cfr/t7/s4285.81/e/1: 'a brief quarterly progress reports' improperly mixes singular article 'a' with plural 'reports'. -/
-noncomputable def f_687ca3929ba4 : Fault := { id := "687ca3929ba4", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s4285.81», "e/1", some 17⟩, words := "Making a brief quarterly progress reports", evidence := .reading "Making a brief quarterly progress reports" "'a brief quarterly progress reports' improperly mixes singular article 'a' with plural 'reports'.", note := "'a brief quarterly progress reports' improperly mixes singular article 'a' with plural 'reports'." }
+noncomputable def f_687ca3929ba4 : Fault := { id := "687ca3929ba4", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s4285.81», "e/1", some 19⟩, words := "Making a brief quarterly progress reports", evidence := .reading "Making a brief quarterly progress reports" "'a brief quarterly progress reports' improperly mixes singular article 'a' with plural 'reports'.", note := "'a brief quarterly progress reports' improperly mixes singular article 'a' with plural 'reports'." }
 /-- /us/cfr/t7/s4288.5/c/2: 'indentifying' is a typographical error for 'identifying'. -/
 noncomputable def f_519914726d2c : Fault := { id := "519914726d2c", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s4288.5», "c/2", some 8⟩, words := "indentifying metered loads, from the base", evidence := .reading "indentifying metered loads, from the base" "'indentifying' is a typographical error for 'identifying'.", note := "'indentifying' is a typographical error for 'identifying'." }
 /-- /us/cfr/t7/s4290.1810/h/i: Uses lowercase letter 'l' instead of numeral '1' in '(f)(l) through (f)(3)'. -/
@@ -134,7 +132,7 @@ noncomputable def f_e3fa7f4de201 : Fault := { id := "e3fa7f4de201", kind := .typ
 /-- /us/cfr/t7/s46.45/a/1/iii: Typo 'misrepresentated' instead of 'misrepresented'. -/
 noncomputable def f_1e13e2bf36ff : Fault := { id := "1e13e2bf36ff", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s46.45», "a/1/iii", some 4⟩, words := "produce is misrepresentated because", evidence := .reading "produce is misrepresentated because" "Typo 'misrepresentated' instead of 'misrepresented'.", note := "Typo 'misrepresentated' instead of 'misrepresented'." }
 /-- /us/cfr/t7/s46.45/e: Typo 'subsquent' instead of 'subsequent'. -/
-noncomputable def f_d0cecb60d98d : Fault := { id := "d0cecb60d98d", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s46.45», "e", some 26⟩, words := "Violations subsquent to the sending", evidence := .reading "Violations subsquent to the sending" "Typo 'subsquent' instead of 'subsequent'.", note := "Typo 'subsquent' instead of 'subsequent'." }
+noncomputable def f_d0cecb60d98d : Fault := { id := "d0cecb60d98d", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s46.45», "e", some 28⟩, words := "Violations subsquent to the sending", evidence := .reading "Violations subsquent to the sending" "Typo 'subsquent' instead of 'subsequent'.", note := "Typo 'subsquent' instead of 'subsequent'." }
 /-- /us/cfr/t7/s47.12: Typo 'good cause show' instead of 'good cause shown'. -/
 noncomputable def f_a216092d524a : Fault := { id := "a216092d524a", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s47.12», "", none⟩, words := "for good cause show", evidence := .reading "for good cause show" "Typo 'good cause show' instead of 'good cause shown'.", note := "Typo 'good cause show' instead of 'good cause shown'." }
 /-- /us/cfr/t7/s47.4/c/1: "commercial, private or mail" is garbled; elsewhere the section says "commercial, or private mail". -/

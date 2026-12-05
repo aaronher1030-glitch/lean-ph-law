@@ -1,13 +1,13 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T12.S1
-import UsLaw.Usc.T15.S6
+import UsLaw.Usc.T12.S0
+import UsLaw.Usc.T15.S4
 import UsLaw.Usc.T19.S1
-import UsLaw.Usc.T20.S2
-import UsLaw.Usc.T25.S6
-import UsLaw.Usc.T33.S3
+import UsLaw.Usc.T20.S1
+import UsLaw.Usc.T25.S4
+import UsLaw.Usc.T33.S1
 import UsLaw.Usc.T34.S0
-import UsLaw.Usc.T42.S7
-import UsLaw.Usc.T42.S8
+import UsLaw.Usc.T42.S6
+import UsLaw.Usc.T42.S9
 import UsLaw.Usc.T5.S3
 
 namespace UsLaw.Faults.Usc.Circular.F0

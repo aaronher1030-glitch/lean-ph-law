@@ -1,64 +1,118 @@
-import UsLaw.Cfr.T2.S0
-import UsLaw.Cfr.T28.S3
-import UsLaw.Cfr.T42.S0
-import UsLaw.Cfr.T42.S10
-import UsLaw.Cfr.T42.S15
-import UsLaw.Cfr.T42.S17
-import UsLaw.Cfr.T42.S19
-import UsLaw.Cfr.T42.S21
-import UsLaw.Cfr.T42.S24
-import UsLaw.Cfr.T42.S9
-import UsLaw.Cfr.T45.S1
-import UsLaw.Cfr.T45.S14
-import UsLaw.Cfr.T45.S2
+import UsLaw.Cfr.T2.S1
+import UsLaw.Cfr.T2.S2
+import UsLaw.Cfr.T28.S4
+import UsLaw.Cfr.T42.S12
+import UsLaw.Cfr.T42.S14
+import UsLaw.Cfr.T45.A0
+import UsLaw.Cfr.T45.S0
+import UsLaw.Cfr.T45.S12
+import UsLaw.Cfr.T45.S16
+import UsLaw.Cfr.T45.S17
+import UsLaw.Cfr.T45.S18
 import UsLaw.Cfr.T45.S3
 import UsLaw.Cfr.T45.S4
-import UsLaw.Cfr.T45.S5
-import UsLaw.Cfr.T45.S6
 import UsLaw.Cfr.T45.S7
-import UsLaw.Cfr.T48.S0
-import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T20.S1
-import UsLaw.Usc.T20.S3
-import UsLaw.Usc.T20.S5
-import UsLaw.Usc.T21.S0
-import UsLaw.Usc.T21.S1
-import UsLaw.Usc.T22.S4
-import UsLaw.Usc.T22.S9
-import UsLaw.Usc.T29.S0
+import UsLaw.Cfr.T45.S8
+import UsLaw.Usc.T18.S0
+import UsLaw.Usc.T20.S0
+import UsLaw.Usc.T20.S2
+import UsLaw.Usc.T20.S8
+import UsLaw.Usc.T22.S12
+import UsLaw.Usc.T22.S3
 import UsLaw.Usc.T29.S1
+import UsLaw.Usc.T29.S3
 import UsLaw.Usc.T31.S1
 import UsLaw.Usc.T42.S0
 import UsLaw.Usc.T42.S1
-import UsLaw.Usc.T42.S11
+import UsLaw.Usc.T42.S10
+import UsLaw.Usc.T42.S12
 import UsLaw.Usc.T42.S13
 import UsLaw.Usc.T42.S14
 import UsLaw.Usc.T42.S15
 import UsLaw.Usc.T42.S16
+import UsLaw.Usc.T42.S17
 import UsLaw.Usc.T42.S19
-import UsLaw.Usc.T42.S2
-import UsLaw.Usc.T42.S20
 import UsLaw.Usc.T42.S21
-import UsLaw.Usc.T42.S24
+import UsLaw.Usc.T42.S23
+import UsLaw.Usc.T42.S25
+import UsLaw.Usc.T42.S26
 import UsLaw.Usc.T42.S27
+import UsLaw.Usc.T42.S28
 import UsLaw.Usc.T42.S3
+import UsLaw.Usc.T42.S31
+import UsLaw.Usc.T42.S32
 import UsLaw.Usc.T42.S4
 import UsLaw.Usc.T42.S5
 import UsLaw.Usc.T42.S6
-import UsLaw.Usc.T42.S7
-import UsLaw.Usc.T42.S8
 import UsLaw.Usc.T42.S9
-import UsLaw.Usc.T43.S3
-import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T50.S4
-import UsLaw.Usc.T7.S4
+import UsLaw.Usc.T43.S1
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T5.S2
+import UsLaw.Usc.T50.S5
+import UsLaw.Usc.T7.S3
 import UsLaw.Usc.T8.S0
-import UsLaw.Usc.T8.S1
 
 namespace UsLaw.Cfr.T45.Refs1
 open UsLaw
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s84.42», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s85.61», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s85.51», "a/1/i", some 2⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s85.51», "a/1/ii", some 3⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s85.42», "b/2", some 5⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s85.61», "d", some 3⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s85.61», "e", some 4⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s85.61», "i", some 11⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T28.«s41.31», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T28.«s41.32», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T28.«s41.51», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s84.4», "b/1", some 10⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T28.«s41.57», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s85.62», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s85.62», "b", some 1⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s85.62», "c", some 2⟩, ⟨UsLaw.Usc.T29.«s791», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.2», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1681», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.2», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1682», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.2», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1683», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.2», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1685», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.2», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1686», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.2», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1687», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.2», "a", some 0⟩, ⟨UsLaw.Usc.T20.«s1688», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.2», "h/2/ii", some 20⟩, ⟨UsLaw.Usc.T20.«s7801», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.2», "h/4", some 26⟩, ⟨UsLaw.Cfr.T45.«s86.2», "h/1", some 15⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.2», "h/4", some 26⟩, ⟨UsLaw.Cfr.T45.«s86.2», "h/2", some 18⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.2», "h/4", some 26⟩, ⟨UsLaw.Cfr.T45.«s86.2», "h/3", some 21⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.2», "k", some 29⟩, ⟨UsLaw.Cfr.T45.«s86.2», "l", some 30⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.2», "k", some 29⟩, ⟨UsLaw.Cfr.T45.«s86.2», "m", some 34⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.2», "k", some 29⟩, ⟨UsLaw.Cfr.T45.«s86.2», "n", some 38⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.2», "k", some 29⟩, ⟨UsLaw.Cfr.T45.«s86.2», "o", some 39⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.3», "d", some 6⟩, ⟨UsLaw.Cfr.T45.«s86.3», "c", some 2⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.4», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s86.3», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.4», "c", some 5⟩, ⟨UsLaw.Cfr.T45.«s86.4», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.6», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s2000e», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.6», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s206», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.6», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s206», "d", some 10⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s86.8», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.9», "a/2", some 2⟩, ⟨UsLaw.Cfr.T45.«s86.9», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.9», "b/1", some 7⟩, ⟨UsLaw.Cfr.T45.«s86.9», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.9», "c", some 9⟩, ⟨UsLaw.Cfr.T45.«s86.9», "b", some 6⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.9», "c", some 9⟩, ⟨UsLaw.Cfr.T45.«s86.9», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.12», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s86.12», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.15», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s86.16», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.15», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s86.17», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.15», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s86.15», "d", some 3⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.15», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s86.15», "e", some 4⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.15», "d", some 3⟩, ⟨UsLaw.Cfr.T45.«s86.15», "e", some 4⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.16», "b", some 3⟩, ⟨UsLaw.Cfr.T45.«s86.17», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.17», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s86.16», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.17», "c", some 7⟩, ⟨UsLaw.Cfr.T45.«s86.16», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.17», "c", some 7⟩, ⟨UsLaw.Cfr.T45.«s86.17», "b/3", some 4⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.17», "c", some 7⟩, ⟨UsLaw.Cfr.T45.«s86.17», "b/4", some 5⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.17», "d", some 8⟩, ⟨UsLaw.Cfr.T45.«s86.16», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.18», "c", some 2⟩, ⟨UsLaw.Usc.T20.«s1681», "a/3", some 3⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s86.18», "c", some 2⟩, ⟨UsLaw.Usc.T20.«s1687», "4", some 11⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s86.18», "c", some 2⟩, ⟨UsLaw.Usc.T42.«s2000b», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s86.18», "c", some 2⟩, ⟨UsLaw.Usc.T42.«s300a–7», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s86.18», "c", some 2⟩, ⟨UsLaw.Usc.T42.«s238n», "", none⟩⟩,
@@ -83,9 +137,16 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s87.2», "", none⟩, ⟨UsLaw.Cfr.T45.«s87.2», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s87.2», "", none⟩, ⟨UsLaw.Cfr.T45.«s87.2», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s87.2», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s87.1», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s87.2», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s87.3», "k", some 16⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s87.2», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s87.1», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s87.2», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s87.3», "k", some 16⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s87.3», "h", some 7⟩, ⟨UsLaw.Usc.T42.«s2000e–1», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s87.3», "ii/2", some 18⟩, ⟨UsLaw.Cfr.T45.«s87.3», "f", some 5⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s87.3», "i/4", some 14⟩, ⟨UsLaw.Cfr.T45.«s87.3», "i/1", some 9⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s87.3», "i/4", some 14⟩, ⟨UsLaw.Cfr.T45.«s87.3», "i/3", some 13⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s87.3», "k/2", some 22⟩, ⟨UsLaw.Cfr.T45.«s87.3», "f", some 5⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s87.3», "k/2", some 22⟩, ⟨UsLaw.Cfr.T45.«s87.3», "k/1/ii", some 19⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s87.3», "l", some 23⟩, ⟨UsLaw.Cfr.T45.«s87.3», "k", some 16⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s87.3», "m", some 24⟩, ⟨UsLaw.Cfr.T45.«s87.3», "k", some 16⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«p87/app-Appendix-B-to-Part-87», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s2000bb», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s88.1», "", none⟩, ⟨UsLaw.Usc.T42.«s300a–7», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s88.1», "", none⟩, ⟨UsLaw.Usc.T42.«s238n», "", none⟩⟩,
@@ -114,7 +175,10 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«p88/app-Appendix-A-to-Part-88», "", none⟩, ⟨UsLaw.Usc.T42.«s300a–7», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«p88/app-Appendix-A-to-Part-88», "", none⟩, ⟨UsLaw.Usc.T42.«s238n», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«p88/app-Appendix-A-to-Part-88», "", none⟩, ⟨UsLaw.Usc.T42.«s18023», "b/1/A", some 5⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«p88/app-Appendix-A-to-Part-88», "", none⟩, ⟨UsLaw.Usc.T42.«s1320a–1», "h", some 18⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«p88/app-Appendix-A-to-Part-88», "", none⟩, ⟨UsLaw.Usc.T42.«s1320a–1», "h", some 18⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«p88/app-Appendix-A-to-Part-88», "", none⟩, ⟨UsLaw.Usc.T42.«s1320c–11», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«p88/app-Appendix-A-to-Part-88», "", none⟩, ⟨UsLaw.Usc.T42.«s1395i–5», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«p88/app-Appendix-A-to-Part-88», "", none⟩, ⟨UsLaw.Usc.T42.«s1395w–22», "j/3/B", some 184⟩⟩,
@@ -148,7 +212,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s90.32», "b/4", some 5⟩, ⟨UsLaw.Usc.T5.«s553», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s90.32», "c", some 7⟩, ⟨UsLaw.Usc.T5.«s553», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s90.32», "d", some 8⟩, ⟨UsLaw.Usc.T5.«s553», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s90.43», "ii/iii", some 18⟩, ⟨UsLaw.Cfr.T45.«s90.47», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s90.43», "c/5/iii", some 25⟩, ⟨UsLaw.Cfr.T45.«s90.47», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s90.44», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s90.47», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s90.47», "b", some 5⟩, ⟨UsLaw.Cfr.T45.«s90.47», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s90.47», "c", some 6⟩, ⟨UsLaw.Cfr.T45.«s90.47», "a", some 0⟩⟩,
@@ -178,10 +242,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s91.46», "c/2", some 8⟩, ⟨UsLaw.Cfr.T45.«s91.46», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s91.46», "d", some 9⟩, ⟨UsLaw.Cfr.T45.«s91.46», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s91.46», "d/1", some 10⟩, ⟨UsLaw.Cfr.T45.«s91.46», "a/1", some 1⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s91.46», "d/2", some 11⟩, ⟨UsLaw.Cfr.T45.«s91.46», "a/1", some 1⟩⟩]
-theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
-
-noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T45.«s91.46», "d/2", some 11⟩, ⟨UsLaw.Cfr.T45.«s91.46», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s91.47», "", none⟩, ⟨UsLaw.Cfr.T45.«s80.9», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s92.1», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s18116», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s92.1», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s92.7», "", none⟩⟩,
@@ -237,7 +298,10 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s92.9», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s92.9», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s92.9», "b/1", some 2⟩, ⟨UsLaw.Cfr.T45.«s92.8», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s92.9», "b/3", some 4⟩, ⟨UsLaw.Cfr.T45.«s92.8», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s92.9», "c", some 6⟩, ⟨UsLaw.Cfr.T45.«s92.9», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s92.9», "c", some 6⟩, ⟨UsLaw.Cfr.T45.«s92.9», "a", some 0⟩⟩]
+theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
+
+noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s92.9», "c", some 6⟩, ⟨UsLaw.Cfr.T45.«s92.9», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s92.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s92.10», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s92.10», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T45.«s92.101», "a/2", some 2⟩⟩,
@@ -301,10 +365,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s93.200», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s93.200», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s93.200», "d", some 5⟩, ⟨UsLaw.Cfr.T45.«s93.200», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s93.205», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s93.100», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s93.205», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s93.205», "a", some 0⟩⟩]
-theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
-
-noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T45.«s93.205», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s93.205», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s93.300», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s93.100», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s93.300», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s93.110», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s93.300», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s93.300», "a", some 0⟩⟩,
@@ -360,7 +421,10 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s95.610», "a/2/vii", some 9⟩, ⟨UsLaw.Cfr.T45.«s1355.57», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s95.610», "a/2/viii/E", some 15⟩, ⟨UsLaw.Cfr.T45.«s95.617», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s95.610», "b/12", some 28⟩, ⟨UsLaw.Cfr.T45.«s307.15», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s95.610», "b/12", some 28⟩, ⟨UsLaw.Cfr.T45.«s1355.52», "i", some 61⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s95.610», "b/12", some 28⟩, ⟨UsLaw.Cfr.T45.«s1355.52», "i", some 59⟩⟩]
+theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
+
+noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s95.610», "c/1/viii/E", some 43⟩, ⟨UsLaw.Cfr.T45.«s95.617», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s95.610», "c/2/vi/E", some 55⟩, ⟨UsLaw.Cfr.T45.«s95.617», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s95.611», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s95.605», "", none⟩⟩,
@@ -379,6 +443,8 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s95.613», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s200.319», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s95.617», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s95.617», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s95.617», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s95.617», "b", some 1⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s95.621», "f/2/i", some 8⟩, ⟨UsLaw.Cfr.T45.«s95.621», "f/1", some 6⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s95.621», "f/4", some 20⟩, ⟨UsLaw.Cfr.T45.«s95.621», "f/1", some 6⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s95.623», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s95.611», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s95.624», "", none⟩, ⟨UsLaw.Cfr.T45.«s95.611», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s95.624», "b/2", some 6⟩, ⟨UsLaw.Cfr.T45.«s95.611», "", none⟩⟩,
@@ -409,6 +475,9 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s96.17», "b", some 3⟩, ⟨UsLaw.Usc.T42.«s300x–21», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.17», "b", some 3⟩, ⟨UsLaw.Usc.T42.«s706», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.17», "b", some 3⟩, ⟨UsLaw.Usc.T42.«s1397e», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s96.30», "b/4", some 11⟩, ⟨UsLaw.Cfr.T45.«s96.30», "b/1", some 2⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s96.30», "b/4", some 11⟩, ⟨UsLaw.Cfr.T45.«s96.30», "b/2", some 5⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s96.30», "b/4", some 11⟩, ⟨UsLaw.Cfr.T45.«s96.30», "b/3", some 8⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.41», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s96.41», "c", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.41», "c/2", some 4⟩, ⟨UsLaw.Cfr.T45.«s96.51», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.44», "c", some 2⟩, ⟨UsLaw.Usc.T42.«s9902», "2", some 5⟩⟩,
@@ -421,13 +490,10 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s96.46», "c", some 2⟩, ⟨UsLaw.Usc.T42.«s300x–53», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.48», "c", some 2⟩, ⟨UsLaw.Usc.T42.«s8623», "d", some 22⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.48», "d", some 3⟩, ⟨UsLaw.Usc.T42.«s8623», "d/4", some 30⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s96.48», "d", some 3⟩, ⟨UsLaw.Usc.T42.«s8624», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s96.48», "d", some 3⟩, ⟨UsLaw.Usc.T42.«s8624», "b", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.48», "d", some 3⟩, ⟨UsLaw.Usc.T42.«s8624», "a/2", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.48», "e", some 4⟩, ⟨UsLaw.Usc.T42.«s8623», "d/3", some 27⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s96.52», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s96.51», "a", some 0⟩⟩]
-theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
-
-noncomputable def r3 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T45.«s96.52», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s96.51», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.52», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s96.51», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.52», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s96.51», "c", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.60», "", none⟩, ⟨UsLaw.Cfr.T45.«s96.51», "", none⟩⟩,
@@ -437,8 +503,8 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s96.66», "e", some 4⟩, ⟨UsLaw.Cfr.T45.«s96.52», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.68», "a/4", some 4⟩, ⟨UsLaw.Cfr.T45.«s96.66», "e", some 4⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.68», "a/5", some 5⟩, ⟨UsLaw.Cfr.T45.«s96.63», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s96.71», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s1397d», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s96.71», "b", some 1⟩, ⟨UsLaw.Usc.T42.«s1397d», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s96.71», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s1397d», "a/2", some 2⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s96.71», "b", some 1⟩, ⟨UsLaw.Usc.T42.«s1397d», "a/5", some 5⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.73», "", none⟩, ⟨UsLaw.Cfr.T42.«s441.252», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.74», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s96.17», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.74», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s96.74», "a", some 0⟩⟩,
@@ -478,7 +544,10 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s96.83», "g", some 25⟩, ⟨UsLaw.Usc.T42.«s8621», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.84», "b", some 1⟩, ⟨UsLaw.Usc.T42.«s8624», "b", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.85», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s8624», "b/2", some 9⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s96.86», "", none⟩, ⟨UsLaw.Usc.T42.«s8624», "b/15", some 38⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s96.86», "", none⟩, ⟨UsLaw.Usc.T42.«s8624», "b/15", some 38⟩⟩]
+theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
+
+noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s96.86», "b", some 1⟩, ⟨UsLaw.Usc.T42.«s8621», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.89», "", none⟩, ⟨UsLaw.Usc.T42.«s8623», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.101», "", none⟩, ⟨UsLaw.Usc.T42.«s254c», "", none⟩⟩,
@@ -547,10 +616,7 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s96.124», "f", some 21⟩, ⟨UsLaw.Cfr.T45.«s96.124», "c", some 10⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.124», "f", some 21⟩, ⟨UsLaw.Cfr.T45.«s96.124», "e", some 15⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.125», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s96.124», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s96.126», "c", some 4⟩, ⟨UsLaw.Cfr.T45.«s96.121», "", none⟩⟩]
-theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
-
-noncomputable def r4 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T45.«s96.126», "c", some 4⟩, ⟨UsLaw.Cfr.T45.«s96.121», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.126», "c", some 4⟩, ⟨UsLaw.Cfr.T45.«s96.126», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.126», "d", some 5⟩, ⟨UsLaw.Cfr.T45.«s96.126», "b/2", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s96.126», "d", some 5⟩, ⟨UsLaw.Cfr.T45.«s96.126», "c", some 4⟩⟩,
@@ -601,7 +667,10 @@ noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s96.137», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s96.124», "c", some 10⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s97.10», "", none⟩, ⟨UsLaw.Cfr.T45.«s97.12», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s97.11», "", none⟩, ⟨UsLaw.Cfr.T45.«s97.12», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s97.12», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s97.12», "b", some 1⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s97.12», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s97.12», "b", some 1⟩⟩]
+theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
+
+noncomputable def r5 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s97.12», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s97.12», "c", some 9⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s97.12», "b/7", some 8⟩, ⟨UsLaw.Usc.T42.«s11841», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s97.12», "c/3", some 12⟩, ⟨UsLaw.Usc.T42.«s3030d», "", none⟩⟩,
@@ -670,10 +739,7 @@ noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.15», "b/1", some 22⟩, ⟨UsLaw.Usc.T42.«s9837b», "b/1/A/i", some 34⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.15», "b/2", some 23⟩, ⟨UsLaw.Cfr.T45.«s98.31», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.15», "b/3", some 24⟩, ⟨UsLaw.Cfr.T45.«s98.32», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.15», "b/4", some 25⟩, ⟨UsLaw.Cfr.T45.«s98.33», "", none⟩⟩]
-theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
-
-noncomputable def r5 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T45.«s98.15», "b/4", some 25⟩, ⟨UsLaw.Cfr.T45.«s98.33», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.15», "b/5", some 26⟩, ⟨UsLaw.Cfr.T45.«s98.33», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.15», "b/6", some 27⟩, ⟨UsLaw.Cfr.T45.«s98.40», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.15», "b/7", some 28⟩, ⟨UsLaw.Cfr.T45.«s98.41», "", none⟩⟩,
@@ -700,38 +766,41 @@ noncomputable def r5 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.16», "h/7", some 25⟩, ⟨UsLaw.Cfr.T45.«s98.21», "g", some 42⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.16», "h/8", some 26⟩, ⟨UsLaw.Cfr.T45.«s98.21», "h", some 48⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.16», "h/9", some 27⟩, ⟨UsLaw.Cfr.T45.«s98.21», "i", some 60⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "h/10/i", some 29⟩, ⟨UsLaw.Cfr.T45.«s98.50», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "h/10/i", some 29⟩, ⟨UsLaw.Cfr.T45.«s98.30», "e/1/iii", some 16⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "h/10/i", some 29⟩, ⟨UsLaw.Cfr.T45.«s98.50», "e", some 14⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "h/10/i", some 29⟩, ⟨UsLaw.Cfr.T45.«s98.20», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "h/10/i", some 29⟩, ⟨UsLaw.Cfr.T45.«s98.46», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "j", some 30⟩, ⟨UsLaw.Cfr.T45.«s98.33», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "j", some 30⟩, ⟨UsLaw.Cfr.T45.«s98.53», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "k", some 31⟩, ⟨UsLaw.Cfr.T45.«s98.45», "l", some 46⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "l", some 32⟩, ⟨UsLaw.Cfr.T45.«s98.41», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "l", some 32⟩, ⟨UsLaw.Cfr.T45.«s98.42», "c", some 14⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "m", some 33⟩, ⟨UsLaw.Cfr.T45.«s98.41», "d", some 32⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "n", some 34⟩, ⟨UsLaw.Cfr.T45.«s98.42», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "o", some 35⟩, ⟨UsLaw.Cfr.T45.«s98.43», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "p", some 36⟩, ⟨UsLaw.Cfr.T45.«s98.44», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "q", some 37⟩, ⟨UsLaw.Cfr.T45.«s98.30», "c", some 4⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "r", some 38⟩, ⟨UsLaw.Cfr.T45.«s98.45», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "s", some 39⟩, ⟨UsLaw.Cfr.T45.«s98.32», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "t", some 40⟩, ⟨UsLaw.Cfr.T45.«s98.31», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "u", some 41⟩, ⟨UsLaw.Cfr.T45.«s98.40», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "v", some 42⟩, ⟨UsLaw.Cfr.T45.«s98.33», "f", some 41⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "v", some 42⟩, ⟨UsLaw.Usc.T42.«s607», "e/2", some 55⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "w/1", some 44⟩, ⟨UsLaw.Cfr.T45.«s98.55», "b", some 1⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "w/2", some 45⟩, ⟨UsLaw.Cfr.T45.«s98.55», "c/1", some 3⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "w/2", some 45⟩, ⟨UsLaw.Cfr.T45.«s98.55», "b", some 1⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "z", some 48⟩, ⟨UsLaw.Cfr.T45.«s98.46», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "bb", some 50⟩, ⟨UsLaw.Usc.T42.«s5122», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "bb/1", some 51⟩, ⟨UsLaw.Usc.T42.«s9837b», "b/1/A/i", some 34⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "bb/2/iii/B", some 57⟩, ⟨UsLaw.Cfr.T45.«s98.41», "a/1/vii", some 19⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "cc", some 58⟩, ⟨UsLaw.Cfr.T45.«s98.45», "m", some 51⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "dd", some 59⟩, ⟨UsLaw.Cfr.T45.«s98.68», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "ff", some 61⟩, ⟨UsLaw.Cfr.T45.«s98.33», "b/1/v", some 35⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.16», "gg", some 62⟩, ⟨UsLaw.Cfr.T45.«s98.42», "b/4", some 13⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "i", some 29⟩, ⟨UsLaw.Cfr.T45.«s98.50», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "i/2", some 31⟩, ⟨UsLaw.Cfr.T45.«s98.30», "e/1/iii", some 16⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "i/4", some 33⟩, ⟨UsLaw.Cfr.T45.«s98.50», "e", some 14⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "i/5", some 34⟩, ⟨UsLaw.Cfr.T45.«s98.20», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "i/5", some 34⟩, ⟨UsLaw.Cfr.T45.«s98.46», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "j", some 35⟩, ⟨UsLaw.Cfr.T45.«s98.33», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "j", some 35⟩, ⟨UsLaw.Cfr.T45.«s98.53», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "k", some 36⟩, ⟨UsLaw.Cfr.T45.«s98.45», "l", some 46⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "l", some 37⟩, ⟨UsLaw.Cfr.T45.«s98.41», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "l", some 37⟩, ⟨UsLaw.Cfr.T45.«s98.42», "c", some 14⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "m", some 38⟩, ⟨UsLaw.Cfr.T45.«s98.41», "d", some 32⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "n", some 39⟩, ⟨UsLaw.Cfr.T45.«s98.42», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "o", some 40⟩, ⟨UsLaw.Cfr.T45.«s98.43», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "p", some 41⟩, ⟨UsLaw.Cfr.T45.«s98.44», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "q", some 42⟩, ⟨UsLaw.Cfr.T45.«s98.30», "c", some 4⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "r", some 43⟩, ⟨UsLaw.Cfr.T45.«s98.45», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "s", some 44⟩, ⟨UsLaw.Cfr.T45.«s98.32», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "t", some 45⟩, ⟨UsLaw.Cfr.T45.«s98.31», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "u", some 46⟩, ⟨UsLaw.Cfr.T45.«s98.40», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "v", some 47⟩, ⟨UsLaw.Cfr.T45.«s98.33», "f", some 41⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "v", some 47⟩, ⟨UsLaw.Usc.T42.«s607», "e/2", some 55⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "w/1", some 49⟩, ⟨UsLaw.Cfr.T45.«s98.55», "b", some 1⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "w/2", some 50⟩, ⟨UsLaw.Cfr.T45.«s98.55», "c/1", some 3⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "w/2", some 50⟩, ⟨UsLaw.Cfr.T45.«s98.55», "b", some 1⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "z", some 53⟩, ⟨UsLaw.Cfr.T45.«s98.46», "", none⟩⟩]
+theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
+
+noncomputable def r6 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "bb", some 55⟩, ⟨UsLaw.Usc.T42.«s5122», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "bb/1", some 56⟩, ⟨UsLaw.Usc.T42.«s9837b», "b/1/A/i", some 34⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "bb/2/iii/B", some 62⟩, ⟨UsLaw.Cfr.T45.«s98.41», "a/1/vii", some 19⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "cc", some 63⟩, ⟨UsLaw.Cfr.T45.«s98.45», "m", some 51⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "dd", some 64⟩, ⟨UsLaw.Cfr.T45.«s98.68», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "ff", some 66⟩, ⟨UsLaw.Cfr.T45.«s98.33», "b/1/v", some 35⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.16», "gg", some 67⟩, ⟨UsLaw.Cfr.T45.«s98.42», "b/4", some 13⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.17», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s98.17», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.18», "c/1", some 5⟩, ⟨UsLaw.Cfr.T45.«s98.18», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.18», "c/1", some 5⟩, ⟨UsLaw.Cfr.T45.«s98.18», "b", some 1⟩⟩,
@@ -754,6 +823,7 @@ noncomputable def r5 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.20», "a/3/ii/B", some 11⟩, ⟨UsLaw.Cfr.T45.«s98.16», "g/7", some 15⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.20», "a/3/ii/B", some 11⟩, ⟨UsLaw.Cfr.T45.«s98.20», "a/3/ii/A", some 10⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.20», "b", some 12⟩, ⟨UsLaw.Cfr.T45.«s98.46», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.20», "b", some 12⟩, ⟨UsLaw.Cfr.T45.«s98.16», "i/5", some 34⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.20», "b/3", some 15⟩, ⟨UsLaw.Cfr.T45.«s98.46», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.20», "c", some 17⟩, ⟨UsLaw.Cfr.T45.«s98.50», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.20», "c", some 17⟩, ⟨UsLaw.Usc.T8.«s1601», "", none⟩⟩,
@@ -780,6 +850,7 @@ noncomputable def r5 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.30», "a/2", some 2⟩, ⟨UsLaw.Cfr.T45.«s98.2», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.30», "c/2", some 6⟩, ⟨UsLaw.Cfr.T45.«s98.30», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.30», "e/1", some 13⟩, ⟨UsLaw.Cfr.T45.«s98.30», "a/2", some 2⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.30», "e/1/iii", some 16⟩, ⟨UsLaw.Cfr.T45.«s98.16», "i/2", some 31⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.30», "e/2", some 17⟩, ⟨UsLaw.Cfr.T45.«s98.30», "e/1", some 13⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.30», "f", some 18⟩, ⟨UsLaw.Cfr.T45.«s98.40», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.30», "f", some 18⟩, ⟨UsLaw.Cfr.T45.«s98.41», "", none⟩⟩,
@@ -793,10 +864,7 @@ noncomputable def r5 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.33», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T45.«s98.43», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.33», "a/4", some 8⟩, ⟨UsLaw.Cfr.T45.«s98.42», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.33», "a/4", some 8⟩, ⟨UsLaw.Cfr.T45.«s98.41», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.33», "a/8", some 21⟩, ⟨UsLaw.Cfr.T45.«s98.45», "l", some 46⟩⟩]
-theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
-
-noncomputable def r6 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T45.«s98.33», "a/8", some 21⟩, ⟨UsLaw.Cfr.T45.«s98.45», "l", some 46⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.33», "b", some 22⟩, ⟨UsLaw.Cfr.T45.«s98.33», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.33», "b/1/ii/A", some 26⟩, ⟨UsLaw.Usc.T42.«s601», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.33», "b/1/ii/B", some 27⟩, ⟨UsLaw.Usc.T42.«s9831», "", none⟩⟩,
@@ -807,7 +875,7 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.33», "b/1/ii/G", some 32⟩, ⟨UsLaw.Usc.T42.«s1396», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.33», "b/1/iii", some 33⟩, ⟨UsLaw.Usc.T20.«s1419», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.33», "b/1/iii", some 33⟩, ⟨UsLaw.Usc.T20.«s1431», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.33», "b/1/v", some 35⟩, ⟨UsLaw.Cfr.T45.«s98.16», "ee", some 60⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.33», "b/1/v", some 35⟩, ⟨UsLaw.Cfr.T45.«s98.16», "ee", some 65⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.33», "c/1", some 37⟩, ⟨UsLaw.Usc.T42.«s1396», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.33», "c/1", some 37⟩, ⟨UsLaw.Usc.T20.«s1419», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.33», "c/1", some 37⟩, ⟨UsLaw.Usc.T20.«s1431», "", none⟩⟩,
@@ -839,13 +907,16 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.42», "b/2/i/B", some 6⟩, ⟨UsLaw.Cfr.T45.«s98.41», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.42», "b/2/ii", some 7⟩, ⟨UsLaw.Cfr.T45.«s98.41», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.42», "c", some 14⟩, ⟨UsLaw.Cfr.T45.«s98.41», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.42», "c", some 14⟩, ⟨UsLaw.Cfr.T45.«s98.16», "l", some 32⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.42», "c", some 14⟩, ⟨UsLaw.Cfr.T45.«s98.16», "l", some 37⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.43», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T45.«s98.43», "a/2", some 5⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.43», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T45.«s98.43», "c", some 22⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.43», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T45.«s98.43», "e/1", some 52⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.43», "b", some 13⟩, ⟨UsLaw.Cfr.T45.«s98.43», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.43», "c/1/i", some 24⟩, ⟨UsLaw.Cfr.T45.«s98.43», "b", some 13⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.43», "c/1/iv/A", some 28⟩, ⟨UsLaw.Usc.T18.«s1111», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.43», "c/1/iv/A", some 28⟩, ⟨UsLaw.Usc.T18.«s1111», "", none⟩⟩]
+theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
+
+noncomputable def r7 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.43», "c/1/iv/I", some 36⟩, ⟨UsLaw.Cfr.T45.«s98.43», "e/4", some 63⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.43», "c/2", some 38⟩, ⟨UsLaw.Cfr.T45.«s98.43», "a/2/i", some 6⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.43», "c/2", some 38⟩, ⟨UsLaw.Cfr.T45.«s98.43», "c/1", some 23⟩⟩,
@@ -916,16 +987,14 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.50», "b/3", some 8⟩, ⟨UsLaw.Cfr.T45.«s98.50», "b/1", some 6⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.50», "b/3", some 8⟩, ⟨UsLaw.Cfr.T45.«s98.50», "b/2", some 7⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.50», "c", some 9⟩, ⟨UsLaw.Cfr.T45.«s98.50», "b", some 5⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.50», "c/1", some 10⟩, ⟨UsLaw.Cfr.T45.«s98.53», "a", some 0⟩⟩]
-theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
-
-noncomputable def r7 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T45.«s98.50», "c/1", some 10⟩, ⟨UsLaw.Cfr.T45.«s98.53», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.50», "c/2", some 11⟩, ⟨UsLaw.Cfr.T45.«s98.53», "g", some 43⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.50», "d", some 13⟩, ⟨UsLaw.Cfr.T45.«s98.54», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.50», "f/1", some 19⟩, ⟨UsLaw.Cfr.T45.«s98.50», "b", some 5⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.50», "f/1", some 19⟩, ⟨UsLaw.Cfr.T45.«s98.50», "d", some 13⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.50», "g", some 21⟩, ⟨UsLaw.Cfr.T45.«s98.50», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.50», "g", some 21⟩, ⟨UsLaw.Cfr.T45.«s98.50», "f", some 18⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.50», "h", some 22⟩, ⟨UsLaw.Cfr.T45.«s98.16», "i/4", some 33⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.50», "h", some 22⟩, ⟨UsLaw.Cfr.T45.«s98.50», "e", some 14⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.52», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s98.52», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.52», "b/1", some 2⟩, ⟨UsLaw.Cfr.T45.«s98.33», "", none⟩⟩,
@@ -943,7 +1012,7 @@ noncomputable def r7 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.53», "a/4/iv", some 26⟩, ⟨UsLaw.Cfr.T45.«s98.53», "a/3", some 12⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.53», "a/4/v", some 27⟩, ⟨UsLaw.Cfr.T45.«s98.33», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.53», "a/10", some 34⟩, ⟨UsLaw.Cfr.T45.«s98.33», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.53», "c", some 39⟩, ⟨UsLaw.Cfr.T45.«s98.16», "j", some 30⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.53», "c", some 39⟩, ⟨UsLaw.Cfr.T45.«s98.16», "j", some 35⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.53», "d", some 40⟩, ⟨UsLaw.Cfr.T45.«s98.55», "c", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.53», "d", some 40⟩, ⟨UsLaw.Cfr.T45.«s98.53», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.53», "e", some 41⟩, ⟨UsLaw.Cfr.T45.«s98.20», "", none⟩⟩,
@@ -967,14 +1036,17 @@ noncomputable def r7 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.55», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s98.55», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.55», "c/3", some 5⟩, ⟨UsLaw.Cfr.T45.«s98.60», "d/2/i", some 12⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.55», "d", some 6⟩, ⟨UsLaw.Cfr.T45.«s98.55», "b", some 1⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.55», "d", some 6⟩, ⟨UsLaw.Cfr.T45.«s98.55», "c", some 2⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.55», "d", some 6⟩, ⟨UsLaw.Cfr.T45.«s98.55», "c", some 2⟩⟩]
+theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
+
+noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.55», "e/1/i", some 9⟩, ⟨UsLaw.Cfr.T45.«s98.10», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.55», "e/2/iv", some 16⟩, ⟨UsLaw.Cfr.T45.«s98.55», "f", some 18⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.55», "e/2/v", some 17⟩, ⟨UsLaw.Cfr.T45.«s98.65», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.55», "f", some 18⟩, ⟨UsLaw.Cfr.T45.«s98.11», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.55», "f", some 18⟩, ⟨UsLaw.Cfr.T45.«s98.16», "d/2", some 5⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.55», "g/2", some 21⟩, ⟨UsLaw.Cfr.T45.«s98.45», "l", some 46⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.55», "h/2", some 24⟩, ⟨UsLaw.Cfr.T45.«s98.16», "w", some 43⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.55», "h/2", some 24⟩, ⟨UsLaw.Cfr.T45.«s98.16», "w", some 48⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.55», "h/4/i", some 27⟩, ⟨UsLaw.Cfr.T45.«s98.60», "d/4", some 15⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.56», "a/2", some 2⟩, ⟨UsLaw.Cfr.T45.«s98.3», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.56», "b/1", some 4⟩, ⟨UsLaw.Cfr.T45.«s98.2», "", none⟩⟩,
@@ -1039,10 +1111,7 @@ noncomputable def r7 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.70», "b/3", some 8⟩, ⟨UsLaw.Cfr.T45.«s98.71», "b", some 23⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.70», "c/3", some 12⟩, ⟨UsLaw.Cfr.T45.«s98.71», "c", some 34⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.70», "d/1", some 14⟩, ⟨UsLaw.Cfr.T45.«s98.70», "b", some 5⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.70», "d/2", some 15⟩, ⟨UsLaw.Cfr.T45.«s98.65», "g", some 6⟩⟩]
-theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
-
-noncomputable def r8 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T45.«s98.70», "d/2", some 15⟩, ⟨UsLaw.Cfr.T45.«s98.65», "g", some 6⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.70», "d/3", some 16⟩, ⟨UsLaw.Cfr.T45.«s98.53», "g", some 43⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.71», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s98.70», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.71», "a/6", some 6⟩, ⟨UsLaw.Usc.T42.«s609», "a/7", some 26⟩⟩,
@@ -1065,20 +1134,22 @@ noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/i", some 14⟩, ⟨UsLaw.Cfr.T45.«s98.15», "a/9", some 11⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/ii", some 15⟩, ⟨UsLaw.Cfr.T45.«s98.15», "b/1", some 22⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/iii", some 16⟩, ⟨UsLaw.Cfr.T45.«s98.15», "b/6", some 27⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/iii", some 16⟩, ⟨UsLaw.Cfr.T45.«s98.16», "u", some 41⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/iii", some 16⟩, ⟨UsLaw.Cfr.T45.«s98.16», "u", some 46⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/iv", some 17⟩, ⟨UsLaw.Cfr.T45.«s98.16», "d/2", some 5⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/v", some 18⟩, ⟨UsLaw.Cfr.T45.«s98.16», "g/8", some 16⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/vi", some 19⟩, ⟨UsLaw.Cfr.T45.«s98.16», "i/4", some 33⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/vi", some 19⟩, ⟨UsLaw.Cfr.T45.«s98.50», "e", some 14⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/vii", some 20⟩, ⟨UsLaw.Cfr.T45.«s98.16», "k", some 31⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/viii", some 21⟩, ⟨UsLaw.Cfr.T45.«s98.16», "r", some 38⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/ix", some 22⟩, ⟨UsLaw.Cfr.T45.«s98.16», "w", some 43⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/x", some 23⟩, ⟨UsLaw.Cfr.T45.«s98.16», "aa", some 49⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/xi", some 24⟩, ⟨UsLaw.Cfr.T45.«s98.16», "cc", some 58⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/vii", some 20⟩, ⟨UsLaw.Cfr.T45.«s98.16», "k", some 36⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/viii", some 21⟩, ⟨UsLaw.Cfr.T45.«s98.16», "r", some 43⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/ix", some 22⟩, ⟨UsLaw.Cfr.T45.«s98.16», "w", some 48⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/x", some 23⟩, ⟨UsLaw.Cfr.T45.«s98.16», "aa", some 54⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/6/xi", some 24⟩, ⟨UsLaw.Cfr.T45.«s98.16», "cc", some 63⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/8/i", some 26⟩, ⟨UsLaw.Cfr.T45.«s98.80», "c/1", some 8⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/8/ii", some 27⟩, ⟨UsLaw.Cfr.T45.«s98.83», "c/1", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/8/iii", some 28⟩, ⟨UsLaw.Cfr.T45.«s98.80», "c/4", some 11⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/9/i", some 30⟩, ⟨UsLaw.Cfr.T45.«s98.15», "a/2", some 2⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/9/iii", some 32⟩, ⟨UsLaw.Cfr.T45.«s98.16», "q", some 37⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/9/ii", some 31⟩, ⟨UsLaw.Cfr.T45.«s98.16», "i/2", some 31⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.81», "b/9/iii", some 32⟩, ⟨UsLaw.Cfr.T45.«s98.16», "q", some 42⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.82», "", none⟩, ⟨UsLaw.Cfr.T45.«s98.12», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.82», "", none⟩, ⟨UsLaw.Cfr.T45.«s98.14», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.83», "d/1/i", some 9⟩, ⟨UsLaw.Cfr.T45.«s98.33», "a", some 0⟩⟩,
@@ -1088,7 +1159,10 @@ noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.83», "d/1/iv", some 12⟩, ⟨UsLaw.Cfr.T45.«s98.45», "c", some 10⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.83», "d/1/v", some 13⟩, ⟨UsLaw.Cfr.T45.«s98.45», "l", some 46⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.83», "d/1/vi", some 14⟩, ⟨UsLaw.Cfr.T45.«s98.45», "m", some 51⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.83», "d/1/vii", some 15⟩, ⟨UsLaw.Cfr.T45.«s98.46», "a/1", some 1⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s98.83», "d/1/vii", some 15⟩, ⟨UsLaw.Cfr.T45.«s98.46», "a/1", some 1⟩⟩]
+theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
+
+noncomputable def r9 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.83», "d/1/viii", some 16⟩, ⟨UsLaw.Cfr.T45.«s98.46», "b", some 4⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.83», "d/1/ix", some 17⟩, ⟨UsLaw.Cfr.T45.«s98.50», "e", some 14⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.83», "d/1/x", some 18⟩, ⟨UsLaw.Cfr.T45.«s98.53», "g", some 43⟩⟩,
@@ -1162,10 +1236,7 @@ noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s98.100», "d/2", some 5⟩, ⟨UsLaw.Cfr.T45.«s98.21», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.100», "d/2", some 5⟩, ⟨UsLaw.Cfr.T45.«s98.21», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.100», "e", some 6⟩, ⟨UsLaw.Cfr.T45.«s98.54», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s98.102», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s98.100», "", none⟩⟩]
-theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
-
-noncomputable def r9 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T45.«s98.102», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s98.100», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.102», "b", some 11⟩, ⟨UsLaw.Cfr.T45.«s98.100», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.102», "b", some 11⟩, ⟨UsLaw.Cfr.T45.«s98.102», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s98.102», "b/1", some 12⟩, ⟨UsLaw.Cfr.T45.«s98.102», "a", some 0⟩⟩,
@@ -1211,81 +1282,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s101.37», "d/1/ii", some 13⟩, ⟨UsLaw.Cfr.T45.«s101.32», "a/4", some 4⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s101.37», "d/2", some 14⟩, ⟨UsLaw.Cfr.T45.«s101.33», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s101.37», "d/3", some 15⟩, ⟨UsLaw.Cfr.T45.«s101.80», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.37», "e", some 16⟩, ⟨UsLaw.Cfr.T45.«s101.37», "c", some 9⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.37», "f", some 17⟩, ⟨UsLaw.Cfr.T48.«s2.101», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.38», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T45.«s101.41», "c", some 4⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.38», "a/2/v/B", some 9⟩, ⟨UsLaw.Cfr.T45.«s101.41», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.40», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s101.93», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.41», "c/4", some 13⟩, ⟨UsLaw.Cfr.T45.«s101.41», "c", some 4⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.55», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s101.55», "c", some 2⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.55», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s101.93», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.60», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s101.20», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.61», "b", some 3⟩, ⟨UsLaw.Cfr.T45.«s101.41», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.70», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s101.74», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.75», "", none⟩, ⟨UsLaw.Cfr.T45.«s101.93», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.80», "d", some 5⟩, ⟨UsLaw.Cfr.T45.«s101.81», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.81», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s101.80», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.81», "b/1", some 2⟩, ⟨UsLaw.Cfr.T45.«s101.81», "b/2", some 3⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.81», "b/2", some 3⟩, ⟨UsLaw.Cfr.T45.«s101.33», "e", some 17⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s101.91», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s101.71», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s102.3», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s182.50», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s303.21», "f", some 10⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s1003.910», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s1003.1410», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s1003.1010», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s1003.810», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s1003.1310», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s1003.410», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s1003.510», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s1003.310», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s1003.1110», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s1003.1210», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s3.404», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s160.404», "b/1/i", some 3⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s160.404», "b/2/i/A", some 7⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s160.404», "b/2/ii/A", some 10⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s160.404», "b/2/iii/A", some 13⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s160.404», "b/2/iv/A", some 16⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s180.90», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s180.90», "c/2/i", some 21⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s180.90», "c/2/ii/A", some 23⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s180.90», "c/2/ii/B", some 24⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s180.90», "c/2/ii/C", some 25⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s182.70», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.606», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s180.70», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s488.447», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s488.1245», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s414.806», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s411.361», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s460.46», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s460.40», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T42.«s438.704», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s150.315», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.805», "c", some 16⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s155.285», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s155.260», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s155.206», "i", some 31⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s93.400», "e", some 4⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s79.3», "a/1/iv", some 8⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s79.3», "b/1/ii", some 18⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T21.«s353», "d/3/E", some 48⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T21.«s350l», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T21.«s331», "jj", some 47⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T42.«s282», "j/5/B", some 288⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T42.«s282», "j", some 96⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T42.«s282», "j/5/D", some 292⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T21.«s355», "o", some 478⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T21.«s355», "p", some 515⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T21.«s355–1», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T21.«s387f», "d/5", some 20⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T21.«s387f», "d", some 5⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T42.«s300gg–18», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T42.«s1302», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T42.«s300gg–118», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T42.«s1320a–7h», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s102.3», "", none⟩, ⟨UsLaw.Usc.T42.«s1320a–8», "a/1", some 1⟩⟩]
+  ⟨⟨UsLaw.Cfr.T45.«s101.37», "e", some 16⟩, ⟨UsLaw.Cfr.T45.«s101.37», "c", some 9⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end UsLaw.Cfr.T45.Refs1

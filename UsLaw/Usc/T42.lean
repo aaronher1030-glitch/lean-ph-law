@@ -78,7 +78,6 @@ import UsLaw.Usc.T42.S3
 import UsLaw.Usc.T42.S30
 import UsLaw.Usc.T42.S31
 import UsLaw.Usc.T42.S32
-import UsLaw.Usc.T42.S33
 import UsLaw.Usc.T42.S4
 import UsLaw.Usc.T42.S5
 import UsLaw.Usc.T42.S6

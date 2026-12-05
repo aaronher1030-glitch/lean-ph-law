@@ -1,9 +1,8 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T26.S0
 import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T26.S2
 import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T26.S4
-import UsLaw.Usc.T26.S5
 
 namespace UsLaw.Faults.Usc.Typo.F29
 open UsLaw

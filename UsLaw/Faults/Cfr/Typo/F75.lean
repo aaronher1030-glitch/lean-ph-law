@@ -1,10 +1,9 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T40.S33
-import UsLaw.Cfr.T40.S70
-import UsLaw.Cfr.T40.S73
-import UsLaw.Cfr.T40.S74
-import UsLaw.Cfr.T40.S75
-import UsLaw.Cfr.T40.S76
+import UsLaw.Cfr.T40.S63
+import UsLaw.Cfr.T40.S64
+import UsLaw.Cfr.T40.S65
+import UsLaw.Cfr.T40.S66
+import UsLaw.Cfr.T40.S67
 
 namespace UsLaw.Faults.Cfr.Typo.F75
 open UsLaw
@@ -26,7 +25,7 @@ noncomputable def f_2274b6a3514f : Fault := { id := "2274b6a3514f", kind := .typ
 /-- /us/cfr/t40/s72.7/e/2: June 31, 1998 is a nonexistent date; June has only 30 days. -/
 noncomputable def f_cdc4c8d2a81b : Fault := { id := "cdc4c8d2a81b", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s72.7», "e/2", some 23⟩, words := "by June 31, 1998", evidence := .reading "by June 31, 1998" "June 31, 1998 is a nonexistent date; June has only 30 days.", note := "June 31, 1998 is a nonexistent date; June has only 30 days." }
 /-- /us/cfr/t40/s72.72/b/5/iii: 'concerning as Acid Rain provision' is a clear typo for 'concerning an Acid Rain provision'. -/
-noncomputable def f_2572a667695b : Fault := { id := "2572a667695b", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s72.72», "b/5/iii", some 28⟩, words := "appeal concerning as Acid Rain provision", evidence := .reading "appeal concerning as Acid Rain provision" "'concerning as Acid Rain provision' is a clear typo for 'concerning an Acid Rain provision'.", note := "'concerning as Acid Rain provision' is a clear typo for 'concerning an Acid Rain provision'." }
+noncomputable def f_2572a667695b : Fault := { id := "2572a667695b", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s72.72», "b/5/iii", some 32⟩, words := "appeal concerning as Acid Rain provision", evidence := .reading "appeal concerning as Acid Rain provision" "'concerning as Acid Rain provision' is a clear typo for 'concerning an Acid Rain provision'.", note := "'concerning as Acid Rain provision' is a clear typo for 'concerning an Acid Rain provision'." }
 /-- /us/cfr/t40/s72.8/d/4/ii: Says 'part 74 of chapter' instead of 'part 74 of this chapter', omitting the word 'this'. -/
 noncomputable def f_c3fe7c0bc75c : Fault := { id := "c3fe7c0bc75c", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s72.8», "d/4/ii", some 12⟩, words := "part 74 of chapter.", evidence := .reading "part 74 of chapter." "Says 'part 74 of chapter' instead of 'part 74 of this chapter', omitting the word 'this'.", note := "Says 'part 74 of chapter' instead of 'part 74 of this chapter', omitting the word 'this'." }
 /-- /us/cfr/t40/s720.102/c/2: Missing preposition 'in' between 'described' and '40 CFR part 703'. -/

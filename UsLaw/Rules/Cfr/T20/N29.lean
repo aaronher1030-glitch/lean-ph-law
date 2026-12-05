@@ -2,320 +2,16 @@ import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T20.S1
 import UsLaw.Cfr.T20.S2
 import UsLaw.Cfr.T20.S3
-import UsLaw.Cfr.T20.S4
 import UsLaw.Cfr.T20.S5
 import UsLaw.Cfr.T20.S6
-import UsLaw.Usc.T26.S3
-import UsLaw.Usc.T42.S5
+import UsLaw.Cfr.T20.S7
+import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T42.S23
+import UsLaw.Usc.T42.S24
 import UsLaw.Usc.T45.S0
 
 namespace UsLaw.Rules.Cfr.T20.N29
 open UsLaw
-
-noncomputable def c_s226_10 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.10», "", none⟩, rules := [{ kind := .effect, who := "Tier I benefit", what := "computed pursuant to paragraphs (a) through (d)", refs := [⟨UsLaw.Cfr.T20.«s226.10», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s226.10», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.10», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s226.10», "d", some 3⟩], quote := "tier I benefit is computed as" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.10», "a", some 0⟩, rules := [{ kind := .effect, who := "tier I PIA", what := "computed from earnings, adjusted, reduced, and rounded down", amt := "multiple of $1", refs := [⟨UsLaw.Cfr.T20.«s225.11», "", none⟩], quote := "computed based on combined railroad and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.10», "b", some 1⟩, rules := [{ kind := .effect, who := "tier I rate", what := "reduced by age reduction fraction before retirement age", refs := [⟨UsLaw.Cfr.T20.«s216.31», "", none⟩], quote := "rate from paragraph (a) of this" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.10», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "reduce tier I rate by title II monthly benefit", quote := "reduced by the amount of any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.10», "d", some 3⟩, rules := [{ kind := .effect, who := "tier I", what := "subject to automatic annual increases", quote := "subject to automatic annual increases as" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s226_11 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.11», "", none⟩, rules := [{ kind := .effect, who := "employee tier II", what := "based only on railroad service", quote := "based only on railroad service" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.11», "a", some 0⟩, rules := [{ kind := .effect, who := "employee tier II", what := "service * average monthly comp * .007", refs := [⟨UsLaw.Cfr.T20.«s226.11», "a", some 0⟩], quote := "multiplied by seven-tenths of 1 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.11», "b", some 1⟩, rules := [{ kind := .effect, who := "employee tier II", what := "reduced by 25 percent vested dual benefit", cond := ["entitled to vested dual benefit"], refs := [⟨UsLaw.Cfr.T20.«s226.11», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s226.12», "", none⟩], quote := "reduced by 25 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.11», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.11», "c/1", some 3⟩, rules := [{ kind := .effect, who := "employee tier II", what := "reduced by max minus spouse/suppl reductions", cond := ["railroad retirement family max applies", "c/1 smaller than c/2"], refs := [⟨UsLaw.Cfr.T20.«s226.11», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s226.11», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.50», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.51», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.52», "", none⟩], quote := "The difference between the total railroad" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.11», "c/2", some 4⟩, rules := [{ kind := .effect, who := "employee tier II", what := "reduced by total tier II amount", cond := ["railroad retirement family max applies", "c/2 smaller than c/1"], refs := [⟨UsLaw.Cfr.T20.«s226.11», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s226.11», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.50», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.51», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.52», "", none⟩], quote := "The total tier II amount from" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.11», "d", some 5⟩, rules := [{ kind := .effect, who := "employee tier II", what := "reduced for age under 226.10", cond := ["entitled to reduced age annuity"], exc := ["employee has 30 years service"], refs := [⟨UsLaw.Cfr.T20.«s226.11», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s226.11», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.11», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s216.31», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.10», "", none⟩], quote := "reduced in the same manner as" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.11», "e", some 6⟩, rules := [{ kind := .effect, who := "employee tier II", what := "increased by 32.5 percent tier I COLA", cond := ["annuity begins on or before COLA date"], refs := [⟨UsLaw.Cfr.T20.«s226.11», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s226.11», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.11», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s226.11», "d", some 5⟩], quote := "increased by 32.5 percent of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s226_12 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.12», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.12», "a/1", some 1⟩, rules := [{ kind := .right, who := "employee working railroad 1974", what := "entitled to vested dual benefit", cond := ["worked railroad 1974, retired after 1974", "10yr railroad and SS eligible 1974-12-31"], refs := [⟨UsLaw.Cfr.T20.«s226.12», "a", some 0⟩], quote := "is considered vested if on December" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.12», "a/2", some 2⟩, rules := [{ kind := .right, who := "employee not working railroad 1974", what := "entitled to vested dual benefit", cond := ["25yr rail pre-1975 or current connection"], refs := [⟨UsLaw.Cfr.T20.«s226.12», "a", some 0⟩], quote := "also considered vested under the same" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.12», "a/3", some 3⟩, rules := [{ kind := .right, who := "employee 10-24yr railroad pre-1975", what := "entitled to vested dual benefit", cond := ["left pre-1975, no current connection", "SS eligible at end of year left"], refs := [⟨UsLaw.Cfr.T20.«s226.12», "a", some 0⟩], quote := "considered vested only if he or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.12», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.12», "b/1", some 5⟩, rules := [{ kind := .effect, who := "vested dual benefit", what := "rail PIA + SS PIA - combined PIA", refs := [⟨UsLaw.Cfr.T20.«s226.12», "b", some 4⟩], quote := "The combined earnings dual benefit PIA" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.12», "b/2", some 6⟩, rules := [{ kind := .effect, who := "vested dual benefit", what := "adjusted for applicable COLA", refs := [⟨UsLaw.Cfr.T20.«s226.12», "b/1", some 5⟩, ⟨UsLaw.Cfr.T20.«s226.13», "", none⟩], quote := "adjusted for any applicable cost-of-living" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.12», "b/3", some 7⟩, rules := [{ kind := .effect, who := "vested dual benefit", what := "reduced for age under 226.10", cond := ["entitled to reduced age annuity"], exc := ["employee has 30 years service"], refs := [⟨UsLaw.Cfr.T20.«s226.12», "b/2", some 6⟩, ⟨UsLaw.Cfr.T20.«s216.1», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.10», "", none⟩], quote := "reduced in the same manner as" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.12», "b/4", some 8⟩, rules := [{ kind := .effect, who := "vested dual benefit", what := "may be reduced for insufficient funding", quote := "reduced for insufficient funding as shown" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s226_13 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.13», "", none⟩, rules := [{ kind := .effect, who := "vested dual benefit", what := "increased by COLA based on SS increases", cond := ["annuity begins June 1 1975 or later"], when := "1975-01-01 to annuity start or 1982-01-01", quote := "cost-of-living increase is added to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_14 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.14», "", none⟩, rules := [{ kind := .effect, who := "regular annuity rate", what := "sum of employee tier I, II, dual", refs := [⟨UsLaw.Cfr.T20.«s226.10», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.11», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.12», "", none⟩], quote := "total of the employee tier I," }] }],
-    worded := [none] }
-
-noncomputable def c_s226_15 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.15», "", none⟩, rules := [{ kind := .effect, who := "employee annuity", what := "may be reduced by medicare, tax, garnishment", quote := "may be reduced by premiums required" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_16 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.16», "", none⟩, rules := [{ kind := .right, who := "employee", what := "entitled to supplemental annuity", cond := ["meets requirements of 216.41"], amt := "$23 plus $4 per year over 25, max $43", refs := [⟨UsLaw.Cfr.T20.«s216.41», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.50», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.51», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.52», "", none⟩], quote := "supplemental annuity is payable in addition" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.2», "", none⟩, rules := [{ kind := .definition, who := "Annuity", what := "payment due entitled individual for calendar month", quote := "Annuity means a payment due an" },
-        { kind := .definition, who := "Eligible", what := "individual meets annuity requirements but has not applied", quote := "Eligible means that an individual meets" },
-        { kind := .definition, who := "Employee", what := "individual who is or was employer service", quote := "Employee means an individual who is" },
-        { kind := .definition, who := "Entitled", what := "individual applied for and established rights to benefits", quote := "Entitled means that an individual has" },
-        { kind := .definition, who := "Railroad Retirement Act", what := "Railroad Retirement Act of 1974, as amended", quote := "Railroad Retirement Act means the Railroad" },
-        { kind := .definition, who := "Retirement age", what := "age 65 or age under SSA 216(l)", quote := "Retirement age means, with respect to" },
-        { kind := .definition, who := "Social Security Act", what := "Social Security Act as amended", quote := "Social Security Act means the Social" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_3 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.3», "", none⟩, rules := [{ kind := .other, who := "Railroad Retirement Board", what := "identifies related regulations in chapter", quote := "part is closely related to part" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_30 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.30», "a", some 0⟩, rules := [{ kind := .effect, who := "spouse or divorced spouse tier I", what := "SS-equivalent amount based on combined earnings", quote := "tier I of a spouse or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.30», "b", some 1⟩, rules := [{ kind := .effect, who := "spouse or divorced spouse tier I", what := "adjusted for disabled employee disability benefits", refs := [⟨UsLaw.Cfr.T20.«s226.70», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.71», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.72», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.73», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.74», "", none⟩], quote := "adjusted for other disability benefits received" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.30», "c", some 2⟩, rules := [{ kind := .effect, who := "spouse or divorced spouse tier I", what := "reduced by spouse's government pension", refs := [⟨UsLaw.Cfr.T20.«s226.30», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s226.30», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.31», "", none⟩], quote := "reduced (but not below zero) by" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.30», "d", some 3⟩, rules := [{ kind := .effect, who := "spouse or divorced spouse tier I", what := "rounded to next lower multiple of $1", exc := ["receiving 60/30 or disability post-1984"], refs := [⟨UsLaw.Cfr.T20.«s226.30», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s226.30», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.30», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s226.10», "a", some 0⟩], quote := "rounded to the next lower multiple" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.30», "e", some 4⟩, rules := [{ kind := .effect, who := "spouse or divorced spouse tier I", what := "reduced for age before retirement age", cond := ["entitled to reduced age annuity"], refs := [⟨UsLaw.Cfr.T20.«s226.30», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s216.51», "", none⟩, ⟨UsLaw.Cfr.T20.«s216.52», "", none⟩], quote := "multiplied by a fraction for each" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.30», "f", some 5⟩, rules := [{ kind := .effect, who := "spouse or divorced spouse tier I", what := "reduced by title II social security benefit", refs := [⟨UsLaw.Cfr.T20.«s226.30», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s226.30», "e", some 4⟩], quote := "reduced by the amount of any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.30», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.30», "g/1", some 7⟩, rules := [{ kind := .effect, who := "spouse tier I", what := "reduced by spouse own employee tier I", cond := ["either employee or spouse served pre-1975"], refs := [⟨UsLaw.Cfr.T20.«s226.30», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s226.30», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s226.30», "f", some 5⟩, ⟨UsLaw.Cfr.T20.«s226.10», "", none⟩], quote := "reduced (but not below zero) by" },
-        { kind := .effect, who := "spouse total annuity rate", what := "reduced by spouse own total annuity rate", cond := ["both employee and spouse started post-1974"], refs := [⟨UsLaw.Cfr.T20.«s226.14», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.33», "", none⟩], quote := "spouse's total annuity rate, as shown" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.30», "g/2", some 8⟩, rules := [{ kind := .effect, who := "divorced spouse tier I", what := "reduced by divorced spouse employee annuity", refs := [⟨UsLaw.Cfr.T20.«s226.30», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s226.30», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s226.30», "f", some 5⟩, ⟨UsLaw.Cfr.T20.«s226.14», "", none⟩], quote := "reduced (but not below zero) by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s226_31 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "a", some 0⟩, rules := [{ kind := .effect, who := "spouse or divorced spouse tier I", what := "reduced if recipient receives public pension", refs := [⟨UsLaw.Cfr.T20.«s226.31», "b", some 1⟩], quote := "reduced if the spouse/divorced spouse is" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "b", some 1⟩, rules := [{ kind := .effect, who := "spouse or divorced spouse tier I", what := "reduced monthly for noncovered government pension", exc := ["meets exceptions in paragraph (d)"], refs := [⟨UsLaw.Cfr.T20.«s226.31», "d", some 3⟩], quote := "reduced each month the annuitant is" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "c", some 2⟩, rules := [{ kind := .power, who := "Railroad Retirement Board", what := "determine monthly equivalent of lump-sum pension", quote := "Board will determine how much the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "d/1", some 4⟩, rules := [{ kind := .exemption, who := "annuitant", what := "exempt from public pension reduction", cond := ["pension based on interstate instrumentality employment"], refs := [⟨UsLaw.Cfr.T20.«s226.31», "b", some 1⟩], quote := "based on employment for an interstate" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "d/2", some 5⟩, rules := [{ kind := .exemption, who := "annuitant", what := "exempt from public pension reduction", cond := ["pension eligible Dec 1977-Nov 1982", "meets Jan 1977 SS requirements"], refs := [⟨UsLaw.Cfr.T20.«s226.31», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.31», "e", some 8⟩], quote := "receives or is eligible to receive" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "d/3", some 6⟩, rules := [{ kind := .exemption, who := "annuitant", what := "exempt from public pension reduction", cond := ["pension eligible pre-July 1983", "meets one-half support test"], refs := [⟨UsLaw.Cfr.T20.«s226.31», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.31», "d/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s226.31», "e", some 8⟩], quote := "eligible (as defined in paragraph (d)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "d/4", some 7⟩, rules := [{ kind := .effect, who := "Board", what := "deems annuitant eligible in given month", cond := ["delay requirement was only obstacle"], refs := [⟨UsLaw.Cfr.T20.«s226.31», "d/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s226.31», "d/3", some 6⟩], quote := "consider the annuitant to be eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "e", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "e/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "e/1/i", some 10⟩, rules := [{ kind := .definition, who := "one-half support test", what := "support at disability beginning", cond := ["employee had ongoing period of disability"], refs := [⟨UsLaw.Cfr.T20.«s226.31», "d/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s226.31», "d/3", some 6⟩], quote := "At the beginning of the employee's" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "e/1/ii", some 11⟩, rules := [{ kind := .definition, who := "one-half support test", what := "support when employee became entitled", cond := ["employee had ongoing period of disability"], refs := [⟨UsLaw.Cfr.T20.«s226.31», "d/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s226.31», "d/3", some 6⟩], quote := "At the time the employee became" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "e/2", some 12⟩, rules := [{ kind := .definition, who := "one-half support test", what := "support when employee became entitled", cond := ["employee had no period of disability"], refs := [⟨UsLaw.Cfr.T20.«s226.31», "d/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s226.31», "d/3", some 6⟩], quote := "at the time the employee became" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "f/1", some 14⟩, rules := [{ kind := .duty, who := "Railroad Retirement Board", what := "reduce tier I by two-thirds pension", cond := ["eligible for government pension after June 1983"], refs := [⟨UsLaw.Cfr.T20.«s226.31», "b", some 1⟩], quote := "Board will reduce (to zero, if" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "f/2", some 15⟩, rules := [{ kind := .duty, who := "Railroad Retirement Board", what := "reduce tier I by pension amount", cond := ["eligible pre-July 1983", "no paragraph (d) exception"], refs := [⟨UsLaw.Cfr.T20.«s226.31», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.31», "d", some 3⟩], quote := "Board will reduce (to zero, if" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.31», "g", some 16⟩, rules := [{ kind := .exemption, who := "claimants", what := "exempt from public pension reduction", cond := ["filed and entitled before December 1977"], quote := "not applied to claimants who both" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16] }
-
-noncomputable def c_s226_32 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.32», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.32», "a", some 0⟩, rules := [{ kind := .effect, who := "spouse tier II", what := "45 percent of employee tier II", refs := [⟨UsLaw.Cfr.T20.«s226.11», "", none⟩], quote := "multiplied by 45 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.32», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.32», "b/1", some 2⟩, rules := [{ kind := .effect, who := "spouse tier II", what := "increased by spouse tier I employee reduction", cond := ["employee or spouse had pre-1975 service"], refs := [⟨UsLaw.Cfr.T20.«s226.30», "g", some 6⟩], quote := "The restored amount is the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.32», "b/2", some 3⟩, rules := [{ kind := .effect, who := "restored amount", what := "recomputed upon govt pension or SS entitlement", refs := [⟨UsLaw.Cfr.T20.«s226.32», "b/1", some 2⟩], quote := "restored amount is recomputed if the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.32», "b/3", some 4⟩, rules := [{ kind := .effect, who := "restored amount", what := "increased by COLA percentage", refs := [⟨UsLaw.Cfr.T20.«s226.32», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s226.32», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s226.32», "e", some 9⟩], quote := "multiplied by the percentage increase that" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.32», "c", some 5⟩, rules := [{ kind := .effect, who := "spouse tier II", what := "reduced by half of employee takeback", cond := ["employee tier II reduced under 3(g)(2)"], quote := "reduced by one half of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.32», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.32», "d/1", some 7⟩, rules := [{ kind := .effect, who := "spouse tier II", what := "reduced by family maximum reduction amount", cond := ["family max applies", "d/1 smaller than d/2"], refs := [⟨UsLaw.Cfr.T20.«s226.32», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s226.32», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.32», "c", some 5⟩, ⟨UsLaw.Cfr.T20.«s226.50», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.51», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.52», "", none⟩], quote := "total railroad retirement maximum reduction amount" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.32», "d/2", some 8⟩, rules := [{ kind := .effect, who := "spouse tier II", what := "reduced by previous spouse tier II rate", cond := ["family max applies", "d/2 smaller than d/1"], refs := [⟨UsLaw.Cfr.T20.«s226.32», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s226.32», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.32», "c", some 5⟩, ⟨UsLaw.Cfr.T20.«s226.50», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.51», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.52», "", none⟩], quote := "The previous spouse tier II rate" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.32», "e", some 9⟩, rules := [{ kind := .effect, who := "spouse tier II", what := "increased by employee tier II COLA percentage", refs := [⟨UsLaw.Cfr.T20.«s226.32», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s226.32», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.32», "c", some 5⟩, ⟨UsLaw.Cfr.T20.«s226.32», "d", some 6⟩, ⟨UsLaw.Cfr.T20.«s226.11», "e", some 6⟩], quote := "increased by the same percentage as" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.32», "f", some 10⟩, rules := [{ kind := .effect, who := "spouse tier II", what := "reduced for age under 226.30(e)", cond := ["spouse entitled to reduced age annuity"], refs := [⟨UsLaw.Cfr.T20.«s226.32», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s226.32», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.32», "c", some 5⟩, ⟨UsLaw.Cfr.T20.«s226.32», "d", some 6⟩, ⟨UsLaw.Cfr.T20.«s226.32», "e", some 9⟩, ⟨UsLaw.Cfr.T20.«s216.51», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.30», "e", some 4⟩], quote := "reduced in the same manner as" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s226_33 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.33», "", none⟩, rules := [{ kind := .effect, who := "spouse regular annuity rate", what := "sum of final tier I and II", refs := [⟨UsLaw.Cfr.T20.«s226.30», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.32», "", none⟩], quote := "added together to obtain the total" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_34 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.34», "", none⟩, rules := [{ kind := .effect, who := "divorced spouse regular annuity rate", what := "equal to tier I amount", refs := [⟨UsLaw.Cfr.T20.«s226.30», "", none⟩], quote := "equal to his or her tier" },
-        { kind := .prohibition, who := "divorced spouse", what := "receive tier II benefit", refs := [⟨UsLaw.Cfr.T20.«s226.32», "", none⟩], quote := "divorced spouse is not entitled to" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_35 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.35», "", none⟩, rules := [{ kind := .effect, who := "spouse or divorced spouse regular annuity", what := "may be reduced by medicare, taxes, debts", quote := "may be reduced by premiums required" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_50 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.50», "", none⟩, rules := [{ kind := .effect, who := "family benefits", what := "monthly ceiling limits employee and spouse annuities", refs := [⟨UsLaw.Cfr.T20.«s226.51», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.52», "", none⟩], quote := "monthly ceiling on total family benefits" },
-        { kind := .procedure, who := "Railroad Retirement Board", what := "reduce spouse tier II, supplemental, employee tier II", cond := ["annuities exceed family maximum"], refs := [⟨UsLaw.Cfr.T20.«s226.51», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.52», "", none⟩], quote := "first the spouse tier II, then" },
-        { kind := .procedure, who := "Railroad Retirement Board", what := "recompute family maximum reduction upon triggering events", refs := [⟨UsLaw.Cfr.T20.«s226.51», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.52», "", none⟩], quote := "recomputed if the employee's tier II" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_51 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.51», "", none⟩, rules := [{ kind := .effect, who := "railroad retirement family maximum", what := "FAMC up to 1/24 tier I max + 80% excess", amt := "min $1,200, max FAMC", refs := [⟨UsLaw.Cfr.T20.«s226.51», "", none⟩], quote := "" },
-        { kind := .definition, who := "final average monthly compensation", what := "two highest-earnings years tier II earnings divided by 24", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_52 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.52», "", none⟩, rules := [{ kind := .effect, who := "total annuity amount subject to maximum", what := "sum of paragraphs (a) and (b) amounts", refs := [⟨UsLaw.Cfr.T20.«s226.52», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s226.52», "b", some 4⟩], quote := "" },
-        { kind := .effect, who := "hypothetical spouse annuity amount", what := "included from employee annuity beginning date", cond := ["spouse not entitled when maximum calculated"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.52», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.52», "a/1", some 1⟩, rules := [{ kind := .effect, who := "employee annuity amount", what := "tier I amount per § 226.71", refs := [⟨UsLaw.Cfr.T20.«s226.71», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.52», "a/2", some 2⟩, rules := [{ kind := .effect, who := "employee annuity amount", what := "employee tier II rate before family maximum reduction", refs := [⟨UsLaw.Cfr.T20.«s226.11», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.52», "a/3", some 3⟩, rules := [{ kind := .effect, who := "employee annuity amount", what := "initial supplemental annuity rate before private pension reduction", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.52», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.52», "b/1", some 5⟩, rules := [{ kind := .effect, who := "spouse annuity amount", what := "spouse tier I amount per § 226.30", refs := [⟨UsLaw.Cfr.T20.«s226.30», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.52», "b/2", some 6⟩, rules := [{ kind := .effect, who := "spouse annuity amount", what := "spouse tier II rate before maximum or age reduction", refs := [⟨UsLaw.Cfr.T20.«s226.11», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s226_60 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.60», "", none⟩, rules := [{ kind := .effect, who := "tier II years of service and AMC", what := "based on creditable service and compensation", quote := "" },
-        { kind := .effect, who := "yearly compensation in computing AMC", what := "capped at twelve times tier II monthly maximum", amt := "max 12 * tier II monthly max", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_61 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.61», "a", some 0⟩, rules := [{ kind := .effect, who := "employee", what := "deemed to have filed claim for military service", cond := ["a/1", "a/2", "a/3", "a/4"], refs := [⟨UsLaw.Cfr.T20.«s226.61», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.61», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s226.61», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s226.61», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.61», "a/1", some 1⟩, rules := [{ kind := .effect, who := "employee", what := "indicates military service on application or signed statement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.61», "a/2", some 2⟩, rules := [{ kind := .effect, who := "employee", what := "does not specifically request Social Security wage crediting", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.61», "a/3", some 3⟩, rules := [{ kind := .effect, who := "military service", what := "creditable under Railroad Retirement Act", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.61», "a/4", some 4⟩, rules := [{ kind := .effect, who := "employee", what := "using military service as railroad service is advantageous", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.61», "b", some 5⟩, rules := [{ kind := .effect, who := "military service", what := "usable from annuity beginning date", when := "no earlier than 12 months before filing", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s226_62 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.62», "", none⟩, rules := [{ kind := .effect, who := "average monthly compensation", what := "total highest 60 months railroad compensation divided by 60", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_63 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.63», "a", some 0⟩, rules := [{ kind := .effect, who := "monthly compensation", what := "total reported yearly compensation divided by credited service months", cond := ["Board records lack monthly compensation for year"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.63», "b", some 1⟩, rules := [{ kind := .effect, who := "average monthly compensation", what := "indexed by ratio of indexing year to indexed wages", cond := ["no railroad service in 60-month period", "employed by listed government agency"], refs := [⟨UsLaw.Cfr.T20.«s216.16», "", none⟩], quote := "" },
-        { kind := .definition, who := "indexing year", what := "second year before the year annuity begins", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s226_70 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.70», "", none⟩, rules := [{ kind := .effect, who := "spouse or divorced spouse tier I benefit", what := "reduced due to workers' compensation or public disability", refs := [⟨UsLaw.Cfr.T20.«s226.71», "", none⟩], quote := "" },
-        { kind := .effect, who := "spouse and divorced spouse tier I reduction", what := "reduction amount divided equally between both benefits", cond := ["both spouse and divorced spouse annuities payable"], quote := "" },
-        { kind := .effect, who := "employee tier I benefit", what := "reduced by total reduction minus spouse reductions", refs := [⟨UsLaw.Cfr.T20.«s226.71», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_71 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.71», "a", some 0⟩, rules := [{ kind := .effect, who := "reduction for other disability benefits", what := "begins first month receiving disability annuity and other benefit", quote := "" },
-        { kind := .effect, who := "reduction for other disability benefits", what := "ends month before age 65 or when benefit ends", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.71», "b", some 1⟩, rules := [{ kind := .effect, who := "reduction for other disability benefits", what := "equals paragraph (b)(1) amount minus paragraph (b)(2) amount", refs := [⟨UsLaw.Cfr.T20.«s226.71», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s226.71», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.71», "b/1", some 2⟩, rules := [{ kind := .effect, who := "total disability and tier I amount", what := "tier I rates before reduction plus disability benefit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.71», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.71», "b/2/i", some 4⟩, rules := [{ kind := .effect, who := "reduction baseline alternative", what := "eighty percent of employee average current earnings", amt := "80%", refs := [⟨UsLaw.Cfr.T20.«s226.71», "c", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.71», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "reduction baseline alternative", what := "total tier I rates per paragraph (b)(1)", refs := [⟨UsLaw.Cfr.T20.«s226.71», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.71», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.71», "c/1", some 7⟩, rules := [{ kind := .effect, who := "average current earnings alternative", what := "AMW used to compute tier I AMW PIA", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.71», "c/2", some 8⟩, rules := [{ kind := .effect, who := "average current earnings alternative", what := "1/60 highest consecutive five-year post-1950 covered earnings", amt := "rounded down to multiple of $1", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.71», "c/3", some 9⟩, rules := [{ kind := .effect, who := "average current earnings alternative", what := "1/12 highest earnings in disability year and 5 preceding", amt := "rounded down to multiple of $1", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s226_72 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.72»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.72», "", none⟩, rules := [{ kind := .exemption, who := "tier I benefit", what := "not reduced for specified types of disability benefits", refs := [⟨UsLaw.Cfr.T20.«s226.72», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s226.72», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s226.72», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s226.72», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s226.72», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s226.72», "f", some 5⟩, ⟨UsLaw.Cfr.T20.«s226.72», "g", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.72», "a", some 0⟩, rules := [{ kind := .exemption, who := "benefit under pre-Feb 19, 1981 law", what := "exempt from tier I reduction", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.72», "b", some 1⟩, rules := [{ kind := .exemption, who := "Federal disability benefit", what := "exempt from tier I reduction", cond := ["service non-state/local and covered by SSA"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.72», "c", some 2⟩, rules := [{ kind := .exemption, who := "Federal, state, or local disability benefit", what := "exempt from tier I reduction", cond := ["substantially all state or local employment covered"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.72», "d", some 3⟩, rules := [{ kind := .exemption, who := "Veteran's Administration benefit", what := "exempt from tier I reduction", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.72», "e", some 4⟩, rules := [{ kind := .exemption, who := "private disability benefits", what := "exempt from tier I reduction", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.72», "f", some 5⟩, rules := [{ kind := .exemption, who := "FELA payments", what := "exempt from tier I reduction", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.72», "g", some 6⟩, rules := [{ kind := .exemption, who := "needs-based benefits", what := "exempt from tier I reduction", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s226_73 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.73»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.73», "", none⟩, rules := [{ kind := .effect, who := "reduction amount", what := "not changed by recomputation or general benefit adjustments", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.73», "a", some 0⟩, rules := [{ kind := .effect, who := "reduction amount", what := "recomputed as if spouse was entitled on reduction date", cond := ["spouse becomes entitled after reduction effective date"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.73», "b", some 1⟩, rules := [{ kind := .effect, who := "reduction amount", what := "recomputed using initial employee tier I rate", cond := ["spouse or divorced spouse tier I ends"], when := "month after spouse tier I benefit ends", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.73», "c", some 2⟩, rules := [{ kind := .effect, who := "reduction amount", what := "recomputed when average current earnings are redetermined", refs := [⟨UsLaw.Cfr.T20.«s226.74», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.73», "d", some 3⟩, rules := [{ kind := .effect, who := "reduction amount", what := "recomputed to use new other disability benefit rate", cond := ["amount of other disability benefit changes"], when := "beginning date new rate is payable", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s226_74 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.74»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.74», "a", some 0⟩, rules := [{ kind := .procedure, who := "Board", what := "redetermines average current earnings in year two and every three years", when := "year 2, then every 3 years", quote := "" },
-        { kind := .effect, who := "redetermined reduction amount", what := "applies if lower, effective January following redetermination", when := "January of year after redetermination", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.74», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.74», "b/1", some 2⟩, rules := [{ kind := .effect, who := "redetermined average current earnings", what := "initial amount multiplied by wage ratio to base year", amt := "rounded down to multiple of $1", refs := [⟨UsLaw.Cfr.T20.«s226.74», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.74», "b/2", some 3⟩, rules := [{ kind := .effect, who := "redetermined average current earnings", what := "initial amount multiplied by 1977 Q1 wage ratio", cond := ["reduction first computed before 1978"], amt := "rounded down to multiple of $1", refs := [⟨UsLaw.Cfr.T20.«s226.74», "b", some 1⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s226_90 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.90»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.90», "", none⟩, rules := [{ kind := .permission, who := "employee annuity", what := "may be recomputed for additional post-annuity service and wages", quote := "" },
-        { kind := .effect, who := "annuity recomputation", what := "recomputed only if increase >$1/month or lump-sum >$5", amt := ">$1/month or lump-sum >$5", quote := "" },
-        { kind := .duty, who := "employee", what := "must stop working in railroad industry before recomputed payment", quote := "" },
-        { kind := .effect, who := "recomputed tier I component", what := "payable January 1 after year wages or compensation earned", quote := "" },
-        { kind := .effect, who := "recomputed tier II component", what := "payable from date annuity is reinstated after work ceases", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s226_91 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.91»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.91», "a", some 0⟩, rules := [{ kind := .effect, who := "tier I PIA", what := "recomputed using higher post-annuity wages or compensation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s226.91», "b", some 1⟩, rules := [{ kind := .effect, who := "tier II rate", what := "recomputed with additional service and higher monthly compensation", refs := [⟨UsLaw.Cfr.T20.«s226.11», "", none⟩, ⟨UsLaw.Cfr.T20.«s226.62», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s226_92 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s226.92»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s226.92», "", none⟩, rules := [{ kind := .effect, who := "spouse or divorced spouse annuity", what := "recomputed using employee recomputed tier I and tier II", cond := ["increase >$1 monthly or lump-sum >$5"], amt := ">$1/month or lump-sum >$5", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s227_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s227.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s227.1», "", none⟩, rules := [{ kind := .purpose, who := "supplemental annuity rules", what := "explains computation of supplemental annuity under § 216.12", refs := [⟨UsLaw.Cfr.T20.«s216.12», "", none⟩], quote := "" },
-        { kind := .right, who := "employee", what := "entitled to supplemental annuity if meeting § 216.12 requirements", refs := [⟨UsLaw.Cfr.T20.«s216.12», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s227_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s227.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s227.2», "", none⟩, rules := [{ kind := .effect, who := "initial supplemental annuity rate", what := "$23 for 25 years plus $4/year through 30", amt := "$23 to $43", quote := "" }] }],
-    worded := [none] }
 
 noncomputable def c_s227_3 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s227.3»,
@@ -381,14 +77,14 @@ noncomputable def c_s228_14 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s228.14»,
     items := [
       { loc := ⟨UsLaw.Cfr.T20.«s228.14», "a", some 0⟩, rules := [{ kind := .definition, who := "family maximum", what := "limit on total monthly benefits payable on earnings record", quote := "This limited amount is called the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s228.14», "b", some 1⟩, rules := [{ kind := .effect, who := "total tier I benefits", what := "reduced proportionately to amount in column V", cond := ["total survivor benefits exceed maximum", "employee attained age 62, disabled, or died before 1979"], when := "for each month after 1964", refs := [⟨UsLaw.Cfr.T20.«s228.14», "b/i", some 2⟩, ⟨UsLaw.Cfr.T20.«s228.14», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.353», "b", some 1⟩], quote := "reduced to the amount appearing in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s228.14», "b/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s228.14», "b/ii", some 3⟩, rules := [{ kind := .effect, who := "family maximum", what := "formula under (b)(2) with updated dollar amounts", cond := ["employee attains 62, disabled, or dies after 1979"], refs := [⟨UsLaw.Cfr.T20.«s228.14», "i", some 4⟩, ⟨UsLaw.Cfr.T20.«s228.14», "ii", some 5⟩], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T20.«s228.14», "b", some 1⟩, rules := [{ kind := .effect, who := "total tier I benefits", what := "reduced proportionately to amount in column V", cond := ["total survivor benefits exceed maximum", "employee attained age 62, disabled, or died before 1979"], when := "for each month after 1964", refs := [⟨UsLaw.Cfr.T20.«s228.14», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T20.«s228.14», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.353», "b", some 1⟩], quote := "reduced to the amount appearing in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s228.14», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s228.14», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "family maximum", what := "formula under (b)(2) with updated dollar amounts", cond := ["employee attains 62, disabled, or dies after 1979"], refs := [⟨UsLaw.Cfr.T20.«s228.14», "b/2/i", some 6⟩, ⟨UsLaw.Cfr.T20.«s228.14», "b/2/ii", some 7⟩], quote := "" },
         { kind := .duty, who := "Secretary of Health and Human Services", what := "publish formula and updated dollar amounts in Federal Register", when := "before November 2 of each calendar year after 1978", quote := "" },
         { kind := .effect, who := "family maximum", what := "based on special minimum PIA", cond := ["special minimum PIA under § 404.261 is higher"], refs := [⟨UsLaw.Cfr.T20.«s404.261», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s228.14», "i", some 4⟩, rules := [{ kind := .effect, who := "family maximum", what := "150 percent of first $230 of PIA", cond := ["employee attains 62, disabled, or dies in 1979"], quote := "150 percent of the first $230" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s228.14», "ii", some 5⟩, rules := [{ kind := .effect, who := "family maximum", what := "sum of tier percentages of PIA rounded to $0.10", cond := ["employee attains 62, disabled, or dies in 1979"], refs := [⟨UsLaw.Cfr.T20.«s228.14», "i", some 4⟩], quote := "272 percent of the primary insurance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T20.«s228.14», "b/2/i", some 6⟩, rules := [{ kind := .effect, who := "family maximum", what := "150 percent of first $230 of PIA", cond := ["employee attains 62, disabled, or dies in 1979"], quote := "150 percent of the first $230" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s228.14», "b/2/ii", some 7⟩, rules := [{ kind := .effect, who := "family maximum", what := "sum of tier percentages of PIA rounded to $0.10", cond := ["employee attains 62, disabled, or dies in 1979"], refs := [⟨UsLaw.Cfr.T20.«s228.14», "b/2/i", some 6⟩], quote := "272 percent of the primary insurance" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 6, some 7] }
 
 noncomputable def c_s228_15 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s228.15»,
@@ -488,10 +184,13 @@ noncomputable def c_s228_50 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T20.«s228.50», "a", some 0⟩, rules := [{ kind := .definition, who := "tier II annuity component", what := "additional amount payable to widow(er), child, or parent", quote := "tier II annuity component is an" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s228.50», "b", some 1⟩, rules := [{ kind := .effect, who := "widow, parent, or child", what := "amount of tier II annuity component", quote := "Amount of the tier II annuity component" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s228.50», "c", some 2⟩, rules := [{ kind := .effect, who := "tier II annuity components", what := "increased proportionally to equal 35 percent of employee's", cond := ["total tier II components payable is under 35 percent"], quote := "increased proportionally so that the total" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s228.50», "d", some 3⟩, rules := [{ kind := .effect, who := "tier II annuity components", what := "reduced proportionally to total no more than 80 percent", cond := ["total tier II survivor components exceeds 80 percent"], quote := "reduced proportionally so that the total" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s228.50», "e", some 4⟩, rules := [{ kind := .effect, who := "tier II annuity component", what := "reduced by tier I age reduction factor", scope := "widow(er) or disabled widow(er)", refs := [⟨UsLaw.Cfr.T20.«s228.15», "", none⟩], quote := "subject to reduction by the same" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T20.«s228.50», "c", some 5⟩, rules := [{ kind := .effect, who := "tier II annuity components", what := "increased proportionally to equal 35 percent of employee's", cond := ["total tier II components payable is under 35 percent"], refs := [⟨UsLaw.Cfr.T20.«s228.50», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s228.50», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s228.50», "b/3", some 4⟩], quote := "increased proportionally so that the total" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s228.50», "d", some 6⟩, rules := [{ kind := .effect, who := "tier II annuity components", what := "reduced proportionally to total no more than 80 percent", cond := ["total tier II survivor components exceeds 80 percent"], refs := [⟨UsLaw.Cfr.T20.«s228.50», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s228.50», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s228.50», "b/3", some 4⟩], quote := "reduced proportionally so that the total" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s228.50», "e", some 7⟩, rules := [{ kind := .effect, who := "tier II annuity component", what := "reduced by tier I age reduction factor", scope := "widow(er) or disabled widow(er)", refs := [⟨UsLaw.Cfr.T20.«s228.15», "", none⟩], quote := "subject to reduction by the same" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s228.50», "b/1", some 2⟩, rules := [{ kind := .effect, who := "tier II annuity component", what := "50 percent of employee tier II amount", scope := "widow(er) or disabled widow(er)", quote := "is 50 percent of the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s228.50», "b/2", some 3⟩, rules := [{ kind := .effect, who := "tier II annuity component", what := "35 percent of employee tier II amount", exc := ["another survivor entitled to tier II component"], scope := "parent", quote := "is 35 percent of the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s228.50», "b/3", some 4⟩, rules := [{ kind := .effect, who := "tier II annuity component", what := "15 percent of employee tier II amount each", scope := "child", quote := "15 percent of the employee's tier" }] }],
+    worded := [some 0, some 1, some 5, some 6, some 7] }
 
 noncomputable def c_s228_51 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s228.51»,
@@ -734,26 +433,26 @@ noncomputable def c_s229_48 : Coverage :=
         { kind := .exemption, who := "divorced spouse overall minimum", what := "never reduced because of family maximum", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s229.48», "b", some 1⟩, rules := [{ kind := .effect, who := "family maximum", what := "column V amount on primary insurance amount line", when := "employee attains retirement age prior to 1979", quote := "" },
         { kind := .effect, who := "tier I benefits", what := "reduced to column V amount", cond := ["maximum is exceeded"], when := "each month after 1964", quote := "" },
-        { kind := .effect, who := "total benefits payable", what := "not reduced below smaller of (b)(i) or (b)(ii)", cond := ["entitled to child annuity on other records"], refs := [⟨UsLaw.Cfr.T20.«s404.353», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s229.48», "b/i", some 2⟩, ⟨UsLaw.Cfr.T20.«s229.48», "b/ii", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "b/i", some 2⟩, rules := [{ kind := .effect, who := "total benefits limit", what := "sum of maximum amounts payable on all records", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "b/ii", some 3⟩, rules := [{ kind := .effect, who := "total benefits limit", what := "last figure in column V of applicable table", quote := "" },
+        { kind := .effect, who := "total benefits payable", what := "not reduced below smaller of (b)(i) or (b)(ii)", cond := ["entitled to child annuity on other records"], refs := [⟨UsLaw.Cfr.T20.«s404.353», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s229.48», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T20.«s229.48», "b/1/ii", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "total benefits limit", what := "sum of maximum amounts payable on all records", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "total benefits limit", what := "last figure in column V of applicable table", quote := "" },
         { kind := .effect, who := "applicable table", what := "table effective for month benefit is payable", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "b/ii/A", some 4⟩, rules := [{ kind := .effect, who := "family maximum", what := "150 percent of first $230 of PIA", when := "employee attains retirement age in 1979", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "b/ii/B", some 5⟩, rules := [{ kind := .effect, who := "family maximum", what := "plus 272 percent of PIA over $230 to $332", when := "employee attains retirement age in 1979", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "b/ii/C", some 6⟩, rules := [{ kind := .effect, who := "family maximum", what := "plus 134 percent of PIA over $332 to $433", when := "employee attains retirement age in 1979", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "b/ii/D", some 7⟩, rules := [{ kind := .effect, who := "family maximum", what := "plus 175 percent of PIA over $433", when := "employee attains retirement age in 1979", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "ii", some 8⟩, rules := [{ kind := .effect, who := "family maximum", what := "rounded to next lower multiple of $0.10", exc := ["multiple of $0.10"], when := "employee attains retirement age in 1979", quote := "" },
-        { kind := .effect, who := "family maximum", what := "computed as paragraph (b)(2) with updated dollar amounts", when := "employee attains retirement age after 1979", refs := [⟨UsLaw.Cfr.T20.«s229.48», "b/ii/A", some 4⟩, ⟨UsLaw.Cfr.T20.«s229.48», "b/ii/B", some 5⟩, ⟨UsLaw.Cfr.T20.«s229.48», "b/ii/C", some 6⟩, ⟨UsLaw.Cfr.T20.«s229.48», "b/ii/D", some 7⟩], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "b/2/i/A", some 7⟩, rules := [{ kind := .effect, who := "family maximum", what := "150 percent of first $230 of PIA", when := "employee attains retirement age in 1979", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "b/2/i/B", some 8⟩, rules := [{ kind := .effect, who := "family maximum", what := "plus 272 percent of PIA over $230 to $332", when := "employee attains retirement age in 1979", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "b/2/i/C", some 9⟩, rules := [{ kind := .effect, who := "family maximum", what := "plus 134 percent of PIA over $332 to $433", when := "employee attains retirement age in 1979", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "b/2/i/D", some 10⟩, rules := [{ kind := .effect, who := "family maximum", what := "plus 175 percent of PIA over $433", when := "employee attains retirement age in 1979", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "b/2/ii", some 11⟩, rules := [{ kind := .effect, who := "family maximum", what := "rounded to next lower multiple of $0.10", exc := ["multiple of $0.10"], when := "employee attains retirement age in 1979", quote := "" },
+        { kind := .effect, who := "family maximum", what := "computed as paragraph (b)(2) with updated dollar amounts", when := "employee attains retirement age after 1979", refs := [⟨UsLaw.Cfr.T20.«s229.48», "b/2/i/A", some 7⟩, ⟨UsLaw.Cfr.T20.«s229.48», "b/2/i/B", some 8⟩, ⟨UsLaw.Cfr.T20.«s229.48», "b/2/i/C", some 9⟩, ⟨UsLaw.Cfr.T20.«s229.48», "b/2/i/D", some 10⟩], quote := "" },
         { kind := .duty, who := "Secretary of Health and Human Services", what := "publish formula and updated dollar amounts in Federal Register", when := "before November 2 of each calendar year", quote := "" },
         { kind := .effect, who := "family maximum", what := "85% of AIME, bounded by 100% and 150% PIA", cond := ["first month of entitlement is July 1980 or later"], quote := "" },
         { kind := .effect, who := "spouse and child shares", what := "reduced proportionately if total exceeds family maximum", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "ii/1", some 9⟩, rules := [{ kind := .procedure, who := "Board", what := "subtract Overall Minimum PIA from family maximum amount", refs := [⟨UsLaw.Cfr.T20.«s229.48», "ii", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "ii/2", some 10⟩, rules := [{ kind := .procedure, who := "Board", what := "divide paragraph (d)(1) result by auxiliary beneficiaries", refs := [⟨UsLaw.Cfr.T20.«s229.48», "ii/1", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "ii/3", some 11⟩, rules := [{ kind := .effect, who := "auxiliary benefit", what := "rounded to next lower multiple of $0.10", exc := ["multiple of $0.10"], refs := [⟨UsLaw.Cfr.T20.«s229.48», "ii/2", some 10⟩], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "d/1", some 15⟩, rules := [{ kind := .procedure, who := "Board", what := "subtract Overall Minimum PIA from family maximum amount", refs := [⟨UsLaw.Cfr.T20.«s229.48», "b/2/ii", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "d/2", some 16⟩, rules := [{ kind := .procedure, who := "Board", what := "divide paragraph (d)(1) result by auxiliary beneficiaries", refs := [⟨UsLaw.Cfr.T20.«s229.48», "d/1", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s229.48», "d/3", some 17⟩, rules := [{ kind := .effect, who := "auxiliary benefit", what := "rounded to next lower multiple of $0.10", exc := ["multiple of $0.10"], refs := [⟨UsLaw.Cfr.T20.«s229.48», "d/2", some 16⟩], quote := "" },
         { kind := .effect, who := "beneficiary share", what := "rounded to next lowest multiple of $1.00", exc := ["multiple of $1.00"], quote := "" },
         { kind := .effect, who := "combined family maximum", what := "smaller of individual maximums sum or statutory ceiling", cond := ["child eligible on multiple railroad annuities"], refs := [⟨UsLaw.Cfr.T20.«s229.2», "", none⟩], quote := "" },
-        { kind := .other, who := "Board", what := "examples illustrating section provisions", refs := [⟨UsLaw.Cfr.T20.«s229.48», "ii/3", some 11⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+        { kind := .other, who := "Board", what := "examples illustrating section provisions", refs := [⟨UsLaw.Cfr.T20.«s229.48», "d/3", some 17⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 7, some 8, some 9, some 10, some 11, some 15, some 16, some 17] }
 
 noncomputable def c_s229_49 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s229.49»,
@@ -940,15 +639,15 @@ noncomputable def c_s229_91 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T20.«s229.91», "a", some 0⟩, rules := [{ kind := .effect, who := "employee partial month O/M", what := "1/30 monthly rate times days in partial month", cond := ["employee annuity begins after first of month"], amt := "1/30 monthly rate * partial month days", quote := "1/30 of the monthly rate times" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s229.91», "b", some 1⟩, rules := [{ kind := .effect, who := "spouse partial month O/M", what := "1/30 spouse's share O/M times days beginning with start", cond := ["spouse annuity begins after first", "spouse not previously included", "O/M rate exceeds RRA formulas"], amt := "1/30 spouse share * remaining month days", quote := "1/30 of the spouse's share" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.91», "b/i", some 2⟩, rules := [{ kind := .effect, who := "employee partial month annuity portion 1", what := "1/30 higher of RRA or unadjusted O/M times prior days", cond := ["employee annuity payable from first day", "spouse not previously included", "O/M rate exceeds RRA formulas"], amt := "1/30 max(RRA, O/M) * prior days", quote := "One-thirtieth of the higher of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.91», "b/ii", some 3⟩, rules := [{ kind := .effect, who := "employee partial month annuity portion 2", what := "1/30 employee's share O/M times remaining days", cond := ["employee annuity payable from first day", "spouse not previously included", "O/M rate exceeds RRA formulas"], amt := "1/30 employee share * remaining days", quote := "One-thirtieth of the employee's share" },
+      { loc := ⟨UsLaw.Cfr.T20.«s229.91», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "employee partial month annuity portion 1", what := "1/30 higher of RRA or unadjusted O/M times prior days", cond := ["employee annuity payable from first day", "spouse not previously included", "O/M rate exceeds RRA formulas"], amt := "1/30 max(RRA, O/M) * prior days", quote := "One-thirtieth of the higher of the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s229.91», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "employee partial month annuity portion 2", what := "1/30 employee's share O/M times remaining days", cond := ["employee annuity payable from first day", "spouse not previously included", "O/M rate exceeds RRA formulas"], amt := "1/30 employee share * remaining days", quote := "One-thirtieth of the employee's share" },
         { kind := .effect, who := "spouse partial month O/M", what := "1/30 spouse's share O/M times remaining days", cond := ["spouse annuity begins after first", "spouse previously included", "O/M rate exceeds RRA formulas"], amt := "1/30 spouse share * remaining days", quote := "1/30 of the spouse's share of the O/M rate times" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.91», "i", some 4⟩, rules := [{ kind := .effect, who := "employee partial month annuity portion 1", what := "1/30 O/M rate times prior days", cond := ["employee annuity payable from first", "spouse previously included", "O/M rate exceeds RRA formulas"], amt := "1/30 O/M rate * prior days", quote := "One-thirtieth of the O/M rate, with" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.91», "ii", some 5⟩, rules := [{ kind := .effect, who := "spouse partial month annuity", what := "1/30 spouse railroad formula rate times remaining days", cond := ["spouse annuity begins after first", "O/M applied before", "RRA formulas exceed O/M as of start"], amt := "1/30 spouse RRA rate * remaining days", quote := "1/30 of the spouse's railroad formula" },
+      { loc := ⟨UsLaw.Cfr.T20.«s229.91», "b/2/i", some 6⟩, rules := [{ kind := .effect, who := "employee partial month annuity portion 1", what := "1/30 O/M rate times prior days", cond := ["employee annuity payable from first", "spouse previously included", "O/M rate exceeds RRA formulas"], amt := "1/30 O/M rate * prior days", quote := "One-thirtieth of the O/M rate, with" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s229.91», "b/2/ii", some 7⟩, rules := [{ kind := .effect, who := "spouse partial month annuity", what := "1/30 spouse railroad formula rate times remaining days", cond := ["spouse annuity begins after first", "O/M applied before", "RRA formulas exceed O/M as of start"], amt := "1/30 spouse RRA rate * remaining days", quote := "1/30 of the spouse's railroad formula" },
         { kind := .effect, who := "employee partial month annuity portion 2", what := "1/30 employee's share O/M times remaining days", cond := ["employee annuity payable from first", "spouse previously included", "O/M rate exceeds RRA formulas"], amt := "1/30 employee share * remaining days", quote := "One-thirtieth of the employee's share" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.91», "ii/i", some 6⟩, rules := [{ kind := .effect, who := "employee partial month annuity portion 1", what := "1/30 O/M times prior days", cond := ["employee annuity payable from first", "O/M applied before", "RRA formulas exceed O/M as of start"], amt := "1/30 O/M * prior days", quote := "One-thirtieth of the O/M times" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s229.91», "ii/ii", some 7⟩, rules := [{ kind := .effect, who := "employee partial month annuity portion 2", what := "1/30 employee railroad formula rate times remaining days", cond := ["employee annuity payable from first", "O/M applied before", "RRA formulas exceed O/M as of start"], amt := "1/30 employee RRA rate * remaining days", quote := "One-thirtieth of the employee's railroad formula" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T20.«s229.91», "b/3/i", some 9⟩, rules := [{ kind := .effect, who := "employee partial month annuity portion 1", what := "1/30 O/M times prior days", cond := ["employee annuity payable from first", "O/M applied before", "RRA formulas exceed O/M as of start"], amt := "1/30 O/M * prior days", quote := "One-thirtieth of the O/M times" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s229.91», "b/3/ii", some 10⟩, rules := [{ kind := .effect, who := "employee partial month annuity portion 2", what := "1/30 employee railroad formula rate times remaining days", cond := ["employee annuity payable from first", "O/M applied before", "RRA formulas exceed O/M as of start"], amt := "1/30 employee RRA rate * remaining days", quote := "One-thirtieth of the employee's railroad formula" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 9, some 10] }
 
 noncomputable def c_s230_2 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s230.2»,
@@ -1135,9 +834,259 @@ noncomputable def c_s234_21 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s234.21», "b/2", some 6⟩, rules := [{ kind := .effect, who := "employee and spouse", what := "considered living in same household if separated solely for medical reasons", quote := "separated solely for medical reasons, the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 5, some 6] }
 
-noncomputable def all : List Coverage := [c_s226_10, c_s226_11, c_s226_12, c_s226_13, c_s226_14, c_s226_15, c_s226_16, c_s226_2, c_s226_3, c_s226_30, c_s226_31, c_s226_32, c_s226_33, c_s226_34, c_s226_35, c_s226_50, c_s226_51, c_s226_52, c_s226_60, c_s226_61, c_s226_62, c_s226_63, c_s226_70, c_s226_71, c_s226_72, c_s226_73, c_s226_74, c_s226_90, c_s226_91, c_s226_92, c_s227_1, c_s227_2, c_s227_3, c_s227_4, c_s227_5, c_s228_1, c_s228_10, c_s228_11, c_s228_12, c_s228_13, c_s228_14, c_s228_15, c_s228_16, c_s228_17, c_s228_18, c_s228_19, c_s228_2, c_s228_20, c_s228_21, c_s228_22, c_s228_23, c_s228_40, c_s228_50, c_s228_51, c_s228_52, c_s228_53, c_s228_60, c_s229_1, c_s229_10, c_s229_11, c_s229_2, c_s229_20, c_s229_21, c_s229_22, c_s229_3, c_s229_30, c_s229_31, c_s229_32, c_s229_33, c_s229_4, c_s229_40, c_s229_41, c_s229_42, c_s229_43, c_s229_45, c_s229_46, c_s229_47, c_s229_48, c_s229_49, c_s229_50, c_s229_51, c_s229_52, c_s229_53, c_s229_54, c_s229_55, c_s229_56, c_s229_57, c_s229_58, c_s229_65, c_s229_66, c_s229_67, c_s229_68, c_s229_80, c_s229_81, c_s229_82, c_s229_83, c_s229_84, c_s229_85, c_s229_90, c_s229_91, c_s230_2, c_s230_5, c_s233_1, c_s233_2, c_s233_3, c_s233_4, c_s234_1, c_s234_10, c_s234_11, c_s234_12, c_s234_13, c_s234_14, c_s234_15, c_s234_16, c_s234_17, c_s234_18, c_s234_19, c_s234_2, c_s234_20, c_s234_21]
+noncomputable def c_s234_30 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.30», "", none⟩, rules := [{ kind := .effect, who := "unpaid annuities", what := "payable to survivors in lump-sum upon applicant's or annuitant's death", refs := [⟨UsLaw.Cfr.T20.«s234.31», "", none⟩, ⟨UsLaw.Cfr.T20.«s234.32», "", none⟩, ⟨UsLaw.Cfr.T20.«s234.33», "", none⟩, ⟨UsLaw.Cfr.T20.«s234.34», "", none⟩], quote := "total of those annuities become payable" },
+        { kind := .procedure, who := "unpaid annuity applicant", what := "file application within two years after death of entitled person", when := "within two years after death", quote := "application for an unpaid annuity must" }] }],
+    worded := [none] }
+
+noncomputable def c_s234_31 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.31», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.31», "a", some 0⟩, rules := [{ kind := .right, who := "surviving spouse living with employee", what := "receive full amount of unpaid employee annuity", refs := [⟨UsLaw.Cfr.T20.«s234.21», "", none⟩], quote := "surviving spouse, who was “living with”" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.31», "b", some 1⟩, rules := [{ kind := .right, who := "burial expense payer", what := "receive proportional share of unpaid annuity unreimbursed by LSDP", amt := "proportional share of unreimbursed burial expenses", quote := "Each person who paid the employee's" },
+        { kind := .effect, who := "deceased burial expense payer's payment", what := "payable to payer's estate if payer dies before negotiating check", quote := "payment becomes payable to his or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.31», "c", some 2⟩, rules := [{ kind := .right, who := "surviving children of employee", what := "receive equal shares of unpaid annuity", quote := "Surviving children of the employee receive" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.31», "d", some 3⟩, rules := [{ kind := .right, who := "surviving grandchildren of employee", what := "receive equal shares of unpaid annuity", quote := "Surviving grandchildren of the employee receive" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.31», "e", some 4⟩, rules := [{ kind := .right, who := "surviving parents of employee", what := "receive equal shares of unpaid annuity", quote := "Surviving parents of the employee each" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.31», "f", some 5⟩, rules := [{ kind := .right, who := "surviving brothers and sisters of employee", what := "receive equal shares of unpaid annuity, half blood sharing equally", quote := "Surviving brothers and sisters of the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s234_32 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.32», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.32», "a", some 0⟩, rules := [{ kind := .right, who := "employee", what := "receive full amount of unpaid spouse or divorced spouse annuity", quote := "employee receives the full amount" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.32», "b", some 1⟩, rules := [{ kind := .right, who := "relatives or burial payers under § 234.31(b)-(f)", what := "receive unpaid spouse annuity if employee dies before negotiating check", refs := [⟨UsLaw.Cfr.T20.«s234.31», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s234.31», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s234.31», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s234.31», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s234.31», "f", some 5⟩], quote := "paid in the same order and" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s234_33 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.33», "", none⟩, rules := [{ kind := .effect, who := "unpaid survivor annuity", what := "paid in order and amounts under § 234.31(a) and (c)-(f)", refs := [⟨UsLaw.Cfr.T20.«s234.31», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s234.31», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s234.31», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s234.31», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s234.31», "f", some 5⟩], quote := "paid in the same order and" }] }],
+    worded := [none] }
+
+noncomputable def c_s234_34 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.34», "", none⟩, rules := [{ kind := .effect, who := "unpaid annuity share of deceased relative", what := "payable to relatives of employee in same or next degree", cond := ["entitled relative dies before negotiating check"], quote := "becomes payable to other relatives of" }] }],
+    worded := [none] }
+
+noncomputable def c_s234_40 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.40», "", none⟩, rules := [{ kind := .effect, who := "residual lump-sum", what := "payable only if no future RRA or SSA benefits appear payable", quote := "RLS payment can be made only" },
+        { kind := .effect, who := "residual lump-sum amount", what := "reduced by railroad retirement benefits and earnings-based survivor benefits paid", quote := "residual is reduced for any retirement" },
+        { kind := .permission, who := "widow(er) or dependent parent", what := "waive future railroad service monthly benefits to receive RLS", when := "before attaining age 60", quote := "widow(er) or dependent parent can, before" }] }],
+    worded := [none] }
+
+noncomputable def c_s234_41 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.41», "", none⟩, rules := [{ kind := .effect, who := "residual lump-sum", what := "payable successively to designated beneficiaries, surviving relatives, or employee estate", refs := [⟨UsLaw.Cfr.T20.«s234.44», "", none⟩], quote := "RLS is payable, in the following" }] }],
+    worded := [none] }
+
+noncomputable def c_s234_42 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.42», "", none⟩, rules := [{ kind := .permission, who := "employee", what := "designate RLS beneficiaries and specify shares on Board form", quote := "employee may designate one or more" },
+        { kind := .permission, who := "employee", what := "designate alternate beneficiaries if all primary beneficiaries predecease RLS", quote := "employee may designate alternate beneficiaries" }] }],
+    worded := [none] }
+
+noncomputable def c_s234_43 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.43», "a", some 0⟩, rules := [{ kind := .right, who := "primary designated beneficiaries", what := "receive RLS to exclusion of alternate beneficiaries", quote := "Primary beneficiaries are paid the RLS" },
+        { kind := .effect, who := "deceased designated beneficiary's share", what := "payable to surviving designated beneficiaries", cond := ["beneficiary dies before RLS becomes payable"], quote := "share of the RLS becomes payable" },
+        { kind := .effect, who := "entitled designated beneficiary's share", what := "payable to estate if beneficiary dies before negotiating check", quote := "share is payable to his or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.43», "b", some 1⟩, rules := [{ kind := .effect, who := "designated beneficiary share", what := "proportional share specified by employee, or equal share", quote := "payment is made in the proportion" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s234_44 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.44», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.44», "a/1", some 1⟩, rules := [{ kind := .right, who := "widow(er)", what := "receive RLS", cond := ["employee did not designate beneficiary", "living with employee at death"], refs := [⟨UsLaw.Cfr.T20.«s234.21», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.44», "a/2", some 2⟩, rules := [{ kind := .right, who := "child", what := "receive RLS", cond := ["employee did not designate beneficiary", "no higher priority relative survives"], refs := [⟨UsLaw.Cfr.T20.«s234.44», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.44», "a/3", some 3⟩, rules := [{ kind := .right, who := "grandchild", what := "receive RLS", cond := ["employee did not designate beneficiary", "no higher priority relative survives"], refs := [⟨UsLaw.Cfr.T20.«s234.44», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.44», "a/4", some 4⟩, rules := [{ kind := .right, who := "parent", what := "receive RLS", cond := ["employee did not designate beneficiary", "no higher priority relative survives"], refs := [⟨UsLaw.Cfr.T20.«s234.44», "a/3", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.44», "a/5", some 5⟩, rules := [{ kind := .right, who := "brother or sister", what := "receive RLS", cond := ["employee did not designate beneficiary", "no higher priority relative survives"], refs := [⟨UsLaw.Cfr.T20.«s234.44», "a/4", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.44», "b", some 6⟩, rules := [{ kind := .effect, who := "surviving relatives", what := "paid equal share of RLS", cond := ["more than one in equal degree"], quote := "" },
+        { kind := .effect, who := "other surviving relatives", what := "receive share of relative dying before check negotiation", cond := ["relative dies before negotiating check"], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s234_45 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.45», "a", some 0⟩, rules := [{ kind := .permission, who := "Board", what := "pay RLS to employee's estate", cond := ["no designated beneficiaries or relatives survive"], quote := "" },
+        { kind := .permission, who := "employee", what := "designate estate to receive RLS", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.45», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "pay RLS to legal representative", cond := ["legal representative appointed and not discharged"], quote := "" },
+        { kind := .duty, who := "Board", what := "pay RLS under state statutory procedures", cond := ["no legal representative appointed or expected"], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s234_46 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.46»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.46», "", none⟩, rules := [{ kind := .effect, who := "gross RLS", what := "equals percentages of employee's creditable compensation", refs := [⟨UsLaw.Cfr.T20.«s234.48», "", none⟩], quote := "" },
+        { kind := .effect, who := "RLS payable", what := "gross RLS minus prior retirement and survivor benefits", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s234_47 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.47»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.47», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Board", what := "pay RLS", cond := ["immediate or future monthly survivor benefits payable"], exc := ["survivor benefit payable only to widow(er)/parent"], quote := "" },
+        { kind := .permission, who := "widow(er) or parent", what := "elect RLS in lieu of future monthly benefits", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.47», "b", some 1⟩, rules := [{ kind := .procedure, who := "widow(er) or parent", what := "file election before age 60 or eligibility age", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.47», "c", some 2⟩, rules := [{ kind := .procedure, who := "widow(er) or parent", what := "make election on Board certification containing irrevocable election", quote := "" },
+        { kind := .effect, who := "election", what := "irrevocable once RLS check is negotiated", when := "RLS check is negotiated", quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s234_48 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.48»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.48», "", none⟩, rules := [{ kind := .effect, who := "gross RLS", what := "equals percentages of creditable compensation up to maximum amounts", refs := [⟨UsLaw.Cfr.T20.«s234.48», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s234.48», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.48», "a", some 0⟩, rules := [{ kind := .effect, who := "creditable compensation percentages", what := "calculated according to Table I percentages and periods", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.48», "b", some 1⟩, rules := [{ kind := .effect, who := "maximum creditable compensation", what := "limited per month according to Table II amounts", quote := "" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s234_50 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.50», "", none⟩, rules := [{ kind := .right, who := "railroad employee or survivors", what := "receive lump-sum refund payment", cond := ["10 years service", "concurrent RR and SSA earnings 1951-1974", "earnings exceed maximum"], exc := ["entitled to vested dual benefit payment"], refs := [⟨UsLaw.Cfr.T20.«s234.53», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s234_51 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.51», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "pay lump-sum refund to employee without application", when := "regular annuity is awarded", quote := "" },
+        { kind := .right, who := "survivors", what := "receive lump-sum refund payment in RLS priority order", cond := ["employee dies before regular annuity paid"], refs := [⟨UsLaw.Cfr.T20.«s234.44», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s234_52 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.52», "", none⟩, rules := [{ kind := .effect, who := "lump-sum refund payment", what := "deductible from RLS without effect on other benefits", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s234_53 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.53», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.53», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Board", what := "combine creditable earnings under SSA and RRA for 1951-1974", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.53», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "Board", what := "determine excess creditable earnings over chart amounts", refs := [⟨UsLaw.Cfr.T20.«s234.53», "b", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.53», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "Board", what := "multiply excess earnings by chart percentage", refs := [⟨UsLaw.Cfr.T20.«s234.53», "b", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.53», "a/4", some 4⟩, rules := [{ kind := .effect, who := "lump-sum refund payment", what := "sum of paragraph (a)(3) multiplication results", refs := [⟨UsLaw.Cfr.T20.«s234.53», "a/3", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.53», "b", some 5⟩, rules := [{ kind := .effect, who := "refund computation chart", what := "specifies annual threshold amounts and percentages for 1951-1974", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s234_55 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.55», "", none⟩, rules := [{ kind := .purpose, who := "Railroad Retirement Board", what := "state conditions and computation for separation allowance lump sum", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s234_56 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.56», "a", some 0⟩, rules := [{ kind := .right, who := "employee", what := "receive separation allowance lump sum", cond := ["10 years service", "received separation pay after 1984"], refs := [⟨UsLaw.Cfr.T20.«s234.58», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.56», "b", some 1⟩, rules := [{ kind := .right, who := "widow or widower", what := "receive separation allowance lump sum", cond := ["employee dies before annuity or lump sum"], quote := "" },
+        { kind := .right, who := "survivors", what := "receive separation allowance lump sum in RLS order", cond := ["employee not survived by surviving widow(er)"], refs := [⟨UsLaw.Cfr.T20.«s234.44», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s234_57 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.57», "", none⟩, rules := [{ kind := .effect, who := "tier II separation allowance lump-sum", what := "has no effect on payment of other benefits", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s234_58 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.58»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.58», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.58», "a", some 0⟩, rules := [{ kind := .procedure, who := "Board", what := "determine separation compensation not considered in tier II", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.58», "b", some 1⟩, rules := [{ kind := .procedure, who := "Board", what := "multiply compensation by section 3201(b) tier II tax rate", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.58», "c", some 2⟩, rules := [{ kind := .effect, who := "separation allowance lump-sum", what := "product of compensation and tier II tax rate", refs := [⟨UsLaw.Cfr.T20.«s234.58», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s234.58», "b", some 1⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s234_60 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.60», "", none⟩, rules := [{ kind := .effect, who := "payment without legal heir", what := "remains in Railroad Retirement Account", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s234_61 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.61», "a", some 0⟩, rules := [{ kind := .permission, who := "eligible person", what := "assign lump-sum share not exceeding $500", amt := "$500 max", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s234.61», "b", some 1⟩, rules := [{ kind := .procedure, who := "eligible person", what := "submit assignment request within two years after death", cond := ["LSDP or accrued annuity payable"], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s234_62 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s234.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s234.62», "", none⟩, rules := [{ kind := .prohibition, who := "person convicted of feloniously causing employee death", what := "receive benefits under Railroad Retirement Act", quote := "" },
+        { kind := .duty, who := "Board", what := "withhold payment while felony charge is pending | until: applicant submits proof charge withdrawn or cleared", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s235_1 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s235.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s235.1», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "pay monthly social security benefits on SSA's behalf", when := "effective January 1, 1975", refs := [⟨UsLaw.Cfr.T20.«s235.3», "", none⟩], quote := "" },
+        { kind := .effect, who := "social security recipient before 1975", what := "receives SSA benefits until eligible for different benefit", quote := "" },
+        { kind := .duty, who := "Board", what := "pay benefits under new social security entitlement", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s235_2 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s235.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s235.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s235.2», "a", some 0⟩, rules := [{ kind := .purpose, who := "Railroad Retirement Board", what := "note Part 216 describes annuity eligibility", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s235.2», "b", some 1⟩, rules := [{ kind := .purpose, who := "Railroad Retirement Board", what := "note Part 222 defines family relationships", quote := "" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s235_3 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s235.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s235.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s235.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "pay social security benefits to qualified employee", cond := ["credited with required months of service"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s235.3», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "pay social security benefits to spouse of employee", cond := ["employee credited with required service months"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s235.3», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "pay social security benefits to divorced spouse", cond := ["employee credited with required service months"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s235.3», "d", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "pay social security benefits to entitled survivor", cond := ["entitled to Railroad Retirement Act annuity"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s235.3», "e", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "pay title II social security benefits", cond := ["employee credited with required service months"], exc := ["SSA has jurisdiction for survivor benefits"], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s235_4 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s235.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s235.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "certify social security benefits to Board", when := "SSA determines individual entitled to benefits", refs := [⟨UsLaw.Cfr.T20.«s235.3», "", none⟩], quote := "" },
+        { kind := .duty, who := "Board", what := "certify social security benefit amount to Treasury", when := "social security entitlement certified to Board", quote := "" },
+        { kind := .duty, who := "Board", what := "adjust individual's railroad retirement benefit", when := "social security entitlement certified", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s235.4», "b", some 1⟩, rules := [{ kind := .effect, who := "Board", what := "lacks authority to adjudicate Social Security Act benefits", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s243_1 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s243.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s243.1», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "assign, tax, garnish, attach, or anticipate benefits", scope := "benefits paid under Railroad Retirement Act", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s243_2 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s243.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s243.2», "", none⟩, rules := [{ kind := .effect, who := "Board benefits", what := "subject to child support or alimony legal process", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s243_3 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s243.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s243.3», "", none⟩, rules := [{ kind := .effect, who := "annuity components", what := "subject to division under court property decree", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s227_3, c_s227_4, c_s227_5, c_s228_1, c_s228_10, c_s228_11, c_s228_12, c_s228_13, c_s228_14, c_s228_15, c_s228_16, c_s228_17, c_s228_18, c_s228_19, c_s228_2, c_s228_20, c_s228_21, c_s228_22, c_s228_23, c_s228_40, c_s228_50, c_s228_51, c_s228_52, c_s228_53, c_s228_60, c_s229_1, c_s229_10, c_s229_11, c_s229_2, c_s229_20, c_s229_21, c_s229_22, c_s229_3, c_s229_30, c_s229_31, c_s229_32, c_s229_33, c_s229_4, c_s229_40, c_s229_41, c_s229_42, c_s229_43, c_s229_45, c_s229_46, c_s229_47, c_s229_48, c_s229_49, c_s229_50, c_s229_51, c_s229_52, c_s229_53, c_s229_54, c_s229_55, c_s229_56, c_s229_57, c_s229_58, c_s229_65, c_s229_66, c_s229_67, c_s229_68, c_s229_80, c_s229_81, c_s229_82, c_s229_83, c_s229_84, c_s229_85, c_s229_90, c_s229_91, c_s230_2, c_s230_5, c_s233_1, c_s233_2, c_s233_3, c_s233_4, c_s234_1, c_s234_10, c_s234_11, c_s234_12, c_s234_13, c_s234_14, c_s234_15, c_s234_16, c_s234_17, c_s234_18, c_s234_19, c_s234_2, c_s234_20, c_s234_21, c_s234_30, c_s234_31, c_s234_32, c_s234_33, c_s234_34, c_s234_40, c_s234_41, c_s234_42, c_s234_43, c_s234_44, c_s234_45, c_s234_46, c_s234_47, c_s234_48, c_s234_50, c_s234_51, c_s234_52, c_s234_53, c_s234_55, c_s234_56, c_s234_57, c_s234_58, c_s234_60, c_s234_61, c_s234_62, c_s235_1, c_s235_2, c_s235_3, c_s235_4, c_s243_1, c_s243_2, c_s243_3]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s226_10, c_s226_11, c_s226_12, c_s226_13, c_s226_14, c_s226_15, c_s226_16, c_s226_2, c_s226_3, c_s226_30, c_s226_31, c_s226_32, c_s226_33, c_s226_34, c_s226_35, c_s226_50, c_s226_51, c_s226_52, c_s226_60, c_s226_61, c_s226_62, c_s226_63, c_s226_70, c_s226_71, c_s226_72, c_s226_73, c_s226_74, c_s226_90, c_s226_91, c_s226_92, c_s227_1, c_s227_2, c_s227_3, c_s227_4, c_s227_5, c_s228_1, c_s228_10, c_s228_11, c_s228_12, c_s228_13, c_s228_14, c_s228_15, c_s228_16, c_s228_17, c_s228_18, c_s228_19, c_s228_2, c_s228_20, c_s228_21, c_s228_22, c_s228_23, c_s228_40, c_s228_50, c_s228_51, c_s228_52, c_s228_53, c_s228_60, c_s229_1, c_s229_10, c_s229_11, c_s229_2, c_s229_20, c_s229_21, c_s229_22, c_s229_3, c_s229_30, c_s229_31, c_s229_32, c_s229_33, c_s229_4, c_s229_40, c_s229_41, c_s229_42, c_s229_43, c_s229_45, c_s229_46, c_s229_47, c_s229_48, c_s229_49, c_s229_50].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s229_51, c_s229_52, c_s229_53, c_s229_54, c_s229_55, c_s229_56, c_s229_57, c_s229_58, c_s229_65, c_s229_66, c_s229_67, c_s229_68, c_s229_80, c_s229_81, c_s229_82, c_s229_83, c_s229_84, c_s229_85, c_s229_90, c_s229_91, c_s230_2, c_s230_5, c_s233_1, c_s233_2, c_s233_3, c_s233_4, c_s234_1, c_s234_10, c_s234_11, c_s234_12, c_s234_13, c_s234_14, c_s234_15, c_s234_16, c_s234_17, c_s234_18, c_s234_19, c_s234_2, c_s234_20, c_s234_21].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s227_3, c_s227_4, c_s227_5, c_s228_1, c_s228_10, c_s228_11, c_s228_12, c_s228_13, c_s228_14, c_s228_15, c_s228_16, c_s228_17, c_s228_18, c_s228_19, c_s228_2, c_s228_20, c_s228_21, c_s228_22, c_s228_23, c_s228_40, c_s228_50, c_s228_51, c_s228_52, c_s228_53, c_s228_60, c_s229_1, c_s229_10, c_s229_11, c_s229_2, c_s229_20, c_s229_21, c_s229_22, c_s229_3, c_s229_30, c_s229_31, c_s229_32, c_s229_33, c_s229_4, c_s229_40, c_s229_41, c_s229_42, c_s229_43, c_s229_45, c_s229_46, c_s229_47, c_s229_48, c_s229_49, c_s229_50, c_s229_51, c_s229_52, c_s229_53, c_s229_54, c_s229_55, c_s229_56, c_s229_57, c_s229_58, c_s229_65, c_s229_66, c_s229_67, c_s229_68, c_s229_80, c_s229_81, c_s229_82, c_s229_83, c_s229_84, c_s229_85, c_s229_90, c_s229_91, c_s230_2, c_s230_5, c_s233_1, c_s233_2, c_s233_3, c_s233_4, c_s234_1, c_s234_10, c_s234_11, c_s234_12, c_s234_13, c_s234_14, c_s234_15, c_s234_16, c_s234_17, c_s234_18, c_s234_19, c_s234_2, c_s234_20, c_s234_21, c_s234_30, c_s234_31].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s234_32, c_s234_33, c_s234_34, c_s234_40, c_s234_41, c_s234_42, c_s234_43, c_s234_44, c_s234_45, c_s234_46, c_s234_47, c_s234_48, c_s234_50, c_s234_51, c_s234_52, c_s234_53, c_s234_55, c_s234_56, c_s234_57, c_s234_58, c_s234_60, c_s234_61, c_s234_62, c_s235_1, c_s235_2, c_s235_3, c_s235_4, c_s243_1, c_s243_2, c_s243_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T20.N29

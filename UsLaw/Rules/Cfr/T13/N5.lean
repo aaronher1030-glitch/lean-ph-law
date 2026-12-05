@@ -2,223 +2,310 @@ import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T13.S0
 import UsLaw.Cfr.T13.S1
 import UsLaw.Cfr.T13.S2
-import UsLaw.Usc.T15.S2
+import UsLaw.Usc.T15.S6
 import UsLaw.Usc.T31.S1
-import UsLaw.Usc.T7.S4
+import UsLaw.Usc.T7.S3
 
 namespace UsLaw.Rules.Cfr.T13.N5
 open UsLaw
 
-noncomputable def c_s120_1705 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1705»,
+noncomputable def c_s120_391 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.391»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1705», "a", some 0⟩, rules := [{ kind := .permission, who := "Pool Originator", what := "initiate formation of a Pool", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1705», "b", some 1⟩, rules := [{ kind := .power, who := "SBA", what := "adjust Pool characteristics periodically by Federal Register notice", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1705», "c", some 2⟩, rules := [{ kind := .duty, who := "Pool Originator", what := "execute Agreement as Pool Originator and Seller", cond := ["forming Pool involving owned Pool Loan"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1705», "d", some 3⟩, rules := [{ kind := .duty, who := "Pool Originator", what := "purchase Loan Interest from Seller owning loan and servicing", cond := ["forming Pool involving unowned Pool Loan"], quote := "" },
-        { kind := .duty, who := "Pool Originator", what := "take into inventory or settle purchase concurrently through CSA", quote := "" },
-        { kind := .duty, who := "Seller", what := "execute Agreement as Seller", quote := "" },
-        { kind := .duty, who := "Pool Originator", what := "execute Agreement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1705», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1705», "e/1", some 5⟩, rules := [{ kind := .duty, who := "Pool Originator", what := "submit application, Agreement, and required documentation to CSA", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1705», "e/2", some 6⟩, rules := [{ kind := .duty, who := "Participants", what := "pay all cost reimbursement due to CSA prior to formation", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s120_1706 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1706»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1706», "", none⟩, rules := [{ kind := .duty, who := "Pool Originator", what := "retain ownership interest equal to at least 5% aggregate principal", amt := ">= 5%", quote := "" },
-        { kind := .duty, who := "CSA", what := "issue Pool Originator Receipt evidencing retained interest", when := "at Pool formation", quote := "" },
-        { kind := .prohibition, who := "Pool Originator", what := "not transfer Pool Originator Receipt for life of Pool", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s120.391», "", none⟩, rules := [{ kind := .power, who := "SBA", what := "make or guarantee loans to contractors for residential/commercial resale", quote := "SBA may make or guarantee loans" },
+        { kind := .definition, who := "Construct and rehabilitate", what := "only work done on-site to structure, utility connections, landscaping", quote := "“Construct” and “rehabilitate” mean only work" }] }],
     worded := [none] }
 
-noncomputable def c_s120_1707 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1707»,
+noncomputable def c_s120_392 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.392»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1707», "", none⟩, rules := [{ kind := .duty, who := "Seller", what := "retain 15% or greater Loan Interest in each pooled loan", amt := ">= 15%", quote := "" },
-        { kind := .duty, who := "CSA", what := "issue Seller Receipt at Pool formation", when := "at Pool formation", quote := "" },
-        { kind := .permission, who := "Seller", what := "sell Seller Receipt and Servicing Retention Amount in whole", cond := ["SBA gives written permission"], quote := "" },
-        { kind := .prohibition, who := "Seller", what := "not sell partial receipt or participation interest", quote := "" },
-        { kind := .duty, who := "Seller", what := "have purchaser execute allonge and deliver documents to CSA", quote := "" },
-        { kind := .duty, who := "CSA", what := "withhold Pool Loan payments pending SBA acknowledgement", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s120.392», "", none⟩, rules := [{ kind := .permission, who := "construction contractor or home-builder", what := "apply if possessing past history of profitable comparable projects", quote := "construction contractor or home-builder with a past history" },
+        { kind := .permission, who := "applicant", what := "subcontract construction or rehabilitation work", quote := "applicant may subcontract the work" },
+        { kind := .power, who := "SBA", what := "require 100 percent payment and performance bonds for subcontracts over $25,000", cond := ["subcontract exceeds $25,000"], amt := "$25,000, 100%", quote := "may require 100 percent payment and performance" }] }],
     worded := [none] }
 
-noncomputable def c_s120_1708 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1708»,
+noncomputable def c_s120_393 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.393»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1708», "a", some 0⟩, rules := [{ kind := .effect, who := "SBA", what := "guarantees timely payment of principal and interest to Investor", quote := "" },
-        { kind := .duty, who := "SBA", what := "advance funds through CSA if Obligor misses payment", cond := ["Obligor misses scheduled payment"], quote := "" },
-        { kind := .effect, who := "SBA", what := "subrogated to rights satisfied by advance payment", cond := ["SBA makes advance payments"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1708», "b", some 1⟩, rules := [{ kind := .effect, who := "SBA guarantee", what := "backed by full faith and credit of United States", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1708», "c", some 2⟩, rules := [{ kind := .power, who := "SBA", what := "purchase Loan Interest backing Certificate 60+ days in arrears", quote := "" },
-        { kind := .right, who := "SBA", what := "purchase Loan Interest from Pool at any time", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1708», "d", some 3⟩, rules := [{ kind := .effect, who := "Pool Certificate", what := "is self-liquidating by receivables and SBA purchase", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1708», "e", some 4⟩, rules := [{ kind := .duty, who := "CSA", what := "prepare Pool Certificate", quote := "" },
-        { kind := .power, who := "SBA", what := "approve form and terms of Pool Certificate", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1708», "f", some 5⟩, rules := [{ kind := .duty, who := "Program Participant", what := "register Pool Certificate with CSA", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1708», "g", some 6⟩, rules := [{ kind := .effect, who := "Pool Certificate", what := "face amount not less than Guide minimum and in increments", quote := "" },
-        { kind := .power, who := "SBA", what := "change amount requirements by Federal Register notice", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1708», "h", some 7⟩, rules := [{ kind := .duty, who := "CSA", what := "pass through Pool Loan Receivables to Pool Investors", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1708», "i", some 8⟩, rules := [{ kind := .duty, who := "CSA", what := "issue Pool Certificate with Weighted Average Interest Rate", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1708», "j", some 9⟩, rules := [{ kind := .duty, who := "CSA", what := "issue Pool Certificate with Maturity and Weighted Average Maturity", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1708», "k", some 10⟩, rules := [{ kind := .permission, who := "SBA", what := "redeem Pool Certificate prior to Maturity", cond := ["prepayment or purchase of all Loan Interests"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T13.«s120.393», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.393», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit documentation from mortgage lender confirming permanent mortgage money", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.393», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit documentation from broker confirming market and neighborhood compatibility", quote := "A real estate broker indicating that a market" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.393», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit documentation from architect, appraiser, or engineer agreeing to inspections", quote := "An architect, appraiser or engineer agreeing" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.393», "b", some 4⟩, rules := [{ kind := .permission, who := "Borrower", what := "substitute letter from qualified Lender for required letters", quote := "Borrower may substitute a letter" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s120_1709 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1709»,
+noncomputable def c_s120_394 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.394»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1709», "a", some 0⟩, rules := [{ kind := .effect, who := "Pool Certificate", what := "is transferable under New York UCC Article 8", quote := "" },
-        { kind := .permission, who := "seller", what := "use any assignment form acceptable to SBA and CSA", quote := "" },
-        { kind := .permission, who := "CSA", what := "refuse to issue Certificate until transfer documents are complete", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1709», "b", some 1⟩, rules := [{ kind := .effect, who := "transfer", what := "effective only when reflected on CSA records", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1709», "c", some 2⟩, rules := [{ kind := .duty, who := "Pool Investor", what := "accompany submitted Certificate with transmittal letter containing required info", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1709», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1709», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1709», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1709», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1709», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1709», "c/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1709», "d", some 9⟩, rules := [{ kind := .duty, who := "Pool Investor", what := "send funds to CSA covering transfer costs", when := "submitting letter of transmittal", quote := "" },
-        { kind := .duty, who := "CSA", what := "supply transfer information to Pool Investor", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s120_1710 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1710»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1710», "a", some 0⟩, rules := [{ kind := .duty, who := "CSA", what := "issue Seller Receipt, Pool Originator Receipt, and Pool Certificates", when := "at Pool formation", quote := "CSA issues a Seller Receipt" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1710», "b", some 1⟩, rules := [{ kind := .duty, who := "CSA", what := "forward Pool Loan Receivables to pay specified Program obligations", quote := "must be forwarded by it to pay" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1710», "c", some 2⟩, rules := [{ kind := .duty, who := "CSA", what := "administer each Pool Certificate and maintain registry of Pool Investors", refs := [⟨UsLaw.Cfr.T13.«s120.1710», "c", some 2⟩], quote := "CSA must administer each Pool Certificate" },
-        { kind := .permission, who := "CSA", what := "obtain necessary information from Program parties", refs := [⟨UsLaw.Cfr.T13.«s120.1710», "c", some 2⟩], quote := "CSA may, with SBA's approval, obtain" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1710», "d", some 3⟩, rules := [{ kind := .duty, who := "CSA", what := "provide SBA monthly list of 60-day arrears Loan Interests", when := "monthly", quote := "CSA must provide SBA with a list" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s120_1711 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1711»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1711», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1711», "a/1", some 1⟩, rules := [{ kind := .power, who := "SBA", what := "suspend or terminate Program participation privileges", cond := ["material failure to comply with Program Rules"], refs := [⟨UsLaw.Cfr.T13.«s120.1711», "c", some 9⟩], quote := "SBA may suspend or terminate the privilege" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1711», "a/2", some 2⟩, rules := [{ kind := .power, who := "SBA", what := "suspend or terminate Program participation privileges", cond := ["material false statement or omitted material fact"], refs := [⟨UsLaw.Cfr.T13.«s120.1711», "c", some 9⟩], quote := "SBA may suspend or terminate the privilege" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1711», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1711», "b/1", some 4⟩, rules := [{ kind := .power, who := "SBA", what := "suspend or terminate Pool Originator participation privileges", cond := ["noncompliance with 120.1703(a) or (c)"], refs := [⟨UsLaw.Cfr.T13.«s120.1703», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s120.1703», "c", some 7⟩], quote := "SBA may also suspend or terminate" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1711», "b/2", some 5⟩, rules := [{ kind := .power, who := "SBA", what := "suspend or terminate Pool Originator participation privileges", cond := ["revoked, suspended, or under investigation in securities business"], quote := "SBA may also suspend or terminate" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1711», "b/3", some 6⟩, rules := [{ kind := .power, who := "SBA", what := "suspend or terminate Pool Originator participation privileges", cond := ["indicted, charged, or convicted of relevant felony or misdemeanor"], quote := "SBA may also suspend or terminate" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1711», "b/4", some 7⟩, rules := [{ kind := .power, who := "SBA", what := "suspend or terminate Pool Originator participation privileges", cond := ["adverse civil judgment for breach of trust or legal violation"], quote := "SBA may also suspend or terminate" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1711», "b/5", some 8⟩, rules := [{ kind := .power, who := "SBA", what := "suspend or terminate Pool Originator participation privileges", cond := ["suspended or terminated as Pool Assembler under 120.631"], refs := [⟨UsLaw.Cfr.T13.«s120.631», "", none⟩], quote := "SBA may also suspend or terminate" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1711», "c", some 9⟩, rules := [{ kind := .power, who := "SBA", what := "use § 120.1600(a) procedures for suspension or enforcement", refs := [⟨UsLaw.Cfr.T13.«s120.1600», "a", some 0⟩], quote := "SBA may undertake suspension or enforcement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s120_1712 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1712»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1712», "", none⟩, rules := [{ kind := .duty, who := "Seller", what := "service and liquidate Seller's Pool Loan", exc := ["SBA provides written approval or notice otherwise"], when := "until Pool Loan repaid in full", quote := "Seller shall remain obligated for servicing" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s120.394», "", none⟩, rules := [{ kind := .duty, who := "Borrower", what := "use proceeds solely to acquire, construct, or substantially rehabilitate building", quote := "must use the loan proceeds solely" },
+        { kind := .definition, who := "Substantial", what := "rehabilitation expenses exceeding one-third of purchase price or fair market", amt := "> 33.33%", quote := "“Substantial” means rehabilitation expenses of more" },
+        { kind := .permission, who := "Borrower", what := "use up to 33 percent for land, 5 percent for improvements", amt := "<= 33%, <= 5%", quote := "Borrower may use up to 33 percent" }] }],
     worded := [none] }
 
-noncomputable def c_s120_1713 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1713»,
+noncomputable def c_s120_395 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.395»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1713», "", none⟩, rules := [{ kind := .right, who := "SBA", what := "recover guarantee losses from Seller", cond := ["loan not made/closed commercially reasonably and prudently"], quote := "SBA is entitled to recover from" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s120.395», "", none⟩, rules := [{ kind := .duty, who := "SBA", what := "require lien on building in no less than second position", quote := "require a lien on the building which must be in no less" }] }],
     worded := [none] }
 
-noncomputable def c_s120_1714 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1714»,
+noncomputable def c_s120_396 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.396»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1714», "", none⟩, rules := [{ kind := .duty, who := "Seller", what := "service Seller's Pool Loan in commercially reasonable, prudent manner", refs := [⟨UsLaw.Cfr.T13.«s120.1718», "", none⟩], quote := "Seller must service Seller's Pool Loan" },
-        { kind := .right, who := "Seller", what := "receive Servicing Retention Amount for servicing Seller's Pool Loan", quote := "Seller receives the Servicing Retention Amount" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s120.396», "", none⟩, rules := [{ kind := .effect, who := "loan term", what := "must not exceed 60 months plus estimated completion time", amt := "<= 60 months", quote := "must not exceed sixty (60) months" }] }],
     worded := [none] }
 
-noncomputable def c_s120_1715 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1715»,
+noncomputable def c_s120_397 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.397»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1715», "", none⟩, rules := [{ kind := .duty, who := "Seller", what := "liquidate and litigate Seller's Pool Loan prudently with SBA approval", refs := [⟨UsLaw.Cfr.T13.«s120.1718», "", none⟩], quote := "Seller must liquidate and conduct debt" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s120.397», "", none⟩, rules := [{ kind := .prohibition, who := "borrower", what := "use proceeds for vacant land or holding rental property", quote := "borrower must not use loan proceeds" },
+        { kind := .power, who := "SBA", what := "allow property rental if improving saleability", quote := "SBA may allow rental of the property" },
+        { kind := .effect, who := "sale", what := "must be legitimate change of ownership", quote := "sale must be a legitimate change of ownership" }] }],
     worded := [none] }
 
-noncomputable def c_s120_1716 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1716»,
+noncomputable def c_s120_398 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.398»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1716», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1716», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Seller", what := "alter terms of Seller's Pool Loan substantially", exc := ["prior written consent of SBA"], quote := "Seller shall not, without prior written" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1716», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Seller", what := "accelerate maturity of Seller's Pool Loan", exc := ["prior written consent of SBA"], quote := "Seller shall not, without prior written" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1716», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Seller", what := "sue on Seller's Pool Loan", exc := ["prior written consent of SBA"], quote := "Seller shall not, without prior written" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1716», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Seller", what := "waive or release claim on Seller's Pool Loan", exc := ["prior written consent of SBA"], quote := "Seller shall not, without prior written" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "a", some 0⟩, rules := [{ kind := .purpose, who := "SBA", what := "enable SBA to guarantee certain viable small business loans", quote := "The purpose of the ARC Loan" },
+        { kind := .effect, who := "ARC Loans", what := "subject to Part 120 requirements for 7(a) loans", exc := ["noted in this section"], refs := [⟨UsLaw.Cfr.T13.«s120.398», "", none⟩], quote := "are subject to the requirements set forth" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Eligible Borrower", what := "small business concern under Section 3 and § 120.100", refs := [⟨UsLaw.Cfr.T13.«s120.100», "", none⟩], quote := "Eligible Borrower is a small business concern" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "b/1/A", some 3⟩, rules := [{ kind := .definition, who := "Eligible Borrower", what := "excludes ineligible small businesses listed in § 120.110", refs := [⟨UsLaw.Cfr.T13.«s120.110», "", none⟩], quote := "Ineligible small businesses as listed in" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "b/1/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "b/1/B/1", some 5⟩, rules := [{ kind := .definition, who := "Eligible Borrower", what := "excludes small business concerns with primary NAICS code 713210", quote := "713210 (Casinos (Except Casino Hotels))" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "b/1/B/2", some 6⟩, rules := [{ kind := .definition, who := "Eligible Borrower", what := "excludes small business concerns with primary NAICS code 721120", quote := "721120 (Casino Hotels)" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "b/1/B/3", some 7⟩, rules := [{ kind := .definition, who := "Eligible Borrower", what := "excludes small business concerns with primary NAICS code 713290", quote := "713290 (Other Gambling Industries)" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "b/1/B/4", some 8⟩, rules := [{ kind := .definition, who := "Eligible Borrower", what := "excludes small business concerns with primary NAICS code 713910", quote := "713910 (Golf Courses and Country Clubs)" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "b/1/B/5", some 9⟩, rules := [{ kind := .definition, who := "Eligible Borrower", what := "excludes small business concerns with primary NAICS code 712130", quote := "712130 (Zoos and Botanical Gardens)" },
+        { kind := .duty, who := "SBA", what := "review applications with NAICS 713940 for swimming pool restrictions", quote := "Applications submitted by small business concerns" },
+        { kind := .definition, who := "Going Concern", what := "small business actively engaging in business expecting indefinite continuance", quote := "Going Concern is a small business concern" },
+        { kind := .definition, who := "Qualifying Small Business Loan", what := "prior loan to Eligible Borrower for § 120.120 purposes", exc := ["for purposes in § 120.130 or 120.160(d)", "made before February 17 2009"], refs := [⟨UsLaw.Cfr.T13.«s120.120», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.130», "", none⟩], quote := "Qualifying Small Business Loan is a loan" },
+        { kind := .prohibition, who := "person", what := "use Qualifying Small Business Loan as basis for multiple ARC Loans", quote := "Qualifying Small Business Loan may not be used" },
+        { kind := .permission, who := "borrower", what := "use ARC Loans to pay multiple Qualifying Small Business Loans", quote := "ARC Loans may be used to pay" },
+        { kind := .definition, who := "Viable small business", what := "going concern having difficulty paying loans or operating expenses", cond := ["can demonstrate continued operation beyond six months"], quote := "Viable small business is a small business" },
+        { kind := .effect, who := "ARC Loan Program", what := "authorized through September 30 2010 or until funds exhausted", when := "through September 30, 2010", quote := "The ARC Loan Program is authorized through" },
+        { kind := .purpose, who := "ARC Loans", what := "making periodic payments of principal and interest on Qualifying Loans", amt := "up to 6 months", quote := "are for the sole purpose of making" },
+        { kind := .prohibition, who := "borrower", what := "use ARC Loan proceeds for pre-February 17 2009 SBA loans", quote := "ARC Loan proceeds cannot be used to make" },
+        { kind := .effect, who := "ARC Loans", what := "100 percent guaranteed by SBA", amt := "100%", quote := "ARC Loans are 100% guaranteed by SBA" },
+        { kind := .effect, who := "ARC Loan", what := "maximum loan size may not exceed $35,000", amt := "$35,000", quote := "An ARC Loan may not exceed $35,000" },
+        { kind := .duty, who := "SBA", what := "publish interest rate for ARC Loans in Federal Register", quote := "interest rate for ARC Loans will be published" },
+        { kind := .effect, who := "ARC Loan", what := "maturity may be up to six and one-half years", amt := "up to 6.5 years", quote := "maturity of up to six and one-half" },
+        { kind := .effect, who := "ARC Loan", what := "disbursement period is up to six consecutive months", amt := "up to 6 months", quote := "disbursement period for an ARC Loan is" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "e/6/i", some 22⟩, rules := [{ kind := .duty, who := "borrower", what := "responsible for all principal payments on ARC Loan", quote := "borrower will be responsible for all principal" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "e/6/ii", some 23⟩, rules := [{ kind := .duty, who := "SBA", what := "make periodic interest payments to lender on ARC Loans", quote := "SBA will make periodic interest payments to" },
+        { kind := .effect, who := "ARC Loan interest", what := "accrues only until 120 days after uncured payment default", amt := "120 days", quote := "Interest will accrue only until the date" },
+        { kind := .effect, who := "SBA", what := "adjusts defaulted loan payment to reconcile prior interest payments", quote := "adjusted to reconcile for any overpayments or" },
+        { kind := .permission, who := "SBA", what := "make interim interest adjustments to lenders during loan term", quote := "Interim adjustments to interest paid by SBA" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "e/6/iii", some 24⟩, rules := [{ kind := .exemption, who := "borrower", what := "no principal repayment required during disbursement or subsequent 12 months", amt := "12 months", quote := "No principal repayment is required during the" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "e/6/iv", some 25⟩, rules := [{ kind := .duty, who := "borrower", what := "pay loan principal over five years starting month 13", when := "13th month following final loan disbursement", amt := "5 years", quote := "pay the loan principal over five years" },
+        { kind := .effect, who := "ARC Loan balance", what := "fully amortized over five year repayment period", amt := "5 years", quote := "ARC Loan balance will be fully amortized" },
+        { kind := .prohibition, who := "lender", what := "require balloon payments on ARC Loans", quote := "Balloon payments may not be required by lenders" },
+        { kind := .right, who := "borrower", what := "prepay principal during life of loan without penalty", quote := "borrower may prepay all or a portion" },
+        { kind := .prohibition, who := "small business", what := "obtain more than one ARC Loan", quote := "No small business may obtain more than" },
+        { kind := .permission, who := "borrower", what := "use ARC loan proceeds to pay multiple Qualifying Loans", quote := "proceeds of the ARC loan may be used" },
+        { kind := .duty, who := "person", what := "holders of at least 20 percent interest must guarantee loan", amt := "20 percent", quote := "Holders of at least a 20 percent" },
+        { kind := .duty, who := "lender", what := "follow collateral policies established for non-SBA commercial loans", quote := "follow the collateral policies and procedures that" },
+        { kind := .duty, who := "lender", what := "certify that collateral policies applied meet commercial standards", quote := "Lenders will certify that the collateral policies" },
+        { kind := .permission, who := "lender", what := "charge borrowers direct cost of securing and liquidating collateral", quote := "Lenders may charge borrowers the direct cost" },
+        { kind := .duty, who := "SBA", what := "reimburse lenders for direct collateral liquidation costs not reimbursed", quote := "SBA will reimburse Lenders for the direct" },
+        { kind := .effect, who := "liquidation reimbursement", what := "limited to amount of recovery received on ARC Loan", quote := "Reimbursement of the direct costs of liquidation" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "i/1", some 30⟩, rules := [{ kind := .procedure, who := "lender", what := "consider character, reputation, credit history of applicant and associates", quote := "Character, reputation, and credit history of" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "i/2", some 31⟩, rules := [{ kind := .procedure, who := "lender", what := "consider experience and depth of management", quote := "Experience and depth of management" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "i/3", some 32⟩, rules := [{ kind := .procedure, who := "lender", what := "consider strength of the business", quote := "Strength of the business" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "i/4", some 33⟩, rules := [{ kind := .procedure, who := "lender", what := "consider past earnings, current earnings, and projected cash flow", quote := "Past earnings, current earnings, and projected" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "i/5", some 34⟩, rules := [{ kind := .procedure, who := "lender", what := "consider ability to repay loan with business earnings", quote := "Ability to repay the loan with earnings" },
+        { kind := .duty, who := "ARC Loan recipient", what := "submit statement certifying immediate financial hardship with documentation", quote := "ARC Loan recipients must submit a statement" },
+        { kind := .exemption, who := "ARC Loans", what := "exempt from provisions of § 120.191", refs := [⟨UsLaw.Cfr.T13.«s120.191», "", none⟩], quote := "provisions of § 120.191 do not apply" },
+        { kind := .duty, who := "lender", what := "provide application with history, financial statements, and required information", quote := "lender making an ARC Loan will provide" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "l", some 37⟩, rules := [{ kind := .permission, who := "lender", what := "make ARC Loan to pay Qualifying Loan owned or serviced by lender", quote := "A lender may make an ARC Loan" },
+        { kind := .exemption, who := "ARC Loans", what := "exempt from §§ 120.10, 120.536(a)(2), and 120.925 preference provisions", refs := [⟨UsLaw.Cfr.T13.«s120.10», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.536», "a/2", some 2⟩, ⟨UsLaw.Cfr.T13.«s120.925», "", none⟩], quote := "The provisions of §§ 120.10, 120.536(a)(2) and" },
+        { kind := .exemption, who := "ARC Loans", what := "exempt from § 120.201 refinancing restrictions", refs := [⟨UsLaw.Cfr.T13.«s120.201», "", none⟩], quote := "provisions of § 120.201 restricting refinancing" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.398», "m", some 38⟩, rules := [{ kind := .prohibition, who := "lender", what := "impose fees or direct costs on ARC Loan borrower", exc := ["direct costs of securing and liquidating collateral"], quote := "Neither the lender nor SBA shall impose" },
+        { kind := .prohibition, who := "SBA", what := "impose fees or direct costs on ARC Loan borrower", exc := ["direct costs of securing and liquidating collateral"], quote := "nor SBA shall impose any fees or" },
+        { kind := .prohibition, who := "SBA", what := "impose any fees on lender making ARC Loan", quote := "SBA will not impose any fees on" },
+        { kind := .duty, who := "lender", what := "report on ARC Loans per SBA requirements", quote := "Lenders shall report on its ARC Loans" },
+        { kind := .duty, who := "lender", what := "service ARC Loans per non-SBA commercial loan practices", refs := [⟨UsLaw.Cfr.T13.«s120.10», "", none⟩], quote := "Each originating lender shall service all of" },
+        { kind := .duty, who := "lender", what := "obtain SBA prior written consent for significant exposure servicing actions", quote := "SBA's prior written consent is required for" },
+        { kind := .power, who := "SBA", what := "require written notice of other servicing actions", quote := "SBA may require written notice of other" },
+        { kind := .duty, who := "lender", what := "liquidate any defaulted ARC Loan originated by lender", refs := [⟨UsLaw.Cfr.T13.«s120.10», "", none⟩], quote := "Each Lender shall be responsible for liquidating" },
+        { kind := .permission, who := "SBA", what := "liquidate loans with de minimis value at lender request", quote := "Loans with de minimis value may, at" },
+        { kind := .duty, who := "lender", what := "document significant liquidation actions taken on ARC Loans", quote := "Significant liquidation actions taken on ARC Loans" },
+        { kind := .effect, who := "liquidation reimbursement", what := "limited to amount of recovery on ARC Loan", quote := "reimbursement of liquidation related fees by SBA" },
+        { kind := .duty, who := "lender", what := "submit purchase request to SBA on defaulted ARC Loan", quote := "Any purchase request to SBA to honor" },
+        { kind := .permission, who := "lender", what := "request SBA purchase ARC loan upon 60-day uncured default or bankruptcy", when := "uncured default exceeding 60 days or bankruptcy", amt := "60 days", quote := "Lenders may request SBA to purchase an" },
+        { kind := .duty, who := "lender", what := "submit loans for purchase within 120 days after default", when := "within 120 days after earliest uncured default", amt := "120 days", quote := "submit loans for purchase no later than" },
+        { kind := .power, who := "SBA", what := "require lender to submit ARC Loan for purchase at any time", quote := "require a Lender to submit an ARC" },
+        { kind := .duty, who := "lender", what := "complete all recovery actions on ARC Loan after purchase", exc := ["noted above"], quote := "Lender is required to complete all recovery" },
+        { kind := .prohibition, who := "lender", what := "sell ARC loan into secondary market or participate loan", quote := "lender may not sell an ARC loan" },
+        { kind := .power, who := "SBA", what := "allocate loan volume under ARC Loan Program among lenders", refs := [⟨UsLaw.Cfr.T13.«s120.10», "", none⟩], quote := "SBA reserves the right to allocate loan" },
+        { kind := .power, who := "SBA", what := "allow lenders to use delegated authority to process ARC Loans", quote := "SBA may allow lenders to use their" },
+        { kind := .exemption, who := "ARC Loans", what := "exempt from § 120.102 personal resources test", refs := [⟨UsLaw.Cfr.T13.«s120.102», "", none⟩], quote := "personal resources test provisions of § 120.102" },
+        { kind := .exemption, who := "ARC Loans", what := "exempt from § 120.151 statutory loan limit provisions", refs := [⟨UsLaw.Cfr.T13.«s120.151», "", none⟩], quote := "provisions of § 120.151 do not apply" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 22, some 23, some 24, some 25, some 30, some 31, some 32, some 33, some 34, some 37, some 38] }
 
-noncomputable def c_s120_1717 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1717»,
+noncomputable def c_s120_4 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1717», "", none⟩, rules := [{ kind := .permission, who := "Seller", what := "grant Obligor one continuous deferment up to three months", when := "at request of Obligor", quote := "Seller, at the request of Obligor," },
-        { kind := .duty, who := "Seller", what := "immediately notify CSA of payment deferment with specified information", when := "upon payment deferment", refs := [⟨UsLaw.Cfr.T13.«s120.1717», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s120.1717», "b", some 1⟩, ⟨UsLaw.Cfr.T13.«s120.1717», "c", some 2⟩, ⟨UsLaw.Cfr.T13.«s120.1717», "d", some 3⟩, ⟨UsLaw.Cfr.T13.«s120.1717», "e", some 4⟩], quote := "Seller shall immediately notify CSA of" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1717», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1717», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1717», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1717», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1717», "e", some 4⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s120_1718 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1718»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1718», "", none⟩, rules := [{ kind := .power, who := "SBA", what := "undertake servicing, liquidation, and litigation of Seller's Pool Loan", quote := "SBA may, in its sole discretion," },
-        { kind := .duty, who := "Seller", what := "facilitate SBA assumption of responsibilities within 15 days of request", when := "SBA undertakes servicing, liquidation, or litigation", quote := "Seller must take any steps necessary" },
-        { kind := .duty, who := "SBA", what := "notify Obligor of change in servicing", when := "SBA assumes servicing", quote := "SBA will notify the Obligor of" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s120.4», "", none⟩, rules := [{ kind := .effect, who := "invalid provision", what := "severed from part if invalid and unenforceable in all circumstances", exc := ["construed to give maximum legal effect"], quote := "severable from the remainder" }] }],
     worded := [none] }
 
-noncomputable def c_s120_1719 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1719»,
+noncomputable def c_s120_400 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.400»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1719», "", none⟩, rules := [{ kind := .right, who := "SBA", what := "recover guarantee payments plus interest from Seller", cond := ["SBA determines any enumerated triggering event occurred"], refs := [⟨UsLaw.Cfr.T13.«s120.1719», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s120.1719», "b", some 1⟩, ⟨UsLaw.Cfr.T13.«s120.1719», "c", some 2⟩, ⟨UsLaw.Cfr.T13.«s120.1719», "d", some 3⟩, ⟨UsLaw.Cfr.T13.«s120.1719», "e", some 4⟩, ⟨UsLaw.Cfr.T13.«s120.1719», "f", some 5⟩, ⟨UsLaw.Cfr.T13.«s120.1719», "g", some 6⟩], quote := "SBA is entitled to recover from" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1719», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1719», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1719», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1719», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1719», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1719», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1719», "g", some 6⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s120.400», "", none⟩, rules := [{ kind := .power, who := "SBA", what := "enter into Loan Guarantee Agreement with Lender", refs := [⟨UsLaw.Cfr.T13.«s120.440», "c", some 8⟩], quote := "SBA may enter into a Loan Guarantee" },
+        { kind := .effect, who := "Loan Guarantee Agreement", what := "does not obligate SBA to participate in specific loan", quote := "does not obligate SBA to participate in" },
+        { kind := .effect, who := "Loan Guarantee Agreement", what := "does not limit SBA rights to deny loan or set policies", quote := "does not limit SBA's rights to" }] }],
+    worded := [none] }
+
+noncomputable def c_s120_410 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.410»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s120.410», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.410», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.410», "a/1", some 1⟩, rules := [{ kind := .duty, who := "participating Lender", what := "hold sufficient permanent capital to support SBA lending activities", quote := "Holding sufficient permanent capital to support SBA" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.410», "a/2", some 2⟩, rules := [{ kind := .duty, who := "participating Lender", what := "maintain satisfactory SBA performance", quote := "Maintaining satisfactory SBA performance, as determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.410», "b", some 3⟩, rules := [{ kind := .duty, who := "participating Lender", what := "be open to public for making small business loans", quote := "Be open to the public for the" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.410», "c", some 4⟩, rules := [{ kind := .duty, who := "participating Lender", what := "have continuing good character and reputation meeting § 120.140 ethics", refs := [⟨UsLaw.Cfr.T13.«s120.140», "", none⟩], quote := "Have continuing good character and reputation, and" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.410», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.410», "d/1", some 6⟩, rules := [{ kind := .duty, who := "participating Lender", what := "be supervised and examined by Federal Financial Institution Regulator", exc := ["supervised under (d)(2) or (d)(3)"], refs := [⟨UsLaw.Cfr.T13.«s120.410», "d/2", some 7⟩, ⟨UsLaw.Cfr.T13.«s120.410», "d/3", some 8⟩], quote := "A Federal Financial Institution Regulator" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.410», "d/2", some 7⟩, rules := [{ kind := .duty, who := "participating Lender", what := "be supervised and examined by state banking regulator satisfactory to SBA", exc := ["supervised under (d)(1) or (d)(3)"], refs := [⟨UsLaw.Cfr.T13.«s120.410», "d/1", some 6⟩, ⟨UsLaw.Cfr.T13.«s120.410», "d/3", some 8⟩], quote := "A state banking regulator satisfactory to SBA" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.410», "d/3", some 8⟩, rules := [{ kind := .duty, who := "participating Lender", what := "be supervised and examined by SBA", exc := ["supervised under (d)(1) or (d)(2)"], refs := [⟨UsLaw.Cfr.T13.«s120.410», "d/1", some 6⟩, ⟨UsLaw.Cfr.T13.«s120.410», "d/2", some 7⟩], quote := "SBA;" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.410», "e", some 9⟩, rules := [{ kind := .duty, who := "participating Lender", what := "be in good standing with SBA and state and federal regulators", refs := [⟨UsLaw.Cfr.T13.«s120.420», "f", some 12⟩], quote := "Be in good standing with SBA, as" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.410», "f", some 10⟩, rules := [{ kind := .duty, who := "participating Lender", what := "operate safely and soundly using commercially reasonable lending standards", quote := "Operate in a safe and sound condition" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s120_411 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.411»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s120.411», "", none⟩, rules := [{ kind := .prohibition, who := "participation agreement", what := "establish any Preferences in favor of the Lender", quote := "may not establish any Preferences in favor" }] }],
+    worded := [none] }
+
+noncomputable def c_s120_412 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.412»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s120.412», "", none⟩, rules := [{ kind := .permission, who := "Lender", what := "provide services to or contract for goods with Borrower", cond := ["full disbursement occurs to borrower or un-controlled account"], refs := [⟨UsLaw.Cfr.T13.«s120.140», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.195», "", none⟩], quote := "provide services to and contract for goods" },
+        { kind := .duty, who := "Lender", what := "provide services under written contract based on hourly charges", quote := "must do so under a written contract" },
+        { kind := .duty, who := "Lender", what := "maintain time and billing records for SBA examination", quote := "must maintain time and billing records for" },
+        { kind := .effect, who := "service fees", what := "cannot exceed fees charged by established professional consultants", quote := "Fees cannot exceed those charged by established" }] }],
+    worded := [none] }
+
+noncomputable def c_s120_413 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.413»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s120.413», "", none⟩, rules := [{ kind := .permission, who := "Lender", what := "refer in advertising to its participation with SBA", quote := "Lender may refer in its advertising to" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.413», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Lender", what := "state or imply receipt of preferential treatment from SBA", quote := "State or imply that the Lender, or" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.413», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Lender", what := "use false or misleading advertising regarding SBA participation", quote := "Be false or misleading; or" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.413», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Lender", what := "make use of SBA's seal in advertising", quote := "Make use of SBA's seal." }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s120_420 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.420»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "a", some 0⟩, rules := [{ kind := .definition, who := "7(a) Loans", what := "loans under Small Business Act 7(a) and SBIA 502", quote := "All references to 7(a) loans under" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "b", some 1⟩, rules := [{ kind := .definition, who := "Benchmark Number", what := "maximum percentage point decrease in Currency Rate without PLP suspension", refs := [⟨UsLaw.Cfr.T13.«s120.425», "", none⟩], quote := "maximum number of percentage points that a" },
+        { kind := .duty, who := "SBA", what := "publish Benchmark Number in Federal Register", quote := "SBA will publish the Benchmark Number in" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "c", some 2⟩, rules := [{ kind := .definition, who := "Currency Rate", what := "7(a) loans under 30 days past due / outstanding 7(a) portfolio", quote := "“Currency Rate” is the dollar balance of" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "d", some 3⟩, rules := [{ kind := .definition, who := "Currency Rate Percentage", what := "securitizer's Currency Rate divided by SBA 7(a) loan portfolio Currency Rate", quote := "Currency Rate Percentage—The relationship between" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "e", some 4⟩, rules := [{ kind := .definition, who := "Good Standing", what := "Lender in compliance, good financial condition, and without disqualifying legal charges", refs := [⟨UsLaw.Cfr.T13.«s120.420», "e/1", some 5⟩, ⟨UsLaw.Cfr.T13.«s120.420», "e/2", some 9⟩, ⟨UsLaw.Cfr.T13.«s120.420», "e/3", some 10⟩, ⟨UsLaw.Cfr.T13.«s120.420», "e/4", some 11⟩], quote := "Lender is in “good standing” with SBA" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "e/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "e/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "e/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "e/1/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "e/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "e/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "e/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "f", some 12⟩, rules := [{ kind := .definition, who := "Initial Currency Rate", what := "securitizer's benchmark Currency Rate calculated prior to first securitization", quote := "Initial Currency Rate (ICR) is the" },
+        { kind := .duty, who := "SBA", what := "calculate securitizer's ICR and quarterly compare to Currency Rate", quote := "SBA will calculate the securitizer's ICR" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "g", some 13⟩, rules := [{ kind := .definition, who := "Initial Currency Rate Percentage", what := "securitizer's Currency Rate divided by SBA portfolio Currency Rate at securitization", quote := "Initial Currency Rate Percentage (ICRP) measures" },
+        { kind := .duty, who := "SBA", what := "calculate securitizer's ICRP as of end of calendar quarter", quote := "SBA will calculate the securitizer's ICRP" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "h", some 14⟩, rules := [{ kind := .definition, who := "Loss Rate", what := "uncollectible 7(a) principal over 10-year period / disbursed 7(a) principal", amt := "10-year period", quote := "securitizer's “loss rate,” as calculated by" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "i", some 15⟩, rules := [{ kind := .definition, who := "Nondepository Institution", what := "SBLC regulated by SBA, BIDCO, or other participating nondepository", quote := "“nondepository institution” is a Small Business" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.420», "j", some 16⟩, rules := [{ kind := .definition, who := "Securitization", what := "pooling and selling unguaranteed loan portions and issuing backed securities", quote := "“securitization” is the pooling and sale" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s120_421 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.421»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s120.421», "", none⟩, rules := [{ kind := .permission, who := "SBA participating Lenders", what := "securitize loans", cond := ["approved by SBA"], quote := "participating Lenders may securitize subject to" }] }],
+    worded := [none] }
+
+noncomputable def c_s120_422 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.422»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s120.422», "", none⟩, rules := [{ kind := .effect, who := "all securitizations", what := "subject to 13 CFR part 120 subpart D", quote := "All securitizations are subject to this subpart" },
+        { kind := .power, who := "SBA", what := "consider securitizations involving multiple Lenders case-by-case", refs := [⟨UsLaw.Cfr.T13.«s120.425», "", none⟩], quote := "SBA will consider securitizations involving multiple" },
+        { kind := .effect, who := "affiliate securitizations", what := "considered single Lender securitizations for this subpart", quote := "consider securitizations by affiliates as single" }] }],
+    worded := [none] }
+
+noncomputable def c_s120_423 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.423»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s120.423», "", none⟩, rules := [{ kind := .permission, who := "Lender", what := "securitize 7(a) loans", cond := ["fully disbursed within 90 days of closing"], amt := "90 days", quote := "only securitize 7(a) loans that will" },
+        { kind := .duty, who := "Lender", what := "retain increased loan amount if disbursed loan increases after settlement", quote := "Lender must retain the increased amount" }] }],
+    worded := [none] }
+
+noncomputable def c_s120_424 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.424»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s120.424», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.424», "a", some 0⟩, rules := [{ kind := .duty, who := "Lender", what := "be in good standing with SBA", refs := [⟨UsLaw.Cfr.T13.«s120.420», "f", some 12⟩], quote := "Be in good standing with SBA as" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.424», "b", some 1⟩, rules := [{ kind := .duty, who := "Lender", what := "have satisfactory SBA performance", quote := "Have satisfactory SBA performance, as determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.424», "c", some 2⟩, rules := [{ kind := .duty, who := "Lender", what := "use securitization structure satisfactory to SBA", quote := "Use a securitization structure which is satisfactory" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.424», "d", some 3⟩, rules := [{ kind := .duty, who := "Lender", what := "use securitization documents acceptable to SBA", quote := "Use documents acceptable to SBA, including SBA's" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.424», "e", some 4⟩, rules := [{ kind := .duty, who := "Lender", what := "obtain SBA written consent prior to commitment to securitize", quote := "Obtain SBA's written consent, which it" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.424», "f", some 5⟩, rules := [{ kind := .duty, who := "Lender", what := "cause original notes stored at FTA and documents with approved party", refs := [⟨UsLaw.Cfr.T13.«s120.600», "", none⟩], quote := "Cause the original notes to be stored" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s120_425 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.425»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s120.425», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.425», "a", some 0⟩, rules := [{ kind := .duty, who := "securitizer", what := "be considered well capitalized by its regulator", quote := "must be considered to be “well capitalized”" },
+        { kind := .effect, who := "depository institution", what := "considered well capitalized if meeting bank regulator's definition", refs := [⟨UsLaw.Cfr.T13.«s120.425», "a", some 0⟩], quote := "meets the definition of “well capitalized”" },
+        { kind := .effect, who := "nondepository institution", what := "considered well capitalized if maintaining 10 percent unencumbered capital", amt := "10 percent", refs := [⟨UsLaw.Cfr.T13.«s120.425», "a", some 0⟩], quote := "maintains a minimum unencumbered paid in" },
+        { kind := .duty, who := "nondepository institution", what := "submit annual audited financial statements demonstrating compliance", refs := [⟨UsLaw.Cfr.T13.«s120.425», "a", some 0⟩], quote := "must submit annual audited financial statements" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.425», "b", some 1⟩, rules := [{ kind := .duty, who := "securitizer or its wholly owned subsidiary", what := "retain subordinated tranche equal to formula amount", quote := "must retain a tranche of the" },
+        { kind := .effect, who := "subordinated tranche", what := "be subordinate to all other securities issued in securitization", refs := [⟨UsLaw.Cfr.T13.«s120.425», "b", some 1⟩], quote := "must be subordinate to all other" },
+        { kind := .prohibition, who := "securitizer or its wholly owned subsidiary", what := "convey subordinated tranche during first 6 years", when := "first 6 years after closing date", refs := [⟨UsLaw.Cfr.T13.«s120.425», "b", some 1⟩], quote := "may not sell, pledge, transfer, assign" },
+        { kind := .duty, who := "securitizer", what := "bear legend stating securities not sold until 6 years", refs := [⟨UsLaw.Cfr.T13.«s120.425», "b", some 1⟩], quote := "must bear a legend stating that" },
+        { kind := .power, who := "SBA's Securitization Committee", what := "modify subordinated tranche formula for severe economic downturn pool", cond := ["enforcing section might exacerbate adverse conditions"], refs := [⟨UsLaw.Cfr.T13.«s120.425», "b", some 1⟩], quote := "may modify the formula for determining" },
+        { kind := .duty, who := "SBA", what := "work with securitizer to verify Loss Rate data", refs := [⟨UsLaw.Cfr.T13.«s120.425», "b", some 1⟩], quote := "will work with the securitizer to" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.425», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.425», "c/1", some 3⟩, rules := [{ kind := .power, who := "SBA", what := "suspend securitizer's PLP loan approval privileges", cond := ["Currency Rate declines beyond benchmark and ICRP"], refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/1", some 3⟩], quote := "may suspend the securitizer's PLP" },
+        { kind := .effect, who := "securitizer", what := "placed on probation for one quarter before suspension", refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/1", some 3⟩], quote := "will first be placed on probation" },
+        { kind := .duty, who := "SBA", what := "suspend PLP approval privileges and not approve securitizations", cond := ["securitizer has not met specified conditions"], when := "end of probationary quarter", refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/1", some 3⟩], quote := "will suspend the securitizer's PLP" },
+        { kind := .duty, who := "SBA", what := "provide written notice at least 10 days prior", when := "at least 10 days prior", refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/1", some 3⟩], quote := "will provide written notice at least" },
+        { kind := .duty, who := "securitizer", what := "use Certified Lender or Regular Procedures during suspension", when := "during suspension period", refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/1", some 3⟩], quote := "must use Certified Lender or Regular" },
+        { kind := .effect, who := "prohibition on PLP approval privileges", what := "ends if condition (i) or (ii) met", when := "end of probationary quarter", refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/1", some 3⟩], quote := "prohibition will end if, at the" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.425», "c/2", some 4⟩, rules := [{ kind := .effect, who := "suspension of PLP approval privileges", what := "remains in effect until condition (i) or (ii) met", refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/1", some 3⟩], quote := "suspension will remain in effect until" },
+        { kind := .duty, who := "SBA", what := "reinstate securitizer upon agreement after notice and documentation", cond := ["condition met by end of 3-month period"], refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/2", some 4⟩], quote := "SBA will reinstate the securitizer" },
+        { kind := .permission, who := "securitizer", what := "petition Lender Oversight Committee for reinstatement", cond := ["securitizer cannot meet either condition"], refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/2", some 4⟩], quote := "may then petition the Lender Oversight" },
+        { kind := .duty, who := "Lender Oversight Committee", what := "review petition and determine reinstatement of status", refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/2", some 4⟩], quote := "Committee will review the reinstatement petition" },
+        { kind := .power, who := "Lender Oversight Committee", what := "consider market conditions, improvement efforts, loan packages", refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/2", some 4⟩], quote := "Committee may consider the economic conditions" },
+        { kind := .duty, who := "Lender Oversight Committee", what := "consider only one petition per securitizer per quarter", refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/2", some 4⟩], quote := "Committee will consider only one petition" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.425», "c/3", some 5⟩, rules := [{ kind := .duty, who := "SBA", what := "monitor Benchmark Number", refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/3", some 5⟩], quote := "SBA will monitor the Benchmark Number" },
+        { kind := .power, who := "SBA", what := "modify Benchmark Number to protect 7(a) program", cond := ["economic conditions or policy considerations warrant"], refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/3", some 5⟩], quote := "may modify the Benchmark Number to" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.425», "c/4", some 6⟩, rules := [{ kind := .duty, who := "SBA", what := "calculate Currency Rate and Currency Rate Percentages quarterly", refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/4", some 6⟩], quote := "SBA will calculate Currency Rate and" },
+        { kind := .duty, who := "SBA", what := "work with securitizer to verify Currency Rate data", refs := [⟨UsLaw.Cfr.T13.«s120.425», "c/4", some 6⟩], quote := "will work with a securitizer to" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s120_1720 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1720»,
+noncomputable def c_s120_426 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.426»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1720», "", none⟩, rules := [{ kind := .duty, who := "Seller", what := "provide loan collateral, underwriting, and other documents to SBA", cond := ["SBA purchases Loan Interest in Seller's Pool Loan"], when := "within 15 calendar days of request", refs := [⟨UsLaw.Cfr.T13.«s120.1719», "", none⟩], quote := "Seller must provide to SBA copies" },
-        { kind := .power, who := "SBA", what := "restrict Seller's further sales under Program", cond := ["Seller fails to provide sufficient documentation"], quote := "may restrict further sales under the" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s120.426», "", none⟩, rules := [{ kind := .duty, who := "SBA", what := "suspend immediately securitizer's ability to make 7(a) loans", cond := ["securitizer transfers subordinated tranche prior to holding period"], refs := [⟨UsLaw.Cfr.T13.«s120.426», "", none⟩], quote := "will suspend immediately the securitizer's ability" },
+        { kind := .right, who := "securitizer", what := "submit explanation to Lender Oversight Committee within 30 days", when := "within 30 calendar days", refs := [⟨UsLaw.Cfr.T13.«s120.426», "", none⟩], quote := "will have 30 calendar days to" },
+        { kind := .duty, who := "Lender Oversight Committee", what := "review explanation and determine whether to lift suspension", when := "within 30 calendar days", refs := [⟨UsLaw.Cfr.T13.«s120.426», "", none⟩], quote := "Committee will have 30 calendar days" },
+        { kind := .power, who := "SBA", what := "transfer servicing of securitized loans to another participating Lender", cond := ["explanation not received or not satisfactory"], refs := [⟨UsLaw.Cfr.T13.«s120.426», "", none⟩], quote := "may transfer the servicing of the" }] }],
     worded := [none] }
 
-noncomputable def c_s120_1721 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1721»,
+noncomputable def c_s120_427 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.427»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1721», "", none⟩, rules := [{ kind := .power, who := "SBA", what := "undertake investigation to determine recovery rights from Seller", quote := "SBA may undertake such investigation as" },
-        { kind := .duty, who := "Seller", what := "facilitate SBA investigation", quote := "Seller agrees to take whatever actions" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s120.427», "", none⟩, rules := [{ kind := .duty, who := "SBA", what := "deny securitization application from capital impaired securitizer", cond := ["securitizer does not maintain required capital"], refs := [⟨UsLaw.Cfr.T13.«s120.427», "", none⟩], quote := "will not approve a securitization application" }] }],
     worded := [none] }
 
-noncomputable def c_s120_1722 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1722»,
+noncomputable def c_s120_428 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.428»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1722», "", none⟩, rules := [{ kind := .right, who := "SBA", what := "offset amounts owed by Lender against CSA payments or others", quote := "SBA shall have the right to" }] }],
-    worded := [none] }
-
-noncomputable def c_s120_1723 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1723»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1723», "", none⟩, rules := [{ kind := .duty, who := "Seller", what := "forward received Pool Loan Receivables to CSA", when := "within two business days of receipt", quote := "must be forwarded by Seller to" }] }],
-    worded := [none] }
-
-noncomputable def c_s120_1724 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1724»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1724», "", none⟩, rules := [{ kind := .duty, who := "Obligor", what := "pay ordinary and reasonable servicing and liquidation expenses", quote := "shall be paid by, or be" },
-        { kind := .duty, who := "Seller, SBA, and Pool Originator", what := "share ratably non-recoverable servicing and liquidation expenses", when := "expenses not recoverable from Obligor", quote := "shall be shared ratably by Seller," }] }],
-    worded := [none] }
-
-noncomputable def c_s120_1725 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1725»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1725», "", none⟩, rules := [{ kind := .prohibition, who := "Seller and Pool Originator", what := "establish Program Preference", refs := [⟨UsLaw.Cfr.T13.«s120.10», "", none⟩], quote := "must not establish a Program Preference" }] }],
-    worded := [none] }
-
-noncomputable def c_s120_1726 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.1726»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.1726», "", none⟩, rules := [{ kind := .prohibition, who := "Seller and its Associates and Affiliates", what := "purchase Pool Certificate backed by originated or owned Pool Loan", quote := "Neither a Seller, nor any of" },
-        { kind := .effect, who := "SBA guarantee", what := "voided on purchased Pool Certificate", cond := ["Seller or affiliate purchases backed Pool Certificate"], quote := "SBA's guarantee shall not be in" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s120.428», "", none⟩, rules := [{ kind := .duty, who := "securitizer", what := "service and liquidate loans under PLP Supplemental Agreement", refs := [⟨UsLaw.Cfr.T13.«s120.428», "", none⟩], quote := "must continue to service and liquidate" }] }],
     worded := [none] }
 
 noncomputable def c_s120_430 : Coverage :=
@@ -355,19 +442,19 @@ noncomputable def c_s120_462 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s120.462»,
     items := [
       { loc := ⟨UsLaw.Cfr.T13.«s120.462», "a", some 0⟩, rules := [{ kind := .duty, who := "each NFRL that makes or acquires a 7(a) loan", what := "maintain minimum capital required by state regulator or $2,500,000", when := "beginning January 4, 2024", amt := "greater of state or $2,500,000", quote := "each NFRL that makes or acquires" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "ii", some 1⟩, rules := [{ kind := .duty, who := "any NFRL approved on or after January 4, 2021", what := "maintain minimum capital requirement under paragraph (a)(1)(i)", refs := [⟨UsLaw.Cfr.T13.«s120.462», "a", some 0⟩], quote := "Any NFRL approved on or after" },
-        { kind := .duty, who := "NFRL", what := "comply with minimum capital requirements in effect January 3, 2021", exc := ["subject to paragraph (a)(1)(i) or (ii)"], refs := [⟨UsLaw.Cfr.T13.«s120.462», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s120.462», "ii", some 1⟩], quote := "Unless subject to paragraph (a)(1)(i) or" },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "any NFRL approved on or after January 4, 2021", what := "maintain minimum capital requirement under paragraph (a)(1)(i)", refs := [⟨UsLaw.Cfr.T13.«s120.462», "a", some 0⟩], quote := "Any NFRL approved on or after" },
+        { kind := .duty, who := "NFRL", what := "comply with minimum capital requirements in effect January 3, 2021", exc := ["subject to paragraph (a)(1)(i) or (ii)"], refs := [⟨UsLaw.Cfr.T13.«s120.462», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s120.462», "a/1/ii", some 3⟩], quote := "Unless subject to paragraph (a)(1)(i) or" },
         { kind := .other, who := "SBA Supervised Lender", what := "consult § 120.471 for SBLC minimum capital requirements", refs := [⟨UsLaw.Cfr.T13.«s120.471», "", none⟩], quote := "For information on minimum capital requirements" },
         { kind := .duty, who := "board of directors or management of SBA Supervised Lender", what := "determine capital adequacy goals", quote := "The board of directors (or management," },
         { kind := .duty, who := "each SBA Supervised Lender", what := "maintain minimum capital levels to protect against risks", refs := [⟨UsLaw.Cfr.T13.«s120.471», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.462», "a", some 0⟩], quote := "Rather, the minimum standards are to" },
-        { kind := .duty, who := "board of directors of each SBA Supervised Lender", what := "establish, adopt, and maintain formal written capital plan", refs := [⟨UsLaw.Cfr.T13.«s120.462», "ii/i", some 2⟩, ⟨UsLaw.Cfr.T13.«s120.462», "ii/ii", some 3⟩, ⟨UsLaw.Cfr.T13.«s120.462», "ii/iii", some 4⟩, ⟨UsLaw.Cfr.T13.«s120.462», "ii/iv", some 5⟩, ⟨UsLaw.Cfr.T13.«s120.462», "ii/v", some 6⟩, ⟨UsLaw.Cfr.T13.«s120.462», "ii/vi", some 7⟩], quote := "establish, adopt, and maintain a formal" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "ii/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "ii/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "ii/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "ii/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "ii/v", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "ii/vi", some 7⟩, rules := [{ kind := .duty, who := "SBA Supervised Lender", what := "keep capital plan current, updating at least annually", quote := "keep its capital plan current, updating" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "ii/d", some 8⟩, rules := [{ kind := .duty, who := "each SBA Supervised Lender", what := "furnish SBA calculation of capital and compliance certification", when := "within 45 days of fiscal quarter end", refs := [⟨UsLaw.Cfr.T13.«s120.471», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.472», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.474», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.462», "a", some 0⟩], quote := "furnish the SBA with a calculation" },
+        { kind := .duty, who := "board of directors of each SBA Supervised Lender", what := "establish, adopt, and maintain formal written capital plan", refs := [⟨UsLaw.Cfr.T13.«s120.462», "c/1/i", some 9⟩, ⟨UsLaw.Cfr.T13.«s120.462», "c/1/ii", some 10⟩, ⟨UsLaw.Cfr.T13.«s120.462», "c/1/iii", some 11⟩, ⟨UsLaw.Cfr.T13.«s120.462», "c/1/iv", some 12⟩, ⟨UsLaw.Cfr.T13.«s120.462», "c/1/v", some 13⟩, ⟨UsLaw.Cfr.T13.«s120.462», "c/1/vi", some 14⟩], quote := "establish, adopt, and maintain a formal" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "c/1/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "c/1/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "c/1/iii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "c/1/iv", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "c/1/v", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "c/1/vi", some 14⟩, rules := [{ kind := .duty, who := "SBA Supervised Lender", what := "keep capital plan current, updating at least annually", quote := "keep its capital plan current, updating" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.462», "d", some 16⟩, rules := [{ kind := .duty, who := "each SBA Supervised Lender", what := "furnish SBA calculation of capital and compliance certification", when := "within 45 days of fiscal quarter end", refs := [⟨UsLaw.Cfr.T13.«s120.471», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.472», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.474», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.462», "a", some 0⟩], quote := "furnish the SBA with a calculation" },
         { kind := .duty, who := "SBA Supervised Lender chief financial officer", what := "certify capital calculation to be correct", quote := "chief financial officer must certify" },
         { kind := .permission, who := "SBA Supervised Lender", what := "include quarterly calculation and certification in Quarterly Condition Report", quote := "quarterly calculation and certification of compliance" },
         { kind := .duty, who := "SBA Supervised Lender", what := "meet minimum regulatory capital requirement and avoid capital impairment", refs := [⟨UsLaw.Cfr.T13.«s120.471», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.472», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.474», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.462», "a", some 0⟩], quote := "meet its minimum regulatory capital requirement" },
@@ -376,14 +463,14 @@ noncomputable def c_s120_462 : Coverage :=
         { kind := .prohibition, who := "SBA Supervised Lender", what := "present any loans to SBA for guaranty until impairment cured", exc := ["waived by Office of Capital Access official"], quote := "may not present any loans to" },
         { kind := .power, who := "SBA", what := "waive presentment prohibition for good cause", quote := "SBA may waive the presentment prohibition" },
         { kind := .effect, who := "SBA's calculations", what := "prevail in case of calculation differences until differences resolved", quote := "SBA's calculations will prevail until differences" },
-        { kind := .duty, who := "SBA Supervised Lender", what := "file written capital restoration plan with SBA", exc := ["SBA notifies of different time period"], when := "within 45 days of notice", refs := [⟨UsLaw.Cfr.T13.«s120.462», "ii/d", some 8⟩], quote := "file a written capital restoration plan" },
+        { kind := .duty, who := "SBA Supervised Lender", what := "file written capital restoration plan with SBA", exc := ["SBA notifies of different time period"], when := "within 45 days of notice", refs := [⟨UsLaw.Cfr.T13.«s120.462», "d", some 16⟩], quote := "file a written capital restoration plan" },
         { kind := .duty, who := "SBA Supervised Lender", what := "detail required restoration steps, timeframes, and charged personnel in plan", quote := "detail the steps it will take" },
         { kind := .duty, who := "SBA", what := "provide written notice whether capital restoration plan is approved", quote := "SBA will provide written notice of" },
         { kind := .duty, who := "SBA Supervised Lender", what := "submit revised capital restoration plan within specified timeframe", cond := ["capital restoration plan not approved by SBA"], quote := "will submit a revised capital restoration" },
         { kind := .permission, who := "SBA Supervised Lender with approved plan", what := "amend capital restoration plan to reflect changed circumstances", cond := ["prior written notice to and approval by SBA"], quote := "amend the plan to reflect a" },
         { kind := .duty, who := "SBA Supervised Lender", what := "implement capital restoration plan as approved prior to proposed amendment", when := "until proposed amendment approved", quote := "implement the capital restoration plan as" },
         { kind := .power, who := "SBA", what := "undertake enforcement actions under § 120.1500", cond := ["lender fails to submit acceptable plan or implement"], refs := [⟨UsLaw.Cfr.T13.«s120.1500», "", none⟩], quote := "SBA may undertake enforcement actions under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+    worded := [some 0, some 3, some 9, some 10, some 11, some 12, some 13, some 14, some 16] }
 
 noncomputable def c_s120_463 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s120.463»,
@@ -653,17 +740,17 @@ noncomputable def c_s120_490 : Coverage :=
 noncomputable def c_s120_520 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s120.520»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.520», "a", some 0⟩, rules := [{ kind := .permission, who := "Lender", what := "demand SBA honor guarantee in writing", cond := ["Borrower in default over 60 days", "default uncured", "personal property collateral liquidated"], quote := "demand in writing that SBA honor" },
-        { kind := .permission, who := "Lender", what := "request purchase of defaulted 7(a) loan", cond := ["Borrower files federal bankruptcy", "60 days elapsed since last installment"], quote := "submit a request for purchase of" },
-        { kind := .effect, who := "Lender", what := "right to request purchase lapses", cond := ["Borrower cures default before Lender purchase request"], quote := "right to request purchase on that default lapses" },
-        { kind := .power, who := "SBA", what := "purchase guaranteed portion of loan at any time", quote := "purchase the guaranteed portion of a loan" },
-        { kind := .other, who := "SBA", what := "prior regulations govern pre-May 14, 2007 loans", quote := "regulations applicable to the time that a Lender" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.520», "b", some 1⟩, rules := [{ kind := .prohibition, who := "SBA", what := "purchase guaranteed portion from Lender", exc := ["Lender submits sufficient documentation to determine warrant under 120.524"], refs := [⟨UsLaw.Cfr.T13.«s120.524», "", none⟩], quote := "SBA will not purchase its guaranteed portion" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.520», "c", some 2⟩, rules := [{ kind := .duty, who := "Lender", what := "perform all servicing and liquidation actions", when := "loan sold in Secondary Market", refs := [⟨UsLaw.Cfr.T13.«s120.600», "i", some 11⟩], quote := "must perform all necessary servicing and liquidation" },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.520», "a", some 0⟩, rules := [{ kind := .permission, who := "Lender", what := "demand SBA honor guarantee in writing", cond := ["Borrower in default over 60 days", "default uncured", "personal property collateral liquidated"], refs := [⟨UsLaw.Cfr.T13.«s120.520», "a/1", some 1⟩], quote := "demand in writing that SBA honor" },
+        { kind := .permission, who := "Lender", what := "request purchase of defaulted 7(a) loan", cond := ["Borrower files federal bankruptcy", "60 days elapsed since last installment"], refs := [⟨UsLaw.Cfr.T13.«s120.520», "a/1", some 1⟩], quote := "submit a request for purchase of" },
+        { kind := .effect, who := "Lender", what := "right to request purchase lapses", cond := ["Borrower cures default before Lender purchase request"], refs := [⟨UsLaw.Cfr.T13.«s120.520», "a/1", some 1⟩], quote := "right to request purchase on that default lapses" },
+        { kind := .power, who := "SBA", what := "purchase guaranteed portion of loan at any time", refs := [⟨UsLaw.Cfr.T13.«s120.520», "a/1", some 1⟩], quote := "purchase the guaranteed portion of a loan" },
+        { kind := .other, who := "SBA", what := "prior regulations govern pre-May 14, 2007 loans", refs := [⟨UsLaw.Cfr.T13.«s120.520», "a/2", some 2⟩], quote := "regulations applicable to the time that a Lender" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.520», "b", some 3⟩, rules := [{ kind := .prohibition, who := "SBA", what := "purchase guaranteed portion from Lender", exc := ["Lender submits sufficient documentation to determine warrant under 120.524"], refs := [⟨UsLaw.Cfr.T13.«s120.524», "", none⟩], quote := "SBA will not purchase its guaranteed portion" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.520», "c", some 4⟩, rules := [{ kind := .duty, who := "Lender", what := "perform all servicing and liquidation actions", when := "loan sold in Secondary Market", refs := [⟨UsLaw.Cfr.T13.«s120.600», "i", some 11⟩], quote := "must perform all necessary servicing and liquidation" },
         { kind := .duty, who := "Lender", what := "provide SBA loan status report and documentation", when := "SBA purchases guaranteed portion from Registered Holder", quote := "must provide SBA with a loan status report" },
         { kind := .power, who := "SBA", what := "restrict further sale of guaranteed portions into Secondary Market", cond := ["Lender fails to provide sufficient documentation"], quote := "may restrict further sale of guaranteed portions" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.520», "d", some 3⟩, rules := [{ kind := .effect, who := "SBA", what := "purchase does not waive rights to recover money paid", refs := [⟨UsLaw.Cfr.T13.«s120.524», "a", some 0⟩], quote := "does not waive any of SBA's rights" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T13.«s120.520», "d", some 5⟩, rules := [{ kind := .effect, who := "SBA", what := "purchase does not waive rights to recover money paid", refs := [⟨UsLaw.Cfr.T13.«s120.524», "a", some 0⟩], quote := "does not waive any of SBA's rights" }] }],
+    worded := [some 0, some 3, some 4, some 5] }
 
 noncomputable def c_s120_521 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s120.521»,
@@ -680,8 +767,8 @@ noncomputable def c_s120_522 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s120.522», "a/2", some 2⟩, rules := [{ kind := .duty, who := "SBA", what := "pay accrued interest at earliest default or purchase rate", cond := ["fluctuating rate loan"], quote := "rate in effect on the date of the" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s120.522», "b", some 3⟩, rules := [{ kind := .duty, who := "SBA", what := "pay up to maximum 120 days interest", when := "guarantee purchase of post-May 14, 2007 loan", amt := "120 days interest", quote := "pay up to a maximum of 120" },
         { kind := .other, who := "SBA", what := "prior regulations govern interest amount on pre-May 14, 2007 loans", quote := "regulations applicable to the amount of interest" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.522», "c", some 4⟩, rules := [{ kind := .duty, who := "SBA", what := "pay Registered Holder all accrued interest", when := "up to date of payment", quote := "pay a Registered Holder all accrued interest" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T13.«s120.522», "c", some 6⟩, rules := [{ kind := .duty, who := "SBA", what := "pay Registered Holder all accrued interest", when := "up to date of payment", quote := "pay a Registered Holder all accrued interest" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6] }
 
 noncomputable def c_s120_523 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s120.523»,
@@ -838,19 +925,21 @@ noncomputable def c_s120_546 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T13.«s120.546», "a", some 0⟩, rules := [{ kind := .effect, who := "loan asset sales", what := "are governed by § 120.545(b)(4) and this section", refs := [⟨UsLaw.Cfr.T13.«s120.545», "b/4", some 5⟩], quote := "Loan asset sales are governed by" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s120.546», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.546», "b/i", some 2⟩, rules := [{ kind := .effect, who := "Lender", what := "is deemed to have consented to asset sale", refs := [⟨UsLaw.Cfr.T13.«s120.546», "b", some 1⟩], quote := "Lender will be deemed to have" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.546», "b/ii", some 3⟩, rules := [{ kind := .effect, who := "Lender", what := "is deemed to have consented to asset sale", refs := [⟨UsLaw.Cfr.T13.«s120.546», "b", some 1⟩], quote := "Lender will be deemed to have" },
-        { kind := .prohibition, who := "SBA", what := "sell loan until nine months from purchase date", when := "purchased pursuant to § 120.520(a)(1)", quote := "SBA will not sell such loan" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.546», "b/iii", some 4⟩, rules := [{ kind := .effect, who := "Lender", what := "is deemed to have consented to asset sale", refs := [⟨UsLaw.Cfr.T13.«s120.546», "b", some 1⟩], quote := "SBA receives written consent from the" },
-        { kind := .right, who := "Lender", what := "request withholding loan from asset sale", when := "within 15 business days of purchase", refs := [⟨UsLaw.Cfr.T13.«s120.546», "b/i", some 2⟩], quote := "Lender may request that SBA withhold" },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.546», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "Lender", what := "is deemed to have consented to asset sale", refs := [⟨UsLaw.Cfr.T13.«s120.546», "b", some 1⟩], quote := "Lender will be deemed to have" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.546», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "Lender", what := "is deemed to have consented to asset sale", refs := [⟨UsLaw.Cfr.T13.«s120.546», "b", some 1⟩, ⟨UsLaw.Cfr.T13.«s120.520», "a/1", some 1⟩], quote := "Lender will be deemed to have" },
+        { kind := .prohibition, who := "SBA", what := "sell loan until nine months from purchase date", when := "purchased pursuant to § 120.520(a)(1)", refs := [⟨UsLaw.Cfr.T13.«s120.520», "a/1", some 1⟩], quote := "SBA will not sell such loan" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.546», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "Lender", what := "is deemed to have consented to asset sale", refs := [⟨UsLaw.Cfr.T13.«s120.546», "b", some 1⟩], quote := "SBA receives written consent from the" },
+        { kind := .right, who := "Lender", what := "request withholding loan from asset sale", when := "within 15 business days of purchase", refs := [⟨UsLaw.Cfr.T13.«s120.546», "b/1/i", some 3⟩], quote := "Lender may request that SBA withhold" },
         { kind := .duty, who := "Lender", what := "submit written request advising SBA of status and plans", quote := "Lender's written request must advise SBA" },
         { kind := .duty, who := "SBA", what := "consider Lender request to withhold loan from sale", quote := "SBA will consider the Lender's request" },
         { kind := .power, who := "SBA", what := "defer including loan in asset sale", quote := "SBA in its sole discretion may" },
         { kind := .duty, who := "SBA", what := "obtain written consent from Lender for sale", when := "loans approved before May 14, 2007", quote := "SBA must obtain written consent from" },
         { kind := .duty, who := "Lender", what := "continue servicing and liquidation actions until loan transferred", quote := "Lender must continue to perform all" },
         { kind := .duty, who := "Lender", what := "cooperate and effectuate asset sale and loan transfer", quote := "Lender also must cooperate and take" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.546», "c", some 5⟩, rules := [{ kind := .power, who := "SBA", what := "sell defaulted PCLP or other 504 loan in asset sale", when := "after purchase of Debenture", quote := "SBA may at its sole discretion" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T13.«s120.546», "c", some 9⟩, rules := [{ kind := .power, who := "SBA", what := "sell defaulted PCLP or other 504 loan in asset sale", when := "after purchase of Debenture", quote := "SBA may at its sole discretion" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.546», "c/1", some 10⟩, rules := [{ kind := .power, who := "SBA", what := "sell defaulted PCLP Loan in asset sale", when := "after Debenture purchase and 90-day notice", quote := "SBA may at its sole discretion" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.546», "c/2", some 11⟩, rules := [{ kind := .power, who := "SBA", what := "sell defaulted 504 loan in asset sale", when := "after SBA's purchase of a Debenture", quote := "SBA may at its sole discretion" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 9] }
 
 noncomputable def c_s120_550 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s120.550»,
@@ -1570,21 +1659,10 @@ noncomputable def c_s120_837 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s120.837», "c", some 2⟩, rules := [{ kind := .effect, who := "approved Multi-State CDC", what := "ALP, PCLP, or Priority authority carries over", scope := "every approved additional State", quote := "authority will carry over into every" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s120_839 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.839»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.839», "", none⟩, rules := [{ kind := .permission, who := "CDC", what := "apply to make 504 loan outside Area", quote := "may apply to make a 504" },
-        { kind := .duty, who := "applicant CDC", what := "demonstrate adequate fulfillment of 504 program responsibilities", quote := "must demonstrate that it can adequately" },
-        { kind := .duty, who := "applicant CDC", what := "have satisfactory SBA performance", quote := "must have satisfactory SBA performance, as" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.839», "a", some 0⟩, rules := [{ kind := .power, who := "504 loan processing center", what := "approve application to make outside loan", cond := ["applicant CDC previously assisted business or affiliate"], quote := "may approve the application if:" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.839», "b", some 1⟩, rules := [{ kind := .power, who := "504 loan processing center", what := "approve application to make outside loan", cond := ["existing CDCs serving area agree"], quote := "may approve the application if:" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.839», "c", some 2⟩, rules := [{ kind := .power, who := "504 loan processing center", what := "approve application to make outside loan", cond := ["no CDC within Area of Operations"], quote := "may approve the application if:" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def all : List Coverage := [c_s120_1705, c_s120_1706, c_s120_1707, c_s120_1708, c_s120_1709, c_s120_1710, c_s120_1711, c_s120_1712, c_s120_1713, c_s120_1714, c_s120_1715, c_s120_1716, c_s120_1717, c_s120_1718, c_s120_1719, c_s120_1720, c_s120_1721, c_s120_1722, c_s120_1723, c_s120_1724, c_s120_1725, c_s120_1726, c_s120_430, c_s120_431, c_s120_432, c_s120_433, c_s120_434, c_s120_435, c_s120_440, c_s120_450, c_s120_452, c_s120_460, c_s120_461, c_s120_462, c_s120_463, c_s120_464, c_s120_465, c_s120_466, c_s120_467, c_s120_468, c_s120_470, c_s120_471, c_s120_472, c_s120_473, c_s120_474, c_s120_476, c_s120_490, c_s120_520, c_s120_521, c_s120_522, c_s120_523, c_s120_524, c_s120_530, c_s120_531, c_s120_535, c_s120_536, c_s120_540, c_s120_541, c_s120_542, c_s120_545, c_s120_546, c_s120_550, c_s120_551, c_s120_552, c_s120_553, c_s120_554, c_s120_600, c_s120_601, c_s120_610, c_s120_611, c_s120_612, c_s120_613, c_s120_620, c_s120_621, c_s120_630, c_s120_631, c_s120_640, c_s120_641, c_s120_642, c_s120_643, c_s120_644, c_s120_645, c_s120_650, c_s120_651, c_s120_652, c_s120_660, c_s120_700, c_s120_701, c_s120_702, c_s120_703, c_s120_704, c_s120_705, c_s120_706, c_s120_707, c_s120_708, c_s120_709, c_s120_710, c_s120_711, c_s120_712, c_s120_713, c_s120_716, c_s120_801, c_s120_802, c_s120_810, c_s120_812, c_s120_816, c_s120_818, c_s120_820, c_s120_821, c_s120_823, c_s120_824, c_s120_825, c_s120_826, c_s120_827, c_s120_828, c_s120_829, c_s120_830, c_s120_835, c_s120_837, c_s120_839]
+noncomputable def all : List Coverage := [c_s120_391, c_s120_392, c_s120_393, c_s120_394, c_s120_395, c_s120_396, c_s120_397, c_s120_398, c_s120_4, c_s120_400, c_s120_410, c_s120_411, c_s120_412, c_s120_413, c_s120_420, c_s120_421, c_s120_422, c_s120_423, c_s120_424, c_s120_425, c_s120_426, c_s120_427, c_s120_428, c_s120_430, c_s120_431, c_s120_432, c_s120_433, c_s120_434, c_s120_435, c_s120_440, c_s120_450, c_s120_452, c_s120_460, c_s120_461, c_s120_462, c_s120_463, c_s120_464, c_s120_465, c_s120_466, c_s120_467, c_s120_468, c_s120_470, c_s120_471, c_s120_472, c_s120_473, c_s120_474, c_s120_476, c_s120_490, c_s120_520, c_s120_521, c_s120_522, c_s120_523, c_s120_524, c_s120_530, c_s120_531, c_s120_535, c_s120_536, c_s120_540, c_s120_541, c_s120_542, c_s120_545, c_s120_546, c_s120_550, c_s120_551, c_s120_552, c_s120_553, c_s120_554, c_s120_600, c_s120_601, c_s120_610, c_s120_611, c_s120_612, c_s120_613, c_s120_620, c_s120_621, c_s120_630, c_s120_631, c_s120_640, c_s120_641, c_s120_642, c_s120_643, c_s120_644, c_s120_645, c_s120_650, c_s120_651, c_s120_652, c_s120_660, c_s120_700, c_s120_701, c_s120_702, c_s120_703, c_s120_704, c_s120_705, c_s120_706, c_s120_707, c_s120_708, c_s120_709, c_s120_710, c_s120_711, c_s120_712, c_s120_713, c_s120_716, c_s120_801, c_s120_802, c_s120_810, c_s120_812, c_s120_816, c_s120_818, c_s120_820, c_s120_821, c_s120_823, c_s120_824, c_s120_825, c_s120_826, c_s120_827, c_s120_828, c_s120_829, c_s120_830, c_s120_835, c_s120_837]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s120_1705, c_s120_1706, c_s120_1707, c_s120_1708, c_s120_1709, c_s120_1710, c_s120_1711, c_s120_1712, c_s120_1713, c_s120_1714, c_s120_1715, c_s120_1716, c_s120_1717, c_s120_1718, c_s120_1719, c_s120_1720, c_s120_1721, c_s120_1722, c_s120_1723, c_s120_1724, c_s120_1725, c_s120_1726, c_s120_430, c_s120_431, c_s120_432, c_s120_433, c_s120_434, c_s120_435, c_s120_440, c_s120_450, c_s120_452, c_s120_460, c_s120_461, c_s120_462, c_s120_463, c_s120_464, c_s120_465, c_s120_466, c_s120_467, c_s120_468, c_s120_470, c_s120_471, c_s120_472, c_s120_473, c_s120_474, c_s120_476, c_s120_490, c_s120_520, c_s120_521, c_s120_522].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s120_523, c_s120_524, c_s120_530, c_s120_531, c_s120_535, c_s120_536, c_s120_540, c_s120_541, c_s120_542, c_s120_545, c_s120_546, c_s120_550, c_s120_551, c_s120_552, c_s120_553, c_s120_554, c_s120_600, c_s120_601, c_s120_610, c_s120_611, c_s120_612, c_s120_613, c_s120_620, c_s120_621, c_s120_630, c_s120_631, c_s120_640, c_s120_641, c_s120_642, c_s120_643, c_s120_644, c_s120_645, c_s120_650, c_s120_651, c_s120_652, c_s120_660, c_s120_700, c_s120_701, c_s120_702, c_s120_703, c_s120_704, c_s120_705, c_s120_706, c_s120_707, c_s120_708, c_s120_709, c_s120_710, c_s120_711, c_s120_712, c_s120_713, c_s120_716, c_s120_801, c_s120_802, c_s120_810].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s120_812, c_s120_816, c_s120_818, c_s120_820, c_s120_821, c_s120_823, c_s120_824, c_s120_825, c_s120_826, c_s120_827, c_s120_828, c_s120_829, c_s120_830, c_s120_835, c_s120_837, c_s120_839].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s120_391, c_s120_392, c_s120_393, c_s120_394, c_s120_395, c_s120_396, c_s120_397, c_s120_398, c_s120_4, c_s120_400, c_s120_410, c_s120_411, c_s120_412, c_s120_413, c_s120_420, c_s120_421, c_s120_422, c_s120_423, c_s120_424, c_s120_425, c_s120_426, c_s120_427, c_s120_428, c_s120_430, c_s120_431, c_s120_432, c_s120_433, c_s120_434, c_s120_435, c_s120_440, c_s120_450, c_s120_452, c_s120_460, c_s120_461, c_s120_462, c_s120_463, c_s120_464, c_s120_465, c_s120_466, c_s120_467, c_s120_468, c_s120_470, c_s120_471, c_s120_472, c_s120_473].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s120_474, c_s120_476, c_s120_490, c_s120_520, c_s120_521, c_s120_522, c_s120_523, c_s120_524, c_s120_530, c_s120_531, c_s120_535, c_s120_536, c_s120_540, c_s120_541, c_s120_542, c_s120_545, c_s120_546, c_s120_550, c_s120_551, c_s120_552, c_s120_553, c_s120_554, c_s120_600, c_s120_601, c_s120_610, c_s120_611, c_s120_612, c_s120_613, c_s120_620, c_s120_621, c_s120_630, c_s120_631, c_s120_640, c_s120_641, c_s120_642, c_s120_643, c_s120_644, c_s120_645, c_s120_650, c_s120_651, c_s120_652, c_s120_660, c_s120_700, c_s120_701, c_s120_702, c_s120_703, c_s120_704, c_s120_705, c_s120_706, c_s120_707, c_s120_708, c_s120_709, c_s120_710, c_s120_711, c_s120_712, c_s120_713, c_s120_716].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s120_801, c_s120_802, c_s120_810, c_s120_812, c_s120_816, c_s120_818, c_s120_820, c_s120_821, c_s120_823, c_s120_824, c_s120_825, c_s120_826, c_s120_827, c_s120_828, c_s120_829, c_s120_830, c_s120_835, c_s120_837].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T13.N5

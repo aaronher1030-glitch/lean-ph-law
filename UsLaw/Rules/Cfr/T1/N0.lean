@@ -1,8 +1,9 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T1.S0
-import UsLaw.Usc.T43.S0
+import UsLaw.Usc.T43.S3
 import UsLaw.Usc.T44.S0
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T5.S2
 
 namespace UsLaw.Rules.Cfr.T1.N0
 open UsLaw

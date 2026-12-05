@@ -1,913 +1,1657 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T40.S11
+import UsLaw.Cfr.T40.S14
 import UsLaw.Cfr.T40.S15
-import UsLaw.Cfr.T40.S19
-import UsLaw.Cfr.T40.S21
+import UsLaw.Usc.T49.S1
 import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T40.N27
 open UsLaw
 
-noncomputable def c_s62_3150 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3150»,
+noncomputable def c_s201_13 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s201.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3150», "", none⟩, rules := [{ kind := .effect, who := "negative declaration", what := "certifies no existing CISWI units operating in Idaho", scope := "State of Idaho", quote := "certifying that there are no existing commercial" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s201.13», "", none⟩, rules := [{ kind := .prohibition, who := "carrier", what := "operate moving rail car exceeding 88 dB(A) or 93 dB(A)", amt := "88 dB(A); 93 dB(A)", refs := [⟨UsLaw.Cfr.T40.«s201.1», "t", some 19⟩, ⟨UsLaw.Cfr.T40.«s201.1», "ee", some 30⟩, ⟨UsLaw.Cfr.T40.«s201.1», "l", some 11⟩], quote := "no carrier subject to this regulation shall" }] }],
     worded := [none] }
 
-noncomputable def c_s62_3300 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3300»,
+noncomputable def c_s201_14 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s201.14»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3300», "a", some 0⟩, rules := [{ kind := .other, who := "Illinois", what := "title of sulfuric acid mist plan", scope := "State of Illinois", quote := "Title of Plan: “Illinois Plan for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3300», "b", some 1⟩, rules := [{ kind := .other, who := "Illinois", what := "submitted sulfuric acid plan on August 10, 1978", when := "August 10, 1978", scope := "State of Illinois", quote := "officially submitted on August 10, 1978." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3300», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3300», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Illinois sulfuric acid plan", what := "includes Beker Industries in LaSalle County", scope := "LaSalle County, Illinois", quote := "Beker Industries in LaSalle County." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3300», "c/2", some 4⟩, rules := [{ kind := .effect, who := "Illinois sulfuric acid plan", what := "includes U.S.I. Chemical Company in Douglas County", scope := "Douglas County, Illinois", quote := "U.S.I. Chemical Company in Douglas" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3300», "c/3", some 5⟩, rules := [{ kind := .effect, who := "Illinois sulfuric acid plan", what := "includes Mobil Chemical Company in Bureau County", scope := "Bureau County, Illinois", quote := "Mobil Chemical Company in Bureau County." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3300», "c/4", some 6⟩, rules := [{ kind := .effect, who := "Illinois sulfuric acid plan", what := "includes Swift Chemical Company in Cook County", scope := "Cook County, Illinois", quote := "Swift Chemical Company in Cook County." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3300», "c/5", some 7⟩, rules := [{ kind := .effect, who := "Illinois sulfuric acid plan", what := "includes American Cyanamid Company in Will County", scope := "Will County, Illinois", quote := "American Cyanamid Company in Will County." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3300», "c/6", some 8⟩, rules := [{ kind := .effect, who := "Illinois sulfuric acid plan", what := "includes Amax Zinc Company in St. Clair County", scope := "St. Clair County, Illinois", quote := "Amax Zinc Company in St. Clair" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3300», "c/7", some 9⟩, rules := [{ kind := .effect, who := "Illinois sulfuric acid plan", what := "includes Monsanto Company in St. Clair County", scope := "St. Clair County, Illinois", quote := "Monsanto Company in St. Clair County." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3300», "c/8", some 10⟩, rules := [{ kind := .effect, who := "Illinois sulfuric acid plan", what := "includes Smith Douglas—Division of Border Chemical", scope := "Livingston County, Illinois", quote := "Smith Douglas—Division of Border Chemical" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s62_3325 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3325»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3325», "", none⟩, rules := [{ kind := .effect, who := "negative declaration", what := "certifies no existing kraft pulp mills in Illinois", scope := "State of Illinois", quote := "certifying that there are no existing kraft" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s201.14», "", none⟩, rules := [{ kind := .prohibition, who := "carrier", what := "operate retarders exceeding adjusted average maximum sound level of 83 dB", amt := "83 dB", refs := [⟨UsLaw.Cfr.T40.«s201.1», "y", some 24⟩, ⟨UsLaw.Cfr.T40.«s201.1», "v", some 21⟩, ⟨UsLaw.Cfr.T40.«s201.1», "l", some 11⟩], quote := "no carrier subject to this regulation shall" }] }],
     worded := [none] }
 
-noncomputable def c_s62_3330 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3330»,
+noncomputable def c_s201_15 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s201.15»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3330», "", none⟩, rules := [{ kind := .other, who := "Illinois Plan", what := "implements Federal MSW Landfill Emission Guidelines in Illinois", quote := "The Illinois Plan for implementing the Federal" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s201.15», "", none⟩, rules := [{ kind := .prohibition, who := "carrier", what := "conduct car coupling exceeding adjusted average maximum sound level of 92 dB", exc := ["carrier demonstrates exceedance occurs at coupling speeds of 8 mph or less"], amt := "92 dB", refs := [⟨UsLaw.Cfr.T40.«s201.1», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s201.1», "v", some 21⟩, ⟨UsLaw.Cfr.T40.«s201.1», "l", some 11⟩], quote := "no carrier subject to this regulation shall" }] }],
     worded := [none] }
 
-noncomputable def c_s62_3331 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3331»,
+noncomputable def c_s201_16 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s201.16»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3331», "", none⟩, rules := [{ kind := .effect, who := "Illinois MSW landfill plan", what := "applies to designated existing MSW landfills", quote := "The plan applies to all existing" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3332 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3332»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3332», "", none⟩, rules := [{ kind := .effect, who := "Illinois MSW landfill plan", what := "takes effect on January 22, 1999", when := "January 22, 1999", quote := "The effective date of the plan" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3335 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3335»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3335», "", none⟩, rules := [{ kind := .other, who := "State of Illinois", what := "certified no major small Municipal Waste Combustors are located in Illinois", when := "June 25, 2001", scope := "State of Illinois", quote := "State of Illinois certified to the satisfaction" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3340 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3340»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3340», "", none⟩, rules := [{ kind := .other, who := "Illinois HMIWI plan", what := "implements Emission Guidelines affecting HMIWI via 35 Ill. Adm. Code 229", quote := "Illinois submitted, on November 8, 2011" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3341 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3341»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3341», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3341», "a", some 0⟩, rules := [{ kind := .effect, who := "Illinois HMIWI plan", what := "applies to HMIWIs meeting specified 1996 construction or 1998 modification dates", quote := "Construction commenced either on or before June" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3341», "b", some 1⟩, rules := [{ kind := .effect, who := "Illinois HMIWI plan", what := "applies to HMIWIs meeting specified 1996-2008 construction or 1998-2010 modification dates", quote := "Construction commenced either after June 20, 1996" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s62_3342 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3342»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3342», "", none⟩, rules := [{ kind := .effect, who := "Illinois HMIWI plan", what := "takes effect on June 25, 2012", when := "June 25, 2012", quote := "Federal effective date of the Illinois State" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3350 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3350»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3350», "a", some 0⟩, rules := [{ kind := .effect, who := "Illinois LMWC plan", what := "applied specifically to Robbins Resource Recovery Center", refs := [⟨UsLaw.Cfr.T40.«s62.3350», "a", some 0⟩], quote := "plan applies specifically to Robbins Resource Recovery" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3350», "b", some 1⟩, rules := [{ kind := .effect, who := "Illinois LMWC plan", what := "withdrawn upon negative declaration of no subject LMWC units", refs := [⟨UsLaw.Cfr.T40.«s62.3350», "a", some 0⟩], quote := "requested withdrawal of its State Plan for" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s201.16», "a", some 0⟩, rules := [{ kind := .prohibition, who := "carrier", what := "operate load cell test stands exceeding 78 dB", exc := ["load cell level does not exceed 65 dB at receiving property"], amt := "78 dB; 65 dB", refs := [⟨UsLaw.Cfr.T40.«s201.1», "q", some 16⟩, ⟨UsLaw.Cfr.T40.«s201.1», "ii", some 34⟩, ⟨UsLaw.Cfr.T40.«s201.1», "v", some 21⟩, ⟨UsLaw.Cfr.T40.«s201.1», "l", some 11⟩], quote := "no carrier subject to this reguation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.16», "b", some 1⟩, rules := [{ kind := .prohibition, who := "carrier", what := "exceed 65 dB fast meter response at receiving property over 120m", cond := ["conditions of § 201.23(a) cannot be met"], amt := "65 dB", refs := [⟨UsLaw.Cfr.T40.«s201.1», "q", some 16⟩, ⟨UsLaw.Cfr.T40.«s201.1», "l", some 11⟩, ⟨UsLaw.Cfr.T40.«s201.1», "v", some 21⟩], quote := "A-weighted sound level from that specific" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s62_3351 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3351»,
+noncomputable def c_s201_20 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s201.20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3351», "", none⟩, rules := [{ kind := .effect, who := "negative declaration and withdrawal", what := "takes effect on July 30, 2012", when := "July 30, 2012", quote := "Federal effective date of the negative declaration" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s201.20», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use equivalent measurement procedures for establishing compliance", quote := "Equivalent measurement procedures may be used" }] }],
     worded := [none] }
 
-noncomputable def c_s62_3600 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3600»,
+noncomputable def c_s201_21 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s201.21»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3600», "", none⟩, rules := [{ kind := .other, who := "Indiana State Board of Health", what := "certified no existing phosphate fertilizer plants subject to subpart B", quote := "certifying that there are no existing phosphate" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s201.21», "", none⟩, rules := [{ kind := .effect, who := "measured quantities", what := "are A-weighted sound levels for fast or slow meter response", refs := [⟨UsLaw.Cfr.T40.«s201.1», "l", some 11⟩, ⟨UsLaw.Cfr.T40.«s201.1», "ii", some 34⟩], quote := "The quantities to be measured under" }] }],
     worded := [none] }
 
-noncomputable def c_s62_3625 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3625»,
+noncomputable def c_s201_22 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s201.22»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3625», "a", some 0⟩, rules := [{ kind := .definition, who := "Title of plan", what := "means Fluoride Emission Limitations for Existing Primary Aluminum Plants", quote := "Title of plan. “Fluoride Emission Limitations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3625», "b", some 1⟩, rules := [{ kind := .other, who := "Indiana primary aluminum plan", what := "officially submitted on January 7, 1981", when := "January 7, 1981", quote := "plan was officially submitted on January 7" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3625», "c", some 2⟩, rules := [{ kind := .other, who := "State of Indiana", what := "submitted specified Alcoa methods as alternate test methods", when := "July 17, 1981", quote := "submitted Alcoa methods 4075A, 4076A, 913A" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3625», "d", some 3⟩, rules := [{ kind := .effect, who := "Indiana primary aluminum plan", what := "substitutes 40 CFR part 63, subpart LL as revised control strategy", quote := "40 CFR part 63, subpart LL" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s62_3630 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3630»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3630», "", none⟩, rules := [{ kind := .other, who := "Indiana MSW landfill plan", what := "implements revised emission guidelines via 326 IAC 8-8.2", quote := "Indiana submitted a revised CAA section 111(d)" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3631 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3631»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3631», "", none⟩, rules := [{ kind := .effect, who := "Indiana MSW landfill plan", what := "applies to MSW landfills constructed on or before July 17, 2014", exc := ["modified or reconstructed since July 17, 2014"], quote := "applies to all MSW landfills for which" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3632 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3632»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3632», "", none⟩, rules := [{ kind := .effect, who := "Indiana MSW landfill plan", what := "takes effect on January 8, 2024", when := "January 8, 2024", quote := "Federal effective date of the Indiana CAA" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3640 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3640»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3640», "", none⟩, rules := [{ kind := .other, who := "Indiana HMIWI plan", what := "implements revised emission guidelines for HMIWI via 326 IAC 11-6", quote := "Indiana submitted a revised State Plan for" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3641 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3641»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3641», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3641», "a", some 0⟩, rules := [{ kind := .effect, who := "Indiana HMIWI plan", what := "applies to HMIWIs constructed on or before June 20, 1996 or modified", quote := "On or before June 20, 1996" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3641», "b", some 1⟩, rules := [{ kind := .effect, who := "Indiana HMIWI plan", what := "applies to HMIWIs constructed 1996-2008 or modified 1998-2010", quote := "After June 20, 1996, but no" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s62_3642 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3642»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3642», "", none⟩, rules := [{ kind := .effect, who := "Indiana HMIWI plan", what := "takes effect on June 25, 2012", when := "June 25, 2012", quote := "Federal effective date of the Indiana State" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3645 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3645»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3645», "", none⟩, rules := [{ kind := .other, who := "State of Indiana", what := "certified no small Municipal Waste Combustors are located in Indiana", scope := "State of Indiana", quote := "State of Indiana certified to the satisfaction" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3650 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3650»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3650», "a", some 0⟩, rules := [{ kind := .effect, who := "Indiana MWC plan", what := "implements Federal Large MWC Emission Guidelines via 326 IAC 11-7", quote := "Indiana submitted the State plan for implementing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3650», "b", some 1⟩, rules := [{ kind := .effect, who := "Indiana Phase II MWC plan", what := "implements amendments to 40 CFR part 60 subpart Cb", quote := "implements amendments to 40 CFR part 60" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s201.22», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "use Type 1 sound level meter or Type 2 with table corrections", refs := [⟨UsLaw.Cfr.T40.«s201.1», "l", some 11⟩, ⟨UsLaw.Cfr.T40.«s201.1», "ii", some 34⟩], quote := "sound level meter or alternate sound" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.22», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "use microphone windscreen and coupler-type acoustic calibrator as recommended", quote := "microphone windscreen and an acoustic calibrator" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s62_3651 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3651»,
+noncomputable def c_s201_23 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s201.23»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3651», "", none⟩, rules := [{ kind := .effect, who := "Indiana MWC plan", what := "applies to existing MWCs combusting greater than 250 tons per day", quote := "plan applies to all existing MWCs with" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3652 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3652»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3652», "", none⟩, rules := [{ kind := .effect, who := "Indiana MWC plan Phase II", what := "takes effect on December 1, 2008", when := "December 1, 2008", quote := "Phase II of the State plan revision" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3660 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3660»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3660», "", none⟩, rules := [{ kind := .other, who := "Indiana DEM", what := "certified no existing CISWI units subject to subpart DDDD in Indiana", scope := "State of Indiana", quote := "certifying that there are no existing Commercial" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3670 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3670»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3670», "", none⟩, rules := [{ kind := .other, who := "Indiana DEM", what := "certified no existing SSI units subject to subpart MMMM in Indiana", scope := "State of Indiana", quote := "certifying that there are no existing Sewage" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3680 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3680»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3680», "", none⟩, rules := [{ kind := .other, who := "Indiana OSWI plan", what := "implements OSWI guidelines via 326 IAC 11-9", quote := "Indiana submitted the State Plan for implementing" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3681 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3681»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3681», "", none⟩, rules := [{ kind := .effect, who := "Indiana OSWI plan", what := "applies to OSWI units defined in § 60.3078 constructed by 12/9/2004", refs := [⟨UsLaw.Cfr.T40.«s60.3078», "", none⟩], quote := "applies to all OSWI units as defined" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3682 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3682»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3682», "", none⟩, rules := [{ kind := .effect, who := "Indiana Sewage Sludge Incinerator plan", what := "takes effect on April 27, 2015", when := "April 27, 2015", quote := "Federal effective date of the Indiana State" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3840 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3840»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3840», "", none⟩, rules := [{ kind := .effect, who := "Iowa Rule 567-23.1(5)", what := "approved as adopting by reference 40 CFR part 60 provisions", quote := "Rule 567-23.1(5), Emission guidelines, which" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3850 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3850»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3850», "a", some 0⟩, rules := [{ kind := .definition, who := "Section 111(d) Plan", what := "means Iowa Plan for Control of Designated Pollutants from Existing Facilities", quote := "Identification of plan. Iowa Plan for Control" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3850», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3850», "b/1", some 2⟩, rules := [{ kind := .other, who := "Iowa sulfuric acid mist plan", what := "submitted on February 23, 1978 and effective June 16, 1971", when := "February 23, 1978", quote := "Control of sulfuric acid mist from existing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3850», "b/2", some 3⟩, rules := [{ kind := .other, who := "Iowa phosphate fertilizer fluoride plan", what := "submitted on October 19, 1979 and effective August 29, 1979", when := "October 19, 1979", quote := "Control of fluoride emissions from existing facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3850», "b/3", some 4⟩, rules := [{ kind := .other, who := "Iowa Polk County SO2/acid mist plan", what := "adopted October 26, 1993 and submitted March 23, 1994", when := "March 23, 1994", scope := "Polk County", quote := "Control of sulfur dioxide and sulfuric acid" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3850», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3850», "c/1", some 6⟩, rules := [{ kind := .effect, who := "Iowa section 111(d) plan", what := "applies to existing sulfuric acid production plants", refs := [⟨UsLaw.Cfr.T40.«s62.3850», "a", some 0⟩], quote := "Sulfuric acid production plants." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3850», "c/2", some 7⟩, rules := [{ kind := .effect, who := "Iowa section 111(d) plan", what := "applies to existing phosphate fertilizer plants", refs := [⟨UsLaw.Cfr.T40.«s62.3850», "a", some 0⟩], quote := "Phosphate fertilizer plants." }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s201.23», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "ensure locomotive radiates sound into free field", quote := "standard test site shall be such" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.23», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "ensure top of one rail visible from microphone", exc := ["c"], amt := "1.2 meters", refs := [⟨UsLaw.Cfr.T40.«s201.23», "c", some 2⟩], quote := "top of at least one rail" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.23», "c", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "limit ground cover so rail visible", amt := "80 percent, 5 percent", quote := "Ground cover such as vegetation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.23», "d", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "place microphone within elevation limits of rail", amt := "plus 1.5 to minus 3.0 meters", quote := "elevation at the microphone location shall" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.23», "e", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "ensure track curvature meets limits and is tie-and-ballast", exc := ["stationary test"], amt := "2 degree, 873 meters", quote := "track shall exhibit less than" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.23», "f", some 5⟩, rules := [{ kind := .prohibition, who := "tester", what := "make measurements during precipitation", quote := "Measurements shall not be made during" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.23», "g", some 6⟩, rules := [{ kind := .duty, who := "tester", what := "ensure background sound level is 10 dB(A) below test level", amt := "10 dB(A)", quote := "shall be at least 10 dB(A)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.23», "h", some 7⟩, rules := [{ kind := .permission, who := "tester", what := "make noise measurements", cond := ["measured wind velocity is 19.3 km/hr or less"], amt := "19.3 km/hr, 33.2 km/hr", quote := "Noise measurements may only be made" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s62_3851 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3851»,
+noncomputable def c_s201_24 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s201.24»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3851», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3851», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Iowa plan", what := "applies to Agrico Chemical Company in Fort Madison", scope := "Fort Madison, Iowa", quote := "Agrico Chemical Company, Fort Madison, Iowa" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3851», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Iowa plan", what := "applies to Koch Sulfur Products Company in Dubuque", scope := "Dubuque, Iowa", quote := "Koch Sulfur Products Company, Dubuque, Iowa" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T40.«s201.24», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "locate and orient microphone according to procedures and specifications", amt := "1.2 meters", refs := [⟨UsLaw.Cfr.T40.«s201.24», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s201.24», "c", some 7⟩, ⟨UsLaw.Cfr.T40.«s201.24», "d", some 12⟩], quote := "microphone shall be located within" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.24», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "observer", what := "stand between microphone and sound source", quote := "observer shall not stand between" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.24», "b/1", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "position microphone perpendicular to track at 30 meters", amt := "30 meters", quote := "microphone shall be positioned on a line" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.24», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "observe sound level meter for thirty seconds", amt := "30 seconds", quote := "sound level meter shall be observed" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.24», "b/3", some 6⟩, rules := [{ kind := .duty, who := "tester", what := "measure noise with all cooling fans operating", quote := "Measurement of stationary locomotive and locomotive" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.24», "c/1", some 8⟩, rules := [{ kind := .duty, who := "tester", what := "position microphone perpendicular to track at 30 meters", amt := "30 meters", quote := "microphone shall be positioned on a line" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.24», "c/2", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "measure rail car noise after locomotives pass specified distance", amt := "152.4 meters, 10 rail cars", refs := [⟨UsLaw.Cfr.T40.«s201.13», "", none⟩], quote := "measurements shall be made when the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.24», "c/3", some 10⟩, rules := [{ kind := .duty, who := "tester", what := "take measurements on reasonably well maintained tracks", quote := "Measurements shall be taken on reasonably" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.24», "c/4", some 11⟩, rules := [{ kind := .prohibition, who := "tester", what := "record noise levels if brake squeal is present", quote := "Noise levels shall not be recorded" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.24», "d/1", some 13⟩, rules := [{ kind := .duty, who := "tester", what := "position microphone perpendicular to track at 30 meters", amt := "30 meters", quote := "microphone shall be positioned on a line" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.24», "d/2", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "measure maximum noise level as locomotive approaches and passes", quote := "noise level shall be measured as" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.24», "d/3", some 15⟩, rules := [{ kind := .duty, who := "tester", what := "take measurements on reasonably well maintained tracks", quote := "Measurements shall be taken on reasonably" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 13, some 14, some 15] }
 
-noncomputable def c_s62_3852 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3852»,
+noncomputable def c_s201_25 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s201.25»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3852», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3852», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Iowa plan", what := "applies to Agrico Chemical Company in Fort Madison", scope := "Fort Madison, Iowa", quote := "Agrico Chemical Company, Fort Madison, Iowa." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3852», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Iowa plan", what := "applies to Chevron Chemical Company in Fort Madison", scope := "Fort Madison, Iowa", quote := "Chevron Chemical Company, Fort Madison, Iowa." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3852», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Iowa plan", what := "applies to Occidental Chemical Company in Buffalo", scope := "Buffalo, Iowa", quote := "Occidental Chemical Company, Buffalo, Iowa." }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s201.25», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "conduct measurements only at receiving property measurement locations", quote := "Measurements must be conducted only at" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.25», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "select measurement locations avoiding nearby reflective surfaces", amt := "1.2 meters, 10 meters, 2.0 meters", quote := "Measurement locations on receiving property must" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.25», "c", some 2⟩, rules := [{ kind := .prohibition, who := "tester", what := "make measurement if average wind or gust exceeds limits", amt := "19.3 km/hr, 32.2 km/hr", quote := "No measurement may be made when" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.25», "d", some 3⟩, rules := [{ kind := .prohibition, who := "tester", what := "take measurement when precipitation is occurring", quote := "No measurement may be taken when" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s62_3853 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3853»,
+noncomputable def c_s201_26 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s201.26»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3853», "", none⟩, rules := [{ kind := .other, who := "Iowa DEQ", what := "certified no kraft pulp mills subject to subpart B in Iowa", scope := "State of Iowa", quote := "certifying that there are no kraft pulp" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s201.26», "a", some 0⟩, rules := [{ kind := .procedure, who := "tester", what := "conduct retarder noise measurement and calculate adjusted level", amt := "1.2 to 1.5 meters, 30 sounds, 60 to 240 minutes", quote := "Retarders—(1) Microphone. The microphone must" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.26», "b", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "conduct car coupling impact noise measurement and calculate adjusted level", amt := "30 meters, 1.2 to 1.5 meters, 30 sounds, 60 to 240 minutes", quote := "Car coupling impact—(1) Microphone. The" }] }],
+    worded := [some 0, some 4] }
 
-noncomputable def c_s62_3854 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3854»,
+noncomputable def c_s201_27 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s201.27»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3854», "", none⟩, rules := [{ kind := .other, who := "Iowa DWAWM", what := "certified no primary aluminum reduction plants subject to subpart B in Iowa", scope := "State of Iowa", quote := "certifying that there are no primary aluminum" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s201.27», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "position microphone at receiving property per manufacturer recommendations", amt := "1.2 to 1.5 meters", quote := "microphone must be located at a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.27», "b/1", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "make measurements to determine and validate A-weighted L90", amt := "4 dB or less", refs := [⟨UsLaw.Cfr.T40.«s201.27», "c", some 5⟩], quote := "When there is evidence that at" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.27», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "collect instantaneous FAST sound level data every 10 seconds", amt := "10 seconds, 15 minutes, 100 measurements", quote := "Data shall be collected by measuring" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.27», "b/3", some 4⟩, rules := [{ kind := .effect, who := "L90", what := "validity and compliance criteria for source standards", amt := "4 dB, 65 dB", refs := [⟨UsLaw.Cfr.T40.«s201.16», "", none⟩, ⟨UsLaw.Cfr.T40.«s201.27», "c", some 5⟩], quote := "data shall be analyzed to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.27», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.27», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "determine principal direction of steady-state sound", quote := "principal direction of the nearly steady-state" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.27», "c/1/i", some 7⟩, rules := [{ kind := .effect, who := "L90", what := "value used to determine compliance for stationary locomotives", amt := "65 dB", refs := [⟨UsLaw.Cfr.T40.«s201.11», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s201.12», "c", some 2⟩], quote := "value of L90 is the value" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.27», "c/1/ii", some 8⟩, rules := [{ kind := .effect, who := "L90", what := "value used to determine applicability of standard in § 201.16", refs := [⟨UsLaw.Cfr.T40.«s201.16», "", none⟩], quote := "value of L90 is the value" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.27», "c/1/iii", some 9⟩, rules := [{ kind := .effect, who := "L90 minus 3 dB", what := "value used to determine applicability of standards", amt := "3 dB", refs := [⟨UsLaw.Cfr.T40.«s201.11», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s201.12», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s201.16», "", none⟩], quote := "value L90 minus 3 dB is" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.27», "c/1/iv", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "repeat L90 measurement upon 10 dB change and evaluate", amt := "10 dB", refs := [⟨UsLaw.Cfr.T40.«s201.27», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s201.16», "", none⟩], quote := "another measurement of L90 must be" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.27», "c/2", some 11⟩, rules := [{ kind := .duty, who := "tester", what := "document noise source information on railroad facility diagram", refs := [⟨UsLaw.Cfr.T40.«s201.27», "c/3", some 12⟩], quote := "documentation of noise source information shall" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.27», "c/3", some 12⟩, rules := [{ kind := .prohibition, who := "tester", what := "use initial L90 for standard applicability if conditions met", amt := "5 dB", refs := [⟨UsLaw.Cfr.T40.«s201.27», "c/2", some 11⟩], quote := "initial value(s) of L90 must" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s62_3910 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3910»,
+noncomputable def c_s201_28 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s201.28»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3910», "", none⟩, rules := [{ kind := .other, who := "Iowa DEQ", what := "certified no kraft pulp mills subject to subpart B in Iowa", scope := "State of Iowa", quote := "certifying that there are no kraft pulp" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3911 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3911»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3911», "", none⟩, rules := [{ kind := .other, who := "Iowa DNR", what := "certified no existing municipal waste combustors subject to 111(d) in Iowa", scope := "State of Iowa", quote := "certifying that there are no existing municipal" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3912 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3912»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3912», "", none⟩, rules := [{ kind := .other, who := "Iowa DNR", what := "certified no municipal waste combustors subject to subpart Cb in Iowa", scope := "State of Iowa", quote := "certifying that there are no municipal waste" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3913 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3913»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3913», "a", some 0⟩, rules := [{ kind := .other, who := "Iowa MSW landfill plan", what := "submitted on December 22, 1997", when := "December 22, 1997", quote := "Iowa plan for control of landfill gas" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3913», "b", some 1⟩, rules := [{ kind := .effect, who := "Iowa MSW landfill plan", what := "applies to designated existing MSW landfills meeting capacity thresholds", quote := "plan applies to all existing municipal solid" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3913», "c", some 2⟩, rules := [{ kind := .effect, who := "Iowa MSW landfill plan", what := "takes effect on June 22, 1998", when := "June 22, 1998", quote := "effective date of the plan for municipal" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3913», "d", some 3⟩, rules := [{ kind := .effect, who := "amended Iowa MSW landfill plan", what := "effective February 11, 2002", when := "February 11, 2002", quote := "amended plan was effective February 11" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3913», "e", some 4⟩, rules := [{ kind := .effect, who := "amended Iowa MSW landfill plan", what := "takes effect on August 7, 2018", when := "August 7, 2018", quote := "effective date of the amended plan is" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s62_3914 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3914»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3914», "a", some 0⟩, rules := [{ kind := .other, who := "Iowa DNR", what := "certified no HMIWI units subject to subpart Ce in Iowa", scope := "State of Iowa", quote := "certifying that there are no Hospital Medical" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3914», "b", some 1⟩, rules := [{ kind := .effect, who := "negative declaration and withdrawal", what := "takes effect on December 24, 2013", when := "December 24, 2013", quote := "effective date of the negative declaration and" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s62_3915 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3915»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3915», "", none⟩, rules := [{ kind := .other, who := "Iowa DNR", what := "certified no small municipal waste combustion units subject to subpart BBBB", quote := "certifying that there are no small municipal" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3916 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3916»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3916», "a", some 0⟩, rules := [{ kind := .power, who := "Iowa DNR", what := "exercises EPA authority under adopted subpart III except § 62.14838", refs := [⟨UsLaw.Cfr.T40.«s62.14838», "", none⟩], quote := "references that refer to EPA's authority will" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3916», "b", some 1⟩, rules := [{ kind := .effect, who := "Iowa CISWI plan", what := "applies to CISWI units constructed on or before November 30, 1999", quote := "plan applies to all applicable existing Commercial" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3916», "c", some 2⟩, rules := [{ kind := .effect, who := "Iowa CISWI plan", what := "takes effect on October 25, 2004", when := "October 25, 2004", quote := "effective date of the plan is October" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s62_3917 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3917»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3917», "", none⟩, rules := [{ kind := .other, who := "Iowa DNR", what := "certified no CISWI units subject to 40 CFR part 60 subpart EEEE", quote := "certifying that there are no commercial and" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_3918 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.3918»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3918», "a", some 0⟩, rules := [{ kind := .other, who := "Iowa mercury budget plan", what := "adopted June 7, 2006 with amendments on February 28, 2007", quote := "Section 111(d) plan and associated State" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3918», "b", some 1⟩, rules := [{ kind := .effect, who := "Iowa mercury budget plan", what := "applies to mercury budget units meeting rule 567-34.301 applicability", quote := "plan applies to all new and existing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.3918», "c", some 2⟩, rules := [{ kind := .effect, who := "Iowa mercury budget plan", what := "takes effect on January 25, 2008", when := "January 25, 2008", quote := "effective date for the portion of the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s62_4100 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4100», "", none⟩, rules := [{ kind := .other, who := "Kansas KDHE", what := "certified no phosphate fertilizer manufacturing facilities in Kansas", scope := "State of Kansas", quote := "certifying that there are no phosphate fertilizer" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4125 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4125», "", none⟩, rules := [{ kind := .other, who := "Kansas KDHE", what := "certified no kraft pulp mills in Kansas", scope := "State of Kansas", quote := "certifying that there are no kraft pulp" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4150 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4150», "", none⟩, rules := [{ kind := .other, who := "Kansas KDHE", what := "certified no primary aluminum reduction plants subject to subpart B", scope := "State of Kansas", quote := "certifying that there are no primary aluminum" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4175 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4175»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4175», "a", some 0⟩, rules := [{ kind := .definition, who := "Kansas sulfuric acid plan", what := "means Implementation Plan for Control of Sulfuric Acid Mist from Existing Plants", quote := "State of Kansas Implementation Plan for Control" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4175», "b", some 1⟩, rules := [{ kind := .other, who := "Kansas sulfuric acid plan", what := "officially submitted on February 6, 1986", when := "February 6, 1986", quote := "Plan was officially submitted on February 6" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4175», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4175», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Kansas sulfuric acid plan", what := "applies to Koch Sulfur Products in DeSoto, Kansas", scope := "DeSoto, Kansas", quote := "Koch Sulfur Products, DeSoto, Kansas." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s62_4176 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4176»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4176», "", none⟩, rules := [{ kind := .other, who := "Kansas KDHE", what := "certified no existing municipal waste combustors subject to 111(d)", scope := "State of Kansas", quote := "certifying that there are no existing municipal" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4177 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4177»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4177», "", none⟩, rules := [{ kind := .other, who := "Kansas Department of Health", what := "certified no municipal waste combustors subject to subpart Cb in Kansas", scope := "State of Kansas", quote := "certifying that there are no municipal waste" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4178 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4178»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4178», "a", some 0⟩, rules := [{ kind := .other, who := "Kansas MSW landfill plan", what := "submitted on December 1, 1997", when := "December 1, 1997", quote := "Kansas plan for control of landfill gas" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4178», "b", some 1⟩, rules := [{ kind := .effect, who := "Kansas MSW landfill plan", what := "applies to designated existing MSW landfills meeting specified emission thresholds", quote := "plan applies to all existing municipal solid" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4178», "c", some 2⟩, rules := [{ kind := .effect, who := "Kansas MSW landfill plan", what := "takes effect on May 19, 1998", when := "May 19, 1998", quote := "effective date of the plan for municipal" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s62_4179 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4179»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4179», "a", some 0⟩, rules := [{ kind := .other, who := "Kansas HMIWI plan", what := "submitted by KDHE on May 4, 2000", when := "May 4, 2000", quote := "Kansas plan for the control of air" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4179», "b", some 1⟩, rules := [{ kind := .effect, who := "Kansas HMIWI plan", what := "applies to HMIWIs constructed on or before June 20, 1996", quote := "plan applies to existing hospital/medical/infectious waste" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4179», "c", some 2⟩, rules := [{ kind := .effect, who := "Kansas HMIWI plan", what := "takes effect on September 12, 2000", when := "September 12, 2000", quote := "effective date of the plan is September" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4179», "d", some 3⟩, rules := [{ kind := .effect, who := "amended Kansas HMIWI plan", what := "takes effect on February 19, 2002", when := "February 19, 2002", quote := "effective date of the amended plan is" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s62_4180 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4180», "", none⟩, rules := [{ kind := .other, who := "Kansas KDHE", what := "certified no small municipal waste combustion units subject to subpart BBBB", quote := "certifying that there are no small municipal" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4181 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4181»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4181», "", none⟩, rules := [{ kind := .other, who := "Kansas KDHE", what := "certified no CISWI units subject to 40 CFR part 60 subpart DDDD", quote := "certifying that there are no commercial and" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4182 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4182»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4182», "", none⟩, rules := [{ kind := .other, who := "Kansas KDHE", what := "certified no other solid waste incineration units subject to subpart EEEE", quote := "certifying that there are no “other” solid" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4183 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4183»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4183», "", none⟩, rules := [{ kind := .other, who := "Kansas KDHE", what := "certified no sewage sludge incineration units subject to subpart MMMM", quote := "certifying that there are no sewage sludge" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4350 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4350»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4350», "a", some 0⟩, rules := [{ kind := .definition, who := "Section 111(d) Plan", what := "means Kentucky Designated Facility Plan", quote := "Identification of plan. Kentucky Designated Facility Plan" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4350», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4350», "b/1", some 2⟩, rules := [{ kind := .other, who := "Kentucky 111(d) plan", what := "submitted December 15, 1981 for acid mist, TRS, and fluoride", when := "December 15, 1981", quote := "officially submitted on December 15, 1981." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4350», "b/2", some 3⟩, rules := [{ kind := .other, who := "Kentucky MSW landfill plan", what := "submitted on December 3, 1998", when := "December 3, 1998", quote := "Commonwealth of Kentucky's Section 111(d) Plan" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4350», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4350», "c/1", some 5⟩, rules := [{ kind := .effect, who := "Kentucky designated facility plan", what := "applies to existing sulfuric acid plants", quote := "Sulfuric acid plants." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4350», "c/2", some 6⟩, rules := [{ kind := .effect, who := "Kentucky designated facility plan", what := "applies to existing kraft pulp mills", quote := "Kraft pulp mills." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4350», "c/3", some 7⟩, rules := [{ kind := .effect, who := "Kentucky designated facility plan", what := "applies to existing primary aluminum reduction plants", quote := "Primary aluminum reduction plants." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4350», "c/4", some 8⟩, rules := [{ kind := .effect, who := "Kentucky designated facility plan", what := "applies to existing municipal solid waste landfills", quote := "Existing municipal solid waste landfills." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s62_4351 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4351»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4351», "", none⟩, rules := [{ kind := .effect, who := "Kentucky plan", what := "applies to E.I. du Pont sulfuric acid plant in Wurtland", scope := "Wurtland, Ky.", quote := "plan applies to existing facilities at the" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4352 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4352»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4352», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4352», "a", some 0⟩, rules := [{ kind := .effect, who := "Kentucky plan", what := "applies to Westvaco Corp. in Wickliffe, Kentucky", scope := "Wickliffe, Ky.", quote := "Westvaco Corp., Fine Papers Division, Wickliffe" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4352», "b", some 1⟩, rules := [{ kind := .effect, who := "Kentucky plan", what := "applies to Willamette Industries in Hawesville, Kentucky", scope := "Hawesville, Kentucky", quote := "Willamette Industries, Corrugated Medium Mill and" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s62_4353 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4353»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4353», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4353», "a", some 0⟩, rules := [{ kind := .effect, who := "Kentucky plan", what := "applies to National Southwire Aluminum in Hawesville, Kentucky", scope := "Hawesville, Ky.", quote := "National Southwire Aluminum, Hawesville, Ky." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4353», "b", some 1⟩, rules := [{ kind := .effect, who := "Kentucky plan", what := "applies to Anaconda Company in Henderson, Kentucky", scope := "Henderson, Ky.", quote := "Anaconda Company, Aluminum Division, Henderson, Ky." }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s62_4354 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4354»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4354», "", none⟩, rules := [{ kind := .other, who := "Kentucky DNR & EP", what := "certified Kentucky has no designated facilities in this category", when := "August 25, 1978", scope := "Kentucky", quote := "certified in a letter dated August 25" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4355 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4355»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4355», "", none⟩, rules := [{ kind := .effect, who := "Kentucky MSW landfill plan", what := "applies to designated existing municipal solid waste landfills", quote := "plan applies to existing municipal solid waste" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4370 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4370»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4370», "a", some 0⟩, rules := [{ kind := .other, who := "Kentucky DEP", what := "certified no existing MWC units subject to subpart Cb in Kentucky", scope := "State of Kentucky", quote := "certifying that there are no existing municipal" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4370», "b", some 1⟩, rules := [{ kind := .other, who := "Louisville APCD", what := "certified no Large MWC units subject to subpart Cb in Louisville", quote := "certifying that there are no Large Municipal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s62_4371 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4371»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4371», "a", some 0⟩, rules := [{ kind := .other, who := "Kentucky DEP", what := "certified no small MWC units subject to subpart BBBB in Kentucky", quote := "certifying that there are no small municipal" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4371», "b", some 1⟩, rules := [{ kind := .other, who := "Louisville APCD", what := "certified no Small MWC units subject to subpart BBBB in Louisville", quote := "certifying that there are no Small Municipal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s62_4372 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4372»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4372», "", none⟩, rules := [{ kind := .other, who := "Kentucky DEP and Jefferson County APCD", what := "certified no CISWI units subject to subpart DDDD", quote := "certifying that there are no Commercial and" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4373 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4373»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4373», "", none⟩, rules := [{ kind := .other, who := "Jefferson County Air Pollution Control District, KY", what := "negative declaration: no HMIWI units subject to part 60 subpart Ce", scope := "Jefferson County, KY", quote := "certifying that there are no" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4374 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4374»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4374», "", none⟩, rules := [{ kind := .other, who := "Kentucky Division of Air Quality", what := "negative declaration: no HMIWI units subject to part 60 subpart Ce", scope := "Kentucky", quote := "certifying that there are no" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4375 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4375»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4375», "", none⟩, rules := [{ kind := .other, who := "Louisville, Kentucky, Air Pollution Control District", what := "negative declaration: no OSWI units subject to part 60 subpart FFFF", scope := "Louisville, KY", quote := "certifying that there are no" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4620 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4620»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "a", some 0⟩, rules := [{ kind := .other, who := "Louisiana", what := "identified 111(d) Plan for control of designated pollutants from existing facilities", scope := "Louisiana", quote := "Louisiana Plan for Control of Designated" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Louisiana", what := "submitted plan for sulfuric acid mist and fluoride emissions", when := "July 18, 1978", quote := "submitted on July 18, 1978" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "Louisiana", what := "submitted plan for fluoride emissions from existing primary aluminum plants", when := "January 12, 1981", quote := "submitted on January 12, 1981" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "Louisiana", what := "submitted plan for total reduced sulfur from existing kraft pulp mills", when := "December 1979", quote := "submitted in December 1979" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "Louisiana", what := "submitted plan for landfill gas emissions from existing municipal solid waste landfills", when := "December 9, 1996", quote := "submitted on December 9, 1996" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "Louisiana Department of Environmental Quality", what := "submitted plan for emissions from existing CISWI units", when := "February 18, 2003", quote := "submitted by the Louisiana Department" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "b/7", some 8⟩, rules := [{ kind := .procedure, who := "Louisiana Department of Environmental Quality", what := "submitted plan for mercury emissions from coal-fired electric steam generating units", when := "October 25, 2006", quote := "submitted by the Louisiana Department" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "c/1", some 10⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing sulfuric acid plants", scope := "Louisiana", quote := "Sulfuric acid plants." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "c/2", some 11⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing phosphate fertilizer plants", scope := "Louisiana", quote := "Phosphate fertilizer plants." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "c/3", some 12⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing primary aluminum plants", scope := "Louisiana", quote := "Primary aluminum plants." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "c/4", some 13⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing kraft pulp mills", scope := "Louisiana", quote := "Kraft pulp mills." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "c/5", some 14⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing municipal solid waste landfills", scope := "Louisiana", quote := "Municipal solid waste landfills." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "c/6", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "c/7", some 16⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing commercial and industrial solid waste incineration units", scope := "Louisiana", quote := "Commercial and industrial solid waste" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4620», "c/8", some 17⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing coal-fired electric steam generating and electric generating units", scope := "Louisiana", quote := "Coal-fired electric steam generating units" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s62_4621 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4621»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4621», "a", some 0⟩, rules := [{ kind := .effect, who := "state plan", what := "fails requirements of § 60.24(b)(2) for sulfuric acid mist test methods", quote := "The requirements of § 60.24(b)(2) of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4621», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "measure sulfuric acid plant emissions by part 60 appendix A or equivalents", quote := "Emissions from sulfuric acid plants must" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s62_4622 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4622»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4622», "a", some 0⟩, rules := [{ kind := .effect, who := "state plan", what := "fails requirements of § 60.25(a) regarding emission inventories in appendix D", refs := [⟨UsLaw.Cfr.T40.«s60.25», "a", some 0⟩], quote := "The requirements of § 60.25(a) of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4622», "b", some 1⟩, rules := [{ kind := .effect, who := "state plan", what := "fails requirements of § 60.25(c) regarding public disclosure of emission data", refs := [⟨UsLaw.Cfr.T40.«s60.25», "c", some 4⟩], quote := "The requirements of § 60.25(c) of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4622», "c/1", some 3⟩, rules := [{ kind := .right, who := "any person", what := "request Regional Administrator obtain and make public unavailable emission data", cond := ["cannot obtain emission data from agency"], quote := "may request that the appropriate Regional" },
-        { kind := .duty, who := "Regional Administrator", what := "require source owner or operator to submit emission and compliance information", cond := ["written request received"], when := "within 30 days after request", quote := "the Regional Administrator shall require the" },
-        { kind := .duty, who := "owner or operator", what := "submit emission and compliance information to Regional Administrator", cond := ["required by Regional Administrator"], when := "within 30 days", quote := "submit information within 30 days on" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4622», "c/2", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain records of emissions and other deemed necessary information", when := "commencing after initial notification by Regional Administrator", quote := "shall maintain records of the nature" },
-        { kind := .duty, who := "owner or operator", what := "summarize and report recorded information to Regional Administrator on furnished forms", when := "within 45 days after reporting period end", quote := "shall be summarized and reported to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4622», "c/3", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "retain recorded information and report copies", when := "2 years after report submitted", quote := "shall be retained by the owner" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4622», "c/4", some 6⟩, rules := [{ kind := .effect, who := "emission data", what := "will be correlated with standards and available at designated locations", quote := "will be correlated with applicable emission" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s62_4623 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4623»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4623», "a", some 0⟩, rules := [{ kind := .effect, who := "state plan", what := "fails requirements of § 60.26(a) regarding legal authority for public data", refs := [⟨UsLaw.Cfr.T40.«s60.26», "a", some 0⟩], quote := "The requirements of § 60.26(a) of" }] }],
-    worded := [some 0] }
-
-noncomputable def c_s62_4624 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4624»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4624», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4624», "1", some 0⟩, rules := [{ kind := .effect, who := "plan", what := "includes Agrico Chemical Company sulfuric acid plant in St. James Parish", scope := "Louisiana", quote := "Agrico Chemical Company in St. James" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4624», "2", some 1⟩, rules := [{ kind := .effect, who := "plan", what := "includes Allied Chemical Corporation sulfuric acid plant in Ascension/Iberville", scope := "Louisiana", quote := "Allied Chemical Corporation in Ascension and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4624», "3", some 2⟩, rules := [{ kind := .effect, who := "plan", what := "includes Beker Industries sulfuric acid plant in St. Charles Parish", scope := "Louisiana", quote := "Beker Industries in St. Charles Parish." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4624», "4", some 3⟩, rules := [{ kind := .effect, who := "plan", what := "includes Cities Services Oil Company sulfuric acid plant in Calcasieu Parish", scope := "Louisiana", quote := "Cities Services Oil Company in Calcasieu" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4624», "5", some 4⟩, rules := [{ kind := .effect, who := "plan", what := "includes E. I. du Pont sulfuric acid plant in Ascension Parish", scope := "Louisiana", quote := "E. I. du Pont de Nemours" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4624», "6", some 5⟩, rules := [{ kind := .effect, who := "plan", what := "includes Freeport Chemical Company sulfuric acid plant in St. James Parish", scope := "Louisiana", quote := "Freeport Chemical Company in St. James" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4624», "7", some 6⟩, rules := [{ kind := .effect, who := "plan", what := "includes Freeport Chemical Company sulfuric acid plant in Plaquemines Parish", scope := "Louisiana", quote := "Freeport Chemical Company in Plaquemines" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4624», "8", some 7⟩, rules := [{ kind := .effect, who := "plan", what := "includes Olin Corporation sulfuric acid plant in Caddo Parish", scope := "Louisiana", quote := "Olin Corporation in Caddo Parish." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4624», "9", some 8⟩, rules := [{ kind := .effect, who := "plan", what := "includes Stauffer Chemical Company sulfuric acid plant in East Baton Rouge", scope := "Louisiana", quote := "Stauffer Chemical Company in East Baton" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s62_4625 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4625»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4625», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4625», "a/1", some 1⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Agrico Chemical Company at Donaldsville, Louisiana", scope := "Donaldsville, LA", quote := "Agrico Chemical Company at Donaldsville, Louisiana." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4625», "a/2", some 2⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Allied Chemical Corporation at Geismar, Louisiana", scope := "Geismar, LA", quote := "Allied Chemical Corporation at Geismar, Louisiana." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4625», "a/3", some 3⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Beker Industries at Taft, Louisiana", scope := "Taft, LA", quote := "Beker Industries at Taft, Louisiana." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4625», "a/4", some 4⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Freeport Chemical at Uncle Sam, Louisiana", scope := "Uncle Sam, LA", quote := "Freeport Chemical at Uncle Sam, Louisiana." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4625», "a/5", some 5⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Monsanto at Luling, Louisiana", scope := "Luling, LA", quote := "Monsanto at Luling, Louisiana." }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s201.28», "a", some 0⟩, rules := [{ kind := .permission, who := "railroad", what := "take measurements on own property to determine probable compliance", refs := [⟨UsLaw.Cfr.T40.«s201.28», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s201.28», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s201.28», "a/3", some 3⟩], quote := "railroad may take measurements on its" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.28», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.28», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.28», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.28», "b", some 4⟩, rules := [{ kind := .procedure, who := "railroad", what := "measure in accordance with procedures to assess compliance", refs := [⟨UsLaw.Cfr.T40.«s201.26», "", none⟩, ⟨UsLaw.Cfr.T40.«s201.27», "", none⟩], quote := "Measurements made for this purpose should" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s201.28», "c", some 5⟩, rules := [{ kind := .purpose, who := "railroad", what := "assist railroad in devising compliance plan without substantive mandate", quote := "procedure is set forth to assist" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s62_4626 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4626»,
+noncomputable def c_s202_10 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s202.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4626», "a", some 0⟩, rules := [{ kind := .effect, who := "portion of plan", what := "applicable to phosphate fertilizer plants is effective July 12, 1982", when := "July 12, 1982", quote := "applicable to phosphate fertilizer plants is" }] }],
-    worded := [some 0] }
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "", none⟩, rules := [{ kind := .definition, who := "undefined terms", what := "meaning given in the Act", refs := [⟨UsLaw.Cfr.T40.«s202.10», "a", some 0⟩], quote := "terms not defined herein shall have" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "a", some 0⟩, rules := [{ kind := .definition, who := "Act", what := "Noise Control Act of 1972", quote := "Act means the Noise Control Act" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "b", some 1⟩, rules := [{ kind := .definition, who := "Common carrier by motor vehicle", what := "person holding out to transport passengers or property", quote := "Common carrier by motor vehicle means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "c", some 2⟩, rules := [{ kind := .definition, who := "Contract carrier by motor vehicle", what := "person transporting passengers or property under continuing contracts", refs := [⟨UsLaw.Cfr.T40.«s202.10», "b", some 1⟩], quote := "Contract carrier by motor vehicle means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "d", some 3⟩, rules := [{ kind := .definition, who := "Cutout or by-pass or similar devices", what := "devices varying exhaust gas flow to discharge directly", quote := "Cutout or by-pass or similar devices" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "e", some 4⟩, rules := [{ kind := .definition, who := "dB(A)", what := "standard abbreviation for A-weighted sound level in decibels", quote := "dB(A) means the standard abbreviation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "f", some 5⟩, rules := [{ kind := .definition, who := "Exhaust system", what := "system providing enclosed exhaust gas flow from engine", quote := "Exhaust system means the system comprised" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "g", some 6⟩, rules := [{ kind := .definition, who := "Fast meter response", what := "fast dynamic response complying with ANSI S1.4-1971", quote := "Fast meter response means that the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "h", some 7⟩, rules := [{ kind := .definition, who := "Gross Vehicle Weight Rating (GVWR)", what := "loaded weight of single vehicle specified by manufacturer", quote := "Gross Vehicle Weight Rating (GVWR) means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "i", some 8⟩, rules := [{ kind := .definition, who := "Gross Combination Weight Rating (GCWR)", what := "loaded weight of combination vehicle specified by manufacturer", quote := "Gross Combination Weight Rating (GCWR) means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "j", some 9⟩, rules := [{ kind := .definition, who := "Highway", what := "streets, roads, and public ways in any State", quote := "Highway means the streets, roads, and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "k", some 10⟩, rules := [{ kind := .definition, who := "Interstate commerce", what := "commerce between States or through another State", refs := [⟨UsLaw.Usc.T49.«s303», "a", some 0⟩], quote := "Interstate commerce means the commerce between" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "l", some 11⟩, rules := [{ kind := .definition, who := "Motor carrier", what := "common, contract, or private carrier of property", refs := [⟨UsLaw.Usc.T49.«s303», "a", some 0⟩], quote := "Motor carrier means a common carrier" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "m", some 12⟩, rules := [{ kind := .definition, who := "Motor vehicle", what := "mechanically propelled or drawn vehicle used upon highways", quote := "Motor vehicle means any vehicle, machine," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "n", some 13⟩, rules := [{ kind := .definition, who := "Muffler", what := "device for abating internal combustion engine sound", quote := "Muffler means a device for abating" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "o", some 14⟩, rules := [{ kind := .definition, who := "Open site", what := "area essentially free of large sound-reflecting objects", quote := "Open site means an area that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "p", some 15⟩, rules := [{ kind := .definition, who := "Private carrier of property by motor vehicle", what := "person transporting property owned, leased, or bailed", refs := [⟨UsLaw.Cfr.T40.«s202.10», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s202.10», "c", some 2⟩], quote := "Private carrier of property by motor" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.10», "q", some 16⟩, rules := [{ kind := .definition, who := "Sound level", what := "decibel quantity measured by sound level meter", quote := "Sound level means the quantity in" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s62_4627 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4627»,
+noncomputable def c_s202_11 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s202.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4627», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4627», "1", some 0⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Kaiser Plant at Chalmette, Louisiana", scope := "Chalmette, LA", quote := "The Kaiser Plant at Chalmette, Louisiana." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4627», "2", some 1⟩, rules := [{ kind := .effect, who := "plan", what := "applies to CONALCO Plant at Lake Charles, Louisiana", scope := "Lake Charles, LA", quote := "The CONALCO Plant at Lake Charles," }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s62_4628 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4628»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4628», "", none⟩, rules := [{ kind := .effect, who := "portion of plan", what := "applicable to primary aluminum plants is effective July 12, 1982", when := "July 12, 1982", quote := "effective date of this portion of" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s202.11», "", none⟩, rules := [{ kind := .effect, who := "Subpart B", what := "effective date provisions for subpart B", refs := [⟨UsLaw.Cfr.T40.«s202.20», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s202.21», "b", some 1⟩], quote := "provisions of Subpart B shall become" }] }],
     worded := [none] }
 
-noncomputable def c_s62_4629 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4629»,
+noncomputable def c_s202_12 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s202.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4629», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4629», "1", some 0⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Boise at DeRidder, La.", scope := "DeRidder, LA", quote := "Boise at DeRidder, La." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4629», "2", some 1⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Boise at Elizabeth, La.", scope := "Elizabeth, LA", quote := "Boise at Elizabeth, La." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4629», "3", some 2⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Continental at Hodge, La.", scope := "Hodge, LA", quote := "Continental at Hodge, La." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4629», "4", some 3⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Crown-Zellerbach at Bogalusa, La.", scope := "Bogalusa, LA", quote := "Crown-Zellerbach at Bogalusa, La." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4629», "5", some 4⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Crown-Zellerbach at St. Francisville, La.", scope := "St. Francisville, LA", quote := "Crown-Zellerbach at St. Francisville, La." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4629», "6", some 5⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Georgia-Pacific at Port Hudson, La.", scope := "Port Hudson, LA", quote := "Georgia-Pacific at Port Hudson, La." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4629», "7", some 6⟩, rules := [{ kind := .effect, who := "plan", what := "applies to International Paper at Bastrop, La.", scope := "Bastrop, LA", quote := "International Paper at Bastrop, La." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4629», "8", some 7⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Olinkraft at West Monroe, La.", scope := "West Monroe, LA", quote := "Olinkraft at West Monroe, La." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4629», "9", some 8⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Pineville Kraft at Pineville, La.", scope := "Pineville, LA", quote := "Pineville Kraft at Pineville, La." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4629», "10", some 9⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Western Kraft at Compte, La.", scope := "Compte, LA", quote := "Western Kraft at Compte, La." }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s62_4630 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4630»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4630», "", none⟩, rules := [{ kind := .effect, who := "portion of plan", what := "applicable to kraft pulp mills is effective July 12, 1982", when := "July 12, 1982", quote := "applicable to kraft pulp mills is" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4631 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4631»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4631», "", none⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing MSW landfills meeting capacity and NMOC thresholds", quote := "The plan applies to all existing" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4632 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4632»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4632», "", none⟩, rules := [{ kind := .effect, who := "portion of plan", what := "applicable to existing municipal solid waste landfills is effective October 28, 1997", when := "October 28, 1997", quote := "applicable to existing municipal solid waste" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4633 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4633»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4633», "", none⟩, rules := [{ kind := .other, who := "Louisiana Department of Environmental Quality", what := "negative declaration: no known existing HMIWI units subject to subpart Ce", scope := "Louisiana", quote := "certifying that there are no known" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4650 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4650»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4650», "", none⟩, rules := [{ kind := .other, who := "Louisiana Department of Environmental Quality", what := "negative declaration: no existing municipal waste combustor units subject to subpart Cb", scope := "Louisiana", quote := "certifying that there are no existing" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4660 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4660»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4660», "", none⟩, rules := [{ kind := .other, who := "Louisiana Department of Environmental Quality", what := "negative declaration: no existing small municipal waste combustion units subject to subpart BBBB", scope := "Louisiana", quote := "certifying that there are no existing" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4670 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4670»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4670», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4670», "a", some 0⟩, rules := [{ kind := .effect, who := "plan", what := "applies to BASF Corporation, Geismar, Louisiana", scope := "Geismar, LA", quote := "BASF Corporation, Geismar, Louisiana." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4670», "b", some 1⟩, rules := [{ kind := .effect, who := "plan", what := "applies to DSM Copolymer, Baton Rouge, Louisiana", scope := "Baton Rouge, LA", quote := "DSM Copolymer, Baton Rouge, Louisiana." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4670», "c", some 2⟩, rules := [{ kind := .effect, who := "plan", what := "applies to LA Skid & Pallet Co., Baton Rouge, Louisiana", scope := "Baton Rouge, LA", quote := "LA Skid & Pallet Co., Baton" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4670», "d", some 3⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Shell Chemicals, Norco, Louisiana", scope := "Norco, LA", quote := "Shell Chemicals, Norco, Louisiana." }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s62_4671 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4671»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4671», "", none⟩, rules := [{ kind := .effect, who := "portion of plan", what := "applicable to existing CISWI units is effective May 3, 2004", when := "May 3, 2004", quote := "applicable to existing commercial and industrial" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4675 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4675»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4675», "", none⟩, rules := [{ kind := .other, who := "Louisiana Department of Environmental Quality", what := "negative declaration: no incinerators subject to OSWI Emission Guidelines under subpart FFFF", scope := "Louisiana", quote := "certifying that there are no incinerators" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4680 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4680»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4680», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4680», "a", some 0⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Big Cajun 2 (Unit 1) at New Roads, LA", scope := "New Roads, LA", quote := "Big Cajun 2 (Unit 1)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4680», "b", some 1⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Big Cajun 2 (Unit 2) at New Roads, LA", scope := "New Roads, LA", quote := "Big Cajun 2 (Unit 2)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4680», "c", some 2⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Big Cajun 2 (Unit 3) at New Roads, LA", scope := "New Roads, LA", quote := "Big Cajun 2 (Unit 3)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4680», "d", some 3⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Rodemacher (Unit 2) at Lena, LA", scope := "Lena, LA", quote := "Rodemacher (Unit 2) at Lena," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4680», "e", some 4⟩, rules := [{ kind := .effect, who := "plan", what := "applies to R.S. Nelson (Unit 6) at Westlake, LA", scope := "Westlake, LA", quote := "R.S. Nelson (Unit 6) at" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4680», "f", some 5⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Dolet Hills at Mansfield, LA", scope := "Mansfield, LA", quote := "Dolet Hills at Mansfield, LA." }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s62_4681 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4681»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4681», "", none⟩, rules := [{ kind := .effect, who := "portion of plan", what := "applicable to mercury budget units at coal-fired units is effective October 16, 2007", when := "October 16, 2007", quote := "effective date for the portion of" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4845 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4845»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "a", some 0⟩, rules := [{ kind := .other, who := "Maine", what := "identified Section 111(d) Plan for control of designated pollutants", scope := "Maine", quote := "Maine Plan for the Control of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Maine", what := "submitted plan for sulfuric acid mist emissions from sulfuric acid units", when := "November 10, 1988", quote := "submitted on November 10, 1988." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "Maine", what := "submitted plan for total reduced sulfur from existing kraft pulp mills", when := "February 15, 1990", quote := "submitted on February 15, 1990." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "Maine", what := "submitted plan revision extending final compliance date for brown stock washers", when := "April 27, 1994", quote := "was submitted on April 27, 1994." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "Maine", what := "submitted plan for emissions from existing large municipal waste combustors", when := "April 15, 1998", quote := "submitted on April 15, 1998." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "Maine", what := "submitted plan revision incorporating pulp and paper MACT requirements", quote := "A revision to the plan controlling" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "Maine", what := "submitted plan revision extending compliance date for brownstock washers", when := "June 23, 2004", quote := "was submitted on June 23, 2004." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "b/7", some 8⟩, rules := [{ kind := .procedure, who := "Maine", what := "submitted plan revision for large municipal waste combustors", when := "December 24, 2019", refs := [⟨UsLaw.Cfr.T40.«s62.4845», "d/1", some 15⟩], quote := "submitted on December 24, 2019" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "b/8", some 9⟩, rules := [{ kind := .procedure, who := "Maine", what := "submitted plan for emissions from existing small municipal waste combustors", when := "December 24, 2019", refs := [⟨UsLaw.Cfr.T40.«s62.4845», "d/1", some 15⟩], quote := "submitted on December 24, 2019" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "c/1", some 11⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing sulfuric acid plants", scope := "Maine", quote := "Sulfuric acid plants." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "c/2", some 12⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing kraft pulp mills", scope := "Maine", quote := "Kraft pulp mills." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "c/3", some 13⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing municipal waste combustors", scope := "Maine", quote := "Existing municipal waste combustors." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "d", some 14⟩, rules := [{ kind := .effect, who := "EPA", what := "incorporates by reference listed materials with Director of the Federal Register approval", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "The material listed in this paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "d/1", some 15⟩, rules := [{ kind := .effect, who := "Chapter 121", what := "incorporated by reference excluding Section 6", quote := "Chapter 121, “Emission Limitations and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4845», "d/2", some 16⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s62_4875 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4875»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4875», "", none⟩, rules := [{ kind := .other, who := "Maine Department of Environmental Protection", what := "negative declaration: no existing primary aluminum reduction plants subject to subpart B", scope := "Maine", quote := "certifying that there are no existing" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4900 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4900»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4900», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4900», "a", some 0⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Delta Chemical in Searsport, Maine", scope := "Searsport, ME", quote := "Delta Chemical in Searsport, Maine." }] }],
-    worded := [none, some 0] }
-
-noncomputable def c_s62_4925 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4925»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4925», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4925», "a/1", some 1⟩, rules := [{ kind := .effect, who := "plan", what := "applies to International Paper Company in Jay", scope := "Jay, ME", quote := "International Paper Company in Jay." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4925», "a/2", some 2⟩, rules := [{ kind := .effect, who := "plan", what := "applies to S.D. Warren Company in Westbrook", scope := "Westbrook, ME", quote := "S.D. Warren Company in Westbrook." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4925», "a/3", some 3⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Boise Cascade in Rumford", scope := "Rumford, ME", quote := "Boise Cascade in Rumford." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4925», "a/4", some 4⟩, rules := [{ kind := .effect, who := "plan", what := "applies to James River Corporation in Old Town", scope := "Old Town, ME", quote := "James River Corporation in Old Town." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4925», "a/5", some 5⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Georgia-Pacific Corporation in Woodland", scope := "Woodland, ME", quote := "Georgia-Pacific Corporation in Woodland." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4925», "a/6", some 6⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Lincoln Pulp and Paper Company in Lincoln", scope := "Lincoln, ME", quote := "Lincoln Pulp and Paper Company in" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s202.12», "a", some 0⟩, rules := [{ kind := .effect, who := "Subpart B", what := "applies to all motor carriers in interstate commerce", quote := "Subpart B apply to all motor" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.12», "b", some 1⟩, rules := [{ kind := .effect, who := "Subpart B", what := "applies only to motor vehicles over 10,000 pounds", amt := "10,000 pounds", quote := "apply only to those motor vehicles" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.12», "c", some 2⟩, rules := [{ kind := .effect, who := "Subpart B", what := "applies to total sound produced including auxiliary equipment", exc := ["d", "e"], refs := [⟨UsLaw.Cfr.T40.«s202.12», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s202.12», "e", some 4⟩], quote := "apply to the total sound produced" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.12», "d", some 3⟩, rules := [{ kind := .exemption, who := "auxiliary equipment", what := "exempt if normally operated only when stationary or slow", amt := "5 miles per hour", quote := "provisions of Subpart B do not" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.12», "e", some 4⟩, rules := [{ kind := .exemption, who := "warning devices and emergency equipment", what := "exempt from Subpart B", quote := "do not apply to warning devices" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.12», "f", some 5⟩, rules := [{ kind := .effect, who := "/us/cfr/t40/s202.20/a and /us/cfr/t40/s202.21/a", what := "apply only to vehicles manufactured before 1986 model year", refs := [⟨UsLaw.Cfr.T40.«s202.20», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s202.21», "a", some 0⟩], quote := "apply only to applicable motor vehicles" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.12», "g", some 6⟩, rules := [{ kind := .effect, who := "/us/cfr/t40/s202.20/b and /us/cfr/t40/s202.21/b", what := "apply to vehicles manufactured during or after 1986", refs := [⟨UsLaw.Cfr.T40.«s202.20», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s202.21», "b", some 1⟩], quote := "apply to all applicable motor vehicles" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s62_4950 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4950»,
+noncomputable def c_s202_20 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s202.20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4950», "", none⟩, rules := [{ kind := .other, who := "Maine Department of Environmental Protection", what := "negative declaration: no existing phosphate fertilizer plants subject to subpart B", scope := "Maine", quote := "certifying that there are no existing" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4975 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4975»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4975», "a", some 0⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Penobscot Energy Recovery Company, Orrington, Maine", scope := "Orrington, ME", quote := "Penobscot Energy Recovery Company, Orrington," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4975», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4975», "c", some 2⟩, rules := [{ kind := .effect, who := "plan", what := "applies to ecomaine, Portland, Maine", scope := "Portland, ME", quote := "ecomaine, Portland, Maine" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s62_4980 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4980»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4980», "", none⟩, rules := [{ kind := .other, who := "Maine Department of Environmental Protection", what := "negative declaration: no existing sources subject to subpart DDDD", scope := "Maine", quote := "certifying no existing sources subject to" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4985 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4985»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4985», "", none⟩, rules := [{ kind := .other, who := "Maine Department of Environmental Protection", what := "negative declaration: no existing HMIWIs subject to emission guidelines under subpart Ce", scope := "Maine", quote := "certifying that there are no existing" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4990 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4990»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4990», "", none⟩, rules := [{ kind := .other, who := "Maine Department of Environmental Protection", what := "negative declaration: no SSI units subject to subpart MMMM", scope := "Maine", quote := "certifying no Sewage Sludge Incineration" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_4995 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.4995»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.4995», "", none⟩, rules := [{ kind := .other, who := "Maine Department of Environmental Protection", what := "negative declaration: no existing source MSW landfills subject to subpart Cf", scope := "Maine", quote := "certifying no existing source Municipal" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_5000 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5000», "a", some 0⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Mid-Maine Waste Action Corporation, Auburn, Maine", scope := "Auburn, ME", quote := "Mid-Maine Waste Action Corporation, Auburn," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5000», "b", some 1⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s202.20», "a", some 0⟩, rules := [{ kind := .prohibition, who := "motor carrier", what := "not operate vehicle exceeding specified highway sound levels", cond := ["speed limit 35 MPH or less"], amt := "86 dB(A)", quote := "generates a sound level in excess of 86dB(A)" },
+        { kind := .prohibition, who := "motor carrier", what := "not operate vehicle exceeding specified highway sound levels", cond := ["speed limit more than 35 MPH"], amt := "90 dB(A)", quote := "90 dB(A) measured on an open site" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.20», "b", some 1⟩, rules := [{ kind := .prohibition, who := "motor carrier", what := "not operate vehicle exceeding specified highway sound levels", cond := ["speed limit 35 MPH or less"], amt := "83 dB(A)", quote := "generates a sound level in excess of 83 dB(A)" },
+        { kind := .prohibition, who := "motor carrier", what := "not operate vehicle exceeding specified highway sound levels", cond := ["speed limit more than 35 MPH"], amt := "87 dB(A)", quote := "87 dB(A) measured on an open site" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s62_5100 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5100»,
+noncomputable def c_s202_21 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s202.21»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5100», "a", some 0⟩, rules := [{ kind := .other, who := "Maryland", what := "identified Section 111(d) Plan for control of designated pollutants", scope := "Maryland", quote := "Maryland Plan for Control Designated Pollutants" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5100», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5100», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Maryland Secretary of Health and Mental Hygiene", what := "submitted plan for sulfuric acid mist from sulfuric acid plants", when := "August 30, 1978", quote := "submitted by the Secretary of Health" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5100», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "Governor of Maryland", what := "submitted plan for TRS emissions from kraft pulp mills", when := "May 18, 1981", quote := "submitted by the Governor of Maryland" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5100», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "Maryland Secretary of Health and Mental Hygiene", what := "submitted plan for fluoride emissions from primary aluminum reduction plants", when := "January 26, 1984", quote := "submitted by the Secretary of Health" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5100», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5100», "c/1", some 6⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing sulfuric acid plants", scope := "Maryland", quote := "Sulfuric acid plants;" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5100», "c/2", some 7⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing kraft pulp mills", scope := "Maryland", quote := "Kraft pulp mills." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5100», "c/3", some 8⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing primary aluminum reduction plants", scope := "Maryland", quote := "Primary aluminum reduction plants." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5100», "d", some 9⟩, rules := [{ kind := .procedure, who := "Maryland", what := "submitted revisions to COMAR 26.11.14.05A. and .05B.", when := "April 2, 1992", quote := "Maryland submitted revisions to COMAR 26.11.14.05A." }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s202.21», "a", some 0⟩, rules := [{ kind := .prohibition, who := "motor carrier", what := "not operate vehicle exceeding 88 dB(A) stationary test", exc := ["vehicle not equipped with engine speed governor"], amt := "88 dB(A)", quote := "generates a sound level in excess of 88 dB(A)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s202.21», "b", some 1⟩, rules := [{ kind := .prohibition, who := "motor carrier", what := "not operate vehicle exceeding 85 dB(A) stationary test", exc := ["vehicle not equipped with engine speed governor"], amt := "85 dB(A)", quote := "generates a sound level in excess of 85 dB(A)" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s202_22 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s202.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s202.22», "", none⟩, rules := [{ kind := .prohibition, who := "motor carrier", what := "not operate vehicle unless exhaust system meets visual inspection criteria", quote := "No motor carrier subject to these regulations" }] }],
+    worded := [none] }
+
+noncomputable def c_s202_23 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s202.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s202.23», "", none⟩, rules := [{ kind := .prohibition, who := "motor carrier", what := "not operate vehicle on unvented cavity tread pattern tires", exc := ["demonstrated compliant with over-35 MPH standard"], refs := [⟨UsLaw.Cfr.T40.«s202.20», "", none⟩], quote := "No motor carrier subject to these regulations" }] }],
+    worded := [none] }
+
+noncomputable def c_s203_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s203.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s203.1», "a", some 0⟩, rules := [{ kind := .effect, who := "undefined term", what := "has meaning given in Noise Control Act of 1972", quote := "any term not defined herein shall have" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Act", what := "the Noise Control Act of 1972", quote := "Act means the Noise Control Act" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.1», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Federal Government", what := "legislative, executive, and judicial branches and DC government", quote := "Federal Government includes the legislative" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.1», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of the Environmental Protection Agency", quote := "Administrator means the Administrator of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.1», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Product", what := "manufactured article, goods, or component excluding certain equipment", quote := "Product means any manufactured article" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.1», "a/4/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.1», "a/5", some 8⟩, rules := [{ kind := .definition, who := "Low-Noise-Emission Product Determination", what := "determination whether product meets low-noise-emission criterion", quote := "Low-Noise-Emission Product Determination means the Administrator's" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.1», "a/6", some 9⟩, rules := [{ kind := .definition, who := "Suitable Substitute Decision", what := "decision whether low-noise product is suitable substitute", quote := "Suitable Substitute Decision means the Administrator's" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 8, some 9] }
+
+noncomputable def c_s203_2 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s203.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s203.2», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit certification application on appropriate forms with specified content", quote := "Any person desiring certification of a class" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.2», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.2», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.2», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.2», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.2», "a/4/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.2», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.2», "a/4/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.2», "a/4/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.2», "a/4/v", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.2», "a/4/vi", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.2», "a/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.2», "b", some 12⟩, rules := [{ kind := .effect, who := "EPA", what := "publish specific paragraph (a)(4) data requirements separately", refs := [⟨UsLaw.Cfr.T40.«s203.2», "a/4", some 4⟩], quote := "Specific data requirements relative to paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.2», "c", some 13⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish notice of application receipt in Federal Register", when := "immediately upon receipt", quote := "The Administrator will, immediately upon receipt" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s203_3 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s203.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s203.3», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "test product under section 6 regulations unless otherwise specified", quote := "The applicant shall test or cause" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.3», "b", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "conduct necessary investigation including product inspection", quote := "The Administrator may conduct whatever investigation" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s203_4 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s203.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s203.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "determine whether product is low-noise-emission product", when := "within 90 days after receipt", quote := "The Administrator will, within ninety (90)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.4», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.4», "b", some 4⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish notice of determination and reasons in Federal Register", quote := "The Administrator will, upon making the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.4», "c", some 5⟩, rules := [{ kind := .effect, who := "notice of determination", what := "revocable upon change in low-noise criterion before decision", quote := "The notice of determination that a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.4», "d", some 6⟩, rules := [{ kind := .effect, who := "notice of determination", what := "expires upon Federal Register notice that product not certified", quote := "The notice of determination that a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s203_5 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s203.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s203.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "decide whether low-noise product is suitable substitute", cond := ["determined to be low-noise-emission product"], when := "within 180 days of determination", refs := [⟨UsLaw.Cfr.T40.«s203.2», "", none⟩], quote := "the Administrator will decide whether such" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "enter into agreements with other agencies to gather comparative data", quote := "the Administrator will enter into appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.5», "c", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish notice of suitable substitute decision in Federal Register", when := "immediately upon making decision", quote := "Immediately upon making the decision as" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.5», "d", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "issue certificate specifying products for which it substitutes", cond := ["decides product is suitable substitute"], quote := "he will issue a certificate that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.5», "e", some 4⟩, rules := [{ kind := .effect, who := "certification", what := "effective for one year from issuance", amt := "1 year", quote := "Any certification made under this section" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s203_6 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s203.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s203.6», "a", some 0⟩, rules := [{ kind := .effect, who := "relied-upon data", what := "incorporated by reference in product procurement contract", quote := "Data relied upon by the Administrator" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.6», "b", some 1⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "determine price to Government in coordination with Federal agencies", quote := "A determination of price to the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s203_7 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s203.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s203.7», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "test noise emissions from certified products purchased by Government", quote := "The Administrator will, from time to" },
+        { kind := .duty, who := "Administrator", what := "notify supplier, publish findings, give opportunity to remedy", cond := ["noise exceeds certification levels"], quote := "the Administrator shall give the suppliers" },
+        { kind := .power, who := "Administrator", what := "order supplier to show cause regarding recertification eligibility", cond := ["no remedy made within set period"], quote := "he may order the supplier to" }] }],
+    worded := [none] }
+
+noncomputable def c_s203_8 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s203.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s203.8», "a", some 0⟩, rules := [{ kind := .permission, who := "certified product", what := "may be recertified for following year upon reapplication", quote := "A product for which a certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.8», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "make recertification", cond := ["applicant establishes required conditions", "no notice under § 203.7"], when := "within 30 days after receipt", refs := [⟨UsLaw.Cfr.T40.«s203.8», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s203.8», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s203.8», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s203.7», "", none⟩], quote := "recertification will be made within 30" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.8», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.8», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s203.8», "b/3", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s204_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.1», "", none⟩, rules := [{ kind := .effect, who := "subpart provisions", what := "apply to products regulated under part manufactured after effective date", quote := "The provisions of this subpart are" }] }],
+    worded := [none] }
+
+noncomputable def c_s204_2 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a", some 0⟩, rules := [{ kind := .effect, who := "undefined term", what := "has meaning given in the Act", quote := "all terms not defined herein shall" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Act", what := "Noise Control Act of 1972", quote := "Act means the Noise Control Act" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of Environmental Protection Agency or authorized representative", quote := "Administrator means the Administrator of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Agency", what := "United States Environmental Protection Agency", quote := "Agency means the United States Environmental" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Export exemption", what := "exemption from section 10(a)(1)–(4) granted under section 10(b)(2)", quote := "Export exemption means an exemption from" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/5", some 5⟩, rules := [{ kind := .definition, who := "National security exemption", what := "exemption from section 10(a)(1)–(3),(5) granted under section 10(b)(1)", quote := "National security exemption means an exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/7", some 7⟩, rules := [{ kind := .definition, who := "Testing exemption", what := "exemption from section 10(a)(1)–(3),(5) granted under section 10(b)(1)", quote := "Testing exemption means an exemption from" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/8", some 8⟩, rules := [{ kind := .definition, who := "Warranty", what := "warranty required by section 6(c)(1) of the Act", quote := "Warranty means the warranty required by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/9", some 9⟩, rules := [{ kind := .definition, who := "Tampering", what := "acts prohibited by section 10(a)(2) of the Act", quote := "Tampering means those acts prohibited by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/10", some 10⟩, rules := [{ kind := .definition, who := "Maintenance instructions", what := "instructions required pursuant to section 6(c)(1) of the Act", quote := "Maintenance instructions means those instructions for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/11", some 11⟩, rules := [{ kind := .definition, who := "Type I Sound Level Meter", what := "sound level meter meeting Type I requirements of ANSI S1.4-1971", quote := "Type I Sound Level Meter means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/12", some 12⟩, rules := [{ kind := .definition, who := "dBA", what := "standard abbreviation for A-weighted sound level in decibels", quote := "dBA is the standard abbreviation for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/13", some 13⟩, rules := [{ kind := .definition, who := "Reasonable assistance", what := "providing timely unobstructed access to products and records", quote := "Reasonable assistance means providing timely and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/14", some 14⟩, rules := [{ kind := .definition, who := "Slow meter response", what := "meter ballistics specified by ANSI S1.4-1971 or approved revisions", quote := "Slow meter response means the meter" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/15", some 15⟩, rules := [{ kind := .definition, who := "Sound level", what := "weighted sound pressure level measured per ANSI S1.4-1971", quote := "Sound level means the weighted sound" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/16", some 16⟩, rules := [{ kind := .definition, who := "Sound pressure level", what := "20 times log10 ratio of sound pressure to 20 micropascals", amt := "20 micropascals", quote := "Sound pressure level means, in decibels" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/17", some 17⟩, rules := [{ kind := .definition, who := "Product", what := "construction equipment regulated under part including test product", quote := "Product means any construction equipment for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.2», "a/18", some 18⟩, rules := [{ kind := .definition, who := "Test product", what := "product required to be tested pursuant to this part", quote := "Test product means any product that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s204_3 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.3», "", none⟩, rules := [{ kind := .effect, who := "words in part", what := "singular includes plural, masculine includes feminine, and vice versa", quote := "words in the singular shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s204_4 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "a", some 0⟩, rules := [{ kind := .purpose, who := "inspection and monitoring activities", what := "determining compliance with testing, preparation, and distribution rules", quote := "Any inspection or monitoring activities conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "b", some 1⟩, rules := [{ kind := .power, who := "Director, Noise Enforcement Division", what := "request manufacturer admit EPA Enforcement Officer during operating hours", refs := [⟨UsLaw.Cfr.T40.«s204.4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s204.4», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s204.4», "b/3", some 4⟩], quote := "may request that a manufacturer subject" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "c/1", some 6⟩, rules := [{ kind := .prohibition, who := "EPA Enforcement Officer", what := "not authorized to do more than specified inspection tasks", refs := [⟨UsLaw.Cfr.T40.«s204.4», "c/1/i", some 7⟩, ⟨UsLaw.Cfr.T40.«s204.4», "c/1/ii", some 8⟩, ⟨UsLaw.Cfr.T40.«s204.4», "c/1/iv", some 10⟩, ⟨UsLaw.Cfr.T40.«s204.4», "c/1/v", some 11⟩], quote := "will not be authorized to do" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "c/1/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "c/1/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "c/1/iii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "c/1/iv", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "c/1/v", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "c/3", some 13⟩, rules := [{ kind := .effect, who := "section provisions", what := "apply whether facility owned or controlled by manufacturer or agent", quote := "The provisions of this section apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "d/1", some 15⟩, rules := [{ kind := .definition, who := "EPA Enforcement Officer", what := "EPA Office of Enforcement employee displaying credentials and designation letter", quote := "An “EPA Enforcement Officer” is an" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "d/2", some 16⟩, rules := [{ kind := .definition, who := "operating hours", what := "times non-custodial personnel work in and access storage facility", scope := "test product storage areas or facilities", quote := "“operating hours” shall mean all times" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "d/3", some 17⟩, rules := [{ kind := .definition, who := "operating hours", what := "times product manufacture, assembly, testing, maintenance, or records occur", scope := "facilities other than paragraph (d)(2)", refs := [⟨UsLaw.Cfr.T40.«s204.4», "d/2", some 16⟩], quote := "“operating hours” shall mean all times" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "e", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "admit EPA Enforcement Officer presenting warrant", quote := "The manufacturer shall admit to a" },
+        { kind := .effect, who := "entry without warrant", what := "occurs only upon consent of manufacturer", quote := "entry to any facility or site" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "e/1", some 19⟩, rules := [{ kind := .exemption, who := "any person", what := "refusing entry without warrant is not a violation", quote := "It is not a violation of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.4», "e/2", some 20⟩, rules := [{ kind := .power, who := "Administrator", what := "proceed ex parte to obtain warrant whether entry refused or not", quote := "The Administrator or his designee may" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s204_5_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.5-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.5-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "new testing product", what := "exempt from section 10(a)(1)–(3),(5) prohibitions", cond := ["labeled or marked accordingly on container and product"], quote := "shall be exempt from the prohibitions" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.5-1», "b", some 1⟩, rules := [{ kind := .effect, who := "testing exemption", what := "no request required", quote := "No request for a testing exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.5-1», "c", some 2⟩, rules := [{ kind := .effect, who := "testing exemption", what := "void ab initio if distributed in commerce for other uses", quote := "shall be void ab initio with" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s204_5_2 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.5-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.5-2», "a", some 0⟩, rules := [{ kind := .exemption, who := "national security product", what := "exempt from section 10(a)(1)–(4) prohibitions", cond := ["conforms to specifications and labeled accordingly"], quote := "shall be exempt from the prohibitions" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.5-2», "b", some 1⟩, rules := [{ kind := .effect, who := "national security exemption", what := "no request required", quote := "No request for a national security" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.5-2», "c", some 2⟩, rules := [{ kind := .effect, who := "national security exemption", what := "void ab initio if distributed in commerce for other uses", quote := "any national security exemption shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.5-2», "d", some 3⟩, rules := [{ kind := .permission, who := "manufacturer or person", what := "may be excluded from section 11(a) liabilities", cond := ["no knowledge and reasonable efforts shown"], refs := [⟨UsLaw.Cfr.T40.«s204.5-2», "d/1", some 4⟩, ⟨UsLaw.Cfr.T40.«s204.5-2», "d/2", some 5⟩], quote := "may be excluded from the application" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.5-2», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.5-2», "d/2", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s204_5_3 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.5-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.5-3», "a", some 0⟩, rules := [{ kind := .exemption, who := "new export product", what := "exempt from section 10(a)(1)–(4) prohibitions", cond := ["labeled or marked accordingly on container and product"], quote := "shall be exempt from the prohibitions" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.5-3», "b", some 1⟩, rules := [{ kind := .effect, who := "export exemption", what := "no request required", quote := "No request for an export exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.5-3», "c", some 2⟩, rules := [{ kind := .effect, who := "export exemption", what := "void ab initio if distributed in commerce for state use", quote := "shall be void ab initio with" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.5-3», "d", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "not institute section 11(d)(1) proceedings against manufacturer", cond := ["manufacturer lacked knowledge and made reasonable efforts"], refs := [⟨UsLaw.Cfr.T40.«s204.5-3», "d/1", some 4⟩, ⟨UsLaw.Cfr.T40.«s204.5-3», "d/2", some 5⟩], quote := "The Administrator will not institute proceedings" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.5-3», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.5-3», "d/2", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s204_50 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.50», "", none⟩, rules := [{ kind := .effect, who := "subpart provisions", what := "apply to qualifying new portable air compressors", refs := [⟨UsLaw.Cfr.T40.«s204.52», "", none⟩], quote := "The provisions of this subpart shall" },
+        { kind := .exemption, who := "pneumatic tools or equipment", what := "excluded from subpart applicability", quote := "The provisions do not apply to" }] }],
+    worded := [none] }
+
+noncomputable def c_s204_51 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "a", some 0⟩, rules := [{ kind := .definition, who := "Portable air compressor or compressor", what := "wheel, skid, truck, or railroad mounted pneumatic tool activator", refs := [⟨UsLaw.Cfr.T40.«s204.51», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "b", some 1⟩, rules := [{ kind := .definition, who := "Maximum Rated Capacity", what := "delivering rated cfm output and pressure at full speed", refs := [⟨UsLaw.Cfr.T40.«s204.51», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "c", some 2⟩, rules := [{ kind := .definition, who := "Model year", what := "annual production period including January 1 or calendar year", refs := [⟨UsLaw.Cfr.T40.«s204.51», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "d", some 3⟩, rules := [{ kind := .definition, who := "Compressor configuration", what := "basic classification unit identical in § 204.55-3 parameters", refs := [⟨UsLaw.Cfr.T40.«s204.55-3», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "e", some 4⟩, rules := [{ kind := .definition, who := "Category", what := "group of configurations identical in § 204.55-2(c)(1)(i) parameters", refs := [⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/i", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "g", some 6⟩, rules := [{ kind := .definition, who := "Noise emission test", what := "test conducted pursuant to § 204.54 measurement methodology", refs := [⟨UsLaw.Cfr.T40.«s204.54», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "h", some 7⟩, rules := [{ kind := .definition, who := "Inspection Criteria", what := "rejection and acceptance numbers for a sampling plan", refs := [⟨UsLaw.Cfr.T40.«s204.51», "h", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "i", some 8⟩, rules := [{ kind := .definition, who := "Acceptable Quality Level (AQL)", what := "maximum percentage of failing compressors satisfactory as process average", refs := [⟨UsLaw.Cfr.T40.«s204.51», "i", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "j", some 9⟩, rules := [{ kind := .definition, who := "Batch", what := "collection of designated compressors from which batch sample drawn", refs := [⟨UsLaw.Cfr.T40.«s204.51», "j", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "k", some 10⟩, rules := [{ kind := .definition, who := "Batch sample", what := "collection of compressors that are drawn from batch", refs := [⟨UsLaw.Cfr.T40.«s204.51», "k", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "l", some 11⟩, rules := [{ kind := .definition, who := "Batch sample size", what := "number of compressors randomly drawn from batch sample", refs := [⟨UsLaw.Cfr.T40.«s204.51», "l", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "m", some 12⟩, rules := [{ kind := .definition, who := "Test sample", what := "collection of compressors drawn from batch sample for testing", refs := [⟨UsLaw.Cfr.T40.«s204.51», "m", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "n", some 13⟩, rules := [{ kind := .definition, who := "Batch size", what := "designated number of compressors in a batch", refs := [⟨UsLaw.Cfr.T40.«s204.51», "n", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "o", some 14⟩, rules := [{ kind := .definition, who := "Test sample size", what := "number of compressors of same configuration in test sample", refs := [⟨UsLaw.Cfr.T40.«s204.51», "o", some 14⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "p", some 15⟩, rules := [{ kind := .definition, who := "Acceptable of a batch", what := "non-complying compressors less than or equal to acceptance number", refs := [⟨UsLaw.Cfr.T40.«s204.51», "p", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "q", some 16⟩, rules := [{ kind := .definition, who := "Rejection of a batch", what := "non-complying compressors greater than or equal to rejection number", refs := [⟨UsLaw.Cfr.T40.«s204.51», "q", some 16⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "r", some 17⟩, rules := [{ kind := .definition, who := "Acceptance of a batch sequence", what := "rejected batches less than or equal to sequence acceptance number", refs := [⟨UsLaw.Cfr.T40.«s204.51», "r", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "s", some 18⟩, rules := [{ kind := .definition, who := "Rejection of a batch sequence", what := "rejected batches greater than or equal to sequence rejection number", refs := [⟨UsLaw.Cfr.T40.«s204.51», "s", some 18⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "t", some 19⟩, rules := [{ kind := .definition, who := "Shift", what := "regular production work period for one group of workers", refs := [⟨UsLaw.Cfr.T40.«s204.51», "t", some 19⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "u", some 20⟩, rules := [{ kind := .definition, who := "Failing compressor", what := "compressor whose measured noise emissions exceed the applicable standard", refs := [⟨UsLaw.Cfr.T40.«s204.51», "u", some 20⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "v", some 21⟩, rules := [{ kind := .definition, who := "Acceptance of a compressor", what := "compressor whose measured noise emissions conform to applicable standard", refs := [⟨UsLaw.Cfr.T40.«s204.51», "v", some 21⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "w", some 22⟩, rules := [{ kind := .definition, who := "Test Compressor", what := "compressor used to demonstrate compliance with noise emissions standard", refs := [⟨UsLaw.Cfr.T40.«s204.51», "w", some 22⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.51», "x", some 23⟩, rules := [{ kind := .definition, who := "Tampering", what := "acts prohibited by section 10(a)(2) of the Act", refs := [⟨UsLaw.Cfr.T40.«s204.51», "x", some 23⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s204_52 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.52», "a", some 0⟩, rules := [{ kind := .prohibition, who := "portable air compressors", what := "must not produce average sound level exceeding 76 dBA", refs := [⟨UsLaw.Cfr.T40.«s204.52», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.52», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.52», "c", some 2⟩, rules := [] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s204_54 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "a", some 0⟩, rules := [{ kind := .procedure, who := "Administrator", what := "Selective Enforcement Auditing or Testing must follow prescribed conditions", refs := [⟨UsLaw.Cfr.T40.«s204.54», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "b", some 1⟩, rules := [{ kind := .procedure, who := "Administrator", what := "compliance testing location must be open site above reflecting plane", refs := [⟨UsLaw.Cfr.T40.«s204.54», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "Administrator", what := "must use sound level meter conforming to ANS S1.4-1971", refs := [⟨UsLaw.Cfr.T40.«s204.54», "c/1", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "Administrator", what := "must employ windscreen when wind speed exceeds 11 km/hr", cond := ["wind speed exceeds 11 km/hr"], refs := [⟨UsLaw.Cfr.T40.«s204.54», "c/2", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "Administrator", what := "must calibrate acoustical instrumentation system before test series and annually", refs := [⟨UsLaw.Cfr.T40.«s204.54», "c/3", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "Administrator", what := "must use anemometer accurate to ±10 percent to measure wind", refs := [⟨UsLaw.Cfr.T40.«s204.54», "c/4", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "Administrator", what := "must use indicator accurate to ±2 percent for engine speed", refs := [⟨UsLaw.Cfr.T40.«s204.54», "c/5", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "c/6", some 8⟩, rules := [{ kind := .procedure, who := "Administrator", what := "must use gauge accurate to ±5 percent for air pressure", refs := [⟨UsLaw.Cfr.T40.«s204.54», "c/6", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "c/7", some 9⟩, rules := [{ kind := .procedure, who := "Administrator", what := "must use metering device accurate to ±10 percent for flow", refs := [⟨UsLaw.Cfr.T40.«s204.54», "c/7", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "c/8", some 10⟩, rules := [{ kind := .procedure, who := "Administrator", what := "must use barometer accurate to ±5 percent for atmospheric pressure", refs := [⟨UsLaw.Cfr.T40.«s204.54», "c/8", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "c/9", some 11⟩, rules := [{ kind := .procedure, who := "Administrator", what := "must use thermometer accurate to ±1 degree for temperature", refs := [⟨UsLaw.Cfr.T40.«s204.54», "c/9", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "d", some 12⟩, rules := [{ kind := .procedure, who := "portable air compressor", what := "must be operated at design full speed delivering rated flow", refs := [⟨UsLaw.Cfr.T40.«s204.54», "d", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "e", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "e/1", some 14⟩, rules := [{ kind := .procedure, who := "testing personnel", what := "must test with no rain or other precipitation", refs := [⟨UsLaw.Cfr.T40.«s204.54», "e/1", some 14⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "e/2", some 15⟩, rules := [{ kind := .procedure, who := "testing personnel", what := "must test with no wind above 19 km/hr", refs := [⟨UsLaw.Cfr.T40.«s204.54», "e/2", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "e/3", some 16⟩, rules := [{ kind := .procedure, who := "testing personnel", what := "must have no observer within 1 meter of microphone", refs := [⟨UsLaw.Cfr.T40.«s204.54», "e/3", some 16⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "e/4", some 17⟩, rules := [{ kind := .procedure, who := "testing personnel", what := "sound levels must be at least 10 dB above background", refs := [⟨UsLaw.Cfr.T40.«s204.54», "e/4", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "e/5", some 18⟩, rules := [{ kind := .procedure, who := "testing personnel", what := "machine must be warmed up and operated at rated capacity", refs := [⟨UsLaw.Cfr.T40.«s204.54», "e/5", some 18⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "f", some 19⟩, rules := [{ kind := .procedure, who := "testing personnel", what := "must employ five microphone locations around and above test unit", refs := [⟨UsLaw.Cfr.T40.«s204.54», "f", some 19⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "g", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "g/1", some 21⟩, rules := [{ kind := .procedure, who := "testing personnel", what := "must acquire A-weighted sound levels prior to and during operation", refs := [⟨UsLaw.Cfr.T40.«s204.54», "g/1", some 21⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "g/2", some 22⟩, rules := [{ kind := .procedure, who := "testing personnel", what := "must acquire portable air compressor engine speed", refs := [⟨UsLaw.Cfr.T40.«s204.54», "g/2", some 22⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "g/3", some 23⟩, rules := [{ kind := .procedure, who := "testing personnel", what := "must acquire portable air compressor compressed gas pressure", refs := [⟨UsLaw.Cfr.T40.«s204.54», "g/3", some 23⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "g/4", some 24⟩, rules := [{ kind := .procedure, who := "testing personnel", what := "must acquire portable air compressor flow rate", refs := [⟨UsLaw.Cfr.T40.«s204.54», "g/4", some 24⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "g/5", some 25⟩, rules := [{ kind := .procedure, who := "testing personnel", what := "must acquire all other data contained in Appendix I Table IV", refs := [⟨UsLaw.Cfr.T40.«s204.54», "g/5", some 25⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "h", some 26⟩, rules := [{ kind := .effect, who := "average A-weighted sound level", what := "L = 10 log (1/5 sum of antilogs)", refs := [⟨UsLaw.Cfr.T40.«s204.54», "h", some 26⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "i", some 27⟩, rules := [{ kind := .power, who := "Administrator", what := "may approve alternate manufacturer test procedures correlating with prescribed procedure", refs := [⟨UsLaw.Cfr.T40.«s204.54», "i", some 27⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.54», "j", some 28⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may record required information using format in Appendix I Table IV", refs := [⟨UsLaw.Cfr.T40.«s204.54», "j", some 28⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s204_55_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.55-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "shall label new compressor in accordance with § 204.55-4", exc := ["exempted under § 204.5"], refs := [⟨UsLaw.Cfr.T40.«s204.5», "", none⟩, ⟨UsLaw.Cfr.T40.«s204.55-4», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "new compressor shall conform to noise emission standard in § 204.52", exc := ["exempted under § 204.5"], refs := [⟨UsLaw.Cfr.T40.«s204.5», "", none⟩, ⟨UsLaw.Cfr.T40.«s204.52», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-1», "b", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s204_55_2 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.55-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must verify configurations prior to distribution in commerce", refs := [⟨UsLaw.Cfr.T40.«s204.55-2», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "a/3", some 3⟩, rules := [{ kind := .power, who := "Administrator", what := "may require manufacturer to ship test compressors to EPA facility", refs := [⟨UsLaw.Cfr.T40.«s204.55-2», "a/3", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "testing compressor in accordance with § 204.54 selected under § 204.57-2", refs := [⟨UsLaw.Cfr.T40.«s204.54», "", none⟩, ⟨UsLaw.Cfr.T40.«s204.57-2», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "test compressor must comply with standards when tested under § 204.54", refs := [⟨UsLaw.Cfr.T40.«s204.54», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/i", some 9⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may group configurations into category by specified parameters", refs := [⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/i", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/i/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/i/A/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/i/A/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/i/A/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/i/A/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/i/A/5", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/i/A/6", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/i/A/7", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/i/B", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/i/C", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/ii", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must identify configuration emitting highest sound level in category", refs := [⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/ii", some 20⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/iii", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must test selected compressor of highest sound level configuration", refs := [⟨UsLaw.Cfr.T40.«s204.54», "", none⟩, ⟨UsLaw.Cfr.T40.«s204.57-2», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/1/iv", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test compressor must comply with standards when tested under § 204.54", refs := [⟨UsLaw.Cfr.T40.«s204.54», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/2", some 23⟩, rules := [{ kind := .effect, who := "configurations in category", what := "considered represented by tested compressor if representative testing requirements met", refs := [⟨UsLaw.Cfr.T40.«s204.55-2», "c/1", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "c/3", some 24⟩, rules := [{ kind := .effect, who := "configurations in category", what := "configurations with equal or lower sound level considered represented", refs := [⟨UsLaw.Cfr.T40.«s204.55-2», "c/3", some 24⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "d", some 25⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may elect representative testing for all or part of product line", refs := [⟨UsLaw.Cfr.T40.«s204.55-2», "c", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "e", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "e/1", some 27⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may select new test compressor from another configuration", refs := [⟨UsLaw.Cfr.T40.«s204.55-2», "c", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-2», "e/2", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must modify all production compressors identically before distribution", cond := ["manufacturer elects to modify test compressor"], refs := [⟨UsLaw.Cfr.T40.«s204.55-2», "e/2", some 28⟩], quote := "" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s204_55_3 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.55-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a", some 0⟩, rules := [{ kind := .definition, who := "compressor configuration", what := "determined by unique combination of listed mechanical and engine parameters", refs := [⟨UsLaw.Cfr.T40.«s204.55-2», "", none⟩, ⟨UsLaw.Cfr.T40.«s204.55-3», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/4/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/5/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/5/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/5/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/5/iv", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/7/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/7/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/8", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/8/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/8/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/9", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/9/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/9/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/10", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/10/i", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/10/ii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/10/iii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-3», "a/11", some 26⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s204_55_4 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.55-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "shall affix permanent legible label to compressors to be distributed", refs := [⟨UsLaw.Cfr.T40.«s204.52», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "label shall be permanently attached in visible position on enclosure", refs := [⟨UsLaw.Cfr.T40.«s204.55-4», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-4», "a/3", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "label shall be affixed so it cannot be removed without destruction", refs := [⟨UsLaw.Cfr.T40.«s204.55-4», "a/3", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-4», "a/4", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "label shall contain specified English information in contrasting block letters", exc := ["manufactured solely for use outside US"], refs := [⟨UsLaw.Cfr.T40.«s204.55-4», "a/4", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-4», "a/4/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-4», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-4», "a/4/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-4», "a/4/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.55-4», "b", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "compressors manufactured solely for export shall be labeled For Export Only", refs := [⟨UsLaw.Cfr.T40.«s204.55-4», "b", some 9⟩], quote := "" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s204_56 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.56», "a/1", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "may require any tested or untested compressors submitted for testing", refs := [⟨UsLaw.Cfr.T40.«s204.54», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.56», "a/2", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "may conduct testing at manufacturer's facility with required or own equipment", refs := [⟨UsLaw.Cfr.T40.«s204.56», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.56», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Administrator", what := "shall notify manufacturer in writing if test facility does not conform", refs := [⟨UsLaw.Cfr.T40.«s204.54», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.56», "b/2", some 5⟩, rules := [{ kind := .right, who := "manufacturer", what := "may request hearing under 5 U.S.C. 554 within 15 days", when := "within 15 days of notice", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩, ⟨UsLaw.Cfr.T40.«s204.56», "b/1", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.56», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "no data from disqualified test facility will be acceptable", when := "after notification takes effect", refs := [⟨UsLaw.Cfr.T40.«s204.56», "b/1", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.56», "b/4", some 7⟩, rules := [{ kind := .right, who := "manufacturer", what := "may request in writing that Administrator reconsider disqualification determination", refs := [⟨UsLaw.Cfr.T40.«s204.56», "b/1", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.56», "b/5", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "shall notify manufacturer of requalification determination within 10 working days", when := "within 10 working days of request", refs := [⟨UsLaw.Cfr.T40.«s204.56», "b/4", some 7⟩], quote := "" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s204_57_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.57-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-1», "a", some 0⟩, rules := [{ kind := .procedure, who := "Administrator", what := "request testing by test request addressed to manufacturer", refs := [⟨UsLaw.Cfr.T40.«s204.57-1», "", none⟩], quote := "will request all testing under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-1», "c", some 2⟩, rules := [{ kind := .procedure, who := "Administrator", what := "specify category, batch, facility, and time in request", refs := [⟨UsLaw.Cfr.T40.«s204.57-1», "", none⟩], quote := "test request will specify the compressor" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-1», "d", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "select and test batch sample from consecutive batches", refs := [⟨UsLaw.Cfr.T40.«s204.57-1», "", none⟩], quote := "Any manufacturer shall, upon receipt" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-1», "e/1", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "initiate testing within period specified in test request", refs := [⟨UsLaw.Cfr.T40.«s204.57-1», "", none⟩], quote := "initiated within such period as is" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-1», "e/2", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "complete noise emission testing on five compressors daily", exc := ["Administrator provides otherwise", "weather permits lesser number"], refs := [⟨UsLaw.Cfr.T40.«s204.57-1», "", none⟩], quote := "shall complete noise emission testing on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-1», "e/3", some 7⟩, rules := [{ kind := .right, who := "manufacturer", what := "have 24 hours to ship batch sample compressors", cond := ["facility is not at or near plant"], refs := [⟨UsLaw.Cfr.T40.«s204.57-1», "", none⟩], quote := "will be allowed 24 hours to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-1», "f", some 8⟩, rules := [{ kind := .power, who := "Administrator", what := "issue cease-to-distribute order to manufacturer", cond := ["manufacturer refuses compliance"], refs := [⟨UsLaw.Cfr.T40.«s204.57-1», "f/1", some 9⟩, ⟨UsLaw.Cfr.T40.«s204.57-1», "f/2", some 10⟩], quote := "may issue an order to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-1», "f/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-1», "f/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-1», "g", some 11⟩, rules := [{ kind := .exemption, who := "manufacturer", what := "not be issued cease-to-distribute order", cond := ["refusal caused by uncontrollable circumstances"], refs := [⟨UsLaw.Cfr.T40.«s204.57-1», "f", some 8⟩], quote := "order shall not be issued under" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-1», "h", some 12⟩, rules := [{ kind := .procedure, who := "Administrator", what := "issue order only after notice and hearing opportunity", refs := [⟨UsLaw.Cfr.T40.«s204.57-1», "f", some 8⟩, ⟨UsLaw.Usc.T5.«s554», "", none⟩], quote := "issued only after a notice and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s204_57_2 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.57-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-2», "a", some 0⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "randomly select batch sample compressors sequentially numbering compressors", refs := [⟨UsLaw.Cfr.T40.«s204.57-2», "c", some 2⟩], quote := "randomly selected from a batch of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-2», "b", some 1⟩, rules := [{ kind := .effect, who := "Acceptable Quality Level", what := "be 10 percent with sampling plans in Appendix", quote := "Acceptable Quality Level is 10 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-2», "c", some 2⟩, rules := [{ kind := .effect, who := "batch sample size", what := "equal Table II cumulative sample size plus ten percent", refs := [⟨UsLaw.Cfr.T40.«s204.57-2», "", none⟩], quote := "batch sample size will be equal" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-2», "d", some 3⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "randomly select test sample compressors from batch sample", refs := [⟨UsLaw.Cfr.T40.«s204.57-2», "a", some 0⟩], quote := "randomly selected from the batch sample" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-2», "e", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assemble test compressor using normal production process", quote := "assembled by the manufacturer for distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-2», "f", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "select batch sample from next scheduled production batch", exc := ["otherwise indicated in test request"], quote := "select the batch sample from the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-2», "g", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "select compressors designated in test request for testing", exc := ["otherwise indicated in test request"], quote := "select the compressors designated in the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-2», "h", some 7⟩, rules := [{ kind := .permission, who := "EPA Enforcement Officers", what := "select compressors designated in test request", quote := "may select the compressors designated in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-2», "h/i", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "keep batch sample compressors until batch accepted or rejected", exc := ["compressor tested and conforming"], refs := [⟨UsLaw.Cfr.T40.«s204.57-6», "", none⟩], quote := "keep on hand all compressors in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s204_57_3 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.57-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "not prepare, test, modify, or maintain test compressor", exc := ["documented in normal procedures", "permitted", "or approved"], refs := [⟨UsLaw.Cfr.T40.«s204.57-2», "", none⟩], quote := "shall not be prepared, tested, modified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-3», "b", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "install necessary equipment or fixtures on compressor", cond := ["equipment has no effect on emissions"], quote := "necessary to conduct the test may" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-3», "c", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "perform maintenance necessary to enable normal operation", cond := ["compressor malfunctions"], quote := "perform the maintenance necessary to enable" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-3», "d", some 3⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "not use nonstandard quality control, testing, or assembly", exc := ["permitted under subpart or approved in advance"], quote := "No quality control, testing, assembly, or" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s204_57_4 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.57-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-4», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct one valid test per selected compressor", refs := [⟨UsLaw.Cfr.T40.«s204.54», "", none⟩], quote := "conduct one valid test in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-4», "b", some 1⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "not perform maintenance on test compressors", exc := ["provided by § 204.57-3"], refs := [⟨UsLaw.Cfr.T40.«s204.57-3», "", none⟩], quote := "No maintenance will be performed on" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s204_57_5 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.57-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit test report copy after each 24-hour period", refs := [⟨UsLaw.Cfr.T40.«s204.57», "", none⟩], quote := "submit a copy of the test" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide configuration, model, serial number, and test results", refs := [⟨UsLaw.Cfr.T40.«s204.57-5», "a/1", some 1⟩], quote := "manufacturer will provide the following information" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "a/3", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include list of all batch serial numbers in report", refs := [⟨UsLaw.Cfr.T40.«s204.57-5», "a/1", some 1⟩], quote := "first test report for each batch" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "b", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "give written reports directly to EPA Enforcement Officer", cond := ["Enforcement Officer is present during testing"], refs := [⟨UsLaw.Cfr.T40.«s204.57-5», "a", some 0⟩], quote := "may be given directly to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "c", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit final report to Administrator within five days", when := "within five days after completing batch", refs := [⟨UsLaw.Cfr.T40.«s204.54», "", none⟩], quote := "submit to the Administrator a final" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "c/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "c/3/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "c/3/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "c/3/iii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "c/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-5», "d", some 17⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "address forwarded information to Director, Noise Enforcement Division", refs := [⟨UsLaw.Cfr.T40.«s204.57-5», "", none⟩], quote := "forwarded to the Administrator pursuant to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s204_57_6 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.57-6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-6», "a", some 0⟩, rules := [{ kind := .definition, who := "failing compressor", what := "compressor whose measured sound level exceeds standard", refs := [⟨UsLaw.Cfr.T40.«s204.52», "", none⟩], quote := "failing compressor is one whose measured" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-6», "b", some 1⟩, rules := [{ kind := .effect, who := "batch", what := "be accepted or rejected based on failing compressors", refs := [⟨UsLaw.Cfr.T40.«s204.57-2», "", none⟩], quote := "batch from which a batch sample" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-6», "c", some 2⟩, rules := [{ kind := .effect, who := "batch acceptance or rejection", what := "occurs upon decision on last required compressor", refs := [⟨UsLaw.Cfr.T40.«s204.57-6», "b", some 1⟩], quote := "takes place when a decision is" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s204_57_7 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.57-7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-7», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "continue inspecting consecutive batches until sequence decided", refs := [⟨UsLaw.Cfr.T40.«s204.57-2», "", none⟩], quote := "continue to inspect consecutive batches until" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-7», "b", some 1⟩, rules := [{ kind := .effect, who := "batch sequence decision", what := "occurs upon decision on last required compressor", refs := [⟨UsLaw.Cfr.T40.«s204.57-7», "a", some 0⟩], quote := "takes places when the decision is" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-7», "c", some 2⟩, rules := [{ kind := .exemption, who := "manufacturer", what := "not perform additional testing on subsequent batches", cond := ["batch sequence is accepted"], refs := [⟨UsLaw.Cfr.T40.«s204.57-7», "a", some 0⟩], quote := "not be required to perform any" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-7», "d", some 3⟩, rules := [{ kind := .power, who := "Administrator", what := "terminate testing earlier upon manufacturer cessation of distribution", refs := [⟨UsLaw.Cfr.T40.«s204.57-7», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s204.57-9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s204.57-9», "a/2", some 5⟩], quote := "terminate testing earlier than required in" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s204_57_8 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.57-8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-8», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "require testing of compressors prior to distribution", cond := ["batch sequence is rejected"], refs := [⟨UsLaw.Cfr.T40.«s204.57-7», "b", some 1⟩], quote := "require that any or all compressors" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-8», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify manufacturer in writing of continued testing intent", refs := [⟨UsLaw.Cfr.T40.«s204.57-8», "a", some 0⟩], quote := "notify the manufacturer in writing of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-8», "c", some 2⟩, rules := [{ kind := .right, who := "manufacturer", what := "request hearing on selective enforcement audit and order", refs := [⟨UsLaw.Cfr.T40.«s204.57-7», "", none⟩, ⟨UsLaw.Cfr.T40.«s204.57-8», "a", some 0⟩], quote := "may request a hearing on the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-8», "d", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "distribute into commerce tested compressor demonstrating conformance", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-8», "e", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly distribute noncompliant compressor into commerce", quote := "knowing distribution into commerce of a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s204_57_9 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.57-9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-9», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "permit cessation of continued testing", when := "manufacturer takes required actions", refs := [⟨UsLaw.Cfr.T40.«s204.57-8», "", none⟩, ⟨UsLaw.Cfr.T40.«s204.57-9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s204.57-9», "a/2", some 5⟩], quote := "permit the cessation of continued testing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit written noncompliance report to Administrator", refs := [⟨UsLaw.Cfr.T40.«s204.55-2», "", none⟩, ⟨UsLaw.Cfr.T40.«s204.55-3», "", none⟩], quote := "Submit a written report to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-9», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-9», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-9», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-9», "a/2", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate specified compressor has passed retest", refs := [⟨UsLaw.Cfr.T40.«s204.57», "", none⟩], quote := "Demonstrates that the specified compressor category" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-9», "a/3", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "begin retesting upon report submission and cease testing", refs := [⟨UsLaw.Cfr.T40.«s204.57-9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s204.57-9», "a/2", some 5⟩], quote := "begin testing under paragraph (a)(2) of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-9», "a/4", some 7⟩, rules := [{ kind := .power, who := "Administrator", what := "permit cessation of testing for nonconforming category subgroup", cond := ["subgroup does not exhibit cause of nonconformity"], refs := [⟨UsLaw.Cfr.T40.«s204.57-8», "", none⟩, ⟨UsLaw.Cfr.T40.«s204.57-9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s204.57-9», "a/2", some 5⟩], quote := "permit the cessation of continued testing under" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-9», "b", some 8⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "not distribute failing compressor until repaired and retested", refs := [⟨UsLaw.Cfr.T40.«s204.57», "", none⟩], quote := "may not be distributed in commerce" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.57-9», "c", some 9⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "not distribute compressors of rejected batch", exc := ["demonstrated conforming or tested and conforming"], refs := [⟨UsLaw.Cfr.T40.«s204.57-9», "", none⟩], quote := "No compressors of a rejected batch" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s62_5101 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5101»,
+noncomputable def c_s204_58_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.58-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5101», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5101», "a/1", some 1⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Olin Corporation, Baltimore City, Maryland", scope := "Baltimore City, MD", quote := "Olin Corporation, Baltimore City, Maryland." }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s204.58-1», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include noise emissions warranty statement in purchaser materials", refs := [⟨UsLaw.Cfr.T40.«s204.58-1», "", none⟩], quote := "manufacturer shall include in the owner's" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.58-1», "b", some 1⟩, rules := [] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s62_5102 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5102»,
+noncomputable def c_s204_58_2 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.58-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5102», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5102», "a/1", some 1⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Westvaco Fine Papers Divisions, Luke, Maryland", scope := "Luke, MD", quote := "Westvaco Fine Papers Divisions, Luke," }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T40.«s204.58-2», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "develop list of acts constituting tampering", refs := [⟨UsLaw.Cfr.T40.«s204.58-2», "", none⟩], quote := "manufacturer shall develop a list of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.58-2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.58-2», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include tampering prohibition statement in owner manual", refs := [⟨UsLaw.Cfr.T40.«s204.58-2», "", none⟩], quote := "include in the owner's manual the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.58-2», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include tampering list following required statement", refs := [⟨UsLaw.Cfr.T40.«s204.58-2», "a", some 0⟩], quote := "shall include the list developed under" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.58-2», "c", some 4⟩, rules := [{ kind := .effect, who := "act on tampering list", what := "be presumed tampering unless no sound increase resulted", refs := [⟨UsLaw.Cfr.T40.«s204.52», "", none⟩, ⟨UsLaw.Cfr.T40.«s204.58-2», "a", some 0⟩], quote := "presumed to constitute tampering; however, in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.58-2», "d", some 5⟩, rules := [{ kind := .effect, who := "section provisions", what := "not preclude State or local tampering prohibitions", refs := [⟨UsLaw.Cfr.T40.«s204.58-2», "", none⟩], quote := "not intended to preclude any State" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s62_5103 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5103»,
+noncomputable def c_s204_58_3 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.58-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5103», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5103», "a/1", some 1⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Eastalco Aluminum Plant, Frederick, Maryland", scope := "Frederick, MD", quote := "Eastalco Aluminum Plant, Frederick, Maryland." }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T40.«s204.58-3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide written maintenance, use, and repair instructions", refs := [⟨UsLaw.Cfr.T40.«s204.58-3», "", none⟩], quote := "provide to the ultimate purchaser of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.58-3», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "manufacturer", what := "inform purchasers and mechanics to minimize noise degradation", refs := [⟨UsLaw.Cfr.T40.«s204.58-3», "a/1", some 1⟩], quote := "purpose of the instructions is to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.58-3», "a/3", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make public performance specifications if restricting replacement equipment", refs := [⟨UsLaw.Cfr.T40.«s204.58-3», "a/1", some 1⟩], quote := "Manufacturers who so restrict replacement equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.58-3», "b", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide maintenance log book with performance schedule", refs := [⟨UsLaw.Cfr.T40.«s204.58-3», "", none⟩], quote := "manufacturer shall provide a record or" }] }],
+    worded := [some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s62_5110 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5110»,
+noncomputable def c_s204_59 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s204.59»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5110», "a", some 0⟩, rules := [{ kind := .procedure, who := "Maryland Department of the Environment", what := "submitted 111(d)/129 plan for MWCs with unit capacity > 250 TPD", when := "December 4, 1997", quote := "111(d)/129 plan for municipal waste" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5110», "b", some 1⟩, rules := [{ kind := .procedure, who := "Maryland", what := "submitted revised State plan (Phase II) and related COMAR amendments", when := "October 24, 2007", quote := "Maryland submitted a revised State plan" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5110», "c", some 2⟩, rules := [{ kind := .procedure, who := "Maryland", what := "submitted revised State Plan and related COMAR 26.11.08.08 amendments", when := "May 10, 2016", quote := "Maryland submitted a revised State Plan" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s204.59», "a", some 0⟩, rules := [{ kind := .power, who := "the Administrator", what := "issue order to recall and repair or modify non-complying compressor", quote := "Administrator may issue an order" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.59», "b", some 1⟩, rules := [{ kind := .duty, who := "the Administrator", what := "base recall order upon determination compressors do not conform", refs := [⟨UsLaw.Cfr.T40.«s204.59», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s204.59», "b/2", some 3⟩], quote := "shall be based upon a determination" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.59», "b/1", some 2⟩, rules := [{ kind := .permission, who := "the Administrator", what := "base determination on technical analysis of noise emission characteristics", quote := "A technical analysis of the noise" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.59», "b/2", some 3⟩, rules := [{ kind := .permission, who := "the Administrator", what := "base determination on any other relevant information, including test data", quote := "Any other relevant information, including" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.59», "c", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "measure noise emissions by § 204.54 test or correlating test", refs := [⟨UsLaw.Cfr.T40.«s204.54», "", none⟩], quote := "noise emissions may be measured by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.59», "d", some 5⟩, rules := [{ kind := .prohibition, who := "the Administrator", what := "issue recall order without notice and hearing under 5 U.S.C. 554", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩], quote := "Any such order shall be issued" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.59», "e", some 6⟩, rules := [{ kind := .duty, who := "the manufacturer", what := "bear all costs associated with recall and repair or modification", quote := "All costs, including labor and parts," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s204.59», "f", some 7⟩, rules := [{ kind := .effect, who := "the section", what := "not limit discretion of Administrator to take other authorized actions", quote := "This section shall not limit the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s205_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.1», "", none⟩, rules := [{ kind := .effect, who := "the provisions of this subpart", what := "apply to regulated products manufactured after effective date", quote := "provisions of this subpart are applicable" }] }],
+    worded := [none] }
+
+noncomputable def c_s205_150 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.150», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to post-1982 new product motorcycles", exc := ["otherwise provided in regulations"], when := "1983 and subsequent model years", quote := "provisions of this subpart apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.150», "b", some 1⟩, rules := [{ kind := .exemption, who := "electric or battery-powered motorcycles", what := "exempt from provisions of subpart", quote := "do not apply to electric or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.150», "c", some 2⟩, rules := [{ kind := .exemption, who := "competition motorcycles", what := "exempt from provisions of subpart", exc := ["as provided in § 205.158"], refs := [⟨UsLaw.Cfr.T40.«s205.151», "a/3", some 13⟩, ⟨UsLaw.Cfr.T40.«s205.158», "", none⟩], quote := "do not apply to competition motorcycles" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s62_5111 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5111»,
+noncomputable def c_s205_151 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.151»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5111», "", none⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing MWC facilities with unit capacity > 250 TPD", amt := "> 250 TPD", quote := "applies to all existing MWC facilities" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Motorcycle", what := "motor vehicle with two or three wheels meeting criteria", refs := [⟨UsLaw.Cfr.T40.«s205.151», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s205.151», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s205.151», "a/1/iii", some 4⟩], quote := "Motorcycle means any motor vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/2", some 5⟩, rules := [{ kind := .definition, who := "Street motorcycle", what := "motorcycle satisfying speed/equipment or low displacement criteria", refs := [⟨UsLaw.Cfr.T40.«s205.151», "a/2/i", some 6⟩, ⟨UsLaw.Cfr.T40.«s205.151», "a/2/ii", some 9⟩], quote := "Street motorcycle means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/2/i/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/2/i/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/2/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/2/ii/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/2/ii/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/2/ii/C", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/3", some 13⟩, rules := [{ kind := .definition, who := "Competition motorcycle", what := "motorcycle designed and marketed solely for closed course competition", quote := "Competition motorcycle means any motorcycle" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/4", some 14⟩, rules := [{ kind := .definition, who := "Off-road motorcycle", what := "motorcycle not a street or competition motorcycle", refs := [⟨UsLaw.Cfr.T40.«s205.151», "a/2", some 5⟩, ⟨UsLaw.Cfr.T40.«s205.151», "a/3", some 13⟩], quote := "Off-road motorcycle means any motorcycle" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/5", some 15⟩, rules := [{ kind := .definition, who := "Acceleration test procedure", what := "measurement methodologies specified in Appendix I", quote := "Acceleration test procedure means the measurement" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/6", some 16⟩, rules := [{ kind := .definition, who := "Acceptable quality level (AQL)", what := "maximum allowable average percentage failing sampling inspection", quote := "Acceptable quality level (AQL) means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/7", some 17⟩, rules := [{ kind := .definition, who := "Acoustical Assurance Period (AAP)", what := "period after sale during which vehicle must comply", quote := "Acoustical Assurance Period (AAP) means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/8", some 18⟩, rules := [{ kind := .definition, who := "Advertised Engine Displacement", what := "rounded off volumetric engine capacity for marketing", quote := "Advertised Engine Displacement means the rounded" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/9", some 19⟩, rules := [{ kind := .definition, who := "Category", what := "configurations identical in § 205.157-2 parameters", refs := [⟨UsLaw.Cfr.T40.«s205.157-2», "", none⟩], quote := "Category means a group of vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/10", some 20⟩, rules := [{ kind := .definition, who := "Class", what := "vehicles identical in § 205.155 parameters", refs := [⟨UsLaw.Cfr.T40.«s205.155», "", none⟩], quote := "Class means a group of vehicles" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/11", some 21⟩, rules := [{ kind := .definition, who := "Closed course competition event", what := "organized competition covering enclosed or confined route", quote := "Closed course competition event means any" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/12", some 22⟩, rules := [{ kind := .definition, who := "Closing rpm", what := "engine speed in Figure 2 of Appendix I", quote := "Closing rpm means the engine speed" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/13", some 23⟩, rules := [{ kind := .definition, who := "Configuration", what := "classification unit identical in § 205.157-3 parameters", refs := [⟨UsLaw.Cfr.T40.«s205.157-3», "", none⟩], quote := "Configuration means the basic classification" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/14", some 24⟩, rules := [{ kind := .definition, who := "Engine displacement", what := "volumetric engine capacity as defined in § 205.153", refs := [⟨UsLaw.Cfr.T40.«s205.153», "", none⟩], quote := "Engine displacement means volumetric engine capacity" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/15", some 25⟩, rules := [{ kind := .definition, who := "Exhaust system", what := "components providing enclosed flow of exhaust gas", quote := "Exhaust system means the combination of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/16", some 26⟩, rules := [{ kind := .definition, who := "Failing vehicle", what := "vehicle whose noise exceeds applicable standard", quote := "Failing vehicle means a vehicle whose" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/17", some 27⟩, rules := [{ kind := .definition, who := "Maximum rated RPM", what := "engine speed developing peak net brake power", quote := "Maximum rated RPM means the engine" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/18", some 28⟩, rules := [{ kind := .definition, who := "Model specific code", what := "designation identifying manufacturer, class, and displacement", refs := [⟨UsLaw.Cfr.T40.«s205.158», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.169», "", none⟩], quote := "Model specific code means the designation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/19", some 29⟩, rules := [{ kind := .definition, who := "Model year", what := "manufacturer annual production period or calendar year", quote := "Model year means the manufacturer's annual" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/20", some 30⟩, rules := [{ kind := .definition, who := "Motorcycle noise level", what := "A-weighted noise level measured by acceleration procedure", refs := [⟨UsLaw.Cfr.T40.«s205.151», "a/5", some 15⟩], quote := "Motorcycle noise level means the A-weighted" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/21", some 31⟩, rules := [{ kind := .definition, who := "Noise control system", what := "part, component, or system controlling noise", quote := "Noise control system means any vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/22", some 32⟩, rules := [{ kind := .definition, who := "Noise emission standard", what := "noise levels in § 205.152 or § 205.166", refs := [⟨UsLaw.Cfr.T40.«s205.152», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.166», "", none⟩], quote := "Noise emission standard means the noise" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/23", some 33⟩, rules := [{ kind := .definition, who := "Noise emission test", what := "test conducted under methodology specified in subpart", quote := "Noise emission test means a test" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/24", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/25", some 35⟩, rules := [{ kind := .definition, who := "Serial number", what := "identification number assigned to specific production unit", quote := "Serial number means the identification number" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/26", some 36⟩, rules := [{ kind := .definition, who := "Tampering", what := "unauthorized removal, rendering inoperative, or subsequent use", quote := "Tampering means the removal or rendering" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/27", some 37⟩, rules := [{ kind := .definition, who := "Test vehicle", what := "vehicle in Selective Enforcement Audit test sample", quote := "Test vehicle means a vehicle in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/28", some 38⟩, rules := [{ kind := .definition, who := "Tractor", what := "two or three wheeled agricultural or plowing vehicle", quote := "Tractor means for the purposes of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/29", some 39⟩, rules := [{ kind := .definition, who := "Vehicle", what := "any motorcycle regulated pursuant to this subpart", quote := "Vehicle means any motorcycle regulated pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.151», "a/30", some 40⟩, rules := [{ kind := .definition, who := "Warranty", what := "warranty required by section 6(d)(1) of Act", quote := "Warranty means the warranty required by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
+
+noncomputable def c_s205_152 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.152»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "a/1/i", some 2⟩, rules := [{ kind := .prohibition, who := "street motorcycles", what := "not exceed noise levels of 83 or 80 dB", refs := [⟨UsLaw.Cfr.T40.«s205.152», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "a/1/ii", some 3⟩, rules := [{ kind := .prohibition, who := "moped-type street motorcycles", what := "not produce noise emissions exceeding 70 dB", refs := [⟨UsLaw.Cfr.T40.«s205.152», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "a/2/i", some 5⟩, rules := [{ kind := .prohibition, who := "off-road motorcycles 170 cc or lower", what := "not exceed noise levels of 83 or 80 dB", refs := [⟨UsLaw.Cfr.T40.«s205.152», "a/2", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "a/2/ii", some 6⟩, rules := [{ kind := .prohibition, who := "off-road motorcycles over 170 cc", what := "not exceed noise levels of 86 or 82 dB", refs := [⟨UsLaw.Cfr.T40.«s205.152», "a/2", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "a/3", some 7⟩, rules := [{ kind := .duty, who := "street motorcycles", what := "be designed, built, and equipped to comply for AAP", refs := [⟨UsLaw.Cfr.T40.«s205.152», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "a/4", some 8⟩, rules := [{ kind := .duty, who := "off-road motorcycles", what := "be designed, built, and equipped to comply for AAP", refs := [⟨UsLaw.Cfr.T40.«s205.152», "a/2", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "a/5", some 9⟩, rules := [{ kind := .duty, who := "all products", what := "comply with standards at time of sale", refs := [⟨UsLaw.Cfr.T40.«s205.152», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.152», "a/2", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "b/1", some 11⟩, rules := [{ kind := .procedure, who := "noise emissions", what := "measure per Appendix I-1 for specified motorcycles", refs := [⟨UsLaw.Cfr.T40.«s205.152», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "b/2", some 12⟩, rules := [{ kind := .procedure, who := "noise emissions", what := "measure per Appendix I-2 for moped-type street motorcycles", refs := [⟨UsLaw.Cfr.T40.«s205.152», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "c/1", some 14⟩, rules := [{ kind := .prohibition, who := "street motorcycles over 170 cc", what := "not exceed noise levels of 73 or 71 dB", when := "procured by Federal government after specified dates", refs := [⟨UsLaw.Cfr.T40.«s205.152», "c", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "c/2", some 15⟩, rules := [{ kind := .prohibition, who := "off-road motorcycles over 170 cc", what := "not exceed noise level of 75 dB", when := "procured by Federal government after January 1, 1982", refs := [⟨UsLaw.Cfr.T40.«s205.152», "c", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "c/3", some 16⟩, rules := [{ kind := .prohibition, who := "specified motorcycles 170 cc or lower", what := "not exceed noise level of 71 dB", when := "procured by Federal government after January 1, 1982", refs := [⟨UsLaw.Cfr.T40.«s205.152», "c", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.152», "c/4", some 17⟩, rules := [{ kind := .prohibition, who := "moped-type street motorcycles", what := "not exceed noise level of 60 dB", when := "procured by Federal government after January 1, 1982", refs := [⟨UsLaw.Cfr.T40.«s205.152», "c", some 13⟩], quote := "" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s205_153 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.153»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.153», "a", some 0⟩, rules := [{ kind := .duty, who := "engine displacement", what := "calculate using nominal engine values rounded per ASTM E 29-67", quote := "Engine displacement must be calculated" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.153», "b", some 1⟩, rules := [{ kind := .definition, who := "rotary engine displacement", what := "maximum chamber volume minus minimum chamber volume times 3 times rotors", quote := "displacement means the maximum volume" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s205_154 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.154»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.154», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "approve alternative test procedures correlating with prescribed procedure", quote := "The Administrator may approve applications" }] }],
     worded := [none] }
 
-noncomputable def c_s62_5112 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5112»,
+noncomputable def c_s205_155 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.155»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5112», "a", some 0⟩, rules := [{ kind := .effect, who := "111(d)/129 plan", what := "effective June 22, 1999", when := "June 22, 1999", quote := "effective date of the 111(d)/129 plan" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5112», "b", some 1⟩, rules := [{ kind := .effect, who := "plan revision (Phase II)", what := "effective June 9, 2008", when := "June 9, 2008", quote := "plan revision (Phase II) is effective" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5112», "c", some 2⟩, rules := [{ kind := .effect, who := "plan revision", what := "effective July 30, 2018", when := "July 30, 2018", quote := "The plan revision is effective July" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s205.155», "a", some 0⟩, rules := [{ kind := .duty, who := "motorcycles", what := "be grouped into classes by specified parameters", quote := "Motorcycles must be grouped into classes" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.155», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.155», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.155», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.155», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.155», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.155», "a/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.155», "a/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.155», "a/3/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.155», "a/3/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.155», "a/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.155», "a/4/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.155», "a/4/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.155», "a/4/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.155», "a/4/iv", some 14⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s205_157_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.157-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer of vehicles", what := "label vehicles in accordance with § 205.158", exc := ["exempted in accordance with Subpart A, § 205.5"], refs := [⟨UsLaw.Cfr.T40.«s205.5», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.158», "", none⟩], quote := "Shall be labeled in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer of vehicles", what := "ensure each vehicle conforms to applicable noise standard", exc := ["exempted in accordance with Subpart A, § 205.5"], refs := [⟨UsLaw.Cfr.T40.«s205.5», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.152», "", none⟩], quote := "Must ensure that each vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-1», "b", some 3⟩, rules := [{ kind := .effect, who := "paragraph (a) requirements", what := "apply to new vehicles at state of completeness for distribution", refs := [⟨UsLaw.Cfr.T40.«s205.157-1», "a", some 0⟩], quote := "The requirements of paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-1», "c", some 4⟩, rules := [{ kind := .exemption, who := "subsequent manufacturers", what := "need not fulfill labeling requirements if prior manufacturer complied", refs := [⟨UsLaw.Cfr.T40.«s205.157-1», "a/1", some 1⟩], quote := "need not fulfill the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-1», "d", some 5⟩, rules := [{ kind := .duty, who := "manufacturer conducting product verification testing", what := "satisfy all other applicable subpart provisions", quote := "must satisfy all other provisions" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s205_157_2 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.157-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "first manufacturer", what := "verify vehicle configurations prior to distribution in commerce", quote := "first manufacturer of such vehicle must" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "a/3", some 3⟩, rules := [{ kind := .power, who := "Administrator", what := "require manufacturer to ship test vehicles to EPA test facility", refs := [⟨UsLaw.Cfr.T40.«s205.157-2», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "vehicle configuration testing", what := "test vehicle selected per § 205.160-2 per § 205.160-4", refs := [⟨UsLaw.Cfr.T40.«s205.160-2», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.160-4», "", none⟩], quote := "Testing in accordance with § 205.160-4" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "b/2", some 6⟩, rules := [{ kind := .duty, who := "test vehicle", what := "comply with applicable standard when tested per § 205.160-4", refs := [⟨UsLaw.Cfr.T40.«s205.160-4», "", none⟩], quote := "Compliance of the test vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "c/1", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "elect to verify configuration based on representative testing", refs := [⟨UsLaw.Cfr.T40.«s205.157-2», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s205.157-2», "c/1/i", some 9⟩, ⟨UsLaw.Cfr.T40.«s205.157-2», "c/1/ii", some 13⟩, ⟨UsLaw.Cfr.T40.«s205.157-2», "c/1/iii", some 14⟩, ⟨UsLaw.Cfr.T40.«s205.157-2», "c/1/iv", some 15⟩], quote := "manufacturer may elect to verify" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "c/1/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "c/1/i/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "c/1/i/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "c/1/i/C", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "c/1/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "c/1/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "c/1/iv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "c/2", some 16⟩, rules := [{ kind := .effect, who := "configurations in category", what := "considered represented by tested vehicle", cond := ["requirements of paragraph (c)(1) complied with"], refs := [⟨UsLaw.Cfr.T40.«s205.157-2», "c/1", some 8⟩], quote := "considered represented by the tested" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "c/3", some 17⟩, rules := [{ kind := .effect, who := "configurations with sound levels not exceeding tested vehicle", what := "considered represented by tested vehicle", refs := [⟨UsLaw.Cfr.T40.«s205.157-2», "c/1", some 8⟩, ⟨UsLaw.Cfr.T40.«s205.157-2», "b/1", some 5⟩], quote := "considered to be represented by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "d", some 18⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use representative testing for all or part of product line", refs := [⟨UsLaw.Cfr.T40.«s205.157-2», "c", some 7⟩], quote := "manufacturer may elect for purposes" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "e", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "e/1", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "select new test vehicle to verify represented configurations", cond := ["test vehicle is not compliant in representative testing"], refs := [⟨UsLaw.Cfr.T40.«s205.157-2», "c", some 7⟩], quote := "new test vehicle from another" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-2», "e/2", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "modify test vehicle and all same-configuration production vehicles", cond := ["test vehicle is not compliant"], quote := "Modify the test vehicle and" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s205_157_3 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.157-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-3», "a", some 0⟩, rules := [{ kind := .effect, who := "vehicle configuration", what := "determined by each combination of specified parameters", refs := [⟨UsLaw.Cfr.T40.«s205.157-2», "", none⟩], quote := "A separate vehicle configuration shall" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-3», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-3», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-3», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-3», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-3», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.157-3», "b", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s205_158 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.158»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.158», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "affix specified label to vehicles at time of manufacture", refs := [⟨UsLaw.Cfr.T40.«s205.158», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s205.158», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s205.158», "a/4", some 4⟩], quote := "must, at the time of manufacture, affix" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.158», "a/2", some 2⟩, rules := [{ kind := .duty, who := "label", what := "be plastic or metal and permanently attached in visible position", quote := "label must be plastic or metal" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.158», "a/3", some 3⟩, rules := [{ kind := .duty, who := "label", what := "be affixed so it cannot be removed without defacing", quote := "label cannot be removed without destroying" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.158», "a/4", some 4⟩, rules := [{ kind := .duty, who := "label", what := "be lettered in English contrasting block letters and numerals", quote := "label must be lettered in the English" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.158», "a/5", some 5⟩, rules := [{ kind := .duty, who := "label", what := "contain specified heading and text statement", refs := [⟨UsLaw.Cfr.T40.«s205.158», "a/5/i", some 6⟩, ⟨UsLaw.Cfr.T40.«s205.158», "a/5/ii", some 7⟩], quote := "label must contain the following information" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.158», "a/5/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.158», "a/5/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.158», "a/6", some 8⟩, rules := [{ kind := .effect, who := "model specific code", what := "limited to ten spaces allocated to abbreviation, class, displacement", refs := [⟨UsLaw.Cfr.T40.«s205.158», "a/7", some 9⟩], quote := "model specific code is limited to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.158», "a/7", some 9⟩, rules := [{ kind := .duty, who := "motorcycle manufacturers", what := "use specified abbreviations in model specific code", quote := "All motorcycle manufacturers shall use" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.158», "a/8", some 10⟩, rules := [{ kind := .duty, who := "moped manufacturers", what := "use specified abbreviations in model specific code", quote := "Moped manufacturers only shall use" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.158», "a/9", some 11⟩, rules := [{ kind := .duty, who := "Administrator", what := "assign new manufacturer 3-letter abbreviation when known", quote := "Administrator will assign him a 3-letter" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.158», "b", some 12⟩, rules := [{ kind := .duty, who := "vehicle manufactured solely for export", what := "be labeled with statement \"For Export Only\"", refs := [⟨UsLaw.Cfr.T40.«s205.158», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s205.158», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s205.158», "a/4", some 4⟩], quote := "must be clearly labeled in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.158», "c", some 13⟩, rules := [{ kind := .duty, who := "competition motorcycle", what := "be labeled with statement indicating closed course competition use", refs := [⟨UsLaw.Cfr.T40.«s205.158», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.158», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s205.158», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s205.158», "a/4", some 4⟩, ⟨UsLaw.Cfr.T40.«s205.151», "a/3", some 13⟩], quote := "shall be labeled in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.158», "d", some 14⟩, rules := [{ kind := .permission, who := "manufacturers", what := "consolidate required labeling with other government labeling requirements", refs := [⟨UsLaw.Cfr.T40.«s205.158», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s205.158», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s205.158», "a/4", some 4⟩], quote := "permissible for manufacturers to meet the" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s205_159 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.159»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.159», "a/1", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "require submission of vehicles to determine conformity", quote := "Administrator may require that vehicles" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.159», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make available required instrumentation and equipment for testing", cond := ["Administrator conducts testing at manufacturer's facility"], quote := "manufacturer shall make available instrumentation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.159», "a/3", some 3⟩, rules := [{ kind := .right, who := "manufacturer", what := "observe Administrator tests, copy data, and inspect vehicles", quote := "manufacturer may observe tests conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.159», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "give written notice of determination that test facility is noncompliant", refs := [⟨UsLaw.Cfr.T40.«s205.154», "", none⟩], quote := "Administrator will give notice to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.159», "b/2", some 6⟩, rules := [{ kind := .right, who := "manufacturer", what := "request hearing within 15 days on facility compliance", when := "within 15 days after notice receipt", refs := [⟨UsLaw.Cfr.T40.«s205.159», "b/1", some 5⟩], quote := "manufacturer may, at any time" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.159», "b/3", some 7⟩, rules := [{ kind := .effect, who := "test facility data", what := "unacceptable for subpart purposes after noncompliance notice takes effect", refs := [⟨UsLaw.Cfr.T40.«s205.159», "b/1", some 5⟩], quote := "no data thereafter derived from that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.159», "b/4", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "request reconsideration of facility disqualification based on changes", refs := [⟨UsLaw.Cfr.T40.«s205.159», "b/1", some 5⟩], quote := "manufacturer may request in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.159», "b/5", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify manufacturer of requalification determination within 10 working days", when := "within 10 working days after request receipt", refs := [⟨UsLaw.Cfr.T40.«s205.159», "b/4", some 8⟩], quote := "Administrator will notify the manufacturer" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.159», "c", some 10⟩, rules := [{ kind := .duty, who := "Administrator", what := "assume reasonable vehicle shipment costs", exc := ["exceptions in paragraphs (c)(1) through (c)(5) apply"], refs := [⟨UsLaw.Cfr.T40.«s205.159», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.159», "c/1", some 11⟩, ⟨UsLaw.Cfr.T40.«s205.159», "c/2", some 12⟩, ⟨UsLaw.Cfr.T40.«s205.159», "c/3", some 13⟩, ⟨UsLaw.Cfr.T40.«s205.159», "c/4", some 14⟩, ⟨UsLaw.Cfr.T40.«s205.159», "c/5", some 15⟩], quote := "Administrator will assume all reasonable costs" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.159», "c/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.159», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.159», "c/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.159», "c/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.159», "c/5", some 15⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s205_160_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.160-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-1», "a", some 0⟩, rules := [{ kind := .procedure, who := "Administrator", what := "request testing by test request to manufacturer", refs := [⟨UsLaw.Cfr.T40.«s205.160», "", none⟩], quote := "request all testing under § 205.160" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-1», "b", some 1⟩, rules := [{ kind := .procedure, who := "Assistant Administrator for Enforcement", what := "sign test request or delegate to designee", quote := "signed by the Assistant Administrator for Enforcement" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-1», "c", some 2⟩, rules := [{ kind := .procedure, who := "test request", what := "specify vehicle details, facility, and timing", quote := "specify the vehicle category, configuration or configuration" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-1», "d/1", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "notify Administrator of low volume production", cond := ["yearly production projected under 50 vehicles"], when := "within 5 days of receipt", amt := "50 vehicles, 5 days", refs := [⟨UsLaw.Cfr.T40.«s205.160-1», "d/1", some 4⟩], quote := "notify the Administrator of such low volume" },
+        { kind := .duty, who := "Administrator", what := "provide revised test request specifying testing plan", cond := ["manufacturer gives low volume notice"], refs := [⟨UsLaw.Cfr.T40.«s205.160-1», "d/1", some 4⟩], quote := "provide a revised test request specifying" },
+        { kind := .duty, who := "manufacturer", what := "select and test sample under revised request", when := "upon receipt of revised test request", refs := [⟨UsLaw.Cfr.T40.«s205.160-1», "d/1", some 4⟩], quote := "select and test a sample of vehicles" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-1», "d/2", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "select and test sample under test request", cond := ["manufacturer produces 50 or more vehicles"], when := "upon receipt of test request", amt := "50 vehicles", refs := [⟨UsLaw.Cfr.T40.«s205.160-1», "d/2", some 5⟩], quote := "select and test a sample of vehicles" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-1», "e/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "initiate testing within specified time period", exc := ["conditions beyond control prevent testing"], refs := [⟨UsLaw.Cfr.T40.«s205.160-1», "e/1", some 7⟩], quote := "must be initiated within the time period" },
+        { kind := .duty, who := "manufacturer", what := "record conditions preventing testing", cond := ["initiation delayed for beyond-control conditions"], refs := [⟨UsLaw.Cfr.T40.«s205.160-1», "e/1", some 7⟩], quote := "record the conditions for this period" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-1», "e/2", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "complete noise testing on ten vehicles daily", exc := ["Administrator provides otherwise", "conditions limit testing"], amt := "10 vehicles per day", refs := [⟨UsLaw.Cfr.T40.«s205.160-1», "e/2", some 8⟩], quote := "complete noise emission testing on a minimum" },
+        { kind := .duty, who := "manufacturer", what := "record ambient test site weather conditions", cond := ["conditions permit testing fewer than ten"], amt := "10 vehicles", refs := [⟨UsLaw.Cfr.T40.«s205.160-1», "e/2", some 8⟩], quote := "weather conditions for that period must be" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-1», "e/3", some 9⟩, rules := [{ kind := .right, who := "manufacturer", what := "use 24 hours to ship sample vehicles", cond := ["facility not at or near plant"], amt := "24 hours", refs := [⟨UsLaw.Cfr.T40.«s205.160-1», "e/3", some 9⟩], quote := "allowed 24 hours to ship vehicles" },
+        { kind := .power, who := "Administrator", what := "approve more shipping time upon justified request", refs := [⟨UsLaw.Cfr.T40.«s205.160-1», "e/3", some 9⟩], quote := "approve more time based upon a request" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-1», "f", some 10⟩, rules := [{ kind := .power, who := "Administrator", what := "order manufacturer cease vehicle distribution in commerce", cond := ["manufacturer refuses compliance"], refs := [⟨UsLaw.Cfr.T40.«s205.160-1», "f/1", some 11⟩, ⟨UsLaw.Cfr.T40.«s205.160-1», "f/2", some 12⟩], quote := "issue an order to the manufacturer to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-1», "f/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-1», "f/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-1», "g", some 13⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "issue cease distribution order", cond := ["refusal caused by uncontrollable conditions"], refs := [⟨UsLaw.Cfr.T40.«s205.160-1», "f", some 10⟩], quote := "order will not be issued under paragraph" },
+        { kind := .duty, who := "manufacturer", what := "bear burden of establishing uncontrollable conditions", refs := [⟨UsLaw.Cfr.T40.«s205.160-1», "g", some 13⟩], quote := "bear the burden of establishing the presence" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-1», "h", some 14⟩, rules := [{ kind := .procedure, who := "Administrator", what := "issue cease distribution order only after hearing", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩], quote := "issued only after a notice and opportunity" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s205_160_2 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.160-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-2», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "select sample vehicles consecutively as produced", refs := [⟨UsLaw.Cfr.T40.«s205.160-2», "a", some 0⟩], quote := "selected consecutively as they are produced" },
+        { kind := .prohibition, who := "manufacturer", what := "prepare or modify test vehicle before test", exc := ["prescribed", "subpart allows", "Administrator approves"], refs := [⟨UsLaw.Cfr.T40.«s205.160-2», "a", some 0⟩], quote := "must not be prepared, tested, modified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-2», "a/1", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "install test equipment having no noise effect", refs := [⟨UsLaw.Cfr.T40.«s205.160-2», "a/1", some 1⟩], quote := "Equipment or fixtures necessary to conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-2», "a/2", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "perform necessary maintenance on vehicle malfunction", refs := [⟨UsLaw.Cfr.T40.«s205.160-2», "a/2", some 2⟩], quote := "may perform the maintenance that is necessary" },
+        { kind := .duty, who := "manufacturer", what := "document and report malfunction maintenance in SEA", refs := [⟨UsLaw.Cfr.T40.«s205.160-2», "a/2", some 2⟩], quote := "documented and reported in the SEA report" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-2», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "use nonstandard quality control or assembly procedures", exc := ["normally used", "subpart allows", "Administrator approves"], refs := [⟨UsLaw.Cfr.T40.«s205.160-2», "a/3", some 3⟩], quote := "No quality control, quality assurance testing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-2», "a/4", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "replace vehicle unable to complete noise tests", refs := [⟨UsLaw.Cfr.T40.«s205.160-2», "a/4", some 4⟩], quote := "manufacturer may replace the vehicle" },
+        { kind := .duty, who := "manufacturer", what := "report vehicle replacement in SEA report", refs := [⟨UsLaw.Cfr.T40.«s205.160-2», "a/4", some 4⟩], quote := "replacement must be reported in the SEA" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-2», "b", some 5⟩, rules := [{ kind := .effect, who := "Acceptable Quality Level", what := "set Acceptable Quality Level at 10 percent", amt := "10 percent", refs := [⟨UsLaw.Cfr.T40.«s205.160-2», "b", some 5⟩], quote := "Acceptable Quality Level (AQL) is 10" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-2», "c", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assemble test vehicles using normal production process", refs := [⟨UsLaw.Cfr.T40.«s205.160-2», "c", some 6⟩], quote := "assembled by the manufacturer for distribution in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-2», "d", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "initiate testing with next scheduled production vehicles", exc := ["test request indicates otherwise"], refs := [⟨UsLaw.Cfr.T40.«s205.160-2», "d", some 7⟩], quote := "initiate testing with the vehicles of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-2», "e", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "keep sample products until accepted or rejected", exc := ["vehicle tested and found in conformance"], refs := [⟨UsLaw.Cfr.T40.«s205.160-6», "", none⟩], quote := "keep on hand all products in the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s205_160_4 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.160-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-4», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct one valid test on selected vehicle", refs := [⟨UsLaw.Cfr.T40.«s205.160-4», "a", some 0⟩], quote := "conduct one valid test in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-4», "b", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "replace vehicle unable to complete test", refs := [⟨UsLaw.Cfr.T40.«s205.160-4», "b", some 1⟩], quote := "manufacturer may replace the vehicle" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s205_160_5 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.160-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit test report after each 24-hour testing", amt := "24 hours", refs := [⟨UsLaw.Cfr.T40.«s205.160», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.160-5», "a/1", some 1⟩], quote := "submit a copy of the test report" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide category, configuration, or subgroup identification", refs := [⟨UsLaw.Cfr.T40.«s205.160-5», "a/1", some 1⟩], quote := "Category, configuration or configuration subgroup identification" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide year, make, assembly date, and model", refs := [⟨UsLaw.Cfr.T40.«s205.160-5», "a/1", some 1⟩], quote := "Year, make, assembly date, and model" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide vehicle serial number", refs := [⟨UsLaw.Cfr.T40.«s205.160-5», "a/1", some 1⟩], quote := "Vehicle serial number" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide test results by serial numbers", refs := [⟨UsLaw.Cfr.T40.«s205.160-5», "a/1", some 1⟩], quote := "Test results by serial numbers" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "b", some 7⟩, rules := [{ kind := .permission, who := "manufacturer", what := "give written reports directly to Enforcement Officer", cond := ["EPA Enforcement Officer is present"], refs := [⟨UsLaw.Cfr.T40.«s205.160-5», "a", some 0⟩], quote := "may be given directly to the Enforcement" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "c", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit final SEA report to Administrator", when := "within 5 days after testing completion", amt := "5 days", refs := [⟨UsLaw.Cfr.T40.«s205.160-5», "c/1", some 9⟩, ⟨UsLaw.Cfr.T40.«s205.160-5», "c/2", some 10⟩, ⟨UsLaw.Cfr.T40.«s205.160-5», "c/3", some 14⟩, ⟨UsLaw.Cfr.T40.«s205.160-5», "c/4", some 15⟩, ⟨UsLaw.Cfr.T40.«s205.160-5», "c/5", some 16⟩], quote := "submit to the Administrator a final report" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "c/1", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include test facility details in final report", exc := ["facility described in previous submission"], refs := [⟨UsLaw.Cfr.T40.«s205.160-5», "c", some 8⟩], quote := "name, location, and description of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "c/2/i", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include individual records for test vehicles", refs := [⟨UsLaw.Cfr.T40.«s205.160-5», "c", some 8⟩], quote := "individual records for the test vehicles required" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "c/2/ii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "describe modifications or repairs affecting noise emissions", refs := [⟨UsLaw.Cfr.T40.«s205.160-5», "c", some 8⟩], quote := "complete description of any modification, repair" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "c/2/iii", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "report test results and reasons for replacements", refs := [⟨UsLaw.Cfr.T40.«s205.160-5», "c", some 8⟩], quote := "test results for any replaced vehicle and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "c/3", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "describe sound data acquisition system", cond := ["system differs from Appendix I"], refs := [⟨UsLaw.Cfr.T40.«s205.160-5», "c", some 8⟩], quote := "complete description of the sound data acquisition" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "c/4", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified statutory statement and endorsement", refs := [⟨UsLaw.Cfr.T40.«s205.160-5», "c", some 8⟩], quote := "following statement and endorsement: This report is" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "c/5", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include additional information required by test request", refs := [⟨UsLaw.Cfr.T40.«s205.160-5», "c", some 8⟩], quote := "Additional information required by the test request" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-5», "d", some 17⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "send required submissions to specified EPA address", refs := [⟨UsLaw.Cfr.T40.«s205.160-5», "d", some 17⟩], quote := "sent to the following address: Director, Noise" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s205_160_6 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.160-6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-6», "a", some 0⟩, rules := [{ kind := .definition, who := "failing vehicle", what := "vehicle whose noise exceeds § 205.152 standard", refs := [⟨UsLaw.Cfr.T40.«s205.152», "", none⟩], quote := "failing vehicle is one whose measured noise" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-6», "b", some 1⟩, rules := [{ kind := .effect, who := "sample", what := "fails if failing vehicles reach Column B", refs := [⟨UsLaw.Cfr.T40.«s205.160-6», "b", some 1⟩], quote := "failing vehicles is greater than or equal" },
+        { kind := .effect, who := "sample", what := "passes if failing vehicles reach Column A", refs := [⟨UsLaw.Cfr.T40.«s205.160-6», "b", some 1⟩], quote := "failing vehicles is less than or equal" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-6», "c", some 2⟩, rules := [{ kind := .effect, who := "SEA pass or failure", what := "occurs when decision reached on final vehicle", refs := [⟨UsLaw.Cfr.T40.«s205.160-6», "b", some 1⟩], quote := "Pass or failure of an SEA takes" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-6», "d", some 3⟩, rules := [{ kind := .exemption, who := "manufacturer", what := "exempt from additional testing under test request", cond := ["manufacturer passes the SEA"], refs := [⟨UsLaw.Cfr.T40.«s205.160-6», "d", some 3⟩], quote := "not be required to perform any additional" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-6», "e", some 4⟩, rules := [{ kind := .power, who := "Administrator", what := "terminate testing earlier upon manufacturer request", cond := ["manufacturer ceases distribution from plant"], refs := [⟨UsLaw.Cfr.T40.«s205.160-6», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.160-8», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.160-8», "a/2", some 2⟩], quote := "terminate testing earlier than required in paragraph" },
+        { kind := .duty, who := "manufacturer", what := "take § 205.160-8(a)(1) and (2) actions before reinitiating", when := "before reinitiating distribution in commerce", refs := [⟨UsLaw.Cfr.T40.«s205.160-8», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.160-8», "a/2", some 2⟩], quote := "take the action described in § 205.160-8(a)(1)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s205_160_7 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.160-7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-7», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "require testing of vehicles before distribution", cond := ["SEA failure occurs under § 205.160-6(b)"], refs := [⟨UsLaw.Cfr.T40.«s205.160-6», "b", some 1⟩], quote := "require that any or all vehicles of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-7», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify manufacturer in writing of continued testing", refs := [⟨UsLaw.Cfr.T40.«s205.160-7», "a", some 0⟩], quote := "notify the manufacturer in writing of his" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-7», "c", some 2⟩, rules := [{ kind := .right, who := "manufacturer", what := "request hearing on SEA testing issues", refs := [⟨UsLaw.Cfr.T40.«s205.160-7», "c", some 2⟩], quote := "request a hearing on the issues of" },
+        { kind := .procedure, who := "Administrator", what := "begin requested hearing within 15 days", when := "no later than 15 days after receipt", amt := "15 days", refs := [⟨UsLaw.Cfr.T40.«s205.160-7», "c", some 2⟩], quote := "hearing will begin no later than 15" },
+        { kind := .duty, who := "manufacturer", what := "commence and continue testing regardless of hearing", refs := [⟨UsLaw.Cfr.T40.«s205.160-7», "a", some 0⟩], quote := "responsibility of the manufacturer to commence and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-7», "d", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "distribute into commerce tested conforming vehicle", refs := [⟨UsLaw.Cfr.T40.«s205.160-7», "d", some 3⟩], quote := "demonstrates conformance with the applicable standard may" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-7», "e", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "distribute into commerce noncomplying vehicle", refs := [⟨UsLaw.Cfr.T40.«s205.160-7», "e", some 4⟩], quote := "distribution into commerce of a vehicle which" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s205_160_8 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.160-8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-8», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "permit manufacturer to cease § 205.160-7 continued testing", cond := ["manufacturer satisfies reporting and retesting requirements"], refs := [⟨UsLaw.Cfr.T40.«s205.160-7», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.160-8», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.160-8», "a/2", some 2⟩], quote := "permit the manufacturer to cease testing under" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-8», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit noncompliance report and remedies to Administrator", refs := [⟨UsLaw.Cfr.T40.«s205.160-8», "a", some 0⟩], quote := "Submission of a written report to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-8», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate vehicle passed retest under § 205.160", refs := [⟨UsLaw.Cfr.T40.«s205.160», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.160-8», "a", some 0⟩], quote := "Demonstration that the specified vehicle category, configuration" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-8», "b", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "begin retesting upon submitting written noncompliance report", refs := [⟨UsLaw.Cfr.T40.«s205.160-8», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.160-8», "a/2", some 2⟩], quote := "begin testing under paragraph (a)(2) of" },
+        { kind := .permission, who := "manufacturer", what := "cease continued testing upon passing retest", refs := [⟨UsLaw.Cfr.T40.«s205.160-8», "a/2", some 2⟩], quote := "cease continued testing upon making the demonstration" },
+        { kind := .power, who := "Administrator", what := "require resumption of continued testing", cond := ["manufacturer fails requirements of (a)(1) and (a)(2)"], refs := [⟨UsLaw.Cfr.T40.«s205.160-8», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.160-8», "a/2", some 2⟩], quote := "require resumption of continued testing if he" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.160-8», "c", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "distribute failing vehicle in commerce before repair", exc := ["adjustments made and vehicle passes retest"], refs := [⟨UsLaw.Cfr.T40.«s205.160-8», "c", some 4⟩], quote := "failing the prescribed noise emission tests conducted" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s205_162_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.162-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.162-1», "a", some 0⟩, rules := [{ kind := .duty, who := "vehicle manufacturer", what := "include noise emissions warranty statement in manual", refs := [⟨UsLaw.Cfr.T40.«s205.162-1», "a", some 0⟩], quote := "include in the owner's manual or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.162-1», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s205_162_2 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.162-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.162-2», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "develop list of acts constituting device tampering", refs := [⟨UsLaw.Cfr.T40.«s205.162-2», "a", some 0⟩], quote := "develop a list of acts which, in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.162-2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.162-2», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statutory tampering prohibition statement in manual", refs := [⟨UsLaw.Cfr.T40.«s205.162-2», "b", some 1⟩], quote := "include in the owner's manual the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.162-2», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include presumed acts statement and tampering list", refs := [⟨UsLaw.Cfr.T40.«s205.162-2», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s205.162-2», "b", some 1⟩], quote := "include the list developed under paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.162-2», "c", some 4⟩, rules := [{ kind := .effect, who := "listed act", what := "presumed to constitute tampering", refs := [⟨UsLaw.Cfr.T40.«s205.162-2», "a", some 0⟩], quote := "presumed to constitute tampering; however, in" },
+        { kind := .exemption, who := "act", what := "exempt from constituting tampering", cond := ["no noise increase or standard met"], refs := [⟨UsLaw.Cfr.T40.«s205.152», "", none⟩], quote := "will not constitute tampering" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.162-2», "d", some 5⟩, rules := [{ kind := .effect, who := "section", what := "does not preempt State or local tampering rules", refs := [⟨UsLaw.Cfr.T40.«s205.162-2», "d", some 5⟩], quote := "not intended to preclude any State or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s205_162_3 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.162-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.162-3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide written maintenance and repair instructions to purchaser", refs := [⟨UsLaw.Cfr.T40.«s205.162-3», "a/1", some 1⟩], quote := "provide to the purchaser of each vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.162-3», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "manufacturer", what := "prepare instructions to inform purchasers in non-technical language", refs := [⟨UsLaw.Cfr.T40.«s205.162-3», "a/2", some 2⟩], quote := "prepare the instructions with this purpose in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.162-3», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "use instructions to secure unfair competitive advantage", refs := [⟨UsLaw.Cfr.T40.«s205.162-3», "a/3", some 3⟩], quote := "must not be used to secure an" },
+        { kind := .prohibition, who := "manufacturer", what := "restrict replacement parts or service to dealer", exc := ["manufacturer makes performance specifications public"], refs := [⟨UsLaw.Cfr.T40.«s205.162-3», "a/3", some 3⟩], quote := "shall not restrict replacement equipment to original" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.162-3», "b", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide maintenance log book with schedule and spaces", refs := [⟨UsLaw.Cfr.T40.«s205.162-3», "b", some 4⟩], quote := "provide a record or log book which" }] }],
+    worded := [some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s205_163 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.163»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.163», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "order manufacturer recall, repair, or relabel vehicles", refs := [⟨UsLaw.Cfr.T40.«s205.163», "a", some 0⟩], quote := "order to the manufacturer to recall, repair" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.163», "b", some 1⟩, rules := [{ kind := .procedure, who := "Administrator", what := "base recall order on nonconformance determination", refs := [⟨UsLaw.Cfr.T40.«s205.163», "b", some 1⟩], quote := "recall order issued under this section shall" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.163», "c", some 2⟩, rules := [{ kind := .procedure, who := "Administrator", what := "measure noise emissions by prescribed test procedures", refs := [⟨UsLaw.Cfr.T40.«s205.154», "", none⟩], quote := "noise emissions are to be measured by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.163», "d", some 3⟩, rules := [{ kind := .procedure, who := "Administrator", what := "issue recall order only after notice and hearing", refs := [⟨UsLaw.Cfr.T40.«s205.163», "d", some 3⟩], quote := "issued only after notice and an opportunity" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.163», "e", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bear all costs associated with recall and repair", refs := [⟨UsLaw.Cfr.T40.«s205.163», "e", some 4⟩], quote := "All cost, including labor and parts" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.163», "f", some 5⟩, rules := [{ kind := .effect, who := "section", what := "does not limit Administrator's other statutory discretion", refs := [⟨UsLaw.Cfr.T40.«s205.163», "f", some 5⟩], quote := "shall not limit the discretion of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s205_164 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.164»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.164», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to new replacement exhaust systems for motorcycles", refs := [⟨UsLaw.Cfr.T40.«s205.164», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.164», "a/2", some 2⟩], quote := "apply to any motorcycle replacement exhaust system" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.164», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.164», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.164», "b", some 3⟩, rules := [{ kind := .effect, who := "§ 205.169", what := "applies additionally to original motorcycle exhaust systems", refs := [⟨UsLaw.Cfr.T40.«s205.169», "", none⟩], quote := "§ 205.169 additionally apply to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.164», "c", some 4⟩, rules := [{ kind := .effect, who := "§ 205.169(d)(3)", what := "applies to certain post-1983 replacement systems", when := "manufactured after January 1, 1983", quote := "§ 205.169(d)(3) additionally apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.164», "d", some 5⟩, rules := [{ kind := .exemption, who := "competition exhaust systems", what := "exempt from subpart", exc := ["provided in § 205.169"], refs := [⟨UsLaw.Cfr.T40.«s205.151», "a/3", some 13⟩, ⟨UsLaw.Cfr.T40.«s205.169», "", none⟩], quote := "provisions of this subpart do not apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.164», "e", some 6⟩, rules := [{ kind := .exemption, who := "exhaust header pipes", what := "exempt from subpart when sold separately", refs := [⟨UsLaw.Cfr.T40.«s205.164», "e", some 6⟩], quote := "provisions of the subpart do not apply" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s205_165 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.165»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.165», "a", some 0⟩, rules := [{ kind := .effect, who := "undefined terms", what := "carry meanings from subpart D or the Act", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.165», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Category", what := "group of exhaust systems identical in listed parameters", refs := [⟨UsLaw.Cfr.T40.«s205.168», "", none⟩], quote := "Category means a group of exhaust systems" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.165», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Exhaust header pipe", what := "tube of constant diameter conducting exhaust gas", refs := [⟨UsLaw.Cfr.T40.«s205.165», "a/2", some 2⟩], quote := "Exhaust header pipe means any tube of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.165», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Failing exhaust system", what := "system exceeding standards when installed on regulated motorcycle", refs := [⟨UsLaw.Cfr.T40.«s205.165», "a/3", some 3⟩], quote := "Failing exhaust system means that, when installed" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.165», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Federally regulated motorcycle", what := "motorcycle subject to subpart D noise standards", quote := "Federally regulated motorcycle means, for the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.165», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Federal standards", what := "standards specified in § 205.152(a)(1), (2) and (3)", refs := [⟨UsLaw.Cfr.T40.«s205.152», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.152», "a/2", some 4⟩, ⟨UsLaw.Cfr.T40.«s205.152», "a/3", some 7⟩], quote := "Federal standards means, for the purpose of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.165», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.165», "a/7", some 7⟩, rules := [{ kind := .definition, who := "Stock configuration", what := "configuration where no modifications affect noise emissions", refs := [⟨UsLaw.Cfr.T40.«s205.165», "a/7", some 7⟩], quote := "Stock configuration means that no modifications have" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.165», "a/8", some 8⟩, rules := [{ kind := .definition, who := "Test exhaust system", what := "exhaust system in Selective Enforcement Audit sample", refs := [⟨UsLaw.Cfr.T40.«s205.165», "a/8", some 8⟩], quote := "Test exhaust system means an exhaust system" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.165», "b", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s205_166 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.166»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.166», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.166», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "exhaust system manufacturer", what := "design and build street motorcycle exhaust systems to not exceed noise limits", refs := [⟨UsLaw.Cfr.T40.«s205.151», "a/2/ii", some 9⟩, ⟨UsLaw.Cfr.T40.«s205.166», "a/1", some 1⟩], quote := "must be designed and built so" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.166», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "exhaust system manufacturer", what := "design and build moped exhaust systems to not exceed 70 dB", refs := [⟨UsLaw.Cfr.T40.«s205.151», "a/2/ii", some 9⟩, ⟨UsLaw.Cfr.T40.«s205.166», "a/1", some 1⟩], quote := "must be designed and built so" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.166», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.166», "a/2/i", some 5⟩, rules := [{ kind := .duty, who := "exhaust system manufacturer", what := "design and build off-road exhaust systems (<=170cc) to not exceed limits", refs := [⟨UsLaw.Cfr.T40.«s205.166», "a/2", some 4⟩], quote := "must be designed and built so" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.166», "a/2/ii", some 6⟩, rules := [{ kind := .duty, who := "exhaust system manufacturer", what := "design and build off-road exhaust systems (>170cc) to not exceed limits", refs := [⟨UsLaw.Cfr.T40.«s205.166», "a/2", some 4⟩], quote := "must be designed and built so" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.166», "a/3", some 7⟩, rules := [{ kind := .duty, who := "exhaust system manufacturer", what := "design and build street exhaust systems to maintain limits during assurance period", refs := [⟨UsLaw.Cfr.T40.«s205.166», "a/1", some 1⟩], quote := "shall be designed and built so" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.166», "a/4", some 8⟩, rules := [{ kind := .duty, who := "exhaust system manufacturer", what := "design and build off-road exhaust systems to maintain limits during assurance period", refs := [⟨UsLaw.Cfr.T40.«s205.166», "a/2", some 4⟩], quote := "must be designed and built so" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.166», "a/5", some 9⟩, rules := [{ kind := .duty, who := "product", what := "comply with noise standards at sale to ultimate purchaser", refs := [⟨UsLaw.Cfr.T40.«s205.166», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.166», "a/2", some 4⟩], quote := "must comply with the standards set" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.166», "b/1/i", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "measure noise per appendix I-1 using unmodified maximum rated RPM", refs := [⟨UsLaw.Cfr.T40.«s205.151», "a/2/ii", some 9⟩], quote := "tested using the unmodified motorcycle's maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.166», "b/1/ii", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "measure moped noise per appendix I-2", refs := [⟨UsLaw.Cfr.T40.«s205.151», "a/2/ii", some 9⟩], quote := "measured in accordance with the measurement" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.166», "b/2", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "test separate components as part of system with original equipment components", quote := "shall be tested as part of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.166», "b/3", some 15⟩, rules := [{ kind := .permission, who := "tester", what := "test incompatible separate components with non-original equipment components", refs := [⟨UsLaw.Cfr.T40.«s205.169», "e/1/ii/B", some 9⟩], quote := "may be tested with non-original equipment" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s205_167 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.167»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.167», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "approve alternative test procedures correlating with prescribed procedure", refs := [⟨UsLaw.Cfr.T40.«s205.166», "", none⟩], quote := "may approve applications from manufacturers of" }] }],
+    worded := [none] }
+
+noncomputable def c_s205_168_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.168-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "label each exhaust system per § 205.169", refs := [⟨UsLaw.Cfr.T40.«s205.169», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.5», "", none⟩], quote := "Must label each exhaust system in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "only manufacture exhaust systems conforming to applicable noise standard", refs := [⟨UsLaw.Cfr.T40.«s205.166», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.5», "", none⟩], quote := "Must only manufacture exhaust systems which" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "b", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "satisfy all other subpart provisions applicable to standard", quote := "must satisfy all other provisions of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "c", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "verify category prior to distribution of exhaust systems into commerce", quote := "shall verify the category in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "c/1", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "distribute exhaust systems for up to 90 days before testing", cond := ["weather or other conditions make testing impossible", "conditions of (c)(1)(i) are met"], refs := [⟨UsLaw.Cfr.T40.«s205.168-1», "a/1", some 1⟩], quote := "may distribute in commerce exhaust systems" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "c/1/i", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform tests required under paragraph (d) or (e) as conditions permit", refs := [⟨UsLaw.Cfr.T40.«s205.168-1», "d", some 8⟩, ⟨UsLaw.Cfr.T40.«s205.168-1», "e", some 11⟩], quote := "performs the tests required under paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "c/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "d", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "d/1", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test category exhaust system per § 205.171-1 selected per § 205.171-2", refs := [⟨UsLaw.Cfr.T40.«s205.171-1», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.171-2», "", none⟩], quote := "Testing in accordance with § 205.171-1" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "d/2", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply test exhaust system on motorcycle with standard under appendix I", quote := "Compliance of the test exhaust system" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "e", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "verify all exhaust system categories within product line for each class", quote := "is required to verify all categories" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "e/1/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "e/2/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "e/3/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "e/4/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "f", some 20⟩, rules := [{ kind := .procedure, who := "tester", what := "test exhaust system components sold separately pursuant to § 205.166(b)", refs := [⟨UsLaw.Cfr.T40.«s205.166», "b", some 10⟩], quote := "shall be tested pursuant to § 205.166(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "g", some 21⟩, rules := [{ kind := .exemption, who := "original equipment exhaust system", what := "exempt from testing if tested or represented under subpart D", quote := "need not be tested under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "h", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-1», "h/i", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "modify test system and all production systems of same category", cond := ["test exhaust system is determined not in compliance"], quote := "must modify all production exhaust systems" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 15, some 17, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s205_168_11 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.168-11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-11», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "issue order to cease distribution of unverified or unlabeled category", exc := ["manufacturer made and can establish good faith attempt"], refs := [⟨UsLaw.Cfr.T40.«s205.169», "", none⟩], quote := "may issue an order to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.168-11», "b", some 1⟩, rules := [{ kind := .procedure, who := "Administrator", what := "issue cease distribution order after notice and hearing per 5 USC 554", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩], quote := "shall be issued after notice and" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s205_169 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.169»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.169», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "affix permanent, legible label or mark to exhaust systems at manufacture", quote := "must, at the time of manufacture," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.169», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "affix labels so they cannot be removed without destruction or defacement", quote := "shall be affixed in such a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.169», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "affix label in readily visible position when product is installed", quote := "shall be in a readily visible" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.169», "d", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "letter required language in contrasting English block letters and numerals", quote := "All required language shall be lettered" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.169», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.169», "e/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.169», "e/1/i", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified heading on label for regulated exhaust systems", refs := [⟨UsLaw.Cfr.T40.«s205.166», "", none⟩], quote := "The label heading: Motorcycle Exhaust System" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.169», "e/1/ii/A", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified statement on original equipment and replacement exhaust systems", refs := [⟨UsLaw.Cfr.T40.«s205.166», "", none⟩], quote := "For original equipment and replacement exhaust" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.169», "e/1/ii/B", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified statement on components tested with non-original equipment components", refs := [⟨UsLaw.Cfr.T40.«s205.166», "b/3", some 15⟩, ⟨UsLaw.Cfr.T40.«s205.168», "", none⟩], quote := "For exhaust system components designed and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.169», "e/1/iii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use same model specific code as motorcycle manufacturer under § 205.158(a)(6)", refs := [⟨UsLaw.Cfr.T40.«s205.158», "a/6", some 8⟩], quote := "The model specific code must be" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.169», "e/2", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified statement on exhaust systems for competition motorcycles", refs := [⟨UsLaw.Cfr.T40.«s205.151», "a/3", some 13⟩], quote := "For exhaust systems designed solely for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.169», "e/3", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified statement on exhaust systems for pre-1982 motorcycles", when := "motorcycle manufactured before January 1, 1982", quote := "For exhaust systems designed solely for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.169», "e/4", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement \"For Export Only\" on replacement exhaust systems for export", quote := "the statement: “For Export Only.”" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s205_170 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.170»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.170», "a/1", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "require submission of exhaust systems for testing per appendix I", quote := "may require that exhaust systems to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.170», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make available instrumentation and test equipment for Administrator testing", cond := ["Administrator specifies testing at manufacturer's facility"], quote := "manufacturer shall make available instrumentation and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.170», "a/3", some 3⟩, rules := [{ kind := .right, who := "manufacturer", what := "observe tests, copy data, and inspect exhaust systems tested by Administrator", quote := "The manufacturer may observe tests conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.170», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "give written notice of determination test facility does not meet requirements", refs := [⟨UsLaw.Cfr.T40.«s205.154», "", none⟩], quote := "Administrator will give notice to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.170», "b/2", some 6⟩, rules := [{ kind := .right, who := "manufacturer", what := "request hearing under 5 U.S.C. 554 within 15 days of notice", when := "within 15 days after receipt of notice", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.170», "b/1", some 5⟩], quote := "may, at any time within 15" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.170», "b/3", some 7⟩, rules := [{ kind := .effect, who := "Administrator", what := "data derived from disqualified test facility unacceptable after notice takes effect", refs := [⟨UsLaw.Cfr.T40.«s205.170», "b/1", some 5⟩], quote := "no data thereafter derived from that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.170», "b/4", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "request in writing reconsideration of test facility disqualification", refs := [⟨UsLaw.Cfr.T40.«s205.170», "b/1", some 5⟩], quote := "may request in writing that the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.170», "b/5", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify manufacturer of determination on requalification within 10 working days", when := "within 10 working days after receipt", refs := [⟨UsLaw.Cfr.T40.«s205.170», "b/4", some 8⟩], quote := "Administrator will notify the manufacturer of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.170», "c", some 10⟩, rules := [{ kind := .duty, who := "Administrator", what := "assume reasonable shipping costs for exhaust systems submitted under paragraph (a)", exc := ["exceptions in paragraphs (c)(2) through (c)(5) apply"], refs := [⟨UsLaw.Cfr.T40.«s205.170», "a/1", some 1⟩], quote := "Administrator will assume all reasonable costs" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.170», "c/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.170», "c/2", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bear shipping costs for selective enforcement auditing or specified testing", refs := [⟨UsLaw.Cfr.T40.«s205.171», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.170», "c", some 10⟩], quote := "Testing of a reasonable number of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.170», "c/3", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bear shipping costs during effective non-conformance notice", refs := [⟨UsLaw.Cfr.T40.«s205.170», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s205.170», "c", some 10⟩], quote := "Any testing performed during a period" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.170», "c/4", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bear shipping costs resulting from refusal to permit testing or monitoring", refs := [⟨UsLaw.Cfr.T40.«s205.170», "c", some 10⟩], quote := "Any testing performed at a place" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.170», "c/5", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bear shipping costs for up to 10 percent of exhaust systems", amt := "up to 10 percent", refs := [⟨UsLaw.Cfr.T40.«s205.170», "c", some 10⟩], quote := "testing of up to 10 percent" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s205_171_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.171-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-1», "a", some 0⟩, rules := [{ kind := .procedure, who := "Administrator", what := "request testing under § 205.171 by test request addressed to manufacturer", refs := [⟨UsLaw.Cfr.T40.«s205.171», "", none⟩], quote := "will request all testing under §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-1», "b", some 1⟩, rules := [{ kind := .procedure, who := "Administrator", what := "sign and deliver test request to plant manager or responsible official", quote := "test request will be signed by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-1», "c", some 2⟩, rules := [{ kind := .procedure, who := "Administrator", what := "specify category, model, facility, selection method, and time in test request", quote := "test request will specify the exhaust" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-1», "d/1", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "notify Administrator within 5 days and test sample per revised request", cond := ["projected yearly production is fewer than 50 exhaust systems"], when := "within 5 days of receipt of request", quote := "manufacturer must notify the Administrator of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-1», "d/2", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "select and test sample per test request upon receipt", cond := ["manufacturer produces 50 or more of specified category"], quote := "manufacturer must select and test a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-1», "e/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "initiate testing within specified period and record delays", exc := ["ambient weather or uncontrollable conditions permit delay in 24-hour increments"], quote := "must be initiated within the time" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-1», "e/2", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "complete noise emission testing on minimum ten exhaust systems per day", exc := ["Administrator provides otherwise or weather conditions permit fewer"], amt := "minimum 10 exhaust systems per day", quote := "must complete noise emission testing on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-1», "e/3", some 9⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "ship sample exhaust systems to test facility within 24 hours", exc := ["Administrator approves more time"], amt := "24 hours", quote := "is allowed 24 hours to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-1», "f", some 10⟩, rules := [{ kind := .power, who := "Administrator", what := "issue order to cease distribution of category manufactured at particular facility", cond := ["manufacturer refuses to comply with test request or section"], refs := [⟨UsLaw.Cfr.T40.«s205.171-1», "f/1", some 11⟩, ⟨UsLaw.Cfr.T40.«s205.171-1», "f/2", some 12⟩], quote := "may issue an order to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-1», "f/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-1», "f/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-1», "g", some 13⟩, rules := [{ kind := .duty, who := "Administrator", what := "not issue cease distribution order if refusal caused by uncontrollable conditions", refs := [⟨UsLaw.Cfr.T40.«s205.171-1», "f", some 10⟩], quote := "cease distribution order will not be" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-1», "h", some 14⟩, rules := [{ kind := .procedure, who := "Administrator", what := "issue cease distribution order only after notice and hearing per 5 USC 554", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩], quote := "will be issued only after notice" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s205_171_10 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.171-10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-10», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "permit manufacturer to cease testing after specified actions taken", refs := [⟨UsLaw.Cfr.T40.«s205.171-9», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.171-10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.171-10», "a/2", some 2⟩], quote := "Administrator will permit the manufacturer to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-10», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit written report identifying noncompliance cause, problem, and QC remedies", quote := "Submission of a written report to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-10», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate specified category passed retest under § 205.171 and test request", refs := [⟨UsLaw.Cfr.T40.«s205.171», "", none⟩], quote := "Demonstration that the specified exhaust system" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-10», "b", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "begin testing under paragraph (a)(2) upon submitting report under (a)(1)", refs := [⟨UsLaw.Cfr.T40.«s205.171-10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.171-10», "a/2", some 2⟩], quote := "manufacturer may begin testing under paragraph" },
+        { kind := .permission, who := "manufacturer", what := "cease continued testing upon making demonstration under paragraph (a)(2)", refs := [⟨UsLaw.Cfr.T40.«s205.171-10», "a/2", some 2⟩], quote := "may cease continued testing upon making" },
+        { kind := .power, who := "Administrator", what := "require resumption of continued testing if requirements not satisfied", refs := [⟨UsLaw.Cfr.T40.«s205.171-10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.171-10», "a/2", some 2⟩], quote := "Administrator may require resumption of continued" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-10», "c", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "distribute failing exhaust system into commerce | until: necessary repairs made and exhaust system passes retest", quote := "may not be distributed into commerce" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s205_171_2 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.171-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "select exhaust systems consecutively as they are produced", quote := "must be selected consecutively" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-2», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use stock subject class motorcycles and exhaust systems assembled normally", quote := "must be of the subject class" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-2», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "prepare, test, modify, adjust, or maintain test vehicle or exhaust system", exc := ["OEM procedures documented internally", "required or permitted under subpart", "approved in advance by Administrator"], when := "before the official test", quote := "must not be prepared, tested, modified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-2», "a/4", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "install necessary equipment or fixtures on motorcycle", cond := ["fixtures have no effect on noise emissions"], quote := "may be installed on the motorcycle" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-2», "a/5", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "perform necessary maintenance enabling normal operation", cond := ["motorcycle malfunction occurs"], quote := "maintenance that is necessary may be performed" },
+        { kind := .duty, who := "manufacturer", what := "document and report malfunction maintenance in final report", quote := "must be documented and reported" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-2», "a/6", some 6⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "use special quality control, testing, assembly or selection procedures", exc := ["required or permitted under subpart", "approved in advance by Administrator"], quote := "No quality control, quality assurance testing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-2», "b", some 7⟩, rules := [{ kind := .effect, who := "AQL", what := "be 10 percent", quote := "Acceptable Quality Level (AQL) is 10" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-2», "c", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assemble test category exhaust systems using normal production process", quote := "must be assembled by the manufacturer" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-2», "d", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "initiate testing with exhaust systems next scheduled for production", exc := ["otherwise indicated in test request"], quote := "must initiate testing with the exhaust" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-2», "e", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "keep test sample products until sample is accepted or rejected", exc := ["exhaust systems tested and found in conformance"], refs := [⟨UsLaw.Cfr.T40.«s205.171-8», "", none⟩], quote := "must keep on hand all products" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s205_171_3 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.171-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-3», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use stock subject class motorcycle assembled via normal production process", quote := "must be a motorcycle of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s205_171_6 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.171-6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-6», "a", some 0⟩, rules := [{ kind := .duty, who := "exhaust system manufacturer", what := "conduct one valid test per selected exhaust system", refs := [⟨UsLaw.Cfr.T40.«s205.171-6», "a", some 0⟩], quote := "must conduct one valid test" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-6», "b", some 1⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "perform maintenance on test exhaust system", exc := ["as provided by § 205.171-2"], refs := [⟨UsLaw.Cfr.T40.«s205.171-2», "", none⟩], quote := "No maintenance may be performed" },
+        { kind := .permission, who := "manufacturer", what := "replace exhaust system unable to complete noise emission test", quote := "manufacturer may replace the exhaust system" },
+        { kind := .duty, who := "manufacturer", what := "ensure replacement exhaust system is production unit of same category", quote := "Any replacement exhaust system must be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s205_171_7 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.171-7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit copy of test report every 24-hour testing period", refs := [⟨UsLaw.Cfr.T40.«s205.171», "", none⟩], quote := "must submit a copy of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide category identification where applicable", quote := "Category identification where applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide year, manufacturing date, serial number, and exhaust system model", quote := "Year, manufacturing date, serial number and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide year, make, serial number, and model of test motorcycle", quote := "Year, make serial number, and model" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide test results by serial numbers", quote := "Test results by serial numbers." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "b", some 7⟩, rules := [{ kind := .permission, who := "manufacturer", what := "give written reports directly to present EPA Enforcement Officer", refs := [⟨UsLaw.Cfr.T40.«s205.171-7», "a/1", some 1⟩], quote := "may be given directly to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "c", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit final report to Administrator within 5 days of SEA", when := "within 5 days after completion", quote := "must submit to the Administrator a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "c/1", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include name, location, and description of noise test facilities", exc := ["facility described in previous submission and identified"], quote := "name, location, and description of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "c/2/i", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include individual records required by § 205.172(a)(2) and invalidation reasons", refs := [⟨UsLaw.Cfr.T40.«s205.172», "a/2", some 6⟩], quote := "individual records required by § 205.172" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "c/2/ii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include description of modifications, repairs, preparation, maintenance, or testing", quote := "complete description of any modification, repair" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "c/2/iii", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include test results and replacement reasons for replacement exhaust systems", quote := "test results for any replacement exhaust" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "c/3", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include complete description of alternative sound data acquisition system", cond := ["other than specified in appendix I"], quote := "complete description of the sound data" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "c/4", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified statutory statement and authorized representative endorsement", quote := "following statement and endorsement: This report" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "c/5", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include additional information required by test request", quote := "Additional information required by the test" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-7», "d", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "send submitted information to Director, Noise and Radiation Enforcement Division", quote := "must be sent to the following" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s205_171_8 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.171-8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-8», "a", some 0⟩, rules := [{ kind := .definition, who := "failing exhaust system", what := "exhaust system exceeding noise standard on compliant motorcycle", refs := [⟨UsLaw.Cfr.T40.«s205.166», "", none⟩], quote := "failing exhaust system is one which" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-8», "b", some 1⟩, rules := [{ kind := .effect, who := "sample status", what := "fails if failing vehicles >= Column B; passes if <= Column A", quote := "number of failing vehicles in a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-8», "c", some 2⟩, rules := [{ kind := .effect, who := "SEA pass or fail", what := "occurs upon classification decision on last required exhaust system", refs := [⟨UsLaw.Cfr.T40.«s205.171-8», "b", some 1⟩], quote := "Pass or failure of a SEA" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-8», "d", some 3⟩, rules := [{ kind := .exemption, who := "manufacturer", what := "not required to perform additional testing on subsequent exhaust systems", cond := ["manufacturer passes the SEA"], quote := "will not be required to perform" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-8», "e", some 4⟩, rules := [{ kind := .power, who := "Administrator", what := "terminate testing earlier upon manufacturer request and voluntary distribution cessation", refs := [⟨UsLaw.Cfr.T40.«s205.171-8», "b", some 1⟩], quote := "Administrator may terminate testing earlier than" },
+        { kind := .duty, who := "manufacturer", what := "take actions under § 205.171-10(a)(1) and (2) before reinitiating distribution", when := "before reinitiating distribution in commerce", refs := [⟨UsLaw.Cfr.T40.«s205.171-10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.171-10», "a/2", some 2⟩], quote := "manufacturer must take the action described" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s205_171_9 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.171-9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-9», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "require testing of any or all category exhaust systems before distribution", cond := ["SEA failure occurs under § 205.171-8(b)"], refs := [⟨UsLaw.Cfr.T40.«s205.171-8», "b", some 1⟩], quote := "Administrator may require that any or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-9», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify manufacturer in writing of intent to require continued testing", refs := [⟨UsLaw.Cfr.T40.«s205.171-9», "a", some 0⟩], quote := "Administrator will notify the manufacturer in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-9», "c", some 2⟩, rules := [{ kind := .right, who := "manufacturer", what := "request hearing on SEA propriety, failure criteria, and order scope", quote := "manufacturer may request a hearing on" },
+        { kind := .procedure, who := "Administrator", what := "begin hearing no later than 15 days after receiving request", cond := ["hearing is requested"], when := "no later than 15 days after", quote := "hearing will begin no later than" },
+        { kind := .effect, who := "hearing request or progress", what := "does not affect manufacturer duty to commence and continue testing", refs := [⟨UsLaw.Cfr.T40.«s205.171-9», "a", some 0⟩], quote := "Neither the request for a hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-9», "d", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "distribute into commerce tested exhaust system demonstrating conformance", quote := "Any tested exhaust system which demonstrates" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.171-9», "e", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "distribute noncomplying exhaust system into commerce", quote := "Any distribution into commerce of an" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s205_172 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.172»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain identification and category parameter description of all exhaust systems", quote := "Identification and description by category parameters" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain description of non-subpart noise emission test procedures used", quote := "description of any procedures other than" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain acoustical instrumentation calibration record under appendix I", quote := "record of the calibration of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain record of manufacture date keyed to serial number", quote := "record of the date of manufacture" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "a/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "a/2/i", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain complete record of production verification and SEA noise tests", quote := "complete record of all noise emission" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "a/2/ii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain record of information recorded as described in Appendix I", quote := "record of the information recorded as" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "a/2/iii", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain record and description of pre-test repairs, maintenance, and servicing", quote := "record and description of all repairs" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "a/3", some 10⟩, rules := [{ kind := .effect, who := "production verification report", what := "fulfills requirements of paragraphs (a)(1)(i) and (ii)", refs := [⟨UsLaw.Cfr.T40.«s205.172», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s205.172», "a/1/ii", some 3⟩], quote := "fulfills the requirements of paragraphs (a)(1)(i)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "a/4", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "retain required records for 3 years from production verification date", amt := "3 years", quote := "must be retained by the manufacturer" },
+        { kind := .permission, who := "manufacturer", what := "retain records as microfilm, punch cards, or other alternative format", cond := ["copy contains all information in hard copy"], quote := "Records may be retained as hard" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "b", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "b/1", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit number of scheduled exhaust systems by category upon request", quote := "Number of exhaust systems, by category, scheduled" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "b/2", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit number of produced exhaust systems by category upon request", quote := "Number of exhaust systems, by category, produced" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.172», "c", some 15⟩, rules := [{ kind := .effect, who := "reporting requirements", what := "expire 5 years after regulation effective date", exc := ["Administrator repromulgates or modifies"], amt := "5 years", quote := "will no longer be effective after" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s205_173_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.173-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.173-1», "a", some 0⟩, rules := [{ kind := .duty, who := "exhaust system manufacturer", what := "include specified noise warranty statement in purchaser information", refs := [⟨UsLaw.Cfr.T40.«s205.173-4», "", none⟩], quote := "must include in the information supplied" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.173-1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.173-1», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "send all information to Director, Noise and Radiation Enforcement Division", quote := "All information must be sent to" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s62_5120 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5120»,
+noncomputable def c_s205_173_2 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.173-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5120», "", none⟩, rules := [{ kind := .effect, who := "EPA and MDE", what := "signed Memorandum of Agreement for administration of Federal plan for small MWCs", quote := "EPA signed a Memorandum of Agreement" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s205.173-2», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified tampering prohibition statement with each distributed product", refs := [⟨UsLaw.Cfr.T40.«s205.173-4», "", none⟩], quote := "must include the following statement pursuant" }] }],
     worded := [none] }
 
-noncomputable def c_s62_5121 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5121»,
+noncomputable def c_s205_173_3 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.173-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5121», "", none⟩, rules := [{ kind := .effect, who := "MOA and Federal plan", what := "apply to affected small MWC units constructed on or before August 30, 1999", when := "on or before August 30, 1999", refs := [⟨UsLaw.Cfr.T40.«s62.5120», "", none⟩], quote := "apply to all affected small MWC" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s205.173-3», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified warning statement with each distributed product", refs := [⟨UsLaw.Cfr.T40.«s205.173-4», "", none⟩], quote := "must include the following statement pursuant" }] }],
     worded := [none] }
 
-noncomputable def c_s62_5122 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5122»,
+noncomputable def c_s205_173_4 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.173-4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5122», "", none⟩, rules := [{ kind := .effect, who := "delegation of authority", what := "fully effective May 25, 2005", when := "May 25, 2005", quote := "delegation became fully effective on May" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s205.173-4», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warranty, tampering, and warning statements with each product", quote := "must include the Noise Emissions Warranty" },
+        { kind := .duty, who := "manufacturer", what := "print statements on white sheet or card at least 8.5\"x11\"", amt := "8 1/2″ × 11″", quote := "printed on a white sheet or" },
+        { kind := .prohibition, who := "manufacturer", what := "cover more than one-third of sheet or card per statement", amt := "1/3 sheet or card", quote := "cover no more than 1/3" },
+        { kind := .prohibition, who := "manufacturer", what := "print other matter on sheet", quote := "No other printing must be on" },
+        { kind := .duty, who := "manufacturer", what := "print in black ink, headings >= 12 pt, text >= 10 pt", amt := "headings >= 12 pt, text >= 10 pt", quote := "printed in black ink; the statement" },
+        { kind := .duty, who := "manufacturer", what := "place sheet inside packaging or securely affix to exhaust system", quote := "must be placed with the exhaust" }] }],
     worded := [none] }
 
-noncomputable def c_s62_5127 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5127»,
+noncomputable def c_s205_174 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.174»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5127», "a", some 0⟩, rules := [{ kind := .other, who := "Maryland Department of the Environment", what := "negative declaration: existing CISWI units shut down and dismantled", scope := "Maryland", quote := "certifying that existing CISWI units, subject" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5127», "b", some 1⟩, rules := [{ kind := .other, who := "Maryland Department of the Environment", what := "negative declaration: no existing CISWI units subject to subpart DDDD", scope := "Maryland", quote := "certifying that there are no existing" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s205.174», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "issue appropriate remedial orders to noncompliant manufacturer", quote := "Administrator may issue appropriate remedial orders" },
+        { kind := .procedure, who := "Administrator", what := "provide notice and opportunity for 5 U.S.C. 554 hearing before order", when := "only after notice and opportunity for", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩], quote := "issued only after notice and opportunity" }] }],
+    worded := [none] }
+
+noncomputable def c_s205_2 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a", some 0⟩, rules := [{ kind := .effect, who := "all undefined terms", what := "have the meaning given them in the Act", refs := [⟨UsLaw.Cfr.T40.«s205.2», "a/1", some 1⟩], quote := "all terms not defined herein shall" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Act", what := "the Noise Control Act of 1972", quote := "Act means the Noise Control Act" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of EPA or his authorized representative", quote := "Administrator means the Administrator of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Agency", what := "the United States Environmental Protection Agency", quote := "Agency means the United States Environmental" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Export exemption", what := "statutory exemption from prohibitions of section 10(a)(1)–(4) for exporting", quote := "Export exemption means an exemption from" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/5", some 5⟩, rules := [{ kind := .definition, who := "National security exemption", what := "exemption from prohibitions of section 10(a)(1)–(3), (5) for national security", quote := "National security exemption means an exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/7", some 7⟩, rules := [{ kind := .definition, who := "Sound Level", what := "20 times log base 10 of ratio of sound pressure to 20 micropascals", quote := "Sound Level means 20 times the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/8", some 8⟩, rules := [{ kind := .definition, who := "Sound Pressure Level", what := "20 times log base 10 of ratio to 20 micropascals in decibels", quote := "Sound Pressure Level means in decibels," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/9", some 9⟩, rules := [{ kind := .definition, who := "dB(A)", what := "standard abbreviation for A-weighted sound levels in decibels", quote := "dB(A) means the standard abbreviation for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/10", some 10⟩, rules := [{ kind := .definition, who := "Highway", what := "streets, roads, and public ways in any State", quote := "Highway means the streets, roads, and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/11", some 11⟩, rules := [{ kind := .definition, who := "Fast Meter Response", what := "fast dynamic response of sound level meter complying with ANSI S1.4-1971", quote := "Fast Meter Response means that the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/12", some 12⟩, rules := [{ kind := .definition, who := "Person", what := "individual, corporation, partnership, association, or governmental entity with exceptions", quote := "Person means an individual, corporation, partnership," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/13", some 13⟩, rules := [{ kind := .definition, who := "Reasonable assistance", what := "providing timely access to test products and records and copying or testing", quote := "Reasonable assistance means providing timely and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/14", some 14⟩, rules := [{ kind := .definition, who := "Ultimate purchaser", what := "first person who in good faith purchases product other than for resale", quote := "Ultimate purchaser means the first person" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/15", some 15⟩, rules := [{ kind := .definition, who := "New product", what := "product title never transferred to ultimate purchaser, or imported post-effective date", quote := "New product means (i) a product" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/16", some 16⟩, rules := [{ kind := .definition, who := "Manufacturer", what := "person manufacturing, assembling, importing new products, or controlled distributor agent", quote := "Manufacturer means any person engaged in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/17", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/17/i", some 18⟩, rules := [{ kind := .definition, who := "Commerce", what := "trade, traffic, commerce, or transportation between State and outside place", quote := "Between a place in a State" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/17/ii", some 19⟩, rules := [{ kind := .definition, who := "Commerce", what := "trade, traffic, commerce, or transportation affecting interstate commerce", refs := [⟨UsLaw.Cfr.T40.«s205.2», "a/17/i", some 18⟩], quote := "Which affects trade, traffic, commerce," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/18", some 20⟩, rules := [{ kind := .definition, who := "Distribute in commerce", what := "sell in, offer for sale in, or introduce into commerce", quote := "Distribute in commerce means sell in," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/19", some 21⟩, rules := [{ kind := .definition, who := "State", what := "District of Columbia, Puerto Rico, Virgin Islands, American Samoa, Guam, Trust Territory", quote := "State includes the District of Columbia," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/20", some 22⟩, rules := [{ kind := .definition, who := "Federal Agency", what := "executive agency under 5 U.S.C. 105 and US Postal Service", refs := [⟨UsLaw.Usc.T5.«s105», "", none⟩], quote := "Federal Agency means an executive agency" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/21", some 23⟩, rules := [{ kind := .definition, who := "Environmental noise", what := "intensity, duration, and character of sounds from all sources", quote := "Environmental noise means the intensity, duration," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/22", some 24⟩, rules := [{ kind := .definition, who := "Warranty", what := "warranty required by section 6(c)(1) of the Act", quote := "Warranty means the warranty required by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/23", some 25⟩, rules := [{ kind := .definition, who := "Tampering", what := "acts prohibited by section 10(a)(2) of the Act", quote := "Tampering means those acts prohibited by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/24", some 26⟩, rules := [{ kind := .definition, who := "Maintenance instructions or instructions", what := "instructions for maintenance, use, and repair required under section 6(c)(1)", quote := "Maintenance instructions or instructions means those" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/25", some 27⟩, rules := [{ kind := .definition, who := "Type I Sound Level Meter", what := "sound level meter meeting Type I requirements of ANSI S1.4-1972", quote := "Type I Sound Level Meter means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/26", some 28⟩, rules := [{ kind := .definition, who := "Testing exemption", what := "exemption from prohibitions of section 10(a)(1)–(3), (5) for research or training", quote := "Testing exemption means an exemption from" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/27", some 29⟩, rules := [{ kind := .definition, who := "Product", what := "transportation equipment regulated under this part including test product", refs := [⟨UsLaw.Cfr.T40.«s205.2», "a/28", some 30⟩], quote := "Product means any transportation equipment for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.2», "a/28", some 30⟩, rules := [{ kind := .definition, who := "Test product", what := "product required to be tested pursuant to this part", refs := [⟨UsLaw.Cfr.T40.«s205.2», "a/27", some 29⟩], quote := "Test product means any product that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s205_3 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.3», "", none⟩, rules := [{ kind := .effect, who := "words in this part", what := "singular imports plural and masculine imports feminine and vice versa", quote := "singular shall be deemed to import" }] }],
+    worded := [none] }
+
+noncomputable def c_s205_4 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "a", some 0⟩, rules := [{ kind := .purpose, who := "anyone", what := "define purpose of inspection and monitoring activities conducted under this section", refs := [⟨UsLaw.Cfr.T40.«s205.4», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.4», "c/1", some 6⟩], quote := "inspection or monitoring activities conducted under" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "b", some 1⟩, rules := [{ kind := .power, who := "the Director, Noise Enforcement Division", what := "request manufacturer admit EPA Enforcement Officer during operating hours", refs := [⟨UsLaw.Cfr.T40.«s205.4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s205.4», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s205.4», "b/3", some 4⟩], quote := "Director, Noise Enforcement Division, may request" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "c/1/i", some 7⟩, rules := [{ kind := .power, who := "an EPA Enforcement Officer", what := "inspect, monitor test product assembly, testing, maintenance, and verify calibration", quote := "To inspect and monitor test product" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "c/1/ii", some 8⟩, rules := [{ kind := .power, who := "an EPA Enforcement Officer", what := "inspect products prior to their distribution in commerce", quote := "To inspect products prior to their" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "c/1/iii", some 9⟩, rules := [{ kind := .power, who := "an EPA Enforcement Officer", what := "inspect and photograph product parts and components reasonably related to entry", quote := "inspect and photograph any part or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "c/1/iv", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "c/1/v", some 11⟩, rules := [{ kind := .power, who := "an EPA Enforcement Officer", what := "obtain reasonable assistance from persons in charge of facility", quote := "obtain from those in charge of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "c/3", some 13⟩, rules := [{ kind := .effect, who := "this section", what := "applies whether facility is owned by manufacturer or its agent", refs := [⟨UsLaw.Cfr.T40.«s205.4», "b", some 1⟩], quote := "provisions of this section apply whether" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "d/1", some 15⟩, rules := [{ kind := .definition, who := "EPA Enforcement Officer", what := "employee of EPA Office of Enforcement displaying credentials and designation letter", quote := "EPA Enforcement Officer” is an employee" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "d/2", some 16⟩, rules := [{ kind := .definition, who := "operating hours", what := "times non-custodial personnel work and access test product storage areas", quote := "operating hours” shall mean all times" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "d/3", some 17⟩, rules := [{ kind := .definition, who := "operating hours", what := "times product manufacture, testing, record compilation, or audit testing occurs", quote := "operating hours” shall mean all times" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "e", some 18⟩, rules := [{ kind := .duty, who := "the manufacturer", what := "admit EPA Enforcement Officer who presents warrant authorizing entry", refs := [⟨UsLaw.Cfr.T40.«s205.4», "d/1", some 15⟩], quote := "manufacturer shall admit to a facility" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "e/1", some 19⟩, rules := [{ kind := .effect, who := "any person", what := "refusing entry without warrant is not violation of regulation or Act", quote := "not a violation of this regulation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.4», "e/2", some 20⟩, rules := [{ kind := .power, who := "the Administrator or his designee", what := "proceed ex parte to obtain warrant whether or not manufacturer refused", quote := "may proceed ex parte to obtain" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s205_5_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.5-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.5-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "a new product", what := "exempt from section 10(a)(1), (2), (3), and (5) prohibitions", cond := ["labeled and used solely for research, studies, training"], quote := "shall be exempt from the prohibitions" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.5-1», "b", some 1⟩, rules := [{ kind := .effect, who := "any person", what := "no request for a testing exemption is required", quote := "No request for a testing exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.5-1», "c", some 2⟩, rules := [{ kind := .effect, who := "any testing exemption", what := "void ab initio if product is distributed in commerce for other uses", refs := [⟨UsLaw.Cfr.T40.«s205.5-1», "a", some 0⟩], quote := "shall be void ab initio with" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s205_5_2 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.5-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.5-2», "a", some 0⟩, rules := [{ kind := .exemption, who := "a new product", what := "exempt from section 10(a)(1), (2), (3), and (5) prohibitions", cond := ["conforms with national security specifications and is labeled"], quote := "shall be exempt from the prohibitions" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.5-2», "b", some 1⟩, rules := [{ kind := .effect, who := "any person", what := "no request for a national security exemption is required", quote := "No request for a national security" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.5-2», "c", some 2⟩, rules := [{ kind := .effect, who := "any national security exemption", what := "void ab initio if distributed in commerce for other uses", refs := [⟨UsLaw.Cfr.T40.«s205.5-2», "a", some 0⟩], quote := "shall be void ab initio with" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.5-2», "d", some 3⟩, rules := [{ kind := .power, who := "the Administrator", what := "exclude manufacturer or person from section 11(a) liabilities", cond := ["manufacturer had no knowledge and made reasonable non-distribution efforts"], refs := [⟨UsLaw.Cfr.T40.«s205.5-2», "d/1", some 4⟩, ⟨UsLaw.Cfr.T40.«s205.5-2», "d/2", some 5⟩], quote := "may be excluded from the application" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.5-2», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.5-2», "d/2", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s205_5_3 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.5-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.5-3», "a", some 0⟩, rules := [{ kind := .exemption, who := "a new product", what := "exempt from section 10(a)(1), (2), (3), and (4) prohibitions", cond := ["intended solely for export and labeled on container and product"], quote := "shall be exempt from the prohibitions" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.5-3», "b", some 1⟩, rules := [{ kind := .effect, who := "any person", what := "no request for an export exemption is required", quote := "No request for an export exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.5-3», "c", some 2⟩, rules := [{ kind := .power, who := "the Administrator", what := "consider export exemption void ab initio if distributed for State use", refs := [⟨UsLaw.Cfr.T40.«s205.5-3», "a", some 0⟩], quote := "Administrator may consider any export exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.5-3», "d", some 3⟩, rules := [{ kind := .duty, who := "the Administrator", what := "consider manufacturer knowledge and reasonable prevention efforts before section 11(d)(1) action", refs := [⟨UsLaw.Cfr.T40.«s205.5-3», "d/1", some 4⟩, ⟨UsLaw.Cfr.T40.«s205.5-3», "d/2", some 5⟩], quote := "Administrator will consider:" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.5-3», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.5-3», "d/2", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s205_50 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.50», "a", some 0⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to new vehicles over 10,000 lbs GVWR transporting property", exc := ["otherwise provided in these regulations"], refs := [⟨UsLaw.Cfr.T40.«s205.50», "b", some 1⟩], quote := "provisions of this subpart apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.50», "b", some 1⟩, rules := [{ kind := .exemption, who := "buses and special purpose equipment", what := "exempt from the provisions of this subpart", quote := "provisions of the subpart do not" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s62_5150 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5150»,
+noncomputable def c_s205_51 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.51»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5150», "", none⟩, rules := [{ kind := .procedure, who := "Maryland Department of the Environment", what := "submitted 111(d) Plan for MSW Landfills under subpart Cc", when := "March 23, 1999", quote := "submitted to the Environmental Protection Agency" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a", some 0⟩, rules := [{ kind := .effect, who := "all undefined terms", what := "have meaning given in Act or other subparts of part", quote := "all terms not defined herein shall" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Acceptable Quality Level", what := "maximum percentage of failing vehicles considered satisfactory as process average", quote := "Acceptable Quality Level means the maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Acceptance of a batch", what := "noncomplying vehicles in batch sample is at or below acceptance number", quote := "Acceptance of a batch means that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Batch", what := "collection of designated vehicles from which batch sample is drawn", quote := "Batch means the collection of vehicles" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Batch size", what := "number of vehicles designated by Administrator in test request", quote := "Batch size means the number as" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Batch sample", what := "collection of vehicles drawn from batch from which test samples drawn", quote := "Batch sample means the collection of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/6", some 6⟩, rules := [{ kind := .definition, who := "Batch sample size", what := "number of vehicles of same category/configuration in batch sample", quote := "Batch sample size means the number" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/7", some 7⟩, rules := [{ kind := .definition, who := "Cab over axle or cab over engine", what := "cab directly above engine and front axle tilting forward for access", quote := "Cab over axle or cab over" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/8", some 8⟩, rules := [{ kind := .definition, who := "Category", what := "group of vehicle configurations identical with respect to § 205.55-2 parameters", refs := [⟨UsLaw.Cfr.T40.«s205.55-2», "", none⟩], quote := "Category means a group of vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/9", some 9⟩, rules := [{ kind := .definition, who := "Configuration", what := "basic classification unit identical with respect to § 205.55-3 parameters", refs := [⟨UsLaw.Cfr.T40.«s205.55-3», "", none⟩], quote := "Configuration means the basic classification unit" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/10", some 10⟩, rules := [{ kind := .definition, who := "Acceptance of a Batch sequence", what := "rejected batches in sequence is at or below acceptance number", quote := "Acceptance of a Batch sequence means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/11", some 11⟩, rules := [{ kind := .definition, who := "Rejection of a Batch sequence", what := "rejected batches in sequence is at or above rejection number", quote := "Rejection of a Batch sequence means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/12", some 12⟩, rules := [{ kind := .definition, who := "Capable of Transportation of Property on a street or highway", what := "self-propelled, over 25 mph cruising speed, highway-equipped, not impractical", refs := [⟨UsLaw.Cfr.T40.«s205.51», "a/12/i", some 13⟩, ⟨UsLaw.Cfr.T40.«s205.51», "a/12/ii", some 14⟩, ⟨UsLaw.Cfr.T40.«s205.51», "a/12/iii", some 15⟩, ⟨UsLaw.Cfr.T40.«s205.51», "a/12/iv", some 16⟩], quote := "Capable of Transportation of Property on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/12/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/12/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/12/iii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/12/iv", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/13", some 17⟩, rules := [{ kind := .definition, who := "Exhaust System", what := "system providing enclosed flow of exhaust gas from port to atmosphere", quote := "Exhaust System means the system comprised" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/14", some 18⟩, rules := [{ kind := .definition, who := "Gross Combination Weight Rating (GCWR)", what := "loaded weight value specified by manufacturer for combination vehicle", quote := "Gross Combination Weight Rating (GCWR) means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/15", some 19⟩, rules := [{ kind := .definition, who := "Gross Vehicle Weight Rating (GVWR)", what := "loaded weight value specified by manufacturer for single vehicle", quote := "Gross Vehicle Weight Rating (GVWR) means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/16", some 20⟩, rules := [{ kind := .definition, who := "Inspection Criteria", what := "rejection and acceptance numbers associated with a particular sampling plan", quote := "Inspection Criteria means the rejection and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/17", some 21⟩, rules := [{ kind := .definition, who := "Model year", what := "manufacturer annual production period including January 1, or calendar year", quote := "Model year means the manufacturer's annual" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/18", some 22⟩, rules := [{ kind := .definition, who := "Noise Control System", what := "vehicle component whose primary purpose is to control/reduce emitted noise", quote := "Noise Control System includes any vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/19", some 23⟩, rules := [{ kind := .definition, who := "Noise emission test", what := "test conducted pursuant to measurement methodology specified in this subpart", quote := "Noise emission test means a test" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/20", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/21", some 25⟩, rules := [{ kind := .definition, who := "Rejection of a batch", what := "noncomplying vehicles in batch sample is at or above rejection number", quote := "Rejection of a batch means the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/22", some 26⟩, rules := [{ kind := .definition, who := "Shift", what := "regular production work period for one group of workers", quote := "Shift means the regular production work" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/23", some 27⟩, rules := [{ kind := .definition, who := "Test sample", what := "collection of vehicles drawn from batch sample receiving noise tests", quote := "Test sample means the collection of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/24", some 28⟩, rules := [{ kind := .definition, who := "Failing vehicle", what := "vehicle whose measured emissions exceed the applicable standard", quote := "Failing vehicle means that the measured" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/25", some 29⟩, rules := [{ kind := .definition, who := "Acceptance of a vehicle", what := "vehicle whose measured emissions conform to applicable standard", quote := "Acceptance of a vehicle means that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/26", some 30⟩, rules := [{ kind := .definition, who := "Tampering", what := "acts prohibited by section 10(a)(2) of the Act", quote := "Tampering means those acts prohibited by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/27", some 31⟩, rules := [{ kind := .definition, who := "Test sample size", what := "number of vehicles in a test sample", quote := "Test sample size means the number" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/28", some 32⟩, rules := [{ kind := .definition, who := "Test vehicle", what := "vehicle selected and used to demonstrate compliance with standards", quote := "Test vehicle means a vehicle selected" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.51», "a/29", some 33⟩, rules := [{ kind := .definition, who := "Vehicle", what := "motor vehicle over 10,000 lbs GVWR capable of highway property transport", quote := "Vehicle means any motor vehicle, machine" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s205_52 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.52», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturers", what := "design, build, equip vehicles to meet low speed noise limits", when := "manufactured after January 1, 1979", amt := "83 dBA; 80 dBA", quote := "Vehicles which are manufactured after the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.52», "b", some 1⟩, rules := [{ kind := .effect, who := "standards in paragraph (a)", what := "refer to sound emissions measured under § 205.54-1,2", refs := [⟨UsLaw.Cfr.T40.«s205.52», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s205.54-1», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.54-2», "", none⟩], quote := "standards set forth in paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.52», "c", some 2⟩, rules := [{ kind := .duty, who := "every manufacturer of a new motor vehicle", what := "comply with subpart provisions prior to section 10(a)(1) actions", refs := [⟨UsLaw.Cfr.T40.«s205.52», "a", some 0⟩], quote := "Every manufacturer of a new motor" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.52», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.52», "e", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s205_54 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54», "", none⟩, rules := [{ kind := .procedure, who := "the Administrator", what := "determine vehicle conformity with § 205.52 standards using described test program", refs := [⟨UsLaw.Cfr.T40.«s205.52», "", none⟩], quote := "procedures described in this and subsequent" }] }],
     worded := [none] }
 
-noncomputable def c_s62_5151 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5151»,
+noncomputable def c_s205_54_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.54-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5151», "", none⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Maryland existing MSW landfills meeting construction and waste acceptance criteria", scope := "Maryland", quote := "applies to all Maryland existing municipal" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "use specified instrumentation where applicable", quote := "following instrumentation shall be used, where" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "use sound level meter meeting Type 1 requirements", refs := [⟨UsLaw.Cfr.T40.«s205.54-2», "", none⟩], quote := "sound level meter which meets the Type 1" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "use calibrator accurate to ±0.5 dB checked annually", amt := "±0.5 dB", quote := "calibrator shall produce a sound pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "a/3", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "use engine-speed tachometer accurate within ±2 percent", amt := "±2 percent", quote := "tachometer which is accurate within ±2 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "a/4", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "use wind speed device accurate within ±10 percent", amt := "±10 percent", quote := "measurement of ambient wind speed accurate" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "a/5", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "use thermometer accurate within ±1 C", amt := "±1 C", quote := "measurement of ambient temperature accurate within" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "a/6", some 6⟩, rules := [{ kind := .duty, who := "tester", what := "use barometer accurate within ±1 percent", amt := "±1 percent", quote := "measurement of ambient pressure accurate within" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/1", some 8⟩, rules := [{ kind := .duty, who := "tester", what := "ensure truck radiates into free field over reflecting plane", quote := "test site shall be such that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/2", some 9⟩, rules := [{ kind := .duty, who := "tester", what := "locate and orient microphone as specified", amt := "50 feet ±4 in.", quote := "microphone shall be located 50 feet" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/3", some 10⟩, rules := [{ kind := .duty, who := "tester", what := "establish acceleration point 50 feet before microphone point", amt := "50 feet", quote := "acceleration point shall be established on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/4", some 11⟩, rules := [{ kind := .duty, who := "tester", what := "establish end point 100 feet from acceleration point", amt := "100 feet", quote := "end point shall be established on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/5", some 12⟩, rules := [{ kind := .definition, who := "end zone", what := "last 40 feet of vehicle path prior to end point", amt := "40 feet", quote := "end zone is the last 40" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/6", some 13⟩, rules := [{ kind := .definition, who := "measurement area", what := "triangular paved area formed by specified test points", quote := "measurement area shall be the triangular" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/7", some 14⟩, rules := [{ kind := .duty, who := "tester", what := "use front of vehicle as path reference point", exc := ["b/7/i", "b/7/ii"], quote := "reference point on the vehicle, to indicate" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/7/i", some 15⟩, rules := [{ kind := .duty, who := "tester", what := "use front and rear reference points", cond := ["distance front to exhaust outlet exceeds 200 inches"], amt := "200 inches", quote := "tests shall be run using both" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/7/ii", some 16⟩, rules := [{ kind := .duty, who := "tester", what := "use rear of vehicle as reference point", cond := ["engine is rearward of chassis center"], quote := "rear of the vehicle shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/8", some 17⟩, rules := [{ kind := .duty, who := "tester", what := "maintain flatness of vehicle-microphone plane within ±2 inches", amt := "±2 inches", quote := "plane containing the vehicle path and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/9", some 18⟩, rules := [{ kind := .prohibition, who := "tester", what := "make measurements during precipitation or on wet or snow-covered road", quote := "Measurements shall not be made when" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/10", some 19⟩, rules := [{ kind := .prohibition, who := "bystander", what := "be within 50 feet of vehicle path or instrument", exc := ["single person behind observer reading meter"], amt := "50 feet", quote := "not more than one person, other" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/11", some 20⟩, rules := [{ kind := .duty, who := "tester", what := "ensure background A-weighted level is at least 10 dB below regulated", amt := "10 dB", quote := "sound level observed at the test" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/12", some 21⟩, rules := [{ kind := .duty, who := "tester", what := "ensure travel road surface and measurement area are smooth pavement", quote := "surface within the test site upon" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/13", some 22⟩, rules := [{ kind := .duty, who := "tester", what := "test diesel vehicles using specified fuel with cetane 42 to 50", amt := "cetane 42 to 50", quote := "Vehicles with diesel engines shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/14", some 23⟩, rules := [{ kind := .duty, who := "tester", what := "use manufacturer recommended grade of gasoline", quote := "Vehicles with gasoline engines shall use" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "b/15", some 24⟩, rules := [{ kind := .permission, who := "tester", what := "test vehicles with thermostatically controlled fan not operating", quote := "radiator fans may be tested with" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "c", some 25⟩, rules := [{ kind := .duty, who := "tester", what := "use full throttle acceleration and closed throttle deceleration tests", quote := "Full throttle acceleration and closed throttle" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "c/1/i", some 27⟩, rules := [{ kind := .duty, who := "tester", what := "select highest gear and initial speed satisfying specified conditions", quote := "Select the highest rear axle and/or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "c/1/i/c/1", some 31⟩, rules := [{ kind := .duty, who := "tester", what := "decrease approach rpm by 100 rpm increments", cond := ["governed rpm attained before reaching end zone"], amt := "100 rpm", quote := "decrease the approach rpm in 100" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "c/1/i/c/2", some 32⟩, rules := [{ kind := .duty, who := "tester", what := "select next lower gear", cond := ["governed rpm not attained until beyond end zone"], quote := "select the next lower gear until" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "c/1/i/c/3", some 33⟩, rules := [{ kind := .duty, who := "tester", what := "unload vehicle or increase approach rpm in 100 rpm increments", cond := ["lowest gear reaches governed rpm beyond end zone"], amt := "100 rpm", quote := "unload the vehicle and/or increase the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "c/1/ii", some 34⟩, rules := [{ kind := .duty, who := "tester", what := "approach at selected speed and gear then establish wide-open throttle", refs := [⟨UsLaw.Cfr.T40.«s205.54-1», "c", some 25⟩, ⟨UsLaw.Cfr.T40.«s205.54-1», "b/7", some 14⟩], quote := "approach the acceleration point using the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "c/1/iii", some 35⟩, rules := [{ kind := .duty, who := "tester", what := "avoid wheel slip which affects maximum sound level", quote := "Wheel slip which affects maximum sound" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "c/2/i", some 37⟩, rules := [{ kind := .duty, who := "tester", what := "select highest gear without shifting and initial vehicle speed", quote := "Select the highest gear axle and/or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "c/2/i/c/1", some 41⟩, rules := [{ kind := .duty, who := "tester", what := "decrease approach rpm in 100 rpm increments", cond := ["governed rpm attained before end zone"], amt := "100 rpm", quote := "decrease the approach rpm in 100" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "c/2/i/c/2", some 42⟩, rules := [{ kind := .duty, who := "tester", what := "select next lower gear", cond := ["governed rpm not attained until beyond end zone"], quote := "select the next lower gear until" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "c/2/i/c/3", some 43⟩, rules := [{ kind := .duty, who := "tester", what := "unload vehicle or increase approach rpm in 100 rpm increments", cond := ["lowest gear reaches governed rpm beyond end zone"], amt := "100 rpm", quote := "unload the vehicle and/or increase the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "c/2/i/c/4", some 44⟩, rules := [{ kind := .duty, who := "tester", what := "begin acceleration 10 feet closer to end zone", cond := ["rpm attained before end zone and approach cannot lower"], amt := "10 feet", quote := "begin acceleration at a point 10" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "c/2/i/c/5", some 45⟩, rules := [{ kind := .duty, who := "tester", what := "repeat instructions until governed rpm attained in end zone", refs := [⟨UsLaw.Cfr.T40.«s205.54-1», "c/2/i/c/4", some 44⟩], quote := "repeat the instructions in paragraph (c)(2)(i)(c)(4)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "c/2/ii", some 46⟩, rules := [{ kind := .duty, who := "tester", what := "approach at selected gear and speed and establish wide-open throttle", refs := [⟨UsLaw.Cfr.T40.«s205.54-1», "c/2/i", some 37⟩, ⟨UsLaw.Cfr.T40.«s205.54-1», "b/7", some 14⟩], quote := "approach the acceleration point using the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "d/2/i", some 55⟩, rules := [{ kind := .duty, who := "tester", what := "consider ambient weather condition effects on instruments", quote := "effects of ambient weather conditions on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "d/2/ii", some 56⟩, rules := [{ kind := .duty, who := "tester", what := "consider signal levels, terminating impedances, and cable lengths", quote := "Proper signal levels, terminating impedances, and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-1», "d/2/iii", some 57⟩, rules := [{ kind := .duty, who := "tester", what := "conduct field calibrations immediately before and after each test sequence", quote := "Field calibration shall be made immediately" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 31, some 32, some 33, some 34, some 35, some 37, some 41, some 42, some 43, some 44, some 45, some 46, some 55, some 56, some 57] }
 
-noncomputable def c_s62_5152 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5152»,
+noncomputable def c_s205_54_2 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.54-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5152», "", none⟩, rules := [{ kind := .effect, who := "plan", what := "effective November 8, 1999 for municipal solid waste landfills", when := "November 8, 1999", quote := "effective date of the plan for" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-2», "a", some 0⟩, rules := [{ kind := .effect, who := "data acquisition system", what := "qualifies as equivalent to Type 1 sound level meter upon compliance", refs := [⟨UsLaw.Cfr.T40.«s205.54-2», "b", some 25⟩], quote := "may be established as equivalent to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "data acquisition system", what := "maintain frequency response within Table 205.1 tolerances", quote := "overall steady-state frequency response of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-2», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "detector", what := "maintain rms indication difference within 0.5 dB between test signals", amt := "0.5 dB", quote := "difference between the level indicated for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-2», "a/1/iii/A", some 5⟩, rules := [{ kind := .duty, who := "indicating meter", what := "graduate scale in 1 dB steps", amt := "1 dB", quote := "scale shall be graduated in 1" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-2», "a/1/iii/B", some 6⟩, rules := [{ kind := .duty, who := "indicating meter", what := "keep scale indication within 0.2 dB of true signal value", amt := "0.2 dB", quote := "No scale indication shall be more" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.54-2», "a/1/iii/C", some 7⟩, rules := [{ kind := .duty, who := "indicating meter", what := "maintain tone burst maximum indication within −2 to 0 dB", amt := "−2 to 0 dB", quote := "Maximum indication for an input signal" }] }],
+    worded := [some 0, some 1, some 3, some 5, some 6, some 7] }
 
-noncomputable def c_s62_5160 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5160»,
+noncomputable def c_s205_55_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.55-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5160», "a", some 0⟩, rules := [{ kind := .procedure, who := "Maryland", what := "submitted Section 111(d)/129 plan for HMIWIs and COMAR 26.11.08", when := "April 14, 2000", quote := "Section 111(d)/129 plan for HMIWIs and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5160», "b", some 1⟩, rules := [{ kind := .procedure, who := "Maryland", what := "submitted Section 111(d)/129 plan for HMIWIs and COMAR regulations", when := "January 10, 2013", quote := "Section 111(d)/129 plan for HMIWIs and" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "label vehicle in accordance with § 205.55-5", exc := ["/us/cfr/t40/s205.5"], refs := [⟨UsLaw.Cfr.T40.«s205.55-5», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.5», "", none⟩], quote := "Shall be labeled in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conform to applicable noise emission standard in § 205.52", exc := ["/us/cfr/t40/s205.5"], refs := [⟨UsLaw.Cfr.T40.«s205.52», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.5», "", none⟩], quote := "Shall conform to the applicable noise" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-1», "b", some 3⟩, rules := [{ kind := .effect, who := "paragraph (a) requirements", what := "apply to new complete vehicles distributed in commerce", refs := [⟨UsLaw.Cfr.T40.«s205.55-1», "a", some 0⟩], quote := "requirements of paragraph (a) apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-1», "c", some 4⟩, rules := [{ kind := .exemption, who := "subsequent manufacturer", what := "need not fulfill labeling requirement if already complied with", refs := [⟨UsLaw.Cfr.T40.«s205.55-1», "a/1", some 1⟩], quote := "need not fulfill the requirements of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s62_5161 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5161»,
+noncomputable def c_s205_55_2 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.55-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5161», "a", some 0⟩, rules := [{ kind := .effect, who := "plan submitted April 14, 2000", what := "applies to Maryland existing HMIWIs constructed on or before June 20, 1996", when := "on or before June 20, 1996", scope := "Maryland", quote := "applies to all existing HMIWIs located" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5161», "b", some 1⟩, rules := [{ kind := .effect, who := "plan submittal of January 10, 2013", what := "applies to all existing HMIWIs defined in approved Maryland plan", scope := "Maryland", quote := "submittal applies to all existing HMIWIs" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "first manufacturers of vehicles", what := "verify configurations under subpart requirements", refs := [⟨UsLaw.Cfr.T40.«s205.55-2», "", none⟩], quote := "first manufactures of such vehicles must" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "a/3", some 3⟩, rules := [{ kind := .power, who := "Administrator", what := "require shipment of test vehicles to EPA facility", refs := [⟨UsLaw.Cfr.T40.«s205.55-2», "", none⟩], quote := "Administrator may require that the manufacturer" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "test vehicle selected under 205.57-2 under 205.54", refs := [⟨UsLaw.Cfr.T40.«s205.54», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.57-2», "", none⟩], quote := "Testing in accordance with § 205.54" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "b/2", some 6⟩, rules := [{ kind := .effect, who := "test vehicle", what := "must comply with applicable standard under 205.54", refs := [⟨UsLaw.Cfr.T40.«s205.54», "", none⟩], quote := "Compliance of the test vehicle with" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "elect representative testing to verify configuration", refs := [⟨UsLaw.Cfr.T40.«s205.55-2», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i", some 9⟩], quote := "manufacturer may elect to verify the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i", some 9⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "group configurations into category by specified parameters", refs := [⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/a/1", some 11⟩, ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/a/2", some 12⟩, ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/a/3", some 13⟩, ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/a/4", some 14⟩, ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/a/5", some 15⟩, ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/a/6", some 16⟩, ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/a/7", some 17⟩, ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/e", some 21⟩], quote := "Grouping configurations into a category where" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/a/1", some 11⟩, rules := [{ kind := .definition, who := "engine type parameter", what := "includes gasoline two stroke cycle", refs := [⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i", some 9⟩], quote := "Gasoline—two stroke cycle." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/a/2", some 12⟩, rules := [{ kind := .definition, who := "engine type parameter", what := "includes gasoline four stroke cycle", refs := [⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i", some 9⟩], quote := "Gasoline—four stroke cycle." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/a/3", some 13⟩, rules := [{ kind := .definition, who := "engine type parameter", what := "includes diesel two stroke cycle", refs := [⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i", some 9⟩], quote := "Diesel—two stroke cycle." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/a/4", some 14⟩, rules := [{ kind := .definition, who := "engine type parameter", what := "includes diesel four stroke cycle", refs := [⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i", some 9⟩], quote := "Diesel—four stroke cycle." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/a/5", some 15⟩, rules := [{ kind := .definition, who := "engine type parameter", what := "includes rotary wankel", refs := [⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i", some 9⟩], quote := "Rotary—wankel." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/a/6", some 16⟩, rules := [{ kind := .definition, who := "engine type parameter", what := "includes turbine", refs := [⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i", some 9⟩], quote := "Turbine." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/a/7", some 17⟩, rules := [{ kind := .definition, who := "category parameters", what := "includes other engine type, manufacturer, displacement, configuration", refs := [⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i", some 9⟩], quote := "Other. (b) Engine manufacturer. (c) Engine" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i/e", some 21⟩, rules := [{ kind := .definition, who := "series parameter", what := "cab design including conventional, cab over engine, cab forward", refs := [⟨UsLaw.Cfr.T40.«s205.55-2», "c/1/i", some 9⟩], quote := "Series (i.e., cab design) including" },
+        { kind := .procedure, who := "manufacturer", what := "identify highest sound pressure level configuration and test", refs := [⟨UsLaw.Cfr.T40.«s205.54», "", none⟩, ⟨UsLaw.Cfr.T40.«s205.57-2», "", none⟩], quote := "Identifying the configuration within each category" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "e/1", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "select new test vehicle from another configuration", cond := ["manufacturer elects representative alternative", "vehicle non-compliant"], refs := [⟨UsLaw.Cfr.T40.«s205.55-2», "c/1", some 8⟩], quote := "new test vehicle from another configuration" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-2», "e/2", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "modify test vehicle and all production vehicles identically", cond := ["manufacturer elects modification alternative", "vehicle non-compliant"], refs := [⟨UsLaw.Cfr.T40.«s205.55-2», "", none⟩], quote := "Modify the test vehicle and demonstrate" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 21, some 29, some 30] }
 
-noncomputable def c_s62_5162 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5162»,
+noncomputable def c_s205_55_3 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.55-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5162», "a", some 0⟩, rules := [{ kind := .effect, who := "plan submitted April 14, 2000", what := "effective October 20, 2000", when := "October 20, 2000", quote := "effective date of the plan submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5162», "b", some 1⟩, rules := [{ kind := .effect, who := "plan submitted January 10, 2013", what := "effective May 30, 2017", when := "May 30, 2017", quote := "effective date of the plan submitted" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-3», "a", some 0⟩, rules := [{ kind := .effect, who := "vehicle configuration", what := "determined by each combination of specified parameters", refs := [⟨UsLaw.Cfr.T40.«s205.55-3», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s205.55-3», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s205.55-3», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T40.«s205.55-3», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T40.«s205.55-3», "a/2", some 6⟩, ⟨UsLaw.Cfr.T40.«s205.55-3», "a/2/ii", some 8⟩], quote := "separate vehicle configuration shall be determined" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-3», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "exhaust system configuration parameter", what := "includes single vertical", refs := [⟨UsLaw.Cfr.T40.«s205.55-3», "a", some 0⟩], quote := "Exhaust system configuration. (i) Single vertical." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-3», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "exhaust system configuration parameter", what := "includes dual vertical", refs := [⟨UsLaw.Cfr.T40.«s205.55-3», "a", some 0⟩], quote := "Dual vertical." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-3», "a/1/iii", some 4⟩, rules := [{ kind := .definition, who := "exhaust system configuration parameter", what := "includes single horizontal", refs := [⟨UsLaw.Cfr.T40.«s205.55-3», "a", some 0⟩], quote := "Single horizontal." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-3», "a/1/iv", some 5⟩, rules := [{ kind := .definition, who := "exhaust system configuration parameter", what := "includes dual horizontal", refs := [⟨UsLaw.Cfr.T40.«s205.55-3», "a", some 0⟩], quote := "Dual horizontal." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-3», "a/2", some 6⟩, rules := [{ kind := .definition, who := "air induction system parameter", what := "includes natural", refs := [⟨UsLaw.Cfr.T40.«s205.55-3», "a", some 0⟩], quote := "Air induction system (engine). (i) Natural." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-3», "a/2/ii", some 8⟩, rules := [{ kind := .definition, who := "vehicle configuration parameters", what := "includes turbocharged, fan, horsepower, cab, and category parameters", refs := [⟨UsLaw.Cfr.T40.«s205.55-3», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s205.55-2», "", none⟩], quote := "Turbocharged. (3) Fan. (i) Diameter." }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8] }
 
-noncomputable def c_s62_5170 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5170»,
+noncomputable def c_s205_55_4 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.55-4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5170», "", none⟩, rules := [{ kind := .other, who := "Maryland Department of the Environment", what := "negative declaration: no existing SSI units subject to subpart MMMM", scope := "Maryland", quote := "certifying that there are no existing" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "affix permanent legible label to distributed vehicles", when := "at time of manufacture", refs := [⟨UsLaw.Cfr.T40.«s205.52», "", none⟩], quote := "affix a permanent, legible label, of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "attach label permanently in operator compartment", quote := "label shall be permanently attached, in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-4», "a/3", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "print english block letters contrasting with background", exc := ["manufactured solely for use outside US"], refs := [⟨UsLaw.Cfr.T40.«s205.55-4», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T40.«s205.55-4», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T40.«s205.55-4», "a/3/iii", some 6⟩, ⟨UsLaw.Cfr.T40.«s205.55-4», "a/3/iv", some 7⟩], quote := "Labels for vehicles not manufactured solely" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-4», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include Vehicle Noise Emission Control Information heading", refs := [⟨UsLaw.Cfr.T40.«s205.55-4», "a/3", some 3⟩], quote := "The label heading: Vehicle Noise Emission" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-4», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include full corporate name and trademark", refs := [⟨UsLaw.Cfr.T40.«s205.55-4», "a/3", some 3⟩], quote := "Full corporate name and trademark of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-4», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include month and year of manufacture", refs := [⟨UsLaw.Cfr.T40.«s205.55-4», "a/3", some 3⟩], quote := "Month and year of manufacture;" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-4», "a/3/iv", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified noise compliance and prohibition statement", refs := [⟨UsLaw.Cfr.T40.«s205.55-4», "a/3", some 3⟩], quote := "The statement: This Vehicle Conforms to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.55-4», "b", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include words For Export Only on labels", cond := ["vehicles manufactured solely for export"], refs := [⟨UsLaw.Cfr.T40.«s205.55-4», "a/1", some 1⟩], quote := "contain the words “For Export Only.”" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s62_5340 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5340»,
+noncomputable def c_s205_56 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.56»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5340», "a", some 0⟩, rules := [{ kind := .other, who := "Massachusetts", what := "identified Section 111(d) Plan for control of designated pollutants", scope := "Massachusetts", quote := "Massachusetts Plan for the Control of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5340», "b", some 1⟩, rules := [{ kind := .procedure, who := "Massachusetts Department of Environmental Protection", what := "submitted revised State Plan for existing municipal waste combustors", when := "December 18, 2018", refs := [⟨UsLaw.Cfr.T40.«s62.5340», "d/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s62.5340», "d/2", some 7⟩], quote := "as submitted December 18, 2018," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5340», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5340», "c/1", some 3⟩, rules := [{ kind := .effect, who := "plan", what := "applies to existing municipal waste combustors", scope := "Massachusetts", quote := "Municipal waste combustors." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5340», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5340», "d/1", some 6⟩, rules := [{ kind := .effect, who := "EPA", what := "incorporates by reference regulatory material approved by Director of Federal Register", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s62.5340», "d/2", some 7⟩], quote := "material incorporated by reference in this" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5340», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5340», "d/2/i", some 8⟩, rules := [{ kind := .effect, who := "310 CMR 7.08(2)", what := "incorporated by reference excluding designated site assignment and materials separation provisions", quote := "310 CMR 7.08(2): Title 310—Department" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5340», "d/2/ii", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T40.«s205.56», "a/1", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "require submission of vehicles for testing", refs := [⟨UsLaw.Cfr.T40.«s205.54», "", none⟩], quote := "Administrator may require that any vehicles" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.56», "a/2", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "specify testing at manufacturer facility", refs := [⟨UsLaw.Cfr.T40.«s205.56», "", none⟩], quote := "Administrator may specify that he will" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.56», "a/3", some 3⟩, rules := [{ kind := .right, who := "manufacturer", what := "observe tests, copy data, and inspect vehicles", refs := [⟨UsLaw.Cfr.T40.«s205.56», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.56», "a/2", some 2⟩], quote := "manufacturer may observe tests conducted by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.56», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify manufacturer of test facility noncompliance in writing", refs := [⟨UsLaw.Cfr.T40.«s205.54-1», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s205.54-1», "b", some 7⟩], quote := "notify the manufacturer in writing of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.56», "b/2", some 6⟩, rules := [{ kind := .right, who := "manufacturer", what := "request hearing on test facility conformance", when := "within 15 days after receipt", refs := [⟨UsLaw.Cfr.T40.«s205.56», "b/1", some 5⟩, ⟨UsLaw.Usc.T5.«s554», "", none⟩], quote := "manufacturer may at any time within" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.56», "b/3", some 7⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use data from disqualified test facility", cond := ["noncompliance notification has taken effect"], refs := [⟨UsLaw.Cfr.T40.«s205.56», "b/1", some 5⟩], quote := "no data thereafter derived from such" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.56», "b/4", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "request reconsideration of facility disqualification in writing", refs := [⟨UsLaw.Cfr.T40.«s205.56», "b/1", some 5⟩], quote := "manufacturer may request in writing that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.56», "b/5", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify manufacturer of requalification determination", when := "within 10 working days after receipt", refs := [⟨UsLaw.Cfr.T40.«s205.56», "b/4", some 8⟩], quote := "Administrator will notify the manufacturer of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.56», "c/1", some 11⟩, rules := [{ kind := .duty, who := "Administrator", what := "assume reasonable vehicle shipment costs", exc := ["excepted under paragraphs c/1/ii through c/1/iv"], refs := [⟨UsLaw.Cfr.T40.«s205.56», "c/1/ii", some 13⟩, ⟨UsLaw.Cfr.T40.«s205.56», "c/1/iii", some 14⟩, ⟨UsLaw.Cfr.T40.«s205.56», "c/1/iv", some 15⟩], quote := "Administrator will assume all reasonable costs" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.56», "c/1/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.56», "c/1/ii", some 13⟩, rules := [{ kind := .exemption, who := "Administrator", what := "shipment costs for selective enforcement auditing testing", refs := [⟨UsLaw.Cfr.T40.«s205.56», "c/1", some 11⟩, ⟨UsLaw.Cfr.T40.«s205.57», "", none⟩], quote := "Testing of a reasonable number of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.56», "c/1/iii", some 14⟩, rules := [{ kind := .exemption, who := "Administrator", what := "shipment costs during effective test facility nonconformance notice", refs := [⟨UsLaw.Cfr.T40.«s205.56», "c/1", some 11⟩, ⟨UsLaw.Cfr.T40.«s205.56», "b", some 4⟩], quote := "Any testing performed during a period" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.56», "c/1/iv", some 15⟩, rules := [{ kind := .exemption, who := "Administrator", what := "shipment costs if manufacturer refused on-site testing", refs := [⟨UsLaw.Cfr.T40.«s205.56», "c/1", some 11⟩], quote := "Any testing performed at place other" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s62_5350 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.5350»,
+noncomputable def c_s205_57_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s205.57-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.5350», "", none⟩, rules := [{ kind := .other, who := "Massachusetts Department of Environmental Quality Engineering", what := "negative declaration: no existing phosphate fertilizer plants subject to subpart B", scope := "Massachusetts", quote := "certifying that there are no existing" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s205.57-1», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "request testing by test request to manufacturer", refs := [⟨UsLaw.Cfr.T40.«s205.57», "", none⟩], quote := "Administrator will request all testing under" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.57-1», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "exceed annual limit on test requests", exc := ["additional request per rejected batch sequence"], amt := "1 request per 25,000 projected vehicles", refs := [⟨UsLaw.Cfr.T40.«s205.57-1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s205.57-1», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s205.57-7», "", none⟩], quote := "Administrator will not issue to a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.57-1», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "Administrator", what := "exclude requests based on reasonable noncompliance belief", refs := [⟨UsLaw.Cfr.T40.«s205.57-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s205.52», "", none⟩], quote := "Any test request issued against a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.57-1», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "Administrator", what := "exclude incomplete test requests from annual limit", refs := [⟨UsLaw.Cfr.T40.«s205.57-1», "a/1", some 1⟩], quote := "Any test request under which testing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.57-1», "b", some 4⟩, rules := [{ kind := .duty, who := "EPA Enforcement Officer", what := "deliver signed test request to designated plant official", refs := [⟨UsLaw.Cfr.T40.«s205.57-1», "", none⟩], quote := "test request will be signed by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.57-1», "c", some 5⟩, rules := [{ kind := .effect, who := "test request", what := "must specify category, batch, size, plant, time", refs := [⟨UsLaw.Cfr.T40.«s205.57-1», "", none⟩], quote := "test request will specify the vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.57-1», "d", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "select and test batch sample upon receipt", refs := [⟨UsLaw.Cfr.T40.«s205.57-1», "", none⟩], quote := "manufacturer shall, upon receipt of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.57-1», "e/1", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "initiate testing within period specified in request", exc := ["delayed due to weather or uncontrollable conditions"], refs := [⟨UsLaw.Cfr.T40.«s205.57-1», "", none⟩], quote := "Any testing conducted by the manufacturer" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.57-1», "e/2", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "complete emission testing on minimum five vehicles daily", exc := ["weather or Administrator permits fewer"], amt := "5 vehicles per day", refs := [⟨UsLaw.Cfr.T40.«s205.57-1», "", none⟩], quote := "manufacturer shall complete emission testing on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.57-1», "e/3", some 10⟩, rules := [{ kind := .right, who := "manufacturer", what := "24 hours to ship batch sample vehicles", amt := "24 hours", refs := [⟨UsLaw.Cfr.T40.«s205.57-1», "", none⟩], quote := "manufacturer will be allowed 24 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.57-1», "f", some 11⟩, rules := [{ kind := .power, who := "Administrator", what := "order manufacturer to cease vehicle distribution", cond := ["manufacturer refuses to comply with request"], refs := [⟨UsLaw.Cfr.T40.«s205.57-1», "f/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s205.57-1», "f/2", some 13⟩], quote := "Administrator may issue an order to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.57-1», "f/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.57-1», "f/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.57-1», "g", some 14⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "issue cease-to-distribute order if refusal beyond manufacturer control", refs := [⟨UsLaw.Cfr.T40.«s205.57-1», "f", some 11⟩], quote := "cease-to-distribute order shall not be" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s205.57-1», "h", some 15⟩, rules := [{ kind := .procedure, who := "Administrator", what := "issue order only after notice and hearing opportunity", refs := [⟨UsLaw.Cfr.T40.«s205.57-1», "f", some 11⟩], quote := "Any such order shall be issued" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def all : List Coverage := [c_s62_3150, c_s62_3300, c_s62_3325, c_s62_3330, c_s62_3331, c_s62_3332, c_s62_3335, c_s62_3340, c_s62_3341, c_s62_3342, c_s62_3350, c_s62_3351, c_s62_3600, c_s62_3625, c_s62_3630, c_s62_3631, c_s62_3632, c_s62_3640, c_s62_3641, c_s62_3642, c_s62_3645, c_s62_3650, c_s62_3651, c_s62_3652, c_s62_3660, c_s62_3670, c_s62_3680, c_s62_3681, c_s62_3682, c_s62_3840, c_s62_3850, c_s62_3851, c_s62_3852, c_s62_3853, c_s62_3854, c_s62_3910, c_s62_3911, c_s62_3912, c_s62_3913, c_s62_3914, c_s62_3915, c_s62_3916, c_s62_3917, c_s62_3918, c_s62_4100, c_s62_4125, c_s62_4150, c_s62_4175, c_s62_4176, c_s62_4177, c_s62_4178, c_s62_4179, c_s62_4180, c_s62_4181, c_s62_4182, c_s62_4183, c_s62_4350, c_s62_4351, c_s62_4352, c_s62_4353, c_s62_4354, c_s62_4355, c_s62_4370, c_s62_4371, c_s62_4372, c_s62_4373, c_s62_4374, c_s62_4375, c_s62_4620, c_s62_4621, c_s62_4622, c_s62_4623, c_s62_4624, c_s62_4625, c_s62_4626, c_s62_4627, c_s62_4628, c_s62_4629, c_s62_4630, c_s62_4631, c_s62_4632, c_s62_4633, c_s62_4650, c_s62_4660, c_s62_4670, c_s62_4671, c_s62_4675, c_s62_4680, c_s62_4681, c_s62_4845, c_s62_4875, c_s62_4900, c_s62_4925, c_s62_4950, c_s62_4975, c_s62_4980, c_s62_4985, c_s62_4990, c_s62_4995, c_s62_5000, c_s62_5100, c_s62_5101, c_s62_5102, c_s62_5103, c_s62_5110, c_s62_5111, c_s62_5112, c_s62_5120, c_s62_5121, c_s62_5122, c_s62_5127, c_s62_5150, c_s62_5151, c_s62_5152, c_s62_5160, c_s62_5161, c_s62_5162, c_s62_5170, c_s62_5340, c_s62_5350]
+noncomputable def all : List Coverage := [c_s201_13, c_s201_14, c_s201_15, c_s201_16, c_s201_20, c_s201_21, c_s201_22, c_s201_23, c_s201_24, c_s201_25, c_s201_26, c_s201_27, c_s201_28, c_s202_10, c_s202_11, c_s202_12, c_s202_20, c_s202_21, c_s202_22, c_s202_23, c_s203_1, c_s203_2, c_s203_3, c_s203_4, c_s203_5, c_s203_6, c_s203_7, c_s203_8, c_s204_1, c_s204_2, c_s204_3, c_s204_4, c_s204_5_1, c_s204_5_2, c_s204_5_3, c_s204_50, c_s204_51, c_s204_52, c_s204_54, c_s204_55_1, c_s204_55_2, c_s204_55_3, c_s204_55_4, c_s204_56, c_s204_57_1, c_s204_57_2, c_s204_57_3, c_s204_57_4, c_s204_57_5, c_s204_57_6, c_s204_57_7, c_s204_57_8, c_s204_57_9, c_s204_58_1, c_s204_58_2, c_s204_58_3, c_s204_59, c_s205_1, c_s205_150, c_s205_151, c_s205_152, c_s205_153, c_s205_154, c_s205_155, c_s205_157_1, c_s205_157_2, c_s205_157_3, c_s205_158, c_s205_159, c_s205_160_1, c_s205_160_2, c_s205_160_4, c_s205_160_5, c_s205_160_6, c_s205_160_7, c_s205_160_8, c_s205_162_1, c_s205_162_2, c_s205_162_3, c_s205_163, c_s205_164, c_s205_165, c_s205_166, c_s205_167, c_s205_168_1, c_s205_168_11, c_s205_169, c_s205_170, c_s205_171_1, c_s205_171_10, c_s205_171_2, c_s205_171_3, c_s205_171_6, c_s205_171_7, c_s205_171_8, c_s205_171_9, c_s205_172, c_s205_173_1, c_s205_173_2, c_s205_173_3, c_s205_173_4, c_s205_174, c_s205_2, c_s205_3, c_s205_4, c_s205_5_1, c_s205_5_2, c_s205_5_3, c_s205_50, c_s205_51, c_s205_52, c_s205_54, c_s205_54_1, c_s205_54_2, c_s205_55_1, c_s205_55_2, c_s205_55_3, c_s205_55_4, c_s205_56, c_s205_57_1]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s62_3150, c_s62_3300, c_s62_3325, c_s62_3330, c_s62_3331, c_s62_3332, c_s62_3335, c_s62_3340, c_s62_3341, c_s62_3342, c_s62_3350, c_s62_3351, c_s62_3600, c_s62_3625, c_s62_3630, c_s62_3631, c_s62_3632, c_s62_3640, c_s62_3641, c_s62_3642, c_s62_3645, c_s62_3650, c_s62_3651, c_s62_3652, c_s62_3660, c_s62_3670, c_s62_3680, c_s62_3681, c_s62_3682, c_s62_3840, c_s62_3850, c_s62_3851, c_s62_3852, c_s62_3853, c_s62_3854, c_s62_3910, c_s62_3911, c_s62_3912, c_s62_3913, c_s62_3914, c_s62_3915, c_s62_3916, c_s62_3917, c_s62_3918, c_s62_4100, c_s62_4125, c_s62_4150, c_s62_4175, c_s62_4176, c_s62_4177, c_s62_4178, c_s62_4179, c_s62_4180, c_s62_4181, c_s62_4182, c_s62_4183, c_s62_4350, c_s62_4351, c_s62_4352, c_s62_4353, c_s62_4354, c_s62_4355, c_s62_4370, c_s62_4371, c_s62_4372, c_s62_4373, c_s62_4374, c_s62_4375, c_s62_4620, c_s62_4621, c_s62_4622, c_s62_4623, c_s62_4624, c_s62_4625, c_s62_4626, c_s62_4627, c_s62_4628, c_s62_4629, c_s62_4630, c_s62_4631, c_s62_4632, c_s62_4633, c_s62_4650, c_s62_4660, c_s62_4670, c_s62_4671, c_s62_4675, c_s62_4680, c_s62_4681, c_s62_4845, c_s62_4875, c_s62_4900, c_s62_4925, c_s62_4950, c_s62_4975, c_s62_4980, c_s62_4985, c_s62_4990, c_s62_4995, c_s62_5000, c_s62_5100, c_s62_5101, c_s62_5102, c_s62_5103, c_s62_5110, c_s62_5111, c_s62_5112, c_s62_5120, c_s62_5121, c_s62_5122, c_s62_5127, c_s62_5150, c_s62_5151, c_s62_5152, c_s62_5160, c_s62_5161, c_s62_5162, c_s62_5170, c_s62_5340, c_s62_5350].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s201_13, c_s201_14, c_s201_15, c_s201_16, c_s201_20, c_s201_21, c_s201_22, c_s201_23, c_s201_24, c_s201_25, c_s201_26, c_s201_27, c_s201_28, c_s202_10, c_s202_11, c_s202_12, c_s202_20, c_s202_21, c_s202_22, c_s202_23, c_s203_1, c_s203_2, c_s203_3, c_s203_4, c_s203_5, c_s203_6, c_s203_7, c_s203_8, c_s204_1, c_s204_2, c_s204_3, c_s204_4, c_s204_5_1, c_s204_5_2, c_s204_5_3, c_s204_50, c_s204_51, c_s204_52, c_s204_54, c_s204_55_1, c_s204_55_2, c_s204_55_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s204_55_4, c_s204_56, c_s204_57_1, c_s204_57_2, c_s204_57_3, c_s204_57_4, c_s204_57_5, c_s204_57_6, c_s204_57_7, c_s204_57_8, c_s204_57_9, c_s204_58_1, c_s204_58_2, c_s204_58_3, c_s204_59, c_s205_1, c_s205_150, c_s205_151, c_s205_152, c_s205_153, c_s205_154, c_s205_155, c_s205_157_1, c_s205_157_2, c_s205_157_3, c_s205_158, c_s205_159, c_s205_160_1, c_s205_160_2, c_s205_160_4, c_s205_160_5, c_s205_160_6, c_s205_160_7, c_s205_160_8, c_s205_162_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s205_162_2, c_s205_162_3, c_s205_163, c_s205_164, c_s205_165, c_s205_166, c_s205_167, c_s205_168_1, c_s205_168_11, c_s205_169, c_s205_170, c_s205_171_1, c_s205_171_10, c_s205_171_2, c_s205_171_3, c_s205_171_6, c_s205_171_7, c_s205_171_8, c_s205_171_9, c_s205_172, c_s205_173_1, c_s205_173_2, c_s205_173_3, c_s205_173_4, c_s205_174, c_s205_2, c_s205_3, c_s205_4, c_s205_5_1, c_s205_5_2, c_s205_5_3, c_s205_50, c_s205_51, c_s205_52, c_s205_54, c_s205_54_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s205_54_2, c_s205_55_1, c_s205_55_2, c_s205_55_3, c_s205_55_4, c_s205_56, c_s205_57_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N27

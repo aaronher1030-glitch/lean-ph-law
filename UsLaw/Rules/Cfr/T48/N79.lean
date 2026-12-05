@@ -1,1362 +1,1287 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T22.S1
 import UsLaw.Cfr.T48.S0
-import UsLaw.Cfr.T48.S10
 import UsLaw.Cfr.T48.S11
+import UsLaw.Cfr.T48.S25
+import UsLaw.Cfr.T48.S26
+import UsLaw.Cfr.T48.S27
+import UsLaw.Cfr.T48.S28
+import UsLaw.Cfr.T48.S29
+import UsLaw.Cfr.T48.S35
+import UsLaw.Cfr.T48.S4
+import UsLaw.Cfr.T48.S6
 import UsLaw.Cfr.T48.S7
 import UsLaw.Cfr.T48.S8
+import UsLaw.Cfr.T49.S23
+import UsLaw.Usc.T10.S8
+import UsLaw.Usc.T26.S4
 import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T40.S1
-import UsLaw.Usc.T41.S0
-import UsLaw.Usc.T49.S0
-import UsLaw.Usc.T49.S1
+import UsLaw.Usc.T31.S1
+import UsLaw.Usc.T38.S0
+import UsLaw.Usc.T51.S0
 
 namespace UsLaw.Rules.Cfr.T48.N79
 open UsLaw
 
-noncomputable def c_s46_101 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.101»,
+noncomputable def c_s1845_7101_3 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1845.7101-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.101», "", none⟩, rules := [{ kind := .definition, who := "Acceptance", what := "Government act assuming ownership of tendered supplies or approving rendered services", quote := "Acceptance means the act of an authorized" },
-        { kind := .definition, who := "Conditional acceptance", what := "acceptance of nonconforming supplies or services that contractor must correct by specified date", quote := "Conditional acceptance means acceptance of supplies" },
-        { kind := .definition, who := "Contract quality requirements", what := "technical and clause requirements assuring product or service conforms to contractual requirements", quote := "Contract quality requirements means the technical" },
-        { kind := .definition, who := "Counterfeit item", what := "unlawful or unauthorized reproduction, substitution, or alteration knowingly misrepresented as authentic", quote := "Counterfeit item means an unlawful or" },
-        { kind := .definition, who := "Critical item", what := "item whose failure likely causes hazardous conditions or prevents vital mission performance", quote := "Critical item means an item, the failure" },
-        { kind := .definition, who := "Critical nonconformance", what := "nonconformance likely causing hazardous conditions or preventing vital agency mission performance", quote := "Critical nonconformance means a nonconformance that" },
-        { kind := .definition, who := "Design activity", what := "organization having responsibility for design and configuration of an item", quote := "Design activity means an organization, Government" },
-        { kind := .definition, who := "Government contract quality assurance", what := "Government functions determining whether contractor fulfilled quality and quantity contract obligations", quote := "Government contract quality assurance means the" },
-        { kind := .definition, who := "Major nonconformance", what := "nonconformance likely resulting in failure or materially reducing usability for intended purpose", quote := "Major nonconformance means a nonconformance, other" },
-        { kind := .definition, who := "Minor nonconformance", what := "nonconformance not likely to materially reduce usability for intended purpose", quote := "Minor nonconformance means a nonconformance that" },
-        { kind := .definition, who := "Off-the-shelf item", what := "item produced and stocked before receiving orders or contracts for its sale", quote := "Off-the-shelf item means an item produced" },
-        { kind := .definition, who := "Patent defect", what := "any defect existing at acceptance that is not a latent defect", quote := "Patent defect means any defect which" },
-        { kind := .definition, who := "Suspect counterfeit item", what := "item for which credible evidence provides reasonable doubt that item is authentic", quote := "Suspect counterfeit item means an item" },
-        { kind := .definition, who := "Testing", what := "inspection element determining properties, elements, or functional operation by scientific principles", quote := "Testing means that element of inspection" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor", what := "include all costs incurred to make property suitable for use", quote := "acquisition cost shall include all costs" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "a/11", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "b", some 12⟩, rules := [{ kind := .duty, who := "contractor", what := "include related fees paid by NASA where appropriate", quote := "cost shall include, where appropriate, for" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "c", some 13⟩, rules := [{ kind := .duty, who := "contractor", what := "develop acquisition cost using actual costs to greatest extent possible", quote := "shall be developed using actual costs" },
+        { kind := .duty, who := "contractor", what := "base estimates on documented methodology with historical basis", cond := ["estimates are used"], quote := "must be a documented methodology based" },
+        { kind := .duty, who := "contractor", what := "properly document, support, and retain all acquisition costs", quote := "acquisition costs shall be properly documented" },
+        { kind := .duty, who := "contractor", what := "make supporting documentation available upon request", quote := "Supporting documentation shall be made available" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "d", some 14⟩, rules := [{ kind := .permission, who := "contractor", what := "use weighted average methodologies for valuation of Material", quote := "weighted average methodologies is acceptable for" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "e", some 15⟩, rules := [{ kind := .duty, who := "contractor", what := "report unit acquisition costs using prescribed system records", quote := "report unit acquisition costs using records" },
+        { kind := .duty, who := "contractor", what := "base fabrication costs on approved systems including all costs", quote := "Fabrication costs shall be based on" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "f", some 16⟩, rules := [{ kind := .duty, who := "contractor", what := "report modifications on NF 1018 $500,000 & Over line", cond := ["modification improves capacity or extends life 2+ years"], amt := ">= $500,000", quote := "Only modifications that improve an item's" },
+        { kind := .duty, who := "contractor", what := "report other modification costs on Under $500,000 line", exc := ["routine maintenance"], quote := "costs of any other modifications, excluding" },
+        { kind := .duty, who := "contractor", what := "report single modification of $500,000+ as separate item", cond := ["original unit acquisition cost under $500,000"], amt := ">= $500,000", quote := "single subsequent modification costs $500,000 or" },
+        { kind := .duty, who := "contractor", what := "report reduced item as under $500,000 after component removal", cond := ["remaining acquisition cost under $500,000"], amt := "< $500,000", quote := "reported as under $500,000" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "g", some 17⟩, rules := [{ kind := .effect, who := "software acquisition costs", what := "includes costs through acceptance testing and internal implementation costs", quote := "Software acquisition costs include software costs" },
+        { kind := .effect, who := "software acquisition costs", what := "excludes costs incurred after acceptance testing, licensing, maintenance, training", quote := "Costs incurred after acceptance testing are" },
+        { kind := .duty, who := "contractor", what := "segregate package software costs to exclude maintenance and training", cond := ["software purchased as package"], quote := "costs will need to be segregated" },
+        { kind := .duty, who := "contractor", what := "add enhancement costs to software acquisition cost", cond := ["significant additional capability", "expected useful life 2+ years"], amt := ">= $1,000,000", quote := "Enhancement costs for existing software should" },
+        { kind := .prohibition, who := "contractor", what := "include repair costs for design flaws or minor upgrades", quote := "minor upgrades should not be included" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-3», "h", some 18⟩, rules := [{ kind := .duty, who := "contractor", what := "include all direct and indirect fabrication costs in WIP", quote := "computation of work in process (WIP)" },
+        { kind := .duty, who := "contractor", what := "incorporate unit acquisition cost requirements in WIP computation", refs := [⟨UsLaw.Cfr.T48.«s1845.7101-3», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s1845.7101-3», "b", some 12⟩, ⟨UsLaw.Cfr.T48.«s1845.7101-3», "c", some 13⟩, ⟨UsLaw.Cfr.T48.«s1845.7101-3», "d", some 14⟩, ⟨UsLaw.Cfr.T48.«s1845.7101-3», "e", some 15⟩], quote := "incorporate the other requirements for unit" },
+        { kind := .duty, who := "contractor", what := "include acquisition cost of incorporated Government-furnished property in WIP", quote := "Government, which has been incorporated in" },
+        { kind := .prohibition, who := "contractor", what := "include costs for operating or repairing existing completed property", quote := "Do not include costs for operation" },
+        { kind := .duty, who := "contractor", what := "include WIP costs in completed property acquisition value", when := "once property is complete", quote := "include all the costs outlined above" },
+        { kind := .effect, who := "WIP values", what := "inception to date until completed, excluding future costs", quote := "WIP values are inception to date" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
-noncomputable def c_s46_102 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.102»,
+noncomputable def c_s1845_7101_4 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1845.7101-4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.102», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.102», "a", some 0⟩, rules := [{ kind := .duty, who := "agencies", what := "ensure contracts include necessary inspection and quality requirements", quote := "Contracts include inspection and other quality" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.102», "b", some 1⟩, rules := [{ kind := .duty, who := "agencies", what := "ensure contractor tendered supplies or services meet contract requirements", quote := "Supplies or services (including commercial services)" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.102», "c", some 2⟩, rules := [{ kind := .duty, who := "agencies", what := "ensure Government contract quality assurance is conducted before acceptance", exc := ["otherwise provided in part 46"], quote := "Government contract quality assurance is conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.102», "d", some 3⟩, rules := [{ kind := .duty, who := "agencies", what := "ensure no contract precludes Government from performing inspection", quote := "No contract precludes the Government from" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.102», "e", some 4⟩, rules := [{ kind := .duty, who := "agencies", what := "ensure nonconforming supplies or services are rejected", exc := ["otherwise provided in 46.407"], refs := [⟨UsLaw.Cfr.T48.«s46.407», "", none⟩], quote := "Nonconforming supplies or services are rejected" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.102», "f", some 5⟩, rules := [{ kind := .duty, who := "agencies", what := "ensure commercial product contracts rely on contractor quality assurance system", exc := ["customary market practices permit in-process inspection"], refs := [⟨UsLaw.Usc.T41.«s3307», "", none⟩], quote := "Contracts for commercial products rely on" },
-        { kind := .duty, who := "Government", what := "conduct in-process commercial product inspection consistent with commercial practice", quote := "Any in-process inspection by the Government" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.102», "g", some 6⟩, rules := [{ kind := .duty, who := "agencies", what := "use quality assurance and acceptance services of other agencies when advantageous", refs := [⟨UsLaw.Cfr.T48.«s42.002», "", none⟩], quote := "quality assurance and acceptance services of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s46_103 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.103», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.103», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting offices", what := "receive inspection and testing specifications from technical requirements activity", quote := "Receiving from the activity responsible for" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.103», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting offices", what := "include appropriate quality control requirements in solicitations and contracts", quote := "Including in solicitations and contracts the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.103», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting offices", what := "issue instructions to cognizant contract administration office and act on recommendations", refs := [⟨UsLaw.Cfr.T48.«s42.301», "", none⟩, ⟨UsLaw.Cfr.T48.«s46.104», "f", some 7⟩], quote := "Issuing any necessary instructions to the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.103», "d", some 3⟩, rules := [{ kind := .duty, who := "contracting offices", what := "verify contractor fulfills contract quality requirements when administration retained", cond := ["contract administration is retained"], refs := [⟨UsLaw.Cfr.T48.«s42.201», "", none⟩], quote := "verifying that the contractor fulfills the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.103», "e", some 4⟩, rules := [{ kind := .duty, who := "contracting offices", what := "ensure nonconformances identified and establish significance of nonconformance", quote := "Ensuring that nonconformances are identified, and" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s46_104 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.104», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.104», "a", some 0⟩, rules := [{ kind := .duty, who := "contract administration office", what := "develop and apply efficient procedures for quality assurance per written contracting direction", when := "contract assigned for administration", quote := "Develop and apply efficient procedures for" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.104», "b", some 1⟩, rules := [{ kind := .duty, who := "contract administration office", what := "perform all actions necessary to verify supplies or services conform to requirements", when := "contract assigned for administration", quote := "Perform all actions necessary to verify" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.104», "c", some 2⟩, rules := [{ kind := .duty, who := "contract administration office", what := "maintain suitable records of quality assurance actions and product acceptability decisions", when := "contract assigned for administration", refs := [⟨UsLaw.Cfr.T48.«s46.104», "c/1", some 3⟩, ⟨UsLaw.Cfr.T48.«s46.104», "c/2", some 4⟩], quote := "Maintain, as part of the performance" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.104», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.104», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.104», "d", some 5⟩, rules := [{ kind := .duty, who := "contract administration office", what := "implement specific written instructions from contracting office", when := "contract assigned for administration", quote := "Implement any specific written instructions from" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.104», "e", some 6⟩, rules := [{ kind := .duty, who := "contract administration office", what := "report observed defects in design or technical requirements to contracting office", when := "contract assigned for administration", quote := "Report to the contracting office any" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.104», "f", some 7⟩, rules := [{ kind := .duty, who := "contract administration office", what := "recommend changes to contract, specifications, or instructions to optimize operations", when := "contract assigned for administration", refs := [⟨UsLaw.Cfr.T48.«s46.103», "c", some 2⟩], quote := "Recommend any changes necessary to the" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-4», "", none⟩, rules := [{ kind := .duty, who := "contractor", what := "report types of deletions from contract property records", quote := "report the types of deletions from" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-4», "a", some 0⟩, rules := [{ kind := .definition, who := "Lost, damaged or destroyed", what := "deletion amounts resulting from FAR 45.503 relief during period", refs := [⟨UsLaw.Cfr.T48.«s45.503», "", none⟩], quote := "Deletion amounts that result from relief" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-4», "b", some 1⟩, rules := [{ kind := .definition, who := "Transferred in Place", what := "deletion amounts resulting from transfer to prime contract, same contractor", quote := "Deletion amounts that result from transfer of property to a follow-on" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-4», "c", some 2⟩, rules := [{ kind := .definition, who := "Transferred to NASA Center accountability", what := "deletion amounts from transfer to responsible NASA Center", quote := "Deletion amounts that result from transfer of accountability to the NASA" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-4», "d", some 3⟩, rules := [{ kind := .definition, who := "Transferred to another NASA Center", what := "deletion amounts from transfer to other NASA Center", quote := "Deletion amounts that result from transfer of accountability to a NASA Center" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-4», "e", some 4⟩, rules := [{ kind := .definition, who := "Transferred to another Government agency", what := "deletion amounts resulting from transfer to another Government agency", quote := "Deletion amounts that result from transfer of property to another" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-4», "f", some 5⟩, rules := [{ kind := .definition, who := "Purchased at cost/returned for credit", what := "deletions from contractor retention or returns under FAR 45.605", quote := "Deletion amounts that result from contractor" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-4», "g", some 6⟩, rules := [{ kind := .definition, who := "Disposed of through plant clearance process", what := "deletions other than transfers within Federal Government", quote := "Deletions other than transfers within the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-4», "h", some 7⟩, rules := [{ kind := .definition, who := "Other", what := "deletions other than those reported in paragraphs (a) through (g)", refs := [⟨UsLaw.Cfr.T48.«s1845.7101-4», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s1845.7101-4», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s1845.7101-4», "c", some 2⟩, ⟨UsLaw.Cfr.T48.«s1845.7101-4», "d", some 3⟩, ⟨UsLaw.Cfr.T48.«s1845.7101-4», "e", some 4⟩, ⟨UsLaw.Cfr.T48.«s1845.7101-4», "f", some 5⟩, ⟨UsLaw.Cfr.T48.«s1845.7101-4», "g", some 6⟩], quote := "Types of deletion other than those" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s46_105 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.105»,
+noncomputable def c_s1845_7101_5 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1845.7101-5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "control quality of supplies or services", quote := "Controlling the quality of supplies or" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contractor", what := "tender only supplies or services that conform to contract requirements", quote := "Tendering to the Government for acceptance" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "a/3", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "ensure vendors or suppliers have an acceptable quality control system", quote := "Ensuring that vendors or suppliers of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "a/4", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "maintain substantiating compliance evidence and furnish information to Government as required", quote := "Maintaining substantiating evidence, when required" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "b", some 5⟩, rules := [{ kind := .duty, who := "contractor", what := "provide and maintain acceptable inspection system or quality control program", cond := ["required by contract"], refs := [⟨UsLaw.Cfr.T48.«s46.202», "", none⟩], quote := "may be required to provide and" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "c/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "c/7", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "c/8", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.105», "d", some 15⟩, rules := [{ kind := .duty, who := "contractor", what := "perform all contractually required inspections and tests", exc := ["specifically reserved for performance by Government"], refs := [⟨UsLaw.Cfr.T48.«s46.201», "c", some 2⟩], quote := "responsible for performing all inspections and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s46_201 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.201», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include appropriate quality requirements in solicitation and contract", quote := "contracting officer shall include in the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.201», "b", some 1⟩, rules := [{ kind := .permission, who := "contracting officer", what := "provide for alternative inspection methods and authorize contractor-recommended alternatives", quote := "solicitations and contracts may provide for" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.201», "c", some 2⟩, rules := [{ kind := .permission, who := "Government", what := "provide for specialized inspections to be performed solely by Government", refs := [⟨UsLaw.Cfr.T48.«s46.201», "c/1", some 3⟩, ⟨UsLaw.Cfr.T48.«s46.201», "c/2", some 4⟩], quote := "contracts will provide for specialized inspections" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.201», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.201», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.201», "d", some 5⟩, rules := [{ kind := .permission, who := "contractor", what := "perform required testing in contractor facility or Government-acceptable laboratory", exc := ["otherwise specified by contract"], quote := "required contractor testing may be performed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s46_202 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202», "", none⟩, rules := [{ kind := .other, who := "contract quality requirements", what := "fall into four general categories depending on quality assurance needed", quote := "Contract quality requirements fall into four" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1845.7101-5», "", none⟩, rules := [{ kind := .duty, who := "contractor", what := "furnish unit acquisition costs only on shipping documents to Centers", cond := ["property transfer between contractors involves proprietary costs"], quote := "furnish unit acquisition costs only on" }] }],
     worded := [none] }
 
-noncomputable def c_s46_202_1 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.202-1»,
+noncomputable def c_s1846_102 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-1», "", none⟩, rules := [{ kind := .duty, who := "Government", what := "rely on contractor quality assurance systems when acquiring commercial products", exc := ["customary market practices include in-process inspection"], quote := "Government shall rely on contractors' existing" },
-        { kind := .duty, who := "Government", what := "conduct commercial product in-process inspection consistent with commercial practice", quote := "Any in-process inspection by the Government" },
-        { kind := .duty, who := "Government", what := "rely on contractor to accomplish inspection and testing for commercial services", quote := "Government shall rely on the contractor" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.102», "f", some 0⟩, rules := [{ kind := .other, who := "anyone", what := "NPR 8735.2 QA requirements generally disallowed under part 12", refs := [⟨UsLaw.Cfr.T48.«s12.208», "", none⟩], quote := "NPR for critical acquisition items are" }] }],
+    worded := [some 0] }
+
+noncomputable def c_s1846_370 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.370»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.370», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 1852.246-73 in solicitations and contracts", cond := ["highest quality standards necessary for astronaut safety"], scope := "human space flight items", refs := [⟨UsLaw.Cfr.T48.«s1852.246-73», "", none⟩], quote := "contracting officer shall insert the clause" }] }],
     worded := [none] }
 
-noncomputable def c_s46_202_2 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.202-2»,
+noncomputable def c_s1846_470 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.470»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-2», "a", some 0⟩, rules := [{ kind := .duty, who := "Government", what := "rely on contractor to accomplish all inspection and testing", exc := ["b"], refs := [⟨UsLaw.Cfr.T48.«s46.202-2», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s46.301», "", none⟩], quote := "the Government shall rely on the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-2», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Government", what := "rely on inspection by the contractor", cond := ["advance testing needed or to judge internal processes"], refs := [⟨UsLaw.Cfr.T48.«s46.202-2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T48.«s46.202-2», "b/2", some 3⟩, ⟨UsLaw.Cfr.T48.«s46.202-2», "b/3", some 4⟩, ⟨UsLaw.Cfr.T48.«s46.202-2», "b/4", some 5⟩], quote := "The Government shall not rely on" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-2», "b/1", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "consider nature and intended use of supplies and services", when := "determining Government reliance under (b)", refs := [⟨UsLaw.Cfr.T48.«s46.202-2», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-2», "b/2", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "consider potential losses in event of defects", when := "determining Government reliance under (b)", refs := [⟨UsLaw.Cfr.T48.«s46.202-2», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-2», "b/3", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "consider likelihood of uncontested replacement or correction", when := "determining Government reliance under (b)", refs := [⟨UsLaw.Cfr.T48.«s46.202-2», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-2», "b/4", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "consider cost of detailed Government inspection", when := "determining Government reliance under (b)", refs := [⟨UsLaw.Cfr.T48.«s46.202-2», "b", some 1⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s46_202_3 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.202-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-3», "a", some 0⟩, rules := [{ kind := .other, who := "standard inspection requirements", what := "contained in prescribed clauses and specifications", refs := [⟨UsLaw.Cfr.T48.«s46.302», "", none⟩, ⟨UsLaw.Cfr.T48.«s46.308», "", none⟩], quote := "Standard inspection requirements are contained" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "contractor", what := "provide and maintain acceptable inspection system", refs := [⟨UsLaw.Cfr.T48.«s46.202-3», "a", some 0⟩], quote := "Require the contractor to provide and" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-3», "b/2", some 3⟩, rules := [{ kind := .right, who := "Government", what := "make inspections and tests while work in process", refs := [⟨UsLaw.Cfr.T48.«s46.202-3», "a", some 0⟩], quote := "Give the Government the right to" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-3», "b/3", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "keep and make available complete inspection records", refs := [⟨UsLaw.Cfr.T48.«s46.202-3», "a", some 0⟩], quote := "Require the contractor to keep complete," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s46_202_4 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.202-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-4», "a", some 0⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish procedures for higher-level contract quality requirements", refs := [⟨UsLaw.Cfr.T48.«s46.202-4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s46.202-4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T48.«s46.203», "", none⟩], quote := "Agencies shall establish procedures for determining" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Agencies", what := "require higher-level standards if technical requirements require control", refs := [⟨UsLaw.Cfr.T48.«s46.202-4», "a", some 0⟩], quote := "Control of such things as design," }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Agencies", what := "require higher-level standards if technical requirements require attention", refs := [⟨UsLaw.Cfr.T48.«s46.202-4», "a", some 0⟩], quote := "Attention to such factors as organization," }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.202-4», "b", some 3⟩, rules := [{ kind := .other, who := "higher-level quality standards", what := "include named overarching and product or process standards", quote := "Examples of higher-level quality standards include" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s46_203 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.203», "", none⟩, rules := [{ kind := .other, who := "contract quality requirements extent", what := "usually based on item classification by description complexity criticality", quote := "The extent of contract quality requirements," }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.203», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.203», "a/1", some 1⟩, rules := [{ kind := .permission, who := "contracting officer", what := "classify contract items technically as commercial", quote := "Contract items may be technically classified" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.203», "a/2", some 2⟩, rules := [{ kind := .permission, who := "contracting officer", what := "classify contract items technically as Military-Federal", quote := "Contract items may be technically classified" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.203», "b/1", some 4⟩, rules := [{ kind := .definition, who := "Complex items", what := "items with characteristics requiring progressive contractual conformance", quote := "Complex items have quality characteristics, not" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.203», "b/2", some 5⟩, rules := [{ kind := .definition, who := "Noncomplex items", what := "items where simple measurement and test determine conformance", quote := "Noncomplex items have quality characteristics for" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.203», "c/1", some 7⟩, rules := [{ kind := .definition, who := "critical application", what := "application where item failure could injure personnel or vital mission", quote := "A critical application of an item" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.203», "c/2", some 8⟩, rules := [{ kind := .definition, who := "noncritical application", what := "any application other than a critical application", quote := "A noncritical application is any other" }] }],
-    worded := [none, some 0, some 1, some 2, some 4, some 5, some 7, some 8] }
-
-noncomputable def c_s46_301 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.301», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-1 in solicitations and contracts", cond := ["at or below SAT", "explicit understanding needed or agency required"], exc := ["determination under 46.202-2(b) made"], refs := [⟨UsLaw.Cfr.T48.«s46.202-2», "b", some 1⟩], quote := "contracting officer shall insert the clause" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.470», "", none⟩, rules := [{ kind := .power, who := "contracting officer", what := "insert clause 1852.246-71 to specify quality assurance locations", refs := [⟨UsLaw.Cfr.T48.«s1852.246-71», "", none⟩], quote := "contracting officer may insert a clause" }] }],
     worded := [none] }
 
-noncomputable def c_s46_302 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.302»,
+noncomputable def c_s1846_670_1 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.670-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.302», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-2 in solicitations and contracts", cond := ["fixed-price contemplated", "amount exceeds SAT"], quote := "contracting officer shall insert the clause" },
-        { kind := .permission, who := "contracting officer", what := "insert clause 52.246-2 in solicitations and contracts", cond := ["fixed-price contemplated", "amount at or below SAT", "Government interest"], quote := "contracting officer may insert the clause" },
-        { kind := .duty, who := "contracting officer", what := "use clause 52.246-2 with Alternate I", cond := ["fixed-price incentive contract is contemplated"], quote := "contracting officer shall use the clause with its Alternate I." },
-        { kind := .duty, who := "contracting officer", what := "use clause 52.246-2 with Alternate II", cond := ["fixed-ceiling-price with retroactive price redetermination contemplated"], quote := "contracting officer shall use the clause with its Alternate II." }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-1», "", none⟩, rules := [{ kind := .purpose, who := "NASA", what := "procedures for using DD Form 250 to document CQA", quote := "contains procedures and instructions for use" }] }],
     worded := [none] }
 
-noncomputable def c_s46_303 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.303»,
+noncomputable def c_s1846_670_2 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.670-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.303», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-3 in solicitations and contracts", cond := ["cost-reimbursement contract contemplated"], quote := "contracting officer shall insert the clause" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-2», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to NASA supplies or services when clause 1852.246-72 included", refs := [⟨UsLaw.Cfr.T48.«s1852.246-72», "", none⟩], quote := "subpart applies to supplies or services" }] }],
+    worded := [some 0] }
 
-noncomputable def c_s46_304 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.304»,
+noncomputable def c_s1846_670_3 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.670-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.304», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-4 in solicitations and contracts", cond := ["fixed-price service contemplated", "amount exceeds SAT"], quote := "contracting officer shall insert the clause" },
-        { kind := .permission, who := "contracting officer", what := "insert clause 52.246-4 in solicitations and contracts", cond := ["fixed-price service contemplated", "at or below SAT", "Government interest"], quote := "contracting officer may insert the clause" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_305 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.305», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-5 in solicitations and contracts", cond := ["cost-reimbursement service contract contemplated"], quote := "contracting officer shall insert the clause" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_306 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.306»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.306», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-6 in solicitations and contracts", cond := ["time-and-material or labor-hour contract contemplated"], quote := "contracting officer shall insert the clause" },
-        { kind := .duty, who := "contracting officer", what := "use clause 52.246-6 with Alternate I", cond := ["Government inspection and acceptance performed at plant"], quote := "contracting officer shall use the clause with its Alternate I." }] }],
-    worded := [none] }
-
-noncomputable def c_s46_307 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.307»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.307», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-7 in solicitations and contracts", cond := ["delivery of non-design end items", "fixed-price", "exceeds SAT"], exc := ["impractical and 46.309 clause more appropriate"], refs := [⟨UsLaw.Cfr.T48.«s46.309», "", none⟩], quote := "contracting officer shall insert the clause" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.307», "b", some 1⟩, rules := [{ kind := .permission, who := "contracting officer", what := "insert clause 52.246-7 in solicitations and contracts", cond := ["at or below SAT", "Government interest"], quote := "contracting officer may insert the clause" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s46_308 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.308»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.308», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-8 in solicitations and contracts", cond := ["delivery of non-design end items", "cost-reimbursement"], exc := ["impractical and 46.309 clause more appropriate"], refs := [⟨UsLaw.Cfr.T48.«s46.309», "", none⟩], quote := "contracting officer shall insert the clause" },
-        { kind := .duty, who := "contracting officer", what := "use clause 52.246-8 with Alternate I", cond := ["contract will be on no-fee basis"], quote := "contracting officer shall use the clause with its Alternate I." }] }],
-    worded := [none] }
-
-noncomputable def c_s46_309 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.309»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.309», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-9 in solicitations and contracts", cond := ["R&D contract", "clause 46.307 or 46.308 not used"], refs := [⟨UsLaw.Cfr.T48.«s46.307», "", none⟩, ⟨UsLaw.Cfr.T48.«s46.308», "", none⟩], quote := "contracting officer shall insert the clause" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_311 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.311»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.311», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-11 in solicitations and contracts", cond := ["higher-level contract quality requirement necessary"], refs := [⟨UsLaw.Cfr.T48.«s46.202-4», "", none⟩], quote := "contracting officer shall insert the clause" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.311», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "fill in title number date and tailoring", scope := "each higher-level quality standard", quote := "contracting officer shall fill in the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s46_312 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.312»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.312», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-12 in solicitations and contracts", cond := ["fixed-price construction contemplated", "exceeds SAT"], quote := "contracting officer shall insert the clause" },
-        { kind := .permission, who := "contracting officer", what := "insert clause 52.246-12 in solicitations and contracts", cond := ["fixed-price construction contemplated", "at or below SAT", "Government interest"], quote := "contracting officer may insert the clause" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_313 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.313»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.313», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-13 in solicitations and contracts", cond := ["dismantling demolition or removal of improvements"], quote := "contracting officer shall insert the clause" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_314 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.314»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.314», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-14 in freight transportation contracts", exc := ["air or ocean carriers", "bills of lading", "reduced rates"], refs := [⟨UsLaw.Usc.T49.«s10721», "", none⟩, ⟨UsLaw.Usc.T49.«s13712», "", none⟩], quote := "contracting officer shall insert the clause" },
-        { kind := .prohibition, who := "contracting officer", what := "use clause 52.246-14", cond := ["air carrier, ocean carrier, bill of lading, reduced rates"], refs := [⟨UsLaw.Usc.T49.«s10721», "", none⟩, ⟨UsLaw.Usc.T49.«s13712», "", none⟩], quote := "contracting officer shall not use the" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_315 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.315»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.315», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-15 in solicitations and contracts", cond := ["conditions in 46.504 apply"], refs := [⟨UsLaw.Cfr.T48.«s46.504», "", none⟩], quote := "contracting officer shall insert the clause" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_316 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.316»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.316», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-16 in solicitations and contracts", cond := ["fixed-price contemplated", "amount exceeds SAT"], quote := "contracting officer shall insert the clause" },
-        { kind := .permission, who := "contracting officer", what := "insert clause 52.246-16 in solicitations and contracts", cond := ["fixed-price", "not exceeding SAT", "authorized under agency procedures"], quote := "contracting officer may insert the clause" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_317 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.317»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.317», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.317», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.317», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-26 in solicitations and contracts", exc := ["b applies"], refs := [⟨UsLaw.Cfr.T48.«s46.317», "b", some 6⟩], quote := "contracting officer shall insert the clause" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.317», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-26 in solicitations and contracts", exc := ["b applies"], refs := [⟨UsLaw.Cfr.T48.«s46.317», "b", some 6⟩], quote := "contracting officer shall insert the clause" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.317», "a/2", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-26 in DOD solicitations and contracts", cond := ["exceeds SAT", "electronic parts or items containing electronic parts"], exc := ["b applies"], refs := [⟨UsLaw.Cfr.T48.«s46.317», "b", some 6⟩], quote := "contracting officer shall insert the clause" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.317», "a/3", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.246-26 in solicitations and contracts for services", cond := ["contractor furnishes items under (a)(1) or (a)(2)"], exc := ["b applies"], refs := [⟨UsLaw.Cfr.T48.«s46.317», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s46.317», "a/2", some 4⟩, ⟨UsLaw.Cfr.T48.«s46.317», "b", some 6⟩], quote := "contracting officer shall insert the clause" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.317», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.317», "b/1", some 7⟩, rules := [{ kind := .prohibition, who := "contracting officer", what := "insert clause 52.246-26", cond := ["commercial products and services using part 12 procedures"], quote := "contracting officer shall not insert the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.317», "b/2", some 8⟩, rules := [{ kind := .prohibition, who := "contracting officer", what := "insert clause 52.246-26", cond := ["medical devices subject to FDA reporting under 21 CFR 803"], quote := "contracting officer shall not insert the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.317», "c", some 9⟩, rules := [{ kind := .permission, who := "contracting officer", what := "modify paragraph (b)(4) of clause 52.246-26", cond := ["required by agency policy"], quote := "contracting officer may modify paragraph (b)(4)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s46_401 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.401», "a", some 0⟩, rules := [{ kind := .duty, who := "Government", what := "perform quality assurance at necessary times and places", quote := "Government contract quality assurance shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.401», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.401», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.401», "b", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "designate place or places Government reserves quality assurance right", scope := "each contract", quote := "Each contract shall designate the place" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.401», "c", some 4⟩, rules := [{ kind := .prohibition, who := "contractor", what := "change source quality assurance place without contracting officer authorization", cond := ["contract provides for source quality assurance"], quote := "place or places of performance may" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.401», "d", some 5⟩, rules := [{ kind := .prohibition, who := "Government", what := "reinspect supplies at destination", cond := ["source inspection", "delivery and acceptance at destination"], exc := ["examined for quantity damage substitution fraud"], quote := "supplies shall not ordinarily be reinspected" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.401», "e", some 6⟩, rules := [{ kind := .duty, who := "Government personnel", what := "perform or direct and supervise Government inspection", quote := "Government inspection shall be performed by" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.401», "f", some 7⟩, rules := [{ kind := .duty, who := "Government", what := "document inspection on report form or shipping document", quote := "Government inspection shall be documented on" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.401», "g", some 8⟩, rules := [{ kind := .power, who := "Agencies", what := "prescribe inspection approval or disapproval stamps", quote := "Agencies may prescribe the use of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s46_402 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.402», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.402», "a", some 0⟩, rules := [{ kind := .duty, who := "Agencies", what := "perform contract quality assurance at source", cond := ["other performance requires uneconomical disassembly or destructive testing"], quote := "Agencies shall perform contract quality assurance," }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.402», "b", some 1⟩, rules := [{ kind := .duty, who := "Agencies", what := "perform contract quality assurance at source", cond := ["considerable loss from manufacture shipment or delay in corrections"], quote := "Agencies shall perform contract quality assurance," }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.402», "c", some 2⟩, rules := [{ kind := .duty, who := "Agencies", what := "perform contract quality assurance at source", cond := ["special instruments gauges or facilities available only at source"], quote := "Agencies shall perform contract quality assurance," }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.402», "d", some 3⟩, rules := [{ kind := .duty, who := "Agencies", what := "perform contract quality assurance at source", cond := ["other performance destroys or replaces costly special packaging"], quote := "Agencies shall perform contract quality assurance," }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.402», "e", some 4⟩, rules := [{ kind := .duty, who := "Agencies", what := "perform contract quality assurance at source", cond := ["Government inspection during contract performance is essential"], quote := "Agencies shall perform contract quality assurance," }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.402», "f", some 5⟩, rules := [{ kind := .duty, who := "Agencies", what := "perform contract quality assurance at source", cond := ["determined for other reasons in Government's interest"], quote := "Agencies shall perform contract quality assurance," }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s46_403 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.403»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.403», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.403», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Government", what := "perform inspection at destination", cond := ["supplies off-the-shelf and require no technical inspection"], quote := "Inspection shall be performed at destination" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.403», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Government", what := "perform inspection at destination", cond := ["necessary testing equipment located only at destination"], quote := "Inspection shall be performed at destination" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.403», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Government", what := "perform inspection at destination", cond := ["perishable subsistence supplies purchased within US"], exc := ["destined for overseas shipment"], quote := "Inspection shall be performed at destination" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.403», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Government", what := "perform inspection at destination", cond := ["brand name products purchased for resale through commissaries"], quote := "Inspection shall be performed at destination" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.403», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Government", what := "perform inspection at destination", cond := ["products processed under direct control of NIH or FDA"], quote := "Inspection shall be performed at destination" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.403», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Government", what := "perform inspection at destination", cond := ["contract is for services performed at destination"], quote := "Inspection shall be performed at destination" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.403», "a/7", some 7⟩, rules := [{ kind := .duty, who := "Government", what := "perform inspection at destination", cond := ["determined for other reasons in Government's interest"], quote := "Inspection shall be performed at destination" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.403», "b", some 8⟩, rules := [{ kind := .prohibition, who := "Government", what := "require overseas inspection of supplies shipped from United States", exc := ["unusual circumstances and contracting officer determines or arranges"], quote := "Overseas inspection of supplies shipped from" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s46_404 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.404»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.404», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "consider criticality, possible losses, and likelihood of replacement", when := "determining quality assurance for contracts at or below SAT", refs := [⟨UsLaw.Cfr.T48.«s46.202-2», "", none⟩], quote := "contracting officer shall consider the criticality" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.404», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.404», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Government", what := "inspect contracts at destination only for basic item conditions", cond := ["46.202-2(b) applies"], exc := ["special situation exists"], refs := [⟨UsLaw.Cfr.T48.«s46.202-2», "b", some 1⟩], quote := "Government shall inspect contracts at or" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.404», "b/2", some 3⟩, rules := [{ kind := .permission, who := "Government", what := "require standard inspection or higher-level quality requirement", cond := ["46.202-2(b) applies", "special situations exist"], refs := [⟨UsLaw.Cfr.T48.«s46.202-2», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s46.402», "", none⟩], quote := "Special situations may require more detailed" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.404», "b/3", some 4⟩, rules := [{ kind := .permission, who := "Government", what := "reduce inspection to periodic check of occasional purchases", cond := ["repetitive purchases from manufacturer with defect-free history"], quote := "Government inspection may be reduced to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s46_405 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.405»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.405», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Government", what := "perform contract quality assurance on subcontracted supplies or services", exc := ["required in Government's interest"], refs := [⟨UsLaw.Cfr.T48.«s46.405», "b", some 1⟩], quote := "performed only when required in the" },
-        { kind := .duty, who := "Government", what := "request prime contractor arrange timely access to subcontractor facility", when := "appropriate", quote := "prime contractor shall be requested to" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.405», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.405», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Government", what := "perform quality assurance at subcontract level", cond := ["item shipped from subcontractor to using activity and source inspection required"], quote := "Government shall perform quality assurance at" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.405», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Government", what := "perform quality assurance at subcontract level", cond := ["conditions for source quality assurance under 46.402 apply"], refs := [⟨UsLaw.Cfr.T48.«s46.402», "", none⟩], quote := "Government shall perform quality assurance at" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.405», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Government", what := "perform quality assurance at subcontract level", cond := ["contract specifies functions performable only at subcontractor plant"], quote := "Government shall perform quality assurance at" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.405», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Government", what := "perform quality assurance at subcontract level", cond := ["required by contract or in Government's interest"], quote := "Government shall perform quality assurance at" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.405», "c", some 6⟩, rules := [{ kind := .prohibition, who := "Government", what := "inspect supplies or services at subcontractor plant", cond := ["quality evidence available at prime plant"], exc := ["occasional verification or required under (b)"], refs := [⟨UsLaw.Cfr.T48.«s46.405», "b", some 1⟩], quote := "shall not be inspected at the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.405», "d", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.405», "d/1", some 8⟩, rules := [{ kind := .duty, who := "Government", what := "word statements and terms to not affect prime-subcontractor or prime-Government relationship", scope := "quality assurance actions at subcontract level", quote := "All oral and written statements and" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.405», "d/2", some 9⟩, rules := [{ kind := .duty, who := "Government", what := "word statements and terms to not establish Government-subcontractor contractual relationship", scope := "quality assurance actions at subcontract level", quote := "All oral and written statements and" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.405», "d/3", some 10⟩, rules := [{ kind := .duty, who := "Government", what := "word statements and terms to not waive acceptance or rejection right", scope := "quality assurance actions at subcontract level", quote := "All oral and written statements and" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-3», "a", some 0⟩, rules := [{ kind := .other, who := "anyone", what := "DD Form 250 uses for CQA, acceptance, packing, receiving, shipping, invoices", refs := [⟨UsLaw.Cfr.T48.«s1846.670-3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s1846.670-3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T48.«s1846.670-3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T48.«s1846.670-3», "a/4", some 4⟩, ⟨UsLaw.Cfr.T48.«s1846.670-3», "a/5", some 5⟩, ⟨UsLaw.Cfr.T48.«s1846.670-3», "a/6", some 6⟩], quote := "DD Form 250 is a multipurpose" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-3», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-3», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-3», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-3», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-3», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-3», "b", some 7⟩, rules := [{ kind := .prohibition, who := "contractor", what := "use MIRRs for subcontractor shipments or contract inventory", exc := ["subcontractor ships directly to Government"], refs := [⟨UsLaw.Cfr.T48.«s1846.670-3», "b/1", some 8⟩, ⟨UsLaw.Cfr.T48.«s1846.670-3», "b/2", some 9⟩], quote := "Do not use MIRRs for" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-3», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-3», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-3», "c", some 10⟩, rules := [{ kind := .duty, who := "contractor", what := "prepare DD Form 250 except authorized Government entries", quote := "contractor prepares the DD Form 250" },
+        { kind := .duty, who := "contractor", what := "furnish sufficient completed form copies as directed by Government", quote := "shall furnish sufficient copies of the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s46_406 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.406»,
+noncomputable def c_s1846_670_4 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.670-4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.406», "", none⟩, rules := [{ kind := .duty, who := "Government", what := "administer quality assurance for foreign governments per foreign policy", quote := "Government contract quality assurance performed for" },
-        { kind := .prohibition, who := "Government", what := "furnish foreign contract quality assurance support", exc := ["consistent with or required by international program authorities"], quote := "Such support shall be furnished only" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_407 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.407»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "reject nonconforming supplies or services", quote := "contracting officer should reject supplies" },
-        { kind := .permission, who := "Government", what := "accept nonconforming supplies or services", cond := ["deviation is in Government's interest"], refs := [⟨UsLaw.Cfr.T48.«s46.407», "", none⟩], quote := "may be accepted only as authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "give contractor opportunity to correct or replace", cond := ["accomplished within required delivery schedule"], quote := "ordinarily must give the contractor" },
-        { kind := .duty, who := "contractor", what := "correct or replace without additional cost", exc := ["contract specifies otherwise"], quote := "must be without additional cost" },
-        { kind := .right, who := "Government", what := "charge contractor cost of reinspection and retests", refs := [⟨UsLaw.Cfr.T48.«s52.246-2», "", none⟩], quote := "right to charge the contractor" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "c/1", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "reject supplies or services", cond := ["nonconformance is critical, major, or incomplete"], refs := [⟨UsLaw.Cfr.T48.«s46.407», "b", some 1⟩], quote := "ordinarily must reject supplies or" },
-        { kind := .duty, who := "contracting officer", what := "base acceptance determination on enumerated factors", cond := ["acceptance in best interest of Government"], refs := [⟨UsLaw.Cfr.T48.«s46.407», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T48.«s46.407», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T48.«s46.407», "c/1/iii", some 6⟩, ⟨UsLaw.Cfr.T48.«s46.407», "c/1/iv", some 7⟩, ⟨UsLaw.Cfr.T48.«s46.407», "c/1/v", some 8⟩], quote := "must make this determination based upon" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "c/1/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "c/1/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "c/1/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "c/1/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "c/1/v", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "c/2", some 9⟩, rules := [{ kind := .duty, who := "contract administration office or involved activity", what := "furnish data to contracting officer in writing", exc := ["urgent cases furnish orally then written"], quote := "must, furnish this data" },
-        { kind := .duty, who := "contracting officer", what := "obtain concurrence of technical and health activities", when := "before making decision to accept", quote := "must, obtain the concurrence of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "d", some 10⟩, rules := [{ kind := .power, who := "contract administration office", what := "determine to accept or reject minor nonconformance", exc := ["authority withheld by contracting office"], quote := "may make the determination to accept" },
-        { kind := .power, who := "contract administration office", what := "establish joint review group", quote := "may establish a joint contractor-contract" },
-        { kind := .prohibition, who := "contract administration office", what := "accept critical or major nonconformances via group", quote := "is outside the scope of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "e", some 11⟩, rules := [{ kind := .duty, who := "contracting officer", what := "discourage repeated tender of nonconforming supplies", quote := "must discourage the repeated tender" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "f", some 12⟩, rules := [{ kind := .duty, who := "contracting officer", what := "modify contract for price reduction or consideration", cond := ["supplies or services accepted under c"], refs := [⟨UsLaw.Cfr.T48.«s46.407», "c", some 2⟩], quote := "must modify the contract to provide" },
-        { kind := .duty, who := "contracting officer", what := "document basis for amounts withheld in contract file", cond := ["conditional acceptance occurs"], quote := "must document in the contract file" },
-        { kind := .exemption, who := "contracting officer", what := "not modify contract for minor nonconformance", exc := ["contractor savings exceed modification costs"], quote := "contract need not be modified unless" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "g", some 13⟩, rules := [{ kind := .duty, who := "Government", what := "include reasons and furnish rejection notice promptly", quote := "must include the reasons for rejection" },
-        { kind := .duty, who := "Government", what := "furnish rejection notice in writing", cond := ["rejected offsite, persistent, or late delivery"], refs := [⟨UsLaw.Cfr.T48.«s46.407», "g/1", some 14⟩, ⟨UsLaw.Cfr.T48.«s46.407», "g/2", some 15⟩, ⟨UsLaw.Cfr.T48.«s46.407», "g/3", some 16⟩], quote := "notice must, be in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "g/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "g/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "g/3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.407», "h", some 17⟩, rules := [{ kind := .duty, who := "contracting officer", what := "provide disposition instructions for counterfeit items", quote := "shall provide disposition instructions for counterfeit" },
-        { kind := .power, who := "contracting officer", what := "direct contractor to retain items for investigation", cond := ["required by agency policy"], quote := "may require the contracting officer to" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s46_408 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.408»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.408», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.408», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Food and Drug Administration", what := "assigned quality assurance for drugs and biologics", quote := "the Food and Drug Administration;" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.408», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Department of Agriculture", what := "assigned quality assurance for non-seafood food", quote := "the Department of Agriculture." }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.408», "a/3", some 3⟩, rules := [{ kind := .effect, who := "National Marine Fisheries Service", what := "assigned quality assurance for seafood", quote := "the National Marine Fisheries Service" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.408», "b", some 4⟩, rules := [{ kind := .duty, who := "agencies", what := "request quality assurance support directly from cognizant office", quote := "should request the support directly" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s46_501 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.501»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.501», "", none⟩, rules := [{ kind := .definition, who := "acceptance", what := "acknowledgment that supplies or services conform", quote := "Acceptance constitutes acknowledgment that the" },
-        { kind := .prohibition, who := "Government", what := "accept supplies before quality assurance actions completed", refs := [⟨UsLaw.Cfr.T48.«s46.504», "", none⟩], quote := "shall ordinarily not be accepted before" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_502 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.502»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.502», "", none⟩, rules := [{ kind := .effect, who := "contracting officer", what := "responsible for acceptance of supplies or services", quote := "Acceptance of supplies or services is" },
-        { kind := .effect, who := "Government", what := "acceptance by assigned office or agency is binding", refs := [⟨UsLaw.Cfr.T48.«s42.202», "g", some 23⟩], quote := "acceptance by that office or agency" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_503 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.503»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.503», "", none⟩, rules := [{ kind := .duty, who := "Government", what := "specify place of acceptance in each contract", quote := "Each contract shall specify the place" },
-        { kind := .prohibition, who := "Government", what := "reinspect at destination for acceptance purposes", cond := ["supplies accepted at place other destination"], quote := "shall not be reinspected at destination" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_504 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.504»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.504», "", none⟩, rules := [{ kind := .power, who := "contracting officer", what := "use certificate of conformance instead of inspection", cond := ["in Government's interest and criteria met"], refs := [⟨UsLaw.Cfr.T48.«s46.504», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s46.504», "b/1", some 2⟩, ⟨UsLaw.Cfr.T48.«s46.504», "b/2", some 3⟩, ⟨UsLaw.Cfr.T48.«s46.315», "", none⟩], quote := "may be used in certain instances" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.504», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.504», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.504», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Government", what := "right to inspect supplies under contract not prejudiced", quote := "shall the Government's right to inspect" }] }],
-    worded := [none, some 0, some 2, some 3] }
-
-noncomputable def c_s46_505 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.505», "a", some 0⟩, rules := [{ kind := .effect, who := "Government", what := "title passes upon formal acceptance", exc := ["contract specifically provides for earlier passage"], quote := "Title to supplies shall pass to" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.505», "b", some 1⟩, rules := [{ kind := .effect, who := "contractor", what := "risk of loss passes upon delivery or acceptance", exc := ["contract specifically provides otherwise"], refs := [⟨UsLaw.Cfr.T48.«s46.505», "b/1", some 2⟩, ⟨UsLaw.Cfr.T48.«s46.505», "b/2", some 3⟩], quote := "risk of loss of or damage" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.505», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.505», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.505», "c", some 4⟩, rules := [{ kind := .effect, who := "contractor", what := "risk of loss remains on nonconforming supplies | until: cure or acceptance", refs := [⟨UsLaw.Cfr.T48.«s46.505», "b", some 1⟩], quote := "Paragraph (b) above shall not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.505», "d", some 5⟩, rules := [{ kind := .exemption, who := "contractor", what := "not liable for loss caused by Government negligence", refs := [⟨UsLaw.Cfr.T48.«s46.505», "b", some 1⟩], quote := "contractor shall not be liable for" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.505», "e", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s46_601 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.601»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.601», "", none⟩, rules := [{ kind := .duty, who := "agencies", what := "prescribe procedures for inspection and receiving reports", refs := [⟨UsLaw.Cfr.T48.«s46.401», "", none⟩, ⟨UsLaw.Cfr.T48.«s46.501», "", none⟩], quote := "Agencies shall prescribe procedures and instructions" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_702 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.702»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.702», "a", some 0⟩, rules := [{ kind := .purpose, who := "Government", what := "delineating rights and obligations and fostering quality", quote := "principal purposes of a warranty in" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.702», "b", some 1⟩, rules := [{ kind := .duty, who := "Government", what := "provide right to correct defects within stated time", refs := [⟨UsLaw.Cfr.T48.«s46.702», "b/1", some 2⟩, ⟨UsLaw.Cfr.T48.«s46.702», "b/2", some 3⟩], quote := "Generally, a warranty should provide" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.702», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.702», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.702», "c", some 4⟩, rules := [{ kind := .duty, who := "Government", what := "ensure warranty benefits are commensurate with cost", quote := "benefits to be derived from a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s46_703 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.703»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "consider factors when determining appropriateness of warranty", refs := [⟨UsLaw.Cfr.T48.«s46.703», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s46.703», "b", some 7⟩, ⟨UsLaw.Cfr.T48.«s46.703», "c", some 10⟩, ⟨UsLaw.Cfr.T48.«s46.703», "d", some 17⟩, ⟨UsLaw.Cfr.T48.«s46.703», "e", some 18⟩], quote := "contracting officer shall consider the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "c/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "c/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "c/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "c/5", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "c/6", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "d", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.703», "e", some 18⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s46_704 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.704»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.704», "", none⟩, rules := [{ kind := .duty, who := "Government", what := "approve warranty use under agency procedures", quote := "shall be approved in accordance with" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_705 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.705»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.705», "a", some 0⟩, rules := [{ kind := .prohibition, who := "contracting officer", what := "include warranties in cost-reimbursement contracts", exc := ["authorized by agency regulations or specified clauses"], refs := [⟨UsLaw.Cfr.T48.«s52.246-3», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.246-8», "", none⟩, ⟨UsLaw.Cfr.T48.«s46.708», "", none⟩], quote := "shall not include warranties in" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.705», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Government", what := "limit inspection rights regarding latent defects or fraud", quote := "clauses shall not limit the Government's" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.705», "c", some 2⟩, rules := [{ kind := .duty, who := "Government", what := "provide warranty applies notwithstanding inspection and acceptance", exc := ["warranty clauses in construction contracts"], quote := "shall provide that the warranty applies" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s46_706 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.706»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.706», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "ensure warranties clearly state required terms", refs := [⟨UsLaw.Cfr.T48.«s46.706», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s46.706», "a/2", some 2⟩, ⟨UsLaw.Cfr.T48.«s46.706», "a/3", some 3⟩, ⟨UsLaw.Cfr.T48.«s46.706», "a/4", some 4⟩], quote := "contracting officer shall ensure that warranties" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.706», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.706», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.706», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.706», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.706», "b", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "consider guidelines when preparing warranty terms", refs := [⟨UsLaw.Cfr.T48.«s46.706», "b/1", some 6⟩, ⟨UsLaw.Cfr.T48.«s46.706», "ii", some 7⟩, ⟨UsLaw.Cfr.T48.«s46.706», "ii/A", some 8⟩, ⟨UsLaw.Cfr.T48.«s46.706», "ii/B", some 9⟩, ⟨UsLaw.Cfr.T48.«s46.706», "ii/B/i", some 10⟩, ⟨UsLaw.Cfr.T48.«s46.706», "ii/B/ii", some 11⟩, ⟨UsLaw.Cfr.T48.«s46.706», "ii/B/iii", some 12⟩, ⟨UsLaw.Cfr.T48.«s46.706», "ii/C", some 13⟩, ⟨UsLaw.Cfr.T48.«s46.706», "ii/D", some 14⟩], quote := "contracting officer shall consider the following" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.706», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.706», "ii", some 7⟩, rules := [{ kind := .duty, who := "Government", what := "negate implied warranties using specific language", exc := ["contracts for commercial products or services"], refs := [⟨UsLaw.Cfr.T48.«s52.246-17», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.246-18», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.246-19», "", none⟩], quote := "all implied warranties of merchantability and" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.706», "ii/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.706», "ii/B", some 9⟩, rules := [{ kind := .duty, who := "contractor", what := "furnish material, parts, and instructions for Government repair", cond := ["Government accomplishes repair"], quote := "contractor will furnish at the place" },
-        { kind := .duty, who := "Government", what := "specify reasonable notice period for discovering defects", quote := "warranty shall specify a reasonable time" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.706», "ii/B/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.706», "ii/B/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.706», "ii/B/iii", some 12⟩, rules := [{ kind := .duty, who := "Government", what := "require contractor to mark supplies or furnish notice", quote := "packaging and preservation requirements of the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.706», "ii/C", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.706», "ii/D", some 14⟩, rules := [{ kind := .duty, who := "contracting officer", what := "ensure warranty clauses and conditions are consistent", quote := "Contracting officers shall ensure that the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s46_707 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.707»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.707», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "consider estimated warranty cost in target and ceiling", cond := ["fixed-price incentive contract contains warranty"], refs := [⟨UsLaw.Cfr.T48.«s46.708», "", none⟩], quote := "estimated cost of the warranty to" },
-        { kind := .duty, who := "contracting officer", what := "consider all contractor warranty costs in final price", quote := "All costs incurred, or estimated to" },
-        { kind := .duty, who := "contractor", what := "comply with warranty at no additional cost", when := "after total final price established", quote := "shall be at no additional cost" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_708 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.708»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.708», "", none⟩, rules := [{ kind := .duty, who := "Government", what := "develop and use data warranties under agency regulations", quote := "Warranties of data shall be developed" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_709 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.709»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.709», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "take advantage of commercial warranties when appropriate", quote := "contracting officer should take advantage" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_710 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.710»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "", none⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use prescribed clauses and alternates", when := "inclusion of a warranty is appropriate", refs := [⟨UsLaw.Cfr.T48.«s46.709», "", none⟩], quote := "clauses and alternates prescribed in this section" },
-        { kind := .power, who := "contracting officer", what := "vary warranty terms and conditions to extent necessary", quote := "may vary the terms and conditions" },
-        { kind := .duty, who := "contracting officer", what := "consider conditions pertaining to each alternate", cond := ["terms and conditions are varied"], quote := "conditions pertaining to each alternate must be considered" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "a/1", some 1⟩, rules := [{ kind := .permission, who := "contracting officer", what := "insert clause at 52.246-17 or substantially same", cond := ["contemplated fixed-price supply contract", "use of warranty clause approved"], refs := [⟨UsLaw.Cfr.T48.«s52.246-17», "", none⟩], quote := "may insert a clause substantially the same" },
-        { kind := .duty, who := "contracting officer", what := "insert word design before material in paragraph (b)(1)(i)", cond := ["contractor's design will be used"], quote := "insert the word “design” before “material”" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "a/2", some 2⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use clause 52.246-17 with Alternate II", cond := ["desirable that transportation is at Government expense"], refs := [⟨UsLaw.Cfr.T48.«s52.246-17», "", none⟩], quote := "may use the clause with its Alternate II" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "a/3", some 3⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use clause 52.246-17 with Alternate III", cond := ["supplies cannot be obtained from another source"], refs := [⟨UsLaw.Cfr.T48.«s52.246-17», "", none⟩], quote := "may use the clause with its Alternate III" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "a/4", some 4⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use clause 52.246-17 with Alternate IV", cond := ["fixed-price incentive contract is contemplated"], refs := [⟨UsLaw.Cfr.T48.«s52.246-17», "", none⟩], quote := "may use the clause with its Alternate IV" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "a/5", some 5⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use clause 52.246-17 with Alternate V", cond := ["recovery involves considerable Government expense"], refs := [⟨UsLaw.Cfr.T48.«s52.246-17», "", none⟩], quote := "may use the clause with its Alternate V" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "b/1", some 7⟩, rules := [{ kind := .permission, who := "contracting officer", what := "insert clause at 52.246-18 or substantially same", cond := ["deliverable complex items", "fixed-price supply or R&D contract", "warranty clause approved"], refs := [⟨UsLaw.Cfr.T48.«s52.246-18», "", none⟩], quote := "may insert a clause substantially the same" },
-        { kind := .duty, who := "contracting officer", what := "insert word design before material in paragraph (b)(1)", cond := ["contractor's design will be used"], quote := "insert the word “design” before “material”" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "b/2", some 8⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use clause 52.246-18 with Alternate II", cond := ["desirable that transportation is at Government expense"], refs := [⟨UsLaw.Cfr.T48.«s52.246-18», "", none⟩], quote := "may use the clause with its Alternate II" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "b/3", some 9⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use clause 52.246-18 with Alternate III", cond := ["fixed-price incentive contract is contemplated"], refs := [⟨UsLaw.Cfr.T48.«s52.246-18», "", none⟩], quote := "may use the clause with its Alternate III" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "b/4", some 10⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use clause 52.246-18 with Alternate IV", cond := ["recovery involves considerable Government expense"], refs := [⟨UsLaw.Cfr.T48.«s52.246-18», "", none⟩], quote := "may use the clause with its Alternate IV" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "c/1", some 12⟩, rules := [{ kind := .permission, who := "contracting officer", what := "insert clause at 52.246-19 or substantially same", cond := ["performance specifications of major importance", "fixed-price supply, service, R&D", "warranty approved"], refs := [⟨UsLaw.Cfr.T48.«s52.246-19», "", none⟩], quote := "may insert a clause substantially the same" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "c/2", some 13⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use clause 52.246-19 with Alternate I", cond := ["desirable that transportation is at Government expense"], refs := [⟨UsLaw.Cfr.T48.«s52.246-19», "", none⟩], quote := "may use the clause with its Alternate I" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "c/3", some 14⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use clause 52.246-19 with Alternate II", cond := ["fixed-price incentive contract is contemplated"], refs := [⟨UsLaw.Cfr.T48.«s52.246-19», "", none⟩], quote := "may use the clause with its Alternate II" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "c/4", some 15⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use clause 52.246-19 with Alternate III", cond := ["recovery involves considerable Government expense"], refs := [⟨UsLaw.Cfr.T48.«s52.246-19», "", none⟩], quote := "may use the clause with its Alternate III" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "d", some 16⟩, rules := [{ kind := .permission, who := "contracting officer", what := "insert clause at 52.246-20 or substantially same", cond := ["fixed-price service contract", "warranty clause approved"], exc := ["clause substantially same as 52.246-19 used"], refs := [⟨UsLaw.Cfr.T48.«s52.246-20», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.246-19», "", none⟩], quote := "may insert a clause substantially the same" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "e/1", some 18⟩, rules := [{ kind := .permission, who := "contracting officer", what := "insert clause at 52.246-21 or substantially same", cond := ["fixed-price construction contract contemplated", "warranty clause approved"], refs := [⟨UsLaw.Cfr.T48.«s52.246-21», "", none⟩, ⟨UsLaw.Cfr.T48.«s46.705», "c", some 2⟩], quote := "may insert a clause substantially the same" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.710», "e/2", some 19⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use clause 52.246-21 with Alternate I", cond := ["Government specifies equipment by brand name and model"], refs := [⟨UsLaw.Cfr.T48.«s52.246-21», "", none⟩], quote := "may use the clause with its Alternate I" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 18, some 19] }
-
-noncomputable def c_s46_800 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.800»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.800», "", none⟩, rules := [{ kind := .purpose, who := "the United States", what := "prescribe policies and procedures limiting contractor property liability", quote := "prescribes policies and procedures for limiting contractor" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_801 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.801»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.801», "a", some 0⟩, rules := [{ kind := .exemption, who := "commercial products and commercial services", what := "exempt from subpart 46.8", quote := "does not apply to commercial products" },
-        { kind := .effect, who := "subpart 46.8", what := "applies to contracts other than specified categories", refs := [⟨UsLaw.Cfr.T48.«s46.801», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s46.801», "a/2", some 2⟩, ⟨UsLaw.Cfr.T48.«s46.801», "a/3", some 3⟩, ⟨UsLaw.Cfr.T48.«s46.801», "a/4", some 4⟩], quote := "applies to contracts other than those" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.801», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.801», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.801», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.801», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.801», "b", some 5⟩, rules := [{ kind := .other, who := "anyone", what := "consult subpart 46.7 for nonconforming technical data liability", quote := "See subpart 46.7, Warranties, for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s46_802 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.802»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.802», "", none⟩, rules := [{ kind := .definition, who := "High-value item", what := "contract end item with high unit cost designated by contracting officer", quote := "High-value item, as used in" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_803 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.803»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.803», "a", some 0⟩, rules := [{ kind := .other, who := "Government", what := "act as self-insurer by relieving contractor liability for property damage", exc := ["damage to contract end item itself not high-value"], refs := [⟨UsLaw.Cfr.T48.«s46.802», "", none⟩], quote := "Government will generally act as a" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.803», "b", some 1⟩, rules := [{ kind := .other, who := "Government", what := "relieve contractors of contractual liability for high-value items", refs := [⟨UsLaw.Cfr.T48.«s46.803», "b/1", some 2⟩, ⟨UsLaw.Cfr.T48.«s46.803», "b/2", some 3⟩], quote := "Government will relieve contractors of contractual" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.803», "b/1", some 2⟩, rules := [{ kind := .right, who := "Government", what := "have defective high-value item corrected before loss or damage occurs", quote := "Have any defective item or its components" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.803», "b/2", some 3⟩, rules := [{ kind := .right, who := "Government", what := "obtain equitable relief when defect discovered after loss or damage", quote := "Obtain equitable relief when the defect" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.803», "c", some 4⟩, rules := [{ kind := .prohibition, who := "Government", what := "provide contractual relief when liability preserved without increasing price", refs := [⟨UsLaw.Cfr.T48.«s46.803», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s46.803», "b", some 1⟩], quote := "Government will not provide contractual relief" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.803», "d", some 5⟩, rules := [{ kind := .effect, who := "contractual relief under (a) and (b)", what := "does not apply under specified circumstances", refs := [⟨UsLaw.Cfr.T48.«s46.803», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s46.803», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s46.803», "d/1", some 6⟩, ⟨UsLaw.Cfr.T48.«s46.803», "d/2", some 7⟩, ⟨UsLaw.Cfr.T48.«s46.803», "d/3", some 8⟩], quote := "relief provided under paragraphs (a) and" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.803», "d/1", some 6⟩, rules := [{ kind := .effect, who := "contractual relief under (a) and (b)", what := "inapplicable to extent contractor liability expressly provided under authorized clause", refs := [⟨UsLaw.Cfr.T48.«s46.803», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s46.803», "b", some 1⟩], quote := "extent that contractor liability is expressly" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.803», "d/2", some 7⟩, rules := [{ kind := .effect, who := "contractual relief under (a) and (b)", what := "inapplicable when defect results from managerial willful misconduct or bad faith", refs := [⟨UsLaw.Cfr.T48.«s46.803», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s46.803», "b", some 1⟩], quote := "results from willful misconduct or lack" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.803», "d/3", some 8⟩, rules := [{ kind := .effect, who := "contractual relief under (a) and (b)", what := "inapplicable to extent contractor insurance or self-insurance covers liability", refs := [⟨UsLaw.Cfr.T48.«s46.803», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s46.803», "b", some 1⟩], quote := "extent that any contractor insurance, or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s46_805 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s46.805»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s46.805», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert appropriate clause specified in (a)(1) through (a)(5)", cond := ["amount exceeds simplified acquisition threshold", "subject to subpart 46.8"], refs := [⟨UsLaw.Cfr.T48.«s46.805», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s46.805», "a/2", some 2⟩, ⟨UsLaw.Cfr.T48.«s46.805», "a/3", some 3⟩, ⟨UsLaw.Cfr.T48.«s46.805», "a/4", some 4⟩, ⟨UsLaw.Cfr.T48.«s46.805», "a/5", some 5⟩, ⟨UsLaw.Cfr.T48.«s46.801», "", none⟩], quote := "contracting officer shall insert the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.805», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.246-23", cond := ["requiring delivery of non-high-value end items"], refs := [⟨UsLaw.Cfr.T48.«s52.246-23», "", none⟩], quote := "insert the clause at 52.246-23, Limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.805», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.246-24", cond := ["requiring delivery of high-value items"], refs := [⟨UsLaw.Cfr.T48.«s52.246-24», "", none⟩], quote := "insert the clause at 52.246-24, Limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.805», "a/3", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert 52.246-23, 52.246-24 Alternate I, and identify high-value line items", cond := ["requiring delivery of both high-value and other items"], refs := [⟨UsLaw.Cfr.T48.«s52.246-23», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.246-24», "", none⟩], quote := "insert both clauses prescribed in (1)" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.805», "a/4", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.246-25", cond := ["requiring performance of services"], refs := [⟨UsLaw.Cfr.T48.«s52.246-25», "", none⟩], quote := "insert the clause at 52.246-25, Limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.805», "a/5", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert 52.246-25 and end-item clauses and identify high-value items", cond := ["requiring both services and end items"], refs := [⟨UsLaw.Cfr.T48.«s46.805», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s46.805», "a/2", some 2⟩, ⟨UsLaw.Cfr.T48.«s46.805», "a/3", some 3⟩, ⟨UsLaw.Cfr.T48.«s46.805», "a/4", some 4⟩], quote := "insert the clause prescribed in subparagraph" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s46.805», "b", some 6⟩, rules := [{ kind := .exemption, who := "contracts at or below simplified acquisition threshold", what := "exempt from clauses prescribed by paragraph (a)", refs := [⟨UsLaw.Cfr.T48.«s46.805», "a", some 0⟩], quote := "clauses prescribed by paragraph (a) of" },
-        { kind := .permission, who := "contracting officer", what := "insert clauses prescribed in (a)(1) or (a)(4) and obtain price reduction", cond := ["contractor specifically requests"], refs := [⟨UsLaw.Cfr.T48.«s46.805», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s46.805», "a/4", some 4⟩], quote := "contracting officer may insert the clauses" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s47_000 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.000», "a", some 0⟩, rules := [{ kind := .purpose, who := "Part 47", what := "prescribes policies and procedures for transportation management and acquisition", refs := [⟨UsLaw.Cfr.T48.«s47.000», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s47.000», "a/2", some 2⟩], quote := "This part prescribes policies and procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.000», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.000», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.000», "b", some 3⟩, rules := [{ kind := .other, who := "statutory requirements", what := "prevail over language of part 47 in case of inconsistency", quote := "statute shall prevail" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s47_001 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.001»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.001», "", none⟩, rules := [{ kind := .definition, who := "Bill of lading", what := "transportation document used as receipt, title evidence, customs clearance, contract", quote := "Bill of lading means a transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.001», "1", some 0⟩, rules := [{ kind := .definition, who := "Commercial bill of lading", what := "transportation document that is not an accountable transportation document", quote := "Commercial bill of lading (CBL), unlike" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.001», "2", some 1⟩, rules := [{ kind := .definition, who := "Government bill of lading", what := "accountable transportation document authorized and prepared by Government official", quote := "Government bill of lading (GBL) is" },
-        { kind := .definition, who := "Carrier or commercial carrier", what := "common carrier or contract carrier", quote := "Carrier or commercial carrier means a" },
-        { kind := .definition, who := "Common carrier", what := "person holding itself out to general public for transportation for compensation", quote := "Common carrier means a person holding" },
-        { kind := .definition, who := "Contract carrier", what := "person providing transportation under continuing agreements with limited persons", quote := "Contract carrier means a person providing" },
-        { kind := .definition, who := "Government rate tender under 49 U.S.C. 10721 and 13712", what := "common carrier offer to United States below regulated public rate", refs := [⟨UsLaw.Usc.T49.«s10721», "", none⟩, ⟨UsLaw.Usc.T49.«s13712», "", none⟩], quote := "Government rate tender under 49 U.S.C." },
-        { kind := .definition, who := "Household goods", what := "dwelling personal effects and property arranged and paid as specified", refs := [⟨UsLaw.Usc.T49.«s13102», "", none⟩], quote := "Household goods in accordance with 49" },
-        { kind := .definition, who := "Noncontiguous domestic trade", what := "transportation subject to STB regulation involving Alaska, Hawaii, territories, or possessions", refs := [⟨UsLaw.Usc.T49.«s13102», "15", some 42⟩, ⟨UsLaw.Usc.T49.«s13702», "", none⟩], quote := "Noncontiguous domestic trade means transportation" },
-        { kind := .definition, who := "Released or declared value", what := "assigned cargo value for reimbursement purposes", quote := "Released or declared value means the" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s47_002 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.002», "", none⟩, rules := [{ kind := .duty, who := "Government personnel concerned with listed activities", what := "follow regulations in Part 47 as applicable", refs := [⟨UsLaw.Cfr.T48.«s47.002», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s47.002», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s47.002», "c", some 2⟩, ⟨UsLaw.Cfr.T48.«s47.002», "d", some 3⟩, ⟨UsLaw.Cfr.T48.«s47.002», "e", some 4⟩], quote := "All Government personnel concerned with the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.002», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.002», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.002», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.002», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.002», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.002», "e/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.002», "e/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.002», "e/3", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s47_101 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "authorize domestic shipments on commercial bills of lading", quote := "contracting officer shall authorize shipments on" },
-        { kind := .permission, who := "contracting officer", what := "use Government bills of lading", cond := ["international or noncontiguous domestic shipments, or otherwise authorized"], quote := "Government bills of lading (GBL's) may" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "b", some 1⟩, rules := [{ kind := .duty, who := "contract administration office", what := "ensure contractor instructions produce efficient economical transportation use", quote := "contract administration office (CAO) shall ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "obtain traffic management advice and assistance", refs := [⟨UsLaw.Cfr.T48.«s47.105», "", none⟩, ⟨UsLaw.Cfr.T48.«s47.101», "c/1", some 3⟩, ⟨UsLaw.Cfr.T48.«s47.101», "c/2", some 4⟩, ⟨UsLaw.Cfr.T48.«s47.101», "c/3", some 5⟩], quote := "contracting officer shall obtain traffic management" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "d/1", some 7⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use Government-owned, leased, or chartered vehicles, aircraft, and vessels", cond := ["available and not fully utilized", "substantial economies", "lawful"], quote := "Government-owned, leased, or chartered vehicles" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "d/2", some 8⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use Government vehicles for enumerated purposes", cond := ["circumstances in paragraph (d)(1) apply"], refs := [⟨UsLaw.Cfr.T48.«s47.101», "d/1", some 7⟩, ⟨UsLaw.Cfr.T48.«s47.101», "d/2/i", some 9⟩, ⟨UsLaw.Cfr.T48.«s47.101», "d/2/ii", some 10⟩, ⟨UsLaw.Cfr.T48.«s47.101», "d/2/iii", some 11⟩, ⟨UsLaw.Cfr.T48.«s47.101», "d/2/iv", some 12⟩], quote := "Government vehicles may be used for" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "d/2/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "d/2/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "d/2/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "d/2/iv", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "e", some 13⟩, rules := [{ kind := .prohibition, who := "agencies", what := "accord preferential treatment to any transportation mode or carrier", quote := "Agencies shall not accord preferential treatment" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "f", some 14⟩, rules := [{ kind := .duty, who := "agencies", what := "place purchases and contracts with small businesses", quote := "Agencies shall place with small business" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "g", some 15⟩, rules := [{ kind := .duty, who := "agencies", what := "comply with Fly America Act, Cargo Preference Act, related statutes", quote := "Agencies shall comply with the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.101», "h", some 16⟩, rules := [{ kind := .duty, who := "contractor", what := "make shipments on bills of lading or SDDC prescribed documents", cond := ["contract specifies f.o.b. origin with Government-paid transportation"], quote := "contractor shall make shipments on bills" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s47_102 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.102», "a", some 0⟩, rules := [{ kind := .other, who := "Government", what := "retain risk of loss/damage not legal liability of commercial carriers", refs := [⟨UsLaw.Usc.T40.«s17307», "", none⟩], quote := "Government generally (1) retains the risk" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.102», "b", some 1⟩, rules := [{ kind := .power, who := "Government", what := "buy insurance coverage or require carrier to assume responsibility and insure", cond := ["special circumstances make action necessary and in Government interest"], quote := "Government may, if such action is" },
-        { kind := .effect, who := "carrier insurance cost", what := "constitutes part of the transportation cost", quote := "cost of this insurance to the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.102», "c/1", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "ascertain no statutory prohibition and funds available", cond := ["special circumstances dictate need to buy insurance coverage"], quote := "contracting officer shall ascertain that (i)" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.102», "c/2", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "document need and authorization for insurance coverage in contract file", quote := "contracting officer shall document the need" }] }],
-    worded := [some 0, some 1, some 3, some 4] }
-
-noncomputable def c_s47_103_1 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.103-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.103-1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.103-1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.103-1», "b", some 3⟩, rules := [{ kind := .duty, who := "all agencies", what := "establish a prepayment audit program", refs := [⟨UsLaw.Usc.T31.«s3726», "", none⟩], quote := "all agencies are required to establish" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.103-1», "c", some 4⟩, rules := [{ kind := .duty, who := "designated agency", what := "forward original paid transportation documents monthly to GSA for audit", refs := [⟨UsLaw.Cfr.T48.«s52.247-67», "", none⟩], quote := "agency designated in paragraph (a)(3) of" },
-        { kind := .duty, who := "specified agency", what := "include transportation documents for first-tier cost-reimbursement subcontractors", quote := "specified agency shall include the paid" },
-        { kind := .permission, who := "specified agency", what := "forward subcontractor documents to GSA in separate package", cond := ["inclusion in shipment is not practicable"], quote := "documents may be forwarded to GSA" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.103-1», "d", some 5⟩, rules := [{ kind := .duty, who := "specified agency", what := "promptly forward original transportation documents requested by GSA", quote := "Any original transportation bills or other" },
-        { kind := .duty, who := "specified agency", what := "stamp or write contracting agency name on bill face | before: sending it to GSA", quote := "specified agency shall ensure that the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.103-1», "e", some 6⟩, rules := [{ kind := .duty, who := "specified agency", what := "prepare duplicate statement accompanying each transportation document shipment", refs := [⟨UsLaw.Cfr.T48.«s47.103-1», "e/1", some 7⟩, ⟨UsLaw.Cfr.T48.«s47.103-1», "e/2", some 8⟩, ⟨UsLaw.Cfr.T48.«s47.103-1», "e/3", some 9⟩, ⟨UsLaw.Cfr.T48.«s47.103-1», "e/4", some 10⟩, ⟨UsLaw.Cfr.T48.«s47.103-1», "e/5", some 11⟩], quote := "statement prepared in duplicate by the" },
-        { kind := .duty, who := "General Services Administration", what := "acknowledge receipt by signing and returning statement copy", quote := "GSA will acknowledge receipt of the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.103-1», "e/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.103-1», "e/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.103-1», "e/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.103-1», "e/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.103-1», "e/5", some 11⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s47_103_2 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.103-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.103-2», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "complete and insert clause at 52.247-67", cond := ["contemplated cost-reimbursement contract reimburses direct transportation charges"], refs := [⟨UsLaw.Cfr.T48.«s52.247-67», "", none⟩], quote := "Complete and insert the clause at" }] }],
-    worded := [none] }
-
-noncomputable def c_s47_104 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104», "a", some 0⟩, rules := [{ kind := .other, who := "common carriers subject to STB", what := "may offer to transport for United States at reduced rates", refs := [⟨UsLaw.Usc.T49.«s10721», "", none⟩, ⟨UsLaw.Usc.T49.«s13712», "", none⟩], quote := "statutory authority for common carriers subject" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104», "b", some 1⟩, rules := [{ kind := .effect, who := "reduced rates in Government rate tenders", what := "authorized for rail, household goods, and noncontiguous water movement", refs := [⟨UsLaw.Cfr.T48.«s47.104», "b/1", some 2⟩, ⟨UsLaw.Cfr.T48.«s47.104», "b/2", some 3⟩, ⟨UsLaw.Cfr.T48.«s47.104», "b/3", some 4⟩], quote := "Reduced rates offered in a Government" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104», "b/1", some 2⟩, rules := [{ kind := .definition, who := "rate reduced from the applicable commercial rate", what := "rate reduced from a rate regulated by Surface Transportation Board", scope := "rail carrier tenders", quote := "rate reduced from the applicable commercial" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104», "b/2", some 3⟩, rules := [{ kind := .definition, who := "a rate reduced from the applicable commercial rate", what := "rate reduced from tariff rate subject to Surface Transportation Board", scope := "household goods tenders", quote := "rate reduced from the applicable commercial" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104», "b/3", some 4⟩, rules := [{ kind := .definition, who := "a rate reduced from the applicable commercial rate", what := "rate reduced from tariff required to be filed with STB", scope := "noncontiguous water carrier tenders", quote := "rate reduced from the applicable commercial" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s47_104_1 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.104-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-1», "a", some 0⟩, rules := [{ kind := .effect, who := "49 U.S.C. 10721 and 13712 rates", what := "apply to shipments moving for account of Government", refs := [⟨UsLaw.Cfr.T48.«s47.104-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s47.104-1», "a/2", some 2⟩, ⟨UsLaw.Usc.T49.«s10721», "", none⟩, ⟨UsLaw.Usc.T49.«s13712», "", none⟩], quote := "rates are published in Government rate tenders" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-1», "b", some 3⟩, rules := [{ kind := .permission, who := "agencies", what := "negotiate with carriers for additional or revised rates", refs := [⟨UsLaw.Usc.T49.«s10721», "", none⟩, ⟨UsLaw.Usc.T49.«s13712», "", none⟩], quote := "Agencies may negotiate with carriers for" },
-        { kind := .duty, who := "agencies", what := "carry out negotiations only by personnel authorized in agency procedures", quote := "Only personnel authorized in agency procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-1», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-1», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-1», "b/3", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s47_104_2 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.104-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-2», "a", some 0⟩, rules := [{ kind := .exemption, who := "shipments under fixed-price f.o.b. destination contracts", what := "exempt from 49 U.S.C. 10721 and 13712 rates", refs := [⟨UsLaw.Usc.T49.«s10721», "", none⟩, ⟨UsLaw.Usc.T49.«s13712», "", none⟩], quote := "rates do not apply to shipments" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-2», "b", some 1⟩, rules := [{ kind := .permission, who := "contracting officer", what := "require contractor to prepay freight charges to specific destination", cond := ["advantageous to the Government"], quote := "contracting officer may occasionally require the contractor" },
-        { kind := .duty, who := "contractor", what := "use commercial bill of lading and invoice transportation cost separately", cond := ["required to prepay freight charges"], quote := "contractor shall use a commercial bill of lading" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-4», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor", what := "prepare one MIRR covering multiple shipments on same day", cond := ["shipping, CQA, acceptance data same", "single vehicle"], quote := "one MIRR shall be prepared to" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-4», "b", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "provide separate MIRR for each vehicle", cond := ["shipment volume precludes single vehicle"], quote := "separate MIRR shall be provided for" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s47_104_3 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.104-3»,
+noncomputable def c_s1846_670_5 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.670-5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-3», "a", some 0⟩, rules := [{ kind := .permission, who := "Government", what := "apply 49 U.S.C. 10721 and 13712 rates to certain nongovernment shipments", cond := ["total benefit accrues to the Government"], refs := [⟨UsLaw.Usc.T49.«s10721», "", none⟩, ⟨UsLaw.Usc.T49.«s13712», "", none⟩], quote := "rates may be applied to shipments other" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-3», "b", some 1⟩, rules := [{ kind := .permission, who := "Government", what := "apply rates to relocated contractor employees household goods", cond := ["relocated at Government direction and reimbursed"], refs := [⟨UsLaw.Usc.T49.«s10721», "", none⟩, ⟨UsLaw.Usc.T49.«s13712», "", none⟩], quote := "rates may be applied to the movement" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-3», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-3», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-3», "d/1", some 4⟩, rules := [{ kind := .duty, who := "contracting officers", what := "require contractor to use reduced rate carriers if available", refs := [⟨UsLaw.Cfr.T48.«s47.104-3», "d", some 3⟩], quote := "Include in contracts a statement requiring" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-3», "d/2", some 5⟩, rules := [{ kind := .duty, who := "contracting officers", what := "ensure contractors receive designated transportation officer contact info", refs := [⟨UsLaw.Cfr.T48.«s47.104-3», "d", some 3⟩], quote := "Ensure that contractors receive the name" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-3», "e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-3», "e/1", some 7⟩, rules := [{ kind := .duty, who := "transportation office", what := "advise and assist contracting officers and contractors", refs := [⟨UsLaw.Cfr.T48.«s47.104-3», "e", some 6⟩], quote := "Advise and assist contracting officers and contractors" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-3», "e/2", some 8⟩, rules := [{ kind := .duty, who := "transportation office", what := "provide carrier names, cite rate tenders, and advise required statement", refs := [⟨UsLaw.Cfr.T48.«s47.104-3», "e", some 6⟩, ⟨UsLaw.Cfr.T48.«s52.247-1», "", none⟩, ⟨UsLaw.Usc.T49.«s10721», "", none⟩, ⟨UsLaw.Usc.T49.«s13712», "", none⟩], quote := "Make available to contractors the names" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s47_104_4 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.104-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-4», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-1 in specified solicitations and contracts", cond := ["authorized", "contracts described in (a)(1) or (a)(2)"], refs := [⟨UsLaw.Cfr.T48.«s47.104-4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s47.104-4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T48.«s47.104», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s52.247-1», "", none⟩, ⟨UsLaw.Usc.T49.«s10721», "", none⟩, ⟨UsLaw.Usc.T49.«s13712», "", none⟩], quote := "insert the clause at 52.247-1" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-4», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-4», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-4», "b", some 3⟩, rules := [{ kind := .permission, who := "contracting officer", what := "insert clause at 52.247-1 at or below simplified threshold", cond := ["delivery terms contemplated f.o.b. origin"], refs := [⟨UsLaw.Cfr.T48.«s52.247-1», "", none⟩], quote := "contracting officer may insert the clause" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s47_104_5 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.104-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.104-5», "", none⟩, rules := [{ kind := .duty, who := "transportation offices or contractors", what := "identify applicable Government rate tender by bill of lading endorsement", when := "49 U.S.C. 10721 and 13712 rates apply", refs := [⟨UsLaw.Usc.T49.«s10721», "", none⟩, ⟨UsLaw.Usc.T49.«s13712», "", none⟩], quote := "shall identify the applicable Government rate tender" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.670-5», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "download electronic DD Form 250 from GSA Forms Library", quote := "electronic copy of the DD Form" }] }],
     worded := [none] }
 
-noncomputable def c_s47_105 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.105»,
+noncomputable def c_s1846_671 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.671»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.105», "a", some 0⟩, rules := [{ kind := .duty, who := "civilian Government activities", what := "obtain transportation assistance from designated GSA bureau or CAO", cond := ["lacking transportation officers or needing assistance"], quote := "shall obtain assistance from (1) the GSA" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.105», "b", some 1⟩, rules := [{ kind := .duty, who := "military installations", what := "obtain transportation assistance from contracting activity transportation office", exc := ["another military activity designated responsible"], quote := "Military installations shall obtain transportation assistance" },
-        { kind := .duty, who := "military transportation offices", what := "request needed additional aid from SDDC", quote := "Military transportation offices shall request needed" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.671», "a", some 0⟩, rules := [{ kind := .duty, who := "supplier", what := "indicate CQA actions on commercial shipping document/packing list", scope := "subcontract level", quote := "supplier's commercial shipping document/packing list shall" },
+        { kind := .duty, who := "Government representative", what := "make required CQA entries on shipping document or list", quote := "following entries shall be made on" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.671», "b", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "distribute one copy with shipment, to consignee and consignor representatives", refs := [⟨UsLaw.Cfr.T48.«s1846.671», "b/1", some 2⟩, ⟨UsLaw.Cfr.T48.«s1846.671», "b/2", some 3⟩, ⟨UsLaw.Cfr.T48.«s1846.671», "b/3", some 4⟩], quote := "Distribution for Government purposes shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.671», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.671», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.671», "b/3", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1846_672_1 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.672-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "person preparing form", what := "include nine spaces for date formatting", quote := "Dates shall include nine spaces" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person preparing form", what := "include name, street, city, State, and ZIP code", quote := "Addresses shall consist of the name" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "a/3", some 3⟩, rules := [{ kind := .duty, who := "person preparing form", what := "match entries to Blocks 1, 2, 3, and 6", quote := "shall be identical to the comparable entries" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter overflow data in Block 16 or DD Form 250c", quote := "Overflow data of the DD Form 250" },
+        { kind := .prohibition, who := "person preparing form", what := "not number or distribute sheets solely for Block 23", quote := "shall not be numbered or distributed" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "b", some 5⟩, rules := [{ kind := .prohibition, who := "person preparing form", what := "not include classified information on MIRR", quote := "Do not include classified information" },
+        { kind := .prohibition, who := "MIRR", what := "must not be classified", quote := "MIRRs must not be classified." }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "c", some 6⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter ten-character alpha-numeric procurement identifier in Block 1", quote := "Enter the ten-character, alpha-numeric procurement" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "d/1", some 8⟩, rules := [{ kind := .definition, who := "shipment number", what := "three-alpha prefix and four-character numeric or alphanumeric serial number", quote := "shipment number is a three-alpha character" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "d/1/i", some 9⟩, rules := [{ kind := .duty, who := "prime contractor", what := "control and assign three-alpha prefix per shipped from address", quote := "prefix shall be controlled and assigned" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "d/1/ii", some 10⟩, rules := [{ kind := .procedure, who := "prime contractor", what := "number initial shipment 0001 and sequence subsequent shipments", quote := "serial number for the first shipment" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "d/2", some 11⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "reassign initial shipment number when replacement shipment involved", quote := "shipment number of the initial shipment" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "d/3", some 12⟩, rules := [{ kind := .duty, who := "prime contractor", what := "control deliveries and suffix last shipment number with Z", quote := "prime contractor shall control deliveries" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "d/3/i", some 13⟩, rules := [{ kind := .permission, who := "prime contractor", what := "direct subcontractor to suffix the Z", cond := ["final shipment is from other than prime's plant"], quote := "direct the subcontractor to suffix" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "d/3/ii", some 14⟩, rules := [{ kind := .permission, who := "prime contractor", what := "correct DD Form 250 by adding Z", cond := ["final shipment is from other than prime's plant"], quote := "to correct the DD Form 250" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "e", some 15⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter actual or estimated shipment release date in Block 3", quote := "Enter the date the shipment is" },
+        { kind := .prohibition, who := "distributor", what := "not delay MIRR distribution for actual shipping date entry", quote := "Distribution of the MIRR shall not" },
+        { kind := .exemption, who := "distributor", what := "need not reissue MIRR to show actual shipping date", quote := "Reissurance of the MIRR is not" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "f", some 16⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter bill of lading and Transportation Control Number in Block 4", quote := "When applicable, enter the commercial or" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "g/1", some 18⟩, rules := [{ kind := .permission, who := "contractor", what := "enter discount percentage on all MIRR copies in Block 5", quote := "Contractor may enter the discount in" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "g/2", some 19⟩, rules := [{ kind := .other, who := "person preparing form", what := "consult 1846.672-5 when MIRR is used as invoice", refs := [⟨UsLaw.Cfr.T48.«s1846.672-5», "", none⟩], quote := "MIRR is used as an invoice" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "h", some 20⟩, rules := [{ kind := .permission, who := "contractor", what := "enter invoice number and date on all MIRR copies", quote := "contractor may enter the invoice number" },
+        { kind := .prohibition, who := "contractor", what := "not correct MIRRs to reflect actual invoice date", quote := "Do not correct MIRRs to reflect" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "i", some 21⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "consecutively number pages and enter total page count", quote := "Consecutively number the pages comprising the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "j", some 22⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter S or D for origin or destination acceptance", quote := "Enter an “S” for origin or" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "k", some 23⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter CAGE code and address in Block 9", quote := "Enter the Commercial and Government Entity" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "l", some 24⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter code and address of contracting office", quote := "Enter the code and address of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "m/1", some 26⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter shipped from location code and address in Block 11", quote := "Enter the code and address of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "m/2", some 27⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter code and address of service performance location", quote := "enter the code and address of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "m/3", some 28⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter S, D, or O for FOB point", quote := "Enter on the same line and" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "n", some 29⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter payment office address in Block 12", quote := "Enter the address of the payment" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "o", some 30⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter shipped to code and address in Block 13", quote := "Enter the code and address from" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "p", some 31⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter marked for code and address in Block 14", quote := "Enter the code and address from" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "q", some 32⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter contract item number in Block 15", quote := "Enter the item number used in" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "r", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "r/i", some 34⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter stock, part number, and description in Block 16", quote := "Enter, as applicable, for each item" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "r/ii", some 35⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter make, model, serial, lot, or hazard description", cond := ["required by contract for control purposes"], quote := "enter the make, model, serial number" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "r/iii", some 36⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter FEDSTRIP requisition numbers when provided", quote := "enter the FEDSTRIP requisition number(s) when" },
+        { kind := .procedure, who := "person preparing form", what := "enter SERVICE and description under 20 characters for services", quote := "For service items, enter the word" },
+        { kind := .prohibition, who := "person preparing form", what := "do not complete items 4, 13, 14 if material not shipped", quote := "Do not complete items 4, 13" },
+        { kind := .duty, who := "person preparing form", what := "enter gross shipping weight in pounds for DCMA contracts", exc := ["fast pay procedures apply"], quote := "enter and complete the following: Gross" },
+        { kind := .procedure, who := "person preparing form", what := "enter special handling instructions in capital letters", quote := "Enter in capital letters any special" },
+        { kind := .permission, who := "contractor", what := "make shipment at direction of contracting officer", cond := ["NSN not cited or furnished"], quote := "shipment may be made at the" },
+        { kind := .procedure, who := "person preparing form", what := "enter authority for shipment", cond := ["NSN not cited or furnished"], quote := "Enter the authority for the shipment." },
+        { kind := .procedure, who := "person preparing form", what := "enter GFP when GFP is included or incorporated", quote := "enter “GFP”." },
+        { kind := .procedure, who := "person preparing form", what := "enter REPLACEMENT SHIPMENT in capital letters", cond := ["shipment replaces previously furnished supplies"], refs := [⟨UsLaw.Cfr.T48.«s1846.672-1», "r/iii", some 36⟩], quote := "enter in capital letters “REPLACEMENT" },
+        { kind := .procedure, who := "person preparing form", what := "enter missing component shortage statement", cond := ["items shipped short of components"], quote := "Item(s) shipped short of the following" },
+        { kind := .procedure, who := "person preparing form", what := "enter component shortage reference statement", cond := ["shipping components that were short previously"], quote := "These components were listed as shortages" },
+        { kind := .procedure, who := "person preparing form", what := "enter returnable container identification statement", cond := ["shipment involves returnable containers"], quote := "Return to ________, Quantity ________" },
+        { kind := .procedure, who := "person preparing form", what := "enter shipping container numbers, type, and total", quote := "Enter shipping container number(s), the" },
+        { kind := .duty, who := "person preparing form", what := "record and report specification waivers and deviations in MIRR", quote := "MIRR shall be used to record" },
+        { kind := .procedure, who := "person preparing form", what := "enter DISCOUNT EXPEDITE in one-inch outline letters", cond := ["shipment involves discount terms"], quote := "enter “DISCOUNT EXPEDITE” in at least" },
+        { kind := .procedure, who := "person preparing form", what := "enter contingent acceptance note", cond := ["test results are acceptance condition and unavailable"], quote := "Note: Acceptance and payment are contingent" },
+        { kind := .duty, who := "contracting officer", what := "advise consignee of test results and contractor to withhold invoicing", when := "test results condition acceptance", quote := "contracting officer will advise (A) the" },
+        { kind := .procedure, who := "person preparing form", what := "identify payment copy with specified outline-type text", quote := "identified by entering “PAYMENT COPY”" },
+        { kind := .prohibition, who := "person preparing form", what := "do not obliterate other entries on payment copy", quote := "Do not obliterate any other entries." },
+        { kind := .procedure, who := "person preparing form", what := "draw double line across form after last entry", quote := "double line shall be drawn completely" },
+        { kind := .procedure, who := "person preparing form", what := "enter quantity shipped in contract payment unit of measure", quote := "Enter the quantity shipped, using the" },
+        { kind := .procedure, who := "person preparing form", what := "enter Z below quantity when item totally delivered", quote := "Enter a “Z” below the first" },
+        { kind := .procedure, who := "person preparing form", what := "enter letter indicating replacement sequence below quantity", cond := ["replacement shipment is involved"], quote := "enter below the first digit of" },
+        { kind := .prohibition, who := "person preparing form", what := "do not use Z when final line item is replaced", quote := "final shipment indicator “Z” shall not" },
+        { kind := .procedure, who := "person preparing form", what := "enter authorized unit abbreviation in Block 18", quote := "Enter the abbreviation of the unit" },
+        { kind := .procedure, who := "person preparing form", what := "enter unit price on NASA copies for voucher or receiving", quote := "Enter the unit price on all" },
+        { kind := .procedure, who := "person preparing form", what := "enter extended amount in Block 20 when unit price entered", quote := "Enter the extended amount when the" },
+        { kind := .prohibition, who := "person preparing form", what := "do not modify printed conform to contract statements", quote := "statements shall not be modified." },
+        { kind := .procedure, who := "person preparing form", what := "enter exception notes in Block 16 or supporting documents", quote := "Notes taking exception shall be entered" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "w/1", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "w/1/i", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "w/1/i/A", some 57⟩, rules := [{ kind := .procedure, who := "authorized Government representative", what := "mark appropriate CQA or acceptance box in Block 21A", quote := "Place an “X” when applicable" },
+        { kind := .procedure, who := "authorized Government representative", what := "enter asterisk and explanatory note in Block 16", cond := ["destination CQA required with origin CQA"], quote := "asterisk shall be entered at the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "w/1/i/B", some 58⟩, rules := [{ kind := .duty, who := "authorized Government representative", what := "sign and date Block 21A", quote := "Sign and date; and" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "w/1/i/C", some 59⟩, rules := [{ kind := .duty, who := "authorized Government representative", what := "enter typed, stamped, or printed name and office code", quote := "Enter the typed, stamped, or printed" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "w/2", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "w/2/i", some 61⟩, rules := [{ kind := .prohibition, who := "authorized Government representative", what := "make no entries in Block 21B when origin acceptance indicated", quote := "no entries shall be made in" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "w/2/ii", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "w/2/ii/A", some 63⟩, rules := [{ kind := .procedure, who := "authorized Government representative", what := "mark appropriate CQA and acceptance boxes in Block 21B", quote := "Place an “X” in the appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "w/2/ii/B", some 64⟩, rules := [{ kind := .duty, who := "authorized Government representative", what := "sign and date Block 21B", quote := "Sign and date; and" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "w/2/ii/C", some 65⟩, rules := [{ kind := .duty, who := "authorized Government representative", what := "enter typed, stamped, or printed name and office code", quote := "Enter the typed, stamped, or printed" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-1», "x", some 66⟩, rules := [{ kind := .duty, who := "receiving authority", what := "use Block 22 to denote receipt, quantity, and condition", quote := "block shall be used by the" },
+        { kind := .duty, who := "receiving activity", what := "enter date carrier arrived in Block 22", quote := "receiving activity shall enter in this" },
+        { kind := .effect, who := "date carrier arrived", what := "deemed date received for Block 22", quote := "date of the carrier's arrival is" },
+        { kind := .establishment, who := "Block 23", what := "reserved for contractor use", quote := "provided and reserved for contractor use." }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66] }
+
+noncomputable def c_s1846_672_2 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.672-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-2», "", none⟩, rules := [{ kind := .permission, who := "person preparing form", what := "prepare DD Form 250 prior to actual shipment", cond := ["individual shipments held for authorized consolidation"], quote := "applicable DD Forms 250 may be" }] }],
+    worded := [none] }
+
+noncomputable def c_s1846_672_3 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.672-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-3», "", none⟩, rules := [{ kind := .permission, who := "contractor", what := "prepare one MIRR for shipments to multiple consignees", cond := ["identical items shipped with origin acceptance"], quote := "contractor may prepare one MIRR when" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-3», "a", some 0⟩, rules := [{ kind := .procedure, who := "contractor", what := "enter See Attached Distribution List in Blocks 2, 4, 13, 14", quote := "Enter “See Attached Distribution List.”" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-3», "b", some 1⟩, rules := [{ kind := .permission, who := "contractor", what := "group item numbers for identical stock or part and description", quote := "contractor may group item numbers for" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-3», "c", some 2⟩, rules := [{ kind := .procedure, who := "contractor", what := "enter total quantity shipped by item in Block 17", quote := "Enter the “total” quantity shipped by" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-3», "d", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "use DD Form 250c to list individual recipient information", quote := "Use the DD Form 250c to" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-3», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-3», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-3», "d/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-3», "d/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-3», "d/5", some 8⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s1846_672_4 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.672-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-4», "", none⟩, rules := [{ kind := .duty, who := "person preparing form", what := "revise original master and distribute corrected form", when := "necessary to correct MIRR after distribution", quote := "shall be revised by correcting the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-4», "a", some 0⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "circle error and place correction in same block or 16", quote := "Circle the error and place the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-4», "b", some 1⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "enter CORRECTIONS HAVE BEEN VERIFIED on page 1", when := "corrections made to Blocks 15 and 17", quote := "enter the words “CORRECTIONS HAVE BEEN" },
+        { kind := .duty, who := "authorized Government representative", what := "date and sign below verification statement", when := "corrections made to Blocks 15 and 17", quote := "authorized Government representative shall date and" },
+        { kind := .exemption, who := "authorized Government representative", what := "signature and statement not required for other corrections", exc := ["corrections made to Blocks 15 or 17"], quote := "signature are not required for other" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-4», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person preparing form", what := "do not correct MIRRs for Block 19 and 20 entries", quote := "MIRRs shall not be corrected for" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-4», "d", some 3⟩, rules := [{ kind := .procedure, who := "person preparing form", what := "mark corrected pages and page 1 CORRECTED COPY", quote := "Clearly mark pages of the MIRR" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-4», "e", some 4⟩, rules := [{ kind := .procedure, who := "distributor", what := "distribute page 1 and marked continuation pages to initial distribution", quote := "distributed to the initial distribution." },
+        { kind := .procedure, who := "distributor", what := "distribute complete corrected MIRR to new addressees", quote := "complete MIRR with corrections shall be" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1846_672_5 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.672-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-5», "", none⟩, rules := [{ kind := .permission, who := "contractor", what := "use copies of MIRR as packing list", refs := [⟨UsLaw.Cfr.T48.«s1846.673», "", none⟩], quote := "Copies of the MIRR may be" },
+        { kind := .duty, who := "contractor", what := "mark packing list copies PACKING LIST in addition to required copies", refs := [⟨UsLaw.Cfr.T48.«s1846.673», "", none⟩], quote := "shall be marked “PACKING LIST”." }] }],
+    worded := [none] }
+
+noncomputable def c_s1846_672_6 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.672-6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.672-6», "", none⟩, rules := [{ kind := .procedure, who := "receiving activity", what := "follow local directives when MIRR is used for receiving", quote := "procedures shall be as prescribed by" },
+        { kind := .procedure, who := "receiving activity", what := "consult Block 21B instructions for destination acceptance or CQA", quote := "see Block 21B for instructions." }] }],
+    worded := [none] }
+
+noncomputable def c_s1846_673 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.673»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.673», "a", some 0⟩, rules := [{ kind := .duty, who := "distributor", what := "distribute DD Forms 250 and 250c per installation procedures", quote := "DD Forms 250 and 250c shall" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.673», "b", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "distribute DD Forms 250 and 250c per contract or instructions", quote := "contractor is responsible for distributing DD" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s47_200 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.200»,
+noncomputable def c_s1846_674 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.674»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.200», "a", some 0⟩, rules := [{ kind := .purpose, who := "subpart 47.2", what := "prescribes procedures for acquiring freight transportation and related services", refs := [⟨UsLaw.Cfr.T48.«s47.200», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s47.200», "a/2", some 2⟩], quote := "This subpart prescribes procedures for the acquisition" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.200», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.200», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.200», "b", some 3⟩, rules := [{ kind := .exemption, who := "subpart 47.2", what := "does not apply to listed acquisitions", exc := ["paragraph (c) applies"], refs := [⟨UsLaw.Cfr.T48.«s47.200», "b/1", some 4⟩, ⟨UsLaw.Cfr.T48.«s47.200», "b/2", some 5⟩, ⟨UsLaw.Cfr.T48.«s47.200», "b/3", some 6⟩, ⟨UsLaw.Cfr.T48.«s47.200», "b/4", some 7⟩, ⟨UsLaw.Cfr.T48.«s47.200», "c", some 8⟩], quote := "this subpart does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.200», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.200», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.200», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.200», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.200», "c", some 8⟩, rules := [{ kind := .permission, who := "agencies", what := "apply subpart procedures to air, ocean, and passenger transportation", refs := [⟨UsLaw.Cfr.T48.«s47.200», "b/1", some 4⟩], quote := "procedures in this subpart may be applied" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.200», "d", some 9⟩, rules := [{ kind := .effect, who := "subpart 47.2 procedures", what := "apply to transportation of relocated persons household goods", exc := ["acquired under commuted rates, DoD DTR, or rate tenders"], refs := [⟨UsLaw.Cfr.T48.«s47.200», "d/1", some 10⟩, ⟨UsLaw.Cfr.T48.«s47.200», "d/2", some 11⟩, ⟨UsLaw.Cfr.T48.«s47.200», "d/3", some 12⟩], quote := "procedures in this subpart are applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.200», "d/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.200», "d/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.200», "d/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.200», "e", some 13⟩, rules := [{ kind := .other, who := "DoD", what := "consult Defense Transportation Regulation for additional guidance", quote := "Additional guidance for DoD acquisition of freight" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s47_201 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.201», "", none⟩, rules := [{ kind := .definition, who := "General freight", what := "supplies, goods, and property not household goods or office furniture", quote := "General freight means supplies, goods, and transportable" },
-        { kind := .definition, who := "Office furniture", what := "furniture, equipment, fixtures, records, and materials used in offices", quote := "Office furniture means furniture, equipment, fixtures" }] }],
-    worded := [none] }
-
-noncomputable def c_s47_202 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.202», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.202», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officers", what := "inform planning activities of SCLS wage determination requirements", refs := [⟨UsLaw.Cfr.T48.«s47.202», "", none⟩], quote := "Contracting officers shall inform activities that plan" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.202», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officers", what := "inform planning activities of possible inspection time requirement", refs := [⟨UsLaw.Cfr.T48.«s47.202», "", none⟩], quote := "The possible requirement to provide, during the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.202», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officers", what := "inform planning activities of possible agency facility inspection requirement", refs := [⟨UsLaw.Cfr.T48.«s47.202», "", none⟩], quote := "The possible requirement for inspection by agency" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.674», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.246-72 in solicitations and contracts", exc := ["contracts meet listed exceptions"], refs := [⟨UsLaw.Cfr.T48.«s1852.246-72», "", none⟩, ⟨UsLaw.Cfr.T48.«s1846.674», "1", some 0⟩, ⟨UsLaw.Cfr.T48.«s1846.674», "2", some 1⟩, ⟨UsLaw.Cfr.T48.«s1846.674», "3", some 2⟩], quote := "contracting officer shall insert the clause" },
+        { kind := .exemption, who := "contracting officer", what := "clause 1852.246-72 not required", cond := ["simplified acquisition, negotiated subsistence, or technical report"], refs := [⟨UsLaw.Cfr.T48.«s1846.674», "1", some 0⟩, ⟨UsLaw.Cfr.T48.«s1846.674», "2", some 1⟩, ⟨UsLaw.Cfr.T48.«s1846.674», "3", some 2⟩], quote := "clause is not required for—" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.674», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.674», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.674», "3", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert number of copies and distribution instructions in clause", quote := "Insert number of copies and distribution" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s47_204 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.204»,
+noncomputable def c_s1846_7000 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.7000»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.204», "", none⟩, rules := [{ kind := .permission, who := "contracting officer", what := "award single-movement contracts for unique transportation services", cond := ["not available under tariffs or existing contracts"], quote := "Single-movement contracts may be awarded for unique" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7000», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implements section 823(c) NASA Transition Authorization Act 2017", quote := "This subpart implements section 823(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7000», "a", some 0⟩, rules := [{ kind := .purpose, who := "subpart", what := "prescribes policy and procedures preventing counterfeit electronic parts", quote := "Prescribes policy and procedures for preventing" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7000», "b", some 1⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to electronic parts posing personnel danger or agency risk", quote := "Applies to electronic parts when their" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7000», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "determine subpart applicability and appropriate clause use in consultation", refs := [⟨UsLaw.Cfr.T48.«s1846.7000», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s1846.7000», "b", some 1⟩], quote := "Contracting officers, in consultation with the" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1846_7001 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.7001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7001», "", none⟩, rules := [{ kind := .definition, who := "Authentic part", what := "new unmodified part produced by original or authorized manufacturer", quote := "“Authentic part” means a new and" },
+        { kind := .definition, who := "Authentication", what := "process verifying part is not counterfeit or suspect counterfeit", quote := "“Authentication” means a process to verify" },
+        { kind := .definition, who := "Authorized aftermarket manufacturer", what := "organization fabricating part under contract or authority of OCM", quote := "“Authorized aftermarket manufacturer” means an organization" },
+        { kind := .definition, who := "Authorized supplier", what := "supplier authorized to buy, stock, repackage, sell, or distribute", quote := "“Authorized supplier” means a supplier, distributor" },
+        { kind := .definition, who := "Contract manufacturer", what := "company producing goods under contract under another company's label", quote := "“Contract manufacturer” means a company that" },
+        { kind := .definition, who := "Contractor-approved supplier", what := "supplier qualified by contractor meeting counterfeit avoidance criteria", quote := "“Contractor-approved supplier” means a supplier" },
+        { kind := .definition, who := "Covered contractor", what := "contractor supplying electronic part or assembly to NASA", quote := "“Covered contractor” means a contractor that" },
+        { kind := .definition, who := "Counterfeit electronic part", what := "unlawful or unauthorized mismarked, misidentified, or misrepresented part", quote := "“Counterfeit electronic part” means an unlawful" },
+        { kind := .definition, who := "Electronic part", what := "discrete component intended for safety or mission critical application", quote := "“Electronic part” means a discrete electronic" },
+        { kind := .definition, who := "Original component manufacturer", what := "organization designing part and entitled to intellectual property rights", quote := "“Original component manufacturer” means an organization" },
+        { kind := .definition, who := "Original equipment manufacturer", what := "company manufacturing products designed from purchased components", quote := "“Original equipment manufacturer” means a company" },
+        { kind := .definition, who := "Original manufacturer", what := "original component manufacturer, original equipment manufacturer, or contract manufacturer", quote := "“Original manufacturer” means the original component" },
+        { kind := .definition, who := "Suspect counterfeit electronic part", what := "electronic part with credible doubt regarding authenticity", quote := "“Suspect counterfeit electronic part” means an" }] }],
     worded := [none] }
 
-noncomputable def c_s47_205 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.205»,
+noncomputable def c_s1846_7002 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.7002»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.205», "a", some 0⟩, rules := [{ kind := .permission, who := "Government agencies", what := "contract for transportation services and execute basic ordering agreements", exc := ["agency regulations prescribe otherwise"], quote := "All Government agencies may contract for transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.205», "b", some 1⟩, rules := [{ kind := .permission, who := "agencies", what := "obtain transportation services up to simplified threshold if agreements unavailable", quote := "Agencies may obtain transportation or transportation-related services" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7002», "", none⟩, rules := [{ kind := .duty, who := "Government, contractors, and subcontractors", what := "obtain electronic parts as prescribed in section", refs := [⟨UsLaw.Cfr.T48.«s1846.7002», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s1846.7002», "b", some 4⟩], quote := "are required to obtain electronic parts" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7002», "a", some 0⟩, rules := [{ kind := .duty, who := "covered contractor and subcontractors", what := "obtain in-production or in-stock parts from authorized sources", refs := [⟨UsLaw.Cfr.T48.«s1846.7002», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s1846.7002», "a/2", some 2⟩, ⟨UsLaw.Cfr.T48.«s1846.7002», "a/3", some 3⟩], quote := "shall obtain electronic parts that are" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7002», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7002», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7002», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7002», "b", some 4⟩, rules := [{ kind := .duty, who := "covered contractor", what := "obtain out-of-stock parts from NASA-identified or approved suppliers", cond := ["parts not in production or available stock"], refs := [⟨UsLaw.Cfr.T48.«s1846.7002», "b/1", some 5⟩, ⟨UsLaw.Cfr.T48.«s1846.7002», "b/2", some 6⟩, ⟨UsLaw.Cfr.T48.«s1846.7002», "b/3", some 7⟩, ⟨UsLaw.Cfr.T48.«s1846.7002», "b/4", some 8⟩], quote := "covered contractor shall obtain electronic parts" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7002», "b/1", some 5⟩, rules := [{ kind := .duty, who := "covered contractor", what := "assume responsibility for authenticity of parts", when := "obtaining parts under paragraph (b)", quote := "covered contractor assumes responsibility for the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7002», "b/2", some 6⟩, rules := [{ kind := .duty, who := "covered contractor", what := "perform inspection, testing and authentication of parts", when := "obtaining parts under paragraph (b)", quote := "covered contractor performs inspection, testing and" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7002», "b/3", some 7⟩, rules := [{ kind := .duty, who := "covered contractor", what := "obtain and provide traceability information to contracting officer", when := "requested by contracting officer", quote := "covered contractor obtains traceability information for" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7002», "b/4", some 8⟩, rules := [{ kind := .effect, who := "selection of contractor-approved suppliers", what := "subject to review and audit by contracting officer", quote := "selection of contractor-approved suppliers is subject" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7002», "c", some 9⟩, rules := [{ kind := .duty, who := "covered contractor and subcontractors", what := "notify contracting officer in writing within 30 days", when := "suspecting item contains counterfeit electronic part", amt := "30 calendar days", quote := "shall notify the applicable NASA contracting" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s1846_7003 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1846.7003»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7003», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.246-74 in covered contractor acquisitions", cond := ["procuring electronic parts, containing items, or services"], refs := [⟨UsLaw.Cfr.T48.«s1846.7001», "", none⟩, ⟨UsLaw.Cfr.T48.«s1852.246-74», "", none⟩, ⟨UsLaw.Cfr.T48.«s1846.7003», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s1846.7003», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s1846.7003», "c", some 2⟩], quote := "use the clause at 1852.246-74" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7003», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7003», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1846.7003», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1847_305_70 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1847.305-70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1847.305-70», "a", some 0⟩, rules := [{ kind := .permission, who := "contracting officer", what := "insert clause 1852.247-72 in solicitations and contracts", cond := ["f.o.b. destination and special assistance required"], refs := [⟨UsLaw.Cfr.T48.«s1852.247-72», "", none⟩], quote := "contracting officer may insert a clause" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1847.305-70», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.247-73 in f.o.b. origin solicitations and contracts", refs := [⟨UsLaw.Cfr.T48.«s1852.247-73», "", none⟩], quote := "contracting officer shall insert a clause" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s47_206 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.206»,
+noncomputable def c_s1847_7001 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1847.7001»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.206», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officers", what := "prepare transportation solicitations and contracts per fixed-price service rules", quote := "Contracting officers shall prepare solicitations and contracts" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.206», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include provisions, clauses, and instructions prescribed in 47.207", refs := [⟨UsLaw.Cfr.T48.«s47.207», "", none⟩], quote := "contracting officer shall include in solicitations and" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s47_207 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include provisions, clauses, and requirements in solicitations and contracts", refs := [⟨UsLaw.Cfr.T48.«s47.207-1», "", none⟩, ⟨UsLaw.Cfr.T48.«s47.207-9», "", none⟩], quote := "contracting officer shall include provisions, clauses, and" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1847.7001», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.247-71 in solicitations and contracts", cond := ["contract functions involve waterways inhabited by manatees"], refs := [⟨UsLaw.Cfr.T48.«s1852.247-71», "", none⟩], quote := "contracting officer shall insert the clause" },
+        { kind := .duty, who := "prime contractor", what := "include 1852.247-71 in applicable subcontracts", refs := [⟨UsLaw.Cfr.T48.«s1852.247-71», "", none⟩], quote := "clause shall also be included in" }] }],
     worded := [none] }
 
-noncomputable def c_s47_207_1 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.207-1»,
+noncomputable def c_s1850_102_2 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1850.102-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-1», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-2", cond := ["regulated transportation is involved"], exc := ["intrastate move and Government interest not to apply"], refs := [⟨UsLaw.Cfr.T48.«s52.247-2», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-2" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-1», "b/1", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-3", cond := ["Federal office is relocated"], refs := [⟨UsLaw.Cfr.T48.«s52.247-3», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-3" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-1», "b/2", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 52.247-3 with Alternate I", cond := ["intrastate move and Government interest not to apply"], refs := [⟨UsLaw.Cfr.T48.«s52.247-3», "", none⟩], quote := "contracting officer shall use the clause with" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-1», "c", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision at 52.247-4", cond := ["site inspection by offerors is desired"], refs := [⟨UsLaw.Cfr.T48.«s52.247-4», "", none⟩], quote := "contracting officer shall insert the provision at 52.247-4" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-1», "d", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-5", refs := [⟨UsLaw.Cfr.T48.«s52.247-5», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-5" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-1», "e", some 6⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision at 52.247-6", refs := [⟨UsLaw.Cfr.T48.«s52.247-6», "", none⟩], quote := "contracting officer shall insert the provision at 52.247-6" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s47_207_10 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.207-10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-10», "", none⟩, rules := [{ kind := .definition, who := "Discrepancies incident to shipment", what := "discrepancies between received supplies and transportation document", quote := "Discrepancies incident to shipment include overage," }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.102-2», "", none⟩, rules := [{ kind := .effect, who := "Contract Adjustment Board", what := "acts as approving authority for contractor extraordinary contractual actions", quote := "establishes the Contract Adjustment Board (CAB)" }] }],
     worded := [none] }
 
-noncomputable def c_s47_207_11 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.207-11»,
+noncomputable def c_s1850_103_570 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1850.103-570»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-11», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-11», "a/1", some 1⟩, rules := [{ kind := .definition, who := "volume movement", what := "aggregate of shipments at least 25 carloads or 500,000 pounds", scope := "in DoD", quote := "In DoD, the aggregate of freight shipments" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-11», "a/2", some 2⟩, rules := [{ kind := .definition, who := "volume movement", what := "50 short tons aggregate moving during contract period", scope := "in civilian agencies", quote := "In civilian agencies, 50 short tons" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-11», "b", some 3⟩, rules := [{ kind := .duty, who := "Transportation personnel assigned to CAO or appropriate personnel", what := "report planned and actual volume movements under agency regulations", quote := "shall report planned and actual volume movements" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.103-570», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.103-570», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include nature of case in forwarding letter", when := "forwarding request to Associate General Counsel", refs := [⟨UsLaw.Cfr.T48.«s1850.103-570», "a", some 0⟩], quote := "nature of the case" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.103-570», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include recommended disposition in forwarding letter", when := "forwarding request to Associate General Counsel", refs := [⟨UsLaw.Cfr.T48.«s1850.103-570», "a", some 0⟩], quote := "recommended disposition; and" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.103-570», "a/3", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include opinion action facilitates national defense", cond := ["contractual action is recommended"], when := "forwarding request to Associate General Counsel", refs := [⟨UsLaw.Cfr.T48.«s1850.103-570», "a", some 0⟩], quote := "action will facilitate the national defense" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.103-570», "b", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "enclose request and supporting and obtained material", quote := "forwarding letter shall enclose the contractor's" },
+        { kind := .duty, who := "contracting officer", what := "identify any forwarded classified information", quote := "classified information in the material forwarded" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.103-570», "c", some 5⟩, rules := [{ kind := .other, who := "contracting officer", what := "may use electronic submittal for unclassified material", quote := "Electronic submittal is preferred for unclassified" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s47_207_2 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.207-2»,
+noncomputable def c_s1850_103_670 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1850.103-670»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-2», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "establish contract expiration date or duration", refs := [⟨UsLaw.Cfr.T48.«s47.207-2», "", none⟩], quote := "Establish a specific expiration date (month, day," }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-2», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include time period, schedule, and performance times as appropriate", refs := [⟨UsLaw.Cfr.T48.«s47.207-2», "", none⟩, ⟨UsLaw.Cfr.T48.«s47.207-2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T48.«s47.207-2», "b/2", some 3⟩, ⟨UsLaw.Cfr.T48.«s47.207-2», "b/3", some 4⟩], quote := "Include the following items as appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-2», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-2», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-2», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-2», "b/3/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-2», "b/3/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-2», "b/3/iii", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.103-670», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "take action authorized in CAB decision", quote := "contracting officer shall take action" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.103-670», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "forward contractual document copy to Associate General Counsel", when := "immediately upon execution", quote := "contracting officer shall forward a copy" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s47_207_3 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.207-3»,
+noncomputable def c_s1850_104_2 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1850.104-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-3», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include in solicitations full details regarding origin location", quote := "contracting officer shall include in solicitations full" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-3», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include in solicitations full details regarding delivery points", quote := "contracting officer shall include full details regarding" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-3», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-3», "c/1", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include inventory in solicitations", cond := ["freight consists of nonbulk items"], refs := [⟨UsLaw.Cfr.T48.«s47.207-3», "c", some 2⟩], quote := "An inventory if the freight consists of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-3», "c/2", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include freight classification or clear nontechnical description and details", refs := [⟨UsLaw.Cfr.T48.«s47.207-3», "c", some 2⟩], quote := "The freight classification description, which should be" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-3», "d", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "identify excluded freight and insert clause substantially as 52.247-7", cond := ["commodities or shipment types identified for exclusion"], refs := [⟨UsLaw.Cfr.T48.«s52.247-7», "", none⟩], quote := "contracting officer shall (1) clearly identify any" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-3», "e/1", some 7⟩, rules := [{ kind := .duty, who := "contracting officer", what := "state actual weight of freight or reasonably accurate estimate", quote := "contracting officer shall state the actual weight" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-3», "e/1/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-3», "e/1/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-3», "e/2", some 10⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-8", cond := ["weights or quantities are estimates"], refs := [⟨UsLaw.Cfr.T48.«s52.247-8», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-8" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.104-2», "a", some 0⟩, rules := [{ kind := .duty, who := "requester", what := "send residual powers requests to Program Operations Division", quote := "Requests for the exercise of residual" },
+        { kind := .power, who := "NASA Administrator", what := "approve Memorandum of Decision", quote := "Administrator is the approval authority" }] }],
+    worded := [some 0] }
 
-noncomputable def c_s47_207_4 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.207-4»,
+noncomputable def c_s1850_104_3 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1850.104-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-4», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "specify in contract method of determining shipment weights", quote := "contracting officer shall specify in the contract" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-9", cond := ["shipping activity determines weight of general freight"], refs := [⟨UsLaw.Cfr.T48.«s52.247-9», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-9" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-10", cond := ["weight unknown and contractor determines net weight"], refs := [⟨UsLaw.Cfr.T48.«s52.247-10», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-10" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-4», "b", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-11", cond := ["employee household goods or office relocations involved"], refs := [⟨UsLaw.Cfr.T48.«s52.247-11», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-11" }] }],
-    worded := [none, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.104-3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "submit indemnification requests to cognizant contracting officer", quote := "requests must be submitted to the" },
+        { kind := .duty, who := "contractor", what := "submit request six months before desired effective date", amt := "6 months", quote := "submitted six (6) months in advance" },
+        { kind := .duty, who := "contractor", what := "submit single request without duplicate subsidiary requests", quote := "submit a single request and shall" },
+        { kind := .duty, who := "contractor", what := "identify factual basis, hazardous activities, and timeframes", quote := "request for indemnification must identify a" },
+        { kind := .duty, who := "contractor", what := "provide evidence insurance is in force or available", quote := "contractor shall also provide evidence" },
+        { kind := .duty, who := "contracting officer", what := "forward required information to Program Operations Division", cond := ["recommending approval"], quote := "contracting officer shall forward the required" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.104-3», "b/1/i", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include determination on periodic review of coverage", cond := ["contracts of 5 years or longer"], amt := "5 years", quote := "determination, with supporting rationale, whether the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.104-3», "b/1/ii", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include specific definition of unusually hazardous risk", quote := "specific definition of the unusually hazardous" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.104-3», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include complete discussion of financial protection program", quote := "complete discussion of the contractor's financial" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.104-3», "b/1/vi", some 7⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include extent and conditions of subcontractor indemnification", quote := "extent to, and conditions under, which" },
+        { kind := .power, who := "NASA Administrator", what := "approve indemnification clause by Memorandum of Decision", quote := "Administrator is the approval authority for" },
+        { kind := .duty, who := "contracting officer", what := "document file with memorandum addressing FAR 50.104-3(b) items", cond := ["approving subcontractor indemnification"], refs := [⟨UsLaw.Cfr.T48.«s50.104-3», "b", some 17⟩], quote := "document the file with a memorandum" },
+        { kind := .duty, who := "contracting officer", what := "consider insurance availability, cost, terms, and conditions", cond := ["approving subcontractor indemnification"], quote := "contracting officer shall take into consideration" }] }],
+    worded := [some 1, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s47_207_5 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.207-5»,
+noncomputable def c_s1850_104_370 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1850.104-370»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-5», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "specify clearly service requirements not considered normal transportation", quote := "contracting officer shall specify clearly those service" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-5», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "specify equipment type and size or require clean closed-type equipment", quote := "contracting officer shall specify the type and" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-5», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause substantially as 52.247-12", cond := ["contractor must furnish supervision, labor, or materials"], refs := [⟨UsLaw.Cfr.T48.«s52.247-12», "", none⟩], quote := "contracting officer shall insert a clause substantially" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-5», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause substantially as 52.247-13", cond := ["contract transports household goods or office furniture"], refs := [⟨UsLaw.Cfr.T48.«s52.247-13», "", none⟩], quote := "contracting officer shall insert a clause substantially" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-5», "d", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-14", refs := [⟨UsLaw.Cfr.T48.«s52.247-14», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-14" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-5», "e", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-15", cond := ["contractor is responsible for loading and unloading"], refs := [⟨UsLaw.Cfr.T48.«s52.247-15», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-15" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-5», "f", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-16", cond := ["contractor is responsible for returning undelivered freight"], refs := [⟨UsLaw.Cfr.T48.«s52.247-16», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-16" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s47_207_6 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.207-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include statement that contract charges shall not exceed public/tendered charges", refs := [⟨UsLaw.Cfr.T48.«s47.207-6», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T48.«s47.207-6», "a/1/ii", some 3⟩], quote := "contracting officer shall include in the solicitation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-6», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-6», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-6», "a/2", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-17", refs := [⟨UsLaw.Cfr.T48.«s52.247-17», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-17" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-6», "b", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include tabulation of required services and rate bases", quote := "contracting officer shall include in the solicitation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-6», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-6», "c/1", some 7⟩, rules := [{ kind := .duty, who := "contracting officer", what := "show each service and basis separately", cond := ["various services with different pricing bases required"], refs := [⟨UsLaw.Cfr.T48.«s47.207-6», "c", some 6⟩], quote := "show each service separately and the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-6», "c/2", some 8⟩, rules := [{ kind := .duty, who := "contracting officer", what := "state method for charging fractions of an hour", cond := ["charges are based on an hourly rate"], refs := [⟨UsLaw.Cfr.T48.«s47.207-6», "c", some 6⟩], quote := "state the method for charging for fractions" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-6», "c/3", some 9⟩, rules := [{ kind := .duty, who := "contracting officer", what := "request graduated weight rates and include table", cond := ["weight-based and shipments vary in weight"], refs := [⟨UsLaw.Cfr.T48.«s47.207-6», "c", some 6⟩], quote := "request rates on a graduated weight basis" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-6», "c/4", some 10⟩, rules := [{ kind := .duty, who := "contracting officer", what := "specify whether rates requested per origin/destination or groups", refs := [⟨UsLaw.Cfr.T48.«s47.207-6», "c", some 6⟩], quote := "Specify whether rates are requested for each" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-6», "c/5", some 11⟩, rules := [{ kind := .duty, who := "contracting officer", what := "request aggregate rate and intermediate stopoff charges", cond := ["multiple shipments tendered from one origin"], refs := [⟨UsLaw.Cfr.T48.«s47.207-6», "c", some 6⟩], quote := "request the rate applicable to the aggregate" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-6», "c/5/i", some 12⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-18", cond := ["multiple shipments from one origin to same destination"], refs := [⟨UsLaw.Cfr.T48.«s52.247-18», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-18" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-6», "c/5/ii", some 13⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-19", cond := ["multiple shipments from one origin along route"], refs := [⟨UsLaw.Cfr.T48.«s52.247-19», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-19" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-6», "c/6", some 14⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision at 52.247-20 with estimated quantities/weights", cond := ["quantities or weights between origins/destinations not known"], refs := [⟨UsLaw.Cfr.T48.«s52.247-20», "", none⟩], quote := "contracting officer shall insert in solicitations the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-6», "c/7", some 15⟩, rules := [{ kind := .duty, who := "contracting officer", what := "state payment conditions for anticipated additional services", cond := ["services beyond basic rate anticipated"], refs := [⟨UsLaw.Cfr.T48.«s47.207-6», "c", some 6⟩], quote := "state the conditions under which payment will" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s47_207_7 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.207-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-7», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "specify contractor liability and required insurance amounts", refs := [⟨UsLaw.Cfr.T48.«s47.207-7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s47.207-7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T48.«s47.207-7», "a/3", some 3⟩], quote := "contracting officer shall specify" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-7», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-7», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-7», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-7», "b", some 4⟩, rules := [{ kind := .effect, who := "contractor liability", what := "49 U.S.C. 11706 measure applies", cond := ["liability for freight loss/damage is not specified"], refs := [⟨UsLaw.Usc.T49.«s11706», "", none⟩], quote := "usual measure of liability as prescribed in" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-7», "c", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-21", refs := [⟨UsLaw.Cfr.T48.«s52.247-21», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-21" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-7», "d", some 6⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-22", cond := ["transporting freight other than household goods"], refs := [⟨UsLaw.Cfr.T48.«s52.247-22», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-22" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-7», "e", some 7⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-23 with appropriate rate per pound", cond := ["transporting household goods"], refs := [⟨UsLaw.Cfr.T48.«s52.247-23», "", none⟩], quote := "contracting officer shall insert the clause at 52.247-23" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-7», "f", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-7», "g", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s47_207_8 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.207-8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-8», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "state clearly Government responsibilities having direct bearing on performance", quote := "shall state clearly the Government's responsibilities" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-8», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-24", cond := ["Government responsible for notifying contractor"], refs := [⟨UsLaw.Cfr.T48.«s52.247-24», "", none⟩], quote := "shall insert the clause at 52.247-24" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-8», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-25", cond := ["Government furnishes equipment with or without operators"], refs := [⟨UsLaw.Cfr.T48.«s52.247-25», "", none⟩], quote := "shall insert the clause at 52.247-25" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-8», "ii", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert kind of equipment and locations", refs := [⟨UsLaw.Cfr.T48.«s47.207-8», "a/2", some 2⟩], quote := "Insert the kind of equipment and the locations" },
-        { kind := .duty, who := "contracting officer", what := "insert clause at 52.247-26", cond := ["office relocations are involved"], refs := [⟨UsLaw.Cfr.T48.«s52.247-26», "", none⟩], quote := "shall insert the clause at 52.247-26" },
-        { kind := .duty, who := "contracting officer", what := "insert clause at 52.247-27", refs := [⟨UsLaw.Cfr.T48.«s52.247-27», "", none⟩], quote := "shall insert the clause at 52.247-27" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s47_207_9 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.207-9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-9», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "state in detail shipping and billing document responsibilities", quote := "shall state in detail the responsibilities" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-9», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "specify that bills of lading be cross-referenced", when := "mass movements of freight at one time", quote := "specifies that bills of lading be cross-referenced" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.207-9», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-28 in drayage or term contracts", refs := [⟨UsLaw.Cfr.T48.«s52.247-28», "", none⟩], quote := "shall insert the clause at 52.247-28" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s47_208_1 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.208-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.208-1», "", none⟩, rules := [{ kind := .other, who := "receiving activities", what := "require advance notice of shipments en route from contractors", quote := "require advance notice of shipments en route" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.104-370», "", none⟩, rules := [{ kind := .duty, who := "subcontractor", what := "submit indemnification request to prime contractor", quote := "Subcontractors shall submit requests for indemnification" },
+        { kind := .duty, who := "prime contractor", what := "forward written request to contracting officer", cond := ["prime contractor agrees indemnity flows down"], refs := [⟨UsLaw.Cfr.T48.«s50.104-3», "", none⟩], quote := "prime contractor shall forward its written" },
+        { kind := .duty, who := "prime contractor", what := "provide information responsive to referenced regulations", refs := [⟨UsLaw.Cfr.T48.«s1850.104-3», "", none⟩, ⟨UsLaw.Cfr.T48.«s50.104-3», "", none⟩, ⟨UsLaw.Cfr.T48.«s50.104-3», "b/1/i", some 19⟩, ⟨UsLaw.Cfr.T48.«s50.104-3», "b/1/ii", some 20⟩, ⟨UsLaw.Cfr.T48.«s50.104-3», "b/1/iv", some 22⟩, ⟨UsLaw.Cfr.T48.«s50.104-3», "b/1/v", some 23⟩, ⟨UsLaw.Cfr.T48.«s50.104-3», "b/1/vii", some 25⟩], quote := "provide information responsive to 1850.104-3" },
+        { kind := .duty, who := "prime contractor", what := "ensure subcontract risk definition matches prime contract definition", quote := "definition of the unusually hazardous risk" }] }],
     worded := [none] }
 
-noncomputable def c_s47_208_2 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.208-2»,
+noncomputable def c_s1850_104_4 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1850.104-4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.208-2», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-68", cond := ["advance notice required for safety, security, or carload/truckload shipments"], refs := [⟨UsLaw.Cfr.T48.«s52.247-68», "", none⟩], quote := "shall insert the clause at 52.247-68" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1850.104-4», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "obtain NASA Administrator approval before including clause 52.250-1", refs := [⟨UsLaw.Cfr.T48.«s52.250-1», "", none⟩], quote := "obtain the NASA Administrator's approval prior" }] }],
     worded := [none] }
 
-noncomputable def c_s47_300 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.300»,
+noncomputable def c_s1851_205 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1851.205»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.300», "a", some 0⟩, rules := [{ kind := .effect, who := "terms and conditions in subpart", what := "apply to fixed-price contracts", scope := "/us/cfr/t48/pt47/spt47.3", quote := "are applicable to fixed-price contracts." }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.300», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use terms and conditions as a guide", cond := ["special requirement exists for application to other contract types"], scope := "/us/cfr/t48/pt47/spt47.3", quote := "shall use the terms and conditions prescribed" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s47_301 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.301», "a", some 0⟩, rules := [{ kind := .purpose, who := "contracting officer", what := "ensure advantageous acquisitions and timely arrival in good order", refs := [⟨UsLaw.Cfr.T48.«s47.104», "", none⟩], quote := "are important in awarding and administering contracts" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.301», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.301», "b/1", some 2⟩, rules := [{ kind := .duty, who := "requiring activity", what := "consider all transportation factors known or ascertainable", quote := "Consider all transportation factors including present" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.301», "b/2", some 3⟩, rules := [{ kind := .duty, who := "requiring activity", what := "provide contracting office with transportation information and instructions", quote := "Provide the contracting office with information" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s47_301_1 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.301-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.301-1», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officers", what := "obtain transportation factors from traffic management offices", quote := "shall obtain from traffic management offices" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.301-1», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officers", what := "request transportation office participation and consider additional transportation costs", quote := "shall request transportation office participation especially" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s47_301_2 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.301-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.301-2», "", none⟩, rules := [{ kind := .duty, who := "agencies' transportation officers", what := "participate in offer solicitation and evaluation and provide assistance", refs := [⟨UsLaw.Cfr.T48.«s47.105», "", none⟩], quote := "shall participate in the solicitation and evaluation" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1851.205», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include clause 1852.223-76", cond := ["FAR 52.251-2 is included"], refs := [⟨UsLaw.Cfr.T48.«s52.251-2», "", none⟩, ⟨UsLaw.Cfr.T48.«s1852.223-76», "", none⟩], quote := "also include the clause set forth" }] }],
     worded := [none] }
 
-noncomputable def c_s47_301_3 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.301-3»,
+noncomputable def c_s1852_000 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.000»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.301-3», "a", some 0⟩, rules := [{ kind := .duty, who := "military and civilian agencies", what := "follow DoD 4500.9-R Defense Transportation Regulation Part II", cond := ["shipping or arranging shipment through military transport or transshipment"], quote := "shall follow Department of Defense (DoD) Regulation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.301-3», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting activities", what := "ensure requirements of DoD 4500.9-R are in contracts and enforce them", quote := "are responsible for (1) ensuring that the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.301-3», "c", some 2⟩, rules := [{ kind := .duty, who := "contractual documents", what := "designate CAO contact point and prohibit shipping to terminal without authorization", refs := [⟨UsLaw.Cfr.T48.«s42.202», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s47.305-6», "f", some 32⟩], quote := "Contractual documents shall designate a contract" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.000», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.000», "a", some 0⟩, rules := [{ kind := .purpose, who := "NASA FAR Supplement", what := "set forth prescribed provisions and clauses", quote := "Sets forth the provisions and clauses" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.000», "b", some 1⟩, rules := [{ kind := .purpose, who := "NASA FAR Supplement", what := "give instructions for use of clauses", quote := "Gives instructions for their use" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.000», "c", some 2⟩, rules := [{ kind := .purpose, who := "NASA FAR Supplement", what := "present matrix listing applicable provisions and clauses", quote := "Presents a matrix listing the provisions" }] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s47_302 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.302»,
+noncomputable def c_s1852_203_70 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.203-70»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.302», "a", some 0⟩, rules := [{ kind := .effect, who := "transportation of supplies", what := "governed by specified sections depending on origin", refs := [⟨UsLaw.Cfr.T48.«s47.304-1», "", none⟩, ⟨UsLaw.Cfr.T48.«s47.304-2», "", none⟩, ⟨UsLaw.Cfr.T48.«s47.304-3», "", none⟩, ⟨UsLaw.Cfr.T48.«s47.304-4», "", none⟩], quote := "govern the transportation of supplies from sources" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.302», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "solicit offers and award contracts with delivery terms under 47.304", refs := [⟨UsLaw.Cfr.T48.«s47.304», "", none⟩, ⟨UsLaw.Cfr.T48.«s4.801», "", none⟩], quote := "shall solicit offers, and award contracts, with" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.302», "c/1", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "make transportation f.o.b. destination", cond := ["acceptance is at destination"], refs := [⟨UsLaw.Cfr.T48.«s47.304-1», "f", some 11⟩], quote := "transportation shall be f.o.b. destination" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.302», "c/2", some 4⟩, rules := [{ kind := .permission, who := "contracting officer", what := "provide for inspection and acceptance at origin with f.o.b. destination", refs := [⟨UsLaw.Cfr.T48.«s46.402», "", none⟩], quote := "Providing for inspection and acceptance at origin" }] }],
-    worded := [some 0, some 1, some 3, some 4] }
-
-noncomputable def c_s47_303 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303», "", none⟩, rules := [{ kind := .effect, who := "Standard delivery terms", what := "listed in 47.303-1 through 47.303-16", refs := [⟨UsLaw.Cfr.T48.«s47.303-1», "", none⟩, ⟨UsLaw.Cfr.T48.«s47.303-16», "", none⟩, ⟨UsLaw.Cfr.T48.«s47.300», "", none⟩], quote := "Standard delivery terms are listed in 47.303-1" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.203-70», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.203-70 as prescribed in 1803.7001", refs := [⟨UsLaw.Cfr.T48.«s1803.7001», "", none⟩], quote := "insert the following clause: Display of" },
+        { kind := .duty, who := "contractor", what := "display Inspector General Hotline Posters prominently", quote := "Contractor shall display prominently in common" },
+        { kind := .permission, who := "contractor", what := "obtain Inspector General Hotline Posters from NASA OIG", quote := "Posters may be obtained from NASA" }] }],
     worded := [none] }
 
-noncomputable def c_s47_303_1 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-1»,
+noncomputable def c_s1852_203_71 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.203-71»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "F.o.b. origin", what := "delivery free of expense on board carrier conveyance at designated point", quote := "F.o.b. origin means free of expense" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "a/2", some 2⟩, rules := [{ kind := .definition, who := "F.o.b. origin", what := "delivery free of expense to and placed on carrier wharf or station", quote := "To, and placed on, the carrier's wharf" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "a/3", some 3⟩, rules := [{ kind := .definition, who := "F.o.b. origin", what := "delivery free of expense to a U.S. Postal Service facility", quote := "To a U.S. Postal Service facility;" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "a/4", some 4⟩, rules := [{ kind := .definition, who := "F.o.b. origin", what := "delivery free of expense to Government-designated point in same commercial zone", quote := "If stated in the solicitation, to any" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/1/i", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "pack and mark shipment complying with contract specifications", quote := "Pack and mark the shipment to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/1/ii", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "prepare shipment conforming with carrier requirements", cond := ["absence of specifications"], quote := "In the absence of specifications, prepare" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/2/i", some 10⟩, rules := [{ kind := .duty, who := "contractor", what := "order specified carrier equipment", when := "requested by the Government", quote := "Order specified carrier equipment when requested" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/2/ii", some 11⟩, rules := [{ kind := .duty, who := "contractor", what := "order appropriate carrier equipment not exceeding capacity", cond := ["carrier equipment not specified"], quote := "If not specified, order appropriate carrier" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/3", some 12⟩, rules := [{ kind := .duty, who := "contractor", what := "deliver shipment in good order and load carload or truckload", quote := "Deliver the shipment in good order and" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/4", some 13⟩, rules := [{ kind := .duty, who := "contractor", what := "bear responsibility for loss or damage occurring under specified conditions", refs := [⟨UsLaw.Cfr.T48.«s47.303-1», "b/4/i", some 14⟩, ⟨UsLaw.Cfr.T48.«s47.303-1», "b/4/ii", some 15⟩, ⟨UsLaw.Cfr.T48.«s47.303-1», "b/4/iii", some 16⟩], quote := "Be responsible for any loss of and/or" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/4/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/4/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/4/iii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/5", some 17⟩, rules := [{ kind := .duty, who := "contractor", what := "complete Government bill of lading or prepare commercial bill of lading", refs := [⟨UsLaw.Cfr.T48.«s47.303-1», "b/5/i", some 18⟩, ⟨UsLaw.Cfr.T48.«s47.303-1», "b/5/ii", some 19⟩, ⟨UsLaw.Cfr.T48.«s47.303-1», "b/5/iii", some 20⟩, ⟨UsLaw.Cfr.T48.«s47.303-1», "b/5/iv", some 21⟩, ⟨UsLaw.Cfr.T48.«s47.303-1», "b/5/v", some 22⟩, ⟨UsLaw.Cfr.T48.«s47.303-1», "b/5/vi", some 23⟩], quote := "Complete the Government bill of lading supplied" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/5/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/5/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/5/iii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/5/iv", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/5/v", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/5/vi", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "b/6", some 24⟩, rules := [{ kind := .duty, who := "contractor", what := "distribute copies of bill of lading as directed by ordering agency", quote := "Distribute the copies of the bill of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-1», "c", some 25⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-29", when := "delivery term is f.o.b. origin", refs := [⟨UsLaw.Cfr.T48.«s52.247-29», "", none⟩], quote := "shall insert in solicitations and contracts the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.203-71», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.203-71 as prescribed in 1803.970", refs := [⟨UsLaw.Cfr.T48.«s1803.970», "", none⟩], quote := "use the following clause: Requirement to" },
+        { kind := .duty, who := "contractor", what := "inform employees in writing of whistleblower rights", refs := [⟨UsLaw.Usc.T10.«s4701», "", none⟩], quote := "Contractor shall inform its employees in" },
+        { kind := .duty, who := "contractor", what := "include substance of clause in all subcontracts", quote := "include the substance of this clause" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_10 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-10»,
+noncomputable def c_s1852_204_75 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.204-75»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-10», "a", some 0⟩, rules := [{ kind := .definition, who := "F.o.b. inland carrier, point of exportation", what := "on inland carrier conveyance delivered to specified exportation point free of expense", quote := "F.o.b. inland carrier, point of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-10», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-10», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "pack and mark shipment to comply with contract specifications", quote := "Pack and mark the shipment to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-10», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "prepare shipment for ocean transportation conforming to carrier requirements", cond := ["absence of specifications"], quote := "prepare the shipment for ocean transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-10», "b/2", some 5⟩, rules := [{ kind := .duty, who := "contractor", what := "prepare and distribute commercial bills of lading", quote := "Prepare and distribute commercial bills of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-10», "b/3/i", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "deliver shipment in or on carrier conveyance on specified date", quote := "Deliver the shipment in good order" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-10», "b/3/ii", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "pay and bear all applicable charges to specified delivery point", quote := "Pay and bear all applicable charges" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-10», "b/4", some 9⟩, rules := [{ kind := .duty, who := "contractor", what := "be responsible for loss or damage occurring before delivery", quote := "Be responsible for any loss of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-10», "b/5", some 10⟩, rules := [{ kind := .duty, who := "contractor", what := "assist in obtaining exportation or destination importation documents", cond := ["requested by Government"], amt := "Government expense", quote := "assist in obtaining the documents required" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-10», "c", some 11⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-38 in solicitations and contracts", cond := ["term is f.o.b. inland carrier, exportation"], refs := [⟨UsLaw.Cfr.T48.«s52.247-38», "", none⟩], quote := "insert in solicitations and contracts the clause" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.204-75», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.204-75 as prescribed in 1804.404-70", refs := [⟨UsLaw.Cfr.T48.«s1804.404-70», "", none⟩], quote := "insert the following clause: Security Classification" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_11 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-11»,
+noncomputable def c_s1852_204_76 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.204-76»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-11», "a", some 0⟩, rules := [{ kind := .definition, who := "F.o.b. inland point, country of importation", what := "on carrier conveyance delivered to specified consignee facility point free of expense", quote := "F.o.b. inland point, country of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-11», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-11», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "pack and mark shipment to comply with contract specifications", quote := "Pack and mark the shipment to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-11», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "prepare shipment for ocean transportation conforming to carrier requirements", cond := ["absence of specifications"], quote := "prepare the shipment for ocean transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-11», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "deliver shipment in or on conveyance to specified inland facility point", quote := "Deliver, in or on the inland" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-11», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "pay and bear all applicable charges incurred up to delivery point", quote := "Pay and bear all applicable charges" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-11», "b/3", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "be responsible for loss or damage until arrival at inland point", quote := "Be responsible for any loss of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-11», "c", some 9⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-39 in solicitations and contracts", cond := ["term is f.o.b. inland point, country importation"], refs := [⟨UsLaw.Cfr.T48.«s52.247-39», "", none⟩], quote := "insert in solicitations and contracts the clause" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.204-76», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.204-76 as prescribed in 1804.470-4(a)", refs := [⟨UsLaw.Cfr.T48.«s1804.470-4», "a", some 0⟩], quote := "insert the following clause: Security Requirements" },
+        { kind := .duty, who := "contractor", what := "protect NASA Electronic Information and IT resources", quote := "contractor shall protect the confidentiality, integrity" },
+        { kind := .definition, who := "IT resources", what := "hardware, software, system used to process electronic information", quote := "IT resources means any hardware or" },
+        { kind := .definition, who := "NASA Electronic Information", what := "data processed, managed, accessed, or stored on IT systems", quote := "NASA Electronic Information is any data" },
+        { kind := .duty, who := "contractor", what := "deliver IT Security Management Plan within 30 days", when := "within 30 days after award", amt := "30 days", quote := "develop and deliver an IT Security" },
+        { kind := .duty, who := "contractor personnel", what := "complete annual NASA IT Security Awareness training", when := "annually", quote := "personnel requiring physical or logical access" },
+        { kind := .duty, who := "contractor", what := "afford Government access to facilities, personnel, and systems", quote := "contractor shall afford Government access to" },
+        { kind := .duty, who := "contractor", what := "return NASA information and IT resources at completion", when := "at completion of contract", quote := "contractor shall return all NASA information" },
+        { kind := .duty, who := "contractor", what := "list all generated electronic information and IT resources", when := "at completion of contract", quote := "provide a listing of all NASA" },
+        { kind := .duty, who := "contractor", what := "request disposition instructions from Contracting Officer", when := "at completion of contract", quote := "contractor shall request disposition instructions from" },
+        { kind := .duty, who := "contracting officer", what := "provide disposition instructions within 30 calendar days", when := "within 30 calendar days", amt := "30 calendar days", quote := "provide disposition instructions within 30 calendar" },
+        { kind := .power, who := "contracting officer", what := "waive parts of clause and ADL", cond := ["IT security program meets NPR 2810.1"], quote := "referenced ADL may be waived by" },
+        { kind := .duty, who := "contractor", what := "submit written waiver request within 30 days of award", when := "within 30 days of award", amt := "30 days", quote := "submit a written waiver request to" },
+        { kind := .duty, who := "contractor", what := "insert clause in subcontracts storing NASA Electronic Information", quote := "insert this clause, including this paragraph" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_12 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-12»,
+noncomputable def c_s1852_208_81 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.208-81»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-12», "a", some 0⟩, rules := [{ kind := .definition, who := "Ex dock, pier, or warehouse, port of importation", what := "delivered on designated dock, pier, or warehouse at specified port", quote := "Ex dock, pier, or warehouse," }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-12», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-12», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "pack and mark shipment to comply with contract specifications", quote := "Pack and mark the shipment to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-12», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "prepare shipment for ocean transportation conforming to carrier requirements", cond := ["absence of specifications"], quote := "prepare the shipment for ocean transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-12», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "deliver shipment in good order and condition", quote := "Deliver shipment in good order and" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-12», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "pay and bear all charges up to specified delivery point", quote := "Pay and bear all charges up" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-12», "b/3", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "be responsible for loss or damage occurring before delivery", quote := "Be responsible for any loss of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-12», "c", some 9⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-40 in solicitations and contracts", cond := ["term is ex dock, pier, warehouse"], refs := [⟨UsLaw.Cfr.T48.«s52.247-40», "", none⟩], quote := "insert in solicitations and contracts the clause" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.208-81», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.208-81 as prescribed in 1808.870", refs := [⟨UsLaw.Cfr.T48.«s1808.870», "", none⟩], quote := "insert the following clause: Restrictions on" },
+        { kind := .permission, who := "contractor", what := "duplicate documentation under Government Printing Regulations", quote := "Contractor may duplicate or copy any" },
+        { kind := .prohibition, who := "contractor", what := "perform or procure printing under contract", quote := "Contractor shall not perform, or procure" },
+        { kind := .definition, who := "printing", what := "composition, platemaking, presswork, duplicating, binding, and microform", quote := "term “printing” includes the processes of" },
+        { kind := .permission, who := "contractor", what := "duplicate up to 5,000 single pages or 25,000 aggregate", amt := "5,000 units, 25,000 units", quote := "authorized to duplicate or copy production" },
+        { kind := .definition, who := "production unit", what := "one sheet sized 8.5x11 inches, one side, one color", amt := "8.5 by 11 inches", quote := "“production unit” is one sheet, size" },
+        { kind := .effect, who := "printing costs", what := "unallowable if exceeding limits without prior written approval", quote := "excess of the limits in paragraph" },
+        { kind := .duty, who := "contractor", what := "provide written notice and request approval before excess duplicating", when := "immediately", quote := "immediately shall provide written notice to" },
+        { kind := .duty, who := "contractor", what := "flow down clause in subcontracts involving excess duplicating", quote := "include in each subcontract which may" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_13 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-13»,
+noncomputable def c_s1852_209_71 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.209-71»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-13», "a", some 0⟩, rules := [{ kind := .definition, who := "C.& f. destination", what := "delivered on board vessel to destination with transportation paid by contractor", quote := "C.& f. (cost & freight)" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-13», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-13», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "pack and mark shipment to comply with contract specifications", quote := "Pack and mark the shipment to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-13», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "prepare shipment for ocean transportation in conformance with carrier requirements", cond := ["absence of specifications"], quote := "prepare the shipment for ocean transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-13», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "deliver the shipment in good order and condition", quote := "Deliver the shipment in good order" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-13», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "pay and bear all applicable charges to specified destination point", quote := "Pay and bear all applicable charges" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-13», "b/3", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "obtain and dispatch promptly clean on-board ocean bills of lading", quote := "Obtain and dispatch promptly to the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-13», "b/4", some 9⟩, rules := [{ kind := .duty, who := "contractor", what := "be responsible for any loss or damage occurring before delivery", quote := "Be responsible for any loss of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-13», "b/5", some 10⟩, rules := [{ kind := .duty, who := "contractor", what := "provide origin or shipment country documents required for importation", cond := ["requested by Government"], amt := "Government expense", quote := "provide certificates of origin, consular invoices," }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-13», "c", some 11⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-41 in solicitations and contracts", cond := ["term is c.& f. destination"], refs := [⟨UsLaw.Cfr.T48.«s52.247-41», "", none⟩], quote := "insert in solicitations and contracts the clause" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.209-71», "", none⟩, rules := [{ kind := .permission, who := "contracting officer", what := "insert clause 1852.209-71 as prescribed in 1809.507-2", refs := [⟨UsLaw.Cfr.T48.«s1809.507-2», "", none⟩, ⟨UsLaw.Cfr.T48.«s9.507-2», "", none⟩], quote := "contracting officer may insert a clause" },
+        { kind := .effect, who := "contractor", what := "ineligible as prime or first-tier subcontractor for drafted solicitations", cond := ["contractor developed specifications or SOWs"], quote := "Contractor shall be ineligible to perform" },
+        { kind := .prohibition, who := "NASA", what := "unilaterally require contractor to prepare specifications or SOWs", quote := "NASA shall not unilaterally require the" },
+        { kind := .duty, who := "contractor", what := "protect third-party proprietary data from unauthorized use", quote := "Contractor shall protect these data from" },
+        { kind := .prohibition, who := "contractor", what := "use proprietary data of other companies to compete", quote := "agrees not to use them to" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_14 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-14»,
+noncomputable def c_s1852_211_70 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.211-70»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-14», "a", some 0⟩, rules := [{ kind := .definition, who := "C.i.f. destination", what := "delivered on board vessel to destination with transportation and marine insurance paid", quote := "C.i.f. (Cost, insurance, freight)" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-14», "b", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "perform responsibilities listed in 47.303-13(b) and provide marine insurance policy", refs := [⟨UsLaw.Cfr.T48.«s47.303-13», "b", some 1⟩], quote := "contractor's responsibilities are the same as" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-14», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-42 in solicitations and contracts", cond := ["delivery term is c.i.f. destination"], refs := [⟨UsLaw.Cfr.T48.«s52.247-42», "", none⟩], quote := "insert in solicitations and contracts the clause" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.211-70», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.211-70 as prescribed in 1811.404-70", refs := [⟨UsLaw.Cfr.T48.«s1811.404-70», "", none⟩], quote := "insert the following clause: Packaging, Handling" },
+        { kind := .duty, who := "contractor", what := "comply with NPR 6000.1 for Class I, II, or III items", quote := "Contractor shall comply with NASA Procedural" },
+        { kind := .permission, who := "contractor", what := "use own packaging procedures if approved and non-conflicting", quote := "Contractor's packaging, handling, and transportation" },
+        { kind := .duty, who := "contractor", what := "flow down clause requirements in subcontracts for deliverable components", quote := "must place the requirements of this" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_15 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-15»,
+noncomputable def c_s1852_213_70 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.213-70»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-15», "a", some 0⟩, rules := [{ kind := .definition, who := "F.o.b. designated air carrier's terminal, point of exportation", what := "loaded aboard aircraft or delivered to air carrier custody at terminal", quote := "F.o.b. designated air carrier's terminal," }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-15», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-15», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "pack and mark shipment to comply with contract specifications", quote := "Pack and mark the shipment to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-15», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "prepare shipment for air transportation conforming to carrier requirements", cond := ["absence of specifications"], quote := "prepare the shipment for air transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-15», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "deliver shipment to carrier conveyance or custody at terminal on date", quote := "Deliver the shipment in good order" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-15», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "pay and bear all applicable charges up to delivery point", quote := "Pay and bear all applicable charges" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-15», "b/3", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "provide a clean bill of lading or air waybill", quote := "Provide a clean bill of lading" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-15», "b/4", some 9⟩, rules := [{ kind := .duty, who := "contractor", what := "be responsible for loss or damage occurring before delivery", quote := "Be responsible for any loss of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-15», "b/5", some 10⟩, rules := [{ kind := .duty, who := "contractor", what := "assist in obtaining documents required for exportation", cond := ["requested by Government"], amt := "Government expense", quote := "assist in obtaining the documents required" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-15», "c", some 11⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-43 in solicitations and contracts", cond := ["term is f.o.b. designated air terminal"], refs := [⟨UsLaw.Cfr.T48.«s52.247-43», "", none⟩], quote := "insert in solicitations and contracts the clause" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.213-70», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision Offeror Representations and Certifications—Other Than Commercial Products", refs := [⟨UsLaw.Cfr.T48.«s1813.302-570», "", none⟩], quote := "insert the following provision: Offeror Representations" },
+        { kind := .definition, who := "Emerging small business", what := "small business concern size no greater than 50 percent standard", quote := "“Emerging small business” means a small business concern" },
+        { kind := .definition, who := "Forced or indentured child labor", what := "work or service exacted under penalty or performed under contract", quote := "“Forced or indentured child labor” means all work" },
+        { kind := .definition, who := "Service-disabled veteran-owned small business concern", what := "small business concern owned and controlled by service-disabled veterans", quote := "“Service-disabled veteran-owned small business concern”—" },
+        { kind := .definition, who := "Small business concern", what := "concern independently owned, not dominant, and meeting SBA criteria", quote := "“Small business concern” means a concern, including" },
+        { kind := .definition, who := "Veteran-owned small business concern", what := "small business concern owned and controlled by veterans", refs := [⟨UsLaw.Usc.T38.«s101», "2", some 1⟩], quote := "“Veteran-owned small business concern” means a small" },
+        { kind := .definition, who := "Women-owned small business concern", what := "small business concern owned and controlled by women", quote := "“Women-owned small business concern” means a small" },
+        { kind := .duty, who := "offerors", what := "submit information required in paragraphs (b)(3) through (b)(5)", refs := [⟨UsLaw.Usc.T31.«s7701», "c", some 4⟩, ⟨UsLaw.Usc.T31.«s3325», "d", some 11⟩, ⟨UsLaw.Usc.T26.«s6041», "", none⟩, ⟨UsLaw.Usc.T26.«s6041A», "", none⟩, ⟨UsLaw.Usc.T26.«s6050M», "", none⟩], quote := "All offerors must submit the information required" },
+        { kind := .permission, who := "Government", what := "use TIN to collect and report on delinquent amounts", refs := [⟨UsLaw.Usc.T31.«s7701», "c/3", some 12⟩], quote := "The TIN may be used by the Government" },
+        { kind := .duty, who := "offerors", what := "complete specified representations", cond := ["contract performed in US or outlying areas"], quote := "Offerors must complete the following representations when" },
+        { kind := .duty, who := "offeror", what := "certify domestic end products and list foreign end products", cond := ["FAR 52.225-1 included in solicitation"], refs := [⟨UsLaw.Cfr.T48.«s52.225-1», "", none⟩], quote := "The offeror certifies that each end product" },
+        { kind := .duty, who := "Government", what := "evaluate offers in accordance with FAR part 25", quote := "The Government will evaluate offers in accordance with" },
+        { kind := .duty, who := "offeror", what := "certify domestic, NAFTA, or Israeli end products", cond := ["FAR 52.225-3 included in solicitation"], refs := [⟨UsLaw.Cfr.T48.«s52.225-3», "", none⟩], quote := "The offeror certifies that each end product," },
+        { kind := .duty, who := "contracting officer", what := "list acquired end products on forced child labor list", exc := ["excluded at FAR 22.1503(b)"], refs := [⟨UsLaw.Cfr.T48.«s22.1503», "b", some 1⟩], quote := "The Contracting Officer must list in paragraph (g)(1)" },
+        { kind := .duty, who := "offeror", what := "certify to either (g)(2)(i) or (g)(2)(ii)", cond := ["end products and countries identified in (g)(1)"], quote := "then the offeror must certify to either" },
+        { kind := .duty, who := "contracting officer", what := "add specified Recovered Material Certification paragraph", cond := ["prescribed in 1813.302-570(a)(2)(i)"], refs := [⟨UsLaw.Cfr.T48.«s1813.302-570», "a/2/i", some 3⟩], quote := "As prescribed in 1813.302-570(a)(2)(i), add the following" },
+        { kind := .duty, who := "contracting officer", what := "add specified HBCU and Minority Institution Representation paragraph", cond := ["prescribed in 1813.302-570(a)(2)(ii)"], refs := [⟨UsLaw.Cfr.T48.«s1813.302-570», "a/2/ii", some 4⟩], quote := "As prescribed in 1813.302-570(a)(2)(ii), add the following" },
+        { kind := .duty, who := "contracting officer", what := "add specified Limited Rights Data Representation paragraph", cond := ["prescribed in 1813.302-570(a)(2)(iii)"], refs := [⟨UsLaw.Cfr.T48.«s1813.302-570», "a/2/iii", some 5⟩], quote := "As prescribed in 1813.302-570(a)(2)(iii), add the following" },
+        { kind := .duty, who := "offeror", what := "complete paragraph 3 stating status of data", refs := [⟨UsLaw.Cfr.T48.«s52.227-14», "", none⟩], quote := "the offeror shall complete paragraph (3) of" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_16 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-16»,
+noncomputable def c_s1852_213_71 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.213-71»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-16», "a", some 0⟩, rules := [{ kind := .definition, who := "F.o.b. designated air carrier's terminal, point of importation", what := "delivered to air carrier's terminal at specified importation point free of expense", quote := "F.o.b. designated air carrier's terminal," }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-16», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-16», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "pack and mark shipment to comply with contract specifications", quote := "Pack and mark the shipment to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-16», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "prepare shipment for air transportation conforming to carrier requirements", cond := ["absence of specifications"], quote := "prepare the shipment for air transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-16», "b/2", some 5⟩, rules := [{ kind := .duty, who := "contractor", what := "prepare and distribute bills of lading or air waybills", quote := "Prepare and distribute bills of lading" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-16», "b/3/i", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "deliver shipment in good order and condition to delivery point", quote := "Deliver the shipment in good order" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-16», "b/3/ii", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "pay and bear all charges incurred up to delivery point", quote := "Pay and bear all charges incurred" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-16», "b/4", some 9⟩, rules := [{ kind := .duty, who := "contractor", what := "be responsible for loss or damage until delivery to Government", quote := "Be responsible for any loss of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-16», "c", some 10⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-44 in solicitations and contracts", cond := ["term is f.o.b. designated air terminal"], refs := [⟨UsLaw.Cfr.T48.«s52.247-44», "", none⟩], quote := "insert in solicitations and contracts the clause" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.213-71», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision Evaluation—Other Than Commercial Products and Services", refs := [⟨UsLaw.Cfr.T48.«s1813.302-570», "b", some 6⟩], quote := "As prescribed in 1813.302-570(b) insert the following" },
+        { kind := .duty, who := "Government", what := "award contract to responsible offeror with most advantageous conforming offer", quote := "The Government will award a contract resulting from" },
+        { kind := .duty, who := "contracting officer", what := "insert evaluation factors", quote := "Contracting Officer shall insert the evaluation factors" },
+        { kind := .duty, who := "Government", what := "evaluate offers by adding options price to basic requirement", scope := "Options", quote := "The Government will evaluate offers for award purposes" },
+        { kind := .permission, who := "Government", what := "determine offer unacceptable if option prices significantly unbalanced", scope := "Options", quote := "The Government may determine that an offer is" },
+        { kind := .effect, who := "Government", what := "evaluation of options does not obligate exercise of options", scope := "Options", quote := "Evaluation of options shall not obligate the Government" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_17 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-17»,
+noncomputable def c_s1852_214_70 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.214-70»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "a", some 0⟩, rules := [{ kind := .power, who := "contracting officer", what := "authorize contractor to ship f.o.b. origin supplies by commercial bills", cond := ["advantageous to Government"], amt := "max 150 lbs air, 1000 lbs other", quote := "may authorize the contractor to ship" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "b", some 1⟩, rules := [{ kind := .power, who := "contracting officer", what := "authorize shipments under paragraph (a) to be consolidated with prepaid shipments", cond := ["appropriate f.o.b. origin shipments consolidated initially"], refs := [⟨UsLaw.Cfr.T48.«s47.303-17», "a", some 0⟩], quote := "may authorize the shipments under paragraph" },
-        { kind := .duty, who := "Government", what := "assume pro rata share of combined shipment cost", cond := ["consolidation is authorized"], quote := "Government shall assume its pro rata" },
-        { kind := .duty, who := "agency transportation personnel", what := "evaluate overall transportation costs before authorizing movement", quote := "Agency transportation personnel shall evaluate overall" },
-        { kind := .duty, who := "contractor", what := "mail commercial bill of lading copy promptly to each consignee", when := "consolidation is authorized", quote := "copy of the commercial bill of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "c", some 2⟩, rules := [{ kind := .effect, who := "f.o.b. origin shipment under prepaid commercial bill", what := "does not require a contract modification", refs := [⟨UsLaw.Cfr.T48.«s47.303-17», "a", some 0⟩], quote := "do not require a contract modification" },
-        { kind := .effect, who := "supplies shipped under prepaid commercial bill", what := "move for account and risk of Government", exc := ["otherwise provided in contract"], quote := "supplies move for the account of," },
-        { kind := .effect, who := "supplies shipped under prepaid commercial bill", what := "become Government property upon loading and receipt", quote := "supplies become Government property when loaded" },
-        { kind := .duty, who := "contractor", what := "pay transportation charges", quote := "contractor pays the transportation charges" },
-        { kind := .right, who := "contractor", what := "receive reimbursement from Government for paid transportation charges", quote := "is reimbursed by the Government" },
-        { kind := .procedure, who := "claimant", what := "process loss or damage claims in accordance with agency regulations", quote := "Loss or damage claims shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "d", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "show agreed prepaid charges separately on reimbursement invoice", refs := [⟨UsLaw.Cfr.T48.«s47.303-17», "b", some 1⟩], quote := "invoice for reimbursement by the Government" },
-        { kind := .duty, who := "contractor", what := "support transportation charges with receipted freight bill or evidence", exc := ["d/1", "d/2", "d/3"], refs := [⟨UsLaw.Cfr.T48.«s47.303-17», "d/1", some 4⟩, ⟨UsLaw.Cfr.T48.«s47.303-17», "d/2", some 5⟩, ⟨UsLaw.Cfr.T48.«s47.303-17», "d/3", some 12⟩], quote := "support the transportation charges with a" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "d/1", some 4⟩, rules := [{ kind := .power, who := "Government agency", what := "determine receipted freight bills not required", amt := "$100 or less", quote := "may determine that receipted freight bills" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "d/2", some 5⟩, rules := [{ kind := .power, who := "Government agency", what := "pay invoiced but unsupported transportation charge", cond := ["cannot reasonably provide bill", "agency determines charges reasonable"], amt := "max $250 per transaction", refs := [⟨UsLaw.Cfr.T48.«s47.303-17», "d/2/i", some 6⟩, ⟨UsLaw.Cfr.T48.«s47.303-17», "d/2/ii", some 7⟩], quote := "may pay an invoiced but unsupported" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "d/2/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "d/2/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "d/2/ii/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "d/2/ii/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "d/2/ii/C", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "d/2/ii/D", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "d/3", some 12⟩, rules := [{ kind := .exemption, who := "contractor", what := "exempt from providing receipted freight bills for transportation charges", cond := ["contract requires 3-year record retention", "contractor furnishes payment evidence"], amt := "$100 or less", refs := [⟨UsLaw.Cfr.T48.«s47.303-17», "d/3/i", some 13⟩, ⟨UsLaw.Cfr.T48.«s47.303-17», "d/3/ii", some 14⟩], quote := "Receipted freight bills in support of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "d/3/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "d/3/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "e", some 15⟩, rules := [{ kind := .prohibition, who := "contractor", what := "split shipments and invoices to reduce transportation charges", amt := "$100 or less per transaction", refs := [⟨UsLaw.Cfr.T48.«s47.303-17», "d/2", some 5⟩], quote := "Shipments and invoices shall not be" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-17», "f", some 16⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-65 in solicitations and contracts", when := "f.o.b. origin shipments to be made", refs := [⟨UsLaw.Cfr.T48.«s52.247-65», "", none⟩], quote := "insert the clause at 52.247-65," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.214-70», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision Caution to Offerors Furnishing Descriptive Literature", refs := [⟨UsLaw.Cfr.T48.«s1814.201-670», "a", some 0⟩], quote := "As prescribed in 1814.201-670(a), insert the following" },
+        { kind := .duty, who := "Government", what := "reject as nonresponsive bid incorporating reservation language", quote := "The Government will reject as nonresponsive any bid" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_2 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-2»,
+noncomputable def c_s1852_214_71 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.214-71»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-2», "a", some 0⟩, rules := [{ kind := .definition, who := "F.o.b. origin, contractor's facility", what := "delivery free of expense on board conveyance at designated contractor facility", quote := "F.o.b. origin, contractor's facility means" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-2», "b", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "comply with responsibilities listed in 47.303-1(b)", refs := [⟨UsLaw.Cfr.T48.«s47.303-1», "b", some 5⟩], quote := "responsibilities are the same as those listed" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-2», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-30", when := "delivery term is f.o.b. origin, contractor's facility", refs := [⟨UsLaw.Cfr.T48.«s52.247-30», "", none⟩], quote := "shall insert in solicitations and contracts the" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.214-71», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision Grouping for Aggregate Award", refs := [⟨UsLaw.Cfr.T48.«s1814.201-670», "b", some 1⟩], quote := "As prescribed in 1814.201-670(b), insert the following" },
+        { kind := .duty, who := "Government", what := "evaluate offers and award on aggregate offers basis", quote := "The Government will evaluate offers and make award" },
+        { kind := .prohibition, who := "Government", what := "consider offer for quantities less than specified", quote := "The Government will not consider an offer for" },
+        { kind := .duty, who := "Government", what := "reject as nonresponsive bid not on total quantities", cond := ["procurement is invitation for bids"], quote := "the Government will reject as nonresponsive a bid" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_3 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-3»,
+noncomputable def c_s1852_214_72 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.214-72»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-3», "a/1", some 1⟩, rules := [{ kind := .definition, who := "F.o.b. origin, freight allowed", what := "delivery free of expense under 47.303-1(a)(1) through (4)", refs := [⟨UsLaw.Cfr.T48.«s47.303-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s47.303-1», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-3», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-3», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-3», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-3», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-3», "a/2", some 6⟩, rules := [{ kind := .definition, who := "F.o.b. origin, freight allowed", what := "freight allowance deducted from contract price based on published rates", quote := "An allowance for freight, based on applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-3», "b", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "comply with responsibilities listed in 47.303-1(b)", refs := [⟨UsLaw.Cfr.T48.«s47.303-1», "b", some 5⟩], quote := "responsibilities are the same as those listed" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-3», "c", some 8⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-31", when := "delivery term is f.o.b. origin, freight allowed", refs := [⟨UsLaw.Cfr.T48.«s52.247-31», "", none⟩], quote := "shall insert in solicitations and contracts the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.214-72», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision Full Quantities", refs := [⟨UsLaw.Cfr.T48.«s1814.201-670», "c", some 2⟩], quote := "As prescribed in 1814.201-670(c), insert the following" },
+        { kind := .prohibition, who := "Government", what := "consider offer for quantities less than specified", quote := "The Government will not consider an offer for" },
+        { kind := .duty, who := "Government", what := "reject as nonresponsive bid not made on full quantities", cond := ["procurement is invitation for bids"], quote := "the Government will reject as nonresponsive a bid" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_4 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-4»,
+noncomputable def c_s1852_215_77 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.215-77»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-4», "a/1", some 1⟩, rules := [{ kind := .definition, who := "F.o.b. origin, freight prepaid", what := "delivery free of expense under 47.303-1(a)(1) through (4)", refs := [⟨UsLaw.Cfr.T48.«s47.303-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s47.303-1», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-4», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-4», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-4», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-4», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-4», "a/2", some 6⟩, rules := [{ kind := .definition, who := "F.o.b. origin, freight prepaid", what := "transportation cost prepaid by contractor to specified point", quote := "The cost of transportation, ultimately the Government's" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-4», "b", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "comply with 47.303-1(b), prepare bills of lading, and prepay freight", refs := [⟨UsLaw.Cfr.T48.«s47.303-1», "b", some 5⟩], quote := "responsibilities are the same as those listed" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-4», "c", some 8⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-32", when := "delivery term is f.o.b. origin, freight prepaid", refs := [⟨UsLaw.Cfr.T48.«s52.247-32», "", none⟩], quote := "shall insert in solicitations and contracts the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.215-77», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert Preproposal/Pre-Bid Conference provision", refs := [⟨UsLaw.Cfr.T48.«s1815.209-70», "a", some 0⟩], quote := "As prescribed in 1815.209-70(a), insert the" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_5 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-5»,
+noncomputable def c_s1852_215_78 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.215-78»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-5», "a/1", some 1⟩, rules := [{ kind := .definition, who := "F.o.b. origin, with differentials", what := "delivery free of expense under 47.303-1(a)(1) through (4)", refs := [⟨UsLaw.Cfr.T48.«s47.303-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s47.303-1», "a/4", some 4⟩], quote := "F.o.b. origin, with differentials means—" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-5», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-5», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-5», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-5», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-5», "a/2", some 6⟩, rules := [{ kind := .definition, who := "F.o.b. origin, with differentials", what := "differentials in contractor's offer may be added to contract price", quote := "Differentials for mode of transportation, type of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-5», "b", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "comply with responsibilities listed in 47.303-1(b)", refs := [⟨UsLaw.Cfr.T48.«s47.303-1», "b", some 5⟩], quote := "responsibilities are the same as those listed" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-5», "c", some 8⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-33", when := "likely offerors include contingency for unfavorable routing", refs := [⟨UsLaw.Cfr.T48.«s52.247-33», "", none⟩], quote := "Insert in solicitations and contracts the clause" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.215-78», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert Make or Buy Program Requirements provision", refs := [⟨UsLaw.Cfr.T48.«s1815.408-70», "a", some 0⟩], quote := "As prescribed in 1815.408-70(a), insert the" },
+        { kind := .duty, who := "offeror", what := "submit Make-or-Buy Program with specified supporting documentation", refs := [⟨UsLaw.Cfr.T48.«s15.407-2», "", none⟩], quote := "offeror shall submit a Make-or-Buy Program" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_6 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-6»,
+noncomputable def c_s1852_215_79 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.215-79»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-6», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-6», "a/1", some 1⟩, rules := [{ kind := .definition, who := "F.o.b. destination", what := "free of expense delivered on board carrier's conveyance at specified point", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-6», "a/2", some 2⟩, rules := [{ kind := .definition, who := "F.o.b. destination", what := "supplies delivered to dock/platform at contractor expense with carrier-specific rules", quote := "Supplies shall be delivered to the destination" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-6», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-6», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "contractor", what := "pack and mark shipment to comply with contract specifications", quote := "Pack and mark the shipment to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-6», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "prepare shipment in conformance with carrier requirements", cond := ["absence of specifications"], quote := "In the absence of specifications, prepare the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-6», "b/2", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "prepare and distribute commercial bills of lading", quote := "Prepare and distribute commercial bills of lading;" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-6», "b/3", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "deliver shipment in good order to point of delivery", quote := "Deliver the shipment in good order and" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-6», "b/4", some 9⟩, rules := [{ kind := .duty, who := "contractor", what := "bear responsibility for loss or damage occurring before receipt by consignee", quote := "Be responsible for any loss of and/or" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-6», "b/5", some 10⟩, rules := [{ kind := .duty, who := "contractor", what := "furnish delivery schedule and designate mode of delivering carrier", quote := "Furnish a delivery schedule and designate the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-6», "b/6", some 11⟩, rules := [{ kind := .duty, who := "contractor", what := "pay and bear all charges to specified point of delivery", quote := "Pay and bear all charges to the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-6», "c", some 12⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-34", when := "delivery term is f.o.b. destination", refs := [⟨UsLaw.Cfr.T48.«s52.247-34», "", none⟩], quote := "shall insert in solicitations and contracts the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.215-79», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert Price Adjustment for Make-or-Buy Changes clause", refs := [⟨UsLaw.Cfr.T48.«s1815.408-70», "b", some 1⟩], quote := "As prescribed in 1815.408-70(b), insert the" },
+        { kind := .effect, who := "make-or-buy items", what := "subject to FAR 52.215-9 paragraph (d)", quote := "make-or-buy items are subject to the" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_7 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-7»,
+noncomputable def c_s1852_215_81 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.215-81»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-7», "a", some 0⟩, rules := [{ kind := .definition, who := "F.o.b. destination, within consignee's premises", what := "delivered and laid down within doors of consignee's premises free of expense", quote := "F.o.b. destination, within consignee's premises" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-7», "b", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "comply with responsibilities listed in 47.303-6(b)", refs := [⟨UsLaw.Cfr.T48.«s47.303-6», "b", some 3⟩], quote := "responsibilities are the same as those listed" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-7», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-35", when := "delivery term is f.o.b. destination, within consignee's premises", refs := [⟨UsLaw.Cfr.T48.«s52.247-35», "", none⟩], quote := "shall insert in solicitations and contracts the" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.215-81», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert Proposal Page Limitations provision", refs := [⟨UsLaw.Cfr.T48.«s1815.209-70», "d", some 3⟩], quote := "As prescribed in 1815.209-70(d), insert the" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_8 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-8»,
+noncomputable def c_s1852_215_84 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.215-84»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-8», "a", some 0⟩, rules := [{ kind := .definition, who := "F.a.s. vessel, port of shipment", what := "delivered alongside ocean vessel within tackle reach free of Government expense", quote := "F.a.s. vessel, port of shipment means" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-8», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-8», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "pack and mark shipment to comply with contract specifications", quote := "Pack and mark the shipment to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-8», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "prepare shipment for ocean transportation conforming to carrier requirements", cond := ["absence of specifications"], quote := "prepare the shipment for ocean transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-8», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "deliver shipment alongside vessel within tackle reach on specified date", quote := "Deliver the shipment in good order" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-8», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "pay and bear all applicable charges up to delivery point", quote := "Pay and bear all applicable charges" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-8», "b/3", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "provide a clean dock or ship's receipt", quote := "Provide a clean dock or ship's" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-8», "b/4", some 9⟩, rules := [{ kind := .duty, who := "contractor", what := "be responsible for loss or damage occurring before delivery", quote := "Be responsible for any loss of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-8», "b/5", some 10⟩, rules := [{ kind := .duty, who := "contractor", what := "assist in obtaining exportation or destination importation documents", cond := ["requested by Government"], amt := "Government expense", quote := "assist in obtaining the documents required" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-8», "c", some 11⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-36 in solicitations and contracts", cond := ["term is f.a.s. vessel, port shipment"], refs := [⟨UsLaw.Cfr.T48.«s52.247-36», "", none⟩], quote := "insert in solicitations and contracts the clause" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.215-84», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert Ombudsman clause", refs := [⟨UsLaw.Cfr.T48.«s1815.7003», "", none⟩], quote := "As prescribed in 1815.7003, insert the" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_303_9 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.303-9»,
+noncomputable def c_s1852_215_85 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.215-85»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-9», "a", some 0⟩, rules := [{ kind := .definition, who := "F.o.b. vessel, port shipment", what := "loaded, stowed, and trimmed on board ocean vessel free of expense", quote := "F.o.b. vessel, port shipment means" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-9», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-9», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "pack and mark shipment to comply with contract specifications", quote := "Pack and mark the shipment to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-9», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "prepare shipment for ocean transportation conforming to carrier requirements", cond := ["absence of specifications"], quote := "prepare the shipment for ocean transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-9», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "deliver shipment on board ocean vessel on fixed date", quote := "Deliver the shipment on board the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-9», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "pay and bear all charges incurred placing shipment on board", quote := "Pay and bear all charges incurred" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-9», "b/3", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "provide clean ship's receipt or on-board ocean bill of lading", quote := "Provide a clean ship's receipt or" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-9», "b/4", some 9⟩, rules := [{ kind := .duty, who := "contractor", what := "be responsible for loss or damage occurring before delivery on board", quote := "Be responsible for any loss of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-9», "b/5", some 10⟩, rules := [{ kind := .duty, who := "contractor", what := "assist in obtaining exportation or destination importation documents", cond := ["requested by Government"], amt := "Government expense", quote := "assist in obtaining the documents required" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.303-9», "c", some 11⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause at 52.247-37 in solicitations and contracts", cond := ["term is f.o.b. vessel, port shipment"], refs := [⟨UsLaw.Cfr.T48.«s52.247-37», "", none⟩], quote := "insert in solicitations and contracts the clause" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.215-85», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use Proposal Adequacy Checklist provision", refs := [⟨UsLaw.Cfr.T48.«s1815.408-70», "c", some 2⟩], quote := "As prescribed in 1815.408-70(c), use the" },
+        { kind := .duty, who := "offeror", what := "complete checklist providing location or explanation", quote := "offeror shall complete the following checklist," },
+        { kind := .permission, who := "offeror", what := "have prospective subcontractors use same or similar checklist", quote := "offerors may elect to have their prospective" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_304_1 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.304-1»,
+noncomputable def c_s1852_216_72 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.216-72»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "determine f.o.b. terms generally on overall cost basis considering criteria", refs := [⟨UsLaw.Cfr.T48.«s47.304», "", none⟩], quote := "determine f.o.b. terms generally on" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "b", some 1⟩, rules := [{ kind := .duty, who := "Government", what := "specify in solicitations permissible offer f.o.b. bases", quote := "Solicitations shall specify whether offerors must" },
-        { kind := .duty, who := "contracting officer", what := "consider the most advantageous delivery point", quote := "contracting officer shall consider the most" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "consider freight rate availability in determining f.o.b. origin versus destination", quote := "contracting officer shall consider the availability" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "c/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "d", some 9⟩, rules := [{ kind := .duty, who := "contracting officer", what := "solicit on f.o.b. origin basis only", when := "destinations are tentative or unknown", refs := [⟨UsLaw.Cfr.T48.«s47.305-5», "", none⟩], quote := "solicitation shall be f.o.b. origin" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "e", some 10⟩, rules := [{ kind := .duty, who := "contracting officer", what := "generally specify f.o.b. origin acquisitions", when := "confidential or higher classified supplies require commercial transportation", quote := "generally specify f.o.b. origin acquisitions" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "f", some 11⟩, rules := [{ kind := .duty, who := "contracting officer", what := "solicit on an f.o.b. destination only basis", when := "acceptance must be at destination", quote := "solicitation shall be on an f.o.b." }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "g", some 12⟩, rules := [{ kind := .duty, who := "contracting officer", what := "normally solicit on f.o.b. destination only basis", when := "g/1; g/2; g/3; g/4; g/5", refs := [⟨UsLaw.Cfr.T48.«s47.304-1», "g/1", some 13⟩, ⟨UsLaw.Cfr.T48.«s47.304-1», "g/2", some 14⟩, ⟨UsLaw.Cfr.T48.«s47.304-1», "g/3", some 15⟩, ⟨UsLaw.Cfr.T48.«s47.304-1», "g/4", some 16⟩, ⟨UsLaw.Cfr.T48.«s47.304-1», "g/5", some 17⟩, ⟨UsLaw.Cfr.T48.«s47.305-4», "", none⟩], quote := "solicitations shall normally be on an" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "g/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "g/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "g/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "g/4", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-1», "g/5", some 17⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.216-72», "", none⟩, rules := [] }],
+    worded := [none] }
 
-noncomputable def c_s47_304_2 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.304-2»,
+noncomputable def c_s1852_216_73 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.216-73»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-2», "a", some 0⟩, rules := [{ kind := .duty, who := "Government", what := "provide in solicitations for f.o.b. origin, destination, and lowest-cost evaluation", quote := "Solicitations shall provide that offers may" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-2», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "document contract file with reasons for deviating from policy", when := "sufficient reasons exist not to follow", refs := [⟨UsLaw.Cfr.T48.«s47.304-2», "a", some 0⟩], quote := "contract file shall be documented to" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.216-73», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s1852_216_74 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.216-74»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.216-74», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s1852_216_75 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.216-75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.216-75», "", none⟩, rules := [{ kind := .duty, who := "Government", what := "pay fixed fee in monthly installments", quote := "fixed fee shall be paid in" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_216_76 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.216-76»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.216-76», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s1852_216_77 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.216-77»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.216-77», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s1852_216_78 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.216-78»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.216-78», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s1852_216_80 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.216-80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.216-80», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s1852_216_81 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.216-81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.216-81», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s1852_216_83 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.216-83»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.216-83», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s1852_216_84 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.216-84»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.216-84», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s1852_216_85 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.216-85»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.216-85», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s1852_216_88 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.216-88»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.216-88», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.216-88 as prescribed", refs := [⟨UsLaw.Cfr.T48.«s1816.406-70», "f", some 5⟩], quote := "As prescribed in 1816.406-70(f), insert" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_216_89 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.216-89»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.216-89», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.216-89 as prescribed", refs := [⟨UsLaw.Cfr.T48.«s1816.307-70», "f", some 5⟩], quote := "As prescribed in 1816.307-70(f), insert" },
+        { kind := .duty, who := "Contractor", what := "use specified NASA forms to fulfill assignment and release requirements", refs := [⟨UsLaw.Cfr.T48.«s52.216-7», "", none⟩], quote := "The Contractor shall use the following" },
+        { kind := .permission, who := "Contractor", what := "use computer generated forms complying with FAR 52.253-1", refs := [⟨UsLaw.Cfr.T48.«s52.253-1», "", none⟩], quote := "Computer generated forms are acceptable, provided" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_216_90 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.216-90»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.216-90», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 1852.216-90 as prescribed", refs := [⟨UsLaw.Cfr.T48.«s1816.307-70», "g", some 6⟩], quote := "As prescribed in 1816.307-70(g), use" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_217_71 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.217-71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.217-71», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.217-71 as prescribed", refs := [⟨UsLaw.Cfr.T48.«s1817.7002», "a", some 0⟩], quote := "As prescribed in 1817.7002(a), insert" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_217_72 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.217-72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.217-72», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.217-72 as prescribed", refs := [⟨UsLaw.Cfr.T48.«s1817.7002», "b", some 1⟩], quote := "As prescribed in 1817.7002(b), insert" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_219_11 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.219-11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.219-11», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.219-11 in lieu of 52.219-11", refs := [⟨UsLaw.Cfr.T48.«s1819.811-3», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s52.219-11», "", none⟩], quote := "As prescribed in 1819.811-3(a), insert" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_219_18 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.219-18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.219-18», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.219-18 as prescribed", refs := [⟨UsLaw.Cfr.T48.«s1819.811-3», "d", some 1⟩], quote := "As prescribed in 1819.811-3(d), insert" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_219_73 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.219-73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.219-73», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision 1852.219-73 as prescribed", refs := [⟨UsLaw.Cfr.T48.«s1819.708-70», "a", some 0⟩], quote := "As prescribed in 1819.708-70(a), insert" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_219_75 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.219-75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.219-75», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.219-75 as prescribed", refs := [⟨UsLaw.Cfr.T48.«s1819.708-70», "b", some 1⟩], quote := "As prescribed in 1819.708-70(b), insert" },
+        { kind := .duty, who := "contractor", what := "enter goals as percentage of contract value and subcontract dollars", scope := "submitting Individual Subcontracting Reports in eSRS", quote := "contractor shall enter goals as a" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_219_77 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.219-77»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.219-77», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.219-77 as prescribed", refs := [⟨UsLaw.Cfr.T48.«s1819.7215», "", none⟩], quote := "As prescribed in 1819.7215, insert" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_219_79 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.219-79»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.219-79», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.219-79 as prescribed", refs := [⟨UsLaw.Cfr.T48.«s1819.7215», "", none⟩], quote := "As prescribed in 1819.7215, insert" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_219_80 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.219-80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.219-80», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.219-80 as prescribed", refs := [⟨UsLaw.Cfr.T48.«s1819.7302», "a", some 0⟩], quote := "As prescribed in 1819.7302(a), insert" },
+        { kind := .duty, who := "Contractor", what := "perform minimum of two-thirds of research or analytical effort", exc := ["deviation approved in advance by CO"], quote := "Contractor shall perform a minimum of" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_219_81 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.219-81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.219-81», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.219-81 as prescribed", refs := [⟨UsLaw.Cfr.T48.«s1819.7302», "b", some 1⟩], quote := "As prescribed in 1819.7302(b), insert" },
+        { kind := .duty, who := "Contractor", what := "perform minimum of one-half of research or analytical effort", exc := ["deviation approved in advance by CO"], quote := "Contractor shall perform a minimum of" },
+        { kind := .prohibition, who := "Contractor", what := "subcontract technical or scientific work without CO advance approval", quote := "Contractor not subcontract technical or scientific" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_219_82 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.219-82»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.219-82», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 1852.219-82 as prescribed", refs := [⟨UsLaw.Cfr.T48.«s1819.7302», "c", some 2⟩], quote := "As prescribed in 1819.7302(c), insert" },
+        { kind := .duty, who := "Contractor", what := "perform minimum of 40 percent of work under contract", quote := "Contractor shall perform a minimum of" },
+        { kind := .duty, who := "research institution", what := "perform minimum of 30 percent of work under contract", quote := "minimum of 30 percent of the" },
+        { kind := .prohibition, who := "Contractor", what := "subcontract technical or scientific work without CO advance approval", quote := "Contractor not subcontract technical or scientific" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_219_83 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.219-83»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.219-83», "", none⟩, rules := [{ kind := .duty, who := "small business concern/Contractor", what := "employ principal investigator primarily with Contractor during contract conduct", exc := ["approved in advance by Contracting Officer"], quote := "primary employment of the principal investigator" },
+        { kind := .definition, who := "Primary employment", what := "more than one-half of the principal investigator's time spent in employ", quote := "Primary employment means that more" },
+        { kind := .power, who := "Contracting Officer", what := "approve deviations from requirements in advance and in writing", quote := "approved in advance and in writing" },
+        { kind := .effect, who := "deviations", what := "not subject to change in firm-fixed price of contract", quote := "not subject to a change" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_219_84 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.219-84»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.219-84», "", none⟩, rules := [{ kind := .duty, who := "small business concern/Contractor", what := "employ PI primarily with Contractor or research institution", exc := ["approved in advance by Contracting Officer"], quote := "primary employment of the principal investigator (PI)" },
+        { kind := .definition, who := "Primary employment", what := "more than one-half of principal investigator's time spent in employ", quote := "Primary employment means that more" },
+        { kind := .duty, who := "small business concern/Contractor", what := "exercise primary management direction and control over PI", quote := "exercise primary management direction and control" },
+        { kind := .duty, who := "small business concern/Contractor", what := "be overall responsible for PI's performance under contract", quote := "be overall responsible for the PI's" },
+        { kind := .power, who := "Contracting Officer", what := "approve deviations from requirements in advance and in writing", quote := "approved in advance and in writing" },
+        { kind := .effect, who := "deviations", what := "not subject to change in firm-fixed price of contract", quote := "not subject to a change" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_219_85 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.219-85»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.219-85», "", none⟩, rules := [{ kind := .duty, who := "Contractor", what := "provide specified certifications as part of final payment invoice request", quote := "provide the following certifications as part" },
+        { kind := .duty, who := "Contractor", what := "obtain Contracting Officer written approval for exceeding SBIR subcontracting limitation", scope := "SBIR contracts", quote := "except as approved in writing by" },
+        { kind := .prohibition, who := "Contractor", what := "exceed subcontracting limitation set forth in contract", scope := "STTR contracts", quote := "subcontracting limitation set forth in this" },
+        { kind := .duty, who := "Contractor", what := "obtain Contracting Officer written approval for PI primary employment deviation", scope := "SBIR contracts", quote := "except as approved in writing by the Contracting Officer on" },
+        { kind := .duty, who := "SBC/Contractor", what := "exercise primary management direction and control over STTR PI", scope := "STTR contracts", quote := "did exercise primary management direction and control" },
+        { kind := .duty, who := "SBC/Contractor", what := "obtain Contracting Officer written approval for PI substitutions", scope := "STTR contracts", quote := "substitutions of this individual were approved" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_223_70 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.223-70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.223-70», "", none⟩, rules := [{ kind := .definition, who := "Safety", what := "freedom from conditions causing death, injury, illness, damage, or loss", quote := "Safety is the freedom from those" },
+        { kind := .duty, who := "Contractor", what := "take all reasonable safety and occupational health measures", quote := "take all reasonable safety and occupational" },
+        { kind := .duty, who := "Contractor", what := "maintain effective worksite safety and health program with systematic methods", quote := "maintain an effective worksite safety and" },
+        { kind := .right, who := "Authorized Government representatives", what := "access and examine work site and related records", quote := "access to and the right to" },
+        { kind := .duty, who := "Contractor", what := "take safety and occupational health measures reasonably directed", quote := "take, or cause to be taken," },
+        { kind := .procedure, who := "Contracting Officer", what := "determine equitable adjustment pursuant to changes clause procedures", quote := "equitable adjustment shall be determined pursuant" },
+        { kind := .duty, who := "Contractor", what := "notify Contracting Officer or designee immediately of mishaps or close calls", quote := "immediately notify the Contracting Officer or" },
+        { kind := .duty, who := "service contractors", what := "provide quarterly reports specifying lost-time rates, injuries, exposure, and losses", exc := ["construction contracts"], quote := "service contractors (excluding construction contracts) shall" },
+        { kind := .duty, who := "Contractor", what := "cooperate with Government-authorized investigation by providing access and information", refs := [⟨UsLaw.Cfr.T48.«s1852.223-70», "", none⟩], quote := "cooperate with any Government-authorized investigation" },
+        { kind := .power, who := "Contracting Officer", what := "notify Contractor of noncompliance and specify corrective actions", quote := "notify the Contractor of any noncompliance" },
+        { kind := .duty, who := "Contracting Officer", what := "notify Contractor orally with written confirmation of serious or imminent danger", quote := "notify the Contractor orally, with written" },
+        { kind := .duty, who := "Contractor", what := "promptly take corrective action upon notification", quote := "promptly take corrective action" },
+        { kind := .power, who := "Contracting Officer", what := "invoke stop-work order, require personnel replacement, or record noncompliance", cond := ["Contractor fails or refuses corrective action"], refs := [⟨UsLaw.Cfr.T48.«s1852.223-70», "", none⟩], quote := "invoke the stop-work order clause" },
+        { kind := .duty, who := "Contractor", what := "insert substance of clause in subcontracts exceeding SAT on federal facilities", amt := "> SAT", scope := "federal facilities", refs := [⟨UsLaw.Cfr.T48.«s1852.223-70», "", none⟩], quote := "insert the substance of this clause" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_223_71 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.223-71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.223-71», "", none⟩, rules := [{ kind := .duty, who := "contractor or subcontractor", what := "obtain equipment authorization of use of radio frequencies", refs := [⟨UsLaw.Cfr.T48.«s1852.223-71», "", none⟩], quote := "obtain equipment authorization of use of" },
+        { kind := .duty, who := "Contractor or subcontractor", what := "provide technical and operating characteristics to NASA Center Facility Spectrum Manager", cond := ["appropriate frequency authorization not made"], when := "initial planning, experimental, developmental phase", quote := "provide the technical and operating characteristics" },
+        { kind := .duty, who := "Contractor", what := "include clause in subcontracts calling for developing, producing, testing, operating devices", refs := [⟨UsLaw.Cfr.T48.«s1852.223-71», "", none⟩], quote := "included in all subcontracts that call" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_223_72 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.223-72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.223-72», "", none⟩, rules := [{ kind := .definition, who := "Safety", what := "freedom from conditions causing death, injury, illness, damage, or loss", quote := "Safety is the freedom from those" },
+        { kind := .duty, who := "Contractor", what := "maintain documented comprehensive health and safety program and take reasonable measures", quote := "have a documented, comprehensive and effective" },
+        { kind := .duty, who := "Contractor", what := "insert substance of clause in subcontracts exceeding SAT on federal facilities", amt := "> SAT", scope := "federal facilities", refs := [⟨UsLaw.Cfr.T48.«s1852.223-72», "", none⟩], quote := "insert the substance of this clause" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_223_73 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.223-73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.223-73», "", none⟩, rules := [{ kind := .duty, who := "offeror", what := "submit detailed safety and occupational health plan as part of proposal", exc := ["Alternate I applies"], quote := "submit a detailed safety and occupational" },
+        { kind := .duty, who := "offeror", what := "address subcontractor employee safety and occupational health for federal facility work", scope := "federal facilities", quote := "similarly address subcontractor employee safety and" },
+        { kind := .effect, who := "approved plan", what := "incorporated into any resulting contract", quote := "incorporated into any resulting contract" },
+        { kind := .duty, who := "apparent low bidder", what := "submit detailed safety and occupational health plan upon request", when := "within time specified by CO", scope := "Alternate I", quote := "submit a detailed safety and occupational health plan" },
+        { kind := .effect, who := "bidder", what := "ineligible for contract award upon failure to submit acceptable plan", scope := "Alternate I", quote := "make the bidder ineligible for the" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_223_74 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.223-74»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.223-74», "", none⟩, rules := [{ kind := .definition, who := "Employee in a sensitive position", what := "contractor employee with classified access, designated sensitive, or mission critical", quote := "Employee in a sensitive position means" },
+        { kind := .definition, who := "Mission Critical Space Systems", what := "space-based and ground-based systems used for space missions or support", quote := "Mission Critical Space Systems means" },
+        { kind := .definition, who := "Mission Critical Positions/Duties", what := "positions or duties that could jeopardize space systems or delay missions", quote := "Mission Critical Positions/Duties means" },
+        { kind := .duty, who := "Contractor", what := "institute and maintain drug- and alcohol-free workforce program with testing", quote := "institute and maintain a program for" },
+        { kind := .permission, who := "Contractor", what := "establish testing or rehabilitation program in cooperation with other contractors", quote := "establish its testing or rehabilitation program" },
+        { kind := .permission, who := "Contractor", what := "use NPR 3792.1 criteria in designating sensitive positions", quote := "use the guidelines for determining testing" },
+        { kind := .duty, who := "Contractor", what := "conform drug program to HHS Mandatory Guidelines and 49 CFR 40", quote := "program shall conform to the “Mandatory" },
+        { kind := .duty, who := "Contractor", what := "test sensitive position employees for Marijuana, Cocaine, Amphetamines, Opiates, PCP", refs := [⟨UsLaw.Cfr.T49.«s40.85», "", none⟩], quote := "test for the following drugs: Marijuana" },
+        { kind := .duty, who := "Contractor", what := "comply with alcohol testing requirements and procedures at 49 CFR part 40", quote := "comply with the requirements and procedures" },
+        { kind := .exemption, who := "controlled substance use", what := "exempt from clause requirements if used under valid prescription or authorized", quote := "not be subject to the requirements" },
+        { kind := .duty, who := "contractor", what := "conduct post-accident testing when actions suspected of causing accident", cond := ["death, hospitalization, or damage exceeds $20,000"], amt := "> $20,000", quote := "conduct post-accident testing when the" },
+        { kind := .duty, who := "Contractor", what := "provide post-accident testing results to Contracting Officer upon request", quote := "provide the results of post-accident testing" },
+        { kind := .duty, who := "Contractor", what := "provide for suspension, disqualification, or dismissal upon confirmed positive test", refs := [⟨UsLaw.Cfr.T48.«s1852.223-74», "", none⟩], quote := "provide, where appropriate, for the" },
+        { kind := .duty, who := "Contractor", what := "prohibit positive-testing employee from sensitive position until rehabilitation completed", refs := [⟨UsLaw.Cfr.T48.«s1852.223-74», "", none⟩], quote := "prohibit any such individual from working" },
+        { kind := .duty, who := "Contractor", what := "prohibit positive-testing employee permanently if prior rehab, refuses, fails, or on-duty", refs := [⟨UsLaw.Cfr.T48.«s1852.223-74», "", none⟩], quote := "prohibit any such individual from working in any" },
+        { kind := .duty, who := "Contractor", what := "institute and maintain appropriate employee rehabilitation program", quote := "institute and maintain an appropriate rehabilitation" },
+        { kind := .effect, who := "clause requirements", what := "take precedence over inconsistent state or local laws or regulations", quote := "take precedence over any state or" },
+        { kind := .duty, who := "Contractor", what := "negotiate program terms with employee representatives for collective bargaining agreements", quote := "negotiate the terms of its program" },
+        { kind := .duty, who := "Contractor", what := "unilaterally implement requirements if no agreement reached one year after negotiation", when := "one year after commencement of negotiation", quote := "unilaterally implement the requirements of this" },
+        { kind := .duty, who := "Contractor", what := "insert clause terms in subcontracts with employees in sensitive positions", exc := ["subcontracts for commercial products or services"], refs := [⟨UsLaw.Cfr.T48.«s1852.223-74», "", none⟩], quote := "insert a clause containing all the" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_223_75 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.223-75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.223-75», "", none⟩, rules := [{ kind := .definition, who := "Safety", what := "freedom from conditions causing death, injury, illness, damage, or loss", quote := "Safety is the freedom from those" },
+        { kind := .effect, who := "major breach of safety", what := "breach of contract entitling Government to remedies including default termination", quote := "constitute a breach of contract that" },
+        { kind := .definition, who := "major breach of safety", what := "Contractor act or omission causing fatality, mission failure, $1M damage, or OSHA citation", amt := ">= $1,000,000", quote := "major breach of safety is an" },
+        { kind := .definition, who := "Security", what := "condition of safeguarding against espionage, sabotage, crime, or attack", quote := "Security is the condition of safeguarding" },
+        { kind := .effect, who := "major breach of security", what := "breach of contract entitling Government to remedies including default termination", quote := "constitute a breach of contract that" },
+        { kind := .definition, who := "major breach of security", what := "Contractor act or omission causing classified compromise, tech transfer, violence, or >$250k damage/theft", amt := "> $250,000", quote := "major breach of security is an act" },
+        { kind := .duty, who := "Contractor", what := "report major breach of safety or security to Contracting Officer", quote := "report the breach to the Contracting" },
+        { kind := .duty, who := "Contractor", what := "conduct investigation and report results if directed by Contracting Officer", quote := "conduct its own investigation and report" },
+        { kind := .duty, who := "Contractor", what := "cooperate with Government investigation if conducted", quote := "cooperate with the Government investigation," },
+        { kind := .effect, who := "major breach of safety", what := "breach of contract entitling Government to remedies including termination", scope := "Alternate I", quote := "applicable to material parts of this contract, including termination." },
+        { kind := .effect, who := "major breach of security", what := "breach of contract entitling Government to remedies including termination", scope := "Alternate I", quote := "applicable to material parts of this contract, including termination. A" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_223_76 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.223-76»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.223-76», "", none⟩, rules := [{ kind := .duty, who := "Contractor", what := "report vehicle usage data via FAST by October 15 annually", cond := ["authorized to operate Government-owned or leased vehicles"], when := "by October 15 each year", quote := "report the data describing vehicle usage" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_225_70 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.225-70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.225-70», "", none⟩, rules := [{ kind := .duty, who := "Contracting officer", what := "insert Export Licenses clause into contract", refs := [⟨UsLaw.Cfr.T48.«s1825.1103-70», "b", some 3⟩], quote := "insert the following clause: Export Licenses" },
+        { kind := .duty, who := "Contractor", what := "comply with all U.S. export control laws and regulations", scope := "in the performance of this contract", quote := "Contractor shall comply with all U.S. export control" },
+        { kind := .duty, who := "Contractor", what := "obtain appropriate licenses or other approvals for exports", exc := ["available license exemptions or exceptions"], quote := "Contractor shall be responsible for obtaining the appropriate licenses" },
+        { kind := .duty, who := "Contractor", what := "obtain export licenses before utilizing foreign persons", when := "before utilizing foreign persons", quote := "responsible for obtaining export licenses, if required, before" },
+        { kind := .duty, who := "Contractor", what := "satisfy regulatory record keeping requirements", quote := "responsible for all regulatory record keeping requirements" },
+        { kind := .duty, who := "Contractor", what := "ensure clause provisions apply to its subcontractors", quote := "ensuring that the provisions of this clause apply" },
+        { kind := .permission, who := "Contractor", what := "request authorization to export ITAR-controlled technical data under exemption", refs := [⟨UsLaw.Cfr.T22.«s125.4», "b/3", some 4⟩], quote := "Contractor may request, in writing, that the Contracting" },
+        { kind := .power, who := "Contracting Officer", what := "authorize or direct use of exemption", cond := ["data does not disclose design, development, production, manufacture details"], refs := [⟨UsLaw.Cfr.T22.«s125.4», "b/3", some 4⟩], quote := "Contracting Officer or designated representative may authorize" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_225_8 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.225-8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.225-8», "", none⟩, rules := [{ kind := .effect, who := "specified supplies", what := "given duty-free entry under contract", refs := [⟨UsLaw.Cfr.T48.«s52.225-8», "", none⟩], quote := "supplies will be given duty-free entry" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_227_11 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.227-11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-11», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-11», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-11», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-11», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-11», "4", some 3⟩, rules := [{ kind := .permission, who := "Contractor", what := "use any convenient format to disclose subject inventions", refs := [⟨UsLaw.Cfr.T48.«s52.227-11», "", none⟩], quote := "Contractor may use whatever format is convenient to" },
+        { kind := .duty, who := "Contractor", what := "provide interim new technology summary reports every 12 months", refs := [⟨UsLaw.Cfr.T48.«s1852.227-72», "", none⟩], quote := "provide the New Technology Representative identified in this" },
+        { kind := .duty, who := "Contractor", what := "provide final new technology summary report within 3 months", when := "within 3 months after completion of contracted work", refs := [⟨UsLaw.Cfr.T48.«s1852.227-72», "", none⟩], quote := "final new technology summary report, within 3 months" },
+        { kind := .duty, who := "Contractor", what := "provide patent application details and copy upon request", refs := [⟨UsLaw.Cfr.T48.«s1852.227-72», "", none⟩], quote := "Upon request, the filing date, serial number" },
+        { kind := .duty, who := "Contractor", what := "provide Government irrevocable power to inspect and copy patent file", cond := ["Federal Government employee is co-inventor"], refs := [⟨UsLaw.Cfr.T48.«s1852.227-72», "", none⟩], quote := "An irrevocable power to inspect and make copies" },
+        { kind := .duty, who := "Contractor", what := "require employees to assign all subject invention rights to Contractor", quote := "require that its employees “will assign and do" },
+        { kind := .effect, who := "Contractor and Government communications", what := "governed as specified in 1852.227-72", refs := [⟨UsLaw.Cfr.T48.«s1852.227-72», "", none⟩], quote := "communications between the Contractor and the Government shall" },
+        { kind := .duty, who := "Contractor", what := "include modified 1852.227-70 clause in subcontracts with non-small entities", refs := [⟨UsLaw.Cfr.T48.«s1852.227-70», "", none⟩], quote := "include the clause in the NASA FAR Supplement" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1852_227_14 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.227-14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-14», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-14», "iv", some 0⟩, rules := [{ kind := .duty, who := "Contractor", what := "mark scientific and technical articles with Government Rights Notice", quote := "contractor shall mark each scientific and technical article" },
+        { kind := .prohibition, who := "Contractor", what := "assert copyright, publish, or release first produced computer software", exc := ["Contracting Officer authorizes through contract modification"], quote := "agrees not to assert claim to copyright, publish" },
+        { kind := .permission, who := "Contractor", what := "release computer software to another Federal Agency for Government use", cond := ["consistent with restrictive markings"], quote := "does not prohibit release to another Federal Agency" },
+        { kind := .power, who := "Contracting Officer", what := "direct contractor to assert copyright and assign to Government", refs := [⟨UsLaw.Cfr.T48.«s52.227-14», "", none⟩], quote := "Contracting Officer may direct the contractor to assert" }] }],
+    worded := [none, some 0] }
+
+noncomputable def c_s1852_227_19 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.227-19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-19», "a", some 0⟩, rules := [{ kind := .permission, who := "Contracting Officer or Technical Representative", what := "sign vendor supplied agreements, registration forms, or cards", quote := "NASA Contracting Officer or the NASA Contracting Officer's" },
+        { kind := .effect, who := "signing vendor supplied agreements", what := "does not alter rights or obligations under contract", quote := "signing shall not alter any of the rights" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-19», "b", some 1⟩, rules := [{ kind := .effect, who := "Contractor standard commercial license or lease portions", what := "incorporated into purchase order or contract", cond := ["consistent with Federal laws, industry practices, and FAR"], refs := [⟨UsLaw.Cfr.T48.«s52.227-19», "", none⟩], quote := "applicable portions of the Contractor's standard commercial license" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s47_304_3 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.304-3»,
+noncomputable def c_s1852_227_70 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.227-70»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "acquire supplies originating in CONUS for outside CONUS f.o.b. origin", exc := ["valid reasons to the contrary exist"], refs := [⟨UsLaw.Cfr.T48.«s47.304-5», "", none⟩], quote := "shall be made on the basis" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "record justification and document contract file for non-origin solicitation", refs := [⟨UsLaw.Cfr.T48.«s47.304-3», "b/1", some 2⟩], quote := "Justification for the solicitation of offers" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-3», "c", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "obtain advice from transportation officer to ensure licensing privilege use", quote := "contracting officer shall obtain advice from" }] }],
-    worded := [some 0, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-70», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "insert New Technology clause", refs := [⟨UsLaw.Cfr.T48.«s1827.303», "d/1", some 10⟩], quote := "insert the following clause: New Technology—Other" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_304_4 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.304-4»,
+noncomputable def c_s1852_227_71 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.227-71»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-4», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "acquire supplies originating outside CONUS f.o.b. origin or destination", exc := ["valid reasons to the contrary exist"], refs := [⟨UsLaw.Cfr.T48.«s47.304-5», "", none⟩], quote := "shall be on the basis of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-4», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "request advice of transportation officer to determine delivery place", quote := "request the advice of the transportation" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-71», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision in specified solicitations", refs := [⟨UsLaw.Cfr.T48.«s1827.303», "d/2", some 17⟩, ⟨UsLaw.Cfr.T48.«s1852.227-70», "", none⟩], quote := "insert the following provision in all solicitations" },
+        { kind := .power, who := "NASA", what := "waive rights with respect to inventions", cond := ["interests of the United States served"], refs := [⟨UsLaw.Usc.T51.«s20135», "g", some 13⟩], quote := "NASA may waive all or any part" },
+        { kind := .permission, who := "contractor", what := "request advance waiver of rights to inventions", when := "prior to execution or within 30 days", quote := "Advance waiver of rights to any invention" },
+        { kind := .permission, who := "contractor", what := "request waiver of rights to identified inventions", quote := "waiver of rights to an individually identified" },
+        { kind := .procedure, who := "petitioner", what := "submit waiver request by petition to Administrator", quote := "Each request for waiver of rights shall" },
+        { kind := .duty, who := "petitioner", what := "identify inventions with particularity in petition", quote := "the petition shall identify each invention" },
+        { kind := .duty, who := "petitioner", what := "identify anticipated inventions in advance waiver petition", quote := "the petition shall identify the invention or" },
+        { kind := .duty, who := "petitioner", what := "direct petition to single invention or technology", quote := "the petition must be directed to a" },
+        { kind := .duty, who := "petitioner", what := "include petitioner and representative identification in petition", quote := "each petition shall include an identification of" },
+        { kind := .procedure, who := "petitioner", what := "submit advance waiver petitions to Contracting Officer", when := "prior to contract execution", quote := "Petitions for advance waiver, prior to" },
+        { kind := .procedure, who := "petitioner", what := "submit other petitions to designated Patent Representative", quote := "All other petitions shall be submitted to" },
+        { kind := .procedure, who := "contracting officer", what := "forward negotiation petitions to Patent Counsel", quote := "Petitions submitted with proposals selected for negotiation" },
+        { kind := .procedure, who := "Inventions and Contributions Board", what := "consider petitions and make recommendations to Administrator", quote := "The Board will consider these petitions" },
+        { kind := .procedure, who := "Inventions and Contributions Board", what := "inform Contracting Officer if delay or insufficient time", quote := "Contracting Officer will be informed by the" },
+        { kind := .procedure, who := "contracting officer", what := "notify petitioner if execution delayed", when := "informed by Board of delay", quote := "petitioner will be so notified by the" },
+        { kind := .procedure, who := "installation Patent Counsel", what := "process other petitions and forward to Board", quote := "All other petitions will be processed by" },
+        { kind := .procedure, who := "Inventions and Contributions Board", what := "notify petitioner of action taken", quote := "Board shall notify the petitioner of its" },
+        { kind := .permission, who := "petitioner", what := "request reconsideration under Patent Waiver Regulations", when := "Board notifies of adverse recommendation", quote := "petitioner may request reconsideration under procedures" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_304_5 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.304-5»,
+noncomputable def c_s1852_227_72 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.227-72»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-5», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-5», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-5», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-5», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-5», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.304-5», "b", some 8⟩, rules := [{ kind := .duty, who := "contracting officer", what := "obtain assistance from transportation officers before issuing solicitations", when := "unusual conditions or circumstances exist", refs := [⟨UsLaw.Cfr.T48.«s47.304-5», "a", some 0⟩], quote := "obtain assistance from transportation officers before" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-72», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause in solicitations and contracts", refs := [⟨UsLaw.Cfr.T48.«s1827.303», "d/3", some 18⟩], quote := "insert the following clause: Designation of New" },
+        { kind := .effect, who := "contracting officer", what := "designates listed New Technology and Patent Representatives", quote := "Representatives identified at http://prod.nais.nasa.gov/portals/pl/new_tech_pocs.html are hereby designated" },
+        { kind := .procedure, who := "contractor", what := "direct reports to New Technology Representative", exc := ["responding to request from Patent Representative"], quote := "reports required by the applicable “New Technology”" },
+        { kind := .procedure, who := "contractor", what := "direct rights inquiries to Patent Representative", quote := "Inquiries or requests regarding disposition of rights" },
+        { kind := .duty, who := "contractor", what := "include clause in subcontracts requiring specified clauses", exc := ["authorized or directed otherwise by Contracting Officer"], quote := "This clause shall be included in any" }] }],
+    worded := [none] }
 
-noncomputable def c_s47_305 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s47.305»,
+noncomputable def c_s1852_227_84 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.227-84»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s47.305», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "coordinate transportation factors with transportation office during acquisition phases", refs := [⟨UsLaw.Cfr.T48.«s47.105», "", none⟩], quote := "coordinate transportation factors with the transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s47.305», "b", some 1⟩, rules := [{ kind := .duty, who := "activities", what := "schedule deliveries to effect savings and energy consumption reductions", scope := "to the extent feasible", refs := [⟨UsLaw.Cfr.T48.«s47.305-7», "", none⟩, ⟨UsLaw.Cfr.T48.«s47.305-8», "", none⟩], quote := "activities shall schedule deliveries to effect" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-84», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision in specified research solicitations", refs := [⟨UsLaw.Cfr.T48.«s1827.303», "a/1", some 1⟩], quote := "contracting officer shall insert the following provision" },
+        { kind := .exemption, who := "small business or nonprofit contractor", what := "clause 1852.227-70 does not apply", cond := ["awardee is small business or nonprofit"], refs := [⟨UsLaw.Cfr.T48.«s1852.227-70», "", none⟩], quote := "the clause at NFS 1852.227-70 shall not apply" },
+        { kind := .exemption, who := "other than small business or nonprofit contractor", what := "FAR clause 52.227-11 does not apply", cond := ["awardee other than small business or nonprofit"], refs := [⟨UsLaw.Cfr.T48.«s52.227-11», "", none⟩], quote := "clause at FAR 52.227-11 shall not apply" }] }],
+    worded := [none] }
 
-noncomputable def all : List Coverage := [c_s46_101, c_s46_102, c_s46_103, c_s46_104, c_s46_105, c_s46_201, c_s46_202, c_s46_202_1, c_s46_202_2, c_s46_202_3, c_s46_202_4, c_s46_203, c_s46_301, c_s46_302, c_s46_303, c_s46_304, c_s46_305, c_s46_306, c_s46_307, c_s46_308, c_s46_309, c_s46_311, c_s46_312, c_s46_313, c_s46_314, c_s46_315, c_s46_316, c_s46_317, c_s46_401, c_s46_402, c_s46_403, c_s46_404, c_s46_405, c_s46_406, c_s46_407, c_s46_408, c_s46_501, c_s46_502, c_s46_503, c_s46_504, c_s46_505, c_s46_601, c_s46_702, c_s46_703, c_s46_704, c_s46_705, c_s46_706, c_s46_707, c_s46_708, c_s46_709, c_s46_710, c_s46_800, c_s46_801, c_s46_802, c_s46_803, c_s46_805, c_s47_000, c_s47_001, c_s47_002, c_s47_101, c_s47_102, c_s47_103_1, c_s47_103_2, c_s47_104, c_s47_104_1, c_s47_104_2, c_s47_104_3, c_s47_104_4, c_s47_104_5, c_s47_105, c_s47_200, c_s47_201, c_s47_202, c_s47_204, c_s47_205, c_s47_206, c_s47_207, c_s47_207_1, c_s47_207_10, c_s47_207_11, c_s47_207_2, c_s47_207_3, c_s47_207_4, c_s47_207_5, c_s47_207_6, c_s47_207_7, c_s47_207_8, c_s47_207_9, c_s47_208_1, c_s47_208_2, c_s47_300, c_s47_301, c_s47_301_1, c_s47_301_2, c_s47_301_3, c_s47_302, c_s47_303, c_s47_303_1, c_s47_303_10, c_s47_303_11, c_s47_303_12, c_s47_303_13, c_s47_303_14, c_s47_303_15, c_s47_303_16, c_s47_303_17, c_s47_303_2, c_s47_303_3, c_s47_303_4, c_s47_303_5, c_s47_303_6, c_s47_303_7, c_s47_303_8, c_s47_303_9, c_s47_304_1, c_s47_304_2, c_s47_304_3, c_s47_304_4, c_s47_304_5, c_s47_305]
+noncomputable def c_s1852_227_85 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.227-85»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-85», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause in solicitations and contracts", refs := [⟨UsLaw.Cfr.T48.«s1827.303», "e/1", some 20⟩], quote := "insert the following clause: Invention Reporting and" },
+        { kind := .definition, who := "invention", what := "any invention, discovery or improvement", quote := "“invention” means any invention, discovery or" },
+        { kind := .definition, who := "made", what := "conception or first actual demonstration of operability", quote := "“made” means the conception or first actual" },
+        { kind := .duty, who := "contractor", what := "report promptly each contract invention to Contracting Officer", quote := "Contractor shall report promptly to the Contracting" },
+        { kind := .duty, who := "contractor", what := "grant full worldwide rights in inventions to Government", scope := "outside contract performance foreign country", quote := "Contractor hereby grants to the Government of" },
+        { kind := .duty, who := "contractor", what := "grant irrevocable license in contract performance foreign country", cond := ["contractor files foreign patent application timely"], quote := "Contractor hereby grants to the Government of" },
+        { kind := .effect, who := "Government", what := "title vests in Government in foreign country", when := "contractor does not elect to file application", quote := "full right, title and interest in and" },
+        { kind := .duty, who := "contractor", what := "execute legal instruments protecting Government patent rights", quote := "Contractor agrees to execute or to secure" },
+        { kind := .duty, who := "contractor", what := "submit final invention report prior to final payment", when := "upon completion of contract work", quote := "Contractor shall submit to the Contracting Officer" },
+        { kind := .duty, who := "contractor", what := "include clause in qualifying research subcontracts", quote := "Contractor shall include this clause (suitably modified" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_227_86 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.227-86»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-86», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause in solicitations and contracts", refs := [⟨UsLaw.Cfr.T48.«s1827.409», "g", some 7⟩], quote := "insert the following clause: Commercial Computer Software" },
+        { kind := .effect, who := "delivered commercial computer software", what := "subject to restricted rights in paragraph (d)", cond := ["developed at private expense", "claimed as proprietary"], quote := "Any delivered commercial computer software (including documentation" },
+        { kind := .effect, who := "standard commercial license portions", what := "incorporated into purchase order or contract", cond := ["consistent with Federal laws and regulations"], quote := "applicable portions thereof consistent with Federal laws" },
+        { kind := .effect, who := "conflicting standard commercial license portions", what := "not incorporated into purchase order or contract", quote := "Those portions of the vendor's/contractor's standard" },
+        { kind := .effect, who := "late-proposed commercial license", what := "deemed incorporated under paragraph (a) terms", quote := "such license shall nevertheless be deemed incorporated" },
+        { kind := .prohibition, who := "contractor or Government", what := "alter clause terms by update or consultation documents", exc := ["explicitly references clause, intent, signed by Contracting Officer"], quote := "no document associated with the aforementioned activities" },
+        { kind := .effect, who := "vendor or contractor", what := "delivery constitutes unconditional acceptance of clause terms", quote := "vendor/contractor has unconditionally accepted the terms" },
+        { kind := .prohibition, who := "Government and contractors", what := "use, reproduce, or disclose restricted computer software", exc := ["permitted by clause or contract"], quote := "commercial computer software may not be used" },
+        { kind := .permission, who := "Government", what := "use or copy software for single computer simultaneously", quote := "Used, or copied for use, in or" },
+        { kind := .permission, who := "Government", what := "reproduce software for safekeeping or backup purposes", quote := "Reproduced for safekeeping (archives) or backup purposes" },
+        { kind := .permission, who := "Government", what := "modify or combine software subject to restricted rights", quote := "Modified, adapted, or combined with other computer" },
+        { kind := .permission, who := "Government contractors", what := "disclose and reproduce software under restricted rights", cond := ["authorized by Government", "agreed to protect software"], quote := "Disclosed and reproduced for use by Government" },
+        { kind := .effect, who := "software license provisions", what := "less restrictive license provisions prevail over restricted rights", cond := ["license contains less restrictive rights"], quote := "less restrictive provisions or rights shall prevail" },
+        { kind := .effect, who := "software available without restrictions", what := "licensed to Government without disclosure restrictions", quote := "licensed to the Government, without disclosure restrictions" },
+        { kind := .duty, who := "contractor", what := "affix required notice to delivered commercial software", quote := "Contractor shall affix a notice substantially as" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_227_88 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.227-88»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.227-88», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause in solicitations and contracts", quote := "insert the following clause: GOVERNMENT-Furnished Computer" },
+        { kind := .definition, who := "Government-furnished computer software", what := "computer software possessed or acquired and furnished to contractor", quote := "“Government-furnished computer software” or “GFCS” means" },
+        { kind := .definition, who := "computer software", what := "meaning in FAR Subpart 2.1 or FAR 52.227-14", refs := [⟨UsLaw.Cfr.T48.«s2.101», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.227-14», "", none⟩], quote := "“Computer software,” “data” and “technical data”" },
+        { kind := .duty, who := "Government", what := "furnish described GFCS and needed technical data", quote := "Government shall furnish to the Contractor the" },
+        { kind := .duty, who := "contractor", what := "use GFCS and data only for contract work", exc := ["contract provides otherwise or Contracting Officer approves"], quote := "Contractor shall use the GFCS and related" },
+        { kind := .prohibition, who := "contractor", what := "reproduce, distribute, or disclose GFCS or data", exc := ["Contracting Officer grants express written permission"], quote := "Contractor shall not, without the express written" },
+        { kind := .prohibition, who := "contractor", what := "modify or enhance GFCS", exc := ["contract specifically identifies modifications as work"], quote := "Contractor shall not modify or enhance the" },
+        { kind := .duty, who := "contractor", what := "provide complete source code and documentation of modifications", cond := ["GFCS is modified or enhanced under contract"], quote := "Contractor shall provide to the Government the" },
+        { kind := .effect, who := "FAR Rights in Data clause", what := "defines rights allocation for modified GFCS", quote := "Allocation of rights associated with any GFCS" },
+        { kind := .effect, who := "FAR 52.227-14", what := "applies to data produced and delivered under contract", cond := ["no Rights in Data clause included"], refs := [⟨UsLaw.Cfr.T48.«s52.227-14», "", none⟩, ⟨UsLaw.Cfr.T48.«s1852.227-14», "", none⟩], quote := "FAR Rights in Data—General (52.227-14) as modified" },
+        { kind := .permission, who := "contractor", what := "provide GFCS and modifications to subcontractors", cond := ["necessary for contract work"], quote := "Contractor may provide the GFCS, and any" },
+        { kind := .duty, who := "contractor", what := "flow down clause into subcontracts before releasing GFCS", quote := "Contractor shall insert, or require the insertion" },
+        { kind := .effect, who := "GFCS", what := "provided in AS-IS condition without warranty", quote := "Government provides the GFCS in an “AS-IS”" },
+        { kind := .power, who := "contracting officer", what := "adjust, substitute, withdraw, or order return of GFCS", when := "at any time by written notice", quote := "Contracting Officer may by written notice, at" },
+        { kind := .right, who := "Government", what := "retain title or license rights in all GFCS", quote := "Government shall retain title to or license" },
+        { kind := .duty, who := "contractor", what := "waive claims and indemnify Government regarding GFCS misuse", quote := "Contractor agrees to waive any and all" },
+        { kind := .duty, who := "contractor", what := "flow down indemnification paragraph in all subcontracts", quote := "Contractor shall include the foregoing clause 1852.227-88(g)" },
+        { kind := .effect, who := "Government and subcontractor", what := "subcontract obligations constitute direct contract with Government", refs := [⟨UsLaw.Cfr.T48.«s1852.227-88», "", none⟩], quote := "mutual obligations of the parties created by" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_228_70 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.228-70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.228-70», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "insert clause Aircraft Ground and Flight Risk", refs := [⟨UsLaw.Cfr.T48.«s1828.370», "a", some 0⟩], quote := "As prescribed in 1828.370(a), insert the following clause." },
+        { kind := .permission, who := "contracting officer", what := "modify clause definitions and transportation assumption of risk", quote := "the clause may be modified as follows:" },
+        { kind := .effect, who := "Government", what := "assume risk of damage, loss, or destruction of aircraft", exc := ["specifically provided in the Schedule as an exception"], scope := "clause (a)", quote := "the Government, subject to the definitions and limitations" },
+        { kind := .effect, who := "Contractor", what := "not liable to Government for assumed aircraft damage, loss, destruction", exc := ["specifically provided in the Schedule as an exception"], scope := "clause (a)", quote := "agrees that the Contractor shall not be liable" },
+        { kind := .definition, who := "aircraft", what := "complete or manufacturing aircraft to be furnished or furnished Government aircraft", exc := ["otherwise specifically provided in the Schedule"], scope := "clause (b)(1)", quote := "“aircraft” includes— (i) Aircraft (including both complete" },
+        { kind := .definition, who := "in the open", what := "located wholly outside buildings on Contractor premises or Schedule places", scope := "clause (b)(2)", quote := "“In the open” means located wholly outside" },
+        { kind := .definition, who := "flight", what := "flight demonstration, test, or other flight in contract performance", scope := "clause (b)(3)", quote := "“Flight” includes any flight demonstration, flight test," },
+        { kind := .definition, who := "Contractor's premises", what := "designated premises or place moved to safeguard aircraft", scope := "clause (b)(4)", quote := "“Contractor's premises” means those premises designated as such" },
+        { kind := .definition, who := "operation", what := "non-production-line operations and tests of non-flight aircraft", scope := "clause (b)(5)", quote := "“Operation” means operations and tests, other than" },
+        { kind := .definition, who := "flight crew members", what := "pilot, copilot, and assigned flight engineer and navigator", exc := ["otherwise specifically provided in the Schedule"], scope := "clause (b)(6)", quote := "“Flight crew members” means the pilot, copilot," },
+        { kind := .definition, who := "Contractor's managerial personnel", what := "directors, officers, and designated managers or superintendents", scope := "clause (b)(7)", quote := "“Contractor's managerial personnel” means the Contractor's directors," },
+        { kind := .duty, who := "contracting officer", what := "notify Contractor in writing and require correction of unreasonable conditions", cond := ["aircraft is in the open under unreasonable conditions"], scope := "clause (c)(1)", quote := "the Contracting Officer shall notify the Contractor" },
+        { kind := .duty, who := "Contractor", what := "act promptly to correct conditions", when := "upon receipt of notice", scope := "clause (c)(2)", quote := "the Contractor shall act promptly to correct these conditions," },
+        { kind := .right, who := "Contractor", what := "receive equitable adjustment in contract price", cond := ["conditions later determined not in fact unreasonable"], scope := "clause (c)(2)", quote := "an equitable adjustment shall be made in the contract price" },
+        { kind := .power, who := "contracting officer", what := "terminate Government assumption of risk by written notice", cond := ["Contractor failed to act promptly or within reasonable time"], scope := "clause (c)(3)(i)", quote := "the Contracting Officer may by written notice terminate" },
+        { kind := .right, who := "Contractor", what := "receive equitable adjustment for additional termination costs", cond := ["Contractor acted promptly or time taken was not unreasonable"], scope := "clause (c)(3)(ii)", quote := "an equitable adjustment shall, notwithstanding paragraph (g)" },
+        { kind := .effect, who := "Government-furnished property", what := "determine risk of loss under Government property clause", cond := ["Government assumption of risk is terminated"], scope := "clause (c)(4)", quote := "risk of loss with respect to Government-furnished property shall be determined" },
+        { kind := .duty, who := "Contractor", what := "promptly notify Government when unreasonable conditions have been corrected", scope := "clause (c)(5)(i)", quote := "the Contractor shall promptly notify the Government." },
+        { kind := .power, who := "Government", what := "elect whether to reassume risks and relieve Contractor liabilities", scope := "clause (c)(5)(i)", quote := "The Government may or may not elect" },
+        { kind := .duty, who := "contracting officer", what := "notify Contractor of Government's reassumption election", scope := "clause (c)(5)(i)", quote := "the Contracting Officer shall notify the Contractor of the Government's election." },
+        { kind := .right, who := "Contractor", what := "receive equitable adjustment for insurance costs during evaluation window", cond := ["Government elects to reassume risks"], scope := "clause (c)(5)(ii)", quote := "the Contractor shall be entitled to an equitable adjustment for any costs of insurance" },
+        { kind := .right, who := "Contractor", what := "receive equitable adjustment for insurance costs extending after third working day", cond := ["Government elects not to reassume and conditions corrected"], scope := "clause (c)(5)(iii)", quote := "the Contractor shall be entitled to an equitable adjustment for any costs of insurance extending" },
+        { kind := .exemption, who := "Government", what := "assumption of risk does not extend to enumerated damage or losses", scope := "clause (d)", quote := "The Government's assumption of risk shall not extend" },
+        { kind := .duty, who := "Contractor", what := "assume risk and responsibility for first $1,000 loss per event", exc := ["reasonable wear and tear", "caused by Government negligence"], amt := "$1,000", scope := "clause (e)(1)", quote := "The Contractor assumes the risk of and shall be responsible" },
+        { kind := .duty, who := "Contractor", what := "credit contract price or pay Government $1,000 or smaller loss", cond := ["Government does not elect repair or replacement"], amt := "$1,000", scope := "clause (e)(2)", quote := "the Contractor agrees to credit the contract price" },
+        { kind := .prohibition, who := "subcontractor", what := "be relieved from aircraft liability without contracting officer prior written approval", scope := "clause (f)", quote := "No subcontractor may be relieved from liability" },
+        { kind := .duty, who := "subcontract", what := "require return of aircraft in as good condition as received", exc := ["relief approved in writing by contracting officer"], scope := "clause (f)", quote := "the subcontract shall require the return of the aircraft" },
+        { kind := .duty, who := "Contractor", what := "enforce subcontractor liability for benefit of Government", cond := ["subcontractor not relieved and damage, loss, destruction occurs"], scope := "clause (f)", quote := "the Contractor shall enforce the liability of the subcontractor" },
+        { kind := .effect, who := "Contractor", what := "warrants contract price excludes insurance charges for assumed risks", scope := "clause (g)", quote := "The Contractor warrants that the contract price does not" },
+        { kind := .duty, who := "Contractor", what := "take reasonable steps to protect and separate aircraft upon damage", scope := "clause (h)(1)", quote := "the Contractor shall take all reasonable steps to protect" },
+        { kind := .duty, who := "Contractor", what := "furnish specified statement to Contracting Officer", exc := ["case covered by paragraph (e)"], scope := "clause (h)(1)", quote := "the Contractor should furnish to the Contracting Officer a statement" },
+        { kind := .right, who := "Contractor", what := "receive equitable adjustment for expenditures under paragraph (h)", exc := ["case covered by paragraph (e)"], scope := "clause (h)(2)", quote := "an equitable adjustment shall be made in the amount due" },
+        { kind := .duty, who := "Government", what := "require replacement/restoration or terminate contract with respect to damaged aircraft", cond := ["aircraft damaged before delivery and acceptance under assumed risk"], scope := "clause (i)(1)", quote := "the Government shall either (i) Require that the aircraft" },
+        { kind := .right, who := "Contractor", what := "receive equitable adjustment if Government requires replacement or restoration", scope := "clause (i)(2)", quote := "an equitable adjustment shall be made in the amount due" },
+        { kind := .right, who := "Contractor", what := "receive specified adjusted contract price upon partial termination", cond := ["contract terminated under paragraph (i)(1)(ii) for assumed risk"], scope := "clause (i)(3)", quote := "the Contractor shall be paid the contract price" },
+        { kind := .power, who := "contracting officer", what := "prescribe manner of disposition of damaged aircraft or remaining parts", scope := "clause (i)(3)", quote := "The Contracting Officer shall have the right to prescribe" },
+        { kind := .right, who := "Contractor", what := "receive further equitable adjustment for additional disposition costs incurred", scope := "clause (i)(3)", quote := "a further equitable adjustment shall be made in the amount due" },
+        { kind := .duty, who := "Contractor", what := "equitably reimburse Government upon third-person reimbursement", cond := ["Contractor reimbursed by third person after Government compensation"], scope := "clause (j)(1)", quote := "it shall equitably reimburse the Government." },
+        { kind := .prohibition, who := "Contractor", what := "prejudice Government's recovery rights against third parties", scope := "clause (j)(2)", quote := "The Contractor shall do nothing to prejudice" },
+        { kind := .duty, who := "Contractor", what := "furnish assistance and cooperation in obtaining recovery upon request", when := "upon request of Contracting Officer", scope := "clause (j)(2)", quote := "shall at the Government's expense furnish to the Government all reasonable assistance" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_228_71 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.228-71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.228-71», "a", some 0⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "insert clause Aircraft Flight Risks", refs := [⟨UsLaw.Cfr.T48.«s1828.311-270», "a", some 0⟩], quote := "As prescribed in 1828.311-270(a), insert the following clause:" },
+        { kind := .prohibition, who := "Contractor", what := "be relieved of flight aircraft liability or third-person reimbursement", exc := ["flight crew members previously approved in writing"], scope := "clause (a)", quote := "the Contractor shall not: (1) Be relieved of liability" },
+        { kind := .definition, who := "aircraft", what := "aircraft furnished under contract including attached Government property", exc := ["otherwise specifically provided in the Schedule"], scope := "clause (b)(1)", quote := "“aircraft” includes any aircraft, whether furnished" },
+        { kind := .definition, who := "flight", what := "flight demonstration, test, or other flight in contract performance", scope := "clause (b)(2)", quote := "“Flight” includes any flight demonstration, flight test," },
+        { kind := .definition, who := "flight crew members", what := "pilot, copilot, and assigned flight engineer and navigator", exc := ["otherwise specifically provided in the Schedule"], scope := "clause (b)(3)", quote := "“Flight crew members” means the pilot, copilot," },
+        { kind := .right, who := "Contractor", what := "receive equitable adjustment in cost, schedule, and fee", cond := ["damage exceeds $100,000 or 20 percent estimated cost and Contractor not liable"], amt := "$100,000", scope := "clause (c)(1)", quote := "an equitable adjustment for any resulting repair, restoration, or replacement" },
+        { kind := .duty, who := "contracting officer", what := "consider Contractor fault materially contributing to damage when adjusting fee", scope := "clause (c)(2)", quote := "any fault of the Contractor, its employees, or any subcontractor that materially contributed to the damage, loss, or destruction shall be taken into consideration." }] }],
+    worded := [some 0] }
+
+noncomputable def c_s1852_228_75 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.228-75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.228-75», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "insert clause Minimum Insurance Coverage", refs := [⟨UsLaw.Cfr.T48.«s1828.372», "", none⟩], quote := "As prescribed in 1828.372, insert the following clause:" },
+        { kind := .duty, who := "Contractor", what := "obtain and maintain required insurance coverage for contract performance", quote := "The Contractor shall obtain and maintain insurance coverage" },
+        { kind := .duty, who := "Contractor", what := "maintain workers' compensation and at least $100,000 employer's liability", exc := ["exclusive or monopolistic state funds prohibit private carrier"], amt := "$100,000", scope := "clause (a)", quote := "The employer's liability coverage shall be at least $100,000," },
+        { kind := .duty, who := "Contractor", what := "maintain comprehensive general liability insurance of at least $500,000", amt := "$500,000", scope := "clause (b)", quote := "Comprehensive general (bodily injury) liability insurance of at least $500,000" },
+        { kind := .duty, who := "Contractor", what := "maintain motor vehicle liability insurance meeting specified coverage minimums", amt := "$200,000 per person; $500,000 per occurrence; $20,000 property damage", scope := "clause (c)", quote := "Motor vehicle liability insurance written on the comprehensive form" },
+        { kind := .duty, who := "Contractor", what := "include required subrogation waiver provision in liability policies", scope := "clause (d)", quote := "Comprehensive general and motor vehicle liability policies shall contain a provision" },
+        { kind := .duty, who := "Contractor", what := "maintain specified aircraft public and passenger liability insurance", cond := ["aircraft used in performing contract"], amt := "$200,000 per person; $500,000 per occurrence; $200,000 property damage", scope := "clause (e)", quote := "When aircraft are used in connection with performing the contract, aircraft public and passenger liability insurance" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_228_76 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.228-76»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.228-76», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert ISS cross-waiver liability clause", refs := [⟨UsLaw.Cfr.T48.«s1828.371», "c", some 2⟩, ⟨UsLaw.Cfr.T48.«s1828.371», "d", some 3⟩], quote := "insert the following clause: Cross-waiver of liability" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_228_78 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.228-78»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.228-78», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert science or space exploration cross-waiver liability clause", refs := [⟨UsLaw.Cfr.T48.«s1828.371», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s1828.371», "d", some 3⟩], quote := "insert the following clause: Cross-waiver of Liability" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_228_80 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.228-80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.228-80», "", none⟩, rules := [{ kind := .duty, who := "offeror", what := "represent partial or total tort immunity in offer", cond := ["immune as State agency or charitable institution"], refs := [⟨UsLaw.Cfr.T48.«s1828.311-270», "b", some 1⟩], quote := "offeror will include in its offer a representation" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_228_81 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.228-81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.228-81», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert insurance partial immunity from tort liability clause", refs := [⟨UsLaw.Cfr.T48.«s1828.311-270», "c", some 2⟩], quote := "insert the following clause: Insurance—Partial Immunity" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_228_82 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.228-82»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.228-82», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert insurance total immunity from tort liability clause", refs := [⟨UsLaw.Cfr.T48.«s1828.311-270», "d", some 3⟩], quote := "insert the following clause: Insurance—Total Immunity" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_231_70 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.231-70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.231-70», "", none⟩, rules := [{ kind := .right, who := "contractor", what := "receive reimbursement for precontract costs within specified limit", refs := [⟨UsLaw.Cfr.T48.«s1831.205-70», "", none⟩], quote := "contractor shall be entitled to reimbursement for" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_232_70 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.232-70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.232-70», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "make specified modifications to FAR 52.232-12", refs := [⟨UsLaw.Cfr.T48.«s1832.412-70», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.232-12», "", none⟩], quote := "make the following modifications: NASA Modification of" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_232_77 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.232-77»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.232-77», "", none⟩, rules := [{ kind := .power, who := "Contracting officers", what := "revise clause paragraphs (a), (b), and (g)", scope := "appropriate cases", quote := "Contracting officers are authorized, in appropriate cases" },
+        { kind := .power, who := "Contracting officers", what := "vary 60-day period from 30 to 90 days", amt := "30 to 90 days", quote := "The 60-day period may be varied" },
+        { kind := .power, who := "Contracting officers", what := "vary 75 percent from 75 to 85 percent", amt := "75 to 85 percent", quote := "and the 75 percent from 75" },
+        { kind := .duty, who := "The Contractor", what := "perform work up to reasonable judgment approximation of funds allotted", quote := "Contractor agrees to perform or have performed" },
+        { kind := .exemption, who := "The Contractor", what := "continue performance beyond point approximating allotted funds", quote := "Contractor is not obligated to continue performance" },
+        { kind := .exemption, who := "The Government", what := "pay or reimburse more than amount allotted to contract", quote := "Government is not obligated in any event" },
+        { kind := .duty, who := "the Contractor", what := "notify the Contracting Officer in writing", cond := ["allotted funds considered inadequate to cover work to date"], when := "within next 60 days", refs := [⟨UsLaw.Cfr.T48.«s1852.232-77», "", none⟩], quote := "Contractor shall notify the Contracting Officer in" },
+        { kind := .duty, who := "the notice", what := "state estimated date and estimated amount of additional funds", refs := [⟨UsLaw.Cfr.T48.«s1852.232-77», "", none⟩], quote := "notice shall state the estimated date when" },
+        { kind := .duty, who := "The Contractor", what := "advise Contracting Officer in writing of estimated additional funds", when := "60 days in advance of specified date", refs := [⟨UsLaw.Cfr.T48.«s1852.232-77», "", none⟩], quote := "Contractor shall, 60 days in advance of" },
+        { kind := .duty, who := "the Contracting Officer", what := "terminate contract on specified or requested date", cond := ["additional funds not allotted after notification", "Contractor requests in writing"], refs := [⟨UsLaw.Cfr.T48.«s1852.232-77», "", none⟩], quote := "Contracting Officer shall, upon the Contractor's" },
+        { kind := .duty, who := "the parties", what := "agree on applicable period of contract performance", when := "additional funds are allotted from time to time", refs := [⟨UsLaw.Cfr.T48.«s1852.232-77», "", none⟩], quote := "parties shall agree on the applicable period" },
+        { kind := .right, who := "the Contractor", what := "equitable adjustment in prices or delivery time or both", cond := ["costs incurred or delayed solely by failure to allot", "additional funds allotted"], quote := "equitable adjustment shall be made in the" },
+        { kind := .permission, who := "The Government", what := "allot additional funds for this contract", quote := "Government may at any time before termination" },
+        { kind := .effect, who := "Limitation of Funds clause", what := "become inoperative upon allotment of funds for total price", refs := [⟨UsLaw.Cfr.T48.«s1852.232-77», "", none⟩], quote := "clause shall become inoperative upon the allotment" },
+        { kind := .effect, who := "Government termination rights", what := "unaffected under Termination for Convenience clause", quote := "Nothing in this clause shall affect the" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_232_79 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.232-79»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.232-79», "", none⟩, rules := [{ kind := .effect, who := "on-site preparatory work costs", what := "prorated over all CPM network or Progress Chart activities", quote := "Costs associated with on-site preparatory work (start-up" },
+        { kind := .prohibition, who := "the Government", what := "make separate payment for on-site preparatory costs", quote := "Separate payment for on-site preparatory costs will" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_232_80 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.232-80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.232-80», "", none⟩, rules := [{ kind := .definition, who := "designated payment office", what := "NASA Shared Services Center (NSSC)", quote := "designated payment office is the NASA Shared" },
+        { kind := .duty, who := "the Contractor", what := "submit vouchers and invoices using NSSC Vendor Payment website", exc := ["classified vouchers"], refs := [⟨UsLaw.Cfr.T48.«s1852.232-80», "", none⟩], quote := "Contractor shall submit all vouchers and invoices" },
+        { kind := .duty, who := "the Contractor", what := "include FAR 32.905(b) items supported by back-up documentation", refs := [⟨UsLaw.Cfr.T48.«s1852.232-80», "", none⟩], quote := "shall include the items delineated in FAR" },
+        { kind := .permission, who := "The Contractor", what := "submit a non-electronic voucher/invoice", cond := ["electronic submission unduly burdensome", "or contract allows non-electronic submission"], refs := [⟨UsLaw.Cfr.T48.«s1852.232-80», "", none⟩], quote := "Contractor may submit a non-electronic voucher/invoice" },
+        { kind := .duty, who := "The NSSC Payment Office", what := "notify contractor of apparent error within seven calendar days", when := "within seven calendar days of receipt", quote := "NSSC Payment Office will notify the contractor" },
+        { kind := .duty, who := "the Contractor", what := "meet requirements of appropriate payment clauses in contract", quote := "Contractor shall meet the requirements of the" },
+        { kind := .duty, who := "the Contractor", what := "submit separate payment request for withheld amount before payment", cond := ["amounts are withheld from payment under contract"], quote := "separate payment request for the amount withheld" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_232_81 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.232-81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.232-81», "", none⟩, rules := [{ kind := .effect, who := "total amount allotted to contract", what := "allocated for payment of cost exclusive of fee", quote := "total amount allotted by the Government to" },
+        { kind := .effect, who := "additional specified amount", what := "obligated under contract for payment of fee", quote := "additional amount of $____________ is obligated under" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_232_82 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.232-82»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.232-82», "", none⟩, rules := [{ kind := .duty, who := "The Contractor", what := "request progress payments by submitting SF 1443 to CO", quote := "Contractor shall request progress payments in accordance" },
+        { kind := .definition, who := "designated billing office", what := "the Contracting Officer's office for Prompt Payment clause", quote := "Contracting Officer's office is the designated" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_233_70 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.233-70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.233-70», "", none⟩, rules := [{ kind := .permission, who := "bidders or offerors", what := "submit protest directly to Contracting Officer or request independent review", quote := "bidders or offerors may submit a protest" },
+        { kind := .duty, who := "Bidders or offerors", what := "specify whether submitting to Contracting Officer or requesting review", quote := "Bidders or offerors shall specify whether they" },
+        { kind := .duty, who := "bidders or offerors", what := "submit protest or review request to designated address", refs := [⟨UsLaw.Cfr.T48.«s1852.233-70», "", none⟩], quote := "Protests to the Contracting Officer shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_234_1 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.234-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.234-1», "", none⟩, rules := [{ kind := .duty, who := "The offeror", what := "provide documentation that proposed EVMS complies with ANSI/EIA-748", quote := "offeror shall provide documentation that its proposed" },
+        { kind := .duty, who := "the offeror", what := "submit comprehensive EVMS compliance plan to Government for approval", cond := ["proposed system does not meet paragraph (a) requirements"], refs := [⟨UsLaw.Cfr.T48.«s1852.234-1», "", none⟩], quote := "offeror shall submit its comprehensive plan for" },
+        { kind := .duty, who := "The offeror", what := "provide information and assistance required by Contracting Officer", quote := "offeror shall provide information and assistance as" },
+        { kind := .duty, who := "The Government", what := "review offeror's EVMS implementation plan prior to contract award", quote := "Government will review the offeror's EVMS" },
+        { kind := .duty, who := "The offeror", what := "identify in offer major subcontractors planned for EVMS application", quote := "offeror shall identify in its offer the" },
+        { kind := .duty, who := "the offeror and NASA", what := "agree on subcontractors or subcontracted effort subject to EVMS", when := "prior to contract award", quote := "offeror and NASA shall agree on the" },
+        { kind := .duty, who := "The offeror", what := "incorporate subcontractor compliance evaluation factors into plan", refs := [⟨UsLaw.Cfr.T48.«s1852.234-1», "", none⟩], quote := "offeror shall incorporate its compliance evaluation factors" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_234_2 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.234-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.234-2», "", none⟩, rules := [{ kind := .duty, who := "the Contractor", what := "use compliant EVMS and EVM procedures in contract performance", quote := "Contractor shall use— (1) An Earned" },
+        { kind := .duty, who := "the Contractor", what := "apply system and implement approved compliance plan timely", cond := ["EVMS not determined compliant at award"], quote := "Contractor shall apply the system to the" },
+        { kind := .power, who := "the Contracting Officer", what := "take remedial action including fee reduction", cond := ["Contractor fails to follow implementation schedule or correct deficiencies"], refs := [⟨UsLaw.Cfr.T48.«s1852.234-2», "", none⟩], quote := "Contracting Officer may take remedial action, that" },
+        { kind := .duty, who := "The Government", what := "conduct Integrated Baseline Reviews as early as practicable", quote := "Government will conduct Integrated Baseline Reviews (IBRs)." },
+        { kind := .duty, who := "the Contractor", what := "obtain Cognizant Federal Agency approval before implementing EVMS changes", exc := ["waiver is granted by Cognizant Federal Agency"], refs := [⟨UsLaw.Cfr.T48.«s1852.234-2», "", none⟩], quote := "Contractor proposed EVMS changes require approval of" },
+        { kind := .duty, who := "the Contractor", what := "disclose EVMS changes at least 14 days prior to implementation", cond := ["advance approval requirements waived by Cognizant Federal Agency"], when := "at least 14 calendar days prior", refs := [⟨UsLaw.Cfr.T48.«s1852.234-2», "", none⟩], quote := "Contractor shall disclose EVMS changes to the" },
+        { kind := .duty, who := "The Contractor", what := "provide access to all pertinent records and data", quote := "Contractor agrees to provide access to all" },
+        { kind := .duty, who := "The Contractor", what := "ensure identified subcontractors comply with EVMS clause requirements", refs := [⟨UsLaw.Cfr.T48.«s1852.234-2», "", none⟩], quote := "Contractor shall be responsible for ensuring that" },
+        { kind := .duty, who := "the contractor", what := "submit request for approval to begin implementation of OTB/OTS", cond := ["contractor identifies need to deviate from agreed baseline"], refs := [⟨UsLaw.Cfr.T48.«s1852.234-2», "", none⟩], quote := "contractor shall submit to the Contracting Officer" },
+        { kind := .effect, who := "Government failure to respond within 30 days", what := "constitutes approval of deviation request", when := "after 30 calendar days from receipt", refs := [⟨UsLaw.Cfr.T48.«s1852.234-2», "", none⟩], quote := "Failure of the Government to respond within" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852_235_70 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s1852.235-70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s1852.235-70», "", none⟩, rules := [{ kind := .permission, who := "The Contractor", what := "register with and avail itself of CASI services", quote := "Contractor should register with and avail itself" },
+        { kind := .exemption, who := "CASI and NASA", what := "search for or change format of unavailable information", quote := "neither CASI nor NASA is obligated to" },
+        { kind := .prohibition, who := "The Contractor", what := "claim equitable adjustment for failure to furnish information", quote := "failure to furnish information shall not entitle" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s1845_7101_3, c_s1845_7101_4, c_s1845_7101_5, c_s1846_102, c_s1846_370, c_s1846_470, c_s1846_670_1, c_s1846_670_2, c_s1846_670_3, c_s1846_670_4, c_s1846_670_5, c_s1846_671, c_s1846_672_1, c_s1846_672_2, c_s1846_672_3, c_s1846_672_4, c_s1846_672_5, c_s1846_672_6, c_s1846_673, c_s1846_674, c_s1846_7000, c_s1846_7001, c_s1846_7002, c_s1846_7003, c_s1847_305_70, c_s1847_7001, c_s1850_102_2, c_s1850_103_570, c_s1850_103_670, c_s1850_104_2, c_s1850_104_3, c_s1850_104_370, c_s1850_104_4, c_s1851_205, c_s1852_000, c_s1852_203_70, c_s1852_203_71, c_s1852_204_75, c_s1852_204_76, c_s1852_208_81, c_s1852_209_71, c_s1852_211_70, c_s1852_213_70, c_s1852_213_71, c_s1852_214_70, c_s1852_214_71, c_s1852_214_72, c_s1852_215_77, c_s1852_215_78, c_s1852_215_79, c_s1852_215_81, c_s1852_215_84, c_s1852_215_85, c_s1852_216_72, c_s1852_216_73, c_s1852_216_74, c_s1852_216_75, c_s1852_216_76, c_s1852_216_77, c_s1852_216_78, c_s1852_216_80, c_s1852_216_81, c_s1852_216_83, c_s1852_216_84, c_s1852_216_85, c_s1852_216_88, c_s1852_216_89, c_s1852_216_90, c_s1852_217_71, c_s1852_217_72, c_s1852_219_11, c_s1852_219_18, c_s1852_219_73, c_s1852_219_75, c_s1852_219_77, c_s1852_219_79, c_s1852_219_80, c_s1852_219_81, c_s1852_219_82, c_s1852_219_83, c_s1852_219_84, c_s1852_219_85, c_s1852_223_70, c_s1852_223_71, c_s1852_223_72, c_s1852_223_73, c_s1852_223_74, c_s1852_223_75, c_s1852_223_76, c_s1852_225_70, c_s1852_225_8, c_s1852_227_11, c_s1852_227_14, c_s1852_227_19, c_s1852_227_70, c_s1852_227_71, c_s1852_227_72, c_s1852_227_84, c_s1852_227_85, c_s1852_227_86, c_s1852_227_88, c_s1852_228_70, c_s1852_228_71, c_s1852_228_75, c_s1852_228_76, c_s1852_228_78, c_s1852_228_80, c_s1852_228_81, c_s1852_228_82, c_s1852_231_70, c_s1852_232_70, c_s1852_232_77, c_s1852_232_79, c_s1852_232_80, c_s1852_232_81, c_s1852_232_82, c_s1852_233_70, c_s1852_234_1, c_s1852_234_2, c_s1852_235_70]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s46_101, c_s46_102, c_s46_103, c_s46_104, c_s46_105, c_s46_201, c_s46_202, c_s46_202_1, c_s46_202_2, c_s46_202_3, c_s46_202_4, c_s46_203, c_s46_301, c_s46_302, c_s46_303, c_s46_304, c_s46_305, c_s46_306, c_s46_307, c_s46_308, c_s46_309, c_s46_311, c_s46_312, c_s46_313, c_s46_314, c_s46_315, c_s46_316, c_s46_317, c_s46_401, c_s46_402, c_s46_403, c_s46_404, c_s46_405, c_s46_406, c_s46_407, c_s46_408, c_s46_501, c_s46_502, c_s46_503, c_s46_504, c_s46_505, c_s46_601, c_s46_702, c_s46_703, c_s46_704, c_s46_705, c_s46_706, c_s46_707, c_s46_708, c_s46_709, c_s46_710, c_s46_800, c_s46_801, c_s46_802, c_s46_803, c_s46_805, c_s47_000, c_s47_001, c_s47_002, c_s47_101, c_s47_102].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s47_103_1, c_s47_103_2, c_s47_104, c_s47_104_1, c_s47_104_2, c_s47_104_3, c_s47_104_4, c_s47_104_5, c_s47_105, c_s47_200, c_s47_201, c_s47_202, c_s47_204, c_s47_205, c_s47_206, c_s47_207, c_s47_207_1, c_s47_207_10, c_s47_207_11, c_s47_207_2, c_s47_207_3, c_s47_207_4, c_s47_207_5, c_s47_207_6, c_s47_207_7, c_s47_207_8, c_s47_207_9, c_s47_208_1, c_s47_208_2, c_s47_300, c_s47_301, c_s47_301_1, c_s47_301_2, c_s47_301_3, c_s47_302, c_s47_303, c_s47_303_1, c_s47_303_10, c_s47_303_11, c_s47_303_12, c_s47_303_13, c_s47_303_14, c_s47_303_15, c_s47_303_16, c_s47_303_17, c_s47_303_2, c_s47_303_3, c_s47_303_4, c_s47_303_5, c_s47_303_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s47_303_7, c_s47_303_8, c_s47_303_9, c_s47_304_1, c_s47_304_2, c_s47_304_3, c_s47_304_4, c_s47_304_5, c_s47_305].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1845_7101_3, c_s1845_7101_4, c_s1845_7101_5, c_s1846_102, c_s1846_370, c_s1846_470, c_s1846_670_1, c_s1846_670_2, c_s1846_670_3, c_s1846_670_4, c_s1846_670_5, c_s1846_671, c_s1846_672_1, c_s1846_672_2, c_s1846_672_3, c_s1846_672_4, c_s1846_672_5, c_s1846_672_6, c_s1846_673, c_s1846_674, c_s1846_7000, c_s1846_7001, c_s1846_7002, c_s1846_7003, c_s1847_305_70, c_s1847_7001, c_s1850_102_2, c_s1850_103_570, c_s1850_103_670, c_s1850_104_2, c_s1850_104_3, c_s1850_104_370, c_s1850_104_4, c_s1851_205, c_s1852_000, c_s1852_203_70, c_s1852_203_71, c_s1852_204_75, c_s1852_204_76, c_s1852_208_81, c_s1852_209_71, c_s1852_211_70, c_s1852_213_70, c_s1852_213_71, c_s1852_214_70, c_s1852_214_71, c_s1852_214_72, c_s1852_215_77, c_s1852_215_78, c_s1852_215_79, c_s1852_215_81, c_s1852_215_84, c_s1852_215_85, c_s1852_216_72, c_s1852_216_73, c_s1852_216_74, c_s1852_216_75, c_s1852_216_76, c_s1852_216_77, c_s1852_216_78, c_s1852_216_80, c_s1852_216_81, c_s1852_216_83, c_s1852_216_84, c_s1852_216_85, c_s1852_216_88, c_s1852_216_89, c_s1852_216_90, c_s1852_217_71, c_s1852_217_72, c_s1852_219_11, c_s1852_219_18, c_s1852_219_73, c_s1852_219_75, c_s1852_219_77, c_s1852_219_79, c_s1852_219_80, c_s1852_219_81, c_s1852_219_82, c_s1852_219_83, c_s1852_219_84, c_s1852_219_85, c_s1852_223_70, c_s1852_223_71, c_s1852_223_72, c_s1852_223_73, c_s1852_223_74, c_s1852_223_75, c_s1852_223_76, c_s1852_225_70, c_s1852_225_8, c_s1852_227_11, c_s1852_227_14, c_s1852_227_19, c_s1852_227_70, c_s1852_227_71, c_s1852_227_72, c_s1852_227_84, c_s1852_227_85, c_s1852_227_86, c_s1852_227_88, c_s1852_228_70, c_s1852_228_71, c_s1852_228_75, c_s1852_228_76, c_s1852_228_78, c_s1852_228_80, c_s1852_228_81, c_s1852_228_82, c_s1852_231_70, c_s1852_232_70, c_s1852_232_77, c_s1852_232_79, c_s1852_232_80, c_s1852_232_81, c_s1852_232_82, c_s1852_233_70, c_s1852_234_1, c_s1852_234_2, c_s1852_235_70].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T48.N79

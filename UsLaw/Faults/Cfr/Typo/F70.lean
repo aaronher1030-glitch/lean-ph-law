@@ -1,14 +1,10 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T40.S17
-import UsLaw.Cfr.T40.S18
-import UsLaw.Cfr.T40.S19
-import UsLaw.Cfr.T40.S20
-import UsLaw.Cfr.T40.S21
-import UsLaw.Cfr.T40.S22
-import UsLaw.Cfr.T40.S24
-import UsLaw.Cfr.T40.S30
-import UsLaw.Cfr.T40.S31
-import UsLaw.Cfr.T40.S70
+import UsLaw.Cfr.T40.S49
+import UsLaw.Cfr.T40.S50
+import UsLaw.Cfr.T40.S51
+import UsLaw.Cfr.T40.S52
+import UsLaw.Cfr.T40.S53
+import UsLaw.Cfr.T40.S54
 
 namespace UsLaw.Faults.Cfr.Typo.F70
 open UsLaw
@@ -39,8 +35,8 @@ noncomputable def f_64e5108dc7e2 : Fault := { id := "64e5108dc7e2", kind := .typ
 noncomputable def f_53bb52e20cbd : Fault := { id := "53bb52e20cbd", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s61.242-3», "g/2", some 13⟩, words := "after eack leak is detected.", evidence := .reading "after eack leak is detected." "'eack' is a typographical error for 'each'.", note := "'eack' is a typographical error for 'each'." }
 /-- /us/cfr/t40/s61.247/b/2/i: '§ 61.242-7(b) of § 61.243-2' is a typo for 'or', as those are two separate sections. -/
 noncomputable def f_65fd83badfd6 : Fault := { id := "65fd83badfd6", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s61.247», "b/2/i", some 14⟩, words := "§ 61.242-7(b) of § 61.243-2", evidence := .reading "§ 61.242-7(b) of § 61.243-2" "'§ 61.242-7(b) of § 61.243-2' is a typo for 'or', as those are two separate sections.", note := "'§ 61.242-7(b) of § 61.243-2' is a typo for 'or', as those are two separate sections." }
-/-- /us/cfr/t40/s61.32/h/i: 'statutory source' is a typographical error for 'stationary source', the term used throughout the section. -/
-noncomputable def f_48869661c221 : Fault := { id := "48869661c221", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s61.32», "h/i", some 10⟩, words := "statutory source for which", evidence := .reading "statutory source for which" "'statutory source' is a typographical error for 'stationary source', the term used throughout the section.", note := "'statutory source' is a typographical error for 'stationary source', the term used throughout the section." }
+/-- /us/cfr/t40/s61.32/b/1/iii/h/i: 'statutory source' is a typographical error for 'stationary source', the term used throughout the section. -/
+noncomputable def f_48869661c221 : Fault := { id := "48869661c221", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/iii/h/i", some 14⟩, words := "statutory source for which", evidence := .reading "statutory source for which" "'statutory source' is a typographical error for 'stationary source', the term used throughout the section.", note := "'statutory source' is a typographical error for 'stationary source', the term used throughout the section." }
 /-- /us/cfr/t40/s61.346/a/1/i/A: 'detactable' is a misspelling of 'detectable'. -/
 noncomputable def f_41af057cdffb : Fault := { id := "41af057cdffb", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s61.346», "a/1/i/A", some 3⟩, words := "no detactable emissions as indicated", evidence := .reading "no detactable emissions as indicated" "'detactable' is a misspelling of 'detectable'.", note := "'detactable' is a misspelling of 'detectable'." }
 /-- /us/cfr/t40/s61.349/a/2/i/C: Missing space turns 'is used' into 'issued'. -/
@@ -59,8 +55,8 @@ noncomputable def f_3fbec4597842 : Fault := { id := "3fbec4597842", kind := .typ
 noncomputable def f_cc56de9f377e : Fault := { id := "cc56de9f377e", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s61.61», "p", some 15⟩, words := "Vinyl chloride purification incudes any part", evidence := .reading "Vinyl chloride purification incudes any part" "Typographical error 'incudes' instead of 'includes'.", note := "Typographical error 'incudes' instead of 'includes'." }
 /-- /us/cfr/t40/s61.64/b: Paragraph (b) contains the typo 'requiremention' instead of 'requirement in'. -/
 noncomputable def f_e928b0f8055e : Fault := { id := "e928b0f8055e", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s61.64», "b", some 4⟩, words := "met the requiremention § 61.65(b)(6)(i)", evidence := .reading "met the requiremention § 61.65(b)(6)(i)" "Paragraph (b) contains the typo 'requiremention' instead of 'requirement in'.", note := "Paragraph (b) contains the typo 'requiremention' instead of 'requirement in'." }
-/-- /us/cfr/t40/s61.65/ii: Misspells 'vinyl' as 'vinly' in 'equipment in vinly chloride service'. -/
-noncomputable def f_0bfd007648bc : Fault := { id := "0bfd007648bc", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s61.65», "ii", some 5⟩, words := "manually vented from equipment in vinly", evidence := .reading "manually vented from equipment in vinly" "Misspells 'vinyl' as 'vinly' in 'equipment in vinly chloride service'.", note := "Misspells 'vinyl' as 'vinly' in 'equipment in vinly chloride service'." }
+/-- /us/cfr/t40/s61.65/b/3/ii: Misspells 'vinyl' as 'vinly' in 'equipment in vinly chloride service'. -/
+noncomputable def f_0bfd007648bc : Fault := { id := "0bfd007648bc", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s61.65», "b/3/ii", some 8⟩, words := "manually vented from equipment in vinly", evidence := .reading "manually vented from equipment in vinly" "Misspells 'vinyl' as 'vinly' in 'equipment in vinly chloride service'.", note := "Misspells 'vinyl' as 'vinly' in 'equipment in vinly chloride service'." }
 /-- /us/cfr/t40/s61.67/g/1/iii: Typographical error 'more that' instead of 'more than'. -/
 noncomputable def f_67635f876a52 : Fault := { id := "67635f876a52", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s61.67», "g/1/iii", some 12⟩, words := "containing more that 10 percent oxygen", evidence := .reading "containing more that 10 percent oxygen" "Typographical error 'more that' instead of 'more than'.", note := "Typographical error 'more that' instead of 'more than'." }
 /-- /us/cfr/t40/s61.70/c/1: In the sequence '(b)(I)(ii), (b)(2), (b)(5)', capital 'I' is a typographical error for the digit '1'. -/
@@ -142,7 +138,7 @@ noncomputable def f_846fb0255d03 : Fault := { id := "846fb0255d03", kind := .typ
 /-- /us/cfr/t40/s63.10010/d: Typo 'Table 1 of 2' instead of 'Table 1 or 2', as used in paragraph (c). -/
 noncomputable def f_0a45dc0c6b65 : Fault := { id := "0a45dc0c6b65", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s63.10010», "d", some 27⟩, words := "Table 1 of 2 to this", evidence := .reading "Table 1 of 2 to this" "Typo 'Table 1 of 2' instead of 'Table 1 or 2', as used in paragraph (c).", note := "Typo 'Table 1 of 2' instead of 'Table 1 or 2', as used in paragraph (c)." }
 /-- /us/cfr/t40/s63.10010/j/2: The text erroneously refers to 'section (j)(4) of this section' instead of 'paragraph (j)(4) of this section'. -/
-noncomputable def f_6d11ae4faa86 : Fault := { id := "6d11ae4faa86", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s63.10010», "j/2", some 55⟩, words := "section (j)(4) of this section.", evidence := .reading "section (j)(4) of this section." "The text erroneously refers to 'section (j)(4) of this section' instead of 'paragraph (j)(4) of this section'.", note := "The text erroneously refers to 'section (j)(4) of this section' instead of 'paragraph (j)(4) of this section'." }
+noncomputable def f_6d11ae4faa86 : Fault := { id := "6d11ae4faa86", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s63.10010», "j/2", some 59⟩, words := "section (j)(4) of this section.", evidence := .reading "section (j)(4) of this section." "The text erroneously refers to 'section (j)(4) of this section' instead of 'paragraph (j)(4) of this section'.", note := "The text erroneously refers to 'section (j)(4) of this section' instead of 'paragraph (j)(4) of this section'." }
 /-- /us/cfr/t40/s63.10023/b/2/i/C: An extraneous 'y' appears before 'x = the three run average milliamp output'. -/
 noncomputable def f_1598a493d579 : Fault := { id := "1598a493d579", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s63.10023», "b/2/i/C", some 11⟩, words := "y x = the three run", evidence := .reading "y x = the three run" "An extraneous 'y' appears before 'x = the three run average milliamp output'.", note := "An extraneous 'y' appears before 'x = the three run average milliamp output'." }
 /-- /us/cfr/t40/s63.10041/b/2: The parenthetical '(see definition of “test method” in § 63.2.' is missing its closing parenthesis. -/
@@ -161,8 +157,8 @@ noncomputable def f_f73d147c98ce : Fault := { id := "f73d147c98ce", kind := .typ
 noncomputable def f_2a287ea74e2e : Fault := { id := "2a287ea74e2e", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s63.1030», "c/2", some 4⟩, words := "calendar days after the pressure to confirm", evidence := .reading "calendar days after the pressure to confirm" "The word 'release' is omitted after 'pressure' in 'five calendar days after the pressure to confirm'.", note := "The word 'release' is omitted after 'pressure' in 'five calendar days after the pressure to confirm'." }
 /-- /us/cfr/t40/s63.104/f/3/iv/D/2: Text reads 'the day the of the current monitoring event', containing an extraneous 'the'. -/
 noncomputable def f_f96cfde6b292 : Fault := { id := "f96cfde6b292", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s63.104», "f/3/iv/D/2", some 68⟩, words := "ending at midnight of the day the of the current monitoring", evidence := .reading "ending at midnight of the day the of the current monitoring" "Text reads 'the day the of the current monitoring event', containing an extraneous 'the'.", note := "Text reads 'the day the of the current monitoring event', containing an extraneous 'the'." }
-/-- /us/cfr/t40/s63.1063/ii/C/c: The sentence allowing up to two 30-day extensions is duplicated verbatim back-to-back. -/
-noncomputable def f_3bf9b15f6d4e : Fault := { id := "3bf9b15f6d4e", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s63.1063», "ii/C/c", some 18⟩, words := "If the vessel cannot be emptied within 45 days, the owner or operator may utilize up to two extensions of up to 30 additional days each. If the vessel cannot be emptied within 45 days, the owner or operator may utilize up to two extensions of up to 30 additional days each.", evidence := .reading "If the vessel cannot be emptied within 45 days, the owner or operator may utilize up to two extensions of up to 30 additional days each. If the vessel cannot be emptied within 45 days, the owner or operator may utilize up to two extensions of up to 30 additional days each." "The sentence allowing up to two 30-day extensions is duplicated verbatim back-to-back.", note := "The sentence allowing up to two 30-day extensions is duplicated verbatim back-to-back." }
+/-- /us/cfr/t40/s63.1063/c: The sentence allowing up to two 30-day extensions is duplicated verbatim back-to-back. -/
+noncomputable def f_3bf9b15f6d4e : Fault := { id := "3bf9b15f6d4e", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s63.1063», "c", some 29⟩, words := "If the vessel cannot be emptied within 45 days, the owner or operator may utilize up to two extensions of up to 30 additional days each. If the vessel cannot be emptied within 45 days, the owner or operator may utilize up to two extensions of up to 30 additional days each.", evidence := .reading "If the vessel cannot be emptied within 45 days, the owner or operator may utilize up to two extensions of up to 30 additional days each. If the vessel cannot be emptied within 45 days, the owner or operator may utilize up to two extensions of up to 30 additional days each." "The sentence allowing up to two 30-day extensions is duplicated verbatim back-to-back.", note := "The sentence allowing up to two 30-day extensions is duplicated verbatim back-to-back." }
 /-- /us/cfr/t40/s63.10681/b: Missing definite article 'the' in 'achieve compliance with opacity limit'. -/
 noncomputable def f_24f0dc0f8655 : Fault := { id := "24f0dc0f8655", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s63.10681», "b", some 1⟩, words := "achieve compliance with opacity limit", evidence := .reading "achieve compliance with opacity limit" "Missing definite article 'the' in 'achieve compliance with opacity limit'.", note := "Missing definite article 'the' in 'achieve compliance with opacity limit'." }
 /-- /us/cfr/t40/s63.10685/b/1/ii/D: There is an unmatched closing parenthesis after 'of this section)'. -/
@@ -208,7 +204,7 @@ noncomputable def f_04b7861d9037 : Fault := { id := "04b7861d9037", kind := .typ
 /-- /us/cfr/t40/s63.11094/a/2/ix: Typo '5-minue' instead of '5-minute'. -/
 noncomputable def f_f0c60c3d5824 : Fault := { id := "f0c60c3d5824", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s63.11094», "a/2/ix", some 11⟩, words := "on a 5-minue rolling average basis", evidence := .reading "on a 5-minue rolling average basis" "Typo '5-minue' instead of '5-minute'.", note := "Typo '5-minue' instead of '5-minute'." }
 /-- /us/cfr/t40/s63.1110/e/5: The preposition 'of' or 'in' is missing between 'requirements' and '§ 63.1103(e)(5)'. -/
-noncomputable def f_676db577324f : Fault := { id := "676db577324f", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s63.1110», "e/5", some 47⟩, words := "requirements § 63.1103(e)(5)", evidence := .reading "requirements § 63.1103(e)(5)" "The preposition 'of' or 'in' is missing between 'requirements' and '§ 63.1103(e)(5)'.", note := "The preposition 'of' or 'in' is missing between 'requirements' and '§ 63.1103(e)(5)'." }
+noncomputable def f_676db577324f : Fault := { id := "676db577324f", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s63.1110», "e/5", some 51⟩, words := "requirements § 63.1103(e)(5)", evidence := .reading "requirements § 63.1103(e)(5)" "The preposition 'of' or 'in' is missing between 'requirements' and '§ 63.1103(e)(5)'.", note := "The preposition 'of' or 'in' is missing between 'requirements' and '§ 63.1103(e)(5)'." }
 /-- /us/cfr/t40/s63.11145/b/1: 'emissions imitation' is a clear typo for 'emissions limitation'. -/
 noncomputable def f_867c42207cce : Fault := { id := "867c42207cce", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s63.11145», "b/1", some 2⟩, words := "emissions imitation", evidence := .reading "emissions imitation" "'emissions imitation' is a clear typo for 'emissions limitation'.", note := "'emissions imitation' is a clear typo for 'emissions limitation'." }
 /-- /us/cfr/t40/s63.11149/c/1: Paragraph (c)(1) reads 'paragraph (c)(2) this section', omitting the word 'of'. -/

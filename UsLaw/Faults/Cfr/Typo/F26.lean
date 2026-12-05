@@ -1,13 +1,13 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T22.S0
-import UsLaw.Cfr.T22.S1
-import UsLaw.Cfr.T22.S2
-import UsLaw.Cfr.T22.S8
+import UsLaw.Cfr.T22.S10
+import UsLaw.Cfr.T22.S11
+import UsLaw.Cfr.T22.S9
+import UsLaw.Cfr.T23.A0
 import UsLaw.Cfr.T23.S0
 import UsLaw.Cfr.T23.S1
 import UsLaw.Cfr.T23.S2
 import UsLaw.Cfr.T23.S3
-import UsLaw.Cfr.T24.S11
+import UsLaw.Cfr.T24.A0
 
 namespace UsLaw.Faults.Cfr.Typo.F26
 open UsLaw
@@ -17,9 +17,9 @@ noncomputable def f_764ddd14feb0 : Fault := { id := "764ddd14feb0", kind := .typ
 /-- /us/cfr/t22/s706.31/f/3: 'tDFC' is a clear typo for 'topic' from a find-and-replace of 'OPIC' with 'DFC'. -/
 noncomputable def f_066fdb3d4af7 : Fault := { id := "066fdb3d4af7", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s706.31», "f/3", some 10⟩, words := "public on the tDFC.", evidence := .reading "public on the tDFC." "'tDFC' is a clear typo for 'topic' from a find-and-replace of 'OPIC' with 'DFC'.", note := "'tDFC' is a clear typo for 'topic' from a find-and-replace of 'OPIC' with 'DFC'." }
 /-- /us/cfr/t22/s706.33/f: 'nondislosure' is a misspelling of 'nondisclosure'. -/
-noncomputable def f_5e11e8fdaf75 : Fault := { id := "5e11e8fdaf75", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s706.33», "f", some 19⟩, words := "grounds for nondislosure in deciding", evidence := .reading "grounds for nondislosure in deciding" "'nondislosure' is a misspelling of 'nondisclosure'.", note := "'nondislosure' is a misspelling of 'nondisclosure'." }
+noncomputable def f_5e11e8fdaf75 : Fault := { id := "5e11e8fdaf75", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s706.33», "f", some 21⟩, words := "grounds for nondislosure in deciding", evidence := .reading "grounds for nondislosure in deciding" "'nondislosure' is a misspelling of 'nondisclosure'.", note := "'nondislosure' is a misspelling of 'nondisclosure'." }
 /-- /us/cfr/t22/s706.33/g: Noun 'disclosure' is mistakenly used instead of the verb 'disclose' in 'decides to disclosure information'. -/
-noncomputable def f_994d0f6fb57e : Fault := { id := "994d0f6fb57e", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s706.33», "g", some 20⟩, words := "decides to disclosure information over", evidence := .reading "decides to disclosure information over" "Noun 'disclosure' is mistakenly used instead of the verb 'disclose' in 'decides to disclosure information'.", note := "Noun 'disclosure' is mistakenly used instead of the verb 'disclose' in 'decides to disclosure information'." }
+noncomputable def f_994d0f6fb57e : Fault := { id := "994d0f6fb57e", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s706.33», "g", some 22⟩, words := "decides to disclosure information over", evidence := .reading "decides to disclosure information over" "Noun 'disclosure' is mistakenly used instead of the verb 'disclose' in 'decides to disclosure information'.", note := "Noun 'disclosure' is mistakenly used instead of the verb 'disclose' in 'decides to disclosure information'." }
 /-- /us/cfr/t22/s707.12/d: Singular subject 'System of records' is paired with plural verb 'mean' instead of 'means'. -/
 noncomputable def f_c9cb127dc602 : Fault := { id := "c9cb127dc602", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s707.12», "d", some 3⟩, words := "System of records mean a group", evidence := .reading "System of records mean a group" "Singular subject 'System of records' is paired with plural verb 'mean' instead of 'means'.", note := "Singular subject 'System of records' is paired with plural verb 'mean' instead of 'means'." }
 /-- /us/cfr/t22/s71.10/a/3: Typo 'serviced' instead of 'services' in 'failure to provide the serviced'. -/
@@ -80,8 +80,8 @@ noncomputable def f_bfcfbe69225e : Fault := { id := "bfcfbe69225e", kind := .typ
 noncomputable def f_0223804920d0 : Fault := { id := "0223804920d0", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s92.70», "a", some 0⟩, words := "connection wtih foreign documents", evidence := .reading "connection wtih foreign documents" "Typographical error: 'wtih' should be 'with'.", note := "Typographical error: 'wtih' should be 'with'." }
 /-- /us/cfr/t22/s92.70/a: Missing closing parenthesis after the parenthetical citation '(18 U.S.C. 3495(b)'. -/
 noncomputable def f_9366a37cc879 : Fault := { id := "9366a37cc879", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s92.70», "a", some 0⟩, words := "court (18 U.S.C. 3495(b) that", evidence := .reading "court (18 U.S.C. 3495(b) that" "Missing closing parenthesis after the parenthetical citation '(18 U.S.C. 3495(b)'.", note := "Missing closing parenthesis after the parenthetical citation '(18 U.S.C. 3495(b)'." }
-/-- /us/cfr/t22/s92.72: Missing auxiliary verb (such as 'must' or 'shall') before 'authenticate', leaving the requirement's force unstated. -/
-noncomputable def f_05e75797ff27 : Fault := { id := "05e75797ff27", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s92.72», "", none⟩, words := "an officer of the Foreign Service authenticate", evidence := .reading "an officer of the Foreign Service authenticate" "Missing auxiliary verb (such as 'must' or 'shall') before 'authenticate', leaving the requirement's force unstated.", note := "Missing auxiliary verb (such as 'must' or 'shall') before 'authenticate', leaving the requirement's force unstated." }
+/-- /us/cfr/t22/s92.72/c/1: Missing auxiliary verb (such as 'must' or 'shall') before 'authenticate', leaving the requirement's force unstated. -/
+noncomputable def f_05e75797ff27 : Fault := { id := "05e75797ff27", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s92.72», "c/1", some 6⟩, words := "an officer of the Foreign Service authenticate", evidence := .reading "an officer of the Foreign Service authenticate" "Missing auxiliary verb (such as 'must' or 'shall') before 'authenticate', leaving the requirement's force unstated.", note := "Missing auxiliary verb (such as 'must' or 'shall') before 'authenticate', leaving the requirement's force unstated." }
 /-- /us/cfr/t22/s92.93: Typographical error: 'ben' should be 'been'. -/
 noncomputable def f_0e194dd72a6f : Fault := { id := "0e194dd72a6f", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s92.93», "", none⟩, words := "legal process has ben served", evidence := .reading "legal process has ben served" "Typographical error: 'ben' should be 'been'.", note := "Typographical error: 'ben' should be 'been'." }
 /-- /us/cfr/t22/s9a.6/a: "on e understanding" is a clear typo for "on the understanding". -/
@@ -114,8 +114,8 @@ noncomputable def f_c17fe50183c8 : Fault := { id := "c17fe50183c8", kind := .typ
 noncomputable def f_3a1b32454d67 : Fault := { id := "3a1b32454d67", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s1300.24», "d/2/ii", some 10⟩, words := "Establishes a fine for a violation", evidence := .reading "Establishes a fine for a violation" "\"The State statute shall— ... Establishes\" is ungrammatical; should be \"Establish\".", note := "\"The State statute shall— ... Establishes\" is ungrammatical; should be \"Establish\"." }
 /-- /us/cfr/t23/s230.113/f/4: "perriod" is a misspelling of "period". -/
 noncomputable def f_a2e06f413590 : Fault := { id := "a2e06f413590", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s230.113», "f/4", some 14⟩, words := "a definite perriod of contract", evidence := .reading "a definite perriod of contract" "\"perriod\" is a misspelling of \"period\".", note := "\"perriod\" is a misspelling of \"period\"." }
-/-- /us/cfr/t23/s230.409/ii/xi: "acheive" is a misspelling of "achieve". -/
-noncomputable def f_36d4e0e0cee3 : Fault := { id := "36d4e0e0cee3", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s230.409», "ii/xi", some 54⟩, words := "acheive this goal", evidence := .reading "acheive this goal" "\"acheive\" is a misspelling of \"achieve\".", note := "\"acheive\" is a misspelling of \"achieve\"." }
+/-- /us/cfr/t23/s230.409/v/xi: "acheive" is a misspelling of "achieve". -/
+noncomputable def f_36d4e0e0cee3 : Fault := { id := "36d4e0e0cee3", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s230.409», "v/xi", some 58⟩, words := "acheive this goal", evidence := .reading "acheive this goal" "\"acheive\" is a misspelling of \"achieve\".", note := "\"acheive\" is a misspelling of \"achieve\"." }
 /-- /us/cfr/t23/s230.415/b: "in hometown an imposed plan areas" is a clear typo for "and" (or "or"). -/
 noncomputable def f_3d44b2a88862 : Fault := { id := "3d44b2a88862", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s230.415», "b", some 1⟩, words := "in hometown an imposed plan areas", evidence := .reading "in hometown an imposed plan areas" "\"in hometown an imposed plan areas\" is a clear typo for \"and\" (or \"or\").", note := "\"in hometown an imposed plan areas\" is a clear typo for \"and\" (or \"or\")." }
 /-- /us/cfr/t23/s260.107/a: 'beginining' is a clear misspelling of 'beginning'. -/
@@ -124,10 +124,10 @@ noncomputable def f_3d324aa86c87 : Fault := { id := "3d324aa86c87", kind := .typ
 noncomputable def f_9535df1a57c8 : Fault := { id := "9535df1a57c8", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s260.107», "b", some 1⟩, words := "prior to beginining advanced", evidence := .reading "prior to beginining advanced" "\"beginining\" is a clear misspelling of \"beginning\".", note := "\"beginining\" is a clear misspelling of \"beginning\"." }
 /-- /us/cfr/t23/s490.103/f/4: "in manner that mutually agreed" omits "a" and "is". -/
 noncomputable def f_11000cc825c7 : Fault := { id := "11000cc825c7", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s490.103», "f/4", some 33⟩, words := "in manner that mutually agreed", evidence := .reading "in manner that mutually agreed" "\"in manner that mutually agreed\" omits \"a\" and \"is\".", note := "\"in manner that mutually agreed\" omits \"a\" and \"is\"." }
-/-- /us/cfr/t23/s490.109/ii/ii: The word 'to' is duplicated in 'will take to to achieve'. -/
-noncomputable def f_a35258f20847 : Fault := { id := "a35258f20847", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s490.109», "ii/ii", some 23⟩, words := "will take to to achieve Non-Interstate", evidence := .reading "will take to to achieve Non-Interstate" "The word 'to' is duplicated in 'will take to to achieve'.", note := "The word 'to' is duplicated in 'will take to to achieve'." }
-/-- /us/cfr/t23/s490.109/ii/iii: The word 'to' is duplicated in 'will take to to achieve'. -/
-noncomputable def f_0bcc37a51e9f : Fault := { id := "0bcc37a51e9f", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s490.109», "ii/iii", some 24⟩, words := "will take to to achieve NHS bridge", evidence := .reading "will take to to achieve NHS bridge" "The word 'to' is duplicated in 'will take to to achieve'.", note := "The word 'to' is duplicated in 'will take to to achieve'." }
+/-- /us/cfr/t23/s490.109/e/5/ii: The word 'to' is duplicated in 'will take to to achieve'. -/
+noncomputable def f_a35258f20847 : Fault := { id := "a35258f20847", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s490.109», "e/5/ii", some 31⟩, words := "will take to to achieve Non-Interstate", evidence := .reading "will take to to achieve Non-Interstate" "The word 'to' is duplicated in 'will take to to achieve'.", note := "The word 'to' is duplicated in 'will take to to achieve'." }
+/-- /us/cfr/t23/s490.109/f/1/iii: The word 'to' is duplicated in 'will take to to achieve'. -/
+noncomputable def f_0bcc37a51e9f : Fault := { id := "0bcc37a51e9f", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s490.109», "f/1/iii", some 36⟩, words := "will take to to achieve NHS bridge", evidence := .reading "will take to to achieve NHS bridge" "The word 'to' is duplicated in 'will take to to achieve'.", note := "The word 'to' is duplicated in 'will take to to achieve'." }
 /-- /us/cfr/t23/s490.309/b/2/iii: Missing verb 'are' (or 'where' instead of 'with') in 'where posted speed limits of less than 40 MPH'. -/
 noncomputable def f_d3b5afe45e89 : Fault := { id := "d3b5afe45e89", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/iii", some 32⟩, words := "mainline highways where posted speed limits of", evidence := .reading "mainline highways where posted speed limits of" "Missing verb 'are' (or 'where' instead of 'with') in 'where posted speed limits of less than 40 MPH'.", note := "Missing verb 'are' (or 'where' instead of 'with') in 'where posted speed limits of less than 40 MPH'." }
 /-- /us/cfr/t23/s490.309/b/3/iii: Doubled predicate 'is permitted as described in ... may be used' is ungrammatical. -/
@@ -198,8 +198,8 @@ noncomputable def f_7f2857e3906a : Fault := { id := "7f2857e3906a", kind := .typ
 noncomputable def f_03983fe3eaca : Fault := { id := "03983fe3eaca", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s771.113», "d", some 9⟩, words := "prohibition in paragraph (a)(1) of this section do not apply", evidence := .reading "prohibition in paragraph (a)(1) of this section do not apply" "Singular subject 'prohibition' disagrees with plural verb 'do' ('does' is required).", note := "Singular subject 'prohibition' disagrees with plural verb 'do' ('does' is required)." }
 /-- /us/cfr/t23/s772.11/c/2/vii/B: "perrmitted" is a clear typographical error for "permitted". -/
 noncomputable def f_08df47ddba95 : Fault := { id := "08df47ddba95", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s772.11», "c/2/vii/B", some 15⟩, words := "determined to be perrmitted, then", evidence := .reading "determined to be perrmitted, then" "\"perrmitted\" is a clear typographical error for \"permitted\".", note := "\"perrmitted\" is a clear typographical error for \"permitted\"." }
-/-- /us/cfr/t23/s772.13/ii: The word 'agancy' is a clear typographical error for 'agency'. -/
-noncomputable def f_cb0fa6f4b519 : Fault := { id := "cb0fa6f4b519", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s772.13», "ii", some 7⟩, words := "highway agancy must use", evidence := .reading "highway agancy must use" "The word 'agancy' is a clear typographical error for 'agency'.", note := "The word 'agancy' is a clear typographical error for 'agency'." }
+/-- /us/cfr/t23/s772.13/d/1/ii: The word 'agancy' is a clear typographical error for 'agency'. -/
+noncomputable def f_cb0fa6f4b519 : Fault := { id := "cb0fa6f4b519", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s772.13», "d/1/ii", some 8⟩, words := "highway agancy must use", evidence := .reading "highway agancy must use" "The word 'agancy' is a clear typographical error for 'agency'.", note := "The word 'agancy' is a clear typographical error for 'agency'." }
 /-- /us/cfr/t23/s772.3: 23 U.S.C. 109 uses lettered subsections; '109(1)' is a clear typographical error for '109(i)'. -/
 noncomputable def f_711fd2f10d32 : Fault := { id := "711fd2f10d32", kind := .typo, site := ⟨UsLaw.Cfr.T23.«s772.3», "", none⟩, words := "23 U.S.C. 109(1)", evidence := .reading "23 U.S.C. 109(1)" "23 U.S.C. 109 uses lettered subsections; '109(1)' is a clear typographical error for '109(i)'.", note := "23 U.S.C. 109 uses lettered subsections; '109(1)' is a clear typographical error for '109(i)'." }
 /-- /us/cfr/t23/s777.7: Uses 'affects' instead of the noun 'effects'. -/

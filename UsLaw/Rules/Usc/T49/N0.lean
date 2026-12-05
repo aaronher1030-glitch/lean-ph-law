@@ -1,10 +1,9 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T18.S2
-import UsLaw.Usc.T20.S1
+import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T20.S0
 import UsLaw.Usc.T23.S0
 import UsLaw.Usc.T26.S0
-import UsLaw.Usc.T28.S1
+import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T41.S0
 import UsLaw.Usc.T46.S0
@@ -15,7 +14,7 @@ import UsLaw.Usc.T49.S3
 import UsLaw.Usc.T49.S4
 import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
-import UsLaw.Usc.T7.S0
+import UsLaw.Usc.T7.S9
 
 namespace UsLaw.Rules.Usc.T49.N0
 open UsLaw
@@ -294,7 +293,7 @@ noncomputable def c_s10502 : Coverage :=
         { kind := .duty, who := "the Board", what := "publish reasons in the Federal Register", cond := ["Board decides not to begin revocation proceeding"], quote := "shall be published in the Federal Register" },
         { kind := .duty, who := "the Board", what := "complete proceeding begun under this subsection", when := "within 9 months after it is begun", quote := "shall be completed within 9 months after it is" }] },
       { loc := ⟨UsLaw.Usc.T49.«s10502», "e", some 8⟩, rules := [{ kind := .prohibition, who := "exemption order", what := "relieve rail carrier from contractual liability obligations", refs := [⟨UsLaw.Usc.T49.«s11706», "", none⟩], quote := "shall operate to relieve any rail carrier" },
-        { kind := .permission, who := "rail carrier", what := "offer alternative contractual liability terms", refs := [⟨UsLaw.Usc.T49.«s11706», "", none⟩], quote := "Nothing in this subsection or [ref] shall prevent" },
+        { kind := .permission, who := "rail carrier", what := "offer alternative contractual liability terms", refs := [⟨UsLaw.Usc.T49.«s11706», "", none⟩], quote := "Nothing in this subsection or section 11706 of this title shall prevent" },
         { kind := .prohibition, who := "the Board", what := "require specific level of rates or services", refs := [⟨UsLaw.Usc.T49.«s11706», "", none⟩], quote := "nor give the Board the authority" }] },
       { loc := ⟨UsLaw.Usc.T49.«s10502», "f", some 9⟩, rules := [{ kind := .permission, who := "the Board", what := "exempt continuous intermodal movement rail transportation", quote := "may exercise its authority under this section to exempt" }] },
       { loc := ⟨UsLaw.Usc.T49.«s10502», "g", some 10⟩, rules := [{ kind := .prohibition, who := "the Board", what := "relieve rail carrier of employee protection obligations", quote := "may not exercise its authority under this section" }] }],
@@ -2718,6 +2717,123 @@ noncomputable def c_s11704 : Coverage :=
         { kind := .duty, who := "district court", what := "tax and collect attorney fee as costs of action", refs := [⟨UsLaw.Usc.T49.«s11704», "d/1", some 6⟩], quote := "district court shall tax and collect that" }] }],
     worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
 
+noncomputable def c_s11705 : Coverage :=
+  { sec := UsLaw.Usc.T49.«s11705»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T49.«s11705», "a", some 0⟩, rules := [{ kind := .duty, who := "rail carrier", what := "begin civil action to recover transportation charges", when := "within 3 years after accrual", quote := "must begin a civil action to recover" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11705», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "begin civil action to recover overcharges", when := "within 3 years after accrual", quote := "must begin a civil action to recover" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11705», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "file complaint with Board to recover damages", when := "within 2 years after accrual", quote := "must file a complaint with the Board" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11705», "d", some 3⟩, rules := [{ kind := .effect, who := "limitation period under b", what := "extended for 6 months from notice of disallowance", cond := ["written claim given within limitation period"], quote := "extended for 6 months from the time" },
+        { kind := .effect, who := "limitation periods under b and c", what := "extended 90 days from action or collection", cond := ["action begun or collection made within appropriate period"], quote := "extended for 90 days from the" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11705», "e", some 4⟩, rules := [{ kind := .duty, who := "person", what := "begin civil action to enforce Board order", when := "within 1 year after order payment date", quote := "must begin a civil action to enforce" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11705», "f", some 5⟩, rules := [{ kind := .effect, who := "section", what := "applies to transportation for United States Government", quote := "applies to transportation for the United States" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11705», "f/1", some 6⟩, rules := [{ kind := .effect, who := "time limitations under section", what := "extended 3 years from payment date", cond := ["latest of dates in f"], quote := "extended, as related to transportation for" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11705», "f/2", some 7⟩, rules := [{ kind := .effect, who := "time limitations under section", what := "extended 3 years from refund date", cond := ["latest of dates in f"], quote := "subsequent refund for overpayment of that" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11705», "f/3", some 8⟩, rules := [{ kind := .effect, who := "time limitations under section", what := "extended 3 years from deduction date", cond := ["latest of dates in f"], quote := "deduction made under section 3726 of title 31, whichever is" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11705», "g", some 9⟩, rules := [{ kind := .effect, who := "claim related to property shipment", what := "accrues on delivery or tender of delivery", quote := "accrues under this section on delivery or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s11706 : Coverage :=
+  { sec := UsLaw.Usc.T49.«s11706»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "a", some 0⟩, rules := [{ kind := .duty, who := "rail carrier", what := "issue receipt or bill of lading for property", quote := "shall issue a receipt or bill of" },
+        { kind := .effect, who := "rail carrier and delivering carrier", what := "liable to person entitled under receipt or lading", quote := "are liable to the person entitled" },
+        { kind := .effect, who := "rail carrier liability", what := "not affected by failure to issue receipt", quote := "Failure to issue a receipt or bill" },
+        { kind := .definition, who := "delivering rail carrier", what := "rail carrier performing line-haul transportation nearest destination", exc := ["providing only switching service at destination"], quote := "deemed to be the rail carrier performing" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "a/1", some 1⟩, rules := [{ kind := .effect, who := "imposed liability", what := "actual loss or injury caused by receiving carrier", quote := "the receiving rail carrier;" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "a/2", some 2⟩, rules := [{ kind := .effect, who := "imposed liability", what := "actual loss or injury caused by delivering carrier", quote := "the delivering rail carrier; or" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "a/3", some 3⟩, rules := [{ kind := .effect, who := "imposed liability", what := "actual loss or injury caused by connecting carrier", quote := "another rail carrier over whose line" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "b", some 4⟩, rules := [{ kind := .right, who := "issuing or delivering rail carrier", what := "recover paid amount and reasonable defense expenses", refs := [⟨UsLaw.Usc.T49.«s11706», "a", some 0⟩], quote := "entitled to recover from the rail carrier" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "c/1", some 6⟩, rules := [{ kind := .prohibition, who := "rail carrier", what := "limit or exempt from subsection a liability", exc := ["provided in subsection c"], refs := [⟨UsLaw.Usc.T49.«s11706», "a", some 0⟩], quote := "may not limit or be exempt from" },
+        { kind := .effect, who := "liability limitation or agreement in violation", what := "void", quote := "in violation of this section is void" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "c/2", some 7⟩, rules := [{ kind := .permission, who := "rail carrier of passengers", what := "limit baggage liability under passenger rate", quote := "may limit its liability under its passenger" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "c/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "c/3/A", some 9⟩, rules := [{ kind := .permission, who := "rail carrier", what := "establish rates limiting liability to value declared or agreed", quote := "liability of the rail carrier for such" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "c/3/B", some 10⟩, rules := [{ kind := .permission, who := "rail carrier", what := "establish rates deducting specified amounts from claim by agreement", quote := "specified amounts are deducted, pursuant to a" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "d/1", some 12⟩, rules := [{ kind := .permission, who := "plaintiff", what := "bring civil action in US district or State court", quote := "may be brought in a district court" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "d/2/A", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "d/2/A/i", some 15⟩, rules := [{ kind := .procedure, who := "plaintiff", what := "bring action against originating carrier in origin district", quote := "against the originating rail carrier, in the" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "d/2/A/ii", some 16⟩, rules := [{ kind := .procedure, who := "plaintiff", what := "bring action against delivering carrier in specified districts", quote := "against the delivering rail carrier, in the" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "d/2/A/iii", some 17⟩, rules := [{ kind := .procedure, who := "plaintiff", what := "bring action against causing carrier where loss occurred", quote := "against the carrier alleged to have caused" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "d/2/B", some 18⟩, rules := [{ kind := .definition, who := "judicial district", what := "US judicial district or State court geographic area", quote := "“judicial district” means (i) in the" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "e", some 19⟩, rules := [{ kind := .prohibition, who := "rail carrier", what := "provide claim period under 9 months or suit under 2 years", quote := "may not provide by rule, contract" },
+        { kind := .procedure, who := "claimant", what := "compute period from written notice of disallowance", quote := "computed from the date the carrier gives" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "e/1", some 20⟩, rules := [{ kind := .effect, who := "compromise offer", what := "not a disallowance without written statement and reasons", quote := "an offer of compromise shall not constitute" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11706», "e/2", some 21⟩, rules := [{ kind := .effect, who := "insurer communications", what := "not a disallowance without written statement, reasons, authority", quote := "communications received from a carrier’s insurer shall" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s11707 : Coverage :=
+  { sec := UsLaw.Usc.T49.«s11707»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T49.«s11707», "a/1", some 1⟩, rules := [{ kind := .effect, who := "violating and receiving rail carriers", what := "jointly and severally liable for hauling rate", cond := ["carrier diverts or delivers property in violation"], quote := "both of those rail carriers are jointly" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11707», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "rail carrier", what := "not liable under paragraph 1", cond := ["diverting or delivering pursuant to Board order"], refs := [⟨UsLaw.Usc.T49.«s11707», "a/1", some 1⟩], quote := "is not liable under paragraph (1)" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11707», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "receiving rail carrier", what := "not liable under subsection a", cond := ["showing lack of notice before transporting"], refs := [⟨UsLaw.Usc.T49.«s11707», "a/1", some 1⟩], quote := "not liable under this subsection if it" },
+        { kind := .effect, who := "receiving rail carrier", what := "bears burden of proving lack of notice", quote := "burden of proving lack of notice is" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11707», "b", some 4⟩, rules := [{ kind := .duty, who := "court", what := "award reasonable attorney fee to plaintiff against defendant", quote := "court shall award a reasonable attorney’s fee" },
+        { kind := .duty, who := "court", what := "tax and collect fee as part of costs", quote := "shall tax and collect that fee as" }] }],
+    worded := [some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s11708 : Coverage :=
+  { sec := UsLaw.Usc.T49.«s11708»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "promulgate regulations establishing voluntary binding arbitration process", when := "within 1 year of enactment", quote := "the Board shall promulgate regulations to" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "b/1/A", some 3⟩, rules := [{ kind := .effect, who := "arbitration process", what := "applies to rates, demurrage, accessorial charges, misrouting, mishandling", quote := "rates, demurrage, accessorial charges, misrouting, or" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "b/1/B", some 4⟩, rules := [{ kind := .effect, who := "arbitration process", what := "applies to published rules and practices for transportation", quote := "a carrier’s published rules and practices" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "b/2/A", some 6⟩, rules := [{ kind := .exemption, who := "dispute to obtain, deny, stay, or revoke license or exemption", what := "arbitration process does not apply", quote := "to obtain the grant, denial, stay" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "b/2/B", some 7⟩, rules := [{ kind := .exemption, who := "dispute to prescribe rules of industry-wide applicability", what := "arbitration process does not apply", quote := "to prescribe for the future any conduct" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "b/2/C", some 8⟩, rules := [{ kind := .exemption, who := "dispute to enforce labor protective condition", what := "arbitration process does not apply", quote := "to enforce a labor protective condition; or" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "b/2/D", some 9⟩, rules := [{ kind := .exemption, who := "dispute solely between rail carriers", what := "arbitration process does not apply", quote := "that are solely between 2 or" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "b/3", some 10⟩, rules := [{ kind := .effect, who := "arbitration process", what := "does not prevent parties from seeking private arbitration", quote := "shall not prevent parties from independently" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "c/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "c/1/A", some 13⟩, rules := [{ kind := .power, who := "Board", what := "make arbitration process available only to relevant parties", quote := "may make the voluntary and binding" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "c/1/B", some 14⟩, rules := [{ kind := .power, who := "Board", what := "condition arbitration on written consent and complaint or rulemaking", quote := "may make the voluntary and binding arbitration" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "c/1/B/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "c/1/B/ii/I", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "c/1/B/ii/II", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "c/1/C", some 19⟩, rules := [{ kind := .power, who := "Board", what := "limit rate arbitration to cases of market dominance", refs := [⟨UsLaw.Usc.T49.«s10707», "", none⟩], quote := "may make the voluntary and binding arbitration" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "c/1/D", some 20⟩, rules := [{ kind := .power, who := "Board", what := "initiate arbitration within 40 days of complaint or procedures", quote := "may initiate the voluntary and binding" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "c/2", some 21⟩, rules := [{ kind := .effect, who := "Board", what := "precluded from separately reviewing covered complaint upon initiation", quote := "Initiation of the voluntary and binding arbitration" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "c/3", some 22⟩, rules := [{ kind := .duty, who := "arbitrator or panel", what := "consider Board maximum rate methodologies and differential pricing", refs := [⟨UsLaw.Usc.T49.«s10704», "a/2", some 2⟩], quote := "shall consider the Board’s methodologies for" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "d", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "d/1", some 24⟩, rules := [{ kind := .effect, who := "arbitral decision", what := "must be consistent with rail regulation economics", quote := "shall be consistent with sound principles" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "d/2", some 25⟩, rules := [{ kind := .effect, who := "arbitral decision", what := "must be in writing", quote := "shall be in writing;" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "d/3", some 26⟩, rules := [{ kind := .effect, who := "arbitral decision", what := "must contain findings of fact and conclusions", quote := "shall contain findings of fact and" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "d/4", some 27⟩, rules := [{ kind := .effect, who := "arbitral decision", what := "binding upon parties", quote := "shall be binding upon the parties;" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "d/5", some 28⟩, rules := [{ kind := .effect, who := "arbitral decision", what := "no precedential effect in other arbitration dispute", quote := "shall not have any precedential effect" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "e", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "e/1", some 30⟩, rules := [{ kind := .procedure, who := "parties", what := "select arbitrator or panel within 14 days of initiation", quote := "selected not later than 14 days" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "e/2", some 31⟩, rules := [{ kind := .procedure, who := "arbitrator or panel", what := "complete evidentiary process within 90 days", exc := ["extension requested and granted"], quote := "completed not later than 90 days" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "e/2/A", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "e/2/B", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "e/3", some 34⟩, rules := [{ kind := .procedure, who := "arbitrator or panel", what := "issue decision within 30 days of record close", quote := "shall issue a decision not later than" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "e/4", some 35⟩, rules := [{ kind := .power, who := "Board", what := "extend timelines upon agreement of all parties", refs := [⟨UsLaw.Usc.T49.«s11708», "e", some 29⟩], quote := "may extend any of the timelines" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "f", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "f/1", some 37⟩, rules := [{ kind := .procedure, who := "arbitrator or panel", what := "selected from Board-maintained roster of private sector experts", exc := ["otherwise agreed by all parties"], quote := "shall be conducted by an arbitrator" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "f/2", some 38⟩, rules := [{ kind := .duty, who := "arbitrators", what := "perform duties with diligence, good faith, impartiality, independence", quote := "shall perform their duties with diligence" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "f/3", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "f/3/A", some 40⟩, rules := [{ kind := .procedure, who := "parties", what := "select arbitrator by alternately striking names from roster", cond := ["parties cannot mutually agree"], refs := [⟨UsLaw.Usc.T49.«s11708», "f/1", some 37⟩], quote := "alternately striking names from the roster" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "f/3/B", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "f/3/B/i", some 42⟩, rules := [{ kind := .permission, who := "parties", what := "mutually select 1 lead arbitrator from roster", quote := "may mutually select 1 arbitrator from" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "f/3/B/ii", some 43⟩, rules := [{ kind := .procedure, who := "parties", what := "select lead arbitrator by strike process if no agreement", refs := [⟨UsLaw.Usc.T49.«s11708», "f/3/A", some 40⟩], quote := "select a lead arbitrator using the" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "f/3/B/iii", some 44⟩, rules := [{ kind := .right, who := "each party", what := "select 1 additional arbitrator from roster", refs := [⟨UsLaw.Usc.T49.«s11708», "f/3/A", some 40⟩], quote := "each party to a dispute shall" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "f/4", some 45⟩, rules := [{ kind := .duty, who := "parties", what := "share Board and arbitrator costs equally and pay own legal", quote := "share the costs incurred by the" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "g", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "g/1", some 47⟩, rules := [{ kind := .power, who := "arbitrator or panel", what := "award payment of damages or rate prescriptive relief", refs := [⟨UsLaw.Usc.T49.«s11708», "g/2", some 48⟩, ⟨UsLaw.Usc.T49.«s11708», "g/3", some 49⟩], quote := "may award the payment of damages" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "g/2", some 48⟩, rules := [{ kind := .penalty, who := "arbitrator or panel", what := "damage award for practice disputes capped at $2,000,000", amt := "<= $2000000", quote := "may not exceed $2,000,000." }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "g/3", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "g/3/A", some 50⟩, rules := [{ kind := .penalty, who := "arbitrator or panel", what := "damage award for rate disputes capped at $25,000,000", amt := "<= $25000000", quote := "may not exceed $25,000,000." }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "g/3/B", some 51⟩, rules := [{ kind := .effect, who := "rate prescription", what := "limited to not longer than 5 years", quote := "limited to not longer than 5" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "h", some 52⟩, rules := [{ kind := .power, who := "Board", what := "review appealed decision on specified economic, discretion, statutory grounds", refs := [⟨UsLaw.Usc.T49.«s11708», "g", some 46⟩], quote := "Board may review the decision under" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "h/1", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "h/2", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "h/3", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11708», "h/4", some 56⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56] }
+
 noncomputable def c_s118 : Coverage :=
   { sec := UsLaw.Usc.T49.«s118»,
     items := [
@@ -2992,6 +3108,82 @@ noncomputable def c_s119 : Coverage :=
       { loc := ⟨UsLaw.Usc.T49.«s119», "q/3/B", some 183⟩, rules := [{ kind := .prohibition, who := "ARPA–I", what := "must not use funds for construction of new building or facility", when := "during 5-year period beginning November 15, 2021", refs := [⟨UsLaw.Usc.T49.«s119», "q/1", some 175⟩], quote := "none may be used for the construction" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 127, some 128, some 129, some 130, some 131, some 132, some 133, some 134, some 135, some 136, some 137, some 138, some 139, some 140, some 141, some 142, some 143, some 144, some 145, some 146, some 147, some 148, some 149, some 150, some 151, some 152, some 153, some 154, some 155, some 156, some 157, some 158, some 159, some 160, some 161, some 162, some 163, some 164, some 165, some 166, some 167, some 168, some 169, some 170, some 171, some 172, some 173, some 174, some 175, some 176, some 177, some 178, some 179, some 180, some 181, some 182, some 183] }
 
+noncomputable def c_s11901 : Coverage :=
+  { sec := UsLaw.Usc.T49.«s11901»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T49.«s11901», "a", some 0⟩, rules := [{ kind := .penalty, who := "rail carrier, officer, agent, or trustee", what := "liable for civil penalty up to $5,000 per violation", cond := ["knowingly violating part or Board order"], amt := "<= $5000", quote := "liable to the United States Government for" },
+        { kind := .effect, who := "civil penalty", what := "separate violation occurs each continuing day", quote := "separate violation occurs for each day" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11901», "b", some 1⟩, rules := [{ kind := .penalty, who := "rail carrier, receiver, or trustee", what := "liable for civil penalty of $500 plus $25 per day", cond := ["violating regulation or order under 11124"], amt := "$500 + $25/day", refs := [⟨UsLaw.Usc.T49.«s11124», "a/2", some 2⟩, ⟨UsLaw.Usc.T49.«s11124», "b", some 3⟩], quote := "penalty of $500 for each violation" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11901», "c", some 2⟩, rules := [{ kind := .penalty, who := "person", what := "liable for civil penalty up to $5,000", cond := ["knowingly permitting violation of 10901-10906"], amt := "<= $5000", refs := [⟨UsLaw.Usc.T49.«s10901», "", none⟩], quote := "penalty of not more than $5,000." }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11901», "d", some 3⟩, rules := [{ kind := .penalty, who := "rail carrier, receiver, or trustee", what := "liable for civil penalty of $100-$500 plus $50/day", cond := ["violating order under 11123 or 11124"], amt := "$100-$500 + $50/day", refs := [⟨UsLaw.Usc.T49.«s11123», "", none⟩, ⟨UsLaw.Usc.T49.«s11124», "a/1", some 1⟩], quote := "penalty of at least $100 but" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11901», "e/1", some 5⟩, rules := [{ kind := .penalty, who := "person", what := "liable for civil penalty of $500", cond := ["failing to prepare, preserve, or submit required record"], amt := "$500", quote := "penalty of $500 for each violation." }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11901», "e/2", some 6⟩, rules := [{ kind := .penalty, who := "rail carrier, lessor, receiver, or trustee", what := "liable for civil penalty of $100", amt := "$100", quote := "penalty of $100 for each violation." }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11901», "e/3", some 7⟩, rules := [{ kind := .penalty, who := "rail carrier, lessor, trustee, car supplier, agent", what := "liable for civil penalty of $100", cond := ["failing to make report or answer question truthfully"], amt := "$100", quote := "penalty of $100 for each violation." }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11901», "e/4", some 8⟩, rules := [{ kind := .effect, who := "violation under subsection e", what := "separate violation occurs each continuing day", refs := [⟨UsLaw.Usc.T49.«s11901», "e/1", some 5⟩, ⟨UsLaw.Usc.T49.«s11901», "e/2", some 6⟩, ⟨UsLaw.Usc.T49.«s11901», "e/3", some 7⟩], quote := "separate violation occurs for each day" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11901», "f", some 9⟩, rules := [{ kind := .procedure, who := "United States", what := "trial in district of principal operating office or railroad route", refs := [⟨UsLaw.Usc.T49.«s11901», "a", some 0⟩, ⟨UsLaw.Usc.T49.«s11901», "b", some 1⟩, ⟨UsLaw.Usc.T49.«s11901», "c", some 2⟩, ⟨UsLaw.Usc.T49.«s11901», "d", some 3⟩, ⟨UsLaw.Usc.T49.«s11901», "e/1", some 5⟩], quote := "Trial in a civil action under" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s11902 : Coverage :=
+  { sec := UsLaw.Usc.T49.«s11902»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T49.«s11902», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fined up to $1,000, imprisoned up to 2 years, or both", cond := ["giving thing of value to influence car movements"], amt := "<= $1000", quote := "shall be fined not more than" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11902», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11902», "b/1", some 2⟩, rules := [{ kind := .penalty, who := "rail carrier employee or agent", what := "fined up to $1,000, imprisoned up to 2 years, or both", cond := ["soliciting or receiving thing of value to be influenced"], amt := "<= $1000", quote := "shall be fined not more than $1,000, imprisoned" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11902», "b/2", some 3⟩, rules := [{ kind := .penalty, who := "rail carrier employee or agent", what := "fined up to $1,000, imprisoned up to 2 years, or both", cond := ["soliciting or receiving thing of value because of action"], amt := "<= $1000", quote := "because of the action of that" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s11903 : Coverage :=
+  { sec := UsLaw.Usc.T49.«s11903»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T49.«s11903», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11903», "1", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fined up to $5,000, imprisoned up to 2 years, or both", cond := ["knowingly making false entry in report or record"], amt := "<= $5000", quote := "fined not more than $5,000, imprisoned" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11903», "2", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "fined up to $5,000, imprisoned up to 2 years, or both", cond := ["knowingly destroying, mutilating, changing, or falsifying record"], amt := "<= $5000", quote := "destroys, mutilates, changes, or by" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11903», "3", some 2⟩, rules := [{ kind := .penalty, who := "person", what := "fined up to $5,000, imprisoned up to 2 years, or both", cond := ["knowingly omitting business-related facts and transactions from record"], amt := "<= $5000", quote := "does not enter business related facts" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11903», "4", some 3⟩, rules := [{ kind := .penalty, who := "person", what := "fined up to $5,000, imprisoned up to 2 years, or both", cond := ["knowingly making or preserving record in violation of orders"], amt := "<= $5000", quote := "makes, prepares, or preserves the record" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11903», "5", some 4⟩, rules := [{ kind := .penalty, who := "person", what := "fined up to $5,000, imprisoned up to 2 years, or both", cond := ["knowingly filing false report or record with Board"], amt := "<= $5000", quote := "files a false report or record" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s11904 : Coverage :=
+  { sec := UsLaw.Usc.T49.«s11904»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T49.«s11904», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11904», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "rail carrier, officer, agent, or authorized recipient", what := "fined up to $1,000", cond := ["knowingly disclosing subsection b information without consent"], amt := "<= $1000", quote := "information described in subsection (b) without" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11904», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "person", what := "fined up to $1,000", cond := ["soliciting or knowingly receiving subsection b information without consent"], amt := "<= $1000", quote := "person who solicits or knowingly receives," }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11904», "b", some 3⟩, rules := [{ kind := .definition, who := "information described in subsection a", what := "shipment property details or contract contents detrimental to shipper/consignee", refs := [⟨UsLaw.Usc.T49.«s11904», "a/1", some 1⟩, ⟨UsLaw.Usc.T49.«s11904», "a/2", some 2⟩], quote := "information referred to in subsection (a)" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11904», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T49.«s11904», "c/1", some 5⟩, rules := [{ kind := .exemption, who := "rail carrier", what := "disclosing information in response to court legal process", quote := "response to legal process issued under" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11904», "c/2", some 6⟩, rules := [{ kind := .exemption, who := "rail carrier", what := "giving information to government officer or employee", quote := "to an officer, employee, or agent" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11904», "c/3", some 7⟩, rules := [{ kind := .exemption, who := "rail carrier", what := "giving information to another carrier to adjust traffic accounts", quote := "to another rail carrier or its" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11904», "d", some 8⟩, rules := [{ kind := .penalty, who := "employee of Board", what := "fined up to $500, imprisoned up to 6 months, or both", cond := ["knowingly disclosing inspection information without direction"], amt := "<= $500", quote := "shall be fined not more than $500, imprisoned" }] },
+      { loc := ⟨UsLaw.Usc.T49.«s11904», "e", some 9⟩, rules := [{ kind := .penalty, who := "person", what := "fined not more than $50,000", cond := ["knowingly disclosing confidential data made available under ref"], amt := "<= $50000", quote := "shall be fined not more than $50,000." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s11905 : Coverage :=
+  { sec := UsLaw.Usc.T49.«s11905»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T49.«s11905», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined $100-$5,000, imprisoned up to 1 year, or both", cond := ["disobeying Board subpoena or requirement to testify or produce"], amt := "$100-$5000", quote := "fined at least $100 but not" }] }],
+    worded := [none] }
+
+noncomputable def c_s11906 : Coverage :=
+  { sec := UsLaw.Usc.T49.«s11906»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T49.«s11906», "", none⟩, rules := [{ kind := .penalty, who := "rail carrier, director, officer, trustee, or employee", what := "fined up to $5,000, imprisoned up to 2 years, or both", cond := ["willfully violating part or order without specific criminal penalty"], amt := "<= $5000", quote := "shall be fined not more than" },
+        { kind := .effect, who := "violation of part", what := "separate violation occurs each continuing day", quote := "separate violation occurs each day a" }] }],
+    worded := [none] }
+
+noncomputable def c_s11907 : Coverage :=
+  { sec := UsLaw.Usc.T49.«s11907»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T49.«s11907», "", none⟩, rules := [{ kind := .effect, who := "rail carrier corporation", what := "committed violation through act/omission of director, officer, employee", quote := "also a violation of this part" },
+        { kind := .effect, who := "rail carrier", what := "individual acts/omissions within scope are actions/omissions of carrier", quote := "considered to be the actions and" }] }],
+    worded := [none] }
+
+noncomputable def c_s11908 : Coverage :=
+  { sec := UsLaw.Usc.T49.«s11908»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T49.«s11908», "", none⟩, rules := [{ kind := .effect, who := "chapter criminal penalties", what := "exclusive criminal penalties for violations of this part", quote := "exclusive criminal penalties for violations of" }] }],
+    worded := [none] }
+
 noncomputable def c_s1301 : Coverage :=
   { sec := UsLaw.Usc.T49.«s1301»,
     items := [
@@ -3049,293 +3241,15 @@ noncomputable def c_s1303 : Coverage :=
       { loc := ⟨UsLaw.Usc.T49.«s1303», "d/2", some 22⟩, rules := [{ kind := .prohibition, who := "officer or agency of the United States", what := "require prior review or approval of Board congressional submissions", quote := "No officer or agency of the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
-noncomputable def c_s1304 : Coverage :=
-  { sec := UsLaw.Usc.T49.«s1304»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "a", some 0⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "annually transmit activity report to Congress", quote := "Board shall annually transmit to the" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "post quarterly report of rail rate review cases", refs := [⟨UsLaw.Usc.T49.«s1304», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T49.«s1304», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T49.«s1304», "b/1/C", some 5⟩, ⟨UsLaw.Usc.T49.«s1304», "b/1/D", some 6⟩, ⟨UsLaw.Usc.T49.«s1304», "b/1/E", some 7⟩, ⟨UsLaw.Usc.T49.«s1304», "b/1/F", some 8⟩, ⟨UsLaw.Usc.T49.«s1304», "b/1/G", some 9⟩, ⟨UsLaw.Usc.T49.«s1304», "b/2", some 10⟩], quote := "Board shall post a quarterly report" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "b/1/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "b/1/D", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "b/1/E", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "b/1/F", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "b/1/G", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "b/2", some 10⟩, rules := [{ kind := .procedure, who := "Surface Transportation Board", what := "post quarterly rail rate reports on public website", refs := [⟨UsLaw.Usc.T49.«s1304», "b/1", some 2⟩], quote := "posted on the Board’s public website" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "c/1", some 12⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "establish and maintain database of complaints received", quote := "Board shall establish and maintain a" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "c/2", some 13⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "post quarterly report of formal and informal service complaints", refs := [⟨UsLaw.Usc.T49.«s1304», "c/2/A", some 14⟩, ⟨UsLaw.Usc.T49.«s1304», "c/2/B", some 15⟩, ⟨UsLaw.Usc.T49.«s1304», "c/2/C", some 16⟩, ⟨UsLaw.Usc.T49.«s1304», "c/2/D", some 17⟩, ⟨UsLaw.Usc.T49.«s1304», "c/4", some 19⟩], quote := "Board shall post a quarterly report" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "c/2/A", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "c/2/B", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "c/2/C", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "c/2/D", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "c/3", some 18⟩, rules := [{ kind := .permission, who := "Surface Transportation Board", what := "identify complainant of informal complaint only upon written consent", refs := [⟨UsLaw.Usc.T49.«s1304», "c/2", some 13⟩], quote := "may identify a complainant that submitted" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1304», "c/4", some 19⟩, rules := [{ kind := .procedure, who := "Surface Transportation Board", what := "post quarterly complaints report on public website", refs := [⟨UsLaw.Usc.T49.«s1304», "c/2", some 13⟩], quote := "posted on the Board’s public website" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1305 : Coverage :=
-  { sec := UsLaw.Usc.T49.«s1305»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T49.«s1305», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1305», "1", some 0⟩, rules := [{ kind := .appropriation, who := "Surface Transportation Board", what := "activities of the Board", when := "fiscal year 2016", amt := "$33,000,000", quote := "$33,000,000 for fiscal year 2016" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1305», "2", some 1⟩, rules := [{ kind := .appropriation, who := "Surface Transportation Board", what := "activities of the Board", when := "fiscal year 2017", amt := "$35,000,000", quote := "$35,000,000 for fiscal year 2017" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1305», "3", some 2⟩, rules := [{ kind := .appropriation, who := "Surface Transportation Board", what := "activities of the Board", when := "fiscal year 2018", amt := "$35,500,000", quote := "$35,500,000 for fiscal year 2018" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1305», "4", some 3⟩, rules := [{ kind := .appropriation, who := "Surface Transportation Board", what := "activities of the Board", when := "fiscal year 2019", amt := "$35,500,000", quote := "$35,500,000 for fiscal year 2019" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1305», "5", some 4⟩, rules := [{ kind := .appropriation, who := "Surface Transportation Board", what := "activities of the Board", when := "fiscal year 2020", amt := "$36,000,000", quote := "$36,000,000 for fiscal year 2020" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1306 : Coverage :=
-  { sec := UsLaw.Usc.T49.«s1306»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T49.«s1306», "a", some 0⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "make written report of proceeding, furnish copies, and publish for public use", quote := "Board shall make a written report" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1306», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1306», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Surface Transportation Board", what := "include official designation, participant names, and votes in written statement", refs := [⟨UsLaw.Usc.T49.«s1306», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T49.«s1306», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T49.«s1306», "b/1/C", some 5⟩], quote := "written statement of that action (including" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1306», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1306», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1306», "b/1/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1306», "b/2", some 6⟩, rules := [{ kind := .right, who := "individual participating in taking official action", what := "express views in written statement of action; nonparticipation indicated", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T49.«s1306», "b/1", some 2⟩], quote := "individual participating in taking an official" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1321 : Coverage :=
-  { sec := UsLaw.Usc.T49.«s1321»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "a", some 0⟩, rules := [{ kind := .duty, who := "the Board", what := "carry out this chapter and subtitle IV", quote := "The Board shall carry out" },
-        { kind := .effect, who := "enumeration of a power", what := "does not exclude another power the Board may have", quote := "does not exclude another power" },
-        { kind := .power, who := "the Board", what := "prescribe regulations in carrying out this chapter and subtitle IV", quote := "The Board may prescribe regulations" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "b/1", some 2⟩, rules := [{ kind := .power, who := "the Board", what := "inquire into and report on management of covered carriers", refs := [⟨UsLaw.Usc.T49.«s1321», "b", some 1⟩], quote := "inquire into and report on" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "b/2", some 3⟩, rules := [{ kind := .power, who := "the Board", what := "inquire into and report on related management of affiliated persons", refs := [⟨UsLaw.Usc.T49.«s1321», "b", some 1⟩], quote := "inquire into and report on the management" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "b/3", some 4⟩, rules := [{ kind := .power, who := "the Board", what := "obtain information necessary to carry out subtitle IV", refs := [⟨UsLaw.Usc.T49.«s1321», "b", some 1⟩], quote := "obtain from those carriers and persons" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "b/4", some 5⟩, rules := [{ kind := .power, who := "the Board", what := "issue appropriate order without regard to 5 U.S.C. 551+", cond := ["necessary to prevent irreparable harm"], refs := [⟨UsLaw.Usc.T49.«s1321», "b", some 1⟩], quote := "issue an appropriate order without regard" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "c/1", some 7⟩, rules := [{ kind := .power, who := "the Board", what := "subpoena witnesses and records related to a Board proceeding", scope := "United States", quote := "subpoena witnesses and records related to" },
-        { kind := .power, who := "the Board or a party", what := "petition a court of the United States to enforce subpoena", cond := ["a witness disobeys a subpoena"], quote := "petition a court of the United" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "c/2", some 8⟩, rules := [{ kind := .power, who := "district courts of the United States", what := "enforce a subpoena issued under this section", quote := "jurisdiction to enforce a subpoena" },
-        { kind := .procedure, who := "district court", what := "conduct trial in district where proceeding is conducted", quote := "Trial is in the district" },
-        { kind := .power, who := "the court", what := "punish refusal to obey subpoena as contempt of court", quote := "punish a refusal to obey" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "d/1", some 10⟩, rules := [{ kind := .power, who := "the Board", what := "take witness testimony by deposition and order record production", quote := "take the testimony of a witness" },
-        { kind := .power, who := "a party", what := "take witness deposition and require record production", when := "after proceeding at issue on petition and answer", quote := "party to a proceeding pending before" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "d/2", some 11⟩, rules := [{ kind := .power, who := "the Board", what := "subpoena witness to be deposed or produce records", cond := ["witness fails to be deposed or produce"], refs := [⟨UsLaw.Usc.T49.«s1321», "d/1", some 10⟩], quote := "subpoena the witness to take" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "d/3", some 12⟩, rules := [{ kind := .permission, who := "any party", what := "take deposition before designated judicial officer, official, or notary", quote := "deposition may be taken before" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "d/4", some 13⟩, rules := [{ kind := .duty, who := "party proposing deposition", what := "give reasonable written notice to opposing party or attorney", when := "before taking a deposition", quote := "reasonable notice must be given" },
-        { kind := .duty, who := "notice of deposition", what := "state name of witness, time, and place of deposition", quote := "notice shall state the name" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "d/5", some 14⟩, rules := [{ kind := .duty, who := "deponent", what := "give testimony under oath", quote := "shall be taken under oath" },
-        { kind := .duty, who := "person taking deposition", what := "prepare or cause to be prepared transcript of testimony", quote := "prepare, or cause to be prepared" },
-        { kind := .duty, who := "deponent", what := "subscribe the transcript", quote := "transcript shall be subscribed by" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "d/6", some 15⟩, rules := [{ kind := .permission, who := "any party", what := "take testimony in foreign country before designated or agreed person", quote := "witness who is in a foreign" },
-        { kind := .duty, who := "any party", what := "file deposition promptly with the Board", quote := "deposition shall be filed with the" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1321», "e", some 16⟩, rules := [{ kind := .right, who := "witness summoned or deposed and deposition officer", what := "receive fees and mileage paid in federal courts", quote := "entitled to the same fees and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s1322 : Coverage :=
-  { sec := UsLaw.Usc.T49.«s1322»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T49.«s1322», "a", some 0⟩, rules := [{ kind := .power, who := "the Board", what := "determine when its non-money actions take effect", exc := ["otherwise provided in subtitle IV"], quote := "Board may determine, within a" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1322», "b", some 1⟩, rules := [{ kind := .effect, who := "action of the Board", what := "remains in effect under its terms or until superseded", quote := "remains in effect under its own" },
-        { kind := .power, who := "the Board", what := "change, suspend, or set aside any such action", quote := "Board may change, suspend, or" },
-        { kind := .power, who := "the Board", what := "determine manner of giving notice", quote := "Notice may be given in a" },
-        { kind := .power, who := "court of competent jurisdiction", what := "suspend or set aside any such action", quote := "court of competent jurisdiction may suspend" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1322», "c", some 2⟩, rules := [{ kind := .power, who := "the Board", what := "reopen proceeding, grant rehearing, or change action", when := "at any time on own initiative", refs := [⟨UsLaw.Usc.T49.«s1322», "c/1", some 3⟩, ⟨UsLaw.Usc.T49.«s1322», "c/2", some 4⟩, ⟨UsLaw.Usc.T49.«s1322», "c/3", some 5⟩], quote := "Board may, at any time" },
-        { kind := .right, who := "interested party", what := "petition to reopen and reconsider Board action under regulations", quote := "interested party may petition to reopen" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1322», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1322», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1322», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1322», "d", some 6⟩, rules := [{ kind := .effect, who := "action of the Board under this section", what := "final on date served", quote := "is final on the date on" },
-        { kind := .right, who := "any person", what := "file civil action to enforce, enjoin, suspend, or set aside", when := "after date served", quote := "civil action to enforce, enjoin, suspend" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1323 : Coverage :=
-  { sec := UsLaw.Usc.T49.«s1323»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T49.«s1323», "a", some 0⟩, rules := [{ kind := .duty, who := "covered carrier", what := "designate agent for service of notices and actions", quote := "shall designate an agent on whom" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1323», "b", some 1⟩, rules := [{ kind := .duty, who := "covered carrier", what := "make designation in writing and file with Board", refs := [⟨UsLaw.Usc.T49.«s1323», "a", some 0⟩], quote := "designation under subsection (a) shall be" },
-        { kind := .permission, who := "covered carrier", what := "change designation at any time in same manner", quote := "designation may be changed at any" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1323», "c", some 2⟩, rules := [{ kind := .duty, who := "the Board", what := "serve notices on designated agent at office or residence", exc := ["otherwise provided"], quote := "notices of the Board shall be" },
-        { kind := .duty, who := "the Board", what := "serve notice of action immediately on agent or per law", quote := "served immediately on the agent or" },
-        { kind := .permission, who := "the Board", what := "serve notice by posting in office of the Board", cond := ["carrier does not have designated agent"], quote := "posting the notice in the office" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1323», "d", some 3⟩, rules := [{ kind := .effect, who := "service on attorney in fact for rail carrier", what := "constitutes service of notice on rail carrier", cond := ["carrier has not designated agent under section"], quote := "service of notice of the Board" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1324 : Coverage :=
-  { sec := UsLaw.Usc.T49.«s1324»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T49.«s1324», "a", some 0⟩, rules := [{ kind := .duty, who := "covered carrier", what := "designate agent for service of district court process", quote := "shall designate an agent on whom" },
-        { kind := .duty, who := "serving party", what := "serve process on designated agent at office or residence", exc := ["otherwise provided"], quote := "process in an action before a" },
-        { kind := .permission, who := "serving party", what := "serve process by posting notice in office of Board", cond := ["carrier does not have designated agent"], quote := "posting the notice in the office" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1324», "b", some 1⟩, rules := [{ kind := .permission, who := "covered carrier", what := "change designation at any time in same manner", quote := "designation under this section may be" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1325 : Coverage :=
-  { sec := UsLaw.Usc.T49.«s1325»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "a", some 0⟩, rules := [{ kind := .establishment, who := "Railroad-Shipper Transportation Advisory Council", what := "established to be composed of 19 members", quote := "established the Railroad-Shipper Transportation Advisory" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Chairman of the Board", what := "appoint members from U.S. citizens not federal employees", quote := "appointed from among citizens of the" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Chairman of the Board", what := "appoint 9 voting members from senior executive officers", refs := [⟨UsLaw.Usc.T49.«s1325», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T49.«s1325», "a/2/B", some 4⟩], quote := "Nine of the members shall be" },
-        { kind := .procedure, who := "Council", what := "determine Council action and positions by majority vote present", quote := "Council action and Council positions shall" },
-        { kind := .effect, who := "majority of voting members", what := "constitutes quorum of Council", quote := "majority of such voting members shall" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "Chairman of the Board", what := "appoint at least 4 representatives of small shippers", refs := [⟨UsLaw.Usc.T49.«s1325», "a/2", some 2⟩], quote := "at least 4 shall be" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "Chairman of the Board", what := "appoint at least 4 representatives of Class II/III railroads", refs := [⟨UsLaw.Usc.T49.«s1325», "a/2", some 2⟩], quote := "at least 4 shall be representative of Class II" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "a/3", some 5⟩, rules := [{ kind := .effect, who := "remaining 6 members", what := "serve nonvoting advisory capacity and participate in deliberations", refs := [⟨UsLaw.Usc.T49.«s1325», "a/3/A", some 6⟩, ⟨UsLaw.Usc.T49.«s1325», "a/3/B", some 7⟩], quote := "serve in a nonvoting advisory capacity" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "a/3/A", some 6⟩, rules := [{ kind := .duty, who := "Chairman of the Board", what := "appoint 3 representatives of Class I railroads", refs := [⟨UsLaw.Usc.T49.«s1325», "a/3", some 5⟩], quote := "3 shall be representative of Class I" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "a/3/B", some 7⟩, rules := [{ kind := .duty, who := "Chairman of the Board", what := "appoint 3 representatives of large shipper organizations", refs := [⟨UsLaw.Usc.T49.«s1325», "a/3", some 5⟩], quote := "3 shall be representative of large" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "a/4", some 8⟩, rules := [{ kind := .effect, who := "Secretary of Transportation and Board members", what := "serve as ex officio nonvoting members of Council", quote := "Secretary of Transportation and the members" },
-        { kind := .exemption, who := "Council", what := "exempt from 5 U.S.C. chapter 10", quote := "Council shall not be subject to" },
-        { kind := .duty, who := "Board or Council", what := "forward list of appointed members to congressional committees", quote := "list of the members appointed to" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "a/5", some 9⟩, rules := [{ kind := .permission, who := "ex officio member", what := "designate alternate exercising significant decision-making authority", quote := "designate an alternate, who shall serve" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "b", some 10⟩, rules := [{ kind := .effect, who := "Council member", what := "appointed for term of 3 years", exc := ["first appointed under paragraph (1) or (2)"], quote := "appointed for a term of office" },
-        { kind := .effect, who := "member appointed to fill vacancy", what := "appointed only for remainder of term", quote := "appointed only for the remainder of" },
-        { kind := .permission, who := "Council member", what := "serve after term expires until successor takes office", quote := "serve after the expiration of his" },
-        { kind := .procedure, who := "Chairman of the Board", what := "fill vacancies in same manner as original appointments", quote := "Vacancies on the Council shall be" },
-        { kind := .prohibition, who := "Council member", what := "serve in excess of two consecutive terms", quote := "eligible to serve in excess of" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "b/1", some 11⟩, rules := [{ kind := .effect, who := "5 first-appointed members", what := "appointed for terms of 1 year", refs := [⟨UsLaw.Usc.T49.«s1325», "b", some 10⟩], quote := "5 members shall be appointed for" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "b/2", some 12⟩, rules := [{ kind := .effect, who := "5 first-appointed members", what := "appointed for terms of 2 years", refs := [⟨UsLaw.Usc.T49.«s1325», "b", some 10⟩], quote := "5 members shall be appointed for terms of 2" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "c", some 13⟩, rules := [{ kind := .procedure, who := "voting members", what := "elect Council Chairman, Vice Chairman, and officers", quote := "elected by and from the voting" },
-        { kind := .duty, who := "Council Chairman", what := "direct administration, assign duties, and issue Council statements", quote := "serve as the Council’s executive officer" },
-        { kind := .duty, who := "Council Vice Chairman", what := "act as Council Chairman when Chairman unable to serve", quote := "Vice Chairman shall act as Council" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "d", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "d/1", some 15⟩, rules := [{ kind := .prohibition, who := "Council members", what := "receive compensation for services as such", quote := "members of the Council shall receive" },
-        { kind := .power, who := "Secretary or Board Chairman", what := "provide reasonable and necessary travel expenses from agency funds", cond := ["request based on significant economic burden"], quote := "provide reasonable and necessary travel expenses" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "d/2", some 16⟩, rules := [{ kind := .power, who := "Secretary or Board Chairman", what := "pay reasonable and necessary expenses incurred by Council", cond := ["requested by Council Chairman"], quote := "pay the reasonable and necessary expenses" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "d/3", some 17⟩, rules := [{ kind := .power, who := "the Council", what := "solicit and use private funding for activities", quote := "solicit and use private funding for" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "d/4", some 18⟩, rules := [{ kind := .duty, who := "Council Chairman", what := "undertake best efforts to fund activities privately", exc := ["private funding creates conflict or impractical"], when := "prior to federal funding requests", quote := "undertake best efforts to fund such" },
-        { kind := .prohibition, who := "Council Chairman", what := "request federal funding without providing written justification", quote := "not request funding from any Federal" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "d/5", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "d/5/A", some 20⟩, rules := [{ kind := .power, who := "Council Chairman", what := "request personnel, info, services, or facilities from federal agency", refs := [⟨UsLaw.Usc.T49.«s1325», "d/5", some 19⟩], quote := "request directly from any Federal agency" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "d/5/B", some 21⟩, rules := [{ kind := .power, who := "each Federal agency", what := "furnish Council with requested info, services, and facilities", refs := [⟨UsLaw.Usc.T49.«s1325», "d/5", some 19⟩], quote := "furnish the Council with such information" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "d/5/C", some 22⟩, rules := [{ kind := .power, who := "each Federal agency", what := "detail personnel to temporary duty with Council without loss", refs := [⟨UsLaw.Usc.T49.«s1325», "d/5", some 19⟩], quote := "detail to temporary duty with the" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "e", some 23⟩, rules := [{ kind := .duty, who := "the Council", what := "meet at least semi-annually and at call of Chairman", quote := "meet at least semi-annually and" },
-        { kind := .permission, who := "the Council", what := "use appropriate available federal facilities for meetings", quote := "Appropriate Federal facilities, where available, may" },
-        { kind := .permission, who := "Council Chairman", what := "invite non-represented agency heads to participate in deliberations", quote := "invite the heads of such agencies" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "f", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "f/1", some 25⟩, rules := [{ kind := .duty, who := "the Council", what := "advise Secretary, Chairman, and congressional committees on rail policy", quote := "advise the Secretary, the Chairman" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "f/2", some 26⟩, rules := [{ kind := .duty, who := "the Council", what := "coordinate specific grain car issues with National Grain Car Council", quote := "coordinate such activities with the National" },
-        { kind := .duty, who := "Secretary and Chairman", what := "cooperate with Council to provide research and support", quote := "cooperate with the Council to provide" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "f/3", some 27⟩, rules := [{ kind := .duty, who := "the Council", what := "endeavor to develop private sector obstacle-prevention mechanisms", quote := "endeavor to develop within the private" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "f/4", some 28⟩, rules := [{ kind := .duty, who := "the Council", what := "prepare annual report on activities and relief proposals", refs := [⟨UsLaw.Usc.T49.«s1325», "f/4/A", some 29⟩, ⟨UsLaw.Usc.T49.«s1325», "f/4/B", some 30⟩, ⟨UsLaw.Usc.T49.«s1325», "f/4/C", some 31⟩], quote := "prepare an annual report concerning its" },
-        { kind := .duty, who := "the Council", what := "include recommendations on Secretary and Chairman performance in report", quote := "include in the annual report such" },
-        { kind := .duty, who := "Secretary and Chairman", what := "review annual report and include views or comments", refs := [⟨UsLaw.Usc.T49.«s1325», "f/4/A", some 29⟩, ⟨UsLaw.Usc.T49.«s1325», "f/4/B", some 30⟩, ⟨UsLaw.Usc.T49.«s1325», "f/4/C", some 31⟩], quote := "annual reports shall be reviewed by" },
-        { kind := .permission, who := "the Council", what := "prepare other reports or develop policy statements", quote := "Council may prepare other reports or" },
-        { kind := .duty, who := "the Council", what := "submit annual report to Secretary and Chairman", when := "within 90 days after fiscal year end", quote := "submitted for each fiscal year and" },
-        { kind := .permission, who := "the Council", what := "submit other reports and statements as considered appropriate", quote := "Other such reports and statements may" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "f/4/A", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "f/4/B", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1325», "f/4/C", some 31⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s1326 : Coverage :=
-  { sec := UsLaw.Usc.T49.«s1326»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T49.«s1326», "a", some 0⟩, rules := [{ kind := .power, who := "Inspector General of DOT", what := "review financial/property management and operations of STB", quote := "Inspector General of the Department of" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1326», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1326», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Inspector General", what := "keep Board Chairman and congressional committees informed of problems", refs := [⟨UsLaw.Usc.T49.«s1326», "b", some 1⟩], quote := "keep the Chairman of the Board" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1326», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Inspector General", what := "issue findings and recommendations to address problems", refs := [⟨UsLaw.Usc.T49.«s1326», "b", some 1⟩], quote := "issue findings and recommendations for actions" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1326», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Inspector General", what := "submit periodic progress reports to congressional committees", refs := [⟨UsLaw.Usc.T49.«s1326», "b", some 1⟩], quote := "submit periodic reports to the Committee" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1326», "c", some 5⟩, rules := [{ kind := .power, who := "Inspector General", what := "exercise authorities granted under referenced subsections", quote := "exercise authorities granted to the Inspector" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1326», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s1326», "d/1", some 7⟩, rules := [{ kind := .appropriation, who := "Secretary of Transportation", what := "sums necessary for Inspector General expenses under section", quote := "authorized to be appropriated to the" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s1326», "d/2", some 8⟩, rules := [{ kind := .duty, who := "Inspector General and the Board", what := "have reimbursement agreement to cover expenses", cond := ["absence of appropriation under paragraph (1)"], refs := [⟨UsLaw.Usc.T49.«s1326», "d/1", some 7⟩], quote := "Inspector General and the Board shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s301 : Coverage :=
-  { sec := UsLaw.Usc.T49.«s301»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T49.«s301», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s301», "1", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "exercise leadership in transportation matters under President direction", quote := "under the direction of the President, exercise" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s301», "2", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "provide leadership in transportation policies and recommend to President/Congress", quote := "provide leadership in the development of transportation" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s301», "3", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "coordinate Federal intermodal transportation policy and initiate promotional policies", quote := "coordinate Federal policy on intermodal transportation and" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s301», "4", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "promote and undertake transportation information development, collection, and dissemination", quote := "promote and undertake the development, collection, and" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s301», "5", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "consult and cooperate with Secretary of Labor on labor issues", quote := "consult and cooperate with the Secretary of" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s301», "6", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "promote and undertake transportation research and development", quote := "promote and undertake research and development related" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s301», "7", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "consult with heads of other Federal departments and agencies", quote := "consult with the heads of other departments," }] },
-      { loc := ⟨UsLaw.Usc.T49.«s301», "8", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "consult and cooperate with State/local governments, carriers, labor, and others", quote := "consult and cooperate with State and local" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s301», "9", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "develop and coordinate Federal policy on financing transportation infrastructure", quote := "develop and coordinate Federal policy on financing" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s302 : Coverage :=
-  { sec := UsLaw.Usc.T49.«s302»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T49.«s302», "a", some 0⟩, rules := [{ kind := .effect, who := "Secretary of Transportation", what := "governed by transportation policy of sections 10101 and 13101", refs := [⟨UsLaw.Usc.T49.«s10101», "", none⟩, ⟨UsLaw.Usc.T49.«s13101», "", none⟩], quote := "governed by the transportation policy of sections" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s302», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Secretary of Transportation", what := "adopt, revise, or implement transportation policy or standards without Congress", refs := [⟨UsLaw.Usc.T49.«stI», "", none⟩], quote := "do not authorize, without appropriate action by" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s302», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "consider needs for transportation effectiveness, safety, and national defense", refs := [⟨UsLaw.Usc.T49.«s302», "c/1", some 3⟩, ⟨UsLaw.Usc.T49.«s302», "c/2", some 4⟩], quote := "The Secretary shall consider the needs—" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s302», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s302», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s302», "d/1", some 6⟩, rules := [{ kind := .purpose, who := "United States", what := "promote construction and commercialization of high-speed ground transportation systems", refs := [⟨UsLaw.Usc.T49.«s302», "d/1/A", some 7⟩, ⟨UsLaw.Usc.T49.«s302», "d/1/B", some 8⟩, ⟨UsLaw.Usc.T49.«s302», "d/1/C", some 9⟩, ⟨UsLaw.Usc.T49.«s302», "d/1/D", some 10⟩], quote := "It is the policy of the United" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s302», "d/1/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s302», "d/1/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s302», "d/1/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s302», "d/1/D", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s302», "d/2", some 11⟩, rules := [{ kind := .purpose, who := "United States", what := "establish domestic magnetic levitation technology operating along Federal-aid highway rights-of-way", quote := "It is the policy of the United" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s302», "e", some 12⟩, rules := [{ kind := .purpose, who := "United States Government", what := "encourage and promote development of national intermodal transportation system", quote := "It is the policy of the United" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s303 : Coverage :=
-  { sec := UsLaw.Usc.T49.«s303»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T49.«s303», "a", some 0⟩, rules := [{ kind := .purpose, who := "United States Government", what := "preserve natural beauty of countryside, parks, refuges, historic sites", quote := "policy of the United States Government" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "cooperate and consult with Secretaries and States", quote := "shall cooperate and consult with" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary of Transportation", what := "approve transportation program or project using park, refuge, or site", cond := ["c/1", "c/2"], exc := ["/us/usc/t23/s204"], refs := [⟨UsLaw.Usc.T49.«s303», "d", some 5⟩, ⟨UsLaw.Usc.T49.«s303», "h", some 42⟩, ⟨UsLaw.Usc.T23.«s204», "", none⟩, ⟨UsLaw.Usc.T49.«s303», "c/1", some 3⟩, ⟨UsLaw.Usc.T49.«s303», "c/2", some 4⟩], quote := "may approve a transportation program or" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "c/1", some 3⟩, rules := [{ kind := .other, who := "Secretary of Transportation", what := "find no prudent and feasible alternative to using land", refs := [⟨UsLaw.Usc.T49.«s303», "c", some 2⟩], quote := "no prudent and feasible alternative to" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "c/2", some 4⟩, rules := [{ kind := .other, who := "Secretary of Transportation", what := "include all possible planning to minimize harm", refs := [⟨UsLaw.Usc.T49.«s303», "c", some 2⟩], quote := "includes all possible planning to minimize" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "d/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "d/1/A", some 7⟩, rules := [{ kind := .effect, who := "Secretary of Transportation", what := "section requirements deemed satisfied for historic site", cond := ["de minimis impact determined"], refs := [⟨UsLaw.Usc.T49.«s303», "d/2", some 10⟩], quote := "considered to be satisfied with respect" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "d/1/B", some 8⟩, rules := [{ kind := .effect, who := "Secretary of Transportation", what := "subsection (c)(1) satisfied and alternatives analysis excluded", cond := ["de minimis impact determined"], refs := [⟨UsLaw.Usc.T49.«s303», "c/1", some 3⟩, ⟨UsLaw.Usc.T49.«s303», "c/2", some 4⟩, ⟨UsLaw.Usc.T49.«s303», "d/3", some 16⟩], quote := "requirements of subsection (c)(1) shall" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "d/1/C", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "consider required avoidance, minimization, mitigation, or enhancement measures", quote := "shall consider to be part of" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "d/2", some 10⟩, rules := [{ kind := .power, who := "Secretary of Transportation", what := "make finding of de minimis impact for historic sites", cond := ["d/2/A", "d/2/B", "d/2/C"], refs := [⟨UsLaw.Usc.T49.«s303», "d/2/A", some 11⟩, ⟨UsLaw.Usc.T49.«s303», "d/2/B", some 14⟩, ⟨UsLaw.Usc.T49.«s303», "d/2/C", some 15⟩], quote := "may make a finding of de" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "d/2/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "d/2/A/i", some 12⟩, rules := [{ kind := .other, who := "Secretary of Transportation", what := "determine project has no adverse effect on historic site", quote := "have no adverse effect on the" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "d/2/A/ii", some 13⟩, rules := [{ kind := .other, who := "Secretary of Transportation", what := "determine no historic properties affected by program or project", quote := "no historic properties affected by the" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "d/2/B", some 14⟩, rules := [{ kind := .other, who := "Secretary of Transportation", what := "obtain written concurrence from preservation officer and Council", quote := "received written concurrence from the applicable" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "d/2/C", some 15⟩, rules := [{ kind := .other, who := "Secretary of Transportation", what := "develop finding in consultation with consulting parties", refs := [⟨UsLaw.Usc.T49.«s303», "d/2/A", some 11⟩], quote := "developed in consultation with parties consulting" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "d/3", some 16⟩, rules := [{ kind := .power, who := "Secretary of Transportation", what := "make finding of de minimis impact for parks or refuges", cond := ["d/3/A", "d/3/B"], refs := [⟨UsLaw.Usc.T49.«s303», "d/3/A", some 17⟩, ⟨UsLaw.Usc.T49.«s303», "d/3/B", some 18⟩], quote := "may make a finding of de" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "d/3/A", some 17⟩, rules := [{ kind := .other, who := "Secretary of Transportation", what := "determine project will not adversely affect protected features", when := "after public notice and comment", quote := "determined, after public notice and opportunity" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "d/3/B", some 18⟩, rules := [{ kind := .other, who := "Secretary of Transportation", what := "receive concurrence from officials with jurisdiction", quote := "received concurrence from the officials with" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/1", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/1/A", some 21⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "align section requirements with NEPA and historic preservation law", quote := "align, to the maximum extent practicable" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/1/B", some 22⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "coordinate to establish procedures satisfying subparagraph (A)", when := "not later than 90 days after enactment", refs := [⟨UsLaw.Usc.T49.«s303», "e/1/A", some 21⟩], quote := "coordinate with the Secretary of the" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/2", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/2/A", some 24⟩, rules := [{ kind := .power, who := "Secretary of Transportation", what := "take actions on determination of no feasible or prudent alternative", cond := ["no alternative determined under NEPA"], refs := [⟨UsLaw.Usc.T49.«s303», "e/2/A/i", some 25⟩, ⟨UsLaw.Usc.T49.«s303», "e/2/A/ii", some 26⟩, ⟨UsLaw.Usc.T49.«s303», "e/2/A/iii", some 30⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/2/A/i", some 25⟩, rules := [{ kind := .permission, who := "Secretary of Transportation", what := "include determination in analysis required under NEPA", refs := [⟨UsLaw.Usc.T49.«s303», "e/2/A", some 24⟩], quote := "include the determination of the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/2/A/ii", some 26⟩, rules := [{ kind := .permission, who := "Secretary of Transportation", what := "provide notice of determination to designated officials", refs := [⟨UsLaw.Usc.T49.«s303», "e/2/A", some 24⟩, ⟨UsLaw.Usc.T49.«s303», "e/2/A/ii/I", some 27⟩, ⟨UsLaw.Usc.T49.«s303», "e/2/A/ii/II", some 28⟩, ⟨UsLaw.Usc.T49.«s303», "e/2/A/ii/III", some 29⟩], quote := "provide a notice of the determination" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/2/A/ii/I", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/2/A/ii/II", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/2/A/ii/III", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/2/A/iii", some 30⟩, rules := [{ kind := .permission, who := "Secretary of Transportation", what := "request concurrence that determination satisfies subsection (c)(1)", refs := [⟨UsLaw.Usc.T49.«s303», "e/2/A", some 24⟩, ⟨UsLaw.Usc.T49.«s303», "c/1", some 3⟩], quote := "request from the applicable preservation officer" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/2/B", some 31⟩, rules := [{ kind := .effect, who := "Secretary of Transportation", what := "no further analysis required under subsection (c)(1)", cond := ["concurrences provided under subparagraph (A)(iii)"], refs := [⟨UsLaw.Usc.T49.«s303», "c/1", some 3⟩, ⟨UsLaw.Usc.T49.«s303», "e/2/A/iii", some 30⟩], quote := "no further analysis under subsection (c)(1)" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/2/C", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/2/C/i", some 33⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "include determination notice and concurrences in record of decision", refs := [⟨UsLaw.Usc.T49.«s303», "e/2/A", some 24⟩], quote := "be included in the record of" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/2/C/ii", some 34⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "post notice and concurrences on Federal website", when := "not later than 3 days after receipt", refs := [⟨UsLaw.Usc.T49.«s303», "e/2/A", some 24⟩, ⟨UsLaw.Usc.T49.«s303», "e/2/A/iii", some 30⟩], quote := "be posted on an appropriate Federal" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/3", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/3/A", some 36⟩, rules := [{ kind := .power, who := "Secretary of Transportation", what := "provide notice of intent to satisfy subsection (c)(2)", cond := ["all entities concur under paragraph (2)"], refs := [⟨UsLaw.Usc.T49.«s303», "c/2", some 4⟩, ⟨UsLaw.Usc.T49.«s303», "e/2", some 23⟩], quote := "may provide to the applicable preservation" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "e/3/B", some 37⟩, rules := [{ kind := .duty, who := "applicable preservation officer, Council, and Secretary of the Interior", what := "concur in treatment of historic site to satisfy subsection (c)(2)", refs := [⟨UsLaw.Usc.T49.«s303», "c/2", some 4⟩], quote := "shall concur in the treatment of" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "f", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "f/1", some 39⟩, rules := [{ kind := .definition, who := "section 4(f) requirements", what := "requirements of this section", quote := "commonly referred to as section 4(f)" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "f/2", some 40⟩, rules := [{ kind := .definition, who := "section 106 requirements", what := "requirements referred to in paragraph", quote := "commonly referred to as section 106" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "g", some 41⟩, rules := [{ kind := .exemption, who := "common post-1945 concrete or steel bridge or culvert", what := "exempt from consideration under this section", cond := ["exempt from individual review under law"], quote := "shall be exempt from consideration under" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "h", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "h/1", some 43⟩, rules := [{ kind := .effect, who := "railroad or rail transit line improvements or operation", what := "not considered a use of a historic site under subsection (c)", exc := ["h/2"], refs := [⟨UsLaw.Usc.T49.«s303», "c", some 2⟩, ⟨UsLaw.Usc.T49.«s303», "h/2", some 44⟩], quote := "shall not be considered a use" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "h/2", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "h/2/A", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "h/2/A/i", some 46⟩, rules := [{ kind := .exemption, who := "stations", what := "paragraph (1) does not apply", refs := [⟨UsLaw.Usc.T49.«s303», "h/1", some 43⟩], quote := "Paragraph (1) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "h/2/A/ii", some 47⟩, rules := [{ kind := .exemption, who := "abandoned or unused bridges or tunnels", what := "paragraph (1) does not apply", exc := ["h/2/B"], refs := [⟨UsLaw.Usc.T49.«s303», "h/1", some 43⟩, ⟨UsLaw.Usc.T49.«s303», "h/2/B", some 50⟩], quote := "bridges or tunnels located on—" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "h/2/A/ii/I", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "h/2/A/ii/II", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "h/2/B", some 50⟩, rules := [{ kind := .effect, who := "bridges or tunnels on discontinued or railbanked lines", what := "not excluded under subparagraph (A)(ii)", refs := [⟨UsLaw.Usc.T49.«s303», "h/2/A/ii", some 47⟩], quote := "do not include bridges or tunnels" }] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "h/2/B/i", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T49.«s303», "h/2/B/ii", some 52⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
-
-noncomputable def all : List Coverage := [c_s101, c_s10101, c_s10102, c_s102, c_s103, c_s104, c_s105, c_s10501, c_s10502, c_s106, c_s107, c_s10701, c_s10702, c_s10703, c_s10704, c_s10705, c_s10706, c_s10707, c_s10708, c_s10709, c_s10721, c_s10722, c_s10741, c_s10742, c_s10743, c_s10744, c_s10745, c_s10746, c_s10747, c_s108, c_s109, c_s10901, c_s10902, c_s10903, c_s10904, c_s10905, c_s10906, c_s10907, c_s10908, c_s10909, c_s10910, c_s110, c_s1101, c_s11101, c_s11102, c_s11103, c_s1111, c_s1112, c_s11121, c_s11122, c_s11123, c_s11124, c_s1113, c_s1114, c_s11141, c_s11142, c_s11143, c_s11144, c_s11145, c_s1115, c_s1116, c_s11161, c_s11162, c_s11163, c_s11164, c_s1117, c_s1118, c_s1119, c_s113, c_s11301, c_s1131, c_s1132, c_s11321, c_s11322, c_s11323, c_s11324, c_s11325, c_s11326, c_s11327, c_s11328, c_s1133, c_s1134, c_s1135, c_s1136, c_s1137, c_s1138, c_s1139, c_s114, c_s1140, c_s115, c_s11501, c_s11502, c_s1151, c_s1152, c_s1153, c_s1154, c_s1155, c_s116, c_s117, c_s11701, c_s11702, c_s11703, c_s11704, c_s118, c_s119, c_s1301, c_s1302, c_s1303, c_s1304, c_s1305, c_s1306, c_s1321, c_s1322, c_s1323, c_s1324, c_s1325, c_s1326, c_s301, c_s302, c_s303]
+noncomputable def all : List Coverage := [c_s101, c_s10101, c_s10102, c_s102, c_s103, c_s104, c_s105, c_s10501, c_s10502, c_s106, c_s107, c_s10701, c_s10702, c_s10703, c_s10704, c_s10705, c_s10706, c_s10707, c_s10708, c_s10709, c_s10721, c_s10722, c_s10741, c_s10742, c_s10743, c_s10744, c_s10745, c_s10746, c_s10747, c_s108, c_s109, c_s10901, c_s10902, c_s10903, c_s10904, c_s10905, c_s10906, c_s10907, c_s10908, c_s10909, c_s10910, c_s110, c_s1101, c_s11101, c_s11102, c_s11103, c_s1111, c_s1112, c_s11121, c_s11122, c_s11123, c_s11124, c_s1113, c_s1114, c_s11141, c_s11142, c_s11143, c_s11144, c_s11145, c_s1115, c_s1116, c_s11161, c_s11162, c_s11163, c_s11164, c_s1117, c_s1118, c_s1119, c_s113, c_s11301, c_s1131, c_s1132, c_s11321, c_s11322, c_s11323, c_s11324, c_s11325, c_s11326, c_s11327, c_s11328, c_s1133, c_s1134, c_s1135, c_s1136, c_s1137, c_s1138, c_s1139, c_s114, c_s1140, c_s115, c_s11501, c_s11502, c_s1151, c_s1152, c_s1153, c_s1154, c_s1155, c_s116, c_s117, c_s11701, c_s11702, c_s11703, c_s11704, c_s11705, c_s11706, c_s11707, c_s11708, c_s118, c_s119, c_s11901, c_s11902, c_s11903, c_s11904, c_s11905, c_s11906, c_s11907, c_s11908, c_s1301, c_s1302, c_s1303]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
 theorem ok0 : [c_s101, c_s10101, c_s10102, c_s102, c_s103, c_s104, c_s105, c_s10501, c_s10502, c_s106].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s107, c_s10701, c_s10702, c_s10703, c_s10704, c_s10705, c_s10706, c_s10707, c_s10708, c_s10709, c_s10721, c_s10722, c_s10741, c_s10742, c_s10743, c_s10744, c_s10745, c_s10746, c_s10747, c_s108, c_s109, c_s10901, c_s10902, c_s10903, c_s10904, c_s10905, c_s10906, c_s10907, c_s10908].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s10909, c_s10910, c_s110, c_s1101, c_s11101, c_s11102, c_s11103, c_s1111, c_s1112, c_s11121, c_s11122, c_s11123, c_s11124, c_s1113, c_s1114, c_s11141, c_s11142, c_s11143, c_s11144, c_s11145, c_s1115, c_s1116, c_s11161, c_s11162, c_s11163, c_s11164, c_s1117].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s1118, c_s1119, c_s113, c_s11301, c_s1131, c_s1132, c_s11321, c_s11322, c_s11323, c_s11324, c_s11325, c_s11326, c_s11327, c_s11328, c_s1133, c_s1134, c_s1135, c_s1136, c_s1137, c_s1138, c_s1139].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s114, c_s1140, c_s115, c_s11501].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s11502, c_s1151, c_s1152, c_s1153, c_s1154, c_s1155, c_s116, c_s117, c_s11701, c_s11702, c_s11703, c_s11704, c_s118, c_s119].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok6 : [c_s1301, c_s1302, c_s1303, c_s1304, c_s1305, c_s1306, c_s1321, c_s1322, c_s1323, c_s1324, c_s1325, c_s1326, c_s301, c_s302, c_s303].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s11502, c_s1151, c_s1152, c_s1153, c_s1154, c_s1155, c_s116, c_s117, c_s11701, c_s11702, c_s11703, c_s11704, c_s11705, c_s11706, c_s11707, c_s11708].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok6 : [c_s118, c_s119, c_s11901, c_s11902, c_s11903, c_s11904, c_s11905, c_s11906, c_s11907, c_s11908, c_s1301].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok7 : [c_s1302, c_s1303].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T49.N0

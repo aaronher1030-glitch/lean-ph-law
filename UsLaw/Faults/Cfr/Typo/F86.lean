@@ -1,18 +1,14 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T42.S0
-import UsLaw.Cfr.T42.S1
-import UsLaw.Cfr.T42.S2
+import UsLaw.Cfr.T42.S20
+import UsLaw.Cfr.T42.S21
+import UsLaw.Cfr.T42.S22
 import UsLaw.Cfr.T42.S23
-import UsLaw.Cfr.T42.S3
-import UsLaw.Cfr.T42.S4
+import UsLaw.Cfr.T42.S24
+import UsLaw.Cfr.T43.A0
 import UsLaw.Cfr.T43.S0
-import UsLaw.Cfr.T43.S17
-import UsLaw.Cfr.T43.S18
+import UsLaw.Cfr.T43.S1
 import UsLaw.Cfr.T43.S2
 import UsLaw.Cfr.T43.S3
-import UsLaw.Cfr.T43.S5
-import UsLaw.Cfr.T43.S6
-import UsLaw.Cfr.T43.S7
 
 namespace UsLaw.Faults.Cfr.Typo.F86
 open UsLaw
@@ -21,8 +17,8 @@ open UsLaw
 noncomputable def f_a6f246d7120a : Fault := { id := "a6f246d7120a", kind := .typo, site := ⟨UsLaw.Cfr.T42.«s512.550», "c/1/i", some 8⟩, words := "CMS does not assign mapping changs", evidence := .reading "CMS does not assign mapping changs" "\"changs\" is a misspelling of \"changes\".", note := "\"changs\" is a misspelling of \"changes\"." }
 /-- /us/cfr/t42/s512.565/c/9/i: The trailing "payment;" after "repayment amount;" is an extraneous drafting fragment. -/
 noncomputable def f_737cfffff12e : Fault := { id := "737cfffff12e", kind := .typo, site := ⟨UsLaw.Cfr.T42.«s512.565», "c/9/i", some 63⟩, words := "calculation by CMS of a repayment amount; payment;", evidence := .reading "calculation by CMS of a repayment amount; payment;" "The trailing \"payment;\" after \"repayment amount;\" is an extraneous drafting fragment.", note := "The trailing \"payment;\" after \"repayment amount;\" is an extraneous drafting fragment." }
-/-- /us/cfr/t42/s512.580/a/ii: The citation 'section 1834(m)(4)I(ii)(I)' contains a typographical 'I' instead of '(C)'. -/
-noncomputable def f_92fd0e4b25be : Fault := { id := "92fd0e4b25be", kind := .typo, site := ⟨UsLaw.Cfr.T42.«s512.580», "a/ii", some 2⟩, words := "section 1834(m)(4)I(ii)(I) through (VIII) of the Act", evidence := .reading "section 1834(m)(4)I(ii)(I) through (VIII) of the Act" "The citation 'section 1834(m)(4)I(ii)(I)' contains a typographical 'I' instead of '(C)'.", note := "The citation 'section 1834(m)(4)I(ii)(I)' contains a typographical 'I' instead of '(C)'." }
+/-- /us/cfr/t42/s512.580/a/1/ii: The citation 'section 1834(m)(4)I(ii)(I)' contains a typographical 'I' instead of '(C)'. -/
+noncomputable def f_92fd0e4b25be : Fault := { id := "92fd0e4b25be", kind := .typo, site := ⟨UsLaw.Cfr.T42.«s512.580», "a/1/ii", some 3⟩, words := "section 1834(m)(4)I(ii)(I) through (VIII) of the Act", evidence := .reading "section 1834(m)(4)I(ii)(I) through (VIII) of the Act" "The citation 'section 1834(m)(4)I(ii)(I)' contains a typographical 'I' instead of '(C)'.", note := "The citation 'section 1834(m)(4)I(ii)(I)' contains a typographical 'I' instead of '(C)'." }
 /-- /us/cfr/t42/s512.595/b: The phrase 'within 30 days of any change in its legal name becomes effective' is ungrammatical due to the extraneous 'becomes'. -/
 noncomputable def f_72247d658b74 : Fault := { id := "72247d658b74", kind := .typo, site := ⟨UsLaw.Cfr.T42.«s512.595», "b", some 3⟩, words := "within 30 days of any change in its legal name becomes effective", evidence := .reading "within 30 days of any change in its legal name becomes effective" "The phrase 'within 30 days of any change in its legal name becomes effective' is ungrammatical due to the extraneous 'becomes'.", note := "The phrase 'within 30 days of any change in its legal name becomes effective' is ungrammatical due to the extraneous 'becomes'." }
 /-- /us/cfr/t42/s512.635/b/2/iii: Under outpatient composite quality score in (b)(2), (b)(2)(iii) mistakenly says 'inpatient composite quality score'. -/
@@ -80,7 +76,7 @@ noncomputable def f_064f2f6e06f2 : Fault := { id := "064f2f6e06f2", kind := .typ
 /-- /us/cfr/t42/s71.39: Typo: uses possessive 'individual's' instead of plural 'individuals' in 'group of individual's'. -/
 noncomputable def f_d34bdf4cc051 : Fault := { id := "d34bdf4cc051", kind := .typo, site := ⟨UsLaw.Cfr.T42.«s71.39», "", none⟩, words := "group of individual's and individual service", evidence := .reading "group of individual's and individual service" "Typo: uses possessive 'individual's' instead of plural 'individuals' in 'group of individual's'.", note := "Typo: uses possessive 'individual's' instead of plural 'individuals' in 'group of individual's'." }
 /-- /us/cfr/t42/s71.51/l/3/v: Paragraph (l) contains two consecutive subparagraphs numbered (3), making citations to paragraph (l)(3) ambiguous. -/
-noncomputable def f_7d4927e799d4 : Fault := { id := "7d4927e799d4", kind := .typo, site := ⟨UsLaw.Cfr.T42.«s71.51», "l/3/v", some 83⟩, words := "(3) Upon receiving the documentation required by this section", evidence := .reading "(3) Upon receiving the documentation required by this section" "Paragraph (l) contains two consecutive subparagraphs numbered (3), making citations to paragraph (l)(3) ambiguous.", note := "Paragraph (l) contains two consecutive subparagraphs numbered (3), making citations to paragraph (l)(3) ambiguous." }
+noncomputable def f_7d4927e799d4 : Fault := { id := "7d4927e799d4", kind := .typo, site := ⟨UsLaw.Cfr.T42.«s71.51», "l/3/v", some 87⟩, words := "(3) Upon receiving the documentation required by this section", evidence := .reading "(3) Upon receiving the documentation required by this section" "Paragraph (l) contains two consecutive subparagraphs numbered (3), making citations to paragraph (l)(3) ambiguous.", note := "Paragraph (l) contains two consecutive subparagraphs numbered (3), making citations to paragraph (l)(3) ambiguous." }
 /-- /us/cfr/t42/s73.19/a/2: Missing auxiliary verb 'be' in 'must submitted within seven calendar days'. -/
 noncomputable def f_7909d112f980 : Fault := { id := "7909d112f980", kind := .typo, site := ⟨UsLaw.Cfr.T42.«s73.19», "a/2", some 7⟩, words := "must submitted within seven calendar days", evidence := .reading "must submitted within seven calendar days" "Missing auxiliary verb 'be' in 'must submitted within seven calendar days'.", note := "Missing auxiliary verb 'be' in 'must submitted within seven calendar days'." }
 /-- /us/cfr/t42/s73.9/c/1: The text contains doubled commas and an unmatched closing quotation mark in 'Bacillus anthracis,, Bacillus cereus Biovar anthracis,”'. -/
@@ -209,8 +205,8 @@ noncomputable def f_bc5474b9c5b8 : Fault := { id := "bc5474b9c5b8", kind := .typ
 noncomputable def f_3e3b5f8c8676 : Fault := { id := "3e3b5f8c8676", kind := .typo, site := ⟨UsLaw.Cfr.T43.«s2610.0-4», "b", some 1⟩, words := "grant contact must be signed", evidence := .reading "grant contact must be signed" "Typographical error: 'grant contact' instead of 'grant contract'.", note := "Typographical error: 'grant contact' instead of 'grant contract'." }
 /-- /us/cfr/t43/s2611.2/b: Clear spelling typo: 'distruction' instead of 'destruction'. -/
 noncomputable def f_6efa60e39c17 : Fault := { id := "6efa60e39c17", kind := .typo, site := ⟨UsLaw.Cfr.T43.«s2611.2», "b", some 1⟩, words := "such as the distruction of", evidence := .reading "such as the distruction of" "Clear spelling typo: 'distruction' instead of 'destruction'.", note := "Clear spelling typo: 'distruction' instead of 'destruction'." }
-/-- /us/cfr/t43/s2627.3/ii/ii: The verb 'is' is omitted between 'land' and 'claimed' in 'no part of the land claimed or occupied'. -/
-noncomputable def f_603c99037791 : Fault := { id := "603c99037791", kind := .typo, site := ⟨UsLaw.Cfr.T43.«s2627.3», "ii/ii", some 10⟩, words := "no part of the land claimed", evidence := .reading "no part of the land claimed" "The verb 'is' is omitted between 'land' and 'claimed' in 'no part of the land claimed or occupied'.", note := "The verb 'is' is omitted between 'land' and 'claimed' in 'no part of the land claimed or occupied'." }
+/-- /us/cfr/t43/s2627.3/c/1/ii: The verb 'is' is omitted between 'land' and 'claimed' in 'no part of the land claimed or occupied'. -/
+noncomputable def f_603c99037791 : Fault := { id := "603c99037791", kind := .typo, site := ⟨UsLaw.Cfr.T43.«s2627.3», "c/1/ii", some 11⟩, words := "no part of the land claimed", evidence := .reading "no part of the land claimed" "The verb 'is' is omitted between 'land' and 'claimed' in 'no part of the land claimed or occupied'.", note := "The verb 'is' is omitted between 'land' and 'claimed' in 'no part of the land claimed or occupied'." }
 /-- /us/cfr/t43/s2650.4-7/a/13: A comma is erroneously used instead of a period before the capitalized sentence starter 'He'. -/
 noncomputable def f_56e33179cfeb : Fault := { id := "56e33179cfeb", kind := .typo, site := ⟨UsLaw.Cfr.T43.«s2650.4-7», "a/13", some 13⟩, words := "first, He may terminate", evidence := .reading "first, He may terminate" "A comma is erroneously used instead of a period before the capitalized sentence starter 'He'.", note := "A comma is erroneously used instead of a period before the capitalized sentence starter 'He'." }
 /-- /us/cfr/t43/s2650.4-7/d/4: Singular 'easement' is used after 'All' instead of plural 'easements'. -/

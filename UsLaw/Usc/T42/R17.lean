@@ -1,9 +1,10 @@
-import UsLaw.Usc.T21.S0
 import UsLaw.Usc.T21.S1
-import UsLaw.Usc.T42.S11
-import UsLaw.Usc.T42.S12
-import UsLaw.Usc.T42.S6
-import UsLaw.Usc.T42.S7
+import UsLaw.Usc.T21.S2
+import UsLaw.Usc.T42.S2
+import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T42.S3
+import UsLaw.Usc.T42.S4
+import UsLaw.Usc.T42.S5
 
 namespace UsLaw.Usc.T42.Refs17
 open UsLaw

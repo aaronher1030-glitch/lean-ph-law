@@ -1,240 +1,1171 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T26.S0
-import UsLaw.Cfr.T42.S0
+import UsLaw.Cfr.T26.S20
+import UsLaw.Cfr.T26.S4
+import UsLaw.Cfr.T29.S12
+import UsLaw.Cfr.T42.S10
 import UsLaw.Cfr.T45.S3
 import UsLaw.Cfr.T45.S4
 import UsLaw.Cfr.T45.S5
-import UsLaw.Usc.T26.S7
-import UsLaw.Usc.T42.S27
+import UsLaw.Cfr.T45.S7
+import UsLaw.Usc.T25.S1
+import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T26.S4
+import UsLaw.Usc.T42.S10
+import UsLaw.Usc.T42.S15
+import UsLaw.Usc.T42.S19
+import UsLaw.Usc.T42.S20
 import UsLaw.Usc.T42.S4
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T42.S5
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T5.S2
 
 namespace UsLaw.Rules.Cfr.T45.N34
 open UsLaw
-
-noncomputable def c_p164_app_Appendix_A_to_Subpart_C_of_Part_164 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«p164/app-Appendix-A-to-Subpart-C-of-Part-164»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«p164/app-Appendix-A-to-Subpart-C-of-Part-164», "", none⟩, rules := [{ kind := .other, who := "covered entity or business associate", what := "cross-reference matrix of security standards and required or addressable specifications", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s156_1010 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s156.1010»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1010», "a", some 0⟩, rules := [{ kind := .definition, who := "case", what := "communication expressing dissatisfaction concerning insurance offering activities", refs := [⟨UsLaw.Cfr.T45.«s147.136», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1010», "b", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "investigate and resolve cases forwarded by HHS", scope := "\"operating in a Federally-facilitated Exchange\"", quote := "" },
-        { kind := .duty, who := "QHP issuer", what := "handle direct cases through internal customer service", scope := "\"operating in a Federally-facilitated Exchange\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1010», "c", some 2⟩, rules := [{ kind := .effect, who := "HHS", what := "forward cases via tracking system or other means", scope := "\"operating in a Federally-facilitated Exchange\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1010», "d", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "resolve non-urgent forwarded cases within 15 days", amt := "15 calendar days", scope := "\"operating in a Federally-facilitated Exchange\"", quote := "" },
-        { kind := .duty, who := "QHP issuer", what := "resolve urgent forwarded cases within 72 hours", amt := "72 hours", scope := "\"operating in a Federally-facilitated Exchange\"", refs := [⟨UsLaw.Cfr.T45.«s147.136», "", none⟩], quote := "" },
-        { kind := .duty, who := "QHP issuer", what := "comply with stricter State resolution timeframes", cond := ["\"applicable State laws and regulations establish timeframes\""], scope := "\"operating in a Federally-facilitated Exchange\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1010», "e", some 4⟩, rules := [{ kind := .definition, who := "urgent case", what := "forwarded case with immediate health or enrollment jeopardy", scope := "\"operating in a Federally-facilitated Exchange\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1010», "f", some 5⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "notify complainant of disposition within 3 business days", amt := "3 business days", scope := "\"operating in a Federally-facilitated Exchange\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1010», "f/1", some 6⟩, rules := [{ kind := .permission, who := "QHP issuer", what := "notify verbally or in writing", scope := "\"operating in a Federally-facilitated Exchange\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1010», "f/2", some 7⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide written notification in timely manner", cond := ["\"initial notification of a case's disposition is\""], scope := "\"operating in a Federally-facilitated Exchange\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1010», "g", some 8⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "document resolution date, summary, and state issues", scope := "\"operating in a Federally-facilitated Exchange\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1010», "g/1", some 9⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "document date of resolution using casework tracking", refs := [⟨UsLaw.Cfr.T45.«s156.1010», "g", some 8⟩], quote := "The date of resolution of a" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1010», "g/2", some 10⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "document resolution summary within 7 business days", amt := "7 business days", scope := "\"operating in a Federally-facilitated Exchange\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1010», "g/3", some 11⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "document State agency compliance issues", refs := [⟨UsLaw.Cfr.T45.«s156.1010», "g", some 8⟩], quote := "any compliance issues identified by the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1010», "h", some 12⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "resolve State-forwarded cases per State law", scope := "\"operating in a Federally-facilitated Exchange\"", quote := "" },
-        { kind := .duty, who := "QHP issuer", what := "cooperate fully with regulatory authorities resolving cases", scope := "\"operating in a Federally-facilitated Exchange\"", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s156_1105 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s156.1105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "a", some 0⟩, rules := [{ kind := .duty, who := "enrollee satisfaction survey vendor", what := "obtain HHS approval annually to administer enrollee satisfaction surveys", quote := "must be approved by HHS" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "b/1", some 2⟩, rules := [{ kind := .duty, who := "enrollee satisfaction survey vendor", what := "sign and submit approval application form", refs := [⟨UsLaw.Cfr.T45.«s156.1105», "a", some 0⟩], quote := "Sign and submit an application form" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "b/2", some 3⟩, rules := [{ kind := .duty, who := "enrollee satisfaction survey vendor", what := "ensure staff participate in training and complete certification exercise annually", quote := "appropriate staff participate in enrollee satisfaction" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "b/3", some 4⟩, rules := [{ kind := .duty, who := "enrollee satisfaction survey vendor", what := "ensure data accuracy and attest veracity to HHS", quote := "Ensure the accuracy of their data" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "b/4", some 5⟩, rules := [{ kind := .duty, who := "enrollee satisfaction survey vendor", what := "sign and execute standard HHS data use agreement", quote := "Sign and execute a standard HHS" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "b/5", some 6⟩, rules := [{ kind := .duty, who := "enrollee satisfaction survey vendor", what := "adhere to enrollee satisfaction survey protocols and technical specifications", quote := "Adhere to the enrollee satisfaction survey" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "b/6", some 7⟩, rules := [{ kind := .duty, who := "enrollee satisfaction survey vendor", what := "develop and submit quality assurance plan describing compliance", refs := [⟨UsLaw.Cfr.T45.«s156.1105», "b/5", some 6⟩], quote := "Develop and submit to HHS a" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "b/7", some 8⟩, rules := [{ kind := .duty, who := "enrollee satisfaction survey vendor", what := "adhere to privacy and security standards under § 155.260", refs := [⟨UsLaw.Cfr.T45.«s155.260», "", none⟩], quote := "Adhere to privacy and security standards" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "b/8", some 9⟩, rules := [{ kind := .duty, who := "enrollee satisfaction survey vendor", what := "comply with all applicable State and Federal laws", quote := "Comply with all applicable State and" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "b/9", some 10⟩, rules := [{ kind := .duty, who := "enrollee satisfaction survey vendor", what := "register for survey data warehouse to submit files to HHS", quote := "Become a registered user of the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "b/10", some 11⟩, rules := [{ kind := .duty, who := "enrollee satisfaction survey vendor", what := "participate in and cooperate with HHS quality oversight", quote := "Participate in and cooperate with HHS" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "b/11", some 12⟩, rules := [{ kind := .duty, who := "enrollee satisfaction survey vendor", what := "comply with minimum business criteria established by HHS", quote := "Comply with minimum business criteria as" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "c", some 13⟩, rules := [{ kind := .duty, who := "HHS", what := "publish list of approved survey vendors on HHS Web site", quote := "list of approved enrollee satisfaction survey" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "d", some 14⟩, rules := [{ kind := .power, who := "HHS", what := "remove vendor from approved list or deem survey results ineligible", cond := ["vendor non-compliant with standards in paragraph (b)"], refs := [⟨UsLaw.Cfr.T45.«s156.1105», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.1105», "c", some 13⟩], quote := "survey vendor may be removed from" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1105», "e", some 15⟩, rules := [{ kind := .right, who := "enrollee satisfaction survey vendor", what := "appeal disapproval within 15 days by submitting additional documentation", when := "within 15 days from receipt", refs := [⟨UsLaw.Cfr.T45.«s156.1105», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.1105», "b", some 1⟩], quote := "may appeal HHS's decision by notifying" },
-        { kind := .duty, who := "HHS", what := "make final approval determination within 30 days from receipt", when := "within 30 days from receipt", quote := "make a final approval determination within 30" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s156_1110 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s156.1110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1110», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1110», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer contracting with >50 bed hospital", what := "verify hospital is Medicare-certified or has Medicaid-only CCN and conditions", when := "for plan years beginning before January 1, 2017", refs := [⟨UsLaw.Cfr.T45.«s156.1110», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T45.«s156.1110», "a/1/ii", some 3⟩], quote := "must verify that the hospital" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1110», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1110», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1110», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1110», "a/2/i/A", some 6⟩, rules := [{ kind := .duty, who := "QHP issuer contracting with >50 bed hospital", what := "verify hospital utilizes patient safety evaluation system and discharge mechanism", cond := ["hospital does not implement initiative under (a)(2)(ii)"], when := "for plan years beginning on or after January 1, 2017", refs := [⟨UsLaw.Cfr.T45.«s156.1110», "a/2/ii", some 8⟩, ⟨UsLaw.Cfr.T42.«s3.20», "", none⟩], quote := "Utilizes a patient safety evaluation system" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1110», "a/2/i/B", some 7⟩, rules := [{ kind := .duty, who := "QHP issuer contracting with >50 bed hospital", what := "verify hospital implements comprehensive person-centered discharge mechanism", cond := ["hospital does not implement initiative under (a)(2)(ii)"], when := "for plan years beginning on or after January 1, 2017", refs := [⟨UsLaw.Cfr.T45.«s156.1110», "a/2/ii", some 8⟩], quote := "Implements a mechanism for comprehensive person-centered" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1110», "a/2/ii", some 8⟩, rules := [{ kind := .duty, who := "QHP issuer contracting with >50 bed hospital", what := "verify hospital implements evidence-based quality improvement initiative", cond := ["hospital does not meet (a)(2)(i)"], when := "for plan years beginning on or after January 1, 2017", refs := [⟨UsLaw.Cfr.T45.«s156.1110», "a/2/i/A", some 6⟩, ⟨UsLaw.Cfr.T45.«s156.1110», "a/2/i/B", some 7⟩], quote := "Implements an evidence-based initiative, to improve" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1110», "a/3", some 9⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "ensure each QHP meets patient safety standards", quote := "ensure that each of its QHPs" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1110», "b", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1110», "b/1", some 11⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "collect CCN from contracted hospitals with greater than 50 beds", when := "for plan years beginning before January 1, 2017", refs := [⟨UsLaw.Cfr.T45.«s156.1110», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1110», "b/2", some 12⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "collect patient safety compliance information from contracted >50 bed hospitals", when := "for plan years beginning on or after January 1, 2017", refs := [⟨UsLaw.Cfr.T45.«s156.1110», "a/2", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1110», "c/1", some 14⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide requested patient safety documentation to Exchange", refs := [⟨UsLaw.Cfr.T45.«s156.1110», "b", some 10⟩], quote := "make available to the Exchange the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1110», "c/2", some 15⟩, rules := [{ kind := .duty, who := "multi-State plan issuer", what := "provide patient safety documentation to OPM", refs := [⟨UsLaw.Cfr.T45.«s156.1110», "b", some 10⟩, ⟨UsLaw.Cfr.T45.«s155.1000», "a", some 0⟩], quote := "must provide the documentation described in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15] }
-
-noncomputable def c_s156_1120 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s156.1120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1120», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "submit quality rating data to HHS and Exchanges for eligible QHPs", quote := "must submit data to HHS and" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1120», "a/2", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "submit validated data in form and manner specified by HHS", quote := "must submit data that has been" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1120», "a/3", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "include only enrollee information at level specified by HHS", quote := "must include in its data submission" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1120», "b", some 4⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "submit quality rating data annually on timeline specified by HHS", quote := "annually submit data necessary to calculate" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1120», "c", some 5⟩, rules := [{ kind := .permission, who := "QHP issuer", what := "reference quality ratings for its QHPs in marketing materials", quote := "may reference the quality ratings for" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1120», "d", some 6⟩, rules := [{ kind := .duty, who := "multi-State plan issuer", what := "provide quality rating data to OPM", refs := [⟨UsLaw.Cfr.T45.«s156.1120», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s155.1000», "a", some 0⟩], quote := "must provide the data described in" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s156_1125 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s156.1125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1125», "a", some 0⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "contract with HHS-approved ESS vendor and authorize survey reporting", refs := [⟨UsLaw.Cfr.T45.«s156.1105», "", none⟩], quote := "must contract with an HHS-approved enrollee" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1125», "b/1", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "collect survey data for each qualified QHP following HHS sampling methodology", quote := "must collect data for each QHP" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1125», "b/2", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "submit validated data to contracted ESS vendor", quote := "submit this data to its contracted" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1125», "b/3", some 4⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "include only enrollee information at level specified by HHS", quote := "must include in its data submission" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1125», "c", some 5⟩, rules := [{ kind := .permission, who := "QHP issuer", what := "reference survey results for its QHPs in marketing materials", quote := "may reference the survey results for" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1125», "d", some 6⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "submit survey data annually to contracted ESS vendor on HHS timeline", quote := "annually submit data necessary to conduct" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1125», "e", some 7⟩, rules := [{ kind := .duty, who := "multi-State plan issuer", what := "provide survey data to OPM", refs := [⟨UsLaw.Cfr.T45.«s156.1125», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s155.1000», "a", some 0⟩], quote := "must provide the data described in" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s156_1130 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s156.1130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1130», "a", some 0⟩, rules := [{ kind := .duty, who := "QHP issuer participating in Exchange 2+ years", what := "implement and report on quality improvement strategy for each QHP", quote := "must implement and report on a" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1130», "b", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "submit validated data specified by Exchange for evaluation of strategies", refs := [⟨UsLaw.Cfr.T45.«s155.200», "d", some 3⟩], quote := "must submit data that has been" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1130», "c", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "submit data annually to evaluate compliance with quality improvement standards", refs := [⟨UsLaw.Cfr.T45.«s156.1130», "a", some 0⟩], quote := "must submit data annually to evaluate" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1130», "d", some 3⟩, rules := [{ kind := .duty, who := "multi-State plan issuer", what := "provide quality improvement data to OPM", refs := [⟨UsLaw.Cfr.T45.«s156.1130», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s155.1000», "a", some 0⟩], quote := "must provide the data described in" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s156_1210 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s156.1210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1210», "a", some 0⟩, rules := [{ kind := .duty, who := "issuer", what := "describe report inaccuracies to HHS or State Exchange within 90 days", when := "within 90 calendar days", quote := "must, in a form and manner" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1210», "b", some 1⟩, rules := [{ kind := .duty, who := "HHS", what := "resolve inaccuracy identified after 90 days if promptly notified without negligence", cond := ["conditions in (b)(1) and (b)(2) are met"], refs := [⟨UsLaw.Cfr.T45.«s156.1210», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.1210», "b/1", some 2⟩, ⟨UsLaw.Cfr.T45.«s156.1210», "b/2", some 3⟩], quote := "HHS will consider and work with" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1210», "b/1", some 2⟩, rules := [{ kind := .duty, who := "issuer", what := "notify HHS or State Exchange within 15 days of identifying inaccuracy", when := "within 15 calendar days", quote := "promptly notifies HHS or the State" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1210», "b/2", some 3⟩, rules := [{ kind := .effect, who := "late submission", what := "failure to identify and submit inaccuracy timely not unreasonable or negligent", quote := "was not unreasonable or due to" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1210», "c", some 4⟩, rules := [{ kind := .procedure, who := "issuer", what := "describe report inaccuracies within 3 years from end of plan year", exc := ["plan years 2015 through 2019"], refs := [⟨UsLaw.Cfr.T45.«s156.1210», "b", some 1⟩], quote := "describe all inaccuracies identified in a" },
-        { kind := .procedure, who := "issuer", what := "describe report inaccuracies for 2015-2019 plan years before January 1, 2024", when := "before January 1, 2024", refs := [⟨UsLaw.Cfr.T45.«s156.1210», "b", some 1⟩], quote := "describe all inaccuracies identified in a payment and collections report before January 1, 2024" },
-        { kind := .duty, who := "issuer", what := "notify Exchange entity and repay overpayments if error discovered late", quote := "must notify HHS, the State Exchange" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1210», "d", some 5⟩, rules := [{ kind := .duty, who := "issuer", what := "confirm payment report accuracy or dispute inaccuracies at end of year", when := "at the end of each payment year", quote := "must, in a form and manner" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s156_1215 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s156.1215»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1215», "a", some 0⟩, rules := [{ kind := .duty, who := "HHS", what := "net payments owed against amounts due under same TIN in 2014", when := "in 2014", quote := "HHS will net payments owed to" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1215», "b", some 1⟩, rules := [{ kind := .power, who := "HHS", what := "net payments owed against amounts due to Federal Government", quote := "HHS may net payments owed to" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1215», "c", some 2⟩, rules := [{ kind := .effect, who := "net amount owed to Federal Government", what := "deemed a determination of a debt", quote := "is a determination of a debt" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s156_1220 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s156.1220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "a", some 0⟩, rules := [{ kind := .permission, who := "issuer", what := "file request for reconsideration to contest errors", refs := [⟨UsLaw.Cfr.T45.«s156.1220», "a/i", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.1220», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T45.«s156.1220», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.1220», "a/iv", some 4⟩, ⟨UsLaw.Cfr.T45.«s156.1220», "a/v", some 5⟩, ⟨UsLaw.Cfr.T45.«s156.1220», "a/vi", some 6⟩, ⟨UsLaw.Cfr.T45.«s156.1220», "a/vii", some 7⟩, ⟨UsLaw.Cfr.T45.«s156.1220», "a/viii", some 8⟩], quote := "An issuer may file a request" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "a/i", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "a/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "a/iii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "a/iv", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "a/v", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "a/vi", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "a/vii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "a/viii", some 8⟩, rules := [{ kind := .permission, who := "issuer", what := "file reconsideration request", cond := ["amount in dispute meets materiality threshold"], amt := ">= 1% or $10,000", refs := [⟨UsLaw.Cfr.T45.«s156.1220», "a/i", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.1220», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T45.«s156.1220», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.1220», "a/iv", some 4⟩, ⟨UsLaw.Cfr.T45.«s156.1220», "a/v", some 5⟩, ⟨UsLaw.Cfr.T45.«s156.1220», "a/vi", some 6⟩, ⟨UsLaw.Cfr.T45.«s156.1220», "a/vii", some 7⟩, ⟨UsLaw.Cfr.T45.«s156.1220», "a/viii", some 8⟩], quote := "an issuer may file a request" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "i", some 9⟩, rules := [{ kind := .duty, who := "HHS", what := "adjust risk adjustment State payments and charges", cond := ["impact to HHS-RADV adjustments >= $10,000"], amt := ">= $10,000", refs := [⟨UsLaw.Cfr.T45.«s156.1220», "a/vii", some 7⟩, ⟨UsLaw.Cfr.T45.«s156.1220», "a/viii", some 8⟩], quote := "HHS will only take action to" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "ii/i", some 11⟩, rules := [{ kind := .procedure, who := "issuer", what := "file reconsideration request within 60 calendar days of notification", when := "within 60 calendar days", quote := "within 60 calendar days after the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "ii/ii", some 12⟩, rules := [{ kind := .procedure, who := "issuer", what := "file reconsideration request within 30 calendar days of notification", when := "within 30 calendar days", refs := [⟨UsLaw.Cfr.T45.«s153.310», "e", some 20⟩], quote := "within 30 calendar days of the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "ii/iii", some 13⟩, rules := [{ kind := .procedure, who := "issuer", what := "file reconsideration request within 30 calendar days of publication", when := "within 30 calendar days", quote := "within 30 calendar days of publication" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "ii/iv", some 14⟩, rules := [{ kind := .procedure, who := "issuer", what := "file reconsideration request within 30 calendar days of notification", when := "within 30 calendar days", refs := [⟨UsLaw.Cfr.T45.«s153.240», "b/1/ii", some 7⟩], quote := "within 30 calendar days of the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "ii/v", some 15⟩, rules := [{ kind := .procedure, who := "issuer", what := "file reconsideration request within 30 calendar days of notification", when := "within 30 calendar days", quote := "within 30 calendar days of the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "ii/vi", some 16⟩, rules := [{ kind := .procedure, who := "issuer", what := "file reconsideration request within 60 calendar days of decision", when := "within 60 calendar days", quote := "within 60 calendar days of the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "ii/vii", some 17⟩, rules := [{ kind := .procedure, who := "issuer", what := "file reconsideration request within 30 calendar days of notification", when := "within 30 calendar days", refs := [⟨UsLaw.Cfr.T45.«s153.510», "d", some 7⟩], quote := "within 30 calendar days of the" },
-        { kind := .duty, who := "issuer", what := "specify challenged findings or issues and reasons in request", quote := "The request for reconsideration must specify" },
-        { kind := .permission, who := "issuer", what := "request reconsideration for processing, methodology, or mathematical error", cond := ["issue previously notified and remains unresolved"], refs := [⟨UsLaw.Cfr.T45.«s153.630», "d/2", some 24⟩, ⟨UsLaw.Cfr.T45.«s153.630», "d/3", some 25⟩, ⟨UsLaw.Cfr.T45.«s153.710», "d/2", some 5⟩], quote := "a reconsideration with respect to a" },
-        { kind := .permission, who := "issuer", what := "request reconsideration for advance payments or user fees", cond := ["issue previously identified under § 156.1210 and unresolved", "late discovery not due to misconduct"], refs := [⟨UsLaw.Cfr.T45.«s156.1210», "", none⟩], quote := "a reconsideration with respect to advance" },
-        { kind := .permission, who := "issuer", what := "include additional documentary evidence in reconsideration request", exc := ["data was to have been filed by deadline"], quote := "The issuer may include in the" },
-        { kind := .duty, who := "HHS", what := "review determinations, evidence, findings, and submitted documentary evidence", quote := "In conducting the reconsideration, HHS will" },
-        { kind := .power, who := "HHS", what := "review other relevant evidence provided to issuer with rebuttal opportunity", quote := "HHS may also review any other" },
-        { kind := .duty, who := "issuer", what := "prove case by preponderance of evidence for factual issues", quote := "The issuer must prove its case" },
-        { kind := .duty, who := "HHS", what := "inform issuer of reconsideration decision in writing", quote := "HHS will inform the issuer of" },
-        { kind := .effect, who := "reconsideration decision", what := "binds advance payments and user fee decisions finally", quote := "A reconsideration decision is final and" },
-        { kind := .effect, who := "reconsideration decision", what := "is subject to request for informal hearing", exc := ["regarding advance payments or user fees"], refs := [⟨UsLaw.Cfr.T45.«s156.1220», "ii/vii/1", some 18⟩], quote := "A reconsideration decision with respect to" },
-        { kind := .permission, who := "issuer", what := "request informal hearing before CMS hearing officer", quote := "An issuer may request an informal" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "ii/vii/1", some 18⟩, rules := [{ kind := .procedure, who := "issuer", what := "file informal hearing request in writing within 30 days", when := "within 30 calendar days", quote := "A request for an informal hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "ii/vii/2", some 19⟩, rules := [{ kind := .duty, who := "issuer", what := "include copy of reconsideration decision and specify challenged issues", quote := "The request for informal hearing must" },
-        { kind := .permission, who := "HHS", what := "submit statement of reasons for reconsideration decision", quote := "HHS may submit for review by" },
-        { kind := .right, who := "issuer", what := "receive written notice of informal hearing time and place", when := "at least 15 calendar days before", quote := "The issuer will receive a written" },
-        { kind := .prohibition, who := "CMS hearing officer", what := "receive testimony or accept unpresented new evidence", quote := "The CMS hearing officer will neither" },
-        { kind := .duty, who := "CMS hearing officer", what := "review only documentary evidence provided and record before HHS", quote := "The CMS hearing officer will review" },
-        { kind := .permission, who := "issuer", what := "be represented by counsel in informal hearing", quote := "The issuer may be represented by" },
-        { kind := .duty, who := "issuer", what := "prove case by clear and convincing evidence for facts", quote := "must prove its case by clear" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "ii/vii/4", some 21⟩, rules := [{ kind := .duty, who := "CMS hearing officer", what := "send informal hearing decision and reasons to issuer", quote := "The CMS hearing officer will send" },
-        { kind := .effect, who := "decision of CMS hearing officer", what := "is final and binding subject to Administrator's review", refs := [⟨UsLaw.Cfr.T45.«s156.1220», "ii/c/1", some 23⟩], quote := "The decision of the CMS hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "ii/c/1", some 23⟩, rules := [{ kind := .permission, who := "issuer or CMS", what := "request review by Administrator of CMS within 15 days", when := "within 15 calendar days", quote := "Either the issuer or CMS may" },
-        { kind := .permission, who := "issuer or CMS", what := "submit statement supporting decision of CMS hearing officer", quote := "The issuer or CMS may submit" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "ii/c/2", some 24⟩, rules := [{ kind := .power, who := "Administrator of CMS", what := "elect to review or decline review of decision", quote := "Administrator of CMS has the discretion" },
-        { kind := .duty, who := "Administrator of CMS", what := "review statements and record and determine to uphold, reverse, modify", cond := ["Administrator of CMS elects review"], quote := "Administrator of CMS will also review" },
-        { kind := .duty, who := "issuer or CMS", what := "prove case by clear and convincing evidence for facts", quote := "issuer or CMS must prove its" },
-        { kind := .duty, who := "Administrator of CMS", what := "send decision and reasons to issuer", quote := "Administrator of CMS will send the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1220», "ii/c/3", some 25⟩, rules := [{ kind := .effect, who := "determination of Administrator of CMS", what := "is final and binding", quote := "Administrator of CMS's determination is final" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 23, some 24, some 25] }
-
-noncomputable def c_s156_1230 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s156.1230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1230», "a", some 0⟩, rules := [{ kind := .permission, who := "QHP issuer", what := "enroll applicant directly in manner considered through Exchange", cond := ["Exchange options", "issuer complies with requirements"], quote := "A QHP issuer that is directly" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1230», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "follow enrollment process for qualified individuals consistent with § 156.265", refs := [⟨UsLaw.Cfr.T45.«s156.265», "", none⟩], quote := "The QHP issuer follows the enrollment" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1230», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide website viewing of QHPs with specified data elements", refs := [⟨UsLaw.Cfr.T45.«s155.205», "b/1/i", some 3⟩], quote := "The QHP issuer's Web site provides" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1230», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "clearly distinguish eligible QHPs from non-QHPs and indicate tax credit rules", quote := "The QHP issuer's Web site clearly" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1230», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "inform applicants of other QHPs via universal disclaimer and link", quote := "The QHP issuer informs all applicants" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1230», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "allow applicants to select and attest to tax credit amount", quote := "The QHP issuer's Web site allows" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1230», "a/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1230», "b", some 8⟩, rules := [{ kind := .permission, who := "QHP issuer", what := "directly enroll applicants through Exchange if permitted by State law", scope := "Federally-facilitated Exchange", refs := [⟨UsLaw.Cfr.T45.«s156.1230», "a", some 0⟩], quote := "individual market Federally-facilitated Exchanges will" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1230», "b/1", some 9⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "comply with applicable requirements in § 155.221", refs := [⟨UsLaw.Cfr.T45.«s155.221», "", none⟩], quote := "The QHP issuer must comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1230», "b/2", some 10⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide correct information without material omission to consumers", scope := "Federally-facilitated Exchange", quote := "The QHP issuer must provide consumers" },
-        { kind := .prohibition, who := "QHP issuer", what := "engage in misleading, coercive, or discriminatory marketing or conduct", scope := "Federally-facilitated Exchange", quote := "refrain from marketing or conduct that" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s156_1240 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s156.1240»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1240», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1240», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "follow premium payment process established by Exchange", refs := [⟨UsLaw.Cfr.T45.«s155.240», "", none⟩], quote := "Follow the premium payment process established" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1240», "a/2", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "accept specified payment methods and present options equally", scope := "individual market", quote := "accept paper checks, cashier's checks, money" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1240», "a/3", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "accept premium payments made in connection with HRA or QSEHRA", scope := "individual market", refs := [⟨UsLaw.Cfr.T45.«s156.1240», "a/2", some 2⟩, ⟨UsLaw.Cfr.T45.«s146.123», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s9831», "d/2", some 15⟩], quote := "accept premium payments made by or" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1240», "b", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s156_1250 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s156.1250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1250», "", none⟩, rules := [{ kind := .duty, who := "issuer or downstream entity", what := "accept premium and cost-sharing payments from specified third-party entities", scope := "individual market QHPs", refs := [⟨UsLaw.Cfr.T45.«s156.1250», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.1250», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.1250», "c", some 2⟩], quote := "must accept premium and cost-sharing payments" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1250», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1250», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1250», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
 
 noncomputable def c_s156_1255 : Coverage :=
   { sec := UsLaw.Cfr.T45.«s156.1255»,
     items := [
       { loc := ⟨UsLaw.Cfr.T45.«s156.1255», "", none⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "include specified information in renewal or re-enrollment notice", refs := [⟨UsLaw.Cfr.T45.«s156.1255», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.1255», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.1255», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s156.1255», "d", some 3⟩, ⟨UsLaw.Cfr.T45.«s147.106», "", none⟩, ⟨UsLaw.Cfr.T45.«s147.106», "b/5", some 8⟩, ⟨UsLaw.Cfr.T45.«s147.106», "c/1", some 11⟩, ⟨UsLaw.Cfr.T45.«s147.106», "f/1", some 42⟩, ⟨UsLaw.Cfr.T45.«s155.335», "", none⟩], quote := "must include the following information in" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s156.1255», "a", some 0⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "provide premium and advance payment tax credit information", quote := "Premium and advance payment of the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1255», "b", some 1⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "provide explanation of requirement to report changes to Exchange", refs := [⟨UsLaw.Cfr.T45.«s155.335», "e", some 16⟩], quote := "An explanation of the requirement to" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.1255», "b", some 1⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "provide explanation of requirement to report changes to Exchange", refs := [⟨UsLaw.Cfr.T45.«s155.335», "e", some 17⟩], quote := "An explanation of the requirement to" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s156.1255», "c", some 2⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "provide explanation of reconciliation process for advance payments", cond := ["enrollment group includes enrollee receiving advance payments"], refs := [⟨UsLaw.Cfr.T26.«s1.36B-4», "", none⟩], quote := "explanation of the reconciliation process for" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1255», "d", some 3⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "explain cost-sharing reductions silver-level restriction for non-Indians", cond := ["enrollee receives CSR and no silver-level QHP remains"], quote := "explanation that in accordance with § 155.305(g)(1)(ii)" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s156.1255», "d", some 3⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "explain cost-sharing reductions silver-level restriction for non-Indians", cond := ["enrollee receives CSR and no silver-level QHP remains"], refs := [⟨UsLaw.Cfr.T45.«s155.305», "g/1/ii", some 56⟩], quote := "explanation that in accordance with § 155.305(g)(1)(ii)" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
 noncomputable def c_s156_1256 : Coverage :=
   { sec := UsLaw.Cfr.T45.«s156.1256»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s156.1256», "", none⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "notify enrollees of display errors and special enrollment period", cond := ["directed by Federally-facilitated Exchange"], when := "within 30 calendar days", quote := "must notify its enrollees of material" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s156.1256», "", none⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "notify enrollees of display errors and special enrollment period", cond := ["directed by Federally-facilitated Exchange"], when := "within 30 calendar days", refs := [⟨UsLaw.Cfr.T45.«s155.420», "d/12", some 72⟩], quote := "must notify its enrollees of material" }] }],
     worded := [none] }
+
+noncomputable def c_s156_130 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.130»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.130», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.130», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "health plan", what := "cost sharing cannot exceed 2014 IRC § 223 self-only limit", when := "plan year in calendar year 2014", refs := [⟨UsLaw.Usc.T26.«s223», "c/2/A/ii/I", some 60⟩], quote := "For self-only coverage—the annual dollar limit" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.130», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "health plan", what := "cost sharing cannot exceed 2014 IRC § 223 other limit", when := "plan year in calendar year 2014", refs := [⟨UsLaw.Usc.T26.«s223», "c/2/A/ii/II", some 61⟩], quote := "For other than self-only coverage—the annual" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.130», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.130», "a/2/i", some 5⟩, rules := [{ kind := .duty, who := "health plan", what := "cost sharing cannot exceed 2014 limit adjusted by premium percentage", exc := ["/us/cfr/t45/s156.136", "/us/cfr/t45/s156.155/a/3/ii"], when := "plan year after 2014", refs := [⟨UsLaw.Cfr.T45.«s156.136», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.155», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T45.«s156.130», "e", some 10⟩], quote := "For self-only coverage—the dollar limit for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.130», "a/2/ii", some 6⟩, rules := [{ kind := .duty, who := "health plan", what := "cost sharing cannot exceed twice self-only limit", exc := ["/us/cfr/t45/s156.136", "/us/cfr/t45/s156.155/a/3/ii"], when := "plan year after 2014", refs := [⟨UsLaw.Cfr.T45.«s156.130», "a/2/i", some 5⟩, ⟨UsLaw.Cfr.T45.«s156.136», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.155», "a/3/ii", some 5⟩], quote := "twice the dollar limit for self-only coverage" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.130», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.130», "c", some 8⟩, rules := [{ kind := .exemption, who := "network plan", what := "out-of-network cost sharing need not count toward limit", refs := [⟨UsLaw.Cfr.T45.«s156.130», "a", some 0⟩], quote := "cost sharing paid by, or on behalf" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.130», "d", some 9⟩, rules := [{ kind := .effect, who := "health plan", what := "round down post-2014 limit increases to multiple of 50", when := "plan year after 2014", amt := "$50", refs := [⟨UsLaw.Cfr.T45.«s156.130», "a", some 0⟩], quote := "will be rounded down, to the next" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.130», "e", some 10⟩, rules := [{ kind := .definition, who := "premium adjustment percentage", what := "percentage by which prior year per capita premium exceeds 2013", quote := "The premium adjustment percentage is the percentage" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.130», "f", some 11⟩, rules := [{ kind := .effect, who := "health plan", what := "subpart does not derogate § 147.130 preventive requirements", refs := [⟨UsLaw.Cfr.T45.«s147.130», "", none⟩], quote := "Nothing in this subpart is in derogation" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.130», "g", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.130», "g/1", some 13⟩, rules := [{ kind := .duty, who := "health plan", what := "provide emergency services without restrictive prior authorization or limitations", quote := "Without imposing any requirement under the plan" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.130», "g/2", some 14⟩, rules := [{ kind := .duty, who := "health plan", what := "limit out-of-network emergency cost-sharing per § 147.138(b)(3)", refs := [⟨UsLaw.Cfr.T45.«s147.138», "b/3", some 41⟩], quote := "cost-sharing must be limited as provided in" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.130», "h", some 15⟩, rules := [{ kind := .permission, who := "health plan", what := "count drug manufacturer direct support toward cost-sharing limitation", refs := [⟨UsLaw.Cfr.T45.«s156.130», "a", some 0⟩], quote := "may be, but are not required to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s156_135 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.135»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "a", some 0⟩, rules := [{ kind := .duty, who := "issuer", what := "use HHS AV Calculator to calculate plan AV", exc := ["b", "d"], refs := [⟨UsLaw.Cfr.T45.«s156.135», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.135», "d", some 13⟩], quote := "issuer must use the AV Calculator developed" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "b/1", some 2⟩, rules := [{ kind := .duty, who := "issuer", what := "submit actuarial certification on chosen alternative methodology", refs := [⟨UsLaw.Cfr.T45.«s156.135», "b/2", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.135», "b/3", some 6⟩], quote := "Submit the actuarial certification from an actuary" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "b/2/i", some 4⟩, rules := [{ kind := .procedure, who := "issuer", what := "estimate plan design fit into AV Calculator parameters", refs := [⟨UsLaw.Cfr.T45.«s156.135», "b/2/ii", some 5⟩], quote := "Estimating a fit of its plan design" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "actuary", what := "certify plan design fit under accepted actuarial principles", refs := [⟨UsLaw.Cfr.T45.«s156.135», "b/2/i", some 4⟩], quote := "certify that the plan design was fit" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "b/3", some 6⟩, rules := [{ kind := .procedure, who := "issuer", what := "calculate AV using calculator and certified actuarial adjustments", quote := "Use the AV Calculator to determine the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "b/4", some 7⟩, rules := [{ kind := .prohibition, who := "issuer", what := "exclude out-of-network cost-sharing from alternate AV calculation", refs := [⟨UsLaw.Cfr.T45.«s156.135», "b/2", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.135», "b/3", some 6⟩], quote := "may include only in-network cost-sharing, including" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "c/1", some 9⟩, rules := [{ kind := .effect, who := "non-individual plan", what := "count employer HSA contributions and HRA amounts toward spending", refs := [⟨UsLaw.Cfr.T45.«s156.135», "c", some 8⟩], quote := "Counted towards the total anticipated medical spending" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "c/2", some 10⟩, rules := [{ kind := .effect, who := "non-individual plan", what := "adjust spending to account for HSA contributions and HRAs", refs := [⟨UsLaw.Cfr.T45.«s156.135», "c/2/i", some 11⟩, ⟨UsLaw.Cfr.T45.«s156.135», "c/2/ii", some 12⟩], quote := "Adjusted to reflect the expected spending for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "c/2/i", some 11⟩, rules := [{ kind := .effect, who := "non-individual plan", what := "account for current year HSA contributions in AV", refs := [⟨UsLaw.Cfr.T45.«s156.135», "c/2", some 10⟩], quote := "Any current year HSA contributions are accounted" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "c/2/ii", some 12⟩, rules := [{ kind := .effect, who := "non-individual plan", what := "account for current year integrated HRA amounts", refs := [⟨UsLaw.Cfr.T45.«s156.135», "c/2", some 10⟩], quote := "amounts newly made available under such integrated" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "d", some 13⟩, rules := [{ kind := .power, who := "HHS", what := "approve state-specific standard population data set for AV", when := "beginning in 2015", refs := [⟨UsLaw.Cfr.T45.«s156.135», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.135», "d/1", some 14⟩, ⟨UsLaw.Cfr.T45.«s156.135», "d/2", some 15⟩, ⟨UsLaw.Cfr.T45.«s156.135», "d/3", some 16⟩, ⟨UsLaw.Cfr.T45.«s156.135», "d/4", some 17⟩, ⟨UsLaw.Cfr.T45.«s156.135», "e", some 18⟩], quote := "if submitted by the State and approved" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "d/1", some 14⟩, rules := [{ kind := .other, who := "state data set", what := "must support AV calculation for full market range", refs := [⟨UsLaw.Cfr.T45.«s156.135», "d", some 13⟩], quote := "Supports the calculation of AVs for the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "d/2", some 15⟩, rules := [{ kind := .other, who := "state data set", what := "derived from non-elderly population for post-2014 coverage", refs := [⟨UsLaw.Cfr.T45.«s156.135», "d", some 13⟩], quote := "Is derived from a non-elderly population" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "d/3", some 16⟩, rules := [{ kind := .other, who := "state data set", what := "stable patterns and covers substantial majority of insured", refs := [⟨UsLaw.Cfr.T45.«s156.135», "d", some 13⟩, ⟨UsLaw.Cfr.T45.«s156.135», "d/2", some 15⟩], quote := "Is large enough that: (i) The" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "d/4", some 17⟩, rules := [{ kind := .other, who := "state data set", what := "statistically reliable basis containing typical market claims data", refs := [⟨UsLaw.Cfr.T45.«s156.135», "d", some 13⟩], quote := "Is a statistically reliable and stable basis" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "e", some 18⟩, rules := [{ kind := .effect, who := "health plan", what := "use default standard population unless HHS approves state data", refs := [⟨UsLaw.Cfr.T45.«s156.135», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.135», "d", some 13⟩, ⟨UsLaw.Cfr.T45.«s156.135», "f", some 19⟩], quote := "AV will be calculated using the default" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "f", some 19⟩, rules := [{ kind := .duty, who := "HHS", what := "develop default standard population and summary statistics", refs := [⟨UsLaw.Cfr.T45.«s156.135», "a", some 0⟩], quote := "default standard population for AV calculation will" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.135», "g", some 20⟩, rules := [{ kind := .duty, who := "HHS", what := "update AV Calculator annually for material changes", quote := "HHS will update the AV Calculator annually" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s156_136 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.136»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.136», "", none⟩, rules := [{ kind := .permission, who := "issuer", what := "offer individual bronze plans exceeding § 156.130 cost-sharing", cond := ["offers compliant bronze plan in same service area", "exceeds by $50 increments to reach bronze AV"], when := "plan years on/after January 1, 2027", amt := "<= 130% ACA § 1302(c)(1) limit", scope := "individual market", refs := [⟨UsLaw.Cfr.T45.«s156.130», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.135», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.140», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.140», "b/1", some 2⟩, ⟨UsLaw.Cfr.T45.«s156.140», "c", some 6⟩], quote := "issuer may also offer within the same" }] }],
+    worded := [none] }
+
+noncomputable def c_s156_140 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.140»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.140», "a", some 0⟩, rules := [{ kind := .effect, who := "health plan", what := "AV within de minimis variation determines coverage level", refs := [⟨UsLaw.Cfr.T45.«s156.135», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.140», "c", some 6⟩], quote := "determines whether a health plan offers a" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.140», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.140», "b/1", some 2⟩, rules := [{ kind := .definition, who := "bronze health plan", what := "health plan having an AV of 60 percent", amt := "60%", quote := "bronze health plan is a health plan" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.140», "b/2", some 3⟩, rules := [{ kind := .definition, who := "silver health plan", what := "health plan having an AV of 70 percent", amt := "70%", quote := "silver health plan is a health plan" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.140», "b/3", some 4⟩, rules := [{ kind := .definition, who := "gold health plan", what := "health plan having an AV of 80 percent", amt := "80%", quote := "gold health plan is a health plan" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.140», "b/4", some 5⟩, rules := [{ kind := .definition, who := "platinum health plan", what := "health plan having an AV of 90 percent", amt := "90%", quote := "platinum health plan is a health plan" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.140», "c/1", some 7⟩, rules := [{ kind := .definition, who := "allowable variation in AV", what := "-4 to +2 percentage points, or -4 to +5 for qualifying bronze", amt := "-4% to +2%, -4% to +5%", refs := [⟨UsLaw.Cfr.T45.«s156.140», "b/1", some 2⟩, ⟨UsLaw.Usc.T26.«s223», "c/2", some 54⟩], quote := "allowable variation in the AV of a" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.140», "c/2", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8] }
+
+noncomputable def c_s156_145 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.145»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.145», "a", some 0⟩, rules := [{ kind := .effect, who := "employer-sponsored plan", what := "provides minimum value", cond := ["plan benefits cover >=60% total allowed costs", "includes substantial inpatient and physician services"], quote := "provides minimum value (MV) only if" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.145», "a/1", some 1⟩, rules := [{ kind := .permission, who := "employer-sponsored plan", what := "determine minimum value using MV Calculator", refs := [⟨UsLaw.Cfr.T45.«s156.145», "b", some 5⟩], quote := "The MV Calculator to be made" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.145», "a/2", some 2⟩, rules := [{ kind := .permission, who := "employer-sponsored plan", what := "determine minimum value using HHS and IRS safe harbor", quote := "Any safe harbor established by HHS" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.145», "a/3", some 3⟩, rules := [{ kind := .permission, who := "group health plan", what := "seek actuarial certification to determine MV", cond := ["plan contains non-standard features"], refs := [⟨UsLaw.Cfr.T45.«s156.145», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.145», "a/2", some 2⟩], quote := "seek certification by an actuary" },
+        { kind := .duty, who := "member of the American Academy of Actuaries", what := "determine MV based on generally accepted actuarial principles", cond := ["group health plan seeks certification"], quote := "determination of MV must be made" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.145», "a/4", some 4⟩, rules := [{ kind := .effect, who := "plan in the small group market", what := "satisfies minimum value", cond := ["meets coverage levels under § 156.140"], refs := [⟨UsLaw.Cfr.T45.«s156.140», "", none⟩], quote := "satisfies minimum value" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.145», "b/1", some 6⟩, rules := [{ kind := .permission, who := "group health plan", what := "seek actuary to adjust MV Calculator result", cond := ["uses calculator and offers EHB outside parameters"], refs := [⟨UsLaw.Cfr.T45.«s156.145», "a/1", some 1⟩], quote := "seek an actuary, who is a" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.145», "b/2", some 7⟩, rules := [{ kind := .permission, who := "group health plan", what := "count all plan benefits included in any EHB-benchmark", refs := [⟨UsLaw.Cfr.T45.«s156.145», "a", some 0⟩], quote := "permitted to take into account all" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.145», "c", some 8⟩, rules := [{ kind := .definition, who := "standard population for MV determinations", what := "population developed by HHS reflecting self-insured plans", refs := [⟨UsLaw.Cfr.T45.«s156.145», "a", some 0⟩], quote := "standard population for MV determinations described" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.145», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.145», "d/1", some 10⟩, rules := [{ kind := .effect, who := "annual employer contributions to HSAs and integrated HRAs", what := "counted toward total anticipated medical spending paid by plan", refs := [⟨UsLaw.Cfr.T45.«s156.145», "d", some 9⟩], quote := "Counted towards the total anticipated medical" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.145», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.145», "d/2/i", some 12⟩, rules := [{ kind := .effect, who := "annual employer contributions to HSAs", what := "adjusted to reflect expected spending for health care", refs := [⟨UsLaw.Cfr.T45.«s156.145», "d", some 9⟩], quote := "Any current year HSA contributions are" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.145», "d/2/ii", some 13⟩, rules := [{ kind := .effect, who := "amounts newly made available under integrated HRAs", what := "adjusted to reflect expected spending for health care", refs := [⟨UsLaw.Cfr.T45.«s156.145», "d", some 9⟩], quote := "The amounts newly made available under" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s156_150 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.150», "a", some 0⟩, rules := [{ kind := .prohibition, who := "stand-alone dental plan", what := "impose cost sharing exceeding limits", amt := "$350 for one child, $700 for two or more", scope := "Exchange", refs := [⟨UsLaw.Cfr.T45.«s155.1065», "", none⟩], quote := "cost sharing may not exceed $350" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.150», "a/1", some 1⟩, rules := [{ kind := .effect, who := "dollar limit for one covered child", what := "increased by dental CPI percent increase since 2016", when := "plan years beginning after 2017", refs := [⟨UsLaw.Cfr.T45.«s156.150», "a", some 0⟩], quote := "dollar limit applicable to a stand-alone" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.150», "a/2", some 2⟩, rules := [{ kind := .effect, who := "dollar limit for two or more covered children", what := "twice the dollar limit for one child", when := "plan years after 2017", refs := [⟨UsLaw.Cfr.T45.«s156.150», "a/1", some 1⟩], quote := "twice the dollar limit for one" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.150», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.150», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "stand-alone dental plan", what := "use AV calculator in § 156.135", refs := [⟨UsLaw.Cfr.T45.«s156.135», "", none⟩], quote := "May not use the AV calculator" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.150», "b/2", some 5⟩, rules := [{ kind := .duty, who := "stand-alone dental plan", what := "have actuarial value certified by actuary and reported", quote := "have the plan's actuarial value of" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.150», "c", some 6⟩, rules := [{ kind := .definition, who := "consumer price index for dental services", what := "sub-component of BLS Consumer Price Index for dental", quote := "consumer price index for dental services is" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.150», "d", some 7⟩, rules := [{ kind := .effect, who := "increase in annual dollar limits", what := "rounded down to next lowest multiple of 25 dollars", refs := [⟨UsLaw.Cfr.T45.«s156.150», "a/1", some 1⟩], quote := "rounded down, to the next lowest" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s156_155 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.155», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.155», "a/1", some 1⟩, rules := [{ kind := .duty, who := "catastrophic plan", what := "meet individual market requirements and be offered only there", quote := "Meets all applicable requirements for health" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.155», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "catastrophic plan", what := "provide bronze, silver, gold, or platinum coverage level", quote := "Does not provide a bronze, silver," }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.155», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "catastrophic plan", what := "provide EHB with no benefits before cost-sharing limit", exc := ["exceptions in (a)(4), (b), or (c) apply"], when := "plan years beginning before January 1, 2028", refs := [⟨UsLaw.Cfr.T45.«s156.155», "a/4", some 6⟩, ⟨UsLaw.Cfr.T45.«s156.155», "b", some 11⟩, ⟨UsLaw.Cfr.T45.«s156.155», "c", some 12⟩], quote := "provides coverage of the essential health benefits under section 1302(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.155», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "catastrophic plan", what := "provide EHB with no benefits before 130% limit", exc := ["exceptions in (a)(4), (a)(6), (b), or (c) apply"], when := "plan years beginning on or after January 1, 2028", refs := [⟨UsLaw.Cfr.T45.«s156.155», "a/4", some 6⟩, ⟨UsLaw.Cfr.T45.«s156.155», "a/6", some 10⟩, ⟨UsLaw.Cfr.T45.«s156.155», "b", some 11⟩, ⟨UsLaw.Cfr.T45.«s156.155», "c", some 12⟩], quote := "until an amount equal to 130 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.155», "a/4", some 6⟩, rules := [{ kind := .duty, who := "catastrophic plan", what := "cover at least three primary care visits before deductible", amt := "at least 3 visits per year", quote := "coverage for at least three primary care" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.155», "a/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.155», "a/5/i", some 8⟩, rules := [{ kind := .permission, who := "catastrophic plan", what := "cover individual who has not attained age 30", quote := "Have not attained the age of 30" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.155», "a/5/ii", some 9⟩, rules := [{ kind := .permission, who := "catastrophic plan", what := "cover individual who received certificate of exemption", quote := "Have received a certificate of exemption for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.155», "a/6", some 10⟩, rules := [{ kind := .duty, who := "catastrophic plan", what := "have term of 1 year or 2 to 10 years", when := "plan years beginning on or after January 1, 2027", quote := "has a plan term of either 1" },
+        { kind := .permission, who := "catastrophic plan", what := "utilize value-based insurance designs before deductible", cond := ["plan term is at least 2 consecutive plan years"], when := "plan years beginning on or after January 1, 2027", quote := "utilize value-based insurance designs to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.155», "b", some 11⟩, rules := [{ kind := .prohibition, who := "catastrophic plan", what := "impose cost-sharing requirements for preventive services", quote := "may not impose any cost-sharing requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.155», "c", some 12⟩, rules := [{ kind := .duty, who := "catastrophic plan", what := "provide benefits preventing surprise medical bills", refs := [⟨UsLaw.Cfr.T45.«s149.110», "", none⟩, ⟨UsLaw.Cfr.T45.«s149.120», "", none⟩, ⟨UsLaw.Cfr.T45.«s149.130», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.155», "a/3", some 3⟩], quote := "must provide benefits as required under" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.155», "d", some 13⟩, rules := [{ kind := .duty, who := "each individual enrolled", what := "meet catastrophic eligibility requirements under (a)(5)", cond := ["coverage is other than self-only"], refs := [⟨UsLaw.Cfr.T45.«s156.155», "a/5", some 7⟩], quote := "each individual enrolled must meet the" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s156_20 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.20», "", none⟩, rules := [{ kind := .definition, who := "Actuarial value (AV)", what := "percentage paid by health plan of total allowed benefit costs", quote := "Actuarial value (AV) means the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.20», "1", some 0⟩, rules := [{ kind := .definition, who := "Benefit design standards", what := "coverage providing essential health benefits under ACA section 1302(b)", quote := "The essential health benefits as described" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.20», "2", some 1⟩, rules := [{ kind := .definition, who := "Benefit design standards", what := "coverage providing cost-sharing limits under ACA section 1302(c)", quote := "Cost-sharing limits as described in" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.20», "3", some 2⟩, rules := [{ kind := .definition, who := "Benefit design standards", what := "coverage providing bronze, silver, gold, platinum, or catastrophic plan levels", quote := "A bronze, silver, gold, or" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s156_200 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "a", some 0⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "have Exchange certification that each plan is QHP", cond := ["participating in an Exchange"], quote := "must have in effect a certification" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "b/1", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "comply with subpart C requirements on ongoing basis", quote := "Comply with the requirements of this" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "b/2", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "comply with Exchange processes, procedures, and requirements", refs := [⟨UsLaw.Cfr.T45.«s155.705», "", none⟩, ⟨UsLaw.Cfr.T45.«s155.706», "", none⟩], quote := "Comply with Exchange processes, procedures, and" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "b/3", some 4⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "ensure each QHP complies with benefit design standards", refs := [⟨UsLaw.Cfr.T45.«s156.20», "", none⟩], quote := "Ensure that each QHP complies with" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "b/4", some 5⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "be licensed and in good standing in each State", quote := "Be licensed and in good standing" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "b/5", some 6⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "implement quality strategies, report data, and survey enrollees", quote := "Implement and report on a quality" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "b/6", some 7⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "pay applicable user fees assessed under § 156.50", refs := [⟨UsLaw.Cfr.T45.«s156.50», "", none⟩], quote := "Pay any applicable user fees assessed" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "b/7", some 8⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "comply with standards under 45 CFR part 153", quote := "Comply with the standards under 45 CFR" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "c/1", some 10⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "offer at least one silver and one gold QHP", scope := "each service area offered in Exchange", refs := [⟨UsLaw.Cfr.T45.«s156.140», "", none⟩], quote := "At least one QHP in the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "c/2", some 11⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "offer child-only plan at same coverage level as QHPs", quote := "A child-only plan at the same" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "d", some 12⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "adhere to Exchange participation and certification conditions", quote := "must adhere to the requirements of this" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "e", some 13⟩, rules := [{ kind := .prohibition, who := "QHP issuer", what := "discriminate on basis of race, color, national origin, disability, age, sex", quote := "must not, with respect to its QHP, discriminate" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "f", some 14⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "pay same broker compensation inside and outside FFE", scope := "Federally-facilitated Exchange", quote := "pay the same broker compensation for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "g", some 15⟩, rules := [{ kind := .power, who := "Federally-facilitated Exchange", what := "certify individual market QHP only if issuer meets conditions", when := "plan years beginning before January 1, 2018", refs := [⟨UsLaw.Cfr.T45.«s156.200», "g/1", some 16⟩, ⟨UsLaw.Cfr.T45.«s156.200», "g/2", some 17⟩, ⟨UsLaw.Cfr.T45.«s156.200», "g/3", some 18⟩], quote := "may certify a QHP in the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "g/1", some 16⟩, rules := [{ kind := .other, who := "QHP issuer", what := "offer small group silver and gold QHP on SHOP", scope := "Federally-facilitated SHOP", quote := "offers through a Federally-facilitated SHOP serving" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "g/2", some 17⟩, rules := [{ kind := .other, who := "issuer group member", what := "offer small group silver and gold QHP on SHOP", cond := ["QHP issuer does not offer small group products"], scope := "Federally-facilitated SHOP", quote := "another issuer in the same issuer" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "g/3", some 18⟩, rules := [{ kind := .other, who := "issuer and issuer group", what := "have small group market share of 20 percent or less", refs := [⟨UsLaw.Cfr.T45.«s158.110», "", none⟩], quote := "Neither the issuer nor any other" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.200», "h", some 19⟩, rules := [{ kind := .duty, who := "issuer", what := "attest to complying with operational requirements", quote := "attest that it will comply with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s156_210 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.210», "a", some 0⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "set rates for entire benefit year or SHOP plan year", quote := "must set rates for an entire" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.210», "b", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "submit rate and benefit information to Exchange", quote := "submit rate and benefit information to" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.210», "c", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "submit and post rate increase justification prior to implementation", quote := "submit to the Exchange a justification" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.210», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.210», "d/1", some 4⟩, rules := [{ kind := .permission, who := "issuer of stand-alone dental plans", what := "vary premium rate by determining enrollee age", when := "benefit and plan years beginning on or after January 1, 2024", quote := "premium rate charged by an issuer" },
+        { kind := .duty, who := "issuer of stand-alone dental plans", what := "base rating and eligibility age calculation on issuance or renewal", when := "benefit and plan years beginning on or after January 1, 2024", quote := "Any age calculation for rating and" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.210», "d/2", some 5⟩, rules := [{ kind := .duty, who := "issuer of stand-alone dental plans", what := "set guaranteed rates", when := "benefit and plan years beginning on or after January 1, 2024", quote := "must set guaranteed rates" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s156_215 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.215»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.215», "a", some 0⟩, rules := [{ kind := .duty, who := "issuer", what := "meet CSR and APTC administration requirements in subpart E", cond := ["certifying QHP in individual market on Exchange"], quote := "meet the requirements related to the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.215», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s156_220 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.220», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.220», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide claims payment policies and practices", refs := [⟨UsLaw.Cfr.T45.«s156.220», "b", some 9⟩], quote := "Claims payment policies and practices" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.220», "a/2", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide periodic financial disclosures", refs := [⟨UsLaw.Cfr.T45.«s156.220», "b", some 9⟩], quote := "Periodic financial disclosures" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.220», "a/3", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide data on enrollment", refs := [⟨UsLaw.Cfr.T45.«s156.220», "b", some 9⟩], quote := "Data on enrollment" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.220», "a/4", some 4⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide data on disenrollment", refs := [⟨UsLaw.Cfr.T45.«s156.220», "b", some 9⟩], quote := "Data on disenrollment" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.220», "a/5", some 5⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide data on number of claims denied", refs := [⟨UsLaw.Cfr.T45.«s156.220», "b", some 9⟩], quote := "Data on the number of claims" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.220», "a/6", some 6⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide data on rating practices", refs := [⟨UsLaw.Cfr.T45.«s156.220», "b", some 9⟩], quote := "Data on rating practices" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.220», "a/7", some 7⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide out-of-network cost-sharing and payment information", refs := [⟨UsLaw.Cfr.T45.«s156.220», "b", some 9⟩], quote := "Information on cost-sharing and payments" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.220», "a/8", some 8⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide information on Affordable Care Act enrollee rights", refs := [⟨UsLaw.Cfr.T45.«s156.220», "b", some 9⟩], quote := "Information on enrollee rights under" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.220», "b", some 9⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "submit required information to Exchange, HHS, and State, and publish", refs := [⟨UsLaw.Cfr.T45.«s156.220», "a", some 0⟩], quote := "submit, in an accurate and timely" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.220», "c", some 10⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "ensure submitted information is provided in plain language", refs := [⟨UsLaw.Cfr.T45.«s155.20», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.220», "b", some 9⟩], quote := "provided in plain language as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.220», "d", some 11⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "make specific item or service cost sharing available timely", quote := "make available the amount of enrollee" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s156_221 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.221»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "a", some 0⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-Facilitated Exchange", what := "implement and maintain standards-based API for third-party enrollee data retrieval", exc := ["granted exception under paragraph (h)"], refs := [⟨UsLaw.Cfr.T45.«s156.221», "h", some 47⟩, ⟨UsLaw.Cfr.T45.«s156.221», "b", some 1⟩], quote := "a QHP issuer on a Federally-Facilitated" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "make adjudicated claims data accessible via API", when := "within 1 business day after claim processed", refs := [⟨UsLaw.Cfr.T45.«s156.221», "a", some 0⟩], quote := "Data concerning adjudicated claims, including claims" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "make encounter data from capitated providers accessible via API", when := "within 1 business day after encounter received", refs := [⟨UsLaw.Cfr.T45.«s156.221», "a", some 0⟩], quote := "Encounter data from capitated providers, no later" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "make 45 CFR 170.213 data classes and elements accessible", when := "within 1 business day after receipt", refs := [⟨UsLaw.Cfr.T45.«s170.213», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.221», "a", some 0⟩], quote := "All data classes and data elements included" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "make non-drug prior authorization information accessible via API", when := "plan years on or after January 1, 2027", refs := [⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/A", some 7⟩, ⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/B", some 14⟩, ⟨UsLaw.Cfr.T45.«s156.221», "b/1/v", some 18⟩], quote := "For plan years beginning on or after" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/A/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/A/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/A/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/A/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/A/5", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/A/6", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/B/1", some 15⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "make prior authorization information accessible via API", when := "within 1 business day after request received", refs := [⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/A", some 7⟩], quote := "Be accessible no later than 1 business" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/B/2", some 16⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "update prior authorization information via API", when := "within 1 business day after status change", refs := [⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/A", some 7⟩], quote := "Be updated no later than 1 business" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/B/3", some 17⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "continue prior authorization accessibility while active and for 1 year", refs := [⟨UsLaw.Cfr.T45.«s156.221», "b/1/iv/A", some 7⟩], quote := "Continue to be accessible for the duration" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/1/v", some 18⟩, rules := [{ kind := .definition, who := "drugs", what := "any and all drugs covered by the QHP issuer", scope := "b/1/iv", quote := "Drugs are defined for the purposes" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "b/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "c", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "c/1", some 21⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "implement and maintain API conformant with specified 45 CFR 170.215 standards", refs := [⟨UsLaw.Cfr.T45.«s170.215», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s170.215», "b/1/i", some 5⟩, ⟨UsLaw.Cfr.T45.«s170.215», "c/1", some 9⟩, ⟨UsLaw.Cfr.T45.«s170.215», "e/1", some 15⟩], quote := "Must implement and maintain API technology conformant" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "c/2", some 22⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "conduct routine testing, monitoring, and updating of API", quote := "Must conduct routine testing and monitoring, and" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "c/3", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "c/3/i", some 24⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "comply with content and vocabulary standards at 45 CFR 170.213", exc := ["alternate standards required by other applicable law"], refs := [⟨UsLaw.Cfr.T45.«s170.213», "", none⟩], quote := "Content and vocabulary standards at 45 CFR" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "c/3/ii", some 25⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "comply with content and vocabulary standards at part 162 and 423.160", exc := ["alternate standards required by other applicable law"], refs := [⟨UsLaw.Cfr.T42.«s423.160», "", none⟩], quote := "Content and vocabulary standards at part 162" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "c/4", some 26⟩, rules := [{ kind := .permission, who := "QHP issuer on a Federally-facilitated Exchange", what := "use updated version of standard required under paragraphs (c)(1) or (3)", cond := ["c/4/i or c/4/ii"], refs := [⟨UsLaw.Cfr.T45.«s156.221», "c/1", some 21⟩, ⟨UsLaw.Cfr.T45.«s156.221», "c/3", some 23⟩, ⟨UsLaw.Cfr.T45.«s156.221», "c/4/i", some 27⟩, ⟨UsLaw.Cfr.T45.«s156.221», "c/4/ii", some 28⟩], quote := "May use an updated version of any" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "c/4/i", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "c/4/ii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "c/4/ii/A", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "c/4/ii/B", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "c/4/ii/C", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "d", some 32⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-Facilitated Exchange", what := "make complete API documentation publicly accessible on website or hyperlink", refs := [⟨UsLaw.Cfr.T45.«s156.221», "d/1", some 33⟩, ⟨UsLaw.Cfr.T45.«s156.221», "d/2", some 34⟩, ⟨UsLaw.Cfr.T45.«s156.221», "d/3", some 35⟩], quote := "must make publicly accessible, by posting directly" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "d/1", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "d/2", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "d/3", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "e", some 36⟩, rules := [{ kind := .permission, who := "QHP issuer on a Federally-Facilitated Exchange", what := "deny or discontinue third-party application API connection", cond := ["e/1", "e/2"], refs := [⟨UsLaw.Cfr.T45.«s156.221», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.221», "e/1", some 37⟩, ⟨UsLaw.Cfr.T45.«s156.221», "e/2", some 38⟩], quote := "may deny or discontinue any third party" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "e/1", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "e/2", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "f", some 39⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "report Patient Access API usage metrics to CMS annually", when := "by March 31 beginning in 2026", refs := [⟨UsLaw.Cfr.T45.«s156.221», "f/1", some 40⟩, ⟨UsLaw.Cfr.T45.«s156.221», "f/2", some 41⟩], quote := "Beginning in 2026, by March 31" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "f/1", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "f/2", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "g", some 42⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "provide educational resources on privacy and security on website and communications", refs := [⟨UsLaw.Cfr.T45.«s156.221», "g/1", some 43⟩, ⟨UsLaw.Cfr.T45.«s156.221», "g/2", some 44⟩], quote := "must provide in an easily accessible location" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "g/1", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "g/2", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "g/2/i", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "g/2/ii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "h/1", some 48⟩, rules := [{ kind := .duty, who := "plan applying for QHP certification", what := "include narrative justification in QHP application explaining inability to satisfy requirements", cond := ["plan believes it cannot satisfy requirements"], refs := [⟨UsLaw.Cfr.T45.«s156.221», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.221», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.221», "c", some 20⟩, ⟨UsLaw.Cfr.T45.«s156.221», "d", some 32⟩, ⟨UsLaw.Cfr.T45.«s156.221», "e", some 36⟩, ⟨UsLaw.Cfr.T45.«s156.221», "f", some 39⟩, ⟨UsLaw.Cfr.T45.«s156.221», "g", some 42⟩], quote := "the issuer must include as part of" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "h/2", some 49⟩, rules := [{ kind := .power, who := "Federally-facilitated Exchange", what := "grant exception to requirements in paragraphs (a) through (g)", cond := ["Exchange determines plan is in qualified individuals' interests"], refs := [⟨UsLaw.Cfr.T45.«s156.221», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.221», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.221», "c", some 20⟩, ⟨UsLaw.Cfr.T45.«s156.221», "d", some 32⟩, ⟨UsLaw.Cfr.T45.«s156.221», "e", some 36⟩, ⟨UsLaw.Cfr.T45.«s156.221», "f", some 39⟩, ⟨UsLaw.Cfr.T45.«s156.221», "g", some 42⟩], quote := "The Federally-facilitated Exchange may grant an exception" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.221», "i", some 50⟩, rules := [{ kind := .duty, who := "QHP issuer on individual market Federally-facilitated Exchange", what := "comply with (a)-(e) and (g) from 2021 and (f) from 2026", exc := ["offering only stand-alone dental plans"], refs := [⟨UsLaw.Cfr.T45.«s156.221», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.221», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.221», "c", some 20⟩, ⟨UsLaw.Cfr.T45.«s156.221», "d", some 32⟩, ⟨UsLaw.Cfr.T45.«s156.221», "e", some 36⟩, ⟨UsLaw.Cfr.T45.«s156.221», "f", some 39⟩, ⟨UsLaw.Cfr.T45.«s156.221», "g", some 42⟩], quote := "A QHP issuer on an individual market" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 48, some 49, some 50] }
+
+noncomputable def c_s156_222 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.222»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "implement and maintain Provider Access API conformant with specified standards", exc := ["granted exception under paragraph (c)"], when := "plan years beginning on or after 2027-01-01", refs := [⟨UsLaw.Cfr.T45.«s156.222», "c", some 54⟩, ⟨UsLaw.Cfr.T45.«s156.222», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T45.«s156.222», "a/1/ii", some 3⟩], quote := "Implement and maintain an application programming interface" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a/2", some 4⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "make 156.221(b) data available to in-network providers via API", cond := ["a/2/i", "a/2/ii", "a/2/iii"], exc := ["granted exception under paragraph (c)"], when := "within 1 business day of request", refs := [⟨UsLaw.Cfr.T45.«s156.221», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.222», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.222», "a/2/i", some 5⟩, ⟨UsLaw.Cfr.T45.«s156.222», "a/2/ii", some 6⟩, ⟨UsLaw.Cfr.T45.«s156.222», "a/2/iii", some 7⟩], quote := "Make the data specified in § 156.221(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a/2/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a/2/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a/2/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a/3", some 8⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "establish and maintain process to associate enrollees with in-network providers", exc := ["granted exception under paragraph (c)"], when := "plan years beginning on or after 2027-01-01", refs := [⟨UsLaw.Cfr.T45.«s156.222», "c", some 54⟩], quote := "Establish and maintain a process to associate" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a/4/i", some 10⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "establish and maintain process allowing enrollee to opt out and change permission", exc := ["granted exception under paragraph (c)"], when := "plan years beginning on or after 2027-01-01", refs := [⟨UsLaw.Cfr.T45.«s156.222», "c", some 54⟩, ⟨UsLaw.Cfr.T45.«s156.222», "a/2", some 4⟩], quote := "Establish and maintain a process to allow" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a/4/ii", some 11⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "provide plain language information to enrollees on API data exchange and opt-out", exc := ["granted exception under paragraph (c)"], when := "plan years beginning on or after 2027-01-01", refs := [⟨UsLaw.Cfr.T45.«s156.222», "c", some 54⟩, ⟨UsLaw.Cfr.T45.«s156.222», "a/4/ii/A", some 12⟩, ⟨UsLaw.Cfr.T45.«s156.222», "a/4/ii/B", some 13⟩, ⟨UsLaw.Cfr.T45.«s156.222», "a/4/ii/C", some 14⟩, ⟨UsLaw.Cfr.T45.«s156.222», "a/4/ii/D", some 15⟩], quote := "Provide information to enrollees in plain language" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a/4/ii/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a/4/ii/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a/4/ii/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a/4/ii/D", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "a/5", some 16⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "provide plain language provider resources explaining data request and attribution processes", exc := ["granted exception under paragraph (c)"], when := "plan years beginning on or after 2027-01-01", refs := [⟨UsLaw.Cfr.T45.«s156.222», "c", some 54⟩, ⟨UsLaw.Cfr.T45.«s156.222», "a/1", some 1⟩], quote := "Provide on its website and through other" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/1", some 18⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "implement and maintain Payer-to-Payer API conformant with specified standards", exc := ["granted exception under paragraph (c)"], when := "plan years beginning on or after 2027-01-01", refs := [⟨UsLaw.Cfr.T45.«s156.222», "c", some 54⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/1/i", some 19⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/1/ii", some 20⟩], quote := "Implement and maintain an API conformant with" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/1/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/1/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/2", some 21⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "establish and maintain process for enrollees to opt into payer-to-payer exchange", exc := ["granted exception under paragraph (c)"], when := "plan years beginning on or after 2027-01-01", refs := [⟨UsLaw.Cfr.T45.«s156.222», "c", some 54⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/4", some 30⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/5", some 44⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/6", some 47⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/2/i", some 22⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/2/ii", some 25⟩], quote := "Establish and maintain a process to allow" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/2/i", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/2/i/A", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/2/i/B", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/2/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/3", some 26⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "establish and maintain process to identify enrollee's previous and concurrent payers", exc := ["granted exception under paragraph (c)"], when := "plan years beginning on or after 2027-01-01", refs := [⟨UsLaw.Cfr.T45.«s156.222», "c", some 54⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/3/i", some 27⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/3/ii", some 28⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/3/iii", some 29⟩], quote := "Establish and maintain a process to identify" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/3/i", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/3/ii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/3/iii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/4", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/4/i", some 31⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "request previous payer data through previous payer API", cond := ["b/4/i/A", "b/4/i/B"], exc := ["granted exception under paragraph (c)"], when := "plan years beginning on or after 2027-01-01", refs := [⟨UsLaw.Cfr.T45.«s156.222», "c", some 54⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/4/ii", some 34⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/4/i/A", some 32⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/4/i/B", some 33⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/4/iv", some 40⟩], quote := "The QHP issuer must request the data" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/4/i/A", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/4/i/B", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/4/ii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/4/ii/A", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/4/ii/A/1", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/4/ii/A/2", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/4/ii/B", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/4/iii", some 39⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "include attestation of enrollment and opt-in with previous payer data request", exc := ["granted exception under paragraph (c)"], when := "plan years beginning on or after 2027-01-01", refs := [⟨UsLaw.Cfr.T45.«s156.222», "c", some 54⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/4/i", some 31⟩], quote := "The QHP issuer must include an attestation" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/4/iv", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/4/iv/A", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/4/iv/B", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/4/v", some 43⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "receive and incorporate data made available by other payers into records", exc := ["granted exception under paragraph (c)"], when := "plan years beginning on or after 2027-01-01", refs := [⟨UsLaw.Cfr.T45.«s156.222», "c", some 54⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/1", some 18⟩], quote := "The QHP issuer must receive, through the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/5", some 44⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "make maintained data available to requesting payers via API within 1 business day", cond := ["b/5/i", "b/5/ii"], exc := ["granted exception under paragraph (c)"], when := "plan years beginning on or after 2027-01-01", refs := [⟨UsLaw.Cfr.T45.«s156.222», "c", some 54⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/1", some 18⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/4/ii", some 34⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/5/i", some 45⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/5/ii", some 46⟩], quote := "Make available the data specified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/5/i", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/5/ii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/6", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/6/i", some 48⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "request enrollee data from concurrent payers initially and at least quarterly", cond := ["enrollee provided info and opted in"], exc := ["granted exception under paragraph (c)"], when := "plan years beginning on or after 2027-01-01", refs := [⟨UsLaw.Cfr.T45.«s156.222», "c", some 54⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/1", some 18⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/2", some 21⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/4", some 30⟩], quote := "Request the enrollee's data from all" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/6/ii", some 49⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "respond to concurrent payer requests via API within 1 business day", exc := ["granted exception under paragraph (c)"], when := "plan years beginning on or after 2027-01-01", refs := [⟨UsLaw.Cfr.T45.«s156.222», "c", some 54⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/1", some 18⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/5", some 44⟩], quote := "Respond as described in paragraph (b)(5)" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/7", some 50⟩, rules := [{ kind := .duty, who := "QHP issuer on a Federally-facilitated Exchange", what := "provide educational resources to enrollees explaining payer-to-payer API data exchange", exc := ["granted exception under paragraph (c)"], when := "plan years beginning on or after 2027-01-01", refs := [⟨UsLaw.Cfr.T45.«s156.222», "c", some 54⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/7/i", some 51⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/7/ii", some 52⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b/7/iii", some 53⟩], quote := "Provide information to enrollees in plain language," }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/7/i", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/7/ii", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "b/7/iii", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "c/1", some 55⟩, rules := [{ kind := .duty, who := "plan applying for QHP certification", what := "include narrative justification in QHP application for inability to satisfy requirements", refs := [⟨UsLaw.Cfr.T45.«s156.222», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b", some 17⟩, ⟨UsLaw.Cfr.T45.«s156.222», "c/1/i", some 56⟩, ⟨UsLaw.Cfr.T45.«s156.222», "c/1/ii", some 57⟩, ⟨UsLaw.Cfr.T45.«s156.222», "c/1/iii", some 58⟩, ⟨UsLaw.Cfr.T45.«s156.222», "c/1/iv", some 59⟩], quote := "the issuer must include a narrative justification" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "c/1/i", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "c/1/ii", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "c/1/iii", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "c/1/iv", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.222», "c/2", some 60⟩, rules := [{ kind := .power, who := "Federally-facilitated Exchange", what := "grant exception to requirements in paragraph (a) or (b)", cond := ["Exchange determines exception is warranted and in qualified individuals' interests"], refs := [⟨UsLaw.Cfr.T45.«s156.222», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.222», "b", some 17⟩], quote := "The Federally-facilitated Exchange may grant an exception" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 55, some 56, some 57, some 58, some 59, some 60] }
+
+noncomputable def c_s156_223 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.223»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "a", some 0⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "include specific denial reason in response", exc := ["coverage of drugs in § 156.221(b)(1)(v)"], when := "beginning January 1, 2026; denies prior authorization request", refs := [⟨UsLaw.Cfr.T45.«s156.221», "b/1/v", some 18⟩], quote := "response to the provider must include a specific reason" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "b", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer on FFE", what := "implement and maintain compliant prior authorization API", exc := ["granted exception under paragraph (d)"], when := "plan years beginning on or after January 1, 2027", refs := [⟨UsLaw.Cfr.T45.«s156.223», "d", some 21⟩, ⟨UsLaw.Cfr.T45.«s156.221», "c/2", some 22⟩, ⟨UsLaw.Cfr.T45.«s156.221», "d", some 32⟩, ⟨UsLaw.Cfr.T45.«s156.221», "e", some 36⟩, ⟨UsLaw.Cfr.T45.«s170.215», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s170.215», "b/1/i", some 5⟩, ⟨UsLaw.Cfr.T45.«s170.215», "c/1", some 9⟩], quote := "must implement and maintain an API" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "b/1", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer on FFE", what := "populate API with covered items/services requiring prior authorization", exc := ["drugs defined in § 156.221(b)(1)(v)"], refs := [⟨UsLaw.Cfr.T45.«s156.221», "b/1/v", some 18⟩], quote := "populated with the QHP issuer's list" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "b/2", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer on FFE", what := "ensure API identifies all required prior authorization documentation", quote := "Can identify all documentation required by the QHP" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "b/3", some 4⟩, rules := [{ kind := .duty, who := "QHP issuer on FFE", what := "ensure API supports HIPAA-compliant prior authorization exchange", quote := "Supports a HIPAA-compliant prior authorization request" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "b/4/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "b/4/i/A", some 7⟩, rules := [{ kind := .duty, who := "QHP issuer on FFE", what := "communicate via API whether issuer approves request and end date", quote := "Approves the prior authorization request" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "b/4/i/B", some 8⟩, rules := [{ kind := .duty, who := "QHP issuer on FFE", what := "communicate via API whether issuer denies prior authorization request", quote := "Denies the prior authorization request" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "b/4/i/C", some 9⟩, rules := [{ kind := .duty, who := "QHP issuer on FFE", what := "communicate via API whether issuer requests more information", quote := "Requests more information" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "b/4/ii", some 10⟩, rules := [{ kind := .duty, who := "QHP issuer on FFE", what := "include specific denial reason when denying via API", quote := "must include a specific reason for the denial" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "c", some 11⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "publicly report prior authorization data on website by March 31", exc := ["data on drugs in § 156.221(b)(1)(v)"], when := "beginning 2026, following each FFE offer year", refs := [⟨UsLaw.Cfr.T45.«s156.221», "b/1/v", some 18⟩], quote := "must report prior authorization data" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "c/1", some 12⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "post list of all items/services requiring prior authorization", quote := "list of all items and services" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "c/2", some 13⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "post percentage of standard prior authorization requests approved", quote := "percentage of standard prior authorization requests that were approved" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "c/3", some 14⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "post percentage of standard prior authorization requests denied", quote := "percentage of standard prior authorization requests that were denied" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "c/4", some 15⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "post percentage of standard prior authorization requests approved post-appeal", quote := "approved after appeal, aggregated for all items" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "c/5", some 16⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "post percentage of extended-review prior authorization requests approved", quote := "timeframe for review was extended, and the request was approved" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "c/6", some 17⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "post percentage of expedited prior authorization requests approved", quote := "percentage of expedited prior authorization requests that were approved" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "c/7", some 18⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "post percentage of expedited prior authorization requests denied", quote := "percentage of expedited prior authorization requests that were denied" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "c/8", some 19⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "post average and median elapsed determination time for standard requests", quote := "average and median time that elapsed between the submission" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "c/9", some 20⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "post average and median elapsed decision time for expedited requests", quote := "decision by the QHP issuer for expedited" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "d/1", some 22⟩, rules := [{ kind := .duty, who := "QHP certification applicant", what := "include narrative justification in QHP application if unable to satisfy (b)", refs := [⟨UsLaw.Cfr.T45.«s156.223», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.223», "d/1/i", some 23⟩, ⟨UsLaw.Cfr.T45.«s156.223», "d/1/ii", some 24⟩, ⟨UsLaw.Cfr.T45.«s156.223», "d/1/iii", some 25⟩, ⟨UsLaw.Cfr.T45.«s156.223», "d/1/iv", some 26⟩], quote := "issuer must include a narrative justification" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "d/1/i", some 23⟩, rules := [{ kind := .duty, who := "QHP certification applicant", what := "describe reasons issuer cannot reasonably satisfy API requirements", refs := [⟨UsLaw.Cfr.T45.«s156.223», "b", some 1⟩], quote := "reasons why the issuer cannot reasonably satisfy" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "d/1/ii", some 24⟩, rules := [{ kind := .duty, who := "QHP certification applicant", what := "describe impact of non-compliance upon providers and enrollees", quote := "impact of non-compliance upon providers and enrollees" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "d/1/iii", some 25⟩, rules := [{ kind := .duty, who := "QHP certification applicant", what := "describe current or proposed means of providing provider health information", quote := "current or proposed means of providing health information" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "d/1/iv", some 26⟩, rules := [{ kind := .duty, who := "QHP certification applicant", what := "describe solutions and compliance timeline for paragraph (b) requirements", refs := [⟨UsLaw.Cfr.T45.«s156.223», "b", some 1⟩], quote := "Solutions and a timeline to achieve compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.223», "d/2", some 27⟩, rules := [{ kind := .power, who := "Federally-facilitated Exchange", what := "grant exception to paragraph (b) requirements", cond := ["in interests of qualified individuals", "exception warranted"], refs := [⟨UsLaw.Cfr.T45.«s156.223», "b", some 1⟩], quote := "FFE) may grant an exception to the requirements" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s156_225 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.225»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.225», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.225», "a", some 0⟩, rules := [{ kind := .duty, who := "QHP issuer and its personnel", what := "comply with applicable State marketing laws and regulations", quote := "Comply with any applicable State laws" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.225», "b", some 1⟩, rules := [{ kind := .prohibition, who := "QHP issuer and its personnel", what := "employ marketing practices or benefit designs discouraging high-need enrollment", quote := "Not employ marketing practices or benefit designs" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.225», "c", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer and its personnel", what := "offer plans with accurate, non-misleading marketing names", quote := "Offer plans and plan variations with marketing names" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s156_230 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.230»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "QHP using provider network", what := "include essential community providers in accordance with § 156.235", refs := [⟨UsLaw.Cfr.T45.«s156.235», "", none⟩], quote := "Includes essential community providers in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "QHP using provider network", what := "maintain provider network sufficient to ensure accessible services without unreasonable delay", quote := "Maintains a network that is sufficient in number" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "QHP using provider network", what := "comply with PHS Act section 2702(c) network plan rules", refs := [⟨UsLaw.Usc.T42.«s300gg–1», "c", some 5⟩], quote := "Is consistent with the rules for network plans" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "a/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "a/2/i/A", some 7⟩, rules := [{ kind := .duty, who := "QHP issuer on FFE", what := "meet time and distance standards established by FFE", exc := ["State has Effective Provider Access Review Program"], when := "plan years beginning on or after January 1, 2023", refs := [⟨UsLaw.Cfr.T45.«s155.1050», "d", some 5⟩], quote := "meeting time and distance standards established" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "a/2/i/B", some 8⟩, rules := [{ kind := .duty, who := "QHP issuer on FFE", what := "meet appointment wait time standards established by FFE", exc := ["State has Effective Provider Access Review Program"], when := "plan years beginning on or after January 1, 2025", refs := [⟨UsLaw.Cfr.T45.«s155.1050», "d", some 5⟩], quote := "meeting appointment wait time standards established" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "a/2/ii", some 9⟩, rules := [{ kind := .duty, who := "QHP certification applicant", what := "include network justification and provide requested supporting information", cond := ["plan fails network adequacy standards under (a)(2)(i)(A)-(B)"], exc := ["State has Effective Provider Access Review Program"], refs := [⟨UsLaw.Cfr.T45.«s156.230», "a/2/i/A", some 7⟩, ⟨UsLaw.Cfr.T45.«s156.230», "a/2/i/B", some 8⟩, ⟨UsLaw.Cfr.T45.«s155.1050», "d", some 5⟩], quote := "issuer must include as part of its QHP" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "a/3", some 10⟩, rules := [{ kind := .power, who := "Federally-facilitated Exchange", what := "grant exception to network standards under (a)(2)(i)(A) and (B)", cond := ["CMS conducting access reviews", "in interests of qualified individuals"], refs := [⟨UsLaw.Cfr.T45.«s156.230», "a/2/i/A", some 7⟩, ⟨UsLaw.Cfr.T45.«s156.230», "a/2/i/B", some 8⟩], quote := "may grant an exception to the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "a/4", some 11⟩, rules := [{ kind := .exemption, who := "stand-alone dental plan issuer", what := "exempt from provider access standard under paragraph (a)(1)", cond := ["prohibitively difficult to establish dental network in CEAC area"], refs := [⟨UsLaw.Cfr.T45.«s156.230», "a/1", some 1⟩], quote := "limited exception to the requirement described under" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "b/1", some 13⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "make provider directory available to Exchange online and to enrollees", quote := "make its provider directory for a QHP available" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "b/2", some 14⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "publish up-to-date, accurate, complete, and easily accessible provider directory", when := "plan years beginning on or after January 1, 2016", refs := [⟨UsLaw.Cfr.T45.«s156.230», "b/2/i", some 15⟩, ⟨UsLaw.Cfr.T45.«s156.230», "b/2/ii", some 16⟩], quote := "publish an up-to-date, accurate, and complete provider directory" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "b/2/i", some 15⟩, rules := [{ kind := .definition, who := "easily accessible provider directory", what := "public can view plan providers online without account or policy number", quote := "general public is able to view all" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "b/2/ii", some 16⟩, rules := [{ kind := .definition, who := "easily accessible provider directory", what := "public can easily discern provider participation across plans and networks", cond := ["issuer maintains multiple provider networks"], quote := "easily discern which providers participate in which" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "c", some 17⟩, rules := [{ kind := .duty, who := "QHP issuer on FFE", what := "publish directory info on website in HHS format and submit to HHS", refs := [⟨UsLaw.Cfr.T45.«s156.230», "b", some 12⟩], quote := "make available the information described in paragraph (b)" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "d", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "d/1", some 19⟩, rules := [{ kind := .duty, who := "QHP issuer on FFE", what := "make good faith effort to provide 30-day written discontinuation notice", quote := "Make a good faith effort to provide written notice" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "d/2", some 20⟩, rules := [{ kind := .duty, who := "QHP issuer on FFE", what := "allow enrollee in active course of treatment 90-day continuity", cond := ["provider terminated without cause"], amt := "up to 90 days", refs := [⟨UsLaw.Cfr.T45.«s156.230», "d/2/i", some 21⟩], quote := "allow an enrollee in an active course" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "d/2/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "d/2/i/A", some 22⟩, rules := [{ kind := .definition, who := "active course of treatment", what := "ongoing course of treatment for life-threatening condition", quote := "ongoing course of treatment for a life-threatening condition" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "d/2/i/B", some 23⟩, rules := [{ kind := .definition, who := "active course of treatment", what := "ongoing course of treatment for serious acute condition requiring complex care", quote := "ongoing course of treatment for a serious acute condition" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "d/2/i/C", some 24⟩, rules := [{ kind := .definition, who := "active course of treatment", what := "second or third trimester of pregnancy through postpartum period", quote := "second or third trimester of pregnancy" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "d/2/i/D", some 25⟩, rules := [{ kind := .definition, who := "active course of treatment", what := "ongoing treatment where discontinuation would worsen condition or outcomes", quote := "treating physician or health care provider attests" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "d/2/ii", some 26⟩, rules := [{ kind := .right, who := "enrollee", what := "appeal continuity of care decision under internal/external grievance processes", refs := [⟨UsLaw.Cfr.T45.«s156.230», "d/2", some 20⟩], quote := "subject to the health benefit plan's internal" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "e", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "e/1", some 28⟩, rules := [{ kind := .duty, who := "QHP", what := "count out-of-network ancillary provider cost-sharing toward annual limitation", when := "benefit years 2018 and later", refs := [⟨UsLaw.Cfr.T45.«s156.130», "c", some 8⟩], quote := "count the cost sharing paid by an enrollee" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "e/2", some 29⟩, rules := [{ kind := .duty, who := "QHP", what := "provide timely written notice of potential out-of-network costs", exc := ["issuer complies with (e)(1)"], when := "benefit years 2018 and later", refs := [⟨UsLaw.Cfr.T45.«s156.230», "e/1", some 28⟩], quote := "Provide a written notice to the enrollee" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.230», "f", some 30⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s156_235 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.235»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer using provider network", what := "ensure provider network includes sufficient number and distribution of ECPs", refs := [⟨UsLaw.Cfr.T45.«s156.235», "c", some 16⟩], quote := "ensure that the provider network of each" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "network plan", what := "satisfies ECP sufficiency standard by meeting minimum percentages specified by HHS", refs := [⟨UsLaw.Cfr.T45.«s156.235», "a/2/ii/B", some 6⟩], quote := "includes as participating providers at least a minimum percentage" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "a/2/ii/A", some 5⟩, rules := [{ kind := .duty, who := "network plan applicant on FFE", what := "offer contracts to all available Indian health care providers", refs := [⟨UsLaw.Cfr.T45.«s156.235», "c", some 16⟩], quote := "All available Indian health care providers" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "a/2/ii/B", some 6⟩, rules := [{ kind := .duty, who := "network plan applicant on FFE", what := "offer contracts to at least one ECP in each 8 ECP categories per county", cond := ["ECP in category is available and provides covered services"], quote := "At least one ECP in each" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "a/3", some 7⟩, rules := [{ kind := .duty, who := "network plan applicant on FFE", what := "report status of ECP contract offers in QHP application", quote := "include as part of its QHP application the status" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "a/4", some 8⟩, rules := [{ kind := .effect, who := "QHP", what := "not required to cover any specific medical procedure", refs := [⟨UsLaw.Cfr.T45.«s156.235», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.235», "a/2", some 2⟩, ⟨UsLaw.Cfr.T45.«s156.235», "a/3", some 7⟩], quote := "Nothing in paragraphs (a)(1) through (3) of this section requires" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "a/5", some 9⟩, rules := [{ kind := .permission, who := "network plan with employed providers", what := "comply with alternate standard in paragraph (b)", refs := [⟨UsLaw.Cfr.T45.«s156.235», "b", some 10⟩], quote := "may instead comply with the alternate standard" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "b/1", some 11⟩, rules := [{ kind := .duty, who := "network plan with employed providers", what := "maintain sufficient number and distribution of employed or contracted providers", refs := [⟨UsLaw.Cfr.T45.«s156.235», "a/5", some 9⟩], quote := "have a sufficient number and geographic distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "b/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "b/2/i", some 13⟩, rules := [{ kind := .effect, who := "network plan with employed providers", what := "satisfies alternate ECP sufficiency standard by meeting HHS minimum percentage", refs := [⟨UsLaw.Cfr.T45.«s156.235», "a/2/ii/B", some 6⟩], quote := "satisfies a minimum percentage, specified by HHS" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "b/2/ii", some 14⟩, rules := [{ kind := .duty, who := "network plan with employed providers", what := "provide all ECP service categories or offer outside ECP contracts", quote := "integrated delivery system provides all of the categories" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "b/3", some 15⟩, rules := [{ kind := .duty, who := "network plan applicant on FFE", what := "report status of ECP contract offers in QHP application", refs := [⟨UsLaw.Cfr.T45.«s156.235», "a/5", some 9⟩], quote := "include as part of its QHP application the status of contract offers" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "c", some 16⟩, rules := [{ kind := .definition, who := "essential community provider", what := "provider serving predominantly low-income, medically underserved individuals", refs := [⟨UsLaw.Usc.T42.«s256b», "a/4", some 10⟩, ⟨UsLaw.Usc.T42.«s1396r–8», "c/1/D/i/IV", some 121⟩, ⟨UsLaw.Usc.T42.«s300», "", none⟩], quote := "provider that serves predominantly low-income, medically underserved" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "d", some 17⟩, rules := [{ kind := .effect, who := "QHP issuer", what := "not required to contract with ECP refusing standard rates/terms", refs := [⟨UsLaw.Cfr.T45.«s156.235», "a", some 0⟩], quote := "Nothing in paragraph (a) of this section may be construed" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.235», "e", some 18⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "pay FQHC at least Medicaid PPS rate under section 1902(bb)", exc := ["agreed alternative rate is at least generally applicable rate"], refs := [⟨UsLaw.Cfr.T45.«s156.235», "d", some 17⟩, ⟨UsLaw.Usc.T42.«s1396d», "l/2/B", some 88⟩, ⟨UsLaw.Usc.T42.«s1396a», "bb", some 644⟩], quote := "QHP issuer must pay the Federally qualified" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s156_236 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.236»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.236», "a", some 0⟩, rules := [{ kind := .duty, who := "non-network plan", what := "ensure access to providers accepting benefit amount as payment in full", refs := [⟨UsLaw.Cfr.T45.«s156.235», "a/2/ii/B", some 6⟩], quote := "must ensure access to a range" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.236», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.236», "b/1", some 2⟩, rules := [{ kind := .duty, who := "non-network plan applying for QHP certification", what := "submit assessed percentage of providers and ECPs accepting payment in full", when := "plan years on or after January 1, 2028", scope := "Federally-facilitated Exchange", refs := [⟨UsLaw.Cfr.T45.«s156.235», "a/2/ii/B", some 6⟩], quote := "submit the following information to the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.236», "b/2", some 3⟩, rules := [{ kind := .duty, who := "non-network plan applying for QHP certification", what := "submit whether benefit offered to one ECP per category per county", when := "plan years on or after January 1, 2028", scope := "Federally-facilitated Exchange", refs := [⟨UsLaw.Cfr.T45.«s156.235», "a/2/ii/B", some 6⟩], quote := "offers the benefit amount as payment" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.236», "b/3", some 4⟩, rules := [{ kind := .duty, who := "non-network plan applying for QHP certification", what := "submit whether benefit offered to all Indian health care providers", when := "plan years on or after January 1, 2028", scope := "Federally-facilitated Exchange", quote := "offers the benefit amount as payment in full to all available" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.236», "b/4", some 5⟩, rules := [{ kind := .duty, who := "non-network plan applying for QHP certification", what := "submit strategy for continuous outreach to providers", when := "plan years on or after January 1, 2028", scope := "Federally-facilitated Exchange", quote := "strategy for conducting continuous outreach to" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.236», "b/5", some 6⟩, rules := [{ kind := .duty, who := "non-network plan applying for QHP certification", what := "submit strategy for making benefit amounts publicly available", when := "plan years on or after January 1, 2028", scope := "Federally-facilitated Exchange", quote := "strategy for making benefit amounts publicly" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.236», "b/6", some 7⟩, rules := [{ kind := .duty, who := "non-network plan applying for QHP certification", what := "submit methodology for determining benefit amounts", when := "plan years on or after January 1, 2028", scope := "Federally-facilitated Exchange", quote := "methodology for determining benefit amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.236», "b/7", some 8⟩, rules := [{ kind := .duty, who := "non-network plan applying for QHP certification", what := "submit strategy for providing balance billing and out-of-pocket information", when := "plan years on or after January 1, 2028", scope := "Federally-facilitated Exchange", quote := "strategy for providing consumer-friendly and public" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.236», "b/8", some 9⟩, rules := [{ kind := .duty, who := "non-network plan applying for QHP certification", what := "submit availability of exceptions process for enrollees", when := "plan years on or after January 1, 2028", scope := "Federally-facilitated Exchange", quote := "availability of an exceptions process under" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.236», "b/9", some 10⟩, rules := [{ kind := .duty, who := "non-network plan applying for QHP certification", what := "submit strategy for customer service or online provider directory assistance", when := "plan years on or after January 1, 2028", scope := "Federally-facilitated Exchange", quote := "strategy for providing adequate customer service" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s156_245 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.245»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.245», "", none⟩, rules := [{ kind := .permission, who := "QHP issuer", what := "provide coverage through direct primary care medical home", cond := ["medical home meets HHS criteria", "QHP meets applicable requirements", "services are coordinated with QHP issuer"], quote := "may provide coverage through a direct" }] }],
+    worded := [none] }
+
+noncomputable def c_s156_250 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.250»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.250», "", none⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide critical health insurance coverage information in accordance with standards", refs := [⟨UsLaw.Cfr.T45.«s155.205», "c", some 22⟩], quote := "must provide all information that is" }] }],
+    worded := [none] }
+
+noncomputable def c_s156_255 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.255»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.255», "a", some 0⟩, rules := [{ kind := .permission, who := "QHP issuer", what := "vary premiums by geographic rating area", quote := "may vary premiums by the geographic" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.255», "b", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "charge same premium rate regardless of sales channel", quote := "must charge the same premium rate" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s156_260 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.260»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.260», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.260», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "enroll qualified individual during open enrollment and abide by effective dates", refs := [⟨UsLaw.Cfr.T45.«s155.410», "b", some 3⟩, ⟨UsLaw.Cfr.T45.«s155.410», "c", some 4⟩, ⟨UsLaw.Cfr.T45.«s155.410», "e", some 17⟩, ⟨UsLaw.Cfr.T45.«s155.410», "f", some 28⟩], quote := "Enroll a qualified individual during the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.260», "a/2", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "make available special enrollment periods and abide by effective dates", refs := [⟨UsLaw.Cfr.T45.«s155.420», "b", some 15⟩, ⟨UsLaw.Cfr.T45.«s155.420», "d", some 36⟩], quote := "Make available, at a minimum, special" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.260», "b", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "notify qualified individual of effective date of coverage", quote := "must notify a qualified individual of" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s156_265 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.265»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "a", some 0⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "process enrollment in accordance with section", refs := [⟨UsLaw.Cfr.T45.«s156.265», "", none⟩], quote := "must process enrollment in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "b/1", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "enroll qualified individual through Exchange only upon Exchange notification and transmission", refs := [⟨UsLaw.Cfr.T45.«s155.400», "a", some 0⟩], quote := "must enroll a qualified individual only" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "direct applicant initiating enrollment to file application with Exchange", cond := ["applicant initiates enrollment directly with issuer", "issuer does not complete online application"], refs := [⟨UsLaw.Cfr.T45.«s155.310», "", none⟩], quote := "Direct the individual to file an" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "ensure applicant completes eligibility verification and application through Exchange or web service", cond := ["applicant initiates enrollment directly with issuer", "issuer does not direct to Exchange"], refs := [⟨UsLaw.Cfr.T45.«s155.405», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.265», "b/3", some 8⟩, ⟨UsLaw.Cfr.T45.«s156.265», "b/4", some 12⟩, ⟨UsLaw.Cfr.T45.«s156.265», "b/5", some 13⟩], quote := "Ensure the applicant's completion of an" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "b/3/i", some 9⟩, rules := [{ kind := .duty, who := "issuer", what := "use identical FFE Single Streamlined Application language unless HHS approves deviation", cond := ["issuer Internet Web site used for Exchange eligibility"], refs := [⟨UsLaw.Cfr.T45.«s155.405», "", none⟩], quote := "Use exactly the same eligibility application" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "b/3/ii", some 10⟩, rules := [{ kind := .duty, who := "issuer", what := "submit necessary eligibility information through Exchange-approved Web service", cond := ["issuer Internet Web site used for Exchange eligibility"], quote := "Ensure that all necessary information for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "b/3/iii", some 11⟩, rules := [{ kind := .duty, who := "issuer", what := "ensure eligibility completion process complies with Exchange standards", cond := ["issuer Internet Web site used for Exchange eligibility"], refs := [⟨UsLaw.Cfr.T45.«s155.230», "", none⟩, ⟨UsLaw.Cfr.T45.«s155.260», "b", some 30⟩], quote := "Ensure that the process used for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "b/4", some 12⟩, rules := [{ kind := .duty, who := "issuer", what := "obtain HHS approval before completing eligibility application on issuer website", quote := "must obtain HHS approval that the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "b/5", some 13⟩, rules := [{ kind := .power, who := "HHS", what := "periodically monitor and audit agent, broker, or issuer compliance", quote := "may periodically monitor and audit an" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "c", some 14⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "accept enrollment information per privacy, security, and electronic format standards", refs := [⟨UsLaw.Cfr.T45.«s155.260», "", none⟩, ⟨UsLaw.Cfr.T45.«s155.270», "", none⟩], quote := "must accept enrollment information consistent with" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "d", some 15⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "follow Exchange premium payment process and payment rules", refs := [⟨UsLaw.Cfr.T45.«s155.240», "", none⟩, ⟨UsLaw.Cfr.T45.«s155.400», "e", some 11⟩], quote := "must follow the premium payment process" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "e", some 16⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide new enrollees compliant enrollment information package", refs := [⟨UsLaw.Cfr.T45.«s155.230», "b", some 6⟩], quote := "must provide new enrollees an enrollment" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "f", some 17⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "reconcile enrollment files with Exchange and resolve updates monthly", refs := [⟨UsLaw.Cfr.T45.«s155.400», "d", some 8⟩], quote := "must reconcile enrollment files with the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "g", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "g/1", some 19⟩, rules := [{ kind := .duty, who := "QHP issuer offering plans through Exchange", what := "verify reconciliation file accuracy in next submission and update internal records", cond := ["discrepancy not described under paragraph (g)(2)"], quote := "Verify to the Exchange (or, for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.265», "g/2", some 20⟩, rules := [{ kind := .duty, who := "QHP issuer offering plans through Exchange", what := "describe reconciliation file discrepancy to Exchange within one cycle", cond := ["accuracy not verified under paragraph (g)(1)"], quote := "Describe to the Exchange (or for" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s156_270 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.270»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "a", some 0⟩, rules := [{ kind := .prohibition, who := "QHP issuer", what := "terminate enrollment in QHP through Exchange unless permitted by Exchange", refs := [⟨UsLaw.Cfr.T45.«s147.106», "", none⟩, ⟨UsLaw.Cfr.T45.«s155.430», "b", some 1⟩], quote := "may only terminate enrollment in a" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "b/1", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide enrollee notice of termination with effective date and reason", cond := ["QHP issuer terminates enrollee's coverage or enrollment"], refs := [⟨UsLaw.Cfr.T45.«s155.430», "b", some 1⟩], quote := "Provide the enrollee with a notice" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "c/1", some 5⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "include 3-month grace period in non-payment termination policy", refs := [⟨UsLaw.Cfr.T45.«s156.270», "d", some 7⟩, ⟨UsLaw.Cfr.T45.«s155.430», "b/2/ii", some 13⟩], quote := "Must include the grace period for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "c/2", some 6⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "apply non-payment termination policy uniformly to enrollees in similar circumstances", refs := [⟨UsLaw.Cfr.T45.«s155.430», "b/2/ii", some 13⟩], quote := "Must be applied uniformly to enrollees" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "d/1", some 8⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "pay first month claims and optionally pend second and third month claims", when := "during grace period", quote := "Pay all appropriate claims for services" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "d/2", some 9⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "notify HHS of premium non-payment", when := "during grace period", quote := "Notify HHS of such non-payment; and," }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "d/3", some 10⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "notify providers of possible denied claims in second and third months", when := "during grace period", quote := "Notify providers of the possibility for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "e", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "e/1", some 12⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "collect advance payments of premium tax credit from Treasury", when := "during 3-month grace period", refs := [⟨UsLaw.Cfr.T45.«s156.270», "d", some 7⟩], quote := "Continue to collect advance payments of" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "e/2", some 13⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "return second and third month advance tax credit payments", cond := ["enrollee exhausts grace period"], refs := [⟨UsLaw.Cfr.T45.«s156.270», "g", some 15⟩], quote := "Return advance payments of the premium" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "f", some 14⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide enrollee notice of payment delinquency", cond := ["enrollee is delinquent on premium payment"], quote := "must provide the enrollee with notice" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "g", some 15⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "terminate enrollee's enrollment through Exchange", cond := ["enrollee exhausts 3-month grace period without full payment"], refs := [⟨UsLaw.Cfr.T45.«s156.270», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.270», "d", some 7⟩, ⟨UsLaw.Cfr.T45.«s155.400», "g", some 18⟩, ⟨UsLaw.Cfr.T45.«s155.430», "d/4", some 39⟩], quote := "must terminate the enrollee's enrollment through" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "h", some 16⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "maintain records in accordance with Exchange standards", refs := [⟨UsLaw.Cfr.T45.«s155.430», "c", some 22⟩], quote := "must maintain records in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "i", some 17⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "abide by Exchange termination effective dates", refs := [⟨UsLaw.Cfr.T45.«s155.430», "d", some 27⟩], quote := "must abide by the termination of" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.270», "j", some 18⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "follow Exchange transaction rules", refs := [⟨UsLaw.Cfr.T45.«s155.430», "e", some 48⟩], quote := "must follow the transaction rules established" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s156_272 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.272»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.272», "a", some 0⟩, rules := [{ kind := .duty, who := "issuer offering QHP through individual market Exchange", what := "make QHP available through Exchange for full plan year", exc := ["suppression basis under § 156.815 applies"], refs := [⟨UsLaw.Cfr.T45.«s156.815», "", none⟩], quote := "must make the QHP available for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.272», "b", some 1⟩, rules := [{ kind := .duty, who := "issuer offering QHP through SHOP", what := "make QHP available through SHOP for full plan year", exc := ["suppression basis under § 156.815 applies"], refs := [⟨UsLaw.Cfr.T45.«s156.815», "", none⟩], quote := "must make the QHP available for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.272», "c", some 2⟩, rules := [{ kind := .power, who := "HHS", what := "preclude non-compliant issuer from offering QHPs for up to two years", cond := ["issuer fails to comply with paragraph (a) or (b)"], refs := [⟨UsLaw.Cfr.T45.«s156.272», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.272», "b", some 1⟩], quote := "may, at the discretion of HHS," }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s156_275 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.275»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "obtain accreditation across required performance categories by recognized accrediting entity", refs := [⟨UsLaw.Cfr.T45.«s156.275», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T45.«s156.275», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.275», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T45.«s156.275», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T45.«s156.275», "a/1/v", some 6⟩, ⟨UsLaw.Cfr.T45.«s156.275», "a/1/vi", some 7⟩, ⟨UsLaw.Cfr.T45.«s156.275», "a/1/vii", some 8⟩, ⟨UsLaw.Cfr.T45.«s156.275», "a/1/viii", some 9⟩, ⟨UsLaw.Cfr.T45.«s156.275», "a/1/ix", some 10⟩], quote := "Be accredited on the basis of" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "a/1/vi", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "a/1/vii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "a/1/viii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "a/1/ix", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "a/2", some 11⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "authorize accrediting entity to release survey and required information to Exchange and HHS", quote := "Authorize the accrediting entity that accredits" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "b", some 12⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "maintain accreditation within Exchange timeframe for as long as offering QHPs", refs := [⟨UsLaw.Cfr.T45.«s155.1045», "", none⟩], quote := "must be accredited within the timeframe" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "c", some 13⟩, rules := [{ kind := .procedure, who := "accrediting entity", what := "apply to HHS for recognition with required documentation", refs := [⟨UsLaw.Cfr.T45.«s156.275», "c/1/ii", some 16⟩, ⟨UsLaw.Cfr.T45.«s156.275», "c/4/i", some 31⟩], quote := "may apply to HHS for recognition" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "c/1/ii", some 16⟩, rules := [{ kind := .duty, who := "recognized accrediting entities", what := "include clinical quality measure set and meet access and product standards", refs := [⟨UsLaw.Cfr.T45.«s156.275», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.230», "a/2", some 5⟩, ⟨UsLaw.Cfr.T45.«s156.230», "a/3", some 10⟩, ⟨UsLaw.Cfr.T45.«s156.236», "a", some 0⟩], quote := "must provide accreditation within the categories" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "c/2/ii/A", some 22⟩, rules := [{ kind := .duty, who := "recognized accrediting entities", what := "span specified breadth of conditions and domains", quote := "Spans a breadth of conditions and" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "c/2/ii/B", some 23⟩, rules := [{ kind := .duty, who := "recognized accrediting entities", what := "include measures applicable to adults and children", quote := "Includes measures that are applicable to" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "c/2/ii/C", some 24⟩, rules := [{ kind := .duty, who := "recognized accrediting entities", what := "align with National Strategy for Quality Improvement priorities", quote := "Aligns with the priorities of the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "c/2/ii/D", some 25⟩, rules := [{ kind := .duty, who := "recognized accrediting entities", what := "include only consensus-developed or common industry standard measures", quote := "Only includes measures that are either" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "c/2/ii/E", some 26⟩, rules := [{ kind := .duty, who := "recognized accrediting entities", what := "ensure clinical quality measure set is evidence-based", quote := "Is evidence-based. (iii) Level of" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "c/4/i", some 31⟩, rules := [{ kind := .duty, who := "accrediting entity applying for recognition", what := "provide current standards, requirements, processes, and measure specifications to HHS", quote := "must provide current accreditation standards and" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "c/4/ii", some 32⟩, rules := [{ kind := .duty, who := "recognized accrediting entities", what := "provide proposed updates to HHS with 60 days advance notice", quote := "must provide to HHS any proposed" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "c/5/iii", some 36⟩, rules := [{ kind := .duty, who := "recognized accrediting entities", what := "provide accreditation score to Exchange", cond := ["authorized by accredited QHP issuer"], refs := [⟨UsLaw.Cfr.T45.«s156.275», "a/2", some 11⟩], quote := "Accreditation score;" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "c/5/iv", some 37⟩, rules := [{ kind := .duty, who := "recognized accrediting entities", what := "provide accreditation expiration date to Exchange", cond := ["authorized by accredited QHP issuer"], refs := [⟨UsLaw.Cfr.T45.«s156.275», "a/2", some 11⟩], quote := "Expiration date of accreditation; and" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.275», "c/5/v", some 38⟩, rules := [{ kind := .duty, who := "recognized accrediting entities", what := "provide clinical quality and CAHPS survey results to Exchange", cond := ["authorized by accredited QHP issuer"], refs := [⟨UsLaw.Cfr.T45.«s156.275», "a/2", some 11⟩], quote := "Clinical quality measure results and adult" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 16, some 22, some 23, some 24, some 25, some 26, some 31, some 32, some 36, some 37, some 38] }
+
+noncomputable def c_s156_280 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.280»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "a", some 0⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "comply with State law prohibiting abortion coverage in QHPs", quote := "must comply with a State law" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "b", some 1⟩, rules := [{ kind := .permission, who := "QHP issuer", what := "provide abortion services coverage through Exchange", cond := ["State repeals such law"], refs := [⟨UsLaw.Cfr.T45.«s156.280», "a", some 0⟩], quote := "may provide coverage of abortion services" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "c/1", some 3⟩, rules := [{ kind := .effect, who := "title I of the Affordable Care Act", what := "not require QHP issuer to cover paragraph (d) services", refs := [⟨UsLaw.Cfr.T45.«s156.280», "d", some 5⟩], quote := "Nothing in title I of the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "c/2", some 4⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "determine whether QHP covers paragraph (d) services", refs := [⟨UsLaw.Cfr.T45.«s156.280», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.280», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.280», "d", some 5⟩], quote := "must determine whether or not the QHP" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "d", some 5⟩, rules := [{ kind := .definition, who := "services described in this paragraph", what := "abortion services with public funding prohibited or permitted by HHS appropriations law", quote := "The services described in this paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/1/i", some 10⟩, rules := [{ kind := .prohibition, who := "QHP issuer", what := "use section 36B credit or advance payment for abortion services", cond := ["QHP covers paragraph (d)(1) services"], refs := [⟨UsLaw.Cfr.T45.«s156.280», "d", some 5⟩], quote := "must not use any amount attributable" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/1/ii", some 11⟩, rules := [{ kind := .prohibition, who := "QHP issuer", what := "use cost-sharing reduction or advance payment for abortion services", cond := ["QHP covers paragraph (d)(1) services"], refs := [⟨UsLaw.Cfr.T45.«s156.280», "d", some 5⟩], quote := "must not use any amount attributable" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/2/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/2/i/A", some 14⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "collect separate payment for portion of premium excluding abortion coverage", cond := ["paragraph (e)(1) applies"], refs := [⟨UsLaw.Cfr.T45.«s156.280», "e/1", some 9⟩, ⟨UsLaw.Cfr.T45.«s156.280», "d", some 5⟩], quote := "Collect from each enrollee in the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/2/i/B", some 15⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "collect separate payment equal to actuarial value of abortion coverage", cond := ["paragraph (e)(1) applies"], refs := [⟨UsLaw.Cfr.T45.«s156.280», "e/1", some 9⟩, ⟨UsLaw.Cfr.T45.«s156.280», "d", some 5⟩], quote := "An amount equal to the actuarial" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/2/ii", some 16⟩, rules := [{ kind := .effect, who := "QHP issuer", what := "satisfies collection obligation by specified single invoice, separate bill, or notice", refs := [⟨UsLaw.Cfr.T45.«s156.280», "e/2/i", some 13⟩, ⟨UsLaw.Cfr.T45.«s156.280», "d", some 5⟩], quote := "An issuer will be considered to satisfy" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/2/iii", some 17⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "deposit separate payments into separate allocation accounts", cond := ["paragraph (e)(1) applies"], refs := [⟨UsLaw.Cfr.T45.«s156.280», "e/1", some 9⟩, ⟨UsLaw.Cfr.T45.«s156.280», "e/2/i", some 13⟩, ⟨UsLaw.Cfr.T45.«s156.280», "e/3/ii", some 20⟩], quote := "Deposit all such separate payments into" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/3/i", some 19⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "establish allocation accounts for enrollees receiving federal subsidies", cond := ["paragraph (e)(1) applies"], refs := [⟨UsLaw.Cfr.T45.«s156.280», "e/1", some 9⟩, ⟨UsLaw.Cfr.T45.«s156.280», "e/3/ii", some 20⟩], quote := "must establish allocation accounts described in" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/3/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/3/ii/A", some 21⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "deposit non-abortion payments into separate account used exclusively for other services", cond := ["paragraph (e)(1) applies"], refs := [⟨UsLaw.Cfr.T45.«s156.280», "e/1", some 9⟩, ⟨UsLaw.Cfr.T45.«s156.280», "e/2/i/A", some 14⟩, ⟨UsLaw.Cfr.T45.«s156.280», "d", some 5⟩], quote := "All payments described in paragraph (e)(2)(i)(A)" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/3/ii/B", some 22⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "deposit abortion payments into separate account used exclusively for abortion services", cond := ["paragraph (e)(1) applies"], refs := [⟨UsLaw.Cfr.T45.«s156.280», "e/1", some 9⟩, ⟨UsLaw.Cfr.T45.«s156.280», "e/2/i/B", some 15⟩, ⟨UsLaw.Cfr.T45.«s156.280», "d", some 5⟩], quote := "All payments described in paragraph (e)(2)(i)(B)" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/4", some 23⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "estimate basic per enrollee per month cost for abortion coverage", refs := [⟨UsLaw.Cfr.T45.«s156.280», "d", some 5⟩], quote := "must estimate the basic per enrollee" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/4/i", some 24⟩, rules := [{ kind := .permission, who := "QHP issuer", what := "consider overall cost impact but not cost reduction from abortion services", refs := [⟨UsLaw.Cfr.T45.«s156.280», "e/4", some 23⟩], quote := "May take into account the impact" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/4/ii", some 25⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "estimate abortion coverage costs as if included for entire population", refs := [⟨UsLaw.Cfr.T45.«s156.280», "e/4", some 23⟩], quote := "Must estimate such costs as if" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/4/iii", some 26⟩, rules := [{ kind := .prohibition, who := "QHP issuer", what := "estimate abortion coverage cost at less than one dollar per enrollee", amt := "$1 per enrollee per month", refs := [⟨UsLaw.Cfr.T45.«s156.280», "e/4", some 23⟩], quote := "May not estimate such a cost" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/5/i", some 28⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "comply with State insurance commissioner efforts to ensure fund segregation", exc := ["appealed under paragraph (e)(5)(iv)"], refs := [⟨UsLaw.Cfr.T45.«s156.280», "e/5/iv", some 34⟩], quote := "must comply with the efforts or" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/5/ii", some 29⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "submit segregation plan to State health insurance commissioner", cond := ["offers coverage for paragraph (d)(1) services"], refs := [⟨UsLaw.Cfr.T45.«s156.280», "d", some 5⟩, ⟨UsLaw.Cfr.T45.«s156.280», "e/5/ii/A", some 30⟩, ⟨UsLaw.Cfr.T45.«s156.280», "e/5/ii/B", some 31⟩, ⟨UsLaw.Cfr.T45.«s156.280», "e/5/ii/C", some 32⟩], quote := "should, as a condition of participating" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/5/ii/A", some 30⟩, rules := [{ kind := .other, who := "segregation plan", what := "include financial accounting systems ensuring payment segregation", refs := [⟨UsLaw.Cfr.T45.«s156.280», "e/5/ii", some 29⟩, ⟨UsLaw.Cfr.T45.«s156.280», "d", some 5⟩], quote := "The financial accounting systems, including accounting" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/5/ii/B", some 31⟩, rules := [{ kind := .other, who := "segregation plan", what := "include accounting systems ensuring abortion expenditures reimbursed from proper account", refs := [⟨UsLaw.Cfr.T45.«s156.280», "e/5/ii", some 29⟩, ⟨UsLaw.Cfr.T45.«s156.280», "d", some 5⟩], quote := "ensure that all expenditures for services" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/5/ii/C", some 32⟩, rules := [{ kind := .other, who := "segregation plan", what := "include explanation of how systems and controls meet segregation requirements", refs := [⟨UsLaw.Cfr.T45.«s156.280», "e/5/ii", some 29⟩], quote := "An explanation of how the QHP" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/5/iii", some 33⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide annual compliance assurance statement to State insurance commissioner", quote := "must provide to the State insurance" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "e/5/iv", some 34⟩, rules := [{ kind := .right, who := "individual or QHP issuer", what := "appeal State health insurance commissioner action in court", quote := "Nothing in this clause shall prohibit" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "f", some 35⟩, rules := [{ kind := .duty, who := "QHP", what := "provide notice to enrollees and provide combined payment info", refs := [⟨UsLaw.Cfr.T45.«s156.280», "d", some 5⟩], quote := "must provide a notice to enrollees" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "g", some 38⟩, rules := [{ kind := .prohibition, who := "QHP offered through an Exchange", what := "discriminate against provider or facility refusing abortion services", quote := "No QHP offered through an Exchange" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "h", some 39⟩, rules := [{ kind := .effect, who := "Affordable Care Act", what := "not preempt State abortion laws or affect Federal abortion/civil-rights laws", refs := [⟨UsLaw.Cfr.T45.«s156.280», "h/2/i", some 42⟩, ⟨UsLaw.Cfr.T45.«s156.280», "h/2/ii", some 43⟩, ⟨UsLaw.Cfr.T45.«s156.280», "h/2/iii", some 44⟩], quote := "Nothing in the Affordable Care Act" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "h/2/i", some 42⟩, rules := [{ kind := .effect, who := "Affordable Care Act", what := "not affect Federal laws regarding conscience protection", quote := "Conscience protection" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "h/2/ii", some 43⟩, rules := [{ kind := .effect, who := "Affordable Care Act", what := "not affect Federal laws regarding willingness or refusal to provide abortion", quote := "Willingness or refusal to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "h/2/iii", some 44⟩, rules := [{ kind := .effect, who := "Affordable Care Act", what := "not affect Federal laws regarding abortion discrimination or Title VII rights", quote := "Discrimination on the basis of the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.280», "h/3/i", some 46⟩, rules := [{ kind := .effect, who := "Affordable Care Act", what := "not relieve health care provider from emergency services laws", quote := "Nothing in the Affordable Care Act" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 38, some 39, some 42, some 43, some 44, some 46] }
+
+noncomputable def c_s156_285 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.285»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "accept payment from SHOP under § 155.705(b)(4)", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.705», "b/4", some 33⟩], quote := "Accept payment from the SHOP on" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "a/2", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "adhere to SHOP timeline for rate setting", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.705», "b/6", some 50⟩], quote := "Adhere to the SHOP timeline for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "a/3", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "charge same contract rate for plan year", scope := "SHOP", quote := "Charge the same contract rate for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "adhere to premium rating standards under § 147.102", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s147.102», "", none⟩], quote := "Adhere to the premium rating standards" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "a/4/ii", some 6⟩, rules := [{ kind := .prohibition, who := "QHP issuer", what := "offer premiums based on average enrollee amounts under § 147.102(c)(3)", cond := ["employer elects coverage under specified provisions"], when := "plan years beginning on or after January 1, 2015", scope := "Federally-facilitated SHOP", refs := [⟨UsLaw.Cfr.T45.«s147.102», "c/3", some 20⟩, ⟨UsLaw.Cfr.T45.«s155.705», "b/3/iv/A", some 17⟩, ⟨UsLaw.Cfr.T45.«s155.705», "b/3/v/B", some 21⟩], quote := "may not offer to an employer" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "b/1", some 8⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "enroll qualified employee according to employer open enrollment periods", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.725», "", none⟩], quote := "Enroll a qualified employee in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "b/2", some 9⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide special enrollment periods under § 155.725(j)", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.725», "j", some 36⟩], quote := "Provide special enrollment periods as described" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "b/3", some 10⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide enrollment period for employee becoming qualified outside open enrollment", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.725», "g", some 12⟩], quote := "Provide an enrollment period for an" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "b/4", some 11⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "adhere to coverage effective dates established under § 155.725", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.725», "", none⟩], quote := "Adhere to effective dates of coverage" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "c/1", some 13⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "adhere to SHOP enrollment timeline and process under § 155.720(b)", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.720», "b", some 1⟩], quote := "Adhere to the enrollment timeline and" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "c/2", some 14⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "receive electronic enrollment information from SHOP under § 155.720(c)", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.260», "", none⟩, ⟨UsLaw.Cfr.T45.«s155.270», "", none⟩, ⟨UsLaw.Cfr.T45.«s155.720», "c", some 8⟩], quote := "Receive enrollment information in an electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "c/3", some 15⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "notify new enrollees of effective coverage date under § 155.720(e)", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.720», "e", some 14⟩], quote := "Notify new enrollees of their effective" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "c/4", some 16⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide new enrollees with enrollment information package under § 156.265(e)", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s156.265», "e", some 16⟩], quote := "Provide new enrollees with the enrollment" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "c/5", some 17⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "send enrollment reconciliation files at least monthly", scope := "SHOP", quote := "Send enrollment reconciliation files on at" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "c/6", some 18⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "acknowledge receipt of enrollment information per SHOP standards", scope := "SHOP", quote := "Acknowledge receipt of enrollment information in" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "c/7", some 19⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "enroll all qualified employees consistent with qualified employer plan year", scope := "SHOP", quote := "Enroll all qualified employees consistent with" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "c/8", some 20⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "enroll qualified employee only if SHOP satisfies specified notice and transmission", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s156.285», "c/8/i", some 21⟩, ⟨UsLaw.Cfr.T45.«s156.285», "c/8/ii", some 22⟩, ⟨UsLaw.Cfr.T45.«s156.285», "c/8/iii", some 23⟩], quote := "must enroll a qualified employee only" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "c/8/i", some 21⟩, rules := [{ kind := .other, who := "SHOP", what := "notify QHP issuer that employee is a qualified employee", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s156.285», "c/8", some 20⟩], quote := "Notifies the QHP issuer that the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "c/8/ii", some 22⟩, rules := [{ kind := .other, who := "SHOP", what := "transmit information to QHP issuer under § 155.400(a)", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s156.285», "c/8", some 20⟩, ⟨UsLaw.Cfr.T45.«s155.400», "a", some 0⟩], quote := "Transmits information to the QHP issuer" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "c/8/iii", some 23⟩, rules := [{ kind := .other, who := "SHOP", what := "not send cancellation notice to issuer prior to effective date", when := "plan years beginning on or after January 1, 2015", scope := "Federally-facilitated SHOP", refs := [⟨UsLaw.Cfr.T45.«s156.285», "c/8", some 20⟩], quote := "does not send a cancellation notice" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "d", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "d/1", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "d/1/i/A", some 27⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "comply with termination requirements of § 155.735 if applicable", when := "plan years beginning on or after January 1, 2015", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.735», "", none⟩], quote := "requirements regarding termination of coverage or" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "d/1/i/B", some 28⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "comply with general termination requirements of § 156.270(a)", exc := ["§ 155.735 applies"], scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s156.270», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.285», "d/1/i/A", some 27⟩], quote := "General requirements regarding termination of coverage" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "d/1/ii", some 29⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "notify qualified employer and enrollee of termination within specified days", cond := ["terminated under § 155.735(d)(1)(iii) or (v)"], scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.735», "d/1/iii", some 16⟩, ⟨UsLaw.Cfr.T45.«s155.735», "d/1/v", some 18⟩], quote := "must notify the qualified employer and" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "d/1/iii/A", some 31⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "adhere to termination effective date requirements of § 155.735 if applicable", when := "plan years beginning on or after January 1, 2015", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.735», "", none⟩], quote := "requirements regarding termination of coverage or" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "d/1/iii/B", some 32⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "adhere to termination effective date requirements of § 156.270(i)", exc := ["§ 155.735 applies"], scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s156.270», "i", some 17⟩, ⟨UsLaw.Cfr.T45.«s156.285», "d/1/iii/A", some 31⟩], quote := "Requirements regarding termination of coverage or" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "d/2", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "e", some 34⟩, rules := [{ kind := .permission, who := "QHP issuer", what := "impose group participation rules", cond := ["authorized by SHOP under § 155.705"], scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.705», "", none⟩], quote := "may impose group participation rules for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.285», "f", some 35⟩, rules := [{ kind := .effect, who := "section provisions", what := "apply for plan years beginning prior to January 1, 2018", when := "plan years prior to January 1, 2018", refs := [⟨UsLaw.Cfr.T45.«s156.286», "", none⟩], quote := "apply for plan years beginning prior" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_s156_286 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.286»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.286», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.286», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "accept payment from employer, enrollee, or SHOP", scope := "SHOP", quote := "Accept payment from a qualified employer" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.286», "a/2", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "adhere to SHOP timeline for rate setting under § 155.706(b)(6)", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.706», "b/6", some 23⟩], quote := "Adhere to the SHOP timeline for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.286», "a/3", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "charge same contract rate for plan year", scope := "SHOP", quote := "Charge the same contract rate for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.286», "a/4", some 4⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "adhere to premium rating standards under § 147.102", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s147.102», "", none⟩], quote := "Adhere to the premium rating standards" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.286», "b", some 5⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "adhere to SHOP enrollment periods and establish uniform enrollment process", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.726», "", none⟩], quote := "must adhere to enrollment periods and" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.286», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.286», "c/1", some 7⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide new enrollees with enrollment information package under § 156.265(e)", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s156.265», "e", some 16⟩], quote := "Provide new enrollees with the enrollment" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.286», "c/2", some 8⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "enroll qualified employees consistent with qualified employer plan year", scope := "SHOP", quote := "Enroll all qualified employees consistent with" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.286», "d", some 9⟩, rules := [{ kind := .permission, who := "QHP issuer", what := "impose group participation rules", cond := ["authorized by SHOP under § 155.706"], scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.706», "", none⟩], quote := "may impose group participation rules for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.286», "e", some 10⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "accept enrollments from groups per employer choice policies under § 155.706(b)(3)", scope := "SHOP", refs := [⟨UsLaw.Cfr.T45.«s155.706», "b/3", some 8⟩], quote := "must accept enrollments from groups in" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.286», "f", some 11⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "use uniform enrollment form, identify SHOP enrollments, and retain records 10 years", scope := "SHOP", quote := "must use a uniform enrollment form" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.286», "g", some 12⟩, rules := [{ kind := .effect, who := "section provisions", what := "apply for plan years beginning on or after January 1, 2018", when := "plan years on or after January 1, 2018", quote := "apply for plan years beginning on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s156_290 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.290»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.290», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.290», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "notify Exchange of non-certification decision and adhere to Exchange procedures", cond := ["electing not to seek consecutive certification"], refs := [⟨UsLaw.Cfr.T45.«s155.1075», "", none⟩], quote := "Notify the Exchange of its decision" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.290», "a/2", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "cover benefits for each enrollee through end of plan year", cond := ["electing not to seek consecutive certification"], quote := "Fulfill its obligation to cover benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.290», "a/3", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "fulfill data reporting obligations from last plan or benefit year", cond := ["electing not to seek consecutive certification"], quote := "Fulfill data reporting obligations from the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.290», "a/4", some 4⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide notice to enrollees under paragraph (b)", cond := ["electing not to seek consecutive certification"], refs := [⟨UsLaw.Cfr.T45.«s156.290», "b", some 6⟩], quote := "Provide notice to enrollees as described" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.290», "a/5", some 5⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "terminate enrollee coverage or enrollment through Exchange under § 156.270", cond := ["electing not to seek consecutive certification"], refs := [⟨UsLaw.Cfr.T45.«s156.270», "", none⟩], quote := "Terminate the coverage or enrollment through" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.290», "b", some 6⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide written notice to each enrollee under § 147.106", cond := ["electing not to seek certification or denied"], refs := [⟨UsLaw.Cfr.T45.«s147.106», "", none⟩], quote := "must provide written notice to each" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.290», "c", some 7⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "terminate enrollees through Exchange only after notification and enrollment opportunity", cond := ["QHP is decertified by Exchange"], refs := [⟨UsLaw.Cfr.T45.«s156.290», "c/1", some 8⟩, ⟨UsLaw.Cfr.T45.«s156.290», "c/2", some 9⟩], quote := "must terminate the enrollment of enrollees" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.290», "c/1", some 8⟩, rules := [{ kind := .other, who := "Exchange", what := "make notification as described in § 155.1080", refs := [⟨UsLaw.Cfr.T45.«s156.290», "c", some 7⟩, ⟨UsLaw.Cfr.T45.«s155.1080», "", none⟩], quote := "The Exchange has made notification as" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.290», "c/2", some 9⟩, rules := [{ kind := .other, who := "enrollees", what := "have opportunity to enroll in other coverage", refs := [⟨UsLaw.Cfr.T45.«s156.290», "c", some 7⟩], quote := "Enrollees have an opportunity to enroll" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s156_295 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.295»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.295», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.295», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "report prescription percentages by pharmacy type and generic availability to HHS", cond := ["administers drug benefit without pharmacy benefit manager"], quote := "The percentage of all prescriptions that" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.295», "a/2", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "report aggregate rebates, concessions, pass-through amounts, and prescription totals to HHS", cond := ["administers drug benefit without pharmacy benefit manager"], refs := [⟨UsLaw.Cfr.T45.«s156.295», "a/2/i", some 3⟩], quote := "The aggregate amount, and the type" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.295», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "Bona fide service fees", what := "fair market value fees paid by manufacturer for itemized service not passed on", quote := "Bona fide service fees means fees" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.295», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.295», "b", some 5⟩, rules := [{ kind := .prohibition, who := "HHS", what := "disclose information reported under this section", exc := ["in non-identifying form for authorized statutory purposes"], refs := [⟨UsLaw.Cfr.T45.«s156.295», "b/1", some 6⟩, ⟨UsLaw.Cfr.T45.«s156.295», "b/2", some 7⟩, ⟨UsLaw.Cfr.T45.«s156.295», "b/3", some 8⟩, ⟨UsLaw.Cfr.T45.«s156.295», "b/4", some 9⟩], quote := "Information disclosed by a QHP issuer" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.295», "b/1", some 6⟩, rules := [{ kind := .permission, who := "HHS", what := "disclose non-identifying information to carry out section 1150A or Part D", refs := [⟨UsLaw.Cfr.T45.«s156.295», "b", some 5⟩], quote := "As HHS determines to be necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.295», "b/2", some 7⟩, rules := [{ kind := .permission, who := "HHS", what := "disclose non-identifying information for Comptroller General review", refs := [⟨UsLaw.Cfr.T45.«s156.295», "b", some 5⟩], quote := "To permit the Comptroller General to" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.295», "b/3", some 8⟩, rules := [{ kind := .permission, who := "HHS", what := "disclose non-identifying information for CBO Director review", refs := [⟨UsLaw.Cfr.T45.«s156.295», "b", some 5⟩], quote := "To permit the Director of the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.295», "b/4", some 9⟩, rules := [{ kind := .permission, who := "HHS", what := "disclose non-identifying information to States to carry out ACA section 1311", refs := [⟨UsLaw.Cfr.T45.«s156.295», "b", some 5⟩], quote := "To States to carry out section" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.295», "c", some 10⟩, rules := [{ kind := .penalty, who := "QHP issuer", what := "subject to section 1927(b)(3)(C) penalties", cond := ["fails to report timely or knowingly provides false information"], refs := [⟨UsLaw.Cfr.T45.«s156.295», "a", some 0⟩], quote := "will be subject to the provisions" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s156_330 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.330»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.330», "", none⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "notify HHS of ownership change, legal name, TIN, and effective date", when := "at least 30 days prior to change", scope := "Federally-facilitated Exchange", quote := "must notify HHS of the change" },
+        { kind := .duty, who := "new owner", what := "agree to adhere to all applicable statutes and regulations", scope := "Federally-facilitated Exchange", quote := "The new owner must agree to" }] }],
+    worded := [none] }
+
+noncomputable def c_s156_340 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.340»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.340», "a", some 0⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "maintain compliance responsibility for delegated and downstream entities", quote := "maintains responsibility for its compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.340», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuers in non-Federal-platform Exchanges", what := "ensure delegated entities comply with applicable Exchange standards", exc := ["standard specifically applicable to FFE or FF-SHOP"], refs := [⟨UsLaw.Cfr.T45.«s155.705», "", none⟩, ⟨UsLaw.Cfr.T45.«s155.706», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.340», "a/2", some 2⟩, rules := [{ kind := .duty, who := "QHP issuers in Federal-platform Exchanges", what := "ensure delegated entities comply with specified Federal standards", refs := [⟨UsLaw.Cfr.T45.«s155.220», "", none⟩, ⟨UsLaw.Cfr.T45.«s155.705», "", none⟩, ⟨UsLaw.Cfr.T45.«s155.706», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.705», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.715», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.340», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.340», "b/1", some 4⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "specify delegated activities and reporting responsibilities in agreement", cond := ["activities or obligations are delegated"], quote := "Specify the delegated activities and reporting" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.340», "b/2", some 5⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide for revocation or remedies for unsatisfactory performance in agreement", cond := ["activities or obligations are delegated"], quote := "Provide for revocation of the delegated" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.340», "b/3", some 6⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "specify delegated entity compliance with applicable laws in agreement", cond := ["activities or obligations are delegated"], refs := [⟨UsLaw.Cfr.T45.«s156.340», "a", some 0⟩], quote := "Specify that the delegated or downstream" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.340», "b/4", some 7⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "specify Secretary and OIG audit access for 10 years", cond := ["activities or obligations are delegated"], refs := [⟨UsLaw.Cfr.T45.«s156.340», "a", some 0⟩], quote := "permit access by the Secretary and" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.340», "b/5", some 8⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "include clause permitting Exchange authority audit access for 10 years", refs := [⟨UsLaw.Cfr.T45.«s156.340», "a", some 0⟩], quote := "language stating that the relevant Exchange" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s156_350 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.350»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.350», "a", some 0⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "comply with eligibility and enrollment regulations as on FFE", cond := ["participating in SBE-FP"], refs := [⟨UsLaw.Cfr.T45.«s156.350», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.350», "a/2", some 2⟩, ⟨UsLaw.Cfr.T45.«s156.350», "a/3", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.350», "a/4", some 4⟩], quote := "comply with HHS regulations, and guidance" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.350», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "comply with § 156.285(a)(4)(ii) regarding SHOP premiums", when := "plan years beginning prior to January 1, 2018", refs := [⟨UsLaw.Cfr.T45.«s156.285», "a/4/ii", some 6⟩], quote := "Section 156.285(a)(4)(ii) regarding the premiums" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.350», "a/2", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "comply with § 156.285(c)(5) and (c)(8)(iii) regarding SHOP enrollment", when := "plan years beginning prior to January 1, 2018", refs := [⟨UsLaw.Cfr.T45.«s156.285», "c/5", some 17⟩, ⟨UsLaw.Cfr.T45.«s156.285», "c/8/iii", some 23⟩], quote := "Section 156.285(c)(5) and (c)(8)(iii)" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.350», "a/3", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "comply with § 156.715 compliance reviews for eligibility and enrollment", refs := [⟨UsLaw.Cfr.T45.«s156.715», "", none⟩], quote := "Section 156.715 regarding compliance reviews" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.350», "a/4", some 4⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "comply with § 156.265(d) regarding binder and premium deadlines", refs := [⟨UsLaw.Cfr.T45.«s156.265», "d", some 15⟩], quote := "Section 156.265(d) of this subchapter" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.350», "b", some 5⟩, rules := [{ kind := .permission, who := "QHP issuer", what := "directly enroll applicants as if on FFE under § 156.1230(a)", scope := "SBE-FP", refs := [⟨UsLaw.Cfr.T45.«s156.1230», "a", some 0⟩], quote := "directly enroll applicants in a manner" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.350», "c", some 6⟩, rules := [{ kind := .power, who := "HHS", what := "enforce paragraph (a) requirements against issuer or plan", cond := ["SBE-FP does not substantially enforce requirement"], refs := [⟨UsLaw.Cfr.T45.«s156.350», "a", some 0⟩], quote := "then HHS may do so, in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s156_400 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.400»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.400», "", none⟩, rules := [{ kind := .definition, who := "Advance payments of the premium tax credit", what := "has meaning in § 155.20", refs := [⟨UsLaw.Cfr.T45.«s155.20», "", none⟩], quote := "Advance payments of the premium tax" },
+        { kind := .definition, who := "Affordable Care Act", what := "has meaning in § 155.20", refs := [⟨UsLaw.Cfr.T45.«s155.20», "", none⟩], quote := "Affordable Care Act has the meaning" },
+        { kind := .definition, who := "Annual limitation on cost sharing", what := "annual dollar limit on cost sharing required from enrollee", quote := "annual dollar limit on cost sharing" },
+        { kind := .definition, who := "De minimis variation", what := "allowable AV variation without material difference under § 156.140(c)", refs := [⟨UsLaw.Cfr.T45.«s156.140», "c", some 6⟩], quote := "allowable variation in the AV of" },
+        { kind := .definition, who := "De minimis variation for a silver plan variation", what := "−1-percentage point and percentage point allowable AV variation", quote := "De minimis variation for a silver" },
+        { kind := .definition, who := "Federal poverty level or FPL", what := "has meaning in § 155.300(a)", refs := [⟨UsLaw.Cfr.T45.«s155.300», "a", some 0⟩], quote := "Federal poverty level or FPL has" },
+        { kind := .definition, who := "Indian", what := "has meaning in § 155.300(a)", refs := [⟨UsLaw.Cfr.T45.«s155.300», "a", some 0⟩], quote := "Indian has the meaning given to" },
+        { kind := .definition, who := "Limited cost sharing plan variation", what := "variation of QHP described in § 156.420(b)(2)", refs := [⟨UsLaw.Cfr.T45.«s156.420», "b/2", some 12⟩], quote := "variation of such QHP described in" },
+        { kind := .definition, who := "Maximum annual limitation on cost sharing", what := "highest annual dollar cost sharing established under § 156.130", refs := [⟨UsLaw.Cfr.T45.«s156.130», "", none⟩], quote := "highest annual dollar amount that qualified" },
+        { kind := .definition, who := "Most generous or more generous", what := "plan variation designed for category last listed in § 155.305(g)(3)", refs := [⟨UsLaw.Cfr.T45.«s155.305», "g/3", some 61⟩], quote := "Most generous or more generous means" },
+        { kind := .definition, who := "Least generous or less generous", what := "opposite of most generous or more generous", quote := "Least generous or less generous has" },
+        { kind := .definition, who := "Plan variation", what := "zero cost sharing, limited cost sharing, or silver plan variation", quote := "zero cost sharing plan variation, a" },
+        { kind := .definition, who := "Reduced maximum annual limitation on cost sharing", what := "dollar value of maximum annual limitation remaining after required reduction", quote := "dollar value of the maximum annual" },
+        { kind := .definition, who := "Silver plan variation", what := "any variation of standard silver plan described in § 156.420(a)", refs := [⟨UsLaw.Cfr.T45.«s156.420», "a", some 0⟩], quote := "variations of that standard silver plan" },
+        { kind := .definition, who := "Specified sex-trait modification procedure", what := "intervention attempting to align physical appearance with asserted identity", refs := [⟨UsLaw.Cfr.T45.«s156.400», "1", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.400», "2", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.400», "3", some 2⟩], quote := "Specified sex-trait modification procedure means any" },
+        { kind := .definition, who := "Stand-alone dental plan", what := "plan offered through Exchange under § 155.1065", refs := [⟨UsLaw.Cfr.T45.«s155.1065», "", none⟩], quote := "" },
+        { kind := .definition, who := "Standard plan", what := "QHP at four coverage levels conforming to § 156.130(a)", refs := [⟨UsLaw.Cfr.T45.«s156.130», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.140», "", none⟩], quote := "" },
+        { kind := .definition, who := "Zero cost sharing plan variation", what := "variation of QHP described in § 156.420(b)(1)", refs := [⟨UsLaw.Cfr.T45.«s156.420», "b/1", some 11⟩], quote := "variation of such QHP described in" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.400», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.400», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.400», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.400», "3/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.400», "3/ii", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s156_410 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.410»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "a", some 0⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "ensure eligible individual pays only required cost sharing when collected", quote := "pays only the cost sharing required" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "b/1", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "assign eligible individual to silver plan variation under § 156.420(a)", cond := ["individual eligible under § 155.305(g)(2)", "individual enrolls in silver plan"], refs := [⟨UsLaw.Cfr.T45.«s155.305», "g/2", some 57⟩, ⟨UsLaw.Cfr.T45.«s155.305», "g/3", some 61⟩, ⟨UsLaw.Cfr.T45.«s156.420», "a", some 0⟩], quote := "assign the individual to the silver" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "b/2", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "assign eligible Indian to zero cost sharing plan variation", cond := ["individual eligible under § 155.350(a)", "individual chooses to enroll in QHP"], refs := [⟨UsLaw.Cfr.T45.«s155.305», "g/3", some 61⟩, ⟨UsLaw.Cfr.T45.«s155.350», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.420», "b/1", some 11⟩], quote := "assign the individual to the zero" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "b/3", some 4⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "assign eligible Indian to limited cost sharing plan variation", cond := ["individual eligible under § 155.350(b)", "individual chooses to enroll in QHP"], refs := [⟨UsLaw.Cfr.T45.«s155.305», "g/3", some 61⟩, ⟨UsLaw.Cfr.T45.«s155.350», "b", some 5⟩, ⟨UsLaw.Cfr.T45.«s156.420», "b/2", some 12⟩], quote := "assign the individual to the limited" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "b/4", some 5⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "assign individual to selected QHP with no cost-sharing reductions", cond := ["individual determined not eligible for cost-sharing reductions"], refs := [⟨UsLaw.Cfr.T45.«s155.305», "g/3", some 61⟩], quote := "assign the individual to the selected" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "c/1", some 7⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "notify enrollee and refund excess cost sharing within 45 days", cond := ["issuer fails to provide required cost-sharing reductions"], refs := [⟨UsLaw.Cfr.T45.«s156.425», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.410», "c/1/i", some 8⟩, ⟨UsLaw.Cfr.T45.«s156.410», "c/1/ii", some 9⟩, ⟨UsLaw.Cfr.T45.«s156.410», "c/1/iii", some 10⟩], quote := "notify the enrollee of the improper" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "c/1/i", some 8⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "refund excess cost sharing to provider within 45 calendar days", cond := ["excess cost sharing was paid by provider"], quote := "refund the excess cost sharing to" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "c/1/ii", some 9⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "apply excess cost sharing to enrollee premium or refund directly", cond := ["excess not paid by provider and no refund requested"], quote := "apply the excess cost sharing paid" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "c/1/iii", some 10⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "refund excess cost sharing to enrollee within 45 days", cond := ["excess not paid by provider", "refund requested by enrollee"], quote := "refund must be provided to the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "c/2", some 11⟩, rules := [{ kind := .prohibition, who := "QHP issuer", what := "seek reimbursement from enrollee or provider for excess reductions", cond := ["issuer provided greater cost-sharing reductions than required"], refs := [⟨UsLaw.Cfr.T45.«s156.425», "b", some 1⟩], quote := "may not seek reimbursement from the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "d", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "d/1", some 13⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "reassign enrollee by first day of following month", cond := ["improper assignment discovered between first and fifteenth of month"], refs := [⟨UsLaw.Cfr.T45.«s156.410», "d", some 12⟩], quote := "reassign the enrollee to the correct" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "d/2", some 14⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "reassign enrollee by first day of second following month", cond := ["improper assignment discovered between sixteenth and last day"], refs := [⟨UsLaw.Cfr.T45.«s156.410», "d", some 12⟩], quote := "reassign the individual to the correct" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "d/3", some 15⟩, rules := [{ kind := .prohibition, who := "QHP issuer", what := "seek reimbursement from enrollee or provider for excess reductions", cond := ["reassigning from more generous to less generous variation"], refs := [⟨UsLaw.Cfr.T45.«s156.410», "d", some 12⟩], quote := "may not seek reimbursement from the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "d/4", some 16⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "recalculate cost sharing liability and refund excess", cond := ["reassigning from less generous to more generous variation"], refs := [⟨UsLaw.Cfr.T45.«s156.410», "d", some 12⟩, ⟨UsLaw.Cfr.T45.«s156.410», "d/4/i", some 17⟩, ⟨UsLaw.Cfr.T45.«s156.410», "d/4/ii", some 18⟩, ⟨UsLaw.Cfr.T45.«s156.410», "d/4/iii", some 19⟩], quote := "recalculate the enrollee's liability for cost" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "d/4/i", some 17⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "refund excess cost sharing to provider within 45 calendar days", cond := ["excess cost sharing was paid by provider"], quote := "refund the excess cost sharing to" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "d/4/ii", some 18⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "apply excess cost sharing to premium or refund directly", cond := ["excess not paid by provider and no refund requested"], quote := "apply the excess cost sharing paid" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.410», "d/4/iii", some 19⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "refund excess cost sharing to enrollee within 45 days", cond := ["excess not paid by provider", "enrollee requests refund"], quote := "refund must be provided to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s156_420 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.420»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "a/1", some 1⟩, rules := [{ kind := .duty, who := "issuer", what := "submit 94 percent AV silver plan variation", when := "annually prior to benefit year", refs := [⟨UsLaw.Cfr.T45.«s155.305», "g/2/i", some 58⟩], quote := "the issuer must submit annually" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "a/2", some 4⟩, rules := [{ kind := .duty, who := "issuer", what := "submit 87 percent AV silver plan variation", when := "annually prior to benefit year", refs := [⟨UsLaw.Cfr.T45.«s155.305», "g/2/ii", some 59⟩], quote := "the issuer must submit annually" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "a/2/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "a/2/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "a/3", some 7⟩, rules := [{ kind := .duty, who := "issuer", what := "submit 73 percent AV silver plan variation", when := "annually prior to benefit year", refs := [⟨UsLaw.Cfr.T45.«s155.305», "g/2/iii", some 60⟩, ⟨UsLaw.Cfr.T45.«s156.420», "h", some 18⟩], quote := "the issuer must submit annually" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "a/3/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "a/3/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "b/1", some 11⟩, rules := [{ kind := .duty, who := "issuer", what := "submit zero cost sharing plan variation", refs := [⟨UsLaw.Cfr.T45.«s155.350», "a", some 0⟩], quote := "the issuer must submit to the Exchange" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "b/2", some 12⟩, rules := [{ kind := .duty, who := "issuer", what := "submit limited cost sharing plan variation", refs := [⟨UsLaw.Cfr.T45.«s155.350», "b", some 5⟩, ⟨UsLaw.Usc.T25.«s1603», "", none⟩], quote := "the issuer must submit to the Exchange" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "c", some 13⟩, rules := [{ kind := .duty, who := "standard silver plan and silver plan variation", what := "cover the same benefits and providers", refs := [⟨UsLaw.Cfr.T45.«s156.140», "b/2", some 3⟩], quote := "must cover the same benefits and providers" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "d", some 14⟩, rules := [{ kind := .duty, who := "QHP and zero or limited variation", what := "cover same benefits and limit non-EHB out-of-pocket", refs := [⟨UsLaw.Cfr.T45.«s155.305», "g/2/i", some 58⟩, ⟨UsLaw.Cfr.T45.«s156.420», "b/2", some 12⟩, ⟨UsLaw.Cfr.T45.«s156.140», "b", some 1⟩], quote := "must cover the same benefits and providers" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "e", some 15⟩, rules := [{ kind := .prohibition, who := "issuer", what := "charge higher cost sharing than lower AV variations", quote := "may not exceed the corresponding cost sharing" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "f", some 16⟩, rules := [{ kind := .duty, who := "standard silver plan and variation", what := "differ in AV by at least two percentage points", amt := "2 percentage points", refs := [⟨UsLaw.Cfr.T45.«s156.420», "a/3", some 7⟩], quote := "must differ by at least 2 percentage points" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "g", some 17⟩, rules := [{ kind := .power, who := "U.S. Office of Personnel Management", what := "determine submission rules for multi-State plans", refs := [⟨UsLaw.Cfr.T45.«s155.1000», "a", some 0⟩], quote := "The U.S. Office of Personnel Management will determine" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.420», "h", some 18⟩, rules := [{ kind := .duty, who := "issuer", what := "provide summary of benefits and coverage", when := "no later than November 1, 2015", refs := [⟨UsLaw.Cfr.T45.«s147.200», "", none⟩], quote := "an issuer must provide a summary of benefits" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s156_425 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.425»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.425», "a", some 0⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "change individual assignment per Exchange notice", when := "effective date required by Exchange", refs := [⟨UsLaw.Cfr.T45.«s155.305», "g/3", some 61⟩, ⟨UsLaw.Cfr.T45.«s156.410», "b", some 1⟩], quote := "the QHP issuer must change the individual's assignment" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.425», "b", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "credit prior cost sharing toward new plan variation", quote := "the QHP issuer must ensure that any cost sharing" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.425», "c", some 2⟩, rules := [{ kind := .duty, who := "issuer", what := "provide summary of benefits and coverage", cond := ["assignment changes under paragraph (a)"], when := "within 7 business days of notice", refs := [⟨UsLaw.Cfr.T45.«s156.425», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s147.200», "", none⟩], quote := "the issuer must provide to that individual" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s156_430 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.430»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "b/1", some 2⟩, rules := [{ kind := .right, who := "QHP issuer", what := "receive periodic advance payments from HHS", cond := ["appropriation exists to make payments"], refs := [⟨UsLaw.Cfr.T45.«s155.1030», "b/3", some 6⟩], quote := "a QHP issuer will receive periodic advance payments" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "b/2", some 3⟩, rules := [{ kind := .power, who := "HHS", what := "adjust advance payment amount for particular QHP", cond := ["issuer provides certified actuarial evidence"], quote := "HHS may adjust the advance payment amount" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/1/i", some 6⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "submit allowed costs breakdown of amount issuer paid", quote := "it must submit to HHS" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/1/ii", some 7⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "submit allowed costs breakdown of amount enrollee paid", quote := "The amount the enrollee(s) paid." }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/1/iii", some 8⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "calculate amount enrollees would have paid without reductions", refs := [⟨UsLaw.Cfr.T45.«s156.430», "c", some 4⟩], quote := "A QHP issuer must calculate the value" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/2/i", some 10⟩, rules := [{ kind := .permission, who := "QHP issuer", what := "calculate claims amounts attributable to EHB by reducing estimates", cond := ["non-EHB estimate under 2 percent", "non-EHB out-of-pocket rules met"], when := "benefit years 2014 and 2015", quote := "an issuer of a QHP using the standard" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/2/i/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/2/i/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/2/ii", some 13⟩, rules := [{ kind := .permission, who := "QHP issuer", what := "choose simplified methodology described in paragraph (c)(4)", when := "benefit years 2014 through 2016", quote := "a QHP issuer may choose to calculate" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/3/i", some 15⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "notify HHS whether it selects simplified methodology", when := "prior to start of benefit year", quote := "The QHP issuer must notify HHS prior" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/3/ii", some 16⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "apply simplified methodology to all plan variations", cond := ["issuer selects simplified methodology"], quote := "it must apply the simplified methodology" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/3/iii", some 17⟩, rules := [{ kind := .prohibition, who := "QHP issuer", what := "select simplified methodology", cond := ["issuer did not select simplified methodology prior year"], quote := "The QHP issuer may not select" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/3/iv", some 18⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "calculate amounts using prior selected methodology after merger", cond := ["one merging or acquiring party selected simplified methodology"], quote := "the QHP issuer must calculate the amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/i/A", some 21⟩, rules := [{ kind := .effect, who := "enrollees", what := "amount paid under standard plan equals allowed costs times coinsurance", cond := ["costs less than or equal to deductible"], quote := "the amount that the enrollees would have paid" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/i/B", some 22⟩, rules := [{ kind := .effect, who := "enrollees", what := "amount paid under standard plan equals deductible plus coinsurance sum", cond := ["costs between effective deductible and claims ceiling"], quote := "the amount that the enrollees would have paid" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/i/C", some 23⟩, rules := [{ kind := .effect, who := "enrollees", what := "amount paid under standard plan equals annual limitation or standard", cond := ["costs greater than or equal claims ceiling"], refs := [⟨UsLaw.Cfr.T45.«s156.400», "", none⟩], quote := "the amount that the enrollees would have paid" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/iii/D", some 32⟩, rules := [{ kind := .effect, who := "effective pre-deductible coinsurance rate", what := "proportion of total allowed EHB costs payable as cost-sharing", quote := "The effective pre-deductible coinsurance rate for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/iii/E", some 33⟩, rules := [{ kind := .effect, who := "effective post-deductible coinsurance rate", what := "quotient of post-deductible cost-sharing over difference above average deductible", quote := "The effective post-deductible coinsurance rate for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/iii/F", some 34⟩, rules := [{ kind := .effect, who := "effective claims ceiling", what := "effective deductible plus quotient of remaining limitation over coinsurance rate", quote := "The effective claims ceiling for the applicable subgroup" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/iv/G", some 42⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "submit actuarial memorandum describing effective cost-sharing parameter calculation", cond := ["standard plan meets no criteria in paragraph (c)(4)(v)"], quote := "A memorandum developed by a member of" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/v", some 43⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "calculate enrollee payment as lesser of limitation or AV formula", cond := ["standard plan meets criteria in subparagraphs (A) through (D)"], refs := [⟨UsLaw.Cfr.T45.«s156.135», "", none⟩], quote := "then the QHP issuer must calculate the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/v/A", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/v/B", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/v/C", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/v/D", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/vi", some 48⟩, rules := [{ kind := .effect, who := "subgroup parameters", what := "average deductible is zero and coinsurance rate matches pre-deductible", cond := ["over 80 percent allowed costs not subject deductible"], quote := "The average deductible, the effective non-deductible cost" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/vi/A", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/vi/B", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "c/4/vi/C", some 51⟩, rules := [{ kind := .effect, who := "enrollees", what := "payment calculated using paragraph (c)(4)(i)(A) formula", cond := ["costs less than effective claims ceiling", "over 80 percent allowed costs without deductible"], quote := "must be calculated using the formula in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "d", some 53⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "submit cost-sharing data to HHS", cond := ["HHS notifies submission is mandatory"], quote := "submission of the cost-sharing data is mandatory" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "d/1", some 54⟩, rules := [{ kind := .effect, who := "cost-sharing data", what := "includes actual reductions reimbursed for fee-for-service benefits", quote := "The actual amount of cost-sharing reductions provided" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "d/2", some 55⟩, rules := [{ kind := .effect, who := "cost-sharing data", what := "includes actual reductions provided for non-fee-for-service benefits", quote := "The actual amount of cost-sharing reductions provided" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "f/3", some 62⟩, rules := [{ kind := .right, who := "QHP issuer", what := "eligible for advance payments and reimbursement", cond := ["termination effective date prior to determination", "not fault of issuer"], quote := "the QHP issuer will be eligible for advance payments" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.430», "f/4", some 63⟩, rules := [{ kind := .right, who := "QHP issuer", what := "eligible for advance payments and reimbursement during inconsistency resolution", refs := [⟨UsLaw.Cfr.T45.«s155.315», "f", some 17⟩], quote := "a QHP issuer will be eligible for advance" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 21, some 22, some 23, some 32, some 33, some 34, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 53, some 54, some 55, some 62, some 63] }
+
+noncomputable def c_s156_440 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.440»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.440», "", none⟩, rules := [{ kind := .effect, who := "qualified health plans", what := "subpart applies to qualified health plans on Exchange", exc := ["catastrophic plans", "stand-alone dental cost-sharing reductions"], scope := "individual market", refs := [⟨UsLaw.Cfr.T45.«s156.440», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.440», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.440», "c", some 2⟩], quote := "Except as noted in paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.440», "a", some 0⟩, rules := [{ kind := .exemption, who := "catastrophic plans", what := "subpart does not apply to catastrophic plans", refs := [⟨UsLaw.Cfr.T45.«s156.155», "", none⟩], quote := "provisions of this subpart do not apply" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.440», "b", some 1⟩, rules := [{ kind := .effect, who := "stand-alone dental plans", what := "advance payment rules apply; cost-sharing reduction rules do not", quote := "provisions of this subpart, to the extent" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.440», "c", some 2⟩, rules := [{ kind := .effect, who := "child-only QHPs", what := "subpart applies to child-only QHPs", refs := [⟨UsLaw.Cfr.T45.«s156.200», "c/2", some 11⟩], quote := "provisions of this subpart apply to child-only" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s156_460 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.460»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.460», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.460», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "reduce charged premium by advance payment amount", when := "notified enrollee eligible for advance payment", quote := "Reduce the portion of the premium charged" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.460», "a/2", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "notify Exchange of premium reduction under § 156.265(g)", when := "notified enrollee eligible for advance payment", refs := [⟨UsLaw.Cfr.T45.«s156.265», "g", some 18⟩], quote := "Notify the Exchange of the reduction" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.460», "a/3", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "include advance payment amount and remaining premium on billing statements", when := "notified enrollee eligible for advance payment", quote := "Include with each billing statement" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.460», "b", some 4⟩, rules := [{ kind := .prohibition, who := "QHP issuer", what := "not refuse or terminate coverage for advance payment delay", cond := ["notified QHP issuer will receive advance payment"], refs := [⟨UsLaw.Cfr.T45.«s155.340», "a", some 0⟩], quote := "may not refuse to commence coverage" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.460», "c", some 5⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "notify enrollee and refund excess premium", cond := ["issuer discovers improper advance payment reduction"], when := "within 45 days of discovery", refs := [⟨UsLaw.Cfr.T45.«s156.460», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.460», "c/1", some 6⟩, ⟨UsLaw.Cfr.T45.«s156.460», "c/2", some 7⟩], quote := "must notify the enrollee of the improper" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.460», "c/1", some 6⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "apply excess premium to future months or refund", exc := ["enrollee requested refund"], when := "within 45 days of discovery", quote := "apply the excess premium paid by or" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.460», "c/2", some 7⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "provide requested refund", when := "within 45 days of request", quote := "refund must be provided within 45" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s156_470 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.470»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.470», "a", some 0⟩, rules := [{ kind := .duty, who := "issuer", what := "submit annual rate allocation to Exchange for approval", scope := "individual market", refs := [⟨UsLaw.Cfr.T45.«s156.470», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.470», "a/2", some 2⟩], quote := "provide to the Exchange annually for approval" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.470», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.470», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.470», "b", some 3⟩, rules := [{ kind := .duty, who := "issuer", what := "submit annual premium allocation for stand-alone dental to Exchange", scope := "individual market", refs := [⟨UsLaw.Cfr.T45.«s156.470», "b/1", some 4⟩, ⟨UsLaw.Cfr.T45.«s156.470», "b/2", some 5⟩], quote := "provide to the Exchange annually for approval, in the manner and timeframe established by HHS, for each stand-alone" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.470», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.470», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.470», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.470», "c/1", some 7⟩, rules := [{ kind := .duty, who := "issuer", what := "ensure QHP allocation performed by actuary", refs := [⟨UsLaw.Cfr.T45.«s156.470», "a", some 0⟩], quote := "performed by a member of the American" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.470», "c/2", some 8⟩, rules := [{ kind := .duty, who := "issuer", what := "ensure QHP allocation reflects expected allowed claims costs attributable to EHB", refs := [⟨UsLaw.Cfr.T45.«s156.470», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.280», "d/1", some 6⟩], quote := "Reasonably reflects the allocation of the expected" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.470», "c/3", some 9⟩, rules := [{ kind := .duty, who := "issuer", what := "ensure QHP allocation is consistent with State-required and § 156.280(e)(4) allocations", refs := [⟨UsLaw.Cfr.T45.«s156.470», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s155.170», "c", some 12⟩, ⟨UsLaw.Cfr.T45.«s156.280», "e/4", some 23⟩], quote := "consistent with the allocation applicable to State-required" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.470», "c/4", some 10⟩, rules := [{ kind := .duty, who := "issuer", what := "ensure QHP allocation calculated under 45 CFR 147.102, 156.80, and 156.255", refs := [⟨UsLaw.Cfr.T45.«s156.470», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s147.102», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.80», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.255», "", none⟩], quote := "calculated under the fair health insurance premium" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.470», "d", some 11⟩, rules := [{ kind := .duty, who := "issuer", what := "ensure dental dollar allocation is performed by actuary", refs := [⟨UsLaw.Cfr.T45.«s156.470», "b", some 3⟩], quote := "dollar allocation described in paragraph (b)" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.470», "e", some 12⟩, rules := [{ kind := .duty, who := "issuer", what := "submit annual actuarial memorandum describing allocation methods to Exchange", scope := "individual market", refs := [⟨UsLaw.Cfr.T45.«s156.470», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.470», "b", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.470», "c", some 6⟩, ⟨UsLaw.Cfr.T45.«s156.470», "d", some 11⟩], quote := "submit to the Exchange annually for approval" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.470», "f", some 13⟩, rules := [{ kind := .duty, who := "multi-State plan issuers", what := "submit allocations and actuarial memorandum to OPM", refs := [⟨UsLaw.Cfr.T45.«s156.470», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.470», "b", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.470», "e", some 12⟩, ⟨UsLaw.Cfr.T45.«s155.1000», "a", some 0⟩], quote := "submit the allocations and actuarial memorandum" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s156_480 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.480»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "a", some 0⟩, rules := [{ kind := .duty, who := "issuer", what := "adhere to § 156.705 document maintenance standards", scope := "individual market State Exchange", refs := [⟨UsLaw.Cfr.T45.«s156.705», "", none⟩], quote := "adhere to, and ensure that any relevant" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "b", some 1⟩, rules := [{ kind := .duty, who := "issuer", what := "report annual summary statistics on program administration to HHS", scope := "individual market Exchange", refs := [⟨UsLaw.Cfr.T45.«s156.410», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.410», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.410», "c", some 6⟩, ⟨UsLaw.Cfr.T45.«s156.410», "d", some 12⟩, ⟨UsLaw.Cfr.T45.«s156.425», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.425», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.460», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.460», "b", some 4⟩, ⟨UsLaw.Cfr.T45.«s156.460», "c", some 5⟩], quote := "report to HHS, in the manner and" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c", some 2⟩, rules := [{ kind := .power, who := "HHS", what := "audit or conduct compliance review of issuer", refs := [⟨UsLaw.Cfr.T45.«s156.715», "", none⟩], quote := "audit or conduct a compliance review of" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/1", some 3⟩, rules := [{ kind := .duty, who := "HHS", what := "provide 30 calendar days advance notice of audit", when := "30 days before audit", quote := "provide at least 30 calendar days advance" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/1/i", some 4⟩, rules := [{ kind := .procedure, who := "HHS", what := "hold entrance conference and exit conference", quote := "audits will include an entrance conference" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/1/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/2/i", some 7⟩, rules := [{ kind := .duty, who := "issuer", what := "ensure employees, agents, and contractors cooperate with audit", quote := "Ensure that its relevant employees, agents, contractors" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/2/ii", some 8⟩, rules := [{ kind := .duty, who := "issuer", what := "submit complete and accurate audit data to HHS", when := "within 30 days after initial deadline", refs := [⟨UsLaw.Cfr.T45.«s156.480», "c/1/i", some 4⟩], quote := "Submit complete and accurate data to HHS" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/2/iii", some 9⟩, rules := [{ kind := .duty, who := "issuer", what := "respond to all audit notices and inquiries", when := "within 15 days of notice date", quote := "Respond to all audit notices, letters, and" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/2/iv", some 10⟩, rules := [{ kind := .permission, who := "issuer", what := "request written extension to provide audit data or response", refs := [⟨UsLaw.Cfr.T45.«s156.480», "c/2/ii", some 8⟩, ⟨UsLaw.Cfr.T45.«s156.480», "c/2/iii", some 9⟩], quote := "make a written request for an extension" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/3", some 11⟩, rules := [{ kind := .duty, who := "HHS", what := "share preliminary audit findings with issuer", quote := "share its preliminary audit findings with the" },
+        { kind := .right, who := "issuer", what := "have 30 calendar days to respond to preliminary findings", when := "within 30 days", quote := "have 30 calendar days to respond" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/3/i", some 12⟩, rules := [{ kind := .effect, who := "preliminary audit findings", what := "preliminary audit findings become final if undisputed", quote := "audit findings will become final" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/3/ii", some 13⟩, rules := [{ kind := .duty, who := "HHS", what := "review disputed findings response and finalize findings", quote := "review and consider such response and finalize" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/4", some 14⟩, rules := [{ kind := .duty, who := "issuer", what := "comply with actions in final audit report", quote := "comply with the actions set forth in" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/4/i", some 15⟩, rules := [{ kind := .duty, who := "issuer", what := "provide written corrective action plan to HHS", when := "within 45 days of final report", quote := "provide a written corrective action plan to" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/4/ii", some 16⟩, rules := [{ kind := .duty, who := "issuer", what := "implement approved corrective action plan", quote := "Implement that plan" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/4/iii", some 17⟩, rules := [{ kind := .duty, who := "issuer", what := "provide written documentation of corrective actions to HHS", quote := "Provide to HHS written documentation of the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/5", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/5/i", some 19⟩, rules := [{ kind := .duty, who := "HHS", what := "notify issuer of unsubstantiated payments received", cond := ["issuer fails to comply with audit"], quote := "notify the issuer of payments received under" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/5/ii", some 20⟩, rules := [{ kind := .duty, who := "HHS", what := "notify issuer that HHS may recoup unsubstantiated payments", cond := ["issuer fails to comply with audit"], refs := [⟨UsLaw.Cfr.T45.«s156.480», "c/5/i", some 19⟩], quote := "notify the issuer that HHS may recoup" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.480», "c/6", some 21⟩, rules := [{ kind := .power, who := "HHS", what := "enforce requirements and pursue civil money penalties", cond := ["State Exchange fails to substantially enforce"], refs := [⟨UsLaw.Cfr.T45.«s156.805», "", none⟩], quote := "HHS may do so and may pursue" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s156_50 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "a", some 0⟩, rules := [{ kind := .definition, who := "participating issuer", what := "issuer offering plan participating in function funded by user fees", refs := [⟨UsLaw.Cfr.T45.«s155.1000», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s155.1065», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "b", some 1⟩, rules := [{ kind := .duty, who := "participating issuer", what := "remit user fee payments or charges assessed by State-based Exchange", cond := ["assessed by State-based Exchange under § 155.160"], refs := [⟨UsLaw.Cfr.T45.«s155.160», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "c/1", some 3⟩, rules := [{ kind := .duty, who := "participating issuer offering plan through FFE", what := "remit monthly user fee to HHS", amt := "rate multiplied by monthly premium", refs := [⟨UsLaw.Cfr.T45.«s156.50», "c/1", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "c/2", some 4⟩, rules := [{ kind := .duty, who := "participating issuer offering plan through SBE-FP", what := "remit user fee to HHS", exc := ["State Exchange and HHS agree on alternative mechanism"], amt := "rate multiplied by monthly premium", refs := [⟨UsLaw.Cfr.T45.«s155.200», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/1/i", some 7⟩, rules := [{ kind := .right, who := "participating issuer", what := "qualify for Exchange user fee adjustment", cond := ["made contraceptive payments for third party administrator"], refs := [⟨UsLaw.Cfr.T26.«s54.9815-2713A», "b/2/ii", some 16⟩, ⟨UsLaw.Cfr.T29.«s2590.715-2713A», "b/2/ii", some 16⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c/1", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c/2", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/1/ii", some 8⟩, rules := [{ kind := .right, who := "participating issuer", what := "qualify for Exchange user fee adjustment", cond := ["seeks adjustment for TPA making contraceptive payments after self-certification"], refs := [⟨UsLaw.Cfr.T26.«s54.9815-2713A», "a/4", some 4⟩, ⟨UsLaw.Cfr.T29.«s2590.715-2713A», "a/4", some 4⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c/1", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c/2", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/2/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/2/i/A", some 11⟩, rules := [{ kind := .duty, who := "participating issuer", what := "submit identifying information for issuer and each third party administrator", when := "year following calendar year contraceptive services provided", refs := [⟨UsLaw.Cfr.T45.«s156.50», "c/1", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c/2", some 4⟩, ⟨UsLaw.Cfr.T26.«s54.9815-2713A», "a/4", some 4⟩, ⟨UsLaw.Cfr.T29.«s2590.715-2713A», "a/4", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/2/i/B", some 12⟩, rules := [{ kind := .duty, who := "participating issuer", what := "submit identifying information for each self-insured group health plan", when := "year following calendar year contraceptive services provided", refs := [⟨UsLaw.Cfr.T45.«s156.50», "c/1", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c/2", some 4⟩, ⟨UsLaw.Cfr.T26.«s54.9815-2713A», "a/4", some 4⟩, ⟨UsLaw.Cfr.T29.«s2590.715-2713A», "a/4", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/2/i/C", some 13⟩, rules := [{ kind := .duty, who := "participating issuer", what := "submit total dollar amount of contraceptive payments for each plan", when := "year following calendar year contraceptive services provided", refs := [⟨UsLaw.Cfr.T26.«s54.9815-2713A», "b/2", some 14⟩, ⟨UsLaw.Cfr.T29.«s2590.715-2713A», "b/2", some 14⟩, ⟨UsLaw.Cfr.T45.«s156.50», "d/1/i", some 7⟩, ⟨UsLaw.Cfr.T45.«s156.50», "d/1/ii", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/2/ii", some 14⟩, rules := [{ kind := .duty, who := "third party administrator", what := "submit notification of intent to seek adjustment to HHS", when := "by 60th day following receipt of self-certification", refs := [⟨UsLaw.Cfr.T26.«s54.9815-2713A», "a/4", some 4⟩, ⟨UsLaw.Cfr.T29.«s2590.715-2713A», "a/4", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/2/iii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/2/iii/A", some 16⟩, rules := [{ kind := .duty, who := "third party administrator", what := "submit identifying information for administrator and participating issuer", when := "year following calendar year contraceptive services provided", refs := [⟨UsLaw.Cfr.T45.«s156.50», "d/2/i/A", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/2/iii/B", some 17⟩, rules := [{ kind := .duty, who := "third party administrator", what := "submit identifying information for each self-insured group health plan", when := "year following calendar year contraceptive services provided", refs := [⟨UsLaw.Cfr.T45.«s156.50», "c/1", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c/2", some 4⟩, ⟨UsLaw.Cfr.T26.«s54.9815-2713A», "a/4", some 4⟩, ⟨UsLaw.Cfr.T29.«s2590.715-2713A», "a/4", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/2/iii/C", some 18⟩, rules := [{ kind := .duty, who := "third party administrator", what := "submit total participants and beneficiaries in each self-insured plan", when := "year following calendar year contraceptive services provided", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/2/iii/D", some 19⟩, rules := [{ kind := .duty, who := "third party administrator", what := "submit total dollar amount of contraceptive payments for each plan", when := "year following calendar year contraceptive services provided", refs := [⟨UsLaw.Cfr.T26.«s54.9815-2713A», "b/2", some 14⟩, ⟨UsLaw.Cfr.T29.«s2590.715-2713A», "b/2", some 14⟩, ⟨UsLaw.Cfr.T45.«s156.50», "d/1/i", some 7⟩, ⟨UsLaw.Cfr.T45.«s156.50», "d/1/ii", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/2/iii/E", some 20⟩, rules := [{ kind := .duty, who := "third party administrator", what := "submit attestation that contraceptive service payments complied with regulations", when := "year following calendar year contraceptive services provided", refs := [⟨UsLaw.Cfr.T26.«s54.9815-2713A», "b/2", some 14⟩, ⟨UsLaw.Cfr.T29.«s2590.715-2713A», "b/2", some 14⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/3", some 21⟩, rules := [{ kind := .effect, who := "participating issuer", what := "receive reduction in user fee obligation equal to payments plus allowance", cond := ["requirements set forth in paragraph (d)(2) are met"], refs := [⟨UsLaw.Cfr.T45.«s156.50», "c/1", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c/2", some 4⟩, ⟨UsLaw.Cfr.T45.«s156.50», "d/2", some 9⟩, ⟨UsLaw.Cfr.T45.«s156.50», "d/3/i", some 22⟩, ⟨UsLaw.Cfr.T45.«s156.50», "d/3/ii", some 23⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/3/i", some 22⟩, rules := [{ kind := .effect, who := "participating issuer user fee reduction", what := "includes total dollar amount of payments submitted by third party administrators", refs := [⟨UsLaw.Cfr.T45.«s156.50», "d/2/iii/D", some 19⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/3/ii", some 23⟩, rules := [{ kind := .effect, who := "participating issuer user fee reduction", what := "includes administrative allowance of no less than 10 percent of payments", refs := [⟨UsLaw.Cfr.T45.«s156.50», "d/3/i", some 22⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/4", some 24⟩, rules := [{ kind := .right, who := "participating issuer", what := "receive credit in succeeding months for user fee adjustment excess", cond := ["adjustment exceeds user fee obligation in particular month"], refs := [⟨UsLaw.Cfr.T45.«s156.50», "c/1", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c/2", some 4⟩, ⟨UsLaw.Cfr.T45.«s156.50», "d/3", some 21⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/5", some 25⟩, rules := [{ kind := .duty, who := "participating issuer", what := "pay third party administrator contraceptive payment portion within 60 days", exc := ["issuer made payments directly or is in same issuer group"], when := "within 60 days of receipt of adjustment", refs := [⟨UsLaw.Cfr.T45.«s156.50», "d/1/i", some 7⟩, ⟨UsLaw.Cfr.T45.«s156.50», "d/2/iii/D", some 19⟩, ⟨UsLaw.Cfr.T45.«s156.50», "d/3/ii", some 23⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/6", some 26⟩, rules := [{ kind := .duty, who := "participating issuer receiving adjustment", what := "maintain and make available proof of timely payment to administrator", when := "for 10 years following that year", refs := [⟨UsLaw.Cfr.T45.«s156.50», "c/1", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c/2", some 4⟩, ⟨UsLaw.Cfr.T45.«s156.50», "d/5", some 25⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/7", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/7/i", some 28⟩, rules := [{ kind := .duty, who := "third party administrator of plan", what := "maintain and make available copy of self-certification", when := "for 10 years following that year", refs := [⟨UsLaw.Cfr.T26.«s54.9815-2713A», "a/4", some 4⟩, ⟨UsLaw.Cfr.T29.«s2590.715-2713A», "a/4", some 4⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c/1", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c/2", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/7/ii", some 29⟩, rules := [{ kind := .duty, who := "third party administrator of plan", what := "maintain and make available documentation demonstrating contraceptive payment compliance", when := "for 10 years following that year", refs := [⟨UsLaw.Cfr.T26.«s54.9815-2713A», "b/2", some 14⟩, ⟨UsLaw.Cfr.T29.«s2590.715-2713A», "b/2", some 14⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c/1", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c/2", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.50», "d/7/iii", some 30⟩, rules := [{ kind := .duty, who := "third party administrator of plan", what := "maintain and make available documentation supporting total contraceptive payments submitted", when := "for 10 years following that year", refs := [⟨UsLaw.Cfr.T45.«s156.50», "c/1", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c/2", some 4⟩, ⟨UsLaw.Cfr.T45.«s156.50», "d/2/iii/D", some 19⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s156_500 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.500», "", none⟩, rules := [{ kind := .purpose, who := "HHS", what := "implement CO-OP program loans for nonprofit health insurance issuers", quote := "implements section 1322 of the Affordable" }] }],
+    worded := [none] }
+
+noncomputable def c_s156_505 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.505»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.505», "", none⟩, rules := [{ kind := .definition, who := "Applicant", what := "entity eligible to apply for loan under § 156.520", refs := [⟨UsLaw.Cfr.T45.«s156.520», "", none⟩], quote := "Applicant means an entity eligible to apply" },
+        { kind := .definition, who := "Consumer operated and oriented plan (CO-OP)", what := "loan recipient satisfying ACA section 1322(c) and § 156.515", refs := [⟨UsLaw.Cfr.T45.«s156.515», "", none⟩], quote := "Consumer operated and oriented plan (CO-OP) means" },
+        { kind := .definition, who := "CO-OP qualified health plan", what := "health plan certified under subpart C or deemed certified", refs := [⟨UsLaw.Cfr.T45.«s156.520», "e", some 12⟩], quote := "CO-OP qualified health plan means a health" },
+        { kind := .definition, who := "Exchange", what := "meaning given in § 155.20", refs := [⟨UsLaw.Cfr.T45.«s155.20», "", none⟩], quote := "Exchange has the meaning given to the" },
+        { kind := .definition, who := "Formation board", what := "initial board before accepting enrollment and member elections", quote := "Formation board means the initial board of" },
+        { kind := .definition, who := "Individual market", what := "meaning given in § 155.20", refs := [⟨UsLaw.Cfr.T45.«s155.20», "", none⟩], quote := "Individual market has the meaning given to" },
+        { kind := .definition, who := "Issuer", what := "meaning given in § 155.20", refs := [⟨UsLaw.Cfr.T45.«s155.20», "", none⟩], quote := "Issuer has the meaning given to the" },
+        { kind := .definition, who := "Member", what := "individual covered under health insurance policies issued by loan recipient", quote := "Member means an individual covered under health" },
+        { kind := .definition, who := "Nonprofit member organization or nonprofit member corporation", what := "nonprofit or public benefit membership entity under State law", quote := "Nonprofit member organization or nonprofit member corporation" },
+        { kind := .definition, who := "Operational board", what := "board of directors elected by members after enrollment begins", quote := "Operational board means the board of directors" },
+        { kind := .definition, who := "Predecessor", what := "entity in transaction resulting in formation of new entity", quote := "Predecessor, with respect to a new entity" },
+        { kind := .definition, who := "Pre-existing issuer", what := "health insurance issuer marketing plans on July 16, 2009", quote := "Pre-existing issuer means a health insurance" },
+        { kind := .definition, who := "Qualified nonprofit health insurance issuer", what := "entity satisfying ACA section 1322(c) and § 156.515", refs := [⟨UsLaw.Cfr.T45.«s156.515», "", none⟩], quote := "Qualified nonprofit health insurance issuer means an" },
+        { kind := .definition, who := "Related entity", what := "entity sharing common ownership, control, or governance with pre-existing issuer", refs := [⟨UsLaw.Cfr.T45.«s156.505», "1", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.505», "2", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.505», "3", some 2⟩], quote := "Related entity means an entity that shares" },
+        { kind := .definition, who := "Representative", what := "officer, director, trustee, or government senior executive", quote := "" },
+        { kind := .definition, who := "SHOP", what := "meaning given in § 155.20", refs := [⟨UsLaw.Cfr.T45.«s155.20», "", none⟩], quote := "" },
+        { kind := .definition, who := "Small group market", what := "meaning given in § 155.20", refs := [⟨UsLaw.Cfr.T45.«s155.20», "", none⟩], quote := "" },
+        { kind := .definition, who := "Solvency Loan", what := "loan provided by CMS for State solvency reserves", quote := "" },
+        { kind := .definition, who := "Sponsor", what := "entity involved in creating CO-OP or providing 40%+ funding", amt := ">= 40%", quote := "" },
+        { kind := .definition, who := "Start-up Loan", what := "loan provided by CMS for CO-OP establishment costs", quote := "" },
+        { kind := .definition, who := "State", what := "meaning given in § 155.20", refs := [⟨UsLaw.Cfr.T45.«s155.20», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.505», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.505», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.505», "3", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s156_510 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.510»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.510», "a", some 0⟩, rules := [{ kind := .right, who := "organization", what := "eligible to apply for and receive CO-OP loan", cond := ["intends to become CO-OP", "is nonprofit member organization"], quote := "eligible to apply for and receive a" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.510», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.510», "b/1/i", some 3⟩, rules := [{ kind := .prohibition, who := "organization", what := "not eligible to apply for loan", cond := ["organization or sponsor is pre-existing issuer or affiliate"], exc := ["exception under (b)(2) applies"], refs := [⟨UsLaw.Cfr.T45.«s156.510», "b/2", some 6⟩], quote := "organization is not eligible to apply for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.510», "b/1/ii", some 4⟩, rules := [{ kind := .prohibition, who := "organization", what := "not eligible to apply for loan", cond := ["receives 25 percent or more funding from pre-existing issuers"], exc := ["exception under (b)(2) applies"], amt := ">= 25%", refs := [⟨UsLaw.Cfr.T45.«s156.510», "b/2", some 6⟩], quote := "receives 25 percent or more of its" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.510», "b/1/iii", some 5⟩, rules := [{ kind := .prohibition, who := "organization", what := "not eligible to apply for loan", cond := ["government entity is sponsor or provides 40%+ funding"], exc := ["exception under (b)(3) applies"], amt := ">= 40%", refs := [⟨UsLaw.Cfr.T45.«s156.510», "b/3", some 9⟩], quote := "A State or local government, any political" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.510», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.510», "b/2/i", some 7⟩, rules := [{ kind := .exemption, who := "applicant", what := "eligibility exclusions do not apply", cond := ["nonprofit sponsor of pre-existing issuer shares no board/CEO"], refs := [⟨UsLaw.Cfr.T45.«s156.510», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.510», "b/1/ii", some 4⟩], quote := "exclusions in paragraphs (b)(1)(i) and (b)(1)(ii)" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.510», "b/2/ii", some 8⟩, rules := [{ kind := .exemption, who := "applicant", what := "eligibility exclusions do not apply", cond := ["assets purchased from preexisting issuer in arm's-length transaction"], refs := [⟨UsLaw.Cfr.T45.«s156.510», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.510», "b/1/ii", some 4⟩], quote := "Has purchased assets from a preexisting issuer" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.510», "b/3", some 9⟩, rules := [{ kind := .exemption, who := "organization", what := "government instrumentality exclusion does not bar eligibility", cond := ["non-governmental", "no government executive", "fewer than half directors government"], refs := [⟨UsLaw.Cfr.T45.«s156.510», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T45.«s156.510», "b/3/i", some 10⟩, ⟨UsLaw.Cfr.T45.«s156.510», "b/3/ii", some 11⟩, ⟨UsLaw.Cfr.T45.«s156.510», "b/3/iii", some 12⟩], quote := "exclusion of any instrumentality of a State" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.510», "b/3/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.510», "b/3/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.510», "b/3/iii", some 12⟩, rules := [] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s156_515 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.515»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "a", some 0⟩, rules := [{ kind := .duty, who := "CO-OP", what := "satisfy the standards in this section", quote := "A CO-OP must satisfy the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/1", some 2⟩, rules := [{ kind := .duty, who := "CO-OP", what := "foster and ensure member control of the organization", quote := "must implement policies and procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "CO-OP", what := "be governed by board with majority elected by members", quote := "must be governed by an operational" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/1/ii", some 4⟩, rules := [{ kind := .right, who := "all members age 18 or older", what := "vote for each operational board director subject to member vote", refs := [⟨UsLaw.Cfr.T45.«s156.515», "b/1/i", some 3⟩], quote := "must be eligible to vote" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/1/iii", some 5⟩, rules := [{ kind := .right, who := "each member age 18 or older", what := "have one vote in each operational board director election", refs := [⟨UsLaw.Cfr.T45.«s156.515», "b/1/i", some 3⟩], quote := "must have one vote in each" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/1/iv", some 6⟩, rules := [{ kind := .procedure, who := "CO-OP", what := "elect first directors within 1 year and board within 2", refs := [⟨UsLaw.Cfr.T45.«s156.515», "b/1/i", some 3⟩], quote := "first elected directors of the organization's" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/1/v", some 7⟩, rules := [{ kind := .duty, who := "CO-OP", what := "ensure elections for member-voted directors are contested", exc := ["seat vacated mid-term by death, resignation, removal"], refs := [⟨UsLaw.Cfr.T45.«s156.515», "b/1/i", some 3⟩], quote := "Elections of the directors on the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/2/i", some 9⟩, rules := [{ kind := .duty, who := "each director", what := "meet ethical, conflict-of-interest, and disclosure standards", quote := "Each director must meet ethical, conflict-of-interest," }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/2/ii", some 10⟩, rules := [{ kind := .right, who := "each director", what := "cast one vote", quote := "Each director has one vote" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/2/iii", some 11⟩, rules := [{ kind := .permission, who := "CO-OP", what := "designate board positions for specialized expertise, experience, or affiliation", quote := "Positions on the board of directors" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/2/iv", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/2/v", some 13⟩, rules := [{ kind := .prohibition, who := "government or issuer representative", what := "serve on CO-OP formation or operational board", refs := [⟨UsLaw.Cfr.T45.«s156.510», "b/1/i", some 3⟩], quote := "No representative of any Federal, State" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/3", some 14⟩, rules := [{ kind := .duty, who := "CO-OP", what := "adopt governing documents with ethics and conflict standards", quote := "must have governing documents that incorporate" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/3/i", some 15⟩, rules := [{ kind := .duty, who := "CO-OP", what := "include mechanism to identify ethical or other conflicts", quote := "A mechanism to identify potential ethical" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/3/ii", some 16⟩, rules := [{ kind := .duty, who := "CO-OP executive officers and directors", what := "disclose all potential conflicts of interest", quote := "A duty on the CO-OP's" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/3/iii", some 17⟩, rules := [{ kind := .duty, who := "CO-OP", what := "include process to determine extent conflict exists", quote := "A process to determine the extent" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/3/iv", some 18⟩, rules := [{ kind := .duty, who := "CO-OP", what := "include process to address any conflict of interest", quote := "A process to address any conflict" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/3/v", some 19⟩, rules := [{ kind := .duty, who := "CO-OP", what := "include process if director or officer violates standards", quote := "A process to be followed in" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "b/4", some 20⟩, rules := [{ kind := .duty, who := "CO-OP", what := "operate with strong consumer focus", quote := "must operate with a strong consumer" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "c", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "c/1", some 22⟩, rules := [{ kind := .duty, who := "CO-OP", what := "ensure at least two-thirds of policies are individual/small-group QHPs", quote := "At least two-thirds of the policies" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "c/2", some 23⟩, rules := [{ kind := .duty, who := "loan recipients", what := "offer silver and gold QHPs in individual Exchange and SHOP", quote := "Loan recipients must offer a CO-OP" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "c/3", some 24⟩, rules := [{ kind := .duty, who := "loan recipients", what := "be licensed and offer silver and gold QHPs", when := "earlier of 36 months start-up or 1 year solvency", quote := "Within the earlier of thirty-six months" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.515», "d", some 25⟩, rules := [{ kind := .duty, who := "loan recipients", what := "meet standards of this section", when := "5 years from start-up or 3 years solvency", refs := [⟨UsLaw.Cfr.T45.«s156.515», "", none⟩], quote := "must meet the standards of § 156.515" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s156_520 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.520»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "a", some 0⟩, rules := [{ kind := .permission, who := "applicants", what := "apply for Start-up Loans and Solvency Loans", quote := "Applicants may apply for the following" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "a/1", some 1⟩, rules := [{ kind := .duty, who := "loan recipients", what := "use loans consistent with FOA and loan agreement", quote := "All loans awarded under this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "a/2", some 2⟩, rules := [{ kind := .duty, who := "CMS", what := "structure Solvency Loans to count toward State reserve requirements", quote := "Solvency Loans awarded under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "b", some 3⟩, rules := [{ kind := .duty, who := "loan recipient", what := "make loan payments consistent with approved schedule", refs := [⟨UsLaw.Cfr.T45.«s156.520», "b/1", some 4⟩, ⟨UsLaw.Cfr.T45.«s156.520», "b/2", some 5⟩, ⟨UsLaw.Cfr.T45.«s156.520», "b/3", some 6⟩], quote := "must make loan payments consistent with" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "b/1", some 4⟩, rules := [{ kind := .effect, who := "contractual repayment period", what := "5 years following each drawdown for Start-up Loans", refs := [⟨UsLaw.Cfr.T45.«s156.520», "c/3", some 10⟩], quote := "contractual repayment period for Start-up Loans" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "b/2", some 5⟩, rules := [{ kind := .effect, who := "contractual repayment period", what := "15 years following each drawdown for Solvency Loans", refs := [⟨UsLaw.Cfr.T45.«s156.520», "c/3", some 10⟩], quote := "contractual repayment period for Solvency Loans" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "b/3", some 6⟩, rules := [{ kind := .power, who := "CMS", what := "execute changes to loan terms and repayment periods", quote := "Changes to the loan terms, including" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "c", some 7⟩, rules := [{ kind := .effect, who := "loan recipients", what := "accrue interest from drawdown date at award-date rate", quote := "Interest will be accrued starting from" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "c/1", some 8⟩, rules := [{ kind := .effect, who := "Start-up Loan interest rate", what := "max(average Treasury rate - 1%, 0%)", refs := [⟨UsLaw.Cfr.T45.«s156.520», "c/3", some 10⟩], quote := "equal to the greater of the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "c/2", some 9⟩, rules := [{ kind := .effect, who := "Solvency Loan interest rate", what := "max(average Treasury rate - 2%, 0%)", refs := [⟨UsLaw.Cfr.T45.«s156.520», "c/3", some 10⟩], quote := "equal to the greater of the average" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "c/3", some 10⟩, rules := [{ kind := .duty, who := "loan recipient", what := "repay 110 percent of aggregate loans plus Treasury interest", cond := ["CMS terminates loan agreement for noncompliance/harm"], quote := "must repay 110 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "d", some 11⟩, rules := [{ kind := .effect, who := "loan recipients", what := "are subject to CMS debt collection remedies on default", quote := "subject to any and all remedies" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "e", some 12⟩, rules := [{ kind := .power, who := "CMS", what := "deem health plans certified as CO-OP QHPs", amt := "2 years, recertified up to 10 years", quote := "Health plans offered by a loan" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "e/1", some 13⟩, rules := [{ kind := .duty, who := "plan", what := "comply with specified QHP and CO-OP program standards", quote := "To be deemed as certified to" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "e/2", some 14⟩, rules := [{ kind := .duty, who := "loan recipient", what := "provide evidence that plan complies with specified standards", quote := "must provide evidence to CMS or" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "e/3", some 15⟩, rules := [{ kind := .duty, who := "CMS or its designee", what := "provide notice to Exchanges of deemed certification or loss", quote := "provide notice to the Exchanges in" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "f/1", some 17⟩, rules := [{ kind := .prohibition, who := "loan recipient", what := "convert, sell to for-profit/non-consumer entity, or adopt noncompliant governance", quote := "shall not convert or sell to" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.520», "f/2", some 18⟩, rules := [{ kind := .power, who := "CMS", what := "approve voluntary termination of loan agreement and QNHII status", cond := ["outstanding loans repaid in full"], quote := "CMS may, in its sole discretion," }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18] }
+
+noncomputable def c_s156_600 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.600»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.600», "", none⟩, rules := [{ kind := .definition, who := "minimum essential coverage", what := "meaning provided in section 5000A(f) of Code and regulations", refs := [⟨UsLaw.Usc.T26.«s5000A», "f", some 70⟩], quote := "The term minimum essential coverage has" }] }],
+    worded := [none] }
+
+noncomputable def c_s156_602 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.602»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.602», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.602», "a", some 0⟩, rules := [{ kind := .effect, who := "self-funded student health coverage", what := "designated as minimum essential coverage", when := "plan years on or before December 31, 2014", refs := [⟨UsLaw.Cfr.T45.«s156.604», "", none⟩], quote := "designated as minimum essential coverage for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.602», "b", some 1⟩, rules := [{ kind := .effect, who := "Refugee Medical Assistance", what := "designated as minimum essential coverage", quote := "Refugee Medical Assistance, authorized under section" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.602», "c", some 2⟩, rules := [{ kind := .effect, who := "Medicare advantage plans", what := "designated as minimum essential coverage", quote := "Medicare advantage plans. Coverage under the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.602», "d", some 3⟩, rules := [{ kind := .effect, who := "State high risk pool coverage", what := "designated as minimum essential coverage", when := "established on or before November 26, 2014", refs := [⟨UsLaw.Usc.T42.«s300gg–44», "c/2", some 31⟩], quote := "qualified high risk pool as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.602», "e", some 4⟩, rules := [{ kind := .effect, who := "other coverage", what := "designated as minimum essential coverage", cond := ["qualifies pursuant to § 156.604"], refs := [⟨UsLaw.Cfr.T45.«s156.604», "", none⟩], quote := "Other coverage that qualifies pursuant to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s156_604 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.604»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "recognize other coverage as minimum essential coverage", refs := [⟨UsLaw.Cfr.T45.«s156.604», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.604», "a/2", some 2⟩], quote := "The Secretary may recognize “other coverage”" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "a/1", some 1⟩, rules := [{ kind := .duty, who := "plan", what := "meet substantially all individual market ACA title I requirements", quote := "A plan must meet substantially all" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "a/2", some 2⟩, rules := [{ kind := .duty, who := "plan sponsor, agency, issuer, or administrator", what := "submit specified information to HHS", refs := [⟨UsLaw.Cfr.T45.«s156.604», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.604», "a/2/ii", some 4⟩], quote := "must submit the following information to" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit identity of plan sponsor and contact persons", quote := "Identity of the plan sponsor and" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "a/2/ii/A", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "submit name of organization sponsoring plan", quote := "Name of the organization sponsoring the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "a/2/ii/B", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "submit name and title of authorizing individual", quote := "Name and title of the individual" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "a/2/ii/C", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "submit address of authorizing individual", quote := "Address of the individual named above" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "a/2/ii/D", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "submit phone number of authorizing individual", quote := "Phone number of the individual named" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "a/2/ii/E", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "submit number of enrollees", quote := "Number of enrollees" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "a/2/ii/F", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "submit eligibility criteria", quote := "Eligibility criteria" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "a/2/ii/G", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "submit cost sharing requirements", quote := "Cost sharing requirements, including deductible and" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "a/2/ii/H", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "submit essential health benefits covered", quote := "Essential health benefits covered" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "a/2/ii/I", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "submit certification of substantial compliance and documentation", refs := [⟨UsLaw.Cfr.T45.«s156.604», "a/2/ii/B", some 6⟩], quote := "A certification by the appropriate individual," }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "b", some 14⟩, rules := [{ kind := .duty, who := "CMS", what := "publish list of recognized minimum essential coverage types", quote := "CMS will publish a list of" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "c", some 15⟩, rules := [{ kind := .power, who := "Secretary", what := "revoke recognition of coverage failing coverage requirements", refs := [⟨UsLaw.Cfr.T45.«s156.604», "a/1", some 1⟩], quote := "Secretary may revoke the recognition of" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.604», "d", some 16⟩, rules := [{ kind := .duty, who := "sponsor, agency, issuer, or administrator", what := "notify enrollees and comply with section 6055 reporting", refs := [⟨UsLaw.Usc.T26.«s6055», "", none⟩], quote := "must provide notice to all enrollees" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s156_606 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.606»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.606», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "audit plan or program recognized as minimum essential coverage", refs := [⟨UsLaw.Cfr.T45.«s156.604», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.604», "a", some 0⟩], quote := "Secretary may audit a plan or" }] }],
+    worded := [none] }
+
+noncomputable def c_s156_705 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.705»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.705», "a", some 0⟩, rules := [{ kind := .duty, who := "QHP issuers in Federally-facilitated Exchange", what := "maintain records and evidence necessary for HHS audits/reviews", refs := [⟨UsLaw.Cfr.T45.«s156.705», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.705», "a/2", some 2⟩], quote := "must maintain all documents and records" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.705», "a/1", some 1⟩, rules := [{ kind := .duty, who := "QHP issuers in Federally-facilitated Exchange", what := "maintain records for HHS financial audits and risk evaluations", quote := "Periodically audit financial records related to" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.705», "a/2", some 2⟩, rules := [{ kind := .duty, who := "QHP issuers in Federally-facilitated Exchange", what := "maintain records for HHS compliance reviews and monitoring", quote := "Conduct compliance reviews or otherwise monitor" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.705», "b", some 3⟩, rules := [{ kind := .effect, who := "records described in paragraph (a)", what := "include sources listed in § 155.1210(b)(2), (3), and (5)", refs := [⟨UsLaw.Cfr.T45.«s156.705», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s155.1210», "b/2", some 5⟩, ⟨UsLaw.Cfr.T45.«s155.1210», "b/3", some 6⟩, ⟨UsLaw.Cfr.T45.«s155.1210», "b/5", some 8⟩], quote := "records described in paragraph (a) of" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.705», "c", some 4⟩, rules := [{ kind := .duty, who := "QHP issuers in Federally-facilitated Exchange", what := "maintain records referenced in paragraph (a) for 10 years", amt := "10 years", refs := [⟨UsLaw.Cfr.T45.«s156.705», "a", some 0⟩], quote := "must maintain all records referenced in" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.705», "d", some 5⟩, rules := [{ kind := .duty, who := "QHP issuers in Federally-facilitated Exchange", what := "make records in paragraph (a) available upon request", refs := [⟨UsLaw.Cfr.T45.«s156.705», "a", some 0⟩], quote := "must make all records in paragraph" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s156_715 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.715»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.715», "a", some 0⟩, rules := [{ kind := .effect, who := "QHP issuers in Federally-facilitated Exchange", what := "subject to compliance reviews for ongoing Exchange compliance", quote := "Issuers offering QHPs in a Federally-facilitated" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.715», "b", some 1⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "make records available for HHS compliance review", refs := [⟨UsLaw.Cfr.T45.«s156.715», "b/1", some 2⟩, ⟨UsLaw.Cfr.T45.«s156.715», "b/2", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.715», "b/3", some 4⟩], quote := "must make available for HHS to" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.715», "b/1", some 2⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "make books, contracts, manuals, and benefit information available", quote := "The QHP issuer's books and contracts," }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.715», "b/2", some 3⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "make policies, procedures, protocols, and manuals available", quote := "The QHP issuer's policies and procedures," }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.715», "b/3", some 4⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "make information reasonably necessary for HHS evaluations available", refs := [⟨UsLaw.Cfr.T45.«s156.715», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T45.«s156.715», "b/3/ii", some 6⟩, ⟨UsLaw.Cfr.T45.«s156.715», "b/3/iii", some 7⟩, ⟨UsLaw.Cfr.T45.«s156.715», "b/3/iv", some 8⟩], quote := "Any other information reasonably necessary for" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.715», "b/3/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.715», "b/3/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.715», "b/3/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.715», "b/3/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.715», "c", some 9⟩, rules := [{ kind := .power, who := "HHS", what := "use compliance review findings to confirm issuer serves public interest", refs := [⟨UsLaw.Cfr.T45.«s155.1000», "c/2", some 4⟩], quote := "HHS's findings from the compliance reviews" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.715», "d", some 10⟩, rules := [{ kind := .duty, who := "QHP issuer", what := "make premises, facilities, and equipment available for review", refs := [⟨UsLaw.Cfr.T45.«s156.715», "c", some 9⟩], quote := "will make available, for the purposes" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.715», "d/1", some 11⟩, rules := [{ kind := .effect, who := "compliance review", what := "carried out as onsite or desk review", quote := "review under this section will be" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.715», "d/2", some 12⟩, rules := [{ kind := .effect, who := "section", what := "does not preempt Federal information privacy and security laws", quote := "nothing in this section is intended" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.715», "e", some 13⟩, rules := [{ kind := .effect, who := "QHP issuer", what := "subject to compliance review up to 10 years", amt := "10 years", quote := "subject to a compliance review up" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.715», "f", some 14⟩, rules := [{ kind := .effect, who := "QHP issuer failing to comply", what := "subject to enforcement remedies under subpart I", quote := "subject to enforcement remedies under subpart" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s156_80 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.80», "a", some 0⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "consider claims experience of all non-grandfathered enrollees a single risk pool", scope := "individual market in a state", refs := [⟨UsLaw.Cfr.T45.«s156.80», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.80», "b", some 1⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "consider claims experience of all non-grandfathered enrollees a single risk pool", scope := "small group market in a state", refs := [⟨UsLaw.Cfr.T45.«s156.80», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.80», "c", some 2⟩, rules := [{ kind := .power, who := "state", what := "merge individual and small group insurance markets into single risk pool", refs := [⟨UsLaw.Cfr.T45.«s147.103», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.80», "d", some 3⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "establish index rate effective January 1 each calendar year", refs := [⟨UsLaw.Cfr.T45.«s156.80», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.80», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.80», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.80», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "base index rate on total combined claims costs for EHB", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.80», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "adjust index rate market-wide for risk adjustment and user fees", refs := [⟨UsLaw.Cfr.T45.«s156.50», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.50», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s156.50», "d", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.80», "d/1/iii", some 7⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "use applicable market-wide adjusted index rate for all plan premium rates", refs := [⟨UsLaw.Cfr.T45.«s156.80», "d/2/i", some 9⟩, ⟨UsLaw.Cfr.T45.«s156.80», "d/2/ii", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.80», "d/2/i", some 9⟩, rules := [{ kind := .permission, who := "health insurance issuer", what := "vary premium rates based on plan actuarial value and cost sharing", refs := [⟨UsLaw.Cfr.T45.«s144.103», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.410», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.80», "d/2/ii", some 10⟩, rules := [{ kind := .duty, who := "health insurance issuer", what := "calibrate plan-adjusted index rate and limit frequency of adjustments", refs := [⟨UsLaw.Cfr.T45.«s147.102», "", none⟩, ⟨UsLaw.Cfr.T45.«s147.140», "", none⟩, ⟨UsLaw.Cfr.T45.«s144.103», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 9, some 10] }
+
+noncomputable def c_s156_800 : Coverage :=
+  { sec := UsLaw.Cfr.T45.«s156.800»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T45.«s156.800», "a", some 0⟩, rules := [{ kind := .power, who := "HHS", what := "impose civil money penalties or decertification on noncompliant issuers", refs := [⟨UsLaw.Cfr.T45.«s156.800», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.800», "a/2", some 2⟩, ⟨UsLaw.Cfr.T45.«s156.805», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.810», "", none⟩], quote := "HHS may impose the following types" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.800», "a/1", some 1⟩, rules := [{ kind := .effect, who := "sanction", what := "civil money penalties as specified in § 156.805", refs := [⟨UsLaw.Cfr.T45.«s156.805», "", none⟩], quote := "Civil money penalties as specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.800», "a/2", some 2⟩, rules := [{ kind := .effect, who := "sanction", what := "decertification of QHP in Federally-facilitated Exchange", refs := [⟨UsLaw.Cfr.T45.«s156.810», "", none⟩], quote := "Decertification of a QHP offered by" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.800», "b", some 3⟩, rules := [{ kind := .effect, who := "subpart I sanctions", what := "apply to noncompliance with QHP participation and other standards", refs := [⟨UsLaw.Cfr.T45.«s156.800», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s156.805», "a", some 0⟩], quote := "Sanctions under subpart I are applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.800», "c", some 4⟩, rules := [{ kind := .prohibition, who := "HHS", what := "impose subpart sanctions if issuer made good faith efforts", when := "calendar years 2014 and 2015", quote := "sanctions under this subpart will not" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.800», "d", some 5⟩, rules := [{ kind := .power, who := "HHS", what := "consult and share QHP issuer information with regulatory entities", quote := "HHS may consult and share information" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
 noncomputable def c_s156_805 : Coverage :=
   { sec := UsLaw.Cfr.T45.«s156.805»,
@@ -294,20 +1225,20 @@ noncomputable def c_s156_810 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s156.810», "a/14", some 14⟩, rules := [{ kind := .effect, who := "HHS", what := "being subject to State regulatory action constitutes ground", quote := "subject of a pending, ongoing, or final" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s156.810», "a/15", some 15⟩, rules := [{ kind := .effect, who := "HHS", what := "lack of financial viability constitutes ground", quote := "reasonably believes that the QHP issuer lacks" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s156.810», "b", some 16⟩, rules := [{ kind := .power, who := "HHS", what := "consider State sanctions and decertify based on State action", quote := "HHS may consider regulatory or enforcement actions" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "c", some 17⟩, rules := [{ kind := .duty, who := "HHS", what := "provide written notice of standard decertification to specified parties", exc := ["decertification on grounds (a)(7), (8), or (9)"], refs := [⟨UsLaw.Cfr.T45.«s156.810», "c/1", some 18⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c/2", some 19⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c/3", some 20⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c/4", some 21⟩], quote := "HHS will provide written notices to the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "c/1", some 18⟩, rules := [{ kind := .effect, who := "HHS", what := "decertification effective date must be at least 30 days out", quote := "no earlier than 30 days after" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "c/2", some 19⟩, rules := [{ kind := .duty, who := "HHS", what := "include decertification reason in written notice", quote := "The reason for the decertification, including" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "c/3", some 20⟩, rules := [{ kind := .duty, who := "HHS", what := "include effect on offering and appeal procedure in notice", quote := "information about the effect of the decertification" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "c/4", some 21⟩, rules := [{ kind := .duty, who := "HHS", what := "include enrollment effect and special enrollment period in notice", refs := [⟨UsLaw.Cfr.T45.«s155.420», "", none⟩], quote := "information about the effect of the decertification" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "d", some 22⟩, rules := [{ kind := .duty, who := "HHS", what := "provide expedited decertification notice for specified grounds", cond := ["grounds under (a)(6), (7), (8), or (9)"], refs := [⟨UsLaw.Cfr.T45.«s156.810», "d/1", some 23⟩, ⟨UsLaw.Cfr.T45.«s156.810», "d/2", some 24⟩, ⟨UsLaw.Cfr.T45.«s156.810», "a/6", some 6⟩, ⟨UsLaw.Cfr.T45.«s156.810», "a/7", some 7⟩, ⟨UsLaw.Cfr.T45.«s156.810», "a/8", some 8⟩, ⟨UsLaw.Cfr.T45.«s156.810», "a/9", some 9⟩], quote := "HHS will provide written notice to the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "d/1", some 23⟩, rules := [{ kind := .effect, who := "HHS", what := "expedited decertification effective date specified by HHS", quote := "effective date of the decertification, which" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "d/2", some 24⟩, rules := [{ kind := .duty, who := "HHS", what := "include required explanation and enrollment notice in expedited notice", refs := [⟨UsLaw.Cfr.T45.«s156.810», "c/2", some 19⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c/3", some 20⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c/4", some 21⟩], quote := "information required by paragraphs (c)(2) through" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "e", some 25⟩, rules := [{ kind := .right, who := "issuer", what := "appeal decertification by filing hearing request", refs := [⟨UsLaw.Cfr.T45.«s156.810», "c", some 17⟩, ⟨UsLaw.Cfr.T45.«s156.810», "d", some 22⟩], quote := "issuer may appeal the decertification of" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "e/1", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "e/1/i", some 27⟩, rules := [{ kind := .effect, who := "issuer", what := "decertification stayed pending appeal decision", cond := ["decertification is under standard process"], refs := [⟨UsLaw.Cfr.T45.«s156.810», "c", some 17⟩], quote := "will not take effect prior to the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "e/1/ii", some 28⟩, rules := [{ kind := .effect, who := "issuer", what := "decertification effective on notice date but reinstatable upon decision", cond := ["decertification is under expedited process"], refs := [⟨UsLaw.Cfr.T45.«s156.810», "d", some 22⟩], quote := "certification of the QHP may be reinstated" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "e/2", some 29⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "c", some 19⟩, rules := [{ kind := .duty, who := "HHS", what := "provide written notice of standard decertification to specified parties", exc := ["decertification on grounds (a)(7), (8), or (9)"], refs := [⟨UsLaw.Cfr.T45.«s156.810», "c/1", some 20⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c/2", some 21⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c/3", some 22⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c/4", some 23⟩], quote := "HHS will provide written notices to the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "c/1", some 20⟩, rules := [{ kind := .effect, who := "HHS", what := "decertification effective date must be at least 30 days out", quote := "no earlier than 30 days after" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "c/2", some 21⟩, rules := [{ kind := .duty, who := "HHS", what := "include decertification reason in written notice", quote := "The reason for the decertification, including" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "c/3", some 22⟩, rules := [{ kind := .duty, who := "HHS", what := "include effect on offering and appeal procedure in notice", quote := "information about the effect of the decertification" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "c/4", some 23⟩, rules := [{ kind := .duty, who := "HHS", what := "include enrollment effect and special enrollment period in notice", refs := [⟨UsLaw.Cfr.T45.«s155.420», "", none⟩], quote := "information about the effect of the decertification" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "d", some 24⟩, rules := [{ kind := .duty, who := "HHS", what := "provide expedited decertification notice for specified grounds", cond := ["grounds under (a)(6), (7), (8), or (9)"], refs := [⟨UsLaw.Cfr.T45.«s156.810», "d/1", some 25⟩, ⟨UsLaw.Cfr.T45.«s156.810», "d/2", some 26⟩, ⟨UsLaw.Cfr.T45.«s156.810», "a/6", some 6⟩, ⟨UsLaw.Cfr.T45.«s156.810», "a/7", some 7⟩, ⟨UsLaw.Cfr.T45.«s156.810», "a/8", some 8⟩, ⟨UsLaw.Cfr.T45.«s156.810», "a/9", some 9⟩], quote := "HHS will provide written notice to the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "d/1", some 25⟩, rules := [{ kind := .effect, who := "HHS", what := "expedited decertification effective date specified by HHS", quote := "effective date of the decertification, which" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "d/2", some 26⟩, rules := [{ kind := .duty, who := "HHS", what := "include required explanation and enrollment notice in expedited notice", refs := [⟨UsLaw.Cfr.T45.«s156.810», "c/2", some 21⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c/3", some 22⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c/4", some 23⟩], quote := "information required by paragraphs (c)(2) through" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "e", some 27⟩, rules := [{ kind := .right, who := "issuer", what := "appeal decertification by filing hearing request", refs := [⟨UsLaw.Cfr.T45.«s156.810», "c", some 19⟩, ⟨UsLaw.Cfr.T45.«s156.810», "d", some 24⟩], quote := "issuer may appeal the decertification of" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "e/1", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "e/1/i", some 29⟩, rules := [{ kind := .effect, who := "issuer", what := "decertification stayed pending appeal decision", cond := ["decertification is under standard process"], refs := [⟨UsLaw.Cfr.T45.«s156.810», "c", some 19⟩], quote := "will not take effect prior to the" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "e/1/ii", some 30⟩, rules := [{ kind := .effect, who := "issuer", what := "decertification effective on notice date but reinstatable upon decision", cond := ["decertification is under expedited process"], refs := [⟨UsLaw.Cfr.T45.«s156.810», "d", some 24⟩], quote := "certification of the QHP may be reinstated" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.810», "e/2", some 31⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
 
 noncomputable def c_s156_815 : Coverage :=
   { sec := UsLaw.Cfr.T45.«s156.815»,
@@ -316,9 +1247,9 @@ noncomputable def c_s156_815 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s156.815», "b", some 1⟩, rules := [{ kind := .power, who := "HHS", what := "suppress QHP on specified grounds", refs := [⟨UsLaw.Cfr.T45.«s156.815», "b/1", some 2⟩, ⟨UsLaw.Cfr.T45.«s156.815», "b/2", some 3⟩, ⟨UsLaw.Cfr.T45.«s156.815», "b/3", some 4⟩, ⟨UsLaw.Cfr.T45.«s156.815», "b/4", some 5⟩, ⟨UsLaw.Cfr.T45.«s156.815», "b/5", some 6⟩], quote := "A QHP may be suppressed as described" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s156.815», "b/1", some 2⟩, rules := [{ kind := .effect, who := "HHS", what := "intent to withdraw under guaranteed renewability exceptions constitutes ground", refs := [⟨UsLaw.Cfr.T45.«s147.106», "c", some 10⟩, ⟨UsLaw.Cfr.T45.«s147.106», "d", some 14⟩], quote := "issuer notifies HHS of its intent to" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s156.815», "b/2", some 3⟩, rules := [{ kind := .effect, who := "HHS", what := "incomplete or inaccurate data constitutes ground for suppression", quote := "Data submitted for the QHP is incomplete" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.815», "b/3", some 4⟩, rules := [{ kind := .effect, who := "HHS", what := "ongoing decertification or decertification appeal constitutes ground", refs := [⟨UsLaw.Cfr.T45.«s156.810», "c", some 17⟩, ⟨UsLaw.Cfr.T45.«s156.810», "d", some 22⟩], quote := "process of being decertified as described" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.815», "b/3", some 4⟩, rules := [{ kind := .effect, who := "HHS", what := "ongoing decertification or decertification appeal constitutes ground", refs := [⟨UsLaw.Cfr.T45.«s156.810», "c", some 19⟩, ⟨UsLaw.Cfr.T45.«s156.810», "d", some 24⟩], quote := "process of being decertified as described" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s156.815», "b/4", some 5⟩, rules := [{ kind := .effect, who := "HHS", what := "State regulatory or enforcement action constitutes ground for suppression", quote := "subject of a pending, ongoing, or final" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.815», "b/5", some 6⟩, rules := [{ kind := .effect, who := "HHS", what := "guaranteed availability exceptions application constitutes ground", quote := "exceptions to guaranteed availability of coverage" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.815», "b/5", some 6⟩, rules := [{ kind := .effect, who := "HHS", what := "guaranteed availability exceptions application constitutes ground", refs := [⟨UsLaw.Cfr.T45.«s147.104», "c", some 23⟩, ⟨UsLaw.Cfr.T45.«s147.104», "d", some 31⟩], quote := "exceptions to guaranteed availability of coverage" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s156.815», "c", some 7⟩, rules := [{ kind := .power, who := "HHS", what := "suppress multi-State plan upon OPM notification", refs := [⟨UsLaw.Cfr.T45.«s155.1000», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.815», "c/1", some 8⟩, ⟨UsLaw.Cfr.T45.«s156.815», "c/2", some 9⟩], quote := "multi-State plan as defined in § 155.1000(a)" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s156.815», "c/1", some 8⟩, rules := [{ kind := .effect, who := "HHS", what := "OPM compliance violation finding constitutes ground for MSP suppression", quote := "OPM has found a compliance violation" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s156.815», "c/2", some 9⟩, rules := [{ kind := .effect, who := "HHS", what := "existence of paragraph (b) ground constitutes ground for MSP suppression", refs := [⟨UsLaw.Cfr.T45.«s156.815», "b", some 1⟩], quote := "grounds for suppression in paragraph (b)" }] }],
@@ -332,7 +1263,7 @@ noncomputable def c_s156_901 : Coverage :=
         { kind := .definition, who := "Hearing", what := "hearing on written record, in-person, telephone, or video hearing", quote := "Hearing includes a hearing on a written" },
         { kind := .definition, who := "Party", what := "HHS or the respondent", quote := "Party means HHS or the respondent." },
         { kind := .definition, who := "Receipt date", what := "five days after document date unless shown received later", amt := "5 days", quote := "Receipt date means five days after" },
-        { kind := .definition, who := "Respondent", what := "entity receiving notice of proposed CMP assessment or decertification", refs := [⟨UsLaw.Cfr.T45.«s156.805», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c", some 17⟩, ⟨UsLaw.Cfr.T45.«s156.810», "d", some 22⟩], quote := "Respondent means an entity that received" }] }],
+        { kind := .definition, who := "Respondent", what := "entity receiving notice of proposed CMP assessment or decertification", refs := [⟨UsLaw.Cfr.T45.«s156.805», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c", some 19⟩, ⟨UsLaw.Cfr.T45.«s156.810», "d", some 24⟩], quote := "Respondent means an entity that received" }] }],
     worded := [none] }
 
 noncomputable def c_s156_903 : Coverage :=
@@ -353,7 +1284,7 @@ noncomputable def c_s156_903 : Coverage :=
 noncomputable def c_s156_905 : Coverage :=
   { sec := UsLaw.Cfr.T45.«s156.905»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s156.905», "a", some 0⟩, rules := [{ kind := .right, who := "respondent", what := "hearing before ALJ upon filing request within 30 days", when := "within 30 days after date of issuance", refs := [⟨UsLaw.Cfr.T45.«s156.907», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.805», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c", some 17⟩, ⟨UsLaw.Cfr.T45.«s156.810», "d", some 22⟩], quote := "right to a hearing before an ALJ" },
+      { loc := ⟨UsLaw.Cfr.T45.«s156.905», "a", some 0⟩, rules := [{ kind := .right, who := "respondent", what := "hearing before ALJ upon filing request within 30 days", when := "within 30 days after date of issuance", refs := [⟨UsLaw.Cfr.T45.«s156.907», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s156.805», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c", some 19⟩, ⟨UsLaw.Cfr.T45.«s156.810», "d", some 24⟩], quote := "right to a hearing before an ALJ" },
         { kind := .definition, who := "date of issuance", what := "five days after filing date unless shown received earlier", amt := "5 days", quote := "“date of issuance” is five (5)" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s156.905», "b", some 1⟩, rules := [{ kind := .power, who := "ALJ", what := "extend time for filing hearing request", cond := ["respondent prevented by circumstances beyond control"], quote := "ALJ may extend the time for" }] }],
     worded := [some 0, some 1] }
@@ -555,7 +1486,7 @@ noncomputable def c_s156_945 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s156.945», "g", some 6⟩, rules := [{ kind := .effect, who := "anyone", what := "evidence of other acts admissible for CMP amount", refs := [⟨UsLaw.Cfr.T45.«s156.805», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s156.945», "h", some 7⟩, rules := [{ kind := .duty, who := "ALJ", what := "permit parties to introduce rebuttal witnesses and evidence", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s156.945», "i", some 8⟩, rules := [{ kind := .right, who := "party", what := "examine all evidence offered or taken for record", exc := ["\"ALJ orders otherwise for good cause shown\""], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s156.945», "j", some 9⟩, rules := [{ kind := .prohibition, who := "ALJ", what := "consider post-notice CAP willingness and ability evidence", refs := [⟨UsLaw.Cfr.T45.«s156.805», "d", some 17⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c", some 17⟩, ⟨UsLaw.Cfr.T45.«s156.810», "d", some 22⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s156.945», "j", some 9⟩, rules := [{ kind := .prohibition, who := "ALJ", what := "consider post-notice CAP willingness and ability evidence", refs := [⟨UsLaw.Cfr.T45.«s156.805», "d", some 17⟩, ⟨UsLaw.Cfr.T45.«s156.810», "c", some 19⟩, ⟨UsLaw.Cfr.T45.«s156.810», "d", some 24⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
 noncomputable def c_s156_947 : Coverage :=
@@ -1065,444 +1996,12 @@ noncomputable def c_s158_232 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s158.232», "f", some 15⟩, rules := [{ kind := .definition, who := "Preliminary MLR", what := "single-year numerator to denominator without credibility adjustment", refs := [⟨UsLaw.Cfr.T45.«s158.221», "b", some 3⟩, ⟨UsLaw.Cfr.T45.«s158.110», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.221», "c", some 12⟩], quote := "ratio of the numerator, as defined in" }] }],
     worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s158_240 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.240»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.240», "a", some 0⟩, rules := [{ kind := .duty, who := "issuer", what := "provide rebate to each enrollee", cond := ["MLR does not meet required minimum percentage"], refs := [⟨UsLaw.Cfr.T45.«s158.210», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.211», "", none⟩], quote := "must provide a rebate to each enrollee" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.240», "b", some 1⟩, rules := [{ kind := .definition, who := "enrollee", what := "subscriber, policyholder, or government entity paying the premium", scope := "determining rebate recipients under part 158", quote := "the term “enrollee” means the subscriber" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.240», "c/1", some 3⟩, rules := [{ kind := .duty, who := "issuer", what := "rebate premium revenue received multiplied by MLR deficiency", refs := [⟨UsLaw.Cfr.T45.«s158.240», "d", some 6⟩, ⟨UsLaw.Cfr.T45.«s158.130», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.161», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.162», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.162», "b/1", some 4⟩, ⟨UsLaw.Cfr.T45.«s158.130», "b/5", some 9⟩, ⟨UsLaw.Cfr.T45.«s158.210», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.211», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.221», "", none⟩], quote := "must rebate to the enrollee, subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.240», "c/2", some 4⟩, rules := [{ kind := .other, who := "issuer", what := "example calculating rebate with risk adjustment and corridors", refs := [⟨UsLaw.Cfr.T45.«s153.500», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.103», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.140», "b/4/ii", some 25⟩, ⟨UsLaw.Cfr.T45.«s158.161», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.162», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.162», "b/1", some 4⟩, ⟨UsLaw.Cfr.T45.«s158.130», "b/5", some 9⟩, ⟨UsLaw.Cfr.T45.«s158.221», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.240», "c/1", some 3⟩], quote := "an issuer must rebate a pro rata" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.240», "c/3", some 5⟩, rules := [{ kind := .other, who := "qualifying issuer", what := "example calculating rebate with risk adjustment transfers opted", refs := [⟨UsLaw.Cfr.T45.«s158.103», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.140», "b/4/ii", some 25⟩, ⟨UsLaw.Cfr.T45.«s158.161», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.162», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.162», "b/1", some 4⟩, ⟨UsLaw.Cfr.T45.«s158.130», "b/5", some 9⟩, ⟨UsLaw.Cfr.T45.«s158.221», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.240», "c/1", some 3⟩], quote := "if an issuer is a qualifying issuer" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.240», "d", some 6⟩, rules := [{ kind := .permission, who := "issuer", what := "limit rebate payable to total outstanding rebate liability", scope := "any State and market", refs := [⟨UsLaw.Cfr.T45.«s158.221», "c", some 12⟩, ⟨UsLaw.Cfr.T45.«s158.210», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.211», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.232», "f", some 15⟩], quote := "may elect to limit the amount of" },
-        { kind := .procedure, who := "issuer", what := "calculate outstanding rebate liability by year in aggregation", cond := ["issuer elects rebate limitation"], refs := [⟨UsLaw.Cfr.T45.«s158.221», "c", some 12⟩, ⟨UsLaw.Cfr.T45.«s158.210», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.211», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.232», "f", some 15⟩], quote := "calculated by multiplying the denominator with respect" },
-        { kind := .procedure, who := "issuer", what := "reduce outstanding rebate liability by prior applied rebate payments", cond := ["issuer elects rebate limitation"], quote := "reduced by any rebate payments applied against" },
-        { kind := .procedure, who := "issuer", what := "apply rebate first to earliest year in aggregation", cond := ["issuer elects rebate limitation"], quote := "applied first to reduce the outstanding rebate" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.240», "e", some 7⟩, rules := [{ kind := .duty, who := "issuer", what := "provide rebate owing to enrollee by August 1", when := "2011, 2012, and 2013 reporting years", quote := "no later than August 1 following" },
-        { kind := .duty, who := "issuer", what := "provide rebate owing to enrollee by September 30", when := "2014 MLR reporting year and later", quote := "no later than September 30 following" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.240», "f", some 8⟩, rules := [{ kind := .duty, who := "issuer", what := "pay enrollee interest at higher of Fed rate or 10%", cond := ["issuer fails to timely pay rebate"], refs := [⟨UsLaw.Cfr.T45.«s158.240», "e", some 7⟩], quote := "pay the enrollee interest at the current" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.240», "g", some 9⟩, rules := [{ kind := .permission, who := "issuer", what := "prepay estimated rebate before deadlines and report submission", refs := [⟨UsLaw.Cfr.T45.«s158.241», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.240», "e", some 7⟩, ⟨UsLaw.Cfr.T45.«s158.241», "a/2", some 2⟩, ⟨UsLaw.Cfr.T45.«s158.110», "", none⟩], quote := "may choose to pay a portion or" },
-        { kind := .duty, who := "issuer", what := "prepay rebates non-discriminatorily for all eligible enrollees", cond := ["issuer chooses to prepay rebates"], quote := "must do so for all eligible enrollees" },
-        { kind := .permission, who := "issuer", what := "provide remaining rebate by following year deadline without penalty", cond := ["prepayment is 95% to 100% of rebate owed"], refs := [⟨UsLaw.Cfr.T45.«s158.240», "f", some 8⟩, ⟨UsLaw.Cfr.T45.«s158.240», "e", some 7⟩, ⟨UsLaw.Cfr.T45.«s158.241», "a/2", some 2⟩, ⟨UsLaw.Cfr.T45.«s158.110», "", none⟩], quote := "may, without penalty or late payment interest" },
-        { kind := .prohibition, who := "issuer", what := "treat remaining rebate as de minimis", cond := ["total rebate owed is above de minimis threshold"], refs := [⟨UsLaw.Cfr.T45.«s158.243», "a", some 0⟩], quote := "cannot treat the remaining rebate owed to" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s158_241 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.241»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.241», "a/1", some 1⟩, rules := [{ kind := .permission, who := "issuer", what := "choose form of rebate to current enrollees", quote := "issuer may choose to provide any rebates" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.241», "a/2", some 2⟩, rules := [{ kind := .duty, who := "issuer", what := "apply premium credit rebate to first monthly premium", refs := [⟨UsLaw.Cfr.T45.«s158.241», "a/1", some 1⟩], quote := "must be provided by applying the full" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.241», "b", some 3⟩, rules := [{ kind := .duty, who := "issuer", what := "pay former enrollee rebates by lump-sum", scope := "individual market", quote := "Rebates owing to former enrollees in the individual" }] }],
-    worded := [some 1, some 2, some 3] }
-
-noncomputable def c_s158_242 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.242»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.242», "a", some 0⟩, rules := [{ kind := .duty, who := "issuer", what := "provide rebate due directly to individual enrollee", scope := "individual market", quote := "must meet its obligation to provide any rebate" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.242», "b", some 1⟩, rules := [{ kind := .duty, who := "issuer", what := "provide rebate to policyholder", exc := ["/us/cfr/t45/s158.242/b/3", "/us/cfr/t45/s158.242/b/4"], scope := "large group and small group markets", refs := [⟨UsLaw.Cfr.T45.«s158.242», "b/3", some 9⟩, ⟨UsLaw.Cfr.T45.«s158.242», "b/4", some 10⟩], quote := "must meet its obligation to provide any rebate to persons" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.242», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.242», "b/1/i", some 3⟩, rules := [{ kind := .permission, who := "non-Federal governmental group health plan policyholder", what := "reduce subscribers' premium portion for subsequent policy year", refs := [⟨UsLaw.Cfr.T45.«s158.242», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T45.«s158.242», "b/1/v", some 7⟩], quote := "to reduce the subscribers' portion of premium" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.242», "b/1/ii", some 4⟩, rules := [{ kind := .permission, who := "non-Federal governmental group health plan policyholder", what := "reduce option subscribers' premium portion for subsequent year", refs := [⟨UsLaw.Cfr.T45.«s158.242», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T45.«s158.242», "b/1/v", some 7⟩], quote := "to reduce the subscribers' portion of premium for" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.242», "b/1/iii", some 5⟩, rules := [{ kind := .permission, who := "non-Federal governmental group health plan policyholder", what := "provide cash refund to subscribers of option", refs := [⟨UsLaw.Cfr.T45.«s158.242», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T45.«s158.242», "b/1/v", some 7⟩], quote := "A cash refund to subscribers of the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.242», "b/1/iv", some 6⟩, rules := [{ kind := .permission, who := "non-Federal governmental group health plan policyholder", what := "divide or apportion rebate under selected method", refs := [⟨UsLaw.Cfr.T45.«s158.242», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T45.«s158.242», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T45.«s158.242», "b/1/iii", some 5⟩], quote := "divided based on each subscriber's actual" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.242», "b/1/v", some 7⟩, rules := [{ kind := .duty, who := "non-Federal governmental group health plan policyholder", what := "distribute rebate within 3 months with interest thereafter", amt := "10 percent annually", refs := [⟨UsLaw.Cfr.T45.«s158.242», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T45.«s158.242», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T45.«s158.242», "b/1/iii", some 5⟩], quote := "All rebate distributions made under paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.242», "b/2", some 8⟩, rules := [{ kind := .duty, who := "non-Federal governmental group health plan policyholder", what := "aggregate and use former subscribers' rebate for currents", refs := [⟨UsLaw.Cfr.T45.«s158.242», "b/1", some 2⟩], quote := "must be aggregated and used for the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.242», "b/3", some 9⟩, rules := [{ kind := .duty, who := "issuer", what := "distribute rebate to non-ERISA non-governmental plan subscribers", exc := ["issuer receives written assurance from policyholder"], refs := [⟨UsLaw.Cfr.T45.«s158.242», "b/1", some 2⟩, ⟨UsLaw.Cfr.T45.«s158.242», "b/2", some 8⟩], quote := "issuer must distribute the rebate directly" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.242», "b/4", some 10⟩, rules := [{ kind := .duty, who := "issuer", what := "distribute rebate directly to terminated plan subscribers", cond := ["plan terminated and policyholder unlocatable"], quote := "issuer must distribute the rebate directly to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s158_243 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.243»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.243», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.243», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "issuer", what := "not provide group policy rebate below minimum threshold", cond := ["combined under $20 or subscriber under $5"], amt := "$20, $5", refs := [⟨UsLaw.Cfr.T45.«s158.242», "b/3", some 9⟩, ⟨UsLaw.Cfr.T45.«s158.242», "b/4", some 10⟩], quote := "is not required to provide a rebate" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.243», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "issuer", what := "not provide individual rebate under $5", cond := ["total rebate owed to subscriber under $5"], amt := "$5", scope := "individual market", quote := "total rebated owed to the subscriber is" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.243», "b/1", some 4⟩, rules := [{ kind := .duty, who := "issuer", what := "aggregate and evenly distribute unpaid de minimis rebates", refs := [⟨UsLaw.Cfr.T45.«s158.243», "a", some 0⟩], quote := "must aggregate and distribute any rebates not" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.243», "b/2", some 5⟩, rules := [{ kind := .other, who := "issuer", what := "example calculation for redistributing de minimis rebates", quote := "For example, an issuer in the individual" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5] }
-
-noncomputable def c_s158_244 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.244»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.244», "", none⟩, rules := [{ kind := .duty, who := "issuer", what := "make good faith effort to locate enrollee", quote := "must make a good faith effort to" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_250 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "a", some 0⟩, rules := [{ kind := .duty, who := "issuer", what := "provide prescribed notice when providing group rebate", refs := [⟨UsLaw.Cfr.T45.«s158.250», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.250», "a/2", some 2⟩, ⟨UsLaw.Cfr.T45.«s158.250», "a/3", some 3⟩, ⟨UsLaw.Cfr.T45.«s158.250», "a/4", some 4⟩, ⟨UsLaw.Cfr.T45.«s158.250», "a/5", some 5⟩, ⟨UsLaw.Cfr.T45.«s158.250», "a/6", some 6⟩, ⟨UsLaw.Cfr.T45.«s158.250», "a/7", some 7⟩], quote := "issuer must provide each policyholder who receives" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "a/1", some 1⟩, rules := [{ kind := .duty, who := "issuer", what := "describe MLR concept in rebate notice", refs := [⟨UsLaw.Cfr.T45.«s158.250», "a", some 0⟩], quote := "A general description of the concept of" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "a/2", some 2⟩, rules := [{ kind := .duty, who := "issuer", what := "state purpose of setting MLR standard", refs := [⟨UsLaw.Cfr.T45.«s158.250», "a", some 0⟩], quote := "The purpose of setting an MLR standard" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "a/3", some 3⟩, rules := [{ kind := .duty, who := "issuer", what := "state applicable MLR standard in rebate notice", refs := [⟨UsLaw.Cfr.T45.«s158.250», "a", some 0⟩], quote := "The applicable MLR standard" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "a/4", some 4⟩, rules := [{ kind := .duty, who := "issuer", what := "state adjusted MLR in rebate notice", refs := [⟨UsLaw.Cfr.T45.«s158.250», "a", some 0⟩], quote := "The issuer's MLR, adjusted in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "a/5", some 5⟩, rules := [{ kind := .duty, who := "issuer", what := "state net aggregate premium revenue in notice", refs := [⟨UsLaw.Cfr.T45.«s158.130», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.162», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.162», "b/1", some 4⟩, ⟨UsLaw.Cfr.T45.«s158.250», "a", some 0⟩], quote := "The issuer's aggregate premium revenue as reported" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "a/6", some 6⟩, rules := [{ kind := .duty, who := "issuer", what := "state rebate percentage and amount owed", refs := [⟨UsLaw.Cfr.T45.«s158.240», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.250», "a", some 0⟩], quote := "The rebate percentage and the amount owed" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "a/7/i", some 8⟩, rules := [{ kind := .duty, who := "issuer", what := "state ERISA fiduciary responsibility provisions and contacts", cond := ["plan subject to ERISA"], refs := [⟨UsLaw.Cfr.T45.«s158.250», "a/7", some 7⟩], quote := "a statement that the policyholder may have" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "a/7/ii", some 9⟩, rules := [{ kind := .duty, who := "issuer", what := "state required use of governmental plan rebate", cond := ["policyholder is non-Federal governmental plan"], refs := [⟨UsLaw.Cfr.T45.«s158.242», "b/1", some 2⟩, ⟨UsLaw.Cfr.T45.«s158.250», "a/7", some 7⟩], quote := "proportion of the rebate attributable to subscribers'" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "a/7/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "a/7/iii/A", some 11⟩, rules := [{ kind := .duty, who := "issuer", what := "state non-ERISA non-governmental policyholder provided assurance", cond := ["policyholder provided written assurance"], refs := [⟨UsLaw.Cfr.T45.«s158.242», "b/1", some 2⟩, ⟨UsLaw.Cfr.T45.«s158.250», "a/7/iii", some 10⟩], quote := "policyholder has provided written assurance that the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "a/7/iii/B", some 12⟩, rules := [{ kind := .duty, who := "issuer", what := "state issuer distributes rebate evenly among subscribers", cond := ["policyholder did not provide written assurance"], refs := [⟨UsLaw.Cfr.T45.«s158.250», "a/7/iii", some 10⟩], quote := "issuer must distribute the rebate evenly among" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "b", some 13⟩, rules := [{ kind := .duty, who := "issuer", what := "provide prescribed rebate notice to individual subscriber", refs := [⟨UsLaw.Cfr.T45.«s158.250», "b/1", some 14⟩, ⟨UsLaw.Cfr.T45.«s158.250», "b/2", some 15⟩, ⟨UsLaw.Cfr.T45.«s158.250», "b/3", some 16⟩, ⟨UsLaw.Cfr.T45.«s158.250», "b/4", some 17⟩, ⟨UsLaw.Cfr.T45.«s158.250», "b/5", some 18⟩, ⟨UsLaw.Cfr.T45.«s158.250», "b/6", some 19⟩], quote := "issuer must provide each subscriber that is" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "b/1", some 14⟩, rules := [{ kind := .duty, who := "issuer", what := "describe MLR concept in individual notice", refs := [⟨UsLaw.Cfr.T45.«s158.250», "b", some 13⟩], quote := "A general description of the concept of" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "b/2", some 15⟩, rules := [{ kind := .duty, who := "issuer", what := "state purpose of setting MLR standard", refs := [⟨UsLaw.Cfr.T45.«s158.250», "b", some 13⟩], quote := "The purpose of setting an MLR standard" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "b/3", some 16⟩, rules := [{ kind := .duty, who := "issuer", what := "state applicable MLR standard in individual notice", refs := [⟨UsLaw.Cfr.T45.«s158.250», "b", some 13⟩], quote := "The applicable MLR standard" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "b/4", some 17⟩, rules := [{ kind := .duty, who := "issuer", what := "state adjusted MLR in individual notice", refs := [⟨UsLaw.Cfr.T45.«s158.250», "b", some 13⟩], quote := "The issuer's MLR, adjusted in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "b/5", some 18⟩, rules := [{ kind := .duty, who := "issuer", what := "state net aggregate premium revenue in notice", refs := [⟨UsLaw.Cfr.T45.«s158.130», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.162», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.162», "b/1", some 4⟩, ⟨UsLaw.Cfr.T45.«s158.250», "b", some 13⟩], quote := "The issuer's aggregate premium revenue as reported" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.250», "b/6", some 19⟩, rules := [{ kind := .duty, who := "issuer", what := "state rebate percentage and amount owed", refs := [⟨UsLaw.Cfr.T45.«s158.250», "b", some 13⟩], quote := "The rebate percentage and amount owed to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s158_251 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.251»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.251», "a", some 0⟩, rules := [{ kind := .duty, who := "issuer", what := "provide MLR notice for 2011 MLR year", exc := ["/us/cfr/t45/s158.251/b"], when := "July 1, 2012", refs := [⟨UsLaw.Cfr.T45.«s158.251», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.210», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.211», "", none⟩], quote := "must provide each policyholder and subscriber of" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.251», "b", some 1⟩, rules := [{ kind := .exemption, who := "issuer", what := "exempt from MLR notice requirement", cond := ["reports separately or experience non-credible"], refs := [⟨UsLaw.Cfr.T45.«s158.120», "d/3", some 6⟩, ⟨UsLaw.Cfr.T45.«s158.120», "d/4", some 7⟩, ⟨UsLaw.Cfr.T45.«s158.230», "c/3", some 5⟩, ⟨UsLaw.Cfr.T45.«s158.231», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.251», "a", some 0⟩], quote := "requirements of paragraph (a) of this section" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s158_260 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.260»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.260», "a", some 0⟩, rules := [{ kind := .duty, who := "issuer", what := "submit annual report concerning rebates to Secretary", quote := "issuer must submit to the Secretary a" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.260», "b", some 1⟩, rules := [{ kind := .procedure, who := "issuer", what := "aggregate report information under § 158.120", refs := [⟨UsLaw.Cfr.T45.«s158.120», "", none⟩], quote := "must be aggregated in the same manner" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.260», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.260», "c/1", some 3⟩, rules := [{ kind := .duty, who := "issuer", what := "report number of direct and policyholder recipients", refs := [⟨UsLaw.Cfr.T45.«s158.260», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.260», "c", some 2⟩], quote := "Number of subscribers in the individual, small" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.260», "c/2", some 4⟩, rules := [{ kind := .duty, who := "issuer", what := "report total premium credit rebates", refs := [⟨UsLaw.Cfr.T45.«s158.260», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.260», "c", some 2⟩], quote := "Amount of rebates provided as premium credit" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.260», "c/3", some 5⟩, rules := [{ kind := .duty, who := "issuer", what := "report total lump sum rebate payments", refs := [⟨UsLaw.Cfr.T45.«s158.260», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.260», "c", some 2⟩], quote := "Amount of rebates provided as lump sum" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.260», "c/4", some 6⟩, rules := [{ kind := .duty, who := "issuer", what := "report de minimis rebate amounts and enrollees", refs := [⟨UsLaw.Cfr.T45.«s158.243», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.260», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.260», "c", some 2⟩], quote := "Amount of rebates that were de minimis" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.260», "c/5", some 7⟩, rules := [{ kind := .duty, who := "issuer", what := "report unclaimed rebates, locator methods, and disbursements", refs := [⟨UsLaw.Cfr.T45.«s158.260», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.260», "c", some 2⟩], quote := "Amount of unclaimed rebates, a description of" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.260», "d", some 8⟩, rules := [{ kind := .procedure, who := "issuer", what := "submit rebate reporting data with § 158.110 report", refs := [⟨UsLaw.Cfr.T45.«s158.110», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.260», "c/1", some 3⟩, ⟨UsLaw.Cfr.T45.«s158.260», "c/2", some 4⟩, ⟨UsLaw.Cfr.T45.«s158.260», "c/3", some 5⟩, ⟨UsLaw.Cfr.T45.«s158.260», "c/4", some 6⟩, ⟨UsLaw.Cfr.T45.«s158.260», "c/5", some 7⟩], quote := "data required by paragraphs (c)(1) through (4)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s158_270 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.270»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.270», "a", some 0⟩, rules := [{ kind := .duty, who := "State official", what := "notify Secretary when rebates drop RBC below Action Level", quote := "official must notify the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.270», "b", some 1⟩, rules := [{ kind := .procedure, who := "State official", what := "provide issuer RBC reports and rebate calculation", refs := [⟨UsLaw.Cfr.T45.«s158.270», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.270», "b/1", some 2⟩, ⟨UsLaw.Cfr.T45.«s158.270», "b/2", some 3⟩], quote := "following should be provided to the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.270», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.270», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.270», "c", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine whether rebate payment causes RBC violation", refs := [⟨UsLaw.Cfr.T45.«s158.270», "a", some 0⟩], quote := "Secretary will examine the information provided by" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.270», "d", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "defer rebate payments and require future payment with interest", cond := ["rebates will cause RBC below Company Action Level"], refs := [⟨UsLaw.Cfr.T45.«s158.270», "c", some 4⟩], quote := "Secretary may permit a deferral of all" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s158_301 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.301», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "adjust individual market MLR standard for State", cond := ["adjustment likely helps stabilize individual market"], quote := "Secretary may adjust the MLR standard that" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_310 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.310», "", none⟩, rules := [{ kind := .duty, who := "State insurance commissioner", what := "submit State MLR adjustment request", quote := "request for an adjustment to the MLR" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_311 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.311»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.311», "", none⟩, rules := [{ kind := .permission, who := "State", what := "request MLR standard adjustment up to 3 years", amt := "3 MLR reporting years", quote := "State may request that an adjustment to" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_320 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.320»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.320», "", none⟩, rules := [{ kind := .duty, who := "State", what := "electronically submit required adjustment request information", refs := [⟨UsLaw.Cfr.T45.«s158.321», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.322», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.323», "", none⟩], quote := "State must submit in electronic format the" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_321 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.321»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.321», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "provide specified issuer information for preceding calendar year", refs := [⟨UsLaw.Cfr.T45.«s158.320», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.321», "b", some 7⟩, ⟨UsLaw.Cfr.T45.«s158.321», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.321», "a/2", some 2⟩, ⟨UsLaw.Cfr.T45.«s158.321», "a/3", some 3⟩, ⟨UsLaw.Cfr.T45.«s158.321», "a/4", some 4⟩, ⟨UsLaw.Cfr.T45.«s158.321», "a/5", some 5⟩, ⟨UsLaw.Cfr.T45.«s158.321», "a/6", some 6⟩], quote := "State must provide, for each issuer who" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.321», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.321», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.321», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.321», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.321», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.321», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.321», "b", some 7⟩, rules := [{ kind := .procedure, who := "State", what := "group reported data by plan category or issuer level", refs := [⟨UsLaw.Cfr.T45.«s158.321», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s147.140», "", none⟩], quote := "must be provided separately for the issuer's" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.321», "c", some 8⟩, rules := [{ kind := .duty, who := "State", what := "provide market entry or exit notices of other issuers", refs := [⟨UsLaw.Cfr.T45.«s158.321», "a", some 0⟩], quote := "State must also provide information regarding whether" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s158_322 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.322»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.322», "", none⟩, rules := [{ kind := .duty, who := "State", what := "submit MLR adjustment proposal explaining market stabilization", quote := "State must provide its own proposal as" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_323 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.323»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.323», "", none⟩, rules := [{ kind := .duty, who := "State", what := "provide contact details for adjustment request person", quote := "State must provide the name, telephone number" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_330 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.330»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.330», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "consider criteria in evaluating requested MLR adjustment", refs := [⟨UsLaw.Cfr.T45.«s158.330», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.330», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.330», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s158.330», "d", some 3⟩, ⟨UsLaw.Cfr.T45.«s158.330», "e", some 4⟩], quote := "Secretary may consider the following criteria in" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.330», "a", some 0⟩, rules := [{ kind := .other, who := "Secretary", what := "criterion on number, performance, and market competition", refs := [⟨UsLaw.Cfr.T45.«s147.140», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.321», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.330», "", none⟩], quote := "The number and financial performance (based on" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.330», "b", some 1⟩, rules := [{ kind := .other, who := "Secretary", what := "criterion on consumers' access to agents and brokers", refs := [⟨UsLaw.Cfr.T45.«s158.330», "", none⟩], quote := "Whether an adjustment to the 80 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.330», "c", some 2⟩, rules := [{ kind := .other, who := "Secretary", what := "criterion on remaining issuers' capacity to write business", refs := [⟨UsLaw.Cfr.T45.«s158.330», "", none⟩], quote := "The capacity of any new issuers or" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.330», "d", some 3⟩, rules := [{ kind := .other, who := "Secretary", what := "criterion on premiums, benefits, and cost sharing", refs := [⟨UsLaw.Cfr.T45.«s158.330», "", none⟩], quote := "The impact on premiums charged, and on" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.330», "e", some 4⟩, rules := [{ kind := .other, who := "Secretary", what := "criterion on other relevant information submitted by State", refs := [⟨UsLaw.Cfr.T45.«s158.330», "", none⟩], quote := "Any other relevant information submitted by the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s158_340 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.340»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.340», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "submit MLR adjustment information electronically", quote := "State must submit electronically, to an address" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.340», "b", some 1⟩, rules := [{ kind := .permission, who := "State", what := "submit adjustment request by overnight delivery or mail", quote := "State may also submit by overnight delivery" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s158_341 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.341»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.341», "", none⟩, rules := [{ kind := .effect, who := "State MLR adjustment request", what := "treated as a public document", quote := "will be treated as a public document" },
-        { kind := .duty, who := "Secretary", what := "make request access instructions available on website", quote := "will be made available on the Secretary's website" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_342 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.342»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.342», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "invite public comment on State adjustment request", quote := "will invite public comment regarding a State's request" },
-        { kind := .duty, who := "public commenter", what := "submit comments in writing in prescribed manner", when := "within 10 days of request posting", quote := "must be submitted in writing within 10 days" },
-        { kind := .duty, who := "Secretary", what := "consider timely public comments in assessing request", quote := "will consider timely public comments in assessing" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_343 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.343»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.343», "", none⟩, rules := [{ kind := .permission, who := "requesting State", what := "hold public hearing and create evidentiary record", quote := "may, at its option, hold a public hearing" },
-        { kind := .duty, who := "Secretary", what := "consider evidentiary record in making determination", cond := ["State holds hearing and creates record"], quote := "will take the evidentiary record of the hearing" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_344 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.344»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.344», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "conduct public hearing on State adjustment request", quote := "may, at her discretion, conduct a public hearing" },
-        { kind := .duty, who := "Secretary", what := "include testimony and materials in public record and consider them", quote := "will be made part of the public record" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_345 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.345»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.345», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine whether to grant State adjustment request", when := "within 30 days after required information received", quote := "will make a determination as to whether" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.345», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "extend determination time period by up to 30 days", refs := [⟨UsLaw.Cfr.T45.«s158.345», "a", some 0⟩], quote := "extend the 30 day time period in paragraph (a)" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s158_346 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.346»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.346», "a", some 0⟩, rules := [{ kind := .right, who := "denied State", what := "request reconsideration of MLR adjustment denial", when := "within 10 days of denial decision", quote := "may request reconsideration of that determination" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.346», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue reconsideration determination", when := "within 20 days of receiving request", quote := "will issue her determination on a State's request" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s158_350 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.350»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.350», "", none⟩, rules := [{ kind := .duty, who := "repeat requesting State", what := "submit info on steps taken to improve market stability", quote := "must, in addition to the other information" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_401 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.401», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.401», "a", some 0⟩, rules := [{ kind := .power, who := "HHS", what := "enforce timely submission of reporting requirements", quote := "requirement that such reports be submitted timely" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.401», "b", some 1⟩, rules := [{ kind := .power, who := "HHS", what := "enforce compliance of reported data with definitions and criteria", quote := "data reported complies with the definitions and criteria" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.401», "c", some 2⟩, rules := [{ kind := .power, who := "HHS", what := "enforce timely and accurate payment of rebates", quote := "rebates be paid timely and accurately" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s158_402 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.402», "a", some 0⟩, rules := [{ kind := .duty, who := "HHS", what := "provide 30 days advance notice before audit", quote := "will provide 30 days advance notice of its intent" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.402», "b", some 1⟩, rules := [{ kind := .duty, who := "HHS", what := "include entrance conference and exit conference in audits", quote := "All audits will include an entrance conference" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.402», "c", some 2⟩, rules := [{ kind := .duty, who := "HHS", what := "share preliminary audit findings with issuer", quote := "will share its preliminary audit findings with the issuer" },
-        { kind := .right, who := "issuer", what := "respond to preliminary audit findings", when := "within 30 days", quote := "will then have 30 days to respond" },
-        { kind := .power, who := "HHS", what := "extend time for issuer response for good cause", quote := "may extend, for good cause, the time" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.402», "d", some 3⟩, rules := [{ kind := .effect, who := "preliminary audit findings", what := "become final if not disputed", cond := ["issuer does not dispute preliminary findings"], quote := "audit findings will become final" },
-        { kind := .duty, who := "HHS", what := "review issuer response and finalize audit findings", cond := ["issuer responds to preliminary findings"], quote := "will review and consider such response and finalize" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.402», "e", some 4⟩, rules := [{ kind := .duty, who := "HHS", what := "send final audit findings and required corrective actions", quote := "will send a copy of the final audit" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.402», "f", some 5⟩, rules := [{ kind := .power, who := "HHS", what := "order issuer to pay unpaid rebates with interest", cond := ["audit shows failure to pay obligated rebates"], refs := [⟨UsLaw.Cfr.T45.«s158.240», "d", some 6⟩], quote := "may order the issuer to pay those rebates" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s158_403 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.403»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.403», "a", some 0⟩, rules := [{ kind := .power, who := "HHS", what := "accept findings of State audit of issuer", cond := ["State satisfies paragraphs (a)(1) through (a)(5)"], refs := [⟨UsLaw.Cfr.T45.«s158.403», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.403», "a/2", some 2⟩, ⟨UsLaw.Cfr.T45.«s158.403», "a/3", some 3⟩, ⟨UsLaw.Cfr.T45.«s158.403», "a/4", some 4⟩, ⟨UsLaw.Cfr.T45.«s158.403», "a/5", some 5⟩], quote := "may, in the exercise of its discretion, accept" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.403», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.403», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.403», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.403», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.403», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.403», "b", some 6⟩, rules := [{ kind := .duty, who := "HHS", what := "accept additional rebate payments as satisfying issuer obligation", cond := ["HHS accepts State audit and issuer pays rebates"], refs := [⟨UsLaw.Cfr.T45.«s158.403», "a", some 0⟩], quote := "HHS shall accept those payments as satisfying" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s158_501 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.501»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.501», "a", some 0⟩, rules := [{ kind := .duty, who := "issuer", what := "allow access and entry to premises, facilities, records", quote := "must allow access and entry to its premises" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.501», "b", some 1⟩, rules := [{ kind := .duty, who := "issuer", what := "allow access to facilities and records of related entities", quote := "must also allow access and entry to the facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.501», "c", some 2⟩, rules := [{ kind := .power, who := "Comptroller General, HHS, or designees", what := "inspect, evaluate, and audit issuer records", when := "within 6 years of filing or 3 years post-audit", refs := [⟨UsLaw.Cfr.T45.«s158.501», "c/1", some 3⟩, ⟨UsLaw.Cfr.T45.«s158.501», "c/2", some 4⟩, ⟨UsLaw.Cfr.T45.«s158.501», "c/3", some 5⟩], quote := "may inspect, evaluate, and audit through 6 years" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.501», "c/1", some 3⟩, rules := [{ kind := .power, who := "HHS", what := "extend record audit period by notifying issuer", when := "at least 30 days before disposition date", quote := "determines there is a special need to retain" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.501», "c/2", some 4⟩, rules := [{ kind := .effect, who := "record retention period", what := "extended to 6 years after resolution of dispute or fraud", cond := ["dispute or allegation of fraud occurs"], quote := "retention may be extended to 6 years" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.501», "c/3", some 5⟩, rules := [{ kind := .power, who := "HHS", what := "inspect, evaluate, and audit issuer at any time", cond := ["reasonable possibility of fraud or similar fault exists"], quote := "inspect, evaluate, and audit the issuer at any time" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s158_502 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.502»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.502», "a", some 0⟩, rules := [{ kind := .duty, who := "issuer", what := "maintain documents and evidence enabling HHS verification", quote := "must maintain all documents and other evidence necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.502», "b", some 1⟩, rules := [{ kind := .duty, who := "issuer", what := "maintain documents for current year and 6 prior years", exc := ["longer time required under § 158.501"], refs := [⟨UsLaw.Cfr.T45.«s158.501», "", none⟩], quote := "maintained for the current year and six prior years" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s158_601 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.601»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.601», "", none⟩, rules := [{ kind := .penalty, who := "HHS", what := "may impose civil penalties for noncompliance", cond := ["issuer fails to comply with part requirements"], quote := "civil penalties, as described in this subpart, may" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_602 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.602»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.602», "", none⟩, rules := [{ kind := .penalty, who := "HHS", what := "impose civil penalties on noncompliant issuer", refs := [⟨UsLaw.Cfr.T45.«s158.606», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.602», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.602», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.602», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s158.602», "d", some 3⟩, ⟨UsLaw.Cfr.T45.«s158.602», "e", some 4⟩, ⟨UsLaw.Cfr.T45.«s158.602», "f", some 5⟩, ⟨UsLaw.Cfr.T45.«s158.602», "g", some 6⟩, ⟨UsLaw.Cfr.T45.«s158.602», "h", some 7⟩], quote := "may impose civil penalties in the amounts specified" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.602», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.602», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.602», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.602», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.602», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.602», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.602», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.602», "h", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s158_603 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.603»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.603», "", none⟩, rules := [{ kind := .duty, who := "HHS", what := "provide written notice to issuer before imposing CMP", refs := [⟨UsLaw.Cfr.T45.«s158.602», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.603», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.603», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.603», "c", some 2⟩], quote := "HHS must provide written notice to the issuer" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.603», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.603», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.603», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s158_604 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.604»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.604», "", none⟩, rules := [{ kind := .permission, who := "responsible entity", what := "request written extension from HHS showing good cause", quote := "may make a written request for an extension" },
-        { kind := .duty, who := "responsible entity", what := "respond within time frame specified in extension letter", cond := ["HHS grants extension"], quote := "must respond to the notice within the time frame" },
-        { kind := .penalty, who := "HHS", what := "impose civil monetary penalty for failure to timely respond", refs := [⟨UsLaw.Cfr.T45.«s158.602», "", none⟩], quote := "may result in HHS's imposition of a civil" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_605 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.605»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.605», "", none⟩, rules := [{ kind := .power, who := "HHS", what := "review and consider documentation in determining penalty", refs := [⟨UsLaw.Cfr.T45.«s158.605», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.605», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.605», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s158.605», "d", some 7⟩], quote := "may review and consider documentation provided in any complaint" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.605», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.605», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.605», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.605», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.605», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.605», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.605», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.605», "d", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s158_606 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.606»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.606», "", none⟩, rules := [{ kind := .effect, who := "civil monetary penalty limit", what := "maximum $100 daily per entity per affected individual", amt := "$100 per day per entity per affected individual", refs := [⟨UsLaw.Cfr.T45.«s158.602», "", none⟩], quote := "may not exceed $100 as adjusted annually" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_607 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.607»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.607», "", none⟩, rules := [{ kind := .power, who := "HHS", what := "consider entity compliance record and violation gravity", refs := [⟨UsLaw.Cfr.T45.«s158.607», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.607», "b", some 4⟩], quote := "may take into account the following" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.607», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.607», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.607», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.607», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.607», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.607», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.607», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.607», "b/3", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s158_608 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.608»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.608», "", none⟩, rules := [{ kind := .duty, who := "HHS", what := "set penalty aggregate sufficiently below maximum", cond := ["substantial or several mitigating circumstances exist"], refs := [⟨UsLaw.Cfr.T45.«s158.606», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.607», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.608», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.608», "b", some 3⟩], quote := "aggregate amount of the penalty is set at" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.608», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.608», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.608», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.608», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.608», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.608», "b/1/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.608», "b/1/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.608», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.608», "b/2/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.608», "b/2/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.608», "b/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.608», "b/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.608», "b/5", some 12⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s158_609 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.609»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.609», "", none⟩, rules := [{ kind := .power, who := "HHS", what := "set penalty aggregate near or at maximum", cond := ["substantial or several aggravating circumstances exist"], refs := [⟨UsLaw.Cfr.T45.«s158.606», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.609», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s158.609», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.609», "c", some 2⟩], quote := "may set the aggregate amount of the penalty" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.609», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.609», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.609», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s158_610 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.610»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.610», "", none⟩, rules := [{ kind := .power, who := "HHS", what := "adjust penalty for other aggravating or mitigating circumstances", quote := "may take into account other circumstances of an" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_611 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.611»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.611», "", none⟩, rules := [{ kind := .power, who := "HHS", what := "settle or compromise cases and penalties", refs := [⟨UsLaw.Cfr.T45.«s158.603», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.606», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.610», "", none⟩], quote := "limits the authority of HHS to settle any" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_612 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.612»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.612», "a", some 0⟩, rules := [{ kind := .prohibition, who := "HHS", what := "impose CMP for period when entity lacked knowledge", exc := ["entity knew or with reasonable diligence would have known"], quote := "does not impose any civil monetary penalty on" },
-        { kind := .prohibition, who := "HHS", what := "impose CMP after knowledge if reasonable cause and cured", cond := ["reasonable cause, no willful neglect, cured in 30 days"], quote := "also may not impose a civil monetary penalty" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.612», "b", some 1⟩, rules := [{ kind := .duty, who := "responsible entity", what := "establish lack of actual or constructive knowledge", quote := "burden is on the responsible entity or entities" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s158_613 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.613»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.613», "a", some 0⟩, rules := [{ kind := .duty, who := "HHS", what := "provide written notice of intent to assess penalty", cond := ["HHS proposes to assess penalty under this part"], refs := [⟨UsLaw.Cfr.T45.«s158.613», "a/1", some 1⟩, ⟨UsLaw.Cfr.T45.«s158.613», "a/2", some 2⟩, ⟨UsLaw.Cfr.T45.«s158.613», "a/3", some 3⟩, ⟨UsLaw.Cfr.T45.«s158.613», "a/4", some 4⟩, ⟨UsLaw.Cfr.T45.«s158.613», "a/5", some 5⟩, ⟨UsLaw.Cfr.T45.«s158.613», "a/6", some 6⟩], quote := "must provide the issuer written notice of its" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.613», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.613», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.613», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.613», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.613», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.613», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s158.613», "b", some 7⟩, rules := [{ kind := .duty, who := "HHS", what := "hand deliver or send notice by certified or overnight mail", refs := [⟨UsLaw.Cfr.T45.«s158.613», "a", some 0⟩], quote := "notice must be either hand delivered, sent by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s158_614 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.614»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.614», "", none⟩, rules := [{ kind := .right, who := "issuer", what := "appeal assessed penalty under part 150 procedures", quote := "may appeal that penalty in accordance with § 150.400" }] }],
-    worded := [none] }
-
-noncomputable def c_s158_615 : Coverage :=
-  { sec := UsLaw.Cfr.T45.«s158.615»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s158.615», "", none⟩, rules := [{ kind := .power, who := "HHS", what := "assess proposed and additional penalties if no hearing requested", when := "within 30 days of notice", refs := [⟨UsLaw.Cfr.T45.«s158.606», "", none⟩, ⟨UsLaw.Cfr.T45.«s158.613», "", none⟩], quote := "may assess the proposed civil monetary penalty indicated" },
-        { kind := .duty, who := "HHS", what := "notify issuer in writing of penalty and satisfaction means", cond := ["penalty is assessed"], quote := "must notify the issuer in writing of any" },
-        { kind := .effect, who := "issuer", what := "forfeits appeal rights for failing to request hearing", exc := ["responsible entity shows good cause under § 150.405(b)"], refs := [⟨UsLaw.Cfr.T45.«s150.405», "", none⟩, ⟨UsLaw.Cfr.T45.«s150.405», "b", some 1⟩], quote := "has no right to appeal a penalty with" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_p164_app_Appendix_A_to_Subpart_C_of_Part_164, c_s156_1010, c_s156_1105, c_s156_1110, c_s156_1120, c_s156_1125, c_s156_1130, c_s156_1210, c_s156_1215, c_s156_1220, c_s156_1230, c_s156_1240, c_s156_1250, c_s156_1255, c_s156_1256, c_s156_805, c_s156_806, c_s156_810, c_s156_815, c_s156_901, c_s156_903, c_s156_905, c_s156_907, c_s156_909, c_s156_911, c_s156_913, c_s156_915, c_s156_917, c_s156_919, c_s156_921, c_s156_923, c_s156_925, c_s156_927, c_s156_929, c_s156_931, c_s156_935, c_s156_937, c_s156_939, c_s156_941, c_s156_943, c_s156_945, c_s156_947, c_s156_951, c_s156_953, c_s156_955, c_s156_957, c_s156_959, c_s156_961, c_s156_963, c_s157_10, c_s157_20, c_s157_200, c_s157_205, c_s157_206, c_s158_101, c_s158_102, c_s158_103, c_s158_110, c_s158_120, c_s158_121, c_s158_130, c_s158_140, c_s158_150, c_s158_151, c_s158_160, c_s158_161, c_s158_162, c_s158_170, c_s158_210, c_s158_211, c_s158_220, c_s158_221, c_s158_230, c_s158_231, c_s158_232, c_s158_240, c_s158_241, c_s158_242, c_s158_243, c_s158_244, c_s158_250, c_s158_251, c_s158_260, c_s158_270, c_s158_301, c_s158_310, c_s158_311, c_s158_320, c_s158_321, c_s158_322, c_s158_323, c_s158_330, c_s158_340, c_s158_341, c_s158_342, c_s158_343, c_s158_344, c_s158_345, c_s158_346, c_s158_350, c_s158_401, c_s158_402, c_s158_403, c_s158_501, c_s158_502, c_s158_601, c_s158_602, c_s158_603, c_s158_604, c_s158_605, c_s158_606, c_s158_607, c_s158_608, c_s158_609, c_s158_610, c_s158_611, c_s158_612, c_s158_613, c_s158_614, c_s158_615]
+noncomputable def all : List Coverage := [c_s156_1255, c_s156_1256, c_s156_130, c_s156_135, c_s156_136, c_s156_140, c_s156_145, c_s156_150, c_s156_155, c_s156_20, c_s156_200, c_s156_210, c_s156_215, c_s156_220, c_s156_221, c_s156_222, c_s156_223, c_s156_225, c_s156_230, c_s156_235, c_s156_236, c_s156_245, c_s156_250, c_s156_255, c_s156_260, c_s156_265, c_s156_270, c_s156_272, c_s156_275, c_s156_280, c_s156_285, c_s156_286, c_s156_290, c_s156_295, c_s156_330, c_s156_340, c_s156_350, c_s156_400, c_s156_410, c_s156_420, c_s156_425, c_s156_430, c_s156_440, c_s156_460, c_s156_470, c_s156_480, c_s156_50, c_s156_500, c_s156_505, c_s156_510, c_s156_515, c_s156_520, c_s156_600, c_s156_602, c_s156_604, c_s156_606, c_s156_705, c_s156_715, c_s156_80, c_s156_800, c_s156_805, c_s156_806, c_s156_810, c_s156_815, c_s156_901, c_s156_903, c_s156_905, c_s156_907, c_s156_909, c_s156_911, c_s156_913, c_s156_915, c_s156_917, c_s156_919, c_s156_921, c_s156_923, c_s156_925, c_s156_927, c_s156_929, c_s156_931, c_s156_935, c_s156_937, c_s156_939, c_s156_941, c_s156_943, c_s156_945, c_s156_947, c_s156_951, c_s156_953, c_s156_955, c_s156_957, c_s156_959, c_s156_961, c_s156_963, c_s157_10, c_s157_20, c_s157_200, c_s157_205, c_s157_206, c_s158_101, c_s158_102, c_s158_103, c_s158_110, c_s158_120, c_s158_121, c_s158_130, c_s158_140, c_s158_150, c_s158_151, c_s158_160, c_s158_161, c_s158_162, c_s158_170, c_s158_210, c_s158_211, c_s158_220, c_s158_221, c_s158_230, c_s158_231, c_s158_232]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_p164_app_Appendix_A_to_Subpart_C_of_Part_164, c_s156_1010, c_s156_1105, c_s156_1110, c_s156_1120, c_s156_1125, c_s156_1130, c_s156_1210, c_s156_1215, c_s156_1220, c_s156_1230, c_s156_1240, c_s156_1250, c_s156_1255, c_s156_1256, c_s156_805, c_s156_806, c_s156_810, c_s156_815, c_s156_901, c_s156_903, c_s156_905, c_s156_907, c_s156_909, c_s156_911, c_s156_913, c_s156_915, c_s156_917, c_s156_919, c_s156_921, c_s156_923, c_s156_925, c_s156_927, c_s156_929, c_s156_931, c_s156_935, c_s156_937, c_s156_939, c_s156_941, c_s156_943, c_s156_945, c_s156_947, c_s156_951, c_s156_953, c_s156_955].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s156_957, c_s156_959, c_s156_961, c_s156_963, c_s157_10, c_s157_20, c_s157_200, c_s157_205, c_s157_206, c_s158_101, c_s158_102, c_s158_103, c_s158_110, c_s158_120, c_s158_121, c_s158_130, c_s158_140, c_s158_150, c_s158_151, c_s158_160, c_s158_161, c_s158_162, c_s158_170, c_s158_210, c_s158_211, c_s158_220, c_s158_221, c_s158_230, c_s158_231, c_s158_232, c_s158_240, c_s158_241, c_s158_242].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s158_243, c_s158_244, c_s158_250, c_s158_251, c_s158_260, c_s158_270, c_s158_301, c_s158_310, c_s158_311, c_s158_320, c_s158_321, c_s158_322, c_s158_323, c_s158_330, c_s158_340, c_s158_341, c_s158_342, c_s158_343, c_s158_344, c_s158_345, c_s158_346, c_s158_350, c_s158_401, c_s158_402, c_s158_403, c_s158_501, c_s158_502, c_s158_601, c_s158_602, c_s158_603, c_s158_604, c_s158_605, c_s158_606, c_s158_607, c_s158_608, c_s158_609, c_s158_610, c_s158_611, c_s158_612, c_s158_613, c_s158_614, c_s158_615].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s156_1255, c_s156_1256, c_s156_130, c_s156_135, c_s156_136, c_s156_140, c_s156_145, c_s156_150, c_s156_155, c_s156_20, c_s156_200, c_s156_210, c_s156_215, c_s156_220, c_s156_221, c_s156_222, c_s156_223, c_s156_225, c_s156_230, c_s156_235].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s156_236, c_s156_245, c_s156_250, c_s156_255, c_s156_260, c_s156_265, c_s156_270, c_s156_272, c_s156_275, c_s156_280, c_s156_285, c_s156_286, c_s156_290, c_s156_295, c_s156_330, c_s156_340, c_s156_350, c_s156_400, c_s156_410, c_s156_420, c_s156_425, c_s156_430, c_s156_440, c_s156_460].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s156_470, c_s156_480, c_s156_50, c_s156_500, c_s156_505, c_s156_510, c_s156_515, c_s156_520, c_s156_600, c_s156_602, c_s156_604, c_s156_606, c_s156_705, c_s156_715, c_s156_80, c_s156_800, c_s156_805, c_s156_806, c_s156_810, c_s156_815, c_s156_901, c_s156_903, c_s156_905, c_s156_907, c_s156_909, c_s156_911, c_s156_913, c_s156_915, c_s156_917, c_s156_919, c_s156_921, c_s156_923, c_s156_925].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s156_927, c_s156_929, c_s156_931, c_s156_935, c_s156_937, c_s156_939, c_s156_941, c_s156_943, c_s156_945, c_s156_947, c_s156_951, c_s156_953, c_s156_955, c_s156_957, c_s156_959, c_s156_961, c_s156_963, c_s157_10, c_s157_20, c_s157_200, c_s157_205, c_s157_206, c_s158_101, c_s158_102, c_s158_103, c_s158_110, c_s158_120, c_s158_121, c_s158_130, c_s158_140, c_s158_150, c_s158_151, c_s158_160, c_s158_161, c_s158_162, c_s158_170, c_s158_210, c_s158_211, c_s158_220].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s158_221, c_s158_230, c_s158_231, c_s158_232].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T45.N34

@@ -1,12 +1,13 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T31.S1
 import UsLaw.Usc.T32.S0
+import UsLaw.Usc.T33.S0
 import UsLaw.Usc.T33.S1
 import UsLaw.Usc.T33.S2
 import UsLaw.Usc.T33.S3
 import UsLaw.Usc.T33.S4
 import UsLaw.Usc.T33.S5
+import UsLaw.Usc.T33.S6
 import UsLaw.Usc.T34.S0
 
 namespace UsLaw.Faults.Usc.Expired.F14

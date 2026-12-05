@@ -1,12 +1,11 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Usc.T12.S0
-import UsLaw.Usc.T12.S1
+import UsLaw.Usc.T12.S2
 import UsLaw.Usc.T12.S3
-import UsLaw.Usc.T12.S4
-import UsLaw.Usc.T15.S7
-import UsLaw.Usc.T18.S3
+import UsLaw.Usc.T15.S6
+import UsLaw.Usc.T18.S2
 import UsLaw.Usc.T19.S1
-import UsLaw.Usc.T22.S6
+import UsLaw.Usc.T22.S5
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T31.S1
 import UsLaw.Usc.T39.S0
@@ -1320,7 +1319,7 @@ noncomputable def c_s1512 : Coverage :=
       { loc := ⟨UsLaw.Usc.T31.«s1512», "b/1/A", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T31.«s1512», "b/1/B", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T31.«s1512», "b/1/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s1512», "b/2", some 6⟩, rules := [{ kind := .power, who := "official designated to make apportionments", what := "apportion appropriation as official considers appropriate", refs := [⟨UsLaw.Usc.T31.«s1512», "b/1", some 2⟩], quote := "The official designated in [ref] to" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s1512», "b/2", some 6⟩, rules := [{ kind := .power, who := "official designated to make apportionments", what := "apportion appropriation as official considers appropriate", refs := [⟨UsLaw.Usc.T31.«s1512», "b/1", some 2⟩], quote := "The official designated in section 1513 of this title to" }] },
       { loc := ⟨UsLaw.Usc.T31.«s1512», "c/1", some 8⟩, rules := [{ kind := .power, who := "official designated to make apportionments", what := "establish reserves only for contingencies, savings, or as provided by law", refs := [⟨UsLaw.Usc.T31.«s1512», "c/1/A", some 9⟩, ⟨UsLaw.Usc.T31.«s1512», "c/1/B", some 10⟩, ⟨UsLaw.Usc.T31.«s1512», "c/1/C", some 11⟩], quote := "In apportioning or reapportioning an appropriation," }] },
       { loc := ⟨UsLaw.Usc.T31.«s1512», "c/1/A", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T31.«s1512», "c/1/B", some 10⟩, rules := [] },

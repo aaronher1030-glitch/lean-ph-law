@@ -1,19 +1,17 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T29.S0
-import UsLaw.Cfr.T29.S10
-import UsLaw.Cfr.T29.S11
-import UsLaw.Cfr.T29.S12
+import UsLaw.Cfr.T29.S13
+import UsLaw.Cfr.T29.S14
+import UsLaw.Cfr.T29.S15
+import UsLaw.Cfr.T29.S16
+import UsLaw.Cfr.T29.S17
+import UsLaw.Cfr.T29.S18
+import UsLaw.Cfr.T29.S19
+import UsLaw.Cfr.T29.S20
+import UsLaw.Cfr.T29.S21
 import UsLaw.Cfr.T29.S22
 import UsLaw.Cfr.T29.S23
-import UsLaw.Cfr.T29.S24
-import UsLaw.Cfr.T29.S3
-import UsLaw.Cfr.T29.S5
-import UsLaw.Cfr.T29.S6
-import UsLaw.Cfr.T29.S7
-import UsLaw.Cfr.T29.S8
-import UsLaw.Cfr.T29.S9
+import UsLaw.Cfr.T30.A0
 import UsLaw.Cfr.T30.S0
-import UsLaw.Cfr.T30.S18
 
 namespace UsLaw.Faults.Cfr.Typo.F42
 open UsLaw
@@ -24,8 +22,8 @@ noncomputable def f_46dfdfc0406d : Fault := { id := "46dfdfc0406d", kind := .typ
 noncomputable def f_4905e1cd3c7a : Fault := { id := "4905e1cd3c7a", kind := .typo, site := ⟨UsLaw.Cfr.T29.«s4.6», "d/2", some 17⟩, words := "In the case of a wage determnation", evidence := .reading "In the case of a wage determnation" "\"determnation\" is a typographical error for \"determination\".", note := "\"determnation\" is a typographical error for \"determination\"." }
 /-- /us/cfr/t29/s4000.26/c: The phrase 'by that the deadline' contains an extraneous determiner. -/
 noncomputable def f_fe4d1f9e35ef : Fault := { id := "fe4d1f9e35ef", kind := .typo, site := ⟨UsLaw.Cfr.T29.«s4000.26», "c", some 4⟩, words := "by that the deadline, your filing", evidence := .reading "by that the deadline, your filing" "The phrase 'by that the deadline' contains an extraneous determiner.", note := "The phrase 'by that the deadline' contains an extraneous determiner." }
-/-- /us/cfr/t29/s4022.23/g/2/C: Erroneous extra pronoun "he" immediately follows "Participant C". -/
-noncomputable def f_2bff2d3ec1a4 : Fault := { id := "2bff2d3ec1a4", kind := .typo, site := ⟨UsLaw.Cfr.T29.«s4022.23», "g/2/C", some 21⟩, words := "Participant C he died in February", evidence := .reading "Participant C he died in February" "Erroneous extra pronoun \"he\" immediately follows \"Participant C\".", note := "Erroneous extra pronoun \"he\" immediately follows \"Participant C\"." }
+/-- /us/cfr/t29/s4022.23/g/2/i/C: Erroneous extra pronoun "he" immediately follows "Participant C". -/
+noncomputable def f_2bff2d3ec1a4 : Fault := { id := "2bff2d3ec1a4", kind := .typo, site := ⟨UsLaw.Cfr.T29.«s4022.23», "g/2/i/C", some 22⟩, words := "Participant C he died in February", evidence := .reading "Participant C he died in February" "Erroneous extra pronoun \"he\" immediately follows \"Participant C\".", note := "Erroneous extra pronoun \"he\" immediately follows \"Participant C\"." }
 /-- /us/cfr/t29/s4022.61/f: Example 2 writes 'normal requirement age' instead of 'normal retirement age', an obvious typographical error. -/
 noncomputable def f_84ea5aad898f : Fault := { id := "84ea5aad898f", kind := .typo, site := ⟨UsLaw.Cfr.T29.«s4022.61», "f", some 5⟩, words := "at normal requirement age of $450", evidence := .reading "at normal requirement age of $450" "Example 2 writes 'normal requirement age' instead of 'normal retirement age', an obvious typographical error.", note := "Example 2 writes 'normal requirement age' instead of 'normal retirement age', an obvious typographical error." }
 /-- /us/cfr/t29/s417.22: "entertai" is a typographical error for "entertain". -/

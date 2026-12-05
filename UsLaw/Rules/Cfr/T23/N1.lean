@@ -1,2136 +1,1805 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T2.S2
+import UsLaw.Cfr.T23.A0
 import UsLaw.Cfr.T23.S0
-import UsLaw.Cfr.T23.S1
 import UsLaw.Cfr.T23.S2
-import UsLaw.Cfr.T37.S4
-import UsLaw.Cfr.T40.S37
-import UsLaw.Cfr.T49.S1
 import UsLaw.Usc.T23.S0
-import UsLaw.Usc.T42.S13
-import UsLaw.Usc.T42.S18
-import UsLaw.Usc.T49.S0
-import UsLaw.Usc.T49.S2
-import UsLaw.Usc.T49.S4
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T42.S4
+import UsLaw.Usc.T49.S1
 
 namespace UsLaw.Rules.Cfr.T23.N1
 open UsLaw
 
-noncomputable def c_s260_407 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s260.407»,
+noncomputable def c_s1225_7 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1225.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s260.407», "a", some 0⟩, rules := [{ kind := .permission, who := "State", what := "make grants and contracts for training and education", when := "after execution of fiscal agreement", quote := "State may make grants and contracts" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s260.407», "b", some 1⟩, rules := [{ kind := .permission, who := "State", what := "submit reimbursement claims covering 75 percent direct costs", amt := "75 percent", quote := "Claims for Federal-aid reimbursement of costs" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s260.407», "c", some 2⟩, rules := [{ kind := .duty, who := "FHWA", what := "provide education and training for Federal responsibilities cost-free", quote := "shall be provided at no cost" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T23.«s1225.7», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "certify compliance before last day of previous fiscal year", when := "before last day of previous FY", refs := [⟨UsLaw.Usc.T23.«s163», "", none⟩], quote := "each State shall certify to the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1225.7», "b", some 1⟩, rules := [{ kind := .duty, who := "State certification", what := "contain statement that State enacted and enforces conforming law", refs := [⟨UsLaw.Usc.T23.«s163», "", none⟩], quote := "certification shall contain a statement from" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1225.7», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "State", what := "word certification per specified in-effect form", cond := ["law currently in effect and being enforced"], refs := [⟨UsLaw.Usc.T23.«s163», "", none⟩, ⟨UsLaw.Cfr.T23.«s1225.4», "", none⟩], quote := "certification shall be worded as follows" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1225.7», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "State", what := "word certification per specified future-effective form", cond := ["law will become effective before FY end"], refs := [⟨UsLaw.Usc.T23.«s163», "", none⟩, ⟨UsLaw.Cfr.T23.«s1225.4», "", none⟩], quote := "certification shall be worded as follows" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1225.7», "c", some 4⟩, rules := [{ kind := .procedure, who := "State", what := "submit original and four certification copies to NHTSA Regional Administrator", quote := "original and four copies of the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1225.7», "d", some 5⟩, rules := [{ kind := .exemption, who := "compliant State", what := "need not submit additional certifications", exc := ["State's 0.08 BAC per se law changes"], refs := [⟨UsLaw.Usc.T23.«s163», "", none⟩], quote := "not required to submit additional certifications" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1225.7», "e/1", some 7⟩, rules := [{ kind := .effect, who := "compliant State", what := "qualify for FY 2003 incentive grant and avoid FY 2004 withholding", cond := ["certification submitted on or before July 15, 2003"], refs := [⟨UsLaw.Cfr.T23.«s1225.5», "", none⟩, ⟨UsLaw.Usc.T23.«s163», "", none⟩], quote := "qualify for an incentive grant in" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1225.7», "e/2", some 8⟩, rules := [{ kind := .effect, who := "compliant State", what := "avoid FY 2004 withholding but not qualify for FY 2003 grant", cond := ["certification submitted between July 16 and September 30, 2003"], refs := [⟨UsLaw.Usc.T23.«s163», "", none⟩], quote := "will not qualify for an incentive" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1225.7», "f", some 9⟩, rules := [{ kind := .effect, who := "noncompliant State", what := "be subject to withholding and restoration upon conforming certification", refs := [⟨UsLaw.Usc.T23.«s163», "", none⟩, ⟨UsLaw.Cfr.T23.«s1225.8», "", none⟩, ⟨UsLaw.Cfr.T23.«s1225.9», "", none⟩], quote := "initially be subject to a withholding" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9] }
 
-noncomputable def c_s420_101 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.101»,
+noncomputable def c_s1225_8 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1225.8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.101», "", none⟩, rules := [{ kind := .purpose, who := "FHWA", what := "prescribe policies and procedures for planning and research funds", quote := "This part prescribes the Federal Highway" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_103 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.103», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.103», "1", some 0⟩, rules := [{ kind := .definition, who := "State planning and research (SPR) funds", what := "two percent set aside under 23 U.S.C. 505", refs := [⟨UsLaw.Usc.T23.«s505», "", none⟩], quote := "State planning and research (SPR) funds" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.103», "2", some 1⟩, rules := [{ kind := .definition, who := "Metropolitan planning (PL) funds", what := "one percent authorized under 23 U.S.C. 104(f)", refs := [⟨UsLaw.Usc.T23.«s104», "f", some 85⟩, ⟨UsLaw.Usc.T23.«s134», "", none⟩], quote := "Metropolitan planning (PL) funds (the one" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.103», "3", some 2⟩, rules := [{ kind := .definition, who := "National highway system (NHS) funds", what := "funds authorized under 23 U.S.C. 104(b)(1)", refs := [⟨UsLaw.Usc.T23.«s104», "b/1", some 13⟩, ⟨UsLaw.Usc.T23.«s134», "", none⟩, ⟨UsLaw.Usc.T23.«s135», "", none⟩, ⟨UsLaw.Usc.T23.«s505», "", none⟩, ⟨UsLaw.Usc.T23.«s303», "", none⟩], quote := "National highway system (NHS) funds authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.103», "4", some 3⟩, rules := [{ kind := .definition, who := "Surface transportation program (STP) funds", what := "funds authorized under 23 U.S.C. 104(b)(3)", refs := [⟨UsLaw.Usc.T23.«s104», "b/3", some 15⟩, ⟨UsLaw.Usc.T23.«s303», "", none⟩], quote := "Surface transportation program (STP) funds authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.103», "5", some 4⟩, rules := [{ kind := .definition, who := "Minimum guarantee (MG) funds", what := "funds authorized under 23 U.S.C. 505", refs := [⟨UsLaw.Usc.T23.«s505», "", none⟩, ⟨UsLaw.Usc.T23.«s134», "", none⟩, ⟨UsLaw.Usc.T49.«s5303», "", none⟩, ⟨UsLaw.Usc.T49.«s5304», "", none⟩, ⟨UsLaw.Usc.T49.«s5305», "", none⟩], quote := "Minimum guarantee (MG) funds authorized under" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s420_105 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.105», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.105», "a/1", some 1⟩, rules := [{ kind := .power, who := "FHWA", what := "allow State DOTs and MPOs maximum flexibility in funds", cond := ["national significance activities and statutory requirements met"], refs := [⟨UsLaw.Cfr.T23.«s420.105», "b", some 3⟩, ⟨UsLaw.Usc.T23.«s134», "", none⟩, ⟨UsLaw.Usc.T23.«s135», "", none⟩, ⟨UsLaw.Usc.T23.«s303», "", none⟩, ⟨UsLaw.Usc.T23.«s505», "", none⟩], quote := "FHWA will allow State DOTs and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.105», "a/2", some 2⟩, rules := [{ kind := .power, who := "FHWA", what := "allow State DOTs and MPOs to determine funded activities", cond := ["national significance activities and statutory requirements met"], refs := [⟨UsLaw.Cfr.T23.«s420.105», "b", some 3⟩, ⟨UsLaw.Usc.T23.«s134», "", none⟩, ⟨UsLaw.Usc.T23.«s135», "", none⟩, ⟨UsLaw.Usc.T23.«s303», "", none⟩, ⟨UsLaw.Usc.T23.«s505», "", none⟩], quote := "To determine which eligible planning and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.105», "b", some 3⟩, rules := [{ kind := .duty, who := "State DOTs", what := "provide data supporting FHWA responsibilities to Congress and public", quote := "State DOTs must provide data that" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.105», "c", some 4⟩, rules := [{ kind := .duty, who := "State DOTs and subrecipients", what := "document and submit proposed funded activities for approval", refs := [⟨UsLaw.Cfr.T23.«s420.111», "", none⟩, ⟨UsLaw.Cfr.T23.«s420.113», "", none⟩], quote := "shall be documented and submitted for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s420_107 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.107», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOT", what := "expend at least 25 percent annual SPR funds on RD&T", exc := ["State DOT certifies planning expenditures exceed 75%"], amt := "25 percent", refs := [⟨UsLaw.Usc.T23.«s505», "b", some 8⟩, ⟨UsLaw.Usc.T23.«s134», "", none⟩, ⟨UsLaw.Usc.T23.«s135», "", none⟩], quote := "State DOT must expend no less than" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.107», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.107», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State DOT", what := "ensure additional planning activities are essential without alternatives", when := "prior to submitting exception request", quote := "additional planning activities are essential, and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.107», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State DOT", what := "ensure planning activities outprioritize RD&T in overall needs", when := "prior to submitting exception request", quote := "planning activities have a higher priority" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.107», "b/3", some 4⟩, rules := [{ kind := .duty, who := "State DOT", what := "ensure total level of effort in RD&T is adequate", when := "prior to submitting exception request", quote := "total level of effort by the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.107», "c", some 5⟩, rules := [{ kind := .procedure, who := "State DOT", what := "send exception request to FHWA Division Administrator", quote := "send the request, along with supporting" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.107», "c/1", some 6⟩, rules := [{ kind := .other, who := "Associate Administrator", what := "consider process for identifying RD&T needs and program", quote := "Whether the State DOT has a" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.107», "c/2", some 7⟩, rules := [{ kind := .other, who := "Associate Administrator", what := "consider contribution to cooperative RD&T programs or activities", quote := "Whether the State DOT is contributing" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.107», "c/3", some 8⟩, rules := [{ kind := .other, who := "Associate Administrator", what := "consider use of SPR funds for technology transfer", quote := "Whether the State DOT is using" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.107», "c/4", some 9⟩, rules := [{ kind := .other, who := "Associate Administrator", what := "consider demonstration of multi-year RD&T expenditure increases", quote := "Whether the State DOT can demonstrate" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.107», "c/5", some 10⟩, rules := [{ kind := .other, who := "Associate Administrator", what := "consider whether planning funds exceed limit and prior unused funds", quote := "Whether Federal funds needed for planning" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.107», "d", some 11⟩, rules := [{ kind := .effect, who := "State DOT", what := "exception is valid only for that fiscal year's funds", cond := ["Associate Administrator approves exception request"], quote := "exception is valid only for that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s420_109 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.109»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.109», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOTs", what := "make all PL funds available to MPOs per approved formula", refs := [⟨UsLaw.Usc.T23.«s104», "f", some 85⟩], quote := "State DOTs shall make all PL funds" },
-        { kind := .permission, who := "State DOTs", what := "use portion of PL funds for activities benefiting all MPOs", refs := [⟨UsLaw.Usc.T23.«s104», "f", some 85⟩], quote := "formula may allow for a portion" },
-        { kind := .prohibition, who := "State DOTs", what := "not use PL funds for grant or subgrant administration", refs := [⟨UsLaw.Usc.T23.«s104», "f", some 85⟩], quote := "shall not use any PL funds" },
-        { kind := .permission, who := "State DOTs", what := "provide portion of funds for discretionary grants to MPOs", refs := [⟨UsLaw.Usc.T23.«s104», "f", some 85⟩], quote := "formula may also provide for a portion" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.109», "b", some 1⟩, rules := [{ kind := .duty, who := "State DOT", what := "consider population, air quality, transportation needs, and planning status", refs := [⟨UsLaw.Usc.T23.«s134», "", none⟩], quote := "State DOT shall consider population, status" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.109», "c", some 2⟩, rules := [{ kind := .duty, who := "State DOTs", what := "inform MPOs and FHWA Division Office of allocated amounts", when := "as soon as possible after apportionment", quote := "State DOTs shall inform the MPOs" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.109», "d", some 3⟩, rules := [{ kind := .permission, who := "State DOT", what := "use minimum-apportionment excess PL funds for outside-area planning", cond := ["MPO share exceeds necessary amount"], refs := [⟨UsLaw.Usc.T23.«s104», "f/2", some 89⟩, ⟨UsLaw.Usc.T23.«s134», "", none⟩], quote := "State DOT may, after considering the views" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.109», "e", some 4⟩, rules := [{ kind := .permission, who := "MPO(s)", what := "make unneeded PL funds available to State DOT for statewide planning", refs := [⟨UsLaw.Usc.T23.«s134», "n", some 249⟩, ⟨UsLaw.Usc.T23.«s135», "", none⟩], quote := "may be made available by the MPO(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.109», "f", some 5⟩, rules := [{ kind := .duty, who := "State DOT", what := "bring nonconforming PL fund distribution formula into conformance", when := "before distribution on new apportionment", refs := [⟨UsLaw.Cfr.T23.«s420.109», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s420.109», "b", some 1⟩], quote := "shall be brought into conformance with those" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s420_111 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.111», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOTs and subrecipients", what := "document proposed use of funds in an acceptable work program", quote := "Proposed use of FHWA planning and research" },
-        { kind := .permission, who := "State DOTs and subrecipients", what := "document planning and RD&T activities separately or combined", quote := "may be documented in separate programs" },
-        { kind := .permission, who := "State DOT", what := "include non-metropolitan PL expenditures in statewide or separate work program", refs := [⟨UsLaw.Cfr.T23.«s420.109», "d", some 3⟩], quote := "may be included in the work program" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.111», "b/1", some 2⟩, rules := [{ kind := .duty, who := "work program", what := "include description of work and cost estimates by task", quote := "must include a description of work" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.111», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "work program summary", what := "show Federal share by type of fund", quote := "Federal share by type of fund" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.111», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "work program summary", what := "show matching rate by type of fund", quote := "Matching rate by type of fund" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.111», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "work program summary", what := "show State and/or local matching share", quote := "State and/or local matching share" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.111», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "work program summary", what := "show other State or local funds", quote := "Other State or local funds" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.111», "b/2", some 7⟩, rules := [{ kind := .other, who := "person", what := "see 23 CFR part 450 and subpart B for information", quote := "Additional information on metropolitan planning area" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.111», "c", some 8⟩, rules := [{ kind := .permission, who := "State DOT or MPO", what := "use simplified statement of work in non-TMA areas", scope := "areas not designated as TMAs", quote := "simplified statement of work that describes" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.111», "d", some 9⟩, rules := [{ kind := .duty, who := "State DOTs", what := "submit overall summary of funds, matching funds, and budgeted amounts", cond := ["using separate Federal-aid projects"], refs := [⟨UsLaw.Cfr.T23.«s420.111», "a", some 0⟩], quote := "must submit an overall summary that identifies" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.111», "e", some 10⟩, rules := [{ kind := .permission, who := "State DOTs and MPOs", what := "include cost estimates for activities funded with other funds", quote := "are encouraged to include cost estimates" },
-        { kind := .duty, who := "MPOs in TMAs", what := "include cost estimates for activities funded with other funds", scope := "TMAs", refs := [⟨UsLaw.Cfr.T23.«s420.105», "b", some 3⟩], quote := "MPOs in TMAs must include such information" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s420_113 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.113»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.113», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.113», "a/1", some 1⟩, rules := [{ kind := .effect, who := "costs", what := "be eligible for FHWA participation", cond := ["for eligible activities under title 23"], refs := [⟨UsLaw.Cfr.T23.«s420.113», "a", some 0⟩], quote := "Are for work performed for activities" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.113», "a/2", some 2⟩, rules := [{ kind := .effect, who := "costs", what := "be eligible for FHWA participation", cond := ["verifiable from records"], refs := [⟨UsLaw.Cfr.T23.«s420.113», "a", some 0⟩], quote := "Are verifiable from the State DOT's" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.113», "a/3", some 3⟩, rules := [{ kind := .effect, who := "costs", what := "be eligible for FHWA participation", cond := ["necessary, reasonable, and meeting applicable cost principles"], refs := [⟨UsLaw.Cfr.T23.«s420.113», "a", some 0⟩], quote := "Are necessary and reasonable for proper" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.113», "a/4", some 4⟩, rules := [{ kind := .effect, who := "costs", what := "be eligible for FHWA participation", cond := ["included in approved budget or amendment"], refs := [⟨UsLaw.Cfr.T23.«s420.113», "a", some 0⟩], quote := "Are included in the approved budget" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.113», "a/5", some 5⟩, rules := [{ kind := .effect, who := "costs", what := "be eligible for FHWA participation", cond := ["not incurred prior to FHWA authorization"], refs := [⟨UsLaw.Cfr.T23.«s420.113», "a", some 0⟩], quote := "Were not incurred prior to FHWA authorization" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.113», "b", some 6⟩, rules := [{ kind := .effect, who := "indirect costs", what := "be allowable", cond := ["supported by approved cost allocation plan and proposal"], quote := "Indirect costs of State DOTs and their" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s420_115 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.115», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOT and subrecipients", what := "obtain approval and authorization prior to beginning work", quote := "must obtain approval and authorization to proceed" },
-        { kind := .duty, who := "State DOT and subrecipients", what := "obtain prior approval for budget and programmatic changes", quote := "also must obtain prior approval for budget" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.115», "b", some 1⟩, rules := [{ kind := .effect, who := "authorization to proceed", what := "be contractual obligation of Federal government", refs := [⟨UsLaw.Usc.T23.«s106», "", none⟩], quote := "is a contractual obligation of the Federal" },
-        { kind := .duty, who := "FHWA", what := "have appropriate funds available for full Federal share of authorized work", quote := "requires that appropriate funds be available" },
-        { kind := .permission, who := "State DOTs", what := "utilize advance construction provisions", refs := [⟨UsLaw.Usc.T23.«s115», "a", some 0⟩], quote := "may utilize the advance construction provisions" },
-        { kind := .permission, who := "State DOTs", what := "request authorization for portion of work for which funds available", quote := "may request authorization to proceed with that" },
-        { kind := .permission, who := "FHWA", what := "give authorization to proceed for selected work activities or period", quote := "authorization to proceed may be given for" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.115», "c", some 2⟩, rules := [{ kind := .duty, who := "State DOT and FHWA Division Office", what := "execute project agreement for work programs or studies", quote := "project agreement must be executed by the" },
-        { kind := .duty, who := "State DOT and FHWA Division Office", what := "amend project agreement when authorization given for additional work", cond := ["project agreement executed for part of work"], quote := "project agreement must be amended when authorization" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s420_117 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.117»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.117», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOT", what := "monitor all activities performed by staff or subrecipients", quote := "State DOT shall monitor all activities" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.117», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.117», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "State DOT", what := "include comparison of actual performance with established goals in reports", refs := [⟨UsLaw.Cfr.T23.«s420.117», "b/1", some 2⟩], quote := "Comparison of actual performance with established" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.117», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "State DOT", what := "include progress in meeting schedules in reports", refs := [⟨UsLaw.Cfr.T23.«s420.117», "b/1", some 2⟩], quote := "Progress in meeting schedules" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.117», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "State DOT", what := "include status of expenditures in reports", refs := [⟨UsLaw.Cfr.T23.«s420.117», "b/1", some 2⟩], quote := "Status of expenditures in a format compatible" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.117», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "State DOT", what := "include cost overruns or underruns in reports", refs := [⟨UsLaw.Cfr.T23.«s420.117», "b/1", some 2⟩], quote := "Cost overruns or underruns" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.117», "b/1/v", some 7⟩, rules := [{ kind := .duty, who := "State DOT", what := "include approved work program revisions in reports", refs := [⟨UsLaw.Cfr.T23.«s420.117», "b/1", some 2⟩], quote := "Approved work program revisions" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.117», "b/1/vi", some 8⟩, rules := [{ kind := .duty, who := "State DOT", what := "include other pertinent supporting data in reports", refs := [⟨UsLaw.Cfr.T23.«s420.117», "b/1", some 2⟩], quote := "Other pertinent supporting data" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.117», "b/2", some 9⟩, rules := [{ kind := .other, who := "person", what := "see subpart B for RD&T reporting requirements", quote := "Additional information on reporting requirements for individual" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.117», "c", some 10⟩, rules := [{ kind := .duty, who := "State DOT", what := "submit reports annually unless more frequent reporting determined necessary", refs := [⟨UsLaw.Cfr.T23.«s420.117», "b/1", some 2⟩], quote := "Reports required by paragraph (b) of this" },
-        { kind := .prohibition, who := "FHWA", what := "not require more frequent than quarterly reporting", exc := ["criteria in 49 CFR 18.12 or 19.14 met"], quote := "FHWA may not require more frequent than" },
-        { kind := .procedure, who := "State DOT", what := "submit annual and final reports within 90 days of period end", when := "90 days after reporting period end", quote := "Reports are due 90 days after" },
-        { kind := .procedure, who := "State DOT", what := "submit other reports no later than 30 days after period end", when := "no later than 30 days after", quote := "no later than 30 days after" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.117», "d", some 11⟩, rules := [{ kind := .duty, who := "State DOT or subrecipient", what := "report events with significant impact as soon as known", quote := "Events that have significant impact on the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.117», "e", some 12⟩, rules := [{ kind := .duty, who := "State DOT or subrecipient", what := "prepare and submit results reports to FHWA prior to publication", quote := "Suitable reports that document the results of" },
-        { kind := .power, who := "FHWA Division Administrator", what := "waive prior approval requirement for results reports", quote := "Division Administrator may waive this requirement for" },
-        { kind := .duty, who := "State DOT or subrecipient", what := "include credit references and disclaimer statements in reports", quote := "Reports prepared for FHWA-funded work must include" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s420_119 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.119»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.119», "a", some 0⟩, rules := [{ kind := .effect, who := "maximum rate of Federal participation", what := "be as prescribed in title 23, U.S.C., for specific class", exc := ["specified in paragraph (d)"], refs := [⟨UsLaw.Cfr.T23.«s420.119», "d", some 10⟩], quote := "maximum rate of Federal participation for FHWA" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.119», "b", some 1⟩, rules := [{ kind := .permission, who := "FHWA", what := "accept third party in-kind contributions as match", quote := "value of third party in-kind contributions may" },
-        { kind := .duty, who := "State DOT or subrecipient", what := "identify third party in-kind contributions in work program and agreement", quote := "Use of third party in-kind contributions must" },
-        { kind := .duty, who := "State DOT or subrecipient", what := "obtain advance approval from FHWA Division Administrator for in-kind match", quote := "must be approved in advance by the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.119», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State DOT or subrecipient", what := "ensure third party agrees to value used as match", refs := [⟨UsLaw.Cfr.T23.«s420.119», "b", some 1⟩], quote := "third party performing the work agrees to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.119», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State DOT or subrecipient", what := "ensure third party work not paid by other Federal funds", refs := [⟨UsLaw.Cfr.T23.«s420.119», "b", some 1⟩], quote := "cost of the third party work is" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.119», "b/3", some 4⟩, rules := [{ kind := .duty, who := "State DOT or subrecipient", what := "ensure third party work is eligible activity benefiting project", refs := [⟨UsLaw.Cfr.T23.«s420.119», "b", some 1⟩], quote := "work performed by the third party is" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.119», "b/4", some 5⟩, rules := [{ kind := .duty, who := "State DOT or subrecipient", what := "ensure third party costs are allowable under OMB cost principles", refs := [⟨UsLaw.Cfr.T23.«s420.119», "b", some 1⟩], quote := "third party costs (i.e., salaries, fringe" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.119», "b/5", some 6⟩, rules := [{ kind := .duty, who := "State DOT or subrecipient", what := "ensure third party work performed during applicable matching period", refs := [⟨UsLaw.Cfr.T23.«s420.119», "b", some 1⟩], quote := "third party work is performed during the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.119», "b/6", some 7⟩, rules := [{ kind := .duty, who := "State DOT or subrecipient", what := "ensure third party contributions are verifiable from records", refs := [⟨UsLaw.Cfr.T23.«s420.119», "b", some 1⟩], quote := "third party in-kind contributions are verifiable" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.119», "b/7", some 8⟩, rules := [{ kind := .duty, who := "recipient or subrecipient", what := "make up shortfall with own funds if third party expenditures insufficient", refs := [⟨UsLaw.Cfr.T23.«s420.119», "b", some 1⟩], quote := "recipient/subrecipient will need to make up" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.119», "c", some 9⟩, rules := [{ kind := .permission, who := "State DOT or subrecipient", what := "use toll revenues as credit for non-Federal share", refs := [⟨UsLaw.Usc.T23.«s120», "j", some 52⟩], quote := "toll revenues that are generated and used" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.119», "d", some 10⟩, rules := [{ kind := .power, who := "FHWA", what := "waive requirement for matching SPR or PL funds", refs := [⟨UsLaw.Usc.T23.«s505», "c", some 12⟩, ⟨UsLaw.Usc.T23.«s104», "f/3", some 92⟩], quote := "requirement for matching SPR or PL funds" },
-        { kind := .prohibition, who := "FHWA", what := "not waive matching requirement for NHS, STP, or MG funds", quote := "matching requirement may not be waived for" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.119», "e", some 11⟩, rules := [{ kind := .duty, who := "State DOT", what := "identify NHS, STP, or MG funds separately in work program", quote := "must be identified separately from SPR or" },
-        { kind := .duty, who := "State DOT", what := "include NHS, STP, or MG planning/RD&T activities in TIP(s)", exc := ["State DOT and MPO agree to exclude"], quote := "must be included in the Statewide and/or" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.119», "f", some 12⟩, rules := [{ kind := .procedure, who := "FHWA", what := "make payment in accordance with 49 CFR 18.21 or 19.22", quote := "Payment shall be made in accordance with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s420_121 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOTs and subrecipients", what := "perform audits in accordance with OMB Circular A-133", quote := "Audits of the State DOTs and their" },
-        { kind := .duty, who := "State DOT or subrecipient", what := "perform audits of for-profit contractors per contract procedures", quote := "Audits of for-profit contractors are to be" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "b", some 1⟩, rules := [{ kind := .permission, who := "State DOTs and subrecipients", what := "copyright materials developed in project", quote := "State DOTs and their subrecipients may copyright" },
-        { kind := .right, who := "FHWA", what := "retain royalty-free, nonexclusive right to use copyrighted work", quote := "FHWA reserves a royalty-free, nonexclusive and irrevocable" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "c", some 2⟩, rules := [{ kind := .duty, who := "State DOTs", what := "administer planning and RD&T consistent with DBE requirements", quote := "State DOTs must administer the transportation planning" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "d", some 3⟩, rules := [{ kind := .duty, who := "State DOTs", what := "certify to FHWA provision of drug-free workplace", quote := "State DOTs must certify to the FHWA" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "e", some 4⟩, rules := [{ kind := .duty, who := "State DOTs", what := "acquire, use, and dispose equipment per 49 CFR 18.32(b)", quote := "equipment purchased with FHWA planning and research" },
-        { kind := .duty, who := "local government subrecipients", what := "follow procedures specified by State DOT for equipment", quote := "Local government subrecipients of State DOTs must" },
-        { kind := .duty, who := "universities, hospitals, non-profits", what := "follow procedures in 49 CFR 19.34 for equipment", quote := "non-profit organizations must follow the procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "f", some 5⟩, rules := [{ kind := .duty, who := "State DOTs and local subrecipients", what := "maintain financial management systems per 49 CFR 18.20(a)", quote := "financial management systems of the State DOTs" },
-        { kind := .duty, who := "universities, hospitals, non-profits", what := "maintain financial management systems per 49 CFR 19.21", quote := "non-profit organizations must be in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "g", some 6⟩, rules := [{ kind := .effect, who := "lobbying restrictions", what := "apply to all tiers of recipients of funds", quote := "provisions of 49 CFR part 20" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "h", some 7⟩, rules := [{ kind := .effect, who := "nondiscrimination provisions", what := "apply to all programs and activities of recipients and contractors", quote := "nondiscrimination provisions of 23 CFR parts" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "i", some 8⟩, rules := [{ kind := .duty, who := "State DOTs and subrecipients", what := "include or cite standard patent rights clause in subgrants", refs := [⟨UsLaw.Cfr.T37.«s401.14», "", none⟩], quote := "must include or cite the standard patent" },
-        { kind := .duty, who := "State DOTs and subrecipients", what := "include specified patent retention clause in research subgrants/contracts", quote := "must include the following clause, suitably modified" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "j", some 9⟩, rules := [{ kind := .duty, who := "State DOTs", what := "follow procurement procedures in 49 CFR 18.36", quote := "procurement of property and services with FHWA" },
-        { kind := .duty, who := "local government subrecipients", what := "follow State DOT procurement procedures", quote := "Local government subrecipients of State DOTs must follow" },
-        { kind := .duty, who := "universities, hospitals, non-profits", what := "follow procurement procedures in 49 CFR 19.40 through 19.48", quote := "non-profit organizations must follow the procedures in" },
-        { kind := .prohibition, who := "State DOTs and subrecipients", what := "not use funds for procurements from debarred/suspended persons", refs := [⟨UsLaw.Cfr.T49.«s29.105», "", none⟩], quote := "must not use FHWA funds for procurements" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "k", some 10⟩, rules := [{ kind := .duty, who := "State DOTs and subrecipients", what := "deduct program income from expenditures to determine Federal share", exc := ["FHWA Division Administrator approves other use"], quote := "must be shown and deducted from total" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "l", some 11⟩, rules := [{ kind := .duty, who := "State DOTs and subrecipients", what := "comply with record retention per 49 CFR 18.42 or 19.53", quote := "Recordkeeping and retention requirements must be in" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "m", some 12⟩, rules := [{ kind := .duty, who := "State DOTs and subrecipients", what := "administer subgrants to MPOs and local governments per regulations", quote := "responsible for administering FHWA planning and research" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "n", some 13⟩, rules := [{ kind := .duty, who := "State DOTs and subrecipients", what := "administer subgrants to universities, hospitals, non-profits per regulations", quote := "responsible for ensuring that FHWA planning and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "o/1", some 15⟩, rules := [{ kind := .prohibition, who := "State DOTs and subrecipients", what := "not award grants/cooperative agreements to debarred/suspended entities", quote := "shall not award grants or cooperative agreements" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "o/2", some 16⟩, rules := [{ kind := .duty, who := "State DOTs and subrecipients", what := "comply with 49 CFR part 29 regarding debarred/suspended procurements", refs := [⟨UsLaw.Cfr.T49.«s29.105», "", none⟩], quote := "shall comply with the provisions of 49" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.121», "p", some 17⟩, rules := [{ kind := .duty, who := "State DOTs and subrecipients", what := "acquire and dispose supplies per 49 CFR 18.33 or 19.35", quote := "Acquisition and disposition of supplies acquired by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17] }
-
-noncomputable def c_s420_201 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.201», "", none⟩, rules := [{ kind := .purpose, who := "FHWA", what := "prescribe requirements for RD&T activities undertaken with planning/research funds", quote := "purpose of this subpart is to prescribe" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_203 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.203», "", none⟩, rules := [{ kind := .definition, who := "applied research", what := "study of phenomena to gain knowledge for meeting recognized need", scope := "/us/cfr/t23/pt420/spB", quote := "" },
-        { kind := .definition, who := "basic research", what := "study of phenomena and observable facts without specific applications", scope := "/us/cfr/t23/pt420/spB", quote := "" },
-        { kind := .definition, who := "development", what := "systematic use of knowledge gained toward production of materials", scope := "/us/cfr/t23/pt420/spB", quote := "" },
-        { kind := .definition, who := "final report", what := "report documenting a completed RD&T study or activity", scope := "/us/cfr/t23/pt420/spB", quote := "" },
-        { kind := .definition, who := "intermodal RD&T", what := "research, development, and technology transfer involving multiple transportation modes", scope := "/us/cfr/t23/pt420/spB", quote := "" },
-        { kind := .definition, who := "peer exchange", what := "periodic review of a State DOT's RD&T program", scope := "/us/cfr/t23/pt420/spB", quote := "" },
-        { kind := .permission, who := "State DOT", what := "invite participation of FHWA and other research-supporting entities", scope := "/us/cfr/t23/pt420/spB", quote := "" },
-        { kind := .definition, who := "RD&T activity", what := "basic or applied research, development, or technology transfer activity", scope := "/us/cfr/t23/pt420/spB", quote := "" },
-        { kind := .definition, who := "research", what := "systematic study directed toward fuller scientific knowledge or understanding", scope := "/us/cfr/t23/pt420/spB", quote := "" },
-        { kind := .definition, who := "technology transfer", what := "activities that lead to adoption of new technique or product", scope := "/us/cfr/t23/pt420/spB", quote := "" },
-        { kind := .definition, who := "Transportation Research Information Services (TRIS)", what := "database produced and maintained by TRB available through NTL", scope := "/us/cfr/t23/pt420/spB", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_205 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.205», "a", some 0⟩, rules := [{ kind := .purpose, who := "FHWA", what := "administer RD&T activities consistent with policy in § 420.105", refs := [⟨UsLaw.Cfr.T23.«s420.105», "", none⟩, ⟨UsLaw.Cfr.T23.«s420.205», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s420.205», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s420.205», "d", some 3⟩, ⟨UsLaw.Cfr.T23.«s420.205», "e", some 4⟩, ⟨UsLaw.Cfr.T23.«s420.205», "f", some 5⟩, ⟨UsLaw.Cfr.T23.«s420.205», "g", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.205», "b", some 1⟩, rules := [{ kind := .duty, who := "State DOTs", what := "provide information necessary for peer exchanges", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.205», "c", some 2⟩, rules := [{ kind := .purpose, who := "State DOTs", what := "encouraged to establish and implement an anticipatory RD&T program", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.205», "d", some 3⟩, rules := [{ kind := .purpose, who := "State DOTs", what := "encouraged to cooperate with other agencies and contribute cooperative programs", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.205», "e", some 4⟩, rules := [{ kind := .power, who := "State DOTs", what := "manage and direct RD&T activities and initiate supported activities", refs := [⟨UsLaw.Cfr.T23.«s420.207», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.205», "f", some 5⟩, rules := [{ kind := .duty, who := "State DOTs", what := "manage supported RD&T activities and ensure proper expenditure", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.205», "g", some 6⟩, rules := [{ kind := .duty, who := "State DOT", what := "implement management process ensuring effective use of funds", quote := "" },
-        { kind := .permission, who := "State DOT", what := "tailor management process to meet State or local needs", cond := ["process complies with subpart minimum requirements"], scope := "/us/cfr/t23/pt420/spB", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.205», "h", some 7⟩, rules := [{ kind := .purpose, who := "State DOTs", what := "encouraged to make effective use of FHWA expertise", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s420_207 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.207», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOT", what := "include activity descriptions, estimated costs, and cooperative activity descriptions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.207», "b", some 1⟩, rules := [{ kind := .duty, who := "State DOT", what := "include financial summaries showing funding levels and share for RD&T", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.207», "c", some 2⟩, rules := [{ kind := .procedure, who := "State DOT", what := "follow approval and authorization procedures in § 420.115", refs := [⟨UsLaw.Cfr.T23.«s420.115», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s420_209 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s420.209»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s420.209», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.209», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State DOT", what := "include interactive process for identification and prioritization of RD&T activities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.209», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State DOT", what := "use all set-aside funds internally or for cooperative programs", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.209», "a/3", some 3⟩, rules := [{ kind := .duty, who := "State DOT", what := "include procedures for tracking program activities, schedules, and commitments", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.209», "a/4", some 4⟩, rules := [{ kind := .duty, who := "State DOT", what := "support and use TRIS database for development, reporting, and input", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.209», "a/5", some 5⟩, rules := [{ kind := .duty, who := "State DOT", what := "include procedures determining process effectiveness, output utilization, and peer exchanges", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.209», "a/6", some 6⟩, rules := [{ kind := .duty, who := "State DOT", what := "prepare final reports documenting data, analyses, conclusions, and recommendations", quote := "" },
-        { kind := .duty, who := "State DOT", what := "actively implement appropriate research findings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.209», "a/7", some 7⟩, rules := [{ kind := .duty, who := "State DOT", what := "participate periodically in peer exchanges of its and others' programs", quote := "" },
-        { kind := .duty, who := "State DOT", what := "provide peer exchange teams required information and documentation", quote := "" },
-        { kind := .effect, who := "peer exchange travel and other costs", what := "eligible for 100 percent Federal funding as work program item", amt := "100%", quote := "" },
-        { kind := .duty, who := "peer exchange team", what := "prepare a written report of the exchange", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.209», "b", some 8⟩, rules := [{ kind := .duty, who := "State DOT", what := "submit management process and selection documentation to FHWA for approval", quote := "" },
-        { kind := .duty, who := "State DOT", what := "submit significant management process changes to FHWA for approval", quote := "" },
-        { kind := .duty, who := "State DOT", what := "make documentation available to facilitate peer exchanges", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.209», "c", some 9⟩, rules := [{ kind := .duty, who := "State DOT", what := "include full compliance certification in each RD&T work program", refs := [⟨UsLaw.Usc.T23.«s505», "", none⟩], quote := "" },
-        { kind := .power, who := "FHWA Division Administrator", what := "grant conditional approval of State DOT work program citing deficiencies", cond := ["State DOT unable to certify full compliance"], quote := "" },
-        { kind := .duty, who := "State DOT", what := "correct management process deficiencies within 6 months of conditional approval", when := "within 6 months of conditional approval", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s420.209», "d", some 10⟩, rules := [{ kind := .duty, who := "FHWA Division Administrator", what := "periodically review State DOT's management process for compliance", quote := "" },
-        { kind := .duty, who := "FHWA Division Administrator", what := "issue written notice of proposed determination of noncompliance", cond := ["State DOT is not complying or performing"], quote := "" },
-        { kind := .right, who := "State DOT", what := "reply in writing within 30 calendar days from notice date", when := "within 30 calendar days from notice", quote := "" },
-        { kind := .right, who := "State DOT", what := "appeal unresolved nonconformity determination to Federal Highway Administrator", cond := ["differences cannot be resolved"], quote := "" },
-        { kind := .effect, who := "Federal Highway Administrator action", what := "constitutes final decision of FHWA", quote := "" },
-        { kind := .penalty, who := "State DOT", what := "immediate withdrawal of approval of FHWA planning and research funds", cond := ["adverse decision issued"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s450_100 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.100», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "provide definitions for terms used in this part", scope := "/us/cfr/t23/pt450", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s450_102 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.102», "", none⟩, rules := [{ kind := .effect, who := "definitions in this subpart", what := "apply to this part", exc := ["otherwise provided"], scope := "/us/cfr/t23/pt450", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s450_104 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.104», "", none⟩, rules := [{ kind := .effect, who := "23 U.S.C. 101(a) and 49 U.S.C. 5302 definitions", what := "applicable to this part", exc := ["otherwise specified"], refs := [⟨UsLaw.Usc.T23.«s101», "a", some 0⟩, ⟨UsLaw.Usc.T49.«s5302», "", none⟩], quote := "definitions in 23 U.S.C. 101(a) and 49" },
-        { kind := .definition, who := "Administrative modification", what := "minor revision to long-range plan, TIP, or STIP", quote := "Administrative modification means a minor revision to" },
-        { kind := .definition, who := "Amendment", what := "major change revision to long-range plan, TIP, or STIP", quote := "Amendment means a revision to a long-range" },
-        { kind := .definition, who := "Asset management", what := "strategic process of operating, maintaining, and improving physical assets", quote := "Asset management means a strategic and systematic" },
-        { kind := .definition, who := "Attainment area", what := "area meeting NAAQS for given criteria air pollutant", quote := "Attainment area means any geographic area" },
-        { kind := .definition, who := "Available funds", what := "funds derived from existing source dedicated to or historically used for transportation", quote := "Available funds means funds derived from" },
-        { kind := .definition, who := "Committed funds", what := "funds dedicated or obligated for transportation purposes", quote := "Committed funds means funds that have been dedicated" },
-        { kind := .definition, who := "Conformity", what := "Clean Air Act requirement ensuring transportation plans and projects match SIP", refs := [⟨UsLaw.Usc.T42.«s7506», "c", some 1⟩], quote := "Conformity means a Clean Air Act" },
-        { kind := .definition, who := "Conformity lapse", what := "expiration of conformity determination for plan or TIP under CAA", refs := [⟨UsLaw.Usc.T42.«s7506», "c", some 1⟩], quote := "Conformity lapse means, pursuant to section 176(c)" },
-        { kind := .definition, who := "Congestion Management Process", what := "systematic approach in TMAs for effective management of transportation facilities", quote := "Congestion Management Process means a systematic approach" },
-        { kind := .definition, who := "Consideration", what := "taking into account opinions, action, and relevant information from others", quote := "Consideration means that one or more parties" },
-        { kind := .definition, who := "Consultation", what := "conferring with parties per established process and considering views prior to action", quote := "Consultation means that one or more parties confer" },
-        { kind := .definition, who := "Cooperation", what := "parties involved in transportation planning working together toward common goal", quote := "Cooperation means that the parties involved" },
-        { kind := .definition, who := "Coordinated public transit-human services transportation plan", what := "locally developed coordinated plan identifying needs of disabled, seniors, low-income", quote := "Coordinated public transit-human services transportation plan means" },
-        { kind := .definition, who := "Coordination", what := "cooperative development and adjustment of plans, programs, and schedules among entities", quote := "Coordination means the cooperative development of plans" },
-        { kind := .definition, who := "Design concept", what := "type of facility identified for a transportation improvement project", quote := "Design concept means the type of facility" },
-        { kind := .definition, who := "Design scope", what := "aspects affecting proposed facility's impact on region such as capacity and control", quote := "Design scope means the aspects that will" },
-        { kind := .definition, who := "Designated recipient", what := "entity designated under 49 U.S.C. 5303 and 5304 to receive funds", refs := [⟨UsLaw.Usc.T49.«s5303», "", none⟩, ⟨UsLaw.Usc.T49.«s5304», "", none⟩, ⟨UsLaw.Usc.T49.«s5336», "", none⟩], quote := "Designated recipient means an entity designated, in" },
-        { kind := .definition, who := "Environmental mitigation activities", what := "strategies and actions to avoid, minimize, rectify, or reduce environmental impacts", quote := "Environmental mitigation activities means strategies, policies, programs" },
-        { kind := .definition, who := "Expedited Grant Agreement (EGA)", what := "contract defining scope and Federal contribution of Small Starts project", refs := [⟨UsLaw.Usc.T49.«s5309», "h/7", some 145⟩], quote := "Expedited Grant Agreement (EGA) means a contract" },
-        { kind := .definition, who := "Federal land management agency", what := "units of Federal Government currently responsible for public lands administration", quote := "Federal land management agency means units of" },
-        { kind := .definition, who := "Federally funded non-emergency transportation services", what := "transportation services provided to general public including special transport needs", quote := "Federally funded non-emergency transportation services means transportation" },
-        { kind := .definition, who := "Financial plan", what := "documentation demonstrating consistency between available revenues and proposed project costs", quote := "Financial plan means documentation required to be" },
-        { kind := .definition, who := "Financially constrained or Fiscal constraint", what := "plan, TIP, or STIP demonstrating implementation using committed, available, or projected revenues", quote := "Financially constrained or Fiscal constraint means that" },
-        { kind := .definition, who := "Freight shippers", what := "entity routinely transporting cargo involving one or more travel modes", quote := "Freight shippers means any entity that routinely" },
-        { kind := .definition, who := "Full Funding Grant Agreement (FFGA)", what := "instrument defining scope, Federal contribution, and terms for New Starts", refs := [⟨UsLaw.Usc.T49.«s5309», "k/2", some 204⟩], quote := "Full Funding Grant Agreement (FFGA) means an instrument" },
-        { kind := .definition, who := "Governor", what := "Governor of 50 States, Puerto Rico, or Mayor of DC", quote := "Governor means the Governor of any of" },
-        { kind := .definition, who := "Highway Safety Improvement Program (HSIP)", what := "State safety program to reduce fatalities and serious injuries on public roads", refs := [⟨UsLaw.Usc.T23.«s130», "", none⟩, ⟨UsLaw.Usc.T23.«s148», "", none⟩, ⟨UsLaw.Usc.T23.«s150», "", none⟩], quote := "Highway Safety Improvement Program (HSIP) means a" },
-        { kind := .definition, who := "Illustrative project", what := "additional transportation project included if reasonable additional resources become available", quote := "Illustrative project means an additional transportation project" },
-        { kind := .definition, who := "Indian Tribal government", what := "duly formed governing body for an Indian or Alaska Native tribe", quote := "Indian Tribal government means a duly formed" },
-        { kind := .definition, who := "Intelligent Transportation System (ITS)", what := "electronics, communications, or processing used to improve surface transportation", quote := "Intelligent Transportation System (ITS) means electronics, photonics" },
-        { kind := .definition, who := "Interim metropolitan transportation plan", what := "transportation plan composed of projects eligible to proceed under conformity lapse", quote := "Interim metropolitan transportation plan means a transportation" },
-        { kind := .definition, who := "Interim Transportation Improvement Program (TIP)", what := "TIP composed of projects eligible to proceed under conformity lapse", quote := "Interim Transportation Improvement Program (TIP) means a" },
-        { kind := .definition, who := "Long-range statewide transportation plan", what := "official statewide multimodal plan covering at least 20 years", quote := "Long-range statewide transportation plan means the official" },
-        { kind := .definition, who := "Maintenance area", what := "geographic region previously nonattainment and redesignated as attainment subject to maintenance plan", refs := [⟨UsLaw.Usc.T42.«s7505a», "", none⟩], quote := "Maintenance area means any geographic region of" },
-        { kind := .definition, who := "Management system", what := "systematic process assisting decision makers in selecting cost-effective infrastructure strategies", quote := "Management system means a systematic process, designed" },
-        { kind := .definition, who := "Metropolitan planning agreement", what := "written agreement between MPO, State(s), and public transportation providers", quote := "Metropolitan planning agreement means a written agreement" },
-        { kind := .definition, who := "Metropolitan planning area (MPA)", what := "geographic area agreed between MPO and Governor where planning is conducted", quote := "Metropolitan planning area (MPA) means the geographic" },
-        { kind := .definition, who := "Metropolitan Planning Organization (MPO)", what := "policy board created and designated to carry out metropolitan planning", quote := "Metropolitan Planning Organization (MPO) means the policy" },
-        { kind := .definition, who := "Metropolitan transportation plan", what := "official multimodal transportation plan addressing at least 20-year horizon", quote := "Metropolitan transportation plan means the official multimodal" },
-        { kind := .definition, who := "National Ambient Air Quality Standard (NAAQS)", what := "standards established pursuant to section 109 of Clean Air Act", refs := [⟨UsLaw.Usc.T42.«s7409», "", none⟩], quote := "National Ambient Air Quality Standard (NAAQS) means" },
-        { kind := .definition, who := "Nonattainment area", what := "geographic region designated nonattainment under Clean Air Act section 107", refs := [⟨UsLaw.Usc.T42.«s7407», "", none⟩], quote := "Nonattainment area means any geographic region of" },
-        { kind := .definition, who := "Nonmetropolitan area", what := "geographic area outside designated metropolitan planning area", quote := "Nonmetropolitan area means a geographic area outside" },
-        { kind := .definition, who := "Nonmetropolitan local officials", what := "elected and appointed general purpose local government officials in nonmetropolitan area", quote := "Nonmetropolitan local officials means elected and appointed" },
-        { kind := .definition, who := "Obligated projects", what := "title 23 or 49 projects authorized and committed in program years", quote := "Obligated projects means strategies and projects funded" },
-        { kind := .definition, who := "Operational and management strategies", what := "actions improving transportation facility performance to relieve congestion and maximize safety", quote := "Operational and management strategies means actions and strategies" },
-        { kind := .definition, who := "Performance measure", what := "Measure as defined in 23 CFR 490.101", refs := [⟨UsLaw.Cfr.T23.«s490.101», "", none⟩], quote := "Performance measure refers to “Measure” as defined" },
-        { kind := .definition, who := "Performance metric", what := "Metric as defined in 23 CFR 490.101", refs := [⟨UsLaw.Cfr.T23.«s490.101», "", none⟩], quote := "Performance metric refers to “Metric” as defined" },
-        { kind := .definition, who := "Performance target", what := "Target as defined in 23 CFR 490.101", refs := [⟨UsLaw.Cfr.T23.«s490.101», "", none⟩], quote := "Performance target refers to “Target” as defined" },
-        { kind := .definition, who := "Project selection", what := "procedures to advance projects from first 4 years of approved TIP/STIP", quote := "Project selection means the procedures followed by" },
-        { kind := .definition, who := "Provider of freight transportation services", what := "entity transporting or facilitating cargo movement for others or itself", quote := "Provider of freight transportation services means any entity" },
-        { kind := .definition, who := "Public transportation agency safety plan", what := "comprehensive plan established under Title 49, Chapter 53 and 49 U.S.C. 5329(d)", refs := [⟨UsLaw.Usc.T49.«s5329», "d", some 25⟩], quote := "Public transportation agency safety plan means a" },
-        { kind := .definition, who := "Public transportation operator", what := "public entity or authority participating in continuing, cooperative, comprehensive planning", refs := [⟨UsLaw.Usc.T23.«s134», "", none⟩, ⟨UsLaw.Usc.T23.«s135», "", none⟩, ⟨UsLaw.Usc.T49.«s5303», "", none⟩, ⟨UsLaw.Usc.T49.«s5304», "", none⟩], quote := "Public transportation operator means the public entity" },
-        { kind := .definition, who := "Regional ITS architecture", what := "regional framework ensuring institutional agreement and technical integration for ITS", quote := "Regional ITS architecture means a regional framework" },
-        { kind := .definition, who := "Regionally significant project", what := "project on facility serving regional transportation needs included in network modeling", quote := "Regionally significant project means a transportation project" },
-        { kind := .definition, who := "Regional Transportation Planning Organization (RTPO)", what := "policy board of nonmetropolitan local officials carrying out regional planning", quote := "Regional Transportation Planning Organization (RTPO) means a" },
-        { kind := .definition, who := "Revision", what := "change to long-range plan, TIP, or STIP between scheduled updates", quote := "Revision means a change to a long-range" },
-        { kind := .definition, who := "Scenario planning", what := "planning process evaluating effects of alternative policies on community or region", quote := "Scenario planning means a planning process that" },
-        { kind := .definition, who := "State", what := "any one of 50 States, District of Columbia, or Puerto Rico", quote := "State means any one of the 50" },
-        { kind := .definition, who := "State Implementation Plan (SIP)", what := "implementation plan approved or promulgated under Clean Air Act", refs := [⟨UsLaw.Usc.T42.«s7602», "q", some 23⟩, ⟨UsLaw.Usc.T42.«s7410», "", none⟩, ⟨UsLaw.Usc.T42.«s7601», "d", some 8⟩], quote := "State Implementation Plan (SIP) means, as defined" },
-        { kind := .definition, who := "Statewide Transportation Improvement Program (STIP)", what := "statewide prioritized listing of transportation projects covering 4 years", quote := "Statewide Transportation Improvement Program (STIP) means a" },
-        { kind := .definition, who := "Strategic Highway Safety Plan", what := "comprehensive multiyear data-driven plan developed by State DOT under 23 U.S.C. 148", refs := [⟨UsLaw.Usc.T23.«s148», "", none⟩], quote := "Strategic Highway Safety Plan means a comprehensive" },
-        { kind := .definition, who := "Transit Asset Management Plan", what := "plan including asset inventory, condition assessment, decision support, and investment prioritization", quote := "Transit Asset Management Plan means a plan that" },
-        { kind := .definition, who := "Transit Asset Management System", what := "strategic process of operating, maintaining, and improving public transit assets", quote := "Transit Asset Management System means a strategic" },
-        { kind := .definition, who := "Transportation Control Measure (TCM)", what := "measure identified and committed in SIP to reduce emissions or congestion", refs := [⟨UsLaw.Usc.T42.«s7408», "", none⟩], quote := "Transportation Control Measure (TCM) means any measure" },
-        { kind := .definition, who := "Transportation improvement program (TIP)", what := "prioritized listing of transportation projects covering 4 years adopted by MPO", quote := "Transportation improvement program (TIP) means a prioritized" },
-        { kind := .definition, who := "Transportation Management Area (TMA)", what := "urbanized area over 200,000 population or designated on request", quote := "Transportation Management Area (TMA) means an urbanized" },
-        { kind := .definition, who := "Unified Planning Work Program (UPWP)", what := "statement of work identifying planning priorities and activities in MPA", quote := "Unified Planning Work Program (UPWP) means a statement" },
-        { kind := .definition, who := "Update", what := "making plan, TIP, or STIP current through comprehensive review", quote := "Update means making current a long-range" },
-        { kind := .definition, who := "Urbanized area (UZA)", what := "geographic area with population 50,000 or more designated by Census", quote := "Urbanized area (UZA) means a geographic area with" },
-        { kind := .definition, who := "Users of public transportation", what := "persons using transportation open to general public, other than taxis", quote := "Users of public transportation means any person, or" },
-        { kind := .definition, who := "Visualization techniques", what := "methods used to present plans and programs in accessible visual formats", quote := "Visualization techniques means methods used by States" }] }],
-    worded := [none] }
-
-noncomputable def c_s450_200 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.200», "", none⟩, rules := [{ kind := .purpose, who := "State", what := "carry out statewide multimodal transportation planning", refs := [⟨UsLaw.Usc.T23.«s135», "", none⟩, ⟨UsLaw.Usc.T23.«s150», "", none⟩, ⟨UsLaw.Usc.T49.«s5304», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s450_202 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.202», "", none⟩, rules := [{ kind := .effect, who := "States and entities", what := "bound by this subpart", refs := [⟨UsLaw.Usc.T23.«s135», "", none⟩, ⟨UsLaw.Usc.T49.«s5304», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s450_204 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.204»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.204», "", none⟩, rules := [{ kind := .definition, who := "statutory terms", what := "defined in 23 U.S.C. 101(a) and 49 U.S.C. 5302", exc := ["provided in subpart A"], refs := [⟨UsLaw.Usc.T23.«s101», "a", some 0⟩, ⟨UsLaw.Usc.T49.«s5302», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s450_206 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.206»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State", what := "support economic vitality of US, States, and areas", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State", what := "increase safety of transportation system", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "a/3", some 3⟩, rules := [{ kind := .duty, who := "State", what := "increase security of transportation system", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "a/4", some 4⟩, rules := [{ kind := .duty, who := "State", what := "increase accessibility and mobility of people and freight", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "a/5", some 5⟩, rules := [{ kind := .duty, who := "State", what := "protect environment, promote energy conservation and consistency", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "a/6", some 6⟩, rules := [{ kind := .duty, who := "State", what := "enhance integration and connectivity across modes", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "a/7", some 7⟩, rules := [{ kind := .duty, who := "State", what := "promote efficient system management and operation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "a/8", some 8⟩, rules := [{ kind := .duty, who := "State", what := "emphasize preservation of existing transportation system", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "a/9", some 9⟩, rules := [{ kind := .duty, who := "State", what := "improve resiliency and reliability and reduce stormwater impacts", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "a/10", some 10⟩, rules := [{ kind := .duty, who := "State", what := "enhance travel and tourism", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "b", some 11⟩, rules := [{ kind := .duty, who := "State", what := "reflect planning factors in transportation planning process", refs := [⟨UsLaw.Cfr.T23.«s774.17», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "c/1", some 13⟩, rules := [{ kind := .duty, who := "statewide transportation planning process", what := "provide for performance-based approach to decisionmaking", refs := [⟨UsLaw.Usc.T23.«s150», "b", some 1⟩, ⟨UsLaw.Usc.T49.«s5301», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "c/2", some 14⟩, rules := [{ kind := .duty, who := "State", what := "establish performance targets in coordination with MPOs", when := "not later than 1 year", refs := [⟨UsLaw.Usc.T23.«s150», "c", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "c/3", some 15⟩, rules := [{ kind := .duty, who := "State", what := "coordinate public transportation performance targets with providers", cond := ["areas not represented by MPO"], refs := [⟨UsLaw.Usc.T49.«s5326», "c", some 14⟩, ⟨UsLaw.Usc.T49.«s5329», "d", some 25⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "c/4", some 16⟩, rules := [{ kind := .duty, who := "State", what := "integrate goals, measures, and targets into planning", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "c/5", some 17⟩, rules := [{ kind := .duty, who := "State", what := "consider performance measures and targets when developing priorities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "d", some 18⟩, rules := [{ kind := .effect, who := "any court", what := "cannot review failure to consider factors", refs := [⟨UsLaw.Cfr.T23.«s450.206», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s450.206», "c/1", some 13⟩, ⟨UsLaw.Cfr.T23.«s450.206», "c/2", some 14⟩, ⟨UsLaw.Cfr.T23.«s450.206», "c/3", some 15⟩, ⟨UsLaw.Cfr.T23.«s450.206», "c/4", some 16⟩, ⟨UsLaw.Cfr.T23.«s450.206», "c/5", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.206», "e", some 19⟩, rules := [{ kind := .permission, who := "State", what := "use certain title 23 and 49 funds", refs := [⟨UsLaw.Usc.T23.«s505», "", none⟩, ⟨UsLaw.Usc.T49.«s5305», "e", some 26⟩, ⟨UsLaw.Usc.T23.«s104», "b/2", some 14⟩, ⟨UsLaw.Usc.T49.«s5307», "", none⟩, ⟨UsLaw.Usc.T49.«s5310», "", none⟩, ⟨UsLaw.Usc.T49.«s5311», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s450_208 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.208»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.208», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.208», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State", what := "coordinate planning with metropolitan transportation planning activities", refs := [⟨UsLaw.Cfr.T23.«s450.208», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.208», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State", what := "coordinate planning with trade and economic development efforts", refs := [⟨UsLaw.Cfr.T23.«s450.208», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.208», "a/3", some 3⟩, rules := [{ kind := .duty, who := "State", what := "consider concerns of Federal land management agencies", refs := [⟨UsLaw.Cfr.T23.«s450.208», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.208», "a/4", some 4⟩, rules := [{ kind := .duty, who := "State", what := "cooperate with affected local officials", refs := [⟨UsLaw.Cfr.T23.«s450.208», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s450.210», "d", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.208», "a/5", some 5⟩, rules := [{ kind := .duty, who := "State", what := "consider concerns of Indian Tribal governments", refs := [⟨UsLaw.Cfr.T23.«s450.208», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.208», "a/6", some 6⟩, rules := [{ kind := .duty, who := "State", what := "consider related planning activities outside metropolitan areas", refs := [⟨UsLaw.Cfr.T23.«s450.208», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.208», "a/7", some 7⟩, rules := [{ kind := .duty, who := "State", what := "coordinate data collection and analyses with MPOs", refs := [⟨UsLaw.Cfr.T23.«s450.208», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.208», "b", some 8⟩, rules := [{ kind := .duty, who := "State air quality agency", what := "coordinate with State DOT to develop SIP portion", refs := [⟨UsLaw.Usc.T42.«s7401», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.208», "c", some 9⟩, rules := [{ kind := .permission, who := "States", what := "enter into interstate agreements or compacts", refs := [⟨UsLaw.Cfr.T23.«s450.208», "c", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.208», "d", some 10⟩, rules := [{ kind := .permission, who := "States", what := "use management systems described in 23 CFR part 500", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.208», "e", some 11⟩, rules := [{ kind := .other, who := "States", what := "should apply asset management principles and techniques", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.208», "f", some 12⟩, rules := [{ kind := .permission, who := "States", what := "apply principles consistent with other asset management plans", scope := "non-NHS highways", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.208», "g", some 13⟩, rules := [{ kind := .duty, who := "statewide transportation planning process", what := "be consistent with regional ITS architectures", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.208», "h", some 14⟩, rules := [{ kind := .other, who := "State", what := "should coordinate public transit-human services plan with process", refs := [⟨UsLaw.Usc.T49.«s5310», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s450_210 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "develop and use documented public involvement process", refs := [⟨UsLaw.Cfr.T23.«s450.210», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "State", what := "establish early and continuous public involvement opportunities", refs := [⟨UsLaw.Cfr.T23.«s450.210», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "State", what := "provide reasonable public access to technical and policy information", refs := [⟨UsLaw.Cfr.T23.«s450.210», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "State", what := "provide adequate notice and time for review and comment", refs := [⟨UsLaw.Cfr.T23.«s450.210», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "State", what := "hold public meetings at convenient accessible locations and times", refs := [⟨UsLaw.Cfr.T23.«s450.210», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "State", what := "use visualization techniques to describe plan and studies", refs := [⟨UsLaw.Cfr.T23.«s450.210», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "a/1/vi", some 7⟩, rules := [{ kind := .duty, who := "State", what := "make public information available in electronically accessible format", refs := [⟨UsLaw.Cfr.T23.«s450.210», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "a/1/vii", some 8⟩, rules := [{ kind := .duty, who := "State", what := "demonstrate explicit consideration and response to public input", refs := [⟨UsLaw.Cfr.T23.«s450.210», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "a/1/viii", some 9⟩, rules := [{ kind := .duty, who := "State", what := "include process seeking and considering traditionally underserved needs", refs := [⟨UsLaw.Cfr.T23.«s450.210», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "a/1/ix", some 10⟩, rules := [{ kind := .duty, who := "State", what := "periodically review and revise public involvement process", refs := [⟨UsLaw.Cfr.T23.«s450.210», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "a/2", some 11⟩, rules := [{ kind := .duty, who := "State", what := "provide public comment on involvement processes", amt := "45 calendar days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "a/3", some 12⟩, rules := [{ kind := .permission, who := "State", what := "consider public involvement comments in setting targets", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "b", some 13⟩, rules := [{ kind := .duty, who := "State", what := "provide for nonmetropolitan local official participation", refs := [⟨UsLaw.Cfr.T23.«s450.210», "b", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "b/1", some 14⟩, rules := [{ kind := .duty, who := "State", what := "solicit comments on cooperative process every 5 years", when := "at least once every 5 years", amt := "60 calendar days", refs := [⟨UsLaw.Cfr.T23.«s450.210», "b", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "b/2", some 15⟩, rules := [{ kind := .duty, who := "State", what := "make public reasons for not accepting proposed change", refs := [⟨UsLaw.Cfr.T23.«s450.210», "b", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "c", some 16⟩, rules := [{ kind := .duty, who := "State", what := "develop plan and STIP with Tribe and Interior Secretary", refs := [⟨UsLaw.Cfr.T23.«s450.210», "c", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "d", some 17⟩, rules := [{ kind := .power, who := "Governor", what := "establish and designate RTPOs", refs := [⟨UsLaw.Cfr.T23.«s450.210», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "d/1", some 18⟩, rules := [{ kind := .duty, who := "RTPO", what := "be multijurisdictional organization of volunteers", cond := ["established"], refs := [⟨UsLaw.Cfr.T23.«s450.210», "d", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "d/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "d/2/i", some 20⟩, rules := [{ kind := .duty, who := "RTPO", what := "establish policy committee mostly of nonmetropolitan local officials", refs := [⟨UsLaw.Cfr.T23.«s450.210», "d/2", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "d/2/ii", some 21⟩, rules := [{ kind := .duty, who := "RTPO", what := "establish fiscal and administrative agent", refs := [⟨UsLaw.Cfr.T23.«s450.210», "d/2", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "d/3", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "d/3/i", some 23⟩, rules := [{ kind := .duty, who := "RTPO", what := "develop and maintain regional long-range transportation plans", refs := [⟨UsLaw.Cfr.T23.«s450.210», "d/3", some 22⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "d/3/ii", some 24⟩, rules := [{ kind := .duty, who := "RTPO", what := "develop regional TIP for State consideration", refs := [⟨UsLaw.Cfr.T23.«s450.210», "d/3", some 22⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "d/3/iii", some 25⟩, rules := [{ kind := .duty, who := "RTPO", what := "foster coordination of local and State transportation plans", refs := [⟨UsLaw.Cfr.T23.«s450.210», "d/3", some 22⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "d/3/iv", some 26⟩, rules := [{ kind := .duty, who := "RTPO", what := "provide technical assistance to local officials", refs := [⟨UsLaw.Cfr.T23.«s450.210», "d/3", some 22⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "d/3/v", some 27⟩, rules := [{ kind := .duty, who := "RTPO", what := "participate in policy and planning development processes", refs := [⟨UsLaw.Cfr.T23.«s450.210», "d/3", some 22⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "d/3/vi", some 28⟩, rules := [{ kind := .duty, who := "RTPO", what := "provide forum for public participation", refs := [⟨UsLaw.Cfr.T23.«s450.210», "d/3", some 22⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "d/3/vii", some 29⟩, rules := [{ kind := .duty, who := "RTPO", what := "share plans and programs with neighboring organizations", refs := [⟨UsLaw.Cfr.T23.«s450.210», "d/3", some 22⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "d/3/viii", some 30⟩, rules := [{ kind := .duty, who := "RTPO", what := "conduct other duties to support statewide planning", refs := [⟨UsLaw.Cfr.T23.«s450.210», "d/3", some 22⟩, ⟨UsLaw.Cfr.T23.«s450.206», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.210», "d/4", some 31⟩, rules := [{ kind := .duty, who := "State", what := "consult with nonmetropolitan officials on regional projects", cond := ["State does not establish RTPO"], refs := [⟨UsLaw.Cfr.T23.«s450.210», "d", some 17⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s450_212 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.212»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "a", some 0⟩, rules := [{ kind := .permission, who := "State, MPO, or public transportation operator", what := "undertake corridor or subarea planning study", refs := [⟨UsLaw.Usc.T42.«s4321», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "b", some 6⟩, rules := [{ kind := .permission, who := "NEPA lead agencies", what := "incorporate planning documents directly or by reference into NEPA", cond := ["b/1", "b/2/i", "b/2/ii", "b/2/iii", "b/2/iv", "b/2/v"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "b/2/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "b/2/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "b/2/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "b/2/iv", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "b/2/v", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "c", some 14⟩, rules := [{ kind := .permission, who := "NEPA lead agencies", what := "accomplish integration through tiering or draft EIS/EA incorporation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "d", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "d/1", some 16⟩, rules := [{ kind := .effect, who := "23 U.S.C. 168 statutory authority", what := "does not limit use of other planning processes", refs := [⟨UsLaw.Usc.T23.«s168», "f", some 55⟩, ⟨UsLaw.Usc.T23.«s168», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.212», "d/2", some 17⟩, rules := [{ kind := .effect, who := "statute", what := "does not restrict environmental review during planning", refs := [⟨UsLaw.Usc.T23.«s168», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s450_214 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.214»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "a", some 0⟩, rules := [{ kind := .permission, who := "State", what := "utilize optional framework to develop programmatic mitigation plans", quote := "may utilize the optional framework" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "a/1/i", some 2⟩, rules := [{ kind := .permission, who := "State", what := "develop programmatic mitigation plan on various scales", quote := "may develop a programmatic mitigation" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "a/1/ii", some 3⟩, rules := [{ kind := .permission, who := "programmatic mitigation plan", what := "encompass multiple resources or focus on specific resource types", quote := "may encompass multiple environmental resources" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "a/1/iii", some 4⟩, rules := [{ kind := .permission, who := "programmatic mitigation plan", what := "address impacts from all projects or specific project types", quote := "may address or consider impacts" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "a/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "a/2/i", some 6⟩, rules := [{ kind := .permission, who := "programmatic mitigation plan", what := "include assessment of natural and human environmental resources", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "a/2/ii", some 7⟩, rules := [{ kind := .permission, who := "programmatic mitigation plan", what := "include identification of economic, social, and environmental resources", quote := "An identification of economic, social" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "a/2/iii", some 8⟩, rules := [{ kind := .permission, who := "programmatic mitigation plan", what := "include inventory of existing or planned resource banks", quote := "An inventory of existing or planned" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "a/2/iv", some 9⟩, rules := [{ kind := .permission, who := "programmatic mitigation plan", what := "include assessment of potential strategic mitigation opportunities", quote := "An assessment of potential opportunities" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "a/2/v", some 10⟩, rules := [{ kind := .permission, who := "programmatic mitigation plan", what := "include standard measures, procedures, and mitigation parameters", quote := "An adoption or development of standard" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "a/2/vi", some 11⟩, rules := [{ kind := .permission, who := "programmatic mitigation plan", what := "include adaptive management procedures", quote := "Adaptive management procedures, such as" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "a/2/vii", some 12⟩, rules := [{ kind := .permission, who := "programmatic mitigation plan", what := "include acknowledgment of specific statutory or regulatory requirements", quote := "Acknowledgment of specific statutory or" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "b", some 13⟩, rules := [{ kind := .permission, who := "State", what := "adopt programmatic mitigation plan through specified process", refs := [⟨UsLaw.Cfr.T23.«s450.214», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s450.214», "f", some 21⟩], quote := "may adopt a programmatic mitigation" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "b/1", some 14⟩, rules := [{ kind := .procedure, who := "State", what := "consult with agency having jurisdiction over considered resources", quote := "Consult with each agency with" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "b/2", some 15⟩, rules := [{ kind := .procedure, who := "State", what := "make draft plan available for agency and public review", quote := "Make available a draft of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "b/3", some 16⟩, rules := [{ kind := .procedure, who := "State", what := "consider agency and public comments on draft plan", quote := "Consider comments received from such" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "b/4", some 17⟩, rules := [{ kind := .procedure, who := "State", what := "address comments in final programmatic mitigation plan", quote := "Address such comments in the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "c", some 18⟩, rules := [{ kind := .permission, who := "State", what := "integrate programmatic mitigation plan with other plans", quote := "may integrate a programmatic mitigation" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "d", some 19⟩, rules := [{ kind := .duty, who := "Federal agency", what := "give substantial weight to recommendations in programmatic mitigation plan", cond := ["programmatic mitigation plan adopted under paragraph (b)"], refs := [⟨UsLaw.Cfr.T23.«s450.214», "b", some 13⟩], quote := "shall give substantial weight to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "e", some 20⟩, rules := [{ kind := .right, who := "anyone", what := "use programmatic approaches for reviews under NEPA", quote := "Nothing in this section limits" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.214», "f", some 21⟩, rules := [{ kind := .permission, who := "State", what := "develop and adopt programmatic mitigation plan under other authority", refs := [⟨UsLaw.Cfr.T23.«s450.214», "a", some 0⟩], quote := "Nothing in this section prohibits" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s450_216 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.216»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "develop long-range statewide transportation plan covering at least 20 years", quote := "shall develop a long-range statewide" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "b", some 1⟩, rules := [{ kind := .permission, who := "long-range statewide transportation plan", what := "consider projects and strategies addressing threatened congestion areas", quote := "may consider projects and strategies" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "c", some 2⟩, rules := [{ kind := .duty, who := "long-range statewide transportation plan", what := "reference, summarize, or contain applicable studies, reports, and policies", quote := "shall reference, summarize, or contain" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "d", some 3⟩, rules := [{ kind := .other, who := "long-range statewide transportation plan", what := "integrate safety priorities, goals, strategies, and plans", refs := [⟨UsLaw.Usc.T23.«s148», "", none⟩, ⟨UsLaw.Usc.T49.«s5329», "d", some 25⟩], quote := "should integrate the priorities, goals" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "e", some 4⟩, rules := [{ kind := .other, who := "long-range statewide transportation plan", what := "include security element incorporating transit safety and security", quote := "should include a security element" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "f/1", some 6⟩, rules := [{ kind := .duty, who := "statewide transportation plan", what := "include description of performance measures and targets", refs := [⟨UsLaw.Cfr.T23.«s450.206», "c", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "f/2", some 7⟩, rules := [{ kind := .duty, who := "statewide transportation plan", what := "include system performance report and subsequent updates", refs := [⟨UsLaw.Cfr.T23.«s450.206», "c", some 12⟩], quote := "A system performance report and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "g", some 8⟩, rules := [{ kind := .duty, who := "State", what := "develop long-range statewide plan in cooperation with affected MPOs", scope := "within each metropolitan area", quote := "shall develop the long-range statewide" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "h", some 9⟩, rules := [{ kind := .duty, who := "State", what := "develop long-range plan cooperatively with nonmetropolitan officials or RTPOs", scope := "nonmetropolitan areas", refs := [⟨UsLaw.Cfr.T23.«s450.210», "b", some 13⟩, ⟨UsLaw.Cfr.T23.«s450.210», "d", some 17⟩], quote := "shall develop the long-range statewide" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "i", some 10⟩, rules := [{ kind := .duty, who := "State", what := "develop long-range plan in consultation with Tribal government and Interior", scope := "Indian Tribal jurisdiction", refs := [⟨UsLaw.Cfr.T23.«s450.210», "c", some 16⟩], quote := "shall develop the long-range statewide" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "j", some 11⟩, rules := [{ kind := .duty, who := "State", what := "develop long-range statewide transportation plan in consultation with agencies", quote := "shall develop the long-range statewide" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "k", some 12⟩, rules := [{ kind := .duty, who := "State", what := "include discussion of potential environmental mitigation activities", quote := "shall include a discussion of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "l", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "l/1", some 14⟩, rules := [{ kind := .duty, who := "State", what := "provide participation opportunity to nonmetropolitan elected officials or RTPOs", refs := [⟨UsLaw.Cfr.T23.«s450.216», "h", some 9⟩, ⟨UsLaw.Cfr.T23.«s450.210», "d", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "l/2", some 15⟩, rules := [{ kind := .duty, who := "State", what := "provide interested parties reasonable opportunity to comment on proposed plan", refs := [⟨UsLaw.Cfr.T23.«s450.210», "a", some 0⟩], quote := "with a reasonable opportunity to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "m", some 16⟩, rules := [{ kind := .permission, who := "long-range statewide transportation plan", what := "include financial plan demonstrating implementation and funding sources", quote := "may include a financial plan" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "n", some 17⟩, rules := [{ kind := .exemption, who := "State", what := "selecting project from illustrative list of additional projects", refs := [⟨UsLaw.Cfr.T23.«s450.216», "m", some 16⟩], quote := "is not required to select" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "o", some 18⟩, rules := [{ kind := .duty, who := "State", what := "publish or make plan available for public review", refs := [⟨UsLaw.Cfr.T23.«s450.210», "a", some 0⟩], quote := "shall publish or otherwise make" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "p", some 19⟩, rules := [{ kind := .duty, who := "State", what := "continually evaluate, revise, and periodically update long-range statewide plan", quote := "shall continually evaluate, revise, and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.216», "q", some 20⟩, rules := [{ kind := .duty, who := "State", what := "provide copies of new or amended plan documents", quote := "shall provide copies of any" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s450_218 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.218»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "develop and update STIP covering at least 4 years", quote := "shall develop a statewide transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "develop STIP cooperatively with MPO and include TIP", scope := "metropolitan areas", quote := "shall develop the STIP in" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "c", some 2⟩, rules := [{ kind := .duty, who := "State", what := "develop STIP cooperatively with nonmetropolitan officials or RTPOs", scope := "nonmetropolitan areas", refs := [⟨UsLaw.Cfr.T23.«s450.210», "b", some 13⟩, ⟨UsLaw.Cfr.T23.«s450.210», "d", some 17⟩], quote := "shall develop the STIP in" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "d", some 3⟩, rules := [{ kind := .duty, who := "State", what := "develop STIP in consultation with Tribal government and Interior", scope := "Indian Tribal jurisdiction", quote := "shall be developed in consultation" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "e", some 4⟩, rules := [{ kind := .duty, who := "State", what := "include approved Federal lands and Tribal TIPs without change", refs := [⟨UsLaw.Usc.T23.«s201», "c/4", some 27⟩], quote := "shall be included without change" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "f", some 5⟩, rules := [{ kind := .duty, who := "Governor", what := "provide interested parties reasonable opportunity to comment on STIP", refs := [⟨UsLaw.Cfr.T23.«s450.210», "a", some 0⟩], quote := "shall provide all interested parties" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "g", some 6⟩, rules := [{ kind := .duty, who := "STIP", what := "include title 23 and title 49 projects", exc := ["g/1", "g/2", "g/3", "g/4", "g/5", "g/6", "g/7", "g/8"], quote := "shall include capital and non-capital" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "g/1", some 7⟩, rules := [{ kind := .permission, who := "STIP", what := "include safety projects funded under title 23 and 49", refs := [⟨UsLaw.Usc.T23.«s402», "", none⟩, ⟨UsLaw.Usc.T49.«s31102», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "g/2", some 8⟩, rules := [{ kind := .permission, who := "STIP", what := "include metropolitan planning projects", refs := [⟨UsLaw.Usc.T23.«s104», "d", some 65⟩, ⟨UsLaw.Usc.T49.«s5305», "d", some 12⟩], quote := "Metropolitan planning projects funded under" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "g/3", some 9⟩, rules := [{ kind := .permission, who := "STIP", what := "include State planning and research projects", refs := [⟨UsLaw.Usc.T23.«s505», "", none⟩, ⟨UsLaw.Usc.T49.«s5305», "e", some 26⟩], quote := "State planning and research projects" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "g/4", some 10⟩, rules := [{ kind := .permission, who := "STIP", what := "include State planning and research Surface Transportation Program projects", quote := "State planning and research projects" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "g/5", some 11⟩, rules := [{ kind := .permission, who := "STIP", what := "include emergency relief projects lacking substantial changes", quote := "Emergency relief projects (except those" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "g/6", some 12⟩, rules := [{ kind := .permission, who := "STIP", what := "include transit research, development, deployment, or technical assistance projects", refs := [⟨UsLaw.Usc.T49.«s5312», "", none⟩, ⟨UsLaw.Usc.T49.«s5314», "", none⟩], quote := "Research, development, demonstration, and deployment" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "g/7", some 13⟩, rules := [{ kind := .permission, who := "STIP", what := "include project management oversight projects", refs := [⟨UsLaw.Usc.T49.«s5327», "", none⟩], quote := "Project management oversight projects funded" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "g/8", some 14⟩, rules := [{ kind := .permission, who := "STIP", what := "include State safety oversight programs", refs := [⟨UsLaw.Usc.T49.«s5329», "", none⟩], quote := "State safety oversight programs funded" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "h", some 15⟩, rules := [{ kind := .duty, who := "STIP", what := "contain all regionally significant projects requiring FHWA or FTA action", quote := "shall contain all regionally significant" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "h/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "h/i/1", some 17⟩, rules := [{ kind := .duty, who := "STIP", what := "include descriptive material identifying each project or phase", quote := "Sufficient descriptive material (i.e., type" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "h/i/2", some 18⟩, rules := [{ kind := .duty, who := "STIP", what := "include estimated total project cost or cost range", quote := "Estimated total project cost or" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "h/i/3", some 19⟩, rules := [{ kind := .duty, who := "STIP", what := "include amount of Federal funds proposed for obligation annually", quote := "The amount of Federal funds" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "h/i/4", some 20⟩, rules := [{ kind := .duty, who := "STIP", what := "identify agencies responsible for carrying out project or phase", quote := "Identification of the agencies responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "j", some 21⟩, rules := [{ kind := .permission, who := "State", what := "group projects of inappropriate scale for individual identification", refs := [⟨UsLaw.Cfr.T23.«s771.117», "c", some 6⟩, ⟨UsLaw.Cfr.T23.«s771.117», "d", some 43⟩], quote := "may be grouped by function" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "k", some 22⟩, rules := [{ kind := .duty, who := "project", what := "be consistent with long-range statewide and metropolitan transportation plans", refs := [⟨UsLaw.Cfr.T23.«s450.216», "", none⟩, ⟨UsLaw.Cfr.T23.«s450.324», "", none⟩], quote := "shall be consistent with the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "l", some 23⟩, rules := [{ kind := .permission, who := "STIP", what := "include financial plan demonstrating implementation and funding sources", quote := "may include a financial plan" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "m", some 24⟩, rules := [{ kind := .duty, who := "STIP", what := "demonstrate and maintain financial constraint by year", refs := [⟨UsLaw.Cfr.T23.«s450.218», "l", some 23⟩, ⟨UsLaw.Usc.T23.«s101», "a/5", some 14⟩, ⟨UsLaw.Usc.T49.«s5302», "", none⟩], quote := "Financial constraint of the STIP" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "n", some 25⟩, rules := [{ kind := .permission, who := "State", what := "advance first 4 years' projects and revise STIP", refs := [⟨UsLaw.Cfr.T23.«s450.210», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s450.220», "", none⟩, ⟨UsLaw.Cfr.T23.«s450.222», "", none⟩], quote := "may be advanced in place" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "o", some 26⟩, rules := [{ kind := .duty, who := "STIP", what := "include project only if full funding reasonably anticipated", quote := "shall include a project, or" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "p", some 27⟩, rules := [{ kind := .effect, who := "FHWA and FTA", what := "will not withdraw constraint finding or act on non-updated STIP", quote := "will not withdraw the original" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.218», "q", some 28⟩, rules := [{ kind := .duty, who := "STIP", what := "include discussion of anticipated effect toward achieving performance targets", quote := "shall include, to the maximum" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s450_220 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "submit updated STIP concurrently to FHWA and FTA", when := "at least every 4 years", refs := [⟨UsLaw.Cfr.T23.«s450.220», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/3", some 3⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/4", some 4⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/5", some 5⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/6", some 6⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/7", some 7⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/8", some 8⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/9", some 9⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/10", some 10⟩], quote := "State shall submit an updated STIP" },
-        { kind := .duty, who := "State", what := "submit STIP amendments to FHWA and FTA", refs := [⟨UsLaw.Cfr.T23.«s450.220», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/3", some 3⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/4", some 4⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/5", some 5⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/6", some 6⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/7", some 7⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/8", some 8⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/9", some 9⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/10", some 10⟩], quote := "State must also submit STIP amendments" },
-        { kind := .duty, who := "State", what := "certify planning process meets all applicable requirements", when := "upon submitting STIP or amendments", refs := [⟨UsLaw.Cfr.T23.«s450.220», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/3", some 3⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/4", some 4⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/5", some 5⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/6", some 6⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/7", some 7⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/8", some 8⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/9", some 9⟩, ⟨UsLaw.Cfr.T23.«s450.220», "a/10", some 10⟩], quote := "State shall certify that the transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "a/10", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "b", some 11⟩, rules := [{ kind := .duty, who := "FHWA and FTA", what := "review STIP and make joint planning finding", quote := "FHWA and the FTA shall review" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "b/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "b/1/i", some 13⟩, rules := [{ kind := .power, who := "FHWA and FTA", what := "jointly approve entire STIP", cond := ["planning process meets or substantially meets requirements"], quote := "Approve the entire STIP" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "b/1/ii", some 14⟩, rules := [{ kind := .power, who := "FHWA and FTA", what := "jointly approve STIP subject to corrective actions", cond := ["planning process meets or substantially meets requirements"], quote := "Approve the STIP subject to certain" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "b/1/iii", some 15⟩, rules := [{ kind := .power, who := "FHWA and FTA", what := "jointly approve partial STIP covering portion of State", cond := ["planning process meets or substantially meets requirements", "under special circumstances"], quote := "approve a partial STIP covering only" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "b/2", some 16⟩, rules := [{ kind := .prohibition, who := "FHWA and FTA", what := "approve STIP", cond := ["STIP does not substantially meet requirements"], quote := "FHWA and the FTA will not" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "c", some 17⟩, rules := [{ kind := .prohibition, who := "FHWA and FTA", what := "approve STIP for period exceeding 4 years", exc := ["extenuating circumstances delayed submittal"], amt := "<= 4 years", quote := "approval period for a new or" },
-        { kind := .power, who := "FHWA and FTA", what := "extend STIP approval for up to 180 days", cond := ["State demonstrates extenuating circumstances in writing"], amt := "<= 180 calendar days", quote := "take appropriate action on a request" },
-        { kind := .duty, who := "affected MPO", what := "concur in extension request", cond := ["request involves projects in metropolitan planning area"], quote := "affected MPO(s) must concur" },
-        { kind := .duty, who := "affected MPO", what := "provide supporting information in writing for request", cond := ["delay due to metropolitan TIP development"], quote := "affected MPO(s) must provide supporting" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.220», "d", some 18⟩, rules := [{ kind := .power, who := "FHWA and FTA", what := "approve operating assistance for specific projects or programs", cond := ["necessary to maintain or establish operations"], quote := "FHWA and the FTA may approve" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s450_222 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.222»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.222», "a", some 0⟩, rules := [{ kind := .effect, who := "project", what := "eligibility for FHWA or FTA administered funds", cond := ["included in FHWA/FTA approved STIP"], exc := ["provided in § 450.218(g) or § 450.220(d)"], refs := [⟨UsLaw.Cfr.T23.«s450.220», "d", some 18⟩], quote := "only projects in a FHWA/FTA approved" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.222», "b", some 1⟩, rules := [{ kind := .duty, who := "implementing agency", what := "select metropolitan projects from approved STIP under § 450.332", scope := "metropolitan planning areas", quote := "shall be selected from the approved" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.222», "c", some 2⟩, rules := [{ kind := .duty, who := "State", what := "select nonmetropolitan projects in cooperation with local officials", exc := ["specific NHS, Bridge, or transit projects"], scope := "nonmetropolitan areas", quote := "State shall select projects from the" },
-        { kind := .duty, who := "State", what := "select NHS, Bridge, Interstate, or transit projects in consultation", scope := "nonmetropolitan areas", quote := "State shall select transportation projects undertaken" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.222», "d", some 3⟩, rules := [{ kind := .duty, who := "implementing agency", what := "select lands and tribal projects pursuant to title 23", refs := [⟨UsLaw.Usc.T23.«s201», "", none⟩, ⟨UsLaw.Usc.T23.«s202», "", none⟩, ⟨UsLaw.Usc.T23.«s203», "", none⟩, ⟨UsLaw.Usc.T23.«s204», "", none⟩], quote := "projects shall be selected from the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.222», "e", some 4⟩, rules := [{ kind := .effect, who := "first-year projects in approved STIP", what := "constitute agreed-to list for subsequent scheduling and implementation", quote := "projects in the first year of" },
-        { kind := .exemption, who := "implementing agency", what := "selection procedures under paragraphs (b) through (d)", cond := ["proceeding with first-year STIP projects"], refs := [⟨UsLaw.Cfr.T23.«s450.222», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s450.222», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s450.222», "d", some 3⟩], quote := "No further action under paragraphs (b)" },
-        { kind := .permission, who := "implementing agency", what := "proceed with later-year project using standard or expedited procedures", cond := ["agreed to by all involved parties"], scope := "second, third, or fourth STIP year", refs := [⟨UsLaw.Cfr.T23.«s450.222», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s450.222», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s450.222», "d", some 3⟩], quote := "procedures in paragraphs (b) through (d)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s450_224 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.224»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.224», "", none⟩, rules := [{ kind := .effect, who := "Secretary decision on plan or STIP", what := "not Federal action subject to NEPA review", refs := [⟨UsLaw.Usc.T23.«s135», "", none⟩, ⟨UsLaw.Usc.T49.«s5304», "", none⟩], quote := "shall not be considered to be" }] }],
-    worded := [none] }
-
-noncomputable def c_s450_226 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.226»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.226», "a", some 0⟩, rules := [{ kind := .permission, who := "State", what := "adopt long-range statewide transportation plan using part 450", when := "on or after May 27, 2018", quote := "State may only adopt a long-range" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.226», "b", some 1⟩, rules := [{ kind := .power, who := "FHWA/FTA", what := "approve STIP update or amendment developed under part 450", when := "on or after May 27, 2018", quote := "FHWA/FTA may only approve a STIP" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.226», "c", some 2⟩, rules := [{ kind := .duty, who := "FHWA and FTA", what := "act on STIP developed under part 450", cond := ["underlying process consistent with MAP-21"], when := "on and after May 27, 2018", quote := "FHWA and the FTA will take" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.226», "d", some 3⟩, rules := [{ kind := .permission, who := "State", what := "make administrative modification to conforming STIP", when := "on or after May 27, 2018", quote := "State may make an administrative modification" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.226», "e", some 4⟩, rules := [{ kind := .power, who := "FHWA/FTA", what := "approve updated or amended STIP meeting performance-based requirements", when := "2 years after effective date of rule", refs := [⟨UsLaw.Usc.T23.«s150», "c", some 9⟩, ⟨UsLaw.Usc.T49.«s5326», "", none⟩, ⟨UsLaw.Usc.T49.«s5329», "", none⟩], quote := "FHWA/FTA will only approve an updated" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.226», "f", some 5⟩, rules := [{ kind := .permission, who := "State", what := "adopt long-range statewide transportation plan meeting performance-based requirements", when := "2 years on or after rule effective date", refs := [⟨UsLaw.Usc.T23.«s150», "c", some 9⟩, ⟨UsLaw.Usc.T49.«s5326», "", none⟩, ⟨UsLaw.Usc.T49.«s5329», "", none⟩], quote := "State may only adopt a long-range" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s450_300 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.300», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implement 23 U.S.C. 134, 150, and 49 U.S.C. 5303", refs := [⟨UsLaw.Usc.T23.«s134», "", none⟩, ⟨UsLaw.Usc.T23.«s150», "", none⟩, ⟨UsLaw.Usc.T49.«s5303», "", none⟩], quote := "purposes of this subpart are to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.300», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.300», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s450_302 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.302»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.302», "", none⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to entities responsible for metropolitan transportation planning", quote := "provisions of this subpart are applicable" }] }],
-    worded := [none] }
-
-noncomputable def c_s450_304 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.304»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.304», "", none⟩, rules := [{ kind := .definition, who := "terms defined in 23 U.S.C. 101(a) and 49 U.S.C. 5302", what := "defined terms for this subpart", exc := ["otherwise provided in subpart A"], refs := [⟨UsLaw.Usc.T23.«s101», "a", some 0⟩, ⟨UsLaw.Usc.T49.«s5302», "", none⟩], quote := "terms defined in 23 U.S.C. 101(a)" }] }],
-    worded := [none] }
-
-noncomputable def c_s450_306 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.306»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "a", some 0⟩, rules := [{ kind := .duty, who := "MPO", what := "develop long-range transportation plans and TIPs with State/operators", refs := [⟨UsLaw.Cfr.T23.«s450.300», "", none⟩, ⟨UsLaw.Cfr.T23.«s450.306», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s450.310», "", none⟩], quote := "metropolitan planning organizations designated under § 450.310" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "b", some 1⟩, rules := [{ kind := .duty, who := "metropolitan transportation planning process", what := "be continuous, cooperative, comprehensive, and consider listed factors", refs := [⟨UsLaw.Cfr.T23.«s450.306», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s450.306», "b/2", some 3⟩, ⟨UsLaw.Cfr.T23.«s450.306», "b/3", some 4⟩, ⟨UsLaw.Cfr.T23.«s450.306», "b/4", some 5⟩, ⟨UsLaw.Cfr.T23.«s450.306», "b/5", some 6⟩, ⟨UsLaw.Cfr.T23.«s450.306», "b/6", some 7⟩, ⟨UsLaw.Cfr.T23.«s450.306», "b/7", some 8⟩, ⟨UsLaw.Cfr.T23.«s450.306», "b/8", some 9⟩, ⟨UsLaw.Cfr.T23.«s450.306», "b/9", some 10⟩, ⟨UsLaw.Cfr.T23.«s450.306», "b/10", some 11⟩], quote := "metropolitan transportation planning process shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "c", some 12⟩, rules := [{ kind := .procedure, who := "metropolitan transportation planning process", what := "reflect consideration of planning factors based on scale/complexity", refs := [⟨UsLaw.Cfr.T23.«s450.306», "b", some 1⟩], quote := "Consideration of the planning factors in" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "d/1", some 14⟩, rules := [{ kind := .duty, who := "metropolitan transportation planning process", what := "establish and use performance-based approach to decisionmaking", refs := [⟨UsLaw.Usc.T23.«s150», "b", some 1⟩], quote := "process shall provide for the establishment" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "d/2/i", some 16⟩, rules := [{ kind := .duty, who := "MPO", what := "establish performance targets addressing designated federal performance measures", refs := [⟨UsLaw.Usc.T49.«s5326», "c", some 14⟩, ⟨UsLaw.Usc.T49.«s5329», "d", some 25⟩], quote := "Each metropolitan planning organization shall establish" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "d/2/ii", some 17⟩, rules := [{ kind := .duty, who := "MPO", what := "coordinate target selection under 23 U.S.C. 150(c) with State", refs := [⟨UsLaw.Usc.T23.«s150», "c", some 9⟩], quote := "selection of targets that address performance" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "d/2/iii", some 18⟩, rules := [{ kind := .duty, who := "MPO", what := "coordinate target selection with public transportation providers", refs := [⟨UsLaw.Usc.T49.«s5326», "c", some 14⟩, ⟨UsLaw.Usc.T49.«s5329», "d", some 25⟩], quote := "selection of performance targets that address" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "d/3", some 19⟩, rules := [{ kind := .duty, who := "MPO", what := "establish performance targets within 180 days of State/provider", when := "<= 180 days after targets established", refs := [⟨UsLaw.Cfr.T23.«s450.306», "d/2", some 15⟩], quote := "Each MPO shall establish the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "d/4", some 20⟩, rules := [{ kind := .duty, who := "MPO", what := "integrate performance goals, objectives, measures, and targets into process", refs := [⟨UsLaw.Cfr.T23.«s450.306», "d/4/i", some 21⟩, ⟨UsLaw.Cfr.T23.«s450.306», "d/4/ii", some 22⟩, ⟨UsLaw.Cfr.T23.«s450.306», "d/4/iii", some 23⟩, ⟨UsLaw.Cfr.T23.«s450.306», "d/4/iv", some 24⟩, ⟨UsLaw.Cfr.T23.«s450.306», "d/4/v", some 25⟩, ⟨UsLaw.Cfr.T23.«s450.306», "d/4/vi", some 26⟩, ⟨UsLaw.Cfr.T23.«s450.306», "d/4/vii", some 27⟩, ⟨UsLaw.Cfr.T23.«s450.306», "d/4/viii", some 28⟩], quote := "An MPO shall integrate in" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "d/4/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "d/4/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "d/4/iii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "d/4/iv", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "d/4/v", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "d/4/vi", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "d/4/vii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "d/4/viii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "e", some 29⟩, rules := [{ kind := .exemption, who := "court", what := "judicial review of failure to consider factor in planning", refs := [⟨UsLaw.Cfr.T23.«s450.306», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s450.306», "d", some 13⟩], quote := "failure to consider any factor specified" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "f", some 30⟩, rules := [{ kind := .duty, who := "MPO", what := "carry out planning process in coordination with statewide process", refs := [⟨UsLaw.Usc.T23.«s135», "", none⟩, ⟨UsLaw.Usc.T49.«s5304», "", none⟩], quote := "MPO shall carry out the metropolitan" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "g", some 31⟩, rules := [{ kind := .duty, who := "metropolitan transportation planning process", what := "be consistent with applicable regional ITS architectures", quote := "process shall (to the maximum extent" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "h", some 32⟩, rules := [{ kind := .procedure, who := "coordinated public transit-human services transportation plan", what := "coordinate preparation consistently with metropolitan planning process", refs := [⟨UsLaw.Usc.T49.«s5310», "", none⟩], quote := "Preparation of the coordinated public transit-human" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.306», "h/i", some 33⟩, rules := [{ kind := .permission, who := "MPO", what := "submit proposed simplified planning procedure to FHWA and FTA", cond := ["urbanized area not TMA and in attainment"], refs := [⟨UsLaw.Usc.T23.«s134», "", none⟩, ⟨UsLaw.Usc.T49.«s5303», "", none⟩], quote := "MPO(s) may propose and submit" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
-
-noncomputable def c_s450_308 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.308»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.308», "a", some 0⟩, rules := [{ kind := .effect, who := "funds under 23 U.S.C. 104(d), 49 U.S.C. 5305(d), 5307", what := "available to MPOs for metropolitan transportation planning", refs := [⟨UsLaw.Usc.T23.«s104», "d", some 65⟩, ⟨UsLaw.Usc.T49.«s5305», "d", some 12⟩, ⟨UsLaw.Usc.T49.«s5307», "", none⟩], quote := "Funds provided under 23 U.S.C. 104(d)" },
-        { kind := .permission, who := "State", what := "provide funds under 23 U.S.C. 104(b)(2) and 505 to MPOs", refs := [⟨UsLaw.Usc.T23.«s104», "b/2", some 14⟩, ⟨UsLaw.Usc.T23.«s505», "", none⟩], quote := "At the State's option, funds provided" },
-        { kind := .permission, who := "State and public transportation operators", what := "provide funds under 49 U.S.C. 5305(e) to MPOs", refs := [⟨UsLaw.Usc.T49.«s5305», "e", some 26⟩], quote := "At the option of the State" },
-        { kind := .permission, who := "MPO serving urbanized area over 200,000", what := "use funds sub-allocated under 23 U.S.C. 133(d)(4) for planning", refs := [⟨UsLaw.Usc.T23.«s133», "d/4", some 54⟩], quote := "MPO serving an urbanized area with" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.308», "b", some 1⟩, rules := [{ kind := .duty, who := "MPO", what := "document planning activities in UPWP or simplified statement", quote := "MPO shall document metropolitan transportation planning" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.308», "c", some 2⟩, rules := [{ kind := .duty, who := "MPO", what := "develop UPWP with State and public transportation operators", exc := ["preparing simplified statement under paragraph (d)"], refs := [⟨UsLaw.Cfr.T23.«s450.306», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s450.308», "d", some 3⟩], quote := "each MPO, in cooperation with the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.308», "d", some 3⟩, rules := [{ kind := .permission, who := "MPO in non-TMA area", what := "prepare simplified statement of work in lieu of UPWP", cond := ["prior approval of State, FHWA, and FTA"], quote := "With the prior approval of the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.308», "e", some 4⟩, rules := [{ kind := .permission, who := "MPO, State, FHWA, FTA", what := "combine UPWP or statement with other federal planning programs", quote := "Arrangements may be made with the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.308», "f", some 5⟩, rules := [{ kind := .effect, who := "23 CFR part 420 and FTA Circular C8100", what := "contain administrative requirements for UPWPs and simplified statements", quote := "Administrative requirements for UPWPs and simplified" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s450_310 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "a", some 0⟩, rules := [{ kind := .duty, who := "responsible officials", what := "designate MPO for each urbanized area over 50,000", quote := "an MPO shall be designated" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "b", some 1⟩, rules := [{ kind := .duty, who := "Governor and local governments", what := "designate MPO by agreement or applicable law", quote := "MPO designation shall be made" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "c", some 2⟩, rules := [{ kind := .duty, who := "FHWA and FTA", what := "identify or designate TMAs", quote := "FHWA and the FTA shall" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "designated TMA MPO", what := "include local elected officials", when := "after October 1, 2014", refs := [⟨UsLaw.Cfr.T23.«s450.310», "d/1", some 4⟩], quote := "Local elected officials" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "designated TMA MPO", what := "include major transportation mode public agency officials", when := "after October 1, 2014", refs := [⟨UsLaw.Cfr.T23.«s450.310», "d/1", some 4⟩], quote := "Officials of public agencies that" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "d/1/iii", some 7⟩, rules := [{ kind := .duty, who := "designated TMA MPO", what := "include appropriate State officials", when := "after October 1, 2014", refs := [⟨UsLaw.Cfr.T23.«s450.310», "d/1", some 4⟩], quote := "Appropriate State officials." }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "d/2", some 8⟩, rules := [{ kind := .permission, who := "MPO", what := "restructure without undertaking redesignation", refs := [⟨UsLaw.Cfr.T23.«s450.310», "d", some 3⟩], quote := "An MPO may be restructured" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "d/3", some 9⟩, rules := [{ kind := .procedure, who := "MPO", what := "determine designation or selection according to bylaws", refs := [⟨UsLaw.Cfr.T23.«s450.310», "d/1", some 4⟩], quote := "Designation or selection of officials" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "ii", some 10⟩, rules := [{ kind := .permission, who := "transit provider representative", what := "serve as local municipality representative", quote := "may also serve as a" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "ii/i", some 11⟩, rules := [{ kind := .right, who := "public agency with multimodal responsibilities", what := "develop plans and TIPs for adoption", when := "under State law on December 18, 1991", refs := [⟨UsLaw.Cfr.T23.«s450.310», "ii", some 10⟩], quote := "To develop the plans and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "ii/ii", some 12⟩, rules := [{ kind := .right, who := "public agency with multimodal responsibilities", what := "develop capital plans and coordinate transit", when := "under State law on December 18, 1991", refs := [⟨UsLaw.Cfr.T23.«s450.310», "ii", some 10⟩], quote := "To develop long-range capital plans" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "ii/ii/1", some 13⟩, rules := [{ kind := .duty, who := "existing MPO", what := "undergo redesignation if voting proportions substantially change", refs := [⟨UsLaw.Cfr.T23.«s450.310», "ii/ii", some 12⟩], quote := "A substantial change in the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "ii/ii/2", some 14⟩, rules := [{ kind := .duty, who := "existing MPO", what := "undergo redesignation if authority or procedures substantially change", refs := [⟨UsLaw.Cfr.T23.«s450.310», "ii/ii", some 12⟩], quote := "A substantial change in the decisionmaking" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "ii/l", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "ii/l/1", some 16⟩, rules := [{ kind := .exemption, who := "MPO", what := "redesignation not required for new urbanized area", refs := [⟨UsLaw.Cfr.T23.«s450.310», "ii/l", some 15⟩], quote := "The identification of a new" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "ii/l/2", some 17⟩, rules := [{ kind := .exemption, who := "MPO", what := "redesignation not required when adding members from expansion", refs := [⟨UsLaw.Cfr.T23.«s450.310», "ii/l", some 15⟩], quote := "Adding members to the MPO" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "ii/l/3", some 18⟩, rules := [{ kind := .exemption, who := "MPO", what := "redesignation not required when adding members for TMA", refs := [⟨UsLaw.Cfr.T23.«s450.310», "d", some 3⟩, ⟨UsLaw.Cfr.T23.«s450.310», "ii/l", some 15⟩], quote := "Adding members to satisfy the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "ii/l/4", some 19⟩, rules := [{ kind := .exemption, who := "MPO", what := "redesignation not required for periodic member rotation", refs := [⟨UsLaw.Cfr.T23.«s450.310», "ii/l", some 15⟩], quote := "Periodic rotation of members representing" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "ii/m", some 20⟩, rules := [{ kind := .duty, who := "Governor and MPOs", what := "provide coordinated transportation planning for multistate MPA", quote := "shall, to the extent practicable," }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "ii/m/1", some 21⟩, rules := [{ kind := .right, who := "two or more States", what := "enter into interstate planning agreements or compacts", refs := [⟨UsLaw.Cfr.T23.«s450.310», "ii/m", some 20⟩], quote := "Enter into agreements or compacts" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.310», "ii/m/2", some 22⟩, rules := [{ kind := .right, who := "two or more States", what := "establish joint agencies to effect compacts", refs := [⟨UsLaw.Cfr.T23.«s450.310», "ii/m", some 20⟩], quote := "Establish such agencies, joint or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s450_312 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.312»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.312», "a", some 0⟩, rules := [{ kind := .duty, who := "MPO and Governor", what := "determine MPA boundaries by agreement", quote := "boundaries of a metropolitan planning" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.312», "a/1", some 1⟩, rules := [{ kind := .duty, who := "MPO and Governor", what := "encompass existing urban area and 20-year forecast area", refs := [⟨UsLaw.Cfr.T23.«s450.312», "a", some 0⟩], quote := "MPA boundaries shall encompass the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.312», "a/2", some 2⟩, rules := [{ kind := .permission, who := "MPO and Governor", what := "expand MPA to encompass MSA or CSA", refs := [⟨UsLaw.Cfr.T23.«s450.312», "a", some 0⟩], quote := "MPA boundaries may be further" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.312», "b", some 3⟩, rules := [{ kind := .duty, who := "ozone or CO nonattainment MPO", what := "retain or adjust MPA boundary under specified procedures", refs := [⟨UsLaw.Cfr.T23.«s450.310», "b", some 1⟩], quote := "shall retain the MPA boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.312», "c", some 4⟩, rules := [{ kind := .permission, who := "MPO and Governor", what := "encompass more than one urbanized area", quote := "MPA boundary may encompass more" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.312», "d", some 5⟩, rules := [{ kind := .permission, who := "MPO and Governor", what := "coincide with regional economic and forecasting geography", quote := "MPA boundaries may be established" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.312», "e", some 6⟩, rules := [{ kind := .exemption, who := "existing MPO", what := "new urbanized area does not require redesignation", quote := "shall not require redesignation of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.312», "f", some 7⟩, rules := [{ kind := .other, who := "Governors, MPOs, and transit operators", what := "coordinate multistate transportation planning", quote := "are strongly encouraged to coordinate" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.312», "g", some 8⟩, rules := [{ kind := .prohibition, who := "MPOs", what := "allow MPA boundaries to overlap", quote := "MPA boundaries shall not overlap" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.312», "h", some 9⟩, rules := [{ kind := .duty, who := "MPOs", what := "establish written agreements or adjust boundaries", cond := ["urbanized area extends into adjacent MPA"], quote := "MPOs shall, at a minimum," }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.312», "i", some 10⟩, rules := [{ kind := .duty, who := "MPO", what := "review MPA boundaries after each Census and adjust", quote := "MPO (in cooperation with the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.312», "j", some 11⟩, rules := [{ kind := .duty, who := "MPO and Governor", what := "submit approved MPA boundary descriptions to FHWA and FTA", quote := "MPA boundary descriptions shall be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s450_314 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.314»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "a", some 0⟩, rules := [{ kind := .duty, who := "MPO, States, and public transit providers", what := "determine planning responsibilities in written agreements", quote := "shall cooperatively determine their mutual" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "b", some 1⟩, rules := [{ kind := .other, who := "MPO, States, and public transit providers", what := "review and update agreements periodically", quote := "should periodically review and update" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "c", some 2⟩, rules := [{ kind := .duty, who := "State DOT, air agency, local agencies, MPO", what := "execute written agreement for nonattainment area outside MPA", cond := ["MPA excludes part of nonattainment area"], quote := "there shall be a written" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "d", some 3⟩, rules := [{ kind := .duty, who := "MPO and air quality planning agency", what := "execute written agreement describing air quality planning roles", cond := ["MPO is not designated section 174 agency"], quote := "there shall be a written" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "e", some 4⟩, rules := [{ kind := .duty, who := "MPOs, States, and public transit operators", what := "execute coordination agreement when multiple MPOs serve urban area", cond := ["more than one MPO serves area"], quote := "there shall be a written" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "f", some 5⟩, rules := [{ kind := .duty, who := "Governors, MPOs, and transit operators", what := "coordinate planning for multistate area", quote := "shall coordinate transportation planning for" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "f/1", some 6⟩, rules := [{ kind := .permission, who := "States", what := "enter agreements or compacts for multistate planning", refs := [⟨UsLaw.Cfr.T23.«s450.314», "f", some 5⟩], quote := "Enter into agreements or compacts," }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "f/2", some 7⟩, rules := [{ kind := .permission, who := "States", what := "establish agencies to make agreements effective", refs := [⟨UsLaw.Cfr.T23.«s450.314», "f", some 5⟩], quote := "Establish such agencies, joint or" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "g", some 8⟩, rules := [{ kind := .duty, who := "MPOs", what := "execute agreement identifying roles for overlapping TMA portion", cond := ["TMA area overlaps adjacent non-TMA MPA"], quote := "written agreement shall be established" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "h/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "h/1/i", some 11⟩, rules := [{ kind := .duty, who := "MPO, State, transit providers", what := "agree on performance data sharing provisions", cond := ["one MPO serves urbanized area"], refs := [⟨UsLaw.Cfr.T23.«s450.314», "h/1", some 10⟩], quote := "When one MPO serves an" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "h/1/ii", some 12⟩, rules := [{ kind := .duty, who := "MPOs, States, transit providers", what := "agree on performance data sharing provisions", cond := ["multiple MPOs serve urbanized area"], refs := [⟨UsLaw.Cfr.T23.«s450.314», "h/1", some 10⟩], quote := "When more than one MPO" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "h/1/iii", some 13⟩, rules := [{ kind := .duty, who := "MPOs, States, transit providers", what := "agree on performance data sharing provisions", cond := ["TMA overlaps adjacent non-TMA MPA"], refs := [⟨UsLaw.Cfr.T23.«s450.314», "h/1", some 10⟩], quote := "When an urbanized area that" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "h/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "h/2/i", some 15⟩, rules := [{ kind := .procedure, who := "MPO, State, transit providers", what := "document performance provisions in metropolitan planning agreements", refs := [⟨UsLaw.Cfr.T23.«s450.314», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s450.314», "e", some 4⟩, ⟨UsLaw.Cfr.T23.«s450.314», "g", some 8⟩, ⟨UsLaw.Cfr.T23.«s450.314», "h/1", some 10⟩], quote := "part of the metropolitan planning" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.314», "h/2/ii", some 16⟩, rules := [{ kind := .procedure, who := "MPO, State, transit providers", what := "document performance provisions outside metropolitan planning agreements", refs := [⟨UsLaw.Cfr.T23.«s450.314», "h/1", some 10⟩], quote := "Documented in some other means" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s450_316 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.316»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "a", some 0⟩, rules := [{ kind := .duty, who := "MPO", what := "develop and use documented public participation plan", quote := "MPO shall develop and use" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "MPO", what := "include adequate public notice and comment procedures", refs := [⟨UsLaw.Cfr.T23.«s450.316», "a/1", some 1⟩], quote := "Providing adequate public notice of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "MPO", what := "include timely notice and reasonable information access procedures", refs := [⟨UsLaw.Cfr.T23.«s450.316», "a/1", some 1⟩], quote := "Providing timely notice and reasonable" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "MPO", what := "include visualization techniques in participation plan", refs := [⟨UsLaw.Cfr.T23.«s450.316», "a/1", some 1⟩], quote := "Employing visualization techniques to describe" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "MPO", what := "make public information available in electronic formats", refs := [⟨UsLaw.Cfr.T23.«s450.316», "a/1", some 1⟩], quote := "Making public information (technical information" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "MPO", what := "hold public meetings at convenient accessible locations", refs := [⟨UsLaw.Cfr.T23.«s450.316», "a/1", some 1⟩], quote := "Holding any public meetings at" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "a/1/vi", some 7⟩, rules := [{ kind := .duty, who := "MPO", what := "demonstrate consideration and response to public input", refs := [⟨UsLaw.Cfr.T23.«s450.316», "a/1", some 1⟩], quote := "Demonstrating explicit consideration and response" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "a/1/vii", some 8⟩, rules := [{ kind := .duty, who := "MPO", what := "seek out needs of traditionally underserved populations", refs := [⟨UsLaw.Cfr.T23.«s450.316», "a/1", some 1⟩], quote := "Seeking out and considering the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "a/1/viii", some 9⟩, rules := [{ kind := .duty, who := "MPO", what := "provide additional comment opportunity if plan changes significantly", refs := [⟨UsLaw.Cfr.T23.«s450.316», "a/1", some 1⟩], quote := "Providing an additional opportunity for" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "a/1/ix", some 10⟩, rules := [{ kind := .duty, who := "MPO", what := "coordinate with statewide planning public involvement processes", refs := [⟨UsLaw.Cfr.T23.«s450.316», "a/1", some 1⟩], quote := "Coordinating with the statewide transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "a/1/x", some 11⟩, rules := [{ kind := .duty, who := "MPO", what := "periodically review participation procedures and strategies", refs := [⟨UsLaw.Cfr.T23.«s450.316», "a/1", some 1⟩], quote := "Periodically reviewing the effectiveness of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "a/2", some 12⟩, rules := [{ kind := .duty, who := "MPO", what := "include summary and analysis of comments in final plan", quote := "a summary, analysis, and report" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "a/3", some 13⟩, rules := [{ kind := .duty, who := "MPO", what := "provide 45-day comment period before adopting participation plan", quote := "A minimum public comment period" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "b", some 14⟩, rules := [{ kind := .duty, who := "MPO", what := "consider other related planning activities in plans and TIPs", refs := [⟨UsLaw.Cfr.T23.«s450.316», "b/1", some 15⟩, ⟨UsLaw.Cfr.T23.«s450.316», "b/2", some 16⟩, ⟨UsLaw.Cfr.T23.«s450.316», "b/3", some 17⟩], quote := "MPO shall develop the metropolitan" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "b/1", some 15⟩, rules := [{ kind := .other, who := "transportation services", what := "include services by 49 U.S.C. Chapter 53 recipients", refs := [⟨UsLaw.Cfr.T23.«s450.316», "b", some 14⟩], quote := "Recipients of assistance under title" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "b/2", some 16⟩, rules := [{ kind := .other, who := "transportation services", what := "include services by federally assisted non-emergency providers", refs := [⟨UsLaw.Cfr.T23.«s450.316», "b", some 14⟩], quote := "Governmental agencies and non-profit organizations" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "b/3", some 17⟩, rules := [{ kind := .other, who := "transportation services", what := "include services by 23 U.S.C. 201-204 recipients", refs := [⟨UsLaw.Cfr.T23.«s450.316», "b", some 14⟩], quote := "Recipients of assistance under 23" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "c", some 18⟩, rules := [{ kind := .duty, who := "MPO", what := "involve Indian Tribal governments in plan and TIP development", cond := ["MPA includes Indian Tribal lands"], quote := "MPO shall appropriately involve the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "d", some 19⟩, rules := [{ kind := .duty, who := "MPO", what := "involve Federal land management agencies in plan and TIP", cond := ["MPA includes Federal public lands"], quote := "MPO shall appropriately involve the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.316», "e", some 20⟩, rules := [{ kind := .duty, who := "MPO", what := "develop documented consultation process to extent practicable", refs := [⟨UsLaw.Cfr.T23.«s450.316», "b", some 14⟩, ⟨UsLaw.Cfr.T23.«s450.316», "c", some 18⟩, ⟨UsLaw.Cfr.T23.«s450.316», "d", some 19⟩, ⟨UsLaw.Cfr.T23.«s450.314», "", none⟩], quote := "MPOs shall, to the extent" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s450_318 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.318»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "a", some 0⟩, rules := [{ kind := .permission, who := "an MPO, State, or public transportation operator", what := "undertake multimodal systems-level corridor or subarea planning study", scope := "metropolitan transportation planning process", quote := "may undertake a multimodal, systems-level corridor" },
-        { kind := .duty, who := "MPO, State, or public transportation operator", what := "consult or conduct joint efforts developing planning studies", cond := ["practicable"], quote := "shall involve consultation with, or joint" },
-        { kind := .permission, who := "project sponsor", what := "use study results or decisions in project development process", refs := [⟨UsLaw.Usc.T42.«s4321», "", none⟩], quote := "may be used as part of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "b", some 6⟩, rules := [{ kind := .permission, who := "NEPA lead agencies", what := "incorporate planning documents directly or by reference into NEPA documents", refs := [⟨UsLaw.Cfr.T23.«s450.318», "b/1", some 7⟩, ⟨UsLaw.Cfr.T23.«s450.318», "b/2", some 8⟩], quote := "may be incorporated directly or by reference" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "b/2/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "b/2/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "b/2/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "b/2/iv", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "b/2/v", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "c", some 14⟩, rules := [{ kind := .permission, who := "NEPA lead agencies", what := "accomplish integration through tiering, EIS/EA incorporation, or other means", quote := "integration may be accomplished through tiering" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "d", some 15⟩, rules := [{ kind := .effect, who := "appendix A guidance", what := "apply only to paragraphs (a) through (c)", refs := [⟨UsLaw.Cfr.T23.«s450.318», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s450.318», "b", some 6⟩, ⟨UsLaw.Cfr.T23.«s450.318», "c", some 14⟩], quote := "applies only to paragraphs (a)-(c) in this section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "e", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "e/1", some 17⟩, rules := [{ kind := .effect, who := "23 U.S.C. 168", what := "not limit continued use of planning processes or preclude alternatives", refs := [⟨UsLaw.Usc.T23.«s168», "", none⟩, ⟨UsLaw.Usc.T23.«s168», "f", some 55⟩], quote := "shall not be construed to limit" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.318», "e/2", some 18⟩, rules := [{ kind := .effect, who := "23 U.S.C. 168", what := "not restrict initiation of environmental review process during planning", refs := [⟨UsLaw.Usc.T23.«s168», "", none⟩], quote := "does not restrict the initiation of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s450_320 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.320»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "a", some 0⟩, rules := [{ kind := .permission, who := "MPO", what := "develop programmatic mitigation plans using optional framework", scope := "metropolitan transportation planning process", refs := [⟨UsLaw.Cfr.T23.«s450.320», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T23.«s450.320», "a/2", some 5⟩], quote := "may utilize the optional framework in this" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "a/1/i", some 2⟩, rules := [{ kind := .permission, who := "MPO", what := "develop programmatic mitigation plan on various geographic scales", quote := "may develop a programmatic mitigation plan on" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "a/1/ii", some 3⟩, rules := [{ kind := .permission, who := "MPO", what := "encompass multiple environmental resources or focus on specific resource types", quote := "may encompass multiple environmental resources within a" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "a/1/iii", some 4⟩, rules := [{ kind := .permission, who := "MPO", what := "address impacts from all projects or focus on specific projects", quote := "may address or consider impacts from all" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "a/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "a/2/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "a/2/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "a/2/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "a/2/iv", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "a/2/v", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "a/2/vi", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "a/2/vii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "b", some 13⟩, rules := [{ kind := .permission, who := "MPO", what := "adopt programmatic mitigation plan through specified consultation and review process", refs := [⟨UsLaw.Cfr.T23.«s450.320», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s450.320», "f", some 21⟩, ⟨UsLaw.Cfr.T23.«s450.320», "b/1", some 14⟩, ⟨UsLaw.Cfr.T23.«s450.320», "b/2", some 15⟩, ⟨UsLaw.Cfr.T23.«s450.320», "b/3", some 16⟩, ⟨UsLaw.Cfr.T23.«s450.320», "b/4", some 17⟩], quote := "may adopt a programmatic mitigation plan developed" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "b/1", some 14⟩, rules := [{ kind := .duty, who := "MPO", what := "consult with each agency having jurisdiction over considered resources", when := "adopting plan under paragraph (b)", quote := "Consult with each agency with jurisdiction over" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "b/2", some 15⟩, rules := [{ kind := .duty, who := "MPO", what := "make draft programmatic mitigation plan available for review and comment", when := "adopting plan under paragraph (b)", quote := "Make available a draft of the programmatic" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "b/3", some 16⟩, rules := [{ kind := .duty, who := "MPO", what := "consider comments received from agencies and public on draft plan", when := "adopting plan under paragraph (b)", quote := "Consider comments received from such agencies and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "b/4", some 17⟩, rules := [{ kind := .duty, who := "MPO", what := "address comments in final programmatic mitigation plan", when := "adopting plan under paragraph (b)", quote := "Address such comments in the final programmatic" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "c", some 18⟩, rules := [{ kind := .permission, who := "MPO", what := "integrate programmatic mitigation plan with other specified plans", quote := "may be integrated with other plans, including" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "d", some 19⟩, rules := [{ kind := .duty, who := "Federal agency", what := "give substantial weight to adopted programmatic mitigation plan recommendations", cond := ["plan adopted pursuant to paragraph (b)"], refs := [⟨UsLaw.Cfr.T23.«s450.320», "b", some 13⟩, ⟨UsLaw.Usc.T42.«s4321», "", none⟩], quote := "shall give substantial weight to the recommendations" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "e", some 20⟩, rules := [{ kind := .effect, who := "section 450.320", what := "not limit use of programmatic approaches for NEPA reviews", refs := [⟨UsLaw.Usc.T42.«s4321», "", none⟩], quote := "Nothing in this section limits the use" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.320», "f", some 21⟩, rules := [{ kind := .effect, who := "section 450.320", what := "not prohibit independent development or adoption of programmatic mitigation plans", refs := [⟨UsLaw.Cfr.T23.«s450.320», "a", some 0⟩], quote := "Nothing in this section prohibits the development" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s450_322 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.322»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "a", some 0⟩, rules := [{ kind := .duty, who := "transportation planning process", what := "address congestion management through safe and effective multimodal process", scope := "TMA", quote := "shall address congestion management through a process" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "c", some 2⟩, rules := [{ kind := .duty, who := "State and local transportation officials", what := "give explicit consideration to features facilitating demand management and operational improvements", cond := ["general purpose lanes added to SOV project"], quote := "explicit consideration is to be given to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "d", some 3⟩, rules := [{ kind := .duty, who := "metropolitan transportation planning process", what := "develop, establish, and implement congestion management process including specified elements", refs := [⟨UsLaw.Cfr.T23.«s450.322», "d/1", some 4⟩, ⟨UsLaw.Cfr.T23.«s450.322», "d/2", some 5⟩, ⟨UsLaw.Cfr.T23.«s450.322», "d/3", some 6⟩, ⟨UsLaw.Cfr.T23.«s450.322», "d/4", some 7⟩, ⟨UsLaw.Cfr.T23.«s450.322», "d/5", some 13⟩, ⟨UsLaw.Cfr.T23.«s450.322», "d/6", some 14⟩], quote := "shall be developed, established, and implemented as" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "d/1", some 4⟩, rules := [{ kind := .duty, who := "congestion management process", what := "include methods to monitor, evaluate, identify causes, and evaluate actions", quote := "Methods to monitor and evaluate the performance" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "d/2", some 5⟩, rules := [{ kind := .duty, who := "congestion management process", what := "define congestion management objectives and appropriate performance measures", quote := "Definition of congestion management objectives and appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "d/3", some 6⟩, rules := [{ kind := .duty, who := "congestion management process", what := "establish coordinated program for data collection and system performance monitoring", quote := "Establishment of a coordinated program for data" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "d/4", some 7⟩, rules := [{ kind := .duty, who := "congestion management process", what := "identify and evaluate anticipated performance and expected benefits of strategies", refs := [⟨UsLaw.Cfr.T23.«s450.322», "d/4/i", some 8⟩, ⟨UsLaw.Cfr.T23.«s450.322», "d/4/ii", some 9⟩, ⟨UsLaw.Cfr.T23.«s450.322», "d/4/iii", some 10⟩, ⟨UsLaw.Cfr.T23.«s450.322», "d/4/iv", some 11⟩, ⟨UsLaw.Cfr.T23.«s450.322», "d/4/v", some 12⟩], quote := "Identification and evaluation of the anticipated performance" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "d/4/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "d/4/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "d/4/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "d/4/iv", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "d/4/v", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "d/5", some 13⟩, rules := [{ kind := .duty, who := "congestion management process", what := "identify implementation schedule, responsibilities, and possible funding sources", quote := "Identification of an implementation schedule, implementation responsibilities" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "d/6", some 14⟩, rules := [{ kind := .duty, who := "congestion management process", what := "implement process for periodic assessment and provide results to decision makers", quote := "Implementation of a process for periodic assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "e", some 15⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "program Federal funds for significant SOV carrying capacity increase", exc := ["project addressed through compliant congestion management process"], scope := "TMA designated nonattainment for ozone or CO", quote := "Federal funds may not be programmed for" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "f", some 16⟩, rules := [{ kind := .duty, who := "congestion management process", what := "provide analysis of travel demand reduction and operational management strategies", scope := "TMAs designated nonattainment for ozone or CO", quote := "shall provide an appropriate analysis of reasonable" },
-        { kind := .duty, who := "congestion management process", what := "identify all reasonable strategies to manage SOV facility safely", cond := ["analysis demonstrates additional SOV capacity warranted"], scope := "TMAs designated nonattainment for ozone or CO", quote := "shall identify all reasonable strategies to manage" },
-        { kind := .duty, who := "congestion management process", what := "identify other appropriate corridor travel demand reduction and operational strategies", scope := "TMAs designated nonattainment for ozone or CO", quote := "shall also be identified through the congestion" },
-        { kind := .duty, who := "State and MPO", what := "incorporate identified strategies into SOV project or commit to implementation", scope := "TMAs designated nonattainment for ozone or CO", quote := "shall be incorporated into the SOV project" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "g", some 17⟩, rules := [{ kind := .effect, who := "State laws, rules, or regulations", what := "constitute congestion management process", cond := ["FHWA and FTA find consistency with statutory purposes"], refs := [⟨UsLaw.Usc.T23.«s134», "", none⟩, ⟨UsLaw.Usc.T49.«s5303», "", none⟩], quote := "may constitute the congestion management process, if" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "h", some 18⟩, rules := [{ kind := .permission, who := "MPO serving a TMA", what := "develop congestion management plan with projects and strategies for TIP", refs := [⟨UsLaw.Cfr.T23.«s450.322», "h/1", some 19⟩, ⟨UsLaw.Cfr.T23.«s450.322», "h/2", some 23⟩], quote := "may develop a plan that includes projects" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "h/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "h/1/i", some 20⟩, rules := [{ kind := .duty, who := "MPO", what := "develop regional goals to reduce peak VMT and improve job connections", scope := "congestion management plan", quote := "Develop regional goals to reduce vehicle miles" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "h/1/ii", some 21⟩, rules := [{ kind := .duty, who := "MPO", what := "identify existing public transportation and commuter services supporting job access", scope := "congestion management plan", quote := "Identify existing public transportation services, employer based" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "h/1/iii", some 22⟩, rules := [{ kind := .duty, who := "MPO", what := "identify proposed projects and programs reducing congestion and increasing job access", scope := "congestion management plan", quote := "Identify proposed projects and programs to reduce" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.322», "h/2", some 23⟩, rules := [{ kind := .duty, who := "MPO", what := "consult with employers, transit providers, and low-income job service organizations", when := "developing congestion management plan", quote := "shall consult with employers, private and nonprofit" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s450_324 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.324»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "a", some 0⟩, rules := [{ kind := .duty, who := "metropolitan transportation planning process", what := "develop transportation plan addressing minimum 20-year planning horizon", quote := "addressing no less than a 20-year" },
-        { kind := .duty, who := "MPO", what := "consider § 450.306 factors relating to minimum 20-year forecast period", refs := [⟨UsLaw.Cfr.T23.«s450.306», "", none⟩], quote := "consider factors described in § 450.306" },
-        { kind := .effect, who := "transportation plan", what := "effective date is date of conformity determination by FHWA and FTA", scope := "nonattainment and maintenance areas", quote := "effective date of the transportation plan shall be" },
-        { kind := .effect, who := "transportation plan", what := "effective date is date of adoption by the MPO", scope := "attainment areas", quote := "shall be its date of adoption by" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "b", some 1⟩, rules := [{ kind := .duty, who := "transportation plan", what := "include multimodal strategies facilitating safe, efficient movement of people and goods", quote := "include both long-range and short-range" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "c", some 2⟩, rules := [{ kind := .duty, who := "MPO", what := "review and update plan at least every 4 years", scope := "nonattainment and maintenance areas", quote := "update the transportation plan at least every 4" },
-        { kind := .duty, who := "MPO", what := "review and update plan at least every 5 years", scope := "attainment areas", quote := "at least every 5 years in attainment" },
-        { kind := .permission, who := "MPO", what := "revise transportation plan anytime without extending horizon year", quote := "revise the transportation plan at any time" },
-        { kind := .duty, who := "MPO", what := "approve plan and revisions and submit to Governor for information", quote := "approve the transportation plan (and any revisions)" },
-        { kind := .duty, who := "MPO", what := "provide copies of updated or revised plans to FHWA and FTA", quote := "must be provided to the FHWA and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "d", some 3⟩, rules := [{ kind := .duty, who := "MPO", what := "coordinate plan development with TCM process in SIP", scope := "ozone or carbon monoxide nonattainment areas", quote := "coordinate the development of the metropolitan" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "e", some 4⟩, rules := [{ kind := .duty, who := "MPO, State(s), and public transportation operator(s)", what := "validate data used in preparing other existing modal plans", quote := "validate data used in preparing other" },
-        { kind := .duty, who := "MPO", what := "base updates on latest available estimates and assumptions", quote := "base the update on the latest available" },
-        { kind := .duty, who := "MPO", what := "approve transportation plan contents and supporting analyses", quote := "approve transportation plan contents and supporting analyses" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/1", some 6⟩, rules := [{ kind := .duty, who := "metropolitan transportation plan", what := "include current and projected transportation demand over plan period", quote := "current and projected transportation demand of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/2", some 7⟩, rules := [{ kind := .duty, who := "metropolitan transportation plan", what := "include existing and proposed transportation facilities functioning as integrated system", quote := "Existing and proposed transportation facilities (including" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/3", some 8⟩, rules := [{ kind := .duty, who := "metropolitan transportation plan", what := "include description of performance measures and targets under § 450.306(d)", refs := [⟨UsLaw.Cfr.T23.«s450.306», "d", some 13⟩], quote := "description of the performance measures and performance" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/4/i", some 10⟩, rules := [{ kind := .duty, who := "metropolitan transportation plan", what := "include system performance report evaluating progress in meeting performance targets", refs := [⟨UsLaw.Cfr.T23.«s450.306», "d", some 13⟩], quote := "Progress achieved by the metropolitan planning" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/4/ii", some 11⟩, rules := [{ kind := .duty, who := "metropolitan transportation plan", what := "include analysis of preferred scenario performance improvements and policy impacts", cond := ["MPO voluntarily elects to develop multiple scenarios"], quote := "analysis of how the preferred scenario has" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/5", some 12⟩, rules := [{ kind := .duty, who := "metropolitan transportation plan", what := "include operational and management strategies to improve existing facility performance", quote := "Operational and management strategies to improve" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/6", some 13⟩, rules := [{ kind := .duty, who := "metropolitan transportation plan", what := "include consideration of results of congestion management process", scope := "TMAs", quote := "results of the congestion management process" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/7", some 14⟩, rules := [{ kind := .duty, who := "metropolitan transportation plan", what := "include assessment of capital investment and other preservation strategies", quote := "Assessment of capital investment and other strategies" },
-        { kind := .permission, who := "metropolitan transportation plan", what := "consider projects and strategies addressing congestion threatening key transportation elements", quote := "consider projects and strategies that address areas" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/8", some 15⟩, rules := [{ kind := .duty, who := "metropolitan transportation plan", what := "include transportation and transit enhancement activities", quote := "Transportation and transit enhancement activities, including" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/9", some 16⟩, rules := [{ kind := .duty, who := "metropolitan transportation plan", what := "include detailed design concept and scope descriptions for conformity determinations", scope := "nonattainment and maintenance areas", quote := "Design concept and design scope descriptions of" },
-        { kind := .duty, who := "metropolitan transportation plan", what := "describe all proposed improvements in sufficient detail to develop cost estimates", scope := "all areas", quote := "described in sufficient detail to develop cost" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/10", some 17⟩, rules := [{ kind := .duty, who := "metropolitan transportation plan", what := "include discussion of potential environmental mitigation activities and potential areas", quote := "discussion of types of potential environmental mitigation" },
-        { kind := .permission, who := "metropolitan transportation plan", what := "focus environmental mitigation discussion on policies, programs, or strategies", quote := "focus on policies, programs, or strategies" },
-        { kind := .duty, who := "MPO", what := "develop mitigation discussion in consultation with applicable regulatory agencies", quote := "develop the discussion in consultation with applicable" },
-        { kind := .permission, who := "MPO", what := "establish reasonable timeframes for performing environmental mitigation consultation", quote := "establish reasonable timeframes for performing this" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/11", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/11/i", some 19⟩, rules := [{ kind := .duty, who := "financial plan", what := "contain system-level estimates of costs and reasonably expected revenue sources", refs := [⟨UsLaw.Usc.T23.«s101», "a/5", some 14⟩], quote := "contain system-level estimates of costs and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/11/ii", some 20⟩, rules := [{ kind := .duty, who := "MPO(s), public transportation operator(s), and State", what := "cooperatively develop estimates of funds available to support plan implementation", refs := [⟨UsLaw.Cfr.T23.«s450.314», "a", some 0⟩], quote := "cooperatively develop estimates of funds that will" },
-        { kind := .duty, who := "financial plan", what := "identify all necessary public and private financial resources reasonably expected", quote := "All necessary financial resources from public and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/11/iii", some 21⟩, rules := [{ kind := .duty, who := "financial plan", what := "include recommendations on additional financing strategies to fund plan projects", quote := "recommendations on any additional financing strategies" },
-        { kind := .duty, who := "financial plan", what := "identify strategies for ensuring availability of new funding sources", cond := ["new funding sources are included"], quote := "strategies for ensuring their availability shall" },
-        { kind := .permission, who := "financial plan", what := "assess appropriateness of innovative finance techniques as revenue sources", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/11/iv", some 22⟩, rules := [{ kind := .duty, who := "MPO", what := "take into account all proposed projects and strategies and funding sources", quote := "take into account all projects and strategies" },
-        { kind := .duty, who := "revenue and cost estimates", what := "use inflation rates reflecting year of expenditure dollars cooperatively developed", quote := "use an inflation rate(s) to reflect" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/11/v", some 23⟩, rules := [{ kind := .permission, who := "financial plan", what := "reflect aggregate cost ranges/cost bands for outer years beyond year 10", cond := ["future funding source is reasonably expected available"], quote := "reflect aggregate cost ranges/cost bands, as" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/11/vi", some 24⟩, rules := [{ kind := .duty, who := "financial plan", what := "address specific financial strategies required to ensure TCM implementation", scope := "nonattainment and maintenance areas", quote := "address the specific financial strategies required" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/11/vii", some 25⟩, rules := [{ kind := .permission, who := "financial plan", what := "include additional illustrative projects contingent upon additional resources becoming available", quote := "include additional projects that would be included" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/11/viii", some 26⟩, rules := [{ kind := .effect, who := "FHWA and FTA", what := "will not withdraw original fiscal constraint determination if revenue reduced", quote := "will not withdraw the original determination" },
-        { kind := .prohibition, who := "FHWA and FTA", what := "must not act on plan update or amendment ignoring changed revenue", cond := ["revenue source removed or substantially reduced"], quote := "will not act on an updated" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "f/12", some 27⟩, rules := [{ kind := .duty, who := "metropolitan transportation plan", what := "include pedestrian walkway and bicycle transportation facilities under 23 U.S.C. 217(g)", refs := [⟨UsLaw.Usc.T23.«s217», "g", some 6⟩], quote := "Pedestrian walkway and bicycle transportation facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "g", some 28⟩, rules := [{ kind := .duty, who := "MPO", what := "consult with State and local resource and preservation agencies", quote := "consult, as appropriate, with State and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "g/1", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "g/2", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "h", some 31⟩, rules := [{ kind := .duty, who := "metropolitan transportation plan", what := "integrate priorities, goals, strategies, or projects contained in safety plans", refs := [⟨UsLaw.Usc.T23.«s148», "", none⟩, ⟨UsLaw.Usc.T49.«s5329», "d", some 25⟩], quote := "integrate the priorities, goals, countermeasures, strategies" },
-        { kind := .permission, who := "metropolitan transportation plan", what := "incorporate or reference emergency relief, disaster preparedness, and homeland security plans", quote := "incorporate or reference applicable emergency relief and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "h/i", some 32⟩, rules := [{ kind := .permission, who := "MPO", what := "voluntarily elect to develop multiple scenarios for transportation plan", quote := "voluntarily elect to develop multiple scenarios" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "h/i/1", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "i", some 34⟩, rules := [{ kind := .permission, who := "MPO", what := "evaluate multiple scenarios using locally developed measures", refs := [⟨UsLaw.Usc.T23.«s150», "c", some 9⟩, ⟨UsLaw.Usc.T49.«s5326», "c", some 14⟩, ⟨UsLaw.Usc.T49.«s5329», "d", some 25⟩], quote := "" },
-        { kind := .duty, who := "MPO", what := "provide interested parties reasonable opportunity to comment using participation plan", refs := [⟨UsLaw.Cfr.T23.«s450.316», "a", some 0⟩], quote := "" },
-        { kind := .duty, who := "MPO", what := "publish or otherwise make metropolitan transportation plan readily available publicly", quote := "" },
-        { kind := .exemption, who := "State or MPO", what := "not required to select any project from illustrative list", refs := [⟨UsLaw.Cfr.T23.«s450.324», "f/11", some 18⟩], quote := "" },
-        { kind := .duty, who := "MPO, FHWA, and FTA", what := "make conformity determination on updated or amended plan in nonattainment/maintenance areas", quote := "" },
-        { kind := .effect, who := "existing conformity determination", what := "lapses at end of 12-month grace period", when := "area misses applicable deadline", quote := "" },
-        { kind := .permission, who := "MPO", what := "prepare interim plan to advance eligible projects during conformity lapse", quote := "" },
-        { kind := .permission, who := "interim metropolitan transportation plan", what := "proceed immediately without revisiting section requirements", cond := ["projects are from or consistent with conforming plan/TIP"], quote := "" },
-        { kind := .duty, who := "interim metropolitan transportation plan", what := "meet all requirements of this section", cond := ["containing eligible projects not consistent with conforming plan/TIP"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.324», "ii", some 35⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
-
-noncomputable def c_s450_326 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.326»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "a", some 0⟩, rules := [{ kind := .duty, who := "MPO", what := "develop TIP for metropolitan planning area", quote := "shall develop a TIP for" },
-        { kind := .duty, who := "MPO", what := "update TIP at least every 4 years", quote := "be updated at least every 4" },
-        { kind := .permission, who := "MPO", what := "update TIP more frequently", quote := "MPO may update the TIP more" },
-        { kind := .effect, who := "TIP", what := "expires when FHWA/FTA STIP approval expires", quote := "TIP expires when the FHWA/FTA approval" },
-        { kind := .duty, who := "MPO", what := "provide updated or revised TIPs to FHWA/FTA", quote := "Copies of any updated or revised" },
-        { kind := .duty, who := "FHWA, FTA, and MPO", what := "make conformity determination on updated or amended TIP", cond := ["nonattainment and maintenance areas subject to conformity"], quote := "must make a conformity determination on" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "b", some 1⟩, rules := [{ kind := .duty, who := "MPO", what := "provide reasonable opportunity to comment on proposed TIP", refs := [⟨UsLaw.Cfr.T23.«s450.316», "a", some 0⟩], quote := "shall provide all interested parties with" },
-        { kind := .duty, who := "MPO", what := "provide at least one formal public meeting", cond := ["nonattainment area TMAs"], refs := [⟨UsLaw.Cfr.T23.«s450.316», "a", some 0⟩], quote := "shall provide at least one formal" },
-        { kind := .duty, who := "MPO", what := "make readily available TIP for public review", refs := [⟨UsLaw.Cfr.T23.«s450.316», "a", some 0⟩], quote := "shall publish or otherwise make readily" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "c", some 2⟩, rules := [{ kind := .duty, who := "MPO", what := "design TIP to make progress toward performance targets", refs := [⟨UsLaw.Cfr.T23.«s450.306», "d", some 13⟩], quote := "TIP shall be designed such that" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "d", some 3⟩, rules := [{ kind := .duty, who := "MPO", what := "describe anticipated effect of TIP toward performance targets", quote := "TIP shall include, to the maximum" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "e/1", some 5⟩, rules := [{ kind := .permission, who := "MPO", what := "include safety projects under cited provisions in TIP", refs := [⟨UsLaw.Usc.T23.«s402», "", none⟩, ⟨UsLaw.Usc.T49.«s31102», "", none⟩], quote := "except the following that may be" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "e/2", some 6⟩, rules := [{ kind := .permission, who := "MPO", what := "include metropolitan planning projects in TIP", refs := [⟨UsLaw.Usc.T23.«s104», "d", some 65⟩, ⟨UsLaw.Usc.T49.«s5305», "d", some 12⟩], quote := "except the following that may be" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "e/3", some 7⟩, rules := [{ kind := .permission, who := "MPO", what := "include State planning and research projects in TIP", refs := [⟨UsLaw.Usc.T23.«s505», "", none⟩, ⟨UsLaw.Usc.T49.«s5305», "e", some 26⟩], quote := "except the following that may be" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "e/4", some 8⟩, rules := [{ kind := .permission, who := "State and MPO", what := "include metropolitan planning projects funded with STP funds", quote := "At the discretion of the State" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "e/5", some 9⟩, rules := [{ kind := .permission, who := "MPO", what := "include emergency relief projects lacking substantial changes", quote := "Emergency relief projects (except those involving" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "e/6", some 10⟩, rules := [{ kind := .permission, who := "MPO", what := "include national planning and research projects in TIP", refs := [⟨UsLaw.Usc.T49.«s5314», "", none⟩], quote := "except the following that may be" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "e/7", some 11⟩, rules := [{ kind := .permission, who := "MPO", what := "include project management oversight projects in TIP", refs := [⟨UsLaw.Usc.T49.«s5327», "", none⟩], quote := "except the following that may be" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "f", some 12⟩, rules := [{ kind := .duty, who := "MPO", what := "include all regionally significant projects in TIP", quote := "TIP shall contain all regionally significant" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "g", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "g/1", some 14⟩, rules := [{ kind := .duty, who := "MPO", what := "include sufficient descriptive material for each project or phase", quote := "Sufficient descriptive material (i.e., type" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "g/2", some 15⟩, rules := [{ kind := .duty, who := "MPO", what := "include estimated total project cost", quote := "Estimated total project cost, which may" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "g/3", some 16⟩, rules := [{ kind := .duty, who := "MPO", what := "include proposed Federal funds obligated each program year", quote := "The amount of Federal funds proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "g/4", some 17⟩, rules := [{ kind := .duty, who := "MPO", what := "identify agencies responsible for project or phase", quote := "Identification of the agencies responsible for" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "g/5", some 18⟩, rules := [{ kind := .duty, who := "MPO", what := "identify SIP TCM projects", cond := ["in nonattainment and maintenance areas"], quote := "In nonattainment and maintenance areas, identification" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "g/6", some 19⟩, rules := [{ kind := .duty, who := "MPO", what := "specify projects in sufficient detail for air quality", cond := ["in nonattainment and maintenance areas"], quote := "In nonattainment and maintenance areas, included" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "g/7", some 20⟩, rules := [{ kind := .duty, who := "MPO", what := "identify ADA paratransit and key station plan projects", cond := ["ADA paratransit and key station plans required"], quote := "In areas with Americans with Disabilities" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "h", some 21⟩, rules := [{ kind := .permission, who := "MPO", what := "group non-scale projects by function, work, or area", refs := [⟨UsLaw.Cfr.T23.«s771.117», "c", some 6⟩, ⟨UsLaw.Cfr.T23.«s771.117», "d", some 43⟩], quote := "may be grouped by function, work" },
-        { kind := .permission, who := "MPO", what := "group non-regionally significant title 23 chapter 2 projects", quote := "may be grouped in one line" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "i", some 22⟩, rules := [{ kind := .duty, who := "MPO", what := "ensure each included project conforms to metropolitan transportation plan", quote := "Each project or project phase included" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "j", some 23⟩, rules := [{ kind := .duty, who := "MPO", what := "include financial plan demonstrating implementation feasibility in TIP", refs := [⟨UsLaw.Cfr.T23.«s450.314», "a", some 0⟩], quote := "TIP shall include a financial plan" },
-        { kind := .permission, who := "MPO", what := "include additional illustrative projects if extra resources appear", quote := "financial plan may include additional projects" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "k", some 24⟩, rules := [{ kind := .prohibition, who := "MPO", what := "include project unless full funding reasonably anticipated", quote := "TIP shall include a project, or" },
-        { kind := .duty, who := "MPO", what := "limit first 2 TIP years to committed funds", cond := ["in nonattainment and maintenance areas"], quote := "projects included in the first 2" },
-        { kind := .duty, who := "MPO", what := "give priority to eligible SIP TCMs", cond := ["in nonattainment and maintenance areas"], quote := "TIP shall give priority to eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "l", some 25⟩, rules := [{ kind := .duty, who := "FHWA and FTA", what := "maintain fiscal constraint determination when revenue is removed", quote := "FHWA and the FTA will not" },
-        { kind := .prohibition, who := "FHWA and FTA", what := "act on updated/amended TIP not reflecting revenue changes", quote := "will not act on an updated" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "m", some 26⟩, rules := [{ kind := .prohibition, who := "MPO", what := "use predetermined percentages/formulas distributing suballocated STP funds", exc := ["clearly shown based on planning considerations"], quote := "shall not be used unless they" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "n", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "n/1", some 28⟩, rules := [{ kind := .purpose, who := "MPO", what := "identify criteria and process for prioritizing plan elements", quote := "Identify the criteria and process for" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "n/2", some 29⟩, rules := [{ kind := .purpose, who := "MPO", what := "list implemented major projects and significant delays", quote := "List major projects from the previous" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "n/3", some 30⟩, rules := [{ kind := .purpose, who := "MPO", what := "describe progress in implementing required TCMs", cond := ["nonattainment and maintenance areas"], quote := "In nonattainment and maintenance areas, describe" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "o", some 31⟩, rules := [{ kind := .effect, who := "conformity determination", what := "lapses at end of 12-month grace period", quote := "existing conformity determination will lapse" },
-        { kind := .permission, who := "MPO", what := "prepare interim TIP during conformity lapse", quote := "MPOs may prepare an interim TIP" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.326», "p", some 32⟩, rules := [{ kind := .permission, who := "implementing agency", what := "advance first 4 years project in place of another", refs := [⟨UsLaw.Cfr.T23.«s450.332», "", none⟩], quote := "may be advanced in place of" },
-        { kind := .permission, who := "MPO", what := "revise TIP at any time under agreed procedures", refs := [⟨UsLaw.Cfr.T23.«s450.316», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s450.330», "", none⟩], quote := "MPO may revise the TIP at" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s450_328 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.328»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.328», "a", some 0⟩, rules := [{ kind := .permission, who := "MPO", what := "revise TIP under agreed procedures", refs := [⟨UsLaw.Cfr.T23.«s450.316», "a", some 0⟩], quote := "An MPO may revise the TIP" },
-        { kind := .duty, who := "MPO, FHWA, and FTA", what := "make new conformity determination", cond := ["non-exempt project amendment or updated TIP"], quote := "must make a new conformity determination" },
-        { kind := .duty, who := "MPO", what := "make fiscal constraint changes by TIP amendment", quote := "must take place by amendment of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.328», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "include TIP without change in STIP", refs := [⟨UsLaw.Usc.T23.«s135», "", none⟩], quote := "State shall include the TIP without" },
-        { kind := .duty, who := "FHWA and FTA", what := "make conformity finding before STIP inclusion", cond := ["in nonattainment and maintenance areas"], quote := "must make a conformity finding on" },
-        { kind := .duty, who := "State", what := "provide copy of approved TIP to FHWA and FTA", quote := "copy of the approved TIP shall" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.328», "c", some 2⟩, rules := [{ kind := .duty, who := "State", what := "notify MPO and Federal land agencies upon STIP inclusion", quote := "State shall notify the MPO and" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s450_330 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.330»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.330», "a", some 0⟩, rules := [{ kind := .duty, who := "FHWA and FTA", what := "jointly find TIP consistent with metropolitan plan", refs := [⟨UsLaw.Usc.T23.«s134», "", none⟩, ⟨UsLaw.Usc.T49.«s5303», "", none⟩, ⟨UsLaw.Cfr.T23.«s450.336», "", none⟩], quote := "FHWA and the FTA shall jointly" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.330», "b", some 1⟩, rules := [{ kind := .duty, who := "MPO, FHWA, and FTA", what := "determine conformity of updated or amended TIP", cond := ["nonattainment and maintenance areas"], quote := "shall determine conformity of any updated" },
-        { kind := .duty, who := "State", what := "incorporate TIP without change into STIP after conformity", quote := "TIP shall be incorporated, without change" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.330», "c", some 2⟩, rules := [{ kind := .permission, who := "implementing agency", what := "advance projects from conforming TIP despite expired plan", cond := ["plan not updated on cycle"], refs := [⟨UsLaw.Cfr.T23.«s450.324», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s450.326», "a", some 0⟩], quote := "projects may only be advanced from" },
-        { kind := .prohibition, who := "MPO", what := "amend TIP until updated plan approved or conforming", cond := ["plan not updated on cycle"], quote := "MPO may not amend the TIP" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.330», "d", some 3⟩, rules := [{ kind := .power, who := "FHWA and FTA", what := "extend STIP approval period for extenuating circumstances", refs := [⟨UsLaw.Cfr.T23.«s450.220», "b", some 11⟩], quote := "will consider and take appropriate action" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.330», "e", some 4⟩, rules := [{ kind := .prohibition, who := "FHWA and FTA", what := "take Federal action on illustrative project | until: formally included in plan and TIP", quote := "no Federal action may be taken" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.330», "f", some 5⟩, rules := [{ kind := .power, who := "FHWA and FTA", what := "approve highway and transit operating assistance", exc := ["project or program in approved TIP"], quote := "may approve highway and transit operating" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s450_332 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.332»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.332», "a", some 0⟩, rules := [{ kind := .effect, who := "first year of TIP", what := "constitutes agreed to project list", refs := [⟨UsLaw.Usc.T23.«s134», "j", some 149⟩, ⟨UsLaw.Usc.T49.«s5303», "j", some 148⟩, ⟨UsLaw.Cfr.T23.«s450.326», "", none⟩], quote := "first year of the TIP will" },
-        { kind := .duty, who := "MPO, State, and transit operator", what := "develop revised agreed to list if requested", cond := ["appropriations drop or significant project shifting occurs"], quote := "shall jointly develop a revised “agreed" },
-        { kind := .duty, who := "State or transit operator", what := "follow selection procedures to advance later years projects", refs := [⟨UsLaw.Cfr.T23.«s450.332», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s450.332», "c", some 2⟩], quote := "specific project selection procedures stated in" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.332», "b", some 1⟩, rules := [{ kind := .power, who := "State and public transportation operator", what := "select projects from approved TIP", scope := "metropolitan areas not TMAs", quote := "State and/or the public transportation operator(s)" },
-        { kind := .procedure, who := "implementing agency", what := "select FLTP, FLAP, and tribal projects under statutory procedures", refs := [⟨UsLaw.Usc.T23.«s201», "", none⟩, ⟨UsLaw.Usc.T23.«s202», "", none⟩, ⟨UsLaw.Usc.T23.«s203», "", none⟩, ⟨UsLaw.Usc.T23.«s204», "", none⟩], quote := "shall be selected in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.332», "c", some 2⟩, rules := [{ kind := .power, who := "MPO", what := "select non-NHS title 23 and 49 projects", scope := "TMAs", quote := "MPO shall select all 23 U.S.C." },
-        { kind := .power, who := "State", what := "select projects on NHS in cooperation with MPO", scope := "TMAs", quote := "State shall select projects on the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.332», "d", some 3⟩, rules := [{ kind := .effect, who := "project excluded from STIP", what := "ineligible for title 23 or chapter 53 funds", refs := [⟨UsLaw.Cfr.T23.«s450.326», "e", some 4⟩, ⟨UsLaw.Cfr.T23.«s450.330», "f", some 5⟩], quote := "not eligible for funding with funds" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.332», "e", some 4⟩, rules := [{ kind := .duty, who := "implementing agency", what := "give priority to timely implementation of SIP TCMs", cond := ["nonattainment and maintenance areas"], quote := "priority shall be given to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s450_334 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.334»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.334», "a", some 0⟩, rules := [{ kind := .duty, who := "State, transit operator, and MPO", what := "develop annual listing of obligated projects", when := "within 90 days following program year", quote := "shall cooperatively develop a listing of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.334», "b", some 1⟩, rules := [{ kind := .duty, who := "State, transit operator, and MPO", what := "include specified TIP information and obligation amounts", refs := [⟨UsLaw.Cfr.T23.«s450.314», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s450.326», "g/1", some 14⟩, ⟨UsLaw.Cfr.T23.«s450.326», "g/4", some 17⟩], quote := "listing shall be prepared in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.334», "c", some 2⟩, rules := [{ kind := .duty, who := "State, transit operator, and MPO", what := "publish listing under TIP public participation criteria", quote := "listing shall be published or otherwise" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s450_336 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.336»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "a", some 0⟩, rules := [{ kind := .duty, who := "State and MPO", what := "certify planning process meets applicable requirements at least every 4 years", scope := "all MPAs", refs := [⟨UsLaw.Cfr.T23.«s450.336», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s450.336», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s450.336», "a/3", some 3⟩, ⟨UsLaw.Cfr.T23.«s450.336», "a/4", some 4⟩, ⟨UsLaw.Cfr.T23.«s450.336», "a/5", some 5⟩, ⟨UsLaw.Cfr.T23.«s450.336», "a/6", some 6⟩, ⟨UsLaw.Cfr.T23.«s450.336», "a/7", some 7⟩, ⟨UsLaw.Cfr.T23.«s450.336», "a/8", some 8⟩, ⟨UsLaw.Cfr.T23.«s450.336», "a/9", some 9⟩, ⟨UsLaw.Cfr.T23.«s450.336», "a/10", some 10⟩], quote := "State and the MPO shall certify" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "a/10", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "b", some 11⟩, rules := [{ kind := .duty, who := "FHWA and FTA", what := "jointly review and evaluate transportation planning process every 4 years", scope := "each TMA", refs := [⟨UsLaw.Cfr.T23.«s450.336», "b/1", some 12⟩], quote := "FHWA and the FTA jointly shall review" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "b/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "b/1/i", some 13⟩, rules := [{ kind := .power, who := "FHWA and FTA", what := "jointly certify transportation planning process", cond := ["process meets requirements", "MPO and Governor approved TIP"], refs := [⟨UsLaw.Cfr.T23.«s450.336», "b/1", some 12⟩], quote := "jointly certify the transportation planning process" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "b/1/ii", some 14⟩, rules := [{ kind := .power, who := "FHWA and FTA", what := "jointly certify planning process subject to corrective actions", cond := ["process substantially meets requirements", "MPO and Governor approved TIP"], refs := [⟨UsLaw.Cfr.T23.«s450.336», "b/1", some 12⟩], quote := "jointly certify the transportation planning process subject" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "b/1/iii", some 15⟩, rules := [{ kind := .power, who := "FHWA and FTA", what := "jointly certify planning process only for determined programs or projects", cond := ["process does not meet requirements"], refs := [⟨UsLaw.Cfr.T23.«s450.336», "b/1", some 12⟩], quote := "jointly certify the planning process" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "b/2", some 16⟩, rules := [{ kind := .power, who := "Secretary", what := "withhold up to 20 percent of MPA attributable funds", cond := ["FHWA and FTA do not certify planning process"], amt := "up to 20 percent", refs := [⟨UsLaw.Cfr.T23.«s450.336», "b/1/iii", some 15⟩], quote := "Secretary may withhold up to 20 percent" },
-        { kind := .duty, who := "Secretary", what := "restore withheld funds to MPA when planning process certified", exc := ["funds have lapsed"], refs := [⟨UsLaw.Cfr.T23.«s450.336», "b/2", some 16⟩], quote := "withheld funds shall be restored" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "b/3", some 17⟩, rules := [{ kind := .effect, who := "certification of TMA planning process", what := "remains in effect for 4 years", exc := ["new determination made sooner", "shorter term specified"], quote := "will remain in effect for 4 years" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "b/4", some 18⟩, rules := [{ kind := .duty, who := "FHWA and FTA", what := "provide public involvement opportunities and consider public input received", scope := "certification review", quote := "shall provide opportunities for public involvement" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.336», "b/5", some 19⟩, rules := [{ kind := .duty, who := "FHWA and FTA", what := "notify MPOs, States, and public transportation operators of actions", refs := [⟨UsLaw.Cfr.T23.«s450.336», "b/1", some 12⟩, ⟨UsLaw.Cfr.T23.«s450.336», "b/2", some 16⟩], quote := "shall notify the MPO(s), the State(s)" },
-        { kind := .duty, who := "FHWA and FTA", what := "update certification status of TMA upon satisfactory completed corrective actions", quote := "will update the certification status of the TMA" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s450_338 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.338»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.338», "", none⟩, rules := [{ kind := .exemption, who := "decision by Secretary concerning plan or TIP", what := "not considered Federal action subject to NEPA review", refs := [⟨UsLaw.Usc.T42.«s4321», "", none⟩], quote := "shall not be considered to be a Federal action" }] }],
-    worded := [none] }
-
-noncomputable def c_s450_340 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s450.340»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s450.340», "a", some 0⟩, rules := [{ kind := .prohibition, who := "MPO", what := "adopt metropolitan transportation plan not developed under this part", when := "on or after May 27, 2018", quote := "may not adopt a metropolitan transportation plan" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.340», "b", some 1⟩, rules := [{ kind := .power, who := "FHWA and FTA", what := "only determine conformity of or approve TIP developed under this part", when := "on or after May 27, 2018", quote := "may only determine the conformity" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.340», "c", some 2⟩, rules := [{ kind := .duty, who := "FHWA and FTA", what := "act on updated or amended TIP developed under this part", cond := ["underlying planning process consistent with MAP-21"], when := "on and after May 27, 2018", quote := "will take action (i.e., conformity determinations" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.340», "d", some 3⟩, rules := [{ kind := .permission, who := "MPO", what := "make administrative modification to conforming TIP", when := "on or after May 27, 2018", quote := "may make an administrative modification" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.340», "e", some 4⟩, rules := [{ kind := .power, who := "FHWA and FTA", what := "only determine conformity of or approve TIP meeting performance requirements", when := "2 years from effective date of performance rule", refs := [⟨UsLaw.Usc.T23.«s150», "c", some 9⟩, ⟨UsLaw.Usc.T49.«s5326», "", none⟩, ⟨UsLaw.Usc.T49.«s5329», "", none⟩], quote := "will only determine the conformity of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.340», "f", some 5⟩, rules := [{ kind := .power, who := "MPO", what := "only adopt metropolitan transportation plan developed under performance requirements", when := "2 years on or after effective date of rule", refs := [⟨UsLaw.Usc.T23.«s150», "c", some 9⟩, ⟨UsLaw.Usc.T49.«s5326», "", none⟩, ⟨UsLaw.Usc.T49.«s5329», "", none⟩], quote := "may only adopt a metropolitan transportation plan" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s450.340», "g", some 6⟩, rules := [{ kind := .duty, who := "newly designated TMA", what := "implement congestion management process within 18 months of designation", refs := [⟨UsLaw.Cfr.T23.«s450.322», "", none⟩], quote := "shall implement the congestion management process" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s460_1 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s460.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s460.1», "", none⟩, rules := [{ kind := .purpose, who := "FHWA", what := "prescribe policies and procedures for public road mileage", refs := [⟨UsLaw.Usc.T23.«s402», "c", some 57⟩], quote := "purpose of this part is to" }] }],
-    worded := [none] }
-
-noncomputable def c_s460_2 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s460.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s460.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s460.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Public road", what := "road maintained by public authority and open to public travel", quote := "Public road means any road under" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s460.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Public authority", what := "government entity with authority over highway facilities", quote := "Public authority means a Federal, State, county" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s460.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Open to public travel", what := "road section available and passable without restrictive gates", quote := "Open to public travel means that the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s460.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Maintenance", what := "preservation of the entire highway and traffic control devices", quote := "Maintenance means the preservation of the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s460.2», "e", some 4⟩, rules := [{ kind := .definition, who := "State", what := "50 States, DC, territories, and Interior for Indian reservations", refs := [⟨UsLaw.Usc.T23.«s402», "", none⟩], quote := "State means any one of the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s460_3 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s460.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s460.3», "a", some 0⟩, rules := [{ kind := .effect, who := "Governor of the State", what := "certify public road mileage as of end of preceding calendar year", refs := [⟨UsLaw.Usc.T23.«s402», "c", some 57⟩], quote := "Public road mileage shall be determined as" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s460.3», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "annually submit public road mileage certification to Division Administrator", when := "by date specified by Division Administrator", quote := "Each State must annually submit a" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s460.3», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "submit certification of Indian reservation public road mileage", when := "by June 1 of each year", quote := "The Secretary of the Interior or his" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s460.3», "d/1", some 4⟩, rules := [{ kind := .power, who := "Federal Highway Administrator", what := "make final determination of public road mileage for apportionment", refs := [⟨UsLaw.Usc.T23.«s402», "c", some 57⟩], quote := "He will make a final determination" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s460.3», "d/2", some 5⟩, rules := [{ kind := .power, who := "Federal Highway Administrator", what := "determine State's public road mileage if State fails to submit", cond := ["State fails to submit a certification"], amt := "at most 90 percent of most recent mileage", refs := [⟨UsLaw.Usc.T23.«s402», "c", some 57⟩], quote := "Administrator may make a determination of" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5] }
-
-noncomputable def c_s470_101 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s470.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s470.101», "", none⟩, rules := [{ kind := .purpose, who := "FHWA", what := "set policies for Federal-aid highway identification and classification", quote := "This part sets forth policies and" }] }],
-    worded := [none] }
-
-noncomputable def c_s470_103 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s470.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s470.103», "", none⟩, rules := [{ kind := .definition, who := "Consultation", what := "one party confers with another and considers its views", quote := "Consultation means that one party confers" },
-        { kind := .definition, who := "Cooperation", what := "parties work together to achieve a common goal", quote := "Cooperation means that the parties involved" },
-        { kind := .definition, who := "Coordination", what := "comparing plans and programs and adjusting to achieve consistency", quote := "Coordination means the comparison of the" },
-        { kind := .definition, who := "Federal-aid highway systems", what := "National Highway System and Interstate System", quote := "Federal-aid highway systems means the National" },
-        { kind := .definition, who := "Federal-aid highways", what := "highways on Federal-aid systems and roads not local or minor", quote := "Federal-aid highways means highways on the" },
-        { kind := .definition, who := "Governor", what := "chief executive of State, including Mayor of District of Columbia", quote := "Governor means the chief executive of" },
-        { kind := .definition, who := "Metropolitan planning organization (MPO)", what := "forum for cooperative transportation decisionmaking in planning area", refs := [⟨UsLaw.Usc.T23.«s134», "", none⟩], quote := "Metropolitan planning organization (MPO) means the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.103», "1", some 0⟩, rules := [{ kind := .definition, who := "Responsible local officials", what := "principal elected officials of local governments acting through MPO", scope := "In urbanized areas", quote := "principal elected officials of general purpose" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.103», "2", some 1⟩, rules := [{ kind := .definition, who := "Responsible local officials", what := "principal elected officials of general purpose local governments", scope := "In rural areas and nonurbanized urban areas", quote := "principal elected officials of general purpose local governments. State means" },
-        { kind := .definition, who := "State", what := "50 States, DC, PR, or territories for highway functional classification", quote := "State means any one of the fifty" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s470_105 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s470.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s470.105», "a", some 0⟩, rules := [{ kind := .permission, who := "State transportation agency", what := "designate routes on Federal-aid highway systems in rural and urban areas", quote := "Routes on the Federal-aid highway systems" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.105», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State transportation agency", what := "develop and update statewide highway functional classification", quote := "State transportation agency shall have the" },
-        { kind := .duty, who := "State transportation agency", what := "cooperate with local officials or Federal agency in developing classification", quote := "The State shall cooperate with responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.105», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State transportation agency", what := "map and submit functional classification results to FHWA for approval", quote := "results of the functional classification shall" },
-        { kind := .effect, who := "functional classification results", what := "serve as official record and basis for NHS designation", cond := ["approved by FHWA"], quote := "when approved shall serve as the" }] }],
-    worded := [some 0, some 2, some 3] }
-
-noncomputable def c_s470_107 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s470.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s470.107», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Interstate System", what := "consist of designated routes connecting metropolitan areas and border points", refs := [⟨UsLaw.Usc.T23.«s109», "h", some 26⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.107», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Interstate System", what := "portion designated under cited provision not exceed 43,000 miles", amt := "at most 43,000 miles", refs := [⟨UsLaw.Usc.T23.«s103», "c/4", some 39⟩], quote := "designated under 23 U.S.C. 103(c)(1)(D)(2) shall not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.107», "b/1", some 4⟩, rules := [{ kind := .effect, who := "National Highway System", what := "consist of interconnected arterials and highways serving major destinations", quote := "National Highway System shall consist of" },
-        { kind := .effect, who := "Interstate System routes", what := "constitute part of the National Highway System", quote := "All routes on the Interstate System" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.107», "b/2", some 5⟩, rules := [{ kind := .effect, who := "National Highway System", what := "not exceed 286,983 kilometers (178,250 miles)", amt := "at most 286,983 kilometers", quote := "National Highway System shall not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.107», "b/3", some 6⟩, rules := [{ kind := .effect, who := "National Highway System", what := "include STRAHNET and highway connectors to major military installations", quote := "National Highway System shall include the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.107», "b/4", some 7⟩, rules := [{ kind := .effect, who := "National Highway System", what := "include all high priority corridors in ISTEA section 1105(c)", quote := "National Highway System shall include all" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s470_109 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s470.109»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s470.109», "a", some 0⟩, rules := [{ kind := .duty, who := "State transportation agency", what := "propose official actions regarding Federal-aid highway systems to FHWA", quote := "State transportation agency, in consultation with" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.109», "b", some 1⟩, rules := [{ kind := .duty, who := "State transportation agencies", what := "propose Federal-aid highway routes by coordinated action for State-line connections", cond := ["routes involve State-line connections"], quote := "shall be proposed by coordinated action" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.109», "c", some 2⟩, rules := [{ kind := .duty, who := "State", what := "designate Federal-aid highway routes in accordance with required planning process", refs := [⟨UsLaw.Usc.T23.«s135», "", none⟩, ⟨UsLaw.Usc.T23.«s134», "a", some 0⟩], quote := "designation of routes on the Federal-aid" },
-        { kind := .duty, who := "State", what := "cooperate with local and regional officials", refs := [⟨UsLaw.Usc.T23.«s134», "", none⟩], quote := "State shall cooperate with local and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.109», "d", some 3⟩, rules := [{ kind := .duty, who := "State transportation agency", what := "coordinate Federal-aid highway route designation with appropriate Federal agency", scope := "In areas under Federal jurisdiction", quote := "shall be coordinated with the appropriate" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1225.8», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "withhold 2 percent of designated highway apportionments", cond := ["State lacks conforming 0.08 BAC law"], when := "beginning in FY 2004", amt := "2 percent", refs := [⟨UsLaw.Usc.T23.«s104», "b/1", some 13⟩, ⟨UsLaw.Usc.T23.«s104», "b/3", some 15⟩, ⟨UsLaw.Usc.T23.«s104», "b/4", some 16⟩, ⟨UsLaw.Usc.T23.«s163», "", none⟩, ⟨UsLaw.Cfr.T23.«s1225.4», "", none⟩], quote := "Secretary shall withhold 2 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1225.8», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "withhold 4 percent of designated highway apportionments", cond := ["State lacks conforming 0.08 BAC law"], when := "in FY 2005", amt := "4 percent", refs := [⟨UsLaw.Usc.T23.«s104», "b/1", some 13⟩, ⟨UsLaw.Usc.T23.«s104», "b/3", some 15⟩, ⟨UsLaw.Usc.T23.«s104», "b/4", some 16⟩, ⟨UsLaw.Usc.T23.«s163», "", none⟩, ⟨UsLaw.Cfr.T23.«s1225.4», "", none⟩], quote := "Secretary shall withhold 4 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1225.8», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "withhold 6 percent of designated highway apportionments", cond := ["State lacks conforming 0.08 BAC law"], when := "in FY 2006", amt := "6 percent", refs := [⟨UsLaw.Usc.T23.«s104», "b/1", some 13⟩, ⟨UsLaw.Usc.T23.«s104», "b/3", some 15⟩, ⟨UsLaw.Usc.T23.«s104», "b/4", some 16⟩, ⟨UsLaw.Usc.T23.«s163», "", none⟩, ⟨UsLaw.Cfr.T23.«s1225.4», "", none⟩], quote := "Secretary shall withhold 6 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1225.8», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "withhold 8 percent of designated highway apportionments", cond := ["State lacks conforming 0.08 BAC law"], when := "in FY 2007 and each FY thereafter", amt := "8 percent", refs := [⟨UsLaw.Usc.T23.«s104», "b/1", some 13⟩, ⟨UsLaw.Usc.T23.«s104», "b/3", some 15⟩, ⟨UsLaw.Usc.T23.«s104», "b/4", some 16⟩, ⟨UsLaw.Usc.T23.«s163», "", none⟩, ⟨UsLaw.Cfr.T23.«s1225.4», "", none⟩], quote := "Secretary shall withhold 8 percent of" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s470_111 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s470.111»,
+noncomputable def c_s1225_9 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1225.9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s470.111», "a", some 0⟩, rules := [{ kind := .procedure, who := "proponent", what := "include route description and justification statement", scope := "Interstate System proposals", quote := "Proposals for system actions on" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.111», "b", some 1⟩, rules := [{ kind := .procedure, who := "proponent", what := "consider criteria in appendix A of this subpart", scope := "proposals under 23 U.S.C. 103(c)(4)(A) or (B)", refs := [⟨UsLaw.Cfr.T23.«p470/app-Appendix-A-to-Subpart-A-of-Part-470», "", none⟩], quote := "shall consider the criteria contained in appendix A" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.111», "c", some 2⟩, rules := [{ kind := .duty, who := "proponent", what := "construct to Interstate standards and connect to Interstate", scope := "routes proposed under section 332(a)(2)", refs := [⟨UsLaw.Cfr.T23.«p470/app-Appendix-B-to-Subpart-A-of-Part-470», "", none⟩], quote := "shall be constructed to Interstate standards" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.111», "d", some 3⟩, rules := [{ kind := .procedure, who := "State transportation agency", what := "submit proposals for Interstate route numbering to AASHTO", quote := "shall be submitted by the State transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.111», "e", some 4⟩, rules := [{ kind := .permission, who := "State transportation agency", what := "follow criteria in appendix C of this subpart", scope := "signing future Interstate corridors", refs := [⟨UsLaw.Cfr.T23.«p470/app-Appendix-C-to-Subpart-A-of-Part-470», "", none⟩], quote := "can follow the criteria contained in appendix C" },
-        { kind := .prohibition, who := "United States, State, or political subdivision", what := "refer to, sign, or mark highway as Interstate", exc := ["constructed to standards and designated as Interstate"], quote := "No law, rule, regulation, map, document" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1225.9», "", none⟩, rules := [{ kind := .effect, who := "State apportionment", what := "be increased by amount of reduction upon compliance within 4 years", cond := ["State complies within 4 years of reduction"], refs := [⟨UsLaw.Usc.T23.«s163», "", none⟩, ⟨UsLaw.Cfr.T23.«s1225.4», "", none⟩, ⟨UsLaw.Cfr.T23.«s1225.8», "", none⟩], quote := "apportionment for such State shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s1235_1 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1235.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.1», "", none⟩, rules := [{ kind := .purpose, who := "part 1235", what := "provide guidelines to States for uniform handicapped parking system", quote := "purpose of this part is to" }] }],
+    worded := [none] }
+
+noncomputable def c_s1235_2 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1235.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "a", some 0⟩, rules := [{ kind := .definition, who := "International Symbol of Access", what := "symbol adopted by Rehabilitation International in 1969", quote := "symbol adopted by Rehabilitation International in" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Persons with disabilities which limit or impair the ability to walk", what := "persons meeting physician-determined walking limitations in paragraphs (b)(1) through (b)(6)", quote := "persons who, as determined by a" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "c", some 8⟩, rules := [{ kind := .definition, who := "Special license plate", what := "license plate displaying International Symbol of Access per contrasting/size standards", quote := "license plate that displays the International" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "d", some 11⟩, rules := [{ kind := .definition, who := "Removable windshield placard", what := "two-sided hanger placard with symbol, ID number, expiration date, issuing seal", quote := "two-sided, hanger-style placard which includes" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "d/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "d/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "d/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "d/4", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "e", some 16⟩, rules := [{ kind := .definition, who := "Temporary removable windshield placard", what := "two-sided hanger placard with symbol on red shield, ID, expiration, seal", quote := "two-sided, hanger-style placard which includes" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "e/1", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "e/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "e/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.2», "e/4", some 20⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s1235_3 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1235.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.3», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "issue special license plates upon application with physician certification", refs := [⟨UsLaw.Cfr.T23.«s1235.2», "b", some 1⟩], quote := "each State shall issue special license" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.3», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "issue special license plates to organization primarily transporting qualifying disabled persons", refs := [⟨UsLaw.Cfr.T23.«s1235.2», "b", some 1⟩], quote := "each State shall issue special license" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.3», "c", some 2⟩, rules := [{ kind := .prohibition, who := "State", what := "charge special license plate fee exceeding similar plate for same class", quote := "fee for the issuance of a" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1235_4 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1235.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.4», "a", some 0⟩, rules := [{ kind := .duty, who := "State system", what := "provide issuance, periodic renewal, and upon request one additional placard", quote := "State system shall provide for the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.4», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "accompany initial application with licensed physician certification", refs := [⟨UsLaw.Cfr.T23.«s1235.2», "b", some 1⟩], quote := "initial application shall be accompanied by" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.4», "c", some 2⟩, rules := [{ kind := .duty, who := "vehicle user", what := "display removable windshield placard hanging from rearview mirror or on dashboard", quote := "State system shall require that the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1235_5 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1235.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.5», "a", some 0⟩, rules := [{ kind := .duty, who := "State system", what := "provide for issuing temporary removable windshield placard", refs := [⟨UsLaw.Cfr.T23.«s1235.2», "b", some 1⟩], quote := "provide for the issuance of a temporary" },
+        { kind := .duty, who := "State system", what := "require issuing authority to issue one additional temporary placard", when := "upon request", quote := "require that the issuing authority issue" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.5», "b", some 1⟩, rules := [{ kind := .duty, who := "State system", what := "require physician certification that applicant meets disability definition", refs := [⟨UsLaw.Cfr.T23.«s1235.2», "b", some 1⟩], quote := "require that the application shall be accompanied" },
+        { kind := .duty, who := "State system", what := "require physician certification include disability period up to six months", amt := "at most 6 months", quote := "certification shall also include the period" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.5», "c", some 2⟩, rules := [{ kind := .duty, who := "State system", what := "require hanging temporary placard from rearview mirror when reserved space used", exc := ["no rearview mirror"], quote := "require that the temporary removable windshield" },
+        { kind := .duty, who := "State system", what := "require temporary placard display on dashboard", cond := ["there is no rearview mirror"], quote := "placard shall be displayed on the dashboard" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.5», "d", some 3⟩, rules := [{ kind := .duty, who := "State system", what := "require temporary placard validity equal certified period up to six months", amt := "at most 6 months", quote := "valid for a period of time" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1235_6 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1235.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.6», "", none⟩, rules := [{ kind := .effect, who := "special license plates and removable windshield placards", what := "identify vehicles permitted in reserved parking spaces", quote := "shall be the only recognized means" }] }],
+    worded := [none] }
+
+noncomputable def c_s1235_7 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1235.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Each State", what := "establish reserved parking standards ensuring accessibility and usability", refs := [⟨UsLaw.Cfr.T23.«s1235.7», "a", some 0⟩], quote := "Ensure that parking spaces are accessible" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Each State", what := "establish reserved parking standards ensuring user safety and accessible routes", refs := [⟨UsLaw.Cfr.T23.«s1235.7», "a", some 0⟩], quote := "Ensure the safety of persons with" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.7», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Each State", what := "establish uniform sign standards complying with MUTCD", refs := [⟨UsLaw.Cfr.T23.«s1235.7», "a", some 0⟩], quote := "Ensure uniform sign standards which comply" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.7», "b", some 4⟩, rules := [{ kind := .duty, who := "State", what := "meet Uniform Federal Accessibility Standards for federally funded reserved parking", quote := "must meet the Uniform Federal Accessibility Standards" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s470_113 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s470.113»,
+noncomputable def c_s1235_8 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1235.8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s470.113», "a", some 0⟩, rules := [{ kind := .procedure, who := "proponent", what := "include route description, justification, and coordination statements", scope := "National Highway System proposals", quote := "include a route description, a statement" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.113», "b", some 1⟩, rules := [{ kind := .procedure, who := "proponent", what := "enhance national transportation characteristics and follow criteria", refs := [⟨UsLaw.Cfr.T23.«s470.107», "", none⟩, ⟨UsLaw.Cfr.T23.«p470/app-Appendix-D-to-Subpart-A-of-Part-470», "", none⟩], quote := "Proposed modifications to the National Highway System" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s470_115 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s470.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s470.115», "a", some 0⟩, rules := [{ kind := .power, who := "Federal Highway Administrator", what := "approve Federal-aid highway system actions", scope := "Interstate System and National Highway System", quote := "Administrator will approve Federal-aid highway system" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s470.115», "b", some 1⟩, rules := [{ kind := .power, who := "Federal Highway Administrator", what := "approve functional classification actions", quote := "Administrator will approve functional classification actions" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s490_101 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.101», "", none⟩, rules := [{ kind := .definition, who := "American Community Survey (ACS)", what := "national level ongoing survey from the Census Bureau", quote := "American Community Survey (ACS) is a national" },
-        { kind := .definition, who := "Attainment area", what := "area defined in 23 CFR 450.104", refs := [⟨UsLaw.Cfr.T23.«s450.104», "", none⟩], quote := "Attainment area as used in this part" },
-        { kind := .definition, who := "Bridge", what := "bridge defined in 23 CFR 650.305", refs := [⟨UsLaw.Cfr.T23.«s650.305», "", none⟩], quote := "Bridge as used in this part is defined" },
-        { kind := .definition, who := "Criteria pollutant", what := "pollutant for which there is established a NAAQS", refs := [⟨UsLaw.Cfr.T40.«s93.102», "b/1", some 7⟩], quote := "Criteria pollutant is any pollutant for which" },
-        { kind := .definition, who := "Full extent", what := "continuous collection and evaluation of pavement condition data", quote := "Full extent means continuous collection and evaluation" },
-        { kind := .definition, who := "Highway Performance Monitoring System (HPMS)", what := "national level highway information system including condition and performance", quote := "Highway Performance Monitoring System (HPMS) is a" },
-        { kind := .definition, who := "Mainline highways", what := "through travel lanes of any highway, excluding ramps and shoulders", quote := "Mainline highways means the through travel lanes" },
-        { kind := .definition, who := "Maintenance area", what := "area defined in 23 CFR 450.104, excluding ended periods", refs := [⟨UsLaw.Cfr.T23.«s450.104», "", none⟩], quote := "Maintenance area as used in this part" },
-        { kind := .definition, who := "Measure", what := "expression based on metric used to establish and assess targets", quote := "Measure means an expression based on a metric" },
-        { kind := .definition, who := "Metric", what := "quantifiable indicator of performance or condition", quote := "Metric means a quantifiable indicator of performance" },
-        { kind := .definition, who := "Metropolitan Planning Organization (MPO)", what := "entity defined in 23 CFR 450.104", refs := [⟨UsLaw.Cfr.T23.«s450.104», "", none⟩], quote := "Metropolitan Planning Organization (MPO) as used" },
-        { kind := .definition, who := "Metropolitan Planning Area", what := "area defined in 23 CFR 450.104", refs := [⟨UsLaw.Cfr.T23.«s450.104», "", none⟩], quote := "Metropolitan Planning Area as used in this" },
-        { kind := .definition, who := "National Ambient Air Quality Standards (NAAQS)", what := "standards defined in 23 CFR 450.104", refs := [⟨UsLaw.Cfr.T23.«s450.104», "", none⟩], quote := "National Ambient Air Quality Standards (NAAQS) as" },
-        { kind := .definition, who := "National Bridge Inventory (NBI)", what := "FHWA database containing bridge information and inspection data", quote := "National Bridge Inventory (NBI) is an FHWA" },
-        { kind := .definition, who := "National Performance Management Research Data Set (NPMRDS)", what := "data set derived from probe data with average travel times", quote := "National Performance Management Research Data Set (NPMRDS)" },
-        { kind := .definition, who := "Nonattainment area", what := "area defined in 23 CFR 450.104", refs := [⟨UsLaw.Cfr.T23.«s450.104», "", none⟩], quote := "Nonattainment area as used in this part" },
-        { kind := .definition, who := "Non-SOV travel", what := "any travel mode other than driving alone in motorized vehicle", quote := "Non-SOV travel is defined as any travel" },
-        { kind := .definition, who := "Non-urbanized area", what := "single geographic area comprising State areas not urbanized areas", refs := [⟨UsLaw.Usc.T23.«s101», "a/34", some 61⟩], quote := "Non-urbanized area means a single geographic" },
-        { kind := .definition, who := "Performance period", what := "determined 4-year time period during which condition/performance is evaluated", refs := [⟨UsLaw.Cfr.T23.«s490.105», "", none⟩], quote := "Performance period means a determined time period" },
-        { kind := .definition, who := "Reporting segment", what := "roadway length defined for metric calculation and reporting", quote := "Reporting segment means the length of roadway" },
-        { kind := .definition, who := "Target", what := "quantifiable level of performance or condition expressed as value", quote := "Target means a quantifiable level of performance" },
-        { kind := .definition, who := "Transportation Management Area (TMA)", what := "area defined in 23 CFR 450.104", refs := [⟨UsLaw.Cfr.T23.«s450.104», "", none⟩], quote := "Transportation Management Area (TMA) as used" },
-        { kind := .definition, who := "Travel time data set", what := "either the NPMRDS or approved equivalent data set", quote := "Travel time data set means either the" },
-        { kind := .definition, who := "Travel time reliability", what := "consistency or dependability of travel times", quote := "Travel time reliability means the consistency or" },
-        { kind := .definition, who := "Travel time segment", what := "contiguous stretch of NHS for which average travel times summarized", quote := "Travel time segment means a contiguous stretch" },
-        { kind := .definition, who := "Truck freight bottleneck", what := "roadway segment identified with constraints impacting freight mobility", refs := [⟨UsLaw.Cfr.T23.«s490.613», "", none⟩], quote := "Truck freight bottleneck, as used in this" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1235.8», "", none⟩, rules := [{ kind := .duty, who := "State system", what := "recognize placards and special plates issued by other jurisdictions", quote := "recognize removable windshield placards, temporary removable" }] }],
     worded := [none] }
 
-noncomputable def c_s490_103 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.103»,
+noncomputable def c_s1240_1 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1240.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "data requirements apply to measures in subparts C through H", exc := ["noted in paragraphs (b) through (g)"], quote := "data requirements in this section apply" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "b", some 9⟩, rules := [{ kind := .duty, who := "State DOTs", what := "submit urbanized area data per the HPMS Field Manual", refs := [⟨UsLaw.Cfr.T23.«s490.105», "e", some 23⟩, ⟨UsLaw.Cfr.T23.«s490.707», "", none⟩, ⟨UsLaw.Usc.T23.«s101», "a/34", some 61⟩], quote := "State DOTs shall submit urbanized area" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "c", some 10⟩, rules := [{ kind := .duty, who := "State DOTs", what := "use nonattainment and maintenance boundaries based on EPA designations", quote := "State DOTs shall use the nonattainment" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "d", some 11⟩, rules := [{ kind := .duty, who := "State DOTs", what := "document and submit extent of NHS per HPMS Field Manual", quote := "State DOTs shall document and submit" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e", some 12⟩, rules := [{ kind := .duty, who := "State DOT", what := "establish single travel time data set with applicable MPOs", quote := "State DOT shall establish, in coordination" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/1", some 13⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "use same equivalent data source for a calendar year", quote := "State DOTs and MPOs shall use" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/2", some 14⟩, rules := [{ kind := .procedure, who := "State DOT", what := "request FHWA approval for equivalent data source by October 1st", quote := "State DOT shall request FHWA approval" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/3", some 15⟩, rules := [{ kind := .duty, who := "State DOT", what := "make equivalent data source available to FHWA on request", quote := "State DOT shall make the equivalent" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/4", some 16⟩, rules := [{ kind := .duty, who := "State DOT", what := "maintain and use documented data quality plan", quote := "State DOT shall maintain and use" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/5", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/5/i", some 18⟩, rules := [{ kind := .duty, who := "State DOT and all MPOs", what := "use equivalent data source referenced by HPMS location standards", cond := ["approved by FHWA"], refs := [⟨UsLaw.Cfr.T23.«s490.103», "e/5", some 17⟩], quote := "Be used by both the State" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/5/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/5/ii/A", some 20⟩, rules := [{ kind := .effect, who := "equivalent data source", what := "include contiguous segments covering full NHS mainline highways", cond := ["approved by FHWA"], refs := [⟨UsLaw.Cfr.T23.«s490.103», "e/5", some 17⟩, ⟨UsLaw.Usc.T23.«s103», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/5/ii/B", some 21⟩, rules := [{ kind := .effect, who := "equivalent data source", what := "include average travel times matching NPMRDS interval count and locations", cond := ["approved by FHWA"], refs := [⟨UsLaw.Cfr.T23.«s490.103», "e/5", some 17⟩], quote := "Average travel times for at least" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/5/iii", some 22⟩, rules := [{ kind := .duty, who := "State DOT", what := "populate equivalent data source with observed measured vehicle travel times", cond := ["approved by FHWA"], refs := [⟨UsLaw.Cfr.T23.«s490.103», "e/5", some 17⟩], quote := "Be populated with observed measured vehicle" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/5/iv", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/5/iv/A", some 24⟩, rules := [{ kind := .effect, who := "equivalent data source", what := "include 15-minute average travel times for all NHS traffic", cond := ["approved by FHWA"], refs := [⟨UsLaw.Cfr.T23.«s490.103», "e/5", some 17⟩], quote := "All traffic on each segment" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/5/iv/B", some 25⟩, rules := [{ kind := .effect, who := "equivalent data source", what := "include 24-hour 15-minute average travel times for freight traffic", cond := ["approved by FHWA"], refs := [⟨UsLaw.Cfr.T23.«s490.103», "e/5", some 17⟩], quote := "Freight vehicle traffic on each segment" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/5/v", some 26⟩, rules := [{ kind := .effect, who := "equivalent data source", what := "include recording of time and date of each record", cond := ["approved by FHWA"], refs := [⟨UsLaw.Cfr.T23.«s490.103», "e/5", some 17⟩], quote := "Include, for each segment, a recording" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/5/vi", some 27⟩, rules := [{ kind := .effect, who := "equivalent data source", what := "include location, length, and begin and end points", cond := ["approved by FHWA"], refs := [⟨UsLaw.Cfr.T23.«s490.103», "e/5", some 17⟩], quote := "Include the location (route, functional class" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "e/5/vii", some 28⟩, rules := [{ kind := .effect, who := "equivalent data source", what := "be available within 60 days of measurement", cond := ["approved by FHWA"], refs := [⟨UsLaw.Cfr.T23.«s490.103», "e/5", some 17⟩], quote := "Be available within 60 days" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "f", some 29⟩, rules := [{ kind := .duty, who := "State DOTs", what := "define single set of reporting segments with MPOs", refs := [⟨UsLaw.Cfr.T23.«s490.507», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.607», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.707», "", none⟩], quote := "State DOTs, in coordination with MPOs" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "f/1", some 30⟩, rules := [{ kind := .effect, who := "reporting segments", what := "comprise one or more contiguous Travel Time Segments same direction", quote := "Reporting segments shall be comprised of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "f/2", some 31⟩, rules := [{ kind := .effect, who := "reporting segments", what := "not exceed 1 mile urban or 10 miles non-urban", exc := ["individual Travel Time Segment is longer"], quote := "Reporting segments shall not exceed 1" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "f/3", some 32⟩, rules := [{ kind := .effect, who := "reporting segments", what := "be contiguous and cover full extent of directional mainline highways", quote := "All reporting segments collectively shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "f/4", some 33⟩, rules := [{ kind := .duty, who := "State DOT and MPOs", what := "document coordination and agreement on data set and segments", quote := "State DOT and applicable MPOs shall" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.103», "g", some 34⟩, rules := [{ kind := .permission, who := "State DOTs", what := "report posted speed limits for full NHS extent via HPMS", quote := "State DOTs are encouraged to report" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s490_105 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOTs", what := "establish performance targets for paragraph (c) measures", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.105», "d", some 11⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e", some 23⟩], quote := "State DOTs shall establish performance targets" },
-        { kind := .duty, who := "MPOs", what := "establish performance targets for paragraph (c) measures", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.105», "d", some 11⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f", some 67⟩], quote := "The MPOs shall establish performance targets" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "b", some 1⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "establish performance targets for HSIP measures", refs := [⟨UsLaw.Cfr.T23.«s490.209», "", none⟩], quote := "State DOTs and MPOs shall establish performance targets" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "c/1", some 3⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "establish targets for Interstate pavement condition", refs := [⟨UsLaw.Cfr.T23.«s490.307», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.307», "a/2", some 2⟩], quote := "490.307(a)(1) and (2) for the condition" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "c/2", some 4⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "establish targets for non-Interstate NHS pavement condition", refs := [⟨UsLaw.Cfr.T23.«s490.307», "a/3", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.307», "a/4", some 4⟩], quote := "490.307(a)(3) and (4) for the condition" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "c/3", some 5⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "establish targets for NHS bridge condition", refs := [⟨UsLaw.Cfr.T23.«s490.407», "c/1", some 6⟩, ⟨UsLaw.Cfr.T23.«s490.407», "c/2", some 7⟩], quote := "490.407(c)(1) and (2) for the condition" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "c/4", some 6⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "establish targets for NHS Travel Time Reliability", refs := [⟨UsLaw.Cfr.T23.«s490.507», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.507», "a/2", some 2⟩], quote := "490.507(a)(1) and (2) for the NHS" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "c/6", some 8⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "establish targets for Interstate freight movement", refs := [⟨UsLaw.Cfr.T23.«s490.607», "", none⟩], quote := "490.607 for the freight movement" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "c/7", some 9⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "establish targets for traffic congestion", refs := [⟨UsLaw.Cfr.T23.«s490.707», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s490.707», "b", some 1⟩], quote := "490.707(a) and (b) for traffic congestion" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "c/8", some 10⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "establish targets for on-road mobile source emissions", refs := [⟨UsLaw.Cfr.T23.«s490.807», "", none⟩], quote := "490.807 for on-road mobile source emissions" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "d", some 11⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "ensure targets represent applicable transportation network or area", refs := [⟨UsLaw.Cfr.T23.«s490.105», "d/1", some 12⟩, ⟨UsLaw.Cfr.T23.«s490.105», "d/2", some 20⟩], quote := "Targets established by State DOTs and MPOs shall" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "d/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "d/1/i", some 13⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "establish statewide and metropolitan targets for Interstate pavement", refs := [⟨UsLaw.Cfr.T23.«s490.303», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.307», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.307», "a/2", some 2⟩], quote := "490.303 for the condition of pavements" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "d/1/ii", some 14⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "establish statewide and metropolitan targets for non-Interstate NHS pavement", refs := [⟨UsLaw.Cfr.T23.«s490.303», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.307», "a/3", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.307», "a/4", some 4⟩], quote := "490.303 for the condition of pavements" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "d/1/iii", some 15⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "establish statewide and metropolitan targets for NHS bridges", refs := [⟨UsLaw.Cfr.T23.«s490.403», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.407», "c/1", some 6⟩, ⟨UsLaw.Cfr.T23.«s490.407», "c/2", some 7⟩], quote := "490.403 for the condition of bridges" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "d/1/iv", some 16⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "establish statewide and metropolitan targets for Travel Time Reliability", refs := [⟨UsLaw.Cfr.T23.«s490.503», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.507», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.507», "a/2", some 2⟩], quote := "490.503(a)(1) for the Travel Time Reliability" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "d/1/v", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "d/1/vi", some 18⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "establish statewide and metropolitan targets for Freight Reliability", refs := [⟨UsLaw.Cfr.T23.«s490.603», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.607», "", none⟩], quote := "490.603 for the Freight Reliability measure" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "d/1/vii", some 19⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "establish statewide and metropolitan targets for Total Emissions Reduction", refs := [⟨UsLaw.Cfr.T23.«s490.803», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.807», "", none⟩], quote := "490.803 for the Total Emissions Reduction" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "d/2", some 20⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "establish single urbanized area target for CMAQ Traffic Congestion", refs := [⟨UsLaw.Cfr.T23.«s490.703», "", none⟩], quote := "State DOTs and MPOs shall establish a single" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "d/3", some 21⟩, rules := [{ kind := .duty, who := "State DOTs", what := "describe urbanized area boundaries in Baseline Performance Period Report", refs := [⟨UsLaw.Cfr.T23.«s490.107», "b/1", some 5⟩], quote := "State DOTs shall describe the urbanized area" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "d/4", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/1", some 24⟩, rules := [{ kind := .duty, who := "State DOTs", what := "establish targets timely to meet due dates in 490.107(b)", refs := [⟨UsLaw.Cfr.T23.«s490.107», "b", some 4⟩], quote := "State DOTs shall establish targets not later than" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/1/i", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/2", some 26⟩, rules := [{ kind := .duty, who := "State DOTs", what := "coordinate with relevant MPOs on target selection", refs := [⟨UsLaw.Usc.T23.«s135», "d/2/B/i/II", some 27⟩], quote := "State DOTs shall coordinate with relevant MPOs" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/3", some 27⟩, rules := [{ kind := .permission, who := "State DOTs", what := "establish additional targets for portions of State", refs := [⟨UsLaw.Cfr.T23.«s490.105», "d/1", some 12⟩], quote := "State DOTs may, as appropriate, for each" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/3/i", some 28⟩, rules := [{ kind := .duty, who := "State DOTs", what := "describe additional target boundaries in Baseline Performance Period Report", refs := [⟨UsLaw.Cfr.T23.«s490.107», "b/1", some 5⟩], quote := "State DOTs shall describe in the Baseline" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/3/ii", some 29⟩, rules := [{ kind := .permission, who := "State DOTs", what := "select urbanized or non-urbanized area boundaries for additional targets", quote := "State DOTs may select any number and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/3/iii", some 30⟩, rules := [{ kind := .duty, who := "State DOTs", what := "confine additional target boundaries within geographic boundary of State", quote := "The boundaries used by the State DOT for" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/3/iv", some 31⟩, rules := [{ kind := .duty, who := "State DOTs", what := "evaluate and report progress of each additional target separately", quote := "State DOTs shall evaluate separately the progress" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/3/v", some 32⟩, rules := [{ kind := .exemption, who := "State DOTs", what := "establish additional targets for CMAQ Traffic Congestion or Total Emissions", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c/7", some 9⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/8", some 10⟩], quote := "Additional targets for urbanized areas and the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/4", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/4/i", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/4/i/A", some 35⟩, rules := [{ kind := .effect, who := "the performance period", what := "begins Jan 1 of report year and extends 4 years", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c/1", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/7", some 9⟩], quote := "The performance period will begin on" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/4/i/B", some 36⟩, rules := [{ kind := .effect, who := "the performance period", what := "begins Oct 1 prior to report year and extends 4 years", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c/8", some 10⟩], quote := "October 1st of the year prior" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/4/i/C", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/4/ii", some 38⟩, rules := [{ kind := .effect, who := "the performance period midpoint", what := "occurs 2 years after beginning of performance period", refs := [⟨UsLaw.Cfr.T23.«s490.105», "e/4/i", some 34⟩], quote := "The midpoint of a performance period will occur" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/4/iii", some 39⟩, rules := [{ kind := .duty, who := "State DOTs", what := "establish 2-year targets reflecting midpoint condition or cumulative reductions", exc := ["e/8/v"], refs := [⟨UsLaw.Cfr.T23.«s490.105», "c/1", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/7", some 9⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/8", some 10⟩], quote := "State DOTs shall establish 2-year targets" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/4/iv", some 40⟩, rules := [{ kind := .duty, who := "State DOTs", what := "establish 4-year targets reflecting end condition or cumulative reductions", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c/1", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/7", some 9⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/8", some 10⟩], quote := "State DOTs shall establish 4-year targets" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/5", some 41⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report 2-year and 4-year targets and progress to FHWA", refs := [⟨UsLaw.Cfr.T23.«s490.107», "", none⟩], quote := "State DOTs shall report 2-year targets" },
-        { kind := .duty, who := "State DOTs", what := "provide relevant MPO targets to FHWA upon request", refs := [⟨UsLaw.Cfr.T23.«s490.105», "f", some 67⟩], quote := "State DOTs shall provide relevant MPO(s) targets" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/6", some 42⟩, rules := [{ kind := .permission, who := "State DOTs", what := "adjust established 4-year target in Mid Performance Period Report", quote := "State DOTs may adjust an established 4-year" },
-        { kind := .duty, who := "State DOTs", what := "coordinate with relevant MPOs when adjusting 4-year target", quote := "State DOTs shall coordinate with relevant MPOs" },
-        { kind := .duty, who := "State DOTs and MPOs", what := "agree collectively on CMAQ Traffic Congestion 4-year target adjustments", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c/7", some 9⟩], quote := "Any adjustments made to 4-year targets established" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/7", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/8", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/8/i", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/8/ii", some 46⟩, rules := [{ kind := .duty, who := "State DOTs", what := "establish targets for CMAQ Traffic Congestion measures", cond := ["mainline NHS in qualifying urbanized area of >200,000"], when := "beginning with period starting Jan 1, 2022", refs := [⟨UsLaw.Cfr.T23.«s490.703», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.707», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s490.707», "b", some 1⟩], quote := "State DOTs, with mainline highways on the NHS" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/8/iii", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/8/iii/A", some 48⟩, rules := [{ kind := .duty, who := "State DOTs", what := "establish only one 2-year and one 4-year target per urbanized area", quote := "only one 2-year target and one 4-year" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/8/iii/B", some 49⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "agree on identical 2-year and 4-year urbanized area targets", refs := [⟨UsLaw.Cfr.T23.«s490.105», "e/5", some 41⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/9", some 105⟩], quote := "all State DOTs and MPOs that contain" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/8/iii/C", some 50⟩, rules := [{ kind := .duty, who := "State DOTs", what := "meet all 490.107 reporting requirements for entire performance period", exc := ["e/8/iii/F", "e/8/v"], refs := [⟨UsLaw.Cfr.T23.«s490.107», "", none⟩], quote := "State DOTs shall meet all reporting requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/8/iii/D", some 51⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "determine 200,000 population threshold using Census estimates 1 year prior", refs := [⟨UsLaw.Cfr.T23.«s490.105», "e/8/ii", some 46⟩], quote := "The 200,000 population threshold in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/8/iii/E", some 52⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "determine NHS designations and urbanized areas from HPMS data 1 year prior", refs := [⟨UsLaw.Cfr.T23.«s490.105», "e/8/ii", some 46⟩], quote := "NHS designations and urbanized areas, in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/8/iii/F", some 53⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "determine nonattainment or maintenance areas using EPA designations 1 year prior", refs := [⟨UsLaw.Cfr.T23.«s490.105», "e/8/ii", some 46⟩, ⟨UsLaw.Cfr.T23.«s490.703», "", none⟩], quote := "The designation of nonattainment or maintenance areas" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/8/iv", some 54⟩, rules := [{ kind := .exemption, who := "State DOTs", what := "establish targets for CMAQ Traffic Congestion measures", cond := ["criteria in (e)(8)(ii) not met 1 year prior"], refs := [⟨UsLaw.Cfr.T23.«s490.105», "e/8/ii", some 46⟩], quote := "that State DOT is not required to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/8/v", some 55⟩, rules := [{ kind := .exemption, who := "State DOTs", what := "meet 490.107 requirements for CMAQ Traffic Congestion for remainder of period", cond := ["area no longer in nonattainment or maintenance"], refs := [⟨UsLaw.Cfr.T23.«s490.107», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.703», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/8/ii", some 46⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/8/iii/F", some 53⟩], quote := "then that State DOT is not required" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/8/vi", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/9", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/9/i", some 58⟩, rules := [{ kind := .duty, who := "State DOTs", what := "establish statewide Total Emissions Reduction targets for nonattainment/maintenance areas", refs := [⟨UsLaw.Cfr.T23.«s490.803», "", none⟩], quote := "The State DOTs shall establish statewide targets" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/9/ii", some 59⟩, rules := [{ kind := .duty, who := "State DOTs", what := "establish separate statewide targets for each criteria pollutant and precursor", refs := [⟨UsLaw.Cfr.T23.«s490.803», "", none⟩], quote := "the State DOT shall establish separate statewide" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/9/iii", some 60⟩, rules := [{ kind := .duty, who := "State DOTs", what := "ensure targets reflect anticipated cumulative emissions reduction in CMAQ PAS", refs := [⟨UsLaw.Cfr.T23.«s490.809», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/4", some 33⟩], quote := "The established targets, as specified in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/9/iv", some 61⟩, rules := [{ kind := .permission, who := "State DOTs", what := "establish additional targets for nonattainment and maintenance areas", refs := [⟨UsLaw.Cfr.T23.«s490.105», "e/9/i", some 58⟩], quote := "State DOTs may, as appropriate, establish" },
-        { kind := .duty, who := "State DOTs", what := "report additional targets in Baseline Report and evaluate progress separately", refs := [⟨UsLaw.Cfr.T23.«s490.107», "b/1", some 5⟩], quote := "If a State DOT establishes additional targets" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/9/v", some 62⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "determine nonattainment/maintenance areas using EPA designations 1 year prior", refs := [⟨UsLaw.Cfr.T23.«s490.803», "", none⟩], quote := "The designation of nonattainment or maintenance areas" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/9/vi", some 63⟩, rules := [{ kind := .duty, who := "State DOTs", what := "meet all 490.107 reporting requirements for entire performance period", exc := ["e/9/vii", "e/9/viii"], refs := [⟨UsLaw.Cfr.T23.«s490.107», "", none⟩], quote := "the State DOT shall meet all reporting" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/9/vii", some 64⟩, rules := [{ kind := .exemption, who := "State DOTs", what := "establish targets for Total Emissions Reduction measures", cond := ["no nonattainment or maintenance areas 1 year prior"], refs := [⟨UsLaw.Cfr.T23.«s490.803», "", none⟩], quote := "then that State DOT is not required" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/9/viii", some 65⟩, rules := [{ kind := .exemption, who := "State DOTs", what := "meet 490.107 requirements for Total Emissions Reduction for remainder of period", cond := ["area no longer in nonattainment or maintenance"], refs := [⟨UsLaw.Cfr.T23.«s490.107», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.803», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/9/ii", some 59⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/9/v", some 62⟩], quote := "then that State DOT is not required" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "e/10", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/1", some 68⟩, rules := [{ kind := .duty, who := "MPOs", what := "establish targets within 180 days after State DOT establishes targets", refs := [⟨UsLaw.Cfr.T23.«s490.105», "e/1", some 24⟩], quote := "The MPOs shall establish targets no later" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/1/i", some 69⟩, rules := [{ kind := .duty, who := "MPOs", what := "establish 4-year targets for all applicable measures", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.105», "d", some 11⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/4/iv", some 40⟩], quote := "The MPOs shall establish 4-year targets" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/1/ii", some 70⟩, rules := [{ kind := .duty, who := "MPOs", what := "establish 2-year targets for CMAQ Traffic Congestion and Total Emissions", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.105», "d", some 11⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/4/iii", some 39⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/5/ii", some 81⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/6/iii", some 95⟩], quote := "The MPOs shall establish 2-year targets" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/1/iii", some 71⟩, rules := [{ kind := .exemption, who := "MPOs", what := "establish 2-year targets for corresponding measures", cond := ["criteria in (f)(5)(ii) or (f)(6)(iii) not met"], refs := [⟨UsLaw.Cfr.T23.«s490.105», "f/5/ii", some 81⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/6/iii", some 95⟩], quote := "the MPO is not required to establish" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/2", some 72⟩, rules := [{ kind := .duty, who := "MPOs", what := "coordinate with relevant State DOTs on selection of targets", refs := [⟨UsLaw.Usc.T23.«s134», "h/2/B/i/II", some 84⟩], quote := "The MPOs shall coordinate with relevant State" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/3", some 73⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/3/i", some 74⟩, rules := [{ kind := .permission, who := "MPOs", what := "establish targets by agreeing to support relevant State DOT target", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/5", some 79⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/6/iii", some 95⟩], quote := "Agreeing to plan and program projects so" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/3/ii", some 75⟩, rules := [{ kind := .permission, who := "MPOs", what := "establish targets by committing to a quantifiable target", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/5", some 79⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/6/iii", some 95⟩], quote := "Committing to a quantifiable target for that" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/4", some 76⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/4/i", some 77⟩, rules := [{ kind := .permission, who := "MPOs", what := "choose different target establishment options for portion within each State", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/3", some 73⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/5", some 79⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/6/iii", some 95⟩], quote := "MPOs may choose different target establishment options" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/4/ii", some 78⟩, rules := [{ kind := .duty, who := "MPOs", what := "plan and program projects in support of relevant State targets", cond := ["MPO chooses agreement option under (f)(3)(i)"], refs := [⟨UsLaw.Cfr.T23.«s490.105», "f/3/i", some 74⟩], quote := "then they shall plan and program projects" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/5", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/5/i", some 80⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/5/ii", some 81⟩, rules := [{ kind := .duty, who := "MPOs", what := "establish targets for CMAQ Traffic Congestion measures", cond := ["mainline NHS in qualifying urbanized area of >200,000"], when := "beginning with period starting Jan 1, 2022", refs := [⟨UsLaw.Cfr.T23.«s490.703», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.707», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s490.707», "b", some 1⟩], quote := "MPOs shall establish targets for the CMAQ" },
-        { kind := .permission, who := "MPOs", what := "coordinate with State DOTs and MPOs on target establishment", refs := [⟨UsLaw.Cfr.T23.«s490.703», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.707», "", none⟩], quote := "that MPO should coordinate with relevant State" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/5/iii", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/5/iii/A", some 83⟩, rules := [{ kind := .duty, who := "MPOs", what := "establish only one 2-year and one 4-year target per urbanized area", refs := [⟨UsLaw.Cfr.T23.«s490.105», "f/5/ii", some 81⟩], quote := "only one 2-year target and one 4-year" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/5/iii/B", some 84⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "agree on identical 2-year and 4-year urbanized area targets", refs := [⟨UsLaw.Cfr.T23.«s490.105», "e/5", some 41⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/5/ii", some 81⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/9", some 105⟩], quote := "all State DOTs and MPOs that contain" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/5/iii/C", some 85⟩, rules := [{ kind := .duty, who := "MPOs", what := "meet all 490.107(c) reporting requirements for entire performance period", exc := ["f/5/iii/F", "f/5/v"], refs := [⟨UsLaw.Cfr.T23.«s490.105», "f/5/ii", some 81⟩], quote := "MPOs shall meet all reporting requirements in" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/5/iii/D", some 86⟩, rules := [{ kind := .procedure, who := "MPOs", what := "determine 200,000 population threshold using Census estimates 1 year prior", refs := [⟨UsLaw.Cfr.T23.«s490.105», "f/5/ii", some 81⟩], quote := "The 200,000 population threshold, in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/5/iii/E", some 87⟩, rules := [{ kind := .procedure, who := "MPOs", what := "determine NHS designations and urbanized areas from HPMS data 1 year prior", refs := [⟨UsLaw.Cfr.T23.«s490.105», "f/5/ii", some 81⟩], quote := "NHS designations and urbanized areas, in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/5/iii/F", some 88⟩, rules := [{ kind := .procedure, who := "MPOs", what := "determine nonattainment or maintenance areas using EPA designations 1 year prior", refs := [⟨UsLaw.Cfr.T23.«s490.703», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/5/ii", some 81⟩], quote := "The designation of nonattainment or maintenance areas" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/5/iv", some 89⟩, rules := [{ kind := .exemption, who := "MPOs", what := "establish targets for CMAQ Traffic Congestion measure", cond := ["criteria in (f)(5)(ii) not met 1 year prior"], refs := [⟨UsLaw.Cfr.T23.«s490.105», "f/5/ii", some 81⟩], quote := "then that MPO is not required to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/5/v", some 90⟩, rules := [{ kind := .exemption, who := "MPOs", what := "meet 490.107 requirements for CMAQ Traffic Congestion for remainder of period", cond := ["area no longer in nonattainment or maintenance"], refs := [⟨UsLaw.Cfr.T23.«s490.107», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.703», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/5/ii", some 81⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/5/iii/F", some 88⟩], quote := "then that MPO is not required to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/5/vi", some 91⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/6", some 92⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/6/i", some 93⟩, rules := [{ kind := .duty, who := "MPOs", what := "establish targets for each nonattainment or maintenance criteria pollutant/precursor", refs := [⟨UsLaw.Cfr.T23.«s490.803», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/8", some 10⟩], quote := "The MPO shall establish targets for each" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/6/ii", some 94⟩, rules := [{ kind := .duty, who := "MPOs", what := "ensure targets reflect anticipated cumulative emissions reduction in CMAQ PAS", refs := [⟨UsLaw.Cfr.T23.«s490.809», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/4", some 33⟩], quote := "The established targets, as specified in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/6/iii", some 95⟩, rules := [{ kind := .duty, who := "MPOs", what := "establish both 2-year and 4-year targets", cond := ["nonattainment/maintenance area overlaps urbanized area >1,000,000"], quote := "then that MPO shall establish both 2-year" },
-        { kind := .procedure, who := "MPOs", what := "determine 1,000,000 population threshold based on Census estimates 1 year prior", quote := "The population threshold shall be determined based" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/6/iv", some 96⟩, rules := [{ kind := .duty, who := "MPOs", what := "establish 4-year targets for metropolitan planning area", cond := ["criteria in (f)(6)(iii) not met"], refs := [⟨UsLaw.Cfr.T23.«s490.105», "f/3", some 73⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/6/iii", some 95⟩], quote := "MPOs shall establish 4-year targets for" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/6/v", some 97⟩, rules := [{ kind := .procedure, who := "MPOs", what := "determine nonattainment/maintenance areas using EPA designations 1 year prior", refs := [⟨UsLaw.Cfr.T23.«s490.803», "", none⟩], quote := "The designation of nonattainment or maintenance areas" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/6/vi", some 98⟩, rules := [{ kind := .duty, who := "MPOs", what := "meet all 490.107(c) reporting requirements for entire performance period", exc := ["f/6/v", "f/6/viii"], quote := "MPOs shall meet all reporting requirements in" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/6/vii", some 99⟩, rules := [{ kind := .exemption, who := "MPOs", what := "establish targets for Total Emissions Reduction measure", cond := ["no nonattainment or maintenance areas 1 year prior"], quote := "then that MPO is not required to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/6/viii", some 100⟩, rules := [{ kind := .exemption, who := "MPOs", what := "meet 490.107 requirements for Total Emissions Reduction for remainder of period", cond := ["area no longer in nonattainment or maintenance"], refs := [⟨UsLaw.Cfr.T23.«s490.107», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.803», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/6/i", some 93⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/6/v", some 97⟩], quote := "then that MPO is not required to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/7", some 101⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/7/i", some 102⟩, rules := [{ kind := .duty, who := "MPOs", what := "report agreement to plan program contributing to adjusted State target", cond := ["MPO supported State target and State adjusts"], when := "within 180 days of State adjustment", refs := [⟨UsLaw.Cfr.T23.«s490.105», "f/3", some 73⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/3/i", some 74⟩], quote := "Agree to plan a program of projects" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/7/ii", some 103⟩, rules := [{ kind := .duty, who := "MPOs", what := "commit to new quantifiable target for metropolitan planning area", cond := ["MPO supported State target and State adjusts"], when := "within 180 days of State adjustment", refs := [⟨UsLaw.Cfr.T23.«s490.105», "f/3", some 73⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/3/i", some 74⟩], quote := "Commit to a new quantifiable target for" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/8", some 104⟩, rules := [{ kind := .permission, who := "MPOs", what := "adjust targets under mutually agreed upon procedure", cond := ["MPO committed to quantifiable target or emissions"], refs := [⟨UsLaw.Cfr.T23.«s490.105», "f/3/ii", some 75⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/6/iii", some 95⟩], quote := "the MPOs may adjust its target(s)" },
-        { kind := .duty, who := "State DOTs and MPOs", what := "collectively develop and agree on CMAQ Traffic Congestion target adjustments", refs := [⟨UsLaw.Cfr.T23.«s490.105», "f/5/ii", some 81⟩], quote := "Any adjustments made to 4-year targets" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/9", some 105⟩, rules := [{ kind := .duty, who := "MPOs", what := "report targets and progress toward achievement of targets", quote := "The MPOs shall report targets and progress" },
-        { kind := .duty, who := "State DOTs", what := "provide MPO targets to FHWA upon request", quote := "the relevant State DOT(s) must be able" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.105», "f/10", some 106⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106] }
-
-noncomputable def c_s490_107 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "a", some 0⟩, rules := [{ kind := .duty, who := "All State DOTs and MPOs", what := "report specified information for required targets", refs := [⟨UsLaw.Cfr.T23.«s490.105», "", none⟩], quote := "All State DOTs and MPOs shall report" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "a/1", some 1⟩, rules := [{ kind := .duty, who := "All State DOTs and MPOs", what := "report under paragraphs (b) and (c) schedule and content", refs := [⟨UsLaw.Cfr.T23.«s490.107», "b", some 4⟩, ⟨UsLaw.Cfr.T23.«s490.107», "ii/J", some 18⟩], quote := "All State DOTs and MPOs shall report" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "a/2", some 2⟩, rules := [{ kind := .duty, who := "all State DOTs and MPO", what := "report on performance in accordance with § 490.213", refs := [⟨UsLaw.Cfr.T23.«s490.207», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s490.213», "", none⟩], quote := "all State DOTs and MPO shall report" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "a/3", some 3⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report using an electronic template provided by FHWA", quote := "State DOTs shall report using an electronic" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "b", some 4⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report baseline and progress achievement at specified ongoing 2-year frequency", refs := [⟨UsLaw.Cfr.T23.«s490.107», "b/1", some 5⟩, ⟨UsLaw.Cfr.T23.«s490.107», "ii/I", some 15⟩, ⟨UsLaw.Cfr.T23.«s490.107», "ii/J", some 18⟩], quote := "State DOTs shall report to FHWA baseline" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "b/1", some 5⟩, rules := [{ kind := .duty, who := "State DOTs", what := "submit Baseline Performance Period Report by October 1st every 4 years", when := "by October 1st of first year", quote := "State DOTs shall submit a Baseline Performance" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/A", some 7⟩, rules := [{ kind := .duty, who := "State DOT", what := "report 2-year and 4-year targets and discuss basis", scope := "Baseline Performance Period Report", refs := [⟨UsLaw.Cfr.T23.«s490.105», "e", some 23⟩], quote := "2-year and 4-year targets for the performance" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/B", some 8⟩, rules := [{ kind := .duty, who := "State DOT", what := "report baseline condition or performance derived from latest data", scope := "Baseline Performance Period Report", refs := [⟨UsLaw.Cfr.T23.«s490.105», "e/4/i", some 34⟩, ⟨UsLaw.Cfr.T23.«s490.107», "ii/A", some 7⟩], quote := "Baseline condition/performance derived from the latest" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/C", some 9⟩, rules := [{ kind := .duty, who := "State DOT", what := "discuss how established targets support longer range plan expectations", scope := "Baseline Performance Period Report", refs := [⟨UsLaw.Cfr.T23.«s490.107», "ii/A", some 7⟩, ⟨UsLaw.Usc.T23.«s119», "e", some 34⟩], quote := "A discussion, to the maximum extent practicable," }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/D", some 10⟩, rules := [{ kind := .duty, who := "State DOTs", what := "document boundary extent for applicable urbanized areas based on HPMS", scope := "Baseline Performance Period Report", refs := [⟨UsLaw.Cfr.T23.«s490.105», "e/3", some 27⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/8", some 44⟩], quote := "State DOTs shall document the boundary extent" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/E", some 11⟩, rules := [{ kind := .duty, who := "State DOT", what := "document location of truck freight bottlenecks within the State", scope := "Baseline Performance Period Report", refs := [⟨UsLaw.Usc.T49.«s70202», "", none⟩], quote := "The State DOT shall document the location" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/F", some 12⟩, rules := [{ kind := .duty, who := "State DOTs", what := "describe boundaries of designated nonattainment and maintenance areas", cond := ["applicable"], scope := "Baseline Performance Period Report", refs := [⟨UsLaw.Cfr.T23.«s490.103», "c", some 10⟩, ⟨UsLaw.Cfr.T23.«s490.105», "d", some 11⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/9/iv", some 61⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/9/v", some 62⟩], quote := "State DOTs shall describe the boundaries of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/G", some 13⟩, rules := [{ kind := .duty, who := "State DOTs", what := "include MPO CMAQ Performance Plan as attachment", cond := ["applicable"], scope := "Baseline Performance Period Report", refs := [⟨UsLaw.Cfr.T23.«s490.107», "ii/J/3", some 21⟩], quote := "State DOTs shall include as an attachment" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/H", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/I", some 15⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report data collection method used for Percent of Non-SOV Travel measure", cond := ["applicable"], scope := "Baseline Performance Period Report", refs := [⟨UsLaw.Cfr.T23.«s490.707», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.709», "f/2", some 29⟩], quote := "State DOTs shall report the data collection" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/I/i", some 16⟩, rules := [{ kind := .duty, who := "State DOTs", what := "submit Mid Performance Period Progress Report by October 1st every 4 years", when := "by October 1st of third year", quote := "State DOTs shall submit a Mid Performance" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/I/ii", some 17⟩, rules := [{ kind := .duty, who := "State DOT", what := "report required midpoint condition, progress, investment strategy, bottlenecks, and plans", scope := "Mid Performance Period Progress Report", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/4", some 33⟩, ⟨UsLaw.Cfr.T23.«s490.109», "e", some 14⟩, ⟨UsLaw.Usc.T23.«s119», "e", some 34⟩, ⟨UsLaw.Usc.T49.«s70202», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.107», "ii/A", some 7⟩, ⟨UsLaw.Cfr.T23.«s490.107», "ii/D", some 10⟩, ⟨UsLaw.Cfr.T23.«s490.107», "ii/E", some 11⟩, ⟨UsLaw.Cfr.T23.«s490.107», "ii/J/3", some 21⟩], quote := "The State DOT shall report the following" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/J", some 18⟩, rules := [{ kind := .duty, who := "State DOTs", what := "submit Full Performance Period Progress Report by October 1st every 4 years", when := "by October 1st following reference period", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/4", some 33⟩, ⟨UsLaw.Cfr.T23.«s490.109», "e", some 14⟩, ⟨UsLaw.Usc.T23.«s119», "e", some 34⟩, ⟨UsLaw.Cfr.T23.«s490.107», "ii/A", some 7⟩, ⟨UsLaw.Cfr.T23.«s490.107», "ii/D", some 10⟩, ⟨UsLaw.Cfr.T23.«s490.107», "ii/E", some 11⟩, ⟨UsLaw.Cfr.T23.«s490.107», "ii/J/3", some 21⟩], quote := "State DOTs shall submit a progress report" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/J/1", some 19⟩, rules := [{ kind := .duty, who := "MPOs", what := "report established targets to respective State DOT under agreed procedure", refs := [⟨UsLaw.Cfr.T23.«s490.105», "", none⟩], quote := "The MPOs shall report their established targets" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/J/2", some 20⟩, rules := [{ kind := .duty, who := "MPOs", what := "report baseline condition and progress in metropolitan transportation plan system report", quote := "The MPOs shall report baseline condition/performance" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/J/3", some 21⟩, rules := [{ kind := .duty, who := "MPOs serving TMA meeting criteria", what := "develop CMAQ performance plan", exc := ["MPO meets § 490.105(f)(6)(vii) or (viii) criteria"], refs := [⟨UsLaw.Cfr.T23.«s490.105», "f/6/iii", some 95⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/6/vii", some 99⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/6/viii", some 100⟩, ⟨UsLaw.Usc.T23.«s149», "l", some 94⟩], quote := "shall develop a CMAQ performance plan" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/J/3/i", some 22⟩, rules := [{ kind := .duty, who := "State DOT", what := "submit CMAQ performance plan to FHWA biennially with State Reports", quote := "The CMAQ performance plan shall be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/J/3/ii", some 23⟩, rules := [{ kind := .duty, who := "MPOs", what := "include specified targets, baseline, and project descriptions in initial CMAQ plan", scope := "Baseline Performance Period Report", refs := [⟨UsLaw.Cfr.T23.«s490.107», "ii/A", some 7⟩, ⟨UsLaw.Cfr.T23.«s490.107», "ii/B", some 8⟩], quote := "CMAQ performance plan submitted with the State" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/J/3/iii", some 24⟩, rules := [{ kind := .duty, who := "MPOs", what := "include 2-year condition, progress assessments, target adjustments, and project updates", scope := "Mid Performance Period Progress Report", quote := "CMAQ performance plan submitted with the State" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/J/3/iv", some 25⟩, rules := [{ kind := .duty, who := "MPOs", what := "include 4-year condition, emissions reductions, and project progress assessment", scope := "Full Performance Period Progress Report", refs := [⟨UsLaw.Cfr.T23.«s490.107», "ii/J/3/ii", some 23⟩, ⟨UsLaw.Cfr.T23.«s490.107», "ii/J/3/iii", some 24⟩], quote := "CMAQ performance plan submitted with the State" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.107», "ii/J/4", some 26⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s490_109 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.109»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "a", some 0⟩, rules := [{ kind := .duty, who := "FHWA", what := "assess State DOT targets separately for NHPP and Freight Reliability", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c/1", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/2", some 4⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/3", some 5⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/4", some 6⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/5", some 7⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/6", some 8⟩], quote := "The FHWA will assess each of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "b", some 1⟩, rules := [{ kind := .duty, who := "FHWA", what := "determine whether State DOT made significant progress", when := "midpoint and end of performance period", refs := [⟨UsLaw.Cfr.T23.«s490.109», "e", some 14⟩], quote := "determine whether a State DOT has" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "c", some 2⟩, rules := [{ kind := .duty, who := "FHWA", what := "determine progress and notify State DOTs of outcome", refs := [⟨UsLaw.Cfr.T23.«s490.107», "", none⟩], quote := "The FHWA will determine significant progress" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "FHWA", what := "use June 15 HPMS data for Interstate pavement", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c/1", some 3⟩], quote := "Data contained within the HPMS on June" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "FHWA", what := "use August 15 HPMS data for non-Interstate NHS pavement", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c/2", some 4⟩], quote := "Data contained within the HPMS on August" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "d/1/iii", some 7⟩, rules := [{ kind := .duty, who := "FHWA", what := "use June 15 NBI data for NHS bridge targets", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c/3", some 5⟩], quote := "The most recently available data contained" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "d/1/iv", some 8⟩, rules := [{ kind := .duty, who := "FHWA", what := "use August 15 HPMS data for Travel Time Reliability", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c/4", some 6⟩], quote := "Data contained within the HPMS on August" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "d/1/v", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "d/1/vi", some 10⟩, rules := [{ kind := .duty, who := "FHWA", what := "use baseline data in Fuels & FASH, HPMS, NBI", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c/1", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/2", some 4⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/3", some 5⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/4", some 6⟩], quote := "Baseline condition/performance data contained in Fuels" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "d/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "d/2/i", some 12⟩, rules := [{ kind := .duty, who := "FHWA", what := "use August 15 HPMS data for Freight Reliability", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c/6", some 8⟩], quote := "Data contained within the HPMS on August" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "d/2/ii", some 13⟩, rules := [{ kind := .duty, who := "FHWA", what := "use baseline HPMS data for NHFP progress", quote := "Baseline condition/performance data contained in HPMS" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "e", some 14⟩, rules := [{ kind := .duty, who := "FHWA", what := "assess significant progress toward targets biennially", refs := [⟨UsLaw.Cfr.T23.«s490.105», "c/1", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/2", some 4⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/3", some 5⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/4", some 6⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/5", some 7⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/6", some 8⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/3", some 27⟩, ⟨UsLaw.Cfr.T23.«s490.109», "d", some 3⟩], quote := "The FHWA will biennially assess whether" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "e/i", some 15⟩, rules := [{ kind := .effect, who := "FHWA", what := "deem State DOT made significant progress", cond := ["actual condition/performance better than baseline"], quote := "The actual condition/performance level is better" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "e/ii", some 16⟩, rules := [{ kind := .effect, who := "FHWA", what := "deem State DOT made significant progress", cond := ["actual condition/performance equal to or better than target"], quote := "The actual condition/performance level is equal" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "i", some 17⟩, rules := [{ kind := .effect, who := "FHWA", what := "deem State DOT did not make significant progress", cond := ["State DOT fails to submit required report or target"], refs := [⟨UsLaw.Cfr.T23.«s490.107», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/1", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/2", some 4⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/3", some 5⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/4", some 6⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/5", some 7⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/6", some 8⟩], quote := "A State DOT does not submit" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "ii", some 18⟩, rules := [{ kind := .duty, who := "FHWA", what := "consider extenuating circumstances documented in State Biennial Report", refs := [⟨UsLaw.Cfr.T23.«s490.107», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.313», "b/4/i", some 29⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/1", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/2", some 4⟩, ⟨UsLaw.Cfr.T23.«s490.105», "c/3", some 5⟩, ⟨UsLaw.Cfr.T23.«s490.109», "d/1", some 4⟩], quote := "The FHWA will consider extenuating circumstances" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "ii/i", some 19⟩, rules := [{ kind := .duty, who := "FHWA", what := "classify target assessment as progress not determined", cond := ["State DOT explained and quantified extenuating circumstances"], refs := [⟨UsLaw.Cfr.T23.«s490.109», "ii/i/A", some 20⟩, ⟨UsLaw.Cfr.T23.«s490.109», "ii/i/B", some 21⟩, ⟨UsLaw.Cfr.T23.«s490.109», "ii/i/C", some 22⟩], quote := "The FHWA will classify the assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "ii/i/A", some 20⟩, rules := [{ kind := .effect, who := "extenuating circumstances", what := "include natural or man-made disasters causing delay", quote := "Natural or man-made disasters that caused" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "ii/i/B", some 21⟩, rules := [{ kind := .effect, who := "extenuating circumstances", what := "include sudden discontinuation of Federal furnished data", quote := "Sudden discontinuation of Federal government furnished" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "ii/i/C", some 22⟩, rules := [{ kind := .effect, who := "extenuating circumstances", what := "include new law or regulation directing calculation changes", quote := "New law and/or regulation directing State" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "ii/ii", some 23⟩, rules := [{ kind := .duty, who := "State DOT", what := "document actions to achieve Interstate and Non-Interstate targets", cond := ["FHWA determines significant progress not made"], refs := [⟨UsLaw.Usc.T23.«s150», "e", some 37⟩, ⟨UsLaw.Cfr.T23.«s490.307», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.307», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.307», "a/3", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.307», "a/4", some 4⟩], quote := "the State DOT shall include as" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "ii/iii", some 24⟩, rules := [{ kind := .duty, who := "State DOT", what := "document actions to achieve NHS bridge condition target", cond := ["significant progress not made for NHS bridge measures"], refs := [⟨UsLaw.Cfr.T23.«s490.407», "c/1", some 6⟩, ⟨UsLaw.Cfr.T23.«s490.407», "c/2", some 7⟩], quote := "the State DOT shall document the actions it will take to to achieve NHS bridge" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "ii/iv", some 25⟩, rules := [{ kind := .duty, who := "State DOT", what := "document actions and freight information in next report", cond := ["significant progress not made for freight reliability"], refs := [⟨UsLaw.Usc.T23.«s150», "e", some 37⟩, ⟨UsLaw.Cfr.T23.«s490.507», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.507», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.607», "", none⟩], quote := "the State DOT shall include as part of the next performance target report under 23 U.S.C. 150(e)" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "ii/iv/A", some 26⟩, rules := [{ kind := .duty, who := "State DOT", what := "include route, milepost, AADT, AADTT in bottleneck inventory", refs := [⟨UsLaw.Cfr.T23.«s490.109», "ii/iv", some 25⟩], quote := "The inventory of truck freight bottlenecks" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.109», "ii/iv/B", some 27⟩, rules := [{ kind := .duty, who := "State DOT", what := "describe bottleneck improvement methods and planned efforts", refs := [⟨UsLaw.Cfr.T23.«s490.109», "ii/iv", some 25⟩, ⟨UsLaw.Cfr.T23.«s490.607», "", none⟩], quote := "the description of the ways in which" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s490_111 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.111», "a", some 0⟩, rules := [{ kind := .duty, who := "FHWA", what := "publish Federal Register notice to enforce other edition", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "FHWA must publish a notice of change" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.111», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.111», "b/1", some 2⟩, rules := [{ kind := .effect, who := "HPMS Field Manual", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T23.«s490.103», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.309», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.311», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.319», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.111», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Recording and Coding Guide for Bridges", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T23.«s490.409», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.411», "", none⟩], quote := "Report No. FHWA-PD-96-001, December 1995," }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.111», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.111», "c/1", some 5⟩, rules := [{ kind := .effect, who := "AASHTO Standard M328-14", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T23.«s490.309», "", none⟩], quote := "AASHTO Standard M328-14, Standard Specification" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.111», "c/2", some 6⟩, rules := [{ kind := .effect, who := "AASHTO Standard R57-14", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T23.«s490.309», "", none⟩], quote := "AASHTO Standard R57-14, Standard Specification" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.111», "c/3", some 7⟩, rules := [{ kind := .effect, who := "AASHTO Standard R48-10 (2013)", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T23.«s490.309», "", none⟩], quote := "AASHTO Standard R48-10 (2013), Standard" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.111», "c/4", some 8⟩, rules := [{ kind := .effect, who := "AASHTO Standard R36-13", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T23.«s490.309», "", none⟩], quote := "AASHTO Standard R36-13, Standard Specification" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.111», "c/5", some 9⟩, rules := [{ kind := .effect, who := "AASHTO Standard R43-13", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T23.«s490.311», "", none⟩], quote := "AASHTO Standard R43-13, Standard Specification" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s490_201 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.201», "", none⟩, rules := [{ kind := .purpose, who := "Secretary of Transportation", what := "establish performance measures for carrying out HSIP", refs := [⟨UsLaw.Usc.T23.«s150», "c/4", some 27⟩, ⟨UsLaw.Cfr.T23.«s490.201», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s490.201», "b", some 1⟩], quote := "The purpose of this subpart is" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.201», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.201», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s490_203 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.203», "", none⟩, rules := [{ kind := .other, who := "performance measures", what := "apply to public roads covered by HSIP", refs := [⟨UsLaw.Usc.T23.«s130», "", none⟩, ⟨UsLaw.Usc.T23.«s148», "", none⟩], quote := "The performance measures are applicable to" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.1», "", none⟩, rules := [{ kind := .purpose, who := "part 1240", what := "establish allocation requirements and procedures under 23 U.S.C. 157(c)", quote := "establishes requirements and procedures governing the" }] }],
     worded := [none] }
 
-noncomputable def c_s490_205 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.205»,
+noncomputable def c_s1240_10 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1240.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.205», "", none⟩, rules := [{ kind := .definition, who := "5-year rolling average", what := "average of 5 consecutive annual data points", quote := "5-year rolling average means the average" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.205», "1", some 0⟩, rules := [{ kind := .definition, who := "Serious injuries", what := "injuries classified A on KABCO via conversion tables", when := "from April 14, 2016 to April 15, 2019", quote := "From April 14, 2016 to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.205», "2", some 1⟩, rules := [{ kind := .definition, who := "Serious injuries", what := "suspected serious injury (A) defined in MMUCC", when := "after April 15, 2019", quote := "After April 15, 2019, “suspected" }] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.10», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.10», "a/1", some 1⟩, rules := [{ kind := .duty, who := "NHTSA", what := "identify States exceeding national average seat belt rate for two years", when := "on or about September 1 annually", refs := [⟨UsLaw.Cfr.T23.«s1240.10», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s1240.11», "", none⟩, ⟨UsLaw.Cfr.T23.«s1240.12», "", none⟩, ⟨UsLaw.Cfr.T23.«s1240.13», "", none⟩], quote := "NHTSA will identify, on the basis" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.10», "a/2", some 2⟩, rules := [{ kind := .duty, who := "NHTSA", what := "identify States exceeding base seat belt rate during previous year", when := "on or about September 1 annually", refs := [⟨UsLaw.Cfr.T23.«s1240.10», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s1240.11», "", none⟩, ⟨UsLaw.Cfr.T23.«s1240.12», "", none⟩, ⟨UsLaw.Cfr.T23.«s1240.13», "", none⟩], quote := "Each State that does not meet" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.10», "b", some 3⟩, rules := [{ kind := .duty, who := "NHTSA", what := "round seat belt use rates to nearest tenth of one percent", quote := "rounded to the nearest tenth of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.10», "c", some 4⟩, rules := [{ kind := .right, who := "State", what := "receive fund allocation reflecting Federal medical savings", cond := ["identified under (a)", "not ineligible under 1240.12(a)(2)"], refs := [⟨UsLaw.Cfr.T23.«s1240.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1240.10», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s1240.12», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s1240.14», "", none⟩, ⟨UsLaw.Cfr.T23.«s1240.15», "", none⟩], quote := "shall receive an allocation of funds" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s490_207 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.207»,
+noncomputable def c_s1240_11 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1240.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "a/1", some 1⟩, rules := [{ kind := .effect, who := "HSIP performance measures", what := "include number of fatalities", quote := "(1) Number of fatalities;" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "a/2", some 2⟩, rules := [{ kind := .effect, who := "HSIP performance measures", what := "include rate of fatalities", quote := "(2) Rate of fatalities;" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "a/3", some 3⟩, rules := [{ kind := .effect, who := "HSIP performance measures", what := "include number of serious injuries", quote := "(3) Number of serious injuries;" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "a/4", some 4⟩, rules := [{ kind := .effect, who := "HSIP performance measures", what := "include rate of serious injuries", quote := "(4) Rate of serious injuries;" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "a/5", some 5⟩, rules := [{ kind := .effect, who := "HSIP performance measures", what := "include number of non-motorized fatalities and serious injuries", quote := "Number of non-motorized fatalities and non-motorized" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "b/1", some 7⟩, rules := [{ kind := .procedure, who := "State", what := "calculate 5-year rolling average of fatalities", quote := "The performance measure for the number" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "b/2", some 8⟩, rules := [{ kind := .procedure, who := "State", what := "calculate 5-year rolling average of fatality rate", refs := [⟨UsLaw.Cfr.T23.«s490.103», "", none⟩], quote := "The performance measure for the rate" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "b/3", some 9⟩, rules := [{ kind := .procedure, who := "State", what := "calculate 5-year rolling average of serious injuries", quote := "calculated by adding the number of serious" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "b/4", some 10⟩, rules := [{ kind := .procedure, who := "State", what := "calculate 5-year rolling average of serious injuries rate", quote := "State's serious injuries rate per VMT" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "b/5", some 11⟩, rules := [{ kind := .procedure, who := "State", what := "calculate 5-year rolling average of non-motorized fatalities and injuries", quote := "adding the number of non-motorized fatalities" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "c/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "c/1/i", some 14⟩, rules := [{ kind := .permission, who := "State", what := "determine serious injuries via KABCO conversion tables", when := "before April 15, 2019", quote := "Serious injuries coded (A) in the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "c/1/ii", some 15⟩, rules := [{ kind := .permission, who := "State", what := "determine serious injuries using MMUCC", when := "before April 15, 2019", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩], quote := "Using MMUCC (incorporated by reference, see" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.207», "c/2", some 16⟩, rules := [{ kind := .duty, who := "State", what := "determine serious injuries using MMUCC", when := "by April 15, 2019", quote := "serious injuries shall be determined using" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s490_209 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.209»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOTs", what := "establish targets annually for each identified performance measure", refs := [⟨UsLaw.Cfr.T23.«s490.207», "a", some 0⟩], quote := "State DOTs shall establish targets annually" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State DOT targets", what := "be identical to State Highway Safety Office targets", exc := ["fiscal year 2025"], refs := [⟨UsLaw.Usc.T23.«s402», "k/4", some 115⟩], quote := "State DOT targets shall be identical" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State DOT targets", what := "represent performance outcomes anticipated for following calendar year", refs := [⟨UsLaw.Cfr.T23.«s924.15», "", none⟩], quote := "State DOT targets shall represent performance" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "a/3", some 3⟩, rules := [{ kind := .duty, who := "State DOT performance targets", what := "represent anticipated performance outcome for all public roadways", scope := "within the State", quote := "represent the anticipated performance outcome for" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "a/4", some 4⟩, rules := [{ kind := .duty, who := "State DOT targets", what := "be reported in each HSIP annual report", when := "due after April 14, 2017", quote := "State DOT targets shall be reported" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "a/5", some 5⟩, rules := [{ kind := .duty, who := "State DOT", what := "include most recent 5 years of serious injury data", refs := [⟨UsLaw.Cfr.T23.«s490.207», "c", some 12⟩], quote := "The State DOT shall include, in" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "a/6", some 6⟩, rules := [{ kind := .prohibition, who := "State DOT", what := "change targets once submitted in HSIP annual report", exc := ["approved by FHWA"], refs := [⟨UsLaw.Cfr.T23.«s490.209», "a/1", some 1⟩], quote := "a State DOT shall not change" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "b", some 7⟩, rules := [{ kind := .permission, who := "State DOTs", what := "establish additional targets for portions of the State", refs := [⟨UsLaw.Cfr.T23.«s490.209», "a", some 0⟩], quote := "State DOTs may, as appropriate, for" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "b/1", some 8⟩, rules := [{ kind := .duty, who := "State DOT", what := "declare and describe boundaries used for each additional target", refs := [⟨UsLaw.Cfr.T23.«s490.213», "", none⟩], quote := "A State DOT shall declare and describe" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "b/2", some 9⟩, rules := [{ kind := .permission, who := "State DOTs", what := "select urbanized area boundaries and single non-urbanized area boundary", quote := "State DOTs may select any number" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "b/3", some 10⟩, rules := [{ kind := .duty, who := "State DOT", what := "contain additional target boundaries within State geographic boundary", quote := "The boundaries used by the State DOT" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "b/4", some 11⟩, rules := [{ kind := .duty, who := "State DOTs", what := "evaluate separately and report progress of each additional target", quote := "State DOTs shall evaluate separately the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "c", some 12⟩, rules := [{ kind := .duty, who := "MPOs", what := "establish performance targets for each identified measure", refs := [⟨UsLaw.Cfr.T23.«s490.207», "a", some 0⟩], quote := "The Metropolitan Planning Organizations (MPO) shall" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "c/1", some 13⟩, rules := [{ kind := .duty, who := "MPOs", what := "establish targets not later than 180 days after State", quote := "MPOs shall establish targets not later" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "c/2", some 14⟩, rules := [{ kind := .duty, who := "MPO target", what := "represent performance outcomes anticipated for same calendar year", quote := "MPO target shall represent performance outcomes" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "c/3", some 15⟩, rules := [{ kind := .duty, who := "State DOT", what := "provide MPO targets to FHWA upon request", quote := "State DOT must be able to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "c/4", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "c/4/i", some 17⟩, rules := [{ kind := .permission, who := "MPOs", what := "agree to plan and program projects contributing to targets", quote := "Agreeing to plan and program projects" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "c/4/ii", some 18⟩, rules := [{ kind := .permission, who := "MPOs", what := "commit to quantifiable target for metropolitan planning area", quote := "Committing to a quantifiable target for" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "c/5", some 19⟩, rules := [{ kind := .duty, who := "MPOs", what := "report VMT estimate and methodology used for rate targets", cond := ["establish quantifiable fatality or serious injury rate"], quote := "MPOs that establish quantifiable fatality rate" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "c/6", some 20⟩, rules := [{ kind := .duty, who := "MPO targets", what := "represent anticipated outcome for all metropolitan public roadways", refs := [⟨UsLaw.Cfr.T23.«s490.209», "c/4", some 16⟩], quote := "MPO targets established under paragraph (c)(4)" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "d/1", some 22⟩, rules := [{ kind := .duty, who := "State DOT and MPOs", what := "coordinate on target establishment to ensure consistency", quote := "State DOT and relevant MPOs shall" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.209», "d/2", some 23⟩, rules := [{ kind := .duty, who := "multi-State MPOs", what := "plan and program safety projects supporting targets per State", refs := [⟨UsLaw.Cfr.T23.«s490.209», "c/4/i", some 17⟩], quote := "MPOs with multi-State boundaries that agree" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23] }
-
-noncomputable def c_s490_211 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.211»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.211», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.211», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "FHWA", what := "determine fatality number target progress using final FARS data", refs := [⟨UsLaw.Usc.T23.«s148», "i", some 190⟩], quote := "Final FARS data for the fatality" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.211», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "FHWA", what := "determine fatality rate target progress using FARS and HPMS", refs := [⟨UsLaw.Usc.T23.«s148», "i", some 190⟩], quote := "Final FARS and HPMS data for" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.211», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "FHWA", what := "determine non-motorized fatality target progress using final FARS", refs := [⟨UsLaw.Usc.T23.«s148», "i", some 190⟩], quote := "Final FARS data for the non-motorized" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.211», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "FHWA", what := "determine serious injuries number target progress using State data", refs := [⟨UsLaw.Usc.T23.«s148», "i", some 190⟩], quote := "State reported data for the serious" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.211», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "FHWA", what := "determine serious injuries rate progress using State and HPMS", refs := [⟨UsLaw.Usc.T23.«s148», "i", some 190⟩], quote := "State reported data and HPMS data" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.211», "a/6", some 6⟩, rules := [{ kind := .procedure, who := "FHWA", what := "determine non-motorized serious injuries progress using State data", refs := [⟨UsLaw.Usc.T23.«s148», "i", some 190⟩], quote := "State reported data for the non-motorized" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.211», "b", some 7⟩, rules := [{ kind := .procedure, who := "FHWA", what := "take serious injury data from HSIP report", quote := "State-reported serious injury data and non-motorized" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.211», "c", some 8⟩, rules := [{ kind := .duty, who := "FHWA", what := "evaluate whether State DOT met or made significant progress", quote := "FHWA will evaluate whether a State" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.211», "c/1", some 9⟩, rules := [{ kind := .prohibition, who := "FHWA", what := "evaluate additional targets established under § 490.209(b)", refs := [⟨UsLaw.Cfr.T23.«s490.209», "b", some 7⟩], quote := "FHWA will not evaluate any additional" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.211», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.211», "c/2/i", some 11⟩, rules := [{ kind := .effect, who := "State DOT", what := "deemed to meet or make significant progress", cond := ["at least four targets are met"], refs := [⟨UsLaw.Cfr.T23.«s490.207», "a", some 0⟩], quote := "at least four of the performance" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.211», "c/2/ii", some 12⟩, rules := [{ kind := .effect, who := "State DOT", what := "deemed to meet or make progress if outcome improved", cond := ["outcome less than prior 5-year rolling average"], refs := [⟨UsLaw.Cfr.T23.«s490.207», "a", some 0⟩], quote := "outcome for a performance measure is" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.211», "d", some 13⟩, rules := [{ kind := .duty, who := "State DOT", what := "comply with 23 U.S.C. 148(i) for subsequent fiscal year", cond := ["targets not met or significant progress not made"], refs := [⟨UsLaw.Cfr.T23.«s490.211», "c", some 8⟩, ⟨UsLaw.Usc.T23.«s148», "i", some 190⟩], quote := "State DOT must comply with 23" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.211», "e", some 14⟩, rules := [{ kind := .duty, who := "FHWA", what := "evaluate progress annually starting after calendar year following first targets", quote := "FHWA will first evaluate whether a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s490_213 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.213»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.213», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOT", what := "report established targets to FHWA in HSIP report", quote := "targets established by the State DOT" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.213», "b", some 1⟩, rules := [{ kind := .duty, who := "MPOs", what := "report established safety targets annually to respective State DOT", quote := "MPOs shall annually report their established" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.213», "c", some 2⟩, rules := [{ kind := .duty, who := "MPOs", what := "report baseline safety performance, VMT estimate, and progress", quote := "MPOs shall report baseline safety performance" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.213», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "MPOs", what := "report fatality number based on final FARS data", quote := "Final FARS data for the fatality" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.213», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "MPOs", what := "report fatality rate based on FARS and VMT", quote := "Final FARS and MPO VMT estimate" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.213», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "MPOs", what := "report non-motorized fatality number based on FARS", quote := "Final FARS data for the non-motorized" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.213», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "MPOs", what := "report serious injuries number based on State reported data", quote := "State reported data for the serious" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.213», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "MPOs", what := "report serious injuries rate based on State data and VMT", quote := "State reported data and MPO VMT" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.213», "c/6", some 8⟩, rules := [{ kind := .procedure, who := "MPOs", what := "report non-motorized serious injuries number based on State data", quote := "State reported data for the non-motorized" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.11», "a", some 0⟩, rules := [{ kind := .duty, who := "NHTSA", what := "review State-submitted seat belt use rate information for 1996 and 1997", refs := [⟨UsLaw.Cfr.T23.«s1240.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1240.11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s1240.11», "a/3", some 3⟩, ⟨UsLaw.Cfr.T23.«s1240.11», "a/4", some 4⟩], quote := "review available seat belt use rate" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.11», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.11», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.11», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.11», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.11», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.11», "b/1", some 6⟩, rules := [{ kind := .effect, who := "State seat belt use rate", what := "accepted if satisfying paragraphs (a)(1) through (a)(4)", cond := ["satisfies (a)(1), (a)(2), (a)(3), and (a)(4)"], refs := [⟨UsLaw.Cfr.T23.«s1240.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1240.11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s1240.11», "a/3", some 3⟩, ⟨UsLaw.Cfr.T23.«s1240.11», "a/4", some 4⟩], quote := "Accepted as the State seat belt" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.11», "b/2", some 7⟩, rules := [{ kind := .effect, who := "State seat belt use rate", what := "accepted after adjustment under appendix A", cond := ["satisfies (a)(1) and (a)(2)", "fails (a)(3) or (a)(4)"], refs := [⟨UsLaw.Cfr.T23.«s1240.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1240.11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s1240.11», "a/3", some 3⟩, ⟨UsLaw.Cfr.T23.«s1240.11», "a/4", some 4⟩, ⟨UsLaw.Cfr.T23.«p1240/app-Appendix-A-to-Part-1240», "", none⟩], quote := "Accepted after adjustment in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.11», "b/3", some 8⟩, rules := [{ kind := .effect, who := "State seat belt use rate", what := "rejected and appendix B applies", cond := ["fails to satisfy paragraph (a)(1) or (a)(2)"], refs := [⟨UsLaw.Cfr.T23.«s1240.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1240.11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«p1240/app-Appendix-B-to-Part-1240», "", none⟩], quote := "Rejected, and the procedures of appendix" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s490_301 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.301»,
+noncomputable def c_s1240_12 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1240.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.301», "", none⟩, rules := [{ kind := .purpose, who := "FHWA", what := "implement pavement condition requirements under 23 U.S.C. 150(c)(3)", refs := [⟨UsLaw.Usc.T23.«s150», "c/3", some 15⟩, ⟨UsLaw.Cfr.T23.«s490.301», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s490.301», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.301», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.301», "d", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.301», "e", some 4⟩], quote := "The purpose of this subpart is" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.301», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.301», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.301», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.301», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.301», "e", some 4⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "a/1", some 1⟩, rules := [{ kind := .effect, who := "State seat belt use rates", what := "based on annual State survey satisfying 23 CFR part 1340", when := "beginning in calendar year 1998", quote := "based on a survey conducted each" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "State", what := "ineligible for allocations during second and third succeeding fiscal years", cond := ["fails to conduct conforming annual survey"], refs := [⟨UsLaw.Cfr.T23.«s1240.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1240.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1240.10», "a/2", some 2⟩], quote := "ineligible for an allocation of funds" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Each State", what := "submit survey seat belt rate and report to NHTSA", when := "by March 1st after survey calendar year", refs := [⟨UsLaw.Cfr.T23.«s1240.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1340.5», "", none⟩], quote := "submit to NHTSA, no later than" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "b/2", some 5⟩, rules := [{ kind := .duty, who := "NHTSA", what := "send written notice of survey approval or disapproval within 30 days", when := "within 30 days of receipt", refs := [⟨UsLaw.Cfr.T23.«s1240.12», "b/1", some 4⟩], quote := "Written notice of approval or disapproval" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "b/3", some 6⟩, rules := [{ kind := .permission, who := "State", what := "submit proposed survey methodology for advance review prior to conducting survey", refs := [⟨UsLaw.Cfr.T23.«s1340.5», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s1340.5», "b", some 6⟩], quote := "submit a description of its proposed" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "b/4", some 7⟩, rules := [{ kind := .duty, who := "NHTSA", what := "notify Governor's Representative in writing of proposed methodology compliance within 30 days", when := "within 30 days of receipt", refs := [⟨UsLaw.Cfr.T23.«s1240.12», "b/3", some 6⟩], quote := "inform the Governor's Representative for Highway" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "b/5", some 8⟩, rules := [{ kind := .duty, who := "State", what := "submit required information under paragraph (b)(1) notwithstanding advance submission", refs := [⟨UsLaw.Cfr.T23.«s1240.12», "b/1", some 4⟩, ⟨UsLaw.Cfr.T23.«s1240.12», "b/2", some 5⟩, ⟨UsLaw.Cfr.T23.«s1240.12», "b/3", some 6⟩], quote := "continues to be required to submit" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "c/1", some 10⟩, rules := [{ kind := .effect, who := "State survey", what := "deemed to comply with 23 CFR part 1340", cond := ["satisfies conditions (c)(1)(i), (ii), and (iii)"], when := "calendar year 1998", refs := [⟨UsLaw.Cfr.T23.«s1240.12», "c/1/i", some 11⟩, ⟨UsLaw.Cfr.T23.«s1240.12», "c/1/ii", some 12⟩, ⟨UsLaw.Cfr.T23.«s1240.12», "c/1/iii", some 13⟩, ⟨UsLaw.Usc.T23.«s153», "", none⟩], quote := "deemed to comply with the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "c/1/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "c/1/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "c/1/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "c/2", some 14⟩, rules := [{ kind := .duty, who := "State", what := "submit Governor's Representative certification and paragraph (b)(1) information", cond := ["meets paragraph (c)(1) requirements"], refs := [⟨UsLaw.Cfr.T23.«s1240.12», "b/1", some 4⟩, ⟨UsLaw.Cfr.T23.«s1240.12», "c/1", some 10⟩, ⟨UsLaw.Cfr.T23.«p1240/app-Appendix-C-to-Part-1240», "", none⟩], quote := "submit a certification signed by the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "c/3", some 15⟩, rules := [{ kind := .duty, who := "NHTSA", what := "send notice of certification acceptance or rejection within 30 days", when := "within 30 days of receipt", refs := [⟨UsLaw.Cfr.T23.«s1240.12», "c/2", some 14⟩], quote := "Written notice of acceptance or rejection" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "d", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "d/1", some 17⟩, rules := [{ kind := .effect, who := "State seat belt use rate", what := "accepted if determined under survey approved under paragraph (b)(2)", refs := [⟨UsLaw.Cfr.T23.«s1240.12», "b/2", some 5⟩], quote := "accepted as the State seat belt" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.12», "d/2", some 18⟩, rules := [{ kind := .effect, who := "State seat belt use rate", what := "accepted if 1998 survey requirements and certification are met", when := "for calendar year 1998 only", refs := [⟨UsLaw.Cfr.T23.«s1240.12», "c/1", some 10⟩, ⟨UsLaw.Cfr.T23.«s1240.12», "c/2", some 14⟩, ⟨UsLaw.Cfr.T23.«s1240.12», "c/3", some 15⟩], quote := "For calendar year 1998 only," }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
-noncomputable def c_s490_303 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.303»,
+noncomputable def c_s1240_13 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1240.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.303», "", none⟩, rules := [{ kind := .other, who := "subpart", what := "applies to mainline highways on Interstate and non-Interstate NHS", quote := "performance measures in this subpart are" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.13», "", none⟩, rules := [{ kind := .effect, who := "national average seat belt use rate", what := "sum of individual State rates weighted under appendix D", refs := [⟨UsLaw.Cfr.T23.«p1240/app-Appendix-D-to-Part-1240», "", none⟩], quote := "sum of the individual State seat" }] }],
     worded := [none] }
 
-noncomputable def c_s490_305 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.305»,
+noncomputable def c_s1240_14 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1240.14»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.305», "", none⟩, rules := [{ kind := .definition, who := "Asphalt pavements", what := "pavements where top-most surface is constructed with asphalt materials", quote := "Asphalt pavements means pavements where the" },
-        { kind := .definition, who := "Continuously Reinforced Concrete Pavements", what := "pavements constructed of reinforced Portland cement concrete without joints", quote := "Continuously Reinforced Concrete Pavements (CRCP)" },
-        { kind := .definition, who := "Cracking", what := "unintentional break in continuous surface of a pavement", quote := "Cracking means an unintentional break in" },
-        { kind := .definition, who := "Faulting", what := "vertical misalignment of pavement joints in Portland Cement Concrete", quote := "" },
-        { kind := .definition, who := "International Roughness Index", what := "statistic used to estimate amount of roughness in profile", quote := "" },
-        { kind := .definition, who := "Jointed concrete pavements", what := "pavements constructed of Portland cement concrete with joints", quote := "" },
-        { kind := .definition, who := "Pavement", what := "hard surfaced travel lanes of any highway", quote := "" },
-        { kind := .definition, who := "Pavement section", what := "nominally 0.1 mile-long reported segment defining pavement condition", quote := "" },
-        { kind := .definition, who := "Present Serviceability Rating", what := "observation based system used to rate pavements", quote := "" },
-        { kind := .definition, who := "Punchout", what := "CRCP distress breaking up between cracks and edge", scope := "CRCP", quote := "" },
-        { kind := .definition, who := "Rutting", what := "longitudinal surface depressions derived from transverse profile measurements", quote := "" },
-        { kind := .definition, who := "Sampling", what := "measuring pavement conditions on short section as statistical representation", quote := "" },
-        { kind := .prohibition, who := "State DOTs", what := "use sampling to measure or rate NHS pavement conditions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.305», "1", some 0⟩, rules := [{ kind := .definition, who := "Cracking Percent", what := "percentage of pavement section area exhibiting visible cracking", scope := "asphalt pavements", quote := "Cracking Percent is the percentage of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.305», "2", some 1⟩, rules := [{ kind := .definition, who := "Cracking Percent", what := "percentage of concrete slabs exhibiting cracking", scope := "jointed concrete pavements", quote := "Cracking Percent is the percentage of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.305», "3", some 2⟩, rules := [{ kind := .definition, who := "Cracking Percent", what := "percentage of surface with longitudinal cracks, punchouts, spalling", scope := "CRCP", quote := "Cracking Percent is the percentage of" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s490_307 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.307»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.307», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.307», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Interstate Good measure", what := "percentage of Interstate System pavements in Good condition", refs := [⟨UsLaw.Cfr.T23.«s490.313», "", none⟩], quote := "Percentage of pavements of the Interstate" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.307», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Interstate Poor measure", what := "percentage of Interstate System pavements in Poor condition", refs := [⟨UsLaw.Cfr.T23.«s490.313», "", none⟩], quote := "Percentage of pavements of the Interstate" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.307», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Non-Interstate Good measure", what := "percentage of non-Interstate NHS pavements in Good condition", refs := [⟨UsLaw.Cfr.T23.«s490.313», "", none⟩], quote := "Percentage of pavements of the non-Interstate" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.307», "a/4", some 4⟩, rules := [{ kind := .effect, who := "Non-Interstate Poor measure", what := "percentage of non-Interstate NHS pavements in Poor condition", refs := [⟨UsLaw.Cfr.T23.«s490.313», "", none⟩], quote := "Percentage of pavements of the non-Interstate" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.307», "b", some 5⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect data, calculate pavement metrics, and report to FHWA", refs := [⟨UsLaw.Cfr.T23.«s490.309», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.311», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.313», "", none⟩], quote := "State DOTs will collect data using" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s490_309 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.309»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report four condition metrics and three inventory data elements", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.307», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.313», "", none⟩], quote := "State DOTs shall report four condition" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b", some 1⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect data per HPMS to report metrics or PSR", quote := "State DOTs shall collect data in" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/1/i/A", some 4⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect Interstate data from full extent of mainline highway", scope := "Interstate System", quote := "From the full extent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/1/i/B", some 5⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect Interstate data in rightmost or consistent travel lane", scope := "Interstate System", quote := "In the rightmost travel lane or" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/1/i/C", some 6⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect Interstate data continuously for 0.10 mile section lengths", amt := "max 0.11 mile", scope := "Interstate System", quote := "Continuously collected in a manner that" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/1/i/D", some 7⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect Interstate data in at least one travel direction", scope := "Interstate System", quote := "In at least one direction of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/1/i/E", some 8⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect Interstate data on an annual frequency", scope := "Interstate System", quote := "On an annual frequency." }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/1/ii", some 9⟩, rules := [{ kind := .prohibition, who := "State DOTs", what := "estimate Interstate conditions from data samples of full extent", scope := "Interstate System", quote := "Estimating conditions from data samples of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/1/iii", some 10⟩, rules := [{ kind := .permission, who := "State DOTs", what := "collect and report Interstate condition data separately per direction", scope := "Interstate System", quote := "State DOTs may collect and report" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/1/iv", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/1/iv/A", some 12⟩, rules := [{ kind := .duty, who := "State DOTs", what := "determine Interstate PSR as value from 0 to 5", cond := ["speed limit under 40 MPH"], scope := "Interstate System", quote := "PSR shall be determined as a" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/1/iv/B", some 13⟩, rules := [{ kind := .power, who := "FHWA", what := "approve alternative methods to estimate PSR per HPMS Field Manual", quote := "Alternative pavement condition methods may be" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/1/iv/C", some 14⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect Interstate PSR continuously in uniform 0.10 mile lengths", amt := "max 0.11 mile", scope := "Interstate System", quote := "PSR data shall be continuously collected" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/1/iv/D", some 15⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect Interstate PSR in at least one direction", scope := "Interstate System", quote := "PSR data shall be collected in" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/1/iv/E", some 16⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect Interstate PSR on an annual frequency", scope := "Interstate System", quote := "PSR data shall be collected on" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/i/A", some 19⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect non-Interstate IRI from full extent of mainline highway", scope := "non-Interstate NHS", quote := "From the full extent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/i/B", some 20⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect non-Interstate IRI in rightmost or consistent lane", scope := "non-Interstate NHS", quote := "In the rightmost travel lane or" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/i/C", some 21⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect non-Interstate IRI continuously in 0.10 mile section lengths", amt := "max 0.11 mile", scope := "non-Interstate NHS", quote := "Continuously collected in a manner that" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/i/D", some 22⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect non-Interstate IRI in one direction of travel", scope := "non-Interstate NHS", quote := "In one direction of travel; and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/i/E", some 23⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect non-Interstate IRI on a biennial frequency", scope := "non-Interstate NHS", quote := "On a biennial frequency." }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/i/F", some 24⟩, rules := [{ kind := .prohibition, who := "State DOTs", what := "estimate non-Interstate IRI metrics from data samples", scope := "non-Interstate NHS", quote := "Estimating IRI metrics from data samples" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/ii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/ii/A", some 26⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect non-Interstate cracking, rutting, faulting on full extent", scope := "non-Interstate NHS", quote := "On the full extent (no sampling)" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/ii/B", some 27⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect non-Interstate cracking, rutting, faulting in rightmost lane", scope := "non-Interstate NHS", quote := "In the rightmost travel lane or" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/ii/C", some 28⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect non-Interstate cracking, rutting continuously in 0.10 mile sections", amt := "max 0.11 mile", scope := "non-Interstate NHS", quote := "Continuously collected in a manner that" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/ii/D", some 29⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect non-Interstate cracking, rutting in one travel direction", scope := "non-Interstate NHS", quote := "In one direction of travel; and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/ii/E", some 30⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect non-Interstate cracking, rutting on at least biennial frequency", scope := "non-Interstate NHS", quote := "On at least a biennial frequency." }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/ii/F", some 31⟩, rules := [{ kind := .prohibition, who := "State DOTs", what := "estimate non-Interstate cracking, rutting, faulting from data samples", scope := "non-Interstate NHS", quote := "Estimating conditions from data samples of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/iii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/iii/A", some 33⟩, rules := [{ kind := .duty, who := "State DOTs", what := "determine non-Interstate PSR as 0 to 5 value", cond := ["speed limit under 40 MPH"], scope := "non-Interstate NHS", quote := "PSR shall be determined as a" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/iii/B", some 34⟩, rules := [{ kind := .power, who := "FHWA", what := "approve alternative pavement condition methods to estimate PSR", quote := "Alternative pavement condition methods may be" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/iii/C", some 35⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect non-Interstate PSR continuously in uniform 0.10 mile lengths", amt := "max 0.11 mile", scope := "non-Interstate NHS", quote := "PSR data shall be continuously collected" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/iii/D", some 36⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect non-Interstate PSR in one direction of travel", scope := "non-Interstate NHS", quote := "PSR data shall be collected in" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/2/iii/E", some 37⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect non-Interstate PSR on at least biennial frequency", scope := "non-Interstate NHS", quote := "PSR data shall be collected on" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/3", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/3/i", some 39⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect IRI data with device conforming to AASHTO M328-14", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩], quote := "device to collect data needed to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/3/ii", some 40⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect IRI data in accordance with AASHTO R57-14", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩], quote := "method to collect data needed to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/3/iii", some 41⟩, rules := [{ kind := .permission, who := "State DOTs", what := "use alternate method or PSR for speeds under 40 MPH", refs := [⟨UsLaw.Cfr.T23.«s490.309», "b/1/iv", some 11⟩, ⟨UsLaw.Cfr.T23.«s490.309», "b/2/iii", some 32⟩], quote := "alternate method for estimation of IRI" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/3/iv", some 42⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect Cracking Percent data in accordance with HPMS Field Manual", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩], quote := "method to collect data needed to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/3/v", some 43⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect CRCP Cracking Percent data per HPMS Field Manual", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩], quote := "For CRCP the method to collect" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/3/vi", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/3/vi/A", some 45⟩, rules := [{ kind := .permission, who := "State DOTs", what := "collect rutting data via 5-Point Collection under AASHTO R48-10", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩], quote := "A 5-Point Collection of Rutting" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/3/vi/B", some 46⟩, rules := [{ kind := .permission, who := "State DOTs", what := "collect rutting data via Automated Transverse Profile per HPMS", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩], quote := "An Automated Transverse Profile Data method" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "b/3/vii", some 47⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect faulting data in accordance with AASHTO R36-13", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩], quote := "method to collect data needed to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "c", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "c/1", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "c/1/i", some 50⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect inventory data for full extent of mainline NHS", scope := "NHS", quote := "For the full extent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "c/1/ii", some 51⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect inventory data in required directions of travel", scope := "NHS", quote := "In at least one direction of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "c/1/iii", some 52⟩, rules := [{ kind := .duty, who := "State DOTs", what := "collect inventory data annually on Interstate, biennially on non-Interstate", scope := "NHS", quote := "On an annual frequency on the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.309», "c/2", some 53⟩, rules := [{ kind := .prohibition, who := "State DOTs", what := "estimate inventory data elements from samples of full extent", scope := "NHS", quote := "Estimating data elements from samples of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53] }
-
-noncomputable def c_s490_311 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.311»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "a", some 0⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "calculate condition metrics and inventory data per HPMS Field Manual", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩], quote := "The condition metrics and inventory data" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/1/i", some 3⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "compute IRI metric from pavement profile data per AASHTO R43-13", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩], quote := "Shall be computed from pavement profile" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report IRI metric in inches per mile for each section", quote := "Shall be reported for all pavements" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/1/iii", some 5⟩, rules := [{ kind := .prohibition, who := "State DOTs", what := "not estimate IRI metric from PSR or observation-based method", exc := ["permitted in § 490.309(b)(3)(iii)"], refs := [⟨UsLaw.Cfr.T23.«s490.309», "b/3/iii", some 41⟩], quote := "Shall not be estimated from a" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/2/i", some 7⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "compute Cracking_Percent as percentage of total area visible cracks", scope := "asphalt pavements", quote := "Cracking__Percent metric shall be computed as" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/2/ii", some 8⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "compute rutting metric as average depth of rutting in inches", scope := "asphalt pavements", quote := "rutting metric shall be computed as" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/3", some 9⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "compute Cracking_Percent excluding transverse cracking for CRCP", scope := "CRCP", quote := "For CRCP, the Cracking__Percent metric" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/4/i", some 11⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "compute Cracking_Percent as percentage of slabs exhibiting cracking", scope := "jointed concrete pavements", quote := "Cracking__Percent metric shall be computed as" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/4/ii", some 12⟩, rules := [{ kind := .effect, who := "partial slabs", what := "contribute to section containing majority of slab length", scope := "jointed concrete pavements", quote := "Partial slabs shall contribute to the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/4/iii", some 13⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "compute faulting metric as average height in inches between slabs", scope := "jointed concrete pavements", quote := "faulting metric shall be computed as" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/5/i", some 15⟩, rules := [{ kind := .permission, who := "State DOTs", what := "use PSR as alternative to IRI, cracking, rutting, faulting", cond := ["speed limit less than 40 MPH"], scope := "mainline non-Interstate NHS", quote := "present serviceability rating (PSR) may be" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/5/ii", some 16⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "determine PSR as 0 to 5 value per HPMS", quote := "PSR shall be determined as a" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "b/5/iii", some 17⟩, rules := [{ kind := .permission, who := "State DOTs", what := "use alternative pavement condition methods with prior FHWA approval", refs := [⟨UsLaw.Cfr.T23.«s490.311», "b/5", some 14⟩], quote := "Alternative pavement condition methods may be" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "c", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "c/1", some 19⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report pavement condition metrics in uniform 0.1 mile section lengths", quote := "Pavement condition metrics shall be reported" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "c/2", some 20⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report single value for each relevant condition metric per section", quote := "Each measured section shall have a" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "c/3", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "c/3/i", some 22⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report State_Code, Route_ID, Begin_Point, and End_Point per HPMS", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩], quote := "State__Code, Route__ID, Begin__Point, and End__Point" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "c/3/ii", some 23⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report Year_Record as four-digit year for data represented", quote := "Year__Record shall be reported as the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "c/3/iii", some 24⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report Value_Date as month and year of data collection", quote := "Value__Date shall be reported as the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "c/4", some 25⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report Interstate condition metric sections to HPMS by April 15", when := "annually by April 15", scope := "Interstate System", quote := "Sections for the four condition metrics" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "c/5", some 26⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report non-Interstate NHS condition metric sections to HPMS by June 15", when := "annually by June 15", scope := "non-Interstate NHS", quote := "Sections for the four condition metrics" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "d", some 27⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report Through_Lanes, Surface_Type, Structure_Type to HPMS per Chapter 4", scope := "NHS", quote := "three inventory data elements, Through__Lanes, Surface__Type," }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "d/1", some 28⟩, rules := [{ kind := .exemption, who := "State DOTs", what := "reporting inventory data items not required to meet 0.1 mile", quote := "Section Lengths for the three inventory" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "d/2", some 29⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report three inventory data elements to HPMS by April 15", when := "annually by April 15", scope := "Interstate System", quote := "three inventory data elements shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.311», "d/3", some 30⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report three inventory data elements to HPMS by June 15", when := "by June 15", scope := "non-Interstate NHS", quote := "three inventory data elements shall be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
-
-noncomputable def c_s490_313 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.313»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "a", some 0⟩, rules := [{ kind := .procedure, who := "State DOTs, MPOs, FHWA", what := "calculate and use pavement measures per this section", refs := [⟨UsLaw.Cfr.T23.«s490.109», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.307», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.317», "", none⟩], quote := "pavement measures in § 490.307 shall" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "pavement section", what := "have Good IRI rating", cond := ["IRI value is less than 95"], quote := "IRI rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "pavement section", what := "have Fair IRI rating", cond := ["IRI value between 95 and 170"], quote := "IRI rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "pavement section", what := "have Poor IRI rating", cond := ["IRI value is greater than 170"], quote := "IRI rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/2/i/A", some 8⟩, rules := [{ kind := .effect, who := "asphalt pavement section", what := "have Good cracking rating", cond := ["Cracking_Percent is less than 5 percent"], quote := "cracking rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/2/i/B", some 9⟩, rules := [{ kind := .effect, who := "asphalt pavement section", what := "have Fair cracking rating", cond := ["Cracking_Percent between 5 and 20 percent"], quote := "cracking rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/2/i/C", some 10⟩, rules := [{ kind := .effect, who := "asphalt pavement section", what := "have Poor cracking rating", cond := ["Cracking_Percent greater than 20 percent"], quote := "cracking rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/2/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/2/ii/A", some 12⟩, rules := [{ kind := .effect, who := "jointed concrete pavement section", what := "have Good cracking rating", cond := ["Cracking_Percent is less than 5 percent"], quote := "cracking rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/2/ii/B", some 13⟩, rules := [{ kind := .effect, who := "jointed concrete pavement section", what := "have Fair cracking rating", cond := ["Cracking_Percent between 5 and 15 percent"], quote := "cracking rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/2/ii/C", some 14⟩, rules := [{ kind := .effect, who := "jointed concrete pavement section", what := "have Poor cracking rating", cond := ["Cracking_Percent greater than 15 percent"], quote := "cracking rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/2/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/2/iii/A", some 16⟩, rules := [{ kind := .effect, who := "CRCP section", what := "have Good cracking rating", cond := ["Cracking_Percent is less than 5 percent"], quote := "cracking rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/2/iii/B", some 17⟩, rules := [{ kind := .effect, who := "CRCP section", what := "have Fair cracking rating", cond := ["Cracking_Percent between 5 and 10 percent"], quote := "cracking rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/2/iii/C", some 18⟩, rules := [{ kind := .effect, who := "CRCP section", what := "have Poor cracking rating", cond := ["Cracking_Percent greater than 10 percent"], quote := "cracking rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/3", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/3/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/3/i/A", some 21⟩, rules := [{ kind := .effect, who := "asphalt pavement section", what := "have Good rutting rating", cond := ["rutting value is less than 0.20 inches"], quote := "rutting rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/3/i/B", some 22⟩, rules := [{ kind := .effect, who := "asphalt pavement section", what := "have Fair rutting rating", cond := ["rutting value between 0.20 and 0.40"], quote := "rutting rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/3/i/C", some 23⟩, rules := [{ kind := .effect, who := "asphalt pavement section", what := "have Poor rutting rating", cond := ["rutting value greater than 0.40 inches"], quote := "rutting rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/3/ii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/3/ii/A", some 25⟩, rules := [{ kind := .effect, who := "jointed concrete pavement section", what := "have Good faulting rating", cond := ["faulting value is less than 0.10"], quote := "faulting rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/3/ii/B", some 26⟩, rules := [{ kind := .effect, who := "jointed concrete pavement section", what := "have Fair faulting rating", cond := ["faulting value between 0.10 and 0.15"], quote := "faulting rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/3/ii/C", some 27⟩, rules := [{ kind := .effect, who := "jointed concrete pavement section", what := "have Poor faulting rating", cond := ["faulting value greater than 0.15"], quote := "faulting rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/4", some 28⟩, rules := [{ kind := .duty, who := "FHWA", what := "determine reported HPMS section has missing, invalid, or unresolved data", cond := ["data requirements unmet or data insufficient"], refs := [⟨UsLaw.Cfr.T23.«s490.109», "d/2", some 11⟩, ⟨UsLaw.Cfr.T23.«s490.309», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.311», "c", some 18⟩, ⟨UsLaw.Cfr.T23.«s490.317», "b", some 1⟩], quote := "FHWA will determine that a reported" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/4/i", some 29⟩, rules := [{ kind := .duty, who := "State DOTs", what := "limit missing, invalid, unresolved lane-miles to 5 percent and report reason", amt := "5 percent", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.313», "f/1", some 46⟩], quote := "Total mainline lane-miles of missing, invalid," }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "b/4/ii", some 30⟩, rules := [{ kind := .effect, who := "State DOTs", what := "calculate conditions based on timely reported data or face noncompliance penalties", refs := [⟨UsLaw.Cfr.T23.«s420.105», "b", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.107», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.309», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.311», "c/4", some 25⟩, ⟨UsLaw.Cfr.T23.«s490.311», "c/5", some 26⟩, ⟨UsLaw.Cfr.T23.«s490.315», "", none⟩], quote := "Calculation of overall pavement conditions in" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "c", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "c/1", some 32⟩, rules := [{ kind := .effect, who := "pavement section", what := "have Good overall condition", cond := ["all three ratings are Good"], scope := "asphalt and jointed concrete", quote := "rated an overall condition of Good" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "c/2", some 33⟩, rules := [{ kind := .effect, who := "pavement section", what := "have Poor overall condition", cond := ["two or more ratings are Poor"], scope := "asphalt and jointed concrete", quote := "rated an overall condition of Poor" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "c/3", some 34⟩, rules := [{ kind := .effect, who := "pavement section", what := "have Fair overall condition", exc := ["meeting criteria in (c)(1) or (c)(2)"], scope := "asphalt and jointed concrete", refs := [⟨UsLaw.Cfr.T23.«s490.313», "c/1", some 32⟩, ⟨UsLaw.Cfr.T23.«s490.313», "c/2", some 33⟩], quote := "rated an overall condition of Fair" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "c/4", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "c/4/i", some 36⟩, rules := [{ kind := .effect, who := "pavement section", what := "have Good PSR rating", cond := ["PSR is equal to or greater than 4.0"], quote := "PSR rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "c/4/ii", some 37⟩, rules := [{ kind := .effect, who := "pavement section", what := "have Fair PSR rating", cond := ["PSR is between 2.0 and 4.0"], quote := "PSR rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "c/4/iii", some 38⟩, rules := [{ kind := .effect, who := "pavement section", what := "have Poor PSR rating", cond := ["PSR is less than or equal 2.0"], quote := "PSR rating for the pavement section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "d", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "d/1", some 40⟩, rules := [{ kind := .effect, who := "CRCP section", what := "have Good overall condition", cond := ["both IRI and Cracking_Percent are Good"], scope := "CRCP", quote := "rated an overall condition of Good" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "d/2", some 41⟩, rules := [{ kind := .effect, who := "CRCP section", what := "have Poor overall condition", cond := ["both IRI and Cracking_Percent are Poor"], scope := "CRCP", quote := "rated an overall condition of Poor" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "d/3", some 42⟩, rules := [{ kind := .effect, who := "CRCP section", what := "have Fair overall condition", exc := ["meeting criteria in (d)(1) or (d)(2)"], scope := "CRCP", refs := [⟨UsLaw.Cfr.T23.«s490.313», "d/1", some 40⟩, ⟨UsLaw.Cfr.T23.«s490.313», "d/2", some 41⟩], quote := "rated an overall condition of Fair" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "d/4", some 43⟩, rules := [{ kind := .effect, who := "CRCP section", what := "have overall condition equal to PSR condition rating", cond := ["posted speed limit less than 40 MPH"], refs := [⟨UsLaw.Cfr.T23.«s490.313», "c/4", some 35⟩], quote := "overall condition equal to the PSR" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "e", some 44⟩, rules := [{ kind := .exemption, who := "State DOTs", what := "exempt from (c) and (d) until data collection cycles end", refs := [⟨UsLaw.Cfr.T23.«s490.313», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.313», "c", some 31⟩, ⟨UsLaw.Cfr.T23.«s490.313», "c/4", some 35⟩, ⟨UsLaw.Cfr.T23.«s490.313», "d", some 39⟩, ⟨UsLaw.Cfr.T23.«s490.313», "d/4", some 43⟩], quote := "State DOTs shall not be subject" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "f", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "f/1", some 46⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "exclude bridges, unpaved surfaces, and other surface types", refs := [⟨UsLaw.Cfr.T23.«s490.307», "", none⟩], quote := "Bridges shall be excluded prior to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "f/2", some 47⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "compute percentage of Interstate lane-miles in Good condition", refs := [⟨UsLaw.Cfr.T23.«s490.307», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.313», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.313», "b/4/i", some 29⟩, ⟨UsLaw.Cfr.T23.«s490.313», "c", some 31⟩, ⟨UsLaw.Cfr.T23.«s490.313», "f/1", some 46⟩], quote := "measure for percentage of lane-miles of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "f/3", some 48⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "compute percentage of Interstate lane-miles in Poor condition", refs := [⟨UsLaw.Cfr.T23.«s490.307», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.313», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.313», "b/4/i", some 29⟩, ⟨UsLaw.Cfr.T23.«s490.313», "c", some 31⟩, ⟨UsLaw.Cfr.T23.«s490.313», "f/1", some 46⟩], quote := "percentage of lane-miles of the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "f/4", some 49⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "compute percentage of non-Interstate NHS lane-miles in Good condition", refs := [⟨UsLaw.Cfr.T23.«s490.307», "a/3", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.313», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.313», "b/4/i", some 29⟩, ⟨UsLaw.Cfr.T23.«s490.313», "c", some 31⟩, ⟨UsLaw.Cfr.T23.«s490.313», "d", some 39⟩, ⟨UsLaw.Cfr.T23.«s490.313», "f/1", some 46⟩], quote := "percentage of lane-miles of the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.313», "f/5", some 50⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "compute percentage of non-Interstate NHS lane-miles in Poor condition", refs := [⟨UsLaw.Cfr.T23.«s490.307», "a/4", some 4⟩, ⟨UsLaw.Cfr.T23.«s490.313», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.313», "b/4/i", some 29⟩, ⟨UsLaw.Cfr.T23.«s490.313», "c", some 31⟩, ⟨UsLaw.Cfr.T23.«s490.313», "d", some 39⟩, ⟨UsLaw.Cfr.T23.«s490.313», "f/1", some 46⟩], quote := "percentage of lane-miles of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50] }
-
-noncomputable def c_s490_315 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.315»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.315», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOTs", what := "maintain percentage of Interstate in Poor condition at or below 5.0", exc := ["within State of Alaska"], amt := "5.0 percent", scope := "Interstate System", refs := [⟨UsLaw.Cfr.T23.«s490.313», "f/3", some 48⟩, ⟨UsLaw.Cfr.T23.«s490.315», "b", some 1⟩, ⟨UsLaw.Usc.T23.«s119», "f/1", some 61⟩], quote := "percentage of lane-miles of Interstate System" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.315», "b", some 1⟩, rules := [{ kind := .duty, who := "Alaska", what := "maintain percentage of Interstate in Poor condition at or below 10.0", amt := "10.0 percent", scope := "State of Alaska", refs := [⟨UsLaw.Cfr.T23.«s490.313», "f/3", some 48⟩, ⟨UsLaw.Usc.T23.«s119», "f/1", some 61⟩], quote := "within the State of Alaska, as" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s490_317 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.317»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.317», "a", some 0⟩, rules := [{ kind := .duty, who := "FHWA", what := "compute percentage of Interstate lane-miles in Poor condition annually", refs := [⟨UsLaw.Cfr.T23.«s490.313», "f/3", some 48⟩], quote := "FHWA shall compute the Percentage of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.317», "b", some 1⟩, rules := [{ kind := .duty, who := "FHWA", what := "extract HPMS Interstate pavement condition data annually on June 15", when := "June 15 annually", quote := "FHWA shall extract data contained within" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.317», "c", some 2⟩, rules := [{ kind := .duty, who := "FHWA", what := "determine State DOT compliance with § 490.315 and 23 U.S.C. 119(f)(1)", refs := [⟨UsLaw.Cfr.T23.«s490.315», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s490.315», "b", some 1⟩, ⟨UsLaw.Usc.T23.«s119», "f/1", some 61⟩], quote := "FHWA shall determine if a State" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.317», "d", some 3⟩, rules := [{ kind := .duty, who := "FHWA", what := "notify State DOTs of compliance prior to October 1", when := "prior to October 1 annually", refs := [⟨UsLaw.Usc.T23.«s119», "f/1", some 61⟩], quote := "FHWA will notify State DOTs of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.317», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.317», "e/1", some 5⟩, rules := [{ kind := .duty, who := "noncompliant State DOT", what := "obligate required minimum NHPP funds for Interstate maintenance", refs := [⟨UsLaw.Usc.T23.«s104», "b/1", some 13⟩, ⟨UsLaw.Usc.T23.«s119», "", none⟩, ⟨UsLaw.Usc.T23.«s119», "f/1", some 61⟩], quote := "Obligate, from the amounts apportioned to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.317», "e/2", some 6⟩, rules := [{ kind := .duty, who := "noncompliant State DOT", what := "transfer 10 percent of 2009 Interstate Maintenance funds to NHPP", amt := "10 percent", refs := [⟨UsLaw.Usc.T23.«s104», "b/1", some 13⟩, ⟨UsLaw.Usc.T23.«s104», "b/2", some 14⟩, ⟨UsLaw.Usc.T23.«s119», "", none⟩, ⟨UsLaw.Usc.T23.«s119», "f/1", some 61⟩, ⟨UsLaw.Usc.T23.«s133», "d", some 40⟩], quote := "Transfer, from the amounts apportioned to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s490_319 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.319»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.319», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.319», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report Interstate pavement condition metrics to HPMS by April 15", when := "annually by April 15", scope := "Interstate System", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.307», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.307», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.311», "", none⟩], quote := "pavement condition metrics specified in § 490.311" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.319», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report Interstate data elements to HPMS by April 15", when := "annually by April 15", scope := "Interstate System", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.309», "c", some 48⟩], quote := "data elements specified in § 490.309(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.319», "b", some 3⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report non-Interstate NHS condition metrics to HPMS by June 15", when := "annually by June 15", scope := "non-Interstate NHS", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.307», "a/3", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.307», "a/4", some 4⟩, ⟨UsLaw.Cfr.T23.«s490.311», "", none⟩], quote := "report to the HPMS no later" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.319», "c", some 4⟩, rules := [{ kind := .duty, who := "State DOTs", what := "develop and utilize FHWA-approved Data Quality Management Program", refs := [⟨UsLaw.Cfr.T23.«s490.309», "c", some 48⟩, ⟨UsLaw.Cfr.T23.«s490.311», "", none⟩], quote := "develop and utilize a Data Quality" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.319», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.319», "c/1/i", some 6⟩, rules := [{ kind := .duty, who := "State DOTs", what := "include equipment calibration and certification in Program", quote := "Data collection equipment calibration and certification" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.319», "c/1/ii", some 7⟩, rules := [{ kind := .duty, who := "State DOTs", what := "include certification process for manual data collectors in Program", quote := "Certification process for persons performing manual" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.319», "c/1/iii", some 8⟩, rules := [{ kind := .duty, who := "State DOTs", what := "include periodic data quality control measures in Program", quote := "Data quality control measures to be" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.319», "c/1/iv", some 9⟩, rules := [{ kind := .duty, who := "State DOTs", what := "include sampling, review, and checking processes in Program", quote := "Data sampling, review and checking processes" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.319», "c/1/v", some 10⟩, rules := [{ kind := .duty, who := "State DOTs", what := "include error resolution procedures and acceptance criteria in Program", quote := "Error resolution procedures and data acceptance" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.319», "c/2", some 11⟩, rules := [{ kind := .duty, who := "State DOTs", what := "submit Program and significant changes to FHWA for approval", refs := [⟨UsLaw.Cfr.T23.«s490.309», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.311», "", none⟩], quote := "submit their Data Quality Management Program" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s490_401 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.401», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implement 23 U.S.C. 150(c)(3)(A)(ii)(III) bridge performance measures for NHPP", refs := [⟨UsLaw.Usc.T23.«s150», "c/3/A/ii/III", some 21⟩], quote := "purpose of this subpart is to" }] }],
-    worded := [none] }
-
-noncomputable def c_s490_403 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.403»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.403», "", none⟩, rules := [{ kind := .effect, who := "subpart", what := "apply only to bridges carrying NHS including ramps", scope := "bridges carrying the NHS", quote := "section is only applicable to bridges" }] }],
-    worded := [none] }
-
-noncomputable def c_s490_405 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.405»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.405», "", none⟩, rules := [{ kind := .definition, who := "structurally deficient", what := "bridge with any component in Poor or worse condition", refs := [⟨UsLaw.Cfr.T23.«s490.411», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.413», "", none⟩], quote := "structurally deficient as used in §§ 490.411" }] }],
-    worded := [none] }
-
-noncomputable def c_s490_407 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.407»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.407», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.407», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Percentage of NHS bridges classified as in Good condition", what := "is a classification for assessing bridge condition", quote := "Percentage of NHS bridges classified as in Good" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.407», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Percentage of NHS bridges classified as in Fair condition", what := "is a classification for assessing bridge condition", quote := "Percentage of NHS bridges classified as in Fair" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.407», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Percentage of NHS bridges classified as in Poor condition", what := "is a classification for assessing bridge condition", quote := "Percentage of NHS bridges classified as in Poor" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.407», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.407», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.407», "c/1", some 6⟩, rules := [{ kind := .effect, who := "Percentage of NHS bridges classified as in Good condition", what := "is a performance measure under NHPP", refs := [⟨UsLaw.Cfr.T23.«s490.407», "a/1", some 1⟩], quote := "Percentage of NHS bridges classified as in Good" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.407», "c/2", some 7⟩, rules := [{ kind := .effect, who := "Percentage of NHS bridges classified as in Poor condition", what := "is a performance measure under NHPP", refs := [⟨UsLaw.Cfr.T23.«s490.407», "a/3", some 3⟩], quote := "Percentage of NHS bridges classified as in Poor" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.407», "d", some 8⟩, rules := [{ kind := .effect, who := "Good and Poor conditions", what := "are described in § 490.409", refs := [⟨UsLaw.Cfr.T23.«s490.409», "", none⟩], quote := "Determination of Good and Poor conditions are described" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s490_409 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.409»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.409», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs and FHWA", what := "calculate and use bridge measures per this section", refs := [⟨UsLaw.Cfr.T23.«s490.407», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.109», "", none⟩], quote := "bridge measures in § 490.407 shall be calculated" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.409», "b", some 1⟩, rules := [{ kind := .procedure, who := "State DOTs", what := "classify NHS bridge condition as Good, Fair, or Poor", refs := [⟨UsLaw.Cfr.T23.«s490.409», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.409», "b/2", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.409», "b/3", some 4⟩], quote := "condition of bridges carrying the NHS, which includes" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.409», "b/1", some 2⟩, rules := [{ kind := .effect, who := "bridge or culvert", what := "is classified as Good", cond := ["lowest rating of items 58, 59, 60 is 7-9", "or culvert item 62 rating is 7-9"], quote := "will be classified as Good." }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.409», "b/2", some 3⟩, rules := [{ kind := .effect, who := "bridge or culvert", what := "is classified as Fair", cond := ["lowest rating of items 58, 59, 60 is 5-6", "or culvert item 62 rating is 5-6"], quote := "will be classified as Fair." }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.409», "b/3", some 4⟩, rules := [{ kind := .effect, who := "bridge or culvert", what := "is classified as Poor", cond := ["lowest rating of items 58, 59, 60 is 0-4", "or culvert item 62 rating is 0-4"], quote := "will be classified as Poor." }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.409», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.409», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "State DOTs and MPOs", what := "compute and report Good bridge measure to one tenth percent", refs := [⟨UsLaw.Cfr.T23.«s490.407», "c/1", some 6⟩, ⟨UsLaw.Cfr.T23.«s490.409», "b/1", some 2⟩], quote := "measure for the percentage of bridges classified as" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.409», "c/2", some 7⟩, rules := [{ kind := .procedure, who := "State DOTs and MPOs", what := "compute and report Poor bridge measure to one tenth percent", refs := [⟨UsLaw.Cfr.T23.«s490.407», "c/2", some 7⟩, ⟨UsLaw.Cfr.T23.«s490.409», "b/3", some 4⟩], quote := "measure for the percentage of bridges classified as" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.409», "d", some 8⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "use § 490.407(c) measures to establish and report targets", refs := [⟨UsLaw.Cfr.T23.«s490.407», "c", some 5⟩, ⟨UsLaw.Cfr.T23.«s490.105», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.107», "", none⟩], quote := "measures identified in § 490.407(c) shall be used" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.409», "e", some 9⟩, rules := [{ kind := .effect, who := "NBI Items", what := "are found in incorporated Recording and Coding Guide", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩], quote := "NBI Items included in this section are found" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s490_411 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.411»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.411», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOTs", what := "ensure Structurally Deficient deck area does not exceed 10.0 percent", amt := "10.0 percent", scope := "NHS bridges", quote := "State DOTs will maintain bridges so that the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.411», "b", some 1⟩, rules := [{ kind := .effect, who := "bridge", what := "is classified as Structurally Deficient", cond := ["item 58, 59, 60, or 62 is 4 or less"], refs := [⟨UsLaw.Cfr.T23.«s490.413», "", none⟩], quote := "bridge will be classified as Structurally Deficient when" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.411», "c", some 2⟩, rules := [{ kind := .duty, who := "FHWA", what := "calculate ratio of Structurally Deficient deck area for each State", refs := [⟨UsLaw.Cfr.T23.«s490.413», "", none⟩], quote := "FHWA shall calculate a ratio of the total" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.411», "d", some 3⟩, rules := [{ kind := .duty, who := "FHWA", what := "annually determine Structurally Deficient deck area and notify State DOTs", when := "June 15 data; before October 1", refs := [⟨UsLaw.Usc.T23.«s119», "f/2", some 66⟩], quote := "FHWA will annually determine the percentage of the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.411», "e", some 4⟩, rules := [{ kind := .duty, who := "State DOTs", what := "annually submit current NBI highway bridge data to FHWA", when := "no later than March 15 annually", quote := "State DOTs will annually submit their most current" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.411», "f", some 5⟩, rules := [{ kind := .effect, who := "NBI Items", what := "are found in incorporated Recording and Coding Guide", refs := [⟨UsLaw.Cfr.T23.«s490.111», "", none⟩], quote := "NBI Items included in this section are found" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s490_413 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.413»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.413», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.413», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State DOT", what := "obligate and set aside required funds for NHS bridges", cond := ["Structurally Deficient deck area exceeded 10.0% for 3-year period"], when := "fiscal year following determination", amt := "50% FY 2009 23 USC 144 funds", refs := [⟨UsLaw.Usc.T23.«s104», "b/1", some 13⟩, ⟨UsLaw.Usc.T23.«s144», "", none⟩], quote := "State DOT shall obligate and set aside in" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.413», "a/2", some 2⟩, rules := [{ kind := .effect, who := "State DOT", what := "set-aside requirement continues until Structurally Deficient deck area under 10%", refs := [⟨UsLaw.Cfr.T23.«s490.413», "a/1", some 1⟩], quote := "set-aside and obligation requirement for bridges on the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.413», "b", some 3⟩, rules := [{ kind := .duty, who := "FHWA", what := "make determination by October 1, 2016 and each fiscal year", when := "annually after October 1, 2016", quote := "FHWA will make the first determination by October" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s490_501 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.501»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.501», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implement 23 U.S.C. 150(c)(3)(A)(ii)(IV) and (V) performance measures", refs := [⟨UsLaw.Usc.T23.«s150», "c/3/A/ii/IV", some 22⟩, ⟨UsLaw.Usc.T23.«s150», "c/3/A/ii/V", some 23⟩, ⟨UsLaw.Cfr.T23.«s490.501», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s490.501», "b", some 1⟩], quote := "purpose of this subpart is to implement the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.501», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.501», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s490_503 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.503»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.503», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.503», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Travel Time Reliability measures", what := "apply to directional mainline highways on Interstate and non-Interstate NHS", refs := [⟨UsLaw.Cfr.T23.«s490.507», "a", some 0⟩], quote := "Travel Time Reliability measures in § 490.507(a) are" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.503», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.503», "b", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s490_505 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.505», "", none⟩, rules := [{ kind := .definition, who := "Level of Travel Time Reliability", what := "ratio of 80th percentile to 50th percentile travel time", quote := "Level of Travel Time Reliability is a comparison," },
-        { kind := .definition, who := "Normal Travel Time", what := "travel time traversing segment exceeding 50 percent of annual travel", quote := "Normal Travel Time (or 50th percentile travel" },
-        { kind := .definition, who := "Travel time cumulative probability distribution", what := "representation of travel times in percentile ranked order", quote := "Travel time cumulative probability distribution means a representation" }] }],
-    worded := [none] }
-
-noncomputable def c_s490_507 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.507»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.507», "", none⟩, rules := [{ kind := .effect, who := "NHS Performance measures", what := "consist of two measures assessing Interstate and non-Interstate NHS", refs := [⟨UsLaw.Cfr.T23.«s490.507», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.507», "a/2", some 2⟩], quote := "There are two performance measures to assess the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.507», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.507», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Interstate Travel Time Reliability measure", what := "is percent of reliable person-miles traveled on Interstate", quote := "Percent of the person-miles traveled on the Interstate" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.507», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Non-Interstate Travel Time Reliability measure", what := "is percent of reliable person-miles traveled on non-Interstate NHS", quote := "Percent of person-miles traveled on the non-Interstate" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.507», "b", some 3⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.14», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.14», "a", some 0⟩, rules := [{ kind := .duty, who := "NHTSA", what := "calculate Federal medical savings and State shares under appendix E", when := "on or about September 1 annually", refs := [⟨UsLaw.Cfr.T23.«s1240.14», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1240.14», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«p1240/app-Appendix-E-to-Part-1240», "", none⟩, ⟨UsLaw.Cfr.T23.«s1240.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1240.10», "a/2", some 2⟩], quote := "Calculate, in accordance with the procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.14», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.14», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.14», "b", some 3⟩, rules := [{ kind := .duty, who := "NHTSA", what := "notify eligible States of proposed allocations reflecting Federal medical savings", when := "on or about September 1 annually", refs := [⟨UsLaw.Cfr.T23.«s1240.14», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1240.14», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s1240.10», "c", some 4⟩], quote := "Notify the States described in §" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s490_509 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.509»,
+noncomputable def c_s1240_15 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1240.15»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.509», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "obtain travel time data from travel time data set", refs := [⟨UsLaw.Cfr.T23.«s490.507», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s490.103», "e", some 12⟩], quote := "Travel time data needed to calculate the Travel" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.509», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State DOTs", what := "define contiguous reporting segments covering NHS mainline highways", refs := [⟨UsLaw.Cfr.T23.«s490.103», "f", some 29⟩], quote := "State DOTs, in coordination with MPOs, shall" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.509», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.509», "b", some 3⟩, rules := [{ kind := .prohibition, who := "State DOTs", what := "not replace missing travel times in travel time data set", quote := "State DOTs shall not replace missing travel times" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.509», "c", some 4⟩, rules := [{ kind := .duty, who := "State DOTs", what := "calculate annual volume as AADT multiplied by 365 days", quote := "Annual volume will be calculated as: Annual Volume" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.509», "d", some 5⟩, rules := [{ kind := .duty, who := "State DOTs", what := "obtain average occupancy factors from FHWA tables unless other source", refs := [⟨UsLaw.Cfr.T23.«s490.509», "d", some 5⟩], quote := "average occupancy factors for the State and/or metropolitan" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.509», "e", some 6⟩, rules := [{ kind := .exemption, who := "State DOT", what := "exclude closed NHS roadway time periods from LOTTR metric calculations", refs := [⟨UsLaw.Cfr.T23.«s490.511», "a/1", some 1⟩], quote := "State DOT is not required to include those" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s490_511 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.511»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "a/1", some 1⟩, rules := [{ kind := .effect, who := "LOTTR metric", what := "is required metric for Travel Time Reliability measures", refs := [⟨UsLaw.Cfr.T23.«s490.507», "a", some 0⟩], quote := "Level of Travel Time Reliability (LOTTR) for the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "b/1", some 4⟩, rules := [{ kind := .duty, who := "State DOT", what := "create travel time data set of ranked 15-minute average travel times", refs := [⟨UsLaw.Cfr.T23.«s490.511», "b/1/i", some 5⟩, ⟨UsLaw.Cfr.T23.«s490.511», "b/1/ii", some 6⟩, ⟨UsLaw.Cfr.T23.«s490.511», "b/1/iii", some 7⟩, ⟨UsLaw.Cfr.T23.«s490.511», "b/1/iv", some 8⟩], quote := "Data sets shall be created from the travel" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "b/1/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "b/1/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "b/1/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "b/1/iv", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "b/2", some 9⟩, rules := [{ kind := .procedure, who := "State DOT", what := "determine Normal and 80th percentile travel times from data sets", refs := [⟨UsLaw.Cfr.T23.«s490.511», "b/1", some 4⟩], quote := "Normal Travel Time (50th percentile) shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "b/3", some 10⟩, rules := [{ kind := .duty, who := "State DOT", what := "calculate four LOTTR metrics as 80th divided by 50th percentile", refs := [⟨UsLaw.Cfr.T23.«s490.511», "b/1", some 4⟩], quote := "Four LOTTR metrics shall be calculated for each" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "e", some 12⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report LOTTR metrics to HPMS annually by June 15th", when := "by June 15th annually", refs := [⟨UsLaw.Cfr.T23.«s490.511», "b", some 3⟩], quote := "State DOTs shall report the LOTTR metrics," }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "e/1", some 13⟩, rules := [{ kind := .duty, who := "State DOTs", what := "reference reporting segments by NPMRDS TMC(s) or HPMS section(s)", quote := "Metrics are reported to HPMS by reporting segment." }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "e/2", some 14⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report LOTTR metric, travel times, AADTs, and vehicle occupancy factors", refs := [⟨UsLaw.Cfr.T23.«s490.511», "b/1", some 4⟩], quote := "LOTTR metric (to the nearest hundredths) for" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.511», "f", some 15⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s490_513 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.513»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.513», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOTs, MPOs, FHWA", what := "calculate NHS Performance measures per this section", refs := [⟨UsLaw.Cfr.T23.«s490.507», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.109», "", none⟩], quote := "NHS Performance measures in § 490.507 shall" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.513», "b", some 1⟩, rules := [{ kind := .procedure, who := "State DOTs and MPOs", what := "compute Interstate Travel Time Reliability measure to nearest tenth percent", refs := [⟨UsLaw.Cfr.T23.«s490.507», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.511», "b/1", some 4⟩], quote := "Interstate Travel Time Reliability measure specified in §" },
-        { kind := .procedure, who := "State DOTs and MPOs", what := "compute Non-Interstate Travel Time Reliability measure to nearest tenth percent", refs := [⟨UsLaw.Cfr.T23.«s490.507», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.511», "b/1", some 4⟩], quote := "Non-Interstate Travel Time Reliability measure specified in" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s490_601 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.601»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.601», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implement 23 U.S.C. 150(c)(6) Interstate freight performance measures", refs := [⟨UsLaw.Usc.T23.«s150», "c/6", some 33⟩], quote := "purpose of this subpart is to implement the" }] }],
-    worded := [none] }
-
-noncomputable def c_s490_603 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.603»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.603», "", none⟩, rules := [{ kind := .effect, who := "freight movement performance measures", what := "apply to Interstate System", quote := "performance measures to assess the national freight movement" }] }],
-    worded := [none] }
-
-noncomputable def c_s490_605 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.605»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.605», "", none⟩, rules := [{ kind := .effect, who := "definitions in § 490.101", what := "apply to this subpart", refs := [⟨UsLaw.Cfr.T23.«s490.101», "", none⟩], quote := "definitions in § 490.101 apply to this" }] }],
-    worded := [none] }
-
-noncomputable def c_s490_607 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.607»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.607», "", none⟩, rules := [{ kind := .effect, who := "Truck Travel Time Reliability Index", what := "is performance measure to assess Interstate freight movement", quote := "performance measure to assess freight movement on the" }] }],
-    worded := [none] }
-
-noncomputable def c_s490_609 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.609»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.609», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "obtain Freight Reliability travel time data from specified data set", refs := [⟨UsLaw.Cfr.T23.«s490.607», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.103», "e", some 12⟩], quote := "Travel time data needed to calculate the Freight" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.609», "b", some 1⟩, rules := [{ kind := .duty, who := "State DOTs", what := "define contiguous reporting segments covering directional Interstate mainline highways", refs := [⟨UsLaw.Cfr.T23.«s490.103», "f", some 29⟩], quote := "State DOTs, in coordination with MPOs, shall" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.609», "c", some 2⟩, rules := [{ kind := .duty, who := "State DOTs", what := "replace missing truck travel time with observed all-traffic travel time", refs := [⟨UsLaw.Cfr.T23.«s490.611», "a/1/ii", some 3⟩], quote := "State DOTs shall replace the missing travel time" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.609», "d", some 3⟩, rules := [{ kind := .exemption, who := "State DOT", what := "exclude closed NHS roadway time periods from Freight Reliability calculations", quote := "State DOT is not required to include those" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.15», "a", some 0⟩, rules := [{ kind := .permission, who := "State", what := "use allocated funds for any Title 23 eligible project", quote := "available for any projects eligible for" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.15», "b", some 1⟩, rules := [{ kind := .duty, who := "State officials", what := "jointly identify proposed allocation amounts for safety and highway programs", when := "not later than 25 days after notification", refs := [⟨UsLaw.Cfr.T23.«s1240.14», "b", some 3⟩], quote := "jointly identify, in writing to the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.15», "c", some 2⟩, rules := [{ kind := .duty, who := "NHTSA and FHWA", what := "allocate funds in identified proportions subject to obligation limitation reduction", when := "on or about October 1 annually", refs := [⟨UsLaw.Cfr.T23.«s1240.15», "b", some 1⟩, ⟨UsLaw.Usc.T23.«s157», "", none⟩], quote := "funds to which a State is" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.15», "d", some 3⟩, rules := [{ kind := .duty, who := "Each State", what := "identify specific NHTSA program areas and FHWA projects for allocated funds", when := "after fund allocation", refs := [⟨UsLaw.Cfr.T23.«s1240.15», "c", some 2⟩], quote := "identify specific NHTSA program areas and" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s490_611 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.611»,
+noncomputable def c_s1240_2 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1240.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.611», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.611», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State DOT", what := "create truck travel time data set for each reporting segment", refs := [⟨UsLaw.Cfr.T23.«s490.611», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.611», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T23.«s490.611», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T23.«s490.611», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T23.«s490.611», "a/1/v", some 6⟩], quote := "truck travel time data set shall be created" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.611», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.611», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.611», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.611», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.611», "a/1/v", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.611», "a/2", some 7⟩, rules := [{ kind := .procedure, who := "State DOT", what := "determine Normal and 95th percentile truck travel times", refs := [⟨UsLaw.Cfr.T23.«s490.611», "a/1", some 1⟩], quote := "Normal Truck Travel Time (50th percentile) shall" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.611», "a/3", some 8⟩, rules := [{ kind := .duty, who := "State DOT", what := "calculate five TTTR metrics as 95th divided by 50th percentile", refs := [⟨UsLaw.Cfr.T23.«s490.611», "a/1", some 1⟩], quote := "Five TTTR metrics shall be calculated for each" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.611», "b", some 9⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report TTTR metrics to HPMS annually by June 15th", when := "by June 15th annually", refs := [⟨UsLaw.Cfr.T23.«s490.611», "a", some 0⟩], quote := "State DOTs shall report the TTTR metrics," }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.611», "b/1", some 10⟩, rules := [{ kind := .duty, who := "State DOTs", what := "reference reported metrics by NPMRDS TMC(s) or HPMS section(s)", quote := "All metrics shall be reported to HPMS by" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.611», "b/2", some 11⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report TTTR metric, 95th percentile, and normal travel times", refs := [⟨UsLaw.Cfr.T23.«s490.611», "a/1", some 1⟩], quote := "TTTR metric shall be reported to HPMS" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.2», "", none⟩, rules := [{ kind := .effect, who := "part 1240", what := "apply to State fund allocations beginning fiscal year 1999", when := "beginning fiscal year 1999", quote := "apply to all allocations of funds" }] }],
+    worded := [none] }
+
+noncomputable def c_s1240_3 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1240.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1240.3», "", none⟩, rules := [{ kind := .definition, who := "Base seat belt use rate", what := "highest State seat belt rate for calendar years 1996 through prior year", quote := "Base seat belt use rate means" },
+        { kind := .definition, who := "Federal medical savings", what := "Federal budget savings relating to Federal medical costs under part 1240", refs := [⟨UsLaw.Usc.T42.«s1395», "", none⟩], quote := "Federal medical savings means the amount" },
+        { kind := .definition, who := "FHWA", what := "Federal Highway Administration", quote := "FHWA means the Federal Highway Administration" },
+        { kind := .definition, who := "NHTSA", what := "National Highway Traffic Safety Administration", quote := "NHTSA means the National Highway Traffic" },
+        { kind := .definition, who := "Passenger motor vehicle", what := "passenger car, pickup truck, van, minivan, or sport utility vehicle", quote := "Passenger motor vehicle means a passenger" },
+        { kind := .definition, who := "State", what := "any fifty State, District of Columbia, or Puerto Rico", quote := "State means any of the fifty" },
+        { kind := .definition, who := "State seat belt use rate", what := "State seat belt use rate rounded to nearest tenth of percent", quote := "State seat belt use rate means" }] }],
+    worded := [none] }
+
+noncomputable def c_s1270_1 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1270.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.1», "", none⟩, rules := [{ kind := .purpose, who := "part 1270", what := "prescribe requirements implementing 23 U.S.C. 154 open container laws", refs := [⟨UsLaw.Usc.T23.«s154», "", none⟩], quote := "prescribes the requirements necessary to implement" }] }],
+    worded := [none] }
+
+noncomputable def c_s1270_2 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1270.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.2», "", none⟩, rules := [{ kind := .purpose, who := "part 1270", what := "specify steps to avoid fund reservation and transfer under 154", refs := [⟨UsLaw.Usc.T23.«s154», "", none⟩], quote := "specify the steps that States must" }] }],
+    worded := [none] }
+
+noncomputable def c_s1270_3 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1270.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Alcoholic beverage", what := "beer, wine, or distilled spirits containing required alcohol percentages", refs := [⟨UsLaw.Cfr.T23.«s1270.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1270.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s1270.3», "a/3", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "b", some 4⟩, rules := [{ kind := .definition, who := "FHWA", what := "Federal Highway Administration", quote := "FHWA means the Federal Highway Administration" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "c", some 5⟩, rules := [{ kind := .definition, who := "Motor vehicle", what := "mechanically driven or drawn vehicle primarily for public highways excluding rails", quote := "Motor vehicle means a vehicle driven" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "d", some 6⟩, rules := [{ kind := .definition, who := "NHTSA", what := "National Highway Traffic Safety Administration", quote := "NHTSA means the National Highway Traffic" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "e", some 7⟩, rules := [{ kind := .definition, who := "Open alcoholic beverage container", what := "open, broken seal, or partially removed container with alcohol", refs := [⟨UsLaw.Cfr.T23.«s1270.3», "e/1", some 8⟩, ⟨UsLaw.Cfr.T23.«s1270.3», "e/2", some 9⟩], quote := "Open alcoholic beverage container means any" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "e/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "e/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "f", some 10⟩, rules := [{ kind := .definition, who := "Open container law", what := "State law meeting minimum requirements of § 1270.4", refs := [⟨UsLaw.Cfr.T23.«s1270.4», "", none⟩], quote := "Open container law means a State" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "g", some 11⟩, rules := [{ kind := .definition, who := "Passenger area", what := "driver and passenger seating area and readily accessible vehicle areas", quote := "Passenger area means the area designed" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "h", some 12⟩, rules := [{ kind := .definition, who := "Public highway or right-of-way of a public highway", what := "publicly maintained boundary-to-boundary way open for public vehicular travel", quote := "Public highway or right-of-way of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "h/i", some 13⟩, rules := [{ kind := .definition, who := "State", what := "any 50 State, District of Columbia, or Puerto Rico", quote := "State means any of the 50" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s1270_4 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1270.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.4», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "enact and enforce open container law", refs := [⟨UsLaw.Cfr.T23.«s1270.6», "", none⟩], quote := "a State must enact and enforce" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.4», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.4», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State open container law", what := "apply to open container possession and consumption", refs := [⟨UsLaw.Cfr.T23.«s1270.4», "a", some 0⟩], quote := "possession of any open alcoholic beverage container" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.4», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State open container law", what := "apply to passenger area of motor vehicles", refs := [⟨UsLaw.Cfr.T23.«s1270.4», "a", some 0⟩], quote := "The passenger area of any motor vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.4», "b/3", some 4⟩, rules := [{ kind := .duty, who := "State open container law", what := "apply to all alcoholic beverages", refs := [⟨UsLaw.Cfr.T23.«s1270.4», "a", some 0⟩], quote := "All alcoholic beverages" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.4», "b/4", some 5⟩, rules := [{ kind := .duty, who := "State open container law", what := "apply to all motor vehicle occupants", refs := [⟨UsLaw.Cfr.T23.«s1270.4», "a", some 0⟩], quote := "All occupants of a motor vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.4», "b/5", some 6⟩, rules := [{ kind := .duty, who := "State open container law", what := "apply to all vehicles on public highways", refs := [⟨UsLaw.Cfr.T23.«s1270.4», "a", some 0⟩], quote := "All motor vehicles located on a public" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.4», "c", some 7⟩, rules := [{ kind := .duty, who := "State open container law", what := "provide for primary enforcement", refs := [⟨UsLaw.Cfr.T23.«s1270.4», "a", some 0⟩], quote := "The law must provide for primary enforcement." }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.4», "d/1", some 9⟩, rules := [{ kind := .effect, who := "State", what := "deemed to have law applying to passenger area", refs := [⟨UsLaw.Cfr.T23.«s1270.4», "b/2", some 3⟩], quote := "State will be deemed to have in effect" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.4», "d/2", some 10⟩, rules := [{ kind := .effect, who := "State", what := "deemed to have law applying to all occupants", refs := [⟨UsLaw.Cfr.T23.«s1270.4», "b/4", some 5⟩], quote := "State shall be deemed to have in effect" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10] }
+
+noncomputable def c_s1270_6 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1270.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.6», "a", some 0⟩, rules := [{ kind := .duty, who := "FHWA", what := "reserve 2.5 percent of apportioned funds", cond := ["State has not complied with § 1270.4"], when := "on October 1 of each fiscal year", amt := "2.5 percent", refs := [⟨UsLaw.Cfr.T23.«s1270.4», "", none⟩, ⟨UsLaw.Usc.T23.«s104», "b/1", some 13⟩, ⟨UsLaw.Usc.T23.«s104», "b/2", some 14⟩], quote := "FHWA will reserve an amount equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.6», "b", some 1⟩, rules := [{ kind := .duty, who := "FHWA", what := "base reservation on proportionate amounts from apportionments", refs := [⟨UsLaw.Cfr.T23.«s1270.6», "a", some 0⟩, ⟨UsLaw.Usc.T23.«s104», "b/1", some 13⟩, ⟨UsLaw.Usc.T23.«s104», "b/2", some 14⟩], quote := "reservation of funds will be made based" },
+        { kind := .right, who := "State Department of Transportation", what := "notify FHWA to change distribution of reserved amounts", when := "within 30 days from reservation date", refs := [⟨UsLaw.Cfr.T23.«s1270.6», "a", some 0⟩, ⟨UsLaw.Usc.T23.«s104», "b/1", some 13⟩, ⟨UsLaw.Usc.T23.«s104», "b/2", some 14⟩], quote := "will have 30 days from the date" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1270_7 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1270.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Governor's Representative and State DOT CEO", what := "jointly identify programming of reserved funds in writing", when := "not later than 60 days after reservation", refs := [⟨UsLaw.Cfr.T23.«s1270.6», "", none⟩, ⟨UsLaw.Cfr.T23.«s1270.7», "c", some 4⟩, ⟨UsLaw.Cfr.T23.«s1270.7», "d", some 7⟩], quote := "must jointly identify, in writing to the" },
+        { kind := .effect, who := "reserved funds", what := "remain reserved until joint State notification provided", refs := [⟨UsLaw.Cfr.T23.«s1270.6», "", none⟩], quote := "Funds will remain reserved until this notification" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "transfer identified reserved funds to Section 402 apportionment", when := "as soon as practicable after notification", refs := [⟨UsLaw.Cfr.T23.«s1270.7», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s1270.7», "c", some 4⟩, ⟨UsLaw.Usc.T23.«s402», "", none⟩], quote := "Transfer the reserved funds identified by the State" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "release identified reserved funds to State DOT", when := "as soon as practicable after notification", refs := [⟨UsLaw.Cfr.T23.«s1270.7», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s1270.7», "d", some 7⟩], quote := "Release the reserved funds identified by the State" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "c/1", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "use transferred funds for alcohol-impaired driving countermeasures", refs := [⟨UsLaw.Cfr.T23.«s1270.7», "b/1", some 2⟩], quote := "Used for approved projects for alcohol-impaired" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "c/2", some 6⟩, rules := [{ kind := .duty, who := "recipient", what := "direct transferred funds to law enforcement agencies", refs := [⟨UsLaw.Cfr.T23.«s1270.7», "b/1", some 2⟩], quote := "Directed to State and local law enforcement" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "d", some 7⟩, rules := [{ kind := .duty, who := "recipient", what := "use released funds for highway safety improvement activities", refs := [⟨UsLaw.Cfr.T23.«s1270.7», "b/2", some 3⟩, ⟨UsLaw.Usc.T23.«s148», "", none⟩], quote := "used for highway safety improvement program activities" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "e", some 8⟩, rules := [{ kind := .prohibition, who := "State", what := "revise notification identifying programming of funds", when := "after funds transferred or released", refs := [⟨UsLaw.Cfr.T23.«s1270.7», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s1270.7», "b", some 1⟩], quote := "State may not revise the notification" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "f", some 9⟩, rules := [{ kind := .effect, who := "Federal share of project cost", what := "100 percent", amt := "100 percent", refs := [⟨UsLaw.Cfr.T23.«s1270.7», "b", some 1⟩], quote := "Federal share of the cost of any project" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "g/1", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "transfer obligation authority determined under paragraph (g)(2)", cond := ["funds transferred to Section 402 apportionment"], refs := [⟨UsLaw.Cfr.T23.«s1270.7», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s1270.7», "c", some 4⟩, ⟨UsLaw.Cfr.T23.«s1270.7», "g/2", some 12⟩, ⟨UsLaw.Usc.T23.«s402», "", none⟩], quote := "amount of obligation authority determined under paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "g/2", some 12⟩, rules := [{ kind := .effect, who := "obligation authority", what := "transferred amount equals transferred funds multiplied by specified ratio", amt := "g/2/i * (g/2/ii/A / g/2/ii/B)", refs := [⟨UsLaw.Cfr.T23.«s1270.7», "g/1", some 11⟩, ⟨UsLaw.Cfr.T23.«s1270.7», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s1270.7», "g/2/i", some 13⟩, ⟨UsLaw.Cfr.T23.«s1270.7», "g/2/ii/A", some 15⟩, ⟨UsLaw.Cfr.T23.«s1270.7», "g/2/ii/B", some 16⟩], quote := "amount shall be determined by multiplying" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "g/2/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "g/2/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "g/2/ii/A", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "g/2/ii/B", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.7», "h", some 17⟩, rules := [{ kind := .exemption, who := "funds transferred under paragraph (b)(1)", what := "exempt from Section 402 obligation limitations", refs := [⟨UsLaw.Cfr.T23.«s1270.7», "b/1", some 2⟩, ⟨UsLaw.Usc.T23.«s402», "", none⟩], quote := "no limitation on the total obligations for highway" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s1270_8 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1270.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.8», "a", some 0⟩, rules := [{ kind := .duty, who := "FHWA", what := "advise noncompliant State of reserved funds in notice", when := "each fiscal year, normally October 1", refs := [⟨UsLaw.Cfr.T23.«s1270.6», "", none⟩, ⟨UsLaw.Usc.T23.«s104», "e", some 77⟩, ⟨UsLaw.Usc.T23.«s154», "", none⟩], quote := "will be advised of the funds reserved" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.8», "b", some 1⟩, rules := [{ kind := .right, who := "State", what := "submit documentation showing compliance within 30 days", when := "within 30 days from reservation date", refs := [⟨UsLaw.Cfr.T23.«s1270.6», "", none⟩], quote := "will be afforded 30 days from the date" },
+        { kind := .duty, who := "State", what := "submit compliance documentation to NHTSA Regional Administrator", refs := [⟨UsLaw.Cfr.T23.«s1270.6», "", none⟩], quote := "Documentation must be submitted to the appropriate" },
+        { kind := .effect, who := "reservation of funds", what := "remains in place while agencies consider information", refs := [⟨UsLaw.Cfr.T23.«s1270.6», "", none⟩], quote := "reservation will remain in place on the" },
+        { kind := .duty, who := "FHWA and NHTSA", what := "notify State if affirming noncompliance and process funds", refs := [⟨UsLaw.Cfr.T23.«s1270.6», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s1270.7», "a", some 0⟩], quote := "State will be notified of the decision" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1270_9 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1270.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.9», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "ensure compliance with 23 U.S.C. 154 and part", refs := [⟨UsLaw.Usc.T23.«s154», "", none⟩], quote := "States are responsible for ensuring compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.9», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "promptly notify NHTSA Regional Administrator of law changes", cond := ["State determined in compliance"], refs := [⟨UsLaw.Usc.T23.«s154», "", none⟩], quote := "must promptly notify the appropriate NHTSA Regional" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1275_1 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1275.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.1», "", none⟩, rules := [{ kind := .purpose, who := "part 1275", what := "prescribe requirements implementing 23 U.S.C. 164", refs := [⟨UsLaw.Usc.T23.«s164», "", none⟩], quote := "This part prescribes the requirements necessary to" }] }],
+    worded := [none] }
+
+noncomputable def c_s1275_2 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1275.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.2», "", none⟩, rules := [{ kind := .purpose, who := "part 1275", what := "specify steps for States to avoid fund reservation", refs := [⟨UsLaw.Usc.T23.«s164», "", none⟩], quote := "purpose of this part is to specify" }] }],
+    worded := [none] }
+
+noncomputable def c_s1275_3 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1275.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.3», "a", some 0⟩, rules := [{ kind := .definition, who := "24-7 sobriety program", what := "meaning given in 23 CFR 1300.23(b)", refs := [⟨UsLaw.Cfr.T23.«s1300.23», "b", some 1⟩], quote := "24-7 sobriety program has the meaning given" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Alcohol concentration", what := "grams alcohol per 100ml blood or 210L breath", quote := "Alcohol concentration means grams of alcohol per" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.3», "c", some 2⟩, rules := [{ kind := .definition, who := "Driving while intoxicated", what := "driving with alcohol concentration above State limit or non-BAC", quote := "Driving while intoxicated means driving or being" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.3», "d", some 3⟩, rules := [{ kind := .definition, who := "Driving under the influence", what := "same meaning as driving while intoxicated", refs := [⟨UsLaw.Cfr.T23.«s1275.3», "c", some 2⟩], quote := "Driving under the influence has the same" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.3», "e", some 4⟩, rules := [{ kind := .definition, who := "FHWA", what := "Federal Highway Administration", quote := "FHWA means the Federal Highway Administration." }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Ignition interlock system", what := "State-certified system preventing driver start at preset alcohol", quote := "Ignition interlock system means a State-certified" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.3», "g", some 6⟩, rules := [{ kind := .definition, who := "Imprisonment", what := "confinement in jail, facility, or monitoring detaining individual", quote := "Imprisonment means confinement in a jail," }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.3», "h", some 7⟩, rules := [{ kind := .definition, who := "Mandatory sentence", what := "sentence that cannot be waived, suspended, or reduced", quote := "Mandatory sentence means a sentence that cannot" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.3», "i", some 8⟩, rules := [{ kind := .definition, who := "Motor vehicle", what := "mechanical vehicle manufactured for highways, excluding rail or commercial", quote := "Motor vehicle means a vehicle driven or" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.3», "j", some 9⟩, rules := [{ kind := .definition, who := "NHTSA", what := "National Highway Traffic Safety Administration", quote := "NHTSA means the National Highway Traffic Safety" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.3», "k", some 10⟩, rules := [{ kind := .definition, who := "Repeat intoxicated driver", what := "person convicted of DWI/DUI more than once in five-year period", quote := "Repeat intoxicated driver means a person who" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.3», "l", some 11⟩, rules := [{ kind := .definition, who := "Repeat intoxicated driver law", what := "State law imposing minimum penalties under § 1275.4", refs := [⟨UsLaw.Cfr.T23.«s1275.4», "", none⟩], quote := "Repeat intoxicated driver law means a State" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.3», "m", some 12⟩, rules := [{ kind := .definition, who := "State", what := "any of 50 States, DC, or Puerto Rico", quote := "State means any of the 50 States," }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s1275_4 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1275.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.4», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "enact and enforce repeat intoxicated driver law", refs := [⟨UsLaw.Cfr.T23.«s1275.6», "", none⟩], quote := "a State must enact and enforce" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.4», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "repeat intoxicated driver", what := "receive suspension of all driving privileges", when := "for period of not less than 1 year", refs := [⟨UsLaw.Cfr.T23.«s1275.4», "a", some 0⟩], quote := "suspension of all driving privileges;" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.4», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "repeat intoxicated driver", what := "receive restriction to ignition interlock vehicles", exc := ["special exception applies"], when := "for period of not less than 1 year", refs := [⟨UsLaw.Cfr.T23.«s1275.4», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s1275.4», "b", some 9⟩], quote := "restriction on driving privileges that limits" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.4», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "repeat intoxicated driver", what := "receive restriction to 24-7 sobriety program participation", when := "for period of not less than 1 year", refs := [⟨UsLaw.Cfr.T23.«s1275.4», "a", some 0⟩], quote := "restriction on driving privileges that limits the individual to operating motor vehicles only if participating" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.4», "a/2", some 5⟩, rules := [{ kind := .duty, who := "repeat intoxicated driver", what := "receive alcohol abuse assessment and treatment as appropriate", refs := [⟨UsLaw.Cfr.T23.«s1275.4», "a", some 0⟩], quote := "Receive an assessment of their degree of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.4», "a/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.4», "a/3/i", some 7⟩, rules := [{ kind := .duty, who := "repeat intoxicated driver", what := "receive imprisonment or community service for second offense", exc := ["State qualifies under § 1275.5"], amt := ">=5 days imprisonment or >=30 days community service", refs := [⟨UsLaw.Cfr.T23.«s1275.4», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s1275.5», "", none⟩], quote := "Not less than five days (120 hours)" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.4», "a/3/ii", some 8⟩, rules := [{ kind := .duty, who := "repeat intoxicated driver", what := "receive imprisonment or community service for third+ offense", exc := ["State qualifies under § 1275.5"], amt := ">=10 days imprisonment or >=60 days community service", refs := [⟨UsLaw.Cfr.T23.«s1275.4», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s1275.5», "", none⟩], quote := "Not less than ten days (240 hours)" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.4», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.4», "b/1", some 10⟩, rules := [{ kind := .definition, who := "special exception", what := "operating non-owned employer vehicle during course of employment", refs := [⟨UsLaw.Cfr.T23.«s1275.4», "a/1/ii", some 3⟩], quote := "individual is required to operate an employer's" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.4», "b/2", some 11⟩, rules := [{ kind := .definition, who := "special exception", what := "certified by physician unable to provide breath sample", refs := [⟨UsLaw.Cfr.T23.«s1275.4», "a/1/ii", some 3⟩], quote := "certified in writing by a physician as" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s490_613 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.613»,
+noncomputable def c_s1275_5 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1275.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.613», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOTs, MPOs, and FHWA", what := "calculate Freight Reliability measure in accordance with this section", refs := [⟨UsLaw.Cfr.T23.«s490.607», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.109», "", none⟩], quote := "shall be calculated in accordance with this section" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.613», "b", some 1⟩, rules := [{ kind := .effect, who := "Freight Reliability measure", what := "computed to nearest hundredth using segment max TTTR, lengths, and total", refs := [⟨UsLaw.Cfr.T23.«s490.611», "a/1", some 1⟩], quote := "computed to the nearest hundredth as follows" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.5», "a", some 0⟩, rules := [{ kind := .permission, who := "State", what := "comply based on general practice for incarceration", refs := [⟨UsLaw.Cfr.T23.«s1275.4», "", none⟩, ⟨UsLaw.Cfr.T23.«s1275.4», "a/3", some 6⟩, ⟨UsLaw.Usc.T23.«s164», "", none⟩], quote := "State that otherwise meets the requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Governor's Representative", what := "submit certification for second-offense general practice", cond := ["State law does not comply with § 1275.4(a)(3)(i)"], refs := [⟨UsLaw.Cfr.T23.«s1275.4», "a/3/i", some 7⟩, ⟨UsLaw.Cfr.T23.«s1275.3», "", none⟩], quote := "submit the following certification signed by the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Governor's Representative", what := "submit certification for third-offense general practice", cond := ["State law does not comply with § 1275.4(a)(3)(ii)"], refs := [⟨UsLaw.Cfr.T23.«s1275.4», "a/3/ii", some 8⟩, ⟨UsLaw.Cfr.T23.«s1275.3», "", none⟩], quote := "submit the following certification signed by the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.5», "b", some 3⟩, rules := [{ kind := .duty, who := "State electing general practice option", what := "submit certification to NHTSA Regional Administrator", when := "not later than October 1 each fiscal year", refs := [⟨UsLaw.Cfr.T23.«s1275.5», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s1275.6», "", none⟩], quote := "submit a new certification to the appropriate" },
+        { kind := .permission, who := "State electing general practice option", what := "submit certification by August 15", when := "by August 15", refs := [⟨UsLaw.Cfr.T23.«s1275.5», "a", some 0⟩], quote := "State is encouraged to submit the certification" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1275_6 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1275.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.6», "a", some 0⟩, rules := [{ kind := .duty, who := "FHWA", what := "reserve 2.5 percent of apportioned funds", cond := ["State has not complied with § 1275.4"], when := "on October 1 of each fiscal year", amt := "2.5 percent", refs := [⟨UsLaw.Cfr.T23.«s1275.4», "", none⟩, ⟨UsLaw.Usc.T23.«s104», "b/1", some 13⟩, ⟨UsLaw.Usc.T23.«s104», "b/2", some 14⟩], quote := "FHWA will reserve an amount equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.6», "b", some 1⟩, rules := [{ kind := .duty, who := "FHWA", what := "base reservation on proportionate amounts from apportionments", refs := [⟨UsLaw.Cfr.T23.«s1275.6», "a", some 0⟩, ⟨UsLaw.Usc.T23.«s104», "b/1", some 13⟩, ⟨UsLaw.Usc.T23.«s104», "b/2", some 14⟩], quote := "reservation of funds will be made based" },
+        { kind := .right, who := "State Department of Transportation", what := "notify FHWA to change distribution of reserved amounts", when := "within 30 days from reservation date", refs := [⟨UsLaw.Cfr.T23.«s1275.6», "a", some 0⟩, ⟨UsLaw.Usc.T23.«s104», "b/1", some 13⟩, ⟨UsLaw.Usc.T23.«s104», "b/2", some 14⟩], quote := "will have 30 days from the date" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s490_701 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.701»,
+noncomputable def c_s1275_7 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1275.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.701», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implement 23 U.S.C. 150(c)(5)(A) performance measures for CMAQ Traffic Congestion", refs := [⟨UsLaw.Usc.T23.«s150», "c/5/A", some 31⟩], quote := "purpose of this subpart is to implement" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Governor's Representative and State DOT CEO", what := "jointly identify programming of reserved funds in writing", when := "not later than 60 days after reservation", refs := [⟨UsLaw.Cfr.T23.«s1275.6», "", none⟩, ⟨UsLaw.Cfr.T23.«s1275.7», "c", some 4⟩, ⟨UsLaw.Cfr.T23.«s1275.7», "d", some 7⟩], quote := "must jointly identify, in writing to the" },
+        { kind := .effect, who := "reserved funds", what := "remain reserved until joint State notification provided", refs := [⟨UsLaw.Cfr.T23.«s1275.6», "", none⟩], quote := "Funds will remain reserved until this notification" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "transfer identified reserved funds to Section 402 apportionment", when := "as soon as practicable after notification", refs := [⟨UsLaw.Cfr.T23.«s1275.7», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s1275.7», "c", some 4⟩, ⟨UsLaw.Usc.T23.«s402», "", none⟩], quote := "Transfer the reserved funds identified by the State" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "release identified reserved funds to State DOT", when := "as soon as practicable after notification", refs := [⟨UsLaw.Cfr.T23.«s1275.7», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s1275.7», "d", some 7⟩], quote := "Release the reserved funds identified by the State" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "c/1", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "use transferred funds for alcohol-impaired driving countermeasures", refs := [⟨UsLaw.Cfr.T23.«s1275.7», "b/1", some 2⟩], quote := "Used for approved projects for alcohol-impaired" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "c/2", some 6⟩, rules := [{ kind := .duty, who := "recipient", what := "direct transferred funds to law enforcement agencies", refs := [⟨UsLaw.Cfr.T23.«s1275.7», "b/1", some 2⟩], quote := "Directed to State and local law enforcement" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "d", some 7⟩, rules := [{ kind := .duty, who := "recipient", what := "use released funds for highway safety improvement activities", refs := [⟨UsLaw.Cfr.T23.«s1275.7», "b/2", some 3⟩, ⟨UsLaw.Usc.T23.«s148», "", none⟩], quote := "used for highway safety improvement program activities" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "e", some 8⟩, rules := [{ kind := .prohibition, who := "State", what := "revise notification identifying programming of funds", when := "after funds transferred or released", refs := [⟨UsLaw.Cfr.T23.«s1275.7», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s1275.7», "b", some 1⟩], quote := "State may not revise the notification" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "f", some 9⟩, rules := [{ kind := .effect, who := "Federal share of project cost", what := "100 percent", amt := "100 percent", refs := [⟨UsLaw.Cfr.T23.«s1275.7», "b", some 1⟩], quote := "Federal share of the cost of any project" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "g/1", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "transfer obligation authority determined under paragraph (g)(2)", cond := ["funds transferred to Section 402 apportionment"], refs := [⟨UsLaw.Cfr.T23.«s1275.7», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s1275.7», "c", some 4⟩, ⟨UsLaw.Cfr.T23.«s1275.7», "g/2", some 12⟩, ⟨UsLaw.Usc.T23.«s402», "", none⟩], quote := "amount of obligation authority determined under paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "g/2", some 12⟩, rules := [{ kind := .effect, who := "obligation authority", what := "transferred amount equals transferred funds multiplied by specified ratio", amt := "g/2/i * (g/2/ii/A / g/2/ii/B)", refs := [⟨UsLaw.Cfr.T23.«s1275.7», "g/1", some 11⟩, ⟨UsLaw.Cfr.T23.«s1275.7», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s1275.7», "g/2/i", some 13⟩, ⟨UsLaw.Cfr.T23.«s1275.7», "g/2/ii/A", some 15⟩, ⟨UsLaw.Cfr.T23.«s1275.7», "g/2/ii/B", some 16⟩], quote := "amount shall be determined by multiplying" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "g/2/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "g/2/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "g/2/ii/A", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "g/2/ii/B", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.7», "h", some 17⟩, rules := [{ kind := .exemption, who := "funds transferred under paragraph (b)(1)", what := "exempt from Section 402 obligation limitations", refs := [⟨UsLaw.Cfr.T23.«s1275.7», "b/1", some 2⟩, ⟨UsLaw.Usc.T23.«s402», "", none⟩], quote := "no limitation on the total obligations for highway" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s1275_8 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1275.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.8», "a", some 0⟩, rules := [{ kind := .duty, who := "FHWA", what := "advise noncompliant State of reserved funds in notice", when := "each fiscal year, normally October 1", refs := [⟨UsLaw.Cfr.T23.«s1275.6», "", none⟩, ⟨UsLaw.Usc.T23.«s104», "e", some 77⟩, ⟨UsLaw.Usc.T23.«s164», "", none⟩], quote := "will be advised of the funds reserved" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.8», "b", some 1⟩, rules := [{ kind := .right, who := "State", what := "submit documentation showing compliance within 30 days", when := "within 30 days from reservation date", refs := [⟨UsLaw.Cfr.T23.«s1275.6», "", none⟩, ⟨UsLaw.Cfr.T23.«s1275.5», "", none⟩], quote := "will be afforded 30 days from the date" },
+        { kind := .duty, who := "State", what := "submit compliance documentation to NHTSA Regional Administrator", refs := [⟨UsLaw.Cfr.T23.«s1275.6», "", none⟩], quote := "Documentation must be submitted to the appropriate" },
+        { kind := .effect, who := "reservation of funds", what := "remains in place while agencies consider information", refs := [⟨UsLaw.Cfr.T23.«s1275.6», "", none⟩], quote := "reservation will remain in place on the" },
+        { kind := .duty, who := "FHWA and NHTSA", what := "notify State if affirming noncompliance and process funds", refs := [⟨UsLaw.Cfr.T23.«s1275.6», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s1275.7», "a", some 0⟩], quote := "State will be notified of the decision" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1275_9 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1275.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.9», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "ensure compliance with 23 U.S.C. 164 and part", refs := [⟨UsLaw.Usc.T23.«s164», "", none⟩], quote := "States are responsible for ensuring compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1275.9», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "promptly notify NHTSA Regional Administrator of law changes", cond := ["State determined in compliance"], refs := [⟨UsLaw.Usc.T23.«s164», "", none⟩], quote := "must promptly notify the appropriate NHTSA Regional" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1300_1 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.1», "", none⟩, rules := [{ kind := .purpose, who := "part 1300", what := "establish uniform procedures for State highway safety programs", quote := "This part establishes uniform procedures for State" }] }],
     worded := [none] }
 
-noncomputable def c_s490_703 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.703»,
+noncomputable def c_s1300_10 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.703», "", none⟩, rules := [{ kind := .effect, who := "CMAQ Traffic Congestion performance measures", what := "apply to designated nonattainment or maintenance urbanized areas with NHS mileage", quote := "applicable to all urbanized areas that include" }] }],
-    worded := [none] }
-
-noncomputable def c_s490_705 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.705»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.705», "", none⟩, rules := [{ kind := .definition, who := "Excessive delay", what := "extra time spent in congested conditions defined by speed thresholds", quote := "Excessive delay means the extra amount" },
-        { kind := .definition, who := "Peak Period", what := "weekdays from 6 a.m. to 10 a.m. and selected afternoon window", quote := "Peak Period is defined as weekdays from" },
-        { kind := .permission, who := "State DOTs and MPOs", what := "choose between 3–7 p.m. or 4–8 p.m. for Peak Period", quote := "may choose whether to use 3 p.m." }] }],
-    worded := [none] }
-
-noncomputable def c_s490_707 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.707»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.707», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.707», "a", some 0⟩, rules := [{ kind := .definition, who := "PHED measure", what := "Annual Hours of Peak Hour Excessive Delay Per Capita", quote := "Annual Hours of Peak Hour Excessive Delay" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.707», "b", some 1⟩, rules := [{ kind := .definition, who := "Percent of Non-SOV Travel", what := "second CMAQ Traffic Congestion performance measure", quote := "Percent of Non-SOV Travel." }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.10», "", none⟩, rules := [{ kind := .procedure, who := "State", what := "submit triennial HSP and annual grant application electronically", when := "according to due dates in §§ 1300.11 and 1300.12", refs := [⟨UsLaw.Cfr.T23.«s1300.10», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s1300.10», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s1300.11», "", none⟩, ⟨UsLaw.Cfr.T23.«s1300.12», "", none⟩], quote := "State shall submit electronically and according" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.10», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.10», "b", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s490_709 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.709»,
+noncomputable def c_s1300_11 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "obtain PHED travel time data from specified travel time data set", refs := [⟨UsLaw.Cfr.T23.«s490.707», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s490.103», "e", some 12⟩], quote := "shall come from the travel time data" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "b", some 1⟩, rules := [{ kind := .duty, who := "State DOTs", what := "define contiguous reporting segments covering directional mainline NHS highways", refs := [⟨UsLaw.Cfr.T23.«s490.103», "f", some 29⟩], quote := "shall define reporting segments in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "c/1", some 3⟩, rules := [{ kind := .duty, who := "State DOTs", what := "measure or estimate hourly traffic volumes for Peak Periods on weekdays", refs := [⟨UsLaw.Cfr.T23.«s490.709», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T23.«s490.709», "c/1/ii", some 5⟩], quote := "shall measure or estimate hourly traffic volumes" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "c/1/i", some 4⟩, rules := [{ kind := .permission, who := "State DOTs", what := "use continuous count station volumes across multiple reporting segments", quote := "may use hourly traffic volume counts collected" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "c/1/ii", some 5⟩, rules := [{ kind := .permission, who := "State DOTs", what := "use recent HPMS AADT to estimate hourly volumes if counts absent", quote := "may use Annual Average Daily Traffic (AADT)" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "c/2", some 6⟩, rules := [{ kind := .duty, who := "State DOTs", what := "assign hourly traffic volumes to each reporting segment by hour", quote := "shall assign hourly traffic volumes to each" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "c/3", some 7⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report hourly volume methodology to FHWA 60 days before Baseline Report", when := "60 days before first Baseline Report", quote := "shall report the methodology they use to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "c/4", some 8⟩, rules := [{ kind := .duty, who := "State DOTs", what := "submit changed methodology 60 days before next State Biennial Report", cond := ["State DOT elects to change methodology"], when := "60 days before next Biennial Report", refs := [⟨UsLaw.Cfr.T23.«s490.709», "c/3", some 7⟩, ⟨UsLaw.Cfr.T23.«s490.107», "b", some 4⟩], quote := "shall submit the changed methodology no later" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "c/5", some 9⟩, rules := [{ kind := .exemption, who := "State DOTs", what := "exclude closed NHS roadway time periods from metric and measure calculations", cond := ["NHS roadway is closed"], quote := "not required to include those time periods" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "d", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "d/1", some 11⟩, rules := [{ kind := .duty, who := "State DOTs", what := "measure or estimate percentage of cars, buses, and trucks to AADT", refs := [⟨UsLaw.Cfr.T23.«s490.709», "d/1/i", some 12⟩, ⟨UsLaw.Cfr.T23.«s490.709», "d/1/ii", some 13⟩], quote := "shall measure or estimate the percentage of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "d/1/i", some 12⟩, rules := [{ kind := .permission, who := "State DOTs", what := "use continuous count stations to estimate vehicle class percent shares", quote := "may use annual traffic volume counts collected" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "d/1/ii", some 13⟩, rules := [{ kind := .permission, who := "State DOTs", what := "use HPMS AADT items to estimate vehicle class percent shares", refs := [⟨UsLaw.Cfr.T23.«s490.709», "d/1/ii/A", some 14⟩, ⟨UsLaw.Cfr.T23.«s490.709», "d/1/ii/B", some 15⟩, ⟨UsLaw.Cfr.T23.«s490.709», "d/1/ii/C", some 16⟩], quote := "may use AADT reported to the HPMS" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "d/1/ii/A", some 14⟩, rules := [{ kind := .effect, who := "Buses", what := "value in HPMS Data Item “AADT__Single__Unit”", quote := "Buses = value in HPMS Data Item" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "d/1/ii/B", some 15⟩, rules := [{ kind := .effect, who := "Trucks", what := "value in HPMS Data Item “AADT__Combination”", quote := "Trucks = value in HPMS Data Item" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "d/1/ii/C", some 16⟩, rules := [{ kind := .effect, who := "Cars", what := "HPMS Data Item “AADT” minus Buses and Trucks values", refs := [⟨UsLaw.Cfr.T23.«s490.709», "d/1/ii/A", some 14⟩, ⟨UsLaw.Cfr.T23.«s490.709», "d/1/ii/B", some 15⟩], quote := "Cars = subtract values for Buses and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "d/1/iii", some 17⟩, rules := [{ kind := .duty, who := "State DOTs", what := "split HPMS data values to represent appropriate direction of travel", cond := ["State DOT uses HPMS data"], refs := [⟨UsLaw.Cfr.T23.«s490.709», "d/1/ii", some 13⟩], quote := "data values should be split to represent" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "d/2", some 18⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report vehicle class share methodology 60 days before Baseline Report", when := "60 days before first Baseline Report", quote := "shall report the methodology they use to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "d/3", some 19⟩, rules := [{ kind := .duty, who := "State DOTs", what := "submit changed vehicle class methodology 60 days before next Biennial Report", cond := ["State DOT elects to change methodology"], when := "60 days before next Biennial Report", refs := [⟨UsLaw.Cfr.T23.«s490.709», "d/2", some 18⟩, ⟨UsLaw.Cfr.T23.«s490.107», "b", some 4⟩], quote := "shall submit the changed methodology no later" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "e", some 20⟩, rules := [{ kind := .duty, who := "State DOTs", what := "develop annual average vehicle occupancy factors using specified methods", refs := [⟨UsLaw.Cfr.T23.«s490.709», "e/1/i", some 22⟩, ⟨UsLaw.Cfr.T23.«s490.709», "e/1/ii", some 23⟩], quote := "shall develop annual average vehicle occupancy (AVO)" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "e/1", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "e/1/i", some 22⟩, rules := [{ kind := .duty, who := "State DOTs", what := "use estimated urbanized area AVO factors provided by FHWA", quote := "shall use estimated annual vehicle occupancy factors" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "e/1/ii", some 23⟩, rules := [{ kind := .permission, who := "State DOTs", what := "use more specific alternative estimate of AVO factors for segments", quote := "may use an alternative estimate of annual" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "f", some 24⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "agree on single method to identify Non-SOV Travel data", refs := [⟨UsLaw.Cfr.T23.«s490.105», "d/2", some 20⟩, ⟨UsLaw.Cfr.T23.«s490.709», "f/1/i", some 26⟩, ⟨UsLaw.Cfr.T23.«s490.709», "f/1/ii", some 27⟩, ⟨UsLaw.Cfr.T23.«s490.709», "f/1/iii", some 28⟩], quote := "shall agree to using one of the" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "f/1", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "f/1/i", some 26⟩, rules := [{ kind := .procedure, who := "State DOTs and MPOs", what := "identify commuting populations using American Community Survey Table DP03", refs := [⟨UsLaw.Cfr.T23.«s490.107», "b", some 4⟩], quote := "Populations by predominant travel to commute to" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "f/1/ii", some 27⟩, rules := [{ kind := .procedure, who := "State DOTs and MPOs", what := "estimate Percent of Non-SOV Travel from local work or household survey", quote := "may be estimated from a local survey" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "f/1/iii", some 28⟩, rules := [{ kind := .procedure, who := "State DOTs and MPOs", what := "estimate travel mode volumes from measurements of actual surface transportation use", quote := "volume of travel using surface modes of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "f/2", some 29⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report data collection method for Non-SOV Travel in first Baseline Report", refs := [⟨UsLaw.Cfr.T23.«s490.107», "b/1", some 5⟩, ⟨UsLaw.Cfr.T23.«s490.709», "f/1/ii", some 27⟩, ⟨UsLaw.Cfr.T23.«s490.709», "f/1/iii", some 28⟩], quote := "shall report the data collection method that" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "f/3", some 30⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report change in data collection method in next Baseline Performance Report", cond := ["State DOTs and MPOs elect change"], refs := [⟨UsLaw.Cfr.T23.«s490.709», "f/2", some 29⟩, ⟨UsLaw.Cfr.T23.«s490.107», "b/1", some 5⟩], quote := "shall report this change in their next" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "g", some 31⟩, rules := [{ kind := .procedure, who := "State DOTs and MPOs", what := "identify urbanized area populations from Census estimates available 1 year prior", refs := [⟨UsLaw.Cfr.T23.«s490.707», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s490.707», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/8/iii/D", some 51⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/5/iii/D", some 86⟩, ⟨UsLaw.Cfr.T23.«s490.713», "b", some 1⟩], quote := "Populations of urbanized areas shall be as" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "h", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "h/1", some 33⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "identify nonattainment and maintenance areas using EPA designations 1 year prior", quote := "Such areas shall be identified based on" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.709», "h/2", some 34⟩, rules := [{ kind := .duty, who := "State DOTs and MPOs", what := "revise applicability if area attains criteria standards 1 year before Mid Report", refs := [⟨UsLaw.Cfr.T23.«s490.703», "", none⟩], quote := "nonattainment and maintenance areas to which the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "", none⟩, rules := [{ kind := .purpose, who := "triennial Highway Safety Plan", what := "documents three-year period of State's highway safety program", quote := "State's triennial Highway Safety Plan documents" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "a", some 0⟩, rules := [{ kind := .procedure, who := "State", what := "submit triennial Highway Safety Plan electronically to NHTSA", when := "no later than 11:59 p.m. EDT July 1", quote := "State shall submit its triennial Highway" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b", some 1⟩, rules := [{ kind := .procedure, who := "State", what := "include specified components in triennial highway safety plan covering three fiscal years", quote := "submitted by the State must cover" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/1/i", some 3⟩, rules := [{ kind := .procedure, who := "State", what := "describe processes, data sources, and information used in highway safety planning", quote := "Description of the processes, data sources," }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/1/ii", some 4⟩, rules := [{ kind := .procedure, who := "State", what := "describe and analyze State's overall highway safety problems through data analysis", quote := "Description and analysis of the State's" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/3/i", some 7⟩, rules := [{ kind := .procedure, who := "State", what := "list data-driven, quantifiable, measurable performance targets demonstrating constant or improved performance", refs := [⟨UsLaw.Cfr.T23.«s1300.11», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s1300.11», "b/3/ii", some 8⟩, ⟨UsLaw.Cfr.T23.«s1300.11», "b/3/iii", some 15⟩], quote := "List of data-driven, quantifiable and measurable" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/3/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/3/ii/A", some 9⟩, rules := [{ kind := .procedure, who := "State", what := "provide at least one data-driven measure and target for each program area", refs := [⟨UsLaw.Cfr.T23.«s1300.11», "b/1", some 2⟩], quote := "At least one performance measure and" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/3/ii/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/3/ii/B/1", some 11⟩, rules := [{ kind := .procedure, who := "State", what := "provide documentation of current safety levels based on currently available data", quote := "Documentation of the current safety levels," }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/3/ii/B/2", some 12⟩, rules := [{ kind := .procedure, who := "State", what := "provide quantifiable targets showing constant or improved performance with annual benchmarks", refs := [⟨UsLaw.Cfr.T23.«s1300.11», "b/3/ii/B/1", some 11⟩], quote := "Quantifiable performance targets that show constant" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/3/ii/B/3", some 13⟩, rules := [{ kind := .procedure, who := "State", what := "provide justification for each performance target explaining how it is data-driven", quote := "Justification for each performance target that" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/3/ii/C", some 14⟩, rules := [{ kind := .duty, who := "State", what := "set HSP targets identical to State DOT targets for common performance measures", exc := ["fiscal year 2027"], refs := [⟨UsLaw.Cfr.T23.«s1300.11», "b/3/iv", some 16⟩], quote := "State HSP performance targets are identical" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/3/iii", some 15⟩, rules := [{ kind := .duty, who := "State", what := "develop own data-driven performance measures and targets for unlisted program areas", refs := [⟨UsLaw.Cfr.T23.«s1300.11», "b/3/ii", some 8⟩], quote := "State shall develop its own performance" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/3/iv", some 16⟩, rules := [{ kind := .exemption, who := "State", what := "targets for common performance measures need not match State DOT targets", when := "for fiscal year 2027 only", refs := [⟨UsLaw.Cfr.T23.«s1300.11», "b/3/ii/C", some 14⟩], quote := "performance targets submitted for common performance" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/4", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/4/i", some 18⟩, rules := [{ kind := .procedure, who := "State", what := "describe problem addressed and link between problem identification and countermeasure strategy", refs := [⟨UsLaw.Cfr.T23.«s1300.11», "b/1", some 2⟩], quote := "The problem identified during the planning" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/4/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/4/ii/A", some 20⟩, rules := [{ kind := .procedure, who := "State", what := "cite countermeasure in most recent Countermeasures That Work", cond := ["rated 3+ stars, in assessment, or in Uniform Guidelines"], quote := "provide the citation to the countermeasure" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/4/ii/B", some 21⟩, rules := [{ kind := .procedure, who := "State", what := "provide justification supporting effectiveness for all other countermeasures", quote := "provide justification supporting the countermeasure, including" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/4/iii", some 22⟩, rules := [{ kind := .procedure, who := "State", what := "identify performance targets addressed and explain link to countermeasure strategy effectiveness", quote := "Identification of the performance target(s) the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/4/iv", some 23⟩, rules := [{ kind := .procedure, who := "State", what := "describe planned Federal funds including funding sources and estimated allocation", quote := "description of any Federal funds that" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/4/v", some 24⟩, rules := [{ kind := .procedure, who := "State", what := "describe considerations used to determine projects to fund to implement strategy", quote := "description of considerations the State will" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/5", some 25⟩, rules := [{ kind := .procedure, who := "State", what := "report progress toward performance targets from most recent triennial HSP", quote := "report on the State's progress towards" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/5/i", some 26⟩, rules := [{ kind := .procedure, who := "State", what := "explain extent to which target progress aligns with triennial HSP", quote := "explanation of the extent to which" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "b/5/ii", some 27⟩, rules := [{ kind := .procedure, who := "State", what := "describe how implemented countermeasure strategies contributed to meeting performance targets", quote := "description of how the countermeasure strategies" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "c", some 28⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "approve or disapprove triennial HSP within 60 days after receipt", when := "within 60 days after date of receipt", refs := [⟨UsLaw.Cfr.T23.«s1300.11», "c/2", some 30⟩, ⟨UsLaw.Cfr.T23.«s1300.11», "c/4", some 34⟩], quote := "Regional Administrator shall review and approve" },
+        { kind := .prohibition, who := "NHTSA", what := "approve triennial HSP that does not meet requirements of section", quote := "NHTSA will not approve a triennial" },
+        { kind := .power, who := "NHTSA", what := "request additional information from State to ensure compliance", quote := "NHTSA may request additional information from" },
+        { kind := .duty, who := "State", what := "submit requested information within 7 business days upon receipt", when := "within 7 business days", quote := "State must submit the requested information" },
+        { kind := .power, who := "NHTSA", what := "extend deadline for approval or disapproval by up to 90 additional days", amt := "90 days", quote := "NHTSA may extend the deadline for" },
+        { kind := .duty, who := "Regional Administrator", what := "issue letter of approval or disapproval to Governor's Representative", when := "within 60 days after receipt", refs := [⟨UsLaw.Cfr.T23.«s1300.11», "c/3/i", some 32⟩, ⟨UsLaw.Cfr.T23.«s1300.11», "c/3/ii", some 33⟩], quote := "Regional Administrator shall issue—" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "c/3/i", some 32⟩, rules := [{ kind := .effect, who := "Regional Administrator", what := "letter of approval may include conditions", quote := "letter of approval, with conditions, if" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.11», "c/3/ii", some 33⟩, rules := [{ kind := .duty, who := "State", what := "resubmit triennial HSP with necessary modifications within 30 days of disapproval", when := "within 30 days after disapproval", quote := "State shall resubmit the triennial HSP" },
+        { kind := .duty, who := "Regional Administrator", what := "issue approval or disapproval letter within 30 days of revised HSP", when := "within 30 days after receipt", quote := "Regional Administrator shall issue a letter" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 32, some 33] }
 
-noncomputable def c_s490_711 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.711»,
+noncomputable def c_s1300_12 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.711», "a", some 0⟩, rules := [{ kind := .definition, who := "PHED metric", what := "Total Peak Hour Excessive Delay in person-hours", refs := [⟨UsLaw.Cfr.T23.«s490.707», "a", some 0⟩], quote := "performance metric required to calculate the measure" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.711», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.711», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State DOTs", what := "use 15-minute peak period travel times from travel time data set", quote := "Travel times of all traffic (“all vehicles”" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.711», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State DOTs", what := "use segment length reported under § 490.709(b)", refs := [⟨UsLaw.Cfr.T23.«s490.709», "b", some 1⟩], quote := "length of each applicable reporting segment, reported" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.711», "b/3", some 4⟩, rules := [{ kind := .duty, who := "State DOTs", what := "use hourly volume estimations specified in § 490.709(c)", refs := [⟨UsLaw.Cfr.T23.«s490.709», "c", some 2⟩], quote := "Hourly volume estimation for all days and" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.711», "b/4", some 5⟩, rules := [{ kind := .duty, who := "State DOTs", what := "use annual vehicle classification data specified in § 490.709(d)", refs := [⟨UsLaw.Cfr.T23.«s490.709», "d", some 10⟩], quote := "Annual vehicle classification data for all days" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.711», "b/5", some 6⟩, rules := [{ kind := .duty, who := "State DOTs", what := "use annual vehicle occupancy factors specified in § 490.709(e)", refs := [⟨UsLaw.Cfr.T23.«s490.709», "e", some 20⟩], quote := "Annual vehicle occupancy factors for cars, buses" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.711», "c", some 7⟩, rules := [{ kind := .duty, who := "State DOTs", what := "calculate excessive delay threshold travel time to nearest whole second", refs := [⟨UsLaw.Cfr.T23.«s490.705», "", none⟩], quote := "calculate the “excessive delay threshold travel" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.711», "d", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.711», "d/1", some 9⟩, rules := [{ kind := .duty, who := "State DOTs", what := "calculate travel time segment delay capped at 900 seconds", refs := [⟨UsLaw.Cfr.T23.«s490.711», "c", some 7⟩], quote := "travel time segment delay (RSD) shall" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.711», "d/2", some 10⟩, rules := [{ kind := .duty, who := "State DOTs", what := "calculate excessive delay to nearest thousandth of an hour", refs := [⟨UsLaw.Cfr.T23.«s490.711», "d/1", some 9⟩], quote := "calculated to the nearest thousandths of an" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.711», "e", some 11⟩, rules := [{ kind := .duty, who := "State DOTs", what := "calculate segment PHED metric using hourly volume, delay, and AVO", refs := [⟨UsLaw.Cfr.T23.«s490.709», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s490.703», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.711», "d/2", some 10⟩, ⟨UsLaw.Cfr.T23.«s490.709», "d", some 10⟩, ⟨UsLaw.Cfr.T23.«s490.709», "e", some 20⟩], quote := "calculate the PHED metric for each reporting" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.711», "f", some 12⟩, rules := [{ kind := .duty, who := "State DOTs", what := "report segment PHED metric annually by June 15th", when := "by June 15th annually starting in 2018", quote := "Starting in 2018 and annually thereafter" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "", none⟩, rules := [{ kind := .duty, who := "State", what := "submit annual grant application including appendices A and B", when := "each fiscal year", quote := "the State shall submit an annual grant" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "submit annual grant application electronically to NHTSA", when := "no later than 11:59 p.m. EDT August 1", quote := "State shall submit its annual grant application" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/1/i/A", some 4⟩, rules := [{ kind := .duty, who := "State", what := "provide narrative description of countermeasure strategy adjustments", cond := ["State adjusts strategy for programming funds"], refs := [⟨UsLaw.Cfr.T23.«s1300.35», "", none⟩], quote := "a narrative description of the means" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/1/i/B", some 5⟩, rules := [{ kind := .duty, who := "State", what := "provide written explanation of why no adjustments made", cond := ["State does not adjust strategy"], quote := "a written explanation of why the State" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/1/ii", some 6⟩, rules := [{ kind := .permission, who := "State", what := "add performance measures based on problem identification or Section 405", quote := "State may add performance measures based on" },
+        { kind := .prohibition, who := "State", what := "amend existing performance targets", exc := ["necessary to submit identical common targets"], refs := [⟨UsLaw.Cfr.T23.«s1300.11», "b/3/iv", some 16⟩], quote := "may not amend existing performance targets" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/2/i", some 8⟩, rules := [{ kind := .duty, who := "State", what := "provide project name and description", scope := "each project funded using grant funds", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/2/ii", some 9⟩, rules := [{ kind := .duty, who := "State", what := "provide Federal funding source(s)", scope := "each project funded using grant funds", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/2/iii", some 10⟩, rules := [{ kind := .duty, who := "State", what := "provide project agreement number", scope := "each project funded using grant funds", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/2/iv", some 11⟩, rules := [{ kind := .duty, who := "State", what := "provide subrecipient name and organization type", scope := "each project funded using grant funds", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/2/v", some 12⟩, rules := [{ kind := .duty, who := "State", what := "provide amount of Federal funds", scope := "each project funded using grant funds", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/2/vi", some 13⟩, rules := [{ kind := .duty, who := "State", what := "provide eligible use of funds", scope := "each project funded using grant funds", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/2/vii", some 14⟩, rules := [{ kind := .duty, who := "State", what := "provide whether costs are P&A costs and amount", scope := "each project funded using grant funds", refs := [⟨UsLaw.Cfr.T23.«s1300.13», "a", some 0⟩], quote := "Whether the costs are Planning and Administration" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/2/viii", some 15⟩, rules := [{ kind := .duty, who := "State", what := "provide whether project will meet § 1300.41(b) requirements", scope := "each project funded using grant funds", refs := [⟨UsLaw.Cfr.T23.«s1300.41», "b", some 1⟩], quote := "Whether the project will be used" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/2/ix", some 16⟩, rules := [{ kind := .duty, who := "State", what := "provide countermeasure strategy supported by project", scope := "each project funded using grant funds", refs := [⟨UsLaw.Cfr.T23.«s1300.11», "b/4", some 17⟩, ⟨UsLaw.Cfr.T23.«s1300.12», "b/1", some 2⟩], quote := "The countermeasure strategy or strategies for" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/3", some 17⟩, rules := [{ kind := .duty, who := "State", what := "submit Section 405 and Section 1906 applications signed by Representative", quote := "Application(s) for any of the national priority" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "b/4", some 18⟩, rules := [{ kind := .duty, who := "State", what := "submit Certifications and Assurances signed by Governor's Representative", quote := "signed by the Governor's Representative for Highway" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "c", some 19⟩, rules := [{ kind := .power, who := "NHTSA", what := "request additional information from State", quote := "NHTSA may request additional information from a" },
+        { kind := .prohibition, who := "NHTSA", what := "approve grant application not meeting requirements of this section", quote := "NHTSA will not approve a grant application" },
+        { kind := .duty, who := "NHTSA Administrator", what := "notify States in writing of grant awards", when := "within 60 days after application receipt", quote := "NHTSA administrator shall notify States in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.12», "d", some 22⟩, rules := [{ kind := .permission, who := "State", what := "amend annual grant application throughout fiscal year to update projects", refs := [⟨UsLaw.Cfr.T23.«s1300.32», "", none⟩, ⟨UsLaw.Cfr.T23.«s1300.35», "", none⟩], quote := "States may amend the annual grant application" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 22] }
+
+noncomputable def c_s1300_13 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "", none⟩, rules := [{ kind := .effect, who := "approval under § 1300.12", what := "deemed to incorporate Section 402 grant conditions", refs := [⟨UsLaw.Cfr.T23.«s1300.12», "", none⟩], quote := "approval under § 1300.12 shall be deemed" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "Planning and administration (P & A) costs", what := "direct and indirect costs attributable to Highway Safety Agency management", quote := "Planning and administration (P & A) costs are" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "Program management costs", what := "costs attributable to a program area", quote := "Program management costs are those costs attributable" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "a/2", some 4⟩, rules := [{ kind := .effect, who := "Federal participation in P & A activities", what := "at most 50 percent of total cost or sliding scale", amt := "<= 50%", refs := [⟨UsLaw.Usc.T23.«s120», "", none⟩], quote := "Federal participation in P & A activities shall" },
+        { kind := .effect, who := "Federal contribution for P & A activities", what := "at most 18 percent of total Section 402 funds", amt := "<= 18%", quote := "Federal contribution for P & A activities shall" },
+        { kind := .effect, who := "Federal share payable for projects in specified territories", what := "100 percent", amt := "100%", scope := "VI, GU, AS, MP", refs := [⟨UsLaw.Usc.T23.«s120», "i", some 38⟩], quote := "Federal share payable for projects in the" },
+        { kind := .exemption, who := "Indian Country", what := "exempt from P & A requirements", quote := "Indian Country is exempt from the P &" },
+        { kind := .prohibition, who := "State", what := "use NHTSA funds for non-NHTSA P & A activities", quote := "NHTSA funds shall be used only to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "a/3", some 5⟩, rules := [{ kind := .duty, who := "State", what := "describe P & A tasks and costs in module", quote := "P & A tasks and related costs" },
+        { kind := .effect, who := "State's matching share", what := "determined on basis of total P & A module costs", quote := "State's matching share shall be determined on" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "a/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "a/4/i", some 7⟩, rules := [{ kind := .permission, who := "State", what := "program total salary and related costs to P & A", cond := ["employee works solely performing P & A activities"], quote := "total salary and related costs may be" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "a/4/ii", some 8⟩, rules := [{ kind := .permission, who := "State", what := "charge total salary and related costs directly to program area", cond := ["employee performs program management activities"], quote := "total salary and related costs may be" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "a/4/iii", some 9⟩, rules := [{ kind := .permission, who := "State", what := "charge salary and related costs to P & A and program", cond := ["employee works on combination of activities"], quote := "total salary and related costs may be" },
+        { kind := .duty, who := "State highway safety agency", what := "keep accurate time records showing work activities", cond := ["costs allocated based on actual time spent"], quote := "State highway safety agency must keep accurate" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "b", some 10⟩, rules := [{ kind := .duty, who := "State", what := "use at least 40 percent of apportionments for political subdivisions", amt := ">= 40%", quote := "at least 40 percent of each State's" },
+        { kind := .duty, who := "Secretary of the Interior", what := "use at least 95 percent of apportionment for political subdivisions", amt := ">= 95%", quote := "at least 95 percent of the apportionment" },
+        { kind := .permission, who := "political subdivision", what := "expend funds directly or by contracts or subawards", quote := "political subdivision may expend funds through direct" },
+        { kind := .effect, who := "State agency expenditures", what := "not arbitrarily ascribed as on behalf of local government", quote := "State may not arbitrarily ascribe State agency" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "b/3/i", some 14⟩, rules := [{ kind := .duty, who := "State", what := "maintain participation documentation and obtain written local acceptance", cond := ["State expends on local behalf under planning"], quote := "State must maintain documentation that shows the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "b/3/ii", some 15⟩, rules := [{ kind := .duty, who := "State", what := "allocate funds proportionally to documented qualifying local costs", refs := [⟨UsLaw.Cfr.T23.«s1300.13», "b", some 10⟩], quote := "States must allocate funds in proportion to" },
+        { kind := .power, who := "NHTSA Administrator", what := "waive political subdivision participation requirement in whole or in part", cond := ["extraordinary circumstances"], quote := "requirement for participation by political subdivisions may" },
+        { kind := .duty, who := "State", what := "submit written request describing extraordinary circumstances and recommending percentage", cond := ["waiver requested"], quote := "State shall submit a written request describing" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "c", some 18⟩, rules := [{ kind := .duty, who := "State legalizing marijuana", what := "consider implementing programs", quote := "shall consider implementing programs to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "c/1", some 19⟩, rules := [{ kind := .duty, who := "State", what := "consider implementing programs educating drivers on marijuana-impaired driving", cond := ["State legalized medicinal or recreational marijuana"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "c/2", some 20⟩, rules := [{ kind := .duty, who := "State", what := "consider implementing programs reducing marijuana-impaired injuries and deaths", cond := ["State legalized medicinal or recreational marijuana"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "d", some 21⟩, rules := [{ kind := .duty, who := "State", what := "use Section 402 funds for unattended passengers program", quote := "State must use a portion of grant" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "e", some 22⟩, rules := [{ kind := .permission, who := "State", what := "use Section 402 funds for teen traffic safety program", quote := "State may use a portion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "f", some 23⟩, rules := [{ kind := .prohibition, who := "State", what := "use grant funds for helmet checks or motorcycle checkpoints", quote := "No grant funds under this part may" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.13», "g", some 24⟩, rules := [{ kind := .prohibition, who := "State", what := "expend Section 402 funds for automated traffic enforcement systems", exc := ["in a work zone or school zone"], quote := "State may not expend funds apportioned to" },
+        { kind := .duty, who := "State", what := "comply with Secretary guidelines for installed ATES systems", cond := ["ATES installed using grant funds"], quote := "Any ATES system installed using grant funds" }] }],
+    worded := [none, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 14, some 15, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s1300_15 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.15», "a", some 0⟩, rules := [{ kind := .duty, who := "NHTSA Administrator", what := "distribute available funds in writing to States", exc := ["authorizations exist but no appropriation act enacted"], when := "on or soon after October 1", refs := [⟨UsLaw.Cfr.T23.«s1300.15», "b", some 1⟩], quote := "NHTSA Administrator shall, in writing, distribute" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.15», "b", some 1⟩, rules := [{ kind := .power, who := "NHTSA Administrator", what := "distribute authorized contract authority funds in writing to States", when := "authorizations exist but no appropriation act enacted", quote := "NHTSA Administrator may, in writing, distribute" },
+        { kind := .duty, who := "NHTSA Administrator", what := "promptly adjust obligation limitation in writing upon appropriation", quote := "NHTSA Administrator shall, in writing, promptly" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.15», "c", some 2⟩, rules := [{ kind := .effect, who := "distributed funds", what := "constitute contractual obligation of Federal Government", quote := "shall constitute a contractual obligation of the" },
+        { kind := .effect, who := "distributed funds", what := "lapse after availability period provided in § 1300.41(b)", refs := [⟨UsLaw.Cfr.T23.«s1300.41», "b", some 1⟩], quote := "after which the funds shall lapse" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.15», "d", some 3⟩, rules := [{ kind := .effect, who := "payment of State expenses", what := "contingent upon submission of up-to-date project information", refs := [⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩, ⟨UsLaw.Cfr.T23.«s1300.32», "", none⟩], quote := "payment of State expenses under 23 U.S.C." }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1300_20 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.20», "a", some 0⟩, rules := [{ kind := .purpose, who := "NHTSA", what := "establish criteria for Section 405 and Section 1906 grants", quote := "This subpart establishes criteria, in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.20», "b", some 1⟩, rules := [{ kind := .definition, who := "Blood alcohol concentration", what := "grams of alcohol per deciliter blood or 210 liters breath", quote := "Blood alcohol concentration or BAC means grams" },
+        { kind := .definition, who := "Majority", what := "greater than 50 percent", quote := "Majority means greater than 50 percent." },
+        { kind := .definition, who := "Passenger motor vehicle", what := "passenger car, truck, van, minivan, or SUV under 10,000 lbs", quote := "Passenger motor vehicle means a passenger car," },
+        { kind := .definition, who := "Primary offense", what := "offense for which an officer may stop and cite without other evidence", quote := "Primary offense means an offense for which" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.20», "c", some 2⟩, rules := [{ kind := .right, who := "specified jurisdictions", what := "eligible to apply for grants under this subpart", exc := ["§ 1300.25(c) applies"], refs := [⟨UsLaw.Cfr.T23.«s1300.25», "c", some 2⟩], quote := "eligible to apply for grants identified under" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.20», "c/2/i", some 5⟩, rules := [{ kind := .duty, who := "Governor's Representative for Highway Safety", what := "sign and submit appendix B information with annual application", quote := "shall sign and submit with the annual" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.20», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "State", what := "identify specific location where relied-upon information is located", cond := ["relying on annual application or triennial HSP"], quote := "State shall identify the specific location where" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.20», "d", some 7⟩, rules := [{ kind := .effect, who := "qualifying State statute", what := "must be enacted by due date and in effect throughout fiscal year", quote := "such statute shall have been enacted by" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.20», "e", some 8⟩, rules := [{ kind := .duty, who := "NHTSA", what := "transfer unawarded Section 405 funds to Section 402", cond := ["Section 405 funds will not all be awarded"], refs := [⟨UsLaw.Usc.T23.«s402», "", none⟩, ⟨UsLaw.Usc.T23.«s405», "", none⟩], quote := "such funds shall be transferred to Section" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.20», "f/1", some 10⟩, rules := [{ kind := .effect, who := "Federal share of activities funded under this subpart", what := "at most 80 percent", exc := ["f/2"], amt := "<= 80%", refs := [⟨UsLaw.Cfr.T23.«s1300.20», "f/2", some 11⟩], quote := "Federal share of the costs of activities" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.20», "f/2", some 11⟩, rules := [{ kind := .effect, who := "Federal share of activities funded in specified territories", what := "100 percent", amt := "100%", scope := "VI, GU, AS, MP", quote := "Federal share of the costs of activities" }] }],
+    worded := [some 0, some 1, some 2, some 5, some 6, some 7, some 8, some 10, some 11] }
+
+noncomputable def c_s1300_21 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "a", some 0⟩, rules := [{ kind := .purpose, who := "NHTSA", what := "establish criteria for occupant protection program grants", refs := [⟨UsLaw.Usc.T23.«s405», "b", some 14⟩], quote := "This section establishes criteria, in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "b", some 1⟩, rules := [{ kind := .definition, who := "Child restraint", what := "device designed to restrain child 65 pounds or less meeting FMVSS", quote := "Child restraint means any device" },
+        { kind := .definition, who := "High seat belt use rate State", what := "State with observed seat belt use rate 90.0 percent or higher", quote := "High seat belt use rate State means" },
+        { kind := .definition, who := "Lower seat belt use rate State", what := "State with observed seat belt use rate below 90.0 percent", quote := "Lower seat belt use rate State means" },
+        { kind := .definition, who := "Seat belt", what := "occupant restraint system of lap belt or lap and shoulder belts", quote := "Seat belt means, with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "c", some 2⟩, rules := [{ kind := .right, who := "State", what := "apply for grant as high or lower seat belt use rate State", refs := [⟨UsLaw.Cfr.T23.«s1300.21», "d", some 3⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e", some 14⟩], quote := "A State is eligible to apply" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "d", some 3⟩, rules := [{ kind := .duty, who := "high seat belt use rate State", what := "submit required documentation in annual grant application", quote := "shall submit as part of its annual" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "high seat belt use rate State", what := "identify safety problems, targets, and countermeasure strategies", refs := [⟨UsLaw.Cfr.T23.«s1300.11», "b", some 1⟩], quote := "The safety problems to be addressed" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "high seat belt use rate State", what := "identify fiscal year implementation projects", refs := [⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩], quote := "The projects, provided under § 1300.12(b)(2)" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "d/2", some 7⟩, rules := [{ kind := .duty, who := "high seat belt use rate State", what := "describe planned participation in Click-it-or-Ticket mobilization and list agencies", quote := "Description of the State's planned participation" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "d/3/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "d/3/i/A", some 10⟩, rules := [{ kind := .duty, who := "high seat belt use rate State", what := "provide estimate of total planned inspection stations and events", refs := [⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩], quote := "The total number of planned inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "d/3/i/B", some 11⟩, rules := [{ kind := .duty, who := "high seat belt use rate State", what := "estimate planned inspection stations and events by urban, rural, and at-risk", refs := [⟨UsLaw.Cfr.T23.«s1300.21», "d/3/i/A", some 10⟩], quote := "Within the total in paragraph (d)(3)(i)(A)" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "d/3/ii", some 12⟩, rules := [{ kind := .duty, who := "Governor's Representative for Highway Safety", what := "certify stations and events are staffed with certified technician", quote := "Certification, signed by the Governor's Representative" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "d/4", some 13⟩, rules := [{ kind := .duty, who := "high seat belt use rate State", what := "submit projects and estimates for child passenger safety technician training", refs := [⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩], quote := "Projects, at the level of detail" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e", some 14⟩, rules := [{ kind := .duty, who := "lower seat belt use rate State", what := "satisfy paragraph (d) requirements and document at least three additional criteria", refs := [⟨UsLaw.Cfr.T23.«s1300.21», "d", some 3⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e/1", some 15⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e/2", some 16⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e/3", some 28⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e/4", some 29⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e/5", some 34⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e/6", some 42⟩], quote := "shall satisfy all the requirements of paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/1", some 15⟩, rules := [{ kind := .duty, who := "lower seat belt use rate State", what := "provide citations demonstrating primary enforcement occupant protection statutes", quote := "The State shall provide legal citations" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/i/A", some 18⟩, rules := [{ kind := .duty, who := "lower seat belt use rate State", what := "enact statute requiring child under 8, under 65 lbs, under 4'9\" restrained", quote := "Each occupant riding in a passenger" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/i/B", some 19⟩, rules := [{ kind := .duty, who := "lower seat belt use rate State", what := "enact statute requiring other motor vehicle occupants secured", refs := [⟨UsLaw.Cfr.T23.«s1300.21», "e/2/i/A", some 18⟩], quote := "Each occupant riding in a passenger motor vehicle other than" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/i/C", some 20⟩, rules := [{ kind := .duty, who := "lower seat belt use rate State", what := "enact statute requiring minimum $25 fine per unrestrained occupant", amt := "$25", quote := "A minimum fine of $25 per" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/ii", some 21⟩, rules := [{ kind := .duty, who := "lower seat belt use rate State", what := "permit no statutory exceptions except those specified", refs := [⟨UsLaw.Cfr.T23.«s1300.21», "e/2/ii/A", some 22⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/ii/B", some 23⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/ii/C", some 24⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/ii/D", some 25⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/ii/E", some 26⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/ii/F", some 27⟩], quote := "permit no exception from coverage except" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/ii/A", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/ii/B", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/ii/C", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/ii/D", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/ii/E", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/2/ii/F", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/3", some 28⟩, rules := [{ kind := .duty, who := "lower seat belt use rate State", what := "identify projects and describe sustained seat belt enforcement in high-fatality areas", refs := [⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩], quote := "The State shall identify the projects" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/4", some 29⟩, rules := [{ kind := .duty, who := "lower seat belt use rate State", what := "identify data-driven projects for at least two at-risk populations", refs := [⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e/4/i", some 30⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e/4/ii", some 31⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e/4/iii", some 32⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "e/4/iv", some 33⟩], quote := "demonstrating that the State will implement" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/4/i", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/4/ii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/4/iii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/4/iv", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/5", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/5/i", some 35⟩, rules := [{ kind := .duty, who := "lower seat belt use rate State", what := "submit date of NHTSA assessment conducted within five years prior", quote := "Date of NHTSA-facilitated program assessment that" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/5/ii", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/5/ii/A", some 37⟩, rules := [{ kind := .duty, who := "lower seat belt use rate State", what := "develop triennial data-driven performance targets under strategic plan", refs := [⟨UsLaw.Cfr.T23.«s1300.11», "b/3", some 6⟩], quote := "Data-driven performance targets to improve occupant" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/5/ii/B", some 38⟩, rules := [{ kind := .duty, who := "lower seat belt use rate State", what := "develop countermeasure strategies including required enforcement activities", refs := [⟨UsLaw.Cfr.T23.«s1300.11», "b/4", some 17⟩], quote := "Countermeasure strategies (such as enforcement, education" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/5/ii/C", some 39⟩, rules := [{ kind := .duty, who := "lower seat belt use rate State", what := "develop program management strategy identifying responsible State official", quote := "A program management strategy that provides leadership" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/5/iii", some 40⟩, rules := [{ kind := .duty, who := "lower seat belt use rate State", what := "submit name and title of designated occupant protection coordinator", quote := "The name and title of the State's" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/5/iv", some 41⟩, rules := [{ kind := .duty, who := "lower seat belt use rate State", what := "submit list of statewide occupant protection task force membership", quote := "A list that contains the names, titles" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "e/6", some 42⟩, rules := [{ kind := .duty, who := "lower seat belt use rate State", what := "identify date of NHTSA-facilitated assessment conducted within five years prior", quote := "The State shall identify the date of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "f", some 43⟩, rules := [{ kind := .effect, who := "State", what := "grant amount is proportional to Section 402 fiscal year 2009 allocation", quote := "shall be in proportion to the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "g", some 44⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds only for specified programs or purposes", exc := ["i, ii"], refs := [⟨UsLaw.Cfr.T23.«s1300.21», "g/1/i", some 46⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/ii", some 47⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/iii", some 48⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/iv", some 49⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/v", some 50⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/vi", some 54⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "g/2/i", some 56⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "g/2/ii", some 57⟩], quote := "a State may use grant funds awarded" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/i", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/ii", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/iii", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/iv", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/v", some 50⟩, rules := [{ kind := .permission, who := "State", what := "implement specified child passenger safety technician and education programs", refs := [⟨UsLaw.Cfr.T23.«s1300.21», "g/1/v/A", some 51⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/v/B", some 52⟩, ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/v/C", some 53⟩], quote := "To implement programs—" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/v/A", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/v/B", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/v/C", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "g/1/vi", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "g/2/i", some 56⟩, rules := [{ kind := .duty, who := "State", what := "use at least 10 percent of grant funds for paragraph (g)(1)(v) activities", amt := ">= 10%", refs := [⟨UsLaw.Cfr.T23.«s1300.21», "g/1/v", some 50⟩], quote := "must use not less than 10 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.21», "g/2/ii", some 57⟩, rules := [{ kind := .permission, who := "high seat belt use rate State", what := "elect to use at most 90 percent of grant funds under Section 402", amt := "<= 90%", quote := "may elect to use no more than" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 56, some 57] }
+
+noncomputable def c_s1300_22 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "a", some 0⟩, rules := [{ kind := .purpose, who := "NHTSA", what := "establish criteria for traffic safety information system improvements grants", refs := [⟨UsLaw.Usc.T23.«s405», "c", some 62⟩], quote := "This section establishes criteria, in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "submit annual grant application documentation to qualify for grant", refs := [⟨UsLaw.Cfr.T23.«s1300.22», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s1300.22», "b/2", some 6⟩], quote := "a State shall submit as part of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "State", what := "certify functioning TRCC meets at least three times each year", quote := "A functioning traffic records coordinating committee" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "State", what := "certify designation of a TRCC coordinator", quote := "Designated a traffic records coordinating committee coordinator" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "State", what := "certify TRCC-approved annual strategic plan describing core database improvements", quote := "Established a State traffic records strategic plan" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "b/2/i", some 7⟩, rules := [{ kind := .duty, who := "State", what := "provide written description of performance measures demonstrating core database progress", quote := "A written description of the performance measure" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "b/2/ii", some 8⟩, rules := [{ kind := .duty, who := "State", what := "provide documentation over 12-month period demonstrating quantitative improvement", quote := "Supporting documentation covering a contiguous 12-month" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "c", some 9⟩, rules := [{ kind := .effect, who := "State", what := "grant amount is proportional to Section 402 fiscal year 2009 allocation", quote := "shall be in proportion to the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "d", some 10⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds only for quantifiable improvements to core databases", refs := [⟨UsLaw.Cfr.T23.«s1300.22», "d/1", some 11⟩, ⟨UsLaw.Cfr.T23.«s1300.22», "d/2", some 12⟩, ⟨UsLaw.Cfr.T23.«s1300.22», "d/3", some 13⟩, ⟨UsLaw.Cfr.T23.«s1300.22», "d/4", some 14⟩, ⟨UsLaw.Cfr.T23.«s1300.22», "d/5", some 15⟩, ⟨UsLaw.Cfr.T23.«s1300.22», "d/6", some 16⟩, ⟨UsLaw.Cfr.T23.«s1300.22», "d/7", some 17⟩, ⟨UsLaw.Cfr.T23.«s1300.22», "d/8", some 18⟩, ⟨UsLaw.Cfr.T23.«s1300.22», "d/9", some 21⟩], quote := "A State may use grant funds awarded" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "d/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "d/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "d/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "d/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "d/5", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "d/6", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "d/7", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "d/8", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "d/8/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "d/8/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.22», "d/9", some 21⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s1300_23 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "a", some 0⟩, rules := [{ kind := .purpose, who := "NHTSA", what := "establish criteria for awarding impaired driving grants", refs := [⟨UsLaw.Usc.T23.«s405», "d", some 98⟩], quote := "establishes criteria, in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "b", some 1⟩, rules := [{ kind := .definition, who := "24-7 sobriety program", what := "State law requiring DUI offenders abstinence and testing", quote := "24-7 sobriety program means a State" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "b/i", some 2⟩, rules := [{ kind := .definition, who := "24-7 sobriety program", what := "requiring individual to abstain totally from alcohol or drugs", quote := "Abstain totally from alcohol or drugs" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "b/ii", some 3⟩, rules := [{ kind := .definition, who := "24-7 sobriety program", what := "requiring individual to be tested for alcohol or drugs", quote := "Be subject to testing for alcohol" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "c", some 4⟩, rules := [{ kind := .right, who := "State", what := "apply for grant as low, mid, or high-range State", refs := [⟨UsLaw.Cfr.T23.«s1300.23», "d", some 5⟩, ⟨UsLaw.Cfr.T23.«s1300.23», "e", some 6⟩, ⟨UsLaw.Cfr.T23.«s1300.23», "f", some 25⟩], quote := "eligible to apply for a grant" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "d", some 5⟩, rules := [{ kind := .duty, who := "low-range State", what := "submit required assurances in annual grant application", refs := [⟨UsLaw.Usc.T23.«s405», "d/1", some 99⟩, ⟨UsLaw.Cfr.T23.«s1300.23», "j", some 52⟩], quote := "shall submit as part of its" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e/1/i", some 8⟩, rules := [{ kind := .duty, who := "mid-range State", what := "submit impaired driving plan task force authority and operation", quote := "Section that describes the authority and" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e/1/ii", some 9⟩, rules := [{ kind := .duty, who := "mid-range State", what := "submit task force member names, titles, and organizations", quote := "List that contains names, titles, and" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e/1/ii/A", some 10⟩, rules := [{ kind := .other, who := "mid-range State task force", what := "include State Highway Safety Office stakeholder", quote := "State Highway Safety Office" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e/1/ii/B", some 11⟩, rules := [{ kind := .other, who := "mid-range State task force", what := "include State and local law enforcement stakeholder", quote := "State and local law enforcement" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e/1/ii/C", some 12⟩, rules := [{ kind := .other, who := "mid-range State task force", what := "include criminal justice system stakeholder", quote := "Criminal justice system (e.g., prosecution," }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e/1/ii/D", some 13⟩, rules := [{ kind := .other, who := "mid-range State task force", what := "include public health stakeholder", quote := "Public health" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e/1/ii/E", some 14⟩, rules := [{ kind := .other, who := "mid-range State task force", what := "include drug-impaired driving countermeasures stakeholder", quote := "Drug-impaired driving countermeasures (e.g., DRE" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e/1/ii/F", some 15⟩, rules := [{ kind := .other, who := "mid-range State task force", what := "include communications and community engagement stakeholder", quote := "Communications and community engagement" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e/1/iii", some 16⟩, rules := [{ kind := .duty, who := "mid-range State", what := "submit strategic plan based on Guideline No. 8", quote := "Strategic plan based on the most" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e/1/iii/A", some 17⟩, rules := [{ kind := .other, who := "strategic plan", what := "cover program management and strategic planning", quote := "Program management and strategic planning" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e/1/iii/B", some 18⟩, rules := [{ kind := .other, who := "strategic plan", what := "cover prevention, including community engagement and coalitions", quote := "Prevention, including community engagement and" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e/1/iii/C", some 19⟩, rules := [{ kind := .other, who := "strategic plan", what := "cover criminal justice systems", quote := "Criminal justice systems" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e/1/iii/D", some 20⟩, rules := [{ kind := .other, who := "strategic plan", what := "cover communications programs", quote := "Communications programs" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e/1/iii/E", some 21⟩, rules := [{ kind := .other, who := "strategic plan", what := "cover alcohol and other drug misuse interventions", quote := "Alcohol and other drug misuse, including" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "e/1/iii/F", some 22⟩, rules := [{ kind := .other, who := "strategic plan", what := "cover program evaluation and data", quote := "Program evaluation and data. (2)" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "f", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "f/1/i", some 27⟩, rules := [{ kind := .duty, who := "high-range State", what := "submit review addressing assessment recommendations in each area", quote := "Review that addresses in each plan" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "f/1/ii", some 28⟩, rules := [{ kind := .duty, who := "high-range State", what := "submit projects implementing activities including high-visibility enforcement", refs := [⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩, ⟨UsLaw.Cfr.T23.«s1300.23», "j/4", some 77⟩], quote := "Projects implementing impaired driving activities listed" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "f/1/iii", some 29⟩, rules := [{ kind := .duty, who := "high-range State", what := "submit description of how spending supports program targets", quote := "Description of how the spending supports" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "g/1", some 33⟩, rules := [{ kind := .duty, who := "State", what := "submit legal citations or program info for interlock grant", refs := [⟨UsLaw.Cfr.T23.«s1300.23», "g/1/iii/B", some 38⟩], quote := "shall submit legal citation(s) or program" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "g/1/i", some 34⟩, rules := [{ kind := .other, who := "State", what := "require interlocks for all convicted DUI offenders", amt := "180 days", quote := "drive only motor vehicles equipped with" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "g/1/ii", some 35⟩, rules := [{ kind := .other, who := "State", what := "require interlock on each vehicle for ordered offenders", amt := "180 days", quote := "not permitted to receive any driving" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "g/1/iii/A", some 37⟩, rules := [{ kind := .other, who := "State", what := "require interlock installation for test-refusal ordered individuals", amt := "180 days", quote := "required to install on each motor" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "g/1/iii/B", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "g/1/iii/B/1", some 39⟩, rules := [{ kind := .other, who := "State", what := "require interlock installation for convicted ordered offenders", amt := "180 days", quote := "Install on each motor vehicle to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "g/1/iii/B/2", some 40⟩, rules := [{ kind := .other, who := "State", what := "require consecutive interlock installation period without confirmed violations", amt := "40 percent", quote := "Complete a minimum consecutive period of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "g/2", some 41⟩, rules := [{ kind := .exemption, who := "State", what := "permit specified limited exceptions without failing compliance", refs := [⟨UsLaw.Cfr.T23.«s1300.23», "g/1", some 33⟩], quote := "Permitted exceptions. A State statute providing" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "g/2/i", some 42⟩, rules := [{ kind := .exemption, who := "State", what := "allow employer motor vehicle exception for interlocks", quote := "required to operate an employer's motor" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "g/2/ii", some 43⟩, rules := [{ kind := .exemption, who := "State", what := "allow medical deep lung breath sample exception", quote := "certified in writing by a physician" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "g/2/iii", some 44⟩, rules := [{ kind := .exemption, who := "State", what := "allow provider unavailability exception within 100 miles", amt := "100 miles", quote := "provider is not available within 100" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "h", some 45⟩, rules := [{ kind := .duty, who := "State", what := "submit citations and program information for 24-7 grant", quote := "shall submit the following as part" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "h/1", some 46⟩, rules := [{ kind := .other, who := "State", what := "require 30-day driving privilege restriction for convicted offenders", exc := ["g/2"], amt := "30 days", quote := "restriction on driving privileges, unless an" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "h/2", some 47⟩, rules := [{ kind := .other, who := "State", what := "submit legal citation or info authorizing 24-7 program", amt := "12 percent", refs := [⟨UsLaw.Usc.T23.«s405», "d/6/A", some 156⟩, ⟨UsLaw.Usc.T23.«s405», "d", some 98⟩], quote := "authorizes a statewide 24-7 sobriety" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "i/3", some 51⟩, rules := [{ kind := .effect, who := "NHTSA", what := "limit section 405(d)(6)(B) grant awards to 3 percent", amt := "3 percent", refs := [⟨UsLaw.Usc.T23.«s405», "d/6/B", some 164⟩, ⟨UsLaw.Usc.T23.«s405», "d", some 98⟩], quote := "shall not exceed 3 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j", some 52⟩, rules := [{ kind := .prohibition, who := "State", what := "use grant funds for unlisted programs", exc := ["j/2, j/3, j/4, j/5, j/6"], refs := [⟨UsLaw.Usc.T23.«s405», "d", some 98⟩], quote := "may use grant funds awarded under" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/i", some 54⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for high-visibility enforcement efforts", quote := "High-visibility enforcement efforts" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/ii", some 55⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for hiring impaired driving coordinator", quote := "Hiring a full-time or part-time" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/iii", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/iii/A", some 57⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for hiring criminal justice professionals", quote := "Hiring criminal justice professionals, including law" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/iii/B", some 58⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for training criminal justice professionals", quote := "Training and education of those professionals" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/iii/C", some 59⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for establishing DWI courts", quote := "Establishing driving while intoxicated courts" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/iv", some 60⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for alcohol ignition interlock programs", quote := "Alcohol ignition interlock programs" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/v", some 61⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for screening, testing, detection, reporting", quote := "Improving blood alcohol and drug concentration" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/vi", some 62⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for enforcement media, training, equipment", quote := "Paid and earned media in support" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/vii", some 63⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for screening and brief intervention training", quote := "Training on the use of alcohol" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/viii", some 64⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for impaired driving assessment programs", quote := "Training for and implementation of impaired" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/ix", some 65⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for developing impaired driving information systems", quote := "Developing impaired driving information systems" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/x", some 66⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for costs of 24-7 sobriety program", quote := "Costs associated with a 24-7" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/xi", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/xi/A", some 68⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for oral fluid-screening technologies", quote := "Oral fluid-screening technologies" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/xi/B", some 69⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for electronic warrant programs", quote := "Electronic warrant programs" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/xi/C", some 70⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for forensic toxicology testing equipment", quote := "Equipment to increase the scope, quantity," }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/xi/D", some 71⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for offender case management software", quote := "Case management software to support the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/1/xi/E", some 72⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for offender monitoring technology and equipment", refs := [⟨UsLaw.Usc.T23.«s405», "d", some 98⟩, ⟨UsLaw.Cfr.T23.«s1300.11», "", none⟩], quote := "Technology to monitor impaired-driving offenders, and" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/2/ii", some 75⟩, rules := [{ kind := .permission, who := "low-range State", what := "use up to 50 percent funds for Section 402", amt := "50 percent", refs := [⟨UsLaw.Usc.T23.«s405», "d", some 98⟩], quote := "Up to 50 percent of grant" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/4/i", some 78⟩, rules := [{ kind := .permission, who := "high-range State", what := "use grant funds for high-visibility enforcement efforts", refs := [⟨UsLaw.Usc.T23.«s405», "d", some 98⟩], quote := "High-visibility enforcement efforts; and" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.23», "j/4/ii", some 79⟩, rules := [{ kind := .permission, who := "high-range State", what := "use grant funds for approved eligible uses or programs", refs := [⟨UsLaw.Usc.T23.«s405», "d", some 98⟩, ⟨UsLaw.Cfr.T23.«s1300.11», "", none⟩, ⟨UsLaw.Cfr.T23.«s1300.23», "f", some 25⟩, ⟨UsLaw.Cfr.T23.«s1300.23», "j/1", some 53⟩], quote := "Any of the eligible uses described" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 25, some 27, some 28, some 29, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 51, some 52, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 75, some 78, some 79] }
+
+noncomputable def c_s1300_24 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "a", some 0⟩, rules := [{ kind := .purpose, who := "NHTSA", what := "establishes criteria for distracted driving grants", refs := [⟨UsLaw.Usc.T23.«s405», "e", some 187⟩], quote := "establishes criteria, in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "b", some 1⟩, rules := [{ kind := .definition, who := "Driving", what := "operating a motor vehicle on a public road", exc := ["vehicle pulled over and safely stopped"], quote := "Driving means operating a motor" },
+        { kind := .definition, who := "Personal wireless communications device", what := "device transmitting personal wireless services, mobile phone, or portable electronic device", exc := ["GNSS receiver for positioning, emergency, or navigation"], quote := "Personal wireless communications device means a" },
+        { kind := .definition, who := "Text", what := "read from or manually enter data into device", quote := "Text means to read from, or" },
+        { kind := .definition, who := "Text message", what := "text-based message, instant message, electronic message, and email", exc := ["emergency alert, traffic alert, weather alert, motor-vehicle navigation/operation"], quote := "Text message means a text-based message" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "c", some 2⟩, rules := [{ kind := .procedure, who := "State", what := "submit sample distracted driving questions from driver's license examination", when := "annually in grant application", quote := "State shall submit as part of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "State statute", what := "prohibit driver from texting through personal wireless device while driving", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/1", some 4⟩], quote := "Prohibit a driver from texting through" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "State statute", what := "establish fine for violation of texting statute", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/1", some 4⟩], quote := "Establish a fine for a violation" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/1/iii", some 7⟩, rules := [{ kind := .prohibition, who := "State statute", what := "not exempt texting while stopped in traffic", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/1", some 4⟩], quote := "Not provide for an exemption that" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/2/i", some 9⟩, rules := [{ kind := .duty, who := "State statute", what := "prohibit driver from holding personal wireless communications device while driving", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/2", some 8⟩], quote := "Prohibit a driver from holding a" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/2/ii", some 10⟩, rules := [{ kind := .duty, who := "State statute", what := "establish fine for handheld phone violation", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/2", some 8⟩], quote := "Establishes a fine for a violation" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/2/iii", some 11⟩, rules := [{ kind := .prohibition, who := "State statute", what := "not exempt texting while stopped in traffic", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/2", some 8⟩], quote := "Not provide for an exemption that specifically" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/3/i", some 13⟩, rules := [{ kind := .duty, who := "State statute", what := "prohibit driver under 18 or with learner's/intermediate permit from using device", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/3", some 12⟩], quote := "Prohibit a driver who is younger" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/3/ii", some 14⟩, rules := [{ kind := .duty, who := "State statute", what := "establish fine for youth cell phone violation", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/3", some 12⟩], quote := "Establish a fine for a violation of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/3/iii", some 15⟩, rules := [{ kind := .prohibition, who := "State statute", what := "not exempt texting while stopped in traffic", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/3", some 12⟩], quote := "Not provide for an exemption that specifically allows" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/4", some 16⟩, rules := [{ kind := .duty, who := "State statute", what := "prohibit driver from viewing personal wireless communications device", exc := ["for purposes of navigation"], refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d", some 3⟩], quote := "State statute shall prohibit a driver" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/5", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/5/i", some 18⟩, rules := [{ kind := .permission, who := "State statute", what := "exempt emergency calls to emergency services preventing injury", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/1", some 4⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d/2", some 8⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d/3", some 12⟩], quote := "A driver who uses a personal" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/5/ii", some 19⟩, rules := [{ kind := .permission, who := "State statute", what := "exempt emergency services personnel operating emergency vehicles performing duties", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/1", some 4⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d/2", some 8⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d/3", some 12⟩], quote := "Emergency services personnel who use a" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/5/iii", some 20⟩, rules := [{ kind := .permission, who := "State statute", what := "exempt commercial or school bus drivers using device under 49 CFR", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/1", some 4⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d/2", some 8⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d/3", some 12⟩, ⟨UsLaw.Usc.T49.«s31136», "", none⟩], quote := "An individual employed as a commercial" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/5/iv", some 21⟩, rules := [{ kind := .permission, who := "State statute", what := "exempt driver using personal wireless communications device for navigation", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/1", some 4⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d/2", some 8⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d/3", some 12⟩], quote := "A driver who uses a personal wireless" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "d/5/v", some 22⟩, rules := [{ kind := .permission, who := "State statute", what := "exempt hands-free use or single tap/swipe activation", exc := ["youth cell phone use law under (d)(3)"], refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/1", some 4⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d/2", some 8⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d/3", some 12⟩], quote := "Except for a law described in" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "e", some 23⟩, rules := [{ kind := .effect, who := "NHTSA", what := "at least 50% for Awareness Grants and at most 50% for Law Grants", refs := [⟨UsLaw.Usc.T23.«s405», "e", some 187⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d", some 3⟩], quote := "not be less than 50 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.24», "e/1/ii", some 26⟩, rules := [{ kind := .right, who := "State", what := "eligible for one Distracted Driving Awareness Grant and one Law Grant", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d", some 3⟩], quote := "State may be eligible for a" },
+        { kind := .effect, who := "grant amount", what := "Awareness grant based on FY2009 Section 402 apportionment share", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "c", some 2⟩, ⟨UsLaw.Usc.T23.«s402», "", none⟩], quote := "based on the proportion that the" },
+        { kind := .effect, who := "grant amount", what := "Law grant based on FY2009 Section 402 apportionment share", refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d", some 3⟩, ⟨UsLaw.Usc.T23.«s402», "", none⟩], quote := "Subject to paragraph (e)(2)(iii) of" },
+        { kind := .right, who := "State", what := "receive 100 percent of allocated law grant amount", cond := ["qualifies under (d)(1), (2), or (3)", "enforces as primary offense"], refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/1", some 4⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d/2", some 8⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d/3", some 12⟩], quote := "enforces the law as a primary" },
+        { kind := .right, who := "State", what := "receive 50 percent of allocated law grant amount", cond := ["qualifies under (d)(1), (2), or (3)", "enforces as secondary offense"], refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/1", some 4⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d/2", some 8⟩, ⟨UsLaw.Cfr.T23.«s1300.24», "d/3", some 12⟩], quote := "enforces the law as a secondary" },
+        { kind := .right, who := "State", what := "receive 25 percent of allocated law grant amount", cond := ["qualifies under (d)(4) viewing devices prohibition"], refs := [⟨UsLaw.Cfr.T23.«s1300.24», "d/4", some 16⟩], quote := "qualifies for a prohibition on viewing" },
+        { kind := .permission, who := "State", what := "spend grant funds on advertising, traffic signs, or law enforcement", exc := ["electing flexibility under (f)(2) or (f)(3)"], refs := [⟨UsLaw.Usc.T23.«s405», "e", some 187⟩], quote := "State may use grant funds awarded" },
+        { kind := .permission, who := "State", what := "use up to 50 percent of grant funds for Section 402 activities", refs := [⟨UsLaw.Usc.T23.«s402», "", none⟩, ⟨UsLaw.Usc.T23.«s405», "e", some 187⟩], quote := "elect to use up to 50" },
+        { kind := .permission, who := "State", what := "use up to 75 percent of grant funds for Section 402 activities", cond := ["distracted driving data conforms to most recent MMUCC"], refs := [⟨UsLaw.Usc.T23.«s402», "", none⟩, ⟨UsLaw.Usc.T23.«s405», "e", some 187⟩], quote := "use up to 75 percent of" },
+        { kind := .procedure, who := "State", what := "submit recent crash report with distracted driving data element", when := "within 30 days after award notification", quote := "State shall submit, within 30 days" },
+        { kind := .duty, who := "NHTSA", what := "notify State whether distracted driving data elements conform with MMUCC", quote := "NHTSA will notify a State submitting" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 26] }
+
+noncomputable def c_s1300_25 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "a", some 0⟩, rules := [{ kind := .purpose, who := "NHTSA", what := "establish criteria for Motorcyclist Safety Grants", refs := [⟨UsLaw.Usc.T23.«s405», "f", some 262⟩], quote := "establishes criteria, in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "b", some 1⟩, rules := [{ kind := .definition, who := "Data State", what := "State proving fees used for motorcycle training without diversion", quote := "Data State means a State" },
+        { kind := .definition, who := "Impaired", what := "alcohol-impaired or drug-impaired under State law", cond := ["alcohol-impairment level does not exceed .08 BAC"], quote := "Impaired means alcohol-impaired or drug-impaired" },
+        { kind := .definition, who := "Law State", what := "State requiring motorcycle fees used for motorcycle training without diversion", quote := "Law State means a State" },
+        { kind := .definition, who := "Motorcycle", what := "motor vehicle with seat/saddle designed for at most three wheels", quote := "Motorcycle means a motor vehicle" },
+        { kind := .definition, who := "State", what := "any of the 50 States, DC, and Puerto Rico", quote := "State means any of the 50" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "c", some 2⟩, rules := [{ kind := .right, who := "State", what := "eligible to apply for a Motorcyclist Safety Grant", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "b", some 1⟩], quote := "eligible to apply for a Motorcyclist" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "d", some 3⟩, rules := [{ kind := .duty, who := "State", what := "submit documentation demonstrating compliance with at least two criteria", when := "annual grant application", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "e", some 4⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "f", some 12⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "g", some 16⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "h", some 17⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "i", some 21⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "j", some 24⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "k", some 28⟩], quote := "a State shall submit as part" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "e", some 4⟩, rules := [{ kind := .duty, who := "State", what := "offer effective statewide motorcycle rider training course", quote := "A State shall have an effective" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "e/1", some 5⟩, rules := [{ kind := .duty, who := "State", what := "submit certification of approved and adopted introductory rider curriculum", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "e/1/i", some 6⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "e/1/ii", some 7⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "e/1/iii", some 8⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "e/1/iv", some 9⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "e/1/v", some 10⟩], quote := "A certification identifying the head of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "e/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "e/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "e/1/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "e/1/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "e/1/v", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "e/2", some 11⟩, rules := [{ kind := .duty, who := "State", what := "submit list of training counties and registered motorcycle counts", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "e", some 4⟩], quote := "A list of the counties or" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "f", some 12⟩, rules := [{ kind := .duty, who := "State", what := "have effective statewide motorcyclist awareness program", quote := "A State shall have an effective" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "f/1", some 13⟩, rules := [{ kind := .duty, who := "State", what := "submit certification regarding development of motorcyclist awareness program", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "f", some 12⟩], quote := "A certification identifying the head of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "f/2", some 14⟩, rules := [{ kind := .duty, who := "State", what := "submit performance measures and targets identifying high-crash counties", refs := [⟨UsLaw.Cfr.T23.«s1300.11», "b/3", some 6⟩], quote := "One or more performance measures and" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "f/3", some 15⟩, rules := [{ kind := .duty, who := "State", what := "submit projects implementing data-driven programs in majority high-crash counties", refs := [⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "f/2", some 14⟩], quote := "Projects, at the level of detail" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "g", some 16⟩, rules := [{ kind := .duty, who := "State", what := "have law requiring helmet use for motorcycle riders under 18", quote := "A State shall have a law" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "h", some 17⟩, rules := [{ kind := .duty, who := "State", what := "demonstrate reduction in motorcyclist fatalities and crash rate", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "h/1", some 18⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "h/2", some 19⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "h/3", some 20⟩], quote := "A State shall demonstrate a reduction" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "h/1", some 18⟩, rules := [{ kind := .duty, who := "State", what := "submit State crash data and methods for specified calendar years", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "h", some 17⟩], quote := "Submit State data and a description" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "h/2", some 19⟩, rules := [{ kind := .duty, who := "State", what := "experience reduction of at least one motorcyclist fatality in FARS", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "h", some 17⟩], quote := "Experience a reduction of at least one" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "h/3", some 20⟩, rules := [{ kind := .duty, who := "State", what := "experience at least whole number reduction in crash rate", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "h", some 17⟩], quote := "experience at least a whole number" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "i", some 21⟩, rules := [{ kind := .duty, who := "State", what := "implement statewide program to reduce impaired driving and motorcycle operation", refs := [⟨UsLaw.Cfr.T23.«s1300.11», "b/3", some 6⟩, ⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩], quote := "A State shall implement a statewide" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "j", some 24⟩, rules := [{ kind := .duty, who := "State", what := "demonstrate reduction in fatalities and crash rate for impaired motorcyclists", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "j/1", some 25⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "j/2", some 26⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "j/3", some 27⟩], quote := "A State shall demonstrate a reduction" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "j/1", some 25⟩, rules := [{ kind := .duty, who := "State", what := "submit impaired crash data and methods for specified calendar years", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "j", some 24⟩], quote := "Submit State data and a description" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "j/2", some 26⟩, rules := [{ kind := .duty, who := "State", what := "experience reduction of at least one impaired operator fatality in FARS", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "j", some 24⟩], quote := "Experience a reduction of at least one" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "j/3", some 27⟩, rules := [{ kind := .duty, who := "State", what := "experience at least whole number reduction in impaired crash rate", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "j", some 24⟩], quote := "experience at least a whole number" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "k", some 28⟩, rules := [{ kind := .duty, who := "State", what := "have process ensuring motorcycle fees fund motorcycle safety programs", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "k/1", some 29⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "k/2", some 30⟩], quote := "A State shall have a process" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "k/1", some 29⟩, rules := [{ kind := .duty, who := "State", what := "submit citations to statutes or regulations and current appropriation", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "k", some 28⟩], quote := "the State shall submit, in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "k/2", some 30⟩, rules := [{ kind := .duty, who := "State", what := "submit data showing fees were placed in distinct account and expended", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "k", some 28⟩], quote := "the State shall submit, in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "l", some 31⟩, rules := [{ kind := .effect, who := "State", what := "award is proportional to FY2009 Section 402 amount", amt := "at most 25 percent of FY2009 Section 402 apportionment", refs := [⟨UsLaw.Usc.T23.«s405», "f", some 262⟩], quote := "The amount of a grant awarded" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "m", some 32⟩, rules := [{ kind := .prohibition, who := "State", what := "use grant funds for unlisted purposes", exc := ["m/iv"], refs := [⟨UsLaw.Usc.T23.«s405», "f", some 262⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "m/1/i", some 34⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "m/1/ii", some 35⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "m/1/iii", some 40⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "m/1/iv", some 41⟩], quote := "a State may use grant funds" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "m/1/i", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "m/1/ii", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "m/1/ii/A", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "m/1/ii/B", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "m/1/ii/C", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "m/1/ii/D", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "m/1/iii", some 40⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for motorcyclist instructor recruitment or retention measures", refs := [⟨UsLaw.Usc.T23.«s405», "f", some 262⟩], quote := "Measures designed to increase the recruitment" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.25», "m/1/iv", some 41⟩, rules := [{ kind := .permission, who := "State", what := "use up to 50 percent of funds for Section 402 projects", cond := ["State is in lowest 25 percent for motorcycle deaths"], amt := "up to 50 percent", refs := [⟨UsLaw.Usc.T23.«s405», "f", some 262⟩, ⟨UsLaw.Cfr.T23.«s1300.25», "m", some 32⟩], quote := "a State may elect to use" },
+        { kind := .permission, who := "State", what := "suballocate grant funds to incorporated nonprofit organization", refs := [⟨UsLaw.Cfr.T23.«s1300.25», "m", some 32⟩], quote := "may suballocate funds from the grant" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
+
+noncomputable def c_s1300_26 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.26», "a", some 0⟩, rules := [{ kind := .purpose, who := "NHTSA", what := "establish criteria for nonmotorized road user safety grants", refs := [⟨UsLaw.Usc.T23.«s405», "g", some 295⟩], quote := "establishes criteria, in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.26», "b/1", some 2⟩, rules := [{ kind := .right, who := "State", what := "eligible for grant", cond := ["combined nonmotorized fatalities exceed 15 percent total annual crash fatalities"], quote := "A State is eligible for a" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.26», "b/2", some 3⟩, rules := [{ kind := .definition, who := "nonmotorized road user", what := "pedestrian or individual using nonmotorized or low-speed motorized vehicle", quote := "nonmotorized road user means a pedestrian" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.26», "c", some 4⟩, rules := [{ kind := .duty, who := "State", what := "submit project list and subrecipients for grant fiscal year", when := "annual grant application", refs := [⟨UsLaw.Cfr.T23.«s1300.26», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s1300.26», "e", some 6⟩, ⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩], quote := "a State meeting the eligibility requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.26», "d", some 5⟩, rules := [{ kind := .effect, who := "State", what := "award is proportional to FY2009 Section 402 amount", quote := "The amount of a grant awarded" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.26», "e", some 6⟩, rules := [{ kind := .prohibition, who := "State", what := "use grant funds for non-nonmotorized road user safety", refs := [⟨UsLaw.Usc.T23.«s405», "g", some 295⟩, ⟨UsLaw.Cfr.T23.«s1300.26», "e/1", some 7⟩, ⟨UsLaw.Cfr.T23.«s1300.26», "e/2", some 8⟩, ⟨UsLaw.Cfr.T23.«s1300.26», "e/3", some 9⟩, ⟨UsLaw.Cfr.T23.«s1300.26», "e/4", some 14⟩], quote := "only for the safety of nonmotorized" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.26», "e/1", some 7⟩, rules := [{ kind := .permission, who := "State", what := "use funds for law enforcement training relating to nonmotorized safety", refs := [⟨UsLaw.Cfr.T23.«s1300.26», "e", some 6⟩], quote := "Training of law enforcement officials relating" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.26», "e/2", some 8⟩, rules := [{ kind := .permission, who := "State", what := "use funds to support enforcement mobilizations and campaigns", refs := [⟨UsLaw.Cfr.T23.«s1300.26», "e", some 6⟩], quote := "Carrying out a program to support" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.26», "e/3", some 9⟩, rules := [{ kind := .permission, who := "State", what := "use funds for public education and awareness programs", refs := [⟨UsLaw.Cfr.T23.«s1300.26», "e", some 6⟩, ⟨UsLaw.Cfr.T23.«s1300.26», "e/3/i", some 10⟩, ⟨UsLaw.Cfr.T23.«s1300.26», "e/3/ii", some 11⟩, ⟨UsLaw.Cfr.T23.«s1300.26», "e/3/iii", some 12⟩, ⟨UsLaw.Cfr.T23.«s1300.26», "e/3/iv", some 13⟩], quote := "Public education and awareness programs designed" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.26», "e/3/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.26», "e/3/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.26», "e/3/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.26», "e/3/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.26», "e/4", some 14⟩, rules := [{ kind := .permission, who := "State", what := "use funds for collection of data and data systems", refs := [⟨UsLaw.Cfr.T23.«s1300.26», "e", some 6⟩], quote := "The collection of data, and the" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s1300_27 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.27», "a", some 0⟩, rules := [{ kind := .purpose, who := "NHTSA", what := "establish criteria for Preventing Roadside Deaths Grants", refs := [⟨UsLaw.Usc.T23.«s405», "h", some 313⟩], quote := "establishes criteria, in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.27», "b", some 1⟩, rules := [{ kind := .definition, who := "Digital alert technology", what := "system providing electronic notification to drivers", quote := "Digital alert technology means a system" },
+        { kind := .definition, who := "Optical visibility measure", what := "action ensuring items seen using visible light", quote := "Optical visibility measure means an action" },
+        { kind := .definition, who := "Public information campaign", what := "activities building motoring public awareness of traffic safety issue", quote := "Public information campaign means activities to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.27», "c", some 2⟩, rules := [{ kind := .duty, who := "State", what := "submit plan describing method of using grant funds", refs := [⟨UsLaw.Cfr.T23.«s1300.27», "e", some 6⟩, ⟨UsLaw.Cfr.T23.«s1300.27», "c/1", some 3⟩, ⟨UsLaw.Cfr.T23.«s1300.27», "c/2", some 4⟩], quote := "a State shall submit a plan" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.27», "c/1", some 3⟩, rules := [{ kind := .duty, who := "State", what := "include safety problems, performance measures, targets, and strategies in plan", refs := [⟨UsLaw.Cfr.T23.«s1300.27», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s1300.11», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s1300.11», "b/3", some 6⟩, ⟨UsLaw.Cfr.T23.«s1300.11», "b/4", some 17⟩], quote := "Identification of the specific safety problems" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.27», "c/2", some 4⟩, rules := [{ kind := .duty, who := "State", what := "include implementation projects at required detail in plan", refs := [⟨UsLaw.Cfr.T23.«s1300.27», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩], quote := "Identification of the projects at the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.27», "d", some 5⟩, rules := [{ kind := .effect, who := "State", what := "award is proportional to FY2022 Section 402 amount", quote := "The amount of a grant awarded" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.27», "e", some 6⟩, rules := [{ kind := .prohibition, who := "State", what := "use grant funds except as authorized", refs := [⟨UsLaw.Usc.T23.«s405», "h", some 313⟩, ⟨UsLaw.Cfr.T23.«s1300.27», "e/1", some 7⟩, ⟨UsLaw.Cfr.T23.«s1300.27», "e/2", some 10⟩, ⟨UsLaw.Cfr.T23.«s1300.27», "e/3", some 11⟩, ⟨UsLaw.Cfr.T23.«s1300.27», "e/4", some 12⟩, ⟨UsLaw.Cfr.T23.«s1300.27», "e/5", some 13⟩], quote := "A State may only use grant" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.27», "e/1", some 7⟩, rules := [{ kind := .permission, who := "State", what := "use funds to purchase and deploy digital alert technology", refs := [⟨UsLaw.Cfr.T23.«s1300.27», "e", some 6⟩, ⟨UsLaw.Cfr.T23.«s1300.27», "e/1/i", some 8⟩, ⟨UsLaw.Cfr.T23.«s1300.27», "e/1/ii", some 9⟩], quote := "To purchase and deploy digital alert" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.27», "e/1/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.27», "e/1/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.27», "e/2", some 10⟩, rules := [{ kind := .permission, who := "State", what := "use funds for roadside safety public information campaigns", refs := [⟨UsLaw.Cfr.T23.«s1300.27», "e", some 6⟩], quote := "To educate the public regarding the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.27», "e/3", some 11⟩, rules := [{ kind := .permission, who := "State", what := "use funds for law enforcement roadside protection costs", refs := [⟨UsLaw.Cfr.T23.«s1300.27», "e", some 6⟩], quote := "For law enforcement costs related to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.27», "e/4", some 12⟩, rules := [{ kind := .permission, who := "State", what := "use funds for roadside crash data programs", refs := [⟨UsLaw.Cfr.T23.«s1300.27», "e", some 6⟩], quote := "For programs to identify, collect, and" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.27», "e/5", some 13⟩, rules := [{ kind := .permission, who := "State", what := "use funds to pilot and incentivize visibility measures", refs := [⟨UsLaw.Cfr.T23.«s1300.27», "e", some 6⟩], quote := "To pilot and incentivize measures, including" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s1300_28 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.28»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "a", some 0⟩, rules := [{ kind := .purpose, who := "NHTSA", what := "establish criteria for awarding driver/officer safety grants", refs := [⟨UsLaw.Usc.T23.«s405», "i", some 326⟩], quote := "establishes criteria, in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "b", some 1⟩, rules := [{ kind := .definition, who := "Driver education and driving safety course", what := "any programs for novice teen drivers or improvement", quote := "Driver education and driving safety course means" },
+        { kind := .definition, who := "Peace officer", what := "individual agent with authority to arrest and carry firearms", quote := "Peace officer means any individual who" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "c", some 2⟩, rules := [{ kind := .procedure, who := "State", what := "submit compliance documentation with paragraph (d) or (e)", refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d", some 3⟩, ⟨UsLaw.Cfr.T23.«s1300.28», "d/1/iii/B", some 14⟩], quote := "shall submit, as part of its annual" },
+        { kind := .permission, who := "State", what := "qualify for grant under paragraph (e) up to 5 years", refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d/1/iii/B", some 14⟩], quote := "may qualify for a grant under paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "d/1", some 4⟩, rules := [{ kind := .duty, who := "State", what := "provide legal citation or supporting documentation on courses", refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d/1/ii", some 11⟩], quote := "State must provide either a legal citation" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "d/1/i/A", some 6⟩, rules := [{ kind := .definition, who := "required course information", what := "role of law enforcement and duties of peace officers", refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d/1", some 4⟩], quote := "role of law enforcement and the duties" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "d/1/i/B", some 7⟩, rules := [{ kind := .definition, who := "required course information", what := "legal rights of individuals concerning interactions with peace officers", refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d/1", some 4⟩], quote := "legal rights of individuals concerning interactions" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "d/1/i/C", some 8⟩, rules := [{ kind := .definition, who := "required course information", what := "best practices for civilians and peace officers during interactions", refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d/1", some 4⟩], quote := "Best practices for civilians and peace officers" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "d/1/i/D", some 9⟩, rules := [{ kind := .definition, who := "required course information", what := "consequences for failure of individual or officer to comply", refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d/1", some 4⟩], quote := "consequences for failure of an individual" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "d/1/i/E", some 10⟩, rules := [{ kind := .definition, who := "required course information", what := "how and where to file complaint or compliment", refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d/1", some 4⟩], quote := "How and where to file a complaint" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "d/1/ii", some 11⟩, rules := [{ kind := .duty, who := "State", what := "provide legal citation to law demonstrating compliance", cond := ["applying with a law"], refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d/1", some 4⟩], quote := "shall provide a legal citation to a" },
+        { kind := .duty, who := "State", what := "have statewide required driver education and safety course", cond := ["applying with supporting documentation"], quote := "shall have a driver education and driving" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "d/1/iii/A", some 13⟩, rules := [{ kind := .duty, who := "State", what := "submit certification signed by GR attesting course implementation", cond := ["applying with supporting documentation"], refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d/1", some 4⟩], quote := "certification signed by the GR attesting" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "d/1/iii/B", some 14⟩, rules := [{ kind := .duty, who := "State", what := "submit curriculum or course materials with citations", cond := ["applying with supporting documentation"], refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d/1", some 4⟩], quote := "Curriculum or course materials, along with" },
+        { kind := .duty, who := "State", what := "provide citation or documentation demonstrating peace officer training", refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d/1", some 4⟩], quote := "State must provide either a legal citation" },
+        { kind := .definition, who := "Proper interaction", what := "utilizing appropriate industry standards established through POST or association", quote := "Proper interaction means utilizing appropriate industry" },
+        { kind := .duty, who := "State", what := "provide legal citation establishing peace officer training program", cond := ["applying with a law"], quote := "shall provide a legal citation to a" },
+        { kind := .duty, who := "State", what := "have required peace officer training program throughout State", cond := ["applying with supporting documentation"], quote := "shall have a peace officer training program" },
+        { kind := .duty, who := "State", what := "submit GR certification attesting peace officer training program", cond := ["applying with supporting documentation"], quote := "certification signed by the GR attesting that" },
+        { kind := .duty, who := "State", what := "submit curriculum or course materials with citations", cond := ["applying with supporting documentation"], quote := "Curriculum or course materials, along with citations" },
+        { kind := .right, who := "State", what := "qualify for grant if submitting required evidence and timetable", cond := ["law or program not fully enacted"], refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d", some 3⟩], quote := "qualifies for a grant under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "e/1", some 22⟩, rules := [{ kind := .duty, who := "State", what := "submit evidence of meaningful steps toward full implementation", refs := [⟨UsLaw.Cfr.T23.«s1300.28», "e/1/i", some 23⟩, ⟨UsLaw.Cfr.T23.«s1300.28», "e/1/ii", some 24⟩], quote := "shall submit one or more of the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "e/1/i", some 23⟩, rules := [{ kind := .permission, who := "State", what := "submit proposed bill introduced in the State", refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d/1", some 4⟩], quote := "proposed bill that has been introduced" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "e/1/ii", some 24⟩, rules := [{ kind := .permission, who := "State", what := "submit planning or strategy documents identifying meaningful steps", refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d/1", some 4⟩], quote := "Planning or strategy document(s) that identify" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "e/2", some 25⟩, rules := [{ kind := .duty, who := "State", what := "submit timetable for implementation within 5 years", quote := "timetable for implementation of such a law" },
+        { kind := .effect, who := "Federal share", what := "federal share of cost may not exceed 80 percent", amt := "80%", quote := "may not exceed 80 percent" },
+        { kind := .effect, who := "grant amount", what := "grant awarded in proportion to Section 402 FY2022 amount", quote := "shall be in proportion to the amount" },
+        { kind := .effect, who := "grant amount", what := "qualifying State under paragraph (e) receives 50 percent", amt := "50%", refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d/1/iii/B", some 14⟩], quote := "shall receive 50 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.28», "g/3", some 30⟩, rules := [{ kind := .effect, who := "undistributed funds", what := "redistribute funds to qualifying paragraph (d) States proportionately", refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d", some 3⟩], quote := "shall be redistributed to the States that" },
+        { kind := .permission, who := "State", what := "use grant funds only for production, training, implementation", refs := [⟨UsLaw.Cfr.T23.«s1300.28», "d", some 3⟩, ⟨UsLaw.Usc.T23.«s405», "i", some 326⟩], quote := "may use grant funds awarded under 23" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 22, some 23, some 24, some 25, some 30] }
+
+noncomputable def c_s1300_29 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.29», "a", some 0⟩, rules := [{ kind := .purpose, who := "NHTSA", what := "establish criteria for racial profiling data collection grants", quote := "establishes criteria, in accordance with Section 1906" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.29», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.29», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State", what := "submit official documents demonstrating maintenance and public inspection", quote := "Official documents (i.e., a law, regulation" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.29», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State", what := "submit assurances and supporting projects", refs := [⟨UsLaw.Cfr.T23.«s1300.29», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩], quote := "Assurances that the State will undertake" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.29», "c/1", some 5⟩, rules := [{ kind := .effect, who := "grant amount", what := "grant awarded in proportion to Section 402 FY2022 amount", quote := "shall be in proportion to the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.29», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.29», "c/2/i", some 7⟩, rules := [{ kind := .effect, who := "grant amount cap", what := "grant may not exceed 10 percent of available amount", amt := "10%", refs := [⟨UsLaw.Cfr.T23.«s1300.29», "b/1", some 2⟩], quote := "10 percent of the amount made" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.29», "c/2/ii", some 8⟩, rules := [{ kind := .effect, who := "grant amount cap", what := "grant may not exceed 5 percent of available amount", amt := "5%", refs := [⟨UsLaw.Cfr.T23.«s1300.29», "b/2", some 3⟩], quote := "5 percent of the amount made" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.29», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.29», "d/1", some 10⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for collecting and maintaining stop data", quote := "Collecting and maintaining data on traffic stops" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.29», "d/2", some 11⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for evaluating data results", quote := "Evaluating the results of the data" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.29», "d/3", some 12⟩, rules := [{ kind := .permission, who := "State", what := "use grant funds for programs, outreach, and training", refs := [⟨UsLaw.Cfr.T23.«s1300.29», "a", some 0⟩], quote := "Developing and implementing programs, public outreach" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s1300_3 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.3», "", none⟩, rules := [{ kind := .definition, who := "Annual grant application", what := "document State submits each fiscal year for highway safety grants", quote := "Annual grant application means the document" },
+        { kind := .definition, who := "Annual Report File (ARF)", what := "FARS data published annually prior to final FARS data", quote := "Annual Report File (ARF) means FARS" },
+        { kind := .definition, who := "Automated traffic enforcement system (ATES)", what := "camera capturing vehicle image solely for red light and speed enforcement", quote := "Automated traffic enforcement system (ATES) means" },
+        { kind := .definition, who := "Carry-forward funds", what := "unexpended apportioned funds available for expenditure in subsequent fiscal year", quote := "Carry-forward funds means those funds" },
+        { kind := .definition, who := "Community", what := "populations sharing a particular characteristic or geographic location", quote := "Community means populations sharing a particular" },
+        { kind := .definition, who := "Contract authority", what := "statutory language authorizing agency to incur obligation without prior appropriation", quote := "Contract authority means the statutory language" },
+        { kind := .definition, who := "Countermeasure strategy for programming funds (or countermeasure strategy)", what := "proven effective or innovative countermeasure or group proposed with implementation details", quote := "Countermeasure strategy for programming funds (or" },
+        { kind := .definition, who := "Data-driven", what := "informed by systematic review and analysis of quality data sources", quote := "Data-driven means informed by a systematic" },
+        { kind := .definition, who := "Evidence-based", what := "based on approaches proven effective with consistent results", quote := "Evidence-based means based on approaches that" },
+        { kind := .definition, who := "Fatality Analysis Reporting System (FARS)", what := "nationwide census providing yearly public fatal traffic injury data", quote := "Fatality Analysis Reporting System (FARS) means" },
+        { kind := .definition, who := "Final FARS", what := "FARS data replacing annual report file with additional cases or updates", quote := "Final FARS means the FARS data that" },
+        { kind := .definition, who := "Fiscal year", what := "Federal fiscal year from October 1 through September 30", quote := "Fiscal year means the Federal fiscal" },
+        { kind := .definition, who := "Governor", what := "Governor of State, territory, DC Mayor, or Secretary of Interior", quote := "Governor means the Governor of any" },
+        { kind := .definition, who := "Governor's Representative for Highway Safety (GR)", what := "official appointed by Governor to implement State highway safety program", quote := "Governor's Representative for Highway Safety (GR)" },
+        { kind := .definition, who := "Highway safety program", what := "State planning, strategies, performance measures, oversight, and management of safety projects", quote := "Highway safety program means the planning," },
+        { kind := .definition, who := "Indian country", what := "lands, reservations, dependent Indian communities, and unextinguished Indian allotments", quote := "Indian country means all land within" },
+        { kind := .definition, who := "NHTSA", what := "National Highway Traffic Safety Administration", quote := "NHTSA means the National Highway Traffic" },
+        { kind := .definition, who := "Performance measure", what := "metric used to establish targets and assess progress toward them", quote := "Performance measure means a metric that" },
+        { kind := .definition, who := "Performance target", what := "quantifiable level of performance or goal achieved within specified period", quote := "Performance target means a quantifiable level" },
+        { kind := .definition, who := "Political subdivision of a State", what := "separate legal entity of State with governmental functions, including tribes", quote := "Political subdivision of a State means" },
+        { kind := .definition, who := "Problem identification", what := "data collection and analysis process identifying specific highway safety challenges", quote := "Problem identification means the data collection" },
+        { kind := .definition, who := "Program area", what := "national priority safety area or State-identified major safety problem area", quote := "Program area means any of the" },
+        { kind := .definition, who := "Project (or funded project)", what := "discrete effort involving identified subrecipients or contractors funded under grants", quote := "Project (or funded project) means a" },
+        { kind := .definition, who := "Project agreement", what := "written agreement to perform project or provide Federal funds therefor", quote := "Project agreement means a written agreement" },
+        { kind := .definition, who := "Project agreement number", what := "unique State-generated identifier assigned to each project agreement", quote := "Project agreement number means a unique" },
+        { kind := .definition, who := "Public road", what := "road under jurisdiction of and maintained by public authority open to travel", quote := "Public road means any road under" },
+        { kind := .definition, who := "Section 402", what := "section 402 of title 23 of United States Code", quote := "Section 402 means section 402" },
+        { kind := .definition, who := "Section 405", what := "section 405 of title 23 of United States Code", quote := "Section 405 means section 405" },
+        { kind := .definition, who := "Section 1906", what := "section 1906 of Public Law 109-59 as amended", quote := "Section 1906 means section 1906, Public" },
+        { kind := .definition, who := "Serious injuries", what := "suspected serious injury (A) defined in MMUCC Guideline 5th Edition", quote := "Serious injuries means “suspected serious injury" },
+        { kind := .definition, who := "State", what := "any State, DC, territory, or Secretary of Interior for Indian Country", exc := ["program under 23 U.S.C. 405(f)"], refs := [⟨UsLaw.Cfr.T23.«s1300.25», "b", some 1⟩], quote := "State means, except as provided in" },
+        { kind := .definition, who := "State highway safety improvement program (HSIP)", what := "program defined in 23 U.S.C. 148(a)(12)", refs := [⟨UsLaw.Usc.T23.«s148», "a/12", some 59⟩], quote := "State highway safety improvement program (HSIP)" },
+        { kind := .definition, who := "State strategic highway safety plan (SHSP)", what := "plan defined in 23 U.S.C. 148(a)(13)", refs := [⟨UsLaw.Usc.T23.«s148», "a/13", some 60⟩], quote := "State strategic highway safety plan (SHSP)" },
+        { kind := .definition, who := "Triennial Highway Safety Plan (triennial HSP)", what := "document submitted every three fiscal years documenting State highway safety program", quote := "Triennial Highway Safety Plan (triennial HSP)" }] }],
+    worded := [none] }
+
+noncomputable def c_s1300_30 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.30», "", none⟩, rules := [{ kind := .effect, who := "State highway safety programs", what := "2 CFR 200 and 1201 govern implementation and management", quote := "requirements of 2 CFR parts 200" }] }],
+    worded := [none] }
+
+noncomputable def c_s1300_31 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.31», "a", some 0⟩, rules := [{ kind := .effect, who := "equipment title", what := "title vests upon acquisition in State or subrecipient", exc := ["paragraph (e) or (f) applies"], refs := [⟨UsLaw.Cfr.T23.«s1300.31», "e", some 6⟩, ⟨UsLaw.Cfr.T23.«s1300.31», "f", some 9⟩], quote := "title to equipment acquired under 23" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.31», "b", some 1⟩, rules := [{ kind := .prohibition, who := "State", what := "purchase equipment unless necessary for eligible grant activities", quote := "Equipment may only be purchased if" },
+        { kind := .duty, who := "State", what := "use equipment for authorized grant purposes while needed", quote := "All equipment shall be used for the" },
+        { kind := .prohibition, who := "State", what := "encumber title or interest while authorized need exists", quote := "neither the State nor any of its" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.31», "c", some 2⟩, rules := [{ kind := .duty, who := "States", what := "manage and dispose of equipment under State laws and procedures", refs := [⟨UsLaw.Cfr.T23.«s1300.31», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s1300.31», "d", some 3⟩, ⟨UsLaw.Cfr.T23.«s1300.31», "e", some 6⟩, ⟨UsLaw.Cfr.T23.«s1300.31», "f", some 9⟩], quote := "shall manage and dispose of equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.31», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.31», "d/1", some 4⟩, rules := [{ kind := .duty, who := "State", what := "obtain prior written approval from Regional Administrator for purchases", cond := ["useful life > 1 year and cost >= $10,000"], amt := "$10,000", quote := "Purchases shall receive prior written approval" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.31», "d/2", some 5⟩, rules := [{ kind := .duty, who := "State", what := "obtain prior written approval from Regional Administrator for dispositions", cond := ["useful life > 1 year and cost >= $10,000"], exc := ["equipment exceeded useful life under State law"], amt := "$10,000", quote := "Dispositions shall receive prior written approval" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.31», "e", some 6⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "reserve right to transfer equipment title to Federal Government", quote := "may reserve the right to transfer title" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.31», "e/1", some 7⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "identify equipment in grant or in writing to State", quote := "equipment shall be identified in the grant" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.31», "e/2", some 8⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "issue disposition instructions within 120 calendar days", when := "within 120 days after need ends", quote := "shall issue disposition instructions within 120" },
+        { kind := .duty, who := "State", what := "follow 2 CFR 200 and 1201 if instructions not issued", quote := "State shall follow the applicable procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.31», "f", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.31», "f/1", some 10⟩, rules := [{ kind := .effect, who := "federally-owned equipment title", what := "title remains vested in Federal Government", quote := "Title shall remain vested in the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.31», "f/2", some 11⟩, rules := [{ kind := .duty, who := "State", what := "manage under Federal rules and submit annual inventory listing", quote := "Management shall be in accordance with Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.31», "f/3", some 12⟩, rules := [{ kind := .duty, who := "State", what := "request disposition instructions from Regional Administrator when no longer needed", quote := "shall request disposition instructions from the Regional" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s490_713 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.713»,
+noncomputable def c_s1300_32 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.32»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.713», "a", some 0⟩, rules := [{ kind := .duty, who := "State DOTs, MPOs, and FHWA", what := "compute traffic congestion performance measures in accordance with this section", refs := [⟨UsLaw.Cfr.T23.«s490.707», "", none⟩], quote := "shall be computed in accordance with this" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.713», "b", some 1⟩, rules := [{ kind := .effect, who := "PHED measure", what := "sum segment PHED metrics divided by population, to nearest tenth", refs := [⟨UsLaw.Cfr.T23.«s490.707», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.703», "", none⟩, ⟨UsLaw.Cfr.T23.«s490.711», "e", some 11⟩, ⟨UsLaw.Cfr.T23.«s490.711», "f", some 12⟩], quote := "computed to the nearest tenth, and by" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.713», "c", some 2⟩, rules := [{ kind := .procedure, who := "State DOTs and MPOs", what := "phase in PHED measure calculation and targets under specified rules", refs := [⟨UsLaw.Cfr.T23.«s490.713», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.105», "e/8/vi", some 56⟩, ⟨UsLaw.Cfr.T23.«s490.105», "f/5/vi", some 91⟩], quote := "Calculation for the PHED measure, described in" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.713», "d", some 3⟩, rules := [{ kind := .procedure, who := "State DOTs and MPOs", what := "compute Percent of Non-SOV Travel using reported data collection method", refs := [⟨UsLaw.Cfr.T23.«s490.707», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s490.713», "d/1", some 4⟩, ⟨UsLaw.Cfr.T23.«s490.713», "d/2", some 5⟩, ⟨UsLaw.Cfr.T23.«s490.713», "d/3", some 6⟩, ⟨UsLaw.Cfr.T23.«s490.709», "f/2", some 29⟩], quote := "computed as specified in paragraphs (d)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.713», "d/1", some 4⟩, rules := [{ kind := .effect, who := "Percent of Non-SOV Travel", what := "100% minus percent SOV to nearest tenth of percent", quote := "calculated to the nearest tenth of a" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.713», "d/2", some 5⟩, rules := [{ kind := .effect, who := "Percent of Non-SOV Travel", what := "non-driving-alone travel share from local survey results", refs := [⟨UsLaw.Cfr.T23.«s490.709», "f/1/ii", some 27⟩], quote := "calculated using the data derived from local" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.713», "d/3", some 6⟩, rules := [{ kind := .effect, who := "Percent of Non-SOV Travel", what := "non-driving-alone travel share calculated from system use measurements", refs := [⟨UsLaw.Cfr.T23.«s490.709», "f/1/iii", some 28⟩], quote := "calculated to the nearest tenth of a percent from" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.32», "a", some 0⟩, rules := [{ kind := .permission, who := "States", what := "amend annual grant application subsequent to initial approval", refs := [⟨UsLaw.Cfr.T23.«s1300.12», "", none⟩], quote := "States may amend the annual grant" },
+        { kind := .prohibition, who := "States", what := "amend performance targets subsequent to initial approval", refs := [⟨UsLaw.Cfr.T23.«s1300.12», "", none⟩], quote := "except performance targets, subsequent to the" },
+        { kind := .duty, who := "States", what := "document changes to annual grant application electronically", quote := "States shall document changes to the annual" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.32», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "amend annual grant application prior to project performance", when := "prior to beginning project performance", refs := [⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩], quote := "State shall amend the annual grant" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.32», "c", some 2⟩, rules := [{ kind := .effect, who := "amendments", what := "subject to Regional Administrator approval before voucher payment approval", quote := "subject to approval by the Regional Administrator" },
+        { kind := .exemption, who := "amendments under § 1300.12(b)(2)(iii)–(vii)", what := "do not require approval unless prior approval required under 2 CFR 200.407", refs := [⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩, ⟨UsLaw.Cfr.T2.«s200.407», "", none⟩], quote := "do not require approval unless the amendment" },
+        { kind := .duty, who := "Regional Administrators", what := "disapprove changes and projects inconsistent with triennial HSP or inappropriate", quote := "Regional Administrators will disapprove changes and" },
+        { kind := .duty, who := "States", what := "ensure projects constitute appropriate use of highway safety grant funds", quote := "States are independently responsible for ensuring" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s490_801 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.801»,
+noncomputable def c_s1300_33 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.33»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.801», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implement 23 U.S.C. 150(c)(5)(B) performance measures for mobile source emissions", refs := [⟨UsLaw.Usc.T23.«s150», "c/5/B", some 32⟩], quote := "purpose of this subpart is to implement" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.33», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "submit official vouchers for incurred expenses to Regional Administrator", quote := "Each State shall submit official vouchers" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.33», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.33», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State", what := "provide project agreement number on voucher", quote := "Project agreement number for which work" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.33», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State", what := "provide amount of Federal funds sought up to specified amount", refs := [⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩], quote := "Amount of Federal funds sought, up" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.33», "b/3", some 4⟩, rules := [{ kind := .duty, who := "State", what := "provide eligible use of funds on voucher", quote := "Eligible use of funds" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.33», "b/4", some 5⟩, rules := [{ kind := .duty, who := "State", what := "provide amount of Federal funds allocated to local expenditure", when := "by March 31 and with final voucher", quote := "Amount of Federal funds allocated to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.33», "b/5", some 6⟩, rules := [{ kind := .duty, who := "State", what := "provide matching rate or special matching writeoff used", refs := [⟨UsLaw.Usc.T23.«s120», "", none⟩], quote := "Matching rate (or special matching writeoff" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.33», "c", some 7⟩, rules := [{ kind := .duty, who := "State", what := "make project agreements and supporting documents promptly available upon request", quote := "shall be made promptly available for" },
+        { kind := .duty, who := "State", what := "bear project agreement number on each project agreement", quote := "Each project agreement shall bear the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.33», "d", some 8⟩, rules := [{ kind := .duty, who := "State", what := "submit vouchers at least quarterly within 15 working days", exc := ["funds received electronically at $1,000,000 or more rate"], amt := "$1,000,000", quote := "no later than 15 working days" },
+        { kind := .duty, who := "State", what := "submit vouchers monthly within 15 working days after month", cond := ["funds received electronically at $1,000,000 or more rate"], amt := "$1,000,000", quote := "submitted on a monthly basis, no" },
+        { kind := .duty, who := "State", what := "submit final voucher within 120 days after fiscal year end", when := "within 120 days after fiscal year end", refs := [⟨UsLaw.Cfr.T23.«s1300.41», "", none⟩], quote := "no later than 120 days" },
+        { kind := .effect, who := "unexpended balances", what := "carry forward to next fiscal year unless lapsed", refs := [⟨UsLaw.Cfr.T23.«s1300.41», "", none⟩], quote := "unexpended balances shall be carried forward" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.33», "e/1", some 10⟩, rules := [{ kind := .penalty, who := "State", what := "rejection of voucher for failure to provide required information", refs := [⟨UsLaw.Cfr.T23.«s1300.33», "b", some 1⟩], quote := "result in rejection of the voucher" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.33», "e/2", some 11⟩, rules := [{ kind := .penalty, who := "State", what := "rejection of voucher if numbers or amounts do not match", refs := [⟨UsLaw.Cfr.T23.«s1300.12», "b/2", some 7⟩, ⟨UsLaw.Cfr.T23.«s1300.32», "", none⟩], quote := "shall be rejected, in whole or" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.33», "e/3", some 12⟩, rules := [{ kind := .penalty, who := "State", what := "payment may be delayed for missing submission deadlines", refs := [⟨UsLaw.Cfr.T23.«s1300.33», "d", some 8⟩], quote := "may result in delayed payment" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12] }
+
+noncomputable def c_s1300_34 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.34», "a", some 0⟩, rules := [{ kind := .definition, who := "Program income", what := "gross income earned by State or subrecipient directly generated by award", quote := "Program income means gross income earned" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.34», "b", some 1⟩, rules := [{ kind := .definition, who := "Program income", what := "includes fees, rental income, item sales, royalties, and loan interest", quote := "Program income includes but is not" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.34», "c", some 2⟩, rules := [{ kind := .definition, who := "Program income", what := "excludes interest on grant funds, rebates, credits, taxes, and fines", quote := "Program income does not include interest" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.34», "d", some 3⟩, rules := [{ kind := .effect, who := "program income", what := "added to committed award funds and used for program objectives", refs := [⟨UsLaw.Usc.T23.«s402», "", none⟩, ⟨UsLaw.Usc.T23.«s405», "b", some 14⟩], quote := "Program income shall ordinarily be added" },
+        { kind := .permission, who := "State", what := "use program income for matching only with Regional Administrator approval", quote := "may be used to meet cost" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1300_35 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.35», "", none⟩, rules := [{ kind := .duty, who := "State", what := "submit Annual Report electronically within 120 days after fiscal year", when := "within 120 days after fiscal year", quote := "each State shall submit electronically an" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.35», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State", what := "provide assessment of progress toward triennial HSP performance targets", refs := [⟨UsLaw.Cfr.T23.«s1300.35», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T23.«s1300.35», "a/1/ii", some 3⟩], quote := "An assessment of the State's progress" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.35», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "State", what := "explain alignment of target progress with triennial HSP", quote := "explanation of the extent to which" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.35», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "State", what := "describe how prior year grant activities contributed to performance targets", quote := "description of how the activities conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.35», "a/2", some 4⟩, rules := [{ kind := .duty, who := "State", what := "explain plans to adjust programming strategy or why adjustments unneeded", quote := "explanation of how the State plans" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.35», "b/1", some 6⟩, rules := [{ kind := .duty, who := "State", what := "explain reasons for projects not implemented", quote := "explanation of reasons for projects that" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.35», "b/2", some 7⟩, rules := [{ kind := .duty, who := "State", what := "provide narrative description of public engagement efforts and results", quote := "narrative description of the public participation" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.35», "b/3", some 8⟩, rules := [{ kind := .duty, who := "State", what := "describe evidence-based enforcement activities and community collaboration", quote := "description of the State's evidence-based enforcement" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.35», "b/4", some 9⟩, rules := [{ kind := .duty, who := "State", what := "submit information regarding mobilization participation", quote := "Submission of information regarding mobilization participation" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s1300_36 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.36», "", none⟩, rules := [{ kind := .duty, who := "State", what := "submit written appeal signed by GR to Regional Administrator", quote := "State shall submit an appeal of" },
+        { kind := .duty, who := "Regional Administrator", what := "promptly forward appeal to NHTSA Associate Administrator", quote := "Regional Administrator shall promptly forward the" },
+        { kind := .effect, who := "NHTSA Associate Administrator decision", what := "final and transmitted in writing to GR through Regional Administrator", quote := "decision of the NHTSA Associate Administrator" }] }],
     worded := [none] }
 
-noncomputable def c_s490_803 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.803»,
+noncomputable def c_s1300_4 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.803», "a", some 0⟩, rules := [{ kind := .effect, who := "Total Emissions Reduction measure", what := "applies to States and MPOs with CMAQ projects in nonattainment/maintenance areas", refs := [⟨UsLaw.Cfr.T23.«s490.807», "", none⟩, ⟨UsLaw.Usc.T23.«s149», "", none⟩], quote := "applicable to all States and MPOs with" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s490.803», "b", some 1⟩, rules := [{ kind := .exemption, who := "States and MPOs", what := "exempt from measure if lacking nonattainment or maintenance areas", refs := [⟨UsLaw.Cfr.T23.«s490.803», "a", some 0⟩], quote := "does not apply to States and MPOs" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Governor", what := "appoint Governor's Representative for Highway Safety responsible for agency", cond := ["State seeks grant funds under this part"], quote := "Governor shall exercise responsibility for the" },
+        { kind := .duty, who := "Governor's Representative for Highway Safety", what := "have access to Governor and head agency or be in chain of command", quote := "Governor's Representative for Highway Safety must," }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "b/1", some 2⟩, rules := [{ kind := .power, who := "State highway safety agency", what := "develop and execute triennial HSP, annual grant application, and safety program", quote := "Develop and execute the triennial Highway" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "b/2", some 3⟩, rules := [{ kind := .power, who := "State highway safety agency", what := "manage Federal grant funds effectively, efficiently, and under Federal and State requirements", quote := "Manage Federal grant funds effectively and" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "b/3", some 4⟩, rules := [{ kind := .power, who := "State highway safety agency", what := "foster meaningful public participation and engagement from affected communities", quote := "Foster meaningful public participation and engagement" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "b/4", some 5⟩, rules := [{ kind := .power, who := "State highway safety agency", what := "obtain information about safety programs and projects from other agencies", quote := "Obtain information about highway safety programs" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "b/5", some 6⟩, rules := [{ kind := .power, who := "State highway safety agency", what := "maintain or access information in State highway safety data systems", quote := "Maintain or have access to information" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "b/6", some 7⟩, rules := [{ kind := .power, who := "State highway safety agency", what := "periodically review and comment to Governor on highway safety program effectiveness", quote := "Periodically review and comment to the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "b/7", some 8⟩, rules := [{ kind := .power, who := "State highway safety agency", what := "provide financial and technical assistance to other State agencies and political subdivisions", quote := "Provide financial and technical assistance to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "b/8", some 9⟩, rules := [{ kind := .power, who := "State highway safety agency", what := "establish and maintain adequate staffing to plan, manage, and oversee projects", quote := "Establish and maintain adequate staffing to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "c/1", some 11⟩, rules := [{ kind := .duty, who := "State highway safety agency", what := "develop triennial HSP and annual grant application based on data evaluation", quote := "Develop and prepare the triennial HSP" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "c/2", some 12⟩, rules := [{ kind := .duty, who := "State highway safety agency", what := "establish projects funded under Chapter 4 and Section 1906 based on problems", quote := "Establish projects to be funded within" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "c/3", some 13⟩, rules := [{ kind := .duty, who := "State highway safety agency", what := "conduct risk assessments of and monitor subrecipients based on risk", refs := [⟨UsLaw.Cfr.T2.«s200.332», "", none⟩], quote := "Conduct risk assessments of subrecipients and" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "c/4", some 14⟩, rules := [{ kind := .duty, who := "State highway safety agency", what := "provide direction, information, and assistance to subrecipients concerning safety grants", quote := "Provide direction, information and assistance to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "c/5", some 15⟩, rules := [{ kind := .duty, who := "State highway safety agency", what := "encourage and assist subrecipients to improve planning and administration efforts", quote := "Encourage and assist subrecipients to improve" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "c/6", some 16⟩, rules := [{ kind := .duty, who := "State highway safety agency", what := "review, approve, evaluate safety programs and monitor expenditure of grant funds", quote := "Review, approve, and evaluate the implementation" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "c/7", some 17⟩, rules := [{ kind := .duty, who := "State highway safety agency", what := "assess program performance through data analysis and data-driven performance measures", quote := "Assess program performance through analysis of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "c/8", some 18⟩, rules := [{ kind := .duty, who := "State highway safety agency", what := "ensure State highway safety program meets Chapter 4, Section 1906, and laws", refs := [⟨UsLaw.Cfr.T2.«s200.302», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.303», "", none⟩], quote := "Ensure that the State highway safety" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "c/9", some 19⟩, rules := [{ kind := .duty, who := "State highway safety agency", what := "ensure all legally required audits of financial operations and grant funds occur", quote := "Ensure that all legally required audits" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "c/10", some 20⟩, rules := [{ kind := .duty, who := "State highway safety agency", what := "track and maintain knowledge of State statutory or regulatory changes affecting qualification", quote := "Track and maintain current knowledge of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "c/11", some 21⟩, rules := [{ kind := .duty, who := "State highway safety agency", what := "coordinate triennial HSP, annual grant application, and data activities with other programs", refs := [⟨UsLaw.Usc.T23.«s148», "a", some 0⟩], quote := "Coordinate the triennial HSP, annual grant" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.4», "c/12", some 22⟩, rules := [{ kind := .duty, who := "State highway safety agency", what := "administer Federal grant funds in accordance with Federal and State requirements", quote := "Administer Federal grant funds in accordance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s1300_40 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.40», "a", some 0⟩, rules := [{ kind := .effect, who := "annual grant application", what := "application and cost-incurring authority expire on last day of fiscal year", when := "on last day of fiscal year", quote := "authority to incur costs under that" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.40», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "submit final voucher within 120 days after application expires", exc := ["paragraph (c) extension applies"], when := "within 120 days after expiration", refs := [⟨UsLaw.Cfr.T23.«s1300.40», "c", some 2⟩, ⟨UsLaw.Cfr.T23.«s1300.33», "b", some 1⟩], quote := "each State shall submit a final" },
+        { kind := .effect, who := "final voucher", what := "constitutes final financial reconciliation for fiscal year", quote := "constitutes the final financial reconciliation for" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.40», "c", some 2⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "extend final voucher deadline by up to 30 days", cond := ["extraordinary circumstances consistent with 2 CFR 200"], refs := [⟨UsLaw.Cfr.T2.«s200.344», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.345», "", none⟩], quote := "may extend the time period by" },
+        { kind := .duty, who := "States", what := "submit written request describing extraordinary circumstances", quote := "States shall submit a written request" },
+        { kind := .duty, who := "Regional Administrator", what := "issue extension approval in writing specifying new deadline and signed", quote := "approval of any such request for" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1300_41 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.41», "a", some 0⟩, rules := [{ kind := .effect, who := "unexpended funds", what := "credited to highway safety account if new application approved", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T23.«s1300.41», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s1300.12», "c", some 19⟩, ⟨UsLaw.Cfr.T23.«s1300.32», "", none⟩], quote := "shall be credited to the State's" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.41», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "State", what := "expend unexpended grant funds beyond 3 years after fiscal year", exc := ["committed under paragraph (b)(2)"], when := "after 3 years post fiscal year", refs := [⟨UsLaw.Cfr.T23.«s1300.41», "b/2", some 3⟩], quote := "shall not be available for expenditure" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.41», "b/2", some 3⟩, rules := [{ kind := .duty, who := "NHTSA", what := "notify States of unexpended grant funds >= 180 days prior", when := ">= 180 days prior to period end", refs := [⟨UsLaw.Cfr.T23.«s1300.41», "b/1", some 2⟩], quote := "NHTSA shall notify States of any" },
+        { kind := .permission, who := "States", what := "commit unexpended grant funds to specific project by deadline", quote := "States may commit such unexpended grant" },
+        { kind := .duty, who := "States", what := "provide documentary evidence of commitment to Regional Administrator", quote := "shall provide documentary evidence of that" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.41», "b/3", some 4⟩, rules := [{ kind := .duty, who := "State", what := "expend committed funds by end of succeeding fiscal year", quote := "must be expended by the end" },
+        { kind := .duty, who := "State", what := "submit final project voucher within 120 days after fiscal year", when := "within 120 days after fiscal year end", quote := "final voucher for that project shall" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.41», "b/4", some 5⟩, rules := [{ kind := .duty, who := "NHTSA", what := "deobligate unexpended balances at end of applicable period", refs := [⟨UsLaw.Cfr.T23.«s1300.41», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s1300.41», "b/3", some 4⟩], quote := "NHTSA shall deobligate unexpended balances" },
+        { kind := .effect, who := "unexpended balances", what := "deobligated funds lapse", quote := "funds shall lapse" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1300_42 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.42», "", none⟩, rules := [{ kind := .effect, who := "grant expiration", what := "does not affect NHTSA cost disallowance/recovery or State refund obligation", quote := "expiration of an annual grant application" }] }],
+    worded := [none] }
+
+noncomputable def c_s1300_43 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.43», "", none⟩, rules := [{ kind := .effect, who := "grant requirements", what := "2 CFR 200, 1201 and 23 CFR 1300 continue post-expiration", quote := "continue to apply to the grant" }] }],
+    worded := [none] }
+
+noncomputable def c_s1300_5 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.5», "", none⟩, rules := [{ kind := .effect, who := "deadline or due date", what := "moves to next business day", cond := ["deadline falls on Saturday, Sunday, or Federal holiday"], quote := "applicable deadline or due date shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s1300_50 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.50», "", none⟩, rules := [{ kind := .power, who := "NHTSA", what := "apply sanctions and remedies for State non-compliance", refs := [⟨UsLaw.Cfr.T23.«s1300.51», "", none⟩, ⟨UsLaw.Cfr.T23.«s1300.52», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.208», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.339», "", none⟩], quote := "sanctions in §§ 1300.51 and" }] }],
+    worded := [none] }
+
+noncomputable def c_s1300_51 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.51», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "apportion funds under Section 402 to State", exc := ["State implements approved highway safety program"], quote := "shall not apportion any funds" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.51», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "reduce apportionment by at least 20 percent", cond := ["State not implementing approved program"], amt := "not less than 20 percent", quote := "shall reduce the apportionment by an amount" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.51», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "issue advance notice of expected withholding or reduction", cond := ["State not implementing approved program"], quote := "shall issue to the State an advance notice" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.51», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "State", what := "submit documentation demonstrating approved program implementation", when := "within 30 days after receiving notice", quote := "may, within 30 days after its receipt" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.51», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Administrator", what := "apportion withheld funds to State", cond := ["State begun implementing approved program"], when := "by July 31 of fiscal year", quote := "shall promptly apportion to the State" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.51», "b/2/i", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "issue final notice advising of withholding or reduction", cond := ["failure not corrected or no response"], when := "by July 31 of fiscal year", quote := "shall issue a final notice" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.51», "b/2/ii", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "reapportion withheld funds to other States", when := "by last day of fiscal year", refs := [⟨UsLaw.Usc.T23.«s402», "c", some 57⟩], quote := "shall reapportion the withheld funds" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 8, some 9] }
+
+noncomputable def c_s1300_52 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1300.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.52», "a/1", some 1⟩, rules := [{ kind := .effect, who := "States receiving funds under Chapter 4 and Section 1906", what := "subject to risk assessment by NHTSA", quote := "shall be subject to an assessment of risk" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.52», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.52», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.52», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.52», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.52», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.52», "a/2", some 7⟩, rules := [{ kind := .power, who := "NHTSA", what := "increase monitoring and impose conditions under 2 CFR 200.208", cond := ["State determined to pose risk"], refs := [⟨UsLaw.Cfr.T2.«s200.208», "", none⟩], quote := "may increase monitoring activities and may impose" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1300.52», "b", some 8⟩, rules := [{ kind := .power, who := "NHTSA", what := "apply actions permitted under 2 CFR 200.208 and 200.339", cond := ["State found in non-compliance"], refs := [⟨UsLaw.Cfr.T2.«s200.208», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.339», "", none⟩], quote := "actions permitted under 2 CFR 200.208" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s1327_1 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1327.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.1», "", none⟩, rules := [{ kind := .purpose, who := "State", what := "procedures to participate in NDR PDPS and receive information", quote := "provides procedures for States to participate" }] }],
+    worded := [none] }
+
+noncomputable def c_s1327_2 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1327.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.2», "", none⟩, rules := [{ kind := .purpose, who := "NDR Act", what := "implement the NDR Act of 1982, as amended", quote := "implement the NDR Act of 1982" }] }],
+    worded := [none] }
+
+noncomputable def c_s1327_3 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1327.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Any officer, chief warrant officer, or enlisted member of the Coast Guard or Coast Guard Reserve", what := "includes cadets, applicants, and uniformed service members assigned to Coast Guard", quote := "includes a cadet or an applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Driver history record", what := "detailed description of individual's driver record used in CDLIS", quote := "means a detailed description of an" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "c", some 2⟩, rules := [{ kind := .definition, who := "Driver improvement purposes", what := "information requests by chief driver licensing officials regarding suspected problem drivers", quote := "means information requests made by chief" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "d", some 3⟩, rules := [{ kind := .definition, who := "Driver license abstract", what := "complete driver history of convictions, revocations, suspensions, denials, and cancellations", quote := "means the complete driver history of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "e", some 4⟩, rules := [{ kind := .definition, who := "Driver licensing purposes", what := "information requests by chief driver licensing officials regarding withdrawn driving privileges", quote := "means information requests made by chief" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Driver status response", what := "response indicating whether a driver currently holds a valid license", quote := "means a response which indicates whether" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "g", some 6⟩, rules := [{ kind := .definition, who := "Employers or prospective employers of motor vehicle operators", what := "persons hiring individuals to operate motor vehicles regularly during employment", quote := "means persons that hire one or" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "h", some 7⟩, rules := [{ kind := .definition, who := "For cause", what := "adverse action based on violation in Appendix A, Part I", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "a", some 0⟩], quote := "means that an adverse action taken" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "i", some 8⟩, rules := [{ kind := .definition, who := "Fully electronic register system", what := "NDR system where all participating States are certified by agency", quote := "means an NDR system in which" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "j", some 9⟩, rules := [{ kind := .definition, who := "Interactive communication", what := "active two-way computer connection allowing almost immediate NDR responses", quote := "means an active two-way computer connection" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "k", some 10⟩, rules := [{ kind := .definition, who := "Match", what := "occurrence when personal identifying information compares with high probability of identity", quote := "means the occurrence when the personal" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "l", some 11⟩, rules := [{ kind := .definition, who := "Non-minimum age driver license applicant", what := "applicant past minimum age to apply for license in inquiring State", quote := "means a driver license applicant who" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "m", some 12⟩, rules := [{ kind := .definition, who := "Non-PDPS State", what := "State submitting complete substantive adverse driver licensing data to NDR", quote := "means a State which operates under" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "n", some 13⟩, rules := [{ kind := .definition, who := "Participating State", what := "State notifying intention to participate and certified compliant under Section 30304", refs := [⟨UsLaw.Usc.T49.«s30304», "", none⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "", none⟩], quote := "means a State that has notified" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "o", some 14⟩, rules := [{ kind := .definition, who := "Personnel security investigation", what := "investigation regarding individual's eligibility for access to national security information", quote := "means an investigation of an individual" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "p", some 15⟩, rules := [{ kind := .definition, who := "Pointer record", what := "report containing specified driver identifying data, state name, and license numbers", refs := [⟨UsLaw.Cfr.T23.«s1327.3», "p/1", some 16⟩, ⟨UsLaw.Cfr.T23.«s1327.3», "p/2", some 17⟩, ⟨UsLaw.Cfr.T23.«s1327.3», "p/3", some 18⟩], quote := "means a report containing the following" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "p/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "p/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "p/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "q", some 19⟩, rules := [{ kind := .definition, who := "Probable identification", what := "occurrence when personal identifying information compares with high probability of identity", quote := "means the occurrence when the personal" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "r", some 20⟩, rules := [{ kind := .definition, who := "Problem Driver Pointer System (PDPS)", what := "system exchanging driver record information between State of Record and Inquiry", refs := [⟨UsLaw.Cfr.T23.«s1327.3», "v", some 24⟩, ⟨UsLaw.Cfr.T23.«s1327.3», "w", some 25⟩], quote := "means a system whereby the NDR" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "s", some 21⟩, rules := [{ kind := .definition, who := "PDPS State", what := "State participating in PDPS by submitting pointer records and information", quote := "means a State which participates in" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "t", some 22⟩, rules := [{ kind := .definition, who := "Rapid Response System", what := "interactive inquiry capability of NDR system used by non-PDPS States", quote := "means an interactive inquiry capability of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "u", some 23⟩, rules := [{ kind := .definition, who := "Remote job entry", what := "automated communication method transmitting batched records and responses within 24 hours", quote := "means an automated communication method in" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "v", some 24⟩, rules := [{ kind := .definition, who := "State of inquiry", what := "State submitting inquiry to NDR regarding driver license applicant", quote := "means the State submitting an inquiry" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "w", some 25⟩, rules := [{ kind := .definition, who := "State of record", what := "State taking adverse action and transmitting identification data to NDR", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "a", some 0⟩], quote := "means the State which took an" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "x", some 26⟩, rules := [{ kind := .definition, who := "Substantive adverse action data, substantive adverse driver licensing data and substantive data", what := "data detailing State's revocation, suspension, denial, cancellation, or driver conviction", quote := "mean data which give the details" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "y", some 27⟩, rules := [{ kind := .definition, who := "Transportation safety purposes", what := "information requests on behalf of authorized parties under NDR Act", quote := "means information requests submitted on behalf" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.3», "z", some 28⟩, rules := [{ kind := .definition, who := "Transition period", what := "period beginning July 11, 1985 until fully electronic system established", when := "not later than April 30, 1995", quote := "means the period which began on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s1327_4 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1327.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "State", what := "participate in NDR", exc := ["certified by NHTSA as participating State under PDPS"], refs := [⟨UsLaw.Cfr.T23.«s1327.3», "n", some 13⟩], quote := "Only States that have been certified" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.4», "b/1", some 2⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "notify NHTSA in writing providing reason for terminating participation", cond := ["State finds it necessary to discontinue"], quote := "shall notify NHTSA in writing, providing" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.4», "b/2", some 3⟩, rules := [{ kind := .effect, who := "termination", what := "effective no less than 30 days after notification of termination", amt := "30 days", quote := "effective date of termination will be" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.4», "b/3", some 4⟩, rules := [{ kind := .duty, who := "NHTSA", what := "notify noncompliant participating State that certification will be withdrawn", cond := ["State does not comply within 30 days"], amt := "30 days", quote := "NHTSA will notify any participating State" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.4», "b/4", some 5⟩, rules := [{ kind := .duty, who := "NHTSA", what := "send letter cancelling certification to participate in NDR", cond := ["participating State does not comply within 30-day period"], amt := "30 days", quote := "NHTSA will send a letter to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.4», "b/5", some 6⟩, rules := [{ kind := .duty, who := "NHTSA", what := "remove records and reject inquiries from terminated or cancelled State", quote := "NHTSA will remove all records on" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.4», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "chief driver licensing official", what := "follow reinstatement procedures and obtain NHTSA recertification to be reinstated", refs := [⟨UsLaw.Cfr.T23.«s1327.4», "c/1", some 9⟩, ⟨UsLaw.Cfr.T23.«s1327.4», "c/2", some 10⟩, ⟨UsLaw.Cfr.T23.«s1327.4», "c/3", some 11⟩, ⟨UsLaw.Cfr.T23.«s1327.4», "c/4", some 12⟩], quote := "shall follow the notification procedures in" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.4», "c/1", some 9⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "send letter notifying NHTSA and certifying intent to be bound", cond := ["State wishes to be reinstated under PDPS"], refs := [⟨UsLaw.Usc.T49.«s30304», "", none⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "", none⟩], quote := "shall send a letter notifying NHTSA" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.4», "c/2", some 10⟩, rules := [{ kind := .duty, who := "NHTSA", what := "acknowledge receipt of State's notification", when := "within 20 days after receipt", amt := "20 days", refs := [⟨UsLaw.Cfr.T23.«s1327.4», "c/1", some 9⟩], quote := "NHTSA will acknowledge receipt of the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.4», "c/3", some 11⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "certify to agency completion of all changes necessary for PDPS", refs := [⟨UsLaw.Cfr.T23.«s1327.4», "c/1", some 9⟩], quote := "will, at such time as it" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.4», "c/4", some 12⟩, rules := [{ kind := .duty, who := "NHTSA", what := "recertify State as participating State under PDPS", cond := ["certification from State is received, reviewed, and approved"], refs := [⟨UsLaw.Cfr.T23.«s1327.4», "c/3", some 11⟩], quote := "NHTSA will recertify the State as" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.4», "d/1", some 14⟩, rules := [{ kind := .power, who := "NHTSA", what := "require in writing participating State to submit new certification notification", refs := [⟨UsLaw.Usc.T49.«s30304», "", none⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "", none⟩], quote := "NHTSA may, in its discretion, require" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.4», "d/2", some 15⟩, rules := [{ kind := .procedure, who := "participating State", what := "submit requested notification", when := "within 90 days after receiving written request", amt := "90 days", refs := [⟨UsLaw.Cfr.T23.«s1327.4», "d/1", some 14⟩], quote := "will have 90 days to submit" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 14, some 15] }
+
+noncomputable def c_s1327_5 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1327.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "transmit NDR report on individual denied license for cause", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/2", some 9⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/3", some 10⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/4", some 15⟩], quote := "denied a motor vehicle operator's license" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "transmit NDR report on individual license canceled revoked suspended", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/2", some 9⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/3", some 10⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/4", some 15⟩], quote := "canceled, revoked, or suspended by such" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/1/iii/A", some 5⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "transmit NDR report on individual convicted of impaired operation", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/2", some 9⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/3", some 10⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/4", some 15⟩], quote := "impaired by, alcohol or a controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/1/iii/B", some 6⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "transmit NDR report on individual convicted of fatal/reckless traffic violation", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/2", some 9⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/3", some 10⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/4", some 15⟩], quote := "fatal traffic accident, reckless driving, or" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/1/iii/C", some 7⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "transmit NDR report on individual failing to render aid/ID", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/2", some 9⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/3", some 10⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/4", some 15⟩], quote := "Failure to render aid or provide" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/1/iii/D", some 8⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "transmit NDR report on individual convicted of perjury/false statement", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/2", some 9⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/3", some 10⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "a/4", some 15⟩], quote := "Perjury or the knowledgeable making of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/2", some 9⟩, rules := [{ kind := .prohibition, who := "chief driver licensing official", what := "transmit report regarding individual", exc := ["adverse action or conviction represented in appendix A"], quote := "report shall not be transmitted by" },
+        { kind := .duty, who := "NHTSA", what := "request removal of record from NDR", cond := ["report transmitted is not based on codes"], quote := "NHTSA will contact the participating State" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/3/i", some 11⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "include name, birthdate, sex, and collected physical data", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "a/3", some 10⟩], quote := "legal name, date of birth (including" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/3/ii", some 12⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "include name of transmitting State", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "a/3", some 10⟩], quote := "name of the State transmitting such" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/3/iii", some 13⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "include SSN if used and license number if different", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "a/3", some 10⟩], quote := "social security account number, if used" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/3/iv", some 14⟩, rules := [{ kind := .effect, who := "report", what := "deemed sufficient if containing available information", cond := ["occurrence occurred during two-year period preceding participation"], refs := [⟨UsLaw.Cfr.T23.«s1327.5», "a/1", some 1⟩], quote := "sufficient if it contains all such" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/4", some 15⟩, rules := [{ kind := .definition, who := "pointer records", what := "records transmitted by chief driver licensing official to NDR", quote := "These records, defined as pointer records" },
+        { kind := .duty, who := "chief driver licensing official", what := "transmit pointer records to NDR", when := "within 31 days of receipt or 6 months of participation", quote := "transmitted by the chief driver licensing" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "a/5", some 16⟩, rules := [{ kind := .exemption, who := "State", what := "reporting occurrence happening before 2-year period preceding participation", quote := "No State will be required to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "b/1", some 18⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "submit inquiry to NDR and CDLIS for license applicant", when := "before issuing license to applicant", quote := "submit an inquiry to both the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "b/2", some 19⟩, rules := [{ kind := .permission, who := "chief driver licensing official", what := "submit inquiries for other driver licensing/improvement purposes", quote := "may submit inquiries for other driver" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c", some 20⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "establish routine procedures and forms accepting NDR requests", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "c/1", some 21⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/2", some 22⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/3", some 31⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/4", some 38⟩], quote := "establish routine procedures and forms to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/1", some 21⟩, rules := [{ kind := .duty, who := "NTSB Chairman or FHWA Administrator", what := "submit NDR search requests in writing through participating State", quote := "submit requests for NDR searches in" },
+        { kind := .duty, who := "chief driver licensing official", what := "provide NDR match or no-record response to NTSB/FHWA", quote := "provide to the requesting agency the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/2", some 22⟩, rules := [{ kind := .prohibition, who := "person", what := "obtain NDR information entered over three years before request", exc := ["revocation or suspension still in effect"], quote := "Information may not be obtained from" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/2/i", some 23⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "provide for requests by individual or consented user", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "c/2", some 22⟩], quote := "procedures or forms developed by the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/2/i/A", some 24⟩, rules := [{ kind := .duty, who := "request or consent", what := "state that NDR records are to be released", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "c/2/i", some 23⟩], quote := "State that NDR records are to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/2/i/B", some 25⟩, rules := [{ kind := .duty, who := "request or consent", what := "specifically state who is authorized to receive records", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "c/2/i", some 23⟩], quote := "Specifically state who is authorized to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/2/i/C", some 26⟩, rules := [{ kind := .duty, who := "request or consent", what := "be signed and dated by individual or representative", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "c/2/i", some 23⟩], quote := "signed and dated by the individual" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/2/i/D", some 27⟩, rules := [{ kind := .duty, who := "request or consent", what := "state authorization is valid for only one search", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "c/2/i", some 23⟩], quote := "valid for only one search of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/2/i/E", some 28⟩, rules := [{ kind := .duty, who := "request or consent", what := "state match verification recommendations and individual NDR rights", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "c/2/i", some 23⟩], quote := "NDR identifies probable matches that require" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/2/ii", some 29⟩, rules := [{ kind := .permission, who := "authorized user", what := "include certification in lieu of c/2/i/C through E", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "c/2/i/C", some 26⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/2/i/D", some 27⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/2/i/E", some 28⟩], quote := "include, in lieu of the actual" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/2/iii", some 30⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "provide authorized user match or no-record response", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "c/2", some 22⟩], quote := "provide to the authorized user a" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/3", some 31⟩, rules := [{ kind := .permission, who := "head of Federal department or agency", what := "request and receive NDR info on license applicant", cond := ["department or agency participates as reporting agency"], quote := "request NDR information through the chief" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/3/i", some 32⟩, rules := [{ kind := .definition, who := "reporting agency", what := "agency transmitting NDR reports on denied/sanctioned/convicted drivers", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "a/1/iii", some 4⟩], quote := "reporting agency is an agency that" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/3/ii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/3/ii/A", some 34⟩, rules := [{ kind := .duty, who := "reporting agency", what := "include legal name, birthdate, sex, and available physical data", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "c/3/ii", some 33⟩], quote := "legal name, date of birth (including" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/3/ii/B", some 35⟩, rules := [{ kind := .duty, who := "reporting agency", what := "include name of agency transmitting information", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "c/3/ii", some 33⟩], quote := "name of the agency transmitting such" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/3/ii/C", some 36⟩, rules := [{ kind := .duty, who := "reporting agency", what := "include SSN if used and license number if different", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "c/3/ii", some 33⟩], quote := "social security account number, if used" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/3/ii/D", some 37⟩, rules := [{ kind := .effect, who := "report", what := "deemed sufficient if containing information available on date", cond := ["occurrence in c/3/i during 2-year period preceding participation"], refs := [⟨UsLaw.Cfr.T23.«s1327.5», "c/3/i", some 32⟩], quote := "sufficient if it contains all such" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4", some 38⟩, rules := [{ kind := .right, who := "individual", what := "learn own NDR info or whether and to whom disclosed", quote := "Individuals who wish to learn what" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/i", some 39⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "inform individual of NDR search procedure and provide form", when := "upon receiving request from individual", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "c/4", some 38⟩], quote := "inform the individual of the procedure" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii", some 40⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "provide request form with listed information items", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/A", some 41⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/B", some 42⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/C", some 43⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/D", some 44⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/E", some 45⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/F", some 46⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/G", some 47⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/H", some 48⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/I", some 49⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/J", some 50⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/K", some 51⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/L", some 52⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/M", some 53⟩], quote := "request form provided by the chief" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/A", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/B", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/C", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/D", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/E", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/F", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/G", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/H", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/I", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/J", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/K", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/L", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/ii/M", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/iii", some 54⟩, rules := [{ kind := .duty, who := "NHTSA", what := "search computer file and mail results directly to individual", when := "upon receipt of individual's request", quote := "search its computer file and mail" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "c/4/iv", some 55⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "advise requesting individual to contact Chief NDR for corrections", quote := "advise the requesting individual to contact" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "d", some 56⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "establish routine procedures and forms for personnel security requests", quote := "establish routine procedures and forms to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "d/1", some 57⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "provide for requests by individual or consented agency", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "d", some 56⟩], quote := "procedures or forms developed by the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "d/1/i", some 58⟩, rules := [{ kind := .duty, who := "request or consent", what := "state that NDR records are to be released", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "d/1", some 57⟩], quote := "State that NDR records are to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "d/1/ii", some 59⟩, rules := [{ kind := .duty, who := "request or consent", what := "specifically state who is authorized to receive records", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "d/1", some 57⟩], quote := "Specifically state who is authorized to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "d/1/iii", some 60⟩, rules := [{ kind := .duty, who := "request or consent", what := "be signed and dated by individual or representative", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "d/1", some 57⟩], quote := "signed and dated by the individual" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "d/1/iv", some 61⟩, rules := [{ kind := .duty, who := "request or consent", what := "state authorization is valid only for investigation duration", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "d/1", some 57⟩], quote := "valid only for the duration of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "d/1/v", some 62⟩, rules := [{ kind := .duty, who := "request or consent", what := "state recommended verification of matches with State of Record", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "d/1", some 57⟩], quote := "recommended, but not required, that the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "d/2", some 63⟩, rules := [{ kind := .permission, who := "Federal department or agency", what := "include certification in lieu of d/1/iii through v", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "d/1/iii", some 60⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "d/1/iv", some 61⟩, ⟨UsLaw.Cfr.T23.«s1327.5», "d/1/v", some 62⟩], quote := "include, in lieu of the actual" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "d/3", some 64⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "provide authorized user match or no-record response", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "d", some 56⟩], quote := "provide to the authorized user a" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "e", some 65⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "implement computer system and procedures responding to record requests", quote := "implement the necessary computer system and" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "e/1", some 66⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "provide driver status response interactively upon request", when := "NDR request results in a match", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "e", some 65⟩], quote := "Provide a driver status response interactively" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "e/2", some 67⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "provide Driver History Record to State of Inquiry upon request", when := "NDR request results in a match", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "e", some 65⟩], quote := "Provide a Driver History Record from" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.5», "e/3", some 68⟩, rules := [{ kind := .duty, who := "chief driver licensing official", what := "forward driver license abstract upon request", when := "NDR request results in a match", refs := [⟨UsLaw.Cfr.T23.«s1327.5», "e", some 65⟩], quote := "Forward a driver license abstract (full" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68] }
+
+noncomputable def c_s1327_6 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1327.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "a", some 0⟩, rules := [{ kind := .duty, who := "NTSB or FHWA", what := "submit request to State with previous arrangements", when := "before fully electronic system established", quote := "shall submit a request for such" },
+        { kind := .duty, who := "NTSB or FHWA", what := "submit request to participating State with previous arrangements", when := "once fully electronic system established", quote := "shall submit a request for such check to the participating State" },
+        { kind := .permission, who := "NTSB or FHWA", what := "submit request for NDR check directly to NDR", quote := "may also submit a request for" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal department or agency", what := "submit NDR check request to participating State", quote := "shall submit a request for such" },
+        { kind := .permission, who := "Federal department or agency", what := "submit NDR check request directly to NDR", quote := "may also submit a request for" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "c/1", some 3⟩, rules := [{ kind := .duty, who := "individual", what := "follow procedures specified in § 1327.7", refs := [⟨UsLaw.Cfr.T23.«s1327.7», "", none⟩], quote := "shall follow the procedures specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "c/2", some 4⟩, rules := [{ kind := .duty, who := "employer/prospective employer", what := "make NDR response information available to employee/prospective employee", when := "upon receipt of NDR response", quote := "shall make the information available to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "employer/prospective employer", what := "obtain substantive data from State of Record and verify person", cond := ["match (probable identification)"], quote := "should obtain the substantive data relating" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "d/1", some 7⟩, rules := [{ kind := .duty, who := "individual", what := "follow procedures specified in § 1327.7", refs := [⟨UsLaw.Cfr.T23.«s1327.7», "", none⟩], quote := "shall follow the procedures specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "d/2", some 8⟩, rules := [{ kind := .duty, who := "FAA", what := "make information available to airman for review and comment", when := "upon receipt of NDR response", quote := "shall make the information available to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "d/3", some 9⟩, rules := [{ kind := .procedure, who := "FAA", what := "obtain substantive data from State of Record and verify person", cond := ["match (probable identification)"], quote := "should obtain the substantive data relating" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "e/1", some 11⟩, rules := [{ kind := .duty, who := "individual", what := "follow procedures specified in § 1327.7", refs := [⟨UsLaw.Cfr.T23.«s1327.7», "", none⟩], quote := "shall follow the procedures specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "e/2", some 12⟩, rules := [{ kind := .duty, who := "FRA or employer/prospective employer", what := "make NDR response information available to individual", when := "upon receipt of NDR response", quote := "shall make the information available to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "e/3", some 13⟩, rules := [{ kind := .procedure, who := "FRA or employer/prospective employer", what := "obtain substantive data from State of Record and verify person", cond := ["match (probable identification)"], quote := "should obtain the substantive data relating" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "f/1", some 15⟩, rules := [{ kind := .duty, who := "individual", what := "follow procedures specified in § 1327.7", refs := [⟨UsLaw.Cfr.T23.«s1327.7», "", none⟩], quote := "shall follow the procedures specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "f/2", some 16⟩, rules := [{ kind := .duty, who := "U.S. Coast Guard", what := "make information available to individual for review and comment", when := "upon receipt of NDR response", quote := "shall make the information available to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "f/3", some 17⟩, rules := [{ kind := .procedure, who := "U.S. Coast Guard", what := "obtain substantive data from State of Record and verify person", cond := ["match (probable identification)"], quote := "should obtain the substantive data relating" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "g/1", some 19⟩, rules := [{ kind := .duty, who := "individual", what := "follow procedures in § 1327.7 and state statutory notice terms", refs := [⟨UsLaw.Cfr.T23.«s1327.7», "", none⟩], quote := "shall follow the procedures specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "g/2", some 20⟩, rules := [{ kind := .duty, who := "air carrier", what := "provide reasonable opportunity to submit written comments", when := "before final hiring decision", quote := "must provide the individual a reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "g/3", some 21⟩, rules := [{ kind := .procedure, who := "air carrier", what := "obtain substantive data from State of Record and verify person", cond := ["match (probable identification)"], quote := "should obtain the substantive data relating" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "h/1", some 23⟩, rules := [{ kind := .duty, who := "individual", what := "follow procedures specified in § 1327.7", refs := [⟨UsLaw.Cfr.T23.«s1327.7», "", none⟩], quote := "shall follow the procedures specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "h/2", some 24⟩, rules := [{ kind := .procedure, who := "Federal department or agency", what := "make information from State of Record available for review", when := "upon receipt of NDR information", quote := "should make information from the State" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "h/3", some 25⟩, rules := [{ kind := .procedure, who := "Federal department or agency", what := "obtain substantive data from State of Record and verify person", cond := ["match (probable identification)"], quote := "should obtain the substantive data relating" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "h/4", some 26⟩, rules := [{ kind := .permission, who := "Federal department or agency", what := "use NDR information only for authorized investigation", quote := "may use such information only for" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "i", some 27⟩, rules := [{ kind := .duty, who := "individual and authorized user", what := "sign written consent authorizing third party satisfying enumerated conditions", cond := ["third party is used"], quote := "shall sign a written consent authorizing" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "i/5", some 32⟩, rules := [{ kind := .duty, who := "individual and authorized user", what := "include verification notice and self-check rights in written consent", refs := [⟨UsLaw.Cfr.T23.«s1327.6», "i", some 27⟩], quote := "Specifically state that the NDR identifies" },
+        { kind := .prohibition, who := "third party", what := "receive NDR response to file search", quote := "third party may not, however, receive" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/1", some 34⟩, rules := [{ kind := .duty, who := "individual", what := "submit NDR check request to participating State", when := "check of NDR is desired", quote := "shall submit his or her request" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/2", some 35⟩, rules := [{ kind := .procedure, who := "individual", what := "provide listed identification information to chief driver licensing official", refs := [⟨UsLaw.Cfr.T23.«s1327.6», "j/2/i", some 36⟩, ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/ii", some 37⟩, ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/iii", some 38⟩, ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/iv", some 39⟩, ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/v", some 40⟩, ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/vi", some 41⟩, ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/vii", some 42⟩, ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/viii", some 43⟩, ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/ix", some 44⟩, ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/x", some 45⟩, ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/xi", some 46⟩, ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/xii", some 47⟩], quote := "will be asked to provide the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/i", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/ii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/iii", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/iv", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/v", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/vi", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/vii", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/viii", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/ix", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/x", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/xi", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/2/xii", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/3", some 48⟩, rules := [{ kind := .right, who := "individual", what := "request NDR information directly from NDR under Privacy Act", quote := "authorized also, under the Privacy Act" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.6», "j/4", some 49⟩, rules := [{ kind := .procedure, who := "individual", what := "address record correction request to chief of NDR", quote := "should address their request to the" },
+        { kind := .duty, who := "NDR", what := "correct record and advise previous recipients", when := "information confirmed in error by State", quote := "will correct the record accordingly and" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 9, some 11, some 12, some 13, some 15, some 16, some 17, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49] }
+
+noncomputable def c_s1327_7 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1327.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.7», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "individual", what := "complete, sign, and submit NDR check request to State official", refs := [⟨UsLaw.Cfr.T23.«s1327.7», "a", some 0⟩], quote := "Complete, sign and submit a request" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.7», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "individual", what := "authorize user by written consent to request check through State official", refs := [⟨UsLaw.Cfr.T23.«s1327.7», "a", some 0⟩], quote := "Authorize, by completing and signing a" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.7», "b", some 3⟩, rules := [{ kind := .duty, who := "employer or prospective employer", what := "submit NDR check request through licensing State chief official", quote := "must be submitted through the chief" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.7», "c", some 4⟩, rules := [{ kind := .permission, who := "head of Federal department or agency", what := "submit NDR check request directly to NDR", quote := "may be submitted instead directly to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.7», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.7», "d/1", some 6⟩, rules := [{ kind := .duty, who := "request or written consent", what := "state that NDR records are to be released", refs := [⟨UsLaw.Cfr.T23.«s1327.7», "d", some 5⟩], quote := "State that the NDR records are" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.7», "d/2", some 7⟩, rules := [{ kind := .duty, who := "request or written consent", what := "state specifically who is authorized to receive records", refs := [⟨UsLaw.Cfr.T23.«s1327.7», "d", some 5⟩], quote := "State as specifically as possible who" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.7», "d/3", some 8⟩, rules := [{ kind := .duty, who := "individual or legal representative", what := "sign and date request or written consent", refs := [⟨UsLaw.Cfr.T23.«s1327.7», "d", some 5⟩], quote := "Be signed and dated by the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.7», "d/4", some 9⟩, rules := [{ kind := .duty, who := "request or written consent", what := "state authorization valid for one search or investigation duration", refs := [⟨UsLaw.Cfr.T23.«s1327.7», "d", some 5⟩], quote := "Specifically state that the authorization is" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1327.7», "d/5", some 10⟩, rules := [{ kind := .duty, who := "request or written consent", what := "include probable matches and verification statements", exc := ["inquiries concerning personnel security investigations"], refs := [⟨UsLaw.Cfr.T23.«s1327.7», "d", some 5⟩], quote := "Except for inquiries concerning personnel security" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s1340_1 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1340.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.1», "", none⟩, rules := [{ kind := .purpose, who := "part 1340", what := "establishes uniform criteria, approval procedures, and requirements for surveys", refs := [⟨UsLaw.Usc.T23.«s402», "", none⟩], quote := "establishes uniform criteria for State surveys" }] }],
+    worded := [none] }
+
+noncomputable def c_s1340_10 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1340.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "State", what := "define all sampling units with measures of size", refs := [⟨UsLaw.Cfr.T23.«s1340.5», "a", some 0⟩], quote := "Define all sampling units, with their" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "State", what := "specify data source of sampling frame of road segments", refs := [⟨UsLaw.Cfr.T23.«s1340.5», "a/2/i", some 3⟩], quote := "Specify the data source of the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "State", what := "specify exclusions applied to sampling frame", refs := [⟨UsLaw.Cfr.T23.«s1340.5», "a/2/iii", some 5⟩], quote := "Specify any exclusions that have been" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "State", what := "define stratification and methods used for allocation to strata", quote := "Define what stratification was used at" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "State", what := "specify method used to select road segments", refs := [⟨UsLaw.Cfr.T23.«s1340.5», "b", some 6⟩], quote := "Specify the method used to select" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/1/vi", some 7⟩, rules := [{ kind := .duty, who := "State", what := "list all observation sites and probabilities of selection", quote := "List all observation sites and their" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/1/vii", some 8⟩, rules := [{ kind := .duty, who := "State", what := "explain how sample sizes were determined", refs := [⟨UsLaw.Cfr.T23.«s1340.5», "d", some 17⟩], quote := "Explain how the sample sizes were" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/1/viii", some 9⟩, rules := [{ kind := .duty, who := "State", what := "describe how observation sites were assigned to time periods", refs := [⟨UsLaw.Cfr.T23.«s1340.6», "", none⟩], quote := "Describe how observation sites were assigned" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/1/ix", some 10⟩, rules := [{ kind := .duty, who := "State", what := "identify name and qualifications of State survey statistician", refs := [⟨UsLaw.Cfr.T23.«s1340.8», "c", some 2⟩], quote := "Identify the name and describe the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/2/i", some 12⟩, rules := [{ kind := .duty, who := "State", what := "define an observation period", quote := "Define an observation period" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/2/ii", some 13⟩, rules := [{ kind := .duty, who := "State", what := "specify procedures to reschedule or substitute observation sites", refs := [⟨UsLaw.Cfr.T23.«s1340.5», "c", some 9⟩], quote := "Specify the procedures to be implemented" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/2/iii", some 14⟩, rules := [{ kind := .duty, who := "State", what := "specify procedures for collecting additional data", refs := [⟨UsLaw.Cfr.T23.«s1340.9», "f/2", some 7⟩], quote := "Specify the procedures for collecting additional" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/2/iv", some 15⟩, rules := [{ kind := .duty, who := "State", what := "describe data recording procedures", quote := "Describe the data recording procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/2/v", some 16⟩, rules := [{ kind := .duty, who := "State", what := "specify number of observers and quality control monitors", quote := "Specify the number of observers and" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/3", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/3/i", some 18⟩, rules := [{ kind := .duty, who := "State", what := "describe how seat belt use rate estimates are calculated", quote := "Describe how seat belt use rate" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/3/ii", some 19⟩, rules := [{ kind := .duty, who := "State", what := "describe how variances will be estimated", refs := [⟨UsLaw.Cfr.T23.«s1340.9», "g", some 8⟩], quote := "Describe how variances will be estimated" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/3/iii", some 20⟩, rules := [{ kind := .duty, who := "State", what := "specify imputation methods that will be used", refs := [⟨UsLaw.Cfr.T23.«s1340.9», "c", some 2⟩], quote := "Specify imputation methods, if any, that" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/3/iv", some 21⟩, rules := [{ kind := .duty, who := "State", what := "specify procedures to adjust sampling weight for unusable sites", refs := [⟨UsLaw.Cfr.T23.«s1340.9», "e", some 4⟩], quote := "Specify the procedures to adjust sampling" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "a/3/v", some 22⟩, rules := [{ kind := .duty, who := "State", what := "specify procedures if standard error exceeds 2.5 percentage points", quote := "Specify the procedures to be followed" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.10», "b", some 23⟩, rules := [{ kind := .duty, who := "State", what := "submit proposed survey designs to NHTSA", when := "no later than January 3, 2012", scope := "calendar year 2012", quote := "submit proposed survey designs to NHTSA" },
+        { kind := .procedure, who := "State", what := "submit survey designs for NHTSA approval", when := "after calendar year 2012", refs := [⟨UsLaw.Cfr.T23.«s1340.11», "", none⟩], quote := "Thereafter, States should submit survey designs" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s1340_11 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1340.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.11», "", none⟩, rules := [{ kind := .duty, who := "State", what := "submit proposed alterations to survey design to NHTSA", when := "at least 3 months before data collection begins", quote := "States shall submit for NHTSA approval" }] }],
+    worded := [none] }
+
+noncomputable def c_s1340_12 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1340.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.12», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "re-select observation sites using updated sampling frame data", when := "no less than once every 5 years", refs := [⟨UsLaw.Cfr.T23.«s1340.5», "a", some 0⟩], quote := "States shall re-select observation sites using" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.12», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "submit updated sampling frame data for NHTSA approval", when := "no later than March 1 of re-selection year", refs := [⟨UsLaw.Cfr.T23.«s1340.5», "a", some 0⟩], quote := "States shall submit updated sampling frame" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s490_805 : Coverage :=
-  { sec := UsLaw.Cfr.T23.«s490.805»,
+noncomputable def c_s1340_13 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1340.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T23.«s490.805», "", none⟩, rules := [{ kind := .definition, who := "On-road mobile source", what := "emissions created by projects and sources financed with CMAQ funds", refs := [⟨UsLaw.Usc.T23.«s149», "", none⟩], quote := "On-road mobile source means, within this" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "report seat belt survey data using appendix A form", when := "no later than March 1 each year", refs := [⟨UsLaw.Cfr.T23.«p1340/app-Appendix-A-to-Part-1340», "", none⟩, ⟨UsLaw.Cfr.T23.«s1340.13», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s1340.13», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s1340.13», "a/3", some 3⟩, ⟨UsLaw.Cfr.T23.«s1340.13», "a/4", some 4⟩, ⟨UsLaw.Cfr.T23.«s1340.13», "a/5", some 5⟩, ⟨UsLaw.Cfr.T23.«s1340.13», "a/6", some 6⟩], quote := "States shall report the following information" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "b", some 7⟩, rules := [{ kind := .duty, who := "Governor's Highway Safety Representative or delegate", what := "sign reporting form certifying required statements", refs := [⟨UsLaw.Cfr.T23.«s1340.13», "b/1", some 8⟩, ⟨UsLaw.Cfr.T23.«s1340.13», "b/2", some 9⟩, ⟨UsLaw.Cfr.T23.«s1340.13», "b/3", some 10⟩, ⟨UsLaw.Cfr.T23.«s1340.13», "b/4", some 11⟩], quote := "shall sign the reporting form certifying" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "b/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "b/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "d", some 13⟩, rules := [{ kind := .power, who := "NHTSA", what := "audit State survey results and data collection", quote := "NHTSA may audit State survey results" },
+        { kind := .duty, who := "State", what := "retain records for five years and provide within four weeks", when := "within four weeks of request", refs := [⟨UsLaw.Cfr.T23.«s1340.13», "d/1", some 14⟩, ⟨UsLaw.Cfr.T23.«s1340.13», "d/2", some 15⟩, ⟨UsLaw.Cfr.T23.«s1340.13», "d/3", some 16⟩], quote := "State shall retain the following records" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "d/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "d/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.13», "d/3", some 16⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s1340_2 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1340.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.2», "", none⟩, rules := [{ kind := .effect, who := "part 1340", what := "applies to State seat belt use surveys from calendar year 2013", quote := "applies to State surveys of seat" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s260_407, c_s420_101, c_s420_103, c_s420_105, c_s420_107, c_s420_109, c_s420_111, c_s420_113, c_s420_115, c_s420_117, c_s420_119, c_s420_121, c_s420_201, c_s420_203, c_s420_205, c_s420_207, c_s420_209, c_s450_100, c_s450_102, c_s450_104, c_s450_200, c_s450_202, c_s450_204, c_s450_206, c_s450_208, c_s450_210, c_s450_212, c_s450_214, c_s450_216, c_s450_218, c_s450_220, c_s450_222, c_s450_224, c_s450_226, c_s450_300, c_s450_302, c_s450_304, c_s450_306, c_s450_308, c_s450_310, c_s450_312, c_s450_314, c_s450_316, c_s450_318, c_s450_320, c_s450_322, c_s450_324, c_s450_326, c_s450_328, c_s450_330, c_s450_332, c_s450_334, c_s450_336, c_s450_338, c_s450_340, c_s460_1, c_s460_2, c_s460_3, c_s470_101, c_s470_103, c_s470_105, c_s470_107, c_s470_109, c_s470_111, c_s470_113, c_s470_115, c_s490_101, c_s490_103, c_s490_105, c_s490_107, c_s490_109, c_s490_111, c_s490_201, c_s490_203, c_s490_205, c_s490_207, c_s490_209, c_s490_211, c_s490_213, c_s490_301, c_s490_303, c_s490_305, c_s490_307, c_s490_309, c_s490_311, c_s490_313, c_s490_315, c_s490_317, c_s490_319, c_s490_401, c_s490_403, c_s490_405, c_s490_407, c_s490_409, c_s490_411, c_s490_413, c_s490_501, c_s490_503, c_s490_505, c_s490_507, c_s490_509, c_s490_511, c_s490_513, c_s490_601, c_s490_603, c_s490_605, c_s490_607, c_s490_609, c_s490_611, c_s490_613, c_s490_701, c_s490_703, c_s490_705, c_s490_707, c_s490_709, c_s490_711, c_s490_713, c_s490_801, c_s490_803, c_s490_805]
+noncomputable def c_s1340_3 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1340.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.3», "", none⟩, rules := [{ kind := .definition, who := "Access ramp", what := "segment of road forming a cloverleaf or limited access interchange", quote := "segment of a road that forms" },
+        { kind := .definition, who := "Cul-de-sac", what := "closed end of a road forming a loop or turn-around", quote := "closed end of a road that" },
+        { kind := .definition, who := "Non-public road", what := "road on which general public is not allowed to drive", quote := "road on which members of the" },
+        { kind := .definition, who := "Nonresponse rate", what := "percentage of unknown values recorded for any survey variable", quote := "percentage of unknown values recorded for" },
+        { kind := .definition, who := "Observation site", what := "physical location where survey data are collected", quote := "physical location where survey data are" },
+        { kind := .definition, who := "Passenger motor vehicle", what := "motor vehicle with GVWR under 10,000 pounds", quote := "gross vehicle weight rating of less" },
+        { kind := .definition, who := "Service drive", what := "road segment providing access to businesses and rest areas", quote := "segment of a road that provides" },
+        { kind := .definition, who := "Traffic circle", what := "segment of road or intersection forming a roundabout", quote := "segment of a road or intersection" },
+        { kind := .definition, who := "Unnamed road", what := "road with no name or number designation", quote := "road, public or private, that has" },
+        { kind := .definition, who := "Vehicular trail", what := "road designed or intended primarily for four-wheel drive vehicles", quote := "designed or intended primarily for use" }] }],
+    worded := [none] }
+
+noncomputable def c_s1340_4 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1340.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.4», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "sets forth minimum design requirements for surveys under this part", quote := "sets forth the minimum design requirements" }] }],
+    worded := [none] }
+
+noncomputable def c_s1340_5 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1340.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.5», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "include counties accounting for at least 85 percent of fatalities", scope := "sampling frame", quote := "shall include counties or county-equivalents" },
+        { kind := .duty, who := "State", what := "select observation sites from database approved or provided by NHTSA", quote := "select observation sites from a database" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.5», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "State", what := "include all roads in State for sampling", exc := ["/us/cfr/t23/s1340.5/a/2/ii"], quote := "all roads in the State shall" },
+        { kind := .prohibition, who := "State", what := "limit sampling frame only to stop-controlled or State-maintained roads", quote := "may not be limited only to" },
+        { kind := .exemption, who := "State", what := "exclude specified rural local, non-public, unpaved, or special roads", scope := "sampling frame", quote := "sampling frame need not include: rural" },
+        { kind := .duty, who := "State", what := "choose road segments for observation sites based on probability sampling", exc := ["/us/cfr/t23/s1340.5/b/1", "/us/cfr/t23/s1340.5/b/2"], quote := "chosen based on probability sampling, except" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.5», "b/1", some 7⟩, rules := [{ kind := .permission, who := "State", what := "deterministically select specific observation site locations on sampled road segments", quote := "locations on the sampled road segments" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.5», "b/2", some 8⟩, rules := [{ kind := .permission, who := "State", what := "use alternate observation site meeting same county and classification criteria", refs := [⟨UsLaw.Cfr.T23.«s1340.5», "a/2/ii", some 4⟩], quote := "alternate observation site may be used" },
+        { kind := .duty, who := "survey design", what := "include minimum protocols for substitution and rescheduling of observation sites", quote := "design shall include at a minimum" },
+        { kind := .duty, who := "observer", what := "return to site at same day/time or select alternate site", when := "site is temporarily unavailable", refs := [⟨UsLaw.Cfr.T23.«s1340.5», "b/2", some 8⟩], quote := "Observers shall return to the observation" },
+        { kind := .duty, who := "observer", what := "use original observation site for future data collections", when := "site was temporarily unavailable", quote := "original observation site must be used" },
+        { kind := .duty, who := "State", what := "select another observation site based on probability sampling", exc := ["/us/cfr/t23/s1340.5/b/2"], when := "site permanently unavailable", refs := [⟨UsLaw.Cfr.T23.«s1340.5», "a/2/ii", some 4⟩], quote := "another observation site shall be selected" },
+        { kind := .permission, who := "State", what := "select alternate observation site for current collection", cond := ["probability sampling not feasible"], refs := [⟨UsLaw.Cfr.T23.«s1340.5», "b/2", some 8⟩], quote := "alternate observation site, as described in" },
+        { kind := .duty, who := "State", what := "select another observation site based on probability sampling for future", when := "site permanently unavailable", refs := [⟨UsLaw.Cfr.T23.«s1340.5», "a/2/ii", some 4⟩], quote := "another observation site must be selected" },
+        { kind := .duty, who := "State", what := "ensure estimated seat belt use rate standard error is <= 2.5%", amt := "<= 2.5 percentage points", quote := "standard error of no more than" }] }],
+    worded := [some 0, some 4, some 7, some 8] }
+
+noncomputable def c_s1340_6 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1340.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.6», "a", some 0⟩, rules := [{ kind := .effect, who := "daylight hours", what := "eligible for inclusion in sample", when := "between 7 a.m. and 6 p.m. all days", quote := "All daylight hours between 7 a.m." }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.6», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "randomly assign day of week and time of day to sites", exc := ["/us/cfr/t23/s1340.6/c"], quote := "day-of the week and time-of-the-day" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.6», "c", some 2⟩, rules := [{ kind := .permission, who := "State", what := "group observation sites in close geographic proximity", cond := ["/us/cfr/t23/s1340.6/c/1", "/us/cfr/t23/s1340.6/c/2"], quote := "close geographic proximity may be grouped" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.6», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "State", what := "randomly select first assignment of observation site within group", quote := "first assignment of an observation site" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.6», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "State", what := "assign other sites to promote administrative efficiency and timely completion", quote := "assignment of other observations sites within" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1340_7 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1340.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "collect all survey data through direct observation within reporting year", quote := "All survey data shall be collected" },
+        { kind := .duty, who := "State", what := "conduct survey according to schedule determined in § 1340.6", exc := ["/us/cfr/t23/s1340.5/c"], refs := [⟨UsLaw.Cfr.T23.«s1340.6», "", none⟩], quote := "shall be conducted in accordance to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "b", some 1⟩, rules := [{ kind := .duty, who := "observer", what := "collect data from sampled road segment at intersections", quote := "data shall be collected from the" },
+        { kind := .permission, who := "observer", what := "observe one or both directions of traffic on two-way road", refs := [⟨UsLaw.Cfr.T23.«s1340.7», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T23.«s1340.7», "b/2/ii", some 5⟩], quote := "one or both directions of traffic" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "State", what := "choose observed traffic direction randomly", cond := ["only one direction observed"], quote := "direction shall be chosen randomly" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "State", what := "assign at least one person to observe each direction of traffic", cond := ["both directions observed simultaneously"], quote := "assign at least one person to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "c", some 6⟩, rules := [{ kind := .duty, who := "observer", what := "collect data by direct observation from all passenger motor vehicles", quote := "Data shall be collected by direct" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "d", some 7⟩, rules := [{ kind := .duty, who := "observer", what := "collect data by direct observation of all drivers and RF passengers", quote := "collected by direct observation of all" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "d/1", some 8⟩, rules := [{ kind := .duty, who := "observer", what := "record person as belted if shoulder belt is in front", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "d/2", some 9⟩, rules := [{ kind := .duty, who := "observer", what := "record person as unbelted if shoulder belt is not in front", quote := "Unbelted if the shoulder belt is" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "d/3", some 10⟩, rules := [{ kind := .duty, who := "observer", what := "record person as unknown if belt status cannot reasonably be determined", quote := "Unknown if it cannot reasonably be" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "e", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "e/1", some 12⟩, rules := [{ kind := .duty, who := "observer", what := "collect seat belt status of driver", quote := "Seat belt status of driver" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "e/2", some 13⟩, rules := [{ kind := .duty, who := "observer", what := "collect presence of right front passenger", quote := "Presence of right front passenger" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "e/3", some 14⟩, rules := [{ kind := .duty, who := "observer", what := "collect seat belt status of right front passenger if present", quote := "Seat belt status of right front" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "f", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "f/1", some 16⟩, rules := [{ kind := .prohibition, who := "observer", what := "wear law enforcement uniforms", when := "collecting seat belt survey data", quote := "Observers shall not wear law enforcement" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "f/2", some 17⟩, rules := [{ kind := .prohibition, who := "State", what := "position police vehicles or uniformed persons at observation sites", when := "collecting seat belt survey data", quote := "Police vehicles and persons in law" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.7», "f/3", some 18⟩, rules := [{ kind := .prohibition, who := "State", what := "display communications in vicinity indicating seat belt survey is being conducted", when := "collecting seat belt survey data", quote := "Communications by signage or any other" }] }],
+    worded := [some 0, some 1, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s1340_8 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1340.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.8», "a", some 0⟩, rules := [{ kind := .duty, who := "monitor", what := "conduct random, unannounced visits to >= 5% of observation sites", amt := ">= 5 percent of observation sites", quote := "Monitors shall conduct random, unannounced visits" },
+        { kind := .prohibition, who := "individual", what := "serve as both observer and monitor at same site and time", quote := "same individual shall not serve as" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.8», "b", some 1⟩, rules := [{ kind := .duty, who := "observer and monitor", what := "receive data collection training within past twelve months", quote := "received training in data collection procedures" },
+        { kind := .duty, who := "State", what := "train observers and monitors in observation and substitution/rescheduling procedures", refs := [⟨UsLaw.Cfr.T23.«s1340.7», "", none⟩, ⟨UsLaw.Cfr.T23.«s1340.5», "c", some 9⟩], quote := "Observers and quality control monitors shall" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.8», "c", some 2⟩, rules := [{ kind := .duty, who := "survey statistician", what := "review and approve survey results", quote := "Survey results shall be reviewed and" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1340_9 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s1340.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.9», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "use all collected data without exclusion in computations", exc := ["/us/cfr/t23/s1340.9"], refs := [⟨UsLaw.Cfr.T23.«s1340.7», "e", some 11⟩], quote := "all data collected pursuant to §" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.9», "b", some 1⟩, rules := [{ kind := .prohibition, who := "State", what := "alter known values of contributing data in any manner", quote := "Known values of data contributing to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.9», "c", some 2⟩, rules := [{ kind := .prohibition, who := "State", what := "impute unknown values without prior NHTSA approval", quote := "Unknown values of variables shall not" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.9», "d", some 3⟩, rules := [{ kind := .duty, who := "estimation formula", what := "weight observed data by sampling weights and adjustments", quote := "estimation formula shall weight observed data" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.9», "e", some 4⟩, rules := [{ kind := .duty, who := "State", what := "include procedure to adjust weights for sites with no usable data", quote := "include a procedure to adjust the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.9», "f/1", some 6⟩, rules := [{ kind := .prohibition, who := "State", what := "permit nonresponse rate for entire survey to exceed 10 percent", amt := "<= 10 percent", quote := "nonresponse rate for the entire survey" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.9», "f/2", some 7⟩, rules := [{ kind := .duty, who := "State", what := "include procedure for collecting additional observations to reduce nonresponse rate", when := "nonresponse rate exceeds 10 percent", refs := [⟨UsLaw.Cfr.T23.«s1340.9», "f/1", some 6⟩], quote := "include a procedure for collecting additional" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.9», "g/1", some 9⟩, rules := [{ kind := .prohibition, who := "State", what := "permit estimated standard error to exceed 2.5 percentage points", amt := "<= 2.5 percentage points", quote := "estimated standard error, using the variance" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s1340.9», "g/2", some 10⟩, rules := [{ kind := .duty, who := "State", what := "conduct additional observations in same calendar year until error <= 2.5%", when := "standard error exceeds threshold", amt := "<= 2.5 percentage points", quote := "additional observations shall be conducted in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 10] }
+
+noncomputable def c_s140_501 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.501», "", none⟩, rules := [{ kind := .purpose, who := "FHWA", what := "establish eligibility criteria for administrative settlement costs", quote := "regulation establishes the criteria for eligibility" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_503 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.503»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.503», "", none⟩, rules := [{ kind := .definition, who := "Administrative settlement costs", what := "costs related to defense and settlement of contract claims", quote := "Administrative settlement costs are costs related" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_505 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.505»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.505», "a", some 0⟩, rules := [{ kind := .permission, who := "FHWA", what := "participate with Federal funds in administrative settlement costs", cond := ["costs meet conditions in (a)(1) through (a)(5)"], refs := [⟨UsLaw.Cfr.T23.«s140.505», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s140.505», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s140.505», "a/3", some 3⟩, ⟨UsLaw.Cfr.T23.«s140.505», "a/4", some 4⟩, ⟨UsLaw.Cfr.T23.«s140.505», "a/5", some 7⟩], quote := "Federal funds may participate in administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.505», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.505», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.505», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.505», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "State", what := "obtain recommendation and advance approval for special counsel", refs := [⟨UsLaw.Cfr.T23.«s140.505», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T23.«s140.505», "a/4/ii", some 6⟩], quote := "For employment of special counsel for" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.505», "a/4/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.505», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.505», "a/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.505», "b", some 8⟩, rules := [{ kind := .prohibition, who := "FHWA", what := "reimburse claim", cond := ["SHA officials committed negligence or wrongdoing"], quote := "No reimbursement shall be made if" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s140_601 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.601», "", none⟩, rules := [{ kind := .purpose, who := "FHWA", what := "prescribe policies for bond principal and interest retirement", refs := [⟨UsLaw.Usc.T23.«s122», "", none⟩], quote := "prescribe policies and procedures for the" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_602 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.602»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.602», "a", some 0⟩, rules := [{ kind := .right, who := "SHA", what := "claim payment to aid retirement of bond principal", cond := ["bond proceeds actually expended in project construction"], quote := "may claim payment of any portion" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.602», "b", some 1⟩, rules := [{ kind := .effect, who := "interest on bond proceeds expended after November 6, 1978", what := "eligible cost of construction for Interstate projects", refs := [⟨UsLaw.Usc.T23.«s118», "b", some 1⟩, ⟨UsLaw.Usc.T23.«s122», "", none⟩], quote := "earned and payable on bonds, the proceeds" },
+        { kind := .permission, who := "FHWA", what := "pay bond interest under 23 U.S.C. 122", cond := ["SHA eligible to obligate funds", "Administrator certifies full utilization"], refs := [⟨UsLaw.Usc.T23.«s118», "b", some 1⟩, ⟨UsLaw.Usc.T23.«s122», "", none⟩], quote := "may be paid under the authority" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.602», "c", some 2⟩, rules := [{ kind := .effect, who := "Federal share payable at conversion", what := "legal pro rata at project agreement execution", refs := [⟨UsLaw.Cfr.T23.«s140.610», "", none⟩], quote := "Federal share payable at the time" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.602», "d", some 3⟩, rules := [{ kind := .effect, who := "authorization of bond issue project", what := "not commitment of Federal funds until conversion", refs := [⟨UsLaw.Cfr.T23.«s140.610», "", none⟩], quote := "does not constitute a commitment of" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.602», "e", some 4⟩, rules := [{ kind := .prohibition, who := "FHWA", what := "make redemption reimbursements more than 60 days before retirement", quote := "Reimbursements for the redemption of bonds" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.602», "f", some 5⟩, rules := [{ kind := .effect, who := "Federal funds", what := "not eligible for payment into sinking funds", quote := "Federal funds are not eligible for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s140_603 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.603»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.603», "", none⟩, rules := [{ kind := .duty, who := "SHA", what := "prepare and submit bond-financed project programs to FHWA", quote := "Programs covering projects to be financed" },
+        { kind := .duty, who := "SHA", what := "use prefix letter B for project designations", quote := "prefix letter “B” for bond issue" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_604 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.604»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.604», "", none⟩, rules := [{ kind := .effect, who := "non-Interstate bond-financed projects", what := "subject to 36-month reimbursable schedule upon conversion", quote := "Projects to be financed from other" },
+        { kind := .power, who := "FHWA", what := "consider and grant waiver requests at conversion", cond := ["liquidating cash is available"], quote := "FHWA will consider requests for waiver" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_605 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.605»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.605», "a", some 0⟩, rules := [{ kind := .duty, who := "FHWA", what := "issue preliminary engineering authorization like regular projects", quote := "Authorization to proceed with preliminary engineering" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.605», "b", some 1⟩, rules := [{ kind := .duty, who := "FHWA", what := "issue physical construction authorization like regular projects", quote := "Authorization of physical construction shall be" },
+        { kind := .duty, who := "SHA", what := "indicate total cost and Federal funds in plans", quote := "total cost and Federal funds required" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.605», "c", some 2⟩, rules := [{ kind := .duty, who := "FHWA", what := "identify reimbursable schedule project as E project", quote := "Projects subject to the reimbursable schedule" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.605», "d", some 3⟩, rules := [{ kind := .duty, who := "FHWA", what := "give concurrence in award of contracts", quote := "Concurrence in the award of contracts" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s140_606 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.606»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.606», "", none⟩, rules := [{ kind := .duty, who := "SHA and FHWA", what := "prepare and execute Form PR-2 Project Agreements", quote := "Project Agreements, Form PR-2, shall" },
+        { kind := .effect, who := "Agreement provision 8 of Form PR-2", what := "applies to bond issue projects", quote := "Agreement provision 8 on the reverse" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_607 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.607»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.607», "", none⟩, rules := [{ kind := .duty, who := "SHA", what := "supervise construction as for regular Federal-aid projects", quote := "Construction shall be supervised by the" },
+        { kind := .duty, who := "FHWA", what := "make construction inspections and reports", quote := "FHWA will make construction inspections and" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_608 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.608»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.608», "a", some 0⟩, rules := [{ kind := .permission, who := "FHWA", what := "reimburse bond interest earned on bonds actually retired", refs := [⟨UsLaw.Cfr.T23.«s140.602», "b", some 1⟩, ⟨UsLaw.Cfr.T23.«s140.602», "c", some 2⟩], quote := "Bond interest earned on bonds actually" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.608», "b", some 1⟩, rules := [{ kind := .prohibition, who := "FHWA", what := "reimburse interest for post-1978 refinancing of pre-1978 bonds", quote := "No interest will be reimbursed for" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s140_609 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.609»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.609», "a", some 0⟩, rules := [{ kind := .permission, who := "SHA", what := "submit progress vouchers for Federal share", quote := "Progress vouchers may be submitted for" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.609», "b", some 1⟩, rules := [{ kind := .duty, who := "SHA", what := "submit final voucher upon project completion", quote := "final voucher shall be submitted by" },
+        { kind := .duty, who := "FHWA", what := "advise SHA of total cost and participation", when := "after final review", quote := "SHA will be advised as to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s140_610 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.610»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.610», "a", some 0⟩, rules := [{ kind := .duty, who := "SHA", what := "support bond retirement claim with specified certifications", refs := [⟨UsLaw.Usc.T23.«s122», "", none⟩], quote := "its claim shall be supported by" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.610», "b", some 1⟩, rules := [{ kind := .permission, who := "SHA", what := "make full or partial conversion request by letter", refs := [⟨UsLaw.Cfr.T23.«s140.610», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s140.609», "", none⟩], quote := "request for full conversion of a" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.610», "c", some 2⟩, rules := [{ kind := .power, who := "Division Administrator", what := "approve conversion action", quote := "Approval of the conversion action shall" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.610», "d", some 3⟩, rules := [{ kind := .duty, who := "SHA", what := "provide for conversion of funded and unfunded portions", cond := ["request is for partial conversion"], quote := "request for partial conversion of an" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.610», "e", some 4⟩, rules := [{ kind := .procedure, who := "FHWA division office", what := "pay Federal funds using Form PR-20", cond := ["request involves partial conversion of completed project"], quote := "payment of the Federal funds made" },
+        { kind := .effect, who := "final voucher", what := "reduced by amount of approved reimbursement", cond := ["partial conversion of completed project"], quote := "final voucher will be reduced by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s140_611 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.611»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.611», "", none⟩, rules := [{ kind := .duty, who := "Division Administrators", what := "review SHA records and document bond retirement", refs := [⟨UsLaw.Cfr.T23.«s140.610», "a", some 0⟩], quote := "Division Administrators shall be responsible for" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_612 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.612»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.612», "", none⟩, rules := [{ kind := .duty, who := "SHA", what := "provide FHWA schedule of bond project conversions", when := "by July 1 of each year", quote := "SHA will provide FHWA with a" },
+        { kind := .duty, who := "FHWA", what := "use schedule to determine required liquidating cash", quote := "data will be used by FHWA" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_801 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.801»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.801», "", none⟩, rules := [{ kind := .purpose, who := "FHWA", what := "establish reimbursement criteria for project related audit expenses", quote := "establish the reimbursement criteria for Federal" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_803 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.803»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.803», "", none⟩, rules := [{ kind := .effect, who := "project related audits", what := "eligible for Federal participation", cond := ["performed under GAAS and applicable law"], quote := "audits performed in accordance with generally" },
+        { kind := .permission, who := "SHA", what := "use other public audit organizations and CPA firms", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_805 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.805»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.805», "a", some 0⟩, rules := [{ kind := .definition, who := "Project related audits", what := "audits which directly benefit Federal-aid highway projects", quote := "Audits which directly benefit Federal-aid highway" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.805», "b", some 1⟩, rules := [{ kind := .definition, who := "Third party contract costs", what := "project related costs incurred where terms necessitate audit", quote := "Third party contract costs. Project" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s140_807 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.807»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.807», "a", some 0⟩, rules := [{ kind := .permission, who := "FHWA", what := "use Federal funds to reimburse specified audit costs", refs := [⟨UsLaw.Cfr.T23.«s140.807», "a/1", some 1⟩, ⟨UsLaw.Cfr.T23.«s140.807», "a/2", some 2⟩, ⟨UsLaw.Cfr.T23.«s140.807», "a/3", some 3⟩], quote := "Federal funds may be used to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.807», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.807», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.807», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.807», "b", some 4⟩, rules := [{ kind := .duty, who := "SHA", what := "equitably distribute audit costs to benefiting parties", quote := "Audit costs incurred by an SHA" },
+        { kind := .duty, who := "SHA", what := "equitably distribute non-project audit costs across categories", scope := "that State", quote := "equitably distributed, as a minimum, to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s140_900 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.900»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.900», "", none⟩, rules := [{ kind := .purpose, who := "FHWA", what := "prescribe policies on railroad work reimbursement to States", quote := "purpose of this subpart is to" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_902 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.902»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.902», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to Federal-aid projects involving railroad facilities", quote := "applies to Federal-aid projects involving railroad" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_904 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.904»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.904», "a", some 0⟩, rules := [{ kind := .duty, who := "FHWA", what := "reimburse State costs for changes to railroad facilities", cond := ["railroad not obligated to move facilities"], quote := "reimbursement will be made for the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.904», "b", some 1⟩, rules := [{ kind := .effect, who := "costs", what := "eligible for reimbursement", cond := ["conditions (1) through (4) met"], refs := [⟨UsLaw.Cfr.T23.«s140.904», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s140.904», "b/2", some 3⟩, ⟨UsLaw.Cfr.T23.«s140.904», "b/3", some 4⟩, ⟨UsLaw.Cfr.T23.«s140.904», "b/4", some 5⟩], quote := "To be eligible, the costs must" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.904», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.904», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.904», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.904», "b/4", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s140_906 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.906»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.906», "a/1", some 1⟩, rules := [{ kind := .effect, who := "salaries, wages, and expenses paid by company", what := "reimbursable when supported by adequate records", quote := "related expenses paid by a company" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.906», "a/2", some 2⟩, rules := [{ kind := .permission, who := "FHWA", what := "reimburse salaries and expenses of company overhead individuals", cond := ["supported by records", "essential", "not economically externalized"], quote := "may be reimbursed for the time" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.906», "a/3", some 3⟩, rules := [{ kind := .permission, who := "FHWA", what := "reimburse amounts paid for project-related professional services", quote := "others for services directly related to" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.906», "b/1", some 5⟩, rules := [{ kind := .definition, who := "Labor surcharges", what := "worker compensation, liability insurance, and employee fringe benefits", quote := "Labor surcharges include worker compensation insurance" },
+        { kind := .effect, who := "labor surcharges cost", what := "reimbursable at actual cost", quote := "labor surcharges will be reimbursed at" },
+        { kind := .permission, who := "company", what := "use additive rate in lieu of actual costs", cond := ["conditions (i) through (iv) met"], quote := "company may, at its option, use" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.906», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.906», "b/2/i", some 7⟩, rules := [{ kind := .permission, who := "FHWA", what := "reimburse self-insurer at developed experience rates", cond := ["not exceeding regular insurance company rates"], quote := "experience rates properly developed from actual" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.906», "b/2/ii", some 8⟩, rules := [{ kind := .permission, who := "company", what := "select fixed 8 percent rate for insurance", amt := "8 percent", quote := "fixed rate of 8 percent of" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s140_907 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.907»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.907», "a", some 0⟩, rules := [{ kind := .permission, who := "State", what := "reimburse railroad company for overhead and indirect costs", quote := "State may elect to reimburse the" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.907», "b", some 1⟩, rules := [{ kind := .duty, who := "FHWA", what := "participate in overhead and indirect construction costs", cond := ["conditions (1) through (7) met"], refs := [⟨UsLaw.Cfr.T23.«s140.907», "b/1", some 2⟩, ⟨UsLaw.Cfr.T23.«s140.907», "b/2", some 3⟩, ⟨UsLaw.Cfr.T23.«s140.907», "b/3", some 4⟩, ⟨UsLaw.Cfr.T23.«s140.907», "b/4", some 5⟩, ⟨UsLaw.Cfr.T23.«s140.907», "b/5", some 6⟩, ⟨UsLaw.Cfr.T23.«s140.907», "b/6", some 7⟩, ⟨UsLaw.Cfr.T23.«s140.907», "b/7", some 8⟩], quote := "FHWA will participate in these costs" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.907», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.907», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.907», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.907», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.907», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.907», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.907», "b/7", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s140_908 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.908»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.908», "a", some 0⟩, rules := [{ kind := .duty, who := "company", what := "furnish available materials and supplies from company stock", exc := ["available from other sources near project at less cost"], quote := "are to be furnished from company stock" },
+        { kind := .permission, who := "company", what := "obtain materials and supplies from other sources near project", cond := ["available at less cost"], quote := "may be obtained from other sources" },
+        { kind := .permission, who := "company", what := "purchase materials under competitive bids or continuing contracts", cond := ["not available from company stock"], quote := "may be purchased either under competitive bids" },
+        { kind := .exemption, who := "minor quantities and proprietary products", what := "rules of 23 CFR 140.908(a)", refs := [⟨UsLaw.Cfr.T23.«s140.908», "a", some 0⟩], quote := "Minor quantities and proprietary products are excluded" },
+        { kind := .prohibition, who := "any person", what := "require company to change standards for permanent facility changes", quote := "The company shall not be required" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.908», "b/1", some 2⟩, rules := [{ kind := .duty, who := "company", what := "bill company stock materials at current stock price", quote := "shall be billed at current stock price" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.908», "b/2", some 3⟩, rules := [{ kind := .duty, who := "company", what := "bill non-stock materials at actual delivery costs", quote := "shall be billed at actual costs" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.908», "b/3", some 4⟩, rules := [{ kind := .permission, who := "company", what := "include reasonable inspection and testing costs in materials costs", cond := ["expense incurred"], quote := "may be included in the costs" },
+        { kind := .duty, who := "company", what := "deduct offered discounts rebates and allowances from actual costs", quote := "computation of actual costs of materials" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.908», "c/1", some 6⟩, rules := [{ kind := .duty, who := "company", what := "credit project for temporary recovered reuse materials less service loss", amt := "10 percent for rails, 15 percent other", quote := "shall be credited to the project at prices" },
+        { kind := .duty, who := "company", what := "credit project for permanent recovered stock materials at stock price", quote := "credited to the project at current stock prices" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.908», "c/2", some 7⟩, rules := [{ kind := .duty, who := "State or railroad", what := "sell unaccepted recovered materials with net sale value to highest bidder", exc := ["company practices periodic disposal by sale"], quote := "shall be sold by the State or railroad" },
+        { kind := .duty, who := "company", what := "credit project at going prices for periodic disposal materials", cond := ["company practices periodic disposal by sale"], quote := "credit to the project shall be at" },
+        { kind := .duty, who := "company", what := "reduce permanent recovered credit by increased railroad operation cost", quote := "credit for materials recovered from the permanent" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.908», "d", some 8⟩, rules := [{ kind := .effect, who := "Federal participation", what := "removal and salvaging costs limited to value of recovered materials", exc := ["FHWA approves additional measures for area restoration"], refs := [⟨UsLaw.Cfr.T23.«s140.908», "d", some 8⟩], quote := "will be limited to the value" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.908», "e", some 9⟩, rules := [{ kind := .effect, who := "handling and loading costs", what := "actual and direct store and yard handling costs reimbursable", quote := "are reimbursable" },
+        { kind := .permission, who := "company", what := "bill handling costs at 5 percent of billed amounts", amt := "5 percent", quote := "5 percent of the amounts billed" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.908», "f", some 10⟩, rules := [{ kind := .right, who := "company", what := "submit detailed loss statement as basis for further adjustment", cond := ["company suffers loss by application of credits"], quote := "company shall have the opportunity of submitting" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s140_910 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.910», "a", some 0⟩, rules := [{ kind := .permission, who := "FHWA", what := "reimburse company-owned equipment at actual costs or agreed industry rates", refs := [⟨UsLaw.Cfr.T23.«s140.910», "a", some 0⟩], quote := "may be reimbursed for the average" },
+        { kind := .permission, who := "FHWA", what := "reimburse company-owned vehicles at actual costs or agreed mileage rates", refs := [⟨UsLaw.Cfr.T23.«s140.910», "a", some 0⟩], quote := "Reimbursement for company-owned vehicles may be made" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.910», "b", some 1⟩, rules := [{ kind := .effect, who := "rental reimbursement", what := "reimbursement limited to rental paid under qualified bid continuing contract negotiation", cond := ["company-owned equipment not available"], refs := [⟨UsLaw.Cfr.T23.«s140.910», "b", some 1⟩], quote := "reimbursement will be limited to the amount" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s140_912 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.912»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.912», "a", some 0⟩, rules := [{ kind := .effect, who := "employee transportation and subsistence", what := "necessary project employee transportation and subsistence costs reimbursable", quote := "is reimbursable" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.912», "b", some 1⟩, rules := [{ kind := .effect, who := "movement costs", what := "most economical movement of materials supplies and equipment reimbursable", quote := "most economical movement of materials, supplies" },
+        { kind := .effect, who := "revenue train transportation", what := "revenue train transportation over company lines reimbursable at agreed rates", quote := "Transportation by a railroad company over its" },
+        { kind := .duty, who := "company, SHA, and FHWA", what := "agree to revenue train transportation rates", quote := "These rates are to be agreed to" },
+        { kind := .prohibition, who := "railroad company", what := "charge for work train transportation beyond operating expenses", quote := "No charge will be made for transportation" },
+        { kind := .permission, who := "FHWA", what := "reimburse movement of equipment on own wheels at agreed rates", cond := ["more practicable or economical"], quote := "reimbursement may be made at average" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s140_914 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.914»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.914», "a", some 0⟩, rules := [{ kind := .duty, who := "company", what := "make credit to project for additions solely benefiting company", quote := "Credit shall be made to the project" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.914», "b", some 1⟩, rules := [{ kind := .duty, who := "company", what := "credit project for replacement of depreciable operating structures", refs := [⟨UsLaw.Cfr.T23.«s646.216», "c/2", some 9⟩], quote := "credit shall be made to the project" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.914», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.914», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "project-necessitated additions or improvements", what := "credit requirement under 23 CFR 140.914", refs := [⟨UsLaw.Cfr.T23.«s140.914», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s140.914», "b", some 1⟩], quote := "No credit is required for additions" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.914», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "equivalent standard replacements", what := "credit requirement under 23 CFR 140.914", refs := [⟨UsLaw.Cfr.T23.«s140.914», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s140.914», "b", some 1⟩], quote := "Replacements which, although not identical, are" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.914», "c/3", some 5⟩, rules := [{ kind := .exemption, who := "next highest grade replacements for discontinued devices", what := "credit requirement under 23 CFR 140.914", refs := [⟨UsLaw.Cfr.T23.«s140.914», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s140.914», "b", some 1⟩], quote := "Replacements of devices or materials no longer" }] },
+      { loc := ⟨UsLaw.Cfr.T23.«s140.914», "c/4", some 6⟩, rules := [{ kind := .exemption, who := "government-required additions or improvements", what := "credit requirement under 23 CFR 140.914", refs := [⟨UsLaw.Cfr.T23.«s140.914», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s140.914», "b", some 1⟩], quote := "Required by governmental and appropriate regulatory commission" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s140_916 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.916»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.916», "", none⟩, rules := [{ kind := .effect, who := "protective service costs", what := "essential railroad safety protective services reimbursable", cond := ["item in agreement or work order approved by FHWA"], quote := "is reimbursable provided an item" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_918 : Coverage :=
+  { sec := UsLaw.Cfr.T23.«s140.918»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T23.«s140.918», "", none⟩, rules := [{ kind := .effect, who := "maintenance and extended construction costs", what := "maintenance and extended construction costs reimbursable under 23 CFR 646.216(f)(4)", cond := ["included in agreement or approved by State FHWA"], refs := [⟨UsLaw.Cfr.T23.«s646.216», "f/4", some 55⟩], quote := "is reimbursable to the extent provided" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s1225_7, c_s1225_8, c_s1225_9, c_s1235_1, c_s1235_2, c_s1235_3, c_s1235_4, c_s1235_5, c_s1235_6, c_s1235_7, c_s1235_8, c_s1240_1, c_s1240_10, c_s1240_11, c_s1240_12, c_s1240_13, c_s1240_14, c_s1240_15, c_s1240_2, c_s1240_3, c_s1270_1, c_s1270_2, c_s1270_3, c_s1270_4, c_s1270_6, c_s1270_7, c_s1270_8, c_s1270_9, c_s1275_1, c_s1275_2, c_s1275_3, c_s1275_4, c_s1275_5, c_s1275_6, c_s1275_7, c_s1275_8, c_s1275_9, c_s1300_1, c_s1300_10, c_s1300_11, c_s1300_12, c_s1300_13, c_s1300_15, c_s1300_20, c_s1300_21, c_s1300_22, c_s1300_23, c_s1300_24, c_s1300_25, c_s1300_26, c_s1300_27, c_s1300_28, c_s1300_29, c_s1300_3, c_s1300_30, c_s1300_31, c_s1300_32, c_s1300_33, c_s1300_34, c_s1300_35, c_s1300_36, c_s1300_4, c_s1300_40, c_s1300_41, c_s1300_42, c_s1300_43, c_s1300_5, c_s1300_50, c_s1300_51, c_s1300_52, c_s1327_1, c_s1327_2, c_s1327_3, c_s1327_4, c_s1327_5, c_s1327_6, c_s1327_7, c_s1340_1, c_s1340_10, c_s1340_11, c_s1340_12, c_s1340_13, c_s1340_2, c_s1340_3, c_s1340_4, c_s1340_5, c_s1340_6, c_s1340_7, c_s1340_8, c_s1340_9, c_s140_501, c_s140_503, c_s140_505, c_s140_601, c_s140_602, c_s140_603, c_s140_604, c_s140_605, c_s140_606, c_s140_607, c_s140_608, c_s140_609, c_s140_610, c_s140_611, c_s140_612, c_s140_801, c_s140_803, c_s140_805, c_s140_807, c_s140_900, c_s140_902, c_s140_904, c_s140_906, c_s140_907, c_s140_908, c_s140_910, c_s140_912, c_s140_914, c_s140_916, c_s140_918]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s260_407, c_s420_101, c_s420_103, c_s420_105, c_s420_107, c_s420_109, c_s420_111, c_s420_113, c_s420_115, c_s420_117, c_s420_119, c_s420_121, c_s420_201, c_s420_203, c_s420_205, c_s420_207, c_s420_209, c_s450_100, c_s450_102, c_s450_104, c_s450_200, c_s450_202, c_s450_204, c_s450_206, c_s450_208, c_s450_210, c_s450_212, c_s450_214, c_s450_216, c_s450_218, c_s450_220, c_s450_222].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s450_224, c_s450_226, c_s450_300, c_s450_302, c_s450_304, c_s450_306, c_s450_308, c_s450_310, c_s450_312, c_s450_314, c_s450_316, c_s450_318, c_s450_320, c_s450_322, c_s450_324, c_s450_326, c_s450_328, c_s450_330, c_s450_332, c_s450_334, c_s450_336, c_s450_338, c_s450_340].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s460_1, c_s460_2, c_s460_3, c_s470_101, c_s470_103, c_s470_105, c_s470_107, c_s470_109, c_s470_111, c_s470_113, c_s470_115, c_s490_101, c_s490_103, c_s490_105, c_s490_107, c_s490_109, c_s490_111, c_s490_201, c_s490_203, c_s490_205, c_s490_207, c_s490_209, c_s490_211].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s490_213, c_s490_301, c_s490_303, c_s490_305, c_s490_307, c_s490_309, c_s490_311, c_s490_313, c_s490_315, c_s490_317, c_s490_319, c_s490_401, c_s490_403, c_s490_405, c_s490_407, c_s490_409, c_s490_411, c_s490_413, c_s490_501, c_s490_503, c_s490_505, c_s490_507, c_s490_509, c_s490_511, c_s490_513, c_s490_601, c_s490_603, c_s490_605, c_s490_607, c_s490_609, c_s490_611, c_s490_613, c_s490_701, c_s490_703, c_s490_705, c_s490_707, c_s490_709].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s490_711, c_s490_713, c_s490_801, c_s490_803, c_s490_805].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1225_7, c_s1225_8, c_s1225_9, c_s1235_1, c_s1235_2, c_s1235_3, c_s1235_4, c_s1235_5, c_s1235_6, c_s1235_7, c_s1235_8, c_s1240_1, c_s1240_10, c_s1240_11, c_s1240_12, c_s1240_13, c_s1240_14, c_s1240_15, c_s1240_2, c_s1240_3, c_s1270_1, c_s1270_2, c_s1270_3, c_s1270_4, c_s1270_6, c_s1270_7, c_s1270_8, c_s1270_9, c_s1275_1, c_s1275_2, c_s1275_3, c_s1275_4, c_s1275_5, c_s1275_6, c_s1275_7, c_s1275_8, c_s1275_9, c_s1300_1, c_s1300_10, c_s1300_11, c_s1300_12, c_s1300_13, c_s1300_15, c_s1300_20, c_s1300_21].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s1300_22, c_s1300_23, c_s1300_24, c_s1300_25, c_s1300_26, c_s1300_27, c_s1300_28, c_s1300_29, c_s1300_3, c_s1300_30, c_s1300_31, c_s1300_32, c_s1300_33, c_s1300_34, c_s1300_35, c_s1300_36, c_s1300_4, c_s1300_40, c_s1300_41, c_s1300_42, c_s1300_43, c_s1300_5, c_s1300_50, c_s1300_51, c_s1300_52].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s1327_1, c_s1327_2, c_s1327_3, c_s1327_4, c_s1327_5, c_s1327_6, c_s1327_7, c_s1340_1, c_s1340_10, c_s1340_11, c_s1340_12, c_s1340_13, c_s1340_2, c_s1340_3, c_s1340_4, c_s1340_5, c_s1340_6, c_s1340_7, c_s1340_8, c_s1340_9, c_s140_501, c_s140_503, c_s140_505, c_s140_601, c_s140_602, c_s140_603, c_s140_604, c_s140_605, c_s140_606, c_s140_607, c_s140_608, c_s140_609, c_s140_610, c_s140_611, c_s140_612, c_s140_801, c_s140_803, c_s140_805, c_s140_807, c_s140_900, c_s140_902, c_s140_904].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s140_906, c_s140_907, c_s140_908, c_s140_910, c_s140_912, c_s140_914, c_s140_916, c_s140_918].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T23.N1

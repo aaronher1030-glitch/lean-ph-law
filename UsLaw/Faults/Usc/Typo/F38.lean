@@ -1,5 +1,4 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T38.S0
 import UsLaw.Usc.T38.S1
 import UsLaw.Usc.T38.S2
 import UsLaw.Usc.T38.S3
@@ -8,8 +7,7 @@ import UsLaw.Usc.T4.S0
 import UsLaw.Usc.T40.S0
 import UsLaw.Usc.T40.S1
 import UsLaw.Usc.T41.S0
-import UsLaw.Usc.T42.S20
-import UsLaw.Usc.T42.S5
+import UsLaw.Usc.T42.S0
 
 namespace UsLaw.Faults.Usc.Typo.F38
 open UsLaw

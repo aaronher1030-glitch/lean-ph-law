@@ -1,21 +1,20 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T28.S6
+import UsLaw.Cfr.T28.S0
+import UsLaw.Usc.T18.S0
 import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T18.S2
-import UsLaw.Usc.T22.S5
+import UsLaw.Usc.T22.S11
+import UsLaw.Usc.T22.S4
 import UsLaw.Usc.T22.S6
-import UsLaw.Usc.T22.S9
-import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T28.S0
-import UsLaw.Usc.T28.S1
+import UsLaw.Usc.T28.S2
 import UsLaw.Usc.T31.S1
 import UsLaw.Usc.T34.S0
 import UsLaw.Usc.T34.S1
 import UsLaw.Usc.T34.S2
-import UsLaw.Usc.T42.S14
-import UsLaw.Usc.T42.S5
+import UsLaw.Usc.T42.S25
+import UsLaw.Usc.T42.S28
 import UsLaw.Usc.T49.S2
-import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T50.S1
 
@@ -1115,7 +1114,7 @@ noncomputable def c_s20711 : Coverage :=
 noncomputable def c_s20712 : Coverage :=
   { sec := UsLaw.Usc.T34.«s20712»,
     items := [
-      { loc := ⟨UsLaw.Usc.T34.«s20712», "", none⟩, rules := [{ kind := .duty, who := "Federal law enforcement officers and prosecutors", what := "required training must emphasize liability, develop curriculum, and specify demand reduction", refs := [⟨UsLaw.Usc.T34.«s20712», "1", some 0⟩, ⟨UsLaw.Usc.T34.«s20712», "2", some 1⟩, ⟨UsLaw.Usc.T34.«s20712», "3", some 4⟩], quote := "All training required under [ref] and" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s20712», "", none⟩, rules := [{ kind := .duty, who := "Federal law enforcement officers and prosecutors", what := "required training must emphasize liability, develop curriculum, and specify demand reduction", refs := [⟨UsLaw.Usc.T34.«s20712», "1", some 0⟩, ⟨UsLaw.Usc.T34.«s20712», "2", some 1⟩, ⟨UsLaw.Usc.T34.«s20712», "3", some 4⟩], quote := "All training required under section 20709 of this title and" }] },
       { loc := ⟨UsLaw.Usc.T34.«s20712», "1", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s20712», "2", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T34.«s20712», "2/A", some 2⟩, rules := [] },

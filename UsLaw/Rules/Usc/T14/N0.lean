@@ -1,10 +1,11 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T10.S3
-import UsLaw.Usc.T10.S7
+import UsLaw.Usc.T10.S0
+import UsLaw.Usc.T10.S6
 import UsLaw.Usc.T14.S0
-import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T14.S1
+import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T49.S3
-import UsLaw.Usc.T50.S1
+import UsLaw.Usc.T50.S0
 
 namespace UsLaw.Rules.Usc.T14.N0
 open UsLaw
@@ -584,7 +585,7 @@ noncomputable def c_s1171 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T14.«s1171», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s1171», "1", some 0⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "Committee on Transportation and Infrastructure and Senate Commerce Committee", quote := "the Committee on Transportation and Infrastructure of" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s1171», "2", some 1⟩, rules := [{ kind := .definition, who := "Chief Acquisition Officer", what := "officer appointed under referenced provision", quote := "the officer appointed under [ref]" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s1171», "2", some 1⟩, rules := [{ kind := .definition, who := "Chief Acquisition Officer", what := "officer appointed under referenced provision", quote := "the officer appointed under section 308 of this title" }] },
       { loc := ⟨UsLaw.Usc.T14.«s1171», "3", some 2⟩, rules := [{ kind := .definition, who := "customer of a major acquisition program", what := "operating field unit fielding systems acquired under major acquisition program", quote := "the operating field unit of the Coast" }] },
       { loc := ⟨UsLaw.Usc.T14.«s1171», "4", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s1171», "4/A", some 4⟩, rules := [] },
@@ -1292,14 +1293,14 @@ noncomputable def c_s2116 : Coverage :=
 noncomputable def c_s2117 : Coverage :=
   { sec := UsLaw.Usc.T14.«s2117»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s2117», "a", some 0⟩, rules := [{ kind := .duty, who := "board convened under [ref]", what := "submit signed written report with recommended officers", quote := "Each board convened under [ref] shall submit" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s2117», "b", some 1⟩, rules := [{ kind := .duty, who := "board convened under [ref]", what := "certify recommended officers are best qualified by majority or two-thirds", quote := "A board convened under [ref] shall certify" }] }],
+      { loc := ⟨UsLaw.Usc.T14.«s2117», "a", some 0⟩, rules := [{ kind := .duty, who := "board convened under [ref]", what := "submit signed written report with recommended officers", quote := "Each board convened under section 2106 of this title shall submit" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2117», "b", some 1⟩, rules := [{ kind := .duty, who := "board convened under [ref]", what := "certify recommended officers are best qualified by majority or two-thirds", quote := "A board convened under section 2106 of this title shall certify" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s2118 : Coverage :=
   { sec := UsLaw.Usc.T14.«s2118»,
     items := [
-      { loc := ⟨UsLaw.Usc.T14.«s2118», "a", some 0⟩, rules := [{ kind := .duty, who := "board convened under [ref]", what := "submit report to Secretary", quote := "A board convened under [ref] shall submit" },
+      { loc := ⟨UsLaw.Usc.T14.«s2118», "a", some 0⟩, rules := [{ kind := .duty, who := "board convened under [ref]", what := "submit report to Secretary", quote := "A board convened under section 2106 of this title shall submit" },
         { kind := .power, who := "Secretary", what := "return unlawful or noncompliant report for revision", quote := "Secretary may return the report for proceedings" },
         { kind := .duty, who := "Secretary", what := "submit board report to President after final review", quote := "Secretary shall submit the report of the" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2118», "b", some 1⟩, rules := [{ kind := .power, who := "President", what := "remove name of unacceptable officer from board report", quote := "the President may remove the name of" }] },
@@ -1343,7 +1344,7 @@ noncomputable def c_s2120 : Coverage :=
       { loc := ⟨UsLaw.Usc.T14.«s2120», "d", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "d/1", some 21⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "appoint recommended officer to next higher grade as soon as practicable", quote := "shall be appointed, as soon as practicable," }] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "d/2", some 22⟩, rules := [{ kind := .effect, who := "promoted officer", what := "receives retroactive date of rank, pay, and promotion list position", quote := "shall have, upon such promotion, the same" }] },
-      { loc := ⟨UsLaw.Usc.T14.«s2120», "d/3", some 23⟩, rules := [{ kind := .power, who := "Secretary", what := "correct military record under [ref] to remove injustice", cond := ["approved report recommends ineligible or former officer"], quote := "the Secretary may act under [ref] to" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2120», "d/3", some 23⟩, rules := [{ kind := .power, who := "Secretary", what := "correct military record under [ref] to remove injustice", cond := ["approved report recommends ineligible or former officer"], quote := "the Secretary may act under section 1552 of title 10 to" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "e", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue regulations on application process and time limits", quote := "The Secretary shall issue regulations regarding the" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "f", some 25⟩, rules := [{ kind := .prohibition, who := "official or court of United States", what := "exercise jurisdiction over promotion non-selection claims", exc := ["board acted or Secretary rejected claim"], refs := [⟨UsLaw.Usc.T14.«s2120», "f/1", some 26⟩, ⟨UsLaw.Usc.T14.«s2120», "f/2", some 27⟩], quote := "No official or court of the United" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2120», "f/1", some 26⟩, rules := [] },

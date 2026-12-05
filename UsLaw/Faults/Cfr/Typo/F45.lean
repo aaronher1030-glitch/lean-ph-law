@@ -1,25 +1,19 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T31.S0
 import UsLaw.Cfr.T31.S10
 import UsLaw.Cfr.T31.S11
-import UsLaw.Cfr.T31.S12
 import UsLaw.Cfr.T31.S13
 import UsLaw.Cfr.T31.S14
 import UsLaw.Cfr.T31.S15
 import UsLaw.Cfr.T31.S16
-import UsLaw.Cfr.T31.S2
+import UsLaw.Cfr.T31.S17
 import UsLaw.Cfr.T31.S4
 import UsLaw.Cfr.T31.S5
 import UsLaw.Cfr.T31.S6
 import UsLaw.Cfr.T31.S7
+import UsLaw.Cfr.T31.S8
 import UsLaw.Cfr.T31.S9
-import UsLaw.Cfr.T32.S1
-import UsLaw.Cfr.T32.S2
-import UsLaw.Cfr.T32.S3
-import UsLaw.Cfr.T32.S5
-import UsLaw.Cfr.T32.S6
-import UsLaw.Cfr.T32.S7
-import UsLaw.Cfr.T32.S9
+import UsLaw.Cfr.T32.A0
+import UsLaw.Cfr.T32.S0
 
 namespace UsLaw.Faults.Cfr.Typo.F45
 open UsLaw
@@ -30,8 +24,8 @@ noncomputable def f_8989fd0d8e8f : Fault := { id := "8989fd0d8e8f", kind := .typ
 noncomputable def f_96af27307db3 : Fault := { id := "96af27307db3", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s309.12», "a", some 0⟩, words := "in (Treasury Department Circular No.", evidence := .reading "in (Treasury Department Circular No." "There is an unmatched opening parenthesis before \"Treasury Department Circular No. 300\".", note := "There is an unmatched opening parenthesis before \"Treasury Department Circular No. 300\"." }
 /-- /us/cfr/t31/s309.5/c: "securied" is a clear typographical error for "secured" (occurring twice in paragraph (c)). -/
 noncomputable def f_94f04a1217be : Fault := { id := "94f04a1217be", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s309.5», "c", some 4⟩, words := "securied by Treasury bills", evidence := .reading "securied by Treasury bills" "\"securied\" is a clear typographical error for \"secured\" (occurring twice in paragraph (c)).", note := "\"securied\" is a clear typographical error for \"secured\" (occurring twice in paragraph (c))." }
-/-- /us/cfr/t31/s315.31/ii: "ooowner" is a clear typographical error for "coowner". -/
-noncomputable def f_00ab210fe19d : Fault := { id := "00ab210fe19d", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s315.31», "ii", some 3⟩, words := "death of the ooowner to whom", evidence := .reading "death of the ooowner to whom" "\"ooowner\" is a clear typographical error for \"coowner\".", note := "\"ooowner\" is a clear typographical error for \"coowner\"." }
+/-- /us/cfr/t31/s315.31/c/2/ii: "ooowner" is a clear typographical error for "coowner". -/
+noncomputable def f_00ab210fe19d : Fault := { id := "00ab210fe19d", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s315.31», "c/2/ii", some 6⟩, words := "death of the ooowner to whom", evidence := .reading "death of the ooowner to whom" "\"ooowner\" is a clear typographical error for \"coowner\".", note := "\"ooowner\" is a clear typographical error for \"coowner\"." }
 /-- /us/cfr/t31/s315.60/b: 'thee case' is a typographical error for 'the case'. -/
 noncomputable def f_528864d7334b : Fault := { id := "528864d7334b", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s315.60», "b", some 4⟩, words := "Except in thee case of", evidence := .reading "Except in thee case of" "'thee case' is a typographical error for 'the case'.", note := "'thee case' is a typographical error for 'the case'." }
 /-- /us/cfr/t31/s316.10/a: 'higher that $25' is a typographical error for 'higher than $25'. -/
@@ -54,8 +48,8 @@ noncomputable def f_90e6086ee684 : Fault := { id := "90e6086ee684", kind := .typ
 noncomputable def f_e8bddd0dbc57 : Fault := { id := "e8bddd0dbc57", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s35.23», "b/2", some 5⟩, words := "If the ECIP recipient is federally insured", evidence := .reading "If the ECIP recipient is federally insured" "Missing the indefinite article 'a' before 'federally insured credit union'.", note := "Missing the indefinite article 'a' before 'federally insured credit union'." }
 /-- /us/cfr/t31/s35.27/g/12/ii: Words 'more or' are transposed and should read 'or more'. -/
 noncomputable def f_1392572109f8 : Fault := { id := "1392572109f8", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s35.27», "g/12/ii", some 31⟩, words := "51 percent more or of the stock", evidence := .reading "51 percent more or of the stock" "Words 'more or' are transposed and should read 'or more'.", note := "Words 'more or' are transposed and should read 'or more'." }
-/-- /us/cfr/t31/s35.27/ii: Subparagraph (g)(12)(ii) is duplicated instead of using (iii); the merging of (h) is merely a line-split artefact. -/
-noncomputable def f_77d68f567048 : Fault := { id := "77d68f567048", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s35.27», "ii", some 32⟩, words := "(ii) In the case of a mutual institution, if a majority of the board of directors, account holders, and the community which the institution services is predominantly comprised of such individuals. (h) Veteran-owned or controlled business means a business that:", evidence := .reading "(ii) In the case of a mutual institution, if a majority of the board of directors, account holders, and the community which the institution services is predominantly comprised of such individuals. (h) Veteran-owned or controlled business means a business that:" "Subparagraph (g)(12)(ii) is duplicated instead of using (iii); the merging of (h) is merely a line-split artefact.", note := "Subparagraph (g)(12)(ii) is duplicated instead of using (iii); the merging of (h) is merely a line-split artefact." }
+/-- /us/cfr/t31/s35.27/g/12/ii: Subparagraph (g)(12)(ii) is duplicated instead of using (iii); the merging of (h) is merely a line-split artefact. -/
+noncomputable def f_77d68f567048 : Fault := { id := "77d68f567048", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s35.27», "g/12/ii", some 31⟩, words := "(ii) In the case of a mutual institution, if a majority of the board of directors, account holders, and the community which the institution services is predominantly comprised of such individuals. (h) Veteran-owned or controlled business means a business that:", evidence := .reading "(ii) In the case of a mutual institution, if a majority of the board of directors, account holders, and the community which the institution services is predominantly comprised of such individuals. (h) Veteran-owned or controlled business means a business that:" "Subparagraph (g)(12)(ii) is duplicated instead of using (iii); the merging of (h) is merely a line-split artefact.", note := "Subparagraph (g)(12)(ii) is duplicated instead of using (iii); the merging of (h) is merely a line-split artefact." }
 /-- /us/cfr/t31/s35.8/c/2: Duplicated preposition 'in' in 'amounts in identified in'. -/
 noncomputable def f_43d967c0c7e5 : Fault := { id := "43d967c0c7e5", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s35.8», "c/2", some 12⟩, words := "amounts in identified in", evidence := .reading "amounts in identified in" "Duplicated preposition 'in' in 'amounts in identified in'.", note := "Duplicated preposition 'in' in 'amounts in identified in'." }
 /-- /us/cfr/t31/s351.27: The word 'paragraph' is erroneously placed before '§ 351.26'. -/
@@ -210,8 +204,8 @@ noncomputable def f_1a0b2bdbc811 : Fault := { id := "1a0b2bdbc811", kind := .typ
 noncomputable def f_81b2e23de5ec : Fault := { id := "81b2e23de5ec", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s114.1», "e", some 7⟩, words := "with) DoDI 5505.19", evidence := .reading "with) DoDI 5505.19" "Stray unmatched closing parenthesis immediately after 'with' in paragraph (e).", note := "Stray unmatched closing parenthesis immediately after 'with' in paragraph (e)." }
 /-- /us/cfr/t32/s114.5/c/2: Typographical error: 'allegations or reprisal' should read 'allegations of reprisal'. -/
 noncomputable def f_fb3e5b2dba2d : Fault := { id := "fb3e5b2dba2d", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s114.5», "c/2", some 8⟩, words := "investigations of allegations or reprisal for", evidence := .reading "investigations of allegations or reprisal for" "Typographical error: 'allegations or reprisal' should read 'allegations of reprisal'.", note := "Typographical error: 'allegations or reprisal' should read 'allegations of reprisal'." }
-/-- /us/cfr/t32/s114.6/b/x: Missing 'Not' inverts the rule into a right to be prevented from or charged for an exam. -/
-noncomputable def f_4d9afaa3fc1c : Fault := { id := "4d9afaa3fc1c", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s114.6», "b/x", some 26⟩, words := "Be prevented from, or charged for,", evidence := .reading "Be prevented from, or charged for," "Missing 'Not' inverts the rule into a right to be prevented from or charged for an exam.", note := "Missing 'Not' inverts the rule into a right to be prevented from or charged for an exam." }
+/-- /us/cfr/t32/s114.6/b/1/x: Missing 'Not' inverts the rule into a right to be prevented from or charged for an exam. -/
+noncomputable def f_4d9afaa3fc1c : Fault := { id := "4d9afaa3fc1c", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s114.6», "b/1/x", some 27⟩, words := "Be prevented from, or charged for,", evidence := .reading "Be prevented from, or charged for," "Missing 'Not' inverts the rule into a right to be prevented from or charged for an exam.", note := "Missing 'Not' inverts the rule into a right to be prevented from or charged for an exam." }
 /-- /us/cfr/t32/s117.1/b: There is an extraneous closing quotation mark before '50 U.S.C. Ch. 44'. -/
 noncomputable def f_73037937f5d0 : Fault := { id := "73037937f5d0", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s117.1», "b", some 1⟩, words := "as amended); ” 50 U.S.C.", evidence := .reading "as amended); ” 50 U.S.C." "There is an extraneous closing quotation mark before '50 U.S.C. Ch. 44'.", note := "There is an extraneous closing quotation mark before '50 U.S.C. Ch. 44'." }
 /-- /us/cfr/t32/s117.11/d/2/iv: Missing preposition ('to' or 'of') between 'legal title' and 'its ownership interests'. -/
@@ -220,8 +214,8 @@ noncomputable def f_5304e5874c3e : Fault := { id := "5304e5874c3e", kind := .typ
 noncomputable def f_7f721f7009f1 : Fault := { id := "7f721f7009f1", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s117.15», "a/3/iii/B", some 10⟩, words := "inspection of their personal, except", evidence := .reading "inspection of their personal, except" "The phrase 'inspection of their personal, except' omits a noun such as 'property' or 'effects' after 'personal'.", note := "The phrase 'inspection of their personal, except' omits a noun such as 'property' or 'effects' after 'personal'." }
 /-- /us/cfr/t32/s117.15/d/2/i: The phrase 'located at a one of the following' contains an extraneous 'a' before 'one'. -/
 noncomputable def f_472b62525d75 : Fault := { id := "472b62525d75", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s117.15», "d/2/i", some 29⟩, words := "located at a one of", evidence := .reading "located at a one of" "The phrase 'located at a one of the following' contains an extraneous 'a' before 'one'.", note := "The phrase 'located at a one of the following' contains an extraneous 'a' before 'one'." }
-/-- /us/cfr/t32/s117.15/ii/E/iv: 'stops end route' is a clear typographical error for 'stops en route'. -/
-noncomputable def f_6f884f8e092d : Fault := { id := "6f884f8e092d", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s117.15», "ii/E/iv", some 94⟩, words := "stops end route, and", evidence := .reading "stops end route, and" "'stops end route' is a clear typographical error for 'stops en route'.", note := "'stops end route' is a clear typographical error for 'stops en route'." }
+/-- /us/cfr/t32/s117.15/f/6/iv: 'stops end route' is a clear typographical error for 'stops en route'. -/
+noncomputable def f_6f884f8e092d : Fault := { id := "6f884f8e092d", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s117.15», "f/6/iv", some 125⟩, words := "stops end route, and", evidence := .reading "stops end route, and" "'stops end route' is a clear typographical error for 'stops en route'.", note := "'stops end route' is a clear typographical error for 'stops en route'." }
 /-- /us/cfr/t32/s117.18/a/2: 'Ch. 35 of subchapter II' transposes the statutory divisions; subchapter II is part of chapter 35. -/
 noncomputable def f_0ddce20c9e72 : Fault := { id := "0ddce20c9e72", kind := .typo, site := ⟨UsLaw.Cfr.T32.«s117.18», "a/2", some 2⟩, words := "44 U.S.C. Ch. 35 of subchapter II", evidence := .reading "44 U.S.C. Ch. 35 of subchapter II" "'Ch. 35 of subchapter II' transposes the statutory divisions; subchapter II is part of chapter 35.", note := "'Ch. 35 of subchapter II' transposes the statutory divisions; subchapter II is part of chapter 35." }
 

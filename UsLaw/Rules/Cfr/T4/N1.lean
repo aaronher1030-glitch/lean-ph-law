@@ -1,13 +1,15 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T4.S0
-import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T18.S3
-import UsLaw.Usc.T29.S0
+import UsLaw.Usc.T18.S2
 import UsLaw.Usc.T29.S1
+import UsLaw.Usc.T29.S3
 import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T42.S21
-import UsLaw.Usc.T42.S9
+import UsLaw.Usc.T31.S1
+import UsLaw.Usc.T42.S1
+import UsLaw.Usc.T42.S12
+import UsLaw.Usc.T42.S13
 import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T5.S2
 
 namespace UsLaw.Rules.Cfr.T4.N1
@@ -1191,7 +1193,7 @@ noncomputable def c_s83_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T4.«s83.7», "c/2", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T4.«s83.7», "c/3", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T4.«s83.7», "c/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T4.«s83.7», "d", some 12⟩, rules := [{ kind := .duty, who := "GAO", what := "publish notice of personnel records systems in Federal Register", refs := [⟨UsLaw.Cfr.T4.«s83.7», "d/1", some 13⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/2", some 14⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/3", some 15⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/4", some 16⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/5", some 17⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/6", some 18⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/7", some 19⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/8", some 20⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/9", some 21⟩, ⟨UsLaw.Cfr.T4.«s83.7», "ii", some 31⟩], quote := "publish in the Federal Register, upon establishment" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s83.7», "d", some 12⟩, rules := [{ kind := .duty, who := "GAO", what := "publish notice of personnel records systems in Federal Register", refs := [⟨UsLaw.Cfr.T4.«s83.7», "d/1", some 13⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/2", some 14⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/3", some 15⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/4", some 16⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/5", some 17⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/6", some 18⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/7", some 19⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/8", some 20⟩, ⟨UsLaw.Cfr.T4.«s83.7», "d/9", some 21⟩, ⟨UsLaw.Cfr.T4.«s83.7», "i/3/ii", some 31⟩], quote := "publish in the Federal Register, upon establishment" }] },
       { loc := ⟨UsLaw.Cfr.T4.«s83.7», "d/1", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T4.«s83.7», "d/2", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T4.«s83.7», "d/3", some 15⟩, rules := [] },
@@ -1205,12 +1207,12 @@ noncomputable def c_s83_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T4.«s83.7», "f", some 23⟩, rules := [{ kind := .duty, who := "GAO", what := "reassure records are accurate, complete, timely, and relevant", when := "prior to disseminating to non-Federal agency person", quote := "reassure that such records are accurate, complete" }] },
       { loc := ⟨UsLaw.Cfr.T4.«s83.7», "g", some 24⟩, rules := [{ kind := .duty, who := "GAO", what := "serve notice of compulsory legal process on individual", when := "as soon as practicable after service", quote := "make reasonable efforts to serve notice on" }] },
       { loc := ⟨UsLaw.Cfr.T4.«s83.7», "h", some 25⟩, rules := [{ kind := .duty, who := "GAO", what := "establish rules of conduct and instruct personnel", quote := "establish rules of conduct for persons involved" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s83.7», "h/i/1", some 27⟩, rules := [{ kind := .duty, who := "GAO", what := "establish administrative, technical, and physical safeguards for records", quote := "establish and maintain appropriate administrative, technical and" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s83.7», "h/i/2", some 28⟩, rules := [{ kind := .prohibition, who := "unauthorized employees", what := "handle and use personnel records", exc := ["access by data subject"], quote := "only employees whose official duties require and" },
+      { loc := ⟨UsLaw.Cfr.T4.«s83.7», "i/1", some 27⟩, rules := [{ kind := .duty, who := "GAO", what := "establish administrative, technical, and physical safeguards for records", quote := "establish and maintain appropriate administrative, technical and" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s83.7», "i/2", some 28⟩, rules := [{ kind := .prohibition, who := "unauthorized employees", what := "handle and use personnel records", exc := ["access by data subject"], quote := "only employees whose official duties require and" },
         { kind := .duty, who := "GAO", what := "keep documentation of records removed from storage areas", quote := "Documentation of the removal of records from" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s83.7», "h/i/3", some 29⟩, rules := [{ kind := .duty, who := "managers of automated personnel records", what := "establish safeguards for automated personal data", refs := [⟨UsLaw.Cfr.T4.«s83.7», "i", some 30⟩, ⟨UsLaw.Cfr.T4.«s83.7», "ii", some 31⟩], quote := "managers of automated personnel records shall establish" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s83.7», "i", some 30⟩, rules := [{ kind := .duty, who := "managers of automated personnel records", what := "prevent careless or unintentional disclosure or destruction", refs := [⟨UsLaw.Cfr.T4.«s83.7», "h/i/3", some 29⟩], quote := "Prevent careless, accidental, or unintentional disclosure" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s83.7», "ii", some 31⟩, rules := [{ kind := .duty, who := "managers of automated personnel records", what := "dispose of personal data unobtainable to unauthorized personnel", quote := "disposal of identifiable personal data in automated" },
+      { loc := ⟨UsLaw.Cfr.T4.«s83.7», "i/3", some 29⟩, rules := [{ kind := .duty, who := "managers of automated personnel records", what := "establish safeguards for automated personal data", refs := [⟨UsLaw.Cfr.T4.«s83.7», "i/3/i", some 30⟩, ⟨UsLaw.Cfr.T4.«s83.7», "i/3/ii", some 31⟩], quote := "managers of automated personnel records shall establish" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s83.7», "i/3/i", some 30⟩, rules := [{ kind := .duty, who := "managers of automated personnel records", what := "prevent careless or unintentional disclosure or destruction", refs := [⟨UsLaw.Cfr.T4.«s83.7», "i/3", some 29⟩], quote := "Prevent careless, accidental, or unintentional disclosure" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s83.7», "i/3/ii", some 31⟩, rules := [{ kind := .duty, who := "managers of automated personnel records", what := "dispose of personal data unobtainable to unauthorized personnel", quote := "disposal of identifiable personal data in automated" },
         { kind := .duty, who := "managers of automated personnel records", what := "erase unneeded personal data before reusable media release", quote := "must be erased prior to release of" },
         { kind := .duty, who := "GAO", what := "publish notice of new use 30 days prior", when := "at least 30 days prior to publication", amt := ">= 30 days", refs := [⟨UsLaw.Cfr.T4.«s83.7», "d/4", some 16⟩], quote := "At least 30 days prior to publication" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31] }

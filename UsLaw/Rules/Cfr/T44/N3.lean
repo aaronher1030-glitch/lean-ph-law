@@ -1,1970 +1,1522 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T2.S0
-import UsLaw.Cfr.T2.S1
-import UsLaw.Cfr.T44.S0
 import UsLaw.Cfr.T44.S1
-import UsLaw.Cfr.T44.S2
-import UsLaw.Cfr.T48.S37
-import UsLaw.Usc.T25.S1
-import UsLaw.Usc.T26.S1
-import UsLaw.Usc.T42.S13
-import UsLaw.Usc.T42.S15
-import UsLaw.Usc.T9.S0
+import UsLaw.Stat.C93.S1
+import UsLaw.Usc.T18.S0
+import UsLaw.Usc.T25.S5
+import UsLaw.Usc.T28.S0
+import UsLaw.Usc.T28.S1
+import UsLaw.Usc.T31.S1
+import UsLaw.Usc.T42.S24
+import UsLaw.Usc.T42.S25
+import UsLaw.Usc.T48.S1
+import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T50.S5
 
 namespace UsLaw.Rules.Cfr.T44.N3
 open UsLaw
 
-noncomputable def c_s206_120 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.120»,
+noncomputable def c_s209_11 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s209.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "a", some 0⟩, rules := [{ kind := .permission, who := "State", what := "request a grant from FEMA", refs := [⟨UsLaw.Cfr.T44.«s206.119», "", none⟩], quote := "State may request a grant from FEMA" },
-        { kind := .permission, who := "State", what := "expend administrative costs up to 5 percent", amt := "<= 5%", quote := "expend administrative costs not to exceed" },
-        { kind := .duty, who := "State", what := "administer program consistent with § 206.119 and plans", refs := [⟨UsLaw.Cfr.T44.«s206.119», "", none⟩, ⟨UsLaw.Cfr.T44.«s206.120», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.120», "c", some 2⟩], quote := "must administer the program consistent with" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "b", some 1⟩, rules := [{ kind := .permission, who := "State", what := "choose administrator or request FEMA grant", refs := [⟨UsLaw.Cfr.T44.«s206.119», "", none⟩], quote := "State may either request that FEMA" },
-        { kind := .duty, who := "Governor or designee", what := "execute State Administrative Option annually", quote := "Governor or designee will execute the State" },
-        { kind := .permission, who := "State", what := "submit proposed amendments in writing", when := "during non-disaster periods", quote := "State may submit any proposed amendments" },
-        { kind := .duty, who := "FEMA", what := "review request and respond within 45 days", when := "within 45 days of receipt", quote := "FEMA shall review the request and respond" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "c", some 2⟩, rules := [{ kind := .duty, who := "State", what := "comply with Federal and State laws and procedures", refs := [⟨UsLaw.Cfr.T44.«s206.120», "c", some 2⟩, ⟨UsLaw.Cfr.T44.«s206.120», "d", some 8⟩], quote := "All implementation procedures must be in compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "c/1", some 3⟩, rules := [{ kind := .duty, who := "State", what := "provide signed SAP or renewal before November 30", when := "prior to November 30 of each year", quote := "must be provided to the FEMA Regional" },
-        { kind := .effect, who := "SAP", what := "effective for at least one year", quote := "SAP shall be effective for at least" },
-        { kind := .duty, who := "State", what := "resubmit SAP in full every three years", when := "every three years", quote := "must be resubmitted in full every three" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "c/2", some 4⟩, rules := [{ kind := .duty, who := "State", what := "submit annual updates by November 30", when := "by November 30 of each year", quote := "Annual updates/revisions to the SAP must" },
-        { kind := .duty, who := "FEMA", what := "review and approve SAP updates by December 31", when := "by December 31", quote := "review and approval by December 31" },
-        { kind := .duty, who := "State", what := "submit letter stating SAP is current by November 30", cond := ["SAP does not need update"], when := "by November 30", quote := "letter from the State stating the SAP" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "c/3", some 5⟩, rules := [{ kind := .permission, who := "State", what := "request amendments to SAP at any time", quote := "State may request amendments to the SAP" },
-        { kind := .effect, who := "SAP amendment", what := "effective upon signature by Regional Administrator and Governor", quote := "amendment is effective upon signature by the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "c/3/i", some 6⟩, rules := [{ kind := .permission, who := "State", what := "submit proposed SAP amendments in writing", when := "during non-disaster periods", quote := "State may submit any proposed amendments" },
-        { kind := .duty, who := "FEMA", what := "review and respond within 45 days", when := "within 45 days of receipt", quote := "FEMA shall review the request and respond" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "c/3/ii", some 7⟩, rules := [{ kind := .duty, who := "State", what := "submit proposed SAP amendments within three days", when := "within three days after disaster declaration", quote := "State shall submit any proposed amendments" },
-        { kind := .duty, who := "FEMA", what := "review and respond within three days of receipt", when := "within three days of receipt", quote := "FEMA shall review the request and respond" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d", some 8⟩, rules := [{ kind := .duty, who := "State", what := "develop plan for Other Needs assistance administration", refs := [⟨UsLaw.Cfr.T44.«s206.120», "d/1", some 9⟩, ⟨UsLaw.Cfr.T44.«s206.120», "d/2", some 10⟩, ⟨UsLaw.Cfr.T44.«s206.120», "d/3", some 11⟩, ⟨UsLaw.Cfr.T44.«s206.120», "d/4", some 26⟩], quote := "State shall develop a plan for the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/1", some 9⟩, rules := [{ kind := .other, who := "State", what := "describe assignment of grant program responsibilities", quote := "Assignment of grant program responsibilities to State" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/2", some 10⟩, rules := [{ kind := .other, who := "State", what := "include staffing schedule identifying positions and salaries", quote := "Staffing Schedule that identifies the position" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/3/i", some 12⟩, rules := [{ kind := .other, who := "State", what := "include procedures for notifying potential applicants", quote := "Procedures for notifying potential applicants of the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/3/ii", some 13⟩, rules := [{ kind := .other, who := "State", what := "include procedures for registration and application acceptance", refs := [⟨UsLaw.Cfr.T44.«s206.112», "", none⟩], quote := "Procedures for registration and acceptance of applications" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/3/iii", some 14⟩, rules := [{ kind := .other, who := "State", what := "include procedures for damage inspection and verifications", quote := "Procedures for damage inspection and/or other" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/3/iv", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/3/iv/A", some 16⟩, rules := [{ kind := .other, who := "State", what := "include eligibility determination procedures under cooperative agreement", quote := "Under a cooperative agreement: The procedure for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/3/iv/B", some 17⟩, rules := [{ kind := .other, who := "State", what := "include eligibility determination procedures under grant", quote := "Under a grant: The procedure for eligibility" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/3/v", some 18⟩, rules := [{ kind := .other, who := "State", what := "include procedures for checking flood insurance compliance", quote := "Procedures for checking compliance for mandated flood" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/3/vi", some 19⟩, rules := [{ kind := .other, who := "State", what := "include procedures for notifying applicants of decisions", quote := "Procedures for notifying applicants of the State's" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/3/vii", some 20⟩, rules := [{ kind := .other, who := "State", what := "include procedures for disbursement of funds", quote := "Procedures for disbursement of funds to applicants" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/3/viii", some 21⟩, rules := [{ kind := .other, who := "State", what := "include procedures for applicant appeal processing", refs := [⟨UsLaw.Cfr.T44.«s206.115», "a", some 0⟩], quote := "Procedures for applicant appeal processing" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/3/ix", some 22⟩, rules := [{ kind := .other, who := "State", what := "include procedures for reporting fraud, waste, or abuse", quote := "Procedures for expeditious reporting of allegations of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/3/x", some 23⟩, rules := [{ kind := .other, who := "State", what := "include capacity to investigate fraud, waste, and abuse", quote := "Capacity to investigate allegations of waste, fraud" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/3/xi", some 24⟩, rules := [{ kind := .other, who := "State", what := "include provisions for safeguarding applicant privacy", quote := "Provisions for safeguarding the privacy of applicants" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/3/xii", some 25⟩, rules := [{ kind := .other, who := "State", what := "include provisions for complying with recovery of funds", refs := [⟨UsLaw.Cfr.T44.«s206.116», "b", some 1⟩], quote := "Provisions for complying with § 206.116(b)" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/4", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/4/i", some 27⟩, rules := [{ kind := .other, who := "State", what := "include procedures for random sample verification", quote := "Procedures for verifying by random sample that" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/4/ii", some 28⟩, rules := [{ kind := .other, who := "State", what := "include provisions for fund identification and return", quote := "Provisions for specifically identifying, in the accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/4/iii", some 29⟩, rules := [{ kind := .other, who := "State", what := "include provisions for accounting for cash", quote := "Provisions for accounting for cash in compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/4/iv", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/4/iv/A", some 31⟩, rules := [{ kind := .other, who := "State", what := "include procedures for Financial Status Reports", refs := [⟨UsLaw.Cfr.T2.«s200.327», "", none⟩], quote := "Procedures for preparing and submitting quarterly and" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/4/iv/B", some 32⟩, rules := [{ kind := .other, who := "State", what := "include procedures for Program Status Reports", quote := "Procedures for submitting Program Status Reports in" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/4/iv/C", some 33⟩, rules := [{ kind := .other, who := "State", what := "include procedures for submitting PSC 272", quote := "Procedures for preparing and submitting the PSC" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/4/v", some 34⟩, rules := [{ kind := .other, who := "State", what := "include procedures for inventory control", quote := "Procedures for inventory control, including a system" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/4/vi", some 35⟩, rules := [{ kind := .other, who := "State", what := "include procedures for return of funds to FEMA", quote := "Procedures for return of funds to FEMA" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/4/vii", some 36⟩, rules := [{ kind := .other, who := "State", what := "include State criteria for closing out Federal grants", quote := "State criteria and requirements for closing out" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "d/4/viii", some 37⟩, rules := [{ kind := .other, who := "State", what := "include process for retention of records", quote := "Process for retention of records" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "e", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "e/1", some 39⟩, rules := [{ kind := .duty, who := "State", what := "submit Other Needs application within 72 hours", when := "within 72 hours of major disaster", quote := "State must submit an Other Needs assistance" },
-        { kind := .duty, who := "FEMA", what := "work with State to approve or modify application", quote := "FEMA will work with the State to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "e/2", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "e/2/i", some 41⟩, rules := [{ kind := .other, who := "State", what := "include SF 424 in application", quote := "Standard Form (SF) 424, Application for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "e/2/ii", some 42⟩, rules := [{ kind := .other, who := "State", what := "include FEMA Form 20-20 in application", quote := "FEMA Form (FF) 20-20 Budget Information" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "e/2/iii", some 43⟩, rules := [{ kind := .other, who := "State", what := "include approved indirect cost rate if charged", refs := [⟨UsLaw.Cfr.T44.«s206.120», "a", some 0⟩], quote := "Copy of approved indirect cost rate from" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "e/2/iv", some 44⟩, rules := [{ kind := .other, who := "State", what := "include disaster specific changes to SAP if applicable", quote := "Disaster specific changes to the State Administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "f", some 45⟩, rules := [{ kind := .duty, who := "recipient", what := "incur all costs within 18 months unless extended", quote := "All costs must be incurred within" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "ii", some 46⟩, rules := [{ kind := .duty, who := "State", what := "provide copies of PSC 272 to FEMA", quote := "State shall provide copies of PSC 272" },
-        { kind := .duty, who := "State", what := "provide weekly program status reports", when := "weekly", quote := "State shall provide weekly program status reports" },
-        { kind := .prohibition, who := "State", what := "use administrative funds for employee regular time", quote := "shall not be used to pay regular" },
-        { kind := .permission, who := "State", what := "use administrative funds for employee overtime", quote := "may be used to pay overtime for" },
-        { kind := .duty, who := "State", what := "close out tasks and submit reports within 90 days", when := "within 90 days of end of assistance", quote := "State has primary responsibility to closeout the" },
-        { kind := .duty, who := "State", what := "provide inventory of equipment purchased and loaned", quote := "State must also provide an inventory of" },
-        { kind := .duty, who := "State", what := "recover assistance awards fraudulently obtained or misspent", quote := "State is responsible for recovering assistance awards" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "ii/i", some 47⟩, rules := [{ kind := .procedure, who := "State", what := "make expenditure adjustments as recovered and report quarterly", when := "quarterly", quote := "Adjustments to expenditures will be made as" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "ii/ii", some 48⟩, rules := [{ kind := .duty, who := "State", what := "submit list of processed recoveries on quarterly report", when := "quarterly", quote := "list of applicants from whom recoveries are" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "ii/iii", some 49⟩, rules := [{ kind := .duty, who := "State", what := "reimburse FEMA for unrecovered Federal share within 90 days", when := "within 90 day close out liquidation period", quote := "State will reimburse FEMA for the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.120», "ii/iv", some 50⟩, rules := [{ kind := .duty, who := "FEMA", what := "issue bill for collection if State fails to reimburse", when := "after 90 day close out liquidation period", quote := "bill for collection will be issued" },
-        { kind := .duty, who := "FEMA", what := "charge interest, penalties, and fees on delinquent bills", quote := "FEMA will charge interest, penalties, and" },
-        { kind := .power, who := "FEMA", what := "offset recovered funds and fees from other grants", quote := "may be offset from other FEMA disaster" },
-        { kind := .other, who := "all", what := "apply uniform audit requirements to grants", refs := [⟨UsLaw.Cfr.T2.«s200.500», "", none⟩], quote := "uniform audit requirements apply to all grants" },
-        { kind := .duty, who := "State", what := "retain records for 3 years from Financial Status Report", when := "for 3 years from date of submission", refs := [⟨UsLaw.Cfr.T2.«s200.333», "", none⟩], quote := "States are required to retain records" },
-        { kind := .duty, who := "State", what := "resolve questioned costs and return disallowed costs", quote := "State is responsible for resolving questioned costs" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50] }
-
-noncomputable def c_s206_13 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.13», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "establish standards and conduct annual program reviews", refs := [⟨UsLaw.Cfr.T44.«s206.13», "a", some 0⟩], quote := "Administrator shall establish program standards and" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.13», "b", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "direct reports, request State reports, and conduct investigations", refs := [⟨UsLaw.Cfr.T44.«s206.13», "b", some 1⟩], quote := "Administrator may direct Federal agencies to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s206_14 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.14», "a", some 0⟩, rules := [{ kind := .penalty, who := "person knowingly misapplying loan or cash benefit", what := "fine equal to 1.5 times misapplied amount", amt := "1.5x misapplied amount", refs := [⟨UsLaw.Cfr.T44.«s206.14», "a", some 0⟩], quote := "fined an amount equal to one" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.14», "b", some 1⟩, rules := [{ kind := .power, who := "Attorney General", what := "bring civil action for appropriate relief", refs := [⟨UsLaw.Cfr.T44.«s206.14», "b", some 1⟩], quote := "Attorney General may bring a civil" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.14», "c", some 2⟩, rules := [{ kind := .duty, who := "Office of Chief Counsel", what := "expeditiously refer criminal prosecution evidence to Attorney General", refs := [⟨UsLaw.Cfr.T44.«s206.14», "c", some 2⟩], quote := "Office of Chief Counsel shall expeditiously" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.14», "d", some 3⟩, rules := [{ kind := .penalty, who := "individual knowingly violating any order or regulation", what := "civil penalty of up to $5,500 per violation", amt := "up to $5,500", refs := [⟨UsLaw.Cfr.T44.«s206.14», "d", some 3⟩], quote := "subject to a civil penalty of" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s206_141 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.141»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.141», "", none⟩, rules := [{ kind := .effect, who := "Secretary of Labor", what := "authority to implement DUA and issue regulations delegated", quote := "authority to implement the disaster unemployment assistance" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_15 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.15», "a", some 0⟩, rules := [{ kind := .effect, who := "person intentionally causing condition requiring disaster assistance", what := "liable to United States for reasonable response costs", refs := [⟨UsLaw.Cfr.T44.«s206.15», "a", some 0⟩], quote := "liable to the United States for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.15», "b", some 1⟩, rules := [{ kind := .exemption, who := "person rendering care or assistance in disaster response", what := "not liable under this section", refs := [⟨UsLaw.Cfr.T44.«s206.15», "a", some 0⟩], quote := "person shall not be liable under" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s206_151 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.151»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.151», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "assure adequate stocks of food ready for mass feeding", scope := "any area of the United States", quote := "Administrator will assure that adequate stocks" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.151», "b", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "direct Secretary of Agriculture to purchase food commodities", quote := "Administrator may direct the Secretary of Agriculture" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s206_16 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.16», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator, Assistant Administrator, or Regional Administrator", what := "conduct audits and investigations and question necessary persons", quote := "shall conduct audits and investigations as" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.16», "b", some 1⟩, rules := [{ kind := .power, who := "designated FEMA, State, and Federal audit officials", what := "inspect books, documents, papers, and records", refs := [⟨UsLaw.Cfr.T44.«s206.16», "b", some 1⟩], quote := "may inspect any books, documents, papers," }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s206_161 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.161»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.161», "", none⟩, rules := [{ kind := .prohibition, who := "all", what := "deny replacement housing payment for disaster occupancy failure", quote := "no person otherwise eligible for any kind" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_164 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.164»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.164», "a", some 0⟩, rules := [{ kind := .permission, who := "FEMA", what := "provide legal services to low-income individuals", refs := [⟨UsLaw.Cfr.T44.«s206.164», "b", some 1⟩], quote := "Legal services, including legal advice, counseling" },
-        { kind := .definition, who := "low-income individuals", what := "disaster victims with insufficient resources for legal services", quote := "low-income individuals means those disaster victims" },
-        { kind := .power, who := "Regional Administrator", what := "make eligibility determination for legal services", quote := "Regional Administrator or his/her representative shall make" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.164», "b", some 1⟩, rules := [{ kind := .duty, who := "FEMA", what := "provide disaster legal services free to eligible individuals", quote := "Disaster legal services shall be provided free" },
-        { kind := .prohibition, who := "lawyers", what := "accept fee-generating cases under these regulations", quote := "Fee-generating cases shall not be accepted by" },
-        { kind := .definition, who := "fee-generating case", what := "case ordinarily not rejected for lack of remunerative value", quote := "fee-generating case is one which would" },
-        { kind := .power, who := "Regional Administrator", what := "determine whether case is fee-generating", quote := "after any necessary consultation with local or" },
-        { kind := .duty, who := "Regional Administrator", what := "refer fee-generating cases to private lawyers", quote := "fee-generating cases shall be referred by the" },
-        { kind := .permission, who := "lawyers", what := "take referred fee-generating cases as private lawyers", quote := "Lawyers who have rendered voluntary legal assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.164», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.164», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "accomplish disaster legal services via volunteer lawyers", quote := "Use of volunteer lawyers under the terms" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.164», "c/2", some 4⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "accomplish disaster legal services via Federal lawyers", exc := ["representing victim against US", "violating conduct standards"], quote := "Use of Federal lawyers, provided that these" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.164», "c/3", some 5⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "pay private lawyers for disaster legal services", cond := ["no other means of obtaining legal assistance"], quote := "Use of private lawyers who may be" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.164», "c/4", some 6⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "arrange other appropriate disaster legal services", quote := "Any other arrangement the Regional Administrator deems" },
-        { kind := .duty, who := "Assistant Administrator", what := "coordinate with Federal agencies and bar associations", quote := "Assistant Administrator for the Disaster Assistance Directorate" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.164», "d", some 7⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "determine amount of reimbursement due to lawyers", quote := "Regional Administrator, in consultation with State and" },
-        { kind := .power, who := "Regional Administrator", what := "pay administrative costs of lawyers providing requested services", quote := "At the Regional Administrator's discretion, administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.164», "e", some 8⟩, rules := [{ kind := .effect, who := "disaster legal services", what := "confined to securing Act benefits and disaster claims", quote := "Provision of disaster legal services is confined" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.164», "f", some 9⟩, rules := [{ kind := .duty, who := "all", what := "provide disaster legal services in accordance with subpart A", quote := "disaster legal services shall be provided in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s206_17 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.17», "", none⟩, rules := [{ kind := .effect, who := "these regulations", what := "effective for disasters or emergencies declared November 23, 1988 or later", when := "on or after November 23, 1988", refs := [⟨UsLaw.Cfr.T44.«s206.17», "", none⟩], quote := "effective for all major disasters or" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_171 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.171»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "a", some 0⟩, rules := [{ kind := .purpose, who := "FEMA", what := "implement section 416 of the Stafford Act", quote := "This section establishes the policy" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Assistant Administrator", what := "head of Disaster Assistance Directorate and final appeal authority", refs := [⟨UsLaw.Cfr.T44.«s206.171», "b/1", some 2⟩], quote := "Assistant Administrator means the head of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Crisis", what := "life situation resulting from major disaster affecting emotional mental equilibrium", refs := [⟨UsLaw.Cfr.T44.«s206.171», "b/2", some 3⟩], quote := "Crisis means any life situation resulting" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Crisis counseling", what := "application of treatment procedures designed to ameliorate crises", refs := [⟨UsLaw.Cfr.T44.«s206.171», "b/3", some 4⟩], quote := "Crisis counseling means the application of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "b/4", some 5⟩, rules := [{ kind := .definition, who := "Federal Coordinating Officer (FCO)", what := "person appointed to coordinate Federal assistance", refs := [⟨UsLaw.Cfr.T44.«s206.171», "b/4", some 5⟩], quote := "Federal Coordinating Officer (FCO) means" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "b/5", some 6⟩, rules := [{ kind := .definition, who := "Grantee", what := "State or local or private mental health organization designated", refs := [⟨UsLaw.Cfr.T44.«s206.171», "b/5", some 6⟩], quote := "Grantee means the State mental health" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "b/6", some 7⟩, rules := [{ kind := .definition, who := "Immediate services", what := "screening or diagnostic techniques applied immediately after disaster", refs := [⟨UsLaw.Cfr.T44.«s206.171», "b/6", some 7⟩], quote := "Immediate services means those screening" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "b/7", some 8⟩, rules := [{ kind := .definition, who := "Major disaster", what := "natural catastrophe or fire flood explosion causing severe damage", refs := [⟨UsLaw.Cfr.T44.«s206.171», "b/7", some 8⟩], quote := "Major disaster means any natural catastrophe" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "b/8", some 9⟩, rules := [{ kind := .definition, who := "Project Officer", what := "person assigned by Secretary DHHS to monitor program", refs := [⟨UsLaw.Cfr.T44.«s206.171», "b/8", some 9⟩], quote := "Project Officer means the person assigned" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "b/9", some 10⟩, rules := [{ kind := .definition, who := "Regional Administrator", what := "director of FEMA regional office or Disaster Recovery Manager", refs := [⟨UsLaw.Cfr.T44.«s206.171», "b/9", some 10⟩], quote := "Regional Administrator means the director of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "b/10", some 11⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of DHHS or delegate", refs := [⟨UsLaw.Cfr.T44.«s206.171», "b/10", some 11⟩], quote := "Secretary means the Secretary of DHHS" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "b/11", some 12⟩, rules := [{ kind := .definition, who := "State Coordinating Officer (SCO)", what := "person appointed by Governor to cooperate with FCO", refs := [⟨UsLaw.Cfr.T44.«s206.171», "b/11", some 12⟩], quote := "State Coordinating Officer (SCO) means" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "c/1", some 14⟩, rules := [{ kind := .purpose, who := "FEMA", what := "provide short-term crisis counseling services at no cost", quote := "It is agency policy to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "c/2", some 15⟩, rules := [{ kind := .duty, who := "Regional Administrator and Assistant Administrator", what := "coordinate with the Secretary", quote := "shall coordinate with the Secretary." }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "c/3", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "coordinate with Assistant Administrator for Disaster Assistance Directorate", quote := "will coordinate with the Assistant Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "d", some 17⟩, rules := [{ kind := .procedure, who := "Governor", what := "initiate assessment of crisis counseling need", when := "within 10 days of declaration", refs := [⟨UsLaw.Cfr.T44.«s206.171», "d", some 17⟩, ⟨UsLaw.Cfr.T44.«s206.171», "f/2/ii", some 27⟩, ⟨UsLaw.Cfr.T44.«s206.171», "f/2/iii", some 28⟩, ⟨UsLaw.Cfr.T44.«s206.171», "g/2/iii", some 53⟩, ⟨UsLaw.Cfr.T44.«s206.171», "g/2/iv", some 54⟩], quote := "must initiate an assessment of the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "e", some 18⟩, rules := [{ kind := .permission, who := "Governor", what := "identify public or private mental health agency or request identification", cond := ["State cannot carry out crisis counseling program"], quote := "he/she may identify a public or" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f", some 19⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "provide immediate services funds to State", cond := ["immediate mental health services required", "State resources are insufficient"], refs := [⟨UsLaw.Cfr.T44.«s206.171», "g", some 44⟩], quote := "may provide funds to the State" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/1", some 20⟩, rules := [{ kind := .procedure, who := "State", what := "submit application to Regional Administrator", when := "no later than 14 days following declaration", quote := "must be submitted to the Regional" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/1/i", some 21⟩, rules := [{ kind := .duty, who := "Governor", what := "certify requirements are beyond State and local capabilities", refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/1", some 20⟩], quote := "requirements are beyond the State and" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/1/ii", some 22⟩, rules := [{ kind := .duty, who := "Governor", what := "certify program will be implemented per approved plan", refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/1", some 20⟩], quote := "will be implemented according to the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/1/iii", some 23⟩, rules := [{ kind := .duty, who := "Governor", what := "certify coordination with and reports to Regional Administrator", refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/1", some 20⟩], quote := "maintain close coordination with and provide" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/1/iv", some 24⟩, rules := [{ kind := .duty, who := "Governor", what := "certify inclusion of mental health disaster planning in State plan", refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/1", some 20⟩], quote := "include mental health disaster planning in" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/2", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/2/i", some 26⟩, rules := [{ kind := .duty, who := "State", what := "include geographical areas within designated disaster area in application", refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/2", some 25⟩], quote := "geographical areas within the designated disaster" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/2/ii", some 27⟩, rules := [{ kind := .duty, who := "State", what := "include estimate of disaster victims requiring assistance", refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/2", some 25⟩], quote := "estimate of the number of disaster" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/2/iii", some 28⟩, rules := [{ kind := .duty, who := "State", what := "include description of State local resources and capabilities", refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/2", some 25⟩], quote := "description of the State and local" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/2/iv", some 29⟩, rules := [{ kind := .duty, who := "State", what := "include description of response activities to date", refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/2", some 25⟩], quote := "description of response activities from the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/2/v", some 30⟩, rules := [{ kind := .duty, who := "State", what := "include plan of services to meet identified needs", refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/2", some 25⟩], quote := "plan of services to be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/2/vi", some 31⟩, rules := [{ kind := .duty, who := "State", what := "include detailed budget separating proposed services and pre-application reimbursement", refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/2", some 25⟩], quote := "detailed budget, showing the cost of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/3", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/3/i", some 33⟩, rules := [{ kind := .duty, who := "State", what := "submit mid-program report as part of regular application", cond := ["regular program grant application is prepared and submitted"], refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/3", some 32⟩], quote := "mid-program report only when a regular" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/3/ii", some 34⟩, rules := [{ kind := .duty, who := "State", what := "submit final program report financial status report and voucher", when := "90 days after funding ends", refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/3", some 32⟩], quote := "final program report, a financial status" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/4", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/4/i", some 36⟩, rules := [{ kind := .duty, who := "FEMA", what := "terminate immediate services funding within 60 days following declaration", exc := ["regular program grant application has been submitted"], refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/4", some 35⟩], quote := "Shall not exceed 60 days following" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/4/ii", some 37⟩, rules := [{ kind := .permission, who := "FEMA", what := "continue immediate services funding for up to 30 additional days", cond := ["regular program grant application has been submitted"], refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/4", some 35⟩], quote := "continue for up to 30 additional" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/4/iii", some 38⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "extend immediate services funding upon State's written request", refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/4", some 35⟩], quote := "extended by the Regional Administrator, upon" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/4/iv", some 39⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "reimburse State for documented eligible pre-declaration expenses", refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/4", some 35⟩], quote := "reimburse the State for documented, eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/4/v", some 40⟩, rules := [{ kind := .duty, who := "grantee", what := "expend immediate services funds solely for specified purposes", quote := "expended solely for the purposes specified" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/5", some 41⟩, rules := [{ kind := .procedure, who := "State", what := "submit first appeal early enough for final appeal within 60 days", cond := ["State submits appeals at both levels"], quote := "first appeal must be submitted early" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/5/i", some 42⟩, rules := [{ kind := .right, who := "State", what := "appeal Regional Administrator decision within 60 days", when := "within 60 days of notification", refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/5", some 41⟩], quote := "State may appeal the Regional Administrator's" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "f/5/ii", some 43⟩, rules := [{ kind := .right, who := "State", what := "appeal Regional Administrator decision to Assistant Administrator", when := "within 60 days of notification", refs := [⟨UsLaw.Cfr.T44.«s206.171», "f/5", some 41⟩], quote := "State may further appeal the Regional" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/1", some 45⟩, rules := [{ kind := .procedure, who := "Governor", what := "submit application to Assistant Administrator and Secretary", when := "no later than 60 days following declaration", quote := "must be submitted by the Governor" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/1/i", some 46⟩, rules := [{ kind := .duty, who := "Governor", what := "certify requirements are beyond State and local capabilities", refs := [⟨UsLaw.Cfr.T44.«s206.171», "g/1", some 45⟩], quote := "That the requirements are beyond the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/1/ii", some 47⟩, rules := [{ kind := .duty, who := "Governor", what := "certify program will be implemented per approved plan", refs := [⟨UsLaw.Cfr.T44.«s206.171», "g/1", some 45⟩], quote := "will be implemented according to the plan" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/1/iii", some 48⟩, rules := [{ kind := .duty, who := "Governor", what := "certify coordination with and reporting to FEMA and Secretary", refs := [⟨UsLaw.Cfr.T44.«s206.171», "g/1", some 45⟩], quote := "maintain close coordination with and provide" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/1/iv", some 49⟩, rules := [{ kind := .duty, who := "Governor", what := "certify inclusion of mental health disaster planning in plan", refs := [⟨UsLaw.Cfr.T44.«s206.171», "g/1", some 45⟩], quote := "include mental health disaster planning in the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/2", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/2/i", some 51⟩, rules := [{ kind := .duty, who := "State", what := "include Standard Form 424 in regular application", refs := [⟨UsLaw.Cfr.T44.«s206.171», "g/2", some 50⟩], quote := "Standard Form 424, Application for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/2/ii", some 52⟩, rules := [{ kind := .duty, who := "State", what := "include geographical areas for services in regular application", refs := [⟨UsLaw.Cfr.T44.«s206.171», "g/2", some 50⟩], quote := "geographical areas within the designated disaster" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/2/iii", some 53⟩, rules := [{ kind := .duty, who := "State", what := "include estimate and documentation of victims needing assistance", refs := [⟨UsLaw.Cfr.T44.«s206.171», "g/2", some 50⟩], quote := "estimate of the number of disaster" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/2/iv", some 54⟩, rules := [{ kind := .duty, who := "State", what := "include description of State and local resources and capabilities", refs := [⟨UsLaw.Cfr.T44.«s206.171», "g/2", some 50⟩], quote := "description of the State and local resources" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/2/v", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/2/v/A", some 56⟩, rules := [{ kind := .duty, who := "State", what := "describe manner program addresses affected population needs", refs := [⟨UsLaw.Cfr.T44.«s206.171», "g/2/v", some 55⟩], quote := "manner in which the program will" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/2/v/B", some 57⟩, rules := [{ kind := .duty, who := "State", what := "describe organizational structure and designate program administrator", refs := [⟨UsLaw.Cfr.T44.«s206.171», "g/2/v", some 55⟩], quote := "organizational structure of the program, including" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/2/v/C", some 58⟩, rules := [{ kind := .duty, who := "State", what := "describe training program for project staff", refs := [⟨UsLaw.Cfr.T44.«s206.171», "g/2/v", some 55⟩], quote := "training program for project staff, indicating" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/2/v/D", some 59⟩, rules := [{ kind := .duty, who := "State", what := "describe facilities and office space plans", refs := [⟨UsLaw.Cfr.T44.«s206.171», "g/2/v", some 55⟩], quote := "facilities to be utilized, including plans" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/2/v/E", some 60⟩, rules := [{ kind := .duty, who := "State", what := "provide detailed budget and estimate required Federal contribution", refs := [⟨UsLaw.Cfr.T44.«s206.171», "g/2/v", some 55⟩], quote := "detailed budget, including identification of the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/3", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/3/i", some 62⟩, rules := [{ kind := .duty, who := "State", what := "submit quarterly progress reports", when := "due 30 days after reporting period", refs := [⟨UsLaw.Cfr.T2.«s200.328», "", none⟩], quote := "Quarterly progress reports, as required by" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/3/ii", some 63⟩, rules := [{ kind := .duty, who := "State", what := "submit final program report", when := "within 90 days after program end", refs := [⟨UsLaw.Cfr.T2.«s200.328», "", none⟩], quote := "final program report, to be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/3/iii", some 64⟩, rules := [{ kind := .duty, who := "State", what := "submit accounting of funds with final program report", refs := [⟨UsLaw.Cfr.T2.«s200.327», "", none⟩], quote := "accounting of funds, in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/3/iv", some 65⟩, rules := [{ kind := .duty, who := "State", what := "submit additional reports required by Regional Administrator Secretary or SCO", refs := [⟨UsLaw.Cfr.T44.«s206.171», "g/3", some 61⟩], quote := "Such additional reports as the Regional" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/4", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/4/i", some 67⟩, rules := [{ kind := .duty, who := "FEMA", what := "limit regular program funding to 9 months unless extended", quote := "Shall not exceed 9 months from" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/4/ii", some 68⟩, rules := [{ kind := .duty, who := "FEMA", what := "consider Secretary's estimate in setting regular program grant amount", quote := "will take into consideration the Secretary's" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/4/iii", some 69⟩, rules := [{ kind := .duty, who := "grantee", what := "expend regular program funds solely for specified purposes", quote := "expended solely for the purposes specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "g/5", some 70⟩, rules := [{ kind := .right, who := "State", what := "appeal Assistant Administrator decision in writing", when := "within 60 days of notification", quote := "State may appeal the Assistant Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "h/1", some 72⟩, rules := [{ kind := .right, who := "individual", what := "be eligible for crisis counseling services", cond := ["resident of or located in disaster area"], refs := [⟨UsLaw.Cfr.T44.«s206.171», "h/1/i", some 73⟩, ⟨UsLaw.Cfr.T44.«s206.171», "h/1/ii", some 74⟩], quote := "individual may be eligible for crisis" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "h/1/i", some 73⟩, rules := [{ kind := .effect, who := "individual", what := "meets crisis counseling condition due to disaster mental health problem", refs := [⟨UsLaw.Cfr.T44.«s206.171», "h/1", some 72⟩], quote := "mental health problem which was caused" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "h/1/ii", some 74⟩, rules := [{ kind := .effect, who := "individual", what := "meets crisis counseling condition by benefiting from preventive care techniques", refs := [⟨UsLaw.Cfr.T44.«s206.171», "h/1", some 72⟩], quote := "benefit from preventive care techniques." }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "h/2", some 75⟩, rules := [{ kind := .right, who := "project staff", what := "be eligible for specific instruction for crisis counseling", quote := "staff or consultants to the project" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "ii", some 76⟩, rules := [{ kind := .right, who := "disaster workers", what := "be eligible for general instruction", quote := "All Federal, State, and local disaster" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "ii/i/1", some 78⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "handle immediate services application reviews, advances, and determinations", refs := [⟨UsLaw.Cfr.T44.«s206.171», "ii/i/1", some 78⟩], quote := "Regional Administrator shall: (i) In the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "ii/ii", some 79⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "handle regular program grant application reviews and recommendations", refs := [⟨UsLaw.Cfr.T44.«s206.171», "ii/ii/A", some 80⟩, ⟨UsLaw.Cfr.T44.«s206.171», "ii/ii/B", some 81⟩, ⟨UsLaw.Cfr.T44.«s206.171», "ii/ii/C", some 82⟩, ⟨UsLaw.Cfr.T44.«s206.171», "ii/ii/D", some 83⟩, ⟨UsLaw.Cfr.T44.«s206.171», "ii/ii/E", some 84⟩], quote := "In the case of a regular" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "ii/ii/A", some 80⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "ii/ii/B", some 81⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "ii/ii/C", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "ii/ii/D", some 83⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "ii/ii/E", some 84⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "ii/iii", some 85⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide grant assistance to approved applicants", refs := [⟨UsLaw.Cfr.T44.«s206.171», "ii/ii", some 79⟩], quote := "provide grant assistance to States or" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "ii/iv", some 86⟩, rules := [{ kind := .duty, who := "Secretary", what := "monitor program progress and perform oversight", refs := [⟨UsLaw.Cfr.T44.«s206.171», "ii/ii", some 79⟩], quote := "monitor the progress of the program" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "ii/v", some 87⟩, rules := [{ kind := .duty, who := "Secretary", what := "coordinate and provide program reports to FEMA administrators", refs := [⟨UsLaw.Cfr.T44.«s206.171», "ii/ii", some 79⟩], quote := "Coordinate with, and provide program reports" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "ii/vi", some 88⟩, rules := [{ kind := .power, who := "Secretary", what := "make appeal determination for regular program allowable costs and termination", refs := [⟨UsLaw.Cfr.T44.«s206.171», "ii/ii", some 79⟩], quote := "Make the appeal determination, for regular" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "ii/vii", some 89⟩, rules := [{ kind := .duty, who := "Secretary", what := "report quarterly to Regional Administrator and Assistant Administrator", refs := [⟨UsLaw.Cfr.T44.«s206.171», "ii/ii", some 79⟩], quote := "report to the Regional Administrator and" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "ii/viii", some 90⟩, rules := [{ kind := .power, who := "Secretary", what := "require progress and other reports from grantee", refs := [⟨UsLaw.Cfr.T44.«s206.171», "ii/ii", some 79⟩], quote := "Require progress reports and other reports" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.171», "ii/ix", some 91⟩, rules := [{ kind := .duty, who := "Secretary", what := "account for Federal funds and return excess funds within 120 days", when := "within 120 days of completion", refs := [⟨UsLaw.Cfr.T44.«s206.171», "ii/ii", some 79⟩], quote := "Submit to the Assistant Administrator for" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 72, some 73, some 74, some 75, some 76, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91] }
-
-noncomputable def c_s206_181 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.181»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "a", some 0⟩, rules := [{ kind := .purpose, who := "FEMA", what := "use Cora Brown funds for disaster assistance", quote := "FEMA sets forth procedures for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "b", some 1⟩, rules := [{ kind := .purpose, who := "Cora Brown Fund", what := "meet disaster-related needs unmet by other programs", quote := "Money from the Cora Brown Fund" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "Cora Brown Fund", what := "provide home repair and rebuilding assistance", quote := "Disaster-related home repair and rebuilding" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "Cora Brown Fund", what := "provide assistance for disaster-related unmet needs", quote := "Disaster-related unmet needs of families" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "Cora Brown Fund", what := "provide services alleviating suffering of disaster victims", quote := "Other services which alleviate human" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "c/1", some 6⟩, rules := [{ kind := .effect, who := "Cora Brown Fund", what := "available only upon presidential declaration and designation", quote := "Cora Brown Fund is available only" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "c/2", some 7⟩, rules := [{ kind := .effect, who := "disaster victim", what := "receive no more than $2,000 per disaster", exc := ["Assistant Administrator determines larger amount appropriate"], amt := "$2,000", quote := "normally will receive no more than" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "c/3", some 8⟩, rules := [{ kind := .prohibition, who := "Cora Brown Fund", what := "not be used inconsistently with federal programs", quote := "fund may not be used in" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "c/4", some 9⟩, rules := [{ kind := .permission, who := "FEMA", what := "provide funds jointly to victim and agency", quote := "may be provided by FEMA jointly" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "c/5", some 10⟩, rules := [{ kind := .prohibition, who := "Cora Brown Fund", what := "not duplicate assistance eligible from other sources", quote := "will not duplicate assistance for which" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "c/6", some 11⟩, rules := [{ kind := .duty, who := "Cora Brown Fund awardee", what := "purchase and maintain adequate flood insurance", cond := ["award is for acquisition or construction"], refs := [⟨UsLaw.Cfr.T44.«s206.181», "c/6", some 11⟩], quote := "shall carry a requirement that any" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "c/7", some 12⟩, rules := [{ kind := .duty, who := "Cora Brown Fund administrator", what := "administer fund equitably and without discrimination", quote := "fund shall be administered in an" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "c/8", some 13⟩, rules := [{ kind := .permission, who := "Cora Brown Fund recipient", what := "combine awarded funds with funds from other sources", quote := "may be combined with funds from" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "d/1", some 15⟩, rules := [{ kind := .duty, who := "Assistant Administrator", what := "award funds and authorize disbursement", quote := "shall be responsible for awarding funds" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "d/2", some 16⟩, rules := [{ kind := .duty, who := "Chief Financial Officer", what := "maintain fund accountability and Treasury liaison", refs := [⟨UsLaw.Cfr.T44.«s206.181», "d/2", some 16⟩], quote := "Chief Financial Officer shall be responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "d/3", some 17⟩, rules := [{ kind := .procedure, who := "Regional Administrator and Assistant Administrator", what := "request, determine, notify, and disburse victim awards", refs := [⟨UsLaw.Cfr.T44.«s206.181», "d/3", some 17⟩], quote := "Regional Administrator may submit requests to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "d/4", some 18⟩, rules := [{ kind := .procedure, who := "Regional Administrator and Assistant Administrator", what := "recommend, determine, disburse, and notify group awards", refs := [⟨UsLaw.Cfr.T44.«s206.181», "d/4", some 18⟩], quote := "Regional Administrator shall submit his/her recommendation" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "d/5", some 19⟩, rules := [{ kind := .duty, who := "Chief Financial Officer", what := "process checks, keep records, and report quarterly", quote := "Chief Financial Officer shall process requests" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.181», "e", some 20⟩, rules := [{ kind := .power, who := "DHS Inspector General", what := "audit use of Cora Brown Fund account", quote := "Inspector General of DHS may audit" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s206_191 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.191»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "a", some 0⟩, rules := [{ kind := .purpose, who := "§ 206.191", what := "establish policies implementing 42 U.S.C. 5155", refs := [⟨UsLaw.Usc.T42.«s5155», "", none⟩], quote := "This section establishes the policies for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "cooperate and establish policies preventing duplicate benefits", quote := "Federal agencies providing disaster assistance under" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "b/2", some 3⟩, rules := [{ kind := .effect, who := "major disaster and emergency assistance", what := "not considered income or resource for benefit programs", quote := "is not considered as income or" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "c/1", some 5⟩, rules := [{ kind := .purpose, who := "FEMA", what := "prevent duplication between programs and other benefits", quote := "To prevent duplication of benefits between" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "c/2", some 6⟩, rules := [{ kind := .purpose, who := "FEMA", what := "examine duplication debt to justify recovery actions", quote := "To examine a debt resulting from" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "c/3", some 7⟩, rules := [{ kind := .purpose, who := "FEMA", what := "assure uniformity in preventing duplication of benefits", quote := "To assure uniformity in preventing duplication" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "c/4", some 8⟩, rules := [{ kind := .purpose, who := "FEMA", what := "coordinate agencies to understand duplication policies", quote := "To coordinate the effort of agencies" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/1/i", some 11⟩, rules := [{ kind := .definition, who := "Duplication", what := "assistance provided by another agency later duplicated", quote := "Duplication occurs when an agency has" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/1/ii", some 12⟩, rules := [{ kind := .duty, who := "disrupting agency", what := "rectify duplication when delivery sequence disrupted", quote := "disrupting agency is responsible for rectifying" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/2/i", some 14⟩, rules := [{ kind := .effect, who := "delivery sequence first tier", what := "deliver volunteer emergency assistance and insurance first", quote := "Volunteer agencies' emergency assistance (except expendable" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/2/ii", some 15⟩, rules := [{ kind := .effect, who := "delivery sequence second tier", what := "deliver housing assistance pursuant to 42 U.S.C. 5174", refs := [⟨UsLaw.Usc.T42.«s5174», "", none⟩], quote := "Housing assistance pursuant to the Stafford" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/2/iii", some 16⟩, rules := [{ kind := .effect, who := "delivery sequence third tier", what := "deliver Other Needs assistance pursuant to 5174", refs := [⟨UsLaw.Usc.T42.«s5174», "", none⟩], quote := "Other Needs assistance, pursuant to the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/2/iv", some 17⟩, rules := [{ kind := .effect, who := "delivery sequence fourth tier", what := "deliver SBA and USDA disaster loans", quote := "Small Business Administration and Department of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/2/v", some 18⟩, rules := [{ kind := .effect, who := "delivery sequence fifth tier", what := "deliver volunteer agencies' additional assistance programs", quote := "Volunteer agencies' “additional assistance” programs" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/2/vi", some 19⟩, rules := [{ kind := .effect, who := "delivery sequence sixth tier", what := "deliver Cora Brown Fund assistance", quote := "The “Cora Brown Fund.”" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/3", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/3/i", some 21⟩, rules := [{ kind := .duty, who := "assistance agency", what := "deliver assistance without regard to later programs", quote := "Each assistance agency should, in turn," }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/3/ii", some 22⟩, rules := [{ kind := .effect, who := "delivery sequence", what := "determine order and what resources to consider", quote := "sequence itself determines what types of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/4", some 23⟩, rules := [{ kind := .permission, who := "agency", what := "offer assistance out of sequence", cond := ["timely receipt of assistance would be adversely affected"], quote := "agency may offer assistance which is" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/4/i", some 24⟩, rules := [{ kind := .duty, who := "Agency A", what := "assist Agency B in preventing duplication", cond := ["Agency A provides assistance after reopening"], refs := [⟨UsLaw.Cfr.T44.«s206.191», "d/4", some 23⟩], quote := "Assist Agency B in preventing the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "d/4/ii", some 25⟩, rules := [{ kind := .duty, who := "Agency A", what := "notify Agency B to recover assistance", cond := ["individual refused assistance from Agency A"], refs := [⟨UsLaw.Cfr.T44.«s206.191», "d/4", some 23⟩], quote := "Agency A must notify Agency B" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "e", some 26⟩, rules := [{ kind := .duty, who := "FEMA or State", what := "determine primary responsibility and timely delivery", refs := [⟨UsLaw.Cfr.T44.«s206.191», "e", some 26⟩], quote := "must determine whether assistance is the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "ii", some 27⟩, rules := [{ kind := .duty, who := "FEMA or State", what := "follow procedures for primary assistance and insurance", refs := [⟨UsLaw.Cfr.T44.«s206.191», "ii", some 27⟩], quote := "refrain from providing assistance under the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "ii/i", some 28⟩, rules := [{ kind := .duty, who := "applicant", what := "provide information concerning insurance recoveries", refs := [⟨UsLaw.Cfr.T44.«s206.191», "ii/i", some 28⟩], quote := "applicant must provide information concerning insurance" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "ii/ii", some 29⟩, rules := [{ kind := .duty, who := "FEMA or State", what := "determine whether insurance settlement covers loss", refs := [⟨UsLaw.Cfr.T44.«s206.191», "ii/ii", some 29⟩], quote := "Determine whether the applicant's insurance settlement" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.191», "ii/iii", some 30⟩, rules := [{ kind := .duty, who := "FEMA", what := "coordinate with FIA regarding flood insurance", refs := [⟨UsLaw.Cfr.T44.«s206.191», "ii/iii", some 30⟩], quote := "FEMA must coordinate with the Federal" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
-
-noncomputable def c_s206_2 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/1", some 1⟩, rules := [{ kind := .definition, who := "The Stafford Act", what := "Robert T. Stafford Disaster Relief and Emergency Assistance Act", quote := "The Robert T. Stafford Disaster Relief" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Applicant", what := "entities applying for disaster or emergency assistance", quote := "Individuals, families, States and local governments" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Concurrent, multiple major disasters", what := "major disasters occurring within 12-month period preceding disaster", when := "within 12-month period immediately preceding", refs := [⟨UsLaw.Usc.T42.«s5162», "", none⟩], quote := "major disasters which occur within a" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Contractor", what := "non-insurance entity performing contract work for government", quote := "Any individual, partnership, corporation, agency" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/6", some 6⟩, rules := [{ kind := .definition, who := "Designated area", what := "portion of State determined eligible for Federal assistance", quote := "Any emergency or major disaster-affected portion" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/7", some 7⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator, FEMA", quote := "The Administrator, FEMA" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/8", some 8⟩, rules := [{ kind := .definition, who := "Disaster Recovery Manager (DRM)", what := "person appointed to exercise Regional Administrator authority", quote := "person appointed to exercise the authority" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/9", some 9⟩, rules := [{ kind := .definition, who := "Emergency", what := "occasion needing Federal assistance to save lives or property", quote := "Any occasion or instance for which" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/10", some 10⟩, rules := [{ kind := .definition, who := "Federal agency", what := "executive branch department or establishment excluding Red Cross", quote := "Any department, independent establishment, Government" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/11", some 11⟩, rules := [{ kind := .definition, who := "Federal Coordinating Officer (FCO)", what := "person appointed by Administrator to coordinate Federal assistance", quote := "person appointed by the Administrator, or" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/12", some 12⟩, rules := [{ kind := .definition, who := "Governor", what := "chief executive of any State or Acting Governor", quote := "chief executive of any State or" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/13", some 13⟩, rules := [{ kind := .definition, who := "Governor's Authorized Representative (GAR)", what := "person empowered by Governor to execute disaster documents", quote := "person empowered by the Governor to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/14", some 14⟩, rules := [{ kind := .definition, who := "Hazard mitigation", what := "cost effective measure reducing disaster damage potential", quote := "Any cost effective measure which will" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/15", some 15⟩, rules := [{ kind := .definition, who := "Individual assistance", what := "supplementary Federal assistance provided to individuals and families", quote := "Supplementary Federal assistance provided under the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/16", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/16/i", some 17⟩, rules := [{ kind := .definition, who := "Local government", what := "county, municipality, district, council of governments, or instrumentality", quote := "A county, municipality, city, town" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/16/ii", some 18⟩, rules := [{ kind := .definition, who := "Local government", what := "Indian tribe, tribal organization, or Alaska Native village", quote := "An Indian tribe or authorized tribal" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/16/iii", some 19⟩, rules := [{ kind := .definition, who := "Local government", what := "rural community or public entity applied for by State", quote := "A rural community, unincorporated town or" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/17", some 20⟩, rules := [{ kind := .definition, who := "Major disaster", what := "natural catastrophe, fire, flood, or explosion warranting assistance", quote := "Any natural catastrophe (including any hurricane" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/18", some 21⟩, rules := [{ kind := .definition, who := "Mission assignment", what := "work order directing agency completion of specified task", quote := "Work order issued to a Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/19", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/19/i", some 23⟩, rules := [{ kind := .definition, who := "Private nonprofit organization", what := "nongovernmental entity with IRS section 501 tax exemption", refs := [⟨UsLaw.Usc.T26.«s501», "", none⟩], quote := "effective ruling letter from the U.S." }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/19/ii", some 24⟩, rules := [{ kind := .definition, who := "Private nonprofit organization", what := "entity with State evidence of nonprofit status", quote := "Satisfactory evidence from the State that" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/20", some 25⟩, rules := [{ kind := .definition, who := "Public Assistance", what := "supplementary Federal assistance to governments or certain nonprofits", quote := "Supplementary Federal assistance provided under the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/21", some 26⟩, rules := [{ kind := .definition, who := "Regional Administrator", what := "administrator of FEMA regional office or Disaster Recovery Manager", refs := [⟨UsLaw.Cfr.T44.«s206.2», "a/8", some 8⟩], quote := "administrator of a regional office of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/22", some 27⟩, rules := [{ kind := .definition, who := "State", what := "any US State, DC, PR, VI, Guam, AS, CNMI", quote := "Any State of the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/23", some 28⟩, rules := [{ kind := .definition, who := "State Coordinating Officer (SCO)", what := "person appointed by Governor to administer recovery efforts", refs := [⟨UsLaw.Cfr.T44.«s206.2», "a/11", some 11⟩], quote := "person appointed by the Governor to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/24", some 29⟩, rules := [{ kind := .definition, who := "State emergency plan", what := "State plan designated for State-level emergency response", refs := [⟨UsLaw.Usc.T42.«s5170», "", none⟩, ⟨UsLaw.Usc.T42.«s5191», "", none⟩], quote := "State plan which is designated specifically" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/25", some 30⟩, rules := [{ kind := .definition, who := "Temporary housing", what := "temporary accommodations provided by Federal Government", quote := "Temporary accommodations provided by the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/26", some 31⟩, rules := [{ kind := .definition, who := "United States", what := "50 States, DC, PR, VI, Guam, AS, CNMI", quote := "The 50 States, the District" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "a/27", some 32⟩, rules := [{ kind := .definition, who := "Voluntary organization", what := "tax-exempt organization providing services in disaster or emergency", quote := "Any chartered or otherwise duly recognized" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.2», "b", some 33⟩, rules := [{ kind := .effect, who := "definitions in individual subparts", what := "apply to those subparts", quote := "Definitions which apply to individual subparts" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
-
-noncomputable def c_s206_200 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.200», "a", some 0⟩, rules := [{ kind := .purpose, who := "subpart", what := "establish procedures for Public Assistance grants", quote := "This subpart establishes procedures for the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.200», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.200», "b/i", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "inform subrecipients about application status", quote := "Inform subrecipients about the status of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.200», "b/ii", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "pay full amounts due to subrecipients", when := "as soon as practicable after payment approval", quote := "Pay the full amounts due to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.200», "b/iii", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "pay State contribution consistent with State laws", quote := "Pay the State contribution consistent with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s206_201 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "a", some 0⟩, rules := [{ kind := .definition, who := "Applicant", what := "entity submitting application to recipient for assistance", quote := "Applicant means a State agency, local" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "b", some 1⟩, rules := [{ kind := .definition, who := "Emergency work", what := "work done immediately to save lives or property", quote := "Emergency work means that work which" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "c", some 2⟩, rules := [{ kind := .definition, who := "Facility", what := "building, works, system, equipment, or improved feature", quote := "Facility means any publicly or privately" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "d", some 3⟩, rules := [{ kind := .definition, who := "Grant", what := "award of financial assistance based on share", quote := "Grant means an award of financial" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "e", some 4⟩, rules := [{ kind := .definition, who := "Hazard mitigation", what := "cost effective measure reducing potential disaster damage", quote := "Hazard mitigation means any cost effective" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "f", some 5⟩, rules := [{ kind := .definition, who := "Host-State", what := "State or Tribe providing sheltering or evacuation", quote := "Host-State. A State or Indian Tribal" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "g", some 6⟩, rules := [{ kind := .definition, who := "Impact-State", what := "declared State requesting out of state shelter", refs := [⟨UsLaw.Cfr.T44.«s206.208», "", none⟩], quote := "Impact-State. The State for which the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "h", some 7⟩, rules := [{ kind := .definition, who := "Indian Tribal government", what := "federally recognized governing body of Indian Tribe", refs := [⟨UsLaw.Usc.T25.«s479a», "", none⟩], quote := "Indian Tribal government means any federally" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "i", some 8⟩, rules := [{ kind := .definition, who := "Permanent work", what := "restorative work restoring eligible facility to design", quote := "Permanent work means that restorative work" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "j", some 9⟩, rules := [{ kind := .definition, who := "Predisaster design", what := "size or capacity as originally or modified designed", quote := "Predisaster design means the size or" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "k", some 10⟩, rules := [{ kind := .definition, who := "project", what := "logical grouping of work from major disaster", quote := "project is a logical grouping of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "k/1", some 11⟩, rules := [{ kind := .duty, who := "FEMA", what := "approve scope of work and cost estimate", when := "before funding a project", refs := [⟨UsLaw.Cfr.T44.«s206.201», "k/1", some 11⟩], quote := "We must approve a scope of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "k/2", some 12⟩, rules := [{ kind := .permission, who := "project", what := "include eligible work at several sites", refs := [⟨UsLaw.Cfr.T44.«s206.201», "k/2", some 12⟩], quote := "project may include eligible work at" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "l", some 13⟩, rules := [{ kind := .definition, who := "Project approval", what := "process of reviewing and signing approval on worksheets", quote := "Project approval means the process in" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "m", some 14⟩, rules := [{ kind := .definition, who := "Recipient", what := "government awarded a grant accountable for funds", refs := [⟨UsLaw.Cfr.T44.«s206.202», "f", some 15⟩], quote := "Recipient means the government to which" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "n", some 15⟩, rules := [{ kind := .definition, who := "Subgrant", what := "award of financial assistance under a grant", quote := "Subgrant means an award of financial" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.201», "o", some 16⟩, rules := [{ kind := .definition, who := "Subrecipient", what := "entity to which a subgrant is awarded", quote := "Subrecipient means the government or other" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s206_202 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "process subgrants to applicants", quote := "responsible for processing subgrants to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "b/1", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "provide technical advice and assistance to subrecipients", quote := "Providing technical advice and assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "b/2", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "provide State support for project identification activities", quote := "Providing State support for project" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "b/3", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "ensure potential applicants are aware of assistance", quote := "Ensuring that all potential applicants" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "b/4", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "submit documents necessary for grant award", quote := "Submitting documents necessary for the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "c", some 6⟩, rules := [{ kind := .duty, who := "recipient", what := "send completed Request to Regional Administrator", when := "within 30 days after area designation", quote := "must send a completed Request" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "d/1", some 8⟩, rules := [{ kind := .duty, who := "applicant's authorized local representative", what := "represent applicant and ensure work and costs submitted", quote := "responsible for representing the applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "d/1/i", some 9⟩, rules := [{ kind := .duty, who := "FEMA or applicant", what := "prepare Project Worksheet for each project", quote := "prepare a Project Worksheet (FEMA" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "d/1/ii", some 10⟩, rules := [{ kind := .procedure, who := "applicant", what := "identify and report damage to FEMA", when := "within 60 days following first substantive meeting", quote := "have 60 days following its" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "d/2", some 11⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "approve Project Worksheet", cond := ["estimated work cost less than adjusted $3,000"], amt := "$3,000", quote := "will not approve a Project" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "e/1", some 13⟩, rules := [{ kind := .duty, who := "recipient", what := "complete and send SF 424 and 424D", when := "before funds obligated to State", quote := "must complete and send to" },
-        { kind := .duty, who := "Regional Administrator", what := "obligate funds based on approved Project Worksheets", when := "after SF 424 and 424D received", quote := "will obligate funds to the" },
-        { kind := .duty, who := "recipient", what := "approve subgrants based on approved Project Worksheets", when := "after funds obligated", quote := "will then approve subgrants based" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "e/2", some 14⟩, rules := [{ kind := .duty, who := "FEMA", what := "obligate Federal funds", when := "within 45 days after submission", quote := "have 45 days to obligate" },
-        { kind := .duty, who := "FEMA", what := "explain delay to recipient", cond := ["delay beyond 45 days occurs"], quote := "will explain the delay to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "f", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "f/1", some 16⟩, rules := [{ kind := .right, who := "host-State", what := "receive grant for sheltering or evacuation support", cond := ["impact-State requests direct Federal assistance", "host-State meets agreement and filing requirements"], refs := [⟨UsLaw.Cfr.T44.«s206.208», "", none⟩, ⟨UsLaw.Cfr.T44.«s206.207», "", none⟩], quote := "grant to a host-State for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.202», "ii", some 17⟩, rules := [{ kind := .effect, who := "straight-time salaries and benefits", what := "eligible for reimbursement", scope := "host-State permanently employed personnel performing support", quote := "straight-time salaries and benefits of a" },
-        { kind := .power, who := "Regional Administrator", what := "extend paragraphs (c) and (d) time limitations", cond := ["recipient justifies and requests in writing"], refs := [⟨UsLaw.Cfr.T44.«s206.202», "c", some 6⟩, ⟨UsLaw.Cfr.T44.«s206.202», "d/1", some 8⟩], quote := "may extend the time limitations" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s206_203 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.203», "a", some 0⟩, rules := [{ kind := .purpose, who := "FEMA", what := "describe types and extent of Federal funding", quote := "describes the types and extent" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.203», "b", some 1⟩, rules := [{ kind := .effect, who := "all projects", what := "subject to FEMA-State Agreement and Stafford Act cost-sharing", quote := "subject to the cost sharing" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.203», "c", some 2⟩, rules := [{ kind := .effect, who := "Federal funding", what := "equal Federal share of actual eligible costs", cond := ["approved estimate of costs is $1,000,000 or greater"], amt := "$1,000,000", quote := "shall equal the Federal share of the actual" },
-        { kind := .effect, who := "Federal funding", what := "equal Federal share of approved estimate", cond := ["approved estimate of costs is under $1,000,000"], amt := "$1,000,000", refs := [⟨UsLaw.Cfr.T44.«s206.203», "c", some 2⟩], quote := "shall equal the Federal share of the approved" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.203», "d", some 3⟩, rules := [{ kind := .duty, who := "subrecipient", what := "obtain recipient approval for improved project", cond := ["subrecipient desires to make facility improvements"], quote := "recipient's approval must be obtained" },
-        { kind := .effect, who := "Federal funding", what := "limited to Federal share of approved estimate", scope := "improved projects", quote := "limited to the Federal share" },
-        { kind := .permission, who := "recipient", what := "request Regional Administrator approve alternate project", cond := ["public welfare not best served by restoring facility"], quote := "may request that the Regional" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.203», "d/i", some 4⟩, rules := [{ kind := .effect, who := "alternate project option", what := "available only on permanent restorative work", quote := "option may be taken only" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.203», "d/ii", some 5⟩, rules := [{ kind := .effect, who := "Federal funding", what := "90 percent of Federal share of Federal estimate", amt := "90%", scope := "alternate projects for damaged public facilities", quote := "will be 90 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.203», "d/iii", some 6⟩, rules := [{ kind := .effect, who := "Federal funding", what := "75 percent of Federal share of Federal estimate", amt := "75%", scope := "alternate projects for private nonprofit facilities", quote := "will be 75 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.203», "d/iv", some 7⟩, rules := [{ kind := .permission, who := "recipient or subrecipient", what := "use alternate project funds for public facilities or mitigation", quote := "may be used to repair" },
-        { kind := .prohibition, who := "recipient or subrecipient", what := "use alternate project funds for non-Federal share or operations", quote := "may not be used to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.203», "d/v", some 8⟩, rules := [{ kind := .duty, who := "recipient", what := "submit project description, schedule, cost, and assurances", when := "prior to start of construction", quote := "shall submit for approval by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s206_204 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.204»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.204», "a", some 0⟩, rules := [{ kind := .purpose, who := "FEMA", what := "describe policies and procedures during work performance", quote := "describes the policies and procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.204», "b", some 1⟩, rules := [{ kind := .procedure, who := "FEMA", what := "make advances in accordance with 2 CFR 200.305", refs := [⟨UsLaw.Cfr.T2.«s200.305», "", none⟩], quote := "Advances of funds will be" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.204», "c", some 2⟩, rules := [{ kind := .procedure, who := "subrecipient", what := "complete debris clearance and emergency work within 6 months", when := "6 months from declaration date", amt := "6 months", quote := "Debris clearance 6" },
-        { kind := .procedure, who := "subrecipient", what := "complete permanent work within 18 months", when := "18 months from declaration date", amt := "18 months", quote := "Permanent work 18" },
-        { kind := .power, who := "recipient", what := "impose lesser completion deadlines", quote := "may impose lesser deadlines for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.204», "ii", some 3⟩, rules := [{ kind := .power, who := "recipient", what := "extend completion deadlines", cond := ["extenuating circumstances beyond subrecipient control"], amt := "6 months emergency, 30 months permanent", refs := [⟨UsLaw.Cfr.T44.«s206.204», "c", some 2⟩], quote := "may extend the deadlines under" },
-        { kind := .duty, who := "recipient", what := "submit extension requests beyond recipient authority to Administrator", quote := "shall be submitted by the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.204», "ii/1", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "include previous extension dates and provisions in request", quote := "dates and provisions of all" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.204», "ii/2", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "include detailed justification and projected completion date", quote := "detailed justification for the delay" },
-        { kind := .duty, who := "Regional Administrator", what := "review extension request and determine", quote := "shall review the request and" },
-        { kind := .duty, who := "Regional Administrator", what := "notify recipient of determination in writing", quote := "shall be notified of the" },
-        { kind := .effect, who := "project reimbursement", what := "limited to costs incurred up to latest approved date", cond := ["time extension request is denied"], quote := "incurred only up to the" },
-        { kind := .effect, who := "Federal funding", what := "none provided", cond := ["project is not completed"], quote := "no Federal funding will be" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.204», "ii/2/i", some 6⟩, rules := [{ kind := .duty, who := "subrecipient", what := "evaluate cost overrun and submit request", cond := ["overrun justified"], quote := "" },
-        { kind := .duty, who := "recipient", what := "include written recommendation when forwarding overrun request", quote := "" },
-        { kind := .duty, who := "Regional Administrator", what := "notify recipient in writing of overrun determination", quote := "" },
-        { kind := .permission, who := "subrecipient", what := "submit appeal for significant small project overrun", when := "within 60 days following completion", refs := [⟨UsLaw.Cfr.T44.«s206.206», "", none⟩], quote := "" },
-        { kind := .duty, who := "recipient", what := "submit progress reports to Regional Administrator quarterly", when := "quarterly", quote := "submitted by the recipient to" },
-        { kind := .duty, who := "Regional Administrator and recipient", what := "negotiate date for submission of first report", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.204», "ii/2/ii", some 7⟩, rules := [{ kind := .definition, who := "cost overrun category", what := "change in the scope of eligible work", quote := "Change in the scope of eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.204», "ii/2/iii", some 8⟩, rules := [{ kind := .duty, who := "subrecipient", what := "evaluate cost overrun and submit request for additional funding when justified", quote := "subrecipient must evaluate each cost overrun" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s206_205 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.205», "a", some 0⟩, rules := [{ kind := .duty, who := "FEMA", what := "make final payment to recipient", when := "upon approval of Project Worksheet", scope := "small projects", quote := "Final payment of the Federal" },
-        { kind := .duty, who := "recipient", what := "make payment to subrecipient", when := "as soon as practicable after approval", scope := "small projects", quote := "will make payment of the" },
-        { kind := .duty, who := "recipient", what := "certify project completion and State contribution payment", when := "before closeout of disaster contract", scope := "small projects", quote := "recipient must certify that all" },
-        { kind := .prohibition, who := "FEMA", what := "reduce Federal payment for unspent funds", scope := "small projects completed", quote := "shall not be reduced if" },
-        { kind := .effect, who := "Federal payment", what := "subject to refund", cond := ["subrecipient fails to complete project"], scope := "small projects", quote := "may require that the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.205», "b/1", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "make accounting of eligible costs to Regional Administrator", when := "as soon as practicable after completion", scope := "large projects", refs := [⟨UsLaw.Cfr.T2.«s200.305», "", none⟩], quote := "shall make an accounting to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.205», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "review accounting and approve eligible costs", scope := "large projects", quote := "shall review the accounting to" },
-        { kind := .power, who := "Regional Administrator", what := "conduct field reviews or Federal audit", cond := ["discrepancies exist"], scope := "large projects", quote := "may conduct field reviews to" },
-        { kind := .duty, who := "Regional Administrator", what := "obligate additional funds", cond := ["eligible costs exceed initial approval"], scope := "large projects", quote := "will obligate additional funds as" }] }],
-    worded := [some 0, some 2, some 3] }
-
-noncomputable def c_s206_206 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.206»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of FEMA", quote := "Administrator means the Administrator" },
-        { kind := .definition, who := "Amount in dispute", what := "difference between Public Assistance sought and amount determined eligible", quote := "Amount in dispute means the difference" },
-        { kind := .definition, who := "Applicant", what := "meaning at 44 CFR 206.201(a)", refs := [⟨UsLaw.Cfr.T44.«s206.201», "a", some 0⟩], quote := "Applicant has the same meaning" },
-        { kind := .definition, who := "Final agency determination", what := "FEMA or Regional Administrator decision meeting listed non-appeal criteria", quote := "Final agency determination means:" },
-        { kind := .definition, who := "Recipient", what := "meaning at 44 CFR 206.201(m)", refs := [⟨UsLaw.Cfr.T44.«s206.201», "m", some 14⟩], quote := "Recipient has the same meaning" },
-        { kind := .definition, who := "Regional Administrator", what := "administrator of FEMA regional office or designated representative", quote := "Regional Administrator means an administrator" },
-        { kind := .definition, who := "Rural area", what := "area under 200,000 population outside urbanized area", amt := "200000", quote := "Rural area means an area" },
-        { kind := .definition, who := "Urbanized area", what := "densely settled territory containing 50,000 or more people", amt := "50000", quote := "Urbanized area means an area" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b", some 1⟩, rules := [{ kind := .permission, who := "eligible applicant or recipient", what := "appeal determination regarding application for or provision of Public Assistance", refs := [⟨UsLaw.Cfr.T44.«s206.206», "", none⟩], quote := "may appeal any determination previously made" },
-        { kind := .permission, who := "eligible applicant", what := "request arbitration disputing assistance eligibility or repayment", quote := "may request arbitration to dispute" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit first appeal in writing electronically through recipient to Regional Administrator", quote := "applicant must make a first appeal" },
-        { kind := .duty, who := "recipient", what := "include written recommendation with applicant's electronic first appeal submission", quote := "recipient must include a written recommendation" },
-        { kind := .permission, who := "recipient", what := "make recipient-related appeals to the Regional Administrator", quote := "recipient may make recipient-related appeals" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1/i/A", some 4⟩, rules := [{ kind := .duty, who := "first appeal", what := "contain all documented justification supporting applicant or recipient's position", quote := "Contain all documented justification supporting" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1/i/B", some 5⟩, rules := [{ kind := .duty, who := "first appeal", what := "specify amount in dispute, as applicable", quote := "Specify the amount in dispute, as" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1/i/C", some 6⟩, rules := [{ kind := .duty, who := "first appeal", what := "specify provisions in law, regulation, policy allegedly violated", quote := "Specify the provisions in Federal law" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1/ii/A", some 8⟩, rules := [{ kind := .permission, who := "applicant", what := "make first appeal through recipient", when := "within 60 calendar days from determination", quote := "applicant may make a first appeal" },
-        { kind := .duty, who := "recipient", what := "forward applicant's first appeal with recommendation", when := "within 120 calendar days from determination", quote := "recipient must electronically forward to the" },
-        { kind := .duty, who := "FEMA", what := "deny first appeal", cond := ["60-day or 120-day deadline not met"], quote := "FEMA will deny the appeal." },
-        { kind := .permission, who := "recipient", what := "make recipient-related first appeal electronically to Regional Administrator", when := "within 60 calendar days from determination", quote := "recipient may make a recipient-related first" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1/ii/B", some 9⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "provide electronic notice to recipient and applicant", cond := ["additional information needed"], when := "within 90 calendar days of appeal", quote := "Regional Administrator will provide electronic notice" },
-        { kind := .procedure, who := "Regional Administrator", what := "allow recipient 30 calendar days to provide additional information", when := "within 30 calendar days", quote := "generally allow the recipient 30 calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1/ii/C", some 10⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "provide electronic notice of appeal disposition to applicant and recipient", when := "within 90 calendar days", quote := "Regional Administrator will provide electronic notice" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1/iii", some 11⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "submit appeal to independent scientific or technical group for advice", quote := "Regional Administrator may, at his or" },
-        { kind := .effect, who := "appeal review period", what := "technical review period may be in addition to allotted periods", quote := "period for this technical review may" },
-        { kind := .duty, who := "Regional Administrator", what := "provide electronic notice of disposition to recipient and applicant", when := "within 90 days of report", quote := "Regional Administrator will provide electronic notice" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1/iv/A", some 13⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "implement determination pending Regional Administrator's appeal decision", exc := ["exceptions in paragraph (b)(1)(iv)(B) apply"], refs := [⟨UsLaw.Cfr.T44.«s206.206», "b/1/iv/B", some 14⟩], quote := "FEMA will take no action to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1/iv/B", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1/iv/B/1", some 15⟩, rules := [{ kind := .permission, who := "FEMA", what := "suspend funding pending appeal decision", refs := [⟨UsLaw.Cfr.T2.«s200.339», "", none⟩], quote := "Suspend funding (see 2 CFR 200.339)" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1/iv/B/2", some 16⟩, rules := [{ kind := .permission, who := "FEMA", what := "defer or disallow other claims questioned for reasons disputed in appeal", quote := "Defer or disallow other claims questioned" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1/iv/B/3", some 17⟩, rules := [{ kind := .permission, who := "FEMA", what := "take other action to recover, withhold, or offset funds", cond := ["specifically authorized by statute or regulation"], quote := "Take other action to recover, withhold" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1/v", some 18⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "take appropriate implementing actions", cond := ["Regional Administrator grants first appeal"], quote := "Regional Administrator will take appropriate implementing" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/1/vi", some 19⟩, rules := [{ kind := .power, who := "FEMA", what := "issue separate guidance supplementing paragraph (b)(1)", refs := [⟨UsLaw.Cfr.T44.«s206.206», "b/1", some 2⟩], quote := "FEMA may issue separate guidance as" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2", some 20⟩, rules := [{ kind := .permission, who := "applicant", what := "submit second appeal in writing electronically through recipient", cond := ["Regional Administrator denies first appeal"], quote := "applicant may make a second appeal" },
-        { kind := .duty, who := "recipient", what := "include written recommendation with applicant's second appeal submission", quote := "recipient must include a written recommendation" },
-        { kind := .permission, who := "recipient", what := "make recipient-related second appeals to Assistant Administrator for Recovery Directorate", quote := "recipient may make recipient-related second" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2/i/A", some 22⟩, rules := [{ kind := .duty, who := "second appeal", what := "contain all documented justification supporting applicant or recipient's position", quote := "Contain all documented justification supporting" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2/i/B", some 23⟩, rules := [{ kind := .duty, who := "second appeal", what := "specify amount in dispute, as applicable", quote := "Specify the amount in dispute, as" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2/i/C", some 24⟩, rules := [{ kind := .duty, who := "second appeal", what := "specify provisions in law, regulation, policy allegedly violated", quote := "Specify the provisions in Federal law" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2/ii/A", some 26⟩, rules := [{ kind := .permission, who := "applicant", what := "make second appeal through recipient", cond := ["first appeal denied in whole/part"], when := "within 60 calendar days of decision", quote := "applicant may make a second appeal" },
-        { kind := .duty, who := "recipient", what := "forward applicant's second appeal with recommendation", when := "within 120 days of decision", quote := "recipient must electronically forward to the" },
-        { kind := .duty, who := "FEMA", what := "deny second appeal", cond := ["60-day or 120-day deadline not met"], quote := "FEMA will deny the appeal." },
-        { kind := .permission, who := "recipient", what := "make recipient-related second appeal electronically to Assistant Administrator", cond := ["recipient-related first appeal denied"], when := "within 60 calendar days of decision", quote := "recipient may make a recipient-related second" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2/ii/B", some 27⟩, rules := [{ kind := .duty, who := "Assistant Administrator for Recovery Directorate", what := "provide electronic notice to recipient and applicant", cond := ["additional information needed"], when := "within 90 calendar days of appeal", quote := "Assistant Administrator for the Recovery Directorate" },
-        { kind := .procedure, who := "Assistant Administrator for Recovery Directorate", what := "allow recipient 30 calendar days to provide additional information", when := "within 30 calendar days", quote := "generally allow the recipient 30 calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2/ii/C", some 28⟩, rules := [{ kind := .duty, who := "Assistant Administrator for Recovery Directorate", what := "provide electronic notice of disposition to recipient and applicant", when := "within 90 calendar days", quote := "Assistant Administrator for the Recovery Directorate" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2/iii", some 29⟩, rules := [{ kind := .permission, who := "Assistant Administrator for Recovery Directorate", what := "submit appeal to independent scientific or technical group for advice", quote := "Assistant Administrator for the Recovery Directorate" },
-        { kind := .effect, who := "appeal review period", what := "technical review period may be in addition to allotted periods", quote := "period for this technical review may" },
-        { kind := .duty, who := "Assistant Administrator for Recovery Directorate", what := "provide electronic notice of disposition to recipient and applicant", when := "within 90 days of report", quote := "Assistant Administrator for the Recovery Directorate" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2/iv/A", some 31⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "implement determination pending Assistant Administrator's appeal decision", exc := ["exceptions in paragraph (b)(2)(iv)(B) apply"], refs := [⟨UsLaw.Cfr.T44.«s206.206», "b/2/iv/B", some 32⟩], quote := "FEMA will take no action to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2/iv/B", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2/iv/B/1", some 33⟩, rules := [{ kind := .permission, who := "FEMA", what := "suspend funding pending second appeal decision", refs := [⟨UsLaw.Cfr.T2.«s200.339», "", none⟩], quote := "Suspend funding (see 2 CFR 200.339)" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2/iv/B/2", some 34⟩, rules := [{ kind := .permission, who := "FEMA", what := "defer or disallow other claims questioned for reasons disputed in appeal", quote := "Defer or disallow other claims questioned" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2/iv/B/3", some 35⟩, rules := [{ kind := .permission, who := "FEMA", what := "take other action to recover, withhold, or offset funds", cond := ["specifically authorized by statute or regulation"], quote := "Take other action to recover, withhold" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2/v", some 36⟩, rules := [{ kind := .duty, who := "Assistant Administrator for Recovery Directorate", what := "direct Regional Administrator to take implementing actions", cond := ["Assistant Administrator grants appeal"], quote := "Assistant Administrator for the Recovery Directorate" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/2/vi", some 37⟩, rules := [{ kind := .power, who := "FEMA", what := "issue separate guidance supplementing paragraph (b)(2)", refs := [⟨UsLaw.Cfr.T44.«s206.206», "b/2", some 20⟩], quote := "FEMA may issue separate guidance as" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/3", some 38⟩, rules := [{ kind := .permission, who := "applicant", what := "request arbitration from CBCA", cond := ["conditions in paragraphs (A), (B), (C) met"], refs := [⟨UsLaw.Cfr.T44.«s206.206», "b/3/A", some 39⟩, ⟨UsLaw.Cfr.T44.«s206.206», "b/3/B", some 40⟩, ⟨UsLaw.Cfr.T44.«s206.206», "b/3/C", some 41⟩], quote := "applicant may request arbitration from" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/3/A", some 39⟩, rules := [{ kind := .effect, who := "arbitration request", what := "dispute must arise from major disaster declared on/after January 1, 2016", when := "on or after January 1, 2016", quote := "disaster declared on or after January" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/3/B", some 40⟩, rules := [{ kind := .effect, who := "arbitration request", what := "amount in dispute must exceed $500,000, or $100,000 in rural area", amt := "$500,000, $100,000", quote := "amount in dispute is greater than" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "b/3/C", some 41⟩, rules := [{ kind := .effect, who := "arbitration request", what := "first appeal denied or undecided within 180 calendar days", when := "within 180 calendar days of", quote := "Regional Administrator has denied a first" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.206», "ii", some 42⟩, rules := [{ kind := .effect, who := "arbitration request", what := "request for arbitration is in lieu of a second appeal", quote := "request for arbitration is in lieu" },
-        { kind := .permission, who := "applicant", what := "initiate arbitration by submitting electronic request simultaneously to recipient, CBCA, FEMA", quote := "applicant may initiate arbitration by submitting" },
-        { kind := .duty, who := "applicant", what := "submit request for arbitration", when := "within 60 days of appeal decision", quote := "applicant must submit a request for" },
-        { kind := .duty, who := "applicant", what := "submit withdrawal of appeal before requesting arbitration", cond := ["first appeal undecided after 180 days"], quote := "applicant must first electronically submit a" },
-        { kind := .duty, who := "applicant", what := "submit arbitration request to recipient, CBCA, FEMA", when := "within 30 days of withdrawal", quote := "applicant must then submit a request" },
-        { kind := .duty, who := "arbitration request", what := "contain written statement specifying amount, documentation, disaster number, representative", quote := "request for arbitration must contain a" },
-        { kind := .duty, who := "party to arbitration", what := "pay expenses incurred by that party", quote := "Expenses for each party will be" },
-        { kind := .power, who := "FEMA", what := "issue separate guidance supplementing paragraph (b)(3)", refs := [⟨UsLaw.Cfr.T44.«s206.206», "b/3", some 38⟩], quote := "FEMA may issue separate guidance as" },
-        { kind := .effect, who := "FEMA determination", what := "final agency determination or second appeal decision is final and non-reviewable", quote := "constitutes a final decision of FEMA" },
-        { kind := .effect, who := "CBCA panel", what := "majority decision of CBCA panel constitutes binding final decision", refs := [⟨UsLaw.Cfr.T48.«s6106.613», "", none⟩], quote := "decision of the majority of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
-
-noncomputable def c_s206_207 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "a", some 0⟩, rules := [{ kind := .effect, who := "disaster assistance grants and subgrants", what := "subject to uniform administrative requirements in 2 CFR parts 200, 3002", quote := "Uniform administrative requirements which are set" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State", what := "develop Public Assistance administration plan containing minimum required items", refs := [⟨UsLaw.Cfr.T44.«s206.207», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T44.«s206.207», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T44.«s206.207», "b/1/iii", some 5⟩], quote := "State shall develop a plan for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "designate State agency responsible for program administration", quote := "designation of the State agency or" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "identify Public Assistance staffing functions, staff sources, and management responsibilities", quote := "identification of staffing functions in the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/1/iii/A", some 6⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "establish procedures for notifying potential applicants of program availability", quote := "Notifying potential applicants of the availability" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/1/iii/B", some 7⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "establish procedures for conducting briefings on procedures, eligibility, deadlines", quote := "Conducting briefings for potential applicants and" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/1/iii/C", some 8⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "establish procedures for assisting FEMA in determining applicant eligibility", quote := "Assisting FEMA in determining applicant eligibility" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/1/iii/D", some 9⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "establish procedures for participating in damage surveys with FEMA", quote := "Participating with FEMA in conducting damage" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/1/iii/E", some 10⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "establish procedures for participating in hazard mitigation and insurance requirements", quote := "Participating with FEMA in the establishment" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/1/iii/F", some 11⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "establish procedures for processing appeals, time extensions, overrun requests", quote := "Processing appeal requests, requests for time" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/1/iii/G", some 12⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "establish procedures for compliance with 2 CFR 200, 3002 and 206", quote := "Compliance with the administrative requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/1/iii/H", some 13⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "establish procedures for compliance with 2 CFR 200, 3002 audit requirements", quote := "Compliance with the audit requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/1/iii/I", some 14⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "establish procedures for processing requests for fund advances and reimbursement", quote := "Processing requests for advances of funds" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/1/iii/J", some 15⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "establish procedures for determining staffing and budgeting requirements", quote := "Determining staffing and budgeting requirements necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/1/iii/K", some 16⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "establish procedures for determining management cost pass-through funds to subrecipients", quote := "Determining the reasonable percentage or amount" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/2", some 17⟩, rules := [{ kind := .permission, who := "recipient", what := "request Regional Administrator to provide technical assistance preparing plan", quote := "recipient may request the Regional Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/3", some 18⟩, rules := [{ kind := .duty, who := "recipient", what := "maintain approved administrative plan on file with FEMA before grant approval", quote := "approved plan must be on file" },
-        { kind := .duty, who := "recipient", what := "submit revised administrative plan to Regional Administrator annually", when := "annually", quote := "recipient shall submit a revised plan" },
-        { kind := .duty, who := "Regional Administrator", what := "request recipient prepare required amendments for each declared disaster", quote := "Regional Administrator shall request the recipient" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "b/4", some 19⟩, rules := [{ kind := .duty, who := "recipient", what := "ensure approved administrative plan is incorporated into State emergency plan", quote := "recipient shall ensure that the approved" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.207», "c", some 20⟩, rules := [{ kind := .effect, who := "recipient or subrecipient", what := "nonfederal audit requirements governed by 2 CFR parts 200, 3002", quote := "requirements for nonfederal audit are contained" },
-        { kind := .power, who := "FEMA", what := "conduct Federal audit of disaster assistance grant or subgrants", quote := "FEMA may elect to conduct a" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s206_208 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.208»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.208», "a", some 0⟩, rules := [{ kind := .permission, who := "recipient", what := "request work be accomplished by Federal agency", cond := ["State/local government lacks capability for eligible emergency work/debris removal"], refs := [⟨UsLaw.Cfr.T44.«s206.203», "b", some 1⟩], quote := "recipient may request that the work" },
-        { kind := .duty, who := "FEMA", what := "reimburse other Federal agencies in accordance with subpart A", quote := "FEMA will reimburse other Federal agencies" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.208», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.208», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.208», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "State", what := "provide lands, easements, and rights-of-ways without cost to United States", quote := "Provide without cost to the United" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.208», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "State", what := "hold United States harmless and indemnify Federal Government against claims", quote := "Hold and save the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.208», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "State", what := "reimburse FEMA for nonFederal share of work cost", quote := "Provide reimbursement to FEMA for the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.208», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "State", what := "assist performing Federal agency in support and local jurisdictional matters", quote := "Assist the performing Federal agency in" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.208», "b/2", some 7⟩, rules := [{ kind := .duty, who := "recipient", what := "include statement why State and local governments cannot perform requested work", quote := "statement as to the reasons the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.208», "b/3", some 8⟩, rules := [{ kind := .duty, who := "eligible applicant", what := "provide written agreement for items in (b)(1)(i)-(ii) if State legally unable", refs := [⟨UsLaw.Cfr.T44.«s206.208», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T44.«s206.208», "b/1/ii", some 4⟩], quote := "written agreement from an eligible applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.208», "c/1", some 10⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "issue mission assignment to appropriate Federal agency upon approval", cond := ["Regional Administrator approves direct assistance request"], quote := "mission assignment will be issued to" },
-        { kind := .prohibition, who := "Federal agency", what := "exceed approved funding limit without Regional Administrator authorization", quote := "Federal agency must not exceed the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.208», "c/2", some 11⟩, rules := [{ kind := .prohibition, who := "Regional Administrator", what := "approve requested work falling within statutory authority of another agency", quote := "Regional Administrator shall not approve that" },
-        { kind := .duty, who := "Regional Administrator", what := "refer unapproved portion of work request to appropriate agency", quote := "unapproved portion of the request will" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.208», "c/3", some 12⟩, rules := [{ kind := .power, who := "FEMA", what := "reimburse host-State for eligible evacuation and sheltering support through grant", cond := ["impact-State requests assistance outside impact-State"], refs := [⟨UsLaw.Cfr.T44.«s206.202», "f/1", some 16⟩], quote := "FEMA may directly reimburse a host-State" },
-        { kind := .power, who := "FEMA", what := "award grant to host-State", cond := ["host-State capable and agrees in writing to support"], quote := "FEMA may award a grant to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.208», "d", some 13⟩, rules := [{ kind := .effect, who := "Federal agency", what := "mission assignment work completion deadline is 60 days after declaration", when := "60 days after President's declaration", quote := "time limitation for completion of work" },
-        { kind := .power, who := "Regional Administrator", what := "extend 60-day time limitation for extenuating circumstances or project requirements", quote := "Regional Administrator may extend this time" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.208», "e/1", some 15⟩, rules := [{ kind := .duty, who := "performing Federal agency", what := "ensure work completed per approved scope, costs, and time limits", quote := "performing Federal agency shall ensure that" },
-        { kind := .duty, who := "performing Federal agency", what := "keep Regional Administrator and recipient advised of work progress", quote := "performing Federal agency shall also keep" },
-        { kind := .duty, who := "performing Federal agency", what := "ensure compliance with applicable Federal, State, and local requirements", quote := "responsibility of the performing Federal agency" },
-        { kind := .duty, who := "performing Federal agency and State", what := "sign final inspection report upon direct Federal assistance termination", quote := "Final inspection reports shall be signed" },
-        { kind := .duty, who := "FEMA", what := "bill State for nonFederal share of mission assignment eligible costs", quote := "State will be billed for the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.208», "e/2", some 16⟩, rules := [{ kind := .duty, who := "recipient", what := "assist performing Federal agency in State and local jurisdictional matters", quote := "recipient shall assist the performing Federal" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 15, some 16] }
-
-noncomputable def c_s206_209 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.209»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.209», "a", some 0⟩, rules := [{ kind := .purpose, who := "FEMA", what := "establish arbitration procedures for disputed Public Assistance applications", scope := "DR-1603, DR-1604, DR-1605, DR-1606, DR-1607", refs := [⟨UsLaw.Cfr.T44.«s206.209», "", none⟩], quote := "this section establishes procedures for arbitration" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.209», "b", some 1⟩, rules := [{ kind := .permission, who := "applicant or subrecipient", what := "request arbitration of a FEMA Public Assistance determination", cond := ["total amount of project is greater than $500,000"], amt := "> $500,000", refs := [⟨UsLaw.Cfr.T44.«s206.209», "b/1", some 2⟩, ⟨UsLaw.Cfr.T44.«s206.209», "b/2", some 3⟩], quote := "may request arbitration of a determination" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.209», "b/1", some 2⟩, rules := [{ kind := .effect, who := "applicant", what := "may request arbitration if eligible under § 206.206", refs := [⟨UsLaw.Cfr.T44.«s206.206», "", none⟩], quote := "eligible to file an appeal under § 206.206" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.209», "b/2", some 3⟩, rules := [{ kind := .effect, who := "applicant", what := "may request arbitration if appeal pending on/after February 17, 2009", refs := [⟨UsLaw.Cfr.T44.«s206.206», "", none⟩], quote := "appeal pending with FEMA pursuant to § 206.206" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.209», "c", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "abide by this section and applicable guidance", cond := ["elects arbitration"], refs := [⟨UsLaw.Cfr.T44.«s206.209», "", none⟩], quote := "agrees to abide by this section" },
-        { kind := .procedure, who := "arbitration panel", what := "conduct arbitration pursuant to procedure established by panel", quote := "conducted pursuant to procedure established by the arbitration panel" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.209», "d", some 5⟩, rules := [{ kind := .effect, who := "applicant", what := "request for arbitration is in lieu of appeal under § 206.206", refs := [⟨UsLaw.Cfr.T44.«s206.206», "", none⟩], quote := "in lieu of filing or continuing an appeal" },
-        { kind := .prohibition, who := "applicant", what := "arbitrate matter with final agency action prior to February 17, 2009", refs := [⟨UsLaw.Cfr.T44.«s206.206», "", none⟩], quote := "Arbitration is not available for any matter" },
-        { kind := .prohibition, who := "applicant", what := "arbitrate determination lacking timely appeal or decided prior to February 17, 2009", refs := [⟨UsLaw.Cfr.T44.«s206.206», "", none⟩], quote := "Arbitration is not available for determinations for which" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.209», "e", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "include written statement, documentation, disaster number, and representative info", quote := "The request for arbitration must contain" },
-        { kind := .procedure, who := "applicant", what := "submit request simultaneously to recipient, Regional Administrator, and arbitration administrator", when := "within 30 days after notice or by September 30, 2009", refs := [⟨UsLaw.Cfr.T44.«s206.209», "b/1", some 2⟩], quote := "must submit its request for arbitration in writing simultaneously" },
-        { kind := .procedure, who := "applicant", what := "submit request and appeal withdrawal simultaneously by October 30, 2009", when := "by October 30, 2009", refs := [⟨UsLaw.Cfr.T44.«s206.209», "b/2", some 3⟩], quote := "make a request for arbitration in writing" },
-        { kind := .procedure, who := "recipient", what := "forward representative info and optional recommendation within 15 days", when := "within 15 calendar days of receipt", quote := "recipient must forward the name and address" },
-        { kind := .procedure, who := "FEMA", what := "submit supporting memorandum, Project Worksheet(s), and representative info", when := "within 30 calendar days of receipt", quote := "FEMA will submit a memorandum in support" },
-        { kind := .procedure, who := "applicant", what := "describe claim with sufficient detail", quote := "applicant should describe its claim with sufficient detail" },
-        { kind := .procedure, who := "submitting party", what := "serve documents on each party's representative by courier or overnight delivery", quote := "will be served on each party's authorized representative" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.209», "f", some 7⟩, rules := [{ kind := .duty, who := "arbitration administrator", what := "select arbitration panel and notify applicant, FEMA, and recipient", quote := "arbitration administrator will select the arbitration panel" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.209», "g", some 8⟩, rules := [{ kind := .duty, who := "arbitration panel", what := "hold preliminary conference by telephone within 10 business days", when := "within 10 business days of receipt", refs := [⟨UsLaw.Cfr.T44.«s206.209», "e", some 6⟩], quote := "panel will hold a preliminary conference" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.209», "h", some 9⟩, rules := [{ kind := .duty, who := "arbitration panel", what := "provide applicant and FEMA opportunity for oral presentation", quote := "panel will provide the applicant and FEMA" },
-        { kind := .procedure, who := "applicant or FEMA", what := "request oral hearing no later than preliminary conference", when := "no later than the preliminary conference", refs := [⟨UsLaw.Cfr.T44.«s206.209», "g", some 8⟩], quote := "request must be made no later than" },
-        { kind := .effect, who := "arbitration panel", what := "hold authorized in-person hearing at facility of its choosing", quote := "will be held at a hearing facility" },
-        { kind := .permission, who := "party", what := "present position through oral presentations by designated individuals", quote := "Each party may present its position" },
-        { kind := .prohibition, who := "party", what := "provide additional paper submissions at the hearing", refs := [⟨UsLaw.Cfr.T44.«s206.209», "e", some 6⟩], quote := "parties may not provide additional paper submissions" },
-        { kind := .power, who := "arbitration panel", what := "request additional written materials or seek independent expert advice", quote := "may request additional written materials from either" },
-        { kind := .procedure, who := "arbitration panel", what := "declare hearing closed when record is complete", refs := [⟨UsLaw.Cfr.T44.«s206.209», "h", some 9⟩], quote := "panel will declare the hearing closed" },
-        { kind := .procedure, who := "arbitration panel", what := "endeavor to hold hearing within 60 calendar days", when := "within 60 calendar days of preliminary conference", refs := [⟨UsLaw.Cfr.T44.«s206.209», "g", some 8⟩], quote := "will endeavor to hold the hearing within 60 calendar days" },
-        { kind := .power, who := "arbitration panel", what := "postpone hearing upon agreement or for good cause", quote := "arbitration panel may postpone a hearing" },
-        { kind := .procedure, who := "arbitration panel", what := "notify parties of rescheduled date within 10 business days", when := "within 10 business days of postponement", quote := "notify the parties of the rescheduled date" },
-        { kind := .prohibition, who := "party", what := "record hearing unless specifically requested and arranged at own expense", quote := "There will be no recording of the hearing" },
-        { kind := .permission, who := "party", what := "file additional information or memorandum after hearing", cond := ["upon panel's request or party request with consent"], quote := "A party may file with the arbitration panel" },
-        { kind := .power, who := "arbitration panel", what := "reopen hearing on panel initiative under compelling circumstances", when := "before the decision is made", quote := "hearing may be reopened on the panel's initiative" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.209», "h/i", some 10⟩, rules := [{ kind := .duty, who := "arbitration panel", what := "determine whether applicant timely filed request for arbitration", quote := "arbitration panel will determine whether the applicant timely filed" },
-        { kind := .duty, who := "arbitration panel", what := "consider all relevant written materials and oral presentations", quote := "arbitration panel will consider all relevant written materials" },
-        { kind := .power, who := "arbitration panel", what := "request additional written materials or seek expert advice", quote := "may request additional written materials from either or both parties" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.209», "j", some 11⟩, rules := [{ kind := .prohibition, who := "party", what := "engage in ex parte communications with arbitration panel member", quote := "No party and no one acting on behalf" },
-        { kind := .duty, who := "party", what := "provide summary or transcript of ex parte communication to other parties", cond := ["engaged in ex parte communication"], quote := "provide a summary or a transcript of the entire communication" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.209», "k", some 12⟩, rules := [{ kind := .procedure, who := "arbitration panel", what := "make every effort to issue written decision within 60 calendar days", when := "within 60 calendar days after hearing closed or response received", refs := [⟨UsLaw.Cfr.T44.«s206.209», "e", some 6⟩, ⟨UsLaw.Cfr.T44.«s206.209», "h", some 9⟩], quote := "panel will make every effort to issue a written decision" },
-        { kind := .duty, who := "arbitration panel", what := "issue signed written reasoned decision with factual and legal basis", quote := "decision of the panel will be in writing" },
-        { kind := .effect, who := "arbitration panel", what := "majority decision constitutes final binding decision not subject to administrative review", refs := [⟨UsLaw.Usc.T9.«s10», "", none⟩], quote := "decision of the majority of the panel shall constitute a final decision" },
-        { kind := .procedure, who := "arbitration panel", what := "deliver decision by electronic means and regular mail", quote := "Notice and delivery of the decision will be" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.209», "l", some 13⟩, rules := [{ kind := .duty, who := "FEMA", what := "pay arbitration panel fees, expert costs, and facility costs", quote := "FEMA will pay the fees associated with" },
-        { kind := .duty, who := "party", what := "pay own expenses including attorney's fees and hearing attendance costs", quote := "expenses for each party, including attorney's fees" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.209», "m", some 14⟩, rules := [{ kind := .power, who := "FEMA", what := "issue separate guidance to supplement section", refs := [⟨UsLaw.Cfr.T44.«s206.209», "", none⟩], quote := "FEMA may issue separate guidance as necessary" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s206_220 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.220», "", none⟩, rules := [{ kind := .purpose, who := "FEMA", what := "provide policies and procedures for public assistance eligibility determinations", scope := "Stafford Act sections 402, 403, 406, 407, 418, 419, 421(d), 502, 503", quote := "This subpart provides policies and procedures for determinations" },
-        { kind := .duty, who := "applicant", what := "conform public assistance to mitigation planning, environmental, and floodplain requirements", quote := "Assistance under this subpart must also conform" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_221 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.221»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "a/1", some 1⟩, rules := [{ kind := .definition, who := "educational institution", what := "elementary school defined by section 801(c) of ESEA", quote := "Any elementary school as defined by" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "a/2", some 2⟩, rules := [{ kind := .definition, who := "educational institution", what := "secondary school defined by section 801(h) of ESEA", quote := "Any secondary school as defined by" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "a/3", some 3⟩, rules := [{ kind := .definition, who := "educational institution", what := "institution of higher education defined by section 1201 of HEA", quote := "Any institution of higher education as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "b", some 4⟩, rules := [{ kind := .definition, who := "force account", what := "applicant's own labor forces and equipment", quote := "applicant's own labor forces and equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "c", some 5⟩, rules := [{ kind := .definition, who := "immediate threat", what := "threat of additional damage reasonably expected within five years", quote := "threat of additional damage or destruction" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "d", some 6⟩, rules := [{ kind := .definition, who := "improved property", what := "built, constructed, or manufactured structure, facility, or equipment", exc := ["land used for agricultural purposes"], quote := "structure, facility or item of equipment which was built" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "e/1", some 8⟩, rules := [{ kind := .definition, who := "educational facilities", what := "classrooms plus related instructional and support items excluding religious uses", refs := [⟨UsLaw.Cfr.T44.«s206.221», "a", some 0⟩], quote := "classrooms plus related supplies, equipment, machinery, and utilities" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "e/2", some 9⟩, rules := [{ kind := .definition, who := "utility", what := "buildings, structures, or systems of energy, communication, or water", quote := "buildings, structures, or systems of energy" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "e/3", some 10⟩, rules := [{ kind := .definition, who := "irrigation facility", what := "facilities providing water for essential governmental services excluding agriculture", quote := "facilities that provide water for essential services" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "e/4", some 11⟩, rules := [{ kind := .definition, who := "emergency facility", what := "buildings, structures, equipment, or systems used for emergency services", quote := "buildings, structures, equipment, or systems used to provide emergency services" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "e/5", some 12⟩, rules := [{ kind := .definition, who := "medical facility", what := "hospital, outpatient, rehabilitation, long term care, or similar facility", quote := "hospital, outpatient facility, rehabilitation facility, or facility for long term care" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "e/6", some 13⟩, rules := [{ kind := .definition, who := "custodial care facility", what := "institutional care buildings or systems for persons requiring close supervision", exc := ["day-to-day medical care required"], quote := "buildings, structures, or systems including those for essential administration" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "e/7", some 14⟩, rules := [{ kind := .definition, who := "other essential governmental service facility", what := "museums, zoos, community centers, libraries, shelters, and open public facilities", quote := "museums, zoos, community centers, libraries" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "f", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "f/1", some 16⟩, rules := [{ kind := .definition, who := "private nonprofit organization", what := "nongovernmental entity with IRS tax exemption under IRC 501(c), (d), or (e)", quote := "ruling letter from the U.S. Internal Revenue Service" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "f/2", some 17⟩, rules := [{ kind := .definition, who := "private nonprofit organization", what := "nonrevenue producing entity organized or doing business under State nonprofit law", quote := "Satisfactory evidence from the State" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "g", some 18⟩, rules := [{ kind := .definition, who := "public entity", what := "organization formed for public purpose directed and funded by political subdivisions", quote := "organization formed for a public purpose" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "h", some 19⟩, rules := [{ kind := .definition, who := "public facility", what := "State or local government owned facility, park, or public building", quote := "facilities owned by a State or local government" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "h/i", some 20⟩, rules := [{ kind := .definition, who := "standards", what := "codes, specifications or standards required for facility construction", quote := "codes, specifications or standards required for the construction" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s206_222 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.222»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.222», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.222», "a", some 0⟩, rules := [{ kind := .effect, who := "State and local governments", what := "eligible to apply for assistance under State public assistance grant", quote := "State and local governments." }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.222», "b", some 1⟩, rules := [{ kind := .effect, who := "private non-profit organizations or institutions", what := "eligible to apply if owning or operating eligible private nonprofit facility", refs := [⟨UsLaw.Cfr.T44.«s206.221», "e", some 7⟩], quote := "Private non-profit organizations or institutions which own" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.222», "c", some 2⟩, rules := [{ kind := .effect, who := "Indian tribes, tribal organizations, and Alaska Native villages", what := "eligible to apply for assistance under State public assistance grant", exc := ["Alaska Native Corporations owned by private individuals"], quote := "Indian tribes or authorized tribal organizations" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s206_223 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.223»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.223», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.223», "a/1", some 1⟩, rules := [{ kind := .effect, who := "item of work", what := "eligible if required as result of emergency or major disaster", quote := "Be required as the result of the emergency" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.223», "a/2", some 2⟩, rules := [{ kind := .effect, who := "item of work", what := "eligible if located within designated area", exc := ["sheltering and evacuation activities"], quote := "Be located within the designated area" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.223», "a/3", some 3⟩, rules := [{ kind := .effect, who := "item of work", what := "eligible if legal responsibility of an eligible applicant", refs := [⟨UsLaw.Cfr.T44.«s206.222», "", none⟩], quote := "Be the legal responsibility of an eligible applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.223», "b", some 4⟩, rules := [{ kind := .effect, who := "private nonprofit facility", what := "eligible only if owned and operated by private nonprofit organization", refs := [⟨UsLaw.Cfr.T44.«s206.221», "f", some 15⟩], quote := "owned and operated by an organization meeting the definition" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.223», "c", some 5⟩, rules := [{ kind := .effect, who := "public entity facility", what := "eligible when application is submitted through State or political subdivision", quote := "eligible for assistance when the application is submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.223», "d", some 6⟩, rules := [{ kind := .effect, who := "non-applicant-owned facility", what := "eligible if owned by PNP, providing essential service, and submitted through State", refs := [⟨UsLaw.Cfr.T44.«s206.222», "", none⟩], quote := "facility not owned by an eligible applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.223», "e", some 7⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "provide assistance for damages caused by applicant's own negligence", quote := "No assistance will be provided to an applicant for damages caused by its own negligence" },
-        { kind := .power, who := "FEMA", what := "condition assistance on applicant agreement to cooperate in recovering costs", cond := ["third-party negligence results in damages"], quote := "conditioned on agreement by the applicant to cooperate" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s206_224 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.224»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.224», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.224», "a/1", some 1⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "provide assistance for debris removal to eliminate threats to life or health", quote := "assistance for the removal of debris and wreckage" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.224», "a/2", some 2⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "provide assistance for debris removal to eliminate property damage threats", quote := "Eliminate immediate threats of significant damage" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.224», "a/3", some 3⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "provide assistance for debris removal to ensure economic recovery", quote := "Ensure economic recovery of the affected community" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.224», "a/4", some 4⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "provide assistance for debris removal to mitigate risk through hazard mitigation conversion", exc := ["extended by Assistant Administrator"], when := "within two years of declaration date", quote := "Mitigate the risk to life and property" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.224», "b", some 5⟩, rules := [{ kind := .effect, who := "eligible applicant", what := "clearance of living, recreational, and working private property areas is eligible", exc := ["areas used for crops, livestock, or unused areas"], quote := "clearance of the living, recreational and working area is eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.224», "c", some 6⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "provide assistance to individual, private organization, or applicant for self-property debris", exc := ["private nonprofit organizations operating eligible facilities"], quote := "No assistance will be provided directly to an individual" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s209.11», "a", some 0⟩, rules := [{ kind := .permission, who := "FEMA", what := "contribute to total eligible costs", amt := "up to 75 percent", quote := "We may contribute up to 75 percent" },
+        { kind := .duty, who := "State", what := "ensure non-Federal sources contribute eligible costs", amt := "not less than 25 percent", quote := "State must ensure that non-Federal sources contribute" },
+        { kind := .prohibition, who := "State or any subgrantee", what := "use provided funds as non-Federal match", exc := ["provided by statute"], quote := "cannot use funds that we provide under" },
+        { kind := .prohibition, who := "State or any subgrantee", what := "use other Federal funds as non-Federal match", exc := ["provided by statute"], quote := "nor can the State or any subgrantee" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.11», "b", some 1⟩, rules := [{ kind := .permission, who := "State", what := "find guidance on allowable costs", refs := [⟨UsLaw.Cfr.T44.«s209.11», "b", some 1⟩], quote := "State may find guidance on allowable costs" },
+        { kind := .permission, who := "States", what := "use grant funds for management costs", amt := "up to 7 percent", quote := "States may use up to 7 percent" },
+        { kind := .duty, who := "State", what := "include management costs in its application", quote := "State should include management costs in its" },
+        { kind := .duty, who := "Subgrantees", what := "include administration costs as direct project cost", quote := "Subgrantees must include reasonable costs to administer" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.11», "c", some 2⟩, rules := [{ kind := .duty, who := "State", what := "provide quarterly progress report under 44 CFR 13.40", quote := "State must provide a quarterly progress report" },
+        { kind := .duty, who := "State", what := "include problems affecting completion, scope, or costs", quote := "report will include any problems or circumstances" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.11», "d", some 3⟩, rules := [{ kind := .duty, who := "State", what := "provide quarterly financial report under 44 CFR 13.41", quote := "State must provide a quarterly financial report" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.11», "e", some 4⟩, rules := [{ kind := .duty, who := "State", what := "make SMARTLINK drawdowns for approved projects", quote := "State will make SMARTLINK drawdowns to reimburse" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.11», "f", some 5⟩, rules := [{ kind := .effect, who := "uniform audit requirements", what := "apply to grant assistance under this subpart", quote := "Uniform audit requirements as set forth in" },
+        { kind := .power, who := "FEMA", what := "conduct Federal audit on grant or subgrants", quote := "We may elect to conduct a Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.11», "g", some 6⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "provide Federal funding for uncompleted project", cond := ["mitigation measure not completed without adequate justification"], quote := "no Federal funding will be provided for" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s206_225 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.225»,
+noncomputable def c_s209_12 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s209.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.225», "a/1", some 1⟩, rules := [{ kind := .effect, who := "applicant", what := "emergency protective measures to save lives and protect property are eligible", quote := "Emergency protective measures to save lives" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.225», "a/2", some 2⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "require certification and threat evaluation by local, State, or Federal officials", quote := "may require certification by local State, and/or Federal officials" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.225», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.225», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "emergency protective measures", what := "eligible if eliminating or lessening immediate threats to life, health, safety", quote := "Eliminate or lessen immediate threats to live" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.225», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "emergency protective measures", what := "eligible if eliminating immediate threats of damage through cost effective measures", quote := "Eliminate or lessen immediate threats of significant additional damage" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.225», "b", some 6⟩, rules := [{ kind := .effect, who := "access facility", what := "eligible for emergency repairs or replacement if eliminating temporary housing need", refs := [⟨UsLaw.Cfr.T44.«s206.221», "c", some 5⟩, ⟨UsLaw.Cfr.T44.«s206.222», "", none⟩], quote := "access facility that is not publicly owned" },
-        { kind := .duty, who := "eligible applicant", what := "perform emergency access repairs subject to cost sharing", refs := [⟨UsLaw.Cfr.T44.«s206.222», "", none⟩], quote := "work must be performed by an eligible applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.225», "c", some 7⟩, rules := [{ kind := .power, who := "FEMA", what := "establish emergency communications and make available to State and local officials", quote := "Emergency communications necessary for the purpose" },
-        { kind := .duty, who := "FEMA", what := "discontinue funding for emergency communications once needs are met", quote := "FEMA funding for such communications will be discontinued" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.225», "d", some 8⟩, rules := [{ kind := .effect, who := "applicant", what := "emergency public transportation to meet emergency needs is eligible", quote := "Emergency public transportation to meet emergency needs" },
-        { kind := .duty, who := "FEMA", what := "discontinue funding for emergency public transportation once needs are met", quote := "FEMA funding for such transportation will be discontinued" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T44.«s209.12», "a", some 0⟩, rules := [{ kind := .duty, who := "Regional Administrators", what := "oversee grant authority and ensure program requirements met", quote := "Our Regional Administrators are responsible for overseeing" },
+        { kind := .duty, who := "Regional Administrators", what := "review program progress quarterly", quote := "Regional Administrators will review program progress quarterly" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.12», "b", some 1⟩, rules := [{ kind := .duty, who := "FEMA, subgrantees, and States", what := "monitor purchased properties and ensure open space use", quote := "We, subgrantees, and States will monitor" },
+        { kind := .power, who := "FEMA and the State", what := "enforce agreement by taking deemed appropriate measures", quote := "We and the State may enforce the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.12», "c", some 2⟩, rules := [{ kind := .duty, who := "State", what := "review effectiveness of approved projects after floods", quote := "State will review the effectiveness of approved" },
+        { kind := .duty, who := "State", what := "report on program effectiveness after completion and floods", quote := "State will report to us on program" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s206_226 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.226»,
+noncomputable def c_s209_2 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s209.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "", none⟩, rules := [{ kind := .effect, who := "eligible facility restoration work", what := "eligible on predisaster design basis and conformity", quote := "Work to restore eligible facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "not provide Stafford Act assistance", cond := ["another agency has specific restoration authority"], quote := "disaster assistance will not be made" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "a/2", some 2⟩, rules := [{ kind := .duty, who := "recipients", what := "accept local educational agency Stafford Act applications", refs := [⟨UsLaw.Cfr.T44.«s206.226», "a/1", some 1⟩], quote := "recipients shall accept applications" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Department of Education", what := "grant and administer operating expenses and lost revenue", refs := [⟨UsLaw.Cfr.T44.«s206.226», "a/2", some 2⟩], quote := "Such assistance shall continue to be" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "b", some 4⟩, rules := [{ kind := .duty, who := "State or Indian Tribal government", what := "have FEMA approved Mitigation Plan", cond := ["applying to FEMA as recipient"], quote := "must have in place a FEMA" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "c/1", some 6⟩, rules := [{ kind := .permission, who := "eligible private nonprofit facility", what := "receive restoration funding", cond := ["facility provides critical services"], refs := [⟨UsLaw.Cfr.T44.«s206.221», "e/3", some 10⟩], quote := "may receive funding under the following" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "c/2/i", some 8⟩, rules := [{ kind := .permission, who := "eligible private nonprofit facility", what := "receive restoration funding", cond := ["SBA declined disaster loan application"], refs := [⟨UsLaw.Cfr.T44.«s206.226», "c/1", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "c/2/ii", some 9⟩, rules := [{ kind := .permission, who := "eligible private nonprofit facility", what := "receive FEMA funding for excess damages", cond := ["eligible damages exceed SBA maximum loan"], refs := [⟨UsLaw.Cfr.T44.«s206.226», "c/1", some 6⟩], quote := "excess damages are eligible for FEMA" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "d", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "d/1", some 11⟩, rules := [{ kind := .duty, who := "repair or replacement standards", what := "apply to required repair or restoration type", cond := ["changing predisaster construction to be eligible"], quote := "Apply to the type of repair" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "d/2", some 12⟩, rules := [{ kind := .duty, who := "repair or replacement standards", what := "be appropriate to predisaster facility use", cond := ["changing predisaster construction to be eligible"], quote := "Be appropriate to the predisaster use" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "d/3/i", some 14⟩, rules := [{ kind := .duty, who := "repair or replacement standards", what := "be found reasonable and formally adopted", cond := ["changing predisaster construction to be eligible", "not a legal Federal requirement"], when := "on or before disaster declaration date", quote := "Be found reasonable, in writing, and" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "d/3/ii", some 15⟩, rules := [{ kind := .effect, who := "paragraph (d) standards requirements", what := "applies locally 1999-01-01 and statewide 2000-01-01", refs := [⟨UsLaw.Cfr.T44.«s206.226», "d", some 10⟩], quote := "This paragraph (d) applies to local" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "d/4", some 16⟩, rules := [{ kind := .duty, who := "repair or replacement standards", what := "apply uniformly to all similar facilities", cond := ["changing predisaster construction to be eligible"], scope := "jurisdiction of owner of facility", quote := "Apply uniformly to all similar types" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "d/5", some 17⟩, rules := [{ kind := .duty, who := "repair or replacement standards", what := "have been enforced during effective time", cond := ["in effect at disaster time"], quote := "must have been enforced during the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "e", some 18⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "require cost effective hazard mitigation measures", quote := "Regional Administrator may require cost effective" },
-        { kind := .effect, who := "hazard mitigation requirement cost", what := "eligible cost for FEMA assistance", quote := "will be an eligible cost for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "f/1", some 20⟩, rules := [{ kind := .definition, who := "repairable facility", what := "damages under 50% replacement cost and repairable", amt := "<= 50% replacement cost", quote := "facility is considered repairable when disaster" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "f/2", some 21⟩, rules := [{ kind := .permission, who := "applicant", what := "elect facility repairs in lieu of replacement", cond := ["facility not repairable under f/1"], amt := "<= less expensive of repairs or replacement", refs := [⟨UsLaw.Cfr.T44.«s206.226», "f/1", some 20⟩], quote := "applicant may elect to perform repairs" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "f/3", some 22⟩, rules := [{ kind := .permission, who := "FEMA", what := "allow exception to d/2 limitation", cond := ["facility on/eligible for Historic Properties Register"], refs := [⟨UsLaw.Cfr.T44.«s206.226», "d/2", some 12⟩], quote := "exception to the limitation in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "g/1", some 24⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "approve funding and require facility relocation", cond := ["repetitive heavy damage", "Title 44 allows", "cost effective"], refs := [⟨UsLaw.Cfr.T44.«s206.226», "g/1/i", some 25⟩, ⟨UsLaw.Cfr.T44.«s206.226», "g/1/ii", some 26⟩, ⟨UsLaw.Cfr.T44.«s206.226», "g/1/iii", some 27⟩], quote := "Regional Administrator may approve funding for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "g/1/i", some 25⟩, rules := [{ kind := .definition, who := "relocation approval condition", what := "facility is and will be subject to repetitive heavy damage", quote := "facility is and will be subject" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "g/1/ii", some 26⟩, rules := [{ kind := .definition, who := "relocation approval condition", what := "approval is not barred by other provisions of title 44 CFR", quote := "approval is not barred by other" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "g/1/iii", some 27⟩, rules := [{ kind := .definition, who := "relocation approval condition", what := "overall project including all costs is cost effective", quote := "overall project, including all costs, is" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "g/2", some 28⟩, rules := [{ kind := .effect, who := "relocation eligible work", what := "includes land acquisition ancillary facilities and demolition", cond := ["relocation required by Regional Administrator"], quote := "eligible work includes land acquisition and" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "g/3", some 29⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "approve future facility funding at original site", cond := ["relocation required by Regional Administrator"], exc := ["facilitates open space use under part 9"], quote := "no future funding for repair or" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "g/4", some 30⟩, rules := [{ kind := .effect, who := "alternate project eligible costs", what := "limited to 90 percent restoration estimate", cond := ["applicant requests alternate project instead relocation"], amt := "90% restoration estimate", quote := "eligible costs will be limited to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "g/5", some 31⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "disapprove Federal funding for original location", cond := ["relocation not feasible/cost-effective", "restoration barred"], quote := "Regional Administrator shall disapprove Federal funding" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "h", some 32⟩, rules := [{ kind := .effect, who := "comparable equipment and furnishings", what := "eligible as replacement items", cond := ["damaged beyond repair"], quote := "comparable items are eligible as replacement" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "i", some 33⟩, rules := [{ kind := .effect, who := "replacement of books and publications", what := "based on damaged/destroyed inventory; cataloging eligible", quote := "Replacement of library books and publications" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "j/1", some 35⟩, rules := [{ kind := .effect, who := "unimproved natural beach sand replacement", what := "not eligible", quote := "Replacement of sand on an unimproved" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "j/2", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "j/2/i", some 37⟩, rules := [{ kind := .duty, who := "applicant", what := "have constructed beach to designed specifications", cond := ["work on improved beach to be eligible"], quote := "beach was constructed by the placement" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "j/2/ii", some 38⟩, rules := [{ kind := .duty, who := "applicant", what := "have established and adhered to maintenance program", cond := ["work on improved beach to be eligible"], quote := "maintenance program involving periodic renourishment" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.226», "k", some 39⟩, rules := [{ kind := .effect, who := "alternative use facility restoration", what := "eligible only to restore immediate alternate purpose", cond := ["used for purposes other than design"], quote := "restoration will only be eligible to" },
-        { kind := .effect, who := "inactive facility restoration", what := "not eligible", exc := ["temporarily inoperative or established future use"], quote := "Facilities that were not in active" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 35, some 36, some 37, some 38, some 39] }
-
-noncomputable def c_s206_227 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.227»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.227», "", none⟩, rules := [{ kind := .effect, who := "snow or blizzard emergency declarations", what := "made only for record or near record snowstorms", quote := "declarations based on snow or blizzard" },
-        { kind := .duty, who := "FEMA", what := "provide assistance for 206.225 costs", when := "specified period determined by event circumstances", refs := [⟨UsLaw.Cfr.T44.«s206.225», "", none⟩], quote := "Federal assistance will be provided for" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_228 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.228»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.228», "", none⟩, rules := [{ kind := .establishment, who := "FEMA", what := "allowable cost general policies established under 2 CFR 200", refs := [⟨UsLaw.Cfr.T2.«s200.102», "", none⟩], quote := "General policies for determining allowable costs" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.228», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.228», "a/i", some 1⟩, rules := [{ kind := .effect, who := "applicant-owned equipment reimbursement", what := "based on State rates if rate $75 or less", cond := ["rate <= $75 established under State guidelines"], amt := "<= $75 per hour", quote := "reimbursement for applicant-owned equipment which has" },
-        { kind := .power, who := "FEMA", what := "determine reimbursement on case by case basis", cond := ["applicant-owned equipment rate exceeds $75"], amt := "> $75 per hour", quote := "Reimbursement for equipment which has an" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.228», "a/ii", some 2⟩, rules := [{ kind := .effect, who := "applicant-owned equipment reimbursement", what := "based on lower of local or FEMA schedule", cond := ["local guidelines used to establish equipment rates"], quote := "reimbursement will be based on those" },
-        { kind := .permission, who := "applicant", what := "claim reimbursement under FEMA Schedule of Equipment Rates", cond := ["applicant certifies local rates don't reflect costs"], quote := "reimbursement may be based on the" },
-        { kind := .duty, who := "applicant", what := "document basis and obtain FEMA approval", cond := ["applicant wishes to claim rate exceeding FEMA Schedule"], quote := "must document the basis for that" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.228», "a/iii", some 3⟩, rules := [{ kind := .effect, who := "FEMA Schedule of Equipment Rates", what := "basis for reimbursement", cond := ["applicant does not have established equipment rates"], quote := "FEMA Schedule of Equipment Rates will" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.228», "i", some 4⟩, rules := [{ kind := .effect, who := "force account straight-time salaries", what := "eligible in calculating permanent facility restoration cost", refs := [⟨UsLaw.Cfr.T44.«s206.228», "a/iii", some 3⟩], quote := "Eligible in calculating the cost of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.228», "ii", some 5⟩, rules := [{ kind := .power, who := "Administrator", what := "include force account straight-time salaries for debris", cond := ["Sandy disaster", "sole debris duty", "period <= 30 days"], when := "within 30 consecutive calendar days", refs := [⟨UsLaw.Cfr.T44.«s206.228», "a/iii", some 3⟩], quote := "Eligible, at the Administrator's discretion," },
-        { kind := .effect, who := "force account straight-time salaries", what := "not eligible for emergency protective measures", exc := ["host state evacuation and sheltering costs"], refs := [⟨UsLaw.Cfr.T44.«s206.202», "", none⟩], quote := "Not eligible in calculating the cost" },
-        { kind := .effect, who := "administrative and management costs", what := "paid in accordance with 44 CFR part 207", quote := "Administrative and management costs for major" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s206_250 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.250», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart requirements", what := "apply to Stafford Act section 406 assistance", when := "disaster declared after November 23, 1988", quote := "requirements of this subpart apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.250», "b", some 1⟩, rules := [{ kind := .duty, who := "private nonprofit facilities", what := "submit documentation and assurances to recipient", quote := "PNP organizations shall submit the necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.250», "c", some 2⟩, rules := [{ kind := .duty, who := "FEMA", what := "deduct insurance recoveries from otherwise eligible costs", quote := "Actual and anticipated insurance recoveries shall" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.250», "d", some 3⟩, rules := [{ kind := .duty, who := "FEMA", what := "subtract full standard flood insurance policy coverage", cond := ["building and contents in special flood hazard area"], refs := [⟨UsLaw.Cfr.T44.«s206.252», "", none⟩], quote := "full coverage available under the standard" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.250», "e", some 4⟩, rules := [{ kind := .purpose, who := "insurance requirements", what := "not substitute for hazard mitigation techniques", quote := "insurance requirements of this subpart should" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s206_251 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.251»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.251», "a", some 0⟩, rules := [{ kind := .definition, who := "Assistance", what := "grant under Stafford Act 406 for facility/contents", quote := "Assistance means any form of a" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.251», "b", some 1⟩, rules := [{ kind := .definition, who := "Building", what := "walled and roofed structure or manufactured home", quote := "Building means a walled and roofed" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.251», "c", some 2⟩, rules := [{ kind := .definition, who := "Community", what := "entity authorized to enforce floodplain management regulations", quote := "Community means any State or political" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.251», "d", some 3⟩, rules := [{ kind := .definition, who := "National Flood Insurance Program (NFIP)", what := "program authorized by National Flood Insurance Act", refs := [⟨UsLaw.Usc.T42.«s4001», "", none⟩], quote := "National Flood Insurance Program (NFIP) means" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.251», "e", some 4⟩, rules := [{ kind := .definition, who := "Special flood hazard area", what := "area having special flood mudslide or erosion hazards", quote := "Special flood hazard area means an" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.251», "f", some 5⟩, rules := [{ kind := .definition, who := "Standard Flood Insurance Policy", what := "policy issued by FIA or Write-Your-Own Company", refs := [⟨UsLaw.Cfr.T44.«s62.23», "", none⟩], quote := "Standard Flood Insurance Policy means the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s206_252 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.252»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.252», "a", some 0⟩, rules := [{ kind := .duty, who := "FEMA", what := "reduce Stafford Act section 406 assistance", cond := ["building in SFHA identified over one year"], amt := "maximum insurance proceeds under SFIP", quote := "assistance pursuant to section 406 of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.252», "b", some 1⟩, rules := [{ kind := .exemption, who := "PNP facility", what := "exempt from paragraph (a) reduction", cond := ["located in nonparticipating NFIP community"], exc := ["community joins in 6 months and insurance bought"], when := "within six months after declaration", refs := [⟨UsLaw.Cfr.T44.«s206.252», "a", some 0⟩], quote := "reduction stated above shall not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.252», "c", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "notify Regional Administrator of insurance entitlement", when := "prior to federal restoration grant approval", quote := "recipient shall notify the Regional Administrator" },
-        { kind := .duty, who := "Regional Administrator", what := "reduce eligible costs by insurance proceeds received", quote := "Regional Administrator shall reduce the eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.252», "d", some 3⟩, rules := [{ kind := .duty, who := "recipient or subrecipient", what := "obtain and maintain flood insurance", exc := ["eligible costs do not exceed $5,000"], amt := "amount of eligible disaster assistance", quote := "required to obtain and maintain flood" },
-        { kind := .prohibition, who := "Regional Administrator", what := "require insurance greater than State Commissioner certifies", quote := "Regional Administrator shall not require greater" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s206_253 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.253»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.253», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "notify Regional Administrator of insurance entitlement", when := "prior to Federal grant approval", quote := "recipient shall notify the Regional Administrator" },
-        { kind := .duty, who := "Regional Administrator", what := "reduce eligible costs by actual insurance proceeds", quote := "Regional Administrator shall reduce the eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.253», "b/1", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "obtain and maintain reasonable and necessary insurance", quote := "obtain and maintain such types and" },
-        { kind := .prohibition, who := "Regional Administrator", what := "require insurance greater than State Commissioner certifies", quote := "Regional Administrator shall not require greater" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.253», "b/2", some 3⟩, rules := [{ kind := .permission, who := "FEMA", what := "accept blanket policy or insurance pool arrangement", exc := ["flood damages"], quote := "Such an arrangement may be accepted" },
-        { kind := .duty, who := "FEMA", what := "reduce eligible costs by previous eligible damage", cond := ["facility damaged in similar future disaster"], quote := "eligible costs will be reduced by" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.253», "c", some 4⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "notify recipient of required insurance", quote := "Regional Administrator shall notify the recipient" },
-        { kind := .prohibition, who := "Regional Administrator", what := "require insurance greater than State Commissioner certifies", quote := "Regional Administrator shall not require greater types" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.253», "d", some 5⟩, rules := [{ kind := .exemption, who := "insurable facility", what := "exempt from Stafford Act section 311 requirements", cond := ["eligible costs do not exceed $5,000"], amt := "<= $5,000", quote := "requirements of section 311 of the" },
-        { kind := .power, who := "Regional Administrator", what := "establish higher waiver amount based on mitigation", refs := [⟨UsLaw.Cfr.T44.«s206.253», "d", some 5⟩], quote := "Regional Administrator may establish a higher" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.253», "e", some 6⟩, rules := [{ kind := .duty, who := "recipient", what := "assure maintenance of required insurance coverage", when := "for lesser of work life or facility life", quote := "recipient shall provide assurances that the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.253», "f", some 7⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "provide 406 assistance for previously assisted facility", exc := ["all previously required insurance maintained"], quote := "No assistance shall be provided under" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s206_3 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.3», "a", some 0⟩, rules := [{ kind := .purpose, who := "FEMA", what := "provide assistance by federal assistance programs for losses", quote := "Providing Federal assistance programs for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.3», "b", some 1⟩, rules := [{ kind := .purpose, who := "FEMA", what := "encourage development of disaster preparedness and assistance plans", quote := "Encouraging the development of comprehensive" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.3», "c", some 2⟩, rules := [{ kind := .purpose, who := "FEMA", what := "achieve coordination and responsiveness of disaster programs", quote := "Achieving greater coordination and responsiveness" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.3», "d", some 3⟩, rules := [{ kind := .purpose, who := "FEMA", what := "encourage individuals and governments to obtain insurance", quote := "Encouraging individuals, States, and local" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.3», "e", some 4⟩, rules := [{ kind := .purpose, who := "FEMA", what := "encourage hazard mitigation measures to reduce disaster losses", quote := "Encouraging hazard mitigation measures, such" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s206_31 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.31», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "describe declaration process and triggered actions", refs := [⟨UsLaw.Cfr.T44.«s206.31», "", none⟩], quote := "purpose of this subpart is to" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_32 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.32», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.32», "a", some 0⟩, rules := [{ kind := .definition, who := "Appeal", what := "request for reconsideration of assistance determination", refs := [⟨UsLaw.Cfr.T44.«s206.32», "a", some 0⟩], quote := "A request for reconsideration of a" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.32», "b", some 1⟩, rules := [{ kind := .definition, who := "Commitment", what := "certification by Governor that State/locals will expend funds", refs := [⟨UsLaw.Cfr.T44.«s206.32», "b", some 1⟩], quote := "A certification by the Governor that" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.32», "c", some 2⟩, rules := [{ kind := .definition, who := "Disaster Application Center", what := "center established in disaster area to apply for aid", refs := [⟨UsLaw.Cfr.T44.«s206.32», "c", some 2⟩], quote := "A center established in a centralized" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.32», "d", some 3⟩, rules := [{ kind := .definition, who := "FEMA-State Agreement", what := "formal legal document stating understandings, commitments, and conditions", refs := [⟨UsLaw.Cfr.T44.«s206.32», "d", some 3⟩], quote := "A formal legal document stating the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.32», "e", some 4⟩, rules := [{ kind := .definition, who := "Incident", what := "condition meeting major disaster or emergency definition causing damage", refs := [⟨UsLaw.Cfr.T44.«s206.2», "", none⟩], quote := "Any condition which meets the definition" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.32», "f", some 5⟩, rules := [{ kind := .definition, who := "Incident period", what := "time interval during which disaster-causing incident occurs", refs := [⟨UsLaw.Cfr.T44.«s206.32», "f", some 5⟩], quote := "The time interval during which the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s206_33 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.33», "", none⟩, rules := [{ kind := .purpose, who := "preliminary damage assessment", what := "mechanism to determine damage impact and unmet needs", refs := [⟨UsLaw.Cfr.T44.«s206.33», "", none⟩], quote := "preliminary damage assessment (PDA) process is" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.33», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "request Regional Administrator perform joint PDA", cond := ["incident may exceed capabilities and initial info verified"], refs := [⟨UsLaw.Cfr.T44.«s206.33», "a", some 0⟩], quote := "State will request the Regional Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.33», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "coordinate State and local PDA participation and notify timely", refs := [⟨UsLaw.Cfr.T44.«s206.33», "b", some 1⟩], quote := "State's responsibility to coordinate State and" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.33», "c", some 2⟩, rules := [{ kind := .duty, who := "FEMA", what := "consult with State officials to discuss findings and reconcile", when := "at close of PDA", refs := [⟨UsLaw.Cfr.T44.«s206.33», "c", some 2⟩], quote := "FEMA will consult with State officials" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.33», "d", some 3⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "waive joint PDA requirement", cond := ["incident severity does not require field assessments or consultation"], refs := [⟨UsLaw.Cfr.T44.«s206.33», "d", some 3⟩], quote := "joint PDA may be waived for" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s206_34 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "a", some 0⟩, rules := [{ kind := .power, who := "Assistant Administrator for Disaster Assistance Directorate", what := "direct DOD to utilize personnel and equipment", when := "immediate aftermath of an incident", quote := "may direct DOD to utilize DOD" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "b", some 1⟩, rules := [{ kind := .permission, who := "Governor of a State", what := "request DOD assistance", when := "within 48 hours of incident", quote := "may request such DOD assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "describe types and amount of DOD assistance", refs := [⟨UsLaw.Cfr.T44.«s206.34», "b", some 1⟩], quote := "describing the types and amount" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "confirm execution of State emergency plan", refs := [⟨UsLaw.Cfr.T44.«s206.34», "b", some 1⟩], quote := "Confirmation that the Governor has taken" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "include finding that response exceeds State capabilities", refs := [⟨UsLaw.Cfr.T44.«s206.34», "b", some 1⟩], quote := "finding that the situation is of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "certify State and local reimbursement to FEMA", refs := [⟨UsLaw.Cfr.T44.«s206.34», "b", some 1⟩], quote := "certification by the Governor that the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "b/5/i", some 7⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "agree to provide lands, easements, rights-of-way", refs := [⟨UsLaw.Cfr.T44.«s206.34», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.34», "b/5", some 6⟩], quote := "provide all lands, easements and rights-of-way" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "b/5/ii", some 8⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "agree to hold harmless and indemnify United States", refs := [⟨UsLaw.Cfr.T44.«s206.34», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.34», "b/5", some 6⟩], quote := "hold and save the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "b/5/iii", some 9⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "agree to assist DOD in local matters", refs := [⟨UsLaw.Cfr.T44.«s206.34», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.34», "b/5", some 6⟩], quote := "assist DOD in all support and" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "c", some 10⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "gather information and forward recommendation to Assistant Administrator", quote := "shall gather adequate information to support" },
-        { kind := .power, who := "Assistant Administrator for Disaster Assistance Directorate", what := "issue mission assignment to DOD", cond := ["work is essential to save lives"], quote := "will issue a mission assignment to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "d", some 11⟩, rules := [{ kind := .prohibition, who := "DOD", what := "perform emergency work exceeding 10 days", quote := "may not exceed a period of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "e", some 12⟩, rules := [{ kind := .prohibition, who := "Assistant Administrator for Disaster Assistance Directorate", what := "approve work within statutory authority of other agency", exc := ["significant unmet needs of sufficient severity"], quote := "no work shall be approved under" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "f", some 13⟩, rules := [{ kind := .effect, who := "eligible work", what := "federal share shall be not less than 75%", amt := ">= 75%", quote := "not less than 75 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "g", some 14⟩, rules := [{ kind := .duty, who := "DOD", what := "ensure work conforms to mission assignment", quote := "shall ensure that the work is" },
-        { kind := .duty, who := "DOD", what := "advise Regional Administrator and State of work progress", quote := "shall also keep the Regional Administrator" },
-        { kind := .duty, who := "DOD", what := "ensure compliance with applicable legal requirements", quote := "responsibility of DOD to ensure compliance" },
-        { kind := .duty, who := "DOD", what := "submit signed final report to Regional Administrator", quote := "final report will be submitted to" },
-        { kind := .duty, who := "FEMA", what := "bill State for non-Federal share of mission", quote := "will submit a bill to the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.34», "h", some 15⟩, rules := [{ kind := .procedure, who := "DOD", what := "receive reimbursement in accordance with regulations", refs := [⟨UsLaw.Cfr.T44.«s206.8», "", none⟩], quote := "Reimbursement will be made in accordance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s206_340 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.340»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.340», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implements Coastal Barrier Resources Act for disaster relief", quote := "This subpart implements the Coastal Barrier" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_341 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.341»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.341», "", none⟩, rules := [{ kind := .purpose, who := "FEMA", what := "achieve CBRA goals in carrying out disaster relief", quote := "It shall be the policy of" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_342 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.342»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.342», "", none⟩, rules := [{ kind := .effect, who := "part 206 definitions", what := "apply to this subpart", exc := ["otherwise provided in this subpart"], quote := "definitions set forth in part 206" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.342», "a", some 0⟩, rules := [{ kind := .definition, who := "Consultation", what := "process of informing Interior of proposed disaster actions", quote := "Consultation means that process" },
-        { kind := .right, who := "FEMA", what := "carry out action without approval by Secretary", quote := "Approval by the Secretary is not required" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.342», "b", some 1⟩, rules := [{ kind := .definition, who := "Essential link", what := "portion of facility providing access through unit", quote := "Essential link means that portion" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.342», "c", some 2⟩, rules := [{ kind := .definition, who := "Existing facility on a unit of CBRS", what := "publicly owned facility started prior to October 18, 1982", quote := "Existing facility on a unit of CBRS" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.342», "d", some 3⟩, rules := [{ kind := .definition, who := "Expansion", what := "changing a facility to increase its capacity or size", quote := "Expansion means changing a facility" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.342», "e", some 4⟩, rules := [{ kind := .definition, who := "Facility", what := "public facility as defined in § 206.201", refs := [⟨UsLaw.Cfr.T44.«s206.201», "", none⟩], quote := "Facility means “public facility”" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.342», "f", some 5⟩, rules := [{ kind := .definition, who := "Financial assistance", what := "any form of direct or indirect Federal assistance", quote := "Financial assistance means any form" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.342», "g", some 6⟩, rules := [{ kind := .definition, who := "New financial assistance", what := "approval by FEMA of project application after October 18, 1982", quote := "New financial assistance on a unit" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.342», "h", some 7⟩, rules := [{ kind := .definition, who := "Start of construction", what := "first placement of permanent construction", quote := "Start of construction for a structure" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.342», "i", some 8⟩, rules := [{ kind := .definition, who := "Structure", what := "walled and roofed building or mobile home", quote := "Structure means a walled and roofed" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.342», "j", some 9⟩, rules := [{ kind := .definition, who := "Substantial improvement", what := "improvement where damage or cost exceeds 50 percent", refs := [⟨UsLaw.Cfr.T44.«s206.342», "j/1", some 10⟩, ⟨UsLaw.Cfr.T44.«s206.342», "j/2", some 11⟩], quote := "Substantial improvement means any repair" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.342», "j/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.342», "j/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.342», "k", some 12⟩, rules := [{ kind := .definition, who := "System unit", what := "undeveloped coastal barrier within Coastal Barrier Resources System", quote := "System unit means any undeveloped coastal" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s206_343 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.343»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.343», "a", some 0⟩, rules := [{ kind := .effect, who := "disaster assistance limitations", what := "apply only to CBRS units or conduits", scope := "CBRS", quote := "limitations on disaster assistance as set" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.343», "b", some 1⟩, rules := [{ kind := .exemption, who := "FEMA assistance with social program orientation", what := "exempt from requirements of these regulations", refs := [⟨UsLaw.Cfr.T44.«s206.343», "b/1", some 2⟩, ⟨UsLaw.Cfr.T44.«s206.343», "b/2", some 3⟩, ⟨UsLaw.Cfr.T44.«s206.343», "b/3", some 4⟩, ⟨UsLaw.Cfr.T44.«s206.343», "b/4", some 5⟩], quote := "not subject to the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.343», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.343», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.343», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.343», "b/4", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s206_344 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.344»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.344», "", none⟩, rules := [{ kind := .prohibition, who := "anyone", what := "provide new expenditures or financial assistance under Stafford Act", exc := ["provided in §§ 206.345 and 206.346"], scope := "Coastal Barrier Resources System", refs := [⟨UsLaw.Cfr.T44.«s206.345», "", none⟩, ⟨UsLaw.Cfr.T44.«s206.346», "", none⟩, ⟨UsLaw.Cfr.T44.«s206.344», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s206.344», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.344», "c", some 2⟩], quote := "no new expenditures or financial assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.344», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.344», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.344», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s206_345 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.345»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.345», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.345», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.345», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "make disaster assistance available for publicly owned essential links", when := "after consultation with Secretary of Interior", scope := "CBRS", quote := "make disaster assistance available within the CBRS" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.345», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "make disaster assistance available for coastal energy facilities", when := "after consultation with Secretary of Interior", scope := "CBRS", quote := "make disaster assistance available within the CBRS" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.345», "a/3", some 3⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "make disaster assistance available for channel improvements and jetties", when := "after consultation with Secretary of Interior", scope := "CBRS", quote := "make disaster assistance available within the CBRS" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.345», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.345», "b/1", some 5⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "make disaster assistance available for emergency actions saving lives", cond := ["consistent with CBRA purposes"], when := "after consultation with Secretary of Interior", scope := "CBRS", quote := "make disaster assistance available within the CBRS" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.345», "b/2", some 6⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "make disaster assistance available for publicly owned facilities", cond := ["consistent with CBRA purposes"], exc := ["provided in § 206.347(c)(5)"], when := "after consultation with Secretary of Interior", scope := "CBRS", refs := [⟨UsLaw.Cfr.T44.«s206.347», "c/5", some 25⟩], quote := "make disaster assistance available within the CBRS" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.345», "b/3", some 7⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "make disaster assistance available for navigation aids", cond := ["consistent with CBRA purposes"], when := "after consultation with Secretary of Interior", scope := "CBRS", quote := "make disaster assistance available within the CBRS" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.345», "b/4", some 8⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "make disaster assistance available for scientific research facilities", cond := ["consistent with CBRA purposes"], when := "after consultation with Secretary of Interior", scope := "CBRS", quote := "make disaster assistance available within the CBRS" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.345», "b/5", some 9⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "make disaster assistance available for fish and wildlife facilities", cond := ["consistent with CBRA purposes"], when := "after consultation with Secretary of Interior", scope := "CBRS", quote := "make disaster assistance available within the CBRS" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.345», "b/6", some 10⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "make disaster assistance available for natural shoreline stabilization projects", cond := ["consistent with CBRA purposes"], when := "after consultation with Secretary of Interior", scope := "CBRS", quote := "make disaster assistance available within the CBRS" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s206_346 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.346»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "a", some 0⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "approve emergency assistance pursuant to Stafford Act sections", refs := [⟨UsLaw.Cfr.T44.«s206.346», "a/1", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.346», "a/2", some 2⟩, ⟨UsLaw.Cfr.T44.«s206.346», "a/3", some 3⟩, ⟨UsLaw.Cfr.T44.«s206.346», "a/4", some 4⟩, ⟨UsLaw.Cfr.T44.«s206.346», "a/5", some 5⟩, ⟨UsLaw.Cfr.T44.«s206.346», "a/6", some 6⟩, ⟨UsLaw.Cfr.T44.«s206.346», "a/7", some 7⟩, ⟨UsLaw.Cfr.T44.«s206.346», "a/8", some 8⟩, ⟨UsLaw.Cfr.T44.«s206.346», "a/9", some 9⟩], quote := "approve assistance pursuant to sections 402," }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "a/6", some 6⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use disaster assistance funds to relocate facilities into CBRS", scope := "CBRS", quote := "may not be used to relocate" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "b", some 10⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "approve permanent restoration assistance excluding expansion", scope := "CBRS", refs := [⟨UsLaw.Cfr.T44.«s206.346», "b/1", some 11⟩, ⟨UsLaw.Cfr.T44.«s206.346», "b/2", some 12⟩, ⟨UsLaw.Cfr.T44.«s206.346», "b/3", some 13⟩, ⟨UsLaw.Cfr.T44.«s206.346», "b/4", some 14⟩, ⟨UsLaw.Cfr.T44.«s206.346», "b/5", some 15⟩], quote := "approve assistance for the repair, reconstruction," }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "b/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "b/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "b/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "b/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.346», "b/5", some 15⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s206_347 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.347»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "review proposed action location against Department of Interior map", scope := "Atlantic or Gulf Coasts", quote := "Review a proposed action's location" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "a/2", some 2⟩, rules := [{ kind := .effect, who := "proposed action", what := "exempt from subpart if not on or connected", cond := ["determined not on or connected"], quote := "no further requirements of these regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "a/3", some 3⟩, rules := [{ kind := .effect, who := "proposed action", what := "subject to consultation and consistency requirements", cond := ["determined to be on or connected"], refs := [⟨UsLaw.Cfr.T44.«s206.348», "", none⟩, ⟨UsLaw.Cfr.T44.«s206.349», "", none⟩], quote := "subject to the consultation and consistency" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "b", some 4⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "perform required consultation with Secretary of the Interior", scope := "System unit", refs := [⟨UsLaw.Cfr.T44.«s206.346», "a", some 0⟩], quote := "Regional Administrator shall perform the required" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "b/1", some 5⟩, rules := [{ kind := .permission, who := "FEMA", what := "approve listed emergency work without additional consultation", refs := [⟨UsLaw.Cfr.T44.«s206.346», "a", some 0⟩], quote := "approved by FEMA without additional consultation." }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "notify Department of Interior representative of approved emergency projects", when := "as soon as practicable", refs := [⟨UsLaw.Cfr.T44.«s206.347», "b/2/i", some 7⟩, ⟨UsLaw.Cfr.T44.«s206.347», "b/2/ii", some 8⟩, ⟨UsLaw.Cfr.T44.«s206.347», "b/2/iii", some 9⟩, ⟨UsLaw.Cfr.T44.«s206.347», "b/2/iv", some 10⟩], quote := "Regional Administrator will notify the designated" },
-        { kind := .duty, who := "Director, OEPHP", what := "supply reports of approved emergency actions upon request", when := "upon request from Secretary of Interior", quote := "Mitigation Directorate will supply reports of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "b/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "b/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "b/2/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "b/2/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/1/i", some 13⟩, rules := [{ kind := .prohibition, who := "anyone", what := "expand facility beyond predisaster design", scope := "essential links", quote := "No facility may be expanded beyond" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/1/ii", some 14⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "accomplish consultation in accordance with § 206.348", refs := [⟨UsLaw.Cfr.T44.«s206.348», "", none⟩], quote := "Consultation in accordance with § 206.348" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/2/i", some 16⟩, rules := [{ kind := .prohibition, who := "anyone", what := "repair channel unless funds were appropriated before October 18, 1982", quote := "No channel or related structure may" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/2/ii", some 17⟩, rules := [{ kind := .prohibition, who := "anyone", what := "expand channel beyond predisaster design", quote := "Expansion of the facility beyond its" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/2/iii", some 18⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "accomplish consultation in accordance with § 206.348", refs := [⟨UsLaw.Cfr.T44.«s206.348», "", none⟩], quote := "Consultation in accordance with § 206.348" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/3", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/3/i", some 20⟩, rules := [{ kind := .prohibition, who := "anyone", what := "repair energy facility unless function requires coastal water access", quote := "No such facility may be repaired," }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/3/ii", some 21⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "accomplish consultation in accordance with § 206.348", refs := [⟨UsLaw.Cfr.T44.«s206.348», "", none⟩], quote := "Consultation in accordance with § 206.348" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/4", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/4/i", some 23⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "accomplish consultation in accordance with § 206.348", refs := [⟨UsLaw.Cfr.T44.«s206.348», "", none⟩], quote := "Consultation in accordance with § 206.348" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/4/ii", some 24⟩, rules := [{ kind := .prohibition, who := "anyone", what := "repair facility unless consistent with CBRA purposes", refs := [⟨UsLaw.Cfr.T44.«s206.349», "", none⟩], quote := "No such facility may be repaired," }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/5", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/5/i", some 26⟩, rules := [{ kind := .prohibition, who := "anyone", what := "repair facility unless it is an existing facility", quote := "No such facility may be repaired," }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/5/ii", some 27⟩, rules := [{ kind := .prohibition, who := "anyone", what := "expand facility beyond predisaster design", quote := "Expansion of the facility beyond its" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/5/iii", some 28⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "accomplish consultation in accordance with § 206.348", refs := [⟨UsLaw.Cfr.T44.«s206.348», "", none⟩], quote := "Consultation in accordance with § 206.348" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/5/iv", some 29⟩, rules := [{ kind := .prohibition, who := "anyone", what := "repair facility unless consistent with CBRA purposes", refs := [⟨UsLaw.Cfr.T44.«s206.349», "", none⟩], quote := "No such facility may be repaired," }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/6", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/6/i", some 31⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "accomplish consultation in accordance with § 206.348", refs := [⟨UsLaw.Cfr.T44.«s206.348», "", none⟩], quote := "Consultation in accordance with § 206.348" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/6/ii", some 32⟩, rules := [{ kind := .prohibition, who := "anyone", what := "repair facility unless consistent with CBRA purposes", refs := [⟨UsLaw.Cfr.T44.«s206.349», "", none⟩], quote := "No such facility may be repaired," }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/7", some 33⟩, rules := [{ kind := .prohibition, who := "Regional Administrator", what := "approve improved project resulting in expansion beyond predisaster design", exc := ["exempt from expansion prohibitions under paragraph (c)(1)-(4)"], scope := "CBRS", refs := [⟨UsLaw.Cfr.T44.«s206.347», "c/1", some 12⟩, ⟨UsLaw.Cfr.T44.«s206.347», "c/2", some 15⟩, ⟨UsLaw.Cfr.T44.«s206.347», "c/3", some 19⟩, ⟨UsLaw.Cfr.T44.«s206.347», "c/4", some 22⟩], quote := "improved project may not be approved" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.347», "c/8", some 34⟩, rules := [{ kind := .prohibition, who := "anyone", what := "construct new or enlarged facility under Stafford Act", exc := ["exempt under paragraph (c)(1)-(4)"], scope := "CBRS", refs := [⟨UsLaw.Cfr.T44.«s206.347», "c/1", some 12⟩, ⟨UsLaw.Cfr.T44.«s206.347», "c/2", some 15⟩, ⟨UsLaw.Cfr.T44.«s206.347», "c/3", some 19⟩, ⟨UsLaw.Cfr.T44.«s206.347», "c/4", some 22⟩], quote := "enlarged facility may not be constructed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s206_348 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.348»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.348», "", none⟩, rules := [{ kind := .duty, who := "FEMA Regional Administrator", what := "consult with DOI representative before approving permanent restoration", scope := "CBRS", quote := "Regional Administrator will consult with the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.348», "a", some 0⟩, rules := [{ kind := .procedure, who := "Regional Administrator", what := "consult by written memorandum containing specified information", refs := [⟨UsLaw.Cfr.T44.«s206.348», "a/1", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.348», "a/2", some 2⟩, ⟨UsLaw.Cfr.T44.«s206.348», "a/3", some 3⟩, ⟨UsLaw.Cfr.T44.«s206.348», "a/4", some 4⟩, ⟨UsLaw.Cfr.T44.«s206.348», "a/5", some 5⟩], quote := "consultation shall be by written memorandum" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.348», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.348», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.348», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.348», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.348», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.348», "b", some 6⟩, rules := [{ kind := .procedure, who := "DOI representative", what := "provide opinion within 12 working days from request", quote := "expected to respond within 12 working" },
-        { kind := .duty, who := "FEMA Regional Administrator", what := "contact DOI representative if response not received within limit", cond := ["response not received within time limit"], quote := "Regional Administrator shall contact the DOI" },
-        { kind := .duty, who := "FEMA Regional Administrator", what := "grant appropriate extension for response", cond := ["request for consultation was not received timely"], quote := "appropriate extension for response will be" },
-        { kind := .permission, who := "FEMA Regional Administrator", what := "assume DOI concurrence and proceed with approval", cond := ["request was timely and no response received"], quote := "assume DOI concurrence and proceed with" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.348», "c", some 7⟩, rules := [{ kind := .procedure, who := "FEMA Regional Administrator", what := "submit unresolved DOI objection to Mitigation Directorate Director", cond := ["proposed action should not be taken"], quote := "Administrator will submit the issue to" },
-        { kind := .power, who := "Director, OEPHP", what := "determine whether to approve proposed action after National Office consultation", quote := "determines whether or not to approve" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s209.2», "", none⟩, rules := [{ kind := .definition, who := "Allowable open space uses", what := "recreational and wetland management uses enumerated in this section", quote := "Allowable open space uses means" },
+        { kind := .definition, who := "Applicant", what := "State agency, local government, or qualified private nonprofit submitting application", quote := "Applicant means a State agency" },
+        { kind := .definition, who := "Cost-effective", what := "mitigation activity costs not exceeding anticipated direct and subsequent damage reductions", quote := "Cost-effective means that the mitigation" },
+        { kind := .procedure, who := "State", what := "complete cost effectiveness analysis using FEMA-approved methodology", quote := "The State will complete an analysis" },
+        { kind := .duty, who := "FEMA", what := "review the State's cost-effectiveness analysis", quote := "FEMA will review the State's analysis." },
+        { kind := .definition, who := "Pre-event fair market value", what := "value willing parties would have agreed absent the disaster", quote := "Pre-event fair market value means the value" },
+        { kind := .definition, who := "Principal residence", what := "residence occupied by legal owner during major portion of year", quote := "Principal residence means a residence" },
+        { kind := .definition, who := "Qualified alien", what := "alien meeting one of eight specified statutory criteria", quote := "Qualified alien means an alien who" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.2», "1", some 0⟩, rules := [{ kind := .effect, who := "Qualified alien", what := "includes alien lawfully admitted for permanent residence under INA", quote := "lawfully admitted for permanent residence" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.2», "2", some 1⟩, rules := [{ kind := .effect, who := "Qualified alien", what := "includes alien granted asylum under INA section 208", quote := "granted asylum under section 208" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.2», "3", some 2⟩, rules := [{ kind := .effect, who := "Qualified alien", what := "includes refugee admitted under INA section 207", quote := "refugee admitted to the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.2», "4", some 3⟩, rules := [{ kind := .effect, who := "Qualified alien", what := "includes alien paroled under INA 212(d)(5) for one year", quote := "paroled into the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.2», "5", some 4⟩, rules := [{ kind := .effect, who := "Qualified alien", what := "includes alien whose deportation is withheld under INA", quote := "deportation is being withheld" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.2», "6", some 5⟩, rules := [{ kind := .effect, who := "Qualified alien", what := "includes alien granted conditional entry under pre-1980 INA 203(a)(7)", quote := "granted conditional entry pursuant to" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.2», "7", some 6⟩, rules := [{ kind := .effect, who := "Qualified alien", what := "includes Cuban and Haitian entrant", quote := "Cuban and Haitian entrant" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.2», "8", some 7⟩, rules := [{ kind := .effect, who := "Qualified alien", what := "includes battered alien meeting requirements of 8 U.S.C. 1641(c)", quote := "has been battered and meets" },
+        { kind := .definition, who := "Qualified private nonprofit organization", what := "organization with conservation mission under IRC section 170(h)", quote := "Qualified private nonprofit organization means" },
+        { kind := .definition, who := "Repetitive Loss Structure", what := "NFIP-insured structure incurring two flood losses exceeding $1000 in decade", amt := "$1000", quote := "Repetitive Loss Structure means a structure" },
+        { kind := .definition, who := "State Hazard Mitigation Plan", what := "plan reflecting State evaluation of natural hazard vulnerability and actions", quote := "State Hazard Mitigation Plan means" },
+        { kind := .definition, who := "Subgrantee", what := "entity awarded subgrant and accountable to grantee for funds", quote := "Subgrantee means the government or other" },
+        { kind := .definition, who := "Substantial Damage", what := "damage where restoration cost equals or exceeds 50 percent market value", quote := "Substantial Damage means damage of any" },
+        { kind := .definition, who := "Uninhabitable", what := "properties certified by official as meeting specified flood damage criteria", quote := "Uninhabitable means that properties are" },
+        { kind := .definition, who := "We, our, or us", what := "FEMA", quote := "We, our, or us means" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s206_349 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.349»,
+noncomputable def c_s209_3 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s209.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.349», "", none⟩, rules := [{ kind := .duty, who := "FEMA Regional Administrator", what := "evaluate action and include evaluation in consultation request", cond := ["consistency determination is required"], refs := [⟨UsLaw.Cfr.T44.«s206.349», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s206.349», "b", some 7⟩, ⟨UsLaw.Cfr.T44.«s206.349», "c", some 8⟩, ⟨UsLaw.Cfr.T44.«s206.349», "d", some 9⟩], quote := "Regional Administrator shall evaluate the action" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.349», "a", some 0⟩, rules := [{ kind := .duty, who := "FEMA", what := "identify specified impacts resulting from proposed action", refs := [⟨UsLaw.Cfr.T44.«s206.349», "a/1", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.349», "a/2", some 2⟩, ⟨UsLaw.Cfr.T44.«s206.349», "a/3", some 3⟩, ⟨UsLaw.Cfr.T44.«s206.349», "a/4", some 4⟩, ⟨UsLaw.Cfr.T44.«s206.349», "a/5", some 5⟩, ⟨UsLaw.Cfr.T44.«s206.349», "a/6", some 6⟩], quote := "FEMA shall identify impacts of the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.349», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.349», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.349», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.349», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.349», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.349», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.349», "b", some 7⟩, rules := [{ kind := .duty, who := "FEMA", what := "modify actions by practicable mitigation measures", refs := [⟨UsLaw.Cfr.T44.«s206.349», "a", some 0⟩], quote := "FEMA shall modify actions by means" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.349», "c", some 8⟩, rules := [{ kind := .duty, who := "FEMA", what := "identify practicable measures conserving natural and wildlife resources", quote := "FEMA shall identify practicable measures that" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.349», "d", some 9⟩, rules := [{ kind := .effect, who := "funding approval", what := "conditioned on finding of consistency with CBRA", cond := ["consistency determination is required"], quote := "must result in a finding of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T44.«s209.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.3», "a", some 0⟩, rules := [{ kind := .duty, who := "FEMA", what := "notify States of funds availability and allocate to declared disaster States", quote := "We will notify States about the" },
+        { kind := .duty, who := "Regional Administrators", what := "verify project eligibility, provide technical assistance, make awards, oversee program", quote := "Regional Administrators will verify project eligibility" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.3», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "act as Grantee accountable for funds and determine funding priorities", refs := [⟨UsLaw.Cfr.T44.«s206.435», "", none⟩], quote := "The State will be the Grantee" },
+        { kind := .duty, who := "State", what := "provide technical assistance, oversight, and report progress to FEMA", quote := "The State also will provide technical" },
+        { kind := .duty, who := "State", what := "recover and return duplicate funds made available from other sources", quote := "recover and return to us any" },
+        { kind := .effect, who := "Native American tribes", what := "act as grantee and carry out state roles when applying directly", quote := "When Native American tribes apply directly" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.3», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "coordinate with interested homeowners to complete application to State", quote := "coordinate with interested homeowners to complete" },
+        { kind := .duty, who := "subgrantee", what := "implement projects, take title, and dedicate property in perpetuity", quote := "The subgrantee implements all approved projects" },
+        { kind := .duty, who := "subgrantee", what := "receive, review, and decide appraisal disputes from participating homeowners", quote := "receive, review and make final decisions" },
+        { kind := .duty, who := "subgrantee", what := "maintain accountability to State and FEMA for fund use", quote := "subgrantee is accountable to the State" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.3», "d", some 3⟩, rules := [{ kind := .duty, who := "participating homeowners", what := "notify community, provide ownership and damage info, and review offers", quote := "participating homeowners will notify the community" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s206_35 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.35»,
+noncomputable def c_s209_4 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s209.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.35», "a", some 0⟩, rules := [{ kind := .permission, who := "Governor of a State", what := "request that the President declare an emergency", when := "within 5 to 30 days", quote := "may request that the President declare" },
-        { kind := .power, who := "Assistant Administrator for Disaster Assistance Directorate", what := "extend 30-day request period upon written request", when := "during initial 30-day period", quote := "period may be extended by the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.35», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.35», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "base request on finding response exceeds local capability", refs := [⟨UsLaw.Cfr.T44.«s206.35», "b", some 1⟩], quote := "beyond the capability of the State" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.35», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "base request on finding supplementary Federal emergency assistance required", refs := [⟨UsLaw.Cfr.T44.«s206.35», "b", some 1⟩], quote := "Requires supplementary Federal emergency assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.35», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.35», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "confirm execution of State emergency plan", refs := [⟨UsLaw.Cfr.T44.«s206.35», "c", some 4⟩], quote := "Confirmation that the Governor has taken" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.35», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "describe State and local efforts and resources", refs := [⟨UsLaw.Cfr.T44.«s206.35», "c", some 4⟩], quote := "describing the State and local efforts" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.35», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "describe other Federal agency efforts and resources", refs := [⟨UsLaw.Cfr.T44.«s206.35», "c", some 4⟩], quote := "describing other Federal agency efforts and" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.35», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "identify type and extent of additional Federal aid", refs := [⟨UsLaw.Cfr.T44.«s206.35», "c", some 4⟩], quote := "Identification of the type and extent" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.35», "d", some 9⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "waive Governor request requirement for exclusive Federal responsibility", quote := "requirement for a Governor's request under" },
-        { kind := .duty, who := "Regional Administrator", what := "consult Governor of affected State if practicable", quote := "shall consult the Governor of the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.35», "e", some 10⟩, rules := [{ kind := .purpose, who := "Federal emergency declaration", what := "not preempt other Federal agency authorities or response plans", quote := "not intended for an emergency declaration" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s206_36 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.36», "a", some 0⟩, rules := [{ kind := .permission, who := "Governor of a State", what := "request a major disaster declaration", when := "within 30 days of incident", quote := "may request a major disaster declaration" },
-        { kind := .power, who := "Assistant Administrator for Disaster Assistance Directorate", what := "extend 30-day period upon written request", when := "during initial 30-day period", quote := "30-day period may be extended" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.36», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.36», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "base request on finding response exceeds local capabilities", refs := [⟨UsLaw.Cfr.T44.«s206.36», "b", some 1⟩], quote := "beyond the capabilities of the State" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.36», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "base request on finding supplemental Federal assistance is necessary", refs := [⟨UsLaw.Cfr.T44.«s206.36», "b", some 1⟩], quote := "Federal assistance under the Act is" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.36», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.36», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "confirm execution of State emergency plan", refs := [⟨UsLaw.Cfr.T44.«s206.36», "c", some 4⟩], quote := "Confirmation that the Governor has taken" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.36», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "estimate amount and severity of damages and losses", refs := [⟨UsLaw.Cfr.T44.«s206.36», "c", some 4⟩], quote := "estimate of the amount and severity" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.36», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "describe nature and amount of committed State resources", refs := [⟨UsLaw.Cfr.T44.«s206.36», "c", some 4⟩], quote := "describing the nature and amount of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.36», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "provide preliminary estimates of needed supplementary assistance", refs := [⟨UsLaw.Cfr.T44.«s206.36», "c", some 4⟩], quote := "Preliminary estimates of the types and" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.36», "c/5", some 9⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "certify State and local compliance with cost sharing", refs := [⟨UsLaw.Cfr.T44.«s206.36», "c", some 4⟩], quote := "Certification by the Governor that State" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.36», "d", some 10⟩, rules := [{ kind := .permission, who := "Governor of a State", what := "send abbreviated written request for major disaster", refs := [⟨UsLaw.Cfr.T44.«s206.36», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.36», "c/1", some 5⟩, ⟨UsLaw.Cfr.T44.«s206.36», "c/3", some 7⟩, ⟨UsLaw.Cfr.T44.«s206.36», "c/5", some 9⟩], quote := "may send an abbreviated written request" },
-        { kind := .duty, who := "FEMA", what := "expedite processing of reports and recommendations to President", quote := "FEMA shall expedite the processing of" },
-        { kind := .duty, who := "Assistant Administrator for Disaster Assistance Directorate", what := "assure disaster declaration documentation is later assembled", quote := "shall assure that documentation of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s206_360 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.360»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.360», "", none⟩, rules := [{ kind := .purpose, who := "local governments and officials", what := "provide policies and procedures for Community Disaster Loan program", refs := [⟨UsLaw.Cfr.T44.«s206.370», "", none⟩], quote := "provides policies and procedures for local" },
-        { kind := .exemption, who := "§§ 206.360 through 206.367", what := "do not implement Community Disaster Loan Act of 2005", refs := [⟨UsLaw.Cfr.T44.«s206.361», "", none⟩, ⟨UsLaw.Cfr.T44.«s206.362», "", none⟩, ⟨UsLaw.Cfr.T44.«s206.363», "", none⟩, ⟨UsLaw.Cfr.T44.«s206.364», "", none⟩, ⟨UsLaw.Cfr.T44.«s206.365», "", none⟩, ⟨UsLaw.Cfr.T44.«s206.366», "", none⟩, ⟨UsLaw.Cfr.T44.«s206.367», "", none⟩, ⟨UsLaw.Cfr.T44.«s206.370», "", none⟩], quote := "do not implement the Community Disaster" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_361 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.361»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.361», "a", some 0⟩, rules := [{ kind := .power, who := "Assistant Administrator for Disaster Assistance Directorate", what := "make Community Disaster Loan to qualifying local government", quote := "may make a Community Disaster Loan" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.361», "b", some 1⟩, rules := [{ kind := .effect, who := "Community Disaster Loan", what := "amount based on need, capped at 25% budget or $5,000,000", amt := "<= 25% operating budget, <= $5000000", quote := "not to exceed 25 percent" },
-        { kind := .definition, who := "fiscal year", what := "local government's fiscal year", quote := "term fiscal year as used in" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.361», "c", some 2⟩, rules := [{ kind := .effect, who := "Community Disaster Loan", what := "interest rate is 5-year maturity rate determined by Treasury", quote := "interest rate is the rate for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.361», "d", some 3⟩, rules := [{ kind := .power, who := "Assistant Administrator for Disaster Assistance Directorate", what := "approve loan in disaster fiscal year or immediately following year", quote := "may approve a loan in either" },
-        { kind := .effect, who := "local government", what := "only one loan approved under section 417(a) per single disaster", quote := "Only one loan may be approved" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.361», "e", some 4⟩, rules := [{ kind := .effect, who := "Community Disaster Loan", what := "term is 5 years unless extended", exc := ["extended by Assistant Administrator"], quote := "term of the loan is 5" },
-        { kind := .power, who := "Assistant Administrator for Disaster Assistance Directorate", what := "extend loan term based on financial condition, normally <= 10 years", refs := [⟨UsLaw.Cfr.T44.«s206.367», "c", some 8⟩], quote := "may consider requests for an extensions" },
-        { kind := .power, who := "Assistant Administrator for Disaster Assistance Directorate", what := "provide additional time for loan repayment under extenuating circumstances", cond := ["recipient demonstrates inability to repay within 10 years", "recipient agrees to repay over extended period"], refs := [⟨UsLaw.Cfr.T44.«s206.367», "c", some 8⟩], quote := "additional time may be provided for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.361», "f", some 5⟩, rules := [{ kind := .duty, who := "local government", what := "use loaned funds to carry on or expand municipal operations", quote := "shall use the loaned funds to" },
-        { kind := .prohibition, who := "local government", what := "use loan funds for capital improvements or repair damaged facilities", quote := "funds shall not be used to" },
-        { kind := .prohibition, who := "local government", what := "use loan or cancelled portion as nonFederal share of Federal program", quote := "Neither the loan nor any cancelled" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.361», "g", some 6⟩, rules := [{ kind := .duty, who := "Assistant Administrator for Disaster Assistance Directorate", what := "cancel repayment if 3-year revenues insufficient for operating budget", quote := "shall cancel repayment of all or" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.361», "h", some 7⟩, rules := [{ kind := .effect, who := "Community Disaster Loan", what := "loans and cancellations do not affect other commitments, grants, or assistance", quote := "shall not reduce or otherwise affect" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s206_362 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.362»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.362», "a", some 0⟩, rules := [{ kind := .duty, who := "local government", what := "submit required financial information and comply with assurances and terms", quote := "shall submit the financial information required" },
-        { kind := .duty, who := "local government", what := "send all loan-related correspondence through GAR and Regional Office", quote := "shall send all loan application, loan" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.362», "b", some 1⟩, rules := [{ kind := .duty, who := "GAR", what := "certify local government can assume debt and comply with agreement", quote := "shall certify on the loan application" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.362», "c", some 2⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "review loan application or cancellation request and transmit to Assistant Administrator", quote := "shall review each loan application or" },
-        { kind := .permission, who := "Regional Administrator", what := "submit recommendations to Assistant Administrator for Disaster Assistance Directorate", quote := "may submit appropriate recommendations to the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.362», "d", some 3⟩, rules := [{ kind := .duty, who := "Assistant Administrator for Disaster Assistance Directorate", what := "execute Promissory Note with local government", quote := "shall execute a Promissory Note with" },
-        { kind := .duty, who := "FEMA Finance Center", what := "administer loan until repayment or cancellation and discharge", quote := "shall administer the loan until repayment" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.362», "e", some 4⟩, rules := [{ kind := .duty, who := "Assistant Administrator for Disaster Assistance Directorate", what := "approve or disapprove loan request", quote := "shall approve or disapprove each loan" },
-        { kind := .duty, who := "Assistant Administrator for Disaster Assistance Directorate", what := "approve or disapprove cancellation request in accordance with regulations", quote := "shall approve or disapprove a request" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.362», "f", some 5⟩, rules := [{ kind := .duty, who := "Chief Financial Officer", what := "establish financial account for outstanding loan and disburse funds", quote := "shall establish and maintain a financial" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s206_363 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.363»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.363», "a/1", some 1⟩, rules := [{ kind := .duty, who := "local government", what := "be located in designated eligible area and permitted by State law", quote := "must be located within the area" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.363», "a/2", some 2⟩, rules := [{ kind := .other, who := "FEMA", what := "consider revenue loss, demonstrated need, budget, and services", quote := "Criteria considered by FEMA in determining" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.363», "b", some 3⟩, rules := [{ kind := .duty, who := "local government", what := "show substantial revenue loss, need, and not be in arrears", quote := "To be eligible, the local government" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.363», "b/i", some 4⟩, rules := [{ kind := .other, who := "FEMA", what := "consider reduction in cash receipts affecting essential municipal services", quote := "Whether the disaster caused a large" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.363», "b/ii", some 5⟩, rules := [{ kind := .other, who := "FEMA", what := "consider disaster-caused revenue loss exceeding 5 percent of total revenue", amt := "> 5% total revenue", quote := "revenue loss of over 5 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.363», "i", some 6⟩, rules := [{ kind := .other, who := "FEMA", what := "consider sufficiency of funds for current operating requirements", quote := "Whether there are sufficient funds to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.363», "ii", some 7⟩, rules := [{ kind := .other, who := "FEMA", what := "consider cash availability, financial condition, debt ratio, displacement, insolvency", quote := "Whether there is availability of cash" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s206_364 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.364»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "a/1", some 1⟩, rules := [{ kind := .duty, who := "local government", what := "submit loan application justified by need through GAR", refs := [⟨UsLaw.Cfr.T44.«s206.367», "c", some 8⟩], quote := "shall submit an application for a" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "a/2", some 2⟩, rules := [{ kind := .power, who := "Governor's Authorized Representative", what := "request Regional Administrator waive State review requirement", cond := ["applicant not subject to State authority", "State cannot legally participate"], quote := "may request the Regional Administrator to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "b/1", some 4⟩, rules := [{ kind := .duty, who := "local government", what := "develop application from annual operating budget including specified financial documentation", refs := [⟨UsLaw.Cfr.T44.«s206.364», "b/2", some 9⟩], quote := "loan application shall be developed from" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "local government", what := "accompany application with financial reports for prior 3 years and recent statement", quote := "Copies of the local government's financial" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "b/1/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "b/1/ii/A", some 7⟩, rules := [{ kind := .duty, who := "local government", what := "include statement identifying each fund included in annual operating budget", quote := "statement by the local government identifying" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "b/1/ii/B", some 8⟩, rules := [{ kind := .duty, who := "local government", what := "include copy of pertinent State statutes, ordinances, or regulations", quote := "copy of the pertinent State statutes" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "b/2", some 9⟩, rules := [{ kind := .definition, who := "operating budget", what := "document containing estimated expenditures and financing, or actual revenues/expenditures", quote := "For loan application purposes, the operating" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "b/3", some 10⟩, rules := [{ kind := .duty, who := "local government", what := "identify budget increases from new or expanded services unrelated to disaster", quote := "Budget increases due to increases in" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "b/4", some 11⟩, rules := [{ kind := .duty, who := "local government", what := "provide tax assessment information", quote := "applicant shall provide information concerning its" },
-        { kind := .effect, who := "local government", what := "uncollected or forgiven tax revenues do not count as legitimate loss", quote := "are not a legitimate revenue loss" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "b/5", some 12⟩, rules := [{ kind := .procedure, who := "local government", what := "estimate unreimbursed disaster-related municipal operating expenses", refs := [⟨UsLaw.Cfr.T44.«s206.366», "b", some 6⟩], quote := "Unreimbursed disaster-related expenses of a" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "c/1", some 14⟩, rules := [{ kind := .duty, who := "Assistant Administrator for Disaster Assistance Directorate", what := "approve loan to extent revenue loss and need are demonstrated", quote := "shall approve a community disaster loan" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "c/2", some 15⟩, rules := [{ kind := .permission, who := "local government", what := "resubmit revised application within 60 days of disapproval", cond := ["disapproved because of inadequacy of information"], when := "within 60 days of disapproval", quote := "revised application may be resubmitted by" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "d/1", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "d/1/i", some 18⟩, rules := [{ kind := .effect, who := "Community Disaster Loan", what := "loan capped at projected revenue loss plus projected unreimbursed operating expenses", quote := "amount of projected revenue loss plus" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "d/1/ii", some 19⟩, rules := [{ kind := .effect, who := "Community Disaster Loan", what := "loan capped at 25 percent of disaster fiscal year operating budget", amt := "<= 25% annual operating budget", quote := "25 percent of the local government's" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "d/2/i", some 21⟩, rules := [{ kind := .duty, who := "Assistant Administrator for Disaster Assistance Directorate", what := "execute Promissory Note co-signed by State", refs := [⟨UsLaw.Cfr.T44.«s206.364», "d/2/ii", some 22⟩], quote := "will execute a Promissory Note with" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.364», "d/2/ii", some 22⟩, rules := [{ kind := .duty, who := "local government", what := "pledge acceptable collateral security if State cannot legally cosign Note", cond := ["State cannot legally cosign Promissory Note"], quote := "local government must pledge collateral security" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 17, some 18, some 19, some 21, some 22] }
-
-noncomputable def c_s206_37 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.37», "a", some 0⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "provide written acknowledgment of Governor's request", quote := "shall provide written acknowledgment of the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.37», "b", some 1⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "prepare summary of preliminary damage assessment findings promptly", quote := "shall promptly prepare a summary of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.37», "c", some 2⟩, rules := [{ kind := .duty, who := "FEMA Administrator", what := "formulate recommendation to President with Governor's request", quote := "Administrator shall formulate a recommendation which" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.37», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "FEMA", what := "base major disaster recommendation on severity and resources", refs := [⟨UsLaw.Cfr.T44.«s206.37», "c", some 2⟩], quote := "recommendation will be based on a" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.37», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "FEMA", what := "recommend emergency declaration only when other resources inadequate", refs := [⟨UsLaw.Cfr.T44.«s206.37», "c", some 2⟩], quote := "Only after it has been determined" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.37», "d", some 5⟩, rules := [{ kind := .procedure, who := "FEMA", what := "base modified Federal emergency recommendation on section 502", refs := [⟨UsLaw.Usc.T42.«s5192», "", none⟩], quote := "recommendation will be based on a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s206_38 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.38», "a", some 0⟩, rules := [{ kind := .effect, who := "Governor of a State", what := "major disaster request may result in declaration or denial", quote := "major disaster declaration may result in" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.38», "b", some 1⟩, rules := [{ kind := .effect, who := "Governor of a State", what := "emergency request may result only in emergency declaration or denial", quote := "emergency declaration may result only in" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s209.4», "a", some 0⟩, rules := [{ kind := .duty, who := "FEMA", what := "allocate funds based on eligible participating properties and values", quote := "We will allocate available funds based" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.4», "b", some 1⟩, rules := [{ kind := .power, who := "FEMA", what := "reallocate funds without adequate received and approved applications", quote := "We may reallocate funds for which" },
+        { kind := .duty, who := "FEMA", what := "obligate most available funds within 12 months after application deadline", exc := ["extenuating circumstances exist"], when := "within 12 months following deadline", quote := "We will obligate most available funds" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s206_39 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.39»,
+noncomputable def c_s209_5 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s209.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.39», "a", some 0⟩, rules := [{ kind := .duty, who := "FEMA Administrator", what := "promptly notify Governor and Federal agencies of Presidential declaration", quote := "Governor will be promptly notified by" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.39», "b", some 1⟩, rules := [{ kind := .duty, who := "FEMA Administrator", what := "promptly notify Governor of determination denying requested declaration", quote := "Governor will be promptly notified by" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.39», "c", some 2⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "promptly notify Governor of eligible assistance and areas", quote := "will promptly notify the Governor of" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s206_4 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.4», "", none⟩, rules := [{ kind := .duty, who := "State", what := "set forth in emergency plan required responsibilities and actions", refs := [⟨UsLaw.Cfr.T44.«s206.4», "", none⟩], quote := "State shall set forth in its" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_40 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.40», "a", some 0⟩, rules := [{ kind := .power, who := "Assistant Administrator for Disaster Assistance Directorate", what := "determine and designate types of assistance made available", quote := "authority to determine and designate the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.40», "b", some 1⟩, rules := [{ kind := .power, who := "Assistant Administrator for Disaster Assistance Directorate", what := "designate affected areas eligible for supplementary Federal assistance", quote := "authority to designate the affected areas" },
-        { kind := .duty, who := "Assistant Administrator for Disaster Assistance Directorate", what := "publish affected area designations in Federal Register", quote := "designations shall be published in the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.40», "c", some 2⟩, rules := [{ kind := .permission, who := "Governor of a State", what := "request additional areas or types of supplementary assistance", quote := "may request that additional areas or" },
-        { kind := .duty, who := "Assistant Administrator for Disaster Assistance Directorate", what := "publish additional assistance or areas in Federal Register", quote := "declaration will be published in the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.40», "d", some 3⟩, rules := [{ kind := .procedure, who := "Governor of a State", what := "submit supplemental request within 30 days", when := "within 30 days of incident termination or declaration", refs := [⟨UsLaw.Cfr.T44.«s206.40», "c", some 2⟩], quote := "must be submitted within 30 days" },
-        { kind := .power, who := "Assistant Administrator for Disaster Assistance Directorate", what := "extend 30-day period upon written request", refs := [⟨UsLaw.Cfr.T44.«s206.40», "c", some 2⟩], quote := "period may be extended by the" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s206_41 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.41», "a", some 0⟩, rules := [{ kind := .duty, who := "FEMA Administrator", what := "appoint Federal Coordinating Officer upon declaration", quote := "Deputy Administrator shall appoint an FCO" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.41», "b", some 1⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "designate Disaster Recovery Manager to exercise Regional Administrator authority", quote := "Regional Administrator shall designate a DRM" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.41», "c", some 2⟩, rules := [{ kind := .duty, who := "Governor of a State", what := "designate State Coordinating Officer upon declaration", quote := "Governor of the affected State shall" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.41», "d", some 3⟩, rules := [{ kind := .duty, who := "Governor of a State", what := "designate Governor's Authorized Representative in FEMA-State Agreement", quote := "Governor shall designate the GAR, who" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s206_42 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.42», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.42», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Federal Coordinating Officer", what := "make initial appraisal of urgently needed assistance", refs := [⟨UsLaw.Cfr.T44.«s206.42», "a", some 0⟩], quote := "Make an initial appraisal of the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.42», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Federal Coordinating Officer", what := "establish field offices and Disaster Application Centers", refs := [⟨UsLaw.Cfr.T44.«s206.42», "a", some 0⟩], quote := "establish field offices and Disaster Application" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.42», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Federal Coordinating Officer", what := "coordinate relief administration among government and voluntary organizations", refs := [⟨UsLaw.Cfr.T44.«s206.42», "a", some 0⟩], quote := "Coordinate the administration of relief, including" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.42», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Federal Coordinating Officer", what := "verify Federal agencies perform disaster assistance roles", refs := [⟨UsLaw.Cfr.T44.«s206.42», "a", some 0⟩], quote := "Undertake appropriate action to make certain" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.42», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Federal Coordinating Officer", what := "assist citizens and officials in obtaining entitled assistance", refs := [⟨UsLaw.Cfr.T44.«s206.42», "a", some 0⟩], quote := "Take other action, consistent with the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.42», "b", some 6⟩, rules := [{ kind := .duty, who := "State Coordinating Officer", what := "coordinate disaster assistance and implement State emergency plan", quote := "SCO coordinates State and local disaster" },
-        { kind := .duty, who := "State Coordinating Officer", what := "ensure local jurisdictions are informed of declaration designations", quote := "responsibility of the SCO to ensure" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s206_43 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.43», "", none⟩, rules := [{ kind := .power, who := "Federal Coordinating Officer", what := "activate and deploy emergency support teams", quote := "may activate emergency support teams, composed" },
-        { kind := .power, who := "Federal Coordinating Officer", what := "direct Federal agencies to detail personnel to temporary duty", quote := "Any Federal agency can be directed" },
-        { kind := .right, who := "detailed personnel", what := "retain seniority, pay, and employee status during detail", quote := "without loss of seniority, pay, or" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_44 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.44», "a", some 0⟩, rules := [{ kind := .duty, who := "Governor of a State", what := "execute FEMA-State Agreement upon major disaster or emergency", quote := "Governor, acting for the State, and" },
-        { kind := .duty, who := "Regional Administrator", what := "execute FEMA-State Agreement upon major disaster or emergency", quote := "FEMA Regional Administrator or his/her designee" },
-        { kind := .prohibition, who := "FEMA", what := "provide funding or direct assistance before Agreement signed", exc := ["essential emergency services or housing assistance needed"], quote := "No FEMA funding will be authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.44», "b", some 1⟩, rules := [{ kind := .effect, who := "FEMA-State Agreement", what := "describes incident, assistance, and commitments for disaster alleviation", quote := "describes the incident and the incident" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.44», "c", some 2⟩, rules := [{ kind := .permission, who := "Governor's Authorized Representative", what := "sign properly executed amendments to Agreement", quote := "may be signed by the GAR" },
-        { kind := .permission, who := "Regional Administrator", what := "sign properly executed amendments to Agreement", quote := "and the Regional Administrator or his/her" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.44», "d", some 3⟩, rules := [{ kind := .effect, who := "FEMA-State Agreement", what := "may not be required in modified Federal emergency", quote := "Agreement may or may not be" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s206_45 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.45», "a", some 0⟩, rules := [{ kind := .power, who := "Assistant Administrator and Chief Financial Officer", what := "lend or advance non-Federal share of assistance to State", cond := ["State applicant unable to assume responsibility", "damages overwhelming and severe", "applicants not delinquent to FEMA"], refs := [⟨UsLaw.Cfr.T44.«s206.45», "a/1", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.45», "a/2", some 4⟩, ⟨UsLaw.Cfr.T44.«s206.45», "a/3", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.45», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.45», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.45», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.45», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.45», "a/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.45», "b", some 6⟩, rules := [{ kind := .duty, who := "State", what := "repay loan made under paragraph (a) to United States", refs := [⟨UsLaw.Cfr.T44.«s206.45», "a", some 0⟩], quote := "" },
-        { kind := .duty, who := "Governor", what := "include repayment schedule as part of request for advance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.45», "b/1", some 7⟩, rules := [{ kind := .duty, who := "State", what := "repay loan principal disbursed plus interest under approved schedule", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.45», "b/2", some 8⟩, rules := [{ kind := .duty, who := "FEMA", what := "offset delinquent amounts against disaster or other monies due", cond := ["State fails to make scheduled payments"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.45», "c", some 9⟩, rules := [{ kind := .effect, who := "loan or advance under paragraph (a)", what := "bears simple interest at Treasury Secretary determined rate", refs := [⟨UsLaw.Cfr.T44.«s206.45», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s206_46 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.46», "a", some 0⟩, rules := [{ kind := .right, who := "Governor", what := "appeal denial of major disaster or emergency declaration request", when := "within 30 days after denial letter date", quote := "" },
-        { kind := .procedure, who := "Governor", what := "submit reconsideration request to President through Regional Administrator", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.46», "b", some 1⟩, rules := [{ kind := .right, who := "Governor or GAR", what := "appeal denial of requested assistance types or areas", when := "within 30 days of denial letter date", quote := "" },
-        { kind := .procedure, who := "Governor or GAR", what := "send reconsideration request to Assistant Administrator through Regional Administrator", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.46», "c", some 2⟩, rules := [{ kind := .right, who := "Governor", what := "appeal denial of advance of non-Federal share", when := "within 30 days of denial letter date", quote := "" },
-        { kind := .procedure, who := "Governor", what := "send reconsideration request to Assistant Administrator through Regional Administrator", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.46», "d", some 3⟩, rules := [{ kind := .power, who := "Assistant Administrator", what := "extend 30-day appeal period upon timely written request", cond := ["legitimate basis for extension exists"], refs := [⟨UsLaw.Cfr.T44.«s206.46», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s206.46», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.46», "c", some 2⟩], quote := "" },
-        { kind := .right, who := "Governor", what := "request time extension for paragraph (a) or (c) appeal", refs := [⟨UsLaw.Cfr.T44.«s206.46», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s206.46», "c", some 2⟩], quote := "" },
-        { kind := .right, who := "Governor or GAR", what := "submit time extension request for paragraph (b) appeal", refs := [⟨UsLaw.Cfr.T44.«s206.46», "b", some 1⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s206_47 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.47»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.47», "a", some 0⟩, rules := [{ kind := .effect, who := "FEMA", what := "pays 75 percent of eligible cost of work", exc := ["Federal share is increased under this section"], amt := "75%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.47», "b", some 1⟩, rules := [{ kind := .duty, who := "FEMA", what := "recommend increasing Federal cost share to at most 90 percent", cond := ["Federal obligations meet or exceed qualifying per capita threshold"], amt := "<= 90%", refs := [⟨UsLaw.Cfr.T44.«s206.47», "b/1", some 2⟩, ⟨UsLaw.Cfr.T44.«s206.47», "b/2", some 3⟩, ⟨UsLaw.Cfr.T44.«s206.47», "b/3", some 4⟩, ⟨UsLaw.Cfr.T44.«s206.47», "b/4", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.47», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.47», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.47», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.47», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.47», "c", some 6⟩, rules := [{ kind := .duty, who := "FEMA", what := "consider impact of major disaster declarations during preceding 12 months", when := "determining whether to recommend cost-share adjustment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.47», "d", some 7⟩, rules := [{ kind := .power, who := "FEMA", what := "recommend up to 100 percent funding for emergency work", cond := ["warranted by needs of disaster"], amt := "<= 100%", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s206_48 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.48»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "", none⟩, rules := [{ kind := .purpose, who := "FEMA", what := "primary factors considered when evaluating Governor's major disaster request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "a", some 0⟩, rules := [{ kind := .duty, who := "FEMA", what := "evaluate specified factors for Public Assistance Program need", refs := [⟨UsLaw.Cfr.T44.«s206.48», "a/1", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.48», "a/2", some 2⟩, ⟨UsLaw.Cfr.T44.«s206.48», "a/3", some 3⟩, ⟨UsLaw.Cfr.T44.«s206.48», "a/4", some 4⟩, ⟨UsLaw.Cfr.T44.«s206.48», "a/5", some 5⟩, ⟨UsLaw.Cfr.T44.«s206.48», "a/6", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b", some 7⟩, rules := [{ kind := .duty, who := "FEMA", what := "evaluate specified factors for Individual Assistance Program need", refs := [⟨UsLaw.Cfr.T44.«s206.48», "b/1", some 8⟩, ⟨UsLaw.Cfr.T44.«s206.48», "b/2", some 17⟩, ⟨UsLaw.Cfr.T44.«s206.48», "b/3", some 25⟩, ⟨UsLaw.Cfr.T44.«s206.48», "b/4", some 34⟩, ⟨UsLaw.Cfr.T44.«s206.48», "b/5", some 38⟩, ⟨UsLaw.Cfr.T44.«s206.48», "b/6", some 39⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/1/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/1/i/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/1/i/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/1/i/C", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/1/i/D", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/1/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/1/ii/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/1/ii/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/2/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/2/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/2/iii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/2/iv", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/2/v", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/2/vi", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/2/vii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/3", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/3/i", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/3/ii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/3/iii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/3/iv", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/3/v", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/3/vi", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/3/vii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/3/viii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/4", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/4/i", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/4/ii", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/4/iii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/5", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.48», "b/6", some 39⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
-
-noncomputable def c_s206_5 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.5», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator, Assistant Administrator, or Regional Administrator", what := "direct any Federal agency to utilize authorities and resources", when := "in any declared major disaster", refs := [⟨UsLaw.Cfr.T44.«s206.5», "a", some 0⟩], quote := "may direct any Federal agency to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.5», "b", some 1⟩, rules := [{ kind := .power, who := "Administrator, Assistant Administrator, or Regional Administrator", what := "direct any Federal agency to utilize authorities and resources", when := "in any declared emergency", refs := [⟨UsLaw.Cfr.T44.«s206.5», "b", some 1⟩], quote := "may direct any Federal agency to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.5», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.5», "c/1", some 3⟩, rules := [{ kind := .power, who := "Administrator, Assistant Administrator, or Regional Administrator", what := "direct any Federal agency to provide equipment and resources", when := "in declared major disaster or emergency", refs := [⟨UsLaw.Cfr.T44.«s206.5», "c", some 2⟩], quote := "may direct any Federal agency to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.5», "c/2", some 4⟩, rules := [{ kind := .power, who := "Administrator, Assistant Administrator, or Regional Administrator", what := "direct any Federal agency to distribute consumable supplies", when := "in declared major disaster or emergency", refs := [⟨UsLaw.Cfr.T44.«s206.5», "c", some 2⟩], quote := "may direct any Federal agency to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.5», "c/3", some 5⟩, rules := [{ kind := .power, who := "Administrator, Assistant Administrator, or Regional Administrator", what := "direct any Federal agency to perform authorized emergency services", when := "in declared major disaster or emergency", refs := [⟨UsLaw.Cfr.T44.«s206.5», "c", some 2⟩], quote := "may direct any Federal agency to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.5», "d", some 6⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "provide disaster assistance reports and information requested", refs := [⟨UsLaw.Cfr.T44.«s206.5», "d", some 6⟩], quote := "Federal agencies shall provide any reports" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.5», "e", some 7⟩, rules := [{ kind := .effect, who := "assistance furnished under (a), (b), or (c)", what := "subject to criteria provided by Assistant Administrator", refs := [⟨UsLaw.Cfr.T44.«s206.5», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s206.5», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.5», "c", some 2⟩], quote := "is subject to the criteria provided" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.5», "f", some 8⟩, rules := [{ kind := .effect, who := "assistance under (a), (b), or (c)", what := "does not affect independent disaster assistance authority", refs := [⟨UsLaw.Cfr.T44.«s206.5», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s206.5», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.5», "c", some 2⟩], quote := "does not apply to nor shall" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.5», "g", some 9⟩, rules := [{ kind := .permission, who := "any Federal agency", what := "accept and utilize State or local services and resources", cond := ["with consent of State or local government"], refs := [⟨UsLaw.Cfr.T44.«s206.5», "g", some 9⟩], quote := "may accept and utilize, with the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.5», "h", some 10⟩, rules := [{ kind := .power, who := "Federal agency administering assistance program", what := "modify or waive administrative conditions for assistance", cond := ["requested by applicant State or local authorities"], when := "for a major disaster", refs := [⟨UsLaw.Cfr.T44.«s206.5», "h", some 10⟩], quote := "modify or waive, for a major" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s206_6 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.6», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator, Assistant Administrator, or Regional Administrator", what := "direct Federal agencies to donate or loan equipment", when := "in any major disaster or emergency", refs := [⟨UsLaw.Cfr.T44.«s206.6», "a", some 0⟩], quote := "may direct Federal agencies to donate" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.6», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "certify surplus property is usable and necessary", refs := [⟨UsLaw.Cfr.T44.«s206.6», "b", some 1⟩], quote := "State shall certify that the surplus" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s206_61 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.61», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "identify forms of assistance available under emergency declaration", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_62 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.62», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.62», "a", some 0⟩, rules := [{ kind := .power, who := "Regional Administrator or Administrator", what := "direct Federal agency to utilize authorities and resources", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.62», "b", some 1⟩, rules := [{ kind := .power, who := "Regional Administrator or Administrator", what := "coordinate all disaster relief assistance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.62», "c", some 2⟩, rules := [{ kind := .power, who := "Regional Administrator or Administrator", what := "provide technical and advisory assistance to State and local governments", refs := [⟨UsLaw.Cfr.T44.«s206.62», "c/1", some 3⟩, ⟨UsLaw.Cfr.T44.«s206.62», "c/2", some 4⟩, ⟨UsLaw.Cfr.T44.«s206.62», "c/3", some 5⟩, ⟨UsLaw.Cfr.T44.«s206.62», "c/4", some 6⟩, ⟨UsLaw.Cfr.T44.«s206.62», "c/5", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.62», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.62», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.62», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.62», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.62», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.62», "d", some 8⟩, rules := [{ kind := .power, who := "Regional Administrator or Administrator", what := "provide emergency assistance through Federal agencies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.62», "e", some 9⟩, rules := [{ kind := .power, who := "Regional Administrator or Administrator", what := "remove debris under section 407 of Stafford Act", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.62», "f", some 10⟩, rules := [{ kind := .power, who := "Regional Administrator or Administrator", what := "provide assistance under section 408 of Stafford Act", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.62», "g", some 11⟩, rules := [{ kind := .power, who := "Regional Administrator or Administrator", what := "assist State and local governments in distributing supplies", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s206_63 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.63», "", none⟩, rules := [{ kind := .effect, who := "emergency declaration assistance", what := "limited to immediate and short-term essential assistance", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_64 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.64»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.64», "", none⟩, rules := [{ kind := .duty, who := "entities providing emergency assistance", what := "operate under coordination of Federal Coordinating Officer", when := "after emergency declaration by President", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_65 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.65», "", none⟩, rules := [{ kind := .effect, who := "Federal share for assistance", what := "not less than 75 percent of eligible costs", amt := ">= 75%", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s206_66 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.66»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.66», "", none⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "provide total assistance exceeding $5,000,000 in given emergency declaration", exc := ["Administrator determines continuing required assistance meets statutory criteria"], amt := "$5,000,000", refs := [⟨UsLaw.Cfr.T44.«s206.66», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s206.66», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.66», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.66», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.66», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.66», "c", some 2⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s209.5», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.5», "a", some 0⟩, rules := [{ kind := .right, who := "State and local governments", what := "apply to the State for a grant", quote := "State and local governments" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.5», "b", some 1⟩, rules := [{ kind := .right, who := "Indian tribes or authorized tribal organizations", what := "apply to the State or directly to FEMA", quote := "Indian tribes or authorized tribal organizations" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.5», "c", some 2⟩, rules := [{ kind := .right, who := "Qualified private nonprofit organizations", what := "apply to the State for a grant", quote := "Qualified private nonprofit organizations." }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s206_67 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.67»,
+noncomputable def c_s209_6 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s209.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.67», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "report to Congress and propose additional legislation if necessary", when := "limitation described in § 206.66 is exceeded", refs := [⟨UsLaw.Cfr.T44.«s206.66», "", none⟩], quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T44.«s209.6», "a", some 0⟩, rules := [{ kind := .effect, who := "grant authority", what := "covers acquiring floodprone properties, structure demolition or relocation, and elevation", refs := [⟨UsLaw.Cfr.T44.«s209.10», "h/i", some 8⟩], quote := "This grant authority is for projects" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.6», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.6», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State", what := "complete cost-effectiveness analysis per FEMA guidance and approved methodology", quote := "State will complete an analysis of" },
+        { kind := .duty, who := "FEMA", what := "review the State's cost-effectiveness analysis", quote := "We will review the State's analysis" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.6», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.6», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "project", what := "include only acquisition properties whose owner voluntarily agrees to sell", quote := "owner agrees to sell voluntarily" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.6», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "project", what := "include only properties within 100-year floodplain", quote := "Are within the 100-year floodplain" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.6», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "project", what := "include only properties made uninhabitable by FY 1999 or 2000 disasters", quote := "made uninhabitable (as certified by an" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.6», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "project", what := "include only acquisition properties with pre-event fair market value under $300,000", exc := ["submitted for buyout under Pub. L. 106-113"], amt := "$300,000", quote := "pre-event fair market value of less" },
+        { kind := .duty, who := "Federal share or offer", what := "not exceed $225,000 for Pub. L. 106-113 buyout properties", cond := ["submitted for buyout under Pub. L. 106-113"], amt := "$225,000", quote := "Federal share or offer for any" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.6», "b/2/v", some 8⟩, rules := [{ kind := .duty, who := "project", what := "include only properties serving as owner's principal residence", quote := "Served as the principal residence for" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.6», "b/3", some 9⟩, rules := [{ kind := .duty, who := "project", what := "conform with 44 CFR part 9 and environmental preservation laws", quote := "Conform with 44 CFR part 9" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.6», "c", some 10⟩, rules := [{ kind := .permission, who := "non-citizen non-qualified alien owner", what := "receive current fair market value for property", quote := "may receive current fair market value" },
+        { kind := .prohibition, who := "non-citizen non-qualified alien owner", what := "receive additional amounts for pre-event fair market value", quote := "may not receive additional amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.6», "d", some 11⟩, rules := [{ kind := .effect, who := "Pub. L. 106-113 funds", what := "limited to use for acquisition purposes only", quote := "limited to use for acquisition purposes" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s206_7 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.7»,
+noncomputable def c_s209_7 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s209.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.7», "", none⟩, rules := [{ kind := .duty, who := "FEMA", what := "issue directives in writing and specify task and criteria", refs := [⟨UsLaw.Cfr.T44.«s206.7», "", none⟩], quote := "All directives, known as mission assignments," }] }],
-    worded := [none] }
-
-noncomputable def c_s206_8 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator, Assistant Administrator, Regional Administrator, or Regional Director", what := "provide assistance with or without compensation", refs := [⟨UsLaw.Cfr.T44.«s206.5», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s206.5», "b", some 1⟩], quote := "may be provided with or without" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Administrator, Assistant Administrator, Regional Administrator, or Regional Director", what := "approve reimbursement of costs under independent disaster authorities", refs := [⟨UsLaw.Cfr.T44.«s206.8», "b", some 1⟩], quote := "may not approve reimbursement of costs" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "c/1", some 3⟩, rules := [{ kind := .power, who := "Administrator, Assistant Administrator, Regional Administrator, or Regional Director", what := "approve reimbursement of overtime, travel, and per diem", refs := [⟨UsLaw.Cfr.T44.«s206.8», "c", some 2⟩], quote := "may approve reimbursement of the following" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "c/2", some 4⟩, rules := [{ kind := .power, who := "Administrator, Assistant Administrator, Regional Administrator, or Regional Director", what := "approve reimbursement of temporary personnel wages, travel, per diem", refs := [⟨UsLaw.Cfr.T44.«s206.8», "c", some 2⟩], quote := "may approve reimbursement of the following" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "c/3", some 5⟩, rules := [{ kind := .power, who := "Administrator, Assistant Administrator, Regional Administrator, or Regional Director", what := "approve reimbursement of travel and per diem of military", refs := [⟨UsLaw.Cfr.T44.«s206.8», "c", some 2⟩], quote := "may approve reimbursement of the following" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "c/4", some 6⟩, rules := [{ kind := .power, who := "Administrator, Assistant Administrator, Regional Administrator, or Regional Director", what := "approve reimbursement of contracted work, services, and materials", refs := [⟨UsLaw.Cfr.T44.«s206.8», "c", some 2⟩], quote := "may approve reimbursement of the following" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "c/5", some 7⟩, rules := [{ kind := .power, who := "Administrator, Assistant Administrator, Regional Administrator, or Regional Director", what := "approve reimbursement of materials, equipment, and supplies from stock", refs := [⟨UsLaw.Cfr.T44.«s206.8», "c", some 2⟩], quote := "may approve reimbursement of the following" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "c/6", some 8⟩, rules := [{ kind := .power, who := "Administrator, Assistant Administrator, Regional Administrator, or Regional Director", what := "approve reimbursement of trust or revolving fund costs required", refs := [⟨UsLaw.Cfr.T44.«s206.8», "c", some 2⟩], quote := "may approve reimbursement of the following" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "c/7", some 9⟩, rules := [{ kind := .power, who := "Administrator, Assistant Administrator, Regional Administrator, or Regional Director", what := "approve reimbursement of other justified or agreed costs", refs := [⟨UsLaw.Cfr.T44.«s206.8», "c", some 2⟩], quote := "may approve reimbursement of the following" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "d", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "d/1", some 11⟩, rules := [{ kind := .permission, who := "Federal agencies", what := "submit requests for reimbursement greater than $1,000 anytime", amt := "> $1000", refs := [⟨UsLaw.Cfr.T44.«s206.8», "d/1", some 11⟩], quote := "may submit requests for reimbursement of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "d/2", some 12⟩, rules := [{ kind := .duty, who := "agency", what := "document reimbursement request with specific object class details", refs := [⟨UsLaw.Cfr.T44.«s206.8», "d/2", some 12⟩], quote := "agency shall document its request for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "d/3", some 13⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "cite specific mission assignment and disaster identification number", refs := [⟨UsLaw.Cfr.T44.«s206.8», "d/3", some 13⟩], quote := "Reimbursement requests shall cite the specific" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "d/4", some 14⟩, rules := [{ kind := .duty, who := "agency", what := "direct reimbursement requests to Regional Administrator", exc := ["otherwise agreed"], refs := [⟨UsLaw.Cfr.T44.«s206.8», "d/4", some 14⟩], quote := "agency shall direct all requests for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.8», "d/5", some 15⟩, rules := [{ kind := .duty, who := "Federal agency requesting reimbursement", what := "retain records for 3 years accessible for audit", when := "3 years from final billing date", refs := [⟨UsLaw.Cfr.T44.«s206.8», "d/5", some 15⟩], quote := "retain all financial records, supporting documents," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s206_9 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s206.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s206.9», "", none⟩, rules := [{ kind := .exemption, who := "Federal Government", what := "not liable for discretionary function or duty claims", refs := [⟨UsLaw.Cfr.T44.«s206.9», "", none⟩], quote := "Federal Government shall not be liable" }] }],
-    worded := [none] }
-
-noncomputable def c_s62_21 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s62.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s62.21», "a", some 0⟩, rules := [{ kind := .duty, who := "servicing agent", what := "arrange prompt adjustment, settlement, and payment of claims", quote := "servicing agent shall arrange for" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.21», "b", some 1⟩, rules := [{ kind := .duty, who := "servicing agent", what := "adjust losses and settle claims per policy and regulations", quote := "All adjustment of losses and" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s209.7», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "identify and select eligible buyout projects consistent with Mitigation Plan", quote := "State's responsibility to identify and select" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.7», "b", some 1⟩, rules := [{ kind := .duty, who := "States", what := "set priorities in mitigation plan for selecting projects", quote := "States will set priorities in their" },
+        { kind := .duty, who := "States and subgrantees", what := "prioritize and include all eligible repetitive loss properties in submissions", quote := "priority consideration to projects for acquisition" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s62_22 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s62.22»,
+noncomputable def c_s209_8 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s209.8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s62.22», "a", some 0⟩, rules := [{ kind := .right, who := "claimant", what := "file suit in U.S. District Court within one year", when := "within one year of disallowance", refs := [⟨UsLaw.Usc.T42.«s4072», "", none⟩], quote := "claimant within one year after" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.22», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "serve process on US Attorney, Attorney General, and Administrator", refs := [⟨UsLaw.Usc.T42.«s4071», "", none⟩], quote := "Service of process for all" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "process subgrants to applicants per 44 CFR part 13", quote := "responsible for processing subgrants to applicants" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "b", some 1⟩, rules := [{ kind := .duty, who := "FEMA", what := "establish deadlines for States to submit applications", quote := "We will establish deadlines for States" },
+        { kind := .duty, who := "States", what := "set local application deadlines", quote := "States will set local application deadlines." },
+        { kind := .duty, who := "States", what := "forward all applications by date set by Regional Administrator", when := "not later than date set", quote := "forward all applications not later than" },
+        { kind := .duty, who := "States", what := "provide property information described in paragraph (c) within established timeframe", refs := [⟨UsLaw.Cfr.T44.«s209.8», "c", some 2⟩], quote := "States must provide to us the" },
+        { kind := .duty, who := "FEMA", what := "verify project eligibility estimates provided by States", quote := "We will verify project eligibility estimates" },
+        { kind := .duty, who := "FEMA", what := "perform independent verification for at least 50 percent of properties", amt := "50 percent", quote := "perform an independent verification of this" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c", some 2⟩, rules := [{ kind := .duty, who := "State", what := "forward application with specified forms, narrative, and certification to FEMA", refs := [⟨UsLaw.Cfr.T44.«s209.8», "c/1", some 3⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/2", some 4⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/3", some 5⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/4", some 6⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/5", some 7⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/6", some 8⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/7", some 9⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/8", some 10⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/9", some 13⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/10", some 32⟩], quote := "State will forward its application to" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/7", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/8", some 10⟩, rules := [{ kind := .duty, who := "State", what := "include specified commercial/industrial and historic preservation information in application narrative", refs := [⟨UsLaw.Cfr.T44.«s209.8», "c/8/i", some 11⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/8/ii", some 12⟩], quote := "Environmental and historic preservation information including" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/8/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/8/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9", some 13⟩, rules := [{ kind := .duty, who := "State", what := "include specified attachments for each property in project narrative", refs := [⟨UsLaw.Cfr.T44.«s209.8», "c/9/i", some 14⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/9/ii", some 15⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/9/iii", some 16⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/9/iv", some 17⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/9/v", some 18⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/9/vi", some 19⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/9/vii", some 20⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/9/viii", some 21⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/9/ix", some 22⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/9/x", some 23⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/9/xi", some 24⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/9/xii", some 30⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/9/xiii", some 31⟩], quote := "Attachments for each property as follows" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/iii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/iv", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/v", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/vi", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/vii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/viii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/ix", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/x", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/xi", some 24⟩, rules := [{ kind := .duty, who := "State", what := "include indications property meets definition of uninhabitable", refs := [⟨UsLaw.Cfr.T44.«s209.8», "c/9/xi/A", some 25⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/9/xi/B", some 28⟩, ⟨UsLaw.Cfr.T44.«s209.8», "c/9/xi/C", some 29⟩], quote := "Indications that the property will meet" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/xi/A", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/xi/A/1", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/xi/A/2", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/xi/B", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/xi/C", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/xii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/9/xiii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s209.8», "c/10", some 32⟩, rules := [{ kind := .duty, who := "FEMA", what := "review, verify, and approve, deny, or request information on determination", when := "within 60 days", quote := "review and verify the State's eligibility" },
+        { kind := .power, who := "Regional Administrator", what := "extend 60-day review timeframe if complicated issues arise", quote := "Regional Administrator may extend this timeframe" },
+        { kind := .power, who := "FEMA", what := "make final decisions on project funding approval", quote := "We have final approval authority for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
 
-noncomputable def c_s62_23 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s62.23»,
+noncomputable def c_s209_9 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s209.9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "a", some 0⟩, rules := [{ kind := .power, who := "Federal Insurance Administrator", what := "enter arrangements with property insurers to offer flood insurance", quote := "may enter into arrangements with" },
-        { kind := .permission, who := "WYO companies", what := "offer flood coverage to policyholders", quote := "may offer flood coverage to policyholders" },
-        { kind := .permission, who := "WYO companies", what := "sell flood coverage in authorized States", quote := "may sell flood insurance coverage in" },
-        { kind := .permission, who := "other WYO insurers", what := "offer flood coverage to pool members", quote := "may offer flood insurance coverage to" },
-        { kind := .permission, who := "other WYO insurers", what := "provide flood coverage in authorized States", quote := "may provide flood coverage in any" },
-        { kind := .duty, who := "WYO companies or other insurers", what := "use standard Financial Assistance/Subsidy Arrangement form and substance", quote := "must be in the form and" },
-        { kind := .duty, who := "FEMA", what := "publish terms for subscription to Arrangement", when := "at least six months before effective date", quote := "FEMA must publish in the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "b", some 1⟩, rules := [{ kind := .definition, who := "WYO Company", what := "any duly authorized insurer engaged in Program", quote := "Any duly authorized insurer so engaged" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "c", some 2⟩, rules := [{ kind := .power, who := "WYO Company", what := "arrange flood insurance issuance under Standard Flood Insurance Policy", refs := [⟨UsLaw.Cfr.T44.«s61.6», "", none⟩], quote := "authorized to arrange for the issuance" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "d", some 3⟩, rules := [{ kind := .duty, who := "WYO Company", what := "arrange adjustment, settlement, payment and defense of claims", quote := "shall arrange for the adjustment, settlement" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "e", some 4⟩, rules := [{ kind := .duty, who := "WYO Company", what := "use own customary standards, staff and resources", quote := "shall use its own customary standards" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "f", some 5⟩, rules := [{ kind := .duty, who := "Federal Insurance Administrator", what := "enter arrangements as guarantor with fiduciary relationship", quote := "will enter into arrangements with such" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "g", some 6⟩, rules := [{ kind := .effect, who := "WYO Company", what := "act as fiscal agent but not general agent", quote := "shall act as a fiscal agent" },
-        { kind := .effect, who := "Federal Government", what := "not proper party defendant in lawsuits on policies", quote := "not a proper party defendant in" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "h/1", some 8⟩, rules := [{ kind := .duty, who := "WYO Company", what := "encourage property insurance policyholders to purchase flood insurance", quote := "will encourage its present property insurance" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "h/2", some 9⟩, rules := [{ kind := .duty, who := "WYO Company", what := "establish procedures to carry out NFIP rating system", quote := "will establish procedures to carry out" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "h/3", some 10⟩, rules := [{ kind := .permission, who := "WYO Company", what := "follow customary billing practices to meet Federal rules", quote := "may follow its customary billing practices" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "h/4", some 11⟩, rules := [{ kind := .duty, who := "NFIP Bureau & Statistical Agent", what := "submit monthly analysis report to WYO Company and FIA", quote := "monthly report will be submitted to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "h/5", some 12⟩, rules := [{ kind := .duty, who := "WYO Company", what := "notify agent or producer upon rejecting application", cond := ["company rejects application"], quote := "agent or producer shall be notified" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "h/6", some 13⟩, rules := [{ kind := .duty, who := "WYO Company", what := "issue flood coverage on separate policy form", quote := "will be issued by the WYO" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "h/7", some 14⟩, rules := [{ kind := .duty, who := "WYO Company", what := "offer premium payment plans under § 61.10(a)(1) terms", refs := [⟨UsLaw.Cfr.T44.«s61.10», "a/1", some 1⟩], quote := "Premium payment plans must be offered" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "h/8", some 15⟩, rules := [{ kind := .prohibition, who := "WYO Companies", what := "assume NFIP business except at renewal time", exc := ["cancelling and rewriting for concurrent expiration"], quote := "will not be assumed by the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "h/8/i", some 16⟩, rules := [{ kind := .duty, who := "WYO companies", what := "adjust claims per company standards guided by NFIP manuals", quote := "will adjust claims in accordance with" },
-        { kind := .effect, who := "claim adjustments", what := "bind the FIA", quote := "adjustments shall be binding upon the" },
-        { kind := .permission, who := "WYO Company", what := "use staff adjusters, independent adjusters, or both", quote := "may use its staff adjusters, independent" },
-        { kind := .duty, who := "WYO Company", what := "detect fraud and coordinate findings with FIA", quote := "responsibility to try to detect fraud" },
-        { kind := .duty, who := "Write Your Own Company", what := "defend claims at company responsibility", quote := "responsibility for defending claims will be" },
-        { kind := .duty, who := "WYO Companies", what := "report claims in litigation to FIA upon joinder", quote := "Claims in litigation will be reported" },
-        { kind := .permission, who := "WYO Company", what := "forego subrogation by referring matter to FIA", quote := "may do so by referring the" },
-        { kind := .duty, who := "FIA", what := "forward subrogation cause of action to OCC or Agent", quote := "will forward the cause of action" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "h/9", some 17⟩, rules := [{ kind := .effect, who := "special allocated loss adjustment expenses", what := "include nonstaff attorney, engineering, and special investigation fees", quote := "expenses will include such items as" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "h/10", some 18⟩, rules := [{ kind := .duty, who := "WYO Company", what := "supervise flood claims adjustment by examiners and managers", quote := "examiners and managers will supervise the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "h/11", some 19⟩, rules := [{ kind := .duty, who := "WYO Company", what := "extend reasonable cooperation to FEMA Office of Chief Counsel", refs := [⟨UsLaw.Cfr.T44.«s62.23», "h/8/i", some 16⟩], quote := "will extend reasonable cooperation to FEMA's" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "j", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "j/1", some 21⟩, rules := [{ kind := .duty, who := "WYO Company", what := "have biennial audit of financial statements by CPA firm", quote := "Have a biennial audit of the" },
-        { kind := .duty, who := "CPA firm", what := "conduct audits under GAAS and Government Auditing Standards", quote := "must conduct its audits in accordance" },
-        { kind := .duty, who := "WYO Company", what := "file report of CPA biennial audit with FIA", quote := "must file with us (the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "j/2", some 22⟩, rules := [{ kind := .duty, who := "WYO Company", what := "participate in WYO Company/FIA Operation review", quote := "Participate in a WYO Company/FIA Operation" },
-        { kind := .duty, who := "FIA", what := "conduct review of company activities at least triennially", quote := "conduct a review of the WYO" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "j/3", some 23⟩, rules := [{ kind := .duty, who := "WYO Company", what := "meet reporting requirements of TRRP Plan and Accounting Manual", quote := "Meet the recording and reporting requirements" },
-        { kind := .duty, who := "Bureau and Statistical Agent", what := "submit monthly analysis report to WYO Company and FIA", quote := "monthly report will be submitted to the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "j/4", some 24⟩, rules := [{ kind := .duty, who := "WYO Company", what := "cooperate with FEMA CFO on Letter of Credit matters", quote := "Cooperate with FEMA's Chief Financial" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "j/5", some 25⟩, rules := [{ kind := .duty, who := "WYO Company", what := "cooperate with FIA in implementing claims reinspection program", quote := "Cooperate with FIA in the implementation" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "j/6", some 26⟩, rules := [{ kind := .duty, who := "WYO Company", what := "cooperate with FIA in verification of risk rating", quote := "Cooperate with FIA in the verification" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "j/7", some 27⟩, rules := [{ kind := .duty, who := "WYO Company", what := "cooperate with DHS OIG on fraud matters", quote := "Cooperate with DHS's Office of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "k", some 28⟩, rules := [{ kind := .power, who := "Federal Insurance Administrator", what := "grant exceptions to and waivers of Title 44 regulations", cond := ["good cause shown"], quote := "may grant exceptions to and waivers" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/1", some 30⟩, rules := [{ kind := .permission, who := "WYO Companies", what := "elect to participate in Mortgage Portfolio Protection Program", quote := "may, on a voluntary basis, elect" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/1/i", some 31⟩, rules := [{ kind := .other, who := "properties", what := "located within SFHAs of participating communities", scope := "MPPP", quote := "Are determined to be located within" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/1/ii", some 32⟩, rules := [{ kind := .other, who := "properties", what := "not covered by policy after notices without response", scope := "MPPP", quote := "Are not covered by a flood" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/2", some 33⟩, rules := [{ kind := .duty, who := "WYO Companies", what := "provide detailed implementation package to participating lending institutions", scope := "MPPP", quote := "must provide a detailed implementation package" },
-        { kind := .duty, who := "WYO Companies", what := "maintain evidence of compliance with paragraph (l)(3)", scope := "MPPP", refs := [⟨UsLaw.Cfr.T44.«s62.23», "l/3", some 34⟩], quote := "must also maintain evidence of compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/3", some 34⟩, rules := [{ kind := .duty, who := "lending institution", what := "send three notification letters before arbitrary flood insurance placement", refs := [⟨UsLaw.Cfr.T44.«s62.23», "l/4", some 35⟩, ⟨UsLaw.Cfr.T44.«s62.23», "l/5", some 42⟩, ⟨UsLaw.Cfr.T44.«s62.23», "l/6", some 43⟩], quote := "being sent three notification letters as" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/4", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/4/i", some 36⟩, rules := [{ kind := .duty, who := "initial notification letter", what := "state requirements of Flood Disaster Protection Act of 1973", quote := "State the requirements of the Flood" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/4/ii", some 37⟩, rules := [{ kind := .duty, who := "initial notification letter", what := "announce mortgagor property is in special flood hazard area", quote := "Announce the determination that the mortgagor's" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/4/iii", some 38⟩, rules := [{ kind := .duty, who := "initial notification letter", what := "describe challenge procedure", quote := "Describe the procedure to follow should" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/4/iv", some 39⟩, rules := [{ kind := .duty, who := "initial notification letter", what := "request evidence of valid policy or encourage prompt SFIP", quote := "Request evidence of a valid flood" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/4/v", some 40⟩, rules := [{ kind := .duty, who := "initial notification letter", what := "advise MPPP premium is significantly higher than SFIP", quote := "Advise that the premium for a" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/4/vi", some 41⟩, rules := [{ kind := .duty, who := "initial notification letter", what := "advise lender will purchase MPPP policy absent coverage evidence", quote := "Advise that a MPPP policy will" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/5", some 42⟩, rules := [{ kind := .duty, who := "second notification letter", what := "remind mortgagor of previous notice and provide same information", quote := "remind the mortgagor of the previous" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/6", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/6/i", some 44⟩, rules := [{ kind := .duty, who := "final notification letter", what := "enclose copy of MPPP policy and Declarations Page", quote := "Enclose a copy of the flood" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/6/ii", some 45⟩, rules := [{ kind := .duty, who := "final notification letter", what := "advise policy purchased due to failure to respond", quote := "Advise that the policy was purchased" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.23», "l/6/iii", some 46⟩, rules := [{ kind := .duty, who := "final notification letter", what := "remind of lower cost coverage and advise cancellation terms", quote := "Remind the insured that similar coverage" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46] }
-
-noncomputable def c_s62_24 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s62.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s62.24», "", none⟩, rules := [{ kind := .duty, who := "applicant companies", what := "meet standards for capability, reporting, and program commitment", refs := [⟨UsLaw.Cfr.T44.«s62.24», "b", some 7⟩], quote := "must meet standards for financial capability" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.24», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.24», "a/1", some 1⟩, rules := [{ kind := .duty, who := "private insurance company", what := "be licensed property insurance company", quote := "Be a licensed property insurance company" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.24», "a/2", some 2⟩, rules := [{ kind := .duty, who := "private insurance company", what := "have five-year history of writing property insurance", quote := "Have a five (5) year history" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.24», "a/3", some 3⟩, rules := [{ kind := .duty, who := "private insurance company", what := "disclose legal proceedings and settlements from prior five years", quote := "Disclose any legal proceedings, suspensions, judgments" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.24», "a/4", some 4⟩, rules := [{ kind := .duty, who := "private insurance company", what := "submit most recent NAIC annual statement", quote := "Submit its most recent National Association" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.24», "a/5", some 5⟩, rules := [{ kind := .duty, who := "private insurance company", what := "submit risk-based capital and surplus information", quote := "Submit information, as data become available" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.24», "a/6", some 6⟩, rules := [{ kind := .duty, who := "private insurance company", what := "submit last State or regional audit", quote := "Submit its last State or regional" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.24», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.24», "b/1", some 8⟩, rules := [{ kind := .duty, who := "public entity risk-sharing organization", what := "have State authority to provide property coverage to members", quote := "Have authority by a State to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.24», "b/2", some 9⟩, rules := [{ kind := .duty, who := "public entity risk-sharing organization", what := "have five-year history of writing property coverage", quote := "Have a five (5) year history" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.24», "b/3", some 10⟩, rules := [{ kind := .duty, who := "public entity risk-sharing organization", what := "disclose legal proceedings and settlements from prior five years", quote := "Disclose any legal proceedings, suspensions, judgments" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.24», "b/4", some 11⟩, rules := [{ kind := .duty, who := "public entity risk-sharing organization", what := "submit two recent annual audits and risk-based capital information", quote := "Submit its most recent two annual" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.24», "c", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "pass TRRP test processing flood insurance", exc := ["test requirement is waived"], quote := "must also pass a test to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s62.24», "d", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "submit program plans, vendor identifications, and corporate contacts", quote := "will submit information concerning its plans" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s63_1 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.1», "", none⟩, rules := [{ kind := .purpose, who := "part 63", what := "implement section 1306(c) of National Flood Insurance Act of 1968", quote := "purpose of this part is to" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s209.9», "", none⟩, rules := [{ kind := .permission, who := "State", what := "appeal any project funding decision in writing to Regional Administrator", quote := "State may appeal any decision that" },
+        { kind := .duty, who := "State", what := "submit appeal specifying monetary dispute and justifying provisions", quote := "appeal must specify the monetary figure" },
+        { kind := .duty, who := "applicant", what := "appeal within 60 days of receiving FEMA funding decision", when := "within 60 days of receipt", quote := "applicant must appeal within 60 days" },
+        { kind := .duty, who := "State", what := "forward applicant or subgrantee appeal to Regional Administrator within 60 days", when := "within 60 days of receipt", quote := "forward any appeal from an applicant" },
+        { kind := .duty, who := "Regional Administrator", what := "notify State in writing of decision or need for information", when := "within 90 days following receipt", quote := "Regional Administrator will notify the State" }] }],
     worded := [none] }
 
-noncomputable def c_s63_10 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.10»,
+noncomputable def c_s25_1 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s25.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.10», "", none⟩, rules := [{ kind := .duty, who := "insurer", what := "include contractor as joint payee on payment instrument", cond := ["contractor used"], exc := ["contractor already paid"], quote := "shall include that contractor as a joint payee" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s25.1», "", none⟩, rules := [{ kind := .effect, who := "regulations and procedures for complying with Act", what := "set forth in 49 CFR part 24", refs := [⟨UsLaw.Usc.T42.«s4601», "", none⟩], quote := "are set forth in 49 CFR" }] }],
     worded := [none] }
 
-noncomputable def c_s63_11 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.11»,
+noncomputable def c_s295_1 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.11», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.11», "a", some 0⟩, rules := [{ kind := .effect, who := "commitment requirement before October 1, 1989", what := "satisfied by condemnation or certification before October 1, 1989", refs := [⟨UsLaw.Cfr.T44.«s63.2», "", none⟩], quote := "either a condemnation in accordance with § 63.2" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.11», "b", some 1⟩, rules := [{ kind := .effect, who := "commitment requirement before October 1, 1989", what := "satisfied by receipt of policyholder's notice of claim", quote := "notice of claim for benefits under section 1306(c)" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s63_12 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.12», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.12», "a/1", some 1⟩, rules := [{ kind := .effect, who := "setback requirements in section 1306(c)(5) of the Act", what := "apply to involved structure wherever located", cond := ["benefits paid under section 1306(c)"], quote := "To the structure involved wherever it is located" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.12», "a/2", some 2⟩, rules := [{ kind := .effect, who := "setback requirements in section 1306(c)(5) of the Act", what := "apply to subsequent structures on parcel of involved structure", cond := ["benefits paid under section 1306(c)"], quote := "To any other structure subsequently constructed" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.12», "b", some 3⟩, rules := [{ kind := .duty, who := "owner of relocated structure", what := "comply with flood plain management criteria in § 60.3", refs := [⟨UsLaw.Cfr.T44.«s60.3», "", none⟩], quote := "must comply with the flood plain management criteria" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s63_13 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.13», "", none⟩, rules := [{ kind := .purpose, who := "subpart B of 44 CFR 63", what := "establish criteria for State certification of imminent collapse structures", quote := "The purpose of this subpart is to establish" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s295.1», "", none⟩, rules := [{ kind := .purpose, who := "FEMA", what := "implement CGFAA to evaluate and pay claims", quote := "This part implements the Cerro Grande Fire" }] }],
     worded := [none] }
 
-noncomputable def c_s63_14 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.14»,
+noncomputable def c_s295_10 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.14», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.14», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "prohibit new construction and relocation seaward of erosion setback", quote := "A state-wide requirement that prohibits new construction" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.14», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "maintain established database of mean annual erosion rates", quote := "An established, complete and functional data base" }] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T44.«s295.10», "a", some 0⟩, rules := [{ kind := .right, who := "Injured Person", what := "bring claim under CGFAA by filing Notice", quote := "Any Injured Person may bring a claim" },
+        { kind := .prohibition, who := "OCGFC", what := "accept claim submitted on other form", quote := "claim submitted on any form other than" },
+        { kind := .duty, who := "Claimant", what := "provide brief description of each Loss", quote := "Claimant must provide a brief description of" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.10», "b", some 1⟩, rules := [{ kind := .permission, who := "Household", what := "submit single Notice of Loss", cond := ["all Injured Persons are identified"], quote := "single Notice of Loss may be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.10», "c", some 2⟩, rules := [{ kind := .duty, who := "Claimant or legal representative", what := "sign Notice of Loss", quote := "Notice of Loss must be signed by" },
+        { kind := .duty, who := "legal representative", what := "disclose relationship to Claimant", cond := ["signing as legal representative"], quote := "signer must disclose his or her relationship" },
+        { kind := .power, who := "FEMA", what := "require legal representative to submit authority evidence", quote := "FEMA may require a legal representative to" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.10», "d", some 3⟩, rules := [{ kind := .procedure, who := "OCGFC", what := "make available Notice of Loss forms", quote := "Notice of Loss forms are available from" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.10», "e", some 4⟩, rules := [{ kind := .permission, who := "Claimant", what := "file Notice of Loss with OCGFC by mail", quote := "Notices of Loss may be filed with" },
+        { kind := .prohibition, who := "OCGFC", what := "accept Notices of Loss submitted by fax or email", quote := "OCGFC is unable to accept Notices" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.10», "f", some 5⟩, rules := [{ kind := .effect, who := "complete and signed Notice of Loss", what := "deemed filed on date received by OCGFC", quote := "deemed to be filed on the date" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s63_15 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.15»,
+noncomputable def c_s295_11 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.15», "a", some 0⟩, rules := [{ kind := .procedure, who := "Governor or authorized official", what := "submit application under this part", quote := "Application pursuant to this part shall be made" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.15», "b", some 1⟩, rules := [{ kind := .procedure, who := "State", what := "submit application to Federal Insurance Administration in Washington, DC", quote := "application must be submitted to the Federal Emergency" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.15», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.15», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "State", what := "include copies of statutes and regulations verifying coastal program", quote := "Copies of all applicable State statutes and regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.15», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "State", what := "include copy of mean annual erosion rate database", quote := "A copy of the State's mean annual" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.15», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "State", what := "include title, address, and phone of contact person", quote := "title, address and phone number of a contact" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.15», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "State", what := "include statement of adequate resources and procedural compliance", refs := [⟨UsLaw.Cfr.T44.«s63.17», "", none⟩], quote := "A statement that adequate resources are available" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T44.«s295.11», "", none⟩, rules := [{ kind := .procedure, who := "Claimant", what := "file Notice of Loss by deadline", when := "on or before August 28, 2002", quote := "deadline for filing a Notice of Loss" },
+        { kind := .prohibition, who := "OCGFC", what := "compensate Loss not described in Notice or supplement", exc := ["mitigation under § 295.21(d) or lump sum under § 295.31(b)"], when := "received after August 28, 2002", refs := [⟨UsLaw.Cfr.T44.«s295.21», "d", some 3⟩, ⟨UsLaw.Cfr.T44.«s295.31», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s295.33», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.34», "", none⟩], quote := "cannot be compensated under the CGFAA" }] }],
+    worded := [none] }
 
-noncomputable def c_s63_16 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.16»,
+noncomputable def c_s295_12 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.16», "a", some 0⟩, rules := [{ kind := .permission, who := "Federal Insurance Administrator", what := "return application for eligibility if incomplete or needing additional info", quote := "may return the application for eligibility upon finding" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.16», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal Insurance Administrator", what := "reject application in writing and indicate noncompliance details", cond := ["State program or database fails criteria"], refs := [⟨UsLaw.Cfr.T44.«s63.14», "", none⟩], quote := "shall in writing reject the application for eligibility" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.16», "c", some 2⟩, rules := [{ kind := .duty, who := "Federal Insurance Administrator", what := "approve qualifying State as eligible to certify structures provisionally", cond := ["State meets criteria"], refs := [⟨UsLaw.Cfr.T44.«s63.14», "", none⟩], quote := "shall approve the State as eligible to certify" },
-        { kind := .duty, who := "Federal Insurance Administrator", what := "review State program and database for continued compliance", quote := "shall review the State program and data base" },
-        { kind := .power, who := "Federal Insurance Administrator", what := "revoke approval if inadequacies not corrected within 90 days", when := "within ninety days from identification", quote := "may revoke his approval" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s295.12», "a", some 0⟩, rules := [{ kind := .effect, who := "filing Notice of Loss", what := "waives FTCA or civil action redress rights", quote := "By filing a Notice of Loss, an" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.12», "b", some 1⟩, rules := [{ kind := .effect, who := "filing FTCA or civil action on or after August 28, 2000", what := "makes Injured Person ineligible to file Notice", when := "on or after August 28, 2000", quote := "not eligible under the CGFAA to" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.12», "c", some 2⟩, rules := [{ kind := .permission, who := "Injured Person filing before August 28, 2000", what := "file Notice of Loss", cond := ["FTCA withdrawn or civil action dismissed with prejudice"], when := "not later than October 27, 2000", quote := "may file a Notice of Loss provided" },
+        { kind := .procedure, who := "Injured Person", what := "file signed written FTCA withdrawal statement", when := "not later than October 27, 2000", quote := "withdrawal of a Federal Tort Claims Act" },
+        { kind := .duty, who := "OCGFC", what := "forward notice of withdrawal and retain copy", quote := "OCGFC will promptly forward the original" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s63_17 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.17»,
+noncomputable def c_s295_13 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "", none⟩, rules := [{ kind := .power, who := "eligible State", what := "certify that coastal structure is subject to imminent collapse", quote := "may certify that a coastal structure is subject" },
-        { kind := .duty, who := "eligible State", what := "collect and provide scientific or technical information to insured", quote := "State collect scientific or technical information relative" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "a", some 0⟩, rules := [{ kind := .duty, who := "eligible State", what := "provide certification citing address, legal description, and dates", quote := "Certification from the State agency that the structure" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/1", some 2⟩, rules := [{ kind := .duty, who := "eligible State", what := "provide labeled photographs displaying damage, waterbody, and reference features", quote := "Photographs of the structure in relation to the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "eligible State", what := "identify reference features according to established priority order", quote := "Identification and selection of reference features" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/2/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/2/iii/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/2/iii/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/2/iii/C", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/2/iii/D", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/3", some 14⟩, rules := [{ kind := .procedure, who := "eligible State", what := "measure horizontal distances from structure to reference features", quote := "Distance measurements from the threatened structure to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/4", some 15⟩, rules := [{ kind := .duty, who := "eligible State", what := "determine average annual erosion rate and provide reference document copy", quote := "A determination of the average annual erosion rate" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/5", some 16⟩, rules := [{ kind := .duty, who := "eligible State", what := "provide copy of effective FIRM panel annotated with structure location", quote := "Copy of the effective Flood Insurance Rate Map" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "b/6", some 17⟩, rules := [{ kind := .permission, who := "eligible State", what := "submit additional technical data if structure not in collapse zone", quote := "State may submit other scientific and technical data" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.17», "c", some 18⟩, rules := [{ kind := .duty, who := "eligible State", what := "submit certification regarding 30-year or 60-year relocation setback", cond := ["structure is planned to be relocated"], quote := "certification as to whether the proposed relocation site" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+      { loc := ⟨UsLaw.Cfr.T44.«s295.13», "", none⟩, rules := [{ kind := .permission, who := "subrogee", what := "file Subrogation Notice of Loss under CGFAA", quote := "An insurer or other third party with" },
+        { kind := .permission, who := "subrogee", what := "file without regard to Injured Party filing", quote := "file a Subrogation Notice of Loss without" },
+        { kind := .prohibition, who := "subrogee", what := "file Subrogation Notice of Loss", exc := ["subrogee made all entitled payments to Injured Person"], quote := "Subrogation Notice of Loss may not be" },
+        { kind := .effect, who := "filing Subrogation Notice of Loss", what := "elects CGFAA as exclusive remedy against United States", quote := "elects the CGFAA as its exclusive remedy" },
+        { kind := .duty, who := "subrogee", what := "make subrogation claim on furnished form", quote := "Subrogation claims must be made on a" },
+        { kind := .duty, who := "FEMA", what := "evaluate subrogation claims on their merits", quote := "FEMA will evaluate subrogation claims on" },
+        { kind := .power, who := "FEMA", what := "reimburse subrogee for reasonable payments", cond := ["made on or before October 25, 2000 exceeding required terms"], when := "on or before October 25, 2000", quote := "FEMA may reimburse insurers and other" },
+        { kind := .prohibition, who := "FEMA", what := "reimburse subrogee for payments exceeding terms", when := "made after October 25, 2000", quote := "FEMA will not reimburse insurers and" }] }],
+    worded := [none] }
 
-noncomputable def c_s63_18 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.18»,
+noncomputable def c_s295_14 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.14»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.18», "", none⟩, rules := [{ kind := .duty, who := "Federal Insurance Administrator", what := "review State certification and data after claim filed", quote := "will review the certification and data prepared" },
-        { kind := .duty, who := "Federal Insurance Administrator", what := "notify State of collapse determination or need for additional data", refs := [⟨UsLaw.Cfr.T44.«s63.18», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s63.18», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s63.18», "c", some 2⟩], quote := "State will be notified that" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.18», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.18», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.18», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T44.«s295.14», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "assign claims or right to receive compensation", quote := "Assignment of claims and the right to" },
+        { kind := .prohibition, who := "FEMA", what := "recognize assignment of claims or compensation", quote := "will not be recognized by FEMA" }] }],
+    worded := [none] }
 
-noncomputable def c_s63_2 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.2»,
+noncomputable def c_s295_2 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.2», "a", some 0⟩, rules := [{ kind := .permission, who := "State or local authority", what := "issue condemnation for reasons other than imminent collapse", quote := "need not be grounded in a" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.2», "b", some 1⟩, rules := [{ kind := .effect, who := "condemnation", what := "may be court order or notice of deficiency requiring vacation", quote := "may be in the form of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.2», "c", some 2⟩, rules := [{ kind := .other, who := "structure", what := "found by Administrator subject to imminent collapse from erosion", quote := "must be found by the Federal" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s295.2», "", none⟩, rules := [{ kind := .purpose, who := "FEMA", what := "expeditiously resolve meritorious claims with sensitivity", quote := "It is our policy to provide for" }] }],
+    worded := [none] }
+
+noncomputable def c_s295_20 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s295.20», "", none⟩, rules := [{ kind := .effect, who := "Claimant", what := "receive compensation under CGFAA", cond := ["Injured Person suffered Loss and damages from Fire"], quote := "In order to receive compensation under" }] }],
+    worded := [none] }
+
+noncomputable def c_s295_21 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "a", some 0⟩, rules := [{ kind := .definition, who := "Compensatory damages", what := "real, substantial and just money damages established by Claimant", quote := "“real, substantial and just money damages" },
+        { kind := .effect, who := "Injured Person", what := "compensated for Losses per New Mexico private party tort law", quote := "compensated for Losses to the same extent" },
+        { kind := .power, who := "FEMA", what := "compensate Injured Parties for enumerated loss categories under CGFAA", refs := [⟨UsLaw.Cfr.T44.«s295.21», "a", some 0⟩], quote := "permits FEMA to compensate Injured Parties" },
+        { kind := .duty, who := "Claimant", what := "take reasonable steps to mitigate damages if possible", quote := "must take reasonable steps to mitigate" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Claimant", what := "receive compensation for injury not compensable under FTCA and NM law", exc := ["provided in the CGFAA"], refs := [⟨UsLaw.Usc.T28.«s2671», "", none⟩], quote := "will not receive compensation for any injury" },
+        { kind := .prohibition, who := "FEMA", what := "recover punitive damages, statutory damages, interest, fees, taxes", refs := [⟨UsLaw.Cfr.T44.«s295.31», "b", some 1⟩], quote := "are not recoverable from FEMA" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "c", some 2⟩, rules := [{ kind := .effect, who := "lump sum payment", what := "discounted to Present Value for future damages", quote := "will be Discounted to Present Value" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "d", some 3⟩, rules := [{ kind := .effect, who := "Compensatory damages", what := "include reasonable cost of reconstructing home comparable in design", quote := "may include the reasonable cost" },
+        { kind := .effect, who := "Compensatory damages", what := "include debris removal, stabilizing land, contents, and land decrease", refs := [⟨UsLaw.Cfr.T44.«s295.21», "e", some 6⟩], quote := "may also include the cost of" },
+        { kind := .effect, who := "Compensation", what := "limited to 25% of pre-fire value for trees and landscaping", amt := "25%", quote := "limited to 25% of the pre-fire" },
+        { kind := .power, who := "FEMA", what := "compensate Claimant for reasonable mitigation measure costs", quote := "may compensate a Claimant for the reasonable" },
+        { kind := .effect, who := "Mitigation compensation", what := "capped at 15% of payments from all sources", amt := "15%", quote := "may not exceed fifteen percent of payments" },
+        { kind := .duty, who := "Claimant", what := "obtain all required government permits, approvals, and clearances", quote := "must obtain all government permits, approvals" },
+        { kind := .duty, who := "FEMA", what := "review mitigation measures under environmental and historic preservation laws", quote := "measures must be reviewed by FEMA" },
+        { kind := .duty, who := "Claimant", what := "construct mitigation measures for which compensation was received", quote := "must construct the mitigation measures for which" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "e", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "e/1", some 7⟩, rules := [{ kind := .right, who := "Claimant", what := "receive compensatory damages for real property value reduction", cond := ["sold arm's length by August 28 2002", "loss in pre-fire value realized"], when := "closed no later than August 28, 2002", refs := [⟨UsLaw.Cfr.T44.«s295.21», "e", some 6⟩], quote := "may be awarded for reduction in the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "e/2", some 8⟩, rules := [{ kind := .right, who := "Claimant", what := "receive compensatory damages for real property value reduction", cond := ["real property value permanently diminished by Cerro Grande Fire"], refs := [⟨UsLaw.Cfr.T44.«s295.21», "e", some 6⟩], quote := "permanently diminished as a result of" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "f", some 9⟩, rules := [{ kind := .right, who := "Claimant", what := "receive replacement cost for destroyed unique personal property item", cond := ["item can be replaced in current market"], quote := "cost to replace the item will be" },
+        { kind := .right, who := "Claimant", what := "receive fair market value for destroyed unique personal property item", cond := ["item cannot be replaced in current market"], quote := "fair market value on the date it" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "g", some 10⟩, rules := [{ kind := .duty, who := "FEMA", what := "reimburse interest paid on disaster loans obtained after May 4 2000", when := "loan date to compensation award date", quote := "will reimburse Claimants awarded compensation under" },
+        { kind := .duty, who := "Claimant", what := "use compensation award proceeds to repay SBA disaster loans", quote := "required to use the proceeds of their" },
+        { kind := .duty, who := "FEMA", what := "cooperate with SBA to formulate loan contemporaneous repayment procedures", quote := "will cooperate with the Small Business Administration" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "h", some 11⟩, rules := [{ kind := .power, who := "FEMA", what := "compensate Claimants for reasonable mitigation efforts incurred by August 28 2003", cond := ["consistent with OCGFC-approved Mitigation Compensation Plan"], when := "on or before August 28, 2003", amt := "max 15% of total appropriated", refs := [⟨UsLaw.Cfr.T44.«s295.10», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.33», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.34», "", none⟩], quote := "may compensate Claimants for the cost of" },
+        { kind := .duty, who := "Claimant", what := "file separate mitigation request with OCGFC by August 28 2003", when := "no later than August 28, 2003", refs := [⟨UsLaw.Cfr.T44.«s295.10», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.33», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.34», "", none⟩], quote := "separate request for mitigation assistance must be" },
+        { kind := .duty, who := "Claimant", what := "construct mitigation measures for which compensation was received", quote := "must construct the mitigation measures for which" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "i", some 12⟩, rules := [{ kind := .power, who := "FEMA", what := "reimburse Indian tribe, member, or household for replacing Subsistence Resources", quote := "may reimburse an Indian tribe, a Tribal" },
+        { kind := .duty, who := "Claimant", what := "elect increased cost from undamaged lands or substitute resource cost", quote := "Claimant must elect to receive compensatory damages" },
+        { kind := .effect, who := "Long-term damage awards", what := "made in lump sum cash payments to eligible Claimants", quote := "awards will be made in the form" },
+        { kind := .power, who := "FEMA", what := "consider submitted evidence in determining nature and extent of subsistence uses", quote := "may consider evidence submitted by Claimants" },
+        { kind := .effect, who := "Compensatory damages", what := "paid for period from May 4 2000 until resources return", when := "May 4, 2000 until return", quote := "paid for the period between May 4" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "j", some 16⟩, rules := [{ kind := .power, who := "FEMA", what := "reimburse reasonable flood insurance premiums incurred May 12 2000-May 12 2002", when := "May 12, 2000 to May 12, 2002", scope := "Los Alamos, Rio Arriba, Sandoval, Santa Fe", quote := "may be reimbursed by FEMA for reasonable" },
+        { kind := .power, who := "FEMA", what := "provide flood insurance to eligible Claimants directly through group policy", quote := "may provide flood insurance to such Claimants" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "k", some 17⟩, rules := [{ kind := .power, who := "FEMA", what := "reimburse reasonable out of pocket mental health treatment expenses", exc := ["treatment rendered after December 31 2001"], when := "rendered on or before December 31, 2001", quote := "may reimburse an individual Claimant for reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "l", some 18⟩, rules := [{ kind := .duty, who := "FEMA", what := "compensate Claimants for non-personal services and merchandise donated by June 19 2000", when := "donated not later than June 19, 2000", scope := "Los Alamos, Rio Arriba, Sandoval, Santa Fe", quote := "will compensate individual or business Claimants" },
+        { kind := .duty, who := "FEMA", what := "compensate qualifying businesses for discounts offered to survivors by June 19 2000", when := "offered not later than June 19, 2000", scope := "Los Alamos, Rio Arriba, Sandoval, Santa Fe", quote := "will also compensate businesses located in the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "m", some 19⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "compensate Injured Parties if damages paid or will be paid", quote := "compensate Injured Parties only if their damages" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "m/1", some 20⟩, rules := [{ kind := .duty, who := "Claimant", what := "disclose insurer name, insurance nature, and requested documentation to OCGFC", cond := ["Claimant carries insurance"], quote := "required to disclose the name of the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "m/2", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "m/2/i", some 22⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "award compensation under CGFAA for emergency costs eligible under Public Assistance", refs := [⟨UsLaw.Cfr.T44.«s295.21», "m/2", some 21⟩], quote := "will not be awarded under the CGFAA" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "m/2/ii", some 23⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "award compensation under CGFAA for losses eligible under Public Assistance Program", refs := [⟨UsLaw.Cfr.T44.«s295.21», "m/2", some 21⟩], quote := "Losses that are eligible for repair, restoration" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "m/2/iii", some 24⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "award compensation under CGFAA for excessive costs under Public Assistance Program", refs := [⟨UsLaw.Cfr.T44.«s295.21», "m/2", some 21⟩], quote := "Costs or charges determined excessive under the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "m/3", some 25⟩, rules := [{ kind := .effect, who := "disaster relief payments", what := "disregarded in evaluating claims unless from employer wages or insurance", quote := "will be disregarded in evaluating claims and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "m/4", some 26⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "award compensation under CGFAA for losses reimbursed under FEMA Individual Assistance", quote := "will not be awarded for losses or" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.21», "m/5", some 27⟩, rules := [{ kind := .duty, who := "Claimant", what := "apply for all benefits available under worker's compensation laws", cond := ["individual suffered compensable worker's injuries"], quote := "must apply for all benefits available under" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s295_3 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s295.3», "", none⟩, rules := [{ kind := .procedure, who := "OCGFC", what := "make available information and assistance concerning CGFAA", quote := "Information and assistance concerning the CGFAA is" },
+        { kind := .duty, who := "FEMA", what := "provide copy of CGFAA upon request", quote := "we will provide a copy upon request" }] }],
+    worded := [none] }
+
+noncomputable def c_s295_30 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s295.30», "a", some 0⟩, rules := [{ kind := .effect, who := "Claimant", what := "bears burden of proving Losses and damages", quote := "burden of proving Losses and damages rests" },
+        { kind := .permission, who := "Claimant", what := "submit statement explaining why Losses and damages are compensable", quote := "may submit for the Administrative Record a" },
+        { kind := .duty, who := "Claimant", what := "provide reasonably available documentation or execute affidavits", quote := "will provide documentation, which is reasonably available" },
+        { kind := .power, who := "FEMA", what := "compensate Claimant for Loss on affidavit without supporting documentation", cond := ["documentary evidence substantiating loss not reasonably available"], quote := "may compensate a Claimant for a Loss" },
+        { kind := .power, who := "FEMA", what := "request business Claimant execute affidavit agreeing to provide documentary evidence", quote := "may request that a business Claimant execute" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.30», "b", some 1⟩, rules := [{ kind := .duty, who := "Claimant", what := "attest to nature and extent of each Loss in Proof", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "required to attest to the nature and" },
+        { kind := .duty, who := "Claimant", what := "submit signed Proof of Loss to OCGFC within applicable timeframe", refs := [⟨UsLaw.Cfr.T44.«s295.10», "", none⟩], quote := "should submit a signed Proof of Loss" },
+        { kind := .power, who := "Director of OCGFC", what := "extend Proof of Loss submission deadlines for good cause", quote := "may be extended at the discretion of" },
+        { kind := .power, who := "OCGFC", what := "administratively close claim and require repayment of partial payments", cond := ["non-subrogation Claimant fails to submit timely Proof of Loss"], quote := "may administratively close the claim and" },
+        { kind := .duty, who := "subrogation Claimant", what := "submit Proof of Loss contemporaneously with filing Notice of Loss", quote := "will submit the Proof of Loss contemporaneously" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.30», "c", some 2⟩, rules := [{ kind := .duty, who := "Claimant", what := "sign and return Release and Certification Form to receive CGFAA compensation", when := "within 120 days or 60 days", refs := [⟨UsLaw.Cfr.T44.«s295.32», "", none⟩], quote := "required to sign a Release and Certification" },
+        { kind := .prohibition, who := "United States", what := "recover compensatory damages paid to Claimant returning Release Form", exc := ["fraud", "misrepresentation", "audit non-cooperation", "FEMA material mistake"], refs := [⟨UsLaw.Cfr.T44.«s295.35», "", none⟩], quote := "will not attempt to recover compensatory damages" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s63_3 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.3»,
+noncomputable def c_s295_31 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.31»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.3», "", none⟩, rules := [{ kind := .effect, who := "insurance requirement", what := "met if premium and application presented by June 1, 1988", quote := "was met if presentation of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s63_4 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.4», "", none⟩, rules := [{ kind := .exemption, who := "section 1306(c) benefits", what := "exclude compensation for items excluded under SFIP", quote := "do not include compensation for items" }] }],
-    worded := [none] }
-
-noncomputable def c_s63_5 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.5», "", none⟩, rules := [{ kind := .effect, who := "contents removal coverage", what := "applies to protect contents from flood danger", cond := ["structure meets imminent collapse requirements", "contents coverage in effect"], amt := "up to $500.00 minimum deductible", quote := "coverage in the definition of “Direct Physical Loss" }] }],
-    worded := [none] }
-
-noncomputable def c_s63_6 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.6», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.6», "a", some 0⟩, rules := [{ kind := .effect, who := "relocation costs", what := "include removing structure from site", quote := "Removing the structure from the site" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.6», "b", some 1⟩, rules := [{ kind := .effect, who := "relocation costs", what := "include site cleanup", quote := "Site cleanup" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.6», "c", some 2⟩, rules := [{ kind := .effect, who := "relocation costs", what := "include debris removal", quote := "Debris removal" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.6», "d", some 3⟩, rules := [{ kind := .effect, who := "relocation costs", what := "include moving structure to new site", quote := "Moving the structure to a new site" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.6», "e", some 4⟩, rules := [{ kind := .effect, who := "relocation costs", what := "include new foundation, grading, elevating, and utility connections", quote := "At the new site, a new foundation" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s63_7 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.7», "", none⟩, rules := [{ kind := .effect, who := "building coverage and deductible", what := "determined by amount in effect on condemnation or application date", quote := "what was in effect on the date" }] }],
-    worded := [none] }
-
-noncomputable def c_s63_8 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.8», "a", some 0⟩, rules := [{ kind := .definition, who := "under the flood insurance contract issued pursuant to this title", what := "structure value limited to building coverage provided by policy", quote := "phrase under the flood insurance contract issued" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s63.8», "b", some 1⟩, rules := [{ kind := .duty, who := "FEMA", what := "pay demolition and value amounts beyond building coverage limit", cond := ["demolition and value exceed building coverage"], quote := "such amounts will be paid beyond the amount" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s295.31», "a", some 0⟩, rules := [{ kind := .duty, who := "FEMA", what := "reimburse reasonable copying costs for requested documentation", quote := "will reimburse Claimants for the reasonable costs" },
+        { kind := .duty, who := "FEMA", what := "reimburse reasonable costs for requested appraisals or third-party opinions", quote := "will also reimburse Claimants for the reasonable" },
+        { kind := .prohibition, who := "FEMA", what := "reimburse Claimant for unrequested appraisals or third-party opinions", quote := "will not reimburse Claimant for the cost" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.31», "b", some 1⟩, rules := [{ kind := .duty, who := "FEMA", what := "provide lump sum payment for claims preparation incidental expenses", exc := ["subrogation Claimant", "only loss is flood insurance premiums"], amt := "greater of $100 or 5%, max $15,000", refs := [⟨UsLaw.Cfr.T44.«s295.21», "j", some 16⟩], quote := "will provide a lump sum payment for" },
+        { kind := .effect, who := "Household", what := "limited to no more than one lump sum payment", amt := "max 1 payment", quote := "No more than one lump sum payment" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s63_9 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s63.9»,
+noncomputable def c_s295_32 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.32»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s63.9», "", none⟩, rules := [{ kind := .prohibition, who := "claimant selling structure prior to demolition or relocation", what := "must not receive benefits under section 1306(c) of Act", quote := "no benefits are payable to that claimant" },
-        { kind := .duty, who := "claimant selling structure prior to demolition or relocation", what := "reimburse insurer for any payments made", quote := "any payments which may have been made" }] }],
-    worded := [none] }
-
-noncomputable def c_s64_1 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s64.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s64.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "FEMA", what := "define hazard area zone types for map identification", refs := [⟨UsLaw.Cfr.T44.«s59.23», "", none⟩, ⟨UsLaw.Cfr.T44.«s60.25», "", none⟩], quote := "purpose of this part is to define" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s64.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "FEMA", what := "describe emergency program procedures and list eligible communities", quote := "describes procedures under the emergency program and" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s295.32», "a", some 0⟩, rules := [{ kind := .duty, who := "Authorized Official", what := "issue Authorized Official's Determination and provide copy to Claimant", quote := "Authorized Official will issue, and provide" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.32», "b", some 1⟩, rules := [{ kind := .duty, who := "Claimant", what := "accept findings via Release Form or initiate Administrative Appeal", when := "within 120 days of Determination date", refs := [⟨UsLaw.Cfr.T44.«s295.41», "", none⟩], quote := "Claimant must either accept the findings" },
+        { kind := .effect, who := "Claimant", what := "conclusively presumed to have accepted Determination", cond := ["Claimant fails to submit Release Form or Appeal within 120 days"], when := "after 120 days of Determination date", quote := "will be conclusively presumed to have accepted" },
+        { kind := .power, who := "Director of OCGFC", what := "modify deadlines at request of Claimant for good cause shown", quote := "may modify the deadlines set forth in" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s64_2 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s64.2»,
+noncomputable def c_s295_33 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.33»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s64.2», "", none⟩, rules := [{ kind := .effect, who := "definitions in 44 CFR part 59", what := "apply to 44 CFR part 64", quote := "definitions set forth in part 59 of" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s295.33», "", none⟩, rules := [{ kind := .permission, who := "Claimant", what := "amend Notice of Loss to include additional claims before Proof", refs := [⟨UsLaw.Cfr.T44.«s295.30», "b", some 1⟩], quote := "may amend the Notice of Loss to" },
+        { kind := .permission, who := "Claimant", what := "request Director of OCGFC consider unaddressed Losses before Release Form", when := "earlier of appeal deadline or August 28, 2002", refs := [⟨UsLaw.Cfr.T44.«s295.30», "c", some 2⟩, ⟨UsLaw.Cfr.T44.«s295.32», "", none⟩], quote := "may request that the Director of OCGFC" },
+        { kind := .power, who := "Director of OCGFC", what := "determine compensation due for additional Loss under Administrative Appeal procedures", cond := ["good cause found to consider additional loss"], refs := [⟨UsLaw.Cfr.T44.«s295.41», "", none⟩], quote := "Director will determine whether compensation is due" }] }],
     worded := [none] }
 
-noncomputable def c_s64_3 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s64.3»,
+noncomputable def c_s295_34 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.34»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s64.3», "a", some 0⟩, rules := [{ kind := .power, who := "Federal Insurance Administrator", what := "prepare flood insurance maps for flood insurance sales", quote := "maps may be prepared by the Federal Insurance" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s64.3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Flood Insurance Rate Map", what := "indicates risk premium rate zones, future-conditions zones, and symbols", quote := "FIRM indicates the risk premium rate zones" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s64.3», "a/2", some 2⟩, rules := [{ kind := .power, who := "Federal Insurance Administrator", what := "issue Flood Hazard Boundary Map delineating Zones A, M, and E", quote := "FHBM). This map is issued by the Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s64.3», "b", some 3⟩, rules := [{ kind := .duty, who := "affected person", what := "purchase flood insurance within designated special hazard zones", quote := "mandatory purchase of insurance is required within" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s64.3», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s64.3», "c/1", some 5⟩, rules := [{ kind := .duty, who := "FEMA", what := "maintain FHBM or FIRM for public inspection at State information office", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s64.3», "c/2", some 6⟩, rules := [{ kind := .duty, who := "FEMA", what := "maintain FHBM or FIRM for public inspection in community", quote := "One or more official locations within the community" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s64.3», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s64.3», "c/4", some 8⟩, rules := [{ kind := .duty, who := "FEMA", what := "maintain official record copy of each official map in DC", quote := "official record copy of each official map" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s295.34», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.34», "a/1", some 1⟩, rules := [{ kind := .power, who := "Director of OCGFC", what := "reopen claim for mitigation compensation", cond := ["request to reopen filed not later than August 28 2003"], when := "not later than August 28, 2003", refs := [⟨UsLaw.Cfr.T44.«s295.21», "d", some 3⟩, ⟨UsLaw.Cfr.T44.«s295.21», "h", some 11⟩], quote := "reopen a claim if requested to do" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.34», "a/2", some 2⟩, rules := [{ kind := .power, who := "Director of OCGFC", what := "reopen claim for real property value reduction", cond := ["sale closed by August 28 2002", "request filed by August 28 2002"], when := "not later than August 28, 2002", refs := [⟨UsLaw.Cfr.T44.«s295.21», "e", some 6⟩], quote := "wishes to present a claim for reduction" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.34», "a/3", some 3⟩, rules := [{ kind := .power, who := "Director of OCGFC", what := "reopen claim for excess Replacement Costs under § 295.21(d)", exc := ["prohibited by agreement pertaining to home replacement with OCGFC"], refs := [⟨UsLaw.Cfr.T44.«s295.21», "d", some 3⟩], quote := "incurred Replacement Costs under § 295.21(d)" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.34», "a/4", some 4⟩, rules := [{ kind := .power, who := "Director of OCGFC", what := "reopen claim if Claimant demonstrated good cause", quote := "otherwise determines that Claimant has demonstrated good" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.34», "b", some 5⟩, rules := [{ kind := .power, who := "Director of OCGFC", what := "establish deadline for submitting requests to reopen under paragraphs (a)(3)-(4)", refs := [⟨UsLaw.Cfr.T44.«s295.34», "a/3", some 3⟩, ⟨UsLaw.Cfr.T44.«s295.34», "a/4", some 4⟩], quote := "may establish a deadline by which requests" },
+        { kind := .duty, who := "Director of OCGFC", what := "publish reopening deadline notice in Federal Register and disseminate broadly", scope := "Los Alamos, Rio Arriba, Sandoval, Santa Fe", refs := [⟨UsLaw.Cfr.T44.«s295.34», "a/3", some 3⟩, ⟨UsLaw.Cfr.T44.«s295.34», "a/4", some 4⟩], quote := "deadline will be published as a notice" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s295_35 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s295.35», "", none⟩, rules := [{ kind := .duty, who := "Claimant", what := "grant Inspector General and Comptroller General access to property and records", refs := [⟨UsLaw.Usc.T31.«s702», "", none⟩], quote := "Claimant will grant the FEMA DHS Office" }] }],
+    worded := [none] }
+
+noncomputable def c_s295_36 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s295.36», "", none⟩, rules := [{ kind := .effect, who := "Confidential information", what := "protected from disclosure to extent permitted by Privacy Act", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "protected from disclosure to the extent permitted" },
+        { kind := .procedure, who := "Claimant", what := "consult with FEMA concerning confidentiality under FOIA exemptions before submitting info", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "should consult with FEMA concerning the availability" }] }],
+    worded := [none] }
+
+noncomputable def c_s295_4 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s295.4», "", none⟩, rules := [{ kind := .other, who := "FEMA", what := "organize part 295 into six subparts", quote := "This part contains six subparts" }] }],
+    worded := [none] }
+
+noncomputable def c_s295_40 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s295.40», "", none⟩, rules := [{ kind := .purpose, who := "FEMA", what := "describes Claimant rights to Administrative Appeal, arbitration, and judicial review", refs := [⟨UsLaw.Cfr.T44.«s295.32», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.41», "", none⟩], quote := "describes a Claimant's right to bring an" }] }],
+    worded := [none] }
+
+noncomputable def c_s295_41 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s295.41», "a", some 0⟩, rules := [{ kind := .permission, who := "Claimant", what := "request review of Authorized Official's Determination", when := "within 120 Days after determination date", quote := "A Claimant may request that" },
+        { kind := .duty, who := "Claimant", what := "submit statement explaining why determination was incorrect", quote := "The Claimant will submit along" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.41», "b", some 1⟩, rules := [{ kind := .duty, who := "OCGFC", what := "acknowledge receipt of timely filed appeals", quote := "OCGFC will acknowledge the receipt" },
+        { kind := .duty, who := "Director of OCGFC", what := "obtain Administrative Record and transmit copy to Claimant", when := "Following receipt of timely appeal", quote := "Director of OCGFC will obtain" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.41», "c", some 2⟩, rules := [{ kind := .permission, who := "Claimant", what := "supplement statement and provide additional documentary evidence", when := "within 60 Days after filing", quote := "Claimant may supplement the statement" },
+        { kind := .power, who := "Director of OCGFC", what := "extend timeframes or authorize additional filings", quote := "Director of OCGFC may extend" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.41», "d", some 3⟩, rules := [{ kind := .permission, who := "Claimant", what := "rely upon any relevant evidence", quote := "Claimant may rely upon any" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.41», "e", some 4⟩, rules := [{ kind := .power, who := "Director of OCGFC", what := "request additional relevant information from Claimant or Official", quote := "Director of OCGFC may request" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.41», "f", some 5⟩, rules := [{ kind := .power, who := "Director of OCGFC", what := "schedule conference to understand issues or explore settlement", quote := "Director of OCGFC may schedule" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.41», "g", some 6⟩, rules := [{ kind := .power, who := "Director of OCGFC", what := "convene informal hearing to receive oral testimony", quote := "may exercise the discretion to" },
+        { kind := .power, who := "Director of OCGFC", what := "establish rules under which hearings are conducted", quote := "will be established by the" },
+        { kind := .prohibition, who := "Director of OCGFC", what := "use formal court rules of evidence in hearings", quote := "will not be used in" },
+        { kind := .duty, who := "Director of OCGFC", what := "transcribe hearings and enter transcript into Administrative Record", quote := "Hearings will be transcribed and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.41», "h", some 7⟩, rules := [{ kind := .duty, who := "Director of OCGFC", what := "close Administrative Record and render written decision", when := "After allotted time for evidence", quote := "will close the Administrative Record" },
+        { kind := .effect, who := "Director of OCGFC's decision", what := "constitute final decision of Administrator of FEMA", quote := "will constitute the final decision" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.41», "h/i", some 8⟩, rules := [{ kind := .effect, who := "Claimant's concurrence", what := "conclusively presumed", exc := ["Claimant initiates arbitration or judicial review"], refs := [⟨UsLaw.Cfr.T44.«s295.42», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.43», "", none⟩], quote := "will be conclusively presumed unless" },
+        { kind := .duty, who := "OCGFC", what := "pay additional damages awarded to Claimant", cond := ["Claimant concurs", "properly executed form received"], quote := "payment of any additional damages" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s64_4 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s64.4»,
+noncomputable def c_s295_42 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.42»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s64.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "must not offer new flood insurance in nonparticipating acquiring community", when := "until acquiring community participates in Program", quote := "no new flood insurance shall be made available" },
-        { kind := .effect, who := "existing flood insurance policies", what := "remain in effect until expiration date without renewal", when := "until acquiring community participates in Program", quote := "existing flood insurance policies remain in effect until" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s64.4», "b", some 1⟩, rules := [{ kind := .duty, who := "participating acquiring community", what := "amend flood plain management regulations within six months of acquisition", when := "within six months from date of acquisition", refs := [⟨UsLaw.Cfr.T44.«s60.3», "", none⟩], quote := "shall have six months from the date of" },
-        { kind := .effect, who := "participating acquiring community", what := "suspended from Program for failure to satisfy § 60.3 requirements", refs := [⟨UsLaw.Cfr.T44.«s59.24», "", none⟩, ⟨UsLaw.Cfr.T44.«s60.3», "", none⟩], quote := "result in the community's suspension from Program" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s64.4», "c", some 2⟩, rules := [{ kind := .duty, who := "newly autonomous community", what := "adopt flood regulations and apply for participation within six months", when := "within six months from date of independence", refs := [⟨UsLaw.Cfr.T44.«s60.3», "", none⟩], quote := "given six months from the date of its" },
-        { kind := .effect, who := "newly autonomous community", what := "suspended from Program for failure to satisfy § 60.3 requirements", refs := [⟨UsLaw.Cfr.T44.«s59.24», "", none⟩, ⟨UsLaw.Cfr.T44.«s60.3», "", none⟩], quote := "suspension from Program participation pursuant to § 59.24" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s64.4», "d", some 3⟩, rules := [{ kind := .effect, who := "existing FHBM or FIRM", what := "remains in effect until superseded by Administrator", quote := "map shall remain in effect until it is superseded" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s64.4», "e", some 4⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "must not begin new elevation appeal period absent new technical data", quote := "no new appeal period under parts 66," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s64_5 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s64.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s64.5», "a", some 0⟩, rules := [{ kind := .power, who := "Federal Insurance Administrator", what := "authorize emergency sales without zone designations if regulations adopted", refs := [⟨UsLaw.Cfr.T44.«s60.3», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s60.4», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s60.5», "a", some 0⟩], quote := "may authorize the sale of such insurance without" },
-        { kind := .duty, who := "Federal Insurance Administrator", what := "delineate tentative boundaries on FHBM upon obtaining sufficient information", quote := "delineate the tentative boundaries on a FHBM" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s64.5», "b", some 1⟩, rules := [{ kind := .effect, who := "first layer coverage for existing structures", what := "continues at chargeable subsidized rates upon FIRM effective date", quote := "flood insurance will continue to be available" },
-        { kind := .effect, who := "new construction, substantial improvements, and second layer coverage", what := "available only at risk premium rates upon FIRM effective date", quote := "only available at risk premium rates for all" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s64.5», "c", some 2⟩, rules := [{ kind := .other, who := "insured", what := "obtain detailed insurance information from servicing companies", quote := "Detailed insurance information may be obtained from" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s64_6 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s64.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s64.6», "", none⟩, rules := [{ kind := .duty, who := "FEMA", what := "maintain and publish list of eligible communities on internet or comparably", quote := "FEMA will maintain a list of communities" },
-        { kind := .duty, who := "FEMA", what := "maintain and publish list of eligible communities on internet or comparably", quote := "FEMA will maintain a list of communities" }] }],
-    worded := [none] }
-
-noncomputable def c_s65_1 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s65.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s65.1», "", none⟩, rules := [{ kind := .purpose, who := "FEMA", what := "outline steps for community to assist in hazard identification and mapping", refs := [⟨UsLaw.Usc.T42.«s4104», "", none⟩], quote := "The purpose of this part is to" }] }],
-    worded := [none] }
-
-noncomputable def c_s65_10 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s65.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "a", some 0⟩, rules := [{ kind := .power, who := "FEMA", what := "recognize levee systems meeting minimum standards in flood hazard mapping", refs := [⟨UsLaw.Cfr.T44.«s60.3», "", none⟩], quote := "FEMA will only recognize in its" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "levee owner or community", what := "provide riverine levee minimum freeboard of three feet", quote := "Riverine levees must provide a minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "b/1/ii", some 4⟩, rules := [{ kind := .power, who := "FEMA", what := "approve exceptions to minimum riverine freeboard", exc := ["freeboard is less than two feet"], refs := [⟨UsLaw.Cfr.T44.«s65.10», "b/1/i", some 3⟩], quote := "exceptions to the minimum riverine freeboard" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "levee owner or community", what := "establish coastal levee freeboard at one foot above specified wave height", quote := "freeboard must be established at one" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "b/1/iv", some 6⟩, rules := [{ kind := .power, who := "FEMA", what := "approve exceptions to minimum coastal levee freeboard", exc := ["freeboard is less than two feet above stillwater elevation"], refs := [⟨UsLaw.Cfr.T44.«s65.10», "b/1/iii", some 5⟩], quote := "exceptions to the minimum coastal levee" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "b/2", some 7⟩, rules := [{ kind := .duty, who := "levee owner or community", what := "equip all openings with structural closure devices", quote := "All openings must be provided with" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "b/3", some 8⟩, rules := [{ kind := .duty, who := "levee owner or community", what := "submit engineering analyses demonstrating no appreciable erosion during base flood", quote := "Engineering analyses must be submitted that" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "b/4", some 9⟩, rules := [{ kind := .duty, who := "levee owner or community", what := "submit engineering analyses evaluating levee embankment and foundation stability", quote := "Engineering analyses that evaluate levee embankment" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "b/5", some 10⟩, rules := [{ kind := .duty, who := "levee owner or community", what := "submit engineering analyses assessing settlement and freeboard loss", refs := [⟨UsLaw.Cfr.T44.«s65.10», "b/1", some 2⟩], quote := "Engineering analyses must be submitted that" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "b/6", some 11⟩, rules := [{ kind := .duty, who := "levee owner or community", what := "submit interior drainage analysis identifying flooding sources, extent, and elevation", quote := "An analysis must be submitted that" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "b/7", some 12⟩, rules := [{ kind := .power, who := "FEMA", what := "require other design criteria and analyses in unique situations", quote := "FEMA may require that other design" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "c", some 13⟩, rules := [{ kind := .duty, who := "levee system operator", what := "operate closures and drainage systems under officially adopted manual", quote := "All closure devices or mechanical systems" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "c/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "c/1/i", some 15⟩, rules := [{ kind := .duty, who := "levee system operator", what := "include flood warning system documentation in closure operation plan", quote := "Documentation of the flood warning system" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "c/1/ii", some 16⟩, rules := [{ kind := .duty, who := "levee system operator", what := "include formal plan of operation assigning responsibilities in closure plan", quote := "formal plan of operation including specific" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "c/1/iii", some 17⟩, rules := [{ kind := .duty, who := "levee system operator", what := "include closure operation periodic testing at least annually", quote := "Provisions for periodic operation, at not" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "c/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "c/2/i", some 19⟩, rules := [{ kind := .duty, who := "levee system operator", what := "include flood warning system documentation in interior drainage plan", quote := "Documentation of the flood warning system" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "c/2/ii", some 20⟩, rules := [{ kind := .duty, who := "levee system operator", what := "include formal plan of operation in interior drainage plan", quote := "formal plan of operation including specific" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "c/2/iii", some 21⟩, rules := [{ kind := .duty, who := "levee system operator", what := "include manual backup provision for automatic interior drainage systems", quote := "Provision for manual backup for the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "c/2/iv", some 22⟩, rules := [{ kind := .duty, who := "levee system operator", what := "provide for periodic inspection and operation of drainage systems at least annually", quote := "Provisions for periodic inspection of interior" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "c/3", some 23⟩, rules := [{ kind := .power, who := "FEMA", what := "require other operating plans and criteria in specific situations", quote := "Other operating plans and criteria may" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "d", some 24⟩, rules := [{ kind := .duty, who := "levee system owner", what := "maintain levee under officially adopted maintenance plan submitted to FEMA", quote := "Levee systems must be maintained in" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.10», "e", some 25⟩, rules := [{ kind := .duty, who := "applicant", what := "submit data certified by registered professional engineer and as-built plans", refs := [⟨UsLaw.Cfr.T44.«s65.2», "", none⟩, ⟨UsLaw.Cfr.T44.«s65.10», "b/1", some 2⟩, ⟨UsLaw.Cfr.T44.«s65.10», "b/2", some 7⟩, ⟨UsLaw.Cfr.T44.«s65.10», "b/3", some 8⟩, ⟨UsLaw.Cfr.T44.«s65.10», "b/4", some 9⟩, ⟨UsLaw.Cfr.T44.«s65.10», "b/5", some 10⟩, ⟨UsLaw.Cfr.T44.«s65.10», "b/6", some 11⟩, ⟨UsLaw.Cfr.T44.«s65.10», "b/7", some 12⟩], quote := "certified by a registered professional engineer" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s65_11 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s65.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s65.11», "a", some 0⟩, rules := [{ kind := .duty, who := "FEMA", what := "consider storm-induced dune erosion potential in coastal flood hazard determinations", exc := ["dunes are artificially constructed without well-established vegetative cover"], refs := [⟨UsLaw.Cfr.T44.«s59.1», "", none⟩], quote := "FEMA will consider storm-induced dune erosion" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.11», "b", some 1⟩, rules := [{ kind := .effect, who := "primary frontal dunes", what := "not considered effective barriers if cross-sectional area is 540 sq ft or less", amt := "<= 540 sq ft", quote := "will not be considered as effective" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.11», "c", some 2⟩, rules := [{ kind := .power, who := "FEMA", what := "grant exceptions to dune evaluation criterion based on authoritative historical documentation", refs := [⟨UsLaw.Cfr.T44.«s65.11», "b", some 1⟩], quote := "Exceptions to the evaluation criterion may" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s65_12 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s65.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s65.12», "a", some 0⟩, rules := [{ kind := .duty, who := "community", what := "apply for conditional approval before permitting encroachments increasing base flood elevations", refs := [⟨UsLaw.Cfr.T44.«s60.3», "c/10", some 33⟩, ⟨UsLaw.Cfr.T44.«s60.3», "d/3", some 46⟩], quote := "community shall apply to the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.12», "a/1", some 1⟩, rules := [{ kind := .duty, who := "community", what := "submit request for conditional approval and fee or fee exemption request", refs := [⟨UsLaw.Cfr.T44.«s72.3», "", none⟩, ⟨UsLaw.Cfr.T44.«s72.5», "", none⟩], quote := "request for conditional approval of map" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.12», "a/2", some 2⟩, rules := [{ kind := .duty, who := "community", what := "submit evaluation of alternatives demonstrating infeasibility of compliant options", refs := [⟨UsLaw.Cfr.T44.«s60.3», "c/10", some 33⟩, ⟨UsLaw.Cfr.T44.«s60.3», "d/3", some 46⟩], quote := "evaluation of alternatives which would not" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.12», "a/3", some 3⟩, rules := [{ kind := .duty, who := "community", what := "submit documentation of individual legal notice to impacted property owners", quote := "Documentation of individual legal notice to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.12», "a/4", some 4⟩, rules := [{ kind := .duty, who := "community", what := "submit concurrence of Chief Executive Officer of impacted communities", quote := "Concurrence of the Chief Executive Officer" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.12», "a/5", some 5⟩, rules := [{ kind := .duty, who := "community", what := "submit certification that no structures are in areas impacted by increased elevations", quote := "Certification that no structures are located" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.12», "a/6", some 6⟩, rules := [{ kind := .duty, who := "community", what := "submit request for base flood elevation revision under § 65.6", refs := [⟨UsLaw.Cfr.T44.«s65.6», "", none⟩], quote := "request for revision of base flood" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.12», "a/7", some 7⟩, rules := [{ kind := .duty, who := "community", what := "submit request for floodway revision under § 65.7", refs := [⟨UsLaw.Cfr.T44.«s65.7», "", none⟩], quote := "request for floodway revision in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.12», "b", some 8⟩, rules := [{ kind := .duty, who := "community", what := "provide evidence of adopted floodplain management ordinances reflecting post-project conditions", when := "upon conditional approval and prior to approving encroachments", quote := "community shall provide evidence to the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.12», "c", some 9⟩, rules := [{ kind := .duty, who := "community", what := "provide as-built certifications under § 65.3 upon completing encroachments", when := "upon completion of proposed encroachments", refs := [⟨UsLaw.Cfr.T44.«s65.3», "", none⟩], quote := "community shall provide as-built certifications" },
-        { kind := .duty, who := "Federal Insurance Administrator", what := "initiate final map revision under part 67 upon receiving as-built certifications", when := "upon receipt of certifications", quote := "Administrator will initiate a final map" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s295.42», "a", some 0⟩, rules := [{ kind := .permission, who := "Claimant", what := "initiate binding arbitration", when := "not later than 60 days", refs := [⟨UsLaw.Cfr.T44.«s295.41», "", none⟩], quote := "may initiate binding arbitration by" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.42», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Claimant", what := "arbitrate issue not raised and decided in Administrative Appeal", refs := [⟨UsLaw.Cfr.T44.«s295.41», "", none⟩], quote := "Claimant may not arbitrate an" },
+        { kind := .procedure, who := "arbitrator", what := "conduct arbitration on evidence in Administrative Record", quote := "Arbitration will be conducted on" },
+        { kind := .prohibition, who := "arbitrator", what := "consider evidence not previously entered in Administrative Record", quote := "Evidence not previously entered into" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.42», "c", some 2⟩, rules := [{ kind := .permission, who := "party", what := "request written stay of arbitration to facilitate settlement", when := "before decision rendered", quote := "either party may request in" },
+        { kind := .power, who := "Alternate Dispute Resolution Office", what := "appoint mediator to facilitate settlement discussions", cond := ["requested by the parties"], quote := "mediator may be appointed (if" },
+        { kind := .duty, who := "Alternate Dispute Resolution Office", what := "stay arbitration and appoint mediator at FEMA expense", cond := ["both parties concur in request"], quote := "will stay the arbitration and" },
+        { kind := .power, who := "Alternate Dispute Resolution Office", what := "terminate stay and resume arbitration", when := "upon written request of party", quote := "stay may be terminated and" },
+        { kind := .duty, who := "Alternate Dispute Resolution Office", what := "issue termination order and provide form to Claimant", cond := ["dispute is settled"], quote := "will issue an order terminating" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.42», "d", some 3⟩, rules := [{ kind := .procedure, who := "Alternate Dispute Resolution Office", what := "provide list of qualified arbitrators", quote := "Arbitrators will be selected from" },
+        { kind := .procedure, who := "Claimant", what := "select one arbitrator from list", cond := ["amount in dispute is $300,000 or less"], amt := "$300,000", quote := "decided by one arbitrator selected" },
+        { kind := .procedure, who := "Alternate Dispute Resolution Office", what := "select three arbitrators at random to decide arbitration", cond := ["amount in dispute exceeds $300,000"], amt := "$300,000", quote := "panel of three arbitrators selected" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.42», "e", some 4⟩, rules := [{ kind := .power, who := "arbitrator", what := "determine manner of arbitration consistent with office guidelines", quote := "conducted in a manner determined" },
+        { kind := .duty, who := "Alternate Dispute Resolution Office", what := "provide guidelines upon request", quote := "Alternate Dispute Resolution Office will" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.42», "f", some 5⟩, rules := [{ kind := .power, who := "arbitrator", what := "convene hearing at location designated by office", quote := "arbitrator may convene a hearing" },
+        { kind := .procedure, who := "arbitrator", what := "hold hearings in Los Alamos NM whenever possible", exc := ["parties jointly agree otherwise"], scope := "Los Alamos, New Mexico", quote := "Whenever possible hearings will be" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.42», "g", some 6⟩, rules := [{ kind := .duty, who := "arbitrator", what := "render written decision to Alternate Dispute Resolution Office", when := "no later than 10 Days", quote := "will render a decision in" },
+        { kind := .duty, who := "Alternate Dispute Resolution Office", what := "transmit decision to Claimant and Director of OCGFC", quote := "will transmit the decision to" },
+        { kind := .duty, who := "arbitrators", what := "sign decision by at least two panel arbitrators", cond := ["panel of three arbitrators conducts"], quote := "at least two of the" },
+        { kind := .power, who := "Alternate Dispute Resolution Office", what := "extend time for arbitration decision", quote := "Alternate Dispute Resolution Office may" },
+        { kind := .effect, who := "arbitration decision", what := "establish compensation due to Claimant and reasons", quote := "decision will establish the compensation" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.42», "h", some 7⟩, rules := [{ kind := .duty, who := "Alternate Dispute Resolution Office", what := "forward arbitration decision and form to Claimant", quote := "will forward the arbitration decision" },
+        { kind := .duty, who := "Claimant", what := "sign and return Release and Certification Form", cond := ["received or awarded CGFAA compensation"], quote := "must sign and return the" },
+        { kind := .duty, who := "OCGFC", what := "pay additional compensation awarded in arbitration to Claimant", when := "after signed form is received", quote := "Additional compensation awarded in the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.42», "i", some 8⟩, rules := [{ kind := .effect, who := "arbitrator's decision", what := "final and binding and not subject to review", quote := "will be final and binding" },
+        { kind := .power, who := "arbitrator", what := "correct clerical typographical or computational errors", when := "as requested by office", quote := "arbitrator may correct clerical, typographical" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.42», "j", some 9⟩, rules := [{ kind := .duty, who := "Alternate Dispute Resolution Office", what := "serve as arbitration administrator and resolve procedural disputes", quote := "Alternate Dispute Resolution Office will" },
+        { kind := .duty, who := "Alternate Dispute Resolution Office", what := "pay arbitrator fees and reimburse expenses", exc := ["parties jointly agree otherwise"], quote := "will pay the fees of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s65_13 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s65.13»,
+noncomputable def c_s295_43 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.43»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s65.13», "", none⟩, rules := [{ kind := .duty, who := "community or other party", what := "supply flood control measure information to FEMA", when := "during flood risk study, restudy, revision request, or upon Administrator request", quote := "information must be supplied to FEMA" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.13», "a", some 0⟩, rules := [{ kind := .effect, who := "specified sections", what := "apply to FIRM revisions involving alluvial fan flooding", refs := [⟨UsLaw.Cfr.T44.«s65.2», "", none⟩, ⟨UsLaw.Cfr.T44.«s65.3», "", none⟩, ⟨UsLaw.Cfr.T44.«s65.4», "", none⟩, ⟨UsLaw.Cfr.T44.«s65.6», "", none⟩, ⟨UsLaw.Cfr.T44.«s65.8», "", none⟩, ⟨UsLaw.Cfr.T44.«s65.10», "", none⟩], quote := "applicable provisions of §§ 65.2, 65.3" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.13», "b", some 1⟩, rules := [{ kind := .exemption, who := "FIRM revisions involving alluvial fan flooding", what := "exempt from § 65.5 and part 70 provisions", refs := [⟨UsLaw.Cfr.T44.«s65.5», "", none⟩], quote := "provisions of § 65.5 regarding map" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.13», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.13», "c/1", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit engineering analyses quantifying water, debris, and sediment discharges and volumes", quote := "Engineering analyses that quantify the discharges" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.13», "c/2", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "submit engineering analyses showing measures accommodate peak discharges and forces", refs := [⟨UsLaw.Cfr.T44.«s65.13», "c/1", some 3⟩], quote := "Engineering analyses showing that the measures" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.13», "c/3", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "submit engineering analyses showing measures withstand potential erosion and scour", quote := "Engineering analyses showing that the measures" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.13», "c/4", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "submit engineering analyses or evidence showing protection from relocated flow paths", quote := "Engineering analyses or evidence showing that" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.13», "c/5", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "submit engineering analyses assessing project effect on flood hazards across fan", quote := "Engineering analyses that assess the effect" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.13», "c/6", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "submit engineering analyses demonstrating other flooding sources are insignificant or accommodated", quote := "Engineering analyses demonstrating that flooding from" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.13», "d", some 9⟩, rules := [{ kind := .power, who := "FEMA", what := "recognize measures approved by impacted communities and jurisdictional agencies", quote := "FEMA will recognize measures that are" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.13», "e", some 10⟩, rules := [{ kind := .effect, who := "flood control measures on alluvial fan areas", what := "subject to operation and maintenance requirements of § 65.10(c) and (d)", refs := [⟨UsLaw.Cfr.T44.«s65.10», "c", some 13⟩, ⟨UsLaw.Cfr.T44.«s65.10», "d", some 24⟩], quote := "specified under § 65.10, paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.13», "f", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "submit registered professional engineer certifications and certified as-built plans", refs := [⟨UsLaw.Cfr.T44.«s65.2», "", none⟩, ⟨UsLaw.Cfr.T44.«s65.13», "c/1", some 3⟩, ⟨UsLaw.Cfr.T44.«s65.13», "c/2", some 4⟩, ⟨UsLaw.Cfr.T44.«s65.13», "c/3", some 5⟩, ⟨UsLaw.Cfr.T44.«s65.13», "c/4", some 6⟩, ⟨UsLaw.Cfr.T44.«s65.13», "c/5", some 7⟩, ⟨UsLaw.Cfr.T44.«s65.13», "c/6", some 8⟩], quote := "certified by a registered professional engineer" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s65_14 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s65.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "FEMA", what := "describe procedures to designate flood control restoration zones", quote := "describes the procedures to follow" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "a/1/iii", some 4⟩, rules := [{ kind := .right, who := "community", what := "apply for flood control restoration zone designation", cond := ["restoring flood protection system federally funded", "effective FIRM base flood protection recognized", "decertified by responsible Federal agency"], refs := [⟨UsLaw.Cfr.T44.«s65.14», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T44.«s65.14», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T44.«s65.14», "a/1/iii", some 4⟩], quote := "eligible to apply for this zone" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "a/2", some 5⟩, rules := [{ kind := .duty, who := "FEMA", what := "prepare FIRM designating Zone AR or dual zones", cond := ["community is restoring flood protection system"], quote := "a FIRM will be prepared that" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "b", some 6⟩, rules := [{ kind := .right, who := "community", what := "have flood control restoration zone designation once per restoration", exc := ["restored certified system decertified again"], quote := "designation only once while restoring" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "b/1", some 7⟩, rules := [{ kind := .duty, who := "community receiving Federal funds", what := "complete restoration or meet 44 CFR 61.12 requirements", when := "within maximum of 10 years", refs := [⟨UsLaw.Cfr.T44.«s61.12», "", none⟩], quote := "must complete restoration or meet the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "b/2", some 8⟩, rules := [{ kind := .duty, who := "community not receiving Federal funds", what := "complete restoration within maximum of 5 years", quote := "must complete restoration within a specified" },
-        { kind := .exemption, who := "community not receiving Federal funds", what := "ineligible for provisions of 44 CFR 61.12", refs := [⟨UsLaw.Cfr.T44.«s61.12», "", none⟩], quote := "is not eligible for the provisions" },
-        { kind := .prohibition, who := "FEMA", what := "extend designated restoration period beyond maximum allowable", quote := "may not be extended beyond the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "c", some 9⟩, rules := [{ kind := .exemption, who := "coastal high hazard area", what := "flood control restoration zone regulations do not apply", refs := [⟨UsLaw.Cfr.T44.«s59.1», "", none⟩], quote := "do not apply in a coastal" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "d", some 10⟩, rules := [{ kind := .effect, who := "risk premium rates for Zone AR", what := "effective date is revised FIRM effective date", quote := "shall be the effective date of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e", some 11⟩, rules := [{ kind := .duty, who := "community", what := "submit written request signed by CEO with legislative action", quote := "must submit a written request to" },
-        { kind := .power, who := "Federal Insurance Administrator", what := "request additional information to document request", quote := "reserves the right to request additional" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/1/i", some 13⟩, rules := [{ kind := .duty, who := "federally funded community", what := "include litigation statement in request", quote := "At a minimum, the request from" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/1/ii", some 14⟩, rules := [{ kind := .duty, who := "federally funded community", what := "include statement on previous determination requests", quote := "statement whether the community has previously" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/1/iii", some 15⟩, rules := [{ kind := .duty, who := "federally funded community", what := "include statement and Federal agency certification on system", quote := "statement from the community and certification" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/1/iv", some 16⟩, rules := [{ kind := .duty, who := "federally funded community", what := "include official map or legal description designating developed areas", refs := [⟨UsLaw.Cfr.T44.«s59.1», "", none⟩, ⟨UsLaw.Cfr.T44.«s60.3», "f", some 67⟩], quote := "official map of the community or" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/1/v", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/1/v/A", some 18⟩, rules := [{ kind := .duty, who := "federally funded community", what := "list project elements in restoration plan", quote := "List all important project elements, such" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/1/v/B", some 19⟩, rules := [{ kind := .duty, who := "federally funded community", what := "identify start and completion dates and milestones", quote := "Identify anticipated start and completion dates" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/1/v/C", some 20⟩, rules := [{ kind := .duty, who := "federally funded community", what := "identify date for as-built drawings and certification submittal", quote := "Identify the date on which “as" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/1/v/D", some 21⟩, rules := [{ kind := .duty, who := "federally funded community", what := "identify date for adequate progress finding request submittal", refs := [⟨UsLaw.Cfr.T44.«s61.12», "", none⟩], quote := "Identify the date on which the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/1/vi", some 22⟩, rules := [{ kind := .duty, who := "federally funded community", what := "identify local project sponsor in request", quote := "statement identifying the local project sponsor" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/1/vii", some 23⟩, rules := [{ kind := .duty, who := "federally funded community", what := "include study demonstrating Federal interest and restorability", quote := "copy of a study, performed by" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/1/viii", some 24⟩, rules := [{ kind := .duty, who := "federally funded community", what := "include joint statement certifying Federal funds and base protection", quote := "joint statement from the Federal agency" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/2", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/2/i", some 26⟩, rules := [{ kind := .duty, who := "non-federally funded community", what := "meet requirements of paragraph (e)(1)(i) through (iv)", refs := [⟨UsLaw.Cfr.T44.«s65.14», "e/1/i", some 13⟩, ⟨UsLaw.Cfr.T44.«s65.14», "e/1/ii", some 14⟩, ⟨UsLaw.Cfr.T44.«s65.14», "e/1/iii", some 15⟩, ⟨UsLaw.Cfr.T44.«s65.14», "e/1/iv", some 16⟩], quote := "Meet the requirements of § 65.14(e)(1)(i)" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/2/ii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/2/ii/A", some 28⟩, rules := [{ kind := .duty, who := "non-federally funded community", what := "list important project elements in restoration plan", quote := "List all important project elements, such" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/2/ii/B", some 29⟩, rules := [{ kind := .duty, who := "non-federally funded community", what := "identify start and completion dates and milestones", quote := "Identify anticipated start and completion dates" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/2/ii/C", some 30⟩, rules := [{ kind := .duty, who := "non-federally funded community", what := "identify date for as-built drawings and certification submittal", quote := "Identify the date on which “as" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/2/iii", some 31⟩, rules := [{ kind := .duty, who := "non-federally funded community", what := "include statement identifying local agency responsible", quote := "statement identifying the local agency responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/2/iv", some 32⟩, rules := [{ kind := .duty, who := "non-federally funded community", what := "include engineer-certified study demonstrating restorability", quote := "copy of a study, certified by" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/2/v", some 33⟩, rules := [{ kind := .duty, who := "non-federally funded community", what := "include local agency certification of meeting Part 65", quote := "certifying that the restored flood protection" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "e/2/vi", some 34⟩, rules := [{ kind := .duty, who := "non-federally funded community", what := "include funding statement demonstrating 100 percent appropriation", quote := "statement from the local agency responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "f", some 35⟩, rules := [{ kind := .procedure, who := "Federal Insurance Administrator", what := "review and respond in accordance with § 65.9", refs := [⟨UsLaw.Cfr.T44.«s65.9», "", none⟩], quote := "shall be in accordance with procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "g", some 36⟩, rules := [{ kind := .duty, who := "community", what := "certify annually to FEMA Regional Office regarding plan completion", quote := "must certify annually to the FEMA" },
-        { kind := .duty, who := "community", what := "update restoration plan and identify delaying problems", quote := "will update the restoration plan and" },
-        { kind := .duty, who := "FEMA Regional Office", what := "make annual assessment and recommendation and conduct inspections", quote := "will make an annual assessment and" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "h", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "h/1", some 38⟩, rules := [{ kind := .duty, who := "federally funded community", what := "provide Federal certification of completion or request adequate progress", refs := [⟨UsLaw.Cfr.T44.«s61.12», "", none⟩], quote := "shall provide written evidence of certification" },
-        { kind := .duty, who := "FEMA", what := "revise zone designation to Zone A99 upon adequate progress", quote := "FEMA will revise the zone designation" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "h/2", some 39⟩, rules := [{ kind := .duty, who := "FEMA", what := "revise FIRM to reflect completed flood control system", quote := "FEMA will revise the FIRM to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "h/3", some 40⟩, rules := [{ kind := .duty, who := "non-federally funded community", what := "provide written evidence system meets part 65 requirements", quote := "must provide written evidence that the" },
-        { kind := .exemption, who := "non-federally funded community", what := "ineligible for finding of adequate progress under § 61.12", refs := [⟨UsLaw.Cfr.T44.«s61.12», "", none⟩], quote := "not eligible for a finding of" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "h/4", some 41⟩, rules := [{ kind := .duty, who := "FEMA", what := "revise FIRM to reflect completed flood protection system", quote := "FEMA will revise the FIRM to" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.14», "h/4/i", some 42⟩, rules := [{ kind := .duty, who := "Federal Insurance Administrator", what := "notify community and Federal agency in writing of FIRM revision", cond := ["restoration unscheduled or unsatisfactory progress made"], quote := "shall notify the community and the" },
-        { kind := .permission, who := "community", what := "submit written assurance within 30 days of notice", when := "within 30 days of notice", quote := "Within thirty (30) days of" },
-        { kind := .power, who := "Federal Insurance Administrator", what := "suspend decision to remove zone designation upon assurance", quote := "may suspend the decision to revise" },
-        { kind := .duty, who := "Federal Insurance Administrator", what := "revise FIRM to remove designation and redesignate zones", cond := ["no information submitted or insufficient cause"], quote := "shall revise the FIRM, in accordance" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
-
-noncomputable def c_s65_15 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s65.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s65.15», "", none⟩, rules := [{ kind := .purpose, who := "FEMA", what := "provide cumulative list of communities with modified elevation determinations", quote := "provides a cumulative list of communities" },
-        { kind := .effect, who := "revised map", what := "effective for flood plain management and insurance purposes", quote := "effective for both flood plain management" },
-        { kind := .procedure, who := "FEMA", what := "publish interim rule followed by final rule", quote := "interim rule, followed by a final" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s295.43», "", none⟩, rules := [{ kind := .permission, who := "Claimant", what := "seek judicial review by civil lawsuit against FEMA", when := "within 60 Days of decision", scope := "District of New Mexico", refs := [⟨UsLaw.Cfr.T44.«s295.41», "", none⟩], quote := "may seek judicial review of" },
+        { kind := .power, who := "court", what := "consider only evidence in Administrative Record", quote := "court may only consider evidence" },
+        { kind := .duty, who := "court", what := "uphold FEMA decision if supported by substantial evidence", quote := "court will uphold our decision" },
+        { kind := .duty, who := "FEMA", what := "pay awarded damages upon receipt of form or court order", cond := ["judge awarded additional damages"], quote := "FEMA will cause the damages" },
+        { kind := .duty, who := "Claimant", what := "return Release and Certification Form", cond := ["received any CGFAA compensation"], refs := [⟨UsLaw.Cfr.T44.«s295.30», "c", some 2⟩], quote := "must return a Release and" }] }],
     worded := [none] }
 
-noncomputable def c_s65_16 : Coverage :=
-  { sec := UsLaw.Cfr.T44.«s65.16»,
+noncomputable def c_s295_5 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s65.16», "a", some 0⟩, rules := [{ kind := .purpose, who := "FEMA", what := "develop standard form for flood hazard determinations", quote := "standard form for determining, in the" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s65.16», "b", some 1⟩, rules := [{ kind := .procedure, who := "person", what := "obtain standard form by mail, fax-on-demand, or Internet", quote := "form is available by written request" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s295.5», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "submit all Cerro Grande claims to FEMA", quote := "person must submit all Cerro Grande Fire" },
+        { kind := .prohibition, who := "person electing CGFAA", what := "bring FTCA claim or civil action for damages", quote := "person who elects to proceed under the" },
+        { kind := .right, who := "person", what := "obtain judicial review of decisions under CGFAA", quote := "Judicial review of our decisions under the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.5», "b", some 1⟩, rules := [{ kind := .procedure, who := "Claimant", what := "file Notice of Loss with OCGFC", quote := "first step in the process is to" },
+        { kind := .duty, who := "OCGFC", what := "provide written acknowledgement and claim number", quote := "OCGFC will provide the Claimant with a" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.5», "c", some 2⟩, rules := [{ kind := .duty, who := "Claims Reviewer", what := "contact Claimant and formulate strategy for documentation", quote := "Claims Reviewer will contact the Claimant to" },
+        { kind := .duty, who := "Claimant", what := "establish all elements of Loss and compensatory damages", quote := "responsibility for establishing all elements of the" },
+        { kind := .procedure, who := "Claims Reviewer", what := "present Proof of Loss to Claimant for signature", quote := "Proof of Loss will be presented to" },
+        { kind := .duty, who := "Claims Reviewer", what := "submit objective evaluation report to Authorized Official", quote := "Claims Reviewer will submit a report to" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.5», "d", some 3⟩, rules := [{ kind := .duty, who := "Authorized Official", what := "review report and determine whether compensation is due", quote := "Authorized Official will review the report and" },
+        { kind := .duty, who := "OCGFC", what := "notify Claimant in writing of Determination", quote := "Claimant will be notified in writing of" },
+        { kind := .effect, who := "payment", what := "be made after returning Release and Certification Form", cond := ["Claimant is satisfied with the decision"], quote := "payment will be made after the Claimant" },
+        { kind := .right, who := "Claimant", what := "file Administrative Appeal with Director of OCGFC", cond := ["Claimant is dissatisfied with Determination"], refs := [⟨UsLaw.Cfr.T44.«s295.5», "d", some 3⟩], quote := "Administrative Appeal may be filed with the" },
+        { kind := .right, who := "Claimant", what := "resolve dispute by arbitration or District Court", cond := ["Claimant remains dissatisfied after appeal"], quote := "dispute may be resolved through binding arbitration" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s295_50 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s295.50», "", none⟩, rules := [{ kind := .definition, who := "Administrative Appeal", what := "appeal of Authorized Official's Determination to Director of OCGFC", quote := "Administrative Appeal means an appeal" },
+        { kind := .definition, who := "Administrative Record", what := "information submitted or collected regarding claim and appeal excluding drafts", quote := "Administrative Record means all information" },
+        { kind := .definition, who := "Alternate Dispute Resolution Office", what := "Office established by FEMA to promote Alternative Dispute Resolution", quote := "Alternate Dispute Resolution Office means" },
+        { kind := .definition, who := "Authorized Official", what := "US employee delegated authority by Director to render determinations", quote := "Authorized Official means an employee" },
+        { kind := .definition, who := "Authorized Official's Determination", what := "report signed by Authorized Official evaluating claim and determining compensation", quote := "Authorized Official's Determination means a" },
+        { kind := .definition, who := "Claimant", what := "person who has filed Notice of Loss under CGFAA", quote := "Claimant means a person who" },
+        { kind := .definition, who := "Claims Reviewer", what := "employee or contractor authorized by Director to evaluate claims", quote := "Claims Reviewer means an employee" },
+        { kind := .definition, who := "Days", what := "calendar days including weekends and holidays", quote := "Days means calendar days, including" },
+        { kind := .definition, who := "Destruction of a Home", what := "destruction or physical damage to residence or land", quote := "Destruction of a Home means" },
+        { kind := .definition, who := "Discount to Net Present Value", what := "reduction of future damage award allowing for interest earned", quote := "Discount to Net Present Value" },
+        { kind := .definition, who := "Household", what := "people living together continuously excluding non-cohabiting extended family", quote := "Household means a group of" },
+        { kind := .definition, who := "Household Including Tribal Members", what := "Household existing on May 4, 2000 including continuous Tribal Members", when := "on May 4, 2000", quote := "Household Including Tribal Members means" },
+        { kind := .definition, who := "Indian tribe", what := "entity listed on Secretary of the Interior's recognized list", refs := [⟨UsLaw.Usc.T25.«s479a», "", none⟩], quote := "Indian tribe means an entity" },
+        { kind := .definition, who := "Injured Person", what := "entity that suffered Loss from Cerro Grande Fire including insurers", quote := "Injured Person means an individual," },
+        { kind := .definition, who := "Loss", what := "injury or loss of property personal injury or death", refs := [⟨UsLaw.Usc.T28.«s1346», "b/1", some 4⟩], quote := "Loss means “injury or loss" },
+        { kind := .definition, who := "Mitigation Compensation Plan", what := "written mitigation plan recommending measures or seeking cost compensation", when := "expended before August 28, 2000", quote := "Mitigation Compensation Plan means a" },
+        { kind := .definition, who := "Notice of Loss", what := "form electing binding review of Cerro Grande Fire losses", quote := "Notice of Loss means a" },
+        { kind := .definition, who := "Proof of Loss", what := "signed statement attesting to nature and extent of injuries", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "Proof of Loss means a" },
+        { kind := .definition, who := "Public Assistance Program", what := "FEMA program providing emergency measures and facility restoration grants", refs := [⟨UsLaw.Usc.T42.«s5121», "", none⟩], quote := "Public Assistance Program means the" },
+        { kind := .definition, who := "Replacement Cost", what := "cost of replacing item with comparable quality and utility", quote := "Replacement Cost means the cost" },
+        { kind := .definition, who := "Release and Certification Form", what := "document executed and returned to OCGFC under CGFAA", refs := [⟨UsLaw.Cfr.T44.«s295.30», "c", some 2⟩], quote := "Release and Certification Form means" },
+        { kind := .definition, who := "Subsistence Resources", what := "food and items obtained through unpaid harvesting or gathering activities", quote := "Subsistence Resources means food and" },
+        { kind := .definition, who := "Tribal Member", what := "enrolled member of an Indian Tribe", quote := "Tribal Member means an enrolled" }] }],
+    worded := [none] }
+
+noncomputable def c_s295_6 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s295.6», "", none⟩, rules := [{ kind := .power, who := "OCGFC", what := "make partial payments on claim", cond := ["OCGFC has reasonable basis to estimate damages"], quote := "OCGFC, on its own initiative, or" },
+        { kind := .effect, who := "acceptance of partial payment", what := "not affect ability to pursue appeal or rights", quote := "Acceptance of a partial payment in no" },
+        { kind := .prohibition, who := "Claimant", what := "appeal partial payment decisions", quote := "Partial payment decisions cannot be appealed" }] }],
+    worded := [none] }
+
+noncomputable def c_s295_7 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s295.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s295.7», "", none⟩, rules := [{ kind := .power, who := "Director of OCGFC", what := "extend offer to settle or compromise claim", quote := "Director of OCGFC may extend an" },
+        { kind := .right, who := "United States", what := "recover improperly paid funds", cond := ["fraud, mistake, or audit failure"], refs := [⟨UsLaw.Cfr.T44.«s295.35», "", none⟩], quote := "United States may recover funds improperly" }] }],
+    worded := [none] }
+
+noncomputable def c_s296_1 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.1», "", none⟩, rules := [{ kind := .purpose, who := "FEMA", what := "implement Hermit's Peak/Calf Canyon Fire Assistance Act", quote := "This part implements the Hermit's" }] }],
+    worded := [none] }
+
+noncomputable def c_s296_10 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.10», "a", some 0⟩, rules := [{ kind := .permission, who := "Injured Person", what := "bring claim under Act by filing Notice of Loss", quote := "may bring a claim under the" },
+        { kind := .prohibition, who := "FEMA Claims Office", what := "accept claim submitted on form other than Notice", quote := "will not be accepted" },
+        { kind := .duty, who := "claimant", what := "provide brief description of each injury on Notice", quote := "must provide a brief description of" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.10», "b", some 1⟩, rules := [{ kind := .permission, who := "household", what := "submit single Notice of Loss identifying all Injured Persons", quote := "single Notice of Loss may be" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.10», "c", some 2⟩, rules := [{ kind := .duty, who := "claimant", what := "sign Notice of Loss directly or by legal representative", quote := "must be signed by each claimant" },
+        { kind := .duty, who := "legal representative", what := "disclose relationship to claimant", when := "signing Notice of Loss as representative", quote := "must disclose their relationship to the" },
+        { kind := .power, who := "FEMA", what := "require legal representative to submit evidence of authority", quote := "may require a legal representative to" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.10», "d", some 3⟩, rules := [{ kind := .duty, who := "Claims Office", what := "provide Notice of Loss forms through multiple channels", quote := "will provide Notice of Loss forms" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.10», "e", some 4⟩, rules := [{ kind := .procedure, who := "claimant", what := "file Notice of Loss by mail electronically or in person", quote := "may be filed with the Claims" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.10», "f", some 5⟩, rules := [{ kind := .effect, who := "Notice of Loss", what := "deemed filed on date received and acknowledged", cond := ["completed and properly signed"], quote := "deemed to be filed on the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s296_11 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.11», "", none⟩, rules := [{ kind := .procedure, who := "claimant", what := "file Notice of Loss by deadline", when := "on or before November 14, 2024", quote := "deadline for filing a Notice of" },
+        { kind := .prohibition, who := "FEMA", what := "compensate injury not timely described", exc := ["provided in § 296.35 for reopened claim"], refs := [⟨UsLaw.Cfr.T44.«s296.34», "", none⟩, ⟨UsLaw.Cfr.T44.«s296.35», "", none⟩], quote := "cannot be compensated under the Act" }] }],
+    worded := [none] }
+
+noncomputable def c_s296_12 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.12», "a", some 0⟩, rules := [{ kind := .effect, who := "Injured Person", what := "waives right to pursue FTCA claims or civil action", cond := ["accepts final award under Act"], quote := "waives the right to pursue all" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.12», "b", some 1⟩, rules := [{ kind := .effect, who := "Injured Person", what := "waives right to pursue claim under Act", cond := ["accepts final award under FTCA or civil action"], quote := "waives the right to pursue any" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s206_120, c_s206_13, c_s206_14, c_s206_141, c_s206_15, c_s206_151, c_s206_16, c_s206_161, c_s206_164, c_s206_17, c_s206_171, c_s206_181, c_s206_191, c_s206_2, c_s206_200, c_s206_201, c_s206_202, c_s206_203, c_s206_204, c_s206_205, c_s206_206, c_s206_207, c_s206_208, c_s206_209, c_s206_220, c_s206_221, c_s206_222, c_s206_223, c_s206_224, c_s206_225, c_s206_226, c_s206_227, c_s206_228, c_s206_250, c_s206_251, c_s206_252, c_s206_253, c_s206_3, c_s206_31, c_s206_32, c_s206_33, c_s206_34, c_s206_340, c_s206_341, c_s206_342, c_s206_343, c_s206_344, c_s206_345, c_s206_346, c_s206_347, c_s206_348, c_s206_349, c_s206_35, c_s206_36, c_s206_360, c_s206_361, c_s206_362, c_s206_363, c_s206_364, c_s206_37, c_s206_38, c_s206_39, c_s206_4, c_s206_40, c_s206_41, c_s206_42, c_s206_43, c_s206_44, c_s206_45, c_s206_46, c_s206_47, c_s206_48, c_s206_5, c_s206_6, c_s206_61, c_s206_62, c_s206_63, c_s206_64, c_s206_65, c_s206_66, c_s206_67, c_s206_7, c_s206_8, c_s206_9, c_s62_21, c_s62_22, c_s62_23, c_s62_24, c_s63_1, c_s63_10, c_s63_11, c_s63_12, c_s63_13, c_s63_14, c_s63_15, c_s63_16, c_s63_17, c_s63_18, c_s63_2, c_s63_3, c_s63_4, c_s63_5, c_s63_6, c_s63_7, c_s63_8, c_s63_9, c_s64_1, c_s64_2, c_s64_3, c_s64_4, c_s64_5, c_s64_6, c_s65_1, c_s65_10, c_s65_11, c_s65_12, c_s65_13, c_s65_14, c_s65_15, c_s65_16]
+noncomputable def c_s296_13 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.13», "", none⟩, rules := [{ kind := .permission, who := "subrogee", what := "file Notice of Loss under Act for subrogated claim", quote := "may file a Notice of Loss" },
+        { kind := .procedure, who := "subrogee", what := "file Subrogation Notice of Loss before deadline", when := "on or before November 14, 2024", quote := "not later than November 14, 2024" },
+        { kind := .effect, who := "subrogee", what := "elects Act as exclusive remedy against US", when := "filing Notice of Loss", quote := "elects the Act as its exclusive" },
+        { kind := .duty, who := "subrogee", what := "submit subrogation claim on furnished Notice of Loss form", quote := "must be made on a Notice" },
+        { kind := .duty, who := "FEMA", what := "pay subrogation claims only after paying non-subrogee claims", quote := "paid only after paying claims submitted" }] }],
+    worded := [none] }
+
+noncomputable def c_s296_14 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.14», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "assign claims or right to receive compensation under Act", quote := "Assignment of claims and the right" }] }],
+    worded := [none] }
+
+noncomputable def c_s296_2 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.2», "", none⟩, rules := [{ kind := .purpose, who := "FEMA", what := "expeditiously resolve damage claims with sensitivity to claimant burdens", quote := "policy to provide for the" }] }],
+    worded := [none] }
+
+noncomputable def c_s296_20 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.20», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "be Injured Person suffering injury and sustaining damages", cond := ["to receive compensation under Act"], quote := "In order to receive compensation under" }] }],
+    worded := [none] }
+
+noncomputable def c_s296_21 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "a", some 0⟩, rules := [{ kind := .effect, who := "claimant", what := "entitled to actual reasonable compensatory damages under NM law", quote := "provides for the payment of actual" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "b", some 1⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "pay punitive damages, statutory damages, interest, or fees", exc := ["provided in § 296.31(b)"], refs := [⟨UsLaw.Cfr.T44.«s296.31», "b", some 1⟩], quote := "not recoverable from FEMA" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "c/1", some 3⟩, rules := [{ kind := .effect, who := "compensatory damages", what := "include reconstruction costs, debris removal, land stabilization, contents", quote := "include the reasonable cost of reconstruction" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "c/2", some 4⟩, rules := [{ kind := .permission, who := "FEMA", what := "award compensatory damages for destroyed trees and landscaping", quote := "may be awarded for the cost" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "c/3/i", some 6⟩, rules := [{ kind := .permission, who := "FEMA", what := "award damages for real property value decrease upon sale", cond := ["arm's-length sale closed by November 14, 2024"], quote := "closed no later than November 14, 2024" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "c/3/ii", some 7⟩, rules := [{ kind := .permission, who := "FEMA", what := "award damages for real property value significantly diminished long-term", quote := "significantly diminished long-term as a" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "c/4/i", some 9⟩, rules := [{ kind := .permission, who := "FEMA", what := "reimburse reasonable cost of replacing customary Subsistence Resources", quote := "may reimburse an injured party for" },
+        { kind := .duty, who := "claimant", what := "elect increased cost or substitute cash economy resource cost", quote := "must elect to receive compensatory damages" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "c/4/ii", some 10⟩, rules := [{ kind := .permission, who := "FEMA", what := "consider evidence from claimants, Tribes, and knowledgeable sources", quote := "may consider evidence submitted by claimants" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "c/4/iii", some 11⟩, rules := [{ kind := .procedure, who := "FEMA", what := "pay subsistence damages from April 6, 2022 until restoration", when := "between April 6, 2022 and restoration", quote := "will be paid for the period" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "c/4/iv", some 12⟩, rules := [{ kind := .duty, who := "FEMA", what := "make long-term subsistence awards as lump sum cash", quote := "made to claimants in the form" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "c/5", some 13⟩, rules := [{ kind := .permission, who := "FEMA", what := "award compensatory damages for damage to physical infrastructure", quote := "may be awarded for the damage" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "d", some 14⟩, rules := [{ kind := .permission, who := "FEMA", what := "award compensatory damages for business losses", quote := "Compensatory damages may be awarded for" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "e", some 15⟩, rules := [{ kind := .permission, who := "FEMA", what := "award compensatory damages for financial losses", quote := "Compensatory damages may be awarded for" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "e/1", some 16⟩, rules := [{ kind := .duty, who := "FEMA", what := "reimburse interest paid on disaster recovery loans", when := "loan taken out after April 6, 2022", quote := "will reimburse claimants awarded compensation" },
+        { kind := .duty, who := "claimant", what := "use compensation award proceeds to repay SBA disaster loans", quote := "required to use the proceeds of" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "e/2", some 17⟩, rules := [{ kind := .duty, who := "FEMA", what := "reimburse flood insurance premiums paid by May 31, 2024", when := "paid on or before May 31, 2024", quote := "will reimburse claimants for flood insurance" },
+        { kind := .permission, who := "FEMA", what := "provide flood insurance directly through group or blanket policy", quote := "provide flood insurance to such claimants" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "e/3", some 18⟩, rules := [{ kind := .permission, who := "FEMA", what := "reimburse reasonable out-of-pocket mental health treatment expenses", exc := ["treatment identified after November 14, 2024"], quote := "may reimburse an individual claimant for" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "e/4", some 19⟩, rules := [{ kind := .duty, who := "FEMA", what := "compensate claimants at cost for donations to survivors", when := "donated not later than November 14, 2022", quote := "will compensate claimants for the cost" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "e/5", some 20⟩, rules := [{ kind := .duty, who := "FEMA", what := "reimburse costs for reasonable heightened risk reduction measures", quote := "will reimburse claimants for the costs" },
+        { kind := .duty, who := "claimant", what := "include heightened risk claim in timely Notice of Loss", when := "by November 14, 2024 or amended November 14, 2025", quote := "must include the claim in their" },
+        { kind := .duty, who := "claimant", what := "complete risk reduction project for which compensation received", quote := "must complete the risk reduction project" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "f", some 21⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "compensate damages paid or payable by insurance or third-parties", quote := "compensate Injured Persons only for damages" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "f/1", some 22⟩, rules := [{ kind := .duty, who := "claimant", what := "disclose insurer name, insurance nature, and requested documentation", cond := ["carries insurance"], quote := "required to disclose the name of" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "f/2", some 23⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "award compensation for injuries or costs eligible under PA", refs := [⟨UsLaw.Cfr.T44.«s296.21», "f/2", some 23⟩], quote := "Compensation will not be awarded under" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "f/3", some 24⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "award compensation for injuries or costs reimbursed under IA", quote := "will not be awarded for injuries" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "f/4", some 25⟩, rules := [{ kind := .duty, who := "individual", what := "apply for all available worker's compensation benefits", cond := ["suffered compensable injuries"], quote := "must apply for all benefits available" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.21», "f/5", some 26⟩, rules := [{ kind := .effect, who := "FEMA", what := "disregard non-governmental gifts or donations in evaluating claims", quote := "will be disregarded in evaluating claims" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s296_3 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.3», "", none⟩, rules := [{ kind := .procedure, who := "Claims Office", what := "provide Act information and assistance online", quote := "Information and assistance concerning the" }] }],
+    worded := [none] }
+
+noncomputable def c_s296_30 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.30», "a", some 0⟩, rules := [{ kind := .duty, who := "claimant", what := "prove injuries and damages and provide available corroborating documentation", quote := "burden of proving injuries and damages" },
+        { kind := .permission, who := "claimant", what := "submit statement and documentary evidence for Administrative Record", quote := "may submit for the Administrative Record" },
+        { kind := .power, who := "FEMA", what := "compensate injury without documentation on affidavit or Proof of Loss", quote := "compensate a claimant for an injury" },
+        { kind := .power, who := "FEMA", what := "require real property inspection or business audit affidavit", quote := "may also require an inspection of" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.30», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "attest to injury nature and extent under penalty of perjury", quote := "required to attest to the nature" },
+        { kind := .procedure, who := "claimant", what := "submit signed Proof of Loss within 150 days", exc := ["subrogation claimant"], when := "within 150 days after Notice submission", quote := "submit a signed Proof of Loss" },
+        { kind := .power, who := "Director of the Claims Office", what := "extend Proof of Loss submission deadline for good cause", quote := "extended at the discretion of the" },
+        { kind := .power, who := "Claims Office", what := "administratively close claim and demand repayment of partial payments", cond := ["non-subrogation claimant misses deadline without extension"], quote := "administratively close the claim and require" },
+        { kind := .duty, who := "subrogee", what := "submit Proof of Loss contemporaneously with Notice of Loss", quote := "submit the Proof of Loss contemporaneously" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.30», "c", some 2⟩, rules := [{ kind := .duty, who := "claimant", what := "sign Release and Certification Form before receiving payment", refs := [⟨UsLaw.Cfr.T44.«s296.33», "", none⟩], quote := "required to sign a Release and" },
+        { kind := .prohibition, who := "United States", what := "recover paid compensatory damages", exc := ["fraud, misrepresentation, audit noncooperation, or material mistake"], refs := [⟨UsLaw.Cfr.T44.«s296.36», "", none⟩], quote := "will not attempt to recover" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.30», "d", some 3⟩, rules := [{ kind := .power, who := "Director of the Claims Office", what := "extend offer to settle or compromise claim", quote := "extend an offer to settle or" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s296_31 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.31», "a", some 0⟩, rules := [{ kind := .duty, who := "FEMA", what := "reimburse reasonable costs of requested documentation and necessary appraisals", quote := "will reimburse claimants for the reasonable" },
+        { kind := .prohibition, who := "FEMA", what := "reimburse costs of appraisals not deemed necessary", quote := "will not reimburse claimants for the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.31», "b", some 1⟩, rules := [{ kind := .duty, who := "FEMA", what := "pay lump sum for incidental claims preparation expenses", exc := ["subrogation claimant or flood-insurance-only loss"], amt := "greater of $150 or 5% of recovery, max $25,000", quote := "provide a lump sum payment for" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s296_32 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.32», "a", some 0⟩, rules := [{ kind := .duty, who := "Authorized Official", what := "issue and provide determination copy to claimant", quote := "issue, and provide the claimant with" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.32», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "submit Release and Certification Form or initiate Administrative Appeal", when := "within 120 days after determination date", refs := [⟨UsLaw.Cfr.T44.«s296.41», "", none⟩], quote := "must either accept the determination by" },
+        { kind := .effect, who := "claimant", what := "conclusively presumed to accept Authorized Official's determination", when := "after 120 days without action", quote := "conclusively presumed to have accepted the" },
+        { kind := .power, who := "Director of the Claims Office", what := "modify 120-day deadline for good cause", quote := "modify the deadlines set forth in" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s296_33 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.33», "", none⟩, rules := [{ kind := .power, who := "Claims Office", what := "make partial payments on severable claim aspects", quote := "may make one or more partial" },
+        { kind := .procedure, who := "claimant", what := "sign Release and Certification Form for severable part", cond := ["to receive partial payment"], quote := "contingent on the claimant signing a" },
+        { kind := .right, who := "claimant", what := "pursue Administrative Appeal for unreleased portion of claim", quote := "affects a claimant's ability to pursue" },
+        { kind := .effect, who := "Claims Office decision on partial payment", what := "not subject to appeal", quote := "decision on whether to provide a" }] }],
+    worded := [none] }
+
+noncomputable def c_s296_34 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.34», "", none⟩, rules := [{ kind := .permission, who := "claimant", what := "amend Notice of Loss to include additional claims", when := "before signing Proof of Loss", quote := "amend the Notice of Loss to include" },
+        { kind := .permission, who := "claimant", what := "request consideration of injuries not in Proof of Loss", cond := ["submitted Proof of Loss", "before submitting Release and Certification Form"], when := "by appeal deadline or November 14, 2024", refs := [⟨UsLaw.Cfr.T44.«s296.32», "", none⟩], quote := "request that the Director of the Claims" },
+        { kind := .duty, who := "Director of the Claims Office", what := "determine compensation due under Administrative Appeal procedures", cond := ["good cause found to consider additional injury"], refs := [⟨UsLaw.Cfr.T44.«s296.41», "", none⟩], quote := "Director will determine whether compensation is due" }] }],
+    worded := [none] }
+
+noncomputable def c_s296_35 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.35», "", none⟩, rules := [{ kind := .power, who := "Director of the Claims Office", what := "reopen claim to consider issues raised in request", cond := ["requested by claimant", "heightened risk reduction or land value decrease", "before November 14, 2025"], refs := [⟨UsLaw.Cfr.T44.«s296.21», "e/5", some 20⟩, ⟨UsLaw.Cfr.T44.«s296.21», "c/3", some 5⟩], quote := "Director of the Claims Office may reopen" },
+        { kind := .permission, who := "claimants", what := "request to reopen claims", cond := ["incurred reconstruction losses or good cause demonstrated"], when := "no later than deadline established by Director", refs := [⟨UsLaw.Cfr.T44.«s296.21», "c/1", some 3⟩], quote := "Claimants may request to reopen claims" }] }],
+    worded := [none] }
+
+noncomputable def c_s296_36 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.36», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "grant access to subject property and records", scope := "audit and investigation", quote := "claimant will grant the DHS Office of" }] }],
+    worded := [none] }
+
+noncomputable def c_s296_37 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.37», "", none⟩, rules := [{ kind := .effect, who := "confidential information submitted by individual claimants", what := "protected from disclosure under Privacy Act", quote := "Confidential information submitted by individual claimants is" }] }],
+    worded := [none] }
+
+noncomputable def c_s296_4 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.4», "", none⟩, rules := [{ kind := .definition, who := "Administrative Appeal", what := "appeal of determination to Director under Subpart E", quote := "Administrative Appeal means an appeal" },
+        { kind := .definition, who := "Administrative Record", what := "information submitted or collected regarding claim and appeal excluding attorney work", quote := "Administrative Record means all information" },
+        { kind := .definition, who := "Administrator", what := "Administrator of Federal Emergency Management Agency", quote := "Administrator means the Administrator of" },
+        { kind := .definition, who := "Arbitration Administrator", what := "FEMA official responsible for administering claim arbitration procedures", quote := "Arbitration Administrator means the FEMA" },
+        { kind := .definition, who := "Authorized Official", what := "US employee delegated authority to render binding determinations", quote := "Authorized Official means an employee" },
+        { kind := .definition, who := "Authorized Official's Determination", what := "report signed by Authorized Official evaluating claim and compensation", quote := "Authorized Official's Determination means a" },
+        { kind := .definition, who := "Claimant", what := "person who has filed Notice of Loss under Act", quote := "Claimant means a person who" },
+        { kind := .definition, who := "Claims Office", what := "Office of Hermit's Peak/Calf Canyon Fire Claims", quote := "Claims Office means the Office" },
+        { kind := .definition, who := "Claims Reviewer", what := "employee or contractor authorized to review and evaluate claims", quote := "Claims Reviewer means an employee" },
+        { kind := .definition, who := "Days", what := "calendar days including weekends and holidays", quote := "Days means calendar days, including" },
+        { kind := .definition, who := "Director", what := "Independent Claims Manager appointed by Administrator serving as Director", quote := "Director means an Independent Claims" },
+        { kind := .definition, who := "Good Cause", what := "non-fault delay, newly discovered damage, hardship or changed circumstances", quote := "Good Cause, for purposes of" },
+        { kind := .definition, who := "Hermit's Peak/Calf Canyon Fire", what := "prescribed burn fire, pile burn holdover, and their merger", quote := "Hermit's Peak/Calf Canyon Fire means:" },
+        { kind := .definition, who := "Household", what := "people living together continuously excluding non-cohabiting extended family", quote := "" },
+        { kind := .definition, who := "Household Including Tribal Members", what := "Household existing on April 6, 2022 with continuous Tribal Members", when := "on April 6, 2022", quote := "" },
+        { kind := .definition, who := "Indian Tribe", what := "recognized governing body of Indian or Alaska Native tribe", when := "as of September 30, 2022", quote := "" },
+        { kind := .definition, who := "Individual Assistance", what := "FEMA program providing assistance to individuals adversely affected", refs := [⟨UsLaw.Usc.T42.«s5121», "", none⟩], quote := "" },
+        { kind := .definition, who := "Injured Person", what := "entity that suffered injury resulting from fire excluding lienholders", quote := "" },
+        { kind := .definition, who := "Injury", what := "injury or loss of property, or personal injury or death", refs := [⟨UsLaw.Usc.T28.«s1346», "b/1", some 4⟩], quote := "" },
+        { kind := .definition, who := "Notice of Loss", what := "form supplied by Claims Office to claim possible compensation", quote := "" },
+        { kind := .definition, who := "Proof of Loss", what := "statement attesting to nature and extent of claimant's injuries", quote := "" },
+        { kind := .definition, who := "Public Assistance Program", what := "FEMA program providing emergency measures and facility repair grants", refs := [⟨UsLaw.Usc.T42.«s5121», "", none⟩], quote := "" },
+        { kind := .definition, who := "Release and Certification Form", what := "document claimants receiving or awarded compensation must execute and return", refs := [⟨UsLaw.Cfr.T44.«s296.30», "c", some 2⟩], quote := "" },
+        { kind := .definition, who := "Subrogee", what := "insurer or third party paying compensation and subrogated to claimant", quote := "" },
+        { kind := .definition, who := "Subsistence Resources", what := "food and natural items obtained without financial remuneration on land", quote := "" },
+        { kind := .definition, who := "Tribal Member", what := "enrolled member of an Indian Tribe", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.4», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.4», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.4», "3", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s296_40 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.40», "", none⟩, rules := [{ kind := .purpose, who := "this subpart", what := "describe rights to Administrative Appeal, arbitration, and judicial review", quote := "describes a claimant's right to bring an" }] }],
+    worded := [none] }
+
+noncomputable def c_s296_41 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.41», "a", some 0⟩, rules := [{ kind := .permission, who := "claimant", what := "request review of Authorized Official determination", when := "within 120 days after determination date", refs := [⟨UsLaw.Cfr.T44.«s296.32», "", none⟩], quote := "claimant may request that the Director of" },
+        { kind := .duty, who := "claimant", what := "submit statement explaining why determination was incorrect", quote := "claimant will submit along with the notice" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.41», "b", some 1⟩, rules := [{ kind := .duty, who := "Claims Office", what := "acknowledge receipt of appeal", quote := "Claims Office will acknowledge receipt of an" },
+        { kind := .duty, who := "Director of the Claims Office", what := "obtain Administrative Record and transmit copy to claimant", cond := ["timely appeal filed"], quote := "Director of the Claims Office will obtain" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.41», "c", some 2⟩, rules := [{ kind := .permission, who := "claimant", what := "supplement statement and provide documentary evidence", when := "within 60 days after appeal filed", quote := "claimant may supplement their statement accompanying the" },
+        { kind := .power, who := "Director of the Claims Office", what := "extend timeframes or authorize additional filings", cond := ["on own initiative or good cause shown"], quote := "Director of the Claims Office may extend" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.41», "d", some 3⟩, rules := [{ kind := .permission, who := "claimant", what := "rely on any relevant evidence to support appeal", quote := "claimant may rely upon any relevant evidence" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.41», "e", some 4⟩, rules := [{ kind := .power, who := "Director of the Claims Office", what := "request additional information relevant to appeal issues", quote := "Director of the Claims Office may request" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.41», "f", some 5⟩, rules := [{ kind := .power, who := "Director of the Claims Office", what := "schedule conference", quote := "Director of the Claims Office may schedule" },
+        { kind := .permission, who := "claimant", what := "request conference", quote := "claimant may also request a conference" },
+        { kind := .power, who := "Director of the Claims Office", what := "convene in-person conference in New Mexico", scope := "limited circumstances", quote := "Director may convene an in-person conference" },
+        { kind := .permission, who := "claimant", what := "request appointment of mediator at FEMA expense", quote := "claimant may request that the Director of" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.41», "g", some 6⟩, rules := [{ kind := .power, who := "Director of the Claims Office", what := "convene informal hearing to receive oral testimony", quote := "Director of the Claims Office may exercise" },
+        { kind := .power, who := "Director of the Claims Office", what := "establish hearing rules", quote := "rules under which hearings will be conducted" },
+        { kind := .prohibition, who := "Director of the Claims Office", what := "use formal court rules of evidence in hearings", quote := "Formal rules of evidence applicable to court" },
+        { kind := .power, who := "Director of the Claims Office", what := "convene in-person hearing in New Mexico", scope := "limited circumstances", quote := "Director may convene an in-person hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.41», "h", some 7⟩, rules := [{ kind := .duty, who := "Director of the Claims Office", what := "close Administrative Record and render written decision", when := "after time for evidence submission passed", quote := "Director of the Claims Office will close" },
+        { kind := .effect, who := "decision of Director of the Claims Office", what := "constitute final decision of Administrator of FEMA", quote := "decision on the Administrative Appeal will constitute" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.41», "h/i", some 8⟩, rules := [{ kind := .effect, who := "claimant concurrence with decision", what := "conclusively presumed", exc := ["claimant initiates arbitration or judicial review"], refs := [⟨UsLaw.Cfr.T44.«s296.42», "", none⟩, ⟨UsLaw.Cfr.T44.«s296.43», "", none⟩], quote := "claimant's concurrence with the decision in the" },
+        { kind := .duty, who := "Claims Office", what := "pay additional damages upon receipt of executed form", cond := ["claimant concurs with Director determination"], quote := "payment of any additional damages awarded by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s296_42 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.42», "a", some 0⟩, rules := [{ kind := .permission, who := "claimant", what := "submit dispute to binding arbitration", cond := ["dissatisfied with outcome of Administrative Appeal"], when := "stamped or postmarked within 60 days", quote := "claimant who is dissatisfied with the outcome" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.42», "b", some 1⟩, rules := [{ kind := .prohibition, who := "claimant", what := "arbitrate issue", exc := ["issue raised and decided in Administrative Appeal"], quote := "claimant may not arbitrate an issue unless" },
+        { kind := .prohibition, who := "arbitrator", what := "consider evidence not previously in Administrative Record", quote := "Evidence not previously entered into the Administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.42», "c", some 2⟩, rules := [{ kind := .duty, who := "Arbitration Administrator", what := "maintain list of qualified arbitrators", quote := "Arbitration Administrator will maintain a list of" },
+        { kind := .effect, who := "arbitration", what := "decided by one arbitrator or three-arbitrator panel", amt := "1 if <=$500,000; 3 if >$500,000", quote := "arbitration will be decided by one arbitrator" },
+        { kind := .duty, who := "Arbitration Administrator", what := "assign arbitrators through random drawing", quote := "Arbitrators will be assigned by the Arbitration" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.42», "d", some 3⟩, rules := [{ kind := .procedure, who := "arbitrator", what := "conduct arbitration pursuant to administrator guidelines", quote := "arbitration process will include an arbitration hearing" },
+        { kind := .power, who := "arbitrator", what := "convene in-person hearing in New Mexico", scope := "limited circumstances", quote := "arbitrator may convene an in-person hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.42», "e", some 4⟩, rules := [{ kind := .duty, who := "arbitrator", what := "render written decision and transmit to specified parties", when := "no later than 10 days post-hearing", quote := "arbitrator(s) will render a written decision" },
+        { kind := .duty, who := "panel of three arbitrators", what := "require at least two arbitrators sign decision", cond := ["panel of three conducts arbitration"], quote := "at least two of the three arbitrators" },
+        { kind := .power, who := "Arbitration Administrator", what := "extend time for decision with notice", quote := "Arbitration Administrator may extend the time for" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.42», "f", some 5⟩, rules := [{ kind := .duty, who := "Arbitration Administrator", what := "forward arbitration decision and form to claimant", quote := "Arbitration Administrator will forward the arbitration decision" },
+        { kind := .duty, who := "Arbitration Administrator", what := "pay additional compensation awarded", when := "after signed form received", quote := "Additional compensation awarded in the arbitration will" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.42», "g", some 6⟩, rules := [{ kind := .effect, who := "decision of arbitrator", what := "final, binding, and not subject to review", quote := "decision of the arbitrator(s) will be" },
+        { kind := .power, who := "arbitrator", what := "correct clerical, typographical, or computational errors", cond := ["requested by Arbitration Administrator"], quote := "arbitrator(s) may correct clerical, typographical or" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.42», "h", some 7⟩, rules := [{ kind := .duty, who := "Arbitration Administrator", what := "oversee arbitration procedures and resolve procedural disputes", quote := "Arbitration Administrator oversees arbitration procedures and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.42», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Arbitration Administrator", what := "pay all fees and expenses of arbitrator", quote := "Arbitration Administrator will pay all fees and" },
+        { kind := .duty, who := "claimant", what := "pay incurred expenses including travel costs", quote := "claimant is responsible for any expenses they" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s296_43 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.43», "", none⟩, rules := [{ kind := .right, who := "claimant", what := "bring civil lawsuit for judicial review against FEMA", cond := ["dissatisfied with Administrative Appeal outcome"], when := "within 60 days of decision date", scope := "USDC for District of New Mexico", quote := "seek judicial review of the decision by" },
+        { kind := .power, who := "court", what := "consider only evidence in Administrative Record", quote := "court may only consider evidence in the" },
+        { kind := .duty, who := "court", what := "uphold FEMA decision", cond := ["supported by substantial evidence on whole record"], quote := "court will uphold FEMA's decision if" }] }],
+    worded := [none] }
+
+noncomputable def c_s296_5 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s296.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s296.5», "a", some 0⟩, rules := [{ kind := .purpose, who := "The Act", what := "provide simple expedited compensation process for Fire injury", quote := "provide persons who suffered Injury" },
+        { kind := .duty, who := "Injured Person", what := "submit all Fire related claims to FEMA Claims Office", quote := "must submit all Hermit's Peak/Calf Canyon" },
+        { kind := .prohibition, who := "Injured Person", what := "accept FTCA award or civil action award", cond := ["elects to accept award under Act"], quote := "barred from accepting an award pursuant" },
+        { kind := .right, who := "claimant", what := "seek judicial review of FEMA decisions under Act", quote := "Judicial review of FEMA decisions under" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.5», "b", some 1⟩, rules := [{ kind := .procedure, who := "claimant", what := "file Notice of Loss with Claims Office", quote := "file a Notice of Loss with" },
+        { kind := .duty, who := "Claims Office", what := "provide written acknowledgement and claim number to claimant", quote := "will provide the claimant with a" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.5», "c", some 2⟩, rules := [{ kind := .duty, who := "Claims Reviewer", what := "contact claimant to review claim", quote := "Claims Reviewer will contact the claimant" },
+        { kind := .duty, who := "Claims Reviewer", what := "help claimant formulate strategy for obtaining documentation", quote := "will help the claimant formulate a" },
+        { kind := .duty, who := "claimant", what := "establish all elements of injuries and compensatory damages", quote := "responsibility for establishing all elements of" },
+        { kind := .procedure, who := "Claims Reviewer", what := "present Proof of Loss to claimant for signature", quote := "Proof of Loss will be presented" },
+        { kind := .duty, who := "Claims Reviewer", what := "submit objective evaluation report to Authorized Official", quote := "will submit a report to the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.5», "d", some 3⟩, rules := [{ kind := .duty, who := "Authorized Official", what := "review report and determine whether compensation is due", quote := "determine whether compensation is due to" },
+        { kind := .duty, who := "Claims Office", what := "notify claimant in writing of determination", quote := "claimant will be notified in writing" },
+        { kind := .procedure, who := "claimant", what := "return completed Release and Certification Form for payment", quote := "payment will be made after the" },
+        { kind := .permission, who := "claimant", what := "file administrative appeal with Director of Claims Office", cond := ["dissatisfied with Authorized Official's determination"], quote := "administrative appeal may be filed with" },
+        { kind := .permission, who := "claimant", what := "resolve dispute through binding arbitration or District Court", cond := ["claimant remains dissatisfied after appeal decided"], quote := "dispute may be resolved through binding" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s300_1 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s300.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s300.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.1», "a", some 0⟩, rules := [{ kind := .definition, who := "Act", what := "Robert T. Stafford Disaster Relief Assistance Act", refs := [⟨UsLaw.Usc.T42.«s5121», "", none⟩], quote := "The Act means the Robert T. Stafford" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.1», "b", some 1⟩, rules := [{ kind := .definition, who := "Disaster assistance plans", what := "plans identifying tasks to deliver disaster assistance", quote := "Disaster assistance plans means those plans which" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.1», "c", some 2⟩, rules := [{ kind := .definition, who := "Mitigation", what := "process evaluating vulnerability and planning hazard minimization", quote := "Mitigation means the process of systematically evaluating" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.1», "d", some 3⟩, rules := [{ kind := .definition, who := "State", what := "any State, DC, PR, VI, territories, and Freely Associated States", quote := "State means any State of the United" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s300_2 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s300.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s300.2», "", none⟩, rules := [{ kind := .procedure, who := "Governor", what := "request technical assistance to Regional Director", quote := "Requests for technical assistance under section 201(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.2», "a", some 0⟩, rules := [{ kind := .procedure, who := "request for technical assistance", what := "indicate specified objectives, recipient agency, and utilization manner", quote := "request for technical assistance shall indicate as" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.2», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "agree to facilitate coordination among listed entities", scope := "request for technical assistance", quote := "State shall agree to facilitate coordination among" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s300_3 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s300.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "a", some 0⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "provide annual improvement grant to States", cond := ["written request by Governor", "matching met"], amt := "up to $50,000, max 50% eligible costs", refs := [⟨UsLaw.Usc.T48.«s1469a», "d", some 3⟩], quote := "Regional Administrator may provide to States upon" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "b/1", some 2⟩, rules := [{ kind := .other, who := "Disaster Preparedness Improvement Grant Program", what := "natural hazard evaluations and mitigation programs development eligible", quote := "Evaluations of natural hazards and development of" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "b/2", some 3⟩, rules := [{ kind := .other, who := "Disaster Preparedness Improvement Grant Program", what := "hazard mitigation activities eligible", quote := "Hazard mitigation activities, including development of predisaster" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "b/3", some 4⟩, rules := [{ kind := .other, who := "Disaster Preparedness Improvement Grant Program", what := "updates to State disaster assistance plans eligible", quote := "Updates to State disaster assistance plans, including" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "b/4", some 5⟩, rules := [{ kind := .other, who := "Disaster Preparedness Improvement Grant Program", what := "handbooks implementing State disaster assistance activities eligible", quote := "Handbooks to implement State disaster assistance program" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "b/5", some 6⟩, rules := [{ kind := .other, who := "Disaster Preparedness Improvement Grant Program", what := "exercise materials to test disaster response procedures eligible", quote := "Exercise materials (EXPLAN, scenario, injects, etc.)" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "b/6", some 7⟩, rules := [{ kind := .other, who := "Disaster Preparedness Improvement Grant Program", what := "standard operating procedures for State agencies eligible", quote := "Standard operating procedures for individual State agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "b/7", some 8⟩, rules := [{ kind := .other, who := "Disaster Preparedness Improvement Grant Program", what := "training State employees under disaster assistance plan eligible", quote := "Training for State employees in their responsibilities" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "b/8", some 9⟩, rules := [{ kind := .other, who := "Disaster Preparedness Improvement Grant Program", what := "report of formal analysis of State enabling legislation eligible", quote := "Report of formal analysis of State enabling" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "b/9", some 10⟩, rules := [{ kind := .other, who := "Disaster Preparedness Improvement Grant Program", what := "inventory of critical facilities eligible", quote := "inventory of updated inventory of State/local critical" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "b/10", some 11⟩, rules := [{ kind := .other, who := "Disaster Preparedness Improvement Grant Program", what := "tracking system of post-disaster critical actions eligible", quote := "tracking system of critical actions (identified in" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "b/11", some 12⟩, rules := [{ kind := .other, who := "Disaster Preparedness Improvement Grant Program", what := "plans for disasters lacking Federal assistance eligible", quote := "Plans or procedures for dealing with disasters" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "b/12", some 13⟩, rules := [{ kind := .other, who := "Disaster Preparedness Improvement Grant Program", what := "damage assessment plans or procedures eligible", quote := "Damage assessment plans or procedures;" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "b/13", some 14⟩, rules := [{ kind := .other, who := "Disaster Preparedness Improvement Grant Program", what := "procedures for search and rescue operations eligible", quote := "Procedures for search and rescue operations; and," }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "b/14", some 15⟩, rules := [{ kind := .other, who := "Disaster Preparedness Improvement Grant Program", what := "disaster accounting procedures eligible", quote := "Disaster accounting procedures." }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s300.3», "c", some 16⟩, rules := [{ kind := .duty, who := "State", what := "provide quarterly financial and performance reports", quote := "State shall provide quarterly financial and performance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s302_1 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s302.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s302.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Emergency Management Assistance program regulations", what := "prescribe requirements for financial contributions to States", amt := "up to one half civil defense expenses", quote := "regulations in this part prescribe the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "Emergency Management Assistance program", what := "increase civil defense operational capability through Federal assistance", quote := "intent of this program is to increase" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s302_2 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s302.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "", none⟩, rules := [{ kind := .effect, who := "listed terms", what := "mean as ascribed in this section", exc := ["otherwise stated or clearly apparent by context"], scope := "/us/cfr/t44/p302", refs := [⟨UsLaw.Cfr.T44.«s302.2», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s302.2», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s302.2», "c", some 2⟩, ⟨UsLaw.Cfr.T44.«s302.2», "d", some 3⟩, ⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.2», "f", some 5⟩, ⟨UsLaw.Cfr.T44.«s302.2», "g", some 6⟩, ⟨UsLaw.Cfr.T44.«s302.2», "h", some 8⟩, ⟨UsLaw.Cfr.T44.«s302.2», "i", some 9⟩, ⟨UsLaw.Cfr.T44.«s302.2», "j", some 10⟩, ⟨UsLaw.Cfr.T44.«s302.2», "k", some 11⟩, ⟨UsLaw.Cfr.T44.«s302.2», "l", some 12⟩, ⟨UsLaw.Cfr.T44.«s302.2», "m", some 13⟩, ⟨UsLaw.Cfr.T44.«s302.2», "n", some 14⟩, ⟨UsLaw.Cfr.T44.«s302.2», "o", some 15⟩, ⟨UsLaw.Cfr.T44.«s302.2», "p", some 16⟩, ⟨UsLaw.Cfr.T44.«s302.2», "q", some 17⟩, ⟨UsLaw.Cfr.T44.«s302.2», "r", some 18⟩, ⟨UsLaw.Cfr.T44.«s302.2», "s", some 19⟩, ⟨UsLaw.Cfr.T44.«s302.2», "t", some 20⟩, ⟨UsLaw.Cfr.T44.«s302.2», "u", some 21⟩, ⟨UsLaw.Cfr.T44.«s302.2», "v", some 22⟩, ⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩], quote := "definitions ascribed in this section to each" },
+        { kind := .effect, who := "terms not defined", what := "have meaning set forth in the Act", scope := "/us/cfr/t44/p302", refs := [⟨UsLaw.Cfr.T44.«s302.2», "a", some 0⟩], quote := "Terms not defined in this part shall" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Act", what := "Federal Civil Defense Act of 1950", quote := "Act. The Federal Civil Defense Act of" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Administrative expenses", what := "necessary and essential expenses other than personnel expenses", refs := [⟨UsLaw.Cfr.T44.«s302.2», "q", some 17⟩], quote := "Administrative expenses. Necessary and essential expenses" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Annual submission", what := "State annual request for contributions program under section 205", refs := [⟨UsLaw.Cfr.T44.«s302.2», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.2», "f", some 5⟩], quote := "Annual submission. The State's annual request" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Approval", what := "prior approval in writing signed by authorized FEMA official", scope := "/us/cfr/t44/p302", quote := "Approval. All approvals by the Federal Emergency" },
+        { kind := .power, who := "authorized official", what := "may grant written approval after the fact", cond := ["failure has not resulted in substantive noncompliance", "approval after fact not contrary to law"], quote := "written approval after the fact may be" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩, rules := [{ kind := .definition, who := "CPG 1-3", what := "Civil Preparedness Guide entitled Federal Assistance Handbook", quote := "CPG 1-3. Civil Preparedness Guide entitled" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Comprehensive Cooperative Agreement (CCA)", what := "single vehicle for applying and reporting for discrete programs", quote := "Comprehensive Cooperative Agreement (CCA). Provides for each" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Emergency management", what := "activities and measures undertaken to manage civil defense program", refs := [⟨UsLaw.Cfr.T44.«s302.2», "a", some 0⟩], quote := "Emergency management. Refers to the activities" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "g/1", some 7⟩, rules := [{ kind := .other, who := "emergency management", what := "includes civil defense for attack-related or disaster-related emergencies", refs := [⟨UsLaw.Cfr.T44.«s302.2», "g", some 6⟩], quote := "emergency management includes “civil defense” for and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "h", some 8⟩, rules := [{ kind := .definition, who := "Administrator", what := "head of FEMA or authorized acting official", refs := [⟨UsLaw.Cfr.T44.«s302.2», "k", some 11⟩], quote := "Administrator. The head of the grantor agency" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "i", some 9⟩, rules := [{ kind := .definition, who := "Forms prescribed by the grantor agency", what := "forms prescribed by grantor agency identified in CPG 1-3", refs := [⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.2», "k", some 11⟩], quote := "Forms prescribed by the grantor agency. Forms" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "j", some 10⟩, rules := [{ kind := .definition, who := "Grantee", what := "State receiving EMA funds under approved plan and submission", refs := [⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.2», "u", some 21⟩, ⟨UsLaw.Cfr.T44.«s302.2», "v", some 22⟩, ⟨UsLaw.Cfr.T44.«s302.2», "c", some 2⟩], quote := "Grantee. A State that has received EMA" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "k", some 11⟩, rules := [{ kind := .definition, who := "Grantor agency", what := "Federal Emergency Management Agency (FEMA)", quote := "Grantor agency. The Federal Emergency Management Agency" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "l", some 12⟩, rules := [{ kind := .definition, who := "Interstate civil defense authority", what := "civil defense authority established by interstate compact", refs := [⟨UsLaw.Cfr.T44.«s302.2», "a", some 0⟩], quote := "Interstate civil defense authority. Any civil defense" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "m", some 13⟩, rules := [{ kind := .definition, who := "Necessary and essential civil defense expenses", what := "expenses required for administration of civil defense program", refs := [⟨UsLaw.Cfr.T44.«s302.2», "s", some 19⟩, ⟨UsLaw.Cfr.T44.«s302.2», "u", some 21⟩, ⟨UsLaw.Cfr.T44.«s302.2», "v", some 22⟩, ⟨UsLaw.Cfr.T44.«s302.2», "a", some 0⟩], quote := "Necessary and essential civil defense expenses. Necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "n", some 14⟩, rules := [{ kind := .definition, who := "OMB Circular A-87", what := "Cost Principles Applicable to Grants and Contracts", quote := "OMB Circular A-87. “Cost Principles Applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "o", some 15⟩, rules := [{ kind := .definition, who := "OMB Circular A-102", what := "Uniform Administrative Requirements for Grants-in-aid", quote := "OMB Circular A-102. “Uniform Administrative Requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "p", some 16⟩, rules := [{ kind := .definition, who := "Emergency Operations Plan (EOP)", what := "plan identifying resources and coordinating actions for disasters", quote := "Emergency Operations Plan (EOP). State or local" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "q", some 17⟩, rules := [{ kind := .definition, who := "Personnel expenses", what := "necessary civil defense expenses for personnel on approved staffing pattern", refs := [⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩], quote := "Personnel expenses. Necessary and essential civil defense" },
+        { kind := .permission, who := "grantee or subgrantee", what := "may charge non-civil-defense personnel costs under approved allocation plan", quote := "may be charged as civil defense expense" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "r", some 18⟩, rules := [{ kind := .definition, who := "Political subdivisions", what := "local governments including cities, towns, communities, counties, and townships", quote := "Political subdivisions. Local governments, including but not" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "s", some 19⟩, rules := [{ kind := .definition, who := "Regional Administrator", what := "FEMA official delegated authority for specified functions in region", quote := "Regional Administrator. A FEMA official delegated authority" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "t", some 20⟩, rules := [{ kind := .definition, who := "State", what := "any State, DC, PR, NMI, American Samoa, Guam, Virgin Islands", quote := "State. Any of the actual States, the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "u", some 21⟩, rules := [{ kind := .definition, who := "State administrative plan", what := "one-time submission describing State civil defense program", refs := [⟨UsLaw.Cfr.T44.«s302.2», "o", some 15⟩, ⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.3», "", none⟩], quote := "State administrative plan. A one-time submission" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "v", some 22⟩, rules := [{ kind := .definition, who := "Statement of work", what := "formal identification of specific actions during fiscal year", refs := [⟨UsLaw.Cfr.T44.«s302.2», "s", some 19⟩, ⟨UsLaw.Cfr.T44.«s302.2», "f", some 5⟩], quote := "Statement of work. Formal identification of specific actions" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩, rules := [{ kind := .definition, who := "Subgrantee", what := "political subdivision or qualifying Indian tribe eligible for contribution", refs := [⟨UsLaw.Cfr.T44.«s302.2», "c", some 2⟩, ⟨UsLaw.Cfr.T44.«s302.2», "k", some 11⟩], quote := "Subgrantee. A political subdivision of a State" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s302_3 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s302.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "", none⟩, rules := [{ kind := .duty, who := "State", what := "must have approved administrative plan, EOP, and annual submission", scope := "eligibility for Federal financial contributions under part 302", refs := [⟨UsLaw.Cfr.T44.«s302.3», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s302.3», "b/1", some 20⟩, ⟨UsLaw.Cfr.T44.«s302.3», "c", some 22⟩, ⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.2», "s", some 19⟩], quote := "each State must have on file with" },
+        { kind := .permission, who := "State", what := "may allocate portion of EMA funds to Indian tribe", cond := ["State assumed jurisdiction pursuant to State law"], refs := [⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩], quote := "State may allocate a portion of its" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "must keep State administrative plan current through amendments", quote := "required to keep the plan current through" },
+        { kind := .duty, who := "Regional Administrator", what := "must review plans and amendments and advise State in writing", refs := [⟨UsLaw.Cfr.T44.«s302.2», "s", some 19⟩], quote := "Such plans and amendments shall be reviewed" },
+        { kind := .prohibition, who := "Regional Administrator", what := "must not approve amendments failing to meet listed criteria", refs := [⟨UsLaw.Cfr.T44.«s302.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/4", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/5", some 5⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/6", some 6⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/7", some 7⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/8", some 8⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/9", some 9⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/10", some 10⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/11", some 11⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/12", some 12⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/13", some 13⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/14", some 14⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/15", some 15⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/16", some 16⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/17", some 17⟩, ⟨UsLaw.Cfr.T44.«s302.3», "a/18", some 18⟩], quote := "shall not, however, approve any amendments" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must be in effect and mandatory in all political subdivisions", exc := ["waived by Administrator under section 204"], refs := [⟨UsLaw.Cfr.T44.«s302.2», "h", some 8⟩, ⟨UsLaw.Cfr.T44.«s302.2», "r", some 18⟩], quote := "Provides for and is, pursuant to State" },
+        { kind := .duty, who := "State administrative plan", what := "must contain references to State and local legal authorities", quote := "plan shall contain references to the applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must provide assurance of nonFederal contributions at least equal to Federal", exc := ["Federal law specifically authorizes Federal source"], quote := "assurance of nonFederal contributions at least equal" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/3", some 3⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must provide for development of EOPs pursuant to approved standards", refs := [⟨UsLaw.Cfr.T44.«s302.2», "h", some 8⟩, ⟨UsLaw.Cfr.T44.«s302.2», "p", some 16⟩], quote := "development of State and local government civil" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/4", some 4⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must provide for employment of full-time civil defense director or deputy", quote := "employment by the State of full-time civil" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/5", some 5⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must provide for merit system personnel administration methods", quote := "Provides for the establishment and maintenance of" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/6", some 6⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must provide safeguards against employee private gain conflicts", quote := "establishment of safeguards to prohibit State and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/7", some 7⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must provide that State shall make reports required by Administrator", refs := [⟨UsLaw.Cfr.T44.«s302.2», "h", some 8⟩], quote := "State shall make such reports (including without" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/8", some 8⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must provide that State and subgrantees retain and make available records", refs := [⟨UsLaw.Cfr.T44.«s302.2», "h", some 8⟩, ⟨UsLaw.Cfr.T44.«s302.2», "o", some 15⟩, ⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩], quote := "State and all subgrantees shall retain," }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/9", some 9⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must provide for financial management system meeting Attachment G standards", refs := [⟨UsLaw.Cfr.T44.«s302.2», "o", some 15⟩, ⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩], quote := "maintenance of a financial management system of" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/10", some 10⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must provide for performance monitoring system meeting Attachment I standards", refs := [⟨UsLaw.Cfr.T44.«s302.2», "o", some 15⟩, ⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩], quote := "procedures for monitoring and reporting grant program" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/11", some 11⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must provide for property management systems meeting Attachment N standards", refs := [⟨UsLaw.Cfr.T44.«s302.2», "o", some 15⟩, ⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩], quote := "property management systems in accordance with the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/12", some 12⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must provide for procurement systems meeting Attachment O standards", refs := [⟨UsLaw.Cfr.T44.«s302.2», "o", some 15⟩, ⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩], quote := "systems for the procurement of supplies, equipment," }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/13", some 13⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must provide for disbursement of Federal grant share to subgrantees", refs := [⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩], quote := "disbursement of the appropriate share of the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/14", some 14⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must provide for State supervision and review of subgrantees", refs := [⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩], quote := "supervision and review of the civil defense" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/15", some 15⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must contain Statement of Compliance with nondiscrimination regulations", quote := "Contains a Statement of Compliance with grantor" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/16", some 16⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must provide for timely submission of amendments to Regional Administrator", refs := [⟨UsLaw.Cfr.T44.«s302.2», "s", some 19⟩, ⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩], quote := "timely submission to the appropriate Regional Administrator" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/17", some 17⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must conform to other Federal standards detailed in CPG 1-3", refs := [⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩], quote := "Conforms to other Federal standards and requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "a/18", some 18⟩, rules := [{ kind := .duty, who := "State administrative plan", what := "must provide for independent organizationwide audits", quote := "performance of independent organizationwide audits by State" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "b/1", some 20⟩, rules := [{ kind := .duty, who := "participating State", what := "must have EOP approved by Regional Administrator", refs := [⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.2», "p", some 16⟩, ⟨UsLaw.Cfr.T44.«s302.2», "s", some 19⟩], quote := "Each participating State shall have an EOP" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "b/2", some 21⟩, rules := [{ kind := .duty, who := "subgrantee jurisdiction", what := "must have local EOP conforming to CPG 1-3, approved and accepted", refs := [⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.2», "p", some 16⟩, ⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩], quote := "Each subgrantee jurisdiction shall have a local" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "c", some 22⟩, rules := [{ kind := .duty, who := "State", what := "must submit approvable annual submission within 60 days of allocation", when := "within 60 days of receipt or notice", refs := [⟨UsLaw.Cfr.T44.«s302.3», "c/1", some 23⟩, ⟨UsLaw.Cfr.T44.«s302.3», "c/2", some 24⟩, ⟨UsLaw.Cfr.T44.«s302.3», "c/3", some 25⟩, ⟨UsLaw.Cfr.T44.«s302.3», "c/4", some 26⟩, ⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.2», "s", some 19⟩, ⟨UsLaw.Cfr.T44.«s302.5», "", none⟩], quote := "each State must also, within 60" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "c/1", some 23⟩, rules := [{ kind := .duty, who := "annual submission", what := "must include request for civil defense financial contribution", refs := [⟨UsLaw.Cfr.T44.«s302.5», "d", some 7⟩, ⟨UsLaw.Cfr.T44.«s302.5», "e", some 8⟩, ⟨UsLaw.Cfr.T44.«s302.5», "f", some 14⟩, ⟨UsLaw.Cfr.T44.«s302.5», "g", some 15⟩, ⟨UsLaw.Cfr.T44.«s302.5», "h", some 16⟩], quote := "request or amended request for a financial" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "c/2", some 24⟩, rules := [{ kind := .duty, who := "annual submission", what := "must include statement of work or amendments", exc := ["previously submitted for the particular Federal fiscal year"], refs := [⟨UsLaw.Cfr.T44.«s302.2», "f", some 5⟩, ⟨UsLaw.Cfr.T44.«s302.2», "v", some 22⟩, ⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩], quote := "statement of work for the State and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "c/3", some 25⟩, rules := [{ kind := .duty, who := "annual submission", what := "must include staffing patterns on FEMA prescribed forms", refs := [⟨UsLaw.Cfr.T44.«s302.2», "i", some 9⟩, ⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩], quote := "Staffing patterns (including new or revised job" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "c/4", some 26⟩, rules := [{ kind := .duty, who := "annual submission", what := "must include required amendments to State administrative plan", refs := [⟨UsLaw.Cfr.T44.«s302.3», "a", some 0⟩], quote := "Any amendments to the State administrative plan" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "d", some 27⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "must notify State in writing if plan and submission are approvable", refs := [⟨UsLaw.Cfr.T44.«s302.3», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s302.3», "c", some 22⟩, ⟨UsLaw.Cfr.T44.«s302.2», "s", some 19⟩], quote := "Regional Administrator will so notify the State" },
+        { kind := .exemption, who := "State participating for preceding fiscal year", what := "exempt from annual approval regarding State administrative plan", exc := ["amendments necessary", "portion conditionally approved under paragraph f"], refs := [⟨UsLaw.Cfr.T44.«s302.3», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s302.3», "f", some 29⟩, ⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩], quote := "no approval regarding the State administrative plan" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "e", some 28⟩, rules := [{ kind := .effect, who := "approval of annual submission", what := "constitutes agreement between FEMA and State for program participation", refs := [⟨UsLaw.Cfr.T44.«s302.3», "c", some 22⟩, ⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.2», "j", some 10⟩, ⟨UsLaw.Cfr.T44.«s302.2», "k", some 11⟩, ⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩], quote := "constitute agreement between FEMA and the State" },
+        { kind := .power, who := "grantor agency", what := "may cancel, terminate, or suspend grant and withhold further assistance", cond := ["refusal or failure to comply with requirements"], refs := [⟨UsLaw.Cfr.T44.«s302.2», "j", some 10⟩, ⟨UsLaw.Cfr.T44.«s302.2», "k", some 11⟩, ⟨UsLaw.Cfr.T44.«s302.2», "w", some 23⟩], quote := "result in the grantor agency cancelling, terminating," }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "f", some 29⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "must advise State in writing of reasons and revisions upon disapproval", refs := [⟨UsLaw.Cfr.T44.«s302.3», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s302.3», "c", some 22⟩, ⟨UsLaw.Cfr.T44.«s302.2», "s", some 19⟩], quote := "Regional Administrator will advise the State in" },
+        { kind := .procedure, who := "State", what := "has 30 days from notification to submit revisions", when := "within 30 days from date of notification", quote := "State shall have 30 days from" },
+        { kind := .power, who := "Regional Administrator", what := "may conditionally approve plan or submission subject to conditions", cond := ["more time required to place revisions into effect"], refs := [⟨UsLaw.Cfr.T44.«s302.3», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s302.3», "c", some 22⟩, ⟨UsLaw.Cfr.T44.«s302.2», "s", some 19⟩], quote := "Regional Administrator may conditionally approve the State" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "g/1", some 31⟩, rules := [{ kind := .right, who := "State", what := "may appeal disapproval or final action by letter to Deputy Administrator", when := "within 30 days after receipt of disapproval", refs := [⟨UsLaw.Cfr.T44.«s302.3», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s302.3», "c", some 22⟩, ⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.2», "s", some 19⟩], quote := "letter to the Deputy Administrator for the" },
+        { kind := .penalty, who := "State", what := "allocation may be withdrawn and reallocated", cond := ["failure to file appeal on time"], refs := [⟨UsLaw.Cfr.T44.«s302.2», "h", some 8⟩], quote := "withdrawal of the State's allocation and the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "g/2", some 32⟩, rules := [{ kind := .right, who := "local jurisdiction", what := "may submit appeal of State final action through State", refs := [⟨UsLaw.Cfr.T44.«s302.2», "e", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.2», "s", some 19⟩], quote := "submit an appeal through the State to" },
+        { kind := .duty, who := "Regional Administrator", what := "must forward appeal and documentation to Deputy Administrator", refs := [⟨UsLaw.Cfr.T44.«s302.2», "s", some 19⟩], quote := "RegionalAdministrator shall forward the letter, together with" },
+        { kind := .prohibition, who := "Deputy Administrator", what := "must not determine exceptions piecemeal", quote := "no exceptions will be determined piecemeal" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.3», "g/3", some 33⟩, rules := [{ kind := .prohibition, who := "FEMA and State", what := "must not reallocate allocation pending determination of appeal", refs := [⟨UsLaw.Cfr.T44.«s302.2», "h", some 8⟩], quote := "No portion of the appellant State's allocation" },
+        { kind := .duty, who := "Administrator", what := "must notify State and local jurisdiction in writing of decision", refs := [⟨UsLaw.Cfr.T44.«s302.2», "h", some 8⟩], quote := "notified in writing of the Administrator's decision," }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33] }
+
+noncomputable def c_s302_4 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s302.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s302.4», "a", some 0⟩, rules := [{ kind := .other, who := "OPM", what := "approve FEMA adoption of standards by regulations in this part", quote := "OPM has approved FEMA adoption" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.4», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee and subgrantee", what := "establish and maintain personnel administration methods conforming with OPM standards", quote := "Methods of personnel administration will be" },
+        { kind := .effect, who := "State administrative plan", what := "non-approvable if failing to provide merit system conditions", refs := [⟨UsLaw.Cfr.T44.«s302.3», "a/5", some 5⟩], quote := "plans that fail to provide" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s302_5 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s302.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "allocate entire funds available from appropriation each fiscal year", quote := "Administrator shall allocate the entire amount" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "b", some 1⟩, rules := [{ kind := .procedure, who := "Administrator", what := "calculate formula distribution using percentages of EMA budget request", refs := [⟨UsLaw.Cfr.T44.«s302.5», "b/1", some 2⟩, ⟨UsLaw.Cfr.T44.«s302.5», "b/2", some 3⟩, ⟨UsLaw.Cfr.T44.«s302.5», "b/3", some 4⟩, ⟨UsLaw.Cfr.T44.«s302.5», "b/4", some 5⟩], quote := "first calculation for developing the allocation" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "b/1", some 2⟩, rules := [{ kind := .effect, who := "formula distribution", what := "allocate 50 percent based on prior-year State allocations", amt := "50 percent", quote := "Fifty (50) percent will be allocated" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "b/2", some 3⟩, rules := [{ kind := .effect, who := "formula distribution", what := "allocate 33 percent based on State-to-national population ratio", amt := "33 percent", quote := "Thirty-three (33) percent will be allocated" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "b/3", some 4⟩, rules := [{ kind := .effect, who := "formula distribution", what := "divide 15 percent equally among 50 States, DC, Puerto Rico", amt := "15 percent", quote := "Fifteen (15) percent will be divided" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "reserve 2 percent first for specified territories, then restorations, then supplements", amt := "2 percent", refs := [⟨UsLaw.Cfr.T44.«s302.5», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s302.5», "e/1", some 9⟩, ⟨UsLaw.Cfr.T44.«s302.5», "e/2", some 10⟩, ⟨UsLaw.Cfr.T44.«s302.5», "e/4", some 12⟩, ⟨UsLaw.Cfr.T44.«s302.5», "e/5", some 13⟩], quote := "remaining two (2) percent will be held" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "c", some 6⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "inform each State of figure for initial planning purposes", quote := "each State will then be informed" },
+        { kind := .permission, who := "State", what := "request a smaller amount or justified larger amount in EMA application", quote := "may request a smaller amount or" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "d", some 7⟩, rules := [{ kind := .prohibition, who := "State", what := "request over 50 percent of estimated necessary expenses", amt := "50 percent", quote := "shall not exceed 50 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "e", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "review, evaluate, and adjust formula distribution based on five factors", refs := [⟨UsLaw.Cfr.T44.«s302.5», "e/1", some 9⟩, ⟨UsLaw.Cfr.T44.«s302.5», "e/2", some 10⟩, ⟨UsLaw.Cfr.T44.«s302.5», "e/3", some 11⟩, ⟨UsLaw.Cfr.T44.«s302.5», "e/4", some 12⟩, ⟨UsLaw.Cfr.T44.«s302.5», "e/5", some 13⟩], quote := "formula distribution shall be reviewed and evaluated" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "e/1", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider ability of State and subgrantees to expend civil defense funds", quote := "The ability of the State and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "e/2", some 10⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider special circumstances in State requiring unusual civil defense expenditures", quote := "Special circumstances existing in the State" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "e/3", some 11⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider conditions peculiar to State making strict formula application inequitable", quote := "Conditions peculiar to the State which" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "e/4", some 12⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider relative cost of civil defense personnel and administrative services", quote := "The relative cost of civil defense" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "e/5", some 13⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider substantial changes in civil defense readiness of the State", quote := "Substantial changes in the civil defense" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "f", some 14⟩, rules := [{ kind := .duty, who := "Administrator", what := "make tentative allocation to States in September", when := "September", quote := "Administrator will make a tentative allocation" },
+        { kind := .permission, who := "State", what := "revise earlier plans and applications after tentative allocation", quote := "States can then revise their earlier" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "g", some 15⟩, rules := [{ kind := .permission, who := "State", what := "provide preliminary annual submission not exceeding tentative allocation", quote := "State may provide to the Regional" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "h", some 16⟩, rules := [{ kind := .duty, who := "Administrator", what := "make formal allocation based on appropriation and allotment", when := "by September 30 or feasible thereafter", quote := "Administrator will make a formal allocation" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "i", some 17⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "approve requested preliminary annual submission up to State formal allocation share", cond := ["appropriation becomes available", "requested by State"], quote := "Regional Administrator may approve such State's" },
+        { kind := .permission, who := "Regional Administrator", what := "execute award document obligating Federal funds under CPG 1-3", quote := "award document obligating Federal funds on" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "j", some 18⟩, rules := [{ kind := .duty, who := "State", what := "provide final annual submission meeting requirements within 60 days of notice", when := "within 60 days after notification", quote := "each State must provide to the" },
+        { kind := .permission, who := "State and Regional Administrator", what := "adopt in writing preliminary annual submission as final submission", cond := ["no changes are necessary"], quote := "may adopt in writing the State's" },
+        { kind := .duty, who := "Regional Administrator", what := "execute award document based on approved final annual submission", cond := ["no award document executed under preliminary submission"], quote := "such document will be executed on" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "k", some 19⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "execute amended award document obligating balance of formal allocation", cond := ["approved final annual submission", "previous award covered partial allocation"], quote := "Regional Administrator shall execute an amended" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "l", some 20⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "reallocate unused portion to other States in region", cond := ["State fails to submit within 60 days"], exc := ["State or local jurisdiction refuses attack preparedness"], when := "within 60 days after formal allocation", quote := "Regional Administrator may reallocate the unused" },
+        { kind := .duty, who := "Regional Administrator", what := "release to headquarters funds withheld for refusal of attack preparedness", cond := ["State or local jurisdiction refuses attack preparedness"], quote := "are to be released to headquarters" },
+        { kind := .power, who := "Regional Administrator", what := "reallocate amounts released by State as no longer required", quote := "may from time to time reallocate" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "m", some 21⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "give immediate notice of reallocations to headquarters EMA Program Manager", quote := "Immediate notice to the headquarters EMA" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "n", some 22⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "promptly release surplus regional funds to headquarters", cond := ["funds surplus to eligible regional needs"], quote := "those funds should be promptly released" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.5», "o", some 23⟩, rules := [{ kind := .effect, who := "authority to reallocate EMA funds", what := "revert to Administrator on July 1 of each fiscal year", when := "July 1 of each fiscal year", quote := "authority to reallocate EMA funds shall" },
+        { kind := .duty, who := "Regional Administrator", what := "promptly release excess EMA funds to headquarters for reallocation", when := "July 1 and remainder of fiscal year", quote := "are to be promptly released to headquarters" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s302_6 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s302.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s302.6», "", none⟩, rules := [{ kind := .effect, who := "Federal appropriations", what := "limited for obligation on Federal fiscal year basis", quote := "limited for obligation on a Federal" },
+        { kind := .duty, who := "FEMA", what := "approve annual submission scope changes during fiscal year appropriated", quote := "must be approved during the Federal" },
+        { kind := .effect, who := "valid expenses incurred before obligation", what := "qualify for Federal financial contribution from subsequent appropriation", quote := "qualify for payment of a Federal" }] }],
+    worded := [none] }
+
+noncomputable def c_s302_7 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s302.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s302.7», "", none⟩, rules := [{ kind := .effect, who := "financial contributions under section 205", what := "obligated only based on documentation justifying civil defense expenses", quote := "obligated only on the basis of" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.7», "a", some 0⟩, rules := [{ kind := .permission, who := "grantee", what := "use obligated funds for emergency assistance in attack or natural disasters", quote := "Federal funds obligated under a grantee's" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s302.7», "b", some 1⟩, rules := [{ kind := .effect, who := "disaster preparedness use of funds", what := "permitted only to extent consistent with attack-related preparedness", quote := "natural (including manmade) disaster preparedness" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s302_8 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s302.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s302.8», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "waive single State agency requirement and approve other administrative structures", cond := ["State requests", "adequate showing", "objectives not endangered"], quote := "authority for the Administrator as head" },
+        { kind := .duty, who := "Administrator", what := "give expeditious handling and affirmative response whenever possible", quote := "such requests be given expeditious handling" }] }],
+    worded := [none] }
+
+noncomputable def c_s304_1 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s304.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s304.1», "", none⟩, rules := [{ kind := .purpose, who := "FEMA", what := "prescribe basis for contributing Federal funds to insular areas", quote := "purpose of the regulations in this" }] }],
+    worded := [none] }
+
+noncomputable def c_s304_2 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s304.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s304.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s304.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Insular areas", what := "Virgin Islands, Guam, American Samoa, and Northern Mariana Islands Government", quote := "The Virgin Islands, Guam, American Samoa" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s304.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Consolidated grant", what := "FEMA grant combining management and maintenance and services program funds", quote := "A grant by FEMA to any" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s304.2», "c", some 2⟩, rules := [{ kind := .definition, who := "FEMA guidance material", what := "FEMA regulations, Civil Preparedness Guide 1-3, and Civil Preparedness Circulars", quote := "FEMA regulations (44 CFR chapter I)" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s304_3 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s304.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s304.3», "a", some 0⟩, rules := [{ kind := .duty, who := "insular area", what := "submit administrative plan and sign civil rights assurance and grant agreement", quote := "insular area must submit a (one-time)" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s304.3», "b", some 1⟩, rules := [{ kind := .exemption, who := "insular area", what := "not required to submit an application for a consolidated grant", quote := "need not submit an application for" },
+        { kind := .duty, who := "insular area", what := "submit annual program paper meeting guidance requirements", quote := "must submit an annual program paper" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s304.3», "c", some 2⟩, rules := [{ kind := .duty, who := "insular area", what := "expend consolidated grant funds on management and/or maintenance and services expenses", quote := "Funds made available under a consolidated" },
+        { kind := .power, who := "participating insular area", what := "determine proportion allocating granted funds between the two programs", quote := "Each participating insular area will determine" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s304.3», "d", some 3⟩, rules := [{ kind := .exemption, who := "participating insular areas", what := "not required to provide matching funds for consolidated grants", quote := "need not provide matching funds for" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s304_4 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s304.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s304.4», "", none⟩, rules := [{ kind := .duty, who := "Administrator, FEMA", what := "allocate to insular area not less than sum of both program grants", quote := "Administrator, FEMA, shall allocate to" }] }],
+    worded := [none] }
+
+noncomputable def c_s304_5 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s304.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s304.5», "a", some 0⟩, rules := [{ kind := .duty, who := "FEMA", what := "maintain adequate auditing, accounting and review procedures", quote := "FEMA will maintain adequate auditing" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s304.5», "b", some 1⟩, rules := [{ kind := .duty, who := "grant recipient", what := "retain all pertinent grant records for three years from final billing", when := "three years from final billing", quote := "shall be retained for a period" },
+        { kind := .duty, who := "grant recipient", what := "make records available to FEMA Administrator and Comptroller General", quote := "shall be available to the Administrator" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s312_1 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s312.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s312.1», "", none⟩, rules := [{ kind := .purpose, who := "FEMA", what := "prescribe conditions under which civil defense resources may be used for disasters", quote := "purpose of the regulations in this" }] }],
+    worded := [none] }
+
+noncomputable def c_s312_2 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s312.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s312.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.2», "a", some 0⟩, rules := [{ kind := .definition, who := "attack", what := "enemy attacks causing or potentially causing substantial civilian damage or injury", quote := "any attack or series of attacks" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.2», "b", some 1⟩, rules := [{ kind := .definition, who := "natural disaster", what := "specified catastrophes or any other catastrophe causing substantial damage, including manmade", quote := "any hurricane, tornado, storm, flood" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.2», "c", some 2⟩, rules := [{ kind := .definition, who := "civil defense", what := "activities designed to minimize effects, deal with emergency, and effectuate restoration", quote := "all those activities and measures designed" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.2», "d", some 3⟩, rules := [{ kind := .definition, who := "materials", what := "raw materials, supplies, medicines, equipment, parts, and civil defense technical info", quote := "raw materials, supplies, medicines, equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.2», "e", some 4⟩, rules := [{ kind := .definition, who := "facilities", what := "buildings, shelters, utilities, and land", quote := "buildings, shelters, utilities, and land" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.2», "f", some 5⟩, rules := [{ kind := .definition, who := "United States or States", what := "several States, District of Columbia, Territories, and United States possessions", quote := "several States, the District of Columbia" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.2», "g", some 6⟩, rules := [{ kind := .definition, who := "political subdivisions", what := "local governments including cities, towns, communities, counties, parishes, and townships", quote := "local governments, including but not limited" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.2», "h", some 7⟩, rules := [{ kind := .definition, who := "CPG 1-3", what := "FEMA Federal Assistance Handbook promulgated as Civil Preparedness Guide 1-3", quote := "FEMA's “Federal Assistance Handbook” promulgated" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s312_3 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s312.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s312.3», "a", some 0⟩, rules := [{ kind := .purpose, who := "FEMA", what := "provide assistance to alleviate suffering and damage from disasters", refs := [⟨UsLaw.Cfr.T44.«s312.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T44.«s312.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T44.«s312.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T44.«s312.3», "a/4", some 4⟩], quote := "policy of FEMA to provide a" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.3», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "FEMA", what := "provide contributions for personnel, equipment, materials, and facilities for disasters", quote := "Providing contributions for personnel, equipment, materials" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.3», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "FEMA", what := "encourage development of comprehensive disaster plans, programs, capabilities, and organizations", quote := "Encouraging the development of comprehensive" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.3», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "FEMA", what := "assist in achieving greater coordination of disaster preparation and response", quote := "Assisting in achieving greater coordination" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.3», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "FEMA", what := "provide technical advice and guidance for disaster preparedness", quote := "Providing technical advice and guidance to" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.3», "b", some 5⟩, rules := [{ kind := .prohibition, who := "State and political subdivision", what := "interpret regulations as authorizing additional assistance for particular disaster incidents", quote := "not to be interpreted as authorizing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s312_4 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s312.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s312.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator, FEMA", what := "provide statements concerning mission, goals, emphasis, and technical guidance", quote := "Administrator, FEMA, will provide statements" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.4», "b", some 1⟩, rules := [{ kind := .permission, who := "States and political subdivisions", what := "apply to FEMA for financial assistance under the Act", quote := "may apply to FEMA for financial" },
+        { kind := .duty, who := "applicant", what := "submit application compatible with FEMA goals and requirements", refs := [⟨UsLaw.Cfr.T44.«s312.4», "a", some 0⟩], quote := "applications must be compatible with FEMA's" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.4», "c", some 2⟩, rules := [{ kind := .duty, who := "FEMA", what := "condition financial contributions on approved activities and attack-related disaster progress", quote := "Financial contributions will not be made" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.4», "d", some 3⟩, rules := [{ kind := .permission, who := "State and local officials", what := "use personnel, equipment, and facilities for natural disasters outside boundaries", quote := "State and local officials may use" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.4», "e", some 4⟩, rules := [{ kind := .other, who := "FEMA", what := "criteria relating to preparedness and response activities are in specified sections", refs := [⟨UsLaw.Cfr.T44.«s312.5», "", none⟩, ⟨UsLaw.Cfr.T44.«s312.6», "", none⟩], quote := "Specific criteria relating to the preparedness" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s312_5 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s312.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s312.5», "", none⟩, rules := [{ kind := .power, who := "FEMA", what := "contribute to development and support of emergency management organizations", amt := "not to exceed 50 percent", quote := "FEMA contributes to the development" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.5», "a", some 0⟩, rules := [{ kind := .permission, who := "States and their political subdivisions", what := "include and provide for natural disasters in attack-related disaster plans", cond := ["consistent with attack-related civil defense preparedness"], refs := [⟨UsLaw.Cfr.T44.«s312.5», "", none⟩], quote := "States and their political subdivisions may include" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.5», "b", some 1⟩, rules := [{ kind := .permission, who := "responsible State or local officials", what := "assign supported personnel to preparation and response for natural disasters", cond := ["consistent with attack-related civil defense preparedness"], refs := [⟨UsLaw.Cfr.T44.«s312.5», "", none⟩], quote := "Personnel supported in part through contributions" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.5», "c", some 2⟩, rules := [{ kind := .permission, who := "State officials", what := "assign fully supported personnel to emergency response for 15 days", cond := ["consistent with attack-related civil defense preparedness"], refs := [⟨UsLaw.Cfr.T44.«s312.5», "", none⟩], quote := "Personnel supported in whole under the Act" },
+        { kind := .duty, who := "State officials", what := "obtain FEMA Regional Administrator approval for assignments exceeding 15 days", when := "excess of 15 days", quote := "approval of the FEMA Regional Administrator is required" },
+        { kind := .power, who := "Regional Administrator", what := "withhold or collect contributed funds upon failure to accomplish work", amt := "not to exceed estimated cost", quote := "Failure to accomplish such work may subject" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.5», "d", some 3⟩, rules := [{ kind := .prohibition, who := "FEMA", what := "provide overtime compensation and expenses under the Act", when := "emergency or major disaster declared under DRA", quote := "personnel will not be provided overtime compensation" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s312_6 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s312.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s312.6», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.6», "a", some 0⟩, rules := [{ kind := .permission, who := "States and their political subdivisions", what := "use contributed materials for natural disaster purposes", cond := ["consistent with attack-related civil defense preparedness"], refs := [⟨UsLaw.Cfr.T44.«s312.6», "", none⟩], quote := "Materials provided and maintained through contributions" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.6», "b", some 1⟩, rules := [{ kind := .permission, who := "FEMA", what := "include natural disaster examples and uses in technical information and training", cond := ["consistent with attack-related civil defense preparedness"], refs := [⟨UsLaw.Cfr.T44.«s312.6», "", none⟩], quote := "Technical information, guidance through which" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.6», "c", some 2⟩, rules := [{ kind := .permission, who := "States and their political subdivisions", what := "use loaned equipment for natural disaster purposes", cond := ["consistent with attack-related civil defense preparedness"], refs := [⟨UsLaw.Cfr.T44.«s312.6», "", none⟩], quote := "Equipment loaned under provisions of the Contributions" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.6», "d", some 3⟩, rules := [{ kind := .permission, who := "States and their political subdivisions", what := "use contributed facilities for natural disaster purposes", cond := ["consistent with attack-related civil defense preparedness"], refs := [⟨UsLaw.Cfr.T44.«s312.6», "", none⟩], quote := "Facilities, such as Emergency Operating Centers" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s312.6», "e", some 4⟩, rules := [{ kind := .permission, who := "States", what := "use loaned or granted civil defense equipment for natural disaster purposes", cond := ["consistent with attack-related civil defense preparedness"], refs := [⟨UsLaw.Cfr.T44.«s312.6», "", none⟩], quote := "Equipment loaned or granted to the States" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s321_1 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s321.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s321.1», "", none⟩, rules := [{ kind := .duty, who := "Department of Defense, Department of Energy, and Maritime Administration", what := "maintain wartime production facilities, tools, equipment, and workers in readiness", quote := "the facilities, machine tools, production equipment" }] }],
+    worded := [none] }
+
+noncomputable def c_s321_2 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s321.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s321.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of Defense", what := "select mobilization base facilities producing critically important military items", quote := "The Department of Defense shall select" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.2», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.2», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.2», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.2», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.2», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.2», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.2», "a/2/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.2», "b", some 8⟩, rules := [{ kind := .duty, who := "Department of Defense", what := "consider nuclear attack vulnerability when selecting mobilization base facilities", refs := [⟨UsLaw.Cfr.T44.«s321.2», "a/1", some 1⟩], quote := "consideration shall be given to their vulnerability" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.2», "c", some 9⟩, rules := [{ kind := .duty, who := "Department of Energy and Maritime Administration", what := "determine items and facilities meeting criteria for mobilization base", refs := [⟨UsLaw.Cfr.T44.«s321.2», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s321.2», "b", some 8⟩], quote := "The Department of Energy and the Maritime Administration" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s321_3 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s321.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s321.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of Defense, Department of Energy, and Maritime Administration", what := "maintain urgent item facilities within procurement authority and available funds", quote := "Facilities selected to produce “urgent” items" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "procuring agency", what := "place current procurement in urgent item facilities to maintain readiness", refs := [⟨UsLaw.Cfr.T44.«s321.3», "a", some 0⟩], quote := "Current procurement shall be placed in these facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "procuring agency", what := "install machine tools and production equipment in urgent facilities as necessary", refs := [⟨UsLaw.Cfr.T44.«s321.3», "a", some 0⟩], quote := "Machine tools and production equipment will be installed" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.3», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Department of Defense, Department of Energy, and Maritime Administration", what := "develop and maintain plans for alternate dispersed production capacity", refs := [⟨UsLaw.Cfr.T44.«s321.3», "a", some 0⟩], quote := "Develop and maintain plans for alternate production capacity" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.3», "b", some 4⟩, rules := [{ kind := .duty, who := "procuring agencies", what := "maintain other mobilization base facilities to fullest extent possible", quote := "Other facilities selected as part of the mobilization" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.3», "b/1", some 5⟩, rules := [{ kind := .duty, who := "procurement agencies", what := "integrate current procurement with industrial mobilization plans", refs := [⟨UsLaw.Cfr.T44.«s321.3», "b", some 4⟩], quote := "Procurement agencies shall integrate current procurement" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.3», "b/2", some 6⟩, rules := [{ kind := .duty, who := "procurement agencies", what := "use assembled essential mobilization supplier data in planning current procurement", refs := [⟨UsLaw.Cfr.T44.«s321.3», "b", some 4⟩], quote := "Data assembled on essential mobilization suppliers" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.3», "b/3", some 7⟩, rules := [{ kind := .duty, who := "procuring agency", what := "invite planned mobilization base producers to participate in current procurement", refs := [⟨UsLaw.Cfr.T44.«s321.3», "b", some 4⟩], quote := "Planned producers that are deemed to be a part" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.3», "b/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.3», "b/4/i", some 9⟩, rules := [{ kind := .duty, who := "procuring agency", what := "place government-owned facilities and tools in standby upon contract expiration", when := "upon expiration of current procurement contracts", quote := "place government-owned facilities and tools in standby status" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.3», "b/4/ii/A", some 11⟩, rules := [{ kind := .duty, who := "procuring agency", what := "arrange safe placement of government-owned tools at privately-owned facilities", when := "upon expiration of current procurement contracts", quote := "Arrange with management of privately-owned facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.3», "b/4/ii/B", some 12⟩, rules := [{ kind := .duty, who := "procuring agency", what := "arrange voluntarily with management to keep key personnel familiar with items", when := "upon expiration of current procurement contracts", quote := "Arrange with management, on a voluntary basis" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.3», "b/4/ii/C", some 13⟩, rules := [{ kind := .duty, who := "procuring agency", what := "determine tool gaps and plan procurement prioritizing long lead-time equipment", when := "upon expiration of current procurement contracts", quote := "Determine the gaps which exist" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.3», "b/4/ii/D", some 14⟩, rules := [{ kind := .duty, who := "procuring agency", what := "determine obsolete tools and equipment and plan disposal", when := "upon expiration of current procurement contracts", quote := "Determine which government-owned tools and equipment" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s321_4 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s321.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s321.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of Defense, Department of Energy, and Maritime Administration", what := "take advisable readiness measures for facilities producing urgent items", quote := "the following readiness measures shall be taken" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.4», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.4», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.4», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.4», "a/2/iv", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s321_5 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s321.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s321.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of Defense, Department of Energy, and Maritime Administration", what := "retain owned industrial properties needed for mobilization production", quote := "Industrial properties, owned by the Department of Defense" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.5», "b", some 1⟩, rules := [{ kind := .duty, who := "heads of respective agencies", what := "review each idle reserve plant annually for mobilization necessity", quote := "Each idle plant in the reserves shall be reviewed annually" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s321.5», "c", some 2⟩, rules := [{ kind := .duty, who := "head of the agency", what := "take immediate steps to dispose of excess plants as surplus", when := "upon determination plant capacity is excess", quote := "immediate steps will be taken to dispose of the plant" },
+        { kind := .duty, who := "General Services Administration", what := "inform FEMA of proposed surplus actions prior to final determination", when := "prior to final determination", quote := "The Federal Emergency Management Agency shall be informed" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s321_6 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s321.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s321.6», "", none⟩, rules := [{ kind := .duty, who := "agencies concerned with the order", what := "assure maximum participation of small business in mobilization base", quote := "The agencies concerned with the order shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s321_8 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s321.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s321.8», "", none⟩, rules := [{ kind := .duty, who := "Department of Defense, Department of Energy, and Maritime Administration", what := "furnish FEMA Administrator with mobilization base reports", refs := [⟨UsLaw.Cfr.T44.«s321.2», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s321.2», "b", some 8⟩], quote := "furnish the Administrator of the Federal Emergency" }] }],
+    worded := [none] }
+
+noncomputable def c_s323_1 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s323.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s323.1», "", none⟩, rules := [{ kind := .purpose, who := "FEMA", what := "state policy, guidance, and lists on postattack resource use", quote := "This part:" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.1», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s323_2 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s323.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s323.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal, State, and local officials", what := "direct postattack resource decisions to national survival and recovery", when := "in an immediate postattack period", quote := "all decisions regarding the use of resources will be directed" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.2», "b", some 1⟩, rules := [{ kind := .purpose, who := "FEMA", what := "provide general guidelines for postattack resource management", quote := "This guidance is designed to achieve a degree" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s323_3 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s323.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s323.3», "a", some 0⟩, rules := [{ kind := .duty, who := "State and local governments", what := "assume temporary responsibility for resources in isolated areas", exc := ["resources under jurisdiction of functioning Federal agency"], when := "immediately following an attack", quote := "State and local governments will assume responsibility" },
+        { kind := .prohibition, who := "State and local governments", what := "assume responsibility for resources under functioning Federal agency jurisdiction", quote := "State and local governments will not assume responsibility" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.3», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal, State, and local officials", what := "determine resource availability, needs, allocations, and deficiencies", when := "as soon as possible after attack", quote := "Federal, State, and local officials will determine" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s323_4 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s323.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "", none⟩, rules := [{ kind := .duty, who := "Federal, State, and local officials", what := "accord priority to listed survival activities over all other claims", when := "in immediate postattack period", refs := [⟨UsLaw.Cfr.T44.«s323.4», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s323.4», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s323.4», "c", some 7⟩, ⟨UsLaw.Cfr.T44.«s323.4», "d", some 15⟩, ⟨UsLaw.Cfr.T44.«s323.4», "e", some 16⟩], quote := "The following activities are to be accorded priority" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "c/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "c/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "c/5", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "c/6", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "c/7", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "d", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.4», "e", some 16⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s323_5 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s323.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s323.5», "", none⟩, rules := [{ kind := .duty, who := "Federal, State, and local officials", what := "assign required resources to priority activities", refs := [⟨UsLaw.Cfr.T44.«s323.4», "", none⟩], quote := "Resources required for essential uses, including manpower" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal, State, and local officials", what := "protect resources from waste before assignment to priority activities", refs := [⟨UsLaw.Cfr.T44.«s323.5», "", none⟩], quote := "Protect and to prevent waste or dissipation" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal, State, and local officials", what := "support production of essential goods", refs := [⟨UsLaw.Cfr.T44.«s323.5», "", none⟩], quote := "Support production of essential goods" },
+        { kind := .prohibition, who := "any person", what := "continue non-essential production without inventories or during emergency resource need", exc := ["from inventories on hand without emergency resource requirement"], refs := [⟨UsLaw.Cfr.T44.«s323.5», "", none⟩], quote := "Other production will be permitted to continue only" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s323.5», "c", some 2⟩, rules := [{ kind := .duty, who := "Federal, State, and local officials", what := "support quickly accomplishable construction for emergency repair, restoration, or survival", refs := [⟨UsLaw.Cfr.T44.«s323.5», "", none⟩], quote := "Support construction for emergency repair and restoration" },
+        { kind := .prohibition, who := "any person", what := "continue non-essential construction or start new non-essential construction", exc := ["immediately usable for essential purposes upon completion"], refs := [⟨UsLaw.Cfr.T44.«s323.5», "", none⟩], quote := "Other construction already under way should be stopped" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s327_1 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s327.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s327.1», "", none⟩, rules := [{ kind := .purpose, who := "Federal departments and agencies", what := "establish policy on private industry use of Government-owned equipment", quote := "establishes policy on the use by" }] }],
+    worded := [none] }
+
+noncomputable def c_s327_2 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s327.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s327.2», "a", some 0⟩, rules := [{ kind := .effect, who := "Federal departments and agencies", what := "part applies to agencies with mobilization readiness industrial plant equipment", quote := "applies to all Federal departments and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s327.2», "b", some 1⟩, rules := [{ kind := .definition, who := "industrial plant equipment", what := "items of equipment with acquisition cost of $1,000 or more", amt := "$1000", quote := "industrial plant equipment means those items" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s327_3 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s327.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s327.3», "a/1", some 1⟩, rules := [{ kind := .other, who := "private industry", what := "primary reliance for defense production shall be placed on private industry", quote := "Primary reliance for defense production shall" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s327.3», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Federal agency", what := "provide Government-owned industrial plant equipment to private industry", cond := ["private industry cannot be relied upon"], quote := "may provide to private industry such" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s327.3», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "develop and publish regulations for use of industrial plant equipment", refs := [⟨UsLaw.Stat.C93.«155_s809», "", none⟩], quote := "regulations for the use of such" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s327.3», "b", some 4⟩, rules := [{ kind := .permission, who := "Federal agencies", what := "make idle industrial plant equipment available on transfer loan or replacement", quote := "idle industrial plant equipment under the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s327.3», "c", some 5⟩, rules := [{ kind := .permission, who := "controlling agencies", what := "provide Government-owned industrial plant equipment for emergency use", quote := "may be provided by controlling agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s327.3», "d", some 6⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "subject new equipment agreements to rental rates established by DOD", refs := [⟨UsLaw.Stat.C93.«155_s809», "", none⟩], quote := "All new agreements entered into by" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s327.3», "e", some 7⟩, rules := [{ kind := .permission, who := "controlling agencies", what := "authorize Government-owned industrial plant equipment for commercial use", cond := ["necessary to keep operational readiness"], quote := "may be authorized for commercial use" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s327_4 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s327.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s327.4», "", none⟩, rules := [{ kind := .power, who := "Administrator, Federal Emergency Management Agency", what := "adjudicate interagency disputes concerning DOD equipment regulations", quote := "Administrator, Federal Emergency Management Agency, shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s327_5 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s327.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s327.5», "", none⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "submit required operational reports to Administrator", quote := "shall be submitted to the Administrator" }] }],
+    worded := [none] }
+
+noncomputable def c_s329_1 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s329.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s329.1», "", none⟩, rules := [{ kind := .purpose, who := "Federal agencies", what := "provide policy guidance concerning priorities and allocation authority under DPA", quote := "provides policy guidance concerning the use" }] }],
+    worded := [none] }
+
+noncomputable def c_s329_2 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s329.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s329.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s329.2», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Federal agencies", what := "use priority ratings for specified commercial FSC groups, classes, and items", refs := [⟨UsLaw.Cfr.T44.«s329.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T44.«s329.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T44.«s329.2», "a/3", some 3⟩], quote := "Priority ratings under title I of" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s329.2», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s329.2», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s329.2», "a/3", some 3⟩, rules := [{ kind := .permission, who := "ratable agencies", what := "apply for special assistance if procurement difficulties threaten timely delivery", quote := "application for special assistance may be" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s329.2», "b", some 4⟩, rules := [{ kind := .permission, who := "ratable agencies", what := "use priority ratings for other authorized FSC items up to quota", quote := "Priority ratings may be used for" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s329.2», "c", some 5⟩, rules := [{ kind := .permission, who := "ratable agencies", what := "buy all of Group, Class, or Item on ratings", cond := ["rated procurement constitutes 97 percent or more"], amt := "97%", refs := [⟨UsLaw.Cfr.T44.«s329.2», "b", some 4⟩], quote := "all of the Group, Class, or" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s329_3 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s329.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s329.3», "", none⟩, rules := [{ kind := .procedure, who := "applicants", what := "present requests for additional authorizations to General Services Administration (AP)", quote := "Requests for additional authorizations of Classes" }] }],
+    worded := [none] }
+
+noncomputable def c_s329_4 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s329.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s329.4», "", none⟩, rules := [{ kind := .duty, who := "Departments and agencies", what := "issue implementing instructions within 30 work days of effective date", when := "no later than 30 work days", quote := "shall issue implementing instructions and directives" }] }],
+    worded := [none] }
+
+noncomputable def c_s330_1 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s330.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s330.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Federal agencies", what := "establish policy guidance on priorities and allocations for domestic energy supplies", quote := "Establishes policy guidance on determination and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "Federal agencies", what := "delegate authority and assign responsibility pursuant to EO 11912", quote := "Delegates authority and assigns responsibility related" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s330_2 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s330.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s330.2», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Federal agencies", what := "exercise allocation or priority authority to maximize domestic energy supplies", exc := ["supplies are scarce, critical, essential, and necessary"], refs := [⟨UsLaw.Cfr.T44.«s330.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T44.«s330.2», "a/2", some 2⟩], quote := "shall be limited to those exceptional" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.2», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.2», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.2», "b", some 3⟩, rules := [{ kind := .prohibition, who := "Federal agencies", what := "require priority performance or allocation except for programs determined by DOE", quote := "shall not be used to require" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.2», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.2», "c/1", some 5⟩, rules := [{ kind := .duty, who := "allocating agencies", what := "ensure supplies are available on time and in proper quantity", quote := "Supplies of the specified materials and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.2», "c/2", some 6⟩, rules := [{ kind := .duty, who := "allocating agencies", what := "distribute demands among suppliers on fair and equitable basis", quote := "demands of these authorized programs or" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.2», "c/3", some 7⟩, rules := [{ kind := .duty, who := "allocating agencies", what := "avoid allotments exceeding actual current requirements", quote := "Allotments of supplies of materials and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.2», "c/4", some 8⟩, rules := [{ kind := .duty, who := "allocating agencies", what := "minimize hardship in market place", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.2», "d", some 9⟩, rules := [{ kind := .prohibition, who := "Federal agencies", what := "control general distribution of supplies in civilian market without Presidential approval", quote := "will not be used to control" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s330_3 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s330.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s330.3», "a", some 0⟩, rules := [{ kind := .effect, who := "Secretary of Commerce", what := "functions of Administrator delegated to Secretary of Commerce", refs := [⟨UsLaw.Cfr.T44.«s330.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T44.«s330.3», "a/2", some 2⟩], quote := "are hereby delegated to the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Secretary of Commerce", what := "delegated allocation and priority performance function", refs := [⟨UsLaw.Cfr.T44.«s330.3», "a/2", some 2⟩], quote := "is delegated the function" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "redelegate critical finding function to Secretary of Energy", quote := "shall redelegate to the Secretary" },
+        { kind := .power, who := "Secretary of Commerce", what := "retain scarce and subsection 101(c)(3)(B) findings functions", quote := "shall retain the functions of finding" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.3», "b", some 3⟩, rules := [{ kind := .duty, who := "Administrator of FEMA", what := "coordinate and direct subsection 101(c) functions", quote := "shall be responsible for the overall" },
+        { kind := .duty, who := "Administrator of FEMA", what := "resolve claimant agency conflicts over supplies", quote := "is also responsible for resolving any" },
+        { kind := .duty, who := "Federal Emergency Management Agency", what := "monitor impact of section 101 authorities", quote := "will monitor the impact of the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.3», "c", some 4⟩, rules := [{ kind := .prohibition, who := "Secretary of Commerce and Secretary of Energy", what := "redelegate assigned functions to other agencies", exc := ["coordinated with Administrator of FEMA"], quote := "may not be redelegated to other" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s330.3», "d", some 5⟩, rules := [{ kind := .procedure, who := "bearer", what := "execute delegations in accordance with FEMA guidance", quote := "will be carried out in accordance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s331_1 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s331.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s331.1», "", none⟩, rules := [{ kind := .purpose, who := "Defense Manpower Policy No. 4B", what := "direct attention to labor surplus areas", quote := "it is the purpose of Defense" }] }],
+    worded := [none] }
+
+noncomputable def c_s331_2 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s331.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s331.2», "a", some 0⟩, rules := [{ kind := .purpose, who := "Federal Government", what := "award contracts and place facilities in surplus areas", refs := [⟨UsLaw.Cfr.T44.«s331.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T44.«s331.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T44.«s331.2», "a/3", some 3⟩, ⟨UsLaw.Cfr.T44.«s331.2», "a/4", some 4⟩], quote := "It is the policy of the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s331.2», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s331.2», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s331.2», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s331.2», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s331.2», "b", some 5⟩, rules := [{ kind := .duty, who := "Federal departments and agencies", what := "be guided by EO 12073 and OFPP", quote := "shall be guided by E.O. 12073" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s331_3 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s331.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s331.3», "", none⟩, rules := [{ kind := .effect, who := "provisions of this policy", what := "apply to all Federal departments and agencies", exc := ["otherwise prohibited by law"], quote := "apply to all Federal departments and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s331.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s331.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "assist concerns in surplus areas with procurement information", quote := "assist concerns which have agreed to" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s331.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "urge concerns to locate in labor surplus areas", quote := "Urge concerns planning new production facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s331.3», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "provide technical advice and counsel in surplus areas", quote := "Provide technical advice and counsel to" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s331.3», "b", some 4⟩, rules := [{ kind := .duty, who := "Administrator of the Small Business Administration", what := "make services available and support surplus area concerns", quote := "shall make available to small business" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s331.3», "c", some 5⟩, rules := [{ kind := .duty, who := "OFPP", what := "coordinate and disseminate surplus area manufacturing capabilities information", quote := "shall coordinate the maintenance by Federal" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s331_4 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s331.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s331.4», "", none⟩, rules := [{ kind := .duty, who := "Administrator of FEMA", what := "consider appropriate measures applicable to entire industry", cond := ["industry depressed or facilities in surplus area", "after notice and hearing"], quote := "will give consideration to appropriate measures" }] }],
+    worded := [none] }
+
+noncomputable def c_s331_5 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s331.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s331.5», "", none⟩, rules := [{ kind := .duty, who := "Federal departments and agencies", what := "consider labor surplus areas for Government-financed production facilities", quote := "All Federal departments and agencies shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s332_1 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s332.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s332.1», "a", some 0⟩, rules := [{ kind := .permission, who := "President", what := "consult with representatives and approve voluntary agreements", quote := "President may consult with representatives of" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.1», "b/1", some 2⟩, rules := [{ kind := .definition, who := "sponsor", what := "officer of Government who proposes or provides voluntary agreement", quote := "“sponsor” of a voluntary agreement is" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.1», "b/2", some 3⟩, rules := [{ kind := .effect, who := "voluntary agreements use", what := "activity coordinated by Administrator of FEMA", quote := "is an activity coordinated by the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.1», "b/3", some 4⟩, rules := [{ kind := .duty, who := "sponsor", what := "carry out functions subject to FEMA Administrator direction", quote := "shall carry out sponsorship functions subject" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.1», "c", some 5⟩, rules := [{ kind := .effect, who := "this part", what := "applies to development and carrying out voluntary agreements", quote := "This part applies to the development" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.1», "d", some 6⟩, rules := [{ kind := .effect, who := "rules in the part", what := "void contrary provisions of voluntary agreements", quote := "void any provision of a voluntary" },
+        { kind := .effect, who := "voluntary agreement", what := "construed as containing every substantive required provision", quote := "Each voluntary agreement shall be construed" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.1», "e", some 7⟩, rules := [{ kind := .power, who := "sponsor", what := "establish necessary advisory committees", quote := "sponsor may establish such advisory committees" },
+        { kind := .duty, who := "advisory committees", what := "comply with this part and FACA", quote := "Such advisory committees shall comply with" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s332_2 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s332.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s332.2», "a", some 0⟩, rules := [{ kind := .purpose, who := "this section", what := "establishes standards and procedures for developing voluntary agreements", quote := "This section establishes the standards and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.2», "b/1", some 2⟩, rules := [{ kind := .duty, who := "sponsor", what := "submit document proposing voluntary agreement", quote := "shall submit to the Attorney General" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.2», "b/2", some 3⟩, rules := [{ kind := .duty, who := "sponsor", what := "initiate meetings of interested persons to develop agreement", cond := ["Attorney General approves proposal after FTC consultation"], quote := "shall then initiate one or more" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.2», "c/1", some 5⟩, rules := [{ kind := .duty, who := "sponsor", what := "give written notice of developing meeting", quote := "sponsor shall give to the Attorney" },
+        { kind := .duty, who := "sponsor", what := "publish meeting notice in Federal Register", when := "at least seven days prior", quote := "sponsor shall also publish in the" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.2», "c/2", some 6⟩, rules := [{ kind := .duty, who := "sponsor", what := "chair each meeting to develop voluntary agreement", quote := "sponsor shall chair each meeting held" },
+        { kind := .duty, who := "Attorney General and Chairman of FTC", what := "attend each meeting personally or by delegates", quote := "or their delegates, shall attend each" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.2», "c/3", some 7⟩, rules := [{ kind := .permission, who := "interested person", what := "attend meeting held to develop voluntary agreement", exc := ["sponsor limits attendance under s332.5"], refs := [⟨UsLaw.Cfr.T44.«s332.5», "", none⟩], quote := "Any interested person may attend a" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.2», "c/4", some 8⟩, rules := [{ kind := .permission, who := "interested person", what := "submit written data and views concerning voluntary agreement", quote := "Any interested person may, as set" },
+        { kind := .permission, who := "Chairman of the meeting", what := "grant opportunity for oral presentation", quote := "at the discretion of the Chairman" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.2», "d/1", some 10⟩, rules := [{ kind := .duty, who := "sponsor", what := "make full and verbatim transcript of each meeting", quote := "is responsible for the making of" },
+        { kind := .duty, who := "Chairman", what := "send transcript and resulting agreement to designated officials", quote := "Chairman shall send this transcript, and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.2», "d/2", some 11⟩, rules := [{ kind := .duty, who := "sponsor", what := "maintain and make available transcript and voluntary agreement", refs := [⟨UsLaw.Cfr.T44.«s332.5», "", none⟩], quote := "sponsor of a voluntary agreement shall" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.2», "e", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.2», "e/1", some 13⟩, rules := [{ kind := .duty, who := "sponsor", what := "approve agreement and certify necessity in writing", quote := "sponsor must approve the agreement and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.2», "e/2", some 14⟩, rules := [{ kind := .duty, who := "Administrator of FEMA", what := "approve certification and submit to Attorney General", quote := "Administrator of the Federal Emergency Management" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.2», "e/3", some 15⟩, rules := [{ kind := .duty, who := "Attorney General", what := "issue written finding on anticompetitive effects", cond := ["after consulting with FTC Chairman"], quote := "Attorney General, after consulting with the" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s332_3 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s332.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s332.3», "a", some 0⟩, rules := [{ kind := .purpose, who := "this section", what := "establishes standards and procedures to carry out agreements", quote := "This section establishes the standards and" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.3», "b", some 1⟩, rules := [{ kind := .effect, who := "participants", what := "be reasonably representative of appropriate industry", quote := "participants in each voluntary agreement shall" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.3», "c/1", some 3⟩, rules := [{ kind := .duty, who := "sponsor", what := "initiate or approve in advance participant meetings", quote := "sponsor of a voluntary agreement shall" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.3», "c/2", some 4⟩, rules := [{ kind := .duty, who := "sponsor", what := "provide prior notice and agenda to designated officials", quote := "sponsor shall provide to the Attorney" },
+        { kind := .duty, who := "sponsor", what := "publish notice of meeting in Federal Register", when := "reasonably in advance", quote := "sponsor shall also publish in the" },
+        { kind := .duty, who := "sponsor", what := "publish Federal Register notice", cond := ["sponsor determined to limit attendance"], when := "within ten days of meeting", refs := [⟨UsLaw.Cfr.T44.«s332.5», "", none⟩], quote := "shall publish this Federal Register notice" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.3», "c/3", some 5⟩, rules := [{ kind := .permission, who := "interested person", what := "attend meeting to carry out voluntary agreement", exc := ["sponsor has restricted attendance under s332.5"], refs := [⟨UsLaw.Cfr.T44.«s332.5», "", none⟩], quote := "Any interested person may attend a" },
+        { kind := .permission, who := "person attending meeting", what := "present oral or written data, views, arguments", quote := "may present oral or written data" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.3», "c/4", some 6⟩, rules := [{ kind := .prohibition, who := "bearer", what := "hold meeting to carry out agreement without Federal employee", exc := ["non-3109 Federal employee in attendance"], refs := [⟨UsLaw.Usc.T5.«s3109», "", none⟩], quote := "No meeting shall be held to" },
+        { kind := .permission, who := "sponsor, AG, FTC Chairman, and FEMA Administrator", what := "attend any meeting to carry out voluntary agreement", quote := "Any meeting to carry out a" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.3», "c/5", some 7⟩, rules := [{ kind := .exemption, who := "meeting between single participant and sponsor", what := "requirements of this section", cond := ["solely to exchange info", "copy delivered promptly"], quote := "is not subject to the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.3», "d/1", some 9⟩, rules := [{ kind := .duty, who := "participants", what := "maintain meeting minutes and records for five years", quote := "participants in any voluntary agreement shall" },
+        { kind := .duty, who := "participants", what := "agree in writing to make records available", quote := "participants shall agree, in writing, to" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.3», "d/2", some 10⟩, rules := [{ kind := .duty, who := "person required to maintain records", what := "indicate portions believed exempt from public disclosure", refs := [⟨UsLaw.Cfr.T44.«s332.5», "", none⟩], quote := "Any person required by this paragraph" },
+        { kind := .effect, who := "item made available to named official", what := "available from official for public inspection and copying", refs := [⟨UsLaw.Cfr.T44.«s332.5», "", none⟩], quote := "shall be available from that official" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 9, some 10] }
+
+noncomputable def c_s332_4 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s332.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s332.4», "", none⟩, rules := [{ kind := .power, who := "Attorney General", what := "terminate or modify voluntary agreement in writing", cond := ["after consultation with FTC Chairman and sponsor"], quote := "Attorney General may terminate or modify" },
+        { kind := .power, who := "sponsor", what := "terminate or modify voluntary agreement in writing", cond := ["with FEMA concurrence", "after AG and FTC consultation"], quote := "sponsor of the agreement, with the" },
+        { kind := .power, who := "party to voluntary agreement", what := "terminate participation upon written notice to sponsor", quote := "Any person who is a party" },
+        { kind := .effect, who := "antitrust immunity under 708(j)", what := "does not apply after voluntary agreement termination", quote := "Any antitrust immunity conferred upon the" },
+        { kind := .effect, who := "antitrust immunity", what := "does not apply beyond scope of modified agreement", quote := "no antitrust immunity shall apply to" }] }],
+    worded := [none] }
+
+noncomputable def c_s332_5 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s332.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s332.5», "a", some 0⟩, rules := [{ kind := .permission, who := "interested persons", what := "inspect or copy voluntary agreement records under FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Interested persons may, pursuant to 5" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.5», "b", some 1⟩, rules := [{ kind := .permission, who := "interested persons", what := "attend any part of voluntary agreement meetings", exc := ["provided by paragraph (c)"], refs := [⟨UsLaw.Cfr.T44.«s332.5», "c", some 2⟩], quote := "interested persons may attend any part" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.5», "c", some 2⟩, rules := [{ kind := .power, who := "sponsor", what := "withhold material and restrict attendance", exc := ["grounds specified in c/1, c/2, or c/3"], refs := [⟨UsLaw.Cfr.T44.«s332.5», "c/1", some 3⟩, ⟨UsLaw.Cfr.T44.«s332.5», "c/2", some 4⟩, ⟨UsLaw.Cfr.T44.«s332.5», "c/3", some 5⟩], quote := "sponsor of a voluntary agreement may" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.5», "c/1", some 3⟩, rules := [{ kind := .effect, who := "classified matter under EO 12065", what := "grounds to withhold material and restrict attendance", refs := [⟨UsLaw.Usc.T5.«s552», "b/1", some 119⟩], quote := "Section 552(b)(1) of 5 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.5», "c/2", some 4⟩, rules := [{ kind := .effect, who := "statutory exemption under 552(b)(3)", what := "grounds to withhold material and restrict attendance", refs := [⟨UsLaw.Usc.T5.«s552», "b/3", some 122⟩], quote := "Section 552(b)(3) of 5 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s332.5», "c/3", some 5⟩, rules := [{ kind := .effect, who := "trade secrets and confidential information", what := "grounds to withhold material and restrict attendance", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "Section 552(b)(4) of 5 U.S.C." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s333_1 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s333.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s333.1», "", none⟩, rules := [{ kind := .purpose, who := "EMPAS", what := "implement priorities and allocations authorities under DPA", refs := [⟨UsLaw.Cfr.T44.«s333.10», "", none⟩], quote := "EMPAS implements those priorities and allocations" }] }],
+    worded := [none] }
+
+noncomputable def c_s333_10 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s333.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s333.10», "a", some 0⟩, rules := [{ kind := .effect, who := "Administrator", what := "holds redelegated DPA Title I priorities and allocations authorities", refs := [⟨UsLaw.Usc.T50.«s4554», "", none⟩, ⟨UsLaw.Usc.T50.«s4555», "", none⟩, ⟨UsLaw.Usc.T50.«s4556», "", none⟩, ⟨UsLaw.Usc.T50.«s4560», "", none⟩], quote := "priorities and allocations authorities of the President" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s333.10», "b", some 1⟩, rules := [{ kind := .power, who := "FEMA", what := "authorize Delegate Agencies to assign priority ratings to orders", quote := "FEMA may authorize Delegate Agencies to assign" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s333.10», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T44.«s333.10», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "food resources", what := "exempt from part 333", exc := ["delegated by President to DHS or FEMA"], scope := "/us/cfr/t44/pt333", quote := "provisions of this part are not applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s333.10», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "energy supplies", what := "exempt from part 333", exc := ["delegated by President to DHS or FEMA"], scope := "/us/cfr/t44/pt333", quote := "provisions of this part are not applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s333.10», "c/3", some 5⟩, rules := [{ kind := .exemption, who := "civil transportation", what := "exempt from part 333", exc := ["delegated by President to DHS or FEMA"], scope := "/us/cfr/t44/pt333", quote := "provisions of this part are not applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s333.10», "c/4", some 6⟩, rules := [{ kind := .exemption, who := "health resources", what := "exempt except health and medical resources responding to COVID-19", exc := ["delegated by President to DHS or FEMA"], scope := "/us/cfr/t44/pt333", quote := "provisions of this part are not applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s333.10», "c/5", some 7⟩, rules := [{ kind := .exemption, who := "water resources", what := "exempt from part 333", exc := ["delegated by President to DHS or FEMA"], scope := "/us/cfr/t44/pt333", quote := "provisions of this part are not applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s333.10», "c/6", some 8⟩, rules := [{ kind := .exemption, who := "industrial resources", what := "exempt from part 333", exc := ["delegated by President to DHS or FEMA"], scope := "/us/cfr/t44/pt333", quote := "provisions of this part are not applicable" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s333_11 : Coverage :=
+  { sec := UsLaw.Cfr.T44.«s333.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T44.«s333.11», "a/1", some 1⟩, rules := [{ kind := .effect, who := "DO and DX", what := "are the two priority rating levels established by regulations", quote := "There are two levels of priority established" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s333.11», "a/2", some 2⟩, rules := [{ kind := .effect, who := "DO rated orders", what := "have equal priority and take preference over unrated orders", refs := [⟨UsLaw.Cfr.T44.«s333.14», "c", some 4⟩], quote := "All DO rated orders have equal priority" },
+        { kind := .effect, who := "DX rated orders", what := "have equal priority and take preference over DO and unrated", refs := [⟨UsLaw.Cfr.T44.«s333.14», "c", some 4⟩], quote := "All DX rated orders have equal priority" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s333.11», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Directive", what := "takes preference over DX rated, DO rated, or unrated orders", refs := [⟨UsLaw.Cfr.T44.«s333.52», "", none⟩], quote := "Directive issued by FEMA regarding priority treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s333.11», "b", some 4⟩, rules := [{ kind := .effect, who := "Program identification symbols", what := "indicate approved program supported without connoting priority", quote := "Program identification symbols indicate which approved program" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s333.11», "c", some 5⟩, rules := [{ kind := .effect, who := "Priority rating", what := "consists of the rating symbol and program identification symbol", quote := "A priority rating consists of the rating" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def all : List Coverage := [c_s209_11, c_s209_12, c_s209_2, c_s209_3, c_s209_4, c_s209_5, c_s209_6, c_s209_7, c_s209_8, c_s209_9, c_s25_1, c_s295_1, c_s295_10, c_s295_11, c_s295_12, c_s295_13, c_s295_14, c_s295_2, c_s295_20, c_s295_21, c_s295_3, c_s295_30, c_s295_31, c_s295_32, c_s295_33, c_s295_34, c_s295_35, c_s295_36, c_s295_4, c_s295_40, c_s295_41, c_s295_42, c_s295_43, c_s295_5, c_s295_50, c_s295_6, c_s295_7, c_s296_1, c_s296_10, c_s296_11, c_s296_12, c_s296_13, c_s296_14, c_s296_2, c_s296_20, c_s296_21, c_s296_3, c_s296_30, c_s296_31, c_s296_32, c_s296_33, c_s296_34, c_s296_35, c_s296_36, c_s296_37, c_s296_4, c_s296_40, c_s296_41, c_s296_42, c_s296_43, c_s296_5, c_s300_1, c_s300_2, c_s300_3, c_s302_1, c_s302_2, c_s302_3, c_s302_4, c_s302_5, c_s302_6, c_s302_7, c_s302_8, c_s304_1, c_s304_2, c_s304_3, c_s304_4, c_s304_5, c_s312_1, c_s312_2, c_s312_3, c_s312_4, c_s312_5, c_s312_6, c_s321_1, c_s321_2, c_s321_3, c_s321_4, c_s321_5, c_s321_6, c_s321_8, c_s323_1, c_s323_2, c_s323_3, c_s323_4, c_s323_5, c_s327_1, c_s327_2, c_s327_3, c_s327_4, c_s327_5, c_s329_1, c_s329_2, c_s329_3, c_s329_4, c_s330_1, c_s330_2, c_s330_3, c_s331_1, c_s331_2, c_s331_3, c_s331_4, c_s331_5, c_s332_1, c_s332_2, c_s332_3, c_s332_4, c_s332_5, c_s333_1, c_s333_10, c_s333_11]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s206_120, c_s206_13, c_s206_14, c_s206_141, c_s206_15, c_s206_151, c_s206_16, c_s206_161, c_s206_164, c_s206_17, c_s206_171, c_s206_181, c_s206_191, c_s206_2, c_s206_200, c_s206_201, c_s206_202, c_s206_203, c_s206_204].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s206_205, c_s206_206, c_s206_207, c_s206_208, c_s206_209, c_s206_220, c_s206_221, c_s206_222, c_s206_223, c_s206_224, c_s206_225, c_s206_226, c_s206_227, c_s206_228, c_s206_250, c_s206_251, c_s206_252, c_s206_253, c_s206_3, c_s206_31, c_s206_32, c_s206_33, c_s206_34, c_s206_340, c_s206_341, c_s206_342, c_s206_343, c_s206_344, c_s206_345, c_s206_346, c_s206_347].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s206_348, c_s206_349, c_s206_35, c_s206_36, c_s206_360, c_s206_361, c_s206_362, c_s206_363, c_s206_364, c_s206_37, c_s206_38, c_s206_39, c_s206_4, c_s206_40, c_s206_41, c_s206_42, c_s206_43, c_s206_44, c_s206_45, c_s206_46, c_s206_47, c_s206_48, c_s206_5, c_s206_6, c_s206_61, c_s206_62, c_s206_63, c_s206_64, c_s206_65, c_s206_66, c_s206_67, c_s206_7, c_s206_8, c_s206_9, c_s62_21, c_s62_22, c_s62_23, c_s62_24, c_s63_1, c_s63_10, c_s63_11].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s63_12, c_s63_13, c_s63_14, c_s63_15, c_s63_16, c_s63_17, c_s63_18, c_s63_2, c_s63_3, c_s63_4, c_s63_5, c_s63_6, c_s63_7, c_s63_8, c_s63_9, c_s64_1, c_s64_2, c_s64_3, c_s64_4, c_s64_5, c_s64_6, c_s65_1, c_s65_10, c_s65_11, c_s65_12, c_s65_13, c_s65_14, c_s65_15, c_s65_16].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s209_11, c_s209_12, c_s209_2, c_s209_3, c_s209_4, c_s209_5, c_s209_6, c_s209_7, c_s209_8, c_s209_9, c_s25_1, c_s295_1, c_s295_10, c_s295_11, c_s295_12, c_s295_13, c_s295_14, c_s295_2, c_s295_20, c_s295_21, c_s295_3, c_s295_30, c_s295_31, c_s295_32, c_s295_33, c_s295_34, c_s295_35, c_s295_36, c_s295_4, c_s295_40, c_s295_41, c_s295_42, c_s295_43, c_s295_5, c_s295_50, c_s295_6, c_s295_7, c_s296_1, c_s296_10, c_s296_11, c_s296_12, c_s296_13, c_s296_14, c_s296_2, c_s296_20, c_s296_21, c_s296_3, c_s296_30, c_s296_31, c_s296_32, c_s296_33, c_s296_34, c_s296_35, c_s296_36, c_s296_37, c_s296_4, c_s296_40, c_s296_41, c_s296_42, c_s296_43, c_s296_5, c_s300_1, c_s300_2, c_s300_3, c_s302_1, c_s302_2, c_s302_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s302_4, c_s302_5, c_s302_6, c_s302_7, c_s302_8, c_s304_1, c_s304_2, c_s304_3, c_s304_4, c_s304_5, c_s312_1, c_s312_2, c_s312_3, c_s312_4, c_s312_5, c_s312_6, c_s321_1, c_s321_2, c_s321_3, c_s321_4, c_s321_5, c_s321_6, c_s321_8, c_s323_1, c_s323_2, c_s323_3, c_s323_4, c_s323_5, c_s327_1, c_s327_2, c_s327_3, c_s327_4, c_s327_5, c_s329_1, c_s329_2, c_s329_3, c_s329_4, c_s330_1, c_s330_2, c_s330_3, c_s331_1, c_s331_2, c_s331_3, c_s331_4, c_s331_5, c_s332_1, c_s332_2, c_s332_3, c_s332_4, c_s332_5, c_s333_1, c_s333_10, c_s333_11].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T44.N3

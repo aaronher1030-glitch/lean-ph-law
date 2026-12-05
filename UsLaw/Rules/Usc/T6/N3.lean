@@ -1,11 +1,10 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T45.S5
-import UsLaw.Usc.T15.S0
-import UsLaw.Usc.T15.S2
-import UsLaw.Usc.T18.S3
-import UsLaw.Usc.T20.S1
-import UsLaw.Usc.T25.S1
-import UsLaw.Usc.T42.S12
+import UsLaw.Usc.T15.S6
+import UsLaw.Usc.T15.S8
+import UsLaw.Usc.T18.S2
+import UsLaw.Usc.T20.S0
+import UsLaw.Usc.T25.S5
+import UsLaw.Usc.T42.S22
 import UsLaw.Usc.T44.S0
 import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T6.S0
@@ -14,456 +13,255 @@ import UsLaw.Usc.T6.S1
 namespace UsLaw.Rules.Usc.T6.N3
 open UsLaw
 
-noncomputable def c_s1504 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1504»,
+noncomputable def c_s543 : Coverage :=
+  { sec := UsLaw.Usc.T6.«s543»,
     items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Attorney General and Secretary of Homeland Security", what := "develop and submit to Congress interim policies and procedures", when := "not later than 60 days after 2015-12-18", quote := "jointly develop and submit to Congress interim" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Attorney General and Secretary of Homeland Security", what := "jointly issue and make publicly available final policies and procedures", when := "not later than 180 days after 2015-12-18", quote := "jointly issue and make publicly available final" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/3/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/3/A/i", some 5⟩, rules := [{ kind := .duty, who := "policies and procedures", what := "ensure shared indicators are shared automatedly with appropriate entities", refs := [⟨UsLaw.Usc.T6.«s1504», "c", some 41⟩], quote := "are shared in an automated manner with" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/3/A/ii", some 6⟩, rules := [{ kind := .duty, who := "policies and procedures", what := "ensure shared indicators delay or modification meets unanimous, prior, uniform controls", refs := [⟨UsLaw.Usc.T6.«s1504», "a/3/A/ii/I", some 7⟩, ⟨UsLaw.Usc.T6.«s1504», "a/3/A/ii/II", some 8⟩, ⟨UsLaw.Usc.T6.«s1504», "a/3/A/ii/III", some 9⟩], quote := "are only subject to a delay, modification" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/3/A/ii/I", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/3/A/ii/II", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/3/A/ii/III", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/3/A/iii", some 10⟩, rules := [{ kind := .duty, who := "policies and procedures", what := "ensure shared indicators may be provided to other Federal entities", quote := "may be provided to other Federal entities;" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/3/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/3/B/i", some 12⟩, rules := [{ kind := .duty, who := "policies and procedures", what := "ensure non-real-time indicators are shared as quickly as operationally practicable", quote := "are shared as quickly as operationally practicable" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/3/B/ii", some 13⟩, rules := [{ kind := .duty, who := "policies and procedures", what := "ensure indicators are not subject to unnecessary delay or impediment", quote := "are not subject to any unnecessary delay" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/3/B/iii", some 14⟩, rules := [{ kind := .duty, who := "policies and procedures", what := "ensure non-real-time indicators may be provided to other Federal entities", quote := "may be provided to other Federal entities; and" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/3/C", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/3/C/i", some 16⟩, rules := [{ kind := .duty, who := "policies and procedures", what := "ensure there are audit capabilities", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/3/C/ii", some 17⟩, rules := [{ kind := .duty, who := "policies and procedures", what := "ensure appropriate sanctions for unauthorized activities under this subchapter", quote := "appropriate sanctions in place for officers, employees" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/4/A", some 19⟩, rules := [{ kind := .duty, who := "Attorney General and Secretary of Homeland Security", what := "develop and make publicly available sharing guidance", when := "not later than 60 days after 2015-12-18", quote := "jointly develop and make publicly available guidance" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/4/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/4/B/i", some 21⟩, rules := [{ kind := .duty, who := "guidelines", what := "include guidance identifying cyber threat indicators unlikely to include non-threat personal data", refs := [⟨UsLaw.Usc.T6.«s1504», "a/4/B/i/I", some 22⟩, ⟨UsLaw.Usc.T6.«s1504», "a/4/B/i/II", some 23⟩], quote := "Identification of types of information that would" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/4/B/i/I", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/4/B/i/II", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/4/B/ii", some 24⟩, rules := [{ kind := .duty, who := "guidelines", what := "include guidance identifying protected privacy information unlikely directly threat-related", quote := "Identification of types of information protected under" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "a/4/B/iii", some 25⟩, rules := [{ kind := .duty, who := "guidelines", what := "include guidance on other appropriate sharing matters", quote := "Such other matters as the Attorney General" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "b", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "b/1", some 27⟩, rules := [{ kind := .duty, who := "Attorney General and Secretary of Homeland Security", what := "develop, submit to Congress, and publish interim privacy guidelines", when := "not later than 60 days after 2015-12-18", quote := "jointly develop, submit to Congress, and make" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "b/2", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "b/2/A", some 29⟩, rules := [{ kind := .duty, who := "Attorney General and Secretary of Homeland Security", what := "jointly issue and make publicly available final privacy guidelines", when := "not later than 180 days after 2015-12-18", quote := "jointly issue and make publicly available final" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "b/2/B", some 30⟩, rules := [{ kind := .duty, who := "Attorney General and Secretary of Homeland Security", what := "jointly review guidelines issued under subparagraph (A)", when := "not less frequently than once every 2 years", refs := [⟨UsLaw.Usc.T6.«s1504», "b/2/A", some 29⟩], quote := "jointly review the guidelines issued under subparagraph" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "b/3", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "b/3/A", some 32⟩, rules := [{ kind := .duty, who := "guidelines", what := "limit the effect on privacy and civil liberties", quote := "limit the effect on privacy and civil" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "b/3/B", some 33⟩, rules := [{ kind := .duty, who := "guidelines", what := "limit receipt, retention, use, and dissemination of identifying indicators", refs := [⟨UsLaw.Usc.T6.«s1504», "b/3/B/i", some 34⟩, ⟨UsLaw.Usc.T6.«s1504», "b/3/B/ii", some 35⟩], quote := "limit the receipt, retention, use, and" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "b/3/B/i", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "b/3/B/ii", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "b/3/C", some 36⟩, rules := [{ kind := .duty, who := "guidelines", what := "include safeguards against unauthorized access or acquisition and sanctions", quote := "include requirements to safeguard cyber threat indicators" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "b/3/D", some 37⟩, rules := [{ kind := .duty, who := "guidelines", what := "govern retention, use, and dissemination of shared indicators", quote := "govern the retention, use, and dissemination by" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "b/3/E", some 38⟩, rules := [{ kind := .duty, who := "guidelines", what := "include notification procedures if information received is not cyber threat indicator", quote := "include procedures for notifying entities and Federal" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "b/3/F", some 39⟩, rules := [{ kind := .duty, who := "guidelines", what := "protect confidentiality of identifying indicators and require permitted-use notices", quote := "protect the confidentiality of cyber threat indicators" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "b/3/G", some 40⟩, rules := [{ kind := .duty, who := "guidelines", what := "include steps aligning dissemination with national security information protection", quote := "include steps that may be needed so" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/1", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/1/A", some 43⟩, rules := [{ kind := .duty, who := "capability and process", what := "accept real-time indicators and defensive measures from non-Federal entities", quote := "shall accept from any non-Federal entity in" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/1/B", some 44⟩, rules := [{ kind := .duty, who := "capability and process", what := "be the process for Federal receipt of shared indicators", exc := ["communications describe threat/develop measure", "regulated entity contacts regulatory authority"], refs := [⟨UsLaw.Usc.T6.«s1504», "c/1/B/i", some 45⟩, ⟨UsLaw.Usc.T6.«s1504», "c/1/B/ii", some 46⟩, ⟨UsLaw.Usc.T6.«s1504», "c/2", some 53⟩], quote := "shall, upon submittal of the certification" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/1/B/i", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/1/B/ii", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/1/C", some 47⟩, rules := [{ kind := .duty, who := "capability and process", what := "ensure appropriate Federal entities receive shared indicators in automated manner", quote := "ensures that all of the appropriate Federal" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/1/D", some 48⟩, rules := [{ kind := .duty, who := "capability and process", what := "comply with required policies, procedures, and guidelines", quote := "is in compliance with the policies, procedures" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/1/E", some 49⟩, rules := [{ kind := .duty, who := "capability and process", what := "not limit or prohibit otherwise lawful disclosures of communications or records", refs := [⟨UsLaw.Usc.T6.«s1504», "c/1/E/i", some 50⟩, ⟨UsLaw.Usc.T6.«s1504», "c/1/E/ii", some 51⟩, ⟨UsLaw.Usc.T6.«s1504», "c/1/E/iii", some 52⟩], quote := "does not limit or prohibit otherwise lawful" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/1/E/i", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/1/E/ii", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/1/E/iii", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/2", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/2/A", some 54⟩, rules := [{ kind := .duty, who := "Secretary of Homeland Security", what := "submit certification to Congress on capability and process operation", when := "not later than 90 days after 2015-12-18", refs := [⟨UsLaw.Usc.T6.«s1504», "c/1", some 42⟩, ⟨UsLaw.Usc.T6.«s1504», "c/2/A/i", some 55⟩, ⟨UsLaw.Usc.T6.«s1504», "c/2/A/ii", some 56⟩], quote := "submit to Congress a certification as to" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/2/A/i", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/2/A/ii", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/2/B", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/2/B/i", some 58⟩, rules := [{ kind := .power, who := "President", what := "designate appropriate Federal entity to implement additional capability and process", cond := ["at least 30 days prior certification submitted"], refs := [⟨UsLaw.Usc.T6.«s1504», "c/2/A", some 54⟩, ⟨UsLaw.Usc.T6.«s1504», "c/2/B/i/I", some 59⟩, ⟨UsLaw.Usc.T6.«s1504», "c/2/B/i/II", some 60⟩, ⟨UsLaw.Usc.T6.«s1504», "c/2/B/i/III", some 61⟩], quote := "President may designate an appropriate Federal entity" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/2/B/i/I", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/2/B/i/II", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/2/B/i/III", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/2/B/ii", some 62⟩, rules := [{ kind := .effect, who := "provisions of subchapter", what := "apply to additional capability and process developed under clause (i)", cond := ["President designates entity under clause (i)"], refs := [⟨UsLaw.Usc.T6.«s1504», "c/1", some 42⟩, ⟨UsLaw.Usc.T6.«s1504», "c/2/B/i", some 58⟩], quote := "shall also be construed to apply to" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/3", some 63⟩, rules := [{ kind := .duty, who := "Secretary of Homeland Security", what := "ensure public notice of and access to capability and process", refs := [⟨UsLaw.Usc.T6.«s1504», "c/1", some 42⟩, ⟨UsLaw.Usc.T6.«s1504», "c/3/A", some 64⟩, ⟨UsLaw.Usc.T6.«s1504», "c/3/B", some 65⟩], quote := "ensure there is public notice of, and" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/3/A", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/3/B", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "c/4", some 66⟩, rules := [{ kind := .duty, who := "process developed under paragraph (1)", what := "ensure other Federal entities timely receive shared indicators and measures", refs := [⟨UsLaw.Usc.T6.«s1504», "c/1", some 42⟩], quote := "ensure that other Federal entities receive in" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/1", some 68⟩, rules := [{ kind := .effect, who := "provision of indicators and measures", what := "does not constitute waiver of privilege or legal protection", quote := "shall not constitute a waiver of any" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/2", some 69⟩, rules := [{ kind := .effect, who := "indicator or defensive measure", what := "deemed commercial, financial, and proprietary information when so designated", quote := "considered the commercial, financial, and proprietary information" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/3", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/3/A", some 71⟩, rules := [{ kind := .exemption, who := "indicator or defensive measure", what := "deemed voluntarily shared and exempt from Federal/State/tribal/local disclosure laws", quote := "deemed voluntarily shared information and exempt from" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/3/B", some 72⟩, rules := [{ kind := .prohibition, who := "Federal, State, tribal, or local entity", what := "must not disclose shared indicator or defensive measure to public", quote := "withheld, without discretion, from the public under" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/4", some 73⟩, rules := [{ kind := .exemption, who := "provision of indicator or defensive measure", what := "not subject to ex parte communication rules or doctrines", quote := "not be subject to a rule of" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5", some 74⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/A", some 75⟩, rules := [{ kind := .permission, who := "Federal agency, department, component, officer, employee, or agent", what := "disclose, retain, and use shared indicators and defensive measures solely for authorized purposes", refs := [⟨UsLaw.Usc.T6.«s1504», "d/5/A/i", some 76⟩, ⟨UsLaw.Usc.T6.«s1504», "d/5/A/ii", some 77⟩, ⟨UsLaw.Usc.T6.«s1504», "d/5/A/iii", some 80⟩, ⟨UsLaw.Usc.T6.«s1504», "d/5/A/iv", some 81⟩, ⟨UsLaw.Usc.T6.«s1504», "d/5/A/v", some 82⟩], quote := "may be disclosed to, retained by, and" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/A/i", some 76⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/A/ii", some 77⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/A/ii/I", some 78⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/A/ii/II", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/A/iii", some 80⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/A/iv", some 81⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/A/v", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/A/v/I", some 83⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/A/v/II", some 84⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/A/v/III", some 85⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/B", some 86⟩, rules := [{ kind := .prohibition, who := "Federal agency or department", what := "must not disclose, retain, or use indicators for unpermitted use", refs := [⟨UsLaw.Usc.T6.«s1504», "d/5/A", some 75⟩], quote := "shall not be disclosed to, retained by" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/C", some 87⟩, rules := [{ kind := .duty, who := "Federal Government", what := "retain, use, and disseminate indicators under guidelines protecting personal information", refs := [⟨UsLaw.Usc.T6.«s1504», "a", some 0⟩, ⟨UsLaw.Usc.T6.«s1504», "b", some 26⟩, ⟨UsLaw.Usc.T6.«s1504», "d/5/C/i", some 88⟩, ⟨UsLaw.Usc.T6.«s1504», "d/5/C/ii", some 89⟩, ⟨UsLaw.Usc.T6.«s1504», "d/5/C/iii", some 92⟩], quote := "shall be retained, used, and disseminated" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/C/i", some 88⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/C/ii", some 89⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/C/ii/I", some 90⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/C/ii/II", some 91⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/C/iii", some 92⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/C/iii/I", some 93⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/C/iii/II", some 94⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/D", some 95⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/D/i", some 96⟩, rules := [{ kind := .prohibition, who := "Federal, State, tribal, or local government", what := "must not use shared indicators or measures to regulate lawful activities", exc := ["informing information system regulations", "procedures under subchapter"], refs := [⟨UsLaw.Usc.T6.«s1504», "d/5/D/ii", some 97⟩], quote := "shall not be used by any Federal" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/D/ii", some 97⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/D/ii/I", some 98⟩, rules := [{ kind := .permission, who := "Federal or State authority", what := "inform development or implementation of information system regulations", quote := "may, consistent with Federal or State regulatory" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1504», "d/5/D/ii/II", some 99⟩, rules := [{ kind := .exemption, who := "procedures developed and implemented under this subchapter", what := "exempt from prohibition against regulatory use", refs := [⟨UsLaw.Usc.T6.«s1504», "d/5/D/i", some 96⟩], quote := "Clause (i) shall not apply to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99] }
-
-noncomputable def c_s1505 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1505»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1505», "a", some 0⟩, rules := [{ kind := .exemption, who := "private entity", what := "immune from cause of action in court for monitoring information systems", cond := ["conducted in accordance with this subchapter"], quote := "No cause of action shall lie or" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1505», "b", some 1⟩, rules := [{ kind := .exemption, who := "private entity", what := "immune from cause of action for sharing or receiving indicators", cond := ["conducted under subchapter", "complies with receipt rules and timing"], refs := [⟨UsLaw.Usc.T6.«s1505», "b/1", some 2⟩, ⟨UsLaw.Usc.T6.«s1505», "b/2", some 3⟩], quote := "No cause of action shall lie or" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1505», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1505», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1505», "b/2/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1505», "b/2/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1505», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1505», "c/1", some 7⟩, rules := [{ kind := .effect, who := "this subchapter", what := "creates no duty to share indicator or to warn or act", refs := [⟨UsLaw.Usc.T6.«s1505», "c/1/A", some 8⟩, ⟨UsLaw.Usc.T6.«s1505», "c/1/B", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1505», "c/1/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1505», "c/1/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1505», "c/2", some 10⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not undermine or limit available common law or statutory defenses", quote := "Nothing in this subchapter shall be construed—" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1506 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1506»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "a/1", some 1⟩, rules := [{ kind := .duty, who := "heads of appropriate Federal entities", what := "submit implementation report to Congress", when := "not later than 1 year after December 18, 2015", quote := "heads of the appropriate Federal entities shall jointly submit" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "a/2", some 2⟩, rules := [{ kind := .permission, who := "heads of appropriate Federal entities", what := "include recommendations for improvements or modifications to authorities under subchapter", quote := "report required by paragraph (1) may include" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "heads of appropriate Federal entities", what := "include evaluation of effectiveness of real-time information sharing", refs := [⟨UsLaw.Usc.T6.«s1506», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "heads of appropriate Federal entities", what := "include assessment of proper classification and accounting of clearances", refs := [⟨UsLaw.Usc.T6.«s1506», "a/1", some 1⟩], quote := "An assessment of whether cyber threat indicators" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "a/2/C", some 5⟩, rules := [{ kind := .duty, who := "heads of appropriate Federal entities", what := "include number of indicators or defensive measures received", refs := [⟨UsLaw.Usc.T6.«s1506», "a/1", some 1⟩], quote := "The number of cyber threat indicators or defensive" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "a/2/D", some 6⟩, rules := [{ kind := .duty, who := "heads of appropriate Federal entities", what := "include list of Federal entities receiving indicators or measures", refs := [⟨UsLaw.Usc.T6.«s1506», "a/1", some 1⟩], quote := "A list of Federal entities that have received" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b/1", some 8⟩, rules := [{ kind := .duty, who := "inspectors general of appropriate Federal entities", what := "submit biennial interagency compliance report to Congress", when := "every 2 years", quote := "inspectors general of the appropriate Federal entities" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b/2/A", some 10⟩, rules := [{ kind := .duty, who := "inspectors general of appropriate Federal entities", what := "include assessment of sufficiency of sharing and removal policies", refs := [⟨UsLaw.Usc.T6.«s1506», "b/1", some 8⟩], quote := "shall include, for the period covered by the report" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b/2/B", some 11⟩, rules := [{ kind := .duty, who := "inspectors general of appropriate Federal entities", what := "include assessment of proper classification and accounting of clearances", refs := [⟨UsLaw.Usc.T6.«s1506», "b/1", some 8⟩], quote := "An assessment of whether cyber threat indicators" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b/2/C", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b/2/C/i", some 13⟩, rules := [{ kind := .duty, who := "inspectors general of appropriate Federal entities", what := "include review of appropriateness of uses and disseminations", refs := [⟨UsLaw.Usc.T6.«s1506», "b/1", some 8⟩], quote := "The appropriateness of subsequent uses and disseminations" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b/2/C/ii", some 14⟩, rules := [{ kind := .duty, who := "inspectors general of appropriate Federal entities", what := "include review of timeliness and adequacy of sharing", refs := [⟨UsLaw.Usc.T6.«s1506», "b/1", some 8⟩], quote := "Whether cyber threat indicators or defensive measures" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b/2/D", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b/2/D/i", some 16⟩, rules := [{ kind := .duty, who := "inspectors general of appropriate Federal entities", what := "include number of indicators or measures shared through capability", refs := [⟨UsLaw.Usc.T6.«s1506», "b/1", some 8⟩], quote := "The number of cyber threat indicators or defensive" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b/2/D/ii", some 17⟩, rules := [{ kind := .duty, who := "inspectors general of appropriate Federal entities", what := "include assessment of non-threat personal information shared in contravention", refs := [⟨UsLaw.Usc.T6.«s1506», "b/1", some 8⟩], quote := "An assessment of any information not directly related" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b/2/D/iii", some 18⟩, rules := [{ kind := .duty, who := "inspectors general of appropriate Federal entities", what := "include number of times shared information used to prosecute", refs := [⟨UsLaw.Usc.T6.«s1506», "b/1", some 8⟩], quote := "The number of times, according to the Attorney" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b/2/D/iv", some 19⟩, rules := [{ kind := .duty, who := "inspectors general of appropriate Federal entities", what := "include assessment of effect on privacy and civil liberties", refs := [⟨UsLaw.Usc.T6.«s1506», "b/1", some 8⟩], quote := "A quantitative and qualitative assessment of the effect" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b/2/D/v", some 20⟩, rules := [{ kind := .duty, who := "inspectors general of appropriate Federal entities", what := "include adequacy of steps taken to reduce adverse privacy effects", refs := [⟨UsLaw.Usc.T6.«s1506», "b/1", some 8⟩], quote := "The adequacy of any steps taken by the" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b/2/E", some 21⟩, rules := [{ kind := .duty, who := "inspectors general of appropriate Federal entities", what := "include assessment of sharing among Federal entities to identify barriers", refs := [⟨UsLaw.Usc.T6.«s1506», "b/1", some 8⟩], quote := "An assessment of the sharing of cyber threat" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "b/3", some 22⟩, rules := [{ kind := .permission, who := "inspectors general of appropriate Federal entities", what := "include recommendations for improvements or modifications to authorities and processes", refs := [⟨UsLaw.Usc.T6.«s1506», "b/1", some 8⟩], quote := "Each report submitted under this subsection may include" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "c", some 23⟩, rules := [{ kind := .duty, who := "Comptroller General of the United States", what := "submit report to Congress on personal information removal", when := "not later than 3 years after December 18, 2015", quote := "Comptroller General of the United States shall submit" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "d", some 24⟩, rules := [{ kind := .procedure, who := "submitter", what := "submit required reports in unclassified form with optional classified annex", quote := "Each report required under this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1506», "e", some 25⟩, rules := [{ kind := .duty, who := "report custodian", what := "make unclassified portions of reports available to the public", quote := "unclassified portions of the reports required under this" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s1507 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1507»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not limit or prohibit otherwise lawful disclosures by non-Federal entities", quote := "Nothing in this subchapter shall be construed" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "a/2", some 2⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not limit or prohibit otherwise lawful use of disclosures", quote := "to limit or prohibit otherwise lawful use" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "b", some 3⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not prohibit or limit protected whistleblower disclosures", quote := "Nothing in this subchapter shall be construed to" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "c/1", some 5⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not create immunity or affect enforcement of classified information laws", quote := "as creating any immunity against, or otherwise" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "c/2", some 6⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not affect conduct of authorized law enforcement or intelligence", quote := "to affect the conduct of authorized law enforcement" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "c/3", some 7⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not modify authority to protect classified information sources and methods", quote := "to modify the authority of a department or" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "d", some 8⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not affect law requiring non-Federal entity to provide information", quote := "to affect any requirement under any other provision" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "e", some 9⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not permit antitrust, monopolization, or prohibited competitive exchanges", quote := "Nothing in this subchapter shall be construed to" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "f", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "f/1", some 11⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not limit or modify existing information sharing relationship", quote := "to limit or modify an existing information sharing" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "f/2", some 12⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not prohibit new information sharing relationship", quote := "to prohibit a new information sharing relationship" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "f/3", some 13⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not require new information sharing relationship", quote := "to require a new information sharing relationship between" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "f/4", some 14⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not require use of DHS capability and process", quote := "to require the use of the capability and" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "g", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "g/1", some 16⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not amend, repeal, or supersede contractual agreements or relationships", quote := "to amend, repeal, or supersede any current" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "g/2", some 17⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not abrogate trade secret or intellectual property rights", quote := "to abrogate trade secret or intellectual property rights" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "h", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "h/1", some 19⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not permit requiring non-Federal entity to provide information", quote := "to require a non-Federal entity to provide" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "h/2", some 20⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not permit conditioning indicator sharing on provision of indicators", quote := "to condition the sharing of cyber threat indicators" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "h/3", some 21⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not permit conditioning grant, contract, or purchase on indicator provision", quote := "to condition the award of any Federal grant" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "i", some 22⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not subject entity to liability for non-participation", quote := "Nothing in this subchapter shall be construed to" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "j", some 23⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not authorize unauthorized retention or use of shared information", quote := "Nothing in this subchapter shall be construed to" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "k", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "k/1", some 25⟩, rules := [{ kind := .effect, who := "this subchapter", what := "supersedes State law restricting or regulating activity authorized under subchapter", scope := "State or political subdivision", quote := "This subchapter supersedes any statute or other provision" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "k/2", some 26⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not supersede State law concerning authorized law enforcement practices", scope := "State or political subdivision", quote := "Nothing in this subchapter shall be construed to" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "l", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "l/1", some 28⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not authorize unsanctioned regulations", quote := "to authorize the promulgation of any regulations not" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "l/2", some 29⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not establish or limit unspecific regulatory authority", quote := "to establish or limit any regulatory authority not" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "l/3", some 30⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not authorize duplicative or conflicting regulatory actions", quote := "to authorize regulatory actions that would duplicate" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "m", some 31⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not limit authority of Secretary of Defense under referenced law", quote := "Nothing in this subchapter shall be construed to" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1507», "n", some 32⟩, rules := [{ kind := .effect, who := "this subchapter", what := "does not prevent required disclosure of indicators in criminal prosecution", quote := "Nothing in this subchapter shall be construed to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s1508 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1508»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1508», "a", some 0⟩, rules := [{ kind := .duty, who := "Director of National Intelligence", what := "submit report on cybersecurity threats to congressional intelligence committees", when := "not later than 180 days after December 18, 2015", quote := "Director of National Intelligence, in coordination with" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1508», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1508», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Director of National Intelligence", what := "include assessment of international intelligence sharing and cooperation relationships", refs := [⟨UsLaw.Usc.T6.«s1508», "a", some 0⟩], quote := "An assessment of the current intelligence sharing" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1508», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Director of National Intelligence", what := "include list and assessment of primary threat countries and nonstate actors", refs := [⟨UsLaw.Usc.T6.«s1508», "a", some 0⟩], quote := "A list and an assessment of the countries" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1508», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Director of National Intelligence", what := "include description of capability degradation caused by delayed private notification", refs := [⟨UsLaw.Usc.T6.«s1508», "a", some 0⟩], quote := "A description of the extent to which the" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1508», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Director of National Intelligence", what := "include assessment of additional technologies or capabilities to enhance prevention", refs := [⟨UsLaw.Usc.T6.«s1508», "a", some 0⟩], quote := "An assessment of additional technologies or capabilities that" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1508», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Director of National Intelligence", what := "include assessment of rapidly fieldable private sector technologies or practices", refs := [⟨UsLaw.Usc.T6.«s1508», "a", some 0⟩], quote := "An assessment of any technologies or practices utilized" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1508», "c", some 7⟩, rules := [{ kind := .procedure, who := "Director of National Intelligence", what := "make report available in classified and unclassified forms", refs := [⟨UsLaw.Usc.T6.«s1508», "a", some 0⟩], quote := "report required by subsection (a) shall be" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1508», "d", some 8⟩, rules := [{ kind := .definition, who := "intelligence community", what := "has meaning given in referenced section", quote := "term “intelligence community” has the meaning given" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1509 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1509»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1509», "", none⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "authorize sharing of cyber threat indicators and defensive measures", quote := "Secretary of Defense may authorize the sharing of" }] }],
+      { loc := ⟨UsLaw.Usc.T6.«s543», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "review committee structure in light of executive branch reorganization", quote := "sense of Congress that each House" }] }],
     worded := [none] }
 
-noncomputable def c_s1510 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1510»,
+noncomputable def c_s551 : Coverage :=
+  { sec := UsLaw.Usc.T6.«s551»,
     items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1510», "a", some 0⟩, rules := [{ kind := .effect, who := "this subchapter and amendments", what := "effective during period beginning December 18, 2015 and ending December 11, 2026", exc := ["b"], amt := "from December 18, 2015 to December 11, 2026", quote := "this subchapter and the amendments made by this" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1510», "b", some 1⟩, rules := [{ kind := .effect, who := "this subchapter", what := "continues in effect for prior authorized actions and obtained information", quote := "provisions of this subchapter shall continue in effect" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Usc.T6.«s551», "a", some 0⟩, rules := [{ kind := .duty, who := "any official having authority over agency", what := "provide assistance requested by Secretary preparing for transfer and integration", when := "until transfer of agency to Department", quote := "shall provide to the Secretary such assistance" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s551», "b", some 1⟩, rules := [{ kind := .permission, who := "head of any executive agency", what := "provide services or detail personnel on reimbursable basis", when := "during transition period, upon Secretary's request", quote := "may, on a reimbursable basis, provide" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s551», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s551», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s551», "c/1/A", some 4⟩, rules := [{ kind := .right, who := "acting designated officer", what := "receive compensation at rates provided for office in which acting", cond := ["acting rate is higher than former office rate"], when := "during transition period pending Senate confirmation", refs := [⟨UsLaw.Usc.T6.«s551», "c/1", some 3⟩], quote := "shall receive compensation at the higher of" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s551», "c/1/B", some 5⟩, rules := [{ kind := .right, who := "acting designated officer", what := "receive compensation at rates provided for office held at designation", cond := ["former office rate is higher than acting rate"], when := "during transition period pending Senate confirmation", refs := [⟨UsLaw.Usc.T6.«s551», "c/1", some 3⟩], quote := "rates provided for the offices held" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s551», "c/2", some 6⟩, rules := [{ kind := .effect, who := "appointment to Department", what := "not require Senate advice and consent if duties are germane", quote := "Nothing in this chapter shall be understood" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s551», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s551», "d/1", some 8⟩, rules := [{ kind := .effect, who := "personnel, assets, and obligations", what := "transfer to Secretary for allocation with OMB Director approval", when := "upon transfer of agency to Department", refs := [⟨UsLaw.Usc.T6.«s551», "d", some 7⟩], quote := "shall be transferred to the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s551», "d/2", some 9⟩, rules := [{ kind := .effect, who := "the Secretary", what := "have all functions relating to agency that predecessor official had", when := "upon transfer of agency to Department", refs := [⟨UsLaw.Usc.T6.«s551», "d", some 7⟩], quote := "the Secretary shall have all functions" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s551», "e", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s551», "e/1", some 11⟩, rules := [{ kind := .prohibition, who := "the Secretary or Department official", what := "transfer, make available, or obligate transportation trust funds", exc := ["e/2"], quote := "no funds derived from the Highway Trust" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s551», "e/2", some 12⟩, rules := [{ kind := .exemption, who := "security-related FAA funds and boating safety funds", what := "exempt from prohibition on use of transportation trust funds", refs := [⟨UsLaw.Usc.T6.«s551», "e/1", some 11⟩], quote := "This subsection shall not apply to security-related" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s1521 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1521»,
+noncomputable def c_s552 : Coverage :=
+  { sec := UsLaw.Usc.T6.«s552»,
     items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1521», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1521», "1", some 0⟩, rules := [{ kind := .definition, who := "agency", what := "has meaning given in referenced section", quote := "term “agency” has the meaning given the" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1521», "2", some 1⟩, rules := [{ kind := .definition, who := "agency information system", what := "has meaning given in referenced section", quote := "term “agency information system” has the meaning" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1521», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1521», "3/A", some 3⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "Committee on Homeland Security and Governmental Affairs of the Senate", refs := [⟨UsLaw.Usc.T6.«s1521», "3/B", some 4⟩], quote := "Committee on Homeland Security and Governmental Affairs of" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1521», "3/B", some 4⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "Committee on Homeland Security of the House of Representatives", refs := [⟨UsLaw.Usc.T6.«s1521», "3/A", some 3⟩], quote := "Committee on Homeland Security of the House of" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1521», "4", some 5⟩, rules := [{ kind := .definition, who := "cybersecurity risk; information system", what := "have meanings given in referenced section", quote := "terms “cybersecurity risk” and “information system”" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1521», "5", some 6⟩, rules := [{ kind := .definition, who := "Director", what := "Director of the Office of Management and Budget", quote := "term “Director” means the Director of the" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1521», "6", some 7⟩, rules := [{ kind := .definition, who := "intelligence community", what := "has meaning given in referenced section", quote := "term “intelligence community” has the meaning given" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1521», "7", some 8⟩, rules := [{ kind := .definition, who := "national security system", what := "has meaning given in referenced section", quote := "term “national security system” has the meaning" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1521», "8", some 9⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Homeland Security", quote := "term “Secretary” means the Secretary of Homeland Security" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Usc.T6.«s552», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s552», "a/1", some 1⟩, rules := [{ kind := .effect, who := "completed administrative actions", what := "continue in effect according to terms until altered or revoked", quote := "Completed administrative actions of an agency shall" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s552», "a/2", some 2⟩, rules := [{ kind := .definition, who := "completed administrative action", what := "orders, determinations, rules, regulations, personnel actions, permits, agreements, grants, contracts, certificates", refs := [⟨UsLaw.Usc.T6.«s552», "a/1", some 1⟩], quote := "the term “completed administrative action” includes" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s552», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s552», "b/1", some 4⟩, rules := [{ kind := .effect, who := "pending proceedings", what := "continue unless discontinued or modified under same terms as before", refs := [⟨UsLaw.Usc.T6.«s552», "b", some 3⟩], quote := "pending proceedings in an agency, including notices" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s552», "b/2", some 5⟩, rules := [{ kind := .effect, who := "orders issued in pending proceedings", what := "issue in same manner and continue until altered or revoked", refs := [⟨UsLaw.Usc.T6.«s552», "b", some 3⟩], quote := "orders issued in such proceedings, and appeals" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s552», "c", some 6⟩, rules := [{ kind := .effect, who := "pending civil actions", what := "continue and proceed as if enactment or transfer had not occurred", quote := "pending civil actions shall continue notwithstanding" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s552», "d", some 7⟩, rules := [{ kind := .effect, who := "references relating to transferred agency", what := "deemed to refer to Department, officers, employees, or organizational units", quote := "References relating to an agency that is" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s552», "e", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s552», "e/1", some 9⟩, rules := [{ kind := .power, who := "the Secretary", what := "adopt prior employment rules in regulations jointly with OPM Director", quote := "the Secretary may, in regulations prescribed" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s552», "e/2", some 10⟩, rules := [{ kind := .effect, who := "transferred personnel", what := "transfer shall not alter terms and conditions of employment", quote := "transfer pursuant to this chapter of personnel" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s552», "f", some 11⟩, rules := [{ kind := .effect, who := "statutory reporting requirements", what := "continue to apply if referring to transferred agency by name", quote := "Any statutory reporting requirement that applied to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s1522 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1522»,
+noncomputable def c_s552a : Coverage :=
+  { sec := UsLaw.Usc.T6.«s552a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1522», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1522», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "include advanced network security tools in Department cybersecurity risk mitigation", quote := "Secretary shall include, in the efforts of the" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1522», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "develop plan ensuring agencies utilize advanced network security tools", refs := [⟨UsLaw.Usc.T6.«s1522», "a/1", some 1⟩], quote := "Director shall develop and the Secretary shall implement" },
-        { kind := .duty, who := "Secretary", what := "implement plan ensuring agencies utilize advanced network security tools", refs := [⟨UsLaw.Usc.T6.«s1522», "a/1", some 1⟩], quote := "Secretary shall implement a plan to ensure" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1522», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1522», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Director and Secretary", what := "review and update policies and programs prioritizing security monitoring tools", quote := "Director and the Secretary, in consultation with appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1522», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Director and Secretary", what := "brief appropriate congressional committees on tool prioritization and use", quote := "brief appropriate congressional committees on such prioritization and" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1522», "c", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "review and update security metrics in collaboration with Director", quote := "Secretary, in collaboration with the Director, shall review" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1522», "d", some 7⟩, rules := [{ kind := .duty, who := "Director", what := "increase transparency to public on agency cybersecurity posture", quote := "Director, in consultation with the Secretary, shall increase" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1522», "e", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1522», "f", some 9⟩, rules := [{ kind := .exemption, who := "Department of Defense, national security system, intelligence community element", what := "requirements under section do not apply", refs := [⟨UsLaw.Usc.T6.«s1522», "", none⟩], quote := "requirements under this section shall not apply to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Usc.T6.«s552a», "", none⟩, rules := [{ kind := .effect, who := "administrative and civil actions", what := "not affected by transfer of functions under subtitle B", quote := "shall not affect any pending or completed" }] }],
+    worded := [none] }
 
-noncomputable def c_s1523 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1523»,
+noncomputable def c_s553 : Coverage :=
+  { sec := UsLaw.Usc.T6.«s553»,
     items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "exercise authority to issue binding operational directives", quote := "Secretary, in consultation with the Director, shall exercise" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "head of each agency", what := "identify stored sensitive and mission critical data", exc := ["b/2"], when := "not later than 1 year after December 18, 2015", refs := [⟨UsLaw.Usc.T6.«s1523», "b/1", some 2⟩], quote := "identify sensitive and mission critical data stored by" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "head of each agency", what := "assess access controls, storage need, and access need for data", exc := ["b/2"], when := "not later than 1 year after December 18, 2015", refs := [⟨UsLaw.Usc.T6.«s1523», "b/1", some 2⟩, ⟨UsLaw.Usc.T6.«s1523», "b/1/A", some 3⟩], quote := "assess access controls to the data described in" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b/1/C", some 5⟩, rules := [{ kind := .duty, who := "head of each agency", what := "encrypt or render indecipherable stored or transiting sensitive data", exc := ["b/2"], when := "not later than 1 year after December 18, 2015", refs := [⟨UsLaw.Usc.T6.«s1523», "b/1", some 2⟩, ⟨UsLaw.Usc.T6.«s1523», "b/1/A", some 3⟩], quote := "encrypt or otherwise render indecipherable to unauthorized" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b/1/D", some 6⟩, rules := [{ kind := .duty, who := "head of each agency", what := "implement single sign-on platform for authenticating agency public websites", exc := ["b/2"], when := "not later than 1 year after December 18, 2015", refs := [⟨UsLaw.Usc.T6.«s1523», "b/1", some 2⟩], quote := "implement a single sign-on trusted identity platform" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b/1/E", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b/1/E/i", some 8⟩, rules := [{ kind := .duty, who := "head of each agency", what := "implement identity management for remote access to agency information system", exc := ["b/2"], when := "not later than 1 year after December 18, 2015", refs := [⟨UsLaw.Usc.T6.«s1523», "b/1", some 2⟩], quote := "remote access to an agency information system" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b/1/E/ii", some 9⟩, rules := [{ kind := .duty, who := "head of each agency", what := "implement identity management for elevated privilege accounts on system", exc := ["b/2"], when := "not later than 1 year after December 18, 2015", refs := [⟨UsLaw.Usc.T6.«s1523», "b/1", some 2⟩], quote := "each user account with elevated privileges on an" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b/2", some 10⟩, rules := [{ kind := .exemption, who := "agency information system", what := "paragraph (1) requirements do not apply", cond := ["head personally certifies burden and secures system", "head submits certification to congressional committees"], refs := [⟨UsLaw.Usc.T6.«s1523», "b/1", some 2⟩, ⟨UsLaw.Usc.T6.«s1523», "b/2/A", some 11⟩, ⟨UsLaw.Usc.T6.«s1523», "b/2/B", some 15⟩], quote := "requirements under paragraph (1) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b/2/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b/2/A/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b/2/A/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b/2/A/iii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b/2/B", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "b/3", some 16⟩, rules := [{ kind := .effect, who := "this section", what := "does not alter specified statutory authorities, standards processes, or improvements", quote := "Nothing in this section shall be construed to" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1523», "c", some 17⟩, rules := [{ kind := .exemption, who := "Department of Defense, national security system, intelligence community element", what := "requirements under section do not apply", refs := [⟨UsLaw.Usc.T6.«s1523», "", none⟩], quote := "requirements under this section shall not apply to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+      { loc := ⟨UsLaw.Usc.T6.«s553», "", none⟩, rules := [{ kind := .effect, who := "Executive Schedule level II through V positions", what := "terminate when all functions of agency have been transferred", quote := "each position and office the incumbent of" }] }],
+    worded := [none] }
 
-noncomputable def c_s1524 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1524»,
+noncomputable def c_s554 : Coverage :=
+  { sec := UsLaw.Usc.T6.«s554»,
     items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "a/1", some 1⟩, rules := [{ kind := .definition, who := "agency information", what := "meaning given in section 2213 Homeland Security Act", quote := "The term “agency information” has" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "a/2", some 2⟩, rules := [{ kind := .definition, who := "cyber threat indicator", what := "meaning given in referenced section", quote := "terms “cyber threat indicator” and “defensive" },
-        { kind := .definition, who := "defensive measure", what := "meaning given in referenced section", quote := "and “defensive measure” have the" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "a/3", some 3⟩, rules := [{ kind := .definition, who := "intrusion assessments", what := "actions under plan to identify and remove intruders", refs := [⟨UsLaw.Usc.T6.«s1524», "a/4", some 4⟩], quote := "“intrusion assessments” means actions taken under" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "a/4", some 4⟩, rules := [{ kind := .definition, who := "intrusion assessment plan", what := "plan required under section 2210(b)(1) Homeland Security Act", quote := "“intrusion assessment plan” means the plan" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "a/5", some 5⟩, rules := [{ kind := .definition, who := "intrusion detection and prevention capabilities", what := "capabilities required under section 2213(b) Homeland Security Act", quote := "“intrusion detection and prevention capabilities” means" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "b", some 6⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "study and publish report on securing agency information systems", when := "not later than 3 years after December 18, 2015", refs := [⟨UsLaw.Usc.T6.«s1524», "a/4", some 4⟩, ⟨UsLaw.Usc.T6.«s1524», "a/5", some 5⟩], quote := "Comptroller General of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/A", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report to appropriate congressional committees on capabilities implementation", when := "not later than 6 months after December 18, 2015, annually thereafter", refs := [⟨UsLaw.Usc.T6.«s1524», "c/1/A/i", some 10⟩, ⟨UsLaw.Usc.T6.«s1524», "c/1/A/ii", some 11⟩, ⟨UsLaw.Usc.T6.«s1524», "c/1/A/iii", some 12⟩, ⟨UsLaw.Usc.T6.«s1524», "c/1/A/iv", some 13⟩, ⟨UsLaw.Usc.T6.«s1524», "c/1/A/v", some 14⟩, ⟨UsLaw.Usc.T6.«s1524», "c/1/A/vi", some 15⟩], quote := "Secretary shall submit to the appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/A/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/A/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/A/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/A/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/A/v", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/A/vi", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/B", some 16⟩, rules := [{ kind := .duty, who := "Director", what := "submit analysis of agency capabilities application to Congress", when := "not later than 18 months after December 18, 2015, annually thereafter", refs := [⟨UsLaw.Usc.T6.«s1524», "c/1/B/i", some 17⟩, ⟨UsLaw.Usc.T6.«s1524», "c/1/B/ii", some 18⟩], quote := "Director shall submit to Congress, as" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/B/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/B/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/B/ii/I", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/B/ii/II", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/C", some 21⟩, rules := [{ kind := .duty, who := "Federal Chief Information Officer", what := "submit report assessing capabilities to appropriate congressional committees", when := "18 months to 2 years after December 18, 2015", refs := [⟨UsLaw.Usc.T6.«s1524», "c/1/C/i", some 22⟩, ⟨UsLaw.Usc.T6.«s1524», "c/1/C/ii", some 23⟩, ⟨UsLaw.Usc.T6.«s1524», "c/1/C/iii", some 24⟩, ⟨UsLaw.Usc.T6.«s1524», "c/1/C/iv", some 25⟩], quote := "Federal Chief Information Officer shall review" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/C/i", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/C/ii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/C/iii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/1/C/iv", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/2", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/2/A", some 27⟩, rules := [{ kind := .duty, who := "Director", what := "submit intrusion assessment plan to appropriate congressional committees", when := "within 6 months after Dec 18, 2015, 30 days after update", quote := "submit the intrusion assessment plan to" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/2/B", some 28⟩, rules := [{ kind := .duty, who := "Director", what := "submit implementation, findings, tools, and compliance to Congress", when := "not later than 1 year after December 18, 2015, annually thereafter", refs := [⟨UsLaw.Usc.T6.«s1524», "c/2/B/i", some 29⟩, ⟨UsLaw.Usc.T6.«s1524», "c/2/B/ii", some 30⟩, ⟨UsLaw.Usc.T6.«s1524», "c/2/B/iii", some 31⟩, ⟨UsLaw.Usc.T6.«s1524», "c/2/B/iv", some 32⟩], quote := "submit to Congress, as part of" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/2/B/i", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/2/B/ii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/2/B/iii", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/2/B/iv", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/2/C", some 33⟩, rules := [{ kind := .duty, who := "Director", what := "submit plan copy and improved metrics to congressional committees", when := "not later than 1 year after December 18, 2015", refs := [⟨UsLaw.Usc.T6.«s1524», "c/2/C/i", some 34⟩, ⟨UsLaw.Usc.T6.«s1524», "c/2/C/ii", some 35⟩], quote := "submit to the appropriate congressional committees" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/2/C/i", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "c/2/C/ii", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1524», "d", some 36⟩, rules := [{ kind := .procedure, who := "submitter of report", what := "submit report in unclassified form with optional classified annex", quote := "Each report required under this section" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
+      { loc := ⟨UsLaw.Usc.T6.«s554», "", none⟩, rules := [{ kind := .prohibition, who := "the United States", what := "develop national identification system or card", quote := "Nothing in this chapter shall be construed" }] }],
+    worded := [none] }
 
-noncomputable def c_s1525 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1525»,
+noncomputable def c_s555 : Coverage :=
+  { sec := UsLaw.Usc.T6.«s555»,
     items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1525», "a", some 0⟩, rules := [{ kind := .effect, who := "authority and reporting requirements", what := "authority and reporting requirements terminate on December 11, 2026", when := "on December 11, 2026", quote := "shall terminate on December 11, 2026." }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1525», "b", some 1⟩, rules := [{ kind := .effect, who := "private entity liability limitation", what := "unaffected for assistance rendered before termination date or while authorized", refs := [⟨UsLaw.Usc.T6.«s1525», "a", some 0⟩], quote := "Nothing in subsection (a) shall be" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Usc.T6.«s555», "", none⟩, rules := [{ kind := .duty, who := "prior Inspector General", what := "continue oversight of transferred agency until Department IG appointment", quote := "shall continue to exercise oversight of such" }] }],
+    worded := [none] }
 
-noncomputable def c_s1526 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1526»,
+noncomputable def c_s556 : Coverage :=
+  { sec := UsLaw.Usc.T6.«s556»,
     items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Director of OMB", what := "issue guidance on migration to post-quantum cryptography", when := "not later than 180 days after December 21, 2022", refs := [⟨UsLaw.Usc.T6.«s1526», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T6.«s1526», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T6.«s1526», "a/1/C", some 4⟩], quote := "Director of OMB, in coordination with" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "a/2", some 5⟩, rules := [{ kind := .duty, who := "Director of OMB", what := "include prioritized IT and automated progress evaluation in guidance", refs := [⟨UsLaw.Usc.T6.«s1526», "a/1", some 1⟩, ⟨UsLaw.Usc.T6.«s1526», "a/2/A", some 6⟩, ⟨UsLaw.Usc.T6.«s1526», "a/2/B", some 7⟩], quote := "Director of OMB shall include, in" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "a/2/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "a/2/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "a/3", some 8⟩, rules := [{ kind := .duty, who := "Director of OMB", what := "update guidance as determined necessary", refs := [⟨UsLaw.Usc.T6.«s1526», "a/1", some 1⟩], quote := "Director of OMB shall update the" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "b", some 9⟩, rules := [{ kind := .duty, who := "head of each agency", what := "provide inventory and required information", when := "not later than 1 year after December 21, 2022, ongoing thereafter", refs := [⟨UsLaw.Usc.T6.«s1526», "a/1", some 1⟩, ⟨UsLaw.Usc.T6.«s1526», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T6.«s1526», "b/1", some 10⟩, ⟨UsLaw.Usc.T6.«s1526», "b/2", some 11⟩], quote := "head of each agency shall provide" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "b/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "b/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "c", some 12⟩, rules := [{ kind := .duty, who := "Director of OMB", what := "issue guidance requiring agencies to prioritize and plan migration", when := "not later than 1 year after post-quantum cryptography standards issued", refs := [⟨UsLaw.Usc.T6.«s1526», "a/2/A", some 6⟩, ⟨UsLaw.Usc.T6.«s1526», "c/1", some 13⟩, ⟨UsLaw.Usc.T6.«s1526», "c/2", some 14⟩], quote := "Director of OMB shall issue guidance" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "c/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "c/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "d", some 15⟩, rules := [{ kind := .duty, who := "Director of OMB", what := "ensure prioritizations are assessed and coordinated for interoperability", refs := [⟨UsLaw.Usc.T6.«s1526», "c/1", some 13⟩], quote := "Director of OMB shall ensure that" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "e", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "e/1", some 17⟩, rules := [{ kind := .duty, who := "Director of OMB", what := "submit strategy, funding estimate, and coordination description to committees", when := "not later than 15 months after December 21, 2022", refs := [⟨UsLaw.Usc.T6.«s1526», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T6.«s1526», "e/1/A", some 18⟩, ⟨UsLaw.Usc.T6.«s1526», "e/1/B", some 19⟩, ⟨UsLaw.Usc.T6.«s1526», "e/1/C", some 20⟩], quote := "Director of OMB, in coordination with" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "e/1/A", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "e/1/B", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "e/1/C", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1526», "e/2", some 21⟩, rules := [{ kind := .duty, who := "Director of OMB", what := "submit progress report on post-quantum standards adoption to committees", when := "not later than 1 year after guidance, until 5 years after standards", refs := [⟨UsLaw.Usc.T6.«s1526», "c/2", some 14⟩], quote := "Director of OMB, in coordination with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+      { loc := ⟨UsLaw.Usc.T6.«s556», "", none⟩, rules := [{ kind := .power, who := "Director of OMB", what := "make additional incidental dispositions of personnel, assets, and liabilities", quote := "authorized and directed to make such additional" }] }],
+    worded := [none] }
 
-noncomputable def c_s1531 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1531»,
+noncomputable def c_s557 : Coverage :=
+  { sec := UsLaw.Usc.T6.«s557»,
     items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "a", some 0⟩, rules := [{ kind := .definition, who := "international cyber criminal", what := "individual believed to commit cybercrime with arrest warrant or Red Notice", refs := [⟨UsLaw.Usc.T6.«s1531», "a/1", some 1⟩, ⟨UsLaw.Usc.T6.«s1531», "a/2", some 2⟩], quote := "“international cyber criminal” means an individual" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "a/2/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "a/2/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "b", some 5⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "consult with noncooperative country officials on cyber criminal actions", refs := [⟨UsLaw.Usc.T6.«s1531», "b/1", some 6⟩, ⟨UsLaw.Usc.T6.«s1531», "b/2", some 7⟩], quote := "Secretary of State, or designee, shall" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "c/1", some 9⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "submit annual report on cyber criminals to congressional committees", refs := [⟨UsLaw.Usc.T6.«s1531», "c/1/A", some 10⟩, ⟨UsLaw.Usc.T6.«s1531», "c/1/B", some 11⟩, ⟨UsLaw.Usc.T6.«s1531», "c/1/C", some 12⟩, ⟨UsLaw.Usc.T6.«s1531», "c/3", some 18⟩], quote := "Secretary of State shall submit to the" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "c/1/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "c/1/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "c/1/C", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "c/1/C/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "c/1/C/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "c/1/C/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "c/1/C/iv", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "c/2", some 17⟩, rules := [{ kind := .procedure, who := "Secretary of State", what := "report in unclassified form to maximum extent with classified annex", refs := [⟨UsLaw.Usc.T6.«s1531», "c/1", some 9⟩], quote := "report required by this subsection shall" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "c/3", some 18⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "specified Senate and House committees", refs := [⟨UsLaw.Usc.T6.«s1531», "c/3/A", some 19⟩, ⟨UsLaw.Usc.T6.«s1531», "c/3/B", some 20⟩], quote := "“appropriate congressional committees” means—" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "c/3/A", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1531», "c/3/B", some 20⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+      { loc := ⟨UsLaw.Usc.T6.«s557», "", none⟩, rules := [{ kind := .effect, who := "statutory reference to transferred agency or officer", what := "deemed to refer to Secretary, Department official, or component", quote := "shall be deemed to refer to the" }] }],
+    worded := [none] }
 
-noncomputable def c_s1532 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1532»,
+noncomputable def c_s561 : Coverage :=
+  { sec := UsLaw.Usc.T6.«s561»,
     items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1532», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Homeland Security", what := "establish process for Statewide Interoperability Coordinator reporting data", when := "not later than 90 days after December 18, 2015", quote := "Secretary of Homeland Security, acting through" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1532», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Homeland Security", what := "conduct data integration and analysis to develop recommendations", when := "not later than 1 year after December 18, 2015", refs := [⟨UsLaw.Usc.T6.«s1532», "a", some 0⟩], quote := "conduct integration and analysis of the" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1532», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1532», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Director of NIST", what := "facilitate and support methods reducing cybersecurity risks", refs := [⟨UsLaw.Usc.T6.«s1532», "b", some 1⟩], quote := "Director of the National Institute of" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1532», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Director of NIST", what := "submit report to Congress and make publicly available on website", refs := [⟨UsLaw.Usc.T6.«s1532», "c/1", some 3⟩], quote := "Director of the National Institute of" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1532», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1532», "d/1", some 6⟩, rules := [{ kind := .effect, who := "State", what := "not required to report data under subsection (a)", refs := [⟨UsLaw.Usc.T6.«s1532», "a", some 0⟩], quote := "require a State to report data" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1532», "d/2", some 7⟩, rules := [{ kind := .effect, who := "non-Federal entity", what := "not required to adopt recommended measures or follow activities results", refs := [⟨UsLaw.Usc.T6.«s1532», "b", some 1⟩, ⟨UsLaw.Usc.T6.«s1532», "c", some 2⟩, ⟨UsLaw.Usc.T6.«s1532», "d/2/A", some 8⟩, ⟨UsLaw.Usc.T6.«s1532», "d/2/B", some 9⟩], quote := "require a non-Federal entity (as defined" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1532», "d/2/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1532», "d/2/B", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Usc.T6.«s561», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s561», "1", some 0⟩, rules := [{ kind := .definition, who := "Administration", what := "the Transportation Security Administration", quote := "The term “Administration” means the Transportation" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s561», "2", some 1⟩, rules := [{ kind := .definition, who := "Administrator", what := "the Administrator of the Transportation Security Administration", quote := "The term “Administrator” means the Administrator" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s561», "3", some 2⟩, rules := [{ kind := .definition, who := "Plan", what := "the strategic 5-year technology investment plan developed under section 563", quote := "The term “Plan” means the strategic" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s561», "4", some 3⟩, rules := [{ kind := .definition, who := "security-related technology", what := "technology assisting Administration in prevention of or defense against threats", quote := "The term “security-related technology” means" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1533 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1533»,
+noncomputable def c_s563 : Coverage :=
+  { sec := UsLaw.Usc.T6.«s563»,
     items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/1", some 1⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "specified committees of the Senate and House", refs := [⟨UsLaw.Usc.T6.«s1533», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T6.«s1533», "a/1/B", some 3⟩], quote := "“appropriate congressional committees” means" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/2", some 4⟩, rules := [{ kind := .definition, who := "business associate", what := "meaning given in 45 CFR 160.103", refs := [⟨UsLaw.Cfr.T45.«s160.103», "", none⟩], quote := "“business associate” has the meaning" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/3", some 5⟩, rules := [{ kind := .definition, who := "covered entity", what := "meaning given in 45 CFR 160.103", refs := [⟨UsLaw.Cfr.T45.«s160.103», "", none⟩], quote := "“covered entity” has the meaning" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/4", some 6⟩, rules := [{ kind := .definition, who := "cybersecurity threat; cyber threat indicator; defensive measure; Federal entity; non-Federal entity; private entity", what := "meanings given in cited section", refs := [⟨UsLaw.Usc.T6.«s1501», "", none⟩], quote := "have the meanings given such terms" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/5", some 7⟩, rules := [{ kind := .definition, who := "health care clearinghouse; health care provider; health plan", what := "meanings given in 45 CFR 160.103", refs := [⟨UsLaw.Cfr.T45.«s160.103», "", none⟩], quote := "have the meanings given such terms" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/6", some 8⟩, rules := [{ kind := .definition, who := "health care industry stakeholder", what := "any entity listed in subparagraphs (A) through (G)", refs := [⟨UsLaw.Usc.T6.«s1533», "a/6/A", some 9⟩, ⟨UsLaw.Usc.T6.«s1533», "a/6/B", some 10⟩, ⟨UsLaw.Usc.T6.«s1533», "a/6/C", some 11⟩, ⟨UsLaw.Usc.T6.«s1533», "a/6/D", some 12⟩, ⟨UsLaw.Usc.T6.«s1533», "a/6/E", some 13⟩, ⟨UsLaw.Usc.T6.«s1533», "a/6/F", some 14⟩, ⟨UsLaw.Usc.T6.«s1533», "a/6/G", some 15⟩], quote := "“health care industry stakeholder” means any" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/6/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/6/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/6/C", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/6/D", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/6/E", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/6/F", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/6/G", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "a/7", some 16⟩, rules := [{ kind := .definition, who := "Secretary", what := "the Secretary of Health and Human Services", quote := "“Secretary” means the Secretary of" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "b", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "b/1", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit preparedness report to specified congressional committees", when := "by December 18, 2016", refs := [⟨UsLaw.Usc.T6.«s1533», "b/2", some 19⟩], quote := "the Secretary shall submit to" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "b/2", some 19⟩, rules := [{ kind := .procedure, who := "report under paragraph (1)", what := "include official statement and division plans", refs := [⟨UsLaw.Usc.T6.«s1533», "b/1", some 18⟩, ⟨UsLaw.Usc.T6.«s1533», "b/2/A", some 20⟩, ⟨UsLaw.Usc.T6.«s1533», "b/2/B", some 21⟩], quote := "the report under paragraph (1) shall" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "b/2/A", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "b/2/B", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "c", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "c/1", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "convene task force on health care industry cybersecurity", when := "by March 17, 2016", refs := [⟨UsLaw.Usc.T6.«s1533», "c/1/A", some 24⟩, ⟨UsLaw.Usc.T6.«s1533», "c/1/B", some 25⟩, ⟨UsLaw.Usc.T6.«s1533», "c/1/C", some 26⟩, ⟨UsLaw.Usc.T6.«s1533», "c/1/D", some 27⟩, ⟨UsLaw.Usc.T6.«s1533», "c/1/E", some 28⟩, ⟨UsLaw.Usc.T6.«s1533», "c/1/F", some 29⟩], quote := "the Secretary, in consultation with the" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "c/1/A", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "c/1/B", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "c/1/C", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "c/1/D", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "c/1/E", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "c/1/F", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "c/2", some 30⟩, rules := [{ kind := .effect, who := "task force established under this subsection", what := "terminate 1 year after establishment", refs := [⟨UsLaw.Usc.T6.«s1533», "c/1", some 23⟩], quote := "shall terminate on the date that" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "c/3", some 31⟩, rules := [{ kind := .duty, who := "Secretary", what := "disseminate paragraph (1)(D) information to stakeholders", when := "within 60 days after task force termination", refs := [⟨UsLaw.Usc.T6.«s1533», "c/1/D", some 27⟩, ⟨UsLaw.Usc.T6.«s1533», "c/2", some 30⟩], quote := "the Secretary shall disseminate the information" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "d", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "d/1", some 33⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish common set of voluntary cybersecurity guidelines", refs := [⟨UsLaw.Usc.T6.«s1533», "d/1/A", some 34⟩, ⟨UsLaw.Usc.T6.«s1533», "d/1/B", some 35⟩, ⟨UsLaw.Usc.T6.«s1533», "d/1/C", some 36⟩, ⟨UsLaw.Usc.T6.«s1533», "d/1/D", some 40⟩], quote := "The Secretary shall establish, through a" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "d/1/A", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "d/1/B", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "d/1/C", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "d/1/C/i", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "d/1/C/ii", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "d/1/C/iii", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "d/1/D", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "d/2", some 41⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "provide compliance audits or condition awards on compliance", refs := [⟨UsLaw.Usc.T6.«s1533», "d/2/A", some 42⟩, ⟨UsLaw.Usc.T6.«s1533», "d/2/B", some 43⟩], quote := "Nothing in this subsection shall be" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "d/2/A", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "d/2/B", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "d/3", some 44⟩, rules := [{ kind := .exemption, who := "health care industry stakeholder", what := "not liable for nonparticipation in voluntary activities", quote := "Nothing in this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "e", some 45⟩, rules := [{ kind := .permission, who := "Secretary", what := "incorporate ongoing consistent activities into section activities", quote := "the Secretary may incorporate activities" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1533», "f", some 46⟩, rules := [{ kind := .effect, who := "section", what := "not limit specified antitrust exemption or liability protections", quote := "Nothing in this section shall be" }] }],
+      { loc := ⟨UsLaw.Usc.T6.«s563», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "a/1", some 1⟩, rules := [{ kind := .duty, who := "the Administrator", what := "develop and submit strategic 5-year technology investment plan to Congress", refs := [⟨UsLaw.Usc.T6.«s563», "a", some 0⟩], quote := "develop and submit to Congress a strategic" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "a/2", some 2⟩, rules := [{ kind := .duty, who := "the Administrator", what := "publish Plan in unclassified format in public domain to extent possible", refs := [⟨UsLaw.Usc.T6.«s563», "a", some 0⟩], quote := "publish the Plan in an unclassified format" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "b", some 3⟩, rules := [{ kind := .duty, who := "the Administrator", what := "develop Plan in consultation with specified officials and advisory committee", refs := [⟨UsLaw.Usc.T6.«s563», "b/1", some 4⟩, ⟨UsLaw.Usc.T6.«s563», "b/2", some 5⟩, ⟨UsLaw.Usc.T6.«s563», "b/3", some 6⟩, ⟨UsLaw.Usc.T6.«s563», "b/4", some 7⟩], quote := "The Administrator shall develop the Plan in" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "c", some 8⟩, rules := [{ kind := .prohibition, who := "the Administrator", what := "publish Plan under subsection (a)(2) until approved by Secretary", refs := [⟨UsLaw.Usc.T6.«s563», "a/2", some 2⟩], quote := "Administrator may not publish the Plan under" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "d/1", some 10⟩, rules := [{ kind := .effect, who := "the Plan", what := "include analysis of transportation security risks and capability gaps | an analysis of transportation security risks", refs := [⟨UsLaw.Usc.T6.«s563», "d", some 9⟩], quote := "The Plan shall include" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "d/2/A", some 12⟩, rules := [{ kind := .effect, who := "the Plan", what := "include acquisition needs prioritized based on risk and capability gaps", refs := [⟨UsLaw.Usc.T6.«s563», "d", some 9⟩, ⟨UsLaw.Usc.T6.«s563», "d/2", some 11⟩, ⟨UsLaw.Usc.T6.«s563», "d/1", some 10⟩], quote := "prioritized based on risk and associated capability" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "d/2/B", some 13⟩, rules := [{ kind := .effect, who := "the Plan", what := "include planned technology programs with defined objectives, goals, timelines, measures", refs := [⟨UsLaw.Usc.T6.«s563», "d", some 9⟩, ⟨UsLaw.Usc.T6.«s563», "d/2", some 11⟩], quote := "includes planned technology programs and projects with" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "d/3", some 14⟩, rules := [{ kind := .effect, who := "the Plan", what := "include analysis of trends in passenger travel", refs := [⟨UsLaw.Usc.T6.«s563», "d", some 9⟩], quote := "an analysis of current and forecast trends" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "d/4", some 15⟩, rules := [{ kind := .effect, who := "the Plan", what := "include identification of deployed technologies at or near end of lifecycles", refs := [⟨UsLaw.Usc.T6.«s563», "d", some 9⟩], quote := "identification of currently deployed security-related technologies" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "d/5", some 16⟩, rules := [{ kind := .effect, who := "the Plan", what := "include identification of test, evaluation, modeling, and simulation capabilities", refs := [⟨UsLaw.Usc.T6.«s563», "d", some 9⟩], quote := "identification of test, evaluation, modeling, and" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "d/6", some 17⟩, rules := [{ kind := .effect, who := "the Plan", what := "include identification of public-private partnerships and other collaboration opportunities", refs := [⟨UsLaw.Usc.T6.«s563», "d", some 9⟩], quote := "identification of opportunities for public-private partnerships" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "d/7", some 18⟩, rules := [{ kind := .effect, who := "the Plan", what := "include identification of Administration's acquisition workforce needs", refs := [⟨UsLaw.Usc.T6.«s563», "d", some 9⟩], quote := "identification of the Administration’s acquisition workforce" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "d/8", some 19⟩, rules := [{ kind := .effect, who := "the Plan", what := "include identification of security resources required to protect technology", refs := [⟨UsLaw.Usc.T6.«s563», "d", some 9⟩], quote := "identification of the security resources, including" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "d/9", some 20⟩, rules := [{ kind := .effect, who := "the Plan", what := "include identification of initiatives to streamline acquisition process", refs := [⟨UsLaw.Usc.T6.«s563», "d", some 9⟩], quote := "identification of initiatives to streamline the Administration’s" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "d/10", some 21⟩, rules := [{ kind := .effect, who := "the Plan", what := "include assessment of impact to commercial aviation passengers", refs := [⟨UsLaw.Usc.T6.«s563», "d", some 9⟩], quote := "an assessment of the impact to commercial" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "d/11", some 22⟩, rules := [{ kind := .effect, who := "the Plan", what := "include strategy for consulting airport management, air carriers, security directors", refs := [⟨UsLaw.Usc.T6.«s563», "d", some 9⟩], quote := "a strategy for consulting airport management, air" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "d/12", some 23⟩, rules := [{ kind := .effect, who := "the Plan", what := "include identification of security-related technology interface standards", refs := [⟨UsLaw.Usc.T6.«s563», "d", some 9⟩], quote := "identification of security-related technology interface standards" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "e", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "e/1", some 25⟩, rules := [{ kind := .duty, who := "the Administrator", what := "leverage emerging technology trends and R&D investment trends in Plan", refs := [⟨UsLaw.Usc.T6.«s563», "e", some 24⟩], quote := "leverage emerging technology trends and research and" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "e/2", some 26⟩, rules := [{ kind := .duty, who := "the Administrator", what := "incorporate private sector input into Plan", refs := [⟨UsLaw.Usc.T6.«s563», "e", some 24⟩], quote := "incorporate private sector input, including from the" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "e/3", some 27⟩, rules := [{ kind := .duty, who := "the Administrator", what := "identify technologies in existence or development suitable to meet needs", refs := [⟨UsLaw.Usc.T6.«s563», "e", some 24⟩], quote := "identify technologies in existence or in development" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "f", some 28⟩, rules := [{ kind := .duty, who := "the Administrator", what := "include with Plan list of nongovernment persons that contributed", quote := "Administrator shall include with the Plan a" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "g", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "g/1", some 30⟩, rules := [{ kind := .duty, who := "the Administrator", what := "annually submit to Congress and publish unclassified update of Plan", refs := [⟨UsLaw.Usc.T6.«s563», "g", some 29⟩], quote := "an update of the Plan" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "g/2", some 31⟩, rules := [{ kind := .duty, who := "the Administrator", what := "annually submit report on acquired technology consistency with Plan", refs := [⟨UsLaw.Usc.T6.«s563», "g", some 29⟩, ⟨UsLaw.Usc.T6.«s563», "d/2", some 11⟩], quote := "a report on the extent to which" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "g/3", some 32⟩, rules := [{ kind := .duty, who := "the Administrator", what := "annually submit information about acquisitions completed during preceding fiscal year", refs := [⟨UsLaw.Usc.T6.«s563», "g", some 29⟩], quote := "information about acquisitions completed during the fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "h", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "h/1", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "h/1/A", some 35⟩, rules := [{ kind := .duty, who := "the Administrator", what := "prepare updates and reports in consultation with subsection (b) persons", refs := [⟨UsLaw.Usc.T6.«s563», "h", some 33⟩, ⟨UsLaw.Usc.T6.«s563», "b", some 3⟩], quote := "the persons described in subsection (b)" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "h/1/B", some 36⟩, rules := [{ kind := .duty, who := "the Administrator", what := "prepare updates and reports in consultation with Surface Transportation Security Advisory Committee", refs := [⟨UsLaw.Usc.T6.«s563», "h", some 33⟩], quote := "the Surface Transportation Security Advisory Committee" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "h/2", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "h/2/A", some 38⟩, rules := [{ kind := .effect, who := "updates and reports", what := "include information on TSA and private sector technology investments supported by Department", refs := [⟨UsLaw.Usc.T6.«s563», "h", some 33⟩], quote := "information relating to technology investments by the" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "h/2/B", some 39⟩, rules := [{ kind := .effect, who := "updates and reports", what := "include information about acquisitions completed during preceding fiscal year", refs := [⟨UsLaw.Usc.T6.«s563», "h", some 33⟩], quote := "information about acquisitions completed during the fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "h/2/C", some 40⟩, rules := [{ kind := .effect, who := "updates and reports", what := "include information on equipment operating past manufacturer lifecycle", refs := [⟨UsLaw.Usc.T6.«s563», "h", some 33⟩], quote := "information relating to equipment of the Transportation" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "h/2/D", some 41⟩, rules := [{ kind := .effect, who := "updates and reports", what := "include classified addendum reporting sensitive security risks and gaps", refs := [⟨UsLaw.Usc.T6.«s563», "h", some 33⟩, ⟨UsLaw.Usc.T6.«s563», "h/2/A", some 38⟩], quote := "a classified addendum to report sensitive transportation" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "i", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "i/1", some 43⟩, rules := [{ kind := .duty, who := "the Administrator", what := "submit notice of covered change to Plan to congressional committees", when := "within 90 days after covered change made", refs := [⟨UsLaw.Usc.T6.«s563», "i/2", some 44⟩], quote := "Administrator shall submit to the Committee on" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "i/2", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "i/2/A", some 45⟩, rules := [{ kind := .definition, who := "covered change", what := "increase or decrease in dollar amount allocated to procurement of technology", refs := [⟨UsLaw.Usc.T6.«s563», "i", some 42⟩], quote := "an increase or decrease in the dollar" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563», "i/2/B", some 46⟩, rules := [{ kind := .definition, who := "covered change", what := "increase or decrease in number of a technology", refs := [⟨UsLaw.Usc.T6.«s563», "i", some 42⟩], quote := "an increase or decrease in the number of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46] }
 
-noncomputable def c_s1534 : Coverage :=
-  { sec := UsLaw.Usc.T6.«s1534»,
+noncomputable def c_s563a : Coverage :=
+  { sec := UsLaw.Usc.T6.«s563a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T6.«s1534», "", none⟩, rules := [{ kind := .duty, who := "Attorney General and Secretary of Homeland Security", what := "provide incentive pay up to 25 percent of basic pay", cond := ["appropriations available"], amt := "<= 25% basic pay", refs := [⟨UsLaw.Usc.T6.«s1534», "1", some 0⟩, ⟨UsLaw.Usc.T6.«s1534», "2", some 1⟩, ⟨UsLaw.Usc.T6.«s1534», "3", some 2⟩], quote := "shall provide incentive pay, in an" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s1534», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1534», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s1534», "3", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "a", some 0⟩, rules := [{ kind := .duty, who := "the Administrator", what := "determine whether acquisition is justified by conducting specified analysis", when := "before implementing security-related technology acquisition", refs := [⟨UsLaw.Usc.T6.«s563a», "a/1", some 1⟩, ⟨UsLaw.Usc.T6.«s563a», "a/2", some 2⟩, ⟨UsLaw.Usc.T6.«s563a», "a/3", some 3⟩, ⟨UsLaw.Usc.T6.«s563a», "a/4", some 4⟩, ⟨UsLaw.Usc.T6.«s563a», "a/5", some 5⟩, ⟨UsLaw.Usc.T6.«s563a», "a/6", some 6⟩, ⟨UsLaw.Usc.T6.«s563a», "a/7", some 7⟩, ⟨UsLaw.Usc.T6.«s563a», "a/8", some 8⟩], quote := "the Administrator, in accordance with the Department’s" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "b/1", some 10⟩, rules := [{ kind := .duty, who := "the Administrator", what := "submit acquisition justification results and certification to congressional committees", when := "at least 30 days before contract award", amt := "> $30,000,000", refs := [⟨UsLaw.Usc.T6.«s563a», "a", some 0⟩, ⟨UsLaw.Usc.T6.«s563a», "b/1/A", some 11⟩, ⟨UsLaw.Usc.T6.«s563a», "b/1/B", some 12⟩], quote := "Administrator shall submit to the Committee on" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "b/1/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "b/1/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "b/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "b/2/A", some 14⟩, rules := [{ kind := .power, who := "the Administrator", what := "reduce 30-day period to 5 days to respond to threat", cond := ["known or suspected imminent threat to transportation security"], amt := "5 days", refs := [⟨UsLaw.Usc.T6.«s563a», "b/1", some 10⟩], quote := "may reduce the 30-day period under" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563a», "b/2/B", some 15⟩, rules := [{ kind := .duty, who := "the Administrator", what := "immediately notify congressional committees of imminent threat", cond := ["known or suspected imminent threat to transportation security"], refs := [⟨UsLaw.Usc.T6.«s563a», "b/2", some 13⟩], quote := "shall immediately notify the Committee on Commerce" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s563b : Coverage :=
+  { sec := UsLaw.Usc.T6.«s563b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a/1", some 1⟩, rules := [{ kind := .duty, who := "appropriate acquisition official of the Department", what := "establish and document formal baseline requirements", when := "before implementing security-related technology acquisition", quote := "establish and document a set of" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "appropriate acquisition official of the Department", what := "include estimated costs, schedule, and performance milestones", refs := [⟨UsLaw.Usc.T6.«s563b», "a/1", some 1⟩], quote := "include the estimated costs (including lifecycle" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "appropriate acquisition official of the Department", what := "identify acquisition risks and risk mitigation plan", refs := [⟨UsLaw.Usc.T6.«s563b», "a/1", some 1⟩], quote := "identify the acquisition risks and a" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a/2/C", some 5⟩, rules := [{ kind := .duty, who := "appropriate acquisition official of the Department", what := "assess personnel necessary for acquisition, program, and operations", refs := [⟨UsLaw.Usc.T6.«s563b», "a/1", some 1⟩], quote := "assess the personnel necessary to manage" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a/3", some 6⟩, rules := [{ kind := .duty, who := "appropriate acquisition official of the Department", what := "ensure performance milestones are technologically feasible", refs := [⟨UsLaw.Usc.T6.«s563b», "a/2/A", some 3⟩], quote := "ensure that achieving those milestones is" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a/4/A", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "describe required activities assessing technologies against performance milestones", refs := [⟨UsLaw.Usc.T6.«s563b», "a/2/A", some 3⟩], quote := "the activities that are expected to" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a/4/B", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "describe testing, modeling, simulation, and analysis combination", quote := "the necessary and cost-effective combination of" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a/4/C", some 10⟩, rules := [{ kind := .duty, who := "Administrator", what := "describe efficient planning schedule completing testing without delay", quote := "an efficient planning schedule to ensure" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a/4/D", some 11⟩, rules := [{ kind := .duty, who := "Administrator", what := "describe methods measuring passenger acceptance and familiarization", cond := ["passengers expected to interact with technology"], quote := "methods that could be used to" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a/5", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a/5/A", some 13⟩, rules := [{ kind := .duty, who := "appropriate acquisition official of the Department", what := "utilize independent reviewers to verify milestones and costs", exc := ["use unduly delays schedule"], refs := [⟨UsLaw.Usc.T6.«s563b», "a/2", some 2⟩, ⟨UsLaw.Usc.T6.«s563b», "a/5/B", some 14⟩], quote := "shall utilize independent reviewers to verify" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a/5/B", some 14⟩, rules := [{ kind := .duty, who := "appropriate acquisition official of the Department", what := "ensure independent reviewers do not unduly delay schedule", quote := "ensure that the use of independent" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "a/6", some 15⟩, rules := [{ kind := .duty, who := "Administrator", what := "establish streamlined process for interested vendors to access plans", quote := "establish a streamlined process for an" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "b", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "b/1", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "b/1/A", some 18⟩, rules := [{ kind := .duty, who := "appropriate acquisition official of the Department", what := "review and assess each implemented acquisition against baseline", refs := [⟨UsLaw.Usc.T6.«s563b», "a", some 0⟩], quote := "review and assess each implemented acquisition" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "b/1/B", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "b/1/B/i", some 20⟩, rules := [{ kind := .duty, who := "appropriate acquisition official of the Department", what := "assess whether planned testing and evaluation activities were completed", quote := "the planned testing and evaluation activities" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "b/1/B/ii", some 21⟩, rules := [{ kind := .duty, who := "appropriate acquisition official of the Department", what := "assess whether results demonstrate performance milestones are feasible", quote := "the results of that testing and" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "b/2", some 22⟩, rules := [{ kind := .duty, who := "Administrator", what := "submit acquisition deviation report to congressional committees", when := "within 30 days after finding", refs := [⟨UsLaw.Usc.T6.«s563b», "b/2/A", some 23⟩, ⟨UsLaw.Usc.T6.«s563b», "b/2/B", some 27⟩, ⟨UsLaw.Usc.T6.«s563b», "b/2/C", some 28⟩], quote := "submit a report to the Committee" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "b/2/A", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "b/2/A/i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "b/2/A/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "b/2/A/iii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "b/2/B", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563b», "b/2/C", some 28⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s563c : Coverage :=
+  { sec := UsLaw.Usc.T6.«s563c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T6.«s563c», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "utilize existing inventory units to meet mission need", when := "before procurement of additional equipment", quote := "utilize any existing units in the" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563c», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563c», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563c», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "establish process tracking security-related equipment location", refs := [⟨UsLaw.Usc.T6.«s563c», "a", some 0⟩], quote := "the location of security-related equipment in" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563c», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "Administrator", what := "establish process tracking security-related technology utilization status", refs := [⟨UsLaw.Usc.T6.«s563c», "a", some 0⟩], quote := "the utilization status of security-related technology" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563c», "b/1/C", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "establish process tracking security-related equipment quantity", refs := [⟨UsLaw.Usc.T6.«s563c», "a", some 0⟩], quote := "the quantity of security-related equipment in" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563c», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Administrator", what := "implement internal controls for data on security-related technology", quote := "implement internal controls to ensure up-to-date" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563c», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563c», "c/1", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "establish logistics principles for managing inventory efficiently", quote := "establish logistics principles for managing inventory" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563c», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563c», "c/2/A", some 10⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "use just-in-time logistics inhibiting large-scale delivery planning", quote := "may not use just-in-time logistics" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563c», "c/2/B", some 11⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "use just-in-time logistics unduly diminishing surge capacity", quote := "unduly diminish surge capacity for response" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s563d : Coverage :=
+  { sec := UsLaw.Usc.T6.«s563d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T6.«s563d», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "submit annual report on small-business contracting goals", when := "within 90 days after December 18, 2014, and annually thereafter", refs := [⟨UsLaw.Usc.T6.«s563d», "1", some 0⟩, ⟨UsLaw.Usc.T6.«s563d», "2", some 1⟩, ⟨UsLaw.Usc.T6.«s563d», "3", some 6⟩], quote := "submit a report to the Committee" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563d», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563d», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563d», "2/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563d», "2/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563d», "2/B/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563d», "2/B/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563d», "3", some 6⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s563e : Coverage :=
+  { sec := UsLaw.Usc.T6.«s563e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T6.«s563e», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "execute responsibilities consistently with FAR and departmental policies", quote := "execute the responsibilities set forth in" }] }],
+    worded := [none] }
+
+noncomputable def c_s563f : Coverage :=
+  { sec := UsLaw.Usc.T6.«s563f»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T6.«s563f», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "submit strategy promoting diverse security technology industry marketplace", when := "by February 2, 2019", refs := [⟨UsLaw.Usc.T6.«s563f», "b", some 1⟩], quote := "develop and submit to the Committee" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563f», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563f», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563f», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563f», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563f», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563f», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563f», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563f», "c/1", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider establishing tax-exempt venture capital partnership organization", refs := [⟨UsLaw.Usc.T6.«s563f», "b/5", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563f», "c/2", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider enhanced engagement through Science and Technology Directorate", refs := [⟨UsLaw.Usc.T6.«s563f», "b/5", some 6⟩], quote := "Enhanced engagement through the Science and" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563f», "d", some 10⟩, rules := [{ kind := .other, who := "Transportation Security Administration standards for security technology", what := "section does not require changes to security technology standards", quote := "Nothing in this section may be" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563f», "e", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T6.«s563f», "e/1", some 12⟩, rules := [{ kind := .definition, who := "intelligence community", what := "definition in referenced statute", quote := "The term “intelligence community” has the" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563f», "e/2", some 13⟩, rules := [{ kind := .definition, who := "small business concern", what := "definition under referenced statute", quote := "The term “small business concern” has" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s563f», "e/3", some 14⟩, rules := [{ kind := .definition, who := "small business innovator", what := "small business concern having advanced transportation security technology", refs := [⟨UsLaw.Usc.T6.«s563f», "e/2", some 13⟩], quote := "The term “small business innovator” means" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s565 : Coverage :=
   { sec := UsLaw.Usc.T6.«s565»,
@@ -827,7 +625,7 @@ noncomputable def c_s592a : Coverage :=
       { loc := ⟨UsLaw.Usc.T6.«s592a», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "strategy", what := "include budget requirements necessary to meet roadmap", refs := [⟨UsLaw.Usc.T6.«s592a», "a", some 0⟩], quote := "budget requirements necessary to meet the" }] },
       { loc := ⟨UsLaw.Usc.T6.«s592a», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "strategy", what := "include documentation of how agencies will execute strategy", refs := [⟨UsLaw.Usc.T6.«s592a», "a", some 0⟩], quote := "documentation of how the Department, the" }] },
       { loc := ⟨UsLaw.Usc.T6.«s592a», "c", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit initial report on research priorities and impacts", when := "by October 13, 2007", refs := [⟨UsLaw.Usc.T6.«s592a», "c/1", some 6⟩, ⟨UsLaw.Usc.T6.«s592a», "c/2", some 7⟩], quote := "submit a report to the appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s592a», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "report on impact of title on responsibilities", when := "not later than 1 year after 2006-10-13", quote := "the impact of this title, and" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s592a», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "report on impact of title on responsibilities", when := "not later than 1 year after 2006-10-13", quote := "the impact of this title," }] },
       { loc := ⟨UsLaw.Usc.T6.«s592a», "c/2", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "report on R&D coordination for CBRN defense", when := "not later than 1 year after 2006-10-13", quote := "the efforts of the Department to" }] },
       { loc := ⟨UsLaw.Usc.T6.«s592a», "d", some 8⟩, rules := [{ kind := .duty, who := "Director for Domestic Nuclear Detection", what := "jointly and annually notify Congress regarding strategy consistency", refs := [⟨UsLaw.Usc.T6.«s592a», "a", some 0⟩, ⟨UsLaw.Usc.T6.«s592a», "b", some 1⟩], quote := "jointly and annually notify Congress that" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
@@ -854,7 +652,7 @@ noncomputable def c_s596 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T6.«s596», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T6.«s596», "1", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "operate extramural and intramural programs and distribute funds", quote := "operate extramural and intramural programs and" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s596», "2", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure activities include seaport radiation detection investigations", quote := "ensure that activities under [ref] include" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s596», "2", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure activities include seaport radiation detection investigations", quote := "ensure that activities under section 592 of this title include" }] },
       { loc := ⟨UsLaw.Usc.T6.«s596», "3", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "establish or contract with FFRDCs for analysis", quote := "authority to establish or contract with" }] }],
     worded := [none, some 0, some 1, some 2] }
 
@@ -1282,7 +1080,7 @@ noncomputable def c_s609a : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T6.«s609a», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "award target hardening grants through States to nonprofits", refs := [⟨UsLaw.Usc.T6.«s609a», "b", some 1⟩], quote := "Secretary, acting through the Administrator, shall" }] },
       { loc := ⟨UsLaw.Usc.T6.«s609a», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T6.«s609a», "b/1", some 2⟩, rules := [{ kind := .definition, who := "eligible nonprofit organization", what := "tax-exempt organization described in 26 USC 501(c)(3)", quote := "described in [ref] and exempt from" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s609a», "b/1", some 2⟩, rules := [{ kind := .definition, who := "eligible nonprofit organization", what := "tax-exempt organization described in 26 USC 501(c)(3)", quote := "described in section 501(c)(3) of title 26 and exempt from" }] },
       { loc := ⟨UsLaw.Usc.T6.«s609a», "b/2", some 3⟩, rules := [{ kind := .definition, who := "eligible nonprofit organization", what := "entity determined at risk of terrorist attacks", quote := "determined by the Secretary to be" }] },
       { loc := ⟨UsLaw.Usc.T6.«s609a», "c", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T6.«s609a», "c/1", some 5⟩, rules := [] },
@@ -1632,7 +1430,7 @@ noncomputable def c_s652 : Coverage :=
       { loc := ⟨UsLaw.Usc.T6.«s652», "e/1/A/iii", some 39⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T6.«s652», "e/1/B", some 40⟩, rules := [{ kind := .duty, who := "Secretary", what := "carry out comprehensive vulnerability and risk assessments of infrastructure", quote := "carry out comprehensive assessments of the vulnerabilities" }] },
       { loc := ⟨UsLaw.Usc.T6.«s652», "e/1/C", some 41⟩, rules := [{ kind := .duty, who := "Secretary", what := "integrate information, analysis, and assessments to recommend protective measures", quote := "integrate relevant information, analysis, and vulnerability" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s652», "e/1/D", some 42⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure timely and efficient access to necessary information", quote := "ensure, pursuant to [ref], the timely" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s652», "e/1/D", some 42⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure timely and efficient access to necessary information", quote := "ensure, pursuant to section 122 of this title, the timely" }] },
       { loc := ⟨UsLaw.Usc.T6.«s652», "e/1/E", some 43⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop comprehensive national plan for securing key resources", quote := "develop, in coordination with the Sector-Specific" }] },
       { loc := ⟨UsLaw.Usc.T6.«s652», "e/1/F", some 44⟩, rules := [{ kind := .duty, who := "Secretary", what := "recommend measures to protect key resources and critical infrastructure", quote := "recommend measures necessary to protect the key" }] },
       { loc := ⟨UsLaw.Usc.T6.«s652», "e/1/G", some 45⟩, rules := [{ kind := .duty, who := "Secretary", what := "review, analyze, and recommend improvements to information sharing policies", quote := "review, analyze, and make recommendations for" }] },
@@ -2514,7 +2312,7 @@ noncomputable def c_s665g : Coverage :=
       { loc := ⟨UsLaw.Usc.T6.«s665g», "e/2/A/ii", some 25⟩, rules := [{ kind := .duty, who := "Cybersecurity Plan", what := "incorporate practicable local government consultation and feedback", cond := ["eligible entity is a State"], quote := "consultation and feedback from local governments" }] },
       { loc := ⟨UsLaw.Usc.T6.«s665g», "e/2/B", some 26⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T6.«s665g», "e/2/B/i", some 27⟩, rules := [{ kind := .duty, who := "Cybersecurity Plan", what := "describe managing monitoring and tracking systems and technology", quote := "manage, monitor, and track information systems" }] },
-      { loc := ⟨UsLaw.Usc.T6.«s665g», "e/2/B/ii", some 28⟩, rules := [{ kind := .duty, who := "Cybersecurity Plan", what := "describe monitoring auditing and tracking network traffic and activity", quote := "monitor, audit, and, track network traffic" }] },
+      { loc := ⟨UsLaw.Usc.T6.«s665g», "e/2/B/ii", some 28⟩, rules := [{ kind := .duty, who := "Cybersecurity Plan", what := "describe monitoring auditing and tracking network traffic and activity", quote := "track network traffic" }] },
       { loc := ⟨UsLaw.Usc.T6.«s665g», "e/2/B/iii", some 29⟩, rules := [{ kind := .duty, who := "Cybersecurity Plan", what := "describe enhancing preparation response and resiliency against cybersecurity risks", quote := "enhance the preparation, response, and resiliency" }] },
       { loc := ⟨UsLaw.Usc.T6.«s665g», "e/2/B/iv", some 30⟩, rules := [{ kind := .duty, who := "Cybersecurity Plan", what := "describe implementing continuous vulnerability assessments and threat mitigation", quote := "implement a process of continuous cybersecurity vulnerability" }] },
       { loc := ⟨UsLaw.Usc.T6.«s665g», "e/2/B/v", some 31⟩, rules := [{ kind := .duty, who := "Cybersecurity Plan", what := "describe ensuring adoption of best practices and methodologies", quote := "ensure that the eligible entity and, if" }] },
@@ -3464,16 +3262,15 @@ noncomputable def c_s728 : Coverage :=
       { loc := ⟨UsLaw.Usc.T6.«s728», "", none⟩, rules := [{ kind := .permission, who := "Administrator", what := "disclose individual assistance database information to law enforcement agencies", cond := ["evacuation, sheltering, or mass relocation required"], quote := "Administrator may disclose information in" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s1504, c_s1505, c_s1506, c_s1507, c_s1508, c_s1509, c_s1510, c_s1521, c_s1522, c_s1523, c_s1524, c_s1525, c_s1526, c_s1531, c_s1532, c_s1533, c_s1534, c_s565, c_s571, c_s572, c_s573, c_s574, c_s575, c_s576, c_s577, c_s578, c_s579, c_s580, c_s590, c_s591, c_s591g, c_s591h, c_s592, c_s592a, c_s593, c_s594, c_s596, c_s596a, c_s596b, c_s597, c_s597a, c_s601, c_s603, c_s604, c_s605, c_s606, c_s607, c_s608, c_s609, c_s609a, c_s611, c_s612, c_s613, c_s641, c_s642, c_s643, c_s644, c_s645, c_s645a, c_s650, c_s651, c_s652, c_s652a, c_s653, c_s654, c_s655, c_s656, c_s657, c_s658, c_s659, c_s660, c_s661, c_s662, c_s663, c_s664, c_s665, c_s665a, c_s665b, c_s665c, c_s665d, c_s665e, c_s665f, c_s665g, c_s665h, c_s665i, c_s665j, c_s665k, c_s665l, c_s665m, c_s665n, c_s671, c_s672, c_s673, c_s674, c_s677, c_s677a, c_s677b, c_s677c, c_s677d, c_s677e, c_s677f, c_s677g, c_s681, c_s681a, c_s681b, c_s681c, c_s681d, c_s681e, c_s681f, c_s681g, c_s701, c_s711, c_s721, c_s722, c_s723, c_s724, c_s725, c_s726, c_s727, c_s728]
+noncomputable def all : List Coverage := [c_s543, c_s551, c_s552, c_s552a, c_s553, c_s554, c_s555, c_s556, c_s557, c_s561, c_s563, c_s563a, c_s563b, c_s563c, c_s563d, c_s563e, c_s563f, c_s565, c_s571, c_s572, c_s573, c_s574, c_s575, c_s576, c_s577, c_s578, c_s579, c_s580, c_s590, c_s591, c_s591g, c_s591h, c_s592, c_s592a, c_s593, c_s594, c_s596, c_s596a, c_s596b, c_s597, c_s597a, c_s601, c_s603, c_s604, c_s605, c_s606, c_s607, c_s608, c_s609, c_s609a, c_s611, c_s612, c_s613, c_s641, c_s642, c_s643, c_s644, c_s645, c_s645a, c_s650, c_s651, c_s652, c_s652a, c_s653, c_s654, c_s655, c_s656, c_s657, c_s658, c_s659, c_s660, c_s661, c_s662, c_s663, c_s664, c_s665, c_s665a, c_s665b, c_s665c, c_s665d, c_s665e, c_s665f, c_s665g, c_s665h, c_s665i, c_s665j, c_s665k, c_s665l, c_s665m, c_s665n, c_s671, c_s672, c_s673, c_s674, c_s677, c_s677a, c_s677b, c_s677c, c_s677d, c_s677e, c_s677f, c_s677g, c_s681, c_s681a, c_s681b, c_s681c, c_s681d, c_s681e, c_s681f, c_s681g, c_s701, c_s711, c_s721, c_s722, c_s723, c_s724, c_s725, c_s726, c_s727, c_s728]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1504, c_s1505, c_s1506, c_s1507, c_s1508, c_s1509, c_s1510, c_s1521, c_s1522, c_s1523, c_s1524, c_s1525, c_s1526, c_s1531].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1532, c_s1533, c_s1534, c_s565, c_s571, c_s572, c_s573, c_s574, c_s575, c_s576, c_s577, c_s578, c_s579, c_s580, c_s590, c_s591, c_s591g, c_s591h, c_s592].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s592a, c_s593, c_s594, c_s596, c_s596a, c_s596b, c_s597, c_s597a, c_s601, c_s603, c_s604, c_s605, c_s606, c_s607, c_s608].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s609, c_s609a, c_s611, c_s612, c_s613, c_s641, c_s642, c_s643, c_s644, c_s645, c_s645a, c_s650].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s651, c_s652, c_s652a, c_s653, c_s654, c_s655, c_s656, c_s657, c_s658, c_s659].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s660, c_s661, c_s662, c_s663, c_s664, c_s665, c_s665a, c_s665b, c_s665c, c_s665d, c_s665e].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok6 : [c_s665f, c_s665g, c_s665h, c_s665i, c_s665j].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok7 : [c_s665k, c_s665l, c_s665m, c_s665n, c_s671, c_s672, c_s673, c_s674, c_s677, c_s677a, c_s677b, c_s677c, c_s677d, c_s677e, c_s677f, c_s677g, c_s681, c_s681a, c_s681b].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok8 : [c_s681c, c_s681d, c_s681e, c_s681f, c_s681g, c_s701, c_s711, c_s721, c_s722, c_s723, c_s724, c_s725, c_s726, c_s727, c_s728].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s543, c_s551, c_s552, c_s552a, c_s553, c_s554, c_s555, c_s556, c_s557, c_s561, c_s563, c_s563a, c_s563b, c_s563c, c_s563d, c_s563e, c_s563f, c_s565, c_s571, c_s572, c_s573, c_s574, c_s575, c_s576, c_s577, c_s578, c_s579].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s580, c_s590, c_s591, c_s591g, c_s591h, c_s592, c_s592a, c_s593, c_s594, c_s596, c_s596a, c_s596b, c_s597, c_s597a, c_s601, c_s603, c_s604, c_s605].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s606, c_s607, c_s608, c_s609, c_s609a, c_s611, c_s612, c_s613, c_s641, c_s642, c_s643, c_s644, c_s645].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s645a, c_s650, c_s651, c_s652, c_s652a, c_s653, c_s654, c_s655, c_s656, c_s657, c_s658].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s659, c_s660, c_s661, c_s662, c_s663, c_s664].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s665, c_s665a, c_s665b, c_s665c, c_s665d, c_s665e, c_s665f, c_s665g].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok6 : [c_s665h, c_s665i, c_s665j, c_s665k, c_s665l, c_s665m, c_s665n, c_s671, c_s672, c_s673, c_s674, c_s677, c_s677a, c_s677b, c_s677c, c_s677d, c_s677e, c_s677f, c_s677g, c_s681].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok7 : [c_s681a, c_s681b, c_s681c, c_s681d, c_s681e, c_s681f, c_s681g, c_s701, c_s711, c_s721, c_s722, c_s723, c_s724, c_s725, c_s726, c_s727, c_s728].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T6.N3

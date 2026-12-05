@@ -1,17 +1,14 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T30.S15
 import UsLaw.Cfr.T30.S16
 import UsLaw.Cfr.T30.S17
 import UsLaw.Cfr.T30.S18
-import UsLaw.Cfr.T30.S8
+import UsLaw.Cfr.T30.S19
+import UsLaw.Cfr.T31.A0
 import UsLaw.Cfr.T31.S0
 import UsLaw.Cfr.T31.S1
-import UsLaw.Cfr.T31.S17
-import UsLaw.Cfr.T31.S18
 import UsLaw.Cfr.T31.S2
 import UsLaw.Cfr.T31.S3
 import UsLaw.Cfr.T31.S4
-import UsLaw.Cfr.T31.S5
 
 namespace UsLaw.Faults.Cfr.Typo.F44
 open UsLaw
@@ -108,8 +105,8 @@ noncomputable def f_1396e985d441 : Fault := { id := "1396e985d441", kind := .typ
 noncomputable def f_ec0d90af6279 : Fault := { id := "ec0d90af6279", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s1.26», "d/2/ii", some 16⟩, words := "in accordance with subpart A to this subpart", evidence := .reading "in accordance with subpart A to this subpart" "A subpart cannot contain a subpart; it should read 'subpart A to this part (§ 1.7)'.", note := "A subpart cannot contain a subpart; it should read 'subpart A to this part (§ 1.7)'." }
 /-- /us/cfr/t31/s1.26/g: A subpart cannot contain a subpart; it should read 'subpart A to this part (§ 1.7)'. -/
 noncomputable def f_3f2b4a47caf1 : Fault := { id := "3f2b4a47caf1", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s1.26», "g", some 23⟩, words := "subpart A to this subpart (§ 1.7)", evidence := .reading "subpart A to this subpart (§ 1.7)" "A subpart cannot contain a subpart; it should read 'subpart A to this part (§ 1.7)'.", note := "A subpart cannot contain a subpart; it should read 'subpart A to this part (§ 1.7)'." }
-/-- /us/cfr/t31/s1.29/ii: 5 U.S.C. 552(e)(9) omits the 'a' from 5 U.S.C. 552a(e)(9), as confirmed by the adjacent citation. -/
-noncomputable def f_62e42297180c : Fault := { id := "62e42297180c", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s1.29», "ii", some 5⟩, words := "5 U.S.C. 552(e)(9)", evidence := .reading "5 U.S.C. 552(e)(9)" "5 U.S.C. 552(e)(9) omits the 'a' from 5 U.S.C. 552a(e)(9), as confirmed by the adjacent citation.", note := "5 U.S.C. 552(e)(9) omits the 'a' from 5 U.S.C. 552a(e)(9), as confirmed by the adjacent citation." }
+/-- /us/cfr/t31/s1.29/b/2/ii: 5 U.S.C. 552(e)(9) omits the 'a' from 5 U.S.C. 552a(e)(9), as confirmed by the adjacent citation. -/
+noncomputable def f_62e42297180c : Fault := { id := "62e42297180c", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s1.29», "b/2/ii", some 7⟩, words := "5 U.S.C. 552(e)(9)", evidence := .reading "5 U.S.C. 552(e)(9)" "5 U.S.C. 552(e)(9) omits the 'a' from 5 U.S.C. 552a(e)(9), as confirmed by the adjacent citation.", note := "5 U.S.C. 552(e)(9) omits the 'a' from 5 U.S.C. 552a(e)(9), as confirmed by the adjacent citation." }
 /-- /us/cfr/t31/s1.35/b/2: 'statutory of other authority' is an obvious typo for 'statutory or other authority'. -/
 noncomputable def f_7fd8de4f546c : Fault := { id := "7fd8de4f546c", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s1.35», "b/2", some 3⟩, words := "statutory of other authority", evidence := .reading "statutory of other authority" "'statutory of other authority' is an obvious typo for 'statutory or other authority'.", note := "'statutory of other authority' is an obvious typo for 'statutory or other authority'." }
 /-- /us/cfr/t31/s1.35/b/4: The trailing 'of' in 'privileges of; and' is superfluous and grammatically broken. -/
@@ -128,10 +125,10 @@ noncomputable def f_c746e6984746 : Fault := { id := "c746e6984746", kind := .typ
 noncomputable def f_e3fcd6a27e63 : Fault := { id := "e3fcd6a27e63", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s1010.331», "a", some 0⟩, words := "31 U.S.C. 5331 require clerks", evidence := .reading "31 U.S.C. 5331 require clerks" "Singular subject '31 U.S.C. 5331' is paired with plural verb 'require' instead of 'requires'.", note := "Singular subject '31 U.S.C. 5331' is paired with plural verb 'require' instead of 'requires'." }
 /-- /us/cfr/t31/s1010.340/c/1: Missing noun 'Bank' after 'A Federal Reserve'. -/
 noncomputable def f_8f907f57c7ee : Fault := { id := "8f907f57c7ee", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s1010.340», "c/1", some 3⟩, words := "A Federal Reserve;", evidence := .reading "A Federal Reserve;" "Missing noun 'Bank' after 'A Federal Reserve'.", note := "Missing noun 'Bank' after 'A Federal Reserve'." }
-/-- /us/cfr/t31/s1010.350/ii: The extraneous 'or' before 'if he has no financial interest' breaks the grammar and could mislead a reader. -/
-noncomputable def f_76b275ee5a82 : Fault := { id := "76b275ee5a82", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s1010.350», "ii", some 30⟩, words := "entity or if he has no financial", evidence := .reading "entity or if he has no financial" "The extraneous 'or' before 'if he has no financial interest' breaks the grammar and could mislead a reader.", note := "The extraneous 'or' before 'if he has no financial interest' breaks the grammar and could mislead a reader." }
-/-- /us/cfr/t31/s1010.380/xx/F/1/1: Subdivision '(2' is missing its closing parenthesis. -/
-noncomputable def f_c3cdfcd4f2e0 : Fault := { id := "c3cdfcd4f2e0", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s1010.380», "xx/F/1/1", some 50⟩, words := "(2 The reorganization, dissolution, or merger", evidence := .reading "(2 The reorganization, dissolution, or merger" "Subdivision '(2' is missing its closing parenthesis.", note := "Subdivision '(2' is missing its closing parenthesis." }
+/-- /us/cfr/t31/s1010.350/f/2/ii: The extraneous 'or' before 'if he has no financial interest' breaks the grammar and could mislead a reader. -/
+noncomputable def f_76b275ee5a82 : Fault := { id := "76b275ee5a82", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s1010.350», "f/2/ii", some 33⟩, words := "entity or if he has no financial", evidence := .reading "entity or if he has no financial" "The extraneous 'or' before 'if he has no financial interest' breaks the grammar and could mislead a reader.", note := "The extraneous 'or' before 'if he has no financial interest' breaks the grammar and could mislead a reader." }
+/-- /us/cfr/t31/s1010.380/d/1/i/C/1: Subdivision '(2' is missing its closing parenthesis. -/
+noncomputable def f_c3cdfcd4f2e0 : Fault := { id := "c3cdfcd4f2e0", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s1010.380», "d/1/i/C/1", some 137⟩, words := "(2 The reorganization, dissolution, or merger", evidence := .reading "(2 The reorganization, dissolution, or merger" "Subdivision '(2' is missing its closing parenthesis.", note := "Subdivision '(2' is missing its closing parenthesis." }
 /-- /us/cfr/t31/s1027.500: Typographical error with a doubled 'S' in 'Ssubpart'. -/
 noncomputable def f_099bd10404c3 : Fault := { id := "099bd10404c3", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s1027.500», "", none⟩, words := "refer to Ssubpart E of", evidence := .reading "refer to Ssubpart E of" "Typographical error with a doubled 'S' in 'Ssubpart'.", note := "Typographical error with a doubled 'S' in 'Ssubpart'." }
 /-- /us/cfr/t31/s1031.320/c/4/ii/D: The word 'in' is duplicated in 'described in in paragraph (g)'. -/
@@ -182,8 +179,8 @@ noncomputable def f_2428a281bd3d : Fault := { id := "2428a281bd3d", kind := .typ
 noncomputable def f_0a3cbe668c7e : Fault := { id := "0a3cbe668c7e", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s215.2», "f/2", some 16⟩, words := "jurisdiction of the country in", evidence := .reading "jurisdiction of the country in" "In the definition of county income or employment taxes, 'country' is an obvious typographical error for 'county'.", note := "In the definition of county income or employment taxes, 'country' is an obvious typographical error for 'county'." }
 /-- /us/cfr/t31/s215.2/n: In the definition of State income tax, 'State status' is a typographical error for 'State statute'. -/
 noncomputable def f_c8a698bf2308 : Fault := { id := "c8a698bf2308", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s215.2», "n", some 29⟩, words := "under a State status", evidence := .reading "under a State status" "In the definition of State income tax, 'State status' is a typographical error for 'State statute'.", note := "In the definition of State income tax, 'State status' is a typographical error for 'State statute'." }
-/-- /us/cfr/t31/s223.11/ii/c/1: Double punctuation '.;' appears at the end of paragraph (c)(1). -/
-noncomputable def f_5d72d048c8fd : Fault := { id := "5d72d048c8fd", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s223.11», "ii/c/1", some 8⟩, words := "§ 223.9(c).; or", evidence := .reading "§ 223.9(c).; or" "Double punctuation '.;' appears at the end of paragraph (c)(1).", note := "Double punctuation '.;' appears at the end of paragraph (c)(1)." }
+/-- /us/cfr/t31/s223.11/c/1: Double punctuation '.;' appears at the end of paragraph (c)(1). -/
+noncomputable def f_5d72d048c8fd : Fault := { id := "5d72d048c8fd", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s223.11», "c/1", some 12⟩, words := "§ 223.9(c).; or", evidence := .reading "§ 223.9(c).; or" "Double punctuation '.;' appears at the end of paragraph (c)(1).", note := "Double punctuation '.;' appears at the end of paragraph (c)(1)." }
 /-- /us/cfr/t31/s240.12/a/1/iii: "Reservice" is a clear typographical error for "Reserve". -/
 noncomputable def f_f189eea64390 : Fault := { id := "f189eea64390", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s240.12», "a/1/iii", some 4⟩, words := "The Federal Reservice Bank has", evidence := .reading "The Federal Reservice Bank has" "\"Reservice\" is a clear typographical error for \"Reserve\".", note := "\"Reservice\" is a clear typographical error for \"Reserve\"." }
 /-- /us/cfr/t31/s245.10: The agency's official name is the Bureau of the Fiscal Service (singular), not 'Services'. -/
@@ -192,8 +189,8 @@ noncomputable def f_d51524c6bd26 : Fault := { id := "d51524c6bd26", kind := .typ
 noncomputable def f_0ed18b6a9c09 : Fault := { id := "0ed18b6a9c09", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s25.100», "d/2", some 5⟩, words := "Total Permitted Prepayment Amount, or Portion", evidence := .reading "Total Permitted Prepayment Amount, or Portion" "Undefined common noun 'Portion' is erroneously capitalized and missing 'the', unlike parallel paragraph (d)(1).", note := "Undefined common noun 'Portion' is erroneously capitalized and missing 'the', unlike parallel paragraph (d)(1)." }
 /-- /us/cfr/t31/s25.100/e/2: Typo 'secruity' instead of 'security'. -/
 noncomputable def f_17e201e55488 : Fault := { id := "17e201e55488", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s25.100», "e/2", some 8⟩, words := "pledge of, or secruity interest", evidence := .reading "pledge of, or secruity interest" "Typo 'secruity' instead of 'security'.", note := "Typo 'secruity' instead of 'security'." }
-/-- /us/cfr/t31/s25.100/ii: Defined term is misspelled as 'FMA advance' instead of 'FMS advance', which is used throughout the section. -/
-noncomputable def f_28c673b1ccf1 : Fault := { id := "28c673b1ccf1", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s25.100», "ii", some 21⟩, words := "FMA advance means", evidence := .reading "FMA advance means" "Defined term is misspelled as 'FMA advance' instead of 'FMS advance', which is used throughout the section.", note := "Defined term is misspelled as 'FMA advance' instead of 'FMS advance', which is used throughout the section." }
+/-- /us/cfr/t31/s25.100/i/1/ii: Defined term is misspelled as 'FMA advance' instead of 'FMS advance', which is used throughout the section. -/
+noncomputable def f_28c673b1ccf1 : Fault := { id := "28c673b1ccf1", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s25.100», "i/1/ii", some 22⟩, words := "FMA advance means", evidence := .reading "FMA advance means" "Defined term is misspelled as 'FMA advance' instead of 'FMS advance', which is used throughout the section.", note := "Defined term is misspelled as 'FMA advance' instead of 'FMS advance', which is used throughout the section." }
 /-- /us/cfr/t31/s25.404/b: The 'if' clause is missing its predicate (e.g., 'exist' or 'are met') after 'of this section'. -/
 noncomputable def f_4707e90b1bb9 : Fault := { id := "4707e90b1bb9", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s25.404», "b", some 3⟩, words := "if both of the circumstances described in paragraphs (b)(1) and (b)(2) of this section.", evidence := .reading "if both of the circumstances described in paragraphs (b)(1) and (b)(2) of this section." "The 'if' clause is missing its predicate (e.g., 'exist' or 'are met') after 'of this section'.", note := "The 'if' clause is missing its predicate (e.g., 'exist' or 'are met') after 'of this section'." }
 /-- /us/cfr/t31/s25.404/b/1: Capitalization typo: 'treasury' is lowercased in 'Secretary of the treasury', unlike every other occurrence. -/
@@ -206,8 +203,8 @@ noncomputable def f_608844de9d9d : Fault := { id := "608844de9d9d", kind := .typ
 noncomputable def f_a4ce23c93121 : Fault := { id := "a4ce23c93121", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s27.7», "c/3/ii/E", some 22⟩, words := "sectiion", evidence := .reading "sectiion" "Clear typographical error: 'sectiion' should be 'section'.", note := "Clear typographical error: 'sectiion' should be 'section'." }
 /-- /us/cfr/t31/s27.8: Wrong word/typo: 'issued under this party' should be 'issued under this part'. -/
 noncomputable def f_63ec546bdcab : Fault := { id := "63ec546bdcab", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s27.8», "", none⟩, words := "issued under this party may", evidence := .reading "issued under this party may" "Wrong word/typo: 'issued under this party' should be 'issued under this part'.", note := "Wrong word/typo: 'issued under this party' should be 'issued under this part'." }
-/-- /us/cfr/t31/s285.1/ii/m: Missing possessive 's' in 'Fiscal Service' request', which should read 'Fiscal Service's request'. -/
-noncomputable def f_5502a94d2063 : Fault := { id := "5502a94d2063", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s285.1», "ii/m", some 25⟩, words := "upon Fiscal Service' request", evidence := .reading "upon Fiscal Service' request" "Missing possessive 's' in 'Fiscal Service' request', which should read 'Fiscal Service's request'.", note := "Missing possessive 's' in 'Fiscal Service' request', which should read 'Fiscal Service's request'." }
+/-- /us/cfr/t31/s285.1/m: Missing possessive 's' in 'Fiscal Service' request', which should read 'Fiscal Service's request'. -/
+noncomputable def f_5502a94d2063 : Fault := { id := "5502a94d2063", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s285.1», "m", some 41⟩, words := "upon Fiscal Service' request", evidence := .reading "upon Fiscal Service' request" "Missing possessive 's' in 'Fiscal Service' request', which should read 'Fiscal Service's request'.", note := "Missing possessive 's' in 'Fiscal Service' request', which should read 'Fiscal Service's request'." }
 /-- /us/cfr/t31/s285.6/b/1: Paragraph (b)(1) is an incomplete sentence fragment missing its main clause and includes a stray 'paragraph' before '§ 285.5(b)'. -/
 noncomputable def f_0a8a922d5813 : Fault := { id := "0a8a922d5813", kind := .typo, site := ⟨UsLaw.Cfr.T31.«s285.6», "b/1", some 4⟩, words := "Unless otherwise defined in paragraph § 285.5(b) of this subpart.", evidence := .reading "Unless otherwise defined in paragraph § 285.5(b) of this subpart." "Paragraph (b)(1) is an incomplete sentence fragment missing its main clause and includes a stray 'paragraph' before '§ 285.5(b)'.", note := "Paragraph (b)(1) is an incomplete sentence fragment missing its main clause and includes a stray 'paragraph' before '§ 285.5(b)'." }
 /-- /us/cfr/t31/s29.203/c: Paragraph (c) inadvertently duplicates paragraph (b) without the parenthetical. -/

@@ -1,2285 +1,2315 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T10.S0
-import UsLaw.Usc.T10.S1
-import UsLaw.Usc.T10.S13
+import UsLaw.Usc.T10.S3
 import UsLaw.Usc.T10.S4
-import UsLaw.Usc.T10.S6
+import UsLaw.Usc.T10.S5
 import UsLaw.Usc.T10.S7
-import UsLaw.Usc.T10.S8
-import UsLaw.Usc.T15.S6
-import UsLaw.Usc.T37.S0
-import UsLaw.Usc.T38.S1
-import UsLaw.Usc.T41.S0
-import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T22.S6
+import UsLaw.Usc.T4.S0
 
 namespace UsLaw.Rules.Usc.T10.N18
 open UsLaw
 
-noncomputable def c_s1704 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1704»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1704», "", none⟩, rules := [{ kind := .duty, who := "service acquisition executive", what := "carry out Secretary concerned's acquisition workforce duties and ensure policy implementation", quote := "the service acquisition executive for each military department" }] }],
-    worded := [none] }
-
-noncomputable def c_s1705 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1705»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "a", some 0⟩, rules := [{ kind := .establishment, who := "Secretary of Defense", what := "establish Department of Defense Acquisition Workforce Development Account", quote := "The Secretary of Defense shall establish an account" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "b", some 1⟩, rules := [{ kind := .purpose, who := "Department of Defense Acquisition Workforce Development Account", what := "ensure acquisition workforce capacity to perform mission and oversee contractors", quote := "The purpose of the Account is to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "c", some 2⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "designate senior official to manage Account", quote := "designated by the Under Secretary of Defense" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "d", some 3⟩, rules := [{ kind := .effect, who := "Account", what := "consists of amounts appropriated by law", quote := "The Account shall consist of amounts appropriated" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/1/A", some 6⟩, rules := [{ kind := .right, who := "Secretary of Defense", what := "expend or transfer Account funds for acquisition personnel recruitment, training, retention", refs := [⟨UsLaw.Usc.T10.«s1705», "e/1/A", some 6⟩, ⟨UsLaw.Usc.T10.«s1705», "g/2", some 30⟩], quote := "amounts in the Account shall be available" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/1/B", some 7⟩, rules := [{ kind := .permission, who := "Office of the Secretary of Defense, military departments, and Defense Agencies", what := "use Account funds to pay personnel salaries to manage Account", quote := "Amounts in the Account also may be" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/1/C", some 8⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "use Account funds to pay public-private talent exchange program expenses", quote := "Amounts in the Account may be used to pay the expenses" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/2", some 9⟩, rules := [{ kind := .prohibition, who := "Department of Defense", what := "obligate Account funds for unauthorized purposes", refs := [⟨UsLaw.Usc.T10.«s1705», "e/1", some 5⟩, ⟨UsLaw.Usc.T10.«s1705», "e", some 4⟩], quote := "Amounts in the Account may not be" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/3", some 10⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "issue guidance for administration of Account", refs := [⟨UsLaw.Usc.T10.«s1705», "e/3/A", some 11⟩, ⟨UsLaw.Usc.T10.«s1705», "e/3/B", some 15⟩, ⟨UsLaw.Usc.T10.«s1705», "e/3/C", some 16⟩, ⟨UsLaw.Usc.T10.«s1705», "e/3/D", some 17⟩, ⟨UsLaw.Usc.T10.«s1705», "e/3/E", some 18⟩], quote := "shall issue guidance for the administration of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/3/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/3/A/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/3/A/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/3/A/iii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/3/B", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/3/C", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/3/D", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/3/E", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/4", some 19⟩, rules := [{ kind := .prohibition, who := "Department of Defense", what := "make payments from Account to contractors or contractor employees", exc := ["e/4/A", "e/4/B", "e/4/C"], quote := "Amounts in the Account shall not be" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/4/A", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/4/B", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/4/C", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/5", some 23⟩, rules := [{ kind := .prohibition, who := "Department of Defense", what := "use Account funds for base salary of certain continuing employees", quote := "Amounts in the Account may not be used to pay the base salary" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "e/6", some 24⟩, rules := [{ kind := .effect, who := "appropriated amounts in Account", what := "remain available for expenditure for fiscal year appropriated and succeeding fiscal year", amt := "2 fiscal years", quote := "remain available for expenditure for the fiscal" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "f", some 25⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "designate shortage positions and use expedited hiring authorities", refs := [⟨UsLaw.Usc.T10.«s1705», "f/1", some 26⟩, ⟨UsLaw.Usc.T10.«s1705», "f/2", some 27⟩], quote := "the Secretary of Defense may—" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "f/1", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "f/2", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "g", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "g/1", some 29⟩, rules := [{ kind := .definition, who := "acquisition workforce", what := "personnel in designated acquisition positions", quote := "Personnel in positions designated under" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "g/2", some 30⟩, rules := [{ kind := .definition, who := "acquisition workforce", what := "DoD personnel contributing significantly to acquisition and designated as temporary members", refs := [⟨UsLaw.Usc.T10.«s1705», "g/2/A/i", some 32⟩, ⟨UsLaw.Usc.T10.«s1705», "g/2/A/ii", some 33⟩, ⟨UsLaw.Usc.T10.«s1705», "g/2/B", some 34⟩], quote := "Other military personnel or civilian employees of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "g/2/A/i", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "g/2/A/ii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1705», "g/2/B", some 34⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34] }
-
-noncomputable def c_s1706 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1706»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "a", some 0⟩, rules := [{ kind := .purpose, who := "Department of Defense and military departments", what := "goal to have specified acquisition positions filled by military or full-time employees", refs := [⟨UsLaw.Usc.T10.«s1706», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s1706», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s1706», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s1706», "a/4", some 4⟩, ⟨UsLaw.Usc.T10.«s1706», "a/5", some 5⟩, ⟨UsLaw.Usc.T10.«s1706», "a/6", some 6⟩, ⟨UsLaw.Usc.T10.«s1706», "a/7", some 7⟩, ⟨UsLaw.Usc.T10.«s1706», "a/8", some 8⟩, ⟨UsLaw.Usc.T10.«s1706», "a/9", some 9⟩, ⟨UsLaw.Usc.T10.«s1706», "a/10", some 10⟩, ⟨UsLaw.Usc.T10.«s1706», "a/11", some 11⟩, ⟨UsLaw.Usc.T10.«s1706», "a/12", some 12⟩, ⟨UsLaw.Usc.T10.«s1706», "a/13", some 13⟩, ⟨UsLaw.Usc.T10.«s1706», "a/14", some 14⟩], quote := "It shall be the goal of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "a/10", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "a/11", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "a/12", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "a/13", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "a/14", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1706», "b", some 15⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "develop and implement plan of action to achieve subsection (a) goal", refs := [⟨UsLaw.Usc.T10.«s1706», "a", some 0⟩], quote := "The Secretary of Defense shall develop and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1707 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1707»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "a", some 0⟩, rules := [{ kind := .establishment, who := "Secretary of Defense", what := "establish cadre of intellectual property experts", quote := "The Secretary of Defense, acting through the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "establish leadership structure and office to manage cadre", quote := "shall establish an appropriate leadership structure and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "determine official to whom cadre members report", quote := "shall determine the appropriate official to whom" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "c", some 4⟩, rules := [{ kind := .duty, who := "cadre of experts", what := "advise, assist, and provide resources on intellectual property matters", refs := [⟨UsLaw.Usc.T10.«s1707», "c/1", some 5⟩, ⟨UsLaw.Usc.T10.«s1707», "c/2", some 6⟩, ⟨UsLaw.Usc.T10.«s1707», "c/3", some 7⟩, ⟨UsLaw.Usc.T10.«s1707», "c/4", some 8⟩, ⟨UsLaw.Usc.T10.«s1707», "c/5", some 9⟩, ⟨UsLaw.Usc.T10.«s1707», "c/6", some 10⟩], quote := "The cadre of experts shall be assigned" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "c/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "c/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "d/1", some 12⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "ensure appropriate cadre staffing and develop career path", refs := [⟨UsLaw.Usc.T10.«s1707», "b", some 1⟩, ⟨UsLaw.Usc.T10.«s1707», "d/2", some 13⟩, ⟨UsLaw.Usc.T10.«s1707», "d/3", some 14⟩, ⟨UsLaw.Usc.T10.«s1707», "d/4", some 15⟩, ⟨UsLaw.Usc.T10.«s1707», "d/6", some 17⟩], quote := "the Under Secretary shall ensure the cadre" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "d/2", some 13⟩, rules := [{ kind := .permission, who := "civilian personnel from specified DoD components", what := "assigned to serve as cadre members upon request of Director", quote := "Civilian personnel from within the Office of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "d/3", some 14⟩, rules := [{ kind := .power, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "hire intellectual property experts under highly qualified experts authority", quote := "The Under Secretary may use the authorities" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "d/4", some 15⟩, rules := [{ kind := .power, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "enter into contract with private-sector entity to support cadre", quote := "The Under Secretary may enter into a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "d/5", some 16⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "give preference to DoD civilian employees over armed forces members", quote := "the Under Secretary shall give preference to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1707», "d/6", some 17⟩, rules := [{ kind := .power, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "use Acquisition Workforce Development Account to recruit, train, retain cadre", amt := "up to 3 years salary", quote := "The Under Secretary is authorized to use" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s1721 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1721»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "designate in regulations acquisition positions and acquisition workforce career fields", quote := "The Secretary of Defense shall designate in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include specified acquisition-related areas at a minimum", refs := [⟨UsLaw.Usc.T10.«s1721», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s1721», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s1721», "b/3", some 4⟩, ⟨UsLaw.Usc.T10.«s1721», "b/4", some 5⟩, ⟨UsLaw.Usc.T10.«s1721», "b/5", some 6⟩, ⟨UsLaw.Usc.T10.«s1721», "b/6", some 7⟩, ⟨UsLaw.Usc.T10.«s1721», "b/7", some 8⟩, ⟨UsLaw.Usc.T10.«s1721», "b/8", some 9⟩, ⟨UsLaw.Usc.T10.«s1721», "b/9", some 10⟩, ⟨UsLaw.Usc.T10.«s1721», "b/10", some 11⟩, ⟨UsLaw.Usc.T10.«s1721», "b/11", some 12⟩, ⟨UsLaw.Usc.T10.«s1721», "b/12", some 13⟩, ⟨UsLaw.Usc.T10.«s1721», "b/13", some 14⟩], quote := "In designating the positions under subsection (a)" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1721», "c", some 15⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "designate acquisition-related management headquarters and support activities positions", quote := "The Secretary also shall designate as acquisition" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1722 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1722»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1722», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure career path identified and publish information", quote := "shall ensure that an appropriate career path" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "use military requirement or preference in acquisition positions", exc := ["provided in policy under b/2"], refs := [⟨UsLaw.Usc.T10.«s1722», "b/2", some 3⟩], quote := "no requirement or preference for a member" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish policy permitting acquisition positions limited to military", quote := "establish a policy permitting a particular acquisition" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722», "b/2/B", some 5⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "submit annual report on military-restricted positions to Secretary", when := "not later than December 15 each year", quote := "submit to the Secretary a report that" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722», "c", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure civilians can qualify for senior acquisition positions", quote := "ensure that civilian personnel are provided" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722», "d", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure policies select best qualified individual", quote := "provide for the selection of the best" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722», "f", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722», "f/1", some 10⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish balanced military assignment policy", quote := "establish a policy on assigning military personnel" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722», "f/2", some 11⟩, rules := [{ kind := .duty, who := "Secretaries of the military departments", what := "provide longer assignment lengths for acquisition positions", quote := "provide, as appropriate, for longer lengths" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722», "g", some 12⟩, rules := [{ kind := .duty, who := "Secretary of each military department", what := "provide opportunity for peer review of performance appraisals", quote := "provide an opportunity for review and inclusion" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722», "h", some 13⟩, rules := [{ kind := .duty, who := "Secretary of Defense or military department", what := "consider need for balanced workforce in policies", quote := "take into consideration the need to maintain" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s1722a : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1722a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require policies and guidance for military acquisition personnel", refs := [⟨UsLaw.Usc.T10.«s1722a», "b", some 1⟩], quote := "require the Secretary of each military department" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure a single-track acquisition career path", refs := [⟨UsLaw.Usc.T10.«s1722a», "a", some 0⟩], quote := "A single-track career path in the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure dual-track career path in combat arms and acquisition", refs := [⟨UsLaw.Usc.T10.«s1722a», "a", some 0⟩], quote := "A dual-track career path that attracts" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure sufficient command and senior NCO acquisition positions", refs := [⟨UsLaw.Usc.T10.«s1722a», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s1722a», "c", some 6⟩], quote := "A number of command positions and senior" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure sufficient qualified military personnel in acquisition", refs := [⟨UsLaw.Usc.T10.«s1722a», "a", some 0⟩], quote := "A number of qualified, trained members" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "c/1/A", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish reserved acquisition billets for general and flag officers", quote := "establish for each military department a sufficient" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "c/1/B", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure military departments reserve and fill minimum acquisition billets", refs := [⟨UsLaw.Usc.T10.«s1722a», "a", some 0⟩], quote := "reserve at least that minimum number" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "c/2/A", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure sufficient general and flag billets in OSD and agencies", quote := "sufficient number of billets for acquisition personnel" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "c/2/B", some 12⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure OSD and agencies reserve and fill minimum billets", refs := [⟨UsLaw.Usc.T10.«s1722a», "a", some 0⟩], quote := "reserve within the Office of the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "c/3", some 13⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure portion of billets involve command focused on contracting", refs := [⟨UsLaw.Usc.T10.«s1722a», "c/1", some 7⟩, ⟨UsLaw.Usc.T10.«s1722a», "c/2", some 10⟩], quote := "ensure that a portion of the billets" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "d", some 14⟩, rules := [{ kind := .effect, who := "military acquisition position designation", what := "deemed to meet exception under referenced section", refs := [⟨UsLaw.Usc.T10.«s1722», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s1722», "b/1", some 2⟩], quote := "deemed to meet the requirements for an" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722a», "e", some 15⟩, rules := [{ kind := .duty, who := "Secretary of each military department", what := "submit annual report on acquisition objectives to Under Secretary", when := "not later than January 1 each year", quote := "submit to the Under Secretary of Defense" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1722b : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1722b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1722b», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish policies and guidance for civilian acquisition personnel", refs := [⟨UsLaw.Usc.T10.«s1722b», "b", some 1⟩], quote := "establish policies and issue guidance to ensure" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722b», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722b», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure civilian career path attracting highest quality personnel", refs := [⟨UsLaw.Usc.T10.«s1722b», "a", some 0⟩], quote := "A career path in the acquisition field" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722b», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure workforce development strategy increasing key experiences", refs := [⟨UsLaw.Usc.T10.«s1722b», "a", some 0⟩], quote := "A deliberate workforce development strategy that increases" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722b», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure sufficient promotion opportunities in acquisition", refs := [⟨UsLaw.Usc.T10.«s1722b», "a", some 0⟩], quote := "Sufficient opportunities for promotion and advancement" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722b», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure sufficient qualified civilian members in acquisition", refs := [⟨UsLaw.Usc.T10.«s1722b», "a", some 0⟩], quote := "A sufficient number of qualified, trained members" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722b», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure workforce development strategy ensures diversity", refs := [⟨UsLaw.Usc.T10.«s1722b», "a", some 0⟩], quote := "A deliberate workforce development strategy that ensures" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1722b», "c", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure multidisciplinary key work experiences developed for career fields", refs := [⟨UsLaw.Usc.T10.«s1722b», "b/2", some 3⟩], quote := "ensure that key work experiences, in the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1723 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1723»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1723», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1723», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish education, training, and experience requirements for acquisition positions", quote := "establish education, training, and experience requirements" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1723», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "state qualification requirements by categories of positions", exc := ["for critical acquisition positions"], refs := [⟨UsLaw.Usc.T10.«s1731», "", none⟩], quote := "may state the requirements by categories of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1723», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish continuing education and periodic renewal requirements", quote := "establish requirements for continuing education and periodic" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1723», "b", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish career path course and training requirements", refs := [⟨UsLaw.Usc.T10.«s1723», "b/1", some 5⟩, ⟨UsLaw.Usc.T10.«s1723», "b/2", some 6⟩], quote := "establish requirements for the completion of course" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1723», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "direct workforce to maintain currency of acquisition knowledge", refs := [⟨UsLaw.Usc.T10.«s1723», "b", some 4⟩], quote := "direct individuals in the acquisition workforce to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1723», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "develop key work experiences including user interaction program", refs := [⟨UsLaw.Usc.T10.«s1723», "b", some 4⟩], quote := "develop key work experiences, including the creation" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1723», "c", some 7⟩, rules := [{ kind := .effect, who := "academic training time credit", what := "at most one year counts toward acquisition experience requirement", amt := "1 year", scope := "chapter requirements", quote := "Not more than one year of a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1724 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1724»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require contracting officers to meet qualifications", exc := ["c, d"], refs := [⟨UsLaw.Usc.T41.«s134», "", none⟩, ⟨UsLaw.Usc.T10.«s1724», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s1724», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s1724», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s1724», "a/4", some 4⟩, ⟨UsLaw.Usc.T10.«s1724», "c", some 8⟩, ⟨UsLaw.Usc.T10.«s1724», "d", some 13⟩], quote := "require that, in order to qualify" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting officer candidate", what := "complete all required contracting courses for grade", scope := "above simplified acquisition threshold", refs := [⟨UsLaw.Usc.T10.«s1724», "a", some 0⟩], quote := "have completed all contracting courses required" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contracting officer candidate", what := "have at least two years experience in contracting position", amt := "2 years", scope := "above simplified acquisition threshold", refs := [⟨UsLaw.Usc.T10.«s1724», "a", some 0⟩], quote := "have at least two years of experience" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "a/3", some 3⟩, rules := [{ kind := .duty, who := "contracting officer candidate", what := "have received baccalaureate degree from accredited institution", scope := "above simplified acquisition threshold", refs := [⟨UsLaw.Usc.T10.«s1724», "a", some 0⟩], quote := "have received a baccalaureate degree from" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "a/4", some 4⟩, rules := [{ kind := .duty, who := "contracting officer candidate", what := "meet additional requirements established by Secretary", scope := "above simplified acquisition threshold", refs := [⟨UsLaw.Usc.T10.«s1724», "a", some 0⟩], quote := "meet such additional requirements, based on" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require baccalaureate degree for GS-1102 positions without other requirements", refs := [⟨UsLaw.Usc.T10.«s1724», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s1724», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s1724», "a/2", some 2⟩], quote := "meet the requirement set forth in paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "b/2", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require baccalaureate degree for similar military positions without other requirements", refs := [⟨UsLaw.Usc.T10.«s1724», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s1724», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s1724», "a/2", some 2⟩], quote := "meet the requirement set forth in paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "c/1", some 9⟩, rules := [{ kind := .exemption, who := "employee or service member", what := "exempt from contracting officer qualifications if serving before October 2000", when := "on or before September 30, 2000", refs := [⟨UsLaw.Usc.T10.«s1724», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s1724», "b", some 5⟩], quote := "served as a contracting officer with authority" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "c/2", some 10⟩, rules := [{ kind := .exemption, who := "GS-1102 employee or service member", what := "exempt from contracting qualifications if serving before October 2000", when := "on or before September 30, 2000", refs := [⟨UsLaw.Usc.T10.«s1724», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s1724», "b", some 5⟩], quote := "served, on or before September 30, 2000," }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "c/3", some 11⟩, rules := [{ kind := .exemption, who := "contingency contracting force member", what := "exempt from contracting officer qualifications", refs := [⟨UsLaw.Usc.T10.«s1724», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s1724», "b", some 5⟩], quote := "is in the contingency contracting force" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "c/4", some 12⟩, rules := [{ kind := .exemption, who := "developmental program appointee", what := "exempt from contracting officer qualifications", refs := [⟨UsLaw.Usc.T10.«s1724», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s1724», "b", some 5⟩, ⟨UsLaw.Usc.T10.«s1724», "e/1/B", some 17⟩], quote := "is described in subsection (e)(1)(B)" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "d", some 13⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "waive qualification requirements upon documented determination of potential", refs := [⟨UsLaw.Usc.T10.«s1724», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s1724», "b", some 5⟩], quote := "may waive any or all of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "e", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "e/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "e/1/A", some 16⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "establish developmental career programs for degree requirement", refs := [⟨UsLaw.Usc.T10.«s1724», "a/3", some 3⟩], quote := "establish or continue one or more programs" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "e/1/B", some 17⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "appoint individuals to developmental positions", refs := [⟨UsLaw.Usc.T10.«s1724», "e/1/A", some 16⟩], quote := "appoint individuals to developmental positions in those" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "e/1/C", some 18⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "separate appointee failing degree requirement after three-year probation", when := "after a three-year probationary period", refs := [⟨UsLaw.Usc.T10.«s1724», "a/3", some 3⟩], quote := "separate from the civil service after a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "e/2", some 19⟩, rules := [{ kind := .duty, who := "developmental program candidate", what := "have baccalaureate degree with minimum 3.0 GPA to qualify", amt := "3.0 GPA", refs := [⟨UsLaw.Usc.T10.«s1724», "e/1/B", some 17⟩], quote := "awarded a baccalaureate degree, with a grade" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1724», "f", some 20⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish qualification requirements for contingency contracting force", quote := "establish qualification requirements for the contingency contracting" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s1725 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1725»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "establish Senior Military Acquisition Advisor positions", quote := "may establish in the acquisition workforce a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "a/2", some 2⟩, rules := [{ kind := .duty, who := "President", what := "appoint Senior Military Acquisition Advisor with Senate consent", quote := "appointed by the President, by and with" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "a/3/A", some 4⟩, rules := [{ kind := .duty, who := "Senior Military Acquisition Advisor", what := "serve as advisor to service acquisition executive", quote := "shall serve as an advisor to, and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "a/3/B", some 5⟩, rules := [{ kind := .duty, who := "Senior Military Acquisition Advisor", what := "serve as adjunct professor at Defense Acquisition University", quote := "shall be assigned as an adjunct professor" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "b", some 6⟩, rules := [{ kind := .permission, who := "Senior Military Acquisition Advisor", what := "continue on active duty without mandatory retirement date but ineligible for promotion", quote := "may continue on active duty while serving" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "c", some 7⟩, rules := [{ kind := .power, who := "President", what := "retire eligible Senior Military Acquisition Advisor as brigadier general or rear admiral", cond := ["c/1", "c/2"], refs := [⟨UsLaw.Usc.T10.«s1725», "c/1", some 8⟩, ⟨UsLaw.Usc.T10.«s1725», "c/2", some 9⟩], quote := "retired in the grade of brigadier general" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "c/1", some 8⟩, rules := [{ kind := .other, who := "Senior Military Acquisition Advisor", what := "served in position not less than three years", amt := "3 years", refs := [⟨UsLaw.Usc.T10.«s1725», "c", some 7⟩], quote := "served as a Senior Military Acquisition Advisor" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "c/2", some 9⟩, rules := [{ kind := .other, who := "Senior Military Acquisition Advisor", what := "service in position has been distinguished", refs := [⟨UsLaw.Usc.T10.«s1725», "c", some 7⟩], quote := "service as a Senior Military Acquisition Advisor" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "d", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "d/1", some 11⟩, rules := [{ kind := .procedure, who := "selection for recommendation", what := "made competitively based on acquisition experience and expertise", quote := "Selection of an officer for recommendation for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "d/2", some 12⟩, rules := [{ kind := .duty, who := "recommending official", what := "select colonels or captains with 12 acquisition and 30 commissioned years", amt := "12 years; 30 years", quote := "Officers shall be selected for recommendation for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "d/3", some 13⟩, rules := [{ kind := .duty, who := "appointment", what := "appointment term limited to not longer than five years", amt := "5 years", quote := "term of not longer than five years" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "e", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "e/1", some 15⟩, rules := [{ kind := .prohibition, who := "armed forces", what := "exceed 15 total Senior Military Acquisition Advisors", amt := "15 advisors", refs := [⟨UsLaw.Usc.T10.«s1725», "e/1/A", some 16⟩, ⟨UsLaw.Usc.T10.«s1725», "e/1/B", some 17⟩, ⟨UsLaw.Usc.T10.«s1725», "e/1/C", some 18⟩], quote := "not be more than 15 Senior" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "e/1/A", some 16⟩, rules := [{ kind := .prohibition, who := "Army", what := "exceed five Senior Military Acquisition Advisors", amt := "5 advisors", refs := [⟨UsLaw.Usc.T10.«s1725», "e/1", some 15⟩], quote := "not more than five may be officers" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "e/1/B", some 17⟩, rules := [{ kind := .prohibition, who := "Navy and Marine Corps", what := "exceed five Senior Military Acquisition Advisors", amt := "5 advisors", refs := [⟨UsLaw.Usc.T10.«s1725», "e/1", some 15⟩], quote := "not more than five may be officers" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "e/1/C", some 18⟩, rules := [{ kind := .prohibition, who := "Air Force and Space Force", what := "exceed five Senior Military Acquisition Advisors", amt := "5 advisors", refs := [⟨UsLaw.Usc.T10.«s1725», "e/1", some 15⟩], quote := "not more than five may be officers" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "e/2", some 19⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "approve number of advisors identified by service acquisition executives", refs := [⟨UsLaw.Usc.T10.«s1725», "e/1", some 15⟩], quote := "identified by the service acquisition executive of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1725», "f", some 20⟩, rules := [{ kind := .duty, who := "Senior Military Acquisition Advisor", what := "provide strategic, technical, and programmatic advice as primary duty", quote := "primary duty providing strategic, technical, and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s1731 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1731»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "designate critical acquisition positions in Department of Defense", refs := [⟨UsLaw.Usc.T10.«s1731», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T10.«s1731», "a/1/B", some 5⟩, ⟨UsLaw.Usc.T10.«s1731», "a/1/C", some 10⟩], quote := "designate the acquisition positions in the Department" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "a/1/A/i", some 3⟩, rules := [{ kind := .definition, who := "critical acquisition position", what := "acquisition position filled by Senior Executive Service or senior NSPS employee", refs := [⟨UsLaw.Usc.T10.«s1731», "a/1", some 1⟩], quote := "required to be filled by an employee" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "a/1/A/ii", some 4⟩, rules := [{ kind := .definition, who := "critical acquisition position", what := "acquisition position filled by O-5 or higher commissioned officer", refs := [⟨UsLaw.Usc.T10.«s1731», "a/1", some 1⟩], quote := "required to be filled by a commissioned" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "a/1/B", some 5⟩, rules := [{ kind := .definition, who := "critical acquisition position", what := "includes specified program executive, manager, and support positions", refs := [⟨UsLaw.Usc.T10.«s1731», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s1731», "a/1/B/i", some 6⟩, ⟨UsLaw.Usc.T10.«s1731», "a/1/B/ii", some 7⟩, ⟨UsLaw.Usc.T10.«s1731», "a/1/B/iii", some 8⟩, ⟨UsLaw.Usc.T10.«s1731», "a/1/B/iv", some 9⟩], quote := "Other selected acquisition positions not covered by" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "a/1/B/i", some 6⟩, rules := [{ kind := .definition, who := "critical acquisition position", what := "portfolio acquisition executive", refs := [⟨UsLaw.Usc.T10.«s1731», "a/1/B", some 5⟩], quote := "Portfolio acquisition executive" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "a/1/B/ii", some 7⟩, rules := [{ kind := .definition, who := "critical acquisition position", what := "program manager of major or significant nonmajor defense acquisition program", refs := [⟨UsLaw.Usc.T10.«s1731», "a/1/B", some 5⟩, ⟨UsLaw.Usc.T10.«s4201», "", none⟩, ⟨UsLaw.Usc.T10.«s4202», "", none⟩], quote := "Program manager of a major defense acquisition" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "a/1/B/iii", some 8⟩, rules := [{ kind := .definition, who := "critical acquisition position", what := "deputy program manager of a major defense acquisition program", refs := [⟨UsLaw.Usc.T10.«s1731», "a/1/B", some 5⟩], quote := "Deputy program manager of a major defense" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "a/1/B/iv", some 9⟩, rules := [{ kind := .definition, who := "critical acquisition position", what := "product support manager", refs := [⟨UsLaw.Usc.T10.«s1731», "a/1/B", some 5⟩], quote := "Product support manager" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "a/1/C", some 10⟩, rules := [{ kind := .definition, who := "critical acquisition position", what := "acquisition position of significant responsibility with supervisory or management duties", refs := [⟨UsLaw.Usc.T10.«s1731», "a/1", some 1⟩], quote := "Any other acquisition position of significant" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "a/2", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "periodically publish list of designated critical acquisition positions", refs := [⟨UsLaw.Usc.T10.«s1731», "a/1", some 1⟩], quote := "periodically publish a list of the positions" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "b", some 12⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure acquisition officers expected promotion rate equals line officer rate", quote := "ensure that the qualifications of commissioned officers" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "c", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "c/1", some 14⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "require civilians in critical acquisition positions to sign mobility statements", quote := "authorized to require civilians in critical acquisition" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1731», "c/2", some 15⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "identify categories required to sign mobility statements and publish information", refs := [⟨UsLaw.Usc.T10.«s1731», "c/1", some 14⟩], quote := "identify which categories of civilians in critical" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1732 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1732»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "a", some 0⟩, rules := [{ kind := .definition, who := "portfolio acquisition executive", what := "senior acquisition official designated to lead portfolio of capabilities", quote := "senior acquisition official designated by" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "b/1", some 2⟩, rules := [{ kind := .duty, who := "program manager", what := "report directly to portfolio acquisition executive for such program", exc := ["otherwise directed by acquisition executive"], refs := [⟨UsLaw.Usc.T10.«s1732», "b/2", some 3⟩], quote := "report directly to the portfolio acquisition" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "b/2", some 3⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "report directly to component acquisition executive or service acquisition executive", quote := "report directly to the component acquisition" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "b/3", some 4⟩, rules := [{ kind := .duty, who := "component acquisition executive or service acquisition executive", what := "oversee designation, performance, and resource allocation for portfolio executives", quote := "shall oversee the designation of, performance" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "c/1", some 6⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "ensure activities align with and support defense acquisition system objectives", quote := "ensure that activities carried out under" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "c/2/A", some 8⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "carry out acquisition executive powers regarding assigned workforce members", quote := "carry out all powers, functions, and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "c/2/B", some 9⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "ensure implementation of Secretary of Defense policies in portfolio", quote := "ensure that the policies of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "c/3", some 10⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "coordinate with service chief evaluating, modifying, implementing requirements determinations", quote := "coordinate with the relevant service chief" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "c/4", some 11⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "liaise and collaborate directly with operational users of programs", quote := "liaise and collaborate directly with operational" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "c/5", some 12⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "provide timely program trade-off information to designated officials", quote := "provide timely information to the relevant" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "c/6", some 13⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "employ iterative development cycles with authority to modify/terminate capabilities", quote := "employ iterative development cycles with the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "c/6/A", some 14⟩, rules := [{ kind := .power, who := "portfolio acquisition executive", what := "modify, discontinue, or terminate development of capabilities", cond := ["capabilities no longer align with capability requirement"], refs := [⟨UsLaw.Usc.T10.«s1732», "c/6", some 13⟩], quote := "modify, discontinue, or terminate" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "c/6/B", some 15⟩, rules := [{ kind := .power, who := "portfolio acquisition executive", what := "modify, discontinue, or terminate development of capabilities", cond := ["capabilities experience significant cost growth, deficiencies, or delays"], refs := [⟨UsLaw.Usc.T10.«s1732», "c/6", some 13⟩], quote := "experiencing significant cost growth, technical" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "c/7", some 16⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "collaborate with DoD mission engineering functions on cross-service activities", quote := "collaborate with mission engineering functions of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "c/8", some 17⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "ensure effective market research and prioritize prototype transactions and commercial procurement", refs := [⟨UsLaw.Usc.T10.«s4022», "", none⟩], quote := "ensure effective market research and, to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "c/8/A", some 18⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "prioritize use of transactions for prototype projects under section 4022", refs := [⟨UsLaw.Usc.T10.«s4022», "", none⟩], quote := "use of transactions for prototype" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "c/8/B", some 19⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "prioritize procurement of commercial products and services under chapter 247", refs := [⟨UsLaw.Usc.T10.«s247», "", none⟩], quote := "procurement of commercial products and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "d", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "d/1", some 21⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "ensure portfolio acquisition executive assigned dedicated personnel and resources", quote := "ensure that each such portfolio" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "d/2", some 22⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "have authority and control of personnel without matrixed/dual arrangements", exc := ["specifically authorized by Secretary in writing"], quote := "shall not be provided through matrixed" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "d/3", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "d/3/A", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "d/3/B", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "d/3/C", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "d/3/D", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "d/3/E", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "d/3/F", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "d/3/G", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1732», "d/3/H", some 31⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s1733 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1733»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "a", some 0⟩, rules := [{ kind := .definition, who := "product support manager", what := "individual responsible for managing product support required for covered system", quote := "individual responsible for managing product support" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "designate coequal product support manager for each covered system", quote := "designate a product support manager for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "c", some 2⟩, rules := [{ kind := .duty, who := "product support manager", what := "seek defense acquisition objectives and measure quantifiable outcome-based product support", quote := "shall seek to achieve the objectives" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "d/1", some 4⟩, rules := [{ kind := .duty, who := "product support manager", what := "develop and execute required product support strategy", quote := "Developing and executing the product support" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "d/2", some 5⟩, rules := [{ kind := .duty, who := "product support manager", what := "provide product support expertise to program manager and portfolio executive", quote := "Providing product support and subject matter" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "d/3", some 6⟩, rules := [{ kind := .duty, who := "product support manager", what := "collaborate with systems engineers on sustainment plan and cost analysis", quote := "" },
-        { kind := .duty, who := "product support manager", what := "adopt predictive analytics and simulation tools to reduce costs", quote := "Adopting predictive analytics and simulation and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "d/3/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "d/3/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "d/4", some 10⟩, rules := [{ kind := .duty, who := "product support manager", what := "conduct product support business case analyses to assess alternatives", when := "not later than Milestone B approval", quote := "Conducting product support business case analyses" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "d/4/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "d/4/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "d/5", some 13⟩, rules := [{ kind := .duty, who := "product support manager", what := "review and recommend resource allocations across support integrators and providers", quote := "Reviewing and recommending resource allocations across" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "d/6", some 14⟩, rules := [{ kind := .duty, who := "product support manager", what := "coordinate product support arrangements across entities to execute strategy", quote := "Coordinating product support arrangements between product" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "d/7", some 15⟩, rules := [{ kind := .duty, who := "product support manager", what := "seek to resolve issues relating to supply and shortages", quote := "Seeking to resolve issues relating to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "d/8", some 16⟩, rules := [{ kind := .duty, who := "product support manager", what := "manage qualification, certification, and testing coordination of alternative supply sources", quote := "Managing the end-to-end coordination process" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "d/9", some 17⟩, rules := [{ kind := .duty, who := "product support manager", what := "ensure evaluation and selection of suited product support entities", quote := "Ensuring the evaluation and selection of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "e", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "e/1", some 19⟩, rules := [{ kind := .definition, who := "best value", what := "meaning given in cited reference", quote := "“best value” has the meaning" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1733», "e/2", some 20⟩, rules := [{ kind := .definition, who := "covered system", what := "meaning given in cited reference", quote := "“covered system”, “critical readiness items of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s1734 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1734»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of military department", what := "assign person in critical acquisition position for not fewer three years", exc := ["under subsection (b) or paragraph (3)", "subsection (d)"], refs := [⟨UsLaw.Usc.T10.«s1734», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s1734», "b", some 4⟩, ⟨UsLaw.Usc.T10.«s1734», "d", some 13⟩], quote := "assigned to the position for not" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary concerned", what := "assign person to critical position without three-year service agreement", exc := ["waived under subsection (b)"], refs := [⟨UsLaw.Usc.T10.«s1734», "b", some 4⟩], quote := "person may not be assigned to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "deputy program manager", what := "three-year assignment period waived if assigned critical position upon completion", refs := [⟨UsLaw.Usc.T10.«s1734», "a/1", some 1⟩], quote := "assignment period requirement of the first" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe regulations requiring assignment period for program managers", refs := [⟨UsLaw.Usc.T10.«s1734», "b/1/A", some 6⟩, ⟨UsLaw.Usc.T10.«s1734», "b/1/B", some 7⟩, ⟨UsLaw.Usc.T10.«s1734», "d", some 13⟩], quote := "shall prescribe in regulations— Except as" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "b/1/A", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require program manager assignment until completion of closest major milestone", refs := [⟨UsLaw.Usc.T10.«s1734», "b/3", some 9⟩], quote := "requirement that a program manager and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "b/1/B", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require replacement program manager arrive before reassigned manager leaves", quote := "requirement that, to the maximum extent" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "b/2", some 8⟩, rules := [{ kind := .prohibition, who := "Secretary concerned", what := "assign program manager without agreement to remain until major milestone", exc := ["waived under subsection (d)"], refs := [⟨UsLaw.Usc.T10.«s1734», "d", some 13⟩], quote := "person may not be assigned to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "b/3", some 9⟩, rules := [{ kind := .exemption, who := "deputy program manager", what := "milestone assignment requirement waived if assigned critical position upon completion", refs := [⟨UsLaw.Usc.T10.«s1734», "b/1/A", some 6⟩], quote := "assignment period requirement under subparagraph (A)" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "c/1", some 11⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "issue regulations defining major milestones for assignment period purposes", refs := [⟨UsLaw.Usc.T10.«s1734», "b", some 4⟩], quote := "issue regulations defining what constitutes major" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "c/2", some 12⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require major milestones be definable events matching baseline descriptions", quote := "regulations shall require that major milestones" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "d", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "d/1", some 14⟩, rules := [{ kind := .power, who := "Secretary concerned", what := "waive reassignment prohibition and agreement service obligation in exceptional circumstances", refs := [⟨UsLaw.Usc.T10.«s1734», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s1734», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s1734», "b/1", some 5⟩, ⟨UsLaw.Usc.T10.«s1734», "b/2", some 8⟩], quote := "may waive the prohibition on reassignment" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "d/2", some 15⟩, rules := [{ kind := .duty, who := "service acquisition executive", what := "set forth in writing rationale for granting waiver", refs := [⟨UsLaw.Usc.T10.«s1734», "d/1", some 14⟩], quote := "set forth in a written document" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "e", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "e/1", some 17⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "establish policy encouraging rotation after five years or program milestone", quote := "establish a policy encouraging the rotation" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "e/2", some 18⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish case-by-case review procedure for critical position assignments", when := "not later than five years after assignment", quote := "establish a procedure under which the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "f", some 19⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe regulations for centralized lists regardless of applicant location", quote := "prescribe regulations providing for the use" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "g", some 20⟩, rules := [{ kind := .establishment, who := "Secretary of Defense", what := "test program assigning acquisition personnel across departments and agencies", when := "not less than three years", amt := "at least 5 percent", quote := "establish, for purposes of broadening the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1734», "h", some 21⟩, rules := [{ kind := .duty, who := "Secretary of military department", what := "assign military department acquisition personnel to critical acquisition positions", quote := "responsible for making assignments of civilian" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s1735 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1735»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include minimum statutory requirements when establishing critical position qualifications", refs := [⟨UsLaw.Usc.T10.«s1735», "b", some 1⟩, ⟨UsLaw.Usc.T10.«s1735», "c", some 9⟩, ⟨UsLaw.Usc.T10.«s1735», "d", some 16⟩, ⟨UsLaw.Usc.T10.«s1735», "e", some 20⟩], quote := "include the requirements set forth in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "b/1", some 2⟩, rules := [{ kind := .duty, who := "program manager", what := "complete management course or comparable accredited program before assignment", quote := "must have completed the program management" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "b/2", some 3⟩, rules := [{ kind := .duty, who := "program manager", what := "execute written agreement required in section 1734(b)(2) before assignment", refs := [⟨UsLaw.Usc.T10.«s1734», "b/2", some 8⟩], quote := "must have executed a written agreement" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "b/3/A", some 5⟩, rules := [{ kind := .duty, who := "program manager", what := "have eight years acquisition experience including two years systems program", quote := "must have at least eight years" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "b/3/B", some 6⟩, rules := [{ kind := .duty, who := "program manager", what := "have at least six years acquisition experience before assignment", quote := "must have at least six years of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "b/3/C", some 7⟩, rules := [{ kind := .duty, who := "deputy program manager", what := "have six years acquisition experience including two years systems program", quote := "must have at least six years" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "b/3/D", some 8⟩, rules := [{ kind := .duty, who := "deputy program manager", what := "have at least four years acquisition experience before assignment", quote := "must have at least four years" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "c/1", some 10⟩, rules := [{ kind := .duty, who := "product support manager", what := "complete prescribed life-cycle logistics certification and training requirements", quote := "shall have completed all life-cycle logistics" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "c/2", some 11⟩, rules := [{ kind := .duty, who := "product support manager", what := "execute required written agreement before being assigned", quote := "shall have executed a written agreement" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "c/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "c/3/A", some 13⟩, rules := [{ kind := .duty, who := "product support manager", what := "have eight years logistics experience including two in systems office", quote := "shall have at least eight years" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "c/3/B", some 14⟩, rules := [{ kind := .duty, who := "product support manager", what := "have at least six years of experience in life-cycle logistics", quote := "shall have at least six years" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "c/3/C", some 15⟩, rules := [{ kind := .effect, who := "product support manager", what := "designated as key leadership position for covered system", quote := "designated as a key leadership position" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "d", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "d/1", some 17⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "complete specified program management course before assignment", quote := "must have completed the program management" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "d/2", some 18⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "have 10 years acquisition experience including four in critical position", quote := "must have at least 10 years" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "d/3", some 19⟩, rules := [{ kind := .duty, who := "portfolio acquisition executive", what := "have held position as program manager or deputy program manager", quote := "must have held a position as" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "e", some 20⟩, rules := [{ kind := .duty, who := "general or flag officer", what := "have 10 years acquisition experience including four in critical position", quote := "must have at least 10 years" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1735», "f", some 21⟩, rules := [{ kind := .duty, who := "senior contracting official", what := "have at least four years experience in contracting before assignment", quote := "must have at least four years" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s1737 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1737»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1737», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1737», "a/1", some 1⟩, rules := [{ kind := .definition, who := "program manager", what := "member of acquisition workforce responsible for managing defense acquisition program", quote := "member of the acquisition workforce responsible" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1737», "a/2", some 2⟩, rules := [{ kind := .definition, who := "deputy program manager", what := "person who has authority to act on behalf of program manager", quote := "person who has authority to act" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1737», "a/3", some 3⟩, rules := [{ kind := .definition, who := "significant nonmajor defense acquisition program", what := "nonmajor acquisition program estimated to require expenditures exceeding threshold", quote := "Department of Defense acquisition program that" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1737», "a/4", some 4⟩, rules := [{ kind := .definition, who := "portfolio acquisition executive", what := "individual described in cited reference", quote := "individual described in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1737», "a/5", some 5⟩, rules := [{ kind := .definition, who := "senior contracting official", what := "director or principal deputy serving in designated defense contracting activities", quote := "director of contracting, or a principal" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1737», "b", some 6⟩, rules := [{ kind := .prohibition, who := "member of acquisition workforce", what := "carry out duties without meeting qualifications for over six months", exc := ["waiver granted under subsection (c)"], refs := [⟨UsLaw.Usc.T10.«s1737», "c", some 7⟩], quote := "may not carry out the duties" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1737», "c", some 7⟩, rules := [{ kind := .power, who := "Secretary concerned", what := "waive critical acquisition position requirements on case-by-case basis", refs := [⟨UsLaw.Usc.T10.«s1737», "b", some 6⟩], quote := "may waive, on a case-by-case" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1741 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1741»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1741», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "establish policies and procedures for authorized education and training programs", quote := "establish policies and procedures for the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1741», "b", some 1⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "recommend annually funding levels requested for education and training programs", quote := "recommend to the Secretary of Defense" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1741», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of military department", what := "establish and implement authorized education and training programs uniformly", quote := "establish and implement the education and" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1742 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1742»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1742», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1742», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "conduct intern program for DOD acquisition positions", quote := "The Secretary of Defense shall conduct" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1742», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "conduct cooperative education credit program for acquisition positions", quote := "The Secretary of Defense shall conduct" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1742», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "conduct scholarship program for DOD acquisition positions", quote := "The Secretary of Defense shall conduct" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1742», "b", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "sign written agreement setting terms of scholarship", refs := [⟨UsLaw.Usc.T10.«s2005», "", none⟩], quote := "Each recipient of a scholarship under" },
-        { kind := .duty, who := "Secretary of Defense", what := "prescribe form and terms comparable to section 2005", refs := [⟨UsLaw.Usc.T10.«s2005», "", none⟩], quote := "The agreement shall be in a" },
-        { kind := .effect, who := "recipient", what := "obligation to reimburse constitutes debt owing United States", quote := "The obligation to reimburse the United" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1743 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1743»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President of the Defense Acquisition University", what := "establish iterative writing process award program", amt := "<= $5,000", quote := "establish two programs to provide awards" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "a/2", some 2⟩, rules := [{ kind := .duty, who := "President of the Defense Acquisition University", what := "establish flexibility and authority award program", amt := "<= $5,000", quote := "establish two programs to provide awards" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "b/1", some 4⟩, rules := [{ kind := .permission, who := "President of the Defense Acquisition University", what := "make up to five writing awards and one flexibility award", when := "each year", amt := "<= 5 writing awards, <= 1 flexibility award", refs := [⟨UsLaw.Usc.T10.«s1743», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s1743», "a/2", some 2⟩], quote := "may make not more than five" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "member of the acquisition workforce", what := "receive more than one award per year", when := "each year", amt := "1 award", quote := "may receive one award each year" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "c/1", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "submit first-hand account demonstrating specified requirements", refs := [⟨UsLaw.Usc.T10.«s1743», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s1743», "c/1/A", some 8⟩, ⟨UsLaw.Usc.T10.«s1743», "c/1/B", some 9⟩], quote := "shall submit to the President of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "c/1/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "c/1/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "c/1/B/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "c/1/B/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "c/1/B/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "c/2", some 13⟩, rules := [{ kind := .duty, who := "President of the Defense Acquisition University", what := "establish and maintain public website repository for submissions", refs := [⟨UsLaw.Usc.T10.«s1743», "c/1", some 7⟩], quote := "shall establish and maintain a website" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "d", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "submit documentation of program management approaches emphasizing innovation", refs := [⟨UsLaw.Usc.T10.«s1743», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s1743», "d/1", some 15⟩, ⟨UsLaw.Usc.T10.«s1743», "d/2", some 16⟩, ⟨UsLaw.Usc.T10.«s1743», "d/3", some 17⟩, ⟨UsLaw.Usc.T10.«s1743», "d/4", some 18⟩, ⟨UsLaw.Usc.T10.«s1743», "d/5", some 19⟩, ⟨UsLaw.Usc.T10.«s1743», "d/6", some 20⟩, ⟨UsLaw.Usc.T10.«s1743», "d/7", some 21⟩], quote := "shall submit to the President of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "d/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "d/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "d/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "d/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "d/5", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "d/6", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "d/7", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1743», "e", some 22⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "use Defense Acquisition Workforce Development Account funds", quote := "The Secretary of Defense shall use" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s1745 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1745»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1745», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1745», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "provide tuition reimbursement and training for acquisition personnel", quote := "The Secretary of Defense shall provide" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1745», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "provide reimbursement and training under section 4107", refs := [⟨UsLaw.Usc.T5.«s4107», "b", some 7⟩], quote := "the reimbursement and training shall be" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1745», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "member of the armed forces", what := "section 2007a3 limitation does not apply to tuition reimbursement", refs := [⟨UsLaw.Usc.T10.«s1745», "a", some 0⟩], quote := "the limitation in [ref] shall not" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1745», "b", some 4⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "repay employee student loan under section 5379", refs := [⟨UsLaw.Usc.T5.«s5379», "", none⟩], quote := "The Secretary of Defense may repay" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1746 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1746»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish and maintain defense acquisition university structure", refs := [⟨UsLaw.Usc.T10.«s1746», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s1746», "a/2", some 2⟩], quote := "The Secretary of Defense, acting through" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "b/1", some 4⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "employ necessary civilian faculty in university structure", quote := "The Secretary of Defense may employ" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure university structure includes relevant expert lecturers", quote := "The Secretary of Defense shall ensure" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "b/3", some 6⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe compensation of persons employed under subsection", refs := [⟨UsLaw.Usc.T10.«s1746», "b", some 3⟩], quote := "The compensation of persons employed under" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "b/4", some 7⟩, rules := [{ kind := .definition, who := "defense acquisition university", what := "includes the Defense Systems Management College", scope := "b", quote := "the term “defense acquisition university” includes" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "c", some 8⟩, rules := [{ kind := .duty, who := "President of the Defense Acquisition University", what := "work with DOD schools and extramural institutions on curriculum", quote := "The President of the Defense Acquisition" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "d/1", some 10⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "enter research contract, agreement, or grant through university", refs := [⟨UsLaw.Usc.T10.«s4001», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s4001», "b/1", some 6⟩], quote := "the Secretary may enter into such" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "d/2", some 11⟩, rules := [{ kind := .effect, who := "Defense Acquisition University", what := "considered Government-operated Federal laboratory under Stevenson-Wydler Act", refs := [⟨UsLaw.Usc.T15.«s3710a», "", none⟩], quote := "shall be considered a Government-operated Federal" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "e", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "e/1", some 13⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "appoint the President of the Defense Acquisition University", quote := "The Under Secretary of Defense for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "e/2", some 14⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "prioritize candidates demonstrating leadership, private sector, and qualifying factors", refs := [⟨UsLaw.Usc.T10.«s1746», "e/1", some 13⟩, ⟨UsLaw.Usc.T10.«s1746», "e/2/A", some 15⟩, ⟨UsLaw.Usc.T10.«s1746», "e/2/B", some 16⟩, ⟨UsLaw.Usc.T10.«s1746», "e/2/C", some 17⟩], quote := "shall, in consultation with the Under" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "e/2/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "e/2/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "e/2/C", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746», "e/3", some 18⟩, rules := [{ kind := .effect, who := "President of the Defense Acquisition University", what := "tenure is maximum five years", exc := ["Under Secretary extends for up to additional five years"], amt := "<= 5 years", quote := "The tenure of the President of" },
-        { kind := .effect, who := "President of the Defense Acquisition University", what := "serving on January 1, 2025 serves maximum three years", cond := ["serving on January 1, 2025"], amt := "3 years", quote := "The preceding sentence does not apply" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s1746a : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1746a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish program within Defense Acquisition University", refs := [⟨UsLaw.Usc.T10.«s1746a», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s1746a», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s1746a», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s1746a», "a/4", some 4⟩, ⟨UsLaw.Usc.T10.«s1746a», "a/5", some 5⟩, ⟨UsLaw.Usc.T10.«s1746a», "a/6", some 6⟩], quote := "The Secretary of Defense, acting through" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "a/6/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "a/6/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "a/6/C", some 9⟩, rules := [{ kind := .duty, who := "faculty member", what := "serve detail to operational acquisition position or extramural institution", amt := ">= 6 months per 5-year period", quote := "each member of the faculty of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "b", some 10⟩, rules := [{ kind := .duty, who := "President of the Defense Acquisition University", what := "designate senior official to execute activities", when := "<= 180 days after enactment", quote := "shall designate a senior official to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "c", some 11⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "direct DOD elements to provide program support", quote := "The Secretary of Defense may direct" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "d", some 12⟩, rules := [{ kind := .permission, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "use Acquisition Workforce Development Account amounts for section", refs := [⟨UsLaw.Usc.T10.«s1705», "", none⟩], quote := "may use amounts available in the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "e", some 13⟩, rules := [{ kind := .duty, who := "President of the Defense Acquisition University", what := "submit annual report on program activities", when := "annually by September 30", quote := "shall submit to the Secretary of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "f", some 14⟩, rules := [{ kind := .exemption, who := "reports", what := "exempt from section 1080(a) termination requirements", refs := [⟨UsLaw.Usc.T10.«s1746a», "e", some 13⟩], quote := "does not apply with respect to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "g", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "g/1", some 16⟩, rules := [{ kind := .definition, who := "acquisition workforce", what := "has meaning given in referenced section", refs := [⟨UsLaw.Usc.T10.«s1705», "", none⟩], quote := "The term “acquisition workforce” has the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1746a», "g/2", some 17⟩, rules := [{ kind := .definition, who := "extramural institutions", what := "participants in referenced activity, public organizations, and credentialing bodies", refs := [⟨UsLaw.Usc.T10.«s4142», "", none⟩], quote := "The term “extramural institutions” means" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s1747 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1747»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1747», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish and carry out acquisition fellowship program", quote := "The Secretary of Defense shall establish" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1747», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "designate up to 25 prospective employees as fellows", amt := "<= 25 employees", quote := "The Secretary of Defense may designate" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1747», "c", some 2⟩, rules := [{ kind := .duty, who := "employee", what := "complete 2 years DOD acquisition service and serve post-employment restricted duties", refs := [⟨UsLaw.Usc.T10.«s1747», "c/1", some 3⟩, ⟨UsLaw.Usc.T10.«s1747», "c/2", some 4⟩], quote := "In order to be eligible for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1747», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1747», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1747», "d", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "pay designated acquisition fellows for 2-year research or teaching", amt := "2 years", quote := "the Secretary of Defense shall pay" },
-        { kind := .effect, who := "acquisition fellow", what := "rate of pay equals prior DOD position rate", quote := "Each fellow shall be paid at" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1748 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1748»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1748», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "develop fulfillment standards and program for training requirements", refs := [⟨UsLaw.Usc.T10.«s1723», "", none⟩, ⟨UsLaw.Usc.T10.«s1724», "", none⟩, ⟨UsLaw.Usc.T10.«s1735», "", none⟩], quote := "The Secretary of Defense, acting through" },
-        { kind := .effect, who := "individual", what := "meeting fulfillment standard fulfills applicable training requirement", refs := [⟨UsLaw.Usc.T10.«s1723», "", none⟩, ⟨UsLaw.Usc.T10.«s1724», "", none⟩, ⟨UsLaw.Usc.T10.«s1735», "", none⟩], quote := "If an individual meets the appropriate" }] }],
-    worded := [none] }
-
-noncomputable def c_s1749 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1749»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "a", some 0⟩, rules := [{ kind := .duty, who := "Under Secretary for Acquisition and Sustainment", what := "establish training program for acquisition and sustainment lifecycle personnel", when := "<= 180 days after enactment", refs := [⟨UsLaw.Usc.T10.«s1749», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s1749», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s1749», "b/3", some 4⟩, ⟨UsLaw.Usc.T10.«s1749», "b/4", some 5⟩, ⟨UsLaw.Usc.T10.«s1749», "b/5", some 9⟩], quote := "shall establish a training program that" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "b/4/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "b/4/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "b/4/C", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "b/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "c", some 10⟩, rules := [{ kind := .duty, who := "training team", what := "include private or academic commercial expert and possess coaching skills", refs := [⟨UsLaw.Usc.T10.«s1749», "c/1", some 11⟩, ⟨UsLaw.Usc.T10.«s1749», "c/2", some 12⟩], quote := "Each training team created under the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "c/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "d", some 13⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "ensure participation credits up to 80 continuous education hours", amt := "<= 80 hours", refs := [⟨UsLaw.Usc.T10.«s1723», "", none⟩], quote := "shall ensure that each member of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "e", some 14⟩, rules := [{ kind := .duty, who := "Secretary of military department", what := "carry out pilot training program", when := "during fiscal year 2025", amt := ">= 1 program per department", refs := [⟨UsLaw.Usc.T10.«s1749», "e/1", some 15⟩, ⟨UsLaw.Usc.T10.«s1749», "e/2", some 16⟩], quote := "the Secretary of each military department" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "e/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "e/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "f", some 17⟩, rules := [{ kind := .power, who := "Under Secretary for Acquisition and Sustainment", what := "use Defense Acquisition University funds for training program", when := "starting in fiscal year 2025", quote := "is authorized to use funds available" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "f/1", some 18⟩, rules := [{ kind := .duty, who := "Under Secretary for Acquisition and Sustainment", what := "detail at least 25 percent of faculty half-time", when := "fiscal years 2027 through 2031", amt := ">= 25 percent faculty, >= 50 percent time", refs := [⟨UsLaw.Usc.T10.«s1746», "b", some 3⟩], quote := "not less than 25 percent of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "f/2", some 19⟩, rules := [{ kind := .duty, who := "Under Secretary for Acquisition and Sustainment", what := "reserve at least 25 percent university contract obligations", when := "fiscal years 2027 through 2031", amt := ">= 25 percent contract obligations", quote := "not less than 25 percent of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "g", some 20⟩, rules := [{ kind := .duty, who := "Under Secretary for Acquisition and Sustainment", what := "report on training program to congressional defense committees", when := "<= November 1, 2026", refs := [⟨UsLaw.Usc.T10.«s1749», "g/1", some 21⟩, ⟨UsLaw.Usc.T10.«s1749», "g/2", some 22⟩, ⟨UsLaw.Usc.T10.«s1749», "g/3", some 23⟩, ⟨UsLaw.Usc.T10.«s1749», "g/4", some 24⟩, ⟨UsLaw.Usc.T10.«s1749», "g/5", some 25⟩], quote := "shall provide a report to the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "g/1", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "g/2", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "g/3", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "g/4", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1749», "g/5", some 25⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s1761 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1761»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1761», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe regulations ensuring military departments establish acquisition information system", refs := [⟨UsLaw.Usc.T10.«s1761», "b", some 1⟩], quote := "The Secretary of Defense shall prescribe" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1761», "b", some 1⟩, rules := [{ kind := .duty, who := "military departments", what := "ensure information system provides qualifications, waivers, and promotion rates", refs := [⟨UsLaw.Usc.T10.«s1761», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s1761», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s1761», "b/3", some 4⟩], quote := "The management information system shall, at" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1761», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1761», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1761», "b/3", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1762 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1762»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "carry out acquisition personnel demonstration project", quote := "is authorized to carry out a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "b/1", some 2⟩, rules := [{ kind := .effect, who := "demonstration project", what := "subject to 5 USC 4703 and related provisions", exc := ["otherwise provided in this subsection"], refs := [⟨UsLaw.Usc.T5.«s4703», "", none⟩], quote := "shall be subject to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "b/2/A", some 4⟩, rules := [{ kind := .effect, who := "5 USC 4703(b)(4)", what := "180 days deemed to read 120 days", cond := ["conditions of paragraph (3) met"], refs := [⟨UsLaw.Usc.T10.«s1762», "b/3", some 7⟩, ⟨UsLaw.Usc.T5.«s4703», "b/4", some 23⟩], quote := "“180 days” in subsection (b)(4) of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "b/2/B", some 5⟩, rules := [{ kind := .effect, who := "5 USC 4703(b)(6)", what := "90 days deemed to read 30 days", cond := ["conditions of paragraph (3) met"], refs := [⟨UsLaw.Usc.T10.«s1762», "b/3", some 7⟩, ⟨UsLaw.Usc.T5.«s4703», "b/6", some 27⟩], quote := "“90 days” in subsection (b)(6) of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "b/2/C", some 6⟩, rules := [{ kind := .effect, who := "5 USC 4703(d)(1)", what := "subsection (d)(1) disregarded", cond := ["conditions of paragraph (3) met"], refs := [⟨UsLaw.Usc.T10.«s1762», "b/3", some 7⟩, ⟨UsLaw.Usc.T5.«s4703», "d/1", some 39⟩], quote := "subsection (d)(1) of such section shall" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "b/3/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "b/3/A/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "b/3/A/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "b/3/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "b/4", some 12⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "exercise OPM authorities under 5 USC 4703", refs := [⟨UsLaw.Usc.T5.«s4703», "", none⟩], quote := "shall exercise the authorities granted to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "c", some 13⟩, rules := [{ kind := .prohibition, who := "demonstration project", what := "total participants at one time not exceed 130,000", amt := "130,000 persons", quote := "may not exceed 130,000" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "d", some 14⟩, rules := [{ kind := .effect, who := "paragraph (b)(2)", what := "applicability does not terminate by reorganization", refs := [⟨UsLaw.Usc.T10.«s1762», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s1762», "b/3", some 7⟩], quote := "applicability of paragraph (2) of subsection" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/1", some 16⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "designate independent organization to conduct two assessments", refs := [⟨UsLaw.Usc.T10.«s1762», "a", some 0⟩], quote := "shall designate an independent organization to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/2/A", some 18⟩, rules := [{ kind := .duty, who := "assessment", what := "include description of workforce included", quote := "A description of the workforce included" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/2/B", some 19⟩, rules := [{ kind := .duty, who := "assessment", what := "include explanation of appointment flexibilities", quote := "An explanation of the flexibilities used" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/2/C", some 20⟩, rules := [{ kind := .duty, who := "assessment", what := "include explanation of performance appraisal flexibilities", quote := "An explanation of the flexibilities used" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/2/D", some 21⟩, rules := [{ kind := .duty, who := "assessment", what := "include steps taken ensuring fair transparent system", quote := "The steps taken to ensure that" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/2/E", some 22⟩, rules := [{ kind := .duty, who := "assessment", what := "include how project better meets mission needs", quote := "How the project allows the organization" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/2/F", some 23⟩, rules := [{ kind := .duty, who := "assessment", what := "include analysis of flexibility use and barriers", refs := [⟨UsLaw.Usc.T10.«s1762», "e/2/B", some 19⟩, ⟨UsLaw.Usc.T10.«s1762», "e/2/C", some 20⟩], quote := "An analysis of how the flexibilities" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/2/G", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/2/G/i", some 25⟩, rules := [{ kind := .duty, who := "assessment", what := "include whether process exists for ongoing feedback", quote := "ensuring ongoing performance feedback and dialogue" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/2/G/ii", some 26⟩, rules := [{ kind := .duty, who := "assessment", what := "include whether process exists for setting timetables", quote := "setting timetables for performance appraisals" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/2/H", some 27⟩, rules := [{ kind := .duty, who := "assessment", what := "include project impact on career progression", quote := "The project’s impact on career progression" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/2/I", some 28⟩, rules := [{ kind := .duty, who := "assessment", what := "include project appropriateness given workforce complexities", quote := "The project’s appropriateness or inappropriateness" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/2/J", some 29⟩, rules := [{ kind := .duty, who := "assessment", what := "include sufficiency of diversity protections in promotions", quote := "The project’s sufficiency in terms of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/2/K", some 30⟩, rules := [{ kind := .duty, who := "assessment", what := "include adequacy of training, guidelines, preparations", quote := "The adequacy of the training, policy" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/2/L", some 31⟩, rules := [{ kind := .duty, who := "assessment", what := "include whether process ensures employee involvement", quote := "Whether there is a process for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "e/3", some 32⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit copies of assessments within 30 days", when := "within 30 days after receipt", refs := [⟨UsLaw.Usc.T10.«s1762», "f", some 33⟩], quote := "shall submit to the covered congressional" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "f", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "f/1", some 34⟩, rules := [{ kind := .definition, who := "covered congressional committees", what := "Armed Services Committees of Senate and House", quote := "the Committees on Armed Services of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "f/2", some 35⟩, rules := [{ kind := .definition, who := "covered congressional committees", what := "Senate Homeland Security and Governmental Affairs Committee", quote := "the Committee on Homeland Security and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "f/3", some 36⟩, rules := [{ kind := .definition, who := "covered congressional committees", what := "House Oversight and Government Reform Committee", quote := "the Committee on Oversight and Government" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "g", some 37⟩, rules := [{ kind := .effect, who := "demonstration project authority", what := "authority terminates on December 31, 2031", when := "December 31, 2031", quote := "shall terminate on December 31, 2031" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1762», "h", some 38⟩, rules := [{ kind := .duty, who := "project employees", what := "convert to civilian personnel system", when := "within 6 months after termination", refs := [⟨UsLaw.Usc.T10.«s1762», "g", some 37⟩], quote := "employees in the project shall convert" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
-
-noncomputable def c_s1764 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1764»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1764», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1764», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe different minimum experience, education, and tenure", refs := [⟨UsLaw.Usc.T10.«s1764», "b", some 3⟩], quote := "may prescribe a different minimum number" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1764», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "apply requirements uniformly to all paragraph positions", refs := [⟨UsLaw.Usc.T10.«s1764», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s1764», "b", some 3⟩], quote := "shall be applied uniformly to all" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1764», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1764», "b/1", some 4⟩, rules := [{ kind := .effect, who := "contracting officer", what := "subject to this section", exc := ["position under paragraph (6)"], refs := [⟨UsLaw.Usc.T10.«s1764», "b/6", some 9⟩], quote := "Contracting officer, except a position referred" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1764», "b/2", some 5⟩, rules := [{ kind := .effect, who := "portfolio acquisition executive", what := "subject to this section", quote := "Portfolio acquisition executive." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1764», "b/3", some 6⟩, rules := [{ kind := .effect, who := "senior contracting official", what := "subject to this section", quote := "Senior contracting official." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1764», "b/4", some 7⟩, rules := [{ kind := .effect, who := "program manager", what := "subject to this section", quote := "Program manager." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1764», "b/5", some 8⟩, rules := [{ kind := .effect, who := "deputy program manager", what := "subject to this section", quote := "Deputy program manager." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1764», "b/6", some 9⟩, rules := [{ kind := .effect, who := "contract contingency force position", what := "filled by armed force member subject to section", quote := "A position in the contract contingency" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1764», "c", some 10⟩, rules := [{ kind := .definition, who := "contract contingency force", what := "meaning given in regulations prescribed by Secretary", quote := "has the meaning given such term" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1765 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1765»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1765», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1765», "1", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish defined proficiency standards and competencies", scope := "each acquisition career field", quote := "establish, for the civilian personnel in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1765», "2", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "assign resources to accomplish competencies", scope := "each acquisition career field", quote := "assign resources to accomplish such technical" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1766 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1766»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "establish joint reserve detachment for Defense Innovation Unit", refs := [⟨UsLaw.Usc.T10.«s1766», "b", some 3⟩], quote := "may establish a joint reserve detachment" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "joint reserve detachment", what := "support engagement and collaboration with industry", quote := "support engagement and collaboration with private-sector" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "joint reserve detachment", what := "accelerate adoption of commercially-developed technologies", quote := "accelerate the use and adoption of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "select and retain qualified reserve component members", refs := [⟨UsLaw.Usc.T10.«s1766», "a", some 0⟩], quote := "Each Secretary of a military department" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/1/A", some 6⟩, rules := [{ kind := .duty, who := "Detachment", what := "provide DoD expertise and analysis on technologies", quote := "Providing the Department of Defense with" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/1/B", some 7⟩, rules := [{ kind := .duty, who := "Detachment", what := "provide DoD alternative commercially-developed technologies", quote := "commercially-developed technologies to be used as" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/1/C", some 8⟩, rules := [{ kind := .duty, who := "Detachment", what := "provide engagement and collaboration opportunities", quote := "opportunities for greater engagement and collaboration" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/2/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/2/A/i", some 11⟩, rules := [{ kind := .duty, who := "Detachment", what := "partner to identify and prototype technologies", quote := "identify and rapidly prototype commercially-developed technologies" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/2/A/ii", some 12⟩, rules := [{ kind := .duty, who := "Detachment", what := "partner to use alternative contracting mechanisms", quote := "use alternative contracting mechanisms to procure" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/2/B", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/2/B/i", some 14⟩, rules := [{ kind := .duty, who := "Detachment", what := "increase awareness of Defense Innovation Unit work", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/2/B/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/2/B/ii/I", some 16⟩, rules := [{ kind := .duty, who := "Detachment", what := "increase awareness of National Defense Strategy requirements", quote := "National Defense Strategy;" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/2/B/ii/II", some 17⟩, rules := [{ kind := .duty, who := "Detachment", what := "increase awareness of Science and Technology Strategy", quote := "National Defense Science and Technology Strategy" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/2/B/ii/III", some 18⟩, rules := [{ kind := .duty, who := "Detachment", what := "increase awareness of Secretary policy and guidance", quote := "relevant policy and guidance from the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/2/C", some 19⟩, rules := [{ kind := .duty, who := "Detachment", what := "use private industry R&D in dual-use tech", quote := "using the investment in research and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "c/3", some 20⟩, rules := [{ kind := .duty, who := "Detachment", what := "carry out other activities directed by Secretary", quote := "Carrying out other activities as directed" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1766», "d", some 21⟩, rules := [{ kind := .effect, who := "Detachment assignment", what := "not qualify as joint duty assignment", exc := ["approved by Secretary of Defense"], refs := [⟨UsLaw.Usc.T10.«s668», "", none⟩], quote := "Assignment to a Detachment shall not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s1781 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1781»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "a", some 0⟩, rules := [{ kind := .establishment, who := "Office of the Secretary of Defense", what := "Office of Military Family Readiness Policy", quote := "There is in the Office of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Office", what := "coordinate military department programs relating to families", quote := "shall coordinate programs and activities of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Office", what := "make recommendations to military department Secretaries", quote := "shall make recommendations to the Secretaries" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "c", some 4⟩, rules := [{ kind := .duty, who := "Office", what := "maintain not less than five professional staff", amt := "5 professional staff members", quote := "shall have not less than five" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "d/1", some 6⟩, rules := [{ kind := .power, who := "Office", what := "coordinate non-medical counseling services through program", refs := [⟨UsLaw.Usc.T10.«s1781», "b", some 1⟩], quote := "may coordinate programs and activities to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "d/2", some 7⟩, rules := [{ kind := .permission, who := "mental health care professional", what := "provide non-medical counseling anywhere without geographic restriction", cond := ["within scope of authorized Federal duties"], refs := [⟨UsLaw.Usc.T10.«s1781», "d/3", some 8⟩], quote := "may provide non-medical counseling services at" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "d/3", some 8⟩, rules := [{ kind := .definition, who := "non-medical mental health professional", what := "licensed provider meeting DoD criteria under paragraph (1)", refs := [⟨UsLaw.Usc.T10.«s1781», "d/1", some 6⟩, ⟨UsLaw.Usc.T10.«s1781», "d/3/A", some 9⟩, ⟨UsLaw.Usc.T10.«s1781», "d/3/B", some 12⟩, ⟨UsLaw.Usc.T10.«s1781», "d/3/C", some 13⟩], quote := "A non-medical mental health professional described" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "d/3/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "d/3/A/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "d/3/A/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "d/3/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "d/3/C", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "d/4", some 14⟩, rules := [{ kind := .effect, who := "subsection (d) authority", what := "authority terminates three years after enactment date", when := "three years after enactment", refs := [⟨UsLaw.Usc.T10.«s1781», "d", some 5⟩], quote := "The authority under this subsection shall" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781», "d/5", some 15⟩, rules := [{ kind := .definition, who := "non-medical counseling services", what := "non-clinical, short-term, solution-focused mental health services", quote := "means mental health care services that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1781a : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1781a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "a", some 0⟩, rules := [{ kind := .establishment, who := "Department of Defense", what := "Department of Defense Military Family Readiness Council", quote := "There is in the Department of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (P&R)", what := "serve as chair of Council", quote := "shall serve as chair of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "b/1/B/i", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "appoint or designate one representative per armed force", refs := [⟨UsLaw.Usc.T10.«s1781a», "b/1/B", some 4⟩], quote := "One representative of each of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "b/1/B/ii", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "appoint or designate one National Guard representative", refs := [⟨UsLaw.Usc.T10.«s1781a», "b/1/B", some 4⟩], quote := "One representative, who shall be a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "b/1/B/iii", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "appoint or designate five specified family members", refs := [⟨UsLaw.Usc.T10.«s1781a», "b/1/B", some 4⟩], quote := "One spouse or parent of a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "b/1/C", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "appoint three military family organization representatives", refs := [⟨UsLaw.Usc.T10.«s1781a», "b/1", some 2⟩], quote := "Three individuals appointed by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "b/1/D", some 9⟩, rules := [{ kind := .duty, who := "senior enlisted advisor", what := "serve on Council with spouse substitution option", refs := [⟨UsLaw.Usc.T10.«s1781a», "b/1", some 2⟩], quote := "The senior enlisted advisor from each" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "b/1/E", some 10⟩, rules := [{ kind := .duty, who := "Director of Military Family Readiness", what := "serve on Council", refs := [⟨UsLaw.Usc.T10.«s1781a», "b/1", some 2⟩], quote := "The Director of the Office of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "b/2/A", some 12⟩, rules := [{ kind := .effect, who := "paragraph (1)(B) members", what := "term is two years, renewable by Secretary", refs := [⟨UsLaw.Usc.T10.«s1781a», "b/1/B", some 4⟩], quote := "The term on the Council of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "b/2/B", some 13⟩, rules := [{ kind := .effect, who := "paragraph (1)(C) members", what := "term on Council is two years", refs := [⟨UsLaw.Usc.T10.«s1781a», "b/1/C", some 8⟩], quote := "The term on the Council of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "c", some 14⟩, rules := [{ kind := .duty, who := "Council", what := "meet not less often than twice yearly", quote := "shall meet not less often than" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "d", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "d/1", some 16⟩, rules := [{ kind := .duty, who := "Council", what := "review and make recommendations regarding policy and plans", refs := [⟨UsLaw.Usc.T10.«s1781b», "", none⟩], quote := "To review and make recommendations to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "d/2", some 17⟩, rules := [{ kind := .duty, who := "Council", what := "monitor military family readiness program support requirements", quote := "To monitor requirements for the support" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "d/3", some 18⟩, rules := [{ kind := .duty, who := "Council", what := "evaluate and assess military family readiness programs", quote := "To evaluate and assess the effectiveness" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "d/4", some 19⟩, rules := [{ kind := .duty, who := "Council", what := "make recommendations to improve information and support", quote := "To make recommendations to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/1", some 21⟩, rules := [{ kind := .establishment, who := "Council", what := "Military Family Readiness Working Group for Military Housing", quote := "There is in the Council the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/2/A", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/2/A/i", some 24⟩, rules := [{ kind := .duty, who := "Assistant Secretary of Defense (EI&E)", what := "serve as chair of Housing Working Group", quote := "who shall serve as chair of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/2/A/ii", some 25⟩, rules := [{ kind := .effect, who := "Housing Working Group", what := "includes one representative from each armed force", refs := [⟨UsLaw.Usc.T10.«s1781a», "e/2/A", some 23⟩], quote := "One representative of each of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/2/A/ii/I", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/2/A/ii/II", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/2/A/iii", some 28⟩, rules := [{ kind := .effect, who := "Housing Working Group", what := "includes one active duty spouse per service", refs := [⟨UsLaw.Usc.T10.«s1781a», "e/2/A", some 23⟩], quote := "One spouse of a member of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/2/A/iv", some 29⟩, rules := [{ kind := .effect, who := "Housing Working Group", what := "includes one installation commander or senior official", refs := [⟨UsLaw.Usc.T10.«s1781a», "e/2/A", some 23⟩], quote := "One commander or senior official of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/2/A/v", some 30⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "appoint representative from standards body", refs := [⟨UsLaw.Usc.T10.«s1781a», "e/2/A", some 23⟩], quote := "One individual appointed by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/2/A/vi", some 31⟩, rules := [{ kind := .effect, who := "Director of Military Family Readiness", what := "member of Housing Working Group", refs := [⟨UsLaw.Usc.T10.«s1781a», "e/2/A", some 23⟩], quote := "The Director of the Office of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/2/B", some 32⟩, rules := [{ kind := .effect, who := "Working Group members", what := "term is two years, renewable by Secretary", refs := [⟨UsLaw.Usc.T10.«s1781a», "e/2/A/ii", some 25⟩, ⟨UsLaw.Usc.T10.«s1781a», "e/2/A/iii", some 28⟩, ⟨UsLaw.Usc.T10.«s1781a», "e/2/A/iv", some 29⟩, ⟨UsLaw.Usc.T10.«s1781a», "e/2/A/v", some 30⟩], quote := "The term of Housing Working Group" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/2/C", some 33⟩, rules := [{ kind := .duty, who := "chair of Housing Working Group", what := "invite landlord representatives at least once yearly", quote := "shall extend an invitation to all" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/3", some 34⟩, rules := [{ kind := .duty, who := "Housing Working Group", what := "meet at least two times each year", quote := "shall meet at least two times" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/4", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/4/A", some 36⟩, rules := [{ kind := .duty, who := "Housing Working Group", what := "review and recommend covered military housing policies", refs := [⟨UsLaw.Usc.T10.«s1781a», "e/5/B", some 42⟩], quote := "To review and make recommendations to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/4/B", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/4/B/i", some 38⟩, rules := [{ kind := .duty, who := "Housing Working Group", what := "recommend improvements to housing information awareness", refs := [⟨UsLaw.Usc.T10.«s1781a», "e/5/B", some 42⟩], quote := "awareness and promotion of accurate and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/4/B/ii", some 39⟩, rules := [{ kind := .duty, who := "Housing Working Group", what := "recommend improvements to collaboration among providers, beneficiaries", quote := "collaboration among policymakers, providers of such" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/5", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/5/A", some 41⟩, rules := [{ kind := .definition, who := "landlord", what := "meaning given in 10 USC 2871", refs := [⟨UsLaw.Usc.T10.«s2871», "", none⟩], quote := "has the meaning given that term" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781a», "e/5/B", some 42⟩, rules := [{ kind := .definition, who := "covered military housing", what := "non-Federal housing acquired or constructed under subchapter", quote := "means housing acquired or constructed pursuant" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
-
-noncomputable def c_s1781b : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1781b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1781b», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "develop policy and plans for family readiness", quote := "shall develop a policy and plans" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781b», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781b», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "policy and plans", what := "ensure DoD family readiness programs are effective", refs := [⟨UsLaw.Usc.T10.«s1781b», "a", some 0⟩], quote := "To ensure that the military family" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781b», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "policy and plans", what := "ensure continuous support across peacetime, war, change", refs := [⟨UsLaw.Usc.T10.«s1781b», "a", some 0⟩], quote := "To ensure that support is continuously" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781b», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "policy and plans", what := "ensure programs available to all military families", refs := [⟨UsLaw.Usc.T10.«s1781b», "a", some 0⟩], quote := "To ensure that the military family" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781b», "b/4", some 5⟩, rules := [{ kind := .purpose, who := "policy and plans", what := "make readiness explicit element of planning, budgeting", refs := [⟨UsLaw.Usc.T10.«s1781b», "a", some 0⟩], quote := "To make military family readiness an" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781b», "b/5", some 6⟩, rules := [{ kind := .purpose, who := "policy and plans", what := "ensure continuous evaluation of programs and resources", refs := [⟨UsLaw.Usc.T10.«s1781b», "a", some 0⟩], quote := "To ensure that the military family" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781b», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781b», "c/1", some 8⟩, rules := [{ kind := .duty, who := "policy", what := "include list of family readiness programs", refs := [⟨UsLaw.Usc.T10.«s1781b», "a", some 0⟩], quote := "A list of military family readiness" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781b», "c/2", some 9⟩, rules := [{ kind := .duty, who := "policy", what := "include DoD-wide military family support goals", refs := [⟨UsLaw.Usc.T10.«s1781b», "a", some 0⟩], quote := "Department of Defense-wide goals for military" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781b», "c/3", some 10⟩, rules := [{ kind := .duty, who := "policy", what := "include policies on program access by population", refs := [⟨UsLaw.Usc.T10.«s1781b», "a", some 0⟩], quote := "Policies on access to military family" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781b», "c/4", some 11⟩, rules := [{ kind := .duty, who := "policy", what := "include metrics measuring program performance and effectiveness", refs := [⟨UsLaw.Usc.T10.«s1781b», "a", some 0⟩], quote := "Metrics to measure the performance and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781b», "c/5", some 12⟩, rules := [{ kind := .duty, who := "policy", what := "include fiscal year funding allocation summary", refs := [⟨UsLaw.Usc.T10.«s1781b», "a", some 0⟩], quote := "A summary, by fiscal year, of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1781c : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1781c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "a", some 0⟩, rules := [{ kind := .establishment, who := "Office of Special Needs", what := "established in Office of Military Family Readiness Policy", quote := "There is in the Office" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "b", some 1⟩, rules := [{ kind := .purpose, who := "Office of Special Needs", what := "standardize, enhance, and improve support for special needs", quote := "The purpose of the Office" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "develop and implement policy on special needs support", refs := [⟨UsLaw.Usc.T10.«s1781c», "d", some 11⟩], quote := "To develop and implement a comprehensive" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "establish and oversee programs required by subsection (e)", refs := [⟨UsLaw.Usc.T10.«s1781c», "e", some 32⟩], quote := "To establish and oversee the programs" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "identify gaps in services available through DOD", quote := "To identify gaps in services available" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "c/4", some 6⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "develop plans to address identified gaps in services", refs := [⟨UsLaw.Usc.T10.«s1781c», "c/3", some 5⟩], quote := "To develop plans to address gaps" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "c/5", some 7⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "monitor assignment and support programs and advise Secretary", quote := "To monitor the programs of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "c/6", some 8⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "monitor availability of outside programs for military families", quote := "To monitor the availability and accessibility" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "c/7", some 9⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "conduct periodic reviews of United States best practices", quote := "To conduct periodic reviews of best" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "c/8", some 10⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "carry out other matters specified by Under Secretary", quote := "To carry out such other matters" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/1", some 12⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "develop and regularly update uniform policy regarding special needs", quote := "The Office shall develop, and regularly" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/2/A", some 14⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "include in policy elements on assignment of members", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/1", some 12⟩], quote := "The assignment of members of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/2/B", some 15⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "include in policy elements on support for families", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/1", some 12⟩], quote := "Support for military families with special" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/3/A", some 17⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "provide in policy for assignment where care is available", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/2/A", some 14⟩], quote := "Assignment to locations where care and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/3/B", some 18⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "provide in policy for stabilization of assignment for four years", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/2/A", some 14⟩], quote := "Stabilization of assignment for a minimum" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/3/C", some 19⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "provide in policy ability to request second assignment review", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/2/A", some 14⟩], quote := "Ability to request a second review" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/3/D", some 20⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "provide protection from medical recommendation being overridden by commander", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/2/A", some 14⟩], quote := "Protection from having a medical recommendation" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/3/E", some 21⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "provide ability to request continuation of location upon risk", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/2/A", some 14⟩], quote := "Ability to request continuation of location" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/4", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/4/A", some 23⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "provide procedures to identify members of special needs families", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/2/B", some 15⟩], quote := "Procedures to identify members of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/4/B", some 24⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "provide mechanisms to ensure timely, accurate evaluations", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/2/B", some 15⟩], quote := "Mechanisms to ensure timely and accurate" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/4/C", some 25⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "provide procedures to facilitate enrollment in support programs", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/2/B", some 15⟩], quote := "Procedures to facilitate the enrollment of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/4/D", some 26⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "provide procedures to coordinate DOD health and support programs", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/2/B", some 15⟩], quote := "Procedures to ensure the coordination of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/4/E", some 27⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "provide requirements for case manager staffing and resources", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/2/B", some 15⟩], quote := "Requirements for resources (including staffing) to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/4/F", some 28⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "provide requirements regarding individualized services plan development and updating", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/2/B", some 15⟩], quote := "Requirements regarding the development and continuous" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/4/G", some 29⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "provide requirements for recordkeeping, monitoring, and database maintenance", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/2/B", some 15⟩], quote := "Requirements for record keeping, reporting, and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/4/H", some 30⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "provide procedures for individualized services plans after needs assessment", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/2/B", some 15⟩], quote := "Procedures for the development of an" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "d/4/I", some 31⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "prohibit disenrollment from Exceptional Family Member Program unless condition resolved", refs := [⟨UsLaw.Usc.T10.«s1781c», "d/2/B", some 15⟩], quote := "Requirements to prohibit disenrollment from the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "e", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "e/1", some 33⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "establish, maintain, and oversee special needs information and referral", quote := "The Office shall establish, maintain, and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "e/2", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "e/2/A", some 35⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "establish outreach program assisting families identifying special needs members", quote := "assist military families in identifying whether" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "e/2/B", some 36⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "provide families with information on available services and enrollment", quote := "provide military families with special needs" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "e/3/A", some 38⟩, rules := [{ kind := .duty, who := "Office of Special Needs", what := "support military department Secretaries establishing special needs programs", refs := [⟨UsLaw.Usc.T10.«s1781c», "d", some 11⟩], quote := "The Office shall provide support to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "e/3/B", some 39⟩, rules := [{ kind := .duty, who := "Secretary of each military department", what := "provide appropriate numbers of case managers under each program", refs := [⟨UsLaw.Usc.T10.«s1781c», "e/3/A", some 38⟩], quote := "Each program under this paragraph shall" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "e/3/C", some 40⟩, rules := [{ kind := .permission, who := "Secretary of each military department", what := "provide services by contract or arrangement with qualified entities", refs := [⟨UsLaw.Usc.T10.«s1781c», "e/3/A", some 38⟩], quote := "Services under a program under this" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "f", some 41⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "assign necessary resources and military personnel to the Office", quote := "The Secretary of Defense shall assign" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "g", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "g/1", some 43⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit annual report on Office activities to defense committees", when := "by April 30 annually", quote := "Not later than April 30 each" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "g/2", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "g/2/A", some 45⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include description of identified gaps in report", refs := [⟨UsLaw.Usc.T10.«s1781c», "c/3", some 5⟩, ⟨UsLaw.Usc.T10.«s1781c», "g/1", some 43⟩], quote := "A description of any gaps in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "g/2/B", some 46⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include description of actions taken to address gaps", refs := [⟨UsLaw.Usc.T10.«s1781c», "c/4", some 6⟩, ⟨UsLaw.Usc.T10.«s1781c», "g/1", some 43⟩], quote := "A description of the actions being" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "g/2/C", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "g/2/C/i", some 48⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include Extended Care Health Option utilization rates in report", refs := [⟨UsLaw.Usc.T10.«s1781c», "g/1", some 43⟩], quote := "the utilization rates of services under" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "g/2/C/ii", some 49⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include description of gaps in Extended Care Health Option", refs := [⟨UsLaw.Usc.T10.«s1781c», "g/1", some 43⟩], quote := "a description of gaps in such" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "g/2/C/iii", some 50⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include assessment of factors preventing Extended Care Health Option access", refs := [⟨UsLaw.Usc.T10.«s1781c», "g/1", some 43⟩], quote := "an assessment of factors that prevent" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "g/2/C/iv", some 51⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include assessment of average wait times for alternative coverage", refs := [⟨UsLaw.Usc.T10.«s1781c», "g/1", some 43⟩], quote := "an assessment of the average wait" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "g/2/D", some 52⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include recommendations for legislative action in report", refs := [⟨UsLaw.Usc.T10.«s1781c», "g/1", some 43⟩], quote := "Such recommendations for legislative action as" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1781c», "h", some 53⟩, rules := [{ kind := .definition, who := "military family with special needs", what := "family with member having medical or educational special need", quote := "For purposes of this section, a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53] }
-
-noncomputable def c_s1782 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1782»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1782», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "conduct surveys of servicemembers, families, and survivors", refs := [⟨UsLaw.Usc.T10.«s1782», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s1782», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s1782», "a/3", some 3⟩], quote := "The Secretary of Defense, in order" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1782», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1782», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1782», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1782», "b", some 4⟩, rules := [{ kind := .other, who := "survey respondent", what := "responses to surveys shall be voluntary", quote := "Responses to surveys conducted under this" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1782», "c", some 5⟩, rules := [{ kind := .effect, who := "non-employee survey respondent", what := "considered employee of United States for specified recordkeeping purposes", quote := "the person shall be considered as" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1782», "d", some 6⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "conduct additional surveys not less often than every three years", when := "after fiscal year 2010", quote := "Thereafter, additional surveys may be conducted" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1783 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1783»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1783», "", none⟩, rules := [{ kind := .effect, who := "DOD advisory committee", what := "not considered advisory committee solely because military family members serve", quote := "shall not be considered an advisory" }] }],
-    worded := [none] }
-
-noncomputable def c_s1784 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1784»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "order measures necessary to increase military spouse employment opportunities", refs := [⟨UsLaw.Usc.T10.«s1784», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s1784», "a/2", some 2⟩], quote := "The President shall order such measures" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "a/1", some 1⟩, rules := [{ kind := .permission, who := "President", what := "except competitive service positions outside US for qualified spouses", refs := [⟨UsLaw.Usc.T10.«s1784», "a", some 0⟩], quote := "excepting, pursuant to [ref], from" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "a/2", some 2⟩, rules := [{ kind := .permission, who := "President", what := "provide hiring preference in nonappropriated fund activities for spouses", refs := [⟨UsLaw.Usc.T10.«s1784», "a", some 0⟩], quote := "providing preference in hiring for positions" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe regulations implementing measures ordered by President", refs := [⟨UsLaw.Usc.T10.«s1784», "a", some 0⟩], quote := "to implement such measures as the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe regulations providing preference to best qualified spouses", quote := "to provide preference to qualified spouses" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "b/3", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe regulations ensuring notice of vacant DOD positions reaches spouses", quote := "to ensure that notice of any" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "b/4", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe regulations ensuring consideration of spouse applicants for local vacancies", quote := "to ensure that the spouse of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "c", some 8⟩, rules := [{ kind := .effect, who := "military spouse", what := "section provides no hiring preference over preference eligibles", quote := "Nothing in this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "d", some 9⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "make space available in non-excess facilities for spouse training", quote := "the Secretary of a military department" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "e", some 10⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "work with OPM and agency heads supporting spouse employment", quote := "The Secretary of Defense shall work" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "f", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "f/1", some 12⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "seek to develop private sector partnerships for spouse employment", quote := "shall seek to develop partnerships with" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "f/2", some 13⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "work with Chamber of Commerce facilitating employment partnerships", quote := "shall work with the United States" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "g", some 14⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "examine and seek ways incorporating spouse hiring preferences into contracts", quote := "The Secretary of Defense shall examine" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "h", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "h/1", some 16⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "seek cooperative agreement with Council of State Governments regarding compacts", quote := "The Secretary of Defense shall seek" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "h/2", some 17⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "provide more than $1,000,000 assistance per interstate compact", amt := "$1,000,000", refs := [⟨UsLaw.Usc.T10.«s1784», "h/1", some 16⟩], quote := "may not exceed $1,000,000." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "h/3", some 18⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "provide more than $4,000,000 compact assistance per fiscal year", amt := "$4,000,000", refs := [⟨UsLaw.Usc.T10.«s1784», "h/1", some 16⟩], quote := "in any fiscal year may not" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "h/4", some 19⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit annual report on interstate compacts to defense committees", when := "by February 28 annually", refs := [⟨UsLaw.Usc.T10.«s1784», "h/4/A", some 20⟩, ⟨UsLaw.Usc.T10.«s1784», "h/4/B", some 21⟩], quote := "Not later than February 28 each" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "h/4/A", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "h/4/B", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "i", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "i/1", some 23⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "carry out program providing paid fellowships for military spouses", refs := [⟨UsLaw.Usc.T10.«s1784», "i/1/A", some 24⟩, ⟨UsLaw.Usc.T10.«s1784», "i/1/B", some 25⟩, ⟨UsLaw.Usc.T10.«s1784», "i/1/C", some 26⟩], quote := "The Secretary of Defense shall carry" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "i/1/A", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "i/1/B", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "i/1/C", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784», "i/2", some 27⟩, rules := [{ kind := .effect, who := "Secretary of Defense", what := "authority to carry out employment fellowship program terminates", when := "January 1, 2031", refs := [⟨UsLaw.Usc.T10.«s1784», "i/1", some 23⟩], quote := "The authority to carry out the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s1784a : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1784a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "establish programs assisting military spouses in education and credentials", refs := [⟨UsLaw.Usc.T10.«s1784a», "b", some 5⟩, ⟨UsLaw.Usc.T10.«s1784a», "c", some 8⟩, ⟨UsLaw.Usc.T10.«s1784a», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T10.«s1784a», "a/1/B", some 3⟩], quote := "The Secretary of Defense may establish" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "a/2", some 4⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "provide tuition assistance to eligible spouses pursuing portable careers", refs := [⟨UsLaw.Usc.T10.«s1784a», "b", some 5⟩, ⟨UsLaw.Usc.T10.«s1784a», "c", some 8⟩], quote := "As an alternative to, or in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "b/1", some 6⟩, rules := [{ kind := .effect, who := "military spouse", what := "assistance limited to spouse of active duty servicemember", exc := ["c/1", "c/2"], quote := "Assistance under this section is limited" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "b/2", some 7⟩, rules := [{ kind := .right, who := "eligible spouse", what := "may not lose eligibility solely because servicemember is promoted", refs := [⟨UsLaw.Usc.T10.«s1784a», "a", some 0⟩], quote := "may not become ineligible to complete" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "c/1", some 9⟩, rules := [{ kind := .exemption, who := "legally separated spouse", what := "excluded from eligibility for programs and assistance", refs := [⟨UsLaw.Usc.T10.«s1784a», "b", some 5⟩], quote := "a person who is married to," }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "c/2", some 10⟩, rules := [{ kind := .exemption, who := "dual-military spouse", what := "excluded from eligibility for programs and assistance", refs := [⟨UsLaw.Usc.T10.«s1784a», "b", some 5⟩], quote := "a spouse of a member of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "d", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "provide assistance to eligible spouses obtaining doula or IBCLC certification", refs := [⟨UsLaw.Usc.T10.«s1784a», "b", some 5⟩, ⟨UsLaw.Usc.T10.«s1784a», "c", some 8⟩, ⟨UsLaw.Usc.T10.«s1784a», "d/1", some 12⟩, ⟨UsLaw.Usc.T10.«s1784a», "d/2", some 13⟩], quote := "In carrying out the programs authorized" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "d/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "d/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "e", some 14⟩, rules := [{ kind := .definition, who := "portable career", what := "occupation requiring credential recognized nationwide by industry or businesses", quote := "In this section, the term “portable" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1784a», "f", some 15⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe regulations and ensure no inequity for dual-military spouses", refs := [⟨UsLaw.Usc.T10.«s1784a», "c/2", some 10⟩], quote := "The Secretary of Defense shall prescribe" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1785 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1785»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1785», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require youth sponsorship program at each military installation", quote := "The Secretary of Defense shall require" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1785», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "direct program toward preteens and teenagers with present dependents involved", refs := [⟨UsLaw.Usc.T10.«s1785», "a", some 0⟩], quote := "The program at each installation shall" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1786 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1786»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1786», "", none⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "obligate dependent student travel funds for travel within contiguous States", quote := "Funds available to the Department of" }] }],
-    worded := [none] }
-
-noncomputable def c_s1787 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1787»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1787», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "request States report child abuse regarding military members or spouses", refs := [⟨UsLaw.Usc.T10.«s1787», "b", some 1⟩], quote := "The Secretary of Defense shall request" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1787», "b", some 1⟩, rules := [{ kind := .definition, who := "child abuse and neglect", what := "meaning provided in section 3 of Child Abuse Prevention Act", quote := "In this section, the term “child" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1788 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1788»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1788», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "provide child care, education, and youth services to families", cond := ["servicemember serving on active duty"], quote := "The Secretary of Defense may provide" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788», "b", some 1⟩, rules := [{ kind := .purpose, who := "Secretary of Defense", what := "assistance should primarily support children of deployed or mobilized members", refs := [⟨UsLaw.Usc.T10.«s1788», "a", some 0⟩], quote := "The assistance authorized by this section" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1788a : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1788a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "a", some 0⟩, rules := [{ kind := .power, who := "Commander of the United States Special Operations Command", what := "conduct programs to provide family support services", refs := [⟨UsLaw.Usc.T10.«s1788a», "e/4", some 10⟩], quote := "may conduct programs to provide family" },
-        { kind := .duty, who := "Commander of the United States Special Operations Command", what := "coordinate with Under Secretary of Defense for Personnel and Readiness", quote := "the Commander shall coordinate with the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Commander of the United States Special Operations Command", what := "identify readiness-impacting family support services not provided by military department", refs := [⟨UsLaw.Usc.T10.«s1788a», "a", some 0⟩], quote := "identify family support services that have" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Commander of the United States Special Operations Command", what := "conduct cost-benefit analysis of each proposed family support service", refs := [⟨UsLaw.Usc.T10.«s1788a», "a", some 0⟩], quote := "conduct a cost-benefit analysis of each" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "c", some 4⟩, rules := [{ kind := .permission, who := "Commander of the United States Special Operations Command", what := "expend funds for family support programs", amt := "<= $10,000,000 per fiscal year", quote := "may expend up to $10,000,000 during" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "e/1", some 7⟩, rules := [{ kind := .definition, who := "Commander", what := "Commander of the United States Special Operations Command", quote := "“Commander” means the Commander of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "e/2", some 8⟩, rules := [{ kind := .definition, who := "immediate family members", what := "as defined in referenced law", quote := "“immediate family members” has the meaning" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "e/3", some 9⟩, rules := [{ kind := .definition, who := "special operations forces", what := "forces identified as special operations forces under referenced law", quote := "“special operations forces” means those forces" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "e/4", some 10⟩, rules := [{ kind := .definition, who := "family support services", what := "psychological, spiritual support and related costs for covered individuals", refs := [⟨UsLaw.Usc.T10.«s1788a», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s1788a», "e/5", some 11⟩], quote := "“family support services” includes psychological support" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "e/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "e/5/A", some 12⟩, rules := [{ kind := .definition, who := "covered individuals", what := "armed forces members assigned to special operations forces", refs := [⟨UsLaw.Usc.T10.«s1788a», "e/3", some 9⟩], quote := "members of the Armed Forces (including" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "e/5/B", some 13⟩, rules := [{ kind := .definition, who := "covered individuals", what := "service personnel assigned to support special operations forces", refs := [⟨UsLaw.Usc.T10.«s1788a», "e/3", some 9⟩], quote := "service personnel assigned to support special" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "e/5/C", some 14⟩, rules := [{ kind := .definition, who := "covered individuals", what := "immediate family members of individuals described in subparagraphs (A) and (B)", refs := [⟨UsLaw.Usc.T10.«s1788a», "e/2", some 8⟩, ⟨UsLaw.Usc.T10.«s1788a», "e/5/A", some 12⟩, ⟨UsLaw.Usc.T10.«s1788a», "e/5/B", some 13⟩], quote := "immediate family members of individuals described" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "e/5/D", some 15⟩, rules := [{ kind := .definition, who := "covered individuals", what := "immediate family members of deceased individuals described in subparagraphs (A) or (B)", cond := ["individual died under conditions in clauses (i)–(iv)"], refs := [⟨UsLaw.Usc.T10.«s1788a», "e/2", some 8⟩, ⟨UsLaw.Usc.T10.«s1788a», "e/5/A", some 12⟩, ⟨UsLaw.Usc.T10.«s1788a», "e/5/B", some 13⟩], quote := "immediate family members of individuals described" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "e/5/D/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "e/5/D/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "e/5/D/iii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1788a», "e/5/D/iv", some 19⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1789 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1789»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1789», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "provide support services to support chaplain-led program for covered individual", refs := [⟨UsLaw.Usc.T10.«s1789», "b", some 1⟩, ⟨UsLaw.Usc.T10.«s1789», "c", some 2⟩], quote := "may provide support services described in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1789», "b", some 1⟩, rules := [{ kind := .definition, who := "support services", what := "costs of transportation, food, lodging, child care, supplies, fees, training materials", refs := [⟨UsLaw.Usc.T10.«s1789», "a", some 0⟩], quote := "support services referred to in subsection" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1789», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1789», "c/1", some 3⟩, rules := [{ kind := .definition, who := "covered individual", what := "member of the armed forces on active duty", quote := "a member of the armed forces" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1789», "c/2", some 4⟩, rules := [{ kind := .definition, who := "covered individual", what := "member of reserve components in active status", quote := "a member of the reserve components" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1789», "c/3", some 5⟩, rules := [{ kind := .definition, who := "covered individual", what := "dependent of individual described in paragraph (1) or (2)", refs := [⟨UsLaw.Usc.T10.«s1789», "c/1", some 3⟩, ⟨UsLaw.Usc.T10.«s1789», "c/2", some 4⟩], quote := "a dependent of an individual described" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1790 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1790»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1790», "", none⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "reimburse Secretary of Homeland Security for naturalization processing costs", amt := "<= $7,500,000 per fiscal year", quote := "may reimburse the Secretary of Homeland" }] }],
-    worded := [none] }
-
-noncomputable def c_s1791 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1791»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1791», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "operating funds for military child development should be >= 115% fee receipts", amt := ">= 115%", quote := "policy of Congress that the amount" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1791», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "allocate OSD-level funds for military child development programs through age 12", quote := "responsible for the allocation of Office" },
-        { kind := .prohibition, who := "Secretary of Defense", what := "delegate allocation responsibility to military departments", refs := [⟨UsLaw.Usc.T10.«s1791», "b", some 1⟩], quote := "may not delegate such responsibility to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1792 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1792»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe regulations implementing training program for child care employees", refs := [⟨UsLaw.Usc.T10.«s1792», "a/2", some 2⟩], quote := "shall prescribe regulations implementing a training" },
-        { kind := .effect, who := "child care employee", what := "satisfactory completion of training program is condition of employment", refs := [⟨UsLaw.Usc.T10.«s1792», "a/2", some 2⟩], quote := "completion of the training program shall" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require child care employee complete training program within six months", when := "<= 6 months after employment date", quote := "require that each child care employee" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "a/3/A", some 4⟩, rules := [{ kind := .effect, who := "training program", what := "cover early childhood development", refs := [⟨UsLaw.Usc.T10.«s1792», "a/1", some 1⟩], quote := "Early childhood development." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "a/3/B", some 5⟩, rules := [{ kind := .effect, who := "training program", what := "cover activities and disciplinary techniques appropriate to child ages", refs := [⟨UsLaw.Usc.T10.«s1792», "a/1", some 1⟩], quote := "Activities and disciplinary techniques appropriate to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "a/3/C", some 6⟩, rules := [{ kind := .effect, who := "training program", what := "cover child abuse prevention and detection", refs := [⟨UsLaw.Usc.T10.«s1792», "a/1", some 1⟩], quote := "Child abuse prevention and detection." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "a/3/D", some 7⟩, rules := [{ kind := .effect, who := "training program", what := "cover CPR and other emergency medical procedures", refs := [⟨UsLaw.Usc.T10.«s1792», "a/1", some 1⟩], quote := "Cardiopulmonary resuscitation and other emergency" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "b/1", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require training and curriculum development specialist at each center", quote := "require that at least one employee" },
-        { kind := .duty, who := "Secretary of Defense", what := "ensure training and curriculum specialists have appropriate credentials and experience", quote := "ensure that such employees have appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "b/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "b/2/A", some 11⟩, rules := [{ kind := .duty, who := "specialist in training and curriculum development", what := "conduct special teaching activities at center", refs := [⟨UsLaw.Usc.T10.«s1792», "b/1", some 9⟩], quote := "Special teaching activities at the center." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "b/2/B", some 12⟩, rules := [{ kind := .duty, who := "specialist in training and curriculum development", what := "provide daily oversight and instruction of other child care employees", refs := [⟨UsLaw.Usc.T10.«s1792», "b/1", some 9⟩], quote := "Daily oversight and instruction of other" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "b/2/C", some 13⟩, rules := [{ kind := .duty, who := "specialist in training and curriculum development", what := "provide daily assistance in preparation of lesson plans", refs := [⟨UsLaw.Usc.T10.«s1792», "b/1", some 9⟩], quote := "Daily assistance in the preparation of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "b/2/D", some 14⟩, rules := [{ kind := .duty, who := "specialist in training and curriculum development", what := "assist in center's child abuse prevention and detection program", refs := [⟨UsLaw.Usc.T10.«s1792», "b/1", some 9⟩], quote := "Assistance in the center’s child abuse" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "b/2/E", some 15⟩, rules := [{ kind := .duty, who := "specialist in training and curriculum development", what := "advise center director on performance of other child care employees", refs := [⟨UsLaw.Usc.T10.«s1792», "b/1", some 9⟩], quote := "Advising the director of the center" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "b/3", some 16⟩, rules := [{ kind := .effect, who := "specialist in training and curriculum development", what := "position is in competitive service", refs := [⟨UsLaw.Usc.T10.«s1792», "b/1", some 9⟩, ⟨UsLaw.Usc.T10.«s1792», "d", some 23⟩], quote := "shall be an employee in a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "c", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "c/1", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "c/1/A", some 19⟩, rules := [{ kind := .duty, who := "Department of Defense", what := "pay entry-level child care employees rate competitive with local non-Federal positions", refs := [⟨UsLaw.Usc.T10.«s1792», "c/2", some 21⟩, ⟨UsLaw.Usc.T10.«s1792», "c/3", some 22⟩], quote := "shall be paid a rate of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "c/1/B", some 20⟩, rules := [{ kind := .duty, who := "Department of Defense", what := "pay non-entry child care employees rate competitive with similar local employees", refs := [⟨UsLaw.Usc.T10.«s1792», "c/2", some 21⟩, ⟨UsLaw.Usc.T10.«s1792», "c/3", some 22⟩], quote := "shall be paid a rate of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "c/2", some 21⟩, rules := [{ kind := .prohibition, who := "Department of Defense", what := "pay child care employee below DoD civilian minimum hourly rate", refs := [⟨UsLaw.Usc.T10.«s1792», "c/1", some 18⟩], quote := "no employee shall receive a rate" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "c/3", some 22⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "use BLS monthly occupational employment and wage estimates", refs := [⟨UsLaw.Usc.T10.«s1792», "c/1", some 18⟩], quote := "Secretary shall use the metropolitan and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1792», "d", some 23⟩, rules := [{ kind := .definition, who := "competitive service position", what := "position in competitive service as defined in referenced law", quote := "“competitive service position” means a position" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s1793 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1793»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1793», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe regulations establishing child attendance fees based on family income", quote := "shall prescribe regulations establishing fees to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1793», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "authorize installation commanders to establish lower attendance fees", cond := ["prescribed rates not competitive with local centers"], refs := [⟨UsLaw.Usc.T10.«s1793», "a", some 0⟩], quote := "provide authority to installation commanders, on" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1793», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "require fee discount for subsequent children in a family", amt := "= 85% of full fee", refs := [⟨UsLaw.Usc.T10.«s1793», "a", some 0⟩], quote := "regulations prescribed pursuant to subsection (a)" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1793», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1793», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "charge no fee for first child of child care employee", quote := "For the first child, no fee." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1793», "d/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "charge discounted fee for subsequent children of child care employee", amt := "<= fee discounted under subsection (c)", refs := [⟨UsLaw.Usc.T10.«s1793», "c", some 2⟩], quote := "equal to or less than a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1793», "e", some 6⟩, rules := [{ kind := .prohibition, who := "family", what := "receive concurrent discounts under subsections (c) and (d)", refs := [⟨UsLaw.Usc.T10.«s1793», "c", some 2⟩, ⟨UsLaw.Usc.T10.«s1793», "d", some 3⟩], quote := "family may not receive discounts under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1794 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1794»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "maintain special task force to respond to widespread child abuse allegations", quote := "shall maintain a special task force" },
-        { kind := .duty, who := "special task force", what := "assist commander and parents in dealing with abuse allegations", quote := "task force shall provide assistance to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "maintain national reporting telephone number permitting anonymous reports", quote := "shall maintain a national telephone number" },
-        { kind := .power, who := "Secretary of Defense", what := "establish procedures for following up on complaints and information", refs := [⟨UsLaw.Usc.T10.«s1794», "b/1", some 2⟩], quote := "establish procedures for following up on" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "publicize hotline by posting in public areas of centers", refs := [⟨UsLaw.Usc.T10.«s1794», "b/1", some 2⟩], quote := "posting it in public areas of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "b/2/B", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "publicize hotline by providing to parents and guardians", refs := [⟨UsLaw.Usc.T10.«s1794», "b/1", some 2⟩], quote := "providing it to the parents and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "c", some 6⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe regulations requiring commander or task force seek local protective assistance", refs := [⟨UsLaw.Usc.T10.«s1794», "a", some 0⟩], quote := "shall prescribe regulations requiring that, in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "d", some 7⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe uniform regulations on safety and operating procedures at centers", quote := "shall prescribe regulations on safety and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "e", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require at least four unannounced inspections per year per center", amt := ">= 4 per year", quote := "inspected not less often than four" },
-        { kind := .duty, who := "Secretary of Defense", what := "require annual installation and annual major command inspections", amt := ">= 1 each per year", refs := [⟨UsLaw.Usc.T10.«s1794», "e", some 8⟩], quote := "At least one inspection a year" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "f", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "f/1", some 10⟩, rules := [{ kind := .duty, who := "Department of Defense", what := "remedy center safety, health, or welfare violation immediately", exc := ["non-life threatening waiver under paragraph (2)"], refs := [⟨UsLaw.Usc.T10.«s1794», "f/2", some 11⟩], quote := "violation of a safety, health, or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "f/2", some 11⟩, rules := [{ kind := .power, who := "commander of the major command", what := "waive immediate remedy requirement for non-life threatening violation", amt := "<= 90 days", refs := [⟨UsLaw.Usc.T10.«s1794», "f/1", some 10⟩], quote := "commander of the major command under" },
-        { kind := .duty, who := "Department of Defense", what := "close center if violation not remedied after 90 days", exc := ["waived by military department Secretary"], when := "end of 90-day period", refs := [⟨UsLaw.Usc.T10.«s1794», "f/2", some 11⟩], quote := "child development center shall be closed" },
-        { kind := .power, who := "Secretary of the military department", what := "waive center closure if violation not reasonably remediable or requires reconstruction", refs := [⟨UsLaw.Usc.T10.«s1794», "f/2", some 11⟩], quote := "Secretary of the military department concerned" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "g", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "g/1", some 13⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe regulations requiring center director notify parent within 24 hours", when := "<= 24 hours after employee learns", refs := [⟨UsLaw.Usc.T10.«s1794», "g/2", some 14⟩, ⟨UsLaw.Usc.T10.«s1794», "g/3", some 15⟩], quote := "require the director of a military" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "g/2", some 14⟩, rules := [{ kind := .exemption, who := "director of a military child development center", what := "notification requirement under paragraph (1)", cond := ["notification threatens integrity of law enforcement investigation"], refs := [⟨UsLaw.Usc.T10.«s1794», "g/1", some 13⟩], quote := "requirement under paragraph (1) shall not" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1794», "g/3", some 15⟩, rules := [{ kind := .definition, who := "covered incident", what := "alleged or suspected abuse or neglect of child at center", refs := [⟨UsLaw.Usc.T10.«s1794», "g/1", some 13⟩], quote := "“covered incident” means alleged or suspected" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1795 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1795»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1795», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require establishment of parent board at each center", refs := [⟨UsLaw.Usc.T10.«s1795», "b", some 1⟩], quote := "require that there be established at" },
-        { kind := .duty, who := "board of parents", what := "meet periodically with staff and installation commander", quote := "board shall meet periodically with staff" },
-        { kind := .duty, who := "board of parents and center staff", what := "coordinate parent participation program", refs := [⟨UsLaw.Usc.T10.«s1795», "b", some 1⟩], quote := "responsible for coordinating the parent participation" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1795», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require establishment of parent participation program at each center", quote := "require the establishment of a parent" },
-        { kind := .power, who := "Secretary of Defense", what := "establish lower attendance fees for participating parents", refs := [⟨UsLaw.Usc.T10.«s1795», "b", some 1⟩], quote := "may establish fees for attendance of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1796 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1796»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1796», "", none⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "provide assistance to family home day care providers", quote := "may use appropriated funds available for" },
-        { kind := .power, who := "Secretary of Defense", what := "prescribe regulations for provision of day care provider assistance", quote := "Secretary shall prescribe regulations for the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1797 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1797»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1797», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require centers meet standards for accreditation by national accrediting body", quote := "require that all military child development" }] }],
-    worded := [none] }
-
-noncomputable def c_s1798 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1798»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "provide financial assistance to eligible civilian provider", cond := ["criteria in paragraphs (1)–(3) met"], refs := [⟨UsLaw.Usc.T10.«s1798», "b", some 4⟩, ⟨UsLaw.Usc.T10.«s1798», "c", some 16⟩], quote := "may provide financial assistance to an" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "b/1", some 5⟩, rules := [{ kind := .effect, who := "provider of child care services or youth program services", what := "eligibility requires licensing under applicable State and local law", refs := [⟨UsLaw.Usc.T10.«s1798», "a", some 0⟩], quote := "licensed to provide those services under" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "b/2", some 6⟩, rules := [{ kind := .effect, who := "provider of child care services or youth program services", what := "eligibility requires prior service to military members or US employees", refs := [⟨UsLaw.Usc.T10.«s1798», "a", some 0⟩], quote := "has previously provided such services for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "b/3/A", some 8⟩, rules := [{ kind := .effect, who := "provider of child care services or youth program services", what := "eligibility satisfied by being family home day care provider", refs := [⟨UsLaw.Usc.T10.«s1798», "a", some 0⟩], quote := "is a family home day care" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "b/3/B", some 9⟩, rules := [{ kind := .effect, who := "provider of child care services or youth program services", what := "eligibility satisfied by qualifying under clauses (i)–(vi)", refs := [⟨UsLaw.Usc.T10.«s1798», "a", some 0⟩], quote := "is a provider of family child" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "b/3/B/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "b/3/B/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "b/3/B/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "b/3/B/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "b/3/B/v", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "b/3/B/vi", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "c", some 16⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "use operation and maintenance funds to provide financial assistance", refs := [⟨UsLaw.Usc.T10.«s1798», "a", some 0⟩], quote := "use any funds appropriated to the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1798», "d", some 17⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "annually review amount of financial assistance provided under this section", when := "annually", refs := [⟨UsLaw.Usc.T10.«s1798», "a", some 0⟩], quote := "Secretary shall annually review the amount" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s1799 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1799»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1799», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "authorize child care or youth program participation by otherwise ineligible youth | under: age 19", refs := [⟨UsLaw.Usc.T10.«s1799», "b", some 1⟩], quote := "may authorize participation in child care" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1799», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "limit participation authorization to situations promoting subsection (c) objectives", refs := [⟨UsLaw.Usc.T10.«s1799», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s1799», "c", some 2⟩], quote := "Authorization of participation in a program" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1799», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1799», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1799», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1799», "c/3", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1800 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s1800»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s1800», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s1800», "1", some 0⟩, rules := [{ kind := .definition, who := "military child development center", what := "installation child care facility for military members or operated by military department", quote := "“military child development center” means a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1800», "2", some 1⟩, rules := [{ kind := .definition, who := "family home day care", what := "home-based child care for armed forces by certified individual for compensation", quote := "“family home day care” means home-based" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1800», "3", some 2⟩, rules := [{ kind := .definition, who := "child care employee", what := "civilian DoD employee employed in military child development center", quote := "“child care employee” means a civilian" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s1800», "4", some 3⟩, rules := [{ kind := .definition, who := "child care fee receipts", what := "nonappropriated funds derived from fees paid by armed forces members", quote := "“child care fee receipts” means those" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s2001 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2001»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2001», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2001», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure military department Secretaries conduct human relations training programs", refs := [⟨UsLaw.Usc.T10.«s2001», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T10.«s2001», "a/1/C", some 4⟩], quote := "shall ensure that the Secretary of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2001», "a/1/B", some 3⟩, rules := [{ kind := .effect, who := "human relations training", what := "include race relations, equal opportunity, gender discrimination, hate groups", refs := [⟨UsLaw.Usc.T10.«s2001», "a/1/A", some 2⟩], quote := "Matters covered by such training include" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2001», "a/1/C", some 4⟩, rules := [{ kind := .duty, who := "military department", what := "provide human relations training during basic training and regularly thereafter", refs := [⟨UsLaw.Usc.T10.«s2001», "a/1/A", some 2⟩], quote := "provided during basic training (or other" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2001», "a/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure unit commanders are aware of responsibility preventing discriminatory activity", quote := "ensure that a unit commander is" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2001», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2001», "b/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure prospective recruits receive information on oath and constitutional guarantees", refs := [⟨UsLaw.Usc.T10.«s2001», "b/2", some 8⟩], quote := "provided information concerning the meaning of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2001», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure prospective recruits told to decline entry if cannot support guarantees", refs := [⟨UsLaw.Usc.T10.«s2001», "b/1", some 7⟩], quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s2002 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2002»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2002», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense or Secretary of Homeland Security", what := "provide language training in designated facilities to military dependent", refs := [⟨UsLaw.Usc.T10.«s2002», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2002», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2002», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s2002», "b", some 4⟩], quote := "language training may be provided in—" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2002», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2002», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2002», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2002», "b", some 4⟩, rules := [{ kind := .definition, who := "dependent", what := "as defined in referenced law", quote := "“dependent” has the same meaning that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s2003 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2003»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2003», "", none⟩, rules := [{ kind := .effect, who := "member of an armed force", what := "pilot rating or designation requires completing approved undergraduate pilot course", quote := "member of an armed force must" }] }],
-    worded := [none] }
-
-noncomputable def c_s2004 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2004»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of each military department", what := "detail commissioned officers and enlisted members to law schools", refs := [⟨UsLaw.Usc.T10.«s2004», "b", some 4⟩], quote := "may, under regulations prescribed by" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "fund educational expenses for members detailed under paragraph (1)", refs := [⟨UsLaw.Usc.T10.«s2004», "a/1", some 1⟩], quote := "may fund educational expenses for" },
-        { kind := .prohibition, who := "each military department", what := "detail no more than 25 members to commence training yearly", amt := "25 members", quote := "Not more than 25 officers" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "detail members under paragraph (1) without funding educational expenses", refs := [⟨UsLaw.Usc.T10.«s2004», "a/1", some 1⟩], quote := "may also detail members under paragraph" },
-        { kind := .exemption, who := "member detailed without educational funding", what := "not count against the 25-member fiscal year limitation", refs := [⟨UsLaw.Usc.T10.«s2004», "a/2", some 2⟩], quote := "shall not count against the limitation" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "b/1/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "b/1/A/i", some 7⟩, rules := [{ kind := .right, who := "officer", what := "qualify for funded detail", cond := ["citizen of US", "served 2 to 6 years active duty", "pay grade O-3 or below", "signs agreement"], refs := [⟨UsLaw.Usc.T10.«s2004», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2004», "b/3", some 13⟩], quote := "have served on active duty for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "b/1/A/ii", some 8⟩, rules := [{ kind := .right, who := "enlisted member", what := "qualify for funded detail", cond := ["citizen of US", "served 4 to 10 years active duty", "pay grade E-5 through E-7", "meets commissioning requirements", "signs agreement"], refs := [⟨UsLaw.Usc.T10.«s2004», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2004», "b/2", some 12⟩, ⟨UsLaw.Usc.T10.«s2004», "b/3", some 13⟩], quote := "have served on active duty for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "b/1/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "b/1/B/i", some 10⟩, rules := [{ kind := .right, who := "officer", what := "qualify for unfunded detail", cond := ["citizen of US", "served 2 to 8 years active duty", "pay grade O-3 or below", "signs agreement"], refs := [⟨UsLaw.Usc.T10.«s2004», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s2004», "b/3", some 13⟩], quote := "have served on active duty for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "b/1/B/ii", some 11⟩, rules := [{ kind := .right, who := "enlisted member", what := "qualify for unfunded detail", cond := ["citizen of US", "served 4 to 10 years active duty", "pay grade E-5 through E-7", "meets commissioning requirements", "signs agreement"], refs := [⟨UsLaw.Usc.T10.«s2004», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s2004», "b/2", some 12⟩, ⟨UsLaw.Usc.T10.«s2004», "b/3", some 13⟩], quote := "have served on active duty for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "b/2", some 12⟩, rules := [{ kind := .duty, who := "enlisted member", what := "meet all requirements for commission acceptance", quote := "meet all requirements for acceptance of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "b/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "b/3/A", some 14⟩, rules := [{ kind := .duty, who := "detailed member", what := "complete the educational course of legal training", exc := ["sooner separated"], quote := "complete the educational course of legal" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "b/3/B", some 15⟩, rules := [{ kind := .duty, who := "detailed member", what := "accept transfer or detail as judge advocate upon completion", exc := ["sooner separated"], quote := "accept transfer or detail as a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "b/3/C", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "b/3/C/i", some 17⟩, rules := [{ kind := .duty, who := "funded detailed member", what := "serve on active duty two years per year of training", exc := ["sooner separated"], refs := [⟨UsLaw.Usc.T10.«s2004», "a/2", some 2⟩], quote := "two years for each year or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "b/3/C/ii", some 18⟩, rules := [{ kind := .duty, who := "unfunded detailed member", what := "serve on active duty one year per year of training", exc := ["sooner separated"], refs := [⟨UsLaw.Usc.T10.«s2004», "a/3", some 3⟩], quote := "one year for each year or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "c", some 19⟩, rules := [{ kind := .duty, who := "Secretary of the military department concerned", what := "select officers and enlisted members on a competitive basis", refs := [⟨UsLaw.Usc.T10.«s2004», "a", some 0⟩], quote := "shall be selected on a competitive" },
-        { kind := .effect, who := "service obligation under subsection (b)", what := "addition to any service obligation under other law or agreement", refs := [⟨UsLaw.Usc.T10.«s2004», "b", some 4⟩], quote := "shall be in addition to any" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "d", some 20⟩, rules := [{ kind := .effect, who := "military department appropriations", what := "pay expenses incident to detail of members under this section", quote := "shall be paid from any funds" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "e", some 21⟩, rules := [{ kind := .duty, who := "dropped member", what := "perform active duty capacity per regulations", amt := "max 1 year per training year", quote := "may be required to perform active" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004», "f", some 22⟩, rules := [{ kind := .prohibition, who := "Secretary of a military department", what := "enter detail agreement while involuntary induction is authorized", quote := "No agreement detailing any officer or" },
-        { kind := .effect, who := "detail agreement", what := "remain valid if entered when involuntary induction not authorized", quote := "Nothing in this subsection shall affect" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s2004a : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2004a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of each military department", what := "detail commissioned officers as students at medical schools", quote := "may detail commissioned officers of the" },
-        { kind := .prohibition, who := "each military department", what := "detail no more than 25 officers to commence training yearly", amt := "25 officers", quote := "No more than 25 officers" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "b/1", some 2⟩, rules := [{ kind := .right, who := "officer", what := "qualify for medical detail", cond := ["citizen of US", "served 2 to 6 years active duty", "pay grade O-3 or below", "signs agreement"], refs := [⟨UsLaw.Usc.T10.«s2004a», "b/2", some 3⟩], quote := "have served on active duty for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "detailed officer", what := "complete the educational course of medical training", exc := ["sooner separated"], quote := "complete the educational course of medical" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "b/2/B", some 5⟩, rules := [{ kind := .duty, who := "detailed officer", what := "accept transfer or detail as medical officer upon completion", exc := ["sooner separated"], quote := "accept transfer or detail as a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "b/2/C", some 6⟩, rules := [{ kind := .duty, who := "detailed officer", what := "agree to serve on active duty or Selected Reserve", exc := ["sooner separated"], refs := [⟨UsLaw.Usc.T10.«s2004a», "c", some 7⟩], quote := "agree to serve, following completion" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "c", some 7⟩, rules := [{ kind := .duty, who := "detailed officer", what := "serve on active duty two years per year of training", exc := ["agreement authorizes Selected Reserve service"], quote := "shall serve on active duty for" },
-        { kind := .duty, who := "detailed officer authorized Selected Reserve", what := "serve three years in Selected Reserve per uncompleted training year", cond := ["authorized to complete remaining obligation in Reserve"], quote := "shall serve three years in the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "d", some 8⟩, rules := [{ kind := .duty, who := "Secretary of the military department concerned", what := "select officers for medical training on a competitive basis", refs := [⟨UsLaw.Usc.T10.«s2004a», "a", some 0⟩], quote := "shall be selected on a competitive" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "e", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "e/1", some 10⟩, rules := [{ kind := .effect, who := "commissioned officer detailed under subsection (a)", what := "appointment as regular officer in grade of second lieutenant or ensign", refs := [⟨UsLaw.Usc.T10.«s2004a», "a", some 0⟩], quote := "shall be appointed as a regular" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "e/2", some 11⟩, rules := [{ kind := .right, who := "officer with higher prior active service basic pay rate", what := "receive basic pay based on former grade and service years", quote := "shall be paid basic pay based" },
-        { kind := .effect, who := "basic pay based on former grade", what := "increase on January 1 by average basic pay increase percentage", quote := "shall be increased on January 1" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "f", some 12⟩, rules := [{ kind := .effect, who := "service obligation under subsection (b)", what := "addition to any service obligation under other law or agreement", refs := [⟨UsLaw.Usc.T10.«s2004a», "b", some 1⟩], quote := "shall be in addition to any" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "g", some 13⟩, rules := [{ kind := .effect, who := "military department appropriations", what := "pay expenses incident to detail of officers under this section", quote := "shall be paid from any funds" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "h", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "h/1", some 15⟩, rules := [{ kind := .duty, who := "dropped officer", what := "perform active duty capacity per regulations", refs := [⟨UsLaw.Usc.T10.«s2004a», "a", some 0⟩], quote := "may be required to perform active" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "h/2", some 16⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "require dropped officer active duty exceeding one year per training year", amt := "max 1 year per training year", refs := [⟨UsLaw.Usc.T10.«s2004a», "h/1", some 15⟩], quote := "In no case shall an officer" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004a», "i", some 17⟩, rules := [{ kind := .prohibition, who := "Secretary of a military department", what := "enter medical detail agreement while involuntary induction is authorized", quote := "No agreement detailing an officer of" },
-        { kind := .effect, who := "medical detail agreement", what := "remain valid if entered when involuntary induction not authorized", quote := "Nothing in this subsection shall affect" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s2004b : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2004b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of each military department", what := "detail commissioned officers to accredited schools of psychology", quote := "may detail commissioned officers of the" },
-        { kind := .prohibition, who := "each military department", what := "detail no more than 25 officers to commence training yearly", amt := "25 officers", quote := "No more than 25 officers" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "b/1", some 2⟩, rules := [{ kind := .right, who := "officer", what := "qualify for psychology detail", cond := ["citizen of US", "served 2 to 6 years active duty", "pay grade O-3 or below", "signs agreement"], refs := [⟨UsLaw.Usc.T10.«s2004b», "b/2", some 3⟩], quote := "have served on active duty for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "detailed officer", what := "complete educational course of psychological training", exc := ["sooner separated"], quote := "complete the educational course of psychological" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "b/2/B", some 5⟩, rules := [{ kind := .duty, who := "detailed officer", what := "accept transfer or detail as commissioned officer upon completion", exc := ["sooner separated"], quote := "accept transfer or detail as a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "b/2/C", some 6⟩, rules := [{ kind := .duty, who := "detailed officer", what := "agree to serve on active duty or Selected Reserve", exc := ["sooner separated"], refs := [⟨UsLaw.Usc.T10.«s2004b», "c", some 7⟩], quote := "agree to serve, following completion" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "c/1", some 8⟩, rules := [{ kind := .duty, who := "detailed officer", what := "serve on active duty two years per year of training", exc := ["agreement authorizes Selected Reserve service"], refs := [⟨UsLaw.Usc.T10.«s2004b», "c/2", some 9⟩], quote := "shall serve on active duty for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "c/2", some 9⟩, rules := [{ kind := .permission, who := "Secretary of a military department", what := "authorize officer to complete remaining service obligation in Selected Reserve", quote := "may authorize the officer to serve" },
-        { kind := .duty, who := "detailed officer authorized Selected Reserve", what := "serve three years in Selected Reserve per uncompleted training year", refs := [⟨UsLaw.Usc.T10.«s2004b», "a", some 0⟩], quote := "shall serve three years in the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "d", some 10⟩, rules := [{ kind := .duty, who := "Secretary of the military department concerned", what := "select officers for psychology training on a competitive basis", refs := [⟨UsLaw.Usc.T10.«s2004b», "a", some 0⟩], quote := "shall be selected on a competitive" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "e", some 11⟩, rules := [{ kind := .effect, who := "service obligation under subsection (b)", what := "addition to any service obligation under other law or agreement", refs := [⟨UsLaw.Usc.T10.«s2004b», "b", some 1⟩], quote := "shall be in addition to any" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "f", some 12⟩, rules := [{ kind := .effect, who := "military department appropriations", what := "pay expenses incident to detail of officers under this section", quote := "shall be paid from any funds" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "g", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "g/1", some 14⟩, rules := [{ kind := .duty, who := "dropped officer", what := "perform active duty capacity per regulations", refs := [⟨UsLaw.Usc.T10.«s2004b», "a", some 0⟩], quote := "may be required to perform active" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "g/2", some 15⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "require dropped officer active duty exceeding one year per training year", amt := "max 1 year per training year", refs := [⟨UsLaw.Usc.T10.«s2004b», "g/1", some 14⟩], quote := "In no case shall an officer" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004b», "h", some 16⟩, rules := [{ kind := .prohibition, who := "Secretary of a military department", what := "enter psychology detail agreement while involuntary induction is authorized", quote := "No agreement detailing an officer of" },
-        { kind := .effect, who := "psychology detail agreement", what := "remain valid if entered when involuntary induction not authorized", quote := "Nothing in this subsection shall affect" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s2004c : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2004c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of each military department", what := "detail commissioned officers and enlisted members to chaplaincy graduate training", quote := "may detail commissioned officers and enlisted" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "fund educational expenses for members detailed under paragraph (1)", refs := [⟨UsLaw.Usc.T10.«s2004c», "a/1", some 1⟩], quote := "may fund educational expenses for" },
-        { kind := .prohibition, who := "each military department", what := "detail no more than 25 members to commence training yearly", amt := "25 members", quote := "Not more than 25 officers" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "detail members under paragraph (1) without funding educational expenses", refs := [⟨UsLaw.Usc.T10.«s2004c», "a/1", some 1⟩], quote := "may also detail members under paragraph" },
-        { kind := .exemption, who := "member detailed without educational funding", what := "not count against the 25-member fiscal year limitation", refs := [⟨UsLaw.Usc.T10.«s2004c», "a/2", some 2⟩], quote := "shall not count against the limitation" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "b/1/A", some 6⟩, rules := [{ kind := .right, who := "officer", what := "qualify for chaplaincy detail", cond := ["citizen of US", "served 2 to 8 years active duty", "pay grade O-3 or below", "signs agreement"], refs := [⟨UsLaw.Usc.T10.«s2004c», "b/3", some 9⟩], quote := "have served on active duty for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "b/1/B", some 7⟩, rules := [{ kind := .right, who := "enlisted member", what := "qualify for chaplaincy detail", cond := ["citizen of US", "served 4 to 10 years active duty", "pay grade E-5 or above", "meets commissioning requirements", "signs agreement"], refs := [⟨UsLaw.Usc.T10.«s2004c», "b/2", some 8⟩, ⟨UsLaw.Usc.T10.«s2004c», "b/3", some 9⟩], quote := "have served on active duty for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "b/2", some 8⟩, rules := [{ kind := .duty, who := "enlisted member", what := "meet all requirements for commission acceptance", quote := "meet all requirements for acceptance of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "b/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "b/3/A", some 10⟩, rules := [{ kind := .duty, who := "detailed member", what := "complete educational course of chaplaincy training", exc := ["sooner separated"], quote := "complete the educational course of chaplaincy" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "b/3/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "b/3/B/i", some 12⟩, rules := [{ kind := .duty, who := "detailed member", what := "agree to inactivation upon detail completion", cond := ["department carries out referenced program", "unless: sooner separated"], refs := [⟨UsLaw.Usc.T10.«s2004c», "b/3/B", some 11⟩], quote := "agree to be inactivated for a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "b/3/B/ii", some 13⟩, rules := [{ kind := .duty, who := "detailed member", what := "accept transfer or detail as chaplain upon completion of inactivation", cond := ["department carries out referenced program", "unless: sooner separated"], refs := [⟨UsLaw.Usc.T10.«s2004c», "b/3/B/i", some 12⟩], quote := "accept transfer or detail as a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "c", some 14⟩, rules := [{ kind := .prohibition, who := "military department", what := "credit completing officer with constructive service exceeding four years", amt := "max 4 years", quote := "may not be credited with more" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "d", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "d/1", some 16⟩, rules := [{ kind := .duty, who := "detailed member", what := "serve on active duty two years per year of training", exc := ["authorized Selected Reserve service"], amt := "max 6 years", refs := [⟨UsLaw.Usc.T10.«s2004c», "d/2", some 17⟩], quote := "shall serve on active duty for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "d/2", some 17⟩, rules := [{ kind := .permission, who := "Secretary of a military department", what := "authorize member to complete remaining service obligation in Selected Reserve", quote := "may authorize the officer or enlisted" },
-        { kind := .duty, who := "detailed member authorized Selected Reserve", what := "serve three years in Selected Reserve per uncompleted training year", amt := "max 9 years", refs := [⟨UsLaw.Usc.T10.«s2004c», "a", some 0⟩], quote := "shall serve three years in the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "e", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "e/1", some 19⟩, rules := [{ kind := .duty, who := "Secretary of the military department concerned", what := "select officers and enlisted members on a competitive basis", refs := [⟨UsLaw.Usc.T10.«s2004c», "a", some 0⟩], quote := "on a competitive basis" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "e/2", some 20⟩, rules := [{ kind := .duty, who := "Secretary of the military department concerned", what := "select members without regard to ordination or seminary duration", refs := [⟨UsLaw.Usc.T10.«s2004c», "a", some 0⟩], quote := "without regard to the duration of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "e/3", some 21⟩, rules := [{ kind := .duty, who := "Secretary of the military department concerned", what := "select members based on armed forces needs", refs := [⟨UsLaw.Usc.T10.«s2004c», "a", some 0⟩], quote := "based on the needs of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "f", some 22⟩, rules := [{ kind := .effect, who := "service obligation under subsection (b)", what := "addition to obligations under other provisions, capped at nine years", amt := "max 9 years", refs := [⟨UsLaw.Usc.T10.«s2004c», "b", some 4⟩], quote := "shall be in addition to any" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "g", some 23⟩, rules := [{ kind := .effect, who := "military department appropriations", what := "pay expenses incident to detail under this section", quote := "shall be paid from any funds" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "h", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "h/1", some 25⟩, rules := [{ kind := .duty, who := "dropped member", what := "perform active duty capacity per regulations", amt := "max 1 year per training year", refs := [⟨UsLaw.Usc.T10.«s2004c», "a", some 0⟩], quote := "perform active duty in an appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "h/2", some 26⟩, rules := [{ kind := .duty, who := "dropped member", what := "repay detail expenses paid under subsection (g)", refs := [⟨UsLaw.Usc.T10.«s2004c», "g", some 23⟩], quote := "repay the expenses incident to the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "i", some 27⟩, rules := [{ kind := .prohibition, who := "Secretary of a military department", what := "enter chaplaincy detail agreement while involuntary induction is authorized", quote := "No agreement detailing an officer or" },
-        { kind := .effect, who := "chaplaincy detail agreement", what := "remain valid if entered when involuntary induction not authorized", quote := "Nothing in this subsection shall affect" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "j", some 28⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit annual report on chaplaincy details to armed services committees", when := "by March 31, 2027, and annually for five years", refs := [⟨UsLaw.Usc.T10.«s2004c», "j/1", some 29⟩, ⟨UsLaw.Usc.T10.«s2004c», "j/2", some 30⟩, ⟨UsLaw.Usc.T10.«s2004c», "j/3", some 31⟩, ⟨UsLaw.Usc.T10.«s2004c», "j/4", some 32⟩, ⟨UsLaw.Usc.T10.«s2004c», "j/5", some 33⟩, ⟨UsLaw.Usc.T10.«s2004c», "j/6", some 34⟩], quote := "shall submit to the Committees on" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "j/1", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "j/2", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "j/3", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "j/4", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "j/5", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2004c», "j/6", some 34⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s2005 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2005»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2005», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2005», "a/1", some 1⟩, rules := [{ kind := .duty, who := "person", what := "complete educational requirements and serve on active duty", refs := [⟨UsLaw.Usc.T10.«s2005», "a", some 0⟩], quote := "to complete the educational requirements" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2005», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person", what := "serve on active duty if failing educational requirements", refs := [⟨UsLaw.Usc.T10.«s2005», "a", some 0⟩], quote := "will serve on active duty" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2005», "a/3", some 3⟩, rules := [{ kind := .effect, who := "person", what := "subject to statutory repayment provisions", cond := ["fails active duty or paragraph (4) conditions"], refs := [⟨UsLaw.Usc.T10.«s2005», "a/4", some 4⟩, ⟨UsLaw.Usc.T37.«s303a», "e", some 9⟩, ⟨UsLaw.Usc.T37.«s373», "", none⟩], quote := "subject to the repayment provisions of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2005», "a/4", some 4⟩, rules := [{ kind := .power, who := "Secretary concerned", what := "prescribe other terms and conditions", refs := [⟨UsLaw.Usc.T10.«s2005», "a", some 0⟩], quote := "Secretary concerned may prescribe to protect" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2005», "b", some 5⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "determine period of active duty to be served", refs := [⟨UsLaw.Usc.T10.«s2005», "a", some 0⟩], quote := "The Secretary concerned shall determine" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2005», "c", some 6⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "require person enter into subsection (a) agreement", refs := [⟨UsLaw.Usc.T10.«s2005», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2107», "", none⟩, ⟨UsLaw.Usc.T10.«s2107a», "", none⟩, ⟨UsLaw.Usc.T37.«s303a», "e", some 9⟩, ⟨UsLaw.Usc.T37.«s373», "", none⟩], quote := "the Secretary concerned shall require that" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2005», "d", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2005», "d/1", some 8⟩, rules := [{ kind := .definition, who := "advanced education", what := "education or training above secondary level excluding certain technical training", scope := "/us/usc/t10/s2005", quote := "The term “advanced education” means education" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2005», "d/2", some 9⟩, rules := [{ kind := .definition, who := "assistance", what := "direct provision, reimbursement, or payment for course of advanced education", scope := "/us/usc/t10/s2005", quote := "The term “assistance” means the direct" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2005», "d/3", some 10⟩, rules := [{ kind := .definition, who := "cost of advanced education", what := "costs directly attributable to education under regulations, excluding pay", scope := "/us/usc/t10/s2005", quote := "The term “cost of advanced education” means" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s2006 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2006»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "a", some 0⟩, rules := [{ kind := .establishment, who := "Department of Defense Education Benefits Fund", what := "fund established on Treasury books to finance armed forces education liabilities", quote := "There is established on the books of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "b/1", some 2⟩, rules := [{ kind := .definition, who := "armed forces education liabilities", what := "liabilities for benefits under specified title 38 and title 10 provisions", scope := "/us/usc/t10/s2006", refs := [⟨UsLaw.Usc.T10.«s510», "e/3", some 16⟩, ⟨UsLaw.Usc.T10.«s510», "e/4", some 17⟩], quote := "The term “armed forces education liabilities” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "b/2/A", some 4⟩, rules := [{ kind := .definition, who := "normal cost", what := "includes present value of benefits for increased assistance under referenced law", scope := "/us/usc/t10/s2006", quote := "The present value of the future benefits" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "b/2/B", some 5⟩, rules := [{ kind := .definition, who := "normal cost", what := "includes present value of benefits under subchapter III of chapter 30", scope := "/us/usc/t10/s2006", refs := [⟨UsLaw.Usc.T10.«s2006», "b/2/B/i", some 6⟩, ⟨UsLaw.Usc.T10.«s2006», "b/2/B/ii", some 7⟩], quote := "The present value of the future benefits payable" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "b/2/B/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "b/2/B/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "b/2/C", some 8⟩, rules := [{ kind := .definition, who := "normal cost", what := "includes present value of DoD benefits under chapters 1606 and 1607", scope := "/us/usc/t10/s2006", quote := "The present value of the future Department" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "b/2/D", some 9⟩, rules := [{ kind := .definition, who := "normal cost", what := "includes present value of DoD benefits for transferred chapter 30 entitlement", scope := "/us/usc/t10/s2006", refs := [⟨UsLaw.Usc.T38.«s3020», "", none⟩], quote := "The present value of future benefits payable" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "b/2/E", some 10⟩, rules := [{ kind := .definition, who := "normal cost", what := "includes present value of benefits under section 510(e)(3) and (4)", scope := "/us/usc/t10/s2006", quote := "The present value of future benefits payable" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "b/2/F", some 11⟩, rules := [{ kind := .definition, who := "normal cost", what := "includes present value of benefits for authorized increased assistance amounts", scope := "/us/usc/t10/s2006", quote := "The present value of any future benefits" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "c/1", some 13⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "deposit payments by Secretary of Defense and Coast Guard Secretary", refs := [⟨UsLaw.Usc.T10.«s2006», "f", some 24⟩], quote := "Amounts paid into the Fund by" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "c/2", some 14⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "deposit into Fund any amount appropriated to Fund", quote := "Any amount appropriated to the Fund." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "c/3", some 15⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "deposit into Fund any return on investment of Fund assets", quote := "Any return on investment of the assets" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "d", some 16⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "transfer amounts necessary for armed forces education liabilities", refs := [⟨UsLaw.Usc.T10.«s2006», "g", some 30⟩], quote := "The Secretary of the Treasury shall transfer" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "e/1", some 18⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "carry out periodic actuarial valuations of specified educational programs", refs := [⟨UsLaw.Usc.T10.«s2006», "b/1", some 2⟩], quote := "The Secretary of Defense shall carry out" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "e/2", some 19⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "estimate normal cost for next fiscal year", quote := "the Secretary of Defense shall estimate the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "e/3", some 20⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "determine amortization methodology and schedule for benefit changes", cond := ["change in benefits increases or decreases present value"], refs := [⟨UsLaw.Usc.T10.«s2006», "b/1", some 2⟩], quote := "the Secretary of Defense shall determine an" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "e/4", some 21⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "determine amortization methodology and schedule for actuarial gain or loss", cond := ["actuarial gain or loss based on changed assumptions"], quote := "the Secretary shall determine an amortization methodology" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "e/5", some 22⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "determine amount needed to be appropriated for next fiscal year", refs := [⟨UsLaw.Usc.T10.«s2006», "e/2", some 19⟩, ⟨UsLaw.Usc.T10.«s2006», "e/3", some 20⟩, ⟨UsLaw.Usc.T10.«s2006», "e/4", some 21⟩, ⟨UsLaw.Usc.T10.«s2006», "f", some 24⟩], quote := "the Secretary of Defense shall determine the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "e/6", some 23⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "make determinations using Board of Actuaries approved methods and assumptions", refs := [⟨UsLaw.Usc.T10.«s2006», "e", some 17⟩], quote := "All determinations under this subsection shall be" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "f/1", some 25⟩, rules := [{ kind := .duty, who := "Secretary of Defense and Coast Guard Secretary", what := "pay actual total normal cost for preceding month into Fund", when := "each month", refs := [⟨UsLaw.Usc.T10.«s2006», "b/1", some 2⟩], quote := "shall pay into the Fund each month" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "f/2", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "f/2/A", some 27⟩, rules := [{ kind := .duty, who := "Secretary of Defense and Coast Guard Secretary", what := "pay amortization amount resulting from change in benefits", when := "at beginning of each fiscal year", refs := [⟨UsLaw.Usc.T10.«s2006», "e/3", some 20⟩], quote := "The amount of the payment for that" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "f/2/B", some 28⟩, rules := [{ kind := .duty, who := "Secretary of Defense and Coast Guard Secretary", what := "pay amortization amount for actuarial gain or loss", when := "at beginning of each fiscal year", refs := [⟨UsLaw.Usc.T10.«s2006», "e/4", some 21⟩], quote := "The amount of the payment for that year, if any, for the amortization of any actuarial" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "f/3", some 29⟩, rules := [{ kind := .effect, who := "Fund payments", what := "paid from appropriations available for pay of members of armed forces", refs := [⟨UsLaw.Usc.T10.«s2006», "f", some 24⟩], quote := "Amounts paid into the Fund under this" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006», "g", some 30⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "invest unneeded portion of Fund in public debt securities", quote := "The Secretary of the Treasury shall invest" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30] }
-
-noncomputable def c_s2006a : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2006a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "a/1", some 1⟩, rules := [{ kind := .permission, who := "eligible individual", what := "use assistance for eligible program under Higher Education Act of 1965", exc := ["waiver granted under subsection (b)"], refs := [⟨UsLaw.Usc.T10.«s2006a», "b", some 4⟩], quote := "only use such assistance for educational expenses" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "a/2", some 2⟩, rules := [{ kind := .permission, who := "eligible individual", what := "use assistance for program meeting State licensure or certification requirements", exc := ["waiver granted under subsection (b)"], refs := [⟨UsLaw.Usc.T10.«s2006a», "b", some 4⟩], quote := "meets the instructional curriculum licensure or certification" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "a/3", some 3⟩, rules := [{ kind := .permission, who := "eligible individual", what := "use assistance for program approved or licensed by State board or agency", exc := ["waiver granted under subsection (b)"], refs := [⟨UsLaw.Usc.T10.«s2006a», "b", some 4⟩], quote := "approved or licensed by such State board" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "b", some 4⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "authorize by regulation use of assistance for non-subsection (a) programs", refs := [⟨UsLaw.Usc.T10.«s2006a», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2006a», "b/1", some 5⟩, ⟨UsLaw.Usc.T10.«s2006a», "b/2", some 6⟩, ⟨UsLaw.Usc.T10.«s2006a», "b/3", some 7⟩, ⟨UsLaw.Usc.T10.«s2006a», "b/4", some 8⟩], quote := "The Secretary of Defense may, by regulation" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "c/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "c/1/A", some 11⟩, rules := [{ kind := .definition, who := "Department of Defense educational assistance programs and authorities covered by this section", what := "includes military spouse education and training assistance programs", scope := "/us/usc/t10/s2006a", quote := "The programs to assist military spouses in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "c/1/B", some 12⟩, rules := [{ kind := .definition, who := "Department of Defense educational assistance programs and authorities covered by this section", what := "includes authority to pay tuition for off-duty training or education", scope := "/us/usc/t10/s2006a", quote := "The authority to pay tuition for off-duty" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "c/1/C", some 13⟩, rules := [{ kind := .definition, who := "Department of Defense educational assistance programs and authorities covered by this section", what := "includes Selected Reserve educational assistance program", scope := "/us/usc/t10/s2006a", quote := "The program of educational assistance for members" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "c/1/D", some 14⟩, rules := [{ kind := .definition, who := "Department of Defense educational assistance programs and authorities covered by this section", what := "includes reserve component contingency operations educational assistance program", scope := "/us/usc/t10/s2006a", quote := "The program of educational assistance for reserve" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "c/1/E", some 15⟩, rules := [{ kind := .definition, who := "Department of Defense educational assistance programs and authorities covered by this section", what := "includes other DoD education or training programs designated by regulation", scope := "/us/usc/t10/s2006a", quote := "Any other program or authority of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2006a», "c/2", some 16⟩, rules := [{ kind := .definition, who := "institution of higher education", what := "meaning given in section 102 of Higher Education Act of 1965", scope := "/us/usc/t10/s2006a", quote := "The term “institution of higher education” has" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s2007 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2007»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary concerned", what := "pay all or portion of tuition or expenses for off-duty education", refs := [⟨UsLaw.Usc.T10.«s2007», "b", some 1⟩, ⟨UsLaw.Usc.T10.«s2007», "c", some 7⟩], quote := "the Secretary concerned may pay all or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary concerned", what := "pay active-duty commissioned officer charges without two-year service agreement", refs := [⟨UsLaw.Usc.T10.«s2007», "a", some 0⟩], quote := "the Secretary concerned may not pay charges" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "b/2", some 3⟩, rules := [{ kind := .power, who := "Secretary concerned", what := "reduce or waive active duty service obligation in specified circumstances", refs := [⟨UsLaw.Usc.T10.«s2007», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s2007», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T10.«s2007», "b/2/B", some 5⟩, ⟨UsLaw.Usc.T10.«s2007», "b/2/C", some 6⟩], quote := "the Secretary concerned may reduce or waive" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "b/2/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "b/2/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "b/2/C", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "c/1", some 8⟩, rules := [{ kind := .permission, who := "Secretary concerned", what := "pay tuition or expenses for member of Selected Reserve", refs := [⟨UsLaw.Usc.T10.«s2007», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2007», "c/3", some 10⟩, ⟨UsLaw.Usc.T10.«s2007», "c/5", some 12⟩], quote := "the Secretary concerned may pay the charges" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "c/2", some 9⟩, rules := [{ kind := .permission, who := "Secretary concerned", what := "pay tuition or expenses for qualified Individual Ready Reserve member", refs := [⟨UsLaw.Usc.T10.«s2007», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2007», "c/4", some 11⟩, ⟨UsLaw.Usc.T10.«s2007», "c/5", some 12⟩], quote := "the Secretary concerned may pay the charges" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "c/3", some 10⟩, rules := [{ kind := .prohibition, who := "Secretary concerned", what := "pay Selected Reserve officer charges without 4-year service agreement", refs := [⟨UsLaw.Usc.T10.«s2007», "c/1", some 8⟩], quote := "The Secretary concerned may not pay charges" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "c/4", some 11⟩, rules := [{ kind := .prohibition, who := "Secretary concerned", what := "pay Individual Ready Reserve officer charges without 4-year service agreement", refs := [⟨UsLaw.Usc.T10.«s2007», "c/2", some 9⟩], quote := "The Secretary concerned may not pay charges" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "c/5", some 12⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "require enlisted reserve member to enter up to 4-year service agreement", refs := [⟨UsLaw.Usc.T10.«s2007», "c/1", some 8⟩, ⟨UsLaw.Usc.T10.«s2007», "c/2", some 9⟩], quote := "may require an enlisted member of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "d/1", some 14⟩, rules := [{ kind := .permission, who := "member of the armed forces", what := "use basic educational assistance entitlement to pay remaining charges", refs := [⟨UsLaw.Usc.T10.«s2007», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2007», "c", some 7⟩], quote := "may use such entitlement for purposes of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "d/2", some 15⟩, rules := [{ kind := .procedure, who := "member of the armed forces", what := "govern use of entitlement by referenced provisions", refs := [⟨UsLaw.Usc.T10.«s2007», "d/1", some 14⟩, ⟨UsLaw.Usc.T10.«s16131», "k", some 70⟩], quote := "The use of entitlement under paragraph (1)" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "e/1", some 17⟩, rules := [{ kind := .effect, who := "officer", what := "subject to statutory repayment provisions", cond := ["fails to complete active duty period in subsection (b) agreement"], refs := [⟨UsLaw.Usc.T10.«s2007», "b", some 1⟩, ⟨UsLaw.Usc.T37.«s303a», "e", some 9⟩, ⟨UsLaw.Usc.T37.«s373», "", none⟩], quote := "the officer shall be subject to the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "e/2", some 18⟩, rules := [{ kind := .effect, who := "member of the Ready Reserve", what := "subject to statutory repayment provisions", cond := ["fails to complete service period in subsection (c) agreement"], refs := [⟨UsLaw.Usc.T10.«s2007», "c", some 7⟩, ⟨UsLaw.Usc.T37.«s303a», "e", some 9⟩, ⟨UsLaw.Usc.T37.«s373», "", none⟩], quote := "the member shall be subject to the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "f", some 19⟩, rules := [{ kind := .power, who := "Secretary of Defense and Secretary of Homeland Security", what := "prescribe regulations administering section", scope := "/us/usc/t10/s2007", quote := "This section shall be administered under regulations" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2007», "g", some 20⟩, rules := [{ kind := .effect, who := "member of the Space Force", what := "reserve provisions apply to space force active status not on active duty", scope := "/us/usc/t10/s2007", quote := "The provisions of this section pertaining to" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s2008 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2008»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2008», "", none⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "use appropriated funds for specified school construction or assistance", quote := "Funds appropriated to the Department of Defense" }] }],
-    worded := [none] }
-
-noncomputable def c_s2009 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2009»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2009», "a", some 0⟩, rules := [{ kind := .duty, who := "military college", what := "provide qualified female undergraduates eligibility for military training", quote := "provide that qualified female undergraduate students" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2009», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "require college to mandate female undergraduate participation in military training", refs := [⟨UsLaw.Usc.T10.«s2009», "a", some 0⟩], quote := "Regulations prescribed under subsection (a) may" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s2010 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2010»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2010», "", none⟩, rules := [{ kind := .duty, who := "Secretaries of the military departments", what := "ensure beginner motorcycle safety training meets permanent station State licensing requirements", quote := "The Secretaries of the military departments shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s2012 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2012»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "authorize units or members to provide support and services to entities", cond := ["assistance is authorized by other law"], refs := [⟨UsLaw.Usc.T10.«s2012», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2012», "e", some 17⟩], quote := "may in accordance with this section authorize" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "authorize units or members to provide support and services to entities", cond := ["assistance is incidental to military training"], refs := [⟨UsLaw.Usc.T10.«s2012», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2012», "e", some 17⟩], quote := "assistance is incidental to military training" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "b/1", some 4⟩, rules := [{ kind := .exemption, who := "customary community relations and public affairs activities", what := "exempt from section", refs := [⟨UsLaw.Usc.T10.«s2012», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "b/2", some 5⟩, rules := [{ kind := .effect, who := "Secretary concerned", what := "not prohibited from encouraging volunteer support for community relations activities", refs := [⟨UsLaw.Usc.T10.«s2012», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "c/1", some 7⟩, rules := [{ kind := .duty, who := "responsible official", what := "request assistance provided under subsection (a)", refs := [⟨UsLaw.Usc.T10.«s2012», "a", some 0⟩], quote := "assistance is requested by a responsible official" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "c/2", some 8⟩, rules := [{ kind := .duty, who := "official submitting request", what := "certify commercial entity agrees if assistance is reasonably available", refs := [⟨UsLaw.Usc.T10.«s2012», "a", some 0⟩], quote := "assistance is not reasonably available from" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "d/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "d/1/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "d/1/A/i", some 12⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "ensure unit assistance will accomplish valid unit training requirements", exc := ["d/2"], refs := [⟨UsLaw.Usc.T10.«s2012», "a", some 0⟩], quote := "will accomplish valid unit training requirements" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "d/1/A/ii", some 13⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "ensure individual assistance involves tasks related to military occupational specialty", refs := [⟨UsLaw.Usc.T10.«s2012», "a", some 0⟩], quote := "will involve tasks directly related to the specific" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "d/1/B", some 14⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "ensure assistance will not adversely affect training quality or military functions", refs := [⟨UsLaw.Usc.T10.«s2012», "a", some 0⟩], quote := "will not adversely affect the quality of training" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "d/1/C", some 15⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "ensure assistance will not significantly increase training cost", refs := [⟨UsLaw.Usc.T10.«s2012», "a", some 0⟩], quote := "will not result in a significant increase" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "d/2", some 16⟩, rules := [{ kind := .exemption, who := "d/1/A/i", what := "not applicable if assistance is primarily manpower under 100 man-hours", amt := "100 man-hours", refs := [⟨UsLaw.Usc.T10.«s2012», "d/1/A/i", some 12⟩], quote := "does not apply in a case in which" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "e", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "e/1", some 18⟩, rules := [{ kind := .definition, who := "eligible entities", what := "any Federal, regional, State, or local governmental entity", refs := [⟨UsLaw.Usc.T10.«s2012», "", none⟩], quote := "Any Federal, regional, State, or local" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "e/2", some 19⟩, rules := [{ kind := .definition, who := "eligible entities", what := "youth and charitable organizations specified in referenced statute", refs := [⟨UsLaw.Usc.T10.«s2012», "", none⟩], quote := "Youth and charitable organizations specified in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "e/3", some 20⟩, rules := [{ kind := .definition, who := "eligible entities", what := "owners and operators of critical infrastructure", refs := [⟨UsLaw.Usc.T10.«s2012», "", none⟩], quote := "Owners and operators of critical infrastructure" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "e/4", some 21⟩, rules := [{ kind := .definition, who := "eligible entities", what := "any other entity approved by Secretary of Defense", refs := [⟨UsLaw.Usc.T10.«s2012», "", none⟩], quote := "Any other entity as may be approved" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "f", some 22⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe regulations governing provision of assistance", refs := [⟨UsLaw.Usc.T10.«s2012», "", none⟩], quote := "Secretary of Defense shall prescribe regulations governing" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "f/1", some 23⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include rules governing types of assistance provided", refs := [⟨UsLaw.Usc.T10.«s2012», "f", some 22⟩], quote := "Rules governing the types of assistance that" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "f/2", some 24⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include procedures governing delivery in conjunction with civilian efforts", refs := [⟨UsLaw.Usc.T10.«s2012», "f", some 22⟩], quote := "Procedures governing the delivery of assistance that" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "f/3", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "f/3/A", some 26⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include coordination procedures ensuring assistance meets valid need", refs := [⟨UsLaw.Usc.T10.«s2012», "f", some 22⟩], quote := "meets a valid need" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "f/3/B", some 27⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include coordination procedures ensuring assistance does not duplicate public services", refs := [⟨UsLaw.Usc.T10.«s2012», "f", some 22⟩], quote := "does not duplicate other available public services" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "f/4", some 28⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include procedures ensuring DoD resources not applied exclusively to program", refs := [⟨UsLaw.Usc.T10.«s2012», "f", some 22⟩], quote := "Procedures to ensure that Department of Defense" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "f/5", some 29⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include procedures ensuring critical infrastructure assistance is consistent with agency authorities", refs := [⟨UsLaw.Usc.T10.«s2012», "e/3", some 20⟩, ⟨UsLaw.Usc.T10.«s2012», "f", some 22⟩], quote := "Procedures to ensure that assistance provided to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "g", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "g/1", some 31⟩, rules := [{ kind := .prohibition, who := "Secretary of a military department", what := "not require or request member to submit support activities to selection board", refs := [⟨UsLaw.Usc.T10.«s2012», "", none⟩], quote := "may not require or request a member" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "g/2", some 32⟩, rules := [{ kind := .permission, who := "selection board", what := "consider support activity material submitted voluntarily by a member", refs := [⟨UsLaw.Usc.T10.«s2012», "g/1", some 31⟩], quote := "does not prevent a selection board from" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "h", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "h/1", some 34⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "encourage establishment of advisory councils at regional, State, local levels", refs := [⟨UsLaw.Usc.T10.«s2012», "", none⟩], quote := "shall encourage the establishment of advisory councils" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "h/2", some 35⟩, rules := [{ kind := .purpose, who := "advisory councils", what := "should include military, agency, civic, business, and labor representatives", refs := [⟨UsLaw.Usc.T10.«s2012», "h/1", some 34⟩], quote := "The advisory councils should include officials from" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "h/3", some 36⟩, rules := [{ kind := .exemption, who := "advisory councils", what := "chapter 10 of title 5 does not apply", refs := [⟨UsLaw.Usc.T10.«s2012», "h/1", some 34⟩], quote := "Chapter 10 of title 5 shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "i", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "i/1", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "i/1/A", some 39⟩, rules := [{ kind := .prohibition, who := "armed forces", what := "not authorized for civilian law enforcement or natural disaster response", exc := ["i/2"], refs := [⟨UsLaw.Usc.T10.«s2012», "", none⟩], quote := "Nothing in this section shall be construed" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "i/1/B", some 40⟩, rules := [{ kind := .prohibition, who := "Department of Defense personnel or resources", what := "not authorized for any activity prohibited by law", refs := [⟨UsLaw.Usc.T10.«s2012», "", none⟩], quote := "Nothing in this section shall be construed" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "i/2", some 41⟩, rules := [{ kind := .permission, who := "Secretary concerned", what := "expend Innovative Readiness Training program operation and maintenance funds for disaster restoration", refs := [⟨UsLaw.Usc.T10.«s2012», "", none⟩], quote := "may be expended under this section, upon approval" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "j", some 42⟩, rules := [{ kind := .establishment, who := "Secretary of Defense", what := "program to improve oversight and cost accounting of training projects", refs := [⟨UsLaw.Usc.T10.«s2012», "", none⟩], quote := "shall establish a program to improve the oversight" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "j/1", some 43⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure projects are requested in writing, reviewed, and approved in advance", refs := [⟨UsLaw.Usc.T10.«s2012», "j", some 42⟩], quote := "Ensure that each project that is proposed" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "j/2", some 44⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure projects submit after-action report within specified period", refs := [⟨UsLaw.Usc.T10.«s2012», "j", some 42⟩], quote := "Ensure that each project that is conducted" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "j/3", some 45⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require applications include cost increase analysis and certification", refs := [⟨UsLaw.Usc.T10.«s2012», "j", some 42⟩], quote := "Require that each application for a project" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "j/4", some 46⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "determine total program cost for each project", refs := [⟨UsLaw.Usc.T10.«s2012», "j", some 42⟩], quote := "Determine the total program cost for each project" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2012», "j/5", some 47⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "provide oversight of project execution to ensure compliance with proposal", refs := [⟨UsLaw.Usc.T10.«s2012», "j", some 42⟩], quote := "Provide for oversight of project execution to ensure" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47] }
-
-noncomputable def c_s2013 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2013»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary concerned", what := "make agreements for training members through non-Government facilities", refs := [⟨UsLaw.Usc.T10.«s2013», "", none⟩], quote := "may make agreements or other arrangements for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "a/2/A", some 3⟩, rules := [{ kind := .definition, who := "non-Government facility", what := "government of a State, territory, possession, or instrumentality thereof", refs := [⟨UsLaw.Usc.T10.«s2013», "", none⟩], quote := "The government of a State or of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "a/2/B", some 4⟩, rules := [{ kind := .definition, who := "non-Government facility", what := "foreign government or international organization designated by President", refs := [⟨UsLaw.Usc.T10.«s2013», "", none⟩], quote := "A foreign government or international organization" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "a/2/C", some 5⟩, rules := [{ kind := .definition, who := "non-Government facility", what := "medical, scientific, technical, educational, research, or professional institution", refs := [⟨UsLaw.Usc.T10.«s2013», "", none⟩], quote := "A medical, scientific, technical, educational, research" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "a/2/D", some 6⟩, rules := [{ kind := .definition, who := "non-Government facility", what := "business, commercial, or industrial firm or other organization", refs := [⟨UsLaw.Usc.T10.«s2013», "", none⟩], quote := "A business, commercial, or industrial firm" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "a/2/E", some 7⟩, rules := [{ kind := .definition, who := "non-Government facility", what := "individuals other than civilian or military personnel of the Government", refs := [⟨UsLaw.Usc.T10.«s2013», "", none⟩], quote := "Individuals other than civilian or military personnel" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "a/2/F", some 8⟩, rules := [{ kind := .definition, who := "non-Government facility", what := "services and property of any foregoing entity providing training", refs := [⟨UsLaw.Usc.T10.«s2013», "", none⟩], quote := "The services and property of any of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "b", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "b/1", some 10⟩, rules := [{ kind := .permission, who := "Secretary concerned", what := "pay pay of member assigned for training for period of training", refs := [⟨UsLaw.Usc.T10.«s2013», "", none⟩], quote := "pay all or a part of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "b/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "b/2/A", some 12⟩, rules := [{ kind := .permission, who := "Secretary concerned", what := "pay or reimburse member for travel and per diem costs", refs := [⟨UsLaw.Usc.T10.«s2013», "b", some 9⟩], quote := "Travel and per diem instead of subsistence" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "b/2/B", some 13⟩, rules := [{ kind := .permission, who := "Secretary concerned", what := "pay or reimburse member for transportation of family and household goods", cond := ["transportation costs are less than aggregate per diem"], refs := [⟨UsLaw.Usc.T10.«s2013», "b", some 9⟩], quote := "Transportation of immediate family, household goods and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "b/2/C", some 14⟩, rules := [{ kind := .permission, who := "Secretary concerned", what := "pay or reimburse member for tuition and matriculation fees", refs := [⟨UsLaw.Usc.T10.«s2013», "b", some 9⟩], quote := "Tuition and matriculation fees." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "b/2/D", some 15⟩, rules := [{ kind := .permission, who := "Secretary concerned", what := "pay or reimburse member for library and laboratory services", refs := [⟨UsLaw.Usc.T10.«s2013», "b", some 9⟩], quote := "Library and laboratory services." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "b/2/E", some 16⟩, rules := [{ kind := .permission, who := "Secretary concerned", what := "pay or reimburse member for purchase or rental of books and supplies", refs := [⟨UsLaw.Usc.T10.«s2013», "b", some 9⟩], quote := "Purchase or rental of books, materials, and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "b/2/F", some 17⟩, rules := [{ kind := .permission, who := "Secretary concerned", what := "pay or reimburse member for other services directly related to training", refs := [⟨UsLaw.Usc.T10.«s2013», "b", some 9⟩], quote := "Other services or facilities directly related to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2013», "c", some 18⟩, rules := [{ kind := .effect, who := "expenses of training", what := "exclude membership fees", exc := ["fee is necessary cost or condition precedent"], refs := [⟨UsLaw.Usc.T10.«s2013», "", none⟩], quote := "do not include membership fees except to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s2014 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2014»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "notify head of agency, President, and armed services committees of adverse action", when := "agency takes or proposes adverse administrative action", refs := [⟨UsLaw.Usc.T10.«s2014», "", none⟩], quote := "Secretary shall submit a written notification of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit written notification required by subsection (a) as soon as possible", refs := [⟨UsLaw.Usc.T10.«s2014», "a", some 0⟩], quote := "shall submit a written notification of an" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe policies ensuring prompt receipt of information on adverse actions", refs := [⟨UsLaw.Usc.T10.«s2014», "a", some 0⟩], quote := "shall prescribe policies and procedures to ensure" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "c/1", some 5⟩, rules := [{ kind := .duty, who := "head of Executive agency", what := "respond promptly to Secretary upon notification", refs := [⟨UsLaw.Usc.T10.«s2014», "a", some 0⟩], quote := "respond promptly to the Secretary; and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "c/2", some 6⟩, rules := [{ kind := .duty, who := "head of Executive agency", what := "seek agreement with Secretary on actions mitigating adverse readiness effects", refs := [⟨UsLaw.Usc.T10.«s2014», "a", some 0⟩], quote := "seek to reach an agreement with the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "d", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "d/1", some 8⟩, rules := [{ kind := .effect, who := "administrative action", what := "ceases to be effective with DoD until 5 days or agreement", exc := ["d/2"], refs := [⟨UsLaw.Usc.T10.«s2014», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2014», "c", some 4⟩], quote := "shall cease to be effective with respect" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "d/1/A", some 9⟩, rules := [{ kind := .effect, who := "administrative action", what := "ceases to be effective until end of five-day notification period", quote := "end of the five-day period" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "d/1/B", some 10⟩, rules := [{ kind := .effect, who := "administrative action", what := "ceases to be effective until date of agreement", quote := "date of an agreement between" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "d/2", some 11⟩, rules := [{ kind := .exemption, who := "administrative action", what := "d/1 inapplicable if agency head determines delay poses imminent endangerment threat", refs := [⟨UsLaw.Usc.T10.«s2014», "d/1", some 8⟩], quote := "Paragraph (1) shall not apply with" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "e", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "e/1", some 13⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit written notification to President if agreement is not entered into", refs := [⟨UsLaw.Usc.T10.«s2014», "c/2", some 6⟩], quote := "Secretary shall submit a written notification to" },
-        { kind := .power, who := "President", what := "take final action on lack of agreement", refs := [⟨UsLaw.Usc.T10.«s2014», "c/2", some 6⟩], quote := "President who shall take final action on" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "e/2", some 14⟩, rules := [{ kind := .duty, who := "President", what := "submit notification of final action to committees within 30 days", when := "within 30 days after final action", refs := [⟨UsLaw.Usc.T10.«s2014», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2014», "e/1", some 13⟩], quote := "President shall submit to the committees referred" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "f", some 15⟩, rules := [{ kind := .prohibition, who := "head of Executive agency", what := "not delegate any responsibility under section", refs := [⟨UsLaw.Usc.T10.«s2014», "", none⟩], quote := "may not delegate any responsibility under this" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2014», "g", some 16⟩, rules := [{ kind := .definition, who := "Executive agency", what := "meaning given in referenced statute, excluding Government Accountability Office", refs := [⟨UsLaw.Usc.T10.«s2014», "", none⟩], quote := "Executive agency” has the meaning given such" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s2015 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2015»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense and Secretary of Homeland Security", what := "carry out program enabling members to obtain professional credentials", refs := [⟨UsLaw.Usc.T10.«s2015», "", none⟩], quote := "shall carry out a program to enable" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense and Secretary of Homeland Security", what := "provide payment of members' expenses for credentials and licenses", refs := [⟨UsLaw.Usc.T10.«s2015», "", none⟩], quote := "shall provide for the payment of expenses" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense and Secretary of Homeland Security", what := "not pay expenses for credentials that are prerequisites for appointment", refs := [⟨UsLaw.Usc.T10.«s2015», "b/1", some 2⟩], quote := "may not be used to pay the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "ensure credentialing program meets requirement in paragraph (2)", refs := [⟨UsLaw.Usc.T10.«s2015», "c/2", some 6⟩], quote := "each Secretary concerned shall ensure that any" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "c/2/A", some 7⟩, rules := [{ kind := .definition, who := "credentialing program requirement", what := "program is accredited by nationally-recognized personnel certification accreditor", refs := [⟨UsLaw.Usc.T10.«s2015», "c/1", some 5⟩], quote := "is accredited by a nationally-recognized, third-party" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "c/2/B/i", some 9⟩, rules := [{ kind := .definition, who := "credentialing program requirement", what := "program is accepted by industry employers for hiring or advancement", refs := [⟨UsLaw.Usc.T10.«s2015», "c/1", some 5⟩], quote := "is sought or accepted by employers within" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "c/2/B/ii", some 10⟩, rules := [{ kind := .definition, who := "credentialing program requirement", what := "program is endorsed by nationally-recognized trade association where appropriate", refs := [⟨UsLaw.Usc.T10.«s2015», "c/1", some 5⟩], quote := "is endorsed by a nationally-recognized trade" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "c/2/C", some 11⟩, rules := [{ kind := .definition, who := "credentialing program requirement", what := "program grants licenses recognized by Federal or State government", refs := [⟨UsLaw.Usc.T10.«s2015», "c/1", some 5⟩], quote := "grants licenses that are recognized by the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "c/2/D", some 12⟩, rules := [{ kind := .definition, who := "credentialing program requirement", what := "program meets credential standards of a Federal agency", refs := [⟨UsLaw.Usc.T10.«s2015», "c/1", some 5⟩], quote := "meets credential standards of a Federal agency" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "d", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "d/1", some 14⟩, rules := [{ kind := .power, who := "Secretary of Defense and Secretary of Homeland Security", what := "prescribe regulations to carry out section", refs := [⟨UsLaw.Usc.T10.«s2015», "", none⟩], quote := "shall prescribe regulations to carry out this" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "d/2", some 15⟩, rules := [{ kind := .duty, who := "Secretary of Defense and Secretary of Homeland Security", what := "apply regulations uniformly to armed forces to extent practicable", refs := [⟨UsLaw.Usc.T10.«s2015», "d/1", some 14⟩], quote := "regulations shall apply uniformly to the armed" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "d/3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "d/3/A", some 17⟩, rules := [{ kind := .duty, who := "Secretary of Defense and Secretary of Homeland Security", what := "include program eligibility requirements in regulations", refs := [⟨UsLaw.Usc.T10.«s2015», "d/1", some 14⟩], quote := "Requirements for eligibility for participation in the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "d/3/B", some 18⟩, rules := [{ kind := .duty, who := "Secretary of Defense and Secretary of Homeland Security", what := "include description of covered credentials and occupations in regulations", refs := [⟨UsLaw.Usc.T10.«s2015», "d/1", some 14⟩], quote := "A description of the professional credentials" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "d/3/C", some 19⟩, rules := [{ kind := .duty, who := "Secretary of Defense and Secretary of Homeland Security", what := "include oversight mechanisms for expense payments in regulations", refs := [⟨UsLaw.Usc.T10.«s2015», "d/1", some 14⟩], quote := "Mechanisms for oversight of the payment of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "d/3/D", some 20⟩, rules := [{ kind := .duty, who := "Secretary of Defense and Secretary of Homeland Security", what := "include other appropriate matters in regulations", refs := [⟨UsLaw.Usc.T10.«s2015», "d/1", some 14⟩], quote := "Such other matters in connection with the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2015», "e", some 21⟩, rules := [{ kind := .definition, who := "expenses", what := "expenses for classroom instruction, training, manuals, study materials, and fees", refs := [⟨UsLaw.Usc.T10.«s2015», "", none⟩], quote := "expenses” means expenses for class room instruction" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s2016 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2016»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2016», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2016», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "enter agreement with academic institutions to establish undergraduate nurse program", refs := [⟨UsLaw.Usc.T10.«s2016», "", none⟩], quote := "may enter into an agreement with one" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2016», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "authorize participation of members of other uniformed services in program", cond := ["Secretaries jointly determine participation facilitates nurse increase"], refs := [⟨UsLaw.Usc.T10.«s2016», "a/1", some 1⟩], quote := "may authorize the participation of members of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2016», "b", some 3⟩, rules := [{ kind := .duty, who := "academic institution", what := "graduate 25 students first class, 50 second class, 100 annually thereafter", amt := "25 students, 50 students, 100 students", refs := [⟨UsLaw.Usc.T10.«s2016», "a/1", some 1⟩], quote := "shall have the capacity to graduate 25" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2016», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2016», "c/1", some 5⟩, rules := [{ kind := .duty, who := "undergraduate nurse training program", what := "involve academic partnership with accredited schools of nursing", refs := [⟨UsLaw.Usc.T10.«s2016», "a/1", some 1⟩], quote := "It shall involve an academic partnership with" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2016», "c/2", some 6⟩, rules := [{ kind := .duty, who := "undergraduate nurse training program", what := "recruit qualified individuals with at least two years academic preparation", refs := [⟨UsLaw.Usc.T10.«s2016», "a/1", some 1⟩], quote := "It shall recruit as participants qualified individuals" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2016», "d", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2016», "d/1", some 8⟩, rules := [{ kind := .duty, who := "academic institution", what := "establish program at or near specified military installation with medical center", refs := [⟨UsLaw.Usc.T10.«s2016», "a/1", some 1⟩], quote := "shall establish the program at or near" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2016», "d/2", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "conduct assessment before approving location to ensure no displacement", refs := [⟨UsLaw.Usc.T10.«s2016», "a/1", some 1⟩], quote := "Secretary of Defense shall conduct an assessment" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2016», "e", some 10⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "agreement shall not require military nurses to serve as faculty", refs := [⟨UsLaw.Usc.T10.«s2016», "a/1", some 1⟩], quote := "shall not require members of the armed" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2016», "f", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "encourage members of armed forces to apply for program", refs := [⟨UsLaw.Usc.T10.«s2016», "a/1", some 1⟩], quote := "Secretary of Defense shall encourage members of" },
-        { kind := .duty, who := "graduates of program", what := "incur military service obligation in regular or reserve component", refs := [⟨UsLaw.Usc.T10.«s2016», "a/1", some 1⟩], quote := "Graduates of the program shall incur a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s2017 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2017»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2017», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "not establish postsecondary educational institution until one year after congressional notification", when := "one year after notification", refs := [⟨UsLaw.Usc.T10.«s2017», "", none⟩], quote := "may not establish a postsecondary educational institution" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2017», "b", some 1⟩, rules := [{ kind := .definition, who := "postsecondary educational institution", what := "school intended to provide course comparable to associate's, bachelor's, or graduate degree", refs := [⟨UsLaw.Usc.T10.«s2017», "", none⟩], quote := "postsecondary educational institution” means a school or" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s2031 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2031»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of each military department", what := "establish and maintain Junior Reserve Officers' Training Corps units", cond := ["institution applies and meets standards"], quote := "shall establish and maintain a Junior" },
-        { kind := .power, who := "Secretary of Defense", what := "prescribe regulations on standards for selecting institutions", quote := "shall promulgate regulations prescribing the standards" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "state purposes of Junior Reserve Officers' Training Corps", quote := "It is a purpose of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/1/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/1/A/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/1/A/i/I", some 7⟩, rules := [{ kind := .prohibition, who := "Secretary of military department", what := "establish or maintain unit with insufficient students", cond := ["enrolled under 1000", "students fewer than 10 percent"], refs := [⟨UsLaw.Usc.T10.«s2031», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s2031», "b/1/A", some 5⟩], quote := "No unit may be established or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/1/A/i/II", some 8⟩, rules := [{ kind := .prohibition, who := "Secretary of military department", what := "establish or maintain unit with insufficient students", cond := ["enrolled under 1000", "students fewer than 50"], refs := [⟨UsLaw.Usc.T10.«s2031», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s2031», "b/1/A", some 5⟩], quote := "No unit may be established or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/1/A/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/1/A/ii/I", some 10⟩, rules := [{ kind := .prohibition, who := "Secretary of military department", what := "establish or maintain unit with insufficient students", cond := ["enrolled 1000 or more", "students fewer than 50"], refs := [⟨UsLaw.Usc.T10.«s2031», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s2031», "b/1/A", some 5⟩], quote := "No unit may be established or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/1/A/ii/II", some 11⟩, rules := [{ kind := .prohibition, who := "Secretary of military department", what := "establish or maintain unit with insufficient students", cond := ["enrolled 1000 or more", "students below prescribed number"], refs := [⟨UsLaw.Usc.T10.«s2031», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s2031», "b/1/A", some 5⟩], quote := "No unit may be established or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/1/B", some 12⟩, rules := [{ kind := .prohibition, who := "Secretary of military department", what := "establish or maintain unit without adequate facilities", refs := [⟨UsLaw.Usc.T10.«s2031», "b/1", some 4⟩], quote := "No unit may be established or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/1/C", some 13⟩, rules := [{ kind := .prohibition, who := "Secretary of military department", what := "establish or maintain unit without required military instruction", exc := ["institution is a Job Corps center"], refs := [⟨UsLaw.Usc.T10.«s2031», "b/1", some 4⟩], quote := "No unit may be established or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/1/D", some 14⟩, rules := [{ kind := .prohibition, who := "Secretary of military department", what := "establish or maintain unit unless academic standards maintained", refs := [⟨UsLaw.Usc.T10.«s2031», "b/1", some 4⟩], quote := "No unit may be established or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/1/E", some 15⟩, rules := [{ kind := .prohibition, who := "Secretary of military department", what := "establish or maintain unit failing MOU requirements", refs := [⟨UsLaw.Usc.T10.«s2031», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s2031», "b/2", some 16⟩], quote := "No unit may be established or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/2", some 16⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe standardized memorandum of understanding in regulations", refs := [⟨UsLaw.Usc.T10.«s2031», "b/2/A", some 17⟩, ⟨UsLaw.Usc.T10.«s2031», "b/2/B", some 18⟩, ⟨UsLaw.Usc.T10.«s2031», "b/2/C", some 19⟩, ⟨UsLaw.Usc.T10.«s2031», "b/2/D", some 20⟩, ⟨UsLaw.Usc.T10.«s2031», "b/2/E", some 21⟩], quote := "shall prescribe in regulations a memorandum" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/2/A", some 17⟩, rules := [{ kind := .duty, who := "institution", what := "notify Secretary of misconduct allegations against instructor", when := "within 48 hours after learning of allegations", refs := [⟨UsLaw.Usc.T10.«s2031», "b/2", some 16⟩], quote := "requirement that an institution notify the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/2/B", some 18⟩, rules := [{ kind := .procedure, who := "Secretary of military department concerned", what := "certify instructor including appropriate background checks", refs := [⟨UsLaw.Usc.T10.«s2031», "b/2", some 16⟩], quote := "process by which the Secretary of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/2/C", some 19⟩, rules := [{ kind := .procedure, who := "Secretary of military department concerned", what := "conduct oversight of instructors expiring after five years", refs := [⟨UsLaw.Usc.T10.«s2031», "b/2", some 16⟩], quote := "process by which the Secretary of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/2/D", some 20⟩, rules := [{ kind := .procedure, who := "military department concerned", what := "inspect institution program prior to unit or quadrennially", refs := [⟨UsLaw.Usc.T10.«s2031», "b/2", some 16⟩], quote := "Processes by which such institution’s program" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/2/E", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/2/E/i", some 22⟩, rules := [{ kind := .duty, who := "institution", what := "certify creation of Title IX and Title VI reporting", refs := [⟨UsLaw.Usc.T10.«s2031», "b/2", some 16⟩, ⟨UsLaw.Usc.T10.«s2031», "b/2/E", some 21⟩], quote := "has created a process for students" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/2/E/ii", some 23⟩, rules := [{ kind := .duty, who := "institution", what := "certify implementation of rights notification policies", refs := [⟨UsLaw.Usc.T10.«s2031», "b/2", some 16⟩, ⟨UsLaw.Usc.T10.«s2031», "b/2/E", some 21⟩], quote := "has implemented policies ensuring students and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/2/E/iii", some 24⟩, rules := [{ kind := .duty, who := "institution", what := "certify implementation of annual sexual assault training", refs := [⟨UsLaw.Usc.T10.«s2031», "b/2", some 16⟩, ⟨UsLaw.Usc.T10.«s2031», "b/2/E", some 21⟩], quote := "has implemented annual training to inform" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/2/E/iv", some 25⟩, rules := [{ kind := .duty, who := "institution", what := "certify annual reporting of violation allegations", refs := [⟨UsLaw.Usc.T10.«s2031», "b/2", some 16⟩, ⟨UsLaw.Usc.T10.«s2031», "b/2/E", some 21⟩], quote := "agrees to report all allegations of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/2/E/v", some 26⟩, rules := [{ kind := .duty, who := "institution", what := "certify voluntary enrollment verification processes", refs := [⟨UsLaw.Usc.T10.«s2031», "b/2", some 16⟩, ⟨UsLaw.Usc.T10.«s2031», "b/2/E", some 21⟩], quote := "has developed processes to ensure that" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "b/2/E/vi", some 27⟩, rules := [{ kind := .duty, who := "institution", what := "certify agreement to provide subsection j report data", refs := [⟨UsLaw.Usc.T10.«s2031», "b/2", some 16⟩, ⟨UsLaw.Usc.T10.«s2031», "b/2/E", some 21⟩, ⟨UsLaw.Usc.T10.«s2031», "j", some 71⟩], quote := "agrees to provide the data necessary" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "c", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "c/1", some 29⟩, rules := [{ kind := .duty, who := "Secretary of military department concerned", what := "detail armed forces personnel to institutions as instructors", refs := [⟨UsLaw.Usc.T10.«s2031», "c", some 28⟩], quote := "detail officers and noncommissioned officers of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "c/2", some 30⟩, rules := [{ kind := .duty, who := "Secretary of military department concerned", what := "provide text materials, equipment, uniforms, and resources", refs := [⟨UsLaw.Usc.T10.«s2031», "c", some 28⟩], quote := "provide necessary text materials, equipment, and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "c/3", some 31⟩, rules := [{ kind := .duty, who := "Secretary of military department concerned", what := "establish minimum acceptable performance standards for units", refs := [⟨UsLaw.Usc.T10.«s2031», "c", some 28⟩], quote := "establish minimum acceptable standards for performance" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "c/4", some 32⟩, rules := [{ kind := .duty, who := "Secretary of military department concerned", what := "maintain prioritized waiting list of requesting institutions", refs := [⟨UsLaw.Usc.T10.«s2031», "c", some 28⟩], quote := "maintain a prioritized waiting list that" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "d/1", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "d/1/A", some 35⟩, rules := [{ kind := .permission, who := "Secretary of military department concerned", what := "authorize institutions to employ approved retired personnel", refs := [⟨UsLaw.Usc.T10.«s2031», "d/1", some 34⟩], quote := "retired officers and noncommissioned officers whose" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "d/1/B", some 36⟩, rules := [{ kind := .permission, who := "Secretary of military department concerned", what := "authorize institutions to employ honorably separated personnel", refs := [⟨UsLaw.Usc.T10.«s2031», "d/1", some 34⟩], quote := "officers and noncommissioned officers who are" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "d/1/C", some 37⟩, rules := [{ kind := .permission, who := "Secretary of military department concerned", what := "authorize institutions to employ selected reserve members", refs := [⟨UsLaw.Usc.T10.«s2031», "d/1", some 34⟩], quote := "officers and noncommissioned officers who are" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "d/2", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "d/2/A", some 39⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "pay institution half of standardized instructor pay", amt := "50 percent", refs := [⟨UsLaw.Usc.T10.«s2031», "d/2", some 38⟩], quote := "shall pay to the institution an" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "d/2/B", some 40⟩, rules := [{ kind := .permission, who := "Secretary concerned", what := "pay institution more than half of instructor pay", cond := ["deprived area", "in national interest"], refs := [⟨UsLaw.Usc.T10.«s2031», "d/2", some 38⟩, ⟨UsLaw.Usc.T10.«s2031», "d/2/B/i", some 41⟩, ⟨UsLaw.Usc.T10.«s2031», "d/2/B/ii", some 42⟩], quote := "may pay to the institution more" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "d/2/B/i", some 41⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "d/2/B/ii", some 42⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "d/2/C", some 43⟩, rules := [{ kind := .procedure, who := "Secretary concerned", what := "make payments from funds appropriated for that purpose", refs := [⟨UsLaw.Usc.T10.«s2031», "d/2", some 38⟩], quote := "Payments by the Secretary concerned under" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "d/2/D", some 44⟩, rules := [{ kind := .power, who := "Secretary concerned", what := "require successful applicants to transfer to Individual Ready Reserve", refs := [⟨UsLaw.Usc.T10.«s2031», "d/2", some 38⟩], quote := "may require successful applicants to transfer" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "d/3", some 45⟩, rules := [{ kind := .prohibition, who := "Secretary concerned", what := "require more than 8 years service for approval", refs := [⟨UsLaw.Usc.T10.«s2031», "d/1/B", some 36⟩], quote := "may not require an officer or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "e/1", some 47⟩, rules := [{ kind := .permission, who := "institution", what := "reimburse instructor for moving expenses in hard-to-fill position", cond := ["national interest", "agreed by institution"], quote := "institution may reimburse a Junior Reserve" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "e/2", some 48⟩, rules := [{ kind := .duty, who := "institution", what := "require instructor agreement to serve minimum two years", cond := ["providing reimbursement under paragraph 1"], refs := [⟨UsLaw.Usc.T10.«s2031», "e/1", some 47⟩], quote := "shall require the instructor to execute" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "e/3", some 49⟩, rules := [{ kind := .effect, who := "moving expense reimbursement", what := "operates in addition to minimum instructor pay", refs := [⟨UsLaw.Usc.T10.«s2031», "e/1", some 47⟩], quote := "Any reimbursement provided to an instructor" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "e/4", some 50⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "reimburse institution for moving expenses from appropriated funds", refs := [⟨UsLaw.Usc.T10.«s2031», "e/1", some 47⟩], quote := "shall reimburse an institution providing reimbursement" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "e/5", some 51⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "prescribe regulations governing moving expense reimbursements", refs := [⟨UsLaw.Usc.T10.«s2031», "e/1", some 47⟩, ⟨UsLaw.Usc.T10.«s2031», "e/4", some 50⟩], quote := "subject to regulations prescribed by the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "f/1", some 53⟩, rules := [{ kind := .duty, who := "public secondary educational institution", what := "permit unit membership to qualified homeschooled students", quote := "shall permit membership in the unit" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "f/2", some 54⟩, rules := [{ kind := .effect, who := "homeschooled student member", what := "counts toward minimum student member maintenance requirements", refs := [⟨UsLaw.Usc.T10.«s2031», "b/1", some 4⟩], quote := "shall count toward the satisfaction by" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "g", some 55⟩, rules := [{ kind := .prohibition, who := "Secretary of military department", what := "establish or maintain unit at Chinese-affiliated institution", refs := [⟨UsLaw.Usc.T10.«s2031», "g/1", some 56⟩, ⟨UsLaw.Usc.T10.«s2031», "g/2", some 57⟩, ⟨UsLaw.Usc.T10.«s2031», "g/3", some 58⟩, ⟨UsLaw.Usc.T10.«s2031», "g/4", some 59⟩, ⟨UsLaw.Usc.T10.«s2031», "g/5", some 60⟩, ⟨UsLaw.Usc.T10.«s2031», "g/6", some 61⟩], quote := "No unit may be established or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "g/1", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "g/2", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "g/3", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "g/4", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "g/5", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "g/6", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "h/1", some 63⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "suspend or place on probation noncompliant unit", refs := [⟨UsLaw.Usc.T10.«s2031», "b", some 3⟩], quote := "may suspend or place on probation" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "h/2", some 64⟩, rules := [{ kind := .effect, who := "probationary status", what := "lasts for a period of up to three years", refs := [⟨UsLaw.Usc.T10.«s2031», "h/1", some 63⟩], quote := "may be placed on probation under" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "h/3", some 65⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "suspend unit noncompliant after three-year probationary period", cond := ["necessary for deficiency or participant safety"], refs := [⟨UsLaw.Usc.T10.«s2031», "h/1", some 63⟩, ⟨UsLaw.Usc.T10.«s2031», "h/2", some 64⟩], quote := "A unit may be suspended under" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "i/1", some 67⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish and support 3,400 to 4,000 units", amt := "3400 to 4000 units", quote := "shall establish and support not fewer" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "i/2", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "i/2/A", some 69⟩, rules := [{ kind := .exemption, who := "Secretary of Defense", what := "unit count mandate does not apply", cond := ["inadequate number of requests received"], refs := [⟨UsLaw.Usc.T10.«s2031», "i/1", some 67⟩], quote := "requirement under paragraph (1) shall not" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "i/2/B", some 70⟩, rules := [{ kind := .exemption, who := "Secretary of Defense", what := "unit count mandate does not apply", when := "during national emergency with funding reallocated", refs := [⟨UsLaw.Usc.T10.«s2031», "i/1", some 67⟩], quote := "requirement under paragraph (1) shall not" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/1", some 72⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit annual report on sexual misconduct allegations", when := "annually by March 31 through 2029", refs := [⟨UsLaw.Usc.T10.«s2031», "j/2", some 73⟩], quote := "shall submit to Committees on Armed" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/2", some 73⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/2/A", some 74⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/2/A/i", some 75⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/2/A/ii", some 76⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/2/A/iii", some 77⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/2/B", some 78⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/2/B/i", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/2/B/ii", some 80⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/2/B/iii", some 81⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/2/B/iv", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/2/B/v", some 83⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/2/B/vi", some 84⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/2/C", some 85⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include mitigation steps taken in annual report", refs := [⟨UsLaw.Usc.T10.«s2031», "j/1", some 72⟩], quote := "Any steps the Department of Defense" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/3", some 86⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "submit report unclassified and without CUI designation", refs := [⟨UsLaw.Usc.T10.«s2031», "j/1", some 72⟩], quote := "Each report required under paragraph (1)" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2031», "j/4", some 87⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "report annually to congressional defense committees regarding compliance", quote := "Secretary shall annually report to the" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 47, some 48, some 49, some 50, some 51, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 63, some 64, some 65, some 67, some 68, some 69, some 70, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87] }
-
-noncomputable def c_s2032 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2032»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2032», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of each military department", what := "coordinate unit actions to maximize enrollment and efficiency", refs := [⟨UsLaw.Usc.T10.«s2031», "", none⟩], quote := "shall do so in a coordinated" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2032», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2032», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "consider new school openings in program coordination", refs := [⟨UsLaw.Usc.T10.«s2032», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2032», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "consider school consolidations in program coordination", refs := [⟨UsLaw.Usc.T10.«s2032», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2032», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "consider continuing participant opportunities despite openings or consolidations", refs := [⟨UsLaw.Usc.T10.«s2032», "a", some 0⟩], quote := "desirability of continuing the opportunity for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s2033 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2033»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "a", some 0⟩, rules := [{ kind := .effect, who := "retired officer or noncommissioned officer", what := "must be certified by Secretary to be employed", refs := [⟨UsLaw.Usc.T10.«s2033», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s2033», "c/2", some 13⟩], quote := "the officer must be certified by" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "b/1", some 2⟩, rules := [{ kind := .effect, who := "senior military instructors", what := "must be retired armed forces officers serving as leaders", quote := "Senior military instructors shall be retired" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "b/2/A", some 4⟩, rules := [{ kind := .effect, who := "senior military instructor", what := "must possess professional military qualification", refs := [⟨UsLaw.Usc.T10.«s2033», "b/2", some 3⟩], quote := "Professional military qualification, as determined by" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "b/2/B", some 5⟩, rules := [{ kind := .effect, who := "senior military instructor", what := "must hold baccalaureate degree from higher learning institution", refs := [⟨UsLaw.Usc.T10.«s2033», "b/2", some 3⟩], quote := "Award of a baccalaureate degree from" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "b/2/C", some 6⟩, rules := [{ kind := .effect, who := "senior military instructor", what := "must complete secondary education teaching certification requirements", refs := [⟨UsLaw.Usc.T10.«s2033», "b/2", some 3⟩], quote := "Completion of secondary education teaching certification" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "b/2/D", some 7⟩, rules := [{ kind := .effect, who := "senior military instructor", what := "must obtain advanced certification in core content areas", refs := [⟨UsLaw.Usc.T10.«s2033», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s2033», "b/2/D/i", some 8⟩, ⟨UsLaw.Usc.T10.«s2033», "b/2/D/ii", some 9⟩, ⟨UsLaw.Usc.T10.«s2033», "b/2/D/iii", some 10⟩], quote := "Award of an advanced certification by" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "b/2/D/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "b/2/D/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "b/2/D/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "c/1", some 12⟩, rules := [{ kind := .effect, who := "non-senior military instructors", what := "must be retired noncommissioned officers sharing responsibilities", quote := "Non-senior military instructors shall be retired" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "c/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "c/2/A", some 14⟩, rules := [{ kind := .effect, who := "non-senior military instructor", what := "must possess professional military qualification", refs := [⟨UsLaw.Usc.T10.«s2033», "c/2", some 13⟩], quote := "Professional military qualification, as determined by" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "c/2/B", some 15⟩, rules := [{ kind := .effect, who := "non-senior military instructor", what := "must earn associates degree within five years", when := "within five years of employment", refs := [⟨UsLaw.Usc.T10.«s2033», "c/2", some 13⟩], quote := "Award of an associates degree from" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "c/2/C", some 16⟩, rules := [{ kind := .effect, who := "non-senior military instructor", what := "must complete secondary education teaching certification requirements", refs := [⟨UsLaw.Usc.T10.«s2033», "c/2", some 13⟩], quote := "Completion of secondary education teaching certification" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "c/2/D", some 17⟩, rules := [{ kind := .effect, who := "non-senior military instructor", what := "must obtain advanced certification in core content areas", refs := [⟨UsLaw.Usc.T10.«s2033», "c/2", some 13⟩, ⟨UsLaw.Usc.T10.«s2033», "c/2/D/i", some 18⟩, ⟨UsLaw.Usc.T10.«s2033», "c/2/D/ii", some 19⟩, ⟨UsLaw.Usc.T10.«s2033», "c/2/D/iii", some 20⟩], quote := "Award of an advanced certification by" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "c/2/D/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "c/2/D/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2033», "c/2/D/iii", some 20⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s2034 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2034»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2034», "", none⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "issue arms, tentage, and equipment to institution", cond := ["military course offered", "50 students above eighth grade"], amt := "at least 50 students", refs := [⟨UsLaw.Usc.T10.«s2034», "1", some 0⟩, ⟨UsLaw.Usc.T10.«s2034», "2", some 1⟩], quote := "may issue arms, tentage, and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2034», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2034», "2", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s2035 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2035»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2035», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "offer agency option to convert closing unit to NDCC", cond := ["notified of agency intent to close unit"], quote := "Secretary shall offer the agency the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2035», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2035», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretaries of the military departments", what := "undertake initiatives promoting instructor hiring and pay flexibility", refs := [⟨UsLaw.Usc.T10.«s2035», "b/2", some 3⟩], quote := "may, without regard to any other" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2035», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2035», "b/2/A", some 4⟩, rules := [{ kind := .permission, who := "Secretaries of the military departments", what := "terminate waiver requirement for hiring degreed noncommissioned officers", refs := [⟨UsLaw.Usc.T10.«s2035», "b/1", some 2⟩], quote := "Termination of the requirement for a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2035», "b/2/B", some 5⟩, rules := [{ kind := .permission, who := "Secretaries of the military departments", what := "specify single instructor as minimum required for unit", refs := [⟨UsLaw.Usc.T10.«s2035», "b/1", some 2⟩], quote := "Specification of a single instructor as" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2035», "b/2/C", some 6⟩, rules := [{ kind := .permission, who := "Secretaries of the military departments", what := "authorize instructors to undertake school duties at small schools", refs := [⟨UsLaw.Usc.T10.«s2035», "b/1", some 2⟩], quote := "Authority for Junior Reserve Officers’ Training" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2035», "b/2/D", some 7⟩, rules := [{ kind := .permission, who := "Secretaries of the military departments", what := "pay instructor compensation on 10-month per year basis", refs := [⟨UsLaw.Usc.T10.«s2035», "b/1", some 2⟩], quote := "Authority for the payment of instructor" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2035», "b/2/E", some 8⟩, rules := [{ kind := .permission, who := "Secretaries of the military departments", what := "undertake other appropriate actions promoting instructor flexibility", refs := [⟨UsLaw.Usc.T10.«s2035», "b/1", some 2⟩], quote := "Such other actions as the Secretaries" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2035», "c", some 9⟩, rules := [{ kind := .duty, who := "Secretaries of the military departments", what := "provide enhanced travel funding discretion to rural regional directors", quote := "shall take appropriate actions to provide" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2035», "d", some 10⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "standardize program data including requiring NCES identification codes", quote := "shall take appropriate actions to standardize" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s2036 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2036»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "carry out grant program for covered subjects education", refs := [⟨UsLaw.Usc.T10.«s2036», "g/1", some 15⟩, ⟨UsLaw.Usc.T10.«s2036», "g/2", some 16⟩], quote := "may carry out a program to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "b/1", some 2⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "coordinate with Director of NSF", refs := [⟨UsLaw.Usc.T10.«s2036», "a", some 0⟩], quote := "may coordinate with the following" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "b/2", some 3⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "coordinate with Administrator of NASA", refs := [⟨UsLaw.Usc.T10.«s2036», "a", some 0⟩], quote := "may coordinate with the following" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "b/3", some 4⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "coordinate with heads of other appropriate government entities", refs := [⟨UsLaw.Usc.T10.«s2036», "a", some 0⟩], quote := "may coordinate with the following" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "c/1", some 6⟩, rules := [{ kind := .permission, who := "grant recipient", what := "fund instructor training and support in covered subjects", refs := [⟨UsLaw.Usc.T10.«s2036», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2036», "g/2", some 16⟩], quote := "Activities funded with grants under this" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "c/2", some 7⟩, rules := [{ kind := .permission, who := "grant recipient", what := "fund acquisition of instruction materials and hardware and software", refs := [⟨UsLaw.Usc.T10.«s2036», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2036», "g/2", some 16⟩], quote := "Activities funded with grants under this" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "c/3", some 8⟩, rules := [{ kind := .permission, who := "grant recipient", what := "fund activities improving materials training opportunities and curricula", refs := [⟨UsLaw.Usc.T10.«s2036», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2036», "g/2", some 16⟩], quote := "Activities funded with grants under this" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "c/4", some 9⟩, rules := [{ kind := .permission, who := "grant recipient", what := "fund travel demonstrations mentoring and informal education", refs := [⟨UsLaw.Usc.T10.«s2036», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2036», "g/2", some 16⟩], quote := "Activities funded with grants under this" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "c/5", some 10⟩, rules := [{ kind := .permission, who := "grant recipient", what := "fund students pursuit of certifications in covered subjects", refs := [⟨UsLaw.Usc.T10.«s2036», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2036», "g/2", some 16⟩], quote := "Activities funded with grants under this" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "d", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "give preference to entities eligible under ESEA title I", refs := [⟨UsLaw.Usc.T10.«s2036», "a", some 0⟩], quote := "shall give preference to eligible entities" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "e", some 12⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish outcome-based metrics and internal and external assessments", refs := [⟨UsLaw.Usc.T10.«s2036», "a", some 0⟩], quote := "shall establish outcome-based metrics" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "f", some 13⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "use authorities under chapter 111 and sections 2601 and 2605", refs := [⟨UsLaw.Usc.T10.«s2036», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2601», "", none⟩, ⟨UsLaw.Usc.T10.«s2605», "", none⟩], quote := "shall, to the extent practicable, make" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/1", some 15⟩, rules := [{ kind := .definition, who := "eligible entity", what := "local education agency hosting JROTC unit", quote := "“eligible entity” means a local education" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/2/A", some 17⟩, rules := [{ kind := .definition, who := "covered subjects", what := "science", quote := "“covered subjects” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/2/B", some 18⟩, rules := [{ kind := .definition, who := "covered subjects", what := "technology", quote := "“covered subjects” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/2/C", some 19⟩, rules := [{ kind := .definition, who := "covered subjects", what := "engineering", quote := "“covered subjects” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/2/D", some 20⟩, rules := [{ kind := .definition, who := "covered subjects", what := "mathematics", quote := "“covered subjects” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/2/E", some 21⟩, rules := [{ kind := .definition, who := "covered subjects", what := "computer science", quote := "“covered subjects” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/2/F", some 22⟩, rules := [{ kind := .definition, who := "covered subjects", what := "computational thinking", quote := "“covered subjects” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/2/G", some 23⟩, rules := [{ kind := .definition, who := "covered subjects", what := "artificial intelligence", quote := "“covered subjects” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/2/H", some 24⟩, rules := [{ kind := .definition, who := "covered subjects", what := "machine learning", quote := "“covered subjects” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/2/I", some 25⟩, rules := [{ kind := .definition, who := "covered subjects", what := "data science", quote := "“covered subjects” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/2/J", some 26⟩, rules := [{ kind := .definition, who := "covered subjects", what := "quantum information sciences", quote := "“covered subjects” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/2/K", some 27⟩, rules := [{ kind := .definition, who := "covered subjects", what := "cybersecurity", quote := "“covered subjects” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/2/L", some 28⟩, rules := [{ kind := .definition, who := "covered subjects", what := "robotics", quote := "“covered subjects” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/2/M", some 29⟩, rules := [{ kind := .definition, who := "covered subjects", what := "health sciences", quote := "“covered subjects” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2036», "g/2/N", some 30⟩, rules := [{ kind := .definition, who := "covered subjects", what := "other subjects determined related to STEM", quote := "other subjects determined by the Secretary" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
-
-noncomputable def c_s2101 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2101»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2101», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2101», "1", some 0⟩, rules := [{ kind := .definition, who := "program", what := "Senior Reserve Officers’ Training Corps of an armed force", quote := "“program” means the Senior Reserve Officers’" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2101», "2", some 1⟩, rules := [{ kind := .definition, who := "member of the program", what := "student enrolled in Senior Reserve Officers’ Training Corps", quote := "“member of the program” means a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2101», "3", some 2⟩, rules := [{ kind := .definition, who := "advanced training", what := "specified advanced training and instruction in the Senior ROTC", quote := "“advanced training” means the training and" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s2102 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2102»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2102», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of military department", what := "establish and maintain Senior ROTC program", quote := "may establish and maintain a Senior" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2102», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2102», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary of military department", what := "establish or maintain unit unless senior officer is professor", exc := ["senior officer given rank of professor"], quote := "No unit may be established or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2102», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Secretary of military department", what := "establish or maintain unit unless institution fulfills agreement terms", exc := ["institution fulfills terms of its agreement"], quote := "No unit may be established or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2102», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "Secretary of military department", what := "establish or maintain unit unless institution adopts prescribed military instruction", exc := ["institution adopts prescribed military instruction"], quote := "No unit may be established or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2102», "c", some 5⟩, rules := [{ kind := .effect, who := "student membership", what := "elective or compulsory as provided by State law or institution", quote := "membership of students in the program" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2102», "d", some 6⟩, rules := [{ kind := .duty, who := "President", what := "cause establishment and maintenance of at least one unit per State", cond := ["unit requested", "Governor approves", "Secretary determines enrollment 40 or more"], amt := "1 unit per State", refs := [⟨UsLaw.Usc.T10.«s2102», "d/1", some 7⟩, ⟨UsLaw.Usc.T10.«s2102», "d/2", some 8⟩, ⟨UsLaw.Usc.T10.«s2102», "d/3", some 9⟩], quote := "The President shall cause to be" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2102», "d/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2102», "d/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2102», "d/3", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s2103 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2103»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2103», "a", some 0⟩, rules := [{ kind := .right, who := "student", what := "be eligible for membership in Senior ROTC program", quote := "To be eligible for membership in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2103», "b", some 1⟩, rules := [{ kind := .permission, who := "foreign student", what := "enroll as program member when approved by Secretaries concerned", quote := "Persons from foreign countries may be" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2103», "c", some 2⟩, rules := [{ kind := .permission, who := "medical or allied student", what := "be admitted to unit for 90 hours instruction per year", amt := "90 hours per year", quote := "student may be admitted to a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2103», "d", some 3⟩, rules := [{ kind := .permission, who := "reserve commissioned officer medical student", what := "be admitted to and trained in a unit", quote := "student who is a commissioned officer" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2103», "e", some 4⟩, rules := [{ kind := .duty, who := "educational institution", what := "give enrollment priority to students eligible for advanced training", refs := [⟨UsLaw.Usc.T10.«s2104», "", none⟩], quote := "shall give priority for enrollment in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s2103a : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2103a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2103a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2103a», "a/1", some 1⟩, rules := [{ kind := .permission, who := "member of program", what := "contract to serve for period required by program", cond := ["completed first year", "not eligible under s2104", "not cadet or midshipman"], refs := [⟨UsLaw.Usc.T10.«s2104», "", none⟩, ⟨UsLaw.Usc.T10.«s2107», "", none⟩], quote := "contract with the Secretary of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2103a», "a/2", some 2⟩, rules := [{ kind := .permission, who := "member of program", what := "agree in writing to accept commissioned appointment and serve", cond := ["completed first year", "not eligible under s2104", "not cadet or midshipman"], refs := [⟨UsLaw.Usc.T10.«s2104», "", none⟩, ⟨UsLaw.Usc.T10.«s2107», "", none⟩], quote := "agree in writing to accept an" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2103a», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2103a», "b/1", some 4⟩, rules := [{ kind := .right, who := "member of program", what := "enter contract and agreement under section only if US citizen", refs := [⟨UsLaw.Usc.T10.«s2103a», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2103a», "a/2", some 2⟩, ⟨UsLaw.Usc.T37.«s209», "", none⟩], quote := "enter into a contract and agreement" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2103a», "b/2", some 5⟩, rules := [{ kind := .right, who := "member of program", what := "enter contract and agreement only if enlisting in armed force", refs := [⟨UsLaw.Usc.T10.«s2103a», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2103a», "a/2", some 2⟩, ⟨UsLaw.Usc.T37.«s209», "", none⟩], quote := "enter into a contract and agreement" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2103a», "b/3", some 6⟩, rules := [{ kind := .right, who := "member of program", what := "enter contract only if executing loyalty certificate or oath", refs := [⟨UsLaw.Usc.T10.«s2103a», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2103a», "a/2", some 2⟩, ⟨UsLaw.Usc.T37.«s209», "", none⟩], quote := "enter into a contract and agreement" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2103a», "c", some 7⟩, rules := [{ kind := .prohibition, who := "minor member", what := "enter into contract under subsection (a)(1) without parental consent", exc := ["member's parent or guardian consents"], refs := [⟨UsLaw.Usc.T10.«s2103a», "a/1", some 1⟩], quote := "only with the consent of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s2104 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2104»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2104», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of military department", what := "provide advanced training to eligible members and requested applicants", quote := "Advanced training shall be provided to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2104», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2104», "b/1", some 2⟩, rules := [{ kind := .right, who := "person", what := "be eligible for advanced training only if US citizen", refs := [⟨UsLaw.Usc.T10.«s2104», "a", some 0⟩], quote := "To be eligible for continuation, or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2104», "b/2", some 3⟩, rules := [{ kind := .right, who := "person", what := "be eligible for advanced training only if selected under procedures", refs := [⟨UsLaw.Usc.T10.«s2104», "a", some 0⟩], quote := "To be eligible for continuation, or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2104», "b/3", some 4⟩, rules := [{ kind := .right, who := "person", what := "be eligible for advanced training only if enlisting", refs := [⟨UsLaw.Usc.T10.«s2104», "a", some 0⟩], quote := "To be eligible for continuation, or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2104», "b/4", some 5⟩, rules := [{ kind := .right, who := "person", what := "be eligible for advanced training only if contracting to serve", refs := [⟨UsLaw.Usc.T10.«s2104», "a", some 0⟩], quote := "To be eligible for continuation, or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2104», "b/5", some 6⟩, rules := [{ kind := .right, who := "person", what := "be eligible for advanced training only if agreeing to commission", refs := [⟨UsLaw.Usc.T10.«s2104», "a", some 0⟩], quote := "To be eligible for continuation, or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2104», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2104», "b/6/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2104», "b/6/A/i", some 9⟩, rules := [{ kind := .right, who := "person", what := "be eligible by completing first two years of course", refs := [⟨UsLaw.Usc.T10.«s2104», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2104», "b/6/A/ii", some 10⟩, rules := [{ kind := .right, who := "person", what := "be eligible by completing prescribed field training or cruise", refs := [⟨UsLaw.Usc.T10.«s2104», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2104», "b/6/B", some 11⟩, rules := [{ kind := .right, who := "person", what := "be eligible by agreeing to complete field training or cruise", refs := [⟨UsLaw.Usc.T10.«s2104», "a", some 0⟩], quote := "agree in writing to complete field" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2104», "b/7", some 12⟩, rules := [{ kind := .right, who := "person", what := "be eligible for advanced training only if executing loyalty oath", refs := [⟨UsLaw.Usc.T10.«s2104», "a", some 0⟩], quote := "To be eligible for continuation, or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2104», "c", some 13⟩, rules := [{ kind := .duty, who := "Secretary of military department", what := "release ineligible member from program", refs := [⟨UsLaw.Usc.T10.«s2104», "b", some 1⟩], quote := "shall be released from the program" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2104», "d", some 14⟩, rules := [{ kind := .exemption, who := "cadet or midshipman or foreign student", what := "section 2104 advanced training rules do not apply", refs := [⟨UsLaw.Usc.T10.«s2103», "b", some 1⟩, ⟨UsLaw.Usc.T10.«s2107», "", none⟩], quote := "This section does not apply to" }] }],
+noncomputable def c_s2222 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2222»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure defense business processes are reviewed and revised through reengineering", quote := "shall ensure that defense business processes are" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure covered defense business systems meet statutory management and integration standards", refs := [⟨UsLaw.Usc.T10.«s2222», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s2222», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s2222», "b/3", some 4⟩, ⟨UsLaw.Usc.T10.«s2222», "b/4", some 5⟩], quote := "shall ensure that each covered defense business" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "c/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "issue guidance for planning, programming, and control of system investments", quote := "shall issue guidance to provide for the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "c/2", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "direct designated officials to issue and maintain supporting guidance", refs := [⟨UsLaw.Usc.T10.«s2222», "c/1", some 7⟩], quote := "shall direct the Chief Information Officer of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "d", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include specified policy and process elements in guidance", refs := [⟨UsLaw.Usc.T10.«s2222», "d/1", some 10⟩, ⟨UsLaw.Usc.T10.«s2222», "d/2", some 13⟩, ⟨UsLaw.Usc.T10.«s2222», "d/3", some 14⟩, ⟨UsLaw.Usc.T10.«s2222», "d/4", some 15⟩, ⟨UsLaw.Usc.T10.«s2222», "d/5", some 16⟩, ⟨UsLaw.Usc.T10.«s2222», "d/6", some 17⟩, ⟨UsLaw.Usc.T10.«s2222», "d/7", some 18⟩, ⟨UsLaw.Usc.T10.«s2222», "d/8", some 19⟩], quote := "guidance issued under subsection (c) shall include" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "d/1/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "d/1/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "d/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "d/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "d/4", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "d/5", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "d/6", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "d/7", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "d/8", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/1", some 21⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "develop and maintain defense business enterprise architecture blueprint via DOD CIO", quote := "shall develop and maintain a blueprint to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/2", some 22⟩, rules := [{ kind := .duty, who := "defense business enterprise architecture", what := "guide interoperable system solutions and be consistent with OMB policies", quote := "shall be sufficiently defined to effectively guide" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/3", some 23⟩, rules := [{ kind := .duty, who := "defense business enterprise architecture", what := "include uniform policies and enable compliance, verifiable data, and system integration", refs := [⟨UsLaw.Usc.T10.«s2222», "e/3/A", some 24⟩, ⟨UsLaw.Usc.T10.«s2222», "e/3/B", some 25⟩], quote := "defense business enterprise architecture shall—" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/3/A", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/3/B", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/3/B/i", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/3/B/ii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/3/B/iii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/3/B/iv", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/4", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/4/A", some 31⟩, rules := [{ kind := .duty, who := "defense business enterprise architecture", what := "be integrated into the information technology enterprise architecture", refs := [⟨UsLaw.Usc.T10.«s2222», "e/4/B", some 32⟩], quote := "architecture shall be integrated into the information" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/4/B", some 32⟩, rules := [{ kind := .duty, who := "Chief Information Officer of the Department of Defense", what := "develop an information technology enterprise architecture", quote := "Chief Information Officer of the Department of Defense shall develop" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/5", some 33⟩, rules := [{ kind := .duty, who := "defense business enterprise", what := "include enterprise data automatically extracted for DOD-wide analysis and management", quote := "enterprise shall include enterprise data that may" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/6", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/6/A", some 35⟩, rules := [{ kind := .power, who := "Chief Information Officer of the Department of Defense", what := "have primary decision-making authority for common enterprise data and data governance", refs := [⟨UsLaw.Usc.T10.«s2222», "e/6/A/i", some 36⟩, ⟨UsLaw.Usc.T10.«s2222», "e/6/A/ii", some 37⟩], quote := "shall have primary decision-making authority with" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/6/A/i", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/6/A/ii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/6/B", some 38⟩, rules := [{ kind := .duty, who := "Chief Information Officer of the Department of Defense and Under Secretary of Defense (Comptroller)", what := "document common enterprise data, participate in governance, extract, and provide access", refs := [⟨UsLaw.Usc.T10.«s2222», "e/6/B/i", some 39⟩, ⟨UsLaw.Usc.T10.«s2222», "e/6/B/ii", some 40⟩, ⟨UsLaw.Usc.T10.«s2222», "e/6/B/iii", some 41⟩, ⟨UsLaw.Usc.T10.«s2222», "e/6/B/iv", some 42⟩, ⟨UsLaw.Usc.T10.«s2222», "e/6/B/v", some 43⟩, ⟨UsLaw.Usc.T10.«s2222», "e/6/B/vi", some 44⟩], quote := "Chief Information Officer and the Under Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/6/B/i", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/6/B/ii", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/6/B/iii", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/6/B/iv", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/6/B/v", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/6/B/vi", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/6/C", some 45⟩, rules := [{ kind := .right, who := "Director of Cost Assessment and Program Evaluation", what := "access data to execute missions designated by Secretary of Defense", quote := "shall have access to data for the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "e/6/D", some 46⟩, rules := [{ kind := .duty, who := "DOD leadership and component heads", what := "provide access to relevant systems and extracted data for common enterprise datasets", quote := "shall provide access to the relevant system" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "f", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "f/1", some 48⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish Defense Business Council co-chaired by DOD CIO and PIO", quote := "Secretary shall establish a Defense Business Council" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "f/2", some 49⟩, rules := [{ kind := .duty, who := "Defense Business Council", what := "include designated military department CIOs, CMOs, and DOD officials", refs := [⟨UsLaw.Usc.T10.«s2222», "f/2/A", some 50⟩, ⟨UsLaw.Usc.T10.«s2222», "f/2/B", some 51⟩, ⟨UsLaw.Usc.T10.«s2222», "f/2/C", some 52⟩], quote := "membership of the Council shall include the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "f/2/A", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "f/2/B", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "f/2/C", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "f/2/C/i", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "f/2/C/ii", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "f/2/C/iii", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "f/2/C/iv", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "g", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "g/1", some 58⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure covered system program cannot proceed without required approval determinations", refs := [⟨UsLaw.Usc.T10.«s2222», "g/1/A", some 59⟩, ⟨UsLaw.Usc.T10.«s2222», "g/1/B", some 60⟩, ⟨UsLaw.Usc.T10.«s2222», "g/1/C", some 61⟩, ⟨UsLaw.Usc.T10.«s2222», "g/1/D", some 62⟩, ⟨UsLaw.Usc.T10.«s2222», "g/1/E", some 63⟩, ⟨UsLaw.Usc.T10.«s2222», "g/2", some 64⟩], quote := "Secretary shall ensure that a covered defense" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "g/1/A", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "g/1/B", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "g/1/C", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "g/1/D", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "g/1/E", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "g/2", some 64⟩, rules := [{ kind := .definition, who := "appropriate approval official", what := "designated CIO or official designated by Secretary of Defense", refs := [⟨UsLaw.Usc.T10.«s2222», "g/2/A", some 65⟩, ⟨UsLaw.Usc.T10.«s2222», "g/2/B", some 66⟩, ⟨UsLaw.Usc.T10.«s2222», "g/2/C", some 69⟩], quote := "appropriate approval official with respect to a" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "g/2/A", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "g/2/B", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "g/2/B/i", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "g/2/B/ii", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "g/2/C", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "g/3", some 70⟩, rules := [{ kind := .duty, who := "appropriate approval official", what := "review system annually and certify, certify with conditions, or decline certification", refs := [⟨UsLaw.Usc.T10.«s2222», "g/1", some 58⟩], quote := "appropriate approval official shall review the system" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "g/4", some 71⟩, rules := [{ kind := .effect, who := "obligation of funds", what := "violating certification requirement is violation of 31 U.S.C. 1341(a)(1)(A)", refs := [⟨UsLaw.Usc.T10.«s2222», "g/3", some 70⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "h", some 72⟩, rules := [{ kind := .duty, who := "milestone decision authority", what := "be responsible for acquisition and withhold approvals until certifications are made", quote := "milestone decision authority for a covered defense" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A", some 75⟩, rules := [{ kind := .definition, who := "defense business system", what := "information system operated by, for, or on behalf of DOD", refs := [⟨UsLaw.Usc.T10.«s2222», "i/1/A/i", some 76⟩, ⟨UsLaw.Usc.T10.«s2222», "i/1/B", some 92⟩], quote := "The term “defense business system” means" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/i", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/ii", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/iii", some 78⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/iv", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/v", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/vi", some 81⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/vii", some 82⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/viii", some 83⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/ix", some 84⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/x", some 85⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/xi", some 86⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/xii", some 87⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/xiii", some 88⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/xiv", some 89⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/xv", some 90⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/A/xvi", some 91⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/B", some 92⟩, rules := [{ kind := .exemption, who := "defense business system", what := "does not include national security systems or commissary/exchange MWR systems", refs := [⟨UsLaw.Usc.T10.«s2222», "i/1/B/i", some 93⟩, ⟨UsLaw.Usc.T10.«s2222», "i/1/B/ii", some 94⟩], quote := "The term does not include—" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/B/i", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/1/B/ii", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/2", some 95⟩, rules := [{ kind := .definition, who := "covered defense business system", what := "defense business system expected budget authority over FYDP exceeds $50,000,000", amt := "> $50,000,000", quote := "The term “covered defense business system”" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/3", some 96⟩, rules := [{ kind := .definition, who := "business system portfolio", what := "all business systems performing functions closely related to covered system", quote := "The term “business system portfolio” means" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/4", some 97⟩, rules := [{ kind := .definition, who := "covered defense business system program", what := "defense acquisition program to develop and field covered system or increment", quote := "The term “covered defense business system program”" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/5", some 98⟩, rules := [{ kind := .definition, who := "priority defense business system", what := "system with FYDP budget > $250,000,000 or designated by DOD CIO", amt := "> $250,000,000", refs := [⟨UsLaw.Usc.T10.«s2222», "i/5/A", some 99⟩, ⟨UsLaw.Usc.T10.«s2222», "i/5/B", some 100⟩], quote := "The term “priority defense business system”" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/5/A", some 99⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/5/B", some 100⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/6", some 101⟩, rules := [{ kind := .definition, who := "enterprise architecture", what := "has meaning given in 44 U.S.C. 3601", quote := "The term “enterprise architecture” has the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/7", some 102⟩, rules := [{ kind := .definition, who := "information system", what := "has meaning given in 44 U.S.C. 3502", quote := "The term “information system” has the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/8", some 103⟩, rules := [{ kind := .definition, who := "national security system", what := "has meaning given in 40 U.S.C. 11103", quote := "The term “national security system” has the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/9", some 104⟩, rules := [{ kind := .definition, who := "business process mapping", what := "procedure clarifying and documenting process steps in writing and flowchart", quote := "The term “business process mapping” means" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/10", some 105⟩, rules := [{ kind := .definition, who := "common enterprise data", what := "business or management data in usable format automatically accessible to authorized entities", quote := "The term “common enterprise data” means" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2222», "i/11", some 106⟩, rules := [{ kind := .definition, who := "data governance process", what := "system managing timely DOD-wide sharing of subsection (e)(6)(A) data", refs := [⟨UsLaw.Usc.T10.«s2222», "e/6/A", some 35⟩], quote := "The term “data governance process” means" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106] }
+
+noncomputable def c_s2223 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2223»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2223», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2223», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Chief Information Officer of DoD", what := "review and recommend on DoD budget requests", refs := [⟨UsLaw.Usc.T10.«s2223», "a/1", some 1⟩], quote := "review and provide recommendations to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2223», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Chief Information Officer of DoD", what := "ensure interoperability of information technology and national security systems", refs := [⟨UsLaw.Usc.T10.«s2223», "a/2", some 2⟩], quote := "ensure the interoperability of information" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2223», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Chief Information Officer of DoD", what := "ensure information technology standards are prescribed", refs := [⟨UsLaw.Usc.T10.«s2223», "a/3", some 3⟩], quote := "ensure that information technology and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2223», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Chief Information Officer of DoD", what := "eliminate duplicate information technology and systems", refs := [⟨UsLaw.Usc.T10.«s2223», "a/4", some 4⟩], quote := "provide for the elimination of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2223», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Chief Information Officer of DoD", what := "maintain consolidated inventory, identify interfaces, and develop contingency plans", refs := [⟨UsLaw.Usc.T10.«s2223», "a/5", some 5⟩], quote := "maintain a consolidated inventory of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2223», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2223», "b/1", some 7⟩, rules := [{ kind := .duty, who := "Chief Information Officer of military department", what := "review budget requests for IT and national security systems", refs := [⟨UsLaw.Usc.T10.«s2223», "b/1", some 7⟩], quote := "review budget requests for all" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2223», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Chief Information Officer of military department", what := "ensure IT and systems comply with standards", refs := [⟨UsLaw.Usc.T10.«s2223», "b/2", some 8⟩], quote := "ensure that information technology and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2223», "b/3", some 9⟩, rules := [{ kind := .duty, who := "Chief Information Officer of military department", what := "ensure interoperability with Government and DoD systems", refs := [⟨UsLaw.Usc.T10.«s2223», "b/3", some 9⟩], quote := "ensure that information technology and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2223», "b/4", some 10⟩, rules := [{ kind := .duty, who := "Chief Information Officer of military department", what := "coordinate with Joint Staff regarding IT and systems", refs := [⟨UsLaw.Usc.T10.«s2223», "b/4", some 10⟩], quote := "coordinate with the Joint Staff" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2223», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2223», "c/1", some 12⟩, rules := [{ kind := .definition, who := "Chief Information Officer", what := "senior official designated pursuant to referenced section", refs := [⟨UsLaw.Usc.T10.«s2223», "c/1", some 12⟩], quote := "The term “Chief Information Officer”" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2223», "c/2", some 13⟩, rules := [{ kind := .definition, who := "information technology", what := "meaning given that term by referenced section", refs := [⟨UsLaw.Usc.T10.«s2223», "c/2", some 13⟩], quote := "The term “information technology” has" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2223», "c/3", some 14⟩, rules := [{ kind := .definition, who := "national security system", what := "meaning given that term by referenced section", refs := [⟨UsLaw.Usc.T10.«s2223», "c/3", some 14⟩], quote := "The term “national security system” has" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
-noncomputable def c_s2105 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2105»,
+noncomputable def c_s2224 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2224»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2105», "", none⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "order non-completing member to active duty up to two years", quote := "ordered to active duty by" },
-        { kind := .duty, who := "member", what := "subject to repayment provisions upon non-completion of active duty", refs := [⟨UsLaw.Usc.T37.«s303a», "e", some 9⟩, ⟨UsLaw.Usc.T37.«s373», "", none⟩], quote := "subject to the repayment provisions" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T10.«s2224», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "carry out Defense Information Assurance Program", refs := [⟨UsLaw.Usc.T10.«s2224», "a", some 0⟩], quote := "carry out a program, to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2224», "b", some 1⟩, rules := [{ kind := .purpose, who := "Defense Information Assurance Program", what := "provide availability, integrity, authentication, confidentiality, nonrepudiation, and restitution", refs := [⟨UsLaw.Usc.T10.«s2224», "b", some 1⟩], quote := "objectives of the program shall" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2224», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2224», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include vulnerability and threat assessment in program strategy", refs := [⟨UsLaw.Usc.T10.«s2224», "c/1", some 3⟩], quote := "A vulnerability and threat assessment" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2224», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include essential technologies and programs development in strategy", refs := [⟨UsLaw.Usc.T10.«s2224», "c/2", some 4⟩], quote := "Development of essential information assurances" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2224», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include defense organization against information warfare in strategy", refs := [⟨UsLaw.Usc.T10.«s2224», "c/3", some 5⟩], quote := "Organization of the Department, the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2224», "c/4", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include joint activities in program strategy", refs := [⟨UsLaw.Usc.T10.«s2224», "c/4", some 6⟩], quote := "Joint activities of the Department" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2224», "c/5", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include exercises, war games, simulations, and experiments", refs := [⟨UsLaw.Usc.T10.«s2224», "c/5", some 7⟩], quote := "The conduct of exercises, war" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2224», "c/6", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include development of proposed legislation in program strategy", refs := [⟨UsLaw.Usc.T10.«s2224», "c/6", some 8⟩], quote := "Development of proposed legislation that" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2224», "d", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "coordinate with relevant agencies and infrastructure systems representatives", refs := [⟨UsLaw.Usc.T10.«s2224», "d", some 9⟩], quote := "coordinate, as appropriate, with the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2224», "f", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2224», "f/1", some 12⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "provide integrated structure to plan simulations and exercises", refs := [⟨UsLaw.Usc.T10.«s2224», "f/1", some 12⟩], quote := "develop an information assurance test" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2224», "f/2", some 13⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "provide organization and planning means for joint exercises", refs := [⟨UsLaw.Usc.T10.«s2224», "f/2", some 13⟩], quote := "organization and planning means for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13] }
 
-noncomputable def c_s2106 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2106»,
+noncomputable def c_s2224a : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2224a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2106», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "appoint advanced training completer as regular or reserve officer", refs := [⟨UsLaw.Usc.T10.«s2104», "", none⟩], quote := "may be appointed as a regular" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2106», "b", some 1⟩, rules := [{ kind := .effect, who := "officers appointed under section in May or June", what := "date of rank is graduation date of service academy cadets", quote := "date of rank of officers" },
-        { kind := .power, who := "Secretary of the military department concerned", what := "establish date of rank of all other officers appointed", quote := "establish the date of rank" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2106», "c", some 2⟩, rules := [{ kind := .prohibition, who := "computing authority", what := "credit officer with enlisted service for advanced training period", exc := ["Selected Reserve service performed on or after August 1, 1979"], quote := "may not be credited with enlisted" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s2107 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2107»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "appoint eligible member under 31 as cadet or midshipman", quote := "may appoint as a cadet or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "b", some 1⟩, rules := [{ kind := .effect, who := "performance of service", what := "includes active duty, training, and reserve service", refs := [⟨UsLaw.Usc.T10.«s2107», "b/5/B", some 10⟩, ⟨UsLaw.Usc.T10.«s2107», "b/5/C", some 13⟩], quote := "The performance of service under clause" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "b/1", some 2⟩, rules := [{ kind := .duty, who := "member", what := "be a citizen or national of the United States", scope := "eligibility under this section", quote := "be a citizen or national of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "b/2", some 3⟩, rules := [{ kind := .duty, who := "member", what := "be specially selected under prescribed procedures", scope := "eligibility under this section", quote := "be specially selected for the financial" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "b/3", some 4⟩, rules := [{ kind := .duty, who := "member", what := "enlist in reserve component for prescribed period", scope := "eligibility under this section", quote := "enlist in the reserve component of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "b/4", some 5⟩, rules := [{ kind := .duty, who := "member", what := "contract to serve for period required by program", scope := "eligibility under this section", quote := "contract, with the consent of his" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "b/5/A/i", some 8⟩, rules := [{ kind := .duty, who := "member", what := "agree to accept commission and reserve appointment if regular commission terminates", scope := "eligibility under this section", refs := [⟨UsLaw.Usc.T10.«s2107», "b/5", some 6⟩], quote := "accept an appointment, if offered, as" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "b/5/A/ii", some 9⟩, rules := [{ kind := .duty, who := "member", what := "agree to serve on active duty for four or more years", scope := "eligibility under this section", refs := [⟨UsLaw.Usc.T10.«s2107», "b/5", some 6⟩], quote := "serve on active duty for four" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "b/5/B/i", some 11⟩, rules := [{ kind := .duty, who := "member", what := "agree to accept appointment as commissioned officer", scope := "eligibility under this section", refs := [⟨UsLaw.Usc.T10.«s2107», "b/5", some 6⟩], quote := "accept an appointment, if offered, as a commissioned officer" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "b/5/B/ii", some 12⟩, rules := [{ kind := .duty, who := "member", what := "agree to serve in reserve component until eighth anniversary of appointment", scope := "eligibility under this section", refs := [⟨UsLaw.Usc.T10.«s2107», "b/5", some 6⟩], quote := "serve in a reserve component of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "b/5/C/i", some 14⟩, rules := [{ kind := .duty, who := "member", what := "agree to accept appointment as commissioned officer", scope := "eligibility under this section", refs := [⟨UsLaw.Usc.T10.«s2107», "b/5", some 6⟩], quote := "accept an appointment, if offered, as a commissioned officer in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "b/5/C/ii", some 15⟩, rules := [{ kind := .duty, who := "member", what := "agree to serve in reserve component for 6 to 8 years", scope := "eligibility under this section", refs := [⟨UsLaw.Usc.T10.«s2107», "b/5", some 6⟩], quote := "serve in a reserve component of an armed force until at" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "c/1", some 17⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "pay administration expenses, tuition, fees, books, and laboratory expenses", quote := "may provide for the payment of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "c/2", some 18⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "provide financial assistance for advanced education program beyond baccalaureate", amt := "max 15 percent of total scholarships", refs := [⟨UsLaw.Usc.T10.«s2107», "c/1", some 17⟩], quote := "may provide financial assistance, as described" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "c/3", some 19⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "provide room, board, and other educational expenses in lieu of assistance", refs := [⟨UsLaw.Usc.T10.«s2107», "c/1", some 17⟩, ⟨UsLaw.Usc.T10.«s2107», "c/2", some 18⟩], quote := "may, in lieu of all or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "c/5/A", some 22⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "provide financial assistance for baccalaureate degree to commissioned military junior college Reserve officer", quote := "may provide an individual who received" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "c/5/B", some 23⟩, rules := [{ kind := .effect, who := "assistance", what := "is in addition to financial assistance under paragraph (1) or (3)", refs := [⟨UsLaw.Usc.T10.«s2107», "c/1", some 17⟩, ⟨UsLaw.Usc.T10.«s2107», "c/3", some 19⟩], quote := "Such assistance is in addition to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "c/5/C", some 24⟩, rules := [{ kind := .effect, who := "financial assistance", what := "subject to agreement and reimbursement requirements of referenced section", refs := [⟨UsLaw.Usc.T10.«s2107», "c/5/A", some 22⟩], quote := "agreement and reimbursement requirements established" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "c/5/D", some 25⟩, rules := [{ kind := .effect, who := "officer", what := "is attached to Army unit and considered member on inactive duty training", refs := [⟨UsLaw.Usc.T10.«s2107», "c/5/A", some 22⟩], quote := "shall be attached to a unit" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "c/5/E", some 26⟩, rules := [{ kind := .right, who := "qualified officer", what := "eligible for educational assistance without previous financial assistance", refs := [⟨UsLaw.Usc.T10.«s2107», "c/5/A", some 22⟩], quote := "eligible to receive educational assistance under" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "c/5/F", some 27⟩, rules := [{ kind := .prohibition, who := "armed forces", what := "call or order Reserve officer to active duty deployment while participating", refs := [⟨UsLaw.Usc.T10.«s2107», "c/5/A", some 22⟩], quote := "may not be called or ordered" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "c/5/G", some 28⟩, rules := [{ kind := .effect, who := "service obligation", what := "is in addition to any other service obligation incurred", refs := [⟨UsLaw.Usc.T10.«s2107», "c/5/A", some 22⟩], quote := "Any service obligation incurred by an" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "d", some 29⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "appoint cadet or midshipman as regular or reserve officer", when := "upon completing requirements", quote := "may be appointed as a regular" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "e", some 30⟩, rules := [{ kind := .effect, who := "date of rank", what := "is date of graduation of Academy cadets or midshipmen, or established by Secretary", quote := "The date of rank of officers" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "f", some 31⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "order non-completing or declining cadet or midshipman to active enlisted duty", amt := "max 4 years", quote := "may be ordered to active duty" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "g", some 32⟩, rules := [{ kind := .prohibition, who := "armed forces", what := "credit cadet, midshipman, or non-Selected Reserve concurrent enlisted service toward length", quote := "may not be credited with service" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "h/1", some 34⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "determine number of appointed cadets and midshipmen in financial assistance programs", quote := "shall determine the number of cadets" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "h/2", some 35⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "designate not less than 100 cadets for Army National Guard service", amt := "min 100 cadets", refs := [⟨UsLaw.Usc.T10.«s2107», "b/5/A", some 7⟩, ⟨UsLaw.Usc.T10.«s2107», "b/5/B", some 10⟩], quote := "not less than 100 shall" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "i", some 36⟩, rules := [{ kind := .duty, who := "Secretary of each military department", what := "seek to achieve specified increase in agreements by 2006–2007 academic year", amt := "min 400 increase", quote := "shall seek to achieve an increase" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "j/1", some 38⟩, rules := [{ kind := .prohibition, who := "Secretary of the military department concerned", what := "suspend financial assistance or subsistence allowance for health incapacity except under regulations", refs := [⟨UsLaw.Usc.T10.«s2107», "j/2", some 39⟩], quote := "may be suspended on the basis" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "j/2", some 39⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe uniform regulations on policies and procedures for suspending payments", refs := [⟨UsLaw.Usc.T10.«s2107», "j/1", some 38⟩], quote := "shall prescribe in regulations the policies" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "j/2/A", some 40⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include health-related fitness standards in suspension regulations", refs := [⟨UsLaw.Usc.T10.«s2107», "j/2", some 39⟩], quote := "standards of health-related fitness that" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "j/2/B", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "j/2/B/i", some 42⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require health-related condition and prognosis determination by healthcare professional", refs := [⟨UsLaw.Usc.T10.«s2107», "j/2/A", some 40⟩], quote := "condition and prognosis of a cadet" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "j/2/B/ii", some 43⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "consider health determinations in deciding whether to suspend payment", refs := [⟨UsLaw.Usc.T10.«s2107», "j/2/B/i", some 42⟩], quote := "take into consideration the determinations made" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "j/2/C", some 44⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "transmit notification of proposed suspension and medical determinations to member", refs := [⟨UsLaw.Usc.T10.«s2107», "j/2/B/i", some 42⟩], quote := "transmit to a cadet or midshipman" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "j/2/D", some 45⟩, rules := [{ kind := .procedure, who := "cadet or midshipman", what := "submit written response and supporting information to proposed suspension", refs := [⟨UsLaw.Usc.T10.«s2107», "j/2", some 39⟩], quote := "procedure for a cadet or midshipman" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "j/2/E", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "j/2/E/i", some 47⟩, rules := [{ kind := .duty, who := "health-care professionals", what := "review health-related condition and prognosis in response", refs := [⟨UsLaw.Usc.T10.«s2107», "j/2/D", some 45⟩], quote := "review, in the case of such" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "j/2/E/ii", some 48⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "consider healthcare review in final decision on suspension and lifting", refs := [⟨UsLaw.Usc.T10.«s2107», "j/2/E/i", some 47⟩], quote := "take into consideration the determinations made under clause (i) with respect to such condition in making a final decision" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "k/1", some 50⟩, rules := [{ kind := .effect, who := "regular commission terms", what := "include Space Force commissioned officers serving on active duty", quote := "Provisions of this section referring to a regular commission" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107», "k/2", some 51⟩, rules := [{ kind := .effect, who := "reserve commission terms", what := "include Space Force commissioned officers not serving on active duty", quote := "Provisions of this section referring to a reserve commission" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 11, some 12, some 14, some 15, some 17, some 18, some 19, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 50, some 51] }
-
-noncomputable def c_s2107a : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2107a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "appoint eligible enrolled member under 31 as cadet in Army Reserve or Guard", quote := "may appoint as a cadet in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "a/2", some 2⟩, rules := [{ kind := .definition, who := "military college or military junior college", what := "civilian postsecondary institution essentially military in nature meeting prescribed requirements", quote := "To be considered a military college" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "b/1/A", some 5⟩, rules := [{ kind := .duty, who := "member", what := "be a citizen or national of the United States", scope := "eligibility under this section", quote := "be a citizen or national of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "b/1/B", some 6⟩, rules := [{ kind := .duty, who := "member", what := "be specially selected under procedures prescribed by Secretary of the Army", scope := "eligibility under this section", quote := "be specially selected for the financial assistance program" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "b/1/C", some 7⟩, rules := [{ kind := .duty, who := "member", what := "enlist in reserve component of Army for prescribed period", scope := "eligibility under this section", quote := "enlist in a reserve component of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "b/1/D", some 8⟩, rules := [{ kind := .duty, who := "member", what := "contract to serve for period required by program", scope := "eligibility under this section", quote := "contract, with the consent of his parent" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "b/1/E", some 9⟩, rules := [{ kind := .duty, who := "member", what := "agree in writing to accept appointment as Reserve or Guard officer", scope := "eligibility under this section", quote := "agree in writing that he will accept" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "b/1/F", some 10⟩, rules := [{ kind := .duty, who := "member", what := "agree in writing to serve in troop program unit for at least 8 years", amt := "min 8 years", scope := "eligibility under this section", quote := "agree in writing that he will serve" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "b/2", some 11⟩, rules := [{ kind := .effect, who := "performance of duty", what := "governed by prescribed terms and includes active duty, training, or inactive status", refs := [⟨UsLaw.Usc.T10.«s2107a», "b/1", some 4⟩], quote := "Performance of duty under an agreement" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "b/3/A", some 13⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "modify agreement to reduce troop unit obligation and establish active duty obligation", cond := ["best interests of US", "consent of person"], refs := [⟨UsLaw.Usc.T10.«s2107a», "b/1/F", some 10⟩, ⟨UsLaw.Usc.T10.«s2107a», "b/3/B", some 14⟩, ⟨UsLaw.Usc.T10.«s2107a», "b/3/C", some 18⟩], quote := "modify an agreement described in paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "b/3/B", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "b/3/B/i", some 15⟩, rules := [{ kind := .effect, who := "person described", what := "cadet at military junior college", refs := [⟨UsLaw.Usc.T10.«s2107a», "b/3/A", some 13⟩], quote := "cadet under this section at a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "b/3/B/ii", some 16⟩, rules := [{ kind := .effect, who := "person described", what := "cadet selected to be medical student at USUHS", refs := [⟨UsLaw.Usc.T10.«s2107a», "b/3/A", some 13⟩], quote := "selected under [ref] to be a medical student" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "b/3/B/iii", some 17⟩, rules := [{ kind := .effect, who := "person described", what := "cadet participating in Armed Forces Health Professions Scholarship program", refs := [⟨UsLaw.Usc.T10.«s2107a», "b/3/A", some 13⟩], quote := "signs an agreement under [ref] for participation" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "b/3/C", some 18⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "determine modification is in best interests of United States", refs := [⟨UsLaw.Usc.T10.«s2107a», "b/3/A", some 13⟩], quote := "modification of an agreement described in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "c/1", some 20⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "pay program administration expenses, including tuition, fees, books, and laboratory expenses", quote := "shall provide for the payment of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "c/2", some 21⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "provide room and board and other expenses in lieu of assistance", refs := [⟨UsLaw.Usc.T10.«s2107a», "c/1", some 20⟩], quote := "may, in lieu of all or part" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "c/4/A", some 24⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "provide financial assistance for baccalaureate degree to commissioned military junior college Reserve officer", quote := "may provide an individual who received a commission" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "c/4/B", some 25⟩, rules := [{ kind := .effect, who := "assistance", what := "is in addition to assistance under paragraph (1) or (2)", refs := [⟨UsLaw.Usc.T10.«s2107a», "c/1", some 20⟩, ⟨UsLaw.Usc.T10.«s2107a», "c/2", some 21⟩], quote := "Such assistance is in addition to any" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "c/4/C", some 26⟩, rules := [{ kind := .effect, who := "financial assistance", what := "subject to agreement and reimbursement requirements of referenced section", refs := [⟨UsLaw.Usc.T10.«s2107a», "c/4/A", some 24⟩], quote := "agreement and reimbursement requirements established in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "c/4/D", some 27⟩, rules := [{ kind := .effect, who := "officer", what := "is attached to Army unit and considered member on inactive duty training", refs := [⟨UsLaw.Usc.T10.«s2107a», "c/4/A", some 24⟩], quote := "shall be attached to a unit of the Army" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "c/4/E", some 28⟩, rules := [{ kind := .right, who := "qualified officer", what := "eligible for educational assistance without previous financial assistance", refs := [⟨UsLaw.Usc.T10.«s2107a», "c/4/A", some 24⟩], quote := "eligible to receive educational assistance under this" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "c/4/F", some 29⟩, rules := [{ kind := .prohibition, who := "armed forces", what := "call or order Reserve officer to active duty deployment while participating", refs := [⟨UsLaw.Usc.T10.«s2107a», "c/4/A", some 24⟩], quote := "may not be called or ordered to active duty" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "c/4/G", some 30⟩, rules := [{ kind := .effect, who := "service obligation", what := "is in addition to any other service obligation incurred", refs := [⟨UsLaw.Usc.T10.«s2107a», "c/4/A", some 24⟩], quote := "Any service obligation incurred by an officer" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "d", some 31⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "appoint cadet as Reserve second lieutenant", when := "upon completing requirements", quote := "may be appointed as a reserve" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "e", some 32⟩, rules := [{ kind := .effect, who := "date of rank", what := "is date of West Point graduation, or established by Secretary", quote := "date of rank of officers appointed" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "f", some 33⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "order non-completing, declining, or non-graduating cadet to active enlisted duty", amt := "max 4 years", quote := "may be ordered to active duty by" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "g", some 34⟩, rules := [{ kind := .prohibition, who := "armed forces", what := "credit cadet or non-Selected Reserve concurrent enlisted service toward length", quote := "may not be credited with service as" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "h", some 35⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "appoint at least 22 cadets per eligible military junior college", amt := "min 22 cadets", refs := [⟨UsLaw.Usc.T10.«s2107a», "b/1", some 4⟩], quote := "shall appoint each year under this" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "i", some 36⟩, rules := [{ kind := .effect, who := "cadets appointed", what := "are in addition to number appointed under referenced section", quote := "Cadets appointed under this section are" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2107a», "j", some 37⟩, rules := [{ kind := .effect, who := "financial assistance", what := "is designated as Ike Skelton Early Commissioning Program Scholarship", scope := "cadet at military junior college", quote := "designated as, and shall be known" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s2108 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2108»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2108», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "give advanced standing in program to enlisted member or active duty veteran", quote := "may give to any enlisted member" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2108», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "credit substantially equivalent military training toward advanced training eligibility", quote := "may credit him with any military" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2108», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "excuse qualified person from portion of military instruction, field training, or cruises", quote := "may excuse from a portion of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2108», "d", some 3⟩, rules := [{ kind := .right, who := "person", what := "remain or readmit to advanced training after baccalaureate or pre-professional studies", quote := "may become, remain, or be readmitted" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2108», "e", some 4⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "release person from program and discharge from armed force", when := "interest of service requires", quote := "may, when he determines that the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s2109 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2109»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2109», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "prescribe and conduct practical military training", quote := "may prescribe and conduct practical military" },
-        { kind := .power, who := "Secretary of the military department concerned", what := "require training completed before member is commissioned", quote := "may require that some or all" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2109», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2109», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "transport members and applicants to training or pay allowance", refs := [⟨UsLaw.Usc.T10.«s2109», "b", some 1⟩], quote := "transport members of, and designated applicants" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2109», "b/2", some 3⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "furnish medical attendance, supplies, and hospital admission", refs := [⟨UsLaw.Usc.T10.«s2109», "b", some 1⟩], quote := "furnish medical attendance and supplies" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2109», "b/3", some 4⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "furnish subsistence, uniform clothing, equipment, or allowances", refs := [⟨UsLaw.Usc.T10.«s2109», "b", some 1⟩], quote := "furnish subsistence, uniform clothing, and equipment" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2109», "b/4", some 5⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "use personnel and United States property for training", refs := [⟨UsLaw.Usc.T10.«s2109», "b", some 1⟩], quote := "use any member of, and designated" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2109», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2109», "c/1/A", some 8⟩, rules := [{ kind := .prohibition, who := "disqualified person", what := "participate in field training or practice cruise", refs := [⟨UsLaw.Usc.T10.«s2109», "c/1", some 7⟩], quote := "shall not be permitted to participate" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2109», "c/1/B", some 9⟩, rules := [{ kind := .prohibition, who := "disqualified person", what := "participate in practical military training", refs := [⟨UsLaw.Usc.T10.«s2109», "c/1", some 7⟩, ⟨UsLaw.Usc.T10.«s2109», "a", some 0⟩], quote := "practical military training under subsection (a)" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2109», "c/2", some 10⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "waive limitation in paragraph (1)", refs := [⟨UsLaw.Usc.T10.«s2109», "c/1", some 7⟩], quote := "may waive the limitation in paragraph" },
-        { kind := .duty, who := "Secretary of the military department concerned", what := "ensure uniform application of limitations and restrictions", refs := [⟨UsLaw.Usc.T10.«s2109», "c/1", some 7⟩], quote := "Such procedures shall ensure uniform application" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s2110 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2110»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2110», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2110», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "issue supplies, transportation, arms, ammunition, and educational materials", refs := [⟨UsLaw.Usc.T10.«s2110», "a", some 0⟩], quote := "supplies, means of transportation including aircraft" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2110», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "issue uniform clothing or pay monetary allowances", refs := [⟨UsLaw.Usc.T10.«s2110», "a", some 0⟩], quote := "uniform clothing, except that he may" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2110», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "provide or contract for flight instruction and orientation", quote := "may provide, or contract with civilian" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2110», "c", some 4⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "transport members and applicants for examinations or observations", quote := "may transport members of, and designated" },
-        { kind := .power, who := "Secretary of the military department concerned", what := "furnish subsistence, quarters, and medical care", quote := "may also furnish them subsistence, quarters" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2110», "d", some 5⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "authorize participation in aerial flights and cruises", quote := "may authorize members of, and designated" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2110», "e", some 6⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "authorize expenditures for efficient maintenance of program", quote := "may authorize such expenditures as he" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2110», "f", some 7⟩, rules := [{ kind := .duty, who := "Secretary of the military department concerned", what := "require bond or indemnity of at least $5,000", amt := ">= $5,000", refs := [⟨UsLaw.Usc.T10.«s2110», "a", some 0⟩], quote := "shall require, from each institution to" },
-        { kind := .power, who := "Secretary of the military department concerned", what := "accept bond without surety upon satisfactory evidence", refs := [⟨UsLaw.Usc.T10.«s2110», "a", some 0⟩], quote := "may accept a bond without surety" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s2111 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2111»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2111», "", none⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "detail armed force members for instructional and administrative duties", quote := "may detail regular or reserve members" },
-        { kind := .power, who := "Secretary of the Air Force", what := "detail members of Space Force", quote := "may detail members of the Space" }] }],
-    worded := [none] }
-
-noncomputable def c_s2111a : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2111a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "detail active-duty officer as Commandant or Assistant Commandant", quote := "may detail an officer on the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "detail Commandant from professors or additionally", refs := [⟨UsLaw.Usc.T10.«s2111a», "a/1", some 1⟩], quote := "may, upon the request of the college, be assigned" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "a/3", some 3⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "detail Assistant Commandant from detailed officers or additionally", refs := [⟨UsLaw.Usc.T10.«s2111a», "a/1", some 1⟩], quote := "may, upon the request of the college, be assigned" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "b", some 4⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "authorize instructor officers to act as tactical officers", refs := [⟨UsLaw.Usc.T10.«s2111a», "a", some 0⟩], quote := "may authorize officers (other than officers" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "c", some 5⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "designate officers for detail under college criteria", quote := "shall designate officers for detail to the" },
-        { kind := .prohibition, who := "Secretary of a military department", what := "detail officer without approval of college", quote := "An officer may not be detailed" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "d", some 6⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense and Secretaries of military departments", what := "terminate or reduce ROTC unit at senior military college", exc := ["specifically requested by the college"], quote := "may not take or authorize any" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "e/1", some 8⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "assign qualified senior military college graduate to active duty", cond := ["desires active duty", "qualified", "recommended"], quote := "shall ensure that a graduate of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "e/2", some 9⟩, rules := [{ kind := .effect, who := "Secretary of the Army", what := "authority to require active duty not prohibited", quote := "Nothing in this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "f", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "f/1", some 11⟩, rules := [{ kind := .definition, who := "senior military college", what := "Texas A&M University", refs := [⟨UsLaw.Usc.T10.«s2111a», "f", some 10⟩], quote := "Texas A&M University." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "f/2", some 12⟩, rules := [{ kind := .definition, who := "senior military college", what := "Norwich University", refs := [⟨UsLaw.Usc.T10.«s2111a», "f", some 10⟩], quote := "Norwich University." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "f/3", some 13⟩, rules := [{ kind := .definition, who := "senior military college", what := "The Virginia Military Institute", refs := [⟨UsLaw.Usc.T10.«s2111a», "f", some 10⟩], quote := "The Virginia Military Institute." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "f/4", some 14⟩, rules := [{ kind := .definition, who := "senior military college", what := "The Citadel", refs := [⟨UsLaw.Usc.T10.«s2111a», "f", some 10⟩], quote := "The Citadel." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "f/5", some 15⟩, rules := [{ kind := .definition, who := "senior military college", what := "Virginia Polytechnic Institute and State University", refs := [⟨UsLaw.Usc.T10.«s2111a», "f", some 10⟩], quote := "Virginia Polytechnic Institute and State University." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111a», "f/6", some 16⟩, rules := [{ kind := .definition, who := "senior military college", what := "The University of North Georgia", refs := [⟨UsLaw.Usc.T10.«s2111a», "f", some 10⟩], quote := "The University of North Georgia." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s2111b : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2111b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2111b», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish international student program at senior military colleges", quote := "shall establish a program to facilitate" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111b», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111b», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "Department of Defense", what := "provide military-based educational experience for international students", refs := [⟨UsLaw.Usc.T10.«s2111b», "b", some 1⟩], quote := "to provide a high-quality, cost-effective" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111b», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "Department of Defense", what := "enhance leader education through interaction with foreign leaders", refs := [⟨UsLaw.Usc.T10.«s2111b», "b", some 1⟩], quote := "to enhance the educational experience" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111b», "c", some 4⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "develop implementation guidelines in coordination with colleges", quote := "Guidelines for implementation of the program" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111b», "d", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "identify recommended international students to senior military colleges", quote := "shall annually identify to the senior" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2111b», "e", some 6⟩, rules := [{ kind := .duty, who := "international student", what := "be responsible for cost of instruction", quote := "is responsible for the cost of" },
-        { kind := .power, who := "Secretary of Defense", what := "provide costs of instruction for international student", quote := "may, from funds available to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s2112 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2112»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2112», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Department of Defense", what := "Uniformed Services University of the Health Sciences", quote := "There is established a Uniformed Services" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2112», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Uniformed Services University of the Health Sciences", what := "graduate not fewer than 100 medical students annually", amt := ">= 100 medical students annually", quote := "shall be so organized as to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2112», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "select headquarters site within 25 miles of DC", scope := "within 25 miles of DC", quote := "headquarters of the University shall be" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2112», "b", some 4⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe numbers of persons to be graduated", exc := ["provided in subsection (a)"], refs := [⟨UsLaw.Usc.T10.«s2112», "a", some 0⟩], quote := "numbers of persons to be graduated" },
-        { kind := .duty, who := "Secretary of Defense", what := "institute actions ensuring maximum first-year enrollments", refs := [⟨UsLaw.Usc.T10.«s2112», "a", some 0⟩], quote := "shall institute actions necessary to ensure" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2112», "c", some 5⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe development of University by phases", refs := [⟨UsLaw.Usc.T10.«s2112», "a", some 0⟩], quote := "development of the University may be" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s2112a : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2112a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2112a», "", none⟩, rules := [{ kind := .prohibition, who := "United States", what := "close Uniformed Services University of the Health Sciences", quote := "The University may not be closed." }] }],
-    worded := [none] }
-
-noncomputable def c_s2113 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2113»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "conduct business of University with appropriated DoD funds", quote := "business of the University shall be" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "appoint President of the University", quote := "The Secretary shall appoint a President" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "obtain services of faculty and employees", quote := "shall obtain the services of such" },
-        { kind := .duty, who := "Secretary of Defense", what := "employ civilian faculty under comparable salary schedules and benefits", quote := "Civilian members of the faculty and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "c/2", some 4⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "confer academic titles upon faculty", quote := "may confer academic titles, as appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include professor of military, naval, or air science", quote := "military members of the faculty shall" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "c/4", some 6⟩, rules := [{ kind := .exemption, who := "Secretary of Defense", what := "salary limitations under title 5 sections 5307 and 5373", refs := [⟨UsLaw.Usc.T10.«s2113», "c/1", some 3⟩], quote := "limitations in sections 5307 and" },
-        { kind := .prohibition, who := "Secretary of Defense", what := "pay annual employee compensation exceeding specified limit", refs := [⟨UsLaw.Usc.T10.«s2113», "c/1", some 3⟩], quote := "In no event may the total" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "d", some 7⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "negotiate agreements with Federal agencies for medical resources", quote := "may negotiate agreements with agencies of" },
-        { kind := .power, who := "Secretary of Defense", what := "negotiate affiliation agreements with accredited universities", quote := "may negotiate affiliation agreements with an" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "e", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "e/1", some 9⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "establish postdoctoral, postgraduate, and technological institutes", refs := [⟨UsLaw.Usc.T10.«s2113», "e", some 8⟩], quote := "Postdoctoral, postgraduate, and technological institutes." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "e/2", some 10⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "establish graduate school of nursing", refs := [⟨UsLaw.Usc.T10.«s2113», "e", some 8⟩], quote := "A graduate school of nursing." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "e/3", some 11⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "establish other cost-effective schools or programs", refs := [⟨UsLaw.Usc.T10.«s2113», "e", some 8⟩], quote := "Other schools or programs, including certificate" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "f", some 12⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish continuing medical education programs", quote := "shall also establish programs in continuing" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "g/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "g/1/A", some 15⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "contract with and make/accept grants with Jackson Foundation", refs := [⟨UsLaw.Usc.T10.«s2113», "g/1", some 14⟩], quote := "enter into contracts with, accept grants" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "g/1/B", some 16⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "make University space, facilities, and support available to entities", refs := [⟨UsLaw.Usc.T10.«s2113», "g/1", some 14⟩], quote := "make available to the Henry M." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "g/1/C", some 17⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "contract to furnish personnel services for cooperative enterprises", refs := [⟨UsLaw.Usc.T10.«s2113», "g/1", some 14⟩], quote := "enter into contracts with the Henry" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "g/1/D", some 18⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "accept, hold, administer, invest, and spend personal property gifts", refs := [⟨UsLaw.Usc.T10.«s2113», "g/1", some 14⟩], quote := "accept, hold, administer, invest, and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "g/1/E", some 19⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "agree to utilize entity scientists or personnel", refs := [⟨UsLaw.Usc.T10.«s2113», "g/1", some 14⟩], quote := "enter into agreements with the Henry" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "g/1/F", some 20⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "accept voluntary services of guest scholars and persons", refs := [⟨UsLaw.Usc.T10.«s2113», "g/1", some 14⟩], quote := "accept the voluntary services of guest" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "g/1/G", some 21⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "enter into sole-source contracts, agreements, and grants", refs := [⟨UsLaw.Usc.T10.«s2113», "g/1", some 14⟩, ⟨UsLaw.Usc.T10.«s2113», "g/1/A", some 15⟩], quote := "enter into contracts and cooperative agreements" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "g/2", some 22⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "contract obligating outlays in advance of budget authority", quote := "may not enter into any contract" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "g/3", some 23⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "appoint utilized personnel to University positions", refs := [⟨UsLaw.Usc.T10.«s2113», "g/1/E", some 19⟩], quote := "may be appointed to any position" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113», "g/4", some 24⟩, rules := [{ kind := .effect, who := "person providing voluntary services", what := "deemed Federal employee for injury compensation and tort claims", refs := [⟨UsLaw.Usc.T10.«s2113», "g/1/F", some 20⟩], quote := "shall be considered to be an" },
-        { kind := .effect, who := "person providing voluntary services", what := "not considered Federal employee for other purposes", exc := ["otherwise employed by Federal Government"], refs := [⟨UsLaw.Usc.T10.«s2113», "g/1/F", some 20⟩], quote := "shall not be considered to be" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s2113a : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2113a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2113a», "a", some 0⟩, rules := [{ kind := .establishment, who := "Department of Defense", what := "Board of Regents of the University", quote := "there is a Board of Regents" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113a», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113a», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "appoint nine civilian leaders to Board", refs := [⟨UsLaw.Usc.T10.«s2113a», "b", some 1⟩], quote := "nine persons outstanding in the fields" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113a», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Secretary of Defense", what := "is ex officio member of Board", refs := [⟨UsLaw.Usc.T10.«s2113a», "b", some 1⟩], quote := "Secretary of Defense, or his designee" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113a», "b/3", some 4⟩, rules := [{ kind := .effect, who := "Director of the Defense Health Agency", what := "is ex officio member of Board", refs := [⟨UsLaw.Usc.T10.«s2113a», "b", some 1⟩], quote := "Director of the Defense Health Agency" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113a», "b/4", some 5⟩, rules := [{ kind := .effect, who := "surgeons general of the uniformed services", what := "are ex officio members of Board", refs := [⟨UsLaw.Usc.T10.«s2113a», "b", some 1⟩], quote := "surgeons general of the uniformed services" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113a», "b/5", some 6⟩, rules := [{ kind := .effect, who := "President of the University", what := "is nonvoting ex officio member of Board", refs := [⟨UsLaw.Usc.T10.«s2113a», "b", some 1⟩], quote := "President of the University, who shall" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113a», "c", some 7⟩, rules := [{ kind := .effect, who := "Board member", what := "term of office is six years", exc := ["ex officio member"], quote := "term of office of each member" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113a», "c/1", some 8⟩, rules := [{ kind := .effect, who := "Board member", what := "vacancy appointee serves remainder of predecessor's term", refs := [⟨UsLaw.Usc.T10.«s2113a», "c", some 7⟩], quote := "appointed for the remainder of such" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113a», "c/2", some 9⟩, rules := [{ kind := .effect, who := "Board member", what := "expired term member continues until successor appointed", refs := [⟨UsLaw.Usc.T10.«s2113a», "c", some 7⟩], quote := "continue to serve until his successor" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113a», "d", some 10⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "designate Chairman of the Board", exc := ["ex officio member"], quote := "One of the members of the" },
-        { kind := .effect, who := "Chairman of the Board", what := "is presiding officer of Board", refs := [⟨UsLaw.Usc.T10.«s2113a», "d", some 10⟩], quote := "He shall be the presiding officer" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113a», "e", some 11⟩, rules := [{ kind := .right, who := "Board member", what := "receive compensation and travel allowance", exc := ["ex officio member"], quote := "shall be entitled to receive compensation" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113a», "f", some 12⟩, rules := [{ kind := .duty, who := "Board of Regents of the University", what := "meet at least once a quarter", quote := "Board shall meet at least once" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s2113b : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2113b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2113b», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "establish Academic Health System in National Capital Region", scope := "National Capital Region", quote := "may establish an Academic Health System" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113b», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113b», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "appoint DoD employees to leadership positions", refs := [⟨UsLaw.Usc.T10.«s2113b», "a", some 0⟩], quote := "may appoint employees of the Department" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113b», "b/2", some 3⟩, rules := [{ kind := .effect, who := "leadership position", what := "may include management responsibilities and adds to military positions", refs := [⟨UsLaw.Usc.T10.«s2113b», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2113b», "b/1", some 2⟩], quote := "positions may include responsibilities for management" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2113b», "c", some 4⟩, rules := [{ kind := .definition, who := "National Capital Region", what := "area in vicinity of DC determined by Secretary", scope := "vicinity of the District of Columbia", quote := "“National Capital Region” means the area" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s2114 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2114»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "a", some 0⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "select medical students under prescribed procedures", quote := "Medical students at the University shall" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Medical students", what := "be commissioned regular officers serving on active duty in O-1", quote := "Medical students shall be commissioned officers" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "b/2", some 3⟩, rules := [{ kind := .effect, who := "member of uniformed services", what := "receive basic pay based on former grade and credited years", cond := ["prior active service pay rate exceeds O-1"], quote := "shall be paid basic pay based" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "c", some 4⟩, rules := [{ kind := .duty, who := "Medical students", what := "serve active duty for not less than seven years", exc := ["covered by specified reference", "sooner released"], refs := [⟨UsLaw.Usc.T10.«s2115», "", none⟩], quote := "serve thereafter on active duty under" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "d", some 5⟩, rules := [{ kind := .effect, who := "period in military intern or residency", what := "not be creditable in satisfying commissioned service obligation", quote := "shall not be creditable in satisfying" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "e", some 6⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "require dropped medical student to perform active duty", amt := "1 year minimum", quote := "may be required to perform active" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "f/1", some 8⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "enter agreements with foreign military medical schools", quote := "may enter into agreements with foreign" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "f/2", some 9⟩, rules := [{ kind := .prohibition, who := "University", what := "admit more than 40 persons simultaneously under reciprocal programs", amt := "max 40 persons", quote := "Not more than 40 persons at" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "f/3", some 10⟩, rules := [{ kind := .power, who := "President of the University", what := "determine countries and select foreign persons with Secretary approval", quote := "determine the countries from which persons" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "f/4", some 11⟩, rules := [{ kind := .duty, who := "foreign country", what := "reimburse United States for instruction cost unless waived", exc := ["waived by Secretary of Defense"], quote := "shall reimburse the United States for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "f/5", some 12⟩, rules := [{ kind := .effect, who := "person receiving instruction", what := "be subject to same regulations as enrolled students", exc := ["President determines otherwise"], quote := "is subject to the same regulations" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "g", some 13⟩, rules := [{ kind := .definition, who := "commissioned service obligation", what := "period from regular appointment after graduation to tenth anniversary", quote := "the term “commissioned service obligation” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "h/1", some 15⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish selection procedures and requirements for graduate students", quote := "shall establish such selection procedures, service" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "h/2/A", some 17⟩, rules := [{ kind := .permission, who := "covered employee", what := "receive instruction at University within scope of employment", quote := "may receive instruction at the University" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "h/2/B", some 18⟩, rules := [{ kind := .duty, who := "head of the Federal agency concerned", what := "reimburse University for instruction costs of covered employee", quote := "head of the Federal agency concerned" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "h/2/C", some 19⟩, rules := [{ kind := .power, who := "head of the Federal agency concerned", what := "determine service obligations of covered employee under applicable law", quote := "head of the Federal agency concerned" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "h/2/D", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "h/2/D/i", some 21⟩, rules := [{ kind := .definition, who := "covered employee", what := "employee or member of specified agencies and services", quote := "the term “covered employee” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "h/2/D/ii", some 22⟩, rules := [{ kind := .definition, who := "head of the Federal agency concerned", what := "head of employing Federal agency or with service jurisdiction", quote := "the term “head of the Federal" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114», "i", some 23⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "assign alternative obligation to graduate relieved of active duty", refs := [⟨UsLaw.Usc.T10.«s2123», "e/1", some 5⟩, ⟨UsLaw.Usc.T10.«s2123», "e/2", some 9⟩], quote := "may be given, with or without" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s2114a : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2114a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "a/1/A/i", some 3⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "permit foreign military member to enroll as medical student", quote := "to enroll (including as a full-time" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "a/1/A/ii", some 4⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "permit foreign military member to enroll in advanced program", quote := "in a postdoctoral, postgraduate, or certificate" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "a/1/B", some 5⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "permit foreign military member to participate in training exercises", quote := "to participate in training exercises of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "a/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "a/2/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "a/2/A/i", some 8⟩, rules := [{ kind := .effect, who := "enrollment under section", what := "be subject to academic capacity of University", quote := "the academic capacity of the University" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "a/2/A/ii", some 9⟩, rules := [{ kind := .effect, who := "enrollment under section", what := "be subject to international agreement or qualifying non-binding instrument", quote := "an international agreement or qualifying non-binding" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "a/2/B", some 10⟩, rules := [{ kind := .prohibition, who := "University", what := "decrease number of uniformed service members enrolled", quote := "may not decrease the number of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "a/2/C", some 11⟩, rules := [{ kind := .prohibition, who := "University", what := "give enrollment priority over member of uniformed services", quote := "may not be given priority over" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "a/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "a/3/A", some 13⟩, rules := [{ kind := .prohibition, who := "University", what := "simultaneously enroll more than 10 foreign medical students", amt := "max 10 individuals", quote := "10, in the case of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "a/3/B", some 14⟩, rules := [{ kind := .prohibition, who := "University", what := "simultaneously enroll more than 40 foreign advanced students", amt := "max 40 individuals", quote := "40, with regards to all" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "b", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "b/1", some 16⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "select foreign military member nominated by foreign medical command", quote := "who was nominated for such enrollment" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "b/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "b/2/A", some 18⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe regulations regarding comparable qualifications for enrollment", quote := "qualifications for such enrollment that are" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "b/2/B", some 19⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe regulations regarding procedures for selection", quote := "procedures for such selection" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "c", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "c/1", some 21⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require foreign country to reimburse United States for instruction", quote := "Secretary shall require the foreign country" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "c/2", some 22⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe reimbursement rates meeting or exceeding uniformed service cost", quote := "prescribe rates for such reimbursement that" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "c/3", some 23⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "waive reimbursement in whole or in part", quote := "Secretary may waive, in whole or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "c/4", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "c/4/A", some 25⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "use received amounts to defray instruction costs", quote := "be used to defray the costs" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "c/4/B", some 26⟩, rules := [{ kind := .effect, who := "received amounts", what := "be credited to University maintenance and operation appropriations", quote := "be credited to appropriations available for" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "c/4/C", some 27⟩, rules := [{ kind := .effect, who := "received amounts", what := "remain available until expended", quote := "remain available for until expended" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "c/5", some 28⟩, rules := [{ kind := .duty, who := "University", what := "specifically identify source and disposition of amounts in records", quote := "specifically identified in records of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "d", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "d/1", some 30⟩, rules := [{ kind := .effect, who := "individual enrolled under section", what := "be subject to regulations and policies for uniformed members", quote := "subject to the same regulations and" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "d/2", some 31⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe differing regulations regarding classified information access", quote := "regulations regarding access to classified information" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "d/3", some 32⟩, rules := [{ kind := .prohibition, who := "individual enrolled under section", what := "receive appointment in uniformed service by completing program", quote := "shall not be entitled to an" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2114a», "d/4", some 33⟩, rules := [{ kind := .exemption, who := "individual enrolled under section", what := "exempt from specified reference", quote := "shall not apply to an individual" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
-
-noncomputable def c_s2115 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2115»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2115», "", none⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "allow up to 20 percent of class to perform civilian service", amt := "max 20 percent, min 7 years", quote := "allow not more than 20 percent" }] }],
-    worded := [none] }
-
-noncomputable def c_s2116 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2116»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "a/1", some 1⟩, rules := [{ kind := .definition, who := "military nursing research", what := "research on furnishing care and services by armed forces nurses", quote := "term “military nursing research” means research" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "a/2", some 2⟩, rules := [{ kind := .definition, who := "TriService Nursing Research Program", what := "program of military nursing research authorized under section", quote := "term “TriService Nursing Research Program” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "establish program of military nursing research at University", quote := "may establish at the University a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "c", some 4⟩, rules := [{ kind := .establishment, who := "TriService Nursing Research Group", what := "administers TriService Nursing Research Program", quote := "TriService Nursing Research Program shall be" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "d/1", some 6⟩, rules := [{ kind := .duty, who := "TriService Nursing Research Group", what := "develop recommended guidelines for requesting, reviewing, funding projects", quote := "develop for the Department of Defense" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "d/2/A", some 8⟩, rules := [{ kind := .duty, who := "TriService Nursing Research Group", what := "make available project information to nurses and officials", quote := "information about nursing research projects that" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "d/2/B", some 9⟩, rules := [{ kind := .duty, who := "TriService Nursing Research Group", what := "make available expertise and beneficial information to nurses and officials", quote := "expertise and information beneficial to the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "e", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "e/1", some 11⟩, rules := [{ kind := .definition, who := "military nursing research", what := "includes improving nursing care results in peacetime", quote := "Issues regarding how to improve the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "e/2", some 12⟩, rules := [{ kind := .definition, who := "military nursing research", what := "includes improving nursing care results in wartime", quote := "improve the results of nursing care" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "e/3", some 13⟩, rules := [{ kind := .definition, who := "military nursing research", what := "includes preventing complications from battle injuries", quote := "how to prevent complications associated with" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "e/4", some 14⟩, rules := [{ kind := .definition, who := "military nursing research", what := "includes preventing complications in military medical evacuation", quote := "associated with the transporting of patients" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "e/5", some 15⟩, rules := [{ kind := .definition, who := "military nursing research", what := "includes improving training methods for nursing personnel", quote := "how to improve methods of training" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "e/6", some 16⟩, rules := [{ kind := .definition, who := "military nursing research", what := "includes clinical nursing issues such as abuse prevention and treatment", quote := "Clinical nursing issues, including such issues" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "e/7", some 17⟩, rules := [{ kind := .definition, who := "military nursing research", what := "includes women's health issues", quote := "Women’s health issues." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "e/8", some 18⟩, rules := [{ kind := .definition, who := "military nursing research", what := "includes wellness issues", quote := "Wellness issues." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "e/9", some 19⟩, rules := [{ kind := .definition, who := "military nursing research", what := "includes preventive medicine issues", quote := "Preventive medicine issues." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "e/10", some 20⟩, rules := [{ kind := .definition, who := "military nursing research", what := "includes home care management issues", quote := "Home care management issues." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2116», "e/11", some 21⟩, rules := [{ kind := .definition, who := "military nursing research", what := "includes case management issues", quote := "Case management issues." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s2120 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2120»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2120», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2120», "1", some 0⟩, rules := [{ kind := .definition, who := "program", what := "Armed Forces Health Professions Scholarship and Financial Assistance program", quote := "term “program” means the Armed Forces" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2120», "2", some 1⟩, rules := [{ kind := .definition, who := "member of the program", what := "reserve commissioned officer enrolled in program", quote := "term “member of the program” means" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2120», "3", some 2⟩, rules := [{ kind := .definition, who := "course of study", what := "health profession education at accredited institution leading to health degree", quote := "term “course of study” means education" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2120», "4", some 3⟩, rules := [{ kind := .definition, who := "specialized training", what := "advanced training in health profession specialty beyond basic education", quote := "term “specialized training” means advanced training" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s2121 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2121»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2121», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of military department", what := "establish and maintain health professions scholarship program", quote := "may establish and maintain a health" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2121», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2121», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "Secretary of military department", what := "allocate portion of scholarships for social work degree", quote := "Social work." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2121», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "Secretary of military department", what := "allocate portion of scholarships for clinical psychology degree", quote := "Clinical psychology." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2121», "a/2/C", some 5⟩, rules := [{ kind := .duty, who := "Secretary of military department", what := "allocate portion of scholarships for psychiatry degree", quote := "Psychiatry." }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2121», "a/2/D", some 6⟩, rules := [{ kind := .duty, who := "Secretary of military department", what := "allocate portion of scholarships for other mental health disciplines", quote := "Other disciplines that contribute to mental" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2121», "b", some 7⟩, rules := [{ kind := .effect, who := "program", what := "consist of courses of study, specialized training, and military training", quote := "The program shall consist of courses" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2121», "c/1", some 9⟩, rules := [{ kind := .duty, who := "member of the program", what := "serve on active duty annually for specified days", amt := "45 days or 14 days", quote := "shall serve on active duty in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2121», "c/2", some 10⟩, rules := [{ kind := .effect, who := "member of uniformed services", what := "receive basic pay based on former grade and credited years", cond := ["prior active service pay rate exceeds O-1"], quote := "shall be paid basic pay based" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2121», "d", some 11⟩, rules := [{ kind := .right, who := "member of the program", what := "receive monthly stipend established by Secretary of Defense", exc := ["serving on active duty"], amt := "max $50,000 per year adjusted", quote := "entitled to a stipend at a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2121», "d/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2121», "d/2", some 13⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s2122 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2122»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2122», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2122», "a/1", some 1⟩, rules := [{ kind := .effect, who := "person", what := "be eligible for participation", cond := ["US citizen", "admitted to course or selected for specialized training"], quote := "be accepted for admission to, or" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2122», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2122», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "member of the program", what := "sign agreement to complete educational phase of program", quote := "complete the educational phase of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2122», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "member of the program", what := "sign agreement to accept reappointment or designation within service", quote := "accept an appropriate reappointment or designation" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2122», "a/2/C", some 5⟩, rules := [{ kind := .duty, who := "member of the program", what := "sign agreement to participate in service intern program", quote := "participate in the intern program of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2122», "a/2/D", some 6⟩, rules := [{ kind := .duty, who := "member of the program", what := "sign agreement to participate in residency program or civilian residency", quote := "participate in the residency program of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2122», "a/2/E", some 7⟩, rules := [{ kind := .duty, who := "member of the program", what := "sign agreement to participate in military training", quote := "participate in military training while he" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2122», "a/3", some 8⟩, rules := [{ kind := .effect, who := "person", what := "be eligible for participation", cond := ["meets requirements for appointment as commissioned officer"], quote := "meet the requirements for appointment as" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2122», "b", some 9⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "require agreement to accept critically needed wartime residency training", quote := "require, as part of the agreement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s2123 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2123»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2123», "a", some 0⟩, rules := [{ kind := .effect, who := "member of the program", what := "incur active duty obligation of at least one year per participation", amt := "min 1 year per participation year", quote := "incurs an active duty obligation. The" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2123», "b", some 1⟩, rules := [{ kind := .effect, who := "period in military intern or residency", what := "not be creditable in satisfying active duty obligation", quote := "shall not be creditable in satisfying" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2123», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "require dropped member to perform active duty", quote := "may be required to perform active" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2123», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary of military department", what := "relieve dropped member from active duty obligation", quote := "may relieve a member of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2123», "e/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2123», "e/1/A", some 6⟩, rules := [{ kind := .power, who := "Secretary of military department", what := "assign alternative service obligation in another armed force", quote := "service obligation in another armed force" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2123», "e/1/B", some 7⟩, rules := [{ kind := .power, who := "Secretary of military department", what := "assign alternative service obligation in Selected Reserve", amt := "at least twice remaining active duty", quote := "service obligation in a component of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2123», "e/1/C", some 8⟩, rules := [{ kind := .power, who := "Secretary of military department", what := "require repayment of costs pursuant to specified repayment provisions", refs := [⟨UsLaw.Usc.T37.«s303a», "e", some 9⟩, ⟨UsLaw.Usc.T37.«s373», "", none⟩], quote := "Repayment to the Secretary of Defense" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2123», "e/2", some 9⟩, rules := [{ kind := .power, who := "Secretary of military department", what := "assign civilian health care service obligation to physically disabled member", quote := "give the member a service obligation" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2123», "e/3", some 10⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe regulations describing manner of giving alternative obligations", quote := "Secretary of Defense shall prescribe regulations" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s2124 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2124»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2124», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "prescribe number of program members for training", quote := "shall be as prescribed by the" },
-        { kind := .prohibition, who := "Secretary of Defense", what := "not designate more than 6,300 total program members", amt := "6,300 persons", quote := "may not, at any time, exceed" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2124», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "designate up to 300 mental health program members", amt := "300 members", quote := "300 may be members of" }] }],
+      { loc := ⟨UsLaw.Usc.T10.«s2224a», "a", some 0⟩, rules := [{ kind := .effect, who := "Department of Defense", what := "44 USC ch 35 subch II applies", when := "through September 30, 2004", refs := [⟨UsLaw.Usc.T10.«s2224a», "a", some 0⟩], quote := "shall continue to apply through" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2224a», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "perform OMB Director duties under 44 USC ch 35 subch II", when := "after expiration under 44 USC 3536", refs := [⟨UsLaw.Usc.T10.«s2224a», "b", some 1⟩], quote := "perform the duties set forth" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s2125 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2125»,
+noncomputable def c_s2225 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2225»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2125», "", none⟩, rules := [{ kind := .prohibition, who := "United States", what := "not count program members against prescribed military strengths", quote := "shall not be counted against any" }] }],
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish insider threat detection and mitigation program", refs := [⟨UsLaw.Usc.T10.«s2225», "a", some 0⟩], quote := "establish a program for information" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include monitoring external ports and read/write capability controls", refs := [⟨UsLaw.Usc.T10.«s2225», "b/1/A", some 3⟩], quote := "monitoring the use of external" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include disabling removable media ports physically or electronically", refs := [⟨UsLaw.Usc.T10.«s2225», "b/1/B", some 4⟩], quote := "disabling the removable media ports" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/1/C", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include electronic auditing and reporting of user activities", refs := [⟨UsLaw.Usc.T10.«s2225», "b/1/C", some 5⟩], quote := "electronic auditing and reporting of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/1/D", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include data-loss prevention and data-rights management technology", refs := [⟨UsLaw.Usc.T10.«s2225», "b/1/D", some 6⟩], quote := "using data-loss prevention and data-rights" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/1/E", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include roles-based access certification system", refs := [⟨UsLaw.Usc.T10.«s2225», "b/1/E", some 7⟩], quote := "a roles-based access certification system" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/1/F", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include cross-domain guards for transfers between networks", refs := [⟨UsLaw.Usc.T10.«s2225», "b/1/F", some 8⟩], quote := "cross-domain guards for transfers of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/1/G", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include patch management for software and security updates", refs := [⟨UsLaw.Usc.T10.«s2225», "b/1/G", some 9⟩], quote := "patch management for software and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/2", some 10⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include policies and procedures to support the program", refs := [⟨UsLaw.Usc.T10.«s2225», "b/2", some 10⟩], quote := "Policies and procedures to support" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/3/A", some 12⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "coordinate with security clearance and suitability review process", refs := [⟨UsLaw.Usc.T10.«s2225», "b/3/A", some 12⟩], quote := "coordination with the existing security" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/3/B", some 13⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "coordinate existing anomaly detection techniques", refs := [⟨UsLaw.Usc.T10.«s2225», "b/3/B", some 13⟩], quote := "coordination of existing anomaly detection" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/3/C", some 14⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "update and expedite classification review and marking process", refs := [⟨UsLaw.Usc.T10.«s2225», "b/3/C", some 14⟩], quote := "updating and expediting of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/4", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/4/A", some 16⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "conduct continuing analysis of gaps in security measures", refs := [⟨UsLaw.Usc.T10.«s2225», "b/4/A", some 16⟩], quote := "gaps in security measures under" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/4/B", some 17⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "conduct continuing analysis of technology, policies, and processes", refs := [⟨UsLaw.Usc.T10.«s2225», "b/4/B", some 17⟩], quote := "technology, policies, and processes needed" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/5", some 18⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include baseline analysis framework with performance measures", refs := [⟨UsLaw.Usc.T10.«s2225», "b/5", some 18⟩], quote := "A baseline analysis framework that" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/6", some 19⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include plan for security measures for other departments", refs := [⟨UsLaw.Usc.T10.«s2225», "b/6", some 19⟩], quote := "A plan for how to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2225», "b/7", some 20⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include plan for enforcement to ensure consistent application", refs := [⟨UsLaw.Usc.T10.«s2225», "b/7", some 20⟩], quote := "A plan for enforcement to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s2228 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2228»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Office of Corrosion Policy and Oversight", what := "created within Office of USD (Acquisition and Sustainment)", refs := [⟨UsLaw.Usc.T10.«s2228», "a/1", some 1⟩], quote := "There is an Office of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "assign Director of Corrosion Policy and Oversight from civilian employees", refs := [⟨UsLaw.Usc.T10.«s2228», "a/2", some 2⟩], quote := "assigned to such position by" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "a/3/A", some 4⟩, rules := [{ kind := .effect, who := "Director of Corrosion Policy and Oversight", what := "must have management expertise and experience with corrosion policy", refs := [⟨UsLaw.Usc.T10.«s2228», "a/3/A", some 4⟩], quote := "have management expertise in, and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "a/3/B", some 5⟩, rules := [{ kind := .effect, who := "Director of Corrosion Policy and Oversight", what := "must understand DoD budget formulation, policy, and planning", refs := [⟨UsLaw.Usc.T10.«s2228», "a/3/B", some 5⟩], quote := "have an understanding of Department" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "a/4", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "designate Director position as critical acquisition position", refs := [⟨UsLaw.Usc.T10.«s2228», "a/4", some 6⟩], quote := "designate the position of Director" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "b/1", some 8⟩, rules := [{ kind := .duty, who := "Director of Corrosion Policy and Oversight", what := "oversee and coordinate corrosion prevention and mitigation efforts", refs := [⟨UsLaw.Usc.T10.«s2228», "b/1", some 8⟩], quote := "oversee and coordinate efforts throughout" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "b/2", some 9⟩, rules := [{ kind := .duty, who := "Director of Corrosion Policy and Oversight", what := "develop and recommend corrosion prevention and mitigation policy guidance", refs := [⟨UsLaw.Usc.T10.«s2228», "b/2", some 9⟩], quote := "develop and recommend any policy" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "b/3", some 10⟩, rules := [{ kind := .duty, who := "Director of Corrosion Policy and Oversight", what := "review military department proposed programs and funding and submit recommendations", refs := [⟨UsLaw.Usc.T10.«s2228», "b/3", some 10⟩], quote := "review the programs and funding" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "b/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "b/4/A", some 12⟩, rules := [{ kind := .duty, who := "Director of Corrosion Policy and Oversight", what := "oversee and coordinate corrosion prevention during equipment lifecycle", refs := [⟨UsLaw.Usc.T10.«s2228», "b/4/A", some 12⟩], quote := "the design, acquisition, and maintenance" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "b/4/B", some 13⟩, rules := [{ kind := .duty, who := "Director of Corrosion Policy and Oversight", what := "oversee and coordinate corrosion prevention during infrastructure lifecycle", refs := [⟨UsLaw.Usc.T10.«s2228», "b/4/B", some 13⟩], quote := "the design, construction, and maintenance" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "b/5", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "b/5/A", some 15⟩, rules := [{ kind := .duty, who := "Director of Corrosion Policy and Oversight", what := "monitor acquisition practices to ensure corrosion technologies considered", refs := [⟨UsLaw.Usc.T10.«s2228», "b/5/A", some 15⟩], quote := "ensure that the use of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "b/5/B", some 16⟩, rules := [{ kind := .duty, who := "Director of Corrosion Policy and Oversight", what := "monitor acquisition to ensure corrosion technologies incorporated", refs := [⟨UsLaw.Usc.T10.«s2228», "b/5/B", some 16⟩], quote := "ensure that, to the extent" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "b/6", some 17⟩, rules := [{ kind := .duty, who := "Director of Corrosion Policy and Oversight", what := "ensure contractors employ substantial individuals trained in qualified program", refs := [⟨UsLaw.Usc.T10.«s2228», "b/6", some 17⟩], quote := "ensure that contractors of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "c", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "c/1", some 19⟩, rules := [{ kind := .power, who := "Director of Corrosion Policy and Oversight", what := "develop, update, and coordinate training with Defense Acquisition University", refs := [⟨UsLaw.Usc.T10.«s2228», "c/1", some 19⟩], quote := "develop, update, and coordinate corrosion" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "c/2", some 20⟩, rules := [{ kind := .power, who := "Director of Corrosion Policy and Oversight", what := "participate in developing relevant directives and instructions", refs := [⟨UsLaw.Usc.T10.«s2228», "c/2", some 20⟩], quote := "participate in the process within" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "c/3", some 21⟩, rules := [{ kind := .power, who := "Director of Corrosion Policy and Oversight", what := "interact directly with industry, academia, and scientific organizations", refs := [⟨UsLaw.Usc.T10.«s2228», "c/3", some 21⟩], quote := "interact directly with the corrosion" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "c/4", some 22⟩, rules := [{ kind := .power, who := "Director of Corrosion Policy and Oversight", what := "require corrosion training activities be conducted under qualified program", refs := [⟨UsLaw.Usc.T10.«s2228», "c/4", some 22⟩], quote := "require that any training or" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "d", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "d/1", some 24⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "develop and implement long-term strategy to reduce corrosion", refs := [⟨UsLaw.Usc.T10.«s2228», "d/1", some 24⟩], quote := "develop and implement a long-term" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "d/2", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "d/2/A", some 26⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include expansion of corrosion emphasis to infrastructure in strategy", refs := [⟨UsLaw.Usc.T10.«s2228», "d/2/A", some 26⟩], quote := "Expansion of the emphasis on" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "d/2/B", some 27⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include uniform testing and certification requirements in strategy", refs := [⟨UsLaw.Usc.T10.«s2228», "d/2/B", some 27⟩], quote := "Application uniformly throughout the Department" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "d/2/C", some 28⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include information collection and validation programs in strategy", refs := [⟨UsLaw.Usc.T10.«s2228», "d/2/C", some 28⟩], quote := "Implementation of programs, including supporting" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "d/2/D", some 29⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include coordinated research and development program in strategy", refs := [⟨UsLaw.Usc.T10.«s2228», "d/2/D", some 29⟩], quote := "Establishment of a coordinated research" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "d/3", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "d/3/A", some 31⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include policy guidance in long-term strategy", refs := [⟨UsLaw.Usc.T10.«s2228», "d/3/A", some 31⟩], quote := "Policy guidance." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "d/3/B", some 32⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include performance measures and milestones in long-term strategy", refs := [⟨UsLaw.Usc.T10.«s2228», "d/3/B", some 32⟩], quote := "Performance measures and milestones." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "d/3/C", some 33⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include assessment of personnel and funding in long-term strategy", refs := [⟨UsLaw.Usc.T10.«s2228», "d/3/C", some 33⟩], quote := "An assessment of the necessary" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "e", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "e/1", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "e/1/A", some 36⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit report on funding requirements for strategy", when := "FY 2009 through FY 2022", refs := [⟨UsLaw.Usc.T10.«s2228», "e/1/A", some 36⟩], quote := "Funding requirements for the long-term" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "e/1/B", some 37⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit report on estimated composite return on investment", when := "FY 2009 through FY 2022", refs := [⟨UsLaw.Usc.T10.«s2228», "e/1/B", some 37⟩], quote := "The estimated composite return on" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "e/1/C", some 38⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit report comparing budget funds requested to requirements", when := "FY 2009 through FY 2022", refs := [⟨UsLaw.Usc.T10.«s2228», "e/1/C", some 38⟩], quote := "the funds requested in the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "e/1/D", some 39⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "report reasons and readiness impacts if full funding not requested", when := "FY 2009 through FY 2022", refs := [⟨UsLaw.Usc.T10.«s2228», "e/1/D", some 39⟩], quote := "If the full amount of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "e/1/E", some 40⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "report requested funds compared to requirements for preceding fiscal year", when := "FY 2009 through FY 2022", refs := [⟨UsLaw.Usc.T10.«s2228», "e/1/E", some 40⟩], quote := "the amount of funds requested" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "e/1/F", some 41⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "report specific amount of funds used for corrosion projects", when := "FY 2009 through FY 2022", refs := [⟨UsLaw.Usc.T10.«s2228», "e/1/F", some 41⟩], quote := "a description of the specific" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "e/2/A", some 43⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include summary of executive's most recent report in annex", refs := [⟨UsLaw.Usc.T10.«s2228», "e/2/A", some 43⟩, ⟨UsLaw.Usc.T10.«s2228», "e/2/B", some 44⟩], quote := "include, in an annex to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "e/2/B", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "e/2/B/i", some 45⟩, rules := [{ kind := .duty, who := "corrosion control and prevention executive of military department", what := "submit report summarizing accomplishments, goals, and objectives", when := "annually through December 31, 2020", refs := [⟨UsLaw.Usc.T10.«s2228», "e/2/B/i", some 45⟩], quote := "provide a summary of key" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "e/2/B/ii", some 46⟩, rules := [{ kind := .duty, who := "corrosion control and prevention executive of military department", what := "include performance measures in report to Director", when := "annually through December 31, 2020", refs := [⟨UsLaw.Usc.T10.«s2228», "e/2/B/ii", some 46⟩], quote := "include the performance measures used" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "f", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "f/1", some 48⟩, rules := [{ kind := .definition, who := "corrosion", what := "deterioration of material or properties from chemical environment reaction", refs := [⟨UsLaw.Usc.T10.«s2228», "f/1", some 48⟩], quote := "The term “corrosion” means the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "f/2", some 49⟩, rules := [{ kind := .definition, who := "military equipment", what := "weapon systems, platforms, vehicles, munitions, and components", refs := [⟨UsLaw.Usc.T10.«s2228», "f/2", some 49⟩], quote := "The term “military equipment” includes" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "f/3", some 50⟩, rules := [{ kind := .definition, who := "infrastructure", what := "buildings, structures, facilities, utilities, heating/cooling, tanks, pavements, bridges", refs := [⟨UsLaw.Usc.T10.«s2228», "f/3", some 50⟩], quote := "The term “infrastructure” includes all" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "f/4", some 51⟩, rules := [{ kind := .definition, who := "budget", what := "budget for fiscal year submitted under referenced section", refs := [⟨UsLaw.Usc.T10.«s2228», "f/4", some 51⟩], quote := "The term “budget”, with respect" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "f/5", some 52⟩, rules := [{ kind := .definition, who := "defense budget materials", what := "materials submitted by Secretary in support of budget", refs := [⟨UsLaw.Usc.T10.«s2228», "f/5", some 52⟩], quote := "The term “defense budget materials”," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "f/6", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "f/6/A", some 54⟩, rules := [{ kind := .definition, who := "qualified training program", what := "program offered or accredited by organization setting industry standards", refs := [⟨UsLaw.Usc.T10.«s2228», "f/6/A", some 54⟩], quote := "offered or accredited by an" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2228», "f/6/B", some 55⟩, rules := [{ kind := .definition, who := "qualified training program", what := "industrial coatings applicator training program registered under National Apprenticeship Act", refs := [⟨UsLaw.Usc.T10.«s2228», "f/6/B", some 55⟩], quote := "an industrial coatings applicator training" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55] }
+
+noncomputable def c_s2229 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2229»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "maintain strategic policy on prepositioned materiel and equipment", refs := [⟨UsLaw.Usc.T10.«s2229», "a/1", some 1⟩], quote := "maintain a strategic policy on" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include overarching strategic guidance in prepositioning policy", refs := [⟨UsLaw.Usc.T10.«s2229», "a/2/A", some 3⟩], quote := "Overarching strategic guidance concerning planning" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include Department vision and desired end state in policy", refs := [⟨UsLaw.Usc.T10.«s2229», "a/2/B", some 4⟩], quote := "A description of the Department’s" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "a/2/C", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include specific interim goals in prepositioning policy", refs := [⟨UsLaw.Usc.T10.«s2229», "a/2/C", some 5⟩], quote := "Specific interim goals demonstrating how" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "a/2/D", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include strategic environment, requirements, and challenges description", refs := [⟨UsLaw.Usc.T10.«s2229», "a/2/D", some 6⟩], quote := "A description of the strategic" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "a/2/E", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include evaluation metrics in prepositioning policy", refs := [⟨UsLaw.Usc.T10.«s2229», "a/2/E", some 7⟩], quote := "Metrics for how the Department" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "a/2/F", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include joint departmental oversight framework in prepositioning policy", refs := [⟨UsLaw.Usc.T10.«s2229», "a/2/F", some 8⟩], quote := "A framework for joint departmental" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "a/3", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish joint oversight of military services' prepositioning efforts", refs := [⟨UsLaw.Usc.T10.«s2229», "a/3", some 9⟩], quote := "establish joint oversight of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "b", some 10⟩, rules := [{ kind := .prohibition, who := "Secretary of a military department", what := "divert materiel or equipment from prepositioned stocks", exc := ["in accordance with policy changes", "directly supporting contingency or humanitarian assistance"], refs := [⟨UsLaw.Usc.T10.«s2229», "b", some 10⟩, ⟨UsLaw.Usc.T10.«s2229», "b/1", some 11⟩, ⟨UsLaw.Usc.T10.«s2229», "b/2", some 12⟩], quote := "may not divert materiel or" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "b/1", some 11⟩, rules := [{ kind := .exemption, who := "Secretary of a military department", what := "divert prepositioned materiel under change made to policy", refs := [⟨UsLaw.Usc.T10.«s2229», "a", some 0⟩], quote := "accordance with a change made" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "b/2", some 12⟩, rules := [{ kind := .exemption, who := "Secretary of a military department", what := "divert prepositioned materiel to support contingency operation or humanitarian assistance", quote := "directly supporting a contingency operation" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "c", some 13⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "implement or change prepositioning policy", exc := ["report submitted to congressional defense committees"], refs := [⟨UsLaw.Usc.T10.«s2229», "c", some 13⟩], quote := "may not implement or change" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "d/1", some 15⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit annual certification regarding prepositioned stock fill and readiness", when := "not later than budget submission", refs := [⟨UsLaw.Usc.T10.«s2229», "d/1", some 15⟩], quote := "submit to the congressional defense" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "d/2", some 16⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include affected plans, risk mitigation, and replenishment timeframe", cond := ["cannot certify prepositioned stocks meet plans"], refs := [⟨UsLaw.Usc.T10.«s2229», "d/2", some 16⟩], quote := "include with the certification for" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229», "d/3", some 17⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "include classified annex in certification", refs := [⟨UsLaw.Usc.T10.«s2229», "d/3", some 17⟩], quote := "may have a classified annex" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s2229a : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2229a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit report on prepositioned stocks to congressional defense committees", when := "not later than President's budget request", refs := [⟨UsLaw.Usc.T10.«s2229a», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2229a», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2229a», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s2229a», "a/4", some 4⟩, ⟨UsLaw.Usc.T10.«s2229a», "a/5", some 5⟩, ⟨UsLaw.Usc.T10.«s2229a», "a/6", some 6⟩, ⟨UsLaw.Usc.T10.«s2229a», "a/7", some 7⟩, ⟨UsLaw.Usc.T10.«s2229a», "a/8", some 8⟩, ⟨UsLaw.Usc.T10.«s2229a», "a/9", some 9⟩, ⟨UsLaw.Usc.T10.«s2229a», "a/10", some 10⟩, ⟨UsLaw.Usc.T10.«s2229a», "a/11", some 11⟩, ⟨UsLaw.Usc.T10.«s2229a», "a/12", some 12⟩], quote := "Secretary of Defense shall submit to the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "a/1", some 1⟩, rules := [{ kind := .other, who := "report under subsection (a)", what := "include level of fill for major end items and spare parts", quote := "level of fill for major end items" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "a/2", some 2⟩, rules := [{ kind := .other, who := "report under subsection (a)", what := "include material condition of equipment grouped by category", quote := "material condition of equipment in the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "a/3", some 3⟩, rules := [{ kind := .other, who := "report under subsection (a)", what := "include list and description of major end items drawn", quote := "list of major end items of equipment" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "a/4", some 4⟩, rules := [{ kind := .other, who := "report under subsection (a)", what := "include timeline for completely reconstituting any shortfall", quote := "timeline for completely reconstituting any shortfall" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "a/5", some 5⟩, rules := [{ kind := .other, who := "report under subsection (a)", what := "include funding estimate and plan for complete reconstitution", quote := "estimate of the amount of funds required" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "a/6", some 6⟩, rules := [{ kind := .other, who := "report under subsection (a)", what := "include list of affected operations plans and mitigation actions", quote := "list of any operations plan affected" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "a/7", some 7⟩, rules := [{ kind := .other, who := "report under subsection (a)", what := "include list of non-standard items and funding plan", quote := "list of any non-standard items slated" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "a/8", some 8⟩, rules := [{ kind := .other, who := "report under subsection (a)", what := "include list of contingency equipment slated for retrograde", quote := "list of any equipment used in support" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "a/9", some 9⟩, rules := [{ kind := .other, who := "report under subsection (a)", what := "include efficiency strategy for limited shelf-life medical stock replacement", quote := "efficiency strategy for limited shelf-life" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "a/10", some 10⟩, rules := [{ kind := .other, who := "report under subsection (a)", what := "include status of efforts to develop joint strategy", quote := "status of efforts to develop a joint" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "a/11", some 11⟩, rules := [{ kind := .other, who := "report under subsection (a)", what := "include operational planning assumptions used for stock levels", quote := "operational planning assumptions used in the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "a/12", some 12⟩, rules := [{ kind := .other, who := "report under subsection (a)", what := "include list of affected strategic plans and risk mitigations", quote := "list of any strategic plans affected" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "b", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "b/1", some 14⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "review report and submit additional information to defense committees", refs := [⟨UsLaw.Usc.T10.«s2229a», "a", some 0⟩], quote := "Comptroller General shall review each report" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "b/2", some 15⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure DOD cooperation, conduct briefings, and provide data access", refs := [⟨UsLaw.Usc.T10.«s2229a», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2229a», "b/1", some 14⟩], quote := "Secretary of Defense shall ensure the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229a», "b/3", some 16⟩, rules := [{ kind := .effect, who := "requirement to conduct review", what := "terminate on September 30, 2015", when := "September 30, 2015", refs := [⟨UsLaw.Usc.T10.«s2229a», "b", some 13⟩], quote := "requirement to conduct a review under" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s2229b : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2229b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "a", some 0⟩, rules := [{ kind := .duty, who := "specified officials", what := "be responsible for integration of contested logistics posture management", refs := [⟨UsLaw.Usc.T10.«s2229b», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2229b», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2229b», "a/3", some 3⟩], quote := "shall be responsible for the integration" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "a/1", some 1⟩, rules := [{ kind := .duty, who := "specified officials", what := "identify vulnerabilities and risks across Department of Defense enterprise", quote := "Identifying vulnerabilities and risks across the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "a/2", some 2⟩, rules := [{ kind := .duty, who := "specified officials", what := "develop and execute strategy mitigating identified vulnerabilities and risks", refs := [⟨UsLaw.Usc.T10.«s2229b», "a/1", some 1⟩], quote := "Developing and executing a strategy to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "a/3", some 3⟩, rules := [{ kind := .duty, who := "specified officials", what := "integrate and deconflict global contested logistics posture investment and management", refs := [⟨UsLaw.Usc.T10.«s2229b», "a/3/A", some 4⟩, ⟨UsLaw.Usc.T10.«s2229b», "a/3/B", some 5⟩, ⟨UsLaw.Usc.T10.«s2229b», "a/3/C", some 6⟩], quote := "Integrating and deconflicting global contested logistics" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "a/3/A", some 4⟩, rules := [{ kind := .other, who := "global logistics management integration", what := "include outside CONUS storage locations and stock composition", quote := "locations of sites outside the continental" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "a/3/B", some 5⟩, rules := [{ kind := .other, who := "global logistics management integration", what := "include provision of adequate intra-theater sea and air capability", quote := "provision of adequate intra-theater sea and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "a/3/C", some 6⟩, rules := [{ kind := .other, who := "global logistics management integration", what := "include monitoring and coordination of military department resourcing decisions", quote := "monitoring and coordination of resourcing decisions" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "b", some 7⟩, rules := [{ kind := .duty, who := "Deputy Secretary of Defense and Vice Chair of Joint Chiefs of Staff", what := "co-chair at least two Deputy Management Action Group meetings annually", refs := [⟨UsLaw.Usc.T10.«s2229b», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2229b», "a/2", some 2⟩], quote := "shall co-chair at least two Deputy" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/1", some 9⟩, rules := [{ kind := .duty, who := "specified officials", what := "develop and implement strategy for contested logistics responsibilities", refs := [⟨UsLaw.Usc.T10.«s2229b», "a", some 0⟩], quote := "shall develop and implement a strategy" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/2", some 10⟩, rules := [{ kind := .other, who := "strategy under paragraph (1)", what := "include descriptions, shortcomings, resources, recommendations, access limitations, and threats", refs := [⟨UsLaw.Usc.T10.«s2229b», "c/1", some 9⟩, ⟨UsLaw.Usc.T10.«s2229b», "c/2/A", some 11⟩, ⟨UsLaw.Usc.T10.«s2229b», "c/2/B", some 15⟩, ⟨UsLaw.Usc.T10.«s2229b», "c/2/C", some 18⟩, ⟨UsLaw.Usc.T10.«s2229b», "c/2/D", some 21⟩, ⟨UsLaw.Usc.T10.«s2229b», "c/2/E", some 22⟩, ⟨UsLaw.Usc.T10.«s2229b», "c/2/F", some 23⟩], quote := "strategy required under paragraph (1) shall" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/2/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/2/A/i", some 12⟩, rules := [{ kind := .other, who := "strategy description", what := "include locations of sites outside CONUS with prepositioned stocks", quote := "locations of sites outside the continental" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/2/A/ii", some 13⟩, rules := [{ kind := .other, who := "strategy description", what := "include status and disposition of prepositioned stocks", quote := "status and disposition of such prepositioned" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/2/A/iii", some 14⟩, rules := [{ kind := .other, who := "strategy description", what := "include operational or contingency plan stocks intend to support", quote := "operational or contingency plan such stocks" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/2/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/2/B/i", some 16⟩, rules := [{ kind := .other, who := "strategy identification", what := "include shortcomings associated with sites and prepositioned stocks", refs := [⟨UsLaw.Usc.T10.«s2229b», "c/2/A", some 11⟩], quote := "any shortcomings associated with the sites" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/2/B/ii", some 17⟩, rules := [{ kind := .other, who := "strategy identification", what := "include additional sites, infrastructure, or equipment needed", quote := "any additional sites, infrastructure, or equipment" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/2/C", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/2/C/i", some 19⟩, rules := [{ kind := .other, who := "strategy resource description", what := "include additional funding required to address identified shortcomings", refs := [⟨UsLaw.Usc.T10.«s2229b», "c/2/B/i", some 16⟩], quote := "address the shortcomings identified under subparagraph" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/2/C/ii", some 20⟩, rules := [{ kind := .other, who := "strategy resource description", what := "include additional funding required for additional sites, infrastructure, and equipment", refs := [⟨UsLaw.Usc.T10.«s2229b», "c/2/B/ii", some 17⟩], quote := "provide for the additional sites, infrastructure," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/2/D", some 21⟩, rules := [{ kind := .other, who := "strategy content", what := "include prioritized list of investment recommendations for required resources", refs := [⟨UsLaw.Usc.T10.«s2229b», "c/2/C", some 18⟩], quote := "prioritized list of investment recommendations for" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/2/E", some 22⟩, rules := [{ kind := .other, who := "strategy identification", what := "include cases where military department lacks authority to access locations", quote := "identification of each case in which" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/2/F", some 23⟩, rules := [{ kind := .other, who := "strategy assessment", what := "include assessment of threats to sites outside CONUS", quote := "assessment of any existing and projected" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "c/3", some 24⟩, rules := [{ kind := .duty, who := "specified officials", what := "cover two-year period and update strategy biennially", refs := [⟨UsLaw.Usc.T10.«s2229b», "c/1", some 9⟩], quote := "shall cover the period of two" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "d", some 25⟩, rules := [{ kind := .duty, who := "specified officials", what := "provide quarterly briefings to congressional defense committees until December 31, 2031", when := "quarterly until December 31, 2031", refs := [⟨UsLaw.Usc.T10.«s2229b», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2229b», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2229b», "c", some 8⟩], quote := "shall provide to the Committees on" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2229b», "e", some 26⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include cumulative accounting of contested logistics investments in budget materials", refs := [⟨UsLaw.Usc.T10.«s2229b», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2229b», "a/2", some 2⟩], quote := "Secretary of Defense shall include in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s222c : Coverage :=
+  { sec := UsLaw.Usc.T10.«s222c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "a", some 0⟩, rules := [{ kind := .duty, who := "chief of staff of each armed force (other than Coast Guard)", what := "submit report setting forth munitions requirement and inventory numbers", when := "annually when budget submitted", refs := [⟨UsLaw.Usc.T10.«s222c», "c", some 4⟩, ⟨UsLaw.Usc.T10.«s222c», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s222c», "a/2", some 2⟩], quote := "chief of staff of each armed force" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "a/1", some 1⟩, rules := [{ kind := .other, who := "chief of staff of each armed force", what := "include Out-Year Unconstrained Total Munitions Requirement in report", quote := "The Out-Year Unconstrained Total Munitions Requirement." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "a/2", some 2⟩, rules := [{ kind := .other, who := "chief of staff of each armed force", what := "include Out-Year inventory numbers in report", quote := "The Out-Year inventory numbers." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "b", some 3⟩, rules := [{ kind := .prohibition, who := "chief of staff of an armed force", what := "delegate submittal responsibility outside armed force", refs := [⟨UsLaw.Usc.T10.«s222c», "a", some 0⟩], quote := "may not be delegated outside" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "c/1", some 5⟩, rules := [{ kind := .other, who := "chief of staff of each armed force", what := "include Combat Requirement broken out by operation plan", refs := [⟨UsLaw.Usc.T10.«s222c», "a", some 0⟩], quote := "Combat Requirement, broken out by" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "c/2", some 6⟩, rules := [{ kind := .other, who := "chief of staff of each armed force", what := "include Current Operation/Forward Presence Requirement", refs := [⟨UsLaw.Usc.T10.«s222c», "a", some 0⟩], quote := "Current Operation/Forward Presence Requirement." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "c/3", some 7⟩, rules := [{ kind := .other, who := "chief of staff of each armed force", what := "include Strategic Readiness Requirement", refs := [⟨UsLaw.Usc.T10.«s222c», "a", some 0⟩], quote := "Strategic Readiness Requirement." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "c/4", some 8⟩, rules := [{ kind := .other, who := "chief of staff of each armed force", what := "include Homeland Defense requirement", refs := [⟨UsLaw.Usc.T10.«s222c», "a", some 0⟩], quote := "Homeland Defense." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "c/5", some 9⟩, rules := [{ kind := .other, who := "chief of staff of each armed force", what := "include Air and Missile Defense requirement", refs := [⟨UsLaw.Usc.T10.«s222c», "a", some 0⟩], quote := "Air and Missile Defense." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "c/6", some 10⟩, rules := [{ kind := .other, who := "chief of staff of each armed force", what := "include Training and Testing Requirement", refs := [⟨UsLaw.Usc.T10.«s222c», "a", some 0⟩], quote := "Training and Testing Requirement." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "c/7", some 11⟩, rules := [{ kind := .other, who := "chief of staff of each armed force", what := "include Total Out-Year Unconstrained Total Munitions Requirement under implementation guidance", refs := [⟨UsLaw.Usc.T10.«s222c», "d", some 15⟩], quote := "Total Out-Year Unconstrained Total Munitions Requirement," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "c/8", some 12⟩, rules := [{ kind := .other, who := "chief of staff of each armed force", what := "include out-year worldwide inventory", refs := [⟨UsLaw.Usc.T10.«s222c», "a", some 0⟩], quote := "Out-year worldwide inventory." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "c/9", some 13⟩, rules := [{ kind := .other, who := "chief of staff of each armed force", what := "include Requirement for Protracted Warfare Scenarios doubling duration", refs := [⟨UsLaw.Usc.T10.«s222c», "a", some 0⟩], quote := "" },
+        { kind := .other, who := "chief of staff of each armed force", what := "include estimated aggregate demand from United States allies and partners", refs := [⟨UsLaw.Usc.T10.«s222c», "a", some 0⟩], quote := "estimated aggregate demand from United States allies" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "d", some 15⟩, rules := [{ kind := .duty, who := "chief of staff of each armed force", what := "describe and explain munitions requirements process implementation guidance used", when := "submitting subsection (a) information", refs := [⟨UsLaw.Usc.T10.«s222c», "a", some 0⟩], quote := "describe and explain the munitions requirements" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "e", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "e/1", some 17⟩, rules := [{ kind := .other, who := "chief of staff of each armed force", what := "include required annual production levels to meet requirement", refs := [⟨UsLaw.Usc.T10.«s222c», "a", some 0⟩], quote := "production level for each fiscal year" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "e/2", some 18⟩, rules := [{ kind := .other, who := "chief of staff of each armed force", what := "include required annual funding amount to meet specified production levels", refs := [⟨UsLaw.Usc.T10.«s222c», "e/1", some 17⟩], quote := "amount of funding that would be required," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "f", some 19⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure specified production levels are incorporated into PPBE process", refs := [⟨UsLaw.Usc.T10.«s222c», "e/1", some 17⟩], quote := "ensure that the production levels specified" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "g", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "g/1", some 21⟩, rules := [{ kind := .duty, who := "chief of staff of each armed force", what := "base estimate on relevant letters of offer and acceptance information", refs := [⟨UsLaw.Usc.T10.«s222c», "c/9", some 13⟩], quote := "shall be based on, at a minimum," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "g/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "g/2/A", some 23⟩, rules := [{ kind := .permission, who := "chief of staff of each armed force", what := "inform estimate by discussions with allies and partners", refs := [⟨UsLaw.Usc.T10.«s222c», "c/9", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "g/2/B", some 24⟩, rules := [{ kind := .permission, who := "chief of staff of each armed force", what := "inform estimate by analyses regarding munitions variants benefiting US interests", refs := [⟨UsLaw.Usc.T10.«s222c», "c/9", some 13⟩], quote := "analyses of the United States Government regarding" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "h", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "h/1", some 26⟩, rules := [{ kind := .definition, who := "chief of staff", what := "Commandant of the Marine Corps, with respect to Marine Corps", quote := "means the Commandant of the Marine Corps." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222c», "h/2", some 27⟩, rules := [{ kind := .definition, who := "Out-Year Unconstrained Total Munitions Requirement", what := "meaning given in Department of Defense Instruction 3000.04 or successor", quote := "has the meaning given that term in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s222d : Coverage :=
+  { sec := UsLaw.Usc.T10.«s222d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "submit report detailing industrial base constraints for munitions", when := "within 30 days after required reports submission", quote := "submit to the congressional defense committees" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/1", some 2⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "include programmed purchase quantities per year", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "Programmed purchase quantities per year." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/2", some 3⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "include average procurement unit cost per year", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "Average procurement unit cost per year." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/3", some 4⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "include contract type", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "Contract type." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/4", some 5⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "include current minimum sustaining production rate per month and year", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "Current minimum sustaining rate of production" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/5", some 6⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "include current maximum production rate per month and year", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "Current maximum rate of production per" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/6", some 7⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "include expected date to meet Out-Year Unconstrained Total Munitions Requirement", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "Expected date to meet the Out-Year" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/7", some 8⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "include description of industrial base constraints and supply chain weaknesses", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "description of industrial base constraints on" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/8", some 9⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "include description of investments or policy changes made to increase production", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "description of investments or policy changes made" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/9/A", some 11⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "include description of direct investments in equipment, workforce, or facilities", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "direct investments in test and tooling equipment," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/9/B", some 12⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "include description of pool of rotable critical components or subcomponents", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "pool of rotable critical components or" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/9/C", some 13⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "include description of multiyear contracts or other contracting strategies", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "multiyear contracts or other contracting strategies;" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/9/D", some 14⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "include description of direct investments in common components, subcomponents, materials", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "direct investments in components, subcomponents, or" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/9/E", some 15⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "include description of direct investments in additive or expeditionary manufacturing", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "direct investments in additive manufacturing or" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/9/F", some 16⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "include description of direct investments in simplification of supply chains", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "direct investments in simplification of supply" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/9/G", some 17⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "include description of investments in scalable and reduced complexity production", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "direct investments in technologies or methods" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/10", some 18⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "list contracts with DO-rated or DX-rated orders under DPAS", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "list of each contract for a" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/11", some 19⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "list prioritized export-value munitions needing additional investments with descriptions", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "prioritized list of munitions judged to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "b/12", some 20⟩, rules := [{ kind := .other, who := "Under Secretary of Defense for Acquisition and Sustainment", what := "list FMS munitions anticipated to be exported based on Ukraine conflict", refs := [⟨UsLaw.Usc.T10.«s222d», "a", some 0⟩], quote := "list of munitions subject to the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222d», "c", some 21⟩, rules := [{ kind := .definition, who := "munition", what := "meaning given by Under Secretary of Defense for Acquisition and Sustainment", quote := "has the meaning given that term by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s222e : Coverage :=
+  { sec := UsLaw.Usc.T10.«s222e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s222e», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit annual report tabulating internally changed programs, projects, and activities", when := "not later than 30 days post-budget", quote := "shall submit to the congressional defense" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222e», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222e», "b/1", some 2⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "state whether program, project, or activity was added, eliminated, or reduced", refs := [⟨UsLaw.Usc.T10.«s222e», "a", some 0⟩], quote := "program, project, or activity was added," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222e», "b/2", some 3⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "state appropriations sub-account", refs := [⟨UsLaw.Usc.T10.«s222e», "a", some 0⟩], quote := "The appropriations sub-account." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222e», "b/3", some 4⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "state program element, line item number, or sub-activity group", refs := [⟨UsLaw.Usc.T10.«s222e», "a", some 0⟩], quote := "program element, line item number, or" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222e», "b/4", some 5⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "state program, project, or activity name", refs := [⟨UsLaw.Usc.T10.«s222e», "a", some 0⟩], quote := "program, project, or activity name." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222e», "b/5", some 6⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "state prior year enacted appropriation", refs := [⟨UsLaw.Usc.T10.«s222e», "a", some 0⟩], quote := "prior year enacted appropriation." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222e», "b/6", some 7⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "state prior year projected current year budget", refs := [⟨UsLaw.Usc.T10.«s222e», "a", some 0⟩], quote := "prior year projected current year budget." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222e», "b/7", some 8⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "state current year budget request", refs := [⟨UsLaw.Usc.T10.«s222e», "a", some 0⟩], quote := "current year budget request." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222e», "b/8", some 9⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "state amount reduced or saved over FYDP, if applicable", cond := ["applicable"], refs := [⟨UsLaw.Usc.T10.«s222e», "a", some 0⟩], quote := "amount reduced or saved by the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222e», "b/9", some 10⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "characterize change by type", refs := [⟨UsLaw.Usc.T10.«s222e», "a", some 0⟩], quote := "characterization of the change as a" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222e», "c", some 11⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "submit report in machine readable, electronic form", refs := [⟨UsLaw.Usc.T10.«s222e», "a", some 0⟩], quote := "submitted in machine readable, electronic form." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s222f : Coverage :=
+  { sec := UsLaw.Usc.T10.«s222f»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit annual report on unfunded priorities of USD(R&E)", when := "not later than 10 days post-budget", quote := "submit to the congressional defense committees" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "b/1/A", some 3⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "summarize priority and objectives achieved if funded", exc := ["excluded under subsection (c)"], refs := [⟨UsLaw.Usc.T10.«s222f», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s222f», "c", some 9⟩], quote := "summary description of such priority, including" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "b/1/B", some 4⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "specify additional amount of funds recommended for objectives", exc := ["excluded under subsection (c)"], refs := [⟨UsLaw.Usc.T10.«s222f», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s222f», "c", some 9⟩], quote := "additional amount of funds recommended in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "b/1/C", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "b/1/C/i", some 6⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "specify Line Item Number for applicable procurement accounts", exc := ["excluded under subsection (c)"], refs := [⟨UsLaw.Usc.T10.«s222f», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s222f», "c", some 9⟩], quote := "Line Item Number (LIN) for applicable" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "b/1/C/ii", some 7⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "specify Program Element number for applicable RDT&E accounts", exc := ["excluded under subsection (c)"], refs := [⟨UsLaw.Usc.T10.«s222f», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s222f», "c", some 9⟩], quote := "Program Element (PE) number for" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "b/2", some 8⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "present unfunded priorities in order of urgency of priority", refs := [⟨UsLaw.Usc.T10.«s222f», "a", some 0⟩], quote := "in order of urgency of priority." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "c/1", some 10⟩, rules := [{ kind := .exemption, who := "Secretary of Defense", what := "exclude unfunded priorities or requirements covered under sections 222a or 222b", refs := [⟨UsLaw.Usc.T10.«s222f», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "c/2", some 11⟩, rules := [{ kind := .exemption, who := "Secretary of Defense", what := "exclude unfunded priorities covered under section 2806 of NDAA FY2018", refs := [⟨UsLaw.Usc.T10.«s222f», "a", some 0⟩], quote := "section 2806 of the National Defense" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "d", some 12⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "submit report in classified form, optionally including unclassified summary", refs := [⟨UsLaw.Usc.T10.«s222f», "a", some 0⟩], quote := "submitted in classified form, but may" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "e", some 13⟩, rules := [{ kind := .definition, who := "unfunded priority", what := "program, activity, or mission requirement meeting specified unbudgeted criteria", refs := [⟨UsLaw.Usc.T10.«s222f», "e/1", some 14⟩, ⟨UsLaw.Usc.T10.«s222f», "e/2", some 15⟩, ⟨UsLaw.Usc.T10.«s222f», "e/3", some 18⟩], quote := "means a program, activity, or mission" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "e/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "e/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "e/2/A", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "e/2/B", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s222f», "e/3", some 18⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s2231 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2231»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2231», "", none⟩, rules := [{ kind := .other, who := "Congress", what := "reference facilities for reserve components in chapter 1803", refs := [⟨UsLaw.Usc.T10.«s18231», "", none⟩], quote := "are set forth in chapter 1803" }] }],
     worded := [none] }
 
-noncomputable def c_s2126 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2126»,
+noncomputable def c_s223a : Coverage :=
+  { sec := UsLaw.Usc.T10.«s223a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2126», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2126», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "United States", what := "not count program service toward non-disability retirement", exc := ["b"], quote := "shall not be counted" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2126», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "United States", what := "not count program service under specified ref", exc := ["b"], refs := [⟨UsLaw.Usc.T10.«s2126», "a/2", some 2⟩], quote := "in computing years of service creditable" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2126», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2126», "b/1", some 4⟩, rules := [{ kind := .power, who := "Secretary concerned", what := "authorize counting program service in course of study", cond := ["b/1/A", "b/1/B", "b/1/C"], refs := [⟨UsLaw.Usc.T10.«s2126», "b/1/A", some 5⟩, ⟨UsLaw.Usc.T10.«s2126», "b/1/B", some 6⟩, ⟨UsLaw.Usc.T10.«s2126», "b/1/C", some 7⟩], quote := "may authorize service performed by a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2126», "b/1/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2126», "b/1/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2126», "b/1/C", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2126», "b/2", some 8⟩, rules := [{ kind := .effect, who := "program service credit", what := "counts only for retirement points and retired pay", refs := [⟨UsLaw.Usc.T10.«s2126», "b/1", some 4⟩], quote := "counts only for the award of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2126», "b/3", some 9⟩, rules := [{ kind := .effect, who := "program member", what := "credited with 50 retirement points per study year", amt := "50 points", refs := [⟨UsLaw.Usc.T10.«s2126», "b/1", some 4⟩], quote := "for a year of participation in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2126», "b/4", some 10⟩, rules := [{ kind := .prohibition, who := "Secretary concerned", what := "not count service for more than four years", amt := "4 years", refs := [⟨UsLaw.Usc.T10.«s2126», "b/1", some 4⟩], quote := "may not be counted under paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2126», "b/5", some 11⟩, rules := [{ kind := .effect, who := "Selected Reserve member", what := "considered in active status only for specified sections", scope := "/us/usc/t10/s12732/a, /us/usc/t10/s12733/3", quote := "may be considered to be in" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2126», "b/6", some 12⟩, rules := [{ kind := .prohibition, who := "program member", what := "not entitled to retroactive pay or allowances", refs := [⟨UsLaw.Usc.T10.«s2126», "b/1", some 4⟩], quote := "is not entitled to any retroactive" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Usc.T10.«s223a», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s223a», "a/1", some 1⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "specify production rate capabilities of planned facilities for element", when := "submitting budget justification materials", refs := [⟨UsLaw.Usc.T10.«s223a», "a", some 0⟩], quote := "production rate capabilities of the production" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s223a», "a/2", some 2⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "specify potential date of availability of element for initial fielding", when := "submitting budget justification materials", refs := [⟨UsLaw.Usc.T10.«s223a», "a", some 0⟩], quote := "potential date of availability of that" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s223a», "a/3", some 3⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "specify estimated date of acquisition administration transfer to military department", when := "submitting budget justification materials", refs := [⟨UsLaw.Usc.T10.«s223a», "a", some 0⟩], quote := "estimated date on which the administration" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s223a», "b", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include procurement estimate and justification for BMD system element in FYDP", when := "annually submitting FYDP", quote := "include in the future-years defense program" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s223a», "c", some 5⟩, rules := [{ kind := .duty, who := "Director of the Missile Defense Agency", what := "describe intended effectiveness against foreign adversary capabilities in performance criteria", quote := "include in the performance criteria prescribed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s2127 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2127»,
+noncomputable def c_s2241 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2241»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2127», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "pay educational expenses incurred by program member", quote := "may provide for the payment of" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2127», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "contract with accredited institution for member educational expenses", refs := [⟨UsLaw.Usc.T10.«s2127», "b", some 1⟩], quote := "may contract with an accredited civilian" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2127», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "not cover expenses beyond those in subsection (a)", refs := [⟨UsLaw.Usc.T10.«s2127», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2127», "b", some 1⟩], quote := "shall not cover any expenses other" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2127», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "contract for additional payments for enrollment increases", quote := "may provide under a contract with" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2127», "e", some 4⟩, rules := [{ kind := .right, who := "program member", what := "receive annual grant up to $45,000 during specialized training", amt := "max $45,000", refs := [⟨UsLaw.Usc.T10.«s2127», "e", some 4⟩], quote := "shall be paid an annual grant" },
-        { kind := .duty, who := "Secretary of Defense", what := "increase maximum annual grant effective July 1", when := "July 1 annually", quote := "shall be increased annually by the" }] }],
+      { loc := ⟨UsLaw.Usc.T10.«s2241», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2241», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "use O&M appropriations for morale, welfare, and recreation", quote := "Morale, welfare, and recreation." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2241», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "use O&M appropriations for modification of personal property", quote := "Modification of personal property." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2241», "a/3", some 3⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "use O&M appropriations for design of vessels", quote := "Design of vessels." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2241», "a/4", some 4⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "use O&M appropriations for industrial mobilization", quote := "Industrial mobilization." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2241», "a/5", some 5⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "use O&M appropriations for military communications facilities on merchant vessels", quote := "Military communications facilities on merchant vessels." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2241», "a/6", some 6⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "use O&M appropriations for acquisition of services, clothing, supplies, and equipment", quote := "Acquisition of services, special clothing, supplies," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2241», "a/7", some 7⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "use O&M appropriations for ROTC and other educational institution units", quote := "Expenses for the Reserve Officers’ Training" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2241», "b", some 8⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "use appropriations for necessary expenses for communications, services, and supplies", quote := "may be used for all necessary" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2241», "c", some 9⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "use O&M appropriations for official reception, representation, and advertising activities", quote := "may, under regulations prescribed by the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2241», "d", some 10⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "use O&M appropriations for expenses implementing Vienna Document 2011", quote := "may be used by the Secretary" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s2241a : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2241a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2241a», "", none⟩, rules := [{ kind := .prohibition, who := "Department of Defense", what := "obligate or expend funds for publicity or propaganda within United States", exc := ["specifically authorized by law"], scope := "within the United States", quote := "may not be obligated or expended" }] }],
+    worded := [none] }
+
+noncomputable def c_s2241b : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2241b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2241b», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Department of Defense", what := "contract to pay for contractor activities honoring armed forces at sporting events", quote := "may not enter into any contract" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2241b», "b", some 1⟩, rules := [{ kind := .effect, who := "subsection (a)", what := "not prohibit facilitating armed forces honors funded by non-Federal or pro-bono funds", cond := ["provided and received under applicable gift rules"], refs := [⟨UsLaw.Usc.T10.«s2241b», "a", some 0⟩], quote := "Nothing in subsection (a) shall be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2242 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2242»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2242», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2242», "1", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense and Secretaries of military departments", what := "pay in advance for foreign investigation expenses incident to DOD matters", cond := ["determined necessary and in accord with local custom"], quote := "pay in advance for the expenses" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2242», "2", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense and Secretaries of military departments", what := "pay expenses incurred in connection with administration of occupied areas", quote := "pay expenses incurred in connection with" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2242», "3", some 2⟩, rules := [{ kind := .power, who := "Secretary of Defense and Secretaries of military departments", what := "pay expenses of military courts, boards, and commissions", quote := "pay expenses of military courts, boards," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2242», "4", some 3⟩, rules := [{ kind := .power, who := "Secretary of Defense and Secretaries of military departments", what := "reimburse GSA Administrator for security guard services protecting confidential files", quote := "reimburse the Administrator of General Services" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2243 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2243»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2243», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "use overseas school O&M appropriations to subsidize overseas student meals", cond := ["price equals average US public school price"], refs := [⟨UsLaw.Usc.T10.«s2243», "b", some 1⟩], quote := "may be used by the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2243», "b", some 1⟩, rules := [{ kind := .effect, who := "Secretary of Defense", what := "use subsection (a) authority", cond := ["Secretary determines specified Federal lunch and nutrition payments are insufficient"], refs := [⟨UsLaw.Usc.T10.«s2243», "a", some 0⟩], quote := "authority provided by subsection (a) may" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2243», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "exclude free and reduced price meals when determining average US price", quote := "Secretary of Defense shall exclude free" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2243», "d", some 3⟩, rules := [{ kind := .definition, who := "overseas meal program", what := "program administered by Secretary providing breakfasts or lunches in overseas schools", quote := "term “overseas meal program” means a" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2243», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2243», "e/1", some 5⟩, rules := [{ kind := .definition, who := "overseas defense dependents’ school", what := "school established as part of defense dependents’ education system", quote := "school established as part of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2243», "e/2", some 6⟩, rules := [{ kind := .definition, who := "overseas defense dependents’ school", what := "elementary or secondary school established under section 2164 in US territory", refs := [⟨UsLaw.Usc.T10.«s2164», "", none⟩], quote := "elementary or secondary school established pursuant" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2244 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2244»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2244», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Department of Defense", what := "use appropriated funds for security clearance investigations", exc := ["Secretary makes determinations under paragraphs (1) and (2)"], refs := [⟨UsLaw.Usc.T10.«s2244», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2244», "a/2", some 2⟩], quote := "may not be used for the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2244», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Secretary of Defense", what := "determine current complete investigation file is unavailable from other agency", refs := [⟨UsLaw.Usc.T10.«s2244», "b", some 3⟩], quote := "current, complete investigation file is not" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2244», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Secretary of Defense", what := "determine no other agency is conducting investigation for security clearance", quote := "no other department or agency of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2244», "b", some 3⟩, rules := [{ kind := .definition, who := "current investigation file", what := "file on investigation conducted within past five years", refs := [⟨UsLaw.Usc.T10.«s2244», "a/1", some 1⟩], quote := "current investigation file is a file" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2244a : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2244a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2244a», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary of a military department", what := "modify equipment planned for retirement or disposal within five years", exc := ["otherwise provided in section"], refs := [⟨UsLaw.Usc.T10.«s2244a», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s2244a», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s2244a», "b/3", some 6⟩, ⟨UsLaw.Usc.T10.«s2244a», "c", some 7⟩], quote := "may not carry out a modification" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2244a», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2244a», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "modification", what := "subsection (a) prohibition", cond := ["cost is less than $100,000"], amt := "< $100,000", refs := [⟨UsLaw.Usc.T10.«s2244a», "a", some 0⟩], quote := "does not apply to a modification" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2244a», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "modification", what := "subsection (a) prohibition", cond := ["reusable items of value will be refurbished and cost under $1,000,000"], amt := "< $1,000,000", refs := [⟨UsLaw.Usc.T10.«s2244a», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2244a», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T10.«s2244a», "b/2/B", some 5⟩], quote := "does not apply to a modification" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2244a», "b/2/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2244a», "b/2/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2244a», "b/3", some 6⟩, rules := [{ kind := .exemption, who := "safety modification", what := "subsection (a) prohibition", refs := [⟨UsLaw.Usc.T10.«s2244a», "a", some 0⟩], quote := "does not apply to a safety" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2244a», "c", some 7⟩, rules := [{ kind := .power, who := "Secretary concerned", what := "waive subsection (a) prohibition if modification is in national security interest", refs := [⟨UsLaw.Usc.T10.«s2244a», "a", some 0⟩], quote := "may waive the prohibition in subsection" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s2245 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2245»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2245», "a", some 0⟩, rules := [{ kind := .prohibition, who := "member of the armed forces", what := "use military aircraft for proficiency flying", exc := ["in accordance with regulations prescribed by Secretary of Defense"], quote := "may not be used by a" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2245», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2245», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "require proficiency flying except to maintain proficiency for combat operations", quote := "may not require proficiency flying by" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2245», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "permit proficiency flying for member assigned to 90+ day instruction", quote := "may not permit proficiency flying in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2245», "c", some 4⟩, rules := [{ kind := .definition, who := "proficiency flying", what := "flying under competent orders by rated member serving in non-aviation assignment", quote := "term “proficiency flying” means flying performed" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s2128 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2128»,
+noncomputable def c_s2246 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2246»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2128», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "offer accession bonus of not more than $100,000", amt := "max $100,000", refs := [⟨UsLaw.Usc.T10.«s2128», "a", some 0⟩], quote := "may offer a person who enters" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2128», "b", some 1⟩, rules := [{ kind := .effect, who := "accession bonus", what := "payable in addition to any other subchapter amounts", quote := "is in addition to any other" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2128», "c", some 2⟩, rules := [{ kind := .effect, who := "bonus recipient", what := "subject to repayment on failure to comply", refs := [⟨UsLaw.Usc.T10.«s2128», "c", some 2⟩], quote := "shall be subject to the repayment" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "a", some 0⟩, rules := [{ kind := .power, who := "Superintendent of a Service Academy", what := "authorize covered foundation to use academy facilities or equipment unreimbursed", cond := ["subject to subsection (b) and DOD regulations"], refs := [⟨UsLaw.Usc.T10.«s2246», "b", some 1⟩], quote := "may authorize a covered foundation to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "b/1", some 2⟩, rules := [{ kind := .effect, who := "use of facilities or equipment", what := "must be without liability of United States to covered foundation", refs := [⟨UsLaw.Usc.T10.«s2246», "a", some 0⟩], quote := "is without any liability of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "b/2", some 3⟩, rules := [{ kind := .effect, who := "use of facilities or equipment", what := "must not affect fair and objective performance of duties", refs := [⟨UsLaw.Usc.T10.«s2246», "a", some 0⟩], quote := "does not affect the ability of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "b/3", some 4⟩, rules := [{ kind := .effect, who := "use of facilities or equipment", what := "must not compromise integrity or appearance of integrity of programs", refs := [⟨UsLaw.Usc.T10.«s2246», "a", some 0⟩], quote := "does not compromise the integrity or" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "b/4", some 5⟩, rules := [{ kind := .effect, who := "use of facilities or equipment", what := "must not include cadet or midshipman participation except honor guard", refs := [⟨UsLaw.Usc.T10.«s2246», "a", some 0⟩], quote := "does not include the participation of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "b/5", some 6⟩, rules := [{ kind := .effect, who := "use of facilities or equipment", what := "must comply with Joint Ethics Regulation", refs := [⟨UsLaw.Usc.T10.«s2246», "a", some 0⟩], quote := "complies with the Joint Ethics Regulation" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "b/6", some 7⟩, rules := [{ kind := .effect, who := "use of facilities or equipment", what := "must be reviewed and approved by military department attorney", refs := [⟨UsLaw.Usc.T10.«s2246», "a", some 0⟩], quote := "has been reviewed and approved by" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "c", some 8⟩, rules := [{ kind := .duty, who := "Secretary of the military department concerned", what := "brief congressional defense committees on academy foundation support by year end", when := "not later than last day of fiscal year", refs := [⟨UsLaw.Usc.T10.«s2246», "a", some 0⟩], quote := "Secretary of the military department concerned" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "d/1", some 10⟩, rules := [{ kind := .definition, who := "covered foundation", what := "501(c)(3) organization operating exclusively to support Service Academy in specified areas", refs := [⟨UsLaw.Usc.T10.«s2246», "d/1/A", some 11⟩, ⟨UsLaw.Usc.T10.«s2246», "d/1/B", some 12⟩, ⟨UsLaw.Usc.T10.«s2246», "d/1/C", some 13⟩, ⟨UsLaw.Usc.T10.«s2246», "d/1/D", some 14⟩, ⟨UsLaw.Usc.T10.«s2246», "d/1/E", some 15⟩], quote := "term “covered foundation” means a charitable," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "d/1/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "d/1/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "d/1/C", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "d/1/D", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "d/1/E", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2246», "d/2", some 16⟩, rules := [{ kind := .definition, who := "Service Academy", what := "meaning given term in 10 U.S.C. 347", refs := [⟨UsLaw.Usc.T10.«s347», "", none⟩], quote := "term “Service Academy” has the meaning" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s2130a : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2130a»,
+noncomputable def c_s2249b : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2249b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary concerned", what := "pay accession bonus of not more than $40,000", cond := ["agreement accepted", "first installment max $20,000"], when := "November 29, 1989 to December 31, 2026", amt := "max $40,000", refs := [⟨UsLaw.Usc.T10.«s2130a», "b", some 3⟩, ⟨UsLaw.Usc.T10.«s2130a», "c", some 7⟩], quote := "may, upon the acceptance of the" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "a/2", some 2⟩, rules := [{ kind := .right, who := "selected person", what := "receive monthly stipend up to nurse stipend rate", amt := "max 24 months", refs := [⟨UsLaw.Usc.T10.«s2130a», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2130a», "a/2", some 2⟩], quote := "shall be entitled to a monthly" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "b", some 3⟩, rules := [{ kind := .definition, who := "eligible student", what := "person meeting criteria in paragraphs (1) through (3)", refs := [⟨UsLaw.Usc.T10.«s2130a», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s2130a», "b/2", some 5⟩, ⟨UsLaw.Usc.T10.«s2130a», "b/3", some 6⟩], quote := "A person eligible to enter into" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "c", some 7⟩, rules := [{ kind := .duty, who := "agreement signer", what := "agree to requirements in paragraphs (1) through (4)", refs := [⟨UsLaw.Usc.T10.«s2130a», "c/1", some 8⟩, ⟨UsLaw.Usc.T10.«s2130a», "c/2", some 9⟩, ⟨UsLaw.Usc.T10.«s2130a», "c/3", some 10⟩, ⟨UsLaw.Usc.T10.«s2130a», "c/4/A", some 12⟩, ⟨UsLaw.Usc.T10.«s2130a», "c/4/B", some 13⟩], quote := "The agreement referred to in subsection" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "c/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "c/4/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "c/4/B", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "d", some 14⟩, rules := [{ kind := .penalty, who := "non-compliant person", what := "subject to statutory repayment provisions", refs := [⟨UsLaw.Usc.T10.«s2130a», "a", some 0⟩], quote := "shall be subject to the repayment" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2130a», "e", some 15⟩, rules := [{ kind := .duty, who := "Secretaries concerned", what := "prescribe regulations to carry out this section", quote := "The Secretaries concerned shall prescribe regulations" }] }],
+      { loc := ⟨UsLaw.Usc.T10.«s2249b», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure display of all 50 State flags includes specified territories", quote := "Secretary of Defense shall ensure that," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2249b», "b", some 1⟩, rules := [{ kind := .procedure, who := "Department of Defense", what := "govern display of official State, territory, or possession flag under title 4", refs := [⟨UsLaw.Usc.T4.«s7», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2251 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2251»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2251», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2251», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "purchase furnishings and autos from personnel outside US or Hawaii for resale", cond := ["determination under subsection (b)"], refs := [⟨UsLaw.Usc.T10.«s2251», "b", some 3⟩], quote := "purchase household furnishings and automobiles from" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2251», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "provide household furnishings without charge in private quarters outside US/AK/HI", cond := ["determination under subsection (b)"], refs := [⟨UsLaw.Usc.T10.«s2251», "b", some 3⟩], quote := "provide household furnishings, without charge, in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2251», "b", some 3⟩, rules := [{ kind := .effect, who := "Secretary of the military department concerned", what := "use authority in subsection (a)", cond := ["determined advantageous to US under Secretary of Defense regulations"], refs := [⟨UsLaw.Usc.T10.«s2251», "a", some 0⟩], quote := "authority provided in subsection (a) may" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2252 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2252»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2252», "", none⟩, rules := [{ kind := .power, who := "Secretary of Defense and Secretaries of military departments", what := "pay reward up to $500 for info on missing property", amt := "<= $500", quote := "may pay a reward of not" }] }],
+    worded := [none] }
+
+noncomputable def c_s2253 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2253»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2253», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2253», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense and Secretaries of military departments", what := "provide insurance for official motor vehicles in foreign countries requiring insurance", quote := "provide for insurance of official motor" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2253», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of Defense and Secretaries of military departments", what := "purchase right-hand drive passenger sedans costing not more than $30,000", amt := "<= $30,000", quote := "purchase right-hand drive passenger sedans at" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2253», "b", some 3⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "use active force O&M appropriations for hire of passenger vehicles", quote := "may be used for the hire" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2254 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2254»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2254», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254», "a/1", some 1⟩, rules := [{ kind := .duty, who := "records and report of accident investigation", what := "be treated in accordance with this section", quote := "shall be treated in accordance with" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254», "a/2", some 2⟩, rules := [{ kind := .definition, who := "accident investigation", what := "any investigation of aircraft accident other than safety investigation", quote := "an accident investigation is any form" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "publicly disclose unclassified tapes, reports, and factual information", cond := ["requested", "releasable with final report", "does not undermine investigation", "does not compromise national security"], when := "before release of final report", quote := "shall publicly disclose unclassified tapes, scientific" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254», "b/1/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254», "b/1/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254», "b/1/B/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254», "b/1/B/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254», "b/2", some 9⟩, rules := [{ kind := .prohibition, who := "officials responsible for or conducting safety investigation", what := "make disclosure under paragraph (1)", refs := [⟨UsLaw.Usc.T10.«s2254», "b/1", some 4⟩], quote := "may not be made by or" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254», "c/1", some 11⟩, rules := [{ kind := .duty, who := "final report of accident investigation", what := "set forth investigators' opinions on cause of accident", cond := ["evidence is sufficient for investigators' opinion"], quote := "shall set forth the opinion (or" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254», "c/2", some 12⟩, rules := [{ kind := .duty, who := "final report of accident investigation", what := "include description of factors substantially contributing to accident", cond := ["evidence is not sufficient for investigators' opinion"], quote := "shall include a description of those" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254», "d", some 13⟩, rules := [{ kind := .prohibition, who := "court or parties", what := "consider investigator opinions as evidence or liability admission", scope := "civil or criminal proceeding arising from accident", quote := "may not be considered as evidence" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254», "e", some 14⟩, rules := [{ kind := .power, who := "Secretary of each military department", what := "prescribe regulations to carry out this section", quote := "shall prescribe regulations to carry" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s2254a : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2254a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2254a», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254a», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "exempt MFOQA data file information from FOIA disclosure", cond := ["sensitive military aircraft information", "public interest does not outweigh nondisclosure"], quote := "may exempt information contained in any" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254a», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254a», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254a», "a/2", some 4⟩, rules := [{ kind := .definition, who := "data file", what := "file of MFOQA system containing MFOQA acquired/generated information", quote := "the term “data file” means" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254a», "a/2/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254a», "a/2/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254a», "a/3", some 7⟩, rules := [{ kind := .effect, who := "sensitive MFOQA information", what := "exempt from FOIA even if contained in non-exempt file", refs := [⟨UsLaw.Usc.T10.«s2254a», "a/1", some 1⟩], quote := "shall be exempt from such disclosure" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254a», "a/4", some 8⟩, rules := [{ kind := .effect, who := "paragraph (1) provisions", what := "superseded only by subsequent law specifically citing and modifying", refs := [⟨UsLaw.Usc.T10.«s2254a», "a/1", some 1⟩], quote := "may not be superseded except by" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254a», "b", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe regulations ensuring consistent application of subsection (a)", refs := [⟨UsLaw.Usc.T10.«s2254a», "a", some 0⟩], quote := "shall prescribe regulations for the administration" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2254a», "c", some 10⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "make written determination with basis and provide to public", refs := [⟨UsLaw.Usc.T10.«s2254a», "a", some 0⟩], quote := "shall be made in writing and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s2255 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2255»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "select majority of investigation board from non-mishap units", quote := "a majority of the members (or" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "select at least one accident investigation expert for board", cond := ["board consists of more than one member"], quote := "at least one member of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary of the military department concerned", what := "waive subsection (a)(1) requirement", cond := ["meeting requirement impracticable", "board objectivity will not be compromised"], refs := [⟨UsLaw.Usc.T10.«s2255», "a/1", some 1⟩], quote := "may waive the requirement of subsection" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "b/1/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "b/1/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "b/1/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "c", some 9⟩, rules := [{ kind := .duty, who := "single-member board", what := "consult with knowledgeable armed forces member or DoD employee", quote := "the member shall consult with a" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "d", some 10⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "determine whether accident should be designated Class A", when := "not later than 60 days after accident", quote := "shall determine whether the aircraft accident" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "e", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "e/1", some 12⟩, rules := [{ kind := .definition, who := "Class A accident", what := "aircraft accident resulting in death, disability, destruction, or threshold damages", quote := "The term “Class A accident” means" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "e/1/A", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "e/1/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "e/1/C", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2255», "e/2", some 16⟩, rules := [{ kind := .definition, who := "mishap unit", what := "armed forces unit assigned the flight crew in accident", quote := "The term “mishap unit”, with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s2257 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2257»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2257», "", none⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "use recruiting materials for public relations under prescribed conditions", quote := "may use for public relations purposes" }] }],
+    worded := [none] }
+
+noncomputable def c_s2259 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2259»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2259», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish transit pass program for personnel in poor air quality", refs := [⟨UsLaw.Usc.T10.«s2259», "b", some 1⟩], quote := "shall exercise the authority provided in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2259», "b", some 1⟩, rules := [{ kind := .definition, who := "poor air quality area", what := "area under NAAQS determined to be nonattainment area", quote := "the term “poor air quality area”" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2259», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2259», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s226 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s226»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s226», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s226», "a/1", some 1⟩, rules := [{ kind := .other, who := "Secretary of Defense and Secretaries of military departments", what := "display SOF service-common and enabling details at appropriation/line item level", when := "annually submitting budget materials", refs := [⟨UsLaw.Usc.T10.«s226», "a", some 0⟩], quote := "Details at the appropriation and line" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s226», "a/2", some 2⟩, rules := [{ kind := .other, who := "Secretary of Defense and Secretaries of military departments", what := "identify changes in service-common support and enabling capabilities with rationale", when := "annually submitting budget materials", refs := [⟨UsLaw.Usc.T10.«s226», "a", some 0⟩], quote := "identification of any change in the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s226», "a/3", some 3⟩, rules := [{ kind := .other, who := "Secretary of Defense and Secretaries of military departments", what := "assess effects of budget display and manpower/force structure changes", when := "annually submitting budget materials", refs := [⟨UsLaw.Usc.T10.«s226», "a", some 0⟩], quote := "assessment of the specific effects that" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s226», "a/4", some 4⟩, rules := [{ kind := .permission, who := "Secretary of Defense or Secretary of a military department", what := "include any other matters determined relevant in display", when := "annually submitting budget materials", refs := [⟨UsLaw.Usc.T10.«s226», "a", some 0⟩], quote := "other matters the Secretary of Defense" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s226», "b", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include consolidated SOF service-common budget justification display", when := "annually submitting budget materials", refs := [⟨UsLaw.Usc.T10.«s226», "a", some 0⟩], quote := "include, in the budget materials submitted" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s226», "c", some 6⟩, rules := [{ kind := .definition, who := "service-common and other support and enabling capabilities", what := "special operations support capabilities not in MFP-11 or SOF-peculiar", quote := "means capabilities provided in support of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2260 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2260»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary concerned", what := "license marks and retain and expend fees received", quote := "may license trademarks, service marks, certification" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "designate marks for retaining licensing fees", quote := "shall designate the trademarks, service marks" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "c/1", some 3⟩, rules := [{ kind := .power, who := "Secretary concerned", what := "license marks relating to military designations to qualifying companies", refs := [⟨UsLaw.Usc.T10.«s2260», "c/2", some 4⟩], quote := "may license trademarks, service marks, certification" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "c/2", some 4⟩, rules := [{ kind := .definition, who := "qualifying company", what := "US toy or hobby manufacturer qualified under DoD criteria", quote := "a qualifying company is any United" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "c/2/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "c/2/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "c/3", some 7⟩, rules := [{ kind := .effect, who := "fee for license under subsection (c)", what := "not exceed DoD request processing costs by more than nominal amount", refs := [⟨UsLaw.Usc.T10.«s2260», "c", some 2⟩], quote := "shall not exceed by more than" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "c/4", some 8⟩, rules := [{ kind := .prohibition, who := "qualifying company", what := "transfer, sell, or relicense license under subsection (c)", refs := [⟨UsLaw.Usc.T10.«s2260», "c", some 2⟩], quote := "may not be transferred, sold, or" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "c/5", some 9⟩, rules := [{ kind := .effect, who := "license under subsection (c)", what := "not be an exclusive license", refs := [⟨UsLaw.Usc.T10.«s2260», "c", some 2⟩], quote := "shall not be an exclusive license" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "d/1", some 11⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "use retained fees for trademark registration and program operating costs", quote := "For payment of the following costs" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "d/1/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "d/1/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "d/2", some 14⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "use excess retained fees for morale, welfare, and recreation", refs := [⟨UsLaw.Usc.T10.«s2260», "d/1", some 11⟩], quote := "For morale, welfare, and recreation" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "e", some 15⟩, rules := [{ kind := .effect, who := "retained fees", what := "available for obligation during fiscal year and following two years", quote := "shall be available for obligation in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "f", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "f/1", some 17⟩, rules := [{ kind := .definition, who := "trademark, service mark, certification mark, and collective mark", what := "meanings given in Lanham Act", quote := "The terms “trademark”, “service mark”," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "f/2", some 18⟩, rules := [{ kind := .definition, who := "Secretary concerned", what := "meaning in title 10 including SecDef and Homeland Security", quote := "The term “Secretary concerned” has the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "f/2/A", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2260», "f/2/B", some 20⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s2261 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2261»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2261», "a", some 0⟩, rules := [{ kind := .power, who := "armed forces", what := "expend appropriated funds for nominal recognition items under SecDef regulations", quote := "appropriated funds may be expended" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2261», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2261», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2261», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2261», "a/2/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2261», "b", some 5⟩, rules := [{ kind := .effect, who := "presentation functions and recipients", what := "treated as recruiting functions and objects of recruiting efforts", refs := [⟨UsLaw.Usc.T10.«s2261», "a", some 0⟩], quote := "shall be treated as recruiting functions" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2261», "c", some 6⟩, rules := [{ kind := .definition, who := "recognition item of nominal or modest value", what := "commemorative item valued under $50 recognizing service", amt := "< $50", quote := "the term “recognition item of nominal" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2262 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2262»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2262», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2262», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "collect fees from participants in DoD conferences", quote := "may collect fees from any individual" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2262», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "collect conference fees directly or by contract, including in advance", refs := [⟨UsLaw.Usc.T10.«s2262», "a/1", some 1⟩], quote := "may provide for the collection of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2262», "b", some 3⟩, rules := [{ kind := .effect, who := "collected conference fees", what := "credited to paying account and available for conference costs", refs := [⟨UsLaw.Usc.T10.«s2262», "a", some 0⟩], quote := "shall be credited to the appropriation" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2262», "c", some 4⟩, rules := [{ kind := .duty, who := "Department of Defense", what := "deposit excess conference fees into Treasury as miscellaneous receipts", refs := [⟨UsLaw.Usc.T10.«s2262», "a", some 0⟩], quote := "shall be deposited into the Treasury" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2263 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2263»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2263», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "contribute to NATO common-funded budgets in excess of 1998 baseline", refs := [⟨UsLaw.Usc.T10.«s2263», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s2263», "b/2", some 3⟩], quote := "may be an amount in excess" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2263», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2263», "b/1", some 2⟩, rules := [{ kind := .definition, who := "common-funded budgets of NATO", what := "Military Budget, Security Investment Program, and Civil Budget of NATO", quote := "The term “common-funded budgets of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2263», "b/2", some 3⟩, rules := [{ kind := .definition, who := "fiscal year 1998 baseline limitation", what := "maximum annual DoD NATO contribution set in Senate ratification resolution", quote := "The term “fiscal year 1998" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2264 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2264»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2264», "a", some 0⟩, rules := [{ kind := .effect, who := "reimbursements for expenses", what := "credited to appropriations account or fund from which expenses charged", refs := [⟨UsLaw.Usc.T10.«s2264», "b", some 1⟩], quote := "shall be credited to the applicable" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2264», "b", some 1⟩, rules := [{ kind := .definition, who := "expenses", what := "entertainment media assistance expenses requiring reimbursement received after Dec 19, 2014", when := "after December 19, 2014", quote := "The expenses referred to in subsection" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2264», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2264», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2264», "b/3", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2265 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2265»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2265», "", none⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "provide broadband service to unaccompanied housing residents at no cost", quote := "may provide, to a member of" }] }],
+    worded := [none] }
+
+noncomputable def c_s227 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s227»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s227», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s227», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each Secretary of a military department", what := "display requested versus required FSRM expenditure for covered unaccompanied housing", when := "annually with presidential budget submission", quote := "total requested expenditure for Facilities Sustainment," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s227», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s227», "a/2/A", some 3⟩, rules := [{ kind := .other, who := "each Secretary of a military department", what := "disaggregate two-year prior FSRM expenditure by military installation", when := "annually with presidential budget submission", refs := [⟨UsLaw.Usc.T10.«s227», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s227», "a/2/B", some 4⟩, rules := [{ kind := .other, who := "each Secretary of a military department", what := "disaggregate two-year prior FSRM expenditure by type of facility", when := "annually with presidential budget submission", refs := [⟨UsLaw.Usc.T10.«s227», "a/2", some 2⟩], quote := "type of facility repaired or restored" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s227», "a/2/C", some 5⟩, rules := [{ kind := .other, who := "each Secretary of a military department", what := "disaggregate two-year prior FSRM expenditure by count of sustainment/repair projects", when := "annually with presidential budget submission", refs := [⟨UsLaw.Usc.T10.«s227», "a/2", some 2⟩], quote := "number of such repair projects that" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s227», "a/2/D", some 6⟩, rules := [{ kind := .other, who := "each Secretary of a military department", what := "disaggregate two-year prior FSRM expenditure by count of restoration/modernization projects", when := "annually with presidential budget submission", refs := [⟨UsLaw.Usc.T10.«s227», "a/2", some 2⟩], quote := "number of such repair projects that were for restoration" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s227», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s227», "b/1", some 8⟩, rules := [{ kind := .definition, who := "covered military unaccompanied housing", what := "meaning given in [ref]", quote := "has the meaning given in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s227», "b/2", some 9⟩, rules := [{ kind := .definition, who := "facility", what := "meaning given in [ref]", quote := "have the meanings given, respectively, in" },
+        { kind := .definition, who := "military installation", what := "meaning given in [ref]", quote := "have the meanings given, respectively, in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s227», "b/3", some 10⟩, rules := [{ kind := .definition, who := "repair project", what := "meaning given in [ref]", quote := "has the meaning given in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s2271 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2271»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2271», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure space development programs are carried out through joint offices", quote := "shall take appropriate actions to ensure" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure all armed service officers assigned to space programs", quote := "are assigned to the space development" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure all armed service officers eligible for joint leadership", refs := [⟨UsLaw.Usc.T10.«s2271», "a", some 0⟩], quote := "are eligible, on the basis of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "designate qualifying joint duty positions in Space Architect office", quote := "shall designate those positions in the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s2271a : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2271a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "a", some 0⟩, rules := [{ kind := .duty, who := "Assistant Secretary of the Air Force for Space Acquisition and Integration", what := "maintain watch list of contractors with poor space procurement performance", quote := "shall maintain a list of contractors" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Assistant Secretary of the Air Force for Space Acquisition and Integration", what := "place contractor on watch list based on subsection (b)(2) determination", refs := [⟨UsLaw.Usc.T10.«s2271a», "b/2/B", some 9⟩], quote := "shall place a contractor, which may" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "Assistant Secretary of the Air Force for Space Acquisition and Integration", what := "determine whether specified performance, control, or security deficiency evidence exists", quote := "the Assistant Secretary shall determine whether" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "b/2/A/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "b/2/A/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "b/2/A/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "b/2/A/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "b/2/B", some 9⟩, rules := [{ kind := .duty, who := "Assistant Secretary of the Air Force for Space Acquisition and Integration", what := "place contractor on watch list if ability to perform impaired", refs := [⟨UsLaw.Usc.T10.«s2271a», "b/2/A", some 4⟩], quote := "shall place the contractor on the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "b/2/C", some 10⟩, rules := [{ kind := .duty, who := "Assistant Secretary of the Air Force for Space Acquisition and Integration", what := "establish written policies for watch list consideration, notice, and remediation", quote := "shall establish written policies for the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "b/2/C/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "b/2/C/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "b/2/C/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "c", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "c/1", some 15⟩, rules := [{ kind := .prohibition, who := "Assistant Secretary of the Air Force for Space Acquisition and Integration", what := "solicit, contract, or exercise option with listed contractor", exc := ["written determination of compelling reason"], quote := "may not solicit an offer from" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "c/2", some 16⟩, rules := [{ kind := .duty, who := "Assistant Secretary of the Air Force for Space Acquisition and Integration", what := "notify defense committees and Interagency Committee after determination", when := "not later than 10 days after determination", refs := [⟨UsLaw.Usc.T10.«s2271a», "c/1", some 15⟩], quote := "shall notify the congressional defense committees" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "d", some 17⟩, rules := [{ kind := .power, who := "Assistant Secretary of the Air Force for Space Acquisition and Integration", what := "delegate determination authority to Air Force suspension official on case-by-case basis", cond := ["7-day notice given to defense committees"], refs := [⟨UsLaw.Usc.T10.«s2271a», "b/2/B", some 9⟩, ⟨UsLaw.Usc.T10.«s2271a», "c/1", some 15⟩], quote := "may delegate the authority to make" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "d/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "d/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "d/3", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "e", some 21⟩, rules := [{ kind := .effect, who := "watch list inclusion", what := "not construed as punitive measure or de facto suspension/debarment", quote := "shall not be construed as a" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "f", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "f/1", some 23⟩, rules := [{ kind := .definition, who := "contract", what := "includes grant, cooperative agreement, or other transaction", quote := "The term “contract” includes a" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "f/2", some 24⟩, rules := [{ kind := .definition, who := "contractor", what := "individual or entity entering into contract", refs := [⟨UsLaw.Usc.T10.«s2271a», "f/1", some 23⟩], quote := "The term “contractor” means any" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2271a», "f/3", some 25⟩, rules := [{ kind := .definition, who := "watch list", what := "list maintained under subsection (a)", refs := [⟨UsLaw.Usc.T10.«s2271a», "a", some 0⟩], quote := "The term “watch list” means" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s2272 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2272»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2272», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Defense and Director of National Intelligence", what := "develop, implement, and biennially revise space science and technology strategy", quote := "shall jointly develop and implement a" }] }],
+    worded := [none] }
+
+noncomputable def c_s2273 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2273»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2273», "a", some 0⟩, rules := [{ kind := .purpose, who := "United States", what := "ensure capabilities to insert national security payloads into space", quote := "It is the policy of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273», "b", some 1⟩, rules := [{ kind := .duty, who := "President", what := "provide resources to sustain launch vehicles, infrastructure, and responsive launches", refs := [⟨UsLaw.Usc.T10.«s2273», "a", some 0⟩], quote := "shall include, at a minimum, providing" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273», "b/3/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273», "b/3/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273», "b/3/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273», "c", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "coordinate space capability attainment with NASA and DNI", refs := [⟨UsLaw.Usc.T10.«s2273», "a", some 0⟩], quote := "shall, to the maximum extent practicable" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s2273a : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2273a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2273a», "a", some 0⟩, rules := [{ kind := .establishment, who := "Space Rapid Capabilities Office", what := "established within Space Force as program office", quote := "There is within the Space Force" },
+        { kind := .prohibition, who := "Space Rapid Capabilities Office", what := "facilities not co-located with Space Systems Command", quote := "facilities of the Office may not" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273a», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Air Force", what := "designate the head of the Office", quote := "head of the Office shall be" },
+        { kind := .duty, who := "head of the Office", what := "report to the Chief of Space Operations", quote := "shall report to the Chief of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273a», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273a», "c/1", some 3⟩, rules := [{ kind := .purpose, who := "Office", what := "develop low-cost rapid reaction capabilities for joint operations", refs := [⟨UsLaw.Usc.T10.«s2273a», "c", some 2⟩], quote := "contribute to the development of low-cost" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273a», "c/2", some 4⟩, rules := [{ kind := .purpose, who := "Office", what := "coordinate and execute DOD space rapid capabilities efforts", refs := [⟨UsLaw.Usc.T10.«s2273a», "c", some 2⟩], quote := "coordinate and execute space rapid capabilities" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273a», "c/3", some 5⟩, rules := [{ kind := .purpose, who := "Office", what := "rapidly develop and field new classified space capabilities", refs := [⟨UsLaw.Usc.T10.«s2273a», "c", some 2⟩], quote := "rapidly develop and field new classified" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273a», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273a», "d/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary of the Air Force", what := "designate acquisition executive providing streamlined acquisition authorities", refs := [⟨UsLaw.Usc.T10.«s2273a», "d", some 6⟩], quote := "designate the acquisition executive of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273a», "d/2", some 8⟩, rules := [{ kind := .exemption, who := "Office", what := "exempt from Joint Capabilities Integration and Development System", refs := [⟨UsLaw.Usc.T10.«s2273a», "d", some 6⟩], quote := "System process shall not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273a», "e", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273a», "e/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273a», "e/1/A", some 11⟩, rules := [{ kind := .duty, who := "Secretary of the Air Force", what := "ensure separate dedicated unclassified and classified program elements", refs := [⟨UsLaw.Usc.T10.«s2273a», "e/1", some 10⟩], quote := "there are separate, dedicated unclassified and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273a», "e/1/B", some 12⟩, rules := [{ kind := .duty, who := "Secretary of the Air Force", what := "ensure Office executes responsibilities through such program elements", refs := [⟨UsLaw.Usc.T10.«s2273a», "e/1", some 10⟩], quote := "Office executes the responsibilities of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273a», "e/2", some 13⟩, rules := [{ kind := .duty, who := "Office", what := "manage program elements required by paragraph 1", refs := [⟨UsLaw.Usc.T10.«s2273a», "e/1", some 10⟩], quote := "Office shall manage the program elements" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2273a», "f", some 14⟩, rules := [{ kind := .duty, who := "Secretary of the Air Force", what := "establish Space Rapid Capabilities Board of Directors", quote := "establish for the Office a Board" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s2274 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2274»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "provide and obtain space situational awareness services and information", cond := ["determined consistent with national security interests"], exc := ["a/2 applies"], refs := [⟨UsLaw.Usc.T10.«s2274», "a/2", some 2⟩], quote := "may provide space situational awareness services" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "provide and obtain SSA services and info if necessary", cond := ["determined necessary to meet national security interests"], when := "beginning January 1, 2024", refs := [⟨UsLaw.Usc.T10.«s2274», "a/1", some 1⟩], quote := "Beginning January 1, 2024, the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "b", some 3⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "provide services and obtain data from specified eligible entities", refs := [⟨UsLaw.Usc.T10.«s2274», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2274», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s2274», "b/2", some 5⟩, ⟨UsLaw.Usc.T10.«s2274», "b/3", some 6⟩, ⟨UsLaw.Usc.T10.«s2274», "b/4", some 7⟩, ⟨UsLaw.Usc.T10.«s2274», "b/5", some 8⟩], quote := "provide services and information under subsection" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "b/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "c/1", some 10⟩, rules := [{ kind := .duty, who := "non-United States Government entity", what := "agree to pay amount charged under subsection d", refs := [⟨UsLaw.Usc.T10.«s2274», "c", some 9⟩, ⟨UsLaw.Usc.T10.«s2274», "d", some 13⟩], quote := "agrees to pay an amount that" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "c/2", some 11⟩, rules := [{ kind := .duty, who := "non-United States Government entity", what := "agree not to transfer data or info without approval", refs := [⟨UsLaw.Usc.T10.«s2274», "c", some 9⟩], quote := "agrees not to transfer any data" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "c/3", some 12⟩, rules := [{ kind := .duty, who := "non-United States Government entity", what := "agree to any other terms considered necessary", refs := [⟨UsLaw.Usc.T10.«s2274», "c", some 9⟩], quote := "agrees to any other terms and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "d", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "d/1", some 14⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "require reimbursement of DOD costs of providing services", exc := ["entity is State or political subdivision"], refs := [⟨UsLaw.Usc.T10.«s2274», "c", some 9⟩, ⟨UsLaw.Usc.T10.«s2274», "d/2", some 15⟩], quote := "require the non-United States Government" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "d/2", some 15⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "require State or political subdivision to pay any amount", refs := [⟨UsLaw.Usc.T10.«s2274», "d/1", some 14⟩], quote := "may not require the government of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "e", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "e/1", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "e/1/A", some 18⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "credit received funds to appropriation used in incurring obligation", refs := [⟨UsLaw.Usc.T10.«s2274», "e/1", some 17⟩], quote := "credited, at the election of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "e/1/B", some 19⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "credit received funds to currently available appropriate appropriation", refs := [⟨UsLaw.Usc.T10.«s2274», "e/1", some 17⟩], quote := "An appropriate appropriation, fund, or account" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "e/2", some 20⟩, rules := [{ kind := .effect, who := "funds credited under paragraph 1", what := "merged with and available for obligation with destination account", refs := [⟨UsLaw.Usc.T10.«s2274», "e/1", some 17⟩], quote := "merged with, and remain available for" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "f", some 21⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish procedures to carry out section", quote := "establish procedures by which the authority" },
+        { kind := .permission, who := "Secretary of Defense", what := "allow SSA services or information provided through contractor", quote := "allow space situational awareness services or" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "g", some 22⟩, rules := [{ kind := .effect, who := "United States and agents", what := "immune from suit arising from SSA services provision", quote := "immune from any suit in any" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2274», "h", some 23⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "notify congressional defense committees of entity declination or reluctance", when := "within 60 days of determination", quote := "provide notice to the congressional defense" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s2275a : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2275a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2275a», "a", some 0⟩, rules := [{ kind := .duty, who := "Chief of Staff of the Space Force", what := "establish requirements for defense and resilience of program satellites", when := "before major satellite program achieves Milestone A", quote := "establish requirements for the defense and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275a», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275a», "b/1", some 2⟩, rules := [{ kind := .definition, who := "major satellite acquisition program", what := "as defined in referenced section", refs := [⟨UsLaw.Usc.T10.«s2275a», "b", some 1⟩], quote := "major satellite acquisition program” has the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275a», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Milestone A approval", what := "as defined in referenced section", refs := [⟨UsLaw.Usc.T10.«s2275a», "b", some 1⟩], quote := "Milestone A approval” has the meaning" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2275b : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2275b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2275b», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275b», "a/1", some 1⟩, rules := [{ kind := .duty, who := "milestone decision authority", what := "submit certification to congressional defense committees if guidance appropriate", when := "before space MDAP achieves Milestone B approval", refs := [⟨UsLaw.Usc.T10.«s2275b», "a", some 0⟩], quote := "submit to the congressional defense committees" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275b», "a/2", some 2⟩, rules := [{ kind := .duty, who := "milestone decision authority", what := "initiate update to guidance if guidance determined inappropriate", when := "before space MDAP achieves Milestone B approval", refs := [⟨UsLaw.Usc.T10.«s2275b», "a", some 0⟩], quote := "initiate an update to such guidance" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275b», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275b», "b/1", some 4⟩, rules := [{ kind := .definition, who := "Milestone B approval", what := "as defined in referenced section", refs := [⟨UsLaw.Usc.T10.«s2275b», "b", some 3⟩], quote := "Milestone B approval” has the meaning" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275b», "b/2", some 5⟩, rules := [{ kind := .definition, who := "major defense acquisition program", what := "as defined in referenced section", refs := [⟨UsLaw.Usc.T10.«s2275b», "b", some 3⟩], quote := "major defense acquisition program” has the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275b», "b/3", some 6⟩, rules := [{ kind := .definition, who := "space major defense acquisition program", what := "MDAP for acquisition of satellite, ground or C2 system", refs := [⟨UsLaw.Usc.T10.«s2275b», "b", some 3⟩], quote := "space major defense acquisition program” means" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2275c : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2275c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2275c», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Assistant Secretary of the Air Force for Space Acquisitions and Integration", what := "authorize launch associated with Space Force satellite acquisition program", exc := ["ground systems ready and capabilities usable"], refs := [⟨UsLaw.Usc.T10.«s2275c», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2275c», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2275c», "b/1", some 4⟩], quote := "may not authorize a launch associated" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275c», "a/1", some 1⟩, rules := [{ kind := .other, who := "launch authorization", what := "ground systems and modifications completed and ready for operation", refs := [⟨UsLaw.Usc.T10.«s2275c», "a", some 0⟩], quote := "associated ground systems and modifications are" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275c», "a/2", some 2⟩, rules := [{ kind := .other, who := "launch authorization", what := "applicable satellite capabilities usable on completion of launch", refs := [⟨UsLaw.Usc.T10.«s2275c», "a", some 0⟩], quote := "applicable satellite capabilities may be used" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275c», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275c», "b/1", some 4⟩, rules := [{ kind := .power, who := "Secretary of the Air Force", what := "waive launch authorization requirements for national security reasons", refs := [⟨UsLaw.Usc.T10.«s2275c», "a", some 0⟩], quote := "waive the requirement under subsection (a)" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275c», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary of the Air Force", what := "notify congressional defense committees of waiver", when := "within 10 days after waiver", refs := [⟨UsLaw.Usc.T10.«s2275c», "b/1", some 4⟩], quote := "notify the congressional defense committees of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s2275d : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2275d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2275d», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "acquire and operate space systems primarily for space warfighting", exc := ["waived under subsection c"], refs := [⟨UsLaw.Usc.T10.«s2275d», "c/1", some 3⟩], quote := "acquire and operate space systems to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275d», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "use commercial space systems to augment space systems", cond := ["systems directed by armed forces warfighting member"], refs := [⟨UsLaw.Usc.T10.«s2275d», "a", some 0⟩], quote := "use one or more commercial space" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275d», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275d», "c/1", some 3⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "waive application of subsection a for national security interest", refs := [⟨UsLaw.Usc.T10.«s2275d», "a", some 0⟩], quote := "waive the application of subsection (a)" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275d», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "notify congressional defense committees of waiver", when := "within 10 days after waiver exercise", refs := [⟨UsLaw.Usc.T10.«s2275d», "c/1", some 3⟩, ⟨UsLaw.Usc.T10.«s2275d», "c/2/A", some 5⟩, ⟨UsLaw.Usc.T10.«s2275d», "c/2/B", some 6⟩, ⟨UsLaw.Usc.T10.«s2275d», "c/2/C", some 7⟩, ⟨UsLaw.Usc.T10.«s2275d», "c/2/D", some 8⟩], quote := "submit to the congressional defense committees" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275d», "c/2/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275d», "c/2/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275d», "c/2/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2275d», "c/2/D", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s2276 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2276»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "take actions to maximize infrastructure use and encourage investment", refs := [⟨UsLaw.Usc.T10.«s2276», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2276», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2276», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s2276», "a/4", some 4⟩, ⟨UsLaw.Usc.T10.«s2276», "a/5", some 5⟩], quote := "take such actions as the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "b/1", some 7⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "agree with covered entity to provide support and services", refs := [⟨UsLaw.Usc.T10.«s2276», "b", some 6⟩], quote := "enter into an agreement with a" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "b/2", some 8⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "include support and services in space range requirements", cond := ["all requirements in b/2/A and b/2/B met"], refs := [⟨UsLaw.Usc.T10.«s2276», "b", some 6⟩, ⟨UsLaw.Usc.T10.«s2276», "b/2/A", some 9⟩, ⟨UsLaw.Usc.T10.«s2276», "b/2/A/i", some 10⟩, ⟨UsLaw.Usc.T10.«s2276», "b/2/A/ii", some 11⟩, ⟨UsLaw.Usc.T10.«s2276», "b/2/A/iii", some 12⟩, ⟨UsLaw.Usc.T10.«s2276», "b/2/B", some 13⟩], quote := "include such support and services in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "b/2/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "b/2/A/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "b/2/A/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "b/2/A/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "b/2/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "c", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "c/1", some 15⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "agree to accept contributions of funds, services, equipment", refs := [⟨UsLaw.Usc.T10.«s2276», "c", some 14⟩], quote := "accept contributions of funds, services, and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "c/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "c/2/A", some 17⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "use contributions only for section objectives per agreement", refs := [⟨UsLaw.Usc.T10.«s2276», "c/2", some 16⟩], quote := "used only for the objectives specified" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "c/2/B", some 18⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "manage accepted contributions in accordance with DOD regulations", refs := [⟨UsLaw.Usc.T10.«s2276», "c/2", some 16⟩], quote := "managed by the Secretary in accordance" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "c/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "c/3/A", some 20⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure agreement addresses terms, ownership, disposition of contributions", refs := [⟨UsLaw.Usc.T10.«s2276», "c/3", some 19⟩], quote := "address the terms of use, ownership" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "c/3/B", some 21⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure agreement prohibits covered entity from recovering contribution costs", refs := [⟨UsLaw.Usc.T10.«s2276», "c/3", some 19⟩], quote := "will not recover the costs of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "d", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "d/1", some 23⟩, rules := [{ kind := .establishment, who := "Defense Cooperation Space Launch Account", what := "special account established in Treasury of United States", refs := [⟨UsLaw.Usc.T10.«s2276», "d", some 22⟩], quote := "established in the Treasury of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "d/2", some 24⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "credit funds received under subsection c to Account", refs := [⟨UsLaw.Usc.T10.«s2276», "c", some 14⟩, ⟨UsLaw.Usc.T10.«s2276», "d", some 22⟩], quote := "credited to the Defense Cooperation Space" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "d/3", some 25⟩, rules := [{ kind := .appropriation, who := "Defense Cooperation Space Launch Account", what := "funds authorized to be appropriated for subsection b costs", refs := [⟨UsLaw.Usc.T10.«s2276», "b", some 6⟩, ⟨UsLaw.Usc.T10.«s2276», "d", some 22⟩], quote := "authorized to be appropriated and shall" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "f", some 27⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe regulations to carry out section", quote := "prescribe regulations to carry out this" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "g", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "g/1", some 29⟩, rules := [{ kind := .definition, who := "covered entity", what := "non-Federal entity organized in US engaged in commercial space", refs := [⟨UsLaw.Usc.T10.«s2276», "g", some 28⟩, ⟨UsLaw.Usc.T10.«s2276», "g/1/A", some 30⟩, ⟨UsLaw.Usc.T10.«s2276», "g/1/B", some 31⟩], quote := "covered entity” means a non-Federal" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "g/1/A", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "g/1/B", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "g/2", some 32⟩, rules := [{ kind := .definition, who := "launch support facilities", what := "as defined in referenced section", refs := [⟨UsLaw.Usc.T10.«s2276», "g", some 28⟩], quote := "launch support facilities” has the meaning" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "g/3", some 33⟩, rules := [{ kind := .definition, who := "space recovery support facilities", what := "as defined in referenced section", refs := [⟨UsLaw.Usc.T10.«s2276», "g", some 28⟩], quote := "space recovery support facilities” has the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276», "g/4", some 34⟩, rules := [{ kind := .definition, who := "space transportation infrastructure", what := "as defined in referenced section", refs := [⟨UsLaw.Usc.T10.«s2276», "g", some 28⟩], quote := "space transportation infrastructure” has the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
+
+noncomputable def c_s2276a : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2276a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "support Federal and commercial space launch capacity", quote := "support Federal and commercial space launch" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "contract with commercial entity for space launch support", refs := [⟨UsLaw.Usc.T10.«s2276a», "b", some 1⟩], quote := "enter into a contract or other" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "require commercial entity to reimburse DOD for direct costs", refs := [⟨UsLaw.Usc.T10.«s2276a», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s2276a», "b/2", some 3⟩], quote := "requires the commercial entity to reimburse" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "b/2/B", some 5⟩, rules := [{ kind := .permission, who := "Secretary of a military department", what := "require commercial entity to reimburse DOD for indirect costs", refs := [⟨UsLaw.Usc.T10.«s2276a», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s2276a», "b/2", some 3⟩], quote := "requires the commercial entity to reimburse the Department of Defense for such indirect" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "b/3", some 6⟩, rules := [{ kind := .effect, who := "reimbursed funds", what := "credited to appropriations account from which cost derived", refs := [⟨UsLaw.Usc.T10.«s2276a», "b/2", some 3⟩], quote := "credited to the appropriations account from" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "b/4", some 7⟩, rules := [{ kind := .duty, who := "Secretary of each military department", what := "prescribe regulations to carry out subsection b", refs := [⟨UsLaw.Usc.T10.«s2276a», "b", some 1⟩], quote := "prescribe regulations to carry out this" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "c", some 8⟩, rules := [{ kind := .duty, who := "Secretary of the Air Force", what := "coordinate with commercial entity to mitigate launch noise", refs := [⟨UsLaw.Usc.T10.«s2276a», "c/1", some 9⟩, ⟨UsLaw.Usc.T10.«s2276a», "c/2", some 10⟩], quote := "coordinate with the entity to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "c/1", some 9⟩, rules := [{ kind := .duty, who := "Secretary of the Air Force", what := "study noise caused by launches at Space Force sites", refs := [⟨UsLaw.Usc.T10.«s2276a», "c", some 8⟩], quote := "study the noise caused by launches" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "c/2", some 10⟩, rules := [{ kind := .duty, who := "Secretary of the Air Force", what := "identify technologies and procedures to mitigate launch noise", refs := [⟨UsLaw.Usc.T10.«s2276a», "c", some 8⟩], quote := "identify potential technologies and procedures" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "d", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "d/1", some 12⟩, rules := [{ kind := .definition, who := "space launch", what := "includes all activities supporting launch preparation, launch, reentry, recovery", refs := [⟨UsLaw.Usc.T10.«s2276a», "d", some 11⟩], quote := "space launch” includes all activities" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "d/2", some 13⟩, rules := [{ kind := .definition, who := "commercial entity", what := "non-Federal entity organized under laws of US", refs := [⟨UsLaw.Usc.T10.«s2276a», "d", some 11⟩], quote := "commercial entity” or “commercial” means" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "e", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "e/1", some 15⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "limit reimbursable indirect costs to 30 percent direct costs", when := "FY 2024 through FY 2026", amt := "max $5,000,000", refs := [⟨UsLaw.Usc.T10.«s2276a», "e", some 14⟩, ⟨UsLaw.Usc.T10.«s2276a», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T10.«s2276a», "b/2/B", some 5⟩], quote := "limit the amount of the indirect" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "e/2", some 16⟩, rules := [{ kind := .duty, who := "Secretary of a military department", what := "provide briefing to congressional defense committees", when := "within 90 days after FY end", refs := [⟨UsLaw.Usc.T10.«s2276a», "e", some 14⟩, ⟨UsLaw.Usc.T10.«s2276a», "e/2/A", some 17⟩, ⟨UsLaw.Usc.T10.«s2276a», "e/2/B", some 18⟩, ⟨UsLaw.Usc.T10.«s2276a», "e/2/C", some 19⟩], quote := "provide for each of the congressional" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "e/2/A", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "e/2/B", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2276a», "e/2/C", some 19⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s2277 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2277»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2277», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Air Force", what := "submit National Security Space Launch pricing terms to defense committees", when := "within 30 days after contract award", quote := "submit to the congressional defense committees" },
+        { kind := .duty, who := "Secretary of the Air Force", what := "submit pricing terms to congressional intelligence committees", cond := ["contract includes National Reconnaissance Office assets"], when := "within 30 days after contract award", quote := "submit the pricing terms to the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2277», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2277», "b/1", some 2⟩, rules := [{ kind := .duty, who := "congressional defense and intelligence committees", what := "treat pricing terms as competitively sensitive trade secret data", refs := [⟨UsLaw.Usc.T10.«s2277», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2277», "b", some 1⟩], quote := "treat a description of pricing terms" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2277», "b/2", some 3⟩, rules := [{ kind := .duty, who := "congressional defense and intelligence committees", what := "use pricing terms description solely for committee purposes", refs := [⟨UsLaw.Usc.T10.«s2277», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2277», "b", some 1⟩], quote := "use the description solely for committee" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2277», "c", some 4⟩, rules := [{ kind := .effect, who := "disclosure under subsection a", what := "construed as disclosure authorized by law", refs := [⟨UsLaw.Usc.T10.«s2277», "a", some 0⟩], quote := "disclosure of contract pricing terms under" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2278 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2278»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Commander of the United States Space Command", what := "notify appropriate congressional committees of foreign interference attempt", exc := ["repetitive attempts under paragraph 2"], when := "within 48 hours after belief determination", refs := [⟨UsLaw.Usc.T10.«s2278», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2278», "a/2", some 4⟩], quote := "not later than 48 hours" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Commander of the United States Space Command", what := "provide detailed notification of attempt to appropriate congressional committees", exc := ["repetitive attempts under paragraph 2"], when := "within 10 days after belief determination", refs := [⟨UsLaw.Usc.T10.«s2278», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2278», "a/2", some 4⟩, ⟨UsLaw.Usc.T10.«s2278», "b", some 7⟩], quote := "not later than 10 days" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "a/2/A", some 5⟩, rules := [{ kind := .duty, who := "Commander of the United States Space Command", what := "provide notice and notification of first attempt under paragraph 1", refs := [⟨UsLaw.Usc.T10.«s2278», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2278», "a/2", some 4⟩], quote := "first attempt by such foreign actor" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "a/2/B", some 6⟩, rules := [{ kind := .duty, who := "Commander of the United States Space Command", what := "provide monthly consolidated notice and notification of repetitive attempts", when := "by 10th day of each month", refs := [⟨UsLaw.Usc.T10.«s2278», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2278», "a/2", some 4⟩], quote := "provide to the appropriate congressional committees a consolidated monthly" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "b", some 7⟩, rules := [{ kind := .procedure, who := "Commander of the United States Space Command", what := "notification contents describing foreign interference attempt", refs := [⟨UsLaw.Usc.T10.«s2278», "b/1", some 8⟩, ⟨UsLaw.Usc.T10.«s2278», "b/2", some 9⟩, ⟨UsLaw.Usc.T10.«s2278», "b/3", some 10⟩], quote := "notification described in this subsection is" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "b/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "c/1", some 12⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "congressional defense committees, and intelligence committees if capability intelligence-related", refs := [⟨UsLaw.Usc.T10.«s2278», "c", some 11⟩, ⟨UsLaw.Usc.T10.«s2278», "c/1/A", some 13⟩, ⟨UsLaw.Usc.T10.«s2278», "c/1/B", some 14⟩], quote := "appropriate congressional committees” means the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "c/1/A", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "c/1/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2278», "c/2", some 15⟩, rules := [{ kind := .definition, who := "United States critical national security space capability", what := "capability on critical asset list established by Space Command", refs := [⟨UsLaw.Usc.T10.«s2278», "c", some 11⟩], quote := "United States critical national security space capability” means" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s2131 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2131»,
+noncomputable def c_s2279 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2279»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2131», "", none⟩, rules := [{ kind := .other, who := "Congress", what := "cross-references chapter 1606 for Montgomery GI Bill", quote := "are set forth in chapter 1606" }] }],
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "not contract for satellite services with foreign entity", cond := ["covered foreign country ownership enables affecting operations"], exc := ["subsection (c) applies"], refs := [⟨UsLaw.Usc.T10.«s2279», "c", some 12⟩, ⟨UsLaw.Usc.T10.«s2279», "f/1", some 22⟩], quote := "may not enter into a contract" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "not contract for satellite services with foreign entity", cond := ["foreign entity plans services from covered foreign country"], exc := ["subsection (c) applies"], refs := [⟨UsLaw.Usc.T10.«s2279», "c", some 12⟩, ⟨UsLaw.Usc.T10.«s2279», "f/1", some 22⟩], quote := "may not enter into a contract" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "not contract for satellite services with foreign entity", cond := ["contract would create unacceptable cybersecurity risk"], exc := ["subsection (c) applies"], refs := [⟨UsLaw.Usc.T10.«s2279», "c", some 12⟩, ⟨UsLaw.Usc.T10.«s2279», "f/2", some 25⟩], quote := "may not enter into a contract" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "b/1/A", some 6⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "not contract for satellite services with any entity", cond := ["satellites designed or manufactured in covered foreign country"], exc := ["b/2 applies", "subsection (c) applies"], refs := [⟨UsLaw.Usc.T10.«s2279», "b/2", some 8⟩, ⟨UsLaw.Usc.T10.«s2279», "c", some 12⟩, ⟨UsLaw.Usc.T10.«s2279», "f/1", some 22⟩], quote := "may not enter into a contract" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "b/1/B", some 7⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "not contract for satellite services with any entity", cond := ["satellites launched using covered foreign launch vehicle"], exc := ["launch location in US", "b/2 applies", "c applies"], refs := [⟨UsLaw.Usc.T10.«s2279», "b/2", some 8⟩, ⟨UsLaw.Usc.T10.«s2279», "c", some 12⟩, ⟨UsLaw.Usc.T10.«s2279», "f/1", some 22⟩], quote := "may not enter into a contract" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "b/2/A", some 9⟩, rules := [{ kind := .exemption, who := "Secretary of Defense", what := "limitation in paragraph (1) does not apply", cond := ["launch occurs prior to December 31, 2022"], refs := [⟨UsLaw.Usc.T10.«s2279», "b/1", some 5⟩], quote := "shall not apply with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "b/2/B", some 10⟩, rules := [{ kind := .exemption, who := "Secretary of Defense", what := "limitation in paragraph (1) does not apply", cond := ["launch agreement fully paid or bound within 180 days"], refs := [⟨UsLaw.Usc.T10.«s2279», "b/1", some 5⟩], quote := "shall not apply with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "b/3", some 11⟩, rules := [{ kind := .definition, who := "launch vehicle", what := "fully integrated space launch vehicle", scope := "subsection (b)", quote := "means a fully integrated space launch" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "c", some 12⟩, rules := [{ kind := .exemption, who := "Secretary of Defense", what := "prohibitions in subsections (a) and (b) do not apply", cond := ["national security determination made", "assessment submitted 7 days prior"], refs := [⟨UsLaw.Usc.T10.«s2279», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2279», "b", some 4⟩, ⟨UsLaw.Usc.T10.«s2279», "c/1", some 13⟩, ⟨UsLaw.Usc.T10.«s2279», "c/2", some 14⟩], quote := "shall not apply to a contract" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "c/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "c/2", some 14⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "submit national security assessment to congressional defense committees", when := "not later than 7 days before entering contract", refs := [⟨UsLaw.Usc.T10.«s2279», "c/2/A", some 15⟩, ⟨UsLaw.Usc.T10.«s2279», "c/2/B", some 16⟩, ⟨UsLaw.Usc.T10.«s2279», "c/2/C", some 17⟩, ⟨UsLaw.Usc.T10.«s2279», "c/2/D", some 18⟩], quote := "submits to the congressional defense committees" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "c/2/A", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "c/2/B", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "c/2/C", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "c/2/D", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "d", some 19⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "delegate subsection (c) notice and exception authority", exc := ["delegated to other than specified officials", "further delegated"], refs := [⟨UsLaw.Usc.T10.«s2279», "c", some 12⟩], quote := "may only delegate the authority under" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "e", some 20⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "submit subsection (c) assessment unclassified with optional classified annex", refs := [⟨UsLaw.Usc.T10.«s2279», "c", some 12⟩], quote := "shall be submitted in unclassified form" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "f", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "f/1", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "f/1/A", some 23⟩, rules := [{ kind := .definition, who := "covered foreign country", what := "country described in section 1261(c)(2) of NDAA FY2013", quote := "means any of the following" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "f/1/B", some 24⟩, rules := [{ kind := .definition, who := "covered foreign country", what := "Russian Federation", quote := "The Russian Federation." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279», "f/2", some 25⟩, rules := [{ kind := .definition, who := "cybersecurity risk", what := "threats and vulnerabilities of information systems and related consequences", quote := "means threats to and vulnerabilities of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s2279b : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2279b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "a", some 0⟩, rules := [{ kind := .establishment, who := "Council on Oversight of the DoD Positioning, Navigation, and Timing Enterprise", what := "established within Department of Defense", quote := "There is within the Department of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "b", some 1⟩, rules := [{ kind := .other, who := "Council", what := "members are designated defense officials and military department secretaries", refs := [⟨UsLaw.Usc.T10.«s2279b», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s2279b», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s2279b», "b/3", some 4⟩, ⟨UsLaw.Usc.T10.«s2279b», "b/4", some 5⟩, ⟨UsLaw.Usc.T10.«s2279b», "b/5", some 6⟩, ⟨UsLaw.Usc.T10.«s2279b», "b/6", some 7⟩, ⟨UsLaw.Usc.T10.«s2279b», "b/7", some 8⟩, ⟨UsLaw.Usc.T10.«s2279b», "b/8", some 9⟩, ⟨UsLaw.Usc.T10.«s2279b», "b/9", some 10⟩, ⟨UsLaw.Usc.T10.«s2279b», "b/10", some 11⟩, ⟨UsLaw.Usc.T10.«s2279b», "b/11", some 12⟩, ⟨UsLaw.Usc.T10.«s2279b», "b/12", some 13⟩], quote := "members of the Council shall be" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "c", some 14⟩, rules := [{ kind := .other, who := "Council", what := "co-chaired by designated Under Secretaries and Vice Chairman JCS", refs := [⟨UsLaw.Usc.T10.«s2279b», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s2279b», "b/3", some 4⟩, ⟨UsLaw.Usc.T10.«s2279b», "b/4", some 5⟩], quote := "Council shall be co-chaired by" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "d", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "d/1", some 16⟩, rules := [{ kind := .duty, who := "Council", what := "oversee Department of Defense positioning, navigation, and timing enterprise", quote := "responsible for oversight of the Department" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "d/2", some 17⟩, rules := [{ kind := .duty, who := "Council", what := "carry out specified positioning, navigation, and timing oversight responsibilities", refs := [⟨UsLaw.Usc.T10.«s2279b», "d/2/A", some 18⟩, ⟨UsLaw.Usc.T10.«s2279b», "d/2/B", some 19⟩, ⟨UsLaw.Usc.T10.«s2279b», "d/2/C", some 20⟩, ⟨UsLaw.Usc.T10.«s2279b», "d/2/D", some 21⟩, ⟨UsLaw.Usc.T10.«s2279b», "d/2/E", some 22⟩, ⟨UsLaw.Usc.T10.«s2279b», "d/2/F", some 23⟩], quote := "shall be responsible for the following" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "d/2/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "d/2/B", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "d/2/C", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "d/2/D", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "d/2/E", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "d/2/F", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "e", some 24⟩, rules := [{ kind := .duty, who := "Council", what := "submit annual report on activities to congressional defense committees", when := "at time President budget is submitted to Congress", refs := [⟨UsLaw.Usc.T10.«s2279b», "e/1", some 25⟩, ⟨UsLaw.Usc.T10.«s2279b», "e/2", some 26⟩, ⟨UsLaw.Usc.T10.«s2279b», "e/3", some 27⟩, ⟨UsLaw.Usc.T10.«s2279b», "e/4", some 28⟩], quote := "shall submit to the congressional defense" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "e/1", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "e/2", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "e/3", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "e/4", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "f", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "f/1", some 30⟩, rules := [{ kind := .duty, who := "Commander of the United States Space Command", what := "submit budget capability assessment to Chairman JCS", when := "not later than 30 days after budget submission", refs := [⟨UsLaw.Usc.T10.«s2279b», "f/1/A", some 31⟩, ⟨UsLaw.Usc.T10.«s2279b», "f/1/B", some 32⟩], quote := "shall submit to the Chairman of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "f/1/A", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "f/1/B", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "f/2", some 33⟩, rules := [{ kind := .duty, who := "Chairman of the Joint Chiefs of Staff", what := "submit Commander assessment and comments to congressional defense committees", when := "not later than 30 days after receipt", refs := [⟨UsLaw.Usc.T10.«s2279b», "f/1", some 30⟩, ⟨UsLaw.Usc.T10.«s2279b», "f/2/A", some 34⟩, ⟨UsLaw.Usc.T10.«s2279b», "f/2/B", some 35⟩], quote := "shall submit to the congressional defense" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "f/2/A", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "f/2/B", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "f/3", some 36⟩, rules := [{ kind := .duty, who := "Council", what := "notify congressional defense committees of insufficient funds in bill", cond := ["adopted bill provides insufficient enterprise funds"], quote := "shall notify the congressional defense committees" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "g", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "g/1", some 38⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit written notification of enterprise anomaly to congressional defense committees", when := "not later than 14 days after learning", refs := [⟨UsLaw.Usc.T10.«s2279b», "g/2", some 39⟩], quote := "shall submit to the congressional defense" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "g/2", some 39⟩, rules := [{ kind := .definition, who := "anomaly", what := "unplanned, irregular, or abnormal event", scope := "subsection (g)", quote := "means any unplanned, irregular, or abnormal" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279b», "h", some 40⟩, rules := [{ kind := .effect, who := "Council", what := "terminates 10 years after enactment of NDAA FY2022", quote := "Council shall terminate on the date" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
+
+noncomputable def c_s2279d : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2279d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/1/A", some 2⟩, rules := [{ kind := .prohibition, who := "President", what := "not authorize construction of foreign GNSS ground monitoring station in US", exc := ["Secretary of Defense and DNI jointly certify lack of intelligence capability"], refs := [⟨UsLaw.Usc.T10.«s2279d», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/2", some 4⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/5", some 19⟩, ⟨UsLaw.Usc.T10.«s2279d», "b", some 22⟩, ⟨UsLaw.Usc.T10.«s2279d», "c", some 23⟩], quote := "may not authorize or permit the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/1/B", some 3⟩, rules := [{ kind := .procedure, who := "Secretary of Defense and Director of National Intelligence", what := "submit certification in unclassified form with optional classified annex", refs := [⟨UsLaw.Usc.T10.«s2279d», "a/1/A", some 2⟩], quote := "shall be submitted in unclassified form" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/2", some 4⟩, rules := [{ kind := .power, who := "Secretary of Defense and Director of National Intelligence", what := "jointly waive certification requirement for ground monitoring station", cond := ["in vital national security interests", "specified requirements ensured"], refs := [⟨UsLaw.Usc.T10.«s2279d», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/2/A", some 5⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/2/B/i", some 7⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/2/B/ii", some 8⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/2/B/iii", some 9⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/2/B/iv", some 10⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/2/B/v", some 11⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/2/B/vi", some 12⟩], quote := "may jointly waive the certification requirement" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/2/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/2/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/2/B/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/2/B/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/2/B/iii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/2/B/iv", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/2/B/v", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/2/B/vi", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/3", some 13⟩, rules := [{ kind := .duty, who := "Secretary of Defense and Director of National Intelligence", what := "jointly submit waiver report to appropriate congressional committees", refs := [⟨UsLaw.Usc.T10.«s2279d», "a/2", some 4⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/3/A", some 14⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/3/B", some 15⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/3/C", some 16⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/3/D", some 17⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/5", some 19⟩], quote := "shall jointly submit to the appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/3/A", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/3/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/3/C", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/3/D", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/4", some 18⟩, rules := [{ kind := .duty, who := "Secretary of Defense and Director of National Intelligence", what := "provide notice and report to appropriate congressional committees", when := "not later than 30 days before waiver", refs := [⟨UsLaw.Usc.T10.«s2279d», "a/2", some 4⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/3", some 13⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/5", some 19⟩], quote := "shall jointly provide to the appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/5", some 19⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "specified Senate and House committees", scope := "subsection (a)", refs := [⟨UsLaw.Usc.T10.«s2279d», "a/5/A", some 20⟩, ⟨UsLaw.Usc.T10.«s2279d», "a/5/B", some 21⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/5/A", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "a/5/B", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "b", some 22⟩, rules := [{ kind := .exemption, who := "foreign governments that are allies of the United States", what := "limitation in subsection (a) does not apply", refs := [⟨UsLaw.Usc.T10.«s2279d», "a", some 0⟩], quote := "shall not apply to foreign governments" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2279d», "c", some 23⟩, rules := [{ kind := .effect, who := "limitation in subsection (a)", what := "terminates on December 31, 2023", refs := [⟨UsLaw.Usc.T10.«s2279d», "a", some 0⟩], quote := "limitation in subsection (a) shall terminate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s2281 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2281»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "sustain military GPS capabilities and basic GPS services", refs := [⟨UsLaw.Usc.T10.«s2281», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2281», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2281», "d/1", some 11⟩], quote := "shall provide for the sustainment of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "develop measures preventing hostile GPS use without continuous selective availability", quote := "develop appropriate measures for preventing hostile" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure US armed forces capability to use GPS despite hostile attempts", quote := "ensure that United States armed forces" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "sustain and operate GPS Standard Positioning Service free of user fees", refs := [⟨UsLaw.Usc.T10.«s2281», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s2281», "b/2", some 5⟩, ⟨UsLaw.Usc.T10.«s2281», "b/3", some 6⟩, ⟨UsLaw.Usc.T10.«s2281», "b/4", some 7⟩, ⟨UsLaw.Usc.T10.«s2281», "b/5", some 8⟩, ⟨UsLaw.Usc.T10.«s2281», "d/2", some 15⟩], quote := "shall provide for the sustainment and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "sustain and operate Standard Positioning Service meeting Federal Radionavigation Plan", refs := [⟨UsLaw.Usc.T10.«s2281», "c", some 9⟩, ⟨UsLaw.Usc.T10.«s2281», "d/2", some 15⟩], quote := "shall provide for the sustainment and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "coordinate with Secretary of Transportation on GPS augmentations for transportation", quote := "shall coordinate with the Secretary of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "b/3", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "coordinate with Secretary of Commerce, USTR, and others for civil uses", quote := "shall coordinate with the Secretary of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "b/4", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "develop measures preventing local hostile GPS use without hindering civil use", quote := "shall develop measures for preventing hostile" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "b/5", some 8⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "not agree to outside agency restriction adversely affecting GPS military potential", quote := "may not agree to any restriction" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "c", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Defense and Secretary of Transportation", what := "jointly prepare, update biennially, and publish Federal Radionavigation Plan", quote := "shall jointly prepare the Federal Radionavigation" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "d/1", some 11⟩, rules := [{ kind := .definition, who := "basic GPS services", what := "specified components of GPS operated and maintained by DoD", refs := [⟨UsLaw.Usc.T10.«s2281», "d/1/A", some 12⟩, ⟨UsLaw.Usc.T10.«s2281», "d/1/B", some 13⟩, ⟨UsLaw.Usc.T10.«s2281», "d/1/C", some 14⟩], quote := "means the following components of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "d/1/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "d/1/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "d/1/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2281», "d/2", some 15⟩, rules := [{ kind := .definition, who := "GPS Standard Positioning Service", what := "civil and commercial service defined in 1996 Federal Radionavigation Plan", quote := "means the civil and commercial service" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s2284 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2284»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "carry out Explosive Ordnance Disposal Defense Program", quote := "shall carry out a program to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "assign Program direction, coordination, and integration to Assistant Secretary", refs := [⟨UsLaw.Usc.T10.«s2284», "b/2", some 5⟩], quote := "assign the responsibility for the direction" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "designate Secretary of Navy or designee as executive agent for training/technology", quote := "designate the Secretary of the Navy" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Assistant Secretary of Defense for Special Operations and Low Intensity Conflict", what := "serve as key Program official responsible for policy, plans, and direction", quote := "shall serve as the key individual" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "b/3", some 6⟩, rules := [{ kind := .duty, who := "Assistant Secretary of Defense for Special Operations and Low Intensity Conflict", what := "coordinate with specified defense officials on explosive ordnance disposal matters", refs := [⟨UsLaw.Usc.T10.«s2284», "b/3/A", some 7⟩, ⟨UsLaw.Usc.T10.«s2284», "b/3/B", some 8⟩, ⟨UsLaw.Usc.T10.«s2284», "b/3/C", some 9⟩, ⟨UsLaw.Usc.T10.«s2284», "b/3/D", some 10⟩, ⟨UsLaw.Usc.T10.«s2284», "b/3/E", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "b/3/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "b/3/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "b/3/C", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "b/3/D", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "b/3/E", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "b/4", some 12⟩, rules := [{ kind := .duty, who := "Secretary of each military department", what := "assess explosive ordnance disposal needs and carry out research and procurement", quote := "shall assess the needs of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "b/5", some 13⟩, rules := [{ kind := .duty, who := "Secretary of the Army", what := "designate EOD-qualified general officer as Program co-chair", quote := "shall designate an Army explosive ordnance" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "c", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "c/1", some 15⟩, rules := [{ kind := .definition, who := "explosive ordnance", what := "meaning given such term in [ref]", quote := "has the meaning given such term" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2284», "c/2", some 16⟩, rules := [{ kind := .definition, who := "explosive ordnance disposal", what := "detection, identification, rendering safe, and final disposal of explosive ordnance", refs := [⟨UsLaw.Usc.T10.«s2284», "c/1", some 15⟩], quote := "means the detection, identification, on-site" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s2285 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2285»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2285», "a", some 0⟩, rules := [{ kind := .effect, who := "Climate Resilience Infrastructure Initiative of the Department of Defense", what := "designation of programs, practices, and activities carried out under this section", quote := "shall be known collectively as the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2285», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure development of requirements for backup utilities, communications, and transportation", quote := "Secretary of Defense shall ensure that" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2285», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "develop sustainment and modernization requirements for Department facilities for climate resilience", quote := "Secretary shall develop sustainment and modernization" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2285», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "develop framework directing installation commanders to engage on climate resilience planning", quote := "Secretary shall develop, within existing frameworks" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2285», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2285», "e/1", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "develop and implement practices to sustain military testing and training range lands", quote := "Secretary shall develop and implement practices" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2285», "e/2", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "develop training and education program on sustainment of range lands", refs := [⟨UsLaw.Usc.T10.«s2285», "e/1", some 5⟩], quote := "Secretary shall develop a program of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2285», "e/3", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "use existing programs to provide for investments in testing and training lands", quote := "Secretary shall use existing programs of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2285», "f", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "increase use of low emission, emission-free, and net-zero-emission technologies", cond := ["use is cost effective over investment life-cycle"], quote := "Secretary shall take appropriate actions to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s229 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s229»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s229», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit consolidated combating terrorism budget justification display with annual documentation", quote := "submit to Congress, as a part" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s229», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s229», "b/1", some 2⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "include requested amount by appropriation and functional area with narrative", refs := [⟨UsLaw.Usc.T10.«s229», "a", some 0⟩], quote := "amount requested, by appropriation and functional" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s229», "b/2", some 3⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "include summary of estimated and requested expenditures through current FYDP", refs := [⟨UsLaw.Usc.T10.«s229», "a", some 0⟩], quote := "summary, to the program element and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s229», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s229», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "identify and explain inconsistencies with OMB counterterrorism report information", when := "in annual budget display", refs := [⟨UsLaw.Usc.T10.«s229», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s229», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s229», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "identify and explain inconsistencies between program execution and congressional specification", when := "in annual budget display", refs := [⟨UsLaw.Usc.T10.«s229», "a", some 0⟩], quote := "any inconsistencies between (A) the execution," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s229», "d", some 7⟩, rules := [{ kind := .definition, who := "Department of Defense combating terrorism program", what := "DoD programs, projects, and activities related to combating terrorism", quote := "means the programs, projects, and activities" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s229», "e", some 8⟩, rules := [{ kind := .effect, who := "requirement to submit budget justification display", what := "terminates on December 31, 2020", when := "December 31, 2020", quote := "shall terminate on December 31, 2020." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s231 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s231»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s231», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "include annual naval vessel construction plan with defense budget materials", refs := [⟨UsLaw.Usc.T10.«s231», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T10.«s231», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T10.«s231», "b", some 6⟩], quote := "shall include with the defense budget materials" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "include certification of funding sufficiency and service chiefs' views", refs := [⟨UsLaw.Usc.T10.«s231», "a/1", some 1⟩], quote := "certification by the Secretary that both the budget" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "a/3", some 5⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "include unaltered assessment of naval vessel plan by service chiefs", refs := [⟨UsLaw.Usc.T10.«s231», "a/1", some 1⟩], quote := "unaltered assessment of the Chief of Naval" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "design annual naval vessel construction plan to support national security strategy", refs := [⟨UsLaw.Usc.T10.«s231», "a/1", some 1⟩], quote := "shall be designed so that the naval vessel" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/2/A", some 9⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "include detailed 30-year combatant and support vessel construction program in plan", refs := [⟨UsLaw.Usc.T10.«s231», "b/1", some 7⟩], quote := "detailed program for the construction of combatant" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/2/B", some 10⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "include detailed 30-year auxiliary vessel construction program in plan", refs := [⟨UsLaw.Usc.T10.«s231», "b/1", some 7⟩], quote := "detailed program for the construction of auxiliary" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/2/C", some 11⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "include description of force structure and capabilities meeting strategy requirements", refs := [⟨UsLaw.Usc.T10.«s231», "b/1", some 7⟩], quote := "description of the necessary naval vessel force" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/2/D", some 12⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "include estimated annual funding levels and procurement strategies in plan", refs := [⟨UsLaw.Usc.T10.«s231», "b/1", some 7⟩], quote := "estimated levels of annual funding by ship" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/2/E", some 13⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "include estimated total construction cost for each vessel in plan", refs := [⟨UsLaw.Usc.T10.«s231», "b/2/D", some 12⟩], quote := "estimated total cost of construction for each" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/2/F", some 14⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "include estimated operations and sustainment costs for delivered vessels in plan", refs := [⟨UsLaw.Usc.T10.«s231», "b/1", some 7⟩], quote := "estimated operations and sustainment costs required to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/2/G", some 15⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "include expected service life by class and changes rationale in plan", refs := [⟨UsLaw.Usc.T10.«s231», "b/1", some 7⟩], quote := "expected service life of each vessel in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/2/H", some 16⟩, rules := [{ kind := .duty, who := "Senior Technical Authority", what := "certify expected service life and changes rationale in plan", refs := [⟨UsLaw.Usc.T10.«s231», "b/1", some 7⟩], quote := "certification by the appropriate Senior Technical Authority" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/2/I", some 17⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "include disposition and capability gaps for inactivating battle force ships", refs := [⟨UsLaw.Usc.T10.«s231», "b/1", some 7⟩], quote := "description of the planned disposition of each" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/2/J", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/2/J/i", some 19⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "include industrial base effects of final ship class procurement", refs := [⟨UsLaw.Usc.T10.«s231», "b/2/J/i/I", some 20⟩, ⟨UsLaw.Usc.T10.«s231», "b/2/J/i/II", some 21⟩], quote := "description of the expected specific effects on" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/2/J/i/I", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/2/J/i/II", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/2/J/ii", some 22⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "include detailed schedule for replacement production program", cond := ["replacement production program is proposed"], quote := "detailed schedule for the replacement production program" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "b/3", some 23⟩, rules := [{ kind := .duty, who := "Secretary of the Navy", what := "consider biennial report on shipbuilder training and industrial base", refs := [⟨UsLaw.Usc.T10.«s231», "a/1", some 1⟩], quote := "shall take into consideration the most recent" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "c", some 24⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include strategic and operational risk assessment with defense budget materials", cond := ["annual plan does not meet force structure requirements"], refs := [⟨UsLaw.Usc.T10.«s231», "b", some 6⟩, ⟨UsLaw.Usc.T10.«s231», "b/2/B", some 10⟩], quote := "Secretary shall include with the defense budget" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "d", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "d/1", some 26⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include naval vessel maintenance and modernization plan with defense budget materials", refs := [⟨UsLaw.Usc.T10.«s231», "d/1/A", some 27⟩, ⟨UsLaw.Usc.T10.«s231», "d/1/B", some 28⟩], quote := "Secretary of Defense shall include with the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "d/1/A", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "d/1/B", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "d/2", some 29⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include certification of funding sufficiency for naval vessel maintenance and modernization", refs := [⟨UsLaw.Usc.T10.«s231», "d/1", some 26⟩], quote := "certification by the Secretary that both the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "e", some 30⟩, rules := [{ kind := .duty, who := "Director of the Congressional Budget Office", what := "submit report assessing annual funding sufficiency to congressional defense committees", when := "within 60 days after receiving plan", refs := [⟨UsLaw.Usc.T10.«s231», "a/1", some 1⟩], quote := "Director of the Congressional Budget Office shall" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "f", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "f/1", some 32⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "obligate over 25 percent of designated funds | until: plans and certifications are submitted", cond := ["plan and certification not included with budget materials"], refs := [⟨UsLaw.Usc.T10.«s231», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s231», "d", some 25⟩, ⟨UsLaw.Usc.T10.«s231», "f/2", some 33⟩], quote := "may not use more than 25 percent" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "f/2", some 33⟩, rules := [{ kind := .definition, who := "funds described in this paragraph", what := "operation and maintenance Defense-wide funds for emergencies and extraordinary expenses", refs := [⟨UsLaw.Usc.T10.«s231», "f/1", some 32⟩], quote := "funds made available to the Secretary of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "g", some 34⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "brief congressional defense committees on proposed battle force ship reductions", cond := ["plan proposes battle force ship reduction"], when := "not later than 15 days after plan submission", refs := [⟨UsLaw.Usc.T10.«s231», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s231», "g/1", some 35⟩, ⟨UsLaw.Usc.T10.«s231», "g/2", some 40⟩, ⟨UsLaw.Usc.T10.«s231», "g/3", some 41⟩], quote := "Secretary of Defense shall provide to the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "g/1", some 35⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "identify specific ship not requested and prior allocated funds in briefing", refs := [⟨UsLaw.Usc.T10.«s231», "g", some 34⟩, ⟨UsLaw.Usc.T10.«s231», "g/1/A", some 36⟩, ⟨UsLaw.Usc.T10.«s231», "g/1/B", some 37⟩, ⟨UsLaw.Usc.T10.«s231», "g/1/C", some 38⟩, ⟨UsLaw.Usc.T10.«s231», "g/1/D", some 39⟩], quote := "identification of each specific ship for which funds" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "g/1/A", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "g/1/B", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "g/1/C", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "g/1/D", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "g/2", some 40⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include projected shipyard workload change in reduction briefing", cond := ["shipyard identified in relation to ship"], refs := [⟨UsLaw.Usc.T10.«s231», "g", some 34⟩, ⟨UsLaw.Usc.T10.«s231», "g/1", some 35⟩], quote := "projected change in workload at the shipyard" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "g/3", some 41⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include projected change in value of subcontracted components or materials", refs := [⟨UsLaw.Usc.T10.«s231», "g", some 34⟩], quote := "projected change in the estimated value of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "h", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "h/1", some 43⟩, rules := [{ kind := .definition, who := "budget", what := "budget for fiscal year submitted to Congress by President", quote := "term “budget”, with respect to a fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "h/2", some 44⟩, rules := [{ kind := .definition, who := "defense budget materials", what := "materials submitted to Congress supporting budget for fiscal year", quote := "term “defense budget materials”, with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "h/3", some 45⟩, rules := [{ kind := .definition, who := "national defense strategy", what := "review of defense programs and policies carried out every four years", quote := "term “national defense strategy” means the review" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "h/4", some 46⟩, rules := [{ kind := .definition, who := "combatant and support vessel", what := "commissioned ship built or armed for combat or support", quote := "term “combatant and support vessel” means any" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "h/5", some 47⟩, rules := [{ kind := .definition, who := "auxiliary vessel", what := "ship designed to operate in open ocean providing general support", quote := "term “auxiliary vessel” means any ship designed" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231», "h/6", some 48⟩, rules := [{ kind := .definition, who := "expected service life", what := "number of years naval vessel is expected to be in service", quote := "term “expected service life” means the number" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
+
+noncomputable def c_s231a : Coverage :=
+  { sec := UsLaw.Usc.T10.«s231a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit annual aircraft procurement plan and certification to congressional defense committees", when := "not later than 30 days after budget submission", refs := [⟨UsLaw.Usc.T10.«s231a», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s231a», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s231a», "b", some 3⟩], quote := "Secretary of Defense shall submit to the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "b", some 3⟩, rules := [{ kind := .definition, who := "covered aircraft", what := "aircraft specified under paragraphs (1) through (11)", refs := [⟨UsLaw.Usc.T10.«s231a», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s231a», "b/2", some 5⟩, ⟨UsLaw.Usc.T10.«s231a», "b/3", some 6⟩, ⟨UsLaw.Usc.T10.«s231a», "b/4", some 7⟩, ⟨UsLaw.Usc.T10.«s231a», "b/5", some 8⟩, ⟨UsLaw.Usc.T10.«s231a», "b/6", some 9⟩, ⟨UsLaw.Usc.T10.«s231a», "b/7", some 10⟩, ⟨UsLaw.Usc.T10.«s231a», "b/8", some 11⟩, ⟨UsLaw.Usc.T10.«s231a», "b/9", some 12⟩, ⟨UsLaw.Usc.T10.«s231a», "b/10", some 13⟩, ⟨UsLaw.Usc.T10.«s231a», "b/11", some 14⟩], quote := "aircraft specified in this subsection are the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "b/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "b/6", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "b/7", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "b/8", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "b/9", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "b/10", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "b/11", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "c", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "c/1", some 16⟩, rules := [{ kind := .purpose, who := "annual aircraft procurement plan", what := "aviation force capable of supporting national military strategy", refs := [⟨UsLaw.Usc.T10.«s231a», "a", some 0⟩], quote := "should be designed so that the aviation" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "c/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "c/2/A", some 18⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include 15-year detailed aircraft procurement program in plan", refs := [⟨UsLaw.Usc.T10.«s231a», "b", some 3⟩], quote := "detailed program for the procurement of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "c/2/B", some 19⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include description of necessary aviation force structure in plan", quote := "description of the aviation force structure necessary" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "c/2/C", some 20⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include estimated annual investment funding and procurement strategies in plan", quote := "estimated levels of annual investment funding necessary" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "c/2/D", some 21⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include estimated annual life-cycle funding in plan", quote := "estimated level of annual funding necessary to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "c/2/E", some 22⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include cost estimate descriptions, variance explanations, confidence levels, and certifications", refs := [⟨UsLaw.Usc.T10.«s231a», "c/2/C", some 20⟩, ⟨UsLaw.Usc.T10.«s231a», "c/2/D", some 21⟩, ⟨UsLaw.Usc.T10.«s231a», "c/2/E/i", some 23⟩, ⟨UsLaw.Usc.T10.«s231a», "c/2/E/ii", some 24⟩, ⟨UsLaw.Usc.T10.«s231a», "c/2/E/iii", some 25⟩, ⟨UsLaw.Usc.T10.«s231a», "c/2/E/iv", some 26⟩], quote := "For each of the cost estimates required" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "c/2/E/i", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "c/2/E/ii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "c/2/E/iii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "c/2/E/iv", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "c/2/F", some 27⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include assessment whether combined aircraft forces meet national security requirements", quote := "assessment by the Secretary of Defense of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "c/3", some 28⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "derive aircraft cost information from Selected Acquisition Report data", refs := [⟨UsLaw.Usc.T10.«s231a», "c/2/C", some 20⟩, ⟨UsLaw.Usc.T10.«s231a», "c/2/D", some 21⟩], quote := "source of the cost information used to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "c/4", some 29⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit aircraft procurement plan unclassified with classified annex and publish summary", quote := "Each annual aircraft procurement plan shall be" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "d", some 30⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include aircraft shortfall and risk assessment with defense budget materials", cond := ["budget is insufficient to sustain specified aviation force structure"], refs := [⟨UsLaw.Usc.T10.«s231a», "a", some 0⟩], quote := "Secretary shall include with the defense budget" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/1", some 32⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include report on aircraft inventory in annual plan and certification", refs := [⟨UsLaw.Usc.T10.«s231a», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s231a», "e/2", some 33⟩, ⟨UsLaw.Usc.T10.«s231a», "e/3", some 48⟩], quote := "Secretary shall include a report on the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/2", some 33⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "report total, active, inactive, and required aircraft inventory", refs := [⟨UsLaw.Usc.T10.«s231a», "e/1", some 32⟩, ⟨UsLaw.Usc.T10.«s231a», "e/2/A", some 34⟩, ⟨UsLaw.Usc.T10.«s231a», "e/2/B", some 35⟩, ⟨UsLaw.Usc.T10.«s231a», "e/2/C", some 39⟩, ⟨UsLaw.Usc.T10.«s231a», "e/2/D", some 47⟩], quote := "Each report under paragraph (1) shall include" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/2/A", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/2/B", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/2/B/i", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/2/B/ii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/2/B/iii", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/2/C", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/2/C/i", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/2/C/ii", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/2/C/iii", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/2/C/iv", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/2/C/v", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/2/C/vi", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/2/C/vii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/2/D", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "e/3", some 48⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "disaggregate inventory reporting by component, armed force, and aircraft model", refs := [⟨UsLaw.Usc.T10.«s231a», "e/1", some 32⟩, ⟨UsLaw.Usc.T10.«s231a», "e/2", some 33⟩], quote := "Each report under paragraph (1) shall set" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s231a», "f", some 49⟩, rules := [{ kind := .definition, who := "budget", what := "budget of President for fiscal year submitted pursuant to law", quote := "term “budget” means the budget of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49] }
+
+noncomputable def c_s233 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s233»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s233», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of Defense", what := "identify prior appropriated amount and difference in O&M justification documents", cond := ["requested amount differs from current year appropriated amount"], refs := [⟨UsLaw.Usc.T10.«s233», "c/1", some 3⟩, ⟨UsLaw.Usc.T10.«s233», "c/2", some 4⟩, ⟨UsLaw.Usc.T10.«s233», "c/3", some 5⟩], quote := "O&M justification documents supporting that budget shall" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s233», "b", some 1⟩, rules := [{ kind := .duty, who := "Department of the Navy", what := "identify and distinguish requested depot and intermediate ship maintenance amounts", refs := [⟨UsLaw.Usc.T10.«s233», "c/1", some 3⟩], quote := "amounts requested for ship depot maintenance and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s233», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s233», "c/1", some 3⟩, rules := [{ kind := .definition, who := "O&M justification documents", what := "budget justification documents for operation and maintenance accounts supporting President's budget", refs := [⟨UsLaw.Usc.T10.«s233», "c/2", some 4⟩], quote := "term “O&M justification documents” means Department of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s233», "c/2", some 4⟩, rules := [{ kind := .definition, who := "President’s budget", what := "budget of President submitted to Congress for any fiscal year", quote := "term “President’s budget” means the budget of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s233», "c/3", some 5⟩, rules := [{ kind := .definition, who := "current year", what := "fiscal year during which President's budget is submitted", refs := [⟨UsLaw.Usc.T10.«s233», "c/2", some 4⟩], quote := "term “current year” means the fiscal year" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s233a : Coverage :=
+  { sec := UsLaw.Usc.T10.«s233a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s233a», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit annual report on proposed major weapon system divestments or retirements", when := "not later than 10 days after budget submission", refs := [⟨UsLaw.Usc.T10.«s233a», "b", some 1⟩, ⟨UsLaw.Usc.T10.«s233a», "d", some 12⟩], quote := "Secretary of Defense shall submit to the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s233a», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include five-year systems list, line items, and proposed divestment explanations", refs := [⟨UsLaw.Usc.T10.«s233a», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s233a», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s233a», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s233a», "b/3", some 4⟩], quote := "Each report under subsection (a) shall include" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s233a», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s233a», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s233a», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s233a», "b/3/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s233a», "b/3/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s233a», "b/3/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s233a», "b/3/D", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s233a», "b/3/E", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s233a», "b/3/F", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s233a», "c", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "deconflict annual force structure changes report with specified statutory report", refs := [⟨UsLaw.Usc.T10.«s233a», "a", some 0⟩], quote := "Secretary of Defense shall ensure that the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s233a», "d", some 12⟩, rules := [{ kind := .definition, who := "major weapon system", what := "has meaning given in cited reference", quote := "term “major weapon system” has the meaning" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s234 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s234»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s234», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit consolidated POW/MIA budget justification display to Congress", quote := "The Secretary of Defense shall submit to Congress" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s234», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s234», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include requested requirements funding percentage for each organization", refs := [⟨UsLaw.Usc.T10.«s234», "a", some 0⟩], quote := "A statement of what percentage of the requirements" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s234», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include actual or estimated expenditures summary for each organization", refs := [⟨UsLaw.Usc.T10.«s234», "a", some 0⟩], quote := "A summary of actual or estimated expenditures" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s234», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include budget amount for each organization", refs := [⟨UsLaw.Usc.T10.«s234», "a", some 0⟩], quote := "The amount in the budget for that organization." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s234», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include detailed explanation of shortfalls between requests and budget", refs := [⟨UsLaw.Usc.T10.«s234», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s234», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s234», "b/3", some 4⟩], quote := "A detailed explanation of the shortfalls" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s234», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include five-year budget estimate for each organization", refs := [⟨UsLaw.Usc.T10.«s234», "a", some 0⟩], quote := "The budget estimate for that organization" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s234», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s234», "c/1", some 8⟩, rules := [{ kind := .definition, who := "Department of Defense POW/MIA accounting and recovery organization", what := "Defense Prisoner of War/Missing Personnel Office (DPMO)", refs := [⟨UsLaw.Usc.T10.«s234», "c", some 7⟩], quote := "The Defense Prisoner of War/Missing Personnel Office" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s234», "c/2", some 9⟩, rules := [{ kind := .definition, who := "Department of Defense POW/MIA accounting and recovery organization", what := "Joint POW/MIA Accounting Command (JPAC)", refs := [⟨UsLaw.Usc.T10.«s234», "c", some 7⟩], quote := "The Joint POW/MIA Accounting Command" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s234», "c/3", some 10⟩, rules := [{ kind := .definition, who := "Department of Defense POW/MIA accounting and recovery organization", what := "Armed Forces DNA Identification Laboratory (AFDIL)", refs := [⟨UsLaw.Usc.T10.«s234», "c", some 7⟩], quote := "The Armed Forces DNA Identification Laboratory" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s234», "c/4", some 11⟩, rules := [{ kind := .definition, who := "Department of Defense POW/MIA accounting and recovery organization", what := "Life Sciences Equipment Laboratory (LSEL) of the Air Force", refs := [⟨UsLaw.Usc.T10.«s234», "c", some 7⟩], quote := "The Life Sciences Equipment Laboratory (LSEL)" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s234», "c/5", some 12⟩, rules := [{ kind := .definition, who := "Department of Defense POW/MIA accounting and recovery organization", what := "designated DOD element accounting for missing armed forces members", refs := [⟨UsLaw.Usc.T10.«s234», "c", some 7⟩], quote := "Any other element of the Department of Defense" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s234», "d", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s234», "d/1", some 14⟩, rules := [{ kind := .definition, who := "defense budget materials", what := "materials submitted to Congress supporting budget for fiscal year", quote := "materials submitted to Congress by the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s234», "d/2", some 15⟩, rules := [{ kind := .definition, who := "budget", what := "budget for fiscal year submitted by President under [ref]", quote := "budget for that fiscal year that is submitted" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s2341 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2341»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2341», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2341», "1", some 0⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "acquire logistic support, supplies, and services from NATO entities or international organizations", quote := "acquire from the Governments of North" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2341», "2", some 1⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "acquire logistic support, supplies, and services from non-NATO government", cond := ["country meets defense alliance, stationing, prepositioning, or host criteria"], refs := [⟨UsLaw.Usc.T10.«s2341», "2/A", some 2⟩, ⟨UsLaw.Usc.T10.«s2341», "2/B", some 3⟩, ⟨UsLaw.Usc.T10.«s2341», "2/C", some 4⟩, ⟨UsLaw.Usc.T10.«s2341», "2/D", some 5⟩], quote := "acquire from any government not a" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2341», "2/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2341», "2/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2341», "2/C", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2341», "2/D", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s2342 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2342»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "enter into cross-servicing agreements with authorized governments or organizations", refs := [⟨UsLaw.Usc.T10.«s2342», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T10.«s2342», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T10.«s2342», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T10.«s2342», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T10.«s2342», "a/2", some 6⟩], quote := "Secretary of Defense may enter into" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "a/1/C", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "a/1/D", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "a/2", some 6⟩, rules := [{ kind := .definition, who := "agreement referred to in paragraph (1)", what := "mutual agreement to provide logistic support, supplies, and services reciprocally", refs := [⟨UsLaw.Usc.T10.«s2342», "a/1", some 1⟩], quote := "An agreement referred to in paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "b/1", some 8⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "designate country for agreement under section", exc := ["national security interest determined and 30-day advance notice provided"], refs := [⟨UsLaw.Usc.T10.«s2342», "b/1/A", some 9⟩, ⟨UsLaw.Usc.T10.«s2342», "b/1/B", some 10⟩], quote := "Secretary of Defense may not designate" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "b/1/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "b/1/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "b/2", some 11⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "enter into agreement with non-NATO country", exc := ["30 days prior notice of intent submitted to congressional committees"], refs := [⟨UsLaw.Usc.T10.«s2342», "i", some 42⟩], quote := "may not enter into an agreement" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "c", some 12⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "procure goods or services reasonably available from United States commercial sources", quote := "may not use the authority of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "d", some 13⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "use agreement to facilitate transfer to nonsignatory country or organization", refs := [⟨UsLaw.Usc.T10.«s2342», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2342», "a/2", some 6⟩], quote := "may not use an agreement with" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "e", some 14⟩, rules := [{ kind := .prohibition, who := "cross-servicing agreement", what := "provide or constitute commitment for introduction of armed forces into hostilities", refs := [⟨UsLaw.Usc.T10.«s2342», "a/2", some 6⟩], quote := "may not provide or otherwise constitute" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "f", some 15⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "designate senior official with primary responsibility for cross-servicing agreements", refs := [⟨UsLaw.Usc.T10.«s2342», "f/1", some 16⟩, ⟨UsLaw.Usc.T10.«s2342», "f/2", some 17⟩, ⟨UsLaw.Usc.T10.«s2342», "f/3", some 18⟩, ⟨UsLaw.Usc.T10.«s2342», "f/4", some 19⟩], quote := "Secretary of Defense shall designate an" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "f/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "f/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "f/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "f/4", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "g/1", some 21⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe regulations ensuring integrity, accounting controls, and training under subchapter", refs := [⟨UsLaw.Usc.T10.«s2342», "g/1/A", some 22⟩, ⟨UsLaw.Usc.T10.«s2342», "g/1/B", some 23⟩, ⟨UsLaw.Usc.T10.«s2342», "g/1/C", some 24⟩], quote := "Secretary of Defense shall prescribe regulations" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "g/1/A", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "g/1/B", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "g/1/C", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "g/2/A", some 26⟩, rules := [{ kind := .duty, who := "Comptroller General of the United States", what := "conduct review of implementation of regulations", when := "not later than 270 days after regulations issue", refs := [⟨UsLaw.Usc.T10.«s2342», "g/1", some 21⟩, ⟨UsLaw.Usc.T10.«s2342», "g/2/B", some 27⟩], quote := "Comptroller General of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "g/2/B", some 27⟩, rules := [{ kind := .procedure, who := "Comptroller General of the United States", what := "assess regulations effectiveness, oversight, and any other relevant matter", refs := [⟨UsLaw.Usc.T10.«s2342», "g/2/A", some 26⟩, ⟨UsLaw.Usc.T10.«s2342», "g/2/B/i", some 28⟩, ⟨UsLaw.Usc.T10.«s2342», "g/2/B/ii", some 29⟩], quote := "review conducted under subparagraph (A) shall" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "g/2/B/i", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "g/2/B/ii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "h", some 30⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit annual report on acquisition and cross-servicing activities", when := "not later than January 15 each year", refs := [⟨UsLaw.Usc.T10.«s2342», "h/1", some 31⟩, ⟨UsLaw.Usc.T10.«s2342», "h/2", some 32⟩, ⟨UsLaw.Usc.T10.«s2342», "h/3", some 35⟩, ⟨UsLaw.Usc.T10.«s2342», "h/4", some 36⟩, ⟨UsLaw.Usc.T10.«s2342», "h/5", some 37⟩, ⟨UsLaw.Usc.T10.«s2342», "h/6", some 41⟩, ⟨UsLaw.Usc.T10.«s2342», "i", some 42⟩], quote := "Secretary of Defense shall submit to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "h/1", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "h/2", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "h/2/A", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "h/2/B", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "h/3", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "h/4", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "h/5", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "h/5/A", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "h/5/B", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "h/5/C", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "h/6", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "i", some 42⟩, rules := [{ kind := .definition, who := "appropriate committees of Congress", what := "Senate and House Armed Services, Foreign Relations, and Foreign Affairs Committees", refs := [⟨UsLaw.Usc.T10.«s2342», "i/1", some 43⟩, ⟨UsLaw.Usc.T10.«s2342», "i/2", some 44⟩], quote := "the term “appropriate committees of Congress”" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "i/1", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2342», "i/2", some 44⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
+
+noncomputable def c_s2343 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2343»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2343», "", none⟩, rules := [{ kind := .exemption, who := "acquisitions and agreements under subchapter", what := "specified procurement laws and regulations do not apply", quote := "shall not apply to acquisitions made" }] }],
     worded := [none] }
 
-noncomputable def c_s2138 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2138»,
+noncomputable def c_s2344 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2344»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2138», "", none⟩, rules := [{ kind := .right, who := "pre-July 1, 1985 agreement member", what := "continue eligibility for educational assistance under prior law", when := "agreement before July 1, 1985", quote := "shall continue to be eligible for" }] }],
+      { loc := ⟨UsLaw.Usc.T10.«s2344», "a", some 0⟩, rules := [{ kind := .permission, who := "United States", what := "acquire or transfer logistics support, supplies, and services on reimbursement, replacement-in-kind, or exchange", quote := "Logistics support, supplies, and services may" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2344», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "negotiate adoption of reciprocal pricing principles in reimbursable agreements", refs := [⟨UsLaw.Usc.T10.«s2344», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T10.«s2344», "b/1/B", some 4⟩], quote := "Secretary of Defense shall negotiate for" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2344», "b/1/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2344», "b/1/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2344», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2344», "b/2/A", some 6⟩, rules := [{ kind := .prohibition, who := "United States", what := "acquire support, supply, or service not under reciprocal pricing principles", exc := ["commander determines price is fair and reasonable"], quote := "United States may not acquire from" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2344», "b/2/B", some 7⟩, rules := [{ kind := .effect, who := "transfers by United States", what := "transfers not under reciprocal pricing principles subject to Arms Export Control Act", quote := "shall be subject to the pricing" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2344», "b/3", some 8⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "agree to waive indirect costs, administrative surcharges, and contract administration costs", quote := "Secretary of Defense may, on a" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2344», "b/4", some 9⟩, rules := [{ kind := .effect, who := "pricing principles and waiver authority", what := "apply to agreements with NATO subsidiary bodies and international organizations", refs := [⟨UsLaw.Usc.T10.«s2344», "b/2", some 5⟩, ⟨UsLaw.Usc.T10.«s2344», "b/3", some 8⟩], quote := "pricing principles set forth in paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2344», "c", some 10⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "agree to or transfer prohibited property, nuclear items, or chemical munitions", refs := [⟨UsLaw.Usc.T10.«s2344», "c/1", some 11⟩, ⟨UsLaw.Usc.T10.«s2344», "c/2", some 12⟩, ⟨UsLaw.Usc.T10.«s2344», "c/3", some 13⟩], quote := "Secretary of Defense may not agree" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2344», "c/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2344», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2344», "c/3", some 13⟩, rules := [] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s2345 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2345»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2345», "a", some 0⟩, rules := [{ kind := .duty, who := "entity receiving support, supplies, or services", what := "liquidate accrued credits and liabilities by direct payment at least annually", when := "not less often than once every 12 months", quote := "shall be liquidated not less often" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2345», "b", some 1⟩, rules := [{ kind := .duty, who := "receiving entity", what := "satisfy payment-in-kind or exchange entitlements within 12 months of delivery", when := "within 12 months after delivery date", quote := "entitlements accrued as a result of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2345», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "liquidate unliquidated credits older than 18 months by offsetting amounts owed", cond := ["concurrence of Secretary of State"], quote := "may, at the option of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2345», "c/2", some 4⟩, rules := [{ kind := .effect, who := "amount of offset credits", what := "credited as if it were a receipt of the United States", refs := [⟨UsLaw.Usc.T10.«s2345», "c/1", some 3⟩], quote := "shall be credited as specified in" }] }],
+    worded := [some 0, some 1, some 3, some 4] }
+
+noncomputable def c_s2346 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2346»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2346», "", none⟩, rules := [{ kind := .effect, who := "receipt of United States under subchapter", what := "credited to obligation account or available appropriation account at Secretary's option", quote := "shall be credited, at the option" }] }],
     worded := [none] }
 
-noncomputable def c_s2141 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2141»,
+noncomputable def c_s2347 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2347»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2141», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of military department", what := "establish educational assistance program for enlistments and reenlistments", quote := "may establish a program in accordance" },
-        { kind := .duty, who := "Department of Defense", what := "bear costs of educational assistance program", quote := "The costs of any such program" },
-        { kind := .prohibition, who := "Department of Defense", what := "not require participant contribution to program", quote := "may not be required to make" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2141», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prescribe regulations for administration of chapter", quote := "The Secretary of Defense shall prescribe" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2141», "c", some 2⟩, rules := [{ kind := .definition, who := "enlistment", what := "original enlistment or reenlistment", scope := "/us/usc/t10/s2141", quote := "the term “enlistment” means original" }] }],
+      { loc := ⟨UsLaw.Usc.T10.«s2347», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "United States", what := "accrue reimbursable liabilities with NATO or international entities exceeding fiscal year limits", exc := ["period of active hostilities"], amt := "$200,000,000 total, $50,000,000 supplies", quote := "may not exceed $200,000,000 in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2347», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "United States", what := "accrue reimbursable liabilities with non-NATO countries exceeding fiscal year limits", exc := ["period of active hostilities"], amt := "$60,000,000 total, $20,000,000 supplies", quote := "may not exceed $60,000,000 in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2347», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "United States", what := "accrue reimbursable credits with NATO or international entities exceeding fiscal year limits", exc := ["period of active hostilities"], amt := "$150,000,000", quote := "may not exceed $150,000,000 in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2347», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "United States", what := "accrue reimbursable credits with non-NATO countries exceeding fiscal year limits", exc := ["period of active hostilities"], amt := "$75,000,000", quote := "may not exceed $75,000,000 in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2347», "c", some 6⟩, rules := [{ kind := .exemption, who := "restrictions in subsections (a) and (b)", what := "waived during contingency operations or non-combat operations", refs := [⟨UsLaw.Usc.T10.«s2347», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2347», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2347», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s2347», "b/2", some 5⟩], quote := "restrictions in subsections (a) and (b)" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2347», "d", some 7⟩, rules := [{ kind := .effect, who := "sale, purchase, or exchange of petroleum, oils, or lubricants", what := "excluded from computation of reimbursable liabilities or credits", refs := [⟨UsLaw.Usc.T10.«s2347», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2347», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2347», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s2347», "b/2", some 5⟩], quote := "shall be excluded in any computation" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s2348 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2348»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2348», "", none⟩, rules := [{ kind := .prohibition, who := "United States armed forces", what := "increase inventories of supplies to transfer supplies under this subchapter", quote := "Inventories of supplies for elements of" }] }],
+    worded := [none] }
+
+noncomputable def c_s2349 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2349»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2349», "a", some 0⟩, rules := [{ kind := .right, who := "firm of NATO nation or major non-NATO ally", what := "eligible to bid on Overseas Workload Program contracts", quote := "shall be eligible to bid on" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2349», "b", some 1⟩, rules := [{ kind := .permission, who := "contractor firm", what := "perform contract in theater where equipment is located or firm's country", refs := [⟨UsLaw.Usc.T10.«s2349», "a", some 0⟩], quote := "may be performed in the theater" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2349», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "restrict geographic region of contract performance", cond := ["adverse preparedness impact or violation of international agreement"], refs := [⟨UsLaw.Usc.T10.«s2349», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2349», "c/1", some 3⟩, ⟨UsLaw.Usc.T10.«s2349», "c/2", some 4⟩], quote := "may restrict the geographic region in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2349», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2349», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2349», "d", some 5⟩, rules := [{ kind := .definition, who := "major non-NATO ally", what := "has meaning given in referenced statute", quote := "term “major non-NATO ally” has the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s2350 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350», "1", some 0⟩, rules := [{ kind := .definition, who := "logistic support, supplies, and services", what := "specified goods, support, facilities, services, and certain temporary equipment", quote := "term “logistic support, supplies, and services”" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350», "2", some 1⟩, rules := [{ kind := .definition, who := "North Atlantic Treaty Organization subsidiary bodies", what := "subsidiary bodies and international military headquarters under cited NATO treaties", refs := [⟨UsLaw.Usc.T10.«s2350», "2/A", some 2⟩, ⟨UsLaw.Usc.T10.«s2350», "2/B", some 3⟩], quote := "term “North Atlantic Treaty Organization subsidiary" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350», "2/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350», "2/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350», "3", some 4⟩, rules := [{ kind := .definition, who := "military region", what := "geographical area of responsibility of unified combatant command excluding Europe", quote := "term “military region” means the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350», "4", some 5⟩, rules := [{ kind := .definition, who := "transfer", what := "selling, leasing, loaning, or temporarily providing under cross-servicing agreement", quote := "term “transfer” means selling (whether" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s2350a : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "enter cooperative R&D agreements", refs := [⟨UsLaw.Usc.T10.«s2350a», "a/2", some 2⟩], quote := "enter into a memorandum of understanding" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "a/2/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "a/2/C", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "a/2/D", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "a/2/E", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "a/2/F", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "a/3", some 9⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "submit report 30 days before agreement takes effect", cond := ["agreement with country under subparagraph (E)"], refs := [⟨UsLaw.Usc.T10.«s2350a», "a/2/E", some 7⟩], quote := "may go into effect only after" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "b/1", some 11⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "enter agreement unless determining project improves conventional defense capabilities", exc := ["Secretary determines project will improve capabilities"], refs := [⟨UsLaw.Usc.T10.«s2350a», "a/2", some 2⟩], quote := "may not enter into a memorandum" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "b/2", some 12⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "delegate determination authority only to designated officials", refs := [⟨UsLaw.Usc.T10.«s2350a», "b/1", some 11⟩], quote := "may only be delegated to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "c/1", some 14⟩, rules := [{ kind := .duty, who := "participants", what := "share project costs on an equitable basis", exc := ["provided in paragraph (2)"], refs := [⟨UsLaw.Usc.T10.«s2350a», "c/2", some 15⟩], quote := "shall require sharing of the costs" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "c/2", some 15⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "enter project with unequal cost sharing", cond := ["written determination of strategic value"], refs := [⟨UsLaw.Usc.T10.«s2350a», "b/2", some 12⟩], quote := "may be entered into under this section" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "c/3", some 16⟩, rules := [{ kind := .definition, who := "cost", what := "total value of cash and non-cash contributions", scope := "c", quote := "means the total value of cash" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "d", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "d/1", some 18⟩, rules := [{ kind := .prohibition, who := "participants", what := "use project funds to procure from foreign entities", refs := [⟨UsLaw.Usc.T10.«s2350a», "a/2", some 2⟩], quote := "funds made available for such projects" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "d/2", some 19⟩, rules := [{ kind := .prohibition, who := "country or organization", what := "use US assistance or loan funds for project contribution", refs := [⟨UsLaw.Usc.T10.«s2350a», "a/2", some 2⟩], quote := "may not use any military or economic" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "e", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "e/1", some 21⟩, rules := [{ kind := .duty, who := "Department of Defense", what := "address cooperative R&D opportunities in acquisition strategy", quote := "opportunities for such cooperative research and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "e/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "e/2/A", some 23⟩, rules := [{ kind := .duty, who := "Department of Defense", what := "consider whether similar project is in development or production", refs := [⟨UsLaw.Usc.T10.«s2350a», "a/2", some 2⟩], quote := "whether or not a project similar" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "e/2/B", some 24⟩, rules := [{ kind := .duty, who := "Department of Defense", what := "assess whether similar project could satisfy military requirements", refs := [⟨UsLaw.Usc.T10.«s2350a», "a/2", some 2⟩], quote := "an assessment as to whether that" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "e/2/C", some 25⟩, rules := [{ kind := .duty, who := "Department of Defense", what := "assess advantages and disadvantages of structuring cooperative program", refs := [⟨UsLaw.Usc.T10.«s2350a», "a/2", some 2⟩], quote := "An assessment of the advantages and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "e/2/D", some 26⟩, rules := [{ kind := .duty, who := "Department of Defense", what := "recommend whether to explore cooperative development program", refs := [⟨UsLaw.Usc.T10.«s2350a», "a/2", some 2⟩], quote := "A recommendation to the milestone decision" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "g", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "g/1", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "g/1/A", some 30⟩, rules := [{ kind := .purpose, who := "Congress", what := "Secretary should test covered equipment, munitions, and technologies", refs := [⟨UsLaw.Usc.T10.«s2350a», "g/4", some 34⟩], quote := "that the Secretary of Defense should" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "g/1/B", some 31⟩, rules := [{ kind := .purpose, who := "Congress", what := "testing of covered items may determine procurement alternatives", refs := [⟨UsLaw.Usc.T10.«s2350a», "g/4", some 34⟩], quote := "that while the testing of nondevelopmental" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "g/2", some 32⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "acquire covered equipment, munitions, and technologies for testing", refs := [⟨UsLaw.Usc.T10.«s2350a», "g/1/A", some 30⟩, ⟨UsLaw.Usc.T10.«s2350a», "g/4", some 34⟩], quote := "may acquire covered equipment, munitions, and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "g/3", some 33⟩, rules := [{ kind := .effect, who := "side-by-side testing", what := "considered use of competitive procedures for chapter 137", when := "within 5 years after determination", quote := "may be considered to be the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "g/4", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "g/4/A", some 35⟩, rules := [{ kind := .definition, who := "covered equipment, munitions, and technologies", what := "conventional defense items manufactured and developed by foreign countries", refs := [⟨UsLaw.Usc.T10.«s2350a», "a/2", some 2⟩], quote := "conventional defense equipment, munitions, and technologies" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "g/4/B", some 36⟩, rules := [{ kind := .definition, who := "covered equipment, munitions, and technologies", what := "conventional defense items manufactured and developed domestically", quote := "conventional defense equipment, munitions, and technologies" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "h", some 37⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "encourage specified countries to establish similar programs", quote := "shall encourage member nations of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "i", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "i/1", some 39⟩, rules := [{ kind := .definition, who := "cooperative research and development project", what := "joint participation project under agreement to carry out R&D", refs := [⟨UsLaw.Usc.T10.«s2350a», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2350a», "i/1/A", some 40⟩, ⟨UsLaw.Usc.T10.«s2350a», "i/1/B", some 41⟩], quote := "means a project involving joint participation" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "i/1/A", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "i/1/B", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "i/2", some 42⟩, rules := [{ kind := .definition, who := "major non-NATO ally", what := "country designated by Secretary with Secretary of State concurrence", quote := "means a country (other than a" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350a», "i/3", some 43⟩, rules := [{ kind := .definition, who := "NATO organization", what := "NATO subsidiary body or other NATO organization", quote := "means any North Atlantic Treaty Organization" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43] }
+
+noncomputable def c_s2350b : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "utilize title 10 authority for Arms Export Control Act", cond := ["President delegates authority to Secretary"], quote := "may utilize his authority under this" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "a/2", some 2⟩, rules := [{ kind := .effect, who := "chapter 137 and procurement laws", what := "apply to cooperative project contracts", exc := ["waived under subsection (c) or other law"], refs := [⟨UsLaw.Usc.T10.«s2350b», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2350b», "c", some 4⟩], quote := "shall apply to such contracts" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "require subcontracts awarded to particular subcontractors", quote := "may require subcontracts to be awarded" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "c/1", some 5⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "waive contract formation, terms, preference, and performance laws", exc := ["Arms Export Control Act or section 2304"], scope := "outside the United States", refs := [⟨UsLaw.Usc.T10.«s2350b», "c/2", some 10⟩, ⟨UsLaw.Usc.T10.«s2304», "", none⟩], quote := "may waive with respect to any" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "c/1/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "c/1/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "c/1/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "c/1/D", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "c/2", some 10⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "waive law unless determining waiver significantly furthers standardization", refs := [⟨UsLaw.Usc.T10.«s2350b», "c/1", some 5⟩], quote := "waiver may not be made under" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "c/3", some 11⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "delegate waiver authority only to specified officials", refs := [⟨UsLaw.Usc.T10.«s2350b», "c/1", some 5⟩], quote := "may be delegated only to the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "d/1", some 13⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "notify Congress when designating prime contractor or subcontractor", quote := "shall notify the Congress each time" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "d/2", some 14⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "notify Congress each time waiver under subsection (c) exercised", refs := [⟨UsLaw.Usc.T10.«s2350b», "c", some 4⟩], quote := "shall also notify the Congress each" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "d/3", some 15⟩, rules := [{ kind := .exemption, who := "Secretary of Defense", what := "subsection (d) report not required if already reported by President", refs := [⟨UsLaw.Usc.T10.«s2350b», "d/1", some 13⟩, ⟨UsLaw.Usc.T10.«s2350b», "d/2", some 14⟩], quote := "report under this subsection shall be" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "e/1", some 17⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "agree foreign participant or NATO organization may make contract", quote := "may agree that a participant (other" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "e/2", some 18⟩, rules := [{ kind := .permission, who := "foreign participant or NATO organization", what := "follow own contracting procedures", quote := "contract may permit the contracting party" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "f", some 19⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "agree to disposal of jointly acquired property", quote := "may also agree to the disposal" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "g", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "g/1", some 21⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "section does not authorize waiving Treasury financial management responsibilities", quote := "Nothing in this section shall be" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350b», "g/2", some 22⟩, rules := [{ kind := .other, who := "Secretary of Defense", what := "section does not authorize waiving US cargo preference laws", quote := "to waive the cargo preference laws" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s2350c : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350c», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "enter cooperative military airlift agreements with allied countries", cond := ["availability of appropriations", "after consultation with Secretary of State"], refs := [⟨UsLaw.Usc.T10.«s2350c», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2350c», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2350c», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s2350c», "a/4", some 4⟩], quote := "may enter into cooperative military airlift" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350c», "a/1", some 1⟩, rules := [{ kind := .duty, who := "parties", what := "charge identical reimbursement rate not less than US military rate", quote := "rate of reimbursement for transportation provided" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350c», "a/2", some 2⟩, rules := [{ kind := .duty, who := "parties", what := "liquidate accrued airlift credits and liabilities at least annually", when := "not less often than once every 12 months", quote := "Credits and liabilities accrued as a" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350c», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "parties", what := "use military airlift capacity during peacetime unless meeting criteria", when := "During peacetime", quote := "only military airlift capacity that may" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350c», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "Department of Defense", what := "transport purchased defense articles except at full-cost rate", quote := "may not be transported (for the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350c», "b", some 5⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "enter nonreciprocal military airlift agreements with NATO subsidiary bodies", cond := ["availability of appropriations", "after consultation with Secretary of State"], refs := [⟨UsLaw.Usc.T10.«s2350c», "d/2", some 12⟩], quote := "may enter into nonreciprocal military" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350c», "c", some 6⟩, rules := [{ kind := .effect, who := "received amount", what := "credited to applicable Department of Defense appropriations, accounts, funds", quote := "shall be credited to applicable appropriations" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350c», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350c», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350c», "d/1/A", some 9⟩, rules := [{ kind := .definition, who := "allied country", what := "country that is a member of NATO", scope := "d", quote := "country that is a member of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350c», "d/1/B", some 10⟩, rules := [{ kind := .definition, who := "allied country", what := "Australia, New Zealand, Japan, and Republic of Korea", scope := "d", quote := "Australia, New Zealand, Japan, and the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350c», "d/1/C", some 11⟩, rules := [{ kind := .definition, who := "allied country", what := "country designated by Secretary with Secretary of State concurrence", scope := "d", quote := "Any other country designated as an" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350c», "d/2", some 12⟩, rules := [{ kind := .definition, who := "North Atlantic Treaty Organization subsidiary bodies", what := "has meaning given in cited reference", scope := "d", quote := "has the meaning given to it" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s2350d : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350d», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350d», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "enter Support or Procurement Partnership Agreements with NATO members", refs := [⟨UsLaw.Usc.T10.«s2350d», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T10.«s2350d», "a/1/B", some 3⟩], quote := "may enter into bilateral or multilateral" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350d», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "parties", what := "enter agreement pursuant to charter of NATO Organization", refs := [⟨UsLaw.Usc.T10.«s2350d», "a/1", some 1⟩], quote := "shall be entered into pursuant to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350d», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "parties", what := "provide for common acquisition and logistics support of activities", refs := [⟨UsLaw.Usc.T10.«s2350d», "a/1", some 1⟩], quote := "shall provide for the common acquisition" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350d», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350d», "a/2/A", some 5⟩, rules := [{ kind := .permission, who := "parties", what := "provide for transfer of logistics support to NATO Organization", refs := [⟨UsLaw.Usc.T10.«s2350d», "a/1", some 1⟩], quote := "transfer of logistics support, supplies, and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350d», "a/2/B", some 6⟩, rules := [{ kind := .permission, who := "parties", what := "provide for acquisition of armaments, logistics, supplies from Organization", refs := [⟨UsLaw.Usc.T10.«s2350d», "a/1", some 1⟩], quote := "acquisition of armaments and logistics support" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350d», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350d», "b/1", some 8⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "agree NATO Organization may enter contracts for US requirements", cond := ["Secretary determines procedures are appropriate"], quote := "may agree that the NATO Support" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350d», "b/2", some 9⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "share costs of facility set-up charges and revolving fund", quote := "may share the costs of set-up" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350d», "c", some 10⟩, rules := [{ kind := .duty, who := "parties", what := "provide for joint management and equitable sharing of costs", quote := "shall provide for joint management by" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350d», "d", some 11⟩, rules := [{ kind := .effect, who := "chapter 137", what := "applies to contracts for logistics support under agreement", exc := ["otherwise provided in this section"], quote := "provisions of chapter 137 of this" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350d», "e", some 12⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "transfer defense articles and services under this chapter and AECA", refs := [⟨UsLaw.Usc.T22.«s2751», "", none⟩], quote := "shall be carried out in accordance" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350d», "f", some 13⟩, rules := [{ kind := .effect, who := "Secretary of Defense authority", what := "is in addition to subchapter I and other law", quote := "authority of the Secretary of Defense" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s2350e : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "waive reimbursement for specified functions by non-AWACS personnel", refs := [⟨UsLaw.Usc.T10.«s2350e», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T10.«s2350e», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T10.«s2350e», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T10.«s2350e», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T10.«s2350e», "a/1/E", some 6⟩, ⟨UsLaw.Usc.T10.«s2350e», "a/1/F", some 7⟩, ⟨UsLaw.Usc.T10.«s2350e», "a/1/G", some 8⟩, ⟨UsLaw.Usc.T10.«s2350e», "a/1/H", some 9⟩], quote := "Waive reimbursement for the cost of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "a/1/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "a/1/C", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "a/1/D", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "a/1/E", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "a/1/F", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "a/1/G", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "a/1/H", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "a/2", some 10⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "waive surcharge for administrative services otherwise chargeable", quote := "Waive any surcharge for administrative services" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "a/3", some 11⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "assume contingent liability for specified program losses, taxes, liabilities", refs := [⟨UsLaw.Usc.T10.«s2350e», "a/3/A", some 12⟩, ⟨UsLaw.Usc.T10.«s2350e», "a/3/B", some 13⟩, ⟨UsLaw.Usc.T10.«s2350e», "a/3/C", some 14⟩], quote := "assume contingent liability for" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "a/3/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "a/3/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "a/3/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "b", some 15⟩, rules := [{ kind := .effect, who := "contract authority under section", what := "effective only to extent or amounts provided in appropriations", quote := "shall be effective for any fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "c", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "c/1", some 17⟩, rules := [{ kind := .definition, who := "AWACS memorandum of understanding", what := "December 6, 1978 Multilateral Memorandum of Understanding", scope := "c", quote := "Multilateral Memorandum of Understanding Between the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "c/2", some 18⟩, rules := [{ kind := .definition, who := "AWACS memorandum of understanding", what := "September 26, 1984 Operations and Support Memorandum of Understanding", scope := "c", quote := "Memorandum of Understanding for Operations and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "c/3", some 19⟩, rules := [{ kind := .definition, who := "AWACS memorandum of understanding", what := "December 7, 1990 Addendum to Multilateral Memorandum of Understanding", scope := "c", quote := "Addendum to the Multilateral Memorandum of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350e», "c/4", some 20⟩, rules := [{ kind := .definition, who := "AWACS memorandum of understanding", what := "any other follow-on support agreement for NATO E-3A Programme", scope := "c", quote := "any other follow-on support agreement" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s2350f : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350f»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350f», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "enter arrangements for equivalent value communications support", cond := ["approved by Secretary of State"], quote := "may enter into a bilateral arrangement" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350f», "b/1", some 2⟩, rules := [{ kind := .duty, who := "parties to an arrangement", what := "liquidate accrued credits and liabilities by direct payment", when := "not later than 30 days after term", quote := "shall require that any accrued credits" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350f», "b/2", some 3⟩, rules := [{ kind := .duty, who := "parties to an arrangement", what := "annually reconcile accrued credits and liabilities", refs := [⟨UsLaw.Usc.T10.«s2350f», "b/1", some 2⟩], quote := "shall annually reconcile accrued credits" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350f», "b/3", some 4⟩, rules := [{ kind := .effect, who := "United States", what := "credit received payments to the providing appropriation", quote := "Payments received by the United States" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350f», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350f», "d/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350f», "d/1/A", some 8⟩, rules := [{ kind := .definition, who := "allied country", what := "a member country of NATO", scope := "/us/usc/t10/s2350f", quote := "a country that is a member" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350f», "d/1/B", some 9⟩, rules := [{ kind := .definition, who := "allied country", what := "Australia, New Zealand, Japan, or the Republic of Korea", scope := "/us/usc/t10/s2350f", quote := "Australia, New Zealand, Japan, or the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350f», "d/1/C", some 10⟩, rules := [{ kind := .definition, who := "allied country", what := "country designated by Secretary of Defense with Secretary of State concurrence", scope := "/us/usc/t10/s2350f", quote := "any other country designated as an" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350f», "d/2", some 11⟩, rules := [{ kind := .definition, who := "allied international organization", what := "NATO or international organization designated by Secretary of Defense with State", scope := "/us/usc/t10/s2350f", quote := "The term “allied international organization” means" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s2350g : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350g»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350g», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350g», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "accept real property, services, and supplies under defense agreement", quote := "real property or the use of real" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350g», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "accept reciprocal courtesies or free customary services", quote := "services furnished as reciprocal international courtesies" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350g», "b", some 3⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "use accepted property, services, or supplies without specific authorization", exc := ["use would violate program prohibition or limitation"], refs := [⟨UsLaw.Usc.T10.«s2350g», "a", some 0⟩], quote := "may be used by the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350g», "c", some 4⟩, rules := [{ kind := .duty, who := "Comptroller General of the United States", what := "audit accepted money and property and report to Congress", quote := "shall make periodic audits of money" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2350h : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350h»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350h», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "designate an official as ombudsman for foreign signatories", quote := "The Secretary of Defense shall designate" }] }],
+    worded := [none] }
+
+noncomputable def c_s2350i : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350i»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350i», "a", some 0⟩, rules := [{ kind := .effect, who := "United States", what := "credit foreign or NATO cost-sharing contributions to appropriate defense appropriations", quote := "may be credited to appropriations available" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350i», "b", some 1⟩, rules := [{ kind := .effect, who := "credited contribution amounts", what := "available only for foreign country or NATO share of project expenses", refs := [⟨UsLaw.Usc.T10.«s2350i», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2350i», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s2350i», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s2350i», "b/3", some 4⟩, ⟨UsLaw.Usc.T10.«s2350i», "b/4", some 5⟩], quote := "shall be available only for payment" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350i», "b/1", some 2⟩, rules := [{ kind := .effect, who := "credited contribution amounts", what := "available for payments to contractors and suppliers", refs := [⟨UsLaw.Usc.T10.«s2350i», "b", some 1⟩], quote := "Payments to contractors and other suppliers" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350i», "b/2", some 3⟩, rules := [{ kind := .effect, who := "credited contribution amounts", what := "available for damages and costs from performance or cancellation", refs := [⟨UsLaw.Usc.T10.«s2350i», "b", some 1⟩], quote := "Payments for any damages and costs" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350i», "b/3", some 4⟩, rules := [{ kind := .effect, who := "credited contribution amounts", what := "available for program office overhead and administrative costs", refs := [⟨UsLaw.Usc.T10.«s2350i», "b", some 1⟩], quote := "Payments or reimbursements of other program" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350i», "b/4", some 5⟩, rules := [{ kind := .effect, who := "credited contribution amounts", what := "available for refunds to other participants", refs := [⟨UsLaw.Usc.T10.«s2350i», "b", some 1⟩], quote := "Refunds to other participants." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350i», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350i», "c/1", some 7⟩, rules := [{ kind := .definition, who := "cooperative project", what := "jointly managed written arrangement improving conventional defense capabilities sharing costs", scope := "/us/usc/t10/s2350i", refs := [⟨UsLaw.Usc.T10.«s2350i», "c/1/A", some 8⟩, ⟨UsLaw.Usc.T10.«s2350i», "c/1/B", some 9⟩], quote := "The term “cooperative project” means" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350i», "c/1/A", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350i», "c/1/B", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350i», "c/1/B/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350i», "c/1/B/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350i», "c/1/B/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350i», "c/2", some 13⟩, rules := [{ kind := .definition, who := "defense article", what := "meaning given in section 47(3) of Arms Export Control Act", scope := "/us/usc/t10/s2350i", quote := "The term “defense article” has the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350i», "c/3", some 14⟩, rules := [{ kind := .definition, who := "defense service", what := "meaning given in section 47(4) of Arms Export Control Act", scope := "/us/usc/t10/s2350i", quote := "The term “defense service” has the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s2350j : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350j»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "accept cash contributions from designated countries or regional organizations", cond := ["after consultation with Secretary of State"], refs := [⟨UsLaw.Usc.T10.«s2350j», "c", some 2⟩], quote := "may accept cash contributions from any" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish separate account for each contributing country or regional organization", refs := [⟨UsLaw.Usc.T10.«s2350j», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2350j», "c", some 2⟩], quote := "The Secretary of Defense shall establish" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "c/1", some 3⟩, rules := [{ kind := .effect, who := "contributions", what := "available for compensation for local national employees of Department of Defense", refs := [⟨UsLaw.Usc.T10.«s2350j», "a", some 0⟩], quote := "Compensation for local national employees" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "c/2", some 4⟩, rules := [{ kind := .effect, who := "contributions", what := "available for military construction projects in host nation or another country", refs := [⟨UsLaw.Usc.T10.«s2350j», "a", some 0⟩], quote := "Military construction projects of the Department" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "c/3", some 5⟩, rules := [{ kind := .effect, who := "contributions", what := "available for supplies and services in host nation or another country", refs := [⟨UsLaw.Usc.T10.«s2350j», "a", some 0⟩], quote := "Supplies and services of the Department" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "c/4", some 6⟩, rules := [{ kind := .effect, who := "contributions", what := "available for logistical and operational support for armed forces in NATO", refs := [⟨UsLaw.Usc.T10.«s2350j», "a", some 0⟩], quote := "Other logistical and operational support for" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "d/1", some 8⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "use contributions to carry out consistent unauthorized military construction project", refs := [⟨UsLaw.Usc.T10.«s2350j», "b", some 1⟩], quote := "by the Secretary of Defense to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "d/2", some 9⟩, rules := [{ kind := .power, who := "Secretary of a military department", what := "use contributions to carry out military construction project", cond := ["approved by Secretary of Defense"], refs := [⟨UsLaw.Usc.T10.«s2350j», "b", some 1⟩], quote := "by the Secretary of a military" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "e", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "e/1", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit report to congressional defense committees regarding military construction project", refs := [⟨UsLaw.Usc.T10.«s2350j», "d", some 7⟩, ⟨UsLaw.Usc.T10.«s2350j», "e/1/A", some 12⟩, ⟨UsLaw.Usc.T10.«s2350j», "e/1/B", some 13⟩, ⟨UsLaw.Usc.T10.«s2350j», "e/1/C", some 14⟩], quote := "the Secretary of Defense shall submit" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "e/1/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "e/1/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "e/1/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "e/2", some 15⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense or Secretary of military department", what := "commence military construction project", when := "until 14 days after electronic report submission", refs := [⟨UsLaw.Usc.T10.«s2350j», "d", some 7⟩, ⟨UsLaw.Usc.T10.«s2350j», "e/1", some 11⟩], quote := "may not commence a military construction" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "e/3/A", some 17⟩, rules := [{ kind := .exemption, who := "military construction project", what := "exempt from notice and wait requirements", cond := ["declaration of war or national emergency in force"], refs := [⟨UsLaw.Usc.T10.«s2350j», "e/1", some 11⟩, ⟨UsLaw.Usc.T10.«s2350j», "e/2", some 15⟩], quote := "may be carried out without regard" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "e/3/B", some 18⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit notice and estimated cost to congressional defense committees", cond := ["project carried out under subparagraph (A)"], refs := [⟨UsLaw.Usc.T10.«s2350j», "e/3/A", some 17⟩, ⟨UsLaw.Usc.T10.«s2350j», "e/3/B/i", some 19⟩, ⟨UsLaw.Usc.T10.«s2350j», "e/3/B/ii", some 20⟩], quote := "the Secretary of Defense shall submit" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "e/3/B/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "e/3/B/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/1", some 22⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit annual report on burden sharing contributions to appropriate committees", when := "not later than January 15 each year", refs := [⟨UsLaw.Usc.T10.«s2350j», "f/2", some 23⟩], quote := "the Secretary of Defense shall submit" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/2", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/2/A", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/2/B", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/2/C", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/2/D", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/2/D/i", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/2/D/ii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/2/E", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/2/E/i", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/2/E/ii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/2/E/iii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/2/E/iv", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/2/F", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/3", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/3/A", some 37⟩, rules := [{ kind := .definition, who := "appropriate committees of Congress", what := "Senate Armed Services, Foreign Relations, and Appropriations Committees", scope := "f", quote := "the Committee on Armed Services, the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "f/3/B", some 38⟩, rules := [{ kind := .definition, who := "appropriate committees of Congress", what := "House Armed Services, Foreign Affairs, and Appropriations Committees", scope := "f", quote := "the Committee on Armed Services, the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "g", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "g/1", some 40⟩, rules := [{ kind := .definition, who := "other logistical and operational support for the armed forces", what := "reasonable and proper costs for fuel, transportation, protection, utilities, and maintenance", scope := "/us/usc/t10/s2350j", quote := "means the reasonable and proper costs" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350j», "g/2", some 41⟩, rules := [{ kind := .definition, who := "other logistical and operational support for the armed forces", what := "excludes pay, allowances, and normal benefits of members", scope := "/us/usc/t10/s2350j", quote := "does not include pay, allowances, and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
+
+noncomputable def c_s2350k : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350k»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350k», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "accept relocation contributions from foreign nation into separate accounts", refs := [⟨UsLaw.Usc.T10.«s2350k», "b", some 1⟩], quote := "The Secretary of Defense may accept" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350k», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "use relocation contributions only for relocation costs", refs := [⟨UsLaw.Usc.T10.«s2350k», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2350k», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s2350k», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s2350k», "b/3", some 4⟩, ⟨UsLaw.Usc.T10.«s2350k», "b/4", some 5⟩, ⟨UsLaw.Usc.T10.«s2350k», "b/5", some 6⟩, ⟨UsLaw.Usc.T10.«s2350k», "b/6", some 7⟩], quote := "The Secretary may use a contribution" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350k», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350k», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350k», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350k», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350k», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350k», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350k», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350k», "c/1", some 9⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "accept contribution as irrevocable letter of credit", quote := "Irrevocable letter of credit issued by" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350k», "c/2", some 10⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "accept contribution as drawing rights on blocked commercial bank account", quote := "Drawing rights on a commercial bank" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350k», "c/3", some 11⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "accept contribution as cash deposited in Treasury trust fund", quote := "Cash, which shall be deposited in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s2350l : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350l»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "enter reciprocal test facility agreements with foreign countries or organizations", cond := ["with concurrence of Secretary of State"], quote := "may enter into a memorandum of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "b/1", some 2⟩, rules := [{ kind := .effect, who := "test facility user party", what := "charged direct costs incurred by provider party in testing", refs := [⟨UsLaw.Usc.T10.«s2350l», "a", some 0⟩], quote := "The user party shall be charged" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "b/2", some 3⟩, rules := [{ kind := .effect, who := "test facility user party", what := "charged indirect costs only to extent specified in agreement", refs := [⟨UsLaw.Usc.T10.«s2350l», "a", some 0⟩], quote := "The user party may also be" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "determine appropriateness of indirect costs charged by United States", refs := [⟨UsLaw.Usc.T10.«s2350l», "b/2", some 3⟩], quote := "The Secretary of Defense shall determine" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "c/2", some 6⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "delegate indirect cost determination authority only to specified officials", refs := [⟨UsLaw.Usc.T10.«s2350l», "c/1", some 5⟩], quote := "The Secretary may delegate the authority" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "d", some 7⟩, rules := [{ kind := .effect, who := "United States", what := "credit collected test facility funds to paying appropriation accounts", quote := "Amounts collected by the United States" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "e", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "e/1", some 9⟩, rules := [{ kind := .definition, who := "direct cost", what := "readily identified cost that would not have been incurred absent use", scope := "/us/usc/t10/s2350l", refs := [⟨UsLaw.Usc.T10.«s2350l», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2350l», "e/1/A", some 10⟩, ⟨UsLaw.Usc.T10.«s2350l», "e/1/B", some 11⟩], quote := "The term “direct cost”, with respect" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "e/1/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "e/1/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "e/1/B/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "e/1/B/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "e/2", some 14⟩, rules := [{ kind := .definition, who := "indirect cost", what := "cost not readily identified to specific unit of work or output", scope := "/us/usc/t10/s2350l", refs := [⟨UsLaw.Usc.T10.«s2350l», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2350l», "e/2/A", some 15⟩, ⟨UsLaw.Usc.T10.«s2350l», "e/2/B", some 16⟩], quote := "The term “indirect cost”, with respect" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "e/2/A", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "e/2/B", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350l», "e/3", some 17⟩, rules := [{ kind := .definition, who := "test facility", what := "range or facility for testing defense equipment", scope := "/us/usc/t10/s2350l", quote := "The term “test facility” means a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s2350m : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350m»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "authorize participation in Movement Coordination Centre Europe SEOS program", cond := ["with concurrence of Secretary of State"], quote := "may authorize the participation of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "a/2/A", some 3⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "exchange or transfer surface transportation on reimbursable or replacement basis", refs := [⟨UsLaw.Usc.T10.«s2350m», "a/1", some 1⟩], quote := "the reciprocal exchange or transfer of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "a/2/B", some 4⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "exchange surface transportation services of equal value", refs := [⟨UsLaw.Usc.T10.«s2350m», "a/1", some 1⟩], quote := "the exchange of surface transportation services" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure SEOS participation is under written agreement with Movement Coordination Centre", cond := ["with concurrence of Secretary of State"], quote := "shall be in accordance with a" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "b/2", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "notify congressional defense committees of agreement", refs := [⟨UsLaw.Usc.T10.«s2350m», "b/1", some 6⟩], quote := "The Secretary of Defense shall provide" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "b/3", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "specify equitable cost-sharing details if DoD facilities or funds used", refs := [⟨UsLaw.Usc.T10.«s2350m», "b/1", some 6⟩], quote := "the written arrangement or agreement under" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "b/4", some 9⟩, rules := [{ kind := .duty, who := "parties to agreement", what := "liquidate accrued credits or liability through SEOS at least five-yearly", refs := [⟨UsLaw.Usc.T10.«s2350m», "b/1", some 6⟩], quote := "shall require that any accrued credits" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "c/1", some 11⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "pay equitable share of SEOS operating expenses from O&M funds", refs := [⟨UsLaw.Usc.T10.«s2350m», "b", some 5⟩], quote := "pay the equitable share of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "c/2", some 12⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "assign military or civilian personnel to Movement Coordination Centre Europe", refs := [⟨UsLaw.Usc.T10.«s2350m», "b", some 5⟩], quote := "assign members of the armed forces" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "d", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "d/1", some 14⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "credit received SEOS amounts to obligation appropriation, fund, or account", quote := "the appropriation, fund, or account used" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "d/2", some 15⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "credit received SEOS amounts to currently available appropriation, fund, or account", quote := "an appropriate appropriation, fund, or account" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "e", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "e/1", some 17⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit annual report on SEOS participation to congressional defense committees", when := "within 30 days after fiscal year end", refs := [⟨UsLaw.Usc.T10.«s2350m», "e/2", some 18⟩], quote := "the Secretary of Defense shall submit" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "e/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "e/2/A", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "e/2/B", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350m», "f", some 21⟩, rules := [{ kind := .other, who := "Congress", what := "section does not authorize foreign sealift violating section 2631", refs := [⟨UsLaw.Usc.T10.«s2631», "", none⟩], quote := "Nothing in this section may be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s2350n : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350n»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350n», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "authorize establishment of and participation in NATO Joint Force Command", quote := "The Secretary of Defense shall authorize" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350n», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "use Department of Defense facilities and equipment to support Joint Force Command", quote := "The Secretary may use facilities and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350n», "c", some 2⟩, rules := [{ kind := .effect, who := "Department of Defense", what := "authorized appropriations available to carry out section", quote := "Amounts authorized to be appropriated to" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s2142 : Coverage :=
-  { sec := UsLaw.Usc.T10.«s2142»,
+noncomputable def c_s2350o : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350o»,
     items := [
-      { loc := ⟨UsLaw.Usc.T10.«s2142», "a/1", some 1⟩, rules := [{ kind := .right, who := "enlisted person", what := "receive educational assistance under program at enlistment", cond := ["meets eligibility requirements"], exc := ["a/3"], refs := [⟨UsLaw.Usc.T10.«s2142», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2142», "b", some 6⟩], quote := "shall, subject to paragraph (3)," }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2142», "a/2", some 2⟩, rules := [{ kind := .effect, who := "entitled person", what := "educational assistance duration equals one academic year per enlistment year", amt := "max 4 years", quote := "The period of educational assistance to" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2142», "a/3/A", some 4⟩, rules := [{ kind := .prohibition, who := "discharged member", what := "not entitled to assistance if released before two active years", exc := ["under other than honorable conditions"], quote := "is not entitled to educational assistance" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2142», "a/3/B", some 5⟩, rules := [{ kind := .prohibition, who := "member", what := "not use educational assistance before completing two active years", amt := "2 years active service", quote := "may not be used until a" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2142», "b", some 6⟩, rules := [{ kind := .duty, who := "Secretary concerned", what := "limit eligibility to individuals meeting paragraphs (1) through (3)", refs := [⟨UsLaw.Usc.T10.«s2142», "b/1", some 7⟩, ⟨UsLaw.Usc.T10.«s2142», "b/2", some 8⟩, ⟨UsLaw.Usc.T10.«s2142», "b/3", some 9⟩], quote := "shall limit eligibility to persons who" }] },
-      { loc := ⟨UsLaw.Usc.T10.«s2142», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2142», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T10.«s2142», "b/3", some 9⟩, rules := [] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Usc.T10.«s2350o», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350o», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "authorize DoD participation in air refueling and transportation programs", refs := [⟨UsLaw.Usc.T10.«s2350o», "a/3/A", some 6⟩, ⟨UsLaw.Usc.T10.«s2350o», "a/3/B", some 7⟩], quote := "may authorize the participation" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350o», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350o», "a/2/A", some 3⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "exchange or transfer air services on reimbursable basis or replacement-in-kind", quote := "reciprocal exchange or transfer of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350o», "a/2/B", some 4⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "exchange air refueling and transportation services of equal value", quote := "exchange of air refueling and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350o», "a/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350o», "a/3/A", some 6⟩, rules := [{ kind := .prohibition, who := "Department of Defense", what := "exceed total balance of 500 executed flight hours", amt := "500 hours", refs := [⟨UsLaw.Usc.T10.«s2350o», "a/1", some 1⟩], quote := "may not exceed a total" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350o», "a/3/B", some 7⟩, rules := [{ kind := .prohibition, who := "Department of Defense", what := "exceed balance of 200 executed air refueling flight hours", amt := "200 hours", refs := [⟨UsLaw.Usc.T10.«s2350o», "a/1", some 1⟩], quote := "may not exceed 200 hours" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350o», "b", some 8⟩, rules := [{ kind := .duty, who := "Department of Defense", what := "participate only under written arrangement or agreement", refs := [⟨UsLaw.Usc.T10.«s2350o», "a/1", some 1⟩], quote := "shall be in accordance with" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350o», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350o», "c/1", some 10⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "pay DoD equitable share of program costs from O&M funds", refs := [⟨UsLaw.Usc.T10.«s2350o», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2350o», "b", some 8⟩], quote := "pay the equitable share of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350o», "c/2", some 11⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "assign military or DoD civilian personnel to fulfill obligations", refs := [⟨UsLaw.Usc.T10.«s2350o», "b", some 8⟩], quote := "assign members of the armed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def all : List Coverage := [c_s1704, c_s1705, c_s1706, c_s1707, c_s1721, c_s1722, c_s1722a, c_s1722b, c_s1723, c_s1724, c_s1725, c_s1731, c_s1732, c_s1733, c_s1734, c_s1735, c_s1737, c_s1741, c_s1742, c_s1743, c_s1745, c_s1746, c_s1746a, c_s1747, c_s1748, c_s1749, c_s1761, c_s1762, c_s1764, c_s1765, c_s1766, c_s1781, c_s1781a, c_s1781b, c_s1781c, c_s1782, c_s1783, c_s1784, c_s1784a, c_s1785, c_s1786, c_s1787, c_s1788, c_s1788a, c_s1789, c_s1790, c_s1791, c_s1792, c_s1793, c_s1794, c_s1795, c_s1796, c_s1797, c_s1798, c_s1799, c_s1800, c_s2001, c_s2002, c_s2003, c_s2004, c_s2004a, c_s2004b, c_s2004c, c_s2005, c_s2006, c_s2006a, c_s2007, c_s2008, c_s2009, c_s2010, c_s2012, c_s2013, c_s2014, c_s2015, c_s2016, c_s2017, c_s2031, c_s2032, c_s2033, c_s2034, c_s2035, c_s2036, c_s2101, c_s2102, c_s2103, c_s2103a, c_s2104, c_s2105, c_s2106, c_s2107, c_s2107a, c_s2108, c_s2109, c_s2110, c_s2111, c_s2111a, c_s2111b, c_s2112, c_s2112a, c_s2113, c_s2113a, c_s2113b, c_s2114, c_s2114a, c_s2115, c_s2116, c_s2120, c_s2121, c_s2122, c_s2123, c_s2124, c_s2125, c_s2126, c_s2127, c_s2128, c_s2130a, c_s2131, c_s2138, c_s2141, c_s2142]
+noncomputable def c_s2350p : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350p»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "enter agreement for interchangeable nonreimbursable patient movement personnel and equipment", refs := [⟨UsLaw.Usc.T10.«s2350p», "b/1", some 7⟩], quote := "enter into a bilateral or multilateral" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "a/2/A", some 3⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "enter agreement for reciprocal recognition of patient movement credentials", refs := [⟨UsLaw.Usc.T10.«s2350p», "b/1", some 7⟩], quote := "reciprocal recognition and acceptance of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "a/2/B", some 4⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "enter agreement for reciprocal recognition of patient movement equipment certifications", refs := [⟨UsLaw.Usc.T10.«s2350p», "b/1", some 7⟩], quote := "national certifications, approvals, and licenses" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "a/3", some 5⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "enter agreement accepting agreed standards for patient movement services", refs := [⟨UsLaw.Usc.T10.«s2350p», "b/1", some 7⟩], quote := "acceptance of agreed-upon standards" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "b/1/A", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "certify partner country credentials and equipment meet US standards", refs := [⟨UsLaw.Usc.T10.«s2350p», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2350p», "b/1/B", some 9⟩], quote := "certify in writing that the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "b/1/B", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "certify partner country care level is comparable to or better", refs := [⟨UsLaw.Usc.T10.«s2350p», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2350p», "b/1/A", some 8⟩], quote := "provide for a level of care" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "b/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "b/2/A", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit certification to appropriate congressional committees within 15 days", refs := [⟨UsLaw.Usc.T10.«s2350p», "b/1", some 7⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/1", some 15⟩], quote := "submitted to the appropriate committees" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "b/2/B", some 12⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "review and recertify partner country at least annually", refs := [⟨UsLaw.Usc.T10.«s2350p», "b/1", some 7⟩], quote := "reviewed and recertified by the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "c", some 13⟩, rules := [{ kind := .effect, who := "Department of Defense", what := "suspend use of partner country personnel or equipment until recertified", cond := ["unable to recertify under subsection (b)(2)(B)"], refs := [⟨UsLaw.Usc.T10.«s2350p», "b/2/B", some 12⟩, ⟨UsLaw.Usc.T10.«s2350p», "a", some 0⟩], quote := "shall be suspended until the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "d/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "d/1/A", some 16⟩, rules := [{ kind := .definition, who := "appropriate committees of Congress", what := "congressional defense committees", refs := [⟨UsLaw.Usc.T10.«s2350p», "d/1/B", some 17⟩], quote := "congressional defense committees" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "d/1/B", some 17⟩, rules := [{ kind := .definition, who := "appropriate committees of Congress", what := "Senate Foreign Relations and House Foreign Affairs committees", refs := [⟨UsLaw.Usc.T10.«s2350p», "d/1/A", some 16⟩], quote := "Committee on Foreign Relations of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "d/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "d/2/A", some 19⟩, rules := [{ kind := .definition, who := "partner country", what := "member country of NATO", refs := [⟨UsLaw.Usc.T10.«s2350p», "d/2/B", some 20⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/C", some 21⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/D", some 22⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/E", some 23⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/F", some 24⟩], quote := "member country of the North" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "d/2/B", some 20⟩, rules := [{ kind := .definition, who := "partner country", what := "Australia", refs := [⟨UsLaw.Usc.T10.«s2350p», "d/2/A", some 19⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/C", some 21⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/D", some 22⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/E", some 23⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/F", some 24⟩], quote := "Australia" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "d/2/C", some 21⟩, rules := [{ kind := .definition, who := "partner country", what := "Japan", refs := [⟨UsLaw.Usc.T10.«s2350p», "d/2/A", some 19⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/B", some 20⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/D", some 22⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/E", some 23⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/F", some 24⟩], quote := "Japan" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "d/2/D", some 22⟩, rules := [{ kind := .definition, who := "partner country", what := "New Zealand", refs := [⟨UsLaw.Usc.T10.«s2350p», "d/2/A", some 19⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/B", some 20⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/C", some 21⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/E", some 23⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/F", some 24⟩], quote := "New Zealand" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "d/2/E", some 23⟩, rules := [{ kind := .definition, who := "partner country", what := "Republic of Korea", refs := [⟨UsLaw.Usc.T10.«s2350p», "d/2/A", some 19⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/B", some 20⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/C", some 21⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/D", some 22⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/F", some 24⟩], quote := "The Republic of Korea" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "d/2/F", some 24⟩, rules := [{ kind := .definition, who := "partner country", what := "any other country designated by Secretary of Defense with State concurrence", refs := [⟨UsLaw.Usc.T10.«s2350p», "d/2/A", some 19⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/B", some 20⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/C", some 21⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/D", some 22⟩, ⟨UsLaw.Usc.T10.«s2350p», "d/2/E", some 23⟩], quote := "Any other country designated as" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350p», "d/3", some 25⟩, rules := [{ kind := .definition, who := "patient movement", what := "act or process of moving patients to obtain medical or dental care", quote := "act or process of moving" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s2350q : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350q»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "accept Host Nation designation and carry out NATO project", cond := ["United States designated as Host Nation"], quote := "may accept such designation and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "fund accepted project expenditures with contributions under subsection (c)", refs := [⟨UsLaw.Usc.T10.«s2350q», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2350q», "c", some 5⟩], quote := "contributions under subsection (c)" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "b/2", some 3⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "fund accepted project expenditures with DoD Program appropriations", cond := ["directed by NATO to apply appropriations"], refs := [⟨UsLaw.Usc.T10.«s2350q», "a", some 0⟩], quote := "appropriations of the Department of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "b/3", some 4⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "fund accepted project expenditures with combination of contributions and appropriations", refs := [⟨UsLaw.Usc.T10.«s2350q», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2350q», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s2350q», "b/2", some 3⟩], quote := "any combination of amounts described" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "c/1", some 6⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "accept contributions from NATO and member nations for project", refs := [⟨UsLaw.Usc.T10.«s2350q», "a", some 0⟩], quote := "accept contributions from the North" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "c/2", some 7⟩, rules := [{ kind := .procedure, who := "Department of Defense", what := "place contributions in project account available until expended", refs := [⟨UsLaw.Usc.T10.«s2350q», "c/1", some 6⟩], quote := "placed in an account established" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "c/3/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "c/3/A/i", some 10⟩, rules := [{ kind := .procedure, who := "Department of Defense", what := "credit reimbursement contributions to unexpired project appropriations", cond := ["project previously completed", "appropriations unexpired"], refs := [⟨UsLaw.Usc.T10.«s2350q», "c/1", some 6⟩], quote := "appropriations used for the project" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "c/3/A/ii", some 11⟩, rules := [{ kind := .procedure, who := "Department of Defense", what := "credit reimbursement contributions to Program appropriations if original expired", cond := ["project previously completed", "appropriations expired"], refs := [⟨UsLaw.Usc.T10.«s2350q», "c/1", some 6⟩, ⟨UsLaw.Usc.T10.«s2350q», "c/3/A/i", some 10⟩], quote := "appropriations for the Program, if" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "c/3/B", some 12⟩, rules := [{ kind := .effect, who := "funds credited under subparagraph (A)", what := "merge and remain available for same purposes and duration as account", refs := [⟨UsLaw.Usc.T10.«s2350q», "c/3/A", some 9⟩], quote := "merge with and remain available" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "d", some 13⟩, rules := [{ kind := .power, who := "designated DoD construction agent", what := "recognize NATO project authorization amounts as budgetary resources to obligate", refs := [⟨UsLaw.Usc.T10.«s2350q», "a", some 0⟩], quote := "recognize the North Atlantic Treaty" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "e", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "e/1", some 15⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "fund shortfall and conjunctive requirements from unobligated Program military construction funds", cond := ["NATO does not contribute all costs", "national interest determination"], refs := [⟨UsLaw.Usc.T10.«s2350q», "a", some 0⟩], quote := "fund such costs, and undertake" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "e/2", some 16⟩, rules := [{ kind := .effect, who := "funds used under paragraph (1)", what := "available in addition to or in place of other funding sources", refs := [⟨UsLaw.Usc.T10.«s2350q», "e/1", some 15⟩], quote := "addition to or in place" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350q», "f", some 17⟩, rules := [{ kind := .definition, who := "authorized expenditures", what := "project expenses for which NATO has agreed to contribute funding", quote := "project expenses for which the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s2350r : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350r»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350r», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Secretary of Defense", what := "use up to $55,000,000 Army O&M funds for NATO Command purposes", amt := "$55,000,000", refs := [⟨UsLaw.Usc.T10.«s2350r», "b", some 1⟩], quote := "use up to $55,000,000, to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350r», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350r», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "provide funds to NATO Command to improve partner SOF coordination", refs := [⟨UsLaw.Usc.T10.«s2350r», "a", some 0⟩], quote := "provide funds for the NATO" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350r», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "provide funds to NATO Command to facilitate joint SOF operations", refs := [⟨UsLaw.Usc.T10.«s2350r», "a", some 0⟩], quote := "facilitate joint operations by the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350r», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "provide funds to NATO Command to support SOF C3 capabilities", refs := [⟨UsLaw.Usc.T10.«s2350r», "a", some 0⟩], quote := "support special operations forces peculiar" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350r», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "provide funds to NATO Command to promote SOF intelligence requirements", refs := [⟨UsLaw.Usc.T10.«s2350r», "a", some 0⟩], quote := "promote special operations forces intelligence" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350r», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "provide funds to NATO Command to promote SOF interoperability", refs := [⟨UsLaw.Usc.T10.«s2350r», "a", some 0⟩], quote := "promote interoperability through the development" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2350s : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350s»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350s», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "contribute up to $200,000,000 to NATO Innovation Fund", amt := "$200,000,000", refs := [⟨UsLaw.Usc.T10.«s2350s», "b/2", some 3⟩], quote := "contribute to the NATO Innovation" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350s», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350s», "b/1", some 2⟩, rules := [{ kind := .definition, who := "NATO", what := "North Atlantic Treaty Organization", quote := "North Atlantic Treaty Organization" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350s», "b/2", some 3⟩, rules := [{ kind := .definition, who := "NATO Innovation Fund", what := "NATO venture capital fund providing secure investment in dual-use technology", quote := "multi-sovereign, investment venture capital" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2350t : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2350t»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "enter formal agreements with Five Eyes countries on military medical cooperation", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2", some 7⟩], quote := "enter into a bilateral or" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/1/A", some 3⟩, rules := [{ kind := .definition, who := "Five Eyes countries", what := "Australia", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/1/C", some 5⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/1/D", some 6⟩], quote := "Australia" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/1/B", some 4⟩, rules := [{ kind := .definition, who := "Five Eyes countries", what := "Canada", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/1/C", some 5⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/1/D", some 6⟩], quote := "Canada" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/1/C", some 5⟩, rules := [{ kind := .definition, who := "Five Eyes countries", what := "New Zealand", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/1/D", some 6⟩], quote := "New Zealand" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/1/D", some 6⟩, rules := [{ kind := .definition, who := "Five Eyes countries", what := "United Kingdom", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/1/C", some 5⟩], quote := "The United Kingdom" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/2/A", some 8⟩, rules := [{ kind := .definition, who := "military medical cooperation", what := "information exchange", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/2/B", some 9⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/C", some 10⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/D", some 11⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/E", some 12⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/F", some 13⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/G", some 14⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/H", some 15⟩], quote := "Information exchange" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/2/B", some 9⟩, rules := [{ kind := .definition, who := "military medical cooperation", what := "medical interoperability including health care personnel credentialing", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/2/A", some 8⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/C", some 10⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/D", some 11⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/E", some 12⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/F", some 13⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/G", some 14⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/H", some 15⟩], quote := "Medical interoperability, including credentialing" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/2/C", some 10⟩, rules := [{ kind := .definition, who := "military medical cooperation", what := "medical education, training, exercises, and evaluation", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/2/A", some 8⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/B", some 9⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/D", some 11⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/E", some 12⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/F", some 13⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/G", some 14⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/H", some 15⟩], quote := "Medical education, training, exercises," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/2/D", some 11⟩, rules := [{ kind := .definition, who := "military medical cooperation", what := "medical research, development, trials, and evaluation", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/2/A", some 8⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/B", some 9⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/C", some 10⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/E", some 12⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/F", some 13⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/G", some 14⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/H", some 15⟩], quote := "Medical research, development, trials," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/2/E", some 12⟩, rules := [{ kind := .definition, who := "military medical cooperation", what := "biodefense including prevention, preparation, response, and investigation", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/2/A", some 8⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/B", some 9⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/C", some 10⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/D", some 11⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/F", some 13⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/G", some 14⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/H", some 15⟩], quote := "Biodefense, including with respect" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/2/F", some 13⟩, rules := [{ kind := .definition, who := "military medical cooperation", what := "medical logistics including recognition of MedCM, drugs, and equipment", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/2/A", some 8⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/B", some 9⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/C", some 10⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/D", some 11⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/E", some 12⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/G", some 14⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/H", some 15⟩], quote := "Medical logistics, including the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/2/G", some 14⟩, rules := [{ kind := .definition, who := "military medical cooperation", what := "patient movement", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/2/A", some 8⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/B", some 9⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/C", some 10⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/D", some 11⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/E", some 12⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/F", some 13⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/H", some 15⟩], quote := "Patient movement" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/2/H", some 15⟩, rules := [{ kind := .definition, who := "military medical cooperation", what := "any other areas for cooperation designated by Secretary of Defense", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/2/A", some 8⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/B", some 9⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/C", some 10⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/D", some 11⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/E", some 12⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/F", some 13⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/2/G", some 14⟩], quote := "Any other areas for" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/3/A", some 17⟩, rules := [{ kind := .definition, who := "military medicine", what := "combat casualty care including trauma", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/3/B", some 18⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/C", some 19⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/D", some 20⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/E", some 21⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/F", some 22⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/G", some 23⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/H", some 24⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/I", some 25⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/J", some 26⟩], quote := "Combat casualty care including" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/3/B", some 18⟩, rules := [{ kind := .definition, who := "military medicine", what := "military infectious disease", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/3/A", some 17⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/C", some 19⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/D", some 20⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/E", some 21⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/F", some 22⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/G", some 23⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/H", some 24⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/I", some 25⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/J", some 26⟩], quote := "Military infectious disease" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/3/C", some 19⟩, rules := [{ kind := .definition, who := "military medicine", what := "chemical, biological, radiological, and nuclear medical support", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/3/A", some 17⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/B", some 18⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/D", some 20⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/E", some 21⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/F", some 22⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/G", some 23⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/H", some 24⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/I", some 25⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/J", some 26⟩], quote := "Chemical, biological, radiological, and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/3/D", some 20⟩, rules := [{ kind := .definition, who := "military medicine", what := "deployed health care delivery", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/3/A", some 17⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/B", some 18⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/C", some 19⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/E", some 21⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/F", some 22⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/G", some 23⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/H", some 24⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/I", some 25⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/J", some 26⟩], quote := "Deployed health care delivery" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/3/E", some 21⟩, rules := [{ kind := .definition, who := "military medicine", what := "public health, health readiness, and force health protection", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/3/A", some 17⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/B", some 18⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/C", some 19⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/D", some 20⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/F", some 22⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/G", some 23⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/H", some 24⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/I", some 25⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/J", some 26⟩], quote := "Public health, health readiness," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/3/F", some 22⟩, rules := [{ kind := .definition, who := "military medicine", what := "mental health", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/3/A", some 17⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/B", some 18⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/C", some 19⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/D", some 20⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/E", some 21⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/G", some 23⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/H", some 24⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/I", some 25⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/J", some 26⟩], quote := "Mental health" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/3/G", some 23⟩, rules := [{ kind := .definition, who := "military medicine", what := "humanitarian response", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/3/A", some 17⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/B", some 18⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/C", some 19⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/D", some 20⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/E", some 21⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/F", some 22⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/H", some 24⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/I", some 25⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/J", some 26⟩], quote := "Humanitarian response" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/3/H", some 24⟩, rules := [{ kind := .definition, who := "military medicine", what := "anomalous health incidents", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/3/A", some 17⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/B", some 18⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/C", some 19⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/D", some 20⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/E", some 21⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/F", some 22⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/G", some 23⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/I", some 25⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/J", some 26⟩], quote := "Anomalous health incidents" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/3/I", some 25⟩, rules := [{ kind := .definition, who := "military medicine", what := "mass casualty management", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/3/A", some 17⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/B", some 18⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/C", some 19⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/D", some 20⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/E", some 21⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/F", some 22⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/G", some 23⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/H", some 24⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/J", some 26⟩], quote := "Mass casualty management" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2350t», "b/3/J", some 26⟩, rules := [{ kind := .definition, who := "military medicine", what := "any other areas of military medicine designated by Secretary of Defense", refs := [⟨UsLaw.Usc.T10.«s2350t», "b/3/A", some 17⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/B", some 18⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/C", some 19⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/D", some 20⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/E", some 21⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/F", some 22⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/G", some 23⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/H", some 24⟩, ⟨UsLaw.Usc.T10.«s2350t», "b/3/I", some 25⟩], quote := "Any other areas of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s236 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s236»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s236», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit consolidated personal protection equipment budget justification display", refs := [⟨UsLaw.Usc.T10.«s221», "", none⟩], quote := "The Secretary of Defense shall submit to Congress" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include amount for personal protection equipment in display", refs := [⟨UsLaw.Usc.T10.«s236», "a", some 0⟩], quote := "The amount for personal protection equipment included" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include description of personal protection equipment planned by military department", refs := [⟨UsLaw.Usc.T10.«s236», "a", some 0⟩], quote := "A brief description of each category" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "b/3/A", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include appropriations account, budget activity, and subactivity group", refs := [⟨UsLaw.Usc.T10.«s236», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s236», "b/3", some 4⟩], quote := "the relevant appropriations account, budget activity" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "b/3/B", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include funding profile, cost, quantities, and five-year projected investments", refs := [⟨UsLaw.Usc.T10.«s236», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s236», "b/3", some 4⟩], quote := "the funding profile for the fiscal year" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "b/4/A", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include account, program, project or activity, element, and line number", refs := [⟨UsLaw.Usc.T10.«s236», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s236», "b/4", some 7⟩], quote := "the relevant appropriations account, program, project" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "b/4/B", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include funding profile and five-year projected investments", refs := [⟨UsLaw.Usc.T10.«s236», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s236», "b/4", some 7⟩], quote := "the funding profile for the fiscal year as requested" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "c/1", some 11⟩, rules := [{ kind := .definition, who := "budget", what := "meaning given in [ref]", quote := "have the meaning given those terms" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "c/2/A", some 13⟩, rules := [{ kind := .definition, who := "category of personal protection equipment", what := "body armor components", refs := [⟨UsLaw.Usc.T10.«s236», "c/2", some 12⟩], quote := "Body armor components." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "c/2/B", some 14⟩, rules := [{ kind := .definition, who := "category of personal protection equipment", what := "combat helmets", refs := [⟨UsLaw.Usc.T10.«s236», "c/2", some 12⟩], quote := "Combat helmets." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "c/2/C", some 15⟩, rules := [{ kind := .definition, who := "category of personal protection equipment", what := "combat protective eyewear", refs := [⟨UsLaw.Usc.T10.«s236», "c/2", some 12⟩], quote := "Combat protective eyewear." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s236», "c/2/D", some 16⟩, rules := [{ kind := .definition, who := "category of personal protection equipment", what := "other items determined appropriate by the Secretary", refs := [⟨UsLaw.Usc.T10.«s236», "c/2", some 12⟩], quote := "Other items as determined appropriate by the Secretary." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s237 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s237»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s237», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit reserve component embedded mental health provider budget justification display", quote := "The Secretary of Defense shall submit to Congress" }] }],
+    worded := [none] }
+
+noncomputable def c_s238 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s238»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s238», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s238», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit display including major force program category for cyber forces", when := "for fiscal year 2021 and thereafter", refs := [⟨UsLaw.Usc.T10.«s238», "a", some 0⟩], quote := "a major force program category for the five-year" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s238», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit display including program elements for cyber forces", when := "for fiscal year 2021 and thereafter", refs := [⟨UsLaw.Usc.T10.«s238», "a", some 0⟩], quote := "program elements for the cyber mission forces" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s238», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "waive subsection (a) requirement for fiscal year 2021", cond := ["unable to comply", "establishes plan for fiscal year 2022"], refs := [⟨UsLaw.Usc.T10.«s238», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s238», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s238», "b/2", some 5⟩], quote := "The Secretary may waive the requirement" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s238», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s238», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s238», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s238», "c/1", some 7⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "provide displays electronically within 5 days of President's budget submission", refs := [⟨UsLaw.Usc.T10.«s238», "a", some 0⟩], quote := "in electronic format not later than five days" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s238», "c/2", some 8⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "provide displays in print within 21 days of President's budget submission", refs := [⟨UsLaw.Usc.T10.«s238», "a", some 0⟩], quote := "in print format not later than 21 days" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s2385 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2385»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2385», "", none⟩, rules := [{ kind := .prohibition, who := "taxing authority", what := "impose tax on firearms, pistols, revolvers, shells, or cartridges", cond := ["bought with funds appropriated for military department"], quote := "No tax on the sale" }] }],
+    worded := [none] }
+
+noncomputable def c_s2387 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2387»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2387», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "require contract working dog transfer to 341st Training Squadron after service", refs := [⟨UsLaw.Usc.T10.«s2387», "b", some 1⟩], quote := "Each contract entered into by" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2387», "b", some 1⟩, rules := [{ kind := .effect, who := "contract working dog", what := "service life terminates only upon contracting officer's specified determinations", refs := [⟨UsLaw.Usc.T10.«s2387», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2387», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s2387», "b/2", some 3⟩], quote := "service life of a contract" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2387», "b/1", some 2⟩, rules := [{ kind := .effect, who := "contracting officer", what := "determine dog's final contractual obligation preceding transfer is with DoD", refs := [⟨UsLaw.Usc.T10.«s2387», "b", some 1⟩], quote := "final contractual obligation of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2387», "b/2", some 3⟩, rules := [{ kind := .effect, who := "contracting officer", what := "determine dog cannot be used by other Federal agency", refs := [⟨UsLaw.Usc.T10.«s2387», "b", some 1⟩], quote := "cannot be used by another" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2387», "c", some 4⟩, rules := [{ kind := .definition, who := "contract working dog", what := "dog performing DoD service and trained/kenneled by contracting entity", refs := [⟨UsLaw.Usc.T10.«s2387», "c/1", some 5⟩, ⟨UsLaw.Usc.T10.«s2387», "c/2", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2387», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2387», "c/2", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2388 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2388»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2388», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "grant facility security clearance when senior management official lacks clearance", cond := ["all criteria of paragraphs (1) through (4) are met"], refs := [⟨UsLaw.Usc.T10.«s2388», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2388», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2388», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s2388», "a/4", some 4⟩], quote := "may grant a security clearance" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2388», "a/1", some 1⟩, rules := [{ kind := .effect, who := "covered company", what := "appoint cleared official to act as facility senior management official", refs := [⟨UsLaw.Usc.T10.«s2388», "a", some 0⟩], quote := "appointed a senior officer, director," }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2388», "a/2", some 2⟩, rules := [{ kind := .effect, who := "covered company", what := "ensure uncleared officials have no access to classified information", refs := [⟨UsLaw.Usc.T10.«s2388», "a", some 0⟩], quote := "will not have access to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2388», "a/3", some 3⟩, rules := [{ kind := .effect, who := "covered company", what := "certify appointed cleared official has independent authority for facility", refs := [⟨UsLaw.Usc.T10.«s2388», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2388», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2388», "a/2", some 2⟩], quote := "certified to the Secretary that" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2388», "a/4", some 4⟩, rules := [{ kind := .effect, who := "facility of covered company", what := "meet all clearance requirements except uncleared senior management official", refs := [⟨UsLaw.Usc.T10.«s2388», "a", some 0⟩], quote := "meets all of the requirements" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2388», "b", some 5⟩, rules := [{ kind := .definition, who := "covered company", what := "company contracting with DoD, assisting DoD, or requiring facility for classified info", quote := "company that has entered into" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s2389 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2389»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2389», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure insensitive munitions are safe throughout development and fielding", quote := "ensure, to the extent practicable," }] }],
+    worded := [none] }
+
+noncomputable def c_s239 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s239»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s239», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish unified major force program for national security space programs", quote := "The Secretary of Defense shall establish a unified" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit national security space program budget report within 30 days", when := "fiscal years 2017 through 2021", quote := "the Secretary of Defense shall submit to the congressional" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239», "b/2/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239», "b/2/A/i", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include budget comparison in national security space programs report", refs := [⟨UsLaw.Usc.T10.«s239», "b/1", some 2⟩], quote := "a comparison between that budget, the previous" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239», "b/2/A/ii", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include line item identification for program funding in report", refs := [⟨UsLaw.Usc.T10.«s239», "b/1", some 2⟩], quote := "the specific identification, as a budgetary line" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239», "b/2/B", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include assessment of budget changes, priorities, challenges, and risks", refs := [⟨UsLaw.Usc.T10.«s239», "b/1", some 2⟩], quote := "An assessment of the budget, including significant" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239», "b/2/C", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include any additional matters determined appropriate", refs := [⟨UsLaw.Usc.T10.«s239», "b/1", some 2⟩], quote := "Any additional matters the Secretary determines appropriate." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239», "b/3", some 9⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "submit report in unclassified form with optional classified annex", refs := [⟨UsLaw.Usc.T10.«s239», "b/1", some 2⟩], quote := "Each report under paragraph (1) shall be submitted" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239», "c/1", some 11⟩, rules := [{ kind := .definition, who := "budget", what := "budget for fiscal year submitted by President under [ref]", quote := "budget for that fiscal year that is submitted" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239», "c/2", some 12⟩, rules := [{ kind := .definition, who := "defense budget materials", what := "materials submitted to Congress by Secretary supporting fiscal year budget", quote := "materials submitted to Congress by the Secretary" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s2390 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2390»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2390», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "anyone", what := "sell Prepositioned Material, decrement stock, or War Reserve Stocks outside DoD", exc := ["provided in subsections (b) or (c)"], refs := [⟨UsLaw.Usc.T10.«s2390», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2390», "b", some 3⟩, ⟨UsLaw.Usc.T10.«s2390», "c/1", some 7⟩, ⟨UsLaw.Usc.T10.«s2390», "c/2", some 8⟩], quote := "sale outside the Department of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2390», "a/2", some 2⟩, rules := [{ kind := .definition, who := "decrement stock", what := "stock needed to bring armed forces from peacetime to combat readiness", quote := "stock as is needed to" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2390», "b", some 3⟩, rules := [{ kind := .power, who := "President", what := "authorize sale outside DoD of stock described in subsection (a)", cond := ["crisis affects security, sale best interest, and replenishment plan reported"], refs := [⟨UsLaw.Usc.T10.«s2390», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2390», "b/1", some 4⟩, ⟨UsLaw.Usc.T10.«s2390», "b/2", some 5⟩], quote := "may authorize the sale outside" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2390», "b/1", some 4⟩, rules := [{ kind := .effect, who := "President", what := "determine international crisis exists and sale is in US best interests", refs := [⟨UsLaw.Usc.T10.«s2390», "b", some 3⟩], quote := "determines that there is an" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2390», "b/2", some 5⟩, rules := [{ kind := .duty, who := "President", what := "report replenishment plan to Congress within 60 days of transfer", refs := [⟨UsLaw.Usc.T10.«s2390», "b", some 3⟩], quote := "reports to the Congress not" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2390», "c/1", some 7⟩, rules := [{ kind := .exemption, who := "designated replacement or elimination stocks", what := "section 2390 sale prohibition", refs := [⟨UsLaw.Usc.T10.«s2390», "a/1", some 1⟩], quote := "Nothing in this section shall" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2390», "c/2", some 8⟩, rules := [{ kind := .exemption, who := "equipment transfers to NATO members", what := "section 2390 transfer or sale prohibition", refs := [⟨UsLaw.Usc.T10.«s2390», "a/1", some 1⟩], quote := "preclude the transfer or sale" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8] }
+
+noncomputable def c_s2391 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2391»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "conduct reuse studies and environmental impact statements", cond := ["installation candidate for closure", "suitable for specific beneficial use"], refs := [⟨UsLaw.Usc.T10.«s2391», "a", some 0⟩], quote := "may conduct such studies" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "provide adjustment and diversification assistance to governments", cond := ["action likely adverse", "or resilience utility impaired"], refs := [⟨UsLaw.Usc.T10.«s2391», "b/1", some 2⟩], quote := "may make grants, conclude cooperative" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "provide assistance for establishment or expansion", exc := ["impact assistance unavailable", "assignment exceeds threshold"], refs := [⟨UsLaw.Usc.T10.«s2391», "b/1", some 2⟩], quote := "assistance may be made under paragraph (1) only if" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "provide assistance under paragraph (1)", exc := ["action has direct and significant adverse impact"], refs := [⟨UsLaw.Usc.T10.«s2391», "b/1", some 2⟩], quote := "assistance may be made under paragraph (1) only if" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/4/A", some 6⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "assist governments to carry out diversification programs", cond := ["eligible for assistance under paragraph (1)"], refs := [⟨UsLaw.Usc.T10.«s2391», "b/1", some 2⟩], quote := "may also make grants, conclude" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/4/B", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish criteria for selection of diversification programs", refs := [⟨UsLaw.Usc.T10.«s2391», "b/4/A", some 6⟩], quote := "shall establish criteria for the selection" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/4/B/i", some 8⟩, rules := [{ kind := .duty, who := "State or local government", what := "provide at least 10 percent non-Federal funding", amt := ">= 10%", refs := [⟨UsLaw.Usc.T10.«s2391», "b/4/B", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/4/B/ii", some 9⟩, rules := [{ kind := .duty, who := "State or local government", what := "provide business planning and market exploration services", refs := [⟨UsLaw.Usc.T10.«s2391», "b/4/B", some 7⟩], quote := "to provide business planning and market" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/4/B/iii", some 10⟩, rules := [{ kind := .duty, who := "State or local government", what := "provide training counseling and placement services", refs := [⟨UsLaw.Usc.T10.«s2391», "b/4/B", some 7⟩], quote := "to provide training, counseling, and placement" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/4/C", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "carry out paragraph in coordination with Commerce", refs := [⟨UsLaw.Usc.T10.«s2391», "b/4", some 5⟩], quote := "shall carry out this paragraph in coordination" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/5/A", some 13⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "assist planning if area depends on defense expenditures", cond := ["area economy or population dependent on defense"], refs := [⟨UsLaw.Usc.T10.«s2391», "b/1", some 2⟩], quote := "may also make grants, conclude cooperative" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/5/B", some 14⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "assist government in enhancing its adjustment capacities", refs := [⟨UsLaw.Usc.T10.«s2391», "b/5/B/i", some 15⟩, ⟨UsLaw.Usc.T10.«s2391», "b/5/B/ii", some 16⟩, ⟨UsLaw.Usc.T10.«s2391», "b/5/B/iii", some 17⟩, ⟨UsLaw.Usc.T10.«s2391», "b/5/B/iv", some 18⟩], quote := "may also make grants, conclude cooperative agreements" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/5/B/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/5/B/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/5/B/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/5/B/iv", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/5/C", some 19⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "assist government supporting military family services diversification", refs := [⟨UsLaw.Usc.T10.«s2391», "b/1", some 2⟩], quote := "may also make grants, conclude cooperative agreements" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/5/D", some 20⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "assist government regarding installation resilience or encroachment", quote := "may also make grants, conclude cooperative agreements" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/6", some 21⟩, rules := [{ kind := .permission, who := "State and local governments", what := "use provided funds for required non-Federal contribution", refs := [⟨UsLaw.Usc.T10.«s2391», "b/1", some 2⟩], quote := "may be used as part or all" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/7", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/7/A", some 23⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "inform applicant of decision on planning grant", when := "within 7 days of application receipt", refs := [⟨UsLaw.Usc.T10.«s2391», "b/7", some 22⟩], quote := "shall inform a State or local government" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/7/B", some 24⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "inform applicant of decision on program grant", when := "within 30 days of application receipt", refs := [⟨UsLaw.Usc.T10.«s2391», "b/7", some 22⟩], quote := "shall inform a State or local government" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/8/A", some 26⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "prioritize applications requesting assistance under subsection (f)(1)", refs := [⟨UsLaw.Usc.T10.«s2391», "b/7", some 22⟩], quote := "shall give priority to those applications requesting" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "b/8/B", some 27⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "promptly inform applicant of rejection reasons", when := "upon rejection of application", refs := [⟨UsLaw.Usc.T10.«s2391», "b/7", some 22⟩], quote := "shall promptly inform the State or local" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "c", some 28⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "grant or contract for research and technical assistance", quote := "may make grants to, or conclude cooperative" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "d", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "d/1/A", some 31⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "assist governments and utilities for community infrastructure", quote := "may make grants, conclude cooperative agreements" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "d/1/B", some 32⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish selection criteria for community infrastructure projects", refs := [⟨UsLaw.Usc.T10.«s2391», "d/1/B/i", some 33⟩, ⟨UsLaw.Usc.T10.«s2391», "d/1/B/ii", some 34⟩, ⟨UsLaw.Usc.T10.«s2391», "d/1/B/iii", some 35⟩, ⟨UsLaw.Usc.T10.«s2391», "d/1/B/iv", some 36⟩], quote := "shall establish criteria for the selection" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "d/1/B/i", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "d/1/B/ii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "d/1/B/iii", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "d/1/B/iv", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "d/2/A", some 38⟩, rules := [{ kind := .duty, who := "recipient", what := "agree to contribute at least 30 percent funding", exc := ["project in rural area or advantageous"], amt := ">= 30%", refs := [⟨UsLaw.Usc.T10.«s2391», "d/2/B", some 39⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "d/2/B", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "d/2/B/i", some 40⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "penalize government offering 30 percent or less", cond := ["in rural area or advantageous"], amt := "<= 30%", refs := [⟨UsLaw.Usc.T10.«s2391», "d/2/B", some 39⟩], quote := "shall not penalize a State or local" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "d/2/B/ii", some 41⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "reduce or waive required contribution", cond := ["in rural area or advantageous"], amt := "<= 30%", refs := [⟨UsLaw.Usc.T10.«s2391», "d/2/B", some 39⟩], quote := "may reduce the requirement for a State" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "d/3", some 42⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "consider strategic seaports report infrastructure improvements", refs := [⟨UsLaw.Usc.T10.«s2391», "d", some 29⟩], quote := "shall consider infrastructure improvements identified" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "d/4", some 43⟩, rules := [{ kind := .effect, who := "appropriated amounts", what := "remain available until expended", refs := [⟨UsLaw.Usc.T10.«s2391», "d/1", some 30⟩], quote := "may remain available until expended" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/1", some 45⟩, rules := [{ kind := .definition, who := "military installation", what := "defined by reference and includes certain State facilities", refs := [⟨UsLaw.Usc.T10.«s2391», "b/5/D", some 20⟩, ⟨UsLaw.Usc.T10.«s2391», "d", some 29⟩], quote := "terms “military installation” and “realignment” have" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/2", some 46⟩, rules := [{ kind := .definition, who := "defense facility", what := "private facility producing goods or services under defense contract", quote := "term “defense facility” means any private facility" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/3", some 47⟩, rules := [{ kind := .definition, who := "community adjustment and economic diversification", what := "includes feasibility studies and plans for market diversification", refs := [⟨UsLaw.Usc.T10.«s2391», "b/1", some 2⟩], quote := "terms “community adjustment” and “economic diversification”" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/4/A", some 49⟩, rules := [{ kind := .definition, who := "community infrastructure", what := "qualifying project or facility located off-installation or leased", refs := [⟨UsLaw.Usc.T10.«s2391», "e/4/B", some 54⟩], quote := "term “community infrastructure” means a project" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/4/A/i", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/4/A/ii", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/4/A/ii/I", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/4/A/ii/II", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/4/B", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/4/B/i", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/4/B/ii", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/4/B/iii", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/4/B/iv", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/4/C", some 59⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "consider workforce and school impacts on quality of life", refs := [⟨UsLaw.Usc.T10.«s2391», "e/4", some 48⟩], quote := "shall consider the impact of the community" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/5", some 60⟩, rules := [{ kind := .definition, who := "rural area", what := "city town or unincorporated area with population under 100001", amt := "<= 100000", quote := "term “rural area” means a city, town" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/6", some 61⟩, rules := [{ kind := .definition, who := "covered educational institution", what := "qualifying institution at least 40 miles from installation", refs := [⟨UsLaw.Usc.T10.«s2391», "e/6/A", some 62⟩, ⟨UsLaw.Usc.T10.«s2391», "e/6/B", some 63⟩, ⟨UsLaw.Usc.T10.«s2391», "e/6/C", some 64⟩, ⟨UsLaw.Usc.T10.«s2391», "e/6/D", some 65⟩], quote := "term “covered educational institution” means a college" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/6/A", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/6/B", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/6/C", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "e/6/D", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2391», "f", some 66⟩, rules := [{ kind := .effect, who := "grant authority", what := "subject to the availability of appropriations", quote := "authority of the Secretary of Defense to make" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66] }
+
+noncomputable def c_s2392 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2392»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2392», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary of the Air Force", what := "make basing decision during RAP or POM process", quote := "shall not make any basing decision during" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2392», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Air Force", what := "brief congressional defense committees on strategic basing", when := "within 90 days of enactment and quarterly", refs := [⟨UsLaw.Usc.T10.«s2392», "b/1", some 2⟩, ⟨UsLaw.Usc.T10.«s2392», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s2392», "b/3", some 4⟩, ⟨UsLaw.Usc.T10.«s2392», "b/4", some 5⟩], quote := "shall brief the congressional defense committees" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2392», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2392», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2392», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2392», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2392», "c", some 6⟩, rules := [{ kind := .duty, who := "Secretary of the Air Force", what := "provide briefing to Armed Services Committees upon request", refs := [⟨UsLaw.Usc.T10.«s2392», "b", some 1⟩], quote := "shall provide to such Committee a briefing" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2392», "d", some 7⟩, rules := [{ kind := .duty, who := "Secretary of the Air Force", what := "notify congressional defense committees of specified changes", when := "within 7 days after effective date", refs := [⟨UsLaw.Usc.T10.«s2392», "d/1", some 8⟩, ⟨UsLaw.Usc.T10.«s2392», "d/2", some 9⟩], quote := "shall notify the congressional defense committees, not" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2392», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2392», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2392», "e", some 10⟩, rules := [{ kind := .permission, who := "Secretary of the Air Force", what := "provide notification in classified form for overseas actions", scope := "outside United States and territories", quote := "notification required under this section may be provided" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2392», "f", some 11⟩, rules := [{ kind := .definition, who := "enterprise definition and other terms", what := "meanings given under Air Force Instruction 10-503", quote := "have the meanings given, respectively, under" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s2396 : Coverage :=
+  { sec := UsLaw.Usc.T10.«s2396»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s2396», "a", some 0⟩, rules := [{ kind := .permission, who := "Department of Defense", what := "advance appropriated funds for foreign compliance rent tuition utilities", refs := [⟨UsLaw.Usc.T10.«s2396», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s2396», "a/2", some 2⟩, ⟨UsLaw.Usc.T10.«s2396», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s2396», "a/4", some 4⟩], quote := "advance under an appropriation to the Department" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2396», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2396», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2396», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2396», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2396», "b/1", some 6⟩, rules := [{ kind := .power, who := "accountable officer", what := "advance amounts to friendly foreign country armed force", refs := [⟨UsLaw.Usc.T10.«s2396», "b/1/A", some 7⟩, ⟨UsLaw.Usc.T10.«s2396», "b/1/B", some 8⟩, ⟨UsLaw.Usc.T10.«s2396», "b/2", some 9⟩], quote := "may advance amounts to a disbursing official" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2396», "b/1/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2396», "b/1/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2396», "b/2", some 9⟩, rules := [{ kind := .prohibition, who := "accountable officer", what := "advance amounts under subsection (b)", exc := ["President made reciprocal agreement requiring reimbursement"], refs := [⟨UsLaw.Usc.T10.«s2396», "b/1", some 6⟩, ⟨UsLaw.Usc.T10.«s2396», "b/2/A", some 10⟩, ⟨UsLaw.Usc.T10.«s2396», "b/2/B", some 11⟩, ⟨UsLaw.Usc.T10.«s2396», "b/2/C", some 12⟩], quote := "advance may be made under this subsection only" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s2396», "b/2/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2396», "b/2/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s2396», "b/2/C", some 12⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s239b : Coverage :=
+  { sec := UsLaw.Usc.T10.«s239b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s239b», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary of Defense", what := "combine Military Intelligence Program funds and outside funds in one element", when := "fiscal year 2021 and thereafter", quote := "may not include in any single program element" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239b», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239b», "b/1", some 2⟩, rules := [{ kind := .definition, who := "budget", what := "meaning given in section 231(f)", refs := [⟨UsLaw.Usc.T10.«s231», "f", some 31⟩], quote := "has the meaning given that term in section 231(f)" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239b», "b/2", some 3⟩, rules := [{ kind := .definition, who := "defense budget materials", what := "meaning given in section 231(f)", refs := [⟨UsLaw.Usc.T10.«s231», "f", some 31⟩], quote := "has the meaning given that term in section 231(f)" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s239c : Coverage :=
+  { sec := UsLaw.Usc.T10.«s239c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include proposal for cancelling or modifying multiyear contract in materials", when := "fiscal year 2023 and thereafter", refs := [⟨UsLaw.Usc.T10.«s239c», "a/1", some 1⟩, ⟨UsLaw.Usc.T10.«s239c», "a/2", some 2⟩], quote := "the Secretary of Defense shall include a proposal" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include rationale for proposed cancellation or modification", refs := [⟨UsLaw.Usc.T10.«s239c», "a", some 0⟩], quote := "A detailed explanation of the rationale" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include assessment of expected termination costs", refs := [⟨UsLaw.Usc.T10.«s239c», "a", some 0⟩], quote := "A detailed assessment of any expected termination costs" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "b/3", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include updated assessment of estimated savings", refs := [⟨UsLaw.Usc.T10.«s239c», "a", some 0⟩], quote := "An updated assessment of estimated savings" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "b/4", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include explanation of proposed use of previously appropriated funds", refs := [⟨UsLaw.Usc.T10.«s239c», "a", some 0⟩], quote := "An explanation of the proposed use of previously" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "b/5", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include assessment of expected defense industrial base impacts", refs := [⟨UsLaw.Usc.T10.«s239c», "a", some 0⟩], quote := "An assessment of expected impacts of the proposed" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "c/1", some 10⟩, rules := [{ kind := .definition, who := "covered modification", what := "modification resulting in reduction in end item quantity procured", quote := "modification that will result in a reduction" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "c/2/A", some 12⟩, rules := [{ kind := .definition, who := "head of an agency", what := "Secretary of Defense", refs := [⟨UsLaw.Usc.T10.«s239c», "c/2", some 11⟩], quote := "the Secretary of Defense;" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "c/2/B", some 13⟩, rules := [{ kind := .definition, who := "head of an agency", what := "Secretary of the Army", refs := [⟨UsLaw.Usc.T10.«s239c», "c/2", some 11⟩], quote := "the Secretary of the Army;" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "c/2/C", some 14⟩, rules := [{ kind := .definition, who := "head of an agency", what := "Secretary of the Navy", refs := [⟨UsLaw.Usc.T10.«s239c», "c/2", some 11⟩], quote := "the Secretary of the Navy; or" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239c», "c/2/D", some 15⟩, rules := [{ kind := .definition, who := "head of an agency", what := "Secretary of the Air Force", refs := [⟨UsLaw.Usc.T10.«s239c», "c/2", some 11⟩], quote := "the Secretary of the Air Force." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s239d : Coverage :=
+  { sec := UsLaw.Usc.T10.«s239d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include covered facilities maintenance and repair report with defense budget materials", refs := [⟨UsLaw.Usc.T10.«s239d», "c/4", some 16⟩], quote := "The Secretary of Defense, in coordination" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include 3-year prior revenue data for depot maintenance and repair", refs := [⟨UsLaw.Usc.T10.«s239d», "a", some 0⟩], quote := "revenue data for that fiscal year for the maintenance" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include budgeted depot appropriations amount disaggregated by appropriation type", refs := [⟨UsLaw.Usc.T10.«s239d», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s239d», "b/2", some 3⟩], quote := "The amount of appropriations budgeted for that fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "b/2/B", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include budgeted capital working-capital fund depot investments disaggregated by purpose", refs := [⟨UsLaw.Usc.T10.«s239d», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s239d», "b/2", some 3⟩], quote := "The amount budgeted for that fiscal year" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "b/2/C", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include total required capital budget depot investment under [ref]", refs := [⟨UsLaw.Usc.T10.«s239d», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s239d», "b/2", some 3⟩], quote := "The total amount required to be invested" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "b/2/D", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include comparison of budgeted depot amount with required depot amount", refs := [⟨UsLaw.Usc.T10.«s239d», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s239d», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s239d», "b/2/B", some 5⟩, ⟨UsLaw.Usc.T10.«s239d», "b/2/C", some 6⟩], quote := "A comparison of the budgeted amount identified under" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "b/2/E", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include percentage of required investment allocated to each covered depot", refs := [⟨UsLaw.Usc.T10.«s239d», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s239d», "b/2", some 3⟩, ⟨UsLaw.Usc.T10.«s239d», "b/2/C", some 6⟩], quote := "the percentage of such amount allocated" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "b/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "b/3/A", some 10⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include facility condition, backlog, and equipment age for covered facility", refs := [⟨UsLaw.Usc.T10.«s239d», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s239d», "b/3", some 9⟩], quote := "Information on the average facility condition" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "b/3/B", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include covered facility improvement plan and strategy implementation status", refs := [⟨UsLaw.Usc.T10.«s239d», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s239d», "b/3", some 9⟩], quote := "Information on the status of the implementation" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "c/1", some 13⟩, rules := [{ kind := .definition, who := "ammunition production facility", what := "ammunition organic industrial base production facility", quote := "ammunition organic industrial base production facility." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "c/2", some 14⟩, rules := [{ kind := .definition, who := "budget", what := "meaning given in [ref]", quote := "have the meaning given those terms in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "c/3", some 15⟩, rules := [{ kind := .definition, who := "covered depot", what := "meaning given in [ref]", quote := "has the meaning given that term in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239d», "c/4", some 16⟩, rules := [{ kind := .definition, who := "covered facility", what := "covered depot or ammunition production facility", refs := [⟨UsLaw.Usc.T10.«s239d», "c/1", some 13⟩, ⟨UsLaw.Usc.T10.«s239d», "c/3", some 15⟩], quote := "covered depot or an ammunition production facility." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s239e : Coverage :=
+  { sec := UsLaw.Usc.T10.«s239e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s239e», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "establish unified major force program for NC3 programs", quote := "The Secretary of Defense shall establish a unified" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239e», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239e», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include NC3 budget report with defense budget materials", when := "fiscal years 2025 through 2030", quote := "The Secretary shall include with the defense budget" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239e», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239e», "b/2/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239e», "b/2/A/i", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include comparison of budgets, FYDPs, and prior appropriations", refs := [⟨UsLaw.Usc.T10.«s239e», "b/1", some 2⟩], quote := "a comparison between that budget, the previous budget" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239e», "b/2/A/ii", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include specific budgetary line item identification for program funding", refs := [⟨UsLaw.Usc.T10.«s239e», "b/1", some 2⟩], quote := "the specific identification, as a budgetary line" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239e», "b/2/B", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include assessment of budget changes, priorities, challenges, and risks", refs := [⟨UsLaw.Usc.T10.«s239e», "b/1", some 2⟩], quote := "An assessment of the budget, including significant" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239e», "b/2/C", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "include any additional matters determined appropriate", refs := [⟨UsLaw.Usc.T10.«s239e», "b/1", some 2⟩], quote := "Any additional matters the Secretary determines appropriate." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239e», "b/3", some 9⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "submit report in unclassified form with optional classified annex", refs := [⟨UsLaw.Usc.T10.«s239e», "b/1", some 2⟩], quote := "Each report under paragraph (1) shall be submitted" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239e», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s239e», "c/1", some 11⟩, rules := [{ kind := .definition, who := "budget", what := "budget for fiscal year submitted by President under [ref]", quote := "budget for that fiscal year that is submitted" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239e», "c/2", some 12⟩, rules := [{ kind := .definition, who := "defense budget materials", what := "materials submitted to Congress by Secretary supporting fiscal year budget", quote := "materials submitted to Congress by the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s239e», "c/3", some 13⟩, rules := [{ kind := .definition, who := "nuclear command, control, and communications programs", what := "programs conducting presidential authority and operational nuclear command and control", quote := "programs through which presidential authority and operational" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s240a : Coverage :=
+  { sec := UsLaw.Usc.T10.«s240a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s240a», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "ensure full audit performed on DOD annual financial statements", quote := "The Secretary of Defense shall ensure that a full audit" }] }],
+    worded := [none] }
+
+noncomputable def c_s240b : Coverage :=
+  { sec := UsLaw.Usc.T10.«s240b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "maintain Financial Improvement and Audit Remediation Plan", quote := "maintain a plan to be known" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "a/2/A/i", some 4⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "describe actions and estimate costs for correcting financial management deficiencies", refs := [⟨UsLaw.Usc.T10.«s240b», "a/1", some 1⟩], quote := "describe specific actions to be taken" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "a/2/A/ii", some 5⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "describe actions and estimate costs for ensuring full financial statement audit", refs := [⟨UsLaw.Usc.T10.«s240b», "a/1", some 1⟩], quote := "ensuring the financial statements of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "a/2/A/iii", some 6⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "describe actions and estimate costs for ensuring annual audit by March 31", refs := [⟨UsLaw.Usc.T10.«s240b», "a/1", some 1⟩], quote := "ensuring the audit of the financial" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "a/2/A/iv", some 7⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "describe actions and estimate costs for achieving unqualified audit opinion", refs := [⟨UsLaw.Usc.T10.«s240b», "a/1", some 1⟩], quote := "achieving an unqualified audit opinion" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "a/2/A/v", some 8⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "describe actions and estimate costs for addressing DOD assets existence and completeness", refs := [⟨UsLaw.Usc.T10.«s240b», "a/1", some 1⟩], quote := "addressing the existence and completeness" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "a/2/A/vi", some 9⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "describe actions and estimate costs for meeting resource requirements", refs := [⟨UsLaw.Usc.T10.«s240b», "a/1", some 1⟩], quote := "meeting resource requirements, including personnel" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "a/2/A/vii", some 10⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "describe actions and estimate costs for identifying long-range goals and objectives", refs := [⟨UsLaw.Usc.T10.«s240b», "a/1", some 1⟩], quote := "identifying long-range goals and measurable" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "a/2/B", some 11⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "tie actions to business process improvements and systems modernization", refs := [⟨UsLaw.Usc.T10.«s240b», "a/1", some 1⟩], quote := "systematically tie the actions described" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1/A", some 14⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "submit annual report on plan implementation status to defense committees", when := "not later than July 31 each year", quote := "submit to the congressional defense committees" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1/B/i", some 16⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "include analysis of consolidated corrective action plan summary in report", refs := [⟨UsLaw.Usc.T10.«s240b», "b/1/A", some 14⟩], quote := "An analysis of the consolidated corrective" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1/B/ii", some 17⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "include DOD-wide corrective action plan status on critical capabilities", refs := [⟨UsLaw.Usc.T10.«s240b», "b/1/A", some 14⟩], quote := "Current Department of Defense-wide information" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1/B/iii", some 18⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "include description of transaction data testing and verification work", refs := [⟨UsLaw.Usc.T10.«s240b», "b/1/A", some 14⟩], quote := "A current description of the work" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1/B/iv", some 19⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "include projected DOD full financial statement audit timeline in report", refs := [⟨UsLaw.Usc.T10.«s240b», "b/1/A", some 14⟩], quote := "A current projected timeline of the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1/B/iv/I", some 20⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "include projected start dates for full financial statement audits", refs := [⟨UsLaw.Usc.T10.«s240b», "b/1/B/iv", some 19⟩], quote := "The date on which the Department" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1/B/iv/II", some 21⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "include projected completion dates for full financial statement audits", refs := [⟨UsLaw.Usc.T10.«s240b», "b/1/B/iv", some 19⟩], quote := "The date on which the Department" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1/B/iv/III", some 22⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "include estimated dates for obtaining unqualified audit opinions", refs := [⟨UsLaw.Usc.T10.«s240b», "b/1/B/iv", some 19⟩], quote := "The dates on which the Department" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1/B/v", some 23⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "include estimated annual costs to maintain unqualified audit opinion", refs := [⟨UsLaw.Usc.T10.«s240b», "b/1/A", some 14⟩], quote := "A current estimate of the anticipated" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1/B/vi", some 24⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "include audit results certification and financial statement condition summary", refs := [⟨UsLaw.Usc.T10.«s240b», "b/1/A", some 14⟩], quote := "A certification of the results of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1/B/vii", some 25⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "include description of audit activities and results for classified programs", refs := [⟨UsLaw.Usc.T10.«s240b», "b/1/A", some 14⟩], quote := "A description of audit activities and" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1/B/viii", some 26⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "identify how corrective action plans support National Defense Strategy", refs := [⟨UsLaw.Usc.T10.«s240b», "b/1/A", some 14⟩], quote := "An identification of the manner in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1/B/ix", some 27⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "include detailed funding estimate for corrective action plan implementation", refs := [⟨UsLaw.Usc.T10.«s240b», "b/1/A", some 14⟩], quote := "A detailed estimate of the funding" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/1/B/x", some 28⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "include number and scope of automated processes implemented", refs := [⟨UsLaw.Usc.T10.«s240b», "b/1/A", some 14⟩], quote := "The number and scope of automated" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/2", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/2/A", some 30⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller) and military department comptrollers", what := "brief congressional defense committees on corrective action plan status", when := "not later than January 31 and July 31", quote := "shall provide a briefing to the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/2/B", some 31⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller) and military department comptrollers", what := "include ranking of military departments and Defense Agencies in briefing", when := "January 31 briefing", refs := [⟨UsLaw.Usc.T10.«s240b», "b/2/A", some 30⟩], quote := "shall include a ranking of all" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/3", some 32⟩, rules := [{ kind := .duty, who := "head of bottom-quartile military department or Defense Agency", what := "submit report to congressional defense committees", when := "not later than June 30 of each year", refs := [⟨UsLaw.Usc.T10.«s240b», "b/2/B", some 31⟩], quote := "shall submit to the congressional defense" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/3/A", some 33⟩, rules := [{ kind := .duty, who := "head of bottom-quartile military department or Defense Agency", what := "describe material weaknesses of department or agency in report", refs := [⟨UsLaw.Usc.T10.«s240b», "b/3", some 32⟩], quote := "A description of the material weaknesses" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/3/B", some 34⟩, rules := [{ kind := .duty, who := "head of bottom-quartile military department or Defense Agency", what := "describe underlying causes of weaknesses in report", refs := [⟨UsLaw.Usc.T10.«s240b», "b/3", some 32⟩], quote := "The underlying causes of such weaknesses." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/3/C", some 35⟩, rules := [{ kind := .duty, who := "head of bottom-quartile military department or Defense Agency", what := "include plan for remediating weaknesses in report", refs := [⟨UsLaw.Usc.T10.«s240b», "b/3", some 32⟩], quote := "A plan for remediating such weaknesses." }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/3/D", some 36⟩, rules := [{ kind := .duty, who := "head of bottom-quartile military department or Defense Agency", what := "report total open audit NFRs for past three fiscal years", refs := [⟨UsLaw.Usc.T10.«s240b», "b/3", some 32⟩], quote := "The total number of open audit" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/3/E", some 37⟩, rules := [{ kind := .duty, who := "head of bottom-quartile military department or Defense Agency", what := "report number of repeat or reissued NFRs", refs := [⟨UsLaw.Usc.T10.«s240b», "b/3", some 32⟩], quote := "The number of repeat or reissued" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/3/F", some 38⟩, rules := [{ kind := .duty, who := "head of bottom-quartile military department or Defense Agency", what := "report number of forecasted closed NFRs that remain open", refs := [⟨UsLaw.Usc.T10.«s240b», "b/3", some 32⟩], quote := "The number of NFRs that were" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/3/G", some 39⟩, rules := [{ kind := .duty, who := "head of bottom-quartile military department or Defense Agency", what := "report number of closed NFRs during current and prior years", refs := [⟨UsLaw.Usc.T10.«s240b», "b/3", some 32⟩], quote := "The number of closed NFRs during" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/3/H", some 40⟩, rules := [{ kind := .duty, who := "head of bottom-quartile military department or Defense Agency", what := "report number of externally validated resolved or downgraded material weaknesses", refs := [⟨UsLaw.Usc.T10.«s240b», "b/3", some 32⟩], quote := "The number of material weaknesses that" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/3/I", some 41⟩, rules := [{ kind := .duty, who := "head of bottom-quartile military department or Defense Agency", what := "report breakdown by fiscal year of open NFRs forecasted closed", refs := [⟨UsLaw.Usc.T10.«s240b», "b/3", some 32⟩], quote := "A breakdown, by fiscal year, of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/3/J", some 42⟩, rules := [{ kind := .duty, who := "head of bottom-quartile military department or Defense Agency", what := "explain unfavorable trends in reported NFR and weakness information", refs := [⟨UsLaw.Usc.T10.«s240b», "b/3", some 32⟩], quote := "Explanations for any unfavorable trends in" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "b/4", some 43⟩, rules := [{ kind := .definition, who := "critical capabilities", what := "financial statement audit priorities designated by Secretary for fiscal year", quote := "the term “critical capabilities” means the" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240b», "c", some 44⟩, rules := [{ kind := .procedure, who := "Department of Defense", what := "base selection of audit remediation service providers on specified criteria", quote := "selection of audit remediation service providers" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
+
+noncomputable def c_s240c : Coverage :=
+  { sec := UsLaw.Usc.T10.«s240c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s240c», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240c», "1", some 0⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "prepare bimonthly consolidated corrective action plan management summary", quote := "prepare a consolidated corrective action plan" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240c», "2", some 1⟩, rules := [{ kind := .duty, who := "Under Secretary of Defense (Comptroller)", what := "maintain centralized monitoring and reporting process for key corrective plans", quote := "develop and maintain a centralized monitoring" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s240d : Coverage :=
+  { sec := UsLaw.Usc.T10.«s240d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s240d», "a", some 0⟩, rules := [{ kind := .duty, who := "Inspector General of the Department of Defense", what := "obtain annual audits of identified DOD components by independent external auditor", quote := "shall obtain each year audits of" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240d», "b", some 1⟩, rules := [{ kind := .procedure, who := "Department of Defense", what := "base selection of independent external auditors on qualifications, independence, and capacity", refs := [⟨UsLaw.Usc.T10.«s240d», "a", some 0⟩], quote := "selection of independent external auditors for" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240d», "c", some 2⟩, rules := [{ kind := .duty, who := "Inspector General of the Department of Defense", what := "monitor conduct of all audits by independent external auditors", refs := [⟨UsLaw.Usc.T10.«s240d», "a", some 0⟩], quote := "shall monitor the conduct of all" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240d», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240d», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Inspector General of the Department of Defense", what := "require independent external auditors to submit annual report to specified recipients", refs := [⟨UsLaw.Usc.T10.«s240d», "a", some 0⟩], quote := "shall require the independent external auditors" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240d», "d/1/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240d», "d/1/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240d», "d/1/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240d», "d/1/D", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240d», "d/2", some 9⟩, rules := [{ kind := .definition, who := "appropriate committees of Congress", what := "Senate Armed Services, Homeland Security, Appropriations, and House Armed Services, Oversight, Appropriations", quote := "the term “appropriate committees of Congress”" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240d», "d/2/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240d», "d/2/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240d», "e", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240d», "e/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T10.«s240d», "e/2", some 14⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s240e : Coverage :=
+  { sec := UsLaw.Usc.T10.«s240e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s240e», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "use competitive procedures to procure or develop technologies or services", quote := "shall use competitive procedures under chapter" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240e», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "use science and technology funding, prototypes, and test resources", refs := [⟨UsLaw.Usc.T10.«s240e», "a", some 0⟩], quote := "may use science and technology funding," }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s240f : Coverage :=
+  { sec := UsLaw.Usc.T10.«s240f»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s240f», "", none⟩, rules := [{ kind := .procedure, who := "Department of Defense", what := "select auditing service providers based on best value rather than lowest price", quote := "select service providers for auditing services" }] }],
+    worded := [none] }
+
+noncomputable def c_s240g : Coverage :=
+  { sec := UsLaw.Usc.T10.«s240g»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T10.«s240g», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "maintain Defense Business Systems Audit Remediation Plan", quote := "maintain a plan, to be known" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240g», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "display system roadmap with in-service and retirement dates", refs := [⟨UsLaw.Usc.T10.«s240g», "a", some 0⟩], quote := "in-service, retirement, and other pertinent dates" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240g», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "display current cost-to-complete estimates for affected systems", refs := [⟨UsLaw.Usc.T10.«s240g», "a", some 0⟩], quote := "current cost-to-complete estimates for each" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240g», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "display dependencies between defense business systems and transitions", refs := [⟨UsLaw.Usc.T10.«s240g», "a", some 0⟩], quote := "dependencies both between the various defense" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240g», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "display amounts spent operating and maintaining systems during preceding five years", refs := [⟨UsLaw.Usc.T10.«s240g», "a", some 0⟩], quote := "the amount spent by the Department on operating" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240g», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "display amounts spent acquiring or developing new systems during five years", refs := [⟨UsLaw.Usc.T10.«s240g», "a", some 0⟩], quote := "the amount spent by the Department on acquiring" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240g», "b", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit annual report on plan to congressional defense committees", when := "on date of audited financial statements submission", refs := [⟨UsLaw.Usc.T10.«s240g», "a", some 0⟩], quote := "submit to the congressional defense committees" }] },
+      { loc := ⟨UsLaw.Usc.T10.«s240g», "c", some 7⟩, rules := [{ kind := .definition, who := "defense business system", what := "meaning given in [ref]", quote := "has the meaning given such term" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def all : List Coverage := [c_s2222, c_s2223, c_s2224, c_s2224a, c_s2225, c_s2228, c_s2229, c_s2229a, c_s2229b, c_s222c, c_s222d, c_s222e, c_s222f, c_s2231, c_s223a, c_s2241, c_s2241a, c_s2241b, c_s2242, c_s2243, c_s2244, c_s2244a, c_s2245, c_s2246, c_s2249b, c_s2251, c_s2252, c_s2253, c_s2254, c_s2254a, c_s2255, c_s2257, c_s2259, c_s226, c_s2260, c_s2261, c_s2262, c_s2263, c_s2264, c_s2265, c_s227, c_s2271, c_s2271a, c_s2272, c_s2273, c_s2273a, c_s2274, c_s2275a, c_s2275b, c_s2275c, c_s2275d, c_s2276, c_s2276a, c_s2277, c_s2278, c_s2279, c_s2279b, c_s2279d, c_s2281, c_s2284, c_s2285, c_s229, c_s231, c_s231a, c_s233, c_s233a, c_s234, c_s2341, c_s2342, c_s2343, c_s2344, c_s2345, c_s2346, c_s2347, c_s2348, c_s2349, c_s2350, c_s2350a, c_s2350b, c_s2350c, c_s2350d, c_s2350e, c_s2350f, c_s2350g, c_s2350h, c_s2350i, c_s2350j, c_s2350k, c_s2350l, c_s2350m, c_s2350n, c_s2350o, c_s2350p, c_s2350q, c_s2350r, c_s2350s, c_s2350t, c_s236, c_s237, c_s238, c_s2385, c_s2387, c_s2388, c_s2389, c_s239, c_s2390, c_s2391, c_s2392, c_s2396, c_s239b, c_s239c, c_s239d, c_s239e, c_s240a, c_s240b, c_s240c, c_s240d, c_s240e, c_s240f, c_s240g]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1704, c_s1705, c_s1706, c_s1707, c_s1721, c_s1722, c_s1722a, c_s1722b, c_s1723, c_s1724, c_s1725, c_s1731, c_s1732, c_s1733, c_s1734, c_s1735, c_s1737, c_s1741, c_s1742, c_s1743].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1745, c_s1746, c_s1746a, c_s1747, c_s1748, c_s1749, c_s1761, c_s1762, c_s1764, c_s1765, c_s1766, c_s1781, c_s1781a, c_s1781b, c_s1781c, c_s1782, c_s1783, c_s1784].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s1784a, c_s1785, c_s1786, c_s1787, c_s1788, c_s1788a, c_s1789, c_s1790, c_s1791, c_s1792, c_s1793, c_s1794, c_s1795, c_s1796, c_s1797, c_s1798, c_s1799, c_s1800, c_s2001, c_s2002, c_s2003, c_s2004, c_s2004a, c_s2004b, c_s2004c, c_s2005, c_s2006, c_s2006a, c_s2007].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s2008, c_s2009, c_s2010, c_s2012, c_s2013, c_s2014, c_s2015, c_s2016, c_s2017, c_s2031, c_s2032, c_s2033, c_s2034, c_s2035, c_s2036, c_s2101, c_s2102, c_s2103, c_s2103a].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s2104, c_s2105, c_s2106, c_s2107, c_s2107a, c_s2108, c_s2109, c_s2110, c_s2111, c_s2111a, c_s2111b, c_s2112, c_s2112a, c_s2113, c_s2113a, c_s2113b, c_s2114, c_s2114a, c_s2115, c_s2116, c_s2120, c_s2121, c_s2122, c_s2123].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s2124, c_s2125, c_s2126, c_s2127, c_s2128, c_s2130a, c_s2131, c_s2138, c_s2141, c_s2142].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s2222, c_s2223, c_s2224, c_s2224a, c_s2225, c_s2228, c_s2229, c_s2229a, c_s2229b, c_s222c].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s222d, c_s222e, c_s222f, c_s2231, c_s223a, c_s2241, c_s2241a, c_s2241b, c_s2242, c_s2243, c_s2244, c_s2244a, c_s2245, c_s2246, c_s2249b, c_s2251, c_s2252, c_s2253, c_s2254, c_s2254a, c_s2255, c_s2257, c_s2259, c_s226, c_s2260, c_s2261, c_s2262, c_s2263, c_s2264, c_s2265, c_s227, c_s2271, c_s2271a, c_s2272, c_s2273, c_s2273a, c_s2274].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s2275a, c_s2275b, c_s2275c, c_s2275d, c_s2276, c_s2276a, c_s2277, c_s2278, c_s2279, c_s2279b, c_s2279d, c_s2281, c_s2284, c_s2285, c_s229, c_s231, c_s231a].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s233, c_s233a, c_s234, c_s2341, c_s2342, c_s2343, c_s2344, c_s2345, c_s2346, c_s2347, c_s2348, c_s2349, c_s2350, c_s2350a, c_s2350b, c_s2350c, c_s2350d, c_s2350e, c_s2350f, c_s2350g, c_s2350h, c_s2350i, c_s2350j].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s2350k, c_s2350l, c_s2350m, c_s2350n, c_s2350o, c_s2350p, c_s2350q, c_s2350r, c_s2350s, c_s2350t, c_s236, c_s237, c_s238, c_s2385, c_s2387, c_s2388, c_s2389, c_s239, c_s2390, c_s2391, c_s2392, c_s2396, c_s239b, c_s239c].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s239d, c_s239e, c_s240a, c_s240b, c_s240c, c_s240d, c_s240e, c_s240f, c_s240g].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T10.N18

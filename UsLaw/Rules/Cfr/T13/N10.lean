@@ -1,14 +1,15 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T13.S1
 import UsLaw.Cfr.T13.S2
 import UsLaw.Cfr.T13.S3
 import UsLaw.Cfr.T13.S4
-import UsLaw.Cfr.T2.S0
-import UsLaw.Cfr.T2.S1
-import UsLaw.Usc.T15.S2
-import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T28.S1
+import UsLaw.Cfr.T2.S2
+import UsLaw.Usc.T15.S6
+import UsLaw.Usc.T15.S7
+import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T13.N10
 open UsLaw
@@ -170,20 +171,20 @@ noncomputable def c_s131_650 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s131.650»,
     items := [
       { loc := ⟨UsLaw.Cfr.T13.«s131.650», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient organization", what := "conduct closeout procedures", when := "agreement relinquished, terminated, non-renewed, or suspended", refs := [⟨UsLaw.Cfr.T13.«s131.650», "a", some 0⟩], quote := "responsibility of conducting closeout procedures is" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient organization", what := "perform inventories and reconciliations prior to final report", when := "agreement not renewed or WBC terminated", refs := [⟨UsLaw.Cfr.T13.«s131.650», "b/i", some 2⟩, ⟨UsLaw.Cfr.T13.«s131.650», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T13.«s131.650», "b/iii", some 4⟩, ⟨UsLaw.Cfr.T13.«s131.650», "b/iv", some 5⟩], quote := "will address the following in its" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "b/i", some 2⟩, rules := [{ kind := .duty, who := "recipient organization", what := "compile inventory accounting for all property, supplies, and materials", refs := [⟨UsLaw.Cfr.T13.«s131.650», "b/i", some 2⟩], quote := "inventory of WBC property must be" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "b/ii", some 3⟩, rules := [{ kind := .duty, who := "recipient organization", what := "reconcile program income balances and return unused program income", refs := [⟨UsLaw.Cfr.T13.«s131.650», "b/ii", some 3⟩], quote := "unused WBC program income which is" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "b/iii", some 4⟩, rules := [{ kind := .duty, who := "recipient organization", what := "compile client records to facilitate SBA review", refs := [⟨UsLaw.Cfr.T13.«s131.650», "b/iii", some 4⟩], quote := "Client records, paper and electronic, will" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "b/iv", some 5⟩, rules := [{ kind := .duty, who := "recipient organization", what := "compile financial records to facilitate SBA financial examination", refs := [⟨UsLaw.Cfr.T13.«s131.650», "b/iv", some 5⟩], quote := "Financial records will be compiled to" },
-        { kind := .duty, who := "AA/OWBO", what := "issue disposition instructions to former recipient organization", when := "upon receipt of final financial report", refs := [⟨UsLaw.Cfr.T13.«s131.650», "b/iv", some 5⟩], quote := "will issue disposition instructions to the" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "c/1", some 7⟩, rules := [{ kind := .duty, who := "recipient organization", what := "include inventory information and collected program income in report", refs := [⟨UsLaw.Cfr.T13.«s131.650», "c/1", some 7⟩], quote := "final financial status report from the" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "c/2", some 8⟩, rules := [{ kind := .duty, who := "AA/OWBO", what := "issue written disposition instructions covering transfer details and authorizations", refs := [⟨UsLaw.Cfr.T13.«s131.650», "c/2/i", some 9⟩, ⟨UsLaw.Cfr.T13.«s131.650», "c/2/ii", some 10⟩, ⟨UsLaw.Cfr.T13.«s131.650», "c/2/iii", some 11⟩, ⟨UsLaw.Cfr.T13.«s131.650», "c/2/iv", some 12⟩, ⟨UsLaw.Cfr.T13.«s131.650», "c/2/v", some 13⟩], quote := "will issue written disposition instructions to" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "c/2/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "c/2/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "c/2/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "c/2/iv", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "c/2/v", some 13⟩, rules := [{ kind := .power, who := "AA/OWBO", what := "authorize transfer costs applied to program income or matching funds", refs := [⟨UsLaw.Cfr.T13.«s131.650», "c/2/v", some 13⟩], quote := "may, when authorized, be applied" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient organization", what := "perform inventories and reconciliations prior to final report", when := "agreement not renewed or WBC terminated", refs := [⟨UsLaw.Cfr.T13.«s131.650», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T13.«s131.650», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T13.«s131.650», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T13.«s131.650», "b/1/iv", some 6⟩], quote := "will address the following in its" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "recipient organization", what := "compile inventory accounting for all property, supplies, and materials", refs := [⟨UsLaw.Cfr.T13.«s131.650», "b/1/i", some 3⟩], quote := "inventory of WBC property must be" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "recipient organization", what := "reconcile program income balances and return unused program income", refs := [⟨UsLaw.Cfr.T13.«s131.650», "b/1/ii", some 4⟩], quote := "unused WBC program income which is" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "recipient organization", what := "compile client records to facilitate SBA review", refs := [⟨UsLaw.Cfr.T13.«s131.650», "b/1/iii", some 5⟩], quote := "Client records, paper and electronic, will" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "recipient organization", what := "compile financial records to facilitate SBA financial examination", refs := [⟨UsLaw.Cfr.T13.«s131.650», "b/1/iv", some 6⟩], quote := "Financial records will be compiled to" },
+        { kind := .duty, who := "AA/OWBO", what := "issue disposition instructions to former recipient organization", when := "upon receipt of final financial report", refs := [⟨UsLaw.Cfr.T13.«s131.650», "b/1/iv", some 6⟩], quote := "will issue disposition instructions to the" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "c/1", some 9⟩, rules := [{ kind := .duty, who := "recipient organization", what := "include inventory information and collected program income in report", refs := [⟨UsLaw.Cfr.T13.«s131.650», "c/1", some 9⟩], quote := "final financial status report from the" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "c/2", some 10⟩, rules := [{ kind := .duty, who := "AA/OWBO", what := "issue written disposition instructions covering transfer details and authorizations", refs := [⟨UsLaw.Cfr.T13.«s131.650», "c/2/i", some 11⟩, ⟨UsLaw.Cfr.T13.«s131.650», "c/2/ii", some 12⟩, ⟨UsLaw.Cfr.T13.«s131.650», "c/2/iii", some 13⟩, ⟨UsLaw.Cfr.T13.«s131.650», "c/2/iv", some 14⟩, ⟨UsLaw.Cfr.T13.«s131.650», "c/2/v", some 15⟩], quote := "will issue written disposition instructions to" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "c/2/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "c/2/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "c/2/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "c/2/iv", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s131.650», "c/2/v", some 15⟩, rules := [{ kind := .power, who := "AA/OWBO", what := "authorize transfer costs applied to program income or matching funds", refs := [⟨UsLaw.Cfr.T13.«s131.650», "c/2/v", some 15⟩], quote := "may, when authorized, be applied" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s134_1001 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s134.1001»,
@@ -281,19 +282,19 @@ noncomputable def c_s134_1007 : Coverage :=
         { kind := .effect, who := "the record", what := "close on date final response is due", quote := "" },
         { kind := .duty, who := "the respondent", what := "serve response upon protester and persons on certificate or order", quote := "" },
         { kind := .prohibition, who := "any party", what := "reply to a response", exc := ["the Judge directs otherwise"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "g", some 6⟩, rules := [{ kind := .other, who := "the decision", what := "be based primarily on case file and party submissions", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "g", some 9⟩, rules := [{ kind := .other, who := "the decision", what := "be based primarily on case file and party submissions", quote := "" },
         { kind := .power, who := "the Judge", what := "investigate additional issues and request further information", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "h", some 7⟩, rules := [{ kind := .power, who := "the contracting officer", what := "award contract before decision", cond := ["award necessary for public interest and written notice given"], refs := [⟨UsLaw.Cfr.T13.«s134.1007», "j", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "i", some 8⟩, rules := [{ kind := .duty, who := "OHA", what := "serve copy of written decision on each party or counsel", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "h", some 10⟩, rules := [{ kind := .power, who := "the contracting officer", what := "award contract before decision", cond := ["award necessary for public interest and written notice given"], refs := [⟨UsLaw.Cfr.T13.«s134.1007», "j", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "i", some 11⟩, rules := [{ kind := .duty, who := "OHA", what := "serve copy of written decision on each party or counsel", quote := "" },
         { kind := .effect, who := "the decision", what := "be final agency action and effective upon issuance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "j/1", some 10⟩, rules := [{ kind := .power, who := "a contracting officer", what := "award contract to protested concern", cond := ["Judge determines concern eligible or dismisses protests"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "j/2", some 11⟩, rules := [{ kind := .prohibition, who := "a contracting officer", what := "award contract to concern determined ineligible", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "j/1", some 13⟩, rules := [{ kind := .power, who := "a contracting officer", what := "award contract to protested concern", cond := ["Judge determines concern eligible or dismisses protests"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "j/2", some 14⟩, rules := [{ kind := .prohibition, who := "a contracting officer", what := "award contract to concern determined ineligible", quote := "" },
         { kind := .duty, who := "the contracting officer", what := "terminate contract already awarded", exc := ["written determination made that termination not in best interests"], quote := "" },
         { kind := .prohibition, who := "the contracting officer", what := "exercise options or award further task or delivery orders", cond := ["concern determined ineligible"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "j/3", some 12⟩, rules := [{ kind := .duty, who := "the contracting officer", what := "update procurement reporting databases to reflect decision", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "j/4", some 13⟩, rules := [{ kind := .duty, who := "the D/GC", what := "immediately remove protested concern from certification database", cond := ["Judge finds protested concern ineligible"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "j/5", some 14⟩, rules := [{ kind := .prohibition, who := "a concern found ineligible", what := "submit offer on future VOSB or SDVOSB procurement", exc := ["concern reapplies and is designated in database"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "j/3", some 15⟩, rules := [{ kind := .duty, who := "the contracting officer", what := "update procurement reporting databases to reflect decision", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "j/4", some 16⟩, rules := [{ kind := .duty, who := "the D/GC", what := "immediately remove protested concern from certification database", cond := ["Judge finds protested concern ineligible"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.1007», "j/5", some 17⟩, rules := [{ kind := .prohibition, who := "a concern found ineligible", what := "submit offer on future VOSB or SDVOSB procurement", exc := ["concern reapplies and is designated in database"], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s134_1008 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s134.1008»,
@@ -362,7 +363,7 @@ noncomputable def c_s134_1013 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s134.1013», "a", some 0⟩, rules := [{ kind := .power, who := "the Judge", what := "reconsider VOSB or SDVOSB status protest decision", quote := "" },
         { kind := .permission, who := "any appearing party or SBA", what := "request reconsideration by filing petition", when := "within 20 calendar days after service of decision", quote := "" },
         { kind := .duty, who := "requester", what := "clearly show material error of fact or law", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.1013», "b", some 1⟩, rules := [{ kind := .duty, who := "the contracting officer", what := "follow § 134.1007(j) in applying new decision results", cond := ["Judge reverses initial decision on reconsideration"], refs := [⟨UsLaw.Cfr.T13.«s134.1007», "j", some 9⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s134.1013», "b", some 1⟩, rules := [{ kind := .duty, who := "the contracting officer", what := "follow § 134.1007(j) in applying new decision results", cond := ["Judge reverses initial decision on reconsideration"], refs := [⟨UsLaw.Cfr.T13.«s134.1007», "j", some 12⟩], quote := "" }] }],
     worded := [none, some 0, some 1] }
 
 noncomputable def c_s134_102 : Coverage :=
@@ -372,7 +373,7 @@ noncomputable def c_s134_102 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s134.102», "a", some 0⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding SBIC licenses, orders, and officer removals", quote := "conduct proceedings in the following cases" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s134.102», "b", some 1⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding alleged civil rights violations", quote := "Alleged violations of those civil rights" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s134.102», "c", some 2⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding revocation of privilege to conduct business", quote := "The revocation of the privilege of" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "d", some 3⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding 7(a) Lender appeals and authorized appeals", exc := ["action against SBA Supervised Lenders under 120.1600 or 120.465"], refs := [⟨UsLaw.Cfr.T13.«s120.1600», "b", some 17⟩, ⟨UsLaw.Cfr.T13.«s120.465», "", none⟩], quote := "7(a) Lender appeals from informal" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "d", some 3⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding 7(a) Lender appeals and authorized appeals", exc := ["action against SBA Supervised Lenders under 120.1600 or 120.465"], refs := [⟨UsLaw.Cfr.T13.«s120.1600», "b", some 17⟩, ⟨UsLaw.Cfr.T13.«s120.1600», "c", some 31⟩, ⟨UsLaw.Cfr.T13.«s120.465», "", none⟩], quote := "7(a) Lender appeals from informal" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s134.102», "e", some 4⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding suspension or termination of surety bond participants", refs := [⟨UsLaw.Usc.T15.«s694a», "", none⟩], quote := "The suspension or termination of surety" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s134.102», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T13.«s134.102», "g", some 6⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding allowance of fees and expenses", refs := [⟨UsLaw.Usc.T5.«s504», "", none⟩], quote := "Allowance of fees and expenses under" }] },
@@ -384,17 +385,17 @@ noncomputable def c_s134_102 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s134.102», "k", some 12⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding size determinations and NAICS code designations", quote := "Appeals from size determinations and NAICS" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s134.102», "l", some 13⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding civil penalties and assessments for false claims", refs := [⟨UsLaw.Usc.T31.«s3801», "", none⟩], quote := "The imposition of civil penalties and" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s134.102», "m", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "o", some 15⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding cooperative agreements with WBCs and SBDCs", quote := "The suspension, termination, or non-renewal" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "p", some 16⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding certain debarments and suspensions", quote := "Certain matters involving debarments and suspensions" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "q", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "r", some 18⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding SBA Employee Dispute Resolution Process appeals", quote := "Appeals from SBA Employee Dispute Resolution" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "s", some 19⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding WOSB or EDWOSB protest determinations", quote := "Appeals from Women-Owned Small Business" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "t", some 20⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding petitions for reconsideration of size standards", refs := [⟨UsLaw.Usc.T15.«s632», "a/9", some 35⟩], quote := "Petitions for reconsideration of revised, modified" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "u", some 21⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding Veteran Small Business Certification Program protests", quote := "Protests of eligibility for inclusion in" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "v", some 22⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding Veteran Small Business Certification Program denials", quote := "Appeals of denials of certification in" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "w", some 23⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding certain SBA loan review decisions", refs := [⟨UsLaw.Cfr.T13.«s134.1201», "", none⟩], quote := "Appeals of certain SBA loan review" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "x", some 24⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding HUBZone status protest determinations", quote := "Appeals from HUBZone status protest determinations" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "o", some 16⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding cooperative agreements with WBCs and SBDCs", quote := "The suspension, termination, or non-renewal" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "p", some 17⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding certain debarments and suspensions", quote := "Certain matters involving debarments and suspensions" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "q", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "r", some 19⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding SBA Employee Dispute Resolution Process appeals", quote := "Appeals from SBA Employee Dispute Resolution" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "s", some 20⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding WOSB or EDWOSB protest determinations", quote := "Appeals from Women-Owned Small Business" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "t", some 21⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding petitions for reconsideration of size standards", refs := [⟨UsLaw.Usc.T15.«s632», "a/9", some 35⟩], quote := "Petitions for reconsideration of revised, modified" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "u", some 22⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding Veteran Small Business Certification Program protests", quote := "Protests of eligibility for inclusion in" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "v", some 23⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding Veteran Small Business Certification Program denials", quote := "Appeals of denials of certification in" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "w", some 24⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding certain SBA loan review decisions", refs := [⟨UsLaw.Cfr.T13.«s134.1201», "", none⟩], quote := "Appeals of certain SBA loan review" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s134.102», "x", some 25⟩, rules := [{ kind := .power, who := "OHA", what := "conduct proceedings regarding HUBZone status protest determinations", quote := "Appeals from HUBZone status protest determinations" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_s134_1101 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s134.1101»,

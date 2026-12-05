@@ -1,1238 +1,1151 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T46.S10
+import UsLaw.Cfr.T33.S10
+import UsLaw.Cfr.T46.S1
 import UsLaw.Cfr.T46.S11
-import UsLaw.Cfr.T46.S12
-import UsLaw.Cfr.T46.S20
-import UsLaw.Cfr.T46.S6
-import UsLaw.Usc.T44.S0
-import UsLaw.Usc.T5.S0
+import UsLaw.Cfr.T46.S15
+import UsLaw.Cfr.T46.S2
+import UsLaw.Cfr.T46.S23
+import UsLaw.Cfr.T46.S24
 
 namespace UsLaw.Rules.Cfr.T46.N9
 open UsLaw
 
-noncomputable def c_s112_25_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.25-3»,
+noncomputable def c_s169_329 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.329»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.25-3», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "use ship's service generating plant as normal source", quote := "normal source for emergency loads must" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.25-3», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "supply normal power to emergency switchboard by automatic transfer switch", quote := "supplied to the emergency switchboard by" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s112_25_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.25-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.25-5», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "start final emergency source driver automatically with no load", cond := ["normal source potential reduced by 15-40%"], quote := "start automatically with no load on" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.329», "", none⟩, rules := [{ kind := .duty, who := "vessel owner or builder", what := "install suitable storm rails or hand grabs", quote := "Suitable storm rails or hand grabs must" }] }],
     worded := [none] }
 
-noncomputable def c_s112_30_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.30-1»,
+noncomputable def c_s169_331 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.331»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.30-1», "", none⟩, rules := [{ kind := .purpose, who := "/us/cfr/t46/pt112/sp112.30", what := "apply requirements where automatic storage battery is sole emergency source", quote := "requirements applicable to emergency power installations" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.331», "", none⟩, rules := [{ kind := .duty, who := "vessel owner or builder", what := "protect exposed hazards with covers, guards, or rails", quote := "Each exposed hazard, such as gears or" }] }],
     worded := [none] }
 
-noncomputable def c_s112_30_10 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.30-10»,
+noncomputable def c_s169_401 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.401»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.30-10», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "transfer emergency loads automatically to normal source", when := "normal source potential restored to 85-95%", quote := "transfer automatically to the normal source" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.401», "", none⟩, rules := [{ kind := .duty, who := "vessel owner or builder", what := "meet applicable stability and subdivision requirements", quote := "Each vessel must meet the applicable requirements" }] }],
     worded := [none] }
 
-noncomputable def c_s112_30_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.30-3»,
+noncomputable def c_s169_505 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.505»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.30-3», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "use ship's service generating plant as normal source", quote := "normal source for emergency loads must" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.30-3», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "supply normal power to emergency loads through automatic transfer switches", quote := "supplied to the emergency loads through" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s112_30_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.30-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.30-5», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "transfer § 112.15-5 loads automatically to emergency power source", cond := ["normal source potential reduced by 15-40%"], refs := [⟨UsLaw.Cfr.T46.«s112.15-5», "", none⟩], quote := "transfer automatically from the normal source" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.505», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "ensure all installed lifesaving equipment is approved", quote := "Each item of lifesaving equipment installed on" }] }],
     worded := [none] }
 
-noncomputable def c_s112_35_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.35-1»,
+noncomputable def c_s169_507 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.507»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.35-1», "", none⟩, rules := [{ kind := .purpose, who := "/us/cfr/t46/pt112/sp112.35", what := "apply requirements where manual battery/generator is sole emergency source", quote := "requirements applicable to emergency power installations" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.507», "", none⟩, rules := [{ kind := .duty, who := "master or operator", what := "ensure lifesaving appliances are ready and equipment maintained", quote := "master or operator shall ensure that the" }] }],
     worded := [none] }
 
-noncomputable def c_s112_35_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.35-3»,
+noncomputable def c_s169_509 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.509»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.35-3», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "use ship's service generating plant as normal source", quote := "normal source for emergency loads must" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.509», "", none⟩, rules := [{ kind := .prohibition, who := "vessel owner or operator", what := "repair or alter lifesaving equipment without notice", exc := ["in an emergency"], refs := [⟨UsLaw.Cfr.T46.«s169.509», "", none⟩], quote := "No extensive repairs or alterations, except in" }] }],
     worded := [none] }
 
-noncomputable def c_s112_35_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.35-5»,
+noncomputable def c_s169_513 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.513»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.35-5», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure manually started emergency systems are activated by one manual operation", quote := "activated by one manual operation, such" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T46.«s169.513», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner or builder", what := "provide approved lifeboats meeting davit and winch rules", quote := "Each lifeboat must be of a type" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.513», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel owner or builder", what := "provide SOLAS A or approved SOLAS B liferafts", quote := "Each inflatable liferaft must be a SOLAS" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.513», "b/2", some 3⟩, rules := [{ kind := .permission, who := "vessel owner", what := "continue using approved liferaft present on September 30, 2002", when := "after September 30, 2002", quote := "Each approved inflatable liferaft on the vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.513», "c", some 4⟩, rules := [{ kind := .duty, who := "vessel owner or builder", what := "ensure life floats are approved under subpart 160.027", quote := "Each lifefloat must be of a type" }] }],
+    worded := [some 0, some 2, some 3, some 4] }
 
-noncomputable def c_s112_35_7 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.35-7»,
+noncomputable def c_s169_515 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.515»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.35-7», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "place activating means on bridge or controlled by chief engineer", quote := "activating means must be in the" }] }],
-    worded := [none] }
-
-noncomputable def c_s112_37_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.37-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.37-1», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide battery capacity for temporary loads for at least 30 minutes", amt := ">= 0.5 hours", refs := [⟨UsLaw.Cfr.T46.«s112.05-5», "a", some 0⟩], quote := "capacity to supply the temporary emergency" }] }],
-    worded := [none] }
-
-noncomputable def c_s112_39_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.39-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.39-1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.39-1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "equip lantern with rechargeable batteries", refs := [⟨UsLaw.Cfr.T46.«s112.05-5», "a", some 0⟩], quote := "Have rechargeable batteries;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.39-1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide automatic charger maintaining battery in fully charged condition", refs := [⟨UsLaw.Cfr.T46.«s112.05-5», "a", some 0⟩], quote := "Have an automatic battery charger that" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.39-1», "a/3", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure lantern is not readily portable", refs := [⟨UsLaw.Cfr.T46.«s112.05-5», "a", some 0⟩], quote := "Not be readily portable." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s112_39_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.39-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.39-3», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure lanterns can provide light for at least 3 hours", amt := ">= 3 hours", quote := "capable of providing light for at" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.39-3», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure loss of normal power causes relay-controlled lanterns to light", quote := "loss of normal power causes the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s112_40_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.40-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.40-1», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide necessary conversion equipment in duplicate if operating under both conditions", quote := "provided with the necessary conversion equipment" }] }],
-    worded := [none] }
-
-noncomputable def c_s112_43_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.43-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-1», "a", some 0⟩, rules := [{ kind := .permission, who := "vessel operator", what := "install switch in distribution panel", refs := [⟨UsLaw.Cfr.T46.«s112.43-1», "", none⟩], quote := "In a distribution panel;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-1», "b", some 1⟩, rules := [{ kind := .permission, who := "vessel operator", what := "install switch as required in § 112.43-7", refs := [⟨UsLaw.Cfr.T46.«s112.43-1», "", none⟩, ⟨UsLaw.Cfr.T46.«s112.43-7», "", none⟩], quote := "As required in § 112.43-7; or" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-1», "c", some 2⟩, rules := [{ kind := .permission, who := "vessel operator", what := "install switch serving hazardous space if located outside hazardous location", refs := [⟨UsLaw.Cfr.T46.«s112.43-1», "", none⟩], quote := "located outside of the hazardous location" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s112_43_11 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.43-11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-11», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "supply launching lights by dedicated branch circuits meeting § 111.75-16", refs := [⟨UsLaw.Cfr.T46.«s111.75-16», "", none⟩], quote := "supply no other equipment and meet" }] }],
-    worded := [none] }
-
-noncomputable def c_s112_43_15 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.43-15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-15», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide dedicated separated emergency feeder for lights between adjacent bulkheads", scope := "vessel with fire bulkheads forming fire zones", quote := "at least one emergency lighting feeder" }] }],
-    worded := [none] }
-
-noncomputable def c_s112_43_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.43-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-5», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "control launching lights from central location in nearest island or bridge", scope := "island type vessel", quote := "controlled from a central location within" }] }],
-    worded := [none] }
-
-noncomputable def c_s112_43_7 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.43-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-7», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "supply navigation lights from navigating bridge distribution panel", exc := ["supplied by navigation light indicator panel", "on MODU"], refs := [⟨UsLaw.Cfr.T46.«s112.43-7», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s112.43-7», "b", some 10⟩], quote := "Navigation lights not supplied by the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "supply launching lights from navigating bridge distribution panel", exc := ["allowed in § 112.43-5", "on MODU"], refs := [⟨UsLaw.Cfr.T46.«s112.43-7», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s112.43-7», "b", some 10⟩, ⟨UsLaw.Cfr.T46.«s111.75-16», "", none⟩, ⟨UsLaw.Cfr.T46.«s112.43-5», "", none⟩], quote := "Lights for survival craft launching operations" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-7», "a/3", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "supply signaling lights from navigating bridge distribution panel", exc := ["on a mobile offshore drilling unit"], refs := [⟨UsLaw.Cfr.T46.«s112.43-7», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s112.43-7», "b", some 10⟩], quote := "Signaling lights." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-7», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-7», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "vessel operator", what := "supply open deck emergency lights from bridge distribution panel", exc := ["on a mobile offshore drilling unit"], refs := [⟨UsLaw.Cfr.T46.«s112.43-7», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s112.43-7», "b", some 10⟩], quote := "On open decks;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-7», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "vessel operator", what := "supply navigating bridge emergency lights from bridge distribution panel", exc := ["on a mobile offshore drilling unit"], refs := [⟨UsLaw.Cfr.T46.«s112.43-7», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s112.43-7», "b", some 10⟩], quote := "On the navigating bridge;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-7», "a/4/iii", some 7⟩, rules := [{ kind := .duty, who := "vessel operator", what := "supply chartroom emergency lights from bridge distribution panel", exc := ["on a mobile offshore drilling unit"], refs := [⟨UsLaw.Cfr.T46.«s112.43-7», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s112.43-7», "b", some 10⟩], quote := "In the chartroom;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-7», "a/4/iv", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "supply fire control room emergency lights from bridge panel", exc := ["on a mobile offshore drilling unit"], refs := [⟨UsLaw.Cfr.T46.«s112.43-7», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s112.43-7», "b", some 10⟩], quote := "In the fire control room; and" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-7», "a/4/v", some 9⟩, rules := [{ kind := .duty, who := "vessel operator", what := "supply navigation equipment emergency lights from bridge panel", exc := ["on a mobile offshore drilling unit"], refs := [⟨UsLaw.Cfr.T46.«s112.43-7», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s112.43-7», "b", some 10⟩], quote := "For navigation equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-7», "b", some 10⟩, rules := [{ kind := .duty, who := "vessel operator", what := "locate distribution panel in control room", scope := "mobile offshore drilling unit", refs := [⟨UsLaw.Cfr.T46.«s112.43-7», "a", some 0⟩], quote := "distribution panel required in paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-7», "c", some 11⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide fused switch or circuit breaker for each branch circuit", refs := [⟨UsLaw.Cfr.T46.«s112.43-7», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s112.43-7», "b", some 10⟩], quote := "fused switch or circuit breaker for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s112_43_9 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.43-9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.43-9», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "supply each signaling light by dedicated branch circuit", quote := "branch circuit that supplies no other" }] }],
-    worded := [none] }
-
-noncomputable def c_s112_45_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.45-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.45-1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.45-1», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide visible indicator in machinery space showing emergency battery discharging", quote := "When an emergency battery is discharging;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.45-1», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide visible indicator showing automatic emergency source supplying emergency loads", quote := "automatically controlled emergency power source is" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s112_50_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.50-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "prime mover of generator set", what := "have all accessories necessary for operation and protection", quote := "All accessories necessary for operation" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "prime mover of generator set", what := "have self-contained cooling system ensuring continuous operation", quote := "A self-contained cooling system of a size" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "b", some 3⟩, rules := [{ kind := .duty, who := "fuel used", what := "have a flashpoint not less than 110 degrees F", amt := ">= 110 degrees F", quote := "have a flashpoint of not less than" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "c", some 4⟩, rules := [{ kind := .duty, who := "room with generator set", what := "have intake and exhaust ducts supplying adequate cooling air", quote := "have intake and exhaust ducts to supply" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "d", some 5⟩, rules := [{ kind := .duty, who := "generator set", what := "carry full rated load within 45 seconds after cranking started", amt := "<= 45 seconds", quote := "capable of carrying its full rated load" },
-        { kind := .prohibition, who := "generator's prime mover", what := "have a starting aid to meet requirement", exc := ["thermostatically-controlled electric water-jacket heater on final bus"], quote := "must not have a starting aid" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "e", some 6⟩, rules := [{ kind := .duty, who := "generator set", what := "start by hydraulic, compressed air, or electrical means", quote := "start by hydraulic, compressed air, or" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "f", some 7⟩, rules := [{ kind := .duty, who := "generator set", what := "maintain proper lubrication when inclined to specified angles", refs := [⟨UsLaw.Cfr.T46.«s112.05-5», "c", some 2⟩], quote := "maintain proper lubrication when inclined" },
-        { kind := .duty, who := "generator set", what := "be arranged so it does not spill oil under 30-degree roll", amt := "<= 30 degrees", quote := "does not spill oil under a vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "g", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "g/1", some 9⟩, rules := [{ kind := .duty, who := "generator set", what := "have automatic shutdown for overspeed", quote := "The following automatic shutdowns are required" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "g/2", some 10⟩, rules := [{ kind := .duty, who := "generator set", what := "have automatic shutdown for fixed fire extinguishing system operation", scope := "emergency generator room", quote := "Operation of a fixed fire extinguishing system" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "h", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "h/1", some 12⟩, rules := [{ kind := .duty, who := "generator set", what := "have audible alarm for low oil pressure", cond := ["prime mover is a diesel engine"], quote := "The following audible alarms are required" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "h/2", some 13⟩, rules := [{ kind := .duty, who := "generator set", what := "have audible alarm for high cooling water temperature", cond := ["prime mover is a diesel engine"], quote := "High cooling water temperature." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "i", some 14⟩, rules := [{ kind := .duty, who := "prime mover", what := "meet shutdown and alarm requirements in § 58.10-15(f)", cond := ["prime mover is a gas turbine"], refs := [⟨UsLaw.Cfr.T46.«s58.10-15», "f", some 11⟩], quote := "meet the shutdown and alarm requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "j", some 15⟩, rules := [{ kind := .duty, who := "prime mover", what := "be provided with an independent fuel supply", quote := "independent fuel supply must be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-1», "k", some 16⟩, rules := [{ kind := .duty, who := "each automatically started emergency generator", what := "be equipped with starting device capable of six consecutive starts", amt := ">= 6 starts", quote := "equipped with a starting device with an" },
-        { kind := .permission, who := "second, separate starting energy source", what := "provide three of the required six starts", amt := "3 starts", quote := "second, separate source of starting energy" },
-        { kind := .effect, who := "system", what := "need only provide three consecutive starts", cond := ["second source is provided"], amt := "3 starts", quote := "the system need only provide three" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s112_50_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.50-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-3», "a", some 0⟩, rules := [{ kind := .duty, who := "hydraulic starting system", what := "be self-contained providing recommended cranking torque and starting RPM", quote := "The hydraulic starting system must be" },
-        { kind := .duty, who := "hydraulic starting system", what := "be capable of six consecutive starts", exc := ["second separate source capable of three starts provided"], amt := "6 starts", quote := "capable of six consecutive starts, unless" },
-        { kind := .permission, who := "second, separate starting energy source", what := "provide three of the required six starts", amt := "3 starts", quote := "second, separate source of starting energy" },
-        { kind := .effect, who := "hydraulic system", what := "need only provide three consecutive starts", cond := ["second source is provided"], amt := "3 starts", quote := "hydraulic system need only provide three" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-3», "b", some 1⟩, rules := [{ kind := .duty, who := "stored hydraulic pressure", what := "be automatically maintained within predetermined pressure limits", quote := "automatically maintained within the predetermined pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-3», "c", some 2⟩, rules := [{ kind := .duty, who := "means of automatically maintaining pressure", what := "be electrically energized from the final emergency bus", quote := "electrically energized from the final emergency" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-3», "d", some 3⟩, rules := [{ kind := .duty, who := "hydraulic starting system", what := "have a means to manually recharge the system", quote := "means to manually recharge the hydraulic" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-3», "e", some 4⟩, rules := [{ kind := .prohibition, who := "hydraulic starting system charging", what := "cause insufficient hydraulic pressure for engine starting", quote := "Charging of the hydraulic starting system" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s112_50_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.50-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-5», "", none⟩, rules := [{ kind := .duty, who := "electric starting system", what := "have starting battery with capacity for six consecutive starts", amt := ">= 6 starts", quote := "starting battery with sufficient capacity for" },
-        { kind := .permission, who := "second, separate starting energy source", what := "provide three of the required six starts", amt := "3 starts", quote := "second, separate source of starting energy" },
-        { kind := .effect, who := "electrical starting system", what := "need only provide three consecutive starts", cond := ["second source is provided"], amt := "3 starts", quote := "electrical starting system need only provide" }] }],
-    worded := [none] }
-
-noncomputable def c_s112_50_7 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.50-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-7», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-7», "a", some 0⟩, rules := [{ kind := .duty, who := "starting, charging, and energy storing devices", what := "be in emergency generator room", exc := ["main or auxiliary compressors under (c)(3)(i)"], refs := [⟨UsLaw.Cfr.T46.«s112.50-7», "c/3/i", some 6⟩], quote := "must be in the emergency generator" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-7», "b", some 1⟩, rules := [{ kind := .duty, who := "compressed air starting system", what := "provide cranking torque and engine starting RPM recommended by manufacturer", quote := "provide the cranking torque and engine" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-7», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-7», "c/1", some 3⟩, rules := [{ kind := .duty, who := "air receiver", what := "have capacity for at least six consecutive starts", amt := ">= 6 starts", quote := "Has a capacity for at least" },
-        { kind := .permission, who := "second, separate starting energy source", what := "provide three of the required consecutive starts", amt := "3 starts", quote := "second, separate source of starting energy" },
-        { kind := .effect, who := "compressed air starting system", what := "need only provide three consecutive starts", cond := ["second source is provided"], amt := "3 starts", quote := "compressed air starting system need only" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-7», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "air receiver", what := "supply any other system", quote := "Supplies no other system." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-7», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-7», "c/3/i", some 6⟩, rules := [{ kind := .permission, who := "air receiver", what := "be supplied from main/auxiliary receivers with nonreturn valve and handcranked compressor", quote := "The main or auxiliary compressed air" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.50-7», "c/3/ii", some 7⟩, rules := [{ kind := .permission, who := "air receiver", what := "be supplied from electrically driven automatic compressor powered from emergency source", quote := "An electrically driven air compressor that" },
-        { kind := .duty, who := "compressed air starting system", what := "have inlet non-return valve and handcranked compressor", cond := ["compressor supplies other auxiliaries"], quote := "non-return valve at the inlet of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s112_55_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.55-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.55-1», "", none⟩, rules := [{ kind := .duty, who := "each storage battery installation", what := "meet Subpart 111.15 of this chapter", quote := "Each storage battery installation must meet" }] }],
-    worded := [none] }
-
-noncomputable def c_s112_55_10 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.55-10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.55-10», "a", some 0⟩, rules := [{ kind := .duty, who := "emergency lighting/power and starting storage battery installations", what := "have apparatus to automatically maintain battery fully charged", quote := "have apparatus to automatically maintain the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.55-10», "b", some 1⟩, rules := [{ kind := .duty, who := "battery", what := "have continuous trickle charge when ship's service plant available", exc := ["after discharge charged automatically at higher rate"], quote := "battery must have a continuous trickle" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.55-10», "c", some 2⟩, rules := [{ kind := .prohibition, who := "charging operations", what := "cause an absence of battery power", quote := "Charging operations must not cause an" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.55-10», "d", some 3⟩, rules := [{ kind := .duty, who := "storage battery installation", what := "have instruments to show the rate of charge", quote := "instruments to show the rate of" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s112_55_15 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.55-15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.55-15», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.55-15», "a/1", some 1⟩, rules := [{ kind := .duty, who := "emergency lighting and power storage battery", what := "have capacity to close all watertight doors two times", amt := "2 times", quote := "To close all watertight doors two" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.55-15», "a/2", some 2⟩, rules := [{ kind := .duty, who := "emergency lighting and power storage battery", what := "have capacity to open all watertight doors once", amt := "1 time", quote := "To open all watertight doors once" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.55-15», "a/3", some 3⟩, rules := [{ kind := .duty, who := "emergency lighting and power storage battery", what := "have capacity to carry remaining emergency loads for prescribed time", refs := [⟨UsLaw.Cfr.T46.«s112.05-5», "a", some 0⟩], quote := "carry the remaining emergency loads continuously" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.55-15», "b", some 4⟩, rules := [{ kind := .duty, who := "storage battery potential", what := "be at least 88 percent of standard voltage", when := "end of time specified in (a)", amt := ">= 88 percent", refs := [⟨UsLaw.Cfr.T46.«s112.55-15», "a", some 0⟩], quote := "must be at least 88 percent" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s112_55_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s112.55-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s112.55-5», "", none⟩, rules := [{ kind := .prohibition, who := "storage battery initial voltage", what := "exceed standard system voltage by more than 5 percent", when := "supplying emergency lighting loads", amt := "<= 5 percent", quote := "must not exceed the standard system" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_05_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.05-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.05-5», "", none⟩, rules := [{ kind := .duty, who := "required approved equipment", what := "be specifically approved by the Commandant", cond := ["approved equipment is required in this part"], quote := "must be specifically approved by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_05_7 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.05-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.05-7», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.05-7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "communication, alarm, control, and monitoring equipment", what := "meet environmental tests of ABS Rules or Lloyd's Register", exc := ["fire and smoke detection and alarm systems"], refs := [⟨UsLaw.Cfr.T46.«s110.10-1», "", none⟩], quote := "meet the environmental tests of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.05-7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "communication, alarm, control, and monitoring equipment", what := "meet IEC 60533:2015 as appropriate", exc := ["fire and smoke detection and alarm systems"], refs := [⟨UsLaw.Cfr.T46.«s110.10-1», "", none⟩], quote := "IEC 60533:2015 (incorporated by reference; see" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.05-7», "b", some 3⟩, rules := [{ kind := .duty, who := "smoke detection and alarm system components", what := "be tested in accordance with 46 CFR 161.002", quote := "tested in accordance with 46 CFR" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s113_10_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.10-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.10-1», "", none⟩, rules := [{ kind := .duty, who := "alarm annunciator, fire detector, test station, manual station, vibrating bell", what := "be approved under Subpart 161.002 and meet subpart requirements", quote := "must be approved under Subpart 161.002" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_10_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.10-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.10-3», "", none⟩, rules := [{ kind := .duty, who := "cable runs", what := "be as direct as practicable", quote := "Cable runs between the fire alarm" },
-        { kind := .prohibition, who := "cable runs", what := "be in staterooms, lockers, or other enclosed spaces", cond := ["practicable"], quote := "where practicable, must not be in" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_10_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.10-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.10-5», "", none⟩, rules := [{ kind := .prohibition, who := "conductor", what := "be used as a common return from more than one zone", quote := "must not be used as a" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_10_7 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.10-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.10-7», "", none⟩, rules := [{ kind := .duty, who := "each connection box", what := "be constructed per NEMA 250 Type 4/4X or IEC 60529:2013 IP 56", refs := [⟨UsLaw.Cfr.T46.«s110.10-1», "", none⟩], quote := "Each connection box must be constructed" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_10_9 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.10-9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.10-9», "a", some 0⟩, rules := [{ kind := .duty, who := "fire detecting and alarm system", what := "have at least two sources of power for electrical equipment", amt := ">= 2 sources", quote := "at least two sources of power" },
-        { kind := .effect, who := "normal power source", what := "be the main power source", quote := "The normal source must be the" },
-        { kind := .effect, who := "other power source", what := "be emergency power source or automatically charged battery", quote := "other source must be the emergency" },
-        { kind := .duty, who := "charger", what := "be supplied from final emergency power source", cond := ["other source is automatically charged battery"], quote := "charger must be supplied from the" },
-        { kind := .duty, who := "fire detecting and alarm system", what := "be automatically supplied from other source upon normal power loss", quote := "automatically supplied from the other source" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.10-9», "b", some 1⟩, rules := [{ kind := .duty, who := "fire detecting and alarm system battery", what := "meet Subpart 111.15 of this chapter", quote := "Each battery used in a fire" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.10-9», "c", some 2⟩, rules := [{ kind := .duty, who := "branch circuit providing power to system", what := "have capacity not less than 125 percent of maximum load", amt := ">= 125 percent", quote := "not be less than 125 percent" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.515», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide lifeboats or liferafts for all persons", exc := ["c"], refs := [⟨UsLaw.Cfr.T46.«s169.515», "c", some 2⟩], quote := "sufficient lifeboats or inflatable liferafts to accommodate" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.515», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel certificated for exposed waters", what := "carry additional inflatable liferafts for overflow capacity", amt := "25%", quote := "have additional inflatable liferafts to accommodate 25%" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.515», "c", some 2⟩, rules := [{ kind := .permission, who := "vessel certificated for protected waters only", what := "carry lifefloats instead of lifeboats and liferafts", refs := [⟨UsLaw.Cfr.T46.«s169.515», "a", some 0⟩], quote := "carry lifefloats of a combined capacity to" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s113_20_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.20-1»,
+noncomputable def c_s169_517 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.517»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.20-1», "", none⟩, rules := [{ kind := .duty, who := "each sprinkler alarm system", what := "meet Subpart 76.25 of this chapter", quote := "Each sprinkler alarm system, including annunciator" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.517», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "carry suitable motor rescue boat on exposed waters", exc := ["motor lifeboat provided", "OCMI finds vessel suitable rescue platform"], quote := "All vessels certificated for exposed or partially" }] }],
     worded := [none] }
 
-noncomputable def c_s113_20_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.20-3»,
+noncomputable def c_s169_519 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.519»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.20-3», "", none⟩, rules := [{ kind := .duty, who := "each connection box and switch enclosure", what := "be constructed per NEMA 250 Type 4/4X or IEC 60529:2013 IP 56", refs := [⟨UsLaw.Cfr.T46.«s110.10-1», "", none⟩], quote := "Each connection box and each switch" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_25_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-1», "a", some 0⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to each manned vessel over 100 gross tons", exc := ["barges, scows, and similar vessels", "§§ 113.25-25 and 113.25-30"], refs := [⟨UsLaw.Cfr.T46.«s113.25-1», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s113.25-1», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s113.25-25», "", none⟩, ⟨UsLaw.Cfr.T46.«s113.25-30», "", none⟩], quote := "applies to each manned vessel of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-1», "b", some 1⟩, rules := [{ kind := .effect, who := "section 113.25-25", what := "apply to manned ocean and coastwise barge over 100 gross tons", cond := ["crew divided into steering watches"], refs := [⟨UsLaw.Cfr.T46.«s113.25-25», "", none⟩], quote := "Section 113.25-25 applies to each manned" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-1», "c", some 2⟩, rules := [{ kind := .effect, who := "section 113.25-30", what := "apply to barge >= 300 gross tons with sleeping accommodations > 6", refs := [⟨UsLaw.Cfr.T46.«s113.25-30», "", none⟩], quote := "Section 113.25-30 applies to each barge" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s113_25_10 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-10», "a", some 0⟩, rules := [{ kind := .duty, who := "general emergency alarm system", what := "provide red-flashing light or rotating beacon in space", cond := ["alarm signal cannot be heard over background noise"], refs := [⟨UsLaw.Cfr.T46.«s113.25-9», "a", some 0⟩], quote := "red-flashing light or rotating beacon, in" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-10», "a/1", some 1⟩, rules := [{ kind := .duty, who := "light or beacon", what := "have sufficient intensity above background lighting to alert personnel", quote := "sufficient intensity above the background lighting" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-10», "a/2", some 2⟩, rules := [{ kind := .duty, who := "light or beacon", what := "be activated whenever general emergency alarm signal in space is activated", quote := "activated whenever the general emergency alarm" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-10», "a/3", some 3⟩, rules := [{ kind := .duty, who := "light or beacon", what := "be supplied by alarm power supply or emergency source via relay", quote := "supplied by the general emergency alarm" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-10», "b", some 4⟩, rules := [{ kind := .duty, who := "vessel carrying combustible liquid cargoes", what := "install visible red-flashing light or rotating beacon in cargo pumprooms", quote := "red-flashing light or rotating beacon must" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s113_25_11 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-11», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-11», "a", some 0⟩, rules := [{ kind := .duty, who := "each contact maker", what := "have normally open contacts and meet NEMA Type 4/4X or IP 56", refs := [⟨UsLaw.Cfr.T46.«s110.10-1», "", none⟩], quote := "Have normally open contacts and be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-11», "b", some 1⟩, rules := [{ kind := .duty, who := "each contact maker", what := "have switch handle maintainable in \"on\" position", quote := "switch handle that can be maintained" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-11», "c", some 2⟩, rules := [{ kind := .duty, who := "each contact maker", what := "have \"off\" and \"on\" positions of handle permanently marked", quote := "off” and “on” positions of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-11», "d", some 3⟩, rules := [{ kind := .duty, who := "each contact maker", what := "have inductive load rating not less than connected load or have interrupt devices", quote := "inductive load rating not less than" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s113_25_12 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-12», "a", some 0⟩, rules := [{ kind := .duty, who := "general emergency alarm signal", what := "be electrically-operated warning device with tone distinct from any other vessel signal", quote := "Each general emergency alarm signal must" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-12», "b", some 1⟩, rules := [{ kind := .duty, who := "electronic devices producing general alarm signal", what := "meet requirements of subpart 113.50 of this part", quote := "meet the requirements of subpart 113.50" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-12», "c/1", some 3⟩, rules := [{ kind := .duty, who := "emergency-alarm tone", what := "have minimum sound-pressure level not less than 80 dB(A) at 10 feet", amt := ">= 80 dB(A)", quote := "not less than 80 dB(A)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-12», "c/2", some 4⟩, rules := [{ kind := .duty, who := "emergency-alarm tone", what := "be at least 10 dB(A) at 10 feet above background noise", exc := ["flashing red lights used per § 113.25-10(b)"], amt := ">= 10 dB(A)", refs := [⟨UsLaw.Cfr.T46.«s113.25-10», "b", some 4⟩], quote := "At least 10 dB(A) measured" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-12», "d", some 5⟩, rules := [{ kind := .permission, who := "alarm signals for sleeping compartments", what := "have minimum sound level of 75 dB(A) at 3 feet", amt := ">= 75 dB(A)", quote := "minimum sound level of 75 dB(A)" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5] }
-
-noncomputable def c_s113_25_14 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-14», "", none⟩, rules := [{ kind := .duty, who := "cable entrance to alarm signal or distribution fitting", what := "be made watertight by a terminal or stuffing tube", quote := "Each cable entrance to an emergency" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_25_15 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-15», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-15», "a", some 0⟩, rules := [{ kind := .duty, who := "each distribution panel", what := "be watertight", quote := "Be watertight;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-15», "b", some 1⟩, rules := [{ kind := .duty, who := "each distribution panel", what := "need a tool to be opened", quote := "Need a tool to be opened." }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s113_25_16 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-16», "a", some 0⟩, rules := [{ kind := .duty, who := "each fuse in general emergency alarm system", what := "meet requirements of part 111, subpart 111.53", quote := "Each fuse in a general emergency" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-16», "b", some 1⟩, rules := [{ kind := .duty, who := "each overcurrent protection device", what := "cause as wide differential as possible between branch and feeder ratings", quote := "wide a differential as possible between" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-16», "c", some 2⟩, rules := [{ kind := .duty, who := "feeder overcurrent device capacity", what := "be as near practicable to 200 percent of supplied load", amt := "200 percent", quote := "near practicable to 200 percent" },
-        { kind := .prohibition, who := "branch circuit overcurrent device capacity", what := "exceed 50 percent of feeder overcurrent device capacity", amt := "<= 50 percent", quote := "not be higher than 50 percent" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s113_25_20 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-20», "a", some 0⟩, rules := [{ kind := .duty, who := "fused switch and distribution panel", what := "have fixed nameplate on outside of cover describing function", quote := "Each general emergency alarm system fused" },
-        { kind := .duty, who := "fused switch", what := "show rating of fuses on outside of cover", quote := "rating of fuses must also be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-20», "b", some 1⟩, rules := [{ kind := .duty, who := "each general alarm contact maker", what := "be marked \"GENERAL ALARM\" in red letters on plate or sign", quote := "marked “GENERAL ALARM” in red letters" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-20», "c", some 2⟩, rules := [{ kind := .duty, who := "contact maker operating only crew, machinery, and work spaces", what := "be marked \"CREW ALARM\" per paragraph (b)", refs := [⟨UsLaw.Cfr.T46.«s113.25-20», "b", some 1⟩], quote := "marked “CREW ALARM” by the method" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-20», "d", some 3⟩, rules := [{ kind := .duty, who := "each general emergency alarm signal", what := "be marked \"GENERAL ALARM—WHEN EMERGENCY ALARM SIGNAL RINGS GO TO YOUR STATION\"", amt := ">= 1/2 inch", quote := "marked “GENERAL ALARM—WHEN EMERGENCY ALARM" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-20», "e", some 4⟩, rules := [{ kind := .duty, who := "distribution panel", what := "have directory attached inside cover giving circuit details and fuse ratings", quote := "directory attached to the inside of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s113_25_25 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-25», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-25», "a", some 0⟩, rules := [{ kind := .duty, who := "manned ocean or coastwise barge alarm system", what := "have automatically charged battery as power source", quote := "automatically charged battery as the power" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-25», "b", some 1⟩, rules := [{ kind := .duty, who := "manned ocean or coastwise barge alarm system", what := "have manual contact maker at steering station and crew accommodation", quote := "manually operated contact maker at the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-25», "c", some 2⟩, rules := [{ kind := .duty, who := "manned ocean or coastwise barge alarm system", what := "meet requirements of § 113.25-7 and §§ 113.25-9 through 113.25-20", refs := [⟨UsLaw.Cfr.T46.«s113.25-7», "", none⟩, ⟨UsLaw.Cfr.T46.«s113.25-9», "", none⟩, ⟨UsLaw.Cfr.T46.«s113.25-20», "", none⟩], quote := "meet the requirements of § 113.25.7" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s113_25_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-3», "", none⟩, rules := [{ kind := .duty, who := "each vessel", what := "have general emergency alarm system meeting this subpart", quote := "Each vessel must have a general" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_25_30 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-30», "", none⟩, rules := [{ kind := .duty, who := "general emergency alarm system for barge >= 300 GT", what := "meet requirements of Subpart 113.25", exc := ["exceptions in (a) and (b)"], refs := [⟨UsLaw.Cfr.T46.«s113.25-30», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s113.25-30», "b", some 1⟩], quote := "meet the requirements of Subpart 113.25" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-30», "a", some 0⟩, rules := [{ kind := .effect, who := "number and location of contact makers", what := "be determined by design, service, and operation of barge", quote := "number and location of contact makers" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-30», "b", some 1⟩, rules := [{ kind := .duty, who := "distribution panel", what := "be as near deck as practicable", cond := ["installed below deck due to barge design"], quote := "be as near the deck as" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s113_25_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "passenger, cargo, and miscellaneous vessels", what := "have manually operated contact maker in navigating bridge", quote := "In the navigating bridge; and" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "passenger, cargo, and miscellaneous vessels", what := "have contact maker at feeder distribution panel", cond := ["general alarm power supply not in/near navigating bridge"], quote := "At the feeder distribution panel if" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "b/1", some 4⟩, rules := [{ kind := .duty, who := "tank vessel", what := "have manually operated contact maker in navigating bridge", quote := "In the navigating bridge;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "b/2", some 5⟩, rules := [{ kind := .duty, who := "tank vessel", what := "have contact maker at deck officers' quarters farthest from engineroom", quote := "deck officers' quarters farthest from the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "b/3", some 6⟩, rules := [{ kind := .duty, who := "tank vessel", what := "have contact maker in engineroom", quote := "in the engineroom;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "b/4", some 7⟩, rules := [{ kind := .duty, who := "tank vessel", what := "have contact maker at emergency stopping location under 33 CFR 155.780", quote := "stopping cargo transfer required under 33" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "b/5", some 8⟩, rules := [{ kind := .duty, who := "tank vessel", what := "have contact maker at feeder distribution panel", cond := ["general alarm power supply not in/near navigating bridge"], quote := "At the feeder distribution panel if" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "c/1", some 10⟩, rules := [{ kind := .duty, who := "mobile offshore drilling unit", what := "have manually operated contact maker in main control room", quote := "In the main control room;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "c/2", some 11⟩, rules := [{ kind := .duty, who := "mobile offshore drilling unit", what := "have contact maker at drilling console", quote := "At the drilling console;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "c/3", some 12⟩, rules := [{ kind := .duty, who := "mobile offshore drilling unit", what := "have contact maker at feeder distribution panel", quote := "At the feeder distribution panel;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "c/4", some 13⟩, rules := [{ kind := .duty, who := "mobile offshore drilling unit", what := "have contact maker in navigating bridge", cond := ["navigating bridge is installed"], quote := "In the navigating bridge, if a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "c/5", some 14⟩, rules := [{ kind := .duty, who := "mobile offshore drilling unit", what := "have contact maker in routinely occupied space far from other contact makers", quote := "In a routinely occupied space that" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "d", some 15⟩, rules := [{ kind := .prohibition, who := "vessel", what := "have more than one contact maker beyond required", exc := ["installation of others accepted by Commandant"], amt := "<= 1", refs := [⟨UsLaw.Cfr.T46.«s113.25-5», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s113.25-5», "b", some 3⟩, ⟨UsLaw.Cfr.T46.«s113.25-5», "c", some 9⟩], quote := "must not have more than one" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "e", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "e/1", some 17⟩, rules := [{ kind := .duty, who := "vessel", what := "have independent contact maker in bridge sounding only crew quarters and machinery", cond := ["emergency squad, manual fire alarm, or ocean passenger vessel"], exc := ["separate alarm system under (e)(2)"], refs := [⟨UsLaw.Cfr.T46.«s113.25-5», "e/2", some 18⟩], quote := "An independent manually operated contact maker" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-5», "e/2", some 18⟩, rules := [{ kind := .duty, who := "vessel", what := "have separate alarm system sounding in crew quarters and machinery spaces", cond := ["emergency squad, manual fire alarm, or ocean passenger vessel"], exc := ["independent contact maker under (e)(1)"], refs := [⟨UsLaw.Cfr.T46.«s113.25-5», "e/1", some 17⟩], quote := "A separate alarm system that sounds" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s113_25_6 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-6», "", none⟩, rules := [{ kind := .duty, who := "emergency power source for general emergency alarm", what := "meet IMO SOLAS 74 Regulation II-1/42 or II-1/43", refs := [⟨UsLaw.Cfr.T46.«s110.10-1», "", none⟩], quote := "meet the requirements of IMO SOLAS" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_25_7 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-7», "a", some 0⟩, rules := [{ kind := .duty, who := "general emergency alarm battery", what := "have lockable enclosed fused switch or circuit breaker outside battery room", cond := ["general alarm is only load supplied"], quote := "enclosed fused switch or circuit breaker" },
-        { kind := .duty, who := "fuse or circuit breaker capacity", what := "be at least 200 percent of connected load", cond := ["general alarm is only load supplied"], amt := ">= 200 percent", quote := "must be at least 200 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-7», "b", some 1⟩, rules := [{ kind := .duty, who := "general emergency alarm system", what := "have lockable fused switch or circuit breaker", cond := ["supplied from switchboard or duplicate batteries supply other loads"], quote := "fused switch or circuit breaker supplying" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.519», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner or master", what := "keep lifeboats, liferafts, and lifefloats readily available", quote := "kept in good working order and be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.519», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner or master", what := "keep decks clear of obstructions near lifesaving appliances", quote := "decks on which lifeboats, liferafts, and" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s113_25_8 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-8»,
+noncomputable def c_s169_521 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.521»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-8», "a", some 0⟩, rules := [{ kind := .duty, who := "each system", what := "have feeder distribution panel dividing system into zone feeders", exc := ["only one zone feeder necessary"], quote := "have a feeder distribution panel to" },
-        { kind := .duty, who := "each system", what := "use branch circuit distribution panel or feeder distribution panel", cond := ["only one zone feeder necessary"], quote := "then a branch circuit distribution panel" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-8», "b", some 1⟩, rules := [{ kind := .duty, who := "feeder distribution panel", what := "have overcurrent protection for each zone feeder", quote := "overcurrent protection for each zone feeder" },
-        { kind := .prohibition, who := "feeder distribution panel", what := "have disconnect switches", quote := "there must be no disconnect switches." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-8», "c", some 2⟩, rules := [{ kind := .duty, who := "feeder distribution panel", what := "be in enclosed space next to general alarm power supply", quote := "in an enclosed space next to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-8», "d", some 3⟩, rules := [{ kind := .duty, who := "each system", what := "have at least one feeder for each vertical fire zone", amt := ">= 1 feeder", quote := "at least one feeder for each" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-8», "e", some 4⟩, rules := [{ kind := .duty, who := "each system", what := "have one or more branch circuit distribution panels per zone feeder", amt := ">= 1 panel", quote := "one or more branch circuit distribution" },
-        { kind := .duty, who := "branch circuit distribution panel", what := "have at least one fused branch circuit for each deck level", amt := ">= 1 circuit", quote := "at least one fused branch circuit" },
-        { kind := .duty, who := "branch circuit distribution panel", what := "be above uppermost continuous deck in zone served", quote := "distribution panel must be above the" },
-        { kind := .prohibition, who := "branch circuit distribution panel", what := "have disconnect switches for branch circuits", quote := "no disconnect switches for the branch" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-8», "f", some 5⟩, rules := [{ kind := .prohibition, who := "branch circuit", what := "supply emergency alarm signal on more than one deck level", exc := ["single space containing more than one deck level"], quote := "must not supply emergency alarm signal" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-8», "g", some 6⟩, rules := [{ kind := .duty, who := "general emergency alarm system", what := "be arranged into vertical service zones not over 40 meters long", cond := ["vessel not divided into fire zones by bulkheads"], amt := "<= 40 meters", quote := "arranged into vertical service zones not" },
-        { kind := .duty, who := "general emergency alarm system", what := "have general alarm feeder for each vertical service zone", cond := ["vessel not divided into fire zones by bulkheads"], quote := "general alarm feeder for each of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-8», "h", some 7⟩, rules := [{ kind := .duty, who := "general alarm feeders and branch circuit cables", what := "be in passageways", quote := "must be in passageways and must" },
-        { kind := .prohibition, who := "general alarm feeders and branch circuit cables", what := "be in staterooms, lockers, galleys, machinery spaces, or enclosed spaces", exc := ["necessary to supply general emergency alarm signal"], quote := "must not be in staterooms, lockers" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner or master", what := "stow lifeboats, liferafts, lifefloats for rapid deployment", refs := [⟨UsLaw.Cfr.T46.«s169.521», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s169.521», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s169.521», "a/3", some 3⟩, ⟨UsLaw.Cfr.T46.«s169.521», "a/4", some 4⟩], quote := "Each lifeboat, inflatable liferaft, and lifefloat" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "b", some 5⟩, rules := [{ kind := .duty, who := "vessel owner or master", what := "stow lifeboats in accordance with detailed davit criteria", refs := [⟨UsLaw.Cfr.T46.«s169.521», "b/1", some 6⟩, ⟨UsLaw.Cfr.T46.«s169.521», "b/2", some 7⟩, ⟨UsLaw.Cfr.T46.«s169.521», "b/3", some 8⟩, ⟨UsLaw.Cfr.T46.«s169.521», "b/4", some 9⟩, ⟨UsLaw.Cfr.T46.«s169.521», "b/5", some 10⟩, ⟨UsLaw.Cfr.T46.«s169.521», "b/6", some 11⟩], quote := "Each lifeboat must be stowed to meet" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "b/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "b/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "b/6", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "c", some 12⟩, rules := [{ kind := .duty, who := "vessel owner or master", what := "stow inflatable liferafts to float free if sinking", quote := "Inflatable liferafts must be stowed so that" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d", some 13⟩, rules := [{ kind := .duty, who := "vessel owner or master", what := "stow life floats according to specified securing rules", refs := [⟨UsLaw.Cfr.T46.«s169.521», "d/1", some 14⟩, ⟨UsLaw.Cfr.T46.«s169.521», "d/2", some 18⟩, ⟨UsLaw.Cfr.T46.«s169.521», "d/3", some 22⟩, ⟨UsLaw.Cfr.T46.«s169.521», "d/4", some 27⟩, ⟨UsLaw.Cfr.T46.«s169.521», "d/5", some 28⟩, ⟨UsLaw.Cfr.T46.«s169.521», "d/6", some 32⟩, ⟨UsLaw.Cfr.T46.«s169.521», "d/7", some 33⟩, ⟨UsLaw.Cfr.T46.«s169.521», "d/8", some 34⟩], quote := "Each life float must be stowed to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/1/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/1/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/1/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/2/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/2/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/2/iii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/3", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/3/i", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/3/ii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/3/iii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/3/iv", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/4", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/5", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/5/i", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/5/ii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/5/iii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/6", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/7", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "d/8", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.521», "e", some 35⟩, rules := [{ kind := .duty, who := "vessel owner or master", what := "ensure hydraulic releases meet subpart 160.062", quote := "Each hydraulic release used in the installation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
 
-noncomputable def c_s113_25_9 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.25-9»,
+noncomputable def c_s169_525 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.525»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-9», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-9», "a", some 0⟩, rules := [{ kind := .duty, who := "general emergency alarm signal", what := "be located in passenger and crew quarters areas alerting specified spaces", quote := "located in passenger and crew quarters" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-9», "b", some 1⟩, rules := [{ kind := .duty, who := "general emergency alarm signal", what := "be audible in specified spaces with doors and accesses closed", refs := [⟨UsLaw.Cfr.T46.«s113.25-9», "a", some 0⟩], quote := "Be audible in the spaces identified" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.25-9», "c", some 2⟩, rules := [{ kind := .duty, who := "general emergency alarm signal", what := "be installed in cabins without loudspeaker installation", quote := "Be installed in cabins without loudspeaker" },
-        { kind := .permission, who := "general emergency alarm system", what := "use other audible devices such as electronic alarm transducers", quote := "Other audible devices, such as electronic" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s113_27_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.27-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.27-1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.27-1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.27-1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "self-propelled ocean, Great Lakes, or coastwise vessel", what := "operate engineers' assistance-needed alarm from engine control room", cond := ["vessel has engine control room"], quote := "The engine control room, if the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.27-1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "self-propelled ocean, Great Lakes, or coastwise vessel", what := "operate engineers' assistance-needed alarm from maneuvering platform", cond := ["vessel has no engine control room"], quote := "The maneuvering platform, if the vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.27-1», "b", some 3⟩, rules := [{ kind := .duty, who := "engineers' assistance-needed alarm", what := "be audible in engineers' accommodation spaces", quote := "Audible in the engineers' accommodation spaces" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.27-1», "c", some 4⟩, rules := [{ kind := .duty, who := "engineers' assistance-needed alarm", what := "be powered from general alarm power source", quote := "Powered from the general alarm power" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s113_30_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.30-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-1», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to each self-propelled vessel", quote := "applies to each self-propelled vessel." }] }],
-    worded := [none] }
-
-noncomputable def c_s113_30_20 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.30-20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-20», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel operator", what := "place listed stations on same circuit as radio", refs := [⟨UsLaw.Cfr.T46.«s113.30-5», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s113.30-5», "b", some 8⟩, ⟨UsLaw.Cfr.T46.«s113.30-5», "c", some 9⟩, ⟨UsLaw.Cfr.T46.«s113.30-5», "d", some 10⟩, ⟨UsLaw.Cfr.T46.«s113.30-5», "e", some 11⟩, ⟨UsLaw.Cfr.T46.«s113.30-5», "f", some 16⟩, ⟨UsLaw.Cfr.T46.«s113.30-5», "g", some 17⟩, ⟨UsLaw.Cfr.T46.«s113.30-5», "h", some 18⟩], quote := "must not be on the same" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-20», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide cut-out switch on navigating bridge", cond := ["station in weather with other stations"], exc := ["system possesses other effective isolation"], quote := "there must be a cut-out switch" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-20», "c", some 2⟩, rules := [{ kind := .prohibition, who := "vessel operator", what := "place jack-box or headset on communication system", exc := ["station under 113.30-5(h) or 113.30-25(f)"], refs := [⟨UsLaw.Cfr.T46.«s113.30-5», "h", some 18⟩, ⟨UsLaw.Cfr.T46.«s113.30-25», "f", some 5⟩], quote := "No jack-box or headset may be" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s113_30_25 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.30-25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure multiple stations communicate simultaneously", quote := "Multiple stations must be able to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure one component loss does not disable system", quote := "The loss of one component of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure system operates for emergency generator period", refs := [⟨UsLaw.Cfr.T46.«s112.05-5», "", none⟩], quote := "The system must be able to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "enclose weather device and place audible device outside", refs := [⟨UsLaw.Cfr.T46.«s111.01-9», "", none⟩], quote := "Each voice-communication station device in the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel operator", what := "house bridge or machinery station in specified enclosure", refs := [⟨UsLaw.Cfr.T46.«s110.10-1», "", none⟩], quote := "Each station in a navigating bridge" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "f", some 5⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide booth or equipment for noisy location", quote := "there must be a booth or" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide secondary signal device from emergency bus", cond := ["audible signal not heard throughout space"], quote := "there must be another audible-signal device" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "h", some 7⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide means indicating station called", cond := ["two or more stations near each other"], quote := "there must be a means that" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "i", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure each connection box meets enclosure standards", quote := "Each connection box must meet at" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "j", some 9⟩, rules := [{ kind := .duty, who := "vessel operator", what := "run voice communication cables near centerline", quote := "Voice communication cables must run as" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "j/1", some 10⟩, rules := [{ kind := .prohibition, who := "vessel operator", what := "run voice communication cable through fire-risk space", exc := ["technically impracticable or serving space circuits"], quote := "No cable for voice communication may" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "j/2", some 11⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure fire-risk space cables meet standard", refs := [⟨UsLaw.Cfr.T46.«s110.10-1», "", none⟩], quote := "Each cable running through any space" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "k", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "k/1", some 13⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide permanently wired handset with hanger", cond := ["system uses sound-powered telephone"], exc := ["station regulated by paragraph (d)"], refs := [⟨UsLaw.Cfr.T46.«s113.30-25», "d", some 3⟩], quote := "Each station except one regulated by" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "k/2", some 14⟩, rules := [{ kind := .duty, who := "vessel operator", what := "construct handset hanger to hold handset securely", cond := ["system uses sound-powered telephone"], quote := "The hanger must be constructed so" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "k/3", some 15⟩, rules := [{ kind := .duty, who := "vessel operator", what := "make talking circuit independent of calling circuit", cond := ["system uses sound-powered telephone"], quote := "Each talking circuit must be electrically" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "k/4", some 16⟩, rules := [{ kind := .duty, who := "vessel operator", what := "prevent calling circuit faults from affecting talking", cond := ["system uses sound-powered telephone"], quote := "No short circuit, open circuit, or" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-25», "k/5", some 17⟩, rules := [{ kind := .duty, who := "vessel operator", what := "insulate each circuit from ground", cond := ["system uses sound-powered telephone"], quote := "Each circuit must be insulated from" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s113_30_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.30-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "emergency means of communication", what := "be comprised of fixed or portable equipment", quote := "comprised of either fixed or portable" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "emergency means of communication", what := "provide common talking two-way voice communication and calling among positions", refs := [⟨UsLaw.Cfr.T46.«s113.30-5», "", none⟩], quote := "Provide common talking means of two-way" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-3», "b", some 3⟩, rules := [{ kind := .duty, who := "means of communication and calling", what := "be reliable voice communication independent of vessel's electrical system", quote := "independent of the vessel's electrical system" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.525», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "keep equipment for primary lifesaving apparatus in good condition", quote := "must kept in good condition" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.525», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "fully equip lifeboats, liferafts, lifefloats before navigating throughout voyage", when := "before navigated and throughout voyage", quote := "must be fully equipped before" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.525», "c", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "stow unrequired article in lifeboat, liferaft, or lifefloat", exc := ["authorized by OCMI, working, properly stowed"], quote := "No person may stow in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.525», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "securely attach loose equipment to belonging lifesaving appliance", exc := ["boathooks in lifeboats"], quote := "must be securely attached to" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s113_30_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.30-5»,
+noncomputable def c_s169_527 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.527»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each vessel", what := "maintain communication with navigating bridge", refs := [⟨UsLaw.Cfr.T46.«s113.30-5», "a", some 0⟩], quote := "Each vessel must have a means" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "each vessel", what := "maintain communication with steering gear room", cond := ["outside the engineroom"], refs := [⟨UsLaw.Cfr.T46.«s113.30-5», "a", some 0⟩], quote := "Steering gear room, if outside the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "a/3", some 3⟩, rules := [{ kind := .duty, who := "each vessel", what := "maintain communication with alternative steering station", cond := ["outside steering gear room"], refs := [⟨UsLaw.Cfr.T46.«s113.30-5», "a", some 0⟩], quote := "Alternative steering station if outside of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "a/4", some 4⟩, rules := [{ kind := .duty, who := "each vessel", what := "maintain communication with engine control room", cond := ["vessel has engine control room"], refs := [⟨UsLaw.Cfr.T46.«s113.30-5», "a", some 0⟩], quote := "Engine control room, if the vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "a/5", some 5⟩, rules := [{ kind := .duty, who := "each vessel", what := "maintain communication with maneuvering platform", cond := ["vessel has no engine control room"], refs := [⟨UsLaw.Cfr.T46.«s113.30-5», "a", some 0⟩], quote := "Maneuvering platform, if the vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "a/6", some 6⟩, rules := [{ kind := .duty, who := "each vessel", what := "maintain communication with control room", cond := ["mobile offshore drilling unit"], refs := [⟨UsLaw.Cfr.T46.«s113.30-5», "a", some 0⟩], quote := "Control room, if the vessel is" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "a/7", some 7⟩, rules := [{ kind := .duty, who := "each vessel", what := "maintain communication with engineering officers accommodations", cond := ["automated self-propelled under 46 CFR 62.50-20(f)"], refs := [⟨UsLaw.Cfr.T46.«s113.30-5», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s62.50-20», "f", some 22⟩], quote := "The engineering officers' accommodations, if the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "b", some 8⟩, rules := [{ kind := .duty, who := "each vessel", what := "maintain communication between gyrocompass and bridge repeater", cond := ["master gyrocompass not on bridge"], quote := "Each vessel that has a master" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "c", some 9⟩, rules := [{ kind := .duty, who := "each vessel", what := "maintain communication between bridge and radar indicator", cond := ["radar indicator not on bridge"], quote := "Each vessel that has a radar" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "d", some 10⟩, rules := [{ kind := .duty, who := "each vessel", what := "maintain communication between bridge and emergency spaces", cond := ["emergency lockers not next to bridge"], quote := "there must be a means of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "e", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "e/1", some 12⟩, rules := [{ kind := .duty, who := "each vessel with radio", what := "maintain communication between radio room and bridge", quote := "Each vessel that has a radio" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "e/2", some 13⟩, rules := [{ kind := .duty, who := "each vessel", what := "maintain communication between emergency radio and bridge", cond := ["emergency radio separated from main radio"], quote := "there must be means of communication" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "e/3", some 14⟩, rules := [{ kind := .duty, who := "each vessel", what := "maintain communication between bridge and direction finder", cond := ["direction-finder not on bridge"], quote := "Each vessel equipped with radio direction-finding" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "e/4", some 15⟩, rules := [{ kind := .duty, who := "each vessel", what := "keep radio communication system independent", quote := "The communication system required by this" },
-        { kind := .power, who := "Federal Communication Commission", what := "approve location of termination of radio systems", quote := "subject to approval by the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "f", some 16⟩, rules := [{ kind := .duty, who := "each vessel with fire detection", what := "maintain communication between bridge and control units", cond := ["control units not in bridge"], quote := "must have means of communication between" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "g", some 17⟩, rules := [{ kind := .duty, who := "each vessel", what := "maintain communication between bridge and lookout station", exc := ["direct voice communication is possible"], quote := "Each vessel must have a means" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "h", some 18⟩, rules := [{ kind := .duty, who := "each self-propelled vessel", what := "maintain communication between local station and control room", exc := ["engine order telegraph installed under 113.35-3"], refs := [⟨UsLaw.Cfr.T46.«s113.35-3», "", none⟩], quote := "Each self-propelled vessel equipped with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "h/1", some 19⟩, rules := [{ kind := .duty, who := "each self-propelled vessel", what := "place local station on separate circuit", refs := [⟨UsLaw.Cfr.T46.«s113.30-5», "h", some 18⟩], quote := "Be on a circuit separate from" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "h/2", some 20⟩, rules := [{ kind := .duty, who := "each self-propelled vessel", what := "provide reliable voice communication capability underway", refs := [⟨UsLaw.Cfr.T46.«s113.30-5», "h", some 18⟩], quote := "Provide the capability of reliable voice" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.30-5», "h/2/i", some 21⟩, rules := [{ kind := .duty, who := "non-self-propelled MODU", what := "maintain communication among control room and machinery", quote := "Each non-self-propelled mobile offshore drilling" },
-        { kind := .duty, who := "column-stabilized MODU", what := "maintain communication between ballast control and pumps", quote := "Each column-stabilized mobile offshore drilling" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s113_35_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.35-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-1», "a", some 0⟩, rules := [{ kind := .definition, who := "indicator", what := "instrument in engineroom to receive engine orders", quote := "Indicator means an instrument in the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-1», "b", some 1⟩, rules := [{ kind := .definition, who := "transmitter", what := "instrument to send engine orders and receive acknowledgment", quote := "Transmitter means an instrument to send" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s113_35_13 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.35-13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-13», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "mechanically interlock transmitters and prevent single-point disabling", cond := ["multiple transmitters share common indicator"], quote := "all the transmitters must be mechanically" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_35_15 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.35-15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-15», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure cable lengths permit efficient mechanical operation", cond := ["mechanical telegraph system installed"], quote := "the length of cables or other" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_35_17 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.35-17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-17», "", none⟩, rules := [{ kind := .duty, who := "vessel with bridge control", what := "provide positive mechanical stop on telegraph transmitter", quote := "Each vessel with navigating bridge throttle" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_35_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.35-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-3», "a", some 0⟩, rules := [{ kind := .duty, who := "self-propelled vessel", what := "install engine order telegraph to engineroom", exc := ["exception in paragraph (d) applies"], refs := [⟨UsLaw.Cfr.T46.«s113.35-3», "d", some 3⟩], quote := "Each self-propelled vessel, except as provided" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-3», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel with multiple engines", what := "provide telegraph system for each propulsion engine", quote := "each engine must have this system." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-3», "c", some 2⟩, rules := [{ kind := .duty, who := "double-ended vessel", what := "provide telegraph between engineroom and each bridge", quote := "this system must be between the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-3», "d", some 3⟩, rules := [{ kind := .duty, who := "small vessel without telegraph", what := "control propulsion plant entirely from bridge", quote := "propulsion plant must be controlled entirely" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-3», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel with pilothouse control", what := "provide indicator at local control station", cond := ["manual operation alternate", "stations not adjacent", "113.30-5(h) absent"], refs := [⟨UsLaw.Cfr.T46.«s113.35-3», "e/1", some 5⟩, ⟨UsLaw.Cfr.T46.«s113.35-3», "e/2", some 6⟩, ⟨UsLaw.Cfr.T46.«s113.35-3», "e/3", some 7⟩, ⟨UsLaw.Cfr.T46.«s113.30-5», "h", some 18⟩], quote := "each local control station in the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-3», "e/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-3», "e/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-3», "e/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-3», "f", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "keep telegraph and remote control electrically independent", quote := "Engine order telegraph and remote propulsion" },
-        { kind := .permission, who := "vessel operator", what := "use single mechanical operator device with separate connections", quote := "except that a single mechanical operator" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s113_35_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.35-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-5», "a", some 0⟩, rules := [{ kind := .duty, who := "electric telegraph system", what := "connect transmitters and indicators electrically", quote := "Each electric engine order telegraph system" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-5», "b", some 1⟩, rules := [{ kind := .duty, who := "engineroom indicator", what := "have capability of acknowledging orders", quote := "Each engineroom indicator must be capable" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-5», "c", some 2⟩, rules := [{ kind := .duty, who := "electric telegraph system", what := "sound continuous signal when order positions differ", quote := "There must be an audible signal" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-5», "d", some 3⟩, rules := [{ kind := .duty, who := "telegraph instrument", what := "meet protection requirements of 46 CFR 111.01-9", refs := [⟨UsLaw.Cfr.T46.«s111.01-9», "", none⟩], quote := "Each telegraph instrument must meet the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-5», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-5», "e/1", some 5⟩, rules := [{ kind := .duty, who := "electric telegraph system", what := "automatically sound and visually signal power loss", refs := [⟨UsLaw.Cfr.T46.«s113.35-5», "e", some 4⟩], quote := "Automatically sounds and visually signals a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-5», "e/2", some 6⟩, rules := [{ kind := .duty, who := "electric telegraph system", what := "locate power loss alarm on navigating bridge", refs := [⟨UsLaw.Cfr.T46.«s113.35-5», "e", some 4⟩], quote := "Is on the navigating bridge; and" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-5», "e/3", some 7⟩, rules := [{ kind := .duty, who := "electric telegraph system", what := "provide means reducing audible alarm volume", amt := "50 percent to 100 percent", refs := [⟨UsLaw.Cfr.T46.«s113.35-5», "e", some 4⟩], quote := "Has a means to reduce the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s113_35_7 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.35-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-7», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "operate bridge transmitters in synchronism", cond := ["transmitters share common indicator"], refs := [⟨UsLaw.Cfr.T46.«s113.35-7», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s113.35-7», "b", some 3⟩], quote := "Operate in synchronism as required in" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "operate transmitters under transfer control", cond := ["transmitters share common indicator"], refs := [⟨UsLaw.Cfr.T46.«s113.35-7», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s113.35-7», "c", some 4⟩], quote := "Operate under the control of a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-7», "b", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "operate transmitter handles and pointers synchronously", refs := [⟨UsLaw.Cfr.T46.«s113.35-13», "", none⟩], quote := "All transmitter handles and pointers must" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-7», "c", some 4⟩, rules := [{ kind := .duty, who := "vessel operator", what := "equip transmitter with transfer control and synchronous replies", exc := ["unattended bridge on double-ended vessel"], quote := "each transmitter must operate under the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-7», "d", some 5⟩, rules := [{ kind := .duty, who := "double-ended vessel", what := "provide manual switch disconnecting unattended bridge", quote := "a manually operated transfer switch which" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s113_35_9 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.35-9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-9», "a", some 0⟩, rules := [{ kind := .duty, who := "mechanical telegraph system", what := "connect transmitters and indicators mechanically", quote := "Each mechanical engine order telegraph system" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.35-9», "b", some 1⟩, rules := [{ kind := .duty, who := "mechanical telegraph system", what := "provide unpowered audible signal device on instruments", quote := "Each transmitter and each indicator must" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s113_37_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.37-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.37-1», "", none⟩, rules := [{ kind := .effect, who := "subpart 113.37", what := "apply to all self-propelled vessels", quote := "This subpart applies to all self-propelled" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_37_10 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.37-10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.37-10», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "keep propeller indicators independent of propulsion control", quote := "Each indicator must be independent of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.37-10», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure electrical components meet enclosure standards", refs := [⟨UsLaw.Cfr.T46.«s110.10-1», "", none⟩], quote := "Each electric component or its enclosure" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s113_37_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.37-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.37-5», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel with fixed pitch propellers", what := "provide shaft speed and direction indicator", quote := "A vessel equipped with fixed pitch" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.37-5», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel with controllable pitch propellers", what := "provide shaft speed and pitch position indicator", quote := "A vessel equipped with controllable pitch" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s113_40_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.40-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.40-1», "", none⟩, rules := [{ kind := .effect, who := "subpart 113.40", what := "apply to self-propelled vessels", quote := "This subpart applies to self-propelled vessels." }] }],
-    worded := [none] }
-
-noncomputable def c_s113_40_10 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.40-10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.40-10», "a", some 0⟩, rules := [{ kind := .duty, who := "rudder angle indicator system", what := "have rudder head transmitter and independent system", quote := "Each rudder angle indicator system must" },
-        { kind := .permission, who := "vessel operator", what := "locate indicator on integrated bridge control console", quote := "However, the indicator may be physically" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.40-10», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure electrical components meet enclosure standards", refs := [⟨UsLaw.Cfr.T46.«s110.10-1», "", none⟩], quote := "Each electric component or its enclosure" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s113_40_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.40-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.40-5», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "show power-operated rudder position at steering stations", quote := "The position of the rudder, if" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_43_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.43-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.43-1», "", none⟩, rules := [{ kind := .effect, who := "subpart 113.43", what := "apply to 1600 gross tons vessels", cond := ["vessel has power steering gear"], amt := ">= 1600 gross tons", quote := "This subpart applies to each vessel" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_43_3 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.43-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.43-3», "a", some 0⟩, rules := [{ kind := .duty, who := "each vessel", what := "install steering failure alarm in pilothouse", refs := [⟨UsLaw.Cfr.T46.«s113.43-3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s113.43-3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s113.43-3», "a/3", some 3⟩], quote := "Each vessel must have a steering" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.43-3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "actuate steering failure alarm after 30 seconds delay", cond := ["rudder differs over 5 degrees", "ordered change is 70 degrees"], amt := "30 seconds, 70 degrees", refs := [⟨UsLaw.Cfr.T46.«s113.43-3», "a", some 0⟩], quote := "30 seconds for ordered rudder position" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.43-3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "actuate steering failure alarm after 6.5 seconds delay", cond := ["rudder differs over 5 degrees", "ordered change is 5 degrees"], amt := "6.5 seconds, 5 degrees", refs := [⟨UsLaw.Cfr.T46.«s113.43-3», "a", some 0⟩], quote := "6.5 seconds for ordered rudder position" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.43-3», "a/3", some 3⟩, rules := [{ kind := .duty, who := "vessel", what := "actuate steering failure alarm per delay formula", cond := ["rudder differs over 5 degrees", "ordered change between 5 and 70 degrees"], amt := "t = (R/2.76) + 4.64", refs := [⟨UsLaw.Cfr.T46.«s113.43-3», "a", some 0⟩], quote := "The time period calculated by the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.43-3», "b", some 4⟩, rules := [{ kind := .duty, who := "each vessel", what := "keep alarm system independent of steering controls", exc := ["input received from steering wheel shaft"], quote := "The alarm system must be separate" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s113_43_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.43-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.43-5», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.43-5», "a", some 0⟩, rules := [{ kind := .duty, who := "steering failure alarm system", what := "be supplied by independent circuit", refs := [⟨UsLaw.Cfr.T46.«s113.43-5», "", none⟩], quote := "Is independent of other steering gear" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.43-5», "b", some 1⟩, rules := [{ kind := .duty, who := "steering failure alarm system", what := "feed from final emergency power source", refs := [⟨UsLaw.Cfr.T46.«s113.43-5», "", none⟩], quote := "Is fed from the final emergency" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.43-5», "c", some 2⟩, rules := [{ kind := .duty, who := "steering failure alarm system", what := "restrict overcurrent protection to instantaneous protection", amt := "400 to 500 percent", refs := [⟨UsLaw.Cfr.T46.«s113.43-5», "", none⟩, ⟨UsLaw.Cfr.T46.«s113.43-5», "c/1", some 3⟩, ⟨UsLaw.Cfr.T46.«s113.43-5», "c/2", some 4⟩], quote := "Has no overcurrent protection except short-circuit" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.43-5», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.43-5», "c/2", some 4⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s113_45_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.45-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.45-5», "a", some 0⟩, rules := [{ kind := .duty, who := "each vessel", what := "provide inside-operable audible alarm for lockable refrigerator", quote := "Each refrigerated space that is accessible" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.45-5», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "locate alarm activator at refrigerated space exit", quote := "The alarm activator must be in" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.45-5», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure audible signal sounds at manned location", quote := "The audible signal must sound at" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.45-5», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide annunciator locating signal source", cond := ["common audible signal serves multiple spaces"], quote := "there must be an annunciator for" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s113_50_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.50-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-1», "", none⟩, rules := [{ kind := .effect, who := "subpart 113.50", what := "apply to vessels requiring emergency alarm", refs := [⟨UsLaw.Cfr.T46.«s113.25-1», "", none⟩], quote := "This subpart applies to each vessel" }] }],
-    worded := [none] }
-
-noncomputable def c_s113_50_10 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.50-10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-10», "", none⟩, rules := [{ kind := .duty, who := "passenger vessel", what := "maintain public address broadcasting to designated stations", refs := [⟨UsLaw.Cfr.T46.«s113.50-10», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s113.50-10», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s113.50-10», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s113.50-10», "d", some 3⟩, ⟨UsLaw.Cfr.T46.«s113.50-10», "e", some 4⟩, ⟨UsLaw.Cfr.T46.«s113.50-10», "f", some 5⟩, ⟨UsLaw.Cfr.T46.«s113.50-10», "g", some 6⟩], quote := "Each passenger vessel must have a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-10», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-10», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-10», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-10», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-10», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-10», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-10», "g", some 6⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s113_50_15 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.50-15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-15», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "locate loudspeakers to eliminate interference", quote := "Loudspeakers must be located to eliminate" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-15», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "locate intelligible loudspeakers and protect weatherdeck speakers", quote := "Loudspeakers must be located to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-15», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-15», "c/1", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "maintain interior emergency announcement sound pressure", amt := ">= 75 dB(A)", refs := [⟨UsLaw.Cfr.T46.«s113.50-15», "c", some 2⟩], quote := "In interior spaces, 75 dB(A)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-15», "c/2", some 4⟩, rules := [{ kind := .duty, who := "vessel operator", what := "maintain exterior emergency announcement sound pressure", amt := ">= 80 dB(A)", refs := [⟨UsLaw.Cfr.T46.«s113.50-15», "c", some 2⟩], quote := "In exterior spaces, 80 dB(A)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-15», "d", some 5⟩, rules := [{ kind := .prohibition, who := "vessel operator", what := "equip loudspeakers with external controls or cutouts", quote := "Loudspeakers must not have external volume" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s113_50_20 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.50-20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-20», "a", some 0⟩, rules := [{ kind := .duty, who := "announcing system", what := "provide feeder distribution panel for zone feeders", quote := "Each system must have a feeder" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-20», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "locate feeder panel next to power supply", quote := "The feeder distribution panel must be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-20», "c", some 2⟩, rules := [{ kind := .duty, who := "announcing system", what := "have at least one feeder per zone", scope := "vertical fire zone", quote := "Each system must have at least" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-20», "d", some 3⟩, rules := [{ kind := .duty, who := "announcing system", what := "provide branch panels above uppermost continuous deck", quote := "Each system must have one or" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-20», "e", some 4⟩, rules := [{ kind := .prohibition, who := "branch circuit", what := "supply speakers on more than one deck", exc := ["single branch supplies one multi-level space"], quote := "A branch circuit must not supply" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-20», "f", some 5⟩, rules := [{ kind := .duty, who := "vessel operator", what := "divide vessel into vertical zones with feeders", cond := ["vessel not divided by fire bulkheads"], amt := "<= 40 meters", quote := "the vessel must be divided into" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-20», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel operator", what := "run feeder and branch cables in passageways", exc := ["necessary to supply speakers in spaces"], quote := "Feeders and branch circuit cables must" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s113_50_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.50-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-5», "a", some 0⟩, rules := [{ kind := .duty, who := "each vessel", what := "provide amplifier-type announcing system supplementing alarm", quote := "Each vessel must have an amplifier-type" },
-        { kind := .permission, who := "vessel operator", what := "combine announcing system with emergency alarm systems", quote := "This system may be combined with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-5», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "locate announcing station adjacent to alarm contact", quote := "The announcing station must be located" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-5», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide means to silence other audio systems", quote := "There must be a means to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-5», "d", some 3⟩, rules := [{ kind := .permission, who := "vessel operator", what := "broadcast separately or collectively to various areas", quote := "The system may be arranged to" },
-        { kind := .duty, who := "vessel operator", what := "activate all speakers upon general emergency alarm", cond := ["amplifier system used for emergency alarm"], exc := ["separate crew alarm used under 113.25-5(e)(2)"], refs := [⟨UsLaw.Cfr.T46.«s113.25-5», "e/2", some 18⟩], quote := "the operation of a general emergency" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-5», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel operator", what := "duplicate amplifier and alarm signal generator device", quote := "The amplifier, and any device used" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-5», "f", some 5⟩, rules := [{ kind := .duty, who := "announcing system power supply", what := "comply with 46 CFR 113.25-6 and 113.25-7", refs := [⟨UsLaw.Cfr.T46.«s113.25-6», "", none⟩, ⟨UsLaw.Cfr.T46.«s113.25-7», "", none⟩], quote := "The power supply must be in" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s113.50-5», "g", some 6⟩, rules := [{ kind := .duty, who := "weather electrical subsystem", what := "be watertight and meet enclosure standards", refs := [⟨UsLaw.Cfr.T46.«s110.10-1», "", none⟩], quote := "Each electrical subsystem in a weather" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s113_65_5 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s113.65-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s113.65-5», "", none⟩, rules := [{ kind := .duty, who := "whistle operator", what := "comply with Section 18 of IEEE 45.1-2017", refs := [⟨UsLaw.Cfr.T46.«s110.10-1», "", none⟩], quote := "Each whistle operator must meet Section" }] }],
-    worded := [none] }
-
-noncomputable def c_s114_100 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s114.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s114.100», "", none⟩, rules := [{ kind := .purpose, who := "subchapter T", what := "implement 46 USC Subtitle II inspection requirements", quote := "The purpose of this subchapter is" },
-        { kind := .effect, who := "regulations in parts 114 through 122", what := "preempt State and local regulations", scope := "parts 114 through 122", quote := "have preemptive effect over State or" }] }],
-    worded := [none] }
-
-noncomputable def c_s114_110 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s114.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this subchapter", what := "apply to qualifying vessel carrying passenger for hire", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T46.«s114.110», "b", some 5⟩], quote := "this subchapter applies to each vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "a/2", some 2⟩, rules := [{ kind := .effect, who := "this subchapter", what := "apply to qualifying chartered vessel", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T46.«s114.110», "b", some 5⟩], quote := "this subchapter applies to each vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "a/3", some 3⟩, rules := [{ kind := .effect, who := "this subchapter", what := "apply to qualifying submersible vessel carrying passenger for hire", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T46.«s114.110», "b", some 5⟩], quote := "this subchapter applies to each vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "a/4", some 4⟩, rules := [{ kind := .effect, who := "this subchapter", what := "apply to qualifying ferry", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T46.«s114.110», "b", some 5⟩], quote := "this subchapter applies to each vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "b/1", some 6⟩, rules := [{ kind := .exemption, who := "vessel operating exclusively on non-navigable inland waters", what := "this subchapter", quote := "This subchapter does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "b/2", some 7⟩, rules := [{ kind := .exemption, who := "oceanographic research vessel", what := "this subchapter", quote := "This subchapter does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "b/3", some 8⟩, rules := [{ kind := .exemption, who := "boat forming part of lifesaving equipment", what := "this subchapter", exc := ["used carrying passengers except emergencies"], quote := "This subchapter does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "b/4", some 9⟩, rules := [{ kind := .exemption, who := "foreign vessel with valid SOLAS passenger certificate", what := "this subchapter", quote := "This subchapter does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "b/5", some 10⟩, rules := [{ kind := .exemption, who := "reciprocal foreign vessel with valid certificate of inspection", what := "this subchapter", quote := "This subchapter does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "c", some 11⟩, rules := [{ kind := .permission, who := "existing vessel not required to comply with requirement", what := "comply with regulation applicable on March 10, 1996", exc := ["otherwise provided"], quote := "may comply with the regulation that" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "d", some 12⟩, rules := [{ kind := .duty, who := "vessel required to meet subchapter H", what := "follow phase-in schedule for equipment and requirements", quote := "shall follow the phase-in schedule for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "e", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "e/1", some 14⟩, rules := [{ kind := .duty, who := "covered vessel with passenger overnight accommodations", what := "meet specified sections", cond := ["not a ferry"], refs := [⟨UsLaw.Cfr.T46.«s118.400», "d", some 20⟩, ⟨UsLaw.Cfr.T46.«s118.500», "", none⟩, ⟨UsLaw.Cfr.T46.«s122.364», "", none⟩, ⟨UsLaw.Cfr.T46.«s122.420», "b", some 1⟩], quote := "must meet 46 CFR 118.400(d)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "e/2", some 15⟩, rules := [{ kind := .duty, who := "covered vessel operating Coastwise or Oceans", what := "meet specified sections", cond := ["not a ferry"], refs := [⟨UsLaw.Cfr.T46.«s118.400», "d", some 20⟩, ⟨UsLaw.Cfr.T46.«s118.500», "", none⟩, ⟨UsLaw.Cfr.T46.«s122.364», "", none⟩, ⟨UsLaw.Cfr.T46.«s122.420», "b", some 1⟩], quote := "must meet 46 CFR 118.400(d)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "f", some 16⟩, rules := [{ kind := .duty, who := "covered vessel with passenger overnight accommodations", what := "meet specified sections", cond := ["not a ferry"], refs := [⟨UsLaw.Cfr.T46.«s116.115», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s116.500», "o", some 18⟩, ⟨UsLaw.Cfr.T46.«s122.410», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s122.507», "", none⟩, ⟨UsLaw.Cfr.T46.«s122.515», "", none⟩], quote := "must meet 46 CFR 116.115(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "g", some 17⟩, rules := [{ kind := .duty, who := "covered vessel", what := "meet paragraph (e) and (f) requirements", when := "no later than March 28, 2022", refs := [⟨UsLaw.Cfr.T46.«s114.110», "e", some 13⟩, ⟨UsLaw.Cfr.T46.«s114.110», "f", some 16⟩], quote := "must be met no later than" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "g/1", some 18⟩, rules := [{ kind := .duty, who := "covered vessel", what := "implement 46 CFR 118.400(d) and 118.500", when := "no later than December 27, 2022", refs := [⟨UsLaw.Cfr.T46.«s118.400», "d", some 20⟩, ⟨UsLaw.Cfr.T46.«s118.500», "", none⟩], quote := "must be met no later than" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.110», "g/2", some 19⟩, rules := [{ kind := .duty, who := "covered vessel", what := "implement 46 CFR 116.115(c) and 116.500(o)", when := "no later than December 27, 2023", refs := [⟨UsLaw.Cfr.T46.«s116.115», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s116.500», "o", some 18⟩], quote := "must be met no later than" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s114_112 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s114.112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s114.112», "", none⟩, rules := [{ kind := .other, who := "individual parts", what := "give specific application for all or portions of part", quote := "a more specific application is given" }] }],
-    worded := [none] }
-
-noncomputable def c_s114_120 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s114.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s114.120», "", none⟩, rules := [{ kind := .duty, who := "mechanically propelled vessel with over 12 passengers", what := "comply with SOLAS and this subchapter", scope := "on an international voyage", quote := "must comply with the applicable requirements" }] }],
-    worded := [none] }
-
-noncomputable def c_s114_122 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s114.122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s114.122», "", none⟩, rules := [{ kind := .effect, who := "qualifying vessel of 24 meters or more", what := "subject to subchapter E load line requirements", cond := ["keel laid on/after July 21, 1968", "voyage other than domestic"], quote := "is subject to load line assignment" }] }],
-    worded := [none] }
-
-noncomputable def c_s114_400 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s114.400»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "a", some 0⟩, rules := [{ kind := .effect, who := "terms used in subchapter", what := "defined in paragraph (b)", refs := [⟨UsLaw.Cfr.T46.«s114.400», "b", some 1⟩], quote := "Terms used in this subchapter are defined" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "b", some 1⟩, rules := [{ kind := .definition, who := "Accommodation space", what := "space containing only low heat cooking appliances for listed uses", refs := [⟨UsLaw.Cfr.T46.«s114.400», "b/1", some 2⟩, ⟨UsLaw.Cfr.T46.«s114.400», "b/2", some 3⟩, ⟨UsLaw.Cfr.T46.«s114.400», "b/3", some 4⟩, ⟨UsLaw.Cfr.T46.«s114.400», "b/4", some 5⟩, ⟨UsLaw.Cfr.T46.«s114.400», "b/5", some 6⟩, ⟨UsLaw.Cfr.T46.«s114.400», "b/6", some 7⟩, ⟨UsLaw.Cfr.T46.«s114.400», "b/7", some 8⟩, ⟨UsLaw.Cfr.T46.«s114.400», "b/8", some 9⟩, ⟨UsLaw.Cfr.T46.«s114.400», "b/9", some 10⟩, ⟨UsLaw.Cfr.T46.«s114.400», "b/10", some 11⟩], quote := "Accommodation space (5, 6, or 7" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "b/10/i", some 12⟩, rules := [{ kind := .definition, who := "Ferry", what := "vessel used on regular schedule transporting only passengers", amt := "300 miles", refs := [⟨UsLaw.Cfr.T46.«s114.400», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "b/10/ii", some 13⟩, rules := [{ kind := .definition, who := "vehicles, or railroad cars", what := "transport items used in transporting passengers or goods", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "i", some 14⟩, rules := [{ kind := .other, who := "AHE camera", what := "part of camera and NDT equipment qualification requirements", quote := "The camera used during the AHE" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.400», "ii", some 15⟩, rules := [{ kind := .definition, who := "various terms", what := "definitions of Trunk, UWILD, Variable load, Vehicle space, etc.", quote := "Trunk means a vertical shaft or duct" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "equip lifeboats per 46 CFR 199.175 Table 1", exc := ["provided in paragraphs (b) and (c)"], refs := [⟨UsLaw.Cfr.T46.«s199.175», "", none⟩, ⟨UsLaw.Cfr.T46.«s169.527», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s169.527», "c", some 5⟩], quote := "All lifeboats must be equipped" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry cover in addition to 46 CFR 199.175", refs := [⟨UsLaw.Cfr.T46.«s199.175», "", none⟩], quote := "Cover;" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry ditty bag in addition to 46 CFR 199.175", refs := [⟨UsLaw.Cfr.T46.«s199.175», "", none⟩], quote := "Ditty bag; and" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "b/3", some 4⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry mast and sail in addition to 46 CFR 199.175", refs := [⟨UsLaw.Cfr.T46.«s199.175», "", none⟩], quote := "Mast and sail." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "c/1", some 6⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry 1 boathook", cond := ["operating on protected waters"], quote := "Boathook—(1);" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "c/2", some 7⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry 1 bucket", cond := ["operating on protected waters"], quote := "Bucket—(1);" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "c/3", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry 2 USCG-approved Type B:C fire extinguishers", cond := ["operating on protected waters", "motor propelled lifeboats only"], quote := "Fire extinguisher—(2) U.S. Coast Guard-approved" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "c/4", some 9⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry 1 hatchet", cond := ["operating on protected waters"], quote := "Hatchet—(1);" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "c/5", some 10⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry 1 lifeline", cond := ["operating on protected waters"], quote := "Lifeline—(1);" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "c/6", some 11⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry 1 oar unit", cond := ["operating on protected waters"], quote := "Oar unit—(1);" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "c/7", some 12⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry 1 painter", cond := ["operating on protected waters"], quote := "Painter—(1);" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "c/8", some 13⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry 1 plug", cond := ["operating on protected waters"], quote := "Plug—(1);" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "c/9", some 14⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry 1 oarlock unit", cond := ["operating on protected waters"], quote := "Oarlock unit—(1); and" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.527», "c/10", some 15⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry toolkit", cond := ["operating on protected waters", "motor propelled lifeboats only"], quote := "Toolkit (motor propelled lifeboats only)." }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s114_540 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s114.540»,
+noncomputable def c_s169_529 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.529»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s114.540», "a", some 0⟩, rules := [{ kind := .power, who := "Commandant", what := "approve equivalent substitute safety provision", refs := [⟨UsLaw.Cfr.T46.«s114.540», "a", some 0⟩], quote := "Commandant may approve any arrangement" },
-        { kind := .procedure, who := "applicant", what := "submit approval request to Marine Safety Center", refs := [⟨UsLaw.Cfr.T46.«s114.540», "a", some 0⟩], quote := "Requests for approval must be submitted" },
-        { kind := .power, who := "Marine Safety Center", what := "require engineering evaluations and equivalence tests", cond := ["necessary"], refs := [⟨UsLaw.Cfr.T46.«s114.540», "a", some 0⟩], quote := "Marine Safety Center may require engineering" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.540», "b", some 1⟩, rules := [{ kind := .power, who := "Commandant", what := "accept High Speed Craft Code compliance", refs := [⟨UsLaw.Cfr.T46.«s114.540», "b", some 1⟩], quote := "Commandant may accept compliance by" },
-        { kind := .procedure, who := "applicant", what := "submit equivalency determination request to MSC", refs := [⟨UsLaw.Cfr.T46.«s114.540», "b", some 1⟩], quote := "Requests for a determination of equivalency" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.540», "c", some 2⟩, rules := [{ kind := .power, who := "Commandant", what := "approve novel lifesaving appliance or arrangement", cond := ["performance characteristics equivalent"], refs := [⟨UsLaw.Cfr.T46.«s114.540», "c/1", some 3⟩, ⟨UsLaw.Cfr.T46.«s114.540», "c/2", some 4⟩], quote := "Commandant may approve a novel lifesaving" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.540», "c/1", some 3⟩, rules := [{ kind := .other, who := "Commandant", what := "novel lifesaving appliance tested under A.520(13)", refs := [⟨UsLaw.Cfr.T46.«s114.540», "c", some 2⟩], quote := "Is evaluated and tested under IMO" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.540», "c/2", some 4⟩, rules := [{ kind := .other, who := "Commandant", what := "novel lifesaving appliance underwent substantially equivalent tests", refs := [⟨UsLaw.Cfr.T46.«s114.540», "c", some 2⟩], quote := "Has successfully undergone an evaluation and" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.529», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure lifeboat equipment meets 46 CFR 199.175", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T46.«s199.175», "", none⟩, ⟨UsLaw.Cfr.T46.«s169.529», "b", some 1⟩], quote := "All lifeboat equipment must meet" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.529», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.529», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure cover is highly visible and protects occupants", exc := ["fully enclosed lifeboats"], quote := "The cover must be of" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.529», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide canvas ditty bag with specified tools", exc := ["motor-propelled lifeboats"], quote := "The ditty bag must consist" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.529», "b/3", some 4⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide standing lug sail unit per Table 1", exc := ["motor-propelled lifeboats"], refs := [⟨UsLaw.Cfr.T46.«s169.115», "", none⟩], quote := "A unit, consisting of a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s114_550 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s114.550»,
+noncomputable def c_s169_535 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.535»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s114.550», "", none⟩, rules := [{ kind := .power, who := "OCMI", what := "authorize departures from specific requirements", cond := ["unusual circumstances warrant and equivalent safety provided"], refs := [⟨UsLaw.Cfr.T46.«s114.550», "", none⟩], quote := "OCMI may give special consideration" },
-        { kind := .duty, who := "OCMI of operating zone", what := "approve special consideration granted to vessel", refs := [⟨UsLaw.Cfr.T46.«s114.550», "", none⟩], quote := "OCMI of each marine inspection zone" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.535», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "equip each lifefloat per Table 169.535", refs := [⟨UsLaw.Cfr.T46.«s169.537», "", none⟩], quote := "Each lifefloat must be equipped" }] }],
     worded := [none] }
 
-noncomputable def c_s114_560 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s114.560»,
+noncomputable def c_s169_537 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.537»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s114.560», "", none⟩, rules := [{ kind := .right, who := "person directly affected", what := "appeal Coast Guard decision under this subchapter", quote := "may appeal therefrom in accordance with" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.537», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide single hook ball point boathook meeting specifications", quote := "Each boathook must be of" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.537», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure lifeline and pendants meet manufacturer specs or subpart 160.010", quote := "The lifeline and pendants must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.537», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure paddles are at least 5 feet long", amt := ">= 5 ft", quote := "Paddles must be not less" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.537», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.537», "d/1", some 4⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure painter length meets specified minima", amt := ">= 30 m", quote := "Be at least 30m (100" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.537», "d/2", some 5⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure painter breaking strength meets specified load", amt := ">= 6.7 kN", quote := "Have a breaking strength of" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.537», "d/3", some 6⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure synthetic painter is dark or UV-deterioration resistant", quote := "Be of a dark color," }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.537», "d/4", some 7⟩, rules := [{ kind := .duty, who := "vessel operator", what := "stow painter to run freely when lifefloat floats away", quote := "Be stowed in such a" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.537», "e", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide approved water light attached by 3-fathom lanyard", amt := "3 fathoms", quote := "The water light must be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s169_539 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.539»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.539», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.539», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide PFDs approved under subparts 160.002, 160.005, 160.055, or 160.255", quote := "Approved under subpart 160.002, 160.005," }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.539», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide PFDs approved for sailing school vessel use under 160.064, 160.077, 160.264", quote := "Approved specifically for sailing school" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.539», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide PFDs approved under listed subparts", cond := ["vessel carries exposure suits or exposure PFDs"], refs := [⟨UsLaw.Cfr.T46.«s169.551», "", none⟩], quote := "Approved under subparts 160.047, 160.052," }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s169_541 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.541»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.541», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide approved PFD for each person and child carried", exc := ["children are never carried"], quote := "Each vessel must be provided" }] }],
     worded := [none] }
 
-noncomputable def c_s114_600 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s114.600»,
+noncomputable def c_s169_543 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.543»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "a", some 0⟩, rules := [{ kind := .effect, who := "material", what := "incorporated by reference into subchapter", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Certain material is incorporated by reference" },
-        { kind := .duty, who := "Coast Guard", what := "publish notice of change in Federal Register", cond := ["enforcing edition other than specified"], refs := [⟨UsLaw.Cfr.T46.«s114.600», "a", some 0⟩], quote := "Coast Guard must publish a notice" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "b/1", some 2⟩, rules := [{ kind := .effect, who := "ABYC A-1-93", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s121.240», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s121.240», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s121.240», "d", some 7⟩, ⟨UsLaw.Cfr.T46.«s121.240», "g", some 13⟩], quote := "A-1-93—Marine Liquefied Petroleum Gas (LPG) Systems" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "b/2", some 3⟩, rules := [{ kind := .effect, who := "ABYC A-3-93", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s121.200», "", none⟩], quote := "A-3-93—Galley Stoves, IBR approved for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "b/3", some 4⟩, rules := [{ kind := .effect, who := "ABYC A-7-70", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s121.200», "", none⟩], quote := "A-7-70—Boat Heating Systems, IBR approved" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "b/4", some 5⟩, rules := [{ kind := .effect, who := "ABYC A-22-93", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s121.240», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s121.240», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s121.240», "d", some 7⟩, ⟨UsLaw.Cfr.T46.«s121.240», "e", some 8⟩], quote := "A-22-93—Marine Compressed Natural Gas (CNG)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "b/5", some 6⟩, rules := [{ kind := .effect, who := "ABYC H-25-94", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s119.458», "b", some 1⟩], quote := "H-25-94—Portable Gasoline Fuel Systems for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "b/6", some 7⟩, rules := [{ kind := .effect, who := "ABYC P-1-93", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s116.405», "", none⟩, ⟨UsLaw.Cfr.T46.«s119.425», "c", some 15⟩, ⟨UsLaw.Cfr.T46.«s119.430», "k", some 12⟩], quote := "P-1-93—Installation of Exhaust Systems for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "c/1", some 9⟩, rules := [{ kind := .effect, who := "ABS Aluminum Vessels Rules", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s116.300», "b", some 3⟩], quote := "Rules for Building and Classing Aluminum" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "c/2", some 10⟩, rules := [{ kind := .effect, who := "ABS Steel Vessels Rules", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s119.410», "", none⟩, ⟨UsLaw.Cfr.T46.«s120.360», "a", some 0⟩], quote := "Rules for Building and Classing Steel Vessels," }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "c/3", some 11⟩, rules := [{ kind := .effect, who := "ABS Under 61 Meters Rules", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s116.300», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s116.300», "b", some 3⟩], quote := "Rules for Building and Classing Steel Vessels" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "c/4", some 12⟩, rules := [{ kind := .effect, who := "ABS Rivers Rules", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s116.300», "c", some 8⟩], quote := "Rules for Building and Classing Steel Vessels" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "c/5", some 13⟩, rules := [{ kind := .effect, who := "ABS High Speed Craft Guide", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s116.300», "b", some 3⟩], quote := "Guide for High Speed Craft, 1997," }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "d", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "d/1", some 15⟩, rules := [{ kind := .effect, who := "ANSI A 17.1-1984", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s120.540», "", none⟩], quote := "A 17.1-1984, including supplements A 17.1a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "d/2", some 16⟩, rules := [{ kind := .effect, who := "ANSI B 31.1-1986", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s119.715», "", none⟩], quote := "B 31.1-1986, Code for Pressure Piping," }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "d/3", some 17⟩, rules := [{ kind := .effect, who := "ANSI Z 26.1-1977", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s116.1030», "b", some 1⟩], quote := "Z 26.1-1977, including 1980 supplement," }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "e", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "e/1", some 19⟩, rules := [{ kind := .effect, who := "ASTM B 96-93", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s119.440», "a", some 0⟩], quote := "ASTM B 96-93, Standard Specification for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "e/2", some 20⟩, rules := [{ kind := .effect, who := "ASTM B 117-97", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s114.400», "b", some 1⟩], quote := "ASTM B 117-97, Standard Practice for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "e/3", some 21⟩, rules := [{ kind := .effect, who := "ASTM B 122/B 122M-95", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s119.440», "a", some 0⟩], quote := "ASTM B 122/B 122M-95, Standard Specification" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "e/4", some 22⟩, rules := [{ kind := .effect, who := "ASTM B 127-98", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s119.440», "a", some 0⟩], quote := "ASTM B 127-98, Standard Specification for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "e/5", some 23⟩, rules := [{ kind := .effect, who := "ASTM B 152-97a", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s119.440», "a", some 0⟩], quote := "ASTM B 152-97a, Standard Specification for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "e/6", some 24⟩, rules := [{ kind := .effect, who := "ASTM B 209-96", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s119.440», "a", some 0⟩], quote := "ASTM B 209-96, Standard Specification for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "e/7", some 25⟩, rules := [{ kind := .effect, who := "ASTM D 93-97", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s114.400», "b", some 1⟩], quote := "ASTM D 93-97, Standard Test Methods" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "e/8", some 26⟩, rules := [{ kind := .effect, who := "ASTM D 635-97", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s119.440», "a", some 0⟩], quote := "ASTM D 635-97, Standard Test Method" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "e/9", some 27⟩, rules := [{ kind := .effect, who := "ASTM D 2863-95", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s119.440», "a", some 0⟩], quote := "ASTM D 2863-95, Standard Test Method" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "e/10", some 28⟩, rules := [{ kind := .effect, who := "ASTM E 84-98", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s116.405», "f", some 5⟩, ⟨UsLaw.Cfr.T46.«s116.422», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s116.423», "a", some 0⟩], quote := "ASTM E 84-98, Standard Test Method" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "e/11", some 29⟩, rules := [{ kind := .effect, who := "ASTM E 648-97", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s114.400», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s116.423», "a", some 0⟩], quote := "ASTM E 648-97, Standard Test Method" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "e/12", some 30⟩, rules := [{ kind := .effect, who := "ASTM E 662-97", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s114.400», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s116.423», "a", some 0⟩], quote := "ASTM E 662-97, Standard Test Method" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "f", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "f/1", some 32⟩, rules := [{ kind := .effect, who := "IEEE Standard 45-1977", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s120.340», "o", some 36⟩], quote := "Standard 45-1977—Recommended Practice for Electrical" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "f/2", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "g", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "g/1", some 35⟩, rules := [{ kind := .effect, who := "SOLAS Consolidated Edition 2009", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s116.400», "c", some 4⟩], quote := "International Convention for the Safety of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "g/2", some 36⟩, rules := [{ kind := .effect, who := "IMO Resolution A.520(13)", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s114.540», "c", some 2⟩], quote := "Resolution A.520(13), Code of Practice for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "g/3", some 37⟩, rules := [{ kind := .effect, who := "IMO Resolution A.658(16)", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s122.604», "h", some 11⟩], quote := "Resolution A.658(16), Use and Fitting" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "g/4", some 38⟩, rules := [{ kind := .effect, who := "IMO Resolution A.688(17)", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s116.405», "j", some 9⟩], quote := "Resolution A.688(17), Fire Test Procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "g/5", some 39⟩, rules := [{ kind := .effect, who := "IMO Resolution A.760(18)", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s122.604», "f", some 9⟩], quote := "Resolution A.760(18), Symbols Related to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/1", some 41⟩, rules := [{ kind := .effect, who := "NFPA 10 (2010)", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s115.810», "b", some 8⟩], quote := "NFPA 10, Standard for Portable" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/2", some 42⟩, rules := [{ kind := .effect, who := "NFPA 13 (2010)", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s116.439», "d", some 3⟩, ⟨UsLaw.Cfr.T46.«s116.439», "e", some 4⟩, ⟨UsLaw.Cfr.T46.«s116.440», "c", some 5⟩], quote := "NFPA 13, Standard for the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/3", some 43⟩, rules := [{ kind := .effect, who := "NFPA 17-1994", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s118.425», "b", some 1⟩], quote := "NFPA 17-1994, Dry Chemical Extinguishing" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/4", some 44⟩, rules := [{ kind := .effect, who := "NFPA 17A-1994", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s118.425», "b", some 1⟩], quote := "NFPA 17A-1994, Wet Chemical Extinguishing" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/5", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/5/i", some 46⟩, rules := [{ kind := .effect, who := "NEC Section 250-95 (1996)", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s120.372», "c", some 2⟩], quote := "Section 250-95, IBR approved for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/5/ii", some 47⟩, rules := [{ kind := .effect, who := "NEC Section 310-13 (1996)", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s120.340», "d", some 12⟩], quote := "Section 310-13, IBR approved for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/5/iii", some 48⟩, rules := [{ kind := .effect, who := "NEC Section 310-15 (1996)", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s120.340», "o", some 36⟩], quote := "Section 310-15, IBR approved for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/5/iv", some 49⟩, rules := [{ kind := .effect, who := "NEC Article 430 (1996)", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s120.320», "e", some 8⟩], quote := "Article 430, IBR approved for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/5/v", some 50⟩, rules := [{ kind := .effect, who := "NEC Article 445 (1996)", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s120.320», "d", some 7⟩], quote := "Article 445, IBR approved for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/6", some 51⟩, rules := [{ kind := .effect, who := "NFPA 92B-1995", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s116.440», "d", some 6⟩], quote := "NFPA 92B-1995, Smoke Management Systems" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/7", some 52⟩, rules := [{ kind := .effect, who := "NFPA 261-1994", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s114.400», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s116.423», "", none⟩], quote := "NFPA 261-1994, Test For Determining" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/8", some 53⟩, rules := [{ kind := .effect, who := "NFPA 302-1994, Ch. 6", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s121.200», "", none⟩, ⟨UsLaw.Cfr.T46.«s121.240», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s121.240», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s121.240», "e", some 8⟩, ⟨UsLaw.Cfr.T46.«s121.240», "g", some 13⟩], quote := "NFPA 302-1994, Pleasure and Commercial" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/9", some 54⟩, rules := [{ kind := .effect, who := "NFPA 306-1993", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s115.710», "a", some 0⟩], quote := "NFPA 306-1993, Control of Gas" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/10", some 55⟩, rules := [{ kind := .effect, who := "NFPA 701-1996", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s116.423», "a", some 0⟩], quote := "NFPA 701-1996, Fire Tests for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/11", some 56⟩, rules := [{ kind := .effect, who := "NFPA 1963-1993", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s118.320», "b", some 1⟩], quote := "NFPA 1963-1993, Fire Hose Connections," }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/11/i", some 57⟩, rules := [{ kind := .effect, who := "UL standards 19, 174, 486A, 489, 595, 710, 723, 1056, 1058, 1102, 1104", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s118.320», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s119.320», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s120.380», "m", some 14⟩, ⟨UsLaw.Cfr.T46.«s120.410», "d", some 7⟩, ⟨UsLaw.Cfr.T46.«s118.425», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s114.400», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s116.422», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s116.423», "", none⟩, ⟨UsLaw.Cfr.T46.«s116.425», "", none⟩, ⟨UsLaw.Cfr.T46.«s118.410», "g", some 76⟩, ⟨UsLaw.Cfr.T46.«s119.440», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s120.420», "", none⟩], quote := "UL (formerly Underwriters Laboratories), 12 Laboratory" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/12", some 58⟩, rules := [{ kind := .effect, who := "UL 1110-1988", what := "approved for incorporation by reference", quote := "UL 1110-1988, Marine Combustible Gas" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/13", some 59⟩, rules := [{ kind := .effect, who := "UL 1453-1988", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s119.320», "a", some 0⟩], quote := "UL 1453-1988, Electric Booster and" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/14", some 60⟩, rules := [{ kind := .effect, who := "UL 1570-1995", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s120.410», "d", some 7⟩], quote := "UL 1570-1995, Fluorescent Lighting Fixtures," }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/15", some 61⟩, rules := [{ kind := .effect, who := "UL 1571-1995", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s120.410», "d", some 7⟩], quote := "UL 1571-1995, Incandescent Lighting Fixtures," }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/16", some 62⟩, rules := [{ kind := .effect, who := "UL 1572-1995", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s120.410», "d", some 7⟩], quote := "UL 1572-1995, High Intensity Discharge" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/17", some 63⟩, rules := [{ kind := .effect, who := "UL 1573-1995", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s120.410», "d", some 7⟩], quote := "UL 1573-1995, Stage and Studio" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.600», "h/18", some 64⟩, rules := [{ kind := .effect, who := "UL 1574-1995", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T46.«s120.410», "d", some 7⟩], quote := "UL 1574-1995, Track Lighting Systems," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64] }
-
-noncomputable def c_s114_800 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s114.800»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s114.800», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "manufacture and approve required equipment under subchapter Q", exc := ["otherwise specified by Commandant"], refs := [⟨UsLaw.Cfr.T46.«s114.800», "a", some 0⟩], quote := "must have been manufactured and approved" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.800», "b", some 1⟩, rules := [{ kind := .effect, who := "COMDTINST M16714.3", what := "lists approved equipment by type and manufacturer", refs := [⟨UsLaw.Cfr.T46.«s114.800», "b", some 1⟩], quote := "lists approved equipment by type and" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s114_900 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s114.900»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s114.900», "a", some 0⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "display current OMB control numbers under PRA", refs := [⟨UsLaw.Usc.T44.«s3501», "", none⟩, ⟨UsLaw.Usc.T44.«s3507», "f", some 47⟩], quote := "Coast Guard intends that this section" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s114.900», "b", some 1⟩, rules := [{ kind := .other, who := "Coast Guard", what := "display table of OMB control numbers", refs := [⟨UsLaw.Cfr.T46.«s114.900», "b", some 1⟩], quote := "Display. 46 CFR Section where" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s115_1 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.1», "", none⟩, rules := [{ kind := .effect, who := "regulations in this part", what := "preempt State or local regulations in same field", refs := [⟨UsLaw.Cfr.T46.«s115.1», "", none⟩], quote := "have preemptive effect over State or" }] }],
-    worded := [none] }
-
-noncomputable def c_s115_100 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.100», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "operate without valid Certificate of Inspection on board", refs := [⟨UsLaw.Cfr.T46.«s115.100», "a", some 0⟩], quote := "may not be operated without having" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.100», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "comply with Certificate of Inspection terms with passengers aboard", exc := ["as noted in § 115.114"], refs := [⟨UsLaw.Cfr.T46.«s115.114», "", none⟩], quote := "must, when any passengers are aboard" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.100», "c", some 2⟩, rules := [{ kind := .power, who := "Coast Guard", what := "issue temporary Certificate of Inspection", cond := ["necessary to prevent vessel delay"], refs := [⟨UsLaw.Cfr.T46.«s115.100», "c", some 2⟩], quote := "temporary Certificate of Inspection may be" },
-        { kind := .duty, who := "vessel", what := "carry temporary certificate same as regular certificate", refs := [⟨UsLaw.Cfr.T46.«s115.100», "c", some 2⟩], quote := "temporary certificate must be carried in" },
-        { kind := .effect, who := "temporary Certificate of Inspection", what := "considered same as regular Certificate of Inspection", refs := [⟨UsLaw.Cfr.T46.«s115.100», "c", some 2⟩], quote := "is considered the same as the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.100», "d", some 3⟩, rules := [{ kind := .permission, who := "vessel on foreign voyage", what := "complete voyage without valid certificate", cond := ["within 30 days of expiration"], exc := ["expired within 15 days of sailing"], refs := [⟨UsLaw.Cfr.T46.«s115.100», "d", some 3⟩], quote := "may lawfully complete the voyage without" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.543», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "distribute PFDs through upper vessel in protected convenient places", quote := "Personal flotation devices must be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.543», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "design PFD containers to float free if practicable", quote := "personal flotation device containers must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.543», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "stow children PFDs separately", when := "provided", quote := "Personal flotation devices for children," }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.543», "d", some 3⟩, rules := [{ kind := .prohibition, who := "vessel operator", what := "lock or allow locking of PFD lockers, boxes, and closets", quote := "must not be capable of" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s115_103 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.103»,
+noncomputable def c_s169_545 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.545»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.103», "", none⟩, rules := [{ kind := .effect, who := "Certificate of Inspection", what := "describe vessel, routes, manning, craft, passengers, and conditions", refs := [⟨UsLaw.Cfr.T46.«s114.540», "", none⟩, ⟨UsLaw.Cfr.T46.«s114.550», "", none⟩], quote := "Certificate of Inspection issued to a" }] }],
-    worded := [none] }
-
-noncomputable def c_s115_105 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.105», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "apply for certificate on Form CG 3752 to OCMI", refs := [⟨UsLaw.Cfr.T46.«s115.105», "a", some 0⟩], quote := "making application on Form CG 3752" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.105», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit initial inspection application before construction or conversion starts", refs := [⟨UsLaw.Cfr.T46.«s115.105», "b", some 1⟩], quote := "must be submitted prior to the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.105», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "construction, arrangement, and equipment acceptable to cognizant OCMI", refs := [⟨UsLaw.Cfr.T46.«s115.105», "c", some 2⟩], quote := "must be acceptable to the cognizant" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.105», "d", some 3⟩, rules := [{ kind := .effect, who := "Certificate of Inspection", what := "renewed by issuance of new Certificate of Inspection", refs := [⟨UsLaw.Cfr.T46.«s115.105», "d", some 3⟩], quote := "renewed by the issuance of a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.105», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel", what := "condition and equipment acceptable to OCMI for renewal", refs := [⟨UsLaw.Cfr.T46.«s115.105», "e", some 4⟩], quote := "must be acceptable to the cognizant" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.545», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "mark each PFD with the vessel's name", quote := "Each personal flotation device must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.545», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "mark concealed PFD containers with contents and count", cond := ["not readily visible to persons onboard"], amt := ">= 1 in", quote := "containers in which they are" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.545», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "securely attach approved light to front shoulder of each PFD", cond := ["certificated for exposed or partially protected"], quote := "Each personal flotation device carried" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.545», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "attach at least 200 sq cm retroreflective material each side", amt := ">= 200 sq. cm.", quote := "must have at least 200" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.545», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel operator", what := "use Type I retroreflective material approved under subpart 164.018", quote := "Retroreflective material required by this" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s115_107 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.107»,
+noncomputable def c_s169_549 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.549»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.107», "a", some 0⟩, rules := [{ kind := .effect, who := "Certificate of Inspection", what := "valid for 1 year", cond := ["carrying over 12 passengers internationally"], refs := [⟨UsLaw.Cfr.T46.«s115.107», "a", some 0⟩], quote := "valid for 1 year for vessels" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.107», "b", some 1⟩, rules := [{ kind := .effect, who := "Certificate of Inspection", what := "valid for 5 years", refs := [⟨UsLaw.Cfr.T46.«s115.107», "b", some 1⟩], quote := "valid for 5 years for all" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.107», "c", some 2⟩, rules := [{ kind := .power, who := "cognizant OCMI", what := "suspend, withdraw, or revoke Certificate of Inspection", cond := ["noncompliance with subchapter requirements"], refs := [⟨UsLaw.Cfr.T46.«s115.107», "c", some 2⟩], quote := "may be suspended and withdrawn or" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T46.«s169.549», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry minimum number of lifebuoys and waterlights per table", quote := "minimum number of life buoys" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.549», "a/2", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "attach at least 15-fathom line to one lifebuoy per side", amt := ">= 15 fathoms", quote := "One lifebuoy on each side" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.549», "b", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "place lifebuoys where readily accessible and readily cast loose", quote := "All lifebuoys must be placed" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.549», "c/1", some 5⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide international orange ring lifebuoys approved under specified subparts", quote := "All ring lifebuoys must be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.549», "c/2", some 6⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide water light approved under subpart 161.010", quote := "Each water light must be" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6] }
 
-noncomputable def c_s115_110 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.110»,
+noncomputable def c_s169_551 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.551»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.110», "a", some 0⟩, rules := [{ kind := .duty, who := "cognizant OCMI", what := "determine area of operation and record on certificate", refs := [⟨UsLaw.Cfr.T46.«s115.110», "a", some 0⟩], quote := "are determined by the cognizant OCMI" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.110», "b", some 1⟩, rules := [{ kind := .permission, who := "vessel", what := "operate on route of lesser severity", exc := ["expressly prohibited on Certificate of Inspection"], refs := [⟨UsLaw.Cfr.T46.«s115.110», "b", some 1⟩], quote := "Operation of a vessel on a" },
-        { kind := .power, who := "cognizant OCMI", what := "prohibit operation on route of lesser severity", cond := ["local conditions necessitate restriction"], refs := [⟨UsLaw.Cfr.T46.«s115.110», "b", some 1⟩], quote := "cognizant OCMI may prohibit a vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.110», "c", some 2⟩, rules := [{ kind := .prohibition, who := "non-self-propelled vessels", what := "operate on ocean, coastwise, or Great Lakes route", exc := ["Commandant approves route"], refs := [⟨UsLaw.Cfr.T46.«s115.110», "c", some 2⟩], quote := "Non-self-propelled vessels are prohibited from" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.110», "d", some 3⟩, rules := [{ kind := .power, who := "OCMI", what := "consider route compliance, capabilities, night suitability, environmental suitability", refs := [⟨UsLaw.Cfr.T46.«s115.110», "d/1", some 4⟩, ⟨UsLaw.Cfr.T46.«s115.110», "d/2", some 5⟩, ⟨UsLaw.Cfr.T46.«s115.110», "d/3", some 6⟩, ⟨UsLaw.Cfr.T46.«s115.110», "d/4", some 7⟩], quote := "OCMI may consider:" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.110», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.110», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.110», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.110», "d/4", some 7⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.551», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.551», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "vessel", what := "section 169.551 does not apply", cond := ["operating between 32° N and 32° S in Atlantic"], refs := [⟨UsLaw.Cfr.T46.«s169.551», "", none⟩], quote := "Operating on routes between 32°" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.551», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "vessel", what := "section 169.551 does not apply", cond := ["operating between 35° N and 35° S in other waters"], refs := [⟨UsLaw.Cfr.T46.«s169.551», "", none⟩], quote := "Operating on routes between 35°" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.551», "b", some 3⟩, rules := [{ kind := .duty, who := "vessel", what := "carry approved exposure suit or Type V PFD per person", quote := "Each vessel to which this" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s169_553 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.553»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.553», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure pyrotechnic distress signals are approved", quote := "All pyrotechnic distress signals must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.553», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "replace pyrotechnic signals no later than first inspection after expiration", when := "after the date of expiration", quote := "Replacement must be made no" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.553», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.553», "c/1", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry 6 hand red flares and 6 hand orange smoke signals", quote := "6 hand red flare distress" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.553», "c/2", some 4⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry 12 rocket propelled parachute red flare distress signals", quote := "12 hand held rocket propelled" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.553», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.553», "e", some 6⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry pyrotechnic signals near helm or OCMI-approved location", quote := "All pyrotechnic distress signals must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.553», "f", some 7⟩, rules := [{ kind := .duty, who := "vessel operator", what := "stow pyrotechnic distress signals in portable watertight container", quote := "must be stowed in a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s115_112 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.112»,
+noncomputable def c_s169_555 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.555»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.112», "", none⟩, rules := [{ kind := .duty, who := "cognizant OCMI", what := "determine total number of persons permitted on vessel", refs := [⟨UsLaw.Cfr.T46.«s115.113», "", none⟩], quote := "determines the total number of persons" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T46.«s169.555», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.555», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure required EPIRB is operational", quote := "The required EPIRB must be—" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.555», "a/2", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "stow EPIRB where readily accessible for testing and use", quote := "Stowed where it is readily" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.555», "a/3", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "stow EPIRB to float free if vessel sinks", quote := "Stowed in a manner so" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.555», "b", some 4⟩, rules := [{ kind := .duty, who := "vessel operator", what := "carry additional Class B EPIRB per 25 persons onboard", amt := "1 per 25 persons", quote := "Each vessel must have an" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s115_113 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.113»,
+noncomputable def c_s169_556 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.556»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "carry not more passengers than permitted by section", exc := ["authorized by OCMI under paragraph (d)"], refs := [⟨UsLaw.Cfr.T46.«s115.113», "d", some 18⟩], quote := "maximum number of passengers permitted must" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b", some 1⟩, rules := [{ kind := .permission, who := "OCMI", what := "use greatest number permitted by length, deck, seating", refs := [⟨UsLaw.Cfr.T46.«s115.113», "b/1", some 2⟩, ⟨UsLaw.Cfr.T46.«s115.113», "b/2", some 6⟩, ⟨UsLaw.Cfr.T46.«s115.113», "b/3", some 16⟩, ⟨UsLaw.Cfr.T46.«s115.113», "c", some 17⟩], quote := "may be the greatest number permitted" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b/1", some 2⟩, rules := [{ kind := .effect, who := "rail space criterion", what := "permits one passenger per 760 millimeters rail", amt := "1 passenger per 760 mm", refs := [⟨UsLaw.Cfr.T46.«s115.113», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T46.«s115.113», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T46.«s115.113», "b/1/iii", some 5⟩], quote := "One passenger may be permitted for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b/1/i", some 3⟩, rules := [{ kind := .prohibition, who := "OCMI", what := "use rail space in congested unsafe areas", refs := [⟨UsLaw.Cfr.T46.«s115.113», "b/1", some 2⟩], quote := "Rail space in congested areas unsafe" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b/1/ii", some 4⟩, rules := [{ kind := .prohibition, who := "OCMI", what := "use rail space on stairways", refs := [⟨UsLaw.Cfr.T46.«s115.113», "b/1", some 2⟩], quote := "Rail space on stairways; and" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b/1/iii", some 5⟩, rules := [{ kind := .prohibition, who := "OCMI", what := "use rail space blocking operator line of vision", refs := [⟨UsLaw.Cfr.T46.«s115.113», "b/1", some 2⟩], quote := "Rail space where persons standing in" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b/2", some 6⟩, rules := [{ kind := .effect, who := "deck area criterion", what := "permits one passenger per 0.9 square meters", amt := "1 passenger per 0.9 sq m", refs := [⟨UsLaw.Cfr.T46.«s115.113», "b/2/i", some 7⟩, ⟨UsLaw.Cfr.T46.«s115.113», "b/2/ix", some 15⟩], quote := "One passenger may be permitted for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b/2/i", some 7⟩, rules := [{ kind := .duty, who := "OCMI", what := "exclude fixed seating areas from deck area computation", refs := [⟨UsLaw.Cfr.T46.«s115.113», "b/2", some 6⟩], quote := "Areas for which the number of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b/2/ii", some 8⟩, rules := [{ kind := .duty, who := "OCMI", what := "exclude specified obstructions from deck area computation", refs := [⟨UsLaw.Cfr.T46.«s115.113», "b/2", some 6⟩], quote := "Obstructions, including stairway and elevator enclosures" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b/2/iii", some 9⟩, rules := [{ kind := .duty, who := "OCMI", what := "exclude toilets and washrooms from deck area computation", refs := [⟨UsLaw.Cfr.T46.«s115.113», "b/2", some 6⟩], quote := "Toilets and washrooms;" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b/2/iv", some 10⟩, rules := [{ kind := .duty, who := "OCMI", what := "exclude gear and equipment handling spaces from deck area", refs := [⟨UsLaw.Cfr.T46.«s115.113», "b/2", some 6⟩], quote := "Spaces occupied by and necessary for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b/2/v", some 11⟩, rules := [{ kind := .duty, who := "OCMI", what := "exclude unsuitable spaces below deck from deck area computation", refs := [⟨UsLaw.Cfr.T46.«s115.113», "b/2", some 6⟩], quote := "Spaces below deck that are unsuitable" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b/2/vi", some 12⟩, rules := [{ kind := .duty, who := "OCMI", what := "exclude narrow interior and open passageways from deck area", refs := [⟨UsLaw.Cfr.T46.«s115.113», "b/2", some 6⟩], quote := "Interior passageways less than 840 millimeters" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b/2/vii", some 13⟩, rules := [{ kind := .duty, who := "OCMI", what := "exclude pulpits, platforms, and non-solid deck areas", refs := [⟨UsLaw.Cfr.T46.«s115.113», "b/2", some 6⟩], quote := "Bow pulpits, swimming platforms and areas" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b/2/viii", some 14⟩, rules := [{ kind := .duty, who := "OCMI", what := "exclude deck areas in way of paddle wheels", refs := [⟨UsLaw.Cfr.T46.«s115.113», "b/2", some 6⟩], quote := "Deck areas in way of paddle" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b/2/ix", some 15⟩, rules := [{ kind := .duty, who := "OCMI", what := "exclude aisle area under § 116.820(d) from deck area", refs := [⟨UsLaw.Cfr.T46.«s116.820», "d", some 3⟩], quote := "Aisle area provided in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "b/3", some 16⟩, rules := [{ kind := .effect, who := "fixed seating criterion", what := "permits one passenger per 455 millimeters width", amt := "1 passenger per 455 mm", refs := [⟨UsLaw.Cfr.T46.«s116.820», "", none⟩], quote := "One passenger may be permitted for" },
-        { kind := .effect, who := "sleeping berth", what := "counted as only one seat", amt := "1 seat", refs := [⟨UsLaw.Cfr.T46.«s115.113», "b/3", some 16⟩], quote := "Each sleeping berth in overnight accommodation" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "c", some 17⟩, rules := [{ kind := .permission, who := "OCMI", what := "use different passenger capacity criteria per deck", refs := [⟨UsLaw.Cfr.T46.«s115.113», "c", some 17⟩], quote := "Different passenger capacity criteria may be" },
-        { kind := .prohibition, who := "OCMI", what := "combine rail criterion with deck area or seating criteria", refs := [⟨UsLaw.Cfr.T46.«s115.113», "c", some 17⟩], quote := "length of rail criterion may not" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.113», "d", some 18⟩, rules := [{ kind := .power, who := "cognizant OCMI", what := "increase passenger allowances for short protected runs", refs := [⟨UsLaw.Cfr.T46.«s115.113», "d", some 18⟩], quote := "OCMI may give special consideration to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+      { loc := ⟨UsLaw.Cfr.T46.«s169.556», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure buoyant work vests are approved under subpart 160.053", quote := "Buoyant work vests carried under" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.556», "b", some 1⟩, rules := [{ kind := .permission, who := "persons aboard", what := "wear buoyant work vests when working near or over water", exc := ["during drills and emergencies"], quote := "may be carried aboard vessels" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.556», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "stow work vests separately from personal flotation devices", quote := "The approved buoyant work vests" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.556», "d", some 3⟩, rules := [{ kind := .duty, who := "marine inspector", what := "examine work vests and oversee destruction of unserviceable units", quote := "Each work vest is subject" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s115_114 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.114»,
+noncomputable def c_s169_559 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.559»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.114», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.114», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "small passenger vessel", what := "need not meet Subparts C, D, and E of part 117", cond := ["endorsed COI authorizes", "in compliance with uninspected or recreational vessel lifesaving"], refs := [⟨UsLaw.Cfr.T46.«s115.114», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.114», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "small passenger vessel", what := "need not meet Subpart C of part 116 and subchapter S", cond := ["endorsed COI authorizes", "compliant with uninspected or recreational rules or proven seaworthy"], refs := [⟨UsLaw.Cfr.T46.«s115.114», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.114», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "small passenger vessel", what := "need not meet Sections 121.404, 121.408, and 121.410", cond := ["endorsed COI authorizes", "compliant with navigational equipment requirements"], refs := [⟨UsLaw.Cfr.T46.«s115.114», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s121.404», "", none⟩, ⟨UsLaw.Cfr.T46.«s121.410», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.114», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.114», "b/1", some 5⟩, rules := [{ kind := .prohibition, who := "vessel", what := "not alter arrangement nor remove required equipment", cond := ["operating under alternative regulations of paragraph (a)"], exc := ["consent of the cognizant OCMI"], refs := [⟨UsLaw.Cfr.T46.«s115.114», "a", some 0⟩], quote := "Not alter the arrangement of the vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.114», "b/2", some 6⟩, rules := [{ kind := .duty, who := "vessel", what := "comply with minimum manning specified on Certificate of Inspection", cond := ["operating under alternative regulations of paragraph (a)"], refs := [⟨UsLaw.Cfr.T46.«s115.114», "a", some 0⟩], quote := "Comply with minimum manning specified on the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.114», "b/3", some 7⟩, rules := [{ kind := .duty, who := "vessel", what := "make announcement required by § 122.506(a) before getting underway", cond := ["operating under paragraph (a)", "carrying from one to six passengers"], exc := ["operated as a recreational vessel"], refs := [⟨UsLaw.Cfr.T46.«s115.114», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s122.506», "a", some 0⟩], quote := "make the announcement required by § 122.506(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.114», "b/4", some 8⟩, rules := [{ kind := .prohibition, who := "vessel of more than 15 gross tons", what := "not carry freight for hire", cond := ["operating under alternative regulations of paragraph (a)"], refs := [⟨UsLaw.Cfr.T46.«s115.114», "a", some 0⟩], quote := "not carry freight for hire." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.114», "c", some 9⟩, rules := [{ kind := .duty, who := "cognizant OCMI", what := "indicate route, maximum passengers, and manning on endorsement", refs := [⟨UsLaw.Cfr.T46.«s115.114», "a", some 0⟩], quote := "endorsement issued under paragraph (a) of this" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T46.«s169.559», "a", some 0⟩, rules := [{ kind := .duty, who := "sailing school vessel", what := "equip vessel with fire pumps per Table 169.559(a)", quote := "Each sailing school vessel must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.559», "b", some 1⟩, rules := [{ kind := .duty, who := "sailing school vessel", what := "provide fire pump capacity according to vessel length", quote := "Fire pump capacity must be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.559», "c", some 2⟩, rules := [{ kind := .duty, who := "sailing school vessel", what := "fit each fire pump with pressure gage on discharge side", quote := "Each fire pump must be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.559», "d", some 3⟩, rules := [{ kind := .duty, who := "sailing school vessel", what := "provide hand operated portable fire pump with suitable hoses", amt := ">= 1.1 m3/hr", quote := "Each vessel must have a" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s115_120 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.120»,
+noncomputable def c_s169_561 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.561»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.120», "a", some 0⟩, rules := [{ kind := .power, who := "any OCMI", what := "issue amended Certificate of Inspection at any time", quote := "An amended Certificate of Inspection may be issued" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.120», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or managing operator", what := "request amended Certificate of Inspection from cognizant OCMI", when := "change in character, route, equipment, ownership, operation", quote := "request for an amended Certificate of Inspection must" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.120», "c", some 2⟩, rules := [{ kind := .power, who := "OCMI", what := "require inspection prior to issuing amended Certificate of Inspection", quote := "OCMI may require an inspection prior to" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.561», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "provide fire main, hydrants, hoses, nozzles", cond := ["required to have power fire pump"], quote := "Each vessel required to be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.561», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "locate sufficient hydrants to reach any part with hose", quote := "Fire hydrants must be of" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.561», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure piping, valves, and fittings meet good marine practice", quote := "All piping, valves, and fittings" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s115_202 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.202»,
+noncomputable def c_s169_563 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.563»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.202», "a", some 0⟩, rules := [{ kind := .power, who := "cognizant OCMI", what := "permit vessel to proceed to another port for repair", cond := ["vessel noncompliant", "trip can be completed safely"], quote := "OCMI may permit the vessel to proceed" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.202», "b", some 1⟩, rules := [{ kind := .power, who := "cognizant OCMI", what := "issue Form CG-948 to owner, operator, or master", cond := ["written application submitted", "COI turned over to OCMI"], quote := "Form CG-948, “Permit to Proceed to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.202», "c", some 2⟩, rules := [{ kind := .prohibition, who := "vessel", what := "not carry passengers when operating under permit to proceed", exc := ["cognizant OCMI determines it is safe"], quote := "vessel may not carry passengers when operating" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T46.«s169.563», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide one firehose length per fire hydrant required", quote := "One length of firehose must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.563», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide firehose or garden hose meeting specifications", cond := ["vessels less than 90 feet"], amt := "<= 1.5 in; >= 5/8 in", quote := "Vessels less than 90 feet" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.563», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide lined commercial firehose with combination nozzle", cond := ["vessels of 90 feet or more"], refs := [⟨UsLaw.Cfr.T46.«s169.115», "", none⟩], quote := "Vessels of 90 feet or" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.563», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure each length of firehose is 50 feet long", amt := "50 ft", quote := "Each length of firehose must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.563», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel operator", what := "keep firehose connected to hydrants at all times", exc := ["open decks during heavy weather"], quote := "Firehose must be connected to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s115_204 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.204»,
+noncomputable def c_s169_564 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.564»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.204», "a", some 0⟩, rules := [{ kind := .power, who := "cognizant OCMI", what := "permit temporary excursion operation with more persons or extended route", cond := ["operation can be undertaken safely"], quote := "OCMI may permit a vessel to engage" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.204», "b", some 1⟩, rules := [{ kind := .power, who := "cognizant OCMI", what := "issue Form CG-949 indicating excursion conditions upon written application", refs := [⟨UsLaw.Cfr.T46.«s115.113», "", none⟩], quote := "cognizant OCMI may issue a Form CG-949" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.204», "c", some 2⟩, rules := [{ kind := .effect, who := "excursion vessel", what := "permitted passenger count governed by § 115.113", refs := [⟨UsLaw.Cfr.T46.«s115.113», "", none⟩], quote := "number of passengers normally permitted on an excursion" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.204», "d", some 3⟩, rules := [{ kind := .procedure, who := "OCMI", what := "not normally waive applicable minimum safety standards for excursion permit", quote := "OCMI will not normally waive applicable minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.204», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel operating under excursion permit", what := "carry permit with COI and fully comply with supplemented terms", quote := "must be carried with the Certificate of Inspection." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.204», "f", some 5⟩, rules := [{ kind := .power, who := "OCMI", what := "require inspection prior to issuing permit to carry excursion party", quote := "OCMI may require an inspection prior to" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.564», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.564», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "install fixed extinguishing system for machinery or fuel spaces", exc := ["space is open to atmosphere"], quote := "Any vessel machinery or fuel" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.564», "a/2", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "install fixed extinguishing system for paint or oil rooms", quote := "Any paint or oil room," }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.564», "a/3", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "install fixed extinguishing system for galley stove area", cond := ["> 90 feet", "exposed or partially protected"], amt := "> 90 ft", quote := "Any galley stove area on" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.564», "b", some 4⟩, rules := [{ kind := .duty, who := "vessel operator", what := "install approved fixed extinguishing system to satisfaction of OCMI", quote := "Each fixed extinguishing system must" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s169_565 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.565»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "a", some 0⟩, rules := [{ kind := .effect, who := "carbon dioxide system", what := "required pounds equals compartment gross volume divided by Table factor", quote := "The number of pounds of" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "b", some 1⟩, rules := [{ kind := .effect, who := "carbon dioxide system", what := "total CO2 supply must suffice for space requiring greatest amount", quote := "A separate supply of carbon" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "c/1", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "locate system controls outside protected spaces accessible at all times", quote := "Each control and valve for" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "c/2", some 4⟩, rules := [{ kind := .duty, who := "vessel operator", what := "keep branch line shutoff valves closed except to operate", quote := "Each branch line must be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "c/3", some 5⟩, rules := [{ kind := .duty, who := "vessel operator", what := "arrange system for operation by one select valve and release control", quote := "The arrangements must be such" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "c/4", some 6⟩, rules := [{ kind := .duty, who := "vessel operator", what := "locate instructions in conspicuous place near releasing control", quote := "Complete but simple instructions for" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "c/5", some 7⟩, rules := [{ kind := .duty, who := "vessel operator", what := "label each branch line control valve with space served", quote := "Each control valve to branch" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "d/1", some 9⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure pipe and fittings follow approved design manual", quote := "The pipe and fittings for" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "d/2", some 10⟩, rules := [{ kind := .duty, who := "vessel operator", what := "galvanize ferrous pipe, valve, and fitting", quote := "Each pipe, valve, and fitting of ferrous" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "d/3", some 11⟩, rules := [{ kind := .duty, who := "vessel operator", what := "extend dead-end lines at least 2 inches past last orifice", amt := ">= 2 in", quote := "Each dead-end line must extend" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "d/4", some 12⟩, rules := [{ kind := .duty, who := "vessel operator", what := "securely support and protect pipes, valves, and fittings", quote := "Each pipe, valve, and fitting must be securely" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "d/5", some 13⟩, rules := [{ kind := .duty, who := "vessel operator", what := "fit drains and dirt traps outside accommodation spaces", quote := "Drains and dirt traps must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "e/1", some 15⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure discharge outlet area complies with approved design manual", quote := "The area of discharge outlets" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "e/2", some 16⟩, rules := [{ kind := .duty, who := "vessel operator", what := "complete discharge of required carbon dioxide within two minutes", when := "within two minutes", quote := "The discharge of the required" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "f/1", some 18⟩, rules := [{ kind := .duty, who := "vessel operator", what := "securely fasten cylinders located outside protected space", quote := "Each cylinder must be securely" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "f/2", some 19⟩, rules := [{ kind := .duty, who := "vessel operator", what := "mount cylinders upright or within specified inclination angles", amt := "<= 30 deg; <= 80 deg", quote := "Each cylinder must be mounted" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "f/3", some 20⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure cylinders are approved and marked under DOT regulations", quote := "Each cylinder used for storing" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "f/4", some 21⟩, rules := [{ kind := .duty, who := "vessel operator", what := "mount cylinders accessible for removal and weighing in place", quote := "Each cylinder must be mounted" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "f/5", some 22⟩, rules := [{ kind := .duty, who := "vessel operator", what := "maintain at least 2 inches clearance below cylinders subject to moisture", amt := ">= 2 in", quote := "space of at least 2" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "f/6", some 23⟩, rules := [{ kind := .duty, who := "vessel operator", what := "properly ventilate cylinder storage area keeping temperature at or under 130 °F", amt := "<= 130 °F", quote := "Each cylinder storage area must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "g", some 24⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide means to prevent admission of air into protected space", quote := "Provision must be made by" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.565», "h", some 25⟩, rules := [{ kind := .duty, who := "vessel operator", what := "fit systems with delayed discharge and 20-second alarm bell", amt := ">= 20 s", quote := "Systems must be fitted with" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s169_567 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.567»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.567», "a", some 0⟩, rules := [{ kind := .power, who := "Officer in Charge, Marine Inspection", what := "determine minimum portable fire extinguishers per Table 1 to § 169.567(a)", quote := "minimum number of portable fire" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.567», "b", some 1⟩, rules := [{ kind := .permission, who := "vessel operator", what := "use extinguishers with larger ratings or multiple letter designations", quote := "Extinguishers with larger numerical ratings" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.567», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure all installed portable fire extinguishers are approved", quote := "All portable fire extinguishers installed" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.567», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel operator", what := "stow portable fire extinguishers convenient to protected space", quote := "Portable fire extinguishers must be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.567», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel operator", what := "locate portable fire extinguishers to satisfaction of OCMI", quote := "Portable fire extinguishers must be installed" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.567», "f", some 5⟩, rules := [{ kind := .prohibition, who := "vessel operator", what := "locate freeze-sensitive fire extinguishers where freezing temperatures expected", quote := "must not be located where" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s115_302 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.302»,
+noncomputable def c_s169_568 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.568»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.302», "", none⟩, rules := [{ kind := .duty, who := "vessel", what := "post COI and SOLAS Certificates under transparent material conspicuously", exc := ["posting impracticable"], quote := "Certificate of Inspection and any SOLAS Certificates must" },
-        { kind := .duty, who := "vessel", what := "keep certificates on board in weathertight container readily available", cond := ["posting is impracticable"], quote := "certificates must be kept on board in a" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T46.«s169.568», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.568», "a", some 0⟩, rules := [{ kind := .exemption, who := "vessel", what := "existing smaller fire extinguishers need not be replaced", cond := ["contracted before August 22, 2016", "maintained in good condition"], refs := [⟨UsLaw.Cfr.T46.«s169.568», "", none⟩], quote := "need not be replaced and" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.568», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure all new equipment and installations meet new vessel requirements", quote := "All new equipment and installations" }] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s115_306 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.306»,
+noncomputable def c_s169_569 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.569»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.306», "", none⟩, rules := [{ kind := .duty, who := "vessel", what := "post stability letter under transparent material at operating station", cond := ["provided with stability letter under § 170.120"], exc := ["posting is impracticable"], refs := [⟨UsLaw.Cfr.T46.«s170.120», "", none⟩], quote := "stability letter must be posted under glass" },
-        { kind := .duty, who := "vessel", what := "keep stability letter on board in weathertight container", cond := ["provided with stability letter", "posting impracticable"], refs := [⟨UsLaw.Cfr.T46.«s170.120», "", none⟩], quote := "stability letter must be kept on board in" }] }],
-    worded := [none] }
-
-noncomputable def c_s115_310 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.310», "a", some 0⟩, rules := [{ kind := .duty, who := "cognizant OCMI", what := "provide Certification Expiration Date Stickers upon COI issuance or renewal", quote := "provided by the cognizant OCMI in the number" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.310», "b", some 1⟩, rules := [{ kind := .prohibition, who := "vessel issued COI", what := "not operate without valid Certification Expiration Date Sticker properly affixed", refs := [⟨UsLaw.Cfr.T46.«s115.310», "b/1", some 2⟩, ⟨UsLaw.Cfr.T46.«s115.310», "b/2", some 3⟩, ⟨UsLaw.Cfr.T46.«s115.310», "b/3", some 4⟩], quote := "must not be operated without a valid Certification" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.310», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.310», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.310», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.310», "c", some 5⟩, rules := [{ kind := .power, who := "Coast Guard marine inspector", what := "require placement of more than one sticker", refs := [⟨UsLaw.Cfr.T46.«s115.310», "b/2", some 3⟩], quote := "Coast Guard marine inspector may require the placement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s115_400 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.400»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.400», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "undergo inspection before issuance of Certificate of Inspection", refs := [⟨UsLaw.Cfr.T46.«s115.105», "", none⟩], quote := "inspection is required before the issuance of a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.400», "b", some 1⟩, rules := [{ kind := .duty, who := "cognizant OCMI", what := "assign marine inspector to inspect vessel upon written application", quote := "cognizant OCMI assigns a marine inspector to inspect" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.400», "c", some 2⟩, rules := [{ kind := .duty, who := "owner, managing operator, or representative", what := "be present during the inspection", quote := "representative thereof shall be present during the inspection." }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.569», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "carry minimum number of fire axes per Table 169.569(a)", quote := "Each vessel must carry at" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.569», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "stow fire axes readily available in emergency", quote := "Fire axes must be stowed" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.569», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel operator", what := "place enclosed fire axes in marked firehose enclosures", exc := ["located in open or behind glass"], quote := "must be placed in marked" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s115_402 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.402»,
+noncomputable def c_s169_570 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.570»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.402», "a", some 0⟩, rules := [{ kind := .duty, who := "owner", what := "submit plans, manuals, and calculations to MSC for approval", when := "before construction or conversion for small passenger vessel service", quote := "owner of the vessel shall submit plans, manuals," }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.402», "b", some 1⟩, rules := [{ kind := .procedure, who := "marine inspector", what := "conduct initial inspection to determine compliance with regulations and plans", quote := "initial inspection is conducted to determine that the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.402», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or managing operator", what := "ensure vessel complies with applicable laws and regulations", refs := [⟨UsLaw.Cfr.T46.«s115.402», "c/1", some 3⟩, ⟨UsLaw.Cfr.T46.«s115.402», "c/2", some 4⟩, ⟨UsLaw.Cfr.T46.«s115.402», "c/3", some 5⟩, ⟨UsLaw.Cfr.T46.«s115.402», "c/4", some 6⟩], quote := "owner or managing operator of a vessel shall" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.402», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.402», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.402», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.402», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.402», "d", some 7⟩, rules := [{ kind := .duty, who := "owner or managing operator", what := "conduct tests and make vessel available for applicable inspections", refs := [⟨UsLaw.Cfr.T46.«s115.402», "d/1", some 8⟩, ⟨UsLaw.Cfr.T46.«s115.402», "d/2", some 9⟩, ⟨UsLaw.Cfr.T46.«s115.402», "d/3", some 10⟩, ⟨UsLaw.Cfr.T46.«s115.402», "d/4", some 11⟩, ⟨UsLaw.Cfr.T46.«s115.402», "d/5", some 12⟩, ⟨UsLaw.Cfr.T46.«s115.402», "d/6", some 13⟩, ⟨UsLaw.Cfr.T46.«s115.402», "d/7", some 14⟩], quote := "owner or managing operator shall conduct all tests" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.402», "d/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.402», "d/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.402», "d/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.402», "d/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.402», "d/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.402», "d/6", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.402», "d/7", some 14⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T46.«s169.570», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide lockout valve on certain CO2 extinguishing systems", cond := ["space > 6000 cu ft", "installed or altered after July 9, 2013"], when := "after July 9, 2013", amt := "> 6000 cu ft", quote := "lockout valve must be provided" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.570», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel operator", what := "install manual lockout valve in manifold providing complete isolation", quote := "lockout valve must be a" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.570», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "design lockout valve to clearly indicate open or closed position", quote := "lockout valve design or locking" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.570», "d", some 3⟩, rules := [{ kind := .definition, who := "lockout valve", what := "valve with attachment for lock or built-in locking mechanism", quote := "considered a lockout valve if" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.570», "e", some 4⟩, rules := [{ kind := .duty, who := "master or person-in-charge", what := "ensure lockout valve is locked open except during maintenance", quote := "master or person-in-charge must ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.570», "f", some 5⟩, rules := [{ kind := .duty, who := "vessel operator", what := "obtain Commandant approval for lockout valves added to existing systems", quote := "Lockout valves added to existing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s115_404 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.404»,
+noncomputable def c_s169_571 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.571»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.404», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "conduct all tests and make vessel available for inspections", quote := "owner or operator must conduct all tests as" },
-        { kind := .power, who := "OCMI", what := "require the vessel to get underway", quote := "OCMI may require the vessel to get underway." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.404», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit written renewal application at least 30 days before expiration", amt := "at least 30 days", refs := [⟨UsLaw.Cfr.T46.«s115.105», "", none⟩], quote := "submit your written application for renewal of a" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s115_500 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.500»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.500», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel carrying over 12 international passengers", what := "undergo inspection for certification each year", refs := [⟨UsLaw.Cfr.T46.«s115.404», "", none⟩], quote := "undergo an inspection for certification each year as" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.500», "b", some 1⟩, rules := [{ kind := .duty, who := "other vessel", what := "undergo inspection for certification and annual inspection", refs := [⟨UsLaw.Cfr.T46.«s115.404», "", none⟩, ⟨UsLaw.Cfr.T46.«s115.500», "b/1", some 2⟩], quote := "must undergo an inspection for certification as specified" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.500», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "undergo annual inspection within 3 months of anniversary date", amt := "within 3 months", quote := "undergo an annual inspection within the 3 months" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.500», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "contact cognizant OCMI to schedule annual inspection", quote := "You must contact the cognizant OCMI to schedule" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.500», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "marine inspector", what := "endorse current Certificate of Inspection if annual inspection passed", refs := [⟨UsLaw.Cfr.T46.«s115.404», "", none⟩], quote := "marine inspector will endorse your current Certificate of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.500», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "make repairs or improvements within time period specified by OCMI", cond := ["annual inspection reveals maintenance deficiencies"], quote := "make any or all repairs or improvements within" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.500», "b/1/iv", some 6⟩, rules := [{ kind := .effect, who := "marine inspector", what := "authority to conduct necessary seaworthiness tests or inspections not limited", quote := "Nothing in this subpart limits the marine inspector" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.500», "b/2", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s115_502 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.502»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.502», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "complete annual inspections and obtain COI endorsement", refs := [⟨UsLaw.Cfr.T46.«s115.500», "", none⟩], quote := "complete your annual inspections within the periods specified" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.571», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide approved wintergreen odorizing unit on carbon dioxide system", cond := ["installed or altered after July 9, 2013"], when := "after July 9, 2013", quote := "Each carbon dioxide extinguishing system" }] }],
     worded := [none] }
 
-noncomputable def c_s115_600 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.600»,
+noncomputable def c_s169_601 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.601»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.600», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or managing operator", what := "make vessel available for required drydock and internal examinations", quote := "owner or managing operator shall make a vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.600», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel on international voyages", what := "undergo drydock examination once every 12 months", exc := ["approved to undergo UWILD per § 115.615"], amt := "once every 12 months", refs := [⟨UsLaw.Cfr.T46.«s115.615», "", none⟩], quote := "undergo a drydock examination once every 12" },
-        { kind := .permission, who := "vessel on international voyages", what := "complete voyage prior to examination", cond := ["due during voyage", "examined upon completion in US"], amt := "not later than 30 days", quote := "lawfully complete the voyage prior to the examination" },
-        { kind := .duty, who := "vessel on international voyages", what := "undergo required examination before sailing", cond := ["due within 15 days of sailing from US"], amt := "within 15 days", quote := "undergo the required examination before sailing." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.600», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.600», "c/1", some 3⟩, rules := [{ kind := .duty, who := "vessel exposed to saltwater over 3 months in 12 months", what := "undergo drydock and internal structural examination at least biennially", exc := ["approved for UWILD per § 115.615"], amt := "at least once every 2 years", refs := [⟨UsLaw.Cfr.T46.«s115.615», "", none⟩], quote := "at least once every two years; and" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.600», "c/2", some 4⟩, rules := [{ kind := .duty, who := "vessel exposed to saltwater not over 3 months in 12 months", what := "undergo drydock and internal structural examination at least quinquennially", exc := ["approved for UWILD per § 115.615"], amt := "at least once every 5 years", refs := [⟨UsLaw.Cfr.T46.«s115.615», "", none⟩], quote := "at least once every five years." }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.600», "d", some 5⟩, rules := [{ kind := .power, who := "cognizant OCMI", what := "conduct internal examination and require drydocking or take out of service", cond := ["hull damage or deterioration discovered or suspected"], quote := "cognizant OCMI may conduct an internal structural" },
-        { kind := .power, who := "cognizant OCMI", what := "decrease drydock examination intervals to monitor structural condition", quote := "OCMI may also decrease the drydock examination" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.600», "e", some 6⟩, rules := [{ kind := .duty, who := "eligible vessel opting for diver AHE", what := "undergo two alternate hull and two internal structural exams per five-year period", amt := "two exams per 5 years", refs := [⟨UsLaw.Cfr.T46.«s115.625», "", none⟩], quote := "undergo two alternate hull exams and two internal" },
-        { kind := .duty, who := "eligible vessel opting for ROV AHE", what := "undergo one alternate hull and one internal structural exam per five-year period", amt := "one exam per 5 years", refs := [⟨UsLaw.Cfr.T46.«s115.625», "", none⟩], quote := "undergo one alternate hull and one internal structural" },
-        { kind := .permission, who := "eligible vessel", what := "undergo drydock exam to satisfy required alternate hull exam", quote := "vessel may undergo a drydock exam to satisfy" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.601», "a", some 0⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "state regulations for machinery on sailing school vessels", quote := "regulations in this subpart contain" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.601», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel builder", what := "ensure machinery is suitable in type and design", quote := "Machinery must be suitable in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.601», "c", some 2⟩, rules := [{ kind := .prohibition, who := "vessel operator", what := "use liquefied inflammable gases as fuel", exc := ["for cooking purposes"], quote := "use of liquefied inflammable gases" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s169_605 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.605»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.605», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel builder", what := "mount generators and spark devices as high above bilges as practicable", quote := "Generators, starting motors, and other" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.605», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel builder", what := "provide cooling temperature and oil pressure gages in plain view", quote := "Gages to indicate engine cooling" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.605», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel builder", what := "protect all engine electrical components per 33 CFR 183.410", refs := [⟨UsLaw.Cfr.T33.«s183.410», "", none⟩], quote := "All electrical components of the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s169_607 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.607»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.607», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "meet requirements of 46 CFR 56.50-96", exc := ["provided in this section"], refs := [⟨UsLaw.Cfr.T46.«s56.50-96», "", none⟩], quote := "keel cooler installations must meet" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.607», "b", some 1⟩, rules := [{ kind := .permission, who := "vessel owner", what := "locate approved metallic flexible connections below deepest load waterline", cond := ["system closed loop below waterline", "vent located above waterline"], quote := "Approved metallic flexible connections may" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.607», "c", some 2⟩, rules := [{ kind := .permission, who := "vessel owner", what := "use fillet welds attaching channels and half round pipe to bottom", quote := "Fillet welds may be used" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.607», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.607», "d/1", some 4⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide clamps of corrosion resistant material", scope := "short nonmetallic flexible hose at machinery connections", quote := "clamps are of a corrosion" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.607», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "vessel owner", what := "use clamps depending on spring tension for holding power", scope := "short nonmetallic flexible hose at machinery connections", quote := "clamps do not depend on" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.607», "d/3", some 6⟩, rules := [{ kind := .duty, who := "vessel owner", what := "use two clamps per end or one with expanded/beaded pipe ends", scope := "short nonmetallic flexible hose at machinery connections", quote := "Two clamps are used on" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s115_610 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.610»,
+noncomputable def c_s169_608 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.608»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.610», "a", some 0⟩, rules := [{ kind := .duty, who := "person conducting drydock exam", what := "conduct exam while vessel hauled out, drydocked, or on slipway", refs := [⟨UsLaw.Cfr.T46.«s115.600», "", none⟩], quote := "conducted while the vessel is hauled out of" },
-        { kind := .duty, who := "owner or operator", what := "make underwater body and through-hull fittings available for examination", refs := [⟨UsLaw.Cfr.T46.«s115.600», "", none⟩], quote := "underwater body and all through hull fittings, including" },
-        { kind := .duty, who := "owner or operator", what := "open sea chests, sea valves, and sea strainers for examination", quote := "Sea chests, sea valves, and sea strainers" },
-        { kind := .duty, who := "person conducting drydock exam", what := "verify accuracy of draft or loading marks", exc := ["already verified at construction or previous drydock"], refs := [⟨UsLaw.Cfr.T46.«s122.602», "", none⟩], quote := "accuracy of draft or loading marks, if required" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.610», "b", some 1⟩, rules := [{ kind := .procedure, who := "person conducting internal exam", what := "conduct afloat or out of water examining main strength members", refs := [⟨UsLaw.Cfr.T46.«s115.600», "", none⟩], quote := "internal structural examination conducted in compliance with § 115.600" },
-        { kind := .exemption, who := "fuel oil tanks", what := "need not be cleaned out and internally examined", cond := ["marine inspector determines satisfactory by external examination"], quote := "Fuel oil tanks need not be cleaned out" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.608», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "make hull penetrations through cofferdam or sea chest", quote := "Hull penetrations for non-integral keel" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.608», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner", what := "protect non-integral keel coolers against debris and grounding damage", quote := "Non-integral keel coolers must be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.608», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel owner", what := "equip each non-integral keel cooler hull penetration with shutoff valve", quote := "Each non-integral keel cooler hull" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s169_609 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.609»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.609», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "build engine exhaust and cooling systems per ABYC Standard P-1", quote := "Engine exhaust installations and associated" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.609», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "meet material specifications of 46 CFR part 56", cond := ["pressure exceeds 15 psig", "runs pass through living/working spaces"], quote := "meet the material specifications of" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.609», "b", some 1⟩, rules := [{ kind := .permission, who := "vessel owner", what := "use horizontal dry exhaust pipes", cond := ["do not pass living/berthing spaces", "terminate above deepest waterline", "prevent cold water entry", "corrosion resistant at penetration"], quote := "Horizontal dry exhaust pipes are" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.609», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide warning device indicating water flow failure", when := "exhaust cooling separate from engine cooling", quote := "a suitable warning device must" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s169_611 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.611»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.611», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "apply to all vessels having gasoline engines", quote := "This section applies to all" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.611», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner", what := "equip non-downdraft carburetors with drip collectors covered with flame screens", quote := "Each carburetor other than a" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.611», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel owner", what := "equip gasoline engines with acceptable backfire flame control meeting subpart 58.10", quote := "All gasoline engines must be" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s169_613 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.613»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.613», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "meet requirements of 46 CFR 56.50-70", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T46.«s56.50-70», "", none⟩, ⟨UsLaw.Cfr.T46.«s169.613», "b", some 1⟩], quote := "each gasoline fuel system must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.613», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner", what := "meet requirements of 46 CFR 182.15-25 through 182.15-40", cond := ["vessel 65 feet and under"], quote := "Each vessel of 65 feet" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s115_615 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.615»,
+noncomputable def c_s169_615 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.615»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "a", some 0⟩, rules := [{ kind := .power, who := "OCMI", what := "approve underwater survey instead of drydock examination at alternating intervals", cond := ["vessel meets conditions under (a)(1) through (a)(4)"], refs := [⟨UsLaw.Cfr.T46.«s115.615», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s115.615», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s115.615», "a/3", some 3⟩, ⟨UsLaw.Cfr.T46.«s115.615», "a/4", some 4⟩], quote := "OCMI), may approve an underwater survey instead" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "b", some 5⟩, rules := [{ kind := .duty, who := "applicant for vessel under 15", what := "submit underwater survey application to OCMI at least 90 days prior", amt := "at least 90 days", refs := [⟨UsLaw.Cfr.T46.«s115.615», "b/1", some 6⟩, ⟨UsLaw.Cfr.T46.«s115.615», "b/2", some 7⟩, ⟨UsLaw.Cfr.T46.«s115.615», "b/3", some 8⟩, ⟨UsLaw.Cfr.T46.«s115.615», "b/4", some 9⟩, ⟨UsLaw.Cfr.T46.«s115.615», "b/5", some 10⟩, ⟨UsLaw.Cfr.T46.«s115.615», "b/6", some 11⟩, ⟨UsLaw.Cfr.T46.«s115.615», "b/7", some 12⟩], quote := "submit an application for an underwater survey to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "b/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "b/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "b/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "b/7", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "c", some 13⟩, rules := [{ kind := .power, who := "cognizant District Commander", what := "approve underwater survey instead of drydock examination at alternating intervals", cond := ["vessel 15 years old or older and qualified"], refs := [⟨UsLaw.Cfr.T46.«s115.615», "c/1", some 14⟩, ⟨UsLaw.Cfr.T46.«s115.615», "c/2", some 15⟩, ⟨UsLaw.Cfr.T46.«s115.615», "c/3", some 16⟩], quote := "District Commander, may approve an underwater survey" },
-        { kind := .duty, who := "applicant for vessel 15 or older", what := "submit application for underwater survey to OCMI at least 90 days prior", amt := "at least 90 days", refs := [⟨UsLaw.Cfr.T46.«s115.615», "c/1", some 14⟩, ⟨UsLaw.Cfr.T46.«s115.615», "c/2", some 15⟩, ⟨UsLaw.Cfr.T46.«s115.615», "c/3", some 16⟩], quote := "submit an application for an underwater survey to" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "c/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "c/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "c/3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s115.615», "d", some 17⟩, rules := [{ kind := .duty, who := "OCMI", what := "submit recommendation, gauging results, and exam results to District Commander", refs := [⟨UsLaw.Cfr.T46.«s115.615», "c/3", some 16⟩], quote := "OCMI submits a recommendation for future underwater" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+      { loc := ⟨UsLaw.Cfr.T46.«s169.615», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "meet requirements of 46 CFR 56.50-75", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T46.«s56.50-75», "", none⟩, ⟨UsLaw.Cfr.T46.«s169.615», "b", some 1⟩], quote := "each diesel fuel system must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.615», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner", what := "meet requirements of 46 CFR 182.20-22 through 182.20-40", cond := ["vessel 65 feet and under"], quote := "Each vessel of 65 feet" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s115_620 : Coverage :=
-  { sec := UsLaw.Cfr.T46.«s115.620»,
+noncomputable def c_s169_618 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.618»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s115.620», "", none⟩, rules := [{ kind := .effect, who := "AHE Program", what := "allows hull examination while vessel remains afloat", quote := "provides you with an alternative to a drydock" },
-        { kind := .permission, who := "owner or operator", what := "omit preliminary exam step", cond := ["vessel already participating or ROV used"], quote := "preliminary exam step may be omitted." },
-        { kind := .power, who := "OCMI", what := "accept examination as credit hull exam", cond := ["vessel is in satisfactory condition"], quote := "accept the examination as a credit hull exam" },
-        { kind := .power, who := "OCMI", what := "waive underwater survey in accordance with § 115.655(d)", cond := ["interval between surveys does not exceed 5 years"], refs := [⟨UsLaw.Cfr.T46.«s115.655», "d", some 3⟩], quote := "OCMI may waive an underwater survey in" },
-        { kind := .permission, who := "owner or operator", what := "apply for further participation under AHE Program", when := "at end of credit period", quote := "you may apply for further participation under" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.618», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide effective steering system", quote := "Each vessel must have an" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.618», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner", what := "design steering system to withstand anticipated sailing loads and astern speed", quote := "The steering system must be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.618», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel owner", what := "ensure main steering gear moves rudder hard-over to hard-over at >=2 1/3°/sec", quote := "The main steering gear must" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s169_619 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.619»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.619», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.619», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide continued or restored steering capability upon single component failure", exc := ["OCMI judges it impracticable"], quote := "Provide continued or restored steering" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.619», "a/2", some 2⟩, rules := [{ kind := .duty, who := "vessel owner", what := "keep steering system independent of other systems", exc := ["OCMI judges it impracticable"], quote := "Be independent of other systems" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.619», "a/3", some 3⟩, rules := [{ kind := .duty, who := "vessel owner", what := "ensure steering system operable in localized fire or flooding", exc := ["OCMI judges it impracticable"], quote := "Be operable in the event" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.619», "b", some 4⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide main and independent auxiliary steering gear", exc := ["small vessel uses tiller/mechanical linkage", "auxiliary gear impossible"], refs := [⟨UsLaw.Cfr.T46.«s169.619», "b/1", some 5⟩, ⟨UsLaw.Cfr.T46.«s169.619», "b/2", some 6⟩], quote := "A main and independent auxiliary" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.619», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.619», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.619», "c", some 7⟩, rules := [{ kind := .duty, who := "vessel owner", what := "ensure strength and reliability of non-duplicate components suit OCMI", quote := "The strength and reliability of" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.619», "c/1", some 8⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide means to readily transfer from failed equipment to backup", when := "redundant equipment provided per (a) and (b)", refs := [⟨UsLaw.Cfr.T46.«s169.619», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s169.619», "b", some 4⟩], quote := "A means to readily transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.619», "c/2", some 9⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide readily available transfer tools or equipment", when := "redundant equipment provided per (a) and (b)", refs := [⟨UsLaw.Cfr.T46.«s169.619», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s169.619», "b", some 4⟩], quote := "Readily available tools or equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.619», "c/3", some 10⟩, rules := [{ kind := .duty, who := "vessel owner", what := "post instructions for transfer procedures at main steering location", when := "redundant equipment provided per (a) and (b)", refs := [⟨UsLaw.Cfr.T46.«s169.619», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s169.619», "b", some 4⟩], quote := "Instructions for transfer procedures, posted" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.619», "c/4", some 11⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide means to steady rudder while making transfer", when := "redundant equipment provided per (a) and (b)", refs := [⟨UsLaw.Cfr.T46.«s169.619», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s169.619», "b", some 4⟩], quote := "A means to steady the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s169_621 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.621»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.621», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide reliable voice communications between main and alternate steering locations", quote := "A reliable means of voice" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s112_25_3, c_s112_25_5, c_s112_30_1, c_s112_30_10, c_s112_30_3, c_s112_30_5, c_s112_35_1, c_s112_35_3, c_s112_35_5, c_s112_35_7, c_s112_37_1, c_s112_39_1, c_s112_39_3, c_s112_40_1, c_s112_43_1, c_s112_43_11, c_s112_43_15, c_s112_43_5, c_s112_43_7, c_s112_43_9, c_s112_45_1, c_s112_50_1, c_s112_50_3, c_s112_50_5, c_s112_50_7, c_s112_55_1, c_s112_55_10, c_s112_55_15, c_s112_55_5, c_s113_05_5, c_s113_05_7, c_s113_10_1, c_s113_10_3, c_s113_10_5, c_s113_10_7, c_s113_10_9, c_s113_20_1, c_s113_20_3, c_s113_25_1, c_s113_25_10, c_s113_25_11, c_s113_25_12, c_s113_25_14, c_s113_25_15, c_s113_25_16, c_s113_25_20, c_s113_25_25, c_s113_25_3, c_s113_25_30, c_s113_25_5, c_s113_25_6, c_s113_25_7, c_s113_25_8, c_s113_25_9, c_s113_27_1, c_s113_30_1, c_s113_30_20, c_s113_30_25, c_s113_30_3, c_s113_30_5, c_s113_35_1, c_s113_35_13, c_s113_35_15, c_s113_35_17, c_s113_35_3, c_s113_35_5, c_s113_35_7, c_s113_35_9, c_s113_37_1, c_s113_37_10, c_s113_37_5, c_s113_40_1, c_s113_40_10, c_s113_40_5, c_s113_43_1, c_s113_43_3, c_s113_43_5, c_s113_45_5, c_s113_50_1, c_s113_50_10, c_s113_50_15, c_s113_50_20, c_s113_50_5, c_s113_65_5, c_s114_100, c_s114_110, c_s114_112, c_s114_120, c_s114_122, c_s114_400, c_s114_540, c_s114_550, c_s114_560, c_s114_600, c_s114_800, c_s114_900, c_s115_1, c_s115_100, c_s115_103, c_s115_105, c_s115_107, c_s115_110, c_s115_112, c_s115_113, c_s115_114, c_s115_120, c_s115_202, c_s115_204, c_s115_302, c_s115_306, c_s115_310, c_s115_400, c_s115_402, c_s115_404, c_s115_500, c_s115_502, c_s115_600, c_s115_610, c_s115_615, c_s115_620]
+noncomputable def c_s169_622 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.622»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.622», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "have rudder angle indicator at main steering location meeting § 113.40-10", exc := ["tiller or mechanical linkage controls rudder"], refs := [⟨UsLaw.Cfr.T46.«s113.40-10», "", none⟩], quote := "Each vessel must have a" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_623 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.623»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.623», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "ensure power-driven steering operable from dead ship and resumes after outage", quote := "Power-driven steering systems must have" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.623», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.623», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide control of necessary ancillary devices from main steering location", quote := "Control of any necessary ancillary" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.623», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide pilot light indicating power unit operation at main steering location", quote := "A pilot light to indicate" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.623», "b/3", some 4⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide alarms for power loss and electric motor overload", scope := "main steering control location", quote := "Visual and audible alarms to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.623», "c", some 5⟩, rules := [{ kind := .duty, who := "vessel owner", what := "meet overcurrent protection for steering circuits under § 111.93-11", quote := "Overcurrent protection for steering system" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s169_625 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.625»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.625», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "fit machinery spaces with dripproof ventilators providing sufficient air", quote := "Spaces containing machinery must be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.625», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner", what := "fit below-deck air-cooled engines with weather deck intake ducts per plans approved by OCMI", quote := "Air-cooled propulsion and auxiliary engines" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.625», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel owner", what := "fit machinery spaces with at least two ducts meeting minimum area", amt := ">= 1 sq in per ft beam", quote := "Spaces containing machinery must be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.625», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel owner", what := "construct ventilation ducts of rigid permanent noncombustible reasonably gastight material", quote := "All ducts must be of" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.625», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide supply ducts with open cowls/scoops and prohibit dampers", quote := "All supply ducts for ventilation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s169_627 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.627»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.627», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide diesel fuel tank compartments with gooseneck vent >=2.5 inches diameter", exc := ["adequately ventilated"], amt := ">= 2 1/2 inches diameter", quote := "Unless they are adequately ventilated" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_629 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.629»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.629», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide ventilation meeting ABYC Standard H-2.5 for gasoline spaces", quote := "Spaces containing gasoline machinery or" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_631 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.631»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.631», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "separate machinery/fuel spaces from accommodation spaces by watertight/vaportight bulkheads", quote := "Machinery and fuel tank spaces" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.631», "b", some 1⟩, rules := [{ kind := .permission, who := "vessel owner", what := "segregate by watertight or vapor tight engine box", scope := "vessels less than 90 feet", quote := "segregation may be by means" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s169_640 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.640»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.640», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "meet Subchapter F material and pressure design requirements for vital piping", refs := [⟨UsLaw.Cfr.T46.«s169.642», "", none⟩], quote := "Vital piping systems, as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.640», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner", what := "meet nonmetallic piping requirements of 46 CFR 56.60-25", exc := ["provided in this paragraph"], refs := [⟨UsLaw.Cfr.T46.«s56.60-25», "", none⟩], quote := "nonmetallic piping system materials must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.640», "b/1", some 2⟩, rules := [{ kind := .permission, who := "vessel owner", what := "use rigid nonmetallic piping in bilge, ballast, and machinery systems", cond := ["vessel <120 feet", "bilge and fire systems separate"], quote := "Rigid nonmetallic materials are acceptable" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.640», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "vessel owner", what := "use nonmetallic piping in fuel systems", exc := ["flexible hose permitted"], quote := "Nonmetallic piping is prohibited in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.640», "b/3", some 4⟩, rules := [{ kind := .permission, who := "vessel owner", what := "use rigid nonmetallic materials in non-vital systems", quote := "Rigid nonmetallic materials may be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s169_642 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.642»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.642», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.642», "a", some 0⟩, rules := [{ kind := .definition, who := "vital systems", what := "marine engineering system identified by OCMI as crucial to survival/protection", quote := "A marine engineering system identified" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.642», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.642», "b/1", some 2⟩, rules := [{ kind := .definition, who := "vital systems", what := "bilge system on vessels greater than 120 feet in length", scope := "vessels greater than 120 feet", quote := "Bilge system" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.642», "b/2", some 3⟩, rules := [{ kind := .definition, who := "vital systems", what := "ballast system on vessels greater than 120 feet in length", scope := "vessels greater than 120 feet", quote := "Ballast system" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.642», "b/3", some 4⟩, rules := [{ kind := .definition, who := "vital systems", what := "fire protection system on vessels greater than 120 feet in length", scope := "vessels greater than 120 feet", quote := "Fire protection system" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.642», "b/4", some 5⟩, rules := [{ kind := .definition, who := "vital systems", what := "fuel oil system on vessels greater than 120 feet in length", scope := "vessels greater than 120 feet", quote := "Fuel oil system" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.642», "b/5", some 6⟩, rules := [{ kind := .definition, who := "vital systems", what := "steering and steering control system on vessels >120 feet", scope := "vessels greater than 120 feet", quote := "Steering and steering control system" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s169_650 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.650»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.650», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide satisfactory drainage arrangement for any compartment", quote := "All vessels must be provided" },
+        { kind := .prohibition, who := "vessel owner", what := "install sluice valves in watertight bulkheads", exc := ["specified in § 169.652(a)"], refs := [⟨UsLaw.Cfr.T46.«s169.652», "a", some 0⟩], quote := "Sluice valves are not permitted" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_652 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.652»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.652», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide individual bilge lines and suction for each compartment", cond := ["vessel 26 feet in length and over"], exc := ["collision bulkhead serviced by sluice/portable pump"], quote := "All vessels of 26 feet" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.652», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide bilge pipe of required size or meet § 56.50-50", refs := [⟨UsLaw.Cfr.T46.«s56.50-50», "", none⟩], quote := "The bilge pipe on vessels" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.652», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel owner", what := "fit each bilge suction with strainer with area >=3x pipe area", quote := "Each bilge suction must be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.652», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel owner", what := "lead individual bilge lines to central control point with required valves", quote := "Each individual bilge suction line" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.652», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel owner", what := "fit collision bulkhead bilge pipe with forward screw-down valve operable above deck", quote := "Each bilge pipe piercing the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s169_654 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.654»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.654», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "have portable hand bilge pump with maximum capacity of 5 gpm", cond := ["vessel length less than 65 feet"], amt := "5 gpm", quote := "Vessels of less than 65" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.654», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner", what := "have fixed hand or power bilge pump with capacity >=10 gpm", cond := ["vessel 26 feet to less than 40 feet"], amt := ">= 10 gpm", quote := "vessels of 26 feet but" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.654», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel owner", what := "have fixed power bilge pump with minimum capacity of 25 gpm", cond := ["vessel 40 feet to less than 65 feet"], amt := ">= 25 gpm", quote := "vessels of 40 feet but" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.654», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel owner", what := "have two fixed power bilge pumps with combined capacity >=50 gpm", cond := ["vessel 65 to <120 feet, <100 GT"], amt := ">= 50 gpm", quote := "Vessels of 65 feet in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.654», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel owner", what := "have two fixed power pumps meeting capacity of § 56.50-55(c)", cond := ["vessel >=120 feet or >=100 gross tons"], refs := [⟨UsLaw.Cfr.T46.«s56.50-55», "c", some 6⟩], quote := "Vessels of 120 feet or" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.654», "f", some 5⟩, rules := [{ kind := .duty, who := "vessel owner", what := "ensure each power driven bilge is self priming", quote := "Each power driven bilge must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.654», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel owner", what := "permanently connect required fixed bilge pumps to bilge main", quote := "Each fixed bilge pump required" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.654», "h", some 7⟩, rules := [{ kind := .permission, who := "vessel owner", what := "connect bilge pumps to firemain", cond := ["bilge and firemain operate simultaneously"], quote := "Bilge pumps may also be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s169_662 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.662»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.662», "", none⟩, rules := [{ kind := .prohibition, who := "vessel owner", what := "install electrical equipment in flammable liquid storage lockers", exc := ["explosion-proof or intrinsically safe"], refs := [⟨UsLaw.Cfr.T46.«s111.105-9», "", none⟩, ⟨UsLaw.Cfr.T46.«s111.105-11», "", none⟩], quote := "Electrical equipment must not be" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_664 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.664»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.664», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to electrical installations <50V on vessels <100 GT", quote := "The requirements in this subpart" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_665 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.665»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.665», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide major power equipment with nameplate indicating manufacturer, ratings, polarity", quote := "Each generator, motor and other" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_666 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.666»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.666», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide two generators meeting independence requirements", cond := ["vessel >65 feet, only electric fire/bilge pumps"], refs := [⟨UsLaw.Cfr.T46.«s111.10-4», "c", some 2⟩], quote := "Each vessel of more than" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.666», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner", what := "place each generator and motor in accessible, ventilated, dry location", quote := "Each generator and motor must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.666», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel owner", what := "mount generator and motor as high as practicable above bilges", quote := "Each generator and motor must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.666», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel owner", what := "protect each generator from overcurrent by circuit breaker, fuse, or relay", quote := "Each generator must be protected" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s169_667 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.667»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.667», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "place switchboard in dry, accessible, ventilated location on high dielectric material", quote := "Each switchboard must be in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.667», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.667», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel owner", what := "totally enclose switchboard", quote := "Totally enclosed; and" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.667», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vessel owner", what := "ensure switchboard is dead front type", quote := "Of the dead front type" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.667», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.667», "c/1", some 5⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide circuit breaker at power source ungrounded conductor attachment", exc := ["switch and fuse provided"], quote := "A Circuit breaker; or" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.667», "c/2", some 6⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide switch and fuse at power source ungrounded conductor attachment", exc := ["circuit breaker provided"], quote := "A switch and fuse." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.667», "d", some 7⟩, rules := [{ kind := .duty, who := "vessel owner", what := "ensure switch not on switchboard is enclosed type", quote := "Each switch other than one" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s169_668 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.668»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.668», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "locate battery where charging gas is easily dissipated", quote := "Each battery must be in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.668», "b", some 1⟩, rules := [{ kind := .prohibition, who := "vessel owner", what := "locate battery in compartment with gasoline tank or engine", exc := ["provided in paragraph (c)"], refs := [⟨UsLaw.Cfr.T46.«s169.668», "c", some 2⟩], quote := "a battery must not be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.668», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel owner", what := "screen battery with cage or structure", cond := ["locating outside gasoline compartment impracticable"], quote := "the battery must be effectively" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.668», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel owner", what := "locate battery high above bilges, secured against shifting, and accessible", quote := "Each battery must be located" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.668», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel owner", what := "connect battery terminals with permanent connectors and no spring clips", quote := "All connections must be made" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.668», "f", some 5⟩, rules := [{ kind := .duty, who := "vessel owner", what := "locate each battery in electrolyte-resistant tray", quote := "Each battery must be located" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.668», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel owner", what := "equip battery charger with isolating transformer and visible ammeter", quote := "Each battery charger intended for" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.668», "h", some 7⟩, rules := [{ kind := .duty, who := "vessel owner", what := "mount charging voltage dropping resistor in ventilated noncombustible enclosure", quote := "A voltage dropping resistor, provided" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.668», "i", some 8⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide battery main supply conductor with emergency switch opening ungrounded conductors", quote := "The main supply conductor from" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.668», "j", some 9⟩, rules := [{ kind := .duty, who := "vessel owner", what := "fuse storage battery lead at battery", exc := ["battery in same compartment and adjacent to distribution panel"], quote := "the storage battery lead must" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s169_669 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.669»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.669», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide separate switchboard circuit for each radiotelephone installation", quote := "A separate circuit from the" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_670 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.670»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.670», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide manually reset circuit breaker with inverse time delay, short-circuit protection, repeated opening", quote := "Each circuit breaker must be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.670», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.670», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.670», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s169_671 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.671»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.671», "", none⟩, rules := [{ kind := .duty, who := "vessel owner", what := "ensure weather-exposed lights, receptacles, and switches are watertight and corrosion-resistant", quote := "Each light, receptacle and switch" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_672 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.672»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.672», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "use copper conductors of >=14 AWG meeting NEC, 50V, or subpart 111.60", quote := "Wiring for power and lighting" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.672», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.672», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.672», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.672», "b", some 4⟩, rules := [{ kind := .duty, who := "vessel owner", what := "use stranded conductors for power and lighting on new vessels", quote := "Wiring for power and lighting" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.672», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.672», "c/1", some 6⟩, rules := [{ kind := .duty, who := "vessel owner", what := "size conductors adequately for loads carried", quote := "They are adequate for the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.672», "c/2", some 7⟩, rules := [{ kind := .duty, who := "vessel owner", what := "limit voltage drop at load terminals to at most 10 percent", amt := "<= 10 percent", quote := "voltage drop at the load" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s169_673 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.673»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.673», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "run wiring as high as practicable above bilges", quote := "Wiring must be run as" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.673», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner", what := "protect wiring subject to mechanical damage", quote := "Wiring, where subject to mechanical" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.673», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel owner", what := "make secure wiring joints/splices in junction box or enclosure", quote := "A wiring joint or splice" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.673», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel owner", what := "insulate splices with insulated connector, or solder and tape equivalent to conductor", quote := "Unless a splice is made" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.673», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel owner", what := "form and solder stranded conductor ends under terminal screws unless fitted with pressure connectors", quote := "Where ends of stranded conductors" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.673», "f", some 5⟩, rules := [{ kind := .duty, who := "vessel owner", what := "protect conductors from overcurrent per current-carrying capacities", quote := "Conductors must be protected from" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.673», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel owner", what := "protect motor conductors with separate overcurrent device set <=125% full-load current", amt := "<= 125 percent", quote := "Conductors supplying motors and motor" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.673», "h", some 7⟩, rules := [{ kind := .duty, who := "vessel owner", what := "permanently ground equipment frames to metal hull without using cable armor", scope := "metallic vessels", quote := "On metallic vessels the enclosures" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.673», "i", some 8⟩, rules := [{ kind := .duty, who := "vessel owner", what := "bond major electrical equipment to common ground with noncurrent carrying conductor", scope := "nonmetallic vessels", quote := "On nonmetallic vessels, the enclosures" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.673», "j", some 9⟩, rules := [{ kind := .duty, who := "vessel owner", what := "ground negative polarity to metal hull or common ground", scope := "grounded systems", quote := "For grounded systems the negative" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.673», "k", some 10⟩, rules := [{ kind := .duty, who := "vessel owner", what := "connect radio ground plate to common ground", scope := "nonmetallic vessel", quote := "On a nonmetallic vessel, where" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.673», "l", some 11⟩, rules := [{ kind := .prohibition, who := "vessel owner", what := "use hull return", exc := ["engine starting purposes"], scope := "grounded systems", quote := "hull return must not be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s169_674 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.674»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.674», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to electrical installations >=50V on vessels <100 GT", quote := "The requirements in this subpart" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_675 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.675»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "fit generator and motor with corrosion-resistant nameplate marked with specified info", quote := "Each generator and motor must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "b", some 11⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide two generators meeting independence rules", cond := ["vessel >65 feet, only electric fire/bilge pumps"], refs := [⟨UsLaw.Cfr.T46.«s111.10-4», "c", some 2⟩], quote := "Each vessel of more than" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "c", some 12⟩, rules := [{ kind := .duty, who := "vessel owner", what := "locate generator and motor in accessible, ventilated, and dry location", quote := "Each generator and motor must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "d", some 13⟩, rules := [{ kind := .duty, who := "vessel owner", what := "mount generator and motor as high as practicable above bilges", quote := "Each generator and motor must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "e", some 14⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide weather-exposed motor of watertight/waterproof type with drainage", quote := "Each motor for use in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "f", some 15⟩, rules := [{ kind := .duty, who := "vessel owner", what := "design machinery space generator/motor for 50°C ambient temperature", exc := ["provided in paragraphs (g) and (h)"], refs := [⟨UsLaw.Cfr.T46.«s169.675», "g", some 16⟩, ⟨UsLaw.Cfr.T46.«s169.675», "h", some 17⟩], quote := "each generator and motor for" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "g", some 16⟩, rules := [{ kind := .permission, who := "vessel owner", what := "design generator or motor for 40°C ambient temperature", cond := ["machinery space normal operating ambient <=40°C"], quote := "A generator or motor may" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "h", some 17⟩, rules := [{ kind := .permission, who := "vessel owner", what := "use 40°C generator or motor in 50°C location", cond := ["derated to 80% full load", "overcurrent reduced", "derating nameplate provided"], quote := "A generator or motor designed" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "h/i", some 18⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide voltmeter, ammeter, frequency meter, and control instruments for generators", quote := "A voltmeter and an ammeter" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s169_676 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.676»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.676», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "meet 46 CFR subpart 111.05", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T46.«s169.676», "b", some 1⟩], quote := "each electrical system must meet" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.676», "b", some 1⟩, rules := [{ kind := .exemption, who := "vessel owner", what := "provide ground detection", quote := "Ground detection is not required" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s169_677 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.677»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.677», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "provide dripproof and protected electrical equipment", quote := "must be at least dripproof" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.677», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "shield hinged-door equipment against accidental contact", quote := "must be constructed or shielded so" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.677», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "fit sign warning of multiple 50V+ sources", quote := "must be fitted with a sign" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.677», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel", what := "enclose each distribution panelboard", quote := "Each distribution panelboard must be enclosed." }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s169_678 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.678»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.678», "a", some 0⟩, rules := [{ kind := .definition, who := "switchboard", what := "distribution panel receiving generator leads and supplying vessel leads", quote := "is a switchboard." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.678», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "provide driphood or equivalent for each switchboard", quote := "must have a driphood or an equivalent" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.678», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "provide nonconductive deck materials in front of switchboard", quote := "Nonconductive deck materials, mats, or gratings" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.678», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel", what := "provide nonconductive deck materials in rear of switchboard", cond := ["switchboard is accessible from the rear"], quote := "nonconductive deck material, mats, or gratings" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.678», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel", what := "ground metal instrument cases and secondary transformer windings", quote := "must be grounded." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.678», "f", some 5⟩, rules := [{ kind := .duty, who := "vessel", what := "place switchboard in accessible, ventilated, dry location", quote := "must be placed in a location" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.678», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel", what := "ensure switchboard is dead front type", quote := "must be of the dead front type." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.678», "h", some 7⟩, rules := [{ kind := .duty, who := "vessel", what := "provide non-conducting hand rails on switchboard", exc := ["bulkheads and decks are insulating material"], quote := "must have front and, if accessible" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s169_679 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.679»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.679», "", none⟩, rules := [{ kind := .duty, who := "vessel", what := "ensure power and lighting wiring meets subpart 111.60", quote := "must meet subpart 111.60 of this" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_680 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.680»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "run wiring as high as practicable above bilges", quote := "must be run as high as practicable" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "protect damage-susceptible cable and ground metallic coverings", quote := "must be protected by removable metal" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "c/1", some 3⟩, rules := [{ kind := .duty, who := "vessel", what := "adequately close conductor entrance openings", quote := "Each opening through which conductors enter" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "c/2", some 4⟩, rules := [{ kind := .duty, who := "vessel", what := "secure cable armor to box or fitting", quote := "Cable armor must be secured to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "c/3", some 5⟩, rules := [{ kind := .duty, who := "vessel", what := "ensure cable entrance in damp/wet location is watertight", cond := ["in damp or wet locations"], quote := "each cable entrance must be watertight." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "d", some 6⟩, rules := [{ kind := .duty, who := "vessel", what := "permanently ground equipment enclosures to metal hull", quote := "must be permanently grounded to the metal" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "e", some 7⟩, rules := [{ kind := .duty, who := "vessel", what := "bond enclosures to common ground with noncurrent conductor", scope := "nonmetallic vessel", refs := [⟨UsLaw.Cfr.T46.«s169.680», "e", some 7⟩], quote := "must be bonded to a common ground" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "f", some 8⟩, rules := [{ kind := .duty, who := "vessel", what := "connect radio ground plate to common ground", scope := "nonmetallic vessel", quote := "must be connected to the common ground." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "g", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "g/1", some 10⟩, rules := [{ kind := .duty, who := "vessel", what := "ensure armored cable metallic covering is continuous", exc := ["paragraph (i) applies"], refs := [⟨UsLaw.Cfr.T46.«s169.680», "i", some 15⟩], quote := "Electrically and mechanically continuous; and" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "g/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "g/2/i", some 12⟩, rules := [{ kind := .duty, who := "vessel", what := "ground armored cable covering to metal hull", exc := ["paragraph (i) applies"], refs := [⟨UsLaw.Cfr.T46.«s169.680», "i", some 15⟩], quote := "The metal hull; or" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "g/2/ii", some 13⟩, rules := [{ kind := .duty, who := "vessel", what := "ground armored cable covering to common ground", exc := ["paragraph (i) applies"], scope := "nonmetallic vessels", refs := [⟨UsLaw.Cfr.T46.«s169.680», "e", some 7⟩, ⟨UsLaw.Cfr.T46.«s169.680», "i", some 15⟩], quote := "The common ground required by paragraph (e)" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "h", some 14⟩, rules := [{ kind := .permission, who := "vessel", what := "ground final sub-circuits at supply end only", refs := [⟨UsLaw.Cfr.T46.«s169.680», "g", some 9⟩], quote := "In lieu of being grounded at each" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "i", some 15⟩, rules := [{ kind := .duty, who := "vessel", what := "use equipment designed and identified for proper potential", quote := "must be of a type designed for" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "j", some 16⟩, rules := [{ kind := .duty, who := "vessel", what := "provide junction, connection, and outlet box depth >= 1.5in", exc := ["paragraph (l) applies"], amt := ">= 1.5 in", refs := [⟨UsLaw.Cfr.T46.«s169.680», "l", some 18⟩], quote := "must have an internal depth of at" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "k", some 17⟩, rules := [{ kind := .permission, who := "vessel", what := "decrease fixture box depth to not less than 1in", cond := ["box in fixture volume >= 20 cu in"], amt := ">= 1 in", quote := "depth may be decreased to not less" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "l", some 18⟩, rules := [{ kind := .duty, who := "vessel", what := "compute conductor free space in box per Table 169.680(l)", quote := "must have a free space computed using" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "m", some 19⟩, rules := [{ kind := .duty, who := "vessel", what := "ensure boxes in damp or wet locations are watertight", cond := ["damp or wet location"], quote := "must be of watertight construction." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "n", some 20⟩, rules := [{ kind := .duty, who := "vessel", what := "construct lighting fixtures in accordance with Subchapter J", quote := "must be constructed in accordance with the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "o", some 21⟩, rules := [{ kind := .duty, who := "vessel", what := "provide separate switchboard circuit for each radiotelephone", quote := "A separate circuit from the switchboard must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "p", some 22⟩, rules := [{ kind := .duty, who := "vessel", what := "install and connect knife switches to prevent accidental closure", quote := "Knife switches must be so placed or" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "q", some 23⟩, rules := [{ kind := .duty, who := "vessel", what := "connect circuits to switch fuse end and breaker coil", exc := ["generator leads or incoming feeders"], quote := "Circuits must be connected to the fuse" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "r", some 24⟩, rules := [{ kind := .duty, who := "vessel", what := "provide grounding pole and cord conductor for 100V+ apparatus", cond := ["operating at 100 volts or more"], amt := ">= 100 V", quote := "must provide a grounding pole and a" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.680», "s", some 25⟩, rules := [{ kind := .duty, who := "vessel", what := "use grounding-pole receptacle preventing dead metal touching live", quote := "must be of a configuration that will" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s169_681 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.681»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.681», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "provide externally operable switches or breakers for motors", quote := "Externally operable switches or circuit breakers must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.681», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "provide means for locking disconnect device open", cond := ["disconnect means not in sight of equipment"], quote := "means must be provided for locking the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.681», "c", some 2⟩, rules := [{ kind := .effect, who := "fuse disconnect switch", what := "disconnects circuit from supply adequately", refs := [⟨UsLaw.Cfr.T46.«s169.683», "b", some 1⟩], quote := "is adequate for disconnecting the circuit from" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.681», "d", some 3⟩, rules := [{ kind := .permission, who := "vessel", what := "place disconnect means in same enclosure with controllers", quote := "may be in the same enclosure with" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.681», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel", what := "provide disconnect means opening all generator/shore conductors", quote := "Disconnect means must be provided to open" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s169_682 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.682»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.682», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "limit lighting branch connected load to 80% device", exc := ["paragraph (b) applies"], amt := "<= 80 %", refs := [⟨UsLaw.Cfr.T46.«s169.682», "b", some 3⟩], quote := "connected load on a lighting branch circuit" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.682», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.682», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.682», "b", some 3⟩, rules := [{ kind := .duty, who := "vessel", what := "compute discharge lamp circuits using ballast input current", quote := "Circuits supplying electrical discharge lamps must be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.682», "c", some 4⟩, rules := [{ kind := .duty, who := "vessel", what := "use branch circuit cables >= No. 14 AWG", amt := ">= 14 AWG", quote := "must be no smaller than No. 14" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s169_683 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.683»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.683», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "provide overcurrent protection for each ungrounded conductor", quote := "Overcurrent protection must be provided for each" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.683», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "provide disconnect means on supply side of fuses", quote := "Disconnect means must be provided on the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.683», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "protect each conductor per its current-carrying capacity", quote := "Each conductor, including a generator lead and" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.683», "d", some 3⟩, rules := [{ kind := .permission, who := "vessel", what := "use next larger fuse size up to 150% capacity", cond := ["capacity does not correspond to standard fuse"], amt := "<= 150 %", quote := "next larger size or rating may be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.683», "e", some 4⟩, rules := [{ kind := .prohibition, who := "vessel", what := "use plug fuses over 125V or Edison fuses", amt := "<= 125 V", quote := "Plug (screw in type) fuses and" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.683», "f", some 5⟩, rules := [{ kind := .permission, who := "vessel", what := "use next larger circuit breaker rating up to 150%", cond := ["capacity does not correspond to standard rating"], amt := "<= 150 %", quote := "next larger rating not exceeding 150" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.683», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel", what := "protect lighting branch circuits with <= 20A device", amt := "<= 20 A", quote := "rated at not more than 20 amperes." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.683», "h", some 7⟩, rules := [{ kind := .duty, who := "vessel", what := "use manually reset circuit breakers meeting listed criteria", quote := "Each circuit breaker must be of the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.683», "h/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.683», "h/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.683», "h/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.683», "i", some 11⟩, rules := [{ kind := .duty, who := "vessel", what := "ensure circuit breakers indicate open or closed position", quote := "Circuit breakers must indicate whether they are" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.683», "j", some 12⟩, rules := [{ kind := .duty, who := "vessel", what := "supply auxiliary devices through overcurrent-protected circuits", quote := "Devices such as instruments, pilot lights, ground" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.683», "k", some 13⟩, rules := [{ kind := .duty, who := "vessel", what := "protect generator with overcurrent device <= 115% rating", amt := "<= 115 %", quote := "set at a value not exceeding 15" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s169_684 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.684»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.684», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "provide motor running protection against overcurrent", exc := ["paragraph (d) applies"], refs := [⟨UsLaw.Cfr.T46.«s169.684», "d", some 3⟩], quote := "each motor must be provided with running" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.684», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "protect motor branch circuits, controls, motors against faults", quote := "must be protected against overcurrent due to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.684», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "ensure motor branch overcurrent device carries starting current", quote := "must be capable of carrying the starting" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.684», "d", some 3⟩, rules := [{ kind := .effect, who := "continuous duty motor", what := "deemed protected by branch circuit overcurrent device", cond := ["<= 1 hp, manually started, within sight"], amt := "<= 1 hp", quote := "is considered as protected against overcurrent" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s169_685 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.685»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.685», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "provide electric space heaters with thermal cutouts", quote := "must be provided with thermal cutouts to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.685», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "provide rugged, cleanable, repairable electric cooking equipment", quote := "All electric cooking equipment, attachments, and devices" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.685», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "provide heavy duty hinges and locks on cooking doors", quote := "Doors for electric cooking equipment must be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.685», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel", what := "mount electric cooking equipment to prevent dislodgment", quote := "Electric cooking equipment must be mounted to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.685», "e", some 4⟩, rules := [{ kind := .duty, who := "vessel", what := "provide grease collection means for grills", quote := "means must be provided to collect grease" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.685», "f", some 5⟩, rules := [{ kind := .duty, who := "vessel", what := "provide grab rails and electric range sea rails", quote := "Each electric range must be provided with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s169_686 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.686»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.686», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.686», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "permanently install accessible shore power box and cable", cond := ["shore power connection is provided"], refs := [⟨UsLaw.Cfr.T46.«s169.686», "", none⟩], quote := "A shore power connection box or receptacle" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.686», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "provide disconnect means on or near distribution panel", cond := ["shore power connection is provided"], refs := [⟨UsLaw.Cfr.T46.«s169.686», "", none⟩], quote := "The shore power cable must be provided" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s169_687 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.687»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.687», "", none⟩, rules := [{ kind := .duty, who := "vessel >= 100 GT", what := "comply with electrical requirements of parts 110-113", amt := ">= 100 GT", quote := "electrical installations on vessels of 100 gross" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_688 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.688»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.688», "a", some 0⟩, rules := [{ kind := .effect, who := "§", what := "applies in lieu of subpart 111.10", quote := "The requirements of this section apply in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.688», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "provide at least two generating sets for vital systems", cond := ["generator provides power for vital system"], refs := [⟨UsLaw.Cfr.T46.«s169.642», "", none⟩, ⟨UsLaw.Cfr.T46.«s111.10-4», "c", some 2⟩], quote := "at least two generating sets must be" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.688», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "provide power for normal load plus starting vital load", cond := ["any one generating set is stopped"], quote := "Normal at sea load plus starting of" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.688», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vessel", what := "provide power for all vital systems nonvital secured", cond := ["any one generating set is stopped"], quote := "All vital systems simultaneously with nonvital loads" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.688», "c", some 4⟩, rules := [{ kind := .duty, who := "vessel", what := "demonstrate adequacy of ship service generators to OCMI", when := "initial inspection", refs := [⟨UsLaw.Cfr.T46.«s169.221», "", none⟩], quote := "adequacy of ship service generators must be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s169_689 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.689»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.689», "", none⟩, rules := [{ kind := .duty, who := "vessel", what := "comply with demand loads under § 111.60-7", exc := ["motor feeder cable protected at/below capacity"], refs := [⟨UsLaw.Cfr.T46.«s111.60-7», "", none⟩], quote := "Demand loads must meet § 111.60-7 of" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_690 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.690»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.690», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.690», "a", some 0⟩, rules := [{ kind := .permission, who := "vessel", what := "connect appliance, heater, small motor loads to panelboard", refs := [⟨UsLaw.Cfr.T46.«s111.75-5», "", none⟩], quote := "Appliance loads, electric heater loads, and isolated" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.690», "b", some 1⟩, rules := [{ kind := .permission, who := "vessel", what := "supply branch circuits over 30A from panelboard", amt := "> 30 A", refs := [⟨UsLaw.Cfr.T46.«s111.75-5», "", none⟩], quote := "Branch circuits in excess of 30 amperes" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s169_691 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.691»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.691», "", none⟩, rules := [{ kind := .duty, who := "vessel", what := "meet navigation light requirements of § 111.75-17", exc := ["§ 111.75-17(a) and (c)"], refs := [⟨UsLaw.Cfr.T46.«s111.75-17», "", none⟩], quote := "Navigation light systems must meet the requirements" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_692 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.692»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.692», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.692», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "provide pilothouse propulsion shutdown for each unit", quote := "A propulsion shutdown in the pilothouse for" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.692», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "provide bilge slop or dirty oil deck shutdown", quote := "A bilge slop or dirty oil discharge" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.692», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "provide ventilation shutdown located outside ventilated space", quote := "A ventilation shutdown located outside the space" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.692», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel", what := "provide engineroom-external shutdown for fuel oil pumps", quote := "A shutdown from outside the engineroom for" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s169_693 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.693»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.693», "", none⟩, rules := [{ kind := .exemption, who := "vessel", what := "not required to have engine order telegraph system", quote := "An engine order telegraph system is not" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_703 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.703»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "use marine-suitable cooking and heating equipment per ABYC A-3", quote := "Cooking and heating equipment must be suitable" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "b", some 1⟩, rules := [{ kind := .prohibition, who := "vessel", what := "use gasoline for cooking, heating, or lighting", quote := "The use of gasoline for cooking, heating" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "c", some 2⟩, rules := [{ kind := .permission, who := "vessel", what := "use LPG or CNG for cooking purposes only", quote := "The use of liquefied petroleum gas (LPG)" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "c/1", some 3⟩, rules := [{ kind := .duty, who := "vessel", what := "comply with ABYC A-1 or NFPA 302 Ch 6", cond := ["LPG system used"], quote := "design, installation and testing of each LPG" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "c/2", some 4⟩, rules := [{ kind := .duty, who := "vessel", what := "comply with NFPA 302 Ch 6 or ABYC A-22", cond := ["CNG system used"], quote := "design, installation, and testing of each CNG" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "c/3", some 5⟩, rules := [{ kind := .duty, who := "vessel", what := "stow gas cylinders in compliance with part 147", quote := "stowage of each cylinder must comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "c/4", some 6⟩, rules := [{ kind := .duty, who := "vessel", what := "install fail-closed remote shutoff valve for fuel line", cond := ["fuel supply enters enclosed space"], quote := "a remote shutoff valve must be installed" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "c/5/i", some 8⟩, rules := [{ kind := .duty, who := "vessel", what := "odorize LPG per ABYC A-1.5.d or CNG A-22.5.b", cond := ["Chapter 6 of NFPA 302 used"], quote := "LPG or CNG must be odorized in" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "c/5/ii", some 9⟩, rules := [{ kind := .duty, who := "vessel", what := "equip ovens with flame failure switch", cond := ["Chapter 6 of NFPA 302 used"], quote := "Ovens must be equipped with a flame" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "c/5/iii", some 10⟩, rules := [{ kind := .duty, who := "vessel", what := "mark and mount LPG cylinders per ABYC A-1.6.b", cond := ["Chapter 6 of NFPA 302 used"], quote := "marking and mounting of LPG cylinders must" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "c/5/iv", some 11⟩, rules := [{ kind := .duty, who := "vessel", what := "use vapor withdrawal LPG cylinders per ABYC A-1.5.b", cond := ["Chapter 6 of NFPA 302 used"], quote := "LPG cylinders must be of the vapor" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "c/6", some 12⟩, rules := [{ kind := .prohibition, who := "vessel", what := "use pilot lights or glow plugs", cond := ["ABYC A-1 or A-22 used"], quote := "pilot lights or glow plugs are prohibited." }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "c/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "c/7/i", some 14⟩, rules := [{ kind := .duty, who := "vessel", what := "meet NFPA 302 cylinder, regulator, and safety requirements", cond := ["ABYC A-22 used for CNG installation"], quote := "The CNG cylinders, regulating equipment, and safety" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.703», "c/7/ii", some 15⟩, rules := [{ kind := .prohibition, who := "vessel", what := "use or stow stoves with attached cylinders", cond := ["ABYC A-22 used for CNG installation"], quote := "The use or stowage of stoves with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s169_705 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.705»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.705», "", none⟩, rules := [{ kind := .duty, who := "vessel", what := "fit ground tackle and hawsers deemed necessary by OCMI", quote := "Each vessel must be fitted with ground" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_709 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.709»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.709», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "fit vessel with magnetic steering compass", quote := "Each vessel must be fitted with a" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.709», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "carry emergency compass in addition to magnetic steering compass", cond := ["certificated for exposed water service"], refs := [⟨UsLaw.Cfr.T46.«s169.709», "a", some 0⟩], quote := "must have an emergency compass in addition" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s169_711 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.711»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.711», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "carry suitable number of portable battery lights", quote := "Each vessel must be equipped with a" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.711», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel >= 100 GT", what := "satisfy emergency lighting requirements under part 112", amt := ">= 100 GT", quote := "satisfy the emergency lighting requirements for a" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.711», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel < 100 GT", what := "install emergency lighting along avenues of escape", cond := ["accommodation spaces located below main deck"], amt := "< 100 GT", quote := "permanently installed lighting which is connected to" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.711», "c/1", some 3⟩, rules := [{ kind := .duty, who := "vessel", what := "provide generator or battery independent of normal power source", cond := ["single emergency power source provided"], quote := "A single emergency power source, if provided," }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.711», "d", some 4⟩, rules := [{ kind := .duty, who := "vessel", what := "ensure emergency power source supplies loads for >= 6 hours", amt := ">= 6 h", quote := "capacity to supply all connected loads simultaneously" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.711», "e", some 5⟩, rules := [{ kind := .duty, who := "vessel", what := "ensure emergency lighting fully activatable from single location", quote := "capable of being fully activated from a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s169_713 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.713»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.713», "", none⟩, rules := [{ kind := .duty, who := "vessel", what := "provide steering-to-engineroom communication if pilothouse controls absent", cond := ["deemed necessary by OCMI"], quote := "An efficient communication system must be provided" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_715 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.715»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.715», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "meet FCC radio installation requirements in 47 CFR part 83", quote := "Details of these requirements and the details" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.715», "b", some 1⟩, rules := [{ kind := .effect, who := "FCC certificate", what := "proves radio installation complies with FCC requirements", quote := "A valid certificate issued by the FCC" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s169_717 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.717»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.717», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel 121-149 ft", what := "carry one fireman's outfit meeting specifications", amt := "121 to 149 ft", quote := "Each vessel greater than 120 feet" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.717», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.717», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.717», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.717», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.717», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.717», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.717», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.717», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.717», "b", some 9⟩, rules := [{ kind := .duty, who := "vessel >= 150 ft", what := "carry two fireman's outfits in widely separated locations", amt := ">= 150 ft", quote := "Each vessel 150 feet or greater" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.717», "c", some 10⟩, rules := [{ kind := .duty, who := "vessel", what := "provide steel or bronze wire rope lifelines meeting specs", amt := ">= 50 ft; >= 1500 lb", quote := "Lifelines must be of steel or bronze" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.717», "d", some 11⟩, rules := [{ kind := .duty, who := "vessel", what := "carry SCBA recharge and spare flashlight batteries and bulb", quote := "A complete recharge must be carried out" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.717», "e", some 12⟩, rules := [{ kind := .duty, who := "vessel", what := "provide fire-heat protective water-resistant clothing", quote := "Protective clothing must be constructed of material" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s169_721 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.721»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.721», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "carry one storm trysail sheeted independently", exc := ["clearly unsuitable"], scope := "exposed and partially protected waters", quote := "Unless clearly unsuitable, each vessel must have" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.721», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "carry one storm head sail", cond := ["vessel has headsails"], scope := "exposed and partially protected waters", quote := "Each vessel having headsails must also have" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.721», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "provide at least two halyards capable of hoisting sail", amt := ">= 2", scope := "exposed and partially protected waters", quote := "Each vessel must have at least two" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s169_723 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.723»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.723», "", none⟩, rules := [{ kind := .duty, who := "vessel", what := "carry ORC harness safety belt for watch or crew", quote := "Each vessel must carry a harness type" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_725 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.725»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.725», "", none⟩, rules := [{ kind := .duty, who := "vessel", what := "carry approved first aid kit per subpart 160.041", quote := "Each vessel must carry an approved first" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_726 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.726»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.726», "", none⟩, rules := [{ kind := .duty, who := "vessel < 90 ft", what := "exhibit radar reflector of suitable size while underway", cond := ["nonmetallic vessel"], when := "underway", amt := "< 90 ft", quote := "Each nonmetallic vessel less than 90" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_730 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.730»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.730», "", none⟩, rules := [{ kind := .duty, who := "vessel >= 100 GT", what := "provide identified general alarm bell switch in pilothouse", amt := ">= 100 GT", quote := "there must be a general alarm bell" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_731 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.731»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.731», "", none⟩, rules := [{ kind := .duty, who := "vessel >= 100 GT", what := "identify general alarm bell with red lettering >= 1/2in", amt := ">= 100 GT; >= 0.5 in", quote := "each general alarm bell must be identified" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_732 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.732»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.732», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "conspicuously mark CO2 or clean agent alarm", quote := "Each carbon dioxide or clean agent fire" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.732», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.732», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "mark space storing CO2 cylinders with specified warning", quote := "Spaces storing carbon dioxide—“CARBON DIOXIDE GAS" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.732», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vessel", what := "mark space protected by CO2 systems with specified warning", quote := "Spaces protected by carbon dioxide—“CARBON DIOXIDE" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.732», "b/3", some 4⟩, rules := [{ kind := .duty, who := "vessel", what := "mark space into which CO2 might migrate with warning", quote := "Spaces into which carbon dioxide might migrate—“CARBON" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s169_733 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.733»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.733», "", none⟩, rules := [{ kind := .duty, who := "vessel", what := "plainly mark each fire extinguishing branch line valve", quote := "Each branch line valve of every fire" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_734 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.734»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.734», "", none⟩, rules := [{ kind := .duty, who := "control cabinet or space", what := "be marked in conspicuous red letters at least 2 inches high", quote := "Each control cabinet or space containing" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_735 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.735»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.735», "", none⟩, rules := [{ kind := .duty, who := "fire hydrant", what := "be identified in red letters and figures at least two inches high", quote := "Each fire hydrant must be identified" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_736 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.736»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.736», "", none⟩, rules := [{ kind := .duty, who := "locker or space", what := "be marked SELF-CONTAINED BREATHING APPARATUS", quote := "Each locker or space containing self-contained" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_737 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.737»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.737», "", none⟩, rules := [{ kind := .duty, who := "hand portable fire extinguisher", what := "be marked with a number matching stowed location mark", exc := ["only one type and size is carried"], amt := ">= 0.5 inch high", quote := "Each hand portable fire extinguisher must" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_738 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.738»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.738», "", none⟩, rules := [{ kind := .duty, who := "emergency light", what := "be marked with a letter E at least 1/2 inch high", quote := "Each emergency light must be marked" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_739 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.739»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.739», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "mark stern name and port on each bow side of lifeboats", amt := ">= 3 inches high", refs := [⟨UsLaw.Cfr.T46.«s67.15», "", none⟩], quote := "The name and port of the vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.739», "b", some 1⟩, rules := [{ kind := .duty, who := "lifeboat", what := "have number marked or painted on each bow side", amt := ">= 3 inches high", quote := "Each lifeboat must have its number" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.739», "c", some 2⟩, rules := [{ kind := .duty, who := "lifeboat", what := "mark cubical contents, capacity on bow sides and thwarts", amt := ">= 1.5 inches high bow, >= 3 inches thwarts", quote := "The cubical contents and number of persons" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.739», "d", some 3⟩, rules := [{ kind := .duty, who := "oar", what := "be conspicuously marked with the vessel's name", quote := "Each oar must be conspicuously marked" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.739», "e", some 4⟩, rules := [{ kind := .duty, who := "mechanical disengaging apparatus control", what := "be painted bright red with specified danger wording", cond := ["mechanical disengaging apparatus is used"], quote := "the control effecting the release of the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.739», "f", some 5⟩, rules := [{ kind := .duty, who := "lifeboat surfaces", what := "paint specified areas international orange and white band", quote := "The top of thwarts, side benches" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s169_740 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.740»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.740», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "mark rigid liferafts, lifefloats, oars, paddles with name and port", refs := [⟨UsLaw.Cfr.T46.«s67.15», "", none⟩], quote := "Rigid type liferafts and lifefloats, together" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.740», "b", some 1⟩, rules := [{ kind := .duty, who := "rigid type liferaft and lifefloat", what := "mark number of persons allowed", amt := ">= 1.5 inches high", quote := "The number of persons allowed on each" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.740», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "stencil specified text near each inflatable liferaft not on container", quote := "There must be stenciled in a conspicuous" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s169_741 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.741»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.741», "", none⟩, rules := [{ kind := .duty, who := "personal flotation device and ring life buoy", what := "be marked with the vessel's name", quote := "Each personal flotation device and ring life" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_743 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.743»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.743», "", none⟩, rules := [{ kind := .duty, who := "portable magazine chest", what := "be marked with specified flammable warning in letters >= 3 inches", quote := "Portable magazine chests must be marked" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_744 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.744»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.744», "", none⟩, rules := [{ kind := .duty, who := "EPIRB", what := "be marked with the vessel's name", quote := "Each EPIRB must be marked with the" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_745 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.745»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.745», "", none⟩, rules := [{ kind := .duty, who := "escape hatch and emergency exit", what := "be marked EMERGENCY EXIT, KEEP CLEAR on both sides", exc := ["deemed unnecessary by Officer in Charge, Marine Inspection"], amt := ">= 1 inch", quote := "Each escape hatch and other emergency exit" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_746 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.746»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.746», "", none⟩, rules := [{ kind := .duty, who := "remote fuel shutoff station", what := "be marked indicating valve purpose and operation direction", amt := ">= 1 inch", quote := "Each remote fuel shutoff station must be" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_747 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.747»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.747», "", none⟩, rules := [{ kind := .duty, who := "watertight door and watertight hatch", what := "be marked on both sides with specified text", exc := ["deemed unnecessary by Officer in Charge, Marine Inspection"], amt := ">= 1 inch", quote := "Each watertight door and watertight hatch must" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_750 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.750»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.750», "", none⟩, rules := [{ kind := .duty, who := "vessel", what := "display radio call sign on deck or cabin top", cond := ["certificated for exposed or partially protected waters"], amt := ">= 18 inches high", quote := "Each vessel certificated for exposed or partially" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_755 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.755»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.755», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "have draft marks visibly placed on stem and stern", quote := "All vessels must have draft marks plainly" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.755», "b", some 1⟩, rules := [{ kind := .effect, who := "draft", what := "be taken from bottom of keel to water surface", quote := "The draft must be taken from the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.755», "c", some 2⟩, rules := [{ kind := .effect, who := "draft", what := "be measured from projected keel line forward or aft", cond := ["keel does not extend to draft marks"], quote := "the draft must be measured from a" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.755», "d", some 3⟩, rules := [{ kind := .effect, who := "draft", what := "be measured to line tangent to lowest appendage part", cond := ["appendage extends locally below line of keel"], quote := "the draft at the end of the" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.755», "e", some 4⟩, rules := [{ kind := .duty, who := "draft marks", what := "be separated so projections onto vertical plane are uniform height", quote := "Draft marks must be separated so that" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.755», "f", some 5⟩, rules := [{ kind := .duty, who := "draft marks", what := "be painted in contrasting color to the hull", quote := "Draft marks must be painted in contrasting" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.755», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel", what := "be fitted with reliable draft indicating system", cond := ["draft marks obscured by operational constraints or protrusions"], quote := "the vessel must be fitted with a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s169_805 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.805»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.805», "", none⟩, rules := [{ kind := .duty, who := "officer", what := "possess license or credential available for examination while vessel operates", quote := "Officers on any vessel subject to this" }] }],
+    worded := [none] }
+
+noncomputable def c_s169_807 : Coverage :=
+  { sec := UsLaw.Cfr.T46.«s169.807»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T46.«s169.807», "a", some 0⟩, rules := [{ kind := .duty, who := "owner, agent, master, or person in charge", what := "notify nearest CG office as soon as possible", cond := ["casualty involves any listed circumstance in paragraphs (a)(1)-(6)"], refs := [⟨UsLaw.Cfr.T46.«s169.807», "a/1", some 1⟩, ⟨UsLaw.Cfr.T46.«s169.807», "a/2", some 2⟩, ⟨UsLaw.Cfr.T46.«s169.807», "a/3", some 3⟩, ⟨UsLaw.Cfr.T46.«s169.807», "a/4", some 4⟩, ⟨UsLaw.Cfr.T46.«s169.807», "a/5", some 5⟩, ⟨UsLaw.Cfr.T46.«s169.807», "a/6", some 6⟩], quote := "The owner, agent, master, or person" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.807», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.807», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.807», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.807», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.807», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.807», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.807», "b", some 7⟩, rules := [{ kind := .duty, who := "notice", what := "include vessel name, official number, owner, and casualty details", quote := "The notice must include the name and" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.807», "c", some 8⟩, rules := [{ kind := .duty, who := "person in charge", what := "report casualty in writing or in person on Form CG-2692", quote := "the person in charge of the vessel" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.807», "d", some 9⟩, rules := [{ kind := .duty, who := "owner, agent, master, or person in charge", what := "retain voyage records for 3 years and provide on request", amt := "3 years", quote := "retain for three years the voyage records" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.807», "e", some 10⟩, rules := [{ kind := .duty, who := "person in charge", what := "report aid to navigation collision to nearest Officer in Charge", quote := "report the accident to the nearest Officer" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def all : List Coverage := [c_s169_329, c_s169_331, c_s169_401, c_s169_505, c_s169_507, c_s169_509, c_s169_513, c_s169_515, c_s169_517, c_s169_519, c_s169_521, c_s169_525, c_s169_527, c_s169_529, c_s169_535, c_s169_537, c_s169_539, c_s169_541, c_s169_543, c_s169_545, c_s169_549, c_s169_551, c_s169_553, c_s169_555, c_s169_556, c_s169_559, c_s169_561, c_s169_563, c_s169_564, c_s169_565, c_s169_567, c_s169_568, c_s169_569, c_s169_570, c_s169_571, c_s169_601, c_s169_605, c_s169_607, c_s169_608, c_s169_609, c_s169_611, c_s169_613, c_s169_615, c_s169_618, c_s169_619, c_s169_621, c_s169_622, c_s169_623, c_s169_625, c_s169_627, c_s169_629, c_s169_631, c_s169_640, c_s169_642, c_s169_650, c_s169_652, c_s169_654, c_s169_662, c_s169_664, c_s169_665, c_s169_666, c_s169_667, c_s169_668, c_s169_669, c_s169_670, c_s169_671, c_s169_672, c_s169_673, c_s169_674, c_s169_675, c_s169_676, c_s169_677, c_s169_678, c_s169_679, c_s169_680, c_s169_681, c_s169_682, c_s169_683, c_s169_684, c_s169_685, c_s169_686, c_s169_687, c_s169_688, c_s169_689, c_s169_690, c_s169_691, c_s169_692, c_s169_693, c_s169_703, c_s169_705, c_s169_709, c_s169_711, c_s169_713, c_s169_715, c_s169_717, c_s169_721, c_s169_723, c_s169_725, c_s169_726, c_s169_730, c_s169_731, c_s169_732, c_s169_733, c_s169_734, c_s169_735, c_s169_736, c_s169_737, c_s169_738, c_s169_739, c_s169_740, c_s169_741, c_s169_743, c_s169_744, c_s169_745, c_s169_746, c_s169_747, c_s169_750, c_s169_755, c_s169_805, c_s169_807]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s112_25_3, c_s112_25_5, c_s112_30_1, c_s112_30_10, c_s112_30_3, c_s112_30_5, c_s112_35_1, c_s112_35_3, c_s112_35_5, c_s112_35_7, c_s112_37_1, c_s112_39_1, c_s112_39_3, c_s112_40_1, c_s112_43_1, c_s112_43_11, c_s112_43_15, c_s112_43_5, c_s112_43_7, c_s112_43_9, c_s112_45_1, c_s112_50_1, c_s112_50_3, c_s112_50_5, c_s112_50_7, c_s112_55_1, c_s112_55_10, c_s112_55_15, c_s112_55_5, c_s113_05_5, c_s113_05_7, c_s113_10_1, c_s113_10_3, c_s113_10_5, c_s113_10_7, c_s113_10_9, c_s113_20_1, c_s113_20_3, c_s113_25_1, c_s113_25_10, c_s113_25_11, c_s113_25_12, c_s113_25_14, c_s113_25_15, c_s113_25_16, c_s113_25_20, c_s113_25_25, c_s113_25_3, c_s113_25_30, c_s113_25_5, c_s113_25_6, c_s113_25_7, c_s113_25_8, c_s113_25_9, c_s113_27_1, c_s113_30_1, c_s113_30_20, c_s113_30_25, c_s113_30_3, c_s113_30_5, c_s113_35_1, c_s113_35_13, c_s113_35_15, c_s113_35_17, c_s113_35_3, c_s113_35_5, c_s113_35_7, c_s113_35_9, c_s113_37_1, c_s113_37_10, c_s113_37_5, c_s113_40_1, c_s113_40_10, c_s113_40_5, c_s113_43_1, c_s113_43_3, c_s113_43_5, c_s113_45_5, c_s113_50_1, c_s113_50_10, c_s113_50_15, c_s113_50_20].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s113_50_5, c_s113_65_5, c_s114_100, c_s114_110, c_s114_112, c_s114_120, c_s114_122, c_s114_400, c_s114_540, c_s114_550, c_s114_560, c_s114_600, c_s114_800, c_s114_900, c_s115_1, c_s115_100, c_s115_103, c_s115_105, c_s115_107, c_s115_110, c_s115_112, c_s115_113, c_s115_114, c_s115_120, c_s115_202, c_s115_204, c_s115_302, c_s115_306, c_s115_310, c_s115_400, c_s115_402, c_s115_404, c_s115_500, c_s115_502, c_s115_600, c_s115_610, c_s115_615, c_s115_620].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s169_329, c_s169_331, c_s169_401, c_s169_505, c_s169_507, c_s169_509, c_s169_513, c_s169_515, c_s169_517, c_s169_519, c_s169_521, c_s169_525, c_s169_527, c_s169_529, c_s169_535, c_s169_537, c_s169_539, c_s169_541, c_s169_543, c_s169_545, c_s169_549, c_s169_551, c_s169_553, c_s169_555, c_s169_556, c_s169_559, c_s169_561, c_s169_563, c_s169_564, c_s169_565, c_s169_567, c_s169_568, c_s169_569, c_s169_570, c_s169_571, c_s169_601, c_s169_605, c_s169_607, c_s169_608, c_s169_609, c_s169_611, c_s169_613, c_s169_615, c_s169_618, c_s169_619, c_s169_621, c_s169_622, c_s169_623, c_s169_625, c_s169_627, c_s169_629, c_s169_631, c_s169_640, c_s169_642, c_s169_650, c_s169_652, c_s169_654, c_s169_662, c_s169_664, c_s169_665, c_s169_666, c_s169_667, c_s169_668, c_s169_669, c_s169_670].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s169_671, c_s169_672, c_s169_673, c_s169_674, c_s169_675, c_s169_676, c_s169_677, c_s169_678, c_s169_679, c_s169_680, c_s169_681, c_s169_682, c_s169_683, c_s169_684, c_s169_685, c_s169_686, c_s169_687, c_s169_688, c_s169_689, c_s169_690, c_s169_691, c_s169_692, c_s169_693, c_s169_703, c_s169_705, c_s169_709, c_s169_711, c_s169_713, c_s169_715, c_s169_717, c_s169_721, c_s169_723, c_s169_725, c_s169_726, c_s169_730, c_s169_731, c_s169_732, c_s169_733, c_s169_734, c_s169_735, c_s169_736, c_s169_737, c_s169_738, c_s169_739, c_s169_740, c_s169_741, c_s169_743, c_s169_744, c_s169_745, c_s169_746, c_s169_747, c_s169_750, c_s169_755, c_s169_805, c_s169_807].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T46.N9

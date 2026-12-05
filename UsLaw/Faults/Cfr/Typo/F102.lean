@@ -1,9 +1,9 @@
 import UsLaw.Kernel.Fault
+import UsLaw.Cfr.T49.A0
 import UsLaw.Cfr.T49.S0
-import UsLaw.Cfr.T49.S27
-import UsLaw.Cfr.T49.S28
-import UsLaw.Cfr.T49.S29
-import UsLaw.Cfr.T49.S30
+import UsLaw.Cfr.T49.S1
+import UsLaw.Cfr.T49.S2
+import UsLaw.Cfr.T49.S3
 import UsLaw.Cfr.T49.S4
 import UsLaw.Cfr.T49.S5
 import UsLaw.Cfr.T49.S6
@@ -41,7 +41,7 @@ noncomputable def f_f90da4f1fae0 : Fault := { id := "f90da4f1fae0", kind := .typ
 /-- /us/cfr/t49/s107.803/a: 'an PHMSA' uses the wrong indefinite article before a consonant-sound acronym. -/
 noncomputable def f_177dc4735d93 : Fault := { id := "177dc4735d93", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s107.803», "a", some 0⟩, words := "is not an PHMSA agent", evidence := .reading "is not an PHMSA agent" "'an PHMSA' uses the wrong indefinite article before a consonant-sound acronym.", note := "'an PHMSA' uses the wrong indefinite article before a consonant-sound acronym." }
 /-- /us/cfr/t49/s109.19/j: The sentence ends abruptly with 'final agency.', omitting 'action' or 'decision'. -/
-noncomputable def f_985cffc7320f : Fault := { id := "985cffc7320f", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s109.19», "j", some 38⟩, words := "effect of the final agency.", evidence := .reading "effect of the final agency." "The sentence ends abruptly with 'final agency.', omitting 'action' or 'decision'.", note := "The sentence ends abruptly with 'final agency.', omitting 'action' or 'decision'." }
+noncomputable def f_985cffc7320f : Fault := { id := "985cffc7320f", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s109.19», "j", some 40⟩, words := "effect of the final agency.", evidence := .reading "effect of the final agency." "The sentence ends abruptly with 'final agency.', omitting 'action' or 'decision'.", note := "The sentence ends abruptly with 'final agency.', omitting 'action' or 'decision'." }
 /-- /us/cfr/t49/s109.5/a: Paragraph (a) omits the subject and verb phrase (such as 'an agent may') before the listed actions. -/
 noncomputable def f_78655df5443e : Fault := { id := "78655df5443e", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s109.5», "a", some 0⟩, words := "(a) In general. Except as provided in paragraph (b):", evidence := .reading "(a) In general. Except as provided in paragraph (b):" "Paragraph (a) omits the subject and verb phrase (such as 'an agent may') before the listed actions.", note := "Paragraph (a) omits the subject and verb phrase (such as 'an agent may') before the listed actions." }
 /-- /us/cfr/t49/s1108.25: The words 'forth in' are erroneously duplicated in 'set forth in forth in 49 U.S.C.' -/
@@ -56,8 +56,8 @@ noncomputable def f_807b57422e0e : Fault := { id := "807b57422e0e", kind := .typ
 noncomputable def f_2df50bec6a3f : Fault := { id := "2df50bec6a3f", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s1152.32», "", none⟩, words := "Salaries and wages 1-13-48 Do.", evidence := .reading "Salaries and wages 1-13-48 Do." "All other 'Salaries and wages' accounts begin with '11-'; '1-13-48' is missing a leading digit and should be '11-13-48'.", note := "All other 'Salaries and wages' accounts begin with '11-'; '1-13-48' is missing a leading digit and should be '11-13-48'." }
 /-- /us/cfr/t49/s1177.1/a: Citation '46 U.S.C. et seq.' is missing a section number before 'et seq.' -/
 noncomputable def f_961e6d87aeca : Fault := { id := "961e6d87aeca", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s1177.1», "a", some 0⟩, words := "46 U.S.C. et seq.", evidence := .reading "46 U.S.C. et seq." "Citation '46 U.S.C. et seq.' is missing a section number before 'et seq.'", note := "Citation '46 U.S.C. et seq.' is missing a section number before 'et seq.'" }
-/-- /us/cfr/t49/s1180.3/h/i/4: 'leasee' is a clear misspelling of 'lessee'. -/
-noncomputable def f_883c9df801cf : Fault := { id := "883c9df801cf", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s1180.3», "h/i/4", some 14⟩, words := "The leasee in a lease,", evidence := .reading "The leasee in a lease," "'leasee' is a clear misspelling of 'lessee'.", note := "'leasee' is a clear misspelling of 'lessee'." }
+/-- /us/cfr/t49/s1180.3/i/4: 'leasee' is a clear misspelling of 'lessee'. -/
+noncomputable def f_883c9df801cf : Fault := { id := "883c9df801cf", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s1180.3», "i/4", some 14⟩, words := "The leasee in a lease,", evidence := .reading "The leasee in a lease," "'leasee' is a clear misspelling of 'lessee'.", note := "'leasee' is a clear misspelling of 'lessee'." }
 /-- /us/cfr/t49/s1180.4/c/5/ii: The opening parenthesis before 'Office of Chief Counsel' is never closed. -/
 noncomputable def f_40e2a69701da : Fault := { id := "40e2a69701da", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s1180.4», "c/5/ii", some 36⟩, words := "Federal Railroad Administration, 1200 New Jersey Avenue SE, Washington, DC 20590.", evidence := .reading "Federal Railroad Administration, 1200 New Jersey Avenue SE, Washington, DC 20590." "The opening parenthesis before 'Office of Chief Counsel' is never closed.", note := "The opening parenthesis before 'Office of Chief Counsel' is never closed." }
 /-- /us/cfr/t49/s1180.4/g/1/ii/F: 'exits' is an obvious typographical error for 'exists'. -/
@@ -144,8 +144,8 @@ noncomputable def f_cffe67207c2c : Fault := { id := "cffe67207c2c", kind := .typ
 noncomputable def f_6d8f60c05ff5 : Fault := { id := "6d8f60c05ff5", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s173.306», "a/3/v/B/1", some 17⟩, words := "accuracy of ±or better", evidence := .reading "accuracy of ±or better" "The required calibration tolerance value is missing between '±' and 'or better', leaving the standard incomplete.", note := "The required calibration tolerance value is missing between '±' and 'or better', leaving the standard incomplete." }
 /-- /us/cfr/t49/s173.310/e: The preposition 'in' is missing between 'provided' and 'paragraph (f)'. -/
 noncomputable def f_649ada519cf3 : Fault := { id := "649ada519cf3", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s173.310», "e", some 4⟩, words := "Except as provided paragraph (f)", evidence := .reading "Except as provided paragraph (f)" "The preposition 'in' is missing between 'provided' and 'paragraph (f)'.", note := "The preposition 'in' is missing between 'provided' and 'paragraph (f)'." }
-/-- /us/cfr/t49/s173.318/b/B: "one of more" is an obvious typographical error for "one or more". -/
-noncomputable def f_c350f4935979 : Fault := { id := "c350f4935979", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s173.318», "b/B", some 11⟩, words := "one of more frangible discs", evidence := .reading "one of more frangible discs" "\"one of more\" is an obvious typographical error for \"one or more\".", note := "\"one of more\" is an obvious typographical error for \"one or more\"." }
+/-- /us/cfr/t49/s173.318/b/1/i/B: "one of more" is an obvious typographical error for "one or more". -/
+noncomputable def f_c350f4935979 : Fault := { id := "c350f4935979", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s173.318», "b/1/i/B", some 13⟩, words := "one of more frangible discs", evidence := .reading "one of more frangible discs" "\"one of more\" is an obvious typographical error for \"one or more\".", note := "\"one of more\" is an obvious typographical error for \"one or more\"." }
 /-- /us/cfr/t49/s173.337/a/1: Extraneous duplicated word 'is' in 'DOT 3AL is cylinder is authorized'. -/
 noncomputable def f_628f17a8e638 : Fault := { id := "628f17a8e638", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s173.337», "a/1", some 1⟩, words := "DOT 3AL is cylinder is authorized", evidence := .reading "DOT 3AL is cylinder is authorized" "Extraneous duplicated word 'is' in 'DOT 3AL is cylinder is authorized'.", note := "Extraneous duplicated word 'is' in 'DOT 3AL is cylinder is authorized'." }
 /-- /us/cfr/t49/s173.411/b/6: Plural "packages" disagrees with the singular subject "A freight container". -/

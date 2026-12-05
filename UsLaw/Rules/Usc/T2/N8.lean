@@ -1,403 +1,84 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Usc.T2.S4
 import UsLaw.Usc.T2.S5
+import UsLaw.Usc.T2.S6
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T42.S23
+import UsLaw.Usc.T45.S0
 
 namespace UsLaw.Rules.Usc.T2.N8
 open UsLaw
 
-noncomputable def c_s6516 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6516»,
+noncomputable def c_s661b : Coverage :=
+  { sec := UsLaw.Usc.T2.«s661b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6516», "", none⟩, rules := [{ kind := .duty, who := "Secretary and Sergeant at Arms of Senate", what := "sell waste paper, useless documents, condemned furniture and cover proceeds", quote := "duty of the Secretary and Sergeant at Arms" }] }],
-    worded := [none] }
-
-noncomputable def c_s6517 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6517»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6517», "", none⟩, rules := [{ kind := .duty, who := "Senate", what := "deposit receipts from used/surplus furniture into Treasury for Architect appropriation", when := "on and after October 1, 1982", quote := "receipts from the sale of used or surplus" }] }],
-    worded := [none] }
-
-noncomputable def c_s6518 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6518»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6518», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary of the Senate", what := "use expired appropriations balances for Employees' Compensation Fund deposit", quote := "available to the Secretary of the Senate to make" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6518», "b", some 1⟩, rules := [{ kind := .effect, who := "section", what := "applies to appropriations for fiscal year 2014 and thereafter", when := "fiscal year 2014 and thereafter", quote := "apply with respect to appropriations for fiscal year" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s6519 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6519»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6519», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s6519», "a/1", some 1⟩, rules := [{ kind := .definition, who := "appropriate committees of the Senate", what := "Committee on Appropriations and Committee on Rules and Administration of Senate", quote := "the term “appropriate committees of the Senate” means" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6519», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Fellowships Programs", what := "specified congressional fellowship programs or any successor program", quote := "the term “Fellowships Programs” means" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6519», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Fund", what := "Sergeant at Arms Fellowships Fund established under subsection (b)", refs := [⟨UsLaw.Usc.T2.«s6519», "b", some 5⟩], quote := "the term “Fund” means" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6519», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Sergeant at Arms", what := "Sergeant at Arms and Doorkeeper of the Senate", quote := "the term “Sergeant at Arms” means" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6519», "b", some 5⟩, rules := [{ kind := .establishment, who := "Senate", what := "establish sergeant at arms fellowships fund", quote := "There is established under the heading" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6519», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s6519», "c/1", some 7⟩, rules := [{ kind := .permission, who := "Sergeant at Arms", what := "use Fund for compensation and administration of Fellowships Programs", exc := ["agency contributions under paragraph (2)"], refs := [⟨UsLaw.Usc.T2.«s6519», "c/2", some 8⟩], quote := "Amounts in the Fund shall be available" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6519», "c/2", some 8⟩, rules := [{ kind := .duty, who := "Senate", what := "pay agency contributions from Salaries, Officers and Employees appropriation", quote := "Agency contributions for the Fellowships Programs shall be paid" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6519», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s6519», "d/1", some 10⟩, rules := [{ kind := .duty, who := "Sergeant at Arms", what := "provide Fund administration plan to appropriate committees prior to obligation", refs := [⟨UsLaw.Usc.T2.«s6519», "a/1", some 1⟩], quote := "plan regarding the administration of the Fund" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6519», "d/2", some 11⟩, rules := [{ kind := .duty, who := "Sergeant at Arms", what := "provide annual reports on Fellowships Programs costs to appropriate committees", refs := [⟨UsLaw.Usc.T2.«s6519», "a/1", some 1⟩], quote := "annual reports regarding the costs of the Fellowships" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6519», "e", some 12⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize necessary appropriations to Fund for compensation and administration", when := "fiscal year 2023 and thereafter", quote := "authorized to be appropriated to the Fund" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6519», "f", some 13⟩, rules := [{ kind := .effect, who := "Sergeant at Arms", what := "fellowship compensation excluded from staffing limits of Office of Sergeant at Arms", quote := "shall not be included for purposes of any limitation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s6532 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6532»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6532», "", none⟩, rules := [{ kind := .effect, who := "Financial Clerk of the Senate", what := "deemed successor as disbursing officer when Secretary and Assistant unable", cond := ["Secretary and Assistant unable due to death, resignation, disability"], quote := "Financial Clerk of the Senate shall be deemed" }] }],
-    worded := [none] }
-
-noncomputable def c_s6533 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6533»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6533», "", none⟩, rules := [{ kind := .effect, who := "Assistant Secretary of the Senate", what := "act as Secretary upon death, resignation, or disability of Secretary", quote := "Assistant Secretary of the Senate shall act as Secretary" },
-        { kind := .definition, who := "disabled", what := "period Leaders and President pro tempore jointly certify inability to perform", quote := "Secretary of the Senate shall be considered as disabled" },
-        { kind := .effect, who := "Assistant Secretary of the Senate", what := "act as Secretary during Secretary's designated written absence", cond := ["Secretary makes written designation of absence"], quote := "Assistant Secretary shall act during such absence" },
-        { kind := .effect, who := "designation of absence", what := "revocable in writing, or revoked on death, resignation, or disability", quote := "designation may be revoked in writing" }] }],
-    worded := [none] }
-
-noncomputable def c_s6534 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6534»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6534», "", none⟩, rules := [{ kind := .effect, who := "Assistant Secretary of the Senate", what := "maximum annual rate of compensation not to exceed $39,000", amt := "$39,000", quote := "maximum annual rate of compensation not to exceed $39,000" }] }],
-    worded := [none] }
-
-noncomputable def c_s6535 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6535»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6535», "", none⟩, rules := [{ kind := .effect, who := "Parliamentarian of the Senate", what := "maximum annual rate of compensation not to exceed $39,000", amt := "$39,000", quote := "maximum annual rate of compensation not to exceed $39,000" }] }],
-    worded := [none] }
-
-noncomputable def c_s6536 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6536»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6536», "", none⟩, rules := [{ kind := .effect, who := "Financial Clerk of the Senate", what := "maximum annual rate of compensation not to exceed $39,000", amt := "$39,000", quote := "maximum annual rate of compensation not to exceed $39,000" }] }],
-    worded := [none] }
-
-noncomputable def c_s6538 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6538»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6538», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "employ necessary administrative assistants to carry out Act", quote := "authorized to employ such administrative assistants" }] }],
-    worded := [none] }
-
-noncomputable def c_s6539 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6539»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6539», "", none⟩, rules := [{ kind := .effect, who := "statutory positions in Office of Secretary", what := "statutory positions abolished except specified leadership positions", when := "October 1, 1981", quote := "all statutory positions in the Office of the Secretary" },
-        { kind := .power, who := "Secretary of the Senate", what := "establish positions, appoint, and fix compensation of employees", exc := ["rate exceeds Secretary's rate minus $1,000", "contingent fund positions"], quote := "authorized to establish such number of positions" }] }],
-    worded := [none] }
-
-noncomputable def c_s6540 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6540»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6540», "", none⟩, rules := [{ kind := .effect, who := "specific rate of compensation", what := "considered maximum rate of compensation for position under Secretary", quote := "considered as the maximum rate of compensation" },
-        { kind := .power, who := "Secretary of the Senate", what := "adjust compensation rate of individual not exceeding maximum rate", quote := "authorized to adjust the rate of compensation" }] }],
-    worded := [none] }
-
-noncomputable def c_s6541 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6541»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6541», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "expend contingent funds to obtain professional archivist from GSA", exc := ["without consent of GSA and Rules Committee"], when := "each fiscal year beginning fiscal year 1982", quote := "authorized to expend from the contingent fund" }] }],
-    worded := [none] }
-
-noncomputable def c_s6542 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6542»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6542», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "designate Disbursing Office employees in writing to administer oaths", when := "on and after November 1, 1973", quote := "authorized to designate, in writing, employees" },
-        { kind := .permission, who := "designated employee", what := "administer oaths and affirmations during designation period", quote := "employee may administer such oaths and affirmations" }] }],
-    worded := [none] }
-
-noncomputable def c_s6543 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6543»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6543», "", none⟩, rules := [{ kind := .effect, who := "reporters of debates in Office of Secretary", what := "designated official reporters of debates of the Senate", quote := "designated the official reporters of debates" }] }],
-    worded := [none] }
-
-noncomputable def c_s6544 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6544»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6544», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "employ substitute and temporary reporters and transcribers", when := "on and after June 5, 1981", quote := "authorized to employ, by contract or otherwise" },
-        { kind := .prohibition, who := "Secretary of the Senate", what := "employ temporary reporters or transcribers over 90 days per fiscal year", amt := "90 days", quote := "no temporary reporters of debates or expert" },
-        { kind := .procedure, who := "Secretary of the Senate", what := "pay from Senate contingent fund upon approved vouchers", quote := "payments made under authority of this section" }] }],
-    worded := [none] }
-
-noncomputable def c_s6561 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6561»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6561», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "make advance payments under contracts or agreements without regard to restrictions", when := "fiscal year 1998 and thereafter", refs := [⟨UsLaw.Usc.T2.«s6561», "b", some 1⟩, ⟨UsLaw.Usc.T2.«s6561», "c", some 2⟩], quote := "authorized to make advance payments under a contract" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6561», "b", some 1⟩, rules := [{ kind := .procedure, who := "Secretary of the Senate", what := "advance payment must accord with Rules and Administration regulations", refs := [⟨UsLaw.Usc.T2.«s6561», "a", some 0⟩], quote := "made in accordance with regulations issued" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6561», "c", some 2⟩, rules := [{ kind := .effect, who := "Secretary of the Senate", what := "authority under subsection (a) not effective until regulations issued", refs := [⟨UsLaw.Usc.T2.«s6561», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s6561», "b", some 1⟩], quote := "authority granted by subsection (a) shall not take effect" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s6562 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6562»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6562», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "transfer funds between available appropriations with Appropriations Committee approval", when := "each fiscal year beginning October 1, 1982", quote := "authorized to make such transfers between appropriations" }] }],
-    worded := [none] }
-
-noncomputable def c_s6563 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6563»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6563», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "establish procedures to pay expenses from multiyear appropriations", cond := ["approved by Senate Committee on Appropriations"], quote := "may establish procedures for the payment of expenses" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6563», "b", some 1⟩, rules := [{ kind := .effect, who := "section", what := "applies to fiscal year 2012 and thereafter", when := "fiscal year 2012 and thereafter", quote := "apply to fiscal year 2012 and each fiscal year thereafter" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s6564 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6564»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6564», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "incur official travel expenses", quote := "authorized to incur official travel expenses" },
-        { kind := .power, who := "Secretary of the Senate", what := "advance up to $1,000 travel funds to designated employee", amt := "$1,000", quote := "authorized to advance, in his discretion" },
-        { kind := .duty, who := "designated employee", what := "furnish detailed voucher and settle advance as soon as practicable", quote := "furnish to the Secretary a detailed voucher" },
-        { kind := .procedure, who := "Secretary of the Senate", what := "payments made from Contingent Expenses Miscellaneous Items upon approved vouchers", quote := "Payments to carry out the provisions" }] }],
-    worded := [none] }
-
-noncomputable def c_s6565 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6565»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6565», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "advance up to $1,500 travel funds under FECA duties", amt := "$1,500", quote := "advance, in his discretion, to any designated employee" },
-        { kind := .duty, who := "designated employee", what := "furnish detailed voucher and settle advance as soon as practicable", quote := "furnish to the Secretary a detailed voucher" }] }],
-    worded := [none] }
-
-noncomputable def c_s6566 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6566»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6566», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "procure technical support, consultant services, agency personnel, incur travel", when := "from and after July 1, 1972", quote := "authorized, from and after July 1, 1972" },
-        { kind := .procedure, who := "Secretary of the Senate", what := "payments made from Miscellaneous Items upon approved vouchers", quote := "Payments to carry out the provisions of this paragraph" },
-        { kind := .duty, who := "Secretary of the Senate", what := "cover all FECA receipts into Treasury as miscellaneous receipts", quote := "All sums received by the Secretary under authority" }] }],
-    worded := [none] }
-
-noncomputable def c_s6567 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6567»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6567», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "use up to $50,000 contingent funds for foreign parliamentary responsibilities", when := "on and after July 11, 1987", amt := "$50,000 per fiscal year", quote := "authorized to use any available funds" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6567», "b", some 1⟩, rules := [{ kind := .effect, who := "a", what := "effective for expenditures for fiscal years ending after September 30, 1986", when := "fiscal years ending after September 30, 1986", refs := [⟨UsLaw.Usc.T2.«s6567», "a", some 0⟩], quote := "provisions of subsection (a) shall be effective" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6567», "c", some 2⟩, rules := [{ kind := .procedure, who := "Senate", what := "transfer up to $15,000 to expense allowance account upon Secretary request", amt := "$15,000 per fiscal year", refs := [⟨UsLaw.Usc.T2.«s6567», "a", some 0⟩], quote := "there shall be transferred any amount of funds" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s6568 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6568»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6568», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "reimburse clearing banks from contingent fund of Senate", quote := "authorized to reimburse any bank which clears items" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6568», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "prescribe check cashing regulations for Disbursing Office", quote := "authorized to prescribe such regulations as he deems necessary" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6568», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "withhold employee indebtedness to Senate from disbursed amounts", cond := ["employee fails to pay indebtedness to Senate"], quote := "authorized to withhold the amount of the indebtedness" },
-        { kind := .effect, who := "Senate", what := "credit appropriate account with amount withheld", quote := "appropriate account shall be credited in an amount" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s6572 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6572»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6572», "", none⟩, rules := [{ kind := .procedure, who := "Senate", what := "purchases of stationery and folding materials made per referenced provision", quote := "Purchases of stationery and materials for folding" },
-        { kind := .duty, who := "Senate", what := "file purchase contracts and bonds with Committee on Rules and Administration", quote := "All contracts and bonds for purchases made" }] }],
-    worded := [none] }
-
-noncomputable def c_s6573 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6573»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6573», "", none⟩, rules := [{ kind := .establishment, who := "Senate", what := "establish revolving fund within Contingent Fund for stationery", quote := "There is established within the Contingent Fund" },
-        { kind := .effect, who := "revolving fund", what := "moneys available until expended for stationery purposes", exc := ["unexpended officer balances", "unallocated allowances"], quote := "Any moneys in the fund shall be available until expended" },
-        { kind := .procedure, who := "Secretary of the Senate", what := "disbursements made upon approved vouchers", quote := "Disbursements from the fund shall be made upon vouchers" }] }],
-    worded := [none] }
-
-noncomputable def c_s6574 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6574»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6574», "a", some 0⟩, rules := [{ kind := .establishment, who := "Senate", what := "establish Senate Office of Public Records Revolving Fund", quote := "There is established in the Treasury of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6574», "b", some 1⟩, rules := [{ kind := .duty, who := "Senate Office of Public Records", what := "deposit receipts from fees and charges into revolving fund", when := "on and after October 1, 1989", quote := "All moneys received on and after October 1, 1989" },
-        { kind := .effect, who := "revolving fund", what := "moneys available without fiscal year limitation for office operations", quote := "Moneys in the revolving fund shall be available without fiscal year limitation" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6574», "c", some 2⟩, rules := [{ kind := .procedure, who := "Secretary of the Senate", what := "disbursements made upon approved vouchers", quote := "Disbursements from the revolving fund shall be made upon vouchers" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6574», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "prescribe regulations to carry out section", quote := "authorized to prescribe such regulations as may be necessary" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6574», "e", some 4⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "transfer up to $30,000 from 1990 Miscellaneous Items for capital", when := "fiscal year 1990", amt := "$30,000", quote := "authorized to transfer, from moneys appropriated for fiscal year 1990" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s6575 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6575»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6575», "", none⟩, rules := [{ kind := .right, who := "Secretary of the Senate", what := "receive 10 cents per 100 words for journal extracts", exc := ["required by US officer for official duties"], amt := "$0.10 per sheet", quote := "entitled, for transcribing and certifying extracts" }] }],
-    worded := [none] }
-
-noncomputable def c_s6576 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6576»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6576», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "establish Senate Gift Shop for gift sales", quote := "authorized to establish a Senate Gift Shop" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6576», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "deposit gift shop receipts into revolving fund", refs := [⟨UsLaw.Usc.T2.«s6576», "c", some 2⟩], quote := "shall be deposited in the revolving fund" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6576», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s6576», "c/1", some 3⟩, rules := [{ kind := .establishment, who := "Treasury of the United States", what := "Senate Gift Shop Revolving Fund", quote := "established in the Treasury of the United" },
-        { kind := .effect, who := "Senate Gift Shop Revolving Fund", what := "consist of all amounts from gift shop", quote := "The fund shall consist of all amounts" },
-        { kind := .effect, who := "moneys in the fund", what := "available without fiscal year limitation for operations", quote := "available without fiscal year limitation for disbursement" },
-        { kind := .permission, who := "Secretary of the Senate", what := "reimburse Senate appropriations account for employee salaries", quote := "may be used by the Secretary of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6576», "c/2", some 4⟩, rules := [{ kind := .permission, who := "Secretary of the Senate", what := "transfer net profits to Capitol Preservation Fund", quote := "may transfer from the fund to the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6576», "c/3", some 5⟩, rules := [{ kind := .permission, who := "Secretary of the Senate", what := "transfer holiday ornament proceeds to Child Care Center", quote := "may transfer from the fund to the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6576», "d", some 6⟩, rules := [{ kind := .exemption, who := "activity under this section", what := "exempt from Capitol Grounds sale or solicitation prohibition", quote := "shall not be applicable to any activity" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6576», "e", some 7⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "transfer sum from Stationery Revolving Fund to fund", amt := "not to exceed $300,000", quote := "authorized to transfer, from moneys in the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6576», "f", some 8⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "expend from appropriations account for initial expenses", when := "upon October 6, 1992", refs := [⟨UsLaw.Usc.T2.«s6576», "a", some 0⟩], quote := "authorized, upon October 6, 1992, to" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6576», "g", some 9⟩, rules := [{ kind := .procedure, who := "Secretary of the Senate", what := "make disbursements from fund upon approved vouchers", quote := "Disbursements from the fund shall be made" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6576», "h", some 10⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "prescribe regulations to carry out section", quote := "authorized to prescribe such regulations as may" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s6577 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6577»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6577», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "oversee development and implementation of legislative information system", quote := "shall oversee the development and implementation of" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6577», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "consult and work with House officers and employees", quote := "shall consult and work with officers and" },
-        { kind := .duty, who := "agencies and departments", what := "provide cooperation consultation and assistance as requested", quote := "shall provide cooperation, consultation, and assistance" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6577», "c", some 2⟩, rules := [{ kind := .permission, who := "Secretary of the Senate", what := "use specified 1995 appropriations through September 30 2000", when := "through September 30, 2000", quote := "may, with the approval of the Committee" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6577», "d", some 3⟩, rules := [{ kind := .power, who := "Committee on Rules and Administration of the Senate", what := "prescribe regulations to carry out section", quote := "may prescribe such regulations as may be" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6577», "e", some 4⟩, rules := [{ kind := .effect, who := "section", what := "effective for fiscal years on or after October 1 1996", when := "on or after October 1, 1996", quote := "shall be effective for fiscal years beginning" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s6578 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6578»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6578», "a", some 0⟩, rules := [{ kind := .establishment, who := "contingent fund of the Senate", what := "Senate Leader’s Lecture Series", quote := "established the Senate Leader’s Lecture Series" },
-        { kind := .effect, who := "expenses of lecture series", what := "paid from Secretary account up to annual limit", amt := "not to exceed $30,000", quote := "shall be paid from the appropriations account" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6578», "b", some 1⟩, rules := [{ kind := .effect, who := "payments for expenses", what := "cover speaker travel subsistence per diem receptions hospitality", quote := "Payments for expenses in connection with the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6578», "c", some 2⟩, rules := [{ kind := .procedure, who := "Secretary of the Senate", what := "make payments on approved vouchers", quote := "shall be made on vouchers approved by" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6578», "d", some 3⟩, rules := [{ kind := .effect, who := "section", what := "effective on and after October 1 1997", when := "on and after October 1, 1997", quote := "effective on and after October 1, 1997" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s6592 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6592»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6592», "", none⟩, rules := [{ kind := .prohibition, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "receive no fees or compensation other than salary", quote := "shall receive, directly or indirectly, no fees" }] }],
-    worded := [none] }
-
-noncomputable def c_s6593 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6593»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6593», "", none⟩, rules := [{ kind := .duty, who := "Deputy Sergeant at Arms and Doorkeeper", what := "act as Sergeant at Arms upon death resignation disability", exc := ["new officer qualified", "disability ended"], quote := "shall act as Sergeant at Arms and" },
-        { kind := .definition, who := "disabled", what := "certified unable to perform duties by Leaders and President Pro Tempore", quote := "considered as disabled only during such period" },
-        { kind := .duty, who := "Deputy Sergeant at Arms and Doorkeeper", what := "act during absence of Sergeant at Arms", quote := "shall act during such absence as the" }] }],
-    worded := [none] }
-
-noncomputable def c_s6594 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6594»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6594», "", none⟩, rules := [{ kind := .power, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "fix Deputy compensation up to Assistant Secretary cap", when := "effective August 1, 1979", quote := "may fix the compensation of the Deputy" }] }],
-    worded := [none] }
-
-noncomputable def c_s6595 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6595»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6595», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s6595», "1", some 0⟩, rules := [{ kind := .effect, who := "Administrative Assistant compensation", what := "maximum annual rate same as highest Senator office employee", when := "effective August 1, 1979", quote := "maximum annual rate of compensation of the" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6595», "2", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s6596 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6596»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6596», "", none⟩, rules := [{ kind := .power, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "employ personnel at daily rates of compensation", quote := "authorized to employ personnel at daily rates" },
-        { kind := .prohibition, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "pay daily rate exceeding standing committee per diem equivalent", quote := "no individual so employed shall be paid" },
-        { kind := .procedure, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "pay from account upon approved vouchers", quote := "payments under authority of this section shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s6597 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6597»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6597», "", none⟩, rules := [{ kind := .effect, who := "statutory positions in Office", what := "abolished effective October 1 1981", exc := ["Sergeant at Arms", "Deputy", "Administrative Assistant"], when := "effective October 1, 1981", quote := "all statutory positions in the Office of" },
-        { kind := .power, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "establish positions appoint and fix employee compensation", when := "effective October 1, 1981", quote := "authorized to establish such number of positions" },
-        { kind := .prohibition, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "pay annual compensation exceeding $1,000 less than own rate", amt := "$1,000", quote := "shall not, for any period of time," },
-        { kind := .effect, who := "positions authorized by statute", what := "unaffected if compensation paid from Senate contingent fund", quote := "nothing in this section shall be construed" }] }],
-    worded := [none] }
-
-noncomputable def c_s6598 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6598»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6598», "", none⟩, rules := [{ kind := .power, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "designate employees to approve vouchers payroll personnel actions", quote := "may designate one or more employees in" },
-        { kind := .duty, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "notify Rules and Administration Committee in writing of designation", when := "immediately", quote := "shall immediately notify the Committee on Rules" },
-        { kind := .effect, who := "approval by designee", what := "deemed approved by Sergeant at Arms", exc := ["designation revoked and written notice given"], quote := "deemed and held to be approved by" }] }],
-    worded := [none] }
-
-noncomputable def c_s6599 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6599»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6599», "", none⟩, rules := [{ kind := .power, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "expend from account not to exceed $300,000 annually", amt := "not to exceed $300,000", refs := [⟨UsLaw.Usc.T2.«s6599», "1", some 0⟩, ⟨UsLaw.Usc.T2.«s6599», "2", some 1⟩], quote := "authorized to expend from the account for" },
-        { kind := .procedure, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "make payments upon approved vouchers", quote := "Payments made under this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6599», "1", some 0⟩, rules := [{ kind := .power, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "procure temporary services of individual consultants or organizations", cond := ["prior consent of Rules Committee"], quote := "procurement of the services, on a temporary" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6599», "2", some 1⟩, rules := [{ kind := .power, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "use agency personnel on reimbursable basis", cond := ["prior consent of department and Rules Committee"], quote := "use on a reimbursable basis (with" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s6611 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6611»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6611», "a", some 0⟩, rules := [{ kind := .power, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "transfer sums to expenses appropriations account", cond := ["approved by Senate Appropriations Committee"], quote := "authorized, with the approval of the Senate" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6611», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s6611», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s6611», "b/1/A", some 3⟩, rules := [{ kind := .definition, who := "Fund", what := "Sergeant at Arms Business Continuity and Disaster Recovery Fund", refs := [⟨UsLaw.Usc.T2.«s6611», "b/2", some 5⟩], quote := "the term “Fund” means the Sergeant" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6611», "b/1/B", some 4⟩, rules := [{ kind := .definition, who := "Sergeant at Arms", what := "Sergeant at Arms and Doorkeeper of the Senate", quote := "the term “Sergeant at Arms” means" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6611», "b/2", some 5⟩, rules := [{ kind := .establishment, who := "Contingent Expenses of the Senate", what := "Sergeant at Arms Business Continuity and Disaster Recovery Fund", quote := "established under the heading “Contingent Expenses" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6611», "b/3", some 6⟩, rules := [{ kind := .effect, who := "amounts in Fund", what := "available to Sergeant at Arms for continuity and recovery", quote := "Amounts in the Fund shall be available" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6611», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s6611», "b/4/A", some 8⟩, rules := [{ kind := .power, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "transfer expired unobligated balances to Fund", exc := ["subparagraph (C) applies"], refs := [⟨UsLaw.Usc.T2.«s6611», "b/4/C", some 10⟩], quote := "may be transferred by the Sergeant at" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6611», "b/4/B", some 9⟩, rules := [{ kind := .effect, who := "transferred amounts", what := "remain available until expended", refs := [⟨UsLaw.Usc.T2.«s6611», "b/4/A", some 8⟩], quote := "Amounts transferred under subparagraph (A) shall" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6611», "b/4/C", some 10⟩, rules := [{ kind := .duty, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "give written notice to Appropriations Committee before transfer", when := "not later than 15 days before", refs := [⟨UsLaw.Usc.T2.«s6611», "b/4/A", some 8⟩], quote := "shall submit to the Committee on Appropriations" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6611», "b/4/D", some 11⟩, rules := [{ kind := .effect, who := "transfer authority", what := "applies to fiscal year 2022 and thereafter", when := "fiscal year 2022, or any fiscal year thereafter", refs := [⟨UsLaw.Usc.T2.«s6611», "b/4", some 7⟩], quote := "authority to transfer amounts under this paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6611», "b/5", some 12⟩, rules := [{ kind := .appropriation, who := "Sergeant at Arms Business Continuity and Disaster Recovery Fund", what := "authorized sums for fiscal year 2022 and thereafter", when := "fiscal year 2022 and each fiscal year thereafter", quote := "authorized to be appropriated to the Fund" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s6612 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6612»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6612», "", none⟩, rules := [{ kind := .power, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "incur official travel expenses during each fiscal year", quote := "authorized to incur official travel expenses during" },
-        { kind := .power, who := "Secretary of the Senate", what := "advance sums for official travel expenses", cond := ["approved by Sergeant at Arms", "per Rules regulations"], quote := "authorized to advance to the Sergeant at" },
-        { kind := .effect, who := "receipt for advance", what := "passed by accounting officers as full sufficient voucher", quote := "receipt of any such sum so advanced" },
-        { kind := .duty, who := "traveler", what := "furnish detailed expense voucher and settle advance", when := "as soon as practicable", quote := "duty of the traveler, as soon as" },
-        { kind := .procedure, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "make travel payments from account on approved vouchers", quote := "Payments under this section shall be made" }] }],
-    worded := [none] }
-
-noncomputable def c_s6613 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6613»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6613», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "advance extraordinary expense sums to Sergeant at Arms", when := "on and after July 31, 1958", amt := "not exceeding $4,000", quote := "authorized, in his discretion, to advance" }] }],
-    worded := [none] }
-
-noncomputable def c_s6614 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6614»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6614», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "advance office expense funds as requested", amt := "up to $1,000 per advance; aggregate $10,000 annually", quote := "Secretary of the Senate shall advance to" },
-        { kind := .duty, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "submit detailed voucher to replenish expended funds", when := "whenever necessary", quote := "detailed voucher shall be submitted to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s6615 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6615»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6615», "", none⟩, rules := [{ kind := .effect, who := "prior deposit directives", what := "deemed to direct credit to Sergeant at Arms account", when := "on and after October 1, 1983", quote := "deemed to direct him to deposit such" }] }],
-    worded := [none] }
-
-noncomputable def c_s6616 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6616»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6616», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s6616», "a/1", some 1⟩, rules := [{ kind := .power, who := "Sergeant at Arms of the Senate and agency head", what := "enter into memorandum of understanding for emergency support", cond := ["consistent with Senate Procurement Regulations"], refs := [⟨UsLaw.Usc.T2.«s6616», "a/3", some 3⟩], quote := "may enter into a memorandum of understanding" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6616», "a/2", some 2⟩, rules := [{ kind := .power, who := "Sergeant at Arms of the Senate and agency head", what := "take actions necessary to carry out memorandum", refs := [⟨UsLaw.Usc.T2.«s6616», "a/1", some 1⟩], quote := "may take any action necessary to carry" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6616», "a/3", some 3⟩, rules := [{ kind := .effect, who := "memorandum of understanding", what := "must be consistent with Senate Procurement Regulations", refs := [⟨UsLaw.Usc.T2.«s6616», "a/1", some 1⟩], quote := "consistent with the Senate Procurement Regulations" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6616», "b", some 4⟩, rules := [{ kind := .power, who := "Sergeant at Arms of the Senate", what := "incur obligations and make expenditures for emergency support", cond := ["necessary to respond to life/property emergencies"], quote := "may incur obligations and make expenditures for" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6616», "c", some 5⟩, rules := [{ kind := .effect, who := "section", what := "applies to fiscal year 2002 and thereafter", when := "fiscal year 2002 and each succeeding fiscal year", quote := "shall apply with respect to fiscal year" }] }],
+      { loc := ⟨UsLaw.Usc.T2.«s661b», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "coordinate estimates and consult with administering agencies", quote := "responsible for coordinating the estimates required" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661b», "b", some 1⟩, rules := [{ kind := .power, who := "Director", what := "delegate cost estimation authority to agencies under written guidelines", quote := "may delegate to agencies authority to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661b», "c", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "consult with Director of CBO in developing estimation guidelines", quote := "Director shall consult with the Director" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661b», "d", some 3⟩, rules := [{ kind := .duty, who := "Director and Director of CBO", what := "coordinate development of data and annually review loan performance", quote := "coordinate the development of more accurate" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661b», "e", some 4⟩, rules := [{ kind := .duty, who := "Director", what := "review historical data and develop estimates converting to credit reform", quote := "review, to the extent possible, historical" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661b», "f", some 5⟩, rules := [{ kind := .duty, who := "Director and Director of CBO", what := "analyze and report to Congress on administrative costs", when := "by January 31, 1992", quote := "each analyze and report to Congress" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s6617 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6617»,
+noncomputable def c_s661c : Coverage :=
+  { sec := UsLaw.Usc.T2.«s661c»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6617», "a", some 0⟩, rules := [{ kind := .effect, who := "Sergeant-at-Arms and Doorkeeper of the Senate", what := "same law enforcement authority as Capitol Police", cond := ["qualifications in subsection (b) met"], refs := [⟨UsLaw.Usc.T2.«s6617», "b", some 1⟩], quote := "shall have the same law enforcement" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6617», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T2.«s6617», "b/1", some 2⟩, rules := [{ kind := .definition, who := "law enforcement qualifications", what := "minimum 5 years experience as law enforcement officer", refs := [⟨UsLaw.Usc.T2.«s6617», "a", some 0⟩], quote := "minimum of 5 years of experience" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6617», "b/2", some 3⟩, rules := [{ kind := .definition, who := "law enforcement qualifications", what := "current firearms certification by Federal or equivalent entity", refs := [⟨UsLaw.Usc.T2.«s6617», "a", some 0⟩], quote := "Current certification in the use of firearms" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6617», "b/3", some 4⟩, rules := [{ kind := .definition, who := "law enforcement qualifications", what := "any other firearms qualification required for Capitol Police", refs := [⟨UsLaw.Usc.T2.«s6617», "a", some 0⟩], quote := "Any other firearms qualification required for members" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6617», "c", some 5⟩, rules := [{ kind := .power, who := "Committee on Rules and Administration of the Senate", what := "prescribe regulations to carry out section", quote := "shall have authority to prescribe regulations to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Usc.T2.«s661c», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "reflect costs of direct loan and guarantee programs in budget", when := "beginning with fiscal year 1992", quote := "President’s budget shall reflect the costs" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661c», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "incur direct loan obligations or guarantee commitments without appropriations authority", exc := ["b/1", "b/2", "b/3"], when := "fiscal year 1992 and thereafter", refs := [⟨UsLaw.Usc.T2.«s661c», "b/1", some 2⟩, ⟨UsLaw.Usc.T2.«s661c», "b/2", some 3⟩, ⟨UsLaw.Usc.T2.«s661c», "b/3", some 4⟩], quote := "only to the extent that" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661c», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661c», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661c», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661c», "c", some 5⟩, rules := [{ kind := .exemption, who := "direct loan or loan guarantee program", what := "subsections (b) and (e) do not apply", cond := ["program constitutes an entitlement or CCC credit program"], refs := [⟨UsLaw.Usc.T2.«s661c», "b", some 1⟩, ⟨UsLaw.Usc.T2.«s661c», "e", some 12⟩, ⟨UsLaw.Usc.T2.«s661c», "c/1", some 6⟩, ⟨UsLaw.Usc.T2.«s661c», "c/2", some 7⟩], quote := "Subsections (b) and (e) shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661c», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661c», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661c», "d", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661c», "d/1", some 9⟩, rules := [{ kind := .effect, who := "authority to obligate or modify", what := "constitutes new budget authority equal to cost of loan or guarantee", quote := "shall constitute new budget authority in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661c», "d/2", some 10⟩, rules := [{ kind := .duty, who := "Federal agency", what := "pay outlays from credit program account into financing account", quote := "shall be paid from the credit" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661c», "d/3", some 11⟩, rules := [{ kind := .effect, who := "collections and payments of financing accounts", what := "constitute a means of financing", quote := "shall be a means of financing" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661c», "e", some 12⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "modify direct loan or guarantee increasing costs without advance budget authority", quote := "shall not be modified in a" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661c», "f", some 13⟩, rules := [{ kind := .effect, who := "reestimates", what := "difference displayed in distinct subaccount and funded by permanent indefinite authority", quote := "permanent indefinite authority for these reestimates" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661c», "g", some 14⟩, rules := [{ kind := .duty, who := "Federal agency", what := "display administrative funding in separately identified subaccounts with program cost", quote := "displayed as distinct and separately identified" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
-noncomputable def c_s6618 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6618»,
+noncomputable def c_s661d : Coverage :=
+  { sec := UsLaw.Usc.T2.«s661d»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6618», "", none⟩, rules := [{ kind := .power, who := "Sergeant at Arms", what := "enter into multi-year contracts for data processing", cond := ["approved by Committee on Rules and Administration"], quote := "authorized to enter into multi-year contracts" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Federal agency", what := "authorized sums necessary to pay direct loan or guarantee costs", quote := "authorized to be appropriated to each" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "b", some 1⟩, rules := [{ kind := .power, who := "President", what := "establish non-budgetary financing accounts as appropriate", quote := "authorized to establish such non-budgetary accounts" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "conduct financing transactions with financing accounts at statutory interest rates", quote := "Secretary of the Treasury shall borrow" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "d/1", some 4⟩, rules := [{ kind := .permission, who := "Federal agency", what := "use liquidating accounts only for specified pre-October 1, 1991 obligations", refs := [⟨UsLaw.Usc.T2.«s661d», "d/1/A", some 5⟩, ⟨UsLaw.Usc.T2.«s661d», "d/1/B", some 6⟩, ⟨UsLaw.Usc.T2.«s661d», "d/1/C", some 7⟩, ⟨UsLaw.Usc.T2.«s661d», "d/1/D", some 8⟩, ⟨UsLaw.Usc.T2.«s661d», "d/1/E", some 9⟩, ⟨UsLaw.Usc.T2.«s661d», "d/1/F", some 10⟩, ⟨UsLaw.Usc.T2.«s661d», "d/1/G", some 11⟩, ⟨UsLaw.Usc.T2.«s661d», "d/1/H", some 14⟩], quote := "available only for payments resulting from" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "d/1/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "d/1/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "d/1/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "d/1/D", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "d/1/E", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "d/1/F", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "d/1/G", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "d/1/G/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "d/1/G/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "d/1/H", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "d/2", some 15⟩, rules := [{ kind := .duty, who := "Federal agency", what := "use credited amounts within year and transfer unobligated balances to receipts", when := "end of fiscal year", quote := "transferred to miscellaneous receipts as soon" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "d/3", some 16⟩, rules := [{ kind := .effect, who := "liquidating accounts", what := "permanent, indefinite authority provided if funds insufficient", quote := "permanent, indefinite authority to make any" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "e", some 17⟩, rules := [{ kind := .appropriation, who := "existing accounts", what := "authorized sums necessary for salaries and expenses", quote := "authorized to be appropriated to existing" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "f", some 18⟩, rules := [{ kind := .other, who := "direct loan or loan guarantee", what := "section does not authorize or require private reinsurance", quote := "Nothing in this subchapter shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661d», "g", some 19⟩, rules := [{ kind := .other, who := "Federal agency", what := "agency authority to determine eligibility and assistance is unchanged", quote := "Nothing in this subchapter shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
-noncomputable def c_s6619 : Coverage :=
-  { sec := UsLaw.Usc.T2.«s6619»,
+noncomputable def c_s661e : Coverage :=
+  { sec := UsLaw.Usc.T2.«s661e»,
     items := [
-      { loc := ⟨UsLaw.Usc.T2.«s6619», "", none⟩, rules := [{ kind := .power, who := "Sergeant at Arms and Doorkeeper of the Senate", what := "contract for advance payments for computer programming", cond := ["approved by Committee on Rules and Administration"], when := "on and after July 6, 1981", quote := "authorized to enter into contracts which provide" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T2.«s661e», "a", some 0⟩, rules := [{ kind := .exemption, who := "specified entities", what := "subchapter does not apply to specified credit or insurance activities", quote := "This subchapter shall not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661e», "b", some 1⟩, rules := [{ kind := .duty, who := "Director and Director of CBO", what := "study accounting for deposit insurance and report to President and Congress", when := "on or before May 31, 1991", quote := "Each Director shall report findings and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661e», "c", some 2⟩, rules := [{ kind := .right, who := "OMB and CBO", what := "access to all agency data facilitating studies", refs := [⟨UsLaw.Usc.T2.«s661e», "b", some 1⟩], quote := "shall have access to all agency" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s661f : Coverage :=
+  { sec := UsLaw.Usc.T2.«s661f»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s661f», "a", some 0⟩, rules := [{ kind := .effect, who := "this subchapter", what := "supersedes inconsistent pre-November 5, 1990 laws without establishing credit limitation", quote := "shall supersede, modify, or repeal any" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s661f», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "credit pre-October 1, 1991 collections to liquidating accounts and transfer excess", quote := "Collections resulting from direct loans obligated" }] }],
+    worded := [some 0, some 1] }
 
 noncomputable def c_s6620 : Coverage :=
   { sec := UsLaw.Usc.T2.«s6620»,
@@ -561,7 +242,7 @@ noncomputable def c_s6635 : Coverage :=
         { kind := .appropriation, who := "Secretary of the Senate", what := "disburse revolving fund moneys for health promotion without fiscal year limitation", refs := [⟨UsLaw.Usc.T2.«s6635», "c", some 4⟩], quote := "available without fiscal year limitation for" },
         { kind := .duty, who := "Secretary of the Senate", what := "deposit moneys over $5,000 into Treasury as miscellaneous receipts", when := "on or before December 31 annually", amt := "in excess of $5,000", refs := [⟨UsLaw.Usc.T2.«s6635», "c", some 4⟩], quote := "withdraw from the fund and deposit" }] },
       { loc := ⟨UsLaw.Usc.T2.«s6635», "d", some 5⟩, rules := [{ kind := .procedure, who := "Sergeant at Arms and Doorkeeper", what := "sign vouchers for disbursements from revolving fund", refs := [⟨UsLaw.Usc.T2.«s6635», "c", some 4⟩], quote := "vouchers signed by the Sergeant at" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s6635», "e", some 6⟩, rules := [{ kind := .exemption, who := "Senate health activities", what := "Capitol grounds sales and solicitation prohibitions do not apply", refs := [⟨UsLaw.Usc.T2.«s6635», "", none⟩], quote := "provisions of [ref] shall not be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s6635», "e", some 6⟩, rules := [{ kind := .exemption, who := "Senate health activities", what := "Capitol grounds sales and solicitation prohibitions do not apply", refs := [⟨UsLaw.Usc.T2.«s6635», "", none⟩], quote := "provisions of section 5104(c) of title 40 shall not be" }] },
       { loc := ⟨UsLaw.Usc.T2.«s6635», "f", some 7⟩, rules := [{ kind := .duty, who := "Sergeant at Arms and Doorkeeper", what := "promulgate regulations subject to approval by Rules Committee each Congress", refs := [⟨UsLaw.Usc.T2.«s6635», "", none⟩], quote := "regulations which shall be promulgated by" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
@@ -606,8 +287,1216 @@ noncomputable def c_s6654 : Coverage :=
       { loc := ⟨UsLaw.Usc.T2.«s6654», "c", some 4⟩, rules := [{ kind := .effect, who := "/us/usc/t2/s6654", what := "applies with respect to fiscal year 2004 and thereafter", when := "fiscal year 2004 and thereafter", refs := [⟨UsLaw.Usc.T2.«s6654», "", none⟩], quote := "apply with respect to fiscal year" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def all : List Coverage := [c_s6516, c_s6517, c_s6518, c_s6519, c_s6532, c_s6533, c_s6534, c_s6535, c_s6536, c_s6538, c_s6539, c_s6540, c_s6541, c_s6542, c_s6543, c_s6544, c_s6561, c_s6562, c_s6563, c_s6564, c_s6565, c_s6566, c_s6567, c_s6568, c_s6572, c_s6573, c_s6574, c_s6575, c_s6576, c_s6577, c_s6578, c_s6592, c_s6593, c_s6594, c_s6595, c_s6596, c_s6597, c_s6598, c_s6599, c_s6611, c_s6612, c_s6613, c_s6614, c_s6615, c_s6616, c_s6617, c_s6618, c_s6619, c_s6620, c_s6621, c_s6622, c_s6623, c_s6624, c_s6625, c_s6626, c_s6627, c_s6628, c_s6629, c_s6630, c_s6631, c_s6632, c_s6633, c_s6634, c_s6635, c_s6636, c_s6652, c_s6653, c_s6654]
+noncomputable def c_s681 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s681»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s681», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s681», "1", some 0⟩, rules := [{ kind := .other, who := "Congress and President", what := "Act does not assert or concede constitutional powers or limitations", quote := "asserting or conceding the constitutional powers" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s681», "2", some 1⟩, rules := [{ kind := .other, who := "President or Federal officer", what := "Act does not ratify impoundments unless pursuant to statutory authorization", quote := "ratifying or approving any impoundment" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s681», "3", some 2⟩, rules := [{ kind := .other, who := "party to litigation", what := "Act does not affect claims or defenses concerning any impoundment", quote := "affecting in any way the claims" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s681», "4", some 3⟩, rules := [{ kind := .other, who := "statutory provisions", what := "Act does not supersede laws requiring obligation of budget authority", quote := "superseding any provision of law which" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s682 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s682»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s682», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s682», "1", some 0⟩, rules := [{ kind := .definition, who := "deferral of budget authority", what := "withholding, delaying, or precluding obligation or expenditure of budget authority", refs := [⟨UsLaw.Usc.T2.«s682», "1/A", some 1⟩, ⟨UsLaw.Usc.T2.«s682», "1/B", some 2⟩], quote := "withholding or delaying the obligation or" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s682», "1/A", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s682», "1/B", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s682», "2", some 3⟩, rules := [{ kind := .definition, who := "Comptroller General", what := "Comptroller General of the United States", quote := "Comptroller General of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s682», "3", some 4⟩, rules := [{ kind := .definition, who := "rescission bill", what := "bill or joint resolution rescinding proposed budget authority within 45 days", quote := "bill or joint resolution which only" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s682», "4", some 5⟩, rules := [{ kind := .definition, who := "impoundment resolution", what := "resolution expressing disapproval of proposed deferral of budget authority", quote := "resolution of the House of Representatives" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s682», "5", some 6⟩, rules := [{ kind := .procedure, who := "Congress", what := "computation of 45-day continuous session periods and retransmittal rule", quote := "continuity of a session of the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s683 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s683»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s683», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "transmit special message to Congress specifying details of proposed rescission", refs := [⟨UsLaw.Usc.T2.«s683», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s683», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s683», "a/3", some 3⟩, ⟨UsLaw.Usc.T2.«s683», "a/4", some 4⟩, ⟨UsLaw.Usc.T2.«s683», "a/5", some 5⟩], quote := "President shall transmit to both Houses" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s683», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s683», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s683», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s683», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s683», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s683», "b", some 6⟩, rules := [{ kind := .duty, who := "Federal agency", what := "make budget authority available for obligation unless rescission bill completes", exc := ["Congress completes rescission bill within 45 days"], quote := "shall be made available for obligation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s684 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s684»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s684», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "transmit special message specifying deferral details to Congress", when := "when deferral of budget authority proposed", quote := "the President shall transmit to the House" },
+        { kind := .permission, who := "President", what := "include one or more proposed deferrals in special message", quote := "A special message may include one or more" },
+        { kind := .prohibition, who := "any person", what := "propose deferral extending beyond current fiscal year", quote := "A deferral may not be proposed for" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s684», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "specify amount of budget authority proposed to be deferred", refs := [⟨UsLaw.Usc.T2.«s684», "a", some 0⟩], quote := "the amount of the budget authority proposed" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s684», "a/2", some 2⟩, rules := [{ kind := .duty, who := "President", what := "specify accounts, departments, projects, or governmental functions involved", refs := [⟨UsLaw.Usc.T2.«s684», "a", some 0⟩], quote := "any account, department, or establishment" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s684», "a/3", some 3⟩, rules := [{ kind := .duty, who := "President", what := "specify period of time of proposed deferral", refs := [⟨UsLaw.Usc.T2.«s684», "a", some 0⟩], quote := "the period of time during which" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s684», "a/4", some 4⟩, rules := [{ kind := .duty, who := "President", what := "specify reasons and legal authority for proposed deferral", refs := [⟨UsLaw.Usc.T2.«s684», "a", some 0⟩], quote := "the reasons for the proposed deferral" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s684», "a/5", some 5⟩, rules := [{ kind := .duty, who := "President", what := "specify estimated fiscal, economic, and budgetary effects practicable", refs := [⟨UsLaw.Usc.T2.«s684», "a", some 0⟩], quote := "to the maximum extent practicable, the estimated" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s684», "a/6", some 6⟩, rules := [{ kind := .duty, who := "President", what := "specify all facts, circumstances, legal analysis, and estimated effects", refs := [⟨UsLaw.Usc.T2.«s684», "a", some 0⟩], quote := "all facts, circumstances, and considerations relating" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s684», "b", some 7⟩, rules := [{ kind := .prohibition, who := "officer or employee of the United States", what := "defer budget authority except for permissible statutory purposes", refs := [⟨UsLaw.Usc.T2.«s684», "b/1", some 8⟩, ⟨UsLaw.Usc.T2.«s684», "b/2", some 9⟩, ⟨UsLaw.Usc.T2.«s684», "b/3", some 10⟩], quote := "No officer or employee of the United" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s684», "b/1", some 8⟩, rules := [{ kind := .permission, who := "officer or employee of the United States", what := "defer budget authority to provide for contingencies", refs := [⟨UsLaw.Usc.T2.«s684», "b", some 7⟩], quote := "to provide for contingencies;" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s684», "b/2", some 9⟩, rules := [{ kind := .permission, who := "officer or employee of the United States", what := "defer budget authority to achieve savings from efficiency", refs := [⟨UsLaw.Usc.T2.«s684», "b", some 7⟩], quote := "to achieve savings made possible by" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s684», "b/3", some 10⟩, rules := [{ kind := .permission, who := "officer or employee of the United States", what := "defer budget authority as specifically provided by law", refs := [⟨UsLaw.Usc.T2.«s684», "b", some 7⟩], quote := "as specifically provided by law." }] },
+      { loc := ⟨UsLaw.Usc.T2.«s684», "c", some 11⟩, rules := [{ kind := .exemption, who := "budget authority", what := "section provisions do not apply", cond := ["proposed rescinded or reserved under specified section"], refs := [⟨UsLaw.Usc.T2.«s683», "", none⟩], quote := "The provisions of this section do not" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s685 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s685»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s685», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "transmit special message to House and Senate same day", refs := [⟨UsLaw.Usc.T2.«s683», "", none⟩, ⟨UsLaw.Usc.T2.«s684», "", none⟩], quote := "Each special message transmitted under section 683" },
+        { kind := .duty, who := "clerk or secretary", what := "receive delivery when House or Senate not in session", refs := [⟨UsLaw.Usc.T2.«s683», "", none⟩, ⟨UsLaw.Usc.T2.«s684», "", none⟩], quote := "shall be delivered to the Clerk of" },
+        { kind := .procedure, who := "Congress", what := "refer message to appropriate committee and print as document", refs := [⟨UsLaw.Usc.T2.«s683», "", none⟩, ⟨UsLaw.Usc.T2.«s684», "", none⟩], quote := "Each special message so transmitted shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s685», "b", some 1⟩, rules := [{ kind := .duty, who := "President", what := "transmit copy of special message to Comptroller General", when := "same day transmitted to House and Senate", refs := [⟨UsLaw.Usc.T2.«s683», "", none⟩, ⟨UsLaw.Usc.T2.«s684», "", none⟩], quote := "A copy of each special message transmitted" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s685», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "review message and inform Congress regarding rescission or reservation", when := "as promptly as practicable", refs := [⟨UsLaw.Usc.T2.«s685», "b", some 1⟩, ⟨UsLaw.Usc.T2.«s683», "", none⟩], quote := "in the case of a special message" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s685», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "review message and inform Congress regarding deferral and legality", when := "as promptly as practicable", refs := [⟨UsLaw.Usc.T2.«s685», "b", some 1⟩, ⟨UsLaw.Usc.T2.«s684», "", none⟩], quote := "in the case of a special message" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s685», "c", some 4⟩, rules := [{ kind := .duty, who := "President", what := "transmit supplementary message explaining revisions to Congress and Comptroller", when := "if information in special message is revised", refs := [⟨UsLaw.Usc.T2.«s685», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s685», "b", some 1⟩], quote := "the President shall transmit to both Houses" },
+        { kind := .procedure, who := "Congress", what := "deliver, refer, and print supplementary message per subsection (a)", refs := [⟨UsLaw.Usc.T2.«s685», "a", some 0⟩], quote := "Any such supplementary message shall be delivered" },
+        { kind := .duty, who := "Comptroller General", what := "promptly notify Congress of necessitated changes in submitted information", refs := [⟨UsLaw.Usc.T2.«s685», "b", some 1⟩], quote := "The Comptroller General shall promptly notify the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s685», "d", some 5⟩, rules := [{ kind := .procedure, who := "Federal Register", what := "print transmitted special or supplementary message in first issue", when := "first issue published after transmittal", refs := [⟨UsLaw.Usc.T2.«s685», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s685», "c", some 4⟩], quote := "Any special message transmitted under section 683" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s685», "e", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s685», "e/1", some 7⟩, rules := [{ kind := .duty, who := "President", what := "submit monthly cumulative report of rescissions, reservations, and deferrals", when := "not later than 10th day monthly", refs := [⟨UsLaw.Usc.T2.«s685», "e/1/A", some 8⟩, ⟨UsLaw.Usc.T2.«s685», "e/1/B", some 9⟩], quote := "The President shall submit a report to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s685», "e/1/A", some 8⟩, rules := [{ kind := .duty, who := "President", what := "list authority with transmitted rescission or reservation messages", refs := [⟨UsLaw.Usc.T2.«s685», "e/1", some 7⟩, ⟨UsLaw.Usc.T2.«s683», "", none⟩], quote := "he has transmitted a special message under" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s685», "e/1/B", some 9⟩, rules := [{ kind := .duty, who := "President", what := "list authority with transmitted deferral messages", refs := [⟨UsLaw.Usc.T2.«s685», "e/1", some 7⟩, ⟨UsLaw.Usc.T2.«s684», "", none⟩], quote := "he has transmitted a special message under" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s685», "e/2", some 10⟩, rules := [{ kind := .procedure, who := "Federal Register", what := "print cumulative report in first issue published after submission", refs := [⟨UsLaw.Usc.T2.«s685», "e/1", some 7⟩], quote := "Each report submitted under paragraph (1) shall" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s686 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s686»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s686», "a", some 0⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "report reserve or deferral to Congress upon Presidential failure", refs := [⟨UsLaw.Usc.T2.«s686», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s686», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s683», "", none⟩, ⟨UsLaw.Usc.T2.«s684», "", none⟩], quote := "the Comptroller General shall make a report" },
+        { kind := .effect, who := "report of Comptroller General", what := "treated as special message transmitted by President", refs := [⟨UsLaw.Usc.T2.«s682», "", none⟩, ⟨UsLaw.Usc.T2.«s683», "", none⟩, ⟨UsLaw.Usc.T2.«s684», "", none⟩, ⟨UsLaw.Usc.T2.«s688», "", none⟩], quote := "such report shall be considered a special" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s686», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "report if officer is to establish reserve or defer", refs := [⟨UsLaw.Usc.T2.«s686», "a", some 0⟩], quote := "is to establish a reserve or proposes" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s686», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "report if officer ordered, permitted, or approved reserve or deferral", refs := [⟨UsLaw.Usc.T2.«s686», "a", some 0⟩], quote := "has ordered, permitted, or approved the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s686», "b", some 3⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "report to Congress reasons regarding incorrectly classified special message", refs := [⟨UsLaw.Usc.T2.«s683», "", none⟩, ⟨UsLaw.Usc.T2.«s684», "", none⟩], quote := "the Comptroller General shall make a report" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s687 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s687»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s687», "", none⟩, rules := [{ kind := .power, who := "Comptroller General", what := "bring civil action in D.D.C. to compel obligation", exc := ["25 days continuous session elapsed after filing statement"], scope := "D.D.C.", quote := "the Comptroller General is hereby expressly empowered" },
+        { kind := .power, who := "United States District Court for the District of Columbia", what := "enter decree, judgment, or order making budget authority available", scope := "D.D.C.", quote := "such court is hereby expressly empowered" }] }],
+    worded := [none] }
+
+noncomputable def c_s688 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s688»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s688», "a", some 0⟩, rules := [{ kind := .procedure, who := "Congress", what := "refer rescission bill or impoundment resolution to appropriate committee", quote := "Any rescission bill introduced with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "b/1", some 2⟩, rules := [{ kind := .right, who := "Member of Congress", what := "move to discharge committee from bill or resolution", when := "after 25 calendar days continuous session", quote := "it is in order to move either" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "Member of Congress", what := "regulate eligibility, privileged status, debate, and motions on discharge", amt := "max 1 hour debate", quote := "A motion to discharge may be made" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "House of Representatives", what := "motion to proceed to consideration is privileged and nondebatable", when := "after committee reported or discharged", scope := "House of Representatives", quote := "it shall at any time thereafter be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "House of Representatives", what := "limit debate to 2 hours and restrict amendments and reconsideration", amt := "max 2 hours debate", scope := "House of Representatives", quote := "Debate on a rescission bill or impoundment" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "House of Representatives", what := "decide motions to postpone or proceed without debate", scope := "House of Representatives", quote := "Motions to postpone, made with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "House of Representatives", what := "decide appeals from Chair's decisions without debate", scope := "House of Representatives", quote := "All appeals from the decisions of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "c/5", some 9⟩, rules := [{ kind := .procedure, who := "House of Representatives", what := "govern consideration by House Rules except as specifically provided", scope := "House of Representatives", quote := "consideration of any rescission bill or impoundment" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "d/1", some 11⟩, rules := [{ kind := .procedure, who := "Senate", what := "limit debate on rescission bill or impoundment resolution", amt := "max 10 hours debate", scope := "Senate", quote := "Debate in the Senate on any rescission" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "d/2", some 12⟩, rules := [{ kind := .procedure, who := "Senate", what := "allocate and limit debate on amendments, motions, and appeals", scope := "Senate", quote := "Debate in the Senate on any amendment" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "d/3", some 13⟩, rules := [{ kind := .procedure, who := "Senate", what := "regulate motions to limit debate and motions to recommit", amt := "max 1 hour debate", scope := "Senate", quote := "A motion to further limit debate is" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "d/4", some 14⟩, rules := [{ kind := .procedure, who := "Senate", what := "order conference report on rescission bill after third day", when := "after third day report reported and available", scope := "Senate", quote := "The conference report on any rescission bill" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "d/5", some 15⟩, rules := [{ kind := .procedure, who := "Senate", what := "limit debate on conference report, motions, and appeals", amt := "max 2 hours debate", scope := "Senate", quote := "During the consideration in the Senate of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "d/6", some 16⟩, rules := [{ kind := .procedure, who := "Senate", what := "limit debate on new conference, conferee instructions, and amendments", scope := "Senate", quote := "Should the conference report be defeated, debate" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s688», "d/7", some 17⟩, rules := [{ kind := .procedure, who := "Senate", what := "limit debate on amendments in disagreement and enforce germaneness", amt := "max 30 minutes each amendment", scope := "Senate", quote := "In any case in which there are" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s7 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s7»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s7», "", none⟩, rules := [{ kind := .procedure, who := "States and Territories", what := "elect Representatives and Delegates on Tuesday after first Monday in November", when := "every even numbered year", quote := "established as the day for" }] }],
+    worded := [none] }
+
+noncomputable def c_s8 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s8»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s8», "a", some 0⟩, rules := [{ kind := .power, who := "States and Territories", what := "prescribe time for holding elections to fill vacancies", exc := ["extraordinary circumstances under subsection (b)"], quote := "may be prescribed by the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State executive authority", what := "issue writ of election to fill vacancy by special election", cond := ["extraordinary circumstances"], quote := "shall issue a writ of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "State", what := "hold special election within 49 days of Speaker announcement", exc := ["regular general or prior writ election within 75 days"], quote := "shall take place not later" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/2/A", some 4⟩, rules := [{ kind := .exemption, who := "special election", what := "not held within 49 days", cond := ["general election is to be held"], when := "during 75-day period from vacancy announcement", refs := [⟨UsLaw.Usc.T2.«s8», "b/2", some 3⟩], quote := "a regularly scheduled general election" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/2/B", some 5⟩, rules := [{ kind := .exemption, who := "special election", what := "not held within 49 days", cond := ["another special election is to be held"], refs := [⟨UsLaw.Usc.T2.«s8», "b/2", some 3⟩], quote := "another special election for the office" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/3/A", some 7⟩, rules := [{ kind := .procedure, who := "authorized political parties", what := "make nominations within 10 days after Speaker announces vacancy", refs := [⟨UsLaw.Usc.T2.«s8», "b/3", some 6⟩], quote := "nominations made not later than" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/3/B", some 8⟩, rules := [{ kind := .permission, who := "State", what := "determine candidates by any other method ensuring special election deadline", refs := [⟨UsLaw.Usc.T2.«s8», "b/3", some 6⟩], quote := "by any other method the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/4/A", some 10⟩, rules := [{ kind := .definition, who := "extraordinary circumstances", what := "Speaker announces vacancies in House representation from States exceed 100", quote := "occur when the Speaker of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/4/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/4/B/i", some 12⟩, rules := [{ kind := .procedure, who := "challenging party", what := "file challenge in district court within 2 days of announcement", when := "within 2 days of announcement", quote := "action shall be filed in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/4/B/ii", some 13⟩, rules := [{ kind := .procedure, who := "challenging party", what := "deliver copy of complaint promptly to House Clerk", quote := "A copy of the complaint" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/4/B/iii", some 14⟩, rules := [{ kind := .procedure, who := "three-judge court", what := "decide action within 3 days of filing with no review", when := "within 3 days of filing", quote := "final decision in the action" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/4/B/iv", some 15⟩, rules := [{ kind := .right, who := "State executive authority", what := "intervene in challenge to vacancy announcement", quote := "shall have the right to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/5", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/5/A", some 17⟩, rules := [{ kind := .duty, who := "State", what := "transmit absentee ballots to absent military and overseas voters", when := "within 15 days of Speaker vacancy announcement", quote := "State shall ensure to the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/5/B", some 18⟩, rules := [{ kind := .duty, who := "State", what := "accept military and overseas ballots received within 45 days", quote := "State shall accept and process" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/6", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/6/A", some 20⟩, rules := [{ kind := .effect, who := "Delegate or Resident Commissioner", what := "subsection (b) applies in same manner as House Member", refs := [⟨UsLaw.Usc.T2.«s8», "b", some 1⟩], quote := "to a Delegate or Resident" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/6/B", some 21⟩, rules := [{ kind := .effect, who := "DC and territories", what := "subsection (b) applies as to a State, excluding vacancy counts", refs := [⟨UsLaw.Usc.T2.«s8», "b", some 1⟩], quote := "to the District of Columbia," }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/7", some 22⟩, rules := [{ kind := .other, who := "everyone", what := "do not construe subsection to affect application of Federal election laws", refs := [⟨UsLaw.Usc.T2.«s8», "b", some 1⟩], quote := "Nothing in this subsection may" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/7/A", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/7/B", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/7/C", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/7/D", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/7/E", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/7/F", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s8», "b/7/G", some 29⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s801 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s801»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s801», "", none⟩, rules := [{ kind := .establishment, who := "Congressional Award Board", what := "establish Congressional Award Board to administer program", refs := [⟨UsLaw.Usc.T2.«s802», "", none⟩], quote := "There is established a board to be" },
+        { kind := .effect, who := "Congressional Award Board", what := "Board is not federal agency and US is not liable", quote := "The Board shall not be an agency" }] }],
+    worded := [none] }
+
+noncomputable def c_s802 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s802»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s802», "a", some 0⟩, rules := [{ kind := .duty, who := "Congressional Award Board", what := "establish and administer Congressional Award Program for youth", quote := "The Board shall establish and administer a" },
+        { kind := .right, who := "young person", what := "receive medal upon meeting Board achievement standards", scope := "United States", refs := [⟨UsLaw.Usc.T2.«s802», "b", some 1⟩], quote := "medals shall be awarded to young people" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s802», "b", some 1⟩, rules := [{ kind := .duty, who := "Congressional Award Board", what := "cap salaries at $75,000 adjusted for Consumer Price Index", when := "after calendar year 1986", amt := "$75,000 per annum", quote := "No salary established by the Board shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s802», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Congressional Award Board", what := "establish standards of achievement and verification procedures for medals", quote := "establish the standards of achievement required for" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s802», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Congressional Award Board", what := "designate medal recipients according to established standards", refs := [⟨UsLaw.Usc.T2.«s802», "b/1", some 2⟩], quote := "designate the recipients of the medals in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s802», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Congressional Award Board", what := "delineate roles and set duties, salaries, benefits in bylaws", quote := "delineate such roles as the Board considers" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s802», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Congressional Award Board", what := "raise funds for program operation", quote := "raise funds for the operation of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s802», "b/5", some 6⟩, rules := [{ kind := .power, who := "Congressional Award Board", what := "take other actions appropriate for program administration", quote := "take such other actions as may be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s802», "c", some 7⟩, rules := [{ kind := .duty, who := "Congressional Award Board", what := "arrange presentation of awards and congressional participation and exchange", quote := "The Board shall arrange for the presentation" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s802», "d", some 8⟩, rules := [{ kind := .permission, who := "Congressional Award Board", what := "award scholarships to Gold, Silver, and Bronze medal recipients", quote := "The Board may award scholarships in such" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s802», "e", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s802», "f", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s802», "f/1", some 11⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "strike medals in consultation with Board", refs := [⟨UsLaw.Usc.T2.«s802», "a", some 0⟩], quote := "The Secretary of the Treasury shall strike" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s802», "f/2", some 12⟩, rules := [{ kind := .effect, who := "medals", what := "deemed National medals under title 31 chapter 51", quote := "The medals struck pursuant to this chapter" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s802», "f/3", some 13⟩, rules := [{ kind := .appropriation, who := "Numismatic Public Enterprise Fund", what := "charge amounts necessary to pay cost of medals", quote := "There are authorized to be charged against" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s803 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s803»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s803», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Congressional Award Board", what := "consist of 25 members", quote := "Board shall consist of 25 members" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "majority leader of the Senate", what := "appoint 6 members to the Board", quote := "Six members appointed by the majority leader" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "a/1/B", some 3⟩, rules := [{ kind := .power, who := "minority leader of the Senate", what := "appoint 6 members to the Board", quote := "Six members appointed by the minority leader" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "a/1/C", some 4⟩, rules := [{ kind := .power, who := "Speaker of the House of Representatives", what := "appoint 6 members to the Board", quote := "Six members appointed by the Speaker" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "a/1/D", some 5⟩, rules := [{ kind := .power, who := "minority leader of the House of Representatives", what := "appoint 6 members to the Board", quote := "Six members appointed by the minority leader" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "a/1/E", some 6⟩, rules := [{ kind := .effect, who := "Director of the Board", what := "serve as a nonvoting member of the Board", quote := "shall serve as a nonvoting member" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "a/2", some 7⟩, rules := [{ kind := .duty, who := "congressional leadership", what := "consider recommendations and appoint 1 Congress member under each subparagraph", refs := [⟨UsLaw.Usc.T2.«s803», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T2.«s803», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T2.«s803», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T2.«s803», "a/1/D", some 5⟩], quote := "leadership shall consider recommendations submitted" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "a/3", some 8⟩, rules := [{ kind := .duty, who := "individuals appointed to the Board", what := "have interest in Congressional Award Program concern fields", quote := "shall have an interest in one" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "a/4", some 9⟩, rules := [{ kind := .effect, who := "person appointed to the Board", what := "be deemed appointed by new leadership position upon party shift", cond := ["party status changes"], refs := [⟨UsLaw.Usc.T2.«s803», "a/1", some 1⟩], quote := "deemed to have been appointed by" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "b/1", some 11⟩, rules := [{ kind := .effect, who := "appointed members of the Board", what := "serve at pleasure of appointing officer for 4-year term", exc := ["reappointed under paragraph (2)"], refs := [⟨UsLaw.Usc.T2.«s803», "b/2", some 12⟩], quote := "serve at the pleasure of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "b/2/A", some 13⟩, rules := [{ kind := .permission, who := "members of the Board", what := "be reappointed up to 2 full consecutive terms", refs := [⟨UsLaw.Usc.T2.«s803», "b/2/B", some 14⟩], quote := "members of the Board may be reappointed" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "b/2/B", some 14⟩, rules := [{ kind := .exemption, who := "members of the Board serving as Chairman", what := "be exempt from reappointment limit during Chairmanship", refs := [⟨UsLaw.Usc.T2.«s803», "b/2/A", some 13⟩], quote := "not be subject to the limitation" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "b/3/A", some 16⟩, rules := [{ kind := .effect, who := "term of each member of the Board", what := "begin on October 1 of applicable even numbered year", refs := [⟨UsLaw.Usc.T2.«s803», "b/1", some 11⟩, ⟨UsLaw.Usc.T2.«s803», "b/2", some 12⟩], quote := "term of each member of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "b/3/B", some 17⟩, rules := [{ kind := .effect, who := "subparagraph (A)", what := "apply to appointments made on or after July 7, 2010", refs := [⟨UsLaw.Usc.T2.«s803», "b/3/A", some 16⟩], quote := "apply to appointments made to the Board" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "c", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "c/1", some 19⟩, rules := [{ kind := .procedure, who := "Board vacancy", what := "be filled in same manner as original appointment", quote := "vacancy in the Board shall be filled" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "c/2", some 20⟩, rules := [{ kind := .permission, who := "appointed member of the Board", what := "continue to serve after term expires until successor takes office", quote := "may continue to serve after the expiration" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "c/3", some 21⟩, rules := [{ kind := .effect, who := "power to function", what := "not be affected by vacancies if quorum exists", refs := [⟨UsLaw.Usc.T2.«s803», "d", some 22⟩], quote := "not affect its power to function" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "d", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "d/1", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "d/1/A", some 24⟩, rules := [{ kind := .procedure, who := "Board meeting", what := "be convened only if notice was provided per bylaws", refs := [⟨UsLaw.Usc.T2.«s803», "d/1/B", some 25⟩], quote := "notice of the meeting was provided" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "d/1/B", some 25⟩, rules := [{ kind := .procedure, who := "Board meeting", what := "be convened only if at least 11 members are present", amt := "11 members", refs := [⟨UsLaw.Usc.T2.«s803», "d/1/A", some 24⟩], quote := "not less than 11 members are present" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "d/2", some 26⟩, rules := [{ kind := .effect, who := "majority of members present at convening", what := "constitute quorum for remainder of meeting", quote := "constitute a quorum for the remainder" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "e", some 27⟩, rules := [{ kind := .right, who := "members of the Board", what := "serve without pay but receive reasonable travel expense compensation", quote := "shall serve without pay but may" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "f", some 28⟩, rules := [{ kind := .duty, who := "Board", what := "meet at least twice yearly and upon call", amt := "2 per year", quote := "Board shall meet at least twice" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "g", some 29⟩, rules := [{ kind := .power, who := "Board", what := "elect Chairman and Vice Chairman by majority vote", quote := "elected from among the members of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "h", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "h/1", some 31⟩, rules := [{ kind := .power, who := "Board", what := "appoint committees and assign functions", quote := "Board may appoint such committees" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "h/2", some 32⟩, rules := [{ kind := .permission, who := "Federal employee or officer", what := "serve on Board committee without compensation", quote := "employee or officer of the Federal Government" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "i", some 33⟩, rules := [{ kind := .duty, who := "Board", what := "establish bylaws, regulations, fiscal controls, and transmit to Congress", refs := [⟨UsLaw.Usc.T2.«s804», "c/1", some 6⟩], quote := "Board shall establish such bylaws and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s803», "j", some 34⟩, rules := [{ kind := .penalty, who := "member of the Board", what := "be removed for cause for 4 consecutive unexcused absences", amt := "4 meetings", quote := "is, by operation of this subsection, removed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
+
+noncomputable def c_s804 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s804»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s804», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "appoint and remove Director by majority vote", quote := "appointed by a majority vote of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s804», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s804», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "formulate programs to carry out policies in consultation with Board", quote := "formulate programs to carry out the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s804», "b/2", some 3⟩, rules := [{ kind := .power, who := "Director", what := "establish divisions within Program in consultation with Board", quote := "establish such divisions within the Congressional" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s804», "b/3", some 4⟩, rules := [{ kind := .power, who := "Director", what := "employ and compensate necessary personnel subject to Board policies", quote := "employ and provide for the compensation" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s804», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s804», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Director", what := "ensure fiscal policies exist and annual liabilities do not exceed assets", quote := "ensure that appropriate policies and procedures" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s804», "c/2/A", some 8⟩, rules := [{ kind := .duty, who := "independent public accountant", what := "determine whether Director substantially complied with paragraph (1)", refs := [⟨UsLaw.Usc.T2.«s807», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s807», "b", some 1⟩, ⟨UsLaw.Usc.T2.«s804», "c/1", some 6⟩], quote := "determine for each fiscal year whether" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s804», "c/2/B", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "instruct noncompliant Director and remove if deficiencies not promptly corrected", refs := [⟨UsLaw.Usc.T2.«s804», "c/1", some 6⟩], quote := "Board shall instruct the Director to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9] }
+
+noncomputable def c_s805 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s805»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s805», "", none⟩, rules := [{ kind := .power, who := "Board", what := "appoint regional award directors upon recommendation of Director", quote := "Regional award directors may be appointed" }] }],
+    worded := [none] }
+
+noncomputable def c_s806 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s806»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s806», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "carry out functions and expenditures using non-Federal resources", quote := "carry out its functions and make" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "carry out functions and expenditures with Federal grant funds", quote := "funds awarded in any grant program" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "a/2", some 4⟩, rules := [{ kind := .prohibition, who := "Board", what := "take actions disqualifying it from tax-exempt status", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "not take any actions which would" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "establish functions and procedures to carry out this chapter", quote := "Board shall establish such functions and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "b/2/A", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "communicate with local Congressional Award Councils", refs := [⟨UsLaw.Usc.T2.«s806», "b/1", some 6⟩], quote := "communication with local Congressional Award Councils" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "b/2/B", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "provide technical assistance to local Congressional Award Councils upon request", refs := [⟨UsLaw.Usc.T2.«s806», "b/1", some 6⟩], quote := "provision, upon the request of any" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "b/2/C", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "conduct outreach to establish new local Councils", refs := [⟨UsLaw.Usc.T2.«s806», "b/1", some 6⟩], quote := "conduct of outreach activities to establish" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "b/2/D", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "conduct outreach to encourage Statewide Councils", refs := [⟨UsLaw.Usc.T2.«s806», "b/1", some 6⟩], quote := "conduct of outreach activities to encourage" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "b/2/E", some 12⟩, rules := [{ kind := .duty, who := "Board", what := "conduct fundraising", refs := [⟨UsLaw.Usc.T2.«s806», "b/1", some 6⟩], quote := "fundraising" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "b/2/F", some 13⟩, rules := [{ kind := .duty, who := "Board", what := "conduct annual Gold Medal Awards ceremony in District of Columbia", refs := [⟨UsLaw.Usc.T2.«s806», "b/1", some 6⟩], quote := "conduct of an annual Gold Medal" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "b/2/G", some 14⟩, rules := [{ kind := .duty, who := "Board", what := "consider implementation of chapter provisions relating to scholarships", refs := [⟨UsLaw.Usc.T2.«s806», "b/1", some 6⟩], quote := "consideration of implementation of the provisions" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "b/2/H", some 15⟩, rules := [{ kind := .duty, who := "Board", what := "carry out national office management duties", refs := [⟨UsLaw.Usc.T2.«s806», "b/1", some 6⟩], quote := "carrying out of duties relating to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "c", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "c/1", some 17⟩, rules := [{ kind := .duty, who := "Board", what := "develop guidelines, criteria, and standards for Statewide Councils", quote := "Board shall develop guidelines, criteria, and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "c/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "c/2/A", some 19⟩, rules := [{ kind := .purpose, who := "Congress", what := "facilitate expanded public participation via Statewide Councils", quote := "facilitate expanded public participation and involvement" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "c/2/B", some 20⟩, rules := [{ kind := .purpose, who := "Congress", what := "promote involvement opportunities by State congressional delegations", quote := "promote greater opportunities for involvement by" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "c/3", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "c/3/A", some 22⟩, rules := [{ kind := .duty, who := "Statewide Council", what := "promote State and local awareness of Program", quote := "promoting State and local awareness of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "c/3/B", some 23⟩, rules := [{ kind := .duty, who := "Statewide Council", what := "review participant records and activities", quote := "review of participant records and activities" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "c/3/C", some 24⟩, rules := [{ kind := .duty, who := "Statewide Council", what := "review, verify, and recommend candidates to national board", quote := "review and verification of information on" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "c/3/D", some 25⟩, rules := [{ kind := .duty, who := "Statewide Council", what := "plan and organize bronze and silver award ceremonies", quote := "planning and organization of bronze and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "c/3/E", some 26⟩, rules := [{ kind := .duty, who := "Statewide Council", what := "assist gold award recipients with national ceremony travel", quote := "assisting gold award recipients with travel" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "c/3/F", some 27⟩, rules := [{ kind := .duty, who := "Statewide Council", what := "designate Statewide coordinator to serve as liaison", quote := "designation of a Statewide coordinator to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "c/4", some 28⟩, rules := [{ kind := .permission, who := "Statewide Council", what := "receive and use contributions subject to Board rules and specified subsections", refs := [⟨UsLaw.Usc.T2.«s806», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s806», "d", some 30⟩, ⟨UsLaw.Usc.T2.«s806», "e", some 31⟩, ⟨UsLaw.Usc.T2.«s806», "h", some 38⟩], quote := "may receive contributions, and use such" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "c/5", some 29⟩, rules := [{ kind := .duty, who := "Statewide Council", what := "comply with standard charter requirements of national board", quote := "comply with the standard charter requirements" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "d", some 30⟩, rules := [{ kind := .power, who := "Board", what := "enter into contracts within available fiscal year funds", quote := "Board may enter into and perform" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "e", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "e/1", some 32⟩, rules := [{ kind := .permission, who := "Board", what := "seek and accept funds, and permit donors to use names", refs := [⟨UsLaw.Usc.T2.«s806», "e/1/A", some 33⟩, ⟨UsLaw.Usc.T2.«s806», "e/1/B", some 34⟩, ⟨UsLaw.Usc.T2.«s806», "e/2", some 35⟩], quote := "may seek and accept funds and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "e/1/A", some 33⟩, rules := [{ kind := .prohibition, who := "Board", what := "accept restricted funds not in furtherance of Program or scholarships", quote := "donated with a restriction on their" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "e/1/B", some 34⟩, rules := [{ kind := .prohibition, who := "Board", what := "accept funds conditioned on donor remaining anonymous", quote := "donor of the funds or resources" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "e/2", some 35⟩, rules := [{ kind := .prohibition, who := "Board", what := "receive Federal funds or resources", exc := ["otherwise provided in chapter"], quote := "Board may not receive any Federal" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "f", some 36⟩, rules := [{ kind := .permission, who := "Board", what := "accept and utilize services of voluntary uncompensated personnel", quote := "may accept and utilize the services" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "g", some 37⟩, rules := [{ kind := .power, who := "Board", what := "lease, acquire, or dispose of real or personal property", quote := "Board may lease (or otherwise hold)" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "h", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "h/1", some 39⟩, rules := [{ kind := .prohibition, who := "Board", what := "issue bonds, notes, debentures, or similar long-term obligations", quote := "issue bonds, notes, debentures, or" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "h/2", some 40⟩, rules := [{ kind := .prohibition, who := "Board", what := "issue stock shares or declare or pay dividends", quote := "issue any share of stock or" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "h/3", some 41⟩, rules := [{ kind := .prohibition, who := "Board", what := "allow income or assets to inure to directors, officers, or employees", exc := ["reasonable compensation or expense reimbursement"], quote := "income or assets of the Board" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "i", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "i/1", some 43⟩, rules := [{ kind := .duty, who := "Board", what := "incorporate Congressional Award Foundation and delegate appropriate duties", quote := "provide for the incorporation of a" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "i/2", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "i/2/A", some 45⟩, rules := [{ kind := .duty, who := "Congressional Award Foundation", what := "specify composition of Board of Directors in articles of incorporation", refs := [⟨UsLaw.Usc.T2.«s803», "a/1", some 1⟩], quote := "articles of incorporation of the Congressional" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "i/2/B", some 46⟩, rules := [{ kind := .effect, who := "Foundation", what := "have same extent of authority as Board", quote := "extent of the authority of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s806», "i/3", some 47⟩, rules := [{ kind := .prohibition, who := "director, officer, or employee of corporation", what := "receive compensation, travel expenses, or benefits from both Corporation and Board", quote := "No director, officer, or employee of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47] }
+
+noncomputable def c_s807 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s807»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s807», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "contract with independent public accountant for annual audit and ensure access", refs := [⟨UsLaw.Usc.T2.«s806», "i", some 42⟩], quote := "contract with an independent public accountant" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s807», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "submit annual report on audit results to Congress and Comptroller General", when := "not later than May 15", refs := [⟨UsLaw.Usc.T2.«s807», "a", some 0⟩], quote := "Board shall submit to appropriate officers" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s807», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s807», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Comptroller General of the United States", what := "review each annual audit conducted under subsection (a)", refs := [⟨UsLaw.Usc.T2.«s807», "a", some 0⟩], quote := "Comptroller General of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s807», "c/2", some 4⟩, rules := [{ kind := .right, who := "Comptroller General of the United States", what := "have access to pertinent books, documents, papers, and records", refs := [⟨UsLaw.Usc.T2.«s807», "a", some 0⟩], quote := "shall have access to any books" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s807», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Comptroller General of the United States", what := "submit report to Congress containing review results within 180 days", when := "within 180 days of receipt", refs := [⟨UsLaw.Usc.T2.«s807», "b", some 1⟩, ⟨UsLaw.Usc.T2.«s807», "c/1", some 3⟩], quote := "Comptroller General shall submit to Congress" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s808 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s808»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s808», "", none⟩, rules := [{ kind := .effect, who := "Board", what := "terminate October 1, 2028", when := "October 1, 2028", quote := "Board shall terminate October 1, 2028" }] }],
+    worded := [none] }
+
+noncomputable def c_s831 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s831»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s831», "a", some 0⟩, rules := [{ kind := .establishment, who := "Congress", what := "John Heinz Competitive Excellence Award evidenced by national bronze medal", quote := "established the John Heinz Competitive Excellence" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "a/1", some 1⟩, rules := [{ kind := .effect, who := "medal", what := "be three inches in diameter", amt := "3 inches", refs := [⟨UsLaw.Usc.T2.«s831», "a", some 0⟩], quote := "three inches in diameter" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "a/2", some 2⟩, rules := [{ kind := .effect, who := "medal", what := "be made of bronze obtained from recycled sources", refs := [⟨UsLaw.Usc.T2.«s831», "a", some 0⟩], quote := "made of bronze obtained from recycled" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "b/1", some 4⟩, rules := [{ kind := .permission, who := "congressional leaders", what := "give two separate awards each year to individual and organization", amt := "2", refs := [⟨UsLaw.Usc.T2.«s831», "d/1", some 19⟩], quote := "Two separate awards may be given" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "congressional leaders", what := "make award in category lacking recommended qualified entity", refs := [⟨UsLaw.Usc.T2.«s831», "b/1", some 4⟩, ⟨UsLaw.Usc.T2.«s831», "c", some 6⟩], quote := "No award shall be made under" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "c/1", some 7⟩, rules := [{ kind := .establishment, who := "congressional leaders", what := "8-member selection panel appointed by House and Senate leadership", amt := "8 persons", refs := [⟨UsLaw.Usc.T2.«s831», "c/1/A", some 8⟩, ⟨UsLaw.Usc.T2.«s831», "c/1/B", some 9⟩, ⟨UsLaw.Usc.T2.«s831», "c/1/C", some 10⟩, ⟨UsLaw.Usc.T2.«s831», "c/1/D", some 11⟩], quote := "selection panel shall be established, comprised" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "c/1/A", some 8⟩, rules := [{ kind := .power, who := "Majority Leader of the Senate", what := "appoint 2 selection panel members", amt := "2", quote := "2 persons appointed by the Majority" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "c/1/B", some 9⟩, rules := [{ kind := .power, who := "Minority Leader of the Senate", what := "appoint 2 selection panel members", amt := "2", quote := "2 persons appointed by the Minority" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "c/1/C", some 10⟩, rules := [{ kind := .power, who := "Speaker of the House of Representatives", what := "appoint 2 selection panel members", amt := "2", quote := "2 persons appointed by the Speaker" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "c/1/D", some 11⟩, rules := [{ kind := .power, who := "Minority Leader of the House of Representatives", what := "appoint 2 selection panel members", amt := "2", quote := "2 persons appointed by the Minority" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "c/2/A", some 13⟩, rules := [{ kind := .procedure, who := "candidate", what := "be nominated by member of Senate or House of Representatives", quote := "nominated to the Majority or Minority" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "c/2/B", some 14⟩, rules := [{ kind := .procedure, who := "candidate", what := "permit rigorous evaluation by Office of Technology Assessment", quote := "permits a rigorous evaluation by the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "c/2/C", some 15⟩, rules := [{ kind := .procedure, who := "candidate", what := "meet other requirements established by selection panel", quote := "meets such other requirements as the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "c/3", some 16⟩, rules := [{ kind := .duty, who := "Office of Technology Assessment", what := "conduct nominee evaluations and establish procedures with selection panel", quote := "evaluation of each nominee shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "c/4", some 17⟩, rules := [{ kind := .power, who := "selection panel", what := "review evaluations and recommend 1 annual award winner per category", amt := "1", refs := [⟨UsLaw.Usc.T2.«s831», "b/1", some 4⟩], quote := "panel shall review the Office of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "d", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "d/1", some 19⟩, rules := [{ kind := .power, who := "congressional leaders", what := "make award to qualifying individual and organization", quote := "Leaders of the Senate and the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "d/2", some 20⟩, rules := [{ kind := .procedure, who := "congressional leaders", what := "present award with proper ceremonies", quote := "presentation of an award under this" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "d/3", some 21⟩, rules := [{ kind := .right, who := "award recipient", what := "publicize and advertise receipt of award", quote := "may publicize its receipt of such" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "e", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "e/1", some 23⟩, rules := [{ kind := .duty, who := "Office of Technology Assessment", what := "ensure nominees receive detailed summary of evaluation", refs := [⟨UsLaw.Usc.T2.«s831», "c", some 6⟩], quote := "Office of Technology Assessment shall ensure" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "e/2", some 24⟩, rules := [{ kind := .duty, who := "Office of Technology Assessment", what := "make summary of award winner competitiveness strategy available to public", quote := "make available to all nominees and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s831», "f", some 25⟩, rules := [{ kind := .power, who := "congressional leaders", what := "seek and accept gifts to defray implementation costs", quote := "authorized to seek and accept gifts" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s9 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s9»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s9», "", none⟩, rules := [{ kind := .duty, who := "voters and election authorities", what := "cast votes for Representatives by written, printed ballot, or machine", quote := "All votes for Representatives in" },
+        { kind := .effect, who := "votes contrary to section", what := "void and of no effect", quote := "shall be of no effect." }] }],
+    worded := [none] }
+
+noncomputable def c_s900 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s900»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s900», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "b", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide for budget enforcement through sequestration", quote := "This subchapter provides for budget enforcement" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/1", some 3⟩, rules := [{ kind := .definition, who := "budget authority, new budget authority, outlays, deficit, discretionary spending limit", what := "meanings from Congressional Budget Act and specified section", refs := [⟨UsLaw.Usc.T2.«s622», "", none⟩], quote := "meanings given to such terms in section 3" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/2", some 4⟩, rules := [{ kind := .definition, who := "sequester, sequestration", what := "cancellation of budgetary resources provided by discretionary appropriations or direct spending", quote := "cancellation of budgetary resources provided by" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/3", some 5⟩, rules := [{ kind := .definition, who := "breach", what := "excess of new budget authority or outlays over category limit", quote := "amount (if any) by which new budget" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/4/A", some 7⟩, rules := [{ kind := .definition, who := "nonsecurity category", what := "all discretionary appropriations not included in security category", refs := [⟨UsLaw.Usc.T2.«s900», "c/4/B", some 8⟩], quote := "all discretionary appropriations not included in the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/4/B", some 8⟩, rules := [{ kind := .definition, who := "security category", what := "discretionary appropriations for specified defense, security, and international affairs agencies", quote := "includes discretionary appropriations associated with agency" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/4/C", some 9⟩, rules := [{ kind := .definition, who := "discretionary category", what := "all discretionary appropriations", quote := "includes all discretionary appropriations" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/4/D", some 10⟩, rules := [{ kind := .definition, who := "revised security category", what := "discretionary appropriations in budget function 050", quote := "discretionary appropriations in budget function 050" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/4/E", some 11⟩, rules := [{ kind := .definition, who := "revised nonsecurity category", what := "discretionary appropriations other than in budget function 050", quote := "discretionary appropriations other than in budget" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/4/F", some 12⟩, rules := [{ kind := .definition, who := "category", what := "subsets of discretionary appropriations specified by law", quote := "subsets of discretionary appropriations in" },
+        { kind := .procedure, who := "agency official", what := "categorize new accounts or activities only after consulting specified committees", quote := "categorized only after consultation with" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/5", some 13⟩, rules := [{ kind := .definition, who := "baseline", what := "projection of current-year levels into budget year and outyears", quote := "projection (described in section 907 of this title) of current-year" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/6", some 14⟩, rules := [{ kind := .definition, who := "budgetary resources", what := "new budget authority, unobligated balances, direct spending, and obligation limitations", quote := "new budget authority, unobligated balances, direct" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/7", some 15⟩, rules := [{ kind := .definition, who := "discretionary appropriations", what := "budgetary resources provided in appropriation Acts except direct-spending", quote := "budgetary resources (except to fund direct-spending" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/8", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/8/A", some 17⟩, rules := [{ kind := .definition, who := "direct spending", what := "budget authority provided by law other than appropriation Acts", quote := "budget authority provided by law other" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/8/B", some 18⟩, rules := [{ kind := .definition, who := "direct spending", what := "entitlement authority", quote := "entitlement authority" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/8/C", some 19⟩, rules := [{ kind := .definition, who := "direct spending", what := "Supplemental Nutrition Assistance Program", quote := "the Supplemental Nutrition Assistance Program" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/9", some 20⟩, rules := [{ kind := .definition, who := "current", what := "estimates consistent with underlying economic and technical assumptions of President's budget", quote := "estimates consistent with the economic and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/10", some 21⟩, rules := [{ kind := .definition, who := "real economic growth", what := "growth in gross national product adjusted for inflation", quote := "growth in the gross national product" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/11", some 22⟩, rules := [{ kind := .definition, who := "account", what := "item with appropriations or designated budget account identification code", quote := "item for which appropriations are made" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/12", some 23⟩, rules := [{ kind := .definition, who := "budget year", what := "fiscal year of Government starting October 1 of session year", quote := "fiscal year of the Government that" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/13", some 24⟩, rules := [{ kind := .definition, who := "current year", what := "fiscal year immediately preceding budget year", quote := "fiscal year that immediately precedes that" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/14", some 25⟩, rules := [{ kind := .definition, who := "outyear", what := "fiscal year one or more years after budget year", quote := "fiscal year one or more years" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/15", some 26⟩, rules := [{ kind := .definition, who := "OMB", what := "Director of the Office of Management and Budget", quote := "Director of the Office of Management" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/16", some 27⟩, rules := [{ kind := .definition, who := "CBO", what := "Director of the Congressional Budget Office", quote := "Director of the Congressional Budget Office" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/17", some 28⟩, rules := [{ kind := .definition, who := "entitlement authority", what := "includes list of mandatory appropriations in Balanced Budget Act conference report", quote := "include the list of mandatory appropriations" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/18", some 29⟩, rules := [{ kind := .definition, who := "deposit insurance", what := "expenses resulting from deposit insurance guarantee commitment under current estimates", quote := "expenses of the Federal deposit insurance" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/19", some 30⟩, rules := [{ kind := .definition, who := "asset sale", what := "sale to public of United States-owned asset", exc := ["covered by title V of Congressional Budget Act"], refs := [⟨UsLaw.Usc.T2.«s661», "", none⟩], quote := "sale to the public of any" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/20", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/20/A", some 32⟩, rules := [{ kind := .definition, who := "emergency", what := "situation requiring budget authority and outlays for life, property, or security", quote := "requires new budget authority and outlays" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/20/B", some 33⟩, rules := [{ kind := .definition, who := "emergency", what := "situation that is unanticipated", refs := [⟨UsLaw.Usc.T2.«s900», "c/21", some 34⟩], quote := "is unanticipated" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/21", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/21/A", some 35⟩, rules := [{ kind := .definition, who := "unanticipated", what := "situation that is sudden", quote := "sudden, which means quickly coming into" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/21/B", some 36⟩, rules := [{ kind := .definition, who := "unanticipated", what := "situation that is urgent", quote := "urgent, which means a pressing and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/21/C", some 37⟩, rules := [{ kind := .definition, who := "unanticipated", what := "situation that is unforeseen", quote := "unforeseen, which means not predicted or" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s900», "c/21/D", some 38⟩, rules := [{ kind := .definition, who := "unanticipated", what := "situation that is temporary", quote := "temporary, which means not of a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s901 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s901»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s901», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Congress", what := "there shall be a sequestration to eliminate a budget-year breach", when := "within 15 calendar days after session adjournment", quote := "there shall be a sequestration to eliminate" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "a/2", some 2⟩, rules := [{ kind := .effect, who := "non-exempt account", what := "non-exempt account is reduced by uniform percentage to eliminate category breach", quote := "Each non-exempt account within a category" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "a/3", some 3⟩, rules := [{ kind := .effect, who := "account within subfunctional category 051", what := "account is further reduced to offset outlays not reduced in military personnel", cond := ["President exempts military personnel account from sequestration"], quote := "each account within subfunctional category 051" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "a/4/A", some 5⟩, rules := [{ kind := .effect, who := "dollar sequestration", what := "sequestration subtracted from annualized amount otherwise available under part-year appropriation", cond := ["part-year appropriations Act in effect on adjournment date"], refs := [⟨UsLaw.Usc.T2.«s901», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s901», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s901», "a/3", some 3⟩], quote := "the annualized amount otherwise available by law" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "a/4/B", some 6⟩, rules := [{ kind := .effect, who := "dollar sequestration", what := "sequestration subtracted from amount otherwise provided by full-year appropriation", cond := ["part-year appropriations Act in effect on adjournment date"], when := "full-year appropriation for that account is enacted", refs := [⟨UsLaw.Usc.T2.«s901», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s901», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s901», "a/3", some 3⟩], quote := "when a full-year appropriation for that account" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "a/5", some 7⟩, rules := [{ kind := .effect, who := "discretionary spending limits", what := "limits for category for next fiscal year are reduced by breach amount", cond := ["appropriation causes category breach for fiscal year in progress"], when := "after June 30", quote := "the discretionary spending limits for that category" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "a/6", some 8⟩, rules := [{ kind := .effect, who := "Congress", what := "there shall be a sequestration to eliminate category breach within 15 days", cond := ["appropriation causes category breach for fiscal year in progress"], when := "after adjournment and before July 1", refs := [⟨UsLaw.Usc.T2.«s901», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s901», "a/3", some 3⟩, ⟨UsLaw.Usc.T2.«s901», "a/4", some 4⟩], quote := "15 days later there shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "a/7", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "a/7/A", some 10⟩, rules := [{ kind := .duty, who := "CBO", what := "provide OMB with discretionary new budget authority and outlays estimate", when := "after Congress completes action on discretionary appropriation", quote := "CBO, after consultation with the Committees" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "a/7/B", some 11⟩, rules := [{ kind := .duty, who := "OMB", what := "transmit report with CBO and OMB estimates and explanation of differences", when := "not later than 7 calendar days after enactment", quote := "OMB shall transmit a report to the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "a/7/C", some 12⟩, rules := [{ kind := .duty, who := "OMB", what := "use OMB estimates transmitted to Congress and current economic and technical assumptions", quote := "OMB estimates under this paragraph shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "a/7/D", some 13⟩, rules := [{ kind := .definition, who := "amounts provided by annual appropriations", what := "discretionary appropriations in accounts with funding resulting from previously enacted legislation", scope := "a/7", quote := "amounts provided by annual appropriations shall include" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/1", some 15⟩, rules := [{ kind := .duty, who := "OMB", what := "calculate and include adjustments in budget to reflect concept and definition changes", when := "President submits budget", quote := "OMB shall calculate and the budget shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2", some 16⟩, rules := [{ kind := .duty, who := "OMB", what := "calculate and include spending limit adjustments in sequestration reports and budgets", when := "OMB submits sequestration report", quote := "OMB shall calculate, and the sequestration report" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/A", some 17⟩, rules := [{ kind := .effect, who := "adjustment to discretionary spending limits", what := "total of appropriations designated as emergency requirements or for OCO/GWOT", cond := ["Congress and President designate in statute account-by-account"], refs := [⟨UsLaw.Usc.T2.«s901», "b/2/A/i", some 18⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/A/ii", some 19⟩], quote := "the adjustment shall be the total of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/A/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/A/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/i", some 21⟩, rules := [{ kind := .effect, who := "adjustment to discretionary spending limits", what := "additional new budget authority provided for specified continuing disability review expenses", cond := ["appropriation specifies amount for continuing disability reviews"], amt := "<= limits in I through XII", refs := [⟨UsLaw.Usc.T2.«s901», "b/2/B/i/I", some 22⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/II", some 23⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/III", some 24⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/IV", some 25⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/V", some 26⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/VI", some 27⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/VII", some 28⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/VIII", some 29⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/IX", some 30⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/X", some 31⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/XI", some 32⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/XII", some 33⟩], quote := "then the adjustments for that fiscal year" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/I", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/II", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/III", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/IV", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/V", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/VI", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/VII", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/VIII", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/IX", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/X", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/XI", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/i/XII", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/ii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/ii/I", some 35⟩, rules := [{ kind := .definition, who := "continuing disability reviews", what := "continuing disability reviews under sections 221(i) and 1614(a)(4) of Social Security Act", scope := "b/2/B", quote := "the term “continuing disability reviews” means" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/ii/II", some 36⟩, rules := [{ kind := .definition, who := "redetermination", what := "redetermination of eligibility under sections 1611(c)(1) and 1614(a)(3)(H) of Social Security Act", scope := "b/2/B", quote := "the term “redetermination” means redetermination of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/B/ii/III", some 37⟩, rules := [{ kind := .definition, who := "additional new budget authority", what := "amount provided in appropriation Act in excess of $273,000,000 for specified costs", amt := "> $273,000,000", scope := "b/2/B", quote := "the term “additional new budget authority” means" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/C", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/C/i", some 39⟩, rules := [{ kind := .effect, who := "adjustment to discretionary spending limits", what := "additional new budget authority provided for health care fraud abuse control program", cond := ["appropriation specifies amount for health care fraud abuse control"], amt := "<= limits in I through XII", refs := [⟨UsLaw.Usc.T2.«s901», "b/2/C/i/I", some 40⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/II", some 41⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/III", some 42⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/IV", some 43⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/V", some 44⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/VI", some 45⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/VII", some 46⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/VIII", some 47⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/IX", some 48⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/X", some 49⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/XI", some 50⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/XII", some 51⟩], quote := "then the adjustments for that fiscal year" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/I", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/II", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/III", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/IV", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/V", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/VI", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/VII", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/VIII", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/IX", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/X", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/XI", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/C/i/XII", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/C/ii", some 52⟩, rules := [{ kind := .definition, who := "additional new budget authority", what := "amount provided in excess of $311,000,000 specified for fraud and abuse program", amt := "> $311,000,000", scope := "b/2/C", quote := "the term “additional new budget authority” means" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/D", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/D/i", some 54⟩, rules := [{ kind := .effect, who := "adjustment to discretionary spending limits", what := "total of appropriations designated for disaster relief", when := "for fiscal years 2024 and 2025", amt := "<= sum of I, II, and III", refs := [⟨UsLaw.Usc.T2.«s901», "b/2/D/i/I", some 55⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/D/i/II", some 56⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/D/i/III", some 57⟩], quote := "the adjustment for a fiscal year shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/D/i/I", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/D/i/II", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/D/i/III", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/D/ii", some 58⟩, rules := [{ kind := .duty, who := "OMB", what := "report to House and Senate Appropriations and Budget Committees average under clause (i)(II)", when := "not later than 30 days after March 23, 2018", refs := [⟨UsLaw.Usc.T2.«s901», "b/2/D/i/II", some 56⟩], quote := "OMB shall report to the Committees on" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/D/iii", some 59⟩, rules := [{ kind := .definition, who := "disaster relief", what := "activities carried out pursuant to a determination under section 102(2) Stafford Act", scope := "b/2/D", quote := "the term “disaster relief” means activities" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/D/iv", some 60⟩, rules := [{ kind := .prohibition, who := "discretionary appropriation", what := "disaster relief appropriations must not be adjusted under subparagraph (A)", scope := "b/2/D", refs := [⟨UsLaw.Usc.T2.«s901», "b/2/A", some 17⟩], quote := "shall not be eligible for adjustments under" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/E", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/E/i", some 62⟩, rules := [{ kind := .effect, who := "adjustment to discretionary spending limits", what := "additional new budget authority for grants under section 306 Social Security Act", cond := ["appropriation specifies amount for state grants"], amt := "<= limits in I through VI", refs := [⟨UsLaw.Usc.T2.«s901», "b/2/E/i/I", some 63⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/E/i/II", some 64⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/E/i/III", some 65⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/E/i/IV", some 66⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/E/i/V", some 67⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/E/i/VI", some 68⟩], quote := "then the adjustment for that fiscal year" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/E/i/I", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/E/i/II", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/E/i/III", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/E/i/IV", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/E/i/V", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/E/i/VI", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/E/ii", some 69⟩, rules := [{ kind := .definition, who := "additional new budget authority", what := "amount provided in excess of $117,000,000 specified for section 306 grants", amt := "> $117,000,000", scope := "b/2/E", quote := "the term “additional new budget authority” means" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F/i", some 71⟩, rules := [{ kind := .effect, who := "adjustment to discretionary spending limits", what := "additional new budget authority provided for wildfire suppression operations", cond := ["appropriation provides amount for wildfire suppression operations"], when := "for fiscal years 2020 through 2027", amt := "<= limits in I through VIII", refs := [⟨UsLaw.Usc.T2.«s901», "b/2/F/i/I", some 72⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/F/i/II", some 73⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/F/i/III", some 74⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/F/i/IV", some 75⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/F/i/V", some 76⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/F/i/VI", some 77⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/F/i/VII", some 78⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/F/i/VIII", some 79⟩], quote := "then the adjustments for that fiscal year" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F/i/I", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F/i/II", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F/i/III", some 74⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F/i/IV", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F/i/V", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F/i/VI", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F/i/VII", some 78⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F/i/VIII", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F/ii", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F/ii/I", some 81⟩, rules := [{ kind := .definition, who := "additional new budget authority", what := "amount provided in excess of FY 2015 average costs for wildfire suppression", scope := "b/2/F", quote := "The term “additional new budget authority” means" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F/ii/II", some 82⟩, rules := [{ kind := .definition, who := "wildfire suppression operations", what := "emergency and unpredictable aspects of wildland firefighting", scope := "b/2/F", refs := [⟨UsLaw.Usc.T2.«s901», "b/2/F/ii/II/aa", some 83⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/F/ii/II/bb", some 84⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/F/ii/II/cc", some 85⟩], quote := "The term “wildfire suppression operations” means" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F/ii/II/aa", some 83⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F/ii/II/bb", some 84⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/F/ii/II/cc", some 85⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "b/2/G", some 86⟩, rules := [{ kind := .effect, who := "adjustment to discretionary spending limits", what := "total of appropriations designated for 2020 Census up to $2,500,000,000", cond := ["appropriations enacted for Periodic Censuses and Programs account"], when := "for fiscal year 2020", amt := "<= $2,500,000,000", quote := "then the adjustment for that fiscal year" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c", some 87⟩, rules := [{ kind := .definition, who := "discretionary spending limit", what := "spending limit as adjusted in strict conformance with subsection (b)", scope := "subchapter", refs := [⟨UsLaw.Usc.T2.«s901», "c/1", some 88⟩, ⟨UsLaw.Usc.T2.«s901», "c/2", some 91⟩, ⟨UsLaw.Usc.T2.«s901», "c/3", some 94⟩, ⟨UsLaw.Usc.T2.«s901», "c/4", some 97⟩, ⟨UsLaw.Usc.T2.«s901», "c/5", some 100⟩, ⟨UsLaw.Usc.T2.«s901», "c/6", some 103⟩, ⟨UsLaw.Usc.T2.«s901», "c/7", some 106⟩, ⟨UsLaw.Usc.T2.«s901», "c/8", some 109⟩, ⟨UsLaw.Usc.T2.«s901», "c/9", some 112⟩, ⟨UsLaw.Usc.T2.«s901», "c/10", some 115⟩, ⟨UsLaw.Usc.T2.«s901», "b", some 14⟩], quote := "the term “discretionary spending limit” means" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/1", some 88⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/1/A", some 89⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/1/B", some 90⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/2", some 91⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/2/A", some 92⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/2/B", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/3", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/3/A", some 95⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/3/B", some 96⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/4", some 97⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/4/A", some 98⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/4/B", some 99⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/5", some 100⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/5/A", some 101⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/5/B", some 102⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/6", some 103⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/6/A", some 104⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/6/B", some 105⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/7", some 106⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/7/A", some 107⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/7/B", some 108⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/8", some 109⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/8/A", some 110⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/8/B", some 111⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/9", some 112⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/9/A", some 113⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/9/B", some 114⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/10", some 115⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/10/A", some 116⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "c/10/B", some 117⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "d", some 118⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "d/1", some 119⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "d/1/A", some 120⟩, rules := [{ kind := .effect, who := "discretionary spending limit", what := "revised security limit equals base funding budget authority in table 1-S minus 1%", cond := ["continuing appropriations in effect on or after January 1, 2024"], when := "for fiscal year 2024", quote := "For the revised security category, the amount" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "d/1/B", some 121⟩, rules := [{ kind := .effect, who := "discretionary spending limit", what := "revised non-security limit equals base funding budget authority in table 1-S minus 1%", cond := ["continuing appropriations in effect on or after January 1, 2024"], when := "for fiscal year 2024", quote := "For the revised non-security category, the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "d/2", some 122⟩, rules := [{ kind := .procedure, who := "CBO, OMB, and President", what := "final sequestration report and order issued on earlier of specified days or 4/30/2024", cond := ["conditions in paragraph (1) are met"], when := "for fiscal year 2024", refs := [⟨UsLaw.Usc.T2.«s901», "d/1", some 119⟩, ⟨UsLaw.Usc.T2.«s901», "d/2/A", some 123⟩, ⟨UsLaw.Usc.T2.«s901», "d/2/B", some 124⟩], quote := "the final sequestration report for such fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "d/2/A", some 123⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "d/2/B", some 124⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "d/3", some 125⟩, rules := [{ kind := .effect, who := "discretionary spending limits", what := "adjustment in paragraph (1) has no effect and limits revert to December 31 levels", cond := ["full year discretionary appropriation Acts enacted after January 1, 2024"], refs := [⟨UsLaw.Usc.T2.«s901», "d/1", some 119⟩], quote := "then the adjustment to the applicable discretionary" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "e", some 126⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "e/1", some 127⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "e/1/A", some 128⟩, rules := [{ kind := .effect, who := "discretionary spending limit", what := "revised security category equals amount calculated in subsection (d)(1)(A)", cond := ["continuing appropriations in effect on or after January 1, 2025"], when := "for fiscal year 2025", refs := [⟨UsLaw.Usc.T2.«s901», "d/1/A", some 120⟩], quote := "for the revised security category, the amount" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "e/1/B", some 129⟩, rules := [{ kind := .effect, who := "discretionary spending limit", what := "revised non-security category equals amount calculated in subsection (d)(1)(B)", cond := ["continuing appropriations in effect on or after January 1, 2025"], when := "for fiscal year 2025", refs := [⟨UsLaw.Usc.T2.«s901», "d/1/B", some 121⟩], quote := "for the revised non-security category, the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "e/2", some 130⟩, rules := [{ kind := .procedure, who := "CBO, OMB, and President", what := "final sequestration report and order issued on earlier of specified days or 4/30/2025", cond := ["conditions in paragraph (1) are met"], when := "for fiscal year 2025", refs := [⟨UsLaw.Usc.T2.«s901», "e/1", some 127⟩, ⟨UsLaw.Usc.T2.«s901», "e/2/A", some 131⟩, ⟨UsLaw.Usc.T2.«s901», "e/2/B", some 132⟩], quote := "the final sequestration report for such fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "e/2/A", some 131⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "e/2/B", some 132⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901», "e/3", some 133⟩, rules := [{ kind := .effect, who := "discretionary spending limits", what := "adjustment in paragraph (1) has no effect and limits revert to December 31 levels", cond := ["full year discretionary appropriation Acts enacted after January 1, 2025"], refs := [⟨UsLaw.Usc.T2.«s901», "e/1", some 127⟩], quote := "then the adjustment to the applicable discretionary" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 127, some 128, some 129, some 130, some 131, some 132, some 133] }
+
+noncomputable def c_s901a : Coverage :=
+  { sec := UsLaw.Usc.T2.«s901a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "", none⟩, rules := [{ kind := .effect, who := "accounts", what := "discretionary appropriations and direct spending accounts shall be reduced", quote := "shall be reduced in accordance with" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "1", some 0⟩, rules := [{ kind := .duty, who := "OMB", what := "calculate deficit reduction for fiscal years 2013 through 2021", refs := [⟨UsLaw.Usc.T2.«s901a», "1/A", some 1⟩, ⟨UsLaw.Usc.T2.«s901a», "1/B", some 2⟩, ⟨UsLaw.Usc.T2.«s901a», "1/C", some 3⟩, ⟨UsLaw.Usc.T2.«s901a», "1/D", some 4⟩, ⟨UsLaw.Usc.T2.«s901a», "1/E", some 5⟩], quote := "OMB shall calculate the amount of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "1/A", some 1⟩, rules := [{ kind := .procedure, who := "OMB", what := "start calculation with $1,200,000,000,000", amt := "$1,200,000,000,000", quote := "starting with $1,200,000,000,000" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "1/B", some 2⟩, rules := [{ kind := .procedure, who := "OMB", what := "subtract deficit reduction achieved by joint committee bill", quote := "subtracting the amount of deficit reduction" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "1/C", some 3⟩, rules := [{ kind := .procedure, who := "OMB", what := "reduce difference by 18 percent for debt service", amt := "18%", quote := "reducing the difference by 18 percent" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "1/D", some 4⟩, rules := [{ kind := .procedure, who := "OMB", what := "divide the result by 9", amt := "/ 9", quote := "dividing the result by 9" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "1/E", some 5⟩, rules := [{ kind := .procedure, who := "OMB", what := "reduce calculated amount by $24,000,000,000", when := "fiscal year 2013", amt := "-$24,000,000,000", quote := "reducing the amount calculated under subparagraphs" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "2", some 6⟩, rules := [{ kind := .duty, who := "OMB", what := "allocate half of total reduction to defense and half to nondefense", refs := [⟨UsLaw.Usc.T2.«s901a», "1", some 0⟩], quote := "OMB shall allocate half of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "3/A", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "3/A/i", some 9⟩, rules := [{ kind := .procedure, who := "OMB", what := "take defense function reduction allocated under paragraph (2)", refs := [⟨UsLaw.Usc.T2.«s901a», "2", some 6⟩], quote := "taking the total reduction for the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "3/A/ii", some 10⟩, rules := [{ kind := .procedure, who := "OMB", what := "multiply by revised security category discretionary spending limit", quote := "multiplying by the discretionary spending limit" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "3/A/iii", some 11⟩, rules := [{ kind := .procedure, who := "OMB", what := "divide by security limit plus defense direct spending nonexempt outlays", quote := "dividing by the sum of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "3/B", some 12⟩, rules := [{ kind := .duty, who := "OMB", what := "calculate defense direct spending reduction by subtracting discretionary reduction", refs := [⟨UsLaw.Usc.T2.«s901a», "2", some 6⟩, ⟨UsLaw.Usc.T2.«s901a», "3/A", some 8⟩], quote := "OMB shall calculate the reduction to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "4/A", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "4/A/i", some 15⟩, rules := [{ kind := .procedure, who := "OMB", what := "take nondefense function reduction allocated under paragraph (2)", refs := [⟨UsLaw.Usc.T2.«s901a», "2", some 6⟩], quote := "taking the total reduction for nondefense" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "4/A/ii", some 16⟩, rules := [{ kind := .procedure, who := "OMB", what := "multiply by revised nonsecurity category discretionary spending limit", quote := "multiplying by the discretionary spending limit" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "4/A/iii", some 17⟩, rules := [{ kind := .procedure, who := "OMB", what := "divide by nonsecurity limit plus nondefense direct spending nonexempt outlays", quote := "dividing by the sum of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "4/B", some 18⟩, rules := [{ kind := .duty, who := "OMB", what := "calculate nondefense direct spending reduction by subtracting discretionary reduction", refs := [⟨UsLaw.Usc.T2.«s901a», "2", some 6⟩, ⟨UsLaw.Usc.T2.«s901a», "4/A", some 14⟩], quote := "OMB shall calculate the reduction to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "5", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "5/A", some 20⟩, rules := [{ kind := .duty, who := "OMB and President", what := "calculate and order account-level sequestration for FY 2013", when := "March 1, 2013", refs := [⟨UsLaw.Usc.T2.«s901a», "5/A/i", some 21⟩, ⟨UsLaw.Usc.T2.«s901a», "5/A/ii", some 22⟩], quote := "OMB shall calculate and the President" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "5/A/i", some 21⟩, rules := [{ kind := .effect, who := "revised security category accounts", what := "reduced to achieve defense discretionary reduction", refs := [⟨UsLaw.Usc.T2.«s901a», "3", some 7⟩], quote := "for the revised security category, an" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "5/A/ii", some 22⟩, rules := [{ kind := .effect, who := "revised nonsecurity category accounts", what := "reduced to achieve nondefense discretionary reduction", refs := [⟨UsLaw.Usc.T2.«s901a», "4", some 13⟩], quote := "for the revised nonsecurity category, an" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "5/B", some 23⟩, rules := [{ kind := .duty, who := "OMB", what := "reduce discretionary spending limits", exc := ["10", "11", "12", "13"], refs := [⟨UsLaw.Usc.T2.«s901a», "5/B/i", some 24⟩, ⟨UsLaw.Usc.T2.«s901a», "5/B/ii", some 25⟩], quote := "OMB shall reduce the discretionary spending" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "5/B/i", some 24⟩, rules := [{ kind := .effect, who := "revised security category limit", what := "reduced by defense discretionary reduction", refs := [⟨UsLaw.Usc.T2.«s901a», "3", some 7⟩], quote := "for the revised security category by" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "5/B/ii", some 25⟩, rules := [{ kind := .effect, who := "revised nonsecurity category limit", what := "reduced by nondefense discretionary reduction", refs := [⟨UsLaw.Usc.T2.«s901a», "4", some 13⟩], quote := "for the revised nonsecurity category by" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "6", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "6/A", some 27⟩, rules := [{ kind := .duty, who := "OMB and President", what := "prepare and order direct spending sequestration; Medicare max 2 percent", amt := "<= 2%", refs := [⟨UsLaw.Usc.T2.«s901a», "3", some 7⟩, ⟨UsLaw.Usc.T2.«s901a», "4", some 13⟩], quote := "OMB shall prepare and the President" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "6/B", some 28⟩, rules := [{ kind := .duty, who := "President", what := "order direct spending sequestration matching FY 2021 percentage reductions", when := "budget submission for FY 2022-2031", refs := [⟨UsLaw.Usc.T2.«s901a», "6/B/i", some 29⟩, ⟨UsLaw.Usc.T2.«s901a», "6/B/ii", some 30⟩], quote := "the President shall order a sequestration" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "6/B/i", some 29⟩, rules := [{ kind := .effect, who := "defense nonexempt direct spending", what := "percentage reduction matches fiscal year 2021 percent", refs := [⟨UsLaw.Usc.T2.«s901a», "3/B", some 12⟩], quote := "is the same percent as the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "6/B/ii", some 30⟩, rules := [{ kind := .effect, who := "nondefense nonexempt direct spending", what := "percentage reduction matches fiscal year 2021 percent", refs := [⟨UsLaw.Usc.T2.«s901a», "4/B", some 18⟩], quote := "is the same percent as the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "6/C", some 31⟩, rules := [{ kind := .duty, who := "President", what := "apply 1.0 percent Medicare reduction from April 1 to June 30, 2022", when := "April 1, 2022 through June 30, 2022", amt := "1.0%", refs := [⟨UsLaw.Usc.T2.«s901a», "6/A", some 27⟩], quote := "the payment reduction shall be 1.0" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "6/D", some 32⟩, rules := [{ kind := .duty, who := "President", what := "order 2.0 percent Medicare reduction for FY 2032", when := "FY 2032 budget submission", amt := "2.0%", quote := "order a sequestration of payments for" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "6/E", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "6/E/i", some 34⟩, rules := [{ kind := .effect, who := "defense nonexempt direct spending", what := "percentage reduction is 4.0 percent", when := "FY 2032", amt := "4.0%", refs := [⟨UsLaw.Usc.T2.«s901a», "6/D", some 32⟩], quote := "defense function is 4.0 percent" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "6/E/ii", some 35⟩, rules := [{ kind := .effect, who := "nondefense nonexempt direct spending", what := "percentage reduction is 2.8 percent", exc := ["6/D"], when := "FY 2032", amt := "2.8%", refs := [⟨UsLaw.Usc.T2.«s901a», "6/D", some 32⟩], quote := "nondefense functions is 2.8 percent" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "6/F", some 36⟩, rules := [{ kind := .duty, who := "President", what := "order Medicare sequestration for FY 2033", when := "FY 2033 budget submission", refs := [⟨UsLaw.Usc.T2.«s901a», "6/F/i", some 37⟩, ⟨UsLaw.Usc.T2.«s901a», "6/F/ii", some 38⟩], quote := "the President shall order a sequestration" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "6/F/i", some 37⟩, rules := [{ kind := .effect, who := "Medicare payments", what := "payment reduction shall be 2.0 percent", when := "first 5 months of effective order", amt := "2.0%", quote := "the payment reduction shall be 2.0" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "6/F/ii", some 38⟩, rules := [{ kind := .effect, who := "Medicare payments", what := "payment reduction shall be 0 percent", when := "last 7 months of effective order", amt := "0%", quote := "the payment reduction shall be 0" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "7", some 39⟩, rules := [{ kind := .duty, who := "OMB", what := "increase other nondefense reductions if Medicare 2 percent cap binds", cond := ["Medicare reduction would exceed 2 percent"], amt := "<= 2%", refs := [⟨UsLaw.Usc.T2.«s901a», "4", some 13⟩, ⟨UsLaw.Usc.T2.«s901a», "6", some 26⟩], quote := "OMB shall increase the reduction for" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "8", some 40⟩, rules := [{ kind := .procedure, who := "OMB", what := "implement any reductions in accordance with referenced procedures", quote := "Any reductions imposed under this section" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "9", some 41⟩, rules := [{ kind := .duty, who := "OMB", what := "submit sequestration calculation report to Congress", when := "dates specified in paragraph (2)", refs := [⟨UsLaw.Usc.T2.«s901a», "2", some 6⟩], quote := "OMB shall submit a report to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "10", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "10/A", some 43⟩, rules := [{ kind := .duty, who := "OMB", what := "calculate direct spending reductions ignoring 2013 BBA limit revisions", when := "fiscal years 2014 and 2015", refs := [⟨UsLaw.Usc.T2.«s901a», "3", some 7⟩, ⟨UsLaw.Usc.T2.«s901a», "4", some 13⟩], quote := "OMB shall make the calculations necessary" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "10/B", some 44⟩, rules := [{ kind := .exemption, who := "OMB", what := "paragraph (5)(B) shall not be implemented", when := "fiscal years 2014 and 2015", refs := [⟨UsLaw.Usc.T2.«s901a», "5/B", some 23⟩], quote := "Paragraph (5)(B) shall not be implemented" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "11", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "11/A", some 46⟩, rules := [{ kind := .duty, who := "OMB", what := "calculate direct spending reductions ignoring 2015 BBA limit revisions", when := "fiscal years 2016 and 2017", refs := [⟨UsLaw.Usc.T2.«s901a», "3", some 7⟩, ⟨UsLaw.Usc.T2.«s901a», "4", some 13⟩], quote := "OMB shall make the calculations necessary" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "11/B", some 47⟩, rules := [{ kind := .exemption, who := "OMB", what := "paragraph (5)(B) shall not be implemented", when := "fiscal years 2016 and 2017", refs := [⟨UsLaw.Usc.T2.«s901a», "5/B", some 23⟩], quote := "Paragraph (5)(B) shall not be implemented" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "12", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "12/A", some 49⟩, rules := [{ kind := .duty, who := "OMB", what := "calculate direct spending reductions ignoring 2018 BBA limit revisions", when := "fiscal years 2018 and 2019", refs := [⟨UsLaw.Usc.T2.«s901a», "3", some 7⟩, ⟨UsLaw.Usc.T2.«s901a», "4", some 13⟩], quote := "OMB shall make the calculations necessary" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "12/B", some 50⟩, rules := [{ kind := .exemption, who := "OMB", what := "paragraph (5)(B) shall not be implemented", when := "fiscal years 2018 and 2019", refs := [⟨UsLaw.Usc.T2.«s901a», "5/B", some 23⟩], quote := "Paragraph (5)(B) shall not be implemented" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "13", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "13/A", some 52⟩, rules := [{ kind := .duty, who := "OMB", what := "calculate direct spending reductions ignoring 2019 BBA limit revisions", when := "fiscal years 2020 and 2021", refs := [⟨UsLaw.Usc.T2.«s901a», "3", some 7⟩, ⟨UsLaw.Usc.T2.«s901a», "4", some 13⟩], quote := "OMB shall make the calculations necessary" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s901a», "13/B", some 53⟩, rules := [{ kind := .exemption, who := "OMB", what := "paragraph (5)(B) shall not be implemented", when := "fiscal years 2020 and 2021", refs := [⟨UsLaw.Usc.T2.«s901a», "5/B", some 23⟩], quote := "Paragraph (5)(B) shall not be implemented" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53] }
+
+noncomputable def c_s902 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s902»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s902», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "assure pre-October 1, 2002 deficit-increasing legislation triggers offsetting sequestration", quote := "The purpose of this section is" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "b/1", some 2⟩, rules := [{ kind := .duty, who := "OMB and President", what := "sequester to offset pre-October 1, 2002 legislation deficit increases", when := "within 15 days after Congress adjourns", refs := [⟨UsLaw.Usc.T2.«s902», "b/2", some 3⟩], quote := "there shall be a sequestration to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "b/2/A", some 4⟩, rules := [{ kind := .procedure, who := "OMB", what := "add budget year estimates of direct spending and receipts legislation", refs := [⟨UsLaw.Usc.T2.«s902», "d", some 15⟩], quote := "all OMB estimates for the budget" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "b/2/B", some 5⟩, rules := [{ kind := .procedure, who := "OMB", what := "add estimated savings resulting from prior year's sequestration", quote := "the estimated amount of savings in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "b/2/C", some 6⟩, rules := [{ kind := .procedure, who := "OMB", what := "add net current year deficit change not reflected in report", refs := [⟨UsLaw.Usc.T2.«s902», "d", some 15⟩], quote := "any net deficit increase or decrease" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "c/1/A", some 9⟩, rules := [{ kind := .procedure, who := "OMB and President", what := "first reduce automatic spending increases under section 906(a)", quote := "All reductions in automatic spending increases" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "c/1/B", some 10⟩, rules := [{ kind := .procedure, who := "OMB and President", what := "second make maximum reductions under sections 906(b) and 906(c)", cond := ["additional direct spending reductions required"], quote := "the maximum reductions permissible under sections" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "c/1/C", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "c/1/C/i", some 12⟩, rules := [{ kind := .procedure, who := "OMB and President", what := "third reduce remaining direct spending accounts uniformly; Medicare capped at 4%", cond := ["additional direct spending reductions required"], amt := "<= 4%", refs := [⟨UsLaw.Usc.T2.«s902», "b", some 1⟩], quote := "each remaining non-exempt direct spending" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "c/1/C/ii", some 13⟩, rules := [{ kind := .effect, who := "Commodity Credit Corporation", what := "following year outlay reductions credited in fiscal year of sequestration", quote := "outlay reductions (as a result of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "c/2", some 14⟩, rules := [{ kind := .effect, who := "accounts", what := "accounts shall be assumed to be at baseline level", quote := "accounts shall be assumed to be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "d", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "d/1", some 16⟩, rules := [{ kind := .duty, who := "CBO", what := "provide estimate of direct spending or receipts legislation to OMB", when := "as soon as practicable after passage", quote := "CBO shall provide an estimate to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "d/2", some 17⟩, rules := [{ kind := .duty, who := "OMB", what := "transmit report with CBO and OMB estimates to Congress", when := "within 7 calendar days after enactment", refs := [⟨UsLaw.Usc.T2.«s902», "d/2/A", some 18⟩, ⟨UsLaw.Usc.T2.«s902», "d/2/B", some 19⟩, ⟨UsLaw.Usc.T2.«s902», "d/2/C", some 20⟩], quote := "OMB shall transmit a report to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "d/2/A", some 18⟩, rules := [{ kind := .procedure, who := "OMB", what := "include CBO estimate in report", refs := [⟨UsLaw.Usc.T2.«s902», "d/1", some 16⟩], quote := "the CBO estimate of that legislation" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "d/2/B", some 19⟩, rules := [{ kind := .procedure, who := "OMB", what := "include OMB estimate using current assumptions", quote := "an OMB estimate of that legislation" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "d/2/C", some 20⟩, rules := [{ kind := .procedure, who := "OMB", what := "include explanation of difference between the two estimates", quote := "an explanation of any difference between" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "d/3", some 21⟩, rules := [{ kind := .duty, who := "OMB", what := "consult with Budget Committees regarding significant differences", cond := ["OMB determines significant difference exists"], refs := [⟨UsLaw.Usc.T2.«s902», "d/2", some 17⟩], quote := "OMB shall consult with the Committees" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "d/4", some 22⟩, rules := [{ kind := .effect, who := "estimates", what := "cover outlays or receipts changes excluding deposit insurance and emergencies", refs := [⟨UsLaw.Usc.T2.«s902», "d/4/A", some 23⟩, ⟨UsLaw.Usc.T2.«s902», "d/4/B", some 24⟩], quote := "The estimates under this section shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "d/4/A", some 23⟩, rules := [{ kind := .exemption, who := "deposit insurance guarantee commitment", what := "full funding and continuation excluded from estimates", quote := "full funding of, and continuation of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "d/4/B", some 24⟩, rules := [{ kind := .exemption, who := "emergency provisions", what := "provisions designated under subsection (e) excluded from estimates", refs := [⟨UsLaw.Usc.T2.«s902», "e", some 28⟩], quote := "emergency provisions as designated under subsection" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "d/5", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "d/5/A", some 26⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "determine common scorekeeping guidelines after consulting Budget Committees", quote := "determine common scorekeeping guidelines; and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "d/5/B", some 27⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "prepare estimates in conformance with guidelines", refs := [⟨UsLaw.Usc.T2.«s902», "d/5/A", some 26⟩], quote := "prepare estimates under this section" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s902», "e", some 28⟩, rules := [{ kind := .effect, who := "emergency requirement provisions", what := "amounts designated as emergency requirement; farm crop disaster assistance excluded", exc := ["direct spending for crop disaster assistance"], refs := [⟨UsLaw.Usc.T2.«s902», "d", some 15⟩], quote := "amounts of new budget authority, outlays" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s903 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s903»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s903», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "order sequestration to eliminate excess deficit exceeding margin", when := "within 15 days after session adjourns", quote := "there shall be a sequestration to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "b", some 1⟩, rules := [{ kind := .definition, who := "excess deficit", what := "estimated deficit minus specified amounts", quote := "The excess deficit is, if greater" },
+        { kind := .definition, who := "margin", what := "zero for FY1992-1993, $15,000,000,000 for FY1994-1995", amt := "$15,000,000,000", scope := "fiscal years 1992 through 1995", quote := "The “margin” for fiscal year 1992" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "b/1", some 2⟩, rules := [{ kind := .effect, who := "excess deficit", what := "subtract maximum deficit amount for budget year", quote := "the maximum deficit amount for that" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "b/2", some 3⟩, rules := [{ kind := .effect, who := "excess deficit", what := "subtract amounts designated as emergency direct spending or receipts", quote := "designated as emergency direct spending or" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "b/3", some 4⟩, rules := [{ kind := .effect, who := "excess deficit", what := "subtract deposit insurance reestimate calculated under subsection (h)", exc := ["full adjustment for technical and economic"], refs := [⟨UsLaw.Usc.T2.«s903», "h", some 34⟩], quote := "deposit insurance reestimate for that year" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "c", some 5⟩, rules := [{ kind := .effect, who := "required outlay reductions", what := "half obtained from defense accounts, half from non-defense accounts", quote := "half of the required outlay reductions" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "d", some 6⟩, rules := [{ kind := .duty, who := "OMB and agencies", what := "reduce each non-exempt defense account by uniform percentage", refs := [⟨UsLaw.Usc.T2.«s903», "c", some 5⟩], quote := "Each non-exempt defense account shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "e", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "e/1", some 8⟩, rules := [{ kind := .duty, who := "OMB and agencies", what := "make all reductions in automatic spending increases under section 906(a)", refs := [⟨UsLaw.Usc.T2.«s906», "a", some 0⟩], quote := "All reductions in automatic spending increases" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "e/2", some 9⟩, rules := [{ kind := .duty, who := "OMB and agencies", what := "make maximum reduction permissible under section 906(b) and 906(c)", cond := ["additional reductions in non-defense accounts required"], refs := [⟨UsLaw.Usc.T2.«s906», "b", some 1⟩, ⟨UsLaw.Usc.T2.«s906», "c", some 2⟩], quote := "maximum reduction permissible under sections 906(b)" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "e/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "e/3/A", some 11⟩, rules := [{ kind := .duty, who := "OMB and agencies", what := "reduce remaining non-exempt, non-defense accounts by uniform percentage", cond := ["additional reductions in non-defense accounts required"], refs := [⟨UsLaw.Usc.T2.«s903», "c", some 5⟩], quote := "each remaining non-exempt, non-defense account" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "e/3/A/i", some 12⟩, rules := [{ kind := .prohibition, who := "OMB and agencies", what := "reduce medicare program by more than 2 percent in total", amt := "2%", quote := "shall not be reduced by more" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "e/3/A/ii", some 13⟩, rules := [{ kind := .prohibition, who := "OMB and agencies", what := "reduce specified health programs by more than 2 percent in total", amt := "2%", quote := "shall not be reduced by more" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "e/3/B", some 14⟩, rules := [{ kind := .effect, who := "outlay reduction", what := "credit following fiscal year CCC outlay reductions to sequestration year", scope := "Commodity Credit Corporation price support contracts", quote := "shall be credited as outlay reductions" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "f", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "f/1", some 16⟩, rules := [{ kind := .effect, who := "accounts", what := "assume level in baseline minus reductions under sections 901 and 902", refs := [⟨UsLaw.Usc.T2.«s901», "", none⟩, ⟨UsLaw.Usc.T2.«s902», "", none⟩, ⟨UsLaw.Usc.T2.«s903», "b", some 1⟩, ⟨UsLaw.Usc.T2.«s903», "c", some 5⟩, ⟨UsLaw.Usc.T2.«s903», "d", some 6⟩, ⟨UsLaw.Usc.T2.«s903», "e", some 7⟩], quote := "accounts shall be assumed to be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "f/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "f/2/A", some 18⟩, rules := [{ kind := .duty, who := "OMB and agencies", what := "subtract sequestration from annualized amount under part-year appropriation", refs := [⟨UsLaw.Usc.T2.«s903», "d", some 6⟩, ⟨UsLaw.Usc.T2.«s903», "e", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "f/2/B", some 19⟩, rules := [{ kind := .duty, who := "OMB and agencies", what := "subtract sequestration from amount provided by full-year appropriation", refs := [⟨UsLaw.Usc.T2.«s903», "d", some 6⟩, ⟨UsLaw.Usc.T2.«s903», "e", some 7⟩], quote := "from the amount otherwise provided by" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "g", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "g/1", some 21⟩, rules := [{ kind := .duty, who := "President and OMB", what := "adjust maximum deficit amounts by increasing or decreasing section 665 amounts", refs := [⟨UsLaw.Usc.T2.«s665», "", none⟩], quote := "Each adjustment shall be made by" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "g/1/A", some 22⟩, rules := [{ kind := .duty, who := "President", what := "adjust maximum deficit amounts for FY1992-1995 when submitting budget", scope := "fiscal years 1992 and 1993 budget submissions", quote := "maximum deficit amounts for fiscal years" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "g/1/B", some 23⟩, rules := [{ kind := .power, who := "President", what := "adjust maximum deficit amounts for FY1994 and FY1995", scope := "fiscal years 1994 and 1995 budget submissions", refs := [⟨UsLaw.Usc.T2.«s903», "g/2", some 26⟩, ⟨UsLaw.Usc.T2.«s901», "b/2/E", some 61⟩], quote := "President may choose to adjust the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "g/1/C", some 24⟩, rules := [{ kind := .duty, who := "President and OMB", what := "adjust maximum deficit amount by discretionary spending limit adjustment", cond := ["President chooses not to make adjustments under B"], refs := [⟨UsLaw.Usc.T2.«s903», "g/1/B", some 23⟩], quote := "maximum deficit amount for that fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "g/1/D", some 25⟩, rules := [{ kind := .duty, who := "OMB", what := "make adjustments when submitting sequestration update and final reports", quote := "OMB submits the sequestration update report" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "g/2", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "g/2/A", some 27⟩, rules := [{ kind := .procedure, who := "OMB", what := "calculate baseline deficit or surplus using specified assumptions and limits", refs := [⟨UsLaw.Usc.T2.«s665», "", none⟩], quote := "baseline deficit or surplus shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "g/2/B", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "g/2/B/i", some 29⟩, rules := [{ kind := .procedure, who := "OMB", what := "add estimates of direct spending and receipts legislation", quote := "estimates of direct spending and receipts" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "g/2/B/ii", some 30⟩, rules := [{ kind := .procedure, who := "OMB", what := "add estimated savings in direct spending programs from prior sequestration", quote := "estimated amount of savings in direct" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "g/2/C", some 31⟩, rules := [{ kind := .procedure, who := "OMB", what := "subtract amount under subparagraph (B) from amount under subparagraph (A)", refs := [⟨UsLaw.Usc.T2.«s903», "g/2/A", some 27⟩, ⟨UsLaw.Usc.T2.«s903», "g/2/B", some 28⟩], quote := "amount calculated under subparagraph (B) shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "g/2/D", some 32⟩, rules := [{ kind := .procedure, who := "OMB", what := "subtract section 665 maximum deficit amount from subparagraph (C) amount", refs := [⟨UsLaw.Usc.T2.«s665», "", none⟩, ⟨UsLaw.Usc.T2.«s903», "g/2/C", some 31⟩], quote := "maximum deficit amount set forth in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "g/2/E", some 33⟩, rules := [{ kind := .effect, who := "adjustment", what := "amount calculated under subparagraph (D) is required adjustment amount", refs := [⟨UsLaw.Usc.T2.«s903», "g/1", some 21⟩, ⟨UsLaw.Usc.T2.«s903», "g/2/D", some 32⟩], quote := "amount of the adjustment required by" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "h", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "h/1", some 35⟩, rules := [{ kind := .duty, who := "President", what := "set forth initial estimates of net federal deposit insurance costs", when := "submission of fiscal year 1993 budget", scope := "fiscal year 1994 and 1995 costs", quote := "initial estimates of the net costs" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s903», "h/2", some 36⟩, rules := [{ kind := .procedure, who := "OMB", what := "calculate deposit insurance reestimate by subtracting initial estimate from current estimate", scope := "fiscal year 1994 and fiscal year 1995", refs := [⟨UsLaw.Usc.T2.«s903», "h/1", some 35⟩], quote := "amount of the reestimate of deposit" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
+
+noncomputable def c_s904 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s904»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s904», "a", some 0⟩, rules := [{ kind := .procedure, who := "CBO, OMB, President", what := "complete specified sequestration actions according to timetable", quote := "timetable with respect to this subchapter" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "b", some 1⟩, rules := [{ kind := .duty, who := "CBO and OMB", what := "submit reports to House, Senate, OMB or President on issuance day", quote := "Each report required by this section" },
+        { kind := .duty, who := "CBO and OMB", what := "print notice of report in Federal Register on following day", when := "day after report issuance", quote := "notice of the report shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "c/1", some 3⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "issue preview report regarding discretionary, pay-as-you-go, and deficit sequestration", when := "dates specified in subsection (a)", refs := [⟨UsLaw.Usc.T2.«s904», "a", some 0⟩], quote := "OMB and CBO shall issue a" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "c/2", some 4⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "set forth discretionary spending limits estimates through 2025 in preview reports", quote := "preview reports shall set forth estimates" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "c/3/A", some 6⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "set forth net deficit increase or decrease estimates in preview reports", quote := "amount of net deficit increase or" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "c/3/B", some 7⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "identify in preview reports post-Nov 5 1990 laws and their budgetary effects", quote := "list identifying each law enacted and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "c/3/C", some 8⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "set forth sequestration percentage to eliminate deficit increase in preview reports", quote := "sequestration percentage or (if the required" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "c/4", some 9⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "set forth budget year deficit sequestration estimates in preview reports", exc := ["CBO optional exclusion for maximum deficit adjustment"], quote := "preview reports shall set forth for" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "c/4/A", some 10⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "set forth maximum deficit amount, estimated deficit, excess deficit, margin", quote := "maximum deficit amount, the estimated deficit" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "c/4/B", some 11⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "set forth required reductions and remaining excess deficit in preview reports", quote := "amount of reductions required under" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "c/4/C", some 12⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "set forth defense account sequestration percentage in preview reports", quote := "sequestration percentage necessary to achieve the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "c/4/D", some 13⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "set forth reductions required under sections 903(e)(1) and 903(e)(2)", refs := [⟨UsLaw.Usc.T2.«s903», "e/1", some 8⟩, ⟨UsLaw.Usc.T2.«s903», "e/2", some 9⟩], quote := "reductions required under sections 903(e)(1)" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "c/4/E", some 14⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "set forth non-defense account sequestration percentage in preview reports", quote := "sequestration percentage necessary to achieve the required reduction in non-defense" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "c/5", some 15⟩, rules := [{ kind := .duty, who := "OMB", what := "explain differences between OMB and CBO estimates in preview reports", quote := "OMB reports shall explain the differences" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "d", some 16⟩, rules := [{ kind := .duty, who := "President", what := "notify Congress of intended flexibility regarding military personnel accounts", when := "on or before August 10", refs := [⟨UsLaw.Usc.T2.«s904», "a", some 0⟩], quote := "President shall notify the Congress of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "e", some 17⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "issue sequestration update report containing preview info and disaster funding estimate", when := "dates specified in subsection (a)", refs := [⟨UsLaw.Usc.T2.«s904», "a", some 0⟩], quote := "issue a sequestration update report, reflecting" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "f", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "f/1", some 19⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "issue final sequestration report reflecting enacted laws", when := "dates specified in subsection (a)", refs := [⟨UsLaw.Usc.T2.«s904», "a", some 0⟩], quote := "issue a final sequestration report, updated" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "f/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "f/2/A", some 21⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "set forth discretionary spending limits and disaster adjustment estimates through 2025", quote := "applicable discretionary spending limits for each" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "f/2/B", some 22⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "set forth estimated new budget authority, outlays, and breach for categories", quote := "estimated new budget authority and outlays" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "f/2/C", some 23⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "set forth required sequestration percentages for categories needing sequestration", quote := "sequestration percentages necessary to achieve the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "f/2/D", some 24⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "set forth budgetary resource baseline and sequestration estimates per account", quote := "estimates of the baseline level of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "f/3", some 25⟩, rules := [{ kind := .duty, who := "OMB and CBO", what := "set forth pay-as-you-go and deficit estimates and outyear direct spending effects", quote := "final reports shall contain all the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "f/4", some 26⟩, rules := [{ kind := .duty, who := "OMB", what := "explain differences from CBO estimates exceeding threshold in final report", amt := "$5,000,000", quote := "OMB report shall explain any differences" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "f/5", some 27⟩, rules := [{ kind := .duty, who := "President", what := "issue order fully implementing without change required OMB sequestrations", cond := ["OMB final report estimates sequestration required"], when := "15 days after end of session", refs := [⟨UsLaw.Usc.T2.«s904», "a", some 0⟩], quote := "President shall issue an order fully" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "g", some 28⟩, rules := [{ kind := .duty, who := "CBO", what := "issue report containing paragraph (f)(2) information", cond := ["within-session appropriation causes breach"], when := "10 days after appropriation enacted", refs := [⟨UsLaw.Usc.T2.«s904», "f/2", some 20⟩], quote := "CBO shall issue a report containing" },
+        { kind := .duty, who := "OMB", what := "issue report containing paragraphs (f)(2) and (f)(4) information", cond := ["within-session appropriation causes breach"], when := "15 days after appropriation enacted", refs := [⟨UsLaw.Usc.T2.«s904», "f/2", some 20⟩, ⟨UsLaw.Usc.T2.«s904», "f/4", some 26⟩], quote := "OMB shall issue a report containing" },
+        { kind := .duty, who := "President", what := "issue order implementing without change required OMB within-session sequestrations", cond := ["within-session appropriation causes breach"], when := "same day as OMB report", quote := "President shall issue an order fully implementing without change all sequestrations required by the OMB calculations set forth in that report." }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "h", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "h/1", some 30⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "submit compliance report on Presidential sequestration order to Congress and President", cond := ["requested by House or Senate Budget Committee"], quote := "Comptroller General shall submit to the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "h/2", some 31⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "submit compliance report on OMB and CBO reports to Congress and President", cond := ["requested by House or Senate Budget Committee"], quote := "report issued by OMB or CBO" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "i", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "i/1", some 33⟩, rules := [{ kind := .duty, who := "CBO", what := "notify Congress if real economic growth projected negative for 2 consecutive quarters", quote := "CBO shall notify the Congress if" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "i/2", some 34⟩, rules := [{ kind := .duty, who := "CBO", what := "notify Congress if real economic growth rate under one percent for 2 quarters", quote := "rate of real economic growth for" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s904», "j", some 35⟩, rules := [{ kind := .duty, who := "OMB", what := "use economic and technical assumptions from President's most recent budget", scope := "all reports required by this section", quote := "OMB shall use the same economic" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_s905 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s905»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s905», "a", some 0⟩, rules := [{ kind := .exemption, who := "old-age, survivors, and disability insurance and railroad retirement", what := "exempt from reduction under any order under this subchapter", refs := [⟨UsLaw.Usc.T42.«s401», "", none⟩, ⟨UsLaw.Usc.T45.«s231b», "", none⟩, ⟨UsLaw.Usc.T45.«s231c», "", none⟩], quote := "shall be exempt from reduction" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "b", some 1⟩, rules := [{ kind := .exemption, who := "listed veterans programs", what := "exempt from reduction under any order under this subchapter", quote := "following programs shall be exempt" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "c", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not reduce payments for net interest under any order", quote := "No reduction of payments for net" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "d/1", some 4⟩, rules := [{ kind := .exemption, who := "refundable tax credit payments to individuals", what := "exempt from reduction under any order under this subchapter", quote := "shall be exempt from reduction" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "d/2", some 5⟩, rules := [{ kind := .exemption, who := "certain elective payments to taxpayers", what := "exempt from reduction under any order under this subchapter", quote := "shall be exempt from reduction" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "e", some 6⟩, rules := [{ kind := .exemption, who := "non-defense unobligated balances", what := "exempt from reduction under any order under this subchapter", exc := ["balances in the defense category"], quote := "shall be exempt from reduction" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "f", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "f/1", some 8⟩, rules := [{ kind := .power, who := "President", what := "exempt military personnel account or provide lower uniform percentage reduction", quote := "exempt that account from sequestration" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "f/2", some 9⟩, rules := [{ kind := .prohibition, who := "President", what := "not exercise paragraph (1) authority", exc := ["notifies Congress of manner on or before specified date"], refs := [⟨UsLaw.Usc.T2.«s905», "f/1", some 8⟩], quote := "may not use the authority" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "g", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "g/1/A", some 12⟩, rules := [{ kind := .exemption, who := "listed budget accounts and activities", what := "exempt from reduction under any order under this subchapter", quote := "following budget accounts and activities shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "g/1/B", some 13⟩, rules := [{ kind := .exemption, who := "listed Federal retirement and disability accounts and activities", what := "exempt from reduction under any order under this subchapter", quote := "following Federal retirement and disability accounts" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "g/2", some 14⟩, rules := [{ kind := .exemption, who := "prior legal obligations in listed accounts and activities", what := "exempt from any order issued under this subchapter", quote := "Prior legal obligations of the Government" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "h", some 15⟩, rules := [{ kind := .exemption, who := "listed low-income programs", what := "exempt from reduction under any order under this subchapter", quote := "following programs shall be exempt" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "i", some 16⟩, rules := [{ kind := .exemption, who := "listed economic recovery programs", what := "exempt from reduction under any order under this subchapter", quote := "following programs shall be exempt" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "j", some 17⟩, rules := [{ kind := .exemption, who := "listed split treatment programs", what := "exempt from order to extent resources subject to obligation limitations", quote := "shall be exempt from any order" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s905», "k", some 18⟩, rules := [{ kind := .effect, who := "account or activity", what := "identified by designated budget account identification code number", scope := "b, g, h", refs := [⟨UsLaw.Usc.T2.«s905», "b", some 1⟩, ⟨UsLaw.Usc.T2.«s905», "g", some 10⟩, ⟨UsLaw.Usc.T2.«s905», "h", some 15⟩], quote := "each account is identified by the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s906 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s906»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s906», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "b", some 1⟩, rules := [{ kind := .effect, who := "student loans", what := "fees increase and special allowances reduce by sequestration percentage", when := "sequestration order in effect", quote := "shall each be increased by the uniform" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/1/A", some 5⟩, rules := [{ kind := .duty, who := "OMB and President", what := "implement Medicare Parts A and B payment reductions for one-year period", refs := [⟨UsLaw.Usc.T2.«s906», "d/2", some 7⟩, ⟨UsLaw.Usc.T2.«s906», "d/4", some 11⟩], quote := "OMB shall determine, and the applicable Presidential" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/1/B", some 6⟩, rules := [{ kind := .duty, who := "OMB and President", what := "implement Medicare Parts C and D payment reductions for one-year period", refs := [⟨UsLaw.Usc.T2.«s906», "d/2", some 7⟩], quote := "to monthly payments under contracts under such" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/2", some 7⟩, rules := [{ kind := .effect, who := "Medicare payments", what := "reductions across title XVIII programs shall be uniform rate up to 4%", amt := "max 4%", quote := "shall not exceed 4 percent, across" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/3/A", some 9⟩, rules := [{ kind := .effect, who := "Medicare payment reduction", what := "applies to services furnished during effective period of order", exc := ["cost reporting period applies under (B)"], quote := "reduction shall be applied to payment for" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/3/B", some 10⟩, rules := [{ kind := .effect, who := "Medicare cost-based payment", what := "reduction applies proportionally to costs incurred during cost reporting period", cond := ["payment made on reasonable cost basis"], quote := "only (for each such cost reporting period)" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/4", some 11⟩, rules := [{ kind := .effect, who := "subsequent Medicare order", what := "takes effect first month after end of prior order period", refs := [⟨UsLaw.Usc.T2.«s906», "d/1", some 4⟩], quote := "shall not take effect until the first" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/5", some 12⟩, rules := [{ kind := .effect, who := "Medicare provider", what := "considered to accept reduced reasonable charge as payment in full", cond := ["reduction made under paragraph (1)"], quote := "shall be considered to have accepted payment" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/6", some 13⟩, rules := [{ kind := .prohibition, who := "Secretary of Health and Human Services", what := "not consider sequestration reductions when computing payment rate adjustments", refs := [⟨UsLaw.Usc.T2.«s906», "d/6/A", some 14⟩, ⟨UsLaw.Usc.T2.«s906», "d/6/B", some 15⟩, ⟨UsLaw.Usc.T2.«s906», "d/6/C", some 16⟩], quote := "shall not take into account any reductions" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/6/A", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/6/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/6/C", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/7", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/7/A", some 18⟩, rules := [{ kind := .exemption, who := "Part D low-income subsidies", what := "exempt from sequestration under this subchapter", quote := "Premium and cost-sharing subsidies under section" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/7/B", some 19⟩, rules := [{ kind := .exemption, who := "Part D catastrophic subsidy", what := "exempt from sequestration under this subchapter", quote := "Payments under section 1860D–15(b) and (e)(2)(B)" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "d/7/C", some 20⟩, rules := [{ kind := .exemption, who := "Qualified individual (QI) premiums", what := "exempt from sequestration under this subchapter", quote := "Payments to States for coverage of Medicare" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "e", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "e/1", some 22⟩, rules := [{ kind := .effect, who := "specified health and veterans accounts", what := "maximum reduction in budget authority for listed accounts is 2 percent", amt := "max 2%", refs := [⟨UsLaw.Usc.T2.«s906», "e/2", some 23⟩], quote := "shall be 2 percent" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "e/2", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "e/2/A", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "e/2/B", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "e/2/C", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "e/2/D", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "e/2/E", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "f", some 29⟩, rules := [{ kind := .duty, who := "President", what := "reduce child support enforcement through Federal matching rate reduction", quote := "any order issued by the President under" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "g", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "g/1", some 31⟩, rules := [{ kind := .effect, who := "Federal and military pay", what := "subject to administrative reduction but pay rates not reducible", refs := [⟨UsLaw.Usc.T2.«s906», "g/1/A", some 32⟩, ⟨UsLaw.Usc.T2.«s906», "g/1/B", some 33⟩], quote := "shall be subject to reduction under an" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "g/1/A", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "g/1/B", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "g/2", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "g/2/A", some 35⟩, rules := [{ kind := .definition, who := "statutory pay system", what := "meaning given in referenced section", quote := "The term “statutory pay system” shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "g/2/B", some 36⟩, rules := [{ kind := .definition, who := "elements of military pay", what := "compensation, allowances, cadet and midshipman pay", refs := [⟨UsLaw.Usc.T2.«s906», "g/2/B/i", some 37⟩, ⟨UsLaw.Usc.T2.«s906», "g/2/B/ii", some 38⟩, ⟨UsLaw.Usc.T2.«s906», "g/2/B/iii", some 39⟩], quote := "The term “elements of military pay” means" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "g/2/B/i", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "g/2/B/ii", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "g/2/B/iii", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "g/2/C", some 40⟩, rules := [{ kind := .definition, who := "uniformed services", what := "meaning given in referenced section", quote := "The term “uniformed services” shall have" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "h", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "h/1", some 42⟩, rules := [{ kind := .effect, who := "administrative expenses", what := "subject to sequestration reduction without regard to any program exemptions", quote := "administrative expenses incurred by the departments and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "h/2", some 43⟩, rules := [{ kind := .effect, who := "self-supporting programs", what := "administrative expenses subject to reduction under sequester order", exc := ["specifically exempted in this subchapter"], quote := "administrative expenses of any program, project, activity" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "h/3", some 44⟩, rules := [{ kind := .effect, who := "State administrative reimbursements", what := "not Federal administrative expenses; subject to reduction as program is", quote := "Payments made by the Federal Government to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "h/4", some 45⟩, rules := [{ kind := .exemption, who := "specified entities and funds", what := "subsection (h) does not apply", refs := [⟨UsLaw.Usc.T2.«s906», "h/4/A", some 46⟩, ⟨UsLaw.Usc.T2.«s906», "h/4/B", some 47⟩, ⟨UsLaw.Usc.T2.«s906», "h/4/C", some 48⟩, ⟨UsLaw.Usc.T2.«s906», "h/4/D", some 49⟩, ⟨UsLaw.Usc.T2.«s906», "h/4/E", some 50⟩, ⟨UsLaw.Usc.T2.«s906», "h/4/F", some 51⟩, ⟨UsLaw.Usc.T2.«s906», "h/4/G", some 52⟩], quote := "this subsection shall not apply with respect" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "h/4/A", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "h/4/B", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "h/4/C", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "h/4/D", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "h/4/E", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "h/4/F", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "h/4/G", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "i", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "i/1", some 54⟩, rules := [{ kind := .exemption, who := "unemployment compensation and accounts", what := "specified unemployment payments, advances, and accounts not subject to reduction", refs := [⟨UsLaw.Usc.T2.«s906», "i/1/A", some 55⟩, ⟨UsLaw.Usc.T2.«s906», "i/1/B", some 56⟩, ⟨UsLaw.Usc.T2.«s906», "i/1/C", some 57⟩, ⟨UsLaw.Usc.T2.«s906», "i/1/D", some 58⟩], quote := "shall not be subject to reduction" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "i/1/A", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "i/1/B", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "i/1/C", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "i/1/D", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "i/2/A", some 60⟩, rules := [{ kind := .permission, who := "State", what := "reduce extended unemployment benefit payments up to Federal reduction percentage", quote := "A State may reduce each weekly bene­fit" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "i/2/B", some 61⟩, rules := [{ kind := .effect, who := "State reduction", what := "not considered a failure to fulfill legal requirements", refs := [⟨UsLaw.Usc.T2.«s906», "i/2/A", some 60⟩], quote := "shall not be considered as a failure" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "j", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "j/1", some 63⟩, rules := [{ kind := .power, who := "Commodity Credit Corporation", what := "operate as corporation and buy and sell commodities in world trade", quote := "This title shall not restrict the Commodity" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "j/2", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "j/2/A", some 65⟩, rules := [{ kind := .effect, who := "Commodity Credit Corporation loans", what := "prior contracts not reduced; subsequent cash payments subject to reduction", refs := [⟨UsLaw.Usc.T2.«s906», "j/2/B", some 66⟩], quote := "Loan eligibility under any contract entered into" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "j/2/B", some 66⟩, rules := [{ kind := .duty, who := "President", what := "reduce crop loan contracts equally; apply to next crop if partially issued", refs := [⟨UsLaw.Usc.T2.«s906», "j/3", some 67⟩], quote := "Each loan contract entered into with producers" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "j/3", some 67⟩, rules := [{ kind := .permission, who := "President", what := "delay Commodity Credit Corporation outlay reductions to following fiscal year", refs := [⟨UsLaw.Usc.T2.«s906», "j/1", some 63⟩], quote := "any reduction under the order applicable to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "j/4", some 68⟩, rules := [{ kind := .effect, who := "Commodity Credit Corporation reductions", what := "must achieve uniform outlay reduction rate across programs up to order rate", refs := [⟨UsLaw.Usc.T2.«s906», "j/2", some 64⟩], quote := "shall be made so as to ensure" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "j/5", some 69⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "reduce milk price received by producers as sole reduction mechanism", quote := "Secretary of Agriculture shall provide for a" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "j/6", some 70⟩, rules := [{ kind := .effect, who := "net realized losses appropriation", what := "authority covering net realized losses of Commodity Credit Corporation not limited", quote := "Nothing in this joint resolution shall limit" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "k", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "k/1", some 72⟩, rules := [{ kind := .effect, who := "sequestered budgetary resources", what := "permanently cancelled", exc := ["revolving, trust, special fund, or offsetting collection under paragraph (6)"], refs := [⟨UsLaw.Usc.T2.«s906», "k/6", some 77⟩], quote := "shall be permanently cancelled, except as provided" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "k/2", some 73⟩, rules := [{ kind := .effect, who := "programs within budget account", what := "same percentage sequestration applies uniformly across all programs, projects, activities", quote := "the same percentage sequestration shall apply to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "k/3", some 74⟩, rules := [{ kind := .procedure, who := "administering agencies", what := "issue regulations implementing sequestration within 120 days of order", when := "within 120 days of sequestration order", quote := "Administrative regulations or similar actions implementing a" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "k/4", some 75⟩, rules := [{ kind := .effect, who := "sequestered obligations", what := "reduced only in the fiscal year in which sequester occurs", exc := ["otherwise provided"], quote := "obligations in sequestered accounts shall be reduced" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "k/5", some 76⟩, rules := [{ kind := .effect, who := "sequestered automatic spending increase", what := "disregarded index increase not taken into account in subsequent fiscal years", quote := "shall not be taken into account in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s906», "k/6", some 77⟩, rules := [{ kind := .effect, who := "sequestered funds and offsetting collections", what := "unavailable in sequestration year but available in subsequent years", scope := "revolving, trust, special funds, offsetting collections", quote := "shall not be available for obligation during" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77] }
+
+noncomputable def c_s907 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s907»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s907», "a", some 0⟩, rules := [{ kind := .definition, who := "baseline", what := "projection of current-year budget levels into budget year and outyears", quote := "baseline refers to a projection of current-year" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "b/1", some 2⟩, rules := [{ kind := .effect, who := "direct spending and receipts baseline", what := "assumed to operate as specified in law with adequate entitlement funding", quote := "Laws providing or creating direct spending and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "b/2/A/i", some 5⟩, rules := [{ kind := .effect, who := "programs enacted on or before August 5, 1997", what := "not assumed to expire if estimated current outlays exceed $50,000,000", cond := ["estimated current year outlays greater than $50,000,000"], quote := "No program established by a law enacted" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "b/2/A/ii", some 6⟩, rules := [{ kind := .effect, who := "suspended program expiring", what := "assumed to operate as immediately before suspension expiration", cond := ["estimated fiscal year outlays exceed $50,000,000"], refs := [⟨UsLaw.Usc.T2.«s907», "b/2/A/i", some 5⟩], quote := "shall be assumed to continue to operate" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "b/2/B", some 7⟩, rules := [{ kind := .effect, who := "veterans' compensation baseline", what := "increase assumed equal to increase required for veterans' pensions", exc := ["otherwise provided by law enacted in session"], quote := "The increase for veterans’ compensation for a" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "b/2/C", some 8⟩, rules := [{ kind := .effect, who := "expiring trust fund excise taxes", what := "assumed to be extended at current rates", quote := "Excise taxes dedicated to a trust fund" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "b/2/D", some 9⟩, rules := [{ kind := .effect, who := "expiring program under law", what := "assumed to continue operating as in effect immediately before expiration", cond := ["estimated current year outlays exceed $50,000,000"], quote := "shall be assumed to continue to operate" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "b/3", some 10⟩, rules := [{ kind := .effect, who := "Hospital Insurance Trust Fund", what := "receipts and disbursements included in all calculations under this Act", quote := "receipts and disbursements of the Hospital Insurance" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "c/1", some 12⟩, rules := [{ kind := .effect, who := "discretionary appropriations baseline", what := "based on full-year appropriations or current-year levels sequentially adjusted", refs := [⟨UsLaw.Usc.T2.«s907», "c/2", some 13⟩, ⟨UsLaw.Usc.T2.«s907», "c/3", some 14⟩, ⟨UsLaw.Usc.T2.«s907», "c/4", some 15⟩, ⟨UsLaw.Usc.T2.«s907», "c/5", some 16⟩], quote := "Budgetary resources other than unobligated balances" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "c/2", some 13⟩, rules := [{ kind := .effect, who := "expiring housing contracts baseline adjustment", what := "adjusted for difference in contract expiration count times average current-year cost", quote := "New budget authority to renew expiring multiyear" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "c/3", some 14⟩, rules := [{ kind := .effect, who := "social insurance administrative expenses baseline", what := "adjusted by percentage change in beneficiary population from current year", quote := "Budgetary resources for the administrative expenses of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "c/4", some 15⟩, rules := [{ kind := .effect, who := "Federal employee pay baseline", what := "adjusted to reflect full 12-month costs without absorption of pay adjustments", quote := "Current-year new budget authority for Federal employees" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "c/5", some 16⟩, rules := [{ kind := .effect, who := "baseline inflators", what := "personnel adjusted by Employment Cost Index; other resources by GDP chain-type index", refs := [⟨UsLaw.Usc.T2.«s907», "c/1", some 12⟩], quote := "The inflator used in paragraph (1)" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "c/6", some 17⟩, rules := [{ kind := .effect, who := "continuing appropriations and transfers baseline", what := "annualized for partial-year continuing appropriations and adjusted for transfers", quote := "continuing appropriation is in effect for less" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "d", some 18⟩, rules := [{ kind := .effect, who := "baseline concepts", what := "current-year amounts calculated using concepts and definitions required for budget year", quote := "current-year amounts shall be calculated using the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907», "e", some 19⟩, rules := [{ kind := .prohibition, who := "scorekeeper", what := "not include asset sale proceeds resulting in federal financial cost", quote := "Amounts realized from the sale of an" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s907a : Coverage :=
+  { sec := UsLaw.Usc.T2.«s907a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Majority Leader of the House of Representatives", what := "introduce specified joint resolution suspending relevant budget provisions", when := "CBO issues low-growth report", refs := [⟨UsLaw.Usc.T2.«s907a», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s904», "i", some 32⟩], quote := "Majority Leader of the House" },
+        { kind := .duty, who := "Majority Leader of the Senate", what := "introduce specified joint resolution suspending relevant budget provisions", when := "CBO issues low-growth report", refs := [⟨UsLaw.Usc.T2.«s907a», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s904», "i", some 32⟩], quote := "Majority Leader of the Senate shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "Congress", what := "use specified text after resolving clause in introduced joint resolution", refs := [⟨UsLaw.Usc.T2.«s907a», "a/1", some 1⟩], quote := "matter after the resolving clause" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "Congress", what := "use specified title without any preamble in joint resolution", refs := [⟨UsLaw.Usc.T2.«s907a», "a/1", some 1⟩], quote := "title of the joint resolution" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "a/3", some 5⟩, rules := [{ kind := .procedure, who := "House or Senate", what := "refer joint resolution to appropriate committee and report without amendment", when := "within five session days of introduction", refs := [⟨UsLaw.Usc.T2.«s907a», "a/1", some 1⟩], quote := "referred to the appropriate committees" },
+        { kind := .effect, who := "committee", what := "discharged automatically and joint resolution placed on calendar", cond := ["committee fails to report within five-day period"], refs := [⟨UsLaw.Usc.T2.«s907a», "a/1", some 1⟩], quote := "automatically discharged from further consideration" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "a/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "a/4/A", some 7⟩, rules := [{ kind := .procedure, who := "Senate", what := "vote on final passage on or before fifth calendar session day", when := "after reported or committee discharged", refs := [⟨UsLaw.Usc.T2.«s907a», "a/3", some 5⟩], quote := "vote on final passage of" },
+        { kind := .duty, who := "Clerk of House or Secretary of Senate", what := "cause agreed joint resolution to be engrossed, certified, and transmitted", when := "as soon as practicable", quote := "cause the joint resolution to be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "a/4/A/i", some 8⟩, rules := [{ kind := .procedure, who := "receiving House", what := "follow same procedure as if no joint resolution received from other House", when := "joint resolution received before passage", quote := "procedure in that House shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "a/4/A/ii", some 9⟩, rules := [{ kind := .procedure, who := "receiving House", what := "take vote on final passage on joint resolution of other House", when := "joint resolution received before passage", quote := "vote on final passage shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "a/4/B/i", some 11⟩, rules := [{ kind := .effect, who := "joint resolution", what := "is privileged in Senate, with no motion to reconsider in order", scope := "Senate", quote := "shall be privileged. It shall not" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "a/4/B/ii", some 12⟩, rules := [{ kind := .procedure, who := "Senate", what := "debate joint resolution and motions for not more than five hours", scope := "Senate", quote := "Debate in the Senate on a" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "a/4/B/iii", some 13⟩, rules := [{ kind := .procedure, who := "Senate", what := "debate any debatable motion or appeal for not over one hour", scope := "Senate", quote := "Debate in the Senate on any" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "a/4/B/iv", some 14⟩, rules := [{ kind := .procedure, who := "Senate", what := "treat motion to further limit debate as nondebatable", scope := "Senate", quote := "further limit debate on a joint" },
+        { kind := .prohibition, who := "Senate Member", what := "move to table or recommit joint resolution", scope := "Senate", quote := "motion to table or to recommit" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "a/4/C", some 15⟩, rules := [{ kind := .prohibition, who := "Senate Member", what := "propose any amendment to joint resolution", scope := "Senate", quote := "No amendment to a joint resolution" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "b", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "b/1", some 17⟩, rules := [{ kind := .effect, who := "OMB Director / President", what := "subsequent issuance of sequestration report or order is precluded", when := "upon declaration of war or joint resolution", refs := [⟨UsLaw.Usc.T2.«s907a», "a", some 0⟩], quote := "issuance of any sequestration report" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "b/2", some 18⟩, rules := [{ kind := .effect, who := "budget provisions", what := "specified sections and title VI of Congressional Budget Act are suspended", when := "upon declaration of war or joint resolution", refs := [⟨UsLaw.Usc.T2.«s907a», "a", some 0⟩], quote := "Congressional Budget Act of 1974" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "b/3", some 19⟩, rules := [{ kind := .effect, who := "/us/usc/t2/s904", what := "section 904 is suspended", when := "upon declaration of war or joint resolution", refs := [⟨UsLaw.Usc.T2.«s907a», "a", some 0⟩], quote := "is suspended" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "c", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "c/1", some 21⟩, rules := [{ kind := .effect, who := "provisions of subsection (b)", what := "no longer effective starting fiscal year in session after war concluded", when := "state of war concluded by treaty ratification", refs := [⟨UsLaw.Usc.T2.«s907a», "b", some 16⟩], quote := "provisions of subsection (b) triggered" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907a», "c/2", some 22⟩, rules := [{ kind := .effect, who := "provisions of subsection (b)", what := "no longer effective starting first fiscal year at least 12 months post-enactment", when := "12 months after resolution enactment", refs := [⟨UsLaw.Usc.T2.«s907a», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s907a», "b", some 16⟩], quote := "effective with regard to the first" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s907b : Coverage :=
+  { sec := UsLaw.Usc.T2.«s907b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "a", some 0⟩, rules := [{ kind := .permission, who := "majority leader of either House", what := "introduce joint resolution directing modification of sequestration order", when := "between final report and twentieth calendar session day", refs := [⟨UsLaw.Usc.T2.«s904», "", none⟩], quote := "majority leader of either House of" },
+        { kind := .effect, who := "subsequent joint resolution", what := "not subject to procedures set forth in this section", when := "after first joint resolution introduced in calendar year", quote := "no other joint resolution introduced in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Senate", what := "place introduced joint resolution on calendar without referral to committee", refs := [⟨UsLaw.Usc.T2.«s907b», "a", some 0⟩], quote := "shall not be referred to a" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/2", some 3⟩, rules := [{ kind := .permission, who := "Member of the Senate", what := "move to proceed to consideration of joint resolution", when := "between third and eighth calendar non-holiday day", refs := [⟨UsLaw.Usc.T2.«s907b», "a", some 0⟩], quote := "for any Member of the Senate" },
+        { kind := .effect, who := "joint resolution", what := "privileged and unfinished business of Senate until disposed of", scope := "Senate", quote := "joint resolution is privileged in the" },
+        { kind := .prohibition, who := "Senate Member", what := "move to reconsider vote on motion to proceed", scope := "Senate", quote := "motion to reconsider the vote by" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/3/A", some 5⟩, rules := [{ kind := .procedure, who := "Senate", what := "limit debate on joint resolution to not more than 10 hours", scope := "Senate", refs := [⟨UsLaw.Usc.T2.«s907b», "a", some 0⟩], quote := "limited to not more than 10" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/3/B", some 6⟩, rules := [{ kind := .prohibition, who := "Senate Member", what := "move to postpone, proceed to other business, reconsider, or recommit", scope := "Senate", quote := "motion to postpone, or a motion" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/3/C/i", some 8⟩, rules := [{ kind := .prohibition, who := "Senate Member", what := "propose non-germane amendment to joint resolution or sequestration order", scope := "Senate", refs := [⟨UsLaw.Usc.T2.«s904», "", none⟩], quote := "No amendment that is not germane" },
+        { kind := .procedure, who := "Senate", what := "debate amendment, amendment thereto, motion, or appeal for at most 30 minutes", scope := "Senate", quote := "debatable for not to exceed 30" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/3/C/ii", some 9⟩, rules := [{ kind := .permission, who := "Senate Member", what := "propose amendment amending joint resolution in multiple places or previously amended", scope := "Senate", quote := "notwithstanding the fact that it amends" },
+        { kind := .prohibition, who := "Senate", what := "vote on joint resolution or amendment unless contained figures are mathematically consistent", scope := "Senate", quote := "unless the figures then contained in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/4", some 10⟩, rules := [{ kind := .procedure, who := "Senate", what := "vote on final passage immediately after debate, quorum call, and amendments", scope := "Senate", refs := [⟨UsLaw.Usc.T2.«s907b», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s907b», "b/3", some 4⟩], quote := "vote on final passage of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/5", some 11⟩, rules := [{ kind := .procedure, who := "Senate", what := "decide appeals from decisions of the Chair without debate", scope := "Senate", quote := "decided without debate" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/6", some 12⟩, rules := [{ kind := .effect, who := "conference report", what := "subject to points of order under titles III, IV, and VI", scope := "Senate", quote := "points of order under titles III" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/7/A", some 14⟩, rules := [{ kind := .procedure, who := "Senate", what := "place House joint resolution on calendar without referral to committee", refs := [⟨UsLaw.Usc.T2.«s907b», "a", some 0⟩], quote := "shall not be referred to a" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/7/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/7/B/i", some 16⟩, rules := [{ kind := .procedure, who := "Senate", what := "proceed as if no joint resolution received from House", refs := [⟨UsLaw.Usc.T2.«s907b», "a", some 0⟩], quote := "procedure in the Senate shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/7/B/ii/I", some 18⟩, rules := [{ kind := .procedure, who := "Senate", what := "vote on final passage on House joint resolution if identical", quote := "vote on final passage shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/7/B/ii/II", some 19⟩, rules := [{ kind := .effect, who := "Senate", what := "considered to have passed House resolution as amended by Senate text", cond := ["House resolution not identical and Senate passes Senate resolution"], quote := "considered to have passed the House" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/7/C", some 20⟩, rules := [{ kind := .effect, who := "Senate resolution", what := "no longer in order to consider upon disposition of House resolution", scope := "Senate", quote := "no longer be in order to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907b», "b/8", some 21⟩, rules := [{ kind := .effect, who := "Senate", what := "deemed to take same action or pass House resolution as amended", when := "House resolution received after Senate disposes of Senate resolution", refs := [⟨UsLaw.Usc.T2.«s907b», "a", some 0⟩], quote := "action of the Senate with regard" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s907c : Coverage :=
+  { sec := UsLaw.Usc.T2.«s907c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "further reduce defense new budget authority and unobligated balances", exc := ["military personnel account", "domestic base closure"], refs := [⟨UsLaw.Usc.T2.«s907c», "b", some 1⟩, ⟨UsLaw.Usc.T2.«s907c», "c", some 2⟩, ⟨UsLaw.Usc.T2.«s907c», "d", some 6⟩, ⟨UsLaw.Usc.T2.«s904», "", none⟩], quote := "may be further reduced beyond the" },
+        { kind := .power, who := "President", what := "provide lesser reductions in other defense programs to extent of outlay savings", exc := ["outlay increases exceed outlay reductions", "exceeds enacted level"], refs := [⟨UsLaw.Usc.T2.«s904», "", none⟩], quote := "lesser reductions in new budget authority" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "b", some 1⟩, rules := [{ kind := .prohibition, who := "President", what := "cause domestic base closure or realignment through actions under subsection (a)", refs := [⟨UsLaw.Usc.T2.«s907c», "a", some 0⟩], quote := "domestic base closure or realignment that" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "c", some 2⟩, rules := [{ kind := .prohibition, who := "President", what := "exercise authority under subsection (a) without report and joint resolution enacted", refs := [⟨UsLaw.Usc.T2.«s907c», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s907c», "c/1", some 3⟩, ⟨UsLaw.Usc.T2.«s907c», "c/2", some 4⟩, ⟨UsLaw.Usc.T2.«s907c», "c/3", some 5⟩], quote := "may not exercise the authority provided" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "President", what := "submit single report to Congress specifying detailed changes per account", quote := "single report to Congress specifying, for" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "President", what := "submit report within 5 calendar days of start of next session", quote := "within 5 calendar days of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "c/3", some 5⟩, rules := [{ kind := .effect, who := "joint resolution", what := "affirming or modifying changes proposed by President becomes law", refs := [⟨UsLaw.Usc.T2.«s907c», "a", some 0⟩], quote := "affirming or modifying the changes proposed" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "d", some 6⟩, rules := [{ kind := .duty, who := "majority leader of each House", what := "introduce joint resolution affirming proposed defense changes by request", when := "within 5 session days after report submitted", refs := [⟨UsLaw.Usc.T2.«s907c», "c/1", some 3⟩], quote := "majority leader of each House of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "e", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "e/1", some 8⟩, rules := [{ kind := .duty, who := "Congress", what := "use specified matter after resolving clause approving President's report", refs := [⟨UsLaw.Usc.T2.«s907c», "d", some 6⟩], quote := "matter after the resolving clause in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "e/2", some 9⟩, rules := [{ kind := .duty, who := "Congress", what := "use specified title in introduced joint resolution", refs := [⟨UsLaw.Usc.T2.«s907c», "d", some 6⟩], quote := "title of the joint resolution shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "e/3", some 10⟩, rules := [{ kind := .prohibition, who := "Congress", what := "include any preamble in joint resolution", refs := [⟨UsLaw.Usc.T2.«s907c», "d", some 6⟩], quote := "shall not contain any preamble" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "f", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "f/1", some 12⟩, rules := [{ kind := .procedure, who := "Senate Committee on Appropriations", what := "refer resolution and discharge if not reported within 5 calendar non-holidays", scope := "Senate", refs := [⟨UsLaw.Usc.T2.«s907c», "d", some 6⟩], quote := "referred to the Committee on Appropriations" },
+        { kind := .prohibition, who := "Senate Committee on Appropriations", what := "propose amendment other than germane substitute relating to function 050", scope := "Senate", refs := [⟨UsLaw.Usc.T2.«s904», "", none⟩], quote := "no amendment proposed in the Committee" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "f/2", some 13⟩, rules := [{ kind := .permission, who := "Member of the Senate", what := "move to proceed to consideration of joint resolution", when := "between third and eighth calendar non-holiday day", scope := "Senate", quote := "for any Member of the Senate" },
+        { kind := .effect, who := "joint resolution", what := "privileged, nondebatable motion, and unfinished business until disposed of", scope := "Senate", quote := "joint resolution is privileged in the" },
+        { kind := .prohibition, who := "Senate Member", what := "move to reconsider vote on motion to proceed", scope := "Senate", quote := "motion to reconsider the vote by" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "g", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "g/1", some 15⟩, rules := [{ kind := .procedure, who := "Senate", what := "limit debate on joint resolution to not more than 10 hours", scope := "Senate", refs := [⟨UsLaw.Usc.T2.«s907c», "d", some 6⟩], quote := "limited to not more than 10" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "g/2", some 16⟩, rules := [{ kind := .prohibition, who := "Senate Member", what := "move to postpone, proceed to other business, reconsider, or recommit", scope := "Senate", quote := "motion to postpone, or a motion" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "h", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "h/1", some 18⟩, rules := [{ kind := .prohibition, who := "Senate Member", what := "propose amendment not germane or relevant to joint resolution or order", scope := "Senate", refs := [⟨UsLaw.Usc.T2.«s904», "", none⟩], quote := "No amendment that is not germane" },
+        { kind := .procedure, who := "Senate", what := "debate amendment, amendment thereto, motion, or appeal for at most 30 minutes", scope := "Senate", quote := "debatable for not to exceed 30" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "h/2", some 19⟩, rules := [{ kind := .permission, who := "Senate Member", what := "propose amendment amending multiple places or previously amended if mathematically consistent", scope := "Senate", quote := "notwithstanding the fact that it amends" },
+        { kind := .prohibition, who := "Senate", what := "vote on joint resolution or amendment unless figures are mathematically consistent", scope := "Senate", quote := "unless the figures then contained in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "h/3", some 20⟩, rules := [{ kind := .prohibition, who := "Senate", what := "consider amendment or conference report decreasing outlay reductions without equivalent offset", scope := "Senate", refs := [⟨UsLaw.Usc.T2.«s907c», "d", some 6⟩], quote := "not be in order in the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "h/4", some 21⟩, rules := [{ kind := .procedure, who := "Committee on the Budget of the Senate", what := "determine level of outlays and outlay reductions for paragraph (3)", refs := [⟨UsLaw.Usc.T2.«s907c», "h/3", some 20⟩], quote := "basis of estimates made by the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "i", some 22⟩, rules := [{ kind := .procedure, who := "Senate", what := "vote on final passage immediately after debate, quorum call, and amendments", scope := "Senate", refs := [⟨UsLaw.Usc.T2.«s907c», "d", some 6⟩, ⟨UsLaw.Usc.T2.«s907c», "h", some 17⟩], quote := "vote on final passage of the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "j", some 23⟩, rules := [{ kind := .procedure, who := "Senate", what := "decide appeals from decisions of the Chair without debate", scope := "Senate", refs := [⟨UsLaw.Usc.T2.«s907c», "d", some 6⟩], quote := "decided without debate" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "k", some 24⟩, rules := [{ kind := .effect, who := "conference report", what := "subject to points of order under titles III and IV", scope := "Senate", quote := "points of order under titles III" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "l", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "l/1", some 26⟩, rules := [{ kind := .procedure, who := "Senate", what := "place House joint resolution on calendar without referral to committee", refs := [⟨UsLaw.Usc.T2.«s907c», "d", some 6⟩], quote := "shall not be referred to a" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "l/2", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "l/2/A", some 28⟩, rules := [{ kind := .procedure, who := "Senate", what := "proceed as if no joint resolution received from House", refs := [⟨UsLaw.Usc.T2.«s907c», "d", some 6⟩], quote := "procedure in the Senate shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "l/2/B/i", some 30⟩, rules := [{ kind := .procedure, who := "Senate", what := "vote on final passage on House joint resolution if identical", quote := "vote on final passage shall be" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "l/2/B/ii", some 31⟩, rules := [{ kind := .effect, who := "Senate", what := "considered to have passed House resolution as amended by Senate text", cond := ["House resolution not identical and Senate passes Senate resolution"], quote := "considered to have passed the House" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "l/3", some 32⟩, rules := [{ kind := .effect, who := "Senate resolution", what := "no longer in order to consider upon disposition of House resolution", scope := "Senate", quote := "no longer be in order to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907c», "m", some 33⟩, rules := [{ kind := .effect, who := "Senate", what := "deemed to take same action or pass House resolution as amended", when := "House resolution received after Senate disposes of Senate resolution", refs := [⟨UsLaw.Usc.T2.«s907c», "d", some 6⟩], quote := "action of the Senate with regard" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s907d : Coverage :=
+  { sec := UsLaw.Usc.T2.«s907d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Senate standing committee", what := "submit alternative information to Budget Committee | not later than October 10", quote := "each standing committee of the Senate" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Committee on the Budget of Senate", what := "report a resolution to the Senate | not later than October 15", quote := "may, not later than October 15," },
+        { kind := .duty, who := "Committee on the Budget of Senate", what := "state non-affirmed parts and include committee instructions", cond := ["resolution does not affirm in whole"], quote := "resolution shall state which parts are" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "a/3", some 3⟩, rules := [{ kind := .duty, who := "instructed Senate committees", what := "submit responses to Budget Committee", exc := ["only one committee instructed"], when := "within 10 days after resolution agreed to", quote := "shall submit their responses to the" },
+        { kind := .duty, who := "instructed Senate committee", what := "report reconciliation bill or resolution to Senate", cond := ["only one committee instructed"], when := "within 10 days after resolution agreed to", quote := "shall, by the same date, report" },
+        { kind := .effect, who := "instructed Senate committee", what := "deemed compliant with instructions", cond := ["recommended deficit reduction equals instructions"], quote := "considered to have complied with all" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Budget Committee", what := "report reconciliation bill or resolution carrying out recommendations", quote := "Budget Committee shall report to the" },
+        { kind := .duty, who := "Budget Committee", what := "include language for noncomplying committee to achieve reduction", cond := ["instructed committee fails to submit recommendations"], quote := "Budget Committee shall include in the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "Senate", what := "consider specified reconciliation bill, amendment, or conference report", cond := ["enactment would cause deficit to exceed maximum"], exc := ["low-growth report projects negative growth"], refs := [⟨UsLaw.Usc.T2.«s907d», "a/5/A", some 6⟩, ⟨UsLaw.Usc.T2.«s907d», "a/5/B", some 7⟩, ⟨UsLaw.Usc.T2.«s907d», "a/5/C", some 8⟩], quote := "shall not be in order in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "a/5/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "a/5/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "a/5/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "a/6", some 9⟩, rules := [{ kind := .effect, who := "proposed amendment", what := "shall be in order during consideration of resolution", cond := ["non-germane only because instruction is new matter"], quote := "shall be in order during the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "a/7", some 10⟩, rules := [{ kind := .definition, who := "“Day”", what := "any calendar day Senate is in session", scope := "a/1, a/2, a/3", quote := "“day” shall mean any calendar day" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "b", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "b/1", some 12⟩, rules := [{ kind := .procedure, who := "Senate", what := "consider resolutions, reconciliation bills, and conference reports", exc := ["b/2 applies"], refs := [⟨UsLaw.Usc.T2.«s636», "", none⟩, ⟨UsLaw.Usc.T2.«s641», "", none⟩], quote := "shall also apply to the consideration" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "b/2", some 13⟩, rules := [{ kind := .procedure, who := "Senate", what := "limit debate on reported resolution and motions to 10 hours", amt := "10 hours", quote := "shall be limited to 10 hours." }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "b/3", some 14⟩, rules := [{ kind := .procedure, who := "Senate", what := "apply specified amendment limitations to reconciliation bills and resolutions", quote := "shall apply to reconciliation bills and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "b/4", some 15⟩, rules := [{ kind := .procedure, who := "Senate", what := "consider companion House reconciliation bill or resolution under subsection", quote := "shall be considered in the Senate" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s907d», "b/5", some 16⟩, rules := [{ kind := .definition, who := "“Resolution”", what := "simple, joint, or concurrent resolution", scope := "b", quote := "“resolution” means a simple, joint," }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s922 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s922»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s922», "a", some 0⟩, rules := [{ kind := .right, who := "House of Representatives", what := "intervene in action without adopting resolution", refs := [⟨UsLaw.Usc.T2.«s922», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s922», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s922», "a/3", some 3⟩], quote := "right of the House of Representatives" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "a/1", some 1⟩, rules := [{ kind := .right, who := "Member of Congress", what := "bring action challenging order under Constitution", scope := "/us/court/dc/d", quote := "Member of Congress may bring an" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "a/2", some 2⟩, rules := [{ kind := .right, who := "Member of Congress or adversely affected person", what := "bring action concerning constitutionality of title", scope := "/us/court/dc/d", quote := "may bring an action, in the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "a/3", some 3⟩, rules := [{ kind := .right, who := "Member of Congress", what := "bring action challenging order terms compliance with title", scope := "/us/court/dc/d", quote := "Member of Congress may bring an" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "a/4", some 4⟩, rules := [{ kind := .duty, who := "plaintiff", what := "deliver complaint copy to Secretary of Senate and Clerk", refs := [⟨UsLaw.Usc.T2.«s922», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s922», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s922», "a/3", some 3⟩], quote := "copy of any complaint in an" },
+        { kind := .right, who := "each House of Congress", what := "intervene in action", refs := [⟨UsLaw.Usc.T2.«s922», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s922», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s922», "a/3", some 3⟩], quote := "each House of Congress shall have" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "three-judge court", what := "hear and determine action", refs := [⟨UsLaw.Usc.T2.«s922», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s922», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s922», "a/3", some 3⟩], quote := "shall be heard and determined by" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "b", some 6⟩, rules := [{ kind := .right, who := "aggrieved party", what := "appeal district court order directly to Supreme Court", refs := [⟨UsLaw.Usc.T2.«s922», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s922», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s922», "a/3", some 3⟩], quote := "reviewable by appeal directly to the" },
+        { kind := .procedure, who := "appellant", what := "file notice of appeal within 10 days of order", when := "within 10 days after order entered", quote := "notice of appeal filed within 10" },
+        { kind := .procedure, who := "appellant", what := "file jurisdictional statement within 30 days of order", when := "within 30 days after order entered", quote := "jurisdictional statement shall be filed within" },
+        { kind := .prohibition, who := "single Justice of Supreme Court", what := "issue stay of district court order", refs := [⟨UsLaw.Usc.T2.«s922», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s922», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s922», "a/3", some 3⟩], quote := "No stay of an order issued" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "c", some 7⟩, rules := [{ kind := .duty, who := "District Court for DC and Supreme Court", what := "advance on docket and expedite disposition", refs := [⟨UsLaw.Usc.T2.«s922», "a", some 0⟩], quote := "duty of the District Court for" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "d", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "d/1", some 9⟩, rules := [{ kind := .duty, who := "President", what := "revise order in accordance with final determination", cond := ["order fails to reduce increases or sequester amounts"], when := "within 20 days after determination", refs := [⟨UsLaw.Usc.T2.«s922», "d/1/A", some 10⟩, ⟨UsLaw.Usc.T2.«s922», "d/1/B", some 11⟩], quote := "President shall, within 20 days" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "d/1/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "d/1/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "d/2", some 12⟩, rules := [{ kind := .effect, who := "order issued by President", what := "null and void", cond := ["presidential powers claim upheld by Supreme Court"], refs := [⟨UsLaw.Usc.T2.«s922», "d/2/A", some 13⟩, ⟨UsLaw.Usc.T2.«s922», "d/2/B", some 14⟩, ⟨UsLaw.Usc.T2.«s922», "d/2/C", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "d/2/A", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "d/2/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "d/2/C", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "e", some 16⟩, rules := [{ kind := .prohibition, who := "any court", what := "make declaratory or injunctive relief effective before final appeal order", quote := "No order of any court granting" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "f", some 17⟩, rules := [{ kind := .effect, who := "person", what := "preserves additional legal rights subject to subsection (e)", refs := [⟨UsLaw.Usc.T2.«s922», "e", some 16⟩], quote := "rights created by this section are" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s922», "g", some 18⟩, rules := [{ kind := .exemption, who := "economic data and assumptions of OMB Director", what := "not subject to judicial or administrative review", quote := "shall not be subject to review" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s931 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s931»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s931», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "reestablish statutory procedure enforcing budget neutrality on new legislation", quote := "purpose of this chapter is to" }] }],
+    worded := [none] }
+
+noncomputable def c_s932 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s932»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s932», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s932», "1", some 0⟩, rules := [{ kind := .definition, who := "“BBEDCA”", what := "Balanced Budget and Emergency Deficit Control Act of 1985", quote := "“BBEDCA” means the Balanced Budget" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s932», "2", some 1⟩, rules := [{ kind := .effect, who := "statutory definitions", what := "apply to this chapter unless specifically modified", refs := [⟨UsLaw.Usc.T2.«s932», "2/A", some 2⟩, ⟨UsLaw.Usc.T2.«s932», "2/B", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s932», "2/A", some 2⟩, rules := [{ kind := .definition, who := "“outyear”", what := "fiscal year one or more years after budget year", quote := "“outyear” means a fiscal year one" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s932», "2/B", some 3⟩, rules := [{ kind := .effect, who := "reference to food stamp program", what := "deemed reference to Supplemental Nutrition Assistance Program", quote := "deemed to be a reference to" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s932», "3", some 4⟩, rules := [{ kind := .definition, who := "“AMT”", what := "Alternative Minimum Tax for individuals under sections 55–59", quote := "“AMT” means the Alternative Minimum Tax" },
+        { kind := .definition, who := "“EGTRRA”", what := "Economic Growth and Tax Relief Reconciliation Act of 2001", quote := "“EGTRRA” means the Economic Growth" },
+        { kind := .definition, who := "“JGTRRA”", what := "Jobs and Growth Tax Relief and Reconciliation Act of 2003", quote := "“JGTRRA” means the Jobs and Growth" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s932», "4/A", some 6⟩, rules := [{ kind := .definition, who := "“budgetary effects”", what := "net outlay changes from direct spending or revenues versus baseline", quote := "“budgetary effects” means the amount" },
+        { kind := .definition, who := "“costs”", what := "budgetary effects increasing direct spending outlays or decreasing revenues", quote := "" },
+        { kind := .definition, who := "“savings”", what := "budgetary effects increasing revenues or decreasing direct spending outlays", quote := "direct spending are termed “savings”" },
+        { kind := .exemption, who := "budgetary effects", what := "exclude costs associated with debt service", quote := "shall not include any costs associated" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s932», "4/B", some 7⟩, rules := [{ kind := .exemption, who := "budgetary effects", what := "exclude off-budget effects", quote := "off-budget effects shall not be counted" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s932», "4/C", some 8⟩, rules := [{ kind := .definition, who := "budgetary effects", what := "include outyear modifications to substantive law in appropriation Acts", exc := ["outlay effects net to zero over 6 years"], quote := "considered to be budgetary effects for" },
+        { kind := .definition, who := "“modifications to substantive law”", what := "changes or restrictions on entitlement or mandatory spending in appropriations", quote := "“modifications to substantive law” refers to" },
+        { kind := .effect, who := "appropriation Act provisions", what := "have no budgetary effects if not modifications or revenue changes", quote := "have no budgetary effects for purposes" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s932», "5", some 9⟩, rules := [{ kind := .definition, who := "“debit”", what := "positive net total of scorecard costs exceeding savings", quote := "“debit” refers to the net total" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s932», "6", some 10⟩, rules := [{ kind := .definition, who := "“entitlement law”", what := "section of law providing entitlement authority", quote := "“entitlement law” refers to a section" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s932», "7", some 11⟩, rules := [{ kind := .definition, who := "“PAYGO legislation”", what := "bill or joint resolution affecting direct spending or revenue", quote := "“PAYGO legislation” or a “PAYGO Act”" },
+        { kind := .effect, who := "appropriation Act provisions", what := "treated as contained in PAYGO legislation", refs := [⟨UsLaw.Usc.T2.«s932», "4", some 5⟩], quote := "treated as if they were contained" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s932», "8", some 12⟩, rules := [{ kind := .definition, who := "“timing shift”", what := "delay of direct spending or acceleration of revenues between outyears", quote := "“timing shift” refers to a delay" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s933 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s933»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/1/A", some 2⟩, rules := [{ kind := .permission, who := "House of Representatives", what := "include PAYGO statement in PAYGO Act", scope := "House PAYGO Act", refs := [⟨UsLaw.Usc.T2.«s933», "a/1/A", some 2⟩], quote := "may include the following statement:" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Senate", what := "include PAYGO statement in PAYGO Act", scope := "Senate PAYGO Act", refs := [⟨UsLaw.Usc.T2.«s933», "a/1/B", some 3⟩], quote := "shall include the following statement:" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/1/C", some 4⟩, rules := [{ kind := .duty, who := "Congress", what := "include PAYGO statement in conference report", refs := [⟨UsLaw.Usc.T2.«s933», "a/1/C", some 4⟩], quote := "shall include the following statement:" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/2/A", some 6⟩, rules := [{ kind := .effect, who := "PAYGO Act", what := "budgetary effects determined under subsection (d)(3)", cond := ["/us/usc/t2/s933/a/2/A/iii/I", "/us/usc/t2/s933/a/2/A/iii/II", "/us/usc/t2/s933/a/2/A/iii/III"], exc := ["valid designation included under paragraph (1)(C)"], refs := [⟨UsLaw.Usc.T2.«s933», "d/3", some 32⟩, ⟨UsLaw.Usc.T2.«s933», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T2.«s933», "a/2/B", some 13⟩], quote := "determined under subsection (d)(3)" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/2/A/i", some 7⟩, rules := [{ kind := .permission, who := "Chairman of Budget Committee", what := "submit statement titled Budgetary Effects", when := "prior to vote on passage", refs := [⟨UsLaw.Usc.T2.«s933», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T2.«s933», "a/1/B", some 3⟩], quote := "may submit for printing in the Congressional" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/2/A/ii", some 8⟩, rules := [{ kind := .effect, who := "latest statement", what := "supersede prior statements and valid if unamended", quote := "supersede any prior statements submitted" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/2/A/iii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/2/A/iii/I", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/2/A/iii/II", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/2/A/iii/III", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/2/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/2/B/i", some 14⟩, rules := [{ kind := .permission, who := "Chairmen of Budget Committees", what := "jointly submit statement Budgetary Effects", when := "prior to adoption or disposition", refs := [⟨UsLaw.Usc.T2.«s933», "a/1/C", some 4⟩], quote := "may jointly submit for printing" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/2/B/ii", some 15⟩, rules := [{ kind := .effect, who := "PAYGO Act", what := "budgetary effects determined under subsection (d)(3)", cond := ["estimate not timely submitted", "designation not made"], refs := [⟨UsLaw.Usc.T2.«s933», "d/3", some 32⟩], quote := "shall be determined under subsection (d)(3)" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/3", some 16⟩, rules := [{ kind := .duty, who := "Legislative Clerk", what := "read statement upon submission by Senate Chairman", scope := "Senate", quote := "the Legislative Clerk shall read" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "a/4", some 17⟩, rules := [{ kind := .effect, who := "designation", what := "not within jurisdiction of Budget Committees", refs := [⟨UsLaw.Usc.T2.«s933», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T2.«s933», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T2.«s933», "a/1/C", some 4⟩], quote := "not be considered a matter within" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "b", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "c", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "c/1", some 20⟩, rules := [{ kind := .duty, who := "Chairs of Committees on Budget", what := "request CBO adjust estimate of budgetary effects", refs := [⟨UsLaw.Usc.T2.«s933», "c/2", some 21⟩, ⟨UsLaw.Usc.T2.«s933», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s933», "d/3", some 32⟩], quote := "shall request that CBO adjust" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "c/2", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "c/2/A", some 22⟩, rules := [{ kind := .duty, who := "CBO or OMB", what := "exclude eligible budgetary effects not exceeding maximum", refs := [⟨UsLaw.Usc.T2.«s933», "c/2/A", some 22⟩], quote := "shall exclude from the estimate" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "c/2/B", some 23⟩, rules := [{ kind := .duty, who := "CBO", what := "prepare estimate using baseline and present exclusions", refs := [⟨UsLaw.Usc.T2.«s933», "c/2/A", some 22⟩], quote := "shall be prepared using baseline estimates" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "c/3", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "c/3/A", some 25⟩, rules := [{ kind := .prohibition, who := "OMB", what := "count excess savings for ineligible policies", refs := [⟨UsLaw.Usc.T2.«s933», "d/4", some 33⟩, ⟨UsLaw.Usc.T2.«s933», "d/5", some 34⟩], quote := "shall not be available to offset" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "c/3/B", some 26⟩, rules := [{ kind := .other, who := "OMB", what := "excess savings available only in same subsection", refs := [⟨UsLaw.Usc.T2.«s933», "c/3/B", some 26⟩], quote := "shall be available only to offset" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "c/4", some 27⟩, rules := [{ kind := .duty, who := "CBO or OMB", what := "estimate budgetary effects consistent with statutory guidance", quote := "Estimates of budgetary effects under this" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "c/5", some 28⟩, rules := [{ kind := .duty, who := "Chairman of Budget Committee", what := "include explanation of designation in statement", refs := [⟨UsLaw.Usc.T2.«s933», "c/5", some 28⟩], quote := "shall include in any statement titled" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "d", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "d/1", some 30⟩, rules := [{ kind := .duty, who := "OMB", what := "maintain and make publicly available scorecards document", refs := [⟨UsLaw.Usc.T2.«s933», "e", some 36⟩, ⟨UsLaw.Usc.T2.«s933», "f", some 37⟩], quote := "OMB shall maintain and make publicly" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "d/2", some 31⟩, rules := [{ kind := .duty, who := "OMB", what := "use budgetary effects included by reference", exc := ["/us/usc/t2/s933/d/3"], refs := [⟨UsLaw.Usc.T2.«s933», "a", some 0⟩], quote := "OMB shall use the budgetary effects" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "d/3", some 32⟩, rules := [{ kind := .duty, who := "OMB", what := "estimate budgetary effects upon enactment", cond := ["PAYGO Act lacks valid reference"], refs := [⟨UsLaw.Usc.T2.«s933», "a", some 0⟩, ⟨UsLaw.Usc.T2.«s933», "g/4", some 51⟩], quote := "OMB shall estimate the budgetary effects" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "d/4", some 33⟩, rules := [{ kind := .effect, who := "first scorecard", what := "display budgetary effects in each year over 5 years", refs := [⟨UsLaw.Usc.T2.«s933», "d/4", some 33⟩], quote := "shall display the budgetary effects of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "d/5", some 34⟩, rules := [{ kind := .effect, who := "second scorecard", what := "display budgetary effects in each year over 10 years", refs := [⟨UsLaw.Usc.T2.«s933», "d/5", some 34⟩], quote := "shall display the budgetary effects of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "d/6", some 35⟩, rules := [{ kind := .prohibition, who := "OMB", what := "include net savings from CLASS Act", refs := [⟨UsLaw.Usc.T2.«s933», "d/6", some 35⟩], quote := "Neither scorecard maintained by OMB pursuant" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "e", some 36⟩, rules := [{ kind := .duty, who := "OMB", what := "treat current-year effects as in budget year", quote := "OMB shall treat the budgetary effects" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "f", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "f/1", some 38⟩, rules := [{ kind := .duty, who := "OMB", what := "enter averaged 5-year effects on scorecard", amt := "1/5", refs := [⟨UsLaw.Usc.T2.«s933», "d/4", some 33⟩, ⟨UsLaw.Usc.T2.«s933», "e", some 36⟩], quote := "divide that cumulative total by five" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "f/2", some 39⟩, rules := [{ kind := .duty, who := "OMB", what := "enter averaged 10-year effects on scorecard", amt := "1/10", refs := [⟨UsLaw.Usc.T2.«s933», "d/5", some 34⟩, ⟨UsLaw.Usc.T2.«s933», "e", some 36⟩], quote := "divide that cumulative total by ten" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "g", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "g/1", some 41⟩, rules := [{ kind := .effect, who := "emergency requirement provision", what := "treated as emergency requirement for this Act", refs := [⟨UsLaw.Usc.T2.«s933», "g/1", some 41⟩], quote := "shall be treated as an emergency" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "g/2", some 42⟩, rules := [{ kind := .duty, who := "Chair of House", what := "put question of consideration", scope := "House of Representatives", quote := "Chair shall put the question of" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "g/3", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "g/3/A", some 44⟩, rules := [{ kind := .effect, who := "emergency designation provision", what := "stricken from measure upon sustained point of order", scope := "Senate", quote := "shall be stricken from the measure" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "g/3/B", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "g/3/B/i", some 46⟩, rules := [{ kind := .power, who := "Senate", what := "waive or suspend subparagraph (A)", amt := "3/5 affirmative vote", scope := "Senate", refs := [⟨UsLaw.Usc.T2.«s933», "g/3/A", some 44⟩], quote := "may be waived or suspended in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "g/3/B/ii", some 47⟩, rules := [{ kind := .procedure, who := "Senate", what := "process appeals from decisions of Chair", amt := "3/5 affirmative vote", scope := "Senate", quote := "Appeals in the Senate from the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "g/3/C", some 48⟩, rules := [{ kind := .definition, who := "emergency designation", what := "provision designating item as emergency requirement", refs := [⟨UsLaw.Usc.T2.«s933», "g/3/A", some 44⟩], quote := "considered an emergency designation if it" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "g/3/D", some 49⟩, rules := [{ kind := .right, who := "Senator", what := "raise point of order under subparagraph (A)", refs := [⟨UsLaw.Usc.T2.«s933», "g/3/A", some 44⟩], quote := "point of order under subparagraph (A)" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "g/3/E", some 50⟩, rules := [{ kind := .procedure, who := "Senate", what := "strike material and recede or concur with amendment", scope := "Senate", quote := "such material contained in such conference" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s933», "g/4", some 51⟩, rules := [{ kind := .prohibition, who := "CBO or OMB", what := "include emergency provision effects in estimate", quote := "shall not include the budgetary effects" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51] }
+
+noncomputable def c_s934 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s934»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s934», "a", some 0⟩, rules := [{ kind := .duty, who := "OMB", what := "publish annual PAYGO report in Federal Register", when := "within 14 days after adjournment", refs := [⟨UsLaw.Usc.T2.«s934», "b", some 1⟩], quote := "OMB shall make publicly available and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s934», "b", some 1⟩, rules := [{ kind := .duty, who := "OMB and President", what := "prepare and issue sequestration order offsetting debit", cond := ["annual report shows budget-year debit"], refs := [⟨UsLaw.Usc.T2.«s934», "a", some 0⟩], quote := "OMB shall prepare and the President" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s935 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s935»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s935», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s935», "a/1", some 1⟩, rules := [{ kind := .duty, who := "OMB", what := "calculate uniform sequestration percentage offsetting debit", refs := [⟨UsLaw.Usc.T2.«s935», "b", some 3⟩], quote := "OMB shall calculate the uniform percentage" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s935», "a/2", some 2⟩, rules := [{ kind := .duty, who := "OMB", what := "determine uniform percentage for unified budget programs only", refs := [⟨UsLaw.Usc.T2.«s935», "a/1", some 1⟩], quote := "OMB shall determine the uniform percentage" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s935», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s935», "b/1", some 4⟩, rules := [{ kind := .duty, who := "OMB", what := "count crop support payment reductions", refs := [⟨UsLaw.Usc.T2.«s935», "b/1", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s935», "b/2", some 5⟩, rules := [{ kind := .duty, who := "OMB", what := "count Medicare payment reductions over 12 months", refs := [⟨UsLaw.Usc.T2.«s935», "b/2", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s935», "b/3", some 6⟩, rules := [{ kind := .duty, who := "OMB", what := "count nonexempt mandatory program outlay reductions", refs := [⟨UsLaw.Usc.T2.«s935», "b/3", some 6⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s936 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s936»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s936», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide for adjustments of estimates of budgetary effects", refs := [⟨UsLaw.Usc.T2.«s936», "a/1", some 1⟩, ⟨UsLaw.Usc.T2.«s936», "a/2", some 2⟩, ⟨UsLaw.Usc.T2.«s936», "a/3", some 3⟩, ⟨UsLaw.Usc.T2.«s936», "a/4", some 4⟩], quote := "purpose of this section is to provide" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Payment for Physicians’ Services", what := "payments made under cited section", refs := [⟨UsLaw.Usc.T2.«s936», "a", some 0⟩], quote := "referred to in this section as" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "a/2", some 2⟩, rules := [{ kind := .other, who := "Congress", what := "identify Estate and Gift Tax under subtitle B of title 26", refs := [⟨UsLaw.Usc.T2.«s936», "a", some 0⟩], quote := "Estate and Gift Tax under subtitle B" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "a/3", some 3⟩, rules := [{ kind := .other, who := "Congress", what := "identify AMT as budget area for adjustment", refs := [⟨UsLaw.Usc.T2.«s936», "a", some 0⟩], quote := "the AMT; and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "a/4", some 4⟩, rules := [{ kind := .other, who := "Congress", what := "identify EGTRRA or JGTRRA provisions amending title 26", exc := ["/us/usc/t2/s936/a/4/A", "/us/usc/t2/s936/a/4/B", "/us/usc/t2/s936/a/4/C", "/us/usc/t2/s936/a/4/D"], refs := [⟨UsLaw.Usc.T2.«s936», "a", some 0⟩], quote := "provisions of EGTRRA or JGTRRA that" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "a/4/A", some 5⟩, rules := [{ kind := .exemption, who := "EGTRRA or JGTRRA provisions", what := "provisions made permanent by Pension Protection Act of 2006", refs := [⟨UsLaw.Usc.T2.«s936», "a/4", some 4⟩], quote := "provisions of those 2 Acts that were" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "a/4/B", some 6⟩, rules := [{ kind := .exemption, who := "amendments", what := "amendments to Estate and Gift Tax referred to in paragraph (2)", refs := [⟨UsLaw.Usc.T2.«s936», "a/4", some 4⟩, ⟨UsLaw.Usc.T2.«s936», "a/2", some 2⟩], quote := "amendments to the Estate and Gift Tax" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "a/4/C", some 7⟩, rules := [{ kind := .exemption, who := "AMT provisions", what := "AMT referred to in paragraph (3)", refs := [⟨UsLaw.Usc.T2.«s936», "a/4", some 4⟩, ⟨UsLaw.Usc.T2.«s936», "a/3", some 3⟩], quote := "the AMT referred to in paragraph (3)" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "a/4/D", some 8⟩, rules := [{ kind := .exemption, who := "ordinary income tax rates", what := "rates applying to high-income individuals", refs := [⟨UsLaw.Usc.T2.«s936», "a/4", some 4⟩], quote := "income tax rates on ordinary income that" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "b", some 9⟩, rules := [{ kind := .effect, who := "section 936", what := "section 936 remains in effect through December 31, 2011", when := "through December 31, 2011", quote := "remain in effect through December 31, 2011" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "c/1", some 11⟩, rules := [{ kind := .effect, who := "qualifying legislation", what := "trigger current policy adjustment required by chapter", quote := "shall trigger the current policy adjustment" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "c/2/A", some 13⟩, rules := [{ kind := .effect, who := "maximum adjustment component", what := "estimated net outlays attributable to payment rates scheduled December 31, 2009", refs := [⟨UsLaw.Usc.T2.«s936», "c/2", some 12⟩], quote := "estimated net outlays attributable to the payment" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "c/2/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "c/2/B/i", some 15⟩, rules := [{ kind := .effect, who := "hypothetical outlay assumption", what := "2009 nominal rates and parameters in effect through December 31, 2014", refs := [⟨UsLaw.Usc.T2.«s936», "c/2/B", some 14⟩], quote := "nominal payment rates and related parameters in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "c/2/B/ii", some 16⟩, rules := [{ kind := .effect, who := "hypothetical outlay assumption", what := "subparagraph (A) rates apply thereafter without clause (i) assumption", refs := [⟨UsLaw.Usc.T2.«s936», "c/2/B", some 14⟩, ⟨UsLaw.Usc.T2.«s936», "c/2/A", some 13⟩], quote := "nominal payment rates and related parameters described" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "c/3", some 17⟩, rules := [{ kind := .effect, who := "current policy adjustment", what := "limited to difference under subparagraphs (A) and (B)", cond := ["time period ends before December 31, 2014"], refs := [⟨UsLaw.Usc.T2.«s936», "c/3/A", some 18⟩, ⟨UsLaw.Usc.T2.«s936», "c/3/B", some 19⟩, ⟨UsLaw.Usc.T2.«s936», "c/2", some 12⟩], quote := "amount of each current policy adjustment made" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "c/3/A", some 18⟩, rules := [{ kind := .effect, who := "limited adjustment component", what := "estimated net outlays scheduled on December 31, 2009 for covered period", refs := [⟨UsLaw.Usc.T2.«s936», "c/3", some 17⟩], quote := "estimated net outlays attributable to the payment" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "c/3/B", some 19⟩, rules := [{ kind := .effect, who := "limited adjustment component", what := "hypothetical net outlays under 2009 parameters for covered period", refs := [⟨UsLaw.Usc.T2.«s936», "c/3", some 17⟩], quote := "what those net outlays would have been" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "d", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "d/1", some 21⟩, rules := [{ kind := .effect, who := "qualifying legislation", what := "trigger current policy adjustment required by chapter", quote := "shall trigger the current policy adjustment" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "d/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "d/2/A", some 23⟩, rules := [{ kind := .effect, who := "maximum adjustment component", what := "total title 26 revenues scheduled on December 31, 2009", refs := [⟨UsLaw.Usc.T2.«s936», "d/2", some 22⟩], quote := "total revenues projected to be collected under" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "d/2/B", some 24⟩, rules := [{ kind := .effect, who := "maximum adjustment component", what := "hypothetical title 26 revenues maintaining 2009 parameters through 2011", refs := [⟨UsLaw.Usc.T2.«s936», "d/2", some 22⟩, ⟨UsLaw.Usc.T2.«s936», "g", some 58⟩], quote := "what those revenue collections would have been" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "d/3", some 25⟩, rules := [{ kind := .effect, who := "current policy adjustment", what := "limited to difference under subparagraphs (A) and (B)", cond := ["time period ends before December 31, 2011"], refs := [⟨UsLaw.Usc.T2.«s936», "d/3/A", some 26⟩, ⟨UsLaw.Usc.T2.«s936», "d/3/B", some 27⟩, ⟨UsLaw.Usc.T2.«s936», "d/2", some 22⟩], quote := "amount of each current policy adjustment made" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "d/3/A", some 26⟩, rules := [{ kind := .effect, who := "limited adjustment component", what := "total title 26 revenues scheduled December 31, 2009 for covered period", refs := [⟨UsLaw.Usc.T2.«s936», "d/3", some 25⟩], quote := "total revenues projected to be collected under" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "d/3/B", some 27⟩, rules := [{ kind := .effect, who := "limited adjustment component", what := "hypothetical title 26 revenues maintaining indexed 2009 parameters for covered period", refs := [⟨UsLaw.Usc.T2.«s936», "d/3", some 25⟩, ⟨UsLaw.Usc.T2.«s936», "g", some 58⟩], quote := "what those revenues would have been if" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "d/4", some 28⟩, rules := [{ kind := .effect, who := "estate and gift tax adjustments", what := "available only through December 31, 2011 and includes all years", when := "through December 31, 2011", quote := "available for policies affecting the estate and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "e", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "e/1", some 30⟩, rules := [{ kind := .effect, who := "qualifying legislation", what := "trigger current policy adjustment required by chapter", quote := "shall trigger the current policy adjustment" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "e/2", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "e/2/A", some 32⟩, rules := [{ kind := .effect, who := "maximum adjustment component", what := "total title 26 revenues scheduled on December 31, 2009", refs := [⟨UsLaw.Usc.T2.«s936», "e/2", some 31⟩], quote := "total revenues projected to be collected under" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "e/2/B", some 33⟩, rules := [{ kind := .effect, who := "maximum adjustment component", what := "hypothetical title 26 revenues capping AMT taxpayers at 2008 level", when := "through December 31, 2011", refs := [⟨UsLaw.Usc.T2.«s936», "e/2", some 31⟩], quote := "what those revenue collections would have been" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "e/3", some 34⟩, rules := [{ kind := .effect, who := "current policy adjustment", what := "limited to difference under subparagraphs (A) and (B)", cond := ["time period ends before December 31, 2011"], refs := [⟨UsLaw.Usc.T2.«s936», "e/3/A", some 35⟩, ⟨UsLaw.Usc.T2.«s936», "e/3/B", some 36⟩, ⟨UsLaw.Usc.T2.«s936», "e/2", some 31⟩], quote := "amount of each current policy adjustment made" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "e/3/A", some 35⟩, rules := [{ kind := .effect, who := "limited adjustment component", what := "total title 26 revenues scheduled December 31, 2009 for covered period", refs := [⟨UsLaw.Usc.T2.«s936», "e/3", some 34⟩], quote := "total revenues projected to be collected under" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "e/3/B", some 36⟩, rules := [{ kind := .effect, who := "limited adjustment component", what := "hypothetical title 26 revenues capping AMT taxpayers at 2008 level for period", refs := [⟨UsLaw.Usc.T2.«s936», "e/3", some 34⟩], quote := "what those revenues would have been if" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "e/4", some 37⟩, rules := [{ kind := .effect, who := "AMT adjustments", what := "available only through December 31, 2011 and includes all years", when := "through December 31, 2011", quote := "available for policies affecting the AMT through" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩, rules := [{ kind := .effect, who := "qualifying legislation", what := "trigger current policy adjustment if extending specified provisions", refs := [⟨UsLaw.Usc.T2.«s936», "f/1/A", some 40⟩, ⟨UsLaw.Usc.T2.«s936», "f/1/B", some 41⟩, ⟨UsLaw.Usc.T2.«s936», "f/1/C", some 42⟩, ⟨UsLaw.Usc.T2.«s936», "f/1/D", some 43⟩, ⟨UsLaw.Usc.T2.«s936», "f/1/E", some 44⟩, ⟨UsLaw.Usc.T2.«s936», "f/1/F", some 45⟩, ⟨UsLaw.Usc.T2.«s936», "f/1/G", some 46⟩, ⟨UsLaw.Usc.T2.«s936», "f/1/H", some 47⟩, ⟨UsLaw.Usc.T2.«s936», "f/1/I", some 48⟩, ⟨UsLaw.Usc.T2.«s936», "f/1/J", some 49⟩, ⟨UsLaw.Usc.T2.«s936», "f/1/K", some 50⟩, ⟨UsLaw.Usc.T2.«s936», "f/1/L", some 51⟩], quote := "shall trigger the current policy adjustment required" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/1/A", some 40⟩, rules := [{ kind := .other, who := "qualifying provision", what := "10 percent bracket as in effect for tax year 2010", refs := [⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩], quote := "The 10 percent bracket as in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/1/B", some 41⟩, rules := [{ kind := .other, who := "qualifying provision", what := "child tax credit as in effect for tax year 2010", refs := [⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩], quote := "The child tax credit as in effect" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/1/C", some 42⟩, rules := [{ kind := .other, who := "qualifying provision", what := "tax benefits for married couples as in effect for tax year 2010", refs := [⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩], quote := "Tax benefits for married couples as in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/1/D", some 43⟩, rules := [{ kind := .other, who := "qualifying provision", what := "adoption credit as in effect in tax year 2010", refs := [⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩], quote := "The adoption credit as in effect in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/1/E", some 44⟩, rules := [{ kind := .other, who := "qualifying provision", what := "dependent care credit as in effect in tax year 2010", refs := [⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩], quote := "The dependent care credit as in effect" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/1/F", some 45⟩, rules := [{ kind := .other, who := "qualifying provision", what := "employer-provided child care credit as in effect in tax year 2010", refs := [⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩], quote := "The employer-provided child care credit as" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/1/G", some 46⟩, rules := [{ kind := .other, who := "qualifying provision", what := "education tax benefits as in effect in tax year 2010", refs := [⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩], quote := "The education tax benefits as in effect" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/1/H", some 47⟩, rules := [{ kind := .other, who := "qualifying provision", what := "25 and 28 percent brackets as in effect for tax year 2010", refs := [⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩], quote := "25 and 28 percent brackets as" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/1/I", some 48⟩, rules := [{ kind := .other, who := "qualifying provision", what := "33 percent bracket for specified income thresholds", refs := [⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩, ⟨UsLaw.Usc.T2.«s936», "g", some 58⟩], quote := "33 percent bracket as in effect" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/1/J", some 49⟩, rules := [{ kind := .other, who := "qualifying provision", what := "capital gains and qualified dividends rates for specified income thresholds", refs := [⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩, ⟨UsLaw.Usc.T2.«s936», "g", some 58⟩], quote := "rates on income derived from capital gains" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/1/K", some 50⟩, rules := [{ kind := .other, who := "qualifying provision", what := "phaseout of personal exemptions and itemized deductions limitation for specified incomes", refs := [⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩, ⟨UsLaw.Usc.T2.«s936», "g", some 58⟩], quote := "phaseout of personal exemptions and the overall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/1/L", some 51⟩, rules := [{ kind := .other, who := "qualifying provision", what := "expensing depreciable business assets limitation increase for small businesses", refs := [⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩], quote := "increase in the limitations on expensing" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/2", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/2/A", some 53⟩, rules := [{ kind := .effect, who := "maximum adjustment component", what := "total revenues and outlays scheduled on December 31, 2009", refs := [⟨UsLaw.Usc.T2.«s936», "f/2", some 52⟩], quote := "total revenues projected to be collected and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/2/B", some 54⟩, rules := [{ kind := .effect, who := "maximum adjustment component", what := "hypothetical revenues and outlays if paragraph (1) provisions made permanent", refs := [⟨UsLaw.Usc.T2.«s936», "f/2", some 52⟩, ⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩], quote := "what those revenue collections and outlay payments" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/3", some 55⟩, rules := [{ kind := .effect, who := "current policy adjustment", what := "limited to difference under subparagraphs (A) and (B)", cond := ["provisions in legislation are not permanent"], refs := [⟨UsLaw.Usc.T2.«s936», "f/3/A", some 56⟩, ⟨UsLaw.Usc.T2.«s936», "f/3/B", some 57⟩, ⟨UsLaw.Usc.T2.«s936», "f/2", some 52⟩], quote := "amount of each current policy adjustment made" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/3/A", some 56⟩, rules := [{ kind := .effect, who := "limited adjustment component", what := "total revenues and outlays scheduled December 31, 2009 for covered period", refs := [⟨UsLaw.Usc.T2.«s936», "f/3", some 55⟩], quote := "total revenues projected to be collected and" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "f/3/B", some 57⟩, rules := [{ kind := .effect, who := "limited adjustment component", what := "hypothetical revenues and outlays if paragraph (1) provisions unchanged for period", refs := [⟨UsLaw.Usc.T2.«s936», "f/3", some 55⟩, ⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩], quote := "what those revenue collections and outlay payments" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "g", some 58⟩, rules := [{ kind := .procedure, who := "estimator", what := "increase indexed amounts using COLA substituting calendar year 2008", quote := "Indexed amounts are assumed to increase in" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "h", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "h/1", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "h/1/A", some 61⟩, rules := [{ kind := .procedure, who := "estimator", what := "estimate each income tax provision assuming AMT remained at current law", refs := [⟨UsLaw.Usc.T2.«s936», "f", some 38⟩], quote := "each of the income tax provisions shall" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "h/1/B", some 62⟩, rules := [{ kind := .procedure, who := "estimator", what := "estimate provisions in order of appearance", cond := ["more than 1 income tax provision included"], refs := [⟨UsLaw.Usc.T2.«s936», "f", some 38⟩], quote := "those provisions shall be estimated in the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s936», "h/2", some 63⟩, rules := [{ kind := .procedure, who := "estimator", what := "estimate AMT changes assuming all subsection (f)(1) provisions made permanent", refs := [⟨UsLaw.Usc.T2.«s936», "e", some 29⟩, ⟨UsLaw.Usc.T2.«s936», "f/1", some 39⟩], quote := "changes to the AMT shall be estimated" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63] }
+
+noncomputable def c_s937 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s937»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s937», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T2.«s937», "1", some 0⟩, rules := [{ kind := .effect, who := "sections 905, 906, 907, and 922", what := "apply to provisions of this chapter", quote := "shall apply to the provisions of this" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s937», "2", some 1⟩, rules := [{ kind := .effect, who := "statutory references", what := "\"this subchapter\" or \"this title\" interpreted as applying to this chapter", refs := [⟨UsLaw.Usc.T2.«s937», "1", some 0⟩], quote := "shall be interpreted as applying to this" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s937», "3", some 2⟩, rules := [{ kind := .effect, who := "statutory references", what := "references to cited section interpreted as referencing designated section", refs := [⟨UsLaw.Usc.T2.«s937», "1", some 0⟩], quote := "shall be interpreted as referencing" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s937», "4", some 3⟩, rules := [{ kind := .effect, who := "statutory references", what := "reference in cited section interpreted as referencing designated section", quote := "shall be interpreted as referencing" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s937», "5", some 4⟩, rules := [{ kind := .effect, who := "statutory references", what := "reference in cited section interpreted as referencing designated section", quote := "shall be interpreted as referencing" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s937», "6", some 5⟩, rules := [{ kind := .effect, who := "statutory references", what := "reference in cited section interpreted as referencing designated section", quote := "shall be interpreted as referencing" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s937», "7", some 6⟩, rules := [{ kind := .effect, who := "cited section", what := "applies to sequestration under this chapter", quote := "shall apply to a sequestration, if any," }] },
+      { loc := ⟨UsLaw.Usc.T2.«s937», "8", some 7⟩, rules := [{ kind := .effect, who := "statutory references", what := "references in cited section interpreted as referencing designated section", quote := "shall be interpreted as referencing" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s938 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s938»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s938», "", none⟩, rules := [{ kind := .power, who := "CBO", what := "consult with House and Senate Budget Committee Chairmen to resolve ambiguities", quote := "CBO may consult with the Chairmen of" }] }],
+    worded := [none] }
+
+noncomputable def c_s939 : Coverage :=
+  { sec := UsLaw.Usc.T2.«s939»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T2.«s939», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Senate or House of Representatives", what := "consider expedited bill or resolution recommending OASDI or tax changes", refs := [⟨UsLaw.Usc.T2.«s939», "b", some 1⟩], quote := "shall not be in order in the" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s939», "b", some 1⟩, rules := [{ kind := .procedure, who := "Senate", what := "waive or suspend section only by three-fifths affirmative vote", refs := [⟨UsLaw.Usc.T2.«s939», "a", some 0⟩], quote := "affirmative vote of three-fifths of the Members," }] },
+      { loc := ⟨UsLaw.Usc.T2.«s939», "c", some 2⟩, rules := [{ kind := .procedure, who := "Senate", what := "sustain appeal on point of order only by three-fifths vote", refs := [⟨UsLaw.Usc.T2.«s939», "a", some 0⟩], quote := "An affirmative vote of three-fifths of" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def all : List Coverage := [c_s661b, c_s661c, c_s661d, c_s661e, c_s661f, c_s6620, c_s6621, c_s6622, c_s6623, c_s6624, c_s6625, c_s6626, c_s6627, c_s6628, c_s6629, c_s6630, c_s6631, c_s6632, c_s6633, c_s6634, c_s6635, c_s6636, c_s6652, c_s6653, c_s6654, c_s681, c_s682, c_s683, c_s684, c_s685, c_s686, c_s687, c_s688, c_s7, c_s8, c_s801, c_s802, c_s803, c_s804, c_s805, c_s806, c_s807, c_s808, c_s831, c_s9, c_s900, c_s901, c_s901a, c_s902, c_s903, c_s904, c_s905, c_s906, c_s907, c_s907a, c_s907b, c_s907c, c_s907d, c_s922, c_s931, c_s932, c_s933, c_s934, c_s935, c_s936, c_s937, c_s938, c_s939]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s6516, c_s6517, c_s6518, c_s6519, c_s6532, c_s6533, c_s6534, c_s6535, c_s6536, c_s6538, c_s6539, c_s6540, c_s6541, c_s6542, c_s6543, c_s6544, c_s6561, c_s6562, c_s6563, c_s6564, c_s6565, c_s6566, c_s6567, c_s6568, c_s6572, c_s6573, c_s6574, c_s6575, c_s6576, c_s6577, c_s6578, c_s6592, c_s6593, c_s6594, c_s6595, c_s6596, c_s6597, c_s6598, c_s6599, c_s6611, c_s6612, c_s6613, c_s6614, c_s6615, c_s6616, c_s6617, c_s6618, c_s6619, c_s6620, c_s6621, c_s6622, c_s6623, c_s6624, c_s6625, c_s6626, c_s6627, c_s6628, c_s6629, c_s6630, c_s6631, c_s6632, c_s6633, c_s6634, c_s6635, c_s6636, c_s6652, c_s6653, c_s6654].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s661b, c_s661c, c_s661d, c_s661e, c_s661f, c_s6620, c_s6621, c_s6622, c_s6623, c_s6624, c_s6625, c_s6626, c_s6627, c_s6628, c_s6629, c_s6630, c_s6631, c_s6632, c_s6633, c_s6634, c_s6635, c_s6636, c_s6652, c_s6653, c_s6654, c_s681, c_s682, c_s683, c_s684, c_s685, c_s686, c_s687, c_s688, c_s7, c_s8, c_s801, c_s802, c_s803, c_s804, c_s805, c_s806].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s807, c_s808, c_s831, c_s9, c_s900, c_s901, c_s901a, c_s902, c_s903].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s904, c_s905, c_s906, c_s907, c_s907a, c_s907b, c_s907c, c_s907d, c_s922, c_s931, c_s932, c_s933].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s934, c_s935, c_s936, c_s937, c_s938, c_s939].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T2.N8

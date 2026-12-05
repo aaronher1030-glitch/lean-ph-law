@@ -1,1761 +1,2336 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T37.S0
+import UsLaw.Cfr.T42.S22
+import UsLaw.Cfr.T7.S37
 import UsLaw.Cfr.T9.S0
 import UsLaw.Cfr.T9.S1
-import UsLaw.Cfr.T9.S3
-import UsLaw.Cfr.T9.S4
-import UsLaw.Usc.T21.S0
+import UsLaw.Cfr.T9.S5
+import UsLaw.Cfr.T9.S7
+import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T20.S0
 import UsLaw.Usc.T21.S1
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T35.S0
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T50.S1
 
 namespace UsLaw.Rules.Cfr.T9.N2
 open UsLaw
 
-noncomputable def c_s51_6 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s51.6»,
+noncomputable def c_s121_18 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s121.18»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s51.6», "a", some 0⟩, rules := [{ kind := .duty, who := "claimant", what := "ensure cattle sold under permit to recognized slaughterhouse or stockyard", quote := "claimant shall be responsible for ensuring" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.6», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "ensure bison sold under permit to approved slaughterhouse or stockyard", quote := "claimant shall be responsible for insuring that bison" },
-        { kind := .power, who := "Administrator", what := "approve other bison slaughtering establishments to accomplish destruction", quote := "Administrator may approve such other bison" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.6», "c", some 2⟩, rules := [{ kind := .duty, who := "claimant", what := "ensure swine sold under permit to inspected slaughterhouse or approved market", quote := "claimant shall be responsible for insuring that swine" },
-        { kind := .duty, who := "owner", what := "destroy whole-herd depopulated swine on premises or at approved location", cond := ["whole herd depopulation"], refs := [⟨UsLaw.Cfr.T9.«s51.3», "", none⟩], quote := "swine shall be destroyed, if possible," },
-        { kind := .duty, who := "owner", what := "perform destruction and disposition of non-slaughterhouse swine before APHIS representative", quote := "performed in the presence of an" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.6», "d", some 3⟩, rules := [{ kind := .effect, who := "claimant", what := "pay indemnity only if animals destroyed within 15 days of identification", refs := [⟨UsLaw.Cfr.T9.«s51.5», "", none⟩], quote := "Payment of indemnity shall be made" },
-        { kind := .power, who := "Veterinarian in Charge", what := "extend destruction time limit to 30 days", cond := ["request received or sold prior to 15-day expiration"], quote := "Veterinarian in Charge may extend the" },
-        { kind := .duty, who := "Administrator", what := "extend destruction time limit beyond 30 days for unusual circumstances", cond := ["request made in specific cases"], quote := "Administrator shall, upon request in specific" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s51_7 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s51.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s51.7», "a", some 0⟩, rules := [{ kind := .procedure, who := "owner", what := "present brucellosis indemnity claim on furnished APHIS form", quote := "Claims for indemnity for animals destroyed" },
-        { kind := .duty, who := "owner", what := "certify whether animals are subject to mortgage", quote := "shall certify that the animals are" },
-        { kind := .duty, who := "owner and mortgage holder", what := "sign claim form consenting to payment to specified person", cond := ["owner states there is a mortgage"], quote := "shall be signed by the owner" },
-        { kind := .effect, who := "claimant", what := "indemnity paid only upon approved complete claim form submission", quote := "Payment will be made only if" },
-        { kind := .duty, who := "Veterinarian in Charge or designee", what := "record estimated Federal and State indemnity payments on form", cond := ["claim made under § 51.3"], refs := [⟨UsLaw.Cfr.T9.«s51.3», "", none⟩], quote := "shall record on the APHIS indemnity" },
-        { kind := .duty, who := "Veterinarian in Charge or designee", what := "furnish owner a copy of completed claim form", quote := "shall be furnished a copy of" },
-        { kind := .duty, who := "Veterinarian in Charge or designee", what := "forward completed indemnity claim form to Administrator", quote := "shall then forward the completed APHIS" },
-        { kind := .prohibition, who := "United States Department of Agriculture", what := "deduct or pay holding or trucking charges", quote := "No charges for holding the animals" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.7», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "accompany registered cattle claims with owner registration papers", quote := "Claims for indemnity for registered cattle" },
-        { kind := .power, who := "Veterinarian in Charge", what := "grant 60-day extension for presentation of registration papers", cond := ["papers unavailable or cattle under 1 year unregistered"], quote := "may grant a 60-day extension" },
-        { kind := .power, who := "Administrator", what := "grant extension longer than 60 days for registration papers", cond := ["papers unavailable or cattle under 1 year unregistered"], quote := "may grant an extension longer than" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s121.18», "a", some 0⟩, rules := [{ kind := .right, who := "APHIS", what := "inspect site and inspect and copy covered records without prior notification", quote := "APHIS must be allowed to inspect" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.18», "b", some 1⟩, rules := [{ kind := .power, who := "APHIS", what := "inspect and evaluate premises and records prior to issuing registration certificate", quote := "APHIS may inspect and evaluate the" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s51_8 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s51.8»,
+noncomputable def c_s121_19 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s121.19»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s51.8», "", none⟩, rules := [{ kind := .duty, who := "owner", what := "properly clean and disinfect contaminated premises within 15 days", when := "within 15 days from reactor removal", quote := "All premises, including all structures, holding" },
-        { kind := .power, who := "Veterinarian in Charge", what := "extend disinfection time limit to 30 days", cond := ["request received before 15 days expire", "extension will not adversely affect program"], quote := "may extend the time limit for" },
-        { kind := .power, who := "Administrator", what := "extend disinfection time limit beyond 30 days", cond := ["unusual and unforeseen circumstances occur"], quote := "may, upon request in specific cases," },
-        { kind := .power, who := "Veterinarian in Charge", what := "exempt premises from cleaning and disinfecting requirements", cond := ["recommended or determined by written report"], quote := "Certain premises may be exempted from" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "a", some 0⟩, rules := [{ kind := .duty, who := "individual or entity", what := "immediately notify APHIS or CDC upon discovery of theft or loss", quote := "must immediately notify APHIS or CDC" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "individual or entity", what := "report theft or loss by telephone facsimile or e-mail with details", refs := [⟨UsLaw.Cfr.T9.«s121.19», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T9.«s121.19», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T9.«s121.19», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T9.«s121.19», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T9.«s121.19», "a/1/v", some 6⟩], quote := "theft or loss of a select agent" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "a/2", some 7⟩, rules := [{ kind := .duty, who := "individual or entity", what := "submit completed APHIS/CDC Form 3", when := "within 7 calendar days", quote := "completed APHIS/CDC Form 3 must be" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "b", some 8⟩, rules := [{ kind := .duty, who := "individual or entity", what := "immediately notify APHIS or CDC upon discovery of covered release", quote := "must immediately notify APHIS or CDC" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "b/1", some 9⟩, rules := [{ kind := .procedure, who := "individual or entity", what := "report release by telephone facsimile or e-mail with details", refs := [⟨UsLaw.Cfr.T9.«s121.19», "b/1/i", some 10⟩, ⟨UsLaw.Cfr.T9.«s121.19», "b/1/ii", some 11⟩, ⟨UsLaw.Cfr.T9.«s121.19», "b/1/iii", some 12⟩, ⟨UsLaw.Cfr.T9.«s121.19», "b/1/iv", some 13⟩, ⟨UsLaw.Cfr.T9.«s121.19», "b/1/v", some 14⟩, ⟨UsLaw.Cfr.T9.«s121.19», "b/1/vi", some 15⟩, ⟨UsLaw.Cfr.T9.«s121.19», "b/1/vii", some 16⟩, ⟨UsLaw.Cfr.T9.«s121.19», "b/1/viii", some 17⟩], quote := "release of a select agent or toxin" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "b/1/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "b/1/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "b/1/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "b/1/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "b/1/v", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "b/1/vi", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "b/1/vii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "b/1/viii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.19», "b/2", some 18⟩, rules := [{ kind := .duty, who := "individual or entity", what := "submit completed APHIS/CDC Form 3", when := "within 7 calendar days", quote := "completed APHIS/CDC Form 3 must be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s121_2 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s121.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s121.2», "", none⟩, rules := [{ kind := .purpose, who := "APHIS", what := "implement Agricultural Bioterrorism Protection Act possession, use, transfer requirements", quote := "This part implements the provisions of the" }] }],
     worded := [none] }
 
-noncomputable def c_s51_9 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s51.9»,
+noncomputable def c_s121_20 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s121.20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s51.9», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.9», "a", some 0⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "allow indemnity if claimant failed to comply with part", quote := "If the claimant has failed to" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.9», "b", some 1⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "allow indemnity if official test administered without prior instructions", refs := [⟨UsLaw.Cfr.T9.«s78.1», "", none⟩], quote := "If the existence of brucellosis in" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.9», "c", some 2⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "allow indemnity if eligible herd animals were not tested", quote := "If all cattle, bison, and swine" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.9», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.9», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "allow indemnity for feeding barrows or gilts", quote := "Barrows or gilts maintained for feeding" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.9», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "allow indemnity for spayed heifers or steers", exc := ["work oxen", "unweaned animals in depopulated herd under § 51.3"], refs := [⟨UsLaw.Cfr.T9.«s51.3», "", none⟩], quote := "Spayed heifers or steers, unless the" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.9», "e", some 6⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "allow indemnity for reactor unofficial vaccinates", exc := ["negative test 30 days later", "tests show virulent Brucella"], quote := "If the animals are classified as" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.9», "f", some 7⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "allow indemnity if substantial evidence of unlawful indemnity attempt", quote := "If there is substantial evidence that" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.9», "g", some 8⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "allow indemnity if animals sold, shipped, or delivered slaughter", quote := "If, at the time of test" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.9», "h", some 9⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "allow indemnity if known reactor remains in herd", exc := ["reasonable search failed to find reactor"], quote := "If any known brucellosis reactor animal" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.9», "h/i", some 10⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "allow indemnity for non-depopulated reactors lacking herd plan", refs := [⟨UsLaw.Cfr.T9.«s78.1», "", none⟩], quote := "If the animals are brucellosis reactor" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s52_1 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s52.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s52.1», "", none⟩, rules := [{ kind := .definition, who := "Accredited veterinarian", what := "veterinarian approved under part 161 to perform specified functions", quote := "" },
-        { kind := .definition, who := "Administrator", what := "Administrator of APHIS or delegated employee", quote := "" },
-        { kind := .definition, who := "Animal and Plant Health Inspection Service (APHIS)", what := "Animal and Plant Health Inspection Service of USDA", quote := "" },
-        { kind := .definition, who := "APHIS employee", what := "individual employed by APHIS authorized for disease control and eradication", quote := "" },
-        { kind := .definition, who := "Approved differential pseudorabies test", what := "diagnostic test distinguishing vaccinated from infected swine licensed and approved", refs := [⟨UsLaw.Usc.T21.«s151», "", none⟩], quote := "" },
-        { kind := .definition, who := "Department", what := "United States Department of Agriculture", quote := "" },
-        { kind := .definition, who := "Herd", what := "group of swine on common ground or epidemiologically linked", quote := "" },
-        { kind := .definition, who := "Inspector in charge", what := "APHIS employee designated to take charge of disease eradication work", quote := "" },
-        { kind := .definition, who := "Known infected breeding sow", what := "breeding sow determined infected by test or official epidemiologist", quote := "" },
-        { kind := .definition, who := "Known infected herd", what := "herd with swine determined infected by test or official epidemiologist", quote := "" },
-        { kind := .definition, who := "Materials", what := "structure parts, feed, farm products, equipment, clothing, and stored articles", quote := "" },
-        { kind := .definition, who := "Mortgage", what := "mortgage, lien, or security or beneficial interest held by another", quote := "" },
-        { kind := .definition, who := "Net salvage", what := "amount received for destroyed swine after deducting specified marketing costs", quote := "" },
-        { kind := .definition, who := "Official pseudorabies epidemiologist", what := "designated State or Federal veterinarian investigating and diagnosing pseudorabies", quote := "" },
-        { kind := .definition, who := "Official pseudorabies test", what := "test for pseudorabies diagnosis approved and conducted in approved laboratory", quote := "" },
-        { kind := .power, who := "Administrator", what := "approve State, Federal, and university laboratories meeting specified criteria", quote := "" },
-        { kind := .definition, who := "Official seal", what := "serially numbered self-locking strip or button unusable if opened", quote := "" },
-        { kind := .definition, who := "Permit", what := "official document for swine movement listing disease status and requirements", quote := "" },
-        { kind := .definition, who := "Person", what := "individual, corporation, company, association, firm, partnership, or other legal entity", quote := "" },
-        { kind := .definition, who := "Pseudorabies", what := "contagious disease of livestock also known as Aujeszky's disease", quote := "" },
-        { kind := .definition, who := "Recognized slaughtering establishment", what := "slaughtering establishment operating under Federal or State meat inspection act", refs := [⟨UsLaw.Usc.T21.«s601», "", none⟩], quote := "" },
-        { kind := .definition, who := "Secretary", what := "Secretary of Agriculture or delegated officer or employee", quote := "" },
-        { kind := .definition, who := "State", what := "each State, DC, Puerto Rico, Northern Mariana Islands, Guam, territories", quote := "" },
-        { kind := .definition, who := "State representative", what := "person in State animal health work authorized under cooperative agreement", quote := "" },
-        { kind := .definition, who := "Veterinarian in charge", what := "veterinary official of APHIS assigned to supervise official State work", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s52_2 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s52.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s52.2», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "agree on part of Department to pay indemnity to swine owner", exc := ["b"], refs := [⟨UsLaw.Cfr.T9.«s52.2», "b", some 1⟩], quote := "" },
-        { kind := .effect, who := "indemnity payment", what := "indemnity paid plus net salvage shall not exceed fair market value", quote := "" },
-        { kind := .duty, who := "swine owner", what := "send swine directly to slaughter under permit in officially sealed conveyance", quote := "" },
-        { kind := .duty, who := "swine owner", what := "send swine to a recognized slaughtering establishment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s52.2», "b", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "pay 100 percent of expenses of purchase, destruction, and disposition", cond := ["swine not accepted or agreed not accepted at slaughterhouse"], amt := "100%", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s52_3 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s52.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s52.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "APHIS employee", what := "appraise swine jointly with State representative, alone, or State alone", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s52.3», "b", some 1⟩, rules := [{ kind := .effect, who := "swine appraisal", what := "base appraisal on fair market value from meat or breeding value", quote := "" },
-        { kind := .permission, who := "APHIS employee", what := "appraise swine in groups meeting uniform value requirements", cond := ["each animal has same per-head or per-pound value"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s52.3», "c", some 2⟩, rules := [{ kind := .procedure, who := "swine owner", what := "report appraisals on APHIS forms and sign them", quote := "" },
-        { kind := .duty, who := "swine owner", what := "show number of swine and value per head or weight and pound-value", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s121.20», "a", some 0⟩, rules := [{ kind := .right, who := "individual or entity", what := "appeal denial revocation or suspension of registration to Administrator", when := "within 30 calendar days of decision", quote := "individual or entity may appeal a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.20», "b", some 1⟩, rules := [{ kind := .right, who := "individual", what := "appeal denial limitation or revocation of access approval to Administrator", when := "within 180 calendar days of decision", quote := "individual may appeal a denial, limitation" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.20», "c", some 2⟩, rules := [{ kind := .effect, who := "Administrator's decision", what := "constitutes final agency action", quote := "Administrator's decision constitutes final agency action" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s52_4 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s52.4»,
+noncomputable def c_s121_3 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s121.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s52.4», "a", some 0⟩, rules := [{ kind := .procedure, who := "claimant", what := "present indemnity claim and net salvage report to veterinarian in charge", refs := [⟨UsLaw.Cfr.T9.«s52.2», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s52.5», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s52.4», "b", some 1⟩, rules := [{ kind := .procedure, who := "claimant", what := "present indemnity claim through inspector in charge to APHIS", refs := [⟨UsLaw.Cfr.T9.«s52.2», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s52.4», "c", some 2⟩, rules := [{ kind := .duty, who := "swine owner", what := "certify on claim form whether swine are subject to mortgage", quote := "" },
-        { kind := .duty, who := "swine owner and mortgage holder", what := "sign claim form consenting to payment of indemnity to specified person", cond := ["swine are subject to a mortgage"], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "a", some 0⟩, rules := [{ kind := .effect, who := "VS select agents and toxins", what := "deemed potential severe threat to animal health or products", exc := ["provided in paragraphs (d) and (e)"], refs := [⟨UsLaw.Cfr.T9.«s121.3», "d", some 21⟩, ⟨UsLaw.Cfr.T9.«s121.3», "e", some 31⟩], quote := "Administrator has determined that the biological" },
+        { kind := .effect, who := "asterisked VS select agents and toxins", what := "designated as Tier 1 select agents and toxins", refs := [⟨UsLaw.Cfr.T9.«s121.3», "b/4", some 5⟩, ⟨UsLaw.Cfr.T9.«s121.3», "b/11", some 12⟩], quote := "marked with an asterisk (*) are designated" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "b", some 1⟩, rules := [{ kind := .definition, who := "VS select agents and toxins", what := "listed biological agents and toxins", refs := [⟨UsLaw.Cfr.T9.«s121.3», "b/1", some 2⟩, ⟨UsLaw.Cfr.T9.«s121.3», "b/2", some 3⟩, ⟨UsLaw.Cfr.T9.«s121.3», "b/3", some 4⟩, ⟨UsLaw.Cfr.T9.«s121.3», "b/4", some 5⟩, ⟨UsLaw.Cfr.T9.«s121.3», "b/5", some 6⟩, ⟨UsLaw.Cfr.T9.«s121.3», "b/6", some 7⟩, ⟨UsLaw.Cfr.T9.«s121.3», "b/7", some 8⟩, ⟨UsLaw.Cfr.T9.«s121.3», "b/8", some 9⟩, ⟨UsLaw.Cfr.T9.«s121.3», "b/9", some 10⟩, ⟨UsLaw.Cfr.T9.«s121.3», "b/10", some 11⟩, ⟨UsLaw.Cfr.T9.«s121.3», "b/11", some 12⟩, ⟨UsLaw.Cfr.T9.«s121.3», "b/12", some 13⟩, ⟨UsLaw.Cfr.T9.«s121.3», "b/13", some 14⟩], quote := "VS select agents and toxins are:" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "c", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "c/1", some 16⟩, rules := [{ kind := .effect, who := "infectious nucleic acids of listed viruses", what := "regulated under this part", refs := [⟨UsLaw.Cfr.T9.«s121.3», "b", some 1⟩], quote := "Nucleic acids that can produce infectious" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "c/2", some 17⟩, rules := [{ kind := .effect, who := "recombinant or synthetic toxin nucleic acids", what := "regulated under this part", cond := ["expressible in vivo or in vitro"], refs := [⟨UsLaw.Cfr.T9.«s121.3», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s121.3», "c/2/i", some 18⟩, ⟨UsLaw.Cfr.T9.«s121.3», "c/2/ii", some 19⟩], quote := "Recombinant and/or synthetic nucleic acids that" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "c/2/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "c/2/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "c/3", some 20⟩, rules := [{ kind := .effect, who := "genetically modified listed VS agents and toxins", what := "regulated under this part", refs := [⟨UsLaw.Cfr.T9.«s121.3», "b", some 1⟩], quote := "listed in paragraph (b) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "d", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "d/1", some 22⟩, rules := [{ kind := .exemption, who := "VS select agent or toxin", what := "excluded from part if in natural environment uncultivated", refs := [⟨UsLaw.Cfr.T9.«s121.3», "", none⟩], quote := "excluded from the requirements of this part:" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "d/2", some 23⟩, rules := [{ kind := .exemption, who := "VS select agent or toxin", what := "excluded from part if nonviable or nontoxic", refs := [⟨UsLaw.Cfr.T9.«s121.3», "", none⟩], quote := "Nonviable VS select agents or nontoxic" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "d/3", some 24⟩, rules := [{ kind := .exemption, who := "VS select agent or toxin", what := "excluded from part if decontaminated or destroyed for waste", refs := [⟨UsLaw.Cfr.T9.«s121.3», "", none⟩], quote := "subjected to decontamination or a destruction procedure" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "d/4", some 25⟩, rules := [{ kind := .exemption, who := "VS select agent or nucleic acid", what := "excluded from part if subjected to validated inactivation procedure", refs := [⟨UsLaw.Cfr.T9.«s121.3», "", none⟩], quote := "subjected to a validated inactivation procedure" },
+        { kind := .duty, who := "individual or entity", what := "validate inactivation procedure on more resistant strains", cond := ["known strain-to-strain resistance variations exist"], quote := "must also be validated on the more" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "d/5", some 26⟩, rules := [{ kind := .exemption, who := "material containing select agent", what := "excluded from part if subjected to verified removal procedure", refs := [⟨UsLaw.Cfr.T9.«s121.3», "", none⟩], quote := "subjected to a procedure that removes all" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "d/6", some 27⟩, rules := [{ kind := .exemption, who := "select agent or nucleic acids", what := "excluded from part upon determination of effective inactivation", refs := [⟨UsLaw.Cfr.T9.«s121.3», "", none⟩], quote := "determined by the Administrator to be effectively" },
+        { kind := .procedure, who := "individual or entity", what := "request determination of effective inactivation or removal from APHIS", quote := "submit a written request and supporting scientific" },
+        { kind := .duty, who := "Administrator", what := "issue written decision granting or denying inactivation request", quote := "A written decision granting or denying the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "d/7", some 28⟩, rules := [{ kind := .exemption, who := "VS select toxin", what := "excluded from part if in original food or clinical sample", refs := [⟨UsLaw.Cfr.T9.«s121.3», "", none⟩], quote := "identified in an original food sample" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "d/8", some 29⟩, rules := [{ kind := .exemption, who := "patient care waste", what := "excluded from part if decontaminated or destroyed within 7 days", when := "within 7 calendar days of patient care", refs := [⟨UsLaw.Cfr.T9.«s121.3», "", none⟩], quote := "Waste generated during the delivery of patient" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "d/9", some 30⟩, rules := [{ kind := .exemption, who := "specified avian or mycoplasma strains", what := "excluded from part if individual identifies agent in category", refs := [⟨UsLaw.Cfr.T9.«s121.3», "", none⟩], quote := "excluded from the requirements of this part:" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "e", some 31⟩, rules := [{ kind := .power, who := "Administrator", what := "exclude attenuated strain or modified toxin from part", refs := [⟨UsLaw.Cfr.T9.«s121.3», "", none⟩], quote := "may be excluded from the requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "e/1", some 32⟩, rules := [{ kind := .procedure, who := "individual or entity", what := "apply in writing with scientific info for exclusion", refs := [⟨UsLaw.Cfr.T9.«s121.3», "e", some 31⟩], quote := "submit a written request and supporting scientific" },
+        { kind := .duty, who := "Administrator", what := "issue written decision granting or denying exclusion request", refs := [⟨UsLaw.Cfr.T9.«s121.3», "e", some 31⟩], quote := "written decision granting or denying the request" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "e/2", some 33⟩, rules := [{ kind := .effect, who := "excluded attenuated strain or modified toxin", what := "becomes subject to part if manipulated to restore virulence", refs := [⟨UsLaw.Cfr.T9.«s121.3», "e", some 31⟩], quote := "resulting select agent or toxin will be" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "e/3", some 34⟩, rules := [{ kind := .right, who := "individual or entity", what := "request reconsideration of denied exclusion application in writing", refs := [⟨UsLaw.Cfr.T9.«s121.3», "e", some 31⟩], quote := "make a written request to the Administrator" },
+        { kind := .duty, who := "Administrator", what := "grant or deny reconsideration request with written reasons", refs := [⟨UsLaw.Cfr.T9.«s121.3», "e", some 31⟩], quote := "Administrator will grant or deny the request" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "f", some 35⟩, rules := [{ kind := .exemption, who := "seized VS select agent or toxin", what := "excluded from part during period before transfer or destruction", cond := ["conditions in paragraphs (f)(1)-(4) met"], refs := [⟨UsLaw.Cfr.T9.«s121.3», "f/1", some 36⟩, ⟨UsLaw.Cfr.T9.«s121.3», "f/2", some 37⟩, ⟨UsLaw.Cfr.T9.«s121.3», "f/3", some 38⟩, ⟨UsLaw.Cfr.T9.«s121.3», "f/4", some 42⟩], quote := "excluded from the requirements of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "f/1", some 36⟩, rules := [{ kind := .duty, who := "Federal law enforcement agency", what := "transfer seized agent to eligible entity or destroy", refs := [⟨UsLaw.Cfr.T9.«s121.3», "f", some 35⟩], quote := "transfers the seized agent or toxin to" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "f/2", some 37⟩, rules := [{ kind := .duty, who := "Federal law enforcement agency", what := "safeguard seized agent and report theft, loss, or release", refs := [⟨UsLaw.Cfr.T9.«s121.3», "f", some 35⟩], quote := "safeguards and secures the seized agent or" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "f/3", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "f/3/i", some 39⟩, rules := [{ kind := .duty, who := "Federal law enforcement agency", what := "report seizure of specified agents within 24 hours", when := "within 24 hours of seizure", refs := [⟨UsLaw.Cfr.T9.«s121.3», "f/3", some 38⟩], quote := "must be reported within 24 hours" },
+        { kind := .duty, who := "Federal law enforcement agency", what := "submit APHIS/CDC Form 4 within 7 calendar days", when := "within 7 calendar days after seizure", refs := [⟨UsLaw.Cfr.T9.«s121.3», "f/3", some 38⟩], quote := "followed by submission of APHIS/CDC Form" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "f/3/ii", some 40⟩, rules := [{ kind := .duty, who := "Federal law enforcement agency", what := "submit APHIS/CDC Form 4 within 7 days", when := "within 7 calendar days after seizure", refs := [⟨UsLaw.Cfr.T9.«s121.3», "f/3", some 38⟩], quote := "APHIS/CDC Form 4 must be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "f/3/iii", some 41⟩, rules := [{ kind := .duty, who := "Federal law enforcement agency", what := "maintain copy of APHIS/CDC Form 4 for 3 years", amt := "3 years", refs := [⟨UsLaw.Cfr.T9.«s121.3», "f/3", some 38⟩], quote := "Form 4 must be maintained for 3" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.3», "f/4", some 42⟩, rules := [{ kind := .duty, who := "Federal law enforcement agency", what := "report final disposition by Form 4 and maintain 3 years", amt := "3 years", refs := [⟨UsLaw.Cfr.T9.«s121.3», "f", some 35⟩], quote := "reports the final disposition of the select" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
 
-noncomputable def c_s52_5 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s52.5»,
+noncomputable def c_s121_4 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s121.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s52.5», "", none⟩, rules := [{ kind := .procedure, who := "claimant", what := "report net salvage on form showing gross receipts, expenses, and proceeds", refs := [⟨UsLaw.Cfr.T9.«s52.2», "a", some 0⟩], quote := "" },
-        { kind := .duty, who := "swine owner", what := "furnish original or copy of salvage form to veterinarian in charge", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "a", some 0⟩, rules := [{ kind := .effect, who := "biological agents and toxins listed", what := "pose potential severe threat to health, animal health, or products", exc := ["provided in paragraphs (d) and (e)"], refs := [⟨UsLaw.Cfr.T9.«s121.4», "d", some 16⟩, ⟨UsLaw.Cfr.T9.«s121.4», "e", some 26⟩], quote := "potential to pose a severe threat" },
+        { kind := .effect, who := "agents and toxins marked with asterisk", what := "designated as Tier 1 select agents and toxins", quote := "designated as Tier 1 select agents" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "b/1", some 2⟩, rules := [{ kind := .definition, who := "overlap select agents and toxins", what := "includes Bacillus anthracis designated as Tier 1", quote := "* Bacillus anthracis;" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "b/2", some 3⟩, rules := [{ kind := .definition, who := "overlap select agents and toxins", what := "includes Bacillus anthracis (Pasteur strain)", quote := "Bacillus anthracis (Pasteur strain);" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "b/3", some 4⟩, rules := [{ kind := .definition, who := "overlap select agents and toxins", what := "includes Burkholderia mallei designated as Tier 1", quote := "* Burkholderia mallei;" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "b/4", some 5⟩, rules := [{ kind := .definition, who := "overlap select agents and toxins", what := "includes Burkholderia pseudomallei designated as Tier 1", quote := "* Burkholderia pseudomallei;" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "b/5", some 6⟩, rules := [{ kind := .definition, who := "overlap select agents and toxins", what := "includes Hendra virus", quote := "Hendra virus;" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "b/6", some 7⟩, rules := [{ kind := .definition, who := "overlap select agents and toxins", what := "includes Nipah virus designated as Tier 1", quote := "* Nipah virus;" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "b/7", some 8⟩, rules := [{ kind := .definition, who := "overlap select agents and toxins", what := "includes Rift Valley fever virus", quote := "Rift Valley fever virus;" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "b/8", some 9⟩, rules := [{ kind := .definition, who := "overlap select agents and toxins", what := "includes Venezuelan equine encephalitis virus", quote := "Venezuelan equine encephalitis virus." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "c/1", some 11⟩, rules := [{ kind := .definition, who := "overlap select agents and toxins", what := "includes nucleic acids producing infectious forms of listed viruses", refs := [⟨UsLaw.Cfr.T9.«s121.4», "b", some 1⟩], quote := "produce infectious forms of any of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "c/2/i", some 13⟩, rules := [{ kind := .definition, who := "overlap select agents and toxins", what := "includes recombinant or synthetic nucleic acids encoding toxic forms expressible", refs := [⟨UsLaw.Cfr.T9.«s121.4», "b", some 1⟩], quote := "Can be expressed in vivo or" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "c/2/ii", some 14⟩, rules := [{ kind := .definition, who := "overlap select agents and toxins", what := "includes recombinant or synthetic nucleic acids in vector expressible", refs := [⟨UsLaw.Cfr.T9.«s121.4», "b", some 1⟩], quote := "Are in a vector or recombinant" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "c/3", some 15⟩, rules := [{ kind := .definition, who := "overlap select agents and toxins", what := "includes listed overlap agents and toxins that are genetically modified", refs := [⟨UsLaw.Cfr.T9.«s121.4», "b", some 1⟩], quote := "have been genetically modified." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "d", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "d/1", some 17⟩, rules := [{ kind := .exemption, who := "naturally occurring overlap select agent or toxin", what := "excluded from requirements of this part", cond := ["not intentionally introduced, cultivated, collected, or extracted"], quote := "in its naturally occurring environment, provided" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "d/2", some 18⟩, rules := [{ kind := .exemption, who := "nonviable select agents or nontoxic overlap toxins", what := "excluded from requirements of this part", quote := "Nonviable overlap select agents or nontoxic" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "d/3", some 19⟩, rules := [{ kind := .exemption, who := "select agent or toxin", what := "excluded from requirements of this part", cond := ["subjected to decontamination or destruction for waste disposal"], quote := "subjected to decontamination or a destruction" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "d/4", some 20⟩, rules := [{ kind := .exemption, who := "select agent or regulated nucleic acids", what := "excluded from requirements of this part", cond := ["subjected to validated inactivation confirmed by viability testing"], quote := "subjected to a validated inactivation procedure" },
+        { kind := .duty, who := "entity validating inactivation procedure", what := "validate procedure on more resistant strains", cond := ["known strain-to-strain variations in resistance exist"], quote := "validated on a lesser resistant strain" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "d/5", some 21⟩, rules := [{ kind := .exemption, who := "material containing a select agent", what := "excluded from requirements of this part", cond := ["subjected to procedure removing all viable cells confirmed by testing"], quote := "procedure that removes all viable select" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "d/6", some 22⟩, rules := [{ kind := .exemption, who := "select agent, nucleic acids, or material", what := "excluded from requirements of this part", cond := ["determined by Administrator or HHS Secretary effectively inactivated or removed"], quote := "determined by the Administrator or HHS" },
+        { kind := .procedure, who := "individual or entity", what := "submit written request and scientific info to APHIS or CDC", quote := "submit a written request and supporting" },
+        { kind := .duty, who := "APHIS or CDC", what := "issue written decision granting or denying the request", quote := "written decision granting or denying the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "d/7", some 23⟩, rules := [{ kind := .exemption, who := "overlap select toxin", what := "excluded from requirements of this part", cond := ["identified in original food sample or clinical sample"], quote := "identified in an original food sample" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "d/8", some 24⟩, rules := [{ kind := .exemption, who := "patient care waste associated with select agent", what := "excluded from requirements of this part", cond := ["decontaminated or transferred for destruction within 7 calendar days"], when := "within 7 calendar days", quote := "Waste generated during the delivery of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "d/9", some 25⟩, rules := [{ kind := .exemption, who := "subtypes of Venezuelan equine encephalitis virus", what := "excluded from requirements of this part", cond := ["entity identifies agent is within category"], exc := ["Subtypes IAB or IC"], quote := "subtypes of Venezuelan equine encephalitis virus" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "e", some 26⟩, rules := [{ kind := .power, who := "Administrator", what := "exclude attenuated strain or modified toxin from requirements", cond := ["determined not to pose severe threat"], quote := "may be excluded from the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "e/1", some 27⟩, rules := [{ kind := .procedure, who := "applicant for exclusion", what := "submit written request and supporting scientific information", quote := "submit a written request and supporting" },
+        { kind := .duty, who := "Administrator", what := "issue written decision granting or denying exclusion request", quote := "written decision granting or denying the" },
+        { kind := .effect, who := "exclusion of attenuated strain or modified toxin", what := "effective upon notification and listed on Registry website", quote := "effective upon notification to the applicant." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "e/2", some 28⟩, rules := [{ kind := .effect, who := "excluded attenuated strain or modified toxin", what := "subject to requirements if manipulated to restore virulence or toxicity", quote := "resulting select agent or toxin will" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "e/3", some 29⟩, rules := [{ kind := .right, who := "individual or entity", what := "request reconsideration in writing of denial of exclusion", refs := [⟨UsLaw.Cfr.T9.«s121.4», "e", some 26⟩], quote := "request to the Administrator or HHS" },
+        { kind := .duty, who := "Administrator or HHS Secretary", what := "grant or deny reconsideration request promptly in writing with reasons", quote := "grant or deny the request for" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "f", some 30⟩, rules := [{ kind := .exemption, who := "seized overlap select agent or toxin", what := "excluded from requirements between seizure and transfer or destruction", cond := ["conditions in paragraphs (f)(1) through (f)(4) are met"], refs := [⟨UsLaw.Cfr.T9.«s121.4», "f/1", some 31⟩, ⟨UsLaw.Cfr.T9.«s121.4», "f/2", some 32⟩, ⟨UsLaw.Cfr.T9.«s121.4», "f/3", some 33⟩, ⟨UsLaw.Cfr.T9.«s121.4», "f/4", some 37⟩], quote := "excluded from the requirements of this" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "f/1", some 31⟩, rules := [{ kind := .duty, who := "Federal law enforcement agency", what := "transfer seized agent or toxin to eligible entity or destroy it", when := "as soon as practicable", quote := "transfers the seized agent or toxin" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "f/2", some 32⟩, rules := [{ kind := .duty, who := "Federal law enforcement agency", what := "safeguard agent or toxin and report any theft, loss, or release", quote := "safeguards and secures the seized agent" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "f/3", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "f/3/i", some 34⟩, rules := [{ kind := .duty, who := "Federal law enforcement agency", what := "report seizure of B. anthracis, B. mallei, or B. pseudomallei", when := "within 24 hours", quote := "must be reported within 24 hours" },
+        { kind := .duty, who := "Federal law enforcement agency", what := "submit APHIS/CDC Form 4 after seizure", when := "within 7 calendar days after seizure", quote := "submission of APHIS/CDC Form 4 within" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "f/3/ii", some 35⟩, rules := [{ kind := .duty, who := "Federal law enforcement agency", what := "submit APHIS/CDC Form 4 for other seized overlap agents or toxins", when := "within 7 calendar days after seizure", quote := "Form 4 must be submitted within" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "f/3/iii", some 36⟩, rules := [{ kind := .duty, who := "Federal law enforcement agency", what := "maintain copy of APHIS/CDC Form 4", when := "for 3 years", quote := "must be maintained for 3 years." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.4», "f/4", some 37⟩, rules := [{ kind := .duty, who := "Federal law enforcement agency", what := "report final disposition by submitting and maintaining Form 4 for 3 years", when := "maintained for 3 years", quote := "reports the final disposition of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
 
-noncomputable def c_s52_6 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s52.6»,
+noncomputable def c_s121_5 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s121.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s52.6», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Department", what := "allow claims unless swine appraised and owners signed written appraisal agreement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s52.6», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Department", what := "allow claims for swine moved or handled in violation of laws", quote := "" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "a", some 0⟩, rules := [{ kind := .exemption, who := "diagnostic laboratories and entities", what := "exempt from requirements for specimen presented for diagnosis or verification", cond := ["conditions in paragraphs (a)(1) through (a)(4) are met"], refs := [⟨UsLaw.Cfr.T9.«s121.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s121.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s121.5», "a/3", some 3⟩, ⟨UsLaw.Cfr.T9.«s121.5», "a/4", some 4⟩], quote := "exempt from the requirements of this" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "diagnostic laboratory or entity", what := "transfer under § 121.16 or destroy select agent or toxin on-site", exc := ["directed otherwise by Administrator"], when := "within 7 calendar days after identification", refs := [⟨UsLaw.Cfr.T9.«s121.16», "", none⟩], quote := "transferred in accordance with § 121.16" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "diagnostic laboratory or entity", what := "secure agent or toxin and report any theft, loss, or release", quote := "secured against theft, loss, or release" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "a/3", some 3⟩, rules := [{ kind := .duty, who := "diagnostic laboratory or entity", what := "transfer or destroy clinical or diagnostic specimens on-site", exc := ["otherwise directed by Administrator"], when := "within 7 calendar days after patient care", refs := [⟨UsLaw.Cfr.T9.«s121.16», "", none⟩], quote := "transferred in accordance with § 121.16" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "a/4", some 4⟩, rules := [{ kind := .duty, who := "diagnostic laboratory or entity", what := "report identification to APHIS or CDC, provider, and authorities", quote := "identification of the agent or toxin" },
+        { kind := .duty, who := "diagnostic laboratory or entity", what := "submit APHIS/CDC Form 4 to APHIS or CDC", when := "within 7 calendar days after identification", quote := "submission of APHIS/CDC Form 4" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "b", some 5⟩, rules := [{ kind := .exemption, who := "diagnostic laboratories and entities", what := "exempt from requirements for specimen presented for proficiency testing", cond := ["conditions in paragraphs (b)(1) through (b)(3) are met"], refs := [⟨UsLaw.Cfr.T9.«s121.5», "b/1", some 6⟩, ⟨UsLaw.Cfr.T9.«s121.5», "b/2", some 7⟩, ⟨UsLaw.Cfr.T9.«s121.5», "b/3", some 8⟩], quote := "exempt from the requirements of this" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "b/1", some 6⟩, rules := [{ kind := .duty, who := "diagnostic laboratory or entity", what := "transfer under § 121.16 or destroy agent or toxin on-site", exc := ["directed otherwise by Administrator"], when := "within 90 calendar days of receipt", refs := [⟨UsLaw.Cfr.T9.«s121.16», "", none⟩], quote := "transferred in accordance with § 121.16" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "b/2", some 7⟩, rules := [{ kind := .duty, who := "diagnostic laboratory or entity", what := "secure agent or toxin and report any theft, loss, or release", quote := "secured against theft, loss, or release" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "b/3", some 8⟩, rules := [{ kind := .duty, who := "diagnostic laboratory or entity", what := "report identification and submit Form 4 maintained for 3 years", when := "within 90 days of receipt; maintained for 3 years", quote := "APHIS/CDC Form 4 must be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "c", some 9⟩, rules := [{ kind := .exemption, who := "diagnostic reagents and vaccines produced at USDA facilities", what := "exempt from requirements of this part", quote := "produced at USDA diagnostic facilities will" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "d", some 10⟩, rules := [{ kind := .exemption, who := "products cleared, approved, licensed, or registered under specified Acts", what := "exempt from requirements of this part", exc := ["Administrator determines by order additional regulation necessary"], refs := [⟨UsLaw.Cfr.T9.«s121.5», "d/1", some 11⟩, ⟨UsLaw.Cfr.T9.«s121.5», "d/2", some 12⟩, ⟨UsLaw.Cfr.T9.«s121.5», "d/3", some 13⟩, ⟨UsLaw.Cfr.T9.«s121.5», "d/4", some 14⟩], quote := "exempt from the requirements of this" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "d/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "d/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "d/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "d/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "e", some 15⟩, rules := [{ kind := .power, who := "Administrator", what := "exempt experimental product used in federally authorized investigation", cond := ["additional regulation not necessary to protect animal health or products"], quote := "may exempt from the requirements of" },
+        { kind := .procedure, who := "applicant for experimental product exemption", what := "submit APHIS/CDC Form 5", quote := "individual or entity must submit APHIS/CDC" },
+        { kind := .duty, who := "Administrator", what := "issue written decision granting or denying experimental product exemption", quote := "written decision granting or denying the" },
+        { kind := .duty, who := "applicant", what := "notify APHIS when authorization for investigation no longer exists", quote := "applicant must notify APHIS when" },
+        { kind := .effect, who := "experimental product exemption", what := "automatically terminates when investigation authorization ceases", quote := "exemption automatically terminates when such authorization" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.5», "f", some 16⟩, rules := [{ kind := .power, who := "Administrator", what := "grant specific exemption consistent with protecting animal health", cond := ["good cause shown"], amt := "maximum of 3 years", quote := "may grant a specific exemption upon" },
+        { kind := .procedure, who := "applicant", what := "request in writing an exemption or renewal", quote := "request in writing an exemption from" },
+        { kind := .right, who := "applicant", what := "request reconsideration in writing of denied exemption", quote := "request reconsideration in writing to the" },
+        { kind := .duty, who := "Administrator", what := "decide reconsideration request promptly in writing stating reasons", quote := "grant or deny the request for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s52_7 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s52.7»,
+noncomputable def c_s121_6 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s121.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s52.7», "", none⟩, rules := [{ kind := .duty, who := "premises and conveyance custodian", what := "clean and disinfect premises, conveyances, and materials under APHIS supervision", quote := "" },
-        { kind := .permission, who := "premises owner", what := "restock premises with swine 30 days after approved cleaning and disinfection", exc := ["official pseudorabies epidemiologist determines different period"], when := "30 days following cleaning and disinfection", quote := "" },
-        { kind := .duty, who := "indemnity recipient", what := "pay expenses incurred in cleaning and disinfection except disposal conveyances", exc := ["conveyances used to transport swine to disposal"], quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "a", some 0⟩, rules := [{ kind := .exemption, who := "clinical or diagnostic laboratories and entities", what := "exempt from requirements for specimen presented for diagnosis or verification", cond := ["conditions in paragraphs (a)(1) through (a)(4) are met"], refs := [⟨UsLaw.Cfr.T9.«s121.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s121.6», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s121.6», "a/3", some 3⟩, ⟨UsLaw.Cfr.T9.«s121.6», "a/4", some 4⟩], quote := "exempt from the requirements of this" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "clinical or diagnostic laboratory or entity", what := "transfer under § 121.16 or destroy select agent or toxin on-site", exc := ["directed otherwise by Administrator"], when := "within 7 calendar days after identification", refs := [⟨UsLaw.Cfr.T9.«s121.16», "", none⟩], quote := "transferred in accordance with § 121.16" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "clinical or diagnostic laboratory or entity", what := "secure agent or toxin and report any theft, loss, or release", quote := "secured against theft, loss, or release" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "a/3", some 3⟩, rules := [{ kind := .duty, who := "clinical or diagnostic laboratory or entity", what := "transfer or destroy clinical or diagnostic specimens on-site", exc := ["otherwise directed by Administrator or HHS Secretary"], when := "within 7 calendar days after patient care", refs := [⟨UsLaw.Cfr.T9.«s121.16», "", none⟩], quote := "transferred in accordance with § 121.16" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "a/4", some 4⟩, rules := [{ kind := .duty, who := "clinical or diagnostic laboratory or entity", what := "report identification to APHIS or CDC, provider, and authorities", quote := "identification of the agent or toxin" },
+        { kind := .duty, who := "clinical or diagnostic laboratory or entity", what := "submit APHIS/CDC Form 4 to APHIS or CDC", when := "within 7 calendar days after identification", quote := "submission of APHIS/CDC Form 4" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "b", some 5⟩, rules := [{ kind := .exemption, who := "clinical or diagnostic laboratories and entities", what := "exempt from requirements for specimen presented for proficiency testing", cond := ["conditions in paragraphs (b)(1) through (b)(3) are met"], refs := [⟨UsLaw.Cfr.T9.«s121.6», "b/1", some 6⟩, ⟨UsLaw.Cfr.T9.«s121.6», "b/2", some 7⟩, ⟨UsLaw.Cfr.T9.«s121.6», "b/3", some 8⟩], quote := "exempt from the requirements of this" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "b/1", some 6⟩, rules := [{ kind := .duty, who := "clinical or diagnostic laboratory or entity", what := "transfer under § 121.16 or 42 CFR 73.16 or destroy on-site", exc := ["directed otherwise by Administrator or HHS Secretary"], when := "within 90 days of receipt", refs := [⟨UsLaw.Cfr.T9.«s121.16», "", none⟩, ⟨UsLaw.Cfr.T42.«s73.16», "", none⟩], quote := "transferred in accordance with § 121.16" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "b/2", some 7⟩, rules := [{ kind := .duty, who := "clinical or diagnostic laboratory or entity", what := "secure agent or toxin and report any theft, loss, or release", quote := "secured against theft, loss, or release" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "b/3", some 8⟩, rules := [{ kind := .duty, who := "clinical or diagnostic laboratory or entity", what := "report identification and submit Form 4 maintained for 3 years", when := "within 90 calendar days of receipt; maintained for 3 years", quote := "APHIS/CDC Form 4 must be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "c", some 9⟩, rules := [{ kind := .exemption, who := "products cleared, approved, licensed, or registered under specified Acts", what := "exempt from requirements of this part", exc := ["Administrator determines by order additional regulation necessary"], refs := [⟨UsLaw.Cfr.T9.«s121.6», "c/1", some 10⟩, ⟨UsLaw.Cfr.T9.«s121.6», "c/2", some 11⟩, ⟨UsLaw.Cfr.T9.«s121.6», "c/3", some 12⟩, ⟨UsLaw.Cfr.T9.«s121.6», "c/4", some 13⟩], quote := "exempt from the requirements of this" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "c/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "c/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "d", some 14⟩, rules := [{ kind := .power, who := "Administrator", what := "exempt investigational product used in federally authorized investigation", cond := ["consulted with HHS Secretary", "additional regulation not necessary"], quote := "may exempt from the requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "d/1", some 15⟩, rules := [{ kind := .procedure, who := "applicant for investigational product exemption", what := "submit APHIS/CDC Form 5", quote := "individual or entity must submit APHIS/CDC" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "d/2", some 16⟩, rules := [{ kind := .duty, who := "Administrator", what := "issue written determination granting or denying exemption", when := "within 14 calendar days after application", quote := "make a determination regarding an exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "d/3", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "notify APHIS or CDC when authorization no longer exists", quote := "applicant must notify APHIS or" },
+        { kind := .effect, who := "investigational product exemption", what := "automatically terminates when authorization no longer in effect", quote := "exemption automatically terminates when such authorization" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "e", some 18⟩, rules := [{ kind := .power, who := "Administrator", what := "exempt individual or entity during agricultural emergency", when := "for up to 30 calendar days", quote := "exempt an individual or entity from" },
+        { kind := .power, who := "Administrator", what := "extend agricultural emergency exemption once", when := "for an additional 30 days", quote := "extend the exemption once for an" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.6», "f", some 19⟩, rules := [{ kind := .power, who := "Administrator", what := "exempt individual or entity during public health emergency", cond := ["requested by HHS Secretary", "HHS Secretary granted exemption"], when := "for up to 30 calendar days", quote := "Administrator may exempt an individual or" },
+        { kind := .power, who := "Administrator", what := "extend public health emergency exemption once", when := "for an additional 30 days", quote := "extend the exemption once for an" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
-noncomputable def c_s53_1 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s53.1»,
+noncomputable def c_s121_7 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s121.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s53.1», "", none⟩, rules := [{ kind := .definition, who := "Accredited veterinarian", what := "veterinarian approved under part 161 to perform specified program functions", quote := "" },
-        { kind := .definition, who := "Administrator", what := "Administrator of APHIS or person authorized to act for Administrator", quote := "" },
-        { kind := .definition, who := "Animal and Plant Health Inspection Service", what := "Animal and Plant Health Inspection Service of USDA", quote := "" },
-        { kind := .definition, who := "Animals", what := "livestock, poultry, and all other animal kingdom members except man", quote := "" },
-        { kind := .definition, who := "APHIS employee", what := "individual employed by APHIS authorized for disease control and eradication", quote := "" },
-        { kind := .definition, who := "Bird", what := "any member of class aves other than poultry", quote := "" },
-        { kind := .definition, who := "Buffer zone", what := "zone within control area immediately surrounding infected zone", quote := "" },
-        { kind := .definition, who := "Control area", what := "area around infected premises consisting of infected zone and buffer zone", quote := "" },
-        { kind := .definition, who := "Department", what := "United States Department of Agriculture", quote := "" },
-        { kind := .definition, who := "Disease", what := "specified livestock or poultry diseases or any communicable emergency disease", quote := "" },
-        { kind := .definition, who := "Infected zone", what := "zone within control area surrounding infected premises up to buffer zone", quote := "" },
-        { kind := .definition, who := "Highly pathogenic avian influenza", what := "influenza virus meeting specified chicken mortality or cleavage site criteria", quote := "" },
-        { kind := .definition, who := "Inspector in charge", what := "APHIS employee designated to take charge of disease eradication work", quote := "" },
-        { kind := .definition, who := "ISA Program veterinarian", what := "APHIS veterinarian managing infectious salmon anemia program in Maine", scope := "Maine", quote := "" },
-        { kind := .definition, who := "Materials", what := "structure parts, feed, farm products, equipment, clothing, and stored articles", quote := "" },
-        { kind := .definition, who := "Mortgage", what := "mortgage, lien, or security or beneficial interest held by another", quote := "" },
-        { kind := .definition, who := "Newcastle disease", what := "fatal viral infection of poultry meeting specified virulence criteria", quote := "" },
-        { kind := .definition, who := "Person", what := "individual, corporation, company, association, firm, partnership, or legal entity", quote := "" },
-        { kind := .definition, who := "Pet bird", what := "any bird kept for personal pleasure and not for sale", quote := "" },
-        { kind := .definition, who := "Poultry", what := "chickens, ducks, geese, swans, turkeys, pigeons, and other listed fowl", quote := "" },
-        { kind := .definition, who := "Poultry biosecurity plan", what := "document describing management practices preventing poultry disease introduction and spread", quote := "" },
-        { kind := .definition, who := "Secretary", what := "Secretary of Agriculture or delegated officer or employee", quote := "" },
-        { kind := .definition, who := "State", what := "each State, DC, Puerto Rico, Northern Mariana Islands, Guam, territories", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.1», "2", some 0⟩, rules := [{ kind := .definition, who := "Highly pathogenic avian influenza", what := "H5 or H7 virus with compatible hemagglutinin cleavage site", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.1», "3", some 1⟩, rules := [{ kind := .definition, who := "Highly pathogenic avian influenza", what := "non-H5/H7 virus killing 1 to 5 chickens without trypsin", quote := "" }] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "a", some 0⟩, rules := [{ kind := .prohibition, who := "an individual or entity", what := "not possess, use, or transfer VS select agents or toxins", exc := ["exempted under § 121.5", "holding certificate issued by Administrator"], refs := [⟨UsLaw.Cfr.T9.«s121.5», "", none⟩], quote := "an individual or entity shall not possess" },
+        { kind := .prohibition, who := "an individual or entity", what := "not possess, use, or transfer overlap select agents or toxins", exc := ["exempted under § 121.6 or 42 CFR 73.6", "registered by Administrator and HHS Secretary"], refs := [⟨UsLaw.Cfr.T9.«s121.6», "", none⟩, ⟨UsLaw.Cfr.T42.«s73.6», "", none⟩], quote := "shall not possess, use, or transfer any overlap" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "b", some 1⟩, rules := [{ kind := .duty, who := "each entity", what := "comply with part requirements for listed agents and toxins", quote := "each entity is required to be in compliance" },
+        { kind := .duty, who := "entity registered for toxin", what := "comply with part requirements regardless of amount possessed", quote := "must be in compliance with the requirements of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "c", some 2⟩, rules := [{ kind := .duty, who := "each entity", what := "designate an individual as responsible official", quote := "each entity must designate an individual" },
+        { kind := .effect, who := "registered individual", what := "deemed to be the responsible official", cond := ["individual applies for and receives certificate"], quote := "individual will be considered the responsible official" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "Administrator or HHS Secretary", what := "approve individual or entity based on AG security assessment", quote := "The individual or entity" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "Administrator or HHS Secretary", what := "approve responsible official based on AG security assessment", quote := "The responsible official" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "d/1/iii", some 7⟩, rules := [{ kind := .duty, who := "Administrator or HHS Secretary", what := "approve individual owning or controlling entity based on AG assessment", exc := ["otherwise exempted under this section"], quote := "any individual who owns or controls the entity" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "d/2", some 8⟩, rules := [{ kind := .exemption, who := "Federal, State, or local governmental agencies", what := "exempt from security risk assessments for entity and owner", quote := "are exempt from the security risk assessments" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "d/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "d/3/i", some 10⟩, rules := [{ kind := .effect, who := "individual", what := "deemed to own or control private higher education entity", cond := ["in managerial or executive capacity regarding agents or access"], quote := "deemed to own or control the entity" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "d/3/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "d/3/ii/A", some 12⟩, rules := [{ kind := .effect, who := "individual", what := "deemed to own or control other entity", cond := ["owns 50% or more of entity or voting stock"], quote := "Owns 50 percent or more" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "d/3/ii/B", some 13⟩, rules := [{ kind := .effect, who := "individual", what := "deemed to own or control other entity", cond := ["in managerial or executive capacity regarding agents or access"], quote := "Is in a managerial or executive capacity" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "d/4", some 14⟩, rules := [{ kind := .effect, who := "entity", what := "considered an institution of higher education", cond := ["defined in 20 USC 1001(a) or 26 USC 501(c)(3)"], refs := [⟨UsLaw.Usc.T20.«s1001», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "considered to be an institution of higher education" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "d/5", some 15⟩, rules := [{ kind := .procedure, who := "individual or entity", what := "submit necessary information for security risk assessment to AG", quote := "must submit the information necessary to conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "e", some 16⟩, rules := [{ kind := .procedure, who := "individual or entity", what := "submit APHIS/CDC Form 1 to APHIS", cond := ["applying only for VS, or VS and PPQ agents"], quote := "submit the information requested in the registration application package" },
+        { kind := .procedure, who := "individual or entity", what := "submit Form 1 to APHIS or CDC, not both", cond := ["applying for overlap or combinations including HHS agents"], quote := "submit the information requested in the registration application package" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "f", some 17⟩, rules := [{ kind := .duty, who := "responsible official", what := "provide prompt notification of changes to application", when := "prior to issuance of certificate", quote := "must promptly provide notification of any changes" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "g", some 18⟩, rules := [{ kind := .power, who := "Administrator", what := "make registration contingent on inspection or additional documents", quote := "may be contingent upon inspection or submission" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "h", some 19⟩, rules := [{ kind := .effect, who := "certificate of registration", what := "valid for one physical location, specific agents, and activities", quote := "valid for one physical location" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "i", some 20⟩, rules := [{ kind := .permission, who := "Administrator", what := "amend certificate of registration to reflect changed circumstances", quote := "certificate of registration may be amended" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "i/1", some 21⟩, rules := [{ kind := .procedure, who := "responsible official", what := "apply for certificate amendment by submitting relevant pages", when := "prior to any change", quote := "must apply for an amendment" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "i/2", some 22⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify responsible official in writing of amendment approval", quote := "responsible official will be notified in writing" },
+        { kind := .power, who := "Administrator", what := "condition amendment approval on inspection or additional info", quote := "Approval of an amendment may be contingent" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "i/3", some 23⟩, rules := [{ kind := .prohibition, who := "entity", what := "make no change without approval", quote := "No change may be made without such approval" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "j", some 24⟩, rules := [{ kind := .duty, who := "entity", what := "immediately notify APHIS or CDC upon losing responsible official", quote := "must immediately notify APHIS or CDC" },
+        { kind := .permission, who := "entity", what := "continue possessing or using agents after losing responsible official", cond := ["appoints approved replacement meeting part requirements"], quote := "may continue to possess or use select agents" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "k", some 25⟩, rules := [{ kind := .effect, who := "certificate of registration", what := "terminated upon written request of non-possessing entity", quote := "certificate of registration will be terminated" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.7», "l", some 26⟩, rules := [{ kind := .effect, who := "certificate of registration", what := "valid for maximum of 3 years", amt := "3 years", quote := "valid for a maximum of 3 years" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
 
-noncomputable def c_s53_10 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s53.10»,
+noncomputable def c_s121_8 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s121.8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Department", what := "allow claims arising under this part", exc := ["payee complied with all quarantine requirements"], quote := "will not allow claims arising under the" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Department", what := "pay expenses for care and feeding of animals", exc := ["payment is specifically authorized by Administrator"], quote := "will not be paid by the Department" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Department", what := "allow claims arising from animal or egg destruction", exc := ["appraised and owners executed written agreement"], quote := "will not allow claims arising out of" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Department", what := "allow destruction claims for illegally moved animals or eggs", quote := "will not allow claims arising out of" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "e/1", some 5⟩, rules := [{ kind := .duty, who := "participant", what := "establish relationship and notify ISA Program Veterinarian in writing", when := "upon enrollment and within 15 days of change", quote := "Establish and maintain a veterinary client-patient relationship" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "e/2", some 6⟩, rules := [{ kind := .duty, who := "participant", what := "cooperate with on-site disease surveillance and reporting", quote := "Cooperate with and assist in periodic on-site" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "e/3", some 7⟩, rules := [{ kind := .duty, who := "participant", what := "develop protocols and submit copy to Program Veterinarian", when := "upon enrollment and within 15 days of change", quote := "Develop and implement biosecurity protocols for use" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "e/4", some 8⟩, rules := [{ kind := .duty, who := "participant", what := "develop ISA action plan and submit copy to APHIS", when := "upon enrollment and within 15 days of change", quote := "Develop, with the involvement of the participant's" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "e/5", some 9⟩, rules := [{ kind := .duty, who := "participant", what := "participate in IPM program and submit plan to APHIS", when := "upon enrollment and within 15 days of change", quote := "Participate in the State of Maine's integrated" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "e/6", some 10⟩, rules := [{ kind := .duty, who := "participant", what := "submit complete fish inventory information to Program Veterinarian", when := "at the time participant enrolls in program", quote := "Submit to the ISA Program Veterinarian at" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "e/7", some 11⟩, rules := [{ kind := .duty, who := "participant", what := "maintain and make available mortality data upon request", quote := "Maintain, and make available to the ISA" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "e/8", some 12⟩, rules := [{ kind := .duty, who := "participant", what := "cooperate with APHIS in completing biosecurity audits", quote := "Cooperate with and assist APHIS in" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "f", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "f/1", some 14⟩, rules := [{ kind := .duty, who := "claimant", what := "depopulate all infected and exposed fish under supervision", quote := "Depopulated all SVC-infected and SVC-exposed fish" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "f/2", some 15⟩, rules := [{ kind := .duty, who := "claimant", what := "thoroughly clean and disinfect affected sites and equipment", quote := "Thoroughly cleaned and disinfected all affected sites" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "f/3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "f/3/i", some 17⟩, rules := [{ kind := .duty, who := "claimant", what := "restock with fish certified free of SVC", cond := ["affected site is restocked after cleaning"], quote := "Restocked with fish certified free of SVC" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "f/3/ii", some 18⟩, rules := [{ kind := .duty, who := "claimant", what := "demonstrate water sources are free of SVC-susceptible species", cond := ["affected site is restocked after cleaning"], quote := "Demonstrated that their water sources are from" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "f/3/iii", some 19⟩, rules := [{ kind := .duty, who := "claimant", what := "prevent migration of wild SVC-susceptible species into establishment", cond := ["affected site is restocked after cleaning"], quote := "Prevented the migration of wild carp and" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "g/1", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "g/1/i", some 22⟩, rules := [{ kind := .duty, who := "owner", what := "maintain and follow approved biosecurity plan", exc := ["exempted under paragraph (g)(2)"], refs := [⟨UsLaw.Cfr.T9.«s53.10», "g/2", some 25⟩, ⟨UsLaw.Cfr.T9.«s53.11», "e", some 6⟩], quote := "had in place, at the time of" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "g/1/ii", some 23⟩, rules := [{ kind := .duty, who := "premises", what := "pass biosecurity audit prior to movement of poultry", exc := ["exempted under (g)(2)", "passed audit within preceding 6 months"], refs := [⟨UsLaw.Cfr.T9.«s53.10», "g/2", some 25⟩, ⟨UsLaw.Cfr.T9.«s53.11», "f/1/i", some 13⟩], quote := "premises receiving the poultry must pass a" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "g/1/iii", some 24⟩, rules := [{ kind := .duty, who := "premises", what := "pass biosecurity audit prior to poultry movement and semiannually", exc := ["exempted under (g)(2)", "movement occurs after US declares freedom"], refs := [⟨UsLaw.Cfr.T9.«s53.10», "g/2", some 25⟩, ⟨UsLaw.Cfr.T9.«s53.11», "f/1/ii", some 14⟩], quote := "premises must pass a biosecurity audit conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "g/2", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "g/2/i", some 26⟩, rules := [{ kind := .exemption, who := "commercial table-egg laying premises", what := "exempt from biosecurity requirements of paragraph (g)(1)", cond := ["fewer than 75,000 birds"], refs := [⟨UsLaw.Cfr.T9.«s53.10», "g/1", some 21⟩], quote := "Commercial table-egg laying premises with fewer than" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "g/2/ii", some 27⟩, rules := [{ kind := .exemption, who := "egg-type game bird and waterfowl premises", what := "exempt from biosecurity requirements of paragraph (g)(1)", cond := ["fewer than 25,000 birds"], refs := [⟨UsLaw.Cfr.T9.«s53.10», "g/1", some 21⟩], quote := "Egg-type game bird and egg-type waterfowl premises" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "g/2/iii", some 28⟩, rules := [{ kind := .exemption, who := "broiler premises", what := "exempt from biosecurity requirements of paragraph (g)(1)", cond := ["fewer than 100,000 broilers raised annually"], refs := [⟨UsLaw.Cfr.T9.«s53.10», "g/1", some 21⟩], quote := "Premises on which fewer than 100,000 broilers" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "g/2/iv", some 29⟩, rules := [{ kind := .exemption, who := "meat turkey premises", what := "exempt from biosecurity requirements of paragraph (g)(1)", cond := ["fewer than 30,000 meat turkeys raised annually"], refs := [⟨UsLaw.Cfr.T9.«s53.10», "g/1", some 21⟩], quote := "Premises on which fewer than 30,000 meat" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.10», "g/3", some 30⟩, rules := [{ kind := .prohibition, who := "Department", what := "pay claims for poultry destroyed due to HPAI", cond := ["moved into infected zone", "infected within 14 days of dissolution"], quote := "will not pay claims arising out of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
-
-noncomputable def c_s53_11 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s53.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "pay claims to party contracting to care for poultry", quote := "Administrator may pay claims to any party" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "a/2", some 2⟩, rules := [{ kind := .effect, who := "indemnity to contractor", what := "(contract dollar value / contract days) * days services provided", refs := [⟨UsLaw.Cfr.T9.«s53.11», "a/1", some 1⟩], quote := "Multiply this figure by the time in" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "b", some 3⟩, rules := [{ kind := .effect, who := "contractor indemnity", what := "indemnity reduced by payments already received from owner", quote := "will be reduced by the amount of" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "c", some 4⟩, rules := [{ kind := .effect, who := "owner", what := "eligible to receive total indemnity minus contractor indemnity", quote := "eligible to receive the difference between the" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "d", some 5⟩, rules := [{ kind := .power, who := "APHIS", what := "use other method deemed appropriate to determine indemnity", cond := ["method in paragraph (a) impractical or inappropriate"], refs := [⟨UsLaw.Cfr.T9.«s53.11», "a", some 0⟩], quote := "APHIS may use any other method" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "e/1", some 7⟩, rules := [{ kind := .duty, who := "owner", what := "maintain a poultry biosecurity plan approved by Administrator", exc := ["exempted under § 53.10(g)(2)"], refs := [⟨UsLaw.Cfr.T9.«s53.10», "g/2", some 25⟩, ⟨UsLaw.Cfr.T9.«s147.51», "", none⟩, ⟨UsLaw.Cfr.T9.«s147.53», "d/2", some 7⟩], quote := "must have a poultry biosecurity plan that" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "e/2/i", some 9⟩, rules := [{ kind := .procedure, who := "biosecurity plan", what := "audit at least once every 2 years", refs := [⟨UsLaw.Cfr.T9.«s147.51», "", none⟩], quote := "biosecurity plan shall be audited at least" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "e/2/ii", some 10⟩, rules := [{ kind := .duty, who := "owner", what := "obtain check audit after failing initial NPIP audit", quote := "must have a check audit performed by" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "f/1", some 12⟩, rules := [{ kind := .procedure, who := "auditing team", what := "conduct biosecurity audit using specified biosecurity audit tool", quote := "biosecurity audit be conducted by an auditing" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "f/1/i", some 13⟩, rules := [{ kind := .procedure, who := "auditor", what := "conduct buffer zone biosecurity audits virtually", exc := ["State Animal Health Official requests in-person audit"], refs := [⟨UsLaw.Cfr.T9.«s53.10», "g/1/ii", some 23⟩], quote := "shall be conducted virtually by an auditor" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "f/1/ii", some 14⟩, rules := [{ kind := .procedure, who := "auditor", what := "conduct biosecurity audits for previously infected premises in-person", exc := ["State Animal Health Official determines extenuating circumstances"], refs := [⟨UsLaw.Cfr.T9.«s53.10», "g/1/iii", some 24⟩], quote := "shall be conducted in-person by an" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "f/2", some 15⟩, rules := [{ kind := .duty, who := "producer", what := "allow auditors access to premises and documentation", quote := "producers must allow auditors access to their" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "f/3", some 16⟩, rules := [{ kind := .duty, who := "reviewer", what := "review audit package and render final determination", quote := "reviewer will review the audit package for" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "f/4", some 17⟩, rules := [{ kind := .right, who := "producer", what := "request reconsideration within 14 calendar days of final determination", when := "within 14 calendar days of communication", quote := "producer may send a request for reconsideration" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "f/4/i", some 18⟩, rules := [{ kind := .procedure, who := "Biosecurity Compliance Audit Program Manager", what := "review reconsideration request and audit package", quote := "Biosecurity Compliance Audit Program Manager will review" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "f/4/ii", some 19⟩, rules := [{ kind := .procedure, who := "panel", what := "review reconsideration request and render final written decision", quote := "A panel consisting of the State Animal" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "f/5", some 20⟩, rules := [{ kind := .effect, who := "pass audit determination", what := "valid for 6 months unless premises changes specified attributes", refs := [⟨UsLaw.Cfr.T9.«s53.11», "f/1/i", some 13⟩, ⟨UsLaw.Cfr.T9.«s53.11», "f/1/ii", some 14⟩], quote := "final audit determination of pass for a" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "f/6", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "f/6/i", some 22⟩, rules := [{ kind := .procedure, who := "APHIS", what := "publish Federal Register notice proposing revisions to audit tool", cond := ["Administrator determines revisions necessary"], quote := "APHIS will publish a notice in the" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "f/6/ii", some 23⟩, rules := [{ kind := .procedure, who := "APHIS", what := "immediately update biosecurity audit tool and publish notice", cond := ["Administrator determines audit tool no longer sufficient"], refs := [⟨UsLaw.Cfr.T9.«s53.11», "f/1/i", some 13⟩, ⟨UsLaw.Cfr.T9.«s53.11», "f/1/ii", some 14⟩], quote := "APHIS will immediately update the biosecurity" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.11», "g", some 24⟩, rules := [{ kind := .procedure, who := "public", what := "receive notice of proposed NPIP Program Standards updates", refs := [⟨UsLaw.Cfr.T9.«s147.53», "e", some 8⟩], quote := "Proposed updates to the NPIP Program Standards" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s53_2 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s53.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s53.2», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "invite proper State authorities to cooperate in disease control and eradication", refs := [⟨UsLaw.Cfr.T9.«s53.1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.2», "b", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "agree on part of Department to cooperate and share destruction expenses", cond := ["State agrees to enforce quarantine restrictions and orders"], amt := "50% to 100%", refs := [⟨UsLaw.Cfr.T9.«s53.1», "", none⟩], quote := "" },
-        { kind := .permission, who := "Department", what := "pay up to 100 percent of expenses of destruction", cond := ["exposed prior to or during interstate movement without State indemnity"], amt := "up to 100%", quote := "" },
-        { kind := .effect, who := "cooperative bird program", what := "program limited to birds documented as threatening United States poultry industry", quote := "" },
-        { kind := .power, who := "Secretary", what := "authorize other payment arrangements upon finding extraordinary emergency exists", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s53_3 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s53.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s53.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "APHIS employee", what := "appraise affected animals, eggs, and materials jointly with State or alone", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.3», "b", some 1⟩, rules := [{ kind := .effect, who := "animal appraisal", what := "base appraisal on fair market value determined by production value", quote := "" },
-        { kind := .permission, who := "APHIS employee", what := "appraise animals in groups of same species and type", cond := ["each animal in group has same per-head or per-pound value"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.3», "c", some 2⟩, rules := [{ kind := .procedure, who := "APHIS employee", what := "report animal appraisals on APHIS forms", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.3», "d", some 3⟩, rules := [{ kind := .procedure, who := "APHIS employee", what := "report material appraisals on APHIS forms showing quantities and values", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.3», "e", some 4⟩, rules := [{ kind := .effect, who := "egg indemnity", what := "base indemnity on appraised fair market value of eggs", quote := "" },
-        { kind := .procedure, who := "APHIS employee", what := "report egg appraisals on forms furnished by APHIS", quote := "" },
-        { kind := .effect, who := "egg indemnity payment", what := "indemnity paid plus net salvage received shall not exceed appraised value", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s53_4 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s53.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s53.4», "a", some 0⟩, rules := [{ kind := .duty, who := "APHIS employee", what := "kill diseased animals promptly after appraisal and dispose by burial/burning", exc := ["otherwise specifically provided by Administrator"], quote := "" },
-        { kind := .permission, who := "producer or owner", what := "sell salvageable fish depopulated for spring viremia or ISA", refs := [⟨UsLaw.Cfr.T9.«s53.2», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s53.11», "", none⟩], quote := "" },
-        { kind := .effect, who := "fish sales proceeds", what := "subtract sale proceeds from any payment from APHIS", refs := [⟨UsLaw.Cfr.T9.«s53.2», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s53.11», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.4», "b", some 1⟩, rules := [{ kind := .duty, who := "APHIS employee", what := "supervise disposal of contaminated eggs and transmit report to Administrator", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.4», "c", some 2⟩, rules := [{ kind := .duty, who := "APHIS employee", what := "supervise killing and disposal of carcasses and transmit report to Administrator", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s53_5 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s53.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s53.5», "a", some 0⟩, rules := [{ kind := .duty, who := "materials custodian", what := "disinfect materials contaminated by or exposed to disease", quote := "" },
-        { kind := .duty, who := "materials custodian", what := "destroy materials after appraisal if disinfection cost exceeds value or impracticable", refs := [⟨UsLaw.Cfr.T9.«s53.3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.5», "b", some 1⟩, rules := [{ kind := .duty, who := "APHIS employee", what := "supervise disinfection or destruction and transmit certificate to Administrator", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s53_6 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s53.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s53.6», "", none⟩, rules := [{ kind := .duty, who := "animal custodian", what := "disinfect exposed non-susceptible animals when necessary as prescribed by Administrator", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s53_7 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s53.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s53.7», "", none⟩, rules := [{ kind := .duty, who := "premises custodian", what := "clean and disinfect premises, conveyances, and materials under APHIS supervision", quote := "" },
-        { kind := .effect, who := "cleaning expenses", what := "share expenses according to State agreement reached under § 53.2", refs := [⟨UsLaw.Cfr.T9.«s53.2», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "poultry owner", what := "restock premises with poultry within 7 days following cleaning", exc := ["Administrator determines shorter or longer period adequate or necessary"], when := "within 7 days following cleaning and disinfection", scope := "Virginia and Texas 2002 LPAI situations", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s53_8 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s53.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s53.8», "a", some 0⟩, rules := [{ kind := .procedure, who := "claimant", what := "present specified claims to APHIS through inspector in charge on form", refs := [⟨UsLaw.Cfr.T9.«s53.8», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s53.8», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s53.8», "a/3", some 3⟩, ⟨UsLaw.Cfr.T9.«s53.8», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.8», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.8», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.8», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.8», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s53.8», "b", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s53_9 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s53.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s53.9», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "present indemnity claim on APHIS form certifying mortgage status", quote := "" },
-        { kind := .duty, who := "claimant and mortgage holder", what := "sign form consenting to indemnity payment to specified person", cond := ["owner states there is a mortgage"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s54_1 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s54.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s54.1», "", none⟩, rules := [{ kind := .definition, who := "Accredited veterinarian", what := "veterinarian approved under part 161 to perform specified functions", quote := "veterinarian approved by the Administrator" },
-        { kind := .definition, who := "Administrator", what := "Administrator of APHIS or USDA employee authorized to act", quote := "Administrator of the Animal and Plant" },
-        { kind := .definition, who := "Animal", what := "sheep or goat", quote := "sheep or goat." },
-        { kind := .definition, who := "Animal and Plant Health Inspection Service (APHIS)", what := "Animal and Plant Health Inspection Service of USDA", quote := "Animal and Plant Health Inspection Service" },
-        { kind := .definition, who := "APHIS representative", what := "APHIS animal health employee authorized to perform function", quote := "individual employed by APHIS in animal" },
-        { kind := .definition, who := "Approved laboratory", what := "laboratory approved under § 54.11 to conduct scrapie or genotype tests", refs := [⟨UsLaw.Cfr.T9.«s54.11», "", none⟩], quote := "laboratory approved by the Administrator in" },
-        { kind := .definition, who := "Area veterinarian in charge", what := "veterinary official assigned to supervise APHIS official animal health work", quote := "veterinary official of APHIS who is" },
-        { kind := .definition, who := "Breed association and registries", what := "organizations maintaining permanent records of animal ancestry, identification, and ownership", quote := "Organizations that maintain the permanent records" },
-        { kind := .definition, who := "Classification or reclassification investigation", what := "epidemiological investigation by DSE designating flock or animal status", quote := "epidemiological investigation conducted or directed by" },
-        { kind := .duty, who := "DSE", what := "evaluate records and conduct testing to assess status", quote := "DSE will evaluate the available records" },
-        { kind := .procedure, who := "APHIS", what := "determine animal or flock status using applicable definitions and criteria", refs := [⟨UsLaw.Cfr.T9.«s79.4», "", none⟩], quote := "status of an animal or flock" },
-        { kind := .definition, who := "Commingle, commingled, commingling", what := "animals grouped together having physical contact, excluding limited contacts", quote := "Animals grouped together and having physical" },
-        { kind := .definition, who := "Designated scrapie epidemiologist DSE", what := "epidemiologist with required knowledge selected by State official and AVIC", quote := "epidemiologist who has demonstrated the knowledge" },
-        { kind := .duty, who := "regional epidemiologist and National Coordinator", what := "concur in selection and appointment of DSE", quote := "regional epidemiologist and the APHIS National" },
-        { kind := .duty, who := "designated scrapie epidemiologist", what := "satisfactorily complete training designated by APHIS", quote := "designated scrapie epidemiologist must satisfactorily complete" },
-        { kind := .definition, who := "Destroyed", what := "euthanized and carcass disposed preventing use as feed or food", quote := "Euthanized and the carcass disposed of" },
-        { kind := .definition, who := "Electronic implant", what := "radio frequency identification implant device approved by Administrator", quote := "Any radio frequency identification implant device" },
-        { kind := .duty, who := "Administrator", what := "approve electronic implant upon making specified determinations", quote := "Administrator will approve an electronic implant" },
-        { kind := .definition, who := "Exposed animal", what := "animal or embryo meeting specified exposure conditions", quote := "Any animal or embryo that:" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.1», "1", some 0⟩, rules := [{ kind := .effect, who := "animal or embryo", what := "is exposed animal", cond := ["been in flock with scrapie-positive female"], quote := "Has been in a flock with" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.1», "2", some 1⟩, rules := [{ kind := .effect, who := "animal or embryo", what := "is exposed animal", cond := ["in enclosure with scrapie-positive female"], quote := "Has been in an enclosure with" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.1», "3", some 2⟩, rules := [{ kind := .effect, who := "animal or embryo", what := "is exposed animal", cond := ["resides in noncompliant flock"], quote := "Resides in a noncompliant flock; or" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.1», "4", some 3⟩, rules := [{ kind := .effect, who := "animal or embryo", what := "is exposed animal", cond := ["resided on infected or source flock premises"], exc := ["resided only before infection introduction date"], quote := "Has resided on the premises of" },
-        { kind := .procedure, who := "APHIS", what := "determine probable date of infection or use 2-year presumption", quote := "probable date of infection cannot be" },
-        { kind := .procedure, who := "APHIS", what := "designate exposed animals into specified resistance categories", quote := "Exposed animals will be further designated" },
-        { kind := .effect, who := "animal", what := "ceases to be exposed animal", cond := ["redesignated under § 79.4"], refs := [⟨UsLaw.Cfr.T9.«s79.4», "", none⟩], quote := "no longer be an exposed animal" },
-        { kind := .definition, who := "Exposed flock", what := "flock meeting infected flock plan, investigation, or PEMMP default conditions", quote := "Any flock that was designated by" },
-        { kind := .definition, who := "Flock", what := "all animals maintained on single premises or under common ownership", quote := "All animals that are maintained on" },
-        { kind := .effect, who := "flock", what := "maintains identity despite ownership changes", quote := "Changes in ownership of part or" },
-        { kind := .exemption, who := "temporary animals", what := "not considered a flock", quote := "Animals maintained temporarily on a premises" },
-        { kind := .permission, who := "owner", what := "maintain more than one flock on single premises", cond := ["enrolled separately in SFCP or meeting separation criteria"], quote := "More than one flock may be" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.1», "4/i", some 4⟩, rules := [{ kind := .effect, who := "flocks", what := "eligible as separate flocks", cond := ["no interchange of animals between flocks"], quote := "no interchange of animals between the" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.1», "4/ii", some 5⟩, rules := [{ kind := .effect, who := "flocks", what := "eligible as separate flocks", cond := ["kept 30 feet apart or separated by solid wall"], quote := "flocks never commingle and are kept" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.1», "4/iii", some 6⟩, rules := [{ kind := .effect, who := "flocks", what := "eligible as separate flocks", cond := ["flocks have separate records and identification"], quote := "flocks have separate flock records and" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.1», "4/iv", some 7⟩, rules := [{ kind := .effect, who := "flocks", what := "eligible as separate flocks", cond := ["flocks have separate lambing facilities"], quote := "flocks have separate lambing facilities, including" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.1», "4/v", some 8⟩, rules := [{ kind := .effect, who := "flocks", what := "eligible as separate flocks", cond := ["equipment not shared without cleaning and disinfection"], refs := [⟨UsLaw.Cfr.T9.«s54.7», "e", some 4⟩], quote := "flocks do not share equipment without" },
-        { kind := .definition, who := "Flock of origin", what := "flock in which animal most recently resided and was born, bred", quote := "flock in which an animal most" },
-        { kind := .definition, who := "Flock plan", what := "signed flock management agreement to eradicate scrapie", refs := [⟨UsLaw.Cfr.T9.«s54.8», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s54.8», "b", some 5⟩, ⟨UsLaw.Cfr.T9.«s54.8», "c", some 8⟩, ⟨UsLaw.Cfr.T9.«s54.8», "d", some 9⟩, ⟨UsLaw.Cfr.T9.«s54.8», "e", some 10⟩, ⟨UsLaw.Cfr.T9.«s54.8», "f", some 11⟩, ⟨UsLaw.Cfr.T9.«s54.8», "g", some 14⟩, ⟨UsLaw.Cfr.T9.«s54.8», "h", some 15⟩, ⟨UsLaw.Cfr.T9.«s54.8», "i", some 16⟩, ⟨UsLaw.Cfr.T9.«s54.8», "j", some 17⟩], quote := "written flock management agreement signed by" },
-        { kind := .duty, who := "flock owner", what := "provide facilities and personnel needed for flock plan", quote := "flock owner must provide the facilities" },
-        { kind := .definition, who := "Flock sire", what := "sexually intact male producing offspring within 12 months or used breeding", quote := "sexually intact male animal that has" },
-        { kind := .definition, who := "Flock under investigation", what := "flock determined to contain or have contained scrapie-suspect, high-risk, or scrapie-positive animal", quote := "flock in which an APHIS or" },
-        { kind := .definition, who := "Genetically less susceptible exposed sheep", what := "exposed sheep or sheep embryo meeting specified genotype criteria", quote := "Any sheep or sheep embryo that" },
-        { kind := .definition, who := "Genetically resistant exposed sheep", what := "exposed sheep or embryo of genotype RR at codon 171", exc := ["linked to scrapie-positive RR or resistant-affecting type"], quote := "Any exposed sheep or sheep embryo" },
-        { kind := .definition, who := "Genetically resistant sheep", what := "sheep or embryo of genotype RR at codon 171", exc := ["linked to scrapie-positive RR or RR-affecting scrapie"], quote := "Any sheep or sheep embryo of" },
-        { kind := .definition, who := "Genetically susceptible animal", what := "goat or sheep not RR or QR or of undetermined genotype", quote := "Any goat or goat embryo, sheep" },
-        { kind := .definition, who := "Genetically susceptible exposed animal", what := "non-low-risk exposed animal or embryo meeting specified genotype conditions", quote := "Excluding low-risk exposed animals, any exposed" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.1», "5", some 9⟩, rules := [{ kind := .definition, who := "High-risk animal", what := "specified exposed, suspect, or offspring animal deemed potential risk", refs := [⟨UsLaw.Cfr.T9.«s79.4», "", none⟩], quote := "female offspring or embryo of a" },
-        { kind := .definition, who := "Infected flock", what := "flock of origin or residence of scrapie-positive female", exc := ["investigation shows animal did not lamb or abort"], quote := "flock of origin of a female" },
-        { kind := .effect, who := "infected flock", what := "ceases to be infected flock", when := "requirements of flock plan completed", quote := "no longer be considered an infected" },
-        { kind := .definition, who := "Interstate certificate of veterinary inspection (ICVI)", what := "official document issued certifying animal inspection for interstate movement", refs := [⟨UsLaw.Cfr.T9.«s79.5», "", none⟩], quote := "official document issued by a Federal," },
-        { kind := .definition, who := "Limited contacts", what := "incidental off-premises contacts without reproductive or uninhibited contact", quote := "Incidental contacts between animals from different" },
-        { kind := .duty, who := "animal handler", what := "sterilize embryo transfer, artificial insemination, and surgical equipment", quote := "tools must be sterilized between animals" },
-        { kind := .definition, who := "Live-animal screening test", what := "live-animal scrapie diagnostic test approved as reliable but not definitive", quote := "test for the diagnosis of scrapie" },
-        { kind := .definition, who := "Low-risk exposed animal", what := "exposed animal determined to meet low-risk transmission criteria", quote := "exposed animal to which the Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.1», "6", some 10⟩, rules := [{ kind := .definition, who := "Mortgage", what := "mortgage, lien, or security interest held by non-indemnity claimant", quote := "mortgage, lien, or other security" },
-        { kind := .definition, who := "National Scrapie Database", what := "Administrator-designated database for cooperatively entering scrapie and animal data", quote := "database designated by the Administrator in" },
-        { kind := .definition, who := "National Veterinary Services Laboratories (NVSL)", what := "NVSL of APHIS or cooperating/contract laboratory", quote := "National Veterinary Services Laboratories, APHIS, U.S." },
-        { kind := .definition, who := "Noncompliant flock", what := "flock failing to sign/comply with plan, submit samples, or misrepresenting", quote := "Any source, infected, or exposed flock" },
-        { kind := .definition, who := "Official genotype test", what := "genotype test at NVSL or approved laboratory meeting procedures", quote := "test to determine the genotype of" },
-        { kind := .definition, who := "Official test", what := "scrapie test approved by Administrator conducted at approved laboratory/NVSL", quote := "test for the diagnosis of scrapie" },
-        { kind := .definition, who := "Owner", what := "legal entity holding title to animals", quote := "person, partnership, company, corporation, or" },
-        { kind := .definition, who := "Post-exposure management and monitoring plan", what := "agreement to monitor flock for at least 5 years", refs := [⟨UsLaw.Cfr.T9.«s54.8», "", none⟩], quote := "written agreement signed by the owner" },
-        { kind := .duty, who := "flock owner", what := "provide facilities and personnel for PEMMP", quote := "flock owner must provide the facilities" },
-        { kind := .definition, who := "Program approved test", what := "scrapie test approved for eradication or certification under § 54.10", refs := [⟨UsLaw.Cfr.T9.«s54.10», "", none⟩], quote := "test for the diagnosis of scrapie" },
-        { kind := .definition, who := "Restricted animal sale or restricted livestock facility", what := "sale or facility restricting animals to slaughter channels with records", quote := "sale where any animals in slaughter" },
-        { kind := .permission, who := "operator", what := "hold restricted animal sale at non-restricted livestock facility", quote := "restricted animal sale may be held" },
-        { kind := .definition, who := "Scrapie control pilot project", what := "Administrator-authorized pilot project testing program procedures or research", quote := "pilot project authorized by the Administrator" },
-        { kind := .definition, who := "Scrapie Eradication Program", what := "cooperative State-Federal program to control and eradicate scrapie", quote := "cooperative State-Federal program administered by APHIS" },
-        { kind := .definition, who := "Scrapie Eradication Uniform Methods and Rules (UM&R)", what := "cooperative procedures and standards adopted for controlling scrapie", quote := "Cooperative procedures and standards adopted by" },
-        { kind := .duty, who := "APHIS", what := "review UM&R at least annually and revise as needed", quote := "UM&R will be reviewed at least" },
-        { kind := .definition, who := "Scrapie Free Flock Certification Program (SFCP)", what := "cooperative Federal-State-industry voluntary scrapie control program", quote := "cooperative Federal-State-industry voluntary program for" },
-        { kind := .definition, who := "Scrapie Free Flock Certification Program standards", what := "cooperative procedures and standards adopted for flock certification", quote := "Cooperative procedures and standards adopted by" },
-        { kind := .definition, who := "Scrapie-positive animal", what := "animal diagnosed with scrapie by authorized laboratory via approved methods", refs := [⟨UsLaw.Cfr.T9.«s54.10», "", none⟩], quote := "animal for which a diagnosis of" },
-        { kind := .definition, who := "Slaughter channels", what := "animals moved to slaughter establishments, custom exempt, personal, or feedlot", refs := [⟨UsLaw.Cfr.T9.«s303.1», "", none⟩], quote := "Animals in slaughter channels include any" },
-        { kind := .definition, who := "Source flock", what := "flock where scrapie-positive animal at 72 months or less born", quote := "flock in which a State or" },
-        { kind := .permission, who := "owner", what := "request animal identity verification via DNA comparison", quote := "owner may request verification of the" },
-        { kind := .duty, who := "owner", what := "pay all costs for DNA comparison", quote := "owner will be responsible for all" },
-        { kind := .effect, who := "source flock", what := "ceases to be source flock", when := "completed requirements of flock plan", quote := "no longer be a source flock" },
-        { kind := .definition, who := "State", what := "each 50 States, DC, Northern Mariana, PR, US territories", quote := "Each of the 50 States, the" },
-        { kind := .definition, who := "State representative", what := "individual employed in State animal health activities authorized to act", quote := "individual employed in animal health activities" },
-        { kind := .definition, who := "Suspect animal", what := "animal designated suspect under § 79.4 meeting specified criteria", refs := [⟨UsLaw.Cfr.T9.«s79.4», "", none⟩], quote := "animal will be designated a suspect" },
-        { kind := .definition, who := "Tamper-resistant sampling kit", what := "approved DNA collection kit identifying sample and animal", quote := "device or method for collecting DNA" },
-        { kind := .duty, who := "kit manufacturer", what := "include approved official form or transmission method", quote := "kit must include an APHIS-approved official" },
-        { kind := .definition, who := "Terminal feedlot", what := "approved dry lot or pasture meeting strict separation and slaughter requirements", refs := [⟨UsLaw.Cfr.T9.«s79.2», "", none⟩], quote := "dry lot approved by a State" },
-        { kind := .duty, who := "feedlot operator", what := "maintain animal records for 5 years and permit inspection", refs := [⟨UsLaw.Cfr.T9.«s79.2», "", none⟩], quote := "Records of all animals entering and" },
-        { kind := .definition, who := "Unofficial test", what := "scrapie test unapproved or not conducted at approved laboratory/NVSL", quote := "Any test for the diagnosis of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s54_10 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s54.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s54.10», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "approve new scrapie tests or test methods", quote := "Administrator may approve new tests" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.10», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Administrator", what := "base approval or disapproval on evaluation of standardized test protocol", refs := [⟨UsLaw.Cfr.T9.«s54.10», "a", some 0⟩], quote := "standardized test protocol that must include" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.10», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "Administrator", what := "base approval or disapproval on evaluation of repeatability data", refs := [⟨UsLaw.Cfr.T9.«s54.10», "a", some 0⟩], quote := "Data to support repeatability" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.10», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "Administrator", what := "base approval or disapproval on evaluation of reproducibility data", refs := [⟨UsLaw.Cfr.T9.«s54.10», "a", some 0⟩], quote := "Data to support reproducibility" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.10», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "Administrator", what := "base approval or disapproval on evaluation of sensitivity and specificity data", refs := [⟨UsLaw.Cfr.T9.«s54.10», "a", some 0⟩], quote := "Data to support the diagnostic" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.10», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "Administrator", what := "base approval or disapproval on evaluation of other requested data", refs := [⟨UsLaw.Cfr.T9.«s54.10», "a", some 0⟩], quote := "Any other data or information requested" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.10», "b", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "ensure scrapie test performs successfully at NVSL", quote := "scrapie test must be able" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.10», "c", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "provide reliable timely cost-effective proficiency testing method", quote := "test must have a reliable" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.10», "d", some 8⟩, rules := [{ kind := .power, who := "Administrator", what := "decline to evaluate unlicensed test kit or non-advantageous method", quote := "Administrator may decline to evaluate" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.10», "e", some 9⟩, rules := [{ kind := .power, who := "Administrator", what := "approve tests for suspect or positive animals or flock certification", quote := "test or combination of tests may" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.10», "f", some 10⟩, rules := [{ kind := .duty, who := "Administrator", what := "make specific guidelines for program-approved tests available on website", quote := "Specific guidelines for use of program-approved" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.10», "g", some 11⟩, rules := [{ kind := .effect, who := "animal", what := "become designated as suspect animal", cond := ["unofficial test conducted and positive", "not research protocol with spread prevention"], quote := "animal will be designated a suspect" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.10», "h", some 12⟩, rules := [{ kind := .power, who := "Administrator", what := "withdraw or suspend test or test method approval", quote := "Administrator may withdraw or suspend approval" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s121.8», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.8», "a/1", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "deny, revoke, or suspend certificate", cond := ["person is within categories of 18 USC 175b"], refs := [⟨UsLaw.Usc.T18.«s175b», "", none⟩], quote := "application may be denied or a certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.8», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.8», "a/2/i", some 3⟩, rules := [{ kind := .power, who := "Administrator", what := "deny, revoke, or suspend certificate", cond := ["person suspected of committing crime in 18 USC 2332b(g)(5)"], refs := [⟨UsLaw.Usc.T18.«s2332b», "g/5", some 36⟩], quote := "Committing a crime set forth in" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.8», "a/2/ii", some 4⟩, rules := [{ kind := .power, who := "Administrator", what := "deny, revoke, or suspend certificate", cond := ["person suspected of terrorism or crimes of violence involvement"], refs := [⟨UsLaw.Usc.T18.«s2331», "", none⟩], quote := "Knowing involvement with an organization" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.8», "a/2/iii", some 5⟩, rules := [{ kind := .power, who := "Administrator", what := "deny, revoke, or suspend certificate", cond := ["person suspected of being foreign power agent under 50 USC 1801"], refs := [⟨UsLaw.Usc.T50.«s1801», "", none⟩], quote := "Being an agent of a foreign power" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.8», "a/3", some 6⟩, rules := [{ kind := .power, who := "Administrator", what := "deny, revoke, or suspend certificate", cond := ["individual or entity fails to meet part requirements"], quote := "does not meet the requirements of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.8», "a/4", some 7⟩, rules := [{ kind := .power, who := "Administrator", what := "deny, revoke, or suspend certificate", cond := ["determined necessary to protect animal health or products"], quote := "determined that such action is necessary to protect" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.8», "b", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.8», "b/1", some 9⟩, rules := [{ kind := .duty, who := "individual or entity", what := "immediately stop use of covered agents or toxins", when := "upon revocation or suspension of certificate", quote := "Immediately stop all use of each select" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.8», "b/2", some 10⟩, rules := [{ kind := .duty, who := "individual or entity", what := "immediately safeguard covered agents or toxins from loss or release", when := "upon revocation or suspension of certificate", quote := "Immediately safeguard and secure each select agent" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.8», "b/3", some 11⟩, rules := [{ kind := .duty, who := "individual or entity", what := "comply with Administrator disposition instructions for covered agents", when := "upon revocation or suspension of certificate", quote := "Comply with all disposition instructions issued" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.8», "c", some 12⟩, rules := [{ kind := .right, who := "applicant or registrant", what := "appeal denial or revocation under § 121.20", refs := [⟨UsLaw.Cfr.T9.«s121.20», "", none⟩], quote := "Denial of an application for registration and revocation" },
+        { kind := .effect, who := "denial or revocation", what := "remains in effect pending final agency decision", quote := "will remain in effect until a final agency decision" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s54_11 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s54.11»,
+noncomputable def c_s121_9 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s121.9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s54.11», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "laboratory", what := "employ qualified personnel trained by or approved by NVSL", refs := [⟨UsLaw.Cfr.T9.«s54.11», "a", some 0⟩], quote := "Employs personnel assigned to supervise" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "laboratory", what := "maintain adequate facilities and equipment to conduct test", refs := [⟨UsLaw.Cfr.T9.«s54.11», "a", some 0⟩], quote := "Has adequate facilities and equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.11», "a/3", some 3⟩, rules := [{ kind := .duty, who := "laboratory", what := "follow standard test protocols approved or provided by NVSL", refs := [⟨UsLaw.Cfr.T9.«s54.11», "a", some 0⟩], quote := "Follows standard test protocols that" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.11», "a/4", some 4⟩, rules := [{ kind := .duty, who := "laboratory", what := "meet check test proficiency requirements and produce accurate results", refs := [⟨UsLaw.Cfr.T9.«s54.11», "a", some 0⟩], quote := "Meets check test proficiency requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.11», "a/5", some 5⟩, rules := [{ kind := .duty, who := "laboratory", what := "meet recordkeeping requirements", refs := [⟨UsLaw.Cfr.T9.«s54.11», "a", some 0⟩], quote := "Meets recordkeeping requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.11», "a/6", some 6⟩, rules := [{ kind := .duty, who := "laboratory", what := "retain records and specimens and forward to NVSL upon request", exc := ["NVSL authorizes shorter retention time"], refs := [⟨UsLaw.Cfr.T9.«s54.11», "a", some 0⟩], quote := "Will retain records, slides, blocks" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.11», "a/7", some 7⟩, rules := [{ kind := .duty, who := "laboratory", what := "allow APHIS unannounced inspection during normal business hours", refs := [⟨UsLaw.Cfr.T9.«s54.11», "a", some 0⟩], quote := "Will allow APHIS to inspect" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.11», "a/8", some 8⟩, rules := [{ kind := .duty, who := "laboratory", what := "report test results and record in National Scrapie Database", refs := [⟨UsLaw.Cfr.T9.«s54.11», "a", some 0⟩], quote := "Will report all test results" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.11», "a/9", some 9⟩, rules := [{ kind := .duty, who := "laboratory", what := "comply with other written guidance provided by Administrator", refs := [⟨UsLaw.Cfr.T9.«s54.11», "a", some 0⟩], quote := "Complies with any other written" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.11», "b", some 10⟩, rules := [{ kind := .duty, who := "laboratory", what := "meet paragraph a requirements for each requested test and tissue", refs := [⟨UsLaw.Cfr.T9.«s54.11», "a", some 0⟩], quote := "laboratory must meet the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.11», "c", some 11⟩, rules := [{ kind := .power, who := "Administrator", what := "suspend or withdraw approval of laboratory", refs := [⟨UsLaw.Cfr.T9.«s54.11», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s79.4», "c/3", some 5⟩], quote := "Administrator may suspend or withdraw approval" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.11», "d", some 12⟩, rules := [{ kind := .power, who := "Administrator", what := "require approved laboratories to reimburse APHIS approval and monitoring costs", quote := "Administrator may require approved laboratories" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s54_2 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s54.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s54.2», "", none⟩, rules := [{ kind := .duty, who := "APHIS", what := "execute cooperative agreements or memoranda of understanding", quote := "APHIS will execute cooperative agreements" },
-        { kind := .permission, who := "APHIS and the State", what := "specify resources, assign activities, and establish schedules", quote := "Each agreement may specify the financial" }] }],
-    worded := [none] }
-
-noncomputable def c_s54_20 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s54.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s54.20», "", none⟩, rules := [{ kind := .purpose, who := "APHIS", what := "coordinate with State boards and agencies for Scrapie Flock Certification", quote := "Scrapie Flock Certification Program is a" }] }],
-    worded := [none] }
-
-noncomputable def c_s54_21 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s54.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s54.21», "", none⟩, rules := [{ kind := .right, who := "owner of sheep or goat flock", what := "apply to enter Scrapie Free Flock Certification Program", quote := "Any owner of a sheep or" }] }],
-    worded := [none] }
-
-noncomputable def c_s54_22 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s54.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s54.22», "", none⟩, rules := [{ kind := .power, who := "area veterinarian in charge", what := "appoint State scrapie certification board", quote := "area veterinarian in charge, after consulting" }] }],
-    worded := [none] }
-
-noncomputable def c_s54_3 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s54.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s54.3», "a", some 0⟩, rules := [{ kind := .permission, who := "APHIS", what := "pay indemnity for an animal", cond := ["owner applied and was approved"], refs := [⟨UsLaw.Cfr.T9.«s54.4», "", none⟩, ⟨UsLaw.Cfr.T9.«s54.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s54.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s54.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T9.«s54.3», "a/4", some 4⟩, ⟨UsLaw.Cfr.T9.«s54.3», "a/5", some 5⟩], quote := "Indemnity may be paid for an animal" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "high-risk animals", what := "eligible for indemnity destruction payment", refs := [⟨UsLaw.Cfr.T9.«s54.3», "a", some 0⟩], quote := "Destruction of high-risk animals" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.3», "a/2", some 2⟩, rules := [{ kind := .effect, who := "animals based on epidemiologic investigation", what := "eligible for indemnity destruction payment", cond := ["Administrator determines destruction contributes to eradication"], refs := [⟨UsLaw.Cfr.T9.«s54.3», "a", some 0⟩], quote := "Destruction of animals based on an" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.3», "a/3", some 3⟩, rules := [{ kind := .effect, who := "live scrapie-positive animals", what := "eligible for indemnity destruction payment", refs := [⟨UsLaw.Cfr.T9.«s54.3», "a", some 0⟩], quote := "Destruction of live scrapie-positive animals" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.3», "a/4", some 4⟩, rules := [{ kind := .effect, who := "animals testing positive on screening test", what := "eligible for indemnity destruction payment", refs := [⟨UsLaw.Cfr.T9.«s54.3», "a", some 0⟩], quote := "Destruction of animals that test positive" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.3», "a/5", some 5⟩, rules := [{ kind := .effect, who := "suspect animals destroyed at APHIS request", what := "eligible for indemnity destruction payment", refs := [⟨UsLaw.Cfr.T9.«s54.3», "a", some 0⟩], quote := "Destruction of suspect animals that are" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.3», "b", some 6⟩, rules := [{ kind := .effect, who := "owner", what := "receive indemnity only for flock animals or offspring", refs := [⟨UsLaw.Cfr.T9.«s54.5», "", none⟩, ⟨UsLaw.Cfr.T9.«s54.7», "e", some 4⟩, ⟨UsLaw.Cfr.T9.«s54.8», "", none⟩, ⟨UsLaw.Cfr.T9.«s54.8», "j/1", some 18⟩], quote := "Indemnity will be paid to an owner" },
-        { kind := .effect, who := "owner", what := "receive indemnity based on designated calculated prices", when := "removed as part of investigation or PEMMP", quote := "will be paid indemnity based on" },
-        { kind := .effect, who := "owner", what := "receive lower value if removal declined within 60 days", when := "declines to remove within 60 days", quote := "owner will receive the lower value" },
-        { kind := .permission, who := "APHIS", what := "withdraw indemnity offer upon owner noncompliance", refs := [⟨UsLaw.Cfr.T9.«s54.5», "", none⟩], quote := "APHIS may withdraw an indemnity offer" },
-        { kind := .prohibition, who := "APHIS", what := "pay indemnity for unlawfully moved or handled animal", quote := "No indemnity will be paid for any" },
-        { kind := .prohibition, who := "APHIS", what := "pay indemnity for non-natural additions during investigation", quote := "No indemnity will be paid for an" },
-        { kind := .prohibition, who := "APHIS", what := "pay indemnity for late-born natural additions", exc := ["Administrator determines dam removal prevented outside owner control"], quote := "No indemnity will be paid for natural" },
-        { kind := .prohibition, who := "APHIS", what := "pay indemnity absent compliance with plan", exc := ["requirement waived by Administrator"], refs := [⟨UsLaw.Cfr.T9.«s54.8», "", none⟩], quote := "No indemnity will be paid unless" },
-        { kind := .prohibition, who := "APHIS", what := "pay indemnity until premises properly cleaned and disinfected", exc := ["premises exempted or weather makes disinfection impractical"], refs := [⟨UsLaw.Cfr.T9.«s54.7», "e", some 4⟩, ⟨UsLaw.Cfr.T9.«s54.8», "j/1", some 18⟩], quote := "No indemnity will be paid until" },
-        { kind := .prohibition, who := "APHIS", what := "pay indemnity if flock established to collect indemnity", quote := "No indemnity will be paid to an owner for any animals" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s54_4 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s54.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s54.4», "a", some 0⟩, rules := [{ kind := .permission, who := "flock owner", what := "apply directly for indemnification submitting specified information", refs := [⟨UsLaw.Cfr.T9.«s54.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s54.4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s54.4», "a/3", some 3⟩, ⟨UsLaw.Cfr.T9.«s54.4», "a/4", some 4⟩, ⟨UsLaw.Cfr.T9.«s54.4», "a/5", some 5⟩, ⟨UsLaw.Cfr.T9.«s54.4», "a/6", some 6⟩], quote := "owner of any flock may apply" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.4», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.4», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.4», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.4», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.4», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.4», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.4», "b", some 7⟩, rules := [{ kind := .duty, who := "APHIS", what := "evaluate application to determine animal eligibility", refs := [⟨UsLaw.Cfr.T9.«s54.3», "", none⟩], quote := "APHIS will evaluate each application" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s54_5 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s54.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s54.5», "", none⟩, rules := [{ kind := .duty, who := "owner", what := "sign written agreement certifying specified obligations", when := "before any indemnity is paid", refs := [⟨UsLaw.Cfr.T9.«s54.5», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s54.5», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s54.5», "c", some 2⟩, ⟨UsLaw.Cfr.T9.«s54.5», "d", some 3⟩], quote := "Before any indemnity is paid to" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.5», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.5», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.5», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s54_6 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s54.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s54.6», "a", some 0⟩, rules := [{ kind := .effect, who := "indemnity payment", what := "fair market value of sheep and goats", refs := [⟨UsLaw.Cfr.T9.«s54.3», "", none⟩], quote := "will be the fair market value" },
-        { kind := .effect, who := "owner", what := "receive premium for specified types of animals", exc := ["animals were in slaughter channels when offered"], quote := "Premiums will be paid for certain" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.6», "b", some 1⟩, rules := [{ kind := .procedure, who := "APHIS or State representative", what := "calculate indemnity based on tooth age estimates", cond := ["records and identification inadequate"], quote := "an APHIS or State representative will" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.6», "c", some 2⟩, rules := [{ kind := .right, who := "owner", what := "have animals weighed at public scale at own expense", cond := ["owner disagrees with average weight estimate"], exc := ["animals contact other sheep or goats"], refs := [⟨UsLaw.Cfr.T9.«s54.6», "a", some 0⟩], quote := "he may have the animals weighed" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s54_7 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s54.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s54.7», "a", some 0⟩, rules := [{ kind := .duty, who := "owner", what := "destroy animals on premises or approved research facility", exc := ["APHIS representative approves moving to another location"], quote := "Animals for which indemnification is sought" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.7», "b", some 1⟩, rules := [{ kind := .permission, who := "Administrator", what := "authorize carcass disposal by burial, incineration, or lawful methods", quote := "carcasses of animals destroyed in accordance" },
-        { kind := .prohibition, who := "person", what := "process carcasses of scrapie-positive or suspect animals for food", quote := "carcasses of scrapie-positive and suspect animals" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.7», "c", some 2⟩, rules := [{ kind := .duty, who := "APHIS representative", what := "monitor animal destruction and submit disposition report", quote := "destruction of animals and disposition of" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.7», "d", some 3⟩, rules := [{ kind := .permission, who := "APHIS", what := "pay reasonable disposal costs for indemnified animals", cond := ["owner obtains advance written approval and presents receipt"], quote := "APHIS may pay the reasonable costs" },
-        { kind := .prohibition, who := "owner", what := "bill services higher than normal commercial fee", quote := "Any bill for services rendered by" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.7», "e", some 4⟩, rules := [{ kind := .duty, who := "person", what := "conduct cleaning and disinfection under official supervision", when := "required", refs := [⟨UsLaw.Cfr.T9.«s54.7», "e/1", some 5⟩, ⟨UsLaw.Cfr.T9.«s54.7», "e/2", some 6⟩], quote := "cleaning and disinfection shall be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.7», "e/1", some 5⟩, rules := [{ kind := .duty, who := "person", what := "remove manure and topsoil and bury, till, or compost", when := "required", quote := "When required, remove the manure and" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.7», "e/2", some 6⟩, rules := [{ kind := .permission, who := "person", what := "dispose of materials by incineration or burial", quote := "Organic and/or inorganic materials may be" },
-        { kind := .duty, who := "person", what := "remove organic material, wash surfaces, dry, and disinfect", refs := [⟨UsLaw.Cfr.T9.«s54.7», "e/2/i", some 7⟩, ⟨UsLaw.Cfr.T9.«s54.7», "e/2/ii", some 8⟩, ⟨UsLaw.Cfr.T9.«s54.7», "e/2/iii", some 9⟩, ⟨UsLaw.Cfr.T9.«s54.7», "e/2/iv", some 10⟩], quote := "To disinfect, remove all organic material" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.7», "e/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.7», "e/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.7», "e/2/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.7», "e/2/iv", some 10⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s54_8 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s54.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or agent", what := "apply official identification linked to National Scrapie Database", refs := [⟨UsLaw.Cfr.T9.«s54.8», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s54.8», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s54.8», "a/3", some 3⟩, ⟨UsLaw.Cfr.T9.«s54.8», "a/4", some 4⟩], quote := "official identification must provide a unique" },
-        { kind := .permission, who := "APHIS", what := "specify type of official identification to be used", quote := "APHIS may specify the type of" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "b", some 5⟩, rules := [{ kind := .duty, who := "flock owner", what := "maintain flock records for 5 years or plan completion", refs := [⟨UsLaw.Cfr.T9.«s54.8», "b/1", some 6⟩, ⟨UsLaw.Cfr.T9.«s54.8», "b/2", some 7⟩], quote := "flock owner must maintain the following" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "c", some 8⟩, rules := [{ kind := .duty, who := "owner or agent", what := "have accredited veterinarian collect and submit tissues", when := "upon request or required in PEMMP", quote := "owner of the flock or his" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "d", some 9⟩, rules := [{ kind := .duty, who := "owner or agent", what := "make flock animals and records available for inspection", when := "upon request by State or APHIS", quote := "owner of the flock or his or her agent must make" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "e", some 10⟩, rules := [{ kind := .duty, who := "owner or agent", what := "meet requirements found necessary by DSE", quote := "owner of the flock or his or her agent must meet" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "f", some 11⟩, rules := [{ kind := .duty, who := "owner or agent", what := "report, test, and retain specified suspect animals", refs := [⟨UsLaw.Cfr.T9.«s54.8», "f/1", some 12⟩, ⟨UsLaw.Cfr.T9.«s54.8», "f/2", some 13⟩], quote := "owner of the flock or his or her agent must immediately" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "f/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "f/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "g", some 14⟩, rules := [{ kind := .duty, who := "APHIS or State representative", what := "conduct epidemiologic investigation", quote := "An epidemiologic investigation must be conducted" },
-        { kind := .duty, who := "owner", what := "remove high-risk, scrapie-positive, and suspect animals", exc := ["paragraph (h) exception applies"], refs := [⟨UsLaw.Cfr.T9.«s54.8», "h", some 15⟩], quote := "all high-risk animals, scrapie-positive animals" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "h", some 15⟩, rules := [{ kind := .power, who := "Administrator", what := "allow non-suspect high-risk animals retained under restriction", cond := ["not genetically susceptible or tested PrPsc not detected"], refs := [⟨UsLaw.Cfr.T9.«s54.8», "g", some 14⟩], quote := "Administrator may allow high-risk animals" },
-        { kind := .duty, who := "owner", what := "test retained animals when euthanized, dead, or suspect", quote := "All such animals must be tested" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "i", some 16⟩, rules := [{ kind := .duty, who := "owner or agent", what := "request records disclosure from registries, facilities, and packers", quote := "owner of the flock, or his" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "j", some 17⟩, rules := [{ kind := .effect, who := "flock plan", what := "include required animal removals, timeframes, and owner covenants", refs := [⟨UsLaw.Cfr.T9.«s54.8», "j/1", some 18⟩, ⟨UsLaw.Cfr.T9.«s54.8», "j/2", some 19⟩, ⟨UsLaw.Cfr.T9.«s54.8», "j/3", some 20⟩], quote := "flock plan will include a description" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "j/1", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "j/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "j/3", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "k", some 21⟩, rules := [{ kind := .effect, who := "designated scrapie epidemiologist", what := "require PEMMP for exposed flocks and designated flocks", quote := "A PEMMP will be required for" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.8», "l", some 22⟩, rules := [{ kind := .power, who := "Administrator", what := "waive flock plan or PEMMP requirements", cond := ["flock poses low risk of transmission"], quote := "Administrator may waive the requirement for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s54_9 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s54.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s54.9», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "waive part 54 requirements for pilot project participants", refs := [⟨UsLaw.Cfr.T9.«s54.9», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s54.9», "b", some 1⟩], quote := "Administrator may waive the following requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.9», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s54.9», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s55_1 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s55.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s55.1», "", none⟩, rules := [{ kind := .definition, who := "Accredited veterinarian", what := "veterinarian approved by Administrator under part 161", quote := "Accredited veterinarian. A veterinarian approved" },
-        { kind := .definition, who := "Administrator", what := "Administrator of APHIS or authorized person", quote := "Administrator. The Administrator, Animal and" },
-        { kind := .definition, who := "Animal", what := "any farmed or captive deer, elk, or moose", quote := "Animal. Any farmed or captive deer" },
-        { kind := .definition, who := "Animal identification", what := "device or means approved by APHIS under part 55", refs := [⟨UsLaw.Cfr.T9.«s55.25», "", none⟩], quote := "Animal identification. A device or means" },
-        { kind := .definition, who := "Animal identification number (AIN)", what := "15-digit official individual animal identification numbering system", quote := "Animal identification number (AIN). A" },
-        { kind := .definition, who := "Animal and Plant Health Inspection Service (APHIS)", what := "Animal and Plant Health Inspection Service of USDA", quote := "Animal and Plant Health Inspection Service" },
-        { kind := .definition, who := "APHIS employee", what := "individual employed by APHIS authorized for disease control work", quote := "APHIS employee. Any individual employed" },
-        { kind := .definition, who := "Approved State CWD Herd Certification Program", what := "State-operated CWD certification program meeting section 55.23(a) requirements", refs := [⟨UsLaw.Cfr.T9.«s55.23», "a", some 0⟩], quote := "Approved State CWD Herd Certification Program." },
-        { kind := .definition, who := "Cervid", what := "members of family Cervidae in genera Odocoileus Cervus and Alces", quote := "Cervid. All members of the" },
-        { kind := .definition, who := "Commingled, commingling", what := "direct contact, under 10 feet separation, or shared resources", quote := "Commingled, commingling. Animals are commingled" },
-        { kind := .definition, who := "CWD-exposed animal", what := "animal in CWD-positive herd or exposed within 5 years", quote := "CWD-exposed animal. An animal that" },
-        { kind := .definition, who := "CWD-exposed herd", what := "herd where CWD-positive animal resided within 5 years prior", quote := "CWD-exposed herd. A herd in" },
-        { kind := .definition, who := "CWD Herd Certification Program", what := "Chronic Wasting Disease Herd Certification Program under part 55", quote := "CWD Herd Certification Program. The" },
-        { kind := .definition, who := "CWD-positive animal", what := "animal diagnosed with CWD through official confirmatory NVSL testing", quote := "CWD-positive animal. An animal that" },
-        { kind := .definition, who := "CWD positive herd", what := "herd where CWD-positive animal resided not released from quarantine", quote := "CWD positive herd. A herd in" },
-        { kind := .definition, who := "CWD-source herd", what := "herd identified as source of CWD-positive animals elsewhere", quote := "CWD-source herd. A herd that" },
-        { kind := .definition, who := "CWD-suspect animal", what := "animal with suggestive unofficial results, laboratory evidence, or clinical signs", quote := "CWD-suspect animal. An animal for" },
-        { kind := .definition, who := "CWD-suspect herd", what := "herd with suggestive unofficial results, laboratory evidence, or clinical signs", quote := "CWD-suspect herd. A herd for" },
-        { kind := .definition, who := "Deer, elk, and moose", what := "all animals in Odocoileus, Cervus, Alces and hybrids", quote := "Deer, elk, and moose. All" },
-        { kind := .definition, who := "Department", what := "United States Department of Agriculture", quote := "Department. The United States Department" },
-        { kind := .definition, who := "Farmed or captive", what := "maintained privately or publicly within perimeter or captured for movement", quote := "Farmed or captive. Privately or" },
-        { kind := .definition, who := "Herd plan", what := "written herd management agreement signed by Administrator, State, and owner", quote := "" },
-        { kind := .definition, who := "Herd status", what := "herd's relative CWD risk status assigned under section 55.24", refs := [⟨UsLaw.Cfr.T9.«s55.24», "", none⟩], quote := "" },
-        { kind := .definition, who := "Materials", what := "structures, feed, products, equipment, and clothing contacting captive cervids", quote := "" },
-        { kind := .definition, who := "Mortgage", what := "mortgage, lien, or security or beneficial interest held by another", quote := "" },
-        { kind := .definition, who := "National Uniform Eartagging System", what := "8- or 9-character alphanumeric official animal identification numbering system", quote := "" },
-        { kind := .definition, who := "Official animal identification", what := "APHIS-approved device uniquely identifying animal using specified numbering system", refs := [⟨UsLaw.Cfr.T9.«s55.25», "", none⟩], quote := "" },
-        { kind := .definition, who := "Official appraiser (APHIS official appraiser, State official appraiser)", what := "person authorized by APHIS or State to appraise animals", quote := "" },
-        { kind := .definition, who := "Official CWD test", what := "CWD diagnostic test approved and conducted in approved laboratory", refs := [⟨UsLaw.Cfr.T9.«s55.8», "", none⟩], quote := "" },
-        { kind := .definition, who := "Person", what := "individual, corporation, company, association, firm, partnership, or legal entity", quote := "" },
-        { kind := .definition, who := "Premises identification number (PIN)", what := "nationally unique number assigned by animal health authority to premises", quote := "" },
-        { kind := .definition, who := "Secretary", what := "Secretary of Agriculture or delegated officer or employee", quote := "" },
-        { kind := .definition, who := "State", what := "State, DC, Puerto Rico, Northern Marianas, Guam, Virgin Islands, territory", quote := "" },
-        { kind := .definition, who := "State representative", what := "person employed in State animal health work authorized by State", quote := "" },
-        { kind := .definition, who := "Trace back herd", what := "herd in which a CWD-positive animal formerly resided", quote := "" },
-        { kind := .definition, who := "Trace forward herd", what := "herd receiving exposed animals from CWD-positive herd within 5 years", quote := "" },
-        { kind := .definition, who := "Veterinarian in charge", what := "Veterinary Services official assigned to supervise APHIS State work", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.1», "1", some 0⟩, rules := [{ kind := .definition, who := "Herd", what := "animals under common ownership or supervision grouped on single premises", refs := [⟨UsLaw.Cfr.T9.«s55.1», "", none⟩], quote := "Under common ownership or supervision" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.1», "2", some 1⟩, rules := [{ kind := .definition, who := "Herd", what := "animals under common ownership or supervision interchanged between premises", refs := [⟨UsLaw.Cfr.T9.«s55.1», "", none⟩], quote := "All animals under common ownership" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.1», "3", some 2⟩, rules := [{ kind := .definition, who := "Premises-based number system", what := "official PIN combined with producer livestock production numbering system", refs := [⟨UsLaw.Cfr.T9.«s55.1», "", none⟩], quote := "Premises-based number system. The premises-based" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.1», "4", some 3⟩, rules := [{ kind := .definition, who := "Official animal identification", what := "any other numbering system approved by Administrator for commerce identification", refs := [⟨UsLaw.Cfr.T9.«s55.1», "", none⟩], quote := "Any other numbering system approved" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s55_2 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s55.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s55.2», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "pay for purchase and destruction of CWD positive, exposed, suspect animals", amt := "95 percent of appraised value, max $3000", refs := [⟨UsLaw.Cfr.T9.«s55.3», "", none⟩], quote := "Administrator is authorized to pay" },
-        { kind := .effect, who := "animal", what := "reduce Federal payment by non-Federal payment amount over 5 percent", cond := ["non-Federal payment exceeds 5 percent of appraised value"], refs := [⟨UsLaw.Cfr.T9.«s55.3», "", none⟩], quote := "Federal payment for any such animals" },
-        { kind := .power, who := "Administrator", what := "reimburse States for CWD purchase destruction and disposal expenditures", when := "on or after October 1, 2001", quote := "Administrator is also authorized to reimburse" }] }],
-    worded := [none] }
-
-noncomputable def c_s55_21 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s55.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s55.21», "", none⟩, rules := [{ kind := .purpose, who := "APHIS", what := "encourage cervid owners to certify herds as low risk", quote := "APHIS coordinates with these State agencies" }] }],
-    worded := [none] }
-
-noncomputable def c_s55_22 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s55.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s55.22», "a", some 0⟩, rules := [{ kind := .permission, who := "State operating cervid CWD status certification program", what := "request designation as Approved State CWD Herd Certification Program", refs := [⟨UsLaw.Cfr.T9.«s55.23», "a", some 0⟩], quote := "Any State that operates a State program" },
-        { kind := .power, who := "Administrator", what := "approve or disapprove State program", refs := [⟨UsLaw.Cfr.T9.«s55.23», "a", some 0⟩], quote := "Administrator will approve or disapprove a State" },
-        { kind := .procedure, who := "participant", what := "conduct program activities under guidelines of Approved State Program", scope := "States with Approved State Program", quote := "program activities will be conducted in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.22», "b", some 1⟩, rules := [{ kind := .permission, who := "owner of farmed or captive deer, elk, or moose herd", what := "apply to enroll in Approved State CWD Program", quote := "Any owner of a farmed or captive" },
-        { kind := .permission, who := "herd owner", what := "apply to APHIS veterinarian in charge", cond := ["no Approved State Program exists in State"], quote := "owner may apply to the APHIS" },
-        { kind := .power, who := "APHIS or the State", what := "determine herd eligibility and require additional details", quote := "APHIS or the State will determine" },
-        { kind := .power, who := "APHIS or the State", what := "deny application for participation", cond := ["applicant previously violated livestock laws indicating noncompliance"], quote := "An application for participation may be denied" },
-        { kind := .duty, who := "enrolling CWD-positive or CWD-exposed herd", what := "comply with herd plan immediately after enrollment", refs := [⟨UsLaw.Cfr.T9.«s55.24», "", none⟩], quote := "immediately after enrollment it must begin" },
-        { kind := .duty, who := "APHIS or State agency", what := "send herd owner notice of enrollment with enrollment date", when := "after determining herd is eligible", refs := [⟨UsLaw.Cfr.T9.«s55.22», "b", some 1⟩], quote := "APHIS or the appropriate State agency" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.22», "b/1", some 2⟩, rules := [{ kind := .effect, who := "herd enrollment date", what := "be date herd is approved for participation", exc := ["exceptions in b/1/i, b/1/ii, b/1/iii apply"], when := "herd joins after August 13, 2012", refs := [⟨UsLaw.Cfr.T9.«s55.22», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T9.«s55.22», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T9.«s55.22», "b/1/iii", some 7⟩], quote := "the enrollment date for any herd" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.22», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "herd enrollment date", what := "be first day herd participated in qualifying State program", refs := [⟨UsLaw.Cfr.T9.«s55.23», "a", some 0⟩], quote := "enrollment date will be the first" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.22», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.22», "b/1/ii/A", some 5⟩, rules := [{ kind := .effect, who := "herd enrollment date", what := "be date APHIS approves enrollment", refs := [⟨UsLaw.Cfr.T9.«s55.22», "b/1/ii", some 4⟩], quote := "The date APHIS approves enrollment" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.22», "b/1/ii/B", some 6⟩, rules := [{ kind := .effect, who := "herd enrollment date", what := "be first day herd participated in substantially compliant program", cond := ["earlier than approval", "no more than 3 years prior"], refs := [⟨UsLaw.Cfr.T9.«s55.23», "b", some 22⟩, ⟨UsLaw.Cfr.T9.«s55.22», "b/1/ii", some 4⟩], quote := "the first day that the herd participated" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.22», "b/1/iii", some 7⟩, rules := [{ kind := .effect, who := "herd enrollment date", what := "be latest enrollment date of any source herd", quote := "enrollment date will be the latest enrollment" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.22», "b/2", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s55_23 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s55.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "evaluate State submission to determine Approved State Program qualification", refs := [⟨UsLaw.Cfr.T9.«s55.23», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s55.23», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s55.23», "a/3", some 3⟩, ⟨UsLaw.Cfr.T9.«s55.23», "a/4", some 4⟩, ⟨UsLaw.Cfr.T9.«s55.23», "a/5", some 5⟩, ⟨UsLaw.Cfr.T9.«s55.23», "a/6", some 12⟩, ⟨UsLaw.Cfr.T9.«s55.23», "a/7", some 13⟩, ⟨UsLaw.Cfr.T9.«s55.23», "a/8", some 14⟩, ⟨UsLaw.Cfr.T9.«s55.23», "a/9", some 15⟩, ⟨UsLaw.Cfr.T9.«s55.23», "a/10", some 16⟩, ⟨UsLaw.Cfr.T9.«s55.23», "a/11", some 21⟩], quote := "Administrator will determine whether the State" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/5/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/5/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/5/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/5/iv", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/5/v", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/5/vi", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/7", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/8", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/9", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/10", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/10/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/10/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/10/iii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/10/iv", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "a/11", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "b", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "b/1", some 23⟩, rules := [{ kind := .duty, who := "enrolled herd owner", what := "identify each animal before 12 months, movement, or inventory", refs := [⟨UsLaw.Cfr.T9.«s55.25», "", none⟩, ⟨UsLaw.Cfr.T9.«s55.23», "b/4", some 26⟩], quote := "Each animal in the herd must" },
-        { kind := .duty, who := "enrolled herd owner", what := "identify violating animals during or after inventory on schedule", quote := "animals found to be in violation" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "b/2", some 24⟩, rules := [{ kind := .duty, who := "enrolled herd owner", what := "maintain perimeter fencing adequate to prevent cervid ingress or egress", quote := "herd premises must have perimeter fencing" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "b/3", some 25⟩, rules := [{ kind := .duty, who := "enrolled herd owner", what := "immediately report animal escapes, disappearances, and adult deaths", exc := ["alternative reporting schedule approved by APHIS and State"], quote := "owner must immediately report to an" },
-        { kind := .duty, who := "enrolled herd owner", what := "make carcasses available for tissue sampling and testing", quote := "must make the carcasses of the" },
-        { kind := .duty, who := "APHIS representative", what := "investigate whether unavailable or unusable samples constitute noncompliance", cond := ["animals escape or disappear or samples poor quality"], quote := "an APHIS representative will investigate whether" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "b/4", some 26⟩, rules := [{ kind := .duty, who := "enrolled herd owner", what := "maintain complete inventory records of all animals", quote := "owner must maintain herd records that" },
-        { kind := .duty, who := "enrolled herd owner", what := "allow officials access to premises and herd for inventory", quote := "owner must allow either of these" },
-        { kind := .duty, who := "enrolled herd owner", what := "assemble, handle, and restrain animals and bear inspection costs", quote := "owner will be responsible for assembling" },
-        { kind := .power, who := "APHIS employee or State representative", what := "order records-visual inventory or complete physical herd inventory", quote := "APHIS employee or State representative may" },
-        { kind := .duty, who := "enrolled herd owner", what := "present entire herd for safe reading of identifications", cond := ["complete physical herd inventory ordered"], quote := "owner must present the entire herd" },
-        { kind := .duty, who := "enrolled herd owner", what := "cooperate to resolve discrepancies during inventories", quote := "owner must cooperate with the inspector" },
-        { kind := .prohibition, who := "inspector", what := "conduct inventory more than once per year", exc := ["indication of noncompliance requires more frequent inventories"], quote := "Inventory of a herd will be" },
-        { kind := .duty, who := "enrolled herd owner", what := "undergo complete physical herd inventory at enrollment", exc := ["inventory conducted within 1 year before enrollment accepted"], quote := "complete physical herd inventory must be" },
-        { kind := .duty, who := "enrolled herd owner", what := "undergo complete physical herd inventory every 3 years", quote := "complete physical herd inventory must be performed for all herds" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "b/5", some 27⟩, rules := [{ kind := .duty, who := "herd owner wishing to maintain separate herds", what := "maintain separate facilities, water, equipment, records, and 30-foot buffer", quote := "must maintain separate herd inventories" },
-        { kind := .prohibition, who := "herd owner maintaining separate herds", what := "commingle animals between separate herds", quote := "no commingling of animals may occur" },
-        { kind := .duty, who := "herd owner maintaining separate herds", what := "record movement between herds as if separately owned", quote := "Movement of animals between herds must" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.23», "b/6", some 28⟩, rules := [{ kind := .prohibition, who := "enrolled herd owner", what := "introduce new animals from non-enrolled herds", quote := "New animals may be introduced into" },
-        { kind := .effect, who := "receiving herd", what := "revert to lower program status of source herd", cond := ["animals received from herd with lower program status"], quote := "receiving herd will revert to that" },
-        { kind := .effect, who := "receiving herd", what := "start over in program", cond := ["animals obtained from herd not participating in program"], quote := "receiving herd will be required to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s55_24 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s55.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s55.24», "a", some 0⟩, rules := [{ kind := .effect, who := "enrolled herd", what := "placed in First Year status initially", exc := ["solely from herds in Program"], quote := "will be placed in First Year" },
-        { kind := .effect, who := "enrolled herd", what := "receives lowest status among providing enrolled herds", cond := ["solely from herds in Program"], quote := "same status as the lowest status" },
-        { kind := .effect, who := "enrolled herd", what := "status upgraded by 1 year on anniversary", cond := ["meets requirements"], when := "on the anniversary of the enrollment", quote := "" },
-        { kind := .effect, who := "enrolled herd", what := "status changed to Certified", when := "One year from Fifth Year status", quote := "status will be changed to Certified" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.24», "b/1", some 2⟩, rules := [{ kind := .effect, who := "CWD-positive or CWD-exposed herd", what := "immediately loses program status", quote := "immediately lose its program status" },
-        { kind := .permission, who := "CWD-positive or CWD-exposed herd owner", what := "reenroll herd after entering into herd plan", quote := "may only reenroll after entering into" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.24», "b/2", some 3⟩, rules := [{ kind := .effect, who := "CWD-suspect or trace herd", what := "placed in Suspended status pending epidemiologic investigation", quote := "immediately be placed in Suspended status" },
-        { kind := .effect, who := "CWD-suspect or trace herd", what := "reinstated to former status with suspended time counted", cond := ["not commingled with CWD-positive animal"], quote := "reinstated to its former program status" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.24», "b/2/i", some 4⟩, rules := [{ kind := .effect, who := "herd", what := "loses program status and designated CWD-exposed", cond := ["commingled with CWD-positive animal"], quote := "designated a CWD-exposed herd" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.24», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "herd", what := "continues in Suspended status", cond := ["investigation unable to make exposure determination"], exc := ["herd plan developed for the herd"], quote := "status will continue as Suspended unless" },
-        { kind := .effect, who := "herd", what := "reinstated to former status with suspended time counted", cond := ["herd plan developed and implemented"], exc := ["owner not fully complied with requirements"], quote := "reinstated to its former program status" },
-        { kind := .effect, who := "herd", what := "reinstated at First Year status with suspended date", cond := ["owner not fully complied with requirements"], quote := "reinstated into the CWD Herd Certification" },
-        { kind := .duty, who := "reinstated herd", what := "comply with herd plan and Program requirements", quote := "must then comply with the requirements" },
-        { kind := .effect, who := "herd plan", what := "require testing of all animals dying for any reason", quote := "will require testing of all animals" },
-        { kind := .permission, who := "herd plan", what := "require movement restrictions or other risk control requirements", quote := "may require movement restrictions for animals" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.24», "b/3", some 6⟩, rules := [{ kind := .effect, who := "higher status herd", what := "reduced to status of commingled lower status herd", cond := ["commingled with animals from lower status"], quote := "reduced to the status of the" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.24», "c", some 7⟩, rules := [{ kind := .power, who := "Administrator", what := "cancel enrollment of enrolled herd by written notice", quote := "may cancel the enrollment of an" },
-        { kind := .prohibition, who := "herd owner", what := "reach Certified status within 5 years of approval", cond := ["Administrator canceled enrollment"], quote := "may not reach Certified status until" },
-        { kind := .power, who := "Administrator", what := "cancel enrollment if herd owner failed to comply", quote := "may cancel enrollment after determining that" },
-        { kind := .duty, who := "APHIS representative", what := "inform herd owner of reasons for proposed cancellation", when := "Before enrollment is canceled", quote := "will inform the herd owner of" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.24», "c/1", some 8⟩, rules := [{ kind := .permission, who := "herd owner", what := "appeal designation, cancellation, or loss/suspension", when := "within 10 days of notice", quote := "may appeal designation of an animal" },
-        { kind := .duty, who := "herd owner", what := "include all facts and reasons in appeal", quote := "appeal must include all of the" },
-        { kind := .permission, who := "herd owner", what := "present DNA test results to appeal positive designation", quote := "may present as evidence the results" },
-        { kind := .duty, who := "herd owner", what := "request DNA tests and state intent in notice", cond := ["owner intends to present test results"], quote := "shall request the tests and state" },
-        { kind := .power, who := "Administrator", what := "postpone decision pending receipt of DNA test results", cond := ["owner intends to present test results"], quote := "may postpone a decision on the" },
-        { kind := .power, who := "approved laboratories", what := "conduct comparative DNA tests under official ID rules", refs := [⟨UsLaw.Cfr.T9.«s55.8», "", none⟩], quote := "are authorized to conduct DNA tests" },
-        { kind := .duty, who := "Administrator", what := "grant or deny appeal in writing stating reasons", quote := "will grant or deny the appeal" },
-        { kind := .effect, who := "animal", what := "redesignated as CWD-suspect pending further investigation", cond := ["Administrator grants appeal of positive animal"], quote := "shall be redesignated as CWD-suspect" },
-        { kind := .duty, who := "Administrator", what := "hold hearing if conflict exists as to material fact", cond := ["conflict as to any material fact"], quote := "hearing will be held to resolve" },
-        { kind := .power, who := "Administrator", what := "adopt rules of practice concerning the hearing", quote := "Rules of practice concerning the hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.24», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.24», "d", some 10⟩, rules := [{ kind := .permission, who := "herd", what := "add animals from equal or higher status herds", quote := "may add animals from herds with" },
-        { kind := .effect, who := "receiving herd", what := "reverts to sending herd status", cond := ["animals acquired from lower status herd"], quote := "reverts to the program status of" },
-        { kind := .effect, who := "receiving herd", what := "reverts to First Year status dated upon acquisition", cond := ["animals acquired from nonparticipating herd"], quote := "reverts to First Year status with" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s55_25 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s55.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s55.25», "", none⟩, rules := [{ kind := .duty, who := "animal required to be identified", what := "bear at least two approved forms of ID", quote := "must have at least two forms" },
-        { kind := .effect, who := "first animal identification", what := "must be official ID linked in national/State database", quote := "One of the animal identifications must" },
-        { kind := .effect, who := "second animal identification", what := "must be unique within herd linked in database", quote := "second animal identification must be unique" },
-        { kind := .effect, who := "animal identification means", what := "must be approved device, implant, or tattoo", quote := "means of animal identification must be" }] }],
-    worded := [none] }
-
-noncomputable def c_s55_3 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s55.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s55.3», "a", some 0⟩, rules := [{ kind := .duty, who := "APHIS official appraiser and State official appraiser", what := "appraise CWD positive herds, suspect animals, or exposed animals jointly", exc := ["APHIS and State authorities agree otherwise"], quote := "will be appraised by an APHIS" },
-        { kind := .permission, who := "State official appraiser or APHIS official appraiser", what := "appraise herds or animals alone", cond := ["APHIS and State authorities agree"], quote := "by either a State official appraiser" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.3», "b", some 1⟩, rules := [{ kind := .effect, who := "cervids appraisal", what := "be fair market value determined by meat or breeding value", quote := "The appraisal of cervids will be" },
-        { kind := .permission, who := "appraiser", what := "appraise animals in groups", cond := ["each animal in group has same unit value"], quote := "Animals may be appraised in groups" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.3», "c", some 2⟩, rules := [{ kind := .duty, who := "appraiser", what := "report appraisals on APHIS forms and sign them", refs := [⟨UsLaw.Cfr.T9.«s55.3», "b", some 1⟩], quote := "Appraisals of cervids must be reported" },
-        { kind := .duty, who := "owner of the cervids", what := "sign appraisal report to indicate agreement with amount", refs := [⟨UsLaw.Cfr.T9.«s55.3», "c", some 2⟩], quote := "and signed by the owner" },
-        { kind := .duty, who := "appraisal report", what := "show number of cervids and value per head or weight", quote := "Reports of appraisals must show the number" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.3», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.3», "d/1", some 4⟩, rules := [{ kind := .duty, who := "cervids for which indemnification is sought", what := "be destroyed on premises where held, pastured, or penned", refs := [⟨UsLaw.Cfr.T9.«s55.3», "d", some 3⟩], quote := "Destroyed on the premises where they" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.3», "d/2", some 5⟩, rules := [{ kind := .duty, who := "cervids for which indemnification is sought", what := "be moved to another location for destruction", refs := [⟨UsLaw.Cfr.T9.«s55.3», "d", some 3⟩], quote := "Moved to another location for destruction" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.3», "d/3", some 6⟩, rules := [{ kind := .duty, who := "cervids for which indemnification is sought", what := "be moved to approved research facility under specified conditions", refs := [⟨UsLaw.Cfr.T9.«s55.3», "d", some 3⟩], quote := "Moved to an approved research facility" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.3», "e", some 7⟩, rules := [{ kind := .permission, who := "person disposing of cervids", what := "incinerate, destroy in alkaline hydrolysis digestor, or otherwise dispose", quote := "authorized by the Administrator to be" },
-        { kind := .duty, who := "APHIS", what := "pay reasonable costs of destruction and carcass disposal", cond := ["animals are indemnified"], quote := "APHIS will pay the reasonable costs" },
-        { kind := .duty, who := "animal owners", what := "obtain written approval of disposal costs from APHIS", when := "prior to disposal", quote := "animal owners must obtain written approval" },
-        { kind := .duty, who := "owner of the animals", what := "present APHIS employee with written contract or cost estimate", exc := ["APHIS or State directly arranges disposal"], quote := "the owner of the animals must present" },
-        { kind := .duty, who := "owner of the animals", what := "present receipt for expenses paid or bill for services", when := "prior to receiving reimbursement", quote := "the owner must also present an APHIS" },
-        { kind := .prohibition, who := "owner of the animals", what := "present bill greater than normal fee for commercial services", quote := "presented by the owner must not be greater" },
-        { kind := .prohibition, who := "person", what := "sell carcasses of destroyed cervids for food or supplements", refs := [⟨UsLaw.Cfr.T9.«s55.3», "", none⟩], quote := "may not be sold to be processed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s55_4 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s55.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s55.4», "", none⟩, rules := [{ kind := .duty, who := "person", what := "clean and disinfect premises, conveyances, and materials under supervision", when := "after cervids are destroyed", refs := [⟨UsLaw.Cfr.T9.«s55.7», "b", some 1⟩], quote := "must be cleaned and disinfected under" },
-        { kind := .prohibition, who := "person", what := "restock premises with cervids before date in herd plan", refs := [⟨UsLaw.Cfr.T9.«s55.7», "b", some 1⟩], quote := "Premises may not be restocked with" },
-        { kind := .duty, who := "owner to whom indemnity is paid", what := "pay expenses of cleaning and disinfection", exc := ["APHIS or State pays conveyance cleaning"], quote := "will be responsible for expenses incurred" },
-        { kind := .duty, who := "APHIS or a State", what := "pay for cleaning and disinfection of transport conveyances", quote := "APHIS or a State will pay" },
-        { kind := .power, who := "APHIS", what := "pay cost of cleaning and disinfecting premises", cond := ["procedures are unusually extensive and methods not normally available"], quote := "APHIS may also decide to pay" }] }],
-    worded := [none] }
-
-noncomputable def c_s55_5 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s55.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s55.5», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "document indemnity claim on APHIS form and present it", quote := "Claims for indemnity for the value" }] }],
-    worded := [none] }
-
-noncomputable def c_s55_6 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s55.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s55.6», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "present indemnity claim on forms furnished by APHIS", when := "cervids destroyed under this part", quote := "any claim for indemnity must be presented" },
-        { kind := .duty, who := "owner of the cervids", what := "certify whether cervids are subject to any mortgage", quote := "The owner of the cervids must certify" },
-        { kind := .duty, who := "owner and mortgage holder", what := "sign form consenting to payment of indemnity", cond := ["owner states there is a mortgage"], quote := "the owner and each person holding" }] }],
-    worded := [none] }
-
-noncomputable def c_s55_7 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s55.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s55.7», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Department", what := "allow claims arising out of destruction of unappraised cervids", exc := ["cervids appraised and owner signed appraisal form"], refs := [⟨UsLaw.Cfr.T9.«s55.3», "c", some 2⟩], quote := "Department will not allow claims arising" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.7», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Department", what := "allow claims arising out of destruction of cervids", exc := ["owner signed written agreement regarding herd plan"], quote := "The Department will not allow claims" },
-        { kind := .penalty, who := "violator", what := "civil and criminal penalties", cond := ["violator violates written agreement"], quote := "may be subject to civil and criminal penalties" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.7», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Department", what := "allow claims for destruction of illegally moved or handled cervids", quote := "Department will not allow claims arising out of the destruction of cervids that have been moved" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s55_8 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s55.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "a/1", some 1⟩, rules := [{ kind := .definition, who := "official CWD test", what := "histopathological examination of CNS tissues using NVSL test protocols", refs := [⟨UsLaw.Cfr.T9.«s55.8», "a", some 0⟩], quote := "Histopathological examination of central nervous system" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "a/2", some 2⟩, rules := [{ kind := .definition, who := "official CWD test", what := "proteinase-resistant protein analysis on tissues using NVSL test protocols", refs := [⟨UsLaw.Cfr.T9.«s55.8», "a", some 0⟩], quote := "The use of proteinase-resistant protein analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "a/3", some 3⟩, rules := [{ kind := .definition, who := "official CWD test", what := "any other test method approved by Administrator", refs := [⟨UsLaw.Cfr.T9.«s55.8», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s55.8», "", none⟩], quote := "Any other test method approved by" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "b", some 4⟩, rules := [{ kind := .power, who := "Administrator", what := "approve new tests for diagnosis of CWD", refs := [⟨UsLaw.Cfr.T9.«s55.8», "b/1", some 5⟩, ⟨UsLaw.Cfr.T9.«s55.8», "b/2", some 6⟩, ⟨UsLaw.Cfr.T9.«s55.8», "b/3", some 7⟩, ⟨UsLaw.Cfr.T9.«s55.8», "b/4", some 8⟩, ⟨UsLaw.Cfr.T9.«s55.8», "b/5", some 9⟩], quote := "The Administrator may approve new tests" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "b/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "c", some 10⟩, rules := [{ kind := .right, who := "requester", what := "obtain specific protocols for official CWD tests from NVSL", quote := "Specific protocols for official CWD tests" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "d", some 11⟩, rules := [{ kind := .power, who := "Administrator", what := "approve State, Federal, and university laboratories", cond := ["laboratory meets listed qualification, facility, and reporting conditions"], refs := [⟨UsLaw.Cfr.T9.«s55.8», "d/1", some 12⟩, ⟨UsLaw.Cfr.T9.«s55.8», "d/2", some 13⟩, ⟨UsLaw.Cfr.T9.«s55.8», "d/3", some 14⟩, ⟨UsLaw.Cfr.T9.«s55.8», "d/4", some 15⟩, ⟨UsLaw.Cfr.T9.«s55.8», "d/5", some 16⟩, ⟨UsLaw.Cfr.T9.«s55.8», "d/6", some 17⟩, ⟨UsLaw.Cfr.T9.«s55.8», "d/7", some 18⟩, ⟨UsLaw.Cfr.T9.«s55.8», "d/8", some 19⟩], quote := "State, Federal, and university laboratories will" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "d/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "d/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "d/3", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "d/4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "d/5", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "d/6", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "d/7", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "d/8", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s55.8», "e", some 20⟩, rules := [{ kind := .power, who := "Administrator", what := "withdraw approval of laboratory for failure to meet conditions", refs := [⟨UsLaw.Cfr.T9.«s55.8», "d", some 11⟩], quote := "Administrator may withdraw approval of any" },
-        { kind := .duty, who := "Administrator", what := "give written notice of proposed withdrawal and opportunity to respond", quote := "Administrator shall give written notice of" },
-        { kind := .duty, who := "Administrator", what := "hold hearing to resolve material fact conflicts under adopted rules", cond := ["conflicts exist concerning reason for withdrawal"], quote := "a hearing will be held to resolve" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s56_1 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s56.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s56.1», "", none⟩, rules := [{ kind := .definition, who := "Administrator", what := "meaning given", quote := "Administrator. The Administrator, Animal and Plant" },
-        { kind := .definition, who := "Animal and Plant Health Inspection Service (APHIS)", what := "meaning given", quote := "Animal and Plant Health Inspection Service (APHIS)." },
-        { kind := .definition, who := "Breeding flock", what := "meaning given", quote := "Breeding flock. A flock that is" },
-        { kind := .definition, who := "Classification", what := "meaning given", quote := "Classification. A designation earned by participation" },
-        { kind := .definition, who := "Cleaning", what := "meaning given", quote := "Cleaning. The removal of gross contamination," },
-        { kind := .definition, who := "Commercial flock or slaughter plant", what := "meaning given", quote := "Commercial flock or slaughter plant. A commercial" },
-        { kind := .definition, who := "Compensation", what := "meaning given", quote := "Compensation. In the case of H5/H7" },
-        { kind := .effect, who := "APHIS' Veterinary Services", what := "base compensation on fair market value of materials", cond := ["cleaning impracticable or exceeds value"], quote := "will base compensation on the fair" },
-        { kind := .definition, who := "Cooperating State Agency", what := "meaning given", quote := "Cooperating State Agency. Any State authority" },
-        { kind := .definition, who := "Department", what := "meaning given", quote := "Department. The U.S. Department of Agriculture." },
-        { kind := .definition, who := "Disinfection", what := "meaning given", quote := "Disinfection. Methods used on surfaces to" },
-        { kind := .definition, who := "Domesticated", what := "meaning given", quote := "Domesticated. Propagated and maintained under" },
-        { kind := .definition, who := "Flock plan", what := "meaning given", quote := "Flock plan. A written flock management" },
-        { kind := .definition, who := "H5/H7 low pathogenic avian influenza (LPAI)", what := "meaning given", quote := "H5/H7 low pathogenic avian influenza (LPAI)." },
-        { kind := .definition, who := "H5/H7 LPAI virus actively infected (infectious)", what := "meaning given", refs := [⟨UsLaw.Cfr.T9.«s56.1», "i", some 0⟩, ⟨UsLaw.Cfr.T9.«s56.1», "ii", some 1⟩], quote := "H5/H7 LPAI virus actively infected (infectious)." }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.1», "i", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.1», "ii", some 1⟩, rules := [{ kind := .power, who := "National Veterinary Services Laboratories", what := "make official determination of active infection", quote := "may only be made by the" },
-        { kind := .definition, who := "H5/H7 LPAI virus exposed (non-infectious)", what := "meaning given", quote := "H5/H7 LPAI virus exposed (non-infectious)." },
-        { kind := .power, who := "National Veterinary Services Laboratories", what := "make official determination of virus exposure", quote := "exposure has occurred is by the" },
-        { kind := .definition, who := "Indemnity", what := "meaning given", quote := "Indemnity. Payments representing the fair market" },
-        { kind := .definition, who := "Mortgage", what := "meaning given", quote := "Mortgage. Any mortgage, lien, or other" },
-        { kind := .definition, who := "National Poultry Improvement Plan (NPIP) Program Standards", what := "meaning given", refs := [⟨UsLaw.Cfr.T9.«s147.53», "", none⟩], quote := "National Poultry Improvement Plan (NPIP) Program" },
-        { kind := .definition, who := "Official appraiser (APHIS official appraiser, State official appraiser)", what := "meaning given", quote := "Official appraiser (APHIS official appraiser, State" },
-        { kind := .definition, who := "Official State Agency", what := "meaning given", quote := "Official State Agency. The State authority" },
-        { kind := .definition, who := "Plan", what := "meaning given", quote := "Plan. The provisions of the National" },
-        { kind := .definition, who := "Poultry", what := "meaning given", quote := "Poultry. Domesticated fowl, including chickens," },
-        { kind := .definition, who := "Secretary", what := "meaning given", quote := "Secretary. The Secretary of the United" },
-        { kind := .definition, who := "State", what := "meaning given", quote := "State. Any of the States, the" },
-        { kind := .definition, who := "Table-egg layer", what := "meaning given", quote := "Table-egg layer. A domesticated chicken grown" },
-        { kind := .definition, who := "United States", what := "meaning given", quote := "United States. All of the States." },
-        { kind := .definition, who := "Virus elimination (VE)", what := "meaning given", quote := "Virus elimination (VE). Cleaning and disinfection" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s56_2 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s56.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s56.2», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "cooperate with Cooperating State Agencies to eradicate LPAI", quote := "delegated the authority to cooperate with" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.2», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Administrator", what := "pay Cooperating State Agencies for surveillance and monitoring", quote := "Payment to Cooperating State Agencies for" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.2», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Administrator", what := "transfer LPAI vaccine if in approved State plan", refs := [⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "Transfer of vaccine for H5/H7 LPAI" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.2», "a/3", some 3⟩, rules := [{ kind := .permission, who := "Administrator", what := "pay vaccine administration if in approved State plan", refs := [⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "Payment for vaccine administration by Cooperating" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.2», "b/1", some 5⟩, rules := [{ kind := .duty, who := "APHIS", what := "make payments through cooperative agreement", refs := [⟨UsLaw.Cfr.T9.«s56.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s56.2», "a/3", some 3⟩], quote := "must be made through a cooperative" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.2», "b/1/i", some 6⟩, rules := [{ kind := .effect, who := "Cooperating State Agency", what := "eligible for 100 percent surveillance and vaccine costs", cond := ["participates in NPIP and approved plan"], amt := "100%", refs := [⟨UsLaw.Cfr.T9.«s146.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "eligible for payment of 100 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.2», "b/1/ii", some 7⟩, rules := [{ kind := .effect, who := "Cooperating State Agency", what := "eligible for 25 percent surveillance and vaccine costs", exc := ["meets criteria in (b)(1)(i)"], amt := "25%", refs := [⟨UsLaw.Cfr.T9.«s56.2», "b/1/i", some 6⟩], quote := "eligible for payment of 25 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.2», "b/2", some 8⟩, rules := [{ kind := .duty, who := "APHIS", what := "accomplish vaccine transfer through cooperative agreement", refs := [⟨UsLaw.Cfr.T9.«s56.2», "a/2", some 2⟩], quote := "must be accomplished through a cooperative" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.2», "c", some 9⟩, rules := [{ kind := .duty, who := "Cooperating State Agencies", what := "determine whether to request Federal assistance upon outbreak", quote := "responsible for making the determination to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s56_3 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s56.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "pay indemnity and compensation for listed activities", refs := [⟨UsLaw.Cfr.T9.«s56.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s56.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s56.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T9.«s56.3», "b", some 4⟩], quote := "may pay indemnity and/or compensation" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "destruction and disposal of poultry", what := "eligible for indemnity and compensation", quote := "Destruction and disposal of poultry that" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "a/2", some 2⟩, rules := [{ kind := .effect, who := "destruction of eggs destroyed during testing", what := "eligible for indemnity and compensation", quote := "Destruction of any eggs destroyed during" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "a/3", some 3⟩, rules := [{ kind := .effect, who := "VE measures or destruction of materials", what := "eligible for indemnity and compensation", quote := "Virus elimination (VE) measures taken on" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "b", some 4⟩, rules := [{ kind := .power, who := "Administrator", what := "pay 100 percent of eligible costs", cond := ["conditions in (b)(1) or (b)(2) apply"], amt := "100%", refs := [⟨UsLaw.Cfr.T9.«s56.3», "b/1/i", some 6⟩, ⟨UsLaw.Cfr.T9.«s56.3», "b/2", some 15⟩, ⟨UsLaw.Cfr.T9.«s56.4», "", none⟩], quote := "authorized to pay 100 percent" },
-        { kind := .power, who := "Administrator", what := "pay 25 percent of eligible costs", exc := ["conditions in (b)(1) or (b)(2) apply"], amt := "25%", refs := [⟨UsLaw.Cfr.T9.«s56.3», "b/1/i", some 6⟩, ⟨UsLaw.Cfr.T9.«s56.3», "b/2", some 15⟩], quote := "authorized to pay 25 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "b/1/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "b/1/i/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "b/1/i/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "b/1/i/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "b/1/i/D", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "b/1/i/E", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "b/1/i/F", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "b/1/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "b/1/iii", some 14⟩, rules := [{ kind := .effect, who := "poultry premises meeting size, plan, and biosecurity", what := "qualified for 100 percent eligible cost compensation", refs := [⟨UsLaw.Cfr.T9.«s56.3», "b/1/i/A", some 7⟩, ⟨UsLaw.Cfr.T9.«s56.3», "b/1/i/B", some 8⟩, ⟨UsLaw.Cfr.T9.«s56.3», "b/1/i/C", some 9⟩, ⟨UsLaw.Cfr.T9.«s56.3», "b/1/i/D", some 10⟩, ⟨UsLaw.Cfr.T9.«s56.3», "b/1/i/E", some 11⟩, ⟨UsLaw.Cfr.T9.«s56.3», "b/1/i/F", some 12⟩, ⟨UsLaw.Cfr.T9.«s56.3», "b/1/ii", some 13⟩], quote := "biosecurity plan that was in compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "b/2", some 15⟩, rules := [{ kind := .effect, who := "flock not meeting size requirements", what := "qualified for 100 percent eligible cost compensation", refs := [⟨UsLaw.Cfr.T9.«s56.3», "b/1/i", some 6⟩], quote := "flock does not meet the size" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "b/3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "b/3/i", some 17⟩, rules := [{ kind := .power, who := "Administrator", what := "pay 25 percent of eligible costs", cond := ["flock does not meet (b)(1) or (2)"], amt := "25%", refs := [⟨UsLaw.Cfr.T9.«s56.3», "b/1/i", some 6⟩, ⟨UsLaw.Cfr.T9.«s56.3», "b/2", some 15⟩, ⟨UsLaw.Cfr.T9.«s56.4», "", none⟩], quote := "pay 25 percent of the costs" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "b/3/ii", some 18⟩, rules := [{ kind := .power, who := "Administrator", what := "pay 25 percent of eligible costs", cond := ["flock in nonparticipating State without approved plan"], exc := ["flock participates with participating State"], amt := "25%", refs := [⟨UsLaw.Cfr.T9.«s146.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "pay 25 percent of the costs" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.3», "c", some 19⟩, rules := [{ kind := .power, who := "Administrator", what := "reduce indemnity or compensation by other source payments", quote := "may be reduced by the total" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s56_4 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s56.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s56.4», "a/1", some 1⟩, rules := [{ kind := .effect, who := "indemnity for destroyed poultry or eggs", what := "fair market value determined by appraisal", refs := [⟨UsLaw.Cfr.T9.«s56.4», "a/1", some 1⟩], quote := "based on the fair market value" },
-        { kind := .duty, who := "APHIS and State official appraiser", what := "appraise removed poultry jointly or singly by agreement", quote := "will be appraised by an APHIS official" },
-        { kind := .effect, who := "appraised value of laying hens", what := "include hen's projected future egg production", quote := "should include the hen's projected future" },
-        { kind := .procedure, who := "appraiser and poultry owner", what := "report appraisal on APHIS form and sign indicating agreement", quote := "must be reported on forms furnished" },
-        { kind := .procedure, who := "poultry owner", what := "sign appraisal of poultry prior to destruction", exc := ["owners, APHIS, and State agency agree to immediate destruction"], quote := "signed by the owners of the poultry" },
-        { kind := .procedure, who := "appraiser", what := "report bird count and per head value", quote := "must show the number of birds" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.4», "a/2", some 2⟩, rules := [{ kind := .effect, who := "compensation for disposal of poultry or eggs", what := "based on claimant verified expenditure documentation", refs := [⟨UsLaw.Cfr.T9.«s56.4», "a/2", some 2⟩], quote := "will be based on receipts or other" },
-        { kind := .procedure, who := "claimant and APHIS", what := "execute compliance agreement for requested poultry disposal", quote := "must be performed under a compliance agreement" },
-        { kind := .duty, who := "APHIS", what := "review disposal claims for allowable expenditure nexus", refs := [⟨UsLaw.Cfr.T9.«s56.5», "", none⟩, ⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "APHIS will review claims for compensation" },
-        { kind := .duty, who := "APHIS", what := "compensate Cooperating State Agency under cooperative agreement", cond := ["disposal is performed by Cooperating State Agency"], quote := "APHIS will compensate the Cooperating State" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.4», "a/3", some 3⟩, rules := [{ kind := .duty, who := "responsible party", what := "conduct destruction and disposal under State response plan", refs := [⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "must be conducted in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.4», "b/1", some 5⟩, rules := [{ kind := .effect, who := "compensation for virus elimination", what := "determined using APHIS flat-rate virus elimination calculator", exc := ["claimant and APHIS agree calculator is inapplicable"], quote := "determined using the current APHIS flat-rate" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.4», "b/2", some 6⟩, rules := [{ kind := .effect, who := "compensation for virus elimination", what := "based on verified expenditure documentation", cond := ["flat-rate VE calculator is not applicable"], quote := "reimbursement will be based on receipts" },
-        { kind := .procedure, who := "claimant, State agency, and APHIS", what := "execute compliance agreement for requested virus elimination", quote := "must be performed under a compliance agreement" },
-        { kind := .duty, who := "APHIS", what := "review virus elimination claims for allowable expenditure nexus", refs := [⟨UsLaw.Cfr.T9.«s56.5», "", none⟩, ⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "APHIS will review claims for compensation" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.4», "b/2/i", some 7⟩, rules := [{ kind := .effect, who := "compensation for destroyed materials", what := "based on appraised fair market value", cond := ["virus elimination costs exceed value or is impracticable"], quote := "based on the fair market value" },
-        { kind := .duty, who := "APHIS official appraiser", what := "appraise materials", quote := "Materials will be appraised by an APHIS" },
-        { kind := .effect, who := "compensation for materials disposal", what := "based on claimant verified expenditure documentation", quote := "based on receipts or other documentation" },
-        { kind := .procedure, who := "appraiser and materials owner", what := "report appraisal on APHIS form and sign", quote := "must be reported on forms furnished" },
-        { kind := .procedure, who := "materials owner", what := "sign appraisal before disassembly or destruction", exc := ["owner, APHIS, and State agency agree in writing"], quote := "signed and received by APHIS prior" },
-        { kind := .procedure, who := "claimant, State agency, and APHIS", what := "execute compliance agreement for materials disposal", quote := "must be performed under a compliance agreement" },
-        { kind := .duty, who := "APHIS", what := "review materials disposal claims for allowable expenditure nexus", refs := [⟨UsLaw.Cfr.T9.«s56.5», "", none⟩, ⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "APHIS will review claims for compensation" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.4», "b/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.4», "c", some 9⟩, rules := [{ kind := .procedure, who := "compliance agreement", what := "describe depopulation, disposal, cleaning, and itemized cost estimates", quote := "must set out cost estimates" },
-        { kind := .procedure, who := "claimant", what := "submit completed activity receipts to APHIS within 30 days", when := "within 30 days after quarantine release", quote := "should be submitted to APHIS no later" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s56_5 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s56.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "a", some 0⟩, rules := [{ kind := .power, who := "Cooperating State Agency and APHIS", what := "require destruction of infected or exposed poultry", refs := [⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "may be required to be destroyed" },
-        { kind := .duty, who := "Cooperating State Agency and APHIS", what := "select poultry destruction method based on listed factors", refs := [⟨UsLaw.Cfr.T9.«s56.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s56.5», "a/9", some 9⟩], quote := "will select a method to use" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "b", some 10⟩, rules := [{ kind := .duty, who := "responsible party", what := "dispose of poultry carcasses promptly under State plan", refs := [⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "must be disposed of promptly and efficiently" },
-        { kind := .power, who := "Cooperating State Agency and APHIS", what := "select disposal methods", quote := "Disposal methods will be selected by" },
-        { kind := .duty, who := "personnel", what := "implement and enforce biosecurity procedures for movement", refs := [⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "strict biosecurity procedures must be implemented" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "c/1", some 12⟩, rules := [{ kind := .power, who := "Cooperating State Agency and APHIS", what := "permit controlled marketing of poultry", refs := [⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "may be allowed to move for controlled" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "c/1/i", some 13⟩, rules := [{ kind := .prohibition, who := "transporter", what := "transport poultry to market without State agency approval", refs := [⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "must not be transported to a market" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "c/1/ii", some 14⟩, rules := [{ kind := .duty, who := "flock manager", what := "monitor poultry daily and report flock mortality", quote := "Poultry will be monitored daily for the" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "c/1/iii", some 15⟩, rules := [{ kind := .duty, who := "flock owner", what := "test flock for virus within 7 days before slaughter", when := "within 7 days prior to slaughter", quote := "must be tested for H5/H7 LPAI" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "c/1/iv", some 16⟩, rules := [{ kind := .duty, who := "transporter", what := "avoid other commercial poultry operations on slaughter routes", quote := "Routes to slaughter must avoid other commercial" },
-        { kind := .duty, who := "equipment operator", what := "eliminate virus on load-out equipment and pause 48 hours", when := "48 hours after procedures completed", quote := "must undergo virus elimination procedures and not" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "c/1/v", some 17⟩, rules := [{ kind := .duty, who := "marketer", what := "market controlled marketing flocks last during marketing week", quote := "must be the last poultry marketed" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "c/2", some 18⟩, rules := [{ kind := .effect, who := "poultry moved for controlled marketing", what := "ineligible for indemnity", refs := [⟨UsLaw.Cfr.T9.«s56.3», "", none⟩], quote := "will not be eligible for indemnity" },
-        { kind := .effect, who := "virus elimination costs for controlled marketing", what := "eligible for compensation", refs := [⟨UsLaw.Cfr.T9.«s56.3», "", none⟩], quote := "will be eligible for compensation under" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.5», "d", some 19⟩, rules := [{ kind := .duty, who := "responsible party", what := "clean and disinfect premises, conveyances, and materials", exc := ["materials exceed value or cleaning impracticable"], refs := [⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "must be cleaned and disinfected" },
-        { kind := .permission, who := "owner", what := "destroy and dispose of impracticable or low-value materials", quote := "may be destroyed and disposed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s56_10 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s56.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "a", some 0⟩, rules := [{ kind := .effect, who := "State response plan approval", what := "prerequisite for 100 percent indemnity or compensation", refs := [⟨UsLaw.Cfr.T9.«s56.3», "b", some 4⟩], quote := "In order for poultry owners within a" },
-        { kind := .duty, who := "Official State Agency", what := "develop initial State response and containment plan", quote := "must be developed by the Official State" },
-        { kind := .duty, who := "Cooperating State Agency", what := "participate in developing initial State response plan", cond := ["Official State Agency is different from Cooperating State Agency"], quote := "Cooperating State Agency must also participate" },
-        { kind := .duty, who := "Cooperating State Agency", what := "administer initial State response and containment plan", quote := "must be administered by the Cooperating State" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "a/1", some 1⟩, rules := [{ kind := .duty, who := "initial State response plan", what := "include emergency management committee, meetings, and tribal coordination", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "a/2", some 2⟩, rules := [{ kind := .duty, who := "initial State response plan", what := "include biosecurity plan for owners and audited contractors", refs := [⟨UsLaw.Cfr.T9.«s56.3», "", none⟩], quote := "A biosecurity plan for poultry owners" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "a/3", some 3⟩, rules := [{ kind := .duty, who := "initial State response plan", what := "provide for adequate diagnostic resources", quote := "Provisions for adequate diagnostic resources" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "a/4", some 4⟩, rules := [{ kind := .duty, who := "initial State response plan", what := "contain specific handling and investigation procedures for suspected cases", quote := "Detailed, specific procedures for initial handling" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "a/5", some 5⟩, rules := [{ kind := .duty, who := "initial State response plan", what := "contain test result reporting procedures consulting producers", refs := [⟨UsLaw.Cfr.T9.«s146.13», "", none⟩], quote := "Detailed, specific procedures for reporting test" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "a/6", some 6⟩, rules := [{ kind := .duty, who := "initial State response plan", what := "include strict quarantine measures for index cases", quote := "Detailed, strict quarantine measures for presumptive" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "a/7", some 7⟩, rules := [{ kind := .duty, who := "initial State response plan", what := "include provisions for developing flock plans", quote := "Provisions for developing flock plans for" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "a/8", some 8⟩, rules := [{ kind := .duty, who := "initial State response plan", what := "include detailed plans for flock and materials disposal", quote := "Detailed plans for disposal of infected" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "a/9", some 9⟩, rules := [{ kind := .duty, who := "initial State response plan", what := "include cleaning, disinfection, repopulation, and monitoring plans", quote := "Detailed plans for cleaning and disinfection" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "a/10", some 10⟩, rules := [{ kind := .duty, who := "initial State response plan", what := "include provisions for control zones and movement restrictions", quote := "Provisions for appropriate control/monitoring zones" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "a/11", some 11⟩, rules := [{ kind := .duty, who := "initial State response plan", what := "include monitoring provisions in control zones", quote := "Provisions for monitoring activities in control" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "a/12", some 12⟩, rules := [{ kind := .duty, who := "initial State response plan", what := "include written controls and APHIS approval for vaccination", quote := "a written plan for use in" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "a/13", some 13⟩, rules := [{ kind := .duty, who := "initial State response plan", what := "include negative flock quarantine, testing, and controlled marketing", quote := "Plans for H5/H7 LPAI-negative flocks" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "a/14", some 14⟩, rules := [{ kind := .duty, who := "initial State response plan", what := "include public awareness and education programs", quote := "Public awareness and education programs regarding" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.10», "b", some 15⟩, rules := [{ kind := .effect, who := "State", what := "lose avian influenza monitored status during outbreak plus 90 days", when := "during outbreak and 90 days after completion", refs := [⟨UsLaw.Cfr.T9.«s146.24», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s146.44», "a", some 0⟩], quote := "will lose that status during any outbreak" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "a", some 0⟩, rules := [{ kind := .duty, who := "individual or entity required to register", what := "designate an individual as responsible official", quote := "must designate an individual to be the responsible official" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "responsible official", what := "be approved following AG security risk assessment", quote := "Be approved by the Administrator or the HHS Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "a/2", some 2⟩, rules := [{ kind := .duty, who := "responsible official", what := "be familiar with part requirements", quote := "Be familiar with the requirements of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "a/3", some 3⟩, rules := [{ kind := .duty, who := "responsible official", what := "have authority and responsibility to act on entity's behalf", quote := "Have authority and responsibility to act" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "a/4", some 4⟩, rules := [{ kind := .duty, who := "responsible official", what := "ensure compliance with part requirements", quote := "Ensure compliance with the requirements of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "a/5", some 5⟩, rules := [{ kind := .duty, who := "responsible official", what := "have physical presence at registered entity and respond to incidents", quote := "Have a physical (and not merely a telephonic" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "a/6", some 6⟩, rules := [{ kind := .duty, who := "responsible official", what := "ensure annual registered space inspections, document results, and correct deficiencies", quote := "Ensure that annual inspections are conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "a/7", some 7⟩, rules := [{ kind := .duty, who := "responsible official", what := "ensure individuals receive OIG hotlines contact info for anonymous reporting", quote := "Ensure that individuals are provided the contact information" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "a/8", some 8⟩, rules := [{ kind := .duty, who := "responsible official", what := "investigate validated inactivation failures or failures to remove viable agent", quote := "Investigate to determine the reason for any failure" },
+        { kind := .duty, who := "responsible official", what := "report immediately to APHIS or CDC unresolved deviation or failure", cond := ["unable to determine cause or reports received after movement"], quote := "must report immediately by telephone or email" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "a/9", some 9⟩, rules := [{ kind := .duty, who := "responsible official", what := "review and revise validated inactivation procedures or removal methods", when := "annually or after PI change, method change, or failure", quote := "Review, and revise as necessary, each of" },
+        { kind := .duty, who := "responsible official", what := "document review and conduct training if methods or testing change", quote := "review must be documented and training must be conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "b", some 10⟩, rules := [{ kind := .permission, who := "entity", what := "designate alternate responsible officials acting in official's absence", quote := "may designate one or more individuals to serve" },
+        { kind := .duty, who := "alternate responsible official", what := "have authority and control to ensure regulatory compliance", quote := "must have the authority and control to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "c", some 11⟩, rules := [{ kind := .duty, who := "responsible official", what := "report identification and final disposition of diagnostic/verification specimen agents", quote := "must report the identification and final disposition of any select agent" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "c/1", some 12⟩, rules := [{ kind := .duty, who := "responsible official", what := "report listed agents immediately by telephone, fax, or email", quote := "must be immediately reported by telephone, facsimile, or email" },
+        { kind := .procedure, who := "responsible official", what := "report final disposition via Form 4 within 7 days and retain 3 years", amt := "7 days, 3 years", quote := "final disposition of the agent or toxin must be reported" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "c/2", some 13⟩, rules := [{ kind := .procedure, who := "responsible official", what := "report identification and disposition via Form 4 within 7 days", amt := "7 days, 3 years", quote := "APHIS/CDC Form 4 must be submitted within 7 calendar days" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "c/3", some 14⟩, rules := [{ kind := .effect, who := "responsible official", what := "subject to less stringent reporting in emergencies, outbreaks, or endemic areas", quote := "Less stringent reporting may be required" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s121.9», "d", some 15⟩, rules := [{ kind := .procedure, who := "responsible official", what := "report proficiency testing agents on Form 4 within 90 days", amt := "90 days, 3 years", quote := "APHIS/CDC Form 4 must be submitted within 90 calendar days" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s56_6 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s56.6»,
+noncomputable def c_s122_1 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s122.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s56.6», "", none⟩, rules := [{ kind := .procedure, who := "claimant", what := "present specified claims on APHIS form to authorized personnel", refs := [⟨UsLaw.Cfr.T9.«s56.6», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s56.6», "c", some 2⟩], quote := "Claims for the following must be documented" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.6», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.6», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.6», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T9.«s122.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s122.1», "a", some 0⟩, rules := [{ kind := .definition, who := "Department", what := "U.S. Department of Agriculture", quote := "Department. The U.S. Department of Agriculture." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s122.1», "b", some 1⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture or authorized delegate", quote := "Secretary of Agriculture of the United" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s122.1», "c", some 2⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of APHIS or person authorized to act", quote := "Administrator, Animal and Plant Health Inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s122.1», "d", some 3⟩, rules := [{ kind := .definition, who := "Organisms", what := "cultures or collections introducing or disseminating contagious animal diseases", quote := "All cultures or collections of organisms" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s122.1», "e", some 4⟩, rules := [{ kind := .definition, who := "Vectors", what := "animals treated or inoculated with organisms or diseased or infected", quote := "All animals (including poultry) such as" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s122.1», "f", some 5⟩, rules := [{ kind := .definition, who := "Permittee", what := "US resident or business issued permit to import or transport", quote := "person who resides in the United" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s122.1», "g", some 6⟩, rules := [{ kind := .definition, who := "Person", what := "any individual, firm, partnership, corporation, company, society, association, or entity", quote := "Any individual, firm, partnership, corporation," }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s56_7 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s56.7»,
+noncomputable def c_s122_2 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s122.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s56.7», "", none⟩, rules := [{ kind := .procedure, who := "claimant", what := "present destroyed poultry or egg indemnity claim on forms", quote := "any claim for indemnity must be presented" },
-        { kind := .duty, who := "owner of poultry or eggs", what := "certify whether poultry or eggs are subject to mortgage", quote := "The owner of the poultry or eggs" },
-        { kind := .procedure, who := "owner and mortgagee", what := "sign APHIS form consenting to specified payee", cond := ["owner states there is a mortgage"], quote := "owner and each person holding a mortgage" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s122.2», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "import or transport organisms or vectors between States without Secretary's permit", exc := ["import permit issued under part 102", "produced at establishments licensed under part 102"], quote := "No organisms or vectors shall be" }] }],
     worded := [none] }
 
-noncomputable def c_s56_8 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s56.8»,
+noncomputable def c_s122_3 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s122.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s56.8», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "pay indemnity claims to contract grower or care party", refs := [⟨UsLaw.Cfr.T9.«s56.8», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s56.8», "a/2", some 2⟩], quote := "the Administrator shall pay claims to any" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.8», "a/1", some 1⟩, rules := [{ kind := .effect, who := "daily contract rate", what := "divide contract value in dollars by contract duration in days", quote := "Divide the value of the contract" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.8», "a/2", some 2⟩, rules := [{ kind := .effect, who := "contractor indemnity amount", what := "multiply daily rate by days of pre-destruction services provided", quote := "Multiply this figure by the time in" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.8», "b/1", some 4⟩, rules := [{ kind := .power, who := "Administrator", what := "pay eligible contractors 100 percent of indemnity amount", cond := ["indemnity provided at 100 percent under § 56.3(b)"], amt := "100%", refs := [⟨UsLaw.Cfr.T9.«s56.3», "b", some 4⟩, ⟨UsLaw.Cfr.T9.«s56.8», "a", some 0⟩], quote := "may pay contractors eligible for indemnity under" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.8», "b/2", some 5⟩, rules := [{ kind := .power, who := "Administrator", what := "pay eligible contractors 25 percent of indemnity amount", cond := ["indemnity provided at 25 percent under § 56.3(b)"], amt := "25%", refs := [⟨UsLaw.Cfr.T9.«s56.3», "b", some 4⟩, ⟨UsLaw.Cfr.T9.«s56.8», "a", some 0⟩], quote := "may pay contractors eligible for indemnity under" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.8», "c", some 6⟩, rules := [{ kind := .effect, who := "contract grower indemnity", what := "reduced by payments already received from owner under contract", quote := "will be reduced by the amount of" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.8», "d", some 7⟩, rules := [{ kind := .effect, who := "poultry or egg owner indemnity", what := "difference between grower indemnity and total allowable indemnity", quote := "difference between the indemnity paid to the" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.8», "e", some 8⟩, rules := [{ kind := .power, who := "APHIS", what := "use alternate indemnity determination method deemed appropriate", cond := ["method in paragraph (a) is impractical"], refs := [⟨UsLaw.Cfr.T9.«s56.8», "a", some 0⟩], quote := "APHIS may use any other method" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s56_9 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s56.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s56.9», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Department", what := "allow poultry destruction claims without signed appraisal agreement", refs := [⟨UsLaw.Cfr.T9.«s56.4», "a", some 0⟩], quote := "Department will not allow claims arising" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.9», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Department", what := "allow poultry destruction claims without signed future-maintenance agreement", refs := [⟨UsLaw.Cfr.T9.«s56.9», "b", some 1⟩], quote := "Department will not allow claims arising" },
-        { kind := .effect, who := "noncompliant person", what := "ineligible for indemnity and compensation under part 56", quote := "will not be eligible to receive indemnity" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s56.9», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Department", what := "allow claims if poultry moved or infected noncompliantly", quote := "Department will not allow claims arising" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s70_1 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s70.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s70.1», "", none⟩, rules := [{ kind := .effect, who := "Uniform Rules of Practice", what := "apply to adjudicatory administrative proceedings under specified Acts", quote := "are the Rules of Practice applicable" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s122.3», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "issue permit for importation or transportation of organisms or vectors", cond := ["proper safeguards are set up to protect public"], quote := "Secretary may issue, at his discretion," }] }],
     worded := [none] }
 
-noncomputable def c_s70_10 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s70.10»,
+noncomputable def c_s122_4 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s122.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s70.10», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "enter into stipulation prior to issuing complaint", when := "prior to complaint issuance", refs := [⟨UsLaw.Cfr.T9.«s70.1», "", none⟩, ⟨UsLaw.Cfr.T9.«s70.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s70.10», "a/3", some 3⟩], quote := "may enter into a stipulation with" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s70.10», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s70.10», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s70.10», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s70.10», "b", some 4⟩, rules := [{ kind := .effect, who := "stipulated penalty amount", what := "irrelevant to post-complaint assessment if unpaid within deadline", cond := ["penalty not paid within designated time"], quote := "shall not be relevant in any respect" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s71_1 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.1», "", none⟩, rules := [{ kind := .definition, who := "Accredited veterinarian", what := "veterinarian approved to perform official animal health work", quote := "" },
-        { kind := .definition, who := "Administrator", what := "Administrator of APHIS or any authorized designee", quote := "" },
-        { kind := .definition, who := "Animal and Plant Health Inspection Service", what := "APHIS of the United States Department of Agriculture", quote := "" },
-        { kind := .definition, who := "Animal identification number (AIN)", what := "15-digit official numbering system identifying individual animals", quote := "" },
-        { kind := .prohibition, who := "any person", what := "not apply 840 AIN to foreign-born animals", quote := "" },
-        { kind := .definition, who := "APHIS representative", what := "individual employed by APHIS authorized to perform function", quote := "" },
-        { kind := .definition, who := "Approved laboratory", what := "laboratory approved by Administrator for official testing", refs := [⟨UsLaw.Cfr.T9.«s71.22», "", none⟩], quote := "" },
-        { kind := .definition, who := "Approved livestock facility", what := "supervised premises where livestock assemble approved under § 71.20", refs := [⟨UsLaw.Cfr.T9.«s71.20», "", none⟩], quote := "" },
-        { kind := .definition, who := "Area veterinarian in charge", what := "APHIS veterinary official supervising animal health work in State", quote := "" },
-        { kind := .definition, who := "Breeding sheep and goats", what := "sexually intact sheep or goat not moving directly to slaughter", quote := "" },
-        { kind := .definition, who := "Breeder swine", what := "sexually intact swine over 6 months of age", quote := "" },
-        { kind := .definition, who := "Commingling", what := "mixing or assembling swine from different premises without dividers", quote := "" },
-        { kind := .definition, who := "Consistent States", what := "States listed as consistent in § 79.1 meeting standards", refs := [⟨UsLaw.Cfr.T9.«s79.1», "", none⟩, ⟨UsLaw.Cfr.T9.«s79.6», "", none⟩], quote := "" },
-        { kind := .definition, who := "Department", what := "United States Department of Agriculture", quote := "" },
-        { kind := .definition, who := "Feeder swine", what := "swine under 6 months not slaughter swine", quote := "" },
-        { kind := .definition, who := "Flock-based number system", what := "system combining flock identification number with producer livestock numbering", quote := "" },
-        { kind := .definition, who := "Flock identification number (FIN)", what := "unique number assigned by animal health authority to animal group", quote := "" },
-        { kind := .definition, who := "Food Safety and Inspection Service (FSIS)", what := "Food Safety and Inspection Service of USDA", quote := "" },
-        { kind := .definition, who := "Free area", what := "jurisdictions or portions not quarantined by Secretary for disease", quote := "" },
-        { kind := .definition, who := "Group/lot identification number (GIN)", what := "number uniquely identifying unit of animals managed together", quote := "" },
-        { kind := .definition, who := "Horses", what := "horses, asses, mules, ponies, and zebras", quote := "" },
-        { kind := .definition, who := "Inconsistent States", what := "States not included in consistent States list in § 79.1", refs := [⟨UsLaw.Cfr.T9.«s79.1», "", none⟩], quote := "" },
-        { kind := .definition, who := "Interstate", what := "from one State into or through any other State", quote := "" },
-        { kind := .definition, who := "Interstate commerce", what := "commerce between State and outside, or through outside point", quote := "" },
-        { kind := .definition, who := "Interstate swine movement report", what := "document giving notice of cross-State movement in production system", quote := "" },
-        { kind := .definition, who := "Livestock", what := "all farm-raised animals", quote := "" },
-        { kind := .definition, who := "Livestock market", what := "premises where livestock are assembled for sale purposes", quote := "" },
-        { kind := .definition, who := "Move", what := "carrying, shipping, transporting, causing, inducing, or receiving therefor", quote := "" },
-        { kind := .definition, who := "National Animal Health Laboratory Network (NAHLN)", what := "coordinated diagnostic testing partnership of animal health laboratories", quote := "" },
-        { kind := .definition, who := "National Uniform Eartagging System (NUES)", what := "numbering system providing nationally unique identification for each animal", quote := "" },
-        { kind := .definition, who := "Official Brand Inspection Agency", what := "entity authorized by State to administer brand identification laws", quote := "" },
-        { kind := .definition, who := "Official brand inspection certificate", what := "certificate issued by official brand inspection agency for livestock movement", quote := "" },
-        { kind := .definition, who := "Official eartag", what := "tamper-resistant tag bearing official identification number approved by APHIS", quote := "" },
-        { kind := .definition, who := "Official eartag shield", what := "graphic of U.S. Route Shield imprinted with identifier", quote := "" },
-        { kind := .definition, who := "Official identification device or method", what := "Administrator-approved means of applying official identification number", quote := "" },
-        { kind := .definition, who := "Official identification number", what := "unique number associated with animal adhering to approved systems", refs := [⟨UsLaw.Cfr.T9.«s71.1», "1", some 0⟩, ⟨UsLaw.Cfr.T9.«s71.1», "2", some 1⟩, ⟨UsLaw.Cfr.T9.«s71.1», "3", some 2⟩, ⟨UsLaw.Cfr.T9.«s71.1», "4", some 3⟩, ⟨UsLaw.Cfr.T9.«s71.1», "5", some 4⟩], quote := "" },
-        { kind := .definition, who := "Official swine tattoo", what := "tattoo conforming to National Tattoo System identifying swine herd", quote := "" },
-        { kind := .definition, who := "Official testing", what := "Administrator-approved disease status testing by analysts in approved laboratory", quote := "" },
-        { kind := .definition, who := "Person", what := "any individual or legal entity", quote := "" },
-        { kind := .definition, who := "Premises", what := "location where livestock or poultry are housed or kept", quote := "" },
-        { kind := .definition, who := "Premises identification number (PIN)", what := "unique number assigned by animal health authority to distinct premises", quote := "" },
-        { kind := .definition, who := "Purebred registry association", what := "association maintaining purebreeding records for specific swine breed", quote := "" },
-        { kind := .definition, who := "Quarantined area", what := "jurisdictions or portions quarantined by Secretary for communicable animal disease", quote := "" },
-        { kind := .definition, who := "Slaughter swine", what := "swine sold or moved for slaughter purposes only", quote := "" },
-        { kind := .definition, who := "State", what := "any State, DC, Puerto Rico, Northern Mariana Islands, territory", quote := "" },
-        { kind := .definition, who := "State animal health official", what := "State official responsible for disease control and eradication programs", quote := "" },
-        { kind := .definition, who := "State representative", what := "individual employed in animal health work authorized by State", quote := "" },
-        { kind := .definition, who := "Swine production health plan", what := "written agreement designed to maintain swine health across production premises", quote := "" },
-        { kind := .definition, who := "Swine production system", what := "enterprise consisting of multiple connected production sites", quote := "" },
-        { kind := .definition, who := "Swine production system accredited veterinarian", what := "accredited veterinarian named in plan who performs inspections and duties", quote := "" },
-        { kind := .definition, who := "Tick infested", what := "infested with specified Boophilus or Rhipicephalus ticks", quote := "" },
-        { kind := .definition, who := "United States", what := "all of the States", quote := "" },
-        { kind := .definition, who := "United States Department of Agriculture (USDA) approved backtag", what := "APHIS-issued backtag providing temporary unique identification for animal", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.1», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.1», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.1», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.1», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.1», "5", some 4⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s71_10 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.10», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.10», "a/1", some 1⟩, rules := [{ kind := .permission, who := "person disinfecting", what := "use cresylic disinfectant at 4 fluid ounces per gallon", amt := "4 fl oz to 1 gal water", quote := "“Cresylic disinfectant” in the proportion of" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.10», "a/2", some 2⟩, rules := [{ kind := .permission, who := "person disinfecting", what := "use liquefied phenol at 6 fluid ounces per gallon", amt := "6 fl oz to 1 gal water", quote := "Liquefied phenol (U.S.P. strength 87" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.10», "a/3", some 3⟩, rules := [{ kind := .permission, who := "person disinfecting", what := "use chlorinated lime at 1 pound to 3 gallons", amt := "1 lb to 3 gal water", quote := "Chlorinated lime (U.S.P. strength, 30" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.10», "a/4", some 4⟩, rules := [{ kind := .permission, who := "person disinfecting", what := "use sodium hydroxide solution at specified proportions", amt := "1 lb per 6 gal water", quote := "Sodium hydroxide (Lye) prepared in" },
-        { kind := .duty, who := "person using sodium hydroxide", what := "keep acid solution readily available", quote := "An acid solution such as vinegar" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.10», "a/5", some 5⟩, rules := [{ kind := .permission, who := "person disinfecting", what := "use FIFRA-registered tuberculocidal disinfectants according to label", exc := ["foreign animal disease outbreak without Administrator approval"], quote := "Disinfectants which are registered under the" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.10», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.10», "b/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturer of cresylic disinfectant", what := "obtain APHIS permission by submitting sample, formula, and guaranty", quote := "The manufacturer thereof shall have obtained" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.10», "b/2", some 8⟩, rules := [{ kind := .duty, who := "manufacturer or distributor", what := "bear distinctive trade name and manufacturer or distributor name", quote := "To prevent confusion, the product of" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.10», "b/3", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conform product to Administrator composition and performance specifications", quote := "The product shall at all times" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s71_11 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.11», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.11», "a", some 0⟩, rules := [{ kind := .effect, who := "cresylic disinfectant", what := "must remain uniform liquid at 0 C for 3 hours", refs := [⟨UsLaw.Cfr.T9.«s71.10», "b/3", some 9⟩], quote := "The product shall remain a uniform" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.11», "b", some 1⟩, rules := [{ kind := .effect, who := "cresylic disinfectant", what := "must dissolve completely in 30 parts water within 2 minutes", refs := [⟨UsLaw.Cfr.T9.«s71.10», "b/3", some 9⟩], quote := "The product shall dissolve completely in" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.11», "c", some 2⟩, rules := [{ kind := .effect, who := "cresylic disinfectant", what := "must contain <=25% inerts, <=0.5% excess alkali, >=21% soap", amt := "<=25% inerts; <=0.5% alkali; >=21% soap", refs := [⟨UsLaw.Cfr.T9.«s71.10», "b/3", some 9⟩], quote := "The product shall contain not more" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.11», "d", some 3⟩, rules := [{ kind := .effect, who := "cresylic disinfectant", what := "must contain 50-53% total phenols and <5% benzophenol", amt := "50% to 53% phenols; <5% benzophenol", refs := [⟨UsLaw.Cfr.T9.«s71.10», "b/3", some 9⟩], quote := "The product shall contain not less" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.11», "e", some 4⟩, rules := [{ kind := .procedure, who := "testing entity", what := "determine compliance using USDA Bulletin 1308 methods", refs := [⟨UsLaw.Cfr.T9.«s71.11», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s71.11», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s71.11», "c", some 2⟩, ⟨UsLaw.Cfr.T9.«s71.11», "d", some 3⟩], quote := "The methods of determining compliance with" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.11», "f", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use any suitable glyceride, fat acid, or resin acid", refs := [⟨UsLaw.Cfr.T9.«s71.11», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s71.11», "b", some 1⟩], quote := "Any suitable glyceride, fat acid," }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s71_12 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.12», "a", some 0⟩, rules := [{ kind := .permission, who := "person disinfecting", what := "use sodium orthophenylphenate for premises infected with tuberculosis", amt := ">=1 lb to 12 gal water", quote := "A permitted brand of sodium orthophenylphenate" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.12», "b", some 1⟩, rules := [{ kind := .duty, who := "person applying solution", what := "apply solution at 60 F or heat to 120 F", amt := ">=60 F or heated to 120 F", quote := "It is absolutely necessary that the" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s122.4», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "formally suspend or revoke permit after hearing opportunity", cond := ["failure to observe safeguards or risk of animal disease dissemination"], quote := "may be formally suspended or revoked" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s122.4», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "informally suspend permit without hearing pending formal proceedings", cond := ["wilfulness or required by public health interest or safety"], refs := [⟨UsLaw.Cfr.T9.«s122.4», "a", some 0⟩], quote := "may without hearing informally suspend such" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s71_13 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.13»,
+noncomputable def c_s123_1 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s123.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.13», "", none⟩, rules := [{ kind := .duty, who := "person having control of transportation", what := "stop transportation in transit for inspection when directed", quote := "All persons and corporations having control" },
-        { kind := .duty, who := "person having control of transportation", what := "cease movement upon order unless compliant with regulations", cond := ["animals found infected or exposed"], quote := "cease the carriage, transportation, or moving" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s123.1», "", none⟩, rules := [{ kind := .effect, who := "Uniform Rules of Practice", what := "apply to adjudicatory administrative proceedings under Virus-Serum-Toxin Act", quote := "Uniform Rules of Practice for the" }] }],
     worded := [none] }
 
-noncomputable def c_s71_14 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.14»,
+noncomputable def c_s124_1 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s124.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.14», "", none⟩, rules := [{ kind := .procedure, who := "Secretary of Agriculture", what := "ascertain value and compensate for slaughtered animals", cond := ["purchase authorized and appropriation available"], quote := "the value of the animals, including" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s124.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "APHIS", what := "set procedures and responsibilities for reviewing patent term extension applications", refs := [⟨UsLaw.Cfr.T9.«s124.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s124.1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s124.1», "a/3", some 3⟩, ⟨UsLaw.Cfr.T9.«s124.1», "a/4", some 4⟩, ⟨UsLaw.Usc.T35.«s156», "", none⟩], quote := "sets forth procedures and requirements for" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.1», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.1», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.1», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.1», "b", some 5⟩, rules := [{ kind := .purpose, who := "regulations in this part", what := "designed for use with PTO patent term extension regulations", refs := [⟨UsLaw.Cfr.T37.«s1.710», "", none⟩, ⟨UsLaw.Cfr.T37.«s1.791», "", none⟩], quote := "regulations in this part are designed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s124_10 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s124.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s124.10», "", none⟩, rules := [{ kind := .duty, who := "APHIS", what := "assist PTO in determining biological product patent term extension eligibility", refs := [⟨UsLaw.Cfr.T9.«s124.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s124.10», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s124.10», "a/3", some 3⟩, ⟨UsLaw.Cfr.T9.«s124.10», "a/4", some 4⟩], quote := "APHIS will assist PTO in" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.10», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.10», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.10», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.10», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.10», "b", some 5⟩, rules := [{ kind := .duty, who := "APHIS", what := "notify PTO in writing, send copy to applicant, and make available", quote := "APHIS will notify PTO of its" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s124_2 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s124.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s124.2», "", none⟩, rules := [{ kind := .definition, who := "Animal and Plant Health Inspection Service", what := "agency in Department of Agriculture licensing veterinary biological products", quote := "agency in the Department of Agriculture" },
+        { kind := .definition, who := "Applicant", what := "person submitting patent term extension application under 35 U.S.C. 156", refs := [⟨UsLaw.Usc.T35.«s156», "", none⟩], quote := "Any person who submits an application" },
+        { kind := .definition, who := "Due diligence petition", what := "petition submitted under § 124.30", refs := [⟨UsLaw.Cfr.T9.«s124.30», "", none⟩], quote := "petition submitted under § 124.30 of" },
+        { kind := .definition, who := "Informal hearing", what := "hearing not subject to 5 U.S.C. 554, 556, 557 conducted under 21 U.S.C. 321(x)", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩, ⟨UsLaw.Usc.T5.«s556», "", none⟩, ⟨UsLaw.Usc.T5.«s557», "", none⟩, ⟨UsLaw.Usc.T21.«s321», "x", some 61⟩], quote := "hearing that is not subject to" },
+        { kind := .definition, who := "License applicant", what := "person submitting application to APHIS for US Veterinary Biological Product License", quote := "submits an application to the Animal" },
+        { kind := .definition, who := "Patent", what := "patent issued by Patent and Trademark Office", quote := "patent issued by the Patent and" },
+        { kind := .definition, who := "Person", what := "any individual or entity or agent officer or employee thereof", quote := "Any individual, firm, partnership, corporation," },
+        { kind := .definition, who := "PTO", what := "Patent and Trademark Office of Department of Commerce", quote := "Patent and Trademark Office of the" }] }],
     worded := [none] }
 
-noncomputable def c_s71_15 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.15»,
+noncomputable def c_s124_20 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s124.20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.15», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "move livestock or poultry interstate from quarantined area without compliance", quote := "No livestock or poultry shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s71_16 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.16», "a", some 0⟩, rules := [{ kind := .duty, who := "person presenting animals for inspection", what := "provide assistance and restraining facilities without interference", quote := "assistance and proper facilities for restraining" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.16», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.16», "b/1", some 2⟩, rules := [{ kind := .duty, who := "shipper", what := "deliver writing to carrier upon shipment", cond := ["shipment by common carrier issuing billing"], refs := [⟨UsLaw.Cfr.T9.«s71.16», "b", some 1⟩], quote := "said certificate, statement, test chart," },
-        { kind := .duty, who := "common carrier", what := "attach writing to billing, accompany shipment, and file billing", cond := ["shipment by common carrier issuing billing"], refs := [⟨UsLaw.Cfr.T9.«s71.16», "b", some 1⟩], quote := "and be by such carrier attached" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.16», "b/2", some 3⟩, rules := [{ kind := .duty, who := "shipper", what := "accompany animals with writing and deliver to consignee or purchaser", cond := ["shipment not by billing common carrier"], refs := [⟨UsLaw.Cfr.T9.«s71.16», "b", some 1⟩], quote := "In case of such movement otherwise" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s124.20», "a", some 0⟩, rules := [{ kind := .procedure, who := "APHIS", what := "determine regulatory review period by summing lengths of review phases", refs := [⟨UsLaw.Cfr.T9.«s124.20», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s124.20», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s1.779», "", none⟩], quote := "determine a product's regulatory review period" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.20», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.20», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.20», "b", some 3⟩, rules := [{ kind := .definition, who := "initially submitted", what := "date application contains sufficient information to commence review", quote := "initially submitted” on the date it" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s71_17 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.17»,
+noncomputable def c_s124_21 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s124.21»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.17», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "offer, accept, or transport dead animals in car with live animals", scope := "interstate", quote := "No dead poultry or other animals" }] }],
-    worded := [none] }
-
-noncomputable def c_s71_19 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not sell transport or handle swine in interstate commerce", exc := ["each swine identified at first applicable trigger"], refs := [⟨UsLaw.Cfr.T9.«s71.19», "c", some 17⟩, ⟨UsLaw.Cfr.T9.«s71.19», "g", some 37⟩, ⟨UsLaw.Cfr.T9.«s71.19», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T9.«s71.19», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T9.«s71.19», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T9.«s71.19», "a/1/iv", some 5⟩], quote := "no swine may be sold, transported" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "a/2", some 6⟩, rules := [{ kind := .duty, who := "anyone", what := "identify swine with approved means and maintain while in commerce", refs := [⟨UsLaw.Cfr.T9.«s71.19», "b", some 8⟩], quote := "The identification shall be by means" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "a/3", some 7⟩, rules := [{ kind := .duty, who := "each person handling swine", what := "bear responsibility for identification of swine", quote := "is responsible for the identification of" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "b/1", some 9⟩, rules := [{ kind := .definition, who := "approved means of swine identification", what := "official eartags when used on any swine", quote := "Official eartags, when used on any swine" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "b/2", some 10⟩, rules := [{ kind := .definition, who := "approved means of swine identification", what := "USDA-approved backtag on swine moving to slaughter", quote := "United States Department of Agriculture (USDA) approved" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "b/3", some 11⟩, rules := [{ kind := .definition, who := "approved means of swine identification", what := "official swine tattoos on slaughter swine authorized by Administrator", quote := "Official swine tattoos, when used on swine" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "b/4", some 12⟩, rules := [{ kind := .definition, who := "approved means of swine identification", what := "4-character tattoos on slaughter swine except sows and boars", refs := [⟨UsLaw.Cfr.T9.«s78.33», "", none⟩], quote := "Tattoos of at least 4-characters when" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "b/5", some 13⟩, rules := [{ kind := .definition, who := "approved means of swine identification", what := "ear notching recorded in purebred registry association book", quote := "Ear notching when used on any swine" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "b/6", some 14⟩, rules := [{ kind := .definition, who := "approved means of swine identification", what := "ear or inner flank tattoos recorded in swine registry", quote := "Tattoos on the ear or inner flank" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "b/7", some 15⟩, rules := [{ kind := .definition, who := "approved means of swine identification", what := "premises ID eartag or tattoo for slaughter or feeder swine", quote := "an eartag or tattoo bearing the premises" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "b/8", some 16⟩, rules := [{ kind := .definition, who := "approved means of swine identification", what := "any other official identification device or method Administrator approves", quote := "Any other official identification device or method" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "c", some 17⟩, rules := [{ kind := .exemption, who := "swine kept as a group", what := "exempt from individual identification in interstate commerce", cond := ["born and raised same premises and slaughtered direct"], refs := [⟨UsLaw.Cfr.T9.«s71.19», "c/1", some 18⟩, ⟨UsLaw.Cfr.T9.«s71.19», "c/2", some 19⟩, ⟨UsLaw.Cfr.T9.«s71.19», "c/3", some 20⟩, ⟨UsLaw.Cfr.T9.«s71.19», "c/4", some 21⟩, ⟨UsLaw.Cfr.T9.«s71.19», "c/5", some 22⟩], quote := "not required to be individually identified" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "c/1", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "c/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "c/3", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "c/4", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "c/5", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "d", some 23⟩, rules := [{ kind := .procedure, who := "State official or AVIC", what := "assign serial numbers for backtags tattoos or eartags", quote := "Serial numbers of United States Department of" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "d/1", some 24⟩, rules := [{ kind := .duty, who := "persons assigned serial numbers", what := "record applied serial numbers, premises address, and owner info", refs := [⟨UsLaw.Cfr.T9.«s71.19», "d/1/i", some 25⟩, ⟨UsLaw.Cfr.T9.«s71.19», "d/1/ii", some 26⟩, ⟨UsLaw.Cfr.T9.«s71.19», "d/1/iii", some 27⟩, ⟨UsLaw.Cfr.T9.«s71.19», "d/1/iv", some 28⟩], quote := "Record the following information on a document" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "d/1/i", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "d/1/ii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "d/1/iii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "d/1/iv", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "d/2", some 29⟩, rules := [{ kind := .duty, who := "persons assigned serial numbers", what := "maintain identification records at place of business for 2 years", amt := "2 years", quote := "Maintain these records at the person's place" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "d/3", some 30⟩, rules := [{ kind := .duty, who := "persons assigned serial numbers", what := "make records available for USDA inspection during business hours", quote := "Make these records available for inspection and" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "e/1", some 32⟩, rules := [{ kind := .duty, who := "each person handling swine", what := "keep interstate handling and transfer records with identification details", refs := [⟨UsLaw.Cfr.T9.«s71.19», "e/1/i", some 33⟩, ⟨UsLaw.Cfr.T9.«s71.19», "e/1/ii", some 34⟩], quote := "must keep records relating to the transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "e/1/i", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "e/1/ii", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "e/2", some 35⟩, rules := [{ kind := .duty, who := "each person keeping records", what := "maintain records 2 years or longer and make available", amt := "2 years", quote := "Each person required to keep records under" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "f", some 36⟩, rules := [{ kind := .prohibition, who := "any person", what := "not remove or tamper with approved swine identification", exc := ["at slaughter as provided in 9 CFR 309.16(e)"], refs := [⟨UsLaw.Cfr.T9.«s309.16», "e", some 21⟩], quote := "No person may remove or tamper with" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "g", some 37⟩, rules := [{ kind := .exemption, who := "swine in production system", what := "exempt from individual interstate identification under specified conditions", refs := [⟨UsLaw.Cfr.T9.«s71.19», "g/1", some 38⟩, ⟨UsLaw.Cfr.T9.«s71.19», "g/2", some 39⟩, ⟨UsLaw.Cfr.T9.«s71.19», "g/3", some 40⟩, ⟨UsLaw.Cfr.T9.«s71.19», "g/4", some 41⟩, ⟨UsLaw.Cfr.T9.«s71.19», "g/5", some 44⟩, ⟨UsLaw.Cfr.T9.«s71.19», "g/6", some 45⟩, ⟨UsLaw.Cfr.T9.«s71.19», "g/7", some 46⟩, ⟨UsLaw.Cfr.T9.«s71.19», "g/8", some 47⟩], quote := "are not required to be individually identified" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "g/1", some 38⟩, rules := [{ kind := .duty, who := "producer", what := "move swine interstate only to premises under valid health plan", quote := "The swine may be moved interstate only" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "g/2", some 39⟩, rules := [{ kind := .duty, who := "swine production system", what := "operate under valid health plan agreed to by both States", quote := "The swine production system must operate under" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "g/3", some 40⟩, rules := [{ kind := .duty, who := "producer", what := "inspect swine free from communicable disease within 30 days", when := "within 30 days prior to movement", quote := "The swine must have been found free" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "g/4", some 41⟩, rules := [{ kind := .duty, who := "producer", what := "deliver interstate movement report to accredited vet and State officials", when := "prior to the movement of any swine", refs := [⟨UsLaw.Cfr.T9.«s71.19», "g/4/i", some 42⟩, ⟨UsLaw.Cfr.T9.«s71.19», "g/4/ii", some 43⟩], quote := "Prior to the movement of any swine" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "g/4/i", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "g/4/ii", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "g/5", some 44⟩, rules := [{ kind := .prohibition, who := "receiving premises", what := "not commingle swine preventing identification of sending premises", quote := "The receiving premises must not commingle swine" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "g/6", some 45⟩, rules := [{ kind := .duty, who := "each premises", what := "maintain traceability records and health plans for 3 years", amt := "3 years", quote := "Each premises must maintain, for 3 years" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "g/7", some 46⟩, rules := [{ kind := .duty, who := "each premises", what := "allow APHIS and State officials access to premises upon request", quote := "Each premises must allow APHIS representatives and" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "g/8", some 47⟩, rules := [{ kind := .duty, who := "each swine production system", what := "send APHIS monthly written summary of interstate movements", when := "once a month", quote := "Once a month, each swine production system" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "h", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "h/1", some 49⟩, rules := [{ kind := .power, who := "State animal health official", what := "cancel State participation in swine production health plan", quote := "A State animal health official may cancel" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "h/2", some 50⟩, rules := [{ kind := .power, who := "swine production system", what := "withdraw premises from plan upon written notice", quote := "A swine production system may withdraw one" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.19», "h/3", some 51⟩, rules := [{ kind := .power, who := "Administrator", what := "cancel swine production health plan with notice and appeal opportunity", quote := "The Administrator may cancel a swine production" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51] }
-
-noncomputable def c_s71_2 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.2», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "quarantine diseased area and restrict interstate animal movement by rule", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s71_20 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.20», "a", some 0⟩, rules := [{ kind := .duty, who := "individual responsible for day-to-day operations", what := "execute specified agreement to qualify for or retain approval", quote := "shall execute the following agreement" },
-        { kind := .duty, who := "livestock facility operator", what := "provide State official and veterinarian sale schedule and changes", quote := "schedule of the facility's sale days" },
-        { kind := .duty, who := "livestock facility operator", what := "ensure designated official is present on all sale days", quote := "shall be on the facility premises" },
-        { kind := .duty, who := "livestock facility operator", what := "grant State and APHIS representatives access during business hours", quote := "shall be granted access to the facility" },
-        { kind := .duty, who := "livestock facility operator", what := "immediately notify designated official of infected or suspect livestock", quote := "shall be immediately notified of the presence" },
-        { kind := .duty, who := "livestock facility operator", what := "hold reactor, suspect, exposed, high-risk livestock in quarantined pens", exc := ["scrapie-exposed non-high-risk sheep", "certified non-pregnant or under 12 months terminal"], quote := "shall be held in quarantined pens" },
-        { kind := .prohibition, who := "livestock facility operator", what := "sell or move diseased, reactor, suspect, exposed, high-risk livestock", exc := ["in accordance with 9 CFR parts 71, 75, 78, 79, 85"], quote := "may be sold at or moved from" },
-        { kind := .duty, who := "livestock facility operator", what := "maintain livestock documents for specified periods and permit review", amt := "2 years poultry/swine; 5 years others", quote := "shall be maintained by the facility" },
-        { kind := .duty, who := "livestock facility operator", what := "ensure all livestock are officially identified prior to entry", quote := "All livestock must be officially identified" },
-        { kind := .duty, who := "livestock facility operator", what := "maintain facility in clean, sanitary condition and perform disinfection", quote := "maintained in a clean and sanitary condition" },
-        { kind := .duty, who := "livestock facility operator", what := "maintain facilities and equipment in good repair with adequate lighting", quote := "maintained in a state of good repair" },
-        { kind := .duty, who := "livestock facility operator", what := "label and clean quarantined pens before non-quarantined use", quote := "Quarantined pens shall be clearly labeled" },
-        { kind := .duty, who := "livestock facility operator", what := "provide adequate drainage and moisture-impervious surfaces in quarantined pens", quote := "Quarantined pens shall have adequate drainage" },
-        { kind := .duty, who := "livestock facility operator", what := "provide electrical outlets at chute area for branding", quote := "Electrical outlets shall be provided at the" },
-        { kind := .duty, who := "livestock facility operator", what := "receive, handle, release cattle and bison per regulations", quote := "Cattle and bison shall be received, handled" },
-        { kind := .duty, who := "livestock facility operator", what := "pen arriving brucellosis cattle/bison in quarantined pens and consign", quote := "placed in quarantined pens and consigned" },
-        { kind := .duty, who := "livestock facility operator", what := "identify, quarantine, and consign classified brucellosis reactor cattle/bison", quote := "Any cattle or bison classified as brucellosis" },
-        { kind := .duty, who := "livestock facility operator", what := "identify, quarantine, and consign classified brucellosis exposed cattle/bison", quote := "identified in accordance with 9 CFR part" },
-        { kind := .duty, who := "livestock facility operator", what := "maintain identity of cattle from Class Free and Class A areas", quote := "The identity of cattle from Class Free" },
-        { kind := .duty, who := "livestock facility operator", what := "maintain identity and separate test-eligible Class B cattle until release", quote := "The identity of cattle from Class B" },
-        { kind := .duty, who := "livestock facility operator", what := "maintain identity and separate test-eligible Class C cattle until release", quote := "The identity of cattle from Class C" },
-        { kind := .duty, who := "livestock facility operator", what := "maintain identity and separate test-eligible quarantined-area cattle until release", quote := "identity of cattle from quarantined areas shall" },
-        { kind := .effect, who := "test-eligible cattle penned with lower class cattle", what := "acquire status of lower class State or area", quote := "have the status of the State or" },
-        { kind := .duty, who := "livestock facility operator", what := "furnish diagnostic laboratory space, secure materials, and provide utilities", quote := "Laboratory space shall be furnished and maintained" },
-        { kind := .duty, who := "livestock facility operator", what := "receive, handle, and release swine per regulations", quote := "Swine shall be received, handled, and released" },
-        { kind := .duty, who := "livestock facility operator", what := "provide imperviously surfaced pens, alleys, and rings for swine", quote := "handling swine shall be imperviously surfaced" },
-        { kind := .prohibition, who := "livestock facility operator", what := "handle slaughter swine on feeder/breeder days", exc := ["physically separated", "or areas cleaned and disinfected before use"], quote := "Slaughter swine may be handled only on" },
-        { kind := .prohibition, who := "livestock facility operator", what := "allow feeder/breeder swine over 72 hours or slaughter swine over 120", amt := "72 hours feeder/breeder; 120 hours slaughter", quote := "may remain in the livestock facility for" },
-        { kind := .duty, who := "livestock facility operator", what := "keep feeder swine separate and apart from other swine", quote := "Feeder swine shall be kept separate and" },
-        { kind := .prohibition, who := "livestock facility operator", what := "issue release for slaughter swine", exc := ["consigned for immediate slaughter/market with consignee identified"], quote := "No release shall be issued for the" },
-        { kind := .duty, who := "livestock facility operator", what := "receive, handle, and release horses per regulations", quote := "Horses shall be received, handled, and released" },
-        { kind := .duty, who := "livestock facility operator", what := "place EIA reactor horses in quarantined pens 200 yards away", amt := "200 yards", quote := "placed in quarantined pens at least 200" },
-        { kind := .duty, who := "livestock facility operator", what := "consign accepted EIA reactor horses only to slaughter or home farm", quote := "consigned from the facility only to a" },
-        { kind := .duty, who := "livestock facility operator", what := "maintain an effective fly control program using approved methods", quote := "have in effect a fly control program" },
-        { kind := .duty, who := "livestock facility operator", what := "receive, handle, and release sheep and goats per regulations", quote := "All sheep and goats must be received" },
-        { kind := .duty, who := "livestock facility operator", what := "officially identify sheep and goats and maintain relevant records", quote := "officially identified and relevant records related" },
-        { kind := .duty, who := "livestock facility operator", what := "maintain identity of sheep and goats from consistent/inconsistent States", quote := "from consistent States and inconsistent States must" },
-        { kind := .duty, who := "livestock facility operator", what := "maintain non-qualifying intact animals in separated enclosures from breeding animals", exc := ["arrived in same consignment and separated prior to sale"], quote := "maintained in separated enclosures at all times" },
-        { kind := .duty, who := "livestock facility operator", what := "hold designated scrapie high-risk, suspect, positive, or exposed goats quarantined", exc := ["non-pregnant slaughter sheep or goats designated exposed/high-risk"], quote := "must be held in quarantined pens while" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.20», "b", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "deny or withdraw approval of a livestock facility", cond := ["facility not maintained and operated per agreement"], refs := [⟨UsLaw.Cfr.T9.«s71.20», "a", some 0⟩], quote := "may deny or withdraw the approval of" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.20», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "inform operator of denial reasons and grant or deny appeal", refs := [⟨UsLaw.Cfr.T9.«s71.20», "b/1", some 2⟩], quote := "will be informed of the reasons for" },
-        { kind := .right, who := "livestock facility operator", what := "appeal approval denial in writing within 10 days of notice", when := "within 10 days after receiving notification", refs := [⟨UsLaw.Cfr.T9.«s71.20», "b/1", some 2⟩], quote := "may appeal the decision in writing to" },
-        { kind := .duty, who := "Administrator", what := "hold hearing to resolve conflict as to any material fact", cond := ["conflict as to any material fact exists"], refs := [⟨UsLaw.Cfr.T9.«s71.20», "b/1", some 2⟩], quote := "a hearing will be held to resolve" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.20», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "inform operator of reasons before withdrawing approval", refs := [⟨UsLaw.Cfr.T9.«s71.20», "b/2", some 3⟩], quote := "will be informed of the reasons for" },
-        { kind := .right, who := "livestock facility operator", what := "appeal proposed withdrawal in writing within 10 days of notice", when := "within 10 days after being informed", refs := [⟨UsLaw.Cfr.T9.«s71.20», "b/2", some 3⟩], quote := "may appeal the proposed withdrawal in writing" },
-        { kind := .duty, who := "Administrator", what := "grant or deny withdrawal appeal in writing promptly", refs := [⟨UsLaw.Cfr.T9.«s71.20», "b/2", some 3⟩], quote := "grant or deny the appeal in writing" },
-        { kind := .effect, who := "withdrawal of approval", what := "becomes effective pending proceeding if necessary for public health or safety", refs := [⟨UsLaw.Cfr.T9.«s71.20», "b/2", some 3⟩], quote := "shall become effective pending final determination" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.20», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Administrator", what := "automatically withdraw approval of livestock facility", cond := ["operator gives notice", "or agreement signatory loses operational responsibility"], refs := [⟨UsLaw.Cfr.T9.«s71.20», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T9.«s71.20», "b/3/ii", some 6⟩], quote := "will be automatically withdrawn by the Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.20», "b/3/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.20», "b/3/ii", some 6⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s124.21», "a", some 0⟩, rules := [{ kind := .duty, who := "APHIS", what := "determine regulatory review period, notify PTO, applicant, and make publicly available", when := "not later than 30 days after receipt", quote := "APHIS shall determine the regulatory" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.21», "b", some 1⟩, rules := [{ kind := .duty, who := "APHIS", what := "publish notice of regulatory review period determination in Federal Register", refs := [⟨UsLaw.Cfr.T9.«s124.21», "b/1", some 2⟩, ⟨UsLaw.Cfr.T9.«s124.21», "b/2", some 3⟩, ⟨UsLaw.Cfr.T9.«s124.21», "b/3", some 4⟩, ⟨UsLaw.Cfr.T9.«s124.21», "b/4", some 5⟩, ⟨UsLaw.Cfr.T9.«s124.21», "b/5", some 6⟩], quote := "publish a notice of the regulatory" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.21», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.21», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.21», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.21», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.21», "b/5", some 6⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s71_21 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.21»,
+noncomputable def c_s124_22 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s124.22»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not move animals for slaughter except to listed establishments", refs := [⟨UsLaw.Cfr.T9.«s71.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s71.21», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s71.21», "a/3", some 3⟩, ⟨UsLaw.Cfr.T9.«s71.21», "a/4", some 4⟩, ⟨UsLaw.Cfr.T9.«s71.21», "a/5", some 5⟩], quote := "" },
-        { kind := .prohibition, who := "any person", what := "not remove animals from listed establishment premises", exc := ["under APHIS permit and FSIS regulations"], quote := "" },
-        { kind := .prohibition, who := "slaughtering or rendering establishment", what := "not receive interstate livestock or poultry", exc := ["listed by the Administrator"], quote := "" },
-        { kind := .power, who := "Administrator", what := "list establishment deemed not currently needing sample collection", cond := ["establishment agrees to testing, access, and facilities"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "sign agreement meeting listed facility requirements", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "a/2", some 2⟩, rules := [{ kind := .duty, who := "establishment", what := "provide space and equipment for sample collection", refs := [⟨UsLaw.Cfr.T9.«s71.21», "b", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "a/3", some 3⟩, rules := [{ kind := .duty, who := "establishment", what := "allow sampling and processing line access without cost", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "a/4", some 4⟩, rules := [{ kind := .duty, who := "establishment", what := "allow recording animal identification and retaining identification devices", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "a/5", some 5⟩, rules := [{ kind := .duty, who := "establishment", what := "maintain specified animal records", quote := "" },
-        { kind := .duty, who := "establishment", what := "retain poultry and swine documents for 2 years", when := "at least 2 years", quote := "" },
-        { kind := .duty, who := "establishment", what := "retain large livestock documents for 5 years", when := "at least 5 years", quote := "" },
-        { kind := .duty, who := "establishment", what := "permit review and copying of documents during business hours", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "b", some 6⟩, rules := [{ kind := .duty, who := "establishment", what := "provide rent-free office and sample collection space", quote := "" },
-        { kind := .duty, who := "Administrator", what := "inform establishment of required space amount and type", quote := "" },
-        { kind := .exemption, who := "small plants", what := "need not furnish facilities if nearby facilities exist", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "b/1", some 7⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider location, ventilation, and lockers in listing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "b/2", some 8⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider lighting adequacy in listing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "b/3", some 9⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider retaining devices for parts until post-mortem completion", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "b/4", some 10⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider tables, benches, and equipment design in listing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "b/5", some 11⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider cleansing and disinfecting arrangements in listing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "b/6", some 12⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider waste disposal facilities in listing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "c", some 13⟩, rules := [{ kind := .duty, who := "Administrator", what := "give actual notice of sampling to operator", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "c/1", some 14⟩, rules := [{ kind := .duty, who := "Administrator", what := "include anticipated start and end times in notice", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "c/2", some 15⟩, rules := [{ kind := .duty, who := "Administrator", what := "give as much advance notice as possible", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "d", some 16⟩, rules := [{ kind := .power, who := "Administrator", what := "deny or withdraw listing for noncompliance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "d/1", some 17⟩, rules := [{ kind := .procedure, who := "operator of establishment", what := "appeal denial in writing within 10 days", when := "within 10 days after receiving notification", quote := "" },
-        { kind := .duty, who := "Administrator", what := "grant or deny denial appeal in writing promptly", quote := "" },
-        { kind := .duty, who := "Administrator", what := "hold hearing if conflict exists as to material fact", cond := ["conflict as to any material fact"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.21», "d/2", some 18⟩, rules := [{ kind := .procedure, who := "operator of establishment", what := "appeal proposed withdrawal in writing within 10 days", when := "within 10 days after being informed", quote := "" },
-        { kind := .duty, who := "Administrator", what := "grant or deny withdrawal appeal in writing promptly", quote := "" },
-        { kind := .duty, who := "Administrator", what := "hold hearing if conflict exists on withdrawal fact", cond := ["conflict as to any material fact"], quote := "" },
-        { kind := .power, who := "Administrator", what := "make withdrawal effective pending proceeding to protect public", cond := ["necessary to protect public health, interest, safety"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s71_22 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.22», "a", some 0⟩, rules := [{ kind := .duty, who := "State, university, and private laboratories", what := "obtain APHIS approval to conduct official testing", refs := [⟨UsLaw.Cfr.T9.«s71.22», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.22», "b", some 1⟩, rules := [{ kind := .duty, who := "approved laboratories", what := "perform testing in acceptable facilities and permit inspections", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.22», "c", some 2⟩, rules := [{ kind := .duty, who := "laboratories", what := "operate under APHIS-acceptable quality system", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.22», "d", some 3⟩, rules := [{ kind := .duty, who := "laboratories", what := "conduct testing using APHIS-approved assay methods", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.22», "e", some 4⟩, rules := [{ kind := .duty, who := "laboratories", what := "use only trained personnel who passed proficiency tests", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.22», "f", some 5⟩, rules := [{ kind := .duty, who := "approved laboratories", what := "report test results under individualized timeline", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.22», "g/1", some 7⟩, rules := [{ kind := .duty, who := "laboratories", what := "submit completed APHIS application forms to NVSL Director", quote := "" },
-        { kind := .duty, who := "NVSL Director", what := "determine preliminary application acceptability", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.22», "g/2", some 8⟩, rules := [{ kind := .duty, who := "APHIS", what := "inform applicant and provide rationale if denied", quote := "" },
-        { kind := .right, who := "denied applicants", what := "appeal preliminary denial under paragraph (j)", refs := [⟨UsLaw.Cfr.T9.«s71.22», "j", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.22», "g/3", some 9⟩, rules := [{ kind := .duty, who := "NVSL Director", what := "issue final approval when all requirements met", quote := "" },
-        { kind := .right, who := "denied applicants", what := "appeal final denial under paragraph (j)", refs := [⟨UsLaw.Cfr.T9.«s71.22», "j", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.22», "h/1", some 11⟩, rules := [{ kind := .duty, who := "approved laboratories", what := "reapply at least 1 month before expiration", when := "at least 1 month before expiration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.22», "h/2", some 12⟩, rules := [{ kind := .duty, who := "approved laboratories", what := "employ at least one certified individual at all times", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.22», "h/3", some 13⟩, rules := [{ kind := .duty, who := "approved laboratories", what := "perform minimum number of tests to maintain proficiency", quote := "" },
-        { kind := .effect, who := "laboratories", what := "assigned probationary status for failing minimum tests", cond := ["not conducting minimum tests during period"], quote := "" },
-        { kind := .permission, who := "laboratories on probation", what := "continue conducting official testing", quote := "" },
-        { kind := .effect, who := "laboratories", what := "ineligible for renewal if underperforming two consecutive periods", exc := ["exception granted by NVSL Director"], quote := "" },
-        { kind := .effect, who := "laboratory approval", what := "suspended upon changes impacting testing services", quote := "" },
-        { kind := .prohibition, who := "laboratories with suspended status", what := "not approved to conduct official testing", quote := "" },
-        { kind := .procedure, who := "laboratories", what := "restored to approved status upon rectifying noncompliance", quote := "" },
-        { kind := .power, who := "NVSL Director", what := "rescind approval if laboratory fails agreement obligations", quote := "" },
-        { kind := .duty, who := "NVSL Director", what := "issue notice of proposed removal with justification", quote := "" },
-        { kind := .right, who := "laboratories", what := "respond in writing within 30 days", when := "within 30 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.22», "j", some 15⟩, rules := [{ kind := .procedure, who := "laboratory", what := "appeal adverse action in writing within 30 days", when := "within 30 days of receiving decision", quote := "" },
-        { kind := .duty, who := "APHIS", what := "respond to appeals within 60 days", when := "within 60 days of receipt", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 11, some 12, some 13, some 15] }
-
-noncomputable def c_s71_3 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not move interstate animals or poultry affected with specified endemic diseases", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "not move interstate animals or poultry affected with specified foreign diseases", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "c/1", some 3⟩, rules := [{ kind := .permission, who := "any person", what := "move interstate brucellosis reactors in accordance with part 78", cond := ["not tick infested", "not affected with other section diseases"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "c/2", some 4⟩, rules := [{ kind := .permission, who := "any person", what := "move interstate Johne's-positive domestic animals under part 80", cond := ["not tick infested", "not affected with other section diseases"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "c/3", some 5⟩, rules := [{ kind := .permission, who := "any person", what := "move interstate cattle reacting to tuberculin test under § 77.17", cond := ["not tick infested", "not affected with other section diseases"], refs := [⟨UsLaw.Cfr.T9.«s77.17», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "c/4", some 6⟩, rules := [{ kind := .permission, who := "any person", what := "move interstate swine infected with or exposed to pseudorabies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "c/6", some 8⟩, rules := [{ kind := .permission, who := "any person", what := "move interstate designated sheep or goats under part 79 only", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "d/1", some 10⟩, rules := [{ kind := .permission, who := "any person", what := "move diseased livestock interstate for immediate slaughter to inspected establishment", cond := ["certified by authorized official", "not tick infested", "no other section disease"], refs := [⟨UsLaw.Cfr.T9.«s71.3», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "d/2", some 11⟩, rules := [{ kind := .permission, who := "any person", what := "move cattle with slight unopened actinomycosis or actinobacillosis to feedlot", cond := ["certified by authorized official", "not tick infested", "no other named disease"], refs := [⟨UsLaw.Cfr.T9.«s71.3», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "d/3", some 12⟩, rules := [{ kind := .permission, who := "any person", what := "move sheep with contagious ecthyma to feedlot under State permit", cond := ["certified by authorized official", "not tick infested", "no other named disease"], refs := [⟨UsLaw.Cfr.T9.«s71.3», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "d/4", some 13⟩, rules := [{ kind := .permission, who := "any person", what := "move livestock with specified diseases interstate for quarantine under permit", cond := ["certified by authorized official", "not tick infested", "no other named disease"], refs := [⟨UsLaw.Cfr.T9.«s71.3», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "d/5", some 14⟩, rules := [{ kind := .permission, who := "any person", what := "move livestock with treated keratitis or ringworm interstate", cond := ["treated under supervision", "certified by authorized official", "not tick infested", "no other named disease"], refs := [⟨UsLaw.Cfr.T9.«s71.3», "d", some 9⟩, ⟨UsLaw.Cfr.T9.«s71.3», "d/1", some 10⟩, ⟨UsLaw.Cfr.T9.«s71.3», "d/2", some 11⟩, ⟨UsLaw.Cfr.T9.«s71.3», "d/3", some 12⟩, ⟨UsLaw.Cfr.T9.«s71.3», "d/4", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "d/6", some 15⟩, rules := [{ kind := .permission, who := "any person", what := "move fish with spring viremia of carp directly to food facility", cond := ["certified by authorized official", "not tick infested", "no other section disease"], refs := [⟨UsLaw.Cfr.T9.«s71.3», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "d/7", some 16⟩, rules := [{ kind := .power, who := "Administrator", what := "provide for interstate movement of animals affected with (d)(1) diseases", refs := [⟨UsLaw.Cfr.T9.«s71.3», "d/1", some 10⟩], quote := "" },
-        { kind := .duty, who := "Administrator", what := "promptly notify livestock sanitary officials of affected States", when := "Administrator provides for animal movement", refs := [⟨UsLaw.Cfr.T9.«s71.3», "d/1", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "e", some 17⟩, rules := [{ kind := .power, who := "Administrator", what := "provide for interstate movement of diseased animals to research facility", refs := [⟨UsLaw.Cfr.T9.«s71.3», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s71.3», "b", some 1⟩], quote := "" },
-        { kind := .duty, who := "any person", what := "maintain moved animals in quarantine until freed, death, or euthanasia", when := "moved to diagnostic or research facility", refs := [⟨UsLaw.Cfr.T9.«s71.3», "e", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.3», "f", some 18⟩, rules := [{ kind := .duty, who := "all persons, companies, or corporations", what := "exercise reasonable diligence to ascertain animal disease before transport", when := "before interstate transport or introduction to stockyards", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s71_4 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.4», "a", some 0⟩, rules := [{ kind := .duty, who := "person in possession of facilities", what := "maintain facilities in clean and sanitary condition", refs := [⟨UsLaw.Cfr.T9.«s71.7», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.11», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.12», "", none⟩], quote := "Yards, pens, chutes, alleys, and" },
-        { kind := .duty, who := "person in possession of facilities", what := "clean and disinfect facilities under supervision before reuse", cond := ["representative gives written notice of unsanitary condition"], refs := [⟨UsLaw.Cfr.T9.«s71.7», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.11», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.12», "", none⟩], quote := "the facilities and premises shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.4», "b", some 1⟩, rules := [{ kind := .duty, who := "person in possession of facilities", what := "clean and disinfect facilities under supervision before reuse", cond := ["facilities contained certain diseased animal shipments"], refs := [⟨UsLaw.Cfr.T9.«s71.7», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.11», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.12», "", none⟩], quote := "shall be cleaned and disinfected under" },
-        { kind := .effect, who := "unloaded poultry or other animals", what := "classed as exposed and restricted from interstate movement", cond := ["unloaded into yards before cleaning and disinfection"], quote := "shall thereafter be classed as “exposed”" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s71_5 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.5», "", none⟩, rules := [{ kind := .prohibition, who := "person receiving notice", what := "use or move conveyance interstate until cleaned and disinfected", cond := ["APHIS gives notice conveyance is unsanitary"], refs := [⟨UsLaw.Cfr.T9.«s71.7», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.11», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.12», "", none⟩], quote := "No person who receives notice from" }] }],
-    worded := [none] }
-
-noncomputable def c_s71_6 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.6», "a", some 0⟩, rules := [{ kind := .duty, who := "final carrier", what := "clean and disinfect conveyance under supervision at unloading point", cond := ["conveyance carried certain diseased animals"], refs := [⟨UsLaw.Cfr.T9.«s71.7», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.11», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.12», "", none⟩], quote := "shall be cleaned and disinfected under" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.6», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "use or move conveyance interstate until cleaned and disinfected", cond := ["conveyance unloaded certain diseased animals"], refs := [⟨UsLaw.Cfr.T9.«s71.4», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s71.7», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.11», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.12», "", none⟩], quote := "No railroad car, truck, boat, aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.6», "c", some 2⟩, rules := [{ kind := .permission, who := "person", what := "forward empty conveyance to point with supervision and facilities", cond := ["supervision or facilities unavailable at unloading point", "permission received"], refs := [⟨UsLaw.Cfr.T9.«s71.7», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.11», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.12», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.6», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s71.6», "b", some 1⟩], quote := "the means of conveyance may be" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s71_7 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s71.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s71.7», "a", some 0⟩, rules := [{ kind := .procedure, who := "person cleaning conveyance", what := "remove litter, clean exterior and interior, saturate interior surface", scope := "conveyances except boats", refs := [⟨UsLaw.Cfr.T9.«s71.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.11», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.12», "", none⟩], quote := "Railroad cars, trucks, aircraft, or other" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.7», "b", some 1⟩, rules := [{ kind := .procedure, who := "person cleaning boat", what := "remove litter and manure and saturate surfaces with disinfectant", scope := "boats", quote := "Boats required by the regulations in" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s71.7», "c", some 2⟩, rules := [{ kind := .procedure, who := "person disinfecting facilities", what := "empty appliances, remove litter, and saturate surfaces with disinfectant", scope := "yards, pens, chutes, alleys, equipment", refs := [⟨UsLaw.Cfr.T9.«s71.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.11», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.12», "", none⟩], quote := "Yards, pens, chutes, alleys, cages," }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s72_1 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.1», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "not move tick-infested or tick-exposed animals interstate", exc := ["as provided in part 72"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_10 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.10», "", none⟩, rules := [{ kind := .effect, who := "interstate movements of inspected or dipped cattle", what := "subject to destination restrictions not inconsistent with regulations", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_11 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.11», "", none⟩, rules := [{ kind := .effect, who := "cattle of quarantined area", what := "considered infested", quote := "" },
-        { kind := .prohibition, who := "any person", what := "not place cattle in noninfectious pens before inspection/dipping", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_12 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.12», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "not expose cattle to ticks after treatment or inspection", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_13 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.13», "a", some 0⟩, rules := [{ kind := .duty, who := "any person", what := "dip cattle only with permitted dip at proper facilities", quote := "" },
-        { kind := .duty, who := "any person", what := "provide drinking water and carefully handle cattle prior to dipping", quote := "" },
-        { kind := .prohibition, who := "any person", what := "not dip cattle while heated or exhausted", quote := "" },
-        { kind := .prohibition, who := "shipper", what := "not load dipped cattle until dry", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s72.13», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s72.13», "b/1", some 2⟩, rules := [{ kind := .effect, who := "coumaphos brands", what := "permitted dips for official interstate movement dipping", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s72.13», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s72.13», "c", some 4⟩, rules := [{ kind := .power, who := "Administrator", what := "approve proprietary dip brands registered under FIFRA", refs := [⟨UsLaw.Cfr.T9.«s72.13», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s72.13», "d", some 5⟩, rules := [{ kind := .prohibition, who := "any person", what := "not slaughter treated animals for food until expiration period", quote := "" },
-        { kind := .duty, who := "inspector", what := "specify slaughter withholding period on dipping certificate", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s124.22», "a", some 0⟩, rules := [{ kind := .right, who := "interested person", what := "request revision of regulatory review period determination", when := "within 30-day period beginning on publication", refs := [⟨UsLaw.Cfr.T9.«s124.22», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s124.22», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s124.22», "a/3", some 3⟩, ⟨UsLaw.Cfr.T9.«s124.22», "a/4", some 4⟩], quote := "Any interested person may request" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.22», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.22», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.22», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.22», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.22», "b", some 5⟩, rules := [{ kind := .duty, who := "APHIS", what := "notify PTO, applicant, and requester upon deciding to revise determination", quote := "APHIS will notify PTO of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s72_15 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.15»,
+noncomputable def c_s124_23 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s124.23»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.15», "", none⟩, rules := [{ kind := .duty, who := "owner or agent", what := "execute application waiving claims against US before dipping", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T9.«s124.23», "", none⟩, rules := [{ kind := .effect, who := "APHIS", what := "regulatory review period determination is final", exc := ["receives information under a-d"], when := "expiration of 180-day petition filing period", refs := [⟨UsLaw.Cfr.T9.«s124.30», "", none⟩, ⟨UsLaw.Cfr.T9.«s124.23», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s124.23», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s124.23», "c", some 2⟩, ⟨UsLaw.Cfr.T9.«s124.23», "d", some 3⟩], quote := "APHIS will consider its regulatory review" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.23», "a", some 0⟩, rules := [{ kind := .effect, who := "APHIS", what := "determination not final upon receiving qualifying new information", refs := [⟨UsLaw.Cfr.T9.«s124.23», "", none⟩], quote := "New information from PTO records, or APHIS" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.23», "b", some 1⟩, rules := [{ kind := .effect, who := "APHIS", what := "determination not final upon receiving revision request", refs := [⟨UsLaw.Cfr.T9.«s124.22», "", none⟩, ⟨UsLaw.Cfr.T9.«s124.23», "", none⟩], quote := "A request under § 124.22 for revision" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.23», "c", some 2⟩, rules := [{ kind := .effect, who := "APHIS", what := "determination not final upon receiving due diligence petition", refs := [⟨UsLaw.Cfr.T9.«s124.30», "", none⟩, ⟨UsLaw.Cfr.T9.«s124.23», "", none⟩], quote := "A due diligence petition filed under § 124.30" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.23», "d", some 3⟩, rules := [{ kind := .effect, who := "APHIS", what := "determination not final upon receiving hearing request", refs := [⟨UsLaw.Cfr.T9.«s124.40», "", none⟩, ⟨UsLaw.Cfr.T9.«s124.23», "", none⟩], quote := "A request for a hearing filed under" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s72_16 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.16»,
+noncomputable def c_s124_30 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s124.30»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.16», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "approve designated dipping stations upon state recommendation", quote := "" },
-        { kind := .duty, who := "dipping stations", what := "furnish proper dipping equipment, compliant pens, and cover", refs := [⟨UsLaw.Cfr.T9.«s72.17», "", none⟩], quote := "" },
-        { kind := .duty, who := "dipping stations", what := "pave or properly floor all alleys, chutes, pens", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T9.«s124.30», "a", some 0⟩, rules := [{ kind := .permission, who := "interested person", what := "file petition alleging applicant lacked due diligence", when := "within 180 days after determination publication", refs := [⟨UsLaw.Cfr.T9.«s124.21», "", none⟩], quote := "Any interested person may file a petition" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.30», "b", some 1⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file petition under determination docket number with required information", quote := "The petition must be filed with APHIS" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.30», "c", some 2⟩, rules := [{ kind := .procedure, who := "petitioner", what := "allege lack of due diligence and set forth facts", quote := "The petition must allege that the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.30», "d", some 3⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include certification of service on interested parties", quote := "The petition must contain a certification that" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s72_17 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.17»,
+noncomputable def c_s124_31 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s124.31»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.17», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not unload cattle in quarantined area", exc := ["unloaded into authorized noninfectious pens", "cattle dipped, inspected, certified", "rail transport through quarantined area"], scope := "interstate", refs := [⟨UsLaw.Cfr.T9.«s72.17», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s72.17», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s72.17», "a/3", some 3⟩, ⟨UsLaw.Cfr.T9.«s72.17», "a/4", some 4⟩, ⟨UsLaw.Cfr.T9.«s72.17», "a/5", some 5⟩, ⟨UsLaw.Cfr.T9.«s72.17», "a/6", some 6⟩], quote := "shall not be unloaded therein for rest" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s72.17», "a/1", some 1⟩, rules := [{ kind := .duty, who := "builder or maintainer", what := "make outside, alley, chute, platform fences tight boards", amt := ">= 6 feet high", quote := "shall be tight board fences not less" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s72.17», "a/2", some 2⟩, rules := [{ kind := .duty, who := "builder or maintainer", what := "provide inaccessible livestock space between adjacent facilities", cond := ["adjacent to quarantined cattle facilities"], amt := ">= 10 feet wide, >= 6 feet high", refs := [⟨UsLaw.Cfr.T9.«s72.17», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s72.17», "a/3", some 3⟩], quote := "space not less than 10 feet" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s72.17», "a/3", some 3⟩, rules := [{ kind := .duty, who := "builder or maintainer", what := "build and maintain outside cattle-proof fence", cond := ["pens isolated from other pens"], amt := ">= 5 feet high, >= 15 feet distance", refs := [⟨UsLaw.Cfr.T9.«s72.17», "a/1", some 1⟩], quote := "cattle-proof fence not less than 5" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s72.17», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "operator or maintainer", what := "allow connection between pens and other adjacent premises", quote := "under no circumstances shall there exist" },
-        { kind := .effect, who := "egress", what := "occurs only by enclosed alleys, chutes, platforms to cars", refs := [⟨UsLaw.Cfr.T9.«s72.17», "a/1", some 1⟩], quote := "only means of egress from such pens" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s72.17», "a/5", some 5⟩, rules := [{ kind := .duty, who := "builder or maintainer", what := "locate premises or provide drainage preventing water inflow", quote := "water from the surrounding area will not" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s72.17», "a/6", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "mark pens with conspicuous sign", amt := ">= 10 inches height", quote := "marked by a conspicuous sign bearing" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s72.17», "b", some 7⟩, rules := [{ kind := .duty, who := "shipper", what := "ship feed and bedding in noninfectious cars handled safely", scope := "interstate", quote := "shipped in noninfectious cars from points" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s72_18 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.18», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "move tick-infested free area cattle interstate", cond := ["treated as cattle under § 72.6"], refs := [⟨UsLaw.Cfr.T9.«s72.6», "", none⟩], quote := "may be moved interstate for any purpose" },
-        { kind := .duty, who := "person", what := "treat cattle where and as specified by Administrator", cond := ["dipping equipment is not available"], refs := [⟨UsLaw.Cfr.T9.«s72.6», "", none⟩], quote := "treatment shall be given at a place" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s72.18», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "move tick-exposed free area cattle interstate", cond := ["treated as cattle under § 72.7"], refs := [⟨UsLaw.Cfr.T9.«s72.7», "", none⟩], quote := "may be moved interstate for any purpose" },
-        { kind := .duty, who := "person", what := "treat cattle where and as specified by Administrator", cond := ["dipping equipment is not available"], refs := [⟨UsLaw.Cfr.T9.«s72.7», "", none⟩], quote := "treatment shall be given at a place" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s72.18», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "ship or move cattle interstate | until: treated as cattle under § 72.6", cond := ["moved contrary to regulations without treatment or inspection"], refs := [⟨UsLaw.Cfr.T9.«s72.6», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.7», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.8», "", none⟩], quote := "shall not be shipped or moved interstate" },
-        { kind := .duty, who := "person", what := "treat cattle where and as specified by Administrator", cond := ["dipping equipment is not available"], refs := [⟨UsLaw.Cfr.T9.«s72.6», "", none⟩], quote := "treatment shall be given at a place" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s124.31», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "file written response to petition with APHIS", when := "no later than 20 days after receipt", quote := "The applicant may file with APHIS" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.31», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "limit response to due diligence issue", quote := "The applicant's response may present additional" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.31», "c", some 2⟩, rules := [{ kind := .duty, who := "APHIS", what := "decide matter on specified record", cond := ["applicant does not respond to petition"], quote := "APHIS will decide the matter on" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s72_19 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.19»,
+noncomputable def c_s124_32 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s124.32»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.19», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "transport interstate or use quarantined pine straw, grass, litter", exc := ["material is first disinfected"], scope := "interstate", refs := [⟨UsLaw.Cfr.T9.«s72.24», "", none⟩], quote := "shall not be transported or moved interstate" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s124.32», "a", some 0⟩, rules := [{ kind := .duty, who := "Under Secretary for Marketing and Regulatory Programs", what := "determine whether applicant acted with due diligence", when := "within 90 days after petition receipt", refs := [⟨UsLaw.Cfr.T9.«s124.30», "", none⟩, ⟨UsLaw.Cfr.T9.«s124.33», "", none⟩, ⟨UsLaw.Cfr.T9.«s124.32», "b", some 1⟩], quote := "Under Secretary for Marketing and Regulatory Programs" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.32», "b", some 1⟩, rules := [{ kind := .power, who := "APHIS", what := "deny due diligence petition without considering merits", cond := ["condition under (1), (2), or (3) met"], refs := [⟨UsLaw.Cfr.T9.«s124.32», "b/1", some 2⟩, ⟨UsLaw.Cfr.T9.«s124.32», "b/2", some 3⟩, ⟨UsLaw.Cfr.T9.«s124.32», "b/3", some 4⟩], quote := "APHIS may deny a due diligence petition" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.32», "b/1", some 2⟩, rules := [{ kind := .other, who := "APHIS", what := "petition not filed in accordance with § 124.30", refs := [⟨UsLaw.Cfr.T9.«s124.30», "", none⟩], quote := "The petition is not filed in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.32», "b/2", some 3⟩, rules := [{ kind := .other, who := "APHIS", what := "petition lacks reasonable allegations of lack of diligence", quote := "petition does not contain information or allegations" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.32», "b/3", some 4⟩, rules := [{ kind := .other, who := "APHIS", what := "alleged non-diligence time insufficient to affect extension", refs := [⟨UsLaw.Usc.T35.«s156», "", none⟩], quote := "petition fails to allege a sufficient total" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s124_33 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s124.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s124.33», "a", some 0⟩, rules := [{ kind := .procedure, who := "APHIS", what := "examine facts to determine expected attention and timeliness", quote := "In determining the due diligence of an" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.33», "b", some 1⟩, rules := [{ kind := .effect, who := "marketing applicant", what := "impute actions to patent term restoration applicant", quote := "actions of the marketing applicant shall be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s124_40 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s124.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s124.40», "a", some 0⟩, rules := [{ kind := .permission, who := "interested person", what := "request informal hearing on due diligence determination", when := "within 60 days after determination publication", refs := [⟨UsLaw.Cfr.T9.«s124.32», "", none⟩], quote := "Any interested person may request, within 60" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.40», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.40», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "requester", what := "submit hearing request in writing", quote := "Be in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.40», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "requester", what := "include docket number of determination notice", quote := "Contain the docket number of the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.40», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "requester", what := "deliver request to Center for Veterinary Biologics", quote := "Be delivered to the Director, Center for" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.40», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "requester", what := "include full statement of facts", quote := "Contain a full statement of facts upon" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.40», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "requester", what := "include name, address, and principal place of business", quote := "Contain the name, the address, and the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.40», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "requester", what := "include certification of service on petitioner and applicant", quote := "Contain a certification that the person requesting" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.40», "c", some 8⟩, rules := [{ kind := .procedure, who := "requester", what := "state preferred hearing timing within 30 or 60 days", quote := "The request must state whether the requesting" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s124_41 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s124.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s124.41», "", none⟩, rules := [{ kind := .duty, who := "APHIS", what := "notify parties of hearing date, time, and location", when := "no later than ten days before hearing", quote := "No later than ten days before the" }] }],
     worded := [none] }
 
-noncomputable def c_s72_2 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.2»,
+noncomputable def c_s124_42 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s124.42»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.2», "", none⟩, rules := [{ kind := .effect, who := "portions of Texas and specified territories", what := "quarantined for ticks and bovine babesiosis", refs := [⟨UsLaw.Cfr.T9.«s72.3», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.5», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "any person", what := "not move cattle interstate from quarantined areas", exc := ["in accordance with parts 71 and 72"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_20 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.20», "", none⟩, rules := [{ kind := .power, who := "Administrator, APHIS", what := "permit exhibition and reshipment of noninfected cattle without dipping", cond := ["handled under prescribed conditions"], quote := "by written order of the Administrator, APHIS" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_21 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.21», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "move tick-infested or tick-exposed non-cattle animals interstate", exc := ["treated, handled, moved under cattle requirements"], scope := "interstate", refs := [⟨UsLaw.Cfr.T9.«s72.9», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.11», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.12», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.13», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.15», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.18», "", none⟩], quote := "shall not be moved interstate unless" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_22 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.22», "", none⟩, rules := [{ kind := .duty, who := "operator or user", what := "clean and treat vehicles and premises with permitted dip", when := "within 72 hours of use; prior to further use", refs := [⟨UsLaw.Cfr.T9.«s72.13», "", none⟩], quote := "shall be cleaned and treated within 72" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_23 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.23», "", none⟩, rules := [{ kind := .duty, who := "person moving vehicle", what := "clean and treat vehicles with permitted dip under supervision", when := "before being moved interstate", scope := "interstate", refs := [⟨UsLaw.Cfr.T9.«s72.13», "", none⟩], quote := "cleaned and treated in the required concentration" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_24 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.24», "", none⟩, rules := [{ kind := .duty, who := "transportation company, yard company, or owner", what := "destroy or treat litter and manure under supervision", exc := ["otherwise disposed of under Administrator's permission"], refs := [⟨UsLaw.Cfr.T9.«s72.13», "", none⟩], quote := "shall be destroyed or treated by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_25 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.25», "", none⟩, rules := [{ kind := .definition, who := "Dipping", what := "thoroughly wetting entire skin by immersion or spraying", quote := "Dipping is accomplished by thoroughly wetting" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_3 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.3», "", none⟩, rules := [{ kind := .effect, who := "specified territories", what := "entirely quarantined", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_5 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.5», "", none⟩, rules := [{ kind := .definition, who := "area quarantined in Texas", what := "quarantined area described in 4 TAC 41.14 through 41.22", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_6 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.6», "", none⟩, rules := [{ kind := .permission, who := "any person", what := "ship cattle interstate from non-eradicating quarantined areas", cond := ["dipped twice with 7-12 day interval", "inspected and certified"], refs := [⟨UsLaw.Cfr.T9.«s72.9», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.11», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.12», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.13», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.15», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.16», "", none⟩], quote := "" },
-        { kind := .duty, who := "APHIS inspector", what := "inspect cattle and certify tick-free before interstate release", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_7 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.7», "", none⟩, rules := [{ kind := .permission, who := "any person", what := "ship cattle interstate from cooperating tick-eradication areas", cond := ["inspected tick-free, dipped once, and certified"], refs := [⟨UsLaw.Cfr.T9.«s72.9», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.11», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.12», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.13», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.15», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_8 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.8», "", none⟩, rules := [{ kind := .permission, who := "any person", what := "ship cattle interstate without dipping from tick-free premises", cond := ["premises show free and cattle inspected and certified"], refs := [⟨UsLaw.Cfr.T9.«s72.9», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.12», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s72_9 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s72.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s72.9», "", none⟩, rules := [{ kind := .duty, who := "shipper", what := "accompany moved cattle with APHIS certificate", refs := [⟨UsLaw.Cfr.T9.«s72.6», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.7», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.8», "", none⟩, ⟨UsLaw.Cfr.T9.«s72.16», "", none⟩], quote := "" },
-        { kind := .duty, who := "shipper", what := "use noninfectious pens and clean, disinfected vehicles", quote := "" },
-        { kind := .prohibition, who := "shipper", what := "not unload cattle in quarantined area except authorized points", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s73_1 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s73.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s73.1», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "move cattle affected with scabies interstate", exc := ["as provided in this part"], scope := "interstate", quote := "No cattle affected with scabies shall" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.1», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "move recently scabies-affected or exposed cattle interstate", exc := ["as provided in this part"], scope := "interstate", quote := "No cattle which, just prior to" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.1», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "move cattle from scabies quarantined area interstate", exc := ["as provided in this part"], scope := "interstate", quote := "No cattle shall be shipped, trailed" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s73_10 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s73.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s73.10», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.10», "a/1", some 1⟩, rules := [{ kind := .effect, who := "lime-sulphur dip", what := "permitted dip for cattle affected with or exposed to scabies", amt := "12 lb lime, 24 lb sulphur per 100 gal", quote := "Lime-sulphur dip, other than proprietary" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.10», "a/2", some 2⟩, rules := [{ kind := .effect, who := "toxaphene proprietary emulsion dips", what := "permitted dip for scabies when maintained at specified concentration", amt := "0.50 to 0.60 percent toxaphene", refs := [⟨UsLaw.Cfr.T9.«s73.10», "a/2", some 2⟩], quote := "Dips made from specifically permitted" },
-        { kind := .duty, who := "supervising inspector", what := "specify length of required slaughter withdrawal period on certificate", quote := "required period shall be specified on" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.10», "a/3", some 3⟩, rules := [{ kind := .effect, who := "approved proprietary brands of coumaphos", what := "permitted dip for cattle affected with or exposed to scabies", amt := "0.30 percent concentration", quote := "Approved proprietary brands of coumaphos" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.10», "a/4", some 4⟩, rules := [{ kind := .effect, who := "approved proprietary brands of organophosphorous insecticides", what := "permitted dip for cattle affected with or exposed to scabies", amt := "0.15 percent to 0.25 percent", quote := "Approved proprietary brands of organophosphorous" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.10», "b", some 5⟩, rules := [{ kind := .duty, who := "person dipping", what := "maintain lime-sulphur dipping bath at required temperature and concentration", amt := "95° to 105 °F, >= 2 percent sulphide sulphur", quote := "dipping bath for lime-sulphur dip" },
-        { kind := .duty, who := "person dipping", what := "maintain toxaphene dipping bath at required temperature and concentration", amt := "40-80 °F, 0.50 to 0.60 percent toxaphene", quote := "dipping bath for toxaphene emulsions" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.10», "c", some 6⟩, rules := [{ kind := .prohibition, who := "person dipping", what := "use proprietary lime-sulphur or toxaphene in official dipping", exc := ["specific permission granted by Administrator"], quote := "used in official dipping only after" },
-        { kind := .power, who := "APHIS", what := "require FIFRA registration, efficacy, stability, and trials for approval", quote := "before a dip will be specifically" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s124.42», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "appoint presiding officer meeting Department independence criteria", quote := "presiding officer shall be appointed by the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.42», "b", some 1⟩, rules := [{ kind := .right, who := "party to the hearing", what := "be advised and accompanied by an attorney", quote := "Each party to the hearing shall have" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.42», "c", some 2⟩, rules := [{ kind := .right, who := "party to the hearing", what := "receive reasonable notice and summary before hearing", when := "before the hearing", quote := "Before the hearing, each party to the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.42», "d", some 3⟩, rules := [{ kind := .right, who := "party to the hearing", what := "hear statement, conduct questioning, and present information", when := "at the hearing", quote := "At the hearing the parties to the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.42», "e", some 4⟩, rules := [{ kind := .duty, who := "presiding officer", what := "prepare written report of hearing with attached materials", quote := "presiding officer in such hearing shall prepare" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.42», "f", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "require hearing to be transcribed", quote := "Secretary may require the hearing to be" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s124.42», "g", some 6⟩, rules := [{ kind := .procedure, who := "requesting party", what := "bear burden of proof at due diligence hearing", refs := [⟨UsLaw.Cfr.T9.«s124.33», "", none⟩], quote := "party requesting the due diligence hearing will" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s73_11 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s73.11»,
+noncomputable def c_s124_43 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s124.43»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s73.11», "", none⟩, rules := [{ kind := .duty, who := "operator or user", what := "treat conveyance or premises with permitted dip under supervision", when := "within 72 hours of use; prior to further use", refs := [⟨UsLaw.Cfr.T9.«s73.10», "", none⟩], quote := "treated within 72 hours of use" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s124.43», "", none⟩, rules := [{ kind := .duty, who := "Under Secretary for Marketing and Regulatory Programs", what := "affirm or revise due diligence determination", when := "within 30 days after hearing completion", refs := [⟨UsLaw.Cfr.T9.«s124.32», "", none⟩], quote := "Under Secretary for Marketing and Regulatory Programs" }] }],
     worded := [none] }
 
-noncomputable def c_s73_12 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s73.12»,
+noncomputable def c_s130_1 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s130.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s73.12», "a", some 0⟩, rules := [{ kind := .permission, who := "cattle", what := "moved interstate from nonquarantined area", cond := ["treated with ivermectin under inspector supervision", "in accordance with drug label directions", "conditions in paragraphs (a)(1) through (a)(3) met"], refs := [⟨UsLaw.Cfr.T9.«s73.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s73.12», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s73.12», "a/3", some 3⟩], quote := "Cattle affected with scabies or which just" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.12», "a/1", some 1⟩, rules := [{ kind := .duty, who := "person moving cattle", what := "keep cattle physically separated for 14 days following treatment", quote := "Such cattle are kept physically separated for" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.12», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person moving cattle", what := "accompany cattle with signed inspector certificate", cond := ["moved interstate before end of 14th day"], quote := "If such cattle are moved interstate before" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.12», "a/3", some 3⟩, rules := [{ kind := .duty, who := "person moving cattle", what := "placard conveyance and mark billing under § 73.6", cond := ["moved interstate before end of 14th day"], refs := [⟨UsLaw.Cfr.T9.«s73.6», "", none⟩], quote := "If such cattle are moved interstate before" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.12», "b", some 4⟩, rules := [{ kind := .permission, who := "cattle", what := "moved interstate from quarantined area", cond := ["treated with ivermectin under inspector supervision", "in accordance with drug label directions", "conditions in paragraphs (b)(1) through (b)(4) met"], refs := [⟨UsLaw.Cfr.T9.«s73.12», "b/1", some 5⟩, ⟨UsLaw.Cfr.T9.«s73.12», "b/2", some 6⟩, ⟨UsLaw.Cfr.T9.«s73.12», "b/3", some 7⟩, ⟨UsLaw.Cfr.T9.«s73.12», "b/4", some 8⟩], quote := "Cattle may be moved interstate from a" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.12», "b/1", some 5⟩, rules := [{ kind := .duty, who := "person moving cattle", what := "move cattle interstate within 21 days following treatment", quote := "Such cattle are moved interstate within 21" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.12», "b/2", some 6⟩, rules := [{ kind := .duty, who := "person moving cattle", what := "keep cattle physically separated following treatment", quote := "Such cattle are kept physically separated for" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.12», "b/3", some 7⟩, rules := [{ kind := .duty, who := "person moving cattle", what := "accompany cattle with signed inspector certificate", quote := "Such cattle are accompanied at the time" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.12», "b/4", some 8⟩, rules := [{ kind := .duty, who := "person moving cattle", what := "placard conveyance and mark billing under § 73.6", cond := ["moved interstate before end of 14 days"], refs := [⟨UsLaw.Cfr.T9.«s73.6», "", none⟩], quote := "If such cattle are moved interstate before" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s73_1b : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s73.1b»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s73.1b», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "prohibit or restrict interstate movement of animal, article, conveyance", quote := "Secretary may promulgate regulations and may" },
-        { kind := .purpose, who := "Department", what := "quarantine portions of State and remove quarantine when eradicated", quote := "policy of the Department to quarantine" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s130.1», "", none⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of APHIS or authorized designee", quote := "Administrator. The Administrator of the Animal and" },
+        { kind := .definition, who := "Animal", what := "all animals except birds, but including poultry", quote := "Animal. All animals except birds, but including" },
+        { kind := .definition, who := "Animal and Plant Health Inspection Service (APHIS)", what := "Animal and Plant Health Inspection Service of USDA", quote := "Animal and Plant Health Inspection Service (APHIS)." },
+        { kind := .definition, who := "Animal Import Center", what := "quarantine facilities operated by APHIS in specified locations", quote := "Animal Import Center. Quarantine facilities operated by" },
+        { kind := .definition, who := "APHIS representative", what := "individual authorized to perform user fee services", quote := "APHIS representative. An individual, including, but" },
+        { kind := .definition, who := "Bird", what := "any member of class aves, other than poultry", quote := "Bird. Any member of the class aves," },
+        { kind := .definition, who := "Consumer price index", what := "average change in urban consumer prices annually", quote := "Consumer price index. The measure of the" },
+        { kind := .definition, who := "Cost of living", what := "adjusted annual rate from OMB Presidential Economic Assumptions", quote := "Cost of living. The adjusted annual rate" },
+        { kind := .definition, who := "Diagnostic reagent", what := "substances used in tests to detect disease agents", quote := "Diagnostic reagent. Substances used in diagnostic" },
+        { kind := .definition, who := "Direct operating costs", what := "specified non-pay costs attributed to services", quote := "Direct operating costs. Costs attributed to travel" },
+        { kind := .definition, who := "Direct pay (including benefits)", what := "wage labor costs including benefits for supporting employees", quote := "Direct pay (including benefits). The wage" },
+        { kind := .definition, who := "Equine", what := "any horse, ass, mule, or zebra", quote := "Equine. Any horse, ass, mule, or" },
+        { kind := .definition, who := "Export health certificate", what := "official endorsed document stating exported animals meet health standards", quote := "Export health certificate. An official document that," },
+        { kind := .definition, who := "Feeder animal", what := "animal imported under part 93 for feeding", quote := "Feeder animal. Any animal imported into the" },
+        { kind := .definition, who := "Germplasm", what := "semen, embryos, or ova", quote := "Germplasm. Semen, embryos, or ova." },
+        { kind := .definition, who := "Import compliance assistance", what := "services provided to importer lacking complete paperwork", quote := "Import compliance assistance. Services provided to an" },
+        { kind := .definition, who := "Imputed costs", what := "specified interagency, leave, retirement, and judgment costs", quote := "Imputed costs. Office of Workers' Compensation" },
+        { kind := .definition, who := "In-bond animal", what := "animal imported under Customs Service bond", quote := "In-bond animal. Any animal imported into" },
+        { kind := .definition, who := "National Veterinary Services Laboratories (NVSL)", what := "APHIS laboratories located in Ames, Iowa", quote := "National Veterinary Services Laboratories (NVSL). The" },
+        { kind := .definition, who := "National Veterinary Services Laboratories, Foreign Animal Disease Diagnostic Laboratory (FADDL)", what := "APHIS laboratory located in Greenport, New York", quote := "National Veterinary Services Laboratories, Foreign Animal Disease" },
+        { kind := .definition, who := "Person", what := "individual or entity or agent thereof", quote := "Person. An individual, corporation, partnership, trust," },
+        { kind := .definition, who := "Pet birds", what := "birds imported or exported for owner personal pleasure", quote := "Pet birds. Birds, except hatching eggs" },
+        { kind := .definition, who := "Poultry", what := "chickens, doves, ducks, and other specified birds", quote := "Poultry. Chickens, doves, ducks, geese, grouse," },
+        { kind := .definition, who := "Privately operated permanent import-quarantine facility", what := "approved permanent non-APHIS quarantine facility", quote := "Privately operated permanent import-quarantine facility. Any" },
+        { kind := .definition, who := "Program, Agency, and Department support", what := "indirect or direct program costs including industry services", quote := "Program, Agency, and Department support. Indirect" },
+        { kind := .definition, who := "Reserve", what := "funds above obligations to manage uncertainties", quote := "Reserve. Funds above expected obligations that are" },
+        { kind := .definition, who := "Standard feed", what := "seed or dry feeds whether soaked or not", quote := "Standard feed. Seed, or dry feeds" },
+        { kind := .definition, who := "Test", what := "single analysis performed on single specimen", quote := "Test. A single analysis performed on a" },
+        { kind := .definition, who := "United States", what := "several States, DC, and territories and possessions", quote := "United States. The several States of the" }] }],
     worded := [none] }
 
-noncomputable def c_s73_1c : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s73.1c»,
+noncomputable def c_s130_2 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s130.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s73.1c», "", none⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator, Animal and Plant Health Inspection Service, or delegate", quote := "Administrator, Animal and Plant Health Inspection" },
-        { kind := .definition, who := "Animal and Plant Health Inspection Service", what := "Animal and Plant Health Inspection Service of USDA", quote := "Animal and Plant Health Inspection Service of" },
-        { kind := .definition, who := "APHIS Inspector", what := "authorized APHIS veterinarian or livestock inspector", quote := "veterinarian or livestock inspector employed by the" },
-        { kind := .definition, who := "State Inspector", what := "authorized State or political subdivision animal health inspector", quote := "regularly employed in animal health activities by" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s130.2», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.2», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "APHIS", what := "prorate direct pay and multiply by cost of living", quote := "APHIS will prorate the total Veterinary" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.2», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "APHIS", what := "prorate operating costs and multiply by inflation", quote := "APHIS will prorate total direct operating" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.2», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "APHIS", what := "add support costs, imputed costs, and reserves", quote := "APHIS will add estimates for Program," }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.2», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "APHIS", what := "sum amounts and round fee rates up", refs := [⟨UsLaw.Cfr.T9.«s130.2», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s130.2», "b", some 5⟩, ⟨UsLaw.Cfr.T9.«s130.2», "c", some 6⟩], quote := "amounts derived via the process described" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.2», "b", some 5⟩, rules := [{ kind := .procedure, who := "APHIS", what := "calculate fee using historic data plus overhead and reserve", cond := ["no volume, rarely charged, or effort unidentifiable"], quote := "APHIS will calculate the fee based" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.2», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.2», "c/1", some 7⟩, rules := [{ kind := .procedure, who := "APHIS", what := "calculate space fee from time, expenses, overhead, and reserve", quote := "APHIS will calculate fees by using" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.2», "c/2", some 8⟩, rules := [{ kind := .procedure, who := "APHIS", what := "determine monthly cost for single animal import center location", quote := "APHIS will combine the costs to" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.2», "c/3", some 9⟩, rules := [{ kind := .procedure, who := "APHIS", what := "calculate costs of other locations based on square footage", quote := "APHIS will calculate the costs of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.2», "d", some 10⟩, rules := [{ kind := .effect, who := "person receiving services", what := "pay hourly rate-based user fee", refs := [⟨UsLaw.Cfr.T9.«s130.4», "", none⟩], quote := "Services listed in § 130.4 will" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s130_3 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s130.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "user fee rates", what := "found online or by contacting LAIE@usda.gov", quote := "User fee rates may be found" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "APHIS", what := "propose fee changes via Federal Register notice", quote := "APHIS will propose changes to the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "APHIS", what := "issue subsequent notice in Federal Register providing final rates", quote := "APHIS will issue a subsequent notice" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "APHIS", what := "update online fee rates when subsequent notice is issued", quote := "APHIS will update the fee rates" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "a/2", some 5⟩, rules := [{ kind := .effect, who := "service recipient and requester", what := "jointly and severally liable for user fee payments", refs := [⟨UsLaw.Cfr.T9.«s130.3», "", none⟩], quote := "jointly and severally liable for payment" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "b/1", some 7⟩, rules := [{ kind := .effect, who := "user fee", what := "assessed per quarantined animal or bird", quote := "assessed per animal or bird quarantined" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "b/2", some 8⟩, rules := [{ kind := .duty, who := "importer", what := "provide nonstandard feed or pay actual cost including delivery", quote := "must either provide feed or pay" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "c/1", some 10⟩, rules := [{ kind := .permission, who := "importer", what := "request exclusive space at Animal Import Center", quote := "may request to exclusively occupy a" },
+        { kind := .duty, who := "importer", what := "pay 1/30th 30-day fee per extra day", cond := ["importer occupies space over 30 days"], quote := "must pay 1/30th of the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "c/2", some 11⟩, rules := [{ kind := .effect, who := "30-day user fee", what := "effective first day reserved and for entirety of reservation", exc := ["cancelled in time for refund"], refs := [⟨UsLaw.Cfr.T9.«s93.103», "", none⟩, ⟨UsLaw.Cfr.T9.«s93.204», "", none⟩, ⟨UsLaw.Cfr.T9.«s93.304», "", none⟩, ⟨UsLaw.Cfr.T9.«s93.404», "", none⟩, ⟨UsLaw.Cfr.T9.«s93.504», "", none⟩], quote := "30-day user fee will be effective" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "c/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "c/3/i", some 13⟩, rules := [{ kind := .duty, who := "users", what := "provide species of animals and birds to be quarantined", when := "making reservation for quarantine space", quote := "Species of animals and birds to" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "c/3/ii", some 14⟩, rules := [{ kind := .duty, who := "users", what := "provide ages of animals and birds to be quarantined", when := "making reservation for quarantine space", quote := "Ages of animals and birds to" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "c/3/iii", some 15⟩, rules := [{ kind := .duty, who := "users", what := "provide sizes of animals and birds to be quarantined", when := "making reservation for quarantine space", quote := "Sizes of animals and birds to" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "c/4/i", some 17⟩, rules := [{ kind := .duty, who := "APHIS personnel", what := "determine maximum animals and birds permitted in requested building", refs := [⟨UsLaw.Cfr.T9.«s130.3», "c/3", some 12⟩], quote := "determine, based on the information provided" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "c/4/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "c/4/ii/A", some 19⟩, rules := [{ kind := .duty, who := "importer", what := "pay for additional services on hourly basis", cond := ["2 technicians cannot fulfill routine husbandry"], quote := "Pay for additional services on an" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "c/4/ii/B", some 20⟩, rules := [{ kind := .duty, who := "importer", what := "reduce animals or birds to number 2 technicians handle", cond := ["2 technicians cannot fulfill routine husbandry"], quote := "Reduce the number of animals or" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "c/4/iii", some 21⟩, rules := [{ kind := .duty, who := "APHIS", what := "calculate additional services fee at online hourly rate", cond := ["importer requests additional services"], quote := "calculate the user fees for any" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "c/4/iv", some 22⟩, rules := [{ kind := .duty, who := "importer", what := "provide nonstandard feed or pay actual cost including delivery", quote := "either provide feed or pay for" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "d", some 23⟩, rules := [{ kind := .duty, who := "user", what := "pay reimbursable overtime plus user fee", cond := ["service outside normal tour of duty"], quote := "reimbursable overtime, as provided for" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "e/1", some 25⟩, rules := [{ kind := .duty, who := "APHIS personnel", what := "determine appropriate number of birds housed per isolette", quote := "determine the appropriate number of birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "e/2", some 26⟩, rules := [{ kind := .duty, who := "APHIS", what := "calculate additional services fees at online hourly rate per employee", cond := ["importer requests additional services"], quote := "calculate the user fees for those" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "f/1", some 28⟩, rules := [{ kind := .duty, who := "APHIS", what := "calculate endorsement fee based on animals and tests up to 12x hourly", quote := "calculate the user fees to apply" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "f/2", some 29⟩, rules := [{ kind := .effect, who := "user fee", what := "calculated using maximum number of tests required by any animal", cond := ["animals require differing numbers of tests"], quote := "certificate is the fee which would" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "f/3", some 30⟩, rules := [{ kind := .exemption, who := "export health certificate", what := "exempt from section user fees", cond := ["veterinarian prepares completely at inspection", "fee payable under § 130.4"], refs := [⟨UsLaw.Cfr.T9.«s130.4», "", none⟩], quote := "user fees referenced in this section" },
+        { kind := .duty, who := "user", what := "pay reimbursable overtime in addition to listed user fee", cond := ["service outside normal tour of duty"], quote := "reimbursable overtime, as provided for in part 97" },
+        { kind := .duty, who := "person requesting service", what := "pay user fee for foreign inspection services", cond := ["services outside US and regulations lack payment provision"], quote := "person requesting the service must pay" },
+        { kind := .duty, who := "person wanting foreign inspection services", what := "contact Live Animal Imports at LAIE@usda.gov to make agreement", quote := "contact the Animal and Plant Health" },
+        { kind := .power, who := "APHIS", what := "enter into agreement only if qualified personnel are available", quote := "enter into an agreement only if" },
+        { kind := .power, who := "either party", what := "terminate agreement on 30 days written notice", quote := "terminated by either party on 30" },
+        { kind := .duty, who := "APHIS", what := "refund unobligated funds upon agreement termination", when := "agreement is terminated", quote := "refund the funds to the person" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "g/3/i", some 36⟩, rules := [{ kind := .duty, who := "parties to agreement", what := "include name, address, and phone of requester or agent", quote := "Name, mailing address, and telephone" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "g/3/ii", some 37⟩, rules := [{ kind := .duty, who := "parties to agreement", what := "include explanation of inspection services and relevant regulations", quote := "Explanation of inspection services to be" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "g/3/iii", some 38⟩, rules := [{ kind := .duty, who := "parties to agreement", what := "include dates and times inspection services are provided", quote := "Date(s) and time(s) the inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "g/3/iv", some 39⟩, rules := [{ kind := .duty, who := "parties to agreement", what := "include location where inspection services are provided", quote := "Location (including street address) where" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "g/3/v", some 40⟩, rules := [{ kind := .duty, who := "parties to agreement", what := "include estimated actual cost for 6 months inspection services", quote := "An estimate of the actual cost" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "g/3/vi", some 41⟩, rules := [{ kind := .duty, who := "parties to agreement", what := "include statement that APHIS agrees to provide services", quote := "statement that APHIS agrees to" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "g/3/vii", some 42⟩, rules := [{ kind := .duty, who := "parties to agreement", what := "include statement agreeing to pay 6-month estimated cost initially", quote := "statement that the person requesting the inspection services, or, if appropriate, his or her agent, agrees to pay" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.3», "g/3/viii", some 43⟩, rules := [{ kind := .duty, who := "parties to agreement", what := "include statement agreeing to maintain 6-month cost account monthly", quote := "statement that the person requesting the inspection services, or, if appropriate, his or her agent, agrees to maintain" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 28, some 29, some 30, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43] }
+
+noncomputable def c_s130_4 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s130.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a", some 0⟩, rules := [{ kind := .duty, who := "APHIS", what := "calculate non-flat-rate services at online hourly rate per employee", refs := [⟨UsLaw.Cfr.T9.«s130.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/3", some 3⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/4", some 4⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/5", some 5⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/6", some 6⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/7", some 7⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/8", some 8⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/9", some 9⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/10", some 10⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/11", some 11⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/12", some 12⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/13", some 13⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/14", some 14⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/15", some 15⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/16", some 16⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/17", some 17⟩, ⟨UsLaw.Cfr.T9.«s130.4», "a/18", some 18⟩], quote := "will be calculated at the hourly" },
+        { kind := .effect, who := "service recipient and requester", what := "jointly and severally liable for user fee payments", refs := [⟨UsLaw.Cfr.T9.«s130.6», "", none⟩, ⟨UsLaw.Cfr.T9.«s130.7», "", none⟩], quote := "jointly and severally liable for payment" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/11", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/12", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/13", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/14", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/15", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/16", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/17", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "a/18", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.4», "b", some 19⟩, rules := [{ kind := .duty, who := "user", what := "pay online overtime rate per employee instead of hourly fee", cond := ["service needed outside normal tour of duty"], quote := "pay the rate found online" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s130_5 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s130.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s130.5», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.5», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "APHIS", what := "user fees for diagnostics in livestock/poultry disease programs", quote := "APHIS will not charge user fees" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.5», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "APHIS", what := "user fees for diagnostics supporting zoonotic surveillance", cond := ["Administrator determines significant threat to human health"], quote := "APHIS will not charge user fees" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.5», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "APHIS", what := "user fees when foreign animal disease reagents distributed domestically", quote := "APHIS will not charge user fees" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.5», "b", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s130_6 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s130.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s130.6», "a", some 0⟩, rules := [{ kind := .effect, who := "service recipient and requester", what := "jointly and severally liable for assessed fees", quote := "jointly and severally liable for payment" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.6», "b", some 1⟩, rules := [{ kind := .effect, who := "reservation fee", what := "applied to user fees under § 130.3(b) and (c)", refs := [⟨UsLaw.Cfr.T9.«s130.3», "b", some 6⟩, ⟨UsLaw.Cfr.T9.«s130.3», "c", some 9⟩], quote := "applied to the APHIS user fees" },
+        { kind := .duty, who := "user", what := "pay special mail handling costs in addition to user fee", cond := ["service requires special mail handling"], quote := "user must pay all costs incurred" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.6», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "user", what := "pay Table 1 overtime rate per employee plus flat fee", cond := ["flat rate service outside normal tour"], quote := "pay the overtime rate listed in" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.6», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "user", what := "pay § 130.4(b) premium rate per employee instead of hourly fee", cond := ["hourly service outside normal tour"], refs := [⟨UsLaw.Cfr.T9.«s130.4», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s130.4», "b", some 19⟩], quote := "pay the premium rate described in" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.6», "c", some 7⟩, rules := [{ kind := .duty, who := "user", what := "pay quarantine and related test fees prior to animal release", quote := "paid prior to the release of" },
+        { kind := .duty, who := "user", what := "pay supervision and inspection fees when billed or per agreement", refs := [⟨UsLaw.Cfr.T9.«s130.4», "", none⟩], quote := "paid when billed, or, if covered" },
+        { kind := .duty, who := "user", what := "pay export health certificate fees prior to receipt", exc := ["user has acceptable credit and requests billing"], refs := [⟨UsLaw.Cfr.T9.«s130.3», "f", some 27⟩], quote := "paid prior to receipt of endorsed" },
+        { kind := .duty, who := "user", what := "pay veterinary diagnostic fees when service is requested", exc := ["user has acceptable credit and requests billing"], quote := "paid when the veterinary diagnostic service" },
+        { kind := .duty, who := "user", what := "pay other user fees when service is provided", exc := ["user has acceptable credit and requests billing"], refs := [⟨UsLaw.Cfr.T9.«s130.4», "", none⟩], quote := "paid when service is provided" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.6», "d", some 13⟩, rules := [{ kind := .duty, who := "payer", what := "pay exact amount due", quote := "Payment must be for the exact" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.6», "d/1", some 14⟩, rules := [{ kind := .permission, who := "payer", what := "pay by cash during normal business hours at APHIS office", quote := "Cash will be accepted only during" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.6», "d/2", some 15⟩, rules := [{ kind := .permission, who := "payer", what := "pay by US bank check payable to USDA", quote := "Checks, including traveler's checks, drawn" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.6», "d/3", some 16⟩, rules := [{ kind := .permission, who := "payer", what := "pay by US bank money order payable to USDA", quote := "Money orders, drawn on a U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.6», "d/4", some 17⟩, rules := [{ kind := .permission, who := "payer", what := "pay by credit card at equipped APHIS office or Center", quote := "Credit cards (VISA TM and MasterCard" }] }],
+    worded := [some 0, some 1, some 5, some 6, some 7, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s130_7 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s130.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "person", what := "pay subsequent user fees before service is provided", cond := ["unbilled fee unpaid 60 days after due"], refs := [⟨UsLaw.Cfr.T9.«s130.7», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "person", what := "pay subsequent user fees before service is provided", cond := ["billed fee unpaid 60 days after bill"], refs := [⟨UsLaw.Cfr.T9.«s130.7», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "person", what := "pay subsequent user fees before service is provided", cond := ["penalty or interest unpaid on delinquent fee"], refs := [⟨UsLaw.Cfr.T9.«s130.7», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "person", what := "pay subsequent user fees before service is provided", cond := ["payment has been dishonored"], refs := [⟨UsLaw.Cfr.T9.«s130.7», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "a/2", some 6⟩, rules := [{ kind := .duty, who := "APHIS", what := "estimate user fee to be paid and resolve difference", refs := [⟨UsLaw.Cfr.T9.«s130.7», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "a/3", some 7⟩, rules := [{ kind := .duty, who := "debtor", what := "make prepayment in guaranteed form", when := "until debtor pays delinquent debt", refs := [⟨UsLaw.Cfr.T9.«s130.7», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "a/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "a/4/i", some 9⟩, rules := [{ kind := .effect, who := "person", what := "service will be denied", cond := ["unbilled fee unpaid 90 days after due"], when := "until debt is paid", refs := [⟨UsLaw.Cfr.T9.«s130.7», "a/4", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "a/4/ii", some 10⟩, rules := [{ kind := .effect, who := "person", what := "service will be denied", cond := ["billed fee unpaid 90 days after bill"], when := "until debt is paid", refs := [⟨UsLaw.Cfr.T9.«s130.7», "a/4", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "a/4/iii", some 11⟩, rules := [{ kind := .effect, who := "person", what := "service will be denied", cond := ["late penalty or interest unpaid on delinquent fee"], when := "until debt is paid", refs := [⟨UsLaw.Cfr.T9.«s130.7», "a/4", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "a/4/iv", some 12⟩, rules := [{ kind := .effect, who := "person", what := "service will be denied", cond := ["payment has been dishonored"], when := "until debt is paid", refs := [⟨UsLaw.Cfr.T9.«s130.7», "a/4", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "b", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "b/1", some 14⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "not release quarantined animals or birds", cond := ["fee due unpaid, inadequate, or unacceptable"], refs := [⟨UsLaw.Cfr.T9.«s130.7», "b", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "b/2", some 15⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "not release export health certificate", cond := ["fee due unpaid, inadequate, or unacceptable"], refs := [⟨UsLaw.Cfr.T9.«s130.7», "b", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "b/3", some 16⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "not release test result, endorsed certificate, or service", cond := ["fee due unpaid, inadequate, or unacceptable"], refs := [⟨UsLaw.Cfr.T9.«s130.7», "b", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "c", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "c/1", some 18⟩, rules := [{ kind := .duty, who := "APHIS", what := "impose late payment penalty and interest charges", cond := ["unbilled fees unpaid 30 days after due"], refs := [⟨UsLaw.Cfr.T9.«s130.7», "c", some 17⟩, ⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "c/2", some 19⟩, rules := [{ kind := .duty, who := "APHIS", what := "impose late payment penalty and interest charges", cond := ["billed fees unpaid 30 days after bill"], refs := [⟨UsLaw.Cfr.T9.«s130.7», "c", some 17⟩, ⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "d", some 20⟩, rules := [{ kind := .effect, who := "debtor", what := "incur interest, penalty charges, and administrative charges", cond := ["fees paid with dishonored forms of payment"], amt := "$20.00", refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "Administrative charges will be assessed at $20.00" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "e", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "e/1", some 22⟩, rules := [{ kind := .duty, who := "APHIS", what := "collect taxpayer identification number", exc := ["person is a Federal agency"], quote := "APHIS will collect a taxpayer identification number" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "e/2", some 23⟩, rules := [{ kind := .duty, who := "APHIS", what := "notify Treasury of debts over 180 days delinquent", quote := "APHIS will notify the Department of Treasury" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "e/3", some 24⟩, rules := [{ kind := .duty, who := "APHIS", what := "transfer debts over 180 days delinquent to Treasury", exc := ["debts meet exception requirements"], quote := "APHIS will transfer debts that are over" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "e/4", some 25⟩, rules := [{ kind := .duty, who := "APHIS", what := "report all unpaid debts to credit reporting bureaus", quote := "APHIS will report all unpaid debts" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "f", some 26⟩, rules := [{ kind := .effect, who := "animals or birds", what := "deemed to be abandoned", cond := ["in quarantine over 30 days after period"], quote := "will be deemed to be abandoned." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "f/1", some 27⟩, rules := [{ kind := .permission, who := "APHIS", what := "seize and sell or dispose of abandoned animals", cond := ["released from quarantine", "sale not contrary to Federal law"], refs := [⟨UsLaw.Cfr.T9.«s130.7», "f", some 26⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s130.7», "f/2", some 28⟩, rules := [{ kind := .permission, who := "APHIS", what := "seize and dispose of abandoned animals and recover expenses", cond := ["cannot be released from quarantine"], refs := [⟨UsLaw.Cfr.T9.«s130.7», "f", some 26⟩, ⟨UsLaw.Cfr.T9.«s130.6», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s145_1 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.1», "", none⟩, rules := [{ kind := .definition, who := "singular and plural terms", what := "deemed to import each other as context demands", quote := "deemed to import the plural" },
+        { kind := .definition, who := "Administrator", what := "Administrator of APHIS or authorized representative", quote := "Administrator. The Administrator, Animal and Plant" },
+        { kind := .definition, who := "Affiliated flockowner", what := "flockowner participating in Plan through agreement with participating hatchery", quote := "Affiliated flockowner. A flockowner who" },
+        { kind := .definition, who := "Animal and Plant Health Inspection Service", what := "Animal and Plant Health Inspection Service of USDA", quote := "Animal and Plant Health Inspection Service. The" },
+        { kind := .definition, who := "Authorized agent", what := "person designated under § 145.11(a) to collect official samples", refs := [⟨UsLaw.Cfr.T9.«s145.11», "a", some 0⟩], quote := "Authorized agent. Any person designated under" },
+        { kind := .definition, who := "Authorized laboratory", what := "laboratory meeting § 147.52 requirements qualified to perform assays", refs := [⟨UsLaw.Cfr.T9.«s147.52», "", none⟩], quote := "Authorized laboratory. An authorized laboratory is" },
+        { kind := .definition, who := "Authorized testing agent", what := "person designated to collect samples and perform whole blood test", refs := [⟨UsLaw.Cfr.T9.«s145.11», "a", some 0⟩], quote := "Authorized testing agent. Any person designated" },
+        { kind := .definition, who := "Avian influenza", what := "poultry infection caused by specified H5, H7, or virulent virus", quote := "Avian influenza. Avian influenza is defined" },
+        { kind := .definition, who := "Baby poultry", what := "newly hatched poultry", quote := "Baby poultry. Newly hatched poultry" },
+        { kind := .definition, who := "Colon bacilli", what := "gram negative non spore-forming lactose-fermenting bacilli indexing fecal contamination", quote := "Colon bacilli. For the purpose of" },
+        { kind := .definition, who := "Dealer", what := "individual or business dealing in commerce in hatching poultry products", exc := ["deals in buying and selling for slaughter only"], quote := "Dealer. An individual or business that" },
+        { kind := .definition, who := "Department", what := "U.S. Department of Agriculture", quote := "Department. The U.S. Department of Agriculture." },
+        { kind := .definition, who := "Domesticated", what := "propagated and maintained under control of a person", quote := "Domesticated. Propagated and maintained under the" },
+        { kind := .definition, who := "Equivalent or equivalent requirements", what := "requirements equal to or exceeding comparison program conditions", quote := "Equivalent or equivalent requirements. Requirements which" },
+        { kind := .definition, who := "Exposed (Exposure)", what := "contact with article infected or contaminated by poultry disease", quote := "Exposed (Exposure). Contact with birds, equipment," },
+        { kind := .definition, who := "Flock", what := "all poultry of one mating kind on one farm", scope := "as applied to breeding", quote := "Flock—(1) As applied to breeding. All poultry" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.1», "2", some 0⟩, rules := [{ kind := .definition, who := "Flock", what := "all poultry on one farm with 21-day segregation exceptions", scope := "as applied to disease control", quote := "(2) As applied to disease control. All" },
+        { kind := .definition, who := "Fluff sample", what := "feathers, shell membrane, and debris from poultry hatching", quote := "Fluff sample. Feathers, shell membrane, and" },
+        { kind := .definition, who := "Fowl typhoid or typhoid", what := "poultry disease caused by Salmonella Gallinarum", quote := "Fowl typhoid or typhoid. A disease" },
+        { kind := .definition, who := "Franchise breeder", what := "breeder authorizing hatcheries to use specific strain or trade name", quote := "Franchise breeder. A breeder who normally" },
+        { kind := .definition, who := "Franchise hatchery", what := "hatchery authorized by franchise breeder to use trade name", quote := "Franchise hatchery. A hatchery which has" },
+        { kind := .definition, who := "H5/H7 low pathogenic avian influenza (LPAI)", what := "poultry infection caused by specified low pathogenic H5/H7 virus", quote := "H5/H7 low pathogenic avian influenza (LPAI)." },
+        { kind := .definition, who := "Hatchery", what := "equipment on one premises operated for baby poultry or eggs", quote := "Hatchery. Hatchery equipment on one premises" },
+        { kind := .definition, who := "Independent flock", what := "hatching egg flock having no ownership affiliation with hatchery", quote := "Independent flock. A flock that produces" },
+        { kind := .definition, who := "Infected flock", what := "flock with bird discovered infected with Plan communicable disease", quote := "Infected flock. A flock in which" },
+        { kind := .definition, who := "Midlay", what := "approximately 2-3 months after flock begins laying or resumes", quote := "Midlay. Approximately 2-3 months after" },
+        { kind := .definition, who := "Multiplier breeding flock", what := "flock intended to produce commercial egg or meat progeny", quote := "Multiplier breeding flock. A flock that" },
+        { kind := .definition, who := "Newcastle disease", what := "poultry infection caused by virulent Newcastle disease virus", quote := "Newcastle disease. Newcastle disease (ND) is" },
+        { kind := .definition, who := "NPIP Program Standards", what := "document containing tests and sanitation procedures approved under § 147.53", refs := [⟨UsLaw.Cfr.T9.«s147.53», "", none⟩], quote := "NPIP Program Standards. A document that" },
+        { kind := .definition, who := "NPIP Technical Committee", what := "expert committee appointed and approved to evaluate proposed Plan changes", quote := "NPIP Technical Committee. A committee made" },
+        { kind := .definition, who := "Official State Agency", what := "State authority recognized by Department to cooperate administering Plan", quote := "Official State Agency. The State authority" },
+        { kind := .definition, who := "Official supervision", what := "direction, inspection, and evaluation of compliance with Plan", scope := "as applied to Plan programs", quote := "Official supervision—(1) As applied to Plan" },
+        { kind := .definition, who := "Official supervision", what := "direction, inspection, and evaluation of compliance with State program", scope := "as applied to non-Plan equivalent programs", quote := "(2) As applied to non-Plan but equivalent" },
+        { kind := .definition, who := "Person", what := "natural person, firm, or corporation", quote := "Person. A natural person, firm, or" },
+        { kind := .definition, who := "Plan", what := "provisions of National Poultry Improvement Plan in this part", quote := "Plan. The provisions of the National" },
+        { kind := .definition, who := "Poultry", what := "domesticated fowl bred primarily for producing eggs or meat", exc := ["doves and pigeons"], quote := "Poultry. Domesticated fowl, including chickens," },
+        { kind := .definition, who := "Primary breeding flock", what := "flock maintained for establishing, continuing, or improving parent lines", quote := "Primary breeding flock. A flock composed" },
+        { kind := .definition, who := "Products", what := "poultry breeding stock, hatching eggs, baby poultry, and started poultry", quote := "Products. Poultry breeding stock and hatching" },
+        { kind := .definition, who := "Program", what := "management, sanitation, testing, and monitoring procedures for official Plan classification", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "Program. Management, sanitation, testing, and" },
+        { kind := .definition, who := "Public exhibition", what := "public show of poultry", quote := "Public exhibition. A public show of" },
+        { kind := .definition, who := "Pullorum disease or pullorum", what := "poultry disease caused by Salmonella Pullorum", quote := "Pullorum disease or pullorum. A disease" },
+        { kind := .definition, who := "Reactor", what := "bird reacting positively to required or recommended test", refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "Reactor. A bird that has a" },
+        { kind := .definition, who := "Salmonella", what := "bacteria belonging to the genus Salmonella including arizona group", quote := "Salmonella. Any bacteria belonging to the" },
+        { kind := .definition, who := "Salmonella Enteritidis", what := "bacteria found in poultry caused by Salmonella Enteritidis", quote := "Salmonella Enteritidis. A bacteria found in" },
+        { kind := .definition, who := "Sanitize", what := "treat with EPA-registered product approved by Official State Agency", quote := "Sanitize. To treat with a product" },
+        { kind := .definition, who := "Senior Coordinator", what := "Service employee whose duties include Plan administration and conference roles", refs := [⟨UsLaw.Cfr.T9.«s147.47», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.1», "3", some 1⟩, ⟨UsLaw.Cfr.T9.«s145.1», "4", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.1», "5", some 3⟩, ⟨UsLaw.Cfr.T9.«s145.1», "6", some 4⟩, ⟨UsLaw.Cfr.T9.«s145.1», "7", some 5⟩, ⟨UsLaw.Cfr.T9.«s145.1», "8", some 6⟩, ⟨UsLaw.Cfr.T9.«s145.1», "9", some 7⟩], quote := "Senior Coordinator. An employee of the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.1», "3", some 1⟩, rules := [{ kind := .duty, who := "Senior Coordinator", what := "plan, organize, and conduct the Plan Conference", refs := [⟨UsLaw.Cfr.T9.«s145.1», "2", some 0⟩], quote := "(3) Planning, organizing, and conducting the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.1», "4", some 2⟩, rules := [{ kind := .duty, who := "Senior Coordinator", what := "review NPIP authorized laboratories as described in § 147.52", refs := [⟨UsLaw.Cfr.T9.«s145.1», "2", some 0⟩, ⟨UsLaw.Cfr.T9.«s147.52», "", none⟩], quote := "(4) Reviewing NPIP authorized laboratories as" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.1», "5", some 3⟩, rules := [{ kind := .duty, who := "Senior Coordinator", what := "coordinate State administration of NPIP through periodic reviews", refs := [⟨UsLaw.Cfr.T9.«s145.1», "2", some 0⟩], quote := "(5) Coordinating the State administration of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.1», "6", some 4⟩, rules := [{ kind := .duty, who := "Senior Coordinator", what := "coordinate rulemaking to incorporate approved proposed changes into regulations", refs := [⟨UsLaw.Cfr.T9.«s145.1», "2", some 0⟩], quote := "(6) Coordinating rulemaking to incorporate the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.1», "7", some 5⟩, rules := [{ kind := .duty, who := "Senior Coordinator", what := "direct the production of official NPIP publications", refs := [⟨UsLaw.Cfr.T9.«s145.1», "2", some 0⟩], quote := "(7) Directing the production of official" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.1», "8", some 6⟩, rules := [{ kind := .duty, who := "Senior Coordinator", what := "propose an annual budget for plan activities and General Conference Committee", refs := [⟨UsLaw.Cfr.T9.«s145.1», "2", some 0⟩], quote := "(8) Proposing an annual budget for" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.1», "9", some 7⟩, rules := [{ kind := .duty, who := "Senior Coordinator", what := "provide overall administration of the NPIP", refs := [⟨UsLaw.Cfr.T9.«s145.1», "2", some 0⟩], quote := "(9) Providing overall administration of the" },
+        { kind := .definition, who := "Service", what := "Animal and Plant Health Inspection Service, Veterinary Services, of USDA", quote := "Service. The Animal and Plant Health" },
+        { kind := .definition, who := "Serial", what := "total quantity of completed product thoroughly mixed and numbered", quote := "Serial. The total quantity of completed" },
+        { kind := .definition, who := "Sexual maturity", what := "average age at which poultry species can biologically reproduce", quote := "Sexual maturity. The average age at" },
+        { kind := .definition, who := "Started poultry", what := "young poultry fed and watered and under 6 months old", quote := "Started poultry. Young poultry (chicks, pullets," },
+        { kind := .definition, who := "State", what := "any State, the District of Columbia, or Puerto Rico", quote := "State. Any State, the District of" },
+        { kind := .definition, who := "State Inspector", what := "person employed or authorized under § 145.11(b) to perform functions", refs := [⟨UsLaw.Cfr.T9.«s145.11», "b", some 1⟩], quote := "State Inspector. Any person employed or" },
+        { kind := .definition, who := "Stock", what := "progeny of a specific breeding combination within poultry species", quote := "Stock. A term used to identify" },
+        { kind := .definition, who := "Strain", what := "breeding stock bearing given name produced through five generations", quote := "Strain. Poultry breeding stock bearing a" },
+        { kind := .definition, who := "Succeeding flock", what := "flock brought onto premises within 12 months after infected flock", quote := "Succeeding flock. A flock brought onto" },
+        { kind := .definition, who := "Suspect flock", what := "flock with evidence of exposure to communicable poultry disease", quote := "Suspect flock. A flock shall be" },
+        { kind := .definition, who := "Trade name or number", what := "lawful name or number applied to stock or product", quote := "Trade name or number. A name or" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s145_10 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "", none⟩, rules := [{ kind := .permission, who := "qualified flock, product, or State", what := "designated by corresponding illustrative design in this section", quote := "may be designated by the corresponding" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "j", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "k", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "l", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "m", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "n", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "o", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "p", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "q", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "r", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "s", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "t", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "u", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "v", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.10», "w", some 22⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s145_101 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.101», "", none⟩, rules := [{ kind := .definition, who := "Egg/meat-type bird", what := "birds grown under confinement for egg or meat production", quote := "Egg/meat-type bird. Birds grown under" },
+        { kind := .definition, who := "Game birds", what := "domesticated fowl including pheasants, partridge, quail, grouse, guineas", quote := "Game birds. Domesticated fowl such as" },
+        { kind := .definition, who := "Raised-for-release bird", what := "birds grown under confinement for release on preserves or wild", quote := "Raised-for-release bird. Birds grown under" }] }],
     worded := [none] }
 
-noncomputable def c_s73_2 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s73.2»,
+noncomputable def c_s145_102 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s73.2», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "ship scabies-affected cattle interstate for immediate slaughter", cond := ["single non-toxaphene dipping within 10 days", "to recognized center"], scope := "interstate", refs := [⟨UsLaw.Cfr.T9.«s73.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s73.2», "a/2", some 2⟩], quote := "may be shipped or transported interstate" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.2», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "divert cattle en route", quote := "They shall not be diverted en" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.2», "a/2", some 2⟩, rules := [{ kind := .duty, who := "shipper or carrier", what := "placard conveyance and mark billing Treated Scabby Cattle", refs := [⟨UsLaw.Cfr.T9.«s73.6», "", none⟩], quote := "conveyance shall be placarded and the" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.2», "b", some 3⟩, rules := [{ kind := .duty, who := "owner", what := "slaughter cattle or redip cattle", when := "within 14 days from dipping date", refs := [⟨UsLaw.Cfr.T9.«s73.2», "a", some 0⟩], quote := "shall be slaughtered within 14 days" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.2», "c", some 4⟩, rules := [{ kind := .permission, who := "person", what := "ship exposed uninfected free area cattle for slaughter", cond := ["to slaughtering center with separate pens", "marked per § 73.6"], scope := "interstate", refs := [⟨UsLaw.Cfr.T9.«s73.6», "", none⟩], quote := "may be shipped or transported interstate" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.2», "d", some 5⟩, rules := [{ kind := .permission, who := "person", what := "move undiseased quarantined herds interstate for slaughter", cond := ["inspected within 10 days", "accompanied by inspector certificate"], scope := "interstate", quote := "may be shipped, transported, or otherwise" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "", none⟩, rules := [{ kind := .duty, who := "participating flocks and products", what := "comply with subpart A and this subpart", quote := "shall comply with the applicable general provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Breeder", what := "individual or business maintaining breeding flock for specified purposes", quote := "Breeder. An individual or business that maintains" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Hatchery", what := "operation hatching eggs without maintaining breeding flock", quote := "Hatchery. A category of operations in which" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Grower", what := "operation raising birds without breeding flock or hatchery", quote := "Grower. A category of operations in which" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Dealer", what := "individual or business reselling eggs, chicks, or birds", quote := "Dealer. An individual or business that resells" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "b/1", some 6⟩, rules := [{ kind := .definition, who := "Egg", what := "egg laid by female bird for hatching chick", quote := "Egg. An egg laid by a female" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "b/2", some 7⟩, rules := [{ kind := .definition, who := "Chick", what := "bird newly hatched from an egg", quote := "Chick. A bird that is newly hatched" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "b/3", some 8⟩, rules := [{ kind := .definition, who := "Started bird", what := "bird between newly hatched chick and mature bird", quote := "Started bird. A bird that is between" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "b/4", some 9⟩, rules := [{ kind := .definition, who := "Mature bird", what := "bird fully colored having reached average maximum species size", quote := "Mature bird. A bird that is fully" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "c", some 10⟩, rules := [{ kind := .effect, who := "products", what := "lose identity under Plan terminology", cond := ["not maintained under conditions in § 145.5(a)"], refs := [⟨UsLaw.Cfr.T9.«s145.5», "a", some 0⟩], quote := "Products shall lose their identity under Plan" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "d", some 11⟩, rules := [{ kind := .duty, who := "participant", what := "ensure hatching eggs are nest clean, fumigated, or sanitized", quote := "Hatching eggs produced by breeding flocks shall" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "e", some 12⟩, rules := [{ kind := .prohibition, who := "participant", what := "raising gallinaceous flocks and waterfowl on same premises", exc := ["registered under subpart E of this part"], quote := "gallinaceous flocks and waterfowl flocks may not" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "f", some 13⟩, rules := [{ kind := .duty, who := "participant", what := "provide nutritive material free of officially represented avian pathogens", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "nutritive material provided to baby poultry must" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "g", some 14⟩, rules := [{ kind := .effect, who := "non-breeder game bird flock", what := "covered under same NPIP hatchery approval number", cond := ["on premises with breeders and testing met"], quote := "covered under the same NPIP hatchery approval" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "h", some 15⟩, rules := [{ kind := .duty, who := "participant", what := "enroll all participating raised-for-release game bird flocks under subpart", quote := "raised-for-release game bird flocks, regardless of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "i", some 16⟩, rules := [{ kind := .permission, who := "breeder, hatchery, or grower", what := "act as dealer without being categorized as dealer", quote := "may also be a dealer without being" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "j", some 17⟩, rules := [{ kind := .permission, who := "participating flocks", what := "report poultry sales using VS Form 9-3 or 9-3I", cond := ["approved by Service and Official State Agencies"], refs := [⟨UsLaw.Cfr.T9.«s145.102», "j/1", some 18⟩, ⟨UsLaw.Cfr.T9.«s145.102», "j/2", some 19⟩, ⟨UsLaw.Cfr.T9.«s145.102», "j/3", some 20⟩, ⟨UsLaw.Cfr.T9.«s145.102», "j/4", some 21⟩, ⟨UsLaw.Cfr.T9.«s145.102», "j/5", some 22⟩, ⟨UsLaw.Cfr.T9.«s145.102», "j/6", some 23⟩, ⟨UsLaw.Cfr.T9.«s145.102», "j/7", some 24⟩, ⟨UsLaw.Cfr.T9.«s145.102», "j/8", some 25⟩], quote := "participating flocks may report poultry sales to" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "j/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "j/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "j/3", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "j/4", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "j/5", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "j/6", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "j/7", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "j/8", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "j/8/i", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.102», "j/8/ii", some 27⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
 
-noncomputable def c_s73_3 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s73.3»,
+noncomputable def c_s145_103 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s73.3», "", none⟩, rules := [{ kind := .permission, who := "person", what := "ship scabies-affected cattle interstate for any purpose", cond := ["dipped twice 10 to 14 days apart under supervision"], scope := "interstate", quote := "may be shipped interstate for any" },
-        { kind := .permission, who := "person", what := "ship scabies-affected cattle interstate after one dipping", cond := ["dipped once at origin", "arranged second supervised dipping"], scope := "interstate", refs := [⟨UsLaw.Cfr.T9.«s73.6», "", none⟩], quote := "may be so shipped if dipped" },
-        { kind := .duty, who := "shipper or carrier", what := "placard conveyance and mark billing Treated Scabby Cattle", cond := ["shipped after single dipping with second dipping arranged"], refs := [⟨UsLaw.Cfr.T9.«s73.6», "", none⟩], quote := "billing shall be marked “Treated Scabby" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "", none⟩, rules := [{ kind := .permission, who := "participating flocks and produced items", what := "be designated by specified terms and designs", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "may be designated by the following terms" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b", some 1⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean", what := "flock demonstrated free from pullorum and typhoid", refs := [⟨UsLaw.Cfr.T9.«s145.103», "b/1", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/2", some 3⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3", some 7⟩, ⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "A flock in which freedom from pullorum" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b/1", some 2⟩, rules := [{ kind := .effect, who := "flock", what := "qualifies under paragraph (b)(1)", quote := "officially blood tested within the past 12" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b/2/i", some 4⟩, rules := [{ kind := .effect, who := "started or mature bird flock", what := "meets requirement (b)(2)(i)", when := "within 48 hours", quote := "flock is located in a State where" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "started or mature bird flock", what := "meets requirement (b)(2)(ii)", quote := "flock is composed entirely of birds that" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "Authorized Testing Agent", what := "blood test up to 300 birds per flock", cond := ["exposed to pullorum-typhoid", "unclassified flock on premises previous year"], amt := "up to 300 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.14», "a/1", some 1⟩], quote := "must blood test up to 300" },
+        { kind := .duty, who := "Official State Agency", what := "evaluate previous blood tests, origins, and contact probability", when := "making exposure determination and setting test count", refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/1", some 1⟩], quote := "Official State Agency shall evaluate the results" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b/3", some 7⟩, rules := [{ kind := .effect, who := "breeding flock", what := "qualifies under paragraph (b)(3)", amt := "300 birds", refs := [⟨UsLaw.Cfr.T9.«s145.103», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/ii", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/iii", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/iv", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/v", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/vi", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/vii", some 14⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/viii", some 15⟩], quote := "originated from U.S. Pullorum-Typhoid Clean breeding" },
+        { kind := .permission, who := "breeding flock", what := "use approved monitoring program in lieu of blood testing", quote := "may be used in lieu of annual" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b/3/i", some 8⟩, rules := [{ kind := .effect, who := "breeding flock", what := "meets requirement (b)(3)(i)", scope := "within the State", quote := "All hatcheries within the State are qualified" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b/3/ii", some 9⟩, rules := [{ kind := .effect, who := "breeding flock", what := "meets requirement (b)(3)(ii)", scope := "within the State", quote := "All hatchery supply flocks within the State" },
+        { kind := .duty, who := "participating flock owner", what := "demonstrate freedom by blood test of each fowl", cond := ["non-waterfowl domesticated fowl on premises"], quote := "freedom from pullorum-typhoid infection shall be demonstrated" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b/3/iii", some 10⟩, rules := [{ kind := .prohibition, who := "any person", what := "ship non-clean products into the State", scope := "into the State", quote := "All shipments of products other than U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b/3/iv", some 11⟩, rules := [{ kind := .duty, who := "persons performing diagnostic services", what := "report source of specimens within 48 hours", when := "within 48 hours", scope := "within the State", quote := "required to report to the Official State" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b/3/v", some 12⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "promptly investigate disease outbreak origin", exc := ["origin or exposure involves another State"], quote := "promptly followed by an investigation by the" },
+        { kind := .duty, who := "National Poultry Improvement Plan", what := "conduct investigation", cond := ["origin or exposure involves another State"], quote := "National Poultry Improvement Plan will conduct an" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b/3/vi", some 13⟩, rules := [{ kind := .duty, who := "flock owner and Official State Agency", what := "quarantine infected flocks until marketed, destroyed, or tested", refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/5", some 5⟩], quote := "All flocks found to be infected with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b/3/vii", some 14⟩, rules := [{ kind := .duty, who := "exhibitor", what := "show poultry from clean flocks or tested negative", exc := ["waterfowl"], when := "within 90 days of public exhibition", quote := "All poultry, including exhibition, exotic, and" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b/3/viii", some 15⟩, rules := [{ kind := .effect, who := "breeding flock", what := "meets requirement (b)(3)(viii)", when := "preceding 24 months", scope := "within the State", quote := "flock is located in a State in" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "b/3/ix", some 16⟩, rules := [{ kind := .power, who := "Service", what := "revoke determination that conditions have been met", refs := [⟨UsLaw.Cfr.T9.«s145.103», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/ii", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/iii", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/iv", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/v", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/vi", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/vii", some 14⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/viii", some 15⟩], quote := "grounds for the Service to revoke its" },
+        { kind := .procedure, who := "Service", what := "investigate and give Official State Agency opportunity to present views", when := "before revoking determination", quote := "Such action shall not be taken until" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "c", some 17⟩, rules := [{ kind := .purpose, who := "game bird industry", what := "provide basis for prevention of H5/H7 avian influenza", quote := "intended to be the basis from which" },
+        { kind := .effect, who := "flock or premises and produced items", what := "qualify as U.S. H5/H7 Avian Influenza Clean", refs := [⟨UsLaw.Cfr.T9.«s145.103», "c/1", some 18⟩, ⟨UsLaw.Cfr.T9.«s145.103», "c/2", some 21⟩], quote := "will qualify for the classification in this" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "c/1", some 18⟩, rules := [{ kind := .effect, who := "flock", what := "qualifies initially under paragraph (c)", cond := ["30 birds tested negative when over 4 months"], amt := "30 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩], quote := "minimum of 30 birds has been" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "c/1/i", some 19⟩, rules := [{ kind := .duty, who := "participant", what := "test negative sample of at least 30 birds", when := "every 90 days", amt := "at least 30 birds", quote := "sample of at least 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "c/1/ii", some 20⟩, rules := [{ kind := .permission, who := "participant", what := "test sample of fewer than 30 birds", cond := ["pens equally represented and 30 birds tested"], when := "within each 90-day period", amt := "30 birds", quote := "sample of fewer than 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "c/2", some 21⟩, rules := [{ kind := .duty, who := "participant", what := "test negative representative sample of 30 birds", cond := ["non-breeding flocks retained on breeding flock premises"], when := "every 90 days", amt := "at least 30 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩], quote := "representative sample of at least 30" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "d", some 22⟩, rules := [{ kind := .purpose, who := "game bird industry", what := "provide basis for salmonellosis prevention and control", quote := "intended to be the basis from which" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "d/1", some 23⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "collect minimum of five environmental samples", when := "at least every 30 days", amt := "minimum of five environmental samples", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "Authorized Agent shall collect a minimum of" },
+        { kind := .duty, who := "authorized laboratory", what := "perform testing", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "Testing must be performed at an authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "d/2", some 24⟩, rules := [{ kind := .duty, who := "participant", what := "derive products from hatchery meeting classification requirements", cond := ["claiming products are U.S. Salmonella Monitored"], quote := "all products shall be derived from a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.103», "d/3", some 25⟩, rules := [{ kind := .power, who := "Official State Agency", what := "revoke U.S. Salmonella Monitored classification", cond := ["participant fails to follow recommended corrective measures"], quote := "classification in this paragraph (d) may be" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
-noncomputable def c_s73_4 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s73.4»,
+noncomputable def c_s145_104 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.104»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s73.4», "", none⟩, rules := [{ kind := .permission, who := "person", what := "ship exposed undiseased cattle interstate for any purpose", cond := ["dipped in permitted dip at origin under supervision"], scope := "interstate", quote := "may be shipped interstate for any" },
-        { kind := .permission, who := "person", what := "dip exposed undiseased cattle en route", cond := ["special permission obtained from Administrator"], quote := "may be dipped en route by" },
-        { kind := .duty, who := "carrier or shipper", what := "placard conveyance and mark billing Cattle Exposed to Scabies", cond := ["dipped en route"], refs := [⟨UsLaw.Cfr.T9.«s73.6», "", none⟩], quote := "billing shall be marked “Cattle Exposed" },
-        { kind := .prohibition, who := "person", what := "permit exposed cattle to mingle with other cattle | until: disposed of in accordance with this part", cond := ["dipped en route"], quote := "shall not be permitted to mingle" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T9.«s145.104», "a/1", some 1⟩, rules := [{ kind := .effect, who := "State", what := "declared a U.S. Pullorum-Typhoid Clean State", cond := ["State complies with provisions and disease absence criteria"], refs := [⟨UsLaw.Cfr.T9.«s145.104», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.104», "a/1/ii", some 3⟩], quote := "declared a U.S. Pullorum-Typhoid Clean State" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.104», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "State", what := "meets clean State qualification condition", refs := [⟨UsLaw.Cfr.T9.«s145.23», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.73», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/i", some 8⟩], quote := "State is in compliance with the provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.104», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "State", what := "meets disease-free status condition", exc := ["disease in waterfowl, exhibition poultry, or game birds"], when := "preceding 12 months", quote := "No pullorum disease or fowl typhoid is" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.104», "a/2", some 4⟩, rules := [{ kind := .power, who := "Service", what := "revoke determination that State is entitled to classification", cond := ["conditions discontinued, repeated outbreaks, or infection spreads"], refs := [⟨UsLaw.Cfr.T9.«s145.104», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.104», "a/1/ii", some 3⟩], quote := "grounds to revoke its determination that the" },
+        { kind := .procedure, who := "Service", what := "conduct investigation and give hearing opportunity", when := "prior to revoking determination", quote := "Such action shall not be taken until" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.104», "b", some 5⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s73_5 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s73.5»,
+noncomputable def c_s145_11 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s73.5», "", none⟩, rules := [{ kind := .permission, who := "person", what := "move undiseased herd from quarantined area interstate", cond := ["inspected within 10 days", "accompanied by inspector certificate"], scope := "interstate", quote := "may be shipped, transported, or otherwise" },
-        { kind := .permission, who := "person", what := "move undiseased and unexposed herds directly to slaughter", cond := ["Administrator makes area determination", "accompanied by required statement"], scope := "interstate", refs := [⟨UsLaw.Cfr.T9.«s73.10», "", none⟩], quote := "may be moved interstate in accordance" },
-        { kind := .permission, who := "person", what := "treat herd with ivermectin in lieu of dipping", cond := ["herd physically separated for 14 days after treatment"], quote := "treatment with ivermectin may be used" },
-        { kind := .prohibition, who := "person", what := "divert cattle moved under section en route", quote := "shall not be diverted en route" },
-        { kind := .duty, who := "shipper or owner", what := "accompany cattle with waybill or signed statement detailing shipment", quote := "must be accompanied by a waybill" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T9.«s145.11», "a", some 0⟩, rules := [{ kind := .power, who := "Official State Agency", what := "designate qualified persons as Authorized Agents or Authorized Testing Agents", refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "may designate qualified persons as Authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.11», "b", some 1⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "employ or authorize qualified persons as State Inspectors", quote := "Official State Agency shall employ or" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.11», "c", some 2⟩, rules := [{ kind := .power, who := "Official State Agency", what := "cancel authorities on grounds of incompetence or noncompliance", quote := "Authorities issued under the provisions of" },
+        { kind := .prohibition, who := "Official State Agency", what := "cancel authority", exc := ["thorough investigation made, notice given, and opportunity to present views"], quote := "Such actions shall not be taken" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s73_6 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s73.6»,
+noncomputable def c_s145_12 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s73.6», "", none⟩, rules := [{ kind := .duty, who := "transportation company", what := "affix and maintain durable placards on both sides of conveyance", amt := ">= 5.5 by 8 inches, letters >= 1.5 inches", quote := "shall securely affix to and maintain" },
-        { kind := .duty, who := "carrier issuing billing papers", what := "plainly write or stamp designated words on face of papers", quote := "plainly write or stamp upon the" },
-        { kind := .duty, who := "carrier", what := "immediately affix or replace placards and mark new waybills", cond := ["placards missing, destroyed, illegible, or cattle transferred"], quote := "placards shall be immediately affixed or" }] }],
-    worded := [none] }
-
-noncomputable def c_s73_7 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s73.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s73.7», "", none⟩, rules := [{ kind := .prohibition, who := "person, firm, or corporation", what := "move quarantined cattle from free area interstate", scope := "interstate", quote := "No person, firm, or corporation shall" },
-        { kind := .permission, who := "person, firm, or corporation", what := "move quarantined cattle interstate from free area", cond := ["complying strictly with requirements for quarantined cattle"], scope := "interstate", quote := "cattle may be delivered for transportation" },
-        { kind := .exemption, who := "cattle certified free from disease", what := "prohibition against movement from free area interstate", cond := ["certified by inspector before entering free area"], scope := "interstate", quote := "section shall not apply to cattle" }] }],
-    worded := [none] }
-
-noncomputable def c_s73_8 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s73.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s73.8», "a", some 0⟩, rules := [{ kind := .effect, who := "healthy cattle unloaded into infectious premises en route", what := "treated as exposed cattle subject to exposed cattle rules", quote := "shall be treated as exposed cattle" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s73.8», "b", some 1⟩, rules := [{ kind := .duty, who := "person handling cattle", what := "handle cattle found affected or exposed en route as diseased", refs := [⟨UsLaw.Cfr.T9.«s71.4», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.5», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.6», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.7», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.11», "", none⟩], quote := "thereafter be handled in the same" },
-        { kind := .duty, who := "person in control", what := "clean and disinfect conveyances, chutes, alleys, pens", refs := [⟨UsLaw.Cfr.T9.«s71.4», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.5», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.6», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.7», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s71.11», "", none⟩], quote := "shall be cleaned and disinfected as" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s145.12», "a", some 0⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "audit each participating hatchery at least annually", quote := "Each participating hatchery shall be audited" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.12», "b", some 1⟩, rules := [{ kind := .duty, who := "flock owner", what := "make hatching egg flock records available annually to State Inspector", quote := "records of all flocks maintained primarily" },
+        { kind := .duty, who := "State Inspector", what := "examine hatching egg flock records annually", quote := "examined annually by a State Inspector" },
+        { kind := .duty, who := "flock owner", what := "maintain hatching egg flock records", amt := "3 years", quote := "Records shall be maintained for 3" },
+        { kind := .duty, who := "State Inspector", what := "conduct on-site inspections of flocks and premises", cond := ["determined breach of sanitation, testing, or other provisions"], quote := "On-site inspections of flocks and premises" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s73_9 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s73.9»,
+noncomputable def c_s145_13 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s73.9», "", none⟩, rules := [{ kind := .duty, who := "owner or agent", what := "execute application waiving all United States damage claims", when := "prior to supervised dipping or treatment", quote := "shall first execute and deliver to" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s145.13», "", none⟩, rules := [{ kind := .right, who := "participant notified of apparent noncompliance", what := "reasonable time specified by Agency to demonstrate or achieve compliance", quote := "shall be afforded a reasonable time" },
+        { kind := .power, who := "Official State Agency", what := "debar participant", cond := ["compliance not demonstrated or achieved within specified time"], quote := "Official State Agency may debar the" },
+        { kind := .right, who := "debarred participant", what := "notice of bases and opportunity to present views under Agency procedures", quote := "debarred participant shall be afforded notice" },
+        { kind := .duty, who := "Official State Agency", what := "decide whether debarment order shall continue in effect", quote := "Official State Agency shall thereupon decide" },
+        { kind := .effect, who := "debarment decision of Official State Agency", what := "final", exc := ["participant requests Administrator determination within 30 days"], when := "within 30 days after issuance", quote := "Such decision shall be final unless" },
+        { kind := .duty, who := "Administrator", what := "determine debarment de novo under 7 CFR part 50 rules", cond := ["debarred participant timely requests determination"], quote := "Administrator shall determine the matter de" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.13», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of APHIS or any officer or employee delegated authority", quote := "Administrator means the Administrator, Animal and" }] }],
+    worded := [none, some 0] }
+
+noncomputable def c_s145_14 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "", none⟩, rules := [{ kind := .duty, who := "person testing poultry", what := "test poultry older than four months for official classification", exc := ["turkey candidate under subpart D", "game bird candidate under E or J", "ostrich, emu, rhea, cassowary candidate"], quote := "Poultry must be more than 4" },
+        { kind := .permission, who := "person testing poultry", what := "test turkey candidates at more than 12 weeks of age", scope := "subpart D", quote := "Turkey candidates under subpart D of" },
+        { kind := .permission, who := "person testing poultry", what := "test game bird candidates at over 4 months or sexual maturity", scope := "subpart E or J", quote := "game bird candidates under subpart E" },
+        { kind := .permission, who := "person testing poultry", what := "test ostrich, emu, rhea, and cassowary candidates over 12 months", scope := "subpart F", quote := "ostrich, emu, rhea, and cassowary" },
+        { kind := .duty, who := "person collecting test samples", what := "collect official test samples through authorized person and authorized lab", exc := ["stained antigen rapid whole-blood pullorum-typhoid test"], quote := "Samples for official tests shall be" },
+        { kind := .permission, who := "Authorized Testing Agent or State Inspector", what := "conduct stained antigen rapid whole-blood test for pullorum-typhoid", quote := "stained antigen, rapid whole-blood test for" },
+        { kind := .duty, who := "person testing poultry", what := "test at least 1 bird per pen and 30 per house", quote := "Testing must be conducted as specified" },
+        { kind := .duty, who := "person collecting test samples", what := "collect representative ratio of male and female bird samples", quote := "The ratio of samples collected from" },
+        { kind := .duty, who := "person testing poultry", what := "test all birds in house", cond := ["house contains fewer than 30 birds"], exc := ["ostriches, emus, rheas, cassowaries", "otherwise specified within Plan program"], quote := "In houses containing fewer than 30" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/1", some 1⟩, rules := [{ kind := .definition, who := "official blood tests for pullorum-typhoid", what := "specified standard tube, microagglutination, ELISA, rapid serum, or stained antigen", quote := "The official blood tests for pullorum-typhoid" },
+        { kind := .duty, who := "person conducting official blood test", what := "conduct tests under part 147 or producer literature", refs := [⟨UsLaw.Cfr.T9.«s145.73», "", none⟩], quote := "Official blood tests must be conducted" },
+        { kind := .prohibition, who := "person conducting blood test", what := "use non-polyvalent or unapproved antigens for whole-blood and tube tests", quote := "Only antigens approved by the Department" },
+        { kind := .duty, who := "antigen producer", what := "submit each tube antigen serial upon manufacture and yearly", quote := "Each serial of tube antigen shall" },
+        { kind := .duty, who := "antigen producer", what := "obtain Department approval for microtest antigens and ELISA reagents", quote := "All microtest antigens and enzyme-linked immunosorbent" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/3", some 3⟩, rules := [{ kind := .duty, who := "person testing poultry", what := "wait at least 21 days between pullorum-typhoid antigen tests", amt := ">= 21 days", quote := "There shall be an interval of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/5", some 5⟩, rules := [{ kind := .duty, who := "person testing poultry", what := "include sample from each bird in flock in blood test", exc := ["sample testing permitted under specified conditions"], refs := [⟨UsLaw.Cfr.T9.«s145.23», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.33», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.43», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.53», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.63», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.73», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.83», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.93», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.103», "", none⟩], quote := "The official blood test shall include" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/6/i", some 7⟩, rules := [{ kind := .duty, who := "person evaluating positive poultry", what := "test reactive serum or blood with tube agglutination or microagglutination", refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/1", some 1⟩], quote := "Serum samples that react on rapid" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/6/ii", some 8⟩, rules := [{ kind := .duty, who := "person evaluating positive poultry", what := "submit specified number of reactors to authorized lab for bacteriology", quote := "Reactors to the standard tube agglutination" },
+        { kind := .duty, who := "person performing bacteriological examination", what := "conduct bacteriological examination in accordance with part 147", refs := [⟨UsLaw.Cfr.T9.«s145.73», "", none⟩], quote := "Bacteriological examination must be conducted in" },
+        { kind := .effect, who := "Official State Agency", what := "presume flock not infected with pullorum-typhoid", cond := ["submitted within 10 days", "bacteriology fails to show infection"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/6/i", some 7⟩], quote := "the Official State Agency shall presume" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/6/iii", some 9⟩, rules := [{ kind := .duty, who := "flock owner", what := "isolate and retest reactors within 30 days", cond := ["owner does not submit reactors for bacteriological examination"], when := "within 30 days", refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/1", some 1⟩], quote := "the reactors shall be isolated and" },
+        { kind := .duty, who := "person evaluating positive poultry", what := "perform additional examination under paragraph (a)(6)(ii)", cond := ["retest is positive"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/6/ii", some 8⟩], quote := "If this retest is positive, additional" },
+        { kind := .duty, who := "flock owner", what := "maintain flock under approved security system preventing spread", when := "during 30-day retest period", quote := "During this 30-day period, the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/7", some 10⟩, rules := [{ kind := .right, who := "infected flock", what := "qualify for Plan with two consecutive negative blood tests", cond := ["Salmonella Pullorum or Gallinarum isolated from chicks or fluff"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/1", some 1⟩], quote := "the infected flock shall qualify for" },
+        { kind := .duty, who := "succeeding flock", what := "obtain negative result to official blood test to qualify", refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/1", some 1⟩], quote := "A succeeding flock must be qualified" },
+        { kind := .duty, who := "person testing flock", what := "test all birds for 12 months via State Inspector", exc := ["sample of at least 500 birds approved"], quote := "Testing to qualify flocks for Plan" },
+        { kind := .permission, who := "Official State Agency", what := "allow State Inspector to test sample of at least 500", cond := ["agreed by Agency, owner, and Administrator"], amt := ">= 500 birds", quote := "a sample of at least 500" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/7/i", some 11⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "require blood samples taken from all exposed premises birds", cond := ["primary breeding flock determined exposed"], quote := "The taking of blood samples—performed by" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/7/ii", some 12⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "require banding of all birds of exposed premises", cond := ["primary breeding flock determined exposed"], quote := "The banding of all birds of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/7/iii", some 13⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "require authorized lab blood testing of exposed premises samples", cond := ["primary breeding flock determined exposed"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/1", some 1⟩], quote := "The testing of blood samples at" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/8", some 14⟩, rules := [{ kind := .duty, who := "participant", what := "properly test other domesticated fowl or separate from participating flock", exc := ["waterfowl"], quote := "All domesticated fowl, except waterfowl, on" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/9", some 15⟩, rules := [{ kind := .duty, who := "participant", what := "report all pullorum-typhoid tests to Official State Agency", when := "within 10 days following test completion", quote := "All tests for pullorum-typhoid in" },
+        { kind := .duty, who := "Official State Agency", what := "consider all reactors in determining flock classification", quote := "All reactors shall be considered in" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/10", some 16⟩, rules := [{ kind := .prohibition, who := "person administering drugs", what := "feed or administer reaction-masking drugs within 3 weeks of test", when := "within 3 weeks prior to test", quote := "Any drug, for which there is" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "a/11", some 17⟩, rules := [{ kind := .power, who := "Official State Agency", what := "require additional testing of parent flock", cond := ["evidence indicates hatchery infection transmitted from parent"], quote := "the Official State Agency may, at" },
+        { kind := .effect, who := "parent flock", what := "classification suspended until requalified under classification requirements", cond := ["infection is found in parent flock"], quote := "If infection is found in the" },
+        { kind := .power, who := "Official State Agency", what := "require hatching eggs removed from incubator and destroyed", cond := ["infection found in parent flock"], quote := "the Official State Agency may require" },
+        { kind := .duty, who := "Official State Agency", what := "attempt to locate source of infection", cond := ["Salmonella isolated from hatchery specimen"], quote := "the Official State Agency shall attempt" },
+        { kind := .duty, who := "Official State Agency", what := "report investigation results and elimination action to Service", quote := "The results of the investigation and" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "b/1", some 19⟩, rules := [{ kind := .definition, who := "official tests for M. gallisepticum, M. meleagridis, and M. synoviae", what := "serum plate agglutination, HI test, ELISA test, or molecular test", quote := "The official tests for M. gallisepticum," },
+        { kind := .duty, who := "person testing poultry", what := "confirm positive serological screening results using HI or molecular test", quote := "The HI test or molecular based" },
+        { kind := .duty, who := "person testing poultry", what := "conduct tests in accordance with paragraph (b) and part 147", quote := "Tests must be conducted in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "b/2", some 20⟩, rules := [{ kind := .duty, who := "person conducting serological test", what := "use approved antigens and follow producer recommendations", quote := "The serological tests shall be conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "b/3", some 21⟩, rules := [{ kind := .effect, who := "flock", what := "final status determined under part 147", cond := ["reactors submitted to laboratory prescribed by Agency"], quote := "the final status of the flock" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "b/4", some 22⟩, rules := [{ kind := .prohibition, who := "person administering drugs", what := "feed or administer reaction-masking drug within 3 weeks of test", when := "within 3 weeks prior to test", quote := "Any drug, for which there is" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "b/5", some 23⟩, rules := [{ kind := .definition, who := "official molecular examination procedures for M. gallisepticum", what := "PCR test in § 147.30 and real-time PCR test in § 147.31", refs := [⟨UsLaw.Cfr.T9.«s147.30», "", none⟩, ⟨UsLaw.Cfr.T9.«s147.31», "", none⟩], quote := "The official molecular examination procedures for" },
+        { kind := .definition, who := "official molecular examination procedure for M. synoviae", what := "PCR test described in § 147.30 of this subchapter", refs := [⟨UsLaw.Cfr.T9.«s147.30», "", none⟩], quote := "The official molecular examination procedure for" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "c", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "d/1", some 26⟩, rules := [{ kind := .duty, who := "person conducting ELISA test", what := "use approved test kits and follow producer recommendations", quote := "The ELISA test must be conducted" },
+        { kind := .duty, who := "person conducting avian influenza testing", what := "conduct AGID test within 48 hours of positive ELISA", when := "within 48 hours", quote := "When positive ELISA samples are identified," }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "d/1/ii/A", some 31⟩, rules := [{ kind := .duty, who := "person conducting AGID test", what := "use reagents approved by Department and Official State Agency", quote := "The AGID test must be conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "d/1/ii/B", some 32⟩, rules := [{ kind := .duty, who := "person conducting AGID test", what := "conduct avian influenza AGID test in accordance with this section", refs := [⟨UsLaw.Cfr.T9.«s147.53», "", none⟩], quote := "The AGID test for avian influenza" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "d/1/ii/C", some 33⟩, rules := [{ kind := .duty, who := "person conducting AGID test", what := "submit positive AGID tests to Federal Reference Laboratories for confirmation", quote := "Positive tests for the AGID must" },
+        { kind := .power, who := "tester", what := "use agent detection tests to detect influenza A virus | prohibition: determining hemagglutinin or neuraminidase subtypes", quote := "Agent detection tests may be used" },
+        { kind := .duty, who := "person conducting RRT-PCR assay", what := "use approved reagents, protocol or kit, and proficiency-passed personnel", quote := "The RRT-PCR tests must be" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "d/2/i/A/1", some 37⟩, rules := [{ kind := .permission, who := "primary breeder company authorized laboratories", what := "use RRT-PCR testing", scope := "non-NAHLN authorized laboratories", quote := "RRT-PCR testing may be used" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "d/2/i/A/2", some 38⟩, rules := [{ kind := .duty, who := "primary breeder company authorized laboratory", what := "perform RRT-PCR only on own breeding flocks for routine surveillance", scope := "non-NAHLN authorized laboratories", quote := "RRT-PCR testing can only be" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "d/2/i/A/3", some 39⟩, rules := [{ kind := .duty, who := "authorized laboratory", what := "maintain ISO/IEC 17025 accredited quality system or equivalent", scope := "non-NAHLN authorized laboratories", quote := "The authorized laboratory must have a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "d/2/i/A/4", some 40⟩, rules := [{ kind := .duty, who := "authorized laboratory", what := "obtain approval in MOU among laboratory, Agency, and Health Officials", scope := "non-NAHLN authorized laboratories", quote := "The use of the RRT-PCR" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.14», "d/2/i/A/5", some 41⟩, rules := [{ kind := .duty, who := "authorized laboratory", what := "perform split sample testing with NAHLN lab at MOU frequency", scope := "non-NAHLN authorized laboratories", quote := "Split samples for testing must occur" },
+        { kind := .duty, who := "person conducting RRT-PCR assay", what := "further test positive RRT-PCR results at Federal Reference Laboratories", quote := "Positive results from the RRT-PCR must" },
+        { kind := .duty, who := "person conducting ACIA test", what := "use approved test kits and follow producer recommendations", quote := "The USDA-licensed type A influenza ACIA" },
+        { kind := .duty, who := "flock owner or tester", what := "further test ACIA positive chicken and turkey flocks with RRT-PCR", quote := "Chicken and turkey flocks that test" },
+        { kind := .duty, who := "person conducting ACIA confirmation", what := "further test positive RRT-PCR or virus isolation at Federal Reference Labs", quote := "Positive results from the RRT-PCR or" },
+        { kind := .power, who := "NVSL", what := "make official determination of flock positive for H5 or H7", quote := "The official determination of a flock" },
+        { kind := .definition, who := "official tests for Newcastle Disease", what := "serological tests for antibody detection or molecular tests for antigen", quote := "The official tests for ND are" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 31, some 32, some 33, some 37, some 38, some 39, some 40, some 41] }
+
+noncomputable def c_s145_15 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.15», "a", some 0⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "develop diagnostic surveillance program for H5/H7 low pathogenic avian influenza", quote := "The Official State Agency must develop" },
+        { kind := .duty, who := "Service", what := "assess individual State plans using standards in paragraph (b)", refs := [⟨UsLaw.Cfr.T9.«s145.15», "b", some 1⟩], quote := "The Service will use the standards" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.15», "b", some 1⟩, rules := [{ kind := .duty, who := "licensed veterinarians", what := "report avian influenza to responsible State authority", quote := "Avian influenza must be a disease" },
+        { kind := .duty, who := "poultry diagnostic laboratories", what := "examine unexplained respiratory disease, egg drops, and mortality for AI", quote := "all laboratories (private, State, and" },
+        { kind := .duty, who := "responsible State authority", what := "establish testing and reporting criteria via MOUs or other means", quote := "Memoranda of understanding or other means" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s145_2 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "designate contact representative to serve as liaison with Service", quote := "the Official State Agency must designate" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.2», "b", some 1⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "administer Plan according to Plan provisions and Memorandum of Understanding", quote := "The Official State Agency shall carry" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.2», "c", some 2⟩, rules := [{ kind := .permission, who := "Official State Agency", what := "accept affiliated flock in another State under mutual written agreement", quote := "An Official State Agency may accept" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.2», "d", some 3⟩, rules := [{ kind := .power, who := "Official State Agency", what := "adopt regulations further defining Plan provisions or establishing higher standards", exc := ["limited by § 145.3(f)"], refs := [⟨UsLaw.Cfr.T9.«s145.3», "f", some 13⟩], quote := "The Official State Agency of any" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.2», "e", some 4⟩, rules := [{ kind := .duty, who := "authorized laboratory", what := "conduct tests in accordance with part 147 when determining classification", quote := "conduct tests in accordance with part" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s145_21 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.21», "", none⟩, rules := [{ kind := .definition, who := "Chicks", what := "Newly hatched chickens", quote := "Chicks. Newly hatched chickens." },
+        { kind := .definition, who := "Egg type chicken breeding flocks", what := "Flocks developed for egg production producing chicks for human egg consumption", quote := "Egg type chicken breeding flocks. Flocks" },
+        { kind := .definition, who := "Started chickens", what := "Young fed and watered chickens less than 6 months of age", amt := "< 6 months", quote := "Started chickens. Young chickens (chicks," }] }],
     worded := [none] }
 
-noncomputable def c_s74_1 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s74.1»,
+noncomputable def c_s145_22 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.22»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s74.1», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "move specified tortoises interstate", exc := ["accompanied by health certificate or CVI"], quote := "The interstate movement of leopard tortoise" },
-        { kind := .duty, who := "accredited veterinarian", what := "sign certificate stating tortoises tick-free within 30 days", when := "within 30 days prior to interstate movement", quote := "The health certificate or certificate of veterinary" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s145.22», "", none⟩, rules := [{ kind := .duty, who := "multiplier egg type chicken flocks", what := "comply with subpart A and subpart B provisions", scope := "multiplier egg type chickens, eggs, chicks", quote := "Participating flocks of multiplier egg type" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.22», "a", some 0⟩, rules := [{ kind := .effect, who := "started chickens", what := "lose identity under Plan terminology", exc := ["maintained by participants under § 145.5(a)"], refs := [⟨UsLaw.Cfr.T9.«s145.5», "a", some 0⟩], quote := "Started chickens shall lose their identity" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.22», "b", some 1⟩, rules := [{ kind := .permission, who := "flock owner", what := "fumigate hatching eggs under part 147 or otherwise sanitize", quote := "They may be fumigated in" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.22», "c", some 2⟩, rules := [{ kind := .duty, who := "person providing nutritive material", what := "ensure nutritive material provided to chicks is free of Plan pathogens", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "Any nutritive material provided to chicks" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s145_23 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "", none⟩, rules := [{ kind := .permission, who := "Participating flocks, eggs, and chicks", what := "be designated by specified terms and designs", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "may be designated by the following" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b", some 1⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean", what := "flock demonstrating freedom under (b)(1)-(4)", refs := [⟨UsLaw.Cfr.T9.«s145.23», "b/1", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/2", some 3⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3", some 7⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/4", some 16⟩, ⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "A flock in which freedom" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b/1", some 2⟩, rules := [{ kind := .effect, who := "flock", what := "qualifies by official blood testing with no isolating reactors", quote := "officially blood tested with either" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "persons performing diagnostic services", what := "report source of specimens isolating pullorum or gallinarum", when := "within 48 hours", scope := "within the State", quote := "required to report to the Official" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "meets requirement if originating from Clean or equivalent flocks", quote := "composed entirely of birds that originated" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "Authorized Testing Agent", what := "blood test up to 300 birds per flock", cond := ["State Agency determines flock exposed"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.14», "a/1", some 1⟩], quote := "must blood test up to 300" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b/3/i", some 8⟩, rules := [{ kind := .effect, who := "State", what := "qualifies if all hatcheries are National Plan or equivalent", quote := "All hatcheries within the State are" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b/3/ii", some 9⟩, rules := [{ kind := .duty, who := "participating flock owner", what := "demonstrate freedom by official blood test of domesticated fowl", cond := ["domesticated fowl maintained on same premises"], exc := ["waterfowl"], quote := "freedom from pullorum-typhoid infection shall" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b/3/iii", some 10⟩, rules := [{ kind := .prohibition, who := "any person", what := "ship non-Clean products into the State", scope := "into the State", quote := "All shipments of products other than" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b/3/iv", some 11⟩, rules := [{ kind := .duty, who := "persons performing diagnostic services", what := "report source of specimens isolating pullorum or gallinarum", when := "within 48 hours", scope := "within the State", quote := "required to report to the Official" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b/3/v", some 12⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "promptly investigate disease outbreak to determine origin", exc := ["origin involves or exposes another State"], quote := "promptly followed by an investigation" },
+        { kind := .duty, who := "National Poultry Improvement Plan", what := "conduct investigation", cond := ["origin involves or exposes another State"], quote := "National Poultry Improvement Plan will conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b/3/vi", some 13⟩, rules := [{ kind := .duty, who := "flock owner", what := "quarantine infected flocks until destroyed, marketed, or retested negative", refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/5", some 5⟩], quote := "quarantined until marketed or destroyed under" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b/3/vii", some 14⟩, rules := [{ kind := .prohibition, who := "any person", what := "exhibit poultry without Clean status or negative test", exc := ["waterfowl"], when := "within 90 days of public exhibition", quote := "shall come from U.S. Pullorum-Typhoid" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b/3/viii", some 15⟩, rules := [{ kind := .power, who := "Service", what := "revoke determination that conditions have been complied with", cond := ["investigation made and opportunity to present views"], refs := [⟨UsLaw.Cfr.T9.«s145.23», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3/ii", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3/iii", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3/iv", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3/v", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3/vi", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3/vii", some 14⟩], quote := "grounds for the Service to revoke" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "b/4", some 16⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "qualifies if State complies with (b)(3) without recent disease", when := "during the preceding 12 months", refs := [⟨UsLaw.Cfr.T9.«s145.23», "b/3", some 7⟩], quote := "It is a multiplier breeding flock" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "c/1", some 18⟩, rules := [{ kind := .definition, who := "U.S. M. Gallisepticum Clean", what := "flock maintained under part 147 demonstrating freedom", refs := [⟨UsLaw.Cfr.T9.«s145.23», "c/1/ii", some 20⟩], quote := "A flock maintained in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "c/1/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "c/1/ii", some 20⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "qualifies if tested negative and subjected to periodic procedures", amt := "minimum 150 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩, ⟨UsLaw.Cfr.T9.«s145.23», "c/1/ii/A", some 21⟩, ⟨UsLaw.Cfr.T9.«s145.23», "c/1/ii/B", some 22⟩, ⟨UsLaw.Cfr.T9.«s145.23», "c/1/ii/C", some 23⟩], quote := "tested for M. gallisepticum as" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "c/1/ii/A", some 21⟩, rules := [{ kind := .procedure, who := "participant", what := "test at least 75 birds from flock", when := "at intervals not exceeding 90 days", amt := "75 birds", quote := "75 birds from the flock shall" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "c/1/ii/B", some 22⟩, rules := [{ kind := .procedure, who := "participant", what := "submit sample of 25 cull chicks for testing", when := "at intervals not exceeding 30 days", amt := "25 cull chicks", quote := "sample of 25 cull chicks produced" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "c/1/ii/C", some 23⟩, rules := [{ kind := .procedure, who := "participant", what := "conduct egg yolk testing under part 147", when := "at intervals not exceeding 30 days", quote := "egg yolk testing shall be conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "c/2", some 24⟩, rules := [{ kind := .duty, who := "participant handling products", what := "keep U.S. M. Gallisepticum Clean products separate", quote := "keep these products separate from other" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "c/3", some 25⟩, rules := [{ kind := .duty, who := "participant shipping chicks", what := "box in clean boxes and deliver in sanitized trucks", quote := "delivered in trucks that have been" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "d", some 26⟩, rules := [{ kind := .purpose, who := "egg-type breeders", what := "assure customers that hatching eggs and chicks are SE-free", quote := "intended for egg-type breeders wishing to" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "d/1", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "d/1/i", some 28⟩, rules := [{ kind := .duty, who := "participant", what := "originate flock from Clean flock or examine meconium and dead chicks", when := "within 7 days after hatching", quote := "meconium from the chick boxes and" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "d/1/ii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "d/1/ii/A", some 30⟩, rules := [{ kind := .duty, who := "participant", what := "feed pelletized feed without animal protein or APPI-certified", quote := "Pelletized feed shall contain either no" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "d/1/ii/B", some 31⟩, rules := [{ kind := .duty, who := "participant", what := "feed mash containing only pelleted APPI supplement or FDA-treated", quote := "Mash feed may contain no animal" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "d/1/iii", some 32⟩, rules := [{ kind := .duty, who := "participant", what := "store and transport feed to prevent contamination", quote := "Feed shall be stored and transported" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "d/1/iv", some 33⟩, rules := [{ kind := .duty, who := "participant", what := "maintain flock under part 147 sanitation and pest control", quote := "maintained in accordance with part 147" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "d/1/v", some 34⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "collect environmental samples from flock and test for group D", when := "at 2-4 weeks, then every 30 days", quote := "Environmental samples shall be collected from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "d/1/vi", some 35⟩, rules := [{ kind := .duty, who := "participant", what := "collect hatching eggs quickly and maintain sanitation under part 147", quote := "Hatching eggs are collected as quickly" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "d/1/vii", some 36⟩, rules := [{ kind := .duty, who := "participant", what := "incubate hatching eggs in sanitized approved hatchery", quote := "Hatching eggs produced by the flock" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "d/2", some 37⟩, rules := [{ kind := .effect, who := "flock", what := "ineligible if SE isolated, subject to retesting protocol", refs := [⟨UsLaw.Cfr.T9.«s145.23», "d/1/v", some 34⟩], quote := "flock shall not be eligible for" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "d/3", some 38⟩, rules := [{ kind := .duty, who := "hatchery selling products", what := "handle only products meeting the classification", quote := "all products handled shall meet the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "d/4", some 39⟩, rules := [{ kind := .power, who := "Official State Agency", what := "revoke classification if participant fails corrective measures", quote := "classification may be revoked by the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "e/1", some 41⟩, rules := [{ kind := .definition, who := "U.S.M. Synoviae Clean", what := "flock maintained under part 147 demonstrating freedom", refs := [⟨UsLaw.Cfr.T9.«s145.23», "e/1/ii", some 43⟩], quote := "A flock maintained in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "e/1/i", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "e/1/ii", some 43⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "qualifies if tested negative and subjected to periodic testing", amt := "minimum 150 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩, ⟨UsLaw.Cfr.T9.«s145.23», "e/1/ii/A", some 44⟩, ⟨UsLaw.Cfr.T9.«s145.23», "e/1/ii/B", some 45⟩], quote := "tested for M. synoviae as provided" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "e/1/ii/A", some 44⟩, rules := [{ kind := .procedure, who := "participant", what := "test at least 75 birds from flock", when := "at intervals not exceeding 90 days", amt := "75 birds", quote := "75 birds from the flock shall" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "e/1/ii/B", some 45⟩, rules := [{ kind := .procedure, who := "participant", what := "conduct egg yolk testing under part 147", when := "at intervals not exceeding 30 days", quote := "egg yolk testing shall be conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "e/2", some 46⟩, rules := [{ kind := .duty, who := "participant handling products", what := "keep U.S. M. Synoviae Clean products separate", quote := "keep these products separate from other" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "e/3", some 47⟩, rules := [{ kind := .duty, who := "participant shipping chicks", what := "box in clean boxes and deliver in sanitized trucks", quote := "delivered in trucks that have been" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "f/1", some 49⟩, rules := [{ kind := .effect, who := "flock", what := "qualifies as Started Poultry if hatched in approved hatchery", quote := "hatched in a hatchery approved by" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "f/2", some 50⟩, rules := [{ kind := .duty, who := "flock owner", what := "keep only poultry originating from Clean sources on premises", quote := "All other poultry on the premises" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "f/3", some 51⟩, rules := [{ kind := .duty, who := "flock owner", what := "maintain flock in accordance with part 147", quote := "maintained in accordance with part 147" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "f/4", some 52⟩, rules := [{ kind := .procedure, who := "flock owner", what := "demonstrate freedom by negative blood test of 75 birds", when := "15-20 days prior to move", amt := "75 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "freedom from M. Gallisepticum is demonstrated" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "f/5", some 53⟩, rules := [{ kind := .duty, who := "flock owner", what := "deliver poultry in cleaned and disinfected crates and vehicles", quote := "delivered to and from the farm" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "g/1", some 55⟩, rules := [{ kind := .effect, who := "flock", what := "qualifies as Started Poultry if hatched in approved hatchery", quote := "hatched in a hatchery approved by" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "g/2", some 56⟩, rules := [{ kind := .duty, who := "flock owner", what := "keep only poultry originating from Clean sources on premises", quote := "All other poultry on the premises" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "g/3", some 57⟩, rules := [{ kind := .duty, who := "flock owner", what := "maintain flock in accordance with part 147", quote := "maintained in accordance with part 147" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "g/4", some 58⟩, rules := [{ kind := .procedure, who := "flock owner", what := "demonstrate freedom by negative blood test of 75 birds", when := "15-20 days prior to move", amt := "75 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "freedom from M. synoviae is demonstrated" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "g/5", some 59⟩, rules := [{ kind := .duty, who := "person delivering started poultry", what := "clean and disinfect crates and vehicles", quote := "shall be delivered to and from the farm premises" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "h", some 60⟩, rules := [{ kind := .purpose, who := "breeding-hatchery industry", what := "conduct program for prevention and control of avian influenza", quote := "intended to be the basis from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "h/1", some 61⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "qualifies if at least 30 birds test negative", amt := "minimum 30 birds", refs := [⟨UsLaw.Cfr.T9.«s145.23», "h/1/i", some 62⟩, ⟨UsLaw.Cfr.T9.«s145.23», "h/1/ii", some 63⟩, ⟨UsLaw.Cfr.T9.«s145.23», "h/1/iii", some 64⟩], quote := "multiplier breeding flock in which a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "h/1/i", some 62⟩, rules := [{ kind := .procedure, who := "participant", what := "test sample of at least 30 birds negative", when := "at intervals of 90 days", amt := "at least 30 birds", quote := "sample of at least 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "h/1/ii", some 63⟩, rules := [{ kind := .procedure, who := "participant", what := "test fewer than 30 birds representing pens totaling 30", when := "within each 90-day period", amt := "total of 30 birds", quote := "sample of fewer than 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "h/1/iii", some 64⟩, rules := [{ kind := .procedure, who := "participant", what := "test flock under § 145.14(d) totaling 30 samples", when := "intervals <= 30 days; 90-day period", amt := "30 samples", refs := [⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩], quote := "tested as provided in § 145.14(d)" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.23», "h/2", some 65⟩, rules := [{ kind := .procedure, who := "participant", what := "test sample of at least 11 birds negative", when := "within 21 days prior to slaughter", amt := "at least 11 birds", quote := "sample of at least 11 birds" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 49, some 50, some 51, some 52, some 53, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65] }
+
+noncomputable def c_s145_24 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.24», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.24», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "State", what := "meets condition if in compliance with specified regulatory sections", refs := [⟨UsLaw.Cfr.T9.«s145.23», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3/vii", some 14⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/vii", some 14⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/vi", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/vii", some 14⟩, ⟨UsLaw.Cfr.T9.«s145.73», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/vii", some 14⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/ix", some 16⟩], quote := "State is in compliance with the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.24», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "State", what := "meets condition if pullorum or typhoid absent in hatchery flocks", when := "during the preceding 12 months", quote := "No pullorum disease or fowl typhoid" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.24», "a/2", some 4⟩, rules := [{ kind := .power, who := "Service", what := "revoke determination that State is entitled to classification", cond := ["investigation made and opportunity for hearing provided"], refs := [⟨UsLaw.Cfr.T9.«s145.24», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.24», "a/1/ii", some 3⟩], quote := "grounds to revoke its determination that" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.24», "b", some 5⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s145_3 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.3», "a", some 0⟩, rules := [{ kind := .duty, who := "participant", what := "maintain records demonstrating adherence to disease control programs", quote := "Participants shall maintain records to demonstrate" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.3», "b", some 1⟩, rules := [{ kind := .permission, who := "person producing or dealing in products", what := "participate in Plan upon demonstrating adequate facilities and signing agreement", refs := [⟨UsLaw.Cfr.T9.«s145.2», "", none⟩], quote := "Any person producing or dealing in" },
+        { kind := .exemption, who := "Affiliated flockowners", what := "participate without signing agreement with Official State Agency", quote := "Affiliated flockowners may participate without signing" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.3», "c", some 2⟩, rules := [{ kind := .duty, who := "participant", what := "comply with Plan throughout operating year or until released", quote := "Each participant shall comply with the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.3», "d", some 3⟩, rules := [{ kind := .duty, who := "participant", what := "participate with all hatching egg supply flocks and hatchery operations", scope := "within such State", refs := [⟨UsLaw.Cfr.T9.«s145.3», "d/1", some 4⟩, ⟨UsLaw.Cfr.T9.«s145.3», "d/2", some 5⟩, ⟨UsLaw.Cfr.T9.«s145.3», "d/3", some 6⟩, ⟨UsLaw.Cfr.T9.«s145.3», "d/4", some 7⟩, ⟨UsLaw.Cfr.T9.«s145.3», "d/5", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.3», "d/6", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.3», "d/7", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.3», "d/8", some 11⟩], quote := "A participant in any State shall" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.3», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.3», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.3», "d/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.3», "d/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.3», "d/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.3», "d/6", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.3», "d/7", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.3», "d/8", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.3», "e", some 12⟩, rules := [{ kind := .duty, who := "flockowner", what := "qualify flocks for intended Plan classifications before moving to breeder facilities", quote := "flocks must be qualified for their" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.3», "f", some 13⟩, rules := [{ kind := .prohibition, who := "Official State Agency", what := "compel qualifying products for other classifications as condition for Pullorum-Typhoid", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "No person shall be compelled by" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.3», "g", some 14⟩, rules := [{ kind := .right, who := "participant", what := "use the Plan emblem", quote := "Participation in the Plan shall entitle" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s145_31 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.31», "", none⟩, rules := [{ kind := .definition, who := "Chicks", what := "Newly hatched chickens", quote := "Chicks. Newly hatched chickens." },
+        { kind := .definition, who := "Meat type chicken breeding flocks", what := "Flocks developed and maintained for producing chicks for meat", quote := "Flocks that are composed of stock" },
+        { kind := .definition, who := "Started chickens", what := "Young chickens fed and watered and under 6 months old", quote := "Young chickens (chicks, pullets, cockerels," }] }],
     worded := [none] }
 
-noncomputable def c_s75_4 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s75.4»,
+noncomputable def c_s145_32 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.32»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s75.4», "a", some 0⟩, rules := [{ kind := .definition, who := "accredited veterinarian, Administrator, APHIS, animals, and other terms", what := "definitions for this section", quote := "For the purpose of this section, the" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s75.4», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "move reactor interstate", exc := ["reactor officially identified", "accompanied by certificate", "meets conditions of (b)(1), (2), (3), or (4)"], refs := [⟨UsLaw.Cfr.T9.«s75.4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T9.«s75.4», "b/2", some 3⟩, ⟨UsLaw.Cfr.T9.«s75.4», "b/3", some 4⟩, ⟨UsLaw.Cfr.T9.«s75.4», "b/4", some 5⟩], quote := "No reactor may be moved interstate unless" },
-        { kind := .exemption, who := "reactor moved directly to slaughter", what := "official identification not necessary", cond := ["moved directly to slaughter under permit in sealed conveyance"], quote := "Provided, That official identification is not necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s75.4», "b/1", some 2⟩, rules := [{ kind := .permission, who := "person", what := "move reactor interstate for immediate slaughter", cond := ["moved to Federally inspected or State-inspected establishment"], refs := [⟨UsLaw.Usc.T21.«s601», "", none⟩], quote := "The reactor is moved interstate for immediate" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s75.4», "b/2", some 3⟩, rules := [{ kind := .permission, who := "person", what := "move reactor interstate to diagnostic or research facility", cond := ["certificate issuer consulted State official", "isolation determined", "will remain quarantined until death"], quote := "The reactor is moved interstate to a" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s75.4», "b/3", some 4⟩, rules := [{ kind := .permission, who := "person", what := "move reactor interstate to its home farm", cond := ["certificate issuer consulted State official", "isolation determined", "will remain quarantined until death"], quote := "The reactor is moved interstate to its" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s75.4», "b/4", some 5⟩, rules := [{ kind := .permission, who := "person", what := "move reactor through at most one approved stockyard", cond := ["for immediate slaughter sale", "moved within 5 days directly to slaughter or home farm"], refs := [⟨UsLaw.Cfr.T9.«s75.4», "b/4/i", some 6⟩, ⟨UsLaw.Cfr.T9.«s75.4», "b/4/ii", some 7⟩, ⟨UsLaw.Cfr.T9.«s75.4», "b/4/iii", some 8⟩], quote := "The reactor is moved interstate through no" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s75.4», "b/4/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s75.4», "b/4/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s75.4», "b/4/iii", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T9.«s145.32», "", none⟩, rules := [{ kind := .duty, who := "participating flocks of multiplier meat type chickens", what := "comply with subpart A general provisions and subpart C provisions", quote := "shall comply with the applicable general" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.32», "a", some 0⟩, rules := [{ kind := .effect, who := "Started chickens", what := "lose Plan identity when not maintained under § 145.5(a)", refs := [⟨UsLaw.Cfr.T9.«s145.5», "a", some 0⟩], quote := "lose their identity under Plan terminology" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.32», "b", some 1⟩, rules := [{ kind := .permission, who := "flock owner", what := "fumigate hatching eggs under part 147 or otherwise sanitize", quote := "may be fumigated in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.32», "c", some 2⟩, rules := [{ kind := .duty, who := "person providing nutritive material", what := "provide material free of officially represented avian pathogens", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "Any nutritive material provided to chicks" }] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s77_1 : Coverage :=
-  { sec := UsLaw.Cfr.T9.«s77.1»,
+noncomputable def c_s145_33 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.33»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s77.1», "", none⟩, rules := [{ kind := .effect, who := "Uniform Methods and Rules—Bovine Tuberculosis Eradication", what := "incorporated by reference into CFR", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "The Uniform Methods and Rules—Bovine Tuberculosis Eradication" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s77.1», "a", some 0⟩, rules := [{ kind := .duty, who := "person moving animals", what := "follow procedures specified in incorporated document", quote := "The procedures specified in the Uniform Methods" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s77.1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s77.1», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Copies of Uniform Methods and Rules", what := "available for inspection at NARA", quote := "Are available for inspection at the National" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s77.1», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Copies of Uniform Methods and Rules", what := "available for inspection at APHIS reading room", quote := "Are available for inspection at the APHIS" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s77.1», "b/3", some 4⟩, rules := [{ kind := .effect, who := "Copies of Uniform Methods and Rules", what := "obtainable from National Animal Health Programs", quote := "May be obtained from the National Animal" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "", none⟩, rules := [{ kind := .permission, who := "participating flocks, eggs, and chicks", what := "be designated by specified terms and designs", cond := ["met respective requirements in this section"], refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "may be designated by the following" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b", some 1⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean", what := "flock demonstrating freedom under criteria (b)(1)-(4)", refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/1", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/2", some 3⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3", some 7⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/4", some 16⟩], quote := "A flock in which freedom from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b/1", some 2⟩, rules := [{ kind := .effect, who := "flock", what := "qualify as U.S. Pullorum-Typhoid Clean", cond := ["officially blood tested with no isolating reactors"], quote := "It has been officially blood tested" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "persons performing poultry diagnostic services", what := "report source of S. pullorum specimens", when := "within 48 hours", quote := "are required to report to the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "meet specification for U.S. Pullorum-Typhoid Clean", cond := ["birds originated from U.S. Pullorum-Typhoid Clean"], quote := "flock is composed entirely of birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "Authorized Testing Agent", what := "blood test up to 300 birds", cond := ["flock on prior unclassified premises exposed"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.14», "a/1", some 1⟩], quote := "Authorized Testing Agent must blood test" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b/3/i", some 8⟩, rules := [{ kind := .effect, who := "State hatcheries", what := "qualify as National Plan Hatcheries or equivalent", quote := "All hatcheries within the State are" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b/3/ii", some 9⟩, rules := [{ kind := .duty, who := "flock owner", what := "demonstrate freedom by official blood test", cond := ["other domesticated non-waterfowl fowl on premises"], quote := "freedom from pullorum-typhoid infection shall" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b/3/iii", some 10⟩, rules := [{ kind := .prohibition, who := "any person", what := "ship non-clean products into State", quote := "All shipments of products other than" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b/3/iv", some 11⟩, rules := [{ kind := .duty, who := "persons performing poultry diagnostic services", what := "report source of isolated poultry specimens", when := "within 48 hours", quote := "are required to report to the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b/3/v", some 12⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "promptly investigate disease outbreak origin", exc := ["origin or exposure involves another State"], quote := "promptly followed by an investigation by" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b/3/vi", some 13⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "quarantine infected flocks until destroyed or cleared", refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/5", some 5⟩], quote := "All flocks found to be infected" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b/3/vii", some 14⟩, rules := [{ kind := .duty, who := "poultry keeper", what := "ensure exhibited non-waterfowl meet clean requirements", when := "within 90 days before exhibition", quote := "All poultry, including exhibition, exotic, and" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b/3/viii", some 15⟩, rules := [{ kind := .power, who := "Service", what := "revoke determination that State met conditions", exc := ["thorough investigation made and hearing opportunity given"], refs := [⟨UsLaw.Cfr.T9.«s145.33», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/ii", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/iii", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/iv", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/v", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/vi", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/vii", some 14⟩], quote := "grounds for the Service to revoke" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "b/4", some 16⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "qualify as U.S. Pullorum-Typhoid Clean", cond := ["State compliant and no disease 12 months"], refs := [⟨UsLaw.Cfr.T9.«s145.33», "b/3", some 7⟩], quote := "It is a multiplier breeding flock" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "c/1", some 18⟩, rules := [{ kind := .definition, who := "U.S. M. Gallisepticum Clean", what := "flock maintained per part 147 demonstrating freedom", refs := [⟨UsLaw.Cfr.T9.«s145.33», "c/1/ii", some 20⟩], quote := "A flock maintained in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "c/1/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "c/1/ii", some 20⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "qualify as U.S. M. Gallisepticum Clean", cond := ["originated clean and tested at >4 months"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩, ⟨UsLaw.Cfr.T9.«s145.33», "c/1/ii/A", some 21⟩, ⟨UsLaw.Cfr.T9.«s145.33», "c/1/ii/B", some 22⟩, ⟨UsLaw.Cfr.T9.«s145.33», "c/1/ii/C", some 23⟩], quote := "It is a multiplier breeding flock" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "c/1/ii/A", some 21⟩, rules := [{ kind := .procedure, who := "flock owner", what := "test at least 75 birds per flock", when := "at intervals of <= 90 days", amt := "75 birds", quote := "At intervals of not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "c/1/ii/B", some 22⟩, rules := [{ kind := .procedure, who := "flock owner", what := "submit 25 cull chicks for laboratory detection", when := "at intervals of <= 30 days", amt := "25 chicks", quote := "At intervals of not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "c/1/ii/C", some 23⟩, rules := [{ kind := .procedure, who := "flock owner", what := "conduct egg yolk testing per part 147", when := "at intervals of <= 30 days", quote := "At intervals of not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "c/2", some 24⟩, rules := [{ kind := .duty, who := "participant handling clean products", what := "keep clean products separate from other products", quote := "must keep these products separate from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "c/3", some 25⟩, rules := [{ kind := .duty, who := "participant", what := "deliver chicks in clean boxes and vehicles", quote := "chicks shall be boxed in clean" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "c/4", some 26⟩, rules := [{ kind := .prohibition, who := "participant", what := "add male breeding birds to multiplier flock", cond := ["testing positive or not tested prior"], exc := ["retested or destroyed"], when := "<= 14 days prior to introduction", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "male birds may not be added" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "d", some 27⟩, rules := [{ kind := .purpose, who := "breeding-hatching industry", what := "prevent and control Salmonellosis in hatching products", quote := "This program is intended to be" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "d/1", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "d/1/i", some 29⟩, rules := [{ kind := .duty, who := "flock owner", what := "originate flock from specified sanitation source", refs := [⟨UsLaw.Cfr.T9.«s145.33», "d/1", some 28⟩], quote := "flock shall originate from a source" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "d/1/ii", some 30⟩, rules := [{ kind := .duty, who := "flock owner", what := "maintain flock in accordance with part 147", quote := "flock is maintained in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "d/1/iii", some 31⟩, rules := [{ kind := .duty, who := "flock owner", what := "purchase animal protein meeting specified thermal standards", cond := ["pelletized feed contains animal protein"], amt := "14.5 percent, 190 °F", quote := "protein products shall be purchased from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "d/1/iv", some 32⟩, rules := [{ kind := .duty, who := "flock owner", what := "purchase protein products from approved programs", cond := ["mash feed contains animal protein"], quote := "protein products shall be purchased from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "d/1/v", some 33⟩, rules := [{ kind := .duty, who := "flock owner", what := "store and transport feed preventing contamination", quote := "Feed shall be stored and transported" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "d/1/vi", some 34⟩, rules := [{ kind := .duty, who := "hatchery operator", what := "hatch chicks under part 147 sanitation", quote := "Chicks shall be hatched in a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "d/1/vii", some 35⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "take environmental samples every 90 days", when := "at 4 months and every 90 days", quote := "Authorized Agent shall take environmental samples" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "d/2", some 36⟩, rules := [{ kind := .power, who := "Official State Agency", what := "monitor effectiveness of sanitation practices", quote := "Official State Agency may monitor the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "d/3", some 37⟩, rules := [{ kind := .duty, who := "hatchery", what := "ensure all products meet classification to sell", quote := "all products handled shall meet the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "d/4", some 38⟩, rules := [{ kind := .power, who := "Official State Agency", what := "revoke classification if corrective measures not followed", quote := "This classification may be revoked by" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "e/1", some 40⟩, rules := [{ kind := .definition, who := "U.S. M. Synoviae Clean", what := "flock maintained per part 147 demonstrating freedom", refs := [⟨UsLaw.Cfr.T9.«s145.33», "e/1/ii", some 42⟩], quote := "A flock maintained in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "e/1/i", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "e/1/ii", some 42⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "qualify as U.S. M. Synoviae Clean", cond := ["originated clean and tested at >4 months"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩, ⟨UsLaw.Cfr.T9.«s145.33», "e/1/ii/A", some 43⟩, ⟨UsLaw.Cfr.T9.«s145.33», "e/1/ii/B", some 44⟩], quote := "It is a multiplier breeding flock" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "e/1/ii/A", some 43⟩, rules := [{ kind := .procedure, who := "flock owner", what := "test at least 75 birds per flock", when := "at intervals of <= 90 days", amt := "75 birds", quote := "At intervals of not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "e/1/ii/B", some 44⟩, rules := [{ kind := .procedure, who := "flock owner", what := "conduct egg yolk testing per part 147", when := "at intervals of <= 30 days", quote := "At intervals of not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "e/2", some 45⟩, rules := [{ kind := .duty, who := "participant handling clean products", what := "keep clean products separate from other products", quote := "shall keep these products separate from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "e/3", some 46⟩, rules := [{ kind := .duty, who := "participant", what := "deliver chicks in clean boxes and vehicles", quote := "chicks shall be boxed in clean" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "e/4", some 47⟩, rules := [{ kind := .prohibition, who := "participant", what := "add male breeding birds to multiplier flock", cond := ["testing positive or not tested prior"], exc := ["retested or destroyed"], when := "<= 14 days prior to introduction", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "male birds may not be added" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "f/1", some 49⟩, rules := [{ kind := .effect, who := "flock", what := "qualify as U.S. M. Gallisepticum Clean Started", cond := ["originated from clean flocks and approved hatchery"], quote := "flock which originated from U.S. M." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "f/2", some 50⟩, rules := [{ kind := .duty, who := "flock owner", what := "ensure all premises poultry originate from clean", quote := "All other poultry on the premises" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "f/3", some 51⟩, rules := [{ kind := .duty, who := "flock owner", what := "maintain flock in accordance with part 147", quote := "flock is maintained in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "f/4", some 52⟩, rules := [{ kind := .duty, who := "flock owner", what := "demonstrate freedom by blood test of 75 birds", when := "15-20 days before laying quarters", amt := "75 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "demonstrated by a negative blood test" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "f/5", some 53⟩, rules := [{ kind := .duty, who := "transporter", what := "deliver poultry in cleaned and disinfected crates", quote := "Started poultry shall be delivered to" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "g/1", some 55⟩, rules := [{ kind := .effect, who := "flock", what := "qualify as U.S. M. Synoviae Clean Started", cond := ["originated from clean flocks and approved hatchery"], quote := "flock which originated from U.S. M." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "g/2", some 56⟩, rules := [{ kind := .duty, who := "flock owner", what := "ensure all premises poultry originate from clean", quote := "All other poultry on the premises" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "g/3", some 57⟩, rules := [{ kind := .duty, who := "flock owner", what := "maintain flock in accordance with part 147", quote := "flock is maintained in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "g/4", some 58⟩, rules := [{ kind := .duty, who := "flock owner", what := "demonstrate freedom by blood test of 75 birds", when := "15-20 days before laying quarters", amt := "75 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "demonstrated by a negative blood test" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "g/5", some 59⟩, rules := [{ kind := .duty, who := "transporter", what := "deliver poultry in cleaned and disinfected crates", quote := "Started poultry shall be delivered to" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "h", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "j/1", some 63⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "qualify as U.S. M. Gallisepticum Monitored", cond := ["tested at >4 months and retested later"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "A multiplier breeding flock in which" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "j/2", some 64⟩, rules := [{ kind := .duty, who := "participant handling monitored products", what := "keep monitored products separate and set properly", refs := [⟨UsLaw.Cfr.T9.«s145.83», "c/1/i", some 16⟩, ⟨UsLaw.Cfr.T9.«s145.33», "j/1", some 63⟩], quote := "shall keep these products separate from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "j/3", some 65⟩, rules := [{ kind := .duty, who := "participant", what := "deliver chicks in clean boxes and vehicles", quote := "chicks shall be boxed in clean" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "k/1", some 67⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "qualify as U.S. M. Synoviae Monitored", cond := ["tested at >4 months and retested later"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "A multiplier breeding flock in which" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "k/2", some 68⟩, rules := [{ kind := .duty, who := "participant handling monitored products", what := "keep monitored products separate and set properly", refs := [⟨UsLaw.Cfr.T9.«s145.83», "d/1/i", some 22⟩, ⟨UsLaw.Cfr.T9.«s145.33», "k/1", some 67⟩], quote := "shall keep these products separate from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "k/3", some 69⟩, rules := [{ kind := .duty, who := "participant", what := "deliver chicks in clean boxes and vehicles", quote := "chicks shall be boxed in clean" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "l", some 70⟩, rules := [{ kind := .purpose, who := "breeding-hatchery industry", what := "prevent and control avian influenza through surveillance", quote := "This program is intended to be" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "l/1", some 71⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "qualify as U.S. Avian Influenza Clean", cond := [">= 30 birds test negative at >4 months"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.33», "l/1/i", some 72⟩, ⟨UsLaw.Cfr.T9.«s145.33», "l/1/ii", some 73⟩, ⟨UsLaw.Cfr.T9.«s145.33», "l/1/iii", some 74⟩, ⟨UsLaw.Cfr.T9.«s145.33», "l/1/iv", some 75⟩], quote := "multiplier breeding flock in which a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "l/1/i", some 72⟩, rules := [{ kind := .procedure, who := "flock owner", what := "test >= 15 birds negative", when := "at intervals of 90 days", amt := "15 birds", quote := "sample of at least 15 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "l/1/ii", some 73⟩, rules := [{ kind := .procedure, who := "flock owner", what := "test 15 birds equally representing all pens", when := "within each 90-day period", amt := "15 birds", quote := "sample of fewer than 15 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "l/1/iii", some 74⟩, rules := [{ kind := .procedure, who := "flock owner", what := "test flock negative collecting 15 samples per period", when := "intervals <= 30 days, within 90 days", amt := "15 samples", refs := [⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩], quote := "flock is tested as provided in" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "l/1/iv", some 75⟩, rules := [{ kind := .duty, who := "flock owner", what := "test 15 birds negative for avian influenza", when := "within 21 days prior to slaughter", amt := "15 birds", quote := "Fifteen (15) birds are tested and" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "l/2", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "m", some 77⟩, rules := [{ kind := .purpose, who := "multiplier meat-type breeders", what := "monitor breeding flocks for Salmonella enteritidis", quote := "This classification is intended for multiplier" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "m/1", some 78⟩, rules := [{ kind := .effect, who := "flock, hatching eggs, chicks", what := "be eligible for S. Enteritidis classification", cond := ["Official State Agency determines requirements met"], refs := [⟨UsLaw.Cfr.T9.«s145.33», "m/1/i", some 79⟩, ⟨UsLaw.Cfr.T9.«s145.33», "m/1/ii", some 80⟩, ⟨UsLaw.Cfr.T9.«s145.33», "m/1/iii", some 81⟩], quote := "shall be eligible for this classification" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "m/1/i", some 79⟩, rules := [{ kind := .effect, who := "flock", what := "meet requirement for S. Enteritidis classification", cond := ["originated from U.S. S. Enteritidis Clean"], quote := "flock originated from a U.S. S." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "m/1/ii", some 80⟩, rules := [{ kind := .duty, who := "flock owner", what := "maintain flock in accordance with part 147", quote := "flock is maintained in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "m/1/iii", some 81⟩, rules := [{ kind := .duty, who := "flock owner", what := "collect environmental samples for bacteriological examination", when := "at 16-18 and 40-45 weeks", quote := "Environmental samples are collected from the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "m/2", some 82⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "m/2/i", some 83⟩, rules := [{ kind := .duty, who := "company", what := "evaluate flock practices if Salmonella Enteritidis isolated", refs := [⟨UsLaw.Cfr.T9.«s145.33», "m/1/iii", some 81⟩], quote := "thorough evaluation of the practices and" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "m/2/ii", some 84⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.33», "m/3", some 87⟩, rules := [{ kind := .power, who := "Official State Agency", what := "revoke classification for failure to comply", exc := ["opportunity for hearing given"], quote := "classification may be revoked by the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 49, some 50, some 51, some 52, some 53, some 55, some 56, some 57, some 58, some 59, some 60, some 63, some 64, some 65, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 87] }
+
+noncomputable def c_s145_34 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.34», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.34», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "a State", what := "declared U.S. Pullorum-Typhoid Clean State", cond := ["Service determines State complies with provisions"], refs := [⟨UsLaw.Cfr.T9.«s145.34», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.73», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/i", some 8⟩], quote := "A State will be declared a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.34», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "a State", what := "declared U.S. Pullorum-Typhoid Clean State", cond := ["no pullorum or fowl typhoid in hatchery flocks", "within preceding 12 months"], exc := ["found within 24 months in waterfowl breeding"], refs := [⟨UsLaw.Cfr.T9.«s145.34», "a/1", some 1⟩], quote := "No pullorum disease or fowl typhoid" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.34», "a/2", some 4⟩, rules := [{ kind := .power, who := "Service", what := "revoke determination that State is entitled to classification", cond := ["condition discontinued, repeated outbreaks, or infection spreads"], exc := ["no thorough investigation or no hearing opportunity"], refs := [⟨UsLaw.Cfr.T9.«s145.34», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.34», "a/1/ii", some 3⟩], quote := "Service shall have grounds to revoke" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.34», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.34», "b/1/i", some 7⟩, rules := [{ kind := .effect, who := "a State", what := "declared U.S. M. Gallisepticum Clean State", cond := ["no M. gallisepticum in meat-type chicken breeding", "within preceding 12 months"], refs := [⟨UsLaw.Cfr.T9.«s145.34», "b/1", some 6⟩], quote := "A State will be declared a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.34», "b/1/ii", some 8⟩, rules := [{ kind := .effect, who := "a State", what := "declared U.S. M. Gallisepticum Clean State", cond := ["all meat-type chicken breeding flocks classified Clean"], refs := [⟨UsLaw.Cfr.T9.«s145.34», "b/1", some 6⟩, ⟨UsLaw.Cfr.T9.«s145.33», "c", some 17⟩, ⟨UsLaw.Cfr.T9.«s145.83», "c", some 14⟩], quote := "All meat-type chicken breeding flocks in" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.34», "b/1/iii", some 9⟩, rules := [{ kind := .effect, who := "a State", what := "declared U.S. M. Gallisepticum Clean State", cond := ["all hatcheries handle only Clean products"], refs := [⟨UsLaw.Cfr.T9.«s145.34», "b/1", some 6⟩], quote := "All hatcheries within the State which" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.34», "b/1/iv", some 10⟩, rules := [{ kind := .effect, who := "a State", what := "declared U.S. M. Gallisepticum Clean State", cond := ["all shipments of non-Clean products prohibited"], refs := [⟨UsLaw.Cfr.T9.«s145.34», "b/1", some 6⟩], quote := "All shipments of products from meat-type" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.34», "b/1/v", some 11⟩, rules := [{ kind := .effect, who := "a State", what := "declared U.S. M. Gallisepticum Clean State", cond := ["diagnostic service persons required to report within 48h"], refs := [⟨UsLaw.Cfr.T9.«s145.34», "b/1", some 6⟩], quote := "All persons performing poultry disease diagnostic" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.34», "b/1/vi", some 12⟩, rules := [{ kind := .effect, who := "a State", what := "declared U.S. M. Gallisepticum Clean State", cond := ["all infection reports promptly followed by investigation"], refs := [⟨UsLaw.Cfr.T9.«s145.34», "b/1", some 6⟩], quote := "All reports of M. gallisepticum" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.34», "b/1/vii", some 13⟩, rules := [{ kind := .effect, who := "a State", what := "declared U.S. M. Gallisepticum Clean State", cond := ["all infected chickens quarantined until marketed"], refs := [⟨UsLaw.Cfr.T9.«s145.34», "b/1", some 6⟩], quote := "All chickens from meat-type chicken breeding" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.34», "b/2", some 14⟩, rules := [{ kind := .power, who := "Service", what := "revoke determination that State is entitled to classification", cond := ["condition discontinued, repeated outbreaks, or infection spreads"], exc := ["no thorough investigation or no hearing opportunity"], refs := [⟨UsLaw.Cfr.T9.«s145.34», "b/1", some 6⟩, ⟨UsLaw.Cfr.T9.«s145.34», "b/1/ii", some 8⟩], quote := "Service shall have grounds to revoke" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s145_4 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.4», "a", some 0⟩, rules := [{ kind := .duty, who := "participant", what := "maintain records and identity satisfactory to Official State Agency", quote := "Records of purchases and sales" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.4», "b", some 1⟩, rules := [{ kind := .effect, who := "products, records, and advertising material", what := "subject to inspection by Official State Agency at any time", quote := "shall be subject to inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.4», "c", some 2⟩, rules := [{ kind := .duty, who := "participant", what := "advertise in accord with Plan, Official State Agency, and FTC rules", quote := "Advertising must be in accordance with" },
+        { kind := .permission, who := "participant advertising official classification", what := "include reference to associated or franchised hatcheries", cond := ["hatcheries produce same kind and classification"], quote := "may include in his advertising reference" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.4», "d", some 3⟩, rules := [{ kind := .prohibition, who := "participant", what := "buy or receive products from nonparticipants", exc := ["part of equivalent program", "buying from flocks under paragraph conditions"], quote := "may not buy or receive products" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.4», "d/1", some 4⟩, rules := [{ kind := .permission, who := "participant", what := "buy or receive products from nonparticipating flocks", cond := ["Official State Agency permits and Service concurs", "for breeding or experimental purposes"], refs := [⟨UsLaw.Cfr.T9.«s145.4», "d/2", some 5⟩], quote := "With the permission of the Official" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.4», "d/2", some 5⟩, rules := [{ kind := .duty, who := "participant", what := "segregate and test birds negative before introducing into breeding flock", cond := ["birds reach sexual maturity"], quote := "must be tested and found negative" },
+        { kind := .power, who := "Official State Agency", what := "require a second disease test", quote := "may require a second test at its" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.4», "e", some 6⟩, rules := [{ kind := .duty, who := "Service", what := "assign permanent approval number to each participant", quote := "Each participant shall be assigned a permanent" },
+        { kind := .permission, who := "participant", what := "use official approval number on sales documents", quote := "may be used on each certificate" },
+        { kind := .duty, who := "Service", what := "withdraw approval number", when := "participant no longer qualifies for Plan participation", quote := "approval number shall be withdrawn when" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s145_41 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.41», "", none⟩, rules := [{ kind := .definition, who := "Poults", what := "newly hatched turkeys", scope := "this subpart", quote := "Poults. Newly hatched turkeys." }] }],
+    worded := [none] }
+
+noncomputable def c_s145_42 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.42», "a", some 0⟩, rules := [{ kind := .duty, who := "participating turkey flocks, eggs, and poults", what := "comply with applicable provisions", quote := "shall comply with the applicable general" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.42», "b", some 1⟩, rules := [{ kind := .permission, who := "handler of hatching eggs", what := "fumigate or otherwise sanitize hatching eggs", quote := "They may be fumigated in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.42», "c", some 2⟩, rules := [{ kind := .duty, who := "person providing nutritive material to poults", what := "ensure nutritive material is pathogen-free", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "Any nutritive material provided to poults must" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s145_43 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "", none⟩, rules := [{ kind := .permission, who := "participating flocks, eggs, and poults", what := "be designated by specified terms and illustrated designs", cond := ["flock and products meet requirements of section"], refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "may be designated by the following" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b", some 1⟩, rules := [{ kind := .duty, who := "participating flock qualifying by blood test", what := "be tested within past 12 months", exc := ["retained over 12 months, retested after molt"], amt := "12 months, 4 weeks", refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "shall be tested within the past" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/1", some 2⟩, rules := [{ kind := .effect, who := "flock", what := "demonstrate freedom from pullorum and typhoid", cond := ["officially blood tested with no unresolved reactors"], quote := "officially blood tested with either no" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "persons performing poultry disease diagnostic services", what := "report source of pullorum or gallinarum isolates", when := "within 48 hours", amt := "48 hours", scope := "in State of flock", quote := "required to report to the Official" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "flock", what := "satisfy multiplier breeding flock qualification condition", cond := ["composed entirely of birds from Clean flocks"], quote := "composed entirely of birds that originated" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "Authorized Testing Agent", what := "blood test up to 300 birds per flock", cond := ["Agency determines flock exposed to pullorum-typhoid"], amt := "up to 300 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.14», "a/1", some 1⟩], quote := "must blood test up to 300" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/3/i", some 8⟩, rules := [{ kind := .effect, who := "State", what := "satisfy State qualification condition", cond := ["all turkey hatcheries are National Plan Hatcheries"], quote := "All turkey hatcheries within the State" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/3/ii", some 9⟩, rules := [{ kind := .duty, who := "owner of participating flock premises", what := "demonstrate freedom from pullorum-typhoid by official blood test", cond := ["other domesticated non-waterfowl maintained on same premises"], quote := "freedom from pullorum-typhoid infection shall" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/3/iii", some 10⟩, rules := [{ kind := .prohibition, who := "any person", what := "ship non-Clean products into the State", scope := "into the State", quote := "All shipments of products other than" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/3/iv", some 11⟩, rules := [{ kind := .duty, who := "persons performing poultry disease diagnostic services", what := "report source of pullorum or gallinarum isolates", when := "within 48 hours", amt := "48 hours", scope := "in State", quote := "required to report to the Official" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/3/v", some 12⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "promptly investigate origin of Plan disease outbreak", exc := ["origin involves another State or exposure exists"], quote := "promptly followed by an investigation by" },
+        { kind := .duty, who := "National Poultry Improvement Plan", what := "conduct investigation of infection origin", cond := ["infection involves another State or outside exposure"], quote := "National Poultry Improvement Plan will conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/3/vi", some 13⟩, rules := [{ kind := .duty, who := "flock owner and Official State Agency", what := "quarantine infected flocks until marketed, destroyed, or retested", refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/5", some 5⟩], quote := "All flocks found to be infected" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/3/vii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/3/viii", some 15⟩, rules := [{ kind := .power, who := "Service", what := "revoke determination that conditions have been met", cond := ["condition discontinued or repeated outbreaks occur"], exc := ["prior thorough investigation and hearing opportunity"], refs := [⟨UsLaw.Cfr.T9.«s145.43», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/ii", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/iii", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/iv", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/v", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/vi", some 13⟩], quote := "grounds for the Service to revoke" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/4", some 16⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "qualify as U.S. Pullorum-Typhoid Clean", cond := ["State complies with b/3", "no disease in 24 months"], amt := "24 months", refs := [⟨UsLaw.Cfr.T9.«s145.43», "b/3", some 7⟩], quote := "It is a multiplier breeding flock" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "b/5", some 17⟩, rules := [{ kind := .effect, who := "primary breeding flock", what := "qualify as U.S. Pullorum-Typhoid Clean", cond := ["State complies with b/4", "tested without reactors"], amt := "300 birds", refs := [⟨UsLaw.Cfr.T9.«s145.43», "b/4", some 16⟩], quote := "It is a primary breeding flock" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "c/1", some 19⟩, rules := [{ kind := .duty, who := "flock owner", what := "retest samples at 28-30 weeks and every 4-6 weeks", amt := "30 or 60 samples, 4-6 weeks", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "shall be retested at 28-30" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "c/2", some 20⟩, rules := [{ kind := .permission, who := "flock qualified as Clean", what := "retain classification through first egg-laying cycle", cond := ["maintained in isolation and no infection revealed"], quote := "may retain the classification through its" },
+        { kind := .duty, who := "flock owner", what := "retest molted flock within 2 weeks prior to production", when := "within 2 weeks prior to production", amt := "2 weeks", refs := [⟨UsLaw.Cfr.T9.«s145.43», "c/1", some 19⟩], quote := "shall be retested within 2 weeks" },
+        { kind := .duty, who := "State inspector", what := "visit owner or manager during each laying cycle", when := "at least once during each laying cycle", quote := "State inspector shall visit with the" },
+        { kind := .effect, who := "infected flock", what := "lose U.S. M. Gallisepticum Clean classification", cond := ["flock proves to be infected with M. gallisepticum"], quote := "it shall lose this classification." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "c/3", some 21⟩, rules := [{ kind := .duty, who := "participant", what := "handle only Clean hatching eggs and poults", cond := ["selling hatching eggs or poults of classification"], quote := "all hatching eggs and poults handled" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "d/1", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "d/1/i", some 24⟩, rules := [{ kind := .duty, who := "flock owner", what := "retest samples at 28-30 weeks and every 4-6 weeks", amt := "30 or 60 samples, 4-6 weeks", quote := "shall be retested at 28-30" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "d/1/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "d/2", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "d/4", some 28⟩, rules := [{ kind := .duty, who := "flock owner", what := "submit swabs and blood samples to laboratory", when := "reactors to official test found and identified", amt := "10 swabs and blood samples", quote := "10 tracheal swabs and/or vaginal" },
+        { kind := .duty, who := "flock owner", what := "submit at least 30 swabs and blood samples", when := "reactors cannot be identified", amt := "at least 30 swabs", quote := "at least 30 tracheal swabs and/or" },
+        { kind := .permission, who := "flock owner", what := "submit reactors to laboratory within 10 days", cond := ["flock has less than 5 reactors"], when := "within 10 days", amt := "less than 5 reactors, 10 days", quote := "reactors may be submitted to the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "d/5", some 29⟩, rules := [{ kind := .duty, who := "laboratory", what := "serotype isolated mycoplasma organism", when := "mycoplasma is isolated", quote := "the organism must be serotyped." },
+        { kind := .effect, who := "flock", what := "be considered infected", cond := ["M. meleagridis is isolated"], quote := "flock shall be considered infected." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "e/1", some 31⟩, rules := [{ kind := .duty, who := "flock owner", what := "retest samples at 28-30 weeks and every 4-6 weeks", amt := "30 or 60 samples, 4-6 weeks", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "shall be retested at 28-30" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "e/2", some 32⟩, rules := [{ kind := .duty, who := "flock owner", what := "submit swabs and blood samples from reacting birds", when := "reactors found and can be identified", amt := "10 birds or all", quote := "tracheal swabs and their corresponding blood" },
+        { kind := .duty, who := "flock owner", what := "submit at least 30 swabs and blood samples", when := "reactors cannot be identified", amt := "at least 30 swabs", quote := "at least 30 tracheal swabs and" },
+        { kind := .permission, who := "flock owner", what := "submit reactors to laboratory within 10 days", cond := ["flock has less than 5 reactors"], when := "within 10 days", amt := "less than 5 reactors, 10 days", quote := "reactors may be submitted to the" },
+        { kind := .effect, who := "flock status", what := "be determined using procedures in part 147", when := "reactors to official test are found", quote := "part 147 of this subchapter will" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f", some 33⟩, rules := [{ kind := .definition, who := "U.S. Sanitation Monitored, Turkeys", what := "flock or hatchery controlling salmonella via required practices", quote := "A flock or hatchery whose owner" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f/1", some 34⟩, rules := [{ kind := .duty, who := "flock owner or hatchery", what := "examine debris, swabs, or dead poults for Salmonella", amt := "up to 10 poults", quote := "examined bacteriologically at an authorized laboratory" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f/2", some 35⟩, rules := [{ kind := .duty, who := "flock owner", what := "place candidate breeding flock poults in disinfected building", quote := "poults for the candidate breeding flock" },
+        { kind := .duty, who := "Authorized Agent", what := "collect environmental samples and submit to laboratory", quote := "Authorized Agent must collect environmental samples" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f/3", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f/3/i", some 37⟩, rules := [{ kind := .duty, who := "feed manufacturer", what := "deliver pellet feed with maximum 13.5 percent moisture", amt := "maximum 13.5 percent", quote := "must have a maximum moisture content" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f/3/i/A", some 38⟩, rules := [{ kind := .duty, who := "feed manufacturer", what := "reach 185 °F for 6 minutes at 16 percent moisture", cond := ["conditioning via time retention chamber"], amt := "185 °F, 6 minutes, 16 percent", quote := "reach a minimum temperature of 185" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f/3/i/B", some 39⟩, rules := [{ kind := .duty, who := "feed manufacturer", what := "pressurize feed to 16 percent moisture and 200 °F", cond := ["expediting heat and moisture transfer"], amt := "16 percent, 200 °F", quote := "minimum of 16 percent moisture and" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f/3/i/C", some 40⟩, rules := [{ kind := .duty, who := "feed manufacturer", what := "pressurize feed to 235 °F for 4 seconds", cond := ["conditioning via rapid pressurization"], amt := "235 °F, 4 seconds", quote := "initial feed temperature rises to 235" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f/3/i/D", some 41⟩, rules := [{ kind := .duty, who := "feed manufacturer", what := "submit feed to equivalent thermal lethality treatment", cond := ["alternative conditioning selected"], quote := "submitted to an equivalent thermal lethality" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f/3/i/E", some 42⟩, rules := [{ kind := .duty, who := "feed manufacturer", what := "add FDA-approved Salmonella control product to pellets", cond := ["chemical pellet treatment selected"], quote := "FDA)-approved product for Salmonella control" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f/3/ii", some 43⟩, rules := [{ kind := .duty, who := "feed manufacturer", what := "treat mash feed with FDA-approved Salmonella product", quote := "Mash feed should be treated with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f/3/iii", some 44⟩, rules := [{ kind := .duty, who := "feed handler", what := "store and transport feed preventing pathogenic bacterial contamination", quote := "All feed is to be stored" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f/3/iv", some 45⟩, rules := [{ kind := .permission, who := "feed manufacturer", what := "add FDA-approved Salmonella control products to feed", quote := "may be added to either unfinished" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f/4", some 46⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "collect environmental samples from flock at 12-20 weeks", amt := "12-20 weeks", quote := "Environmental samples shall be taken by" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f/5", some 47⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "collect environmental samples at 35-50 weeks or midlay", amt := "35-50 weeks", quote := "Environmental samples shall be taken by" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "f/6", some 48⟩, rules := [{ kind := .duty, who := "flock owner or hatchery", what := "culture debris, swabs, or dead poults for effectiveness", amt := "up to 10 poults", quote := "shall be cultured as a means" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "g", some 49⟩, rules := [{ kind := .effect, who := "flock, hatching eggs, and poults", what := "qualify for U.S. H5/H7 Avian Influenza Clean", cond := ["Official State Agency determines requirements are met"], quote := "will qualify for this classification when" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "g/1", some 50⟩, rules := [{ kind := .duty, who := "primary breeding flock owner", what := "test negative at 90-day intervals or split samples", amt := "30 birds, 90 days, 4 months", refs := [⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩, ⟨UsLaw.Cfr.T9.«s145.43», "g/1/i", some 51⟩, ⟨UsLaw.Cfr.T9.«s145.43», "g/1/ii", some 52⟩], quote := "minimum of 30 birds have been" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "g/1/i", some 51⟩, rules := [{ kind := .duty, who := "primary breeding flock owner", what := "test sample of at least 30 birds negative", when := "every 90 days", amt := "30 birds, 90 days", quote := "sample of at least 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "g/1/ii", some 52⟩, rules := [{ kind := .permission, who := "primary breeding flock owner", what := "test fewer than 30 birds per time", cond := ["all pens represented and 30 tested per 90 days"], amt := "30 birds, 90 days", quote := "sample of fewer than 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "g/2", some 53⟩, rules := [{ kind := .duty, who := "multiplier breeding flock owner", what := "test negative at 90-day intervals or split samples", amt := "30 birds, 90 days, 4 months", refs := [⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩, ⟨UsLaw.Cfr.T9.«s145.43», "g/2/i", some 54⟩, ⟨UsLaw.Cfr.T9.«s145.43», "g/2/ii", some 55⟩], quote := "minimum of 30 birds have been" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "g/2/i", some 54⟩, rules := [{ kind := .duty, who := "multiplier breeding flock owner", what := "test sample of at least 30 birds negative", when := "every 90 days", amt := "30 birds, 90 days", quote := "sample of at least 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "g/2/ii", some 55⟩, rules := [{ kind := .permission, who := "multiplier breeding flock owner", what := "test fewer than 30 birds per time", cond := ["all pens represented and 30 tested per 90 days"], amt := "30 birds, 90 days", quote := "sample of fewer than 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "g/3", some 56⟩, rules := [{ kind := .duty, who := "flock owner", what := "test spent fowl at 6 birds per flock", when := "within 21 days prior to slaughter", amt := "6 birds per flock, 21 days", quote := "All spent fowl being marketed for" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "g/4", some 57⟩, rules := [{ kind := .duty, who := "flock owner", what := "report vaccine hemagglutinin and neuraminidase subtypes to Agency", cond := ["killed vaccine against non-H5/H7 subtypes used"], quote := "subtypes of the vaccine must be" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "h", some 58⟩, rules := [{ kind := .effect, who := "flock, hatching eggs, and poults", what := "qualify for U.S. Newcastle Disease Clean", cond := ["Official State Agency determines requirements are met"], quote := "will qualify for classification in this" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "h/1", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "h/1/i", some 60⟩, rules := [{ kind := .effect, who := "vaccinated primary breeding flock", what := "meet initial Newcastle disease qualification requirement", cond := ["USDA-licensed vaccines used, serologically monitored, retains under h/2"], amt := "4 months", refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.43», "h/2", some 62⟩], quote := "Vaccinated for Newcastle disease using USDA-licensed" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "h/1/ii", some 61⟩, rules := [{ kind := .effect, who := "unvaccinated primary breeding flock", what := "meet initial Newcastle disease qualification requirement", cond := ["30 birds test negative, retains under h/3"], amt := "30 birds, 4 months", refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.43», "h/3", some 66⟩], quote := "Unvaccinated for Newcastle disease, in which" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "h/2", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "h/2/i", some 63⟩, rules := [{ kind := .duty, who := "flock owner", what := "administer USDA-licensed ND vaccines during rearing and inactivated before lay", quote := "Vaccines for ND must be USDA-licensed" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "h/2/ii", some 64⟩, rules := [{ kind := .effect, who := "vaccinated flock", what := "satisfy retention condition for Newcastle disease", cond := ["serological test results compatible with immunological response"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "flock has been monitored for antibody" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "h/2/iii", some 65⟩, rules := [{ kind := .duty, who := "flock owner", what := "test minimum 30 birds serologically at least every 90 days", amt := "30 birds, 4 months, 90 days", quote := "Testing must include a minimum of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "h/3", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "h/3/i", some 67⟩, rules := [{ kind := .duty, who := "flock owner", what := "test 30 birds negative for ND every 90 days", amt := "30 birds, 90 days", refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "minimum of 30 birds per flock" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "h/3/ii", some 68⟩, rules := [{ kind := .duty, who := "flock owner", what := "test all primary spent fowl up to 30 negative", when := "within 21 days prior to slaughter", amt := "up to 30 birds, 21 days", quote := "During each 90-day period, all" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.43», "h/4", some 69⟩, rules := [{ kind := .duty, who := "licensed veterinarians", what := "report Newcastle disease to responsible State authority", quote := "Newcastle disease must be a disease" },
+        { kind := .duty, who := "laboratories performing diagnostic poultry procedures", what := "examine submitted cases of respiratory disease, drop, or mortality", quote := "all laboratories (private, State, and university" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69] }
+
+noncomputable def c_s145_44 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "State", what := "declared U.S. Pullorum-Typhoid Clean State", cond := ["determined in compliance with specified provisions", "no pullorum or fowl typhoid known"], refs := [⟨UsLaw.Cfr.T9.«s145.23», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.73», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.44», "a/1/ii", some 3⟩], quote := "A State will be declared" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "Service", what := "determines no pullorum or typhoid in hatchery flocks", exc := ["found in exhibition waterfowl within 24 months"], when := "preceding 12 months", scope := "State", quote := "No pullorum disease or fowl typhoid" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "a/2", some 4⟩, rules := [{ kind := .power, who := "Service", what := "revoke Pullorum-Typhoid Clean State determination", cond := ["conditions discontinued, repeated outbreaks, or infection spreads"], exc := ["investigation made and hearing opportunity given"], refs := [⟨UsLaw.Cfr.T9.«s145.44», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.44», "a/1/ii", some 3⟩], quote := "Service shall have grounds to revoke" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "b/1/i", some 7⟩, rules := [{ kind := .effect, who := "State", what := "declared U.S. Pullorum-Typhoid Clean State, Turkeys", cond := ["compliance with § 145.43(b)(3)(i)-(vi)", "no pullorum or typhoid in turkey flocks"], refs := [⟨UsLaw.Cfr.T9.«s145.43», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.44», "b/1/ii", some 8⟩], quote := "A State will be declared" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "b/1/ii", some 8⟩, rules := [{ kind := .effect, who := "Service", what := "determines no pullorum or typhoid in turkey flocks", when := "preceding 24 months", scope := "State", quote := "No pullorum disease or fowl typhoid" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "b/2", some 9⟩, rules := [{ kind := .power, who := "Service", what := "revoke Pullorum-Typhoid Clean State, Turkeys determination", cond := ["conditions discontinued, repeated outbreaks, or infection spreads"], exc := ["investigation made and hearing opportunity given"], refs := [⟨UsLaw.Cfr.T9.«s145.44», "b/1/i", some 7⟩, ⟨UsLaw.Cfr.T9.«s145.44», "b/1/ii", some 8⟩], quote := "Service shall have grounds to revoke" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "c/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "c/1/i", some 12⟩, rules := [{ kind := .effect, who := "State", what := "declared U.S. M. Gallisepticum Clean State, Turkeys", cond := ["all requirements in (c)(1)(i)-(vii) met"], refs := [⟨UsLaw.Cfr.T9.«s145.44», "c/1/ii", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.44», "c/1/iii", some 14⟩, ⟨UsLaw.Cfr.T9.«s145.44», "c/1/iv", some 15⟩, ⟨UsLaw.Cfr.T9.«s145.44», "c/1/v", some 16⟩, ⟨UsLaw.Cfr.T9.«s145.44», "c/1/vi", some 17⟩, ⟨UsLaw.Cfr.T9.«s145.44», "c/1/vii", some 18⟩], quote := "A State will be declared" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "c/1/ii", some 13⟩, rules := [{ kind := .effect, who := "Service", what := "determines turkey breeding flocks meet M. gallisepticum requirements", scope := "State", quote := "All turkey breeding flocks in production" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "c/1/iii", some 14⟩, rules := [{ kind := .effect, who := "Service", what := "determines turkey hatcheries meet M. gallisepticum requirements", scope := "State", quote := "All turkey hatcheries within the State" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "c/1/iv", some 15⟩, rules := [{ kind := .effect, who := "Service", what := "determines unclassified turkey product shipments into State prohibited", scope := "State", quote := "All shipments of turkey products other" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "c/1/v", some 16⟩, rules := [{ kind := .duty, who := "persons performing diagnostic services", what := "report source of infected turkey specimens within 48 hours", scope := "State", quote := "report to the Official State Agency" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "c/1/vi", some 17⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "promptly investigate origin of M. gallisepticum infection", scope := "State", quote := "All reports of M. gallisepticum infection" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "c/1/vii", some 18⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "quarantine infected turkey flocks until marketed", scope := "State", quote := "All turkey flocks found to be" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "c/2", some 19⟩, rules := [{ kind := .power, who := "Service", what := "revoke M. Gallisepticum Clean State determination", cond := ["conditions discontinued, repeated outbreaks, or infection spreads"], exc := ["investigation made and hearing opportunity given"], refs := [⟨UsLaw.Cfr.T9.«s145.44», "c/1/i", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.44», "c/1/ii", some 13⟩], quote := "Service shall have grounds to revoke" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "c/3", some 20⟩, rules := [{ kind := .permission, who := "breeding flocks", what := "qualify for classification based on 100-bird sample test", cond := ["State retains status for 2+ years"], scope := "State", quote := "individual breeding flocks in the State" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "d/1", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "d/1/i", some 23⟩, rules := [{ kind := .effect, who := "State", what := "declared U.S. M. Synoviae Clean State, Turkeys", cond := ["all requirements in (d)(1)(i)-(vii) met"], refs := [⟨UsLaw.Cfr.T9.«s145.44», "d/1/ii", some 24⟩, ⟨UsLaw.Cfr.T9.«s145.44», "d/1/iii", some 25⟩, ⟨UsLaw.Cfr.T9.«s145.44», "d/1/iv", some 26⟩, ⟨UsLaw.Cfr.T9.«s145.44», "d/1/v", some 27⟩, ⟨UsLaw.Cfr.T9.«s145.44», "d/1/vi", some 28⟩, ⟨UsLaw.Cfr.T9.«s145.44», "d/1/vii", some 29⟩], quote := "A State will be declared" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "d/1/ii", some 24⟩, rules := [{ kind := .effect, who := "Service", what := "determines turkey breeding flocks tested M. Synoviae Clean", scope := "State", quote := "All turkey breeding flocks in production" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "d/1/iii", some 25⟩, rules := [{ kind := .effect, who := "Service", what := "determines hatcheries only handle M. Synoviae Clean products", scope := "State", quote := "All turkey hatcheries within the State" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "d/1/iv", some 26⟩, rules := [{ kind := .effect, who := "Service", what := "determines unclassified turkey breeding shipments into State prohibited", scope := "State", quote := "All shipments of products from turkey" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "d/1/v", some 27⟩, rules := [{ kind := .duty, who := "persons performing diagnostic services", what := "report source of infected turkey specimens within 48 hours", scope := "State", quote := "report to the Official State Agency" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "d/1/vi", some 28⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "promptly investigate origin of M. synoviae infection", scope := "State", quote := "All reports of M. synoviae infection" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "d/1/vii", some 29⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "quarantine infected turkey breeding flocks until marketed", scope := "State", quote := "All turkey breeding flocks found to" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "d/2", some 30⟩, rules := [{ kind := .power, who := "Service", what := "revoke U.S. M. Synoviae Clean State classification", cond := ["any condition in (d)(1) discontinued"], exc := ["investigation conducted and hearing opportunity given"], refs := [⟨UsLaw.Cfr.T9.«s145.44», "d/1/i", some 23⟩], quote := "Service may revoke the State's classification" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "e/1", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "e/1/i", some 33⟩, rules := [{ kind := .effect, who := "State", what := "declared U.S. M. Meleagridis Clean State, Turkeys", cond := ["all requirements in (e)(1)(i)-(vii) met"], refs := [⟨UsLaw.Cfr.T9.«s145.44», "e/1/ii", some 34⟩, ⟨UsLaw.Cfr.T9.«s145.44», "e/1/iii", some 35⟩, ⟨UsLaw.Cfr.T9.«s145.44», "e/1/iv", some 36⟩, ⟨UsLaw.Cfr.T9.«s145.44», "e/1/v", some 37⟩, ⟨UsLaw.Cfr.T9.«s145.44», "e/1/vi", some 38⟩, ⟨UsLaw.Cfr.T9.«s145.44», "e/1/vii", some 39⟩], quote := "A State will be declared" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "e/1/ii", some 34⟩, rules := [{ kind := .effect, who := "Service", what := "determines turkey breeding flocks tested M. Meleagridis Clean", scope := "State", quote := "All turkey breeding flocks in production" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "e/1/iii", some 35⟩, rules := [{ kind := .effect, who := "Service", what := "determines hatcheries only handle M. Meleagridis Clean products", scope := "State", quote := "All turkey hatcheries within the State" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "e/1/iv", some 36⟩, rules := [{ kind := .effect, who := "Service", what := "determines unclassified turkey breeding shipments into State prohibited", scope := "State", quote := "All shipments of products from turkey" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "e/1/v", some 37⟩, rules := [{ kind := .duty, who := "persons performing diagnostic services", what := "report source of infected turkey specimens within 48 hours", scope := "State", quote := "report to the Official State Agency" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "e/1/vi", some 38⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "promptly investigate origin of M. meleagridis infection", scope := "State", quote := "All reports of M. meleagridis infection" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "e/1/vii", some 39⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "quarantine infected turkey breeding flocks until marketed", scope := "State", quote := "All turkey breeding flocks found to" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.44», "e/2", some 40⟩, rules := [{ kind := .power, who := "Service", what := "revoke U.S. M. Meleagridis Clean State classification", cond := ["any condition in (d)(1) discontinued"], exc := ["investigation conducted and hearing opportunity given"], refs := [⟨UsLaw.Cfr.T9.«s145.44», "d/1/i", some 23⟩], quote := "Service may revoke the State's classification" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
+
+noncomputable def c_s145_45 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a", some 0⟩, rules := [{ kind := .purpose, who := "primary turkey breeding-hatchery industry", what := "establish H5/H7 AI and ND Clean Compartment", refs := [⟨UsLaw.Cfr.T9.«s56.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.43», "g", some 49⟩, ⟨UsLaw.Cfr.T9.«s145.43», "h", some 58⟩], quote := "The program in this section is" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1", some 1⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "define compartment using comprehensive biosecurity program", quote := "primary breeder company will define the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "include qualified birds and provide disease data upon request", refs := [⟨UsLaw.Cfr.T9.«s56.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩, ⟨UsLaw.Cfr.T9.«s145.14», "e", some 47⟩, ⟨UsLaw.Cfr.T9.«s145.15», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.43», "g", some 49⟩, ⟨UsLaw.Cfr.T9.«s145.43», "h", some 58⟩, ⟨UsLaw.Cfr.T9.«s147.52», "", none⟩], quote := "All birds included in the compartment" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "include description of identification and traceability records", quote := "include a description of its animal" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "provide documentation establishing epidemiological separation of compartment", refs := [⟨UsLaw.Cfr.T9.«s145.45», "a/1/iii/A", some 5⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iii/B", some 6⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iii/C", some 7⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iii/D", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iii/E", some 9⟩], quote := "provide documentation establishing that the defined" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iii/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iii/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iii/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iii/D", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iii/E", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv", some 10⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "maintain physical components and provide biosecurity plan", refs := [⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/A", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/B", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/C", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/D", some 14⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/E", some 15⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/F", some 16⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/G", some 17⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/H", some 18⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/I", some 19⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/J", some 20⟩], quote := "All physical components of the compartment" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/C", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/D", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/E", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/F", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/G", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/H", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/I", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/iv/J", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/v", some 21⟩, rules := [{ kind := .duty, who := "company veterinary infrastructure", what := "assess sanitary, environmental, and husbandry factors for compartment", quote := "company veterinary infrastructure will assess sanitary" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/1/vi", some 22⟩, rules := [{ kind := .power, who := "Service and Official State Agency", what := "approve or deny compartment classification", refs := [⟨UsLaw.Cfr.T9.«s145.45», "a/1", some 1⟩], quote := "approve or deny the classification of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/2/i", some 24⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "maintain uniform biosecurity management under accredited veterinarians", quote := "management of biosecurity, surveillance, and" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/2/ii", some 25⟩, rules := [{ kind := .duty, who := "trained auditors", what := "conduct biosecurity and operational audits at least biennially", quote := "conduct biosecurity and operational audits at" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/2/iii", some 26⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "demonstrate compliance with (a)(1) and maintain baseline records", refs := [⟨UsLaw.Cfr.T9.«s145.45», "a/1", some 1⟩], quote := "company must demonstrate compliance with paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/2/iv", some 27⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "maintain documentation in database for verification", quote := "Documentation will be maintained in the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/3", some 28⟩, rules := [{ kind := .duty, who := "Service", what := "work with Official State Agencies to maintain compartments", refs := [⟨UsLaw.Cfr.T9.«s145.45», "a/3/i", some 29⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/3/ii", some 30⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/3/iii", some 31⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/3/iv", some 32⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/3/v", some 33⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/3/vi", some 36⟩, ⟨UsLaw.Cfr.T9.«s145.45», "a/3/vii", some 37⟩], quote := "Service will work in cooperation with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/3/i", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/3/ii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/3/iii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/3/iv", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/3/v", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/3/v/A", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/3/v/B", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/3/vi", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/3/vii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "a/4", some 38⟩, rules := [{ kind := .duty, who := "management of the compartment", what := "notify Service upon confirmed positive H5/H7 AI or ND", quote := "notify the Service. The Service will" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.45», "b", some 39⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
+
+noncomputable def c_s145_5 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.5», "a", some 0⟩, rules := [{ kind := .duty, who := "participating flock owner", what := "keep equipment, houses, and immediate land sanitary under part 147", quote := "shall be kept in sanitary condition" },
+        { kind := .duty, who := "participating flock owner", what := "separate flock, eggs, and equipment from nonparticipating flocks", quote := "shall be separated from nonparticipating flocks" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.5», "b", some 1⟩, rules := [{ kind := .duty, who := "flock", what := "consist of healthy, normal individuals characteristic of represented combination", quote := "All flocks shall consist of healthy" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.5», "c", some 2⟩, rules := [{ kind := .effect, who := "flock", what := "deemed participating flock", cond := ["qualified for U.S. Pullorum-Typhoid Clean classification"], quote := "deemed to be a participating flock" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.5», "d", some 3⟩, rules := [{ kind := .duty, who := "participating flock owner", what := "identify each bird with sealed numbered band", exc := ["exception made by Official State Agency"], quote := "Each bird shall be identified with" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s145_51 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.51», "", none⟩, rules := [{ kind := .definition, who := "Exhibition Poultry", what := "domesticated fowl bred for meat/egg production and showing", scope := "subpart E", quote := "Exhibition Poultry. Domesticated fowl which are" },
+        { kind := .definition, who := "Hobbyist poultry", what := "domesticated fowl bred for meat/eggs on small scale", scope := "subpart E", quote := "Hobbyist poultry. Domesticated fowl which are" },
+        { kind := .definition, who := "Raised-for-release waterfowl", what := "domesticated swimming fowl grown confined for release", scope := "subpart E", quote := "Raised-for-release waterfowl. Domesticated fowl that normally" }] }],
+    worded := [none] }
+
+noncomputable def c_s145_52 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "", none⟩, rules := [{ kind := .duty, who := "participating flocks and products", what := "comply with general and special provisions", refs := [⟨UsLaw.Cfr.T9.«s145.52», "", none⟩], quote := "shall comply with the applicable general" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "a", some 0⟩, rules := [{ kind := .effect, who := "started poultry", what := "lose identity under Plan terminology", cond := ["not maintained under conditions in § 145.5(a)"], refs := [⟨UsLaw.Cfr.T9.«s145.5», "a", some 0⟩], quote := "shall lose their identity under Plan" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "b", some 1⟩, rules := [{ kind := .duty, who := "primary breeding flocks", what := "fumigate or sanitize hatching eggs", quote := "shall be fumigated or otherwise sanitized" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "c", some 2⟩, rules := [{ kind := .other, who := "waterfowl and gallinaceous flocks", what := "recommended to be kept separate", quote := "recommended that waterfowl flocks and gallinaceous" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "d", some 3⟩, rules := [{ kind := .permission, who := "participating flocks", what := "report poultry sales by designated forms", cond := ["approved by Service and State Agencies"], refs := [⟨UsLaw.Cfr.T9.«s145.52», "d/1", some 4⟩, ⟨UsLaw.Cfr.T9.«s145.52», "d/2", some 5⟩, ⟨UsLaw.Cfr.T9.«s145.52», "d/3", some 6⟩, ⟨UsLaw.Cfr.T9.«s145.52», "d/4", some 7⟩, ⟨UsLaw.Cfr.T9.«s145.52», "d/5", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.52», "d/6", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.52», "d/7", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.52», "d/8", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.52», "d/9", some 12⟩], quote := "may report poultry sales to importing" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "d/1", some 4⟩, rules := [{ kind := .duty, who := "selling hatchery", what := "include form number “9-3I” on invoice", cond := ["selling hatchery uses 9-3I form"], quote := "The form number “9-3I”, printed" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "d/2", some 5⟩, rules := [{ kind := .duty, who := "selling hatchery", what := "include hatchery name and address", cond := ["selling hatchery uses 9-3I form"], quote := "The hatchery name and address" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "d/3", some 6⟩, rules := [{ kind := .duty, who := "selling hatchery", what := "include date of shipment", cond := ["selling hatchery uses 9-3I form"], quote := "The date of shipment" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "d/4", some 7⟩, rules := [{ kind := .duty, who := "selling hatchery", what := "include hatchery invoice number", cond := ["selling hatchery uses 9-3I form"], quote := "The hatchery invoice number" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "d/5", some 8⟩, rules := [{ kind := .duty, who := "selling hatchery", what := "include purchaser name and address", cond := ["selling hatchery uses 9-3I form"], quote := "The purchaser name and address" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "d/6", some 9⟩, rules := [{ kind := .duty, who := "selling hatchery", what := "include quantity of products sold", cond := ["selling hatchery uses 9-3I form"], quote := "The quantity of products sold" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "d/7", some 10⟩, rules := [{ kind := .duty, who := "selling hatchery", what := "include NPIP hatchery approval number", cond := ["selling hatchery uses 9-3I form"], quote := "The NPIP hatchery approval number" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "d/8", some 11⟩, rules := [{ kind := .duty, who := "selling hatchery", what := "identify products by bird variety or code", cond := ["selling hatchery uses 9-3I form"], quote := "Identification of the products by bird" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "d/9", some 12⟩, rules := [{ kind := .duty, who := "selling hatchery", what := "use appropriate NPIP illustrative design", cond := ["selling hatchery uses 9-3I form"], refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.10», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s145.10», "g", some 6⟩], quote := "One of the designs in § 145.10(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "d/9/i", some 13⟩, rules := [{ kind := .duty, who := "selling hatchery", what := "provide State and hatchery approval numbers", cond := ["selling hatchery uses 9-3I form"], quote := "The NPIP State number and NPIP" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "d/9/ii", some 14⟩, rules := [{ kind := .duty, who := "selling hatchery", what := "provide qualified NPIP classification", cond := ["selling hatchery uses 9-3I form"], quote := "The NPIP classification for which product" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "e", some 15⟩, rules := [{ kind := .duty, who := "baby poultry providers", what := "provide nutritive material free of pathogens", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "must be free of the avian" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.52», "f", some 16⟩, rules := [{ kind := .duty, who := "raised-for-release waterfowl flocks", what := "enroll under this subpart", quote := "shall be enrolled under this subpart" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s145_53 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "", none⟩, rules := [{ kind := .permission, who := "participating flocks and products", what := "use designated terms and illustrated designs", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "may be designated by the following" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b", some 1⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean", what := "flock demonstrating freedom under paragraphs (b)(1)-(5)", refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/1", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/2", some 3⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3", some 7⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/4", some 16⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/5", some 17⟩], quote := "A flock in which freedom from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/1", some 2⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean", what := "officially tested within 12 months without reactors", when := "within past 12 months", quote := "officially blood tested within the past" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/2", some 3⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean", what := "breeding flock meeting specified criteria", refs := [⟨UsLaw.Cfr.T9.«s145.53», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/2/iii", some 6⟩], quote := "multiplier breeding flock, or a breeding" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "diagnostic service persons", what := "report poultry specimen sources within 48 hours", when := "within 48 hours of isolation", quote := "required to report to the Official" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/2/ii", some 5⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean", what := "flock composed entirely of qualifying birds", quote := "composed entirely of birds that originated" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "Authorized Testing Agent", what := "blood test up to 300 birds", cond := ["exposure determined by Official State Agency"], amt := "up to 300 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.14», "a/1", some 1⟩], quote := "must blood test up to 300" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/3", some 7⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean", what := "multiplier breeding flock in qualifying State", refs := [⟨UsLaw.Cfr.T9.«s145.53», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/ii", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/iii", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/iv", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/v", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/vi", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/vii", some 14⟩], quote := "multiplier breeding flock that originated from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/3/i", some 8⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean State hatchery requirement", what := "state where all hatcheries qualify under Plan", quote := "All hatcheries within the State are" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/3/ii", some 9⟩, rules := [{ kind := .duty, who := "participating flock owners", what := "demonstrate freedom by official blood test", cond := ["other domesticated non-waterfowl fowl on premises"], quote := "freedom from pullorum-typhoid infection shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/3/iii", some 10⟩, rules := [{ kind := .prohibition, who := "any person", what := "ship non-qualifying products into the State", quote := "All shipments of products other than" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/3/iv", some 11⟩, rules := [{ kind := .duty, who := "diagnostic service persons", what := "report poultry specimen sources within 48 hours", when := "within 48 hours of isolation", quote := "report to the Official State Agency" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/3/v", some 12⟩, rules := [{ kind := .duty, who := "Official State Agency or NPIP", what := "promptly investigate disease outbreak origin", quote := "promptly followed by an investigation by" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/3/vi", some 13⟩, rules := [{ kind := .duty, who := "flock owners and Official State Agency", what := "quarantine infected flocks until marketed or tested", refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/5", some 5⟩], quote := "quarantined until marketed or destroyed under" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/3/vii", some 14⟩, rules := [{ kind := .duty, who := "poultry exhibitors", what := "exhibit birds from clean flocks or tested", exc := ["waterfowl"], when := "within 90 days of exhibition", quote := "shall come from U.S. Pullorum-Typhoid" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/3/viii", some 15⟩, rules := [{ kind := .power, who := "Service", what := "revoke determination that state conditions are met", refs := [⟨UsLaw.Cfr.T9.«s145.53», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/ii", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/iii", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/iv", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/v", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/vi", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/vii", some 14⟩], quote := "grounds for the Service to revoke" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/4", some 16⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean", what := "multiplier flock in complying disease-free State", when := "preceding 24 months", refs := [⟨UsLaw.Cfr.T9.«s145.53», "b/3", some 7⟩], quote := "multiplier breeding flock located in a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "b/5", some 17⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean", what := "primary breeding flock tested or monitored", when := "within past 12 months", amt := "300 birds", refs := [⟨UsLaw.Cfr.T9.«s145.53», "b/4", some 16⟩], quote := "primary breeding flock located in a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "c/1", some 19⟩, rules := [{ kind := .definition, who := "U.S. M. Gallisepticum Clean", what := "flock maintained cleanly and meeting testing criteria", refs := [⟨UsLaw.Cfr.T9.«s145.53», "c/1/i", some 20⟩, ⟨UsLaw.Cfr.T9.«s145.53», "c/1/ii", some 21⟩], quote := "flock maintained in accordance with part" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "c/1/i", some 20⟩, rules := [{ kind := .procedure, who := "flock owners", what := "test birds or samples periodically", when := "at intervals of <= 90 days", amt := "at least 30 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "tested for M. gallisepticum as" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "c/1/ii", some 21⟩, rules := [{ kind := .procedure, who := "multiplier breeding flock owners", what := "test initial and periodic retaining samples", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩, ⟨UsLaw.Cfr.T9.«s145.53», "c/1/ii/A", some 22⟩, ⟨UsLaw.Cfr.T9.«s145.53», "c/1/ii/B", some 23⟩], quote := "multiplier breeding flock which originated as" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "c/1/ii/A", some 22⟩, rules := [{ kind := .procedure, who := "multiplier breeding flock owners", what := "test sample at intervals of 90 days", when := "intervals of not more 90 days", amt := "at least 30 birds", quote := "intervals of not more than 90" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "c/1/ii/B", some 23⟩, rules := [{ kind := .procedure, who := "multiplier breeding flock owners", what := "test 25 cull baby poultry periodically", when := "intervals of not more 30 days", amt := "25 cull baby poultry", quote := "sample of 25 cull baby poultry" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "c/2", some 24⟩, rules := [{ kind := .duty, who := "participant", what := "keep U.S. M. Gallisepticum Clean products separate", refs := [⟨UsLaw.Cfr.T9.«s145.53», "c/1/i", some 20⟩], quote := "shall keep these products separate from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "c/3", some 25⟩, rules := [{ kind := .duty, who := "participant", what := "use clean boxes and disinfected trucks", quote := "boxed in clean boxes and delivered" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "d/1", some 27⟩, rules := [{ kind := .definition, who := "U.S. M. Synoviae Clean", what := "flock maintained cleanly and meeting testing criteria", refs := [⟨UsLaw.Cfr.T9.«s145.53», "d/1/i", some 28⟩, ⟨UsLaw.Cfr.T9.«s145.53», "d/1/ii", some 29⟩], quote := "flock maintained in accordance with part" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "d/1/i", some 28⟩, rules := [{ kind := .procedure, who := "flock owners", what := "test birds or samples periodically", when := "intervals of not more 90 days", amt := "at least 30 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "tested for M. synoviae as" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "d/1/ii", some 29⟩, rules := [{ kind := .procedure, who := "multiplier breeding flock owners", what := "test initial and periodic retaining samples", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩, ⟨UsLaw.Cfr.T9.«s145.53», "d/1/ii/A", some 30⟩, ⟨UsLaw.Cfr.T9.«s145.53», "d/1/ii/B", some 31⟩], quote := "multiplier breeding flock that originated as" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "d/1/ii/A", some 30⟩, rules := [{ kind := .procedure, who := "multiplier breeding flock owners", what := "test sample at intervals of 90 days", when := "intervals of not more 90 days", amt := "at least 30 birds", quote := "intervals of not more than 90" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "d/1/ii/B", some 31⟩, rules := [{ kind := .procedure, who := "multiplier breeding flock owners", what := "conduct egg yolk testing periodically", when := "intervals of not more 30 days", quote := "egg yolk testing shall be conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "d/2", some 32⟩, rules := [{ kind := .duty, who := "participant", what := "keep U.S. M. Synoviae Clean products separate", refs := [⟨UsLaw.Cfr.T9.«s145.53», "d/1/i", some 28⟩, ⟨UsLaw.Cfr.T9.«s145.53», "d/1/ii", some 29⟩], quote := "shall keep those products separate from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "d/3", some 33⟩, rules := [{ kind := .duty, who := "participant", what := "use clean boxes and disinfected trucks", quote := "boxed in clean boxes and delivered" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "e", some 34⟩, rules := [{ kind := .purpose, who := "breeding-hatchery industry", what := "basis to prevent H5/H7 avian influenza", refs := [⟨UsLaw.Cfr.T9.«s145.53», "e/1", some 35⟩, ⟨UsLaw.Cfr.T9.«s145.53», "e/2", some 38⟩, ⟨UsLaw.Cfr.T9.«s145.53», "e/3", some 41⟩], quote := "intended to be the basis from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "e/1", some 35⟩, rules := [{ kind := .procedure, who := "primary breeding flock owners", what := "test birds negative for avian influenza", when := "intervals of 180 days", amt := "minimum of 30 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩, ⟨UsLaw.Cfr.T9.«s145.53», "e/1/i", some 36⟩, ⟨UsLaw.Cfr.T9.«s145.53», "e/1/ii", some 37⟩], quote := "minimum of 30 birds has been" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "e/1/i", some 36⟩, rules := [{ kind := .procedure, who := "primary breeding flock owners", what := "test sample negative every 180 days", when := "intervals of 180 days", amt := "at least 30 birds", quote := "sample of at least 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "e/1/ii", some 37⟩, rules := [{ kind := .procedure, who := "primary breeding flock owners", what := "test smaller samples totaling 30 birds", when := "within each 180-day period", amt := "30 birds", quote := "sample of fewer than 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "e/2", some 38⟩, rules := [{ kind := .procedure, who := "multiplier breeding flock owners", what := "test birds negative for avian influenza", when := "intervals of 180 days", amt := "minimum of 30 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩, ⟨UsLaw.Cfr.T9.«s145.53», "e/2/i", some 39⟩, ⟨UsLaw.Cfr.T9.«s145.53», "e/2/ii", some 40⟩], quote := "multiplier breeding flock in which a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "e/2/i", some 39⟩, rules := [{ kind := .procedure, who := "multiplier breeding flock owners", what := "test sample negative every 180 days", when := "intervals of 180 days", amt := "at least 30 birds", quote := "tested negative at intervals of 180" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "e/2/ii", some 40⟩, rules := [{ kind := .procedure, who := "multiplier breeding flock owners", what := "test smaller samples totaling 30 birds", when := "within each 180-day period", amt := "30 birds", quote := "sample of fewer than 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "e/3", some 41⟩, rules := [{ kind := .duty, who := "flock owners", what := "test at least 30 birds negative", when := "within 21 days prior to slaughter", amt := "at least 30 birds", quote := "tested and found negative to H5/H7" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "f", some 42⟩, rules := [{ kind := .purpose, who := "breeding-hatching industry", what := "basis to prevent salmonellosis in poultry", refs := [⟨UsLaw.Cfr.T9.«s145.53», "f/1", some 43⟩, ⟨UsLaw.Cfr.T9.«s145.53», "f/2", some 44⟩, ⟨UsLaw.Cfr.T9.«s145.53», "f/3", some 47⟩, ⟨UsLaw.Cfr.T9.«s145.53», "f/4", some 52⟩], quote := "intended to be the basis from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "f/1", some 43⟩, rules := [{ kind := .duty, who := "hatcheries", what := "maintain sanitary condition", refs := [⟨UsLaw.Cfr.T9.«s145.6», "", none⟩, ⟨UsLaw.Cfr.T9.«s147.53», "", none⟩], quote := "Hatcheries must be kept in a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "f/2", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "f/2/i", some 45⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "collect and submit hatchery samples", when := "at least every 30 days", amt := "minimum of five samples", quote := "minimum of five samples from the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "f/2/ii", some 46⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "submit annual environmental samples", when := "annually", refs := [⟨UsLaw.Cfr.T9.«s147.53», "", none⟩], quote := "Annual environmental samples from each pullet" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "f/3", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "f/3/i", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "f/3/i/A", some 49⟩, rules := [{ kind := .duty, who := "qualified poultry health professional", what := "review test results to evaluate program", cond := ["Salmonella is identified"], quote := "Review test results to evaluate the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "f/3/i/B", some 50⟩, rules := [{ kind := .duty, who := "qualified poultry health professional", what := "develop practical Salmonella intervention measures", cond := ["Salmonella is identified"], quote := "Use the Salmonella monitoring program test" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "f/3/ii", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.53», "f/4", some 52⟩, rules := [{ kind := .duty, who := "product claimants", what := "derive products from compliant farm or hatchery", cond := ["claiming U.S. Salmonella Monitored classification"], quote := "all products shall be derived from" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
+
+noncomputable def c_s145_54 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.54», "a/1", some 1⟩, rules := [{ kind := .effect, who := "State", what := "declared U.S. Pullorum-Typhoid Clean State", cond := ["determined by Service under paragraphs (a)(1)(i)-(ii)"], refs := [⟨UsLaw.Cfr.T9.«s145.54», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.54», "a/1/ii", some 3⟩], quote := "declared a U.S. Pullorum-Typhoid Clean State" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.54», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean State condition", what := "compliance with enumerated regulatory provisions", refs := [⟨UsLaw.Cfr.T9.«s145.103», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/ii", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/iii", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/iv", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/v", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/vi", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/vii", some 14⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/viii", some 15⟩, ⟨UsLaw.Cfr.T9.«s145.103», "b/3/ix", some 16⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3/ii", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3/iii", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3/iv", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3/v", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3/vi", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.23», "b/3/vii", some 14⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/ii", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/iii", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/iv", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/v", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/vi", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.33», "b/3/vii", some 14⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/ii", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/iii", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/iv", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/v", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.43», "b/3/vi", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/ii", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/iii", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/iv", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/v", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/vi", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.53», "b/3/vii", some 14⟩, ⟨UsLaw.Cfr.T9.«s145.73», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/ii", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/iii", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/iv", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/v", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/vi", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/vii", some 14⟩], quote := "The State is in compliance with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.54», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean State condition", what := "no pullorum or typhoid in hatchery flocks", when := "preceding 12 months", quote := "No pullorum disease or fowl typhoid" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.54», "a/2", some 4⟩, rules := [{ kind := .power, who := "Service", what := "revoke classification determination after investigation and hearing", refs := [⟨UsLaw.Cfr.T9.«s145.54», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.54», "a/1/ii", some 3⟩], quote := "Service shall have grounds to revoke" }] }],
+    worded := [some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s145_6 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.6», "a", some 0⟩, rules := [{ kind := .duty, who := "hatchery", what := "keep hatchery in sanitary condition acceptable to Official State Agency", quote := "Hatcheries must be kept in sanitary" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.6», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "hatchery", what := "clean and disinfect egg room surfaces at least twice weekly", quote := "should be cleaned and disinfected at" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.6», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "hatchery", what := "clean and disinfect incubator room surfaces after each set or transfer", quote := "should be cleaned and disinfected after" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.6», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "hatchery", what := "clean and disinfect hatcher surfaces and plenums after each hatch", quote := "should be cleaned and disinfected after" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.6», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "hatchery", what := "clean and disinfect processing equipment, rooms, and boxes", quote := "should be thoroughly cleaned and disinfected" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.6», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "hatchery", what := "dispose of hatchery residue promptly and satisfactorily to Agency", quote := "Hatchery residue, such as chick/poult" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.6», "a/6", some 6⟩, rules := [{ kind := .procedure, who := "hatchery", what := "keep hatchery neat and clean and disinfect after each hatch", quote := "entire hatchery should be kept in" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.6», "a/7", some 7⟩, rules := [{ kind := .procedure, who := "hatchery", what := "implement effective insect and rodent control programs", quote := "Effective insect and rodent control programs" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.6», "b", some 8⟩, rules := [{ kind := .duty, who := "hatchery keeping started poultry", what := "keep started poultry separated from incubator room", quote := "must keep such poultry separated from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.6», "c", some 9⟩, rules := [{ kind := .duty, who := "person selling baby or started poultry", what := "offer poultry normal and typical of combination represented", quote := "All baby and started poultry offered" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.6», "d", some 10⟩, rules := [{ kind := .duty, who := "hatchery", what := "incubate sound, typical, uniform eggs and box poultry uniformly", quote := "Eggs incubated should be sound in" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.6», "e", some 11⟩, rules := [{ kind := .duty, who := "hatchery", what := "provide baby poultry nutritive material free of specified avian pathogens", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "must be free of the avian" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.6», "f", some 12⟩, rules := [{ kind := .duty, who := "hatcheries responsibly connected to same person", what := "all participate in Plan", cond := ["any of them participate"], quote := "all of such hatcheries must participate" },
+        { kind := .effect, who := "person", what := "deemed responsibly connected with hatchery", cond := ["partner, officer, director, 10-percent owner, or manager"], quote := "deemed to be responsibly connected with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s145_61 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.61», "", none⟩, rules := [{ kind := .definition, who := "Chicks", what := "newly hatched ostriches, emus, rheas, cassowaries", quote := "Newly hatched ostriches, emus, rheas" },
+        { kind := .definition, who := "Ostrich", what := "birds of species Struthio camelus, including hybrids", quote := "Birds of the species Struthio camelus" }] }],
+    worded := [none] }
+
+noncomputable def c_s145_62 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.62», "", none⟩, rules := [{ kind := .duty, who := "participating flocks, eggs, and chicks", what := "comply with general and special provisions", refs := [⟨UsLaw.Cfr.T9.«s145.62», "", none⟩], quote := "shall comply with the applicable general" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.62», "a", some 0⟩, rules := [{ kind := .effect, who := "started poultry", what := "lose identity under Plan terminology", cond := ["not maintained under conditions in § 145.5(a)"], refs := [⟨UsLaw.Cfr.T9.«s145.5», "a", some 0⟩], quote := "shall lose their identity under Plan" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.62», "b", some 1⟩, rules := [{ kind := .duty, who := "primary breeding flocks", what := "fumigate or sanitize hatching eggs", quote := "shall be fumigated or otherwise sanitized" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.62», "c", some 2⟩, rules := [{ kind := .duty, who := "chick providers", what := "provide nutritive material free of pathogens", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "must be free of the avian" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s145_63 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.63»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "", none⟩, rules := [{ kind := .permission, who := "participating flocks, eggs, and baby poultry", what := "be designated by specified terms and designs", cond := ["met requirements specified in this section"], refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "a", some 0⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean", what := "flock demonstrating freedom from pullorum and typhoid", refs := [⟨UsLaw.Cfr.T9.«s145.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s145.63», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.14», "a", some 0⟩], quote := "freedom from pullorum and typhoid has" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "a/1", some 1⟩, rules := [{ kind := .effect, who := "flock", what := "qualifies under paragraph (a)", cond := ["officially blood tested within past 12 months", "no reactors or bacteriological examination isolates neither pathogen"], quote := "officially blood tested within the past" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "a/2/i/A", some 4⟩, rules := [{ kind := .effect, who := "multiplier or primary breeding flock", what := "qualifies under paragraph (a)(2)", cond := ["fewer than 300 birds", "sample tested officially within past 12 months", "no reactors or bacteriological examination isolates neither pathogen"], amt := "10 percent or 1 bird per pen", quote := "fewer than 300 birds in which" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "a/2/i/B", some 5⟩, rules := [{ kind := .effect, who := "multiplier or primary breeding flock", what := "qualifies under paragraph (a)(2)", cond := ["300 birds or more", "sample tested officially within past 12 months", "no reactors or bacteriological examination isolates neither pathogen"], amt := "minimum of 30 birds", quote := "300 birds or more in which" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "a/2/ii", some 6⟩, rules := [{ kind := .effect, who := "flock", what := "qualifies under paragraph (a)(2)", cond := ["already designated U.S. Pullorum-Typhoid Clean", "uses approved subsequent bacteriological monitoring program"], quote := "already been designated U.S. Pullorum-Typhoid Clean" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "a/2/iii", some 7⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "qualifies under paragraph (a)(2)", cond := ["located in qualifying Clean State past 3 years", "no traceable isolation in State past 3 years", "uses approved bacteriological or serological monitoring program"], quote := "multiplier breeding flock located in a State" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "b", some 8⟩, rules := [{ kind := .purpose, who := "breeding-hatchery industry", what := "conduct program for prevention and control of avian influenza", quote := "basis from which the breeding-hatchery industry" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "b/1", some 9⟩, rules := [{ kind := .duty, who := "authorized laboratory", what := "further test positive samples", when := "tested positive", quote := "Positive samples shall be further tested" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "b/1/i", some 10⟩, rules := [{ kind := .duty, who := "flock", what := "test sample negative at 180-day intervals", amt := "at least 30 birds", quote := "tested negative at intervals of 180" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "b/1/ii", some 11⟩, rules := [{ kind := .permission, who := "flock", what := "test sample of birds at one time", cond := ["all pens equally represented", "total 30 birds tested within each 180-day period"], amt := "less than 10 percent, up to 30", quote := "may be tested and found to" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "b/2", some 12⟩, rules := [{ kind := .duty, who := "authorized laboratory", what := "further test positive samples", when := "tested positive", quote := "Positive samples shall be further tested by" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "b/2/i", some 13⟩, rules := [{ kind := .duty, who := "flock", what := "test sample negative at 180-day intervals", amt := "at least 30 birds", quote := "sample of at least 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "b/2/ii", some 14⟩, rules := [{ kind := .duty, who := "flock", what := "test sample negative at 180-day intervals", cond := ["all pens being represented"], amt := "at least 10 percent of birds per pen", quote := "sample of at least 10 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.63», "b/2/iii", some 15⟩, rules := [{ kind := .permission, who := "flock", what := "test sample of birds at one time", cond := ["all pens equally represented", "total 10 percent tested within each 180-day period"], amt := "less than 10 percent of birds", quote := "may be tested, and found to be" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s145_7 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.7», "", none⟩, rules := [{ kind := .duty, who := "dealer in hatching eggs or poultry", what := "comply with provisions of this part", refs := [⟨UsLaw.Cfr.T9.«s147.53», "", none⟩], quote := "Dealers in hatching eggs, newly hatched" }] }],
+    worded := [none] }
+
+noncomputable def c_s145_71 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.71», "", none⟩, rules := [{ kind := .definition, who := "Chicks", what := "Newly hatched chickens", quote := "Chicks. Newly hatched chickens." },
+        { kind := .definition, who := "Primary egg-type chicken breeding flocks", what := "Foundation flocks composed of pedigree, great-grandparent, grandparent stock", quote := "Primary egg-type chicken breeding flocks. Foundation" },
+        { kind := .definition, who := "Started chickens", what := "Young chickens fed and watered under 6 months old", amt := "less than 6 months of age", quote := "Started chickens. Young chickens (chicks, pullets," }] }],
+    worded := [none] }
+
+noncomputable def c_s145_72 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.72», "", none⟩, rules := [{ kind := .duty, who := "participating flocks, eggs, and chicks", what := "comply with applicable general and special provisions", quote := "shall comply with the applicable general" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.72», "a", some 0⟩, rules := [{ kind := .effect, who := "Started chickens", what := "lose identity under Plan terminology", exc := ["maintained by Plan participants under prescribed conditions"], refs := [⟨UsLaw.Cfr.T9.«s145.5», "a", some 0⟩], quote := "lose their identity under Plan terminology" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.72», "b", some 1⟩, rules := [{ kind := .permission, who := "flock owner", what := "fumigate hatching eggs or otherwise sanitize them", quote := "may be fumigated in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.72», "c", some 2⟩, rules := [{ kind := .duty, who := "person providing nutritive material", what := "ensure nutritive material is free of specified avian pathogens", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "must be free of the avian pathogens" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s145_73 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "", none⟩, rules := [{ kind := .permission, who := "participating flocks, eggs, and chicks", what := "be designated by specified terms and designs", cond := ["met requirements specified in this section"], refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "may be designated by the following terms" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "b", some 1⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean", what := "flock demonstrating freedom from pullorum and typhoid", refs := [⟨UsLaw.Cfr.T9.«s145.73», "b/1", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.73», "b/2", some 3⟩], quote := "U.S. Pullorum-Typhoid Clean. A flock" },
+        { kind := .procedure, who := "participating flock", what := "conduct blood test retesting minimum 4 weeks after molt induction", cond := ["qualifying by blood test", "retained for more than 12 months"], quote := "retesting of a participating flock which is retained" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "b/1", some 2⟩, rules := [{ kind := .effect, who := "participating flock", what := "qualify under criteria of paragraph (b)(1)", cond := ["officially blood tested with no reactors or cleared reactors"], quote := "officially blood tested with either no reactors" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "b/2/i/A", some 5⟩, rules := [{ kind := .effect, who := "State", what := "meet pullorum-typhoid criteria for primary breeding flock", cond := ["all hatcheries qualify as National Plan Hatcheries or equivalent"], quote := "All hatcheries within the State are qualified" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "b/2/i/B", some 6⟩, rules := [{ kind := .effect, who := "State", what := "meet pullorum-typhoid criteria for primary breeding flock", cond := ["all hatchery supply flocks qualify as U.S. Pullorum-Typhoid Clean"], quote := "All hatchery supply flocks within the State" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "b/2/i/C", some 7⟩, rules := [{ kind := .effect, who := "State", what := "meet pullorum-typhoid criteria for primary breeding flock", cond := ["non-clean product shipments into State are prohibited"], quote := "All shipments of products other than U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "b/2/i/D", some 8⟩, rules := [{ kind := .duty, who := "persons performing poultry disease diagnostic services", what := "report to Official State Agency source of S. Pullorum/Gallinarum specimens", when := "within 48 hours", quote := "report to the Official State Agency within 48 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "b/2/i/E", some 9⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "promptly investigate disease outbreak to determine origin", exc := ["origin involves another State or exposure in another State"], quote := "promptly followed by an investigation by the Official" },
+        { kind := .duty, who := "officials administering National Poultry Improvement Plan", what := "conduct investigation of disease outbreak", cond := ["origin involves another State", "exposure to poultry in another State"], quote := "officials administering the National Poultry Improvement Plan" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "b/2/i/F", some 10⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "quarantine infected flocks until marketed, destroyed, or retested negative", refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/5", some 5⟩], quote := "All flocks found to be infected with pullorum" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "b/2/i/G", some 11⟩, rules := [{ kind := .duty, who := "exhibitors of poultry", what := "ensure birds at public exhibition meet pullorum-typhoid testing requirements", exc := ["waterfowl"], quote := "All poultry, including exhibition, exotic, and game" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "b/2/i/H", some 12⟩, rules := [{ kind := .power, who := "Service", what := "revoke determination that State conditions and procedures have been met", cond := ["discontinuation of conditions or repeated outbreaks occur"], exc := ["thorough investigation made and Official State Agency heard"], refs := [⟨UsLaw.Cfr.T9.«s145.73», "b/2/i/A", some 5⟩, ⟨UsLaw.Cfr.T9.«s145.73», "b/2/i/G", some 11⟩], quote := "grounds for the Service to revoke its determination" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "b/2/ii", some 13⟩, rules := [{ kind := .effect, who := "primary breeding flock", what := "satisfy pullorum-typhoid testing requirement", cond := ["300 birds or all birds tested without isolated reactors"], quote := "In the primary breeding flock, a sample of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "c/1", some 15⟩, rules := [{ kind := .definition, who := "U.S. M. Gallisepticum Clean", what := "flock maintained under part 147 and meeting criteria", refs := [⟨UsLaw.Cfr.T9.«s145.73», "c/1/i", some 16⟩], quote := "U.S. M. Gallisepticum Clean. (1) A" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "c/1/i", some 16⟩, rules := [{ kind := .procedure, who := "participating flock", what := "test 300 birds for M. gallisepticum when over 4 months", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "tested for M. gallisepticum as provided in" },
+        { kind := .duty, who := "participating flock", what := "test at least 150 birds within each 90-day period", cond := ["retaining classification"], quote := "to retain this classification, a minimum of 150" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "c/1/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "c/2", some 18⟩, rules := [{ kind := .duty, who := "participant handling U.S. M. Gallisepticum Clean products", what := "handle only products of equivalent status", quote := "shall handle only products of equivalent status" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "c/3", some 19⟩, rules := [{ kind := .duty, who := "participant", what := "box chicks in clean boxes and deliver in disinfected trucks", quote := "boxed in clean boxes and delivered in trucks" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "d", some 20⟩, rules := [{ kind := .purpose, who := "primary egg-type breeders", what := "assure customers that eggs and chicks are certified SE-free", quote := "intended for primary egg-type breeders wishing to assure" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "d/1", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "d/1/i", some 22⟩, rules := [{ kind := .procedure, who := "flock", what := "originate from clean flock or have meconium and dead chicks examined", quote := "originated from a U.S. S. Enteritidis Clean" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "d/1/ii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "d/1/ii/A", some 24⟩, rules := [{ kind := .duty, who := "flock owner", what := "feed pelletized feed meeting animal protein APPI standards", quote := "Pelletized feed shall contain either no animal protein" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "d/1/ii/B", some 25⟩, rules := [{ kind := .duty, who := "flock owner", what := "feed mash feed containing animal protein only as specified", quote := "Mash feed may contain no animal protein other" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "d/1/iii", some 26⟩, rules := [{ kind := .duty, who := "flock owner", what := "store and transport feed to prevent contamination", quote := "Feed shall be stored and transported in such" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "d/1/iv", some 27⟩, rules := [{ kind := .duty, who := "flock owner", what := "maintain flock in accordance with part 147", quote := "flock is maintained in accordance with part 147" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "d/1/v", some 28⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "collect environmental samples at 2-4 weeks and every 30 days", quote := "Environmental samples shall be collected from the flock" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "d/1/vi", some 29⟩, rules := [{ kind := .duty, who := "flock owner", what := "collect hatching eggs quickly, handle, and sanitize or fumigate", quote := "Hatching eggs are collected as quickly as possible" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "d/1/vii", some 30⟩, rules := [{ kind := .duty, who := "hatchery", what := "incubate eggs in sanitized hatchery maintained under part 147", quote := "Hatching eggs produced by the flock are incubated" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "d/2", some 31⟩, rules := [{ kind := .effect, who := "flock", what := "be ineligible for classification", cond := ["SE is isolated from a bird specimen"], quote := "shall not be eligible for this classification if" },
+        { kind := .procedure, who := "participant", what := "test random sample of 30 or 60 live birds", cond := ["SE isolated from environmental or other specimen"], quote := "require bacteriological examination for SE in an authorized" },
+        { kind := .permission, who := "participant", what := "request bacteriological examination of a second equal sample", cond := ["only one specimen found positive for SE"], quote := "participant may request bacteriological examination of a second" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "d/3", some 32⟩, rules := [{ kind := .duty, who := "hatchery", what := "ensure all products handled meet classification requirements", cond := ["selling U.S. Salmonella Enteritidis Clean products"], quote := "all products handled shall meet the requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "d/4", some 33⟩, rules := [{ kind := .power, who := "Official State Agency", what := "revoke classification for failure to follow recommended corrective measures", exc := ["participant given opportunity for a hearing"], quote := "This classification may be revoked by the Official" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "e/1", some 35⟩, rules := [{ kind := .definition, who := "U.S. M. Synoviae Clean", what := "flock maintained under part 147 and meeting criteria", refs := [⟨UsLaw.Cfr.T9.«s145.73», "e/1/i", some 36⟩], quote := "U.S. M. Synoviae Clean. (1) A" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "e/1/i", some 36⟩, rules := [{ kind := .procedure, who := "participating flock", what := "test minimum 300 birds for M. synoviae when over 4 months", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "minimum of 300 birds has been tested" },
+        { kind := .duty, who := "participating flock", what := "test sample of at least 150 birds within each 90-day period", cond := ["retaining classification"], quote := "to retain this classification, a sample of at" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "e/1/ii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "e/2", some 38⟩, rules := [{ kind := .duty, who := "participant handling U.S. M. Synoviae Clean products", what := "handle only products of equivalent status", quote := "shall handle only products of equivalent status" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "e/3", some 39⟩, rules := [{ kind := .duty, who := "participant", what := "box chicks in clean boxes and deliver in disinfected trucks", quote := "boxed in clean boxes and delivered in trucks" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "f", some 40⟩, rules := [{ kind := .purpose, who := "breeding-hatchery industry", what := "conduct program for prevention, control, and surveillance of avian influenza", quote := "intended to be the basis from which the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "f/1", some 41⟩, rules := [{ kind := .procedure, who := "primary breeding flock", what := "test minimum 30 birds negative when over 4 months of age", quote := "minimum of 30 birds have been tested" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "f/1/i", some 42⟩, rules := [{ kind := .duty, who := "primary breeding flock", what := "test sample of at least 30 birds negative every 90 days", cond := ["retaining classification"], quote := "sample of at least 30 birds must be" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "f/1/ii", some 43⟩, rules := [{ kind := .permission, who := "primary breeding flock", what := "test fewer than 30 birds at one time totaling 30 per 90 days", cond := ["all pens equally represented"], quote := "sample of fewer than 30 birds may" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "f/1/iii", some 44⟩, rules := [{ kind := .permission, who := "primary breeding flock", what := "test at 30-day intervals totaling 30 samples per 90-day period", refs := [⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩], quote := "tested as provided in § 145.14(d) at" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "f/2", some 45⟩, rules := [{ kind := .duty, who := "primary breeding flock", what := "test at least 11 birds negative within 21 days before slaughter", when := "within 21 days prior to movement to slaughter", quote := "at least 11 birds must be tested" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "g", some 46⟩, rules := [{ kind := .purpose, who := "primary egg-type breeder industry", what := "conduct program for prevention and control of salmonellosis", quote := "intended to be the basis from which the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "g/1", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "g/1/i", some 48⟩, rules := [{ kind := .duty, who := "flock owner", what := "maintain flock in accordance with part 147", quote := "maintained in accordance with part 147 of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "g/1/ii", some 49⟩, rules := [{ kind := .duty, who := "flock owner", what := "implement measures to control Salmonella challenge through feed", quote := "Measures shall be implemented to control Salmonella challenge" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "g/1/iii", some 50⟩, rules := [{ kind := .duty, who := "hatchery", what := "hatch chicks in sanitized hatchery maintained in accordance with part 147", quote := "Chicks shall be hatched in a hatchery whose" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "g/1/iv", some 51⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "take hatchery environmental samples every 30 days", quote := "take environmental samples from the hatchery every 30" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "g/1/v", some 52⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "take environmental samples from flock at 4 months and every 30 days", quote := "take environmental samples in accordance with part 147" },
+        { kind := .duty, who := "flock owners", what := "report presence or absence of Salmonella monthly to Official State Agency", when := "on a monthly basis", quote := "report the presence or absence of Salmonella" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "g/1/vi", some 53⟩, rules := [{ kind := .permission, who := "flock owners", what := "vaccinate with paratyphoid vaccine", cond := ["sample of 350 banded birds remains unvaccinated until 4 months"], quote := "Owners of flocks may vaccinate with a paratyphoid" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "g/1/vii", some 54⟩, rules := [{ kind := .effect, who := "flock", what := "be considered Salmonella negative", cond := ["entering production compliant with paragraph (g) and no Salmonella isolations"], refs := [⟨UsLaw.Cfr.T9.«s145.73», "g/1/v", some 52⟩], quote := "shall be considered “Salmonella negative” and may" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "g/2", some 55⟩, rules := [{ kind := .power, who := "Official State Agency", what := "monitor effectiveness of sanitation practices", quote := "monitor the effectiveness of the sanitation practices" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "g/3", some 56⟩, rules := [{ kind := .duty, who := "hatchery", what := "ensure all products handled meet classification requirements", cond := ["selling products of paragraphs (g)(1)(i) through (vii)"], refs := [⟨UsLaw.Cfr.T9.«s145.73», "g/1/i", some 48⟩, ⟨UsLaw.Cfr.T9.«s145.73», "g/1/vii", some 54⟩], quote := "all products handled shall meet the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "g/4", some 57⟩, rules := [{ kind := .power, who := "Official State Agency", what := "revoke classification if participant fails to follow recommended corrective measures", quote := "classification may be revoked by the Official State" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "h", some 58⟩, rules := [{ kind := .purpose, who := "breeding-hatchery industry", what := "conduct program for prevention and control of Newcastle disease", quote := "intended to be the basis from which the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "h/1", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "h/1/i", some 60⟩, rules := [{ kind := .procedure, who := "primary breeding flock", what := "vaccinate for ND and monitor serological response", cond := ["vaccinated flock", "over 4 months of age"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.73», "h/2", some 62⟩], quote := "Vaccinated for Newcastle disease using USDA-licensed vaccines" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "h/1/ii", some 61⟩, rules := [{ kind := .procedure, who := "primary breeding flock", what := "test minimum 30 birds negative to ND", cond := ["unvaccinated flock", "over 4 months of age"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.73», "h/3", some 66⟩], quote := "Unvaccinated for Newcastle disease, in which a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "h/2", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "h/2/i", some 63⟩, rules := [{ kind := .duty, who := "primary breeding flock", what := "administer USDA-licensed ND vaccines during rearing and inactivated vaccine prior to production", cond := ["retaining classification for vaccinated flocks"], quote := "Vaccines for ND must be USDA-licensed vaccines" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "h/2/ii", some 64⟩, rules := [{ kind := .duty, who := "primary breeding flock", what := "monitor antibody response using approved serological tests", cond := ["retaining classification for vaccinated flocks"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "monitored for antibody response using approved serological" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "h/2/iii", some 65⟩, rules := [{ kind := .duty, who := "primary breeding flock", what := "test minimum 30 birds prior to production and every 90 days", cond := ["retaining classification for vaccinated flocks"], quote := "Testing must include a minimum of 30" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "h/3", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "h/3/i", some 67⟩, rules := [{ kind := .duty, who := "primary breeding flock", what := "test minimum 30 birds negative every 90 days", cond := ["retaining classification for unvaccinated flocks"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "minimum of 30 birds per flock must" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "h/3/ii", some 68⟩, rules := [{ kind := .duty, who := "primary breeding flock", what := "test all primary spent fowl up to 30 negative to ND", cond := ["retaining classification for unvaccinated flocks"], when := "within 21 days prior to movement to slaughter", quote := "all primary spent fowl, up to a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.73», "h/4", some 69⟩, rules := [{ kind := .duty, who := "licensed veterinarians", what := "report Newcastle disease to responsible State authority", quote := "Newcastle disease must be a disease reportable" },
+        { kind := .duty, who := "diagnostic laboratories", what := "examine submitted cases of respiratory disease, egg drops, and mortality for ND", quote := "examine all submitted cases of unexplained respiratory" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69] }
+
+noncomputable def c_s145_74 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.74»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a", some 0⟩, rules := [{ kind := .purpose, who := "primary egg-type chicken breeding-hatchery industry", what := "protect defined subpopulation and avoid AI and ND introduction", quote := "This compartment has the purpose" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1", some 1⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "define compartment with respect to H5/H7 AI and ND", quote := "primary breeder company will define" },
+        { kind := .duty, who := "Official State Agency and Service", what := "approve all documentation submitted to substantiate defined compartment", quote := "Official State Agency and the Service must" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "ensure birds are AI Clean and ND Clean", refs := [⟨UsLaw.Cfr.T9.«s145.73», "f", some 40⟩, ⟨UsLaw.Cfr.T9.«s145.73», "h", some 58⟩], quote := "must be U.S. Avian Influenza Clean" },
+        { kind := .duty, who := "primary breeder company", what := "ensure poultry located in State with approved containment plan", refs := [⟨UsLaw.Cfr.T9.«s56.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.15», "", none⟩], quote := "poultry must also be located in" },
+        { kind := .duty, who := "primary breeder company", what := "conduct official AI and ND tests in authorized laboratories", refs := [⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩, ⟨UsLaw.Cfr.T9.«s145.14», "e", some 47⟩, ⟨UsLaw.Cfr.T9.«s147.52», "", none⟩], quote := "must be conducted in State or" },
+        { kind := .duty, who := "primary breeder company", what := "provide Service upon request historical and current disease data", quote := "company must provide to the Service" },
+        { kind := .permission, who := "Official State Agency", what := "provide disease data for other commercial poultry populations", quote := "Official State Agency may provide such" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "describe animal identification and traceability records including specified forms", quote := "company must also include a description" },
+        { kind := .duty, who := "primary breeder company", what := "include breed identification in documentation", quote := "Documentation must also include breed identification" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "provide documentation establishing defined compartment is epidemiologically separated", quote := "company must provide documentation establishing that" },
+        { kind := .duty, who := "Official State Agency and Service", what := "approve documentation indicating adequate epidemiological separation", quote := "documentation must be approved by the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iii/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iii/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iii/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iii/D", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iii/E", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iv", some 10⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "maintain physical components in compliance with hygiene and biosecurity procedures", quote := "must be maintained in compliance with" },
+        { kind := .duty, who := "primary breeder company", what := "provide biosecurity plan for compartment and all included components", quote := "company must provide a biosecurity plan" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iv/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iv/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iv/C", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iv/D", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iv/E", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iv/F", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iv/G", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iv/H", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iv/I", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/iv/J", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/v", some 21⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "assess sanitary measures, environmental risk factors, and husbandry practices", quote := "veterinary infrastructure will assess sanitary measures" },
+        { kind := .duty, who := "primary breeder company", what := "include description of internal monitoring and auditing systems", quote := "assessment must include a description of" },
+        { kind := .duty, who := "Service", what := "provide company with epidemiology and risk pathway information upon request", quote := "Service will provide the company with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/1/vi", some 22⟩, rules := [{ kind := .power, who := "Service and Official State Agency", what := "approve or deny classification of compartment", quote := "Service and the Official State Agency will approve" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/2/i", some 24⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "maintain uniform biosecurity, surveillance, and disease control efforts", quote := "management of biosecurity, surveillance, and disease" },
+        { kind := .duty, who := "primary breeder company", what := "conduct oversight and inspection by licensed, accredited veterinarians", quote := "inspection of these management practices must" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/2/ii", some 25⟩, rules := [{ kind := .duty, who := "Official State Agency, NPIP staff, and accredited veterinarians", what := "train and certify auditors through Service-approved workshops", quote := "will work in partnership with licensed" },
+        { kind := .duty, who := "trained auditors", what := "conduct biosecurity and operational audits at least once every 2 years", quote := "trained auditors will conduct biosecurity" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/2/iii", some 26⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "demonstrate compliance with paragraph (a)(1) for remaining in classifications", refs := [⟨UsLaw.Cfr.T9.«s145.74», "a/1", some 1⟩], quote := "company must demonstrate compliance with" },
+        { kind := .duty, who := "accredited veterinarians", what := "enforce active and passive surveillance in primary breeder flocks", quote := "Accredited veterinarians are responsible for" },
+        { kind := .duty, who := "primary breeder company", what := "maintain baseline health status for all flocks or subpopulations", quote := "Baseline health status must be maintained" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/2/iv", some 27⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "maintain documentation in database and verify as required", quote := "Documentation will be maintained in the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/3", some 28⟩, rules := [{ kind := .duty, who := "Service", what := "cooperate with Official State Agencies to ensure continued integrity", quote := "Service will work in cooperation with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/3/i", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/3/ii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/3/iii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/3/iv", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/3/v", some 33⟩, rules := [{ kind := .duty, who := "Service and Official State Agency", what := "conduct audits of compartments at least once every 2 years", quote := "Conducting audits of compartments at least" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/3/v/A", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/3/v/B", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/3/vi", some 36⟩, rules := [{ kind := .duty, who := "Service and Official State Agency", what := "provide model plans, risk evaluations, and diagnostic summaries upon request", refs := [⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "Providing, upon request, model plans" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/3/vii", some 37⟩, rules := [{ kind := .duty, who := "Service and Official State Agency", what := "publicize and share compartment information with international trading partners", refs := [⟨UsLaw.Cfr.T9.«s145.15», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.73», "f", some 40⟩, ⟨UsLaw.Cfr.T9.«s145.73», "h", some 58⟩], quote := "Publicizing and sharing compartment information with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "a/4", some 38⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "notify Service of confirmed positive H5/H7 AI or ND", cond := ["confirmed positive of H5/H7 AI and/or ND"], quote := "compartment must notify the Service" },
+        { kind := .duty, who := "Service", what := "immediately suspend status of compartment", cond := ["confirmed positive of H5/H7 AI and/or ND"], quote := "Service will immediately suspend the status" },
+        { kind := .permission, who := "compartment", what := "resume trade with importing countries", cond := ["necessary measures adopted", "absence confirmed", "Service approves"], quote := "compartment will be eligible to resume" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.74», "b", some 39⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
+
+noncomputable def c_s145_8 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.8», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "use official classification terms and designs", exc := ["participant whose products met all specific requirements"], refs := [⟨UsLaw.Cfr.T9.«s145.9», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "may be used only by participants" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.8», "b", some 1⟩, rules := [{ kind := .effect, who := "products produced under Plan", what := "lose identity under Plan terminology", when := "purchased for resale by or consigned to nonparticipants", quote := "shall lose their identity under Plan" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.8», "c", some 2⟩, rules := [{ kind := .permission, who := "participant", what := "designate participating flocks, eggs, and poultry by strain or trade name", quote := "may be designated by their strain" },
+        { kind := .duty, who := "participant", what := "substantiate by records that designated products meet breeder flock conditions", cond := ["breeder's trade name or strain designation used"], quote := "participant shall be able by records" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s145_81 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.81», "", none⟩, rules := [{ kind := .definition, who := "Chicks", what := "newly hatched chickens", quote := "Chicks. Newly hatched chickens." },
+        { kind := .definition, who := "Primary meat-type chicken breeding flocks", what := "foundation flocks composed of pedigree stock developed for meat production", quote := "Primary meat-type chicken breeding flocks. Foundation" },
+        { kind := .definition, who := "Started chickens", what := "young chickens fed and watered and less than 6 months old", quote := "Started chickens. Young chickens (chicks, pullets" }] }],
+    worded := [none] }
+
+noncomputable def c_s145_82 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.82»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.82», "", none⟩, rules := [{ kind := .duty, who := "participating flocks of primary meat-type chickens", what := "comply with subpart A and subpart H provisions", quote := "shall comply with the applicable general" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.82», "a", some 0⟩, rules := [{ kind := .effect, who := "Started chickens", what := "lose identity under Plan terminology", exc := ["maintained under conditions prescribed in § 145.5(a)"], refs := [⟨UsLaw.Cfr.T9.«s145.5», "a", some 0⟩], quote := "Started chickens shall lose their identity" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.82», "b", some 1⟩, rules := [{ kind := .permission, who := "primary breeding flock owner", what := "fumigate hatching eggs or otherwise sanitize", quote := "They may be fumigated in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.82», "c", some 2⟩, rules := [{ kind := .duty, who := "Plan participant", what := "provide chicks nutritive material free of specified avian pathogens", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "nutritive material provided to chicks must" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.82», "d", some 3⟩, rules := [{ kind := .duty, who := "Plan participant", what := "protect poultry from wild vectors by housing in enclosed structures", quote := "Poultry must be protected from vectors" },
+        { kind := .prohibition, who := "Plan participant", what := "provide untreated open source water accessible to wild birds or vermin", quote := "or be provided with untreated open" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s145_83 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.83»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "", none⟩, rules := [{ kind := .permission, who := "participating flocks, eggs, chicks", what := "designated by specified terms and designs", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "may be designated by the following" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "b", some 1⟩, rules := [{ kind := .definition, who := "U.S. Pullorum-Typhoid Clean", what := "flock demonstrating pullorum and typhoid freedom to Official State Agency", refs := [⟨UsLaw.Cfr.T9.«s145.83», "b/1", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.83», "b/2", some 3⟩, ⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "U.S. Pullorum-Typhoid Clean. A flock in" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "b/1", some 2⟩, rules := [{ kind := .effect, who := "participating flock", what := "qualifies as U.S. Pullorum-Typhoid Clean by official blood test", quote := "It has been officially blood tested" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i/A", some 5⟩, rules := [{ kind := .effect, who := "primary breeding flock", what := "qualifies if all State hatcheries are National Plan Hatcheries", quote := "All hatcheries within the State are qualified" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i/B", some 6⟩, rules := [{ kind := .effect, who := "primary breeding flock", what := "qualifies if all State hatchery supply flocks are qualified", quote := "All hatchery supply flocks within the State" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i/C", some 7⟩, rules := [{ kind := .effect, who := "primary breeding flock", what := "qualifies if unapproved product shipments into State are prohibited", quote := "All shipments of products other than" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i/D", some 8⟩, rules := [{ kind := .duty, who := "persons performing poultry disease diagnostic services", what := "report to Official State Agency within 48 hours", when := "within 48 hours", quote := "report to the Official State Agency within" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i/E", some 9⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "promptly investigate origin of Plan disease outbreak", quote := "promptly followed by an investigation by the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i/F", some 10⟩, rules := [{ kind := .effect, who := "infected flocks", what := "quarantined until marketed, destroyed, or blood tested negative", refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/5", some 5⟩], quote := "All flocks found to be infected" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i/G", some 11⟩, rules := [{ kind := .effect, who := "public exhibition poultry", what := "originate from clean flocks or test negative within 90 days", when := "within 90 days", quote := "All poultry, including exhibition, exotic, and" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i/H", some 12⟩, rules := [{ kind := .power, who := "Service", what := "revoke determination that conditions and procedures have been met", refs := [⟨UsLaw.Cfr.T9.«s145.83», "b/2/i/A", some 5⟩, ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i/B", some 6⟩, ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i/C", some 7⟩, ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i/D", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i/E", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i/F", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.83», "b/2/i/G", some 11⟩], quote := "grounds for the Service to revoke" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "b/2/ii", some 13⟩, rules := [{ kind := .effect, who := "primary breeding flock", what := "qualifies by negative official testing of flock sample", amt := "300 birds", quote := "a sample of 300 birds from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "c/1", some 15⟩, rules := [{ kind := .definition, who := "U.S. M. Gallisepticum Clean", what := "flock maintained under part 147 demonstrating M. gallisepticum freedom", refs := [⟨UsLaw.Cfr.T9.«s145.83», "c/1/i", some 16⟩], quote := "U.S. M. Gallisepticum Clean. (1) A" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "c/1/i", some 16⟩, rules := [{ kind := .effect, who := "flock", what := "qualifies and retains status by periodic M. gallisepticum testing", when := "intervals of not more than 28 days; each 90-day period", amt := "300 birds, 40 birds, 150 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "tested for M. gallisepticum as provided" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "c/1/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "c/2", some 18⟩, rules := [{ kind := .duty, who := "participant handling U.S. M. Gallisepticum Clean products", what := "handle only products of equivalent status", quote := "must handle only products of equivalent status" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "c/3", some 19⟩, rules := [{ kind := .duty, who := "participant shipping U.S. M. Gallisepticum Clean chicks", what := "box chicks cleanly and deliver in disinfected trucks", quote := "chicks shall be boxed in clean boxes" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "d/1", some 21⟩, rules := [{ kind := .definition, who := "U.S. M. Synoviae Clean", what := "flock maintained under part 147 demonstrating M. synoviae freedom", refs := [⟨UsLaw.Cfr.T9.«s145.83», "d/1/i", some 22⟩], quote := "U.S. M. Synoviae Clean. (1) A" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "d/1/i", some 22⟩, rules := [{ kind := .effect, who := "flock", what := "qualifies and retains status by periodic M. synoviae testing", when := "intervals of not more than 28 days; each 90-day period", amt := "300 birds, 40 birds, 150 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "b", some 18⟩], quote := "tested for M. synoviae as provided" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "d/1/ii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "d/2", some 24⟩, rules := [{ kind := .duty, who := "participant handling U.S. M. Synoviae Clean products", what := "handle only products of equivalent status", quote := "shall handle only products of equivalent status" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "d/3", some 25⟩, rules := [{ kind := .duty, who := "participant shipping U.S. M. Synoviae Clean chicks", what := "box chicks cleanly and deliver in disinfected trucks", quote := "chicks shall be boxed in clean boxes" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e", some 26⟩, rules := [{ kind := .purpose, who := "U.S. Salmonella Enteritidis Clean classification", what := "intended to assure customers chicks are certified SE free", quote := "This classification is intended for primary meat-type" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/1", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/1/i", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/1/i/A", some 29⟩, rules := [{ kind := .effect, who := "flock and products", what := "eligible if chick papers, tray swabs, or fluff examined", quote := "chick papers, hatcher tray swabs, or" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/1/i/B", some 30⟩, rules := [{ kind := .effect, who := "flock and products", what := "eligible if dead chick tissue samples examined", when := "within 7 days after hatching", amt := "30 chicks", quote := "minimum of 30 chicks that died" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/1/ii", some 31⟩, rules := [{ kind := .duty, who := "participant", what := "maintain flock complying with isolation, sanitation, and management procedures", quote := "maintained in compliance with isolation, sanitation," }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/1/iii", some 32⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "collect flock environmental samples for bacteriological examination", when := "reaches 4 months; every 30 days", quote := "Environmental samples are collected from the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/1/iv", some 33⟩, rules := [{ kind := .duty, who := "participant", what := "collect hatching eggs quickly and maintain sanitation", quote := "collected as quickly as possible and their" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/1/v", some 34⟩, rules := [{ kind := .duty, who := "participant", what := "incubate hatching eggs in sanitized hatchery", quote := "incubated in a hatchery whose sanitation" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/2", some 35⟩, rules := [{ kind := .effect, who := "flock", what := "ineligible for classification if SE isolated from flock bird", exc := ["e/3"], quote := "the flock shall not be eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/3", some 36⟩, rules := [{ kind := .procedure, who := "participant", what := "test additional samples upon environmental SE isolation", amt := "25 birds, 4 hatches, 10 separate assays", refs := [⟨UsLaw.Cfr.T9.«s145.83», "e/1/iii", some 32⟩], quote := "an additional environmental sampling and 25" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/4", some 37⟩, rules := [{ kind := .duty, who := "hatchery selling U.S. S. Enteritidis Clean products", what := "ensure all handled products meet requirements of paragraph (e)", refs := [⟨UsLaw.Cfr.T9.«s145.83», "e", some 26⟩], quote := "all products handled by the hatchery" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/5", some 38⟩, rules := [{ kind := .power, who := "Official State Agency", what := "revoke classification if participant fails recommended corrective measures", quote := "classification may be revoked by the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/6", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/6/i", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/6/i/A", some 41⟩, rules := [{ kind := .procedure, who := "owner attesting corrective measures", what := "test and slaughter infected birds", when := "more than 4 months of age", quote := "Test and slaughter infected birds based" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/6/i/B", some 42⟩, rules := [{ kind := .procedure, who := "owner attesting corrective measures", what := "perform corrective actions and move uninfected birds", quote := "Perform other corrective actions including, but" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/6/i/C", some 43⟩, rules := [{ kind := .procedure, who := "owner attesting corrective measures", what := "test blood samples from moved birds negative", amt := "25 birds", quote := "One hundred percent of blood samples" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/6/i/D", some 44⟩, rules := [{ kind := .procedure, who := "owner attesting corrective measures", what := "obtain two negative consecutive clean-premise drag swabs", when := "4 weeks apart", quote := "Two consecutive environmental drag swabs taken" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/6/i/E", some 45⟩, rules := [{ kind := .power, who := "Official State Agency", what := "require other corrective measures at its discretion", quote := "Other corrective measures at the discretion" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "e/6/ii", some 46⟩, rules := [{ kind := .effect, who := "reinstated flock", what := "remains eligible if tested every 30 days without positive samples", when := "every 30 days", refs := [⟨UsLaw.Cfr.T9.«s145.83», "e", some 26⟩, ⟨UsLaw.Cfr.T9.«s145.83», "e/1/v", some 34⟩], quote := "flock will remain eligible for this" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "f", some 47⟩, rules := [{ kind := .purpose, who := "U.S. Salmonella Monitored program", what := "base for breeding-hatching industry salmonellosis control program", quote := "This program is intended to be the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "f/1", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "f/1/i", some 49⟩, rules := [{ kind := .duty, who := "participant", what := "implement measures controlling Salmonella challenge through feed", quote := "Measures shall be implemented to control" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "f/1/ii", some 50⟩, rules := [{ kind := .duty, who := "participant", what := "hatch chicks in sanitized or fumigated hatchery", quote := "Chicks shall be hatched in a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "f/1/iii", some 51⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "take hatchery environmental samples every 30 days", when := "every 30 days", quote := "An Authorized Agent shall take environmental" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "f/1/iv", some 52⟩, rules := [{ kind := .duty, who := "flock owners", what := "report flock Salmonella status monthly to Official State Agency", when := "reaches 4 months; every 30 days", quote := "report the presence or absence of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "f/1/v", some 53⟩, rules := [{ kind := .permission, who := "flock owners", what := "vaccinate with paratyphoid vaccine leaving 350 birds unvaccinated", when := "reaches at least 4 months of age", amt := "350 birds", quote := "Owners of flocks may vaccinate with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "f/1/vi", some 54⟩, rules := [{ kind := .effect, who := "flock", what := "considered Salmonella negative while no Salmonella isolations are confirmed", when := "4 separate collection dates; maximum 4-week period", refs := [⟨UsLaw.Cfr.T9.«s145.83», "f", some 47⟩, ⟨UsLaw.Cfr.T9.«s145.83», "f/1/iv", some 52⟩], quote := "shall be considered “Salmonella negative” and" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "f/2", some 55⟩, rules := [{ kind := .power, who := "Official State Agency", what := "monitor effectiveness of sanitation practices", quote := "Official State Agency may monitor the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "f/3", some 56⟩, rules := [{ kind := .duty, who := "hatchery selling U.S. Salmonella Monitored products", what := "ensure all products handled meet classification requirements", refs := [⟨UsLaw.Cfr.T9.«s145.83», "f/1/i", some 49⟩, ⟨UsLaw.Cfr.T9.«s145.83», "f/1/ii", some 50⟩, ⟨UsLaw.Cfr.T9.«s145.83», "f/1/iii", some 51⟩, ⟨UsLaw.Cfr.T9.«s145.83», "f/1/iv", some 52⟩, ⟨UsLaw.Cfr.T9.«s145.83», "f/1/v", some 53⟩, ⟨UsLaw.Cfr.T9.«s145.83», "f/1/vi", some 54⟩], quote := "all products handled shall meet the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "f/4", some 57⟩, rules := [{ kind := .power, who := "Official State Agency", what := "revoke classification if participant fails recommended corrective measures", quote := "classification may be revoked by the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "g", some 58⟩, rules := [{ kind := .effect, who := "flock and products", what := "qualify for U.S. Avian Influenza Clean classification", refs := [⟨UsLaw.Cfr.T9.«s145.83», "g/1", some 59⟩, ⟨UsLaw.Cfr.T9.«s145.83», "g/2", some 63⟩], quote := "flock and the hatching eggs and" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "g/1", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "g/1/i", some 60⟩, rules := [{ kind := .procedure, who := "participant", what := "test sample of at least 30 birds negative", when := "intervals of 90 days", amt := "30 birds", quote := "sample of at least 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "g/1/ii", some 61⟩, rules := [{ kind := .procedure, who := "participant", what := "test fewer than 30 birds equally per pen negative", when := "each 90-day period", amt := "30 birds", quote := "sample of fewer than 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "g/1/iii", some 62⟩, rules := [{ kind := .procedure, who := "participant", what := "test flock negative at intervals of 30 days or less", when := "intervals of 30 days or less; each 90-day period", amt := "30 samples", refs := [⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩], quote := "tested as provided in § 145.14(d)" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "g/2", some 63⟩, rules := [{ kind := .duty, who := "participant", what := "test primary spent fowl serologically negative prior to movement", when := "each 90-day period; within 21 days prior to movement", amt := "30 birds", quote := "primary spent fowl, up to a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "h", some 64⟩, rules := [{ kind := .effect, who := "flock and products", what := "qualify for U.S. Newcastle Disease Clean classification", refs := [⟨UsLaw.Cfr.T9.«s145.83», "h/1", some 65⟩, ⟨UsLaw.Cfr.T9.«s145.83», "h/2", some 68⟩, ⟨UsLaw.Cfr.T9.«s145.83», "h/3", some 72⟩, ⟨UsLaw.Cfr.T9.«s145.83», "h/4", some 75⟩], quote := "flock and the hatching eggs and" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "h/1", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "h/1/i", some 66⟩, rules := [{ kind := .procedure, who := "participant", what := "vaccinate flock and serologically monitor response", when := "more than 4 months of age", refs := [⟨UsLaw.Cfr.T9.«s145.83», "h/2", some 68⟩, ⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "Vaccinated for Newcastle disease using USDA-licensed" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "h/1/ii", some 67⟩, rules := [{ kind := .procedure, who := "participant", what := "test unvaccinated flock negative to ND", when := "more than 4 months of age", amt := "30 birds", refs := [⟨UsLaw.Cfr.T9.«s145.83», "h/3", some 72⟩, ⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "Unvaccinated for Newcastle disease, in which" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "h/2", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "h/2/i", some 69⟩, rules := [{ kind := .duty, who := "participant", what := "administer USDA-licensed vaccines through rearing and inactivated before production", quote := "Vaccines for ND must be USDA-licensed" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "h/2/ii", some 70⟩, rules := [{ kind := .duty, who := "participant", what := "monitor flock for ND antibody response using approved tests", refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "flock has been monitored for antibody" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "h/2/iii", some 71⟩, rules := [{ kind := .duty, who := "participant", what := "test minimum of 30 birds serologically", when := "more than 4 months; prior to production; every 90 days", amt := "30 birds", quote := "Testing must include a minimum of" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "h/3", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "h/3/i", some 73⟩, rules := [{ kind := .procedure, who := "participant", what := "test 30 birds negative at intervals of 90 days", when := "intervals of 90 days; each 90-day period", amt := "30 birds", refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "minimum of 30 birds per flock" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "h/3/ii", some 74⟩, rules := [{ kind := .duty, who := "participant", what := "test primary spent fowl negative to ND prior to slaughter", when := "each 90-day period; within 21 days prior to movement", amt := "30 birds", quote := "primary spent fowl, up to a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.83», "h/4", some 75⟩, rules := [{ kind := .duty, who := "diagnostic laboratories", what := "examine submitted respiratory, production drop, and mortality cases for ND", quote := "all laboratories (private, State, and university" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75] }
+
+noncomputable def c_s145_84 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.84»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a", some 0⟩, rules := [{ kind := .purpose, who := "primary meat-type chicken breeding-hatchery industry", what := "basis to demonstrate approved H5/H7 AI and ND free compartment", refs := [⟨UsLaw.Cfr.T9.«s145.84», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/2", some 23⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/3", some 28⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/4", some 38⟩], quote := "This program is intended to be the basis" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1", some 1⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "define compartment with respect to H5/H7 AI and ND", refs := [⟨UsLaw.Cfr.T9.«s145.84», "a", some 0⟩], quote := "primary breeder company will define the compartment" },
+        { kind := .duty, who := "Official State Agency and Service", what := "approve all documentation submitted to substantiate defined compartment", quote := "Official State Agency and the Service must first approve" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "ensure compartment birds meet Avian Influenza Clean and ND Clean requirements", refs := [⟨UsLaw.Cfr.T9.«s145.83», "g", some 58⟩, ⟨UsLaw.Cfr.T9.«s145.83», "h", some 64⟩], quote := "All birds included in the compartment must be" },
+        { kind := .duty, who := "primary breeder company", what := "locate poultry in State with approved response plan and surveillance program", refs := [⟨UsLaw.Cfr.T9.«s56.10», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.15», "", none⟩], quote := "poultry must also be located in a State" },
+        { kind := .duty, who := "primary breeder company", what := "conduct official AI and ND tests in authorized laboratories", refs := [⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩, ⟨UsLaw.Cfr.T9.«s145.14», "e", some 47⟩, ⟨UsLaw.Cfr.T9.«s147.52», "", none⟩], quote := "all official tests for AI and ND" },
+        { kind := .duty, who := "primary breeder company", what := "provide Service upon request historical and current AI and ND surveillance data", quote := "company must provide to the Service upon request" },
+        { kind := .permission, who := "Official State Agency", what := "provide data for other commercial poultry populations in State upon request", quote := "Official State Agency may provide such data" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "include description of animal identification, traceability records, and stock code", quote := "primary breeder company must also include a description" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "provide documentation establishing defined compartment is epidemiologically separated", refs := [⟨UsLaw.Cfr.T9.«s145.84», "a/1/iii/A", some 5⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iii/B", some 6⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iii/C", some 7⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iii/D", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iii/E", some 9⟩], quote := "primary breeder company must provide documentation establishing" },
+        { kind := .duty, who := "Official State Agency and Service", what := "approve documentation indicating adequate epidemiological separation", quote := "documentation must be approved by the Official State Agency" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iii/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iii/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iii/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iii/D", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iii/E", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv", some 10⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "maintain all physical components compliant with hygiene and biosecurity procedures", quote := "physical components of the compartment must be maintained" },
+        { kind := .duty, who := "primary breeder company", what := "provide biosecurity plan for compartment and all included components", refs := [⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/A", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/B", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/C", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/D", some 14⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/E", some 15⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/F", some 16⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/G", some 17⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/H", some 18⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/I", some 19⟩, ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/J", some 20⟩], quote := "company must provide a biosecurity plan" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/C", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/D", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/E", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/F", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/G", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/H", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/I", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/iv/J", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/v", some 21⟩, rules := [{ kind := .duty, who := "company veterinary infrastructure", what := "assess sanitary measures, environmental risk factors, and management practices", quote := "company veterinary infrastructure will assess sanitary measures" },
+        { kind := .duty, who := "primary breeder company", what := "include description of internal monitoring and auditing systems", quote := "assessment must include a description of internal monitoring" },
+        { kind := .duty, who := "Service", what := "provide company information on AI and ND epidemiology and risk pathways", when := "upon request", quote := "Service will provide the company with information" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/1/vi", some 22⟩, rules := [{ kind := .power, who := "Service and Official State Agency", what := "approve or deny classification as U.S. Avian Influenza and ND Clean", refs := [⟨UsLaw.Cfr.T9.«s145.84», "a/1", some 1⟩], quote := "Service and the Official State Agency will approve" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/2/i", some 24⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "maintain uniform biosecurity, surveillance, and disease control among all components", quote := "management of biosecurity, surveillance, and disease control" },
+        { kind := .duty, who := "company licensed, accredited veterinarians", what := "conduct oversight and inspection of compartment management practices", quote := "Oversight and inspection of these management practices must" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/2/ii", some 25⟩, rules := [{ kind := .duty, who := "Official State Agency and NPIP staff", what := "partner with licensed accredited veterinarians to train and certify auditors", quote := "Veterinary staff from the Official State Agency and" },
+        { kind := .duty, who := "trained auditors", what := "conduct biosecurity and operational audits at least once every 2 years", quote := "trained auditors will conduct biosecurity and operational" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/2/iii", some 26⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "demonstrate compliance for remaining in classifications, surveillance, and testing", refs := [⟨UsLaw.Cfr.T9.«s145.84», "a/1", some 1⟩], quote := "company must demonstrate compliance with paragraph (a)(1)" },
+        { kind := .duty, who := "accredited veterinarians", what := "enforce active and passive surveillance of H5/H7 AI and ND", quote := "Accredited veterinarians are responsible for the enforcement" },
+        { kind := .duty, who := "primary breeder company", what := "maintain baseline health status for all flocks within compartment", quote := "Baseline health status must be maintained for all" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/2/iv", some 27⟩, rules := [{ kind := .duty, who := "primary breeder company", what := "maintain documentation in database and verify as required", quote := "Documentation will be maintained in the company's database" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/3", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/3/i", some 29⟩, rules := [{ kind := .duty, who := "Service", what := "provide oversight of establishment and management of compartments", quote := "Oversight of the establishment and management of compartments" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/3/ii", some 30⟩, rules := [{ kind := .duty, who := "Service", what := "establish effective partnerships with Plan and primary breeder industry", quote := "Establishment of effective partnerships between the Service" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/3/iii", some 31⟩, rules := [{ kind := .power, who := "Service", what := "approve or deny classification of compartments under paragraph (a)(1)", refs := [⟨UsLaw.Cfr.T9.«s145.84», "a/1", some 1⟩], quote := "Approval or denial of classification of compartments" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/3/iv", some 32⟩, rules := [{ kind := .power, who := "Service", what := "officially certify compartment health status and traded commodities", refs := [⟨UsLaw.Cfr.T9.«s145.83», "g", some 58⟩, ⟨UsLaw.Cfr.T9.«s145.83», "h", some 64⟩, ⟨UsLaw.Cfr.T9.«s145.15», "", none⟩], quote := "Official certification of the health status of the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/3/v", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/3/v/A", some 34⟩, rules := [{ kind := .duty, who := "Service", what := "conduct compartment audits at least biennially to confirm epidemiological separation", refs := [⟨UsLaw.Cfr.T9.«s145.84», "a/3/v", some 33⟩], quote := "Confirm that the primary breeding company's establishments" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/3/v/B", some 35⟩, rules := [{ kind := .duty, who := "Service", what := "conduct compartment audits at least biennially to evaluate biosecurity compliance", refs := [⟨UsLaw.Cfr.T9.«s145.84», "a/3/v", some 33⟩], quote := "Evaluate and assess the management and husbandry" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/3/vi", some 36⟩, rules := [{ kind := .duty, who := "Service", what := "provide model biosecurity plans, risk evaluations, and diagnostic summaries", when := "upon request", refs := [⟨UsLaw.Cfr.T9.«s56.10», "", none⟩], quote := "Providing, upon request, model plans for management" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/3/vii", some 37⟩, rules := [{ kind := .power, who := "Service", what := "publicize and share compartment information with international trading partners", when := "upon request", refs := [⟨UsLaw.Cfr.T9.«s145.15», "", none⟩, ⟨UsLaw.Cfr.T9.«s145.83», "g", some 58⟩, ⟨UsLaw.Cfr.T9.«s145.83», "h", some 64⟩], quote := "Publicizing and sharing compartment information with international" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "a/4", some 38⟩, rules := [{ kind := .duty, who := "management of the compartment", what := "notify Service upon confirmed positive H5/H7 AI in subpopulation", cond := ["confirmed positive of H5/H7 AI"], quote := "management of the compartment must notify the Service" },
+        { kind := .duty, who := "Service", what := "immediately suspend status of compartment upon confirmed H5/H7 AI", cond := ["confirmed positive of H5/H7 AI"], quote := "Service will immediately suspend the status of" },
+        { kind := .effect, who := "compartment", what := "resume trade eligibility only after adopting measures, confirming absence, and approval", quote := "compartment would be eligible to resume trade" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.84», "b", some 39⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
+
+noncomputable def c_s145_9 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.9», "", none⟩, rules := [{ kind := .effect, who := "participating hatchery and dealer", what := "designated as National Plan Hatchery and National Plan Dealer", quote := "shall be designated as “National Plan" },
+        { kind := .duty, who := "Service", what := "notify all Official State Agencies of additions, withdrawals, and changes", quote := "All Official State Agencies shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s145_91 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.91»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.91», "", none⟩, rules := [{ kind := .definition, who := "Meat-type waterfowl breeding flocks", what := "flocks of domesticated duck or goose developed for meat-producing progeny", scope := "subpart I of 9 CFR part 145", quote := "Meat-type waterfowl breeding flocks. Flocks of domesticated" }] }],
+    worded := [none] }
+
+noncomputable def c_s145_92 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.92»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.92», "", none⟩, rules := [{ kind := .duty, who := "participating flocks of meat-type waterfowl", what := "comply with subpart A general provisions and subpart I special provisions", quote := "Participating flocks of meat-type waterfowl and the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.92», "a", some 0⟩, rules := [{ kind := .effect, who := "started poultry", what := "lose identity under Plan terminology unless maintained under prescribed conditions", exc := ["maintained under conditions prescribed in § 145.5(a)"], refs := [⟨UsLaw.Cfr.T9.«s145.5», "a", some 0⟩], quote := "Started poultry shall lose their identity under Plan" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.92», "b", some 1⟩, rules := [{ kind := .permission, who := "primary and multiplier breeding flocks", what := "fumigate hatching eggs under part 147 or otherwise sanitize them", quote := "They may be fumigated in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.92», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Plan participants", what := "provide baby poultry nutritive material containing officially represented Plan avian pathogens", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "nutritive material provided to baby poultry must be" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s145_93 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.93»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "", none⟩, rules := [{ kind := .permission, who := "participating flocks and products", what := "be designated by specified terms and designs", refs := [⟨UsLaw.Cfr.T9.«s145.10», "", none⟩], quote := "may be designated by the following terms" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/1", some 2⟩, rules := [{ kind := .effect, who := "flock", what := "qualifies as U.S. Pullorum-Typhoid Clean", cond := ["officially blood tested within past 12 months", "no reactors or reactors negative upon bacteriology"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "officially blood tested within the past 12" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "persons performing diagnostic services", what := "report source of Salmonella Pullorum or Gallinarum specimens", when := "within 48 hours", scope := "in State", quote := "required to report to the Official State" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "flock", what := "meets multiplier breeding flock Pullorum-Typhoid Clean requirements", cond := ["composed of birds from Clean flocks"], quote := "composed entirely of birds that originated from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "Authorized Testing Agent", what := "blood test up to 300 birds per flock", cond := ["flock located on premises of unclassified flock", "Official State Agency determines exposed"], refs := [⟨UsLaw.Cfr.T9.«s145.14», "", none⟩], quote := "must blood test up to 300 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/3/i", some 8⟩, rules := [{ kind := .effect, who := "State", what := "qualifies under multiplier breeding flock Pullorum-Typhoid program", cond := ["all hatcheries are National Plan Hatcheries"], quote := "All hatcheries within the State are qualified" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/3/ii", some 9⟩, rules := [{ kind := .effect, who := "State", what := "qualifies under multiplier breeding flock Pullorum-Typhoid program", cond := ["all hatchery supply flocks are Clean"], refs := [⟨UsLaw.Cfr.T9.«s145.93», "b/3", some 7⟩], quote := "All hatchery supply flocks within the State" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/3/iii", some 10⟩, rules := [{ kind := .prohibition, who := "anyone", what := "shipping non-Clean products into State", quote := "All shipments of products other than U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/3/iv", some 11⟩, rules := [{ kind := .duty, who := "persons performing diagnostic services", what := "report source of Salmonella Pullorum or Gallinarum specimens", when := "within 48 hours", scope := "in State", quote := "required to report to the Official State" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/3/v", some 12⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "promptly investigate disease outbreak origin", exc := ["origin involves another State", "exposure to poultry in another State"], quote := "promptly followed by an investigation by the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/3/vi", some 13⟩, rules := [{ kind := .duty, who := "flock owner", what := "quarantine pullorum or typhoid infected flocks | until: marketed, destroyed, or passing blood test", refs := [⟨UsLaw.Cfr.T9.«s145.14», "a/5", some 5⟩], quote := "All flocks found to be infected with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/3/vii", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "taking poultry to exhibition without Clean status or negative test", exc := ["waterfowl"], when := "within 90 days of exhibition", quote := "going to public exhibition shall come from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/3/viii", some 15⟩, rules := [{ kind := .power, who := "Service", what := "revoke determination that State conditions and procedures were met", cond := ["conditions discontinued or repeated outbreaks occur"], exc := ["investigation done and Agency offered views"], refs := [⟨UsLaw.Cfr.T9.«s145.93», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/ii", some 9⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/iii", some 10⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/iv", some 11⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/v", some 12⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/vi", some 13⟩, ⟨UsLaw.Cfr.T9.«s145.93», "b/3/vii", some 14⟩], quote := "grounds for the Service to revoke its" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/4", some 16⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "qualifies as U.S. Pullorum-Typhoid Clean", cond := ["in compliant State", "no pullorum or typhoid in 24 months"], refs := [⟨UsLaw.Cfr.T9.«s145.93», "b/3", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "b/5", some 17⟩, rules := [{ kind := .effect, who := "primary breeding flock", what := "qualifies as U.S. Pullorum-Typhoid Clean", cond := ["in compliant State", "specified sample officially tested negative"], refs := [⟨UsLaw.Cfr.T9.«s145.93», "b/3", some 7⟩], quote := "officially tested for pullorum-typhoid within the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "c", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "c/1", some 19⟩, rules := [{ kind := .effect, who := "primary breeding flock", what := "qualifies as U.S. H5/H7 Avian Influenza Clean", cond := ["at least 30 birds tested negative"], when := "when more than 4 months of age", refs := [⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩], quote := "in which a minimum of 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "c/1/i", some 20⟩, rules := [{ kind := .duty, who := "participant", what := "test at least 30 birds negative every 90 days", quote := "A sample of at least 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "c/1/ii", some 21⟩, rules := [{ kind := .permission, who := "participant", what := "test fewer than 30 birds per time", cond := ["all pens equally represented", "30 birds tested each 90 days"], quote := "sample of fewer than 30 birds may" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "c/2", some 22⟩, rules := [{ kind := .effect, who := "multiplier breeding flock", what := "qualifies as U.S. H5/H7 Avian Influenza Clean", cond := ["at least 30 birds tested negative"], when := "when more than 4 months of age", refs := [⟨UsLaw.Cfr.T9.«s145.14», "d", some 25⟩], quote := "in which a minimum of 30 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "c/2/i", some 23⟩, rules := [{ kind := .duty, who := "participant", what := "test at least 30 birds negative every 180 days", quote := "sample of at least 30 birds must" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "c/2/ii", some 24⟩, rules := [{ kind := .permission, who := "participant", what := "test fewer than 30 birds per time", cond := ["all pens equally represented", "30 birds tested each 180 days"], quote := "sample of fewer than 30 birds may" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "c/3", some 25⟩, rules := [{ kind := .duty, who := "participant", what := "test at least 11 birds negative to H5/H7", when := "within 21 days prior to slaughter", quote := "sample of at least 11 birds must" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "d", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "d/1", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "d/1/i", some 28⟩, rules := [{ kind := .duty, who := "participant", what := "maintain flock in compliance with Salmonella procedures", quote := "The flock is maintained in compliance with" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "d/1/ii", some 29⟩, rules := [{ kind := .duty, who := "participant", what := "heat animal protein in feed to specified temperatures", cond := ["feed contains animal protein"], quote := "protein products must have been heated throughout" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "d/1/iii", some 30⟩, rules := [{ kind := .duty, who := "participant", what := "store and transport feed preventing contamination", quote := "Feed shall be stored and transported in" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "d/1/iv", some 31⟩, rules := [{ kind := .duty, who := "participant", what := "hatch waterfowl in compliant sanitation and sanitize or fumigate", quote := "Waterfowl shall be hatched in a hatchery" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "d/1/v", some 32⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "take environmental samples from hatchery every 30 days", quote := "Authorized Agent shall take environmental samples from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "d/1/vi", some 33⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "take environmental samples from flock every 30 days", when := "at 4 months of age and thereafter", quote := "Authorized Agent shall take environmental samples in" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "d/1/vii", some 34⟩, rules := [{ kind := .permission, who := "participant", what := "vaccinate flock with paratyphoid vaccine", cond := ["at least 100 birds segregated and unvaccinated"], when := "until flock reaches at least 4 months", quote := "Flocks may be vaccinated with a paratyphoid" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "d/2", some 35⟩, rules := [{ kind := .power, who := "Official State Agency", what := "monitor effectiveness of egg sanitation practices", quote := "Official State Agency may monitor the effectiveness" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "d/3", some 36⟩, rules := [{ kind := .duty, who := "participant", what := "derive claimed products from qualifying hatchery and flock", quote := "all products shall be derived from a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.93», "d/4", some 37⟩, rules := [{ kind := .power, who := "Official State Agency", what := "revoke U.S. Salmonella Monitored classification", cond := ["participant fails to follow recommended corrective measures"], quote := "classification may be revoked by the Official" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
+
+noncomputable def c_s145_94 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s145.94»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s145.94», "a/1", some 1⟩, rules := [{ kind := .effect, who := "State", what := "declared a U.S. Pullorum-Typhoid Clean State", cond := ["Service determines compliance with specified sections", "no pullorum or typhoid in 12 months"], refs := [⟨UsLaw.Cfr.T9.«s145.94», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.94», "a/1/ii", some 3⟩], quote := "State will be declared a U.S. Pullorum-Typhoid" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.94», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.94», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.94», "a/2", some 4⟩, rules := [{ kind := .power, who := "Service", what := "revoke determination that State is entitled to classification", cond := ["conditions discontinued, repeated outbreaks occur, or infection spreads"], exc := ["investigation made and hearing opportunity given"], refs := [⟨UsLaw.Cfr.T9.«s145.94», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T9.«s145.94», "a/1/ii", some 3⟩], quote := "Service shall have grounds to revoke its" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s145.94», "b", some 5⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s146_1 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.1», "", none⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of APHIS or any authorized designee", quote := "Administrator, Animal and Plant Health Inspection Service" },
+        { kind := .definition, who := "Affiliated flock", what := "meat-type flock participating through a slaughter plant", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "meat-type flock that is owned by" },
+        { kind := .definition, who := "Animal and Plant Health Inspection Service (APHIS)", what := "Animal and Plant Health Inspection Service of USDA", quote := "Animal and Plant Health Inspection Service of" },
+        { kind := .definition, who := "Authorized Agent", what := "person designated under § 146.10(a)", refs := [⟨UsLaw.Cfr.T9.«s146.10», "a", some 0⟩], quote := "person designated under § 146.10(a) to" },
+        { kind := .definition, who := "Authorized laboratory", what := "laboratory meeting § 147.52 qualified to perform assays", refs := [⟨UsLaw.Cfr.T9.«s147.52», "", none⟩], quote := "laboratory that meets the requirements of §" },
+        { kind := .definition, who := "Classification", what := "designation earned by participation in Plan program", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "designation earned by participation in a Plan" },
+        { kind := .definition, who := "Commercial meat-type flock", what := "chickens, spent fowl, turkeys, game birds, waterfowl on farm", quote := "All of the meat-type chickens, spent" },
+        { kind := .power, who := "Official State Agency", what := "consider segregated poultry group as separate flock", cond := ["segregated for at least 21 days"], when := "at least 21 days", quote := "discretion of the Official State Agency, any" },
+        { kind := .definition, who := "Commercial table-egg layer flock", what := "table-egg layers of common age/source on premises", quote := "All table-egg layers of common age or" },
+        { kind := .definition, who := "Commercial table-egg layer premises", what := "farm containing contiguous flocks under common ownership", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "farm containing contiguous flocks of commercial table-egg" },
+        { kind := .definition, who := "Commercial table-egg layer pullet flock", what := "table-egg layer flock prior to egg production", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "table-egg layer flock prior to the" },
+        { kind := .definition, who := "Cooperating State Agency", what := "State authority recognized to cooperate under part 56", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "State authority recognized by the Department to" },
+        { kind := .definition, who := "Department", what := "U.S. Department of Agriculture", quote := "U.S. Department of Agriculture." },
+        { kind := .definition, who := "Domesticated", what := "propagated and maintained under control of a person", quote := "Propagated and maintained under the control of" },
+        { kind := .definition, who := "Equivalent", what := "requirements equal to or exceeding compared items", quote := "Requirements which are equal to or exceed" },
+        { kind := .definition, who := "H5/H7 low pathogenic avian influenza (LPAI)", what := "specified influenza A virus infection of poultry", quote := "infection of poultry caused by an influenza" },
+        { kind := .effect, who := "poultry", what := "considered infected with H5/H7 LPAI", cond := ["virus isolated, antigen/RNA detected, or antibodies detected"], refs := [⟨UsLaw.Cfr.T9.«s146.1», "i", some 0⟩, ⟨UsLaw.Cfr.T9.«s146.1», "ii", some 1⟩, ⟨UsLaw.Cfr.T9.«s146.1», "iii", some 2⟩], quote := "considered to be infected with H5/H7" },
+        { kind := .duty, who := "person using vaccine", what := "use methods distinguishing vaccinated from infected birds", cond := ["vaccine is used"], quote := "" },
+        { kind := .power, who := "Cooperating State Agency, Official State Agency, and APHIS", what := "rule out H5/H7 LPAI infection upon investigation", cond := ["isolated serological positive results without further evidence"], refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "" },
+        { kind := .power, who := "National Veterinary Services Laboratories", what := "make official determination of H5/H7 LPAI infection", quote := "" },
+        { kind := .definition, who := "NPIP Technical Committee", what := "technical expert committee evaluating Plan changes and standards", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "" },
+        { kind := .definition, who := "Official State Agency", what := "State authority recognized to cooperate in Plan administration", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "State authority recognized by the Department to" },
+        { kind := .definition, who := "Person", what := "natural person, firm, or corporation", quote := "" },
+        { kind := .definition, who := "Plan", what := "National Poultry Improvement Plan provisions in this part", quote := "" },
+        { kind := .definition, who := "Poultry", what := "domesticated fowl bred primarily for eggs or meat", exc := ["doves and pigeons"], refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "" },
+        { kind := .definition, who := "Program", what := "procedures qualifying flock, plant, or State for classification", refs := [⟨UsLaw.Cfr.T9.«s146.9», "", none⟩], quote := "" },
+        { kind := .definition, who := "Service", what := "Animal and Plant Health Inspection Service of USDA", quote := "Animal and Plant Health Inspection Service of" },
+        { kind := .definition, who := "State", what := "any State, DC, Puerto Rico, or US territory", quote := "" },
+        { kind := .definition, who := "State Inspector", what := "person employed or authorized under § 146.10(b)", refs := [⟨UsLaw.Cfr.T9.«s146.10», "b", some 1⟩], quote := "" },
+        { kind := .definition, who := "United States", what := "all of the States", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.1», "i", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.1», "ii", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.1», "iii", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s146_10 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.10», "a", some 0⟩, rules := [{ kind := .power, who := "Official State Agency", what := "designate qualified persons as Authorized Agents", refs := [⟨UsLaw.Cfr.T9.«s146.13», "", none⟩], quote := "Official State Agency may designate qualified persons" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.10», "b", some 1⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "employ or authorize qualified persons as State Inspectors", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "Official State Agency shall employ or authorize" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.10», "c", some 2⟩, rules := [{ kind := .effect, who := "authorities of Agents or Inspectors", what := "subject to cancellation for incompetence or noncompliance", refs := [⟨UsLaw.Cfr.T9.«s146.10», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s146.10», "b", some 1⟩], quote := "Authorities issued to Authorized Agents or State" },
+        { kind := .procedure, who := "Official State Agency", what := "investigate, provide notice, and give opportunity to present views", when := "prior to cancelling authority", refs := [⟨UsLaw.Cfr.T9.«s146.10», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s146.10», "b", some 1⟩], quote := "Such actions shall not be taken until" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s146_11 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.11», "a", some 0⟩, rules := [{ kind := .procedure, who := "Official State Agency", what := "audit each participating slaughter plant", refs := [⟨UsLaw.Cfr.T9.«s146.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s146.11», "a/2", some 2⟩], quote := "Each participating slaughter plant shall be audited" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "participating slaughter plant", what := "provide actual flock slaughter date from a verifiable source", refs := [⟨UsLaw.Cfr.T9.«s146.11», "a", some 0⟩], quote := "This information must come from a verifiable source." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "participating slaughter plant", what := "provide NPIP-approved laboratory test results performed in authorized laboratory", refs := [⟨UsLaw.Cfr.T9.«s146.11», "a", some 0⟩], quote := "The test must be NPIP-approved and performed" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.11», "b", some 3⟩, rules := [{ kind := .effect, who := "flock", what := "considered conforming to protocol if meeting specified section requirements", refs := [⟨UsLaw.Cfr.T9.«s146.33», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s146.43», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s146.53», "a", some 0⟩], quote := "A flock will be considered to be conforming" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.11», "c", some 4⟩, rules := [{ kind := .effect, who := "slaughter plant", what := "two nonconforming flocks cause deficiency rating; remediation and debarment apply", refs := [⟨UsLaw.Cfr.T9.«s146.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s146.11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s146.12», "", none⟩, ⟨UsLaw.Cfr.T9.«s146.9», "a", some 0⟩], quote := "Two or more flocks that are found" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.11», "d", some 5⟩, rules := [{ kind := .duty, who := "State Inspector", what := "conduct on-site inspections if breach of testing determined", cond := ["breach of testing has occurred"], quote := "On-site inspections of any participating flocks and premises" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.11», "e", some 6⟩, rules := [{ kind := .duty, who := "State Inspector", what := "examine official H5/H7 LPAI testing records annually", quote := "testing records of all participating flocks and slaughter plants shall be examined annually" },
+        { kind := .duty, who := "participating flocks and slaughter plants", what := "maintain official H5/H7 LPAI testing records for 3 years", amt := "3 years", quote := "Official H5/H7 LPAI testing records shall be maintained" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s146_12 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.12», "", none⟩, rules := [{ kind := .right, who := "participant", what := "afforded reasonable time to demonstrate or achieve compliance after notice", quote := "shall be afforded a reasonable time" },
+        { kind := .power, who := "Official State Agency", what := "debar participant failing to demonstrate or achieve compliance within specified time", cond := ["compliance is not demonstrated or achieved"], quote := "Official State Agency may debar the participant" },
+        { kind := .right, who := "debarred participant", what := "receive notice of bases and opportunity to present views", quote := "debarred participant shall be afforded notice" },
+        { kind := .duty, who := "Official State Agency", what := "decide whether debarment order shall continue in effect", quote := "Official State Agency shall thereupon decide" },
+        { kind := .effect, who := "debarment decision", what := "final unless participant requests Administrator determination within 30 days", when := "within 30 days after issuance", quote := "Such decision shall be final unless" },
+        { kind := .duty, who := "Administrator", what := "determine debarment matter de novo under 7 CFR part 50", refs := [⟨UsLaw.Cfr.T7.«s50.10», "", none⟩], quote := "Administrator shall determine the matter de novo" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.12», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of APHIS or delegated officer or employee", quote := "Administrator means the Administrator, Animal and Plant" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.12», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s146_13 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.13», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "collect egg or blood samples for testing per requirements", refs := [⟨UsLaw.Cfr.T9.«s146.13», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s146.13», "a/2", some 2⟩], quote := "Samples must be collected in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.13», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "collect and prepare egg samples in accordance with part 147", quote := "Egg samples must be collected and prepared" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.13», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Authorized Agent or State Inspector", what := "draw blood samples for official tests and follow collection procedures", quote := "Blood samples for official tests shall be drawn" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.13», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.13», "b/1", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "conduct ELISA test using approved test kits and follow manufacturer recommendations", refs := [⟨UsLaw.Cfr.T9.«s146.13», "b/1/ii/B", some 10⟩], quote := "ELISA test must be conducted using test kits" },
+        { kind := .duty, who := "tester", what := "conduct AGID test within 48 hours of positive ELISA", when := "within 48 hours", quote := "AGID test must be conducted within 48 hours." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.13», "b/1/ii/A", some 9⟩, rules := [{ kind := .duty, who := "tester", what := "conduct AGID test using reagents approved by Department and Official State Agency", quote := "AGID test must be conducted using reagents" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.13», "b/1/ii/B", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "conduct AGID test in accordance with program standards", refs := [⟨UsLaw.Cfr.T9.«s147.53», "", none⟩], quote := "AGID test for avian influenza must be conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.13», "b/1/ii/C", some 11⟩, rules := [{ kind := .duty, who := "Federal Reference Laboratories", what := "further test positive AGID, RRT-PCR, and ACIA samples for confirmation", refs := [⟨UsLaw.Cfr.T9.«s146.13», "b", some 3⟩], quote := "Positive tests for the AGID must be further tested" },
+        { kind := .power, who := "NVSL", what := "make official determination of flock as positive for H5 or H7", quote := "official determination of a flock as positive for the H5 or H7 subtypes avian influenza may be made only by NVSL." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 9, some 10, some 11] }
+
+noncomputable def c_s146_14 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.14», "a", some 0⟩, rules := [{ kind := .duty, who := "Official State Agency", what := "develop diagnostic surveillance program for H5/H7 low pathogenic avian influenza", refs := [⟨UsLaw.Cfr.T9.«s146.14», "b", some 1⟩], quote := "Official State Agency must develop a diagnostic surveillance program" },
+        { kind := .duty, who := "Service", what := "use standards in paragraph (b) in assessing State plans", refs := [⟨UsLaw.Cfr.T9.«s146.14», "b", some 1⟩], quote := "Service will use the standards in paragraph (b)" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.14», "b", some 1⟩, rules := [{ kind := .duty, who := "licensed veterinarians", what := "report avian influenza to responsible State authority", quote := "Avian influenza must be a disease reportable" },
+        { kind := .duty, who := "laboratories", what := "examine submitted unexplained cases for avian influenza by approved tests", quote := "all laboratories (private, State, and university laboratories) that perform diagnostic procedures on poultry must examine" },
+        { kind := .duty, who := "States", what := "use memoranda of understanding or other means to establish criteria", quote := "Memoranda of understanding or other means must be used" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s146_2 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.2», "a", some 0⟩, rules := [{ kind := .effect, who := "Department", what := "cooperates with Official State Agency via MOU", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "Department cooperates through a Memorandum of Understanding" },
+        { kind := .duty, who := "Official State Agency", what := "designate contact representative in MOU as liaison", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "Official State Agency must designate a contact" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.2», "b", some 1⟩, rules := [{ kind := .effect, who := "Official State Agency decisions", what := "subject to review by the Service", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "procedures and decisions of the Official State" },
+        { kind := .duty, who := "Official State Agency", what := "administer Plan according to Plan provisions and MOU", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩, ⟨UsLaw.Cfr.T9.«s146.2», "a", some 0⟩], quote := "Official State Agency shall carry out the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.2», "c/1", some 3⟩, rules := [{ kind := .power, who := "Official State Agency", what := "accept flock located in another participating State", cond := ["written agreement exists between both Official State Agencies"], refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "may accept for participation a commercial table-egg" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.2», "c/2", some 4⟩, rules := [{ kind := .power, who := "Official State Agency", what := "accept flock located in nonparticipating State", cond := ["written agreement exists between flock owner and Agency"], refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "may accept for participation a commercial table-egg" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.2», "d", some 5⟩, rules := [{ kind := .power, who := "Official State Agency", what := "adopt compatible regulations defining provisions or establishing higher standards", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "may adopt regulations applicable to the administration" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.2», "e", some 6⟩, rules := [{ kind := .duty, who := "authorized laboratory", what := "conduct tests in accordance with part 147", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "authorized laboratory will conduct tests in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.2», "f", some 7⟩, rules := [{ kind := .duty, who := "Cooperating State Agencies", what := "determine whether to request Federal assistance under part 56", when := "in event of H5/H7 LPAI outbreak", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "Cooperating State Agencies will be responsible for" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s146_21 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.21», "", none⟩, rules := [{ kind := .definition, who := "Table-egg layer", what := "domesticated chicken grown for primary purpose of producing eggs for consumption", quote := "Table-egg layer. A domesticated chicken grown" },
+        { kind := .definition, who := "Table-egg layer pullet", what := "sexually immature domesticated chicken grown for producing eggs for consumption", quote := "Table-egg layer pullet. A sexually immature domesticated chicken" }] }],
+    worded := [none] }
+
+noncomputable def c_s146_22 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.22», "a", some 0⟩, rules := [{ kind := .duty, who := "commercial table-egg layer flocks", what := "comply with general provisions of subpart A and subpart B", quote := "Participating commercial table-egg layer flocks shall comply" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.22», "b", some 1⟩, rules := [{ kind := .exemption, who := "commercial table-egg laying premises", what := "exempt from special provisions of subpart B if under 75,000 birds", cond := ["fewer than 75,000 birds"], amt := "75,000 birds", quote := "Commercial table-egg laying premises with fewer than 75,000 birds are exempt" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s146_23 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.23», "", none⟩, rules := [{ kind := .permission, who := "participating flocks", what := "use designated terms and designs if meeting requirements", refs := [⟨UsLaw.Cfr.T9.«s146.9», "", none⟩], quote := "Participating flocks which have met the respective requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.23», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.23», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "commercial table-egg layer pullet flock", what := "qualifies as U.S. H5/H7 Avian Influenza Monitored via negative tests", when := "within 21 days prior to movement", amt := "11 birds", refs := [⟨UsLaw.Cfr.T9.«s146.13», "b", some 3⟩], quote := "It is a commercial table-egg layer pullet flock in which a minimum" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.23», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "commercial table-egg layer pullet flock", what := "qualifies as U.S. H5/H7 Avian Influenza Monitored via approved surveillance program", refs := [⟨UsLaw.Cfr.T9.«s146.23», "a/1/i", some 2⟩], quote := "commercial table-egg layer pullet flock that has an ongoing active and diagnostic surveillance program" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.23», "a/2/i", some 5⟩, rules := [{ kind := .effect, who := "commercial table-egg layer flock", what := "qualifies as U.S. H5/H7 Avian Influenza Monitored if meeting testing conditions", when := "within 21 days prior to disposal", amt := "11 birds", refs := [⟨UsLaw.Cfr.T9.«s146.13», "b", some 3⟩, ⟨UsLaw.Cfr.T9.«s146.23», "a/2/ii", some 6⟩], quote := "It is a commercial table-egg layer flock in which a minimum of 11 birds have been tested negative to the H5/H7 subtypes of avian influenza as provided in § 146.13(b) within 21 days prior to disposal;" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.23», "a/2/ii", some 6⟩, rules := [{ kind := .effect, who := "commercial table-egg layer flock", what := "alternate second requirement: 12-month negative testing or approved equivalent surveillance", amt := "11 birds", refs := [⟨UsLaw.Cfr.T9.«s146.13», "b", some 3⟩, ⟨UsLaw.Cfr.T9.«s146.23», "a/2/i", some 5⟩], quote := "It is a commercial table-egg layer flock in which a minimum of 11 birds have been tested negative for the H5/H7 subtypes of avian influenza" }] }],
+    worded := [none, some 0, some 2, some 3, some 5, some 6] }
+
+noncomputable def c_s146_24 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.24», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.24», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "State", what := "declared Monitored if all nonexempt layer and pullet flocks are Monitored", refs := [⟨UsLaw.Cfr.T9.«s146.22», "", none⟩, ⟨UsLaw.Cfr.T9.«s146.23», "a", some 0⟩], quote := "All commercial table-egg layer flocks and all commercial table-egg layer pullet flocks" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.24», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "State", what := "declared Monitored if all egg-type chicken breeding flocks are Clean", refs := [⟨UsLaw.Cfr.T9.«s145.23», "h", some 60⟩], quote := "All egg-type chicken breeding flocks in production within the State are classified" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.24», "a/1/iii", some 4⟩, rules := [{ kind := .effect, who := "State", what := "declared Monitored if diagnostic services report positive layer specimens within 24h", when := "within 24 hours", refs := [⟨UsLaw.Cfr.T9.«s146.13», "a", some 0⟩], quote := "All persons performing poultry disease diagnostic services" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.24», "a/1/iv", some 5⟩, rules := [{ kind := .effect, who := "State", what := "declared Monitored if positive specimens are sent for subtyping", refs := [⟨UsLaw.Cfr.T9.«s146.13», "a", some 0⟩], quote := "All table-egg layer and table-egg layer pullet specimens that were deemed positive" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.24», "a/1/v", some 6⟩, rules := [{ kind := .effect, who := "State", what := "declared Monitored if infected layer and pullet flocks are quarantined", quote := "All table-egg layer and table-egg layer pullet flocks within the State that are found" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.24», "a/2", some 7⟩, rules := [{ kind := .power, who := "Service", what := "revoke State monitored classification after investigation and hearing opportunity", refs := [⟨UsLaw.Cfr.T9.«s146.24», "a/1", some 1⟩], quote := "Service shall have grounds to revoke its determination" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.24», "b", some 8⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s146_3 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.3», "a", some 0⟩, rules := [{ kind := .permission, who := "eligible flock or slaughter plant", what := "participate in Plan", cond := ["adequate facilities demonstrated and agreement signed with Agency"], quote := "may participate in the Plan when the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.3», "b", some 1⟩, rules := [{ kind := .duty, who := "participant", what := "comply with Plan throughout operating year", exc := ["released by Official State Agency"], when := "throughout the operating year", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "participant shall comply with the Plan throughout" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.3», "c", some 2⟩, rules := [{ kind := .duty, who := "participating slaughter plant", what := "participate with all flocks processed at facility", quote := "participating slaughter plant shall participate with all" },
+        { kind := .duty, who := "affiliated flock", what := "participate through approved written agreement with slaughter plant", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "Affiliated flocks must participate through a written" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.3», "d", some 3⟩, rules := [{ kind := .right, who := "participant", what := "use reproduced Plan emblem", quote := "Participation in the Plan shall entitle the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s146_31 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.31», "", none⟩, rules := [{ kind := .definition, who := "Meat-type chicken", what := "domesticated chicken grown for primary purpose of producing meat", quote := "Meat-type chicken. A domesticated chicken grown" },
+        { kind := .definition, who := "Meat-type chicken slaughter plant", what := "slaughter plant federally inspected or under equivalent State inspection", quote := "Meat-type chicken slaughter plant. A meat-type chicken slaughter plant" },
+        { kind := .definition, who := "Shift", what := "working period of a group of employees on duty together", quote := "Shift. The working period of a group" },
+        { kind := .definition, who := "Spent fowl", what := "domesticated poultry removed from egg production", quote := "Spent fowl. Domesticated poultry that were in production" }] }],
+    worded := [none] }
+
+noncomputable def c_s146_32 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.32», "a", some 0⟩, rules := [{ kind := .duty, who := "participating meat-type chicken slaughter plants", what := "comply with general provisions of subpart A and special subpart C", quote := "Participating meat-type chicken slaughter plants shall comply" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.32», "b", some 1⟩, rules := [{ kind := .exemption, who := "meat-type chicken slaughter plants", what := "exempt from subpart C if slaughtering under 200,000 chickens weekly", cond := ["slaughter fewer than 200,000 meat-type chickens in an operating week"], amt := "200,000 chickens", quote := "Meat-type chicken slaughter plants that slaughter fewer than 200,000 meat-type chickens in an operating week are exempt" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.32», "c", some 2⟩, rules := [{ kind := .permission, who := "spent fowl", what := "participate in Plan through subpart C when slaughtered at participating plants", quote := "they may participate in the Plan through" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s146_33 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.33», "", none⟩, rules := [{ kind := .permission, who := "participating meat-type chicken slaughter plants", what := "use designated terms and designs if meeting requirements", refs := [⟨UsLaw.Cfr.T9.«s146.9», "", none⟩], quote := "Participating meat-type chicken slaughter plants that have met" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.33», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.33», "a/1", some 1⟩, rules := [{ kind := .effect, who := "meat-type chicken slaughter plant", what := "qualifies as Monitored if 11 birds per shift test negative", amt := "11 birds per shift", refs := [⟨UsLaw.Cfr.T9.«s146.13», "b", some 3⟩], quote := "meat-type chicken slaughter plant where a minimum of 11 birds per shift are tested" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.33», "a/2", some 2⟩, rules := [{ kind := .effect, who := "meat-type chicken slaughter plant", what := "qualifies as Monitored if accepting chickens from flocks tested negative", when := "no more than 21 days prior to slaughter", amt := "11 birds", refs := [⟨UsLaw.Cfr.T9.«s146.13», "b", some 3⟩], quote := "accepts only meat-type chickens from flocks where a minimum of 11 birds have been tested negative" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.33», "a/3", some 3⟩, rules := [{ kind := .effect, who := "meat-type chicken slaughter plant", what := "qualifies as Monitored via approved equivalent active surveillance program", refs := [⟨UsLaw.Cfr.T9.«s146.33», "a/1", some 1⟩, ⟨UsLaw.Cfr.T9.«s146.33», "a/2", some 2⟩], quote := "ongoing active and diagnostic surveillance program for the H5/H7 subtypes" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.33», "b", some 4⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def all : List Coverage := [c_s51_6, c_s51_7, c_s51_8, c_s51_9, c_s52_1, c_s52_2, c_s52_3, c_s52_4, c_s52_5, c_s52_6, c_s52_7, c_s53_1, c_s53_10, c_s53_11, c_s53_2, c_s53_3, c_s53_4, c_s53_5, c_s53_6, c_s53_7, c_s53_8, c_s53_9, c_s54_1, c_s54_10, c_s54_11, c_s54_2, c_s54_20, c_s54_21, c_s54_22, c_s54_3, c_s54_4, c_s54_5, c_s54_6, c_s54_7, c_s54_8, c_s54_9, c_s55_1, c_s55_2, c_s55_21, c_s55_22, c_s55_23, c_s55_24, c_s55_25, c_s55_3, c_s55_4, c_s55_5, c_s55_6, c_s55_7, c_s55_8, c_s56_1, c_s56_2, c_s56_3, c_s56_4, c_s56_5, c_s56_10, c_s56_6, c_s56_7, c_s56_8, c_s56_9, c_s70_1, c_s70_10, c_s71_1, c_s71_10, c_s71_11, c_s71_12, c_s71_13, c_s71_14, c_s71_15, c_s71_16, c_s71_17, c_s71_19, c_s71_2, c_s71_20, c_s71_21, c_s71_22, c_s71_3, c_s71_4, c_s71_5, c_s71_6, c_s71_7, c_s72_1, c_s72_10, c_s72_11, c_s72_12, c_s72_13, c_s72_15, c_s72_16, c_s72_17, c_s72_18, c_s72_19, c_s72_2, c_s72_20, c_s72_21, c_s72_22, c_s72_23, c_s72_24, c_s72_25, c_s72_3, c_s72_5, c_s72_6, c_s72_7, c_s72_8, c_s72_9, c_s73_1, c_s73_10, c_s73_11, c_s73_12, c_s73_1b, c_s73_1c, c_s73_2, c_s73_3, c_s73_4, c_s73_5, c_s73_6, c_s73_7, c_s73_8, c_s73_9, c_s74_1, c_s75_4, c_s77_1]
+noncomputable def c_s146_4 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.4», "a", some 0⟩, rules := [{ kind := .duty, who := "participant", what := "maintain identity records satisfactorily to Official State Agency", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "Records that establish the identity of products" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.4», "b", some 1⟩, rules := [{ kind := .effect, who := "advertising material", what := "subject to inspection by Official State Agency", when := "at any time", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "Material that is used to advertise products" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.4», "c", some 2⟩, rules := [{ kind := .duty, who := "participant", what := "advertise in accordance with Plan and applicable rules", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "Advertising must be in accordance with the" },
+        { kind := .permission, who := "participant", what := "reference associated or franchised facilities in advertising", cond := ["facilities produce products of same classification"], refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "include in their advertising reference to associated" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.4», "d", some 3⟩, rules := [{ kind := .duty, who := "Service", what := "assign permanent approval number to each participant", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "participant shall be assigned a permanent approval" },
+        { kind := .permission, who := "participant", what := "use official approval number on documents", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "may be used on each certificate, invoice" },
+        { kind := .duty, who := "Official State Agency", what := "honor out-of-State participant's official approval number", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "Official State Agency which requires an approval" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s146_41 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.41», "", none⟩, rules := [{ kind := .definition, who := "Meat-type turkey", what := "domesticated turkey grown for the primary purpose of producing meat", quote := "Meat-type turkey. A domesticated turkey grown" },
+        { kind := .definition, who := "Meat-type turkey slaughter plant", what := "slaughter plant federally inspected or under FSIS-recognized equivalent State inspection", quote := "Meat-type turkey slaughter plant. A meat-type turkey slaughter plant" }] }],
+    worded := [none] }
+
+noncomputable def c_s146_42 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.42», "a", some 0⟩, rules := [{ kind := .duty, who := "participating meat-type turkey slaughter plants", what := "comply with general subpart A and special subpart D provisions", quote := "Participating meat-type turkey slaughter plants shall comply" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.42», "b", some 1⟩, rules := [{ kind := .exemption, who := "meat-type turkey slaughter plants", what := "exempt from subpart D if slaughtering under 2 million turkeys annually", cond := ["slaughter fewer than 2 million turkeys in 12-month period"], amt := "2,000,000 turkeys", quote := "Meat-type turkey slaughter plants that slaughter fewer than 2 million meat-type turkeys in a 12-month period are exempt" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s146_43 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.43», "", none⟩, rules := [{ kind := .permission, who := "participating meat-type turkey slaughter plants", what := "use designated terms and designs if meeting requirements", refs := [⟨UsLaw.Cfr.T9.«s146.9», "", none⟩], quote := "Participating meat-type turkey slaughter plants which have met" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.43», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.43», "a/1", some 1⟩, rules := [{ kind := .effect, who := "meat-type turkey slaughter plant", what := "qualifies as Monitored if accepting turkeys tested negative prior to movement", when := "no more than 21 days prior to movement", amt := "6 samples per flock", refs := [⟨UsLaw.Cfr.T9.«s146.13», "b", some 3⟩], quote := "accepts only meat-type turkeys from flocks where a minimum of 6 samples" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.43», "a/2", some 2⟩, rules := [{ kind := .effect, who := "meat-type turkey slaughter plant", what := "qualifies as Monitored via approved equivalent surveillance program", refs := [⟨UsLaw.Cfr.T9.«s146.43», "a/1", some 1⟩], quote := "ongoing active and diagnostic surveillance program for the H5/H7 subtypes" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.43», "b", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s146_44 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.44», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.44», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "State", what := "declared Monitored if all nonexempt turkey slaughter plants are Monitored", refs := [⟨UsLaw.Cfr.T9.«s146.42», "", none⟩, ⟨UsLaw.Cfr.T9.«s146.43», "a", some 0⟩], quote := "All meat-type turkey slaughter plants within the State that are not exempt" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.44», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "State", what := "declared Monitored if all turkey breeding flocks are Clean", refs := [⟨UsLaw.Cfr.T9.«s145.43», "g", some 49⟩], quote := "All turkey breeding flocks in production within the State are classified" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.44», "a/1/iii", some 4⟩, rules := [{ kind := .effect, who := "State", what := "declared Monitored if diagnostic services report positive turkey specimens within 24h", when := "within 24 hours", refs := [⟨UsLaw.Cfr.T9.«s146.13», "a", some 0⟩], quote := "All persons performing poultry disease diagnostic services" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.44», "a/1/iv", some 5⟩, rules := [{ kind := .effect, who := "State", what := "declared Monitored if positive specimens are sent for subtyping", refs := [⟨UsLaw.Cfr.T9.«s146.13», "a", some 0⟩], quote := "All meat-type turkey specimens that were deemed positive" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.44», "a/1/v", some 6⟩, rules := [{ kind := .effect, who := "State", what := "declared Monitored if infected turkey flocks are quarantined", quote := "All meat-type turkey flocks within the State that are found" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.44», "a/2", some 7⟩, rules := [{ kind := .power, who := "Service", what := "revoke State monitored classification after investigation and hearing opportunity", refs := [⟨UsLaw.Cfr.T9.«s146.44», "a/1", some 1⟩], quote := "Service shall have grounds to revoke its determination" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s146_5 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.5», "a", some 0⟩, rules := [{ kind := .duty, who := "participant", what := "separate participating flocks and equipment from non-participating flocks", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "Participating flocks, and all equipment used in" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.5», "b", some 1⟩, rules := [{ kind := .duty, who := "participant", what := "keep equipment, houses, and vicinity in sanitary condition", quote := "kept in sanitary condition in accordance with" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s146_51 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.51», "", none⟩, rules := [{ kind := .definition, who := "Egg/meat-type game birds", what := "domesticated fowl grown under confinement primarily for human consumption", quote := "Domesticated fowl such as pheasants, partridge" },
+        { kind := .definition, who := "Egg/meat-type waterfowl", what := "domesticated ducks or geese grown under confinement for human consumption", quote := "Domesticated ducks or geese grown under" },
+        { kind := .definition, who := "Meat-type game bird slaughter plant", what := "federally inspected or FSIS-recognized state inspected game bird slaughter plant", quote := "A meat-type game bird slaughter plant" },
+        { kind := .definition, who := "Meat-type waterfowl slaughter plant", what := "federally inspected or FSIS-recognized state inspected waterfowl slaughter plant", quote := "A meat-type waterfowl slaughter plant that" },
+        { kind := .definition, who := "Shift", what := "working period of employees on duty at same time", quote := "The working period of a group of" }] }],
+    worded := [none] }
+
+noncomputable def c_s146_52 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.52», "a", some 0⟩, rules := [{ kind := .duty, who := "participating slaughter plants and egg-type premises", what := "comply with general provisions of subpart A and this subpart", quote := "shall comply with the applicable general" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.52», "b", some 1⟩, rules := [{ kind := .exemption, who := "small meat-type game bird and waterfowl slaughter plants", what := "exempt from special provisions of this subpart", cond := ["slaughter fewer than 50,000 birds annually"], amt := "50,000 birds", quote := "are exempt from the special provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.52», "c", some 2⟩, rules := [{ kind := .exemption, who := "small egg-type game bird and waterfowl premises", what := "exempt from special provisions of this subpart", cond := ["premises have fewer than 25,000 birds"], amt := "25,000 birds", quote := "are exempt from the special provisions" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s146_53 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.53», "", none⟩, rules := [{ kind := .permission, who := "participating slaughter plants and flocks", what := "be designated by specified terms and designs", cond := ["met respective requirements specified in this section"], refs := [⟨UsLaw.Cfr.T9.«s146.9», "", none⟩], quote := "may be designated by the following" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.53», "a", some 0⟩, rules := [{ kind := .purpose, who := "paragraph (a) program", what := "provide basis for H5/H7 avian influenza surveillance", quote := "is intended to be the basis from" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.53», "a/1", some 1⟩, rules := [{ kind := .effect, who := "meat-type slaughter plant", what := "qualifies for U.S. H5/H7 Avian Influenza Monitored classification", cond := ["minimum 11 birds per shift test negative at slaughter"], amt := "11 birds", refs := [⟨UsLaw.Cfr.T9.«s146.13», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.53», "a/2", some 2⟩, rules := [{ kind := .effect, who := "meat-type slaughter plant", what := "qualifies for U.S. H5/H7 Avian Influenza Monitored classification", cond := ["accepts birds tested negative within 21 days before slaughter"], amt := "11 birds, 21 days", refs := [⟨UsLaw.Cfr.T9.«s146.13», "b", some 3⟩], quote := "that only accepts egg/meat-type game birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.53», "a/3", some 3⟩, rules := [{ kind := .effect, who := "meat-type slaughter plant", what := "qualifies for U.S. H5/H7 Avian Influenza Monitored classification", cond := ["maintains approved ongoing active and passive surveillance program"], quote := "has an ongoing active and passive surveillance" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.53», "a/4", some 4⟩, rules := [{ kind := .effect, who := "egg-type flock", what := "qualifies for U.S. H5/H7 Avian Influenza Monitored classification", cond := ["11 birds per flock test negative within specified periods"], amt := "11 birds, 30 days, 12 months", refs := [⟨UsLaw.Cfr.T9.«s146.13», "b", some 3⟩], quote := "where a minimum of 11 birds" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.53», "a/5", some 5⟩, rules := [{ kind := .effect, who := "egg-type flock", what := "qualifies for U.S. H5/H7 Avian Influenza Monitored classification", cond := ["maintains approved ongoing active and passive surveillance program"], quote := "has an on-going active and passive surveillance" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.53», "b", some 6⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s146_6 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.6», "a", some 0⟩, rules := [{ kind := .permission, who := "slaughter plant", what := "participate in Plan", cond := ["under continuous FSIS inspection or equivalent State inspection"], quote := "Only meat-type game bird, meat-type waterfowl" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.6», "b", some 1⟩, rules := [{ kind := .duty, who := "participating slaughter plant", what := "follow relevant special provisions for sample collection and monitoring", exc := ["exempted under §§ 146.32(b), 146.42(b), or 146.52(b)"], refs := [⟨UsLaw.Cfr.T9.«s146.33», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s146.43», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s146.53», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s146.32», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s146.42», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s146.52», "b", some 1⟩], quote := "must follow the relevant special provisions in" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s146_7 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.7», "", none⟩, rules := [{ kind := .permission, who := "participant", what := "use official classification terms and illustrative designs", cond := ["products met all specific classification requirements"], refs := [⟨UsLaw.Cfr.T9.«s146.8», "", none⟩, ⟨UsLaw.Cfr.T9.«s146.9», "", none⟩], quote := "may be used only by participants and" }] }],
+    worded := [none] }
+
+noncomputable def c_s146_8 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.8», "", none⟩, rules := [{ kind := .effect, who := "participating slaughter plant", what := "designated as U.S. H5/H7 Avian Influenza Monitored", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "Participating slaughter plants shall be designated as" },
+        { kind := .duty, who := "Service", what := "notify all Official State Agencies of classification changes", refs := [⟨UsLaw.Cfr.T9.«s146.1», "", none⟩], quote := "Official State Agencies shall be notified by" }] }],
+    worded := [none] }
+
+noncomputable def c_s146_9 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s146.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s146.9», "", none⟩, rules := [{ kind := .permission, who := "qualified flock, product, or State", what := "be designated by corresponding illustrative design", refs := [⟨UsLaw.Cfr.T9.«s146.9», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s146.9», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s146.9», "c", some 2⟩], quote := "may be designated by the corresponding illustrative" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.9», "a", some 0⟩, rules := [{ kind := .effect, who := "illustrative design", what := "designates U.S. H5/H7 Avian Influenza Monitored", refs := [⟨UsLaw.Cfr.T9.«s146.23», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s146.33», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s146.43», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s146.53», "a", some 0⟩], quote := "U.S. H5/H7 Avian Influenza Monitored." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.9», "b", some 1⟩, rules := [{ kind := .effect, who := "illustrative design", what := "designates U.S. H5/H7 Avian Influenza Monitored State, Layers", refs := [⟨UsLaw.Cfr.T9.«s146.24», "", none⟩], quote := "U.S. H5/H7 Avian Influenza Monitored State, Layers." }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s146.9», "c", some 2⟩, rules := [{ kind := .effect, who := "illustrative design", what := "designates U.S. H5/H7 Avian Influenza Monitored State, Turkeys", refs := [⟨UsLaw.Cfr.T9.«s146.44», "", none⟩], quote := "U.S. H5/H7 Avian Influenza Monitored State, Turkeys." }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s147_1 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s147.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s147.1», "", none⟩, rules := [{ kind := .duty, who := "anyone conducting blood testing", what := "conduct blood testing in manner approved by Administrator", refs := [⟨UsLaw.Cfr.T9.«s147.51», "", none⟩, ⟨UsLaw.Cfr.T9.«s147.53», "d/1", some 6⟩], quote := "Blood testing must be conducted in" }] }],
+    worded := [none] }
+
+noncomputable def c_s147_10 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s147.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s147.10», "", none⟩, rules := [{ kind := .duty, who := "anyone conducting bacteriological examination", what := "conduct bacteriological examination in manner approved by Administrator", refs := [⟨UsLaw.Cfr.T9.«s147.51», "", none⟩, ⟨UsLaw.Cfr.T9.«s147.53», "d/1", some 6⟩], quote := "Bacteriological examination must be conducted in" }] }],
+    worded := [none] }
+
+noncomputable def c_s147_21 : Coverage :=
+  { sec := UsLaw.Cfr.T9.«s147.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T9.«s147.21», "", none⟩, rules := [{ kind := .duty, who := "regulated parties", what := "maintain sanitation in manner approved by Administrator", refs := [⟨UsLaw.Cfr.T9.«s147.51», "", none⟩, ⟨UsLaw.Cfr.T9.«s147.53», "d/2", some 7⟩], quote := "Sanitation must be maintained in a" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s121_18, c_s121_19, c_s121_2, c_s121_20, c_s121_3, c_s121_4, c_s121_5, c_s121_6, c_s121_7, c_s121_8, c_s121_9, c_s122_1, c_s122_2, c_s122_3, c_s122_4, c_s123_1, c_s124_1, c_s124_10, c_s124_2, c_s124_20, c_s124_21, c_s124_22, c_s124_23, c_s124_30, c_s124_31, c_s124_32, c_s124_33, c_s124_40, c_s124_41, c_s124_42, c_s124_43, c_s130_1, c_s130_2, c_s130_3, c_s130_4, c_s130_5, c_s130_6, c_s130_7, c_s145_1, c_s145_10, c_s145_101, c_s145_102, c_s145_103, c_s145_104, c_s145_11, c_s145_12, c_s145_13, c_s145_14, c_s145_15, c_s145_2, c_s145_21, c_s145_22, c_s145_23, c_s145_24, c_s145_3, c_s145_31, c_s145_32, c_s145_33, c_s145_34, c_s145_4, c_s145_41, c_s145_42, c_s145_43, c_s145_44, c_s145_45, c_s145_5, c_s145_51, c_s145_52, c_s145_53, c_s145_54, c_s145_6, c_s145_61, c_s145_62, c_s145_63, c_s145_7, c_s145_71, c_s145_72, c_s145_73, c_s145_74, c_s145_8, c_s145_81, c_s145_82, c_s145_83, c_s145_84, c_s145_9, c_s145_91, c_s145_92, c_s145_93, c_s145_94, c_s146_1, c_s146_10, c_s146_11, c_s146_12, c_s146_13, c_s146_14, c_s146_2, c_s146_21, c_s146_22, c_s146_23, c_s146_24, c_s146_3, c_s146_31, c_s146_32, c_s146_33, c_s146_4, c_s146_41, c_s146_42, c_s146_43, c_s146_44, c_s146_5, c_s146_51, c_s146_52, c_s146_53, c_s146_6, c_s146_7, c_s146_8, c_s146_9, c_s147_1, c_s147_10, c_s147_21]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s51_6, c_s51_7, c_s51_8, c_s51_9, c_s52_1, c_s52_2, c_s52_3, c_s52_4, c_s52_5, c_s52_6, c_s52_7, c_s53_1, c_s53_10, c_s53_11, c_s53_2, c_s53_3, c_s53_4, c_s53_5, c_s53_6, c_s53_7, c_s53_8, c_s53_9, c_s54_1, c_s54_10, c_s54_11, c_s54_2, c_s54_20, c_s54_21, c_s54_22, c_s54_3, c_s54_4, c_s54_5, c_s54_6, c_s54_7, c_s54_8, c_s54_9, c_s55_1, c_s55_2, c_s55_21, c_s55_22, c_s55_23, c_s55_24, c_s55_25, c_s55_3, c_s55_4, c_s55_5, c_s55_6, c_s55_7, c_s55_8].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s56_1, c_s56_2, c_s56_3, c_s56_4, c_s56_5, c_s56_10, c_s56_6, c_s56_7, c_s56_8, c_s56_9, c_s70_1, c_s70_10, c_s71_1, c_s71_10, c_s71_11, c_s71_12, c_s71_13, c_s71_14, c_s71_15, c_s71_16, c_s71_17, c_s71_19, c_s71_2, c_s71_20, c_s71_21, c_s71_22, c_s71_3, c_s71_4, c_s71_5, c_s71_6, c_s71_7, c_s72_1, c_s72_10, c_s72_11, c_s72_12, c_s72_13, c_s72_15, c_s72_16, c_s72_17, c_s72_18, c_s72_19, c_s72_2, c_s72_20, c_s72_21, c_s72_22, c_s72_23, c_s72_24, c_s72_25, c_s72_3, c_s72_5, c_s72_6, c_s72_7, c_s72_8, c_s72_9, c_s73_1, c_s73_10, c_s73_11, c_s73_12].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s73_1b, c_s73_1c, c_s73_2, c_s73_3, c_s73_4, c_s73_5, c_s73_6, c_s73_7, c_s73_8, c_s73_9, c_s74_1, c_s75_4, c_s77_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s121_18, c_s121_19, c_s121_2, c_s121_20, c_s121_3, c_s121_4, c_s121_5, c_s121_6, c_s121_7, c_s121_8, c_s121_9, c_s122_1, c_s122_2, c_s122_3, c_s122_4, c_s123_1, c_s124_1, c_s124_10, c_s124_2, c_s124_20, c_s124_21, c_s124_22, c_s124_23, c_s124_30, c_s124_31, c_s124_32, c_s124_33, c_s124_40, c_s124_41, c_s124_42, c_s124_43, c_s130_1, c_s130_2, c_s130_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s130_4, c_s130_5, c_s130_6, c_s130_7, c_s145_1, c_s145_10, c_s145_101, c_s145_102, c_s145_103, c_s145_104, c_s145_11, c_s145_12, c_s145_13, c_s145_14, c_s145_15, c_s145_2, c_s145_21, c_s145_22, c_s145_23, c_s145_24, c_s145_3, c_s145_31, c_s145_32].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s145_33, c_s145_34, c_s145_4, c_s145_41, c_s145_42, c_s145_43, c_s145_44, c_s145_45, c_s145_5, c_s145_51, c_s145_52, c_s145_53].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s145_54, c_s145_6, c_s145_61, c_s145_62, c_s145_63, c_s145_7, c_s145_71, c_s145_72, c_s145_73, c_s145_74, c_s145_8, c_s145_81, c_s145_82, c_s145_83, c_s145_84, c_s145_9, c_s145_91, c_s145_92, c_s145_93].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s145_94, c_s146_1, c_s146_10, c_s146_11, c_s146_12, c_s146_13, c_s146_14, c_s146_2, c_s146_21, c_s146_22, c_s146_23, c_s146_24, c_s146_3, c_s146_31, c_s146_32, c_s146_33, c_s146_4, c_s146_41, c_s146_42, c_s146_43, c_s146_44, c_s146_5, c_s146_51, c_s146_52, c_s146_53, c_s146_6, c_s146_7, c_s146_8, c_s146_9, c_s147_1, c_s147_10, c_s147_21].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T9.N2

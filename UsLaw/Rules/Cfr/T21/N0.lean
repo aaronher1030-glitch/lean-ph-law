@@ -1,27 +1,48 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T19.S2
+import UsLaw.Cfr.T19.S1
+import UsLaw.Cfr.T21.A0
 import UsLaw.Cfr.T21.S0
 import UsLaw.Cfr.T21.S1
-import UsLaw.Cfr.T21.S11
-import UsLaw.Cfr.T21.S16
-import UsLaw.Cfr.T21.S26
+import UsLaw.Cfr.T21.S12
+import UsLaw.Cfr.T21.S18
+import UsLaw.Cfr.T21.S19
+import UsLaw.Cfr.T21.S2
 import UsLaw.Cfr.T21.S3
-import UsLaw.Cfr.T21.S4
-import UsLaw.Cfr.T21.S5
-import UsLaw.Cfr.T21.S8
-import UsLaw.Cfr.T49.S18
-import UsLaw.Cfr.T49.S27
-import UsLaw.Usc.T16.S13
-import UsLaw.Usc.T19.S1
+import UsLaw.Cfr.T21.S6
+import UsLaw.Cfr.T21.S9
+import UsLaw.Cfr.T49.S0
+import UsLaw.Cfr.T49.S20
+import UsLaw.Usc.T16.S1
+import UsLaw.Usc.T19.S0
 import UsLaw.Usc.T21.S0
 import UsLaw.Usc.T21.S1
-import UsLaw.Usc.T26.S1
-import UsLaw.Usc.T42.S1
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T21.S2
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T42.S15
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T5.S2
 import UsLaw.Usc.T7.S0
 
 namespace UsLaw.Rules.Cfr.T21.N0
 open UsLaw
+
+noncomputable def c_p101_app_Appendix_C_to_Part_101 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«p101/app-Appendix-C-to-Part-101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«p101/app-Appendix-C-to-Part-101», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_p101_app_Appendix_D_to_Part_101 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«p101/app-Appendix-D-to-Part-101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«p101/app-Appendix-D-to-Part-101», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_p201_app_Appendix_A_to_Part_201 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«p201/app-Appendix-A-to-Part-201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«p201/app-Appendix-A-to-Part-201», "", none⟩, rules := [{ kind := .purpose, who := "FDA", what := "provides graphic enhancement examples for standard and modified labeling formats", refs := [⟨UsLaw.Cfr.T21.«s201.66», "", none⟩], quote := "" }] }],
+    worded := [none] }
 
 noncomputable def c_s1_1 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s1.1»,
@@ -107,7 +128,7 @@ noncomputable def c_s1_1107 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1.1107», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.1107», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "owner or consignee", what := "conduct food testing under this subpart", refs := [⟨UsLaw.Cfr.T21.«s1.1107», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s112.146», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s112.146», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s112.146», "d", some 3⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.1107», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "owner or consignee", what := "conduct food testing under this subpart", refs := [⟨UsLaw.Cfr.T21.«s1.1107», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s118.4», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T21.«s118.5», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T21.«s118.5», "b/2/ii", some 9⟩, ⟨UsLaw.Cfr.T21.«s118.6», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s118.6», "e", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.1107», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "owner or consignee", what := "conduct food testing under this subpart", refs := [⟨UsLaw.Cfr.T21.«s1.1107», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.1107», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "owner or consignee", what := "conduct food testing under this subpart", refs := [⟨UsLaw.Cfr.T21.«s1.1107», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s129.35», "a/3/i", some 4⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.1107», "a/2", some 5⟩, rules := [{ kind := .duty, who := "owner or consignee", what := "conduct food testing under this subpart", refs := [⟨UsLaw.Cfr.T21.«s1.1107», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s1.1108», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.1107», "a/3", some 6⟩, rules := [{ kind := .duty, who := "owner or consignee", what := "conduct food testing under this subpart", refs := [⟨UsLaw.Cfr.T21.«s1.1107», "a", some 0⟩, ⟨UsLaw.Usc.T21.«s350l», "c", some 13⟩, ⟨UsLaw.Usc.T21.«s350d», "b/3/A", some 16⟩, ⟨UsLaw.Usc.T21.«s334», "h/4/A", some 39⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.1107», "a/4", some 7⟩, rules := [{ kind := .duty, who := "owner or consignee", what := "conduct food testing under this subpart", refs := [⟨UsLaw.Cfr.T21.«s1.1107», "a", some 0⟩, ⟨UsLaw.Usc.T21.«s381», "a", some 0⟩], quote := "" }] },
@@ -782,7 +803,7 @@ noncomputable def c_s1_1310 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1.1310», "2/i", some 2⟩, rules := [{ kind := .effect, who := "roadside stand or farmers' market sales", what := "are sales directly to consumers from on-farm establishment", quote := "At a roadside stand (a stand situated" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.1310», "2/ii", some 3⟩, rules := [{ kind := .effect, who := "community supported agriculture sales", what := "are sales directly to consumers from on-farm establishment", quote := "Through a community supported agriculture program." }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.1310», "2/iii", some 4⟩, rules := [{ kind := .effect, who := "direct-to-consumer platform sales", what := "are sales directly to consumers from on-farm establishment", quote := "At other such direct-to-consumer sales platforms" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.1310», "3", some 5⟩, rules := [{ kind := .definition, who := "farm-operated business", what := "business managed by farms conducting manufacturing/processing not on farm", quote := "“farm-operated business” means a business that" },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.1310», "3", some 9⟩, rules := [{ kind := .definition, who := "farm-operated business", what := "business managed by farms conducting manufacturing/processing not on farm", quote := "“farm-operated business” means a business that" },
         { kind := .definition, who := "Shipping", what := "event where food is arranged for transport from one location to another", quote := "Shipping means an event in a food's" },
         { kind := .definition, who := "Traceability lot", what := "batch or lot initially packed, first received on land, or transformed", quote := "Traceability lot means a batch or lot" },
         { kind := .definition, who := "Traceability lot code", what := "descriptor used to uniquely identify traceability lot within records", quote := "Traceability lot code means a descriptor" },
@@ -791,7 +812,7 @@ noncomputable def c_s1_1310 : Coverage :=
         { kind := .definition, who := "Transformation", what := "event involving manufacturing/processing or changing food when output is on List", quote := "Transformation means an event in a food's" },
         { kind := .definition, who := "Transporter", what := "person having custody of food solely to transport it", quote := "Transporter means a person who has possession" },
         { kind := .definition, who := "You", what := "person subject to this subpart under § 1.1300", refs := [⟨UsLaw.Cfr.T21.«s1.1300», "", none⟩], quote := "You means a person subject to this" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 9] }
 
 noncomputable def c_s1_1315 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s1.1315»,
@@ -1224,11 +1245,11 @@ noncomputable def c_s1_227 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1.227», "2/iii/B/1", some 7⟩, rules := [{ kind := .definition, who := "Farm", what := "primary production farm drying/dehydrating raw commodities to distinct commodity", quote := "Drying/dehydrating raw agricultural commodities to create" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.227», "2/iii/B/2", some 8⟩, rules := [{ kind := .definition, who := "Farm", what := "primary production farm treating to manipulate ripening of raw commodities", quote := "Treatment to manipulate the ripening of" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.227», "2/iii/B/3", some 9⟩, rules := [{ kind := .definition, who := "Farm", what := "secondary activities farm harvesting, packing, holding raw commodities under majority ownership", refs := [⟨UsLaw.Cfr.T21.«s1.227», "2/ii", some 3⟩, ⟨UsLaw.Cfr.T21.«s1.227», "2/iii", some 4⟩], quote := "Secondary activities farm. A secondary activities" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.227», "3", some 10⟩, rules := [{ kind := .definition, who := "farm-operated business", what := "business managed by farms conducting manufacturing/processing not on farm", quote := "farm-operated business” means a business that" },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.227», "3", some 21⟩, rules := [{ kind := .definition, who := "farm-operated business", what := "business managed by farms conducting manufacturing/processing not on farm", quote := "farm-operated business” means a business that" },
         { kind := .definition, who := "Trade name", what := "name under which facility conducts business or is known", quote := "Trade name means the name or" },
         { kind := .definition, who := "U.S. agent", what := "person in US designated as agent by foreign facility", quote := "U.S. agent means a person (as" },
         { kind := .definition, who := "You or registrant", what := "owner, operator, or agent in charge of covered facility", quote := "You or registrant means the owner, operator," }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 21] }
 
 noncomputable def c_s1_23 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s1.23»,
@@ -1391,7 +1412,7 @@ noncomputable def c_s1_24 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "food", what := "exempt from net quantity declaration when accurately weighed at retail", cond := ["received in bulk", "weighed within view or per order"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "random food packages", what := "exempt from type size, dual declaration, and placement requirements", cond := ["accurate net weight is conspicuous on principal display panel"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "j", some 19⟩, ⟨UsLaw.Cfr.T21.«s101.7», "", none⟩], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "random food packages", what := "exempt from type size, dual declaration, and placement requirements", cond := ["accurate net weight is conspicuous on principal display panel"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "j", some 22⟩, ⟨UsLaw.Cfr.T21.«s101.7», "", none⟩], quote := "" },
         { kind := .permission, who := "seller", what := "leave price sections blank until retail sale", cond := ["packed at one place for shipment and sale elsewhere"], quote := "" },
         { kind := .exemption, who := "uniform weight packages of cheese", what := "exempt from type size, dual declaration, and placement requirements", cond := ["labeled similarly to random food packages", "bears price per pound"], refs := [⟨UsLaw.Cfr.T21.«s1.24», "a/2", some 2⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "individual serving-size packages of foods", what := "exempt from net quantity declaration", cond := ["under 1/2 ounce", "for restaurants, institutions, or carriers"], quote := "" }] },
@@ -1410,7 +1431,7 @@ noncomputable def c_s1_24 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/6/iii", some 14⟩, rules := [{ kind := .exemption, who := "specified frozen dessert foods", what := "exempt from bottom 30 percent placement requirement for net contents", cond := ["in specified measure-containers"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "f", some 11⟩, ⟨UsLaw.Cfr.T21.«s1.24», "a/6/i", some 12⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/7/i", some 16⟩, rules := [{ kind := .exemption, who := "specified milk and milk products", what := "exempt from requirement prohibiting expressing net contents as specified units", cond := ["in containers of 8- or 64-fluid-ounce capacity"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "b/2", some 3⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/7/ii", some 17⟩, rules := [{ kind := .exemption, who := "specified milk and milk products", what := "exempt from bottom 30 percent placement requirement for net contents", cond := ["net contents permanently applied at or above container shoulder"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "f", some 11⟩, ⟨UsLaw.Cfr.T21.«s1.24», "a/7/i", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/7/iii", some 18⟩, rules := [{ kind := .exemption, who := "specified milk and milk products", what := "exempt from dual net-contents declaration requirement", cond := ["in containers of 1-pint, 1-quart, or 1/2-gallon"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "j", some 19⟩, ⟨UsLaw.Cfr.T21.«s1.24», "a/7/i", some 16⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/7/iii", some 18⟩, rules := [{ kind := .exemption, who := "specified milk and milk products", what := "exempt from dual net-contents declaration requirement", cond := ["in containers of 1-pint, 1-quart, or 1/2-gallon"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "j", some 22⟩, ⟨UsLaw.Cfr.T21.«s1.24», "a/7/i", some 16⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/8", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/8/i", some 20⟩, rules := [{ kind := .exemption, who := "specified wheat flour products", what := "exempt from bottom 30 percent placement requirement for net contents", cond := ["in conventional 2- through 100-pound packages"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "f", some 11⟩, ⟨UsLaw.Cfr.T21.«s1.24», "a/8", some 19⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/8/ii", some 21⟩, rules := [{ kind := .exemption, who := "specified wheat flour products", what := "exempt from dual net-contents declaration requirement", cond := ["in conventional 2-pound packages", "quantity expressed in pounds"], refs := [⟨UsLaw.Cfr.T21.«s1.24», "a/8", some 19⟩], quote := "" }] },
@@ -1418,18 +1439,18 @@ noncomputable def c_s1_24 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/9/ii", some 24⟩, rules := [{ kind := .exemption, who := "12 shell eggs in divisible carton", what := "exempt from content declaration placement requirements", cond := ["content declaration is destroyed upon division of carton"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "f", some 11⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/10", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/10/i", some 26⟩, rules := [{ kind := .exemption, who := "butter excluding whipped butter", what := "exempt from bottom 30 percent placement requirement for net contents", cond := ["in 8-ounce or 1-pound packages"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "f", some 11⟩, ⟨UsLaw.Cfr.T21.«s1.24», "a/10", some 25⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/10/ii", some 27⟩, rules := [{ kind := .exemption, who := "butter excluding whipped butter", what := "exempt from dual ounces and pounds net contents declaration requirement", cond := ["in 1-pound packages", "declares 1-pound or one pound"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "j/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s1.24», "a/10", some 25⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/10/ii", some 27⟩, rules := [{ kind := .exemption, who := "butter excluding whipped butter", what := "exempt from dual ounces and pounds net contents declaration requirement", cond := ["in 1-pound packages", "declares 1-pound or one pound"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "j/1", some 23⟩, ⟨UsLaw.Cfr.T21.«s1.24», "a/10", some 25⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/10/iii", some 28⟩, rules := [{ kind := .exemption, who := "butter excluding whipped butter", what := "exempt from requirement that identity and contents run parallel to base", cond := ["continuous label copy wrapping", "not misleading or hard to read"], refs := [⟨UsLaw.Cfr.T21.«s101.3», "", none⟩, ⟨UsLaw.Cfr.T21.«s101.7», "f", some 11⟩, ⟨UsLaw.Cfr.T21.«s1.24», "a/10", some 25⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/11", some 29⟩, rules := [{ kind := .exemption, who := "rectangular 1-pound margarine and imitations", what := "exempt from bottom 30 percent placement and dual declaration requirements", cond := ["accurate net weight statement appears conspicuously on display panel"], exc := ["containing whipped or soft margarine", "containing over four sticks"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "f", some 11⟩, ⟨UsLaw.Cfr.T21.«s101.7», "j/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s166.110», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/11", some 29⟩, rules := [{ kind := .exemption, who := "rectangular 1-pound margarine and imitations", what := "exempt from bottom 30 percent placement and dual declaration requirements", cond := ["accurate net weight statement appears conspicuously on display panel"], exc := ["containing whipped or soft margarine", "containing over four sticks"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "f", some 11⟩, ⟨UsLaw.Cfr.T21.«s101.7», "j/1", some 23⟩, ⟨UsLaw.Cfr.T21.«s166.110», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/12", some 30⟩, rules := [{ kind := .exemption, who := "corn flour and related products", what := "exempt from bottom 30 percent placement requirement for net contents", cond := ["packaged in conventional 5- through 100-pound bags"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "f", some 11⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/13/i", some 32⟩, rules := [{ kind := .exemption, who := "specified fruit juice beverages and water", what := "exempt from bottom 30 percent placement requirement for net contents", cond := ["net contents permanently applied at or above shoulder of container"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "f", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/13/ii", some 33⟩, rules := [{ kind := .exemption, who := "specified fruit juice beverages and water", what := "exempt from dual net-contents declaration requirement", cond := ["packaged in specified containers of 1-pint, 1-quart, 1/2-gallon"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "j", some 19⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/13/ii", some 33⟩, rules := [{ kind := .exemption, who := "specified fruit juice beverages and water", what := "exempt from dual net-contents declaration requirement", cond := ["packaged in specified containers of 1-pint, 1-quart, 1/2-gallon"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "j", some 22⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/13/iii", some 34⟩, rules := [{ kind := .exemption, who := "specified fruit juice beverages and water", what := "exempt from requirement prohibiting expressing net contents as specified units", cond := ["in specified containers of 8- or 64-fluid-ounce capacity"], refs := [⟨UsLaw.Cfr.T21.«s101.7», "b/2", some 3⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/14", some 35⟩, rules := [{ kind := .exemption, who := "unit containers in retail food package", what := "exempt from business name, ingredients, and nutrition labeling regulations", cond := ["retail package conforms", "units not separated", "marked not for sale"], refs := [⟨UsLaw.Cfr.T21.«s1.24», "a/14/i", some 36⟩, ⟨UsLaw.Cfr.T21.«s1.24», "a/14/ii", some 37⟩, ⟨UsLaw.Cfr.T21.«s1.24», "a/14/iii", some 38⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/14/i", some 36⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/14/ii", some 37⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "a/14/iii", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.24», "b", some 39⟩, rules := [{ kind := .exemption, who := "liquid over-the-counter veterinary injectables", what := "exempt from net quantity U.S. gallon subdivisions and dual declaration", cond := ["net quantity expressed in metric at 68 °F"], refs := [⟨UsLaw.Cfr.T21.«s201.62», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s201.62», "j", some 21⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.24», "b", some 39⟩, rules := [{ kind := .exemption, who := "liquid over-the-counter veterinary injectables", what := "exempt from net quantity U.S. gallon subdivisions and dual declaration", cond := ["net quantity expressed in metric at 68 °F"], refs := [⟨UsLaw.Cfr.T21.«s201.62», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s201.62», "i", some 20⟩, ⟨UsLaw.Cfr.T21.«s201.62», "j", some 23⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "c", some 40⟩, rules := [{ kind := .exemption, who := "small package cosmetics", what := "exempt from net quantity and commodity declaration requirements", cond := ["under 1/4 ounce avoirdupois or 1/8 fluid ounce", "c/1 or c/2 met"], refs := [⟨UsLaw.Cfr.T21.«s1.24», "c/1", some 41⟩, ⟨UsLaw.Cfr.T21.«s1.24», "c/2", some 42⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "c/1", some 41⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.24», "c/2", some 42⟩, rules := [] }],
@@ -1487,13 +1508,13 @@ noncomputable def c_s1_276 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1.276», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Calendar day", what := "every day shown on the calendar", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.276», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Country from which the article originates", what := "FDA Country of Production", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.276», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Country from which the article is shipped", what := "country where food is loaded onto conveyance or mailed", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.276», "b/4", some 5⟩, rules := [{ kind := .definition, who := "FDA Country of Production", what := "country where natural food grown, or vessel registered, or US", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.276», "ii", some 6⟩, rules := [{ kind := .definition, who := "FDA Country of Production", what := "country where made, or vessel registered, or United States", quote := "" },
-        { kind := .definition, who := "Food", what := "meaning in section 201(f) except contact substances and pesticides", refs := [⟨UsLaw.Usc.T21.«s321», "f", some 7⟩, ⟨UsLaw.Cfr.T21.«s1.276», "ii/i/A", some 8⟩, ⟨UsLaw.Cfr.T21.«s1.276», "ii/i/B", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.276», "ii/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.276», "ii/i/A", some 8⟩, rules := [{ kind := .exemption, who := "Food", what := "food contact substances are excluded from food", refs := [⟨UsLaw.Usc.T21.«s348», "h/6", some 66⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.276», "ii/i/B", some 9⟩, rules := [{ kind := .exemption, who := "Food", what := "pesticides are excluded from food", refs := [⟨UsLaw.Usc.T7.«s136», "u", some 61⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.276», "ii/ii", some 10⟩, rules := [{ kind := .definition, who := "Full address", what := "street name, number, suite, city, province/state, mail code, country", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.276», "b/4", some 5⟩, rules := [{ kind := .definition, who := "FDA Country of Production", what := "country where natural food grown, or vessel registered, or US", quote := "" },
+        { kind := .definition, who := "FDA Country of Production", what := "country where made, or vessel registered, or United States", quote := "" },
+        { kind := .definition, who := "Food", what := "meaning in section 201(f) except contact substances and pesticides", refs := [⟨UsLaw.Usc.T21.«s321», "f", some 7⟩, ⟨UsLaw.Cfr.T21.«s1.276», "b/5/i/A", some 8⟩, ⟨UsLaw.Cfr.T21.«s1.276», "b/5/i/B", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.276», "b/5/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.276», "b/5/i/A", some 8⟩, rules := [{ kind := .exemption, who := "Food", what := "food contact substances are excluded from food", refs := [⟨UsLaw.Usc.T21.«s348», "h/6", some 66⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.276», "b/5/i/B", some 9⟩, rules := [{ kind := .exemption, who := "Food", what := "pesticides are excluded from food", refs := [⟨UsLaw.Usc.T7.«s136», "u", some 61⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.276», "b/5/ii", some 10⟩, rules := [{ kind := .definition, who := "Full address", what := "street name, number, suite, city, province/state, mail code, country", quote := "" },
         { kind := .definition, who := "Grower", what := "person growing and harvesting crops or raising animals", quote := "" },
         { kind := .definition, who := "International mail", what := "foreign national mail services, excluding private services lacking foreign contract", quote := "" },
         { kind := .definition, who := "Manufacturer", what := "last facility that manufactured or processed the food", refs := [⟨UsLaw.Cfr.T21.«s1.227», "", none⟩], quote := "" },
@@ -1504,7 +1525,7 @@ noncomputable def c_s1_276 : Coverage :=
         { kind := .definition, who := "Shipper", what := "owner, exporter, or person sending food by mail or carrier", quote := "" },
         { kind := .definition, who := "United States", what := "Customs territory of the United States, excluding the Territories", quote := "" },
         { kind := .definition, who := "You", what := "person submitting the prior notice, submitter, or transmitter", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s1_277 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s1.277»,
@@ -1675,7 +1696,7 @@ noncomputable def c_s1_283 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1.283», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.283», "a/1", some 1⟩, rules := [{ kind := .effect, who := "food", what := "subject to refusal of admission under section 801(m)(1)", cond := ["arrives at port of arrival", "no prior notice confirmed by FDA"], refs := [⟨UsLaw.Usc.T21.«s381», "m/1", some 92⟩], quote := "the food is subject to refusal" },
         { kind := .duty, who := "food custodian", what := "hold food within port of entry", cond := ["refused for lack of prior notice"], exc := ["immediately exported with CBP concurrence", "directed by CBP or FDA"], quote := "it must be held within the port" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.283», "ii", some 2⟩, rules := [{ kind := .effect, who := "food", what := "subject to refusal of admission under section 801(m)(1)", cond := ["prior notice determined inaccurate"], refs := [⟨UsLaw.Usc.T21.«s381», "m/1", some 92⟩], quote := "the food is subject to refusal of admission" },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.283», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "food", what := "subject to refusal of admission under section 801(m)(1)", cond := ["prior notice determined inaccurate"], refs := [⟨UsLaw.Usc.T21.«s381», "m/1", some 92⟩], quote := "the food is subject to refusal of admission" },
         { kind := .duty, who := "food custodian", what := "hold food within port of entry", cond := ["refused due to inaccurate prior notice"], exc := ["immediately exported with CBP concurrence", "directed by CBP or FDA"], quote := "it must be held within the port of entry" },
         { kind := .effect, who := "food", what := "subject to refusal of admission under section 801(m)(1)", cond := ["full prior notice time not elapsed"], exc := ["FDA already reviewed and advised CBP"], refs := [⟨UsLaw.Usc.T21.«s381», "m/1", some 92⟩], quote := "subject to refusal of admission under section 801(m)(1) of the act, unless" },
         { kind := .duty, who := "food custodian", what := "hold food within port of entry", cond := ["refused due to untimely prior notice"], exc := ["immediately exported with CBP concurrence", "directed by CBP or FDA"], quote := "refused due to untimely prior notice, unless" },
@@ -1694,7 +1715,7 @@ noncomputable def c_s1_283 : Coverage :=
         { kind := .effect, who := "accompanying food", what := "subject to refusal under section 801(m)(1)", cond := ["not personal use", "inadequate notice or no confirmation"], refs := [⟨UsLaw.Usc.T21.«s381», "m/1", some 92⟩], quote := "food is subject to refusal of admission" },
         { kind := .power, who := "FDA or CBP", what := "destroy food accompanying individual", cond := ["individual does not arrange holding or export"], quote := "FDA or CBP may destroy the article" },
         { kind := .duty, who := "submitter", what := "submit prior notice within 10 calendar days", cond := ["food refused under paragraph (a)(1)(i)", "not exported"], when := "within 10 calendar days of refusal", refs := [⟨UsLaw.Cfr.T21.«s1.283», "a/1", some 1⟩], quote := "prior notice must be submitted in accordance" },
-        { kind := .duty, who := "submitter", what := "cancel and resubmit prior notice within 10 calendar days", cond := ["food refused under paragraph (a)(1)(ii)", "not exported"], when := "within 10 calendar days of refusal", refs := [⟨UsLaw.Cfr.T21.«s1.283», "ii", some 2⟩], quote := "you must resubmit prior notice in accordance" },
+        { kind := .duty, who := "submitter", what := "cancel and resubmit prior notice within 10 calendar days", cond := ["food refused under paragraph (a)(1)(ii)", "not exported"], when := "within 10 calendar days of refusal", refs := [⟨UsLaw.Cfr.T21.«s1.283», "a/1/ii", some 3⟩], quote := "you must resubmit prior notice in accordance" },
         { kind := .permission, who := "interested party", what := "submit request for FDA review after refusal", cond := ["food refused under section 801(m)(1)"], refs := [⟨UsLaw.Usc.T21.«s381», "m/1", some 92⟩], quote := "request may be submitted asking FDA to" },
         { kind := .power, who := "carrier, submitter, importer, owner, or ultimate consignee", what := "submit review request", quote := "request may be submitted only by the" },
         { kind := .procedure, who := "requester", what := "submit written request by fax or email", quote := "request must be submitted in writing to" },
@@ -1708,7 +1729,7 @@ noncomputable def c_s1_283 : Coverage :=
         { kind := .prohibition, who := "person", what := "deliver refused food before FDA notice adequacy determined", refs := [⟨UsLaw.Usc.T21.«s381», "b", some 1⟩, ⟨UsLaw.Usc.T21.«s381», "m/1", some 92⟩], quote := "article of food refused under section 801(m)(1)" },
         { kind := .prohibition, who := "person", what := "transfer refused food from port or facility before notification", refs := [⟨UsLaw.Usc.T21.«s381», "m/1", some 92⟩], quote := "article may not be transferred by any" },
         { kind := .effect, who := "determination", what := "non-refusal determination does not grant admission under other laws", refs := [⟨UsLaw.Usc.T21.«s381», "m/1", some 92⟩], quote := "does not mean that it will be" }] }],
-    worded := [some 0, some 1, some 2] }
+    worded := [some 0, some 1, some 3] }
 
 noncomputable def c_s1_284 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s1.284»,
@@ -1735,12 +1756,12 @@ noncomputable def c_s1_285 : Coverage :=
         { kind := .prohibition, who := "person", what := "segregate held food without supervision", cond := ["FDA or CBP determines supervision necessary"], quote := "segregation must not take place without supervision" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.285», "e", some 6⟩, rules := [{ kind := .exemption, who := "FDA and CBP", what := "not liable for expenses resulting from hold", quote := "Neither FDA nor CBP will be liable" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.285», "f", some 7⟩, rules := [{ kind := .permission, who := "person", what := "export held food under CBP supervision", exc := ["seized or administratively detained"], refs := [⟨UsLaw.Usc.T21.«s381», "l", some 89⟩], quote := "may be exported with CBP concurrence" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.285», "g", some 8⟩, rules := [{ kind := .effect, who := "held food", what := "dealt with under general order regulations or sold/destroyed", cond := ["no registration, review request, or export occurred"], refs := [⟨UsLaw.Usc.T21.«s381», "l", some 89⟩, ⟨UsLaw.Cfr.T21.«s1.285», "h/i/1", some 11⟩, ⟨UsLaw.Cfr.T21.«s1.285», "j/1", some 15⟩, ⟨UsLaw.Cfr.T21.«s1.285», "f", some 7⟩], quote := "food shall be dealt with as set" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.285», "g", some 8⟩, rules := [{ kind := .effect, who := "held food", what := "dealt with under general order regulations or sold/destroyed", cond := ["no registration, review request, or export occurred"], refs := [⟨UsLaw.Usc.T21.«s381», "l", some 89⟩, ⟨UsLaw.Cfr.T21.«s1.285», "i/1", some 11⟩, ⟨UsLaw.Cfr.T21.«s1.285», "j/1", some 15⟩, ⟨UsLaw.Cfr.T21.«s1.285», "f", some 7⟩], quote := "food shall be dealt with as set" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.285», "h", some 9⟩, rules := [{ kind := .permission, who := "individual", what := "arrange to have food held at port or exported", cond := ["accompanying food under hold not for personal use"], refs := [⟨UsLaw.Usc.T21.«s350d», "", none⟩, ⟨UsLaw.Usc.T21.«s381», "l", some 89⟩], quote := "individual may arrange to have the food" },
         { kind := .power, who := "FDA or CBP", what := "destroy accompanying food under hold", cond := ["hold or export arrangements cannot be made"], quote := "article of food may be destroyed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.285», "h/i/1", some 11⟩, rules := [{ kind := .duty, who := "facility operator", what := "register and submit registration number within 30 calendar days", cond := ["food held under paragraph (b)"], when := "within 30 calendar days of notice", refs := [⟨UsLaw.Cfr.T21.«s1.285», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s1.285», "j/1", some 15⟩], quote := "valid registration number must be obtained and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.285», "h/i/2", some 12⟩, rules := [{ kind := .procedure, who := "submitter", what := "notify FDA Division of Food Defense Targeting in writing", quote := "notification must provide the name and contact" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.285», "h/i/3", some 13⟩, rules := [{ kind := .duty, who := "FDA", what := "notify submitter and CBP food no longer subject to hold", cond := ["FDA determines article no longer subject to hold"], refs := [⟨UsLaw.Usc.T21.«s381», "l", some 89⟩], quote := "it will notify the person who provided" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.285», "i/1", some 11⟩, rules := [{ kind := .duty, who := "facility operator", what := "register and submit registration number within 30 calendar days", cond := ["food held under paragraph (b)"], when := "within 30 calendar days of notice", refs := [⟨UsLaw.Cfr.T21.«s1.285», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s1.285», "j/1", some 15⟩], quote := "valid registration number must be obtained and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.285», "i/2", some 12⟩, rules := [{ kind := .procedure, who := "submitter", what := "notify FDA Division of Food Defense Targeting in writing", quote := "notification must provide the name and contact" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1.285», "i/3", some 13⟩, rules := [{ kind := .duty, who := "FDA", what := "notify submitter and CBP food no longer subject to hold", cond := ["FDA determines article no longer subject to hold"], refs := [⟨UsLaw.Usc.T21.«s381», "l", some 89⟩], quote := "it will notify the person who provided" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.285», "j/1", some 15⟩, rules := [{ kind := .permission, who := "interested party", what := "submit request for FDA review after hold", cond := ["food placed under hold under section 801(l)"], refs := [⟨UsLaw.Usc.T21.«s350d», "", none⟩, ⟨UsLaw.Usc.T21.«s381», "l", some 89⟩], quote := "request may be submitted asking FDA to" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.285», "j/2", some 16⟩, rules := [{ kind := .power, who := "carrier, submitter, importer, owner, or ultimate consignee", what := "submit review request", quote := "request may be submitted only by the" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1.285», "j/3", some 17⟩, rules := [{ kind := .procedure, who := "requester", what := "submit written review request by fax or email", quote := "request must be submitted in writing to" }] },
@@ -1950,40 +1971,11 @@ noncomputable def c_s1_362 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1.362», "", none⟩, rules := [{ kind := .exemption, who := "recipes, financial, pricing, personnel, research, and non-shipment sales data", what := "excluded from establishment and maintenance requirements under this subpart", refs := [⟨UsLaw.Cfr.T21.«s1.328», "", none⟩], quote := "does not extend to recipes for food" }] }],
     worded := [none] }
 
-noncomputable def c_s1_363 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s1.363»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s1.363», "a", some 0⟩, rules := [{ kind := .penalty, who := "a person failing to establish or maintain records", what := "commits a prohibited act under FD&C Act section 301", refs := [⟨UsLaw.Usc.T21.«s331», "", none⟩, ⟨UsLaw.Usc.T21.«s350c», "b", some 4⟩], quote := "is a prohibited act under section 301" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.363», "b", some 1⟩, rules := [{ kind := .penalty, who := "an agreeing nontransporter", what := "commits a prohibited act under FD&C Act section 301 for failure", refs := [⟨UsLaw.Usc.T21.«s331», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.352», "", none⟩], quote := "is a prohibited act under section 301" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.363», "c", some 2⟩, rules := [{ kind := .penalty, who := "a person failing to make records available", what := "commits a prohibited act under FD&C Act section 301", refs := [⟨UsLaw.Usc.T21.«s331», "", none⟩, ⟨UsLaw.Usc.T21.«s350c», "", none⟩, ⟨UsLaw.Usc.T21.«s374», "a", some 0⟩], quote := "is a prohibited act under section 301" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1_368 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s1.368»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s1.368», "", none⟩, rules := [{ kind := .effect, who := "general compliance date", what := "was December 9, 2005", when := "December 9, 2005", quote := "compliance date for the requirements in this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.368», "a", some 0⟩, rules := [{ kind := .effect, who := "small business compliance date", what := "was June 9, 2006", when := "June 9, 2006", quote := "compliance date for the requirements in this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1.368», "b", some 1⟩, rules := [{ kind := .effect, who := "very small business compliance date", what := "was December 11, 2006", when := "December 11, 2006", quote := "compliance date for the requirements in this subpart" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1_377 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s1.377»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s1.377», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "means the Federal Food, Drug, and Cosmetic Act", quote := "Act means the Federal Food, Drug, and" },
-        { kind := .definition, who := "Authorized FDA representative", what := "means an FDA Division Director or official senior to such director", quote := "Authorized FDA representative means an FDA Division" },
-        { kind := .definition, who := "Calendar day", what := "means every day shown on the calendar", quote := "Calendar day means every day shown" },
-        { kind := .definition, who := "Food", what := "has meaning in FD&C Act section 201(f)", refs := [⟨UsLaw.Usc.T21.«s321», "f", some 7⟩], quote := "Food has the meaning given in section" },
-        { kind := .definition, who := "Perishable food", what := "means non-preserved food adversely affected after 7 calendar days", amt := "7 calendar days", quote := "Perishable food means food that is not" },
-        { kind := .definition, who := "We", what := "means the U.S. Food and Drug Administration", quote := "We means the U.S. Food and" },
-        { kind := .definition, who := "Working day", what := "means Monday through Friday, excluding Federal holidays", quote := "Working day means any day from Monday" },
-        { kind := .definition, who := "You", what := "means person receiving detention order or representative", quote := "You means any person who received the" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s1_1, c_s1_101, c_s1_1101, c_s1_1102, c_s1_1103, c_s1_1107, c_s1_1108, c_s1_1109, c_s1_1110, c_s1_1113, c_s1_1114, c_s1_1115, c_s1_1116, c_s1_1117, c_s1_1119, c_s1_1120, c_s1_1121, c_s1_1122, c_s1_1123, c_s1_1124, c_s1_1125, c_s1_1130, c_s1_1131, c_s1_1138, c_s1_1139, c_s1_1140, c_s1_1141, c_s1_1142, c_s1_1147, c_s1_1149, c_s1_1150, c_s1_1151, c_s1_1152, c_s1_1153, c_s1_1154, c_s1_1159, c_s1_1160, c_s1_1161, c_s1_1162, c_s1_1171, c_s1_1173, c_s1_1174, c_s1_1199, c_s1_1200, c_s1_1300, c_s1_1305, c_s1_1310, c_s1_1315, c_s1_1320, c_s1_1325, c_s1_1330, c_s1_1335, c_s1_1340, c_s1_1345, c_s1_1350, c_s1_1360, c_s1_1365, c_s1_1370, c_s1_1375, c_s1_1380, c_s1_1385, c_s1_1390, c_s1_1395, c_s1_1400, c_s1_1405, c_s1_1410, c_s1_1415, c_s1_1420, c_s1_1425, c_s1_1430, c_s1_1435, c_s1_1440, c_s1_1445, c_s1_1450, c_s1_1455, c_s1_1460, c_s1_1465, c_s1_20, c_s1_21, c_s1_225, c_s1_226, c_s1_227, c_s1_23, c_s1_230, c_s1_231, c_s1_232, c_s1_233, c_s1_234, c_s1_235, c_s1_24, c_s1_240, c_s1_241, c_s1_242, c_s1_243, c_s1_245, c_s1_276, c_s1_277, c_s1_278, c_s1_279, c_s1_280, c_s1_281, c_s1_282, c_s1_283, c_s1_284, c_s1_285, c_s1_3, c_s1_326, c_s1_327, c_s1_328, c_s1_329, c_s1_330, c_s1_337, c_s1_345, c_s1_352, c_s1_360, c_s1_361, c_s1_362, c_s1_363, c_s1_368, c_s1_377]
+noncomputable def all : List Coverage := [c_p101_app_Appendix_C_to_Part_101, c_p101_app_Appendix_D_to_Part_101, c_p201_app_Appendix_A_to_Part_201, c_s1_1, c_s1_101, c_s1_1101, c_s1_1102, c_s1_1103, c_s1_1107, c_s1_1108, c_s1_1109, c_s1_1110, c_s1_1113, c_s1_1114, c_s1_1115, c_s1_1116, c_s1_1117, c_s1_1119, c_s1_1120, c_s1_1121, c_s1_1122, c_s1_1123, c_s1_1124, c_s1_1125, c_s1_1130, c_s1_1131, c_s1_1138, c_s1_1139, c_s1_1140, c_s1_1141, c_s1_1142, c_s1_1147, c_s1_1149, c_s1_1150, c_s1_1151, c_s1_1152, c_s1_1153, c_s1_1154, c_s1_1159, c_s1_1160, c_s1_1161, c_s1_1162, c_s1_1171, c_s1_1173, c_s1_1174, c_s1_1199, c_s1_1200, c_s1_1300, c_s1_1305, c_s1_1310, c_s1_1315, c_s1_1320, c_s1_1325, c_s1_1330, c_s1_1335, c_s1_1340, c_s1_1345, c_s1_1350, c_s1_1360, c_s1_1365, c_s1_1370, c_s1_1375, c_s1_1380, c_s1_1385, c_s1_1390, c_s1_1395, c_s1_1400, c_s1_1405, c_s1_1410, c_s1_1415, c_s1_1420, c_s1_1425, c_s1_1430, c_s1_1435, c_s1_1440, c_s1_1445, c_s1_1450, c_s1_1455, c_s1_1460, c_s1_1465, c_s1_20, c_s1_21, c_s1_225, c_s1_226, c_s1_227, c_s1_23, c_s1_230, c_s1_231, c_s1_232, c_s1_233, c_s1_234, c_s1_235, c_s1_24, c_s1_240, c_s1_241, c_s1_242, c_s1_243, c_s1_245, c_s1_276, c_s1_277, c_s1_278, c_s1_279, c_s1_280, c_s1_281, c_s1_282, c_s1_283, c_s1_284, c_s1_285, c_s1_3, c_s1_326, c_s1_327, c_s1_328, c_s1_329, c_s1_330, c_s1_337, c_s1_345, c_s1_352, c_s1_360, c_s1_361, c_s1_362]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1_1, c_s1_101, c_s1_1101, c_s1_1102, c_s1_1103, c_s1_1107, c_s1_1108, c_s1_1109, c_s1_1110, c_s1_1113, c_s1_1114, c_s1_1115, c_s1_1116, c_s1_1117, c_s1_1119, c_s1_1120, c_s1_1121, c_s1_1122, c_s1_1123, c_s1_1124, c_s1_1125, c_s1_1130, c_s1_1131, c_s1_1138, c_s1_1139, c_s1_1140, c_s1_1141, c_s1_1142, c_s1_1147, c_s1_1149, c_s1_1150, c_s1_1151, c_s1_1152].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_p101_app_Appendix_C_to_Part_101, c_p101_app_Appendix_D_to_Part_101, c_p201_app_Appendix_A_to_Part_201, c_s1_1, c_s1_101, c_s1_1101, c_s1_1102, c_s1_1103, c_s1_1107, c_s1_1108, c_s1_1109, c_s1_1110, c_s1_1113, c_s1_1114, c_s1_1115, c_s1_1116, c_s1_1117, c_s1_1119, c_s1_1120, c_s1_1121, c_s1_1122, c_s1_1123, c_s1_1124, c_s1_1125, c_s1_1130, c_s1_1131, c_s1_1138, c_s1_1139, c_s1_1140, c_s1_1141, c_s1_1142, c_s1_1147, c_s1_1149, c_s1_1150, c_s1_1151, c_s1_1152].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s1_1153, c_s1_1154, c_s1_1159, c_s1_1160, c_s1_1161, c_s1_1162, c_s1_1171, c_s1_1173, c_s1_1174, c_s1_1199, c_s1_1200, c_s1_1300, c_s1_1305, c_s1_1310, c_s1_1315, c_s1_1320, c_s1_1325, c_s1_1330, c_s1_1335, c_s1_1340, c_s1_1345, c_s1_1350, c_s1_1360, c_s1_1365, c_s1_1370, c_s1_1375, c_s1_1380, c_s1_1385, c_s1_1390, c_s1_1395, c_s1_1400, c_s1_1405, c_s1_1410, c_s1_1415].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s1_1420, c_s1_1425, c_s1_1430, c_s1_1435, c_s1_1440, c_s1_1445, c_s1_1450, c_s1_1455, c_s1_1460, c_s1_1465, c_s1_20, c_s1_21, c_s1_225, c_s1_226, c_s1_227, c_s1_23, c_s1_230, c_s1_231, c_s1_232, c_s1_233, c_s1_234, c_s1_235, c_s1_24, c_s1_240, c_s1_241, c_s1_242, c_s1_243, c_s1_245, c_s1_276, c_s1_277, c_s1_278, c_s1_279, c_s1_280, c_s1_281].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s1_282, c_s1_283, c_s1_284, c_s1_285, c_s1_3, c_s1_326, c_s1_327, c_s1_328, c_s1_329, c_s1_330, c_s1_337, c_s1_345, c_s1_352, c_s1_360, c_s1_361, c_s1_362, c_s1_363, c_s1_368, c_s1_377].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s1_282, c_s1_283, c_s1_284, c_s1_285, c_s1_3, c_s1_326, c_s1_327, c_s1_328, c_s1_329, c_s1_330, c_s1_337, c_s1_345, c_s1_352, c_s1_360, c_s1_361, c_s1_362].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T21.N0

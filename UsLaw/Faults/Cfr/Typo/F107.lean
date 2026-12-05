@@ -1,13 +1,12 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T5.S0
-import UsLaw.Cfr.T5.S1
-import UsLaw.Cfr.T5.S14
-import UsLaw.Cfr.T5.S15
-import UsLaw.Cfr.T5.S16
-import UsLaw.Cfr.T5.S2
+import UsLaw.Cfr.T5.S10
 import UsLaw.Cfr.T5.S3
 import UsLaw.Cfr.T5.S4
 import UsLaw.Cfr.T5.S5
+import UsLaw.Cfr.T5.S6
+import UsLaw.Cfr.T5.S7
+import UsLaw.Cfr.T5.S8
+import UsLaw.Cfr.T5.S9
 
 namespace UsLaw.Faults.Cfr.Typo.F107
 open UsLaw
@@ -21,7 +20,7 @@ noncomputable def f_53a44df60ba1 : Fault := { id := "53a44df60ba1", kind := .typ
 /-- /us/cfr/t5/s185.147/c: Paragraph (c) begins with an uncapitalized "the" instead of "The". -/
 noncomputable def f_01a8af74c61c : Fault := { id := "01a8af74c61c", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s185.147», "c", some 2⟩, words := "the statute of limitations may", evidence := .reading "the statute of limitations may" "Paragraph (c) begins with an uncapitalized \"the\" instead of \"The\".", note := "Paragraph (c) begins with an uncapitalized \"the\" instead of \"The\"." }
 /-- /us/cfr/t5/s213.3202/m/2: Cross-reference "paragraph (m)(l)" uses lowercase letter "l" instead of numeral "1". -/
-noncomputable def f_bcde25aa241a : Fault := { id := "bcde25aa241a", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s213.3202», "m/2", some 8⟩, words := "under paragraph (m)(l)", evidence := .reading "under paragraph (m)(l)" "Cross-reference \"paragraph (m)(l)\" uses lowercase letter \"l\" instead of numeral \"1\".", note := "Cross-reference \"paragraph (m)(l)\" uses lowercase letter \"l\" instead of numeral \"1\"." }
+noncomputable def f_bcde25aa241a : Fault := { id := "bcde25aa241a", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s213.3202», "m/2", some 17⟩, words := "under paragraph (m)(l)", evidence := .reading "under paragraph (m)(l)" "Cross-reference \"paragraph (m)(l)\" uses lowercase letter \"l\" instead of numeral \"1\".", note := "Cross-reference \"paragraph (m)(l)\" uses lowercase letter \"l\" instead of numeral \"1\"." }
 /-- /us/cfr/t5/s213.3302/b: Missing verb "be" between "should" and "reasonable". -/
 noncomputable def f_21bfcf086ba5 : Fault := { id := "21bfcf086ba5", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s213.3302», "b", some 1⟩, words := "positions should reasonable in light of", evidence := .reading "positions should reasonable in light of" "Missing verb \"be\" between \"should\" and \"reasonable\".", note := "Missing verb \"be\" between \"should\" and \"reasonable\"." }
 /-- /us/cfr/t5/s214.402/c/2/i: Stray comma between "impartiality" and "of the Government". -/
@@ -74,22 +73,22 @@ noncomputable def f_a7c2ac2b08c0 : Fault := { id := "a7c2ac2b08c0", kind := .typ
 noncomputable def f_835a54c2c91e : Fault := { id := "835a54c2c91e", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s297.207», "c/1", some 3⟩, words := "adminstrative", evidence := .reading "adminstrative" "'adminstrative' is a clear misspelling of 'administrative'.", note := "'adminstrative' is a clear misspelling of 'administrative'." }
 /-- /us/cfr/t5/s297.403/b/3: 'purpose' is an obvious typographical error for 'person'. -/
 noncomputable def f_6b9d53e8d348 : Fault := { id := "6b9d53e8d348", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s297.403», "b/3", some 6⟩, words := "purpose, agency, or other entity", evidence := .reading "purpose, agency, or other entity" "'purpose' is an obvious typographical error for 'person'.", note := "'purpose' is an obvious typographical error for 'person'." }
-/-- /us/cfr/t5/s297.501/b/vii: 'confidentialty' is a clear misspelling of 'confidentiality'. -/
-noncomputable def f_489108b3c589 : Fault := { id := "489108b3c589", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s297.501», "b/vii", some 8⟩, words := "promises of confidentialty should the data", evidence := .reading "promises of confidentialty should the data" "'confidentialty' is a clear misspelling of 'confidentiality'.", note := "'confidentialty' is a clear misspelling of 'confidentiality'." }
-/-- /us/cfr/t5/s297.501/ii: 'examing' is a clear misspelling of 'examining'. -/
-noncomputable def f_869c6a953490 : Fault := { id := "869c6a953490", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s297.501», "ii", some 9⟩, words := "testing or examing process", evidence := .reading "testing or examing process" "'examing' is a clear misspelling of 'examining'.", note := "'examing' is a clear misspelling of 'examining'." }
-/-- /us/cfr/t5/s297.501/ii/A: 'suh' is a clear misspelling of 'such'. -/
-noncomputable def f_853a86d19f19 : Fault := { id := "853a86d19f19", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s297.501», "ii/A", some 10⟩, words := "access to and amendment of suh", evidence := .reading "access to and amendment of suh" "'suh' is a clear misspelling of 'such'.", note := "'suh' is a clear misspelling of 'such'." }
-/-- /us/cfr/t5/s297.501/ii/B: "othe" is a clear typographical error for "other". -/
-noncomputable def f_dc4427e784c5 : Fault := { id := "dc4427e784c5", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s297.501», "ii/B", some 11⟩, words := "law enforcement purposes othe than material", evidence := .reading "law enforcement purposes othe than material" "\"othe\" is a clear typographical error for \"other\".", note := "\"othe\" is a clear typographical error for \"other\"." }
-/-- /us/cfr/t5/s297.501/ii/G/ii: "amended" is a wrong word form; it should be "amendment". -/
-noncomputable def f_d9a59eb90aea : Fault := { id := "d9a59eb90aea", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s297.501», "ii/G/ii", some 18⟩, words := "data subject's access to or amended of", evidence := .reading "data subject's access to or amended of" "\"amended\" is a wrong word form; it should be \"amendment\".", note := "\"amended\" is a wrong word form; it should be \"amendment\"." }
+/-- /us/cfr/t5/s297.501/b/1/vii: 'confidentialty' is a clear misspelling of 'confidentiality'. -/
+noncomputable def f_489108b3c589 : Fault := { id := "489108b3c589", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s297.501», "b/1/vii", some 9⟩, words := "promises of confidentialty should the data", evidence := .reading "promises of confidentialty should the data" "'confidentialty' is a clear misspelling of 'confidentiality'.", note := "'confidentialty' is a clear misspelling of 'confidentiality'." }
+/-- /us/cfr/t5/s297.501/b/2/ii: 'examing' is a clear misspelling of 'examining'. -/
+noncomputable def f_869c6a953490 : Fault := { id := "869c6a953490", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s297.501», "b/2/ii", some 12⟩, words := "testing or examing process", evidence := .reading "testing or examing process" "'examing' is a clear misspelling of 'examining'.", note := "'examing' is a clear misspelling of 'examining'." }
+/-- /us/cfr/t5/s297.501/b/3/ii/A: 'suh' is a clear misspelling of 'such'. -/
+noncomputable def f_853a86d19f19 : Fault := { id := "853a86d19f19", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s297.501», "b/3/ii/A", some 16⟩, words := "access to and amendment of suh", evidence := .reading "access to and amendment of suh" "'suh' is a clear misspelling of 'such'.", note := "'suh' is a clear misspelling of 'such'." }
+/-- /us/cfr/t5/s297.501/b/3/ii/B: "othe" is a clear typographical error for "other". -/
+noncomputable def f_dc4427e784c5 : Fault := { id := "dc4427e784c5", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s297.501», "b/3/ii/B", some 17⟩, words := "law enforcement purposes othe than material", evidence := .reading "law enforcement purposes othe than material" "\"othe\" is a clear typographical error for \"other\".", note := "\"othe\" is a clear typographical error for \"other\"." }
+/-- /us/cfr/t5/s297.501/b/5/ii: "amended" is a wrong word form; it should be "amendment". -/
+noncomputable def f_d9a59eb90aea : Fault := { id := "d9a59eb90aea", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s297.501», "b/5/ii", some 26⟩, words := "data subject's access to or amended of", evidence := .reading "data subject's access to or amended of" "\"amended\" is a wrong word form; it should be \"amendment\".", note := "\"amended\" is a wrong word form; it should be \"amendment\"." }
 /-- /us/cfr/t5/s304.102/f: "Intemittent" is a misspelling of "Intermittent". -/
 noncomputable def f_f16e4ee1fb5b : Fault := { id := "f16e4ee1fb5b", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s304.102», "f", some 5⟩, words := "Intemittent employment, as defined in", evidence := .reading "Intemittent employment, as defined in" "\"Intemittent\" is a misspelling of \"Intermittent\".", note := "\"Intemittent\" is a misspelling of \"Intermittent\"." }
 /-- /us/cfr/t5/s315.201/b/1/xvii: Clause (xviii) is a verbatim duplicate of clause (xvii) immediately preceding it. -/
 noncomputable def f_773e180d99d7 : Fault := { id := "773e180d99d7", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s315.201», "b/1/xvii", some 19⟩, words := "and (xviii) The date of a time-limited", evidence := .reading "and (xviii) The date of a time-limited" "Clause (xviii) is a verbatim duplicate of clause (xvii) immediately preceding it.", note := "Clause (xviii) is a verbatim duplicate of clause (xvii) immediately preceding it." }
-/-- /us/cfr/t5/s315.603/ii/iv: "statisfactory" is a misspelling of "satisfactory". -/
-noncomputable def f_0f8c26f653db : Fault := { id := "0f8c26f653db", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s315.603», "ii/iv", some 10⟩, words := "6 months of statisfactory service", evidence := .reading "6 months of statisfactory service" "\"statisfactory\" is a misspelling of \"satisfactory\".", note := "\"statisfactory\" is a misspelling of \"satisfactory\"." }
+/-- /us/cfr/t5/s315.603/a/3/iv: "statisfactory" is a misspelling of "satisfactory". -/
+noncomputable def f_0f8c26f653db : Fault := { id := "0f8c26f653db", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s315.603», "a/3/iv", some 13⟩, words := "6 months of statisfactory service", evidence := .reading "6 months of statisfactory service" "\"statisfactory\" is a misspelling of \"satisfactory\".", note := "\"statisfactory\" is a misspelling of \"satisfactory\"." }
 /-- /us/cfr/t5/s315.608/e/4/ii: Unmatched extra closing parenthesis at the end of "213.3106(d)(1))". -/
 noncomputable def f_8dd87ab36334 : Fault := { id := "8dd87ab36334", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s315.608», "e/4/ii", some 18⟩, words := "Schedule A 213.3106(b)(1), 213.3106(b)(6), or 213.3106(d)(1))", evidence := .reading "Schedule A 213.3106(b)(1), 213.3106(b)(6), or 213.3106(d)(1))" "Unmatched extra closing parenthesis at the end of \"213.3106(d)(1))\".", note := "Unmatched extra closing parenthesis at the end of \"213.3106(d)(1))\"." }
 /-- /us/cfr/t5/s315.614/e/5: "protentional" is a misspelling of "potential". -/
@@ -98,16 +97,16 @@ noncomputable def f_2c3325f8ea10 : Fault := { id := "2c3325f8ea10", kind := .typ
 noncomputable def f_043a5c8da6fe : Fault := { id := "043a5c8da6fe", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s315.710», "b", some 1⟩, words := "§ 213.3202(1) of this chapter", evidence := .reading "§ 213.3202(1) of this chapter" "Paragraph (b) cites § 213.3202(1) using numeral 1 instead of lowercase letter l, as correctly cited in paragraph (c)(2).", note := "Paragraph (b) cites § 213.3202(1) using numeral 1 instead of lowercase letter l, as correctly cited in paragraph (c)(2)." }
 /-- /us/cfr/t5/s315.711/a/1: Cites 5 CFR 213.3102(11) using numerals 11 instead of lowercase letters ll for the Schedule A paragraph. -/
 noncomputable def f_c7680d5867e9 : Fault := { id := "c7680d5867e9", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s315.711», "a/1", some 1⟩, words := "5 CFR 213.3102(11)", evidence := .reading "5 CFR 213.3102(11)" "Cites 5 CFR 213.3102(11) using numerals 11 instead of lowercase letters ll for the Schedule A paragraph.", note := "Cites 5 CFR 213.3102(11) using numerals 11 instead of lowercase letters ll for the Schedule A paragraph." }
-/-- /us/cfr/t5/s317.302/d/vi: "statment" is a misspelling of "statement". -/
-noncomputable def f_38b68ba338b8 : Fault := { id := "38b68ba338b8", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s317.302», "d/vi", some 18⟩, words := "A statment that the employee must submit", evidence := .reading "A statment that the employee must submit" "\"statment\" is a misspelling of \"statement\".", note := "\"statment\" is a misspelling of \"statement\"." }
+/-- /us/cfr/t5/s317.302/d/1/vi: "statment" is a misspelling of "statement". -/
+noncomputable def f_38b68ba338b8 : Fault := { id := "38b68ba338b8", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s317.302», "d/1/vi", some 26⟩, words := "A statment that the employee must submit", evidence := .reading "A statment that the employee must submit" "\"statment\" is a misspelling of \"statement\".", note := "\"statment\" is a misspelling of \"statement\"." }
 /-- /us/cfr/t5/s330.102: Missing words before 'veterans' preference entitlements' make the sentence read as acting 'without regard to' veterans' preference. -/
 noncomputable def f_8686b786ea7c : Fault := { id := "8686b786ea7c", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s330.102», "", none⟩, words := "marital status, or race, and veterans' preference", evidence := .reading "marital status, or race, and veterans' preference" "Missing words before 'veterans' preference entitlements' make the sentence read as acting 'without regard to' veterans' preference.", note := "Missing words before 'veterans' preference entitlements' make the sentence read as acting 'without regard to' veterans' preference." }
 /-- /us/cfr/t5/s3301.102/c: The heading uses 'effecting' instead of 'affecting'. -/
 noncomputable def f_1293117109ab : Fault := { id := "1293117109ab", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s3301.102», "c", some 2⟩, words := "matter effecting prospective employers", evidence := .reading "matter effecting prospective employers" "The heading uses 'effecting' instead of 'affecting'.", note := "The heading uses 'effecting' instead of 'affecting'." }
 /-- /us/cfr/t5/s332.405/a/2: "skills(s)" is a typographical error for "skill(s)". -/
 noncomputable def f_740adf438a4a : Fault := { id := "740adf438a4a", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s332.405», "a/2", some 2⟩, words := "documented lack of a specific skills(s)", evidence := .reading "documented lack of a specific skills(s)" "\"skills(s)\" is a typographical error for \"skill(s)\".", note := "\"skills(s)\" is a typographical error for \"skill(s)\"." }
-/-- /us/cfr/t5/s335.103/ii/d: "appeal of OPM" uses the wrong preposition; it clearly means "appeal to OPM". -/
-noncomputable def f_993d77d657fa : Fault := { id := "993d77d657fa", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s335.103», "ii/d", some 19⟩, words := "no right of appeal of OPM", evidence := .reading "no right of appeal of OPM" "\"appeal of OPM\" uses the wrong preposition; it clearly means \"appeal to OPM\".", note := "\"appeal of OPM\" uses the wrong preposition; it clearly means \"appeal to OPM\"." }
+/-- /us/cfr/t5/s335.103/d: "appeal of OPM" uses the wrong preposition; it clearly means "appeal to OPM". -/
+noncomputable def f_993d77d657fa : Fault := { id := "993d77d657fa", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s335.103», "d", some 28⟩, words := "no right of appeal of OPM", evidence := .reading "no right of appeal of OPM" "\"appeal of OPM\" uses the wrong preposition; it clearly means \"appeal to OPM\".", note := "\"appeal of OPM\" uses the wrong preposition; it clearly means \"appeal to OPM\"." }
 /-- /us/cfr/t5/s340.101: Extra 'of' after 'user' breaks the grammar of the sentence. -/
 noncomputable def f_40ce88b13a94 : Fault := { id := "40ce88b13a94", kind := .typo, site := ⟨UsLaw.Cfr.T5.«s340.101», "", none⟩, words := "This subpart incorporates for the benefit of the user of the principal statutory", evidence := .reading "This subpart incorporates for the benefit of the user of the principal statutory" "Extra 'of' after 'user' breaks the grammar of the sentence.", note := "Extra 'of' after 'user' breaks the grammar of the sentence." }
 /-- /us/cfr/t5/s340.101: Quotes '§ 340.101' instead of statutory section '§ 3405' between §§ 3404 and 3407. -/

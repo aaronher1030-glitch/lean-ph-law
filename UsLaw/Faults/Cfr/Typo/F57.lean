@@ -1,36 +1,10 @@
 import UsLaw.Kernel.Fault
 import UsLaw.Cfr.T4.S0
-import UsLaw.Cfr.T40.S10
-import UsLaw.Cfr.T40.S11
-import UsLaw.Cfr.T40.S12
-import UsLaw.Cfr.T40.S14
-import UsLaw.Cfr.T40.S15
-import UsLaw.Cfr.T40.S16
-import UsLaw.Cfr.T40.S17
-import UsLaw.Cfr.T40.S18
-import UsLaw.Cfr.T40.S22
-import UsLaw.Cfr.T40.S23
-import UsLaw.Cfr.T40.S24
-import UsLaw.Cfr.T40.S25
-import UsLaw.Cfr.T40.S26
-import UsLaw.Cfr.T40.S27
-import UsLaw.Cfr.T40.S28
-import UsLaw.Cfr.T40.S29
-import UsLaw.Cfr.T40.S30
-import UsLaw.Cfr.T40.S42
-import UsLaw.Cfr.T40.S43
-import UsLaw.Cfr.T40.S5
-import UsLaw.Cfr.T40.S50
-import UsLaw.Cfr.T40.S51
-import UsLaw.Cfr.T40.S55
-import UsLaw.Cfr.T40.S56
-import UsLaw.Cfr.T40.S58
-import UsLaw.Cfr.T40.S6
-import UsLaw.Cfr.T40.S64
-import UsLaw.Cfr.T40.S66
-import UsLaw.Cfr.T40.S68
-import UsLaw.Cfr.T40.S69
-import UsLaw.Cfr.T40.S85
+import UsLaw.Cfr.T40.A0
+import UsLaw.Cfr.T40.A1
+import UsLaw.Cfr.T40.A2
+import UsLaw.Cfr.T40.A3
+import UsLaw.Cfr.T40.A4
 
 namespace UsLaw.Faults.Cfr.Typo.F57
 open UsLaw
@@ -62,7 +36,7 @@ noncomputable def f_ac4cabcef945 : Fault := { id := "ac4cabcef945", kind := .typ
 /-- /us/cfr/t40/p132/app-Tables-to-Part-132/b: Table 2(b) footnote c erroneously gives the acute CMCt formula with mA and bA instead of the chronic CCCt formula with mc and bc. -/
 noncomputable def f_aab8f9c29852 : Fault := { id := "aab8f9c29852", kind := .typo, site := ⟨UsLaw.Cfr.T40.«p132/app-Tables-to-Part-132», "b", some 1⟩, words := "c CMCt = exp {mA[pH] + bA}.", evidence := .reading "c CMCt = exp {mA[pH] + bA}." "Table 2(b) footnote c erroneously gives the acute CMCt formula with mA and bA instead of the chronic CCCt formula with mc and bc.", note := "Table 2(b) footnote c erroneously gives the acute CMCt formula with mA and bA instead of the chronic CCCt formula with mc and bc." }
 /-- /us/cfr/t40/p136/app-Appendix-B-to-Part-136/3/d: The phrase 'and the restart the ongoing data collection' contains an extraneous 'the' before 'restart'. -/
-noncomputable def f_b271c7c8be8b : Fault := { id := "b271c7c8be8b", kind := .typo, site := ⟨UsLaw.Cfr.T40.«p136/app-Appendix-B-to-Part-136», "3/d", some 24⟩, words := "and the restart the ongoing data", evidence := .reading "and the restart the ongoing data" "The phrase 'and the restart the ongoing data collection' contains an extraneous 'the' before 'restart'.", note := "The phrase 'and the restart the ongoing data collection' contains an extraneous 'the' before 'restart'." }
+noncomputable def f_b271c7c8be8b : Fault := { id := "b271c7c8be8b", kind := .typo, site := ⟨UsLaw.Cfr.T40.«p136/app-Appendix-B-to-Part-136», "3/d", some 29⟩, words := "and the restart the ongoing data", evidence := .reading "and the restart the ongoing data" "The phrase 'and the restart the ongoing data collection' contains an extraneous 'the' before 'restart'.", note := "The phrase 'and the restart the ongoing data collection' contains an extraneous 'the' before 'restart'." }
 /-- /us/cfr/t40/p136/app-Appendix-C-to-Part-136: The analyte table lists Cerium with symbol (Cr) instead of (Ce), duplicating Chromium's symbol. -/
 noncomputable def f_95adb3ce382a : Fault := { id := "95adb3ce382a", kind := .typo, site := ⟨UsLaw.Cfr.T40.«p136/app-Appendix-C-to-Part-136», "", none⟩, words := "Cerium a (Cr) 7440-45-1", evidence := .reading "Cerium a (Cr) 7440-45-1" "The analyte table lists Cerium with symbol (Cr) instead of (Ce), duplicating Chromium's symbol.", note := "The analyte table lists Cerium with symbol (Cr) instead of (Ce), duplicating Chromium's symbol." }
 /-- /us/cfr/t40/p141/app-Appendix-A-to-Subpart-O-of-Part-141: Superfluous word 'of' in 'drink water of containing bromate'. -/
@@ -73,8 +47,8 @@ noncomputable def f_a53a618c7fb7 : Fault := { id := "a53a618c7fb7", kind := .typ
 noncomputable def f_38422aa57567 : Fault := { id := "38422aa57567", kind := .typo, site := ⟨UsLaw.Cfr.T40.«p192/app-Table-1-to-Subpart-A-of-Part-192», "", none⟩, words := "gamma insomer", evidence := .reading "gamma insomer" "'insomer' is a typographical error for 'isomer'.", note := "'insomer' is a typographical error for 'isomer'." }
 /-- /us/cfr/t40/p197/app-Appendix-A-to-Part-197: The word 'equivalent' is erroneously doubled in 'committed equivalent dose equivalent'. -/
 noncomputable def f_087a7473ebdf : Fault := { id := "087a7473ebdf", kind := .typo, site := ⟨UsLaw.Cfr.T40.«p197/app-Appendix-A-to-Part-197», "", none⟩, words := "committed equivalent dose equivalent", evidence := .reading "committed equivalent dose equivalent" "The word 'equivalent' is erroneously doubled in 'committed equivalent dose equivalent'.", note := "The word 'equivalent' is erroneously doubled in 'committed equivalent dose equivalent'." }
-/-- /us/cfr/t40/p205/app-Appendix-I-to-Subparts-D-E-of-Part-205/ii: The subdivision is capitalized as (b)(1)(i)(C), not lowercase (b)(1)(i)(c). -/
-noncomputable def f_99cd84503fce : Fault := { id := "99cd84503fce", kind := .typo, site := ⟨UsLaw.Cfr.T40.«p205/app-Appendix-I-to-Subparts-D-E-of-Part-205», "ii", some 66⟩, words := "paragraph (b)(1)(i)(c).", evidence := .reading "paragraph (b)(1)(i)(c)." "The subdivision is capitalized as (b)(1)(i)(C), not lowercase (b)(1)(i)(c).", note := "The subdivision is capitalized as (b)(1)(i)(C), not lowercase (b)(1)(i)(c)." }
+/-- /us/cfr/t40/p205/app-Appendix-I-to-Subparts-D-E-of-Part-205/i: The subdivision is capitalized as (b)(1)(i)(C), not lowercase (b)(1)(i)(c). -/
+noncomputable def f_99cd84503fce : Fault := { id := "99cd84503fce", kind := .typo, site := ⟨UsLaw.Cfr.T40.«p205/app-Appendix-I-to-Subparts-D-E-of-Part-205», "i", some 65⟩, words := "paragraph (b)(1)(i)(c).", evidence := .reading "paragraph (b)(1)(i)(c)." "The subdivision is capitalized as (b)(1)(i)(C), not lowercase (b)(1)(i)(c).", note := "The subdivision is capitalized as (b)(1)(i)(C), not lowercase (b)(1)(i)(c)." }
 /-- /us/cfr/t40/p265/app-Appendix-V-to-Part-265: 'Hyphochlorites' is a typographical error for 'Hypochlorites'. -/
 noncomputable def f_0630be36449a : Fault := { id := "0630be36449a", kind := .typo, site := ⟨UsLaw.Cfr.T40.«p265/app-Appendix-V-to-Part-265», "", none⟩, words := "Hyphochlorites Other flammable and", evidence := .reading "Hyphochlorites Other flammable and" "'Hyphochlorites' is a typographical error for 'Hypochlorites'.", note := "'Hyphochlorites' is a typographical error for 'Hypochlorites'." }
 /-- /us/cfr/t40/p268/app-Appendix-VIII-to-Part-268: Footnote c cites '40 CFR 144.6(e) and 14.6(e)' for Class V injection wells; '14.6(e)' is a typographical error. -/
@@ -100,7 +74,7 @@ noncomputable def f_18b90153a632 : Fault := { id := "18b90153a632", kind := .typ
 /-- /us/cfr/t40/p50/app-Appendix-P-to-Part-50/b: Typographical error using 'then' instead of 'than' in 'less then the level'. -/
 noncomputable def f_7dabe5e20ddc : Fault := { id := "7dabe5e20ddc", kind := .typo, site := ⟨UsLaw.Cfr.T40.«p50/app-Appendix-P-to-Part-50», "b", some 1⟩, words := "assumed less then the level", evidence := .reading "assumed less then the level" "Typographical error using 'then' instead of 'than' in 'less then the level'.", note := "Typographical error using 'then' instead of 'than' in 'less then the level'." }
 /-- /us/cfr/t40/p51/app-Appendix-A-to-Subpart-S-of-Part-51/d/2: Paragraph (d)(2)(B) omits the numeric value before '—ppm propane'. -/
-noncomputable def f_5236f7a52562 : Fault := { id := "5236f7a52562", kind := .typo, site := ⟨UsLaw.Cfr.T40.«p51/app-Appendix-A-to-Subpart-S-of-Part-51», "d/2", some 5⟩, words := "(B) —ppm propane 0.0—% carbon", evidence := .reading "(B) —ppm propane 0.0—% carbon" "Paragraph (d)(2)(B) omits the numeric value before '—ppm propane'.", note := "Paragraph (d)(2)(B) omits the numeric value before '—ppm propane'." }
+noncomputable def f_5236f7a52562 : Fault := { id := "5236f7a52562", kind := .typo, site := ⟨UsLaw.Cfr.T40.«p51/app-Appendix-A-to-Subpart-S-of-Part-51», "d/2", some 8⟩, words := "(B) —ppm propane 0.0—% carbon", evidence := .reading "(B) —ppm propane 0.0—% carbon" "Paragraph (d)(2)(B) omits the numeric value before '—ppm propane'.", note := "Paragraph (d)(2)(B) omits the numeric value before '—ppm propane'." }
 /-- /us/cfr/t40/p52/app-Appendix-D-to-Part-52: Table I uses '≤168 hours minimum', contradicting 'minimum' and the 168-hour operational period in 1.8 and 5.2.2. -/
 noncomputable def f_f51c108fcf6f : Fault := { id := "f51c108fcf6f", kind := .typo, site := ⟨UsLaw.Cfr.T40.«p52/app-Appendix-D-to-Part-52», "", none⟩, words := "Operational Period ≤168 hours minimum.", evidence := .reading "Operational Period ≤168 hours minimum." "Table I uses '≤168 hours minimum', contradicting 'minimum' and the 168-hour operational period in 1.8 and 5.2.2.", note := "Table I uses '≤168 hours minimum', contradicting 'minimum' and the 168-hour operational period in 1.8 and 5.2.2." }
 /-- /us/cfr/t40/p52/app-Appendix-D-to-Part-52: Section 3.1 contains the grammatical typo 'a known concentrations' instead of 'known concentrations' or 'a known concentration'. -/

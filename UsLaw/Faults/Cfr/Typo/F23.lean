@@ -1,20 +1,17 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T21.S16
-import UsLaw.Cfr.T21.S17
 import UsLaw.Cfr.T21.S18
 import UsLaw.Cfr.T21.S19
-import UsLaw.Cfr.T21.S2
 import UsLaw.Cfr.T21.S20
 import UsLaw.Cfr.T21.S21
 import UsLaw.Cfr.T21.S22
 import UsLaw.Cfr.T21.S23
 import UsLaw.Cfr.T21.S24
 import UsLaw.Cfr.T21.S25
-import UsLaw.Cfr.T21.S3
-import UsLaw.Cfr.T22.S2
-import UsLaw.Cfr.T22.S7
-import UsLaw.Cfr.T22.S8
-import UsLaw.Cfr.T22.S9
+import UsLaw.Cfr.T21.S26
+import UsLaw.Cfr.T21.S27
+import UsLaw.Cfr.T21.S28
+import UsLaw.Cfr.T22.A0
+import UsLaw.Cfr.T22.S0
 
 namespace UsLaw.Faults.Cfr.Typo.F23
 open UsLaw
@@ -68,7 +65,7 @@ noncomputable def f_f013b8dd8240 : Fault := { id := "f013b8dd8240", kind := .typ
 /-- /us/cfr/t21/s862.1110/a: 'if used in' is a drafting error for 'are used in', leaving the sentence without a main verb. -/
 noncomputable def f_302c1a45c8a4 : Fault := { id := "302c1a45c8a4", kind := .typo, site := ⟨UsLaw.Cfr.T21.«s862.1110», "a", some 0⟩, words := "red blood cells, if used in", evidence := .reading "red blood cells, if used in" "'if used in' is a drafting error for 'are used in', leaving the sentence without a main verb.", note := "'if used in' is a drafting error for 'are used in', leaving the sentence without a main verb." }
 /-- /us/cfr/t21/s862.1155/b: 'goadotropin' is a typographical error for 'gonadotropin'. -/
-noncomputable def f_e9eb5b55f639 : Fault := { id := "e9eb5b55f639", kind := .typo, site := ⟨UsLaw.Cfr.T21.«s862.1155», "b", some 1⟩, words := "A human chorionic goadotropin (HCG)", evidence := .reading "A human chorionic goadotropin (HCG)" "'goadotropin' is a typographical error for 'gonadotropin'.", note := "'goadotropin' is a typographical error for 'gonadotropin'." }
+noncomputable def f_e9eb5b55f639 : Fault := { id := "e9eb5b55f639", kind := .typo, site := ⟨UsLaw.Cfr.T21.«s862.1155», "b", some 3⟩, words := "A human chorionic goadotropin (HCG)", evidence := .reading "A human chorionic goadotropin (HCG)" "'goadotropin' is a typographical error for 'gonadotropin'.", note := "'goadotropin' is a typographical error for 'gonadotropin'." }
 /-- /us/cfr/t21/s862.1305/a: Typo 'formiminolutamic acid' omits the 'g' from 'formiminoglutamic acid' named earlier in the same sentence. -/
 noncomputable def f_273c27f3e463 : Fault := { id := "273c27f3e463", kind := .typo, site := ⟨UsLaw.Cfr.T21.«s862.1305», "a", some 0⟩, words := "measure formiminolutamic acid in urine", evidence := .reading "measure formiminolutamic acid in urine" "Typo 'formiminolutamic acid' omits the 'g' from 'formiminoglutamic acid' named earlier in the same sentence.", note := "Typo 'formiminolutamic acid' omits the 'g' from 'formiminoglutamic acid' named earlier in the same sentence." }
 /-- /us/cfr/t21/s862.1510/a: 'uninary' is a typographical misspelling of 'urinary'. -/
@@ -118,7 +115,7 @@ noncomputable def f_9cd44f08c524 : Fault := { id := "9cd44f08c524", kind := .typ
 /-- /us/cfr/t21/s870.3460/b/4: Incorrect indefinite article 'an' used before 'magnetic resonance'. -/
 noncomputable def f_365ecd50abeb : Fault := { id := "365ecd50abeb", kind := .typo, site := ⟨UsLaw.Cfr.T21.«s870.3460», "b/4", some 5⟩, words := "compatibility of the device in an magnetic", evidence := .reading "compatibility of the device in an magnetic" "Incorrect indefinite article 'an' used before 'magnetic resonance'.", note := "Incorrect indefinite article 'an' used before 'magnetic resonance'." }
 /-- /us/cfr/t21/s870.3680/c: Final sentence erroneously refers to 'pacemaker repair or replacement material device' instead of 'permanent pacemaker electrode device'. -/
-noncomputable def f_69b60ce08d36 : Fault := { id := "69b60ce08d36", kind := .typo, site := ⟨UsLaw.Cfr.T21.«s870.3680», "c", some 2⟩, words := "Any other pacemaker repair or replacement material device", evidence := .reading "Any other pacemaker repair or replacement material device" "Final sentence erroneously refers to 'pacemaker repair or replacement material device' instead of 'permanent pacemaker electrode device'.", note := "Final sentence erroneously refers to 'pacemaker repair or replacement material device' instead of 'permanent pacemaker electrode device'." }
+noncomputable def f_69b60ce08d36 : Fault := { id := "69b60ce08d36", kind := .typo, site := ⟨UsLaw.Cfr.T21.«s870.3680», "c", some 6⟩, words := "Any other pacemaker repair or replacement material device", evidence := .reading "Any other pacemaker repair or replacement material device" "Final sentence erroneously refers to 'pacemaker repair or replacement material device' instead of 'permanent pacemaker electrode device'.", note := "Final sentence erroneously refers to 'pacemaker repair or replacement material device' instead of 'permanent pacemaker electrode device'." }
 /-- /us/cfr/t21/s870.5720/b/7: Paragraph (b)(7) is a lead-in whose subordinate items were misnumbered as top-level paragraphs (b)(8) and (b)(9). -/
 noncomputable def f_9989aa872119 : Fault := { id := "9989aa872119", kind := .typo, site := ⟨UsLaw.Cfr.T21.«s870.5720», "b/7", some 14⟩, words := "Labeling must include the following:", evidence := .reading "Labeling must include the following:" "Paragraph (b)(7) is a lead-in whose subordinate items were misnumbered as top-level paragraphs (b)(8) and (b)(9).", note := "Paragraph (b)(7) is a lead-in whose subordinate items were misnumbered as top-level paragraphs (b)(8) and (b)(9)." }
 /-- /us/cfr/t21/s872.1745/b/3/iii: "handpick" is a typo for "handpiece", matching "dental handpiece" in paragraph (a). -/

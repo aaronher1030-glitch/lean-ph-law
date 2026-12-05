@@ -5,10 +5,10 @@ import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T26.S4
 import UsLaw.Usc.T26.S5
 import UsLaw.Usc.T26.S6
-import UsLaw.Usc.T31.S1
-import UsLaw.Usc.T5.S2
+import UsLaw.Usc.T26.S7
+import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T5.S3
-import UsLaw.Usc.T7.S0
+import UsLaw.Usc.T7.S9
 
 namespace UsLaw.Usc.T26.Refs8
 open UsLaw

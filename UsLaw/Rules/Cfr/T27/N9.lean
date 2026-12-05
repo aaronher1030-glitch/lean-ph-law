@@ -1,135 +1,17 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T27.S10
 import UsLaw.Cfr.T27.S11
 import UsLaw.Cfr.T27.S12
-import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T18.S4
 import UsLaw.Usc.T19.S0
-import UsLaw.Usc.T19.S1
+import UsLaw.Usc.T19.S4
 import UsLaw.Usc.T26.S4
-import UsLaw.Usc.T27.S0
 import UsLaw.Usc.T49.S4
 import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T27.N9
 open UsLaw
-
-noncomputable def c_s71_38 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s71.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s71.38», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "restrict settlement to that provided in § 71.71", cond := ["circumstances clearly preclude informal settlement and officer so finds"], refs := [⟨UsLaw.Cfr.T27.«s71.35», "", none⟩, ⟨UsLaw.Cfr.T27.«s71.71», "", none⟩], quote := "he may restrict settlement to that" }] }],
-    worded := [none] }
-
-noncomputable def c_s71_4 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s71.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s71.4», "", none⟩, rules := [{ kind := .effect, who := "Administrator", what := "delegate regulatory authorities under part to appropriate TTB officers", quote := "Most of the regulatory authorities of the Administrator contained in this part are delegated" }] }],
-    worded := [none] }
-
-noncomputable def c_s71_45 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s71.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s71.45», "", none⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "issue citation for suspension, revocation or annulment of basic permit", cond := ["reason to believe willful violation, inactivity, or fraud"], quote := "he shall issue a citation for" }] }],
-    worded := [none] }
-
-noncomputable def c_s71_46 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s71.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s71.46», "", none⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "issue citation for revocation or suspension of tobacco permit", cond := ["reason to believe noncompliance, fraud, or felony conviction"], quote := "appropriate TTB officer shall issue a" }] }],
-    worded := [none] }
-
-noncomputable def c_s71_48 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s71.48»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s71.48», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "issue citation for revocation or suspension of permit", cond := ["condition in (a) through (h) is met"], refs := [⟨UsLaw.Cfr.T27.«s71.48», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s71.48», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s71.48», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s71.48», "d", some 3⟩, ⟨UsLaw.Cfr.T27.«s71.48», "e", some 4⟩, ⟨UsLaw.Cfr.T27.«s71.48», "f", some 5⟩, ⟨UsLaw.Cfr.T27.«s71.48», "g", some 6⟩, ⟨UsLaw.Cfr.T27.«s71.48», "h", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.48», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.48», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.48», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.48», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.48», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.48», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.48», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.48», "h", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s71_49 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s71.49»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s71.49», "", none⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "issue citation for contemplated disapproval of basic permit application", cond := ["reason to believe applicant is not entitled"], quote := "he shall issue a citation for" }] }],
-    worded := [none] }
-
-noncomputable def c_s71_49a : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s71.49a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s71.49a», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "issue citation for contemplated disapproval of permit application", cond := ["reason to believe condition in (a) through (d) met"], refs := [⟨UsLaw.Cfr.T27.«s71.49a», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s71.49a», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s71.49a», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s71.49a», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.49a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.49a», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.49a», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.49a», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s71_49b : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s71.49b»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s71.49b», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "issue citation for contemplated disapproval of tobacco permit application", cond := ["reason to believe condition in (a), (b), or (c)"], refs := [⟨UsLaw.Cfr.T27.«s71.49b», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s71.49b», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s71.49b», "c", some 2⟩, ⟨UsLaw.Usc.T26.«s5713», "", none⟩], quote := "appropriate TTB officer may issue a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.49b», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.49b», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.49b», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s71_5 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s71.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s71.5», "", none⟩, rules := [{ kind := .effect, who := "terms", what := "interpret plural as singular, masculine as feminine, and including as illustrative", quote := "Words in the plural form shall include the singular" },
-        { kind := .definition, who := "Administrative law judge", what := "person designated to preside over administrative proceedings under part", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩], quote := "Administrative law judge. The person appointed pursuant to 5 U.S.C. 3105" },
-        { kind := .definition, who := "Administrator", what := "Administrator of Alcohol and Tobacco Tax and Trade Bureau", quote := "Administrator. The Administrator, Alcohol and Tobacco Tax and Trade Bureau" },
-        { kind := .definition, who := "Applicant", what := "person who filed initial permit application", quote := "Applicant. Any person who has filed an initial application" },
-        { kind := .definition, who := "Application", what := "application for permit for operations not covered by existing permit", quote := "Application. Any application for a permit" },
-        { kind := .definition, who := "Appropriate TTB officer", what := "officer or employee authorized to administer or enforce part", quote := "Appropriate TTB officer. An officer or employee of the Alcohol and Tobacco Tax and Trade Bureau" },
-        { kind := .definition, who := "Attorney for the Government", what := "attorney in Chief Counsel office authorized to represent TTB officer", quote := "Attorney for the Government. The attorney in the appropriate office" },
-        { kind := .definition, who := "CFR", what := "Code of Federal Regulations", quote := "CFR. The Code of Federal Regulations." },
-        { kind := .definition, who := "Citation", what := "notice contemplating permit disapproval or order to show cause", quote := "Citation. Includes any notice contemplating the disapproval" },
-        { kind := .definition, who := "Initial decision", what := "decision of TTB officer or ALJ in permit proceeding", quote := "Initial decision. The decision of the appropriate TTB officer or administrative law judge" },
-        { kind := .definition, who := "Other term", what := "term defined in FAA Act, Internal Revenue Code, or APA", refs := [⟨UsLaw.Usc.T27.«s201», "", none⟩, ⟨UsLaw.Usc.T5.«s551», "", none⟩], quote := "Other term. Any other term defined in the Federal Alcohol Administration Act" },
-        { kind := .definition, who := "Alcohol fuel permit", what := "document issued under 26 U.S.C. 5181 authorizing described business", refs := [⟨UsLaw.Usc.T26.«s5181», "", none⟩], quote := "Alcohol fuel permit. The document issued under 26 U.S.C. 5181" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.5», "b", some 0⟩, rules := [{ kind := .definition, who := "Basic permit", what := "document authorizing designated business under Federal Alcohol Administration Act", quote := "Basic permit. The document authorizing the person named therein" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.5», "c", some 1⟩, rules := [{ kind := .definition, who := "Industrial use permit", what := "document authorizing tax-free distilled spirits withdrawal or use", refs := [⟨UsLaw.Usc.T26.«s5271», "a", some 0⟩], quote := "Industrial use permit. The document issued under 26 U.S.C. 5271(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.5», "d", some 2⟩, rules := [{ kind := .definition, who := "Operating permit", what := "document issued under 26 U.S.C. 5171 authorizing described business", refs := [⟨UsLaw.Usc.T26.«s5171», "", none⟩], quote := "Operating permit. The document issued under 26 U.S.C. 5171" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.5», "e", some 3⟩, rules := [{ kind := .definition, who := "Tobacco permit", what := "document issued under 26 U.S.C. 5713(a) authorizing described business", refs := [⟨UsLaw.Usc.T26.«s5713», "a", some 0⟩], quote := "Tobacco permit. The document issued under 26 U.S.C. 5713(a)" },
-        { kind := .definition, who := "Permittee", what := "person holding basic permit under FAA Act or Internal Revenue Code", quote := "Permittee. Any person holding a basic permit" },
-        { kind := .definition, who := "Person", what := "individual, trust, estate, partnership, association, company, or corporation", quote := "Person. An individual, trust, estate, partnership, association, company, or corporation." },
-        { kind := .definition, who := "Recommended decision", what := "advisory decision of ALJ in proceeding on initial permit application", quote := "Recommended decision. The advisory decision of the administrative law judge" },
-        { kind := .definition, who := "Respondent", what := "person holding permit subject to show cause order", quote := "Respondent. Any person holding a permit against which an order has been issued" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s71_55 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s71.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s71.55», "a", some 0⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "issue citation for suspension, revocation or annulment setting forth contents", quote := "Citation for the suspension, revocation or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.55», "b", some 1⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "issue citation for disapproval of application setting forth contents", quote := "Citations for the disapproval of an" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s71_56 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s71.56»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s71.56», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.56», "a", some 0⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "use Form 5000.6 for suspension, revocation, or annulment citations", quote := "Form 5000.6. “Order To Show" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s71.56», "b", some 1⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "use Form 5000.17 to issue notice of contemplated disapproval", quote := "Forms 5000.17. “Notice of Contemplated" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s71_57 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s71.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s71.57», "", none⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "execute Forms 5000.6 and 5000.17 in quintuplicate", quote := "Forms 5000.6 and 5000.17 shall" },
-        { kind := .duty, who := "appropriate TTB officer", what := "serve signed duplicated original on permittee", quote := "signed duplicated original shall be served" },
-        { kind := .duty, who := "appropriate TTB officer", what := "send copy to designated ALJ", cond := ["hearing is requested"], quote := "one copy shall be sent to" },
-        { kind := .duty, who := "appropriate TTB officer", what := "place original with certificate of service in official record", quote := "original copy containing the certificate of" },
-        { kind := .duty, who := "appropriate TTB officer", what := "retain remaining copies", quote := "remaining copies shall be retained by" }] }],
-    worded := [none] }
-
-noncomputable def c_s71_58 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s71.58»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s71.58», "", none⟩, rules := [{ kind := .other, who := "designated place of hearing", what := "meet convenience and necessity of the parties", quote := "designated place of hearing shall be" }] }],
-    worded := [none] }
 
 noncomputable def c_s71_59 : Coverage :=
   { sec := UsLaw.Cfr.T27.«s71.59»,
@@ -784,507 +666,370 @@ noncomputable def c_s73_40 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T27.«s73.40», "", none⟩, rules := [{ kind := .permission, who := "regulated person", what := "submit required form to another agency electronically | | | | refs: /us/cfr/t27/s73.3", cond := ["agency authorizes electronic submission and registration satisfied"], quote := "satisfy any requirement in the TTB" }] }],
     worded := [none] }
 
-noncomputable def c_s478_100 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.100»,
+noncomputable def c_s771_1 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.100», "a/1", some 1⟩, rules := [{ kind := .permission, who := "licensee", what := "conduct business temporarily at gun show or event", cond := ["located in same State specified on license"], exc := ["conducted from motorized or towed vehicle"], refs := [⟨UsLaw.Cfr.T27.«s478.91», "", none⟩, ⟨UsLaw.Cfr.T27.«s478.100», "b", some 3⟩], quote := "licensee may conduct business temporarily at" },
-        { kind := .duty, who := "licensee", what := "comply with § 478.91 regarding license posting", when := "conducting business at gun show or event", refs := [⟨UsLaw.Cfr.T27.«s478.91», "", none⟩], quote := "licensees shall comply with the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.100», "a/2", some 2⟩, rules := [{ kind := .permission, who := "licensed importer, manufacturer, or dealer", what := "deal in curio or relic firearms anywhere", scope := "with another licensee", quote := "engage in the business of dealing" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.100», "b", some 3⟩, rules := [{ kind := .definition, who := "gun show or an event", what := "function devoted to collecting, competitive, or sporting use", quote := "function sponsored by any national, State" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.100», "c", some 4⟩, rules := [{ kind := .duty, who := "licensee", what := "maintain records of business away from premises", refs := [⟨UsLaw.Cfr.T27.«s478.100», "a", some 0⟩], quote := "shall maintain firearms records in the" },
-        { kind := .duty, who := "licensee", what := "enter away-from-premises transactions and retain on premises", quote := "records of firearms transactions conducted at" }] }],
-    worded := [some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s478_101 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.101», "", none⟩, rules := [{ kind := .duty, who := "licensee", what := "maintain firearms and armor piercing ammunition records", quote := "Every licensee shall maintain firearms and" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s771.1», "", none⟩, rules := [{ kind := .purpose, who := "regulations in part", what := "govern procedures for license and permit disapproval, renewal denial, or revocation", quote := "govern procedures and practices for disapproving" }] }],
     worded := [none] }
 
-noncomputable def c_s478_102 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.102»,
+noncomputable def c_s771_100 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.100»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "a", some 0⟩, rules := [{ kind := .prohibition, who := "licensed importer, manufacturer, or dealer", what := "transfer firearm to nonlicensee", exc := ["d", "or licensee meets a/1, a/2, a/3"], refs := [⟨UsLaw.Cfr.T27.«s478.102», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s478.102», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s478.102», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s478.102», "d", some 9⟩], quote := "shall not sell, deliver, or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "contact NICS before transfer", when := "before completion of transfer", quote := "licensee has contacted NICS" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensee", what := "verify transferee identity by examining identification document", refs := [⟨UsLaw.Cfr.T27.«s478.124», "c", some 2⟩], quote := "verified the identity of the transferee" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "a/3/i", some 4⟩, rules := [{ kind := .permission, who := "licensee", what := "proceed with firearm transfer", cond := ["NICS provides Proceed notification and identification number"], quote := "transfer may proceed" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "a/3/ii", some 5⟩, rules := [{ kind := .prohibition, who := "licensee", what := "proceed with transfer for three business days", when := "NICS does not respond under a/3/i", refs := [⟨UsLaw.Cfr.T27.«s478.102», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T27.«s478.102», "a/3/iii", some 6⟩], quote := "must not proceed with the transfer" },
-        { kind := .permission, who := "licensee", what := "proceed with transfer after three business days", cond := ["three business days elapsed without Denied notification"], exc := ["transferee under 21 and a/3/iii applies"], refs := [⟨UsLaw.Cfr.T27.«s478.102», "a/3/iii", some 6⟩], quote := "licensee may proceed with the transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "a/3/iii", some 6⟩, rules := [{ kind := .prohibition, who := "licensee", what := "proceed with transfer to under-21 transferee", cond := ["NICS notifies further investigation needed within 3 days"], exc := ["follow-up Proceed received or 7 additional days"], refs := [⟨UsLaw.Cfr.T27.«s478.102», "a/3/ii", some 5⟩], quote := "licensee may not proceed with the" },
-        { kind := .permission, who := "licensee", what := "proceed with transfer to under-21 transferee", cond := ["ten business days elapsed without Denied notification"], quote := "transfer may proceed. Example 2" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "b", some 7⟩, rules := [{ kind := .duty, who := "licensee", what := "record NICS transaction number on Form 4473", refs := [⟨UsLaw.Cfr.T27.«s478.129», "", none⟩], quote := "number shall be recorded on a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "c", some 8⟩, rules := [{ kind := .effect, who := "NICS check", what := "relied upon only for single transaction within 30 days", quote := "relied upon by the licensee only" },
-        { kind := .duty, who := "licensee", what := "initiate new NICS check prior to transfer", when := "transaction not completed within 30-day period", quote := "licensee shall initiate a new NICS" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "d/1", some 10⟩, rules := [{ kind := .exemption, who := "licensee", what := "transfer without NICS check", cond := ["transferee presents valid permit meeting d/1/i-iii"], refs := [⟨UsLaw.Cfr.T27.«s478.102», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s478.102», "d/1/i", some 11⟩, ⟨UsLaw.Cfr.T27.«s478.102», "d/1/ii", some 12⟩, ⟨UsLaw.Cfr.T27.«s478.102», "d/1/iii", some 13⟩], quote := "transferee has presented to the licensee" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "d/1/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "d/1/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "d/1/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "d/2", some 14⟩, rules := [{ kind := .exemption, who := "licensee", what := "transfer without NICS check", cond := ["firearm subject to NFA and approved under part 479"], refs := [⟨UsLaw.Cfr.T27.«s478.102», "a", some 0⟩], quote := "subject to the provisions of the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "d/3", some 15⟩, rules := [{ kind := .exemption, who := "licensee", what := "transfer without NICS check", cond := ["Director certified compliance with a/1 is impracticable"], refs := [⟨UsLaw.Cfr.T27.«s478.102», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s478.102», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s478.150», "", none⟩], quote := "Director has certified that compliance with" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.102», "e", some 16⟩, rules := [{ kind := .duty, who := "licensee", what := "retain permit document or record required information", refs := [⟨UsLaw.Cfr.T27.«s478.131», "", none⟩, ⟨UsLaw.Cfr.T27.«s478.102», "d/1", some 10⟩], quote := "shall be retained or the required" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s478_103 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.103», "a", some 0⟩, rules := [{ kind := .duty, who := "licensed importer, manufacturer, dealer, or collector", what := "provide nonlicensee with written notification", cond := ["delivering a handgun to a nonlicensee"], refs := [⟨UsLaw.Cfr.T27.«s478.103», "b", some 1⟩], quote := "shall provide such nonlicensee with written notification" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.103», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.103», "b/1", some 2⟩, rules := [{ kind := .other, who := "written notification", what := "state misuse of handguns is leading contributor to violence", refs := [⟨UsLaw.Cfr.T27.«s478.103», "b", some 1⟩], quote := "shall state as follows" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.103», "b/2", some 3⟩, rules := [{ kind := .other, who := "written notification", what := "state safely storing firearms prevents juvenile possession and accidents", refs := [⟨UsLaw.Cfr.T27.«s478.103», "b", some 1⟩], quote := "Safely storing and securing firearms away from children" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.103», "b/3", some 4⟩, rules := [{ kind := .other, who := "written notification", what := "state federal law limits handgun possession and transfer under 18", refs := [⟨UsLaw.Cfr.T27.«s478.103», "b", some 1⟩], quote := "Federal law prohibits, except in certain limited" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.103», "b/4", some 5⟩, rules := [{ kind := .other, who := "written notification", what := "state penalties and federal statutory text", refs := [⟨UsLaw.Cfr.T27.«s478.103», "b", some 1⟩, ⟨UsLaw.Usc.T18.«s922», "x", some 231⟩, ⟨UsLaw.Usc.T18.«s924», "a/6", some 12⟩], quote := "A knowing violation of the prohibition against selling" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.103», "c", some 6⟩, rules := [{ kind := .procedure, who := "deliverer", what := "deliver written notification on ATF I 5300.2 or alternative", refs := [⟨UsLaw.Cfr.T27.«s478.103», "b", some 1⟩], quote := "This written notification shall be delivered to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.103», "d", some 7⟩, rules := [{ kind := .duty, who := "licensed importer, manufacturer, or dealer", what := "display sign ATF I 5300.1 at licensed premises", exc := ["f"], refs := [⟨UsLaw.Cfr.T27.«s478.103», "e", some 8⟩, ⟨UsLaw.Cfr.T27.«s478.103», "f", some 9⟩], quote := "shall display at its licensed premises" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.103», "e", some 8⟩, rules := [{ kind := .other, who := "sign ATF I 5300.1", what := "state handgun misuse, safe storage, and federal prohibitions", refs := [⟨UsLaw.Cfr.T27.«s478.103», "d", some 7⟩], quote := "The sign (ATF I 5300.1) required by" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.103», "f", some 9⟩, rules := [{ kind := .exemption, who := "licensed importer, manufacturer, or dealer", what := "need not post sign", cond := ["dispositions only to nonlicensees not appearing at premises"], refs := [⟨UsLaw.Cfr.T27.«s478.103», "d", some 7⟩], quote := "need not be posted on the premises" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s478_104 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.104», "a", some 0⟩, rules := [{ kind := .duty, who := "firearms dealer license applicant", what := "certify compatible secure gun storage or safety devices available", refs := [⟨UsLaw.Cfr.T27.«s478.104», "c", some 2⟩], quote := "must certify on ATF Form 7" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.104», "b", some 1⟩, rules := [{ kind := .duty, who := "firearms importer or manufacturer license applicant", what := "make secure gun storage certification", cond := ["will be engaged as dealer in same firearms"], refs := [⟨UsLaw.Cfr.T27.«s478.104», "a", some 0⟩], quote := "must make the certification required under paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.104», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee described in section", what := "have compatible secure gun storage or safety devices available", exc := ["temporarily unavailable beyond licensee control"], refs := [⟨UsLaw.Cfr.T27.«s478.104», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s478.104», "b", some 1⟩], quote := "must have compatible secure gun storage or safety devices" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s478_111 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.111», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not import firearm, barrel, or ammunition into US", exc := ["as provided by this part"], scope := "United States", refs := [⟨UsLaw.Usc.T18.«s922», "a/3", some 8⟩, ⟨UsLaw.Usc.T18.«s925», "a/4", some 4⟩, ⟨UsLaw.Usc.T18.«s922», "l", some 84⟩, ⟨UsLaw.Usc.T18.«s925», "d", some 8⟩], quote := "no firearm, firearm barrel, or ammunition may be" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.111», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.111», "b/1", some 2⟩, rules := [{ kind := .duty, who := "importer without required importation authorization", what := "store item at designated facility at person's expense", quote := "Store, at the person's expense, such" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.111», "b/2", some 3⟩, rules := [{ kind := .duty, who := "importer without required importation authorization", what := "abandon firearm, firearm barrel, or ammunition to Government", quote := "Abandon such firearm, firearm barrel, or ammunition" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.111», "b/3", some 4⟩, rules := [{ kind := .duty, who := "importer without required importation authorization", what := "export firearm, firearm barrel, or ammunition", quote := "Export such firearm, firearm barrel, or ammunition" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.111», "c", some 5⟩, rules := [{ kind := .procedure, who := "inquirer", what := "direct inquiry under subpart to Director of Industry Operations", exc := ["customs duties payment or customs custody release inquiry"], quote := "shall be directed to the Director of Industry" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s478_112 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "a", some 0⟩, rules := [{ kind := .prohibition, who := "licensed importer", what := "not import firearm, barrel, or ammunition without Director authorization", refs := [⟨UsLaw.Cfr.T27.«s478.11», "", none⟩], quote := "No firearm, firearm barrel, or ammunition shall" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "licensed importer", what := "file permit application ATF Form 6—Part I in triplicate", refs := [⟨UsLaw.Cfr.T27.«s478.112», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/A", some 7⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/B", some 8⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/C", some 9⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/D", some 10⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/E", some 11⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/F", some 12⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/G", some 13⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/H", some 14⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/I", some 15⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/J", some 16⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/v", some 17⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/vi", some 18⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/vii/A", some 20⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/vii/B", some 21⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/vii/C", some 22⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/vii/D", some 23⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/vii/E", some 24⟩, ⟨UsLaw.Cfr.T27.«s478.112», "b/1/vii/F", some 25⟩], quote := "must be filed, in triplicate, with the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/D", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/E", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/F", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/G", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/H", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/I", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/iv/J", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/v", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/vi", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/vii/A", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/vii/B", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/vii/C", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/vii/D", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/vii/E", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/1/vii/F", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/2/i", some 27⟩, rules := [{ kind := .effect, who := "Director approved application", what := "serves as permit to import described items", quote := "approved application will serve as the permit" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "b/2/ii", some 28⟩, rules := [{ kind := .duty, who := "Director", what := "notify licensed importer of basis for disapproval", cond := ["Director disapproves application"], quote := "will be notified of the basis for the disapproval" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "c", some 29⟩, rules := [{ kind := .permission, who := "Customs", what := "release imported items to licensed importer upon permit showing", refs := [⟨UsLaw.Cfr.T27.«s478.112», "c/1", some 30⟩], quote := "may be released from Customs custody" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "c/1", some 30⟩, rules := [{ kind := .procedure, who := "licensed importer", what := "prepare Form 6A duplicate and furnish original to Customs", refs := [⟨UsLaw.Cfr.T27.«s478.112», "c/2/i", some 32⟩, ⟨UsLaw.Cfr.T27.«s478.112», "c/2/ii", some 33⟩, ⟨UsLaw.Cfr.T27.«s478.112», "c/2/iii", some 34⟩, ⟨UsLaw.Cfr.T27.«s478.112», "c/2/iv", some 35⟩, ⟨UsLaw.Cfr.T27.«s478.112», "c/2/v", some 36⟩, ⟨UsLaw.Cfr.T27.«s478.112», "c/2/vi", some 37⟩, ⟨UsLaw.Cfr.T27.«s478.112», "c/2/vii", some 38⟩, ⟨UsLaw.Cfr.T27.«s478.112», "c/2/viii", some 39⟩], quote := "will prepare ATF Form 6A, in duplicate" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "c/2", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "c/2/i", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "c/2/ii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "c/2/iii", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "c/2/iv", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "c/2/v", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "c/2/vi", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "c/2/vii", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "c/2/viii", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "d", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "d/1", some 41⟩, rules := [{ kind := .duty, who := "licensed importer", what := "forward copy of Form 6A reporting errors and serials", when := "within 15 days of release", quote := "Forward to the address specified on the form" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "d/2", some 42⟩, rules := [{ kind := .duty, who := "licensed importer", what := "place required identification data on imported firearm", when := "within 15 days of release", refs := [⟨UsLaw.Cfr.T27.«s478.92», "", none⟩], quote := "place all required identification data on each imported" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.112», "d/3", some 43⟩, rules := [{ kind := .duty, who := "licensed importer", what := "post required importation information in records", when := "within 15 days of release", quote := "Post in the records required to be maintained" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43] }
-
-noncomputable def c_s478_113 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.113»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person other than licensed importer", what := "not engage in business of importing firearms or ammunition", refs := [⟨UsLaw.Cfr.T27.«s478.11», "", none⟩], quote := "No person other than a licensed importer" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "licensee other than licensed importer", what := "file permit application ATF Form 6—Part I in triplicate", refs := [⟨UsLaw.Cfr.T27.«s478.113», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/A", some 7⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/B", some 8⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/C", some 9⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/D", some 10⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/E", some 11⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/F", some 12⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/G", some 13⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/H", some 14⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/I", some 15⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/J", some 16⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/v", some 17⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/vi/A", some 19⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/vi/B", some 20⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/vi/C", some 21⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/vi/D", some 22⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/vi/E", some 23⟩, ⟨UsLaw.Cfr.T27.«s478.113», "b/1/vi/F", some 24⟩], quote := "must be filed, in triplicate, with the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/D", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/E", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/F", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/G", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/H", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/I", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/iv/J", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/v", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/vi/A", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/vi/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/vi/C", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/vi/D", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/vi/E", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/1/vi/F", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/2/i", some 26⟩, rules := [{ kind := .effect, who := "Director approved application", what := "serves as permit to import described items", quote := "approved application will serve as the permit" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "b/2/ii", some 27⟩, rules := [{ kind := .duty, who := "Director", what := "notify applicant of basis for disapproval", cond := ["Director disapproves application"], quote := "applicant will be notified of the basis for" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "c", some 28⟩, rules := [{ kind := .permission, who := "Customs", what := "release imported items to licensee upon permit showing", refs := [⟨UsLaw.Cfr.T27.«s478.113», "c/1", some 29⟩], quote := "may be released from Customs custody" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "c/1", some 29⟩, rules := [{ kind := .procedure, who := "licensee", what := "prepare Form 6A duplicate and furnish original to Customs", refs := [⟨UsLaw.Cfr.T27.«s478.113», "c/2/i", some 31⟩, ⟨UsLaw.Cfr.T27.«s478.113», "c/2/ii", some 32⟩, ⟨UsLaw.Cfr.T27.«s478.113», "c/2/iii", some 33⟩, ⟨UsLaw.Cfr.T27.«s478.113», "c/2/iv", some 34⟩, ⟨UsLaw.Cfr.T27.«s478.113», "c/2/v", some 35⟩, ⟨UsLaw.Cfr.T27.«s478.113», "c/2/vi", some 36⟩, ⟨UsLaw.Cfr.T27.«s478.113», "c/2/vii", some 37⟩, ⟨UsLaw.Cfr.T27.«s478.113», "c/2/viii", some 38⟩], quote := "will prepare ATF Form 6A, in duplicate" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "c/2", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "c/2/i", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "c/2/ii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "c/2/iii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "c/2/iv", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "c/2/v", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "c/2/vi", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "c/2/vii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113», "c/2/viii", some 38⟩, rules := [] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
-
-noncomputable def c_s478_113a : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.113a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Director", what := "not issue permit for nonsporting handgun barrel", quote := "A permit will not be issued" },
-        { kind := .prohibition, who := "any nonlicensee", what := "not import firearm barrel without permit", exc := ["Director issues permit authorizing importation"], quote := "No firearm barrel shall be imported" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "file permit application on Form 6-Part I", quote := "must be filed, in triplicate, with" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include name, address, telephone number on application", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "b/1", some 2⟩], quote := "The name, address, and telephone number" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include country from which barrel imported on application", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "b/1", some 2⟩], quote := "The country from which the firearm" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "include foreign seller and shipper info on application", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "b/1", some 2⟩], quote := "The name and address of the foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/1/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/1/iv/A", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "include manufacturer name and address on application", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "b/1", some 2⟩], quote := "The name and address of the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/1/iv/B", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include barrel type on application", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "b/1", some 2⟩], quote := "The type (e.g., rifle, shotgun" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/1/iv/C", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "include caliber, gauge, or size on application", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "b/1", some 2⟩], quote := "The caliber, gauge, or size" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/1/iv/D", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "include model on application", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "b/1", some 2⟩], quote := "The model" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/1/iv/E", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "include barrel length in inches on application", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "b/1", some 2⟩], quote := "The barrel length (in inches)" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/1/iv/F", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "include quantity on application", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "b/1", some 2⟩], quote := "The quantity" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/1/iv/G", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "include unit cost of barrel on application", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "b/1", some 2⟩], quote := "The unit cost of the firearm" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/1/v", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "include specific purpose and recipient info on application", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "b/1", some 2⟩], quote := "The specific purpose of importation, including" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/1/vi", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "include handgun barrel sporting suitability explanation on application", cond := ["barrel is handgun barrel"], refs := [⟨UsLaw.Cfr.T27.«s478.113a», "b/1", some 2⟩], quote := "If a handgun barrel, an explanation" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/2/i", some 17⟩, rules := [{ kind := .effect, who := "approved application", what := "serve as permit to import firearm barrel", cond := ["Director approves application"], quote := "will serve as the permit to" },
-        { kind := .permission, who := "applicant", what := "continue importing firearm barrels during period specified", cond := ["Director approves application"], quote := "importation of such firearm barrels may" },
-        { kind := .duty, who := "Director", what := "furnish approved permit to applicant and retain copies", cond := ["Director approves application"], amt := "2 copies", quote := "The Director will furnish the approved" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "b/2/ii", some 18⟩, rules := [{ kind := .duty, who := "Director", what := "notify applicant of basis for application disapproval", cond := ["Director disapproves application"], quote := "applicant will be notified of the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "c", some 19⟩, rules := [{ kind := .permission, who := "Customs", what := "release firearm barrel upon showing permit obtained", quote := "may be released from Customs custody" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "c/1", some 20⟩, rules := [{ kind := .duty, who := "person importing firearm barrel", what := "prepare Form 6A and furnish original to Customs", amt := "2 copies", quote := "will prepare ATF Form 6A, in" },
-        { kind := .duty, who := "Customs officer", what := "forward Form 6A after certification to form address", quote := "will, after certification, forward the ATF" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "c/2", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "c/2/i", some 22⟩, rules := [{ kind := .duty, who := "person importing firearm barrel", what := "include importer name and address on Form 6A", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "c/1", some 20⟩], quote := "The name and address of the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "c/2/ii", some 23⟩, rules := [{ kind := .duty, who := "person importing firearm barrel", what := "include manufacturer name on Form 6A", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "c/1", some 20⟩], quote := "The name of the manufacturer of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "c/2/iii", some 24⟩, rules := [{ kind := .duty, who := "person importing firearm barrel", what := "include country of manufacture on Form 6A", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "c/1", some 20⟩], quote := "The country of manufacture" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "c/2/iv", some 25⟩, rules := [{ kind := .duty, who := "person importing firearm barrel", what := "include barrel type on Form 6A", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "c/1", some 20⟩], quote := "The type" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "c/2/v", some 26⟩, rules := [{ kind := .duty, who := "person importing firearm barrel", what := "include barrel model on Form 6A", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "c/1", some 20⟩], quote := "The model" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "c/2/vi", some 27⟩, rules := [{ kind := .duty, who := "person importing firearm barrel", what := "include caliber or gauge on Form 6A", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "c/1", some 20⟩], quote := "The caliber or gauge of the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.113a», "c/2/vii", some 28⟩, rules := [{ kind := .duty, who := "person importing firearm barrel", what := "include number of firearm barrels released on Form 6A", refs := [⟨UsLaw.Cfr.T27.«s478.113a», "c/1", some 20⟩], quote := "The number of firearm barrels released" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s478_114 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.114»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a", some 0⟩, rules := [{ kind := .power, who := "Director", what := "issue permit authorizing firearm or ammunition importation", cond := ["member on foreign active duty or recent", "item sporting and personal use"], when := "foreign active duty or within 60 days", refs := [⟨UsLaw.Usc.T18.«s925», "a/4", some 4⟩], quote := "Director may issue a permit authorizing" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "file permit application on Form 6-Part II", quote := "must be filed, in triplicate, with" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include applicant name, address, telephone number", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The name, current address, and telephone" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "certify importation lawful under Act, State, local laws", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "Certification that the transportation, receipt, or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include country of importation", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The country from which the firearm" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "include foreign seller and shipper name and address", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The name and address of the foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/v", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/v/A", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "include manufacturer name and address", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The name and address of the manufacturer" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/v/B", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include type of firearm or ammunition", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The type (e.g., rifle, shotgun" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/v/C", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "include caliber, gauge, or size", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The caliber, gauge, or size" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/v/D", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "include model", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The model" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/v/E", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "include barrel length in inches for firearm", cond := ["item is firearm"], refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The barrel length, if a firearm" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/v/F", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "include overall length in inches for firearm", cond := ["item is firearm"], refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The overall length, if a firearm" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/v/G", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "include serial number", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The serial number" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/v/H", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "include whether firearm is new or used", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "Whether the firearm is new or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/v/I", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "include quantity", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The quantity" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/v/J", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "include unit cost of firearm or ammunition", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The unit cost of the firearm" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/vi", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/vi/A", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "state firearm or ammunition is for personal use", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "That the firearm or ammunition being" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/vi/B", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "provide surplus, IRC, and sporting statement for firearm", cond := ["item is firearm"], refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s5845», "a", some 0⟩], quote := "If a firearm, a statement that" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/vi/C", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "provide sporting suitability statement for ammunition", cond := ["item is ammunition"], refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "If ammunition, a statement why it" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/vii", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "include applicant's date of birth", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The applicant's date of birth" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/viii", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "include applicant's rank or grade", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The applicant's rank or grade" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/ix", some 23⟩, rules := [{ kind := .duty, who := "applicant", what := "include applicant's place of residence", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The applicant's place of residence" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/x", some 24⟩, rules := [{ kind := .duty, who := "applicant", what := "include applicant's present or last foreign duty station", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The applicant's present foreign duty station" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/xi", some 25⟩, rules := [{ kind := .duty, who := "applicant", what := "include date of reassignment to US duty station", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The date of the applicant's reassignment" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/1/xii", some 26⟩, rules := [{ kind := .duty, who := "applicant", what := "include applicant's military branch", refs := [⟨UsLaw.Cfr.T27.«s478.114», "a/1", some 1⟩], quote := "The military branch of which the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/2/i", some 28⟩, rules := [{ kind := .effect, who := "approved application", what := "serve as permit to import firearm or ammunition", cond := ["Director approves application"], quote := "will serve as the permit to" },
-        { kind := .duty, who := "Director", what := "furnish approved permit to applicant and retain copies", cond := ["Director approves application"], amt := "2 copies", quote := "Director will furnish the approved application" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "a/2/ii", some 29⟩, rules := [{ kind := .duty, who := "Director", what := "notify applicant of basis for disapproval", cond := ["Director disapproves application"], quote := "applicant will be notified of the basis" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "b", some 30⟩, rules := [{ kind := .permission, who := "Customs", what := "release firearm or ammunition upon showing permit obtained", exc := ["provided in paragraph (b)(3)"], refs := [⟨UsLaw.Cfr.T27.«s478.114», "b/3", some 41⟩], quote := "may be released from Customs custody" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "b/1", some 31⟩, rules := [{ kind := .duty, who := "military member", what := "prepare Form 6A and furnish to Customs officer", quote := "will prepare ATF Form 6A and" },
-        { kind := .duty, who := "Customs officer", what := "forward certified Form 6A to address on form", quote := "will, after certification, forward the ATF" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "b/2", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "b/2/i", some 33⟩, rules := [{ kind := .duty, who := "military member", what := "include name and address on Form 6A", refs := [⟨UsLaw.Cfr.T27.«s478.114», "b/1", some 31⟩], quote := "The name and address of the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "b/2/ii", some 34⟩, rules := [{ kind := .duty, who := "military member", what := "include manufacturer name on Form 6A", refs := [⟨UsLaw.Cfr.T27.«s478.114», "b/1", some 31⟩], quote := "The name of the manufacturer of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "b/2/iii", some 35⟩, rules := [{ kind := .duty, who := "military member", what := "include country of manufacture on Form 6A", refs := [⟨UsLaw.Cfr.T27.«s478.114», "b/1", some 31⟩], quote := "The country of manufacture" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "b/2/iv", some 36⟩, rules := [{ kind := .duty, who := "military member", what := "include type on Form 6A", refs := [⟨UsLaw.Cfr.T27.«s478.114», "b/1", some 31⟩], quote := "The type" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "b/2/v", some 37⟩, rules := [{ kind := .duty, who := "military member", what := "include model on Form 6A", refs := [⟨UsLaw.Cfr.T27.«s478.114», "b/1", some 31⟩], quote := "The model" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "b/2/vi", some 38⟩, rules := [{ kind := .duty, who := "military member", what := "include caliber, gauge, or size on Form 6A", refs := [⟨UsLaw.Cfr.T27.«s478.114», "b/1", some 31⟩], quote := "The caliber, gauge, or size" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "b/2/vii", some 39⟩, rules := [{ kind := .duty, who := "military member", what := "include serial number on Form 6A", cond := ["item is firearm"], refs := [⟨UsLaw.Cfr.T27.«s478.114», "b/1", some 31⟩], quote := "The serial number in the case" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "b/2/viii", some 40⟩, rules := [{ kind := .duty, who := "military member", what := "include number of firearms or rounds released", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T27.«s478.114», "b/1", some 31⟩], quote := "If applicable, the number of firearms" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "b/3", some 41⟩, rules := [{ kind := .permission, who := "military member", what := "appoint in writing agent to obtain release", cond := ["member on active duty outside US"], quote := "military member may appoint, in writing" },
-        { kind := .duty, who := "agent", what := "present agent identification and written authorization to Customs", quote := "Such agent will present sufficient identification" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.114», "c", some 42⟩, rules := [{ kind := .permission, who := "military member", what := "import Department of Defense-determined war souvenirs", quote := "may be imported into the United" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
-
-noncomputable def c_s478_115 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.115», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "bring in firearms and ammunition previously taken out", cond := ["person establishes prior US removal to Customs"], quote := "may be brought into the United States" },
-        { kind := .permission, who := "person", what := "complete prior departure registration on Form 4457", scope := "U.S. customhouse or Director of Industry Operations", refs := [⟨UsLaw.Usc.T18.«s925», "a/4", some 4⟩], quote := "Registration on Customs Form 4457 or" },
-        { kind := .permission, who := "person", what := "use bill of sale or commercial document", quote := "A bill of sale or other" },
-        { kind := .permission, who := "military member on active duty", what := "import firearms and ammunition furnished under section 925(a)(3)", cond := ["established to satisfaction of Customs"], refs := [⟨UsLaw.Usc.T18.«s925», "a/3", some 3⟩], quote := "Firearms and ammunition furnished under the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.115», "b", some 1⟩, rules := [{ kind := .permission, who := "governmental entity", what := "import firearms, firearm barrels, and ammunition", scope := "United States or States", quote := "may be imported or brought into" },
-        { kind := .permission, who := "Customs", what := "release governmental firearm, barrel, or ammunition", cond := ["showing item imported by or for government"], refs := [⟨UsLaw.Cfr.T27.«s478.115», "b", some 1⟩], quote := "may be released from Customs custody" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.115», "c", some 2⟩, rules := [{ kind := .exemption, who := "antique firearm", what := "subpart provisions do not apply to antique importation", quote := "provisions of this subpart shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.115», "d", some 3⟩, rules := [{ kind := .effect, who := "firearms and ammunition", what := "not imported and subpart provisions do not apply", cond := ["brought under conditions of paragraphs (d)(1)-(5)"], refs := [⟨UsLaw.Cfr.T27.«s478.115», "d/1", some 4⟩, ⟨UsLaw.Cfr.T27.«s478.115», "d/2", some 5⟩, ⟨UsLaw.Cfr.T27.«s478.115», "d/3", some 6⟩, ⟨UsLaw.Cfr.T27.«s478.115», "d/4", some 7⟩, ⟨UsLaw.Cfr.T27.«s478.115», "d/5", some 8⟩], quote := "Firearms and ammunition are not imported" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.115», "d/1", some 4⟩, rules := [{ kind := .exemption, who := "nonresident", what := "bring in sporting firearm/ammunition if taken out", refs := [⟨UsLaw.Cfr.T27.«s478.115», "d", some 3⟩], quote := "A nonresident of the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.115», "d/2", some 5⟩, rules := [{ kind := .exemption, who := "foreign military personnel", what := "bring in exclusive use firearm/ammunition if unexpended removed", refs := [⟨UsLaw.Cfr.T27.«s478.115», "d", some 3⟩], quote := "Foreign military personnel on official assignment" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.115», "d/3", some 6⟩, rules := [{ kind := .exemption, who := "accredited foreign official", what := "bring in firearm/ammunition if unexpended removed upon departure", refs := [⟨UsLaw.Cfr.T27.«s478.115», "d", some 3⟩], quote := "Official representatives of foreign governments who" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.115», "d/4", some 7⟩, rules := [{ kind := .exemption, who := "designated foreign official or visitor", what := "bring in firearm/ammunition if unexpended removed upon departure", refs := [⟨UsLaw.Cfr.T27.«s478.115», "d", some 3⟩], quote := "Officials of foreign governments and distinguished" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.115», "d/5", some 8⟩, rules := [{ kind := .exemption, who := "foreign law enforcement officer", what := "bring in firearm/ammunition on duty if unexpended removed", refs := [⟨UsLaw.Cfr.T27.«s478.115», "d", some 3⟩], quote := "Foreign law enforcement officers of friendly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.115», "e", some 9⟩, rules := [{ kind := .power, who := "Secretary of the Treasury or delegate", what := "require permit for importation of firearms or ammunition", cond := ["in interest of public safety and necessity"], refs := [⟨UsLaw.Cfr.T27.«s478.115», "d/1", some 4⟩, ⟨UsLaw.Cfr.T27.«s478.115», "d/2", some 5⟩, ⟨UsLaw.Cfr.T27.«s478.115», "d/3", some 6⟩, ⟨UsLaw.Cfr.T27.«s478.115», "d/4", some 7⟩, ⟨UsLaw.Cfr.T27.«s478.115», "d/5", some 8⟩], quote := "Secretary of the Treasury or his" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s478_116 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.116»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.116», "", none⟩, rules := [{ kind := .duty, who := "Director", what := "permit conditional importation for examining and testing", quote := "The Director shall permit the conditional" },
-        { kind := .duty, who := "applicant", what := "file conditional importation application on Form 6", amt := "2 copies", refs := [⟨UsLaw.Cfr.T27.«s478.116», "", none⟩], quote := "An application on ATF Form 6" },
-        { kind := .power, who := "Director", what := "impose conditions on conditional importation", refs := [⟨UsLaw.Cfr.T27.«s478.116», "", none⟩], quote := "The Director may impose conditions upon" },
-        { kind := .duty, who := "Customs", what := "release conditional import upon duties and prescribed manner", cond := ["payment of customs duties, if applicable"], refs := [⟨UsLaw.Cfr.T27.«s478.116», "", none⟩], quote := "shall be released from Customs custody" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s771.100», "", none⟩, rules := [{ kind := .power, who := "Director", what := "assign case to another administrative law judge if designated judge becomes unavailable", quote := "Director may assign the case to" }] }],
     worded := [none] }
 
-noncomputable def c_s478_117 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.117»,
+noncomputable def c_s771_105 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.105»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.117», "", none⟩, rules := [{ kind := .permission, who := "territorial authorities or designated US officers", what := "perform Customs officer functions in insular possessions", scope := "insular possessions outside customs territory", quote := "may be performed by the appropriate" },
-        { kind := .definition, who := "customs territory", what := "United States, DC, and Puerto Rico", quote := "customs territory means the United States" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s771.105», "", none⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "render recommended decision within reasonable time after hearing concludes", quote := "administrative law judge shall render his" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.105», "a", some 0⟩, rules := [{ kind := .effect, who := "recommended decision", what := "consist of a brief statement of issues of fact involved", quote := "brief statement of the issues of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.105», "b", some 1⟩, rules := [{ kind := .effect, who := "recommended decision", what := "consist of findings, conclusions, reasons, and record references on all material issues", quote := "findings and conclusions, as well as" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.105», "c", some 2⟩, rules := [{ kind := .effect, who := "recommended decision", what := "consist of recommended determination as to revocation or denial", quote := "recommended determination as to the revocation" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s771_106 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.106», "", none⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "certify and forward complete record and recommended decision to Director and parties", quote := "shall certify the complete record of" }] }],
     worded := [none] }
 
-noncomputable def c_s478_118 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.118»,
+noncomputable def c_s771_107 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.107»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.118», "", none⟩, rules := [{ kind := .permission, who := "licensed importer", what := "import curios or relics rifles, shotguns, sporting handguns", refs := [⟨UsLaw.Usc.T26.«s5845», "a", some 0⟩], quote := "licensed importer may import all rifles" },
-        { kind := .duty, who := "licensed importer", what := "meet 27 CFR part 479 importation provisions", cond := ["curio or relic is 5845(a) firearm"], refs := [⟨UsLaw.Usc.T26.«s5845», "a", some 0⟩], quote := "must also meet the importation provisions" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_120 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.120», "a", some 0⟩, rules := [{ kind := .duty, who := "nonimmigrant alien", what := "obtain approved Form 6NIA before importing", cond := ["importing temporarily for hunting or sporting purposes"], quote := "must first obtain an approved ATF" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.120», "b/1", some 2⟩, rules := [{ kind := .duty, who := "nonimmigrant alien or licensee", what := "attach exception or waiver documentation to form", refs := [⟨UsLaw.Usc.T18.«s922», "y/2", some 259⟩, ⟨UsLaw.Usc.T18.«s922», "y/3", some 266⟩], quote := "must attach applicable documentation to the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.120», "b/2", some 3⟩, rules := [{ kind := .duty, who := "alien admitted under nonimmigrant visa", what := "provide CBP exception or waiver documentation before importing", refs := [⟨UsLaw.Usc.T18.«s922», "y/2", some 259⟩, ⟨UsLaw.Usc.T18.«s922», "y/3", some 266⟩], quote := "must provide the United States Customs" }] }],
-    worded := [some 0, some 2, some 3] }
-
-noncomputable def c_s478_121 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.121», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee", what := "retain firearms transaction records on licensed premises", refs := [⟨UsLaw.Cfr.T27.«s478.129», "", none⟩], quote := "shall be retained on the licensed" },
-        { kind := .duty, who := "licensee", what := "retain ammunition records on licensed premises", refs := [⟨UsLaw.Cfr.T27.«s478.125», "", none⟩], quote := "records pertaining to ammunition prescribed by" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.121», "b", some 1⟩, rules := [{ kind := .power, who := "ATF officers", what := "enter premises of licensee to inspect records", refs := [⟨UsLaw.Cfr.T27.«s478.23», "", none⟩], quote := "ATF officers may, for the purposes" },
-        { kind := .duty, who := "licensee", what := "make records available for examination or inspection", refs := [⟨UsLaw.Cfr.T27.«s478.23», "", none⟩, ⟨UsLaw.Usc.T18.«s923», "g", some 34⟩], quote := "requires licensed importers, licensed manufacturers, licensed" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.121», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee", what := "maintain prescribed records of firearms and ammunition", quote := "Each licensed importer, licensed manufacturer, licensed" },
-        { kind := .prohibition, who := "licensee", what := "knowingly make false entry or fail to maintain", refs := [⟨UsLaw.Usc.T18.«s922», "m", some 85⟩], quote := "unlawful for any licensed importer, licensed" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.121», "d", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s478_122 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.122», "a", some 0⟩, rules := [{ kind := .duty, who := "licensed importer", what := "record required firearm acquisition information within 15 days", exc := ["same-day return after adjustment or repair"], when := "not later than 15 days", refs := [⟨UsLaw.Cfr.T27.«s478.122», "b", some 1⟩], quote := "each licensed importer shall record the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.122», "b", some 1⟩, rules := [{ kind := .duty, who := "licensed importer", what := "maintain firearm disposition record on licensed premises", refs := [⟨UsLaw.Cfr.T27.«s478.149», "", none⟩], quote := "record of each firearm disposed of" },
-        { kind := .duty, who := "licensed importer", what := "maintain separate armor piercing ammunition disposition record", refs := [⟨UsLaw.Cfr.T27.«s478.149», "", none⟩], quote := "separate record of armor piercing ammunition" },
-        { kind := .duty, who := "licensed importer", what := "record reference to duplicate entry as disposition", cond := ["licensee records duplicate entry"], refs := [⟨UsLaw.Cfr.T27.«s478.122», "b", some 1⟩], quote := "licensee shall record a reference to" },
-        { kind := .duty, who := "licensed importer", what := "enter transaction info in record within seven days", when := "not later than 7th day", refs := [⟨UsLaw.Cfr.T27.«s478.122», "b", some 1⟩], quote := "entered in the proper record book" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.122», "c", some 2⟩, rules := [{ kind := .power, who := "Director", what := "authorize alternate records for firearms and ammunition", cond := ["shown records accurately disclose required info"], refs := [⟨UsLaw.Cfr.T27.«s478.122», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s478.122», "b", some 1⟩], quote := "Director may authorize alternate records to" },
-        { kind := .duty, who := "licensed importer", what := "submit letter application describing proposed alternate records", cond := ["proposing to use alternate records"], refs := [⟨UsLaw.Cfr.T27.«s478.122», "c", some 2⟩], quote := "shall submit a letter application to" },
-        { kind := .prohibition, who := "licensed importer", what := "not employ alternate records until Director approval", refs := [⟨UsLaw.Cfr.T27.«s478.122», "c", some 2⟩], quote := "alternate records shall not be employed" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s478_123 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.123»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.123», "a", some 0⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "record acquisition details of each firearm manufactured or acquired", exc := ["adjustment or repair returned to same person on same day"], refs := [⟨UsLaw.Cfr.T27.«s478.122», "", none⟩, ⟨UsLaw.Usc.T26.«s5845», "", none⟩], quote := "each licensed manufacturer shall record the name" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.123», "b", some 1⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "maintain record of firearm dispositions and armor piercing ammunition dispositions", refs := [⟨UsLaw.Cfr.T27.«s478.122», "", none⟩, ⟨UsLaw.Cfr.T27.«s478.149», "", none⟩], quote := "A record of each firearm disposed of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.123», "c", some 2⟩, rules := [{ kind := .power, who := "Director", what := "authorize alternate records for firearm and ammunition acquisitions or dispositions", quote := "The Director may authorize alternate records" },
-        { kind := .prohibition, who := "licensed manufacturer", what := "use proposed alternate records without approval from Director", quote := "Such alternate records shall not be employed" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s478_124 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.124»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "a", some 0⟩, rules := [{ kind := .prohibition, who := "licensed importer, manufacturer, or dealer", what := "dispose of firearm to non-licensee without Form 4473", exc := ["repair or customizing returned to same person"], refs := [⟨UsLaw.Cfr.T27.«s478.94», "", none⟩, ⟨UsLaw.Cfr.T27.«s478.125a», "", none⟩], quote := "shall not sell or otherwise dispose" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "b", some 1⟩, rules := [{ kind := .duty, who := "licensed manufacturer, importer, or dealer", what := "retain Form 4473 in alphabetical, chronological, or numerical order", quote := "shall retain in alphabetical (by name of purchaser)" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "c/1", some 3⟩, rules := [{ kind := .duty, who := "licensed importer, manufacturer, or dealer", what := "obtain completed Form 4473 from transferee prior to over-the-counter transfer", quote := "shall obtain a Form 4473 from" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "c/2", some 4⟩, rules := [{ kind := .other, who := "ATF Form 4473", what := "request optional transferee information including social security number", quote := "ATF Form 4473 also requests certain optional" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "c/3/i", some 6⟩, rules := [{ kind := .duty, who := "licensee", what := "verify transferee identity by examining identification document and noting type", refs := [⟨UsLaw.Cfr.T27.«s478.11», "", none⟩], quote := "Shall verify the identity of the transferee" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "c/3/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "c/3/iii", some 8⟩, rules := [{ kind := .duty, who := "licensee", what := "obtain documentation, note type, and attach copy for nonimmigrant alien transferee", quote := "Must, in the case of a transferee" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "c/3/iv", some 9⟩, rules := [{ kind := .duty, who := "licensee", what := "comply with § 478.102 and record NICS contact date and response", refs := [⟨UsLaw.Cfr.T27.«s478.102», "", none⟩], quote := "Shall comply with the requirements of § 478.102" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "c/4", some 10⟩, rules := [{ kind := .duty, who := "licensee", what := "identify firearm to be transferred by listing required particulars on Form 4473", quote := "The licensee shall identify the firearm" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "c/5", some 11⟩, rules := [{ kind := .duty, who := "licensee", what := "sign and date Form 4473 and transfer firearm", cond := ["licensee lacks knowledge or cause that transferee is disqualified"], quote := "The licensee shall sign and date the form" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "d", some 12⟩, rules := [{ kind := .duty, who := "licensee and transferee", what := "comply with paragraph (c) prior to out-of-State shotgun or rifle transfer", refs := [⟨UsLaw.Cfr.T27.«s478.124», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s478.96», "c", some 2⟩], quote := "shall comply with the requirements of paragraph (c)" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "e", some 13⟩, rules := [{ kind := .duty, who := "licensee and transferee", what := "comply with paragraph (c) prior to sporting loan or rental transfer", refs := [⟨UsLaw.Cfr.T27.«s478.124», "c", some 2⟩], quote := "shall comply with the provisions of paragraph (c)" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "f", some 14⟩, rules := [{ kind := .duty, who := "transferee", what := "submit Form 4473 in duplicate for qualifying non-over-the-counter transaction", refs := [⟨UsLaw.Cfr.T27.«s478.102», "a", some 0⟩], quote := "Form 4473 shall be submitted, in duplicate" },
-        { kind := .duty, who := "licensee", what := "list firearm details, mail copy to law enforcement, and delay delivery", when := "at least 7 days post-receipt or return", quote := "The licensee shall prior to shipment" },
-        { kind := .duty, who := "licensee", what := "retain original Form 4473 and evidence of law enforcement delivery or rejection", quote := "The original Form 4473, and evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "g", some 15⟩, rules := [{ kind := .duty, who := "licensee", what := "obtain required transferee information and sworn written statement from authorized individual", cond := ["transferee is other than an individual"], quote := "shall obtain from the transferee the information" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "h", some 16⟩, rules := [{ kind := .effect, who := "section requirements", what := "apply in addition to any other recordkeeping requirement", quote := "The requirements of this section shall be in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.124», "h/i", some 17⟩, rules := [{ kind := .permission, who := "licensee", what := "obtain emergency supply of Forms 4473 from Director of Industry Operations", refs := [⟨UsLaw.Cfr.T27.«s478.21», "", none⟩], quote := "A licensee may obtain, upon request" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s478_125 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "a", some 0⟩, rules := [{ kind := .duty, who := "licensed collector", what := "record armor piercing ammunition disposition in bound record", when := "at time transaction is made", refs := [⟨UsLaw.Cfr.T27.«s478.125», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s478.125», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s478.125», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s478.125», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s478.125», "a/5", some 5⟩, ⟨UsLaw.Cfr.T27.«s478.125», "a/6", some 6⟩, ⟨UsLaw.Cfr.T27.«s478.125», "d", some 9⟩], quote := "recorded in a bound record at" },
-        { kind := .duty, who := "licensed collector", what := "retain bound record on licensed premises", when := "at least 2 years post-transaction", quote := "retained on the licensed premises of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "b", some 7⟩, rules := [{ kind := .duty, who := "licensed collector", what := "record armor piercing ammunition sales to licensee per importer rules", refs := [⟨UsLaw.Cfr.T27.«s478.122», "b", some 1⟩], quote := "recorded and maintained in the manner" },
-        { kind := .permission, who := "licensed collector", what := "record transferee license number instead of address", quote := "license number of the transferee may" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "c", some 8⟩, rules := [{ kind := .duty, who := "licensed dealer", what := "maintain record of armor piercing ammunition governmental dispositions", when := "at least 2 years post-transaction", refs := [⟨UsLaw.Cfr.T27.«s478.99», "e", some 26⟩, ⟨UsLaw.Cfr.T27.«s478.122», "b", some 1⟩], quote := "record of armor piercing ammunition disposed" },
-        { kind := .duty, who := "licensed dealer", what := "maintain separate record showing acquisition date of ammunition", refs := [⟨UsLaw.Cfr.T27.«s478.99», "e", some 26⟩], quote := "maintain a record showing the date" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "d", some 9⟩, rules := [{ kind := .permission, who := "licensed collector", what := "delay entry into bound record up to 7 days", cond := ["commercial record contains required info", "conditions met"], refs := [⟨UsLaw.Cfr.T27.«s478.125», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s478.125», "d/1", some 10⟩, ⟨UsLaw.Cfr.T27.«s478.125», "d/2", some 11⟩], quote := "delay making the required entry into" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "d/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "d/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "e", some 12⟩, rules := [{ kind := .duty, who := "licensed dealer", what := "record each firearms receipt and disposition in bound record", exc := ["same-day return after adjustment or repair"], refs := [⟨UsLaw.Cfr.T27.«s478.125», "g", some 16⟩, ⟨UsLaw.Cfr.T27.«s478.125», "h/i", some 18⟩], quote := "enter into a record each receipt" },
-        { kind := .duty, who := "licensed dealer", what := "inventory possessed firearms before commencing or continuing business", quote := "inventory the firearms possessed for such" },
-        { kind := .duty, who := "licensed dealer", what := "record acquisition not later than close of next business day", exc := ["delayed under commercial record or PMF rules"], refs := [⟨UsLaw.Cfr.T27.«s478.125», "g", some 16⟩, ⟨UsLaw.Cfr.T27.«s478.125», "h/i", some 18⟩], quote := "close of the next business day" },
-        { kind := .duty, who := "licensed dealer", what := "record disposition not later than seven days following transaction", quote := "not later than seven days following" },
-        { kind := .duty, who := "licensed dealer", what := "retain unrecorded Form 4473 or commercial record separately", when := "until transaction is recorded", quote := "retained, until the transaction is recorded" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "f/1", some 14⟩, rules := [{ kind := .duty, who := "licensed collector", what := "record receipt and disposition of curios or relics in bound record", refs := [⟨UsLaw.Cfr.T27.«s478.125», "g", some 16⟩, ⟨UsLaw.Cfr.T27.«s478.125», "h/i", some 18⟩, ⟨UsLaw.Cfr.T27.«s478.125», "f/2", some 15⟩], quote := "enter into a record each receipt" },
-        { kind := .duty, who := "licensed collector", what := "record curio or relic acquisition by next business day close", exc := ["delayed under commercial record or PMF rules"], refs := [⟨UsLaw.Cfr.T27.«s478.125», "g", some 16⟩, ⟨UsLaw.Cfr.T27.«s478.125», "h/i", some 18⟩], quote := "not later than the close of" },
-        { kind := .duty, who := "licensed collector", what := "record curio or relic disposition within seven days", quote := "not later than seven days following" },
-        { kind := .duty, who := "licensed collector", what := "verify nonlicensee identity and note method on record", quote := "note on the record the method" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "f/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "g", some 16⟩, rules := [{ kind := .permission, who := "licensed dealer or collector", what := "delay bound record entry up to 7 days for acquisition", cond := ["commercial record held with all required info"], refs := [⟨UsLaw.Cfr.T27.«s478.125», "e", some 12⟩, ⟨UsLaw.Cfr.T27.«s478.125», "f/1", some 14⟩], quote := "delay making the required entry into" },
-        { kind := .duty, who := "licensed dealer or collector", what := "enter acquisition info upon disposition of unrecorded firearm", refs := [⟨UsLaw.Cfr.T27.«s478.125», "e", some 12⟩, ⟨UsLaw.Cfr.T27.«s478.125», "f/1", some 14⟩], quote := "enter all required acquisition information regarding" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "h", some 17⟩, rules := [{ kind := .power, who := "Director of Industry Operations", what := "authorize alternate records for dealer or collector", refs := [⟨UsLaw.Cfr.T27.«s478.125», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s478.125», "e", some 12⟩, ⟨UsLaw.Cfr.T27.«s478.125», "f/1", some 14⟩], quote := "authorize alternate records to be maintained" },
-        { kind := .prohibition, who := "licensed dealer or collector", what := "employ alternate records without approval", quote := "not be employed by the licensed" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125», "h/i", some 18⟩, rules := [{ kind := .duty, who := "licensee", what := "record PMF receipt and disposition within timeframe for firearms", exc := ["same-day return after adjustment or repair"], refs := [⟨UsLaw.Cfr.T27.«s478.125», "e", some 12⟩, ⟨UsLaw.Cfr.T27.«s478.92», "a/2", some 17⟩], quote := "licensees must record each receipt or" },
-        { kind := .definition, who := "receipt and acquisition", what := "includes same-day or on-the-spot placement of identifying markings", refs := [⟨UsLaw.Cfr.T27.«s478.92», "a/2", some 17⟩], quote := "receipt” and “acquisition” shall include same-day" },
-        { kind := .duty, who := "licensee", what := "record PMF as manufacturer name where no manufacturer identified", quote := "PMF”) shall be recorded as the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s478_125a : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.125a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125a», "a", some 0⟩, rules := [{ kind := .exemption, who := "licensed manufacturer, importer, or dealer", what := "exempt from Form 4473 and background check for personal collection", cond := ["conditions met"], refs := [⟨UsLaw.Cfr.T27.«s478.125a», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s478.125a», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s478.125a», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s478.125a», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s478.102», "", none⟩], quote := "not required to comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125a», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125a», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125a», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125a», "a/4", some 4⟩, rules := [{ kind := .duty, who := "licensee", what := "enter personal firearm disposition into bound record", refs := [⟨UsLaw.Cfr.T27.«s478.122», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s478.123», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s478.125», "e", some 12⟩], quote := "enters the sale or other disposition" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.125a», "b", some 5⟩, rules := [{ kind := .effect, who := "licensed manufacturer, importer, or dealer", what := "personal collection dispositions subject to nonlicensee statutory restrictions", quote := "subject to the restrictions imposed by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s478_126 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.126»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.126», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee", what := "submit Form 5300.5 transaction information when required by letter", quote := "submit on Form 5300.5, Report" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.126», "b", some 1⟩, rules := [{ kind := .power, who := "Director of Industry Operations", what := "authorize alternate reporting method for transaction information", refs := [⟨UsLaw.Cfr.T27.«s478.126», "a", some 0⟩], quote := "authorize the information to be submitted" },
-        { kind := .prohibition, who := "licensee", what := "employ alternate reporting method before receiving approval", quote := "not be employed by the licensee" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s771.107», "a", some 0⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "approve or disapprove application by order in accordance with recommendation", cond := ["Director of Industry Operations accepts recommended decision"], quote := "shall by order approve or disapprove" },
+        { kind := .duty, who := "Director of Industry Operations", what := "state reasons for record", cond := ["Director of Industry Operations approves application"], quote := "briefly state for the record his" },
+        { kind := .duty, who := "Director of Industry Operations", what := "serve recommended decision on applicant allowing up to 10 days for exceptions", cond := ["Director of Industry Operations disapproves of application"], amt := "10 days", quote := "serve a copy of the administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.107», "b", some 1⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "make findings and conclusions by order", cond := ["Director of Industry Operations rejects recommended decision"], quote := "shall by order make such findings" },
+        { kind := .duty, who := "Director of Industry Operations", what := "state findings, rulings on exceptions, and judge's findings in disapproval order", scope := "decision ordering disapproval of application", quote := "Any decision of the Director of" },
+        { kind := .duty, who := "Director of Industry Operations", what := "serve signed original decision on applicant and place certified copy in record", quote := "signed original of the decision of" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s478_126a : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.126a»,
+noncomputable def c_s771_108 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.108»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.126a», "", none⟩, rules := [{ kind := .duty, who := "licensee", what := "report multiple sales of pistols or revolvers to unlicensed person", exc := ["returned to person from whom received"], when := "close of business on sale date", refs := [⟨UsLaw.Cfr.T27.«s478.124», "", none⟩], quote := "prepare a report of multiple sales" },
-        { kind := .duty, who := "licensee", what := "forward Form 3310.4 copies to ATF and law enforcement agency", when := "by close of business on sale", quote := "forward two copies of Form 3310.4" },
-        { kind := .duty, who := "licensee", what := "retain and attach copy of Form 3310.4 to Form 4473", quote := "retain one copy of Form 3310.4" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T27.«s771.108», "", none⟩, rules := [{ kind := .effect, who := "initial decision", what := "become a part of the record", when := "Director of Industry Operations issues initial decision", refs := [⟨UsLaw.Cfr.T27.«s771.77», "", none⟩, ⟨UsLaw.Cfr.T27.«s771.107», "", none⟩], quote := "decision shall become a part of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.108», "a", some 0⟩, rules := [{ kind := .effect, who := "initial decision", what := "consist of a brief statement of issues involved", quote := "brief statement of the issues involved" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.108», "b", some 1⟩, rules := [{ kind := .effect, who := "initial decision", what := "consist of findings and conclusions as well as reasons therefor", quote := "findings and conclusions, as well as" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.108», "c", some 2⟩, rules := [{ kind := .effect, who := "initial decision", what := "consist of determination on the record", quote := "determination on the record." }] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s478_127 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.127»,
+noncomputable def c_s771_109 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.109»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.127», "", none⟩, rules := [{ kind := .duty, who := "licensee", what := "deliver records to successor when business discontinued and succeeded", quote := "delivered to the successor" },
-        { kind := .duty, who := "licensee", what := "deliver records to ATF within 30 days upon absolute discontinuance", when := "within 30 days post-discontinuance", amt := "30 days", quote := "delivered within 30 days following the" },
-        { kind := .power, who := "Chief, Federal Firearms Licensing Center", what := "arrange delivery of records to authority required by State law", quote := "arrange for the delivery of the" },
-        { kind := .permission, who := "licensee", what := "deliver records to ATF when business discontinued and succeeded", when := "within 30 days post-discontinuance", amt := "30 days", quote := "records may be delivered within 30" }] }],
-    worded := [none] }
-
-noncomputable def c_s478_128 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.128»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.128», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fine up to $5,000, imprisonment up to 5 years, or both", amt := "$5,000 fine, 5 years prison", quote := "fined not more than $5,000" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.128», "b", some 1⟩, rules := [{ kind := .penalty, who := "nonlicensee", what := "fine up to $5,000, imprisonment up to 5 years, or both", amt := "$5,000 fine, 5 years prison", quote := "fined not more than $5,000 or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.128», "c", some 2⟩, rules := [{ kind := .penalty, who := "licensee", what := "fine up to $1,000, imprisonment up to 1 year, or both", amt := "$1,000 fine, 1 year prison", quote := "fined not more than $1,000" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s771.109», "a", some 0⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "enter order revoking, denying renewal, or dismissing in accordance with recommendation", cond := ["Director agrees with recommended decision"], quote := "shall enter an order revoking or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.109», "b", some 1⟩, rules := [{ kind := .permission, who := "Director of Industry Operations", what := "petition Director for review of recommended decision", cond := ["Director disagrees with recommended decision"], refs := [⟨UsLaw.Cfr.T27.«s771.120», "", none⟩], quote := "may file a petition with the" },
+        { kind := .duty, who := "Director of Industry Operations", what := "withhold order pending Director's decision and issue order accordingly", cond := ["Director of Industry Operations petitions Director for review"], quote := "shall withhold issuance of the order" },
+        { kind := .duty, who := "Director of Industry Operations", what := "serve signed original order on licensee or permittee and place copy in record", quote := "signed original of the order of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.109», "c", some 2⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "issue order revoking, denying renewal, or dismissing in accordance with initial decision", when := "initial decision is made under § 771.78(b)", refs := [⟨UsLaw.Cfr.T27.«s771.78», "b", some 1⟩], quote := "shall also issue an order revoking" },
+        { kind := .duty, who := "Director of Industry Operations", what := "serve signed original decision and order on licensee or permittee and file copy", quote := "signed original of the decision and" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s478_129 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.129»,
+noncomputable def c_s771_110 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.110»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.129», "a", some 0⟩, rules := [{ kind := .permission, who := "licensed importers and licensed manufacturers", what := "dispose of records of firearms disposition prior to December 16, 1968", when := "prior to December 16, 1968", quote := "may dispose of records of sale" },
-        { kind := .permission, who := "licensed dealers and licensed collectors", what := "dispose of records of firearms transactions prior to December 16, 1968", when := "prior to December 16, 1968", quote := "may dispose of all records" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.129», "b", some 1⟩, rules := [{ kind := .duty, who := "licensees", what := "retain Form 4473 at business premises until business discontinued", refs := [⟨UsLaw.Cfr.T27.«s478.124», "b", some 1⟩], quote := "Licensees shall retain each Form 4473" },
-        { kind := .permission, who := "licensees", what := "store paper forms over 20 years old at separate warehouse", quote := "may be stored at a separate warehouse" },
-        { kind := .duty, who := "licensees", what := "separately retain Forms 4473 where transfer did not take place", cond := ["transfer did not take place"], quote := "shall be separately retained in alphabetical" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.129», "c", some 2⟩, rules := [{ kind := .duty, who := "licensees", what := "retain Form 5300.35 at least 5 years after notice to CLEO", refs := [⟨UsLaw.Cfr.T27.«s478.150», "c", some 5⟩], quote := "" },
-        { kind := .duty, who := "licensees", what := "retain Form 3310.4 at least 5 years after disposition", quote := "retain each copy of Form 3310.4" },
-        { kind := .duty, who := "licensees", what := "retain Form 3310.11 at least 5 years after report", quote := "retain each copy of Form 3310.11" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.129», "d", some 3⟩, rules := [{ kind := .duty, who := "licensees", what := "maintain records of importation, manufacture, or acquisition until business discontinued", quote := "maintain records of the importation" },
-        { kind := .duty, who := "licensed importers and licensed manufacturers", what := "retain disposition records after December 15, 1968 until business discontinued", when := "after December 15, 1968", quote := "shall be retained until business is discontinued" },
-        { kind := .permission, who := "licensees", what := "store closed paper records with no dispositions in 20 years at warehouse", quote := "may be stored at a separate warehouse" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.129», "e", some 4⟩, rules := [{ kind := .duty, who := "licensed dealers and licensed collectors", what := "retain disposition and receipt records until business or activity discontinued", quote := "shall be retained until business or licensed" },
-        { kind := .permission, who := "licensed dealers and licensed collectors", what := "store closed paper records with no dispositions in 20 years at warehouse", quote := "may be stored at a separate warehouse" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.129», "f", some 5⟩, rules := [{ kind := .duty, who := "licensees", what := "retain documentation required by referenced sections at least 5 years", refs := [⟨UsLaw.Cfr.T27.«s478.132», "", none⟩], quote := "shall be retained in the licensee's permanent" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s478_131 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.131»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.131», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensed importers, manufacturers, and dealers", what := "maintain required records for transactions under alternative provisions", refs := [⟨UsLaw.Cfr.T27.«s478.102», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s478.102», "d", some 9⟩, ⟨UsLaw.Cfr.T27.«s478.131», "a", some 0⟩], quote := "shall maintain the records required by" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.131», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensee", what := "retain permit copy or record permit info on Form 4473", cond := ["transfer is pursuant to permit or license"], refs := [⟨UsLaw.Cfr.T27.«s478.102», "d/1", some 10⟩], quote := "shall either retain a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.131», "a/3", some 3⟩, rules := [{ kind := .duty, who := "licensee", what := "maintain ATF certification for period prescribed in section 478.129(c)", cond := ["transfer is pursuant to ATF certification"], refs := [⟨UsLaw.Cfr.T27.«s478.102», "d/3", some 15⟩, ⟨UsLaw.Cfr.T27.«s478.129», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s478.150», "", none⟩], quote := "shall maintain the certification as part of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.131», "b", some 4⟩, rules := [{ kind := .effect, who := "this section", what := "requirements apply in addition to other recordkeeping requirements of this part", quote := "shall be in addition to any other" }] }],
-    worded := [some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s478_133 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.133»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.133», "", none⟩, rules := [{ kind := .duty, who := "manufacturer, dealer, or recipient licensee", what := "retain evidence specified in section 478.40(c) in permanent records", quote := "shall be retained in the permanent records" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s771.110», "", none⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "furnish copy of revocation or denial order and recommended decision to Director", refs := [⟨UsLaw.Cfr.T27.«s771.109», "a", some 0⟩], quote := "shall furnish a copy of the" },
+        { kind := .duty, who := "Director of Industry Operations", what := "advise Director if order is subsequently set aside on review by courts", quote := "Director of Industry Operations will so" }] }],
     worded := [none] }
 
-noncomputable def c_s478_134 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.134»,
+noncomputable def c_s771_111 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.111»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.134», "a", some 0⟩, rules := [{ kind := .exemption, who := "law enforcement officers purchasing firearms for official use", what := "need not complete Form 4473 or Form 5300.35", cond := ["officer provides required certification on agency letterhead"], quote := "are not required to complete Form 4473" },
-        { kind := .permission, who := "law enforcement officer purchasing firearm for official use", what := "purchase firearm from licensee in another State", cond := ["officer provides required certification on agency letterhead"], quote := "may purchase a firearm from a licensee" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.134», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.134», "b/1/i", some 3⟩, rules := [{ kind := .definition, who := "person in authority", what := "director of public safety, chief, or commissioner of police", scope := "city or county police department", refs := [⟨UsLaw.Cfr.T27.«s478.134», "b/1", some 2⟩], quote := "director of public safety or the chief" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.134», "b/1/ii", some 4⟩, rules := [{ kind := .definition, who := "person in authority", what := "sheriff", scope := "sheriff's office", refs := [⟨UsLaw.Cfr.T27.«s478.134», "b/1", some 2⟩], quote := "In a sheriff's office, the sheriff" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.134», "b/1/iii", some 5⟩, rules := [{ kind := .definition, who := "person in authority", what := "superintendent or assigned office supervisor", scope := "State police or highway patrol department", refs := [⟨UsLaw.Cfr.T27.«s478.134», "b/1", some 2⟩], quote := "superintendent or the supervisor in charge" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.134», "b/1/iv", some 6⟩, rules := [{ kind := .definition, who := "person in authority", what := "assigned office supervisor", scope := "Federal law enforcement offices", refs := [⟨UsLaw.Cfr.T27.«s478.134», "b/1", some 2⟩], quote := "supervisor in charge of the office" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.134», "b/2", some 7⟩, rules := [{ kind := .effect, who := "individual signing on behalf of person in authority", what := "acceptable if proper delegation of authority exists", quote := "acceptable, provided there is a proper delegation" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.134», "c", some 8⟩, rules := [{ kind := .exemption, who := "licensees", what := "need not prepare Form 4473 or Form 5300.35 for qualifying sales", refs := [⟨UsLaw.Cfr.T27.«s478.134», "a", some 0⟩], quote := "not required to prepare a Form 4473" },
-        { kind := .duty, who := "licensees", what := "enter disposition into permanent records and retain certification letter", refs := [⟨UsLaw.Cfr.T27.«s478.134», "a", some 0⟩], quote := "disposition to the officer must be entered" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T27.«s771.111», "", none⟩, rules := [{ kind := .duty, who := "Director of Industry Operations of licensee's location", what := "take jurisdiction over proceeding and take appropriate action", when := "violations occurred outside field division of location", quote := "will take jurisdiction over any proceeding" }] }],
+    worded := [none] }
 
-noncomputable def c_s478_141 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s478.141»,
+noncomputable def c_s771_120 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.120»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s478.141», "", none⟩, rules := [{ kind := .exemption, who := "specified transactions and articles", what := "exempt from part 478", exc := ["sections 478.32(a)(9), 478.32(d)(9), or 478.99(c)(9) apply"], refs := [⟨UsLaw.Cfr.T27.«s478.32», "a/9", some 20⟩, ⟨UsLaw.Cfr.T27.«s478.32», "d/9", some 42⟩, ⟨UsLaw.Cfr.T27.«s478.99», "c/9", some 19⟩], quote := "provisions of this part shall not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.141», "a", some 0⟩, rules := [{ kind := .exemption, who := "firearms or ammunition for government use", what := "transportation, shipment, receipt, possession, or importation exempt", refs := [⟨UsLaw.Cfr.T27.«s478.141», "", none⟩], quote := "imported for, sold or shipped to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.141», "b", some 1⟩, rules := [{ kind := .exemption, who := "firearms or ammunition sold or issued by Secretary of the Army", what := "shipment, receipt, and transportation for competitions or military training exempt", refs := [⟨UsLaw.Cfr.T27.«s478.141», "", none⟩], quote := "sold or issued by the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.141», "c", some 2⟩, rules := [{ kind := .exemption, who := "firearms or ammunition for overseas Armed Forces members or clubs", what := "shipment by licensees exempt", exc := ["otherwise prohibited by Act or Federal law"], refs := [⟨UsLaw.Cfr.T27.«s478.141», "", none⟩], quote := "shipment, unless otherwise prohibited by the" },
-        { kind := .permission, who := "licensed importer, manufacturer, or dealer", what := "submit written request in duplicate to Director for determination", quote := "may submit a written request, in duplicate" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s478.141», "d", some 3⟩, rules := [{ kind := .exemption, who := "antique firearms", what := "transportation, shipment, receipt, possession, or importation exempt", refs := [⟨UsLaw.Cfr.T27.«s478.141», "", none⟩], quote := "importation of any antique firearm" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T27.«s771.120», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant, licensee, permittee, or DIO", what := "appeal adverse decision or ALJ recommendation to Director", quote := "appeal to the Director may be made" },
+        { kind := .procedure, who := "applicant, licensee, or permittee", what := "file petition for review within 15 days of service", when := "within 15 days of service", quote := "filing a petition for review on appeal" },
+        { kind := .procedure, who := "Director of Industry Operations", what := "file petition for review within 15 days of issuance", when := "within 15 days of the issuance", quote := "filing a petition for review on appeal with" },
+        { kind := .duty, who := "petitioning applicant, licensee, or permittee", what := "submit arguments showing decision was without warrant or contrary to law", quote := "must submit arguments showing that the Director" },
+        { kind := .duty, who := "petitioning DIO", what := "submit arguments showing recommended decision was without warrant or unlawful", quote := "petitioning DIO must submit arguments showing" },
+        { kind := .power, who := "Director", what := "exercise all powers ALJ would have in making recommended decision", quote := "exercising all the powers that he would" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.120», "b", some 1⟩, rules := [{ kind := .duty, who := "petitioner", what := "file copy of petition with DIO or serve applicant", quote := "copy of the petition shall be filed" },
+        { kind := .duty, who := "Director of Industry Operations", what := "certify and forward complete original record to Director immediately", when := "in the event of an appeal", quote := "shall immediately certify and forward the complete" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s71_38, c_s71_4, c_s71_45, c_s71_46, c_s71_48, c_s71_49, c_s71_49a, c_s71_49b, c_s71_5, c_s71_55, c_s71_56, c_s71_57, c_s71_58, c_s71_59, c_s71_60, c_s71_61, c_s71_62, c_s71_63, c_s71_64, c_s71_65, c_s71_66, c_s71_67, c_s71_69, c_s71_70, c_s71_71, c_s71_72, c_s71_73, c_s71_74, c_s71_75, c_s71_76, c_s71_77, c_s71_78, c_s71_79, c_s71_80, c_s71_81, c_s71_82, c_s71_83, c_s71_84, c_s71_85, c_s71_86, c_s71_87, c_s71_95, c_s71_96, c_s71_97, c_s71_98, c_s71_99, c_s72_1, c_s72_11, c_s72_2, c_s72_21, c_s72_22, c_s72_23, c_s72_24, c_s72_25, c_s72_26, c_s72_27, c_s72_31, c_s72_32, c_s72_33, c_s72_34, c_s72_35, c_s72_36, c_s72_37, c_s72_38, c_s72_39, c_s72_40, c_s72_41, c_s72_51, c_s72_61, c_s72_62, c_s72_63, c_s72_64, c_s72_65, c_s72_66, c_s72_67, c_s72_68, c_s72_69, c_s72_81, c_s73_1, c_s73_10, c_s73_11, c_s73_12, c_s73_3, c_s73_30, c_s73_31, c_s73_32, c_s73_33, c_s73_34, c_s73_35, c_s73_40, c_s478_100, c_s478_101, c_s478_102, c_s478_103, c_s478_104, c_s478_111, c_s478_112, c_s478_113, c_s478_113a, c_s478_114, c_s478_115, c_s478_116, c_s478_117, c_s478_118, c_s478_120, c_s478_121, c_s478_122, c_s478_123, c_s478_124, c_s478_125, c_s478_125a, c_s478_126, c_s478_126a, c_s478_127, c_s478_128, c_s478_129, c_s478_131, c_s478_133, c_s478_134, c_s478_141]
+noncomputable def c_s771_121 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.121», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "afford reasonable opportunity for proposed findings and oral argument", when := "on appeal", quote := "shall afford a reasonable opportunity for" },
+        { kind := .power, who := "Director", what := "alter or modify finding, affirm, reverse, modify, or remand", when := "on appeal", quote := "may alter or modify any finding" },
+        { kind := .prohibition, who := "Director", what := "not consider evidence outside the record", when := "on appeal", quote := "shall not consider evidence that is not" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.121», "b", some 1⟩, rules := [{ kind := .effect, who := "affirmed decision", what := "constitutes agency final decision", exc := ["in the case of a remand"], quote := "such decision shall be the agency's final" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.121», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Director", what := "not decide appeal if engaged in investigation or prosecution", cond := ["Director has engaged in an investigation"], quote := "shall not be decided by the Director" },
+        { kind := .duty, who := "Director", what := "state disqualification in writing and refer record to Deputy Director", cond := ["Director has engaged in an investigation"], quote := "shall so state his disqualification in writing" },
+        { kind := .power, who := "Deputy Director", what := "designate Assistant Director or principal aide to consider proceeding", quote := "may designate an Assistant Director or one" },
+        { kind := .duty, who := "agency", what := "place decision in record, serve duplicate on applicant, send copy to DIO", quote := "original copy of the decision on review" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s771_122 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.122», "", none⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "return copy of application marked Disapproved to applicant", cond := ["Director orders denial of application"], quote := "will be returned to the applicant by" },
+        { kind := .effect, who := "stay of revocation", what := "withdrawn and revocation becomes effective upon order of DIO", cond := ["Director orders revocation of license or permit"], quote := "any stay of revocation will be withdrawn" },
+        { kind := .permission, who := "licensee or permittee", what := "continue operations pursuant to § 555.83 pending appeal", refs := [⟨UsLaw.Cfr.T27.«s555.83», "", none⟩], quote := "may continue operations, if at all, pursuant" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_123 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.123», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "prepare record for submission to court", cond := ["applicant, licensee, or permittee appeals to court of appeals"], when := "within 60 days after receipt", quote := "shall prepare the record for submission to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.123», "b", some 1⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "prepare record for submission to court", cond := ["review sought within 60 days without seeking Director review"], refs := [⟨UsLaw.Cfr.T27.«s771.109», "", none⟩], quote := "shall prepare the record for submission to" },
+        { kind := .duty, who := "Director of Industry Operations", what := "notify Director if appeal is taken", cond := ["appeal taken without seeking Director review"], quote := "shall notify the Director if such an" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.123», "c", some 2⟩, rules := [{ kind := .duty, who := "Director or DIO", what := "certify transcript, forward copy to government attorney, file original record", quote := "shall certify the correctness of the transcript" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s771_124 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.124», "", none⟩, rules := [{ kind := .power, who := "administrative law judge", what := "take or order taking of depositions upon application and notice", quote := "may take or order the taking of" },
+        { kind := .duty, who := "person taking deposition", what := "reduce testimony to writing", quote := "testimony shall be reduced to writing by" },
+        { kind := .duty, who := "deponent", what := "subscribe deposition", exc := ["subscribing thereof is waived in writing"], quote := "deposition shall be subscribed by the deponent" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_125 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.125», "", none⟩, rules := [{ kind := .permission, who := "witness", what := "be paid same fees and mileage paid federal court witnesses", quote := "may be paid the same fees and" },
+        { kind := .right, who := "deponent or person taking deposition", what := "receive same fees paid for like services in federal courts", quote := "shall severally be entitled to the same" },
+        { kind := .duty, who := "party summoning witness", what := "pay witness fees and mileage", quote := "fees and mileage shall be paid by" },
+        { kind := .duty, who := "party taking deposition", what := "pay person taking deposition", quote := "shall be paid by the party at" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_126 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.126»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.126», "", none⟩, rules := [{ kind := .effect, who := "Federal Rules of Civil and Criminal Procedure discovery provisions", what := "not controlling in agency proceedings under this part", quote := "are not controlling with respect to agency" },
+        { kind := .permission, who := "either party", what := "petition administrative law judge for non-burdensome discovery", cond := ["party demonstrates interests of justice require disclosure"], quote := "may petition the administrative law judge for" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_127 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.127»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.127», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "rely on judicially-approved privileges to resist production of files", refs := [⟨UsLaw.Usc.T5.«s559», "", none⟩], quote := "may rely on judicially-approved privileges to" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_135 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.135»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.135», "", none⟩, rules := [{ kind := .effect, who := "transcript, pleadings, exhibits, papers, and orders", what := "constitute exclusive record", quote := "shall constitute the exclusive record" },
+        { kind := .duty, who := "administrative law judge", what := "state in findings if decision rests on noticed material facts", cond := ["decision rests on official notice of facts"], quote := "shall so state in his findings" },
+        { kind := .right, who := "party", what := "show facts contrary to officially noticed material facts", cond := ["timely request made"], quote := "be afforded an opportunity to show facts" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_136 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.136»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.136», "", none⟩, rules := [{ kind := .right, who := "party", what := "inspect or copy record during business hours", quote := "shall be available for inspection or copying" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_2 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.2», "", none⟩, rules := [{ kind := .procedure, who := "regulations in part", what := "construed liberally to secure just, expeditious, and efficient determinations", quote := "Regulations in this part shall be liberally" },
+        { kind := .procedure, who := "Federal Rules of Civil Procedure", what := "not controlling but may guide determinations when not provided for", quote := "are not controlling, but may act" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_25 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.25», "a", some 0⟩, rules := [{ kind := .duty, who := "person communicating to Government", what := "address communications and pleadings to administrative law judge and Attorney for Government", cond := ["proceeding pending before administrative law judge"], quote := "shall be addressed to the administrative law" },
+        { kind := .procedure, who := "person communicating to Government", what := "address communications to Director of Industry Operations or Director", cond := ["proceeding not pending before administrative law judge"], quote := "should be addressed to the Director of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.25», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person or administrative law judge", what := "make ex parte communications concerning merits of adjudication", exc := ["required for disposition of authorized ex parte matters"], quote := "no ex parte communications shall be made" },
+        { kind := .duty, who := "administrative law judge", what := "place unauthorized ex parte communications and responses on proceeding record", refs := [⟨UsLaw.Cfr.T27.«s771.25», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s771.25», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s771.25», "b/3", some 4⟩], quote := "place on the record of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.25», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.25», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.25», "b/3", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s771_26 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.26», "", none⟩, rules := [{ kind := .permission, who := "any person", what := "serve formal documents by certified mail, personal delivery, or agreed method", quote := "may be served by mailing a signed, original" },
+        { kind := .permission, who := "any employee of the Department of Justice", what := "make personal service", cond := ["designated by Attorney General or ATF employee"], quote := "personal service may be made by any employee" },
+        { kind := .duty, who := "serving person", what := "file certificate of mailing, return receipt card, or certificate of service", quote := "shall be filed as a part of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_27 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.27», "", none⟩, rules := [{ kind := .permission, who := "any party", what := "serve documents by certified mail, personal service, or agreement", refs := [⟨UsLaw.Cfr.T27.«s771.27», "", none⟩], quote := "may be served by certified mail, by personal" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_28 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.28»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.28», "", none⟩, rules := [{ kind := .procedure, who := "any person", what := "compute time excluding the day of the act", quote := "day of the act, event, or default" },
+        { kind := .procedure, who := "any person", what := "include last day unless Saturday, Sunday, or Federal holiday", quote := "last day of the period to be computed" },
+        { kind := .duty, who := "filing party", what := "receive documents for filing within applicable time limits", quote := "must be received for filing at the appropriate" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_29 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.29», "", none⟩, rules := [{ kind := .power, who := "administrative law judge, Director, or Director of Industry Operations", what := "grant continuances and extend time limits", cond := ["good cause shown"], exc := ["time limit is statutory"], quote := "may grant continuances and, as to all" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_3 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.3», "a", some 0⟩, rules := [{ kind := .power, who := "Director", what := "prescribe all forms required by part 771", quote := "authorized to prescribe all forms required" },
+        { kind := .duty, who := "person submitting form", what := "furnish all information called for by form headings and instructions", quote := "All of the information called for" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.3», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s771_30 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.30», "", none⟩, rules := [{ kind := .right, who := "individual, partner, or corporate officer", what := "appear personally or represent partnership, corporation, or association", cond := ["showing of adequate authorization"], quote := "may appear for himself, or for such" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_31 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.31», "", none⟩, rules := [{ kind := .right, who := "applicant, licensee, or permittee", what := "appear personally or be represented by designated person", quote := "may represent himself, or be represented by" },
+        { kind := .duty, who := "applicant, licensee, or permittee", what := "file duly executed power of attorney and applicable privacy waivers", refs := [⟨UsLaw.Usc.T26.«s6103», "c", some 44⟩], quote := "shall file waivers, if applicable, under the" },
+        { kind := .permission, who := "Director of Industry Operations", what := "be represented by authorized Office of Chief Counsel attorney", quote := "may be represented in proceedings by an attorney" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_35 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.35», "", none⟩, rules := [{ kind := .prohibition, who := "Director of Industry Operations", what := "revoke or deny renewal without advance contemplated notice and compliance opportunity", exc := ["willful violations alleged", "public interest requires otherwise"], quote := "No license or permit shall be revoked" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_36 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.36», "", none⟩, rules := [{ kind := .permission, who := "any person", what := "make settlement proposals to Director of Industry Operations", quote := "proposals of settlement should be made" },
+        { kind := .permission, who := "presiding official", what := "postpone hearing date pending settlement consideration", cond := ["proposals made in good faith without delay"], quote := "date of the hearing may be postponed" },
+        { kind := .power, who := "Director of Industry Operations", what := "reject unsatisfactory proposals and inform party of settlement conditions", quote := "may reject the proposals and may, either" },
+        { kind := .duty, who := "Director of Industry Operations", what := "notify licensee or permittee and dismiss proceeding", cond := ["settlement proposals are considered satisfactory"], quote := "licensee or permittee shall be notified thereof" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_37 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.37», "", none⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "issue contemplated notice and opportunity to show compliance", cond := ["informal settlement possible and no willful violation ascertained"], quote := "shall, in accordance with section 5(b)" },
+        { kind := .duty, who := "Director of Industry Operations", what := "issue revocation or denial notice", cond := ["informal settlement not reached promptly or delay intended"], refs := [⟨UsLaw.Cfr.T27.«s771.42», "", none⟩, ⟨UsLaw.Cfr.T27.«s771.43», "", none⟩], quote := "notice shall be issued in accordance with" },
+        { kind := .effect, who := "contemplated action notice recipient", what := "no entitlement to hearing before administrative law judge", quote := "does not entitle the recipient to a" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_38 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.38»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.38», "", none⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "initiate revocation or denial renewal proceedings", cond := ["licensee or permittee fails to meet requirements timely"], quote := "proceedings for revocation or denial of renewal" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_39 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.39»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.39», "", none⟩, rules := [{ kind := .power, who := "Director of Industry Operations", what := "proceed with revocation or denial of renewal without informal settlement", cond := ["settlement precluded", "immediate action necessary", "noncompliance expected"], quote := "Director of Industry Operations may proceed with" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_40 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.40», "", none⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "issue notice of denial on ATF Form 5400.11", cond := ["applicant is not eligible under § 555.49"], refs := [⟨UsLaw.Cfr.T27.«s555.49», "", none⟩], quote := "shall issue a notice of denial on" },
+        { kind := .duty, who := "Director of Industry Operations", what := "return disapproved application copy to applicant", cond := ["no hearing request filed within 15 days"], quote := "copy of the application, marked “Disapproved,” will" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_41 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.41», "", none⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "issue notice of renewal denial or license revocation", cond := ["licensee or permittee unlikely to comply or ineligible"], refs := [⟨UsLaw.Cfr.T27.«s555.71», "", none⟩], quote := "shall issue a notice of denial of" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_42 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.42», "", none⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "issue notice for revocation of license or permit", cond := ["willful violation or ineligibility believed"], quote := "shall issue a notice for the revocation" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_43 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.43», "", none⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "issue denial of license or permit application", cond := ["applicant not entitled to license or permit"], quote := "shall issue a denial of the application" },
+        { kind := .definition, who := "ineligible applicant", what := "applicant failing to meet statutory and regulatory requirements", refs := [⟨UsLaw.Usc.T18.«s843», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s555.49», "", none⟩], quote := "applicant is not eligible for a license" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_5 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.5», "", none⟩, rules := [{ kind := .definition, who := "Administrative law judge", what := "person appointed pursuant to 5 U.S.C. 3105 designated to preside", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩], quote := "The person appointed pursuant to 5 U.S.C." },
+        { kind := .definition, who := "Applicant", what := "person filing license or permit application under 18 U.S.C. chapter 40", quote := "Any person who has filed an application" },
+        { kind := .definition, who := "Application", what := "application for license or permit under 18 U.S.C. chapter 40", quote := "Any application for a license or permit" },
+        { kind := .definition, who := "ATF", what := "Bureau of Alcohol, Tobacco, Firearms, and Explosives, Department of Justice", quote := "The Bureau of Alcohol, Tobacco, Firearms" },
+        { kind := .definition, who := "Attorney for the Government", what := "ATF Chief Counsel attorney authorized to represent Director of Industry Operations", quote := "An attorney in the ATF Office of" },
+        { kind := .definition, who := "CFR", what := "Code of Federal Regulations", quote := "The Code of Federal Regulations." },
+        { kind := .definition, who := "Contemplated notice", what := "notice contemplating revocation or denial of renewal of license or permit", quote := "Includes any notice contemplating the revocation" },
+        { kind := .definition, who := "Director", what := "Director, Bureau of Alcohol, Tobacco, Firearms, and Explosives, Department of Justice", quote := "The Director, Bureau of Alcohol, Tobacco" },
+        { kind := .definition, who := "Director of Industry Operations", what := "principal ATF official in Field Operations division administering part regulations", quote := "The principal ATF official in a Field" },
+        { kind := .definition, who := "Ex parte communication", what := "non-public oral or written communication without reasonable prior notice to parties", quote := "An oral or written communication not on" },
+        { kind := .definition, who := "Initial decision", what := "decision of Director of Industry Operations regarding license or permit status", quote := "The decision of the Director of Industry" },
+        { kind := .definition, who := "Final decision", what := "definitive decision of ATF", quote := "The definitive decision of ATF" },
+        { kind := .definition, who := "License", what := "entitlement to transport, ship, receive explosives and conduct specified business", quote := "entitles the licensee to transport, ship" },
+        { kind := .definition, who := "Licensee", what := "importer, manufacturer, or dealer licensed under chapter 40 and part 555", quote := "Any importer, manufacturer, or dealer licensed" },
+        { kind := .definition, who := "Limited permit", what := "permit authorizing receipt of explosives from resident licensee on six occasions", amt := "<=6 occasions", quote := "A permit issued to a person authorizing" },
+        { kind := .definition, who := "Other term", what := "term defined in explosives laws, part 555, or APA", refs := [⟨UsLaw.Usc.T5.«s551», "", none⟩], quote := "Any other term defined in the Federal" },
+        { kind := .definition, who := "Permittee", what := "user of explosives who obtained user permit or limited permit", quote := "Any user of explosives for a lawful" },
+        { kind := .definition, who := "Person", what := "individual or legal entity", quote := "Any individual, corporation, company, association" },
+        { kind := .definition, who := "Recommended decision", what := "advisory decision of administrative law judge regarding license or permit action", quote := "The advisory decision of the administrative law" },
+        { kind := .definition, who := "User-limited permit", what := "user permit valid only for single purchase transaction", quote := "A user permit valid only for a" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.5», "1", some 0⟩, rules := [{ kind := .definition, who := "User permit", what := "permit authorizing acquisition of explosives out-of-state or abroad", quote := "Acquire for his own use explosive materials" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.5», "2", some 1⟩, rules := [{ kind := .definition, who := "User permit", what := "permit authorizing transportation of explosive materials in interstate/foreign commerce", quote := "Transport explosive materials in interstate or foreign" },
+        { kind := .definition, who := "Willfulness", what := "plain indifference to, or purposeful disregard of, known legal duty", quote := "The plain indifference to, or purposeful" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s771_55 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.55», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.55», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "specify authority and jurisdiction sections in revocation or renewal denial", quote := "sections of law and regulations relied upon" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.55», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "specify grounds, factual violations, dates, places, and sections violated", quote := "specific grounds upon which the revocation or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.55», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "specify revocation effective date", scope := "revocation notices", quote := "date on which the action is effective" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.55», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "advise licensee or permittee of 15-day hearing request deadline", quote := "has 15 days from receipt of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.55», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.55», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "set forth legal authority and jurisdiction in initial denial notice", quote := "sections of law and regulations relied upon" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.55», "b/2", some 7⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "set forth specific grounds and factual basis for initial denial", quote := "specific grounds upon which the denial is" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.55», "b/3", some 8⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "state application disapproved unless hearing requested within 15 days", quote := "application will be disapproved unless a hearing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s771_56 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.56», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.56», "a", some 0⟩, rules := [{ kind := .effect, who := "ATF Form 5400.9", what := "prescribed form for revocation or renewal denial post-hearing", quote := "ATF Form 5400.9, “Order After Denial" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.56», "b", some 1⟩, rules := [{ kind := .effect, who := "ATF Form 5400.10", what := "prescribed form for revocation notices before hearing", refs := [⟨UsLaw.Cfr.T27.«s771.56», "a", some 0⟩], quote := "Form 5400.10, “Notice of Revocation" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.56», "c", some 2⟩, rules := [{ kind := .effect, who := "ATF Form 5400.11", what := "prescribed form for initial or renewal denial notices before hearing", refs := [⟨UsLaw.Cfr.T27.«s771.56», "a", some 0⟩], quote := "Form 5400.11, “Notice of Denial" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.56», "d", some 3⟩, rules := [{ kind := .effect, who := "ATF Form 5400.12", what := "prescribed form for contemplated revocation or renewal denial", quote := "Form 5400.12, “Notice of Contemplated" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.56», "e", some 4⟩, rules := [{ kind := .power, who := "Director", what := "prescribe other notice forms", quote := "Such other forms as the Director may" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s771_57 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.57», "", none⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "serve signed original form on licensee or permittee", quote := "signed original of the applicable form shall" },
+        { kind := .duty, who := "Director of Industry Operations", what := "send copy to designated administrative law judge", cond := ["hearing requested"], quote := "copy shall be sent to the administrative" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_58 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.58»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.58», "", none⟩, rules := [{ kind := .power, who := "administrative law judge", what := "determine place of hearing considering convenience of parties", quote := "designated place of hearing shall be determined" }] }],
+    worded := [none] }
+
+noncomputable def c_s771_59 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s771.59»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s771.59», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "file written hearing request within 15 days after notice", when := "within 15 days after notice receipt", quote := "file a request in writing with the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.59», "b", some 1⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "forward hearing request and notice copy to Office of Chief Counsel", when := "on receipt of hearing request", quote := "forward a copy of the request, together" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s771.59», "c", some 2⟩, rules := [{ kind := .duty, who := "Director of Industry Operations", what := "notify applicant of administrative law judge assignment", exc := ["administrative law judge has already given notice"], quote := "shall notify the licensee or permittee of" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def all : List Coverage := [c_s71_59, c_s71_60, c_s71_61, c_s71_62, c_s71_63, c_s71_64, c_s71_65, c_s71_66, c_s71_67, c_s71_69, c_s71_70, c_s71_71, c_s71_72, c_s71_73, c_s71_74, c_s71_75, c_s71_76, c_s71_77, c_s71_78, c_s71_79, c_s71_80, c_s71_81, c_s71_82, c_s71_83, c_s71_84, c_s71_85, c_s71_86, c_s71_87, c_s71_95, c_s71_96, c_s71_97, c_s71_98, c_s71_99, c_s72_1, c_s72_11, c_s72_2, c_s72_21, c_s72_22, c_s72_23, c_s72_24, c_s72_25, c_s72_26, c_s72_27, c_s72_31, c_s72_32, c_s72_33, c_s72_34, c_s72_35, c_s72_36, c_s72_37, c_s72_38, c_s72_39, c_s72_40, c_s72_41, c_s72_51, c_s72_61, c_s72_62, c_s72_63, c_s72_64, c_s72_65, c_s72_66, c_s72_67, c_s72_68, c_s72_69, c_s72_81, c_s73_1, c_s73_10, c_s73_11, c_s73_12, c_s73_3, c_s73_30, c_s73_31, c_s73_32, c_s73_33, c_s73_34, c_s73_35, c_s73_40, c_s771_1, c_s771_100, c_s771_105, c_s771_106, c_s771_107, c_s771_108, c_s771_109, c_s771_110, c_s771_111, c_s771_120, c_s771_121, c_s771_122, c_s771_123, c_s771_124, c_s771_125, c_s771_126, c_s771_127, c_s771_135, c_s771_136, c_s771_2, c_s771_25, c_s771_26, c_s771_27, c_s771_28, c_s771_29, c_s771_3, c_s771_30, c_s771_31, c_s771_35, c_s771_36, c_s771_37, c_s771_38, c_s771_39, c_s771_40, c_s771_41, c_s771_42, c_s771_43, c_s771_5, c_s771_55, c_s771_56, c_s771_57, c_s771_58, c_s771_59]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s71_38, c_s71_4, c_s71_45, c_s71_46, c_s71_48, c_s71_49, c_s71_49a, c_s71_49b, c_s71_5, c_s71_55, c_s71_56, c_s71_57, c_s71_58, c_s71_59, c_s71_60, c_s71_61, c_s71_62, c_s71_63, c_s71_64, c_s71_65, c_s71_66, c_s71_67, c_s71_69, c_s71_70, c_s71_71, c_s71_72, c_s71_73, c_s71_74, c_s71_75, c_s71_76, c_s71_77, c_s71_78, c_s71_79, c_s71_80, c_s71_81, c_s71_82, c_s71_83, c_s71_84, c_s71_85, c_s71_86, c_s71_87, c_s71_95, c_s71_96, c_s71_97, c_s71_98, c_s71_99, c_s72_1, c_s72_11, c_s72_2, c_s72_21, c_s72_22, c_s72_23, c_s72_24, c_s72_25, c_s72_26, c_s72_27, c_s72_31, c_s72_32, c_s72_33, c_s72_34, c_s72_35, c_s72_36, c_s72_37, c_s72_38, c_s72_39, c_s72_40, c_s72_41, c_s72_51, c_s72_61, c_s72_62, c_s72_63, c_s72_64, c_s72_65, c_s72_66, c_s72_67, c_s72_68, c_s72_69, c_s72_81, c_s73_1, c_s73_10, c_s73_11, c_s73_12, c_s73_3, c_s73_30, c_s73_31, c_s73_32, c_s73_33, c_s73_34, c_s73_35, c_s73_40, c_s478_100, c_s478_101, c_s478_102, c_s478_103, c_s478_104, c_s478_111, c_s478_112, c_s478_113].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s478_113a, c_s478_114, c_s478_115, c_s478_116, c_s478_117, c_s478_118, c_s478_120, c_s478_121, c_s478_122, c_s478_123, c_s478_124, c_s478_125, c_s478_125a, c_s478_126, c_s478_126a, c_s478_127, c_s478_128, c_s478_129, c_s478_131, c_s478_133, c_s478_134, c_s478_141].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s71_59, c_s71_60, c_s71_61, c_s71_62, c_s71_63, c_s71_64, c_s71_65, c_s71_66, c_s71_67, c_s71_69, c_s71_70, c_s71_71, c_s71_72, c_s71_73, c_s71_74, c_s71_75, c_s71_76, c_s71_77, c_s71_78, c_s71_79, c_s71_80, c_s71_81, c_s71_82, c_s71_83, c_s71_84, c_s71_85, c_s71_86, c_s71_87, c_s71_95, c_s71_96, c_s71_97, c_s71_98, c_s71_99, c_s72_1, c_s72_11, c_s72_2, c_s72_21, c_s72_22, c_s72_23, c_s72_24, c_s72_25, c_s72_26, c_s72_27, c_s72_31, c_s72_32, c_s72_33, c_s72_34, c_s72_35, c_s72_36, c_s72_37, c_s72_38, c_s72_39, c_s72_40, c_s72_41, c_s72_51, c_s72_61, c_s72_62, c_s72_63, c_s72_64, c_s72_65, c_s72_66, c_s72_67, c_s72_68, c_s72_69, c_s72_81, c_s73_1, c_s73_10, c_s73_11, c_s73_12, c_s73_3, c_s73_30, c_s73_31, c_s73_32, c_s73_33, c_s73_34, c_s73_35, c_s73_40, c_s771_1, c_s771_100, c_s771_105, c_s771_106, c_s771_107, c_s771_108, c_s771_109, c_s771_110, c_s771_111, c_s771_120, c_s771_121, c_s771_122, c_s771_123, c_s771_124, c_s771_125, c_s771_126, c_s771_127, c_s771_135, c_s771_136, c_s771_2, c_s771_25, c_s771_26, c_s771_27, c_s771_28, c_s771_29, c_s771_3, c_s771_30, c_s771_31, c_s771_35, c_s771_36, c_s771_37, c_s771_38, c_s771_39, c_s771_40, c_s771_41, c_s771_42, c_s771_43, c_s771_5, c_s771_55, c_s771_56, c_s771_57, c_s771_58, c_s771_59].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T27.N9

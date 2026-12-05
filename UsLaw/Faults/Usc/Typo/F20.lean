@@ -1,9 +1,12 @@
 import UsLaw.Kernel.Fault
+import UsLaw.Usc.T20.S0
 import UsLaw.Usc.T20.S1
 import UsLaw.Usc.T20.S2
 import UsLaw.Usc.T20.S3
 import UsLaw.Usc.T20.S4
 import UsLaw.Usc.T20.S5
+import UsLaw.Usc.T20.S6
+import UsLaw.Usc.T20.S7
 
 namespace UsLaw.Faults.Usc.Typo.F20
 open UsLaw

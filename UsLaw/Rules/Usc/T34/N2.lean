@@ -3,7 +3,7 @@ import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T31.S1
 import UsLaw.Usc.T34.S0
 import UsLaw.Usc.T34.S1
-import UsLaw.Usc.T42.S12
+import UsLaw.Usc.T42.S22
 
 namespace UsLaw.Rules.Usc.T34.N2
 open UsLaw
@@ -1298,7 +1298,7 @@ noncomputable def c_s11313 : Coverage :=
       { loc := ⟨UsLaw.Usc.T34.«s11313», "c/3", some 11⟩, rules := [{ kind := .duty, who := "State entity", what := "assure State entity will evaluate capacity of eligible subgrantees", refs := [⟨UsLaw.Usc.T34.«s11313», "e", some 18⟩], quote := "evaluate the capacity of eligible entities" }] },
       { loc := ⟨UsLaw.Usc.T34.«s11313», "c/4", some 12⟩, rules := [{ kind := .duty, who := "State entity", what := "assure application prepared after consultation with advisory group and organizations", quote := "application was prepared after consultation with" }] },
       { loc := ⟨UsLaw.Usc.T34.«s11313», "d", some 13⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "award grant to State entity", exc := ["State plan approved or waived"], refs := [⟨UsLaw.Usc.T34.«s11313», "d/1/A", some 15⟩, ⟨UsLaw.Usc.T34.«s11313», "d/1/B", some 16⟩, ⟨UsLaw.Usc.T34.«s11313», "d/2", some 17⟩], quote := "may not award a grant to" }] },
-      { loc := ⟨UsLaw.Usc.T34.«s11313», "d/1/A", some 15⟩, rules := [{ kind := .procedure, who := "State", what := "submit plan under ref for fiscal year", quote := "submitted a plan under [ref] for" }] },
+      { loc := ⟨UsLaw.Usc.T34.«s11313», "d/1/A", some 15⟩, rules := [{ kind := .procedure, who := "State", what := "submit plan under ref for fiscal year", quote := "submitted a plan under section 11133 of this title for" }] },
       { loc := ⟨UsLaw.Usc.T34.«s11313», "d/1/B", some 16⟩, rules := [{ kind := .effect, who := "plan", what := "approved by Administrator for fiscal year", quote := "plan is approved by the Administrator" }] },
       { loc := ⟨UsLaw.Usc.T34.«s11313», "d/2", some 17⟩, rules := [{ kind := .power, who := "Administrator", what := "waive required plan for good cause", refs := [⟨UsLaw.Usc.T34.«s11313», "d/1/A", some 15⟩], quote := "finding good cause for a waiver" }] },
       { loc := ⟨UsLaw.Usc.T34.«s11313», "e", some 18⟩, rules := [] },

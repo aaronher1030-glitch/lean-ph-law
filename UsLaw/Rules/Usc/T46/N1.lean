@@ -1,1431 +1,1580 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T18.S2
-import UsLaw.Usc.T33.S4
 import UsLaw.Usc.T46.S0
-import UsLaw.Usc.T46.S1
-import UsLaw.Usc.T49.S2
-import UsLaw.Usc.T8.S0
+import UsLaw.Usc.T46.S3
 
 namespace UsLaw.Rules.Usc.T46.N1
 open UsLaw
 
-noncomputable def c_s3708 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s3708»,
+noncomputable def c_s12134 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12134»,
     items := [
-      { loc := ⟨UsLaw.Usc.T46.«s3708», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3708», "1", some 0⟩, rules := [{ kind := .duty, who := "self-propelled tank vessel of >= 10,000 gross tons", what := "equipped with dual radar system with true-north features", quote := "a dual radar system with short-range" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3708», "2", some 1⟩, rules := [{ kind := .duty, who := "self-propelled tank vessel of >= 10,000 gross tons", what := "equipped with electronic relative motion analyzer", quote := "an electronic relative motion analyzer that is" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3708», "3", some 2⟩, rules := [{ kind := .duty, who := "self-propelled tank vessel of >= 10,000 gross tons", what := "equipped with electronic position-fixing device", quote := "an electronic position-fixing device" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3708», "4", some 3⟩, rules := [{ kind := .duty, who := "self-propelled tank vessel of >= 10,000 gross tons", what := "equipped with adequate communications equipment", quote := "adequate communications equipment" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3708», "5", some 4⟩, rules := [{ kind := .duty, who := "self-propelled tank vessel of >= 10,000 gross tons", what := "equipped with sonic depth finder", quote := "a sonic depth finder" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3708», "6", some 5⟩, rules := [{ kind := .duty, who := "self-propelled tank vessel of >= 10,000 gross tons", what := "equipped with gyrocompass", quote := "a gyrocompass" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3708», "7", some 6⟩, rules := [{ kind := .duty, who := "self-propelled tank vessel of >= 10,000 gross tons", what := "equipped with up-to-date charts", quote := "up-to-date charts" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s3709 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s3709»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s3709», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "exempt vessel from ballast and washing requirements", cond := ["shore-based reception facilities preferred and readily available"], refs := [⟨UsLaw.Usc.T46.«s3704», "", none⟩, ⟨UsLaw.Usc.T46.«s3705», "", none⟩, ⟨UsLaw.Usc.T46.«s3706», "", none⟩], quote := "The Secretary may exempt a vessel from" }] }],
-    worded := [none] }
-
-noncomputable def c_s3710 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s3710»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s3710», "a", some 0⟩, rules := [{ kind := .duty, who := "US vessel with bulk oil or hazardous material", what := "have endorsed certificate of inspection indicating compliance with chapter", quote := "must have a certificate of inspection issued" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3710», "b", some 1⟩, rules := [{ kind := .effect, who := "certificate endorsed under section", what := "valid for not more than 5 years", quote := "valid for not more than 5 years" },
-        { kind := .power, who := "Secretary", what := "renew certificate or issue 30-day temporary certificate", quote := "may issue a temporary certificate valid for" },
-        { kind := .duty, who := "Secretary", what := "suspend or revoke certificate", cond := ["vessel fails to comply with issuance conditions"], quote := "A certificate shall be suspended or revoked" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s3711 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s3711»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s3711», "a", some 0⟩, rules := [{ kind := .prohibition, who := "foreign vessel to which chapter applies", what := "operate in US waters or transfer oil/hazardous material", exc := ["issued certificate of compliance by Secretary"], quote := "only if the vessel has been issued" },
-        { kind := .power, who := "Secretary", what := "issue certificate of compliance after examination or based on foreign document", quote := "The Secretary may issue the certificate only" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3711», "b", some 1⟩, rules := [{ kind := .effect, who := "certificate issued under section", what := "valid for not more than 24 months", quote := "valid for not more than 24 months" },
-        { kind := .power, who := "Secretary", what := "renew certificate or issue temporary certificate up to 30 days", quote := "may issue a temporary certificate valid for" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3711», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "suspend or revoke certificate", cond := ["vessel fails to comply with issuance conditions"], quote := "A certificate shall be suspended or revoked" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s3712 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s3712»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s3712», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify vessel operators of noncompliance and state how to achieve compliance", quote := "The Secretary shall notify the owner, charterer" }] }],
-    worded := [none] }
-
-noncomputable def c_s3713 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s3713»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s3713», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3713», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "violate this chapter or regulation prescribed under this chapter", quote := "violate this chapter or a regulation prescribed" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3713», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "refuse boarding or entry to authorized inspection official", quote := "refuse to permit any official, authorized by" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3713», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "refuse to obey lawful directive issued under this chapter", quote := "refuse to obey a lawful directive issued" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3713», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3713», "b/1", some 5⟩, rules := [{ kind := .prohibition, who := "vessel to which this chapter applies", what := "operate in US waters or ports when not in compliance", quote := "operate on the navigable waters of the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3713», "b/2", some 6⟩, rules := [{ kind := .prohibition, who := "vessel to which this chapter applies", what := "fail to comply with lawful directive issued under chapter", quote := "fail to comply with a lawful directive" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3713», "b/3", some 7⟩, rules := [{ kind := .prohibition, who := "vessel to which this chapter applies", what := "carry bulk oil or hazardous material without certificate endorsement", quote := "carry a type or grade of oil" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s3714 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s3714»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "have covered vessel inspected or examined annually", exc := ["subsection (c) applies"], refs := [⟨UsLaw.Usc.T46.«s3714», "c", some 11⟩], quote := "the Secretary shall have each vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "a/2", some 2⟩, rules := [{ kind := .duty, who := "covered vessel over 10 years of age", what := "undergo special structural and hull inspection", quote := "undergo a special and detailed inspection" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "make contracts for conducting inspections or examinations", quote := "make contracts for conducting inspections or examinations" },
-        { kind := .prohibition, who := "inspector under contract", what := "issue certificate of inspection or compliance", quote := "may not issue a certificate of inspection" },
-        { kind := .permission, who := "inspector under contract", what := "issue a temporary certificate", quote := "inspector may issue a temporary certificate" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe reasonable fees for foreign or contract inspections", refs := [⟨UsLaw.Usc.T46.«s3714», "a/3", some 3⟩], quote := "prescribe by regulation reasonable fees" },
-        { kind := .duty, who := "owner, charterer, or managing operator", what := "pay inspection or examination fees", quote := "liable for the fees" },
-        { kind := .duty, who := "Secretary", what := "deposit fee amounts into the Treasury", quote := "Amounts received as fees shall be deposited" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "a/5", some 5⟩, rules := [{ kind := .permission, who := "Secretary", what := "allow provisional entry of vessel for inspection", quote := "allow provisional entry of a vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "b", some 6⟩, rules := [{ kind := .duty, who := "covered vessel", what := "carry documents Secretary considers necessary for inspection", refs := [⟨UsLaw.Usc.T46.«s3714», "b/1", some 7⟩, ⟨UsLaw.Usc.T46.«s3714», "b/2", some 8⟩, ⟨UsLaw.Usc.T46.«s3714», "b/3", some 9⟩, ⟨UsLaw.Usc.T46.«s3714», "b/4", some 10⟩], quote := "shall have on board those documents" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "b/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "b/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "adopt performance-driven examination schedule for foreign vessels", cond := ["consistent with safety assessment under paragraph (2)"], exc := ["barred under paragraph (3)"], refs := [⟨UsLaw.Usc.T46.«s3714», "c/2", some 13⟩, ⟨UsLaw.Usc.T46.«s3714», "c/3", some 29⟩], quote := "may adopt a performance-driven examination schedule" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2/A", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2/A/i", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider compliance and examination history", when := "developing performance schedule", refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩, ⟨UsLaw.Usc.T46.«s3714», "c/3", some 29⟩], quote := "certificate of compliance and examination history" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2/A/ii", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider violations, detentions, incidents, and casualties history", when := "developing performance schedule", refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩, ⟨UsLaw.Usc.T46.«s3714», "c/3", some 29⟩], quote := "history of violations, vessel detentions" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2/A/iii", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider history of Coast Guard notices of violation", when := "developing performance schedule", refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩, ⟨UsLaw.Usc.T46.«s3714», "c/3", some 29⟩], quote := "history of notices of violation" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2/A/iv", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider flag state safety information", when := "developing performance schedule", refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩, ⟨UsLaw.Usc.T46.«s3714», "c/3", some 29⟩], quote := "safety related information provided by the flag" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2/A/v", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider owner and operator history", when := "developing performance schedule", refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩, ⟨UsLaw.Usc.T46.«s3714», "c/3", some 29⟩], quote := "owner and operator history" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2/A/vi", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider historical classification society data", when := "developing performance schedule", refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩, ⟨UsLaw.Usc.T46.«s3714», "c/3", some 29⟩], quote := "historical classification society data" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2/A/vii", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider cargo-specific documentation", when := "developing performance schedule", refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩, ⟨UsLaw.Usc.T46.«s3714», "c/3", some 29⟩], quote := "cargo-specific documentation" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2/A/viii", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider port state control safety exam data", when := "developing performance schedule", refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩, ⟨UsLaw.Usc.T46.«s3714», "c/3", some 29⟩], quote := "data from port state control safety exams" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2/A/ix", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider repair and maintenance history", when := "developing performance schedule", refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩, ⟨UsLaw.Usc.T46.«s3714», "c/3", some 29⟩], quote := "relevant repair and maintenance history" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2/B", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2/B/i", some 25⟩, rules := [{ kind := .permission, who := "Secretary", what := "consider quality assurance and risk assessment program data", when := "developing performance schedule", refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩, ⟨UsLaw.Usc.T46.«s3714», "c/3", some 29⟩], quote := "data from relevant vessel quality assurance" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2/B/ii", some 26⟩, rules := [{ kind := .permission, who := "Secretary", what := "consider industry inspection regimes data", when := "developing performance schedule", refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩, ⟨UsLaw.Usc.T46.«s3714», "c/3", some 29⟩], quote := "data from industry inspection regimes" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2/B/iii", some 27⟩, rules := [{ kind := .permission, who := "Secretary", what := "consider vessel self-assessments submitted to maritime organizations", when := "developing performance schedule", refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩, ⟨UsLaw.Usc.T46.«s3714», "c/3", some 29⟩], quote := "data from vessel self assessments" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/2/B/iv", some 28⟩, rules := [{ kind := .permission, who := "Secretary", what := "consider other safety-relevant data", when := "developing performance schedule", refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩, ⟨UsLaw.Usc.T46.«s3714», "c/3", some 29⟩], quote := "other safety relevant data or information" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/3", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/3/A", some 30⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "consider vessel eligible for performance schedule", cond := ["vessel detained by Coast Guard within 36 months"], refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩], quote := "shall not consider a vessel eligible" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/3/B", some 31⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "consider vessel eligible for performance schedule", cond := ["proved violation issued against owner or operator within 36 months"], refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩], quote := "shall not consider a vessel eligible" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/3/C", some 32⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "consider vessel eligible for performance schedule", cond := ["vessel suffered marine casualty affecting safe operation within 36 months"], refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩], quote := "shall not consider a vessel eligible" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/4", some 33⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "adopt performance-driven examination schedule", exc := ["conditions of subparagraphs (A), (B), and (C) met"], refs := [⟨UsLaw.Usc.T46.«s3714», "c/1", some 12⟩, ⟨UsLaw.Usc.T46.«s3714», "c/4/A", some 34⟩, ⟨UsLaw.Usc.T46.«s3714», "c/4/B", some 35⟩, ⟨UsLaw.Usc.T46.«s3714», "c/4/C", some 36⟩], quote := "may not adopt a performance-driven examination" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/4/A", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/4/B", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "c/4/C", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3714», "d", some 37⟩, rules := [{ kind := .duty, who := "covered vessel operating in United States", what := "designate person authorized to accept service of process", quote := "have a person designated as authorized" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s3715 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s3715»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s3715», "a", some 0⟩, rules := [{ kind := .permission, who := "vessel", what := "transfer oil or hazardous material after lightering", cond := ["conditions in paragraphs (1) through (5) satisfied"], refs := [⟨UsLaw.Usc.T46.«s3715», "a/1", some 1⟩, ⟨UsLaw.Usc.T46.«s3715», "a/2", some 2⟩, ⟨UsLaw.Usc.T46.«s3715», "a/3", some 3⟩, ⟨UsLaw.Usc.T46.«s3715», "a/4", some 4⟩, ⟨UsLaw.Usc.T46.«s3715», "a/5", some 5⟩], quote := "may transfer oil or hazardous material" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3715», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3715», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3715», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3715», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3715», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3715», "b", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe regulations to carry out subsection (a)", refs := [⟨UsLaw.Usc.T46.«s3715», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s3715», "b/1", some 7⟩, ⟨UsLaw.Usc.T46.«s3715», "b/2", some 8⟩, ⟨UsLaw.Usc.T46.«s3715», "b/3", some 9⟩, ⟨UsLaw.Usc.T46.«s3715», "b/4", some 10⟩, ⟨UsLaw.Usc.T46.«s3715», "b/5", some 11⟩, ⟨UsLaw.Usc.T46.«s3715», "b/6", some 12⟩], quote := "shall prescribe regulations to carry out subsection (a)" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3715», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3715», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3715», "b/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3715», "b/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3715», "b/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3715», "b/6", some 12⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s3716 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s3716»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s3716», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "transfer cargo in United States port", cond := ["discharged unlawful tank washings before arriving"], quote := "may not transfer cargo in a port" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3716», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish effective control and supervisory measures", quote := "establish effective control and supervisory measures" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s3717 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s3717»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s3717», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish marine safety information system", refs := [⟨UsLaw.Usc.T46.«s3717», "a/1", some 1⟩, ⟨UsLaw.Usc.T46.«s3717», "a/2", some 2⟩, ⟨UsLaw.Usc.T46.«s3717», "a/3", some 3⟩, ⟨UsLaw.Usc.T46.«s3717», "a/4", some 4⟩, ⟨UsLaw.Usc.T46.«s3717», "a/5", some 5⟩], quote := "establish a marine safety information system" },
-        { kind := .power, who := "Secretary", what := "require vessel to provide safety information", refs := [⟨UsLaw.Usc.T46.«s3717», "a/1", some 1⟩, ⟨UsLaw.Usc.T46.«s3717», "a/2", some 2⟩, ⟨UsLaw.Usc.T46.«s3717», "a/3", some 3⟩, ⟨UsLaw.Usc.T46.«s3717», "a/4", some 4⟩, ⟨UsLaw.Usc.T46.«s3717», "a/5", some 5⟩], quote := "require the vessel to provide information" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3717», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3717», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3717», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3717», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3717», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3717», "b", some 6⟩, rules := [{ kind := .duty, who := "federal department, agency, or instrumentality head", what := "provide available information upon Secretary's written request", refs := [⟨UsLaw.Usc.T46.«s3717», "a", some 0⟩], quote := "shall provide available information that the Secretary" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s3718 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s3718»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s3718», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "person violating chapter or regulation", what := "civil penalty", amt := "<= $25000 per day", quote := "civil penalty of not more than $25,000" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3718», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "vessel operated in violation of chapter", what := "civil penalty in rem", refs := [⟨UsLaw.Usc.T46.«s3718», "a/1", some 1⟩], quote := "liable in rem for a civil penalty" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3718», "b", some 3⟩, rules := [{ kind := .penalty, who := "person willfully and knowingly violating chapter", what := "class D felony", quote := "commits a class D felony" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3718», "c", some 4⟩, rules := [{ kind := .penalty, who := "person willfully violating with weapon or causing injury", what := "class C felony", quote := "commits a class C felony" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3718», "d", some 5⟩, rules := [{ kind := .power, who := "district courts of the United States", what := "restrain violations of chapter or regulations", quote := "have jurisdiction to restrain a violation" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3718», "e/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Homeland Security", what := "refuse or revoke vessel clearance upon Secretary's request", cond := ["owner, operator, or person in charge liable for penalty"], quote := "refuse or revoke any clearance" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3718», "e/2", some 8⟩, rules := [{ kind := .permission, who := "Secretary", what := "grant clearance or permit upon filing satisfactory bond", refs := [⟨UsLaw.Usc.T46.«s3718», "e/1", some 7⟩], quote := "Clearance or a permit refused or revoked" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8] }
-
-noncomputable def c_s3719 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s3719»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s3719», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe regulations requiring safety measures for single-hull non-self-propelled tank vessels", refs := [⟨UsLaw.Usc.T46.«s3719», "1", some 0⟩, ⟨UsLaw.Usc.T46.«s3719», "2", some 1⟩, ⟨UsLaw.Usc.T46.«s3719», "3", some 2⟩], quote := "prescribe regulations requiring a single hull" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s3719», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3719», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s3719», "3", some 2⟩, rules := [] }],
+      { loc := ⟨UsLaw.Usc.T46.«s12134», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12134», "1", some 0⟩, rules := [{ kind := .effect, who := "certificate of documentation", what := "conclusive evidence of nationality internationally, not in US proceedings", quote := "conclusive evidence of nationality for international" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12134», "2", some 1⟩, rules := [{ kind := .effect, who := "certificate of documentation", what := "conclusive evidence of qualification to engage in specified trade", quote := "conclusive evidence of qualification to engage" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12134», "3", some 2⟩, rules := [{ kind := .effect, who := "certificate of documentation", what := "not conclusive evidence of ownership when ownership is in issue", quote := "not conclusive evidence of ownership in" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s4101 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4101»,
+noncomputable def c_s12135 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12135»,
     items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4101», "", none⟩, rules := [{ kind := .effect, who := "chapter 41", what := "applies to uninspected vessel not subject to chapter 45", refs := [⟨UsLaw.Usc.T46.«s4101», "1", some 0⟩, ⟨UsLaw.Usc.T46.«s4101», "2", some 1⟩], quote := "This chapter applies to an uninspected vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4101», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4101», "2", some 1⟩, rules := [] }],
+      { loc := ⟨UsLaw.Usc.T46.«s12135», "", none⟩, rules := [{ kind := .effect, who := "certificate of documentation or endorsement", what := "invalid", cond := ["fails requirements or commanded by noncitizen noncitizen-national"], refs := [⟨UsLaw.Usc.T46.«s12135», "1", some 0⟩, ⟨UsLaw.Usc.T46.«s12135», "2", some 1⟩], quote := "certificate of documentation or an endorsement" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12135», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12135», "2", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s4102 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4102»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4102», "a", some 0⟩, rules := [{ kind := .duty, who := "machinery-propelled uninspected vessel", what := "carry readily accessible fire extinguishers as prescribed", quote := "provided with the number, type, and size" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4102», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe regulations requiring lifesaving devices on uninspected vessels", quote := "prescribe regulations requiring the installation, maintenance" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4102», "c", some 2⟩, rules := [{ kind := .duty, who := "gasoline uninspected vessel", what := "equip carburetors with flame arrestor or backfire trap", exc := ["outboard motor"], quote := "carburetors of each engine of the vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4102», "d", some 3⟩, rules := [{ kind := .duty, who := "uninspected vessel using volatile liquid fuel", what := "provide prescribed means for ventilating bilges", quote := "provided with the means prescribed by regulation" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4102», "e", some 4⟩, rules := [{ kind := .duty, who := "manned uninspected vessel operating offshore", what := "carry prescribed alerting and locating equipment", scope := "beyond 3 nautical miles", quote := "equipped with the number and type" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4102», "f/1", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "require fire suppression system on towing vessels", quote := "require the installation, maintenance, and use" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4102», "f/2", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "require fire suppression system on vessels towing non-self-propelled tank vessels", refs := [⟨UsLaw.Usc.T46.«s4102», "f/1", some 6⟩], quote := "require under paragraph (1) the use" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7] }
-
-noncomputable def c_s4103 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4103»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4103», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "exempt vessel from chapter", cond := ["good cause exists and safety not adversely affected"], refs := [⟨UsLaw.Usc.T46.«s4103», "a/1", some 1⟩, ⟨UsLaw.Usc.T46.«s4103», "a/2", some 2⟩], quote := "exempt a vessel from any part" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4103», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4103», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4103», "b", some 3⟩, rules := [{ kind := .exemption, who := "outboard racing vessel", what := "safety equipment requirements", when := "competing in race or tuning up", quote := "does not apply to a vessel propelled" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s4105 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4105»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4105», "a", some 0⟩, rules := [{ kind := .effect, who := "chapter 43", what := "applies to uninspected passenger vessels", quote := "Chapter 43 of this title applies" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4105», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "substitute 12 passengers for 6 passengers under section 2101", cond := ["vessel under 24m in USVI complies with UK Code"], refs := [⟨UsLaw.Usc.T46.«s4105», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T46.«s4105», "b/1/B", some 4⟩], quote := "substitute “12 passengers” for “6 passengers”" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4105», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4105», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4105», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4105», "b/2/A", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "make standards identical to UK Codes of Practice", when := "establishing standards under subsection (b)", refs := [⟨UsLaw.Usc.T46.«s4105», "b/1", some 2⟩], quote := "standards shall be identical to those established" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4105», "b/2/B", some 7⟩, rules := [{ kind := .effect, who := "UK Codes of Practice", what := "apply to vessels before standards take effect", refs := [⟨UsLaw.Usc.T46.«s4105», "b/1", some 2⟩, ⟨UsLaw.Usc.T46.«s4105», "b/2/A", some 6⟩], quote := "Codes of Practice referred to in paragraph (1)" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4105», "c", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "substitute 12 passengers for 6 passengers under section 2101", scope := "Crane Lake, St. Louis County, Minnesota", quote := "substitute “12 passengers” for “6 passengers” each" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4105», "d", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "require additional equipment, construction, or operating standards by regulation", quote := "require certain additional equipment which may include" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s4106 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4106»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4106», "", none⟩, rules := [{ kind := .penalty, who := "owner, charterer, managing operator, agent, master, individual", what := "civil penalty for chapter violation", amt := "<= $5000", quote := "civil penalty of not more than $5,000" },
-        { kind := .penalty, who := "vessel", what := "liability in rem for chapter violation", amt := "<= $5000", quote := "vessel also is liable in rem" }] }],
-    worded := [none] }
-
-noncomputable def c_s4301 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4301»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4301», "a", some 0⟩, rules := [{ kind := .effect, who := "chapter 43", what := "applies to recreational vessels on US waters or high seas", quote := "This chapter applies to a recreational vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4301», "b", some 1⟩, rules := [{ kind := .exemption, who := "foreign vessel temporarily operating on US waters", what := "chapter 43", exc := ["expressly otherwise provided"], quote := "does not apply to a foreign vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4301», "c", some 2⟩, rules := [{ kind := .effect, who := "specified New Hampshire waters", what := "declared not waters subject to US jurisdiction", when := "until final judicial decision", quote := "declared not to be waters subject" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s4302 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4302»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe safety regulations for recreational vessels and associated equipment", refs := [⟨UsLaw.Usc.T46.«s4302», "a/1", some 1⟩, ⟨UsLaw.Usc.T46.«s4302», "a/2", some 4⟩, ⟨UsLaw.Usc.T46.«s4302», "a/3", some 5⟩], quote := "prescribe regulations" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "a/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "b", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "specify effective date between 180 days and 24 months", exc := ["critical safety hazard requires earlier date"], quote := "specify an effective date that is not" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "c", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "follow considerations and consult Advisory Committee", when := "prescribing regulations", refs := [⟨UsLaw.Usc.T46.«s4302», "c/1", some 8⟩, ⟨UsLaw.Usc.T46.«s4302», "c/2", some 9⟩, ⟨UsLaw.Usc.T46.«s4302», "c/3", some 10⟩, ⟨UsLaw.Usc.T46.«s4302», "c/4", some 11⟩], quote := "prescribing regulations under this section, the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "c/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "d", some 12⟩, rules := [{ kind := .exemption, who := "vessel operated for bona fide dealer demonstrations", what := "passenger licensing requirements", quote := "does not apply to a vessel being" },
-        { kind := .power, who := "Secretary", what := "require licensing of individuals controlling dealer demonstration vessels", cond := ["necessary for boating safety based on substantial evidence"], quote := "prescribe regulations requiring the licensing of individuals" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "e/1", some 14⟩, rules := [{ kind := .definition, who := "model year", what := "June 1 to July 31 of following year", exc := ["altered under paragraph (2)"], refs := [⟨UsLaw.Usc.T46.«s4302», "e/1/A", some 15⟩, ⟨UsLaw.Usc.T46.«s4302», "e/1/B", some 16⟩, ⟨UsLaw.Usc.T46.«s4302», "e/2", some 17⟩], quote := "model year for recreational vessels" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "e/1/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "e/1/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4302», "e/2", some 17⟩, rules := [{ kind := .power, who := "Secretary", what := "alter model year by no more than 6 months", cond := ["requested by recreational vessel manufacturer"], refs := [⟨UsLaw.Usc.T46.«s4302», "e/1", some 14⟩], quote := "alter a model year for a model" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s4303 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4303»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4303», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "delegate inspection, testing, and examination functions", quote := "delegate to a person, private or public" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4303», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4303», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "conduct research, testing, development, and procure experimental vessels", quote := "conduct research, testing, and development necessary" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4303», "b/2", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "sell experimental vessels", refs := [⟨UsLaw.Usc.T46.«s4303», "b/1", some 2⟩], quote := "subsequently sell those vessels" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s4304 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4304»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4304», "", none⟩, rules := [{ kind := .power, who := "Secretary and Secretary of the Treasury", what := "authorize by joint regulations importation of nonconforming vessels", quote := "authorize by joint regulations the importation" }] }],
-    worded := [none] }
-
-noncomputable def c_s4305 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4305»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4305», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "issue exemption from chapter or regulations", cond := ["recreational vessel safety not adversely affected"], quote := "issue an exemption from this chapter" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4305», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "accept equivalent equipment or safety standard substitution", quote := "accept a substitution for associated equipment" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4306 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4306»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4306», "", none⟩, rules := [{ kind := .prohibition, who := "State or political subdivision", what := "enact or enforce non-identical recreational vessel safety laws", exc := ["permitted by Secretary or un-disapproved article regulation"], quote := "may not establish, continue in effect, or enforce" }] }],
-    worded := [none] }
-
-noncomputable def c_s4307 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4307»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4307», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4307», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not manufacture, sell, import, or introduce noncompliant recreational vessels", exc := ["conforms and lacks defect", "or intended only for export"], quote := "manufacture, construct, assemble, sell" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4307», "a/1/A/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4307», "a/1/A/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4307», "a/1/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4307», "a/2", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "not display false or misleading US standards compliance seal or device", quote := "affix, attach, or display a seal" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4307», "a/3", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "not fail to provide notification or exercise reasonable diligence", refs := [⟨UsLaw.Usc.T46.«s4310», "", none⟩], quote := "fail to provide a notification" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4307», "b", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "not operate vessel in violation of chapter or regulation", quote := "operate a vessel in violation" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s4308 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4308»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4308», "", none⟩, rules := [{ kind := .power, who := "enforcement official", what := "direct individual in charge to take necessary safety steps", cond := ["vessel lacks devices or unsafe", "operation creates especially hazardous condition"], quote := "direct the individual in charge" }] }],
-    worded := [none] }
-
-noncomputable def c_s4309 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4309»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4309», "a", some 0⟩, rules := [{ kind := .duty, who := "recreational vessel manufacturer", what := "maintain records and reports and provide information to Secretary", quote := "establish and maintain records and reports" },
-        { kind := .duty, who := "recreational vessel manufacturer", what := "permit authorized officer to inspect facilities and records", when := "on request", quote := "permit the officer, employee, or agent" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4309», "b", some 1⟩, rules := [{ kind := .effect, who := "trade secret or exempt information", what := "confidential under section 1905", refs := [⟨UsLaw.Usc.T18.«s1905», "", none⟩], quote := "is confidential under section 1905" },
-        { kind := .permission, who := "Secretary", what := "disclose confidential information to concerned officers or in proceedings", quote := "may be disclosed to other officers" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4310 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4310»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4310», "a", some 0⟩, rules := [{ kind := .definition, who := "associated equipment", what := "items Secretary prescribes by regulation as reasonable and furthering chapter", quote := "includes only items or classes" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4310», "b", some 1⟩, rules := [{ kind := .duty, who := "recreational vessel manufacturer", what := "provide notification of defect or noncompliance within reasonable time", cond := ["vessel or equipment left manufacture", "defect or noncompliance discovered"], refs := [⟨UsLaw.Usc.T46.«s4310», "c/1", some 3⟩, ⟨UsLaw.Usc.T46.«s4310», "d", some 10⟩], quote := "provide notification of the defect" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4310», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4310», "c/1/A", some 4⟩, rules := [{ kind := .procedure, who := "recreational vessel manufacturer", what := "notify first purchaser for non-resale by first class or certified mail", quote := "by first class mail or by" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4310», "c/1/B", some 5⟩, rules := [{ kind := .procedure, who := "recreational vessel manufacturer", what := "notify known subsequent purchasers by first class or certified mail", quote := "by first class mail or by" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4310», "c/1/C", some 6⟩, rules := [{ kind := .procedure, who := "recreational vessel manufacturer", what := "notify dealers and distributors by mail or more expeditious means", quote := "by first class mail or by" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4310», "c/2", some 7⟩, rules := [{ kind := .exemption, who := "recreational vessel manufacturer", what := "notification required only for defects discovered within specified timeframes", refs := [⟨UsLaw.Usc.T46.«s4310», "c/2/A", some 8⟩, ⟨UsLaw.Usc.T46.«s4310», "c/2/B", some 9⟩], quote := "is required to be given only" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4310», "c/2/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4310», "c/2/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4310», "d", some 10⟩, rules := [{ kind := .duty, who := "recreational vessel manufacturer", what := "include defect description, hazard evaluation, remedy, and cost undertaking", quote := "shall contain a clear description" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4310», "e", some 11⟩, rules := [{ kind := .duty, who := "recreational vessel manufacturer", what := "provide Secretary copies of safety notices and communications", quote := "provide the Secretary with a copy" },
-        { kind := .permission, who := "Secretary", what := "publish or disclose notice information to assist chapter", exc := ["trade secret unless necessary"], quote := "publish or otherwise disclose to the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4310», "f", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify manufacturer of safety defect or noncompliance findings", cond := ["Secretary decides vessel or equipment defective or noncompliant"], quote := "notify the recreational vessel manufacturer of" },
-        { kind := .permission, who := "Secretary", what := "direct manufacturer to provide required notifications", cond := ["after presentation Secretary decides defect or noncompliance exists"], quote := "direct the manufacturer to provide the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4310», "g", some 13⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations to carry out section including dealer assistance", quote := "may prescribe regulations to carry out" },
-        { kind := .effect, who := "manufacturer", what := "not relieved of section obligations by prescribed regulation", quote := "does not relieve a manufacturer of" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s4311 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4311»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fine of not more than $5,000, imprisonment up to one year, or both", cond := ["willfully operating recreational vessel in violation"], amt := "max $5,000, max 1 year", quote := "fined not more than $5,000" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "b/1", some 2⟩, rules := [{ kind := .penalty, who := "person", what := "civil penalty up to $5,000 per violation, max $250,000 related", amt := "max $5,000, max $250,000", quote := "civil penalty of not more than" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "b/2", some 3⟩, rules := [{ kind := .penalty, who := "person", what := "fine up to $10,000, imprisonment up to one year, or both", cond := ["willfully failing to comply with section 4310(f) order"], amt := "max $10,000, max 1 year", refs := [⟨UsLaw.Usc.T46.«s4310», "f", some 12⟩], quote := "fined not more than $10,000" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "b/3", some 4⟩, rules := [{ kind := .penalty, who := "corporate director, officer, or executive employee", what := "individually liable for penalty under paragraph (1) or (2)", cond := ["knowingly and willfully ordered or authorized violation"], exc := ["reasonable judgment of no substantial risk", "written advice given to Secretary"], refs := [⟨UsLaw.Usc.T46.«s4311», "b/1", some 2⟩, ⟨UsLaw.Usc.T46.«s4311», "b/2", some 3⟩, ⟨UsLaw.Usc.T46.«s4311», "b/3/A", some 5⟩, ⟨UsLaw.Usc.T46.«s4311», "b/3/B", some 6⟩, ⟨UsLaw.Usc.T46.«s4307», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s4310», "f", some 12⟩], quote := "individually liable to the Government" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "b/3/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "b/3/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "c", some 7⟩, rules := [{ kind := .penalty, who := "person", what := "civil penalty up to $100 first, $250 second, $500 subsequent", amt := "max $100, max $250, max $500", refs := [⟨UsLaw.Usc.T46.«s4311», "c/1", some 8⟩, ⟨UsLaw.Usc.T46.«s4311», "c/2", some 9⟩, ⟨UsLaw.Usc.T46.«s4311», "c/3", some 10⟩], quote := "civil penalty of not more than" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "d", some 11⟩, rules := [{ kind := .penalty, who := "person", what := "civil penalty of not more than $1,000", amt := "max $1,000", quote := "civil penalty of not more than $1,000" },
-        { kind := .effect, who := "vessel", what := "liable in rem for penalty if violation involves operation", quote := "vessel also is liable in rem" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "e", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "refer collection of penalty up to $200 to magistrate judge", amt := "max $200", quote := "refer the matter of collection of" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "f", some 13⟩, rules := [{ kind := .power, who := "district courts of the United States", what := "jurisdiction to restrain violations or nonconforming commerce", quote := "have jurisdiction to restrain a violation" },
-        { kind := .procedure, who := "Attorney General", what := "bring civil action by filing petition for Government", quote := "shall be brought by filing a" },
-        { kind := .procedure, who := "Secretary", what := "give notice and opportunity to present views before injunction action", exc := ["knowing and willful violation"], when := "when practicable", quote := "shall give notice to a person" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "g", some 14⟩, rules := [{ kind := .exemption, who := "person", what := "not subject to penalty", cond := ["exercised reasonable care without reason to know", "or holds manufacturer certificate"], exc := ["knows or should have known nonconforming"], refs := [⟨UsLaw.Usc.T46.«s4311», "g/1", some 15⟩, ⟨UsLaw.Usc.T46.«s4311», "g/2", some 16⟩], quote := "not subject to a penalty under" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "g/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "g/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4311», "h", some 17⟩, rules := [{ kind := .effect, who := "person", what := "compliance does not relieve liability at common law or State law", quote := "does not relieve a person from" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s4312 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4312»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or dealer", what := "equip covered vessel with compliant cut-off switch and link", cond := ["installs propulsion machinery and associated starting controls"], quote := "equip such vessel with an engine" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "b/1", some 2⟩, rules := [{ kind := .duty, who := "individual operating covered recreational vessel", what := "use engine cut-off switch link while operating on plane or above displacement speed", exc := ["main helm in enclosed cabin", "or switch not present and not required"], refs := [⟨UsLaw.Usc.T46.«s4312», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T46.«s4312», "b/2/B", some 5⟩], quote := "shall use an engine cut-off" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "b/2/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "b/2/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "c", some 6⟩, rules := [{ kind := .power, who := "Commandant of the Coast Guard", what := "initiate cut-off switch boating safety program", refs := [⟨UsLaw.Usc.T46.«s15105», "", none⟩], quote := "initiate a boating safety program" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "d", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "d/1", some 8⟩, rules := [{ kind := .duty, who := "Commandant of the Coast Guard", what := "transmit Standard A–33 to specified committees and agencies", when := "not later than 90 days after enactment", refs := [⟨UsLaw.Usc.T46.«s4312», "d/1/A", some 9⟩, ⟨UsLaw.Usc.T46.«s4312», "d/1/B", some 10⟩, ⟨UsLaw.Usc.T46.«s4312», "d/1/C", some 11⟩, ⟨UsLaw.Usc.T46.«s4312», "d/1/D", some 12⟩], quote := "transmit American Boat and Yacht Council" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "d/1/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "d/1/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "d/1/C", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "d/1/D", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "d/2", some 13⟩, rules := [{ kind := .duty, who := "Coast Guard office and National Archives and Records Administration", what := "keep standard on file and available for public inspection", refs := [⟨UsLaw.Usc.T46.«s4312», "d/1/C", some 11⟩, ⟨UsLaw.Usc.T46.«s4312», "d/1/D", some 12⟩], quote := "shall be kept on file and" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "e", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "e/1", some 15⟩, rules := [{ kind := .definition, who := "covered recreational vessel", what := "recreational vessel under 26 feet overall developing 115+ pounds static thrust", refs := [⟨UsLaw.Usc.T46.«s4312», "e/1/A", some 16⟩, ⟨UsLaw.Usc.T46.«s4312», "e/1/B", some 17⟩], quote := "recreational vessel that is" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "e/1/A", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "e/1/B", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "e/2", some 18⟩, rules := [{ kind := .definition, who := "dealer", what := "person selling recreational vessels or equipment to purchasers for non-resale", quote := "any person who is engaged in" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "e/3", some 19⟩, rules := [{ kind := .definition, who := "distributor", what := "person engaged in sale and distribution of vessels and equipment for resale", quote := "any person engaged in the sale" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "e/4", some 20⟩, rules := [{ kind := .definition, who := "equipment manufacturer", what := "person manufacturing vessels or equipment or importing vessels for subsequent sale", quote := "any person engaged in the manufacture" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "e/5", some 21⟩, rules := [{ kind := .definition, who := "propulsion machinery", what := "self-contained propulsion system including inboards, outboards, and sterndrive engines", quote := "self-contained propulsion system" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4312», "e/6", some 22⟩, rules := [{ kind := .definition, who := "static thrust", what := "forward or backwards thrust developed by propulsion machinery while stationary", quote := "forward or backwards thrust developed by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s4501 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4501»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4501», "a", some 0⟩, rules := [{ kind := .effect, who := "this chapter", what := "applies to uninspected fishing, fish processing, or fish tender vessel", quote := "applies to an uninspected vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4501», "b", some 1⟩, rules := [{ kind := .exemption, who := "bulk dangerous cargoes regulated under chapter 37", what := "exempt from this chapter", quote := "does not apply to the carriage" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4502 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4502»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "require accessible liquid fuel fire extinguishers", refs := [⟨UsLaw.Usc.T46.«s4502», "a", some 0⟩], quote := "readily accessible fire extinguishers capable" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "require life preserver for each individual", refs := [⟨UsLaw.Usc.T46.«s4502», "a", some 0⟩], quote := "at least one readily accessible" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "require flame arrestor on inboard gasoline engines", refs := [⟨UsLaw.Usc.T46.«s4502», "a", some 0⟩], quote := "an efficient flame arrestor, backfire" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "require means to ventilate enclosed spaces", refs := [⟨UsLaw.Usc.T46.«s4502», "a", some 0⟩], quote := "properly and efficiently ventilate enclosed" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "require visual distress signals", refs := [⟨UsLaw.Usc.T46.«s4502», "a", some 0⟩], quote := "visual distress signals" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "require other equipment to minimize crew injury", cond := ["risk of serious injury can be eliminated"], refs := [⟨UsLaw.Usc.T46.«s4502», "a", some 0⟩], quote := "other equipment required to minimize" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "a/7", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "require placard as required by regulations", refs := [⟨UsLaw.Usc.T46.«s4502», "a", some 0⟩], quote := "a placard as required by" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/1", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "require equipment in paragraph (2)", cond := ["operating beyond 3 miles or >16 persons"], refs := [⟨UsLaw.Usc.T46.«s4502», "b/1/A", some 10⟩, ⟨UsLaw.Usc.T46.«s4502», "b/1/B", some 11⟩, ⟨UsLaw.Usc.T46.«s4502», "b/1/C", some 12⟩, ⟨UsLaw.Usc.T46.«s4502», "b/2", some 13⟩], quote := "prescribe regulations requiring the installation" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/1/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/1/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/1/C", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/2/A", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "require alerting and locating equipment", refs := [⟨UsLaw.Usc.T46.«s4502», "b/1", some 9⟩], quote := "alerting and locating equipment" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/2/B", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "require non-immersing survival craft for all individuals", refs := [⟨UsLaw.Usc.T46.«s4502», "b/1", some 9⟩, ⟨UsLaw.Usc.T46.«s4502», "b/3", some 21⟩], quote := "survival craft that ensures that" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/2/C", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "require immersion suit for each individual", refs := [⟨UsLaw.Usc.T46.«s4502», "b/1", some 9⟩], quote := "at least one readily accessible" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/2/D", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "require sufficient marine radio communications equipment", refs := [⟨UsLaw.Usc.T46.«s4502», "b/1", some 9⟩], quote := "marine radio communications equipment sufficient" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/2/E", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "require navigation equipment", refs := [⟨UsLaw.Usc.T46.«s4502», "b/1", some 9⟩], quote := "navigation equipment, including compasses" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/2/F", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "require sufficient first aid and medical supplies", refs := [⟨UsLaw.Usc.T46.«s4502», "b/1", some 9⟩], quote := "first aid equipment and medical" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/2/G", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "require sufficient ground tackle", refs := [⟨UsLaw.Usc.T46.«s4502», "b/1", some 9⟩], quote := "ground tackle sufficient for the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/3", some 21⟩, rules := [{ kind := .effect, who := "auxiliary craft", what := "satisfies survival craft requirement", cond := ["necessary", "accessible", "holds all individuals"], exc := ["nonapplicable vessel"], refs := [⟨UsLaw.Usc.T46.«s4502», "b/2/B", some 15⟩, ⟨UsLaw.Usc.T46.«s4502», "b/3/A", some 22⟩, ⟨UsLaw.Usc.T46.«s4502», "b/3/B", some 23⟩, ⟨UsLaw.Usc.T46.«s4502», "b/3/C", some 24⟩], quote := "an auxiliary craft shall satisfy" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/3/A", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/3/B", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "b/3/C", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "c/1", some 26⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe safety standards in paragraph (2)", cond := ["built/converted post-1988 and >16 on board"], refs := [⟨UsLaw.Usc.T46.«s4502», "c/1/A/i", some 28⟩, ⟨UsLaw.Usc.T46.«s4502», "c/1/A/ii", some 29⟩, ⟨UsLaw.Usc.T46.«s4502», "c/1/B", some 30⟩, ⟨UsLaw.Usc.T46.«s4502», "c/2", some 31⟩], quote := "prescribe regulations establishing the standards" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "c/1/A/i", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "c/1/A/ii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "c/1/B", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "c/2", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "c/2/A", some 32⟩, rules := [{ kind := .power, who := "Secretary", what := "establish standards for navigation equipment", refs := [⟨UsLaw.Usc.T46.«s4502», "c/1", some 26⟩], quote := "navigation equipment, including radars" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "c/2/B", some 33⟩, rules := [{ kind := .power, who := "Secretary", what := "establish standards for lifesaving equipment", refs := [⟨UsLaw.Usc.T46.«s4502», "c/1", some 26⟩], quote := "lifesaving equipment, immersion suits, signaling" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "c/2/C", some 34⟩, rules := [{ kind := .power, who := "Secretary", what := "establish standards for fire protection equipment", refs := [⟨UsLaw.Usc.T46.«s4502», "c/1", some 26⟩], quote := "fire protection and firefighting equipment" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "c/2/D", some 35⟩, rules := [{ kind := .power, who := "Secretary", what := "establish standards for insulation material", refs := [⟨UsLaw.Usc.T46.«s4502», "c/1", some 26⟩], quote := "use and installation of insulation" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "c/2/E", some 36⟩, rules := [{ kind := .power, who := "Secretary", what := "establish standards for storing flammable material", refs := [⟨UsLaw.Usc.T46.«s4502», "c/1", some 26⟩], quote := "storage methods for flammable or" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "c/2/F", some 37⟩, rules := [{ kind := .power, who := "Secretary", what := "establish standards for fuel ventilation electrical systems", refs := [⟨UsLaw.Usc.T46.«s4502», "c/1", some 26⟩], quote := "fuel, ventilation, and electrical systems" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "d/1", some 39⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe operating stability regulations", cond := ["built or substantially altered post-1989"], refs := [⟨UsLaw.Usc.T46.«s4502», "d/1/A", some 40⟩, ⟨UsLaw.Usc.T46.«s4502», "d/1/B", some 41⟩], quote := "prescribe regulations for the operating" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "d/1/A", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "d/1/B", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "d/2", some 42⟩, rules := [{ kind := .power, who := "Secretary", what := "accept insurer or qualified person compliance certificate", quote := "accept, as evidence of compliance" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "e", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "e/1", some 44⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider specialized nature economics character of vessel", refs := [⟨UsLaw.Usc.T46.«s4502», "e", some 43⟩], quote := "consider the specialized nature and" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "e/2", some 45⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "require alteration of vessel constructed before effective date", refs := [⟨UsLaw.Usc.T46.«s4502», "e", some 43⟩], quote := "may not require the alteration" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "f", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "f/1", some 47⟩, rules := [{ kind := .duty, who := "Secretary", what := "require keeping records of maintenance drills instruction", refs := [⟨UsLaw.Usc.T46.«s4502», "f", some 46⟩, ⟨UsLaw.Usc.T46.«s4502», "b", some 8⟩], quote := "require the individual in charge" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "f/2", some 48⟩, rules := [{ kind := .duty, who := "Secretary", what := "examine vessel at dockside every 5 years", refs := [⟨UsLaw.Usc.T46.«s4502», "f", some 46⟩, ⟨UsLaw.Usc.T46.«s4502», "b", some 8⟩, ⟨UsLaw.Usc.T46.«s4502», "f/2/A", some 49⟩, ⟨UsLaw.Usc.T46.«s4502», "f/2/B", some 50⟩], quote := "examine at dockside a vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "f/2/A", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "f/2/B", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "f/2/B/i", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "f/2/B/ii", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "f/2/B/iii", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "f/3", some 54⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue certificate of compliance to qualifying vessel", refs := [⟨UsLaw.Usc.T46.«s4502», "f", some 46⟩, ⟨UsLaw.Usc.T46.«s4502», "f/2", some 48⟩], quote := "issue a certificate of compliance" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "g/1", some 56⟩, rules := [{ kind := .duty, who := "individual in charge", what := "pass approved training program and hold certificate", refs := [⟨UsLaw.Usc.T46.«s4502», "b", some 8⟩, ⟨UsLaw.Usc.T46.«s4502», "g/2", some 57⟩], quote := "must pass a training program" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "g/2", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "g/2/A", some 58⟩, rules := [{ kind := .duty, who := "training program", what := "be based on sea service and hands-on training", refs := [⟨UsLaw.Usc.T46.«s4502», "g/1", some 56⟩], quote := "based on professional knowledge and" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "g/2/B", some 59⟩, rules := [{ kind := .duty, who := "training program", what := "require demonstration of emergency communication ability", refs := [⟨UsLaw.Usc.T46.«s4502», "g/1", some 56⟩], quote := "require an individual to demonstrate" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "g/2/C", some 60⟩, rules := [{ kind := .duty, who := "training program", what := "recognize recent fishing vessel operation experience", refs := [⟨UsLaw.Usc.T46.«s4502», "g/1", some 56⟩], quote := "recognize and give credit for" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "g/2/D", some 61⟩, rules := [{ kind := .duty, who := "training program", what := "provide certificate upon successful completion", refs := [⟨UsLaw.Usc.T46.«s4502», "g/1", some 56⟩], quote := "provide for issuance of a" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "g/3", some 62⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe regulations requiring 5-year refresher training", refs := [⟨UsLaw.Usc.T46.«s4502», "g/1", some 56⟩, ⟨UsLaw.Usc.T46.«s4502», "g/2/D", some 61⟩], quote := "prescribe regulations implementing this subsection" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "g/4", some 63⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish electronic database of trained certified individuals", refs := [⟨UsLaw.Usc.T46.«s4502», "g/1", some 56⟩], quote := "establish an electronic database listing" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "h", some 64⟩, rules := [{ kind := .duty, who := "vessel", what := "provide equivalent recreational vessel safety level", cond := ["subsection (b) applies", "length <50ft", "built post-2010"], refs := [⟨UsLaw.Usc.T46.«s4502», "h/1", some 65⟩, ⟨UsLaw.Usc.T46.«s4502», "h/2", some 66⟩, ⟨UsLaw.Usc.T46.«s4502», "h/3", some 67⟩], quote := "constructed in a manner that" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "h/1", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "h/2", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "h/3", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "i/1", some 69⟩, rules := [{ kind := .establishment, who := "Secretary of Health and Human Services", what := "Fishing Safety Training Grants Program", refs := [⟨UsLaw.Usc.T46.«s4502», "i/1/A", some 70⟩, ⟨UsLaw.Usc.T46.«s4502», "i/1/B", some 73⟩], quote := "establish a Fishing Safety Training" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "i/1/A", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "i/1/A/i", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "i/1/A/ii", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "i/1/B", some 73⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "i/2", some 74⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "award safety training grants competitively", refs := [⟨UsLaw.Usc.T46.«s4502», "i/1", some 69⟩], quote := "award grants under this subsection" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "i/3", some 75⟩, rules := [{ kind := .effect, who := "Federal share", what := "shall not exceed 75 percent", amt := "<=75%", refs := [⟨UsLaw.Usc.T46.«s4502», "i/1", some 69⟩], quote := "shall not exceed 75 percent" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "i/4", some 76⟩, rules := [{ kind := .appropriation, who := "Fishing Safety Training Grants Program", what := "authorized appropriation for grants", when := "FY 2026, 2027", amt := "$3,000,000", refs := [⟨UsLaw.Usc.T46.«s4502», "i/1", some 69⟩], quote := "authorized to be appropriated $3,000,000" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "j/1", some 78⟩, rules := [{ kind := .establishment, who := "Secretary of Health and Human Services", what := "Fishing Safety Research Grant Program", quote := "establish a Fishing Safety Research" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "j/2", some 79⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "award research grants competitively", refs := [⟨UsLaw.Usc.T46.«s4502», "j/1", some 78⟩], quote := "award grants under this subsection" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "j/3", some 80⟩, rules := [{ kind := .effect, who := "Federal share", what := "shall not exceed 75 percent", amt := "<=75%", refs := [⟨UsLaw.Usc.T46.«s4502», "j/1", some 78⟩], quote := "Federal share of the cost" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "j/4", some 81⟩, rules := [{ kind := .appropriation, who := "Fishing Safety Research Grant Program", what := "authorized appropriation for research activities", when := "FY 2026, 2027", amt := "$3,000,000", refs := [⟨UsLaw.Usc.T46.«s4502», "j/1", some 78⟩], quote := "authorized to be appropriated $3,000,000" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4502», "k", some 82⟩, rules := [{ kind := .definition, who := "auxiliary craft", what := "vessel carried onboard fishing vessel supporting fishing", quote := "“auxiliary craft” means a vessel" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 78, some 79, some 80, some 81, some 82] }
-
-noncomputable def c_s4503 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4503»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "operate without survey classification and certificate", exc := ["c/2"], refs := [⟨UsLaw.Usc.T46.«s4503», "a/1", some 1⟩, ⟨UsLaw.Usc.T46.«s4503», "a/2", some 2⟩, ⟨UsLaw.Usc.T46.«s4503», "b", some 3⟩, ⟨UsLaw.Usc.T46.«s4503», "c/1", some 7⟩], quote := "may not be operated unless" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "b", some 3⟩, rules := [{ kind := .effect, who := "subsection (a)", what := "applies to post-1990 fish processing vessels", refs := [⟨UsLaw.Usc.T46.«s4503», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s4503», "b/1", some 4⟩, ⟨UsLaw.Usc.T46.«s4503», "b/2", some 5⟩], quote := "Subsection (a) applies to a" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "c/1", some 7⟩, rules := [{ kind := .effect, who := "subsection (a)", what := "applies to vessels >=50ft built post-July 1, 2013", exc := ["c/2"], refs := [⟨UsLaw.Usc.T46.«s4503», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s4503», "c/2", some 8⟩], quote := "subsection (a) applies to a" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "c/2", some 8⟩, rules := [{ kind := .exemption, who := "fishing vessel or fish tender vessel", what := "subsection (a)", cond := ["50-180ft", "built post-2016 Act", "complies d or e"], refs := [⟨UsLaw.Usc.T46.«s4503», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s4503», "c/2/A", some 9⟩, ⟨UsLaw.Usc.T46.«s4503», "c/2/B/i", some 11⟩, ⟨UsLaw.Usc.T46.«s4503», "c/2/B/ii/I", some 13⟩, ⟨UsLaw.Usc.T46.«s4503», "c/2/B/ii/II", some 14⟩], quote := "Subsection (a) does not apply" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "c/2/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "c/2/B/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "c/2/B/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "c/2/B/ii/I", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "c/2/B/ii/II", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "d", some 15⟩, rules := [{ kind := .effect, who := "requirements", what := "applicable under subsection (c)(2)(B)(ii)(I)", refs := [⟨UsLaw.Usc.T46.«s4503», "d/1", some 16⟩, ⟨UsLaw.Usc.T46.«s4503», "d/2", some 17⟩, ⟨UsLaw.Usc.T46.«s4503», "d/3", some 18⟩, ⟨UsLaw.Usc.T46.«s4503», "d/4", some 22⟩, ⟨UsLaw.Usc.T46.«s4503», "d/5", some 23⟩, ⟨UsLaw.Usc.T46.«s4503», "d/6", some 24⟩, ⟨UsLaw.Usc.T46.«s4503», "d/7", some 25⟩, ⟨UsLaw.Usc.T46.«s4503», "d/8", some 26⟩], quote := "The requirements referred to in" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "d/1", some 16⟩, rules := [{ kind := .effect, who := "vessel", what := "must be designed by licensed architect/engineer", refs := [⟨UsLaw.Usc.T46.«s4503», "d", some 15⟩], quote := "designed by an individual licensed" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "d/2", some 17⟩, rules := [{ kind := .effect, who := "vessel", what := "construction certified by accepted marine surveyor", refs := [⟨UsLaw.Usc.T46.«s4503», "d", some 15⟩], quote := "Construction of the vessel is" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "d/3", some 18⟩, rules := [{ kind := .effect, who := "vessel", what := "complete stability test, instructions, loading mark", refs := [⟨UsLaw.Usc.T46.«s4503», "d", some 15⟩, ⟨UsLaw.Usc.T46.«s4503», "d/3/A", some 19⟩, ⟨UsLaw.Usc.T46.«s4503», "d/3/B", some 20⟩, ⟨UsLaw.Usc.T46.«s4503», "d/3/C", some 21⟩], quote := "completes a stability test performed" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "d/3/A", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "d/3/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "d/3/C", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "d/4", some 22⟩, rules := [{ kind := .effect, who := "vessel", what := "not substantially altered without licensed review/approval", refs := [⟨UsLaw.Usc.T46.«s4503», "d", some 15⟩], quote := "not substantially altered without the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "d/5", some 23⟩, rules := [{ kind := .effect, who := "vessel", what := "undergo condition survey twice per 5 years", refs := [⟨UsLaw.Usc.T46.«s4503», "d", some 15⟩], quote := "undergoes a condition survey at" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "d/6", some 24⟩, rules := [{ kind := .effect, who := "vessel", what := "undergo out-of-water survey every 5 years", refs := [⟨UsLaw.Usc.T46.«s4503», "d", some 15⟩], quote := "undergoes an out-of-water survey at" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "d/7", some 25⟩, rules := [{ kind := .effect, who := "vessel", what := "update stability compliance every 5 years/alteration", refs := [⟨UsLaw.Usc.T46.«s4503», "d", some 15⟩, ⟨UsLaw.Usc.T46.«s4503», "d/3", some 18⟩], quote := "compliance of the vessel with" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "d/8", some 26⟩, rules := [{ kind := .duty, who := "vessel owner", what := "maintain compliance records for vessel's life", refs := [⟨UsLaw.Usc.T46.«s4503», "d", some 15⟩], quote := "owner of the vessel maintains" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "e/1", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report on safety requirements adequacy", when := "within 10 years of 2016 Act", refs := [⟨UsLaw.Usc.T46.«s4503», "d", some 15⟩, ⟨UsLaw.Usc.T46.«s4503», "c/2", some 8⟩], quote := "Secretary shall submit to the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "e/2", some 29⟩, rules := [{ kind := .power, who := "Secretary", what := "establish alternative safety compliance program", cond := ["report determines d requirements not adequate"], refs := [⟨UsLaw.Usc.T46.«s4503», "e/1", some 28⟩, ⟨UsLaw.Usc.T46.«s4503», "d", some 15⟩, ⟨UsLaw.Usc.T46.«s4503», "c/2", some 8⟩], quote := "establish an alternative safety compliance" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "e/3", some 30⟩, rules := [{ kind := .duty, who := "alternative safety compliance program", what := "include requirements in subparagraphs (A)-(H)", refs := [⟨UsLaw.Usc.T46.«s4503», "e/2", some 29⟩, ⟨UsLaw.Usc.T46.«s4503», "e/3/A", some 31⟩, ⟨UsLaw.Usc.T46.«s4503», "e/3/B", some 32⟩, ⟨UsLaw.Usc.T46.«s4503», "e/3/C", some 33⟩, ⟨UsLaw.Usc.T46.«s4503», "e/3/D", some 34⟩, ⟨UsLaw.Usc.T46.«s4503», "e/3/E", some 35⟩, ⟨UsLaw.Usc.T46.«s4503», "e/3/F", some 36⟩, ⟨UsLaw.Usc.T46.«s4503», "e/3/G", some 37⟩, ⟨UsLaw.Usc.T46.«s4503», "e/3/H", some 38⟩], quote := "program established under this subsection" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "e/3/A", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "e/3/B", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "e/3/C", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "e/3/D", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "e/3/E", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "e/3/F", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "e/3/G", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "e/3/H", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "f/1", some 40⟩, rules := [{ kind := .definition, who := "built", what := "vessel keel laid or initial structural assembly", refs := [⟨UsLaw.Usc.T46.«s4503», "f/1/A", some 41⟩, ⟨UsLaw.Usc.T46.«s4503», "f/1/B", some 42⟩], quote := "“built” means, with respect to" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "f/1/A", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "f/1/B", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4503», "f/2", some 43⟩, rules := [{ kind := .effect, who := "keel", what := "deemed laid when surveyor affirms structure", cond := ["vessel length >79 feet"], refs := [⟨UsLaw.Usc.T46.«s4503», "f/1/A", some 41⟩], quote := "keel is deemed to be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 40, some 41, some 42, some 43] }
-
-noncomputable def c_s4504 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4504»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4504», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "operate vessel in violation of this chapter", quote := "A person may not operate" }] }],
-    worded := [none] }
-
-noncomputable def c_s4505 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4505»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4505», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4505», "1", some 0⟩, rules := [{ kind := .power, who := "authorized official", what := "direct safety steps or order mooring", cond := ["vessel operated in especially hazardous condition"], refs := [⟨UsLaw.Usc.T46.«s4505», "", none⟩], quote := "direct the individual in charge" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4505», "2", some 1⟩, rules := [{ kind := .power, who := "authorized official", what := "order uncertificated fish processing vessel to mooring", exc := ["vessel to which section 4503a applies"], refs := [⟨UsLaw.Usc.T46.«s4505», "", none⟩], quote := "order the individual in charge" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s4506 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4506»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4506», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "exempt vessel from chapter", cond := ["good cause and safety not affected"], refs := [⟨UsLaw.Usc.T46.«s4506», "1", some 0⟩, ⟨UsLaw.Usc.T46.«s4506», "2", some 1⟩], quote := "exempt a vessel from any" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4506», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4506», "2", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s4507 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4507»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4507», "a", some 0⟩, rules := [{ kind := .penalty, who := "owner, operator, or master", what := "civil penalty assessed by Secretary", amt := "<=$5,000", quote := "civil penalty by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4507», "b", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "fine, imprisonment up to one year, both", cond := ["willfully violating chapter or regulation"], amt := "<=$5,000; <=1 year", quote := "fined not more than $5,000" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4701 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4701»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4701», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4701», "1", some 0⟩, rules := [{ kind := .definition, who := "abandon", what := "moor strand sink leave barge unattended >45 days", quote := "“abandon” means to moor, strand" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4701», "2", some 1⟩, rules := [{ kind := .definition, who := "barge removal contractor", what := "person contracting with US to remove barge", quote := "“barge removal contractor” means a" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4701», "3", some 2⟩, rules := [{ kind := .definition, who := "navigable waters of the United States", what := "waters of United States including territorial sea", quote := "“navigable waters of the United" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4701», "4", some 3⟩, rules := [{ kind := .definition, who := "removal", what := "relocation, sale, scrapping, or other disposal", quote := "“removal” or “remove” means relocation" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s4702 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4702»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4702», "", none⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "abandon barge on US navigable waters", exc := ["1", "2", "3"], refs := [⟨UsLaw.Usc.T46.«s4702», "1", some 0⟩, ⟨UsLaw.Usc.T46.«s4702», "2", some 1⟩, ⟨UsLaw.Usc.T46.«s4702», "3", some 2⟩], quote := "may not abandon it on" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4702», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4702», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4702», "3", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s4703 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4703»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4703», "", none⟩, rules := [{ kind := .penalty, who := "owner or operator", what := "daily civil penalty assessed by Secretary", cond := ["violating section 4702"], when := "30 days post-notice", amt := "<=$1,000/day", refs := [⟨UsLaw.Usc.T46.«s4702», "", none⟩, ⟨UsLaw.Usc.T46.«s4704», "a/1", some 1⟩], quote := "assess a civil penalty of" }] }],
-    worded := [none] }
-
-noncomputable def c_s4704 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4704»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4704», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "remove abandoned barge after complying with procedures", refs := [⟨UsLaw.Usc.T46.«s4704», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T46.«s4704», "a/1/B", some 5⟩], quote := "remove a barge that is" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4704», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify owner or operator by certified mail", cond := ["identity of owner/operator can be determined"], refs := [⟨UsLaw.Usc.T46.«s4704», "a/1/A/i", some 3⟩, ⟨UsLaw.Usc.T46.«s4704», "a/1/A/ii", some 4⟩], quote := "notify the owner or operator" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4704», "a/1/A/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4704», "a/1/A/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4704», "a/1/B", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish announcement of removal at expense", cond := ["identity cannot be determined"], refs := [⟨UsLaw.Usc.T46.«s4704», "a/1/B/i", some 6⟩, ⟨UsLaw.Usc.T46.«s4704», "a/1/B/ii", some 7⟩], quote := "publish an announcement in— that" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4704», "a/1/B/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4704», "a/1/B/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4704», "a/2", some 8⟩, rules := [{ kind := .effect, who := "United States, officer, employee", what := "not liable to owner/operator for removal damages", quote := "not liable to an owner" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4704», "b", some 9⟩, rules := [{ kind := .effect, who := "owner, operator, or abandoned barge", what := "liable for expenses incurred by United States", quote := "liable, and an abandoned barge" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4704», "c/1", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "solicit sealed bids for barge removal", when := "after notice under subsection (a)(1)", refs := [⟨UsLaw.Usc.T46.«s4704», "a/1", some 1⟩], quote := "solicit by public advertisement sealed" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4704», "c/2", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "award contract for barge removal", refs := [⟨UsLaw.Usc.T46.«s4704», "c/1", some 11⟩, ⟨UsLaw.Usc.T46.«s4704», "c/2/A", some 13⟩, ⟨UsLaw.Usc.T46.«s4704», "c/2/B", some 14⟩], quote := "award a contract. The contract—" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4704», "c/2/A", some 13⟩, rules := [{ kind := .permission, who := "Secretary", what := "condition contract that barge/property belongs to contractor", refs := [⟨UsLaw.Usc.T46.«s4704», "c/2", some 12⟩], quote := "barge and all property on" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4704», "c/2/B", some 14⟩, rules := [{ kind := .duty, who := "contract", what := "require contractor submit removal plan to Secretary", refs := [⟨UsLaw.Usc.T46.«s4704», "c/2", some 12⟩], quote := "require the barge removal contractor" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4704», "c/3", some 15⟩, rules := [{ kind := .permission, who := "Secretary", what := "begin removal of abandoned barge", when := "30 days after subsection (a)(1) procedures", refs := [⟨UsLaw.Usc.T46.«s4704», "a/1", some 1⟩], quote := "Removal of an abandoned barge" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s4705 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4705»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4705», "a", some 0⟩, rules := [{ kind := .effect, who := "barge removal contractor and subcontractor", what := "not liable for removal damages", exc := ["b"], refs := [⟨UsLaw.Usc.T46.«s4705», "b", some 1⟩], quote := "not liable for damages that" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4705», "b", some 1⟩, rules := [{ kind := .effect, who := "subsection (a) liability shield", what := "does not apply to injury, death, misconduct", refs := [⟨UsLaw.Usc.T46.«s4705», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s4705», "b/1", some 2⟩, ⟨UsLaw.Usc.T46.«s4705», "b/2", some 3⟩], quote := "Subsection (a) does not apply" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4705», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4705», "b/2", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s4710 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4710»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4710», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4710», "1", some 0⟩, rules := [{ kind := .definition, who := "abandon", what := "moor strand sink leave covered vessel >45 days", quote := "“abandon” means to moor, strand" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4710», "2", some 1⟩, rules := [{ kind := .definition, who := "covered vessel", what := "vessel that is not subchapter I barge", quote := "“covered vessel” means a vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4710», "3", some 2⟩, rules := [{ kind := .definition, who := "Indian Tribe", what := "meaning given in Indian Self-Determination Act", quote := "“Indian Tribe” has the meaning" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4710», "4", some 3⟩, rules := [{ kind := .definition, who := "Native Hawaiian organization", what := "meaning in ESEA plus designated Hawaiian agencies", quote := "“Native Hawaiian organization” has the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s4711 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4711»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "a", some 0⟩, rules := [{ kind := .prohibition, who := "owner or operator of a covered vessel", what := "not abandon covered vessel on navigable waters", scope := "navigable waters of the United States", quote := "may not abandon such vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "b/1/A/i", some 4⟩, rules := [{ kind := .duty, who := "Commandant of the Coast Guard", what := "attempt to identify owner using registration number or info", when := "vessel appears to be abandoned", quote := "attempt to identify the owner using" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "b/1/A/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "b/1/A/ii/I", some 6⟩, rules := [{ kind := .duty, who := "Commandant of the Coast Guard", what := "notify owner of penalty described in subsection (c)", refs := [⟨UsLaw.Usc.T46.«s4711», "c", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "b/1/A/ii/II", some 7⟩, rules := [{ kind := .duty, who := "Commandant of the Coast Guard", what := "notify owner vessel will be removed at owner expense", quote := "that the vessel will be removed" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "b/1/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "b/1/B/i", some 9⟩, rules := [{ kind := .procedure, who := "Commandant of the Coast Guard", what := "provide notice via certified mail or other appropriate forms", cond := ["owner can be identified"], refs := [⟨UsLaw.Usc.T46.«s4711», "b/1/A", some 3⟩], quote := "via certified mail or other appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "b/1/B/ii", some 10⟩, rules := [{ kind := .procedure, who := "Commandant of the Coast Guard", what := "provide notice via local publication and Coast Guard website", cond := ["owner cannot be identified"], refs := [⟨UsLaw.Usc.T46.«s4711», "b/1/A", some 3⟩], quote := "via an announcement in a local" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "b/2", some 11⟩, rules := [{ kind := .power, who := "Commandant of the Coast Guard", what := "determine whether covered vessel is abandoned", when := "not earlier than 45 days after notification", refs := [⟨UsLaw.Usc.T46.«s4711», "b/1", some 2⟩], quote := "make a determination not earlier than 45" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "c/1", some 13⟩, rules := [{ kind := .power, who := "Commandant of the Coast Guard", what := "assess civil penalty against owner or operator", amt := "not more than $500", refs := [⟨UsLaw.Usc.T46.«s4711», "b", some 1⟩, ⟨UsLaw.Usc.T46.«s4711», "a", some 0⟩], quote := "assess a civil penalty of not more" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "c/2", some 14⟩, rules := [{ kind := .effect, who := "owner or operator of a covered vessel", what := "liable in rem for penalty imposed under paragraph (1)", refs := [⟨UsLaw.Usc.T46.«s4711», "c/1", some 13⟩], quote := "liable in rem for a penalty imposed" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "c/3", some 15⟩, rules := [{ kind := .prohibition, who := "Commandant of the Coast Guard", what := "not assess penalty", cond := ["abandoned due to major extenuating circumstances"], quote := "shall not assess a penalty if" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "d", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "d/1", some 17⟩, rules := [{ kind := .prohibition, who := "Commandant of the Coast Guard", what := "not determine covered vessel is abandoned", cond := ["located at approved mooring area"], quote := "may not determine that a covered vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "d/2", some 18⟩, rules := [{ kind := .prohibition, who := "Commandant of the Coast Guard", what := "not determine covered vessel is abandoned", cond := ["located on private property with owner permission"], quote := "may not determine that a covered vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "d/3", some 19⟩, rules := [{ kind := .prohibition, who := "Commandant of the Coast Guard", what := "not determine covered vessel is abandoned", cond := ["owner or operator provides specified notification and proof"], refs := [⟨UsLaw.Usc.T46.«s4711», "d/3/A", some 20⟩, ⟨UsLaw.Usc.T46.«s4711», "d/3/B", some 21⟩, ⟨UsLaw.Usc.T46.«s4711», "d/3/C", some 22⟩], quote := "may not determine that a covered vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "d/3/A", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "d/3/B", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "d/3/C", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4711», "d/4", some 23⟩, rules := [{ kind := .prohibition, who := "Commandant of the Coast Guard", what := "not determine covered vessel is abandoned", cond := ["abandonment determination would not be in public interest"], quote := "may not determine that a covered vessel" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s4712 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4712»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4712», "a", some 0⟩, rules := [{ kind := .duty, who := "Commandant", what := "establish and maintain national inventory of abandoned covered vessels", when := "within 1 year after Coast Guard Authorization Act", quote := "establish and maintain a national inventory" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4712», "b", some 1⟩, rules := [{ kind := .duty, who := "Commandant", what := "include vessel data including GIS location data in inventory", refs := [⟨UsLaw.Usc.T46.«s4712», "a", some 0⟩], quote := "shall include data on each vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4712», "c", some 2⟩, rules := [{ kind := .duty, who := "Commandant", what := "make inventory publicly available on Coast Guard website", refs := [⟨UsLaw.Usc.T46.«s4712», "a", some 0⟩], quote := "publicly available on a website of" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4712», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4712», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Commandant", what := "develop process for reporting covered vessel that may be abandoned", refs := [⟨UsLaw.Usc.T46.«s4712», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4712», "d/2", some 5⟩, rules := [{ kind := .duty, who := "Commandant", what := "review report and add vessel to inventory if abandoned", refs := [⟨UsLaw.Usc.T46.«s4712», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s4711», "", none⟩], quote := "review any such report and add" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4712», "e", some 6⟩, rules := [{ kind := .exemption, who := "Commandant", what := "not responsible for removing covered vessels listed on inventory", exc := ["response action under 311(j) or imminent threat"], refs := [⟨UsLaw.Usc.T46.«s4712», "a", some 0⟩], quote := "shall not be responsible for removing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s4901 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s4901»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel engaged in commercial service", what := "maintain video surveillance system", exc := ["vessel carries passengers"], quote := "shall maintain a video surveillance system" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "b/1/A", some 3⟩, rules := [{ kind := .effect, who := "documented vessels with accommodations for at least 10", what := "subject to surveillance requirements of this section", cond := ["on voyage >= 600 miles and crosses Boundary Line"], quote := "documented vessels with overnight accommodations for" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "b/1/B", some 4⟩, rules := [{ kind := .effect, who := "documented vessels with accommodations for at least 10", what := "subject to surveillance requirements of this section", cond := ["at least 24 meters and requires load line"], quote := "at least 24 meters (79 feet)" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "b/2", some 5⟩, rules := [{ kind := .effect, who := "documented vessels of at least 500 gross tons", what := "subject to surveillance requirements of this section", cond := ["on an international voyage"], quote := "documented vessels of at least 500 gross" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "b/3", some 6⟩, rules := [{ kind := .effect, who := "vessels with overnight accommodations for at least 10", what := "subject to surveillance requirements of this section", cond := ["operating >= 72 hours over outer Continental Shelf"], quote := "vessels with overnight accommodations for at" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "c/1", some 8⟩, rules := [{ kind := .duty, who := "owner of a vessel", what := "install video and audio surveillance equipment aboard vessel", when := "<= 2 years after 2022 Act or next drydock", quote := "install video and audio surveillance equipment" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "c/2", some 9⟩, rules := [{ kind := .duty, who := "owner of a vessel", what := "place surveillance equipment in passageways where stateroom doors open", quote := "shall be placed in passageways on" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "d", some 10⟩, rules := [{ kind := .duty, who := "owner of a vessel", what := "provide clear conspicuous signs notifying crew of surveillance equipment", quote := "provide clear and conspicuous signs on board" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "e", some 11⟩, rules := [{ kind := .duty, who := "owner of a vessel", what := "ensure access to records is not used in labor dispute", exc := ["used in criminal or civil action"], quote := "ensure that access to records of video" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "f", some 12⟩, rules := [{ kind := .duty, who := "owner of a vessel", what := "retain surveillance records for specified periods", amt := ">= 1 year; >= 5 years if incident", quote := "retain all records of audio and video" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "g", some 13⟩, rules := [{ kind := .definition, who := "owner", what := "owner, charterer, managing operator, master, or individual in charge", quote := "the term “owner” means the owner" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "g/1", some 14⟩, rules := [{ kind := .duty, who := "vessel owner or employer of a seafarer", what := "provide training on objective evidence retention and impartial action", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "g/1/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "g/1/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "g/2", some 17⟩, rules := [{ kind := .duty, who := "vessel owner or employer of a seafarer", what := "provide training on sexual assault laws and reporting requirements", quote := "training on applicable Federal, State, Tribal" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s4901», "h", some 19⟩, rules := [{ kind := .exemption, who := "fishing vessels, fish processing vessels, fish tender vessels", what := "exempt from this section", quote := "Fishing vessels, fish processing vessels, and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19] }
-
-noncomputable def c_s501 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s501»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s501», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "a/1", some 1⟩, rules := [{ kind := .duty, who := "head of agency", what := "waive navigation or vessel-inspection laws on request", refs := [⟨UsLaw.Usc.T46.«s501», "a/2", some 2⟩], quote := "shall waive compliance with those laws" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "submit written explanation of waiver request to committees", when := "within 24 hours after request", refs := [⟨UsLaw.Usc.T46.«s501», "a/1", some 1⟩], quote := "Secretary of Defense shall submit" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/1", some 4⟩, rules := [{ kind := .power, who := "head of agency", what := "waive navigation or vessel-inspection laws", cond := ["President determines waiver necessary", "non-availability determined under (b)(3)", "48 hours elapsed post-publication"], refs := [⟨UsLaw.Usc.T46.«s501», "b/1/A", some 5⟩, ⟨UsLaw.Usc.T46.«s501», "b/1/B", some 6⟩, ⟨UsLaw.Usc.T46.«s501», "b/1/C", some 7⟩, ⟨UsLaw.Usc.T46.«s501», "b/3", some 12⟩, ⟨UsLaw.Usc.T46.«s501», "b/6/A", some 28⟩], quote := "may waive compliance with such laws" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/1/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/1/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/1/C", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/2/A", some 9⟩, rules := [{ kind := .effect, who := "waiver under this subsection", what := "duration is not more than 10 days", exc := ["b/2/B", "b/2/C"], quote := "period of not more than 10" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/2/B", some 10⟩, rules := [{ kind := .power, who := "head of agency", what := "extend waiver for additional period of not more than 10 days", cond := ["Maritime Administrator makes non-availability determination"], when := "upon termination of waiver period", refs := [⟨UsLaw.Usc.T46.«s501», "b/1/A", some 5⟩], quote := "head of an agency may extend" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/2/C", some 11⟩, rules := [{ kind := .effect, who := "waivers and extensions", what := "aggregate duration per set of events shall not exceed 45 days", refs := [⟨UsLaw.Usc.T46.«s501», "b/2/A", some 9⟩, ⟨UsLaw.Usc.T46.«s501», "b/2/B", some 10⟩], quote := "shall not exceed 45 days" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/3/A", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/3/A/i", some 14⟩, rules := [{ kind := .duty, who := "Maritime Administrator", what := "identify actions to enable US flag capacity prior to waiver", refs := [⟨UsLaw.Usc.T46.«s501», "b/1/A", some 5⟩], quote := "identify any actions that could be" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/3/A/ii", some 15⟩, rules := [{ kind := .prohibition, who := "Maritime Administrator", what := "assess non-availability retrospectively after date waiver is requested", refs := [⟨UsLaw.Usc.T46.«s501», "b/1/A", some 5⟩], quote := "not assess the non-availability of qualified" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/3/B", some 16⟩, rules := [{ kind := .duty, who := "Maritime Administrator", what := "provide notice of determination to Secretary and agency head", refs := [⟨UsLaw.Usc.T46.«s501», "b/1/A", some 5⟩], quote := "provide notice of each such determination" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/3/C", some 17⟩, rules := [{ kind := .duty, who := "Maritime Administrator", what := "publish determination on DOT website", when := "within 48 hours after notice to Secretary", refs := [⟨UsLaw.Usc.T46.«s501», "b/3/B", some 16⟩], quote := "publish each such determination on the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/4/A", some 19⟩, rules := [{ kind := .duty, who := "head of agency", what := "notify congressional committees of waiver request and issuance", when := "within 48 hours after receipt or issuance", refs := [⟨UsLaw.Usc.T46.«s501», "b/4/B", some 22⟩, ⟨UsLaw.Usc.T46.«s501», "b/4/C", some 25⟩], quote := "shall notify the Committee on Transportation" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/4/A/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/4/A/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/4/B", some 22⟩, rules := [{ kind := .duty, who := "head of agency", what := "include explanation of waiver necessity and unfeasibility of actions", scope := "b/4/A/ii notifications", refs := [⟨UsLaw.Usc.T46.«s501», "b/4/A/ii", some 21⟩, ⟨UsLaw.Usc.T46.«s501», "b/3/A", some 13⟩], quote := "include in each notification under subparagraph" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/4/B/i", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/4/B/ii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/4/C", some 25⟩, rules := [{ kind := .effect, who := "extension under (b)(2)(B)", what := "treated as waiver requested or issued", scope := "b/4", refs := [⟨UsLaw.Usc.T46.«s501», "b/2/B", some 10⟩], quote := "extension requested or issued under paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/5", some 26⟩, rules := [{ kind := .prohibition, who := "head of agency", what := "issue waiver if vessel laden with coastwise merchandise at request", quote := "No waiver shall be issued for" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/6", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/6/A", some 28⟩, rules := [{ kind := .duty, who := "head of agency", what := "publish waiver request on agency website", when := "upon receiving waiver request", refs := [⟨UsLaw.Usc.T46.«s501», "b/1", some 4⟩], quote := "shall publish such request on the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "b/6/B", some 29⟩, rules := [{ kind := .duty, who := "head of agency", what := "publish explanation for denying waiver on agency website", when := "within 48 hours after denying waiver", refs := [⟨UsLaw.Usc.T46.«s501», "b/1", some 4⟩], quote := "shall publish on the website of" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "c", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "c/1", some 31⟩, rules := [{ kind := .duty, who := "owner, operator, or requester of vessel", what := "submit voyage report to Maritime Administrator", when := "within 10 days after voyage conclusion", refs := [⟨UsLaw.Usc.T46.«s501», "c/1/A", some 32⟩, ⟨UsLaw.Usc.T46.«s501», "c/1/B", some 33⟩, ⟨UsLaw.Usc.T46.«s501», "c/1/C", some 34⟩, ⟨UsLaw.Usc.T46.«s501», "c/1/D", some 35⟩, ⟨UsLaw.Usc.T46.«s501», "c/1/E", some 36⟩, ⟨UsLaw.Usc.T46.«s501», "c/1/F", some 37⟩, ⟨UsLaw.Usc.T46.«s501», "c/1/G", some 38⟩], quote := "shall submit to the Maritime Administrator" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "c/1/A", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "c/1/B", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "c/1/C", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "c/1/D", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "c/1/E", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "c/1/F", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "c/1/G", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "c/2", some 39⟩, rules := [{ kind := .duty, who := "Maritime Administrator", what := "publish voyage report on DOT website", when := "within 48 hours after receipt", refs := [⟨UsLaw.Usc.T46.«s501», "c/1", some 31⟩], quote := "publish such report on an appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s501», "d", some 40⟩, rules := [{ kind := .effect, who := "section authority", what := "terminates when designated by concurrent resolution or President", quote := "authority granted by this section shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
-
-noncomputable def c_s502 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s502»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s502», "", none⟩, rules := [{ kind := .exemption, who := "cargo on vessel", what := "exempt from forfeiture under this title", cond := ["1", "2"], refs := [⟨UsLaw.Usc.T46.«s502», "1", some 0⟩, ⟨UsLaw.Usc.T46.«s502», "2", some 1⟩], quote := "Cargo on a vessel is exempt" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s502», "1", some 0⟩, rules := [{ kind := .other, who := "cargo owner", what := "owned in good faith by non-owner, non-master, non-crewmember", scope := "§", quote := "cargo is owned in good faith" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s502», "2", some 1⟩, rules := [{ kind := .other, who := "customs duties", what := "duties paid or secured for payment", scope := "§", quote := "customs duties on the cargo have" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s503 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s503»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s503», "", none⟩, rules := [{ kind := .duty, who := "official giving notice of seizure", what := "include known name and residence of owner or consignee", when := "forfeiture of vessel or cargo accrues", quote := "shall include in the notice, if" }] }],
-    worded := [none] }
-
-noncomputable def c_s504 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s504»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s504», "", none⟩, rules := [{ kind := .power, who := "United States", what := "remit fee, tax, penalty, or forfeiture", cond := ["1", "2"], refs := [⟨UsLaw.Usc.T46.«s504», "1", some 0⟩, ⟨UsLaw.Usc.T46.«s504», "2", some 1⟩], quote := "may be remitted if" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s504», "1", some 0⟩, rules := [{ kind := .other, who := "remission applicant", what := "application made within one year after payment or forfeiture", scope := "§", quote := "application for the remission is made" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s504», "2", some 1⟩, rules := [{ kind := .other, who := "fee, tax, penalty, or forfeiture", what := "found improperly or excessively imposed", scope := "§", quote := "fee, tax, penalty, or forfeiture" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s505 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s505»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s505», "", none⟩, rules := [{ kind := .penalty, who := "person convicted", what := "fined not more than $500 per day", cond := ["knowingly and willfully violating regulation or order"], amt := "<= $500", quote := "shall be fined not more than" }] }],
-    worded := [none] }
-
-noncomputable def c_s5101 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s5101»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s5101», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5101», "1", some 0⟩, rules := [{ kind := .definition, who := "domestic voyage", what := "movement between places in or subject to US jurisdiction", exc := ["between US territory/Trust Territory and outside place"], refs := [⟨UsLaw.Usc.T46.«s5101», "1/A", some 1⟩, ⟨UsLaw.Usc.T46.«s5101», "1/B", some 2⟩], quote := "“domestic voyage” means movement of a" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5101», "1/A", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5101», "1/B", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5101», "2", some 3⟩, rules := [{ kind := .definition, who := "economic benefit of the overloading", what := "weight of overload in tons multiplied by lesser of factors", amt := "average freight rate or $50", refs := [⟨UsLaw.Usc.T46.«s5101», "2/A", some 4⟩, ⟨UsLaw.Usc.T46.«s5101», "2/B", some 5⟩], quote := "“economic benefit of the overloading” means the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5101», "2/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5101», "2/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5101», "3", some 6⟩, rules := [{ kind := .definition, who := "existing vessel", what := "vessel with keel laid before Jan 1 1986 or Jul 21 1968", refs := [⟨UsLaw.Usc.T46.«s5101», "3/A", some 7⟩, ⟨UsLaw.Usc.T46.«s5101», "3/B", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5101», "3/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5101», "3/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5101», "4", some 9⟩, rules := [{ kind := .definition, who := "freeboard", what := "distance from load line mark to freeboard deck", quote := "“freeboard” means the distance from the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5101», "5", some 10⟩, rules := [{ kind := .definition, who := "freeboard deck", what := "deck or other structure Secretary prescribes by regulation", quote := "“freeboard deck” means the deck or" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5101», "6", some 11⟩, rules := [{ kind := .definition, who := "minimum safe freeboard", what := "freeboard Secretary decides cannot be reduced safely without operation limits", quote := "“minimum safe freeboard” means the freeboard that" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5101», "7", some 12⟩, rules := [{ kind := .definition, who := "weight of the overload", what := "submerged inches multiplied by tons-an-inch immersion factor", quote := "“weight of the overload” means the amount" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s5102 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s5102»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "a/1", some 1⟩, rules := [{ kind := .effect, who := "vessel of the United States", what := "subject to this chapter", exc := ["excluded under subsection (b)"], refs := [⟨UsLaw.Usc.T46.«s5102», "b", some 8⟩], quote := "a vessel of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "a/2", some 2⟩, rules := [{ kind := .effect, who := "vessel on navigable waters of the United States", what := "subject to this chapter", exc := ["excluded under subsection (b)"], refs := [⟨UsLaw.Usc.T46.«s5102», "b", some 8⟩], quote := "a vessel on the navigable waters" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "a/3", some 3⟩, rules := [{ kind := .effect, who := "vessel owned by US citizen or corporation not foreign registered", what := "subject to this chapter", exc := ["excluded under subsection (b)"], refs := [⟨UsLaw.Usc.T46.«s5102», "b", some 8⟩, ⟨UsLaw.Usc.T46.«s5102», "a/3/A", some 4⟩, ⟨UsLaw.Usc.T46.«s5102», "a/3/B", some 5⟩], quote := "owned by a citizen of the United" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "a/3/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "a/3/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "a/4", some 6⟩, rules := [{ kind := .effect, who := "public vessel of the United States", what := "subject to this chapter", exc := ["excluded under subsection (b)"], refs := [⟨UsLaw.Usc.T46.«s5102», "b", some 8⟩], quote := "a public vessel of the United" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "a/5", some 7⟩, rules := [{ kind := .effect, who := "vessel otherwise subject to jurisdiction of the United States", what := "subject to this chapter", exc := ["excluded under subsection (b)"], refs := [⟨UsLaw.Usc.T46.«s5102», "b", some 8⟩], quote := "a vessel otherwise subject to the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/1", some 9⟩, rules := [{ kind := .exemption, who := "vessel of war", what := "chapter does not apply", quote := "a vessel of war" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/2", some 10⟩, rules := [{ kind := .exemption, who := "recreational vessel operated only for pleasure", what := "chapter does not apply", quote := "a recreational vessel when operated only" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/3", some 11⟩, rules := [{ kind := .exemption, who := "fishing vessel", what := "chapter does not apply", exc := ["built after July 1, 2013"], quote := "a fishing vessel, unless the vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/4", some 12⟩, rules := [{ kind := .exemption, who := "fish processing vessel <= 5000 gross tons meeting criteria", what := "chapter does not apply", refs := [⟨UsLaw.Usc.T46.«s5102», "b/4/A/i", some 14⟩, ⟨UsLaw.Usc.T46.«s5102», "b/4/A/ii", some 15⟩, ⟨UsLaw.Usc.T46.«s5102», "b/4/B", some 16⟩], quote := "a fish processing vessel of not" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/4/A/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/4/A/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/4/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/5", some 17⟩, rules := [{ kind := .exemption, who := "fish tender vessel <= 500 gross tons meeting criteria", what := "chapter does not apply", refs := [⟨UsLaw.Usc.T46.«s5102», "b/5/A/i", some 19⟩, ⟨UsLaw.Usc.T46.«s5102», "b/5/A/ii", some 20⟩, ⟨UsLaw.Usc.T46.«s5102», "b/5/B/i", some 22⟩, ⟨UsLaw.Usc.T46.«s5102», "b/5/B/ii", some 23⟩], quote := "a fish tender vessel of not" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/5/A/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/5/A/ii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/5/B/i", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/5/B/ii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/6", some 24⟩, rules := [{ kind := .exemption, who := "vessel of the US on domestic voyage not crossing Boundary Line", what := "chapter does not apply", exc := ["voyage on Great Lakes"], quote := "a vessel of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/7", some 25⟩, rules := [{ kind := .exemption, who := "vessel of less than 24 meters overall in length", what := "chapter does not apply", quote := "a vessel of less than 24" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/8", some 26⟩, rules := [{ kind := .exemption, who := "public vessel of the United States on domestic voyage", what := "chapter does not apply", quote := "a public vessel of the United" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/9", some 27⟩, rules := [{ kind := .exemption, who := "vessel excluded by international agreement", what := "chapter does not apply", quote := "a vessel excluded from the application" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/10", some 28⟩, rules := [{ kind := .exemption, who := "existing vessel <= 150 gross tons on domestic voyage", what := "chapter does not apply", quote := "an existing vessel of not more" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/11", some 29⟩, rules := [{ kind := .exemption, who := "small passenger vessel on domestic voyage", what := "chapter does not apply", quote := "a small passenger vessel on a" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/12", some 30⟩, rules := [{ kind := .exemption, who := "vessel of working fleet of Panama Canal Commission not on foreign voyage", what := "chapter does not apply", quote := "a vessel of the working fleet" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "b/13", some 31⟩, rules := [{ kind := .exemption, who := "vessel of US on domestic voyage in specified Gulf of Mexico area", what := "chapter does not apply", scope := "Gulf of Mexico, Crystal Bay to Hudson Creek", quote := "a vessel of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "c", some 32⟩, rules := [{ kind := .power, who := "Secretary", what := "assign load lines for excluded vessel upon owner application", refs := [⟨UsLaw.Usc.T46.«s5102», "b", some 8⟩], quote := "may assign load lines for a" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5102», "d", some 33⟩, rules := [{ kind := .effect, who := "international agreement not in conflict with Load Lines Convention", what := "not affected by this chapter", quote := "This chapter does not affect an" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
-
-noncomputable def c_s5103 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s5103»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s5103», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "not operate without assigned load lines", quote := "may be operated only if the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5103», "b", some 1⟩, rules := [{ kind := .duty, who := "owner, charterer, managing operator, agent, master, person in charge", what := "mark and maintain load lines permanently and conspicuously", quote := "shall mark and maintain the load" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5103», "c", some 2⟩, rules := [{ kind := .duty, who := "fishing vessel built on or before July 1 2013 undergoing major conversion", what := "comply with alternative loadline compliance program prescribed by Secretary", when := "after later of July 1 2013 or standards date", quote := "shall comply with such an alternative" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s5104 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s5104»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s5104», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "assign load lines indicating minimum safe freeboard or greater", quote := "assign load lines for a vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5104», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider vessel service, area, and international agreements in load line assignment", refs := [⟨UsLaw.Usc.T46.«s5104», "b/1", some 2⟩, ⟨UsLaw.Usc.T46.«s5104», "b/2", some 3⟩, ⟨UsLaw.Usc.T46.«s5104», "b/3", some 4⟩], quote := "In assigning load lines for a" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5104», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5104», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5104», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5104», "c", some 5⟩, rules := [{ kind := .permission, who := "existing vessel", what := "retain load lines assigned before January 1 1986", exc := ["substantial change requires new load lines"], quote := "may retain its load lines assigned" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5104», "d", some 6⟩, rules := [{ kind := .prohibition, who := "existing vessel", what := "not reduce minimum freeboard", exc := ["vessel complies with every applicable provision"], quote := "minimum freeboard of an existing vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5104», "e", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "designate specific geographic areas and reduce minimum freeboard", quote := "designate by regulation specific geographic areas" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s5105 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s5105»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s5105», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "provide for annual, renewal, and other load line surveys", quote := "provide for annual, renewal, and other" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5105», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider hull, fittings, strength, stability, drainage, and crew protection in survey", refs := [⟨UsLaw.Usc.T46.«s5105», "b/1", some 2⟩, ⟨UsLaw.Usc.T46.«s5105», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T46.«s5105», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T46.«s5105», "b/2", some 5⟩, ⟨UsLaw.Usc.T46.«s5105», "b/3", some 6⟩, ⟨UsLaw.Usc.T46.«s5105», "b/4", some 7⟩, ⟨UsLaw.Usc.T46.«s5105», "b/5", some 8⟩], quote := "In conducting a load line survey" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5105», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5105», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5105», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5105», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5105», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5105», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5105», "b/5", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s5106 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s5106»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s5106», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue load line certificate and deliver to owner, master, or person in charge", when := "survey satisfactory and load lines marked correctly", quote := "shall issue the vessel a load" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5106», "b", some 1⟩, rules := [{ kind := .duty, who := "owner, master, or individual in charge of the vessel", what := "maintain load line certificate as required by Secretary", refs := [⟨UsLaw.Usc.T46.«s5106», "a", some 0⟩], quote := "certificate shall be maintained as required" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s5107 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s5107»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s5107», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "delegate load line and survey authority to American Bureau of Shipping or others", quote := "shall delegate to the American Bureau" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5107», "b", some 1⟩, rules := [{ kind := .right, who := "person aggrieved", what := "appeal delegation decision related to load line assignment to Secretary", refs := [⟨UsLaw.Usc.T46.«s5107», "a", some 0⟩], quote := "may be appealed to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5107», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "delegate load line authority to foreign party to 1966 Convention", cond := ["vessel intended for foreign voyage"], quote := "delegate to another country that is" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5107», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "terminate delegation after giving written notice to organization", refs := [⟨UsLaw.Usc.T46.«s5107», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s5107», "c", some 2⟩], quote := "may terminate a delegation made under" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s5108 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s5108»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s5108», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "exempt vessel from chapter under treaty or for good cause", refs := [⟨UsLaw.Usc.T46.«s5108», "a/1", some 1⟩, ⟨UsLaw.Usc.T46.«s5108», "a/2", some 2⟩], quote := "exempt a vessel from any part" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5108», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5108», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5108», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "issue certificate of exemption stating extent of exemption", refs := [⟨UsLaw.Usc.T46.«s5108», "a", some 0⟩], quote := "may issue a certificate of exemption" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5108», "c", some 4⟩, rules := [{ kind := .duty, who := "owner, master, or individual in charge of the vessel", what := "maintain certificate of exemption as required by Secretary", refs := [⟨UsLaw.Usc.T46.«s5108», "b", some 3⟩], quote := "certificate of exemption issued under subsection" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s5109 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s5109»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s5109», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "accept load line marks and certificate of foreign country", cond := ["foreign laws similar or foreign country party to agreement"], exc := ["foreign country does not recognize US load lines"], refs := [⟨UsLaw.Usc.T46.«s5109», "b", some 1⟩], quote := "shall accept the load line marks" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5109», "b", some 1⟩, rules := [{ kind := .exemption, who := "vessel of foreign country", what := "reciprocity does not apply if foreign country does not recognize chapter load lines", refs := [⟨UsLaw.Usc.T46.«s5109», "a", some 0⟩], quote := "does not apply to a vessel" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s5110 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s5110»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s5110», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe safety regulations for submersible vessels considering structure and stability", quote := "prescribe regulations for submersible vessels to" }] }],
-    worded := [none] }
-
-noncomputable def c_s5111 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s5111»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s5111», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations requiring loading information provided to master in understandable language", quote := "prescribe regulations requiring the owner, charterer" }] }],
-    worded := [none] }
-
-noncomputable def c_s5112 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s5112»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s5112», "a", some 0⟩, rules := [{ kind := .prohibition, who := "vessel", what := "not be loaded to submerge assigned load line or mark", exc := ["vessel is a submersible vessel"], refs := [⟨UsLaw.Usc.T46.«s5112», "d", some 5⟩], quote := "may not be loaded in a" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5112», "b", some 1⟩, rules := [{ kind := .duty, who := "master or individual in charge of a vessel", what := "record position of load line and draft before moving", cond := ["loading or stability conditions change"], exc := ["vessel is a submersible vessel"], refs := [⟨UsLaw.Usc.T46.«s5112», "b/1", some 2⟩, ⟨UsLaw.Usc.T46.«s5112», "b/2", some 3⟩, ⟨UsLaw.Usc.T46.«s5112», "d", some 5⟩], quote := "shall record in the official logbook" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5112», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5112», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s5112», "c", some 4⟩, rules := [{ kind := .prohibition, who := "vessel", what := "not operate without adequate loading distribution, stability, and margin of strength", quote := "may be operated only if the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5112», "d", some 5⟩, rules := [{ kind := .exemption, who := "submersible vessel", what := "subsections (a) and (b) do not apply", refs := [⟨UsLaw.Usc.T46.«s5112», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s5112», "b", some 1⟩], quote := "do not apply to a submersible" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s5113 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s5113»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s5113», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "detain vessel by notice", cond := ["vessel about to leave US violating chapter"], quote := "may detain the vessel by giving" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5113», "b", some 1⟩, rules := [{ kind := .effect, who := "detained vessel", what := "cleared under law only after violation corrected and prior clearance withdrawn", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5113», "c", some 2⟩, rules := [{ kind := .right, who := "owner, charterer, managing operator, agent, master, or person in charge", what := "petition Secretary to review detention order", quote := "may petition the Secretary to review" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5113», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "affirm, withdraw, or change detention order and require independent survey", refs := [⟨UsLaw.Usc.T46.«s5113», "c", some 2⟩], quote := "affirm, withdraw, or change the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5113», "e", some 4⟩, rules := [{ kind := .effect, who := "owner of a vessel", what := "liable for costs of review petition and survey", cond := ["vessel found in violation of chapter"], refs := [⟨UsLaw.Usc.T46.«s5113», "c", some 2⟩, ⟨UsLaw.Usc.T46.«s5113», "d", some 3⟩], quote := "liable for the cost incident to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s5114 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s5114»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s5114», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "use Customs Service officer or employee to enforce chapter", cond := ["approved by Secretary of the Treasury"], quote := "use an officer or employee of" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5114», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult Secretary of Treasury before prescribing regulation affecting Customs responsibilities", quote := "consult with the Secretary of the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s5116 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s5116»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s5116», "a", some 0⟩, rules := [{ kind := .penalty, who := "owner, charterer, managing operator, agent, master, person in charge", what := "liable for civil penalty; vessel liable in rem", amt := "not more than $5,000 per day", quote := "liable to the United States Government for a civil penalty of not more than $5,000" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5116», "b", some 1⟩, rules := [{ kind := .penalty, who := "owner, charterer, managing operator, agent, master, person in charge", what := "liable for civil penalty plus double economic benefit; vessel liable in rem", amt := "<= $10,000 + 2 * economic benefit", quote := "liable to the Government for a civil penalty of not more than $10,000" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5116», "c", some 2⟩, rules := [{ kind := .penalty, who := "master or individual in charge of a vessel", what := "liable for civil penalty; vessel liable in rem", amt := "not more than $5,000", quote := "liable to the Government for a civil penalty of not more than $5,000" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5116», "d", some 3⟩, rules := [{ kind := .penalty, who := "person causing or allowing vessel departure", what := "class A misdemeanor for violating detention order", quote := "commits a class A misdemeanor" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s5116», "e", some 4⟩, rules := [{ kind := .penalty, who := "person altering, concealing, or removing load line mark", what := "class A misdemeanor", exc := ["lawful change or escaping enemy capture"], quote := "commits a class A misdemeanor" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s6101 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s6101»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations on marine casualties and reporting", quote := "Secretary shall prescribe regulations on the marine" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "require reporting death of an individual", refs := [⟨UsLaw.Usc.T46.«s6101», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "require reporting serious injury to an individual", refs := [⟨UsLaw.Usc.T46.«s6101», "a", some 0⟩], quote := "serious injury to an individual." }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "require reporting material loss of property", refs := [⟨UsLaw.Usc.T46.«s6101», "a", some 0⟩], quote := "material loss of property." }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "require reporting material damage affecting seaworthiness", refs := [⟨UsLaw.Usc.T46.«s6101», "a", some 0⟩], quote := "material damage affecting the seaworthiness" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "require reporting significant harm to environment", refs := [⟨UsLaw.Usc.T46.«s6101», "a", some 0⟩], quote := "significant harm to the environment." }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "b", some 6⟩, rules := [{ kind := .procedure, who := "reporter", what := "report marine casualty within 5 days", when := "within 5 days", quote := "casualty shall be reported within 5 days" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "c", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify affected State or Indian tribe", when := "within 24 hours after notice", quote := "Secretary shall notify each State or federally" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "d/1", some 9⟩, rules := [{ kind := .effect, who := "foreign vessel", what := "part applies when involved in marine casualty", scope := "navigable waters of the United States", quote := "part applies to a foreign vessel when" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "d/2", some 10⟩, rules := [{ kind := .effect, who := "foreign vessel", what := "part applies to oil vessel in US waters", scope := "waters subject to jurisdiction of US", refs := [⟨UsLaw.Usc.T46.«s6101», "a/4", some 4⟩, ⟨UsLaw.Usc.T46.«s6101», "a/5", some 5⟩], quote := "part applies, to the extent consistent" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "e", some 11⟩, rules := [{ kind := .procedure, who := "classifier", what := "classify casualty not resulting in death", quote := "casualty not resulting in the death of" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "f/1", some 13⟩, rules := [{ kind := .effect, who := "chapter", what := "applies to passenger vessel casualty involving citizen", scope := "specified geographic coordinates", refs := [⟨UsLaw.Usc.T46.«s6101», "f/1/A", some 14⟩, ⟨UsLaw.Usc.T46.«s6101», "f/1/B", some 15⟩], quote := "This chapter applies to a marine casualty" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "f/1/A", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "f/1/B", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "f/2", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure investigation is thorough, timely, and productive", refs := [⟨UsLaw.Usc.T46.«s6101», "f/1", some 13⟩, ⟨UsLaw.Usc.T46.«s6101», "f/2/A", some 17⟩, ⟨UsLaw.Usc.T46.«s6101», "f/2/B", some 18⟩], quote := "Secretary shall ensure that the investigation" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "f/2/A", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "f/2/B", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "f/3", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "f/3/A", some 20⟩, rules := [{ kind := .permission, who := "Secretary", what := "seek multinational investigation under IMO", refs := [⟨UsLaw.Usc.T46.«s6101», "f/1", some 13⟩], quote := "seek a multinational investigation of the casualty" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "f/3/B", some 21⟩, rules := [{ kind := .permission, who := "Secretary", what := "conduct investigation under chapter 63", refs := [⟨UsLaw.Usc.T46.«s6101», "f/1", some 13⟩], quote := "conduct an investigation of the casualty under" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "g", some 22⟩, rules := [{ kind := .effect, who := "foreign vessel", what := "part applies to foreign vessel where US interested", quote := "part applies to a foreign vessel involved" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "h", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish major marine casualty reports electronically", refs := [⟨UsLaw.Usc.T46.«s6101», "i", some 24⟩], quote := "Secretary shall publish all major marine casualty" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "i", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "i/1", some 25⟩, rules := [{ kind := .definition, who := "major marine casualty", what := "non-public vessel casualty with 6+ deaths", amt := "6 lives", quote := "loss of 6 or more lives;" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "i/2", some 26⟩, rules := [{ kind := .definition, who := "major marine casualty", what := "casualty with loss of vessel 100+ GT", amt := "100 gross tons", quote := "loss of a mechanically propelled vessel of" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "i/3", some 27⟩, rules := [{ kind := .definition, who := "major marine casualty", what := "casualty with property damage of $2,000,000+", amt := "$2,000,000", quote := "property damage initially estimated at $2,000,000" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "i/4", some 28⟩, rules := [{ kind := .definition, who := "major marine casualty", what := "casualty causing serious hazardous materials threat", quote := "serious threat, as determined by the Commandant" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6101», "j", some 29⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish all marine casualty reports electronically", quote := "Secretary shall publish all marine casualty reports" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s6102 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s6102»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s6102», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe uniform State marine casualty reporting regulations", quote := "Secretary shall prescribe regulations for a uniform" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6102», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "collect, analyze, and publish casualty statistics", quote := "Secretary shall collect, analyze, and publish reports" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s6103 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s6103»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s6103», "a", some 0⟩, rules := [{ kind := .penalty, who := "vessel personnel", what := "civil penalty for failing to report casualty", amt := "<= $25,000", refs := [⟨UsLaw.Usc.T46.«s6101», "", none⟩, ⟨UsLaw.Usc.T46.«s6102», "", none⟩], quote := "liable to the United States Government for a civil penalty of not more than $25,000." }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6103», "b", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "civil penalty for failure to comply", amt := "<= $5,000", refs := [⟨UsLaw.Usc.T46.«s6102», "", none⟩], quote := "liable to the Government for a civil penalty of not more than $5,000." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s6104 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s6104»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s6104», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "compile statistics from fishing vessel insurers", quote := "Secretary shall compile statistics concerning marine casualties" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6104», "b", some 1⟩, rules := [{ kind := .duty, who := "underwriter", what := "submit marine casualty data to Secretary periodically", quote := "person underwriting primary insurance for a fishing" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6104», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations to gather statistical base", quote := "Secretary shall prescribe regulations under this section" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6104», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "delegate statistics compilation authority to qualified person", quote := "Secretary may delegate to a qualified person" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s6301 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s6301»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s6301», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s6301», "1", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations investigating marine casualty cause", refs := [⟨UsLaw.Usc.T46.«s6301», "", none⟩], quote := "cause of the casualty, including the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6301», "2", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations investigating licensed personnel misconduct", refs := [⟨UsLaw.Usc.T46.«s6301», "", none⟩, ⟨UsLaw.Usc.T46.«s7701», "", none⟩], quote := "whether an act of misconduct, incompetence," }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6301», "3", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations investigating any person misconduct", refs := [⟨UsLaw.Usc.T46.«s6301», "", none⟩], quote := "whether an act of misconduct, incompetence, negligence," }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6301», "4", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations investigating civil penalty evidence", refs := [⟨UsLaw.Usc.T46.«s6301», "", none⟩], quote := "whether there is evidence that an act subjecting" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6301», "5", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations investigating criminal act evidence", refs := [⟨UsLaw.Usc.T46.«s6301», "", none⟩], quote := "whether there is evidence that a criminal act" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6301», "6", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations assessing need for new laws", refs := [⟨UsLaw.Usc.T46.«s6301», "", none⟩], quote := "whether there is need for new laws" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s6302 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s6302»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s6302», "", none⟩, rules := [{ kind := .procedure, who := "investigator", what := "keep investigation open to the public", exc := ["evidence affecting national security received"], quote := "shall be open to the public, except" }] }],
-    worded := [none] }
-
-noncomputable def c_s6303 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s6303»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s6303», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s6303», "1", some 0⟩, rules := [{ kind := .right, who := "owner", what := "be represented by counsel and call witnesses", refs := [⟨UsLaw.Usc.T46.«s6303», "", none⟩], quote := "an owner," }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6303», "2", some 1⟩, rules := [{ kind := .right, who := "license or certificate holder", what := "be represented by counsel and call witnesses", refs := [⟨UsLaw.Usc.T46.«s6303», "", none⟩], quote := "any holder of a license or certificate" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6303», "3", some 2⟩, rules := [{ kind := .right, who := "merchant mariner document holder", what := "be represented by counsel and call witnesses", refs := [⟨UsLaw.Usc.T46.«s6303», "", none⟩], quote := "any holder of a merchant mariner’s document," }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6303», "4", some 3⟩, rules := [{ kind := .right, who := "investigated person", what := "be represented by counsel and call witnesses", refs := [⟨UsLaw.Usc.T46.«s6303», "", none⟩], quote := "any other person whose conduct is under" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6303», "5", some 4⟩, rules := [{ kind := .right, who := "party in interest", what := "be represented by counsel and call witnesses", refs := [⟨UsLaw.Usc.T46.«s6303», "", none⟩], quote := "any other party in interest." }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s6304 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s6304»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s6304», "a", some 0⟩, rules := [{ kind := .power, who := "investigator", what := "compel witness attendance and evidence by subpoena", quote := "attendance and testimony of witnesses, including parties" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6304», "b", some 1⟩, rules := [{ kind := .duty, who := "district court", what := "issue compliance order on proper application", quote := "district court of the United States for the district" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6304», "c", some 2⟩, rules := [{ kind := .right, who := "witness", what := "receive pay for actual travel and attendance", quote := "witness complying with a subpoena issued under" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6304», "d", some 3⟩, rules := [{ kind := .power, who := "designated official", what := "issue subpoenas and administer oaths", quote := "official designated to conduct an investigation under" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s6305 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s6305»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s6305», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations on investigation report form", quote := "Secretary shall prescribe regulations about the form" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6305», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "make investigation reports available to public", quote := "Reports of investigations conducted under this part shall" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s6306 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s6306»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s6306», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fine or imprisonment for coercing witness", amt := "$5,000; 1 year prison", quote := "shall be fined $5,000, imprisoned for" }] }],
-    worded := [none] }
-
-noncomputable def c_s6307 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s6307»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s6307», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify congressional committees prior to hearing", when := "before the hearing occurs", refs := [⟨UsLaw.Usc.T46.«s6301», "", none⟩], quote := "Secretary shall notify the Committee on Commerce," }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6307», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit requested casualty information to committee", exc := ["submission is prohibited by US law"], refs := [⟨UsLaw.Usc.T46.«s6307», "a", some 0⟩], quote := "Secretary shall submit to a committee referred" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6307», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit annually casualty summary to Congress", when := "annually", quote := "Secretary shall submit annually to Congress a" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s6308 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s6308»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s6308», "a", some 0⟩, rules := [{ kind := .prohibition, who := "court or agency", what := "admitting casualty investigation reports in civil proceedings", exc := ["administrative proceeding conducted by US"], refs := [⟨UsLaw.Usc.T46.«s6301», "", none⟩, ⟨UsLaw.Usc.T46.«s6308», "e", some 4⟩], quote := "no part of a report of a" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6308», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Coast Guard member or employee", what := "testifying on investigation without Secretary permission", refs := [⟨UsLaw.Usc.T46.«s6301», "", none⟩], quote := "shall not be subject to deposition or" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6308», "c", some 2⟩, rules := [{ kind := .effect, who := "Coast Guard member or employee", what := "may be called as expert or fact witness", refs := [⟨UsLaw.Usc.T46.«s6301», "", none⟩], quote := "Nothing in this section prohibits the United" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6308», "d", some 3⟩, rules := [{ kind := .effect, who := "investigation information", what := "not considered admission of liability", refs := [⟨UsLaw.Usc.T46.«s6308», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s6308», "b", some 1⟩, ⟨UsLaw.Usc.T46.«s6308», "c", some 2⟩], quote := "information referred to in subsections (a), (b)," }] },
-      { loc := ⟨UsLaw.Usc.T46.«s6308», "e", some 4⟩, rules := [{ kind := .definition, who := "administrative proceeding conducted by the United States", what := "includes section 7701 proceedings and OPA claims", refs := [⟨UsLaw.Usc.T46.«s7701», "", none⟩, ⟨UsLaw.Usc.T33.«s2713», "", none⟩], quote := "administrative proceeding conducted by the United States" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s6309 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s6309»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s6309», "", none⟩, rules := [{ kind := .right, who := "Coast Guard", what := "access voyage data recorder data and audio", quote := "Coast Guard shall have full, concurrent, and" }] }],
-    worded := [none] }
-
-noncomputable def c_s7101 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7101»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "a", some 0⟩, rules := [{ kind := .establishment, who := "licenses and certificates", what := "licenses and certificates of registry", quote := "Licenses and certificates of registry are established" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue licenses and certificates of registry", quote := "issues the licenses and certificates of registry;" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "b/2", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "classify licenses and certificates of registry", refs := [⟨UsLaw.Usc.T46.«s7101», "c", some 7⟩, ⟨UsLaw.Usc.T46.«s7101», "f", some 22⟩, ⟨UsLaw.Usc.T46.«s7101», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T46.«s7101», "b/2/B", some 5⟩, ⟨UsLaw.Usc.T46.«s7101», "b/2/C", some 6⟩], quote := "may classify the licenses and certificates of" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "b/2/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "b/2/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "b/2/C", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "c", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "issue licenses in specified classes to qualified", refs := [⟨UsLaw.Usc.T46.«s7101», "c/1", some 8⟩, ⟨UsLaw.Usc.T46.«s7101», "c/2", some 9⟩, ⟨UsLaw.Usc.T46.«s7101», "c/3", some 10⟩, ⟨UsLaw.Usc.T46.«s7101», "c/4", some 11⟩], quote := "Secretary may issue licenses in the following" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "c/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "d", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish suitable career patterns and requirements", when := "when possible", refs := [⟨UsLaw.Usc.T46.«s7101», "c/1", some 8⟩], quote := "Secretary shall establish, when possible, suitable" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "e", some 13⟩, rules := [{ kind := .power, who := "Secretary", what := "issue pilot license to applicant meeting requirements", refs := [⟨UsLaw.Usc.T46.«s7101», "e/1", some 14⟩, ⟨UsLaw.Usc.T46.«s7101», "e/2", some 15⟩, ⟨UsLaw.Usc.T46.«s7101», "e/3", some 16⟩, ⟨UsLaw.Usc.T46.«s7101», "e/4", some 17⟩, ⟨UsLaw.Usc.T46.«s7101», "e/5", some 18⟩, ⟨UsLaw.Usc.T46.«s7101», "e/6", some 19⟩, ⟨UsLaw.Usc.T46.«s7101», "e/7", some 20⟩, ⟨UsLaw.Usc.T46.«s7101», "e/8", some 21⟩], quote := "individual may be issued a license under" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "e/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "e/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "e/3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "e/4", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "e/5", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "e/6", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "e/7", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "e/8", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "f", some 22⟩, rules := [{ kind := .power, who := "Secretary", what := "issue certificates of registry in specified classes", refs := [⟨UsLaw.Usc.T46.«s7101», "f/1", some 23⟩, ⟨UsLaw.Usc.T46.«s7101», "f/2", some 24⟩, ⟨UsLaw.Usc.T46.«s7101», "f/3", some 25⟩], quote := "Secretary may issue certificates of registry in" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "f/1", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "f/2", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "f/3", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "g", some 26⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "issuing credential without National Driver Register check", refs := [⟨UsLaw.Usc.T49.«s30305», "b/7", some 10⟩], quote := "Secretary may not issue a license or" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "h", some 27⟩, rules := [{ kind := .permission, who := "Secretary", what := "review criminal record of credential applicant", quote := "Secretary may review the criminal record of" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "i", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "require dangerous drug testing for credential", quote := "Secretary shall require the testing of an" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "j", some 29⟩, rules := [{ kind := .power, who := "Secretary", what := "issue license to qualified uniformed services applicant", refs := [⟨UsLaw.Usc.T46.«s7101», "c", some 7⟩, ⟨UsLaw.Usc.T46.«s7101», "j/1", some 30⟩, ⟨UsLaw.Usc.T46.«s7101», "j/2", some 31⟩], quote := "Secretary may issue a license under this" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "j/1", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7101», "j/2", some 31⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s7102 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7102»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7102», "", none⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "issuing credential to non-citizens or non-nationals", refs := [⟨UsLaw.Usc.T8.«s1408», "", none⟩], quote := "may be issued only to citizens or" }] }],
-    worded := [none] }
-
-noncomputable def c_s7103 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7103»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7103», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "issuing radio license without FCC license", quote := "license as radio officer may be issued" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7103», "b", some 1⟩, rules := [{ kind := .exemption, who := "Great Lakes radio operator", what := "status unaffected by this part", scope := "Great Lakes", quote := "this part does not affect the status" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s7104 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7104»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7104», "", none⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "issuing medical certificate without State license", quote := "certificate of registry as a medical doctor" }] }],
-    worded := [none] }
-
-noncomputable def c_s7105 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7105»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7105», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "take oath before credential issuance", when := "before issuance", quote := "applicant for a license or certificate of" }] }],
-    worded := [none] }
-
-noncomputable def c_s7106 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7106»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7106», "a", some 0⟩, rules := [{ kind := .effect, who := "license", what := "valid for 5-year period and renewable", amt := "5 years", quote := "license issued under this part is valid" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7106», "b", some 1⟩, rules := [{ kind := .procedure, who := "Secretary", what := "issue renewal up to 8 months in advance", amt := "8 months", quote := "renewed license issued under this part may" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s7107 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7107»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7107», "a", some 0⟩, rules := [{ kind := .effect, who := "certificate of registry", what := "valid for 5-year period and renewable", amt := "5 years", quote := "certificate of registry issued under this part" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7107», "b", some 1⟩, rules := [{ kind := .procedure, who := "Secretary", what := "issue renewal up to 8 months in advance", amt := "8 months", quote := "renewed certificate of registry issued under this" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s7108 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7108»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7108», "", none⟩, rules := [{ kind := .effect, who := "license or certificate", what := "terminates upon failure to hold conditional license", refs := [⟨UsLaw.Usc.T46.«s7106», "", none⟩, ⟨UsLaw.Usc.T46.«s7107», "", none⟩], quote := "license or certificate of registry issued under" }] }],
-    worded := [none] }
-
-noncomputable def c_s7109 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7109»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7109», "", none⟩, rules := [{ kind := .permission, who := "Secretary", what := "review criminal record of renewal applicant", quote := "Secretary may review the criminal record of" }] }],
-    worded := [none] }
-
-noncomputable def c_s7110 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7110»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7110», "", none⟩, rules := [{ kind := .duty, who := "license holder", what := "display license conspicuously within 48 hours", when := "within 48 hours after employment", quote := "Each holder of a license issued under" }] }],
-    worded := [none] }
-
-noncomputable def c_s7111 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7111»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7111», "", none⟩, rules := [{ kind := .permission, who := "individual", what := "take oral examination for fishing vessel license", quote := "individual may take an oral examination for" }] }],
-    worded := [none] }
-
-noncomputable def c_s7112 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7112»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7112», "", none⟩, rules := [{ kind := .right, who := "master or mate", what := "have pilot qualification endorsed on license", quote := "master or mate licensed under this part" }] }],
-    worded := [none] }
-
-noncomputable def c_s7113 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7113»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7113», "", none⟩, rules := [{ kind := .exemption, who := "licensed officer", what := "exempt from draft in war except license duties", quote := "not liable to draft in time of" }] }],
-    worded := [none] }
-
-noncomputable def c_s7114 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7114»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7114», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe reasonable fees for inspection and issuance", quote := "Secretary may prescribe by regulation reasonable fees" }] }],
-    worded := [none] }
-
-noncomputable def c_s7116 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7116»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7116», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop sample credential examination and outline annually", when := "annually", quote := "Secretary shall develop a sample merchant mariner" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7116», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "make sample examination and outline publicly available", refs := [⟨UsLaw.Usc.T46.«s7116», "a", some 0⟩], quote := "sample examination and outline of topics developed" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s7301 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7301»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7301», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7301», "a/1", some 1⟩, rules := [{ kind := .definition, who := "service on deck", what := "work related to able seamen work", quote := "“service on deck” means service in the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7301», "a/2", some 2⟩, rules := [{ kind := .definition, who := "one year's service", what := "360 days of service", amt := "360 days", quote := "360 days is equal to one" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7301», "a/3", some 3⟩, rules := [{ kind := .definition, who := "day", what := "8 hours of labor or duty", amt := "8 hours", quote := "a day is equal to 8 hours" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7301», "b", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations to carry out chapter", quote := "Secretary may prescribe regulations to carry out" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s7302 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7302»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7302», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue merchant mariner’s document to qualifying individual", cond := ["individual satisfies requirements of this part"], quote := "Secretary shall issue a merchant mariner’s document" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7302», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary", what := "issue continuous discharge book to holder requesting it", cond := ["individual requests"], quote := "may issue a continuous discharge book" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7302», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "issue document unless individual provides National Driver Register info", exc := ["individual makes available National Driver Register info"], refs := [⟨UsLaw.Usc.T49.«s30304», "a/3/A", some 4⟩, ⟨UsLaw.Usc.T49.«s30304», "a/3/B", some 5⟩], quote := "may not issue a merchant mariner’s document" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7302», "d", some 3⟩, rules := [{ kind := .permission, who := "Secretary", what := "review criminal record of mariner document applicant", quote := "may review the criminal record" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7302», "e", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "require dangerous drug testing of applicant", quote := "shall require the testing of an individual" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7302», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7302», "f/1", some 6⟩, rules := [{ kind := .effect, who := "merchant mariner’s document", what := "valid for 5-year period and renewable", exc := ["provided in subsection (g)"], refs := [⟨UsLaw.Usc.T46.«s7302», "g", some 8⟩], quote := "is valid for a 5-year period" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7302», "f/2", some 7⟩, rules := [{ kind := .permission, who := "Secretary", what := "issue renewed merchant mariner’s document up to 8 months in advance", amt := "8 months", quote := "may be issued under this chapter up" },
-        { kind := .effect, who := "renewed document", what := "effective on expiration or completion of suspension or revocation", quote := "is not effective until the date" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7302», "g/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7302», "g/1/A", some 10⟩, rules := [{ kind := .permission, who := "Secretary", what := "issue interim merchant mariner’s document up to 120 days", amt := "120 days", refs := [⟨UsLaw.Usc.T46.«s7302», "c", some 2⟩, ⟨UsLaw.Usc.T46.«s7302», "d", some 3⟩], quote := "immediately issue an interim merchant mariner’s document" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7302», "g/1/B", some 11⟩, rules := [{ kind := .permission, who := "Secretary", what := "issue interim document up to 120 days to renewal applicant", amt := "120 days", refs := [⟨UsLaw.Usc.T46.«s7302», "c", some 2⟩, ⟨UsLaw.Usc.T46.«s7302», "d", some 3⟩], quote := "immediately issue an interim merchant mariner’s document" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7302», "g/2", some 12⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "issue more than one interim document to an individual", refs := [⟨UsLaw.Usc.T46.«s7302», "g/1/A", some 10⟩], quote := "No more than one interim document" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s7303 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7303»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7303», "", none⟩, rules := [{ kind := .duty, who := "individual issued document", what := "retain merchant mariner’s document", quote := "document shall be retained by the individual" },
-        { kind := .duty, who := "Secretary", what := "include signature, details, photograph, address, and ratings in document", quote := "document shall contain the signature" }] }],
-    worded := [none] }
-
-noncomputable def c_s7304 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7304»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7304», "", none⟩, rules := [{ kind := .duty, who := "individual applying", what := "provide proof of citizenship or noncitizen nationality", quote := "shall provide satisfactory proof that the individual" }] }],
-    worded := [none] }
-
-noncomputable def c_s7305 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7305»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7305», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "take oath to perform duties faithfully and obey orders", when := "before issuance of the document", quote := "shall take, before issuance of the document" }] }],
-    worded := [none] }
-
-noncomputable def c_s7306 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7306»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "issue deck department merchant mariner credential in specified classes", refs := [⟨UsLaw.Usc.T46.«s7306», "a/1", some 1⟩, ⟨UsLaw.Usc.T46.«s7306», "a/2", some 2⟩, ⟨UsLaw.Usc.T46.«s7306», "a/3", some 3⟩, ⟨UsLaw.Usc.T46.«s7306», "a/4", some 4⟩, ⟨UsLaw.Usc.T46.«s7306», "a/5", some 5⟩, ⟨UsLaw.Usc.T46.«s7306», "a/6", some 6⟩, ⟨UsLaw.Usc.T46.«s7306», "a/7", some 7⟩], quote := "may issue a merchant mariner credential" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "b", some 8⟩, rules := [{ kind := .power, who := "Secretary", what := "classify merchant mariner credential under subsection (a)", refs := [⟨UsLaw.Usc.T46.«s7306», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s7306», "b/1", some 9⟩, ⟨UsLaw.Usc.T46.«s7306», "b/2", some 10⟩, ⟨UsLaw.Usc.T46.«s7306», "b/3", some 11⟩], quote := "may classify the merchant mariner credential" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "b/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "b/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "b/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "c", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "provide satisfactory proof satisfying qualification criteria", refs := [⟨UsLaw.Usc.T46.«s7306», "c/1", some 13⟩, ⟨UsLaw.Usc.T46.«s7306», "c/2", some 14⟩, ⟨UsLaw.Usc.T46.«s7306», "c/3", some 15⟩, ⟨UsLaw.Usc.T46.«s7306», "c/4", some 16⟩, ⟨UsLaw.Usc.T46.«s7306», "c/5", some 17⟩], quote := "applicant shall provide satisfactory proof that the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "c/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "c/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "c/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "c/4", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7306», "c/5", some 17⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s7307 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7307»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7307», "", none⟩, rules := [{ kind := .effect, who := "able seaman—unlimited endorsement", what := "requires at least 18 months deck service at sea or Great Lakes", amt := "18 months", quote := "service for the endorsement of able seaman—unlimited" }] }],
-    worded := [none] }
-
-noncomputable def c_s7308 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7308»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7308», "", none⟩, rules := [{ kind := .effect, who := "able seaman—limited endorsement", what := "requires at least 12 months deck service on qualifying vessels", amt := "12 months", quote := "service for the endorsement of able seaman—limited" }] }],
-    worded := [none] }
-
-noncomputable def c_s7309 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7309»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7309», "", none⟩, rules := [{ kind := .effect, who := "able seaman—special endorsement", what := "requires at least 6 months deck service on oceans or navigable waters", amt := "6 months", quote := "service for the endorsement of able seaman—special" }] }],
-    worded := [none] }
-
-noncomputable def c_s7310 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7310»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7310», "", none⟩, rules := [{ kind := .permission, who := "Secretary", what := "rate individual as able seaman—offshore supply vessels", cond := ["individual has at least 6 months deck service"], amt := "6 months", quote := "individual may be rated as able seaman—offshore" }] }],
-    worded := [none] }
-
-noncomputable def c_s7311 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7311»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7311», "", none⟩, rules := [{ kind := .permission, who := "Secretary", what := "rate individual as able seaman—sail", cond := ["individual has at least 6 months deck service"], amt := "6 months", quote := "individual may be rated as able seaman—sail" }] }],
-    worded := [none] }
-
-noncomputable def c_s7311a : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7311a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7311a», "", none⟩, rules := [{ kind := .permission, who := "Secretary", what := "rate individual as able seaman—fishing industry", cond := ["individual has at least 6 months deck service"], amt := "6 months", quote := "individual may be rated as able seaman—fishing" }] }],
-    worded := [none] }
-
-noncomputable def c_s7312 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7312»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7312», "a", some 0⟩, rules := [{ kind := .permission, who := "vessel operator", what := "employ able seamen—unlimited to constitute all required able seamen", refs := [⟨UsLaw.Usc.T46.«s7307», "", none⟩], quote := "may constitute all of the able seamen" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7312», "b", some 1⟩, rules := [{ kind := .permission, who := "vessel operator", what := "employ able seamen—limited up to specified limits", amt := "50 percent", refs := [⟨UsLaw.Usc.T46.«s7308», "", none⟩], quote := "may constitute all of the able seamen" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7312», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7312», "c/1", some 3⟩, rules := [{ kind := .permission, who := "vessel operator", what := "employ able seamen—special as all required able seamen on qualifying vessels", refs := [⟨UsLaw.Usc.T46.«s7309», "", none⟩], quote := "all of the able seamen required on" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7312», "c/2", some 4⟩, rules := [{ kind := .permission, who := "vessel operator", what := "employ able seamen—special for up to 50 percent on other vessels", amt := "50 percent", refs := [⟨UsLaw.Usc.T46.«s7309», "", none⟩], quote := "not more than 50 percent of the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7312», "d", some 5⟩, rules := [{ kind := .permission, who := "vessel operator", what := "employ qualified able seamen on offshore support vessels", refs := [⟨UsLaw.Usc.T46.«s7308», "", none⟩, ⟨UsLaw.Usc.T46.«s7310», "", none⟩], quote := "may constitute all of the able seamen" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7312», "e", some 6⟩, rules := [{ kind := .prohibition, who := "vessel operator", what := "employ limited and special able seamen exceeding 50 percent combined", amt := "50 percent", quote := "combined percentage of those individuals so qualified" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7312», "f", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7312», "f/1", some 8⟩, rules := [{ kind := .permission, who := "vessel operator", what := "employ able seamen—fishing industry on certain pre-1988 vessels", refs := [⟨UsLaw.Usc.T46.«s7311a», "", none⟩], quote := "all of the able seamen required on" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7312», "f/2", some 9⟩, rules := [{ kind := .permission, who := "vessel operator", what := "employ able seamen—fishing industry on certain post-1987 vessels", refs := [⟨UsLaw.Usc.T46.«s7311a», "", none⟩], quote := "all of the able seamen required on" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s7313 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7313»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7313», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe classes of endorsement for engine department members by regulation", quote := "may be prescribed by regulation" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7313», "b", some 1⟩, rules := [{ kind := .effect, who := "ratings of wiper", what := "are entry ratings and not qualified members of engine department", quote := "wiper are entry ratings and are not" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7313», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "classify engine department merchant mariner credentials", refs := [⟨UsLaw.Usc.T46.«s7313», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s7313», "c/1", some 3⟩, ⟨UsLaw.Usc.T46.«s7313», "c/2", some 4⟩, ⟨UsLaw.Usc.T46.«s7313», "c/3", some 5⟩], quote := "may classify the merchant mariner credential" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7313», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7313», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7313», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7313», "d", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide satisfactory proof satisfying engine credential qualifications", refs := [⟨UsLaw.Usc.T46.«s7313», "d/1", some 7⟩, ⟨UsLaw.Usc.T46.«s7313», "d/2", some 8⟩, ⟨UsLaw.Usc.T46.«s7313», "d/3", some 9⟩, ⟨UsLaw.Usc.T46.«s7313», "d/4", some 10⟩], quote := "applicant shall provide satisfactory proof that the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7313», "d/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7313», "d/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7313», "d/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7313», "d/4", some 10⟩, rules := [] }],
+noncomputable def c_s12136 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12136»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12136», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner", what := "surrender invalid certificate or certificate with invalid endorsement", quote := "invalid certificate of documentation, or a" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12136», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12136», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "condition approval of surrender for vessel over 1,000 tons", quote := "condition approval of the surrender of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12136», "b/2", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "approve surrender of mortgaged vessel certificate only with mortgagee consent", quote := "approve the surrender of the certificate" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12136», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "refuse surrender approval solely due to recorded notice of lien", quote := "not refuse to approve the surrender" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12136», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12136», "c/1", some 6⟩, rules := [{ kind := .effect, who := "documented vessel", what := "deemed to continue to be documented under chapter", exc := ["forfeited or sold by court order"], when := "until certificate surrendered with Secretary approval", refs := [⟨UsLaw.Usc.T46.«s12136», "c/1/A", some 7⟩, ⟨UsLaw.Usc.T46.«s12136», "c/1/B", some 8⟩, ⟨UsLaw.Usc.T46.«s12136», "c/1/C", some 9⟩, ⟨UsLaw.Usc.T46.«s12136», "c/2", some 10⟩], quote := "deemed to continue to be documented" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12136», "c/1/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12136», "c/1/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12136», "c/1/C", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12136», "c/2", some 10⟩, rules := [{ kind := .exemption, who := "documented vessel", what := "exempt from deemed continued documentation status", cond := ["forfeited or sold by order of US district court"], refs := [⟨UsLaw.Usc.T46.«s12136», "c/1", some 6⟩], quote := "subsection does not apply when a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s7315 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7315»,
+noncomputable def c_s12137 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12137»,
     items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7315», "a", some 0⟩, rules := [{ kind := .effect, who := "graduation from nautical school program", what := "substitutes for required sea service under specified sections", refs := [⟨UsLaw.Usc.T46.«s7307», "", none⟩, ⟨UsLaw.Usc.T46.«s7308», "", none⟩, ⟨UsLaw.Usc.T46.«s7309», "", none⟩, ⟨UsLaw.Usc.T46.«s7310», "", none⟩, ⟨UsLaw.Usc.T46.«s7311», "", none⟩, ⟨UsLaw.Usc.T46.«s7311a», "", none⟩, ⟨UsLaw.Usc.T46.«s7313», "", none⟩], quote := "may be substituted for the sea service" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7315», "b", some 1⟩, rules := [{ kind := .effect, who := "completion of approved training program", what := "substitutes for up to one-half of required sea service", amt := "50 percent", refs := [⟨UsLaw.Usc.T46.«s7315», "c", some 2⟩, ⟨UsLaw.Usc.T46.«s7307», "", none⟩, ⟨UsLaw.Usc.T46.«s7308», "", none⟩, ⟨UsLaw.Usc.T46.«s7309», "", none⟩, ⟨UsLaw.Usc.T46.«s7310», "", none⟩, ⟨UsLaw.Usc.T46.«s7311», "", none⟩, ⟨UsLaw.Usc.T46.«s7311a», "", none⟩, ⟨UsLaw.Usc.T46.«s7313», "", none⟩], quote := "may be substituted for not more than" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7315», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7315», "c/1", some 3⟩, rules := [{ kind := .effect, who := "classroom lecture training day", what := "substitutes for 2 days of sea service requirements", amt := "2 days", quote := "substituted for 2 days of sea" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7315», "c/2", some 4⟩, rules := [{ kind := .effect, who := "laboratory or practical demonstration training day", what := "substitutes for 4 days of sea service requirements", amt := "4 days", quote := "substituted for 4 days of sea" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7315», "c/3", some 5⟩, rules := [{ kind := .effect, who := "full mission simulator training day", what := "substitutes for 6 days of sea service requirements", amt := "6 days", quote := "substituted for 6 days of sea" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7315», "c/4", some 6⟩, rules := [{ kind := .effect, who := "underway training day", what := "substitutes for 1.5 days sea service if conditions met", amt := "1.5 days", refs := [⟨UsLaw.Usc.T46.«s7315», "c/4/A/i", some 8⟩, ⟨UsLaw.Usc.T46.«s7315», "c/4/A/ii", some 9⟩, ⟨UsLaw.Usc.T46.«s7315», "c/B", some 10⟩], quote := "substituted for 1½ days of sea" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7315», "c/4/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7315», "c/4/A/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7315», "c/4/A/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7315», "c/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7315», "d", some 11⟩, rules := [{ kind := .definition, who := "training day", what := "day consisting of not less than 7 hours training", amt := "7 hours", quote := "“training day” means a day that consists" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s7316 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7316»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7316», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "provide satisfactory proof of qualification for lifeboatman endorsement", refs := [⟨UsLaw.Usc.T46.«s7316», "1", some 0⟩, ⟨UsLaw.Usc.T46.«s7316», "2", some 1⟩, ⟨UsLaw.Usc.T46.«s7316», "3", some 2⟩], quote := "applicant must provide satisfactory proof that the" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7316», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7316», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7316», "3", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s7317 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7317»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7317», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe procedures, standards, and qualifications for tankerman credentials", quote := "Secretary shall prescribe procedures, standards, and" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7317», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "indicate on tankerman endorsement qualified and authorized cargo grades", quote := "endorsement as tankerman shall indicate the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s7318 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7318»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7318», "a", some 0⟩, rules := [{ kind := .duty, who := "Great Lakes radiotelegraph operator", what := "hold first-class or second-class FCC radiotelegraph operator’s license", scope := "Great Lakes", quote := "only shall have a first-class or" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7318», "b", some 1⟩, rules := [{ kind := .effect, who := "Great Lakes radiotelegraph operator endorsement", what := "ends if holder ceases to hold FCC license", scope := "Great Lakes", quote := "endorsement as radiotelegraph operator on the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s7319 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7319»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7319», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "maintain records on each merchant mariner’s document issued", quote := "Secretary shall maintain records on each merchant" }] }],
+      { loc := ⟨UsLaw.Usc.T46.«s12137», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "provide for recording and certifying information on US-built vessels", quote := "Secretary may provide for recording and" }] }],
     worded := [none] }
 
-noncomputable def c_s7501 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7501»,
+noncomputable def c_s12138 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12138»,
     items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7501», "a", some 0⟩, rules := [{ kind := .right, who := "credential holder", what := "receive duplicate document without cost after marine casualty loss", cond := ["lost as result of marine casualty"], quote := "holder shall be supplied with a duplicate" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7501», "b", some 1⟩, rules := [{ kind := .permission, who := "credential holder", what := "obtain duplicate on payment of reasonable costs", quote := "holder may obtain a duplicate on payment" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s7502 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7502»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7502», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "maintain records of credentials and endorsements actions", quote := "Secretary shall maintain records, including electronic" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7502», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations requiring vessel owners or employers maintain records", quote := "may prescribe regulations requiring a vessel" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7502», "c", some 2⟩, rules := [{ kind := .penalty, who := "violator", what := "liable to US Government for civil penalty up to $5,000", amt := "$5,000", quote := "liable to the United States Government for" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s7503 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7503»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7503», "", none⟩, rules := [{ kind := .permission, who := "Secretary", what := "deny credential to certain drug offenders or users", exc := ["individual provides satisfactory proof of cure"], refs := [⟨UsLaw.Usc.T46.«s7503», "1", some 0⟩, ⟨UsLaw.Usc.T46.«s7503», "2", some 1⟩], quote := "may be denied to an individual" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7503», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7503», "2", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s7504 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7504»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7504», "", none⟩, rules := [{ kind := .permission, who := "applicant or representative", what := "reimburse Secretary for travel and subsistence expenses", quote := "applicant or representative may reimburse the Secretary" },
-        { kind := .effect, who := "reimbursement amounts", what := "credited to appropriation for Coast Guard operations and support", quote := "Amounts received as reimbursement under this section" }] }],
-    worded := [none] }
-
-noncomputable def c_s7505 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7505»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7505», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide NDR information to individual before taking adverse action", when := "before taking adverse action", quote := "Secretary shall make information received from the" }] }],
-    worded := [none] }
-
-noncomputable def c_s7506 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7506»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7506», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "evaluate applicant service using convention tonnage and issue credential", refs := [⟨UsLaw.Usc.T46.«s7506», "1", some 0⟩, ⟨UsLaw.Usc.T46.«s7506», "2", some 1⟩, ⟨UsLaw.Usc.T46.«s14302», "c", some 2⟩, ⟨UsLaw.Usc.T46.«s14305», "", none⟩], quote := "Secretary may—" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7506», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7506», "2", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s7507 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7507»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7507», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7507», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Secretary", what := "extend expiring license or certificate for up to 1 year", amt := "1 year", refs := [⟨UsLaw.Usc.T46.«s7106», "", none⟩, ⟨UsLaw.Usc.T46.«s7107», "", none⟩], quote := "extend for not more than one year" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7507», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Secretary", what := "issue expiring license or certificate for up to 5 years", amt := "5 years", refs := [⟨UsLaw.Usc.T46.«s7106», "", none⟩, ⟨UsLaw.Usc.T46.«s7107», "", none⟩], quote := "issue for not more than five years" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7507», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T46.«s7507», "b/1", some 4⟩, rules := [{ kind := .permission, who := "Secretary", what := "extend expiring merchant mariner’s document for up to 1 year", amt := "1 year", refs := [⟨UsLaw.Usc.T46.«s7302», "g", some 8⟩], quote := "extend for not more than one year" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7507», "b/2", some 5⟩, rules := [{ kind := .permission, who := "Secretary", what := "issue expiring merchant mariner’s document for up to 5 years", amt := "5 years", refs := [⟨UsLaw.Usc.T46.«s7302», "g", some 8⟩], quote := "issue for not more than five years" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7507», "c", some 6⟩, rules := [{ kind := .effect, who := "extension under section", what := "may be granted to individual or group of seamen", quote := "extensions granted under this section may be" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7507», "d", some 7⟩, rules := [{ kind := .effect, who := "renewed merchant mariner credential", what := "begins day after expiration of active credential", exc := ["extension under subsection (a) or (b)"], refs := [⟨UsLaw.Usc.T46.«s7507», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s7507», "b", some 3⟩], quote := "shall begin the day after the expiration" }] }],
+      { loc := ⟨UsLaw.Usc.T46.«s12138», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish periodically list and ABS notations of documented vessels", quote := "Secretary shall publish periodically a list" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12138», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12138», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "maintain inventory of documented cable vessels at least 200 feet", quote := "Secretary of Transportation shall develop, maintain" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12138», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "include distinguishing characteristics, cable capabilities, and contact in inventory", refs := [⟨UsLaw.Usc.T46.«s12138», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T46.«s12138», "b/2/B", some 5⟩, ⟨UsLaw.Usc.T46.«s12138», "b/2/C", some 6⟩], quote := "include in the inventory" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12138», "b/2/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12138», "b/2/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12138», "b/2/C", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12138», "b/3", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "publish updated cable vessel inventory in Federal Register every 6 months", quote := "publish in the Federal Register an" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s7508 : Coverage :=
-  { sec := UsLaw.Usc.T46.«s7508»,
+noncomputable def c_s12139 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12139»,
     items := [
-      { loc := ⟨UsLaw.Usc.T46.«s7508», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "extend medical certificate for up to 1 year", amt := "1 year", quote := "extend for not more than one year" }] },
-      { loc := ⟨UsLaw.Usc.T46.«s7508», "b", some 1⟩, rules := [{ kind := .effect, who := "extension under section", what := "may be granted to individual or group of individuals", quote := "extension under this section may be granted" }] }],
+      { loc := ⟨UsLaw.Usc.T46.«s12139», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "require reports from owners, masters, charterers, and mortgagees", quote := "Secretary may require owners, masters, charterers" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12139», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12139», "b/1", some 2⟩, rules := [{ kind := .duty, who := "owner or master", what := "submit report to Secretary if vessel rebuilt outside US", cond := ["vessel exceeds specified tonnage"], refs := [⟨UsLaw.Usc.T46.«s12139», "b/2", some 3⟩], quote := "owner or master shall submit a" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12139», "b/2", some 3⟩, rules := [{ kind := .definition, who := "tonnage", what := "500 gross tons or prescribed alternate tonnage", refs := [⟨UsLaw.Usc.T46.«s12139», "b/2/A", some 4⟩, ⟨UsLaw.Usc.T46.«s12139», "b/2/B", some 5⟩], quote := "tonnage referred to in paragraph (1)" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12139», "b/2/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12139», "b/2/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12139», "b/3", some 6⟩, rules := [{ kind := .duty, who := "owner or master", what := "submit rebuilding report upon completion or arrival at US port", quote := "report shall be submitted when the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s12140 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12140»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12140», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "conduct investigations and inspections regarding chapter compliance", quote := "Secretary may conduct investigations and inspections" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12140», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12140», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "issue subpoena for witness attendance or document production", cond := ["requests AG determination and AG approves or fails to respond in 30 days"], refs := [⟨UsLaw.Usc.T46.«s12140», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T46.«s12140», "b/1/B", some 6⟩], quote := "Secretary may issue a subpoena to" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12140», "b/1/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12140», "b/1/A/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12140», "b/1/A/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12140», "b/1/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12140», "b/1/B/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12140», "b/1/B/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12140», "b/2", some 9⟩, rules := [{ kind := .power, who := "Secretary", what := "invoke district court aid to compel subpoena compliance", quote := "invoke the aid of the appropriate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s12151 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12151»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12151», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12151», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "pay civil penalty of not more than $15,000", exc := ["provided in paragraph (2)"], amt := "$15,000", refs := [⟨UsLaw.Usc.T46.«s12151», "a/2", some 2⟩], quote := "civil penalty of not more than $15,000" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12151», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "violator", what := "pay civil penalty of greater of $25,000 or twice charter rate", amt := "$25,000", refs := [⟨UsLaw.Usc.T46.«s12111», "d", some 11⟩], quote := "civil penalty in an amount that is $25,000" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12151», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12151», "b/1", some 4⟩, rules := [{ kind := .penalty, who := "vessel and equipment", what := "liable to seizure and forfeiture", cond := ["owner or agent knowingly falsifies documentation fact"], refs := [⟨UsLaw.Usc.T46.«s12151», "b", some 3⟩], quote := "liable to seizure by and forfeiture" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12151», "b/2", some 5⟩, rules := [{ kind := .penalty, who := "vessel and equipment", what := "liable to seizure and forfeiture", cond := ["certificate of documentation knowingly and fraudulently used"], refs := [⟨UsLaw.Usc.T46.«s12151», "b", some 3⟩], quote := "certificate of documentation is knowingly and fraudulently" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12151», "b/3", some 6⟩, rules := [{ kind := .penalty, who := "vessel and equipment", what := "liable to seizure and forfeiture", cond := ["operated after endorsement denied or revoked"], refs := [⟨UsLaw.Usc.T46.«s12151», "b", some 3⟩], quote := "operated after its endorsement has been denied" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12151», "b/4", some 7⟩, rules := [{ kind := .penalty, who := "vessel and equipment", what := "liable to seizure and forfeiture", cond := ["employed in trade without appropriate endorsement"], refs := [⟨UsLaw.Usc.T46.«s12151», "b", some 3⟩], quote := "employed in a trade without an appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12151», "b/5", some 8⟩, rules := [{ kind := .penalty, who := "vessel and equipment", what := "liable to seizure and forfeiture", cond := ["recreational endorsement vessel operated other than pleasure"], refs := [⟨UsLaw.Usc.T46.«s12151», "b", some 3⟩], quote := "has only a recreational endorsement and is" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12151», "b/6", some 9⟩, rules := [{ kind := .penalty, who := "vessel and equipment", what := "liable to seizure and forfeiture", cond := ["documented vessel commanded by noncitizen"], exc := ["authorized by ref"], refs := [⟨UsLaw.Usc.T46.«s12151», "b", some 3⟩], quote := "placed under the command of a person" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12151», "b/7", some 10⟩, rules := [{ kind := .penalty, who := "vessel and equipment", what := "liable to seizure and forfeiture", cond := ["rebuilt outside US and report not submitted"], refs := [⟨UsLaw.Usc.T46.«s12151», "b", some 3⟩], quote := "rebuilt outside the United States and a" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12151», "c", some 11⟩, rules := [{ kind := .penalty, who := "vessel owner", what := "pay civil penalty up to $100,000 per day", cond := ["knowingly falsified eligibility for fishery endorsement"], amt := "$100,000", refs := [⟨UsLaw.Usc.T46.«s12113», "c", some 9⟩, ⟨UsLaw.Usc.T46.«s12113», "d", some 18⟩], quote := "civil penalty of not more than $100,000" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s12152 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12152»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12152», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "deny issuance, renewal, or revoke endorsement", cond := ["owner fails to pay civil penalty imposed"], quote := "deny the issuance or renewal of an" }] }],
+    worded := [none] }
+
+noncomputable def c_s12301 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12301»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12301», "a", some 0⟩, rules := [{ kind := .duty, who := "undocumented vessel", what := "have number issued by proper issuing authority", cond := ["equipped with propulsion machinery of any kind"], quote := "shall have a number issued by the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12301», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "require undocumented barge over 100 gross tons numbered", quote := "may require an undocumented barge of more" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s3708, c_s3709, c_s3710, c_s3711, c_s3712, c_s3713, c_s3714, c_s3715, c_s3716, c_s3717, c_s3718, c_s3719, c_s4101, c_s4102, c_s4103, c_s4105, c_s4106, c_s4301, c_s4302, c_s4303, c_s4304, c_s4305, c_s4306, c_s4307, c_s4308, c_s4309, c_s4310, c_s4311, c_s4312, c_s4501, c_s4502, c_s4503, c_s4504, c_s4505, c_s4506, c_s4507, c_s4701, c_s4702, c_s4703, c_s4704, c_s4705, c_s4710, c_s4711, c_s4712, c_s4901, c_s501, c_s502, c_s503, c_s504, c_s505, c_s5101, c_s5102, c_s5103, c_s5104, c_s5105, c_s5106, c_s5107, c_s5108, c_s5109, c_s5110, c_s5111, c_s5112, c_s5113, c_s5114, c_s5116, c_s6101, c_s6102, c_s6103, c_s6104, c_s6301, c_s6302, c_s6303, c_s6304, c_s6305, c_s6306, c_s6307, c_s6308, c_s6309, c_s7101, c_s7102, c_s7103, c_s7104, c_s7105, c_s7106, c_s7107, c_s7108, c_s7109, c_s7110, c_s7111, c_s7112, c_s7113, c_s7114, c_s7116, c_s7301, c_s7302, c_s7303, c_s7304, c_s7305, c_s7306, c_s7307, c_s7308, c_s7309, c_s7310, c_s7311, c_s7311a, c_s7312, c_s7313, c_s7315, c_s7316, c_s7317, c_s7318, c_s7319, c_s7501, c_s7502, c_s7503, c_s7504, c_s7505, c_s7506, c_s7507, c_s7508]
+noncomputable def c_s12302 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12302»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12302», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe standard numbering system by regulation", quote := "shall prescribe by regulation a standard numbering" },
+        { kind := .duty, who := "Secretary", what := "approve consistent State numbering system on application", quote := "shall approve a State numbering system that" },
+        { kind := .duty, who := "State", what := "adopt relevant term definitions prescribed by Secretary", quote := "shall adopt any definitions of relevant terms" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12302», "b", some 1⟩, rules := [{ kind := .definition, who := "issuing authority", what := "State with approved numbering system or Secretary", quote := "issuing authority within the meaning of this" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12302», "c", some 2⟩, rules := [{ kind := .effect, who := "vessel", what := "deemed in compliance with temporary operation State system", cond := ["numbered in a State"], quote := "deemed in compliance with the numbering system" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12302», "d", some 3⟩, rules := [{ kind := .duty, who := "issuing authority of new State", what := "recognize validity of original State number for 60 days", when := "vessel removed to new State of operation", quote := "shall recognize the validity of the number" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12302», "e", some 4⟩, rules := [{ kind := .duty, who := "State", what := "recognize validity of Secretary-issued number for one year", cond := ["system approved after Secretary issues number"], quote := "shall recognize the validity of the number" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12302», "f", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "withdraw approval of State numbering system upon written notice", cond := ["system inconsistent or changed without approval"], quote := "may withdraw approval after giving notice to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s12303 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12303»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12303», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "exempt vessel or class from numbering requirements", cond := ["Secretary is issuing authority"], quote := "may exempt a vessel or class of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12303», "b", some 1⟩, rules := [{ kind := .power, who := "State", what := "exempt vessel or class from numbering requirements", cond := ["State is issuing authority"], quote := "may exempt from the numbering requirements of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s12304 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12304»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12304», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "certificate of number granted for number issued", quote := "certificate of number is granted for a" },
+        { kind := .duty, who := "vessel operator", what := "make certificate available for inspection when operating", quote := "shall be at all times available for" },
+        { kind := .permission, who := "issuing authority", what := "issue certificate in hard copy or digital form", quote := "may be in hard copy or digital" },
+        { kind := .duty, who := "issuing authority", what := "issue hard copy certificate in pocketsize", quote := "issued in hard copy under this section" },
+        { kind := .effect, who := "certificate of number", what := "valid for not more than 3 years", quote := "shall be valid for not more than" },
+        { kind := .permission, who := "vessel owner or representative", what := "retain certificate on shore for leased short-term small vessel", quote := "may be retained on shore by the" },
+        { kind := .duty, who := "vessel without certificate on board", what := "be identified and comply with issuing authority requirements", quote := "shall be identified when in operation, and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12304», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12304», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vessel owner", what := "notify issuing authority of interest transfer, destruction, or abandonment", refs := [⟨UsLaw.Usc.T46.«s12304», "b", some 1⟩], quote := "notice of the transfer of any part" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12304», "b/2", some 3⟩, rules := [{ kind := .duty, who := "vessel owner", what := "notify issuing authority of change of address", refs := [⟨UsLaw.Usc.T46.«s12304», "b", some 1⟩], quote := "notice of a change of address within" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s12305 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12305»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12305», "", none⟩, rules := [{ kind := .duty, who := "vessel operator", what := "paint or attach required number to forward half", quote := "shall be painted on, or attached to" },
+        { kind := .prohibition, who := "person", what := "carry other number on forward half of vessel", quote := "No other number may be carried on" }] }],
+    worded := [none] }
+
+noncomputable def c_s12306 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12306»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12306», "", none⟩, rules := [{ kind := .power, who := "State issuing authority", what := "require individual in charge to have safety certificate", exc := ["vessel subject to manning requirements under part F"], quote := "may require that the individual in charge" }] }],
+    worded := [none] }
+
+noncomputable def c_s12307 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12307»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12307», "", none⟩, rules := [{ kind := .power, who := "issuing authority", what := "prescribe regulations and establish fees", quote := "may prescribe regulations and establish fees to" },
+        { kind := .duty, who := "issuing authority", what := "apply fees equally to residents and nonresidents", quote := "fees shall apply equally to residents and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12307», "1", some 0⟩, rules := [{ kind := .prohibition, who := "State issuing authority", what := "impose numbering conditions not prescribed by chapter or Secretary", refs := [⟨UsLaw.Usc.T46.«s12307», "", none⟩], quote := "prescribed by this chapter or regulations of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12307», "2", some 1⟩, rules := [{ kind := .prohibition, who := "State issuing authority", what := "impose numbering conditions unrelated to tax payment proof", refs := [⟨UsLaw.Usc.T46.«s12307», "", none⟩], quote := "related to proof of payment of State" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s12308 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12308»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12308», "", none⟩, rules := [{ kind := .right, who := "person", what := "request numbering and registration information for safety purpose", quote := "may request from an authority issuing a" },
+        { kind := .duty, who := "issuing authority", what := "provide requested information on payment of retrieval costs", cond := ["request reasonable and related to boating safety"], quote := "information shall be provided on paying the" }] }],
+    worded := [none] }
+
+noncomputable def c_s12309 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12309»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12309», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "fine up to $5,000, imprisonment up to 1 year", cond := ["violation is willful"], amt := "$5,000", quote := "fined not more than $5,000, imprisoned" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12309», "b", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "pay civil penalty of not more than $1,000", amt := "$1,000", quote := "civil penalty of not more than $1,000" },
+        { kind := .effect, who := "vessel", what := "liable in rem for civil penalty", cond := ["violation involves vessel operation"], quote := "vessel also is liable in rem for" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12309», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "refer collection of penalty up to $200 to magistrate", amt := "$200", quote := "may refer the matter of collection of" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s12501 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12501»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "establish vessel identification system", quote := "shall establish a vessel identification system to" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "b", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "include prescribed vessel, owner, and titling information", quote := "system shall include information prescribed by the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "b/2/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "b/2/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "b/2/B/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "b/2/B/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "b/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "b/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "b/5", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "b/6", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12501», "c", some 15⟩, rules := [{ kind := .power, who := "Secretary", what := "maintain information with any other Secretary information system", quote := "may maintain information under this chapter in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s12502 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12502»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12502», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12502», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "maintain unique numbering system and assign numbers", refs := [⟨UsLaw.Usc.T46.«s12502», "a", some 0⟩], quote := "shall maintain a unique numbering system" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12502», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary of Transportation", what := "maintain system of signal letters for documented vessels", refs := [⟨UsLaw.Usc.T46.«s12502», "a", some 0⟩], quote := "may maintain a system of signal letters" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12502», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "record approved name as vessel name of record", refs := [⟨UsLaw.Usc.T46.«s12502», "a", some 0⟩], quote := "shall record a name selected by the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12502», "a/4", some 4⟩, rules := [{ kind := .power, who := "Secretary of Transportation", what := "establish other identification markings", refs := [⟨UsLaw.Usc.T46.«s12502», "a", some 0⟩], quote := "may establish other identification markings" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12502», "b", some 5⟩, rules := [{ kind := .duty, who := "manufacturer or owner", what := "affix and maintain assigned number and markings", quote := "shall affix to the vessel and maintain" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12502», "c", some 6⟩, rules := [{ kind := .prohibition, who := "vessel", what := "use number assigned to another vessel", quote := "may not be used by another vessel" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12502», "d", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "change documented vessel name without Secretary approval", quote := "name may not be changed without the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12502», "e", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "tamper with or falsify required number or marking", quote := "may not tamper with or falsify a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s12503 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12503»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "a", some 0⟩, rules := [{ kind := .permission, who := "State or delegate", what := "make vessel and owner information available to Secretary", exc := ["provided in subsections (b) and (c)"], refs := [⟨UsLaw.Usc.T46.«s12503», "b", some 12⟩, ⟨UsLaw.Usc.T46.«s12503», "c", some 13⟩], quote := "may make information available to the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "a/2/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "a/2/B/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "a/2/B/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "a/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "a/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "a/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "a/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "a/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "b", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "accept information under prescribed conditions and manner", exc := ["provided in subsection (c)"], refs := [⟨UsLaw.Usc.T46.«s12503», "c", some 13⟩], quote := "may accept information under conditions and in" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "c/1", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "retain preferred mortgage vessel information until discharged or sold", refs := [⟨UsLaw.Usc.T46.«s12503», "c", some 13⟩], quote := "retain information on a vessel with a" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12503», "c/2", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "accept information only if unprovidable to a State", refs := [⟨UsLaw.Usc.T46.«s12503», "c", some 13⟩], quote := "accept information under section 31321(h) of this title only if that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s12504 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12504»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12504», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12504», "1", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "make system information available to participating State", refs := [⟨UsLaw.Usc.T46.«s12504», "", none⟩], quote := "shall make available information in the vessel" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12504», "2", some 1⟩, rules := [{ kind := .power, who := "Secretary of Transportation", what := "make system information available to others", refs := [⟨UsLaw.Usc.T46.«s12504», "", none⟩], quote := "may make available information in the vessel" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s12505 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12505»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12505», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Transportation", what := "charge fee for system information", exc := ["to an agency or participating State"], refs := [⟨UsLaw.Usc.T46.«s12505», "a/1", some 1⟩, ⟨UsLaw.Usc.T46.«s12505», "a/2", some 2⟩], quote := "may charge a fee under section 9701 of title 31" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12505», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12505», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12505», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "deposit fees in general fund as proprietary receipts", quote := "shall deposit amounts transferred or collected under" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s12506 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12506»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12506», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12506», "1", some 0⟩, rules := [{ kind := .power, who := "Secretary of Transportation", what := "delegate authority to establish and maintain identification system", refs := [⟨UsLaw.Usc.T46.«s12506», "", none⟩], quote := "delegate to an agency, a State, or" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12506», "2", some 1⟩, rules := [{ kind := .power, who := "Secretary of Transportation", what := "delegate authority to charge fees for identification system", refs := [⟨UsLaw.Usc.T46.«s12506», "", none⟩], quote := "charge fees under section 12505 of this title to a" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s12507 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s12507»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s12507», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fine under title 18, imprisonment up to 2 years", cond := ["defrauds via false information or tampering with ID"], refs := [⟨UsLaw.Usc.T46.«s12507», "a/1", some 1⟩, ⟨UsLaw.Usc.T46.«s12507», "a/2", some 2⟩], quote := "fined under title 18, imprisoned for" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12507», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12507», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12507», "b", some 3⟩, rules := [{ kind := .penalty, who := "person", what := "pay civil penalty of not more than $10,000", cond := ["provides false information or violates specified identification provisions"], amt := "$10,000", refs := [⟨UsLaw.Usc.T46.«s12507», "b/1", some 4⟩, ⟨UsLaw.Usc.T46.«s12507», "b/2", some 5⟩, ⟨UsLaw.Usc.T46.«s12507», "b/3", some 6⟩], quote := "civil penalty of not more than $10,000" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12507», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12507», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12507», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s12507», "c", some 7⟩, rules := [{ kind := .penalty, who := "vessel and equipment", what := "liable to seizure and forfeiture for violations", quote := "may be seized by, and forfeited to" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s12507», "d", some 8⟩, rules := [{ kind := .effect, who := "president or chief executive", what := "subject to section penalties for non-individual entity violation", quote := "president or chief executive of the person" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s13101 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s13101»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s13101», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13101», "1", some 0⟩, rules := [{ kind := .definition, who := "eligible State", what := "State with accepted recreational boating safety program", refs := [⟨UsLaw.Usc.T46.«s13101», "", none⟩], quote := "“eligible State” means a State that has" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13101», "2", some 1⟩, rules := [{ kind := .definition, who := "State recreational boating safety program", what := "casualty prevention, reduction, and reporting activities", refs := [⟨UsLaw.Usc.T46.«s13101», "", none⟩], quote := "“State recreational boating safety program” means education" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s13102 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s13102»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s13102», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "carry out national recreational boating safety program", quote := "Secretary shall carry out a national recreational" },
+        { kind := .duty, who := "Secretary", what := "make contracts and distribute amounts to eligible States", quote := "shall make contracts with, and allocate and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13102», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish guidelines and standards for safety program", quote := "shall establish guidelines and standards for the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13102», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13102», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13102», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13102», "c", some 5⟩, rules := [{ kind := .right, who := "State", what := "receive allocation upon approval of recreational boating program", quote := "eligible for allocation and distribution of amounts" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s13103 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s13103»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s13103», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "contract with and distribute trust funds to State", cond := ["State demonstrates program consistency, funding, and administration"], refs := [⟨UsLaw.Usc.T46.«s13103», "a/1", some 1⟩, ⟨UsLaw.Usc.T46.«s13103», "a/2", some 2⟩, ⟨UsLaw.Usc.T46.«s13103», "a/3", some 3⟩, ⟨UsLaw.Usc.T46.«s13103», "a/4", some 4⟩], quote := "shall make a contract with, and allocate" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13103», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13103», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13103», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13103», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13103», "b", some 5⟩, rules := [{ kind := .prohibition, who := "State", what := "use federal funds as matching share", exc := ["specified state-revenue matching sources"], refs := [⟨UsLaw.Usc.T46.«s13103», "a/3", some 3⟩], quote := "may not be used to provide a" },
+        { kind := .prohibition, who := "State", what := "use committed matching funds for another government program", quote := "may not be used to constitute the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13103», "c", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "approve program meeting numbering, cooperation, enforcement, and casualty requirements", refs := [⟨UsLaw.Usc.T46.«s13103», "c/1", some 7⟩, ⟨UsLaw.Usc.T46.«s13103», "c/2", some 8⟩, ⟨UsLaw.Usc.T46.«s13103», "c/3", some 9⟩, ⟨UsLaw.Usc.T46.«s13103», "c/4", some 10⟩, ⟨UsLaw.Usc.T46.«s13103», "c/5", some 11⟩], quote := "Secretary shall approve a State recreational boating" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13103», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13103», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13103», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13103», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13103», "c/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13103», "d", some 12⟩, rules := [{ kind := .effect, who := "program approval", what := "constitutes contractual obligation of Government for proportionate share", quote := "contractual obligation of the Government for the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s13104 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s13104»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s13104», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13104», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate one-third equally among eligible States", refs := [⟨UsLaw.Usc.T46.«s13104», "a", some 0⟩], quote := "One-third shall be allocated equally each" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13104», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate one-third based on numbered vessel ratio", refs := [⟨UsLaw.Usc.T46.«s13104», "a", some 0⟩], quote := "One-third shall be allocated among eligible" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13104», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate one-third based on State expenditures ratio", refs := [⟨UsLaw.Usc.T46.«s13104», "a", some 0⟩], quote := "One-third shall be allocated so that" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13104», "b", some 4⟩, rules := [{ kind := .effect, who := "State allocation", what := "capped at one-half of total program cost", quote := "not more than one-half of the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13104», "c", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "allocate up to 5 percent for national activities", amt := "5%", quote := "allocate not more than 5 percent of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s13105 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s13105»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s13105», "a/1", some 1⟩, rules := [{ kind := .effect, who := "allocated amounts", what := "available for obligation by State for 3 years", quote := "available for obligation by that State for" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13105», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "withdraw and reallocate unobligated amounts after 3 years", quote := "shall be withdrawn and allocated by the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13105», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate unallocated fiscal year amounts in next fiscal year", quote := "shall be allocated among States in the" }] }],
+    worded := [some 1, some 2, some 3] }
+
+noncomputable def c_s13106 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s13106»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s13106», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "include specified acquisition, personnel, training, and education costs", refs := [⟨UsLaw.Usc.T46.«s13106», "a/1", some 1⟩, ⟨UsLaw.Usc.T46.«s13106», "a/2", some 2⟩, ⟨UsLaw.Usc.T46.«s13106», "a/3", some 3⟩, ⟨UsLaw.Usc.T46.«s13106», "a/4", some 4⟩, ⟨UsLaw.Usc.T46.«s13106», "a/5", some 5⟩, ⟨UsLaw.Usc.T46.«s13106», "a/6", some 6⟩], quote := "computation by a State of amounts expended" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13106», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13106», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13106», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13106», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13106», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13106», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13106», "b", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "decide issues arising from expenditure computation", quote := "Secretary shall decide an issue arising out" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s13107 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s13107»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "expend transferred funds for State recreational boating safety programs", quote := "the Secretary shall expend in each" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish guidelines prescribing permitted purposes for funds", quote := "Secretary shall establish guidelines prescribing the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "State recreational boating safety programs", what := "boating safety education and law enforcement facilities, equipment, supplies", quote := "providing facilities, equipment, and supplies" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "State recreational boating safety programs", what := "training personnel in boating safety and law enforcement", quote := "training personnel in skills related to" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "State recreational boating safety programs", what := "providing public boating safety education", quote := "providing public boating safety education, including" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "b/4", some 5⟩, rules := [{ kind := .purpose, who := "State recreational boating safety programs", what := "acquiring, constructing, or repairing public recreational access sites", quote := "acquiring, constructing, or repairing public access" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "b/5", some 6⟩, rules := [{ kind := .purpose, who := "State recreational boating safety programs", what := "conducting boating safety inspections and marine casualty investigations", quote := "conducting boating safety inspections and marine" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "b/6", some 7⟩, rules := [{ kind := .purpose, who := "State recreational boating safety programs", what := "establishing, maintaining rescue facilities, providing search rescue assistance", quote := "establishing and maintaining emergency or search" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "b/7", some 8⟩, rules := [{ kind := .purpose, who := "State recreational boating safety programs", what := "establishing and maintaining waterway markers and aids", quote := "establishing and maintaining waterway markers and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "b/8", some 9⟩, rules := [{ kind := .purpose, who := "State recreational boating safety programs", what := "providing State vessel numbering and titling programs", quote := "providing State recreational vessel numbering and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "c/1/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "c/1/A/i", some 13⟩, rules := [{ kind := .permission, who := "Secretary", what := "use funds for Coast Guard expenses administering State programs", refs := [⟨UsLaw.Usc.T46.«s13107», "c/1/A", some 12⟩], quote := "administering State recreational boating safety programs" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "c/1/A/ii", some 14⟩, rules := [{ kind := .permission, who := "Secretary", what := "use funds for Coast Guard coordinating national boating program", refs := [⟨UsLaw.Usc.T46.«s13107», "c/1/A", some 12⟩], quote := "coordinating or carrying out the national" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "c/1/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "c/1/B/i", some 16⟩, rules := [{ kind := .appropriation, who := "Secretary", what := "fund Coast Guard compliance with chapter 43", amt := "not less than $2,100,000", quote := "not less than $2,100,000 is available" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "c/1/B/ii", some 17⟩, rules := [{ kind := .appropriation, who := "Secretary", what := "fund survey of recreational boating participation and matters", amt := "not more than $1,500,000", quote := "not more than $1,500,000 is available" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "c/2", some 18⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "use funds to replace general appropriations or unpermitted purposes", when := "On or after October 1, 2024", quote := "no funds available to the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "c/3", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "withdraw unexpended funds after 3-year period and allocate to States", quote := "Any amount that is unexpended or" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13107», "c/4", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish detailed accounting annually in Federal Register", quote := "Secretary shall publish annually in the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s13108 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s13108»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s13108», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s13108», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine percentage of available amounts entitled to each State", when := "During second quarter of fiscal year", quote := "Secretary shall determine the percentage of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13108», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide notice of percentage and dollar amount to States", when := "at the earliest practicable time", quote := "Notice of the percentage and of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13108», "a/3", some 3⟩, rules := [{ kind := .permission, who := "Secretary", what := "adjust current fiscal year amount for prior fiscal year information", quote := "amount for the current fiscal year" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13108», "b", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "schedule payment of amounts to minimize time before disbursement", quote := "Secretary shall schedule the payment of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13108», "c", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify State that further payments conditioned on complying", cond := ["/us/usc/t46/s13108/c/1", "/us/usc/t46/s13108/c/2"], quote := "Secretary shall notify a State authority" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13108», "c/1", some 6⟩, rules := [{ kind := .other, who := "Secretary", what := "finds accepted State program changed to noncompliance", quote := "program submitted by the State and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13108», "c/2", some 7⟩, rules := [{ kind := .other, who := "Secretary", what := "finds failure to comply substantially with regulatory standards", quote := "there has been a failure to" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13108», "d", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide accounting, budgeting, and fiscal procedures", quote := "Secretary shall provide for the accounting," }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s13109 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s13109»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s13109», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "consult with governmental and private entities interested in boating safety", quote := "Secretary may consult with State and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13109», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary", what := "cooperate with States and provide Coast Guard Auxiliary services", quote := "Secretary may advise, assist, and cooperate" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s13109», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations to carry out this chapter", quote := "Secretary may prescribe regulations to carry" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s14101 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14101»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14101», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14101», "1", some 0⟩, rules := [{ kind := .definition, who := "Convention", what := "International Convention on Tonnage Measurement of Ships, 1969", quote := "“Convention” means the International Convention on" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14101», "2", some 1⟩, rules := [{ kind := .definition, who := "existing vessel", what := "vessel whose keel laid or similar stage before July 18, 1982", quote := "“existing vessel” means a vessel the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14101», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14101», "3/A", some 3⟩, rules := [{ kind := .definition, who := "Great Lakes", what := "Great Lakes", quote := "the Great Lakes; and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14101», "3/B", some 4⟩, rules := [{ kind := .definition, who := "Great Lakes", what := "St. Lawrence River west of specified rhumb line and meridian", quote := "the St. Lawrence River west of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14101», "3/B/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14101», "3/B/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14101», "4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14101», "4/A", some 8⟩, rules := [{ kind := .definition, who := "vessel that engages on a foreign voyage", what := "vessel arriving at US jurisdiction from a foreign country", quote := "that arrives at a place under" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14101», "4/B", some 9⟩, rules := [{ kind := .definition, who := "vessel that engages on a foreign voyage", what := "vessel making voyage between places outside the United States", quote := "that makes a voyage between places" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14101», "4/C", some 10⟩, rules := [{ kind := .definition, who := "vessel that engages on a foreign voyage", what := "vessel departing US jurisdiction for a foreign country", quote := "that departs from a place under" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14101», "4/D", some 11⟩, rules := [{ kind := .definition, who := "vessel that engages on a foreign voyage", what := "vessel voyaging between US territory and non-territory US place", quote := "that makes a voyage between a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s14103 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14103»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14103», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "delegate authority to measure vessel and issue tonnage certificate", quote := "Secretary may delegate to a qualified" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14103», "b", some 1⟩, rules := [{ kind := .right, who := "person", what := "appeal delegated measurement or certificate decision to Secretary", quote := "certificate may be appealed to the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14103», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "delegate measurement and certificate authority to Convention party country", scope := "vessel that engages on foreign voyage", quote := "Secretary may delegate to another country" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14103», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "terminate delegation after giving written notice", quote := "Secretary may terminate a delegation made" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s14104 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14104»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14104», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel", what := "be measured under this part when US law application depends", quote := "vessel shall be measured under this" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14104», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe alternate tonnage by regulation when allowed by statute", quote := "Secretary may prescribe it by regulation" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14104», "c", some 2⟩, rules := [{ kind := .duty, who := "Federal agency head", what := "ensure agency regulations comply with alternate tonnages", quote := "head of each Federal agency shall" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s14301 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14301»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14301», "a", some 0⟩, rules := [{ kind := .effect, who := "chapter 143", what := "applies to vessel if US law depends on tonnage", quote := "this chapter applies to any vessel" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14301», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14301», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "vessel of war", what := "exempt from chapter 143", exc := ["government elects to measure under chapter"], quote := "vessel of war, unless the government" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14301», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "vessel under 24 meters length", what := "exempt from chapter 143", quote := "vessel of less than 24 meters" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14301», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "US or Canadian vessel on Great Lakes", what := "exempt from chapter 143", exc := ["owner requests"], quote := "operating only on the Great Lakes," }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14301», "b/4", some 5⟩, rules := [{ kind := .exemption, who := "US vessel built before January 1, 1986", what := "exempt from chapter 143", exc := ["/us/usc/t46/s14301/b/4/A", "/us/usc/t46/s14301/b/4/B"], quote := "keel of which was laid or" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14301», "b/4/A", some 6⟩, rules := [{ kind := .other, who := "vessel owner", what := "requests measurement under chapter 143", quote := "the owner requests; or" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14301», "b/4/B", some 7⟩, rules := [{ kind := .other, who := "vessel", what := "undergoes change substantially affecting gross tonnage", quote := "vessel undergoes a change that the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14301», "b/5", some 8⟩, rules := [{ kind := .exemption, who := "US barge not on foreign voyage", what := "exempt from chapter 143", exc := ["owner requests"], quote := "barge of United States registry or" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14301», "c", some 9⟩, rules := [{ kind := .permission, who := "existing vessel", what := "retain tonnages existing on July 18, 1994", exc := ["vessel undergoes change substantially affecting tonnage"], quote := "may retain its tonnages existing on" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14301», "d", some 10⟩, rules := [{ kind := .effect, who := "chapter 143", what := "does not affect non-conflicting international agreements or specified resolutions", quote := "chapter does not affect an international" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s14302 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14302»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14302», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "measure vessel in way provided by chapter and Convention", quote := "Secretary shall measure a vessel to" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14302», "b", some 1⟩, rules := [{ kind := .prohibition, who := "United States", what := "requiring vessel measured under chapter to be measured under another law", quote := "may not be required to be" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14302», "c", some 2⟩, rules := [{ kind := .effect, who := "measurement under chapter 143", what := "applies to tonnage-dependent US laws meeting specified criteria", exc := ["otherwise provided by law"], quote := "measurement of a vessel under this" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14302», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14302», "c/2", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s14303 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14303»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14303», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue International Tonnage Certificate (1969) on request", quote := "Secretary shall issue, on request of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14303», "b", some 1⟩, rules := [{ kind := .duty, who := "certificate holder", what := "maintain certificate issued under section as required by Secretary", quote := "certificate issued under this section shall" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s14304 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14304»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14304», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "remeasure vessel if error alleged or space changed", quote := "Secretary shall remeasure a vessel to" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14304», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14304», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14304», "b", some 3⟩, rules := [{ kind := .exemption, who := "measured vessel", what := "exempt from remeasurement to obtain document or endorsement", refs := [⟨UsLaw.Usc.T46.«s14304», "a", some 0⟩], quote := "does not have to be remeasured" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s14305 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14305»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "measure vessel under chapter 145 on owner request", quote := "Secretary also shall measure the vessel" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a/11", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a/12", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a/13", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a/14", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "a/15", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14305», "b", some 16⟩, rules := [{ kind := .effect, who := "chapter 145 tonnages", what := "govern application of laws while owner request is in effect", quote := "tonnages determined under that request shall" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s14306 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14306»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14306», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "accept foreign measurement and certificate if similar laws or Convention party", quote := "Secretary shall accept the measurement and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14306», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "apply appropriate measurement standards if foreign country rejects US measurements", quote := "Secretary may apply measurement standards the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s14307 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14307»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14307», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14307», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "inspect foreign vessel to verify certificate and characteristics", quote := "Secretary may inspect a vessel of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14307», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "inspect non-party vessel to verify measurement under similar laws", quote := "Secretary may inspect a vessel of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14307», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "inform flag country promptly if certificate missing or characteristics differ", quote := "Secretary promptly shall inform the country" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14307», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14307», "c/1", some 5⟩, rules := [{ kind := .effect, who := "non-party vessel", what := "deemed to have International Tonnage Certificate (1969)", cond := ["measured under similar laws and regulations"], quote := "deemed to have been issued an" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14307», "c/2", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "measure foreign vessel not measured under similar laws", quote := "Secretary may measure the vessel." }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14307», "d", some 7⟩, rules := [{ kind := .procedure, who := "Secretary", what := "conduct inspection without delaying Convention party vessel", quote := "inspection under this section shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s14501 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14501»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14501», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14501», "1", some 0⟩, rules := [{ kind := .effect, who := "chapter 145", what := "applies to vessel not measured under chapter 143", cond := ["law depends on vessel's tonnage"], quote := "vessel not measured under chapter 143" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14501», "2", some 1⟩, rules := [{ kind := .effect, who := "chapter 145", what := "applies to vessel measured under chapter 143 on request", quote := "vessel measured under chapter 143 of" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s14502 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14502»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14502», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "measure vessel to which chapter applies", quote := "Secretary shall measure a vessel to" }] }],
+    worded := [none] }
+
+noncomputable def c_s14503 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14503»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14503», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe certificate to be issued as evidence of measurement", quote := "Secretary shall prescribe the certificate to" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14503», "b", some 1⟩, rules := [{ kind := .duty, who := "certificate holder", what := "maintain certificate as required by Secretary", quote := "certificate shall be maintained as required" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s14504 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14504»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14504», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "remeasure vessel if error alleged, space changed, or subchapter changed", quote := "Secretary shall remeasure a vessel to" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14504», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14504», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14504», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14504», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14504», "b", some 5⟩, rules := [{ kind := .exemption, who := "measured vessel", what := "exempt from remeasurement for chapter 121 document or endorsement", exc := ["provided in section or chapter 143"], quote := "does not have to be remeasured" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s14511 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14511»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14511», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14511», "1", some 0⟩, rules := [{ kind := .effect, who := "subchapter II", what := "applies to vessel described in section 14501 on request", refs := [⟨UsLaw.Usc.T46.«s14501», "", none⟩], quote := "the owner requests; or" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14511», "2", some 1⟩, rules := [{ kind := .effect, who := "subchapter II", what := "applies to qualifying commercial vessel 24+ meters length", refs := [⟨UsLaw.Usc.T46.«s14501», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14511», "2/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14511», "2/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s14511», "2/C", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s14512 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14512»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14512», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe regulations for standard tonnage measurement", quote := "Secretary shall prescribe regulations for measuring" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14512», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "attach appendix to register for foreign deduction spaces", quote := "Secretary may attach an appendix to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s14513 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14513»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14513», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "exclude tonnage of prescribed spaces on application by owner", quote := "spaces prescribed by the Secretary may" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14513», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe design, location, and dimensions of tonnage mark", quote := "Secretary shall prescribe the design, location," }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14513», "c/1", some 3⟩, rules := [{ kind := .duty, who := "certificate", what := "state gross and net tonnages submerged and not submerged", cond := ["vessel assigned two sets of tonnages"], quote := "each certificate stating the vessel’s tonnages" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14513», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "certificate issuer", what := "state more than one set of tonnages", exc := ["assigned two sets of tonnages under paragraph (1)"], refs := [⟨UsLaw.Usc.T46.«s14513», "c/1", some 3⟩], quote := "certificate stating a vessel’s tonnages may" }] }],
+    worded := [some 0, some 1, some 3, some 4] }
+
+noncomputable def c_s14514 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14514»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14514», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "accept foreign measurement and certificate if laws substantially similar", cond := ["foreign vessel not measured chapter 143"], quote := "Secretary may accept the measurement and" }] }],
+    worded := [none] }
+
+noncomputable def c_s14521 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14521»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14521», "", none⟩, rules := [{ kind := .effect, who := "subchapter III", what := "applies to section 14501 vessel not measured under subchapter II", refs := [⟨UsLaw.Usc.T46.«s14501», "", none⟩], quote := "This subchapter applies to a vessel" }] }],
+    worded := [none] }
+
+noncomputable def c_s14522 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14522»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14522», "a", some 0⟩, rules := [{ kind := .definition, who := "length", what := "horizontal distance of hull between stem foremost and stern aftermost", quote := "“length” means the horizontal distance of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14522», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "assign gross and net tonnages based on dimensions and coefficients", quote := "Secretary shall assign gross and net" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14522», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe measurement of non-length dimensions and appropriate coefficients", quote := "Secretary shall prescribe the way dimensions" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14522», "c", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure resulting tonnages reflect internal volumes and proportional ratios", quote := "resulting gross tonnages, taken as" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s14522», "d", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "assign representative vessel tonnages to other vessels of class", quote := "Secretary may determine the gross and" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s14701 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14701»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14701», "", none⟩, rules := [{ kind := .penalty, who := "owner, charterer, operator, agent, master, person", what := "civil penalty up to $20,000 per day; vessel liable in rem", amt := "not more than $20,000", quote := "liable to the United States Government" }] }],
+    worded := [none] }
+
+noncomputable def c_s14702 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s14702»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s14702», "", none⟩, rules := [{ kind := .penalty, who := "person knowingly making false statement", what := "civil penalty up to $20,000 per statement; vessel liable in rem", amt := "not more than $20,000", quote := "liable to the United States Government" }] }],
+    worded := [none] }
+
+noncomputable def c_s15101 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s15101»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s15101», "a", some 0⟩, rules := [{ kind := .establishment, who := "National Chemical Transportation Safety Advisory Committee", what := "established", quote := "There is established a National Chemical Transportation" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15101», "b", some 1⟩, rules := [{ kind := .duty, who := "Committee", what := "advise Secretary on safe and secure marine hazardous materials transportation", refs := [⟨UsLaw.Usc.T46.«s15101», "a", some 0⟩], quote := "Committee shall advise the Secretary on matters" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15101», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15101», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint not more than 25 members to Committee", amt := "<= 25 members", refs := [⟨UsLaw.Usc.T46.«s15109», "", none⟩], quote := "consist of not more than 25 members" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15101», "c/2", some 4⟩, rules := [{ kind := .duty, who := "member of the Committee", what := "have expertise, knowledge, and experience relating to Committee function", refs := [⟨UsLaw.Usc.T46.«s15101», "b", some 1⟩], quote := "shall have particular expertise, knowledge, and experience" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15101», "c/3", some 5⟩, rules := [{ kind := .duty, who := "member of the Committee", what := "represent one of specified entities", refs := [⟨UsLaw.Usc.T46.«s15101», "c/3/A", some 6⟩, ⟨UsLaw.Usc.T46.«s15101», "c/3/B", some 7⟩, ⟨UsLaw.Usc.T46.«s15101», "c/3/C", some 8⟩, ⟨UsLaw.Usc.T46.«s15101», "c/3/D", some 9⟩, ⟨UsLaw.Usc.T46.«s15101», "c/3/E", some 10⟩], quote := "Each member of the Committee shall represent" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15101», "c/3/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15101», "c/3/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15101», "c/3/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15101», "c/3/D", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15101», "c/3/E", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15101», "c/4", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "determine number of members representing each specified entity", refs := [⟨UsLaw.Usc.T46.«s15101», "c/3", some 5⟩], quote := "determine the number of members of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s15102 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s15102»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "a", some 0⟩, rules := [{ kind := .establishment, who := "National Commercial Fishing Safety Advisory Committee", what := "established", quote := "There is established a National Commercial Fishing" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Committee", what := "advise and provide written recommendations to Secretary on safe vessel operation", quote := "advise and provide recommendations in writing" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "b/1/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "b/1/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "b/1/C", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "b/1/D", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "b/1/E", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Committee", what := "review regulations proposed under chapter 45 during preparation", quote := "review regulations proposed under chapter 45" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "b/3", some 9⟩, rules := [{ kind := .duty, who := "Committee", what := "review marine casualties and investigations and recommend improvements", quote := "review marine casualties and investigations of vessels" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/1", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 18 members to Committee", amt := "18 members", refs := [⟨UsLaw.Usc.T46.«s15109», "", none⟩], quote := "consist of 18 members appointed by" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/2", some 12⟩, rules := [{ kind := .duty, who := "member of the Committee", what := "have expertise, knowledge, and experience relating to Committee function", refs := [⟨UsLaw.Usc.T46.«s15102», "b", some 1⟩], quote := "shall have particular expertise, knowledge, and experience" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/3/A", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 10 members representing commercial fishing industry with regional balance and experience", amt := "10 members", quote := "10 members shall represent the commercial" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/3/A/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/3/A/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/3/A/ii/I", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/3/A/ii/II", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/3/B", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 member representing naval architects and marine engineers", amt := "1 member", quote := "1 member shall represent naval architects" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/3/C", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 member representing vessel equipment manufacturers", amt := "1 member", quote := "1 member shall represent manufacturers of equipment" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/3/D", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 member representing vessel safety and qualification education professionals", amt := "1 member", quote := "1 member shall represent education and training" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/3/E", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 member representing underwriters insuring covered vessels", amt := "1 member", quote := "1 member shall represent underwriters that insure" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/3/F", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 member representing owners of covered vessels", amt := "1 member", quote := "1 member shall represent owners of vessels" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/3/G", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 3 members representing general public including specified persons", amt := "3 members", quote := "3 members shall represent the general public" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/3/G/i", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/3/G/ii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "c/3/G/iii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "d", some 28⟩, rules := [{ kind := .procedure, who := "Committee", what := "require quorum of 10 members to send written recommendations", amt := "10 members", quote := "quorum of 10 members is required" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15102», "e", some 29⟩, rules := [{ kind := .power, who := "Secretary", what := "take emergency action to ensure maritime safety and life preservation", quote := "Nothing in this section shall preclude the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s15103 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s15103»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "a", some 0⟩, rules := [{ kind := .establishment, who := "National Merchant Marine Personnel Advisory Committee", what := "established", quote := "There is established a National Merchant Marine" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "b", some 1⟩, rules := [{ kind := .duty, who := "Committee", what := "advise Secretary on merchant marine personnel matters", quote := "advise the Secretary on matters relating to" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 19 members to Committee", amt := "19 members", refs := [⟨UsLaw.Usc.T46.«s15109», "", none⟩], quote := "consist of 19 members appointed by" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/2", some 4⟩, rules := [{ kind := .duty, who := "member of the Committee", what := "have expertise, knowledge, and experience relating to Committee function", refs := [⟨UsLaw.Usc.T46.«s15103», "b", some 1⟩], quote := "shall have particular expertise, knowledge, and experience" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 9 mariner representatives meeting specified qualifications", amt := "9 members", quote := "9 members shall represent mariners and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/i/I", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/i/II", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/ii/I", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/ii/II", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/ii/III", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/ii/IV", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/ii/V", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/ii/V/aa", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/ii/V/bb", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/iii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/iii/I", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/iii/II", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/iii/III", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/iii/III/aa", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/iii/III/bb", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/iv", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/iv/I", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/iv/II", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/A/v", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/B", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 6 marine educators representing maritime academies and institutions", amt := "6 members", quote := "6 members shall represent marine educators and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/B/i", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/B/i/I", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/B/i/II", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/B/ii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/C", some 33⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 2 members representing shipping companies in ship operation management", amt := "2 members", quote := "2 members shall represent shipping companies employed" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15103», "c/3/D", some 34⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 2 members representing general public", amt := "2 members", quote := "2 members shall represent the general public" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
+
+noncomputable def c_s15104 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s15104»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s15104», "a", some 0⟩, rules := [{ kind := .establishment, who := "National Merchant Mariner Medical Advisory Committee", what := "established", quote := "There is established a National Merchant Mariner" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15104», "b", some 1⟩, rules := [{ kind := .duty, who := "Committee", what := "advise Secretary on medical certification, standards, education, and research", quote := "Committee shall advise the Secretary on matters" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15104», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15104», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15104», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15104», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15104», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15104», "c/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 14 members to Committee", amt := "14 members", refs := [⟨UsLaw.Usc.T46.«s15109», "", none⟩], quote := "consist of 14 members appointed by" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15104», "c/2", some 8⟩, rules := [{ kind := .duty, who := "member of the Committee", what := "have expertise, knowledge, and experience relating to Committee function", refs := [⟨UsLaw.Usc.T46.«s15104», "b", some 1⟩], quote := "shall have particular expertise, knowledge, and experience" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15104», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15104», "c/3/A", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 9 health-care professionals with mariner medical examination or occupational expertise", amt := "9 members", quote := "9 shall represent health-care professionals and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15104», "c/3/B", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 5 professional mariners with occupational requirements expertise", amt := "5 members", quote := "5 shall represent professional mariners and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s15105 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s15105»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s15105», "a", some 0⟩, rules := [{ kind := .establishment, who := "National Boating Safety Advisory Committee", what := "established", quote := "There is established a National Boating Safety" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15105», "b", some 1⟩, rules := [{ kind := .duty, who := "Committee", what := "advise Secretary on national boating safety matters", quote := "Committee shall advise the Secretary on matters" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15105», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15105», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 21 members to Committee", amt := "21 members", refs := [⟨UsLaw.Usc.T46.«s15109», "", none⟩], quote := "consist of 21 members appointed by" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15105», "c/2", some 4⟩, rules := [{ kind := .duty, who := "member of the Committee", what := "have expertise, knowledge, and experience relating to Committee function", refs := [⟨UsLaw.Usc.T46.«s15105», "b", some 1⟩], quote := "shall have particular expertise, knowledge, and experience" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15105», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15105», "c/3/A", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 7 members representing State boating safety officials", amt := "7 members", quote := "7 members shall represent State officials" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15105», "c/3/B", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 7 members representing recreational vessel and equipment manufacturers", amt := "7 members", quote := "7 members shall represent recreational vessel" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15105», "c/3/C", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 7 members representing general public or recreational boating organizations", amt := "7 members", quote := "7 members shall represent the general public" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s15106 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s15106»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "a", some 0⟩, rules := [{ kind := .establishment, who := "National Offshore Safety Advisory Committee", what := "established", quote := "There is established a National Offshore Safety" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "b", some 1⟩, rules := [{ kind := .duty, who := "Committee", what := "advise Secretary on offshore mineral and energy exploration activities under Coast Guard", quote := "Committee shall advise the Secretary on matters" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 15 members to Committee", amt := "15 members", refs := [⟨UsLaw.Usc.T46.«s15109», "", none⟩], quote := "consist of 15 members appointed by" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "c/2", some 4⟩, rules := [{ kind := .duty, who := "member of the Committee", what := "have expertise, knowledge, and experience relating to Committee function", refs := [⟨UsLaw.Usc.T46.«s15106», "b", some 1⟩], quote := "shall have particular expertise, knowledge, and experience" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "c/3/A", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 2 members representing petroleum production entities", amt := "2 members", quote := "2 members shall represent entities engaged in" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "c/3/B", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 2 members representing offshore drilling entities", amt := "2 members", quote := "2 members shall represent entities engaged in offshore drilling" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "c/3/C", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 2 members representing offshore vessel support entities", amt := "2 members", quote := "2 members shall represent entities engaged in the support" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "c/3/D", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 member representing offshore facility construction entities", amt := "1 member", quote := "1 member shall represent entities engaged in" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "c/3/E", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 member representing offshore diving service entities", amt := "1 member", quote := "1 member shall represent entities providing diving" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "c/3/F", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 member representing offshore safety and training entities", amt := "1 member", quote := "1 member shall represent entities providing safety" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "c/3/G", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 member representing offshore subsea engineering and support entities", amt := "1 member", quote := "1 member shall represent entities providing subsea" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "c/3/H", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 2 members representing offshore operations employees, including 1 with recent experience", amt := "2 members", quote := "2 members shall represent individuals employed" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "c/3/I", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 member representing environmental entities and offshore environmental service providers", amt := "1 member", quote := "1 member shall represent national environmental" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "c/3/J", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 member representing Alaska OCS oil exploration and production entities", amt := "1 member", quote := "1 member shall represent entities engaged in" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15106», "c/3/K", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 member representing general public excluding specific environmental groups", amt := "1 member", quote := "1 member shall represent the general public" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s15107 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s15107»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s15107», "a", some 0⟩, rules := [{ kind := .establishment, who := "National Navigation Safety Advisory Committee", what := "established", quote := "There is established a National Navigation Safety" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15107», "b", some 1⟩, rules := [{ kind := .duty, who := "Committee", what := "advise Secretary on navigation, collisions, rules of road, routing, and aids", quote := "Committee shall advise the Secretary on matters" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15107», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15107», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint not more than 21 members to Committee", amt := "<= 21 members", refs := [⟨UsLaw.Usc.T46.«s15109», "", none⟩], quote := "consist of not more than 21" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15107», "c/2", some 4⟩, rules := [{ kind := .duty, who := "member of the Committee", what := "have expertise, knowledge, and experience relating to Committee function", refs := [⟨UsLaw.Usc.T46.«s15107», "b", some 1⟩], quote := "shall have particular expertise, knowledge, and experience" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15107», "c/3", some 5⟩, rules := [{ kind := .duty, who := "member of the Committee", what := "represent one of specified entities", refs := [⟨UsLaw.Usc.T46.«s15107», "c/3/A", some 6⟩, ⟨UsLaw.Usc.T46.«s15107», "c/3/B", some 7⟩, ⟨UsLaw.Usc.T46.«s15107», "c/3/C", some 8⟩, ⟨UsLaw.Usc.T46.«s15107», "c/3/D", some 9⟩, ⟨UsLaw.Usc.T46.«s15107», "c/3/E", some 10⟩, ⟨UsLaw.Usc.T46.«s15107», "c/3/F", some 11⟩], quote := "Each member of the Committee shall represent" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15107», "c/3/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15107», "c/3/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15107», "c/3/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15107», "c/3/D", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15107», "c/3/E", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15107», "c/3/F", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15107», "c/4", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "determine number of members representing each specified entity", refs := [⟨UsLaw.Usc.T46.«s15107», "c/3", some 5⟩], quote := "determine the number of members of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s15108 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s15108»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s15108», "a", some 0⟩, rules := [{ kind := .establishment, who := "National Towing Safety Advisory Committee", what := "established", quote := "There is established a National Towing Safety" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15108», "b", some 1⟩, rules := [{ kind := .duty, who := "Committee", what := "advise Secretary on shallow-draft, coastal waterway navigation, and towing safety", quote := "Committee shall advise the Secretary on matters" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15108», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15108», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 18 members to Committee", amt := "18 members", refs := [⟨UsLaw.Usc.T46.«s15109», "", none⟩], quote := "consist of 18 members appointed by" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15108», "c/2", some 4⟩, rules := [{ kind := .duty, who := "member of the Committee", what := "have expertise, knowledge, and experience relating to Committee function", refs := [⟨UsLaw.Usc.T46.«s15108», "b", some 1⟩], quote := "shall have particular expertise, knowledge, and experience" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15108», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15108», "c/3/A", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 7 members representing barge and towing industry with geographic balance", amt := "7 members", quote := "7 members shall represent the barge" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15108», "c/3/B", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 member representing offshore mineral and oil supply vessel industry", amt := "1 member", quote := "1 member shall represent the offshore" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15108», "c/3/C", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 licensed master or pilot with Western Rivers or GIWW experience", amt := "1 member", quote := "1 member shall represent masters and pilots" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15108», "c/3/D", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 licensed master of towing vessels in offshore service", amt := "1 member", quote := "1 member shall represent masters of towing" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15108», "c/3/E", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 master of active ship-docking or harbor towing vessels", amt := "1 member", quote := "1 member shall represent masters of active" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15108», "c/3/F", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 1 trained and experienced towing vessel engineer", amt := "1 member", quote := "1 member shall represent licensed and unlicensed" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15108», "c/3/G", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 2 members representing port districts, authorities, or terminal operators", amt := "2 members", quote := "2 members shall represent port districts" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15108», "c/3/H", some 13⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 2 shippers, including 1 shipping oil or hazardous materials by barge", amt := "2 members", quote := "2 members shall represent shippers and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15108», "c/3/I", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint 2 members representing general public", amt := "2 members", quote := "2 members shall represent the general public" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s15109 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s15109»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each committee", what := "meet at least once each year", exc := ["paragraph (2) applies"], refs := [⟨UsLaw.Usc.T46.«s15109», "a/2", some 2⟩], quote := "each committee established under this chapter" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "committee established under section 15102", what := "meet in-person not less than twice each year", refs := [⟨UsLaw.Usc.T46.«s15102», "", none⟩], quote := "meet in-person, not less frequently than" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "committee established under section 15102", what := "hold additional meetings as necessary", refs := [⟨UsLaw.Usc.T46.«s15102», "", none⟩], quote := "hold additional meetings as necessary" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "a/2/C", some 5⟩, rules := [{ kind := .duty, who := "committee established under section 15102", what := "post meeting minutes on public website within 2 weeks", refs := [⟨UsLaw.Usc.T46.«s15102», "", none⟩], quote := "post the minutes of each meeting" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "a/2/D", some 6⟩, rules := [{ kind := .duty, who := "committee established under section 15102", what := "provide and publish reasonable public meeting notice", refs := [⟨UsLaw.Usc.T46.«s15102», "", none⟩], quote := "provide reasonable public notice of any meeting" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "b", some 7⟩, rules := [{ kind := .effect, who := "committee member", what := "not considered an employee of the Federal Government", exc := ["b/1", "b/2"], refs := [⟨UsLaw.Usc.T46.«s15109», "b/1", some 8⟩, ⟨UsLaw.Usc.T46.«s15109», "b/2", some 9⟩], quote := "shall not be considered an employee" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "c/1", some 11⟩, rules := [{ kind := .permission, who := "committee member", what := "receive compensation at rate established by Secretary", quote := "receive compensation at a rate established" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "c/2/A", some 13⟩, rules := [{ kind := .permission, who := "committee member", what := "be reimbursed for actual and reasonable expenses", cond := ["not compensated under paragraph (1)"], refs := [⟨UsLaw.Usc.T46.«s15109», "c/1", some 11⟩], quote := "be reimbursed for actual and reasonable expenses" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "c/2/B", some 14⟩, rules := [{ kind := .permission, who := "committee member", what := "be allowed travel expenses as authorized", cond := ["not compensated under paragraph (1)"], refs := [⟨UsLaw.Usc.T46.«s15109», "c/1", some 11⟩], quote := "be allowed travel expenses, including per diem" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "d", some 15⟩, rules := [{ kind := .permission, who := "committee member", what := "serve on committee voluntarily without pay", quote := "serve on such committee on a voluntary basis" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "e", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "e/1", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "e/1/A", some 18⟩, rules := [{ kind := .power, who := "committee member", what := "represent interests of applicable entity or group", exc := ["e/2"], refs := [⟨UsLaw.Usc.T46.«s15109», "e/2", some 20⟩], quote := "authorized to represent the interests" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "e/1/B", some 19⟩, rules := [{ kind := .exemption, who := "committee member", what := "special Government employee interference requirements do not apply", exc := ["e/2"], refs := [⟨UsLaw.Usc.T46.«s15109», "e/2", some 20⟩], quote := "do not apply to the member" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "e/2", some 20⟩, rules := [{ kind := .effect, who := "committee member", what := "treated as special Government employee for committee service", cond := ["e/2/A", "e/2/B"], refs := [⟨UsLaw.Usc.T46.«s15109», "b", some 7⟩, ⟨UsLaw.Usc.T46.«s15109», "e/2/A", some 21⟩, ⟨UsLaw.Usc.T46.«s15109», "e/2/B", some 22⟩], quote := "treated as a special Government employee" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "e/2/A", some 21⟩, rules := [{ kind := .effect, who := "member representing general public", what := "treated as special Government employee", cond := ["appointed to represent general public"], refs := [⟨UsLaw.Usc.T46.«s15109», "e/1", some 17⟩], quote := "the Secretary appointed the member to" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "e/2/B", some 22⟩, rules := [{ kind := .effect, who := "existing special Government employee member", what := "treated as special Government employee", refs := [⟨UsLaw.Usc.T46.«s15109», "e/1", some 17⟩], quote := "the member, without regard to service" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/1", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish timely notice in Federal Register soliciting nominations", quote := "publish, in the Federal Register, a timely notice" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/2", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/2/A", some 26⟩, rules := [{ kind := .power, who := "Secretary", what := "appoint a member to the applicable committee", quote := "may, as necessary, appoint a member" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/2/B", some 27⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "not seek, consider, or use political affiliation information", quote := "shall not seek, consider, or otherwise use" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/3", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/3/A", some 29⟩, rules := [{ kind := .effect, who := "committee member", what := "serve at the pleasure of the Secretary", exc := ["f/3/B"], refs := [⟨UsLaw.Usc.T46.«s15109», "f/3/B", some 30⟩], quote := "serve at the pleasure of the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/3/B", some 30⟩, rules := [{ kind := .effect, who := "committee member", what := "removed prior to term end only for just cause", refs := [⟨UsLaw.Usc.T46.«s15102», "", none⟩, ⟨UsLaw.Usc.T46.«s15109», "f/3/A", some 29⟩], quote := "removed prior to the end of the term" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/4", some 31⟩, rules := [{ kind := .power, who := "Secretary", what := "require individual to pass security background examination before appointment", quote := "require an individual to have passed" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/5", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/5/A", some 33⟩, rules := [{ kind := .prohibition, who := "Federal employee", what := "not be appointed as a committee member", exc := ["f/5/B"], refs := [⟨UsLaw.Usc.T46.«s15109», "f/5/B", some 34⟩], quote := "may not be appointed as a member" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/5/B", some 34⟩, rules := [{ kind := .power, who := "Secretary", what := "appoint Federal employee to National Merchant Marine Personnel Advisory Committee", refs := [⟨UsLaw.Usc.T46.«s15109», "f/1", some 24⟩, ⟨UsLaw.Usc.T46.«s15109», "f/2", some 25⟩], quote := "appoint a Federal employee to serve as a member" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/6", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/6/A", some 36⟩, rules := [{ kind := .effect, who := "committee member", what := "term expires December 31 of third full year", quote := "term of each member of a committee" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/6/B", some 37⟩, rules := [{ kind := .permission, who := "committee member", what := "continue to serve up to 1 year until successor appointed", quote := "continue to serve as a member until" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/7", some 38⟩, rules := [{ kind := .procedure, who := "committee vacancy", what := "filled in same manner as original appointment", quote := "filled in the same manner as the original appointment" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/8", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/8/A", some 40⟩, rules := [{ kind := .power, who := "Secretary", what := "reappoint member for non-first term without soliciting nominations", refs := [⟨UsLaw.Usc.T46.«s15109», "f/1", some 24⟩, ⟨UsLaw.Usc.T46.«s15109», "f/2", some 25⟩], quote := "reappoint a member of a committee" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "f/8/B", some 41⟩, rules := [{ kind := .effect, who := "committee member", what := "serve not more than 3 terms", refs := [⟨UsLaw.Usc.T46.«s15102», "", none⟩], quote := "members may serve not more than 3 terms" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "g", some 42⟩, rules := [{ kind := .duty, who := "Secretary", what := "furnish committee necessary staff and services", quote := "furnish to each committee established under this chapter" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "h", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "h/1", some 44⟩, rules := [{ kind := .duty, who := "each committee", what := "elect a Chairman and Vice Chairman from members", quote := "elect a Chairman and Vice Chairman from" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "h/2", some 45⟩, rules := [{ kind := .duty, who := "Vice Chairman", what := "act as Chairman during absence, incapacity, or vacancy", quote := "act as Chairman in the absence or incapacity" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "i", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "i/1", some 47⟩, rules := [{ kind := .power, who := "committee Chairman", what := "establish and disestablish subcommittees and working groups", quote := "establish and disestablish subcommittees and working groups" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "i/2", some 48⟩, rules := [{ kind := .permission, who := "Chairman", what := "assign committee members and designated individuals to subcommittees", refs := [⟨UsLaw.Usc.T46.«s15109», "i/1", some 47⟩], quote := "may be assigned to subcommittees and working groups" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "i/3", some 49⟩, rules := [{ kind := .effect, who := "subcommittee chair", what := "only committee members may chair subcommittees and working groups", refs := [⟨UsLaw.Usc.T46.«s15109», "i/1", some 47⟩], quote := "Only committee members may chair subcommittees" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "j", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "j/1", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "j/1/A", some 52⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult with and consider recommendations of applicable committee", quote := "consult with, and consider the information, advice" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "j/1/B", some 53⟩, rules := [{ kind := .effect, who := "chapter 45 regulations", what := "are significant actions for paragraph (1)", refs := [⟨UsLaw.Usc.T46.«s15109», "j/1/A", some 52⟩], quote := "regulations proposed under chapter 45 of this title" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "j/2", some 54⟩, rules := [{ kind := .duty, who := "each committee", what := "submit advice, reports, and recommendations in writing to Secretary", quote := "submit, in writing, to the Secretary its advice" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "j/3", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "j/3/A", some 56⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish recommendations on free public website", when := "within 60 days after receiving recommendations", refs := [⟨UsLaw.Usc.T46.«s15109», "j/2", some 54⟩], quote := "publish the recommendations on a website accessible" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "j/3/B", some 57⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish mechanism for public comments on section 15102 recommendations", when := "within 60 days after receiving recommendations", refs := [⟨UsLaw.Usc.T46.«s15102», "", none⟩, ⟨UsLaw.Usc.T46.«s15109», "j/2", some 54⟩], quote := "establish a mechanism for the submission of public comments" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "j/3/C", some 58⟩, rules := [{ kind := .duty, who := "Secretary", what := "respond in writing to committee regarding recommendations", when := "within 60 days after receiving recommendations", refs := [⟨UsLaw.Usc.T46.«s15109», "j/2", some 54⟩], quote := "respond, in writing, to the committee" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "j/3/D", some 59⟩, rules := [{ kind := .duty, who := "Secretary", what := "make responses related to section 15102 publicly available", when := "within 30 days after response", refs := [⟨UsLaw.Usc.T46.«s15102», "", none⟩, ⟨UsLaw.Usc.T46.«s15109», "j/3/C", some 58⟩], quote := "make all responses required by subparagraph (C)" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "j/4", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "j/4/A", some 61⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit advice, reports, and recommendations to congressional committees", refs := [⟨UsLaw.Usc.T46.«s15109», "j/2", some 54⟩], quote := "submit to the Committee on Transportation and Infrastructure" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "j/4/B", some 62⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit section 70112 committee reports to House Homeland Security Committee", refs := [⟨UsLaw.Usc.T46.«s70112», "", none⟩, ⟨UsLaw.Usc.T46.«s15109», "j/2", some 54⟩, ⟨UsLaw.Usc.T46.«s15109», "j/4/A", some 61⟩], quote := "submit the advice, reports, and recommendations received" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "k", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "k/1", some 64⟩, rules := [{ kind := .power, who := "Federal agency", what := "designate representative to attend and observe committee meetings", quote := "designate a representative to" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "k/1/A", some 65⟩, rules := [{ kind := .permission, who := "designated Federal agency representative", what := "attend committee meetings related to agency jurisdiction", quote := "attend any meeting of such committee;" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "k/1/B", some 66⟩, rules := [{ kind := .permission, who := "designated Federal agency representative", what := "participate as observer at related committee meetings", quote := "participate as an observer at meetings" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "k/2", some 67⟩, rules := [{ kind := .duty, who := "Commandant of the Coast Guard", what := "designate representative under paragraph (1) for section 15102 committee", refs := [⟨UsLaw.Usc.T46.«s15102», "", none⟩, ⟨UsLaw.Usc.T46.«s15109», "k/1", some 64⟩], quote := "Commandant of the Coast Guard shall designate a representative" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "l", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "l/1", some 69⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide technical assistance to Committee if requested by Chairman", quote := "provide technical assistance to the Committee" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "l/2", some 70⟩, rules := [{ kind := .duty, who := "committee Chairman", what := "seek expertise from fishing industry, marine safety, and others", refs := [⟨UsLaw.Usc.T46.«s15102», "", none⟩], quote := "Chairman of the committee shall seek expertise" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "m", some 71⟩, rules := [{ kind := .effect, who := "each committee", what := "terminates on September 30, 2029", quote := "terminate on September 30, 2029" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s15109», "n", some 72⟩, rules := [{ kind := .effect, who := "Secretary", what := "not precluded from taking emergency action for safety at sea", quote := "Nothing in this section shall preclude the Secretary" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72] }
+
+noncomputable def c_s2101 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2101»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "1/A", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "1/A/i", some 2⟩, rules := [{ kind := .definition, who := "associated equipment", what := "system, accessory, component, or appurtenance of recreational vessel", refs := [⟨UsLaw.Usc.T46.«s2101», "1/B", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "1/A/ii", some 3⟩, rules := [{ kind := .definition, who := "associated equipment", what := "marine safety article intended for recreational vessel use", refs := [⟨UsLaw.Usc.T46.«s2101», "1/B", some 4⟩], quote := "a marine safety article intended" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "1/B", some 4⟩, rules := [{ kind := .exemption, who := "associated equipment", what := "does not include radio equipment", exc := ["emergency locator beacons beyond 3 nautical miles"], quote := "does not include radio equipment" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "2", some 5⟩, rules := [{ kind := .definition, who := "Coast Guard", what := "organization established and continued under specified law", quote := "“Coast Guard” means the organization established" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "3", some 6⟩, rules := [{ kind := .definition, who := "Commandant", what := "Commandant of the Coast Guard", quote := "“Commandant” means the Commandant" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "4", some 7⟩, rules := [{ kind := .definition, who := "commercial service", what := "trade or business transporting goods or individuals", exc := ["service performed by combatant vessel"], quote := "“commercial service” includes any type of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "5", some 8⟩, rules := [{ kind := .definition, who := "consideration", what := "economic benefit, inducement, right, or profit", exc := ["voluntary sharing of actual voyage expenses"], quote := "“consideration” means an economic benefit" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "6", some 9⟩, rules := [{ kind := .definition, who := "crude oil", what := "liquid hydrocarbon mixture occurring naturally in the earth", quote := "“crude oil” means a liquid hydrocarbon" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "7", some 10⟩, rules := [{ kind := .definition, who := "crude oil tanker", what := "tanker engaged in trade carrying crude oil", quote := "“crude oil tanker” means a tanker" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "8", some 11⟩, rules := [{ kind := .definition, who := "dangerous drug", what := "narcotic drug, controlled substance, or analog under cited act", quote := "“dangerous drug” means a narcotic drug" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "9", some 12⟩, rules := [{ kind := .definition, who := "discharge", what := "includes spilling, leaking, pumping, pouring, emitting, emptying, dumping", quote := "“discharge”, when referring to a substance" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "10", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "10/A", some 14⟩, rules := [{ kind := .definition, who := "ferry", what := "regular-schedule vessel transporting between places at most 300 miles apart", refs := [⟨UsLaw.Usc.T46.«s2101», "10/B", some 15⟩], quote := "“ferry” means a vessel that is" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "10/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "10/B/i", some 16⟩, rules := [{ kind := .definition, who := "ferry", what := "regular-schedule vessel transporting only passengers", refs := [⟨UsLaw.Usc.T46.«s2101», "10/A", some 14⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "10/B/ii", some 17⟩, rules := [{ kind := .definition, who := "ferry", what := "regular-schedule vessel transporting only vehicles or railroad cars", refs := [⟨UsLaw.Usc.T46.«s2101», "10/A", some 14⟩], quote := "vehicles, or railroad cars, that are" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "11", some 18⟩, rules := [{ kind := .definition, who := "fish", what := "finfish, mollusks, crustaceans, and other marine life", exc := ["marine mammals and birds"], quote := "“fish” means finfish, mollusks, crustaceans" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "12", some 19⟩, rules := [{ kind := .definition, who := "fishing vessel", what := "vessel commercially catching, taking, or harvesting fish", quote := "“fishing vessel” means a vessel that" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "13", some 20⟩, rules := [{ kind := .definition, who := "fish processing vessel", what := "vessel commercially preparing fish beyond gutting, icing, freezing", quote := "“fish processing vessel” means a vessel" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "14", some 21⟩, rules := [{ kind := .definition, who := "fish tender vessel", what := "vessel commercially supplying, storing, refrigerating, or transporting fish", quote := "“fish tender vessel” means a vessel" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "15", some 22⟩, rules := [{ kind := .definition, who := "freight vessel", what := "motor vessel over 15 gross tons carrying freight", exc := ["oceanographic research vessel", "offshore supply vessel"], quote := "“freight vessel” means a motor vessel" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "16", some 23⟩, rules := [{ kind := .definition, who := "Great Lakes barge", what := "non-self-propelled vessel at least 3,500 gross tons on Great Lakes", quote := "“Great Lakes barge” means a non-self-propelled" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "17", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "17/A", some 25⟩, rules := [{ kind := .definition, who := "hazardous material", what := "flammable or combustible liquid material or substance", quote := "“hazardous material” means a liquid material" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "17/B", some 26⟩, rules := [{ kind := .definition, who := "hazardous material", what := "liquid material designated hazardous under FWPCA section 311(b)", quote := "designated a hazardous substance under section" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "17/C", some 27⟩, rules := [{ kind := .definition, who := "hazardous material", what := "liquid material designated hazardous under specified reference", quote := "designated a hazardous material under section 5103(a) of title 49" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "18", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "18/A", some 29⟩, rules := [{ kind := .definition, who := "major conversion", what := "vessel conversion substantially changing dimensions or carrying capacity", quote := "“major conversion” means a conversion" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "18/B", some 30⟩, rules := [{ kind := .definition, who := "major conversion", what := "vessel conversion changing the type of the vessel", quote := "changes the type of the vessel" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "18/C", some 31⟩, rules := [{ kind := .definition, who := "major conversion", what := "vessel conversion substantially prolonging vessel life", quote := "substantially prolongs the life of the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "18/D", some 32⟩, rules := [{ kind := .definition, who := "major conversion", what := "conversion so changing vessel that it is essentially new", quote := "essentially a new vessel, as decided" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "19", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "19/A", some 34⟩, rules := [{ kind := .definition, who := "marine environment", what := "navigable waters of United States, land, and under-water resources", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "19/B", some 35⟩, rules := [{ kind := .definition, who := "marine environment", what := "waters and resources under exclusive US fishery management", quote := "waters and fishery resources of an" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "19/C", some 36⟩, rules := [{ kind := .definition, who := "marine environment", what := "seabed, subsoil, resources, and superjacent waters of Outer Continental Shelf", quote := "seabed and subsoil of the outer" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "19/D", some 37⟩, rules := [{ kind := .definition, who := "marine environment", what := "recreational, economic, and scenic values of specified waters and resources", refs := [⟨UsLaw.Usc.T46.«s2101», "19/A", some 34⟩, ⟨UsLaw.Usc.T46.«s2101», "19/B", some 35⟩, ⟨UsLaw.Usc.T46.«s2101», "19/C", some 36⟩], quote := "recreational, economic, and scenic values" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "20", some 38⟩, rules := [{ kind := .definition, who := "merchant mariner credential", what := "merchant mariner license, certificate, or document authorized under title", quote := "“merchant mariner credential” means a merchant" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "21", some 39⟩, rules := [{ kind := .definition, who := "mobile offshore drilling unit", what := "vessel capable of drilling for subsea resource exploration", quote := "“mobile offshore drilling unit” means a" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "22", some 40⟩, rules := [{ kind := .definition, who := "motor vessel", what := "vessel propelled by machinery other than steam", quote := "“motor vessel” means a vessel propelled" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "23", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "23/A", some 42⟩, rules := [{ kind := .definition, who := "nautical school program", what := "program offering comprehensive training with substantial merchant sea service", refs := [⟨UsLaw.Usc.T46.«s2101», "23/B", some 43⟩], quote := "“nautical school program” means a program" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "23/B", some 43⟩, rules := [{ kind := .definition, who := "nautical school program", what := "program approved by Secretary for section 7315 purposes", refs := [⟨UsLaw.Usc.T46.«s2101», "23/A", some 42⟩], quote := "approved by the Secretary for purposes" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "24", some 44⟩, rules := [{ kind := .definition, who := "nautical school vessel", what := "vessel operated by or with nautical school or educational institution", quote := "“nautical school vessel” means a vessel" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "25", some 45⟩, rules := [{ kind := .definition, who := "navigable waters of the United States", what := "includes territorial sea waters described in Presidential Proclamation 5928", quote := "“navigable waters of the United States”" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "26", some 46⟩, rules := [{ kind := .definition, who := "oceanographic research vessel", what := "vessel found employed only in oceanographic instruction or research", quote := "“oceanographic research vessel” means a vessel" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "27", some 47⟩, rules := [{ kind := .definition, who := "offshore supply vessel", what := "motor vessel regularly carrying goods, crew, or equipment offshore", quote := "“offshore supply vessel” means a motor" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "28", some 48⟩, rules := [{ kind := .definition, who := "oil", what := "includes petroleum, fuel oil, sludge, refuse, waste-mixed oil", exc := ["dredged spoil"], quote := "“oil” includes oil of any type" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "29", some 49⟩, rules := [{ kind := .definition, who := "oil spill response vessel", what := "vessel designated in inspection certificate or adapted for spill response", quote := "“oil spill response vessel” means a" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "30", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "30/A", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "30/A/i", some 52⟩, rules := [{ kind := .definition, who := "overall in length", what := "96 percent of waterline length at 85 percent depth", cond := ["foreign vessel or voyage", "greater than rudder stock length"], refs := [⟨UsLaw.Usc.T46.«s2101», "30/A/ii", some 53⟩], quote := "96 percent of the length on" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "30/A/ii", some 53⟩, rules := [{ kind := .definition, who := "overall in length", what := "length from stem fore side to rudder stock axis", cond := ["foreign vessel or voyage", "greater than 96 percent length"], refs := [⟨UsLaw.Usc.T46.«s2101», "30/A/i", some 52⟩], quote := "length from the fore side of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "30/B", some 54⟩, rules := [{ kind := .definition, who := "overall in length", what := "horizontal hull distance between stem foremost and stern aftermost", scope := "vessels not covered by 30/A", quote := "horizontal distance of the hull between" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/A", some 56⟩, rules := [{ kind := .definition, who := "passenger", what := "individual carried on vessel", exc := ["owner or representative", "master", "unpaying paid crewmember"], refs := [⟨UsLaw.Usc.T46.«s2101», "31/A/i", some 57⟩, ⟨UsLaw.Usc.T46.«s2101», "31/A/ii", some 58⟩, ⟨UsLaw.Usc.T46.«s2101», "31/A/iii", some 59⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/A/i", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/A/ii", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/A/iii", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/B", some 60⟩, rules := [{ kind := .definition, who := "passenger", what := "individual carried on offshore supply vessel", exc := ["clause 31/A exceptions", "owner or charterer employee", "offshore worker"], scope := "offshore supply vessels", refs := [⟨UsLaw.Usc.T46.«s2101», "31/A/i", some 57⟩, ⟨UsLaw.Usc.T46.«s2101», "31/A/ii", some 58⟩, ⟨UsLaw.Usc.T46.«s2101», "31/A/iii", some 59⟩, ⟨UsLaw.Usc.T46.«s2101», "31/B/ii", some 62⟩, ⟨UsLaw.Usc.T46.«s2101», "31/B/iii", some 63⟩, ⟨UsLaw.Usc.T46.«s2101», "31/B/iv", some 64⟩], quote := "on an offshore supply vessel, means" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/B/i", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/B/ii", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/B/iii", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/B/iv", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/C", some 65⟩, rules := [{ kind := .definition, who := "passenger", what := "individual carried on fishing, processing, or tender vessel", exc := ["clause 31/A exceptions", "managing operator", "owner or charterer employee", "required observer"], scope := "fishing, processing, or tender vessels", refs := [⟨UsLaw.Usc.T46.«s2101», "31/A/i", some 57⟩, ⟨UsLaw.Usc.T46.«s2101», "31/A/ii", some 58⟩, ⟨UsLaw.Usc.T46.«s2101», "31/A/iii", some 59⟩, ⟨UsLaw.Usc.T46.«s2101», "31/C/ii", some 67⟩, ⟨UsLaw.Usc.T46.«s2101», "31/C/iii", some 68⟩, ⟨UsLaw.Usc.T46.«s2101», "31/C/iv", some 69⟩, ⟨UsLaw.Usc.T46.«s2101», "31/C/v", some 70⟩], quote := "on a fishing vessel, fish processing" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/C/i", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/C/ii", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/C/iii", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/C/iv", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/C/v", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/D", some 71⟩, rules := [{ kind := .definition, who := "passenger", what := "individual carried on sailing school vessel", exc := ["clause 31/A exceptions", "owner employee", "demise charterer employee", "instructor or student"], scope := "sailing school vessels", refs := [⟨UsLaw.Usc.T46.«s2101», "31/A/i", some 57⟩, ⟨UsLaw.Usc.T46.«s2101», "31/A/ii", some 58⟩, ⟨UsLaw.Usc.T46.«s2101», "31/A/iii", some 59⟩, ⟨UsLaw.Usc.T46.«s2101», "31/D/ii", some 73⟩, ⟨UsLaw.Usc.T46.«s2101», "31/D/iii", some 74⟩, ⟨UsLaw.Usc.T46.«s2101», "31/D/iv", some 75⟩], quote := "on a sailing school vessel, means" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/D/i", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/D/ii", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/D/iii", some 74⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "31/D/iv", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "32", some 76⟩, rules := [{ kind := .definition, who := "passenger for hire", what := "passenger for whom consideration is contributed for carriage", quote := "“passenger for hire” means a passenger" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "33", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "33/A", some 78⟩, rules := [{ kind := .definition, who := "passenger vessel", what := "vessel at least 100 gross tons carrying over 12 passengers", cond := ["including at least one passenger for hire"], quote := "“passenger vessel” means a vessel of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "33/B", some 79⟩, rules := [{ kind := .definition, who := "passenger vessel", what := "chartered vessel at least 100 gross tons carrying over 12 passengers", quote := "that is chartered and carrying more" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "33/C", some 80⟩, rules := [{ kind := .definition, who := "passenger vessel", what := "submersible vessel at least 100 gross tons carrying passenger for hire", quote := "that is a submersible vessel carrying" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "33/D", some 81⟩, rules := [{ kind := .definition, who := "passenger vessel", what := "ferry of at least 100 gross tons carrying a passenger", quote := "that is a ferry carrying a" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "34", some 82⟩, rules := [{ kind := .definition, who := "product carrier", what := "tanker carrying oil except crude oil", quote := "“product carrier” means a tanker engaged" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "35", some 83⟩, rules := [{ kind := .definition, who := "public vessel", what := "vessel owned or demise chartered and operated by government", cond := ["not engaged in commercial service"], refs := [⟨UsLaw.Usc.T46.«s2101», "35/A", some 84⟩, ⟨UsLaw.Usc.T46.«s2101», "35/B", some 85⟩], quote := "“public vessel” means a vessel that—" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "35/A", some 84⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "35/B", some 85⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "36", some 86⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "36/A", some 87⟩, rules := [{ kind := .definition, who := "recreational vessel", what := "vessel manufactured or operated primarily for pleasure", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "36/B", some 88⟩, rules := [{ kind := .definition, who := "recreational vessel", what := "vessel leased, rented, or chartered to another for pleasure", quote := "leased, rented, or chartered to another" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "37", some 89⟩, rules := [{ kind := .definition, who := "recreational vessel manufacturer", what := "person manufacturing, assembling, or importing recreational vessels or equipment", quote := "“recreational vessel manufacturer” means a person" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "38", some 90⟩, rules := [{ kind := .definition, who := "riding gang member", what := "individual meeting non-credentialed, non-watchstanding, non-cargo, and security requirements", refs := [⟨UsLaw.Usc.T46.«s2101», "38/A", some 91⟩, ⟨UsLaw.Usc.T46.«s2101», "38/B", some 92⟩, ⟨UsLaw.Usc.T46.«s2101», "38/C", some 95⟩, ⟨UsLaw.Usc.T46.«s2101», "38/D", some 96⟩, ⟨UsLaw.Usc.T46.«s2101», "38/E", some 97⟩], quote := "“riding gang member” means an individual" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "38/A", some 91⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "38/B", some 92⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "38/B/i", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "38/B/ii", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "38/C", some 95⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "38/D", some 96⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "38/E", some 97⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "39", some 98⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "39/A", some 99⟩, rules := [{ kind := .definition, who := "sailing instruction", what := "teaching, research, and practical experience in sail-propelled vessels", quote := "“sailing instruction” means teaching, research, and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "39/B", some 100⟩, rules := [{ kind := .definition, who := "sailing instruction", what := "learning disability math and language arts instruction with sailing subjects", quote := "instruction in mathematics and language arts" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "40", some 101⟩, rules := [{ kind := .definition, who := "sailing school instructor", what := "individual on sailing school vessel providing sailing instruction", exc := ["required operator or crewmember under part F"], quote := "“sailing school instructor” means an individual" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "41", some 102⟩, rules := [{ kind := .definition, who := "sailing school student", what := "individual on sailing school vessel receiving sailing instruction", quote := "“sailing school student” means an individual" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "42", some 103⟩, rules := [{ kind := .definition, who := "sailing school vessel", what := "vessel under 500 gross tons carrying over 6 instructors or students", cond := ["sail-propelled", "operated by 501(c)(3) or State for instruction"], refs := [⟨UsLaw.Usc.T46.«s2101», "42/A", some 104⟩, ⟨UsLaw.Usc.T46.«s2101», "42/B", some 105⟩, ⟨UsLaw.Usc.T46.«s2101», "42/C", some 106⟩, ⟨UsLaw.Usc.T46.«s2101», "42/D", some 107⟩], quote := "“sailing school vessel” means a vessel—" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "42/A", some 104⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "42/B", some 105⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "42/C", some 106⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "42/D", some 107⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "43/A", some 109⟩, rules := [{ kind := .definition, who := "scientific personnel", what := "individuals on oceanographic research vessel solely for research or instruction", refs := [⟨UsLaw.Usc.T46.«s2101», "43/B/i", some 111⟩], quote := "“scientific personnel” means individuals on board" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "43/B/i", some 111⟩, rules := [{ kind := .definition, who := "scientific personnel", what := "includes individual on oceanographic vessel only for research or instruction", refs := [⟨UsLaw.Usc.T46.«s2101», "43/B/i/I", some 112⟩, ⟨UsLaw.Usc.T46.«s2101», "43/B/i/II", some 113⟩, ⟨UsLaw.Usc.T46.«s2101», "43/B/i/III", some 114⟩, ⟨UsLaw.Usc.T46.«s2101», "43/B/ii", some 115⟩], quote := "Such term includes an individual who" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "43/B/i/I", some 112⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "43/B/i/II", some 113⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "43/B/i/III", some 114⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "43/B/ii", some 115⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "must not consider age in determining status under clause (i)", refs := [⟨UsLaw.Usc.T46.«s2101», "43/B/i", some 111⟩], quote := "age of an individual may not" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "44", some 116⟩, rules := [{ kind := .definition, who := "seagoing barge", what := "non-self-propelled vessel at least 100 gross tons traveling beyond Boundary Line", quote := "“seagoing barge” means a non-self-propelled" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "45", some 117⟩, rules := [{ kind := .definition, who := "seagoing motor vessel", what := "motor vessel at least 300 gross tons traveling beyond Boundary Line", quote := "“seagoing motor vessel” means a motor" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "46", some 118⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of department in which Coast Guard is operating", quote := "“Secretary” means the Secretary of the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "47", some 119⟩, rules := [{ kind := .definition, who := "sexual assault", what := "abuse or contact under title 18 chapter 109A or similar law", quote := "“sexual assault” means any form of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "48", some 120⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "48/A", some 121⟩, rules := [{ kind := .definition, who := "sexual harassment", what := "severe or pervasive unwelcome sexual conduct affecting employment terms or environment", refs := [⟨UsLaw.Usc.T46.«s2101», "48/A/i", some 122⟩, ⟨UsLaw.Usc.T46.«s2101», "48/A/ii", some 127⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "48/A/i", some 122⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "48/A/i/I", some 123⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "48/A/i/II", some 124⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "48/A/i/III", some 125⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "48/A/i/IV", some 126⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "48/A/ii", some 127⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "48/B", some 128⟩, rules := [{ kind := .definition, who := "sexual harassment", what := "supervisory use or condonation of sexual behavior affecting subordinate", quote := "any use or condonation associated with" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "48/C", some 129⟩, rules := [{ kind := .definition, who := "sexual harassment", what := "intentional or repeated unwelcome sexual comments or gestures by colleague", quote := "any intentional or repeated unwelcome verbal" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "49", some 130⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "49/A", some 131⟩, rules := [{ kind := .definition, who := "small passenger vessel", what := "vessel under 100 gross tons carrying over 6 passengers for hire", quote := "carrying more than 6 passengers, including" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "49/B", some 132⟩, rules := [{ kind := .definition, who := "small passenger vessel", what := "owner-crewed chartered vessel under 100 gross tons carrying over 6 passengers", quote := "chartered with the crew provided or" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "49/C", some 133⟩, rules := [{ kind := .definition, who := "small passenger vessel", what := "non-owner-crewed chartered vessel under 100 gross tons carrying over 12 passengers", quote := "chartered with no crew provided or" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "49/D", some 134⟩, rules := [{ kind := .definition, who := "small passenger vessel", what := "submersible vessel under 100 gross tons carrying passenger for hire", quote := "that is a submersible vessel carrying at" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "49/E", some 135⟩, rules := [{ kind := .definition, who := "small passenger vessel", what := "ferry under 100 gross tons carrying over 6 passengers", quote := "that is a ferry carrying more than" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "50", some 136⟩, rules := [{ kind := .definition, who := "steam vessel", what := "vessel propelled in whole or part by steam", exc := ["recreational vessel not over 40 feet"], quote := "“steam vessel” means a vessel propelled" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "51", some 137⟩, rules := [{ kind := .definition, who := "submersible vessel", what := "vessel capable of operating below water surface", quote := "“submersible vessel” means a vessel that" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "52", some 138⟩, rules := [{ kind := .definition, who := "tanker", what := "self-propelled tank vessel primarily carrying bulk oil or hazardous material", quote := "“tanker” means a self-propelled tank vessel" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "53", some 139⟩, rules := [{ kind := .definition, who := "tank vessel", what := "vessel carrying bulk oil or hazardous material meeting jurisdictional nexus", refs := [⟨UsLaw.Usc.T46.«s2101», "53/A", some 140⟩, ⟨UsLaw.Usc.T46.«s2101», "53/B", some 141⟩, ⟨UsLaw.Usc.T46.«s2101», "53/C", some 142⟩], quote := "“tank vessel” means a vessel that" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "53/A", some 140⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "53/B", some 141⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "53/C", some 142⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "54", some 143⟩, rules := [{ kind := .definition, who := "towing vessel", what := "commercial vessel engaged in or intending pulling, pushing, or hauling", quote := "“towing vessel” means a commercial vessel" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "55", some 144⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "55/A", some 145⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "55/A/i", some 146⟩, rules := [{ kind := .definition, who := "uninspected passenger vessel", what := "uninspected vessel at least 100 gross tons carrying at most 12 passengers", cond := ["including at least one passenger for hire"], quote := "“uninspected passenger vessel” means an uninspected" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "55/A/ii", some 147⟩, rules := [{ kind := .definition, who := "uninspected passenger vessel", what := "owner-crewed chartered uninspected vessel at least 100 tons carrying at most 12", quote := "chartered with the crew provided or specified" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "55/B", some 148⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "55/B/i", some 149⟩, rules := [{ kind := .definition, who := "uninspected passenger vessel", what := "uninspected vessel under 100 gross tons carrying at most 6 passengers", cond := ["including at least one passenger for hire"], quote := "of less than 100 gross tons" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "55/B/ii", some 150⟩, rules := [{ kind := .definition, who := "uninspected passenger vessel", what := "owner-crewed chartered uninspected vessel under 100 tons carrying at most 6", quote := "chartered with the crew provided or specified" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "56", some 151⟩, rules := [{ kind := .definition, who := "uninspected vessel", what := "vessel not subject to inspection under specified section", exc := ["recreational vessel"], quote := "“uninspected vessel” means a vessel not" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "57", some 152⟩, rules := [{ kind := .definition, who := "vessel of war", what := "armed forces vessel with distinguishing marks, commissioned officer, and disciplined crew", refs := [⟨UsLaw.Usc.T46.«s2101», "57/A", some 153⟩, ⟨UsLaw.Usc.T46.«s2101», "57/B", some 154⟩, ⟨UsLaw.Usc.T46.«s2101», "57/C", some 155⟩, ⟨UsLaw.Usc.T46.«s2101», "57/D", some 156⟩], quote := "“vessel of war” means a vessel—" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "57/A", some 153⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "57/B", some 154⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "57/C", some 155⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "57/D", some 156⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2101», "58", some 157⟩, rules := [{ kind := .definition, who := "wing-in-ground craft", what := "vessel operating above water on aerodynamic lift ground effect air cushion", quote := "“wing-in-ground craft” means a vessel that" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 109, some 111, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 127, some 128, some 129, some 130, some 131, some 132, some 133, some 134, some 135, some 136, some 137, some 138, some 139, some 140, some 141, some 142, some 143, some 144, some 145, some 146, some 147, some 148, some 149, some 150, some 151, some 152, some 153, some 154, some 155, some 156, some 157] }
+
+noncomputable def c_s2102 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2102»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2102», "", none⟩, rules := [{ kind := .definition, who := "Aleutian trade", what := "cargo transportation for hire on tender vessel between specified Alaska waters", scope := "chapters 33, 45, 51, 81, 87", quote := "“Aleutian trade” means the transportation of" }] }],
+    worded := [none] }
+
+noncomputable def c_s2103 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2103»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2103», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "general superintendence over merchant marine and personnel enforcing subtitle", exc := ["subject to supervision of another official"], quote := "The Secretary has general superintendence over" },
+        { kind := .duty, who := "Secretary", what := "enforce and correctly and uniformly administer this subtitle", quote := "the Secretary shall enforce this subtitle" },
+        { kind := .power, who := "Secretary", what := "prescribe regulations to carry out provisions of this subtitle", quote := "The Secretary may prescribe regulations to" }] }],
+    worded := [none] }
+
+noncomputable def c_s2104 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2104»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2104», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "delegate duties and powers to Coast Guard officer, employee, or member", quote := "The Secretary may delegate the duties" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2104», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "designate Customs Service officer or employee to act", cond := ["approved by Secretary of the Treasury"], quote := "Secretary may designate that officer or" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2105 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2105»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2105», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide for investigation of subtitle operation and marine safety laws", quote := "The Secretary shall provide for the" },
+        { kind := .duty, who := "Secretary", what := "require annual report on matters requiring improvement or amendment", quote := "shall require that a report be" }] }],
+    worded := [none] }
+
+noncomputable def c_s2106 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2106»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2106», "", none⟩, rules := [{ kind := .permission, who := "United States", what := "libel and proceed in rem against vessel in district where found", cond := ["vessel made liable in rem under subtitle"], quote := "vessel may be libeled and proceeded" }] }],
+    worded := [none] }
+
+noncomputable def c_s2107 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2107»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2107», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "liable to United States Government for civil penalty", when := "after notice and opportunity for hearing", quote := "liable to the United States Government" },
+        { kind := .duty, who := "Secretary", what := "assess civil penalty amount by written notice", quote := "penalty shall be assessed by the" },
+        { kind := .duty, who := "Secretary", what := "consider statutory factors in determining civil penalty amount", quote := "the Secretary shall consider the nature" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2107», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "compromise, modify, or remit civil penalty with or without consideration", when := "before referral to Attorney General", quote := "Secretary may compromise, modify, or remit" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2107», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "refer unpaid final penalty assessment to Attorney General for collection", cond := ["person fails to pay assessment"], quote := "Secretary may refer the matter to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2109 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2109»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2109», "", none⟩, rules := [{ kind := .exemption, who := "public vessel of the United States", what := "subtitle does not apply", exc := ["otherwise provided"], quote := "this subtitle does not apply to" },
+        { kind := .effect, who := "vessel owned or operated by Department of Transportation", what := "subtitle applies", exc := ["Great Lakes St. Lawrence Seaway Development Corporation vessel"], quote := "this subtitle does apply to a" }] }],
+    worded := [none] }
+
+noncomputable def c_s2110 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2110»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish fee or charge for service or thing of value", exc := ["otherwise provided in this title"], quote := "Secretary shall establish a fee or charge" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "establish fee exceeding statutory caps or for publicly-owned ferries", amt := "$500 max, $300 max, $600 max", refs := [⟨UsLaw.Usc.T46.«s2110», "a/1", some 1⟩], quote := "Secretary may not establish a fee or charge" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "adjust fee or charge by regulation to accommodate costs", quote := "adjust a fee or charge collected under this" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "collect fee or charge in conflict with international obligations", quote := "Secretary may not collect a fee or charge" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "collect fee or charge for search or rescue service", quote := "may not collect a fee or charge under" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "b/1", some 7⟩, rules := [{ kind := .permission, who := "Secretary", what := "accept in-kind transportation, travel, and subsistence", refs := [⟨UsLaw.Usc.T46.«s2110», "a", some 0⟩], quote := "Secretary may accept in-kind transportation, travel, and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "b/2", some 8⟩, rules := [{ kind := .effect, who := "in-kind value", what := "value accepted may not exceed applicable per diem rates", refs := [⟨UsLaw.Usc.T46.«s2110», "b/1", some 7⟩], quote := "value of in-kind transportation, travel, and subsistence" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "c", some 9⟩, rules := [{ kind := .power, who := "Secretary", what := "recover collection and enforcement costs associated with delinquent payments", refs := [⟨UsLaw.Usc.T46.«s2110», "a", some 0⟩], quote := "Secretary may recover appropriate collection and enforcement" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "d/1", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "employ Federal, State, local agency, or private enterprise to collect", quote := "Secretary may employ any Federal, State, or" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "d/1/A", some 12⟩, rules := [{ kind := .duty, who := "private enterprise or business", what := "be subject to agreed reasonable terms and conditions", refs := [⟨UsLaw.Usc.T46.«s2110», "d/1", some 11⟩], quote := "shall be subject to reasonable terms and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "d/1/B", some 13⟩, rules := [{ kind := .duty, who := "private enterprise or business", what := "provide appropriate accounting to the Secretary", refs := [⟨UsLaw.Usc.T46.«s2110», "d/1", some 11⟩], quote := "shall provide appropriate accounting to the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "d/1/C", some 14⟩, rules := [{ kind := .prohibition, who := "private enterprise or business", what := "institute litigation as part of fee collection", refs := [⟨UsLaw.Usc.T46.«s2110», "d/1", some 11⟩], quote := "may not institute litigation as part of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "d/2", some 15⟩, rules := [{ kind := .duty, who := "Federal agency", what := "account for collection costs as reimbursable expense", quote := "Federal agency shall account for the agency’s" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "e", some 16⟩, rules := [{ kind := .penalty, who := "person", what := "liable for civil penalty up to $5,000 for nonpayment", amt := "$5,000", quote := "liable to the United States Government for" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "f", some 17⟩, rules := [{ kind := .duty, who := "Secretary of Homeland Security", what := "deny vessel clearance until fee is paid or bonded", when := "requested by the Secretary", quote := "Secretary of Homeland Security shall deny the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "g", some 18⟩, rules := [{ kind := .power, who := "Secretary", what := "exempt person from paying fee if in public interest", quote := "Secretary may exempt a person from paying" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "h", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "deposit collected fees and charges into Treasury general fund", quote := "shall be deposited in the general fund" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "i", some 20⟩, rules := [{ kind := .effect, who := "fee collection", what := "does not alter or expand United States functions or liability", quote := "does not alter or expand the functions" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2110», "j", some 21⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "establish or collect inspection fee for State maritime academy vessels", quote := "Secretary may not establish or collect a" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s2111 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2111»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2111», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe reasonable overtime pay rate for Coast Guard civilian personnel", quote := "Secretary may prescribe a reasonable rate of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2111», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2111», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2111», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2111», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2111», "b", some 5⟩, rules := [{ kind := .effect, who := "overtime rate", what := "is one-half day's pay per 2 hours, capped", amt := "2.5 days' pay max", refs := [⟨UsLaw.Usc.T46.«s2111», "a", some 0⟩], quote := "overtime rate provided under subsection (a)" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2111», "c", some 6⟩, rules := [{ kind := .effect, who := "overtime rate", what := "is 2 additional days' pay for Sundays and holidays", refs := [⟨UsLaw.Usc.T46.«s2111», "a", some 0⟩], quote := "overtime rate provided under subsection (a) of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2111», "d", some 7⟩, rules := [{ kind := .duty, who := "owner, charterer, managing operator, agent, master, or person in charge", what := "pay overtime pay amount to official designated by regulation", refs := [⟨UsLaw.Usc.T46.«s2111», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s2111», "b", some 5⟩, ⟨UsLaw.Usc.T46.«s2111», "c", some 6⟩], quote := "shall pay the amount of the overtime" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2111», "e", some 8⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "pay overtime if personnel ordered and reported, even if unperformed", quote := "overtime pay provided under this section shall" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s2112 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2112»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2112», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "regulate civilian working hours to conform to port customary hours", quote := "Secretary may regulate the working hours of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2112», "1", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "require overtime exceeding 15 hours between ordinary working periods", quote := "total period for which overtime pay may" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2112», "2", some 1⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "change length of working day for officers and employees", quote := "length of the working day for the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2112», "3", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "change rate of overtime pay", quote := "rate of overtime pay may not be" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s2113 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2113»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2113», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2113», "1", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "issue special permit specifying operating and equipment conditions", cond := ["application of certain subtitle provisions is not necessary"], quote := "issue a special permit specifying the conditions" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2113», "2", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "exempt oceanographic research vessel from subtitle provisions", cond := ["application of certain subtitle provisions is not necessary"], quote := "exempt an oceanographic research vessel from that" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2113», "3", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "establish different operating and equipment requirements for certain vessels", cond := ["application of certain subtitle provisions is not necessary"], quote := "establish different operating and equipment requirements for" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2113», "4", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "maintain different requirements for certain 1993 Act passenger vessels", cond := ["application of certain subtitle provisions is not necessary"], quote := "maintain different structural fire protection, manning, operating" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2114 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2114»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2114», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2114», "a/1/A", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "discharge or discriminate against seaman for reporting maritime safety violation", quote := "may not discharge or in any manner" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2114», "a/1/B", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "discharge or discriminate against seaman for reporting sexual misconduct", quote := "may not discharge or in any manner discriminate" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2114», "a/1/C", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "discharge or discriminate against seaman for refusing dangerous duties", quote := "discharge or in any manner discriminate against" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2114», "a/1/D", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "discharge or discriminate against seaman for testifying in safety enforcement", quote := "A person may not discharge or in" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2114», "a/1/E", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "discharge or discriminate against seaman for notifying work-related injury/illness", quote := "person may not discharge or in any" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2114», "a/1/F", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "discharge or discriminate against seaman for cooperating with safety investigation", quote := "A person may not discharge or in any" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2114», "a/1/G", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "discharge or discriminate against seaman for furnishing marine casualty information", quote := "seaman furnished information to the Secretary, the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2114», "a/1/H", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "discharge or discriminate against seaman for accurately reporting duty hours", quote := "seaman accurately reported hours of duty under" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2114», "a/2", some 10⟩, rules := [{ kind := .effect, who := "apprehension of injury", what := "must be based on reasonable person concluding real danger exists", refs := [⟨UsLaw.Usc.T46.«s2114», "a/1/C", some 4⟩], quote := "must be of such a nature that" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2114», "a/3", some 11⟩, rules := [{ kind := .effect, who := "seaman", what := "must seek and fail to obtain correction to qualify", refs := [⟨UsLaw.Usc.T46.«s2114», "a/1/C", some 4⟩], quote := "employee must have sought from the employer" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2114», "b", some 12⟩, rules := [{ kind := .right, who := "seaman", what := "file complaint alleging discharge or discrimination under specified procedures", refs := [⟨UsLaw.Usc.T46.«s2114», "a", some 0⟩], quote := "may file a complaint with respect to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s2115 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2115»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2115», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "liable for civil penalty up to $5,000 daily for test noncompliance", amt := "$5,000", quote := "liable to the United States Government for" }] }],
+    worded := [none] }
+
+noncomputable def c_s2116 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2116»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop 5-year strategy and plan for vessel and passenger safety", quote := "Secretary shall develop a long-term strategy for" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "include numeric or measurable goals in 5-year strategy", refs := [⟨UsLaw.Usc.T46.«s2116», "a", some 0⟩], quote := "5-year strategy and plan shall include specific" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "b/1/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "b/1/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "b/1/C", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "b/1/D", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "b/2", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "include resource and staffing need estimates in 5-year strategy", refs := [⟨UsLaw.Usc.T46.«s2116», "a", some 0⟩], quote := "5-year strategy and plan shall include estimates" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "b/2/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "b/2/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "c", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit strategy and plan to Congress every 5 years", when := "within 60 days following President's budget submission", quote := "Secretary shall submit to Congress the strategy" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "d", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "d/1", some 16⟩, rules := [{ kind := .duty, who := "Commandant", what := "assess progress toward goals and convey assessment to marine safety workforce", refs := [⟨UsLaw.Usc.T46.«s2116», "b", some 5⟩], quote := "Commandant shall assess the progress of the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "d/2", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "periodically brief congressional committees on marine safety program performance", refs := [⟨UsLaw.Usc.T46.«s2116», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s2116», "b", some 5⟩], quote := "Secretary shall periodically brief the Committee on" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "d/2/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "d/2/B", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "d/2/B/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "d/2/B/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2116», "d/2/C", some 22⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s2117 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2117»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2117», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2117», "1", some 0⟩, rules := [{ kind := .power, who := "authorized enforcement individual", what := "remove certificate from vessel operating in noncompliance with certificate", quote := "may remove a certificate required by this" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2117», "2", some 1⟩, rules := [{ kind := .power, who := "authorized enforcement individual", what := "order vessel operating without required certificate to mooring", quote := "may order the individual in charge of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2117», "3", some 2⟩, rules := [{ kind := .power, who := "authorized enforcement individual", what := "direct immediate safety steps or order vessel to mooring for hazard", quote := "may direct the individual in charge of" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s2118 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2118»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2118», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish performance-based and practical equipment standards for part B vessels", quote := "Secretary shall establish standards that are" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2118», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2118», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2118», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "certify unrequired lifesaving equipment using established standards", refs := [⟨UsLaw.Usc.T46.«s2118», "a", some 0⟩], quote := "Secretary may also certify lifesaving equipment" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2118», "c", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "review and revise equipment standards at least once every 10 years", refs := [⟨UsLaw.Usc.T46.«s2118», "a", some 0⟩], quote := "Secretary shall review and revise the standards" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2301 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2301»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2301», "", none⟩, rules := [{ kind := .effect, who := "chapter 23", what := "applies to waters under US jurisdiction and US-owned vessels on high seas", exc := ["provided in sections 2304 and 2306"], refs := [⟨UsLaw.Usc.T46.«s2304», "", none⟩, ⟨UsLaw.Usc.T46.«s2306», "", none⟩], quote := "chapter applies to a vessel operated on" }] }],
+    worded := [none] }
+
+noncomputable def c_s2302 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2302»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "liable for civil penalty for negligent vessel operation or interference", amt := "$5,000 max recreational; $25,000 max other", quote := "liable to the United States Government for a civil penalty" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "b/1", some 2⟩, rules := [{ kind := .penalty, who := "person", what := "guilty of class A misdemeanor for grossly negligent vessel operation", quote := "commits a class A misdemeanor" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "b/2/A", some 4⟩, rules := [{ kind := .penalty, who := "person", what := "guilty of class E felony for gross negligence causing serious injury", quote := "commits a class E felony" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "b/2/B", some 5⟩, rules := [{ kind := .penalty, who := "person", what := "liable for civil penalty up to $35,000 for gross negligence causing serious injury", amt := "$35,000", quote := "assessed a civil penalty of not more" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "c/1", some 7⟩, rules := [{ kind := .penalty, who := "individual", what := "liable for civil penalty up to $5,000 for operating under influence", amt := "$5,000", quote := "liable to the United States Government for a civil penalty of not more than $5,000" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "c/2", some 8⟩, rules := [{ kind := .penalty, who := "individual", what := "guilty of class A misdemeanor for operating under influence", quote := "commits a class A misdemeanor" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "d", some 9⟩, rules := [{ kind := .effect, who := "vessel", what := "liable in rem for penalty imposed under this section", exc := ["state-owned, principally governmental, and clearly identified"], refs := [⟨UsLaw.Usc.T46.«s2302», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s2302», "b/2/B", some 5⟩, ⟨UsLaw.Usc.T46.«s2302», "c/1", some 7⟩], quote := "vessel also is liable in rem unless" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "d/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "e/1", some 14⟩, rules := [{ kind := .prohibition, who := "vessel", what := "transport Government-impelled cargoes if detained and determined substandard", quote := "vessel may not transport Government-impelled cargoes" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "e/1/A", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "e/1/B", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "e/2", some 17⟩, rules := [{ kind := .effect, who := "cargo prohibition", what := "expires after 1 year or upon prevailing in appeal", refs := [⟨UsLaw.Usc.T46.«s2302», "e/1", some 14⟩], quote := "prohibition in paragraph (1) expires for" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "e/2/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "e/2/B", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2302», "e/3", some 20⟩, rules := [{ kind := .definition, who := "Government-impelled cargo", what := "cargo Federally contracted or financed resulting in water shipment", quote := "term “Government-impelled cargo” means cargo for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s2303 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2303»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2303», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2303», "a/1", some 1⟩, rules := [{ kind := .duty, who := "master or individual in charge", what := "render necessary assistance to save affected individuals from danger", exc := ["serious danger to own vessel or people"], quote := "render necessary assistance to each individual affected" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2303», "a/2", some 2⟩, rules := [{ kind := .duty, who := "master or individual in charge", what := "give name, address, and vessel identification to casualty parties", quote := "give the master’s or individual’s name" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2303», "b", some 3⟩, rules := [{ kind := .penalty, who := "individual", what := "fined up to $1,000 or imprisoned up to 2 years; vessel liable", amt := "$1,000", quote := "fined not more than $1,000 or" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2303», "c", some 4⟩, rules := [{ kind := .exemption, who := "individual", what := "exempt from liability for casualty assistance damages if reasonable and prudent", refs := [⟨UsLaw.Usc.T46.«s2303», "a", some 0⟩], quote := "not liable for damages as a result" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2303a : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2303a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2303a», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish procedures requiring alcohol testing within 2 hours after casualty", exc := ["safety concerns directly related to casualty prevent"], quote := "Secretary shall establish procedures to ensure that" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2303a», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "require testing as soon as safe but not beyond 8 hours", refs := [⟨UsLaw.Usc.T46.«s2303a», "a", some 0⟩], quote := "procedures in subsection (a) shall require" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2304 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2304»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2304», "a/1", some 1⟩, rules := [{ kind := .duty, who := "master or individual in charge", what := "render assistance to individual found at sea in danger", exc := ["serious danger to own vessel or people"], quote := "shall render assistance to any individual found" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2304», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "vessel of war or public service vessel", what := "exempt from assistance duty", refs := [⟨UsLaw.Usc.T46.«s2304», "a/1", some 1⟩], quote := "Paragraph (1) does not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2304», "b", some 3⟩, rules := [{ kind := .penalty, who := "master or individual", what := "fined up to $1,000, imprisoned up to 2 years, or both", amt := "$1,000", quote := "fined not more than $1,000, imprisoned" }] }],
+    worded := [some 1, some 2, some 3] }
+
+noncomputable def c_s2305 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2305»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2305», "a", some 0⟩, rules := [{ kind := .power, who := "district courts of the United States", what := "enjoin negligent vessel operation on petition of Attorney General", quote := "district courts of the United States have" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2305», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2305», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "give notice and opportunity to present views when practicable", quote := "give notice to any person against whom" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2305», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "give reasonable opportunity to achieve compliance when practicable", exc := ["knowing and willful violation"], quote := "give the person a reasonable opportunity to" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2305», "c", some 4⟩, rules := [{ kind := .effect, who := "court relief", what := "failure to give administrative notice does not preclude injunctive relief", refs := [⟨UsLaw.Usc.T46.«s2305», "b", some 1⟩], quote := "does not preclude the court from granting" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2306 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s2306»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s2306», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2306», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "owner, charterer, managing operator, or agent", what := "notify the Coast Guard immediately", cond := ["vessel may be lost or imperiled"], quote := "notify the Coast Guard; and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2306», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "owner, charterer, managing operator, or agent", what := "use all available means to determine status", cond := ["vessel may be lost or imperiled"], quote := "use all available means to determine" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2306», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2306», "a/2/A", some 5⟩, rules := [{ kind := .duty, who := "owner, charterer, managing operator, or agent", what := "notify the Coast Guard immediately", when := "over 48 hours without vessel communication", refs := [⟨UsLaw.Usc.T46.«s2306», "a/2", some 4⟩], quote := "notify the Coast Guard; and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2306», "a/2/B", some 6⟩, rules := [{ kind := .duty, who := "owner, charterer, managing operator, or agent", what := "use all available means to determine status", when := "over 48 hours without vessel communication", refs := [⟨UsLaw.Usc.T46.«s2306», "a/2", some 4⟩], quote := "use all available means to determine" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2306», "a/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s2306», "a/3/A", some 8⟩, rules := [{ kind := .duty, who := "owner, charterer, managing operator, or agent", what := "provide vessel and personnel information", when := "notifying under paragraph (1) or (2)", refs := [⟨UsLaw.Usc.T46.«s2306», "a/1", some 1⟩, ⟨UsLaw.Usc.T46.«s2306», "a/2", some 4⟩], quote := "provide the name and identification number" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2306», "a/3/B", some 9⟩, rules := [{ kind := .duty, who := "owner, charterer, managing operator, or agent", what := "submit written confirmation to Coast Guard", when := "within 24 hours after nonwritten notification", refs := [⟨UsLaw.Usc.T46.«s2306», "a/1", some 1⟩, ⟨UsLaw.Usc.T46.«s2306», "a/2", some 4⟩], quote := "submit written confirmation to the Coast" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2306», "a/4", some 10⟩, rules := [{ kind := .penalty, who := "owner, charterer, managing operator, or agent", what := "civil penalty of not more than $5,000 daily", cond := ["violating this subsection"], amt := "$5000", quote := "liable to the United States Government" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2306», "b/1", some 12⟩, rules := [{ kind := .duty, who := "master of a vessel of the United States", what := "report to owner, charterer, operator, or agent", when := "at least once every 48 hours", quote := "report to the owner, charterer, managing" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2306», "b/2", some 13⟩, rules := [{ kind := .penalty, who := "master", what := "civil penalty of not more than $1,000 daily", cond := ["violating this subsection"], amt := "$1000", quote := "liable to the Government for a" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s2306», "c", some 14⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations to carry out this section", quote := "may prescribe regulations to carry out" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14] }
+
+noncomputable def c_s301 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s301»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s301», "a", some 0⟩, rules := [{ kind := .effect, who := "covered maritime law amendment", what := "amends tabular entries to conform to organizational unit changes", exc := ["b/1", "b/2"], refs := [⟨UsLaw.Usc.T46.«s301», "b", some 1⟩, ⟨UsLaw.Usc.T46.«s301», "c", some 4⟩], quote := "amendment also shall have the effect" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s301», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s301», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "covered maritime law amendment", what := "exempt from automatic conform if table expressly amended", refs := [⟨UsLaw.Usc.T46.«s301», "a", some 0⟩], quote := "amendment or a clerical amendment enacted" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s301», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "covered maritime law amendment", what := "exempt from automatic conform if amendment expressly exempts itself", refs := [⟨UsLaw.Usc.T46.«s301», "a", some 0⟩], quote := "amendment otherwise expressly exempts itself" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s301», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s301», "c/1", some 5⟩, rules := [{ kind := .definition, who := "covered maritime law", what := "this title", scope := "this section", quote := "this title" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s301», "c/2", some 6⟩, rules := [{ kind := .definition, who := "covered maritime law", what := "any Maritime Administration authorization Act authorizing appropriations", scope := "this section", quote := "any Maritime Administration authorization Act" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s301», "c/3", some 7⟩, rules := [{ kind := .definition, who := "covered maritime law", what := "any other law designated as covered maritime law", scope := "this section", quote := "any other law designated in the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s30101 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30101»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30101», "a", some 0⟩, rules := [{ kind := .effect, who := "United States admiralty and maritime jurisdiction", what := "extends to injury or damage on land caused by vessel", quote := "extends to and includes cases of injury" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30101», "b", some 1⟩, rules := [{ kind := .procedure, who := "civil action under subsection (a)", what := "brought in rem or in personam under maritime rules", refs := [⟨UsLaw.Usc.T46.«s30101», "a", some 0⟩], quote := "brought in rem or in personam according" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30101», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30101», "c/1", some 3⟩, rules := [{ kind := .effect, who := "civil action against United States", what := "chapter 309 or 311 provides exclusive remedy", quote := "chapter 309 or 311 of this title" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30101», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "claimant", what := "not bring civil action until 6 months after written claim", refs := [⟨UsLaw.Usc.T46.«s30101», "c/1", some 3⟩], quote := "may not be brought until the expiration" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s30102 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30102»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30102», "a", some 0⟩, rules := [{ kind := .effect, who := "vessel owner, master, and vessel", what := "liable for injury to passenger or baggage damage", refs := [⟨UsLaw.Usc.T46.«s30102», "a/1", some 1⟩, ⟨UsLaw.Usc.T46.«s30102», "a/2", some 2⟩], quote := "liable for personal injury to a passenger" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30102», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30102», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30102», "b", some 3⟩, rules := [{ kind := .effect, who := "liability under this section", what := "not subject to limitation under chapter 305", quote := "not subject to limitation under chapter 305" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s30103 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30103»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30103», "", none⟩, rules := [{ kind := .right, who := "person", what := "bring civil action against master, mate, engineer, or pilot", refs := [⟨UsLaw.Usc.T46.«s30103», "1", some 0⟩, ⟨UsLaw.Usc.T46.«s30103», "2", some 1⟩], quote := "bring a civil action against a master" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30103», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30103», "2", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s30104 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30104»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30104», "a", some 0⟩, rules := [{ kind := .right, who := "injured seaman or personal representative", what := "bring civil action at law with jury trial against employer", quote := "elect to bring a civil action at law" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30104», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30104», "b/1", some 2⟩, rules := [{ kind := .definition, who := "seaman", what := "does not include aquaculture worker with available State workers' compensation", refs := [⟨UsLaw.Usc.T46.«s30104», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s30104», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T46.«s30104», "b/1/B", some 4⟩], quote := "term “seaman” does not include an individual" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30104», "b/1/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30104», "b/1/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30104», "b/2", some 5⟩, rules := [{ kind := .definition, who := "aquaculture worker", what := "individual employed in commercial aquaculture meeting mariner credential exceptions", refs := [⟨UsLaw.Usc.T46.«s7101», "c", some 7⟩, ⟨UsLaw.Usc.T46.«s30104», "b/2/A", some 6⟩, ⟨UsLaw.Usc.T46.«s30104», "b/2/B", some 10⟩, ⟨UsLaw.Usc.T46.«s30104», "b/2/C", some 11⟩], quote := "term “aquaculture worker” means an individual" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30104», "b/2/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30104», "b/2/A/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30104», "b/2/A/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30104», "b/2/A/iii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30104», "b/2/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30104», "b/2/C", some 11⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s30105 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30105»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30105», "a", some 0⟩, rules := [{ kind := .definition, who := "continental shelf", what := "has meaning in article I of 1958 Continental Shelf Convention", quote := "term “continental shelf” has the meaning" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30105», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not bring action for maintenance, cure, injury, or death", exc := ["c"], refs := [⟨UsLaw.Usc.T46.«s30105», "b/1", some 2⟩, ⟨UsLaw.Usc.T46.«s30105», "b/2", some 3⟩, ⟨UsLaw.Usc.T46.«s30105», "b/3", some 4⟩, ⟨UsLaw.Usc.T46.«s30105», "c", some 5⟩], quote := "may not be brought under a maritime law" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30105», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30105», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30105», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30105», "c", some 5⟩, rules := [{ kind := .exemption, who := "individual", what := "subsection (b) does not apply if foreign remedy unavailable", refs := [⟨UsLaw.Usc.T46.«s30105», "b", some 1⟩, ⟨UsLaw.Usc.T46.«s30105», "c/1", some 6⟩, ⟨UsLaw.Usc.T46.«s30105», "c/2", some 7⟩], quote := "Subsection (b) does not apply if" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30105», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30105», "c/2", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s30106 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30106»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30106», "", none⟩, rules := [{ kind := .procedure, who := "plaintiff", what := "bring maritime tort personal injury or death action within 3 years", quote := "must be brought within 3 years after" }] }],
+    worded := [none] }
+
+noncomputable def c_s30301 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30301»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30301», "", none⟩, rules := [{ kind := .effect, who := "chapter", what := "cited as Death on the High Seas Act", quote := "cited as the “Death on the High Seas Act”" }] }],
+    worded := [none] }
+
+noncomputable def c_s30302 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30302»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30302», "", none⟩, rules := [{ kind := .right, who := "decedent's personal representative", what := "bring admiralty civil action for wrongful death on high seas", quote := "personal representative of the decedent may bring" }] }],
+    worded := [none] }
+
+noncomputable def c_s30303 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30303»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30303», "", none⟩, rules := [{ kind := .effect, who := "recovery", what := "fair compensation for pecuniary loss, apportioned by court", quote := "fair compensation for the pecuniary loss sustained" }] }],
+    worded := [none] }
+
+noncomputable def c_s30304 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30304»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30304», "", none⟩, rules := [{ kind := .effect, who := "contributory negligence of decedent", what := "not bar recovery but reduces recovery proportionally", quote := "contributory negligence of the decedent is not" }] }],
+    worded := [none] }
+
+noncomputable def c_s30305 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30305»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30305», "", none⟩, rules := [{ kind := .procedure, who := "decedent's personal representative", what := "substituted as plaintiff in pending admiralty personal injury action", quote := "personal representative of the decedent may be substituted" }] }],
+    worded := [none] }
+
+noncomputable def c_s30306 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30306»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30306», "", none⟩, rules := [{ kind := .right, who := "plaintiff", what := "bring admiralty civil action under foreign wrongful death law", quote := "civil action in admiralty may be brought" }] }],
+    worded := [none] }
+
+noncomputable def c_s30307 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30307»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30307», "a", some 0⟩, rules := [{ kind := .definition, who := "nonpecuniary damages", what := "damages for loss of care, comfort, and companionship", quote := "term “nonpecuniary damages” means damages for" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30307», "b", some 1⟩, rules := [{ kind := .effect, who := "recovery", what := "nonpecuniary damages recoverable, punitive damages not recoverable", cond := ["commercial aviation accident beyond 12 nautical miles"], quote := "additional compensation is recoverable for nonpecuniary damages" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30307», "c", some 2⟩, rules := [{ kind := .exemption, who := "commercial aviation accident", what := "chapter does not apply if 12 nautical miles or less", quote := "This chapter does not apply if the death" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s30308 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30308»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30308», "a", some 0⟩, rules := [{ kind := .effect, who := "State law", what := "chapter does not affect State wrongful death recovery law", quote := "does not affect the law of a State" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30308», "b", some 1⟩, rules := [{ kind := .exemption, who := "Great Lakes or State waters", what := "chapter does not apply", quote := "does not apply to the Great Lakes" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s30501 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30501»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30501», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30501», "1", some 0⟩, rules := [{ kind := .definition, who := "covered small passenger vessel", what := "small passenger vessel meeting capacity limits or pre-1996 wooden vessel", refs := [⟨UsLaw.Usc.T46.«s2101», "", none⟩, ⟨UsLaw.Usc.T46.«s30501», "1/A", some 1⟩, ⟨UsLaw.Usc.T46.«s30501», "1/B", some 6⟩], quote := "term “covered small passenger vessel”" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30501», "1/A", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30501», "1/A/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30501», "1/A/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30501», "1/A/ii/I", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30501», "1/A/ii/II", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30501», "1/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30501», "2", some 7⟩, rules := [{ kind := .definition, who := "owner", what := "includes charterer manning, supplying, and navigating vessel at own expense", quote := "term “owner” includes a charterer that" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s30502 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30502»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30502», "a", some 0⟩, rules := [{ kind := .effect, who := "chapter", what := "applies to seagoing vessels and inland navigation vessels", exc := ["section 30521"], refs := [⟨UsLaw.Usc.T46.«s30521», "", none⟩], quote := "applies to seagoing vessels and vessels" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30502», "b", some 1⟩, rules := [{ kind := .exemption, who := "covered small passenger vessels", what := "chapter does not apply", exc := ["section 30526"], refs := [⟨UsLaw.Usc.T46.«s30526», "", none⟩], quote := "shall not apply to covered small passenger" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s30521 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30521»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30521», "a", some 0⟩, rules := [{ kind := .effect, who := "vessel owner and master", what := "not liable as carriers without written notice and bill entry", refs := [⟨UsLaw.Usc.T46.«s30521», "b", some 1⟩], quote := "owner and master of the vessel are not liable" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30521», "b", some 1⟩, rules := [{ kind := .effect, who := "items", what := "precious metals, jewelry, and high value small goods listed", refs := [⟨UsLaw.Usc.T46.«s30521», "a", some 0⟩], quote := "items referred to in subsection (a) are" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s30522 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30522»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30522», "", none⟩, rules := [{ kind := .effect, who := "vessel owner", what := "not liable for merchandise fire damage unless owner neglect", quote := "not liable for loss or damage to merchandise" }] }],
+    worded := [none] }
+
+noncomputable def c_s30523 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30523»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30523», "a", some 0⟩, rules := [{ kind := .effect, who := "vessel owner liability", what := "limited to value of vessel and pending freight", exc := ["[ref]"], refs := [⟨UsLaw.Usc.T46.«s30523», "b", some 1⟩], quote := "shall not exceed the value of the vessel" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30523», "b", some 1⟩, rules := [{ kind := .effect, who := "claims", what := "claims without owner privity or knowledge subject to limitation", refs := [⟨UsLaw.Usc.T46.«s30523», "a", some 0⟩], quote := "claims, debts, and liabilities subject to limitation" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30523», "c", some 2⟩, rules := [{ kind := .exemption, who := "wage claims", what := "subsection (a) does not apply", refs := [⟨UsLaw.Usc.T46.«s30523», "a", some 0⟩], quote := "does not apply to a claim for wages" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s30524 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30524»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30524», "a", some 0⟩, rules := [{ kind := .effect, who := "section", what := "applies only to seagoing vessels excluding listed vessel types", quote := "applies only to seagoing vessels, but" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30524», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel owner portion", what := "increased to $420 per ton if insufficient for injury/death", amt := "$420 times vessel tonnage", quote := "increased to $420 times the tonnage" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30524», "c", some 2⟩, rules := [{ kind := .effect, who := "vessel tonnage", what := "gross tonnage for self-propelled; documentation tonnage for sailing", refs := [⟨UsLaw.Usc.T46.«s30524», "b", some 1⟩], quote := "gross tonnage without deduction for engine room" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30524», "d", some 3⟩, rules := [{ kind := .effect, who := "limits of liability", what := "separate limits apply to claims arising on distinct occasions", quote := "Separate limits of liability apply to claims" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30524», "e", some 4⟩, rules := [{ kind := .effect, who := "master or agent privity", what := "imputed to owner for personal injury or death claims", quote := "imputed to the owner" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s30525 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30525»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30525», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30525», "1", some 0⟩, rules := [{ kind := .duty, who := "all claimants", what := "paid proportionally out of amount determined under referenced section", refs := [⟨UsLaw.Usc.T46.«s30523», "", none⟩, ⟨UsLaw.Usc.T46.«s30524», "", none⟩], quote := "paid in proportion to their respective losses" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30525», "2", some 1⟩, rules := [{ kind := .duty, who := "personal injury and death claimants", what := "paid additional amount proportionally out of additional determined amount", refs := [⟨UsLaw.Usc.T46.«s30523», "", none⟩, ⟨UsLaw.Usc.T46.«s30524», "", none⟩], quote := "paid an additional amount in proportion to" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s30526 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30526»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30526», "a", some 0⟩, rules := [{ kind := .effect, who := "/us/usc/t46/s30526", what := "section applies only to seagoing vessels", exc := ["vessel is listed excluded vessel type"], quote := "applies only to seagoing vessels" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30526», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30526», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "owner, master, manager, or agent", what := "not limit period for giving notice or filing claim", amt := "min 6 months or 2 years", scope := "transporting passengers or property between US and foreign ports", quote := "may not limit by regulation, contract" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30526», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "owner, master, manager, or agent", what := "not limit period for bringing civil action", amt := "min 1 year or 2 years", scope := "transporting passengers or property between US and foreign ports", quote := "may not limit by regulation, contract" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30526», "c", some 4⟩, rules := [{ kind := .effect, who := "claimant", what := "failure to give notice is not a bar to recovery", cond := ["knowledge without prejudice", "satisfactory reason", "owner fails to object"], refs := [⟨UsLaw.Usc.T46.«s30526», "c/1", some 5⟩, ⟨UsLaw.Usc.T46.«s30526», "c/2", some 6⟩, ⟨UsLaw.Usc.T46.«s30526», "c/3", some 7⟩], quote := "failure to give the notice is not" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30526», "c/1", some 5⟩, rules := [{ kind := .effect, who := "claimant", what := "failure to give notice does not bar recovery", cond := ["owner had knowledge and suffered no prejudice"], quote := "owner, master, or agent of the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30526», "c/2", some 6⟩, rules := [{ kind := .effect, who := "claimant", what := "failure to give notice does not bar recovery", cond := ["satisfactory reason notice could not be given"], quote := "satisfactory reason why the notice could" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30526», "c/3", some 7⟩, rules := [{ kind := .effect, who := "claimant", what := "failure to give notice does not bar recovery", cond := ["owner fails to object to failure"], quote := "fails to object to the failure" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30526», "d", some 8⟩, rules := [{ kind := .effect, who := "claimant", what := "period for giving notice is tolled", cond := ["claimant minor or incompetent, or wrongful death"], when := "earlier of representative appointed or 3 years", refs := [⟨UsLaw.Usc.T46.«s30526», "d/1", some 9⟩, ⟨UsLaw.Usc.T46.«s30526», "d/2", some 10⟩], quote := "any period provided by a contract" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30526», "d/1", some 9⟩, rules := [{ kind := .effect, who := "claimant", what := "notice period tolled until representative appointed", cond := ["representative appointed within 3 years"], quote := "date a legal representative is appointed" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30526», "d/2", some 10⟩, rules := [{ kind := .effect, who := "claimant", what := "notice period tolled until 3 years after event", cond := ["no representative appointed within 3 years"], quote := "3 years after the injury or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s30527 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30527»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30527», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30527», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30527», "a/1/A", some 2⟩, rules := [{ kind := .prohibition, who := "owner, master, manager, or agent", what := "not limit liability for negligence causing injury or death", scope := "transporting passengers between US or foreign ports", quote := "may not include in a regulation" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30527», "a/1/B", some 3⟩, rules := [{ kind := .prohibition, who := "owner, master, manager, or agent", what := "not limit right to trial by court", scope := "transporting passengers between US or foreign ports", quote := "right of a claimant for personal" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30527», "a/2", some 4⟩, rules := [{ kind := .effect, who := "provision", what := "provision described in paragraph (1) is void", refs := [⟨UsLaw.Usc.T46.«s30527», "a/1", some 1⟩], quote := "described in paragraph (1) is void" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30527», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30527», "b/1", some 6⟩, rules := [{ kind := .exemption, who := "owner, master, manager, agent, operator, crewmember", what := "may relieve liability for emotional distress", exc := ["result of physical injury, risk, or intentional"], refs := [⟨UsLaw.Usc.T46.«s30527», "b/1/A", some 7⟩, ⟨UsLaw.Usc.T46.«s30527», "b/1/B", some 8⟩, ⟨UsLaw.Usc.T46.«s30527», "b/1/C", some 9⟩], quote := "does not prohibit a provision in" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30527», "b/1/A", some 7⟩, rules := [{ kind := .effect, who := "claimant", what := "emotional distress liability not relieved", cond := ["result of physical injury caused by negligence"], quote := "result of physical injury to the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30527», "b/1/B", some 8⟩, rules := [{ kind := .effect, who := "claimant", what := "emotional distress liability not relieved", cond := ["result of actual risk caused by negligence"], quote := "result of the claimant having been" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30527», "b/1/C", some 9⟩, rules := [{ kind := .effect, who := "claimant", what := "emotional distress liability not relieved", cond := ["intentionally inflicted"], quote := "intentionally inflicted by a crewmember" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30527», "b/2", some 10⟩, rules := [{ kind := .effect, who := "owner, master, manager, agent, operator, crewmember", what := "subsection does not limit liability for sexual offenses", refs := [⟨UsLaw.Usc.T46.«s30527», "b", some 5⟩], quote := "does not limit the liability of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s30528 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30528»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30528», "", none⟩, rules := [{ kind := .right, who := "owner, operator, or employer", what := "rely on statutory limitations of liability applicable to provider", cond := ["claimed vicariously liable for shoreside medical malpractice"], quote := "entitled to rely on any statutory" }] }],
+    worded := [none] }
+
+noncomputable def c_s30529 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30529»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30529», "a", some 0⟩, rules := [{ kind := .permission, who := "owner of a vessel", what := "bring civil action for limitation of liability", when := "within 6 months after written notice", quote := "may bring a civil action in" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30529», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30529», "b/1", some 2⟩, rules := [{ kind := .duty, who := "owner of a vessel", what := "deposit vessel value, freight, and security with court", when := "when action is brought", refs := [⟨UsLaw.Usc.T46.«s30529», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T46.«s30529», "b/1/B", some 4⟩], quote := "deposit with the court, for the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30529», "b/1/A", some 3⟩, rules := [{ kind := .duty, who := "owner of a vessel", what := "deposit value of interest and pending freight", quote := "equal to the value of the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30529», "b/1/B", some 4⟩, rules := [{ kind := .duty, who := "owner of a vessel", what := "deposit amount court fixes as necessary", quote := "amount, or approved security, that the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30529», "b/2", some 5⟩, rules := [{ kind := .duty, who := "owner of a vessel", what := "transfer interest, freight, and security to trustee", when := "when action is brought", refs := [⟨UsLaw.Usc.T46.«s30529», "b/2/A", some 6⟩, ⟨UsLaw.Usc.T46.«s30529», "b/2/B", some 7⟩], quote := "transfer to a trustee appointed by" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30529», "b/2/A", some 6⟩, rules := [{ kind := .duty, who := "owner of a vessel", what := "transfer interest in vessel and pending freight", quote := "owner’s interest in the vessel and" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30529», "b/2/B", some 7⟩, rules := [{ kind := .duty, who := "owner of a vessel", what := "transfer amount court fixes as necessary", quote := "amount, or approved security, that the" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30529», "c", some 8⟩, rules := [{ kind := .effect, who := "owner of a vessel", what := "all claims and proceedings against owner cease", when := "action brought and subsection (b) complied with", refs := [⟨UsLaw.Usc.T46.«s30529», "b", some 1⟩], quote := "all claims and proceedings against the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s30530 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30530»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30530», "", none⟩, rules := [{ kind := .effect, who := "individual", what := "chapter does not affect liability as master, officer, seaman", quote := "does not affect the liability of" }] }],
+    worded := [none] }
+
+noncomputable def c_s30701 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30701»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30701», "", none⟩, rules := [{ kind := .definition, who := "carrier", what := "owner, manager, charterer, agent, or master", quote := "“carrier” means the owner, manager, charterer" }] }],
+    worded := [none] }
+
+noncomputable def c_s30702 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30702»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30702», "a", some 0⟩, rules := [{ kind := .effect, who := "/us/usc/t46/s30702", what := "chapter applies to carriage of goods to or from US", quote := "chapter applies to a carrier engaged" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30702», "b", some 1⟩, rules := [{ kind := .exemption, who := "/us/usc/t46/s30702", what := "sections 30703 and 30704 do not apply to live animals", refs := [⟨UsLaw.Usc.T46.«s30703», "", none⟩, ⟨UsLaw.Usc.T46.«s30704», "", none⟩], quote := "do not apply to the carriage" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s30703 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30703»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30703», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "issue bill of lading or shipping document", cond := ["on demand of shipper"], quote := "carrier shall issue a bill of" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30703», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T46.«s30703», "b/1", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "include marks identifying goods in bill of lading", quote := "marks necessary to identify the goods" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30703», "b/2", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "include package count, quantity, weight, and weight source", quote := "number of packages, or the quantity" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30703», "b/3", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "include apparent condition of goods in bill of lading", quote := "apparent condition of the goods" }] },
+      { loc := ⟨UsLaw.Usc.T46.«s30703», "c", some 5⟩, rules := [{ kind := .effect, who := "bill of lading or shipping document", what := "prima facie evidence of receipt of goods described", quote := "prima facie evidence of receipt of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s30704 : Coverage :=
+  { sec := UsLaw.Usc.T46.«s30704»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T46.«s30704», "", none⟩, rules := [{ kind := .prohibition, who := "carrier", what := "not insert provision avoiding negligence liability in bill of lading", quote := "may not insert in a bill" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s12134, c_s12135, c_s12136, c_s12137, c_s12138, c_s12139, c_s12140, c_s12151, c_s12152, c_s12301, c_s12302, c_s12303, c_s12304, c_s12305, c_s12306, c_s12307, c_s12308, c_s12309, c_s12501, c_s12502, c_s12503, c_s12504, c_s12505, c_s12506, c_s12507, c_s13101, c_s13102, c_s13103, c_s13104, c_s13105, c_s13106, c_s13107, c_s13108, c_s13109, c_s14101, c_s14103, c_s14104, c_s14301, c_s14302, c_s14303, c_s14304, c_s14305, c_s14306, c_s14307, c_s14501, c_s14502, c_s14503, c_s14504, c_s14511, c_s14512, c_s14513, c_s14514, c_s14521, c_s14522, c_s14701, c_s14702, c_s15101, c_s15102, c_s15103, c_s15104, c_s15105, c_s15106, c_s15107, c_s15108, c_s15109, c_s2101, c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2109, c_s2110, c_s2111, c_s2112, c_s2113, c_s2114, c_s2115, c_s2116, c_s2117, c_s2118, c_s2301, c_s2302, c_s2303, c_s2303a, c_s2304, c_s2305, c_s2306, c_s301, c_s30101, c_s30102, c_s30103, c_s30104, c_s30105, c_s30106, c_s30301, c_s30302, c_s30303, c_s30304, c_s30305, c_s30306, c_s30307, c_s30308, c_s30501, c_s30502, c_s30521, c_s30522, c_s30523, c_s30524, c_s30525, c_s30526, c_s30527, c_s30528, c_s30529, c_s30530, c_s30701, c_s30702, c_s30703, c_s30704]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s3708, c_s3709, c_s3710, c_s3711, c_s3712, c_s3713, c_s3714, c_s3715, c_s3716, c_s3717, c_s3718, c_s3719, c_s4101, c_s4102, c_s4103, c_s4105, c_s4106, c_s4301, c_s4302, c_s4303, c_s4304, c_s4305, c_s4306, c_s4307, c_s4308, c_s4309, c_s4310, c_s4311, c_s4312, c_s4501, c_s4502, c_s4503].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s4504, c_s4505, c_s4506, c_s4507, c_s4701, c_s4702, c_s4703, c_s4704, c_s4705, c_s4710, c_s4711, c_s4712, c_s4901, c_s501, c_s502, c_s503, c_s504, c_s505, c_s5101, c_s5102, c_s5103, c_s5104, c_s5105, c_s5106, c_s5107, c_s5108, c_s5109, c_s5110, c_s5111, c_s5112, c_s5113, c_s5114, c_s5116, c_s6101, c_s6102, c_s6103, c_s6104, c_s6301, c_s6302, c_s6303, c_s6304, c_s6305, c_s6306, c_s6307, c_s6308].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s6309, c_s7101, c_s7102, c_s7103, c_s7104, c_s7105, c_s7106, c_s7107, c_s7108, c_s7109, c_s7110, c_s7111, c_s7112, c_s7113, c_s7114, c_s7116, c_s7301, c_s7302, c_s7303, c_s7304, c_s7305, c_s7306, c_s7307, c_s7308, c_s7309, c_s7310, c_s7311, c_s7311a, c_s7312, c_s7313, c_s7315, c_s7316, c_s7317, c_s7318, c_s7319, c_s7501, c_s7502, c_s7503, c_s7504, c_s7505, c_s7506, c_s7507, c_s7508].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s12134, c_s12135, c_s12136, c_s12137, c_s12138, c_s12139, c_s12140, c_s12151, c_s12152, c_s12301, c_s12302, c_s12303, c_s12304, c_s12305, c_s12306, c_s12307, c_s12308, c_s12309, c_s12501, c_s12502, c_s12503, c_s12504, c_s12505, c_s12506, c_s12507, c_s13101, c_s13102, c_s13103, c_s13104, c_s13105, c_s13106, c_s13107, c_s13108, c_s13109, c_s14101, c_s14103, c_s14104, c_s14301, c_s14302, c_s14303, c_s14304, c_s14305, c_s14306, c_s14307, c_s14501, c_s14502, c_s14503, c_s14504, c_s14511, c_s14512, c_s14513].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s14514, c_s14521, c_s14522, c_s14701, c_s14702, c_s15101, c_s15102, c_s15103, c_s15104, c_s15105, c_s15106, c_s15107, c_s15108, c_s15109, c_s2101].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s2102, c_s2103, c_s2104, c_s2105, c_s2106, c_s2107, c_s2109, c_s2110, c_s2111, c_s2112, c_s2113, c_s2114, c_s2115, c_s2116, c_s2117, c_s2118, c_s2301, c_s2302, c_s2303, c_s2303a, c_s2304, c_s2305, c_s2306, c_s301, c_s30101, c_s30102, c_s30103, c_s30104, c_s30105, c_s30106, c_s30301, c_s30302, c_s30303, c_s30304, c_s30305, c_s30306, c_s30307, c_s30308, c_s30501, c_s30502, c_s30521, c_s30522, c_s30523, c_s30524, c_s30525, c_s30526, c_s30527, c_s30528, c_s30529, c_s30530, c_s30701, c_s30702, c_s30703, c_s30704].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T46.N1

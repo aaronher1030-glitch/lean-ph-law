@@ -1,13 +1,61 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T15.S0
-import UsLaw.Usc.T28.S2
 import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T7.S3
+import UsLaw.Usc.T7.S2
+import UsLaw.Usc.T7.S5
 import UsLaw.Usc.T7.S6
 
 namespace UsLaw.Rules.Usc.T7.N13
 open UsLaw
+
+noncomputable def c_s3179 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s3179»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish research, demonstration, and technical assistance healthy food program", quote := "Secretary, in consultation with the Secretary of" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify and assess impacts of food presentation strategies", quote := "identify and assess the impacts of specific" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "demonstrate and evaluate behavioral economics-related dietary interventions", quote := "demonstrate and rigorously evaluate behavioral economics-related" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "encourage adoption of effective strategies through technical assistance", quote := "encourage adoption of the most effective strategies" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "c", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "award contracts, cooperative agreements, or grants", refs := [⟨UsLaw.Usc.T7.«s3179», "a", some 0⟩, ⟨UsLaw.Usc.T7.«s3179», "c/1", some 6⟩, ⟨UsLaw.Usc.T7.«s3179», "c/2", some 7⟩], quote := "In carrying out the program under subsection" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "d", some 8⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit application to Secretary to be eligible for funding", quote := "submit to the Secretary an application at" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "e", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "coordinate funding solicitations and evaluations with Food and Nutrition Service", quote := "solicitation and evaluation of contracts, cooperative agreements" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "f", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit annual report on program operations and evaluations", when := "not later than 90 days after fiscal year end", refs := [⟨UsLaw.Usc.T7.«s3179», "f/1", some 11⟩, ⟨UsLaw.Usc.T7.«s3179», "f/2", some 12⟩, ⟨UsLaw.Usc.T7.«s3179», "f/3", some 13⟩], quote := "Not later than 90 days after" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "f/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "f/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "f/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "g", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "g/1", some 15⟩, rules := [{ kind := .appropriation, who := "program", what := "authorized necessary sums for fiscal years 2011 through 2015", when := "fiscal years 2011 through 2015", quote := "authorized to be appropriated to carry out" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s3179», "g/2", some 16⟩, rules := [{ kind := .permission, who := "Secretary", what := "use up to 5 percent of funds for administrative expenses", amt := "5%", refs := [⟨UsLaw.Usc.T7.«s3179», "g/1", some 15⟩], quote := "may use up to 5 percent" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s3191 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s3191»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s3191», "a", some 0⟩, rules := [{ kind := .purpose, who := "subchapter", what := "purposes to improve animal health, productivity, and disease control", refs := [⟨UsLaw.Usc.T7.«s3191», "a/1", some 1⟩, ⟨UsLaw.Usc.T7.«s3191», "a/2", some 2⟩, ⟨UsLaw.Usc.T7.«s3191», "a/3", some 3⟩, ⟨UsLaw.Usc.T7.«s3191», "a/4", some 4⟩, ⟨UsLaw.Usc.T7.«s3191», "a/5", some 5⟩, ⟨UsLaw.Usc.T7.«s3191», "a/6", some 6⟩, ⟨UsLaw.Usc.T7.«s3191», "a/7", some 7⟩, ⟨UsLaw.Usc.T7.«s3191», "a/8", some 8⟩, ⟨UsLaw.Usc.T7.«s3191», "a/9", some 9⟩], quote := "purposes of this subchapter are to" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s3191», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3191», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3191», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3191», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3191», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3191», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3191», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3191», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3191», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3191», "b", some 10⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on animal health research coordination and veterinary institutions", refs := [⟨UsLaw.Usc.T7.«s3191», "b/1", some 11⟩, ⟨UsLaw.Usc.T7.«s3191», "b/2", some 12⟩], quote := "Congress finds that" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s3191», "b/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3191», "b/2", some 12⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s3192 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s3192»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s3192», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s3192», "1", some 0⟩, rules := [{ kind := .definition, who := "eligible institution", what := "accredited veterinary school or college, or State agricultural experiment station", quote := "“eligible institution” means an accredited school" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s3192», "2", some 1⟩, rules := [{ kind := .definition, who := "dean", what := "dean of an accredited school or college of veterinary medicine", quote := "“dean” means the dean of an accredited" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s3192», "3", some 2⟩, rules := [{ kind := .definition, who := "director", what := "director of a State agricultural experiment station eligible institution", quote := "“director” means the director of a State" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s3192», "4", some 3⟩, rules := [{ kind := .definition, who := "animal health research capacity", what := "capacity of eligible institution to conduct research, determined by Secretary", quote := "“animal health research capacity” means the capacity" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
 
 noncomputable def c_s3193 : Coverage :=
   { sec := UsLaw.Usc.T7.«s3193»,
@@ -139,6 +187,18 @@ noncomputable def c_s3202 : Coverage :=
       { loc := ⟨UsLaw.Usc.T7.«s3202», "b", some 9⟩, rules := [{ kind := .effect, who := "Secretary", what := "apply specified statutory provisions to grants under this section", quote := "shall apply with respect to the" }] },
       { loc := ⟨UsLaw.Usc.T7.«s3202», "c", some 10⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized appropriations for each of fiscal years 2008 through 2012", when := "FY 2008 through 2012", quote := "authorized to be appropriated such sums" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s321 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s321»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s321», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "properly administer this subchapter", quote := "Secretary of Agriculture is charged with" }] }],
+    worded := [none] }
+
+noncomputable def c_s322 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s322»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s322», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "annually appropriate $50,000 to each State and Territory", amt := "$50,000", quote := "annually appropriated, out of any money" }] }],
+    worded := [none] }
 
 noncomputable def c_s3221 : Coverage :=
   { sec := UsLaw.Usc.T7.«s3221»,
@@ -347,6 +407,18 @@ noncomputable def c_s3223 : Coverage :=
       { loc := ⟨UsLaw.Usc.T7.«s3223», "f", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "promulgate rules and regulations necessary to carry out section", quote := "Secretary may promulgate such rules and" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
+noncomputable def c_s323 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s323»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s323», "", none⟩, rules := [{ kind := .prohibition, who := "Secretary of Agriculture", what := "pay money to college making racial distinctions", exc := ["separate colleges established and equitably funded"], quote := "No money shall be paid out" }] }],
+    worded := [none] }
+
+noncomputable def c_s324 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s324»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s324», "", none⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "annually pay appropriated sums by October 31", when := "on or before October 31 annually", quote := "annually paid on or before the" }] }],
+    worded := [none] }
+
 noncomputable def c_s3241 : Coverage :=
   { sec := UsLaw.Usc.T7.«s3241»,
     items := [
@@ -402,6 +474,38 @@ noncomputable def c_s3243 : Coverage :=
       { loc := ⟨UsLaw.Usc.T7.«s3243», "e/1/B", some 37⟩, rules := [{ kind := .duty, who := "Secretary", what := "award competitive grants for training Hispanic agricultural workers and youth", quote := "award competitive grants to Hispanic-serving agricultural" }] },
       { loc := ⟨UsLaw.Usc.T7.«s3243», "e/2", some 38⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize necessary sums for competitive grants", when := "fiscal year 2008 and each fiscal year thereafter", quote := "authorized to be appropriated to the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s325 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s325»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s325», "", none⟩, rules := [{ kind := .duty, who := "State or Territory", what := "replace diminished, lost, or misapplied funds", cond := ["funds diminished, lost, or misapplied"], quote := "replaced by the State or Territory" }] }],
+    worded := [none] }
+
+noncomputable def c_s326 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s326»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s326», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "certify State entitlement to Treasury by October 1", when := "on or before October 1 annually", quote := "ascertain and certify to the Secretary" }] }],
+    worded := [none] }
+
+noncomputable def c_s326a : Coverage :=
+  { sec := UsLaw.Usc.T7.«s326a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s326a», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "annually appropriate funds for specified territories", quote := "There is appropriated annually, out of" }] }],
+    worded := [none] }
+
+noncomputable def c_s328 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s328»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s328», "", none⟩, rules := [{ kind := .power, who := "Congress", what := "amend, suspend, or repeal provisions of this subchapter", quote := "Congress may at any time amend" }] }],
+    worded := [none] }
+
+noncomputable def c_s329 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s329»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s329», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s329», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize $8,250,000 annually for agricultural colleges", amt := "$8,250,000", quote := "thereafter, $8,250,000; and" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s329», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize $4,380,000 annually distributed by population", amt := "$4,380,000", quote := "thereafter, $4,380,000.The sums appropriated" }] }],
+    worded := [none, some 0, some 1] }
 
 noncomputable def c_s3291 : Coverage :=
   { sec := UsLaw.Usc.T7.«s3291»,
@@ -567,6 +671,12 @@ noncomputable def c_s3295 : Coverage :=
       { loc := ⟨UsLaw.Usc.T7.«s3295», "g/1", some 12⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorized to carry out section", when := "fiscal years 2019 through 2023", amt := "$5,000,000 per year", quote := "authorized to be appropriated $5,000,000 to" }] },
       { loc := ⟨UsLaw.Usc.T7.«s3295», "g/2", some 13⟩, rules := [{ kind := .effect, who := "Congress", what := "funds made available remain available until expended", quote := "remain available until expended." }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s331 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s331»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s331», "", none⟩, rules := [{ kind := .permission, who := "States, Puerto Rico, Virgin Islands, and Guam", what := "withhold Federal funds for retirement contributions", exc := ["employee subject to civil service retirement"], quote := "authorized, notwithstanding any contrary provisions" }] }],
+    worded := [none] }
 
 noncomputable def c_s3310 : Coverage :=
   { sec := UsLaw.Usc.T7.«s3310»,
@@ -1210,6 +1320,12 @@ noncomputable def c_s3409 : Coverage :=
         { kind := .power, who := "district court", what := "remand proceedings to Secretary with directions", cond := ["ruling determined not in accordance with law"], refs := [⟨UsLaw.Usc.T7.«s3409», "a", some 0⟩, ⟨UsLaw.Usc.T7.«s3409», "b", some 1⟩], quote := "court determines that such ruling is" }] }],
     worded := [some 0, some 1] }
 
+noncomputable def c_s341 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s341»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s341», "", none⟩, rules := [{ kind := .definition, who := "solar energy", what := "energy derived from non-fossil sources under designated Act", quote := "“solar energy” means energy derived" }] }],
+    worded := [none] }
+
 noncomputable def c_s3410 : Coverage :=
   { sec := UsLaw.Usc.T7.«s3410»,
     items := [
@@ -1276,6 +1392,118 @@ noncomputable def c_s3417 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T7.«s3417», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations to carry out chapter", quote := "authorized to be appropriated out of any" },
         { kind := .prohibition, who := "Council", what := "use appropriated funds for expenses administering order provisions", quote := "shall not be available for payment" }] }],
+    worded := [none] }
+
+noncomputable def c_s342 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s342»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s342», "", none⟩, rules := [{ kind := .definition, who := "Cooperative agricultural extension work", what := "development of practical applications and imparting agricultural information", quote := "Cooperative agricultural extension work shall consist" }] }],
+    worded := [none] }
+
+noncomputable def c_s343 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s343»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s343», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for cooperative extension work", quote := "There are authorized to be appropriated" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "b/1", some 2⟩, rules := [{ kind := .right, who := "State and Secretary of Agriculture", what := "receive annual sum equal to 1962 funds", quote := "shall be entitled to receive annually" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "b/2", some 3⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize $100,000 annually for Virgin Islands, Guam, and Northern Mariana Islands", amt := "$100,000", quote := "authorized to be appropriated for the" },
+        { kind := .prohibition, who := "Federal Government", what := "pay Virgin Islands and Guam exceeding budgeted amount", exc := ["fiscal years ending June 30, 1971, and June 30, 1972"], quote := "shall not exceed during any fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "b/3", some 4⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize necessary sums for 1994 Institutions", quote := "authorized to be appropriated for the fiscal" },
+        { kind := .power, who := "Secretary of Agriculture", what := "develop competitive application process and pay 1994 Institutions", quote := "distributed on the basis of a" },
+        { kind := .permission, who := "1994 Institutions", what := "administer funds through cooperative agreements with eligible colleges", quote := "may be administered by the 1994" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "b/4/A", some 6⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize necessary sums for Hispanic-serving agricultural colleges and universities", when := "fiscal year 2008 and thereafter", quote := "authorized to be appropriated to the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "b/4/B", some 7⟩, rules := [{ kind := .effect, who := "amounts", what := "remain in addition to other amounts under section", quote := "shall be in addition to any" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "b/4/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "b/4/C/i", some 9⟩, rules := [{ kind := .procedure, who := "Secretary of Agriculture", what := "distribute funds through competitive application process", quote := "distributed on the basis of a" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "b/4/C/ii", some 10⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "pay funds to First Morrill Act State institutions", quote := "paid by the Secretary to the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "b/4/C/iii", some 11⟩, rules := [{ kind := .procedure, who := "State institutions", what := "administer funds through cooperative agreements with Hispanic-serving colleges", quote := "administered by State institutions through cooperative" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "c/1", some 13⟩, rules := [{ kind := .effect, who := "Secretary of Agriculture", what := "receive 4 percent allotment for administrative and coordination services", amt := "4%", quote := "Four per centum of the sum" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "c/2", some 14⟩, rules := [{ kind := .effect, who := "several States", what := "receive remaining appropriation based on equal, rural, and farm proportions", quote := "Of the remainder so appropriated for" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "d", some 15⟩, rules := [{ kind := .right, who := "Secretary of Agriculture", what := "receive additional amounts determined by Congress", quote := "shall receive such additional amounts as" },
+        { kind := .permission, who := "eligible college or university", what := "compete for and receive funds directly from Secretary", quote := "may compete for and receive funds" },
+        { kind := .permission, who := "1994 Institution", what := "compete for and receive funds directly for CYFAR and FRTEP", quote := "may compete for and receive funds" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "e", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "e/1", some 17⟩, rules := [{ kind := .prohibition, who := "Secretary of Agriculture", what := "allot or pay State funds exceeding non-Federal matching amount", exc := ["/us/usc/t7/s343/e/4", "/us/usc/t7/s343/f"], quote := "no allotment shall be made to" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "e/2", some 18⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "withhold shortfall if State fails matching requirement", refs := [⟨UsLaw.Usc.T7.«s343», "e/1", some 17⟩, ⟨UsLaw.Usc.T7.«s343», "e/2/A", some 19⟩, ⟨UsLaw.Usc.T7.«s343», "e/2/B", some 20⟩], quote := "shall withhold from payment to the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "e/2/A", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "e/2/B", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "e/3", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "e/3/A", some 22⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "reapportion withheld amounts among qualifying States", refs := [⟨UsLaw.Usc.T7.«s343», "e/2", some 18⟩], quote := "shall reapportion amounts withheld under paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "e/3/B", some 23⟩, rules := [{ kind := .effect, who := "reapportioned funds", what := "subject to matching requirement", refs := [⟨UsLaw.Usc.T7.«s343», "e/1", some 17⟩], quote := "subject to the matching requirement specified" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "e/4", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "e/4/A", some 25⟩, rules := [{ kind := .duty, who := "Puerto Rico, Guam, and Virgin Islands", what := "provide non-Federal matching funds of at least 50 percent", when := "beginning fiscal year 2003", amt := ">= 50%", quote := "shall provide matching funds from non-Federal" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "e/4/B", some 26⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "waive matching requirement for insular area", cond := ["government unlikely to meet requirement"], refs := [⟨UsLaw.Usc.T7.«s343», "e/4/A", some 25⟩], quote := "may waive the matching fund requirement" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "f", some 27⟩, rules := [{ kind := .exemption, who := "1994 Institution and Hispanic-serving agricultural colleges and universities", what := "exempt from matching requirement", refs := [⟨UsLaw.Usc.T7.«s343», "b/3", some 4⟩, ⟨UsLaw.Usc.T7.«s343», "b/4", some 5⟩], quote := "There shall be no matching requirement" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "g/1", some 29⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "conduct programs and enter cost-sharing cooperative agreements", quote := "may conduct educational, instructional, demonstration, and" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "g/2", some 30⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "receive private contributions and provide matching funds up to 50 percent", amt := "<= 50%", quote := "may receive contributions under this subsection" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "h", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "h/1", some 32⟩, rules := [{ kind := .duty, who := "States", what := "expend applicable percentage of formula funds on multistate activities", refs := [⟨UsLaw.Usc.T7.«s343», "h/2", some 33⟩], quote := "shall be expended by States for" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "h/2", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "h/2/A", some 34⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "determine State percentage of 1997 formula funds expended on multistate activities", quote := "shall determine the percentage that the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "h/2/B", some 35⟩, rules := [{ kind := .duty, who := "State", what := "expend required percentage on multistate activities", when := "fiscal year 2000 and thereafter", refs := [⟨UsLaw.Usc.T7.«s343», "h/2/B/i", some 36⟩, ⟨UsLaw.Usc.T7.«s343», "h/2/B/ii", some 37⟩], quote := "State shall expend for the fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "h/2/B/i", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "h/2/B/ii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "h/2/C", some 38⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "reduce minimum required multistate activity percentage", cond := ["hardship, infeasibility, or circumstances beyond control"], refs := [⟨UsLaw.Usc.T7.«s343», "h/2/B", some 35⟩], quote := "may reduce the minimum percentage required" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "h/3", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "h/3/A", some 40⟩, rules := [{ kind := .exemption, who := "matching funds", what := "exempt from multistate activity expenditure requirements", scope := "/us/usc/t7/s343/h", quote := "This subsection does not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "h/3/B", some 41⟩, rules := [{ kind := .exemption, who := "1994 Institution funds", what := "exempt from multistate activity expenditure requirements", scope := "/us/usc/t7/s343/h", quote := "This subsection does not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "h/3/C", some 42⟩, rules := [{ kind := .exemption, who := "Puerto Rico, Virgin Islands, or Guam funds", what := "exempt from multistate activity expenditure requirements", scope := "/us/usc/t7/s343/h", quote := "This subsection does not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "i", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "i/1", some 44⟩, rules := [{ kind := .duty, who := "extension activity under subsection (h)", what := "undergo merit review", when := "effective October 1, 1999", refs := [⟨UsLaw.Usc.T7.«s343», "h", some 31⟩], quote := "shall be subject to merit review" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "i/2", some 45⟩, rules := [{ kind := .effect, who := "extension activity with merit review", what := "deemed to satisfy separate review requirements", refs := [⟨UsLaw.Usc.T7.«s343», "i/1", some 44⟩], quote := "shall be considered to have satisfied" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s343», "j", some 46⟩, rules := [{ kind := .effect, who := "amounts made available", what := "subject to research and extension integration requirements", quote := "shall apply to amounts made available" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46] }
+
+noncomputable def c_s344 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s344»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s344», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "ascertain annually each State's entitlement and amount", when := "on or about October 1", quote := "shall ascertain as to each State" },
+        { kind := .duty, who := "proper officials of each college", what := "submit work plans for approval by Secretary", quote := "plans for the work to be" },
+        { kind := .duty, who := "Secretary of Agriculture", what := "ensure colleges have conflict of interest guidelines", quote := "Secretary shall ensure that each college" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s344», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "pay State entitlement in equal quarterly payments", when := "in or about July, October, January, April", quote := "shall be paid in equal quarterly" },
+        { kind := .duty, who := "authorized State officer", what := "report previous fiscal year receipts and disbursements", when := "on or about April 1", quote := "shall be required to report to" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s344», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s344», "c/1", some 3⟩, rules := [{ kind := .duty, who := "extension plan of work", what := "contain summary of planned projects using formula funds", quote := "A summary of planned projects or" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s344», "c/2", some 4⟩, rules := [{ kind := .duty, who := "extension plan of work", what := "describe manner of meeting statutory requirements", quote := "A description of the manner in" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s344», "c/3", some 5⟩, rules := [{ kind := .duty, who := "extension plan of work", what := "describe manner of meeting statutory requirements", quote := "A description of the manner in" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s344», "c/4", some 6⟩, rules := [{ kind := .duty, who := "extension plan of work", what := "describe matching funds provided for previous fiscal year", quote := "A description of matching funds provided" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s344», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s344», "d/1", some 8⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "develop protocols to evaluate multistate, multi-institutional, and joint activities", quote := "shall develop protocols to be used" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s344», "d/2", some 9⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "develop protocols in consultation with Advisory Board and land-grant colleges", refs := [⟨UsLaw.Usc.T7.«s344», "d/1", some 8⟩], quote := "shall develop the protocols in consultation" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s344», "e", some 10⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "consider plan of work as satisfying other Federal reporting requirements", refs := [⟨UsLaw.Usc.T7.«s344», "a", some 0⟩], quote := "shall consider a plan of work" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s345 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s345»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s345», "", none⟩, rules := [{ kind := .duty, who := "State", what := "replace diminished, lost, or misapplied extension moneys", quote := "it shall be replaced by said" },
+        { kind := .prohibition, who := "Federal Government", what := "apportion or pay subsequent appropriations to State until replaced", quote := "until so replaced no subsequent appropriation" },
+        { kind := .prohibition, who := "any person", what := "apply extension moneys to land, buildings, or unauthorized college teaching", quote := "No portion of said moneys shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s347a : Coverage :=
+  { sec := UsLaw.Usc.T7.«s347a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s347a», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "state findings regarding disadvantaged agricultural areas", quote := "The Congress finds that there exists" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s347a», "b", some 1⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize necessary appropriations for special needs payments to States", quote := "there are authorized to be appropriated" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s347a», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "find substantial disadvantaged farms and provide specified assistance", quote := "Secretary shall find that it has" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s347a», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Secretary of Agriculture", what := "allot more than 10 percent of available sums to one State", amt := "<= 10%", quote := "No more than 10 per centum" },
+        { kind := .duty, who := "Secretary of Agriculture", what := "use project proposals and work plans to allocate funds", quote := "The Secretary shall use project proposals" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s347a», "e", some 4⟩, rules := [{ kind := .effect, who := "appropriated sums", what := "be in addition to other subchapter appropriations", quote := "shall be in addition to, and" },
+        { kind := .prohibition, who := "Congress", what := "authorize annual appropriation exceeding 10 percent of other subchapter sums", amt := "<= 10%", quote := "shall not exceed a sum in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s348 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s348»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s348», "", none⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "make rules and regulations for subchapter", quote := "authorized to make such rules and" }] }],
+    worded := [none] }
+
+noncomputable def c_s349 : Coverage :=
+  { sec := UsLaw.Usc.T7.«s349»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s349», "", none⟩, rules := [{ kind := .definition, who := "State", what := "States of the Union, Puerto Rico, Virgin Islands, Guam, Northern Mariana Islands", quote := "The term “State” means the" }] }],
     worded := [none] }
 
 noncomputable def c_s3501 : Coverage :=
@@ -1409,356 +1637,141 @@ noncomputable def c_s3604 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T7.«s3604», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T7.«s3604», "1", some 0⟩, rules := [{ kind := .penalty, who := "person knowingly failing to keep info or submit report", what := "fine", amt := "<= $1,000", quote := "knowingly fails to keep any information" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3604», "2", some 1⟩, rules := [{ kind := .penalty, who := "person knowingly submitting false report", what := "fine", amt := "<= $1,000", quote := "submits any report under [ref] knowing" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s3604», "2", some 1⟩, rules := [{ kind := .penalty, who := "person knowingly submitting false report", what := "fine", amt := "<= $1,000", quote := "submits any report under section 3602 of this title knowing" }] },
       { loc := ⟨UsLaw.Usc.T7.«s3604», "3", some 2⟩, rules := [{ kind := .penalty, who := "person knowingly violating rule or regulation", what := "fine", amt := "<= $1,000", quote := "knowingly violates any rule or regulation" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s3701 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3701»,
+noncomputable def c_s361a : Coverage :=
+  { sec := UsLaw.Usc.T7.«s361a»,
     items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3701», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3701», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on transient storage and movement of bulk commodities", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3701», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on transport and storage impediments", quote := "movement and storage of bulk agricultural" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3701», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on multimodal terminal and storage facilities", quote := "efficient movement and storage of bulk" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3701», "4", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on planning location of facilities", quote := "location of such facilities must be" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s3702 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3702»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3702», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3702», "1", some 0⟩, rules := [{ kind := .definition, who := "bulk agricultural commodity", what := "agricultural commodity transportable and storable in bulk without packaging", quote := "“bulk agricultural commodity” means any agricultural" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3702», "2", some 1⟩, rules := [{ kind := .definition, who := "unprocessed agricultural products", what := "food, fiber, and other agricultural products not packaged for retail", quote := "“unprocessed agricultural products” means food, fiber" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3702», "3", some 2⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture", quote := "“Secretary” means Secretary of Agriculture" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3702», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3702», "4/A", some 4⟩, rules := [{ kind := .definition, who := "subterminal facility", what := "facility in production/consumption area used for transient storage", quote := "“subterminal facility” means any facility that" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3702», "4/B", some 5⟩, rules := [{ kind := .definition, who := "subterminal facility", what := "rail siding, loading, or unloading facility for unit/multiple trains", quote := "any rail siding, loading, or unloading" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3702», "5", some 6⟩, rules := [{ kind := .definition, who := "region", what := "two or more States acting together on regional plan", quote := "“region” means two or more States" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s3703 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3703»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "make planning grants available to qualifying States", when := "not more than 180 days after 1980-10-01", quote := "make financial assistance available to any State" },
-        { kind := .effect, who := "financial assistance", what := "be made available in form of a grant", quote := "be made available in the form of" },
-        { kind := .prohibition, who := "Secretary", what := "make planning grant to State", exc := ["State Governor or agency applies"], quote := "No grant may be made to any State" },
-        { kind := .duty, who := "State", what := "utilize land-grant college personnel and resources", scope := "in developing State plan", quote := "shall be utilized in developing the subterminal" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "make grants to States for coordinated regional plan", quote := "may also make grants under this section" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a/3", some 3⟩, rules := [{ kind := .effect, who := "planning grant", what := "not exceed 80 percent of preparation cost", amt := "<= 80%", quote := "may not exceed 80 per centum" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a/4", some 4⟩, rules := [{ kind := .duty, who := "State or region", what := "prescribe in detail proposed actions for bulk agricultural movement", quote := "The State or regional plan shall prescribe" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a/5/A", some 6⟩, rules := [{ kind := .duty, who := "State or region", what := "include marketing, shipping, storage, and production analysis", quote := "an analysis of the marketing, shipping, storage" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a/5/B", some 7⟩, rules := [{ kind := .duty, who := "State or region", what := "include determination of subterminal facility needs", refs := [⟨UsLaw.Usc.T7.«s3703», "a/5/A", some 6⟩], quote := "a determination, on the basis of the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a/5/C", some 8⟩, rules := [{ kind := .duty, who := "State or region", what := "include assessment of on-farm storage facilities use", quote := "an assessment of the use of existing" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a/5/D", some 9⟩, rules := [{ kind := .duty, who := "State or region", what := "include evaluation of effect on small shipping/storage facilities", quote := "an evaluation of the effect of the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a/5/E", some 10⟩, rules := [{ kind := .duty, who := "State or region", what := "include evaluation of ways to ensure adequate rail service", refs := [⟨UsLaw.Usc.T7.«s3703», "a/5/D", some 9⟩], quote := "an evaluation of ways to ensure adequate" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a/5/F", some 11⟩, rules := [{ kind := .duty, who := "State or region", what := "include assessment of enhancing small facility operations", quote := "an assessment of the ways that subterminal" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a/5/G", some 12⟩, rules := [{ kind := .duty, who := "State or region", what := "include assessment of other agricultural transportation improvements", quote := "an assessment of other actions being taken" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a/5/H", some 13⟩, rules := [{ kind := .duty, who := "State or region", what := "include evaluation of rolling stock ownership/leasing arrangements", quote := "an evaluation of the potential benefits of" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a/5/I", some 14⟩, rules := [{ kind := .duty, who := "State or region", what := "include assessment of overall transportation system", quote := "an assessment of the overall transportation system" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "a/5/J", some 15⟩, rules := [{ kind := .duty, who := "State or region", what := "include consideration of rail branch lines cooperative ownership", quote := "consideration of the feasibility and advisability of" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "b", some 16⟩, rules := [{ kind := .duty, who := "State or region", what := "establish plan review commission with required composition", quote := "State or region establish a plan review" },
-        { kind := .duty, who := "plan review commission", what := "consider plan information and make recommendations", quote := "consider the information and analyses developed" },
-        { kind := .duty, who := "plan review commission", what := "recommend most beneficial location of subterminal facilities", quote := "make recommendations, based on information developed" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "c", some 17⟩, rules := [{ kind := .prohibition, who := "State or region", what := "submit application for planning assistance", exc := ["commission recommends need and majority concurs"], quote := "No application for planning assistance authorized" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "d", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "d/1", some 19⟩, rules := [{ kind := .prohibition, who := "State or region", what := "receive grant", exc := ["application complies with chapter"], quote := "No State or region may receive" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "d/2", some 20⟩, rules := [{ kind := .prohibition, who := "State or region", what := "receive grant", exc := ["agricultural commodity production or shipments meet minimums"], quote := "meets minimum levels established by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "d/3", some 21⟩, rules := [{ kind := .prohibition, who := "State or region", what := "receive grant", exc := ["Governor certifies serious storage/transportation problems"], quote := "Governor of such State or the Governors" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "d/4", some 22⟩, rules := [{ kind := .prohibition, who := "State or region", what := "receive grant", exc := ["State has established or is developing rail plan"], quote := "established an adequate plan, as described in" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "e", some 23⟩, rules := [{ kind := .power, who := "Secretary", what := "approve submitted State or regional plan", cond := ["majority of commission approves and other conditions met"], quote := "Secretary shall approve such plan only if" },
-        { kind := .effect, who := "plan", what := "be known as approved State or regional plan", when := "approved by Secretary", quote := "shall be known as an “approved State" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3703», "f", some 24⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for State and regional plans", when := "FY 1981, 1982, 1983", amt := "$3,300,000", quote := "authorized to be appropriated not to exceed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s3801 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3801»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3801», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "state findings regarding communicable swine diseases and garbage feeding", quote := "Congress hereby finds and declares that" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3801», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3801», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3801», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3801», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3801», "5", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3801», "6", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3801», "7", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3801», "8", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s3802 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3802»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3802», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3802», "1", some 0⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture", quote := "“Secretary” means the Secretary of Agriculture" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3802», "2", some 1⟩, rules := [{ kind := .definition, who := "garbage", what := "animal waste or associated refuse from food handling", exc := ["household waste fed on premises"], quote := "“garbage” means all waste material derived" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3802», "3", some 2⟩, rules := [{ kind := .definition, who := "person", what := "individual, corporation, or other legal entity", quote := "“person” means any individual, corporation, company" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3802», "4", some 3⟩, rules := [{ kind := .definition, who := "State", what := "50 States, DC, territories, and possessions", quote := "“State” means the fifty States, the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s3803 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3803»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3803», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "feed or permit feeding of garbage to swine", exc := ["fed in accordance with subsection (b)"], refs := [⟨UsLaw.Usc.T7.«s3803», "b", some 1⟩], quote := "No person shall feed or permit" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3803», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "feed garbage to swine", cond := ["properly treated at permitted facility"], quote := "Garbage may be fed to swine only" },
-        { kind := .prohibition, who := "person", what := "operate garbage treatment facility for swine feed without permit", quote := "No person shall operate a facility for" },
-        { kind := .power, who := "Secretary", what := "exempt facility or premises from requirements", cond := ["no risk to swine industry"], quote := "Secretary may exempt any facility or premises" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s3804 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3804»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3804», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "apply to Secretary or authorized State official", quote := "Any person desiring to obtain a permit" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3804», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Secretary or State official", what := "issue permit", exc := ["facility meets disease prevention requirements"], quote := "meets such requirements as the Secretary shall" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3804», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Secretary or State official", what := "issue permit", exc := ["facility prevents swine access to untreated garbage"], quote := "is so constructed that swine are unable" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3804», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "issue cease and desist or suspension/revocation order", cond := ["permittee violates chapter or regulation after hearing"], refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩, ⟨UsLaw.Usc.T5.«s556», "", none⟩], quote := "issue an order requiring such person to" },
-        { kind := .right, who := "person aggrieved", what := "seek judicial review of Secretary's order", when := "within 60 days after entry", refs := [⟨UsLaw.Usc.T28.«s2341», "", none⟩, ⟨UsLaw.Usc.T28.«s2343», "", none⟩], quote := "seek review of such order in the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3804», "c", some 4⟩, rules := [{ kind := .effect, who := "permit", what := "be automatically revoked", when := "second conviction becomes final", quote := "shall be automatically revoked, without action" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s3805 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3805»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3805», "a", some 0⟩, rules := [{ kind := .penalty, who := "Secretary", what := "assess civil penalty up to $10,000 per violation", cond := ["person violated chapter after hearing on record"], exc := ["criminal penalty has been imposed"], amt := "<= $10,000", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩, ⟨UsLaw.Usc.T5.«s556», "", none⟩], quote := "may be assessed a civil penalty by" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3805», "b", some 1⟩, rules := [{ kind := .right, who := "person penalized", what := "file application for judicial review within 60 days", when := "within 60 days after order entry", refs := [⟨UsLaw.Usc.T28.«s2341», "", none⟩, ⟨UsLaw.Usc.T28.«s2343», "", none⟩], quote := "files application for judicial review within sixty" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3805», "c", some 2⟩, rules := [{ kind := .duty, who := "Attorney General", what := "institute civil action to recover assessed penalty", when := "referral by Secretary upon nonpayment", quote := "Attorney General, who shall institute a civil" },
-        { kind := .prohibition, who := "district court", what := "review validity or appropriateness of civil penalty order", scope := "in collection action", quote := "validity and appropriateness of the Secretary’s order" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3805», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay collected penalties into United States Treasury", quote := "All penalties collected under authority of this" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3805», "e", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "compromise, modify, or remit any civil penalty", quote := "compromise, modify, or remit, with or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s3806 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3806»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3806», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "misdemeanor fine up to $10,000 or imprisonment up to 1 year", cond := ["willfully violates chapter or regulations"], amt := "<= $10,000", quote := "shall be guilty of a misdemeanor and" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3806», "b", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "fine up to $10,000 or imprisonment up to 1 year", cond := ["fails to obey final order under s3804"], amt := "<= $10,000", refs := [⟨UsLaw.Usc.T7.«s3806», "b/1", some 2⟩, ⟨UsLaw.Usc.T7.«s3806», "b/2", some 3⟩, ⟨UsLaw.Usc.T7.«s3806», "b/3", some 4⟩], quote := "fails to obey any order of the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3806», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3806», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3806», "b/3", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s3807 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3807»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3807», "a", some 0⟩, rules := [{ kind := .duty, who := "Attorney General", what := "bring action to enjoin violation or compel compliance", when := "upon request of Secretary", quote := "Attorney General, upon the request of the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3807», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "afford representative access to premises, books, and garbage samples", when := "at all reasonable times upon notice", quote := "afford such representative access to his premises" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3807», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "exercise powers under FTC Act provisions", refs := [⟨UsLaw.Usc.T15.«s46», "", none⟩, ⟨UsLaw.Usc.T15.«s48», "", none⟩], quote := "provisions (including penalties) of sections 46" },
-        { kind := .power, who := "Secretary", what := "prosecute inquiry in any part of United States", quote := "prosecute any inquiry necessary to his duties" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s3808 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3808»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3808», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "enter into cooperative agreements with State agencies", quote := "enter into cooperative agreements with State departments" },
-        { kind := .power, who := "Secretary", what := "coordinate administration of chapter with State laws", quote := "coordinate the administration of this chapter and" }] }],
+      { loc := ⟨UsLaw.Usc.T7.«s361a», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "state policy to continue agricultural experiment station research", quote := "It is the policy of Congress" },
+        { kind := .definition, who := "State", what := "several States, District of Columbia, Puerto Rico, Guam, and Virgin Islands", quote := "terms “State” or “States” are" },
+        { kind := .definition, who := "State agricultural experiment station", what := "department established under First Morrill Act direction or equivalent", quote := "term “State agricultural experiment station” means" }] }],
     worded := [none] }
 
-noncomputable def c_s3809 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3809»,
+noncomputable def c_s361b : Coverage :=
+  { sec := UsLaw.Usc.T7.«s361b»,
     items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3809», "a", some 0⟩, rules := [{ kind := .effect, who := "State", what := "have primary enforcement responsibility", cond := ["Secretary determines State meets statutory standards"], refs := [⟨UsLaw.Usc.T7.«s3809», "a/1", some 1⟩, ⟨UsLaw.Usc.T7.«s3809», "a/2", some 2⟩, ⟨UsLaw.Usc.T7.«s3809», "a/3", some 3⟩], quote := "State shall have the primary enforcement" },
-        { kind := .prohibition, who := "Secretary", what := "enforce chapter in State having primary enforcement responsibility", exc := ["emergency conditions or termination under subsection (c)"], refs := [⟨UsLaw.Usc.T7.«s3809», "c", some 5⟩, ⟨UsLaw.Usc.T7.«s3809», "d", some 8⟩], quote := "Secretary shall not enforce this chapter or" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3809», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "determine State adopted adequate laws and regulations", quote := "has adopted adequate laws and regulations regulating" },
-        { kind := .prohibition, who := "Secretary", what := "require State laws more stringent than chapter", quote := "Secretary may not require a State to" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3809», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "determine State adopted and implements adequate procedures", quote := "has adopted and is implementing adequate procedures" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3809», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "require State records and reports by regulation", quote := "will keep such records and make such" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3809», "b", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify State specifying inadequate administration or enforcement aspects", when := "Secretary determines State program inadequate", quote := "Secretary shall notify the State" },
-        { kind := .right, who := "State", what := "have 90 days after notice to correct deficiencies", when := "within 90 days after notice receipt", quote := "State shall have ninety days after receipt" },
-        { kind := .power, who := "Secretary", what := "terminate State's primary enforcement responsibility", cond := ["program remains inadequate after 90 days"], quote := "may terminate, in whole or in part" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3809», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3809», "c/1", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "terminate State primary enforcement responsibility on State request", refs := [⟨UsLaw.Usc.T7.«s3809», "a", some 0⟩], quote := "terminate, effective as soon as the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3809», "c/2", some 7⟩, rules := [{ kind := .permission, who := "State", what := "reassume primary enforcement responsibility", cond := ["Secretary determines State meets subsection (a) requirements"], refs := [⟨UsLaw.Usc.T7.«s3809», "a", some 0⟩], quote := "Nothing in this subsection shall prevent a" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3809», "d", some 8⟩, rules := [{ kind := .power, who := "Secretary", what := "enforce chapter under emergency conditions", cond := ["immediate action required and State unwilling/unable to respond"], quote := "enforce this chapter whenever the Secretary determines" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s3811 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3811»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3811», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "issue regulations and require records maintenance", quote := "authorized to issue such regulations and to" }] }],
+      { loc := ⟨UsLaw.Usc.T7.«s361b», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "state policy promoting agricultural production and parity in research", quote := "It is further the policy of" },
+        { kind := .duty, who := "State agricultural experiment stations", what := "conduct original and other researches, investigations, and experiments", quote := "It shall be the object and" }] }],
     worded := [none] }
 
-noncomputable def c_s3812 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3812»,
+noncomputable def c_s361c : Coverage :=
+  { sec := UsLaw.Usc.T7.«s361c»,
     items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3812», "", none⟩, rules := [{ kind := .effect, who := "chapter", what := "be in addition to other statutory authority", quote := "authority conferred by this chapter shall be" },
-        { kind := .permission, who := "State", what := "enforce more stringent garbage feeding or treatment laws", quote := "Nothing in this chapter shall be construed" }] }],
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize sums necessary for sections 361a to 361i", quote := "There are authorized to be appropriated" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "b/1", some 2⟩, rules := [{ kind := .right, who := "each State", what := "receive annual sum equal to 1955 appropriations", refs := [⟨UsLaw.Usc.T7.«s361c», "c/3", some 7⟩], quote := "each State shall be entitled to" },
+        { kind := .effect, who := "fund", what := "designated Regional research fund, State agricultural experiment stations", quote := "said fund shall be designated “Regional" },
+        { kind := .right, who := "Secretary of Agriculture", what := "receive annual sum for administration not less than 1955", quote := "Secretary of Agriculture shall be entitled" },
+        { kind := .effect, who := "State allotment and Federal administration", what := "reduced proportionally if appropriations less than fiscal year 1955", cond := ["appropriations less than fiscal year 1955"], quote := "allotment to each State and the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "b/2", some 3⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize $100,000 each for Virgin Islands and Guam", when := "fiscal year ending June 30, 1973, and thereafter", amt := "$100,000 each", quote := "authorized to be appropriated for the" },
+        { kind := .prohibition, who := "Federal Government", what := "pay amount exceeding budgeted expenditure by Virgin Islands and Guam", exc := ["fiscal years ending June 30, 1971, and 1972"], quote := "shall not exceed during any fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "c/1", some 5⟩, rules := [{ kind := .effect, who := "additional sums", what := "allot 20 percent equally to each State", amt := "20%", refs := [⟨UsLaw.Usc.T7.«s361c», "b", some 1⟩], quote := "Twenty per centum shall be allotted" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "c/2", some 6⟩, rules := [{ kind := .effect, who := "additional sums", what := "allot not less than 52 percent by rural and farm population", amt := ">= 52%", refs := [⟨UsLaw.Usc.T7.«s361c», "b", some 1⟩], quote := "Not less than 52 per centum" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "c/3", some 7⟩, rules := [{ kind := .effect, who := "additional sums", what := "allot not less than 25 percent to States for cooperative research", amt := ">= 25%", refs := [⟨UsLaw.Usc.T7.«s361c», "b", some 1⟩], quote := "Not less than 25 percent shall" },
+        { kind := .effect, who := "cooperative research funds", what := "designated Multistate Research Fund, State Agricultural Experiment Stations", refs := [⟨UsLaw.Usc.T7.«s361c», "b", some 1⟩], quote := "designated as the “Multistate Research Fund" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "c/4", some 8⟩, rules := [{ kind := .effect, who := "additional sums", what := "allot 3 percent to Secretary for administration", amt := "3%", refs := [⟨UsLaw.Usc.T7.«s361c», "b", some 1⟩], quote := "Three per centum shall be available" },
+        { kind := .permission, who := "Secretary of Agriculture", what := "use administrative funds for non-Federal scientist transportation to research meetings", quote := "These administrative funds may be used" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "d/1", some 10⟩, rules := [{ kind := .prohibition, who := "United States", what := "allot or pay funds exceeding non-Federal funds provided by State", exc := ["d/4"], refs := [⟨UsLaw.Usc.T7.«s361c», "b", some 1⟩, ⟨UsLaw.Usc.T7.«s361c», "c", some 4⟩, ⟨UsLaw.Usc.T7.«s361c», "d/4", some 17⟩], quote := "no allotment shall be made to" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "d/2", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "withhold from State amount of unmatched funds", refs := [⟨UsLaw.Usc.T7.«s361c», "d/1", some 10⟩, ⟨UsLaw.Usc.T7.«s361c», "d/2/A", some 12⟩, ⟨UsLaw.Usc.T7.«s361c», "d/2/B", some 13⟩], quote := "Secretary of Agriculture shall withhold from" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "d/2/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "d/2/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "d/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "d/3/A", some 15⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "reapportion withheld amounts among States satisfying matching requirement", refs := [⟨UsLaw.Usc.T7.«s361c», "d/2", some 11⟩], quote := "Secretary of Agriculture shall reapportion amounts" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "d/3/B", some 16⟩, rules := [{ kind := .effect, who := "reapportioned funds", what := "subject to matching requirement of paragraph (1)", refs := [⟨UsLaw.Usc.T7.«s361c», "d/1", some 10⟩], quote := "Any reapportionment of funds under this" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "d/4", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "d/4/A", some 18⟩, rules := [{ kind := .duty, who := "Puerto Rico, Guam, Virgin Islands, and DC", what := "provide non-Federal matching funds of not less than 50 percent", when := "beginning fiscal year 2003", amt := ">= 50%", refs := [⟨UsLaw.Usc.T7.«s361c», "d/1", some 10⟩], quote := "provide matching funds from non-Federal sources" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "d/4/B", some 19⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "waive insular area or DC matching requirement", refs := [⟨UsLaw.Usc.T7.«s361c», "d/4/A", some 18⟩], quote := "Secretary may waive the matching fund" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "e", some 20⟩, rules := [{ kind := .definition, who := "Administration", what := "includes participating in planning and coordinating cooperative regional research", refs := [⟨UsLaw.Usc.T7.«s361c», "c/3", some 7⟩], quote := "“Administration” as used in this section" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "f", some 21⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "adjust any payment to nearest dollar", quote := "authorized to adjust any such payment" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "g", some 22⟩, rules := [{ kind := .effect, who := "State allotment", what := "reduced by amount State non-Federal funds were reduced", when := "next succeeding fiscal year", quote := "allotment to the State agricultural experiment" },
+        { kind := .duty, who := "Secretary of Agriculture", what := "reapportion reduction amount to other States for experiment stations", refs := [⟨UsLaw.Usc.T7.«s361c», "g", some 22⟩], quote := "Secretary shall reapportion the amount of" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "h", some 23⟩, rules := [{ kind := .duty, who := "States", what := "submit research under subsection (c)(3) to scientific peer review", refs := [⟨UsLaw.Usc.T7.«s361c», "c/3", some 7⟩], quote := "Research carried out under subsection (c)(3)" },
+        { kind := .effect, who := "peer review under this subsection", what := "satisfies merit review requirements of referenced section", quote := "considered to satisfy the merit review" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "i/1", some 25⟩, rules := [{ kind := .duty, who := "colleges and universities", what := "expend required percentage of Federal formula funds for integrated activities", refs := [⟨UsLaw.Usc.T7.«s361c», "i/2", some 26⟩], quote := "shall be expended for activities that" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "i/2", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "i/2/A", some 27⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "determine percentage of FY 1997 formula funds expended on integrated activities", quote := "Secretary of Agriculture shall determine the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "i/2/B", some 28⟩, rules := [{ kind := .duty, who := "each State", what := "expend required percentage for integrated activities", when := "fiscal year 2000 and thereafter", amt := "min(25%, 2 * FY 1997 percentage)", refs := [⟨UsLaw.Usc.T7.«s361c», "i/2/A", some 27⟩, ⟨UsLaw.Usc.T7.«s361c», "i/2/B/i", some 29⟩, ⟨UsLaw.Usc.T7.«s361c», "i/2/B/ii", some 30⟩], quote := "State shall expend for the fiscal" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "i/2/B/i", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "i/2/B/ii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "i/2/C", some 31⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "reduce minimum percentage required for integrated activities for hardship", refs := [⟨UsLaw.Usc.T7.«s361c», "i/2/B", some 28⟩], quote := "Secretary of Agriculture may reduce the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "i/3", some 32⟩, rules := [{ kind := .exemption, who := "matching funds, 1994 Institutions, Puerto Rico, Virgin Islands, Guam", what := "exempt from integrated activities requirement", refs := [⟨UsLaw.Usc.T7.«s361c», "i/1", some 25⟩, ⟨UsLaw.Usc.T7.«s361c», "i/2", some 26⟩], quote := "This subsection does not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "i/3/A", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "i/3/B", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "i/3/C", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361c», "i/4", some 36⟩, rules := [{ kind := .permission, who := "each State", what := "use integrated activities funds to satisfy multistate activities requirements", refs := [⟨UsLaw.Usc.T7.«s361c», "c/3", some 7⟩, ⟨UsLaw.Usc.T7.«s361c», "i/1", some 25⟩, ⟨UsLaw.Usc.T7.«s361c», "i/2/B", some 28⟩], quote := "may also be used to satisfy" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
+
+noncomputable def c_s361d : Coverage :=
+  { sec := UsLaw.Usc.T7.«s361d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s361d», "", none⟩, rules := [{ kind := .permission, who := "State agricultural experiment stations", what := "use appropriated moneys for research expenses, printing, retirement, facilities", quote := "Moneys appropriated pursuant to sections 361a" },
+        { kind := .power, who := "State agricultural experiment stations", what := "plan and conduct cooperative research with other stations, agencies, individuals", quote := "State agricultural experiment stations are authorized" }] }],
     worded := [none] }
 
-noncomputable def c_s3813 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3813»,
+noncomputable def c_s361e : Coverage :=
+  { sec := UsLaw.Usc.T7.«s361e»,
     items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3813», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize sums necessary to carry out chapter", quote := "authorized to be appropriated such sums" }] }],
+      { loc := ⟨UsLaw.Usc.T7.«s361e», "", none⟩, rules := [{ kind := .duty, who := "United States", what := "pay allotments in equal quarterly payments beginning October 1", when := "quarterly beginning October 1", quote := "shall be paid to each State" },
+        { kind := .duty, who := "governing board of station", what := "appoint director and treasurer or other officer", quote := "Each such station authorized to receive" },
+        { kind := .duty, who := "treasurer or other officer", what := "receive and account for funds and report annually by December 1", when := "on or before December 1", quote := "Such treasurer or other officer shall" },
+        { kind := .duty, who := "State", what := "replace diminished, lost, or misapplied allotted moneys", quote := "it shall be replaced by the" },
+        { kind := .prohibition, who := "United States", what := "allot or pay subsequent appropriation until misapplied funds are replaced", quote := "until so replaced no subsequent appropriation" }] }],
     worded := [none] }
 
-noncomputable def c_s3901 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3901»,
+noncomputable def c_s361f : Coverage :=
+  { sec := UsLaw.Usc.T7.«s361f»,
     items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3901», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s3901», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "basic research on cancer is essential to protect animal health", quote := "basic research on malignant tumors" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3901», "b", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "carcinogenic agents have not been adequately identified in animals", quote := "carcinogenic agents have not been adequately" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3901», "c", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "basic research in cancer in animals is not adequately coordinated", quote := "basic research in diagnosis, prevention" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3901», "d", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "significant theories of a common factor have not been pursued", quote := "significant theories of a common factor" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3901», "e", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "animal cancer research will help identify common factors with human cancer", quote := "research on diagnosis, prevention, and control" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3901», "f", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "USDA and NIH must coordinate and consult on research", quote := "imperative for the Department of Agriculture" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s3902 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3902»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3902», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "conduct program of basic research on cancer in animals and birds", quote := "Secretary of Agriculture shall conduct" }] }],
+      { loc := ⟨UsLaw.Usc.T7.«s361f», "", none⟩, rules := [{ kind := .permission, who := "experiment stations", what := "transmit publications through United States mails", quote := "shall be transmitted in the mails" },
+        { kind := .permission, who := "experiment stations", what := "mail publications from principal place of business or established subunit", quote := "Such publications may be mailed from" }] }],
     worded := [none] }
 
-noncomputable def c_s3903 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3903»,
+noncomputable def c_s361g : Coverage :=
+  { sec := UsLaw.Usc.T7.«s361g»,
     items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3903», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture and Director of NIH", what := "annually review research program to coordinate with National Cancer Institute", when := "annually", quote := "shall annually review the research" }] }],
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "administer sections 361a to 361i and prescribe rules", quote := "Secretary of Agriculture is charged with" },
+        { kind := .duty, who := "Secretary of Agriculture", what := "furnish advice, participate in coordination, and encourage station cooperation", quote := "duty of the Secretary to furnish" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "ascertain State entitlement and amount on or before October 1", when := "on or before October 1 annually", quote := "Secretary of Agriculture shall ascertain as" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "c/1", some 3⟩, rules := [{ kind := .permission, who := "State agricultural experiment station", what := "carry over unexpended annual funds for following fiscal year", quote := "unexpended at the end of the" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "c/2/A", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "deduct unexpended balance not spent by second year from next allotment", when := "end of second fiscal year", quote := "shall be deducted from the next" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "c/2/B", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "redistribute deducted funds to States without deductions", refs := [⟨UsLaw.Usc.T7.«s361g», "c/2/A", some 5⟩], quote := "Federal funds that are deducted under" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "d", some 7⟩, rules := [{ kind := .duty, who := "State officials", what := "submit plan of work for approval before receiving funds", quote := "plan of work to be carried" },
+        { kind := .prohibition, who := "United States", what := "provide funds to State without approved plan of work", quote := "Before funds may be provided to" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "e", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "e/1", some 9⟩, rules := [{ kind := .duty, who := "State", what := "include summary of planned formula fund projects in plan of work", refs := [⟨UsLaw.Usc.T7.«s361g», "d", some 7⟩], quote := "summary of planned projects or programs" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "e/2", some 10⟩, rules := [{ kind := .duty, who := "State", what := "include description of meeting multistate and integrated requirements", refs := [⟨UsLaw.Usc.T7.«s361g», "d", some 7⟩], quote := "description of the manner in which" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "e/3", some 11⟩, rules := [{ kind := .duty, who := "State", what := "include description of prior year matching funds in plan of work", refs := [⟨UsLaw.Usc.T7.«s361g», "d", some 7⟩], quote := "description of matching funds provided by" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "f", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "f/1", some 13⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "develop protocols to evaluate multistate and joint research and extension", refs := [⟨UsLaw.Usc.T7.«s361g», "d", some 7⟩], quote := "Secretary of Agriculture shall develop protocols" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "f/2", some 14⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "consult with Advisory Board and land-grant institutions when developing protocols", refs := [⟨UsLaw.Usc.T7.«s361g», "f/1", some 13⟩], quote := "develop the protocols in consultation with" }] },
+      { loc := ⟨UsLaw.Usc.T7.«s361g», "g", some 15⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "consider submitted plan of work to satisfy other Federal reporting requirements", refs := [⟨UsLaw.Usc.T7.«s361g», "d", some 7⟩], quote := "consider a plan of work submitted" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s361h : Coverage :=
+  { sec := UsLaw.Usc.T7.«s361h»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T7.«s361h», "", none⟩, rules := [{ kind := .effect, who := "sections 361a to 361i", what := "do not impair legal relations between colleges and State governments", quote := "Nothing in sections 361a to 361i" },
+        { kind := .power, who := "States", what := "apply research benefits to separate State-established experiment stations", quote := "States having agricultural experiment stations separate" },
+        { kind := .duty, who := "State legislature", what := "divide appropriations among multiple colleges, universities, or stations in State", quote := "appropriations made pursuant to sections 361a" }] }],
     worded := [none] }
 
-noncomputable def c_s3904 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s3904»,
+noncomputable def c_s361i : Coverage :=
+  { sec := UsLaw.Usc.T7.«s361i»,
     items := [
-      { loc := ⟨UsLaw.Usc.T7.«s3904», "a", some 0⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize $25,000,000 annually through fiscal year 1986", amt := "$25,000,000", quote := "authorized to be appropriated to administer" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s3904», "b", some 1⟩, rules := [{ kind := .effect, who := "Secretary of Agriculture", what := "obligate at most 30 percent of appropriated funds at USDA facilities", amt := "<= 30%", quote := "Not more than 30 per centum" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4001 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s4001»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "establish gasohol feedstock or food security reserve of agricultural commodity", cond := ["export suspended for national security", "surplus will adversely affect prices"], quote := "Secretary may establish a gasohol" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "announce whether reserve will be established and amount placed therein", when := "within 30 days after export suspension", refs := [⟨UsLaw.Usc.T7.«s4001», "a", some 0⟩], quote := "shall announce whether a gasohol" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "c/1", some 3⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "acquire suitable commodities for gasohol feedstock reserve and pay storage costs", refs := [⟨UsLaw.Usc.T7.«s4001», "a", some 0⟩, ⟨UsLaw.Usc.T7.«s4001», "c/2", some 4⟩], quote := "Secretary of Agriculture may acquire agricultural" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "c/2/A", some 5⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "sell reserve stocks for motor fuel alcohol production", cond := ["price >= fuel conversion price"], exc := ["wheat and feed grains under price floor"], quote := "for use in the production of alcohol" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "c/2/B", some 6⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "sell reserve stocks for other use", cond := ["sales for alcohol use are impracticable"], refs := [⟨UsLaw.Usc.T7.«s4001», "c/2/A", some 5⟩], quote := "for any other use, when sales" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "d", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "d/1", some 8⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "acquire suitable commodities for food security reserve and pay storage costs", refs := [⟨UsLaw.Usc.T7.«s4001», "a", some 0⟩, ⟨UsLaw.Usc.T7.«s4001», "c/2", some 4⟩], quote := "Secretary of Agriculture may acquire agricultural" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "d/2", some 9⟩, rules := [{ kind := .effect, who := "reserve commodities", what := "apply specified subsections with term substituted", refs := [⟨UsLaw.Usc.T7.«s4001», "d/1", some 8⟩], quote := "Subsections (c), (d), (e), and" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "d/3", some 10⟩, rules := [{ kind := .effect, who := "President or Secretary of Agriculture", what := "determinations under this section are final", quote := "Any determination by the President or" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "e", some 11⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "use Commodity Credit Corporation funds, facilities, and authorities", quote := "funds, facilities, and authorities of the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "f", some 12⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "establish safeguards against unduly depressing, manipulating, or curtailing free market", quote := "Secretary of Agriculture shall establish safeguards" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "g", some 13⟩, rules := [{ kind := .prohibition, who := "Secretary of Agriculture", what := "replenish reserves with replacement stocks after disposition or release", refs := [⟨UsLaw.Usc.T7.«s4001», "c/2", some 4⟩, ⟨UsLaw.Usc.T7.«s4001», "d/2", some 9⟩], quote := "reserves may not be replenished with" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4001», "h", some 14⟩, rules := [{ kind := .effect, who := "provisions of section", what := "effective for export suspensions or restrictions implemented after December 3, 1980", when := "after December 3, 1980", refs := [⟨UsLaw.Usc.T7.«s4001», "a", some 0⟩], quote := "effective with respect to any suspension" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s4002 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s4002»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture", quote := "“Secretary” means the Secretary of Agriculture" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "a/2", some 2⟩, rules := [{ kind := .definition, who := "processor", what := "person manufacturing grain into alcohol for fuel within United States", scope := "United States", quote := "“processor” means any person engaged" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "a/3", some 3⟩, rules := [{ kind := .definition, who := "agricultural grain and grain", what := "agricultural commodity suitable for alcohol fuel subject to price support operation", quote := "“agricultural grain” and “grain” mean" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "a/4", some 4⟩, rules := [{ kind := .definition, who := "producer storage program", what := "producer storage program under section 1445e of this title", refs := [⟨UsLaw.Usc.T7.«s1445e», "", none⟩], quote := "“producer storage program” means the producer" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "a/5", some 5⟩, rules := [{ kind := .definition, who := "small scale biomass energy project", what := "meaning given in referenced section", quote := "“small scale biomass energy project” shall" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "b", some 6⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "formulate and administer stored grain loan program for eligible processors", refs := [⟨UsLaw.Usc.T7.«s4002», "a/5", some 5⟩], quote := "Secretary may formulate and administer" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "c", some 7⟩, rules := [{ kind := .effect, who := "loans", what := "may be made on producer storage program terms and conditions", refs := [⟨UsLaw.Usc.T7.«s4002», "a/4", some 4⟩], quote := "may be made on the same terms" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "d", some 8⟩, rules := [{ kind := .effect, who := "Secretary of Agriculture", what := "calculate loan amount by multiplying loan rate by purchased grain quantity", quote := "amount of the loan that the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "e", some 9⟩, rules := [{ kind := .duty, who := "processor", what := "replace removed grain or repay loan portion", when := "within period prescribed by regulation", quote := "processor may be required to replace" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "f", some 10⟩, rules := [{ kind := .prohibition, who := "eligible processor", what := "use loan grain for purpose other than alcohol fuel manufacture", quote := "may not be used for any purpose" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "g", some 11⟩, rules := [{ kind := .prohibition, who := "Secretary of Agriculture", what := "make loans under this section as nonrecourse loans", quote := "may not be made as nonrecourse" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "h", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "h/1", some 13⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "pay processors amounts to cover grain storage costs", refs := [⟨UsLaw.Usc.T7.«s4002», "a/4", some 4⟩], quote := "provide for the payment to processors" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "h/2", some 14⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "prescribe conditions requiring loan repayment, storage refund, and extra charges", quote := "prescribe conditions under which the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "i", some 15⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "announce program terms and conditions as far in advance as practicable", quote := "Secretary shall announce the terms and" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "j", some 16⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "use facilities of Commodity Credit Corporation", quote := "Secretary may use the facilities" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4002», "k", some 17⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize sums necessary to carry out section", quote := "authorized to be appropriated such sums" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s4003 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s4003»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s4003», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "perform study and submit report to President and Congress", when := "before June 30, 1981", quote := "shall perform a study of the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4003», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s4003», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "determine world food, feed, and fiber needs for five years", when := "for the next five years", quote := "world food, feed, and fiber needs" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4003», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "determine estimated production capabilities for next five years", when := "for the next five years", quote := "estimated United States and world food" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4003», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "determine potential new or expanded foreign markets for next five years", when := "for the next five years", quote := "potential new or expanded foreign markets" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4003», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "determine potential international exchange agreements for next five years", when := "for the next five years", quote := "potential for the development of international" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4003», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "determine steps United States must take for trade and resource exchange", when := "for the next five years", quote := "steps that the United States must" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s4004 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s4004»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s4004», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "carry out special nutrition projects providing commodities to food banks", quote := "Secretary of Agriculture shall carry out" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4004», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s4004», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "food bank", what := "participate in projects without approved application submitted to Secretary", quote := "No food bank may participate" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4004», "b/2", some 3⟩, rules := [{ kind := .duty, who := "food bank", what := "establish recordkeeping system and internal monitoring procedures", quote := "Each food bank participating in the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4004», "c", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "determine quantities and types of commodities made available", quote := "Secretary shall determine the quantities and" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4004», "d", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "submit progress report and final report to Congress", when := "July 1, 1983 and January 1, 1984", quote := "Secretary shall submit to Congress a" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4004», "e", some 6⟩, rules := [{ kind := .penalty, who := "person receiving remuneration for food", what := "fine <= $1,000, imprisonment <= 6 months, or both", amt := "<= $1,000", quote := "subject to a fine of not" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4004», "f", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Agriculture", what := "minimize paperwork requirements and encourage food bank participation", quote := "Secretary shall minimize paperwork requirements" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4004», "g", some 8⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize sums necessary to carry out section", quote := "authorized to be appropriated such sums" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s4004a : Coverage :=
-  { sec := UsLaw.Usc.T7.«s4004a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s4004a», "", none⟩, rules := [{ kind := .exemption, who := "distribution of surplus commodities", what := "referenced supplemental nutrition assistance requirements do not apply", quote := "shall not apply with respect to" }] }],
+      { loc := ⟨UsLaw.Usc.T7.«s361i», "", none⟩, rules := [{ kind := .power, who := "Congress", what := "amend, suspend, or repeal sections 361a to 361i at any time", quote := "Congress may at any time, amend" }] }],
     worded := [none] }
 
-noncomputable def c_s4005 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s4005»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s4005», "", none⟩, rules := [{ kind := .definition, who := "fuel conversion price", what := "price for commodity permitting alcohol-gasoline mixture to compete with unleaded gasoline", quote := "“fuel conversion price” means the price" }] }],
-    worded := [none] }
-
-noncomputable def c_s4201 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s4201»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "farmland is unique natural resource providing food and fiber", quote := "Nation’s farmland is a unique natural resource" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "farmland is irrevocably converted to nonagricultural use each year", quote := "farmland is irrevocably converted from actual or" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "decreasing farmland may threaten food and fiber production", quote := "continued decrease in the Nation’s farmland base" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "farmland use for nonagricultural purposes undermines rural economies", quote := "extensive use of farmland for non­agricultural purposes" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "a/5", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "Federal actions often convert farmland where alternatives preferred", quote := "Federal actions, in many cases, result in" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "a/6", some 6⟩, rules := [{ kind := .purpose, who := "Congress", what := "Department of Agriculture is primarily responsible for farmland policy", quote := "Department of Agriculture is the agency primarily" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "a/7", some 7⟩, rules := [{ kind := .purpose, who := "Congress", what := "Federal agencies should prevent irreversible farmland conversion", quote := "Department of Agriculture and other Federal agencies" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "b", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "minimize Federal contribution to conversion and assure compatibility", quote := "purpose of this chapter is to minimize" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "c/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "c/1/A", some 11⟩, rules := [{ kind := .definition, who := "prime farmland", what := "land best suited for producing crops with minimal inputs", quote := "prime farmland is land that has the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "c/1/B", some 12⟩, rules := [{ kind := .definition, who := "unique farmland", what := "nonprime land used for specific high-value crops", quote := "unique farmland is land other than prime" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "c/1/C", some 13⟩, rules := [{ kind := .definition, who := "farmland", what := "land of statewide or local importance for crop production", quote := "farmland, other than prime or unique farmland" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "c/2", some 14⟩, rules := [{ kind := .definition, who := "State", what := "any of the fifty States, DC, Puerto Rico, or territories", refs := [⟨UsLaw.Usc.T7.«s4201», "c/2", some 14⟩], quote := "term “State” means any of the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "c/3", some 15⟩, rules := [{ kind := .definition, who := "unit of local government", what := "government below State level or combination through areawide agency", quote := "term “unit of local government” means the" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "c/4", some 16⟩, rules := [{ kind := .definition, who := "Federal program", what := "activities involving construction, improvements, or Federal lands and facilities", quote := "term “Federal program” means those activities" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4201», "c/5", some 17⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture", quote := "term “Secretary” means the Secretary of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s4202 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s4202»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s4202», "a", some 0⟩, rules := [{ kind := .duty, who := "Department of Agriculture", what := "develop criteria for identifying Federal program effects on farmland", refs := [⟨UsLaw.Usc.T7.«s4202», "a", some 0⟩], quote := "Department of Agriculture, in cooperation with other" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4202», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal units", what := "use criteria to identify effects, consider alternatives, and assure compatibility", refs := [⟨UsLaw.Usc.T7.«s4202», "a", some 0⟩], quote := "Departments, agencies, independent commissions, and other" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4202», "c", some 2⟩, rules := [{ kind := .permission, who := "Department of Agriculture", what := "make available information useful in restoring and improving farmland", quote := "Department of Agriculture may make available to" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s4203 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s4203»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s4203», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal units", what := "review laws, regulations, and policies affecting chapter compliance", quote := "Each department, agency, independent commission, or" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4203», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal units", what := "develop proposals to bring programs into conformity with chapter", quote := "Each department, agency, independent commission, or" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4204 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s4204»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s4204», "", none⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide technical assistance to States, local units, or nonprofits", quote := "Secretary is encouraged to provide technical assistance" }] }],
-    worded := [none] }
-
-noncomputable def c_s4205 : Coverage :=
-  { sec := UsLaw.Usc.T7.«s4205»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T7.«s4205», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "design, implement, and distribute farmland educational programs and materials", quote := "Secretary, through existing agencies or interagency groups" }] },
-      { loc := ⟨UsLaw.Usc.T7.«s4205», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "designate one or more farmland information centers", quote := "Secretary shall designate one or more farmland" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def all : List Coverage := [c_s3193, c_s3195, c_s3196, c_s3197, c_s3198, c_s3199, c_s3200, c_s3201, c_s3202, c_s3221, c_s3222, c_s3222a, c_s3222b, c_s3222b_1, c_s3222b_2, c_s3222d, c_s3222e, c_s3223, c_s3241, c_s3243, c_s3291, c_s3292, c_s3292a, c_s3292b, c_s3293, c_s3294, c_s3295, c_s3310, c_s3310a, c_s3311, c_s3312, c_s3313, c_s3315, c_s3315a, c_s3316, c_s3317, c_s3318, c_s3318a, c_s3319, c_s3319a, c_s3319b, c_s3319d, c_s3319e, c_s3319g, c_s3319h, c_s3319i, c_s3319j, c_s3319k, c_s3321, c_s3322, c_s3324, c_s3331, c_s3332, c_s3333, c_s3336, c_s3351, c_s3352, c_s3353, c_s3354, c_s3361, c_s3362, c_s3363, c_s3401, c_s3402, c_s3403, c_s3404, c_s3405, c_s3406, c_s3407, c_s3408, c_s3409, c_s3410, c_s3411, c_s3412, c_s3413, c_s3414, c_s3415, c_s3416, c_s3417, c_s3501, c_s3502, c_s3503, c_s3505, c_s3506, c_s3507, c_s3508, c_s3601, c_s3602, c_s3603, c_s3604, c_s3701, c_s3702, c_s3703, c_s3801, c_s3802, c_s3803, c_s3804, c_s3805, c_s3806, c_s3807, c_s3808, c_s3809, c_s3811, c_s3812, c_s3813, c_s3901, c_s3902, c_s3903, c_s3904, c_s4001, c_s4002, c_s4003, c_s4004, c_s4004a, c_s4005, c_s4201, c_s4202, c_s4203, c_s4204, c_s4205]
+noncomputable def all : List Coverage := [c_s3179, c_s3191, c_s3192, c_s3193, c_s3195, c_s3196, c_s3197, c_s3198, c_s3199, c_s3200, c_s3201, c_s3202, c_s321, c_s322, c_s3221, c_s3222, c_s3222a, c_s3222b, c_s3222b_1, c_s3222b_2, c_s3222d, c_s3222e, c_s3223, c_s323, c_s324, c_s3241, c_s3243, c_s325, c_s326, c_s326a, c_s328, c_s329, c_s3291, c_s3292, c_s3292a, c_s3292b, c_s3293, c_s3294, c_s3295, c_s331, c_s3310, c_s3310a, c_s3311, c_s3312, c_s3313, c_s3315, c_s3315a, c_s3316, c_s3317, c_s3318, c_s3318a, c_s3319, c_s3319a, c_s3319b, c_s3319d, c_s3319e, c_s3319g, c_s3319h, c_s3319i, c_s3319j, c_s3319k, c_s3321, c_s3322, c_s3324, c_s3331, c_s3332, c_s3333, c_s3336, c_s3351, c_s3352, c_s3353, c_s3354, c_s3361, c_s3362, c_s3363, c_s3401, c_s3402, c_s3403, c_s3404, c_s3405, c_s3406, c_s3407, c_s3408, c_s3409, c_s341, c_s3410, c_s3411, c_s3412, c_s3413, c_s3414, c_s3415, c_s3416, c_s3417, c_s342, c_s343, c_s344, c_s345, c_s347a, c_s348, c_s349, c_s3501, c_s3502, c_s3503, c_s3505, c_s3506, c_s3507, c_s3508, c_s3601, c_s3602, c_s3603, c_s3604, c_s361a, c_s361b, c_s361c, c_s361d, c_s361e, c_s361f, c_s361g, c_s361h, c_s361i]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s3193, c_s3195, c_s3196, c_s3197, c_s3198, c_s3199, c_s3200, c_s3201, c_s3202, c_s3221, c_s3222, c_s3222a, c_s3222b, c_s3222b_1, c_s3222b_2, c_s3222d, c_s3222e, c_s3223, c_s3241, c_s3243, c_s3291].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s3292, c_s3292a, c_s3292b, c_s3293, c_s3294, c_s3295, c_s3310, c_s3310a, c_s3311, c_s3312, c_s3313, c_s3315, c_s3315a, c_s3316, c_s3317, c_s3318, c_s3318a, c_s3319, c_s3319a, c_s3319b, c_s3319d, c_s3319e, c_s3319g, c_s3319h, c_s3319i, c_s3319j, c_s3319k].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s3321, c_s3322, c_s3324, c_s3331, c_s3332, c_s3333, c_s3336, c_s3351, c_s3352, c_s3353, c_s3354, c_s3361, c_s3362, c_s3363, c_s3401, c_s3402, c_s3403, c_s3404, c_s3405, c_s3406, c_s3407, c_s3408, c_s3409, c_s3410, c_s3411, c_s3412, c_s3413, c_s3414, c_s3415, c_s3416, c_s3417, c_s3501, c_s3502, c_s3503, c_s3505, c_s3506, c_s3507, c_s3508, c_s3601, c_s3602, c_s3603, c_s3604, c_s3701, c_s3702, c_s3703, c_s3801, c_s3802, c_s3803, c_s3804].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s3805, c_s3806, c_s3807, c_s3808, c_s3809, c_s3811, c_s3812, c_s3813, c_s3901, c_s3902, c_s3903, c_s3904, c_s4001, c_s4002, c_s4003, c_s4004, c_s4004a, c_s4005, c_s4201, c_s4202, c_s4203, c_s4204, c_s4205].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s3179, c_s3191, c_s3192, c_s3193, c_s3195, c_s3196, c_s3197, c_s3198, c_s3199, c_s3200, c_s3201, c_s3202, c_s321, c_s322, c_s3221, c_s3222, c_s3222a, c_s3222b, c_s3222b_1, c_s3222b_2, c_s3222d, c_s3222e, c_s3223, c_s323, c_s324, c_s3241, c_s3243].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s325, c_s326, c_s326a, c_s328, c_s329, c_s3291, c_s3292, c_s3292a, c_s3292b, c_s3293, c_s3294, c_s3295, c_s331, c_s3310, c_s3310a, c_s3311, c_s3312, c_s3313, c_s3315, c_s3315a, c_s3316, c_s3317, c_s3318, c_s3318a, c_s3319, c_s3319a, c_s3319b, c_s3319d, c_s3319e, c_s3319g, c_s3319h, c_s3319i, c_s3319j, c_s3319k].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s3321, c_s3322, c_s3324, c_s3331, c_s3332, c_s3333, c_s3336, c_s3351, c_s3352, c_s3353, c_s3354, c_s3361, c_s3362, c_s3363, c_s3401, c_s3402, c_s3403, c_s3404, c_s3405, c_s3406, c_s3407, c_s3408, c_s3409, c_s341, c_s3410, c_s3411, c_s3412, c_s3413, c_s3414, c_s3415, c_s3416, c_s3417, c_s342, c_s343, c_s344, c_s345, c_s347a, c_s348, c_s349, c_s3501, c_s3502, c_s3503, c_s3505, c_s3506, c_s3507, c_s3508, c_s3601, c_s3602].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s3603, c_s3604, c_s361a, c_s361b, c_s361c, c_s361d, c_s361e, c_s361f, c_s361g, c_s361h, c_s361i].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T7.N13

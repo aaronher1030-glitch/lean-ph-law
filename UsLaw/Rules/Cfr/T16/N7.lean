@@ -1,1568 +1,1601 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T12.S19
-import UsLaw.Cfr.T12.S6
+import UsLaw.Cfr.T16.S1
 import UsLaw.Cfr.T16.S2
 import UsLaw.Cfr.T16.S3
-import UsLaw.Cfr.T16.S6
-import UsLaw.Usc.T12.S6
-import UsLaw.Usc.T15.S3
-import UsLaw.Usc.T15.S4
+import UsLaw.Usc.T15.S0
+import UsLaw.Usc.T15.S2
 import UsLaw.Usc.T15.S5
-import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T16.N7
 open UsLaw
 
-noncomputable def c_s609_3 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s609.3»,
+noncomputable def c_s1232_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1232.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "a", some 0⟩, rules := [{ kind := .duty, who := "nationwide consumer reporting agencies", what := "provide free electronic credit monitoring to active duty consumers", refs := [⟨UsLaw.Cfr.T16.«s609.2», "a", some 0⟩], quote := "Nationwide consumer reporting agencies must provide" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "b", some 1⟩, rules := [{ kind := .permission, who := "nationwide consumer reporting agencies", what := "condition credit monitoring service upon identity and status proof", refs := [⟨UsLaw.Cfr.T16.«s609.3», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s609.3», "b/1", some 2⟩, ⟨UsLaw.Cfr.T16.«s609.3», "b/2", some 3⟩, ⟨UsLaw.Cfr.T16.«s609.3», "b/3", some 4⟩], quote := "may condition provision of the service" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "consumer", what := "verify active duty status via DOD or agency approval", refs := [⟨UsLaw.Cfr.T16.«s609.3», "c/1/i", some 7⟩, ⟨UsLaw.Cfr.T16.«s609.3», "c/1/ii", some 8⟩], quote := "consumer's status as an active duty" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "c/1/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "c/1/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "c/2", some 9⟩, rules := [{ kind := .duty, who := "nationwide consumer reporting agencies", what := "include procedures allowing all eligible consumers to enroll", quote := "procedures a nationwide consumer reporting agency" },
-        { kind := .effect, who := "nationwide consumer reporting agencies", what := "deemed compliant if monitoring provided upon designated self-certifications", refs := [⟨UsLaw.Cfr.T16.«s609.3», "c", some 5⟩, ⟨UsLaw.Cfr.T16.«s609.3», "c/2/i", some 10⟩, ⟨UsLaw.Cfr.T16.«s609.3», "c/2/ii", some 11⟩, ⟨UsLaw.Cfr.T16.«s609.3», "c/2/iii", some 12⟩], quote := "deemed in compliance with paragraph (c)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "c/2/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "c/2/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "c/2/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "c/3", some 13⟩, rules := [{ kind := .effect, who := "verification of status", what := "valid for two years", quote := "active duty military consumer status is" },
-        { kind := .permission, who := "nationwide consumer reporting agencies", what := "require continued status proof after expiration of two years", refs := [⟨UsLaw.Cfr.T16.«s609.3», "c/1", some 6⟩, ⟨UsLaw.Cfr.T16.«s609.3», "c/2", some 9⟩], quote := "may require the consumer to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "d", some 14⟩, rules := [{ kind := .prohibition, who := "nationwide consumer reporting agency", what := "use or disclose enrollment data except for authorized purposes", exc := ["permitted by d/1 through d/4"], refs := [⟨UsLaw.Cfr.T16.«s609.3», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s609.3», "d/1", some 15⟩, ⟨UsLaw.Cfr.T16.«s609.3», "d/2", some 16⟩, ⟨UsLaw.Cfr.T16.«s609.3», "d/3", some 17⟩, ⟨UsLaw.Cfr.T16.«s609.3», "d/4", some 18⟩], quote := "may be used or disclosed by" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "d/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "d/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "d/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "d/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "e/1", some 20⟩, rules := [{ kind := .duty, who := "nationwide consumer reporting agency", what := "delay product advertising until after consumer has enrolled", when := "accessing enrollment and during enrollment process", refs := [⟨UsLaw.Cfr.T16.«s609.3», "a", some 0⟩], quote := "must be delayed until after the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "e/2", some 21⟩, rules := [{ kind := .prohibition, who := "person", what := "communications must not undermine credit monitoring service purpose", quote := "shall not interfere with, detract from," }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "e/3", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "e/3/i", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "e/3/ii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.3», "f", some 25⟩, rules := [{ kind := .prohibition, who := "nationwide consumer reporting agency", what := "require agreement to non-legally-required terms for monitoring", quote := "shall not ask or require an" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s609_4 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s609.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s609.4», "", none⟩, rules := [{ kind := .duty, who := "nationwide consumer reporting agency", what := "provide required notice within 48 hours of additions", when := "within 48 hours", refs := [⟨UsLaw.Cfr.T16.«s609.3», "a", some 0⟩], quote := "must be provided within 48 hours" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1232.2», "", none⟩, rules := [{ kind := .duty, who := "children's folding chair and stool", what := "comply with all applicable provisions of ASTM F2613-21", quote := "shall comply with all applicable" }] }],
     worded := [none] }
 
-noncomputable def c_s609_5 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s609.5»,
+noncomputable def c_s1233_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1233.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s609.5», "a", some 0⟩, rules := [{ kind := .duty, who := "nationwide consumer reporting agency", what := "include hyperlink to FCRA summary of rights", refs := [⟨UsLaw.Cfr.T16.«s609.3», "a", some 0⟩], quote := "shall include a hyperlink to a" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s609.5», "b", some 1⟩, rules := [{ kind := .duty, who := "nationwide consumer reporting agency", what := "provide FCRA rights summary with each file disclosure", refs := [⟨UsLaw.Cfr.T16.«s609.3», "a", some 0⟩], quote := "shall provide to a consumer, with" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s609_6 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s609.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s609.6», "", none⟩, rules := [{ kind := .effect, who := "provisions of part 609", what := "are separate and severable from one another", quote := "provisions of this part are separate" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1233.1», "", none⟩, rules := [{ kind := .purpose, who := "/us/cfr/t16/pt1233", what := "establish consumer product safety standard for portable hook-on chairs", quote := "establishes a consumer product safety standard" }] }],
     worded := [none] }
 
-noncomputable def c_s610_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s610.1»,
+noncomputable def c_s1233_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1233.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s610.1», "", none⟩, rules := [{ kind := .other, who := "rules formerly at 16 CFR part 610", what := "republished by CFPB at 12 CFR 1022.130", refs := [⟨UsLaw.Cfr.T12.«s1022.130», "", none⟩], quote := "republished by the Consumer Financial Protection" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1233.2», "", none⟩, rules := [{ kind := .duty, who := "portable hook-on chair", what := "comply with all applicable provisions of ASTM F1235-25", quote := "must comply with all applicable" }] }],
     worded := [none] }
 
-noncomputable def c_s611_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s611.1»,
+noncomputable def c_s1234_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1234.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s611.1», "", none⟩, rules := [{ kind := .other, who := "rules formerly at 16 CFR part 611", what := "republished by CFPB at 12 CFR 1022.140", refs := [⟨UsLaw.Cfr.T12.«s1022.140», "", none⟩], quote := "republished by the Consumer Financial Protection" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1234.1», "", none⟩, rules := [{ kind := .purpose, who := "/us/cfr/t16/pt1234", what := "establish consumer product safety standard for infant bath tubs", quote := "establishes a consumer product safety standard" }] }],
     worded := [none] }
 
-noncomputable def c_s613_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s613.1»,
+noncomputable def c_s1234_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1234.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s613.1», "", none⟩, rules := [{ kind := .other, who := "rules formerly at 16 CFR part 613", what := "republished by CFPB at 12 CFR 1022.121", refs := [⟨UsLaw.Cfr.T12.«s1022.121», "", none⟩], quote := "republished by the Consumer Financial Protection" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1234.2», "", none⟩, rules := [{ kind := .duty, who := "infant bath tub", what := "comply with all applicable provisions of ASTM F2670-22", quote := "must comply with all applicable" }] }],
     worded := [none] }
 
-noncomputable def c_s614_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s614.1»,
+noncomputable def c_s1235_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1235.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s614.1», "", none⟩, rules := [{ kind := .other, who := "rules formerly at 16 CFR part 614", what := "republished by CFPB at 12 CFR 1022.123", refs := [⟨UsLaw.Cfr.T12.«s1022.123», "", none⟩], quote := "republished by the Consumer Financial Protection" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1235.1», "", none⟩, rules := [{ kind := .purpose, who := "/us/cfr/t16/pt1235", what := "establish consumer product safety standard for baby changing products", quote := "establishes a consumer product safety standard" }] }],
     worded := [none] }
 
-noncomputable def c_s640_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s640.1»,
+noncomputable def c_s1235_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1235.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s640.1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.1», "a/i", some 1⟩, rules := [{ kind := .effect, who := "part 640", what := "applies to motor vehicle dealer using consumer report", exc := ["primarily for a business purpose"], refs := [⟨UsLaw.Cfr.T16.«s640.2», "p", some 20⟩, ⟨UsLaw.Cfr.T16.«s640.1», "a/ii", some 2⟩], quote := "This part applies to any motor" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.1», "a/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.1», "b", some 3⟩, rules := [{ kind := .power, who := "enforcing agency", what := "enforce part under FCRA sections 621(a) and (b)", refs := [⟨UsLaw.Usc.T15.«s1681s», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1681s», "b", some 6⟩], quote := "enforced in accordance with the enforcement" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T16.«s1235.2», "", none⟩, rules := [{ kind := .duty, who := "baby changing product", what := "comply with all applicable provisions of ASTM F2388-21", quote := "shall comply with all applicable" }] }],
+    worded := [none] }
 
-noncomputable def c_s640_2 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s640.2»,
+noncomputable def c_s1236_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1236.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Adverse action", what := "same meaning as in 15 U.S.C. 1681a(k)(1)(A)", refs := [⟨UsLaw.Usc.T15.«s1681a», "k/1/A", some 35⟩], quote := "same meaning as in 15 U.S.C. 1681a(k)(1)(A)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Annual percentage rate", what := "meaning in 12 CFR 1026.14(b) or 1026.22", refs := [⟨UsLaw.Cfr.T12.«s1026.14», "b", some 3⟩, ⟨UsLaw.Cfr.T12.«s1026.22», "", none⟩], quote := "same meaning as in 12 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Closed-end credit", what := "same meaning as in 12 CFR 1026.2(a)(10)", refs := [⟨UsLaw.Cfr.T12.«s1026.2», "a/10", some 12⟩], quote := "same meaning as in 12 CFR 1026.2(a)(10)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Consumer", what := "same meaning as in 15 U.S.C. 1681a(c)", refs := [⟨UsLaw.Usc.T15.«s1681a», "c", some 2⟩], quote := "same meaning as in 15 U.S.C. 1681a(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Consummation", what := "same meaning as in 12 CFR 1026.2(a)(13)", refs := [⟨UsLaw.Cfr.T12.«s1026.2», "a/13", some 15⟩], quote := "same meaning as in 12 CFR 1026.2(a)(13)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Consumer report", what := "same meaning as in 15 U.S.C. 1681a(d)", refs := [⟨UsLaw.Usc.T15.«s1681a», "d", some 3⟩], quote := "same meaning as in 15 U.S.C. 1681a(d)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Consumer reporting agency", what := "same meaning as in 15 U.S.C. 1681a(f)", refs := [⟨UsLaw.Usc.T15.«s1681a», "f", some 21⟩], quote := "same meaning as in 15 U.S.C. 1681a(f)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Credit", what := "same meaning as in 15 U.S.C. 1681a(r)(5)", refs := [⟨UsLaw.Usc.T15.«s1681a», "r/5", some 97⟩], quote := "same meaning as in 15 U.S.C. 1681a(r)(5)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "i", some 8⟩, rules := [{ kind := .definition, who := "Creditor", what := "same meaning as in 15 U.S.C. 1681a(r)(5)", refs := [⟨UsLaw.Usc.T15.«s1681a», "r/5", some 97⟩], quote := "same meaning as in 15 U.S.C. 1681a(r)(5)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "j", some 9⟩, rules := [{ kind := .definition, who := "Credit card", what := "same meaning as in 15 U.S.C. 1681a(r)(2)", refs := [⟨UsLaw.Usc.T15.«s1681a», "r/2", some 94⟩], quote := "same meaning as in 15 U.S.C. 1681a(r)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "k", some 10⟩, rules := [{ kind := .definition, who := "Credit card issuer", what := "same meaning as in 15 U.S.C. 1681a(r)(1)(A)", refs := [⟨UsLaw.Usc.T15.«s1681a», "r/1/A", some 92⟩], quote := "same meaning as in 15 U.S.C. 1681a(r)(1)(A)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "l", some 11⟩, rules := [{ kind := .definition, who := "Credit score", what := "same meaning as in 15 U.S.C. 1681g(f)(2)(A)", quote := "same meaning as in 15 U.S.C. 1681g(f)(2)(A)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "m", some 12⟩, rules := [{ kind := .definition, who := "Firm offer of credit", what := "same meaning as in 15 U.S.C. 1681a(l)", refs := [⟨UsLaw.Usc.T15.«s1681a», "l", some 44⟩], quote := "same meaning as in 15 U.S.C. 1681a(l)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "n", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "n/1/i", some 15⟩, rules := [{ kind := .definition, who := "Material terms", what := "annual percentage rate for open-end credit plans", exc := ["excluded temporary or penalty rates"], refs := [⟨UsLaw.Cfr.T12.«s226.6», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T12.«s226.6», "b/2/i", some 24⟩], quote := "annual percentage rate required to be" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "n/1/ii", some 16⟩, rules := [{ kind := .definition, who := "Material terms", what := "purchase annual percentage rate for credit cards", refs := [⟨UsLaw.Cfr.T12.«s226.6», "b/2/i", some 24⟩], quote := "annual percentage rate required to be disclosed under 12 CFR 226.6(b)(2)(i) that applies to purchases" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "n/2", some 17⟩, rules := [{ kind := .definition, who := "Material terms", what := "annual percentage rate disclosed for closed-end credit", refs := [⟨UsLaw.Cfr.T12.«s226.17», "c", some 4⟩, ⟨UsLaw.Cfr.T12.«s226.18», "e", some 17⟩], quote := "annual percentage rate required to be disclosed under 12 CFR 226.17(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "n/3", some 18⟩, rules := [{ kind := .definition, who := "Material terms", what := "financial term with most significant impact when no APR", quote := "financial term that varies based on" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "o", some 19⟩, rules := [{ kind := .definition, who := "Materially less favorable", what := "terms where credit cost is significantly greater", quote := "terms granted, extended, or otherwise" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "p", some 20⟩, rules := [{ kind := .definition, who := "Motor vehicle dealer", what := "person excluded from CFPB jurisdiction under 12 USC 5519", refs := [⟨UsLaw.Usc.T12.«s5519», "", none⟩], quote := "person excluded from Consumer Financial" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "q", some 21⟩, rules := [{ kind := .definition, who := "Open-end credit plan", what := "same meaning as in 15 U.S.C. 1602(j)", refs := [⟨UsLaw.Usc.T15.«s1602», "j", some 9⟩], quote := "same meaning as in 15 U.S.C. 1602(j)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.2», "r", some 22⟩, rules := [{ kind := .definition, who := "Person", what := "same meaning as in 15 U.S.C. 1681a(b)", refs := [⟨UsLaw.Usc.T15.«s1681a», "b", some 1⟩], quote := "same meaning as in 15 U.S.C. 1681a(b)" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.1», "", none⟩, rules := [{ kind := .purpose, who := "/us/cfr/t16/pt1236", what := "establish safety standard for infant sleep products", exc := ["/us/cfr/t16/pt1218", "/us/cfr/t16/pt1219", "/us/cfr/t16/pt1220", "/us/cfr/t16/pt1221", "/us/cfr/t16/pt1222"], refs := [⟨UsLaw.Cfr.T16.«s1236.1», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1236.1», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1236.1», "c", some 2⟩, ⟨UsLaw.Cfr.T16.«s1236.1», "d", some 3⟩, ⟨UsLaw.Cfr.T16.«s1236.1», "e", some 4⟩], quote := "applies to all products marketed" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.1», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.1», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.1», "e", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s640_3 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s640.3»,
+noncomputable def c_s1236_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1236.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "provide risk-based pricing notice to consumer", cond := ["a/1", "a/2"], exc := ["otherwise provided in this part"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T16.«s640.3», "a/2", some 2⟩], quote := "a motor vehicle dealer must provide" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.3», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.3», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.3», "b", some 3⟩, rules := [{ kind := .permission, who := "motor vehicle dealer", what := "determine application by directly comparing material terms offered", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "may determine whether paragraph (a) of" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.3», "b/1", some 4⟩, rules := [{ kind := .permission, who := "motor vehicle dealer", what := "comply with paragraph (a) using credit score proxy method", cond := ["b/1/A", "b/1/B"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s640.3», "b/1/A", some 5⟩, ⟨UsLaw.Cfr.T16.«s640.3», "b/1/B", some 6⟩], quote := "may comply with the requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.3», "b/1/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.3», "b/1/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.3», "ii", some 7⟩, rules := [{ kind := .procedure, who := "motor vehicle dealer", what := "apply proxy, tiered pricing, and credit card alternative methods", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s640.3», "b", some 3⟩], quote := "Alternative to the 40/60 cutoff" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.3», "ii/i", some 8⟩, rules := [{ kind := .other, who := "credit card issuer", what := "satisfy notice duty when applying under qualifying program or solicitation", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s226.5a», "", none⟩], quote := "A consumer applies for a credit card" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.3», "ii/ii", some 9⟩, rules := [{ kind := .effect, who := "credit card issuer", what := "satisfy notice duty when providing higher rate based on report", cond := ["ii/i"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s640.3», "ii/i", some 8⟩, ⟨UsLaw.Cfr.T16.«s640.2», "n/1/ii", some 16⟩], quote := "Based in whole or in part on" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.3», "ii/d", some 10⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "provide risk-based pricing notice to consumer", cond := ["uses consumer report in reviewing credit", "increases APR based on consumer report"], exc := ["otherwise provided in this part"], refs := [⟨UsLaw.Cfr.T16.«s640.2», "n/1/ii", some 16⟩], quote := "must provide a risk-based pricing notice" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "a", some 0⟩, rules := [{ kind := .duty, who := "infant sleep product", what := "comply with ASTM F3118-17a", exc := ["b"], refs := [⟨UsLaw.Cfr.T16.«s1236.2», "b", some 1⟩], quote := "each infant sleep product must comply" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/1/i", some 3⟩, rules := [{ kind := .other, who := "ASTM F3118-17a introduction", what := "address incidents associated with infant sleep products identified by CPSC", refs := [⟨UsLaw.Cfr.T16.«s1236.2», "b/1/i/A", some 4⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/1/i/B", some 5⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/1/i/C", some 6⟩], quote := "Introduction. This consumer safety specification addresses" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/1/i/A", some 4⟩, rules := [{ kind := .purpose, who := "ASTM F3118-17a", what := "attempt to minimize fall hazards, asphyxiation, suffocation, and obstruction", quote := "attempts to minimize the following" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/1/i/B", some 5⟩, rules := [{ kind := .purpose, who := "ASTM F3118-17a", what := "address uncovered infant sleep products and reduce deaths", quote := "The purpose of the standard is" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/1/i/C", some 6⟩, rules := [{ kind := .other, who := "ASTM F3118-17a", what := "written within current state of the art and updated when necessary", quote := "written within the current state-of-the-art" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/2", some 8⟩, rules := [{ kind := .effect, who := "ASTM F3118-17a section 1.1", what := "replace infant inclined sleep products with infant sleep products", quote := "replace the term “infant inclined" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/3", some 9⟩, rules := [{ kind := .effect, who := "ASTM F3118-17a section 1.2", what := "replace infant inclined sleep products with infant sleep products", quote := "replace the term “infant inclined" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/4/i", some 11⟩, rules := [{ kind := .definition, who := "infant sleep product", what := "product marketed or intended for sleeping accommodation for infant up to 5 months", exc := ["/us/cfr/t16/pt1218", "/us/cfr/t16/pt1219", "/us/cfr/t16/pt1220", "/us/cfr/t16/pt1221", "/us/cfr/t16/pt1222"], refs := [⟨UsLaw.Cfr.T16.«s1236.2», "b/4/i/A", some 12⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/4/i/B", some 13⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/4/i/C", some 14⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/4/i/D", some 15⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/4/i/E", some 16⟩], quote := "covers infant sleep products, including inclined" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/4/i/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/4/i/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/4/i/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/4/i/D", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/4/i/E", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/4/ii", some 17⟩, rules := [{ kind := .duty, who := "infant sleep product", what := "meet applicable CPSC or ASTM requirements when in convertible use mode", quote := "the product shall meet the applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/4/iii", some 18⟩, rules := [{ kind := .exemption, who := "crib mattresses meeting ASTM F2933", what := "standard specifications do not cover product", quote := "are not covered by the specifications" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/5", some 19⟩, rules := [{ kind := .effect, who := "ASTM F3118-17a section 1.4", what := "replace infant inclined sleep product with infant sleep product", quote := "replace the term “infant inclined" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/6", some 20⟩, rules := [{ kind := .effect, who := "ASTM F3118-17a section 2.1", what := "replace referenced standards with listed ASTM specifications", refs := [⟨UsLaw.Cfr.T16.«s1236.2», "b/6/i", some 21⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/6/ii", some 22⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/6/iii", some 23⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/6/iv", some 24⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/6/v", some 25⟩], quote := "Instead of complying with section 2.1" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/6/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/6/ii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/6/iii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/6/iv", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/6/v", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/7", some 26⟩, rules := [{ kind := .effect, who := "ASTM F3118-17a section 2.2", what := "replace referenced standards with listed CPSC standards", refs := [⟨UsLaw.Cfr.T16.«s1236.2», "b/7/i", some 27⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/7/ii", some 28⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/7/iii", some 29⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/7/iv", some 30⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/7/v", some 31⟩], quote := "Instead of complying with section 2.2" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/7/i", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/7/ii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/7/iii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/7/iv", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/7/v", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/8", some 32⟩, rules := [{ kind := .exemption, who := "infant sleep product", what := "need not comply with sections 2.3 and 2.4 of ASTM F3118-17a", quote := "Do not comply with sections 2.3" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/9", some 33⟩, rules := [{ kind := .exemption, who := "infant sleep product", what := "need not comply with sections 3.1.1 through 3.1.6 of ASTM F3118-17a", quote := "Do not comply with sections 3.1.1" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/10", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/10/i", some 35⟩, rules := [{ kind := .definition, who := "infant sleep product", what := "product intended for sleeping accommodation for infant up to 5 months old", exc := ["/us/cfr/t16/pt1218", "/us/cfr/t16/pt1219", "/us/cfr/t16/pt1220", "/us/cfr/t16/pt1221", "/us/cfr/t16/pt1222"], refs := [⟨UsLaw.Cfr.T16.«s1236.2», "b/10/i/A", some 36⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/10/i/B", some 37⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/10/i/C", some 38⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/10/i/D", some 39⟩, ⟨UsLaw.Cfr.T16.«s1236.2», "b/10/i/E", some 40⟩], quote := "3.1.7 infant sleep product, n—a" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/10/i/A", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/10/i/B", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/10/i/C", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/10/i/D", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/10/i/E", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/10/ii", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/11", some 42⟩, rules := [{ kind := .exemption, who := "infant sleep product", what := "need not comply with sections 3.1.7.1 through 3.1.13 of ASTM F3118-17a", quote := "Do not comply with sections 3.1.7.1" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/12", some 43⟩, rules := [{ kind := .exemption, who := "infant sleep product", what := "need not comply with section 3.1.15 through 3.1.16 of ASTM F3118-17a", quote := "Do not comply with section 3.1.15" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/13", some 44⟩, rules := [{ kind := .exemption, who := "infant sleep product", what := "need not comply with section 5 of ASTM F3118-17a", quote := "Do not comply with section 5" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/14", some 45⟩, rules := [{ kind := .exemption, who := "infant sleep product", what := "need not comply with sections 6.1 through 6.8 of ASTM F3118-17a", quote := "Do not comply with sections 6.1" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/15", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/15/i", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/15/ii", some 48⟩, rules := [{ kind := .prohibition, who := "infant sleep product", what := "seat back or sleep surface angle relative to horizontal must not exceed 10 degrees", quote := "shall not exceed 10 degrees when" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/15/iii", some 49⟩, rules := [{ kind := .exemption, who := "infant sleep product", what := "need not comply with 6.9.2 of ASTM F3118-17a", quote := "Do not comply with 6.9.2" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/15/iv", some 50⟩, rules := [{ kind := .duty, who := "infant sleep product", what := "meet 16 CFR part 1218 including conforming to bassinet/cradle definition", quote := "shall meet, 16 CFR part 1218" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/16", some 51⟩, rules := [{ kind := .exemption, who := "infant sleep product", what := "need not comply with sections 6.10 through 7.10 of ASTM F3118-17a", quote := "Do not comply with sections 6.10" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/17", some 52⟩, rules := [{ kind := .exemption, who := "infant sleep product", what := "need not comply with section 7.11.1.3 of ASTM F3118-17a", quote := "Do not comply with section 7.11.1.3" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/18", some 53⟩, rules := [{ kind := .effect, who := "ASTM F3118-17a section 7.11.2", what := "replace designated phrase with Infant Sleep Products", quote := "replace “Infant Inclined Sleep Product and" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/19", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/19/i", some 55⟩, rules := [{ kind := .procedure, who := "tester", what := "place product in recommended highest sleep angle position if applicable", quote := "place the product in the manufacturer's" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/19/ii", some 56⟩, rules := [{ kind := .procedure, who := "tester", what := "place hinged weight gage and digital protractor in product", quote := "Place the hinged weight gage-infant in" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/20", some 57⟩, rules := [{ kind := .exemption, who := "infant sleep product", what := "need not comply with sections 7.11.3 through 9 or Appendix", quote := "Do not comply with sections 7.11.3" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/21", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/21/i", some 59⟩, rules := [{ kind := .effect, who := "ASTM F3118-17a", what := "add section 10.2 infant sleep product", quote := "Add section 10.2 to ASTM F3118-17a" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1236.2», "b/21/ii", some 60⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60] }
 
-noncomputable def c_s640_4 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s640.4»,
+noncomputable def c_s1237_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1237.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a/i", some 1⟩, rules := [{ kind := .duty, who := "person", what := "state credit report includes credit history information", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "A statement that a consumer report" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a/ii", some 2⟩, rules := [{ kind := .duty, who := "person", what := "state terms were set based on consumer report", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "A statement that the terms offered" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a/iii", some 3⟩, rules := [{ kind := .duty, who := "person", what := "state terms may be less favorable than others", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "A statement that the terms offered may" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a/iv", some 4⟩, rules := [{ kind := .duty, who := "person", what := "encourage verifying accuracy and state dispute right", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "A statement that the consumer is encouraged" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a/v", some 5⟩, rules := [{ kind := .duty, who := "person", what := "identify each consumer reporting agency furnishing used report", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "The identity of each consumer reporting agency" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a/vi", some 6⟩, rules := [{ kind := .duty, who := "person", what := "state 60-day free credit report right under federal law", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "A statement that federal law gives" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a/vii", some 7⟩, rules := [{ kind := .duty, who := "person", what := "inform how to obtain report and provide contact info", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "A statement informing the consumer how" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a/viii", some 8⟩, rules := [{ kind := .duty, who := "person", what := "direct consumers to CFPB and FTC websites", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "A statement directing consumers to the websites" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a/ix", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a/ix/A", some 10⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "state credit score definition and usage explanation", cond := ["credit score used in setting terms"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "A statement that a credit score is" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a/ix/B", some 11⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "state credit score used in making credit decision", cond := ["credit score used in setting terms"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "The credit score used by the motor" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a/ix/C", some 12⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "state range of possible credit scores under model", cond := ["credit score used in setting terms"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "The range of possible credit scores under" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a/ix/D", some 13⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "state key factors adversely affecting credit score", cond := ["credit score used in setting terms"], amt := "max 4 factors, max 5 if enquiries", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "All of the key factors that adversely" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a/ix/E", some 14⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "state date credit score was created", cond := ["credit score used in setting terms"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "The date on which the credit score" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "a/ix/F", some 15⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "state name of person providing credit score", cond := ["credit score used in setting terms"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "The name of the consumer reporting agency" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "i", some 16⟩, rules := [{ kind := .duty, who := "credit card issuer", what := "state consumer report includes credit history information", quote := "A statement that a consumer report (or" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "ii", some 17⟩, rules := [{ kind := .duty, who := "credit card issuer", what := "include specified account review disclosures in notice", quote := "A statement that the credit card issuer" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "ii/A", some 18⟩, rules := [{ kind := .duty, who := "credit card issuer", what := "state credit score definition and usage explanation", cond := ["credit score used in increasing APR"], quote := "A statement that a credit score is" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "ii/B", some 19⟩, rules := [{ kind := .duty, who := "credit card issuer", what := "state credit score used in credit decision", cond := ["credit score used in increasing APR"], quote := "The credit score used by the credit" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "ii/C", some 20⟩, rules := [{ kind := .duty, who := "credit card issuer", what := "state range of possible credit scores under model", cond := ["credit score used in increasing APR"], quote := "The range of possible credit scores under" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "ii/D", some 21⟩, rules := [{ kind := .duty, who := "credit card issuer", what := "state key factors adversely affecting credit score", cond := ["credit score used in increasing APR"], amt := "max 4 factors, max 5 if enquiries", quote := "All of the key factors that adversely" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "ii/E", some 22⟩, rules := [{ kind := .duty, who := "credit card issuer", what := "state date credit score was created", cond := ["credit score used in increasing APR"], quote := "The date on which the credit score" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "ii/F", some 23⟩, rules := [{ kind := .duty, who := "credit card issuer", what := "state name of person providing credit score", cond := ["credit score used in increasing APR"], quote := "The name of the consumer reporting agency" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "ii/F/i", some 24⟩, rules := [{ kind := .duty, who := "person", what := "provide notice clearly and conspicuously", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "Clear and conspicuous; and" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "ii/F/ii", some 25⟩, rules := [{ kind := .duty, who := "person", what := "provide notice in oral, written, or electronic form", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "Provided to the consumer in oral, written," }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "ii/F/c", some 26⟩, rules := [{ kind := .duty, who := "person", what := "provide risk-based pricing notice within required timeframes", exc := ["paragraph (c)(3) applies"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "", none⟩, ⟨UsLaw.Cfr.T16.«s640.5», "", none⟩], quote := "a risk-based pricing notice must be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.4», "ii/F/d", some 27⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include designated score and related information in notice", cond := ["two or more scores obtained"], refs := [⟨UsLaw.Cfr.T16.«s640.4», "a/ix", some 9⟩, ⟨UsLaw.Cfr.T16.«s640.4», "ii/A", some 18⟩], quote := "must include that credit score and information" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+      { loc := ⟨UsLaw.Cfr.T16.«s1237.1», "", none⟩, rules := [{ kind := .purpose, who := "/us/cfr/t16/pt1237", what := "establish consumer product safety standard for booster seats", quote := "establishes a consumer product safety standard" }] }],
+    worded := [none] }
 
-noncomputable def c_s640_5 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s640.5»,
+noncomputable def c_s1237_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1237.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "a", some 0⟩, rules := [{ kind := .exemption, who := "motor vehicle dealer", what := "not provide risk-based pricing notice to consumer", cond := ["consumer applies for specific material terms", "consumer granted those terms"], exc := ["terms specified using report after application"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "not required to provide a risk-based pricing" },
-        { kind := .definition, who := "specific material terms", what := "single material term or set of material terms", quote := "“specific material terms” means a single material" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "b", some 1⟩, rules := [{ kind := .exemption, who := "motor vehicle dealer", what := "not provide risk-based pricing notice to consumer", cond := ["adverse action notice provided under FCRA"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "not required to provide a risk-based pricing" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "c/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "c/ii", some 4⟩, rules := [{ kind := .exemption, who := "motor vehicle dealer", what := "not provide risk-based pricing notice to consumer", cond := ["obtains prescreened list report under FCRA", "uses report to make firm credit offer"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "not required to provide a risk-based pricing" },
-        { kind := .effect, who := "firm offer of credit", what := "exception applies despite more favorable offers to others", quote := "exception applies to any firm offer of" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "d/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "d/ii", some 7⟩, rules := [{ kind := .exemption, who := "motor vehicle dealer", what := "not provide risk-based pricing notice to consumer", cond := ["consumer requests residential real property secured credit", "motor vehicle dealer provides required notice"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "not required to provide a risk-based pricing" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "d/ii/A", some 8⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement consumer report is credit history record", scope := "d/ii notice", quote := "statement that a consumer report (or credit" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "d/ii/B", some 9⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement credit score reflects consumer report info", scope := "d/ii notice", quote := "statement that a credit score is a" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "d/ii/C", some 10⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement score affects credit availability and cost", scope := "d/ii notice", quote := "statement that the consumer's credit score can" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "d/ii/D", some 11⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include information required by FCRA section 609(g)", scope := "d/ii notice", quote := "information required to be disclosed to the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "d/ii/E", some 12⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include credit score distribution graph or comparative statement", scope := "d/ii notice", quote := "distribution of credit scores among consumers who" },
-        { kind := .effect, who := "person providing score", what := "use of graph or statement from provider complies", quote := "deemed to comply with this requirement" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "d/ii/F", some 13⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement encouraging verification and dispute rights", scope := "d/ii notice", quote := "statement that the consumer is encouraged to" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "d/ii/G", some 14⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement of right to free annual reports", scope := "d/ii notice", quote := "statement that federal law gives the consumer" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "d/ii/H", some 15⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include contact info for centralized report source", scope := "d/ii notice", quote := "Contact information for the centralized source from" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "d/ii/I", some 16⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement directing to Board and FTC websites", scope := "d/ii notice", quote := "statement directing consumers to the websites of" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "i", some 17⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "provide clear and conspicuous residential credit score notice", scope := "d/ii notice", quote := "Clear and conspicuous" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii", some 18⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "provide notice on or with FCRA 609(g) notice", scope := "d/ii notice", quote := "Provided on or with the notice required" },
-        { kind := .duty, who := "motor vehicle dealer", what := "segregate notice from other information except 609(g) notice", scope := "d/ii notice", quote := "Segregated from other information provided to the" },
-        { kind := .duty, who := "motor vehicle dealer", what := "provide notice in writing in retainable form", scope := "d/ii notice", quote := "Provided to the consumer in writing and" },
-        { kind := .procedure, who := "motor vehicle dealer", what := "provide notice at 609(g) disclosure time and before consummation", when := "at or before consummation or first transaction", refs := [⟨UsLaw.Cfr.T16.«s640.5», "d/ii", some 7⟩], quote := "provided to the consumer at the time" },
-        { kind := .duty, who := "motor vehicle dealer", what := "disclose credit score used in setting credit terms", cond := ["obtains two or more credit scores"], scope := "d/ii notice", quote := "must include that credit score and the" },
-        { kind := .duty, who := "motor vehicle dealer", what := "disclose one score used in setting credit terms", cond := ["obtains and uses multiple credit scores"], scope := "d/ii notice", quote := "must include one of those credit scores" },
-        { kind := .permission, who := "motor vehicle dealer", what := "include more than one credit score with information", scope := "d/ii notice", quote := "may, at the motor vehicle dealer's option," },
-        { kind := .effect, who := "Model Form A-3", what := "appropriate use is deemed to comply with requirements", refs := [⟨UsLaw.Cfr.T16.«s640.5», "d", some 5⟩], quote := "deemed to comply with the requirements of" },
-        { kind := .permission, who := "motor vehicle dealer", what := "use of model form is optional", refs := [⟨UsLaw.Cfr.T16.«s640.5», "d", some 5⟩], quote := "Use of the model form is optional" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/ii", some 20⟩, rules := [{ kind := .exemption, who := "motor vehicle dealer", what := "not provide risk-based pricing notice to consumer", cond := ["credit requested not secured by residential property", "motor vehicle dealer provides required notice"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "not required to provide a risk-based pricing" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/ii/A", some 21⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement consumer report is credit history record", scope := "ii/ii notice", quote := "statement that a consumer report (or credit" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/ii/B", some 22⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement credit score reflects consumer report info", scope := "ii/ii notice", quote := "statement that a credit score is a" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/ii/C", some 23⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement score affects credit availability and cost", scope := "ii/ii notice", quote := "statement that the consumer's credit score can" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/ii/D", some 24⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include current or most recent credit score calculated", scope := "ii/ii notice", quote := "current credit score of the consumer or" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/ii/E", some 25⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include range of possible credit scores under model", scope := "ii/ii notice", quote := "range of possible credit scores under the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/ii/F", some 26⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include credit score distribution graph or comparative statement", scope := "ii/ii notice", quote := "distribution of credit scores among consumers who" },
-        { kind := .effect, who := "person providing score", what := "use of graph or statement from provider complies", quote := "deemed to comply with this requirement" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/ii/G", some 27⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include date credit score was created", scope := "ii/ii notice", quote := "date on which the credit score was" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/ii/H", some 28⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include name of entity providing credit score", scope := "ii/ii notice", quote := "name of the consumer reporting agency or" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/ii/I", some 29⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement encouraging verification and dispute rights", scope := "ii/ii notice", quote := "statement that the consumer is encouraged to" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/ii/J", some 30⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement of right to free annual reports", scope := "ii/ii notice", quote := "statement that federal law gives the consumer" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/ii/K", some 31⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include contact info for centralized report source", scope := "ii/ii notice", quote := "Contact information for the centralized source from" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/ii/L", some 32⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement directing to FRB and FTC websites", scope := "ii/ii notice", quote := "statement directing consumers to the websites of" },
-        { kind := .duty, who := "motor vehicle dealer", what := "ensure credit score notice is clear and conspicuous", scope := "ii/ii notice", quote := "Clear and conspicuous" },
-        { kind := .duty, who := "motor vehicle dealer", what := "segregate credit score notice from other information", scope := "ii/ii notice", quote := "Segregated from other information provided to the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/iii", some 33⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "provide notice in writing in retainable form", scope := "ii/ii notice", quote := "Provided to the consumer in writing and" },
-        { kind := .procedure, who := "motor vehicle dealer", what := "provide notice as soon as practicable after score obtained", when := "at or before consummation or first transaction", refs := [⟨UsLaw.Cfr.T16.«s640.5», "ii/ii", some 20⟩], quote := "provided to the consumer as soon as" },
-        { kind := .duty, who := "motor vehicle dealer", what := "disclose credit score used in setting credit terms", cond := ["obtains two or more credit scores"], scope := "ii/ii notice", quote := "must include that credit score and the" },
-        { kind := .duty, who := "motor vehicle dealer", what := "disclose one score used in setting credit terms", cond := ["obtains and uses multiple credit scores"], scope := "ii/ii notice", quote := "must include one of those credit scores" },
-        { kind := .permission, who := "motor vehicle dealer", what := "include more than one credit score with information", scope := "ii/ii notice", quote := "may, at the motor vehicle dealer's option," },
-        { kind := .effect, who := "Model Form A-4", what := "appropriate use is deemed to comply with requirements", quote := "deemed to comply with the requirements of" },
-        { kind := .permission, who := "motor vehicle dealer", what := "use of model form is optional", quote := "Use of the model form is optional" },
-        { kind := .exemption, who := "motor vehicle dealer", what := "not provide risk-based pricing notice to consumer", cond := ["score not available from regular CRA", "no score obtained from another CRA", "required notice provided to consumer"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "not required to provide a risk-based pricing" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/iii/A", some 34⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement consumer report includes credit history info", scope := "(f)(1)(iii) notice", quote := "statement that a consumer report (or credit" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/iii/B", some 35⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement credit score responds to history changes", scope := "(f)(1)(iii) notice", quote := "statement that a credit score is a" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/iii/C", some 36⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement higher scores generally yield better terms", scope := "(f)(1)(iii) notice", quote := "statement that credit scores are important because" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/iii/D", some 37⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement lacking score affects credit and cost", scope := "(f)(1)(iii) notice", quote := "statement that not having a credit score" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/iii/E", some 38⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement credit score unavailable and name agency", scope := "(f)(1)(iii) notice", quote := "statement that a credit score about the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/iii/F", some 39⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement encouraging verification and dispute rights", scope := "(f)(1)(iii) notice", quote := "statement that the consumer is encouraged to" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/iii/G", some 40⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement of right to free annual reports", scope := "(f)(1)(iii) notice", quote := "statement that federal law gives the consumer" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/iii/H", some 41⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include contact info for centralized report source", scope := "(f)(1)(iii) notice", quote := "contact information for the centralized source from" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.5», "ii/iii/I", some 42⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "include statement directing to Board and FTC websites", scope := "(f)(1)(iii) notice", quote := "statement directing consumers to the websites of" },
-        { kind := .duty, who := "motor vehicle dealer", what := "ensure unavailable score notice is clear and conspicuous", scope := "(f)(1)(iii) notice", quote := "Clear and conspicuous" },
-        { kind := .duty, who := "motor vehicle dealer", what := "segregate notice from other information provided to consumer", scope := "(f)(1)(iii) notice", quote := "Segregated from other information provided to the" },
-        { kind := .duty, who := "motor vehicle dealer", what := "provide notice in writing in retainable form", scope := "(f)(1)(iii) notice", quote := "Provided to the consumer in writing and" },
-        { kind := .procedure, who := "motor vehicle dealer", what := "provide notice as soon as practicable after request", when := "not later than consummation or first transaction", quote := "provided to the consumer as soon as" },
-        { kind := .effect, who := "Model Form A-5", what := "appropriate use is deemed to comply with requirements", quote := "deemed to comply with the requirements of" },
-        { kind := .permission, who := "motor vehicle dealer", what := "use of model form is optional", quote := "Use of the model form is optional" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
+      { loc := ⟨UsLaw.Cfr.T16.«s1237.2», "", none⟩, rules := [{ kind := .duty, who := "booster seat", what := "comply with all applicable provisions of ASTM F2640-18", quote := "must comply with all applicable" }] }],
+    worded := [none] }
 
-noncomputable def c_s640_6 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s640.6»,
+noncomputable def c_s1238_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1238.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s640.6», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.6», "a", some 0⟩, rules := [{ kind := .right, who := "consumer", what := "receive no more than one notice per credit provision", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s640.5», "d", some 5⟩], quote := "entitled to no more than one" },
-        { kind := .duty, who := "creditor", what := "provide another risk-based pricing notice", cond := ["conditions set forth in § 640.3(d) are met"], quote := "another risk-based pricing notice is required" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.6», "b", some 1⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "provide risk-based pricing notice or satisfy exception", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s640.5», "d", some 5⟩], quote := "must provide the risk-based pricing notice" },
-        { kind := .exemption, who := "purchaser or assignee", what := "part requirements and notice duties do not apply", refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s640.5», "d", some 5⟩], quote := "not subject to the requirements of this part" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s640.6», "ii", some 2⟩, rules := [{ kind := .duty, who := "bank or finance company", what := "provide notice based on own offered terms", cond := ["bank or finance company initially payable"], quote := "must provide the risk-based pricing notice" },
-        { kind := .permission, who := "bank or finance company", what := "comply via dealer providing notices before consummation", quote := "may comply with this rule if" },
-        { kind := .duty, who := "motor vehicle dealer", what := "provide notice to each consumer", cond := ["transaction involves two or more consumers"], refs := [⟨UsLaw.Cfr.T16.«s640.3», "a", some 0⟩], quote := "must provide a notice to each consumer" },
-        { kind := .duty, who := "motor vehicle dealer", what := "provide separate notice containing only that consumer's score", cond := ["notice includes a credit score"], quote := "must contain only the credit score(s)" },
-        { kind := .permission, who := "motor vehicle dealer", what := "provide single notice addressed to both consumers", cond := ["consumers share address", "notice omits credit score"], quote := "may satisfy the requirements by providing" },
-        { kind := .duty, who := "motor vehicle dealer", what := "provide separate credit score disclosure notice to each", cond := ["transaction involves two or more consumers"], refs := [⟨UsLaw.Cfr.T16.«s640.5», "d", some 5⟩], quote := "must provide a separate notice to each consumer" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1238.1», "", none⟩, rules := [{ kind := .purpose, who := "/us/cfr/t16/pt1238", what := "establish consumer product safety standard for stationary activity centers", quote := "establishes a consumer product safety standard" }] }],
+    worded := [none] }
+
+noncomputable def c_s1238_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1238.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1238.2», "", none⟩, rules := [{ kind := .duty, who := "stationary activity center", what := "comply with all applicable provisions of ASTM F2012-24", quote := "shall comply with all applicable" }] }],
+    worded := [none] }
+
+noncomputable def c_s1239_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1239.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1239.1», "", none⟩, rules := [{ kind := .purpose, who := "/us/cfr/t16/pt1239", what := "establish consumer product safety standard for gates and enclosures", quote := "establishes a consumer product safety standard" }] }],
+    worded := [none] }
+
+noncomputable def c_s1239_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1239.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1239.2», "", none⟩, rules := [{ kind := .duty, who := "gate and enclosure", what := "comply with all applicable provisions of ASTM F1004-25", quote := "must comply with all applicable" }] }],
+    worded := [none] }
+
+noncomputable def c_s1241_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1241.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.1», "", none⟩, rules := [{ kind := .purpose, who := "/us/cfr/t16/pt1241", what := "establish consumer product safety standard for crib mattresses under ASTM F2933", quote := "establishes a consumer product safety standard" }] }],
+    worded := [none] }
+
+noncomputable def c_s1241_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1241.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "a", some 0⟩, rules := [{ kind := .duty, who := "each crib mattress", what := "comply with all applicable provisions of ASTM F2933-25", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T16.«s1241.3», "", none⟩, ⟨UsLaw.Cfr.T16.«s1241.2», "b", some 1⟩], quote := "each crib mattress must comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "full-size crib mattress", what := "measure dimensions at least 27 1/4 in. wide", refs := [⟨UsLaw.Cfr.T16.«s1241.2», "b/9", some 22⟩], quote := "dimensions of a full-size crib mattress shall" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/2/i", some 6⟩, rules := [{ kind := .definition, who := "product", what := "a non-full-size crib", scope := "section 5.6.2", quote := "the term product refers to a" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "mattress supplied with non-full-size crib", what := "meet specified sections of ASTM F406 when tested", refs := [⟨UsLaw.Cfr.T16.«s1241.3», "", none⟩], quote := "Shall meet the applicable requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/2/iii", some 8⟩, rules := [{ kind := .duty, who := "after-market mattress for non-full-size crib", what := "meet specified sections of ASTM F406 when tested", quote := "Shall be treated as though the mattresses" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/2/iv", some 9⟩, rules := [{ kind := .duty, who := "after-market mattress for non-full-size crib", what := "be at least size of original mattress and flat", quote := "must be at least the same size" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/2/v", some 10⟩, rules := [{ kind := .duty, who := "after-market mattress for non-full-size crib", what := "include floor support structure at least as thick", cond := ["original equipment mattress includes floor support structure"], quote := "must include a floor support structure that" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/2/vi", some 11⟩, rules := [{ kind := .duty, who := "after-market mattress for non-full-size crib", what := "provide equivalent storage accommodations for manual", cond := ["original equipment mattress includes manual storage accommodations"], quote := "shall provide equivalent storage accommodations for" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/3/i", some 13⟩, rules := [{ kind := .definition, who := "product", what := "a play yard", scope := "section 5.8", quote := "the term “product” refers to a" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/3/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/3/ii/A", some 15⟩, rules := [{ kind := .duty, who := "after-market mattress and product", what := "meet applicable requirements of ASTM F406 when tested", quote := "shall meet the applicable requirements of the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/3/ii/B", some 16⟩, rules := [{ kind := .duty, who := "after-market mattress for play yard bassinet", what := "meet applicable requirements of ASTM F2194 when tested", cond := ["used in play yard bassinet attachment"], refs := [⟨UsLaw.Cfr.T16.«s1241.3», "", none⟩], quote := "mattress shall also meet the applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/4", some 17⟩, rules := [{ kind := .effect, who := "section 6.2.2 of ASTM F2933-25", what := "renumbered to section 6.2.3", quote := "Renumber section 6.2.2 of ASTM F2933-25" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/5", some 18⟩, rules := [{ kind := .effect, who := "section 6.2.2.1 of ASTM F2933-25", what := "renumbered to section 6.2.3.1", quote := "Renumber section 6.2.2.1 of ASTM F2933-25" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/6", some 19⟩, rules := [{ kind := .effect, who := "section 6.2.2.2 of ASTM F2933-25", what := "renumbered to section 6.2.3.2", quote := "Renumber section 6.2.2.2 of ASTM F2933-25" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/7", some 20⟩, rules := [{ kind := .effect, who := "section 6.2.2.3 of ASTM F2933-25", what := "renumbered to section 6.2.3.3", quote := "Renumber section 6.2.2.3 of ASTM F2933-25" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/8", some 21⟩, rules := [{ kind := .effect, who := "section 6.2.2.4 of ASTM F2933-25", what := "renumbered to section 6.2.3.4", quote := "Renumber section 6.2.2.4 of ASTM F2933-25" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/9", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/9/i", some 23⟩, rules := [{ kind := .procedure, who := "tester", what := "place test mattress sheet wrapped fully around mattress", quote := "test mattress sheet shall be placed" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/9/ii", some 24⟩, rules := [{ kind := .procedure, who := "tester", what := "repeat 6.2.3.2 and measure shortest corner gap", refs := [⟨UsLaw.Cfr.T16.«s1241.2», "b/11", some 29⟩], quote := "Repeat step 6.2.3.2. Then measure" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/9/iii", some 25⟩, rules := [{ kind := .procedure, who := "tester", what := "rotate mattress 180 degrees and repeat 6.2.3.6", refs := [⟨UsLaw.Cfr.T16.«s1241.2», "b/9/ii", some 24⟩], quote := "Rotate the mattress 180° such that" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/10", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/10/i", some 27⟩, rules := [{ kind := .duty, who := "tester", what := "use 100 percent cotton fitted washed test sheet", quote := "The mattress sheet shall be 100%" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/10/ii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.2», "b/11", some 29⟩, rules := [{ kind := .effect, who := "figure 12", what := "added to section 6 of ASTM F2933-25", quote := "Add the following Figure to section 6" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s1241_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1241.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.3», "", none⟩, rules := [{ kind := .procedure, who := "public", what := "inspect or obtain approved IBR material", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "All approved incorporation by reference (IBR)" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.3», "a", some 0⟩, rules := [{ kind := .effect, who := "ASTM F406-24", what := "incorporated by reference into section 1241.2", refs := [⟨UsLaw.Cfr.T16.«s1241.2», "", none⟩], quote := "ASTM F406-24, Standard Consumer Safety Specification" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.3», "b", some 1⟩, rules := [{ kind := .effect, who := "ASTM F2194-25", what := "incorporated by reference into section 1241.2", refs := [⟨UsLaw.Cfr.T16.«s1241.2», "", none⟩], quote := "ASTM F2194-25, Standard Consumer Safety Specification" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1241.3», "c", some 2⟩, rules := [{ kind := .effect, who := "ASTM F2933-25", what := "incorporated by reference into section 1241.2", refs := [⟨UsLaw.Cfr.T16.«s1241.2», "", none⟩], quote := "ASTM F2933-25, Standard Consumer Safety Specification" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s641_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s641.1»,
+noncomputable def c_s1242_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1242.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s641.1», "a", some 0⟩, rules := [{ kind := .other, who := "user of consumer report", what := "section applies to CFPB-excluded motor vehicle dealers", refs := [⟨UsLaw.Usc.T12.«s5519», "", none⟩], quote := "This section applies to users" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s641.1», "b", some 1⟩, rules := [{ kind := .definition, who := "notice of address discrepancy", what := "notice from consumer reporting agency of substantial address difference", refs := [⟨UsLaw.Usc.T15.«s1681a», "p", some 74⟩, ⟨UsLaw.Usc.T15.«s1681c», "h/1", some 30⟩], quote := "notice of address discrepancy means" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s641.1», "c", some 2⟩, rules := [{ kind := .duty, who := "user", what := "develop and implement reasonable policies to form belief", when := "user receives notice of address discrepancy", quote := "must develop and implement reasonable policies" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s641.1», "c/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s641.1», "c/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s641.1», "c/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s641.1», "ii", some 6⟩, rules := [{ kind := .duty, who := "user", what := "develop and implement policies to furnish confirmed address", cond := ["forms belief", "continues relationship", "regularly furnishes data"], refs := [⟨UsLaw.Usc.T15.«s1681a», "p", some 74⟩, ⟨UsLaw.Cfr.T16.«s641.1», "ii/i", some 7⟩, ⟨UsLaw.Cfr.T16.«s641.1», "ii/ii", some 8⟩, ⟨UsLaw.Cfr.T16.«s641.1», "ii/iii", some 9⟩], quote := "must develop and implement reasonable policies" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s641.1», "ii/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s641.1», "ii/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s641.1», "ii/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s641.1», "ii/iv", some 10⟩, rules := [{ kind := .duty, who := "user", what := "policies must provide for furnishing confirmed address", when := "reporting period establishing relationship with consumer", refs := [⟨UsLaw.Usc.T15.«s1681a», "p", some 74⟩], quote := "must provide that the user will furnish" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "part 1242", what := "prescribe requirements reducing nursing pillow death and injury", refs := [⟨UsLaw.Cfr.T16.«s1242.2», "", none⟩], quote := "prescribes requirements intended to reduce the risk" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.1», "b", some 1⟩, rules := [{ kind := .duty, who := "nursing pillow manufactured after April 23, 2025", what := "comply with requirements of this part", exc := ["provided in paragraph (c)"], when := "after April 23, 2025", refs := [⟨UsLaw.Cfr.T16.«s1242.1», "c", some 2⟩], quote := "all nursing pillows that are manufactured after" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.1», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.1», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "maternity pillows", what := "exempt from part 1242", refs := [⟨UsLaw.Cfr.T16.«s1242.2», "", none⟩], quote := "Maternity pillows, as defined in § 1242.2" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.1», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "sling carriers", what := "exempt from part 1242", quote := "Sling carriers, as defined in 16 CFR" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.1», "c/3", some 5⟩, rules := [{ kind := .exemption, who := "soft infant and toddler carriers", what := "exempt from part 1242", quote := "Soft infant and toddler carriers, as defined" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s642_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s642.1»,
+noncomputable def c_s1242_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1242.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s642.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "FTC", what := "part implements prescreen opt-out notice requirements", quote := "This part implements section 213(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.1», "b", some 1⟩, rules := [{ kind := .other, who := "motor vehicle dealer", what := "part applies to unsolicited credit or insurance report", refs := [⟨UsLaw.Cfr.T16.«s642.2», "", none⟩, ⟨UsLaw.Usc.T15.«s1681b», "c/1/B", some 71⟩], quote := "This part applies to any motor vehicle" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s642_2 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s642.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Simple and easy to understand", what := "layered format, plain language, and clear sentences", refs := [⟨UsLaw.Cfr.T16.«s642.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T16.«s642.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T16.«s642.2», "a/3", some 3⟩, ⟨UsLaw.Cfr.T16.«s642.3», "", none⟩], quote := "Simple and easy to understand means" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "a/3/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "a/3/i/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "a/3/i/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "a/3/i/C", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "a/3/i/D", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "a/3/i/E", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "a/3/i/F", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "a/3/i/G", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "a/3/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "b", some 13⟩, rules := [{ kind := .definition, who := "Motor vehicle dealer", what := "person excluded from CFPB jurisdiction under 12 USC 5519", refs := [⟨UsLaw.Usc.T12.«s5519», "", none⟩], quote := "Motor vehicle dealer means" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.2», "c", some 14⟩, rules := [{ kind := .definition, who := "Principal promotional document", what := "document designed to be seen first by consumer", quote := "Principal promotional document means the document" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s642_3 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s642.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "", none⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "provide short and long prescreen opt-out statements", when := "making written unsolicited solicitation using consumer report", refs := [⟨UsLaw.Usc.T15.«s1681b», "c/1/B", some 71⟩], quote := "shall, with each written solicitation made" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "state opt-out right, toll-free number, and heading", quote := "The short notice shall state" },
-        { kind := .prohibition, who := "motor vehicle dealer", what := "include any other information in short notice", quote := "shall not contain any other information" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "format short notice type size larger than principal", amt := ">= 12 pt", quote := "larger than the type size" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "place short notice on front of first page", quote := "On the front side of the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "format short notice distinct from other text", quote := "Located on the page and in" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "use type style distinct from principal style", quote := "In a type style that is" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "b/1", some 8⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "state required information under FCRA section 615(d)", refs := [⟨UsLaw.Usc.T15.«s1681m», "d", some 26⟩], quote := "shall state the information required by" },
-        { kind := .prohibition, who := "motor vehicle dealer", what := "include other information that interferes with notice purpose", quote := "shall not include any other information" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "b/2/i", some 10⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "place long notice in solicitation", quote := "Appear in the solicitation" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "b/2/ii", some 11⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "format long notice type size not smaller than principal", amt := ">= 8 pt", quote := "no smaller than the type size" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "b/2/iii", some 12⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "begin long notice with capitalized, underlined heading", quote := "Begin with a heading in capital" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "b/2/iv", some 13⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "use type style distinct from principal style", quote := "In a type style that is" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s642.3», "b/2/v", some 14⟩, rules := [{ kind := .duty, who := "motor vehicle dealer", what := "set apart long notice from other text", quote := "Be set apart from other text" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s642_4 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s642.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s642.4», "", none⟩, rules := [{ kind := .effect, who := "part", what := "part effective on August 1, 2005", when := "August 1, 2005", quote := "This part is effective on August" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.2», "", none⟩, rules := [{ kind := .definition, who := "caregiver attachment", what := "portion securing nursing pillow to caregiver", quote := "Caregiver attachment means a portion of the" },
+        { kind := .definition, who := "caregiver opening", what := "surface intended to fit against caregiver's torso", quote := "Caregiver opening means the surface of the" },
+        { kind := .definition, who := "conspicuous", what := "visible to caregiver while placing product on body", quote := "Conspicuous means visible to the caregiver while" },
+        { kind := .definition, who := "infant restraint system", what := "portion of product intended to secure infant", quote := "Infant restraint system means a portion of" },
+        { kind := .definition, who := "infant support surface", what := "intended support surface for infant during nursing", quote := "Infant support surface means the manufacturer's intended" },
+        { kind := .definition, who := "maternity pillow", what := "large body pillow for pregnant adult during sleep", quote := "Maternity pillow, also known as a pregnancy" },
+        { kind := .definition, who := "nursing pillow", what := "product positioning and supporting infant while feeding", quote := "Nursing pillow means any product intended, marketed," },
+        { kind := .definition, who := "safety alert symbol", what := "symbol preceding signal word in warning panel", quote := "Safety alert symbol means a symbol consisting" }] }],
     worded := [none] }
 
-noncomputable def c_s660_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s660.1»,
+noncomputable def c_s1242_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1242.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s660.1», "", none⟩, rules := [{ kind := .other, who := "furnisher", what := "part applies to furnishers that are dealers", refs := [⟨UsLaw.Cfr.T16.«s660.2», "", none⟩], quote := "This part applies to furnishers of" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.3», "a", some 0⟩, rules := [{ kind := .duty, who := "product paint and surface coatings", what := "comply with requirements of 16 CFR part 1303", quote := "All paint and surface coatings on the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.3», "b", some 1⟩, rules := [{ kind := .prohibition, who := "product", what := "have small parts before or liberated during testing", quote := "There shall be no small parts, as" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.3», "c", some 2⟩, rules := [{ kind := .prohibition, who := "product", what := "have hazardous sharp points or edges", refs := [⟨UsLaw.Cfr.T16.«s1500.48», "", none⟩, ⟨UsLaw.Cfr.T16.«s1500.49», "", none⟩], quote := "There shall be no hazardous sharp points" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.3», "d", some 3⟩, rules := [{ kind := .prohibition, who := "accessible components removed in testing", what := "present small part, sharp point, or sharp edge", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "b", some 3⟩, ⟨UsLaw.Cfr.T16.«s1242.3», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1242.3», "c", some 2⟩], quote := "any removal of components that are accessible" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.3», "e/1", some 5⟩, rules := [{ kind := .duty, who := "warning labels", what := "be permanent when tested under section 1242.5(c)(1)-(3)", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "c/1", some 8⟩, ⟨UsLaw.Cfr.T16.«s1242.5», "c/2", some 9⟩, ⟨UsLaw.Cfr.T16.«s1242.5», "c/3", some 10⟩], quote := "Warning labels (whether paper or non-paper) shall" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.3», "e/2", some 6⟩, rules := [{ kind := .duty, who := "warning statements applied directly onto surface", what := "be permanent when tested under section 1242.5(c)(4)", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "c/4", some 11⟩], quote := "Warning statements applied directly onto the surface" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.3», "e/3", some 7⟩, rules := [{ kind := .prohibition, who := "non-paper labels", what := "liberate small parts when tested under 1242.5(c)(5)", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "c/5", some 15⟩], quote := "Non-paper labels shall not liberate small parts" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.3», "e/4", some 8⟩, rules := [{ kind := .duty, who := "seamed warning labels on nursing pillows", what := "remain in contact with fabric around perimeter", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "c/3", some 10⟩], quote := "Warning labels that are attached to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s1242_4 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1242.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.4», "a", some 0⟩, rules := [{ kind := .duty, who := "nursing pillow", what := "require greater than 10.0 N for displacement", amt := "> 10.0 N", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "d", some 16⟩, ⟨UsLaw.Cfr.T16.«s1242.5», "e", some 26⟩, ⟨UsLaw.Cfr.T16.«s1242.5», "f", some 27⟩], quote := "force required for a 1.00-in. (2.54" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.4», "b", some 1⟩, rules := [{ kind := .duty, who := "product caregiver opening surfaces", what := "not contact head probe so probe is constrained", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "g", some 31⟩, ⟨UsLaw.Cfr.T16.«s1242.5», "g/6", some 37⟩], quote := "surfaces within the caregiver opening of the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.4», "c", some 2⟩, rules := [{ kind := .prohibition, who := "nursing pillows", what := "include any infant restraint system", quote := "Nursing pillows shall not include any infant" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.4», "d", some 3⟩, rules := [{ kind := .prohibition, who := "fabric or mesh seams and attachments", what := "fail such that small part or edge presented", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "h", some 39⟩, ⟨UsLaw.Cfr.T16.«s1242.3», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1242.3», "c", some 2⟩], quote := "fabric/mesh seams and points of attachment shall" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.4», "e", some 4⟩, rules := [{ kind := .prohibition, who := "material seams, points, and components", what := "fail or create hazardous conditions when tested", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "i", some 44⟩, ⟨UsLaw.Cfr.T16.«s1242.3», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1242.3», "c", some 2⟩], quote := "material seams, points of attachment, and attachment" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1242_5 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1242.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "tester", what := "condition product for 48 hours at specified temperature", amt := "48 hours", quote := "Condition the product for 48 hours at" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "secure firmness fixture to test base", refs := [⟨UsLaw.Cfr.T16.«s1242.4», "a", some 0⟩], quote := "Secure the firmness fixture to a test" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "b", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "conduct torque and tension tests on graspable components", quote := "Removal of components test method—(1) Equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "c/1", some 8⟩, rules := [{ kind := .effect, who := "paper label", what := "considered permanent if cannot be removed or tears", quote := "paper label (excluding labels attached by a" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "c/2", some 9⟩, rules := [{ kind := .effect, who := "non-paper label", what := "considered permanent if cannot be removed or damages", quote := "non-paper label (excluding labels attached by" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "c/3", some 10⟩, rules := [{ kind := .effect, who := "seamed warning label", what := "considered permanent if not detaching under pull force", quote := "warning label attached by a seam shall" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "c/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "c/4/i", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "apply tape test defined in ASTM D3359-23", quote := "Apply the tape test defined in Test" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "c/4/ii", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "perform tape test once in each warning location", quote := "Perform this test once in each different" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "c/4/iii", some 14⟩, rules := [{ kind := .effect, who := "warning statements", what := "considered permanent if printing remains legible and attached", quote := "warning statements will be considered permanent if" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "c/5", some 15⟩, rules := [{ kind := .prohibition, who := "removable non-paper label", what := "fit entirely within small parts cylinder", quote := "shall not fit entirely within the small" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "d", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "d/1", some 17⟩, rules := [{ kind := .procedure, who := "tester", what := "conduct firmness tests at three specified locations", quote := "Conduct tests at three locations on the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "d/2", some 18⟩, rules := [{ kind := .procedure, who := "tester", what := "lay product with support surface up on base", quote := "Lay the product, with the infant support" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "d/3", some 19⟩, rules := [{ kind := .procedure, who := "tester", what := "prevent product movement without affecting measurement or support", quote := "Prevent movement of the product in a" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "d/4", some 20⟩, rules := [{ kind := .procedure, who := "tester", what := "orient probe axis perpendicular and zero force gauge", refs := [⟨UsLaw.Cfr.T16.«s1242.4», "a", some 0⟩], quote := "Orient the axis of the 3-in. head" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "d/5", some 21⟩, rules := [{ kind := .procedure, who := "tester", what := "advance probe and set deflection to 0.0 in.", quote := "Using a lead screw or similar device" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "d/6", some 22⟩, rules := [{ kind := .procedure, who := "tester", what := "advance probe into product at specified rate", quote := "Continue to advance the head probe into" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "d/7", some 23⟩, rules := [{ kind := .procedure, who := "tester", what := "monitor force and wait for it to stabilize", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "d/6", some 22⟩], quote := "Monitor the force and wait for it" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "d/8", some 24⟩, rules := [{ kind := .procedure, who := "tester", what := "record final force and deflection amounts", quote := "Record the final force and deflection amounts." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "d/9", some 25⟩, rules := [{ kind := .procedure, who := "tester", what := "repeat tests on all intended infant support configurations", quote := "Repeat the infant support surface firmness tests" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "e", some 26⟩, rules := [{ kind := .procedure, who := "tester", what := "conduct inner wall firmness tests on caregiver opening", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "d/1", some 17⟩, ⟨UsLaw.Cfr.T16.«s1242.5», "d/2", some 18⟩, ⟨UsLaw.Cfr.T16.«s1242.5», "d/3", some 19⟩, ⟨UsLaw.Cfr.T16.«s1242.5», "d/4", some 20⟩, ⟨UsLaw.Cfr.T16.«s1242.5», "d/5", some 21⟩, ⟨UsLaw.Cfr.T16.«s1242.5», "d/6", some 22⟩, ⟨UsLaw.Cfr.T16.«s1242.5», "d/7", some 23⟩, ⟨UsLaw.Cfr.T16.«s1242.5», "d/8", some 24⟩], quote := "perform the steps in paragraphs (d)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "f", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "f/1", some 28⟩, rules := [{ kind := .procedure, who := "tester", what := "launder and dry product per manufacturer instructions", quote := "Launder and dry the product according to" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "f/2", some 29⟩, rules := [{ kind := .procedure, who := "tester", what := "repeat paragraph (d) after laundering", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "d", some 16⟩], quote := "Repeat paragraph (d) of this section." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "f/3", some 30⟩, rules := [{ kind := .procedure, who := "tester", what := "repeat paragraph (e) after laundering", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "e", some 26⟩], quote := "Repeat paragraph (e) of this section." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "g/1", some 32⟩, rules := [{ kind := .procedure, who := "tester", what := "lay product on horizontal flat test base", quote := "Lay the product, with the infant support" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "g/2", some 33⟩, rules := [{ kind := .procedure, who := "tester", what := "unsecure and move caregiver attachment away", quote := "unsecure and move the caregiver attachment away" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "g/3", some 34⟩, rules := [{ kind := .procedure, who := "tester", what := "place 9-in. probe inside caregiver opening resting flat", refs := [⟨UsLaw.Cfr.T16.«s1242.4», "b", some 1⟩], quote := "Place the 9-in. head probe (figure" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "g/4", some 35⟩, rules := [{ kind := .effect, who := "caregiver opening", what := "considered to constrain probe if inner wall contacts", quote := "caregiver opening is considered to constrain the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "g/5", some 36⟩, rules := [{ kind := .procedure, who := "tester", what := "determine if probe extends beyond projected outside limits", quote := "determine if any portion of the probe" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "g/6", some 37⟩, rules := [{ kind := .procedure, who := "tester", what := "slide probe horizontally out and determine constraint", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "g/4", some 35⟩], quote := "Slide the probe horizontally out of the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "g/7", some 38⟩, rules := [{ kind := .procedure, who := "tester", what := "secure attachment to minimum length and repeat tests", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "g/3", some 34⟩, ⟨UsLaw.Cfr.T16.«s1242.5», "g/4", some 35⟩, ⟨UsLaw.Cfr.T16.«s1242.5», "g/5", some 36⟩], quote := "adjust and secure the caregiver attachment to" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "h/1", some 40⟩, rules := [{ kind := .procedure, who := "tester", what := "use seam testing clamps and force gauge", quote := "Equipment shall include clamps with 0.75" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "h/2", some 41⟩, rules := [{ kind := .procedure, who := "tester", what := "clamp fabric on each side of seam", quote := "Clamp the fabric of the nursing pillow" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "h/3", some 42⟩, rules := [{ kind := .procedure, who := "tester", what := "apply tension of 15 lb evenly over 5s", quote := "Apply a tension of 15 lb (67" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "h/4", some 43⟩, rules := [{ kind := .procedure, who := "tester", what := "repeat seam test every 6 inches and test attachment", quote := "Repeat the test on every distinct seam" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "i/5", some 49⟩, rules := [{ kind := .procedure, who := "tester", what := "repeat test on other side of attachment", quote := "Repeat the test on the other side" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "i/6", some 50⟩, rules := [{ kind := .procedure, who := "tester", what := "join fastener of attachment or straps", quote := "Join the buckle, clasp, or other fastener" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "i/7", some 51⟩, rules := [{ kind := .procedure, who := "tester", what := "clamp both sides of attachment across fastener", quote := "Clamp both sides of the attachment or" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.5», "i/8", some 52⟩, rules := [{ kind := .procedure, who := "tester", what := "apply tension of 20 lb across fastener", quote := "Apply a tension of 20 lb (89" }] }],
+    worded := [some 1, some 2, some 3, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 40, some 41, some 42, some 43, some 49, some 50, some 51, some 52] }
+
+noncomputable def c_s1242_6 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1242.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "mark or label product and retail package clearly", refs := [⟨UsLaw.Cfr.T16.«s1242.6», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "mark code identifying date of manufacture", refs := [⟨UsLaw.Cfr.T16.«s1242.6», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "retail package", what := "marking in a/1 and a/2 not required", cond := ["on product", "visible through retail package"], refs := [⟨UsLaw.Cfr.T16.«s1242.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T16.«s1242.6», "a/2", some 2⟩], quote := "" },
+        { kind := .effect, who := "product information", what := "used for determining compliance with paragraphs a/1 and a/2", cond := ["no retail packaging used"], refs := [⟨UsLaw.Cfr.T16.«s1242.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T16.«s1242.6», "a/2", some 2⟩], quote := "" },
+        { kind := .definition, who := "retail packaging", what := "cartons and materials used exclusively for shipping product", refs := [⟨UsLaw.Cfr.T16.«s1242.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T16.«s1242.6», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "b", some 4⟩, rules := [{ kind := .duty, who := "product", what := "marking and labeling on product shall be permanent", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "c", some 5⟩, rules := [{ kind := .prohibition, who := "manufacturer, distributor, or seller", what := "not use upholstery labeling to meet section requirements", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "d/1", some 7⟩, rules := [{ kind := .duty, who := "warnings", what := "be easy to read and understand and in English", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "d/2", some 8⟩, rules := [{ kind := .prohibition, who := "manufacturer, distributor, or seller", what := "not provide additional markings that contradict, confuse, or mislead", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "d/3", some 9⟩, rules := [{ kind := .duty, who := "warnings", what := "be conspicuous and permanent", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "d/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "d/4/i", some 11⟩, rules := [{ kind := .duty, who := "warnings", what := "conform to ANSI Z535.4-2011 with \"should\" replaced with \"shall\"", refs := [⟨UsLaw.Cfr.T16.«s1242.8», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "d/4/ii", some 12⟩, rules := [{ kind := .duty, who := "warnings", what := "conform to ANSI Z535.4-2011 replacing \"should (when feasible)\" with \"shall\"", refs := [⟨UsLaw.Cfr.T16.«s1242.8», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "d/4/iii", some 13⟩, rules := [{ kind := .duty, who := "warnings", what := "strike \"safety\" when used immediately before a color", refs := [⟨UsLaw.Cfr.T16.«s1242.8», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "d/5", some 14⟩, rules := [{ kind := .duty, who := "safety alert symbol and signal word", what := "be at least 0.2 inches (5 mm) high", amt := ">= 0.2 in", quote := "" },
+        { kind := .duty, who := "warning text remainder", what := "upper case characters be at least 0.1 inches high", exc := ["otherwise specified"], amt := ">= 0.1 in", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "d/6", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "d/6/i", some 16⟩, rules := [{ kind := .duty, who := "message panel text", what := "be left-aligned ragged-right", exc := ["one-line text messages"], quote := "" },
+        { kind := .permission, who := "message panel text", what := "be left-aligned or centered", cond := ["one-line text messages"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "d/6/ii", some 17⟩, rules := [{ kind := .duty, who := "message panel text", what := "separate multiple precautionary statements by bullet points", cond := ["paragraph formatting is used"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "d/7", some 18⟩, rules := [{ kind := .other, who := "warning", what := "example warning is shown in figure 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "e", some 19⟩, rules := [{ kind := .duty, who := "product", what := "have warning statements addressing warnings shown in figure 2", refs := [⟨UsLaw.Cfr.T16.«s1242.6», "d/7", some 18⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "f/1", some 21⟩, rules := [{ kind := .exemption, who := "retail package", what := "warnings and statements not required on retail package", cond := ["on product", "visible through retail package"], quote := "" },
+        { kind := .definition, who := "retail packaging", what := "cartons and materials used exclusively for shipping product", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "f/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "f/2/i", some 23⟩, rules := [{ kind := .duty, who := "product's package", what := "have warning statement: Do not use for sleep", refs := [⟨UsLaw.Cfr.T16.«s1242.6», "d/1", some 7⟩, ⟨UsLaw.Cfr.T16.«s1242.6», "d/2", some 8⟩, ⟨UsLaw.Cfr.T16.«s1242.6», "d/4", some 10⟩, ⟨UsLaw.Cfr.T16.«s1242.6», "d/5", some 14⟩, ⟨UsLaw.Cfr.T16.«s1242.6», "d/6", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "f/2/ii", some 24⟩, rules := [{ kind := .duty, who := "product's package", what := "have warning: Do not use in sleep products", refs := [⟨UsLaw.Cfr.T16.«s1242.6», "d/1", some 7⟩, ⟨UsLaw.Cfr.T16.«s1242.6», "d/2", some 8⟩, ⟨UsLaw.Cfr.T16.«s1242.6», "d/4", some 10⟩, ⟨UsLaw.Cfr.T16.«s1242.6», "d/5", some 14⟩, ⟨UsLaw.Cfr.T16.«s1242.6», "d/6", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "f/3", some 25⟩, rules := [{ kind := .duty, who := "product's retail package", what := "address recommended infant weight, height, age, or stage", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.6», "f/4", some 26⟩, rules := [{ kind := .prohibition, who := "manufacturer, distributor, or seller", what := "not imply infant may be left without adult attendance", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s1242_7 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1242.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.7», "a", some 0⟩, rules := [{ kind := .duty, who := "product", what := "provide instructions including assembly, maintenance, cleaning, and use", quote := "" },
+        { kind := .duty, who := "instructions", what := "be easy to read and understand and in English", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.7», "b", some 1⟩, rules := [{ kind := .duty, who := "instructions", what := "include all warnings specified in § 1242.6(e)", refs := [⟨UsLaw.Cfr.T16.«s1242.6», "e", some 19⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.7», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.7», "c/1", some 3⟩, rules := [{ kind := .duty, who := "instructions", what := "address warning to read all instructions before using product", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.7», "c/2", some 4⟩, rules := [{ kind := .duty, who := "instructions", what := "address warning to keep instructions for future use", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.7», "c/3", some 5⟩, rules := [{ kind := .duty, who := "instructions", what := "address warning not to use if damaged or broken", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.7», "c/4", some 6⟩, rules := [{ kind := .duty, who := "instructions", what := "indicate manufacturer's recommended maximum infant weight, height, or age", quote := "" },
+        { kind := .duty, who := "instructions", what := "state limitation if product not intended for child use", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.7», "d", some 7⟩, rules := [{ kind := .duty, who := "instructions", what := "cautions and warnings meet requirements of § 1242.6(d)(4) through (6)", refs := [⟨UsLaw.Cfr.T16.«s1242.6», "d/4", some 10⟩, ⟨UsLaw.Cfr.T16.«s1242.6», "d/5", some 14⟩, ⟨UsLaw.Cfr.T16.«s1242.6», "d/6", some 15⟩], quote := "" },
+        { kind := .exemption, who := "instructions", what := "sections 6.4 and 7.2 through 7.6.3 need not apply", quote := "" },
+        { kind := .duty, who := "instructions", what := "signal word and safety alert symbol contrast with background", quote := "" },
+        { kind := .duty, who := "instructions", what := "cautions and warnings contrast with background of literature", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.7», "e", some 8⟩, rules := [{ kind := .prohibition, who := "instructions", what := "additional instructions not contradict, confuse, or mislead", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s1242_8 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1242.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.8», "", none⟩, rules := [{ kind := .procedure, who := "Director of the Federal Register", what := "approve incorporation by reference under 5 U.S.C. 552(a)", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.8», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.8», "a/1", some 1⟩, rules := [{ kind := .effect, who := "ASTM D3359-23", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T16.«s1242.5», "c", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.8», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.8», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.8», "b/1", some 4⟩, rules := [{ kind := .effect, who := "ANSI Z535.4-2011(R2017)", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T16.«s1242.6», "d", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.8», "b/2", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1242_9 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1242.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1242.9», "", none⟩, rules := [{ kind := .effect, who := "provisions of this part", what := "are separate and severable from one another", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s660_2 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s660.2»,
+noncomputable def c_s1243_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1243.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Accuracy", what := "correctly reflects terms, liability, performance, and consumer identity", refs := [⟨UsLaw.Cfr.T16.«s660.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T16.«s660.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T16.«s660.2», "a/3", some 3⟩], quote := "Accuracy means that information" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "b", some 4⟩, rules := [{ kind := .definition, who := "Direct dispute", what := "dispute submitted directly to furnisher concerning report accuracy", quote := "Direct dispute means a dispute submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "c", some 5⟩, rules := [{ kind := .definition, who := "Furnisher", what := "entity furnishing consumer information to consumer reporting agency", refs := [⟨UsLaw.Cfr.T16.«s660.2», "c/1", some 6⟩, ⟨UsLaw.Cfr.T16.«s660.2», "c/2", some 7⟩, ⟨UsLaw.Cfr.T16.«s660.2», "c/3", some 8⟩, ⟨UsLaw.Cfr.T16.«s660.2», "c/4", some 9⟩], quote := "Furnisher means an entity that furnishes" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "d", some 10⟩, rules := [{ kind := .definition, who := "Identity theft", what := "has the same meaning as in 12 CFR 1022.3(h)", refs := [⟨UsLaw.Cfr.T12.«s1022.3», "h", some 16⟩], quote := "Identity theft has the same meaning" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "e", some 11⟩, rules := [{ kind := .definition, who := "Integrity", what := "substantiated, minimized error formatting, and includes Commission-specified information", refs := [⟨UsLaw.Cfr.T16.«s660.2», "e/1", some 12⟩, ⟨UsLaw.Cfr.T16.«s660.2», "e/2", some 13⟩, ⟨UsLaw.Cfr.T16.«s660.2», "e/3", some 14⟩], quote := "Integrity means that information" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "e/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "e/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "e/3", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "e/3/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "f", some 16⟩, rules := [{ kind := .definition, who := "Motor vehicle dealer", what := "person excluded from CFPB jurisdiction under 12 USC 5519", refs := [⟨UsLaw.Usc.T12.«s5519», "", none⟩], quote := "Motor vehicle dealer means any person" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s660_3 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s660.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s660.3», "a", some 0⟩, rules := [{ kind := .duty, who := "furnisher", what := "establish and implement written accuracy and integrity policies", quote := "Each furnisher must establish and implement" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.3», "b", some 1⟩, rules := [{ kind := .duty, who := "furnisher", what := "consider appendix A guidelines and incorporate appropriate ones", quote := "Each furnisher must consider the guidelines" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.3», "c", some 2⟩, rules := [{ kind := .duty, who := "furnisher", what := "periodically review and update policies as necessary", quote := "Each furnisher must review its policies" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "consumer product safety standard", what := "reduce risk of death and injury from infant support cushions", refs := [⟨UsLaw.Cfr.T16.«s1243.2», "", none⟩], quote := "" },
+        { kind := .duty, who := "infant support cushions", what := "tested per § 1243.5 and comply with part", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.1», "b", some 1⟩, rules := [{ kind := .effect, who := "infant support cushions", what := "subject to part if manufactured after May 5, 2025", when := "after May 5, 2025", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.1», "c", some 2⟩, rules := [{ kind := .exemption, who := "products subject to another standard in 1130.2(a)", what := "exempt from this part", refs := [⟨UsLaw.Cfr.T16.«s1130.2», "a", some 0⟩], quote := "" },
+        { kind := .duty, who := "nursing pillows meeting infant lounger definition", what := "not exempt from this part", refs := [⟨UsLaw.Cfr.T16.«s1243.2», "", none⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s660_4 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s660.4»,
+noncomputable def c_s1243_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1243.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "furnisher", what := "conduct reasonable investigation of direct dispute", refs := [⟨UsLaw.Cfr.T16.«s660.4», "a", some 0⟩], quote := "conduct a reasonable investigation of a direct dispute" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "furnisher", what := "conduct reasonable investigation of direct dispute", refs := [⟨UsLaw.Cfr.T16.«s660.4», "a", some 0⟩], quote := "conduct a reasonable investigation of a direct dispute" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "a/3", some 3⟩, rules := [{ kind := .duty, who := "furnisher", what := "conduct reasonable investigation of direct dispute", refs := [⟨UsLaw.Cfr.T16.«s660.4», "a", some 0⟩], quote := "conduct a reasonable investigation of a direct dispute" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "a/4", some 4⟩, rules := [{ kind := .duty, who := "furnisher", what := "conduct reasonable investigation of direct dispute", refs := [⟨UsLaw.Cfr.T16.«s660.4», "a", some 0⟩], quote := "conduct a reasonable investigation of a direct dispute" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "b/1/i", some 7⟩, rules := [{ kind := .exemption, who := "furnisher", what := "paragraph (a) does not apply", refs := [⟨UsLaw.Cfr.T16.«s660.4», "a", some 0⟩], quote := "The requirements of paragraph (a) of this section do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "b/1/ii", some 8⟩, rules := [{ kind := .exemption, who := "furnisher", what := "paragraph (a) does not apply", refs := [⟨UsLaw.Cfr.T16.«s660.4», "a", some 0⟩], quote := "The requirements of paragraph (a) of this section do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "b/1/iii", some 9⟩, rules := [{ kind := .exemption, who := "furnisher", what := "paragraph (a) does not apply", refs := [⟨UsLaw.Cfr.T16.«s660.4», "a", some 0⟩], quote := "The requirements of paragraph (a) of this section do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "b/1/iv", some 10⟩, rules := [{ kind := .exemption, who := "furnisher", what := "paragraph (a) does not apply", refs := [⟨UsLaw.Cfr.T16.«s660.4», "a", some 0⟩], quote := "The requirements of paragraph (a) of this section do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "b/1/v", some 11⟩, rules := [{ kind := .exemption, who := "furnisher", what := "paragraph (a) does not apply", refs := [⟨UsLaw.Cfr.T16.«s660.4», "a", some 0⟩], quote := "The requirements of paragraph (a) of this section do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "b/1/vi", some 12⟩, rules := [{ kind := .exemption, who := "furnisher", what := "paragraph (a) does not apply", refs := [⟨UsLaw.Cfr.T16.«s660.4», "a", some 0⟩], quote := "The requirements of paragraph (a) of this section do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "b/2", some 13⟩, rules := [{ kind := .exemption, who := "furnisher", what := "paragraph (a) does not apply", refs := [⟨UsLaw.Cfr.T16.«s660.4», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1679a», "3", some 2⟩, ⟨UsLaw.Usc.T15.«s1679a», "3/B/i", some 7⟩], quote := "requirements of paragraph (a) of this section do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "c", some 14⟩, rules := [{ kind := .effect, who := "direct dispute", what := "furnisher required to investigate only if submitted at specified address", refs := [⟨UsLaw.Cfr.T16.«s660.4», "c/1", some 15⟩, ⟨UsLaw.Cfr.T16.«s660.4», "c/2", some 16⟩, ⟨UsLaw.Cfr.T16.«s660.4», "c/3", some 17⟩], quote := "required to investigate a direct dispute only if" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "c/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "c/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "c/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "d", some 18⟩, rules := [{ kind := .procedure, who := "dispute notice", what := "dispute notice must include specified identifying information, basis, and documentation", refs := [⟨UsLaw.Cfr.T16.«s660.4», "d/1", some 19⟩, ⟨UsLaw.Cfr.T16.«s660.4», "d/2", some 20⟩, ⟨UsLaw.Cfr.T16.«s660.4», "d/3", some 21⟩], quote := "A dispute notice must include" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "d/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "d/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "d/3", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "e", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "e/1", some 23⟩, rules := [{ kind := .duty, who := "furnisher", what := "conduct reasonable investigation of disputed information", when := "after receiving dispute notice", refs := [⟨UsLaw.Cfr.T16.«s660.4», "c", some 14⟩, ⟨UsLaw.Cfr.T16.«s660.4», "d", some 18⟩], quote := "Conduct a reasonable investigation with respect to" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "e/2", some 24⟩, rules := [{ kind := .duty, who := "furnisher", what := "review all relevant information provided by consumer", when := "after receiving dispute notice", refs := [⟨UsLaw.Cfr.T16.«s660.4», "c", some 14⟩, ⟨UsLaw.Cfr.T16.«s660.4», "d", some 18⟩], quote := "Review all relevant information provided by the consumer" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "e/3", some 25⟩, rules := [{ kind := .duty, who := "furnisher", what := "complete investigation and report results to consumer", when := "before expiration of period under 15 USC 1681i(a)(1)", refs := [⟨UsLaw.Usc.T15.«s1681i», "a/1", some 1⟩], quote := "Complete its investigation of the dispute and report" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "e/4", some 26⟩, rules := [{ kind := .duty, who := "furnisher", what := "notify consumer reporting agencies and provide corrections", cond := ["investigation finds reported information was inaccurate"], quote := "notify each consumer reporting agency to which the furnisher provided inaccurate information" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "f/1", some 28⟩, rules := [{ kind := .exemption, who := "furnisher", what := "not required to investigate direct dispute", cond := ["furnisher reasonably determined dispute is frivolous or irrelevant"], refs := [⟨UsLaw.Cfr.T16.«s660.4», "f/1/i", some 29⟩, ⟨UsLaw.Cfr.T16.«s660.4», "f/1/ii", some 30⟩, ⟨UsLaw.Cfr.T16.«s660.4», "f/1/iii", some 31⟩], quote := "not required to investigate a direct dispute if" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "f/1/i", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "f/1/ii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "f/1/iii", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "f/2", some 32⟩, rules := [{ kind := .duty, who := "furnisher", what := "notify consumer of frivolous determination", when := "not later than 5 business days after determination", quote := "notify the consumer of the determination not later than five business days" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.4», "f/3", some 33⟩, rules := [{ kind := .procedure, who := "notice of frivolous determination", what := "notice must include reasons and identify required information", quote := "notice of determination that a dispute is frivolous or irrelevant must include" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33] }
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.2», "", none⟩, rules := [{ kind := .definition, who := "Conspicuous", what := "visible to a person while placing infant into product", quote := "" },
+        { kind := .definition, who := "Infant lounger", what := "cushion with raised perimeter or recess for reclining", quote := "" },
+        { kind := .definition, who := "Infant positioner", what := "product intended to help keep infant in particular position", quote := "" },
+        { kind := .definition, who := "Infant support cushion", what := "resilient product intended to support infant reclining or recumbent", quote := "" },
+        { kind := .definition, who := "Occupant support surface (OSS)", what := "area that holds up and bears infant", quote := "" },
+        { kind := .definition, who := "Seat bight line", what := "intersection of seat back surface with seat bottom surface", quote := "" },
+        { kind := .definition, who := "Sidewall", what := "any wall at edge of occupant support surface", quote := "" }] }],
+    worded := [none] }
 
-noncomputable def c_s680_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s680.1»,
+noncomputable def c_s1243_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1243.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s680.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "part 680", what := "implement section 214 of FACT Act", refs := [⟨UsLaw.Usc.T15.«s1681s–3», "", none⟩], quote := "purpose of this part is to implement section 214" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s680.1», "b", some 1⟩, rules := [{ kind := .other, who := "part 680", what := "applies to motor vehicle dealer using or providing affiliate information", refs := [⟨UsLaw.Cfr.T16.«s680.3», "", none⟩], quote := "applies to any motor vehicle dealer as defined in § 680.3" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "infant support cushions", what := "have hazardous sharp points or edges before or after testing", refs := [⟨UsLaw.Cfr.T16.«s1500.48», "", none⟩, ⟨UsLaw.Cfr.T16.«s1500.49», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.3», "b", some 1⟩, rules := [{ kind := .prohibition, who := "infant support cushions", what := "present small parts before testing or resulting from testing", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.3», "c", some 2⟩, rules := [{ kind := .duty, who := "infant support cushions", what := "all paint and surface coatings comply with 16 CFR 1303", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.3», "d", some 3⟩, rules := [{ kind := .duty, who := "toy accessories", what := "comply with applicable requirements of 16 CFR part 1250", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.3», "e", some 4⟩, rules := [{ kind := .prohibition, who := "removed components", what := "not present small part, sharp point, or sharp edge", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "k", some 67⟩, ⟨UsLaw.Cfr.T16.«s1243.3», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1243.3», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.3», "f/1", some 6⟩, rules := [{ kind := .duty, who := "warning labels", what := "be permanent when tested under § 1243.5(b)(1) through (3)", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "b/1", some 2⟩, ⟨UsLaw.Cfr.T16.«s1243.5», "b/2", some 3⟩, ⟨UsLaw.Cfr.T16.«s1243.5», "b/3", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.3», "f/2", some 7⟩, rules := [{ kind := .duty, who := "warning statements", what := "be permanent when tested under § 1243.5(b)(4)", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "b/4", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.3», "f/3", some 8⟩, rules := [{ kind := .prohibition, who := "non-paper labels", what := "not liberate small parts when tested under § 1243.5(b)(5)", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "b/5", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.3», "f/4", some 9⟩, rules := [{ kind := .duty, who := "warning labels attached with seams", what := "remain in contact with fabric around entire perimeter", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "b/3", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.3», "g", some 10⟩, rules := [{ kind := .duty, who := "convertible products", what := "comply with standard applicable to converted product", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s1243_4 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1243.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "infant support cushions", what := "not include a restraint system", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.4», "b", some 1⟩, rules := [{ kind := .prohibition, who := "fabric/mesh seams and attachments", what := "not fail to present small part or sharp point", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "j", some 60⟩, ⟨UsLaw.Cfr.T16.«s1243.3», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1243.3», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.4», "c", some 2⟩, rules := [{ kind := .prohibition, who := "completely bounded openings", what := "not allow passage of small head probe without large", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "c", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.4», "d", some 3⟩, rules := [{ kind := .duty, who := "infant support cushions", what := "maximum incline angle shall not exceed 10 degrees", amt := "<= 10 degrees", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "d", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.4», "e", some 4⟩, rules := [{ kind := .duty, who := "infant support cushions", what := "force for 1-inch displacement shall exceed 10 N", amt := "> 10 N", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "f", some 34⟩], quote := "" },
+        { kind := .duty, who := "products with a sidewall", what := "force for 1-inch sidewall displacement shall exceed 10 N", amt := "> 10 N", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "g", some 45⟩], quote := "" },
+        { kind := .duty, who := "products with a sidewall", what := "force for 1-inch intersection displacement shall exceed 10 N", amt := "> 10 N", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "h", some 48⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.4», "f", some 8⟩, rules := [{ kind := .duty, who := "products with a sidewall", what := "sidewall angle shall be greater than 90 degrees", amt := "> 90 degrees", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "i", some 54⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 8] }
+
+noncomputable def c_s1243_5 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1243.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "tester", what := "condition product for 48 hours", amt := "48 hours, 23 °C ± 2 °C, 50% ± 5%", quote := "Condition the product for 48 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "b/1", some 2⟩, rules := [{ kind := .effect, who := "paper label", what := "considered permanent", cond := ["cannot be removed without tools or solvents", "tears upon removal", "removal damages surface"], exc := ["attached by a seam"], refs := [⟨UsLaw.Cfr.T16.«s1243.5», "b/1", some 2⟩], quote := "considered permanent if, during an attempt" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "b/2", some 3⟩, rules := [{ kind := .effect, who := "non-paper label", what := "considered permanent", cond := ["cannot be removed without tools or solvents", "removal damages surface"], exc := ["attached by a seam"], refs := [⟨UsLaw.Cfr.T16.«s1243.5», "b/2", some 3⟩], quote := "considered permanent if, during an attempt" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "b/3", some 4⟩, rules := [{ kind := .effect, who := "warning label", what := "considered permanent", cond := ["does not detach under 15-lbs pull force"], amt := "15-lbs, 3/4-inch", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "b/3", some 4⟩], quote := "considered permanent if it does not" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "b/4/i", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "apply ASTM D3359 cross-cut tape test eliminating cuts", refs := [⟨UsLaw.Cfr.T16.«s1243.8», "", none⟩], quote := "Apply the tape test defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "b/4/ii", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "perform tape test once in each warning location", quote := "Perform this test once in each" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "b/4/iii", some 8⟩, rules := [{ kind := .effect, who := "warning statements", what := "considered permanent", cond := ["printing legible and attached after tape test"], quote := "warning statements will be considered permanent" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "b/5", some 9⟩, rules := [{ kind := .prohibition, who := "non-paper label", what := "not be removed or not fit in cylinder", quote := "shall not be removed or shall" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "c", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "perform head entrapment test with small probe", amt := "25 lbs, 5 seconds, 10 seconds", quote := "rotate the small head probe" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "d/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "d/1/i", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "use digital protractor with accuracy ±1 degree", amt := "±1 degree", quote := "Digital protractor with accuracy ±1 degree" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "d/1/ii", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "use newborn hinged weight gauge for masses", quote := "Hinged weight gauge—newborn, requirements for part" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "d/1/iii", some 15⟩, rules := [{ kind := .procedure, who := "tester", what := "use newborn hinged weight gauge for dimensions", quote := "Hinged weight gauge-newborn, requirements for part" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "d/1/iv", some 16⟩, rules := [{ kind := .procedure, who := "tester", what := "use horizontal flat firm smooth test base", quote := "A test base that is horizontal," }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "d/2", some 17⟩, rules := [{ kind := .procedure, who := "tester", what := "place product in highest seat back angle", cond := ["applicable"], quote := "place the product in the manufacturer's" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "d/3", some 18⟩, rules := [{ kind := .procedure, who := "tester", what := "position gauge and measure incline angle", cond := ["applicable"], quote := "place the hinged weight gauge—newborn in" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "d/4", some 19⟩, rules := [{ kind := .procedure, who := "tester", what := "place head/torso portion of gauge on product", quote := "Place the head/torso portion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "d/5", some 20⟩, rules := [{ kind := .procedure, who := "tester", what := "move gauge to rest on head OSS", quote := "Move and rotate the newborn hinged" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "d/5/i", some 21⟩, rules := [{ kind := .procedure, who := "tester", what := "align top edge of gauge to plumb line", cond := ["product has OSS for body"], quote := "align the top edge of the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "d/5/ii", some 22⟩, rules := [{ kind := .procedure, who := "tester", what := "place seat portion on base and adjust angle", quote := "place the seat portion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "d/6", some 23⟩, rules := [{ kind := .procedure, who := "tester", what := "position gauge forward if bight prevents positioning", cond := ["seating bight prevents reasonable positioning"], quote := "position the seat portion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "d/7", some 24⟩, rules := [{ kind := .procedure, who := "tester", what := "measure incline angle on head/torso portion", quote := "Place a digital protractor lengthwise on" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "d/8", some 25⟩, rules := [{ kind := .procedure, who := "tester", what := "measure incline angle at recommended and feasible locations", quote := "Measure the incline angle at the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "d/9", some 26⟩, rules := [{ kind := .procedure, who := "tester", what := "determine maximum incline angle from measurements", quote := "Determine the maximum incline angle from" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "e/1", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "e/1/i", some 29⟩, rules := [{ kind := .procedure, who := "tester", what := "use force gauge with accuracy ±0.05 N", amt := "± 0.05 N", quote := "Force gauge with accuracy ± 0.05 N" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "e/1/ii", some 30⟩, rules := [{ kind := .procedure, who := "tester", what := "use distance gauge with accuracy ±0.01 inches", amt := "± 0.01 inches", quote := "Distance gauge with accuracy ± 0.01 inches" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "e/2", some 31⟩, rules := [{ kind := .procedure, who := "tester", what := "align 3-inch head probe with force gauge", refs := [⟨UsLaw.Cfr.T16.«s1243.4», "e/1", some 5⟩], quote := "Align the axis of the 3-inch" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "e/3", some 32⟩, rules := [{ kind := .procedure, who := "tester", what := "use lead screw to control movement", quote := "Use a lead screw or similar" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "e/4", some 33⟩, rules := [{ kind := .procedure, who := "tester", what := "support firmness fixture so probe deflects ≤0.01 inches", amt := "0.01 inches, 10.0 N", quote := "Support the firmness fixture to a" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "f", some 34⟩, rules := [{ kind := .procedure, who := "tester", what := "test firmness as received and with slipcover", quote := "Perform the following steps to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "f/1", some 35⟩, rules := [{ kind := .procedure, who := "tester", what := "orient axis of head probe relative to base", amt := "5 degrees", quote := "Orient the axis of the 3-inch" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "f/2", some 36⟩, rules := [{ kind := .procedure, who := "tester", what := "test first at maximum thickness location", quote := "The first test location shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "f/3", some 37⟩, rules := [{ kind := .procedure, who := "tester", what := "lay product occupant support surface up on base", quote := "Lay the product, with the occupant" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "f/4", some 38⟩, rules := [{ kind := .procedure, who := "tester", what := "prevent product movement without affecting force", quote := "Prevent movement of the product in" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "f/5", some 39⟩, rules := [{ kind := .procedure, who := "tester", what := "advance probe and zero deflection at 0.1 N", amt := "0.1 N", quote := "Advance the probe into the product" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "f/6", some 40⟩, rules := [{ kind := .procedure, who := "tester", what := "advance probe ≤0.1 in/s until limit reached", amt := "0.1 inch per second, 10.0 N, 1.00 inches", quote := "Continue to advance the head probe" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "f/7", some 41⟩, rules := [{ kind := .procedure, who := "tester", what := "wait 30 seconds and repeat if needed", amt := "30 seconds, 1.00 inches, 10.0 N", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "f/6", some 40⟩, ⟨UsLaw.Cfr.T16.«s1243.5», "f/7", some 41⟩], quote := "Wait 30 seconds. If the deflection" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "f/8", some 42⟩, rules := [{ kind := .procedure, who := "tester", what := "record final force and deflection", amt := "1.00 inches, 10.0 N", quote := "Record the final force and deflection" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "f/9", some 43⟩, rules := [{ kind := .procedure, who := "tester", what := "perform additional tests if thickness >1.0 inches", cond := ["maximum thickness of OSS > 1.0 inches"], amt := "1.0 inches, 1.5 inches", quote := "perform additional tests, space permitting, at" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "f/10", some 44⟩, rules := [{ kind := .procedure, who := "tester", what := "repeat tests on other surfaces and configurations", quote := "Repeat the occupant support surface firmness" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "g", some 45⟩, rules := [{ kind := .procedure, who := "tester", what := "perform paragraphs (f)(1) through (8) on sidewall", cond := ["product has sidewall"], refs := [⟨UsLaw.Cfr.T16.«s1243.5», "f/1", some 35⟩, ⟨UsLaw.Cfr.T16.«s1243.5», "f/2", some 36⟩, ⟨UsLaw.Cfr.T16.«s1243.5», "f/3", some 37⟩, ⟨UsLaw.Cfr.T16.«s1243.5», "f/4", some 38⟩, ⟨UsLaw.Cfr.T16.«s1243.5», "f/5", some 39⟩, ⟨UsLaw.Cfr.T16.«s1243.5», "f/6", some 40⟩, ⟨UsLaw.Cfr.T16.«s1243.5», "f/7", some 41⟩, ⟨UsLaw.Cfr.T16.«s1243.5», "f/8", some 42⟩], quote := "perform the steps in paragraphs (f)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "g/1", some 46⟩, rules := [{ kind := .procedure, who := "tester", what := "perform at least four additional sidewall tests", amt := "6 inches", quote := "Perform a minimum of four additional" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "g/2", some 47⟩, rules := [{ kind := .procedure, who := "tester", what := "repeat sidewall test in all feasible configurations", quote := "Repeat the sidewall firmness test in" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "h", some 48⟩, rules := [{ kind := .procedure, who := "tester", what := "perform intersection firmness test steps", cond := ["product has sidewall"], quote := "perform the following steps to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "h/1", some 49⟩, rules := [{ kind := .procedure, who := "tester", what := "orient head probe to bisect angle", quote := "Orient the axis of the 3-inch" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "h/2", some 50⟩, rules := [{ kind := .procedure, who := "tester", what := "locate first test at maximum thickness", quote := "The first test location shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "h/3", some 51⟩, rules := [{ kind := .procedure, who := "tester", what := "perform steps in paragraphs (f)(3) through (8)", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "f/3", some 37⟩, ⟨UsLaw.Cfr.T16.«s1243.5», "f/4", some 38⟩, ⟨UsLaw.Cfr.T16.«s1243.5», "f/5", some 39⟩, ⟨UsLaw.Cfr.T16.«s1243.5», "f/6", some 40⟩, ⟨UsLaw.Cfr.T16.«s1243.5», "f/7", some 41⟩, ⟨UsLaw.Cfr.T16.«s1243.5», "f/8", some 42⟩], quote := "Perform the steps in paragraphs (f)(3)" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "h/4", some 52⟩, rules := [{ kind := .procedure, who := "tester", what := "perform at least four additional intersection tests", amt := "6 inches", quote := "Perform a minimum of four additional" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "h/5", some 53⟩, rules := [{ kind := .procedure, who := "tester", what := "repeat intersection test in all feasible configurations", quote := "Repeat the intersection of sidewall and" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "i", some 54⟩, rules := [{ kind := .procedure, who := "tester", what := "perform steps to determine sidewall angle", cond := ["product has sidewall"], amt := "10 N, 30 seconds, 90 degrees, 6-inch", quote := "perform the following steps to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "j/1", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "j/1/i", some 62⟩, rules := [{ kind := .procedure, who := "tester", what := "use 0.75-inch clamps to hold fabric", amt := "0.75 inches", quote := "Clamps with 0.75 inches (1.9 cm)" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "j/1/ii", some 63⟩, rules := [{ kind := .procedure, who := "tester", what := "use force gauge with accuracy ±0.5 lbs", amt := "± 0.5 lbs", quote := "A force gauge, accuracy ± 0.5" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "j/2", some 64⟩, rules := [{ kind := .procedure, who := "tester", what := "clamp fabric ≥0.5 inches from seam", amt := "0.75 inches, 0.5 inches", quote := "Clamp the fabric of the infant" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "j/3", some 65⟩, rules := [{ kind := .procedure, who := "tester", what := "apply 15 lbs tension for 15 seconds total", amt := "15 lbs, 5 seconds, 10 seconds", quote := "Apply a tension of 15 lbs" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "j/4", some 66⟩, rules := [{ kind := .procedure, who := "tester", what := "repeat test on distinct seams every 12 inches", amt := "12 inches", quote := "Repeat the test on every distinct" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.5», "k", some 67⟩, rules := [{ kind := .procedure, who := "tester", what := "perform removal of components tests", amt := "4 lbs-in, 5 seconds, 180 degrees, 10 seconds, 15 lbs, 0.04 inches", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "k", some 67⟩], quote := "For torque and tension tests, any" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 61, some 62, some 63, some 64, some 65, some 66, some 67] }
+
+noncomputable def c_s1243_6 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1243.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "mark product and retail package with business details", refs := [⟨UsLaw.Cfr.T16.«s1243.6», "a", some 0⟩], quote := "The name, place of business (city," }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "mark product and retail package with manufacture date", refs := [⟨UsLaw.Cfr.T16.«s1243.6», "a", some 0⟩], quote := "A code mark or other means" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "product and retail package", what := "markings not required on retail package", cond := ["visible in entirety through retail package"], refs := [⟨UsLaw.Cfr.T16.«s1243.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T16.«s1243.6», "a/2", some 2⟩], quote := "not required on the retail package" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "b", some 4⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "keep product marking and labeling permanent", quote := "marking and labeling on the product" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "c", some 5⟩, rules := [{ kind := .prohibition, who := "manufacturer, distributor, or seller", what := "not use upholstery labeling to satisfy section", quote := "shall not be used to meet" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "d/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "provide easy-to-read English warnings", quote := "warnings shall be easy to read" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "d/2", some 8⟩, rules := [{ kind := .prohibition, who := "manufacturer, distributor, or seller", what := "not provide contradictory or misleading additional markings", quote := "shall not contradict or confuse the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "d/3", some 9⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "make warnings conspicuous and permanent", quote := "warnings shall be conspicuous and permanent" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "d/4", some 10⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "conform warnings to specified ANSI Z535.4 sections", refs := [⟨UsLaw.Cfr.T16.«s1243.8», "", none⟩, ⟨UsLaw.Cfr.T16.«s1243.6», "d/4/i", some 11⟩, ⟨UsLaw.Cfr.T16.«s1243.6», "d/4/ii", some 12⟩, ⟨UsLaw.Cfr.T16.«s1243.6», "d/4/iii", some 13⟩], quote := "warnings shall conform to ANSI Z535.4-2011(R2017)" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "d/4/i", some 11⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "replace should with shall in specified sections", refs := [⟨UsLaw.Cfr.T16.«s1243.6», "d/4", some 10⟩], quote := "replace “should” with “shall.”" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "d/4/ii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "replace should with shall in section 7.6.3", refs := [⟨UsLaw.Cfr.T16.«s1243.6», "d/4", some 10⟩], quote := "replace “should (when feasible)” with “shall.”" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "d/4/iii", some 13⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "strike safety before colors", refs := [⟨UsLaw.Cfr.T16.«s1243.6», "d/4", some 10⟩], quote := "Strike the word “safety” when used" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "d/5", some 14⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "size warning symbol, signal word, and text", amt := "0.2 inches, 0.1 inches", quote := "safety alert symbol and the signal" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "d/6", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "d/6/i", some 16⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "format message panel text left-aligned ragged-right", refs := [⟨UsLaw.Cfr.T16.«s1243.6», "d/6", some 15⟩], quote := "text shall be left-aligned, ragged-right for" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "d/6/ii", some 17⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "separate precautionary statements by bullet points", cond := ["paragraph formatting is used"], refs := [⟨UsLaw.Cfr.T16.«s1243.6», "d/6", some 15⟩], quote := "Multiple precautionary statements shall be separated" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "d/7", some 18⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "include depicted warning on infant support cushions", refs := [⟨UsLaw.Cfr.T16.«s1243.6», "d/7", some 18⟩], quote := "required to contain a warning with" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.6», "e", some 19⟩, rules := [{ kind := .duty, who := "manufacturer, distributor, or seller", what := "include warning statements on products and slipcovers", refs := [⟨UsLaw.Cfr.T16.«s1243.6», "d/7", some 18⟩], quote := "Each product shall contain the warning" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s1243_7 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1243.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.7», "a", some 0⟩, rules := [{ kind := .duty, who := "product provider", what := "provide easy-to-read English instructions with product", quote := "Instructions shall be provided with the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.7», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "product provider", what := "address reading all instructions before using product", refs := [⟨UsLaw.Cfr.T16.«s1243.7», "b", some 1⟩], quote := "Read all instructions before using this" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.7», "b/2", some 3⟩, rules := [{ kind := .duty, who := "product provider", what := "address keeping instructions for future use", refs := [⟨UsLaw.Cfr.T16.«s1243.7», "b", some 1⟩], quote := "Keep instructions for future use." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.7», "b/3", some 4⟩, rules := [{ kind := .duty, who := "product provider", what := "address not using product if damaged", refs := [⟨UsLaw.Cfr.T16.«s1243.7», "b", some 1⟩], quote := "Do not use this product if" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.7», "b/4", some 5⟩, rules := [{ kind := .duty, who := "product provider", what := "indicate occupant limitations and specific use exclusions", refs := [⟨UsLaw.Cfr.T16.«s1243.7», "b", some 1⟩], quote := "Instructions shall indicate the manufacturer's recommended" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.7», "c", some 6⟩, rules := [{ kind := .duty, who := "product provider", what := "conform instructions warnings to modified ANSI Z535.4", refs := [⟨UsLaw.Cfr.T16.«s1243.6», "d/4", some 10⟩, ⟨UsLaw.Cfr.T16.«s1243.6», "d/5", some 14⟩, ⟨UsLaw.Cfr.T16.«s1243.6», "d/6", some 15⟩, ⟨UsLaw.Cfr.T16.«s1243.8», "", none⟩], quote := "cautions and warnings in the instructions" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.7», "d", some 7⟩, rules := [{ kind := .prohibition, who := "product provider", what := "not provide contradictory or misleading additional instructions", quote := "Any instructions provided in addition to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1243_8 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1243.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.8», "", none⟩, rules := [{ kind := .effect, who := "incorporated material", what := "incorporated by reference with Director approval", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Certain material is incorporated by reference" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.8», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.8», "a/1", some 1⟩, rules := [{ kind := .effect, who := "ANSI Z535.4-2011(R2017)", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T16.«s1243.6», "", none⟩, ⟨UsLaw.Cfr.T16.«s1243.7», "", none⟩], quote := "approved for §§ 1243.6 and 1243.7" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.8», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.8», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.8», "b/1", some 4⟩, rules := [{ kind := .effect, who := "ASTM D3359-23", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T16.«s1243.5», "", none⟩], quote := "approved for § 1243.5." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1243.8», "b/2", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1250_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1250.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.1», "", none⟩, rules := [{ kind := .purpose, who := "Consumer Product Safety Commission", what := "establishes consumer product safety standard for toys", quote := "establishes a consumer product safety standard" }] }],
+    worded := [none] }
+
+noncomputable def c_s1250_10 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1250.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.10», "", none⟩, rules := [{ kind := .effect, who := "Director of the Federal Register", what := "incorporates approved material by reference", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Certain material is incorporated by reference" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.10», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.10», "a/1", some 1⟩, rules := [{ kind := .effect, who := "ASTM F833-21", what := "incorporated by reference into § 1250.5(c)", refs := [⟨UsLaw.Cfr.T16.«s1250.5», "c", some 2⟩], quote := "into § 1250.5(c)." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.10», "a/2", some 2⟩, rules := [{ kind := .effect, who := "ASTM F963-23", what := "incorporated by reference into specified sections", refs := [⟨UsLaw.Cfr.T16.«s1250.2», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1250.4», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1250.4», "d", some 16⟩, ⟨UsLaw.Cfr.T16.«s1250.5», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1250.5», "d", some 26⟩], quote := "into §§ 1250.2(a), 1250.4(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.10», "a/3", some 3⟩, rules := [{ kind := .effect, who := "ASTM F1967-19", what := "incorporated by reference into § 1250.5(c)", refs := [⟨UsLaw.Cfr.T16.«s1250.5», "c", some 2⟩], quote := "into § 1250.5(c)." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.10», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.10», "b/1", some 5⟩, rules := [{ kind := .effect, who := "ANSI Z535.4-2023", what := "incorporated by reference into specified sections", refs := [⟨UsLaw.Cfr.T16.«s1250.4», "d", some 16⟩, ⟨UsLaw.Cfr.T16.«s1250.5», "d", some 26⟩], quote := "into §§ 1250.4(d) and 1250.5(d)." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.10», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.10», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.10», "c/1", some 8⟩, rules := [{ kind := .effect, who := "ANSI/APSP/ICC-16 2017", what := "incorporated by reference into § 1250.5(c)", refs := [⟨UsLaw.Cfr.T16.«s1250.5», "c", some 2⟩], quote := "into § 1250.5(c)." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.10», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.10», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.10», "d/1", some 11⟩, rules := [{ kind := .effect, who := "ANSI/CAN/UL 12402-9:2022", what := "incorporated by reference into § 1250.5(c)", refs := [⟨UsLaw.Cfr.T16.«s1250.5», "c", some 2⟩], quote := "into § 1250.5(c)." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.10», "d/2", some 12⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s1250_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1250.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.2», "a", some 0⟩, rules := [{ kind := .duty, who := "toy", what := "comply with applicable provisions of ASTM F963-23", refs := [⟨UsLaw.Cfr.T16.«s1250.10», "", none⟩], quote := "Each toy must comply with all" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.2», "b", some 1⟩, rules := [{ kind := .exemption, who := "toy", what := "exempt from ASTM F963 restatements and annexes", refs := [⟨UsLaw.Cfr.T16.«s1250.2», "a", some 0⟩], quote := "are not part of the mandatory" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s680_2 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s680.2»,
+noncomputable def c_s1250_4 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1250.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s680.2», "", none⟩, rules := [{ kind := .effect, who := "compliance with example", what := "constitutes compliance with part 680 to applicable extent", quote := "constitutes compliance with this part" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "a", some 0⟩, rules := [{ kind := .purpose, who := "water bead toy rules", what := "minimize risk of children ingesting, inserting, aspirating, choking", quote := "establishes performance and labeling requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "b", some 1⟩, rules := [{ kind := .definition, who := "Aspiration hazard", what := "hazard caused by a child inhaling a water bead", quote := "Aspiration hazard means a hazard caused" },
+        { kind := .definition, who := "Choking hazard", what := "hazard caused by child attempting to swallow water bead", quote := "Choking hazard means a hazard cause" },
+        { kind := .definition, who := "Ingestion hazard", what := "hazard caused by child swallowing a water bead", quote := "Ingestion hazard means a hazard caused" },
+        { kind := .definition, who := "Insertion hazard", what := "hazard caused by child putting water bead in ear/nose", quote := "Insertion hazard means a hazard caused" },
+        { kind := .definition, who := "Water bead", what := "liquid absorbent polymer expanding when soaked in liquid", quote := "Water bead means a various shaped" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet performance requirements to minimize water bead hazards", refs := [⟨UsLaw.Cfr.T16.«s1250.4», "c/1", some 3⟩, ⟨UsLaw.Cfr.T16.«s1250.4», "c/2", some 9⟩], quote := "must meet the performance requirements in" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "c/1", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "pass through funnel or sieve gauge under own weight", cond := ["dehydrated bead fits small parts cylinder"], refs := [⟨UsLaw.Cfr.T16.«s1250.4», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T16.«s1250.4», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T16.«s1250.4», "c/1/iii", some 6⟩, ⟨UsLaw.Cfr.T16.«s1250.4», "c/1/iv", some 7⟩, ⟨UsLaw.Cfr.T16.«s1250.4», "c/1/v", some 8⟩], quote := "shall, after expansion, remain whole while" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "c/1/i", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "condition water bead or toy at 20±5 °C, 40-65% RH", when := "minimum of seven hours prior to test", quote := "Condition the water bead or toy" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "c/1/ii", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "dehydrate partially expanded water bead 120 hours", cond := ["water bead partially expanded"], quote := "allow 120 hours to dehydrate before" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "c/1/iii", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "submerge water bead in deionized water bath at 37±2 °C", quote := "Submerge the water bead under a" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "c/1/iv", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "maintain submersion 72 hours, measuring at 6, 24, 48, 72 hours", quote := "Maintain submersion for 72 hours, measuring" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "c/1/v", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "place expanded bead on funnel/sieve gauge in least likely orientation", quote := "Place the expanded water bead on" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "c/2", some 9⟩, rules := [{ kind := .prohibition, who := "water beads", what := "contain over 325 µg extractable acrylamide per specified bead quantity", amt := "325 µg", refs := [⟨UsLaw.Cfr.T16.«s1250.4», "c/2/i", some 10⟩, ⟨UsLaw.Cfr.T16.«s1250.4», "c/2/ii", some 11⟩, ⟨UsLaw.Cfr.T16.«s1250.4», "c/2/iii", some 12⟩, ⟨UsLaw.Cfr.T16.«s1250.4», "c/2/iv", some 13⟩, ⟨UsLaw.Cfr.T16.«s1250.4», "c/2/v", some 14⟩, ⟨UsLaw.Cfr.T16.«s1250.4», "c/2/vi", some 15⟩], quote := "shall not have more than 325" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "c/2/i", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "place water beads in container with pH-neutralized deionized water", quote := "first place the water beads" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "c/2/ii", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "shake container at 37 °C, 30 RPM for 24 hours", quote := "Situate the container(s) in a shaker" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "c/2/iii", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "perform three trials with one large or 100 small beads", quote := "Multiple concurrent trials, or sequential repetitions," }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "c/2/iv", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "use sufficient deionized water volume covering beads without compression", quote := "Use an extraction container and volume" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "c/2/v", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "cover containers to prevent evaporation during extraction", quote := "Cover the containers to prevent evaporation" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "c/2/vi", some 15⟩, rules := [{ kind := .procedure, who := "tester", what := "determine remaining water volume and analyze mass of extracted acrylamide", quote := "determine the volume of remaining water" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet marking, labeling, and instructional literature requirements", refs := [⟨UsLaw.Cfr.T16.«s1250.4», "d/1/i", some 18⟩, ⟨UsLaw.Cfr.T16.«s1250.4», "d/2", some 32⟩], quote := "must meet the marking, labeling, and" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d/1/i", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include safety alert symbol, signal word, and message per Figure 4", quote := "must include the safety alert symbol," }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d/1/ii", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include safety alert symbol, signal word, and message per Figure 5", scope := "products with contained water beads", quote := "must include the safety alert symbol," }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d/1/iii", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide hangtag or sticker label with full warnings", cond := ["products with contained water beads lack packaging"], quote := "must have a hangtag or sticker" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d/1/iv", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "display warnings in English language at a minimum", quote := "warnings shall be in the English" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d/1/v", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "place conspicuous, permanent warning in contrasting color on PDP", quote := "warnings shall be conspicuous and permanent" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d/1/vi", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d/1/vi/A", some 24⟩, rules := [{ kind := .effect, who := "ANSI Z535.4-2023", what := "replace word \"should\" with \"shall\" in specified sections", quote := "replace the word “should” with" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d/1/vi/B", some 25⟩, rules := [{ kind := .effect, who := "ANSI Z535.4-2023", what := "replace phrase \"should (when feasible)\" with \"shall\" in 7.6.3", quote := "replace the phrase “should (when feasible)”" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d/1/vi/C", some 26⟩, rules := [{ kind := .effect, who := "ANSI Z535.4-2023", what := "strike word \"safety\" used immediately before color", quote := "strike the word “safety” when used" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d/1/vii", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "format message panel text bold, caps, black on white or vice-versa", quote := "text in the message panel must" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d/1/viii", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use sans serif letters, center/left alignment, and bulleted precautionary text", quote := "message panel text shall appear in" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d/1/ix", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "separate multiple precautionary statements by bullet points if using paragraphs", quote := "Multiple precautionary statements shall be separated" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d/1/x", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "size safety alert symbol, WARNING ≥1/8″, remaining text ≥1/16″", amt := "3.2 mm, 1.6 mm", quote := "symbol ! and the signal word" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d/1/xi", some 31⟩, rules := [{ kind := .duty, who := "manufacturer", what := "position and size safety alert symbol relative to signal word", quote := "safety alert symbol, an exclamation mark" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.4», "d/2", some 32⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified warning labels and formatting in instructional literature", quote := "Instructions shall have the same warning" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s1250_5 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1250.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "a", some 0⟩, rules := [{ kind := .purpose, who := "CPSC", what := "reduce risk of children drowning", quote := "establishes performance and labeling requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "b", some 1⟩, rules := [{ kind := .definition, who := "Expected weight capacity", what := "maximum rated weight capacity per manufacturer instructions", quote := "Expected weight capacity means the maximum" },
+        { kind := .definition, who := "Neck float", what := "article encircling neck supporting child in water", quote := "Neck float means an article" },
+        { kind := .definition, who := "Restraint system", what := "interconnecting components integral to neck float holding occupant", quote := "Restraint system means interconnecting components" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c", some 2⟩, rules := [{ kind := .duty, who := "neck floats", what := "comply with performance requirements in this section", quote := "all neck floats within the scope" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "neck floats", what := "undergo thermal, chlorinated saltwater, and UV conditioning", quote := "Neck floats shall undergo thermal" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/1/i", some 4⟩, rules := [{ kind := .procedure, who := "ANSI/CAN/UL 12402-9:2022", what := "replace Inflatable PFDs with Neck floats", quote := "The words “Inflatable PFDs” shall" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/1/ii", some 5⟩, rules := [{ kind := .procedure, who := "ANSI/CAN/UL 12402-9:2022", what := "replace cold temperature −30 C with −10 C", quote := "The cold temperature “−30 ± 2" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/1/iii", some 6⟩, rules := [{ kind := .procedure, who := "ANSI/CAN/UL 12402-9:2022", what := "remove two complete cycles and inflation paragraph", quote := "The words “for two complete cycles,”" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/1/iv", some 7⟩, rules := [{ kind := .procedure, who := "ANSI APSP ICC-16 2017", what := "reduce UV exposure duration per specified methods", quote := "The exposure duration for each UV" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/2", some 8⟩, rules := [{ kind := .duty, who := "neck floats", what := "demonstrate minimum 30 percent buoyancy and low loss", quote := "demonstrate a minimum upward buoyancy" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/2/i", some 9⟩, rules := [{ kind := .procedure, who := "ANSI/CAN/UL 12402-9:2022", what := "replace PFD with neck float", quote := "The words “PFD” shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/2/ii", some 10⟩, rules := [{ kind := .procedure, who := "cage weight", what := "equal 1.1 times expected weight capacity", quote := "weight of the cage shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/2/iii", some 11⟩, rules := [{ kind := .procedure, who := "ANSI/CAN/UL 12402-9:2022", what := "replace sentence with 0.1 PSIG inflation requirement", quote := "Any inflatable component(s), if applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/2/iv", some 12⟩, rules := [{ kind := .procedure, who := "ANSI/CAN/UL 12402-9:2022", what := "add condition for inherently buoyant components", quote := "Add “If the neck float contains" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/2/v", some 13⟩, rules := [{ kind := .procedure, who := "ANSI/CAN/UL 12402-9:2022", what := "remove last two paragraphs of section 5.5.9.3", quote := "Remove the last two paragraphs “The" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/2/vi", some 14⟩, rules := [{ kind := .procedure, who := "ANSI/CAN/UL 12402-9:2022", what := "remove last paragraph of section 5.5.9.4", quote := "Remove the last paragraph “The water" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/3", some 15⟩, rules := [{ kind := .duty, who := "restraint systems", what := "require double-action release or 50 N single-action", quote := "require the release of the fastening" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/3/i", some 16⟩, rules := [{ kind := .procedure, who := "ASTM F833-21", what := "remove specified sentence of section 6.4.4", quote := "At the . . . 2 in." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/3/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/4", some 18⟩, rules := [{ kind := .duty, who := "neck floats", what := "not admit passage of specified head probe", quote := "neck opening of the neck float" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/4/i", some 19⟩, rules := [{ kind := .procedure, who := "tester", what := "place neck float on platform and saturate surfaces", quote := "placed on an elevated platform" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/4/ii", some 20⟩, rules := [{ kind := .procedure, who := "tester", what := "evaluate head probes at loosest setting", cond := ["includes adjustable restraint straps"], quote := "all applicable head probes shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/4/iii", some 21⟩, rules := [{ kind := .procedure, who := "tester", what := "inflate inflatable components to 0.1 PSIG", quote := "inflated to an internal air pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/4/iv", some 22⟩, rules := [{ kind := .procedure, who := "tester", what := "position weighted head probe and suspend hanging weight", quote := "specified head probe, as described in" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/4/v", some 23⟩, rules := [{ kind := .procedure, who := "tester", what := "test with smallest then largest applicable probe", cond := ["age range applies to multiple probes"], quote := "conducted first using the smallest applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/4/vi", some 24⟩, rules := [{ kind := .procedure, who := "tester", what := "swing hanging weight for ten 30-second cycles", quote := "swung for a total of ten" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "c/4/vii", some 25⟩, rules := [{ kind := .procedure, who := "tester", what := "construct head probes per figure 1 and table 3", quote := "constructed in accordance with figure 1" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "d", some 26⟩, rules := [{ kind := .duty, who := "neck floats", what := "meet marking, labeling, and instructional literature requirements", quote := "All neck floats and the packaging" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "d/1/i", some 28⟩, rules := [{ kind := .duty, who := "neck floats and packaging", what := "include safety alert symbol, signal word, and message", refs := [⟨UsLaw.Cfr.T16.«s1250.5», "d/1/i", some 28⟩], quote := "must include the safety alert symbol" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "d/1/ii", some 29⟩, rules := [{ kind := .duty, who := "warnings", what := "be in English language at a minimum", quote := "shall be in the English language" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "d/1/iii", some 30⟩, rules := [{ kind := .duty, who := "warnings", what := "be conspicuous and permanent on principal display panel", quote := "conspicuous and permanent on the principal" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "d/1/iv", some 31⟩, rules := [{ kind := .duty, who := "warnings", what := "conform to ANSI Z535.4-2023 with modifications", refs := [⟨UsLaw.Cfr.T16.«s1250.10», "", none⟩], quote := "warnings shall conform to ANSI Z535.4-2023" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "d/1/iv/A", some 32⟩, rules := [{ kind := .procedure, who := "ANSI Z535.4-2023", what := "replace should with shall in specified sections", quote := "replace the word “should” with the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "d/1/iv/B", some 33⟩, rules := [{ kind := .procedure, who := "ANSI Z535.4-2023", what := "replace should when feasible with shall", quote := "replace the phrase “should (when feasible)”" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "d/1/iv/C", some 34⟩, rules := [{ kind := .procedure, who := "ANSI Z535.4-2023", what := "strike word safety immediately before a color", quote := "strike the word “safety” when used" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "d/1/v", some 35⟩, rules := [{ kind := .duty, who := "message panel text", what := "use specified bold, capital letters, and colors", quote := "Certain text in the message panel" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "d/1/vi", some 36⟩, rules := [{ kind := .duty, who := "message panel text", what := "appear in sans serif letters, center or left aligned", quote := "appear in sans serif letters and" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "d/1/vii", some 37⟩, rules := [{ kind := .duty, who := "message panel text", what := "separate multiple precautionary statements by bullet points", cond := ["paragraph formatting is used"], quote := "Multiple precautionary statements shall be separated" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "d/1/viii", some 38⟩, rules := [{ kind := .duty, who := "safety alert symbol and signal word", what := "appear in sans serif letters of minimum height", quote := "appear in sans serif letters and" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "d/1/ix", some 39⟩, rules := [{ kind := .duty, who := "safety alert symbol", what := "precede signal word and satisfy alignment and size rules", quote := "must precede the signal word" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "d/1/x", some 40⟩, rules := [{ kind := .duty, who := "warning within brackets", what := "provide leak warning", cond := ["utilizing inflatable components"], quote := "only required for neck floats utilizing" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "d/2", some 41⟩, rules := [{ kind := .duty, who := "instructions", what := "provide required warnings, formatting, and usage information", quote := "Instructions shall have the same warning" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "e", some 42⟩, rules := [{ kind := .prohibition, who := "manufacturers and importers of neck floats", what := "must not manufacture or import noncompliant neck floats exceeding 105 percent base volume", when := "between December 15, 2025, and June 15, 2026", amt := "105 percent of base period rate", quote := "shall not manufacture or import neck floats" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "e/1", some 43⟩, rules := [{ kind := .prohibition, who := "manufacturers and importers", what := "stockpile noncomplying neck floats above 105 percent of base", when := "between December 15, 2025, and June 15, 2026", amt := "105 percent", quote := "shall not manufacture or import neck" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1250.5», "e/2", some 44⟩, rules := [{ kind := .definition, who := "Base period", what := "average monthly production volume within 13 months before 2025-12-15", quote := "Base period for neck floats is" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
+
+noncomputable def c_s1251_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1251.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1251.1», "", none⟩, rules := [{ kind := .duty, who := "toy materials", what := "comply with third party testing requirements", exc := ["listed in § 1251.2"], refs := [⟨UsLaw.Usc.T15.«s2056b», "", none⟩, ⟨UsLaw.Cfr.T16.«s1251.2», "", none⟩], quote := "must comply with the third party" }] }],
     worded := [none] }
 
-noncomputable def c_p681_app_Appendix_A_to_Part_681 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681»,
+noncomputable def c_s1251_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1251.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "", none⟩, rules := [{ kind := .permission, who := "financial institution or creditor", what := "incorporate existing policies, procedures, and arrangements into Program", refs := [⟨UsLaw.Cfr.T16.«s681.1», "b/3", some 8⟩], quote := "may incorporate, as appropriate, its existing" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "a", some 0⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "should consider risk factors in identifying relevant Red Flags", refs := [⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "a/1", some 1⟩, ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "a/2", some 2⟩, ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "a/3", some 3⟩, ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "a/4", some 4⟩], quote := "should consider the following factors in" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "a/1", some 1⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "consider types of covered accounts offered or maintained", quote := "The types of covered accounts it" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "a/2", some 2⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "consider methods provided to open covered accounts", quote := "The methods it provides to open" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "a/3", some 3⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "consider methods provided to access covered accounts", quote := "The methods it provides to access" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "a/4", some 4⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "consider previous experiences with identity theft", quote := "Its previous experiences with identity theft." }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "b", some 5⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "should incorporate relevant Red Flags from specified sources", refs := [⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "b/1", some 6⟩, ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "b/2", some 7⟩, ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "b/3", some 8⟩], quote := "should incorporate relevant Red Flags from" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "b/1", some 6⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "consider experienced identity theft incidents", quote := "Incidents of identity theft that the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "b/2", some 7⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "consider identified methods of identity theft", quote := "Methods of identity theft that the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "b/3", some 8⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "consider applicable supervisory guidance", quote := "Applicable supervisory guidance." }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "c", some 9⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "Program should include relevant Red Flags from specified categories", refs := [⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "c/1", some 10⟩, ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "c/2", some 11⟩, ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "c/3", some 12⟩, ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "c/4", some 13⟩, ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "c/5", some 14⟩], quote := "Program should include relevant Red Flags" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "c/1", some 10⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "consider alerts, notifications, or warnings from CRAs or service providers", quote := "Alerts, notifications, or other warnings received" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "c/2", some 11⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "consider presentation of suspicious documents", quote := "The presentation of suspicious documents;" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "c/3", some 12⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "consider presentation of suspicious personal identifying information", quote := "The presentation of suspicious personal identifying" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "c/4", some 13⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "consider unusual use or suspicious activity on account", quote := "The unusual use of, or other" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "c/5", some 14⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "consider notice regarding possible identity theft from customers or others", quote := "Notice from customers, victims of identity" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "d", some 15⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "reopening covered account with new account number as response", quote := "Reopening a covered account with a" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "e", some 16⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "not opening new covered account as response", quote := "Not opening a new covered account;" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "f", some 17⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "closing existing covered account as response", quote := "Closing an existing covered account;" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "g", some 18⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "not attempting to collect or sell account as response", quote := "Not attempting to collect on a" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "h", some 19⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "notifying law enforcement as response", quote := "Notifying law enforcement; or" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "h/i", some 20⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "determining no response is warranted under circumstances", quote := "Determining that no response is warranted" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "h/c", some 21⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "update Program based on changes in detection/prevention methods", quote := "Changes in methods to detect, prevent," }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "h/d", some 22⟩, rules := [{ kind := .other, who := "financial institution or creditor", what := "update Program based on changes in account types", quote := "Changes in the types of accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "h/d/1", some 23⟩, rules := [{ kind := .other, who := "board of directors", what := "oversight should include assigning specific responsibility for Program implementation", quote := "Assigning specific responsibility for the Program's" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "h/d/2", some 24⟩, rules := [{ kind := .other, who := "board of directors", what := "oversight should include reviewing staff compliance reports", refs := [⟨UsLaw.Cfr.T16.«s681.1», "", none⟩], quote := "Reviewing reports prepared by staff regarding" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p681/app-Appendix-A-to-Part-681», "h/d/3", some 25⟩, rules := [{ kind := .other, who := "board of directors", what := "oversight should include approving material changes to Program", refs := [⟨UsLaw.Cfr.T16.«s681.1», "", none⟩], quote := "Approving material changes to the Program" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+      { loc := ⟨UsLaw.Cfr.T16.«s1251.2», "a", some 0⟩, rules := [{ kind := .effect, who := "unfinished and untreated wood", what := "deemed not to exceed heavy element solubility limits", cond := ["neither treated nor adulterated with elements"], quote := "does not exceed the limits for" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1251.2», "b", some 1⟩, rules := [{ kind := .definition, who := "unfinished and untreated wood", what := "wood from tree trunks without added coatings or substrate materials", quote := "unfinished and untreated wood means wood" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_p698_app_Appendix_A_to_Part_698 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«p698/app-Appendix-A-to-Part-698»,
+noncomputable def c_s1252_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1252.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«p698/app-Appendix-A-to-Part-698», "", none⟩, rules := [{ kind := .effect, who := "person", what := "may optionally use model forms A-1 through A-7 with non-substantive modifications", quote := "All forms contained in this appendix" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.1», "a", some 0⟩, rules := [{ kind := .duty, who := "children's product materials", what := "comply with third party testing requirements", exc := ["listed in 16 CFR 1500.91"], refs := [⟨UsLaw.Cfr.T16.«s1500.91», "", none⟩], quote := "must comply with the third party" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.1», "b", some 1⟩, rules := [{ kind := .duty, who := "children's toy materials", what := "comply with third party testing requirements", exc := ["listed in 16 CFR 1251.2"], refs := [⟨UsLaw.Cfr.T16.«s1251.2», "", none⟩], quote := "must comply with the third party" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.1», "c", some 2⟩, rules := [{ kind := .duty, who := "toy and child care article materials", what := "comply with third party testing requirements", exc := ["listed in 16 CFR 1308.2"], refs := [⟨UsLaw.Cfr.T16.«s1308.2», "", none⟩], quote := "must comply with the third party" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1252_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1252.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.2», "", none⟩, rules := [{ kind := .definition, who := "Post-consumer wood waste", what := "wood waste recovered from original use and reused", quote := "Post-consumer wood waste describes wood" },
+        { kind := .definition, who := "Pre-consumer wood waste", what := "wood materials recycled from industrial process before consumer use", quote := "Pre-consumer wood waste describes wood" },
+        { kind := .definition, who := "Unfinished", what := "EWP without surface treatments applied at manufacture", quote := "Unfinished means an EWP that does" },
+        { kind := .definition, who := "Untreated", what := "EWP without additional finishes applied at manufacture", quote := "Untreated means an EWP that does" },
+        { kind := .definition, who := "Virgin wood", what := "wood logs, fibers, chips, or layers not recycled", quote := "Virgin wood describes wood logs, fibers" }] }],
     worded := [none] }
 
-noncomputable def c_p698_app_Appendix_B_to_Part_698 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«p698/app-Appendix-B-to-Part-698»,
+noncomputable def c_s1252_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1252.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«p698/app-Appendix-B-to-Part-698», "", none⟩, rules := [{ kind := .effect, who := "person", what := "may use model forms B-1 through B-5 with non-extensive changes for safe harbor", quote := "use of the model forms in" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "untreated and unfinished particleboard", what := "deemed not to exceed lead content limits", cond := ["made from virgin wood or pre-consumer waste"], quote := "Particleboard that is untreated and unfinished" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.3», "a/2", some 2⟩, rules := [{ kind := .effect, who := "untreated and unfinished hardwood plywood", what := "deemed not to exceed lead content limits", cond := ["made from virgin wood or pre-consumer waste"], quote := "Hardwood plywood that is untreated and" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.3», "a/3", some 3⟩, rules := [{ kind := .effect, who := "untreated and unfinished medium-density fiberboard", what := "deemed not to exceed lead content limits", cond := ["made from virgin wood or pre-consumer waste"], quote := "Medium-density fiberboard that is untreated and" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.3», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.3», "b/1", some 5⟩, rules := [{ kind := .effect, who := "untreated and unfinished particleboard", what := "deemed not to exceed ASTM F963 elements limits", cond := ["made from virgin wood or pre-consumer waste"], quote := "Particleboard that is untreated and unfinished" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.3», "b/2", some 6⟩, rules := [{ kind := .effect, who := "untreated and unfinished hardwood plywood", what := "deemed not to exceed ASTM F963 elements limits", cond := ["made from virgin wood or pre-consumer waste"], quote := "Hardwood plywood that is untreated and" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.3», "b/3", some 7⟩, rules := [{ kind := .effect, who := "untreated and unfinished medium-density fiberboard", what := "deemed not to exceed ASTM F963 elements limits", cond := ["made from virgin wood or pre-consumer waste"], quote := "Medium-density fiberboard that is untreated and" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.3», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.3», "c/1", some 9⟩, rules := [{ kind := .effect, who := "untreated and unfinished particleboard", what := "deemed not to exceed phthalates content limits", cond := ["made from virgin wood or pre-consumer waste"], quote := "Particleboard that is untreated and unfinished" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.3», "c/2", some 10⟩, rules := [{ kind := .effect, who := "untreated and unfinished hardwood plywood", what := "deemed not to exceed phthalates content limits", cond := ["made from virgin or pre-consumer wood", "no PVAc adhesive"], quote := "Hardwood plywood that is untreated and" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.3», "c/3", some 11⟩, rules := [{ kind := .effect, who := "untreated and unfinished medium-density fiberboard", what := "deemed not to exceed phthalates content limits", cond := ["made from virgin wood or pre-consumer waste"], quote := "Medium-density fiberboard that is untreated and" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.3», "d", some 12⟩, rules := [{ kind := .exemption, who := "specified accessible EWP component parts", what := "exempt from third-party testing requirements", quote := "not required to be third party" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1252.3», "e", some 13⟩, rules := [{ kind := .duty, who := "other accessible EWP component parts", what := "undergo third party testing", quote := "are required to be third party" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s1253_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1253.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.1», "a", some 0⟩, rules := [{ kind := .duty, who := "materials used in children's toys", what := "comply with third party testing requirements", exc := ["listed in § 1253.2"], refs := [⟨UsLaw.Cfr.T16.«s1253.2», "", none⟩], quote := "Materials used in children's toys subject" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.1», "b", some 1⟩, rules := [{ kind := .duty, who := "materials used in children's toys and child care articles", what := "comply with third party testing requirements", exc := ["listed in § 1253.2"], refs := [⟨UsLaw.Cfr.T16.«s1253.2», "", none⟩], quote := "Materials used in children's toys and" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1253_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1253.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "a", some 0⟩, rules := [{ kind := .definition, who := "unfinished manufactured fiber", what := "fiber with no chemical additives beyond manufacturing requirements", scope := "this part 1253", quote := "An unfinished manufactured fiber is one" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Nylon", what := "does not exceed ASTM F963 solubility limits", quote := "do not exceed the ASTM F963" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Polyurethane (Spandex)", what := "does not exceed ASTM F963 solubility limits", quote := "Polyurethane (Spandex);" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "b/3", some 4⟩, rules := [{ kind := .effect, who := "Viscose Rayon", what := "does not exceed ASTM F963 solubility limits", quote := "Viscose Rayon;" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "b/4", some 5⟩, rules := [{ kind := .effect, who := "Acrylic and Modacrylic", what := "does not exceed ASTM F963 solubility limits", quote := "Acrylic and Modacrylic; and" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "b/5", some 6⟩, rules := [{ kind := .effect, who := "Natural Rubber Latex", what := "does not exceed ASTM F963 solubility limits", quote := "Natural Rubber Latex." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "c/1", some 8⟩, rules := [{ kind := .effect, who := "Polyester (polyethylene terephthalate, PET)", what := "does not exceed phthalates content limits", quote := "Polyester (polyethylene terephthalate, PET);" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "c/2", some 9⟩, rules := [{ kind := .effect, who := "Nylon", what := "does not exceed phthalates content limits", quote := "Nylon;" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "c/3", some 10⟩, rules := [{ kind := .effect, who := "Polyurethane (Spandex)", what := "does not exceed phthalates content limits", quote := "Polyurethane (Spandex);" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "c/4", some 11⟩, rules := [{ kind := .effect, who := "Viscose Rayon", what := "does not exceed phthalates content limits", quote := "Viscose Rayon;" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "c/5", some 12⟩, rules := [{ kind := .effect, who := "Acrylic and Modacrylic", what := "does not exceed phthalates content limits", quote := "Acrylic and Modacrylic; and" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "c/6", some 13⟩, rules := [{ kind := .effect, who := "Natural Rubber Latex", what := "does not exceed phthalates content limits", quote := "Natural Rubber Latex." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "d", some 14⟩, rules := [{ kind := .exemption, who := "accessible component parts made with listed fibers", what := "exempt from third-party testing requirements", refs := [⟨UsLaw.Cfr.T16.«s1253.2», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1253.2», "c", some 7⟩], quote := "are not required to be third-party" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1253.2», "e", some 15⟩, rules := [{ kind := .duty, who := "accessible component parts made with unlisted fibers", what := "third party tested under CPSA and 1107", refs := [⟨UsLaw.Cfr.T16.«s1253.2», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1253.2», "c", some 7⟩], quote := "are required to be third party tested" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s1260_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1260.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "consumer product safety standard", what := "establishes standard for custom window covering operating cords", when := "effective May 30, 2023", quote := "This part establishes a consumer product" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.1», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Custom window covering", what := "any window covering not classified as stock window covering", refs := [⟨UsLaw.Cfr.T16.«s1260.1», "b/2", some 3⟩], quote := "as any window covering that is" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.1», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Stock window covering", what := "window covering completely or substantially fabricated prior to distribution", quote := "as a window covering that is" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.1», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Operating cord", what := "cord portion manipulated directly during operation", quote := "as the portion of the cord" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.1», "b/4", some 5⟩, rules := [{ kind := .definition, who := "Cord shroud", what := "device or material added to limit cord accessibility", quote := "as a device or material added" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.1», "b/5", some 6⟩, rules := [{ kind := .definition, who := "Cord retraction device", what := "passive device winding cords when tension ceases", quote := "as a passive device which winds" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.1», "b/6", some 7⟩, rules := [{ kind := .definition, who := "Rigid cord shroud", what := "inflexible cord shroud rendering cord inaccessible", quote := "Rigid cord shroud is a cord" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.1», "b/7", some 8⟩, rules := [{ kind := .definition, who := "Retractable cord", what := "cord extending when pulled and fully retracting when released", quote := "Retractable cord is a cord that" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.1», "b/8", some 9⟩, rules := [{ kind := .definition, who := "Loop cord and bead chain restraining device", what := "integrated device preventing hazardous loop from continuous cord", quote := "Loop cord and bead chain restraining" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.1», "b/9", some 10⟩, rules := [{ kind := .definition, who := "Operating interface", what := "part touched or grasped to operate window covering", quote := "Operating interface is the part of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s1260_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1260.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "a", some 0⟩, rules := [{ kind := .duty, who := "each custom window covering", what := "comply with ANSI/WCMA A100.1-2018 section 4.3.1 or 4.3.2.5.2", quote := "Each custom window covering shall comply" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "b", some 1⟩, rules := [{ kind := .duty, who := "rigid cord shroud", what := "meet ANSI/WCMA A100.1-2018 section 6.3 and accessibility tests", cond := ["used to make operating cord inaccessible"], refs := [⟨UsLaw.Cfr.T16.«s1260.2», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "b/1/v", some 7⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "b/2/i", some 9⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "b/2/ii", some 10⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "b/2/iii", some 11⟩], quote := "the rigid cord shroud shall meet" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "b/1/i", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "support shroud ends within 0.25 inches without axial restriction", amt := "<=0.25 inches", quote := "Support each end of the rigid" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "b/1/ii", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "apply 5-pound force at center for at least 5 seconds", amt := "5-pound, >=5 seconds", quote := "Apply a 5-pound force at the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "b/1/iii", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "measure maximum deflection while 5-pound force applied", amt := "5-pound", quote := "Measure the maximum deflection of the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "rigid cord shroud", what := "limit deflection to 1 inch plus 1 inch per additional 19 inches", amt := "<=1 inch, 19 inches", quote := "the deflection shall not exceed 1" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "b/1/v", some 7⟩, rules := [{ kind := .effect, who := "cord", what := "considered accessible if cord shroud accessibility test probe touches it", quote := "the cord(s) are considered accessible." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "b/2/i", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "mount shroud end and restrict rotation along axial direction", quote := "Mount one end of the rigid" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "b/2/ii", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "apply 4.4 in-lb torque along other end for 5 seconds", amt := "4.4 in-lb, 5 seconds", quote := "Apply a 4.4 in-lb." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "b/2/iii", some 11⟩, rules := [{ kind := .effect, who := "cord", what := "considered accessible if cord shroud accessibility test probe touches it", quote := "the cord(s) are considered accessible." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "c/1", some 13⟩, rules := [{ kind := .duty, who := "cord retraction device", what := "maintain full retraction when 30 grams applied to interface", amt := "30 grams", quote := "the cord retraction device shall maintain" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "c/2", some 14⟩, rules := [{ kind := .duty, who := "cord retraction device", what := "limit maximum stroke length to 12 inches from headrail bottom", amt := "12 inches", quote := "The maximum stroke length for a" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "c/3", some 15⟩, rules := [{ kind := .prohibition, who := "cord retraction device", what := "use cord of any length as operating interface", quote := "The operating interface for cord retraction" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "c/4", some 16⟩, rules := [{ kind := .duty, who := "cord retraction device", what := "have service life of at least 5000 cycles after UV exposure", amt := "5,000 cycles, 500 hours", quote := "The cord retraction device shall have" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "d", some 17⟩, rules := [{ kind := .duty, who := "loop cord and bead chain restraining device", what := "meet ANSI/WCMA A100.1-2018 section 6.5 and loop tests", cond := ["used to comply with paragraph (a)"], refs := [⟨UsLaw.Cfr.T16.«s1260.2», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "d/1", some 18⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "d/2/i", some 20⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "d/2/ii", some 21⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "d/2/iii", some 22⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "d/2/iv", some 23⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "d/2/v", some 24⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "d/3/i", some 26⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "d/3/ii", some 27⟩], quote := "the loop cord and bead chain" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "d/1", some 18⟩, rules := [{ kind := .procedure, who := "tester", what := "test one sample device to UV stability then operational cycle test", amt := "1 sample", quote := "One sample loop cord and bead" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "d/2/i", some 20⟩, rules := [{ kind := .procedure, who := "tester", what := "support device ends within 0.25 inches without axial restriction", amt := "<=0.25 inches", quote := "Support each end of the loop" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "d/2/ii", some 21⟩, rules := [{ kind := .procedure, who := "tester", what := "apply 5-pound force at center for at least 5 seconds", amt := "5-pound, >=5 seconds", quote := "Apply a 5-pound force at the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "d/2/iii", some 22⟩, rules := [{ kind := .procedure, who := "tester", what := "measure maximum deflection while 5-pound force applied", amt := "5-pound", quote := "Measure the maximum deflection of the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "d/2/iv", some 23⟩, rules := [{ kind := .duty, who := "cord and bead chain restraining device", what := "limit deflection to 1 inch plus 1 inch per additional 19 inches", amt := "<=1 inch, 19 inches", quote := "the deflection shall not exceed 1" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "d/2/v", some 24⟩, rules := [{ kind := .effect, who := "opening", what := "considered hazardous loop if probe can pass through", quote := "the opening is considered a hazardous" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "d/3/i", some 26⟩, rules := [{ kind := .procedure, who := "tester", what := "mount device end and restrict rotation along axial direction", quote := "Mount one end of the cord" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.2», "d/3/ii", some 27⟩, rules := [{ kind := .effect, who := "opening", what := "considered hazardous loop if probe can pass through during torque test", amt := "4.4 in-lb, 5 seconds", quote := "the opening is considered a hazardous" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 26, some 27] }
+
+noncomputable def c_s1260_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1260.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "manufacturers and importers", what := "manufacture or import noncompliant coverings over 120 percent base rate", when := "November 28, 2022 to May 30, 2023", amt := "120 percent", refs := [⟨UsLaw.Cfr.T16.«s1260.3», "b", some 1⟩], quote := "shall not manufacture or import custom" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.3», "b", some 1⟩, rules := [{ kind := .definition, who := "base period", what := "any 180 consecutive dates in 5 years before November 28, 2022", amt := "180 consecutive dates, 5-year", quote := "The base period for custom window" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1260_4 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1260.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "a", some 0⟩, rules := [{ kind := .duty, who := "CPSC", what := "make statutory findings and include them in rule", refs := [⟨UsLaw.Usc.T15.«s2058», "f", some 23⟩], quote := "requires the Commission to make findings" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find custom window covering operating cords present unreasonable risk", quote := "present an unreasonable risk of strangulation" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find strangulation deaths and injuries are hidden hazards", quote := "are a “hidden hazard”" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find cord cleats and tension devices unlikely effective", quote := "unlikely to be effective to eliminate" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "b/4", some 5⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find warning labels have limited effectiveness communicating hazard", quote := "limited effectiveness in communicating the hazard" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "b/5", some 6⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find accessible operating cords remain long-term household hazard", quote := "remain a hazard in the household" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "b/6", some 7⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find compliance with stock cord standard adequately addresses hazard", refs := [⟨UsLaw.Cfr.T16.«s1260.5», "", none⟩], quote := "adequately address the strangulation hazard" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "b/7", some 8⟩, rules := [{ kind := .purpose, who := "CPSC", what := "record 209 reported child strangulations from 2009-2021", quote := "209 reported fatal and nonfatal strangulations" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "b/8", some 9⟩, rules := [{ kind := .purpose, who := "CPSC", what := "estimate annual medically treated injuries and child deaths", quote := "approximately 7.6 medically treated nonfatal injuries" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "c", some 10⟩, rules := [{ kind := .purpose, who := "CPSC", what := "estimate 145 million corded custom coverings in use", quote := "145 million corded custom window coverings" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "d/1", some 12⟩, rules := [{ kind := .purpose, who := "CPSC", what := "evaluate consumer use and custom window covering market", quote := "use window coverings in their homes" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "d/2", some 13⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find rule will not substantially effect utility or availability", quote := "substantial effect on the utility or availability" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "d/3", some 14⟩, rules := [{ kind := .purpose, who := "CPSC", what := "note variation in custom window covering retail prices", quote := "Retail prices of custom window coverings vary" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "d/4", some 15⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find estimated household cost increase is nominal", quote := "Such cost increase is nominal" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "e/1", some 17⟩, rules := [{ kind := .purpose, who := "CPSC", what := "consider voluntary standard compliance and education campaigns alternative", quote := "considered alternatives to achieving the rule's objective" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "e/2", some 18⟩, rules := [{ kind := .purpose, who := "CPSC", what := "consider narrowing rule to vertical blinds, curtains, and drapes", quote := "considered narrowing the scope of the rule" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "e/3", some 19⟩, rules := [{ kind := .purpose, who := "CPSC", what := "consider Canadian standard and draft revised voluntary standard", quote := "Other alternatives the Commission considered include" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "e/4", some 20⟩, rules := [{ kind := .purpose, who := "CPSC", what := "provide effective date of 180 days after publication", quote := "effective date that is 180 days" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "f/1", some 22⟩, rules := [{ kind := .purpose, who := "CPSC", what := "assess child strangulation injuries and deaths under unreasonable risk", quote := "about 185 medically treated nonfatal injuries" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "f/2", some 23⟩, rules := [{ kind := .purpose, who := "CPSC", what := "estimate aggregate benefits of about $31.6 million annually", amt := "$31,600,000", quote := "aggregate benefits of about $31.6 million" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "f/3", some 24⟩, rules := [{ kind := .purpose, who := "CPSC", what := "balance risk against effect on utility, cost, or availability", quote := "balancing the degree and nature of the risk" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "f/4", some 25⟩, rules := [{ kind := .purpose, who := "CPSC", what := "expect custom market to absorb costs based on stock/Canada", quote := "custom window covering market will absorb this cost" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "f/5", some 26⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find custom coverings pose unreasonable risk and rule necessary", quote := "reasonably necessary to reduce that unreasonable risk" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "f/6", some 27⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find 180-day effective date reasonably necessary in public interest", refs := [⟨UsLaw.Usc.T15.«s2058», "g/1", some 46⟩], quote := "effective date of 180 days after publication" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "g", some 28⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find promulgation of custom window covering rule in public interest", quote := "promulgation of the rule is in the public interest" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "h", some 29⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find ANSI/WCMA operating cord requirements for custom coverings inadequate", quote := "voluntary standard is not likely to result" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "i/1", some 31⟩, rules := [{ kind := .purpose, who := "CPSC", what := "evaluate aggregate benefits, costs, and child statistical life value", quote := "aggregate benefits of the rule are conservatively estimated" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "i/2", some 32⟩, rules := [{ kind := .purpose, who := "CPSC", what := "consider unquantified benefits regarding caregiver emotional distress", quote := "unquantified benefits regarding the emotional distress" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "i/3", some 33⟩, rules := [{ kind := .purpose, who := "CPSC", what := "calculate net cost per household for custom coverings", quote := "net cost per household" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "i/4", some 34⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find economies of scale and product life increase net benefits", quote := "increases the benefit of improving safety" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "i/5", some 35⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find benefits bear reasonable relationship to anticipated costs", quote := "benefits expected from the rule bear a reasonable relationship" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "j/1", some 37⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find less burdensome alternatives do not adequately reduce risk", refs := [⟨UsLaw.Cfr.T16.«s1260.4», "e", some 16⟩], quote := "none of these alternatives would adequately reduce" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "j/2", some 38⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find voluntary recalls and education campaigns inadequate alternatives", quote := "unlikely to reduce the risk of injury" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.4», "j/3", some 39⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find product-specific standards or other drafts inadequate alternatives", quote := "unlikely to adequately reduce the risk of injury" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39] }
+
+noncomputable def c_s1260_5 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1260.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "regulated party", what := "obtain incorporated material from listed sources or inspect at CPSC/NARA", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "material is incorporated by reference into this part" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.5», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.5», "b/1", some 2⟩, rules := [{ kind := .effect, who := "standard ANSI/WCMA A100.1—2018", what := "incorporate by reference into specified sections", refs := [⟨UsLaw.Cfr.T16.«s1260.1», "", none⟩, ⟨UsLaw.Cfr.T16.«s1260.2», "", none⟩, ⟨UsLaw.Cfr.T16.«s1260.4», "", none⟩], quote := "IBR approved for §§ 1260.1, 1260.2, and 1260.4" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.5», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.5», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.5», "b/2", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1260_6 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1260.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1260.6», "", none⟩, rules := [{ kind := .effect, who := "rule provisions", what := "remain in effect if any provision is stayed or invalid", cond := ["any provision stayed or invalid"], scope := "/us/cfr/t16/p1260", quote := "remaining provisions shall continue in effect" }] }],
     worded := [none] }
 
-noncomputable def c_p698_app_Appendix_C_to_Part_698 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«p698/app-Appendix-C-to-Part-698»,
+noncomputable def c_s1261_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1261.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«p698/app-Appendix-C-to-Part-698», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«p698/app-Appendix-C-to-Part-698», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "may use English short and long model notices to comply with part 642", quote := "English language model notice—(1) Short notice." }] },
-      { loc := ⟨UsLaw.Cfr.T16.«p698/app-Appendix-C-to-Part-698», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "may use Spanish short and long model notices to comply with part 642", quote := "Spanish language model notice—(1) Short notice." }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1261.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "CPSC", what := "prescribe safety requirements to protect children from tip-overs", scope := "/us/cfr/t16/p1261", refs := [⟨UsLaw.Cfr.T16.«s1261.1», "b", some 1⟩], quote := "prescribes safety requirements for clothing storage units" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1261.1», "b", some 1⟩, rules := [{ kind := .definition, who := "clothing storage unit", what := "free-standing furniture intended for storage of clothing", scope := "/us/cfr/t16/p1261", quote := "free-standing furniture item manufactured in the United States" },
+        { kind := .effect, who := "clothing storage unit", what := "become subject to part 1261 requirements", when := "manufactured after September 1, 2023", scope := "/us/cfr/t16/p1261", quote := "manufactured after September 1, 2023, are subject" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1261_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1261.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1261.2», "", none⟩, rules := [{ kind := .duty, who := "clothing storage unit", what := "comply with ASTM F2057-23", quote := "shall comply with ASTM F2057-23" }] }],
+    worded := [none] }
+
+noncomputable def c_s1262_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1262.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "CPSC", what := "prescribe safety requirements for subject magnet products", refs := [⟨UsLaw.Cfr.T16.«s1262.2», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1262.2», "a", some 0⟩], quote := "prescribes the safety requirements for a" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.1», "b", some 1⟩, rules := [{ kind := .effect, who := "subject magnet product", what := "subject to requirements of this part", exc := ["exempt under paragraph (c)"], when := "manufactured after October 21, 2022", refs := [⟨UsLaw.Cfr.T16.«s1262.1», "c", some 2⟩], quote := "all subject magnet products that are" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.1», "c", some 2⟩, rules := [{ kind := .exemption, who := "consumer product", what := "exempt from requirements of this part", cond := ["toy subject to 16 CFR 1250"], quote := "Toys that are subject to 16" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1262_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1262.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Hazardous magnet", what := "small magnet with flux index 50 kG2 mm2 or more", refs := [⟨UsLaw.Cfr.T16.«s1501.4», "", none⟩, ⟨UsLaw.Cfr.T16.«s1262.4», "", none⟩], quote := "Hazardous magnet means a magnet that" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Subject magnet product", what := "specified consumer product containing loose or separable magnets", exc := ["sold solely for educational or professional use"], quote := "Subject magnet product means a consumer" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s1000_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.1»,
+noncomputable def c_s1262_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1262.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.1», "a", some 0⟩, rules := [{ kind := .establishment, who := "Consumer Product Safety Commission", what := "independent regulatory agency formed on May 14, 1973", quote := "Consumer Product Safety Commission is an independent" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.1», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Consumer Product Safety Commission", what := "protect public against unreasonable risks of injury from consumer products", quote := "protect the public against unreasonable risks" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.1», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Consumer Product Safety Commission", what := "assist consumers in evaluating comparative safety of consumer products", quote := "assist consumers in evaluating the comparative safety" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.1», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Consumer Product Safety Commission", what := "develop uniform safety standards and minimize conflicting regulations", quote := "develop uniform safety standards for consumer products" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.1», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Consumer Product Safety Commission", what := "promote research and investigation into causes and prevention of injuries", quote := "promote research and investigation into the causes" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.1», "b", some 5⟩, rules := [{ kind := .establishment, who := "Commission", what := "authorized to consist of five members appointed for seven-year terms", amt := "5 members, 7 years", quote := "authorized to consist of five members appointed" },
-        { kind := .appropriation, who := "Commission", what := "funding limited to three Commissioners for fiscal year 1993 and thereafter", when := "fiscal year 1993 and thereafter", amt := "3 Commissioners", quote := "limited funding to that for three Commissioners" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.3», "", none⟩, rules := [{ kind := .duty, who := "loose or separable magnet", what := "have flux index less than 50 kG2 mm2", cond := ["fits entirely within specified cylinder"], refs := [⟨UsLaw.Cfr.T16.«s1501.4», "", none⟩, ⟨UsLaw.Cfr.T16.«s1262.4», "", none⟩], quote := "must have a flux index of" }] }],
+    worded := [none] }
 
-noncomputable def c_s1000_10 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.10»,
+noncomputable def c_s1262_4 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1262.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.10», "a", some 0⟩, rules := [{ kind := .effect, who := "Chairman", what := "is principal executive officer exercising executive functions", quote := "Chairman is the principal executive officer" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.10», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "annually elect Vice Chairman for term beginning June 1", when := "term beginning on June 1", quote := "Commission shall annually elect a Vice" },
-        { kind := .duty, who := "Vice Chairman", what := "serve until election of successor", quote := "Vice Chairman shall serve until the" },
-        { kind := .power, who := "Vice Chairman", what := "act in absence disability or vacancy of Chairman", quote := "Vice Chairman acts in the absence" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.4», "a", some 0⟩, rules := [{ kind := .procedure, who := "tester", what := "select at least one magnet per shape and size", quote := "Select at least one loose or" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.4», "b", some 1⟩, rules := [{ kind := .procedure, who := "tester", what := "measure flux index under ASTM F963-17 sections 8.25.1-8.25.3", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Measure the flux index of each" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1000_11 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.11»,
+noncomputable def c_s1262_5 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1262.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.11», "", none⟩, rules := [{ kind := .other, who := "Commission", what := "delegate functions and powers except subpoena power", refs := [⟨UsLaw.Usc.T15.«s2076», "b/9", some 12⟩], quote := "authorizes the Commission to delegate any" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "a", some 0⟩, rules := [{ kind := .purpose, who := "CPSC", what := "make required statutory findings under CPSA section 9(f)", refs := [⟨UsLaw.Usc.T15.«s2058», "f", some 23⟩], quote := "requires the Commission to make findings" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find degree and nature of risk of injury", quote := "The standard is designed to reduce" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find health threats and fatalities from magnet ingestions", quote := "Health threats posed by hazardous magnet" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "c", some 4⟩, rules := [{ kind := .purpose, who := "CPSC", what := "estimate 500,000 subject magnet products sold annually", quote := "estimates that there are approximately 500,000" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "d/1", some 6⟩, rules := [{ kind := .purpose, who := "CPSC", what := "evaluate public need and effects on product utility", quote := "Consumers use subject magnet products for" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "d/2", some 7⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find comparable retail prices for compliant products", quote := "Retail prices of subject magnet products" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "d/3", some 8⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find potential availability impacts mitigated by compliant products", quote := "If the costs associated with redesigning" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "d/4", some 9⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find professional and educational products excluded from scope", quote := "Manufacturers may sell complying products to" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "e", some 10⟩, rules := [{ kind := .purpose, who := "CPSC", what := "evaluate alternatives to rule and find them inadequate", quote := "The Commission considered other alternatives that" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "f/1", some 12⟩, rules := [{ kind := .purpose, who := "CPSC", what := "analyze incident data regarding magnet ingestion injuries", quote := "Incident data indicate that there were" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "f/2", some 13⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find severe health consequences and deaths from ingestions", quote := "The potential injuries when a person" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "f/3", some 14⟩, rules := [{ kind := .purpose, who := "CPSC", what := "analyze trends showing ingestion increases post-2014 rule vacatur", quote := "CPSC's trend analysis of the incident" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "f/4", some 15⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find rule reasonably necessary to address unreasonable risk", quote := "Commission finds that the rule is" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "g", some 16⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find promulgation of rule is in public interest", quote := "promulgation of the rule is in" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "h/1", some 18⟩, rules := [{ kind := .purpose, who := "CPSC", what := "identify relevant domestic and international voluntary standards", refs := [⟨UsLaw.Cfr.T16.«s1262.4», "", none⟩, ⟨UsLaw.Cfr.T16.«s1250.2», "", none⟩], quote := "Commission is aware of six relevant" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "h/2", some 19⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find existing voluntary standards inadequate and compare costs/benefits", quote := "Commission finds that compliance with existing" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "j", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "j/1", some 24⟩, rules := [{ kind := .purpose, who := "CPSC", what := "evaluate alternative of taking no regulatory action", quote := "One alternative is to take no" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "j/2", some 25⟩, rules := [{ kind := .purpose, who := "CPSC", what := "evaluate alternative of mandatory standard with lower stringency", quote := "Another alternative is a mandatory standard" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "j/3", some 26⟩, rules := [{ kind := .purpose, who := "CPSC", what := "evaluate alternative of safety messaging", quote := "Safety messaging is another alternative to" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "j/4", some 27⟩, rules := [{ kind := .purpose, who := "CPSC", what := "evaluate alternative of special child-resistant packaging", quote := "Another alternative is to require special" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "j/5", some 28⟩, rules := [{ kind := .purpose, who := "CPSC", what := "evaluate alternative of aversive agent coatings", quote := "Another alternative is to require subject" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "j/6", some 29⟩, rules := [{ kind := .purpose, who := "CPSC", what := "evaluate alternative of delayed effective date", quote := "Another alternative is to provide a" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1262.5», "j/7", some 30⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find rule imposes least burdensome requirement", quote := "rule imposes the least burdensome requirement" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s1263_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1263.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "consumer products containing button cell or coin batteries", what := "establish performance and labeling requirements", refs := [⟨UsLaw.Usc.T15.«s2056e», "", none⟩], quote := "As required by Reese's Law" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.1», "b", some 1⟩, rules := [{ kind := .duty, who := "packages of button cell or coin batteries", what := "meet labeling requirements in § 1263.4", when := "manufactured or imported after September 21, 2024", refs := [⟨UsLaw.Cfr.T16.«s1263.4», "", none⟩, ⟨UsLaw.Cfr.T16.«s1263.1», "c", some 2⟩], quote := "must meet the labeling requirements" },
+        { kind := .effect, who := "§ 1263.3", what := "effective date is October 23, 2023", exc := ["paragraph (c) of this section applies"], refs := [⟨UsLaw.Cfr.T16.«s1263.3», "", none⟩, ⟨UsLaw.Cfr.T16.«s1263.1», "c", some 2⟩], quote := "the effective date of § 1263.3" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.1», "c", some 2⟩, rules := [{ kind := .exemption, who := "object designed, manufactured, or marketed as plaything", what := "exempt from requirements of this part", cond := ["in compliance with 16 CFR part 1250"], quote := "is exempt from the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.1», "d", some 3⟩, rules := [{ kind := .exemption, who := "button cell or coin batteries", what := "not subject to this part", cond := ["determined do not present ingestion hazard"], quote := "are not subject to this part" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1263_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1263.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.2», "", none⟩, rules := [{ kind := .effect, who := "definitions", what := "apply for purposes of this part", refs := [⟨UsLaw.Usc.T15.«s2052», "", none⟩, ⟨UsLaw.Usc.T15.«s2056e», "", none⟩], quote := "the following definitions apply" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.2», "1", some 0⟩, rules := [{ kind := .definition, who := "button cell or coin battery", what := "single cell battery with diameter greater than height", quote := "single cell battery with a diameter" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.2», "2", some 1⟩, rules := [{ kind := .definition, who := "button cell or coin battery", what := "any other battery determined to pose an ingestion hazard", quote := "determined by the Commission to pose" },
+        { kind := .definition, who := "consumer product containing button cell or coin batteries", what := "consumer product containing or designed to use such batteries", quote := "consumer product containing or designed to" },
+        { kind := .definition, who := "ingestion hazard", what := "hazard caused by swallowing or inserting battery into body", quote := "hazard caused by a person swallowing" },
+        { kind := .definition, who := "principal display panel", what := "display panel most likely to be displayed for retail sale", quote := "display panel for a retail package" },
+        { kind := .definition, who := "secondary display panel", what := "display panel opposite or next to principal display panel", quote := "opposite or next to the principal" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1263_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1263.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.3», "", none⟩, rules := [{ kind := .duty, who := "consumer product containing button cell or coin batteries", what := "comply with ANSI/UL 4200A standard approved August 30, 2023", quote := "shall comply with ANSI/UL 4200A" }] }],
     worded := [none] }
 
-noncomputable def c_s1000_12 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.12»,
+noncomputable def c_s1263_4 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1263.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "", none⟩, rules := [{ kind := .establishment, who := "Commission", what := "composed of principal units listed in this section", quote := "Consumer Product Safety Commission is composed" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "a/1", some 1⟩, rules := [{ kind := .other, who := "Office of the General Counsel", what := "reports directly to Chairman", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "a", some 0⟩], quote := "Office of the General Counsel" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "a/2", some 2⟩, rules := [{ kind := .other, who := "Office of Congressional Relations", what := "reports directly to Chairman", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "a", some 0⟩], quote := "Office of Congressional Relations" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "a/3", some 3⟩, rules := [{ kind := .other, who := "Office of the Inspector General", what := "reports directly to Chairman", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "a", some 0⟩], quote := "Office of the Inspector General" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "a/4", some 4⟩, rules := [{ kind := .other, who := "Office of Equal Employment Opportunity and Minority Enterprise", what := "reports directly to Chairman", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "a", some 0⟩], quote := "Office of Equal Employment Opportunity" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "a/5", some 5⟩, rules := [{ kind := .other, who := "Office of the Executive Director", what := "reports directly to Chairman", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "a", some 0⟩], quote := "Office of the Executive Director" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "b/1", some 7⟩, rules := [{ kind := .other, who := "Office of Financial Management, Planning and Evaluation", what := "reports directly to Executive Director", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "b", some 6⟩], quote := "Office of Financial Management, Planning" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "b/2", some 8⟩, rules := [{ kind := .other, who := "Office of Hazard Identification and Reduction", what := "reports directly to Executive Director", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "b", some 6⟩], quote := "Office of Hazard Identification and Reduction" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "b/3", some 9⟩, rules := [{ kind := .other, who := "Office of Information and Public Affairs", what := "reports directly to Executive Director", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "b", some 6⟩], quote := "Office of Information and Public Affairs" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "b/4", some 10⟩, rules := [{ kind := .other, who := "Office of Compliance and Field Operations", what := "reports directly to Executive Director", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "b", some 6⟩], quote := "Office of Compliance and Field Operations" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "b/5", some 11⟩, rules := [{ kind := .other, who := "Office of Human Resources Management", what := "reports directly to Executive Director", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "b", some 6⟩], quote := "Office of Human Resources Management" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "b/6", some 12⟩, rules := [{ kind := .other, who := "Office of Information and Technology Services", what := "reports directly to Executive Director", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "b", some 6⟩], quote := "Office of Information and Technology" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "b/7", some 13⟩, rules := [{ kind := .other, who := "Office of International Programs and Intergovernmental Affairs", what := "reports directly to Executive Director", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "b", some 6⟩], quote := "Office of International Programs and" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "c", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "c/1", some 15⟩, rules := [{ kind := .other, who := "Directorate for Economic Analysis", what := "reports directly to Assistant Executive Director for Hazard Identification", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "c", some 14⟩], quote := "Directorate for Economic Analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "c/2", some 16⟩, rules := [{ kind := .other, who := "Directorate for Epidemiology", what := "reports directly to Assistant Executive Director for Hazard Identification", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "c", some 14⟩], quote := "Directorate for Epidemiology" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "c/3", some 17⟩, rules := [{ kind := .other, who := "Directorate for Health Sciences", what := "reports directly to Assistant Executive Director for Hazard Identification", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "c", some 14⟩], quote := "Directorate for Health Sciences" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "c/4", some 18⟩, rules := [{ kind := .other, who := "Directorate for Engineering Sciences", what := "reports directly to Assistant Executive Director for Hazard Identification", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "c", some 14⟩], quote := "Directorate for Engineering Sciences" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.12», "c/5", some 19⟩, rules := [{ kind := .other, who := "Directorate for Laboratory Sciences", what := "reports directly to Assistant Executive Director for Hazard Identification", refs := [⟨UsLaw.Cfr.T16.«s1000.12», "c", some 14⟩], quote := "Directorate for Laboratory Sciences" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "warning statements", what := "clearly visible, prominent, legible, and permanently marked", quote := "must be clearly visible, prominent" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "warning statements", what := "contrasting color to printed background", quote := "must be in contrasting color" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.4», "a/3", some 3⟩, rules := [{ kind := .duty, who := "warning statements", what := "must be in English", quote := "must be in English" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.4», "a/4", some 4⟩, rules := [{ kind := .duty, who := "safety alert symbol", what := "precede signal word on same base line and equal/exceed height", cond := ["used with signal word"], quote := "must precede the signal word" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.4», "a/5", some 5⟩, rules := [{ kind := .duty, who := "signal word “WARNING” and safety alert symbol", what := "black letters on orange background in sans serif uppercase", exc := ["conflicts with (a)(1)-(2) or only one color present"], refs := [⟨UsLaw.Cfr.T16.«s1263.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T16.«s1263.4», "a/2", some 2⟩], quote := "must be in black letters" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.4», "a/6", some 6⟩, rules := [{ kind := .duty, who := "text in message panel", what := "bold and capital letters as shown in example labels", refs := [⟨UsLaw.Cfr.T16.«s1263.4», "b/1", some 9⟩, ⟨UsLaw.Cfr.T16.«s1263.4», "b/2", some 10⟩], quote := "must be in bold and" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.4», "a/7", some 7⟩, rules := [{ kind := .duty, who := "packaging labels", what := "text size determined based on table 1", quote := "text size must be dependent" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.4», "b/1", some 9⟩, rules := [{ kind := .duty, who := "principal display panel of packaging", what := "include warning label in figure 1 with min 8mm icon", refs := [⟨UsLaw.Cfr.T16.«s1263.4», "a/7", some 7⟩], quote := "must include the warning label" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.4», "b/2", some 10⟩, rules := [{ kind := .duty, who := "packaging", what := "place figure 2 icon on principal panel and figure 3 text on secondary", cond := ["space prohibits full figure 1 warning label"], refs := [⟨UsLaw.Cfr.T16.«s1263.4», "b/1", some 9⟩], quote := "place the icon shown in" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.4», "b/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.4», "b/3/i", some 12⟩, rules := [{ kind := .duty, who := "packager", what := "state on principal or secondary panel to keep in original package", quote := "Keep in original package until ready to" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.4», "b/3/ii", some 13⟩, rules := [{ kind := .duty, who := "packager", what := "state on panel to dispose immediately, keep from children, avoid trash", quote := "Immediately dispose of used batteries and keep" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1263.4», "b/4", some 14⟩, rules := [{ kind := .effect, who := "button cell or coin battery packaging included separately", what := "only paragraphs (b)(1) and (2) of this section apply", refs := [⟨UsLaw.Cfr.T16.«s1263.4», "b/1", some 9⟩, ⟨UsLaw.Cfr.T16.«s1263.4», "b/2", some 10⟩], quote := "only paragraphs (b)(1) and (2)" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14] }
 
-noncomputable def c_s1000_13 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.13»,
+noncomputable def c_s1270_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1270.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.13», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "maintain Directives System containing delegations and policies", quote := "Commission maintains a Directives System which" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.1», "", none⟩, rules := [{ kind := .establishment, who := "CPSC", what := "consumer product safety standard for adult portable bed rails", when := "manufactured after August 21, 2023", quote := "establishes a consumer product safety standard" }] }],
     worded := [none] }
 
-noncomputable def c_s1000_14 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.14»,
+noncomputable def c_s1270_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1270.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.14», "", none⟩, rules := [{ kind := .duty, who := "Office of the General Counsel", what := "provide legal advice and handle litigation and rulemaking review", quote := "Office of the General Counsel provides" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "a", some 0⟩, rules := [{ kind := .duty, who := "adult portable bed rail", what := "comply with applicable provisions of ASTM F3186-17", exc := ["provided in paragraph (b) of this section"], refs := [⟨UsLaw.Cfr.T16.«s1270.2», "b", some 1⟩], quote := "must comply with all applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/1/i", some 3⟩, rules := [{ kind := .definition, who := "entrapment zone", what := "area, gap, or opening potentially capturing body part", quote := "An area, gap, or opening" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/1/ii", some 4⟩, rules := [{ kind := .definition, who := "initial assembly", what := "first assembly of product components after purchase", quote := "The first assembly of the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/1/iii", some 5⟩, rules := [{ kind := .definition, who := "initial installation", what := "first installation of product onto bed or mattress", quote := "The first installation of the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/1/iv", some 6⟩, rules := [{ kind := .definition, who := "installation component", what := "bed rail component designed to attach bed under mattress", quote := "specifically designed to attach the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/2/i", some 8⟩, rules := [{ kind := .duty, who := "permanently attached retention system components", what := "not be removable without tool after initial assembly", quote := "shall not be able to" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/2/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/3/i", some 11⟩, rules := [{ kind := .duty, who := "test personnel", what := "choose mattress and setting configuration resulting in most severe condition", refs := [⟨UsLaw.Cfr.T16.«s1270.2», "b/8/i", some 26⟩], quote := "shall choose a mattress and" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/3/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/4/i", some 14⟩, rules := [{ kind := .duty, who := "test probe", what := "horizontal centerline on face of 4.7-inch end above uncompressed mattress", refs := [⟨UsLaw.Cfr.T16.«s1270.2», "b/9/i", some 29⟩], quote := "horizontal centerline on the face" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/4/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/5", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/5/i", some 17⟩, rules := [{ kind := .duty, who := "holes or slots", what := "admitting 0.210-inch rod shall also admit 0.375-inch rod", cond := ["through wall section of rigid material under 0.375-inch thick"], quote := "shall also admit a 0.375" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/5/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/6", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/6/i", some 20⟩, rules := [{ kind := .duty, who := "structural and retention components", what := "not be able to be misassembled", refs := [⟨UsLaw.Cfr.T16.«s1270.2», "b/7/i", some 23⟩], quote := "shall not be able to" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/6/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/7", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/7/i", some 23⟩, rules := [{ kind := .effect, who := "product covered by specification", what := "considered misassembled if appearing functional and violating sections 6.1-6.4", quote := "considered misassembled if it appears" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/7/ii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/8", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/8/i", some 26⟩, rules := [{ kind := .duty, who := "test personnel", what := "use mattress thickness ranges up to 1.5 in larger/smaller", quote := "ranges used for testing shall" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/8/ii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/9", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/9/i", some 29⟩, rules := [{ kind := .duty, who := "entrapment test probe", what := "probe described in referenced FDA Guidance Document", quote := "test probe used for the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/9/ii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/10", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/10/i", some 32⟩, rules := [{ kind := .effect, who := "Note 1 in section 8.4 of ASTM F3186-17", what := "tests are similar to FDA Guidance Document", quote := "tests described in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/10/ii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/11", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/11/i", some 35⟩, rules := [{ kind := .procedure, who := "tester", what := "exert 22.5 lbf pull; space passes if 4.7-inch end excludes", cond := ["test probe does not pull through freely"], quote := "exert a 22.5 lbf" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/11/ii", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/12", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/12/i", some 38⟩, rules := [{ kind := .procedure, who := "tester", what := "insert 2.4-inch end until full contact; compress mattress only by cone weight", quote := "Insert the 2.4 in" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/12/ii", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/13", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/13/i", some 41⟩, rules := [{ kind := .procedure, who := "tester", what := "exert 22.5 lbf pulling force to 2.4-inch cylindrical end", cond := ["test probe does not pull through freely"], quote := "use the force gauge to" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/13/ii", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/14", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/14/i", some 44⟩, rules := [{ kind := .duty, who := "horizontal section of rail", what := "meet Zone 2 requirements", cond := ["greater than 4.7 in along bottom of rail"], refs := [⟨UsLaw.Cfr.T16.«s1270.2», "b/12/i", some 38⟩, ⟨UsLaw.Cfr.T16.«s1270.2», "b/13/i", some 41⟩], quote := "must also meet the Zone" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/14/ii", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/15", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/15/i", some 47⟩, rules := [{ kind := .procedure, who := "tester", what := "turn cone until line is horizontal and sink by own weight", refs := [⟨UsLaw.Cfr.T16.«s1270.2», "b/15/i/A", some 48⟩, ⟨UsLaw.Cfr.T16.«s1270.2», "b/15/i/B", some 49⟩], quote := "Turn the cone until the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/15/i/A", some 48⟩, rules := [{ kind := .effect, who := "space", what := "passes test", cond := ["line on face of 4.7-inch end is above uncompressed mattress"], quote := "space passes the test" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/15/i/B", some 49⟩, rules := [{ kind := .effect, who := "space", what := "fails test", cond := ["line on face of 4.7-inch end is at or below mattress"], quote := "space fails the test" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/15/ii", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/16", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/16/i", some 52⟩, rules := [{ kind := .definition, who := "free end", what := "location on retention system designed to produce counter force", quote := "defined as the location on" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/16/ii", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/17", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/17/i", some 55⟩, rules := [{ kind := .duty, who := "product", what := "state used only with specified type/size; head/footboard distance >12.5 in", quote := "product is to be used" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/17/ii", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/18", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/18/i", some 58⟩, rules := [{ kind := .duty, who := "product retail package and instructions", what := "include warning statements in Figure 3", quote := "shall include the warning statements" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/18/ii", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/19", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/19/i", some 61⟩, rules := [{ kind := .duty, who := "installation component", what := "labeled with entrapment warning in Figure 4", quote := "must be labeled with the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/19/ii", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/20", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/20/i", some 64⟩, rules := [{ kind := .permission, who := "consumers", what := "report problems to CPSC at SaferProducts.gov or by phone", quote := "consumers can report problems to" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.2», "b/20/ii", some 65⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65] }
+
+noncomputable def c_s1270_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1270.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "manufacturers and importers of adult portable bed rails", what := "manufacture or import noncompliant APBRs exceeding 105 percent of base volume", when := "between July 21, 2023, and August 21, 2023", amt := "105 percent", refs := [⟨UsLaw.Cfr.T16.«s1270.3», "b", some 1⟩], quote := "shall not manufacture or import" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1270.3», "b", some 1⟩, rules := [{ kind := .definition, who := "base period", what := "calendar month with median volume within 13 months preceding July 21, 2023", quote := "calendar month with the median" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1272_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1272.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1272.1», "", none⟩, rules := [{ kind := .effect, who := "part 1272", what := "applies to toy, look-alike, and imitation firearms", when := "on or after May 5, 1989", quote := "This part applies to toy, look-alike," }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1272.1», "a", some 0⟩, rules := [{ kind := .exemption, who := "non-firing collector replica antique firearms", what := "exempt from part 1272", refs := [⟨UsLaw.Cfr.T16.«s1272.1», "", none⟩], quote := "This part does not apply to:" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1272.1», "b", some 1⟩, rules := [{ kind := .exemption, who := "traditional B-B, paint-ball, or pellet-firing air guns", what := "exempt from part 1272", refs := [⟨UsLaw.Cfr.T16.«s1272.1», "", none⟩], quote := "Traditional B-B, paint-ball, or pellet-firing" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1272.1», "c", some 2⟩, rules := [{ kind := .exemption, who := "decorative, ornamental, and miniature firearm objects", what := "exempt from part 1272", cond := ["<= 38 mm high by 70 mm long"], refs := [⟨UsLaw.Cfr.T16.«s1272.1», "", none⟩], quote := "Decorative, ornamental, and miniature objects" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1272_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1272.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1272.2», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "not manufacture, enter into commerce, ship, transport, or receive devices", exc := ["device has approved marking", "waived by § 1272.4"], refs := [⟨UsLaw.Cfr.T16.«s1272.1», "", none⟩, ⟨UsLaw.Cfr.T16.«s1272.3», "", none⟩, ⟨UsLaw.Cfr.T16.«s1272.4», "", none⟩], quote := "No person shall manufacture, enter into" }] }],
     worded := [none] }
 
-noncomputable def c_s1000_15 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.15»,
+noncomputable def c_s1272_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1272.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.15», "", none⟩, rules := [{ kind := .duty, who := "Office of Congressional Relations", what := "perform liaison duties and provide assistance to Congress", quote := "Office of Congressional Relations is the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_16 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.16», "", none⟩, rules := [{ kind := .establishment, who := "Office of the Inspector General", what := "independent office established under Inspector General Act", quote := "Office of the Inspector General is" }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_17 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.17», "", none⟩, rules := [{ kind := .duty, who := "Office of Equal Employment Opportunity and Minority Enterprise", what := "assure compliance with EEO laws and manage discrimination complaints", quote := "Office of Equal Employment Opportunity and" }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_18 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.18», "", none⟩, rules := [{ kind := .duty, who := "Executive Director", what := "act as chief operating manager of agency", quote := "Executive Director with the assistance of" }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_19 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.19», "", none⟩, rules := [{ kind := .duty, who := "Office of Financial Management, Planning and Evaluation", what := "develop funds control, budgets, strategic plans, and procurements", quote := "Office of Financial Management, Planning and" }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_2 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.2», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "administers the Consumer Product Safety Act", quote := "Consumer Product Safety Act" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.2», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "administers the Flammable Fabrics Act", quote := "Flammable Fabrics Act" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.2», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "administers the Federal Hazardous Substances Act", quote := "Federal Hazardous Substances Act" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.2», "d", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "administers the Poison Prevention Packaging Act of 1970", quote := "Poison Prevention Packaging Act of 1970" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.2», "e", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "administers the Refrigerator Safety Act of 1956", quote := "Refrigerator Safety Act of 1956" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1272.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1272.3», "a", some 0⟩, rules := [{ kind := .effect, who := "blaze orange solid plug", what := "approved marking for toy, look-alike, or imitation firearm", quote := "solid plug permanently affixed to the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1272.3», "b", some 1⟩, rules := [{ kind := .effect, who := "blaze orange barrel marking", what := "approved marking for toy, look-alike, or imitation firearm", quote := "marking permanently affixed to the exterior" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1272.3», "c", some 2⟩, rules := [{ kind := .effect, who := "transparent or translucent construction", what := "approved marking for toy, look-alike, or imitation firearm", quote := "Construction of the device entirely of" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1272.3», "d", some 3⟩, rules := [{ kind := .effect, who := "specified bright coloration of entire exterior surface", what := "approved marking for toy, look-alike, or imitation firearm", quote := "Coloration of the entire exterior surface" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1272.3», "e", some 4⟩, rules := [{ kind := .effect, who := "SAE AMS STD 595A-17", what := "incorporated by reference", quote := "incorporated by reference into this section" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1000_20 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.20»,
+noncomputable def c_s1272_4 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1272.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.20», "", none⟩, rules := [{ kind := .duty, who := "Office of Information and Public Affairs", what := "develop and implement national information and media program", quote := "Office of Information and Public Affairs," }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1272.4», "", none⟩, rules := [{ kind := .power, who := "CPSC", what := "waive prohibitions for theatrical, movie, or television use", refs := [⟨UsLaw.Cfr.T16.«s1272.2», "", none⟩], quote := "prohibitions set forth in § 1272.2 may" }] }],
     worded := [none] }
 
-noncomputable def c_s1000_21 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.21»,
+noncomputable def c_s1272_5 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1272.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.21», "", none⟩, rules := [{ kind := .duty, who := "Office of Compliance and Field Operations", what := "conduct compliance and enforcement activities and litigation", quote := "Office of Compliance and Field Operations" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1272.5», "", none⟩, rules := [{ kind := .effect, who := "part 1272", what := "supersedes inconsistent State or local markings or identification laws", refs := [⟨UsLaw.Usc.T15.«s5001», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s5001», "g", some 9⟩], quote := "supersede any provision of State or" }] }],
     worded := [none] }
 
-noncomputable def c_s1000_22 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.22»,
+noncomputable def c_s1301_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1301.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.22», "", none⟩, rules := [{ kind := .duty, who := "Office of Human Resources Management", what := "provide human resources management support to Commission", quote := "Office of Human Resources Management, which" }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_23 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.23», "", none⟩, rules := [{ kind := .duty, who := "Office of Information and Technology Services", what := "house Secretariat, manage records, IT systems, and facilities", quote := "Office of Information and Technology Services" }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_24 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.24», "", none⟩, rules := [{ kind := .duty, who := "Office of International Programs and Intergovernmental Affairs", what := "coordinate consumer product safety standards development internationally and intergovernmentally", quote := "Office of International Programs and Intergovernmental" }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_25 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.25», "", none⟩, rules := [{ kind := .duty, who := "Office of Hazard Identification and Reduction", what := "manage hazard identification, analysis, assessment, and reduction programs", quote := "Office of Hazard Identification and Reduction," }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_26 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.26», "", none⟩, rules := [{ kind := .duty, who := "Directorate for Epidemiology", what := "collect and analyze data on consumer product injuries", quote := "Directorate for Epidemiology, managed by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_27 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.27», "", none⟩, rules := [{ kind := .duty, who := "Directorate for Health Sciences", what := "review human health effects and perform hazard assessments", quote := "Directorate for Health Sciences is managed" }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_28 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.28», "", none⟩, rules := [{ kind := .duty, who := "Directorate for Economic Analysis", what := "advise on economic matters and evaluate rule impacts", quote := "Directorate for Economic Analysis, which is" }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_29 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.29», "", none⟩, rules := [{ kind := .duty, who := "Directorate for Engineering Sciences", what := "develop technical policy for and implement engineering programs", quote := "" },
-        { kind := .duty, who := "Directorate for Engineering Sciences", what := "manage hazard assessment and reduction projects assigned", quote := "" },
-        { kind := .duty, who := "Directorate for Engineering Sciences", what := "provide engineering support and product safety assessments", quote := "" },
-        { kind := .duty, who := "Directorate for Engineering Sciences", what := "provide engineering, scientific, and technical expertise as requested", quote := "" },
-        { kind := .duty, who := "Directorate for Engineering Sciences", what := "provide engineering technical support as needed", quote := "" },
-        { kind := .duty, who := "Directorate for Engineering Sciences", what := "develop and evaluate product safety standards and methods", quote := "" },
-        { kind := .duty, who := "Directorate for Engineering Sciences", what := "conduct engineering analysis and testing of consumer products", quote := "" },
-        { kind := .duty, who := "Directorate for Engineering Sciences", what := "perform or monitor research across engineering disciplines", quote := "" },
-        { kind := .duty, who := "Directorate for Engineering Sciences", what := "conduct and coordinate engineering research and evaluation", quote := "" },
-        { kind := .duty, who := "Directorate for Engineering Sciences", what := "conduct human factors studies and injury research", quote := "" },
-        { kind := .duty, who := "Directorate for Engineering Sciences", what := "provide technical supervision and direction of field activities", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_3 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "operate toll-free telephone Hotline at 1-800-638-2772", quote := "operates a toll-free telephone Hotline by" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.3», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "operate toll-free teletypewriter Hotline at 1-800-638-8270", quote := "operates a toll-free Hotline by which" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.3», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "make recall and calendar information available via website", quote := "makes available to the public product recall" },
-        { kind := .permission, who := "public", what := "report product hazards or information via specified email", quote := "public may also report product hazards" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1000_30 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.30», "", none⟩, rules := [{ kind := .duty, who := "Directorate for Laboratory Sciences", what := "conduct testing, support standards development, and assess safety", quote := "" },
-        { kind := .duty, who := "Directorate for Laboratory Sciences", what := "participate on multi-disciplinary teams developing standards", quote := "" },
-        { kind := .duty, who := "Directorate for Laboratory Sciences", what := "coordinate and cooperate by sharing research and expertise", quote := "" },
-        { kind := .duty, who := "Directorate for Laboratory Sciences", what := "test and evaluate proposed Corrective Action Plans", quote := "" },
-        { kind := .duty, who := "Directorate for Laboratory Sciences", what := "routinely test and evaluate regulated products for compliance", quote := "" },
-        { kind := .establishment, who := "Directorate for Laboratory Sciences", what := "consist of Mechanical, Electrical, and Chemical Divisions", quote := "" },
-        { kind := .duty, who := "Directorate for Laboratory Sciences", what := "provide engineering, scientific, and technical expertise within CPSC", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_4 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.4», "", none⟩, rules := [{ kind := .procedure, who := "person communicating in writing", what := "address written communications to CPSC Bethesda address", exc := ["otherwise specifically directed"], quote := "written communications with the Commission, including those" }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_5 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.5», "", none⟩, rules := [{ kind := .right, who := "interested person", what := "petition Commission to issue, amend, or revoke rule or regulation", quote := "may petition the Commission to issue, amend," }] }],
-    worded := [none] }
-
-noncomputable def c_s1000_6 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.6», "a", some 0⟩, rules := [{ kind := .procedure, who := "person", what := "obtain copies or examine records of Commission decisions", quote := "Copies of Minutes or of a Record" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.6», "b", some 1⟩, rules := [{ kind := .procedure, who := "person", what := "request other records under FOIA", quote := "Other records in the custody of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1000_7 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.7», "a", some 0⟩, rules := [{ kind := .duty, who := "General Counsel", what := "provide written advisory opinions interpreting administered acts and regulations", cond := ["request contains sufficient specific factual information"], quote := "General Counsel provides written advisory opinions" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.7», "b", some 1⟩, rules := [{ kind := .duty, who := "Assistant Executive Director for Compliance", what := "issue written interpretations of safety standards regulations", cond := ["request contains sufficient specific factual information"], quote := "Assistant Executive Director for Compliance will" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1000_8 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.8», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "meet and exercise powers in any place", quote := "Commission may meet and exercise all" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.8», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "hold meetings at Bethesda Maryland principal office", exc := ["otherwise ordered"], quote := "are held at the principal office" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.8», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "conduct hearing or inquiry anywhere in US", scope := "United States", quote := "may conduct any hearing or other" },
-        { kind := .duty, who := "Commission", what := "publish notice of proposed hearing in Federal Register", quote := "It will publish a notice of" },
-        { kind := .duty, who := "Commission", what := "afford reasonable opportunity to present relevant testimony", quote := "will afford a reasonable opportunity for" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.8», "d", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "publish notices of meetings and hearings in Public Calendar", quote := "published in a Public Calendar, as provided" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1000_9 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1000.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1000.9», "", none⟩, rules := [{ kind := .effect, who := "three members", what := "constitute quorum for transaction of business", quote := "Three members of the Commission constitute" },
-        { kind := .effect, who := "two members", what := "constitute quorum", cond := ["only three members serving on Commission"], quote := "two members constitute a quorum. If" },
-        { kind := .effect, who := "two members", what := "constitute quorum for six months", cond := ["only two members serving because of vacancies"], when := "six months from reduction to two", quote := "constitute a quorum, but only for" }] }],
-    worded := [none] }
-
-noncomputable def c_s1009_3 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1009.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "a", some 0⟩, rules := [{ kind := .purpose, who := "Commission", what := "protect consumers by ensuring compliance with five administered Acts", refs := [⟨UsLaw.Usc.T15.«s1211», "", none⟩, ⟨UsLaw.Usc.T15.«s1261», "", none⟩, ⟨UsLaw.Usc.T15.«s1191», "", none⟩, ⟨UsLaw.Usc.T15.«s1471», "", none⟩, ⟨UsLaw.Usc.T15.«s2051», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "b", some 1⟩, rules := [{ kind := .effect, who := "importers", what := "bear same responsibilities under CPSA as domestic manufacturers", refs := [⟨UsLaw.Usc.T15.«s2052», "a/4", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "c", some 2⟩, rules := [{ kind := .effect, who := "importers", what := "bear responsibilities comparable to manufacturers and distributors", refs := [⟨UsLaw.Usc.T15.«s1191», "", none⟩, ⟨UsLaw.Usc.T15.«s1261», "", none⟩, ⟨UsLaw.Usc.T15.«s1471», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "d", some 3⟩, rules := [{ kind := .purpose, who := "Commission", what := "recognize limits of port-of-entry clearance for import volume", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "e", some 4⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and private labelers", what := "certify products subject to safety standards based on testing", refs := [⟨UsLaw.Usc.T15.«s1197», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1264», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "f/1", some 6⟩, rules := [{ kind := .duty, who := "Commission", what := "promulgate rules reflecting importer obligations comparable to domestic manufacturers", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "f/2", some 7⟩, rules := [{ kind := .permission, who := "import community", what := "participate and comment in Commission rule promulgation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "f/3", some 8⟩, rules := [{ kind := .duty, who := "Commission", what := "subject imported products to uniform import procedures where possible", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "f/4", some 9⟩, rules := [{ kind := .duty, who := "Commission", what := "direct enforcement actions toward responsible officials of import organizations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "f/5", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "direct legal actions primarily toward owners or consignees", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "f/6", some 11⟩, rules := [{ kind := .duty, who := "Commission", what := "develop import procedures consistent with Commission responsibilities and philosophy", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "g", some 12⟩, rules := [{ kind := .purpose, who := "Commission", what := "recognize strategic position of importers to guarantee safety", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "h", some 13⟩, rules := [{ kind := .power, who := "Commission", what := "consider trade-barrier exceptions without compromising consumer safety", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "h/i", some 14⟩, rules := [{ kind := .power, who := "Commission", what := "consider modifying regulations to alleviate undue burdens on goods", exc := ["modifications fail to ensure equal protection"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s1009_8 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1009.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.8», "a", some 0⟩, rules := [{ kind := .purpose, who := "Commission", what := "state policy on establishing priorities for Commission action", refs := [⟨UsLaw.Usc.T15.«s2053», "f/2", some 9⟩, ⟨UsLaw.Usc.T15.«s2053», "f/3", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.8», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "establish action priorities by majority vote of members", quote := "" },
-        { kind := .duty, who := "Chairman", what := "apprise Commission and seek guidance throughout planning cycle", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.8», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Commission", what := "submit appropriation requests concurrently to OMB and Congress", refs := [⟨UsLaw.Usc.T15.«s2076», "k/1", some 47⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.8», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "Commission staff", what := "submit annual operating plan for approval 30 days prior", when := "at least 30 days prior to fiscal year", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.8», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.8», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Commission", what := "use available data to identify injury frequency and severity", refs := [⟨UsLaw.Cfr.T16.«s1009.8», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.8», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Commission", what := "prioritize products based on causality and expected injury reduction", refs := [⟨UsLaw.Cfr.T16.«s1009.8», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.8», "c/3", some 7⟩, rules := [{ kind := .duty, who := "Commission", what := "prioritize products with predicted future illnesses and injuries", refs := [⟨UsLaw.Cfr.T16.«s1009.8», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.8», "c/4", some 8⟩, rules := [{ kind := .duty, who := "Commission", what := "weigh prospective costs against estimated injury reduction benefits", refs := [⟨UsLaw.Cfr.T16.«s1009.8», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.8», "c/5", some 9⟩, rules := [{ kind := .power, who := "Commission", what := "prioritize unforeseen and unforeseeable risks from ordinary product use", refs := [⟨UsLaw.Cfr.T16.«s1009.8», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.8», "c/6", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "prioritize preventing product injury to vulnerable populations", refs := [⟨UsLaw.Cfr.T16.«s1009.8», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.8», "c/7", some 11⟩, rules := [{ kind := .power, who := "Commission", what := "consider product units, frequency, and likelihood of hazard exposure", refs := [⟨UsLaw.Cfr.T16.«s1009.8», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.8», "c/8", some 12⟩, rules := [{ kind := .power, who := "Commission", what := "consider additional criteria and establish priorities without extensive data", refs := [⟨UsLaw.Cfr.T16.«s1009.8», "c", some 4⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1009_9 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1009.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.9», "a", some 0⟩, rules := [{ kind := .purpose, who := "Commission", what := "state policy on emergency exemption requests for nonconforming products", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.9», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "file emergency exemption requests with Office of the Secretary", refs := [⟨UsLaw.Cfr.T16.«s1500.82», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.9», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "phrase exemption documents objectively to grant relief to all similarly situated", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.9», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.9», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "Commission", what := "grant exemption if product presents significantly greater risk to consumers", refs := [⟨UsLaw.Cfr.T16.«s1009.9», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.9», "d/2", some 5⟩, rules := [{ kind := .power, who := "Commission", what := "deny emergency request if Commission costs exceed benefits", refs := [⟨UsLaw.Cfr.T16.«s1009.9», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.9», "d/3", some 6⟩, rules := [{ kind := .duty, who := "Commission", what := "consider precedential effects before granting deviations to regulations", refs := [⟨UsLaw.Cfr.T16.«s1009.9», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.9», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.9», "e/1", some 8⟩, rules := [{ kind := .prohibition, who := "Commission", what := "permit marketing of mistakes resulting from bad quality control", refs := [⟨UsLaw.Cfr.T16.«s1009.9», "e", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.9», "e/2", some 9⟩, rules := [{ kind := .duty, who := "Commission", what := "consider economic loss without treating it as sole determinative factor", refs := [⟨UsLaw.Cfr.T16.«s1009.9», "e", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.9», "e/3", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "decline exemption request where unfair competitive advantage may result", refs := [⟨UsLaw.Cfr.T16.«s1009.9», "e", some 7⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1011_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1011.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Commission", what := "involve public in activities to fullest possible extent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "Agency", what := "conduct business openly without actual or apparent impropriety", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.1», "c", some 2⟩, rules := [{ kind := .purpose, who := "part 1011", what := "present general provisions concerning public notice", refs := [⟨UsLaw.Cfr.T16.«s1011.1», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1011_2 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1011.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Agency", what := "entire organization bearing title CPSC", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Agency staff", what := "employees of Agency other than five Commissioners", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Commissioner", what := "individual belonging to collegial body heading CPSC", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Commission", what := "Commissioners of CPSC acting in official capacity", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Commission Meeting", what := "meeting of Commissioners subject to Sunshine Act", refs := [⟨UsLaw.Usc.T5.«s552b», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Agency meeting", what := "meeting between Agency personnel and outside parties", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1011_3 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1011.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.3», "", none⟩, rules := [{ kind := .procedure, who := "Agency staff and Commissioners", what := "hold non-Commission meetings according to category procedures", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Office of the Secretary", what := "provide transcription services at hearings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.3», "b", some 1⟩, rules := [{ kind := .other, who := "Commissioners and Agency staff", what := "follow 16 CFR part 1012 for meetings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.3», "c", some 2⟩, rules := [{ kind := .other, who := "Commission", what := "follow 16 CFR part 1013 for Commission meetings", refs := [⟨UsLaw.Usc.T5.«s552b», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.3», "d", some 3⟩, rules := [{ kind := .permission, who := "participants", what := "list staff meetings on Public Calendar and permit public", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.3», "e", some 4⟩, rules := [{ kind := .duty, who := "Office of the Secretary", what := "maintain recordkeeping for advisory committee meetings", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1011_4 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1011.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.4», "", none⟩, rules := [{ kind := .procedure, who := "Commission", what := "use specified types of advance notice for meetings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.4», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Public Calendar and Master Calendar", what := "principal means of notifying public of day-to-day activities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.4», "a/2", some 2⟩, rules := [{ kind := .right, who := "any person or organization", what := "receive Public Calendar regularly free upon written request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.4», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Public Calendar and Master Calendar", what := "serve requirements of 15 U.S.C. 2076(j)(8)", refs := [⟨UsLaw.Usc.T15.«s2076», "j/8", some 34⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1011.4», "b", some 4⟩, rules := [{ kind := .procedure, who := "Agency", what := "publish in Federal Register only when legally required or necessary", quote := "" }] }],
-    worded := [none, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1012_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1012.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.1», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "notify public in advance and permit attendance at meetings", cond := ["practicable"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "part 1012", what := "set forth requirements for notice, attendance, and recordkeeping", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1012_2 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1012.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Agency, Agency staff, Commissioner, Commission", what := "meanings set forth in § 1011.2(a)-(d)", refs := [⟨UsLaw.Cfr.T16.«s1011.2», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1011.2», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1011.2», "c", some 2⟩, ⟨UsLaw.Cfr.T16.«s1011.2», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Agency meeting", what := "face-to-face encounter between employees and outside party", refs := [⟨UsLaw.Usc.T5.«s552b», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Outside party", what := "person not employee, contractor, or official CPSC consultant", refs := [⟨UsLaw.Cfr.T16.«s1012.7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Substantial interest matter", what := "non-trivial matter likely subject to Commission regulatory or policy decision", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1012_3 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1012.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Commissioners and Agency employees", what := "report meeting arrangements to Office of Secretary", exc := ["paragraph (d) applies"], when := "at least 7 days before meeting", refs := [⟨UsLaw.Cfr.T16.«s1012.3», "d", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "b", some 8⟩, rules := [{ kind := .exemption, who := "Agency employees", what := "need not notify Office of Secretary to attend reported meeting", refs := [⟨UsLaw.Cfr.T16.«s1012.3», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "c", some 9⟩, rules := [{ kind := .duty, who := "Agency employees", what := "obtain approval from General Counsel or Commissioner to waive notice", when := "no opportunity for 7 days advance notice", refs := [⟨UsLaw.Cfr.T16.«s1012.3», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "d", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "d/1", some 11⟩, rules := [{ kind := .exemption, who := "Agency employees", what := "exempt from notice requirement for non-substantial interest meetings", refs := [⟨UsLaw.Cfr.T16.«s1012.3», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "d/2", some 12⟩, rules := [{ kind := .exemption, who := "Agency employees", what := "exempt from notice for surveillance, inspection, or investigation meetings", refs := [⟨UsLaw.Cfr.T16.«s1012.3», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "d/3", some 13⟩, rules := [{ kind := .exemption, who := "Agency employees", what := "exempt from notice for settlement or litigation-related meetings", refs := [⟨UsLaw.Cfr.T16.«s1012.3», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "d/4", some 14⟩, rules := [{ kind := .exemption, who := "Agency employees", what := "exempt from notice for routine speeches before outside parties", refs := [⟨UsLaw.Cfr.T16.«s1012.3», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "d/5", some 15⟩, rules := [{ kind := .exemption, who := "Agency employees", what := "exempt from notice for non-pending inter-agency meetings with outside parties", refs := [⟨UsLaw.Cfr.T16.«s1012.3», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "d/6", some 16⟩, rules := [{ kind := .exemption, who := "Agency employees", what := "exempt from notice for intergovernmental cooperative meetings", refs := [⟨UsLaw.Cfr.T16.«s1012.3», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "d/7", some 17⟩, rules := [{ kind := .exemption, who := "Agency employees", what := "exempt from notice for congressional and OMB meetings", refs := [⟨UsLaw.Cfr.T16.«s1012.3», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.3», "d/8", some 18⟩, rules := [{ kind := .exemption, who := "Agency employees", what := "exempt from notice for confidential pre-proposal conferences", refs := [⟨UsLaw.Cfr.T16.«s1012.3», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s1012_4 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1012.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.4», "a", some 0⟩, rules := [{ kind := .right, who := "any person", what := "attend substantial interest meeting", exc := ["listed as a closed meeting"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.4», "b", some 1⟩, rules := [{ kind := .procedure, who := "person or organization", what := "give at least one day advance notice of attendance", when := "feasible", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.4», "c", some 2⟩, rules := [{ kind := .permission, who := "public", what := "observe Agency meetings and participate if permitted by chairperson", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.4», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.4», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "public", what := "attend meetings where General Counsel determines proprietary data imperiled", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.4», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "public", what := "attend meetings where outside parties lack space", exc := ["open to news media"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.4», "d/3", some 6⟩, rules := [{ kind := .prohibition, who := "public", what := "attend surveillance, inspection, or investigation meetings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.4», "d/4", some 7⟩, rules := [{ kind := .prohibition, who := "public", what := "attend settlement, negotiation, or litigation meetings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.4», "d/5", some 8⟩, rules := [{ kind := .prohibition, who := "public", what := "attend meetings with other Federal personnel and outside parties", exc := ["specific matter is pending before Commission"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.4», "d/6", some 9⟩, rules := [{ kind := .prohibition, who := "public", what := "attend intergovernmental cooperative meetings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.4», "d/7/i", some 11⟩, rules := [{ kind := .prohibition, who := "public", what := "attend staff meetings closed for extraordinary circumstances by General Counsel", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.4», "d/7/ii", some 12⟩, rules := [{ kind := .prohibition, who := "public", what := "attend Commissioner meetings closed for extraordinary circumstances by Commissioner", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.4», "d/8", some 13⟩, rules := [{ kind := .prohibition, who := "public", what := "attend Congressional or OMB meetings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.4», "d/9", some 14⟩, rules := [{ kind := .prohibition, who := "public", what := "attend confidential litigation-related pre-proposal conferences", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s1012_5 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1012.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.5», "a", some 0⟩, rules := [{ kind := .purpose, who := "section 1012.5", what := "describes and establishes requirements for meeting records", refs := [⟨UsLaw.Cfr.T16.«s1012.5», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission employee", what := "prepare meeting summary for substantial interest meeting", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.5», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Commission employee", what := "state essence of substantive matters in meeting summary", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.5», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Commission employee", what := "submit summary or cancellation notice to Office of Secretary", when := "within 20 calendar days after meeting", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.5», "c", some 4⟩, rules := [{ kind := .procedure, who := "Office of the Secretary", what := "file transcripts for public inspection", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.1», "a", some 0⟩, rules := [{ kind := .effect, who := "Commission", what := "declares certain unstable refuse bins banned hazardous products", refs := [⟨UsLaw.Usc.T15.«s2057», "", none⟩, ⟨UsLaw.Usc.T15.«s2058», "", none⟩], quote := "unstable refuse bins are banned hazardous" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.1», "b", some 1⟩, rules := [{ kind := .effect, who := "part 1301", what := "applies to certain metal refuse bins >= 1 cubic yard", refs := [⟨UsLaw.Cfr.T16.«s1301.5», "", none⟩, ⟨UsLaw.Cfr.T16.«s1301.7», "", none⟩], quote := "ban applies to those refuse bins" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.1», "c", some 2⟩, rules := [{ kind := .effect, who := "rental or lease transactions", what := "deemed distributions in commerce bringing bins within ban", quote := "considered to be distributions in commerce" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.1», "d", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "not manufacture, offer for sale, or distribute unstable refuse bins", quote := "unlawful to manufacture for sale, offer" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.1», "e", some 4⟩, rules := [{ kind := .exemption, who := "specified front-loading, straight-sided refuse bins", what := "exempt from refuse bin ban", quote := "does not apply to front-loading, straight-sided" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1012_6 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1012.6»,
+noncomputable def c_s1301_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1301.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.6», "", none⟩, rules := [{ kind := .exemption, who := "Agency meetings with news media", what := "exempt from part 1012 requirements", exc := ["media representative attempts to influence employee on substantial interest"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.2», "", none⟩, rules := [{ kind := .purpose, who := "part 1301", what := "ban refuse bins presenting unreasonable risk of injury from tip-over", quote := "purpose of this rule is to" }] }],
     worded := [none] }
 
-noncomputable def c_s1012_7 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1012.7»,
+noncomputable def c_s1301_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1301.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency employees", what := "ensure telephone conversations are not used to circumvent part 1012", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.7», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Agency employee", what := "submit telephone call summary to Office of Secretary", when := "within 20 calendar days of conversation", refs := [⟨UsLaw.Cfr.T16.«s1012.5», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1012.7», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Agency employees", what := "exercise sound judgment in discussing substantial interest matters by telephone", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.3», "a", some 0⟩, rules := [{ kind := .purpose, who := "Commission", what := "find unreasonable risk of injury or death from tip-over", quote := "Commission finds that unreasonable risks" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.3», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "Commission", what := "identify refuse bins as products subject to ban", quote := "types of products subject to this ban" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.3», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "Commission", what := "base economic analysis on population of slant-sided refuse bins", quote := "bases its economic analysis of the potential" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.3», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "Commission", what := "estimate population of potentially unstable slant-sided refuse bins", quote := "Commission estimates that there may be approximately" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.3», "c/1", some 6⟩, rules := [{ kind := .purpose, who := "Commission", what := "recognize substantial public need for refuse bins", quote := "public need for refuse bins is substantial" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.3», "c/2", some 7⟩, rules := [{ kind := .purpose, who := "Commission", what := "find ban will not affect utility derived from bins", quote := "ban will not affect the utility" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.3», "c/3/i", some 9⟩, rules := [{ kind := .purpose, who := "Commission", what := "find newly produced bins cost 1-10% more and retrofits $45-$75", quote := "newly produced complying refuse bins will cost" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.3», "c/3/ii", some 10⟩, rules := [{ kind := .purpose, who := "Commission", what := "estimate ban will not cause significant price increases", quote := "ban will not result in any significant" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.3», "c/4", some 11⟩, rules := [{ kind := .purpose, who := "Commission", what := "find ban will not affect availability of collection service", quote := "ban will have no effect on the availability" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.3», "d/1", some 13⟩, rules := [{ kind := .purpose, who := "Commission", what := "find no alternatives with fewer adverse effects on competition", quote := "found none that it believes would have" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.3», "d/2", some 14⟩, rules := [{ kind := .purpose, who := "Commission", what := "estimate ban will not harm competitive structure of industry", quote := "ban will not have an adverse effect" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.3», "d/3", some 15⟩, rules := [{ kind := .purpose, who := "Commission", what := "conclude small firms will not experience undue hardship", quote := "small firms in the trash hauling industry" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.3», "e/1", some 17⟩, rules := [{ kind := .purpose, who := "Commission", what := "find rule reasonably necessary to reduce unreasonable risks", refs := [⟨UsLaw.Cfr.T16.«s1301.4», "", none⟩, ⟨UsLaw.Cfr.T16.«s1301.5», "", none⟩], quote := "rule is reasonably necessary to eliminate" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.3», "e/2", some 18⟩, rules := [{ kind := .purpose, who := "Commission", what := "find issuance of rule is in public interest", quote := "issuance of this rule is in the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.3», "e/3", some 19⟩, rules := [{ kind := .purpose, who := "Commission", what := "find no feasible consumer product safety standard adequate", quote := "no feasible consumer product safety standard" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 13, some 14, some 15, some 17, some 18, some 19] }
+
+noncomputable def c_s1301_4 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1301.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.4», "a", some 0⟩, rules := [{ kind := .effect, who := "everyone", what := "apply CPSA section 3 definitions to part 1301", refs := [⟨UsLaw.Usc.T15.«s2052», "", none⟩], quote := "definitions in section 3 of the Consumer" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.4», "b", some 1⟩, rules := [{ kind := .definition, who := "refuse bin", what := "metal receptacle of one cubic yard or greater holding refuse", quote := "Refuse bin means a metal receptacle" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.4», "c", some 2⟩, rules := [{ kind := .definition, who := "internal volume", what := "actual volumetric capacity of the container", quote := "Internal volume means the actual volumetric capacity" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.4», "d", some 3⟩, rules := [{ kind := .definition, who := "tip over", what := "refuse bin begins to rotate forward about forwardmost supports", refs := [⟨UsLaw.Cfr.T16.«s1301.7», "a", some 0⟩], quote := "during the application of either test force" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1013_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1013.1»,
+noncomputable def c_s1301_5 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1301.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.1», "a", some 0⟩, rules := [{ kind := .duty, who := "Commissioners", what := "conduct business meetings in accordance with Sunshine Act", refs := [⟨UsLaw.Usc.T5.«s552b», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "part 1013", what := "prescribes rules Commission follows under Sunshine Act", refs := [⟨UsLaw.Usc.T5.«s552b», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.5», "a", some 0⟩, rules := [{ kind := .effect, who := "qualifying refuse bin", what := "be banned hazardous product", cond := ["tips over when tested", "in commerce on or after effective date"], refs := [⟨UsLaw.Cfr.T16.«s1301.6», "", none⟩, ⟨UsLaw.Cfr.T16.«s1301.7», "", none⟩], quote := "is a banned hazardous product." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.5», "b", some 1⟩, rules := [{ kind := .definition, who := "tip over", what := "refuse bin begins to rotate forward about forwardmost supports", quote := "begins to rotate forward about its forwardmost" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1013_2 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1013.2»,
+noncomputable def c_s1301_6 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1301.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Agency, Commissioner, Commission", what := "meanings set forth in § 1011.2(a), (c), and (d)", refs := [⟨UsLaw.Cfr.T16.«s1011.2», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1011.2», "c", some 2⟩, ⟨UsLaw.Cfr.T16.«s1011.2», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Majority of the Commission", what := "three or more of the Commissioners", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Commission meeting", what := "joint deliberations of at least majority determining official Agency business", refs := [⟨UsLaw.Cfr.T16.«s1013.4», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1013.3», "e", some 8⟩, ⟨UsLaw.Cfr.T16.«s1013.3», "c", some 6⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.6», "a", some 0⟩, rules := [{ kind := .procedure, who := "tester", what := "test refuse bin empty with lids in most adverse position", quote := "refuse bin shall be empty and have" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.6», "b", some 1⟩, rules := [{ kind := .procedure, who := "tester", what := "test refuse bin on hard, flat surface without leveling tilt", quote := "tested on a hard, flat surface." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.6», "c", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "position casters to most adversely affect stability and chock them", quote := "casters or wheels positioned in a position" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.6», "d", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "test refuse bin stability without non-permanent restraints", quote := "tested without dependence upon non-permanent attachments" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.6», "e", some 4⟩, rules := [{ kind := .procedure, who := "Commission", what := "test refuse bins in position most adversely affecting stability", quote := "bins will be tested by the Commission" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1013_3 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1013.3»,
+noncomputable def c_s1301_7 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1301.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Commission", what := "prepare and make public required meeting announcements", quote := "responsible for preparing and making public" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.3», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "announce Commission meeting in Public or Master Calendar", when := "at least one week before meeting", refs := [⟨UsLaw.Cfr.T16.«s1013.3», "b/1", some 2⟩, ⟨UsLaw.Cfr.T16.«s1013.3», "b/2", some 3⟩, ⟨UsLaw.Cfr.T16.«s1013.3», "b/3", some 4⟩, ⟨UsLaw.Cfr.T16.«s1013.3», "b/4", some 5⟩], quote := "shall announce each Commission meeting" },
-        { kind := .duty, who := "Agency", what := "concurrently submit announcement for Federal Register publication", when := "at least one week before meeting", quote := "shall concurrently submit the announcement" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.3», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.3», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.3», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.3», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.3», "c", some 6⟩, rules := [{ kind := .duty, who := "Office of the Secretary", what := "announce determination in calendar and transmit to Federal Register", cond := ["majority determines business requires meeting without notice"], when := "at earliest practicable time", quote := "shall announce this determination in the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.3», "d", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "change Commission meeting time entered on Master Calendar", cond := ["necessary and directed by Chairman"], quote := "Secretary shall change the time of" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.3», "e", some 8⟩, rules := [{ kind := .permission, who := "Commission", what := "change subject matter or open-or-close decision", cond := ["majority votes business requires and no earlier possible"], refs := [⟨UsLaw.Cfr.T16.«s1013.4», "d", some 28⟩], quote := "Commission may change the subject matter" },
-        { kind := .duty, who := "Commission", what := "announce change in calendar and transmit to Federal Register", when := "earliest practicable time before meeting", quote := "Commission shall announce the change in" },
-        { kind := .duty, who := "Commission", what := "include vote of each Commissioner upon the change", quote := "Announcement of the change shall include" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.7», "a", some 0⟩, rules := [{ kind := .procedure, who := "tester", what := "apply test forces sequentially", refs := [⟨UsLaw.Cfr.T16.«s1301.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T16.«s1301.7», "a/2", some 2⟩], quote := "applying forces as described in paragraphs (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.7», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "tester", what := "apply horizontal force of 70 pounds at tipping point", amt := "70 pounds", quote := "horizontal force of 70 pounds (311 N)" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.7», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "apply vertical downward force of 191 pounds at tipping point", amt := "191 pounds", quote := "vertically downward force of 191 pounds" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.7», "b", some 3⟩, rules := [{ kind := .prohibition, who := "refuse bin", what := "must not tip over under separate application of test forces", refs := [⟨UsLaw.Cfr.T16.«s1301.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T16.«s1301.7», "a/2", some 2⟩], quote := "bin shall not tip over under the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1301_8 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1301.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1301.8», "", none⟩, rules := [{ kind := .effect, who := "ban", what := "becomes effective on June 13, 1978", when := "June 13, 1978", quote := "effective date of this ban shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s1302_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1302.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.1», "a", some 0⟩, rules := [{ kind := .effect, who := "Commission", what := "ban extremely flammable contact adhesives and similar products", refs := [⟨UsLaw.Cfr.T16.«s1302.3», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s2052», "", none⟩, ⟨UsLaw.Usc.T15.«s2057», "", none⟩, ⟨UsLaw.Usc.T15.«s2058», "", none⟩], quote := "declares extremely flammable contact adhesives and similar" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.1», "b", some 1⟩, rules := [{ kind := .effect, who := "extremely flammable contact adhesive", what := "be banned hazardous product if produced, distributed, or fostered for consumers", refs := [⟨UsLaw.Cfr.T16.«s1302.3», "b", some 1⟩], quote := "is a banned hazardous product if the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.1», "c", some 2⟩, rules := [{ kind := .exemption, who := "contact adhesive", what := "exempt contact adhesives labeled, marketed, and sold solely for industrial use", exc := ["merely labeled or large-sized without solely industrial distribution"], quote := "marketed, and sold solely for industrial or" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.1», "d", some 3⟩, rules := [{ kind := .purpose, who := "Commission", what := "find unreasonable risk and lack of feasible safety standard", quote := "Commission has found that the contact adhesives" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1302_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1302.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.2», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "ban extremely flammable contact adhesives presenting fire burn risk", quote := "purpose of this rule is to ban" }] }],
+    worded := [none] }
+
+noncomputable def c_s1302_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1302.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.3», "a", some 0⟩, rules := [{ kind := .effect, who := "everyone", what := "apply CPSA section 3 definitions to part 1302", refs := [⟨UsLaw.Usc.T15.«s2052», "", none⟩], quote := "definitions in section 3 of the Consumer" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.3», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.3», "b/1", some 2⟩, rules := [{ kind := .definition, who := "extremely flammable contact adhesive and similar liquid or semiliquid consumer products", what := "consumer product showing flash point at or below 20 degrees Fahrenheit", amt := "20 degrees Farenheit", refs := [⟨UsLaw.Cfr.T16.«s1500.43», "", none⟩], quote := "Show a flash point at or below" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.3», "b/2", some 3⟩, rules := [{ kind := .definition, who := "extremely flammable contact adhesive and similar liquid or semiliquid consumer products", what := "consumer product applied to two surfaces, partially dried, adhering instantaneously", quote := "intended to be applied to two surfaces" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.3», "b/3", some 4⟩, rules := [{ kind := .definition, who := "extremely flammable contact adhesive and similar liquid or semiliquid consumer products", what := "consumer product composed of 70-90% solvents and 10-30% solids", amt := "70-90 percent by weight, 10-30 percent by weight", quote := "composed of a high percentage (70-90" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.3», "b/4", some 5⟩, rules := [{ kind := .definition, who := "extremely flammable contact adhesive and similar liquid or semiliquid consumer products", what := "non-aerosol, free-flowing substance with viscosity of 300-6,000 centipoise at 70°F", amt := "300-6,000 centipoise", quote := "wet viscosity within the range of 300-6,000" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.3», "b/5", some 6⟩, rules := [{ kind := .definition, who := "extremely flammable contact adhesive and similar liquid or semiliquid consumer products", what := "consumer product packaged in containers of more than one-half pint", amt := "0.5 pint", quote := "packaged in containers of more than one-half" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.3», "c", some 7⟩, rules := [{ kind := .definition, who := "flash point", what := "lowest temperature at 101.3 kPa at which vapors ignite", amt := "101.3 RPa", quote := "lowest temperature corrected to a pressure of" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.3», "d", some 8⟩, rules := [{ kind := .definition, who := "initial introduction into commerce", what := "shipment by manufacturer to distributor, retailer, or consumer", quote := "manufacturer ships a product covered by this" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s1013_4 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1013.4»,
+noncomputable def c_s1302_4 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1302.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "keep every portion of every meeting open", exc := ["closed pursuant to paragraph (b)"], refs := [⟨UsLaw.Cfr.T16.«s1013.4», "b", some 1⟩], quote := "Every portion of every Commission meeting" },
-        { kind := .duty, who := "Commission", what := "open meeting or portions when public interest requires", refs := [⟨UsLaw.Cfr.T16.«s1013.4», "b", some 1⟩], quote := "shall be open to public observation" },
-        { kind := .duty, who := "Commission", what := "consider relative advantages and disadvantages of open session", quote := "Commission shall take into account in" },
-        { kind := .effect, who := "number of public observers", what := "limited only by availability of space", quote := "limited only by availability of space" },
-        { kind := .permission, who := "public", what := "observe open Commission meetings", exc := ["majority permits data or views"], quote := "Attendance by the public shall usually" },
-        { kind := .permission, who := "Commission", what := "permit data or views from certain public members", quote := "Commission determines that data or views" },
-        { kind := .permission, who := "any person", what := "use cameras and sound-recording equipment at open meetings", exc := ["use disrupts or interferes with meeting"], quote := "cameras and sound-recording equipment may be" },
-        { kind := .duty, who := "Chairman or presiding Commissioner", what := "insure equipment use does not disrupt meeting", quote := "presiding Commissioner shall insure that use" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b", some 1⟩, rules := [{ kind := .exemption, who := "Commission meeting", what := "open meeting requirement does not apply", cond := ["properly determined likely to disclose exempt matters"], refs := [⟨UsLaw.Cfr.T16.«s1013.4», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "c", some 18⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/2", some 3⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/3", some 4⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/4", some 5⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/5", some 6⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/6", some 7⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/7", some 8⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/8", some 15⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/9", some 16⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/10", some 17⟩], quote := "shall not apply to any Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/7/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/7/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/7/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/7/iv", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/7/v", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/7/vi", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/8", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/9", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "b/10", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "c", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "c/1", some 19⟩, rules := [{ kind := .duty, who := "Commission", what := "vote by recorded majority without proxies to close meeting", refs := [⟨UsLaw.Cfr.T16.«s1013.4», "b", some 1⟩], quote := "majority of the Commission must vote" },
-        { kind := .duty, who := "Commission", what := "take separate vote for each matter proposed closed", quote := "separate vote of the Commission shall" },
-        { kind := .permission, who := "Commission", what := "apply vote to meetings within following 30 days", quote := "Each such vote may, at the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "c/2", some 20⟩, rules := [{ kind := .right, who := "affected person", what := "request writing to close meeting under specified exemptions", refs := [⟨UsLaw.Cfr.T16.«s1013.4», "b/5", some 6⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/6", some 7⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/7", some 8⟩], quote := "may request in writing to the" },
-        { kind := .duty, who := "Commission", what := "vote on closure request if one Commissioner desires", quote := "Commission shall vote on such requests" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "c/3", some 21⟩, rules := [{ kind := .duty, who := "General Counsel", what := "certify in writing meeting may properly be closed", when := "before Commission may hold closed meeting", quote := "General Counsel must certify that in" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "c/4", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "make available public notice of meeting closing", when := "within one day of closure vote", refs := [⟨UsLaw.Cfr.T16.«s1013.4», "c/1", some 19⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "c/2", some 20⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "c/4/i", some 23⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "c/4/ii", some 24⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "c/4/iii", some 25⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "c/4/iv", some 26⟩], quote := "Secretary shall make available to the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "c/4/i", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "c/4/ii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "c/4/iii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "c/4/iv", some 26⟩, rules := [{ kind := .duty, who := "Secretary", what := "make available General Counsel certification before convened meeting", cond := ["closure vote occurs on meeting day"], quote := "certification must be made available to" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "c/5", some 27⟩, rules := [{ kind := .permission, who := "Commission", what := "delay public release of closure explanation statement", cond := ["recorded vote determines notice discloses exempt information"], refs := [⟨UsLaw.Cfr.T16.«s1013.4», "c/4/ii", some 24⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/2", some 3⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/3", some 4⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/4", some 5⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/5", some 6⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/6", some 7⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/7", some 8⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/8", some 15⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/9", some 16⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/10", some 17⟩], quote := "written statement required by paragraph (c)(4)(ii)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.4», "d", some 28⟩, rules := [{ kind := .permission, who := "Commission", what := "reconsider decision to open or close meeting", cond := ["Commission finds public interest so requires"], refs := [⟨UsLaw.Cfr.T16.«s1013.3», "e", some 8⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "c/2", some 20⟩], quote := "Commission may, in accordance with the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s1013_5 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1013.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "maintain complete transcript or electronic recording of meeting", refs := [⟨UsLaw.Cfr.T16.«s1013.4», "b/10", some 17⟩], quote := "Agency shall maintain a complete transcript" },
-        { kind := .permission, who := "Agency", what := "maintain meeting minutes instead of transcript or recording", cond := ["meeting closed pursuant to paragraph (b)(10)"], refs := [⟨UsLaw.Cfr.T16.«s1013.4», "b/10", some 17⟩, ⟨UsLaw.Cfr.T16.«s1013.5», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T16.«s1013.5», "a/1/ii", some 3⟩], quote := "Agency may elect to maintain a" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.5», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.5», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.5», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Agency", what := "include Counsel certification and presiding statement in records", refs := [⟨UsLaw.Cfr.T16.«s1013.4», "c/3", some 21⟩], quote := "transcript, recording or minutes of closed" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.5», "a/3", some 5⟩, rules := [{ kind := .permission, who := "Agency", what := "include attachments in transcript, recording, or minutes", quote := "may include attachments such as Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.5», "a/4", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "maintain transcript and accompanying material", when := "at least two years or one year post-proceeding", quote := "transcript and accompanying material shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.5», "b", some 7⟩, rules := [{ kind := .effect, who := "Minutes of Commission Decisions", what := "constitute official means of recording decisions and votes", quote := "constitute the official means of recording" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1013_6 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1013.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "make meeting transcript, recording, or minutes publicly available", exc := ["exempt closed meeting records withheld"], refs := [⟨UsLaw.Cfr.T16.«s1013.4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/10", some 17⟩], quote := "Agency shall make available to the" },
-        { kind := .permission, who := "Agency", what := "withhold exempt closed meeting record portions", exc := ["Commission finds public interest requires disclosure"], refs := [⟨UsLaw.Cfr.T16.«s1013.4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T16.«s1013.4», "b/10", some 17⟩], quote := "need not be made available to" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "requester", what := "submit written meeting record request reasonably describing meeting", quote := "Requests for inspection or copies shall" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/2", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "respond to requests for meeting records", quote := "responsibility for responding to requests for" },
-        { kind := .permission, who := "Secretary", what := "certify request to Commission for initial decision", refs := [⟨UsLaw.Cfr.T16.«s1013.6», "b/5/iii", some 11⟩], quote := "Secretary or his or her designee" },
-        { kind := .duty, who := "Commission", what := "decide certified record request within specified time limits", refs := [⟨UsLaw.Cfr.T16.«s1013.6», "b/5/iii", some 11⟩], quote := "Commission decision shall be made within" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "respond to written requests within 10 working days", when := "within 10 working days of receipt", quote := "Secretary or his or her designee shall" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Agency", what := "provide inspection details or copies of identified records", cond := ["record is identified and available"], refs := [⟨UsLaw.Cfr.T16.«s1013.6», "b/4/i", some 6⟩, ⟨UsLaw.Cfr.T16.«s1013.6», "b/4/ii", some 7⟩], quote := "requester shall either be informed as" },
-        { kind := .duty, who := "Secretary", what := "sign written denial referencing exemptions and appeal rights", cond := ["written closed meeting request denied"], refs := [⟨UsLaw.Cfr.T16.«s1013.6», "b/4/i", some 6⟩, ⟨UsLaw.Cfr.T16.«s1013.6», "b/4/ii", some 7⟩, ⟨UsLaw.Cfr.T16.«s1013.6», "b/5", some 8⟩], quote := "response denying a written request for" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/4/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/4/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/5/i", some 9⟩, rules := [{ kind := .right, who := "requester", what := "appeal denial to Commissioners within 30 days", when := "within 30 days of receipt", refs := [⟨UsLaw.Cfr.T16.«s1013.6», "b/5/ii", some 10⟩, ⟨UsLaw.Cfr.T16.«s1013.6», "b/5/iii", some 11⟩], quote := "requester may, within 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/5/ii", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "act upon appeal within 20 working days", when := "within 20 working days of receipt", quote := "Commission will act upon an appeal" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/5/iii", some 11⟩, rules := [{ kind := .duty, who := "Commission", what := "issue written appeal determination", refs := [⟨UsLaw.Usc.T5.«s552b», "h", some 31⟩], quote := "Commission's action on appeal shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/6/i", some 13⟩, rules := [{ kind := .duty, who := "Agency", what := "charge fees for record copies per schedule", refs := [⟨UsLaw.Cfr.T16.«s1013.6», "b/6/iii", some 15⟩], quote := "Fees shall be charged for copies" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/6/ii", some 14⟩, rules := [{ kind := .exemption, who := "requester", what := "pay no fee for meeting record production services", exc := ["calculated charges exceed $25.00"], amt := "$25.00", refs := [⟨UsLaw.Cfr.T16.«s1013.6», "b/6/iii", some 15⟩], quote := "There shall be no fee charged" },
-        { kind := .effect, who := "fee charged", what := "calculated charges minus $25.00", cond := ["calculated charges exceed $25.00"], amt := "$25.00", refs := [⟨UsLaw.Cfr.T16.«s1013.6», "b/6/iii", some 15⟩], quote := "fee charged shall be the difference" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/6/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/6/iii/A", some 16⟩, rules := [{ kind := .effect, who := "fee for copying transcripts or minutes", what := "10 cents per page", amt := "$0.10/page", quote := "Reproduction, duplication or copying of transcripts" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/6/iii/B", some 17⟩, rules := [{ kind := .effect, who := "fee for reproduction of recordings", what := "actual cost", quote := "Reproduction of recordings: actual cost basis" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/6/iii/C", some 18⟩, rules := [{ kind := .effect, who := "fee for transcription of recording", what := "actual cost", quote := "Transcription (where meeting records are in" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1013.6», "b/6/iii/D", some 19⟩, rules := [{ kind := .effect, who := "fee for postage", what := "actual cost", quote := "Postage: actual cost basis." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1014_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1014.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.1», "", none⟩, rules := [{ kind := .purpose, who := "Consumer Product Safety Commission", what := "implement Privacy Act of 1974 for personal records", quote := "This part sets forth the regulations" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.4», "", none⟩, rules := [{ kind := .effect, who := "extremely flammable contact adhesive", what := "be banned hazardous product", when := "after June 13, 1978", refs := [⟨UsLaw.Cfr.T16.«s1302.3», "b", some 1⟩], quote := "is a banned hazardous product after June" }] }],
     worded := [none] }
 
-noncomputable def c_s1014_10 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1014.10»,
+noncomputable def c_s1302_5 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1302.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.10», "", none⟩, rules := [{ kind := .prohibition, who := "Commission", what := "charge individual search, review, copying, or amendment costs", quote := "Commission shall not charge an individual for" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "a", some 0⟩, rules := [{ kind := .purpose, who := "CPSC", what := "identify risk of burns from vapor ignition and flashback fire", quote := "risk of injury which this regulation is designed" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "a/1/i", some 2⟩, rules := [{ kind := .purpose, who := "CPSC", what := "summarize burn severity factors and hazard analysis findings", quote := "contact adhesive fires often result in" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "a/1/ii", some 3⟩, rules := [{ kind := .purpose, who := "CPSC", what := "summarize ABA survey results regarding contact adhesive injuries", quote := "estimating that between 45 and 125" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "a/1/iii", some 4⟩, rules := [{ kind := .purpose, who := "CPSC", what := "summarize ABA survey incidents detail in hazard analysis", quote := "ABA survey revealed 33 incidents" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "a/1/iv", some 5⟩, rules := [{ kind := .purpose, who := "CPSC", what := "summarize NFPA FIDO fire experience data", quote := "NFPA files contained reports of 38" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "a/1/v", some 6⟩, rules := [{ kind := .purpose, who := "CPSC", what := "note receipt of three death certificates involving adhesive", quote := "received three death certificates specifying" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "a/1/vi", some 7⟩, rules := [{ kind := .purpose, who := "CPSC", what := "note verified injuries and deaths from contact adhesive fires", quote := "at least 130 persons have been" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "a/1/vii", some 8⟩, rules := [{ kind := .purpose, who := "CPSC", what := "note one pint of adhesive may produce substantial explosion", quote := "as little as one pint of" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "a/2/i", some 10⟩, rules := [{ kind := .purpose, who := "CPSC", what := "describe physical properties of extremely flammable contact adhesives", quote := "have a low flash point" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "a/2/ii", some 11⟩, rules := [{ kind := .purpose, who := "CPSC", what := "detail factors and remote ignition sources creating explosive atmosphere", quote := "capable of creating a highly explosive" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "a/2/iii", some 12⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find potential for serious injury occurs during normal product use", quote := "potential for serious injury, therefore, appears" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "a/2/iv", some 13⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find cautionary labeling inadequate to protect public from injury", quote := "cautionary labeling is inadequate to protect" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "b/1", some 15⟩, rules := [{ kind := .effect, who := "banned products", what := "include products listed in referenced section", refs := [⟨UsLaw.Cfr.T16.«s1302.1», "", none⟩], quote := "products banned by this rule are" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "b/2", some 16⟩, rules := [{ kind := .purpose, who := "CPSC", what := "identify types, packaging sizes, and consumption of banned products", quote := "types of products subject to this" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "b/3", some 17⟩, rules := [{ kind := .purpose, who := "CPSC", what := "estimate market shares and trends for contact adhesives", quote := "estimated as 80 percent extremely flammable" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "c", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "c/1", some 19⟩, rules := [{ kind := .purpose, who := "CPSC", what := "identify public need and alternatives for contact adhesives", quote := "Contact adhesives are used primarily for" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "c/2", some 20⟩, rules := [{ kind := .purpose, who := "CPSC", what := "assess ban's probable effects on utility of contact adhesives", quote := "ban will have little impact on" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "c/3", some 21⟩, rules := [{ kind := .purpose, who := "CPSC", what := "estimate cost differences of substitute contact adhesives", quote := "available as substitutes for the extremely" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "c/4", some 22⟩, rules := [{ kind := .purpose, who := "CPSC", what := "estimate ban will not affect availability of contact adhesives", quote := "ban will not have any effect" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "d/1", some 24⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find no alternatives achieve ban objective consistent with safety", quote := "found none that would achieve the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "d/2", some 25⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find adverse effects on distribution patterns should be minimal", quote := "adverse effects of the ban should" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "d/3", some 26⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find competition should not be significantly affected by rule", quote := "competition should not be significantly affected" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.5», "e", some 27⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find ban reasonably necessary and in public interest", refs := [⟨UsLaw.Cfr.T16.«s1302.3», "b", some 1⟩], quote := "reasonably necessary to eliminate or reduce" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s1302_6 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1302.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1302.6», "", none⟩, rules := [{ kind := .effect, who := "rule", what := "becomes effective on January 18, 1978", when := "January 18, 1978", quote := "This rule becomes effective January 18" }] }],
     worded := [none] }
 
-noncomputable def c_s1014_11 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1014.11»,
+noncomputable def c_s1303_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1303.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.11», "", none⟩, rules := [{ kind := .penalty, who := "person making false statement under part 1014", what := "penalties prescribed in cited statutes", refs := [⟨UsLaw.Usc.T18.«s494», "", none⟩, ⟨UsLaw.Usc.T18.«s495», "", none⟩, ⟨UsLaw.Usc.T18.«s1001», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "i/3", some 115⟩], quote := "is subject to the penalties prescribed in" }] }],
-    worded := [none] }
-
-noncomputable def c_s1014_12 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1014.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.12», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Bureau of Epidemiology", what := "compile accident statistics analyzing product related injuries", quote := "purpose of this record system is to compile" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.12», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "file of Accident Reports", what := "exempt from specified Privacy Act provisions", refs := [⟨UsLaw.Usc.T5.«s552a», "c/3", some 51⟩, ⟨UsLaw.Usc.T5.«s552a», "d/2", some 55⟩, ⟨UsLaw.Usc.T5.«s552a», "d/3", some 60⟩, ⟨UsLaw.Usc.T5.«s552a», "e/1", some 64⟩, ⟨UsLaw.Usc.T5.«s552a», "e/4/G", some 78⟩, ⟨UsLaw.Usc.T5.«s552a», "e/4/H", some 79⟩, ⟨UsLaw.Usc.T5.«s552a», "e/4/I", some 80⟩, ⟨UsLaw.Usc.T5.«s552a», "f", some 89⟩, ⟨UsLaw.Cfr.T16.«s1014.12», "a/3", some 3⟩], quote := "system is exempted from the requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.12», "a/3", some 3⟩, rules := [{ kind := .right, who := "injured party or treating person", what := "access accident or investigation report identifying individual", refs := [⟨UsLaw.Usc.T15.«s2074», "c", some 2⟩], quote := "report which identifies individuals is available to" },
-        { kind := .prohibition, who := "Commission", what := "disclose identifying report to third party without consent", refs := [⟨UsLaw.Usc.T15.«s2074», "c", some 2⟩], quote := "would not be available for disclosure to" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.12», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "accident or investigation reports", what := "exempt from Privacy Act correction requirement", exc := ["Executive Director allows exception"], refs := [⟨UsLaw.Usc.T5.«s552a», "d/2", some 55⟩], quote := "exempted from the requirement to correct or" },
-        { kind := .power, who := "Executive Director", what := "allow exceptions relating to amendments or additions", quote := "Exceptions from this paragraph, insofar as they" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.12», "b", some 5⟩, rules := [{ kind := .exemption, who := "Inspector General Investigative Files CPSC-6", what := "exempt from specified Privacy Act provisions and regulations", scope := "portions falling within 5 U.S.C. 552a(k)(2) and (k)(5)", refs := [⟨UsLaw.Usc.T5.«s552a», "k/2", some 121⟩, ⟨UsLaw.Usc.T5.«s552a», "k/5", some 124⟩, ⟨UsLaw.Usc.T5.«s552a», "c/3", some 51⟩, ⟨UsLaw.Usc.T5.«s552a», "d", some 53⟩, ⟨UsLaw.Usc.T5.«s552a», "e/1", some 64⟩, ⟨UsLaw.Usc.T5.«s552a», "e/4/G", some 78⟩, ⟨UsLaw.Usc.T5.«s552a», "e/4/H", some 79⟩, ⟨UsLaw.Usc.T5.«s552a», "e/4/I", some 80⟩], quote := "are exempt from 5 U.S.C. 552a(c)(3)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.12», "c", some 6⟩, rules := [{ kind := .exemption, who := "Enforcement and Litigation Files CPSC-7", what := "exempt from specified Privacy Act provisions and regulations", scope := "portions falling within 5 U.S.C. 552a(k)(2)", refs := [⟨UsLaw.Usc.T5.«s552a», "k/2", some 121⟩, ⟨UsLaw.Usc.T5.«s552a», "c/3", some 51⟩, ⟨UsLaw.Usc.T5.«s552a», "d", some 53⟩, ⟨UsLaw.Usc.T5.«s552a», "e/1", some 64⟩, ⟨UsLaw.Usc.T5.«s552a», "e/4/G", some 78⟩, ⟨UsLaw.Usc.T5.«s552a», "e/4/H", some 79⟩, ⟨UsLaw.Usc.T5.«s552a», "e/4/I", some 80⟩], quote := "are exempt from 5 U.S.C. 552a(c)(3)" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1014_2 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1014.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Individual", what := "citizen of United States or lawful permanent resident", quote := "Individual means a person who is" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Privacy Act", what := "Privacy Act of 1974, Public Law 93-579", quote := "Privacy Act means the Privacy Act" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Record", what := "any item of personal information relating to individual", quote := "Record means any item of personal" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Statistical record", what := "record maintained solely for statistical research or reporting", quote := "Statistical record means a record in" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.2», "e", some 4⟩, rules := [{ kind := .definition, who := "System of records", what := "group of records retrievable by individual identifier", quote := "System of records or records systems" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Maintain", what := "collection, use, storage, and dissemination of information", quote := "Maintain includes the collection, use, storage" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1014_3 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1014.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.3», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "request whether named record system contains individual's record", quote := "Any individual may request the Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.3», "b", some 1⟩, rules := [{ kind := .right, who := "individual", what := "request assistance identifying system maintaining individual's record", quote := "may request assistance by mail or" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.3», "c", some 2⟩, rules := [{ kind := .right, who := "employee or former employee", what := "request review or copy of own personnel record", quote := "Commission officer or employee or former" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.3», "d", some 3⟩, rules := [{ kind := .duty, who := "individual requesting record", what := "furnish specified descriptive information and identification proof", refs := [⟨UsLaw.Cfr.T16.«s1014.4», "", none⟩, ⟨UsLaw.Cfr.T16.«s1014.3», "d/1", some 4⟩, ⟨UsLaw.Cfr.T16.«s1014.3», "d/2", some 5⟩, ⟨UsLaw.Cfr.T16.«s1014.3», "d/3", some 6⟩, ⟨UsLaw.Cfr.T16.«s1014.3», "d/4", some 7⟩, ⟨UsLaw.Cfr.T16.«s1014.3», "d/5", some 8⟩], quote := "furnish the following information to the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.3», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.3», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.3», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.3», "d/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.3», "d/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.3», "e", some 9⟩, rules := [{ kind := .permission, who := "individual", what := "be accompanied by chosen persons during record inspection", refs := [⟨UsLaw.Cfr.T16.«s1014.3», "e", some 9⟩], quote := "may be accompanied by other persons" },
-        { kind := .duty, who := "individual inspecting records", what := "sign statement authorizing disclosure in companion's presence", quote := "individual shall sign a written statement" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.3», "f", some 10⟩, rules := [{ kind := .permission, who := "individual", what := "authorize agent to receive record disclosure or mailing", refs := [⟨UsLaw.Cfr.T16.«s1014.3», "f", some 10⟩, ⟨UsLaw.Cfr.T16.«s1014.4», "c", some 2⟩], quote := "may authorize that person to act" },
-        { kind := .duty, who := "individual authorizing agent", what := "provide signed, notarized written authorization", quote := "authorization shall be in writing, signed" },
-        { kind := .duty, who := "agent requesting record", what := "submit written authorization and proof of identity", refs := [⟨UsLaw.Cfr.T16.«s1014.4», "c", some 2⟩], quote := "agent requesting the review or copy" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.3», "g", some 11⟩, rules := [{ kind := .power, who := "parent or legal guardian", what := "act on behalf of minor or incompetent individual", refs := [⟨UsLaw.Cfr.T16.«s1014.4», "c", some 2⟩], quote := "may act on behalf of that" },
-        { kind := .duty, who := "parent or guardian", what := "present evidence of status and proof of identity", refs := [⟨UsLaw.Cfr.T16.«s1014.4», "c", some 2⟩], quote := "shall present suitable evidence of parentage" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.3», "h", some 12⟩, rules := [{ kind := .right, who := "individual", what := "request accounting of disclosures of individual's record", exc := ["law enforcement disclosures under 5 USC 552a(b)(7)"], refs := [⟨UsLaw.Usc.T5.«s552a», "b/7", some 39⟩], quote := "may request an accounting of all" },
-        { kind := .effect, who := "request for accounting", what := "treated as request for disclosure of records", quote := "shall be treated as a request" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1014_4 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1014.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.4», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.4», "a", some 0⟩, rules := [{ kind := .procedure, who := "individual requesting in person", what := "establish identity by photo document or two nonphoto items", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "i/3", some 115⟩], quote := "establish his or her identity by" },
-        { kind := .permission, who := "individual lacking identity documents", what := "submit written statement affirming identity under false-statement penalties", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "i/3", some 115⟩], quote := "may provide a written statement affirming" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.4», "b", some 1⟩, rules := [{ kind := .duty, who := "individual requesting by mail", what := "include signed, notarized statement of identity proof appearance", quote := "shall include a statement signed by" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.4», "c", some 2⟩, rules := [{ kind := .duty, who := "agent, parent, or guardian", what := "establish represented person's identity and documentation of authority", refs := [⟨UsLaw.Cfr.T16.«s1014.4», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1014.4», "b", some 1⟩], quote := "Requests made by an agent, parent" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.4», "d", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "request individual submit additional proof of identity", cond := ["Commission determines identity proof is inadequate"], quote := "may request the individual to submit" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1014_5 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1014.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Office of the Secretary or Director of Resource Utilization", what := "promptly forward request to system manager", when := "upon submission of proof of identity", quote := "promptly forward the request to the system manager" },
-        { kind := .duty, who := "system manager", what := "allow review or copy or mail copy of record", quote := "promptly allow the individual to see" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission official", what := "send notice of denial stating reasons and appeal right", cond := ["system manager determines requested records are exempt"], refs := [⟨UsLaw.Cfr.T16.«s1014.8», "", none⟩], quote := "a notice of denial shall be sent" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1014_6 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1014.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.6», "a", some 0⟩, rules := [{ kind := .right, who := "individual who reviewed own record", what := "request Executive Director to correct or amend record", quote := "may request the Executive Director to correct" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.6», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.6», "b/1", some 2⟩, rules := [{ kind := .duty, who := "requester", what := "provide name of individual requesting correction or amendment", quote := "The name of the individual requesting" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.6», "b/2", some 3⟩, rules := [{ kind := .duty, who := "requester", what := "provide name or description of system of records", quote := "The name or other description of the system" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.6», "b/3", some 4⟩, rules := [{ kind := .duty, who := "requester", what := "provide location of record to extent known", quote := "The location of that record in the system" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.6», "b/4", some 5⟩, rules := [{ kind := .duty, who := "requester", what := "provide copy of record or description of record", quote := "A copy of the record sought to be" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.6», "b/5", some 6⟩, rules := [{ kind := .duty, who := "requester", what := "provide statement of material that should be corrected", quote := "A statement of the material in the record" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.6», "b/6", some 7⟩, rules := [{ kind := .duty, who := "requester", what := "provide statement of specific wording of correction sought", quote := "A statement of the specific wording of the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.6», "b/7", some 8⟩, rules := [{ kind := .duty, who := "requester", what := "provide statement of basis and substantiating material", quote := "A statement of the basis for the requested" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1014_7 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1014.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.7», "a", some 0⟩, rules := [{ kind := .duty, who := "responsible Commission official", what := "acknowledge receipt and inform if further information required", when := "not later than 10 working days after receipt", refs := [⟨UsLaw.Cfr.T16.«s1014.6», "", none⟩], quote := "shall acknowledge receipt of the request and inform" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.7», "b", some 1⟩, rules := [{ kind := .duty, who := "responsible Commission official", what := "promptly review request and correct, amend, or refuse", refs := [⟨UsLaw.Cfr.T16.«s1014.8», "", none⟩], quote := "will promptly review the request and either make" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.7», "c", some 2⟩, rules := [{ kind := .duty, who := "responsible Commission official", what := "make correction or amendment if correcting inaccurate record", quote := "will make each requested correction or amendment" },
-        { kind := .duty, who := "responsible Commission official", what := "furnish copy of corrected record to requester", quote := "A copy of each corrected or amended record" },
-        { kind := .duty, who := "responsible Commission official", what := "notify all previous recipients of correction and substance", cond := ["accounting of disclosure has been kept"], quote := "all previous recipients of the record shall" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1014_8 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1014.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.8», "a", some 0⟩, rules := [{ kind := .right, who := "individual denied access, correction, or amendment", what := "appeal decision within 30 working days to Chairman", when := "within 30 working days", quote := "may appeal that decision within 30 working" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.8», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.8», "b/1", some 2⟩, rules := [{ kind := .duty, who := "appellant", what := "name individual making appeal", quote := "Name the individual making the appeal" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.8», "b/2", some 3⟩, rules := [{ kind := .duty, who := "appellant", what := "identify record to which access or correction sought", quote := "Identify the record to which access is sought" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.8», "b/3", some 4⟩, rules := [{ kind := .duty, who := "appellant", what := "name or describe record system containing record", quote := "Name or describe the record system in which" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.8», "b/4", some 5⟩, rules := [{ kind := .duty, who := "appellant", what := "contain short statement describing correction or amendment", quote := "Contain a short statement describing the correction" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.8», "b/5", some 6⟩, rules := [{ kind := .duty, who := "appellant", what := "state name and location of official who denied request", quote := "State the name and location of the Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.8», "b/6", some 7⟩, rules := [{ kind := .duty, who := "appellant", what := "state date of initial denial", quote := "State the date of the initial denial" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.8», "c", some 8⟩, rules := [{ kind := .duty, who := "Chairman", what := "complete appeal review and make final decision", exc := ["Chairman extends 30-day period for good cause"], when := "not later than 30 working days after receipt", quote := "Chairman shall complete a review of the appeal" },
-        { kind := .power, who := "Chairman", what := "extend 30-day decision period", cond := ["good cause shown"], quote := "Chairman of the Commission may extend the 30-day" },
-        { kind := .duty, who := "Chairman", what := "promptly notify individual that extension has been made", cond := ["Chairman extends period"], quote := "promptly notify the individual requesting the review" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.8», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.8», "d/1", some 10⟩, rules := [{ kind := .duty, who := "Chairman", what := "send written notice containing decision and reasons", cond := ["Chairman refuses to amend or grant access"], quote := "send a written notice to the requester containing" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.8», "d/2", some 11⟩, rules := [{ kind := .duty, who := "Chairman", what := "include notice of right to institute civil action", cond := ["Chairman refuses to amend or grant access"], quote := "The right of the requester to institute" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.8», "d/3", some 12⟩, rules := [{ kind := .duty, who := "Chairman", what := "include notice of right to file statement of disagreement", cond := ["Chairman refuses to amend or grant access"], quote := "The right of the requester to file" },
-        { kind := .duty, who := "Commission official", what := "file statement of disagreement and mark record", cond := ["requester files statement of disagreement"], quote := "A copy of the statement of disagreement shall" },
-        { kind := .duty, who := "system manager", what := "make statement of disagreement available to prior and subsequent recipients", cond := ["requester files statement of disagreement"], quote := "system manager shall make the statement of disagreement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1014_9 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1014.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.9», "a", some 0⟩, rules := [{ kind := .duty, who := "person or agency seeking another individual's records", what := "submit request under 16 CFR part 1015 subpart A", exc := ["Commission officer or employee needing records for duty"], quote := "shall submit a request in accordance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1014.9», "b", some 1⟩, rules := [{ kind := .procedure, who := "Commission", what := "determine disclosure propriety under FOIA and 16 CFR 1015", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "determination of whether or not the requested disclosure" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1015_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1015.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.1», "a", some 0⟩, rules := [{ kind := .definition, who := "official records", what := "all documentary material maintained by Commission in any format", quote := "Official records of the Consumer Product Safety" },
-        { kind := .procedure, who := "Commission", what := "furnish official records under FOIA as prescribed herein", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "shall be furnished to the public as" },
-        { kind := .procedure, who := "Commission", what := "process individual request for own records under Privacy and FOIA", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩, ⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "will be processed under the Privacy Act" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.1», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "make available records not exempt from disclosure", quote := "All records or portions of records not" },
-        { kind := .duty, who := "Commission", what := "make exemptible records available", exc := ["disclosure prohibited", "foreseeable harm", "or exempted by statute"], refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩, ⟨UsLaw.Usc.T5.«s552», "b/3", some 122⟩, ⟨UsLaw.Cfr.T16.«s1015.15», "b", some 1⟩], quote := "Records which may be exempted from disclosure" },
-        { kind := .duty, who := "Commission", what := "take reasonable steps to segregate and release nonexempt information", cond := ["full disclosure of requested record not possible"], quote := "take reasonable steps necessary to segregate and" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.1», "c", some 2⟩, rules := [{ kind := .establishment, who := "Chief Freedom of Information Officer", what := "Assistant General Counsel, Division of the Secretariat", refs := [⟨UsLaw.Usc.T5.«s552», "j", some 214⟩], quote := "Assistant General Counsel, Office of the General" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.1», "d", some 3⟩, rules := [{ kind := .establishment, who := "FOIA appeals authority", what := "General Counsel designated for FOIA appeals", quote := "The General Counsel is the designated authority" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1015_11 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1015.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.11», "a", some 0⟩, rules := [{ kind := .permission, who := "Commission", what := "disclose trade secrets to consultants and contractors", scope := "work for Commission", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "Commission may disclose information which it" },
-        { kind := .duty, who := "consultants and contractors", what := "comply with employee disclosure restrictions", quote := "Such persons are subject to the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.11», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Commission", what := "disclose trade secrets to advisory committees or other governments", exc := ["required in advisory business or permitted by CPSA 29(f)"], refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "Commission is prohibited from disclosing information" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1015_12 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1015.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.12», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "disclose records to Congress upon committee chair or ranking request", scope := "committee business and jurisdiction", quote := "All records of the Commission shall" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.12», "b", some 1⟩, rules := [{ kind := .duty, who := "individual member of Congress", what := "comply with rules applicable to general public", cond := ["request is for personal use or constituent"], quote := "shall be subject to the same" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1015_15 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1015.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.15», "a", some 0⟩, rules := [{ kind := .purpose, who := "CPSC", what := "inform on withholdable records and exemption request procedures", quote := "regulations of this subpart provide information" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.15», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Commission", what := "withhold identifiable record requested under part", exc := ["exempt under 5 U.S.C. 552(b)"], refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "No identifiable record requested in accordance" },
-        { kind := .duty, who := "Commission", what := "disclose records authorized to be withheld", exc := ["foreseeable harm disclosure prohibited or exempt under (b)(3)"], refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩, ⟨UsLaw.Usc.T5.«s552», "b/3", some 122⟩], quote := "Commission will make available, to the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.15», "c", some 2⟩, rules := [{ kind := .effect, who := "agency draft documents", what := "subject to release upon request marked to indicate tentative nature", quote := "Draft documents that are agency records" },
-        { kind := .effect, who := "unacted completed staff briefing packages", what := "subject to release upon request marked as unacted", quote := "staff briefing packages, which have been" },
-        { kind := .duty, who := "Secretariat", what := "make releasable briefing packages publicly inspectable electronically", when := "promptly after transmittal to Commissioners", scope := "https://www.cpsc.gov", quote := "will be made available for public" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.15», "d", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "interpret 5 U.S.C. 552(b) under law applicable at consideration", refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "exemptions contained in 5 U.S.C." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1015_18 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1015.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.18», "a", some 0⟩, rules := [{ kind := .duty, who := "submitter", what := "request confidential treatment or indicate submission within 10 days", when := "submitting information after notice", refs := [⟨UsLaw.Cfr.T16.«s1015.18», "a", some 0⟩], quote := "must accompany the submission with a request" },
-        { kind := .effect, who := "submitter", what := "failure to request considered acknowledgment of no exempt status", when := "failure within prescribed time limit", quote := "failure to make a request within the prescribed" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.18», "b", some 1⟩, rules := [{ kind := .duty, who := "prior submitter", what := "submit request for exemption within 5 working days", when := "within 5 days of notice receipt", quote := "must submit a request that the information" },
-        { kind := .effect, who := "prior submitter", what := "failure to request considered acknowledgment of no exempt status", when := "failure within prescribed time limit", quote := "failure to make a request within the prescribed" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.18», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.18», "c/1", some 3⟩, rules := [{ kind := .duty, who := "requester", what := "specifically identify exact portions claimed to be confidential", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "Specifically identify the exact portion(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.18», "c/2", some 4⟩, rules := [{ kind := .duty, who := "requester", what := "state whether claimed info has ever been released", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "State whether the information claimed to be confidential" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.18», "c/3", some 5⟩, rules := [{ kind := .duty, who := "requester", what := "state whether info is commonly known or ascertainable", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "State whether the information so specified is commonly" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.18», "c/4", some 6⟩, rules := [{ kind := .duty, who := "requester", what := "state how release would likely cause substantial competitive harm", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "State how release of the information so specified" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.18», "c/5", some 7⟩, rules := [{ kind := .duty, who := "requester", what := "state whether submitter is authorized to make confidentiality claims", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "State whether the submitter is authorized to make" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.18», "d", some 8⟩, rules := [{ kind := .prohibition, who := "Commission", what := "not maintain material received with exemption request in public file", quote := "shall not be maintained in a public file" },
-        { kind := .duty, who := "Commission", what := "supply list of claimed exempt material to records requester", cond := ["material claimed exempt from disclosure"], quote := "requester will be supplied with a list" },
-        { kind := .duty, who := "Commission", what := "make available portions found not exempt as soon as possible", quote := "those portions found not to be exempt will" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.18», "e", some 9⟩, rules := [{ kind := .prohibition, who := "any person", what := "should not request exemption without good faith intent to assist", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "No request for exemption from disclosure under 5 U.S.C. 552(b)(4)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1015_19 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1015.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.19», "a", some 0⟩, rules := [{ kind := .effect, who := "Commission", what := "generally will not decide exemption until request for production made", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "generally will not decide whether material received" },
-        { kind := .procedure, who := "Commission", what := "base determination on most authoritative judicial interpretations available", quote := "determination will be based on the most authoritative" },
-        { kind := .duty, who := "Commission", what := "disclose reasonably segregable portion after deleting exempt portions", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "Any reasonably segregable portion of a record will" },
-        { kind := .duty, who := "Commission", what := "give requester brief description of information found exempt", quote := "requester will be given a brief description" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.19», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "notify submitter in writing and give 10 days for relief", cond := ["material found to be disclosable"], refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "person submitting the material will be notified" },
-        { kind := .prohibition, who := "Commission", what := "never return material to the person submitting it", quote := "In no event, however, will the material" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1015_2 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1015.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.2», "a", some 0⟩, rules := [{ kind := .duty, who := "CPSC", what := "maintain required public inspection materials in reference room", refs := [⟨UsLaw.Usc.T5.«s552», "a/2", some 7⟩, ⟨UsLaw.Usc.T5.«s552», "a/5", some 62⟩], quote := "will maintain in a public reference room" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.2», "b", some 1⟩, rules := [{ kind := .duty, who := "CPSC", what := "maintain electronic reading room on internet", refs := [⟨UsLaw.Usc.T5.«s552», "a/2", some 7⟩], quote := "will maintain an electronic reading room on" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.2», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.2», "c/1", some 3⟩, rules := [{ kind := .duty, who := "CPSC", what := "make released records publicly inspectable in electronic format", refs := [⟨UsLaw.Usc.T5.«s552», "a/3", some 19⟩], quote := "Have been released to any person under" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.2», "c/2", some 4⟩, rules := [{ kind := .duty, who := "CPSC", what := "make frequently requested subject records inspectable in electronic format", quote := "likely to become the subject of subsequent" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.2», "c/3", some 5⟩, rules := [{ kind := .duty, who := "CPSC", what := "make records requested three or more times inspectable electronically", quote := "Have been requested three or more times" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.1», "a", some 0⟩, rules := [{ kind := .effect, who := "lead-containing paint", what := "is banned hazardous product under CPSA sections 8 and 9", amt := "> 0.009 percent lead", refs := [⟨UsLaw.Usc.T15.«s2057», "", none⟩, ⟨UsLaw.Usc.T15.«s2058», "", none⟩], quote := "declared to be banned hazardous products" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "toys and children's articles", what := "bearing lead-containing paint are banned hazardous products", refs := [⟨UsLaw.Cfr.T16.«s1303.1», "a", some 0⟩], quote := "Toys and other articles intended for" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.1», "a/2", some 2⟩, rules := [{ kind := .effect, who := "furniture articles", what := "for consumer use bearing lead-containing paint are banned", refs := [⟨UsLaw.Cfr.T16.«s1303.1», "a", some 0⟩], quote := "Furniture articles for consumer use that" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.1», "b", some 3⟩, rules := [{ kind := .effect, who := "covered products", what := "ban applies to defined consumer products manufactured after specified date", when := "after February 27, 1978", refs := [⟨UsLaw.Cfr.T16.«s1303.1», "a", some 0⟩], quote := "manufactured after February 27, 1978" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.1», "c", some 4⟩, rules := [{ kind := .purpose, who := "CPSC", what := "find unreasonable risk of lead poisoning in children from lead paint", quote := "unreasonable risk of lead poisoning in" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.1», "d", some 5⟩, rules := [{ kind := .effect, who := "rule", what := "is considered regulation promulgated under FHSA section 2(q)", refs := [⟨UsLaw.Usc.T15.«s1261», "q", some 32⟩], quote := "considered a regulation of the Commission" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1015_20 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1015.20»,
+noncomputable def c_s1303_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1303.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.20», "a", some 0⟩, rules := [{ kind := .right, who := "public", what := "access accident or investigation reports under subpart A", exc := ["subject to FOIA exemptions", "identifying injured person or treater"], refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "are available to the public under the procedures" },
-        { kind := .duty, who := "Commission", what := "delete portions identifying injured person or treating person", quote := "portions identifying any injured person or any person" },
-        { kind := .duty, who := "Commission", what := "offer to obtain written consent to disclose without deleting identity", cond := ["requested with specific accident details", "not requested by injured person"], quote := "Commission will offer to obtain the written consent" },
-        { kind := .effect, who := "Commission", what := "deletion or refusal without consent not considered records denial", quote := "No deletion of identifying portions of such reports" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.20», "b", some 1⟩, rules := [{ kind := .right, who := "public", what := "access research and demonstration reports under subpart A", quote := "are available to the public under the procedures" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.2», "a", some 0⟩, rules := [{ kind := .effect, who := "definitions", what := "section 3 CPSA definitions apply to this part 1303", refs := [⟨UsLaw.Usc.T15.«s2052», "", none⟩], quote := "definitions in section 3 of the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.2», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Paint and other similar surface-coating materials", what := "fluid or material changing to solid film when applied", quote := "means a fluid, semi-fluid, or" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.2», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Lead-containing paint", what := "surface-coating material exceeding specified lead content by weight", amt := "> 0.009 percent lead", quote := "means paint or other similar surface" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.2», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Toys and other articles intended for use by children", what := "articles intended to be entrusted to or used by children", quote := "means those toys and other articles" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.2», "b/4", some 5⟩, rules := [{ kind := .definition, who := "Furniture article", what := "movable article used to support people/things or functional/decorative items", quote := "means those movable articles" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1015_3 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1015.3»,
+noncomputable def c_s1303_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1303.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "requester", what := "submit written request addressed to Chief FOIA Officer", quote := "shall be in writing addressed to the" },
-        { kind := .effect, who := "written request for covered records", what := "deemed request for records pursuant to FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "deemed to be a request for records" },
-        { kind := .effect, who := "oral request for records", what := "not considered request pursuant to FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "An oral request for records will not" },
-        { kind := .duty, who := "Commission", what := "respond to oral requests as promptly as restraints permit", quote := "Responses to oral requests for records shall" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.3», "b", some 1⟩, rules := [{ kind := .duty, who := "requester", what := "reasonably describe records requested", quote := "must reasonably describe the records requested" },
-        { kind := .duty, who := "Commission personnel", what := "make reasonable effort to assist identifying requested records", quote := "Every reasonable effort shall be made by" },
-        { kind := .permission, who := "requester", what := "contact FOIA contact or Public Liaison for assistance", when := "before submitting request", quote := "requesters may contact the Commission's FOIA" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.3», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "state burden and extend opportunity to confer to reduce", cond := ["request unduly burdens Commission operations"], quote := "the response shall so state and shall" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.3», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretariat or delegate of Chief FOIA Officer", what := "notify requester if record cannot be located or destroyed", quote := "the requester shall be so notified by" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.3», "e", some 4⟩, rules := [{ kind := .power, who := "Chief FOIA Officer or delegate", what := "determine appropriate processing track upon receipt of request", quote := "will determine which track is appropriate for" },
-        { kind := .permission, who := "Chief FOIA Officer or delegate", what := "provide requester opportunity to limit request for faster track", quote := "provide such requesters the opportunity to limit" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "place signal word Warning and specified statement on main label panel", scope := "products under paragraph (b)", refs := [⟨UsLaw.Cfr.T16.«s1303.3», "b", some 6⟩], quote := "bear on the main panel of" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.3», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "place specified additional caution statements on label", scope := "products under paragraph (b)", refs := [⟨UsLaw.Cfr.T16.«s1303.3», "b", some 6⟩], quote := "bear on their label the following" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.3», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "add cross-reference statement on main panel", cond := ["paragraph (a)(2)(i) statement on other panel"], scope := "products under paragraph (b)", refs := [⟨UsLaw.Cfr.T16.«s1303.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T16.«s1303.3», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T16.«s1303.3», "b", some 6⟩], quote := "shall contain the following additional statement" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.3», "a/3", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure placement, conspicuousness, and contrast comply with 16 CFR 1500.121", scope := "products under paragraph (b)", refs := [⟨UsLaw.Cfr.T16.«s1500.121», "", none⟩, ⟨UsLaw.Cfr.T16.«s1303.3», "b", some 6⟩], quote := "comply with the requirements of the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.3», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.3», "b/1", some 7⟩, rules := [{ kind := .exemption, who := "agricultural and industrial equipment refinish coatings", what := "exempt from ban if compliant with paragraph (a) labeling", cond := ["complies with paragraph (a) requirements"], refs := [⟨UsLaw.Cfr.T16.«s1303.3», "a", some 0⟩], quote := "Agricultural and industrial equipment refinish coatings" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.3», "b/2", some 8⟩, rules := [{ kind := .exemption, who := "industrial and commercial maintenance coatings", what := "exempt from ban if compliant with paragraph (a) labeling", cond := ["complies with paragraph (a) requirements"], refs := [⟨UsLaw.Cfr.T16.«s1303.3», "a", some 0⟩], quote := "Industrial (and commercial) building and equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.3», "b/3", some 9⟩, rules := [{ kind := .exemption, who := "graphic art coatings", what := "exempt from ban if compliant with paragraph (a) labeling", cond := ["complies with paragraph (a) requirements"], refs := [⟨UsLaw.Cfr.T16.«s1303.3», "a", some 0⟩], quote := "Graphic art coatings (i.e., products" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.3», "b/4", some 10⟩, rules := [{ kind := .exemption, who := "touchup coatings", what := "exempt from ban if compliant with paragraph (a) labeling", cond := ["complies with paragraph (a) requirements"], refs := [⟨UsLaw.Cfr.T16.«s1303.3», "a", some 0⟩], quote := "Touchup coatings for agricultural equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.3», "b/5", some 11⟩, rules := [{ kind := .exemption, who := "catalyzed coatings for powered model aircraft", what := "exempt from ban if compliant with paragraph (a) labeling", cond := ["complies with paragraph (a) requirements"], refs := [⟨UsLaw.Cfr.T16.«s1303.3», "a", some 0⟩], quote := "Catalyzed coatings marketed solely for use" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.3», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.3», "c/1", some 13⟩, rules := [{ kind := .exemption, who := "furniture mirrors with lead backing paint", what := "exempt from ban without cautionary labeling requirement", quote := "Mirrors which are part of furniture" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.3», "c/2", some 14⟩, rules := [{ kind := .exemption, who := "artists' paints and related materials", what := "exempt from ban without cautionary labeling requirement", quote := "Artists' paints and related materials" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.3», "c/3", some 15⟩, rules := [{ kind := .exemption, who := "non-children's metal furniture with factory lead coatings", what := "exempt from ban without cautionary labeling requirement", quote := "Metal furniture articles (but not metal" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s1015_4 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1015.4»,
+noncomputable def c_s1303_4 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1303.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.4», "", none⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer", what := "bear ultimate responsibility for responding to record requests", quote := "The ultimate responsibility for responding to requests" },
-        { kind := .power, who := "Chief FOIA Officer or delegate", what := "respond directly or forward request to other CPSC office", quote := "can respond directly, or forward the request" },
-        { kind := .procedure, who := "Chief FOIA Officer", what := "make response in form set forth in § 1015.7(d)", refs := [⟨UsLaw.Cfr.T16.«s1015.7», "d", some 3⟩], quote := "response shall be in the form set" },
-        { kind := .power, who := "requester and General Counsel or delegate", what := "take action specified in § 1015.7(e)", cond := ["FOIA Office makes no response within 20 days"], refs := [⟨UsLaw.Cfr.T16.«s1015.7», "e", some 4⟩], quote := "can take the action specified in §" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.4», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.4», "a", some 0⟩, rules := [{ kind := .effect, who := "lead-containing paint", what := "is banned hazardous product", exc := ["exempted by § 1303.3"], when := "manufactured after February 27, 1978", refs := [⟨UsLaw.Cfr.T16.«s1303.2», "", none⟩, ⟨UsLaw.Cfr.T16.«s1303.3», "", none⟩], quote := "Paint and other similar surface-coating materials" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.4», "b", some 1⟩, rules := [{ kind := .effect, who := "toys and children's articles with lead-containing paint", what := "are banned hazardous products", exc := ["exempted by § 1303.3"], when := "manufactured after February 27, 1978", refs := [⟨UsLaw.Cfr.T16.«s1303.2», "", none⟩, ⟨UsLaw.Cfr.T16.«s1303.3», "", none⟩], quote := "Toys and other articles intended for" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.4», "c", some 2⟩, rules := [{ kind := .effect, who := "furniture articles with lead-containing paint", what := "are banned hazardous products", exc := ["exempted by § 1303.3"], when := "manufactured after February 27, 1978", refs := [⟨UsLaw.Cfr.T16.«s1303.2», "", none⟩, ⟨UsLaw.Cfr.T16.«s1303.3», "", none⟩], quote := "Furniture articles that bear “lead-containing paint.”" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1303_5 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1303.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Commission", what := "finds lead poisoning in children is risk designed to eliminate", quote := "Commission finds that the risk" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Commission", what := "notes lead is cumulative toxic heavy metal with three stages", quote := "Lead is a cumulative toxic" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Commission", what := "notes children with pica are of special concern", quote := "children with pica are of special" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Commission", what := "notes NEISS does not reflect chronic lead paint poisoning hazards", quote := "NEISS reporting, therefore, does not" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "a/5", some 5⟩, rules := [{ kind := .purpose, who := "Commission", what := "notes estimates of children with elevated body lead burdens", quote := "estimated in 1971 that 400,000" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "b/1", some 7⟩, rules := [{ kind := .purpose, who := "Commission", what := "notes products banned are listed in § 1303.4", refs := [⟨UsLaw.Cfr.T16.«s1303.4», "", none⟩], quote := "products banned by this rule are" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "b/2", some 8⟩, rules := [{ kind := .purpose, who := "Commission", what := "describes paint coatings potentially subject to rule", quote := "term paint comprises a variety" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "b/3", some 9⟩, rules := [{ kind := .purpose, who := "Commission", what := "notes toys and children's articles are subject to rule", quote := "products commonly known as toys" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "b/4", some 10⟩, rules := [{ kind := .purpose, who := "Commission", what := "describes furniture articles subject to and excluded from rule", quote := "furniture articles are certain movable" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "c/1", some 12⟩, rules := [{ kind := .purpose, who := "Commission", what := "finds public need for paint with lead over 0.06% limited", refs := [⟨UsLaw.Cfr.T16.«s1303.3», "", none⟩], quote := "need of the public for paint" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "c/2", some 13⟩, rules := [{ kind := .purpose, who := "Commission", what := "finds effects on cost, utility, and availability will be small", quote := "effects of this rule on the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "c/2/i", some 14⟩, rules := [{ kind := .purpose, who := "Commission", what := "estimates added consumer costs for affected paints under ten cents", quote := "added costs to the consumer" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "c/2/ii", some 15⟩, rules := [{ kind := .purpose, who := "Commission", what := "finds utility effects on water-based paints negligible and notes driers", quote := "reducing the amount of allowable lead" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "c/2/iii", some 16⟩, rules := [{ kind := .purpose, who := "Commission", what := "finds substitutes available and availability of water-based paints unaffected", quote := "Substitutes at comparable prices are" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "d/1", some 18⟩, rules := [{ kind := .purpose, who := "Commission", what := "finds no alternatives causing less disruption consistent with safety", quote := "found none that would cause less" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "d/2", some 19⟩, rules := [{ kind := .purpose, who := "Commission", what := "estimates minor adverse effect on individual firms", quote := "relatively minor adverse effect on individual" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "d/3", some 20⟩, rules := [{ kind := .purpose, who := "Commission", what := "finds competition will not be adversely affected", quote := "competition will not be adversely affected" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "d/4", some 21⟩, rules := [{ kind := .purpose, who := "Commission", what := "outlines impacts on paint and children's product manufacturers", refs := [⟨UsLaw.Cfr.T16.«s1500.17», "a/6", some 8⟩], quote := "reduction of the permissible level" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1303.5», "e", some 22⟩, rules := [{ kind := .purpose, who := "Commission", what := "finds rule reasonably necessary to reduce unreasonable risk", refs := [⟨UsLaw.Cfr.T16.«s1303.4», "", none⟩], quote := "reasonably necessary to eliminate or reduce" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s1304_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1304.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.1», "a", some 0⟩, rules := [{ kind := .effect, who := "consumer patching compound", what := "is banned hazardous product", cond := ["contains intentionally-added respirable freeform asbestos", "fibers can become airborne under foreseeable use"], refs := [⟨UsLaw.Usc.T15.«s2057», "", none⟩, ⟨UsLaw.Usc.T15.«s2058», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "Consumer Product Safety Commission", what := "finds patching compounds distributed in commerce present unreasonable risk", refs := [⟨UsLaw.Cfr.T16.«s1304.3», "", none⟩, ⟨UsLaw.Cfr.T16.«s1304.4», "", none⟩], quote := "Commission has found that (1) these" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.1», "c", some 2⟩, rules := [{ kind := .effect, who := "patching compound", what := "is subject to ban if sale or consumer use facilitated", exc := ["labeled, marketed, and sold solely for industrial use"], quote := "If the sale or use of" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1304_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1304.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.2», "", none⟩, rules := [{ kind := .purpose, who := "Consumer Product Safety Commission", what := "state purpose to ban consumer patching compounds containing asbestos", quote := "purpose of this rule is to" }] }],
     worded := [none] }
 
-noncomputable def c_s1015_5 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1015.5»,
+noncomputable def c_s1304_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1304.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer", what := "respond to written requests for records", when := "within 20 working days", quote := "shall respond to all written requests" },
-        { kind := .procedure, who := "Office of the General Counsel, Division of the Secretariat", what := "date-stamp mail request the same day received", quote := "shall date-stamp the request the same day" },
-        { kind := .procedure, who := "Chief FOIA Officer", what := "start time limit when mail request received and stamped", quote := "run at the time a request" },
-        { kind := .procedure, who := "Chief FOIA Officer", what := "start time limit when electronic request received during hours", when := "8 a.m. to 4:30 p.m. EST", quote := "begin to run at the time" },
-        { kind := .procedure, who := "Chief FOIA Officer", what := "start time limit when working hours resume for off-hours", quote := "begin to run when working hours resume" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "b/1", some 2⟩, rules := [{ kind := .power, who := "Chief FOIA Officer or General Counsel", what := "extend time for responding up to 10 working days", cond := ["need to search separate field facilities"], amt := "10 working days", refs := [⟨UsLaw.Cfr.T16.«s1015.5», "b", some 1⟩], quote := "can be extended by the Chief" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "b/2", some 3⟩, rules := [{ kind := .power, who := "Chief FOIA Officer or General Counsel", what := "extend time for responding up to 10 working days", cond := ["voluminous separate records demanded"], amt := "10 working days", refs := [⟨UsLaw.Cfr.T16.«s1015.5», "b", some 1⟩], quote := "can be extended by the Chief" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "b/3", some 4⟩, rules := [{ kind := .power, who := "Chief FOIA Officer or General Counsel", what := "extend time for responding up to 10 working days", cond := ["need to consult another agency or components"], amt := "10 working days", refs := [⟨UsLaw.Cfr.T16.«s1015.5», "b", some 1⟩], quote := "can be extended by the Chief" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "c", some 5⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer or General Counsel", what := "accompany extension with written notice stating reasons and expected time", quote := "Any extension of time must be accompanied" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "d/1", some 7⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer or General Counsel", what := "notify requester and offer opportunity to limit scope", cond := ["extension greater than 10 working days needed"], amt := "10 working days", refs := [⟨UsLaw.Cfr.T16.«s1015.5», "b", some 1⟩], quote := "notify the requester, and give the requester" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "d/2", some 8⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer or General Counsel", what := "notify requester and offer opportunity to arrange alternative timeframe", cond := ["extension greater than 10 working days needed"], amt := "10 working days", refs := [⟨UsLaw.Cfr.T16.«s1015.5», "b", some 1⟩], quote := "Arrange with the Chief FOIA Officer" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "e", some 9⟩, rules := [{ kind := .duty, who := "Commission", what := "make available FOIA Public Liaison", cond := ["extension greater than 10 working days needed"], amt := "10 working days", quote := "Commission shall make available its FOIA" },
-        { kind := .duty, who := "Commission", what := "notify requesters in writing of OGIS dispute resolution availability", cond := ["extension greater than 10 working days needed"], amt := "10 working days", refs := [⟨UsLaw.Cfr.T16.«s1015.5», "e", some 9⟩], quote := "Commission will also notify requesters in" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "f", some 10⟩, rules := [{ kind := .power, who := "Chief FOIA Officer", what := "aggregate and process requests as single request", cond := ["requests actually constitute single request involving related matters"], refs := [⟨UsLaw.Cfr.T16.«s1015.5», "b", some 1⟩], quote := "may aggregate and process as a single" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "g", some 11⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer", what := "provide expedited processing of requests", cond := ["requester requests expedited processing and demonstrates compelling need"], quote := "will provide expedited processing of requests" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "g/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "g/1/i", some 13⟩, rules := [{ kind := .definition, who := "compelling need", what := "failure to obtain records could pose imminent life-safety threat", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "g/1/ii", some 14⟩, rules := [{ kind := .definition, who := "compelling need", what := "information disseminator urgency to inform public of Federal activity", quote := "urgency to inform the public concerning" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "g/2", some 15⟩, rules := [{ kind := .duty, who := "requester", what := "include certified statement setting forth basis for compelling need", refs := [⟨UsLaw.Cfr.T16.«s1015.3», "a", some 0⟩], quote := "Requesters for expedited processing must include" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "g/3", some 16⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer", what := "determine and notify requester within 10 calendar days", when := "within 10 calendar days of receipt", amt := "10 calendar days", quote := "determine whether to grant a request" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "g/4", some 17⟩, rules := [{ kind := .right, who := "requester", what := "appeal denial of expedited processing to General Counsel", refs := [⟨UsLaw.Cfr.T16.«s1015.7», "", none⟩], quote := "Denials of requests for expedited processing may" },
-        { kind := .duty, who := "General Counsel", what := "determine expeditiously any expedited processing appeal", quote := "General Counsel will determine expeditiously any" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "g/5", some 18⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer", what := "process responsive documents as soon as practicable", cond := ["expedited processing is granted"], quote := "will process, as soon as is" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.5», "h", some 19⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer", what := "notify requesters whose requests will be delayed under Section 6", refs := [⟨UsLaw.Usc.T15.«s2055», "", none⟩, ⟨UsLaw.Cfr.T16.«s1015.5», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1015.5», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1015.5», "c", some 5⟩, ⟨UsLaw.Cfr.T16.«s1015.5», "d", some 6⟩], quote := "will notify requesters whose requests will" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1015_6 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1015.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer", what := "supply copy or notice of public electronic inspection", cond := ["requested record identified and available for disclosure"], quote := "requester shall be supplied with a copy" },
-        { kind := .duty, who := "Chief FOIA Officer", what := "advise requester in writing of applicable fees", cond := ["payment of fees is required"], refs := [⟨UsLaw.Cfr.T16.«s1015.9», "", none⟩], quote := "advised by the Chief FOIA Officer" },
-        { kind := .duty, who := "Chief FOIA Officer", what := "notify requester of right to seek FOIA Liaison assistance", cond := ["record available for disclosure"], quote := "requester will be notified of the right" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.6», "b", some 1⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer", what := "provide written, dated, signed denial response", cond := ["denying or partially denying written record request"], refs := [⟨UsLaw.Cfr.T16.«s1015.6», "b/1", some 2⟩, ⟨UsLaw.Cfr.T16.«s1015.6», "b/2", some 3⟩, ⟨UsLaw.Cfr.T16.«s1015.6», "b/3", some 4⟩, ⟨UsLaw.Cfr.T16.«s1015.6», "b/4", some 5⟩, ⟨UsLaw.Cfr.T16.«s1015.6», "b/5", some 6⟩], quote := "response denying or partially denying a written" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.6», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer", what := "include identity of each person responsible for denial", refs := [⟨UsLaw.Cfr.T16.«s1015.6», "b", some 1⟩], quote := "identity of each person responsible for" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.6», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer", what := "include FOIA exemption reference and brief explanation", refs := [⟨UsLaw.Cfr.T16.«s1015.6», "b", some 1⟩], quote := "reference to the specific exemption or exemptions" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.6», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer", what := "include volume estimate and indicate deleted information amount", exc := ["doing so would harm exemption-protected interest"], refs := [⟨UsLaw.Cfr.T16.«s1015.6», "b", some 1⟩, ⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "estimation of the volume of requested material" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.6», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer", what := "include statement that denial can be appealed within 90 days", amt := "90 calendar days", refs := [⟨UsLaw.Cfr.T16.«s1015.6», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1015.1», "d", some 3⟩], quote := "statement that the denial can be appealed" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.6», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer", what := "include statement of right to seek dispute resolution services", refs := [⟨UsLaw.Cfr.T16.«s1015.6», "b", some 1⟩], quote := "statement that the requester has the right" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.6», "c", some 7⟩, rules := [{ kind := .right, who := "requester", what := "consider administrative remedies exhausted and seek judicial relief", cond := ["no response made within 20 working days"], amt := "20 working days", refs := [⟨UsLaw.Usc.T5.«s552», "a/4/B", some 47⟩], quote := "requester can consider his or her administrative" },
-        { kind := .permission, who := "Chief FOIA Officer", what := "ask requester to forego judicial relief until response made", refs := [⟨UsLaw.Usc.T5.«s552», "a/4/B", some 47⟩], quote := "may ask the requester to forego" },
-        { kind := .duty, who := "Chief FOIA Officer", what := "inform requester of delay reason, expected date, and judicial review", cond := ["asking requester to forego judicial relief"], refs := [⟨UsLaw.Usc.T5.«s552», "a/4/B", some 47⟩], quote := "Chief FOIA Officer or delegate of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1015_7 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1015.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.7», "a", some 0⟩, rules := [{ kind := .right, who := "requester", what := "appeal denial to General Counsel within 90 calendar days", when := "within 90 calendar days after denial", amt := "90 calendar days", quote := "requester can, within 90 calendar days" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.7», "b", some 1⟩, rules := [{ kind := .duty, who := "General Counsel", what := "act upon appeal within 20 working days of receipt", when := "within 20 working days of receipt", amt := "20 working days", quote := "General Counsel will act upon an appeal" },
-        { kind := .procedure, who := "Division of the Secretariat", what := "date-stamp mail appeal same day received", quote := "Division of the Secretariat will date-stamp" },
-        { kind := .procedure, who := "General Counsel", what := "start time limit when mail appeal received and date-stamped", quote := "run at the time an appeal" },
-        { kind := .procedure, who := "General Counsel", what := "start time limit when electronic appeal received during working hours", when := "8 a.m. to 4:30 p.m. EST", quote := "run at the time the appeal" },
-        { kind := .procedure, who := "General Counsel", what := "start time limit when working hours resume for off-hours", quote := "begin to run when working hours resume" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.7», "c", some 2⟩, rules := [{ kind := .duty, who := "General Counsel", what := "issue decision granting or denying appeal in whole or part", quote := "General Counsel will issue a decision" },
-        { kind := .duty, who := "General Counsel", what := "inform requester and submitter if appeal granted", refs := [⟨UsLaw.Cfr.T16.«s1015.6», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1015.18», "b", some 1⟩], quote := "General Counsel will inform the requester" },
-        { kind := .duty, who := "Chief FOIA Officer", what := "provide records in accordance with General Counsel decision", cond := ["appeal granted in whole or in part"], quote := "Chief FOIA Officer will provide the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.7», "d", some 3⟩, rules := [{ kind := .power, who := "General Counsel", what := "grant or deny appeals and disclose exempt records", refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "General Counsel shall have the authority" },
-        { kind := .power, who := "General Counsel", what := "refer appeal to Chairman for determination", cond := ["unusual or difficult cases"], quote := "refer an appeal to the Chairman" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.7», "e", some 4⟩, rules := [{ kind := .duty, who := "General Counsel", what := "issue written signed decision constituting final agency action", quote := "General Counsel's decision on appeal shall" },
-        { kind := .duty, who := "General Counsel", what := "include exemption relied on and explanation in denial", cond := ["denial in whole or in part"], quote := "denial in whole or in part of" },
-        { kind := .duty, who := "General Counsel", what := "inform requester of right to seek dispute resolution services", quote := "decision will inform the requester of the" },
-        { kind := .duty, who := "General Counsel", what := "inform requester of right to seek judicial review in district court", cond := ["denial in whole or in part"], refs := [⟨UsLaw.Usc.T5.«s552», "a/4/B", some 47⟩], quote := "also inform the requester of his/her" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.7», "f", some 5⟩, rules := [{ kind := .right, who := "requester", what := "consider remedies exhausted and seek judicial relief", cond := ["no response within 20 working days"], amt := "20 working days", quote := "requester may consider his/her administrative remedies" },
-        { kind := .duty, who := "General Counsel", what := "inform requester of delay reason, expected date, and judicial review", when := "no response made within applicable time limit", refs := [⟨UsLaw.Usc.T5.«s552», "a/4/B", some 47⟩], quote := "General Counsel shall inform the requester" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.7», "g", some 6⟩, rules := [{ kind := .duty, who := "Office of the General Counsel, Division of the Secretariat", what := "maintain copies of appeals and actions in public file", quote := "maintained in a public file by the" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.3», "a", some 0⟩, rules := [{ kind := .effect, who := "part 1304", what := "incorporates definitions in section 3 of Consumer Product Safety Act", refs := [⟨UsLaw.Usc.T15.«s2052», "", none⟩], quote := "definitions in section 3 of the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.3», "b", some 1⟩, rules := [{ kind := .definition, who := "asbestos", what := "group of named mineral fibers composed of hydrated silicates", quote := "Asbestos means a group of mineral" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.3», "c", some 2⟩, rules := [{ kind := .definition, who := "free-form asbestos", what := "asbestos not bound or locked-in or readily becoming airborne", quote := "Free-form asbestos is that which is" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.3», "d", some 3⟩, rules := [{ kind := .definition, who := "patching compounds", what := "mixtures of talc, clays, or similar materials with binder", quote := "Patching compounds are mixtures of talc" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.3», "e", some 4⟩, rules := [{ kind := .definition, who := "consumer patching compounds", what := "patching compounds produced or distributed for personal use of consumers", quote := "Consumer patching compounds are those that" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.3», "f", some 5⟩, rules := [{ kind := .definition, who := "intentionally-added asbestos", what := "asbestos added deliberately or contained from knowingly using raw material", quote := "Intentionally-added asbestos is asbestos which is" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.3», "g", some 6⟩, rules := [{ kind := .definition, who := "initial introduction into commerce", what := "shipment by manufacturer from facility to distributor, retailer, or user", quote := "Initial introduction into commerce occurs when" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s1015_9 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1015.9»,
+noncomputable def c_s1304_4 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1304.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "a", some 0⟩, rules := [{ kind := .duty, who := "CPSC", what := "provide routine information at no charge", quote := "CPSC will provide, at no charge" },
-        { kind := .duty, who := "Chief FOIA Officer or delegate", what := "determine and levy fees in accordance with section", quote := "shall determine and levy fees" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "b", some 1⟩, rules := [{ kind := .duty, who := "fee payer", what := "pay fees to United States Treasury", quote := "Fees shall be paid to the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "c/1", some 3⟩, rules := [{ kind := .definition, who := "direct costs", what := "agency expenditures actually incurred searching duplicating reviewing documents", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "c", some 2⟩], quote := "Direct costs means those expenditures" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "c/2", some 4⟩, rules := [{ kind := .definition, who := "search", what := "time spent looking for material responsive to request", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "c", some 2⟩], quote := "Search includes all time spent" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "c/3", some 5⟩, rules := [{ kind := .definition, who := "duplication", what := "process of making copy of document", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "c", some 2⟩], quote := "Duplication refers to the process" },
-        { kind := .duty, who := "Commission", what := "honor requester preference for format readily reproducible", quote := "Commission will honor the requester's preference" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "c/4", some 6⟩, rules := [{ kind := .definition, who := "review", what := "examining commercial use documents to determine withholdings", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "c", some 2⟩], quote := "Review refers to the process" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "c/5", some 7⟩, rules := [{ kind := .definition, who := "commercial use request", what := "request seeking info furthering commercial trade profit interests", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "c", some 2⟩], quote := "Commercial use request refers to" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "c/6", some 8⟩, rules := [{ kind := .definition, who := "educational institution", what := "entity organized and operated exclusively for educational purposes", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "c", some 2⟩], quote := "Educational institution refers to an" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "c/7", some 9⟩, rules := [{ kind := .definition, who := "non-commercial scientific institution", what := "entity organized operated exclusively for scientific research", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "c", some 2⟩], quote := "Non-commercial scientific institution refers to" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "c/8", some 10⟩, rules := [{ kind := .definition, who := "representative of the news media", what := "person or entity gathering and distributing distinct work", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "c", some 2⟩], quote := "Representative of the news media refers" },
-        { kind := .definition, who := "news", what := "information about current events or of public interest", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "c", some 2⟩], quote := "term “news” means information that" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "d", some 11⟩, rules := [{ kind := .permission, who := "CPSC", what := "charge commercial requests for duplication search and review", quote := "commercial use request may incur charges" },
-        { kind := .permission, who := "CPSC", what := "charge educational scientific or news requests only duplication", quote := "following requests may incur charges only" },
-        { kind := .permission, who := "CPSC", what := "charge any other request for duplication and search", quote := "Any other request may incur charges" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "e", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "e/1/i", some 14⟩, rules := [{ kind := .effect, who := "duplication fee", what := "manual photocopies cost 15 cents per page", amt := "$0.15 per page", quote := "Manual photocopies: $0.15 per page." }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "e/1/ii", some 15⟩, rules := [{ kind := .effect, who := "duplication fee", what := "computer printouts cost 15 cents per page", amt := "$0.15 per page", quote := "photocopier machine: $0.15 per page." }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "e/1/iii", some 16⟩, rules := [{ kind := .effect, who := "duplication fee", what := "media duplications charged on direct-cost basis", quote := "media duplications: Direct-cost basis." }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "e/1/iv", some 17⟩, rules := [{ kind := .exemption, who := "requester", what := "duplication fee for electronic format or fully redacted pages", quote := "no duplication fee for producing records" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "e/1/v", some 18⟩, rules := [{ kind := .right, who := "requester", what := "receive records in any readily reproducible format", quote := "Requesters can request and be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "e/1/vi", some 19⟩, rules := [{ kind := .duty, who := "requester", what := "pay direct costs of scanning paper-only records", cond := ["scanning needed to provide electronic format"], quote := "requester must pay the direct costs" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "e/2", some 20⟩, rules := [{ kind := .effect, who := "search fee", what := "search fees assessed on quarter-hour basis", quote := "Fees for searches are assessed on" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "e/2/i", some 21⟩, rules := [{ kind := .effect, who := "manual search fee", what := "rate of average grade GS 14/7 plus 16%", amt := "16%", quote := "calculated using the basic hourly pay" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "e/2/ii", some 22⟩, rules := [{ kind := .effect, who := "computer search fee", what := "rate of average grade GS 12/4 plus 16%", amt := "16%", quote := "calculated using the basic hourly pay" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "e/3", some 23⟩, rules := [{ kind := .effect, who := "review fee", what := "rate of GS 12/9 plus 16% quarter-hour", amt := "16%", quote := "calculated using the basic hourly pay" },
-        { kind := .prohibition, who := "CPSC", what := "charge review fees to non-commercial requesters", quote := "will only be charged to commercial" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "e/4", some 24⟩, rules := [{ kind := .duty, who := "FOIA Office", what := "charge direct cost of mailing requested materials", cond := ["requester wants or volume requires special handling"], quote := "FOIA Office will charge the direct" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "e/5/i", some 26⟩, rules := [{ kind := .effect, who := "special media reproduction fee", what := "direct-cost basis", quote := "other similar media: Direct-cost basis." }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "e/5/ii", some 27⟩, rules := [{ kind := .effect, who := "other service fee", what := "direct-cost basis", quote := "Any other service: Direct-cost basis." }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "f", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "f/1", some 29⟩, rules := [{ kind := .duty, who := "FOIA Office", what := "notify requester of actual or estimated fees", cond := ["fees determined or estimated exceed $25"], exc := ["requester indicated willingness to pay anticipated fees"], amt := "$25", quote := "FOIA Office shall promptly notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "f/2", some 30⟩, rules := [{ kind := .duty, who := "FOIA Office", what := "toll processing until written fee commitment or designation", cond := ["notice of fees in excess of $25"], amt := "$25", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "g/2", some 37⟩], quote := "FOIA Office shall toll processing of" },
-        { kind := .exemption, who := "CPSC", what := "accept payment in installments", quote := "CPSC is not required to accept" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "f/3", some 31⟩, rules := [{ kind := .duty, who := "FOIA Office", what := "toll processing and notify requester of excess fees", cond := ["estimated total fee exceeds committed designated amount"], refs := [⟨UsLaw.Cfr.T16.«s1015.5», "", none⟩], quote := "toll processing of the request and" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "f/4", some 32⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer", what := "make available FOIA Public Liaison to assist requesters", quote := "Chief FOIA Officer shall make available" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "f/5", some 33⟩, rules := [{ kind := .duty, who := "FOIA Office", what := "close request and notify requester", cond := ["requester fails to commit or designate within deadline"], when := "within 30 working days from notice", quote := "request shall be closed. The FOIA" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "f/6", some 34⟩, rules := [{ kind := .right, who := "requester", what := "appeal adverse fee determination to General Counsel", refs := [⟨UsLaw.Cfr.T16.«s1015.7», "", none⟩], quote := "can be appealed by the requester" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/1", some 36⟩, rules := [{ kind := .other, who := "CPSC", what := "categorizes requesters into commercial educational/scientific/news and all other", quote := "There are three categories of requesters:" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/i", some 38⟩, rules := [{ kind := .effect, who := "commercial request fee", what := "full fees apply", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "g/2", some 37⟩], quote := "Full fees shall apply to commercial-use" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/ii", some 39⟩, rules := [{ kind := .exemption, who := "educational scientific news or other requester", what := "first 100 pages of duplication free", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "g/2", some 37⟩], quote := "first 100 pages of duplication shall" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/iii", some 40⟩, rules := [{ kind := .exemption, who := "all other requester", what := "first 2 hours of search time free", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "g/2", some 37⟩], quote := "first 2 hours of search time" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/iv", some 41⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer or designee", what := "waive or reduce fees for public interest disclosures", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "g/2", some 37⟩], quote := "shall waive or reduce fees whenever" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/v", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/v/A", some 43⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer or designee", what := "consider whether subject concerns Government operations or activities", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "g/2/iv", some 41⟩], quote := "shall consider the following factors:" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/v/B", some 44⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer or designee", what := "consider informative value to understanding of Government operations", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "g/2/iv", some 41⟩], quote := "Whether the disclosure is likely to" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/v/C", some 45⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer or designee", what := "consider contribution to public understanding", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "g/2/iv", some 41⟩], quote := "Whether disclosure of the requested information" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/v/D", some 46⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer or designee", what := "consider significance of contribution to public understanding", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "g/2/iv", some 41⟩], quote := "Whether the disclosure is likely to" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/v/E", some 47⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer or designee", what := "consider existence and magnitude of requester commercial interest", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "g/2/iv", some 41⟩], quote := "Whether the requester has a commercial" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/v/F", some 48⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer or designee", what := "consider whether commercial interest outweighs public interest", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "g/2/iv", some 41⟩], quote := "Whether the magnitude of the identified" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/vi", some 49⟩, rules := [{ kind := .prohibition, who := "FOIA Office", what := "charge search or qualifying duplication fees upon missed deadline", exc := ["statutory or unusual/exceptional exceptions apply"], refs := [⟨UsLaw.Cfr.T16.«s1015.5», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1015.5», "g/3", some 16⟩, ⟨UsLaw.Cfr.T16.«s1015.7», "b", some 1⟩, ⟨UsLaw.Usc.T5.«s552», "a/6", some 63⟩, ⟨UsLaw.Usc.T5.«s552», "a/4/A/viii/II", some 43⟩], quote := "Search fees shall not be charged" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/vi/A", some 50⟩, rules := [{ kind := .effect, who := "FOIA Office", what := "failure to comply with time limit excused 10 days", cond := ["unusual circumstances apply and timely notice given"], when := "10 additional working days", refs := [⟨UsLaw.Cfr.T16.«s1015.5», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1015.5», "c", some 5⟩, ⟨UsLaw.Cfr.T16.«s1015.7», "f", some 5⟩, ⟨UsLaw.Cfr.T16.«s1015.5», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1015.5», "g/3", some 16⟩, ⟨UsLaw.Cfr.T16.«s1015.7», "b", some 1⟩, ⟨UsLaw.Usc.T5.«s552», "a/6", some 63⟩], quote := "failure to comply with the time" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/vi/B", some 51⟩, rules := [{ kind := .effect, who := "FOIA Office", what := "deadline excused for page-heavy unusual circumstances", cond := ["over 5000 pages timely notice and limit discussion"], refs := [⟨UsLaw.Cfr.T16.«s1015.5», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1015.5», "c", some 5⟩, ⟨UsLaw.Cfr.T16.«s1015.5», "e", some 9⟩], quote := "unusual circumstances,” as defined in § 1015.5(b)," }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/vi/C", some 52⟩, rules := [{ kind := .effect, who := "FOIA Office", what := "deadline failure excused for court-ordered duration", cond := ["court determines exceptional circumstances exist"], refs := [⟨UsLaw.Usc.T5.«s552», "a/6/C", some 82⟩, ⟨UsLaw.Cfr.T16.«s1015.5», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1015.5», "g/3", some 16⟩, ⟨UsLaw.Cfr.T16.«s1015.7», "b", some 1⟩, ⟨UsLaw.Usc.T5.«s552», "a/6", some 63⟩], quote := "shall be excused for the length" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/vii", some 53⟩, rules := [{ kind := .exemption, who := "requester", what := "fees if total fee is $25 or less", amt := "$25", quote := "No fee will be charged when" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "g/2/viii", some 54⟩, rules := [{ kind := .right, who := "requester", what := "appeal fee waiver or reduction determination", refs := [⟨UsLaw.Cfr.T16.«s1015.7», "", none⟩], quote := "may be appealed by the requester" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "h", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "h/1", some 56⟩, rules := [{ kind := .duty, who := "CPSC", what := "charge interest on billed amounts from day 31", when := "starting 31st day following bill receipt", refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "Interest will be charged on amounts" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "h/2", some 57⟩, rules := [{ kind := .permission, who := "CPSC", what := "charge search fees when no documents located or withheld", quote := "Search fees may be charged, even" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "h/3", some 58⟩, rules := [{ kind := .permission, who := "FOIA Office", what := "aggregate requests to evade fees", quote := "FOIA Office may aggregate requests, for" },
-        { kind := .prohibition, who := "FOIA Office", what := "aggregate multiple requests on unrelated subjects from one requester", quote := "shall not aggregate multiple requests on" },
-        { kind := .prohibition, who := "FOIA Office", what := "require advance payment", exc := ["total exceeds $250 or past failure to pay"], refs := [⟨UsLaw.Cfr.T16.«s1015.9», "h/3", some 58⟩], quote := "shall not require a requester to" },
-        { kind := .permission, who := "FOIA Office", what := "require advance payment of anticipated fee", cond := ["fee exceeds $250 and no payment history"], amt := "> $250", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "h/3", some 58⟩], quote := "may require the requester to make" },
-        { kind := .permission, who := "FOIA Office", what := "require payment of past owed and advance fees", cond := ["requester failed to pay fee within 30 days"], when := "within 30 calendar days of billing", refs := [⟨UsLaw.Cfr.T16.«s1015.9», "h/3", some 58⟩], quote := "may notify the requester that the" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1015.9», "h/4", some 60⟩, rules := [{ kind := .duty, who := "FOIA Office", what := "toll processing until advance payment made", refs := [⟨UsLaw.Cfr.T16.«s1015.5», "", none⟩], quote := "will toll the processing of the" },
-        { kind := .duty, who := "FOIA Office", what := "close request and notify requester upon nonpayment", cond := ["advance payment not made within 30 calendar days"], when := "within 30 calendar days from notice", quote := "notify the requester that the request" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 60] }
-
-noncomputable def c_s1016_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1016.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1016.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Commission", what := "make official records available to private litigants fully", quote := "The Commission's policy is to make official" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1016.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "Commission", what := "conserve employee time and avoid private litigation participation", quote := "Commission's policy and responsibility is to conserve" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1016_2 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1016.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1016.2», "", none⟩, rules := [{ kind := .definition, who := "Private litigation", what := "legal proceeding not involving US government or agency as party", quote := "Private litigation refers to any legal proceeding which" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.4», "", none⟩, rules := [{ kind := .effect, who := "consumer patching compound", what := "is banned hazardous product", cond := ["contains intentionally-added respirable free-form asbestos"], when := "after January 16, 1978 if manufactured then; after June 11, 1978 for all", quote := "consumer patching compounds containing intentionally-added, respirable" }] }],
     worded := [none] }
 
-noncomputable def c_s1016_3 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1016.3»,
+noncomputable def c_s1304_5 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1304.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1016.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "make identifiable records available to private litigants under law", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T15.«s2055», "", none⟩, ⟨UsLaw.Usc.T15.«s2074», "c", some 2⟩], quote := "Identifiable information and records in the Commission's possession" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1016.3», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Commission", what := "certify authenticity of copies of Commission records", quote := "Secretary of the Commission shall certify the authenticity" },
-        { kind := .duty, who := "requester", what := "make certification requests in writing with records included", quote := "Requests must be in writing and must include" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1016.3», "c", some 2⟩, rules := [{ kind := .procedure, who := "Office of the Secretary", what := "handle subpoena duces tecum with General Counsel", quote := "Any subpoena duces tecum served on a" },
-        { kind := .duty, who := "General Counsel", what := "take steps with DOJ to quash subpoenas or seek orders", when := "necessary to prevent improper disclosure", quote := "General Counsel will take steps, in conjunction" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.5», "a", some 0⟩, rules := [{ kind := .purpose, who := "Commission", what := "finds consumer patching compounds with free-form asbestos present cancer risk", quote := "Commission finds that the risk of" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.5», "b", some 1⟩, rules := [{ kind := .purpose, who := "Commission", what := "identifies drywall spackling and joint compounds as products subject", refs := [⟨UsLaw.Cfr.T16.«s1304.3», "d", some 3⟩, ⟨UsLaw.Cfr.T16.«s1304.3», "e", some 4⟩, ⟨UsLaw.Cfr.T16.«s1304.3», "f", some 5⟩], quote := "Consumer patching compounds as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.5», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.5», "c/1", some 3⟩, rules := [{ kind := .purpose, who := "Commission", what := "assesses impact on utility and development of substitutes", quote := "elimination of asbestos from these products" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.5», "c/2", some 4⟩, rules := [{ kind := .purpose, who := "Commission", what := "assesses economic and labor cost impacts of asbestos ban", quote := "Asbestos-free patching compound formulations may" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.5», "c/3", some 5⟩, rules := [{ kind := .purpose, who := "Commission", what := "assesses availability of substitutes and effects on small producers", quote := "supply of asbestos substitutes, particularly attapulgite" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1304.5», "d", some 6⟩, rules := [{ kind := .purpose, who := "Commission", what := "finds no alternatives causing less disruption consistent with safety", quote := "none was found that would cause" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s1016_4 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1016.4»,
+noncomputable def c_s1305_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1305.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1016.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Commission employee", what := "not testify in official capacity without General Counsel authorization", quote := "No Commission employee shall testify in his or" },
-        { kind := .power, who := "Commission", what := "review General Counsel decision to authorize testimony", quote := "Commission may, in its discretion, review a" },
-        { kind := .duty, who := "General Counsel", what := "advise Commission of authorization on no-objection basis where time permits", quote := "General Counsel shall in such instances, where time" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1016.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission employee", what := "immediately notify General Counsel if served subpoena", when := "served with subpoena seeking private litigation testimony", quote := "he or she must immediately notify the Office" },
-        { kind := .duty, who := "Office of the General Counsel", what := "quash subpoena or direct employee to refuse to testify", quote := "Office of the General Counsel, in conjunction with" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1016.4», "c", some 2⟩, rules := [{ kind := .power, who := "General Counsel", what := "authorize testimony in private litigation if in Commission interests", refs := [⟨UsLaw.Cfr.T16.«s1016.4», "b", some 1⟩], quote := "he or she may authorize such testimony, notwithstanding" },
-        { kind := .power, who := "Commission", what := "review General Counsel decision to authorize testimony", quote := "Commission may, in its discretion, review a decision" },
-        { kind := .duty, who := "General Counsel", what := "advise Commission of authorization on no-objection basis where time permits", quote := "General Counsel shall in such instances, where time" },
-        { kind := .duty, who := "Commission employee", what := "minimize use of Commission resources in providing testimony", quote := "testimony must be provided in a way that" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1018_1 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1018.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "govern establishment, operation, and administration of advisory committees", quote := "This part contains the Consumer Product Safety" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1305.1», "", none⟩, rules := [{ kind := .effect, who := "artificial emberizing materials with respirable free-form asbestos", what := "banned hazardous products under CPSA sections 8 and 9", quote := "are banned hazardous products under sections 8" }] }],
     worded := [none] }
 
-noncomputable def c_s1018_11 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1018.11»,
+noncomputable def c_s1305_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1305.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.11», "a", some 0⟩, rules := [{ kind := .prohibition, who := "advisory committee", what := "not meet or act until charter filed with GSA Secretariat", refs := [⟨UsLaw.Cfr.T16.«s1018.11», "a", some 0⟩], quote := "No advisory committee shall meet or take any" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.11», "b", some 1⟩, rules := [{ kind := .duty, who := "Advisory Committee Management Officer", what := "prepare and file charters", quote := "Advisory Committee Management officer shall have responsibility for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1018_12 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1018.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.12», "", none⟩, rules := [{ kind := .establishment, who := "Toxicological Advisory Board", what := "established by Commission pursuant to FHSA section 20", refs := [⟨UsLaw.Usc.T15.«s1275», "", none⟩], quote := "Toxicological Advisory Board was established by the Commission" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1305.2», "", none⟩, rules := [{ kind := .purpose, who := "Consumer Product Safety Commission", what := "ban artificial emberizing materials containing respirable free-form asbestos", quote := "purpose of this rule is to ban" }] }],
     worded := [none] }
 
-noncomputable def c_s1018_13 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1018.13»,
+noncomputable def c_s1305_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1305.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.13», "a", some 0⟩, rules := [{ kind := .procedure, who := "Commission", what := "follow procedural requirements of FACA and OMB Circular A-63", quote := "Commission shall follow the procedural requirements of section" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.13», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Commission", what := "not establish non-statutory committee if functions effectively performed otherwise", quote := "non-statutory advisory committee shall not be established" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1018_14 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1018.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.14», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "utilize existing advisory committees to extent practicable", quote := "Commission shall utilize advisory committees already established by" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.14», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission officials", what := "follow part and Advisory Committee Act when utilizing committees", quote := "Commission officials shall follow the applicable provisions of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1018_15 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1018.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.15», "", none⟩, rules := [{ kind := .effect, who := "Toxicological Advisory Board", what := "composed of nine members appointed by Commission", refs := [⟨UsLaw.Usc.T15.«s1275», "", none⟩], quote := "shall be composed of nine members appointed by" },
-        { kind := .effect, who := "Toxicological Advisory Board", what := "members qualified in applicable fields, at least three from ABMT", quote := "at least three of the members of the" },
-        { kind := .duty, who := "Commission", what := "seek balanced membership representing consumers, government, and industry", quote := "Commission will seek a balanced membership, including individuals" }] }],
-    worded := [none] }
-
-noncomputable def c_s1018_16 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1018.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.16», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "issue public notice in Federal Register inviting applications", when := "new applicants required for advisory committee", quote := "public notice will be issued in the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.16», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "disclose all affiliations relating to product safety or committee", quote := "applicant for membership on an advisory committee shall" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.16», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Commission", what := "appoint Candidate Evaluation Panel from qualified staff", quote := "Secretary of the Commission shall, from time to" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.16», "d", some 3⟩, rules := [{ kind := .duty, who := "Candidate Evaluation Panel", what := "evaluate candidates and submit recommendations to Commissioners", quote := "Candidate Evaluation Panel, using selection criteria established" },
-        { kind := .power, who := "Commissioners", what := "make final selection for committee membership", quote := "Final selection for membership shall be made by" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.16», "e", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "fairly balance committee membership by geography, age, sex, and race", quote := "membership of each Commission Advisory Committee shall be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1018_17 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1018.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.17», "a", some 0⟩, rules := [{ kind := .duty, who := "Chairman", what := "appoint to advisory committees persons selected by Commissioners", quote := "Chairman shall appoint as members to advisory committees" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.17», "b", some 1⟩, rules := [{ kind := .effect, who := "advisory committee member", what := "term of appointment is two years unless specified otherwise", quote := "term of appointment to an advisory committee shall" },
-        { kind := .effect, who := "advisory committee member", what := "may serve for only one consecutive full term", quote := "member may serve for only one consecutive full" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.17», "c", some 2⟩, rules := [{ kind := .procedure, who := "Commission", what := "fill vacancy for unexpired term from applications on file", quote := "A vacancy that occurs during the term of" },
-        { kind := .permission, who := "Commission", what := "reappoint appointee to unexpired term for full two-year term", quote := "Appointees to such an unexpired term may be" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.17», "d", some 3⟩, rules := [{ kind := .effect, who := "Toxicological Advisory Board member", what := "appointed for three-year terms and may be reappointed once", refs := [⟨UsLaw.Cfr.T16.«s1018.17», "b", some 1⟩, ⟨UsLaw.Cfr.T16.«s1018.17», "c", some 2⟩], quote := "Toxicological Advisory Board shall be appointed for" },
-        { kind := .effect, who := "Toxicological Advisory Board member", what := "vacancy appointee serves only for remainder of term", quote := "serve only for the remainder of such term" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1305.3», "a", some 0⟩, rules := [{ kind := .effect, who := "CPSA section 3 definitions", what := "apply to this part 1305", refs := [⟨UsLaw.Usc.T15.«s2052», "", none⟩], quote := "definitions in section 3 of the Consumer" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1305.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Asbestos", what := "mineral fibers of hydrated silicates and elements listed", quote := "Asbestos means a group of mineral fibers" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1305.3», "c", some 2⟩, rules := [{ kind := .definition, who := "Free-form asbestos", what := "asbestos not bound or readily becoming airborne foreseeable use", quote := "Free-form asbestos is that which is" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1305.3», "d", some 3⟩, rules := [{ kind := .definition, who := "Emberizing materials", what := "asbestos-containing material placed under artificial logs or glued to logs", exc := ["synthetic logs consumed by flames", "electric logs lacking respirable asbestos"], quote := "Emberizing materials means an asbestos-containing material" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1018_2 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1018.2»,
+noncomputable def c_s1305_4 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1305.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Advisory Committee Act or Act", what := "Federal Advisory Committee Act", quote := "Advisory Committee Act or Act means the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.2», "b", some 1⟩, rules := [{ kind := .definition, who := "OMB Circular No. A-63", what := "Office of Management and Budget Circular No. A-63", quote := "OMB Circular No. A-63 means Office of" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Advisory Committee", what := "group established or used by Commission for advice", exc := ["composed wholly of full-time Federal officers or employees"], quote := "Advisory Committee means any committee, board, commission" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Statutory advisory committee", what := "advisory committee established or directed by Congress", quote := "Statutory advisory committee means an advisory committee established" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Non-statutory advisory committee", what := "advisory committee established by Commission", quote := "Non-statutory advisory committee means an advisory committee" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Ad hoc advisory committee", what := "non-continuing, non-statutory committee established for particular problem", quote := "Ad hoc advisory committee means a non-continuing, non-statutory" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Non-Commission established advisory committee", what := "advisory committee established by other entity and utilized by Commission", quote := "Non-Commission established advisory committee means an advisory" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.2», "h", some 7⟩, rules := [{ kind := .definition, who := "GSA Secretariat", what := "Committee Management Secretariat of General Services Administration", quote := "GSA Secretariat means the Committee Management Secretariat" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Chairman", what := "Chairman of Consumer Product Safety Commission", quote := "Chairman means the Chairman of the Consumer Product" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1018_21 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1018.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.21», "", none⟩, rules := [{ kind := .procedure, who := "advisory committees", what := "meet four times per year generally", quote := "Advisory committees shall, as a general rule, meet" },
-        { kind := .duty, who := "Toxicological Advisory Board", what := "meet not less than two times each year", quote := "Toxicological Advisory Board shall meet not less than" },
-        { kind := .prohibition, who := "advisory committee", what := "not hold meeting without advance approval", refs := [⟨UsLaw.Cfr.T16.«s1018.23», "a", some 0⟩], quote := "No advisory committee shall hold a meeting without" },
-        { kind := .duty, who := "Chairman or designated official", what := "notify Commission of proposed meeting date before approval", quote := "Chairman or Commission official shall notify the Commission" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1305.4», "", none⟩, rules := [{ kind := .effect, who := "artificial fireplace ash and embers with respirable free-form asbestos", what := "banned hazardous products", quote := "are banned hazardous products." }] }],
     worded := [none] }
 
-noncomputable def c_s1018_22 : Coverage :=
-  { sec := UsLaw.Cfr.T16.«s1018.22»,
+noncomputable def c_s1305_5 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1305.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.22», "a", some 0⟩, rules := [{ kind := .procedure, who := "Commission", what := "call meetings by written or oral notice to members", quote := "Meetings shall be called by written and/or oral" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.22», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "publish meeting notice in Federal Register at least 15 days prior", exc := ["emergency situations"], quote := "Notice of each advisory committee meeting shall be" },
-        { kind := .duty, who := "Commission", what := "make reasons for emergency exceptions part of meeting notice", when := "shorter notice provided in emergency", quote := "Reasons for such emergency exceptions shall be made" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.22», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.22», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "include official designation of committee in notice", quote := "official designation of the committee" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.22», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "include address and site of meeting in notice", quote := "address and site of the meeting" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.22», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Commission", what := "include time of meeting in notice", quote := "The time of the meeting" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.22», "c/4", some 6⟩, rules := [{ kind := .duty, who := "Commission", what := "include purpose and agenda summary in notice", quote := "purpose of the meeting, including where appropriate, a" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.22», "c/5", some 7⟩, rules := [{ kind := .duty, who := "Commission", what := "include extent of public attendance or participation in notice", quote := "Whether, or the extent to which, the public" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.22», "c/6", some 8⟩, rules := [{ kind := .duty, who := "Commission", what := "include explanation of filing written statements in notice", quote := "explanation of how any person who wishes to" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.22», "c/7", some 9⟩, rules := [{ kind := .duty, who := "Commission", what := "include procedure for public attendee oral statement or question", quote := "procedure by which a public attendee may present" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T16.«s1305.5», "a", some 0⟩, rules := [{ kind := .purpose, who := "Commission", what := "findings on degree and nature of risk of injury", quote := "Commission finds that the risk of injury" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1305.5», "b", some 1⟩, rules := [{ kind := .purpose, who := "Commission", what := "description of products subject to the ban", quote := "Products subject to the ban." }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1305.5», "c", some 2⟩, rules := [{ kind := .purpose, who := "Commission", what := "findings on public need, utility, cost, and availability", quote := "Need of the public for the products" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1305.5», "c/1", some 3⟩, rules := [{ kind := .purpose, who := "Commission", what := "findings on utility and asbestos substitutes", quote := "Utility. Manufacturers of artificial gas log" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1305.5», "c/2", some 4⟩, rules := [{ kind := .purpose, who := "Commission", what := "findings on cost impacts of the ban", amt := "under $25,000", quote := "Cost. No effect on the overall price" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1305.5», "c/3", some 5⟩, rules := [{ kind := .purpose, who := "Commission", what := "findings on availability of substitutes and products", quote := "Availability. The Commission believes that all" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1305.5», "d", some 6⟩, rules := [{ kind := .purpose, who := "Commission", what := "findings on minimizing adverse effects on competition and manufacturing", quote := "minimal disruption to the market for artificial" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def all : List Coverage := [c_s609_3, c_s609_4, c_s609_5, c_s609_6, c_s610_1, c_s611_1, c_s613_1, c_s614_1, c_s640_1, c_s640_2, c_s640_3, c_s640_4, c_s640_5, c_s640_6, c_s641_1, c_s642_1, c_s642_2, c_s642_3, c_s642_4, c_s660_1, c_s660_2, c_s660_3, c_s660_4, c_s680_1, c_s680_2, c_p681_app_Appendix_A_to_Part_681, c_p698_app_Appendix_A_to_Part_698, c_p698_app_Appendix_B_to_Part_698, c_p698_app_Appendix_C_to_Part_698, c_s1000_1, c_s1000_10, c_s1000_11, c_s1000_12, c_s1000_13, c_s1000_14, c_s1000_15, c_s1000_16, c_s1000_17, c_s1000_18, c_s1000_19, c_s1000_2, c_s1000_20, c_s1000_21, c_s1000_22, c_s1000_23, c_s1000_24, c_s1000_25, c_s1000_26, c_s1000_27, c_s1000_28, c_s1000_29, c_s1000_3, c_s1000_30, c_s1000_4, c_s1000_5, c_s1000_6, c_s1000_7, c_s1000_8, c_s1000_9, c_s1009_3, c_s1009_8, c_s1009_9, c_s1011_1, c_s1011_2, c_s1011_3, c_s1011_4, c_s1012_1, c_s1012_2, c_s1012_3, c_s1012_4, c_s1012_5, c_s1012_6, c_s1012_7, c_s1013_1, c_s1013_2, c_s1013_3, c_s1013_4, c_s1013_5, c_s1013_6, c_s1014_1, c_s1014_10, c_s1014_11, c_s1014_12, c_s1014_2, c_s1014_3, c_s1014_4, c_s1014_5, c_s1014_6, c_s1014_7, c_s1014_8, c_s1014_9, c_s1015_1, c_s1015_11, c_s1015_12, c_s1015_15, c_s1015_18, c_s1015_19, c_s1015_2, c_s1015_20, c_s1015_3, c_s1015_4, c_s1015_5, c_s1015_6, c_s1015_7, c_s1015_9, c_s1016_1, c_s1016_2, c_s1016_3, c_s1016_4, c_s1018_1, c_s1018_11, c_s1018_12, c_s1018_13, c_s1018_14, c_s1018_15, c_s1018_16, c_s1018_17, c_s1018_2, c_s1018_21, c_s1018_22]
+noncomputable def c_s1306_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1306.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.1», "a", some 0⟩, rules := [{ kind := .effect, who := "lawn darts described in § 1306.3", what := "banned hazardous products", refs := [⟨UsLaw.Cfr.T16.«s1306.3», "", none⟩], quote := "declares lawn darts, described in § 1306.3," }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.1», "b", some 1⟩, rules := [{ kind := .exemption, who := "lawn darts intended for use by children", what := "not covered by this ban but banned under FHSA", refs := [⟨UsLaw.Cfr.T16.«s1500.18», "a/4", some 4⟩], quote := "are not covered by this ban, but" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1306_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1306.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.2», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "prohibit sale of lawn darts presenting skull puncture risk", quote := "purpose of this rule is to prohibit" }] }],
+    worded := [none] }
+
+noncomputable def c_s1306_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1306.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.3», "", none⟩, rules := [{ kind := .effect, who := "Any lawn dart", what := "banned hazardous product", quote := "Any lawn dart is a banned hazardous" }] }],
+    worded := [none] }
+
+noncomputable def c_s1306_4 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1306.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.4», "a", some 0⟩, rules := [{ kind := .purpose, who := "Commission", what := "finds lawn darts present unreasonable risk of injury", quote := "Commission has found that lawn darts are" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.4», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "Commission", what := "findings on nature of skull puncture risk", quote := "risk that the Commission intends to address" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.4», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "Commission", what := "findings on injuries and deaths caused by lawn darts", quote := "elimination of lawn darts that can cause" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.4», "c/1", some 5⟩, rules := [{ kind := .definition, who := "lawn darts", what := "devices with elongated tips intended for outdoor ground impact", quote := "Lawn darts are devices with elongated tips" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.4», "c/2", some 6⟩, rules := [{ kind := .exemption, who := "arrows, horseshoes, and indoor vertical-target dart games", what := "excluded from definition of lawn darts", quote := "not intended to include arrows or horseshoes," }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.4», "d", some 7⟩, rules := [{ kind := .purpose, who := "Commission", what := "findings on public need, utility, cost, and availability", quote := "need of the public for lawn darts" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.4», "e/1", some 9⟩, rules := [{ kind := .purpose, who := "Commission", what := "findings on rejection of labeling and marketing limitations", quote := "Commission considered various labeling requirements and limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.4», "e/2", some 10⟩, rules := [{ kind := .purpose, who := "Commission", what := "findings on infeasibility of performance requirements", quote := "considered the possibility of performance requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.4», "f", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.4», "f/1", some 12⟩, rules := [{ kind := .purpose, who := "Commission", what := "find rule reasonably necessary to reduce unreasonable injury risk", quote := "rule, including its effective date, is" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.4», "f/2", some 13⟩, rules := [{ kind := .purpose, who := "Commission", what := "find issuance of rule is in public interest", quote := "issuance of the rule is in the" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.4», "f/3", some 14⟩, rules := [{ kind := .purpose, who := "Commission", what := "find no feasible standard adequately protects public", quote := "no feasible consumer product safety standard would" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.4», "f/4", some 15⟩, rules := [{ kind := .purpose, who := "Commission", what := "find benefits bear reasonable relationship to costs", quote := "benefits expected from this rule bear a" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.4», "f/5", some 16⟩, rules := [{ kind := .purpose, who := "Commission", what := "find rule imposes least burdensome requirement", quote := "rule imposes the least burdensome requirement which" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s1306_5 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1306.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1306.5», "", none⟩, rules := [{ kind := .effect, who := "rule", what := "applies to lawn darts in chain of distribution", when := "on or after December 19, 1988", quote := "rule is effective December 19, 1988" }] }],
+    worded := [none] }
+
+noncomputable def c_s1307_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1307.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1307.1», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not manufacture, sell, distribute, or import covered phthalate-containing toys or articles", refs := [⟨UsLaw.Cfr.T16.«s1307.3», "", none⟩], quote := "prohibits the manufacture for sale, offer for" }] }],
+    worded := [none] }
+
+noncomputable def c_s1307_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1307.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1307.2», "", none⟩, rules := [{ kind := .effect, who := "CPSA and CPSIA section 108(g) definitions", what := "apply to this part", refs := [⟨UsLaw.Usc.T15.«s2052», "a", some 0⟩], quote := "definitions of the Consumer Product Safety Act" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1307.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Children's toy", what := "consumer product designed or intended for child 12 or younger", quote := "Children's toy means a consumer product designed" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1307.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Child care article", what := "consumer product designed to facilitate sleep, feeding, sucking, or teething", quote := "Child care article means a consumer product" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1307_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1307.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1307.3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not manufacture, sell, distribute, or import covered articles containing specified phthalates", amt := "> 0.1 percent DEHP, DBP, BBP", scope := "United States", quote := "manufacture for sale, offer for sale, distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1307.3», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not manufacture, sell, distribute, or import covered articles containing specified phthalates", amt := "> 0.1 percent DINP, DIBP, DPENP, DHEXP, DCHP", scope := "United States", quote := "manufacture for sale, offer for sale, distribution in commerce, or importation into the United States of any children's toy or child care article that contains concentrations of more than 0.1 percent of diisononyl" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1307.3», "c", some 2⟩, rules := [{ kind := .effect, who := "restrictions in paragraphs (a) and (b)", what := "apply to plasticized and other phthalate-containing component parts", refs := [⟨UsLaw.Cfr.T16.«s1307.3», "a", some 0⟩, ⟨UsLaw.Cfr.T16.«s1307.3», "b", some 1⟩], quote := "restrictions stated in paragraphs (a) and (b)" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1308_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1308.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.1», "", none⟩, rules := [{ kind := .duty, who := "person", what := "comply with CPSA section 14(a)(2) third party testing requirements", exc := ["listed in § 1308.2"], refs := [⟨UsLaw.Usc.T15.«s2063», "a/2", some 4⟩, ⟨UsLaw.Cfr.T16.«s1308.2», "", none⟩], quote := "must comply with the third party testing" }] }],
+    worded := [none] }
+
+noncomputable def c_s1308_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1308.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a", some 0⟩, rules := [{ kind := .effect, who := "specified plastics with listed additives", what := "do not exceed phthalates content limits", quote := "plastics do not exceed the phthalates content" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/vi", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/vii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/viii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/ix", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/x", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/xi", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/xii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/xiii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/xiv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/xv", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/1/xvi", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/2/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/2/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/2/iii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/2/iv", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/2/v", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/2/vi", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/2/vii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/2/viii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/2/ix", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/2/x", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/2/xi", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/2/xii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/2/xiii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/2/xiv", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/3", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/3/i", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/3/ii", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/3/iii", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/3/iv", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/3/v", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/3/vi", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/3/vii", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/3/viii", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/3/ix", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/4", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/4/i", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/4/ii", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/4/iii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/4/iv", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/4/v", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/4/vi", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/4/vii", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/4/viii", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "a/4/ix", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "b", some 53⟩, rules := [{ kind := .exemption, who := "Accessible component parts made with plastics and additives listed in (a)", what := "not required to be third party tested", refs := [⟨UsLaw.Cfr.T16.«s1308.2», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s2063», "a/2", some 4⟩], quote := "are not required to be third party" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1308.2», "c", some 54⟩, rules := [{ kind := .duty, who := "person", what := "third party test accessible plasticized or phthalate-containing parts not in (a)", refs := [⟨UsLaw.Cfr.T16.«s1308.2», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s2063», "a/2", some 4⟩], quote := "are required to be third party tested" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54] }
+
+noncomputable def c_s1309_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1309.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1309.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "prohibit commercial acts regarding crib bumpers under 15 U.S.C. 2057e", refs := [⟨UsLaw.Cfr.T16.«s1309.2», "", none⟩, ⟨UsLaw.Usc.T15.«s2057e», "", none⟩], quote := "purpose of this rule is to prohibit" }] }],
+    worded := [none] }
+
+noncomputable def c_s1309_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1309.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1309.2», "", none⟩, rules := [{ kind := .definition, who := "Crib bumper", what := "material covering crib sides to prevent impacts or entrapment", exc := ["non-padded mesh crib liner"], refs := [⟨UsLaw.Cfr.T16.«s1309.2», "1", some 0⟩, ⟨UsLaw.Cfr.T16.«s1309.2», "2", some 1⟩, ⟨UsLaw.Cfr.T16.«s1309.2», "3", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1309.2», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1309.2», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s1309.2», "3", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1309_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1309.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1309.3», "", none⟩, rules := [{ kind := .effect, who := "Any crib bumper", what := "banned hazardous product under CPSA section 8", refs := [⟨UsLaw.Cfr.T16.«s1309.2», "", none⟩, ⟨UsLaw.Usc.T15.«s2057», "", none⟩], quote := "is a banned hazardous product under section" }] }],
+    worded := [none] }
+
+noncomputable def c_s1309_4 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1309.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1309.4», "", none⟩, rules := [{ kind := .effect, who := "rule", what := "effective September 13, 2023; statutory effective date November 12, 2022", when := "September 13, 2023", quote := "effective date of this rule is September" }] }],
+    worded := [none] }
+
+noncomputable def c_s1310_1 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1310.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1310.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "prohibit commercial acts regarding infant inclined sleepers under 15 U.S.C. 2057d", refs := [⟨UsLaw.Cfr.T16.«s1310.2», "", none⟩, ⟨UsLaw.Usc.T15.«s2057d», "", none⟩], quote := "purpose of this rule is to prohibit" }] }],
+    worded := [none] }
+
+noncomputable def c_s1310_2 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1310.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1310.2», "", none⟩, rules := [{ kind := .definition, who := "Inclined sleeper for infants", what := "product with sleep surface over ten degrees for infant under 1", quote := "Inclined sleeper for infants means a product" }] }],
+    worded := [none] }
+
+noncomputable def c_s1310_3 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1310.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1310.3», "", none⟩, rules := [{ kind := .effect, who := "Any inclined sleeper for infants", what := "banned hazardous product under CPSA section 8", refs := [⟨UsLaw.Cfr.T16.«s1310.2», "", none⟩, ⟨UsLaw.Usc.T15.«s2057», "", none⟩], quote := "is a banned hazardous product under section" }] }],
+    worded := [none] }
+
+noncomputable def c_s1310_4 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s1310.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s1310.4», "", none⟩, rules := [{ kind := .effect, who := "rule", what := "effective September 15, 2023; statutory effective date November 12, 2022", when := "September 15, 2023", quote := "effective date of this rule is September" }] }],
+    worded := [none] }
+
+noncomputable def c_s14_12 : Coverage :=
+  { sec := UsLaw.Cfr.T16.«s14.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T16.«s14.12», "a", some 0⟩, rules := [{ kind := .purpose, who := "Federal Trade Commission", what := "close investigation regarding invisible coding in marketing research", quote := "determined to close its industry-wide investigation" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s14.12», "b", some 1⟩, rules := [{ kind := .effect, who := "Federal Trade Commission", what := "deems deceptive promising anonymity while using secret codes identifying consumer", refs := [⟨UsLaw.Usc.T15.«s45», "", none⟩], quote := "unfair or deceptive act or practice, violative" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s14.12», "c", some 2⟩, rules := [{ kind := .purpose, who := "Federal Trade Commission", what := "will take enforcement action against secret coding causing substantial consumer injury", refs := [⟨UsLaw.Cfr.T16.«s14.12», "c/1", some 3⟩, ⟨UsLaw.Cfr.T16.«s14.12», "c/2", some 4⟩], quote := "take appropriate enforcement action should it discover" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s14.12», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T16.«s14.12», "c/2", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def all : List Coverage := [c_s1232_2, c_s1233_1, c_s1233_2, c_s1234_1, c_s1234_2, c_s1235_1, c_s1235_2, c_s1236_1, c_s1236_2, c_s1237_1, c_s1237_2, c_s1238_1, c_s1238_2, c_s1239_1, c_s1239_2, c_s1241_1, c_s1241_2, c_s1241_3, c_s1242_1, c_s1242_2, c_s1242_3, c_s1242_4, c_s1242_5, c_s1242_6, c_s1242_7, c_s1242_8, c_s1242_9, c_s1243_1, c_s1243_2, c_s1243_3, c_s1243_4, c_s1243_5, c_s1243_6, c_s1243_7, c_s1243_8, c_s1250_1, c_s1250_10, c_s1250_2, c_s1250_4, c_s1250_5, c_s1251_1, c_s1251_2, c_s1252_1, c_s1252_2, c_s1252_3, c_s1253_1, c_s1253_2, c_s1260_1, c_s1260_2, c_s1260_3, c_s1260_4, c_s1260_5, c_s1260_6, c_s1261_1, c_s1261_2, c_s1262_1, c_s1262_2, c_s1262_3, c_s1262_4, c_s1262_5, c_s1263_1, c_s1263_2, c_s1263_3, c_s1263_4, c_s1270_1, c_s1270_2, c_s1270_3, c_s1272_1, c_s1272_2, c_s1272_3, c_s1272_4, c_s1272_5, c_s1301_1, c_s1301_2, c_s1301_3, c_s1301_4, c_s1301_5, c_s1301_6, c_s1301_7, c_s1301_8, c_s1302_1, c_s1302_2, c_s1302_3, c_s1302_4, c_s1302_5, c_s1302_6, c_s1303_1, c_s1303_2, c_s1303_3, c_s1303_4, c_s1303_5, c_s1304_1, c_s1304_2, c_s1304_3, c_s1304_4, c_s1304_5, c_s1305_1, c_s1305_2, c_s1305_3, c_s1305_4, c_s1305_5, c_s1306_1, c_s1306_2, c_s1306_3, c_s1306_4, c_s1306_5, c_s1307_1, c_s1307_2, c_s1307_3, c_s1308_1, c_s1308_2, c_s1309_1, c_s1309_2, c_s1309_3, c_s1309_4, c_s1310_1, c_s1310_2, c_s1310_3, c_s1310_4, c_s14_12]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s609_3, c_s609_4, c_s609_5, c_s609_6, c_s610_1, c_s611_1, c_s613_1, c_s614_1, c_s640_1, c_s640_2, c_s640_3, c_s640_4, c_s640_5, c_s640_6, c_s641_1, c_s642_1, c_s642_2, c_s642_3, c_s642_4, c_s660_1, c_s660_2, c_s660_3, c_s660_4, c_s680_1, c_s680_2, c_p681_app_Appendix_A_to_Part_681, c_p698_app_Appendix_A_to_Part_698, c_p698_app_Appendix_B_to_Part_698, c_p698_app_Appendix_C_to_Part_698, c_s1000_1, c_s1000_10, c_s1000_11, c_s1000_12].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1000_13, c_s1000_14, c_s1000_15, c_s1000_16, c_s1000_17, c_s1000_18, c_s1000_19, c_s1000_2, c_s1000_20, c_s1000_21, c_s1000_22, c_s1000_23, c_s1000_24, c_s1000_25, c_s1000_26, c_s1000_27, c_s1000_28, c_s1000_29, c_s1000_3, c_s1000_30, c_s1000_4, c_s1000_5, c_s1000_6, c_s1000_7, c_s1000_8, c_s1000_9, c_s1009_3, c_s1009_8, c_s1009_9, c_s1011_1, c_s1011_2, c_s1011_3, c_s1011_4, c_s1012_1, c_s1012_2, c_s1012_3, c_s1012_4, c_s1012_5, c_s1012_6, c_s1012_7, c_s1013_1, c_s1013_2, c_s1013_3, c_s1013_4, c_s1013_5, c_s1013_6, c_s1014_1, c_s1014_10, c_s1014_11, c_s1014_12, c_s1014_2, c_s1014_3, c_s1014_4, c_s1014_5, c_s1014_6, c_s1014_7, c_s1014_8, c_s1014_9, c_s1015_1, c_s1015_11, c_s1015_12, c_s1015_15, c_s1015_18].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s1015_19, c_s1015_2, c_s1015_20, c_s1015_3, c_s1015_4, c_s1015_5, c_s1015_6, c_s1015_7, c_s1015_9, c_s1016_1, c_s1016_2, c_s1016_3, c_s1016_4, c_s1018_1, c_s1018_11, c_s1018_12, c_s1018_13, c_s1018_14, c_s1018_15, c_s1018_16, c_s1018_17, c_s1018_2, c_s1018_21, c_s1018_22].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1232_2, c_s1233_1, c_s1233_2, c_s1234_1, c_s1234_2, c_s1235_1, c_s1235_2, c_s1236_1, c_s1236_2, c_s1237_1, c_s1237_2, c_s1238_1, c_s1238_2, c_s1239_1, c_s1239_2, c_s1241_1, c_s1241_2, c_s1241_3, c_s1242_1, c_s1242_2, c_s1242_3, c_s1242_4, c_s1242_5, c_s1242_6, c_s1242_7, c_s1242_8, c_s1242_9, c_s1243_1, c_s1243_2, c_s1243_3, c_s1243_4, c_s1243_5, c_s1243_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s1243_7, c_s1243_8, c_s1250_1, c_s1250_10, c_s1250_2, c_s1250_4, c_s1250_5, c_s1251_1, c_s1251_2, c_s1252_1, c_s1252_2, c_s1252_3, c_s1253_1, c_s1253_2, c_s1260_1, c_s1260_2, c_s1260_3, c_s1260_4, c_s1260_5, c_s1260_6, c_s1261_1, c_s1261_2, c_s1262_1, c_s1262_2, c_s1262_3, c_s1262_4, c_s1262_5, c_s1263_1, c_s1263_2, c_s1263_3, c_s1263_4, c_s1270_1, c_s1270_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s1270_3, c_s1272_1, c_s1272_2, c_s1272_3, c_s1272_4, c_s1272_5, c_s1301_1, c_s1301_2, c_s1301_3, c_s1301_4, c_s1301_5, c_s1301_6, c_s1301_7, c_s1301_8, c_s1302_1, c_s1302_2, c_s1302_3, c_s1302_4, c_s1302_5, c_s1302_6, c_s1303_1, c_s1303_2, c_s1303_3, c_s1303_4, c_s1303_5, c_s1304_1, c_s1304_2, c_s1304_3, c_s1304_4, c_s1304_5, c_s1305_1, c_s1305_2, c_s1305_3, c_s1305_4, c_s1305_5, c_s1306_1, c_s1306_2, c_s1306_3, c_s1306_4, c_s1306_5, c_s1307_1, c_s1307_2, c_s1307_3, c_s1308_1, c_s1308_2, c_s1309_1, c_s1309_2, c_s1309_3, c_s1309_4, c_s1310_1, c_s1310_2, c_s1310_3, c_s1310_4, c_s14_12].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T16.N7

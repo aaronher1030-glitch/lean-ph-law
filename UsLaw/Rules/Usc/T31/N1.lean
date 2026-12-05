@@ -1,9 +1,10 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Usc.T10.S4
-import UsLaw.Usc.T26.S5
-import UsLaw.Usc.T28.S1
+import UsLaw.Usc.T26.S4
+import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T31.S1
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Usc.T31.N1
 open UsLaw
@@ -2526,7 +2527,7 @@ noncomputable def c_s3802 : Coverage :=
       { loc := ⟨UsLaw.Usc.T31.«s3802», "a/3/B", some 19⟩, rules := [{ kind := .prohibition, who := "authority", what := "not assess more than double value wrongfully withheld", cond := ["claim described in section 3801(a)(3)(C)"], amt := "<= 2 * value withheld", refs := [⟨UsLaw.Usc.T31.«s3801», "a/3/C", some 21⟩, ⟨UsLaw.Usc.T31.«s3802», "a/1", some 1⟩], quote := "assessment shall not be made under the" }] },
       { loc := ⟨UsLaw.Usc.T31.«s3802», "b/1", some 21⟩, rules := [{ kind := .power, who := "authority", what := "commence administrative or contractual action based on liability determination", exc := ["as provided in paragraphs (2) and (3)"], refs := [⟨UsLaw.Usc.T31.«s3802», "b/1/A", some 22⟩, ⟨UsLaw.Usc.T31.«s3802», "b/1/B", some 23⟩, ⟨UsLaw.Usc.T31.«s3802», "b/2", some 24⟩, ⟨UsLaw.Usc.T31.«s3802», "b/3", some 25⟩], quote := "may provide the authority with grounds for" }] },
       { loc := ⟨UsLaw.Usc.T31.«s3802», "b/1/A", some 22⟩, rules := [{ kind := .effect, who := "determination of adequate evidence of liability", what := "grounds for commencing administrative or contractual action", refs := [⟨UsLaw.Usc.T31.«s3802», "b/1", some 21⟩], quote := "adequate evidence to believe that a person" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s3802», "b/1/B", some 23⟩, rules := [{ kind := .effect, who := "determination of liability under subsection (a)", what := "grounds for commencing administrative or contractual action", refs := [⟨UsLaw.Usc.T31.«s3802», "b/1", some 21⟩], quote := "determination under [ref] that a person is" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3802», "b/1/B", some 23⟩, rules := [{ kind := .effect, who := "determination of liability under subsection (a)", what := "grounds for commencing administrative or contractual action", refs := [⟨UsLaw.Usc.T31.«s3802», "b/1", some 21⟩], quote := "determination under section 3803 of this title that a person is" }] },
       { loc := ⟨UsLaw.Usc.T31.«s3802», "b/2", some 24⟩, rules := [{ kind := .permission, who := "authority", what := "use determination to commence action without being required to do so", refs := [⟨UsLaw.Usc.T31.«s3802», "b/1", some 21⟩], quote := "may be used by the authority, but" }] },
       { loc := ⟨UsLaw.Usc.T31.«s3802», "b/3", some 25⟩, rules := [{ kind := .effect, who := "determination under paragraph (1)", what := "not conclusive determination of responsibility in debarment or suspension action", refs := [⟨UsLaw.Usc.T31.«s3802», "b/1", some 21⟩], quote := "shall not be considered as a conclusive" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 18, some 19, some 21, some 22, some 23, some 24, some 25] }
@@ -2710,80 +2711,49 @@ noncomputable def c_s3809 : Coverage :=
       { loc := ⟨UsLaw.Usc.T31.«s3809», "2", some 1⟩, rules := [{ kind := .duty, who := "authority head", what := "require reviewing official to state reasonable prospect of collection", quote := "require a reviewing official to include" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s501 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s501»,
+noncomputable def c_s3811 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s3811»,
     items := [
-      { loc := ⟨UsLaw.Usc.T31.«s501», "", none⟩, rules := [{ kind := .establishment, who := "Office of Management and Budget", what := "office in Executive Office of the President", quote := "" }] }],
+      { loc := ⟨UsLaw.Usc.T31.«s3811», "a", some 0⟩, rules := [{ kind := .effect, who := "this chapter", what := "does not diminish agency responsibility to comply with chapter 35", quote := "does not diminish the responsibility of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3811», "b", some 1⟩, rules := [{ kind := .effect, who := "this chapter", what := "does not supersede referenced provisions", quote := "does not supersede the provisions of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3811», "c", some 2⟩, rules := [{ kind := .definition, who := "agency", what := "has same meaning as in referenced provision", quote := "“agency” has the same meaning as" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s3812 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s3812»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s3812», "", none⟩, rules := [{ kind := .prohibition, who := "Department of Justice officers and employees", what := "must not receive delegated Attorney General functions under this chapter", quote := "shall not be delegated to, or" }] }],
     worded := [none] }
 
-noncomputable def c_s502 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s502»,
+noncomputable def c_s3901 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s3901»,
     items := [
-      { loc := ⟨UsLaw.Usc.T31.«s502», "a", some 0⟩, rules := [{ kind := .duty, who := "Director of the Office of Management and Budget", what := "administer the Office under direction of the President", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s502», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s502», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Deputy Director of the Office of Management and Budget", what := "carry out duties and powers prescribed by Director", refs := [⟨UsLaw.Usc.T31.«s502», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s502», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Deputy Director of the Office of Management and Budget", what := "acts as Director when absent, unable, or vacant", refs := [⟨UsLaw.Usc.T31.«s502», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s502», "c", some 4⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "serve as chief official for US financial management", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s502», "d", some 5⟩, rules := [{ kind := .duty, who := "3 Assistant Directors", what := "carry out duties and powers prescribed by Director", refs := [⟨UsLaw.Usc.T31.«s502», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s502», "e", some 6⟩, rules := [{ kind := .power, who := "Director of the Office of Management and Budget", what := "appoint up to 6 additional officers with President's approval", amt := "max 6 officers", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s502», "f", some 7⟩, rules := [{ kind := .power, who := "President", what := "designate officer of Office to act as Director", when := "Director and Deputy Director absent, unable, or vacant", refs := [⟨UsLaw.Usc.T31.«s502», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s502», "b", some 1⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "a/1", some 1⟩, rules := [{ kind := .definition, who := "agency", what := "has referenced meaning and includes certain instrumentality entities", quote := "“agency” has the same meaning given" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "a/2/A", some 3⟩, rules := [{ kind := .definition, who := "business concern", what := "person carrying on a trade or business", quote := "a person carrying on a trade" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "a/2/B", some 4⟩, rules := [{ kind := .definition, who := "business concern", what := "nonprofit entity operating as a contractor", quote := "a nonprofit entity operating as a" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "a/3", some 5⟩, rules := [{ kind := .definition, who := "proper invoice", what := "invoice accompanied by required substantiating documentation", quote := "“proper invoice” is an invoice containing" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "a/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "a/4/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "a/4/A/i", some 8⟩, rules := [{ kind := .effect, who := "agency head", what := "deemed to receive invoice upon actual receipt of proper invoice", quote := "actually receives a proper invoice; or" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "a/4/A/ii", some 9⟩, rules := [{ kind := .effect, who := "agency head", what := "deemed to receive invoice on 7th day after delivery or completion", exc := ["a/4/A/ii/I", "a/4/A/ii/II"], quote := "on the 7th day after the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "a/4/A/ii/I", some 10⟩, rules := [{ kind := .exemption, who := "agency head", what := "7th day invoice receipt rule inapplicable if accepted earlier", quote := "the agency has actually accepted such" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "a/4/A/ii/II", some 11⟩, rules := [{ kind := .exemption, who := "agency head", what := "7th day invoice receipt rule inapplicable if contract specifies longer period", quote := "the contract (except in the case" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "a/4/B", some 12⟩, rules := [{ kind := .effect, who := "agency head", what := "deemed to receive invoice on invoice date if receipt unannotated", quote := "on the date of the invoice," }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "a/5", some 13⟩, rules := [{ kind := .effect, who := "payment", what := "deemed made when check dated or electronic transfer made", quote := "a payment is deemed to be" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "a/6", some 14⟩, rules := [{ kind := .effect, who := "contract to rent property", what := "deemed contract to acquire property", quote := "a contract to rent property is" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "b", some 15⟩, rules := [{ kind := .effect, who := "Tennessee Valley Authority", what := "subject to chapter, but exempt from regulations and solely responsible", scope := "Tennessee Valley Authority", quote := "applies to the Tennessee Valley Authority." }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "c", some 16⟩, rules := [{ kind := .effect, who := "United States Postal Service", what := "subject to chapter with procurement rules issued by Postmaster General", scope := "United States Postal Service", quote := "applies to the United States Postal" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "d/1", some 18⟩, rules := [{ kind := .effect, who := "District of Columbia Courts", what := "subject to chapter except referenced section", scope := "District of Columbia Courts", quote := "applies to the District of Columbia" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "d/2", some 19⟩, rules := [{ kind := .procedure, who := "claimant", what := "file unpaid interest penalty claim as regular contract claim", scope := "District of Columbia Courts", quote := "A claim for an interest penalty" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "d/3/A", some 21⟩, rules := [{ kind := .effect, who := "interest penalty", what := "accrues at most one year or until claim filed", exc := ["d/3/B"], scope := "District of Columbia Courts", refs := [⟨UsLaw.Usc.T31.«s3901», "d/2", some 19⟩], quote := "does not continue to accrue for" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "d/3/B", some 22⟩, rules := [{ kind := .effect, who := "interest penalty", what := "accrues from claim filing until paid if court laws deny interest", scope := "District of Columbia Courts", refs := [⟨UsLaw.Usc.T31.«s3901», "d/2", some 19⟩, ⟨UsLaw.Usc.T31.«s3901», "d/3/A", some 21⟩], quote := "interest will accrue under this chapter" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "d/4", some 23⟩, rules := [{ kind := .effect, who := "interest penalty", what := "may accrue on unpaid payment and penalty if allowed by court laws", scope := "District of Columbia Courts", refs := [⟨UsLaw.Usc.T31.«s3901», "d/3/A", some 21⟩], quote := "does not prevent an interest penalty" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s3901», "d/5", some 24⟩, rules := [{ kind := .exemption, who := "agency head", what := "need not pay interest penalty on payment withheld for dispute", scope := "District of Columbia Courts", quote := "does not require an interest penalty" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 21, some 22, some 23, some 24] }
 
-noncomputable def c_s503 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s503»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s503», "a", some 0⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "establish governmentwide financial management policies and perform functions", refs := [⟨UsLaw.Usc.T31.«s503», "a/1", some 1⟩, ⟨UsLaw.Usc.T31.«s503», "a/2", some 2⟩, ⟨UsLaw.Usc.T31.«s503», "a/3", some 3⟩, ⟨UsLaw.Usc.T31.«s503», "a/4", some 4⟩, ⟨UsLaw.Usc.T31.«s503», "a/5", some 5⟩, ⟨UsLaw.Usc.T31.«s503», "a/6", some 6⟩, ⟨UsLaw.Usc.T31.«s503», "a/7", some 7⟩, ⟨UsLaw.Usc.T31.«s503», "a/8", some 8⟩, ⟨UsLaw.Usc.T31.«s503», "a/9", some 9⟩, ⟨UsLaw.Usc.T31.«s503», "a/10", some 10⟩, ⟨UsLaw.Usc.T31.«s503», "a/11", some 11⟩, ⟨UsLaw.Usc.T31.«s503», "a/12", some 12⟩, ⟨UsLaw.Usc.T31.«s503», "a/13", some 13⟩, ⟨UsLaw.Usc.T31.«s503», "a/14", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "perform financial management functions of Director", refs := [⟨UsLaw.Usc.T31.«s503», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "provide direction on financial management policies and systems", refs := [⟨UsLaw.Usc.T31.«s503», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "review budget requests for financial management systems and operations", refs := [⟨UsLaw.Usc.T31.«s503», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "review and recommend budget and legislative changes to Director", refs := [⟨UsLaw.Usc.T31.«s503», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "monitor financial execution of budget against actual expenditures", refs := [⟨UsLaw.Usc.T31.«s503», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "oversee, review, and make recommendations on agency administrative structures", refs := [⟨UsLaw.Usc.T31.«s503», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "a/7", some 7⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "develop qualification standards for agency CFOs and Deputy CFOs", exc := ["designated or appointed under section 901(c)"], refs := [⟨UsLaw.Usc.T31.«s503», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "a/8", some 8⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "advise agency heads on selection of CFOs and Deputy CFOs", exc := ["designated or appointed under section 901(c)"], refs := [⟨UsLaw.Usc.T31.«s503», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "a/9", some 9⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "advise agencies regarding qualifications and management of financial personnel", refs := [⟨UsLaw.Usc.T31.«s503», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "a/10", some 10⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "assess adequacy of financial management staffs and recommend improvements", refs := [⟨UsLaw.Usc.T31.«s503», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "a/11", some 11⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "settle differences among agencies regarding financial management policies", refs := [⟨UsLaw.Usc.T31.«s503», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "a/12", some 12⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "chair Chief Financial Officers Council", refs := [⟨UsLaw.Usc.T31.«s503», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "a/13", some 13⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "communicate and exchange information with state and local financial officers", refs := [⟨UsLaw.Usc.T31.«s503», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "a/14", some 14⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "issue policies and directives and perform prescribed functions", refs := [⟨UsLaw.Usc.T31.«s503», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b", some 15⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "establish general management policies and perform management functions", refs := [⟨UsLaw.Usc.T31.«s503», "b/1", some 16⟩, ⟨UsLaw.Usc.T31.«s503», "b/2", some 17⟩, ⟨UsLaw.Usc.T31.«s503», "b/3", some 26⟩, ⟨UsLaw.Usc.T31.«s503», "b/4", some 27⟩, ⟨UsLaw.Usc.T31.«s503», "b/5", some 28⟩, ⟨UsLaw.Usc.T31.«s503», "b/6", some 29⟩, ⟨UsLaw.Usc.T31.«s503», "b/7", some 32⟩, ⟨UsLaw.Usc.T31.«s503», "b/8", some 33⟩, ⟨UsLaw.Usc.T31.«s503», "b/9", some 34⟩, ⟨UsLaw.Usc.T31.«s503», "b/10", some 35⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/1", some 16⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "coordinate and supervise general management functions of OMB", refs := [⟨UsLaw.Usc.T31.«s503», "b", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/2", some 17⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "perform Director functions relating to managerial systems, procurement, and policy", refs := [⟨UsLaw.Usc.T31.«s503», "b", some 15⟩, ⟨UsLaw.Usc.T31.«s503», "b/2/A", some 18⟩, ⟨UsLaw.Usc.T31.«s503», "b/2/B", some 19⟩, ⟨UsLaw.Usc.T31.«s503», "b/2/C", some 20⟩, ⟨UsLaw.Usc.T31.«s503», "b/2/D", some 21⟩, ⟨UsLaw.Usc.T31.«s503», "b/2/E", some 22⟩, ⟨UsLaw.Usc.T31.«s503», "b/2/F", some 23⟩, ⟨UsLaw.Usc.T31.«s503», "b/2/G", some 24⟩, ⟨UsLaw.Usc.T31.«s503», "b/2/H", some 25⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/2/A", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/2/B", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/2/C", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/2/D", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/2/E", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/2/F", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/2/G", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/2/H", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/3", some 26⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "provide management information to President, Congress, and public", refs := [⟨UsLaw.Usc.T31.«s503», "b", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/4", some 27⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "facilitate congressional and executive actions to improve Federal management", refs := [⟨UsLaw.Usc.T31.«s503», "b", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/5", some 28⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "chair Chief Information Officers Council", refs := [⟨UsLaw.Usc.T31.«s503», "b", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/6", some 29⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "provide leadership in management innovation", refs := [⟨UsLaw.Usc.T31.«s503», "b", some 15⟩, ⟨UsLaw.Usc.T31.«s503», "b/6/A", some 30⟩, ⟨UsLaw.Usc.T31.«s503», "b/6/B", some 31⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/6/A", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/6/B", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/7", some 32⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "work with State and local governments on intergovernmental relations", refs := [⟨UsLaw.Usc.T31.«s503», "b", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/8", some 33⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "review and recommend changes to agency budget and legislative proposals", refs := [⟨UsLaw.Usc.T31.«s503», "b", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/9", some 34⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "advise agencies on qualification, recruitment, performance, and retention of managers", refs := [⟨UsLaw.Usc.T31.«s503», "b", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "b/10", some 35⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "perform other functions prescribed by Director", refs := [⟨UsLaw.Usc.T31.«s503», "b", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "c", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "c/1", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "c/1/A", some 38⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "adopt governmentwide standards, policies, and guidelines for program management", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "c/1/B", some 39⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "oversee implementation of program and project management standards", refs := [⟨UsLaw.Usc.T31.«s503», "c/1/A", some 38⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "c/1/C", some 40⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "chair Program Management Policy Council", refs := [⟨UsLaw.Usc.T31.«s1126», "b", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "c/1/D", some 41⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "establish standards and policies for program and project management", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "c/1/E", some 42⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "engage with private sector to identify best practices", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "c/1/F", some 43⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "conduct portfolio reviews of programs identified as high risk", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "c/1/G", some 44⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "conduct portfolio reviews of agency programs at least annually", refs := [⟨UsLaw.Usc.T31.«s1126», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "c/1/H", some 45⟩, rules := [{ kind := .duty, who := "Deputy Director for Management", what := "establish 5-year strategic plan for program and project management", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "c/2", some 46⟩, rules := [{ kind := .exemption, who := "Department of Defense", what := "paragraph (1) exempt if substantially similar or duplicative", refs := [⟨UsLaw.Usc.T31.«s503», "c/1", some 37⟩, ⟨UsLaw.Usc.T31.«s503», "c/2/A", some 47⟩, ⟨UsLaw.Usc.T31.«s503», "c/2/B", some 48⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "c/2/A", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s503», "c/2/B", some 48⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
-
-noncomputable def all : List Coverage := [c_s315, c_s316, c_s321, c_s322, c_s323, c_s324, c_s325, c_s326, c_s327, c_s328, c_s329, c_s330, c_s3301, c_s3302, c_s3303, c_s3304, c_s3305, c_s331, c_s332, c_s3321, c_s3322, c_s3323, c_s3324, c_s3325, c_s3326, c_s3327, c_s3328, c_s3329, c_s333, c_s3330, c_s3331, c_s3332, c_s3333, c_s3334, c_s3335, c_s3336, c_s3341, c_s3342, c_s3343, c_s3351, c_s3352, c_s3353, c_s3354, c_s3355, c_s3356, c_s3357, c_s3358, c_s3501, c_s3511, c_s3512, c_s3513, c_s3514, c_s3515, c_s3516, c_s3521, c_s3522, c_s3523, c_s3524, c_s3525, c_s3526, c_s3527, c_s3528, c_s3529, c_s3530, c_s3532, c_s3541, c_s3542, c_s3543, c_s3544, c_s3545, c_s3551, c_s3552, c_s3553, c_s3554, c_s3555, c_s3556, c_s3557, c_s3562, c_s3701, c_s3702, c_s3711, c_s3712, c_s3713, c_s3714, c_s3715, c_s3716, c_s3717, c_s3718, c_s3719, c_s3720, c_s3720A, c_s3720B, c_s3720C, c_s3720D, c_s3720E, c_s3721, c_s3722, c_s3723, c_s3724, c_s3725, c_s3726, c_s3727, c_s3728, c_s3729, c_s3730, c_s3731, c_s3732, c_s3733, c_s3801, c_s3802, c_s3803, c_s3804, c_s3805, c_s3806, c_s3807, c_s3808, c_s3809, c_s501, c_s502, c_s503]
+noncomputable def all : List Coverage := [c_s315, c_s316, c_s321, c_s322, c_s323, c_s324, c_s325, c_s326, c_s327, c_s328, c_s329, c_s330, c_s3301, c_s3302, c_s3303, c_s3304, c_s3305, c_s331, c_s332, c_s3321, c_s3322, c_s3323, c_s3324, c_s3325, c_s3326, c_s3327, c_s3328, c_s3329, c_s333, c_s3330, c_s3331, c_s3332, c_s3333, c_s3334, c_s3335, c_s3336, c_s3341, c_s3342, c_s3343, c_s3351, c_s3352, c_s3353, c_s3354, c_s3355, c_s3356, c_s3357, c_s3358, c_s3501, c_s3511, c_s3512, c_s3513, c_s3514, c_s3515, c_s3516, c_s3521, c_s3522, c_s3523, c_s3524, c_s3525, c_s3526, c_s3527, c_s3528, c_s3529, c_s3530, c_s3532, c_s3541, c_s3542, c_s3543, c_s3544, c_s3545, c_s3551, c_s3552, c_s3553, c_s3554, c_s3555, c_s3556, c_s3557, c_s3562, c_s3701, c_s3702, c_s3711, c_s3712, c_s3713, c_s3714, c_s3715, c_s3716, c_s3717, c_s3718, c_s3719, c_s3720, c_s3720A, c_s3720B, c_s3720C, c_s3720D, c_s3720E, c_s3721, c_s3722, c_s3723, c_s3724, c_s3725, c_s3726, c_s3727, c_s3728, c_s3729, c_s3730, c_s3731, c_s3732, c_s3733, c_s3801, c_s3802, c_s3803, c_s3804, c_s3805, c_s3806, c_s3807, c_s3808, c_s3809, c_s3811, c_s3812, c_s3901]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
 theorem ok0 : [c_s315, c_s316, c_s321, c_s322, c_s323, c_s324, c_s325, c_s326, c_s327, c_s328, c_s329, c_s330, c_s3301, c_s3302, c_s3303, c_s3304, c_s3305, c_s331, c_s332, c_s3321, c_s3322, c_s3323, c_s3324, c_s3325, c_s3326, c_s3327, c_s3328, c_s3329, c_s333].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s3330, c_s3331, c_s3332, c_s3333, c_s3334, c_s3335, c_s3336, c_s3341, c_s3342, c_s3343, c_s3351, c_s3352].all (fun c => c.ok && c.complete) = true := by decide +kernel
@@ -2791,6 +2761,6 @@ theorem ok2 : [c_s3353, c_s3354, c_s3355, c_s3356, c_s3357, c_s3358, c_s3501, c_
 theorem ok3 : [c_s3525, c_s3526, c_s3527, c_s3528, c_s3529, c_s3530, c_s3532, c_s3541, c_s3542, c_s3543, c_s3544, c_s3545, c_s3551, c_s3552, c_s3553, c_s3554, c_s3555, c_s3556, c_s3557, c_s3562, c_s3701, c_s3702, c_s3711].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s3712, c_s3713, c_s3714, c_s3715, c_s3716, c_s3717, c_s3718, c_s3719, c_s3720, c_s3720A, c_s3720B, c_s3720C, c_s3720D, c_s3720E, c_s3721, c_s3722, c_s3723, c_s3724, c_s3725, c_s3726, c_s3727].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok5 : [c_s3728, c_s3729, c_s3730, c_s3731, c_s3732, c_s3733, c_s3801, c_s3802, c_s3803].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok6 : [c_s3804, c_s3805, c_s3806, c_s3807, c_s3808, c_s3809, c_s501, c_s502, c_s503].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok6 : [c_s3804, c_s3805, c_s3806, c_s3807, c_s3808, c_s3809, c_s3811, c_s3812, c_s3901].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T31.N1

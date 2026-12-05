@@ -1,13 +1,11 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T2.S0
 import UsLaw.Usc.T2.S1
 import UsLaw.Usc.T2.S2
 import UsLaw.Usc.T2.S3
 import UsLaw.Usc.T2.S4
 import UsLaw.Usc.T2.S5
+import UsLaw.Usc.T2.S6
 import UsLaw.Usc.T20.S0
-import UsLaw.Usc.T20.S1
-import UsLaw.Usc.T20.S6
 
 namespace UsLaw.Faults.Usc.Typo.F19
 open UsLaw

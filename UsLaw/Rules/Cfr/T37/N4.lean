@@ -3,1869 +3,1871 @@ import UsLaw.Cfr.T37.S0
 import UsLaw.Cfr.T37.S1
 import UsLaw.Cfr.T37.S2
 import UsLaw.Cfr.T37.S3
-import UsLaw.Usc.T15.S3
-import UsLaw.Usc.T15.S4
-import UsLaw.Usc.T18.S1
+import UsLaw.Cfr.T37.S4
+import UsLaw.Usc.T15.S0
+import UsLaw.Usc.T17.S0
+import UsLaw.Usc.T18.S0
+import UsLaw.Usc.T28.S0
+import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T35.S0
-import UsLaw.Usc.T5.S0
 
 namespace UsLaw.Rules.Cfr.T37.N4
 open UsLaw
 
-noncomputable def c_s2_84 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s2.84»,
+noncomputable def c_s11_802 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s11.802»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s2.84», "a", some 0⟩, rules := [{ kind := .power, who := "trademark examining attorney", what := "exercise jurisdiction over application before publication", quote := "examining attorney may exercise jurisdiction over an" },
-        { kind := .power, who := "trademark examining attorney", what := "exercise jurisdiction with Director's permission", when := "after publication; prior to allowance", scope := "section 1, 44, or 66(a)", quote := "with the permission of the Director, exercise" },
-        { kind := .power, who := "trademark examining attorney", what := "exercise jurisdiction after notice of allowance", scope := "section 1(b) application", quote := "jurisdiction over the application after the issuance" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.84», "b", some 1⟩, rules := [{ kind := .permission, who := "applicant", what := "amend application meeting §§ 2.71, 2.72, 2.74", exc := ["subject to inter partes proceeding"], when := "after publication but before certificate/allowance", refs := [⟨UsLaw.Cfr.T37.«s2.71», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.72», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.74», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.133», "", none⟩], quote := "application that is not the subject of" },
-        { kind := .procedure, who := "applicant", what := "petition Director to restore examining attorney jurisdiction", cond := ["amendment outside specified requirements"], quote := "submitted only upon petition to the Director" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s11.802», "a", some 0⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "make false or reckless statement regarding judicial or legal officials", quote := "practitioner shall not make a statement that" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.802», "b", some 1⟩, rules := [{ kind := .duty, who := "practitioner candidate for judicial office", what := "comply with Code of Judicial Conduct", quote := "shall comply with the applicable provisions of" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s2_85 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s2.85»,
+noncomputable def c_s11_803 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s11.803»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s2.85», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.85», "a/1", some 1⟩, rules := [{ kind := .effect, who := "international system of classification", what := "applies to applications on/after Sept 1, 1973", refs := [⟨UsLaw.Cfr.T37.«s6.1», "", none⟩], quote := "Applications filed in the Office on or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.85», "a/2", some 2⟩, rules := [{ kind := .effect, who := "international system of classification", what := "applies to amended pre-Sept 1, 1973 registrations", refs := [⟨UsLaw.Cfr.T37.«s6.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.85», "e/3", some 11⟩], quote := "Registrations resulting from applications filed on or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.85», "b", some 3⟩, rules := [{ kind := .effect, who := "prior United States system of classification", what := "applies to registrations filed on/before Aug 31, 1973", exc := ["b/1 or b/2 applies"], refs := [⟨UsLaw.Cfr.T37.«s6.2», "", none⟩], quote := "Section 6.2 of this chapter sets" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.85», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.85», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.85», "c", some 6⟩, rules := [{ kind := .effect, who := "classification under §§ 6.3 and 6.4", what := "applies to certification and collective marks", exc := ["section 66(a) or registered extensions"], refs := [⟨UsLaw.Cfr.T37.«s6.3», "", none⟩, ⟨UsLaw.Cfr.T37.«s6.4», "", none⟩], quote := "specify the system of classification which applies" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.85», "d", some 7⟩, rules := [{ kind := .prohibition, who := "applicant", what := "change classification assigned by International Bureau", exc := ["International Bureau corrects classification"], scope := "section 66(a) applications and extensions", quote := "classification cannot be changed from the classification" },
-        { kind := .prohibition, who := "applicant", what := "add classes or transfer goods/services", scope := "section 66(a) multiple-class application", quote := "Classes cannot be added, and goods or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.85», "e", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.85», "e/1", some 9⟩, rules := [{ kind := .effect, who := "new international classification under Nice Agreement", what := "applies only to applications filed on/after change", quote := "new classification applies only to applications filed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.85», "e/2", some 10⟩, rules := [{ kind := .permission, who := "applicant", what := "amend application to comply with current edition", scope := "section 1 or section 44", quote := "applicant may amend the application to comply" },
-        { kind := .duty, who := "applicant", what := "comply with current edition and pay fees", cond := ["applicant amends to current edition"], quote := "applicant must comply with the current edition" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.85», "e/3", some 11⟩, rules := [{ kind := .permission, who := "owner", what := "amend registration to comply with current edition", scope := "section 1 or section 44", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "owner may amend the registration to comply" },
-        { kind := .permission, who := "owner", what := "reclassify multiple US classes into single class", refs := [⟨UsLaw.Cfr.T37.«s2.85», "b", some 3⟩], quote := "owner may reclassify registrations from multiple" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.85», "f", some 12⟩, rules := [{ kind := .effect, who := "classification schedules", what := "do not limit or extend applicant rights", exc := ["section 66(a) identification scope limited"], refs := [⟨UsLaw.Cfr.T37.«s2.71», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.85», "d", some 7⟩], quote := "Classification schedules shall not limit or extend" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s2_86 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s2.86»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s2.86», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "apply to register same mark in multiple classes", refs := [⟨UsLaw.Cfr.T37.«s2.32», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.44», "", none⟩], quote := "applicant may apply to register the same mark" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.86», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "identify goods, services, or collective membership organization", scope := "multiple-class application", refs := [⟨UsLaw.Cfr.T37.«s2.86», "a", some 0⟩], quote := "identify the goods or services in each international" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.86», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit application filing fee for each class", scope := "multiple-class application", refs := [⟨UsLaw.Cfr.T37.«s2.86», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "Submit the application filing fee required by § 2.6" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.86», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "provide dates of use and specimens or intention statements", scope := "multiple-class application", refs := [⟨UsLaw.Cfr.T37.«s2.86», "a", some 0⟩], quote := "Include either dates of use and one specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.86», "b", some 4⟩, rules := [{ kind := .permission, who := "applicant", what := "apply to register same certification mark for goods and services", refs := [⟨UsLaw.Cfr.T37.«s2.45», "", none⟩], quote := "applicant may apply to register the same certification" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.86», "b/1", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "identify goods and services in specified classes", scope := "certification mark application", refs := [⟨UsLaw.Cfr.T37.«s2.86», "b", some 4⟩], quote := "identify the goods in U.S. Class A" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.86», "b/2", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "submit application filing fee for both classes", scope := "certification mark application", refs := [⟨UsLaw.Cfr.T37.«s2.86», "b", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "Submit the application filing fee required by § 2.6" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.86», "b/3", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "provide dates of use and specimens or intention statements", scope := "certification mark application", refs := [⟨UsLaw.Cfr.T37.«s2.86», "b", some 4⟩], quote := "Include either dates of use and one specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.86», "c", some 8⟩, rules := [{ kind := .prohibition, who := "applicant", what := "claim section 1(a) and 1(b) for identical goods or services", scope := "single application", quote := "both section 1(a) and 1(b) of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.86», "d", some 9⟩, rules := [{ kind := .prohibition, who := "applicant", what := "combine certification classes with international classes or membership", refs := [⟨UsLaw.Cfr.T37.«s2.45», "f", some 33⟩], quote := "goods or services in U.S. Classes A" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.86», "e", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "include required fee, dates of use, and specimen per class", exc := ["applicant files a request to divide under § 2.87"], refs := [⟨UsLaw.Cfr.T37.«s2.76», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.87», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.88», "", none⟩], quote := "must include, for each class, the required fee" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.86», "f", some 11⟩, rules := [{ kind := .effect, who := "USPTO", what := "single certificate of registration will issue", exc := ["applicant files request to divide under § 2.87"], refs := [⟨UsLaw.Cfr.T37.«s2.87», "", none⟩], quote := "Office will issue a single certificate of registration" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s2_87 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s2.87»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s2.87», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "divide application into two or more separate applications", refs := [⟨UsLaw.Cfr.T37.«s2.87», "d", some 6⟩], quote := "An application may be divided into two or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.87», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit dividing fee and application fee if dividing partial class", quote := "only the fee for dividing an application as" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.87», "c/1", some 3⟩, rules := [{ kind := .permission, who := "applicant", what := "file request to divide application", when := "before approval for publication or during TTAB proceedings", quote := "request to divide an application may be filed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.87», "c/2", some 4⟩, rules := [{ kind := .permission, who := "applicant", what := "file request to divide application", when := "with or after statement of use before approval", refs := [⟨UsLaw.Cfr.T37.«s2.88», "", none⟩], quote := "request to divide may also be filed with" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.87», "c/3", some 5⟩, rules := [{ kind := .permission, who := "applicant", what := "file request to divide out goods or services", when := "between notice of allowance and statement of use", refs := [⟨UsLaw.Cfr.T37.«s2.88», "", none⟩], quote := "request to divide out goods or services having" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.87», "d", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit request to divide in separate document titled as specified", quote := "request to divide an application should be made" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.87», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.87», "e/1", some 8⟩, rules := [{ kind := .exemption, who := "child application", what := "response to outstanding Office action is not due", cond := ["action pertains to less than all classes", "divided before response deadline"], refs := [⟨UsLaw.Cfr.T37.«s2.87», "e", some 7⟩], quote := "response to the Office action is not due" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.87», "e/2", some 9⟩, rules := [{ kind := .exemption, who := "child application", what := "response to outstanding Office action is not due", cond := ["action pertains to less than all bases", "divided before response deadline"], refs := [⟨UsLaw.Cfr.T37.«s2.87», "e", some 7⟩], quote := "response to the Office action is not due" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.87», "e/3", some 10⟩, rules := [{ kind := .exemption, who := "child application", what := "notice of allowance does not affect new child application", cond := ["request to divide filed before statement of use deadline"], refs := [⟨UsLaw.Cfr.T37.«s2.87», "e", some 7⟩], quote := "new (child) applications created by the division" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.87», "f", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "sign request to divide in accordance with rules", refs := [⟨UsLaw.Cfr.T37.«s2.193», "e/2", some 13⟩, ⟨UsLaw.Cfr.T37.«s11.14», "", none⟩], quote := "request to divide must be signed by the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.87», "g/1", some 13⟩, rules := [{ kind := .duty, who := "USPTO", what := "construe partial change notice as request and divide application", when := "International Bureau notifies Office of divided registration", quote := "Office will construe the International Bureau's notice as" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.87», "g/2", some 14⟩, rules := [{ kind := .duty, who := "new owner", what := "pay request to divide fees upon Office action", refs := [⟨UsLaw.Cfr.T37.«s2.87», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "new owner must pay the fee(s) for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.87», "g/3", some 15⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "divide section 66(a) application based on ownership change", exc := ["International Bureau notifies Office registration has been divided"], quote := "Office will not divide a section 66(a)" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15] }
-
-noncomputable def c_s2_88 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s2.88»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "file statement of use within six months or extension", when := "after notice of allowance issued", refs := [⟨UsLaw.Cfr.T37.«s2.89», "", none⟩], quote := "statement of use, required under section 1(d)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "file statement of use only after mark in commerce", quote := "statement of use may be filed only when" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "applicant", what := "accompany statement of use with request to divide", refs := [⟨UsLaw.Cfr.T37.«s2.87», "", none⟩], quote := "statement of use may be accompanied by a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "b/1/i", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "include verified statement of belief in mark ownership", refs := [⟨UsLaw.Cfr.T37.«s2.88», "b", some 5⟩], quote := "applicant believes the applicant is the owner" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "b/1/ii", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include verified statement that mark is in use", refs := [⟨UsLaw.Cfr.T37.«s2.88», "b", some 5⟩], quote := "mark is in use in commerce" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "b/1/iii", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "include dates of first use of the mark", refs := [⟨UsLaw.Cfr.T37.«s2.88», "b", some 5⟩], quote := "date of first use of the mark anywhere" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "b/1/iv", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "conform specified goods, services, or organization to notice", refs := [⟨UsLaw.Cfr.T37.«s2.88», "b", some 5⟩], quote := "goods or services specified in a statement" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "b/1/v", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "include verified statement of legitimate control over use", scope := "collective or certification mark", refs := [⟨UsLaw.Cfr.T37.«s2.88», "b", some 5⟩], quote := "applicant is exercising legitimate control over the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "b/2", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "submit one specimen showing mark use in commerce", refs := [⟨UsLaw.Cfr.T37.«s2.88», "b", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.56», "", none⟩], quote := "One specimen showing how the applicant, member" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "b/3", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "pay fee required per class", refs := [⟨UsLaw.Cfr.T37.«s2.88», "b", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "fee required by § 2.6 per class" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "b/4", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "satisfy requirements of § 2.44(a)(4)(i)(A)", scope := "collective mark", refs := [⟨UsLaw.Cfr.T37.«s2.88», "b", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.44», "a/4/i/A", some 11⟩], quote := "requirements of § 2.44(a)(4)(i)(A)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "b/5", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "satisfy requirements of § 2.45(a)(4)(i)(A) through (C)", scope := "certification mark", refs := [⟨UsLaw.Cfr.T37.«s2.88», "b", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/A", some 6⟩], quote := "requirements of § 2.45(a)(4)(i)(A) through (C)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "b/6", some 16⟩, rules := [{ kind := .procedure, who := "applicant", what := "include title Statement of Use on first page", when := "not filed through TEAS", refs := [⟨UsLaw.Cfr.T37.«s2.88», "b", some 5⟩], quote := "title “Statement of Use” should appear at" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "c", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "c/1", some 18⟩, rules := [{ kind := .definition, who := "minimum filing requirements", what := "fee required by § 2.6 for at least one class", refs := [⟨UsLaw.Cfr.T37.«s2.88», "c", some 17⟩, ⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "fee required by § 2.6 for at" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "c/2", some 19⟩, rules := [{ kind := .definition, who := "minimum filing requirements", what := "one specimen of the mark as used in commerce", refs := [⟨UsLaw.Cfr.T37.«s2.88», "c", some 17⟩], quote := "One specimen of the mark as used" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "c/3", some 20⟩, rules := [{ kind := .definition, who := "minimum filing requirements", what := "verified statement under paragraph (b)(1)(ii) of this section", refs := [⟨UsLaw.Cfr.T37.«s2.88», "b/1/ii", some 8⟩, ⟨UsLaw.Cfr.T37.«s2.88», "c", some 17⟩], quote := "verified statement in paragraph (b)(1)(ii) of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "d", some 21⟩, rules := [{ kind := .duty, who := "USPTO", what := "notify applicant of minimum requirement deficiency", when := "statement filed timely but lacks minimum requirements", refs := [⟨UsLaw.Cfr.T37.«s2.88», "c", some 17⟩], quote := "Office will notify the applicant of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "e", some 22⟩, rules := [{ kind := .duty, who := "USPTO", what := "examine statement of use in accordance with rules", refs := [⟨UsLaw.Cfr.T37.«s2.88», "c", some 17⟩, ⟨UsLaw.Cfr.T37.«s2.61», "", none⟩], quote := "examined in accordance with §§ 2.61 through" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "f", some 23⟩, rules := [{ kind := .prohibition, who := "applicant", what := "withdraw timely filed statement of use", refs := [⟨UsLaw.Cfr.T37.«s2.88», "c", some 17⟩], quote := "applicant may not withdraw a timely filed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "g", some 24⟩, rules := [{ kind := .power, who := "USPTO", what := "require applicant to submit substitute verified statements", when := "verified statements not filed within reasonable time", refs := [⟨UsLaw.Cfr.T37.«s2.88», "b/1/ii", some 8⟩, ⟨UsLaw.Cfr.T37.«s2.88», "b/1/v", some 11⟩], quote := "Office may require the applicant to submit" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "h", some 25⟩, rules := [{ kind := .permission, who := "applicant", what := "include amendments in statement of use", refs := [⟨UsLaw.Cfr.T37.«s2.51», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.59», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.71», "", none⟩], quote := "statement of use may include amendments in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "i", some 26⟩, rules := [{ kind := .duty, who := "applicant", what := "include modified verified statement for concurrent use amendment", refs := [⟨UsLaw.Cfr.T37.«s2.33», "f", some 7⟩, ⟨UsLaw.Cfr.T37.«s2.44», "d", some 27⟩, ⟨UsLaw.Cfr.T37.«s2.45», "d", some 31⟩, ⟨UsLaw.Cfr.T37.«s2.73», "", none⟩], quote := "statement of use must include a verified" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "j", some 27⟩, rules := [{ kind := .procedure, who := "applicant", what := "satisfy multiple-class application requirements in accordance with § 2.86", refs := [⟨UsLaw.Cfr.T37.«s2.86», "", none⟩], quote := "requirements of a multiple-class application, see § 2.86" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.88», "k", some 28⟩, rules := [{ kind := .penalty, who := "applicant", what := "abandonment of application", when := "failure to timely file minimum statement of use", refs := [⟨UsLaw.Cfr.T37.«s2.88», "c", some 17⟩], quote := "shall result in the abandonment of the" }] }],
-    worded := [some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s2_89 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s2.89»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "request six-month extension of time to file statement of use", when := "within six months of notice of allowance", refs := [⟨UsLaw.Cfr.T37.«s2.88», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.89», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.89», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.89», "a/3", some 3⟩], quote := "may request a six-month extension of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "include written request for extension of time", refs := [⟨UsLaw.Cfr.T37.«s2.89», "a", some 0⟩], quote := "written request for an extension of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "pay filing fee covering at least one class", when := "within statutory time for filing request", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "must pay a filing fee sufficient" },
-        { kind := .effect, who := "extension request", what := "be denied", cond := ["fee insufficient to cover at least one class"], quote := "request will be denied" },
-        { kind := .duty, who := "Office", what := "issue notice granting time to submit fees or specify classes", cond := ["fee covers at least one class but not all", "applicant has not specified abandoned classes"], quote := "Office will issue a notice granting" },
-        { kind := .procedure, who := "Office", what := "apply fees paid to lowest numbered classes in ascending order", cond := ["required fees or class specification not submitted timely"], quote := "Office will apply the fees paid" },
-        { kind := .duty, who := "Office", what := "delete classes not covered by fees submitted", cond := ["required fees or class specification not submitted timely"], quote := "Office will delete the class(es) not" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include verified statement of continued bona fide intention", refs := [⟨UsLaw.Cfr.T37.«s2.89», "a", some 0⟩], quote := "verified statement that the applicant has" },
-        { kind := .duty, who := "applicant", what := "submit substitute verified statement", cond := ["statement unsigned or signed by wrong party"], when := "within six months of notice of allowance", quote := "must submit a substitute verified statement" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "b", some 4⟩, rules := [{ kind := .permission, who := "applicant", what := "request further six-month extensions of time", when := "before expiration of previously granted extension", refs := [⟨UsLaw.Cfr.T37.«s2.89», "b/1", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.89», "b/2", some 6⟩, ⟨UsLaw.Cfr.T37.«s2.89», "b/3", some 7⟩, ⟨UsLaw.Cfr.T37.«s2.89», "b/4", some 8⟩], quote := "may request further six-month extensions of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit written request for extension of time", refs := [⟨UsLaw.Cfr.T37.«s2.89», "b", some 4⟩], quote := "written request for an extension of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit fee requirements of paragraph (a)(2)", refs := [⟨UsLaw.Cfr.T37.«s2.89», "a/2", some 2⟩], quote := "requirements of paragraph (a)(2) of this" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "b/3", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "submit verified statement of continued bona fide intention", refs := [⟨UsLaw.Cfr.T37.«s2.89», "b", some 4⟩], quote := "verified statement that the applicant has" },
-        { kind := .duty, who := "applicant", what := "submit substitute verified statement", cond := ["statement unsigned or signed by wrong party"], when := "before expiration of previously granted extension", quote := "must submit a substitute verified statement" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "b/4", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "submit showing of good cause", refs := [⟨UsLaw.Cfr.T37.«s2.89», "d", some 10⟩], quote := "showing of good cause, as specified" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "c", some 9⟩, rules := [{ kind := .effect, who := "extension requests", what := "granted only in six-month increments not aggregating over 24 months", amt := "24 months", refs := [⟨UsLaw.Cfr.T37.«s2.89», "b", some 4⟩], quote := "granted only in six-month increments and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "d", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "d/1", some 11⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit ongoing efforts or explanation for trademark or service mark", refs := [⟨UsLaw.Cfr.T37.«s2.89», "d", some 10⟩], quote := "statement of the applicant's ongoing efforts" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "d/2", some 12⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit ongoing efforts or explanation for collective mark", refs := [⟨UsLaw.Cfr.T37.«s2.89», "d", some 10⟩], quote := "statement of ongoing efforts to make" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "d/3", some 13⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit ongoing efforts or explanation for certification mark", refs := [⟨UsLaw.Cfr.T37.«s2.89», "d", some 10⟩], quote := "statement of ongoing efforts to make" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "e/1", some 15⟩, rules := [{ kind := .permission, who := "applicant", what := "file one request for six-month extension", exc := ["time requested extends beyond 36 months from notice"], amt := "1 request", refs := [⟨UsLaw.Cfr.T37.«s2.89», "e/2", some 16⟩], quote := "may file one request for a" },
-        { kind := .prohibition, who := "applicant", what := "request further extensions of time", when := "after extension under paragraph (e)(1)", refs := [⟨UsLaw.Cfr.T37.«s2.89», "e/1", some 15⟩], quote := "applicant may not request any further" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "e/2", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with paragraph (a) or (b) requirements", refs := [⟨UsLaw.Cfr.T37.«s2.89», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.89», "b", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.89», "e/1", some 15⟩], quote := "must comply with all the requirements" },
-        { kind := .permission, who := "applicant", what := "satisfy good cause by asserting belief of valid use", refs := [⟨UsLaw.Cfr.T37.«s2.89», "b", some 4⟩], quote := "may satisfy the requirement for a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "f", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "conform specified goods, services, or organization to notice of allowance", quote := "must conform to those goods or" },
-        { kind := .effect, who := "omitted goods or services", what := "presumed deleted and barred from reinsertion", quote := "will be presumed to be deleted" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "g", some 18⟩, rules := [{ kind := .duty, who := "Office", what := "notify applicant of grant or denial and reasons", quote := "applicant will be notified of the" },
-        { kind := .effect, who := "failure to notify", what := "does not relieve responsibility of timely filing statement of use", refs := [⟨UsLaw.Cfr.T37.«s2.88», "", none⟩], quote := "does not relieve the applicant of" },
-        { kind := .permission, who := "applicant", what := "submit substitute request to correct defects", cond := ["time remains in existing six-month period", "after denial of extension request"], quote := "applicant may submit a substitute request" },
-        { kind := .right, who := "applicant", what := "file petition to Director after denial of extension request", when := "within two months of denial issuance", refs := [⟨UsLaw.Cfr.T37.«s2.66», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.146», "", none⟩], quote := "only recourse available after denial of" },
-        { kind := .effect, who := "term of granted extension", what := "run from date of expiration of previously existing period", cond := ["petition to Director is granted"], quote := "term of the requested six-month extension" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.89», "h", some 19⟩, rules := [{ kind := .power, who := "Office", what := "require applicant to submit substitute verified statement", cond := ["verified statement not filed within reasonable time"], refs := [⟨UsLaw.Cfr.T37.«s2.89», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.89», "b/3", some 7⟩], quote := "Office may require the applicant to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s2_91 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s2.91»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "file petition requesting institution of ex parte cancellation proceeding", refs := [⟨UsLaw.Cfr.T37.«s2.91», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.91», "a/2", some 2⟩], quote := "Any person may file a petition" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Expungement", what := "cancellation basis where mark registered under 1, 44, or 66 never used", refs := [⟨UsLaw.Cfr.T37.«s2.91», "a", some 0⟩], quote := "Expungement, if the mark is registered" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Reexamination", what := "cancellation basis where mark registered under 1 not in use by relevant date", refs := [⟨UsLaw.Cfr.T37.«s2.91», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.91», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.91», "a/2/ii", some 4⟩], quote := "Reexamination, if the mark is registered" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "relevant date", what := "application filing date", cond := ["initial filing basis 1(a) and not amended to 1(b)"], refs := [⟨UsLaw.Cfr.T37.«s2.91», "a/2", some 2⟩], quote := "relevant date is the filing date" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "relevant date", what := "later of amendment to allege use or statement of use deadline", cond := ["initial filing basis or amended basis 1(b)"], refs := [⟨UsLaw.Cfr.T37.«s2.91», "a/2", some 2⟩], quote := "relevant date is the later of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "b", some 5⟩, rules := [{ kind := .duty, who := "petitioner", what := "file petition while registration is in force", refs := [⟨UsLaw.Cfr.T37.«s2.91», "b/1", some 6⟩, ⟨UsLaw.Cfr.T37.«s2.91», "b/2", some 7⟩], quote := "petition must be filed while the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "b/1", some 6⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file expungement petition 3 to 10 years after registration", when := "after 3 years; before 10 years for petitions after Dec 27, 2023", refs := [⟨UsLaw.Cfr.T37.«s2.91», "a/1", some 1⟩], quote := "following the expiration of 3 years" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "b/2", some 7⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file reexamination petition not later than 5 years after registration", amt := "5 years", refs := [⟨UsLaw.Cfr.T37.«s2.91», "a/2", some 2⟩], quote := "not later than 5 years after" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c", some 8⟩, rules := [{ kind := .duty, who := "petitioner", what := "file complete petition timely through TEAS", refs := [⟨UsLaw.Cfr.T37.«s2.92», "", none⟩], quote := "must be timely filed through TEAS" },
-        { kind := .effect, who := "complete petition", what := "considered by Director and unamendable by petitioner", refs := [⟨UsLaw.Cfr.T37.«s2.92», "", none⟩], quote := "once complete, may not be amended" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/1", some 9⟩, rules := [{ kind := .duty, who := "petitioner", what := "include fee required by § 2.6(a)(26)", quote := "fee required by § 2.6(a)(26)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/2", some 10⟩, rules := [{ kind := .duty, who := "petitioner", what := "include trademark registration number", quote := "U.S. trademark registration number of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/3", some 11⟩, rules := [{ kind := .duty, who := "petitioner", what := "include basis for petition under paragraph (a)", refs := [⟨UsLaw.Cfr.T37.«s2.91», "a", some 0⟩], quote := "basis for petition under paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/4", some 12⟩, rules := [{ kind := .duty, who := "petitioner", what := "include name, domicile address, and email address", quote := "name, domicile address, and email" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/5", some 13⟩, rules := [{ kind := .duty, who := "petitioner", what := "designate qualified attorney", cond := ["domicile not located within US or territories"], refs := [⟨UsLaw.Cfr.T37.«s11.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.14», "", none⟩], quote := "designation of an attorney, as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/6", some 14⟩, rules := [{ kind := .duty, who := "petitioner", what := "include attorney's name, postal address, email, and bar information", cond := ["represented by attorney"], refs := [⟨UsLaw.Cfr.T37.«s2.17», "b/3", some 7⟩, ⟨UsLaw.Cfr.T37.«s11.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.14», "", none⟩], quote := "attorney's name, postal address, email" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/7", some 15⟩, rules := [{ kind := .duty, who := "petitioner", what := "identify each good or service requested for proceeding", refs := [⟨UsLaw.Cfr.T37.«s2.91», "a", some 0⟩], quote := "Identification of each good and/or service" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/8", some 16⟩, rules := [{ kind := .duty, who := "petitioner", what := "include verified statement of firsthand knowledge in numbered paragraphs", refs := [⟨UsLaw.Cfr.T37.«s2.91», "c/8/i", some 17⟩, ⟨UsLaw.Cfr.T37.«s2.91», "c/8/ii", some 18⟩], quote := "verified statement signed by someone with" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/8/i", some 17⟩, rules := [{ kind := .procedure, who := "petitioner", what := "describe reasonable investigation searches, timing, and disclosures", refs := [⟨UsLaw.Cfr.T37.«s2.91», "d", some 25⟩], quote := "elements of the reasonable investigation of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/8/ii", some 18⟩, rules := [{ kind := .procedure, who := "petitioner", what := "set forth concise factual statement supporting nonuse allegation", refs := [⟨UsLaw.Cfr.T37.«s2.91», "a", some 0⟩], quote := "concise factual statement of the relevant" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/9", some 19⟩, rules := [{ kind := .duty, who := "petitioner", what := "provide copy of documentary evidence and itemized index", refs := [⟨UsLaw.Cfr.T37.«s2.91», "c/9/i", some 20⟩, ⟨UsLaw.Cfr.T37.«s2.91», "c/9/ii", some 21⟩, ⟨UsLaw.Cfr.T37.«s2.91», "c/9/iii", some 22⟩, ⟨UsLaw.Cfr.T37.«s2.91», "c/9/iv", some 23⟩, ⟨UsLaw.Cfr.T37.«s2.91», "c/9/v", some 24⟩], quote := "clear and legible copy of all" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/9/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/9/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/9/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/9/iv", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "c/9/v", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "d", some 25⟩, rules := [{ kind := .duty, who := "petitioner", what := "conduct reasonable investigation of nonuse", refs := [⟨UsLaw.Cfr.T37.«s2.91», "c/7", some 15⟩, ⟨UsLaw.Cfr.T37.«s2.91», "d/1", some 26⟩], quote := "conducting a reasonable investigation" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "d/1", some 26⟩, rules := [{ kind := .definition, who := "reasonable investigation", what := "search calculated to return information from reasonably accessible sources", quote := "reasonable investigation is an appropriately comprehensive" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "d/2", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "d/2/i", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "d/2/ii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "d/2/iii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "d/2/iv", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "d/2/v", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "d/2/vi", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "d/2/vii", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "d/2/viii", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "d/3", some 36⟩, rules := [{ kind := .effect, who := "petitioner", what := "need not check all possible appropriate sources", refs := [⟨UsLaw.Cfr.T37.«s2.91», "d", some 25⟩], quote := "need not check all possible appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "e", some 37⟩, rules := [{ kind := .power, who := "Director", what := "act on petitions made under section", quote := "authority to act on petitions made" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "f", some 38⟩, rules := [{ kind := .prohibition, who := "Office", what := "hold oral hearing on petition", exc := ["considered necessary by Director"], quote := "oral hearing will not be held" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "g", some 39⟩, rules := [{ kind := .effect, who := "petition filing", what := "does not stay TTAB proceedings or office action response period", quote := "will not act as a stay" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.91», "h", some 40⟩, rules := [{ kind := .power, who := "Director", what := "require identification of real party or parties in interest", quote := "Director may require that the real" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
-
-noncomputable def c_s2_92 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s2.92»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "", none⟩, rules := [{ kind := .power, who := "Director", what := "institute expungement or reexamination proceeding", cond := ["evidence supports prima facie case of nonuse"], quote := "Director may institute a proceeding for" },
-        { kind := .effect, who := "electronic record of registration", what := "forms part of proceeding record automatically", quote := "electronic record of the registration for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "determine prima facie case and institute proceeding upon complete petition", refs := [⟨UsLaw.Cfr.T37.«s2.91», "", none⟩], quote := "Director will determine if the petition" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "b", some 1⟩, rules := [{ kind := .power, who := "Director", what := "institute expungement or reexamination on own initiative", when := "within periods in § 2.91(b)", refs := [⟨UsLaw.Cfr.T37.«s2.91», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.91», "b", some 5⟩], quote := "Director may institute an ex parte" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Director determination", what := "final and non-reviewable", quote := "determination by the Director whether to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "c/2", some 4⟩, rules := [{ kind := .power, who := "Director", what := "institute proceeding for fewer or additional goods or services", refs := [⟨UsLaw.Cfr.T37.«s2.91», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.92», "b", some 1⟩], quote := "institute an expungement and/or reexamination" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "d/1", some 6⟩, rules := [{ kind := .prohibition, who := "Director", what := "institute expungement proceedings as to goods or services determined used", when := "upon termination of expungement proceeding", refs := [⟨UsLaw.Cfr.T37.«s2.91», "", none⟩], quote := "no further expungement proceedings may" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "d/2", some 7⟩, rules := [{ kind := .prohibition, who := "Director", what := "institute expungement or reexamination as to goods or services determined used", when := "upon termination of reexamination proceeding", quote := "no further expungement or reexamination" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "d/3", some 8⟩, rules := [{ kind := .prohibition, who := "Director", what := "institute expungement for goods or services in pending expungement proceeding", when := "while expungement proceeding is pending", quote := "no later expungement proceeding may" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "d/4", some 9⟩, rules := [{ kind := .prohibition, who := "Director", what := "institute proceeding for goods or services in pending reexamination proceeding", when := "while reexamination proceeding is pending", quote := "no later expungement or reexamination" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "e/1", some 11⟩, rules := [{ kind := .power, who := "Director", what := "consolidate proceedings involving same registration", quote := "Director may consolidate expungement and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "e/2", some 12⟩, rules := [{ kind := .power, who := "Director", what := "elect to institute a single proceeding", cond := ["multiple petitions pending concurrently or Director initiates proceeding"], refs := [⟨UsLaw.Cfr.T37.«s2.91», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.92», "b", some 1⟩], quote := "Director may elect to institute a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "e/3", some 13⟩, rules := [{ kind := .power, who := "Director", what := "consolidate newly instituted proceeding with pending proceeding", exc := ["barred under paragraph (d)"], refs := [⟨UsLaw.Cfr.T37.«s2.92», "d", some 5⟩], quote := "Director may consolidate the proceedings" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "f/1", some 15⟩, rules := [{ kind := .duty, who := "Director", what := "provide notice to registrant and petitioner of non-institution determination", cond := ["no prima facie case of nonuse made"], refs := [⟨UsLaw.Cfr.T37.«s2.91», "", none⟩], quote := "notice of this determination will be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "f/2", some 16⟩, rules := [{ kind := .duty, who := "Director", what := "set forth determination and institution notice in Office action", cond := ["proceeding instituted or consolidated"], refs := [⟨UsLaw.Cfr.T37.«s2.91», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.92», "e", some 10⟩, ⟨UsLaw.Cfr.T37.«s2.93», "a", some 0⟩], quote := "notice of the institution of the" },
-        { kind := .duty, who := "Director", what := "provide notice of determination to petitioner", refs := [⟨UsLaw.Cfr.T37.«s2.91», "", none⟩], quote := "Notice of the Director's determination will" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "g/1", some 18⟩, rules := [{ kind := .effect, who := "mark registrations", what := "subject to expungement and reexamination include collective and certification marks", quote := "Registrations subject to expungement and reexamination" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.92», "g/2", some 19⟩, rules := [{ kind := .effect, who := "use inquiry", what := "defined in § 2.2(k)(2) and § 2.2(k)(4) for collective and certification marks", refs := [⟨UsLaw.Cfr.T37.«s2.2», "k/2", some 12⟩, ⟨UsLaw.Cfr.T37.«s2.2», "k/4", some 14⟩], quote := "use that is the subject of" }] }],
-    worded := [none, some 0, some 1, some 3, some 4, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 15, some 16, some 18, some 19] }
-
-noncomputable def c_s2_93 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s2.93»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s2.93», "a", some 0⟩, rules := [{ kind := .duty, who := "Office", what := "require registrant to provide evidence of use or excusable nonuse", refs := [⟨UsLaw.Cfr.T37.«s2.92», "f/2", some 16⟩], quote := "" },
-        { kind := .permission, who := "Office", what := "include requirements under §§ 2.11, 2.23, and 2.189", refs := [⟨UsLaw.Cfr.T37.«s2.11», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.23», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.189», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.93», "b", some 1⟩, rules := [{ kind := .duty, who := "registrant", what := "submit response within three months from issue date", exc := ["notified otherwise in Office action"], quote := "" },
-        { kind := .permission, who := "registrant", what := "extend response time by one month upon timely request", quote := "" },
-        { kind := .effect, who := "non-final Office action proceeding", what := "terminate and cancel registration as to relevant goods or services", when := "registrant fails to timely respond or extend", quote := "" },
-        { kind := .permission, who := "registrant", what := "be granted thirty days or remaining response time", when := "response is substantially complete bona fide attempt", quote := "" },
-        { kind := .duty, who := "registrant", what := "sign response by registrant, authority, or qualified practitioner", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e/2", some 13⟩], quote := "" },
-        { kind := .duty, who := "registrant", what := "submit responses and extension requests through TEAS", quote := "" },
-        { kind := .effect, who := "email or facsimile response", what := "receive no date of receipt", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.93», "b/i", some 2⟩, rules := [{ kind := .procedure, who := "registrant", what := "submit evidence of mark use in commerce", scope := "expungement", refs := [⟨UsLaw.Cfr.T37.«s2.91», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.92», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.93», "b/ii", some 3⟩, rules := [{ kind := .procedure, who := "registrant", what := "submit verified statements and evidence showing excused nonuse", scope := "expungement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.93», "b/iii", some 4⟩, rules := [{ kind := .procedure, who := "registrant", what := "delete goods and/or services at issue in proceeding", scope := "expungement", refs := [⟨UsLaw.Cfr.T37.«s2.93», "ii/3/d", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.93», "i", some 5⟩, rules := [{ kind := .procedure, who := "registrant", what := "submit evidence of mark use in commerce on relevant date", scope := "reexamination", refs := [⟨UsLaw.Cfr.T37.«s2.91», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.93», "ii", some 6⟩, rules := [{ kind := .procedure, who := "registrant", what := "delete goods and/or services at issue in proceeding", scope := "reexamination", refs := [⟨UsLaw.Cfr.T37.«s2.93», "ii/3/d", some 16⟩], quote := "" },
-        { kind := .duty, who := "registrant", what := "accompany evidence with numbered verified statement, labeling, and index", refs := [⟨UsLaw.Cfr.T37.«s2.56», "", none⟩], quote := "" },
-        { kind := .duty, who := "Office", what := "review registrant evidence and determine compliance with requirements", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.93», "ii/1", some 7⟩, rules := [{ kind := .duty, who := "Office", what := "issue final Office action addressing evidence and decision", when := "timely response fails to rebut nonuse or comply", quote := "" },
-        { kind := .permission, who := "registrant", what := "respond within three months from final action issue date", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.93», "ii/1/i", some 8⟩, rules := [{ kind := .procedure, who := "registrant", what := "file request for reconsideration of final Office action", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.93», "ii/1/ii", some 9⟩, rules := [{ kind := .procedure, who := "registrant", what := "file appeal to Trademark Trial and Appeal Board", refs := [⟨UsLaw.Cfr.T37.«s2.141», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.93», "ii/2/i", some 11⟩, rules := [{ kind := .procedure, who := "registrant", what := "file reconsideration request prior to appeal expiration", refs := [⟨UsLaw.Cfr.T37.«s2.142», "a/2", some 2⟩], quote := "" },
-        { kind := .effect, who := "filing request for reconsideration", what := "does not stay or extend time for appeal or petition", refs := [⟨UsLaw.Cfr.T37.«s2.93», "ii/2/ii", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.93», "ii/2/ii", some 12⟩, rules := [{ kind := .permission, who := "registrant", what := "file petition to Director for relief from final requirement", refs := [⟨UsLaw.Cfr.T37.«s2.11», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.23», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.146», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.189», "", none⟩], quote := "" },
-        { kind := .duty, who := "registrant", what := "comply with requirement within three months or 30 days", when := "petition to Director is denied", quote := "" },
-        { kind := .prohibition, who := "registrant", what := "appeal to Board a requirement decided by Director", refs := [⟨UsLaw.Cfr.T37.«s2.146», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.93», "ii/3/i", some 14⟩, rules := [{ kind := .effect, who := "proceeding", what := "terminate and receive notice of termination", when := "registrant rebuts prima facie nonuse and complies", refs := [⟨UsLaw.Cfr.T37.«s2.94», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.93», "ii/3/ii", some 15⟩, rules := [{ kind := .effect, who := "proceeding", what := "terminate and receive notice of termination after appeal time", when := "registrant fails to comply or rebut nonuse", refs := [⟨UsLaw.Cfr.T37.«s2.94», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.93», "ii/3/d", some 16⟩, rules := [{ kind := .permission, who := "registrant", what := "request deletion of goods and/or services at issue", quote := "" },
-        { kind := .prohibition, who := "registrant", what := "make other amendment to identification of goods or services", quote := "" },
-        { kind := .effect, who := "acceptable deletion request", what := "takes immediate effect without reinsertion or expansion", quote := "" },
-        { kind := .penalty, who := "registrant", what := "fee under § 2.161(c) or § 7.37(c)", when := "deletion after submission and prior to acceptance", refs := [⟨UsLaw.Cfr.T37.«s2.161», "c", some 26⟩, ⟨UsLaw.Cfr.T37.«s7.37», "c", some 28⟩], quote := "" },
-        { kind := .effect, who := "other submission filed after Office action", what := "does not constitute sufficient response to Office action", refs := [⟨UsLaw.Cfr.T37.«s2.172», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.173», "", none⟩], quote := "" },
-        { kind := .duty, who := "registrant", what := "notify Office of other submission in timely response", quote := "" },
-        { kind := .effect, who := "deletion of goods and/or services at issue", what := "renders proceeding moot as to those goods or services", refs := [⟨UsLaw.Cfr.T37.«s2.172», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.173», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 14, some 15, some 16] }
-
-noncomputable def c_s2_94 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s2.94»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s2.94», "", none⟩, rules := [{ kind := .duty, who := "Office", what := "issue notice of termination memorializing final proceeding disposition", quote := "" },
-        { kind := .effect, who := "registration", what := "cancelled in whole or in part where appropriate", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s2_99 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s2.99»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s2.99», "a", some 0⟩, rules := [{ kind := .procedure, who := "lawful concurrent user application", what := "be examined in same manner as other applications", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.99», "b", some 1⟩, rules := [{ kind := .duty, who := "Office", what := "publish mark in Official Gazette", when := "applicant appears entitled subject to concurrent use", refs := [⟨UsLaw.Cfr.T37.«s2.80», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.99», "c", some 2⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "send notice of institution to plaintiff and defendants", when := "no opposition filed or oppositions dismissed", quote := "" },
-        { kind := .permission, who := "Trademark Trial and Appeal Board", what := "transmit notice of institution via email", when := "party provided email address to Office", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.99», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "include web link or web address in notice", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.99», "d/2", some 5⟩, rules := [{ kind := .exemption, who := "acknowledged applicant or registrant", what := "not required to file answer to notice", quote := "" },
-        { kind := .duty, who := "other specified concurrent user", what := "file answer within forty days after notice issuance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.99», "d/3", some 6⟩, rules := [{ kind := .effect, who := "defaulting user failing to answer", what := "preclude claim of right beyond application acknowledgement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.99», "e", some 7⟩, rules := [{ kind := .effect, who := "applicant for concurrent use registration", what := "bears burden of proving entitlement", quote := "" },
-        { kind := .effect, who := "application with latest filing date", what := "deemed junior party", quote := "" },
-        { kind := .effect, who := "unapplied specified excepted user", what := "considered senior party to every applicant party", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.99», "f", some 8⟩, rules := [{ kind := .prohibition, who := "Office", what := "institute concurrent use proceeding", cond := ["competent court finally determined concurrent use rights", "conditions in (1)-(5) fulfilled"], refs := [⟨UsLaw.Cfr.T37.«s2.99», "f/1", some 9⟩, ⟨UsLaw.Cfr.T37.«s2.99», "f/2", some 10⟩, ⟨UsLaw.Cfr.T37.«s2.99», "f/3", some 11⟩, ⟨UsLaw.Cfr.T37.«s2.99», "f/4", some 12⟩, ⟨UsLaw.Cfr.T37.«s2.99», "f/5", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.99», "f/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.99», "f/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.99», "f/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.99», "f/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.99», "f/5", some 13⟩, rules := [{ kind := .duty, who := "Office", what := "prepare and institute concurrent use proceeding", cond := ["any condition in paragraph (f) not satisfied"], refs := [⟨UsLaw.Cfr.T37.«s2.99», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.99», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.99», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.99», "d/1", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.99», "d/2", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.99», "d/3", some 6⟩, ⟨UsLaw.Cfr.T37.«s2.99», "e", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.99», "g", some 14⟩, rules := [{ kind := .effect, who := "registration or application", what := "registrations on Supplemental Register, 1920 Act, 44 or 66(a) excluded", refs := [⟨UsLaw.Cfr.T37.«s2.76», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.88», "", none⟩], quote := "not subject to concurrent use registration proceedings" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.99», "h", some 15⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "consider concurrent use rights only in concurrent use registration proceeding", quote := "determine concurrent use rights only in the" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s3_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.1», "", none⟩, rules := [{ kind := .definition, who := "Application", what := "specified national, international, or trademark applications", quote := "Application means a national application for patent," },
-        { kind := .definition, who := "Assignment", what := "transfer of right, title, and interest", quote := "Assignment means a transfer by a party" },
-        { kind := .definition, who := "Document", what := "document requested to be recorded affecting interest", refs := [⟨UsLaw.Cfr.T37.«s3.11», "", none⟩], quote := "Document means a document which a party" },
-        { kind := .definition, who := "Office", what := "United States Patent and Trademark Office", quote := "Office means the United States Patent and" },
-        { kind := .definition, who := "Recorded document", what := "document recorded in Office pursuant to § 3.11", refs := [⟨UsLaw.Cfr.T37.«s3.11», "", none⟩], quote := "Recorded document means a document which has" },
-        { kind := .definition, who := "Registration", what := "trademark registration issued by Office", quote := "Registration means a trademark registration issued by" }] }],
-    worded := [none] }
-
-noncomputable def c_s3_11 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.11», "a", some 0⟩, rules := [{ kind := .duty, who := "Office", what := "record assignments and affecting documents with cover sheets", refs := [⟨UsLaw.Cfr.T37.«s3.28», "", none⟩, ⟨UsLaw.Cfr.T37.«s3.31», "", none⟩], quote := "Assignments of applications, patents, and registrations," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.11», "b", some 1⟩, rules := [{ kind := .duty, who := "executive departments and agencies", what := "forward licenses, assignments, and government interests promptly", quote := "forward promptly to the Director for recording" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.11», "c", some 2⟩, rules := [{ kind := .duty, who := "Office", what := "record joint research agreement or excerpt", quote := "A joint research agreement or an excerpt" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s11.803», "a", some 0⟩, rules := [{ kind := .duty, who := "practitioner", what := "inform OED Director and authority of practitioner misconduct", cond := ["violation raises substantial question of fitness"], quote := "shall inform the OED Director and any" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.803», "b", some 1⟩, rules := [{ kind := .duty, who := "practitioner", what := "inform appropriate authority of judicial official's conduct violation", cond := ["violation raises substantial question of fitness"], quote := "shall inform the appropriate authority" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.803», "c", some 2⟩, rules := [{ kind := .exemption, who := "information", what := "disclosure not required", cond := ["protected by 11.106 or gained in assistance program"], refs := [⟨UsLaw.Cfr.T37.«s11.106», "", none⟩], quote := "provisions of this section do not require" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s3_16 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.16»,
+noncomputable def c_s11_804 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s11.804»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.16», "", none⟩, rules := [{ kind := .prohibition, who := "applicant", what := "assign intent-to-use trademark application", exc := ["assigned to successor of ongoing business"], when := "before allegation of use filed", quote := "Before an allegation of use under either" }] }],
-    worded := [none] }
-
-noncomputable def c_s3_21 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.21», "", none⟩, rules := [{ kind := .duty, who := "party", what := "identify patent or application by specified identifier", refs := [⟨UsLaw.Cfr.T37.«s1.53», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s1.53», "c", some 4⟩], quote := "An assignment relating to a patent must" }] }],
-    worded := [none] }
-
-noncomputable def c_s3_24 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.24», "a", some 0⟩, rules := [{ kind := .procedure, who := "submitter", what := "submit digitized images in TIFF or prescribed format", refs := [⟨UsLaw.Cfr.T37.«s3.11», "", none⟩], quote := "All documents must be submitted as digitized" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.24», "b", some 1⟩, rules := [{ kind := .procedure, who := "submitter", what := "submit on one side with margins and no originals", refs := [⟨UsLaw.Cfr.T37.«s3.11», "", none⟩], quote := "For paper or facsimile submissions: Either a" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s3_25 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.25», "a", some 0⟩, rules := [{ kind := .duty, who := "submitter", what := "submit cover sheet and original copy, extract, or statement", refs := [⟨UsLaw.Cfr.T37.«s3.25», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s3.25», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s3.25», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s3.31», "", none⟩], quote := "To record documents affecting title to a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.25», "a/1", some 1⟩, rules := [{ kind := .effect, who := "recording submission option", what := "copy of original document", refs := [⟨UsLaw.Cfr.T37.«s3.25», "a", some 0⟩], quote := "A copy of the original document;" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.25», "a/2", some 2⟩, rules := [{ kind := .effect, who := "recording submission option", what := "copy of extract evidencing effect on title", refs := [⟨UsLaw.Cfr.T37.«s3.25», "a", some 0⟩], quote := "A copy of an extract from the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.25», "a/3", some 3⟩, rules := [{ kind := .effect, who := "recording submission option", what := "statement signed by conveying and receiving parties", refs := [⟨UsLaw.Cfr.T37.«s3.25», "a", some 0⟩], quote := "A statement signed by both the party" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.25», "b", some 4⟩, rules := [{ kind := .duty, who := "submitter", what := "submit legible cover sheet for name changes", refs := [⟨UsLaw.Cfr.T37.«s3.31», "", none⟩], quote := "Only a legible cover sheet is required" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.25», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "submitter", what := "submit digitized TIFF images with one-inch margins", quote := "All documents must be submitted as digitized" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.25», "c/2", some 7⟩, rules := [{ kind := .procedure, who := "submitter", what := "submit on one side of white paper with margins", quote := "All documents should be submitted on white" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7] }
-
-noncomputable def c_s3_26 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.26», "", none⟩, rules := [{ kind := .duty, who := "Office", what := "record non-English documents only if accompanied by signed translation", quote := "The Office will accept and record non-English" }] }],
-    worded := [none] }
-
-noncomputable def c_s3_27 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.27», "", none⟩, rules := [{ kind := .procedure, who := "submitter", what := "address mailed documents to Mail Stop Assignment Recordation Services", exc := ["filed together with new applications"], quote := "Documents and cover sheets submitted by mail" }] }],
-    worded := [none] }
-
-noncomputable def c_s3_28 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.28», "", none⟩, rules := [{ kind := .duty, who := "party submitting document", what := "include single cover sheet referring to relevant applications or registrations", refs := [⟨UsLaw.Cfr.T37.«s3.31», "", none⟩], quote := "must include a single cover sheet" },
-        { kind := .duty, who := "party submitting document", what := "submit separate patent and trademark cover sheets with document copies", cond := ["document includes interests in both patents and trademarks"], quote := "separate patent and trademark cover sheets" },
-        { kind := .procedure, who := "Office", what := "return document and incomplete cover sheet for proper completion", cond := ["document not accompanied by completed cover sheet"], refs := [⟨UsLaw.Cfr.T37.«s3.51», "", none⟩], quote := "will be returned pursuant to § 3.51" }] }],
-    worded := [none] }
-
-noncomputable def c_s3_31 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "a/1", some 1⟩, rules := [{ kind := .duty, who := "party submitting cover sheet", what := "include name of party conveying the interest", refs := [⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "The name of the party conveying" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "a/2", some 2⟩, rules := [{ kind := .duty, who := "party submitting cover sheet", what := "include name and address of party receiving the interest", refs := [⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "The name and address of the party" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "a/3", some 3⟩, rules := [{ kind := .duty, who := "party submitting cover sheet", what := "describe interest conveyed or transaction to be recorded", refs := [⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "A description of the interest conveyed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "party submitting cover sheet", what := "identify each trademark registration number and application number", cond := ["trademark assignment or name change", "known"], refs := [⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "Each trademark registration number and each" },
-        { kind := .duty, who := "party submitting cover sheet", what := "submit application copy or trademark reproduction with estimated receipt date", cond := ["trademark assignment or name change", "application number not known"], refs := [⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "a copy of the application or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "party submitting cover sheet", what := "identify each application number or registration number or indicate co-filing", cond := ["other document affecting title"], refs := [⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "Each trademark or patent application number" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "a/5", some 7⟩, rules := [{ kind := .duty, who := "party submitting cover sheet", what := "include name and address for correspondence regarding recording request", refs := [⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "The name and address of the party" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "a/6", some 8⟩, rules := [{ kind := .duty, who := "party submitting cover sheet", what := "include date document was executed", refs := [⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "The date the document was executed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "a/7", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "a/7/i", some 10⟩, rules := [{ kind := .duty, who := "person signing electronic cover sheet", what := "place symbol between forward slash marks in signature block", cond := ["assignment document or name change filed electronically"], exc := ["signing using other electronic signature specified by Director"], refs := [⟨UsLaw.Cfr.T37.«s3.31», "a/7/ii", some 11⟩], quote := "Place a symbol comprised of letters" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "a/7/ii", some 11⟩, rules := [{ kind := .permission, who := "person signing electronic cover sheet", what := "sign cover sheet using other electronic signature specified by Director", cond := ["assignment document or name change filed electronically"], quote := "Sign the cover sheet using some" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "a/8", some 12⟩, rules := [{ kind := .duty, who := "party submitting cover sheet", what := "state entity and citizenship of party receiving interest", cond := ["trademark assignment"], refs := [⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "For trademark assignments, the entity and" },
-        { kind := .duty, who := "party submitting cover sheet", what := "set forth names, entities, and citizenship of general partners/members", cond := ["trademark assignment", "receiving party is domestic partnership or joint venture"], refs := [⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "set forth the names, legal entities" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "b", some 13⟩, rules := [{ kind := .purpose, who := "Office", what := "discourage referencing both patents and trademarks to prevent public disclosure", quote := "should not refer to both patents" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "c", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "c/1", some 15⟩, rules := [{ kind := .duty, who := "party submitting cover sheet", what := "indicate that document relates to a Government interest", cond := ["seeking to record governmental interest under § 3.11(b)"], refs := [⟨UsLaw.Cfr.T37.«s3.11», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "Indicate that the document relates to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "c/2", some 16⟩, rules := [{ kind := .duty, who := "party submitting cover sheet", what := "indicate document does not affect title", cond := ["seeking to record governmental interest", "applicable"], refs := [⟨UsLaw.Cfr.T37.«s3.41», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "Indicate, if applicable, that the document" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "d", some 17⟩, rules := [{ kind := .procedure, who := "party submitting cover sheet", what := "include identification or description of trademark", cond := ["seeking to record document against trademark"], refs := [⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "should include, in addition to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "e", some 18⟩, rules := [{ kind := .procedure, who := "party submitting cover sheet", what := "contain number of applications, patents, or registrations and total fee", refs := [⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "should contain the number of applications" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "f", some 19⟩, rules := [{ kind := .procedure, who := "party submitting cover sheet", what := "include citizenship of party conveying the interest", cond := ["trademark cover sheet"], quote := "should include the citizenship of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "g", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "g/1", some 21⟩, rules := [{ kind := .duty, who := "party submitting cover sheet", what := "identify document as a joint research agreement", cond := ["seeking to record joint research agreement under § 3.11(c)"], refs := [⟨UsLaw.Cfr.T37.«s3.11», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "Identify the document as a “joint" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "g/2", some 22⟩, rules := [{ kind := .duty, who := "party submitting cover sheet", what := "indicate name of owner of application or patent", cond := ["seeking to record joint research agreement under § 3.11(c)"], refs := [⟨UsLaw.Cfr.T37.«s3.11», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "Indicate the name of the owner" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "g/3", some 23⟩, rules := [{ kind := .duty, who := "party submitting cover sheet", what := "indicate name of each other party to joint research agreement", cond := ["seeking to record joint research agreement under § 3.11(c)"], refs := [⟨UsLaw.Cfr.T37.«s3.11», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "Indicate the name of each other" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "g/4", some 24⟩, rules := [{ kind := .duty, who := "party submitting cover sheet", what := "indicate date joint research agreement was executed", cond := ["seeking to record joint research agreement under § 3.11(c)"], refs := [⟨UsLaw.Cfr.T37.«s3.11», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "Indicate the date the joint research" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.31», "h", some 25⟩, rules := [{ kind := .effect, who := "Patent Law Treaty Model Form", what := "satisfies assignment cover sheet requirement for patent application or patent", exc := ["assignment is oath or declaration under § 1.63"], refs := [⟨UsLaw.Cfr.T37.«s1.63», "", none⟩, ⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "will be satisfied by the Patent" },
-        { kind := .duty, who := "party submitting cover sheet", what := "contain conspicuous indication of intent to utilize assignment as oath/declaration", cond := ["assignment utilized under § 1.63"], refs := [⟨UsLaw.Cfr.T37.«s1.63», "", none⟩, ⟨UsLaw.Cfr.T37.«s3.28», "", none⟩], quote := "must contain a conspicuous indication of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s3_34 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.34», "a", some 0⟩, rules := [{ kind := .effect, who := "Office", what := "error in cover sheet will be corrected", cond := ["error apparent upon comparison", "corrected cover sheet filed"], refs := [⟨UsLaw.Cfr.T37.«s3.34», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s3.34», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s3.11», "", none⟩], quote := "will be corrected only if" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.34», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.34», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.34», "b", some 3⟩, rules := [{ kind := .duty, who := "party filing corrected cover sheet", what := "accompany cover sheet with original document copy and recording fee", refs := [⟨UsLaw.Cfr.T37.«s3.41», "", none⟩], quote := "must be accompanied by a copy" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s3_41 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.41», "a", some 0⟩, rules := [{ kind := .duty, who := "party requesting recording", what := "accompany request with appropriate fee for each identified property", exc := ["exempt under paragraph (b)"], refs := [⟨UsLaw.Cfr.T37.«s3.41», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s1.21», "h", some 33⟩], quote := "must be accompanied by the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.41», "b", some 1⟩, rules := [{ kind := .exemption, who := "party filing document under EO 9424", what := "exempt from recording fee for each patent application and patent", cond := ["document does not affect title", "properly submitted"], refs := [⟨UsLaw.Cfr.T37.«s3.41», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s3.41», "b/2", some 3⟩], quote := "No fee is required for each" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.41», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.41», "b/2", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s3_51 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.51», "", none⟩, rules := [{ kind := .effect, who := "document meeting recording requirements", what := "recording date is date document is filed in the Office", quote := "date of recording of a document" },
-        { kind := .effect, who := "document not meeting § 3.21 identification requirements", what := "will not be recorded", refs := [⟨UsLaw.Cfr.T37.«s3.21», "", none⟩], quote := "will not be recorded" },
-        { kind := .procedure, who := "Office", what := "return document not meeting requirements for correction where address available", quote := "will be returned for correction to" },
-        { kind := .effect, who := "returned papers", what := "original filing date deemed recording date if resubmitted within period", cond := ["corrected and resubmitted within time specified in letter"], quote := "consider the original date of filing" },
-        { kind := .permission, who := "party resubmitting returned papers", what := "use procedure in § 1.8 or § 1.10 for postal deposit benefit", refs := [⟨UsLaw.Cfr.T37.«s1.8», "", none⟩, ⟨UsLaw.Cfr.T37.«s1.10», "", none⟩], quote := "may be used for resubmissions of" },
-        { kind := .effect, who := "returned papers", what := "date of filing corrected papers considered recording date", cond := ["not corrected and resubmitted within specified period"], quote := "date of filing of the corrected" },
-        { kind := .prohibition, who := "Office", what := "must not extend specified period to resubmit returned papers", quote := "will not be extended" }] }],
-    worded := [none] }
-
-noncomputable def c_s3_54 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.54», "", none⟩, rules := [{ kind := .effect, who := "document recorded under § 3.11", what := "recording does not determine document validity or effect on title", refs := [⟨UsLaw.Cfr.T37.«s3.11», "", none⟩], quote := "is not a determination by the" },
-        { kind := .power, who := "Office", what := "determine effect of document when necessary, including authority to act", quote := "will determine what effect a document" }] }],
-    worded := [none] }
-
-noncomputable def c_s3_56 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.56»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.56», "", none⟩, rules := [{ kind := .effect, who := "recorded conditional assignment", what := "regarded as absolute assignment for Office purposes until cancelled", quote := "regarded as absolute assignments for Office" },
-        { kind := .effect, who := "Office", what := "does not determine whether conditional assignment conditions have been fulfilled", quote := "does not determine whether such conditions" }] }],
-    worded := [none] }
-
-noncomputable def c_s3_58 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.58»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.58», "a", some 0⟩, rules := [{ kind := .duty, who := "Office", what := "maintain Departmental Register for governmental interests under EO 9424", quote := "will maintain a Departmental Register to" },
-        { kind := .effect, who := "Departmental Register", what := "not open to public inspection; available to authorized Government representatives", refs := [⟨UsLaw.Cfr.T37.«s1.12», "", none⟩], quote := "will not be open to public" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.58», "b", some 1⟩, rules := [{ kind := .duty, who := "Office", what := "maintain Secret Register for governmental interests under EO 9424", quote := "will maintain a Secret Register to" },
-        { kind := .duty, who := "Office", what := "place instrument on Secret Register upon department or agency request", quote := "will be placed on this Secret" },
-        { kind := .prohibition, who := "Office", what := "give no information or permit inspection concerning Secret Register instrument", exc := ["written authority of submitting agency head and Director approval"], quote := "No information will be given concerning" },
-        { kind := .procedure, who := "person examining Secret Register", what := "examine only specified instrument in presence of designated PTO official", quote := "examination must take place in the" },
-        { kind := .duty, who := "submitting department or agency", what := "record instrument anew in Departmental Register when secrecy no longer required", refs := [⟨UsLaw.Cfr.T37.«s3.58», "a", some 0⟩], quote := "must be recorded anew in the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s3_61 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.61», "", none⟩, rules := [{ kind := .permission, who := "non-domiciled assignee", what := "designate domestic representative in document filed in USPTO", cond := ["assignee not domiciled in United States"], quote := "may designate a domestic representative in" },
-        { kind := .procedure, who := "non-domiciled assignee", what := "state name and address of US resident for process service", quote := "designation should state the name and" }] }],
-    worded := [none] }
-
-noncomputable def c_s3_71 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.71», "a", some 0⟩, rules := [{ kind := .permission, who := "patent assignee", what := "conduct prosecution of national patent application, supplemental examination, or reexamination", refs := [⟨UsLaw.Cfr.T37.«s3.71», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s1.46», "", none⟩, ⟨UsLaw.Cfr.T37.«s3.73», "c/3", some 11⟩], quote := "may conduct prosecution of a national" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.71», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.71», "b/1", some 2⟩, rules := [{ kind := .definition, who := "assignee(s) who can prosecute", what := "assignee of entire right, title, and interest in application/patent", quote := "An assignee of the entire right" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.71», "b/2", some 3⟩, rules := [{ kind := .definition, who := "assignee(s) who can prosecute", what := "all partial assignees and inventors who together own entire interest", quote := "All partial assignees, or all partial" },
-        { kind := .definition, who := "partial assignee", what := "any assignee having less than entire right, title, and interest", quote := "A partial assignee is any assignee" },
-        { kind := .definition, who := "assignee", what := "single entire interest assignee or all partial assignees and inventors", scope := "patent matters under this chapter", quote := "The word “assignee” as used" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.71», "c", some 4⟩, rules := [{ kind := .procedure, who := "assignee", what := "become of record as applicant by filing signed § 3.73(c) statement", refs := [⟨UsLaw.Cfr.T37.«s1.46», "", none⟩, ⟨UsLaw.Cfr.T37.«s3.73», "c", some 4⟩], quote := "becomes of record as the applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.71», "d", some 5⟩, rules := [{ kind := .permission, who := "trademark assignee", what := "prosecute application, maintain registration, or file papers against third party", refs := [⟨UsLaw.Cfr.T37.«s3.73», "b", some 1⟩], quote := "may prosecute a trademark application, submit" },
-        { kind := .duty, who := "trademark assignee", what := "establish ownership in compliance with § 3.73(b)", refs := [⟨UsLaw.Cfr.T37.«s3.73», "b", some 1⟩], quote := "must establish ownership in compliance with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s3_73 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.73»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.73», "a", some 0⟩, rules := [{ kind := .effect, who := "original applicant", what := "presumed owner of patent or trademark application/patent/registration unless assigned", quote := "presumed to be the owner of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.73», "b", some 1⟩, rules := [{ kind := .duty, who := "trademark assignee", what := "establish ownership to satisfaction of Director to take action", refs := [⟨UsLaw.Cfr.T37.«s3.73», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s3.73», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s3.73», "b/2", some 3⟩], quote := "must establish its ownership of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.73», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "trademark assignee", what := "submit signed statement identifying assignee with chain-of-title documentary evidence", refs := [⟨UsLaw.Cfr.T37.«s3.11», "", none⟩], quote := "submitting to the Office a signed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.73», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "trademark assignee", what := "submit signed statement specifying Office recordation location of chain of title", quote := "statement specifying where documentary evidence of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.73», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.73», "c/1/i", some 6⟩, rules := [{ kind := .procedure, who := "patent assignee", what := "submit signed statement with chain-of-title evidence and recordation affirmation statement", cond := ["assignee not original applicant", "establishing ownership"], refs := [⟨UsLaw.Cfr.T37.«s3.11», "", none⟩, ⟨UsLaw.Cfr.T37.«s3.73», "a", some 0⟩], quote := "statement affirming that the documentary evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.73», "c/1/ii", some 7⟩, rules := [{ kind := .procedure, who := "patent assignee", what := "submit signed statement specifying Office recordation location of chain of title", cond := ["assignee not original applicant", "establishing ownership"], refs := [⟨UsLaw.Cfr.T37.«s3.73», "a", some 0⟩], quote := "statement specifying where documentary evidence of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.73», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.73», "c/2/i", some 9⟩, rules := [{ kind := .power, who := "Office", what := "refuse ownership establishment unless each assignee establishes ownership percentage accounting entirely", cond := ["submission by assignee of less than entire interest"], quote := "may refuse to accept the submission" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.73», "c/2/ii", some 10⟩, rules := [{ kind := .power, who := "Office", what := "refuse ownership establishment unless assignees identify parties who together own entirely", cond := ["submission by assignee of less than entire interest"], quote := "submits a statement identifying the parties" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.73», "c/3", some 11⟩, rules := [{ kind := .power, who := "Director", what := "determine which purported assignee may control application prosecution", cond := ["two or more assignees file conflicting statements"], refs := [⟨UsLaw.Cfr.T37.«s3.73», "c/1", some 5⟩], quote := "Director will determine which, if any" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.73», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.73», "d/1", some 13⟩, rules := [{ kind := .procedure, who := "person signing submission", what := "include statement of authorization to act on behalf of assignee", refs := [⟨UsLaw.Cfr.T37.«s3.73», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s3.73», "c/1", some 5⟩], quote := "statement that the person signing the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.73», "d/2", some 14⟩, rules := [{ kind := .procedure, who := "person signing submission", what := "sign having apparent authority to act on behalf of assignee", refs := [⟨UsLaw.Cfr.T37.«s3.73», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s3.73», "c/1", some 5⟩], quote := "person having apparent authority to sign" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.73», "d/3", some 15⟩, rules := [{ kind := .procedure, who := "person signing submission", what := "sign as practitioner of record", scope := "patent matters only", refs := [⟨UsLaw.Cfr.T37.«s3.73», "c/1", some 5⟩], quote := "being signed by a practitioner of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s3_81 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.81»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.81», "a", some 0⟩, rules := [{ kind := .permission, who := "Office", what := "issue patent in name of assignee upon request with issue fee", cond := ["assignment previously recorded or stated filed for recordation"], refs := [⟨UsLaw.Cfr.T37.«s3.11», "", none⟩], quote := "may issue in the name of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.81», "b", some 1⟩, rules := [{ kind := .duty, who := "requester", what := "state assignment submitted before issuance and request certificate of correction", cond := ["request submitted after issue fee payment or correcting assignee name"], refs := [⟨UsLaw.Cfr.T37.«s1.20», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s1.323», "", none⟩, ⟨UsLaw.Cfr.T37.«s3.11», "", none⟩], quote := "must state that the assignment was" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.81», "c/1", some 3⟩, rules := [{ kind := .permission, who := "Office", what := "issue patent in names of assignee and inventor", cond := ["partial assignee together with inventor holds entire interest"], quote := "patent may issue in the names" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s3.81», "c/2", some 4⟩, rules := [{ kind := .permission, who := "Office", what := "issue patent in names of multiple assignees", cond := ["multiple assignees hold entire interest excluding all inventors"], quote := "patent may issue in the names" }] }],
-    worded := [some 0, some 1, some 3, some 4] }
-
-noncomputable def c_s3_85 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s3.85»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s3.85», "", none⟩, rules := [{ kind := .permission, who := "Office", what := "issue certificate of registration to assignee or in new applicant name", cond := ["timely written request filed and appropriate document recorded"], quote := "certificate of registration may be issued" },
-        { kind := .duty, who := "party requesting registration issuance", what := "state document filed for recordation if not yet recorded", cond := ["assignment or name change not recorded"], quote := "must state that the document has" },
-        { kind := .duty, who := "assignee", what := "make address of record in application file", quote := "address of the assignee must be" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s4.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s4.1», "", none⟩, rules := [{ kind := .purpose, who := "Office", what := "govern responsibilities under Inventors' Rights Act of 1999 to publish complaints", refs := [⟨UsLaw.Usc.T35.«s297», "", none⟩], quote := "regulations govern the Patent and Trademark" },
-        { kind := .effect, who := "Office", what := "will not conduct independent investigation of invention promoter", quote := "will not conduct any independent investigation" },
-        { kind := .effect, who := "injured party", what := "must pursue statutory civil remedies without Office involvement", refs := [⟨UsLaw.Usc.T35.«s297», "", none⟩], quote := "remedies must be pursued by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s4.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Invention Promoter", what := "entity offering/performing promotion services and advertising through mass media", exc := ["excluded under paragraphs (a)(1) through (a)(5)"], refs := [⟨UsLaw.Cfr.T37.«s4.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s4.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s4.2», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s4.2», "a/4", some 4⟩, ⟨UsLaw.Cfr.T37.«s4.2», "a/5", some 5⟩], quote := "Invention Promoter means any person, firm" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "b", some 6⟩, rules := [{ kind := .definition, who := "Customer", what := "individual entering contract with invention promoter for invention promotion services", quote := "Customer means any individual who enters" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "c", some 7⟩, rules := [{ kind := .definition, who := "Contract for Invention Promotion Services", what := "contract whereby invention promoter undertakes invention promotion services for customer", quote := "Contract for Invention Promotion Services means" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.2», "d", some 8⟩, rules := [{ kind := .definition, who := "Invention Promotion Services", what := "procurement or attempted procurement of entity to develop/market customer's invention", quote := "Invention Promotion Services means the procurement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s4_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s4.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "submit complaint concerning invention promoter with the Office", quote := "may submit a complaint concerning an" },
-        { kind := .prohibition, who := "Office", what := "must not accept complaint requesting confidentiality", quote := "will not accept any complaint that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b", some 1⟩, rules := [{ kind := .duty, who := "complainant", what := "clearly mark complaint and include required identifying information and signature", refs := [⟨UsLaw.Cfr.T37.«s4.3», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s4.3», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s4.3», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s4.3», "b/4", some 5⟩, ⟨UsLaw.Cfr.T37.«s4.3», "b/5", some 6⟩, ⟨UsLaw.Cfr.T37.«s4.3», "b/6", some 7⟩, ⟨UsLaw.Cfr.T37.«s4.3», "b/7", some 8⟩], quote := "must be clearly marked, or otherwise" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "c", some 9⟩, rules := [{ kind := .procedure, who := "complainant", what := "fairly summarize action, include associated persons, and address to specified destination", quote := "should fairly summarize the action of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "d", some 10⟩, rules := [{ kind := .procedure, who := "Office", what := "return incomplete complaints or destroy complaint if address not provided", refs := [⟨UsLaw.Cfr.T37.«s4.3», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s4.3», "c", some 9⟩], quote := "will be returned. If complainant's" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "e", some 11⟩, rules := [{ kind := .procedure, who := "complainant", what := "omit original documents from complaint", quote := "No originals of documents should be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.3», "f", some 12⟩, rules := [{ kind := .right, who := "complainant or named customer", what := "withdraw complaint at any time prior to publication", quote := "can be withdrawn by the complainant" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s4_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s4.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s4.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Office", what := "notify invention promoter and grant 30 days to respond", cond := ["submission meets complaint requirements"], quote := "will be notified of the complaint" },
-        { kind := .duty, who := "Office", what := "make promoter response or complaint publicly available", quote := "will be made available to the" },
-        { kind := .duty, who := "Office", what := "publish replies sent after complaint is made available to public", quote := "Replies sent after the complaint is" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.4», "b", some 1⟩, rules := [{ kind := .duty, who := "invention promoter", what := "mark response clearly and include promoter details, complaint reference, and signature", refs := [⟨UsLaw.Cfr.T37.«s4.4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s4.4», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s4.4», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s4.4», "b/4", some 5⟩], quote := "response must be clearly marked, or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.4», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.4», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.4», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s4.4», "b/4", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s4_5 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s4.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s4.5», "", none⟩, rules := [{ kind := .procedure, who := "USPTO", what := "publish Notice of Complaint Received on USPTO website", cond := ["complaint returned undelivered"], refs := [⟨UsLaw.Cfr.T37.«s4.5», "", none⟩], quote := "" },
-        { kind := .procedure, who := "USPTO", what := "publish Notice of Complaint in Official Gazette or Federal Register", cond := ["complaint returned undelivered", "USPTO website unavailable"], refs := [⟨UsLaw.Cfr.T37.«s4.5», "", none⟩], quote := "" },
-        { kind := .procedure, who := "invention promoter", what := "submit reply to Notice of Complaint", when := "within 30 days from notice", refs := [⟨UsLaw.Cfr.T37.«s4.5», "", none⟩], quote := "" },
-        { kind := .effect, who := "complaint alone", what := "becomes publicly available", cond := ["USPTO does not receive reply within 30 days"], refs := [⟨UsLaw.Cfr.T37.«s4.5», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_6 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s4.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s4.6», "", none⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "do not treat complaints against registered attorneys and agents", exc := ["complaint demonstrates invention promotion services involved"], refs := [⟨UsLaw.Cfr.T37.«s4.6», "", none⟩], quote := "" },
-        { kind := .procedure, who := "persons with complaints", what := "contact OED and state licensing bar discipline section", refs := [⟨UsLaw.Cfr.T37.«s4.6», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s5_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s5.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s5.1», "a", some 0⟩, rules := [{ kind := .procedure, who := "sender of correspondence", what := "address correspondence to Mail Stop L&R Commissioner for Patents", refs := [⟨UsLaw.Cfr.T37.«s5.1», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.1», "b/1", some 2⟩, rules := [{ kind := .definition, who := "application", what := "provisional, nonprovisional, international, or international design applications", refs := [⟨UsLaw.Cfr.T37.«s1.9», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.1», "b/2", some 3⟩, rules := [{ kind := .definition, who := "foreign application", what := "patent application, international application, or design application abroad", refs := [⟨UsLaw.Usc.T35.«s361», "", none⟩, ⟨UsLaw.Usc.T35.«s382», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.1», "c", some 4⟩, rules := [{ kind := .duty, who := "filer", what := "hand-carry to Licensing and Review or mail under paragraph (a)", refs := [⟨UsLaw.Cfr.T37.«s5.1», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.1», "c", some 4⟩], quote := "" },
-        { kind := .effect, who := "national security classified applications", what := "accepted by the Office", refs := [⟨UsLaw.Cfr.T37.«s5.1», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.1», "d", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "obtain secrecy order pursuant to § 5.2(a)", refs := [⟨UsLaw.Cfr.T37.«s5.2», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.1», "d", some 5⟩], quote := "" },
-        { kind := .duty, who := "Office", what := "set time period to declassify, obtain order, or submit evidence", cond := ["filed without notification pursuant to § 5.2(a)"], refs := [⟨UsLaw.Cfr.T37.«s5.2», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.1», "d", some 5⟩], quote := "" },
-        { kind := .duty, who := "Office", what := "again set time period to declassify, obtain order, or submit evidence", cond := ["good faith evidence submitted but application not declassified or ordered"], refs := [⟨UsLaw.Cfr.T37.«s5.2», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.1», "d", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.1», "e", some 6⟩, rules := [{ kind := .prohibition, who := "Office", what := "do not publish or allow application detrimental to national security", refs := [⟨UsLaw.Cfr.T37.«s1.211», "", none⟩, ⟨UsLaw.Cfr.T37.«s1.311», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "Office", what := "do not publish application under national security review", when := "earlier of six months from filing or three months from defense referral", refs := [⟨UsLaw.Cfr.T37.«s5.1», "e", some 6⟩], quote := "" },
-        { kind := .prohibition, who := "Office", what := "do not publish or allow classified application until declassified and unsealed", refs := [⟨UsLaw.Cfr.T37.«s1.211», "", none⟩, ⟨UsLaw.Cfr.T37.«s1.311», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.2», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.1», "f", some 7⟩, rules := [{ kind := .prohibition, who := "Office", what := "do not make foreign or defense-owned inventions available to defense agencies", refs := [⟨UsLaw.Cfr.T37.«s5.1», "f", some 7⟩], quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s5_11 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s5.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "obtain license under 35 U.S.C. 184 before filing foreign application", cond := ["invention made in US", "conditions in (1) or (2) met"], refs := [⟨UsLaw.Usc.T35.«s184», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s5.11», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "b", some 3⟩, rules := [{ kind := .effect, who := "license", what := "authorizes export of technical data for foreign application preparation or WIPO service", refs := [⟨UsLaw.Cfr.T37.«s5.11», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.11», "b/1", some 4⟩, ⟨UsLaw.Cfr.T37.«s5.11», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "c", some 6⟩, rules := [{ kind := .duty, who := "exporter", what := "comply with ITAR, EAR, or DOE export regulations", exc := ["US application on file six months without secrecy order"], refs := [⟨UsLaw.Cfr.T37.«s5.2», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.11», "c", some 6⟩], quote := "" },
-        { kind := .definition, who := "exported", what := "export as defined in ITAR, EAR, or activities under DOE regulations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "d", some 7⟩, rules := [{ kind := .prohibition, who := "applicant", what := "do not export or file application abroad under secrecy order", exc := ["done in accordance with § 5.5"], refs := [⟨UsLaw.Cfr.T37.«s5.2», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.5», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.11», "d", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "e", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "e/1", some 9⟩, rules := [{ kind := .exemption, who := "person filing abroad", what := "license under paragraph (a) not required", cond := ["invention not made in United States"], refs := [⟨UsLaw.Cfr.T37.«s5.11», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.11», "e/1", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "e/2", some 10⟩, rules := [{ kind := .exemption, who := "person filing abroad", what := "license under paragraph (a) not required", cond := ["US application unsealed and filed at least six months prior"], refs := [⟨UsLaw.Cfr.T37.«s5.2», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.11», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.11», "e/2", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "e/3", some 11⟩, rules := [{ kind := .exemption, who := "person filing abroad", what := "license under paragraph (a) not required for foreign amendments or divisions", cond := ["conditions in (i), (ii), and (iii) satisfied"], refs := [⟨UsLaw.Cfr.T37.«s5.11», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.11», "e/3", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "e/3/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "e/3/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "e/3/iii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.11», "f", some 15⟩, rules := [{ kind := .power, who := "USPTO", what := "revoke license at any time upon written notification", refs := [⟨UsLaw.Cfr.T37.«s5.11», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.11», "f", some 15⟩], quote := "" },
-        { kind := .effect, who := "foreign filing authorization", what := "revoked by imposition of secrecy order", refs := [⟨UsLaw.Cfr.T37.«s5.11», "f", some 15⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s5_12 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s5.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s5.12», "a", some 0⟩, rules := [{ kind := .effect, who := "filing US application on US-made invention", what := "considered to include petition for license under 35 U.S.C. 184", refs := [⟨UsLaw.Usc.T35.«s184», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.12», "a", some 0⟩], quote := "" },
-        { kind := .duty, who := "USPTO", what := "indicate on filing receipt or official notice if license granted", refs := [⟨UsLaw.Cfr.T37.«s5.12», "a", some 0⟩], quote := "" },
-        { kind := .permission, who := "applicant", what := "file subsequent petition under paragraph (b)", cond := ["initial automatic petition is not granted"], refs := [⟨UsLaw.Cfr.T37.«s5.12», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s5.12», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.12», "b", some 1⟩, rules := [{ kind := .duty, who := "petitioner", what := "include fee, address, and delivery instructions in petition", refs := [⟨UsLaw.Cfr.T37.«s1.17», "g", some 13⟩, ⟨UsLaw.Cfr.T37.«s5.12», "b", some 1⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s5_13 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s5.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s5.13», "", none⟩, rules := [{ kind := .duty, who := "petitioner", what := "accompany petition with legible copy of material", cond := ["no corresponding application filed in US"], refs := [⟨UsLaw.Cfr.T37.«s5.12», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s5.13», "", none⟩], quote := "" },
-        { kind := .effect, who := "legible copy of material", what := "retained as measure of license granted", refs := [⟨UsLaw.Cfr.T37.«s5.13», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s5_14 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s5.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s5.14», "a", some 0⟩, rules := [{ kind := .duty, who := "petitioner", what := "identify US application by number, filing date, inventor, and title", cond := ["corresponding US application on file"], refs := [⟨UsLaw.Cfr.T37.«s5.12», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s5.14», "a", some 0⟩], quote := "" },
-        { kind := .effect, who := "subject matter licensed", what := "measured by disclosure of US application", refs := [⟨UsLaw.Cfr.T37.«s5.14», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.14», "b", some 1⟩, rules := [{ kind := .procedure, who := "petitioner", what := "identify combined US applications in separate paragraphs", cond := ["two or more US applications referred to"], refs := [⟨UsLaw.Cfr.T37.«s5.14», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.14», "c", some 2⟩, rules := [{ kind := .duty, who := "petitioner", what := "furnish copy of foreign application containing undisclosed matter", refs := [⟨UsLaw.Cfr.T37.«s5.14», "c", some 2⟩], quote := "" },
-        { kind := .permission, who := "petitioner", what := "submit identifiable new matter in detail and remainder by reference", cond := ["all new matter is readily identifiable"], refs := [⟨UsLaw.Cfr.T37.«s5.14», "c", some 2⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s5_15 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s5.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s5.15», "a", some 0⟩, rules := [{ kind := .effect, who := "reviewed materials not required to be inspected", what := "eligible for license under paragraph (a)", refs := [⟨UsLaw.Usc.T35.«s181», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.12», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.15», "a", some 0⟩], quote := "" },
-        { kind := .effect, who := "license under paragraph (a)", what := "permits subsequent foreign amendments and divisions not altering invention nature", refs := [⟨UsLaw.Usc.T35.«s181», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.15», "a", some 0⟩], quote := "" },
-        { kind := .effect, who := "license under paragraph (a)", what := "includes export, amendments, and foreign prosecution authority", refs := [⟨UsLaw.Cfr.T37.«s5.11», "b", some 3⟩, ⟨UsLaw.Cfr.T37.«s5.15», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s5.15», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s5.15», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.15», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.15», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.15», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.15», "a/3/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.15», "a/3/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.15», "b", some 6⟩, rules := [{ kind := .effect, who := "materials required to be inspected under 35 U.S.C. 181", what := "eligible for license under paragraph (b)", refs := [⟨UsLaw.Usc.T35.«s181», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.15», "b", some 6⟩], quote := "" },
-        { kind := .effect, who := "license under paragraph (b)", what := "authorizes export and prosecution provided no additional subject matter involved", refs := [⟨UsLaw.Cfr.T37.«s5.11», "b", some 3⟩, ⟨UsLaw.Cfr.T37.«s5.15», "b", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.15», "c", some 7⟩, rules := [{ kind := .effect, who := "license under § 5.12(b)", what := "has paragraph (a) scope if specified in license", refs := [⟨UsLaw.Cfr.T37.«s5.12», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s5.13», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.15», "a", some 0⟩], quote := "" },
-        { kind := .permission, who := "licensee", what := "petition to change scope from paragraph (b) to (a)", refs := [⟨UsLaw.Cfr.T37.«s1.17», "g", some 13⟩, ⟨UsLaw.Cfr.T37.«s5.15», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.15», "b", some 6⟩], quote := "" },
-        { kind := .prohibition, who := "USPTO", what := "do not grant change petition if material required inspection", refs := [⟨UsLaw.Usc.T35.«s181», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.13», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.15», "c", some 7⟩], quote := "" },
-        { kind := .effect, who := "change in scope of license", what := "effective as of date petition granted", refs := [⟨UsLaw.Cfr.T37.«s5.15», "c", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.15», "d", some 8⟩, rules := [{ kind := .exemption, who := "applicant", what := "no license required for foreign prosecution papers without additional matter", cond := ["no license required to file foreign application"], refs := [⟨UsLaw.Cfr.T37.«s5.15», "d", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.15», "e", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "separately license foreign paper changing invention nature or disclosing munitions/nuclear data", refs := [⟨UsLaw.Usc.T35.«s181», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.15», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T37.«s5.15», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T37.«s5.15», "e", some 9⟩], quote := "" },
-        { kind := .duty, who := "applicant", what := "separately license foreign paper disclosing additional subject matter", cond := ["no license granted under § 5.12(a)"], refs := [⟨UsLaw.Cfr.T37.«s5.12», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.15», "e", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.15», "f", some 10⟩, rules := [{ kind := .permission, who := "licensee", what := "exercise multiple licenses by combining or dividing disclosures", cond := ["conditions in (1) and (2) met"], refs := [⟨UsLaw.Cfr.T37.«s5.15», "f/1", some 11⟩, ⟨UsLaw.Cfr.T37.«s5.15», "f/2", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.15», "f/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.15», "f/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.15», "g", some 13⟩, rules := [{ kind := .effect, who := "license", what := "does not apply to acts done before grant", refs := [⟨UsLaw.Cfr.T37.«s5.25», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.15», "g", some 13⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s5_18 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s5.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s5.18», "a", some 0⟩, rules := [{ kind := .exemption, who := "patent applicant", what := "need not obtain separate approval from Department of State", cond := ["applicant complies with 35 U.S.C. 184 regulations"], exc := ["applicant exports technical data exceeding patent application support"], refs := [⟨UsLaw.Usc.T35.«s184», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.11», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.12», "", none⟩], quote := "no separate approval from the Department" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.18», "b", some 1⟩, rules := [{ kind := .exemption, who := "patent applicant", what := "need not submit separate request for authority to export classified info", cond := ["application subject to secrecy order under § 5.2", "petition made under § 5.5 for filing abroad"], refs := [⟨UsLaw.Cfr.T37.«s5.2», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.5», "", none⟩], quote := "a separate request to the Department" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s5_19 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s5.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s5.19», "a", some 0⟩, rules := [{ kind := .exemption, who := "person", what := "need not obtain license to file patent application abroad", cond := ["foreign filing accords with §§ 5.11 through 5.25"], refs := [⟨UsLaw.Cfr.T37.«s5.11», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.25», "", none⟩], quote := "a license is not required in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.19», "b", some 1⟩, rules := [{ kind := .exemption, who := "person", what := "need not obtain export license for foreign-origin technical data application", cond := ["application prepared wholly from foreign data", "sent to foreign inventor for USPTO filing"], quote := "An export license is not required" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s5_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s5.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s5.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Commissioner for Patents", what := "issue secrecy order", when := "notified by defense agency that disclosure would be detrimental", refs := [⟨UsLaw.Cfr.T37.«s5.2», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.2», "b", some 1⟩, rules := [{ kind := .prohibition, who := "claimant", what := "do not make compensation request to Patent and Trademark Office", refs := [⟨UsLaw.Usc.T35.«s183», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.2», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.2», "c", some 2⟩, rules := [{ kind := .effect, who := "application disclosing significant part of secrecy application", what := "falls within scope of secrecy order", refs := [⟨UsLaw.Cfr.T37.«s5.2», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.2», "c", some 2⟩], quote := "" },
-        { kind := .duty, who := "applicant", what := "promptly bring pending application to attention of Licensing and Review", exc := ["application is already under secrecy order"], refs := [⟨UsLaw.Cfr.T37.«s5.2», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.2», "c", some 2⟩], quote := "" },
-        { kind := .duty, who := "applicant", what := "hand-carry subsequently filed application to L&R or mail under § 5.1(a)", refs := [⟨UsLaw.Cfr.T37.«s5.1», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.2», "c", some 2⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s5_20 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s5.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s5.20», "", none⟩, rules := [{ kind := .effect, who := "patent application", what := "deemed publicly available and generally authorized under DOE regulations", cond := ["filed per §§ 5.11-5.25", "eligible for foreign filing under 35 U.S.C. 184"], refs := [⟨UsLaw.Usc.T35.«s184», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.11», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.25», "", none⟩], quote := "is considered to be information available" }] }],
-    worded := [none] }
-
-noncomputable def c_s5_25 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s5.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s5.25», "a", some 0⟩, rules := [{ kind := .procedure, who := "petitioner", what := "must present petition under § 5.13 or § 5.14(a) with specified items", refs := [⟨UsLaw.Usc.T35.«s184», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.13», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.14», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.25», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s5.25», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s5.25», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s5.25», "a/4", some 7⟩], quote := "shall be presented in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.25», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "petitioner", what := "must list each foreign country where unlicensed material was filed", quote := "A listing of each of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.25», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "petitioner", what := "must provide dates on which material was filed in each country", quote := "The dates on which the material" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.25», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.25», "a/3/i", some 4⟩, rules := [{ kind := .procedure, who := "petitioner", what := "must aver subject matter was and is not under secrecy order", quote := "An averment that the subject matter" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.25», "a/3/ii", some 5⟩, rules := [{ kind := .procedure, who := "petitioner", what := "must show license was diligently sought after discovery of filing", quote := "A showing that the license has" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.25», "a/3/iii", some 6⟩, rules := [{ kind := .procedure, who := "petitioner", what := "must explain why material was filed abroad through error without license", refs := [⟨UsLaw.Cfr.T37.«s5.11», "", none⟩], quote := "An explanation of why the material" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.25», "a/4", some 7⟩, rules := [{ kind := .duty, who := "petitioner", what := "must pay required fee under § 1.17(g)", refs := [⟨UsLaw.Cfr.T37.«s1.17», "g", some 13⟩], quote := "The required fee (§ 1.17(g)" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.25», "b", some 8⟩, rules := [{ kind := .procedure, who := "petitioner", what := "must show facts rather than mere allegation of action through error", quote := "must include a showing of facts" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.25», "c", some 9⟩, rules := [{ kind := .procedure, who := "USPTO", what := "must set period of not less than thirty days to renew", when := "petition for retroactive license is denied", amt := ">= 30 days", quote := "a time period of not less" },
-        { kind := .effect, who := "petition for retroactive license", what := "deemed finally denied upon failure to renew within set time period", quote := "Failure to renew the petition within" },
-        { kind := .procedure, who := "petitioner", what := "may file petition under § 1.181 within two months of denial", when := "final denial of petition stands", amt := "2 months", refs := [⟨UsLaw.Cfr.T37.«s1.181», "", none⟩], quote := "unless a petition is filed under" },
-        { kind := .duty, who := "USPTO", what := "must make final rejection of application under 35 U.S.C. 185", cond := ["petition denied for pending application", "no § 1.181 petition filed"], refs := [⟨UsLaw.Usc.T35.«s185», "", none⟩, ⟨UsLaw.Cfr.T37.«s1.181», "", none⟩], quote := "a final rejection of the application" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s5_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s5.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s5.3», "", none⟩, rules := [{ kind := .procedure, who := "Office and applicant", what := "proceed with action and prosecution during secrecy order", exc := ["specifically ordered otherwise"], refs := [⟨UsLaw.Cfr.T37.«s5.3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.3», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "appeal or prosecute national application after final rejection", refs := [⟨UsLaw.Cfr.T37.«s5.3», "a", some 0⟩], quote := "" },
-        { kind := .duty, who := "applicant", what := "complete appeals under secrecy order", refs := [⟨UsLaw.Cfr.T37.«s5.3», "a", some 0⟩], quote := "" },
-        { kind := .prohibition, who := "Office", what := "do not set appeal for hearing until secrecy order is removed", exc := ["specifically ordered by Commissioner for Patents"], refs := [⟨UsLaw.Cfr.T37.«s5.3», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.3», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Office", what := "do not institute interference or derivation involving application under secrecy order", refs := [⟨UsLaw.Cfr.T37.«s5.3», "b", some 1⟩], quote := "" },
-        { kind := .permission, who := "applicant", what := "suggest an interference under § 41.202(a)", refs := [⟨UsLaw.Cfr.T37.«s41.202», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s5.3», "b", some 1⟩], quote := "" },
-        { kind := .prohibition, who := "Office", what := "do not act on interference suggestion while secrecy order remains", refs := [⟨UsLaw.Cfr.T37.«s5.3», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.3», "c", some 2⟩, rules := [{ kind := .duty, who := "Office", what := "notify applicant and causing agency when application condition for allowance", refs := [⟨UsLaw.Cfr.T37.«s5.3», "c", some 2⟩], quote := "" },
-        { kind := .effect, who := "national application", what := "placed in condition of suspension until secrecy order removed", refs := [⟨UsLaw.Cfr.T37.«s5.3», "c", some 2⟩], quote := "" },
-        { kind := .duty, who := "Patent and Trademark Office", what := "issue notice of allowance or take warranted action", when := "secrecy order is removed", refs := [⟨UsLaw.Cfr.T37.«s1.311», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.3», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.3», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Office", what := "do not transmit international applications under secrecy order to authorities or applicant", refs := [⟨UsLaw.Cfr.T37.«s5.3», "d", some 3⟩], quote := "" },
-        { kind := .procedure, who := "Office", what := "process international applications up to transmittal of record and search copies", refs := [⟨UsLaw.Cfr.T37.«s5.3», "d", some 3⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s5_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s5.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s5.4», "a", some 0⟩, rules := [{ kind := .right, who := "principal affected", what := "file petition for rescission or removal of secrecy order", refs := [⟨UsLaw.Cfr.T37.«s5.4», "a", some 0⟩], quote := "" },
-        { kind := .duty, who := "petitioner", what := "file petition for rescission in duplicate", refs := [⟨UsLaw.Cfr.T37.«s5.4», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.4», "b", some 1⟩, rules := [{ kind := .duty, who := "petitioner", what := "recite facts rendering order ineffectual or futile and prior art data", refs := [⟨UsLaw.Cfr.T37.«s5.4», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.4», "c", some 2⟩, rules := [{ kind := .duty, who := "petitioner", what := "identify government contract or state no contract exists", refs := [⟨UsLaw.Cfr.T37.«s5.4», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.4», "d", some 3⟩, rules := [{ kind := .prohibition, who := "party", what := "cannot appeal to Secretary of Commerce until petition denied", refs := [⟨UsLaw.Usc.T35.«s181», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.4», "d", some 3⟩], quote := "" },
-        { kind := .procedure, who := "party", what := "take appeal within sixty days from denial date", refs := [⟨UsLaw.Cfr.T37.«s5.4», "d", some 3⟩], quote := "" },
-        { kind := .duty, who := "Office", what := "notify appealing party and causing department of hearing", refs := [⟨UsLaw.Cfr.T37.«s5.4», "d", some 3⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s5_5 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s5.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s5.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "Commissioner for Patents", what := "grant consent to disclosure or filing abroad by permit or modification", refs := [⟨UsLaw.Usc.T35.«s182», "", none⟩, ⟨UsLaw.Cfr.T37.«s5.5», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.5», "b", some 1⟩, rules := [{ kind := .duty, who := "petitioner", what := "recite purpose and defense clearances in duplicate petition", refs := [⟨UsLaw.Cfr.T37.«s5.5», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.5», "c", some 2⟩, rules := [{ kind := .duty, who := "petitioner", what := "list countries and consignees in petition for modification to file abroad", refs := [⟨UsLaw.Cfr.T37.«s5.5», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.5», "d", some 3⟩, rules := [{ kind := .effect, who := "consent for one application", what := "deemed consent to disclose common subject matter in other applications", refs := [⟨UsLaw.Cfr.T37.«s5.5», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s5.5», "e", some 4⟩, rules := [{ kind := .permission, who := "organization", what := "petition for disclosure consent in form of general permit", refs := [⟨UsLaw.Cfr.T37.«s5.5», "e", some 4⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s6_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s6.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s6.1», "", none⟩, rules := [{ kind := .effect, who := "Office", what := "establish international schedule of classes of goods and services", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s6_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s6.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s6.2», "", none⟩, rules := [{ kind := .effect, who := "Office", what := "establish prior U.S. schedule of classes", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s6_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s6.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s6.3», "", none⟩, rules := [{ kind := .effect, who := "applicant", what := "classify certification mark goods and services into two classes", scope := "sections 1 and 44 applications", quote := "goods and services are classified in two classes" }] }],
-    worded := [none] }
-
-noncomputable def c_s6_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s6.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s6.4», "", none⟩, rules := [{ kind := .effect, who := "applicant", what := "classify collective membership marks as Class 200", scope := "sections 1 and 44 applications", quote := "collective membership marks in applications based on sections 1 and 44" }] }],
-    worded := [none] }
-
-noncomputable def c_s7_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.1», "a", some 0⟩, rules := [{ kind := .definition, who := "the Act", what := "Trademark Act of 1946 as amended", refs := [⟨UsLaw.Usc.T15.«s1051», "", none⟩], quote := "the Act means the Trademark Act" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.1», "b", some 1⟩, rules := [{ kind := .definition, who := "Subsequent designation", what := "request for extension of protection to Contracting Party", when := "after International Bureau registers mark", quote := "Subsequent designation means a request for extension" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.1», "c", some 2⟩, rules := [{ kind := .definition, who := "Trademark electronic filing system", what := "electronic filing system designated by the Director", quote := "Trademark electronic filing system means the electronic" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.1», "d", some 3⟩, rules := [{ kind := .definition, who := "Office or USPTO", what := "United States Patent and Trademark Office", quote := "term Office or the abbreviation USPTO means" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.1», "e", some 4⟩, rules := [{ kind := .effect, who := "Office", what := "treat references to sections as 37 CFR", exc := ["otherwise stated"], quote := "All references to sections in this part refer to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.1», "f", some 5⟩, rules := [{ kind := .effect, who := "Office", what := "apply definitions in § 2.2 of chapter", refs := [⟨UsLaw.Cfr.T37.«s2.2», "", none⟩], quote := "definitions specified in § 2.2 of this chapter apply" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s7_11 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a", some 0⟩, rules := [{ kind := .duty, who := "Office", what := "grant date of receipt to qualifying international application", refs := [⟨UsLaw.Cfr.T37.«s7.4», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s7.4», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s7.4», "d", some 3⟩, ⟨UsLaw.Cfr.T37.«s7.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s7.11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s7.11», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s7.11», "a/4", some 8⟩, ⟨UsLaw.Cfr.T37.«s7.11», "a/5", some 9⟩, ⟨UsLaw.Cfr.T37.«s7.11», "a/6", some 10⟩, ⟨UsLaw.Cfr.T37.«s7.11», "a/7", some 11⟩, ⟨UsLaw.Cfr.T37.«s7.11», "a/8", some 12⟩, ⟨UsLaw.Cfr.T37.«s7.11», "a/9", some 13⟩, ⟨UsLaw.Cfr.T37.«s7.11», "a/10", some 14⟩, ⟨UsLaw.Cfr.T37.«s7.11», "a/11", some 15⟩], quote := "Office will grant a date of receipt" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include basic application and registration information", quote := "filing date and serial number of the basic application" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include applicant name, entity, and current address", quote := "name and entity of the international applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include reproduction of mark identical to basic mark", refs := [⟨UsLaw.Cfr.T37.«s2.52», "", none⟩], quote := "reproduction of the mark that is the same" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "provide reproduction in black and white", cond := ["basic mark depicted black and white without color claim"], quote := "reproduction of the mark in the international application must be black" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "include black and white and color reproductions", cond := ["basic mark depicted black and white with color claim"], quote := "must include both a black and white reproduction" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide reproduction in color", cond := ["basic mark depicted in color"], quote := "reproduction of the mark in the international application must be in color" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a/3/iv", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "fit mark within 3.15-inch designated form box", cond := ["filed on paper"], amt := "<= 3.15 inches high by 3.15 inches wide", quote := "mark must be no more than 3.15 inches" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a/4", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include color claim", cond := ["appropriate"], refs := [⟨UsLaw.Cfr.T37.«s7.12», "", none⟩], quote := "color claim as set out in § 7.12" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a/5", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "include description of mark identical to basic mark", cond := ["appropriate"], quote := "description of the mark that is the same" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a/6", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "indicate special type of mark", cond := ["basic mark is three-dimensional, sound, collective, or certification"], quote := "indication of the type of mark if" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a/7", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "list goods or services identical or narrower", quote := "identical to or narrower than the list of goods" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a/8", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "list designated Contracting Parties and allocated goods", quote := "list of the designated Contracting Parties" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a/9", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "pay certification fee", refs := [⟨UsLaw.Cfr.T37.«s7.6», "", none⟩], quote := "certification fee required by § 7.6" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a/10", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "pay international fees for classes and designated parties", cond := ["application filed through electronic filing system"], refs := [⟨UsLaw.Cfr.T37.«s7.7», "", none⟩], quote := "international application fees for all classes, and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "a/11", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "provide entitlement statement and US address if non-resident", quote := "statement that the applicant is entitled to file" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.11», "b", some 16⟩, rules := [{ kind := .other, who := "applicant", what := "cross-reference certification requirements", refs := [⟨UsLaw.Cfr.T37.«s7.13», "", none⟩], quote := "For requirements for certification, see § 7.13" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s7_12 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.12», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "claim color and state identical color names", cond := ["color claimed in basic application or registration"], quote := "must include a statement that color is claimed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.12», "b", some 1⟩, rules := [{ kind := .prohibition, who := "applicant", what := "claim color as feature of mark", cond := ["color not claimed in basic application or registration"], quote := "color may not be claimed as a feature" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s7_13 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.13», "a", some 0⟩, rules := [{ kind := .duty, who := "the Office", what := "certify correspondence to basic application or registration", refs := [⟨UsLaw.Cfr.T37.«s7.11», "a", some 0⟩], quote := "Office will certify to the International Bureau" },
-        { kind := .duty, who := "the Office", what := "forward international application to the International Bureau", refs := [⟨UsLaw.Cfr.T37.«s7.11», "a", some 0⟩], quote := "then forward the international application" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.13», "b", some 1⟩, rules := [{ kind := .prohibition, who := "the Office", what := "certify or forward international application", exc := ["international application meets requirements of § 7.11(a)"], refs := [⟨UsLaw.Cfr.T37.«s7.11», "a", some 0⟩], quote := "will not certify or forward" },
-        { kind := .duty, who := "the Office", what := "refund international application fees", cond := ["applicant paid international fees through Office", "application fails § 7.11(a) requirements"], refs := [⟨UsLaw.Cfr.T37.«s7.7», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.11», "a", some 0⟩], quote := "Office will refund the international fees" },
-        { kind := .prohibition, who := "the Office", what := "refund the certification fee", refs := [⟨UsLaw.Cfr.T37.«s7.11», "a", some 0⟩], quote := "Office will not refund the certification fee" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s7_14 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.14», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "respond to International Bureau notice of irregularities", when := "within period set in notice", quote := "applicant must respond to the International Bureau" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.14», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit responses to goods/services irregularities through Office", quote := "must be submitted through the Office" },
-        { kind := .duty, who := "the Office", what := "review response to ensure goods/services not broadened", quote := "Office will review an applicant's response" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.14», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "pay irregularity fees directly to International Bureau", cond := ["notice requires payment of fees"], quote := "must be paid directly to the International" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.14», "d", some 3⟩, rules := [{ kind := .permission, who := "applicant", what := "submit other responses through Office or directly", exc := ["responses under paragraph (b) or fees under (c)"], refs := [⟨UsLaw.Cfr.T37.«s7.14», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s7.14», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s7.14», "e", some 4⟩], quote := "all other responses may be submitted through" },
-        { kind := .duty, who := "the Office", what := "forward timely responses to the International Bureau", refs := [⟨UsLaw.Cfr.T37.«s7.14», "e", some 4⟩], quote := "Office will forward timely responses" },
-        { kind := .prohibition, who := "the Office", what := "review responses or respond to irregularities", refs := [⟨UsLaw.Cfr.T37.«s7.14», "b", some 1⟩], quote := "will not review the responses or respond" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.14», "e", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "ensure response received by International Bureau timely", quote := "response must be received by the International" },
-        { kind := .prohibition, who := "the Office", what := "process response received after International Bureau deadline", quote := "Office will not process any response received" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s7_21 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.21», "a", some 0⟩, rules := [{ kind := .permission, who := "holder", what := "file subsequent designation directly or through Office", refs := [⟨UsLaw.Cfr.T37.«s7.21», "b", some 1⟩], quote := "subsequent designation may be filed directly" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.21», "b", some 1⟩, rules := [{ kind := .duty, who := "the Office", what := "grant date of receipt to subsequent designation", refs := [⟨UsLaw.Cfr.T37.«s7.4», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s7.4», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s7.4», "d", some 3⟩, ⟨UsLaw.Cfr.T37.«s7.21», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s7.21», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s7.21», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s7.21», "b/4", some 5⟩, ⟨UsLaw.Cfr.T37.«s7.21», "b/5", some 6⟩, ⟨UsLaw.Cfr.T37.«s7.21», "b/6", some 7⟩, ⟨UsLaw.Cfr.T37.«s7.21», "b/7", some 8⟩, ⟨UsLaw.Cfr.T37.«s7.21», "b/8", some 9⟩], quote := "Office will grant a date of receipt" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.21», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.21», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.21», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.21», "b/4", some 5⟩, rules := [{ kind := .duty, who := "holder", what := "provide address of U.S. domicile or establishment", cond := ["holder's address is not in the United States"], quote := "holder must provide the address" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.21», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.21», "b/6", some 7⟩, rules := [{ kind := .duty, who := "holder", what := "list goods and services pertaining to each Party", cond := ["goods or services differ among designated Contracting Parties"], quote := "holder must list the goods and/or services" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.21», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.21», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.21», "c", some 10⟩, rules := [{ kind := .duty, who := "the Office", what := "forward subsequent designation to International Bureau", cond := ["subsequent designation accorded date of receipt"], quote := "Office will then forward the subsequent designation" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.21», "d", some 11⟩, rules := [{ kind := .prohibition, who := "the Office", what := "forward subsequent designation to International Bureau", cond := ["subsequent designation fails paragraph (b) elements"], refs := [⟨UsLaw.Cfr.T37.«s7.21», "b", some 1⟩], quote := "Office will not forward the subsequent designation" },
-        { kind := .duty, who := "the Office", what := "notify holder of reasons for non-forwarding", cond := ["subsequent designation fails paragraph (b) elements"], refs := [⟨UsLaw.Cfr.T37.«s7.21», "b", some 1⟩], quote := "Office will notify the holder" },
-        { kind := .duty, who := "the Office", what := "refund subsequent designation fees", cond := ["subsequent designation fails paragraph (b) elements", "fees paid through Office"], refs := [⟨UsLaw.Cfr.T37.«s7.21», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s7.7», "", none⟩], quote := "Office will refund the subsequent designation fees" },
-        { kind := .prohibition, who := "the Office", what := "refund the transmittal fee", refs := [⟨UsLaw.Cfr.T37.«s7.21», "b", some 1⟩], quote := "Office will not refund the transmittal fee" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.21», "e", some 12⟩, rules := [{ kind := .procedure, who := "person", what := "make correspondence to correct irregularities directly to Bureau", quote := "Correspondence to correct any irregularities in a subsequent designation must be made" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s7_22 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.22», "", none⟩, rules := [{ kind := .duty, who := "person", what := "file requests to record changes with International Bureau", exc := ["provided in §§ 7.23 and 7.24"], refs := [⟨UsLaw.Cfr.T37.«s7.23», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.24», "", none⟩], quote := "must be filed with the International Bureau" },
-        { kind := .duty, who := "the Office", what := "forward recordal request to International Bureau", cond := ["request meets § 7.23 or § 7.24 requirements"], refs := [⟨UsLaw.Cfr.T37.«s7.23», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.24», "", none⟩], quote := "Office will forward the request" },
-        { kind := .exemption, who := "assignments or restrictions of international registrations", what := "section 10 and part 3 chapter provisions inapplicable", refs := [⟨UsLaw.Usc.T15.«s1060», "", none⟩], quote := "Section 10 of the Act and part 3" }] }],
-    worded := [none] }
-
-noncomputable def c_s7_23 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.23», "", none⟩, rules := [{ kind := .permission, who := "assignee", what := "submit request to record assignment through Office", cond := ["cannot obtain assignor's signature"], quote := "may be submitted through the Office" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.23», "a", some 0⟩, rules := [{ kind := .procedure, who := "assignee", what := "include all paragraph (a) elements in request", refs := [⟨UsLaw.Cfr.T37.«s7.23», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s7.23», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s7.23», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s7.23», "a/4", some 4⟩, ⟨UsLaw.Cfr.T37.«s7.23», "a/5", some 5⟩, ⟨UsLaw.Cfr.T37.«s7.23», "a/6", some 6⟩, ⟨UsLaw.Cfr.T37.«s7.23», "a/7", some 7⟩, ⟨UsLaw.Cfr.T37.«s7.23», "a/8", some 8⟩], quote := "submitted through the Office must include all" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.23», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.23», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.23», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.23», "a/4", some 4⟩, rules := [{ kind := .duty, who := "assignee", what := "provide address of U.S. domicile or establishment", cond := ["assignee's address is not in United States"], quote := "assignee must provide the address" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.23», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.23», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.23», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.23», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.23», "b", some 9⟩, rules := [{ kind := .duty, who := "the Office", what := "forward assignment recordal request to International Bureau", cond := ["request contains all paragraph (a) elements"], refs := [⟨UsLaw.Cfr.T37.«s7.23», "a", some 0⟩], quote := "Office will forward the request" },
-        { kind := .effect, who := "forwarding request to International Bureau", what := "not determination of assignment validity or title effect", refs := [⟨UsLaw.Cfr.T37.«s7.23», "a", some 0⟩], quote := "Forwarding the request to the International Bureau is not a determination" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.23», "c", some 10⟩, rules := [{ kind := .prohibition, who := "the Office", what := "forward request to record assignment", cond := ["request fails paragraph (a) elements"], refs := [⟨UsLaw.Cfr.T37.«s7.23», "a", some 0⟩], quote := "Office will not forward the request" },
-        { kind := .duty, who := "the Office", what := "notify assignee of reasons for non-forwarding", cond := ["request fails paragraph (a) elements"], refs := [⟨UsLaw.Cfr.T37.«s7.23», "a", some 0⟩], quote := "Office will notify the assignee(s)" },
-        { kind := .duty, who := "the Office", what := "refund recording fee", cond := ["request fails paragraph (a) elements", "fees paid through Office"], refs := [⟨UsLaw.Cfr.T37.«s7.23», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s7.7», "", none⟩], quote := "Office will refund the recording fee" },
-        { kind := .prohibition, who := "the Office", what := "refund the transmittal fee", refs := [⟨UsLaw.Cfr.T37.«s7.23», "a", some 0⟩], quote := "Office will not refund the transmittal fee" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.23», "d", some 11⟩, rules := [{ kind := .procedure, who := "person", what := "make correspondence to correct irregularities directly to Bureau", quote := "Correspondence to correct any irregularities in a request to record an assignment must be made" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s11.804», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.804», "a", some 0⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "not violate or attempt to violate Rules of Professional Conduct", quote := "Violate or attempt to violate" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.804», "b", some 1⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "not commit criminal act reflecting adversely on fitness", quote := "Commit a criminal act that reflects" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.804», "c", some 2⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "not engage in conduct involving dishonesty, fraud, deceit, misrepresentation", quote := "Engage in conduct involving dishonesty" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.804», "d", some 3⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "not engage in conduct prejudicial to administration of justice", quote := "conduct that is prejudicial" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.804», "e", some 4⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "not state or imply ability to influence improperly", quote := "State or imply an ability" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.804», "f", some 5⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "not knowingly assist judicial officer in conduct violating rules", quote := "Knowingly assist a judge" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.804», "g", some 6⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "not knowingly assist Office employee in conduct violating rules", quote := "Knowingly assist an officer" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.804», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.804», "h/1", some 8⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "not be publicly disciplined by a State on ethical grounds", quote := "Be publicly disciplined on ethical" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.804», "h/2", some 9⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "not be publicly disciplined by United States on ethical grounds", quote := "Be publicly disciplined on ethical" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.804», "h/3", some 10⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "not be publicly disciplined by a country having jurisdiction", quote := "Be publicly disciplined on ethical" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.804», "h/3/i", some 11⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "not engage in conduct reflecting adversely on fitness", quote := "Engage in other conduct that adversely" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s7_24 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.24»,
+noncomputable def c_s11_9 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s11.9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "a", some 0⟩, rules := [{ kind := .permission, who := "party obtaining restriction or release", what := "submit recordal request through the Office", cond := ["court order or unobtained agreement signature", "US party", "US designation"], refs := [⟨UsLaw.Cfr.T37.«s7.24», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s7.24», "a/2", some 4⟩, ⟨UsLaw.Cfr.T37.«s7.24», "a/3", some 5⟩], quote := "may submit a request to record" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "a/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "b", some 6⟩, rules := [{ kind := .duty, who := "party obtaining restriction", what := "submit request including all paragraph (b) elements", refs := [⟨UsLaw.Cfr.T37.«s7.24», "b/1", some 7⟩, ⟨UsLaw.Cfr.T37.«s7.24», "b/2", some 8⟩, ⟨UsLaw.Cfr.T37.«s7.24», "b/3", some 9⟩, ⟨UsLaw.Cfr.T37.«s7.24», "b/4", some 10⟩, ⟨UsLaw.Cfr.T37.«s7.24», "b/5/i", some 12⟩, ⟨UsLaw.Cfr.T37.«s7.24», "b/5/ii", some 13⟩, ⟨UsLaw.Cfr.T37.«s7.24», "b/6", some 14⟩, ⟨UsLaw.Cfr.T37.«s7.24», "b/7", some 15⟩, ⟨UsLaw.Cfr.T37.«s7.24», "b/8", some 16⟩], quote := "must be submitted by the party" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "b/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "b/4", some 10⟩, rules := [{ kind := .duty, who := "party submitting request", what := "provide address of U.S. domicile or establishment", cond := ["party's address is not in United States"], quote := "party must provide the address" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "b/5/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "b/5/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "b/6", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "b/7", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "b/8", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "c", some 17⟩, rules := [{ kind := .duty, who := "the Office", what := "forward restriction or release request to Bureau", cond := ["request contains all paragraph (b) elements"], refs := [⟨UsLaw.Cfr.T37.«s7.24», "b", some 6⟩], quote := "Office will forward the request" },
-        { kind := .effect, who := "forwarding restriction or release request", what := "not determination of validity or title disposal effect", refs := [⟨UsLaw.Cfr.T37.«s7.24», "b", some 6⟩], quote := "Forwarding the request to the International Bureau is not a determination" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "d", some 18⟩, rules := [{ kind := .prohibition, who := "the Office", what := "forward request to record restriction or release", cond := ["request fails paragraph (b) elements"], refs := [⟨UsLaw.Cfr.T37.«s7.24», "b", some 6⟩], quote := "Office will not forward the request" },
-        { kind := .duty, who := "the Office", what := "notify party of reasons for non-forwarding", cond := ["request fails paragraph (b) elements"], refs := [⟨UsLaw.Cfr.T37.«s7.24», "b", some 6⟩], quote := "Office will notify the party" },
-        { kind := .prohibition, who := "the Office", what := "refund the transmittal fee", refs := [⟨UsLaw.Cfr.T37.«s7.24», "b", some 6⟩], quote := "Office will not refund the transmittal fee" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.24», "e", some 19⟩, rules := [{ kind := .procedure, who := "person", what := "make correspondence to correct irregularities directly to Bureau", quote := "Correspondence to correct any irregularities in a request to record a restriction" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "a", some 0⟩, rules := [{ kind := .power, who := "OED Director", what := "grant limited recognition for specified patent applications", cond := ["necessity shown and good moral character", "not registered under § 11.6"], exc := ["examination passed or waived with registration pending"], refs := [⟨UsLaw.Cfr.T37.«s11.6», "", none⟩], quote := "be given limited recognition by the" },
+        { kind := .effect, who := "limited recognition under this paragraph", what := "not extend further than specified applications", quote := "shall not extend further than the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "b", some 1⟩, rules := [{ kind := .power, who := "USPTO", what := "grant limited recognition in patent matters", cond := ["ineligible under § 11.6 due to immigration", "employment or training authorized", "paragraphs (d) and (e) fulfilled"], exc := ["non-citizen residing outside US"], refs := [⟨UsLaw.Cfr.T37.«s11.6», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.9», "d", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.9», "e", some 9⟩], quote := "may be granted limited recognition to" },
+        { kind := .effect, who := "limited recognition under paragraph (b)", what := "automatically terminate if residence, employment, or status ceases", refs := [⟨UsLaw.Cfr.T37.«s11.9», "b", some 1⟩], quote := "shall automatically terminate if the individual" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "c", some 2⟩, rules := [{ kind := .permission, who := "individual not registered under § 11.6", what := "prosecute international application before US ISA and US IPEA", cond := ["appointed by applicant", "practice right before national office or IB"], refs := [⟨UsLaw.Cfr.T37.«s11.6», "", none⟩, ⟨UsLaw.Cfr.T37.«s1.455», "", none⟩], quote := "prosecute an international patent application only" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "d/1", some 4⟩, rules := [{ kind := .duty, who := "applicant for limited recognition", what := "apply in writing to USPTO Director on supplied form", refs := [⟨UsLaw.Cfr.T37.«s11.9», "b", some 1⟩], quote := "Applied to the USPTO Director in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "d/2/i", some 6⟩, rules := [{ kind := .duty, who := "applicant for limited recognition", what := "establish possession of good moral character and reputation", refs := [⟨UsLaw.Cfr.T37.«s11.9», "b", some 1⟩], quote := "Possesses good moral character and reputation" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "d/2/ii", some 7⟩, rules := [{ kind := .duty, who := "applicant for limited recognition", what := "establish necessary legal, scientific, and technical qualifications", refs := [⟨UsLaw.Cfr.T37.«s11.9», "b", some 1⟩], quote := "Possesses the legal, scientific, and technical" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "d/2/iii", some 8⟩, rules := [{ kind := .duty, who := "applicant for limited recognition", what := "establish competence to advise and assist patent applicants", refs := [⟨UsLaw.Cfr.T37.«s11.9», "b", some 1⟩], quote := "Is competent to advise and assist" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/1/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/1/i/A", some 12⟩, rules := [{ kind := .duty, who := "applicant for limited recognition", what := "file application form furnishing all requested information", refs := [⟨UsLaw.Cfr.T37.«s11.9», "d/2", some 5⟩], quote := "An application for limited recognition form" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/1/i/B", some 13⟩, rules := [{ kind := .duty, who := "applicant for limited recognition", what := "pay fees required by § 1.21(a)(1)", refs := [⟨UsLaw.Cfr.T37.«s1.21», "a/1", some 1⟩], quote := "Payment of the fees required by" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/1/i/C", some 14⟩, rules := [{ kind := .duty, who := "applicant for limited recognition", what := "provide satisfactory proof of scientific and technical qualifications", quote := "Satisfactory proof of scientific and technical" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/1/i/D", some 15⟩, rules := [{ kind := .duty, who := "applicant for limited recognition", what := "provide proof immigration authorizes patent employment or training", quote := "Satisfactory proof that the terms of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/1/ii", some 16⟩, rules := [{ kind := .duty, who := "applicant for limited recognition", what := "take and pass the registration examination", refs := [⟨UsLaw.Cfr.T37.«s11.9», "d/2/ii", some 7⟩, ⟨UsLaw.Cfr.T37.«s11.9», "d/2/iii", some 8⟩], quote := "Each individual seeking limited recognition under" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/2", some 17⟩, rules := [{ kind := .permission, who := "individual failing examination", what := "reapply for admission upon failure notice", refs := [⟨UsLaw.Cfr.T37.«s11.9», "e/2", some 17⟩], quote := "reapply for admission to the examination" },
+        { kind := .duty, who := "individual failing examination first or second time", what := "wait 30 days after last examination before retaking", quote := "must wait 30 days after the" },
+        { kind := .duty, who := "individual failing examination third or fourth time", what := "wait 90 days after last examination before retaking", quote := "must wait 90 days after the" },
+        { kind := .prohibition, who := "individual", what := "take the examination more than five times", exc := ["waived by OED Director under § 11.2(c)"], refs := [⟨UsLaw.Cfr.T37.«s11.2», "c", some 9⟩], quote := "An individual may not take the" },
+        { kind := .power, who := "OED Director", what := "waive five-time examination limit upon petition", refs := [⟨UsLaw.Cfr.T37.«s11.2», "c", some 9⟩], quote := "OED Director may, at his or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/2/i", some 18⟩, rules := [{ kind := .duty, who := "reapplying individual", what := "file complete application form with new information", refs := [⟨UsLaw.Cfr.T37.«s11.9», "e/2", some 17⟩], quote := "File a complete application for limited" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/2/ii", some 19⟩, rules := [{ kind := .duty, who := "reapplying individual", what := "pay application fee required by § 1.21(a)(1)", refs := [⟨UsLaw.Cfr.T37.«s1.21», "a/1", some 1⟩], quote := "Pay the application fee required by" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/2/iii", some 20⟩, rules := [{ kind := .duty, who := "reapplying individual", what := "provide proof immigration authorizes patent employment or training", quote := "Provide satisfactory proof that the terms" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/2/iv", some 21⟩, rules := [{ kind := .duty, who := "reapplying individual", what := "provide satisfactory proof of good moral character", quote := "Provide satisfactory proof of good moral" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/3", some 22⟩, rules := [{ kind := .effect, who := "incomplete application", what := "not be admitted to examination", quote := "will not be admitted to the" },
+        { kind := .permission, who := "individual with deficient application", what := "cure deficiency within 60 days of notice mailing", when := "within 60 days of notice", quote := "considered only when the deficiency has" },
+        { kind := .duty, who := "individual with uncured deficiency", what := "file new and complete application for limited recognition", when := "after 60 days from notice", quote := "Thereafter, a new and complete application" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/4/i", some 24⟩, rules := [{ kind := .duty, who := "USPTO", what := "send notice of admission specifying examination time period", quote := "A notice of admission shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/4/ii", some 25⟩, rules := [{ kind := .permission, who := "admitted individual", what := "request 90-day extension of examination period in writing", when := "prior to expiration of specified period", refs := [⟨UsLaw.Cfr.T37.«s1.21», "a/1/iv", some 7⟩], quote := "request an extension of this period" },
+        { kind := .effect, who := "granted extension request", what := "extend time to schedule and take examination by 90 days", refs := [⟨UsLaw.Cfr.T37.«s11.9», "e/4/ii", some 25⟩], quote := "shall be extended by 90 days" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "e/4/iii", some 26⟩, rules := [{ kind := .prohibition, who := "individual not taking examination within specified period", what := "take examination without filing new application", refs := [⟨UsLaw.Cfr.T37.«s11.9», "e/1/i", some 11⟩], quote := "may not take the examination without" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "f/1", some 28⟩, rules := [{ kind := .power, who := "OED Director", what := "reinstate limited recognition expired under five years", cond := ["requirements of paragraph (f)(1) satisfied"], refs := [⟨UsLaw.Cfr.T37.«s11.9», "f/1/i", some 29⟩, ⟨UsLaw.Cfr.T37.«s11.9», "f/1/ii", some 32⟩], quote := "may be reinstated provided the person" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "f/1/i", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "f/1/i/A", some 30⟩, rules := [{ kind := .duty, who := "applicant for reinstatement", what := "file request with fee required by § 1.21(a)(9)(ii)", refs := [⟨UsLaw.Cfr.T37.«s1.21», "a/9/ii", some 25⟩], quote := "A request for reinstatement with the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "f/1/i/B", some 31⟩, rules := [{ kind := .duty, who := "applicant for reinstatement", what := "provide proof immigration authorizes patent employment or training", quote := "Satisfactory proof that the terms of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "f/1/ii", some 32⟩, rules := [{ kind := .duty, who := "applicant for reinstatement", what := "provide satisfactory proof of good moral character", quote := "Provides satisfactory proof of good moral" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.9», "f/2", some 33⟩, rules := [{ kind := .duty, who := "applicant for reinstatement expired five years or more", what := "comply with paragraph (f)(1) and provide legal qualification evidence", refs := [⟨UsLaw.Cfr.T37.«s11.9», "f/1", some 28⟩], quote := "must comply with paragraph (f)(1)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33] }
 
-noncomputable def c_s7_25 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.25»,
+noncomputable def c_s11_901 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s11.901»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.25», "a", some 0⟩, rules := [{ kind := .effect, who := "parts 2 and 11 sections", what := "apply to extension of protection to United States", exc := ["specified excluded sections", "otherwise stated"], quote := "all sections in parts 2 and 11" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.25», "b", some 1⟩, rules := [{ kind := .definition, who := "application under section 66(a) of the Act", what := "request for extension of protection to United States", quote := "Office will refer to a request" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.25», "c", some 2⟩, rules := [{ kind := .definition, who := "registration, registered extension of protection, or section 66(a) registration", what := "extension of protection registered under section 69", quote := "extension of protection to the United States is referred to" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s7_26 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.26», "a", some 0⟩, rules := [{ kind := .effect, who := "extension of protection filing date", what := "international registration date", cond := ["request made in international application", "includes declaration"], refs := [⟨UsLaw.Cfr.T37.«s2.33», "e", some 6⟩], quote := "filing date of the extension of protection" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.26», "b", some 1⟩, rules := [{ kind := .effect, who := "extension of protection filing date", what := "date International Bureau records subsequent designation", cond := ["request made in subsequent designation", "includes declaration"], refs := [⟨UsLaw.Cfr.T37.«s2.33», "e", some 6⟩], quote := "filing date of the extension of protection to the United States is the date" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s11.901», "a", some 0⟩, rules := [{ kind := .permission, who := "Office", what := "institute disciplinary proceeding based on prior conduct", cond := ["conduct would continue to justify sanctions"], when := "subsequent to effective date", refs := [⟨UsLaw.Cfr.T37.«s11.901», "a", some 0⟩], quote := "may be instituted subsequent to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s11.901», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Office", what := "not subject practitioner to disciplinary proceeding for prior conduct", cond := ["conduct not subject to action before"], when := "conduct engaged before effective date", refs := [⟨UsLaw.Cfr.T37.«s11.901», "b", some 1⟩], quote := "No practitioner shall be subject" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s7_27 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.27»,
+noncomputable def c_s150_1 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s150.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.27», "", none⟩, rules := [{ kind := .right, who := "extension of protection", what := "claim of priority under section 67 of Act", cond := ["contains priority claim", "specifies basic app details", "filed within 6 months"], refs := [⟨UsLaw.Cfr.T37.«s7.27», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s7.27», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s7.27», "c", some 2⟩], quote := "entitled to a claim of priority" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.27», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.27», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.27», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s7_28 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.28», "a", some 0⟩, rules := [{ kind := .effect, who := "registered extension of protection", what := "affords same rights as replaced U.S. registration", cond := ["same owner and mark", "replacement goods/services covered"], refs := [⟨UsLaw.Cfr.T37.«s7.28», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s7.28», "a/2", some 2⟩], quote := "affords the same rights as those afforded" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.28», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.28», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.28», "b", some 3⟩, rules := [{ kind := .permission, who := "holder", what := "file request to note replacement of U.S. registration", refs := [⟨UsLaw.Cfr.T37.«s7.28», "a", some 0⟩], quote := "holder of an international registration with a registered extension of protection to the United States that meets the requirements of paragraph (a) of this section, or with a pending request for extension of protection that, once registered, will meet the requirements of paragraph (a) of this section, may file a request" },
-        { kind := .prohibition, who := "the Office", what := "process replacement request until extension registers", cond := ["filed in reference to pending extension request"], quote := "request will not be processed until" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.28», "c", some 4⟩, rules := [{ kind := .duty, who := "the Office", what := "note replacement in automated records", cond := ["request contains elements (1) through (4)"], refs := [⟨UsLaw.Cfr.T37.«s7.28», "c/1", some 5⟩, ⟨UsLaw.Cfr.T37.«s7.28», "c/2", some 6⟩, ⟨UsLaw.Cfr.T37.«s7.28», "c/3", some 7⟩, ⟨UsLaw.Cfr.T37.«s7.28», "c/4", some 8⟩], quote := "Office will take note of the replacement" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.28», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.28», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.28», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.28», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.28», "d", some 9⟩, rules := [{ kind := .duty, who := "the Office", what := "notify holder of reasons for refusal", cond := ["request to note replacement is denied"], quote := "Office will notify the holder of the reason(s)" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s150.1», "a", some 0⟩, rules := [{ kind := .definition, who := "Director", what := "Under Secretary of Commerce for Intellectual Property and Director", refs := [⟨UsLaw.Cfr.T37.«s1.9», "j", some 14⟩], quote := "Director means the Under Secretary of Commerce" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.1», "b", some 1⟩, rules := [{ kind := .definition, who := "Foreign government", what := "duly-constituted executive of foreign nation or empowered intergovernmental organization", quote := "Foreign government means the duly-constituted executive" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.1», "c", some 2⟩, rules := [{ kind := .definition, who := "Interim order", what := "order issued by Secretary of Commerce under 17 U.S.C. 914", refs := [⟨UsLaw.Usc.T17.«s914», "", none⟩], quote := "Interim order means an order issued by" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.1», "d", some 3⟩, rules := [{ kind := .definition, who := "Mask work", what := "series of related images meeting structural and relationship criteria", refs := [⟨UsLaw.Cfr.T37.«s150.1», "d/1", some 4⟩, ⟨UsLaw.Cfr.T37.«s150.1», "d/2", some 5⟩], quote := "Mask work means a series of related" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.1», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.1», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.1», "e", some 6⟩, rules := [{ kind := .definition, who := "Presidential proclamation", what := "action extending mask work registration privilege to foreign entities", refs := [⟨UsLaw.Usc.T17.«s902», "", none⟩], quote := "Presidential proclamation means an action by the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.1», "f", some 7⟩, rules := [{ kind := .definition, who := "Request", what := "request by foreign government for issuance of Presidential proclamation", quote := "Request means a request by a foreign" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.1», "g", some 8⟩, rules := [{ kind := .definition, who := "Proceeding", what := "proceeding to issue interim order under 17 U.S.C. Chapter 9", quote := "Proceeding means a proceeding to issue" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.1», "h", some 9⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Commerce", quote := "Secretary means the Secretary of Commerce." }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s7_29 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.29»,
+noncomputable def c_s150_2 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s150.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.29», "", none⟩, rules := [{ kind := .effect, who := "replaced U.S. registration", what := "remains in force", cond := ["owner files section 8 declarations", "registration renewed under section 9"], exc := ["cancelled, expired, or surrendered"], refs := [⟨UsLaw.Cfr.T37.«s7.29», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s7.29», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s7.28», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.29», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.29», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s7_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.3», "", none⟩, rules := [{ kind := .duty, who := "correspondent", what := "submit international applications and correspondence in English", quote := "correspondence with the Office must be in English" },
-        { kind := .duty, who := "Office", what := "refuse processing of non-English correspondence", quote := "Office will not process correspondence that is" }] }],
-    worded := [none] }
-
-noncomputable def c_s7_30 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.30», "", none⟩, rules := [{ kind := .duty, who := "the Office", what := "cancel corresponding extension of protection to United States", when := "International Bureau notifies Office of cancellation or expiration", quote := "Office shall cancel, in whole or in part" },
-        { kind := .effect, who := "date of cancellation of extension of protection", what := "date of cancellation or expiration of international registration", quote := "date of cancellation of an extension" }] }],
-    worded := [none] }
-
-noncomputable def c_s7_31 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.31», "", none⟩, rules := [{ kind := .permission, who := "holder", what := "file request to transform cancelled goods/services into application", cond := ["International Bureau cancels international registration under Article 6(4)"], refs := [⟨UsLaw.Cfr.T37.«s7.31», "a", some 0⟩], quote := "holder of that international registration may file" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.31», "a", some 0⟩, rules := [{ kind := .duty, who := "holder", what := "file transformation request within three months of cancellation", when := "within three months of cancellation date", refs := [⟨UsLaw.Cfr.T37.«s7.31», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s7.31», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s7.31», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s7.31», "a/4", some 4⟩, ⟨UsLaw.Cfr.T37.«s7.31», "a/5", some 5⟩], quote := "holder of the international registration must file" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.31», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.31», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.31», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.31», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.31», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.31», "b", some 6⟩, rules := [{ kind := .effect, who := "extension of protection", what := "transformed into application with same filing and priority dates", cond := ["transformation request contains all paragraph (a) elements"], refs := [⟨UsLaw.Cfr.T37.«s7.31», "a", some 0⟩], quote := "extension of protection shall be transformed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.31», "c", some 7⟩, rules := [{ kind := .duty, who := "the Office", what := "examine resulting transformed application under part 2", quote := "application under section 1 and/or 44 of the Act that results from a transformed extension of protection will be examined" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.31», "d", some 8⟩, rules := [{ kind := .prohibition, who := "the Office", what := "accept transformation request failing paragraph (a) elements", refs := [⟨UsLaw.Cfr.T37.«s7.31», "a", some 0⟩], quote := "request for transformation that fails to contain all the elements set forth in paragraph (a) of this section will not be accepted" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s7_36 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.36», "a", some 0⟩, rules := [{ kind := .effect, who := "registered extension of protection", what := "remains in force for international registration term", exc := ["international registration expires or cancelled under section 70"], quote := "registered extension of protection shall remain" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.36», "b", some 1⟩, rules := [{ kind := .duty, who := "holder", what := "file affidavit or declaration of use or excusable nonuse", when := "period in (b)(1) or (b)(2)", refs := [⟨UsLaw.Cfr.T37.«s7.36», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s7.36», "b/2", some 3⟩], quote := "holder of an international registration must file" },
-        { kind := .penalty, who := "registered extension of protection", what := "cancelled under section 71", cond := ["holder fails to file affidavit or declaration"], refs := [⟨UsLaw.Cfr.T37.«s7.36», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s7.36», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s7.36», "b/3", some 4⟩], quote := "registered extension of protection will be cancelled" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.36», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "holder", what := "file affidavit between 5th and 6th anniversaries of registration", quote := "On or after the fifth anniversary" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.36», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "holder", what := "file affidavit within year before end of ten-year period", quote := "Within the year before the end" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.36», "b/3", some 4⟩, rules := [{ kind := .permission, who := "holder", what := "file affidavit within six-month grace period with surcharge", refs := [⟨UsLaw.Cfr.T37.«s7.36», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s7.36», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s7.6», "", none⟩], quote := "affidavit or declaration may be filed" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.36», "c", some 5⟩, rules := [{ kind := .procedure, who := "holder", what := "comply with requirements for affidavit or declaration", refs := [⟨UsLaw.Cfr.T37.«s7.37», "", none⟩], quote := "requirements for the affidavit or declaration, see § 7.37" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s7_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.4», "a", some 0⟩, rules := [{ kind := .duty, who := "filer", what := "submit correspondence electronically and provide email address", exc := ["stated otherwise in chapter", "c"], refs := [⟨UsLaw.Cfr.T37.«s7.4», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s7.4», "c", some 2⟩], quote := "must be submitted through the trademark electronic filing system" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.4», "b", some 1⟩, rules := [{ kind := .duty, who := "applicants and registrants", what := "provide and maintain valid email address", exc := ["c"], refs := [⟨UsLaw.Cfr.T37.«s7.4», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s7.4», "c", some 2⟩], quote := "must provide and maintain a valid email address" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.4», "c", some 2⟩, rules := [{ kind := .exemption, who := "applicants and registrants", what := "exempt from electronic filing and email requirements", cond := ["national of TLT country not party to Singapore Treaty"], refs := [⟨UsLaw.Cfr.T37.«s7.4», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s7.4», "b", some 1⟩], quote := "requirements of paragraphs (a) and (b) of this section do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.4», "d", some 3⟩, rules := [{ kind := .permission, who := "applicant or registrant", what := "petition Director to accept paper submission", cond := ["electronic system unavailable or extraordinary situation"], refs := [⟨UsLaw.Cfr.T37.«s2.146», "a/5", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.146», "c", some 7⟩], quote := "may submit a petition to the Director" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s7_6 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "applicant", what := "set paper single-basis certification fee", amt := "$200.00 per class", quote := "filed on paper, per class—$200.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "applicant", what := "set electronic single-basis certification fee", amt := "$100.00 per class", quote := "filed electronically, per class—$100.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/2/i", some 5⟩, rules := [{ kind := .effect, who := "applicant", what := "set paper multi-basis certification fee", amt := "$250.00 per class", quote := "filed on paper, per class—$250.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/2/ii", some 6⟩, rules := [{ kind := .effect, who := "applicant", what := "set electronic multi-basis certification fee", amt := "$150.00 per class", quote := "filed electronically, per class—$150.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/3/i", some 8⟩, rules := [{ kind := .effect, who := "applicant", what := "set paper subsequent designation transmission fee", amt := "$200.00", refs := [⟨UsLaw.Cfr.T37.«s7.21», "", none⟩], quote := "under § 7.21, filed on paper—$200.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/3/ii", some 9⟩, rules := [{ kind := .effect, who := "applicant", what := "set electronic subsequent designation transmission fee", amt := "$100.00", refs := [⟨UsLaw.Cfr.T37.«s7.21», "", none⟩], quote := "under § 7.21, filed electronically—$100.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/4/i", some 11⟩, rules := [{ kind := .effect, who := "applicant", what := "set paper assignment or restriction transmission fee", amt := "$200.00", refs := [⟨UsLaw.Cfr.T37.«s7.23», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.24», "", none⟩], quote := "under § 7.23 or § 7.24 filed on paper—$200.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/4/ii", some 12⟩, rules := [{ kind := .effect, who := "applicant", what := "set electronic assignment or restriction transmission fee", amt := "$100.00", refs := [⟨UsLaw.Cfr.T37.«s7.23», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.24», "", none⟩], quote := "under § 7.23 or § 7.24 filed electronically—$100.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/5/i", some 14⟩, rules := [{ kind := .effect, who := "applicant", what := "set paper notice of replacement fee", amt := "$200.00 per class", refs := [⟨UsLaw.Cfr.T37.«s7.28», "", none⟩], quote := "under § 7.28 on paper, per class—$200.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/5/ii", some 15⟩, rules := [{ kind := .effect, who := "applicant", what := "set electronic notice of replacement fee", amt := "$100.00 per class", refs := [⟨UsLaw.Cfr.T37.«s7.28», "", none⟩], quote := "under § 7.28 electronically, per class—$100.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/6/i", some 17⟩, rules := [{ kind := .effect, who := "filer", what := "set paper section 71 affidavit fee", amt := "$425.00 per class", quote := "section 71 of the Act on paper, per class—$425.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/6/ii", some 18⟩, rules := [{ kind := .effect, who := "filer", what := "set electronic section 71 affidavit fee", amt := "$325.00 per class", quote := "section 71 of the Act electronically, per class—$325.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/6/iii", some 19⟩, rules := [{ kind := .effect, who := "filer", what := "set paper post-submission class deletion fee", amt := "$350.00 per class", quote := "under section 71 of the Act on paper, per class—$350.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/6/iv", some 20⟩, rules := [{ kind := .effect, who := "filer", what := "set electronic post-submission class deletion fee", amt := "$250.00 per class", quote := "under section 71 of the Act electronically, per class—$250.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/7/i", some 22⟩, rules := [{ kind := .effect, who := "filer", what := "set paper section 71 grace period surcharge", amt := "$200.00 per class", quote := "during the grace period on paper, per class—$200.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/7/ii", some 23⟩, rules := [{ kind := .effect, who := "filer", what := "set electronic section 71 grace period surcharge", amt := "$100.00 per class", quote := "during the grace period electronically, per class—$100.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/8/i", some 25⟩, rules := [{ kind := .effect, who := "filer", what := "set paper section 71 deficiency correction fee", amt := "$200.00", quote := "section 71 affidavit filed on paper—$200.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "a/8/ii", some 26⟩, rules := [{ kind := .effect, who := "filer", what := "set electronic section 71 deficiency correction fee", amt := "$100.00", quote := "section 71 affidavit filed electronically—$100.00" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.6», "b", some 27⟩, rules := [{ kind := .duty, who := "payor", what := "pay fees in U.S. dollars at submission", when := "at time of submission", refs := [⟨UsLaw.Cfr.T37.«s2.207», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.208», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.6», "a", some 0⟩], quote := "must be paid in U.S. dollars at the time" }] }],
-    worded := [none, some 0, some 2, some 3, some 5, some 6, some 8, some 9, some 11, some 12, some 14, some 15, some 17, some 18, some 19, some 20, some 22, some 23, some 25, some 26, some 27] }
-
-noncomputable def c_s7_7 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s7.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s7.7», "a", some 0⟩, rules := [{ kind := .permission, who := "filer", what := "pay electronic document fees to IB or Office", refs := [⟨UsLaw.Cfr.T37.«s7.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s7.7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s7.7», "a/3", some 3⟩], quote := "may be paid either directly to the International Bureau" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.7», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.7», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.7», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.7», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.7», "b/1/i", some 6⟩, rules := [{ kind := .duty, who := "filer", what := "include International Bureau account number", cond := ["paying directly to IB by debit"], refs := [⟨UsLaw.Cfr.T37.«s7.7», "a", some 0⟩], quote := "submission to the Office must include the International Bureau" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.7», "b/1/ii", some 7⟩, rules := [{ kind := .permission, who := "filer", what := "pay directly to IB using acceptable payment method", refs := [⟨UsLaw.Cfr.T37.«s7.7», "a", some 0⟩], quote := "Directly to the International Bureau using any other" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.7», "b/2", some 8⟩, rules := [{ kind := .duty, who := "filer", what := "pay fees through Office in U.S. dollars", cond := ["paying fees through Office"], when := "at time of submission", refs := [⟨UsLaw.Cfr.T37.«s2.207», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.208», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.7», "a", some 0⟩], quote := "Fees paid through the Office must be paid" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.7», "c", some 9⟩, rules := [{ kind := .duty, who := "filer", what := "pay paper filing fees directly to International Bureau", quote := "All fees for paper filings must be paid directly" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s7.7», "d", some 10⟩, rules := [{ kind := .other, who := "Office", what := "provide URL for International Bureau fee calculator", quote := "fee calculator may be viewed on the Web site" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s102_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s102.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s102.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "USPTO", what := "furnish guidance and set FOIA compliance procedures", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "furnished for the guidance of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.1», "b", some 1⟩, rules := [{ kind := .definition, who := "FOIA Officer", what := "USPTO employee designated to administer FOIA", scope := "/us/cfr/t37/pt102/sbptA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "means the USPTO employee designated to" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s150.2», "a", some 0⟩, rules := [{ kind := .power, who := "Director", what := "initiate evaluation of recommending issuance, revision, suspension, or revocation", quote := "Director independently or as directed by the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.2», "b", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "initiate evaluation of recommending proclamation upon receipt of foreign request", quote := "shall initiate an evaluation of the propriety" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s102_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s102.2»,
+noncomputable def c_s150_3 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s150.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s102.2», "a", some 0⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "maintain and make available public inspection records index", quote := "shall maintain and make available for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.2», "b", some 1⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "make inspection facility records available electronically", when := "records created on or after November 1, 1996", refs := [⟨UsLaw.Cfr.T37.«s102.2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s102.2», "b/2", some 3⟩], quote := "shall also make public inspection facility" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "website information", what := "includes index of public inspection facility records", refs := [⟨UsLaw.Cfr.T37.«s102.2», "b", some 1⟩], quote := "indicates which records are available electronically" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.2», "b/2", some 3⟩, rules := [{ kind := .effect, who := "website information", what := "includes general index under paragraph (c)(3)", refs := [⟨UsLaw.Cfr.T37.«s102.2», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s102.2», "c/3", some 7⟩], quote := "general index referred to in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.2», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.2», "c/1", some 5⟩, rules := [{ kind := .duty, who := "USPTO", what := "maintain and make available current identifying index", refs := [⟨UsLaw.Cfr.T37.«s102.2», "c", some 4⟩], quote := "maintains and makes available for public" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.2», "c/2", some 6⟩, rules := [{ kind := .duty, who := "USPTO", what := "maintain and make available released frequently requested records", refs := [⟨UsLaw.Cfr.T37.«s102.2», "c", some 4⟩], quote := "Copies of records that have been" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.2», "c/3", some 7⟩, rules := [{ kind := .duty, who := "USPTO", what := "maintain and make available general index of records", refs := [⟨UsLaw.Cfr.T37.«s102.2», "c", some 4⟩, ⟨UsLaw.Cfr.T37.«s102.2», "c/2", some 6⟩], quote := "A general index of the records" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.2», "c/4", some 8⟩, rules := [{ kind := .duty, who := "USPTO", what := "maintain and make available final opinions and orders", refs := [⟨UsLaw.Cfr.T37.«s102.2», "c", some 4⟩], quote := "Final opinions and orders, including concurring" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.2», "c/5", some 9⟩, rules := [{ kind := .duty, who := "USPTO", what := "maintain and make available unpublished policies and interpretations", refs := [⟨UsLaw.Cfr.T37.«s102.2», "c", some 4⟩], quote := "Those statements of policy and interpretations" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.2», "c/6", some 10⟩, rules := [{ kind := .duty, who := "USPTO", what := "maintain and make available staff manuals affecting the public", refs := [⟨UsLaw.Cfr.T37.«s102.2», "c", some 4⟩], quote := "Administrative staff manuals and instructions to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s102_3 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s102.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s102.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Records under FOIA", what := "all Government records regardless of format or medium", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "include all Government records, regardless of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.3», "b", some 1⟩, rules := [{ kind := .duty, who := "USPTO", what := "undertake reasonable efforts to search electronic data", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "shall undertake reasonable efforts to search" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.3», "c", some 2⟩, rules := [{ kind := .permission, who := "USPTO officials", what := "create and provide new information under user fee statutes", refs := [⟨UsLaw.Usc.T15.«s1525», "", none⟩], quote := "may, upon request, create and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.3», "d", some 3⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "preserve FOIA requests correspondence and requested records", exc := ["destruction authorized by Title 44 or NARA"], quote := "shall preserve all correspondence pertaining to" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s102_4 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s102.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s102.4», "a", some 0⟩, rules := [{ kind := .duty, who := "requester", what := "submit request for uncustomary USPTO records in writing", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Cfr.T37.«s102.24», "", none⟩], quote := "must be in writing, and shall" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.4», "b", some 1⟩, rules := [{ kind := .duty, who := "requester", what := "describe requested records in sufficient detail", quote := "must be described in enough detail" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s102_5 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s102.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s102.5», "a", some 0⟩, rules := [{ kind := .duty, who := "USPTO", what := "process FOIA requests directed to USPTO", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T37.«s102.5», "b", some 1⟩], quote := "will process FOIA requests directed to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.5», "b", some 1⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "refer record or consult with interested Federal agency", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "shall refer the record to that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.5», "c", some 2⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "notify requester in writing of referral to agency", quote := "will ordinarily notify the requester in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.5», "d", some 3⟩, rules := [{ kind := .duty, who := "USPTO", what := "handle consultations and referrals by initial receipt date", quote := "All consultations and referrals shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.5», "e", some 4⟩, rules := [{ kind := .permission, who := "FOIA Officer", what := "make agreements with agencies eliminating consultation or referral", quote := "may make agreements with other Federal" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s102_6 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s102.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "a", some 0⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "respond to requests according to order of receipt", quote := "ordinarily shall respond to requests according" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "b", some 1⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "make initial response within 20 working days", when := "<= 20 working days of request receipt", refs := [⟨UsLaw.Cfr.T37.«s102.6», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s102.5», "a", some 0⟩], quote := "initial response shall be made within" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "c/1", some 3⟩, rules := [{ kind := .power, who := "FOIA Officer", what := "extend response time limits by written notice", amt := "<= 10 working days", refs := [⟨UsLaw.Cfr.T37.«s102.6», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s102.6», "c/2", some 4⟩], quote := "may extend the time limits in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "c/2/i", some 5⟩, rules := [{ kind := .definition, who := "unusual circumstances", what := "need to search field facilities or separate establishments", scope := "/us/cfr/t37/s102.6", refs := [⟨UsLaw.Cfr.T37.«s102.6», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s102.6», "c/2", some 4⟩], quote := "need to search for and collect" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "c/2/ii", some 6⟩, rules := [{ kind := .definition, who := "unusual circumstances", what := "need to search, collect, and examine voluminous records", scope := "/us/cfr/t37/s102.6", refs := [⟨UsLaw.Cfr.T37.«s102.6», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s102.6», "c/2", some 4⟩], quote := "need to search for, collect, and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "c/2/iii", some 7⟩, rules := [{ kind := .definition, who := "unusual circumstances", what := "need for consultation with another interested Federal agency", scope := "/us/cfr/t37/s102.6", refs := [⟨UsLaw.Cfr.T37.«s102.6», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s102.6», "c/2", some 4⟩], quote := "need for consultation, which shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "c/3", some 8⟩, rules := [{ kind := .effect, who := "predictable workload delay", what := "not unusual circumstances unless reducing backlog progress demonstrated", refs := [⟨UsLaw.Cfr.T37.«s102.6», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s102.6», "c/2", some 4⟩], quote := "do not include a delay that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "c/4", some 9⟩, rules := [{ kind := .power, who := "FOIA Officer", what := "aggregate multiple related requests by requester or concert", refs := [⟨UsLaw.Cfr.T37.«s102.6», "c/1", some 3⟩], quote := "may aggregate them" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "d/1", some 11⟩, rules := [{ kind := .power, who := "FOIA Officer", what := "use two or more processing tracks", refs := [⟨UsLaw.Cfr.T37.«s102.6», "e", some 13⟩], quote := "may use two or more processing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "d/2", some 12⟩, rules := [{ kind := .permission, who := "FOIA Officer", what := "offer requesters in slower track opportunity to limit", quote := "may provide requesters in a slower" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "e/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "e/1/i", some 15⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "expedite processing when imminent life/safety threat expected", refs := [⟨UsLaw.Cfr.T37.«s102.6», "e", some 13⟩], quote := "Requests and appeals shall be taken" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "e/1/ii", some 16⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "expedite processing when substantial due process rights lost", refs := [⟨UsLaw.Cfr.T37.«s102.6», "e", some 13⟩], quote := "loss of substantial due process rights" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "e/1/iii", some 17⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "expedite processing when government integrity questioned in media", refs := [⟨UsLaw.Cfr.T37.«s102.6», "e", some 13⟩], quote := "matter of widespread and exceptional media" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "e/1/iv", some 18⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "expedite processing when urgent info dissemination by media", refs := [⟨UsLaw.Cfr.T37.«s102.6», "e", some 13⟩], quote := "urgency to inform the public about" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "e/2", some 19⟩, rules := [{ kind := .permission, who := "requester", what := "request expedited processing at initial request or later", refs := [⟨UsLaw.Cfr.T37.«s102.6», "e/1", some 14⟩], quote := "may be made at the time" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "e/3", some 20⟩, rules := [{ kind := .duty, who := "requester", what := "submit certified statement explaining basis for expedited processing", refs := [⟨UsLaw.Cfr.T37.«s102.6», "e/1/iv", some 18⟩], quote := "must submit a statement, certified to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.6», "e/4", some 21⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "decide expedited processing request within ten calendar days", when := "<= 10 calendar days of receipt", refs := [⟨UsLaw.Cfr.T37.«s102.6», "e", some 13⟩], quote := "FOIA Officer will decide whether to" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s102_7 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s102.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s102.7», "a", some 0⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "notify requester in writing and promptly disclose records", cond := ["request granted in whole or part"], refs := [⟨UsLaw.Cfr.T37.«s102.11», "", none⟩], quote := "will notify the requester in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.7», "b", some 1⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "notify requester in writing of adverse determination", refs := [⟨UsLaw.Cfr.T37.«s102.7», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s102.7», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s102.7», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s102.7», "b/4", some 5⟩, ⟨UsLaw.Cfr.T37.«s102.11», "j", some 36⟩], quote := "will notify the requester of that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "include name and title of denying official", refs := [⟨UsLaw.Cfr.T37.«s102.7», "b", some 1⟩], quote := "name and title or position of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.7», "b/2", some 3⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "include brief statement of reasons for denial", refs := [⟨UsLaw.Cfr.T37.«s102.7», "b", some 1⟩], quote := "brief statement of the reason(s) for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.7», "b/3", some 4⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "include estimate of volume of withheld records", exc := ["volume indicated by deletions or harms exemption interest"], refs := [⟨UsLaw.Cfr.T37.«s102.7», "b", some 1⟩], quote := "estimate of the volume of records" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.7», "b/4", some 5⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "include statement of appeal rights and requirements", refs := [⟨UsLaw.Cfr.T37.«s102.7», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s102.10», "b", some 1⟩], quote := "statement that the denial may be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s102_9 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s102.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "a", some 0⟩, rules := [{ kind := .effect, who := "USPTO", what := "disclose business information under FOIA only under this section", quote := "will be disclosed under FOIA only" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Business information", what := "commercial or financial information obtained from submitter potentially protected under FOIA exemption 4", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "Business information means commercial or financial" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Submitter", what := "non-Federal person or entity from whom USPTO obtains business information", quote := "Submitter means any person or entity" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "c", some 4⟩, rules := [{ kind := .procedure, who := "submitter", what := "designate protected portions of submission at submission or reasonable time thereafter", quote := "should designate by appropriate markings" },
-        { kind := .effect, who := "designation of business information", what := "expire ten years after submission date", exc := ["submitter justifies longer designation period"], amt := "10 years", quote := "designations will expire ten years after" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "d", some 5⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "give submitter prompt written notice of request or appeal seeking business information", cond := ["required under paragraph (e)", "not excepted under paragraph (h)"], refs := [⟨UsLaw.Cfr.T37.«s102.9», "e", some 6⟩, ⟨UsLaw.Cfr.T37.«s102.9», "h", some 14⟩, ⟨UsLaw.Cfr.T37.«s102.9», "f", some 9⟩], quote := "FOIA Officer shall provide a submitter" },
-        { kind := .procedure, who := "FOIA Officer", what := "send submitter notice via certified mail or publish if large number", quote := "notice shall be sent via certified" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "e/1", some 7⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "give notice to submitter", cond := ["information designated in good faith under FOIA exemption 4"], refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "Notice shall be given to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "e/2", some 8⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "give notice to submitter", cond := ["reason to believe information protected under FOIA exemption 4"], refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "FOIA Officer has reason to believe" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "f", some 9⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "allow submitter seven working days from receipt to object to disclosure", amt := "7 working days", refs := [⟨UsLaw.Cfr.T37.«s102.9», "d", some 5⟩], quote := "shall allow a submitter seven working" },
-        { kind := .procedure, who := "submitter", what := "submit detailed statement specifying all FOIA grounds for withholding", quote := "statement must specify all grounds for" },
-        { kind := .effect, who := "submitter", what := "deemed to have no objection to disclosure", cond := ["submitter fails to respond within time specified"], quote := "submitter will be considered to have" },
-        { kind := .effect, who := "submitter objection", what := "subject to disclosure under FOIA", quote := "provides under this paragraph may itself" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "g", some 10⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "consider submitter objections and specific FOIA grounds in deciding disclosure", quote := "FOIA Officer shall consider a submitter's" },
-        { kind := .duty, who := "FOIA Officer", what := "give submitter written notice with reasons, description, and disclosure intent", cond := ["deciding to disclose over submitter objection"], refs := [⟨UsLaw.Cfr.T37.«s102.9», "g/1", some 11⟩, ⟨UsLaw.Cfr.T37.«s102.9», "g/2", some 12⟩, ⟨UsLaw.Cfr.T37.«s102.9», "g/3", some 13⟩], quote := "FOIA Officer shall give the submitter" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "g/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "g/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "g/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "h", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "h/1", some 15⟩, rules := [{ kind := .exemption, who := "FOIA Officer", what := "notice requirements of paragraphs (d) and (g) do not apply", cond := ["determining information should not be disclosed"], refs := [⟨UsLaw.Cfr.T37.«s102.9», "d", some 5⟩, ⟨UsLaw.Cfr.T37.«s102.9», "g", some 10⟩], quote := "notice requirements of paragraphs (d) and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "h/2", some 16⟩, rules := [{ kind := .exemption, who := "FOIA Officer", what := "notice requirements of paragraphs (d) and (g) do not apply", cond := ["information lawfully published or officially made public"], refs := [⟨UsLaw.Cfr.T37.«s102.9», "d", some 5⟩, ⟨UsLaw.Cfr.T37.«s102.9», "g", some 10⟩], quote := "information has been lawfully published or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "h/3", some 17⟩, rules := [{ kind := .exemption, who := "FOIA Officer", what := "notice requirements of paragraphs (d) and (g) do not apply", cond := ["disclosure required by statute or Executive Order 12600 regulation"], refs := [⟨UsLaw.Cfr.T37.«s102.9», "d", some 5⟩, ⟨UsLaw.Cfr.T37.«s102.9», "g", some 10⟩], quote := "Disclosure of the information is required" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "h/4", some 18⟩, rules := [{ kind := .exemption, who := "FOIA Officer", what := "notice requirements of paragraphs (d) and (g) do not apply", cond := ["designation under paragraph (c) appears obviously frivolous"], refs := [⟨UsLaw.Cfr.T37.«s102.9», "d", some 5⟩, ⟨UsLaw.Cfr.T37.«s102.9», "g", some 10⟩, ⟨UsLaw.Cfr.T37.«s102.9», "c", some 4⟩], quote := "designation made by the submitter under" },
-        { kind := .duty, who := "FOIA Officer", what := "provide written notice of final decision to disclose seven working days prior", cond := ["submitter designation appears obviously frivolous"], amt := "7 working days", refs := [⟨UsLaw.Cfr.T37.«s102.9», "c", some 4⟩], quote := "shall provide the submitter written notice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "i", some 19⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "promptly notify submitter", when := "requester files lawsuit to compel disclosure of business information", quote := "FOIA Officer shall promptly notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s102.9», "j", some 20⟩, rules := [{ kind := .duty, who := "FOIA Officer", what := "notify requester", when := "providing submitter notice and opportunity to object under paragraph (d)", refs := [⟨UsLaw.Cfr.T37.«s102.9», "d", some 5⟩], quote := "FOIA Officer shall also notify the" },
-        { kind := .duty, who := "FOIA Officer", what := "notify requester", when := "submitter files lawsuit seeking to prevent disclosure", quote := "submitter files a lawsuit seeking to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s11_1 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.1», "", none⟩, rules := [{ kind := .definition, who := "Attorney or lawyer", what := "individual who is active member in good standing of State bar", quote := "Attorney or lawyer means an individual" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.1», "1", some 0⟩, rules := [{ kind := .definition, who := "Practitioner", what := "attorney or agent registered under 37 CFR 11.6", refs := [⟨UsLaw.Cfr.T37.«s11.6», "", none⟩], quote := "An attorney or agent registered to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.1», "2", some 1⟩, rules := [{ kind := .definition, who := "Practitioner", what := "individual authorized under 5 USC 500(b) or 37 CFR 11.14(a)-(c)", refs := [⟨UsLaw.Cfr.T37.«s11.14», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.14», "c", some 2⟩], quote := "An individual authorized under 5 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.1», "3", some 2⟩, rules := [{ kind := .definition, who := "Practitioner", what := "individual authorized to practice under 37 CFR 11.9(a) or (b)", refs := [⟨UsLaw.Cfr.T37.«s11.9», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.9», "b", some 1⟩], quote := "An individual authorized to practice before" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.1», "4", some 3⟩, rules := [{ kind := .definition, who := "Practitioner", what := "individual authorized to practice before Office under 37 CFR 11.16(d)", refs := [⟨UsLaw.Cfr.T37.«s11.16», "d", some 23⟩], quote := "An individual authorized to practice before" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s11_10 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.10», "a", some 0⟩, rules := [{ kind := .permission, who := "authorized practitioner or pro hac vice individual", what := "represent others before Office in patent matters", refs := [⟨UsLaw.Cfr.T37.«s11.6», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.9», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.9», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.16», "", none⟩, ⟨UsLaw.Cfr.T37.«s41.5», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s42.10», "c", some 2⟩], quote := "Only practitioners registered under § 11.6" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.10», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.10», "b/1", some 2⟩, rules := [{ kind := .duty, who := "former Office employee", what := "sign undertaking not to represent persons in participated matter", refs := [⟨UsLaw.Cfr.T37.«s11.10», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.10», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T37.«s11.10», "b/1/iii", some 5⟩], quote := "To not knowingly act as an" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.10», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.10», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.10», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.10», "b/2", some 6⟩, rules := [{ kind := .duty, who := "former Office employee", what := "sign undertaking not to represent persons within two years", refs := [⟨UsLaw.Cfr.T37.«s11.10», "b/2/i", some 7⟩, ⟨UsLaw.Cfr.T37.«s11.10», "b/2/ii", some 8⟩, ⟨UsLaw.Cfr.T37.«s11.10», "b/2/iii", some 9⟩], quote := "To not knowingly act within two" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.10», "b/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.10», "b/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.10», "b/2/iii", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s11_101 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.101», "", none⟩, rules := [{ kind := .duty, who := "practitioner", what := "provide competent representation to client", quote := "practitioner shall provide competent representation to" }] }],
-    worded := [none] }
-
-noncomputable def c_s11_102 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.102», "a", some 0⟩, rules := [{ kind := .duty, who := "practitioner", what := "abide by client decisions concerning representation objectives", exc := ["limited by paragraph (c) or (d)"], refs := [⟨UsLaw.Cfr.T37.«s11.102», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.102», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.102», "d", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.104», "", none⟩], quote := "shall abide by a client's decisions" },
-        { kind := .duty, who := "practitioner", what := "consult with client as to means to pursue objectives", refs := [⟨UsLaw.Cfr.T37.«s11.104», "", none⟩], quote := "shall consult with the client as" },
-        { kind := .permission, who := "practitioner", what := "take impliedly authorized action to carry out representation", quote := "practitioner may take such action on" },
-        { kind := .duty, who := "practitioner", what := "abide by client decision whether to settle matter", quote := "practitioner shall abide by a client's decision" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.102», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.102», "c", some 2⟩, rules := [{ kind := .permission, who := "practitioner", what := "limit scope of representation with informed consent", cond := ["limitation is reasonable"], quote := "practitioner may limit the scope of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.102», "d", some 3⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "counsel or assist client in criminal or fraudulent conduct", quote := "shall not counsel a client to" },
-        { kind := .permission, who := "practitioner", what := "discuss legal consequences or counsel on legal validity efforts", quote := "practitioner may discuss the legal consequences" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s11_103 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.103», "", none⟩, rules := [{ kind := .duty, who := "practitioner", what := "act with reasonable diligence and promptness", quote := "practitioner shall act with reasonable diligence" }] }],
-    worded := [none] }
-
-noncomputable def c_s11_104 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.104», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.104», "a/1", some 1⟩, rules := [{ kind := .duty, who := "practitioner", what := "promptly inform client when informed consent is required", quote := "Promptly inform the client of any" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.104», "a/2", some 2⟩, rules := [{ kind := .duty, who := "practitioner", what := "reasonably consult with client about objectives means", quote := "Reasonably consult with the client about" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.104», "a/3", some 3⟩, rules := [{ kind := .duty, who := "practitioner", what := "keep client reasonably informed about matter status", quote := "Keep the client reasonably informed about" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.104», "a/4", some 4⟩, rules := [{ kind := .duty, who := "practitioner", what := "promptly comply with reasonable requests for information", quote := "Promptly comply with reasonable requests for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.104», "a/5", some 5⟩, rules := [{ kind := .duty, who := "practitioner", what := "consult with client about limitations when improper assistance expected", quote := "Consult with the client about any" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.104», "b", some 6⟩, rules := [{ kind := .duty, who := "practitioner", what := "explain matter reasonably necessary for informed client decisions", quote := "practitioner shall explain a matter to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s11_105 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "a", some 0⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "agree for, charge, or collect unreasonable fee or expenses", refs := [⟨UsLaw.Cfr.T37.«s11.105», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.105», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.105», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.105», "a/4", some 4⟩, ⟨UsLaw.Cfr.T37.«s11.105», "a/5", some 5⟩, ⟨UsLaw.Cfr.T37.«s11.105», "a/6", some 6⟩, ⟨UsLaw.Cfr.T37.«s11.105», "a/7", some 7⟩, ⟨UsLaw.Cfr.T37.«s11.105», "a/8", some 8⟩], quote := "shall not make an agreement for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "b", some 9⟩, rules := [{ kind := .duty, who := "practitioner", what := "communicate scope of representation, basis, and rates to client", exc := ["regularly represented client charged same basis"], when := "before or within reasonable time after commencing", quote := "shall be communicated to the client" },
-        { kind := .duty, who := "practitioner", what := "communicate changes in basis or rate to client", quote := "Any changes in the basis or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "c", some 10⟩, rules := [{ kind := .permission, who := "practitioner", what := "charge fee contingent on outcome", exc := ["contingent fee prohibited by law"], quote := "fee may be contingent on the" },
-        { kind := .duty, who := "practitioner", what := "execute written signed contingent fee agreement containing required terms", cond := ["fee is contingent on outcome"], quote := "contingent fee agreement shall be in" },
-        { kind := .duty, who := "practitioner", what := "provide written outcome statement and remittance breakdown", cond := ["contingent fee matter concludes"], when := "upon conclusion of contingent fee matter", quote := "practitioner shall provide the client with" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "e", some 12⟩, rules := [{ kind := .permission, who := "practitioner", what := "divide fee with practitioner not in same firm", cond := ["proportional or joint responsibility, client agreed, fee reasonable"], refs := [⟨UsLaw.Cfr.T37.«s11.105», "e/1", some 13⟩, ⟨UsLaw.Cfr.T37.«s11.105», "e/2", some 14⟩, ⟨UsLaw.Cfr.T37.«s11.105», "e/3", some 15⟩], quote := "division of a fee between practitioners" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "e/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "e/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.105», "e/3", some 15⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s11_106 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.106»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.106», "a", some 0⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "reveal client representation information", exc := ["informed consent, impliedly authorized, permitted, or required"], refs := [⟨UsLaw.Cfr.T37.«s11.106», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.106», "c", some 9⟩], quote := "practitioner shall not reveal information relating" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.106», "b", some 1⟩, rules := [{ kind := .permission, who := "practitioner", what := "reveal representation information for permitted grounds", refs := [⟨UsLaw.Cfr.T37.«s11.106», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.106», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.106», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s11.106», "b/4", some 5⟩, ⟨UsLaw.Cfr.T37.«s11.106», "b/5", some 6⟩, ⟨UsLaw.Cfr.T37.«s11.106», "b/6", some 7⟩, ⟨UsLaw.Cfr.T37.«s11.106», "b/7", some 8⟩], quote := "practitioner may reveal information relating to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.106», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.106», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.106», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.106», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.106», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.106», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.106», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.106», "c", some 9⟩, rules := [{ kind := .duty, who := "practitioner", what := "disclose necessary information to Office to satisfy disclosure duty", quote := "practitioner shall disclose to the Office" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.106», "d", some 10⟩, rules := [{ kind := .duty, who := "practitioner", what := "make reasonable efforts to prevent unauthorized representation disclosure", quote := "practitioner shall make reasonable efforts to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s11_107 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.107», "a", some 0⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "represent client if concurrent conflict of interest exists", exc := ["permitted under paragraph (b)"], refs := [⟨UsLaw.Cfr.T37.«s11.107», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.107», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.107», "b", some 3⟩], quote := "shall not represent a client if" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.107», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.107», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.107», "b", some 3⟩, rules := [{ kind := .permission, who := "practitioner", what := "represent client with concurrent conflict", cond := ["competent belief, lawful, non-adverse tribunal claims, informed consent"], refs := [⟨UsLaw.Cfr.T37.«s11.107», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.107», "b/1", some 4⟩, ⟨UsLaw.Cfr.T37.«s11.107», "b/2", some 5⟩, ⟨UsLaw.Cfr.T37.«s11.107», "b/3", some 6⟩, ⟨UsLaw.Cfr.T37.«s11.107», "b/4", some 7⟩], quote := "practitioner may represent a client if" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.107», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.107», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.107», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.107», "b/4", some 7⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s150.3», "a", some 0⟩, rules := [{ kind := .duty, who := "foreign government", what := "submit request for section 902 proclamation for Director review", quote := "shall be submitted by foreign governments for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.3», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "foreign government", what := "include copy of foreign law or legal rulings providing protection", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "foreign government", what := "include copy of implementing regulations or administrative orders", quote := "copy of any regulations or administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.3», "b/3", some 4⟩, rules := [{ kind := .duty, who := "foreign government", what := "include copy of laws/orders regulating registration of mask works", quote := "establishing or regulating the registration" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.3», "b/4", some 5⟩, rules := [{ kind := .duty, who := "foreign government", what := "include any other relevant laws, regulations or administrative orders", quote := "Any other relevant laws, regulations or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.3», "b/5", some 6⟩, rules := [{ kind := .duty, who := "foreign government", what := "submit copies in unedited full-text form and reproduced from original", quote := "All copies of laws, legal rulings, regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.3», "b/6", some 7⟩, rules := [{ kind := .duty, who := "foreign government", what := "submit material in original language with certified English translation", quote := "accompanied by a certified English translation." }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s11_108 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.108»,
+noncomputable def c_s150_4 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s150.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "a", some 0⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "enter business transaction or acquire adverse interest with client", exc := ["terms fair, independent counsel advised, signed informed consent"], refs := [⟨UsLaw.Cfr.T37.«s11.108», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.108», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.108», "a/3", some 3⟩], quote := "shall not enter into a business" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "b", some 4⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "use client information to client disadvantage", exc := ["informed consent given or permitted by rules"], quote := "shall not use information relating to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "c", some 5⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "solicit substantial gift or prepare instrument gifting to self", exc := ["recipient is related to client"], quote := "shall not solicit any substantial gift" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "d", some 6⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "make or negotiate literary or media rights agreement", when := "prior to conclusion of representation", quote := "shall not make or negotiate an" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "e", some 7⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "provide financial assistance to client for litigation or proceeding", exc := ["permitted advance or expense payment"], refs := [⟨UsLaw.Cfr.T37.«s11.108», "e/1", some 8⟩, ⟨UsLaw.Cfr.T37.«s11.108», "e/2", some 9⟩, ⟨UsLaw.Cfr.T37.«s11.108», "e/3", some 10⟩, ⟨UsLaw.Cfr.T37.«s11.108», "e/4", some 11⟩], quote := "shall not provide financial assistance to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "e/1", some 8⟩, rules := [{ kind := .permission, who := "practitioner", what := "advance litigation costs and expenses contingent on outcome", quote := "practitioner may advance court costs and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "e/2", some 9⟩, rules := [{ kind := .permission, who := "practitioner", what := "pay litigation or proceeding costs for indigent client", quote := "practitioner representing an indigent client may" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "e/3", some 10⟩, rules := [{ kind := .permission, who := "practitioner", what := "advance Office proceeding expenses if client remains ultimately liable", quote := "practitioner may advance costs and expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "e/4", some 11⟩, rules := [{ kind := .permission, who := "practitioner", what := "advance fee preventing application abandonment caused by practitioner", quote := "practitioner may also advance any fee" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "f", some 12⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "accept representation compensation from third party", exc := ["informed consent, independence maintained, confidentiality protected"], refs := [⟨UsLaw.Cfr.T37.«s11.108», "f/1", some 13⟩, ⟨UsLaw.Cfr.T37.«s11.108», "f/2", some 14⟩, ⟨UsLaw.Cfr.T37.«s11.108», "f/3", some 15⟩, ⟨UsLaw.Cfr.T37.«s11.106», "", none⟩], quote := "shall not accept compensation for representing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "f/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "f/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "f/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "g", some 16⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "participate in aggregate settlement without signed informed consent", refs := [⟨UsLaw.Cfr.T37.«s11.108», "g", some 16⟩], quote := "shall not participate in making an" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "h", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "h/1", some 18⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "prospectively limit malpractice liability without independent client representation", quote := "Make an agreement prospectively limiting the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "h/2", some 19⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "settle malpractice claim unrepresented unless advised in writing regarding counsel", quote := "Settle a claim or potential claim" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "h/2/i", some 20⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "acquire proprietary interest in cause of action or proceeding", exc := ["authorized lien, contingent fee, or patent fee interest"], refs := [⟨UsLaw.Cfr.T37.«s11.108», "h/2/i", some 20⟩, ⟨UsLaw.Cfr.T37.«s11.108», "h/3", some 21⟩], quote := "shall not acquire a proprietary interest" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "h/3", some 21⟩, rules := [{ kind := .permission, who := "practitioner", what := "take interest in patent or application as fee", quote := "take an interest in the patent" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "j", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.108», "k", some 23⟩, rules := [{ kind := .effect, who := "firm associates", what := "imputed prohibition of paragraphs (a) through (i) across firm", refs := [⟨UsLaw.Cfr.T37.«s11.108», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.108», "b", some 4⟩, ⟨UsLaw.Cfr.T37.«s11.108», "c", some 5⟩, ⟨UsLaw.Cfr.T37.«s11.108», "d", some 6⟩, ⟨UsLaw.Cfr.T37.«s11.108», "e", some 7⟩, ⟨UsLaw.Cfr.T37.«s11.108», "f", some 12⟩, ⟨UsLaw.Cfr.T37.«s11.108», "g", some 16⟩, ⟨UsLaw.Cfr.T37.«s11.108», "h", some 17⟩, ⟨UsLaw.Cfr.T37.«s11.108», "h/2/i", some 20⟩], quote := "prohibition in paragraphs (a) through (i)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s11_109 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.109»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.109», "a", some 0⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "represent person adverse to former client in related matter", exc := ["former client gives written informed consent"], quote := "shall not thereafter represent another person" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.109», "b", some 1⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "represent person adverse to former firm client with material info", exc := ["former client gives written informed consent"], refs := [⟨UsLaw.Cfr.T37.«s11.109», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.109», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.109», "c", some 4⟩, ⟨UsLaw.Cfr.T37.«s11.106», "", none⟩], quote := "shall not knowingly represent a person" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.109», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.109», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.109», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.109», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "practitioner or firm", what := "use representation information to disadvantage of former client", exc := ["permitted by rules or generally known"], quote := "Use information relating to the representation" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.109», "c/2", some 6⟩, rules := [{ kind := .prohibition, who := "practitioner or firm", what := "reveal representation information of former client", exc := ["permitted or required by rules"], quote := "Reveal information relating to the representation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s11_11 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "registered practitioner or person with limited recognition", what := "notify OED Director of postal, email addresses, and phone number", when := "within 30 days of change", refs := [⟨UsLaw.Cfr.T37.«s11.9», "b", some 1⟩], quote := "must notify the OED Director of" },
-        { kind := .duty, who := "registered practitioner or person with limited recognition", what := "separately file written notice of change with OED Director", refs := [⟨UsLaw.Cfr.T37.«s11.9», "b", some 1⟩], quote := "separately file written notice of the change" },
-        { kind := .duty, who := "registered practitioner or person with limited recognition", what := "provide OED Director with bar membership identification numbers", cond := ["attorney in good standing with state bar"], refs := [⟨UsLaw.Cfr.T37.«s11.9», "b", some 1⟩], quote := "shall provide the OED Director with" },
-        { kind := .duty, who := "OED Director", what := "publish list containing practitioner contact details and registration status", refs := [⟨UsLaw.Cfr.T37.«s11.9», "b", some 1⟩], quote := "The OED Director shall publish a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "a/2", some 2⟩, rules := [{ kind := .power, who := "OED Director", what := "require practitioners to file biennial registration statement", quote := "may be required to file a registration" },
-        { kind := .penalty, who := "registered practitioner or person with limited recognition", what := "administrative suspension under paragraph (b)", cond := ["failing to file statement or requested information"], refs := [⟨UsLaw.Cfr.T37.«s11.11», "b", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.9», "b", some 1⟩], quote := "shall be subject to administrative suspension" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "b/1", some 4⟩, rules := [{ kind := .duty, who := "OED Director", what := "publish and send notice of noncompliance", cond := ["failure to comply with paragraph (a)(2)"], refs := [⟨UsLaw.Cfr.T37.«s11.11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.11», "b/6", some 9⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f", some 23⟩, ⟨UsLaw.Cfr.T37.«s1.21», "a/9/i", some 23⟩, ⟨UsLaw.Cfr.T37.«s11.9», "b", some 1⟩], quote := "the OED Director shall publish and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "b/2", some 5⟩, rules := [{ kind := .duty, who := "OED Director", what := "publish and send practitioner notice to show cause", cond := ["failure to comply within allowed time"], refs := [⟨UsLaw.Cfr.T37.«s11.11», "b/1", some 4⟩], quote := "the OED Director shall publish and" },
-        { kind := .duty, who := "OED Director", what := "file copy of notice to show cause with USPTO Director", quote := "OED Director shall file a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "b/3", some 6⟩, rules := [{ kind := .right, who := "practitioner", what := "allowed 30 days to file response with USPTO Director", when := "within 30 days from notice date", quote := "shall be allowed 30 days from" },
-        { kind := .duty, who := "practitioner", what := "serve OED Director with copy of response", when := "at time filed with USPTO Director", quote := "practitioner shall serve the OED Director" },
-        { kind := .permission, who := "OED Director", what := "file reply with USPTO Director", when := "within 10 days of receiving response", quote := "OED Director may file a reply" },
-        { kind := .duty, who := "OED Director", what := "send copy of reply to practitioner's address of record", quote := "A copy of the reply by" },
-        { kind := .duty, who := "USPTO Director", what := "enter order administratively suspending practitioner", cond := ["no genuine issues of material fact exist"], exc := ["dismissal warranted"], quote := "the USPTO Director shall enter an" },
-        { kind := .duty, who := "USPTO Director", what := "enter order dismissing notice to show cause", exc := ["suspension order entered"], quote := "the USPTO Director shall enter an appropriate" },
-        { kind := .procedure, who := "person requesting reconsideration", what := "file request within 20 days after USPTO Director decision", when := "within 20 days after decision date", quote := "Any request for reconsideration of the" },
-        { kind := .prohibition, who := "administratively suspended practitioner", what := "seek stay of suspension during review of final decision", quote := "Nothing herein shall permit an administratively" },
-        { kind := .power, who := "OED Director", what := "withdraw notice to show cause", cond := ["practitioner complied with specified requirements"], quote := "OED Director may withdraw the notice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "b/5", some 8⟩, rules := [{ kind := .effect, who := "practitioner", what := "subject to investigation and discipline regarding suspension period", quote := "subject to investigation and discipline for his" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "b/6", some 9⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "practice before Office in patent matters while administratively suspended", quote := "prohibited from practicing before the Office" },
-        { kind := .duty, who := "practitioner", what := "comply with provisions of § 11.116", cond := ["practitioner knows they are administratively suspended"], refs := [⟨UsLaw.Cfr.T37.«s11.116», "", none⟩], quote := "shall comply with the provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "b/7", some 10⟩, rules := [{ kind := .permission, who := "administratively suspended practitioner", what := "request reinstatement by complying with paragraph (f)(1)", refs := [⟨UsLaw.Cfr.T37.«s11.11», "f/1", some 24⟩], quote := "may request reinstatement by complying with" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "c/1", some 12⟩, rules := [{ kind := .duty, who := "registered practitioner", what := "comply with § 11.116 and notify OED Director", cond := ["practitioner becomes employed by the Office"], when := "on first day of employment", refs := [⟨UsLaw.Cfr.T37.«s11.116», "", none⟩], quote := "shall comply with § 11.116 for" },
-        { kind := .effect, who := "registered practitioner employed by Office", what := "name endorsed on register as administratively inactive", quote := "shall be endorsed on the register" },
-        { kind := .permission, who := "administratively inactive practitioner", what := "request reactivation under paragraph (f)(2) upon separation from Office", refs := [⟨UsLaw.Cfr.T37.«s11.11», "f/2", some 33⟩], quote := "may request reactivation by complying with" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "c/2", some 13⟩, rules := [{ kind := .permission, who := "registered practitioner", what := "request endorsement on register as administratively inactive", cond := ["serving in specified judicial capacity"], quote := "may request, in writing, that his" },
-        { kind := .duty, who := "OED Director", what := "endorse practitioner's name as administratively inactive", when := "upon acceptance of request", quote := "OED Director shall endorse the name" },
-        { kind := .permission, who := "practitioner", what := "request reactivation under paragraph (f)(2) following separation from bench", refs := [⟨UsLaw.Cfr.T37.«s11.11», "f/2", some 33⟩], quote := "may request reactivation by complying with" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "c/3", some 14⟩, rules := [{ kind := .effect, who := "administratively inactive practitioner", what := "remains subject to USPTO Rules of Professional Conduct and sanctions", refs := [⟨UsLaw.Cfr.T37.«s11.19», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.58», "", none⟩], quote := "remains subject to the provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "d/1", some 16⟩, rules := [{ kind := .permission, who := "registered practitioner", what := "voluntarily enter inactive status by filing written request", quote := "may voluntarily enter inactive status by" },
-        { kind := .duty, who := "OED Director", what := "endorse name as voluntarily inactive", when := "upon acceptance of request", quote := "OED Director shall endorse the name" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "d/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "d/3", some 18⟩, rules := [{ kind := .effect, who := "registered practitioner", what := "subject to investigation and discipline regarding inactivation period", quote := "subject to investigation and discipline for his" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "d/4", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "d/5", some 20⟩, rules := [{ kind := .prohibition, who := "registered practitioner", what := "practice before Office in patent cases while voluntarily inactive", quote := "prohibited from practicing before the Office" },
-        { kind := .duty, who := "practitioner", what := "comply with provisions of § 11.116", when := "upon acceptance of request for voluntary inactivation", refs := [⟨UsLaw.Cfr.T37.«s11.116», "", none⟩], quote := "practitioner must comply with the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "d/6", some 21⟩, rules := [{ kind := .permission, who := "registered practitioner", what := "be restored to active status on register", cond := ["not under investigation or disciplinary proceeding", "meets application and fee requirements"], refs := [⟨UsLaw.Cfr.T37.«s11.11», "d/1", some 16⟩, ⟨UsLaw.Cfr.T37.«s11.7», "a/2/i", some 3⟩], quote := "may be restored to active status" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "e", some 22⟩, rules := [{ kind := .permission, who := "registered practitioner or practitioner recognized under § 11.14(c)", what := "request to resign by notifying OED Director in writing", exc := ["under investigation, probable cause found, or respondent"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.22», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.23», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.24», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.25», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.29», "", none⟩], quote := "may request to resign by notifying" },
-        { kind := .prohibition, who := "practitioner", what := "practice before Office in patent matters", when := "upon written acceptance of resignation request", quote := "shall no longer be eligible to" },
-        { kind := .duty, who := "practitioner", what := "continue to file change of address for five years", when := "after acceptance of resignation", quote := "shall continue to file a change" },
-        { kind := .duty, who := "OED Director", what := "endorse name as resigned and publish notice in Official Gazette", when := "upon acceptance of resignation", quote := "shall be endorsed as resigned, and" },
-        { kind := .duty, who := "practitioner", what := "comply with provisions of § 11.116", when := "upon acceptance of resignation by OED Director", refs := [⟨UsLaw.Cfr.T37.«s11.116», "", none⟩], quote := "practitioner must comply with the provisions" },
-        { kind := .effect, who := "practitioner", what := "subject to investigation and discipline regarding resignation period", quote := "subject to investigation and discipline for his" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/1/i", some 25⟩, rules := [{ kind := .permission, who := "administratively suspended registered practitioner or recognized person", what := "be reinstated", cond := ["satisfying conditions in paragraphs (A) through (F)"], refs := [⟨UsLaw.Cfr.T37.«s11.11», "f/1/i/A", some 26⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f/1/i/B", some 27⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f/1/i/C", some 28⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f/1/i/D", some 29⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f/1/i/E", some 30⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f/1/i/F", some 31⟩, ⟨UsLaw.Cfr.T37.«s11.9», "b", some 1⟩], quote := "may be reinstated provided the practitioner" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/1/i/A", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/1/i/B", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/1/i/C", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/1/i/D", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/1/i/E", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/1/i/F", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/1/ii", some 32⟩, rules := [{ kind := .duty, who := "administratively suspended practitioner or recognized person", what := "file petition to OED Director providing objective legal qualifications evidence", cond := ["applying for reinstatement over five years after suspension"], quote := "additionally shall be required to file" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/2/i", some 34⟩, rules := [{ kind := .permission, who := "administratively inactivated practitioner", what := "be reactivated", cond := ["employment ceases", "filing required application, data sheet, undertaking, fee"], refs := [⟨UsLaw.Cfr.T37.«s11.11», "c", some 11⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f/2/i/A", some 35⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f/2/i/B", some 36⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f/2/i/C", some 37⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f/2/i/D", some 38⟩], quote := "may be reactivated after his or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/2/i/A", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/2/i/B", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/2/i/C", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/2/i/D", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/2/ii", some 39⟩, rules := [{ kind := .duty, who := "administratively inactive practitioner", what := "provide objective evidence of continuing legal qualifications", cond := ["separated or ceased judicial capacity for five or more years"], quote := "shall be required to provide objective" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/3/i", some 41⟩, rules := [{ kind := .permission, who := "resigned registered practitioner", what := "be reinstated on register", cond := ["satisfying conditions in paragraphs (A) through (F)"], refs := [⟨UsLaw.Cfr.T37.«s11.11», "e", some 22⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f/3/i/A", some 42⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f/3/i/B", some 43⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f/3/i/C", some 44⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f/3/i/D", some 45⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f/3/i/E", some 46⟩, ⟨UsLaw.Cfr.T37.«s11.11», "f/3/i/F", some 47⟩], quote := "may be reinstated on the register" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/3/i/A", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/3/i/B", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/3/i/C", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/3/i/D", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/3/i/E", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/3/i/F", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "f/3/ii", some 48⟩, rules := [{ kind := .duty, who := "resigned registered practitioner", what := "file petition to OED Director providing objective legal qualifications evidence", cond := ["applying for reinstatement over five years after resignation"], quote := "additionally shall be required to file" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "g/1", some 50⟩, rules := [{ kind := .power, who := "USPTO Director", what := "revoke individual's registration or limited recognition", cond := ["mistake, inadvertence, materially false information, or material omission"], refs := [⟨UsLaw.Cfr.T37.«s11.11», "g/1/i", some 51⟩, ⟨UsLaw.Cfr.T37.«s11.11», "g/1/ii", some 52⟩], quote := "may revoke an individual's registration or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "g/1/i", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "g/1/ii", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "g/2", some 53⟩, rules := [{ kind := .duty, who := "OED Director", what := "issue notice to show cause against revocation", cond := ["grounds for administrative revocation exist"], refs := [⟨UsLaw.Cfr.T37.«s11.11», "g/2/i", some 54⟩, ⟨UsLaw.Cfr.T37.«s11.11», "g/2/ii", some 55⟩, ⟨UsLaw.Cfr.T37.«s11.11», "g/2/iii", some 56⟩], quote := "OED Director shall issue to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "g/2/i", some 54⟩, rules := [{ kind := .duty, who := "OED Director", what := "serve notice to show cause as described in § 11.35", refs := [⟨UsLaw.Cfr.T37.«s11.35», "", none⟩], quote := "shall be served on the individual" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "g/2/ii", some 55⟩, rules := [{ kind := .duty, who := "OED Director", what := "state grounds for proposed revocation in show cause notice", quote := "shall state the grounds for the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "g/2/iii", some 56⟩, rules := [{ kind := .duty, who := "OED Director", what := "file copy of notice to show cause with USPTO Director", quote := "OED Director shall file a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "g/3", some 57⟩, rules := [{ kind := .permission, who := "individual", what := "file response to notice to show cause with USPTO Director", when := "within 30 days after service of notice", quote := "may file a response to the" },
-        { kind := .duty, who := "individual", what := "serve OED Director with copy of response", when := "at time filed with USPTO Director", quote := "individual shall serve the OED Director" },
-        { kind := .permission, who := "OED Director", what := "file reply with USPTO Director", when := "within 10 days of receiving response", quote := "OED Director may file a reply" },
-        { kind := .duty, who := "OED Director", what := "send copy of reply to individual at address of record", quote := "A copy of the reply by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.11», "g/4", some 58⟩, rules := [{ kind := .duty, who := "USPTO Director", what := "enter order revoking registration or limited recognition", cond := ["no genuine issues of material fact exist"], exc := ["dismissal warranted"], quote := "USPTO Director shall enter an order" },
-        { kind := .duty, who := "USPTO Director", what := "enter order dismissing notice to show cause", exc := ["revocation order entered"], quote := "USPTO Director shall enter an appropriate" },
-        { kind := .power, who := "USPTO Director", what := "order oral hearing upon finding hearing is necessary", quote := "unless so ordered by the USPTO" },
-        { kind := .procedure, who := "person requesting reconsideration", what := "file request within 20 days after USPTO Director decision", when := "within 20 days after decision date", quote := "Any request for reconsideration of the" },
-        { kind := .prohibition, who := "individual", what := "seek stay of revocation during review of final decision", quote := "Nothing herein shall permit an individual" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58] }
-
-noncomputable def c_s11_110 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.110», "a", some 0⟩, rules := [{ kind := .prohibition, who := "practitioners associated in a firm", what := "knowingly represent client disqualified by §§ 11.107 or 11.109", exc := ["personal interest exception applies", "or screening exception under a/2 applies"], refs := [⟨UsLaw.Cfr.T37.«s11.107», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.109», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.110», "a/2", some 2⟩], quote := "none of them shall knowingly represent a client" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.110», "a/1", some 1⟩, rules := [{ kind := .effect, who := "disqualified practitioner's personal interest prohibition", what := "does not impute disqualification to firm practitioners", cond := ["does not present significant risk of materially limiting representation"], quote := "prohibition is based on a personal interest" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.110», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.110», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "practitioner screened under § 11.109(a) or (b)", what := "timely screened from matter and apportioned no fee", refs := [⟨UsLaw.Cfr.T37.«s11.109», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.109», "b", some 1⟩], quote := "disqualified practitioner is timely screened from any participation" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.110», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "firm", what := "promptly give written notice to affected former client", refs := [⟨UsLaw.Cfr.T37.«s11.110», "a/2", some 2⟩], quote := "Written notice is promptly given to any affected" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.110», "b", some 5⟩, rules := [{ kind := .exemption, who := "firm", what := "represent person adverse to client of formerly associated practitioner", exc := ["same or substantially related matter", "and remaining practitioner has protected material information"], refs := [⟨UsLaw.Cfr.T37.«s11.110», "b/1", some 6⟩, ⟨UsLaw.Cfr.T37.«s11.110», "b/2", some 7⟩], quote := "firm is not prohibited from thereafter representing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.110», "b/1", some 6⟩, rules := [{ kind := .effect, who := "matter", what := "subject to imputation if same or substantially related", refs := [⟨UsLaw.Cfr.T37.«s11.110», "b", some 5⟩], quote := "matter is the same or substantially related" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.110», "b/2", some 7⟩, rules := [{ kind := .effect, who := "remaining practitioner", what := "imputes disqualification if possessing protected material information", refs := [⟨UsLaw.Cfr.T37.«s11.110», "b", some 5⟩, ⟨UsLaw.Cfr.T37.«s11.106», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.109», "c", some 4⟩], quote := "practitioner remaining in the firm has information protected" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.110», "c", some 8⟩, rules := [{ kind := .permission, who := "affected client", what := "waive disqualification prescribed by this section under § 11.107", refs := [⟨UsLaw.Cfr.T37.«s11.107», "", none⟩], quote := "disqualification prescribed by this section may be waived" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.110», "d", some 9⟩, rules := [{ kind := .effect, who := "disqualification of practitioners with Federal Government lawyers", what := "governed by § 11.111", refs := [⟨UsLaw.Cfr.T37.«s11.111», "", none⟩], quote := "disqualification of practitioners associated in a firm with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s11_111 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.111», "", none⟩, rules := [{ kind := .prohibition, who := "practitioner who is former or current Federal Government employee", what := "engage in conduct contrary to applicable Federal ethics law", quote := "practitioner who is a former or current Federal" }] }],
-    worded := [none] }
-
-noncomputable def c_s11_112 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.112», "a", some 0⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "represent anyone in matter personally participated as judge or neutral", exc := ["paragraph (d) applies", "or all parties give informed written consent"], refs := [⟨UsLaw.Cfr.T37.«s11.112», "d", some 5⟩], quote := "practitioner shall not represent anyone in connection" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.112», "b", some 1⟩, rules := [{ kind := .prohibition, who := "practitioner acting as judge or neutral", what := "negotiate for employment with party or practitioner in matter", quote := "practitioner shall not negotiate for employment with any" },
-        { kind := .permission, who := "practitioner serving as law clerk", what := "negotiate for employment after notifying judge or adjudicative officer", quote := "serving as a law clerk to a judge" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.112», "c", some 2⟩, rules := [{ kind := .prohibition, who := "practitioner in firm with disqualified practitioner", what := "knowingly undertake or continue representation in matter", exc := ["disqualified practitioner screened and written notice given"], refs := [⟨UsLaw.Cfr.T37.«s11.112», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.112», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.112», "c/2", some 4⟩], quote := "no practitioner in a firm with which" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.112», "c/1", some 3⟩, rules := [{ kind := .effect, who := "disqualified practitioner", what := "timely screened from matter and apportioned no fee", refs := [⟨UsLaw.Cfr.T37.«s11.112», "c", some 2⟩], quote := "disqualified practitioner is timely screened from any participation" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.112», "c/2", some 4⟩, rules := [{ kind := .duty, who := "firm", what := "promptly give written notice to parties and tribunal", refs := [⟨UsLaw.Cfr.T37.«s11.112», "c", some 2⟩], quote := "Written notice is promptly given to the parties" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.112», "d", some 5⟩, rules := [{ kind := .exemption, who := "arbitrator selected as partisan of party", what := "represent that party subsequently", quote := "arbitrator selected as a partisan of a party" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s11_113 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.113»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.113», "a", some 0⟩, rules := [{ kind := .definition, who := "practitioner employed or retained by organization", what := "represents the organization acting through its duly authorized constituents", quote := "practitioner employed or retained by an organization represents" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.113», "b", some 1⟩, rules := [{ kind := .duty, who := "practitioner for organization", what := "proceed as reasonably necessary in best interest of organization", cond := ["knows of violation of obligation or law likely causing substantial injury"], quote := "practitioner shall proceed as is reasonably necessary" },
-        { kind := .duty, who := "practitioner for organization", what := "refer matter to higher authority in organization", exc := ["reasonably believes not necessary in organization's best interest"], quote := "practitioner shall refer the matter to higher authority" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.113», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.113», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.113», "c/2", some 4⟩, rules := [{ kind := .permission, who := "practitioner for organization", what := "reveal representation information to extent necessary to prevent injury", cond := ["highest authority fails to address violation", "practitioner believes substantial injury certain"], exc := ["paragraph (d) applies"], refs := [⟨UsLaw.Cfr.T37.«s11.113», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.113», "d", some 5⟩, ⟨UsLaw.Cfr.T37.«s11.106», "", none⟩], quote := "practitioner may reveal information relating to the representation" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.113», "d", some 5⟩, rules := [{ kind := .exemption, who := "practitioner representing organization to investigate or defend claim", what := "disclosure permission in paragraph (c) does not apply", refs := [⟨UsLaw.Cfr.T37.«s11.113», "c", some 2⟩], quote := "Paragraph (c) of this section shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.113», "e", some 6⟩, rules := [{ kind := .duty, who := "discharged or withdrawing practitioner", what := "proceed as reasonably necessary to inform organization's highest authority", cond := ["reasonably believes discharged or withdrew under paragraphs (b) or (c)"], refs := [⟨UsLaw.Cfr.T37.«s11.113», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.113», "c", some 2⟩], quote := "practitioner who reasonably believes that he or she" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.113», "f", some 7⟩, rules := [{ kind := .duty, who := "practitioner dealing with organization's constituents", what := "explain identity of client", when := "knows or should know organization's interests are adverse", quote := "practitioner shall explain the identity of the client" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.113», "g", some 8⟩, rules := [{ kind := .permission, who := "practitioner representing organization", what := "represent directors, officers, employees, members, shareholders, or constituents", refs := [⟨UsLaw.Cfr.T37.«s11.107», "", none⟩], quote := "practitioner representing an organization may also represent any" },
-        { kind := .procedure, who := "organization", what := "give dual representation consent by non-represented official or shareholders", cond := ["consent to dual representation required by § 11.107"], refs := [⟨UsLaw.Cfr.T37.«s11.107», "", none⟩], quote := "consent shall be given by an appropriate official" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s11_114 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.114»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.114», "a", some 0⟩, rules := [{ kind := .duty, who := "practitioner", what := "maintain normal client-practitioner relationship as far as reasonably possible", when := "client's capacity to make considered decisions is diminished", quote := "practitioner shall, as far as reasonably possible, maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.114», "b", some 1⟩, rules := [{ kind := .permission, who := "practitioner", what := "take reasonably necessary protective action for client", when := "reasonably believes client has diminished capacity and harm risk", quote := "practitioner may take reasonably necessary protective action" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.114», "c", some 2⟩, rules := [{ kind := .effect, who := "information relating to client with diminished capacity", what := "protected under § 11.106", refs := [⟨UsLaw.Cfr.T37.«s11.106», "", none⟩], quote := "Information relating to the representation of a client" },
-        { kind := .permission, who := "practitioner taking protective action", what := "reveal information to extent reasonably necessary to protect client", refs := [⟨UsLaw.Cfr.T37.«s11.114», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.106», "a", some 0⟩], quote := "practitioner is impliedly authorized under § 11.106(a)" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s11_115 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "a", some 0⟩, rules := [{ kind := .duty, who := "practitioner", what := "hold property of clients or third persons separate from own", quote := "practitioner shall hold property of clients or third" },
-        { kind := .duty, who := "practitioner", what := "keep funds in separate account in office state or foreign country", exc := ["client or third person consents to elsewhere"], quote := "Funds shall be kept in a separate account" },
-        { kind := .duty, who := "practitioner", what := "identify and appropriately safeguard other property", quote := "Other property shall be identified as such" },
-        { kind := .duty, who := "practitioner", what := "keep complete records and preserve for five years after termination", amt := "5 years", quote := "Complete records of such account funds and other" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "b", some 1⟩, rules := [{ kind := .permission, who := "practitioner", what := "deposit own funds in client trust account to pay bank charges", amt := "amount necessary for that purpose", quote := "practitioner may deposit the practitioner's own funds" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "c", some 2⟩, rules := [{ kind := .duty, who := "practitioner", what := "deposit advance legal fees and expenses into client trust account", quote := "practitioner shall deposit into a client trust account" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "d", some 3⟩, rules := [{ kind := .duty, who := "practitioner", what := "promptly notify client or third person upon receiving funds or property", quote := "practitioner shall promptly notify the client or third" },
-        { kind := .duty, who := "practitioner", what := "promptly deliver funds or property and render full accounting upon request", exc := ["stated in section, permitted by law, or agreed with client"], quote := "practitioner shall promptly deliver to the client or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "e", some 4⟩, rules := [{ kind := .duty, who := "practitioner", what := "keep disputed property separate until dispute resolved", when := "two or more persons claim interests in property", quote := "property shall be kept separate by the practitioner" },
-        { kind := .duty, who := "practitioner", what := "promptly distribute all property portions not in dispute", quote := "practitioner shall promptly distribute all portions of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/1/i", some 7⟩, rules := [{ kind := .duty, who := "practitioner", what := "keep receipt and disbursement journals for client trust accounts", refs := [⟨UsLaw.Cfr.T37.«s11.115», "f", some 5⟩], quote := "Receipt and disbursement journals containing a record of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/1/ii", some 8⟩, rules := [{ kind := .duty, who := "practitioner", what := "keep ledger records for all client trust accounts", refs := [⟨UsLaw.Cfr.T37.«s11.115», "f", some 5⟩], quote := "Ledger records for all client trust accounts showing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/1/iii", some 9⟩, rules := [{ kind := .duty, who := "practitioner", what := "keep copies of retainer and compensation agreements with clients", refs := [⟨UsLaw.Cfr.T37.«s11.115», "f", some 5⟩], quote := "Copies of retainer and compensation agreements with clients" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/1/iv", some 10⟩, rules := [{ kind := .duty, who := "practitioner", what := "keep copies of accountings showing disbursement to or for clients", refs := [⟨UsLaw.Cfr.T37.«s11.115», "f", some 5⟩], quote := "Copies of accountings to clients or third persons" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/1/v", some 11⟩, rules := [{ kind := .duty, who := "practitioner", what := "keep copies of bills for legal fees and expenses", refs := [⟨UsLaw.Cfr.T37.«s11.115», "f", some 5⟩], quote := "Copies of bills for legal fees and expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/1/vi", some 12⟩, rules := [{ kind := .duty, who := "practitioner", what := "keep copies of records showing disbursements on behalf of clients", refs := [⟨UsLaw.Cfr.T37.«s11.115», "f", some 5⟩], quote := "Copies of records showing disbursements on behalf of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/1/vii", some 13⟩, rules := [{ kind := .duty, who := "practitioner", what := "keep physical or electronic equivalents of checkbook registers and bank statements", refs := [⟨UsLaw.Cfr.T37.«s11.115», "f", some 5⟩], quote := "physical or electronic equivalents of all checkbook registers" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/1/viii", some 14⟩, rules := [{ kind := .duty, who := "practitioner", what := "keep records of all electronic transfers from client trust accounts", refs := [⟨UsLaw.Cfr.T37.«s11.115», "f", some 5⟩], quote := "Records of all electronic transfers from client trust" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/1/ix", some 15⟩, rules := [{ kind := .duty, who := "practitioner", what := "keep monthly trial balances and quarterly reconciliations of trust accounts", refs := [⟨UsLaw.Cfr.T37.«s11.115», "f", some 5⟩], quote := "Copies of monthly trial balances and quarterly reconciliations" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/1/x", some 16⟩, rules := [{ kind := .duty, who := "practitioner", what := "keep portions of client files reasonably related to trust account transactions", refs := [⟨UsLaw.Cfr.T37.«s11.115», "f", some 5⟩], quote := "Copies of those portions of client files that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/2/i", some 18⟩, rules := [{ kind := .duty, who := "practitioner", what := "permit only practitioner or supervised person as signatory or transfer authorizer", refs := [⟨UsLaw.Cfr.T37.«s11.115», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.115», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.115», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.115», "d", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.115», "e", some 4⟩], quote := "Only a practitioner or a person under the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/2/ii", some 19⟩, rules := [{ kind := .duty, who := "practitioner", what := "deposit receipts intact with sufficiently detailed records", refs := [⟨UsLaw.Cfr.T37.«s11.115», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.115», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.115», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.115», "d", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.115», "e", some 4⟩], quote := "Receipts shall be deposited intact and records of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/2/iii", some 20⟩, rules := [{ kind := .duty, who := "practitioner", what := "make withdrawals only by check to named payee or electronic transfer", refs := [⟨UsLaw.Cfr.T37.«s11.115», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.115», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.115», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.115», "d", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.115», "e", some 4⟩], quote := "Withdrawals shall be made only by check payable" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/3", some 21⟩, rules := [{ kind := .permission, who := "practitioner", what := "maintain required records by electronic, photographic, or other media", cond := ["printed copies can be produced and comply with (f)(1)-(2)"], refs := [⟨UsLaw.Cfr.T37.«s11.115», "f/1", some 6⟩, ⟨UsLaw.Cfr.T37.«s11.115», "f/2", some 17⟩], quote := "Records required by paragraph (f)(1) of this" },
-        { kind := .duty, who := "practitioner", what := "keep required records readily accessible", refs := [⟨UsLaw.Cfr.T37.«s11.115», "f/1", some 6⟩], quote := "These records shall be readily accessible to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/4", some 22⟩, rules := [{ kind := .effect, who := "lawyer", what := "records deemed compliant if meeting applicable state or section requirements", quote := "records kept by a lawyer are deemed to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.115», "f/5", some 23⟩, rules := [{ kind := .effect, who := "law firm employing registered patent agents or limited recognition persons", what := "records deemed compliant if meeting applicable state or section requirements", refs := [⟨UsLaw.Cfr.T37.«s11.9», "", none⟩], quote := "records kept by a law firm employing one" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s11_116 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.116»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.116», "a", some 0⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "represent client", cond := ["representation violates rules, condition impairs ability, or discharged"], exc := ["paragraph (c) applies"], refs := [⟨UsLaw.Cfr.T37.«s11.116», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.116», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.116», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.116», "c", some 12⟩], quote := "practitioner shall not represent a client" },
-        { kind := .duty, who := "practitioner", what := "withdraw from representation", cond := ["representation violates rules, condition impairs ability, or discharged"], exc := ["paragraph (c) applies"], refs := [⟨UsLaw.Cfr.T37.«s11.116», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.116», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.116», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.116», "c", some 12⟩], quote := "where representation has commenced, shall withdraw from" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.116», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.116», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.116», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.116», "b", some 4⟩, rules := [{ kind := .permission, who := "practitioner", what := "withdraw from representing client", cond := ["withdrawal grounds (b)(1)-(7) satisfied"], exc := ["paragraph (c) applies"], refs := [⟨UsLaw.Cfr.T37.«s11.116», "b/1", some 5⟩, ⟨UsLaw.Cfr.T37.«s11.116», "b/2", some 6⟩, ⟨UsLaw.Cfr.T37.«s11.116», "b/3", some 7⟩, ⟨UsLaw.Cfr.T37.«s11.116», "b/4", some 8⟩, ⟨UsLaw.Cfr.T37.«s11.116», "b/5", some 9⟩, ⟨UsLaw.Cfr.T37.«s11.116», "b/6", some 10⟩, ⟨UsLaw.Cfr.T37.«s11.116», "b/7", some 11⟩, ⟨UsLaw.Cfr.T37.«s11.116», "c", some 12⟩], quote := "practitioner may withdraw from representing a client" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.116», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.116», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.116», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.116», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.116», "b/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.116», "b/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.116», "b/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.116», "c", some 12⟩, rules := [{ kind := .duty, who := "practitioner", what := "comply with applicable law requiring notice or permission of tribunal", when := "terminating representation", quote := "practitioner must comply with applicable law requiring notice" },
-        { kind := .duty, who := "practitioner", what := "continue representation notwithstanding good cause for terminating", when := "ordered to do so by a tribunal", quote := "practitioner shall continue representation notwithstanding good cause" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.116», "d", some 13⟩, rules := [{ kind := .duty, who := "practitioner", what := "take reasonably practicable steps to protect client interests", when := "upon termination of representation", quote := "practitioner shall take steps to the extent reasonably" },
-        { kind := .permission, who := "practitioner", what := "retain papers relating to client to extent permitted by other law", quote := "practitioner may retain papers relating to the client" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s11_117 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.117»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.117», "", none⟩, rules := [{ kind := .permission, who := "practitioner or law firm", what := "sell or purchase law practice or area of practice", cond := ["conditions in paragraphs (a)-(d) are satisfied"], refs := [⟨UsLaw.Cfr.T37.«s11.117», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.117», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.117», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.117», "c/1", some 5⟩, ⟨UsLaw.Cfr.T37.«s11.117», "c/2", some 9⟩, ⟨UsLaw.Cfr.T37.«s11.117», "d", some 10⟩], quote := "practitioner or a law firm may sell or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.117», "a", some 0⟩, rules := [{ kind := .duty, who := "seller of law practice", what := "cease engaging in private practice of law in geographic area", refs := [⟨UsLaw.Cfr.T37.«s11.117», "", none⟩], quote := "seller ceases to engage in the private practice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.117», "b/1", some 2⟩, rules := [{ kind := .duty, who := "seller of law practice", what := "sell entire practice or area to one or more lawyers or firms", exc := ["paragraph (b)(2) applies"], refs := [⟨UsLaw.Cfr.T37.«s11.117», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.117», "b/2", some 3⟩], quote := "entire practice, or the entire area of practice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.117», "b/2", some 3⟩, rules := [{ kind := .duty, who := "seller of law practice involving patent proceedings", what := "sell only to registered practitioners or firms with registered practitioner", refs := [⟨UsLaw.Cfr.T37.«s11.117», "", none⟩], quote := "practice or area of practice may be sold" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.117», "c/1", some 5⟩, rules := [{ kind := .duty, who := "seller of law practice", what := "give written notice to each client regarding sale details", refs := [⟨UsLaw.Cfr.T37.«s11.117», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.117», "c/1/i", some 6⟩, ⟨UsLaw.Cfr.T37.«s11.117», "c/1/ii", some 7⟩, ⟨UsLaw.Cfr.T37.«s11.117», "c/1/iii", some 8⟩], quote := "seller gives written notice to each of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.117», "c/1/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.117», "c/1/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.117», "c/1/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.117», "c/2", some 9⟩, rules := [{ kind := .procedure, who := "purchaser and seller of law practice", what := "transfer unnotified client representation only upon court order", refs := [⟨UsLaw.Cfr.T37.«s11.117», "", none⟩], quote := "representation of that client may be transferred to" },
-        { kind := .permission, who := "seller of law practice", what := "disclose information in camera to court to obtain transfer order", refs := [⟨UsLaw.Cfr.T37.«s11.117», "", none⟩], quote := "seller may disclose to the court in camera" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.117», "d", some 10⟩, rules := [{ kind := .prohibition, who := "seller and purchaser of law practice", what := "increase fees charged clients by reason of sale", refs := [⟨UsLaw.Cfr.T37.«s11.117», "", none⟩], quote := "fees charged clients shall not be increased by" }] }],
-    worded := [none, some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s11_118 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.118»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.118», "a", some 0⟩, rules := [{ kind := .definition, who := "prospective client", what := "person consulting with practitioner about forming client-practitioner relationship", quote := "person who consults with a practitioner about the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.118», "b", some 1⟩, rules := [{ kind := .prohibition, who := "practitioner learning information from prospective client", what := "use or reveal information", exc := ["permitted by § 11.109 with respect to former client"], refs := [⟨UsLaw.Cfr.T37.«s11.109», "", none⟩], quote := "practitioner who has learned information from a prospective" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.118», "c", some 2⟩, rules := [{ kind := .prohibition, who := "practitioner receiving significantly harmful information", what := "represent client adverse to prospective client in substantially related matter", exc := ["paragraph (d) applies"], refs := [⟨UsLaw.Cfr.T37.«s11.118», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.118», "d", some 3⟩], quote := "practitioner subject to paragraph (b) of this" },
-        { kind := .prohibition, who := "practitioner in firm with disqualified practitioner", what := "knowingly undertake or continue representation in matter", exc := ["paragraph (d) applies"], refs := [⟨UsLaw.Cfr.T37.«s11.118», "d", some 3⟩], quote := "no practitioner in a firm with which that" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.118», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.118», "d/1", some 4⟩, rules := [{ kind := .effect, who := "representation adverse to prospective client", what := "permissible if affected and prospective clients give informed written consent", refs := [⟨UsLaw.Cfr.T37.«s11.118», "c", some 2⟩], quote := "Both the affected client and the prospective client" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.118», "d/2", some 5⟩, rules := [{ kind := .effect, who := "representation adverse to prospective client", what := "permissible if practitioner took reasonable avoidance measures, screened, and notified", refs := [⟨UsLaw.Cfr.T37.«s11.118», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.118», "d/2/i", some 6⟩, ⟨UsLaw.Cfr.T37.«s11.118», "d/2/ii", some 7⟩], quote := "practitioner who received the information took reasonable" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.118», "d/2/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.118», "d/2/ii", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s11_14 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.14», "a", some 0⟩, rules := [{ kind := .right, who := "attorney", what := "represent others before Office in trademark and other non-patent matters", refs := [⟨UsLaw.Cfr.T37.«s11.1», "", none⟩], quote := "may represent others before the Office" },
-        { kind := .exemption, who := "attorney", what := "applying for registration or recognition in non-patent matters", quote := "not required to apply for registration" },
-        { kind := .effect, who := "patent practitioner registration", what := "does not entitle individual to practice in trademark matters", quote := "Registration as a patent practitioner does" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.14», "b", some 1⟩, rules := [{ kind := .prohibition, who := "non-lawyer", what := "practice before Office in trademark and non-patent matters", exc := ["recognized in trademark matters prior to January 1, 1957"], quote := "not recognized to practice before the" },
-        { kind := .right, who := "non-lawyer agent", what := "continue practice before Office in trademark matters", cond := ["recognized in trademark matters prior to January 1, 1957"], quote := "will be recognized as agents to" },
-        { kind := .effect, who := "patent agent registration", what := "does not entitle individual to practice in trademark matters", exc := ["recognized prior to January 1, 1957"], quote := "registration as a patent agent does" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.14», "c/1", some 3⟩, rules := [{ kind := .permission, who := "foreign attorney or agent", what := "be recognized for limited purpose of representing domestic parties", cond := ["qualified, moral character, reciprocal privileges agreement"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "f", some 10⟩], quote := "may be recognized for the limited" },
-        { kind := .effect, who := "reciprocal recognition", what := "continues only while conditions are met", quote := "Recognition under this paragraph (c)(1) shall" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.14», "c/2", some 4⟩, rules := [{ kind := .duty, who := "foreign attorney or agent", what := "appoint qualified attorney under § 2.17(b) and (c)", scope := "trademark matters", refs := [⟨UsLaw.Cfr.T37.«s11.14», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.17», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.17», "c", some 9⟩, ⟨UsLaw.Cfr.T37.«s11.1», "", none⟩], quote := "must also be appointed pursuant to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.14», "d", some 5⟩, rules := [{ kind := .effect, who := "recognition under section", what := "not construed as authorizing unauthorized practice of law", quote := "not be construed as sanctioning or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.14», "e", some 6⟩, rules := [{ kind := .prohibition, who := "individual", what := "practice before Office in trademark matters for a client", exc := ["specified in paragraphs (a), (b), or (c)"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.14», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.14», "c/1", some 3⟩], quote := "No individual other than those specified" },
-        { kind := .permission, who := "individual", what := "appear in trademark or non-patent matter in specified capacities", exc := ["specified in § 2.11(a)"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "e/1", some 7⟩, ⟨UsLaw.Cfr.T37.«s11.14», "e/2", some 8⟩, ⟨UsLaw.Cfr.T37.«s11.14», "e/3", some 9⟩, ⟨UsLaw.Cfr.T37.«s2.11», "a", some 0⟩], quote := "may appear in a trademark or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.14», "e/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.14», "e/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.14», "e/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.14», "f", some 10⟩, rules := [{ kind := .duty, who := "applicant for reciprocal recognition", what := "apply in writing to OED Director and pay application fee", refs := [⟨UsLaw.Cfr.T37.«s11.14», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s1.21», "a/1/i", some 2⟩], quote := "shall apply in writing to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.14», "g", some 11⟩, rules := [{ kind := .duty, who := "reciprocally recognized practitioner", what := "provide contact information and changes within 30 days", when := "within 30 days of change", refs := [⟨UsLaw.Cfr.T37.«s11.14», "c/1", some 3⟩], quote := "shall provide to the OED Director" },
-        { kind := .penalty, who := "reciprocally recognized practitioner", what := "withdrawal of reciprocal recognition under paragraph (i)", cond := ["failing to provide or update contact info timely"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.14», "i", some 13⟩], quote := "subject to having their reciprocal recognition" },
-        { kind := .duty, who := "reciprocally recognized practitioner", what := "notify OED Director of authorization lapse", when := "within 30 days of lapse", refs := [⟨UsLaw.Cfr.T37.«s11.14», "c/1", some 3⟩], quote := "shall notify the OED Director of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.14», "h", some 12⟩, rules := [{ kind := .power, who := "OED Director", what := "send letter to ascertain contact info or good standing", refs := [⟨UsLaw.Cfr.T37.«s11.14», "c/1", some 3⟩], quote := "OED Director may address a letter" },
-        { kind := .duty, who := "reciprocally recognized practitioner", what := "provide contact info and certificate of good standing if requested", quote := "shall provide their contact information, and" },
-        { kind := .penalty, who := "reciprocally recognized practitioner", what := "withdrawal of reciprocal recognition under paragraph (i)", cond := ["failing to reply or provide info within deadline"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "i", some 13⟩], quote := "will be subject to having their" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.14», "i", some 13⟩, rules := [{ kind := .duty, who := "OED Director", what := "withdraw recognition and publish notice", cond := ["no longer eligible, non-resident, or failed compliance", "absent cause shown"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.14», "g", some 11⟩, ⟨UsLaw.Cfr.T37.«s11.14», "h", some 12⟩], quote := "OED Director shall promptly withdraw" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.14», "j", some 14⟩, rules := [{ kind := .permission, who := "practitioner whose recognition was withdrawn", what := "reapply for recognition under paragraph (f)", refs := [⟨UsLaw.Cfr.T37.«s11.14», "f", some 10⟩, ⟨UsLaw.Cfr.T37.«s11.14», "i", some 13⟩], quote := "may reapply for recognition under paragraph" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s11_15 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.15», "", none⟩, rules := [{ kind := .penalty, who := "practitioner authorized to appear before Office", what := "suspended, excluded, or reprimanded", quote := "may be suspended, excluded, or reprimanded" },
-        { kind := .prohibition, who := "suspended or excluded practitioner", what := "practice before Office in patent, trademark, or non-patent matters", when := "while suspended or excluded", quote := "shall not be entitled to practice" }] }],
-    worded := [none] }
-
-noncomputable def c_s11_16 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "a", some 0⟩, rules := [{ kind := .permission, who := "students enrolled in participating clinic", what := "practice before Office in patent or trademark", quote := "allows students enrolled in a participating" },
-        { kind := .right, who := "ABA-accredited law schools", what := "eligible for participation in program", refs := [⟨UsLaw.Cfr.T37.«s11.16», "", none⟩], quote := "eligible for participation in the program" },
-        { kind := .duty, who := "OED", what := "examine law schools using identical criteria", refs := [⟨UsLaw.Cfr.T37.«s11.16», "", none⟩], quote := "examined for acceptance using identical criteria" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "b", some 1⟩, rules := [{ kind := .duty, who := "non-participating law schools", what := "submit application for admission to OED", cond := ["seeking admission to program"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "", none⟩], quote := "submit an application for admission for" },
-        { kind := .duty, who := "participating law schools", what := "submit application for admission to OED", cond := ["seeking to add a practice area"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "", none⟩], quote := "seeking to add a practice area," },
-        { kind := .duty, who := "participating law schools", what := "submit biennial renewal application to OED", when := "biennially from assigned date", refs := [⟨UsLaw.Cfr.T37.«s11.16», "", none⟩], quote := "submit a renewal application to OED" },
-        { kind := .power, who := "OED Director", what := "refuse admission or renewal of law school", cond := ["would fail to provide significant benefit"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "", none⟩], quote := "refuse admission or renewal of a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant or participating law school", what := "have at least one patent supervisor", cond := ["clinic includes patent practice"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "c/1", some 3⟩], quote := "have at least one Faculty Clinic" },
-        { kind := .duty, who := "applicant or participating law school", what := "have at least one trademark supervisor", cond := ["clinic includes trademark practice"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "c/2", some 9⟩], quote := "at least one Faculty Clinic Supervisor" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "patent faculty clinic supervisor", what := "be registered under § 11.6(a) or (b)", refs := [⟨UsLaw.Cfr.T37.«s11.6», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.6», "b", some 3⟩], quote := "Be registered under § 11.6(a) or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "patent faculty clinic supervisor", what := "demonstrate three years prosecuting patent applications", when := "within 5 years prior to request", refs := [⟨UsLaw.Cfr.T37.«s11.16», "c/1", some 3⟩], quote := "Demonstrate at least 3 years experience" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "patent faculty clinic supervisor", what := "assume responsibility for instruction and guidance", refs := [⟨UsLaw.Cfr.T37.«s11.16», "c/1", some 3⟩], quote := "Assume full responsibility for the instruction" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/1/iv", some 7⟩, rules := [{ kind := .duty, who := "patent faculty clinic supervisor", what := "assume responsibility for all patent filings", refs := [⟨UsLaw.Cfr.T37.«s11.16», "c/1", some 3⟩], quote := "Assume full responsibility for all patent" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/1/v", some 8⟩, rules := [{ kind := .duty, who := "patent faculty clinic supervisor", what := "comply with additional criteria established by Director", refs := [⟨UsLaw.Cfr.T37.«s11.16», "c/1", some 3⟩], quote := "Comply with all additional criteria established" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/2/i", some 10⟩, rules := [{ kind := .duty, who := "trademark faculty clinic supervisor", what := "be attorney defined in § 11.1", refs := [⟨UsLaw.Cfr.T37.«s11.1», "", none⟩], quote := "Be an attorney as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/2/ii", some 11⟩, rules := [{ kind := .duty, who := "trademark faculty clinic supervisor", what := "demonstrate three years prosecuting trademark applications", when := "within 5 years prior to request", refs := [⟨UsLaw.Cfr.T37.«s11.16», "c/2", some 9⟩], quote := "Demonstrate at least 3 years experience" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/2/iii", some 12⟩, rules := [{ kind := .duty, who := "trademark faculty clinic supervisor", what := "assume responsibility for student instruction and supervision", refs := [⟨UsLaw.Cfr.T37.«s11.16», "c/2", some 9⟩], quote := "Assume full responsibility for the instruction," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/2/iv", some 13⟩, rules := [{ kind := .duty, who := "trademark faculty clinic supervisor", what := "assume responsibility for all trademark filings", refs := [⟨UsLaw.Cfr.T37.«s11.16», "c/2", some 9⟩], quote := "Assume full responsibility for all trademark" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/2/v", some 14⟩, rules := [{ kind := .duty, who := "trademark faculty clinic supervisor", what := "comply with additional criteria established by Director", refs := [⟨UsLaw.Cfr.T37.«s11.16», "c/2", some 9⟩], quote := "Comply with all additional criteria established" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/3/i", some 16⟩, rules := [{ kind := .duty, who := "faculty clinic supervisor", what := "submit statement assuming responsibility for conflicts checks", refs := [⟨UsLaw.Cfr.T37.«s11.16», "c", some 2⟩], quote := "Assuming responsibility for performing conflicts checks" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/3/ii", some 17⟩, rules := [{ kind := .duty, who := "faculty clinic supervisor", what := "submit statement assuming responsibility for student instruction", refs := [⟨UsLaw.Cfr.T37.«s11.16», "c", some 2⟩], quote := "Assuming responsibility for student instruction and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/3/iii", some 18⟩, rules := [{ kind := .duty, who := "faculty clinic supervisor", what := "submit statement assuming responsibility for document submissions", refs := [⟨UsLaw.Cfr.T37.«s11.16», "c", some 2⟩], quote := "Assuming responsibility for content and timeliness" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/3/iv", some 19⟩, rules := [{ kind := .duty, who := "faculty clinic supervisor", what := "submit statement assuming responsibility for student communications", refs := [⟨UsLaw.Cfr.T37.«s11.16», "c", some 2⟩], quote := "Assuming responsibility for all communications by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/3/v", some 20⟩, rules := [{ kind := .duty, who := "faculty clinic supervisor", what := "submit statement assuming responsibility for continuous representation", refs := [⟨UsLaw.Cfr.T37.«s11.16», "c", some 2⟩], quote := "Assuming responsibility for ensuring that there" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/3/vi", some 21⟩, rules := [{ kind := .duty, who := "faculty clinic supervisor", what := "submit statement attesting to meeting criteria", refs := [⟨UsLaw.Cfr.T37.«s11.16», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.16», "c/2", some 9⟩], quote := "Attesting to meeting the criteria of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "c/3/vii", some 22⟩, rules := [{ kind := .duty, who := "faculty clinic supervisor", what := "submit statement attesting to other criteria", refs := [⟨UsLaw.Cfr.T37.«s11.16», "c", some 2⟩], quote := "Attesting to all other criteria as" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/1", some 24⟩, rules := [{ kind := .power, who := "OED Director", what := "grant limited recognition to law students", refs := [⟨UsLaw.Cfr.T37.«s11.16», "d", some 23⟩], quote := "grant limited recognition to practice before" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/2", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/2/i", some 26⟩, rules := [{ kind := .duty, who := "law student", what := "be enrolled in actively participating school", cond := ["seeking patent limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "d/2", some 25⟩], quote := "Be enrolled in a law school" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/2/ii", some 27⟩, rules := [{ kind := .duty, who := "law student", what := "be enrolled in clinic's patent practice", cond := ["seeking patent limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "d/2", some 25⟩], quote := "Be enrolled in the patent practice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/2/iii", some 28⟩, rules := [{ kind := .duty, who := "law student", what := "complete at least one law school year", cond := ["seeking patent limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "d/2", some 25⟩], quote := "successfully completed at least one year" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/2/iv", some 29⟩, rules := [{ kind := .duty, who := "law student", what := "read Rules of Professional Conduct and practice", cond := ["seeking patent limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "d/2", some 25⟩], quote := "read the USPTO Rules of Professional" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/2/v", some 30⟩, rules := [{ kind := .duty, who := "law student", what := "be supervised by approved patent supervisor", cond := ["seeking patent limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.16», "d/2", some 25⟩], quote := "supervised by an approved Faculty Clinic" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/2/vi", some 31⟩, rules := [{ kind := .duty, who := "law student", what := "be certified by dean or delegee", cond := ["seeking patent limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "d/2", some 25⟩], quote := "certified by the dean of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/2/vii", some 32⟩, rules := [{ kind := .prohibition, who := "law student", what := "ask for or receive fees or compensation", cond := ["seeking patent limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "d/2", some 25⟩], quote := "Neither ask for nor receive any" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/2/viii", some 33⟩, rules := [{ kind := .duty, who := "law student", what := "prove scientific and technical qualifications", cond := ["seeking patent limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "d/2", some 25⟩], quote := "possesses the scientific and technical qualifications" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/2/ix", some 34⟩, rules := [{ kind := .duty, who := "law student", what := "comply with additional criteria established by Director", cond := ["seeking patent limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "d/2", some 25⟩], quote := "Comply with all additional criteria established" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/3", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/3/i", some 36⟩, rules := [{ kind := .duty, who := "law student", what := "be enrolled in actively participating school", cond := ["seeking trademark limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "d/3", some 35⟩], quote := "Be enrolled in a law school" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/3/ii", some 37⟩, rules := [{ kind := .duty, who := "law student", what := "be enrolled in clinic's trademark practice", cond := ["seeking trademark limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "d/3", some 35⟩], quote := "Be enrolled in the trademark practice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/3/iii", some 38⟩, rules := [{ kind := .duty, who := "law student", what := "complete at least one law school year", cond := ["seeking trademark limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "d/3", some 35⟩], quote := "successfully completed at least one year" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/3/iv", some 39⟩, rules := [{ kind := .duty, who := "law student", what := "read Rules of Professional Conduct and practice", cond := ["seeking trademark limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "d/3", some 35⟩], quote := "read the USPTO Rules of Professional" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/3/v", some 40⟩, rules := [{ kind := .duty, who := "law student", what := "be supervised by approved trademark supervisor", cond := ["seeking trademark limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "c/2", some 9⟩, ⟨UsLaw.Cfr.T37.«s11.16», "d/3", some 35⟩], quote := "supervised by an approved Faculty Clinic" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/3/vi", some 41⟩, rules := [{ kind := .duty, who := "law student", what := "be certified by dean or delegee", cond := ["seeking trademark limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "d/3", some 35⟩], quote := "certified by the dean of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/3/vii", some 42⟩, rules := [{ kind := .prohibition, who := "law student", what := "ask for or receive fees or compensation", cond := ["seeking trademark limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "d/3", some 35⟩], quote := "Neither ask for nor receive any" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/3/viii", some 43⟩, rules := [{ kind := .duty, who := "law student", what := "comply with additional criteria established by Director", cond := ["seeking trademark limited recognition"], refs := [⟨UsLaw.Cfr.T37.«s11.16», "d/3", some 35⟩], quote := "Comply with all additional criteria established" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.16», "d/4", some 44⟩, rules := [{ kind := .duty, who := "registered or authorized student", what := "submit application and meet program criteria", cond := ["seeking to participate in program"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.16», "d/1", some 24⟩, ⟨UsLaw.Cfr.T37.«s11.16», "d/2", some 25⟩, ⟨UsLaw.Cfr.T37.«s11.16», "d/3", some 35⟩], quote := "must complete and submit a student" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
-
-noncomputable def c_s11_17 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "a", some 0⟩, rules := [{ kind := .duty, who := "participating law school", what := "provide patent and trademark services pro bono", refs := [⟨UsLaw.Cfr.T37.«s11.17», "", none⟩], quote := "provide its patent and/or trademark services" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "b/1", some 2⟩, rules := [{ kind := .duty, who := "participating law school", what := "report semi-annually number of participating students", when := "semi-annually", refs := [⟨UsLaw.Cfr.T37.«s11.17», "b", some 1⟩], quote := "The number of law students participating" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "b/2", some 3⟩, rules := [{ kind := .duty, who := "participating law school", what := "report semi-annually number of participating faculty", when := "semi-annually", refs := [⟨UsLaw.Cfr.T37.«s11.17», "b", some 1⟩], quote := "The number of faculty participating in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "b/3", some 4⟩, rules := [{ kind := .duty, who := "participating law school", what := "report semi-annually number assisted without relationship", when := "semi-annually", refs := [⟨UsLaw.Cfr.T37.«s11.17», "b", some 1⟩], quote := "number of persons to whom the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "b/4", some 5⟩, rules := [{ kind := .duty, who := "participating law school", what := "report semi-annually number of client representations", when := "semi-annually", refs := [⟨UsLaw.Cfr.T37.«s11.17», "b", some 1⟩], quote := "number of client representations undertaken for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "b/5", some 6⟩, rules := [{ kind := .duty, who := "participating law school", what := "report semi-annually identity and number of filings", when := "semi-annually", refs := [⟨UsLaw.Cfr.T37.«s11.17», "b", some 1⟩], quote := "identity and number of applications and" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "b/6", some 7⟩, rules := [{ kind := .duty, who := "participating law school", what := "report semi-annually patents issued and trademarks registered", when := "semi-annually", refs := [⟨UsLaw.Cfr.T37.«s11.17», "b", some 1⟩], quote := "number of patents issued, or trademarks" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "b/7", some 8⟩, rules := [{ kind := .duty, who := "participating law school", what := "report other information specified by OED Director", when := "semi-annually", refs := [⟨UsLaw.Cfr.T37.«s11.17», "b", some 1⟩], quote := "all other information specified by the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "c/1", some 10⟩, rules := [{ kind := .power, who := "OED Director", what := "inactivate practice area of participating school", refs := [⟨UsLaw.Cfr.T37.«s11.16», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.17», "", none⟩], quote := "inactivate a patent and/or trademark practice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "c/1/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "c/1/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "c/1/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "c/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "c/2/i", some 15⟩, rules := [{ kind := .duty, who := "participating law student", what := "cease practice and notify each client", cond := ["practice area is inactivated"], refs := [⟨UsLaw.Cfr.T37.«s11.17», "c", some 9⟩], quote := "cease all student practice before the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "c/2/ii", some 16⟩, rules := [{ kind := .duty, who := "participating law student", what := "disassociate from client matters before Office", cond := ["practice area is inactivated"], refs := [⟨UsLaw.Cfr.T37.«s11.17», "c", some 9⟩], quote := "Disassociate themselves from all client matters" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "c/3", some 17⟩, rules := [{ kind := .permission, who := "inactivated practice area", what := "be restored to active status upon approval", refs := [⟨UsLaw.Cfr.T37.«s11.17», "c", some 9⟩], quote := "restored to active status, upon application" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "d/1", some 19⟩, rules := [{ kind := .power, who := "OED Director", what := "remove practice area of participating school", refs := [⟨UsLaw.Cfr.T37.«s11.16», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.17», "", none⟩], quote := "remove a patent and/or trademark practice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "d/1/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "d/1/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "d/1/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "d/2", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "d/2/i", some 24⟩, rules := [{ kind := .duty, who := "participating law student", what := "cease practice and notify each client", cond := ["practice area is removed"], refs := [⟨UsLaw.Cfr.T37.«s11.17», "d", some 18⟩], quote := "cease all student practice before the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "d/2/ii", some 25⟩, rules := [{ kind := .duty, who := "participating law student", what := "disassociate from client matters before Office", cond := ["practice area is removed"], refs := [⟨UsLaw.Cfr.T37.«s11.17», "d", some 18⟩], quote := "Disassociate themselves from all client matters" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.17», "d/3", some 26⟩, rules := [{ kind := .permission, who := "removed school", what := "reapply to program in compliance with § 11.16", refs := [⟨UsLaw.Cfr.T37.«s11.16», "", none⟩], quote := "reapply to the program in compliance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s11_18 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.18», "a", some 0⟩, rules := [{ kind := .duty, who := "practitioner", what := "file correspondence bearing personal signature", exc := ["required to be signed by party"], refs := [⟨UsLaw.Cfr.T37.«s1.4», "d", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.193», "a", some 0⟩], quote := "bear a signature, personally signed or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.18», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.18», "b/1", some 2⟩, rules := [{ kind := .effect, who := "presenter of paper", what := "certifies truth of statements under penalty", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.18», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.18», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.18», "b/2/i", some 4⟩, rules := [{ kind := .effect, who := "presenter of paper", what := "certifies paper not presented for improper purpose", refs := [⟨UsLaw.Cfr.T37.«s11.18», "b", some 1⟩], quote := "paper is not being presented for" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.18», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "presenter of paper", what := "certifies legal contentions warranted by law", refs := [⟨UsLaw.Cfr.T37.«s11.18», "b", some 1⟩], quote := "legal contentions therein are warranted by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.18», "b/2/iii", some 6⟩, rules := [{ kind := .effect, who := "presenter of paper", what := "certifies factual contentions have evidentiary support", refs := [⟨UsLaw.Cfr.T37.«s11.18», "b", some 1⟩], quote := "factual contentions have evidentiary support or," }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.18», "b/2/iv", some 7⟩, rules := [{ kind := .effect, who := "presenter of paper", what := "certifies denials of factual contentions warranted", refs := [⟨UsLaw.Cfr.T37.«s11.18», "b", some 1⟩], quote := "denials of factual contentions are warranted" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.18», "c", some 8⟩, rules := [{ kind := .power, who := "USPTO Director", what := "impose sanctions for certification violations", when := "after notice and opportunity to respond", refs := [⟨UsLaw.Cfr.T37.«s11.18», "b/2", some 3⟩], quote := "subject to such sanctions or actions" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.18», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.18», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.18», "c/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.18», "c/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.18», "c/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.18», "d", some 14⟩, rules := [{ kind := .effect, who := "violating practitioner", what := "subject to disciplinary action", refs := [⟨UsLaw.Cfr.T37.«s11.18», "", none⟩], quote := "may also be subject to disciplinary" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s11_19 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.19», "a", some 0⟩, rules := [{ kind := .effect, who := "practitioners and unauthorized non-practitioners", what := "subject to Office disciplinary jurisdiction", refs := [⟨UsLaw.Cfr.T37.«s11.11», "", none⟩, ⟨UsLaw.Cfr.T37.«s41.5», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s42.10», "c", some 2⟩], quote := "subject to the disciplinary jurisdiction of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.19», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.19», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.19», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "conviction of serious crime", what := "grounds for discipline", refs := [⟨UsLaw.Cfr.T37.«s11.19», "", none⟩], quote := "Conviction of a serious crime" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.19», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "external discipline or agency disqualification", what := "grounds for discipline", refs := [⟨UsLaw.Cfr.T37.«s11.19», "", none⟩], quote := "Discipline on ethical or professional misconduct" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.19», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "failure to comply with court or Director", what := "grounds for discipline", refs := [⟨UsLaw.Cfr.T37.«s11.19», "", none⟩], quote := "Failure to comply with any order" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.19», "b/1/iv", some 6⟩, rules := [{ kind := .effect, who := "violation of Professional Conduct rules", what := "grounds for discipline", refs := [⟨UsLaw.Cfr.T37.«s11.19», "", none⟩], quote := "Violation of any USPTO Rule of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.19», "b/1/v", some 7⟩, rules := [{ kind := .effect, who := "violation of oath or declaration", what := "grounds for discipline", refs := [⟨UsLaw.Cfr.T37.«s11.8», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.19», "", none⟩], quote := "Violation of the oath or declaration" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.19», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.19», "b/2/i", some 9⟩, rules := [{ kind := .effect, who := "out-of-jurisdiction disability inactive transfer", what := "grounds for transfer to disability inactive status", refs := [⟨UsLaw.Cfr.T37.«s11.19», "", none⟩], quote := "transferred to disability inactive status in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.19», "b/2/ii", some 10⟩, rules := [{ kind := .effect, who := "judicial incompetence declaration or commitment", what := "grounds for transfer to disability inactive status", refs := [⟨UsLaw.Cfr.T37.«s11.19», "", none⟩], quote := "judicially declared incompetent, being judicially" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.19», "b/2/iii", some 11⟩, rules := [{ kind := .effect, who := "abeyance motion asserting disability or addiction", what := "grounds for transfer to disability inactive status", refs := [⟨UsLaw.Cfr.T37.«s11.19», "", none⟩], quote := "suffering from a disability or addiction" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.19», "c", some 12⟩, rules := [{ kind := .effect, who := "disqualification petition in matters", what := "not governed by this subpart", quote := "Petitions to disqualify a practitioner in" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.19», "d", some 13⟩, rules := [{ kind := .power, who := "OED Director", what := "refer unauthorized practice to appropriate authorities", refs := [⟨UsLaw.Cfr.T37.«s11.19», "", none⟩], quote := "refer the existence of circumstances suggesting" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.19», "e", some 14⟩, rules := [{ kind := .power, who := "OED Director", what := "choose grounds of discipline and pursue procedures", refs := [⟨UsLaw.Cfr.T37.«s11.19», "b", some 1⟩], quote := "discretion to choose any of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s11_2 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.2», "a", some 0⟩, rules := [{ kind := .duty, who := "USPTO Director", what := "appoint Director of Office of Enrollment and Discipline", quote := "USPTO Director shall appoint a Director" },
-        { kind := .power, who := "USPTO Director", what := "designate Office employee as acting OED Director", cond := ["vacancy in office of OED Director"], quote := "may designate an employee of the Office" },
-        { kind := .duty, who := "OED Director", what := "be active member in good standing of State bar", quote := "OED Director shall be an active member" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.2», "b/1", some 2⟩, rules := [{ kind := .duty, who := "OED Director", what := "supervise staff necessary to perform duties", quote := "Supervise staff as may be necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.2», "b/2", some 3⟩, rules := [{ kind := .duty, who := "OED Director", what := "handle registration, exams, register, and enrollment duties", refs := [⟨UsLaw.Cfr.T37.«s11.5», "", none⟩], quote := "Receive and act upon applications for registration" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.2», "b/3", some 4⟩, rules := [{ kind := .duty, who := "OED Director", what := "investigate moral character and deny noncompliant applicants", quote := "Conduct investigations into the moral character" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.2», "b/4", some 5⟩, rules := [{ kind := .duty, who := "OED Director", what := "conduct investigations of possible discipline grounds", quote := "Conduct investigations of matters involving possible grounds" },
-        { kind := .prohibition, who := "OED Director", what := "recommend or undertake disposition without opportunity to respond", exc := ["matters meriting summary dismissal"], refs := [⟨UsLaw.Cfr.T37.«s11.22», "h", some 12⟩], quote := "no disposition under § 11.22(h) shall be recommended" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.2», "b/5", some 6⟩, rules := [{ kind := .duty, who := "OED Director", what := "initiate disciplinary proceedings with consent of 3-member panel", refs := [⟨UsLaw.Cfr.T37.«s11.32», "", none⟩], quote := "With the consent of a panel" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.2», "b/6", some 7⟩, rules := [{ kind := .duty, who := "OED Director", what := "oversee preliminary screening and close investigations", refs := [⟨UsLaw.Cfr.T37.«s11.22», "", none⟩], quote := "Oversee the preliminary screening of information" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.2», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.2», "c", some 9⟩, rules := [{ kind := .procedure, who := "petitioner", what := "petition OED Director regarding staff action with fee", refs := [⟨UsLaw.Cfr.T37.«s1.21», "a/5/i", some 16⟩], quote := "Any petition from any action or requirement" },
-        { kind := .effect, who := "untimely petition", what := "be dismissed as untimely", when := "not filed within sixty days from mailing", quote := "will be dismissed as untimely" },
-        { kind := .effect, who := "filing of petition", what := "not stay other action periods or proceedings", quote := "will neither stay the period for taking" },
-        { kind := .permission, who := "petitioner", what := "file single reconsideration request within thirty days", when := "within thirty days of decision date", quote := "petitioner may file a single request" },
-        { kind := .effect, who := "filing request for reconsideration", what := "stay review period until decision issued", quote := "stays the period for seeking review" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.2», "d", some 10⟩, rules := [{ kind := .procedure, who := "dissatisfied party", what := "petition USPTO Director for review with fee", refs := [⟨UsLaw.Cfr.T37.«s1.21», "a/5/ii", some 17⟩], quote := "shall seek review of the decision" },
-        { kind := .effect, who := "dissatisfied party", what := "waive right to seek reconsideration from OED Director", when := "filing petition to USPTO Director", quote := "waives any right to seek reconsideration" },
-        { kind := .power, who := "USPTO Director", what := "dismiss petition as untimely", cond := ["not filed within thirty days after decision"], quote := "may be dismissed as untimely" },
-        { kind := .duty, who := "petitioner", what := "include briefs or memoranda in support with petition", quote := "shall accompany the petition" },
-        { kind := .procedure, who := "USPTO Director", what := "decide petition on record made before OED Director", quote := "decided on the basis of the record" },
-        { kind := .prohibition, who := "USPTO Director", what := "consider new evidence in deciding petition", quote := "will consider no new evidence" },
-        { kind := .prohibition, who := "petitioner", what := "submit copies of documents already of record", quote := "shall not be submitted with the petition" },
-        { kind := .permission, who := "USPTO Director", what := "grant oral hearing on petition", cond := ["considered necessary by USPTO Director"], quote := "oral hearing will not be granted except" },
-        { kind := .power, who := "USPTO Director", what := "dismiss reconsideration request as untimely", cond := ["not filed within thirty days after decision"], quote := "dismissed as untimely if not filed" },
-        { kind := .definition, who := "final decision for judicial review", what := "denial of petition by USPTO Director", quote := "Only a decision of the USPTO Director" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.2», "e", some 11⟩, rules := [{ kind := .procedure, who := "dissatisfied party", what := "seek review of staff action upon petition", quote := "shall seek review of the action or notice" },
-        { kind := .procedure, who := "dissatisfied party", what := "petition OED Director from staff action or notice", quote := "shall be taken to the OED Director" },
-        { kind := .procedure, who := "dissatisfied party", what := "petition USPTO Director to invoke supervisory authority", quote := "shall seek review of the final decision" },
-        { kind := .duty, who := "petitioner", what := "include factual statement and points for review", quote := "Any petition under this paragraph must contain" },
-        { kind := .duty, who := "petitioner", what := "accompany petition with briefs or memoranda", quote := "must accompany the petition" },
-        { kind := .duty, who := "petitioner", what := "include proof by affidavits or declarations and exhibits", cond := ["facts are to be proven"], quote := "Where facts are to be proven" },
-        { kind := .power, who := "USPTO Director", what := "direct OED Director to reply supplying copy", quote := "OED Director may be directed by the USPTO Director" },
-        { kind := .permission, who := "USPTO Director", what := "grant oral hearing on petition", cond := ["considered necessary by USPTO Director"], quote := "oral hearing on petition taken to the USPTO Director" },
-        { kind := .effect, who := "filing petition", what := "not stay investigation or proceedings", quote := "filing of a petition under this paragraph will not stay" },
-        { kind := .power, who := "USPTO Director", what := "dismiss petition as untimely", cond := ["not filed within thirty days of notice"], quote := "may be dismissed as untimely" },
-        { kind := .power, who := "USPTO Director", what := "dismiss reconsideration request as untimely", cond := ["not filed within thirty days of decision"], quote := "dismissed as untimely if not filed within thirty days" },
-        { kind := .definition, who := "final decision for judicial review", what := "denial of petition by USPTO Director", quote := "Only a decision of the USPTO Director regarding denial" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s150.4», "a", some 0⟩, rules := [{ kind := .power, who := "Director", what := "initiate section 914 proceeding", cond := ["foreign government requests section 902 proclamation", "interim section 914 order not issued", "additional information is required"], quote := "the Director may initiate a section" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "use section 914 proceeding information in evaluating request", cond := ["interim order under section 914 issued"], quote := "will be used in evaluating" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.4», "c", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "publish notice in Federal Register requesting comments", when := "after request or independent evaluation determination", quote := "a notice will be published in" },
+        { kind := .procedure, who := "any person", what := "submit comments to Director", when := "within 60 days of notice publication", quote := "Comments shall be submitted to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.4», "d", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "notify Register of Copyrights and Judiciary Committees", quote := "The Director shall notify the Register" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.4», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.4», "e/1", some 5⟩, rules := [{ kind := .duty, who := "Director", what := "contact party raising issue for verification and information", cond := ["written comments present reasons proclamation should not issue"], quote := "Contact the party raising the issue" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.4», "e/2", some 6⟩, rules := [{ kind := .duty, who := "Director", what := "contact requesting foreign government to resolve issues", cond := ["written comments present reasons proclamation should not issue"], quote := "Contact the requesting foreign government to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.4», "e/2/i", some 7⟩, rules := [{ kind := .duty, who := "Director", what := "continue evaluation", cond := ["issues are resolved"], quote := "continue with the evaluation" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.4», "e/2/ii", some 8⟩, rules := [{ kind := .duty, who := "Director", what := "hold public hearing to gather additional information", cond := ["issues cannot be resolved on this basis"], quote := "hold a public hearing to gather" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.4», "f", some 9⟩, rules := [{ kind := .duty, who := "Director", what := "evaluate comments, request, and hearing/proceeding information", refs := [⟨UsLaw.Cfr.T37.«s150.4», "e/2/ii", some 8⟩], quote := "will be evaluated by the Director" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.4», "g", some 10⟩, rules := [{ kind := .duty, who := "Director", what := "forward information, evaluation, and draft recommendation to Secretary", quote := "The Director will forward the information" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.4», "h", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "forward recommendation regarding section 902 proclamation to President", quote := "The Secretary will forward a recommendation" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s11_20 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.20»,
+noncomputable def c_s150_5 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s150.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.20», "a", some 0⟩, rules := [{ kind := .power, who := "USPTO Director", what := "impose disciplinary sanctions on practitioner", when := "after notice and hearing", refs := [⟨UsLaw.Cfr.T37.«s11.20», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.20», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.20», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s11.20», "a/4", some 4⟩], quote := "may impose on a practitioner the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.20», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.20», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.20», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.20», "a/4", some 4⟩, rules := [{ kind := .power, who := "USPTO Director", what := "impose probation with disciplinary sanctions", refs := [⟨UsLaw.Cfr.T37.«s11.20», "a", some 0⟩], quote := "Probation may be imposed in lieu" },
-        { kind := .procedure, who := "USPTO Director", what := "state probation conditions in order", refs := [⟨UsLaw.Cfr.T37.«s11.20», "a/4", some 4⟩], quote := "conditions of probation shall be stated" },
-        { kind := .effect, who := "violation of probation condition", what := "cause for imposing disciplinary sanction", refs := [⟨UsLaw.Cfr.T37.«s11.20», "a/4", some 4⟩], quote := "cause for imposition of the disciplinary" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.20», "b", some 5⟩, rules := [{ kind := .power, who := "USPTO Director", what := "condition reinstatement upon restitution or examination", cond := ["imposing discipline"], refs := [⟨UsLaw.Cfr.T37.«s11.20», "", none⟩], quote := "condition reinstatement upon the practitioner making" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.20», "c", some 6⟩, rules := [{ kind := .power, who := "USPTO Director", what := "transfer practitioner to disability inactive status", when := "after notice and hearing", refs := [⟨UsLaw.Cfr.T37.«s11.29», "", none⟩], quote := "transfer a practitioner to disability inactive" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s11_201 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.201», "", none⟩, rules := [{ kind := .duty, who := "practitioner", what := "exercise independent professional judgment and render candid advice", quote := "practitioner shall exercise independent professional judgment and render" },
-        { kind := .permission, who := "practitioner", what := "refer to moral, economic, social and political factors in advice", quote := "practitioner may refer not only to law but" }] }],
-    worded := [none] }
-
-noncomputable def c_s11_203 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.203», "a", some 0⟩, rules := [{ kind := .permission, who := "practitioner", what := "provide evaluation of matter affecting client for third person use", cond := ["reasonably believes evaluation compatible with client relationship"], quote := "practitioner may provide an evaluation of a matter" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.203», "b", some 1⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "provide evaluation likely to affect client's interests materially and adversely", exc := ["client gives informed consent"], quote := "practitioner shall not provide the evaluation unless the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.203», "c", some 2⟩, rules := [{ kind := .effect, who := "information relating to evaluation", what := "protected by § 11.106", exc := ["disclosure authorized in connection with report of evaluation"], refs := [⟨UsLaw.Cfr.T37.«s11.106», "", none⟩], quote := "information relating to the evaluation is otherwise protected" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s11_204 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.204»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.204», "a", some 0⟩, rules := [{ kind := .definition, who := "service as a third-party neutral", what := "assisting two or more non-client persons to resolve dispute", quote := "practitioner serves as a third-party neutral when" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.204», "b", some 1⟩, rules := [{ kind := .duty, who := "practitioner serving as third-party neutral", what := "inform unrepresented parties that practitioner is not representing them", quote := "practitioner serving as a third-party neutral shall" },
-        { kind := .duty, who := "practitioner serving as third-party neutral", what := "explain difference between neutral role and representing a client", when := "knows or should know party misunderstands role", quote := "practitioner shall explain the difference between the practitioner's" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s150.5», "a", some 0⟩, rules := [{ kind := .permission, who := "Director", what := "include duration terms and conditions in proclamation recommendation", quote := "may include terms and conditions regarding" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s150.5», "b", some 1⟩, rules := [{ kind := .permission, who := "interested party", what := "submit request for revision, suspension, or revocation", quote := "Requests for the revision, suspension or" },
+        { kind := .duty, who := "Director", what := "consider revision, suspension, or revocation requests like proclamations", quote := "Requests for revision, suspension or revocation" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s11_21 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.21»,
+noncomputable def c_s150_6 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s150.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.21», "", none⟩, rules := [{ kind := .definition, who := "warning", what := "neither public nor disciplinary sanction", refs := [⟨UsLaw.Cfr.T37.«s11.21», "", none⟩], quote := "neither public nor a disciplinary sanction" },
-        { kind := .power, who := "OED Director", what := "conclude investigation with issuance of warning", refs := [⟨UsLaw.Cfr.T37.«s11.21», "", none⟩], quote := "conclude an investigation with the issuance" },
-        { kind := .duty, who := "OED Director", what := "include facts and rules in warning", refs := [⟨UsLaw.Cfr.T37.«s11.21», "", none⟩], quote := "warning shall contain a statement of" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s150.6», "", none⟩, rules := [{ kind := .procedure, who := "any person", what := "address requests and correspondence to specified USPTO address", quote := "Requests and all correspondence pursuant to" }] }],
     worded := [none] }
 
-noncomputable def c_s11_22 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.22»,
+noncomputable def c_s2_101 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "a", some 0⟩, rules := [{ kind := .power, who := "OED Director", what := "investigate possible grounds for discipline", quote := "is authorized to investigate possible grounds" },
-        { kind := .permission, who := "OED Director", what := "initiate investigation upon receiving grievance or evidence", quote := "An investigation may be initiated when" },
-        { kind := .effect, who := "investigation", what := "not abated merely by grievant inaction or settlement", quote := "shall in itself justify abatement of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "b", some 1⟩, rules := [{ kind := .permission, who := "any person", what := "report information or evidence concerning discipline grounds", quote := "may report the information or evidence" },
-        { kind := .permission, who := "OED Director", what := "request report be affidavit or declaration", quote := "may request that the report be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "c", some 2⟩, rules := [{ kind := .duty, who := "OED Director", what := "obtain certified copy of record or order", refs := [⟨UsLaw.Cfr.T37.«s11.24», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.25», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.29», "a", some 0⟩], quote := "shall obtain a certified copy of" },
-        { kind := .effect, who := "certified copy of record or order", what := "establish clear and convincing evidence of discipline", quote := "shall be clear and convincing evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "d", some 3⟩, rules := [{ kind := .duty, who := "OED Director", what := "examine all information or evidence concerning discipline", quote := "shall examine all information or evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "e", some 4⟩, rules := [{ kind := .duty, who := "OED Director", what := "notify practitioner in writing of initiated investigation", quote := "shall notify the practitioner in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "f/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "f/1/i", some 7⟩, rules := [{ kind := .permission, who := "OED Director", what := "request information and evidence from grievant", quote := "may request information and evidence regarding" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "f/1/ii", some 8⟩, rules := [{ kind := .permission, who := "OED Director", what := "request information and evidence from practitioner", quote := "may request information and evidence regarding" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "f/1/iii", some 9⟩, rules := [{ kind := .permission, who := "OED Director", what := "request information and evidence from any relevant person", quote := "may request information and evidence regarding" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "f/2", some 10⟩, rules := [{ kind := .permission, who := "OED Director", what := "request information from non-grieving client", cond := ["practitioner consents or Contact Member finds cause"], refs := [⟨UsLaw.Cfr.T37.«s11.23», "d", some 5⟩], quote := "may request information and evidence regarding" },
-        { kind := .effect, who := "request or disclosure", what := "not violate USPTO Rules of Professional Conduct", quote := "Neither a request for, nor disclosure" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "g", some 11⟩, rules := [{ kind := .prohibition, who := "Contact Member", what := "participate in probable cause panel concerning practitioner", cond := ["OED Director made f/2 request to member"], refs := [⟨UsLaw.Cfr.T37.«s11.22», "f/2", some 10⟩, ⟨UsLaw.Cfr.T37.«s11.23», "b", some 1⟩], quote := "shall not, with respect to the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "h", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "h/1", some 13⟩, rules := [{ kind := .permission, who := "OED Director", what := "close investigation without warning or discipline", when := "conclusion of investigation", quote := "Closing the investigation without issuing a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "h/2", some 14⟩, rules := [{ kind := .permission, who := "OED Director", what := "issue warning to practitioner", when := "conclusion of investigation", quote := "Issuing a warning to the practitioner" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "h/3", some 15⟩, rules := [{ kind := .permission, who := "OED Director", what := "institute formal charges upon Committee approval", when := "conclusion of investigation", quote := "Instituting formal charges upon the approval" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "h/4", some 16⟩, rules := [{ kind := .permission, who := "OED Director", what := "enter settlement agreement and submit for approval", when := "conclusion of investigation", quote := "Entering into a settlement agreement with" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "h/5", some 17⟩, rules := [{ kind := .permission, who := "OED Director", what := "enter diversion agreement with practitioner", when := "conclusion of investigation", quote := "Entering into a diversion agreement with" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.22», "h/5/i", some 18⟩, rules := [{ kind := .duty, who := "OED Director", what := "terminate investigation and decline Committee referral", cond := ["unfounded, outside jurisdiction, not ground, or insufficient"], quote := "shall terminate an investigation and decline" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+      { loc := ⟨UsLaw.Cfr.T37.«s2.101», "a", some 0⟩, rules := [{ kind := .procedure, who := "opposer", what := "commence opposition proceeding by filing notice with fee", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.101», "b", some 1⟩, rules := [{ kind := .right, who := "person believing they would be damaged", what := "file opposition with Trademark Trial and Appeal Board", quote := "" },
+        { kind := .duty, who := "opposer", what := "sign opposition and use electronic signature via ESTTA", refs := [⟨UsLaw.Cfr.T37.«s2.193», "c", some 4⟩, ⟨UsLaw.Cfr.T37.«s11.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.14», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.101», "b/1", some 2⟩, rules := [{ kind := .duty, who := "opposer", what := "file opposition through ESTTA by due date", refs := [⟨UsLaw.Cfr.T37.«s2.101», "c", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.101», "b/2", some 3⟩, rules := [{ kind := .permission, who := "opposer", what := "file opposition in paper form with petition", when := "ESTTA unavailable or extraordinary circumstances present", scope := "section 1 or 44 application", refs := [⟨UsLaw.Cfr.T37.«s2.101», "c", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.146», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.101», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "opposer", what := "file opposition in paper form", scope := "section 66(a) application", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.101», "c", some 5⟩, rules := [{ kind := .duty, who := "opposer", what := "file opposition within 30 days after publication", exc := ["extension of time obtained"], refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.80», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.102», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.101», "d", some 6⟩, rules := [{ kind := .prohibition, who := "opposer", what := "file ESTTA opposition without sufficient fee for each class", quote := "" },
+        { kind := .prohibition, who := "Board", what := "institute paper opposition lacking sufficient fee", quote := "" },
+        { kind := .permission, who := "potential opposer", what := "resubmit opposition with fee within remaining opposition period", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.101», "e", some 7⟩, rules := [{ kind := .effect, who := "opposition filing date", what := "date of electronic receipt of notice and fee", refs := [⟨UsLaw.Cfr.T37.«s2.195», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.196», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.197», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.198», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s11_23 : Coverage :=
-  { sec := UsLaw.Cfr.T37.«s11.23»,
+noncomputable def c_s2_102 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s11.23», "a", some 0⟩, rules := [{ kind := .duty, who := "USPTO Director", what := "appoint Committee on Discipline of at least three", quote := "shall appoint a Committee on Discipline" },
-        { kind := .prohibition, who := "Committee members", what := "report directly or indirectly to OED Director", quote := "None of the Committee members shall" },
-        { kind := .duty, who := "each Committee member", what := "be bar member in good standing of State", quote := "Each Committee member shall be a" },
-        { kind := .duty, who := "Committee members", what := "select Chairperson from among themselves", quote := "shall select a Chairperson from among" },
-        { kind := .effect, who := "panel of the Committee", what := "consist of three Committee members", quote := "Three Committee members will constitute a" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.23», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.23», "b/1", some 2⟩, rules := [{ kind := .power, who := "Committee on Discipline", what := "meet in panels and determine probable cause", refs := [⟨UsLaw.Cfr.T37.«s11.32», "", none⟩], quote := "Meet in panels at the request" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.23», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Committee on Discipline", what := "prepare and forward findings and recommendations", quote := "Prepare and forward its own probable" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.23», "c", some 4⟩, rules := [{ kind := .prohibition, who := "any person", what := "authorize discovery of Committee or panel deliberations", quote := "No discovery shall be authorized of" },
-        { kind := .exemption, who := "Committee on Discipline member", what := "testify about deliberations of Committee or panel", quote := "no member of the Committee on" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s11.23», "d", some 5⟩, rules := [{ kind := .duty, who := "Chairperson", what := "appoint panel members and Contact Member", quote := "shall appoint the members of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s2.102», "a", some 0⟩, rules := [{ kind := .permission, who := "person believing damage", what := "file request to extend opposition time with Board", quote := "" },
+        { kind := .duty, who := "potential opposer", what := "sign extension request", refs := [⟨UsLaw.Cfr.T37.«s2.193», "c", some 4⟩, ⟨UsLaw.Cfr.T37.«s11.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.14», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.102», "a/1", some 1⟩, rules := [{ kind := .duty, who := "potential opposer", what := "file extension request through ESTTA by opposition deadline", refs := [⟨UsLaw.Cfr.T37.«s2.101», "c", some 5⟩], quote := "" },
+        { kind := .permission, who := "potential opposer", what := "file extension request in paper form", when := "ESTTA unavailable or extraordinary circumstances present", scope := "section 1 or 44 application", refs := [⟨UsLaw.Cfr.T37.«s2.101», "c", some 5⟩], quote := "" },
+        { kind := .prohibition, who := "potential opposer", what := "file extension request in paper form", scope := "section 66(a) application", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.102», "a/2", some 2⟩, rules := [{ kind := .duty, who := "potential opposer", what := "file paper extension with petition under § 2.146", scope := "section 1 or 44 application", refs := [⟨UsLaw.Cfr.T37.«s2.102», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.101», "c", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.146», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.195», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.198», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.102», "b", some 3⟩, rules := [{ kind := .duty, who := "potential opposer", what := "identify potential opposer with reasonable certainty", quote := "" },
+        { kind := .duty, who := "opposer", what := "file opposition in name of extension grantee", exc := ["grantee misidentified by mistake or opposer in privity"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.102», "c", some 4⟩, rules := [{ kind := .prohibition, who := "Board", what := "extend opposition time beyond 180 days from publication", quote := "" },
+        { kind := .duty, who := "potential opposer", what := "file extension request before 30 days or prior extension expires", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.102», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.102», "c/1/i", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "grant thirty-day first extension of time upon request", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.102», "c/1/ii", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "grant ninety-day first extension only for good cause", quote := "" },
+        { kind := .prohibition, who := "potential opposer", what := "obtain sixty-day extension as first extension", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.102», "c/2", some 8⟩, rules := [{ kind := .permission, who := "person granted initial 30 days", what := "file request for additional sixty-day extension for cause", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.102», "c/3", some 9⟩, rules := [{ kind := .permission, who := "person receiving ninety days", what := "file one final extension request for additional sixty days", quote := "" },
+        { kind := .duty, who := "Board", what := "grant final extension only upon consent, stipulation, or extraordinary circumstances", quote := "" },
+        { kind := .prohibition, who := "Board", what := "grant further extensions of time beyond final extension", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.102», "d", some 10⟩, rules := [{ kind := .effect, who := "extension request filing date", what := "date of electronic receipt in Office", refs := [⟨UsLaw.Cfr.T37.«s2.195», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.198», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.102», "e", some 11⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s2_104 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.104», "a", some 0⟩, rules := [{ kind := .duty, who := "opposer", what := "state grounds and short plain statement showing damage", quote := "" },
+        { kind := .duty, who := "opposer", what := "select relevant grounds for opposition in ESTTA", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.104», "b", some 1⟩, rules := [{ kind := .permission, who := "opposer", what := "join oppositions to different applications of same owner", quote := "" },
+        { kind := .duty, who := "opposer", what := "include required fee for each party, class, and application", refs := [⟨UsLaw.Cfr.T37.«s2.104», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.104», "c", some 2⟩, rules := [{ kind := .effect, who := "oppositions to section 66(a) applications", what := "limited to goods, services, and grounds in ESTTA sheet", quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2_105 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.105», "a", some 0⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "prepare notice of institution designating time to answer", cond := ["opposition timely, complete, in proper form, fee paid"], amt := "not less than thirty days", refs := [⟨UsLaw.Cfr.T37.«s2.101», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.104», "", none⟩], quote := "shall prepare a notice of institution" },
+        { kind := .effect, who := "notice of institution", what := "constitutes service of notice of opposition to applicant", quote := "constitutes service of the notice" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.105», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.105», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "send notice to transmitting or designated attorney", cond := ["transmitted by attorney or written power filed"], refs := [⟨UsLaw.Cfr.T37.«s11.1», "", none⟩], quote := "will send the notice to the attorney" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.105», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "send notice to domestic representative", cond := ["opposer not represented by attorney", "domestic representative appointed"], exc := ["opposer designates in writing another address"], quote := "will send the notice to the domestic representative" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.105», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "send notice directly to opposer", cond := ["opposer not represented by attorney", "no domestic representative appointed"], exc := ["opposer designates in writing another address"], quote := "will send the notice directly to opposer" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.105», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.105», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "send notice to applicant's attorney", cond := ["opposed application indicates prosecution by attorney"], refs := [⟨UsLaw.Cfr.T37.«s11.1», "", none⟩], quote := "shall send the notice described in this section to applicant's attorney" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.105», "c/2", some 7⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "send notice to domestic representative", cond := ["application not prosecuted by attorney", "domestic representative appointed"], exc := ["applicant designates in writing another address"], quote := "will send the notice described in this section to the domestic representative" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.105», "c/3", some 8⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "send notice directly to applicant", cond := ["application not prosecuted by attorney", "no domestic representative appointed"], exc := ["applicant designates in writing another address"], quote := "will send the notice described in this section directly to applicant" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s2_106 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.106», "a", some 0⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "decide opposition as in case of default", cond := ["no answer timely filed"], quote := "may be decided as in case of default" },
+        { kind := .effect, who := "failure to file timely answer", what := "tolls all deadlines until default issue resolved", quote := "tolls all deadlines, including the discovery conference" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.106», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "file answer through ESTTA", exc := ["ESTTA unavailable or extraordinary circumstances present"], quote := "An answer must be filed through ESTTA" },
+        { kind := .duty, who := "applicant", what := "accompany paper answer with petition under § 2.146 and fees", cond := ["answer filed in paper form"], refs := [⟨UsLaw.Cfr.T37.«s2.146», "", none⟩], quote := "must be accompanied by a Petition" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.106», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "state defenses and admit or deny averments", quote := "An answer shall state in short" },
+        { kind := .effect, who := "statement of lack of knowledge or information", what := "has effect of denial", cond := ["applicant lacks knowledge or information sufficient to form belief"], quote := "will have the effect of a denial" },
+        { kind := .permission, who := "applicant", what := "make denials in forms specified in FRCP Rule 8(b)", quote := "Denials may take any of the forms" },
+        { kind := .permission, who := "applicant", what := "include any defense in answer", quote := "An answer may contain any defense" },
+        { kind := .duty, who := "applicant", what := "follow Federal Rules of Civil Procedure when pleading special matters", quote := "the Federal Rules of Civil Procedure shall be followed" },
+        { kind := .prohibition, who := "party", what := "file reply to affirmative defense", quote := "A reply to an affirmative defense shall not be filed" },
+        { kind := .definition, who := "pleaded registration", what := "registration identified by number by plaintiff in opposition or amendment", quote := "A pleaded registration is a registration identified" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.106», "b/3/i", some 5⟩, rules := [{ kind := .effect, who := "defense attacking validity of pleaded registration", what := "constitutes compulsory counterclaim", cond := ["grounds for counterclaim exist when answer filed"], quote := "shall be a compulsory counterclaim" },
+        { kind := .duty, who := "applicant", what := "plead counterclaim with or as part of answer", cond := ["grounds known to applicant when answer filed"], quote := "counterclaim shall be pleaded with or as part" },
+        { kind := .duty, who := "applicant", what := "plead counterclaim promptly after grounds are learned", cond := ["grounds learned during opposition proceeding"], quote := "counterclaim shall be pleaded promptly after" },
+        { kind := .exemption, who := "applicant", what := "need not file counterclaim", cond := ["claim is subject of another proceeding between same parties"], quote := "counterclaim need not be filed if" },
+        { kind := .duty, who := "applicant", what := "promptly inform Board of filing of other proceeding", cond := ["claim subject of another proceeding between same parties"], quote := "applicant must promptly inform the Board" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.106», "b/3/ii", some 6⟩, rules := [{ kind := .prohibition, who := "Trademark Trial and Appeal Board", what := "hear attack on validity of pleaded registration", exc := ["counterclaim or separate petition to cancel is filed"], quote := "will not be heard unless a counterclaim" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.106», "b/3/iii", some 7⟩, rules := [{ kind := .effect, who := "§§ 2.111 through 2.115", what := "apply to counterclaims", refs := [⟨UsLaw.Cfr.T37.«s2.111», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.112», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.113», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.114», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.115», "", none⟩], quote := "The provisions of §§ 2.111 through 2.115" },
+        { kind := .duty, who := "Trademark Trial and Appeal Board", what := "designate time to file answer to counterclaim", amt := "not less than thirty days", quote := "A time, not less than thirty days" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.106», "b/3/iv", some 8⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "reset or extend times for pleading, discovery, testimony, briefs, argument", cond := ["necessary to present or meet counterclaim or separate cancellation petition"], quote := "may be reset or extended when necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.106», "c", some 9⟩, rules := [{ kind := .permission, who := "opposer", what := "withdraw opposition without prejudice", when := "before answer is filed", quote := "may be withdrawn without prejudice before" },
+        { kind := .prohibition, who := "opposer", what := "withdraw opposition without prejudice", exc := ["written consent of applicant or authorized representative"], when := "after answer is filed", quote := "may not be withdrawn without prejudice except" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s2_107 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.107», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "amend pleadings as in civil action in district court", exc := ["time period closed and amendment adds goods, services, or joint opposer"], scope := "opposition against application under section 1 or 44", quote := "may be amended in the same manner" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.107», "b", some 1⟩, rules := [{ kind := .permission, who := "party", what := "amend pleadings as in civil action in district court", exc := ["amendment adds grounds, goods, services, or joint opposer"], scope := "opposition against application under section 66(a)", quote := "may be amended in the same manner" },
+        { kind := .effect, who := "opposition grounds, goods, services, and named opposers", what := "limited to those identified in ESTTA cover sheet", scope := "opposition against application under section 66(a)", quote := "limited to those identified in the ESTTA" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2_11 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.11», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant, registrant, or party", what := "must be represented by qualified attorney under § 11.14", cond := ["domicile is not located within United States or territories"], refs := [⟨UsLaw.Cfr.T37.«s11.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.14», "", none⟩], quote := "must be represented by an attorney" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.11», "b", some 1⟩, rules := [{ kind := .power, who := "USPTO", what := "may require applicant, registrant, or party to furnish representation determination information", refs := [⟨UsLaw.Cfr.T37.«s2.11», "a", some 0⟩], quote := "The Office may require an applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.11», "c", some 2⟩, rules := [{ kind := .power, who := "USPTO", what := "may require party to state assistance received and disclose assistance details", refs := [⟨UsLaw.Cfr.T37.«s11.5», "b/2", some 5⟩], quote := "may be required to state whether" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.11», "d", some 3⟩, rules := [{ kind := .procedure, who := "applicant, registrant, or party", what := "failure to respond governed by §§ 2.65, 2.93, 2.163, or 7.39", refs := [⟨UsLaw.Cfr.T37.«s2.11», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.11», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.11», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.65», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.93», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.163», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.39», "", none⟩], quote := "Failure to respond to requirements issued" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.11», "e", some 4⟩, rules := [{ kind := .penalty, who := "person providing false information", what := "deemed improper submission under § 11.18(b) subject to § 11.18(c) sanctions", refs := [⟨UsLaw.Cfr.T37.«s2.11», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.11», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.11», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s11.18», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s11.18», "c", some 8⟩], quote := "shall be deemed submitting a paper" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.11», "f", some 5⟩, rules := [{ kind := .procedure, who := "applicant, registrant, or party", what := "may review maintained representation requirements only by petition under § 2.146", refs := [⟨UsLaw.Cfr.T37.«s2.11», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.11», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.11», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.22», "c", some 24⟩, ⟨UsLaw.Cfr.T37.«s2.63», "b/2/ii", some 10⟩, ⟨UsLaw.Cfr.T37.«s2.93», "c/1", some 15⟩, ⟨UsLaw.Cfr.T37.«s2.146», "", none⟩], quote := "may be reviewed only by filing" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def all : List Coverage := [c_s2_84, c_s2_85, c_s2_86, c_s2_87, c_s2_88, c_s2_89, c_s2_91, c_s2_92, c_s2_93, c_s2_94, c_s2_99, c_s3_1, c_s3_11, c_s3_16, c_s3_21, c_s3_24, c_s3_25, c_s3_26, c_s3_27, c_s3_28, c_s3_31, c_s3_34, c_s3_41, c_s3_51, c_s3_54, c_s3_56, c_s3_58, c_s3_61, c_s3_71, c_s3_73, c_s3_81, c_s3_85, c_s4_1, c_s4_2, c_s4_3, c_s4_4, c_s4_5, c_s4_6, c_s5_1, c_s5_11, c_s5_12, c_s5_13, c_s5_14, c_s5_15, c_s5_18, c_s5_19, c_s5_2, c_s5_20, c_s5_25, c_s5_3, c_s5_4, c_s5_5, c_s6_1, c_s6_2, c_s6_3, c_s6_4, c_s7_1, c_s7_11, c_s7_12, c_s7_13, c_s7_14, c_s7_21, c_s7_22, c_s7_23, c_s7_24, c_s7_25, c_s7_26, c_s7_27, c_s7_28, c_s7_29, c_s7_3, c_s7_30, c_s7_31, c_s7_36, c_s7_4, c_s7_6, c_s7_7, c_s102_1, c_s102_2, c_s102_3, c_s102_4, c_s102_5, c_s102_6, c_s102_7, c_s102_9, c_s11_1, c_s11_10, c_s11_101, c_s11_102, c_s11_103, c_s11_104, c_s11_105, c_s11_106, c_s11_107, c_s11_108, c_s11_109, c_s11_11, c_s11_110, c_s11_111, c_s11_112, c_s11_113, c_s11_114, c_s11_115, c_s11_116, c_s11_117, c_s11_118, c_s11_14, c_s11_15, c_s11_16, c_s11_17, c_s11_18, c_s11_19, c_s11_2, c_s11_20, c_s11_201, c_s11_203, c_s11_204, c_s11_21, c_s11_22, c_s11_23]
+noncomputable def c_s2_111 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.111», "a", some 0⟩, rules := [{ kind := .effect, who := "cancellation proceeding", what := "commences upon filing timely cancellation petition with required fee", quote := "commenced by filing in the Office" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.111», "b", some 1⟩, rules := [{ kind := .permission, who := "person believing damage by registration", what := "file petition for cancellation of registration", quote := "may file a petition, addressed to" },
+        { kind := .duty, who := "petitioner", what := "sign petition by petitioner, attorney, or authorized representative", refs := [⟨UsLaw.Cfr.T37.«s11.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.14», "b", some 1⟩], quote := "must be signed by the petitioner" },
+        { kind := .duty, who := "petitioner", what := "provide electronic signature under § 2.193(c) for electronic petition", cond := ["submitted electronically via ESTTA"], refs := [⟨UsLaw.Cfr.T37.«s2.193», "c", some 4⟩], quote := "Electronic signatures pursuant to § 2.193(c)" },
+        { kind := .permission, who := "petitioner", what := "file cancellation petition at any time", scope := "Supplemental Register, 1920 Act, unpublished 1881/1905 Acts, or 14(3)/14(5) grounds", quote := "may be filed at any time" },
+        { kind := .permission, who := "petitioner", what := "file cancellation petition at any time after three-year period", when := "after three-year period following registration", scope := "ground specified in section 14(6) of Act", quote := "at any time after the three-year" },
+        { kind := .duty, who := "petitioner", what := "file cancellation petition and fee within five years", when := "within five years from registration or publication", scope := "cases not otherwise specified", quote := "must be filed within five years" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.111», "c/1", some 3⟩, rules := [{ kind := .duty, who := "petitioner", what := "file petition to cancel through ESTTA", quote := "must be filed through ESTTA" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.111», "c/2/i", some 5⟩, rules := [{ kind := .permission, who := "petitioner", what := "file petition to cancel in paper form", cond := ["ESTTA unavailable or extraordinary circumstances present"], quote := "may be filed in paper form" },
+        { kind := .duty, who := "petitioner", what := "accompany paper petition with petition under § 2.146 and fees", cond := ["petition to cancel filed in paper form"], refs := [⟨UsLaw.Cfr.T37.«s2.146», "", none⟩], quote := "must be accompanied by a Petition" },
+        { kind := .procedure, who := "Trademark Trial and Appeal Board", what := "determine timeliness of paper submission under §§ 2.195 through 2.198", cond := ["timeliness relevant to ground in petition"], refs := [⟨UsLaw.Cfr.T37.«s2.195», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.196», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.197», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.198», "", none⟩], quote := "will be determined in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.111», "c/2/ii", some 6⟩, rules := [{ kind := .permission, who := "petitioner meeting § 2.147(b) requirements", what := "petition Director to accept timely filed paper petition", scope := "petition to cancel on fifth year anniversary", refs := [⟨UsLaw.Cfr.T37.«s2.147», "b", some 10⟩], quote := "may submit a petition to the Director" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.111», "d", some 7⟩, rules := [{ kind := .duty, who := "petitioner", what := "pay fee for each party joined and each class", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "must be accompanied by the required fee" },
+        { kind := .prohibition, who := "petitioner", what := "file petition via ESTTA without fee paying in full", quote := "A petition cannot be filed via ESTTA" },
+        { kind := .prohibition, who := "Trademark Trial and Appeal Board", what := "institute paper petition without fee paying in full", cond := ["paper petition filed without full required fee"], quote := "may not be instituted" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.111», "e", some 8⟩, rules := [{ kind := .effect, who := "electronic cancellation petition filing date", what := "date of electronic receipt in Office of petition and fee", quote := "filing date of a petition for cancellation" },
+        { kind := .procedure, who := "Office", what := "determine paper petition filing date under §§ 2.195 through 2.198", cond := ["filing by paper permitted"], refs := [⟨UsLaw.Cfr.T37.«s2.195», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.196», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.197», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.198», "", none⟩], quote := "will be determined in accordance with §§ 2.195" }] }],
+    worded := [some 0, some 1, some 3, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s2_112 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.112», "a", some 0⟩, rules := [{ kind := .duty, who := "petitioner", what := "state grounds, damage reasons, and current owner information", quote := "petition for cancellation must set forth" },
+        { kind := .duty, who := "petitioner", what := "select relevant grounds in ESTTA", quote := "ESTTA requires the petitioner to select" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.112», "b", some 1⟩, rules := [{ kind := .permission, who := "petitioner", what := "join cancellations of different registrations of same party", quote := "may be joined in a consolidated petition" },
+        { kind := .duty, who := "petitioner", what := "include required fee for each party joined per class", quote := "The required fee must be included" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2_113 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.113», "a", some 0⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "prepare notice of institution designating time to answer", cond := ["petition in proper form filed and correct fee submitted"], amt := "not less than thirty days", refs := [⟨UsLaw.Cfr.T37.«s2.111», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.112», "", none⟩], quote := "shall prepare a notice of institution" },
+        { kind := .effect, who := "notice of institution", what := "constitutes service of petition to cancel to registrant", quote := "constitutes service to the registrant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.113», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.113», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "send notice to transmitting or designated attorney", cond := ["petition transmitted by attorney or written power filed"], refs := [⟨UsLaw.Cfr.T37.«s11.1», "", none⟩], quote := "will send the notice to the attorney" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.113», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "send notice to domestic representative", cond := ["petitioner not represented by attorney", "domestic representative appointed"], exc := ["petitioner designates in writing another address"], quote := "will send the notice to the domestic representative" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.113», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "send notice directly to petitioner", cond := ["petitioner not represented by attorney", "no domestic representative appointed"], exc := ["petitioner designates in writing another address"], quote := "will send the notice directly to petitioner" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.113», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "forward notice to current record owner", exc := ["Board joins or substitutes party showing ownership interest"], quote := "shall forward a copy of the notice" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "join or substitute party showing current ownership interest", quote := "in its discretion, may join or substitute" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.113», "c/2", some 7⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "send notice only to domestic representative", cond := ["respondent appointed domestic representative reflected in Office records"], quote := "will send the notice only to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.113», "d", some 8⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "forward courtesy copy of notice to alleged current owner", cond := ["alleged current owner is not record owner"], refs := [⟨UsLaw.Cfr.T37.«s2.112», "a", some 0⟩], quote := "courtesy copy of the notice with a" },
+        { kind := .permission, who := "alleged current owner", what := "file motion to be joined or substituted as respondent", quote := "may file a motion to be joined" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8] }
+
+noncomputable def c_s2_114 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.114»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.114», "a/1", some 1⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "decide petition as in case of default", cond := ["no answer timely filed"], quote := "may be decided as in the case" },
+        { kind := .effect, who := "failure to file timely answer", what := "tolls all deadlines until default issue resolved", quote := "tolls all deadlines, including the discovery conference" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.114», "a/2", some 2⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "refund $200 per class of petition fee", cond := ["based solely on abandonment or nonuse", "default entered", "no appearance"], amt := "$200 per class", quote := "$200 per class of the petition" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.114», "b/1", some 4⟩, rules := [{ kind := .duty, who := "respondent", what := "file answer through ESTTA", exc := ["ESTTA unavailable or extraordinary circumstances present"], quote := "An answer must be filed through ESTTA" },
+        { kind := .duty, who := "respondent", what := "accompany paper answer with petition under § 2.146 and fees", cond := ["answer filed in paper form"], refs := [⟨UsLaw.Cfr.T37.«s2.146», "", none⟩], quote := "must be accompanied by a Petition" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.114», "b/2", some 5⟩, rules := [{ kind := .duty, who := "respondent", what := "state defenses and admit or deny averments", quote := "An answer shall state in short" },
+        { kind := .effect, who := "statement of lack of knowledge or information", what := "has effect of denial", cond := ["respondent lacks knowledge or information sufficient to form belief"], quote := "will have the effect of a denial" },
+        { kind := .permission, who := "respondent", what := "make denials in forms specified in FRCP Rule 8(b)", quote := "Denials may take any of the forms" },
+        { kind := .permission, who := "respondent", what := "include any defense in answer", quote := "An answer may contain any defense" },
+        { kind := .duty, who := "respondent", what := "follow Federal Rules of Civil Procedure when pleading special matters", quote := "the Federal Rules of Civil Procedure shall be followed" },
+        { kind := .prohibition, who := "party", what := "file reply to affirmative defense", quote := "A reply to an affirmative defense shall not be filed" },
+        { kind := .definition, who := "pleaded registration", what := "registration identified by number by plaintiff in cancellation or amendment", quote := "A pleaded registration is a registration identified" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.114», "b/3/i", some 7⟩, rules := [{ kind := .effect, who := "defense attacking validity of pleaded registration", what := "constitutes compulsory counterclaim", cond := ["grounds for counterclaim exist when answer filed"], quote := "shall be a compulsory counterclaim" },
+        { kind := .duty, who := "respondent", what := "plead counterclaim with or as part of answer", cond := ["grounds known to respondent when answer filed"], quote := "counterclaim shall be pleaded with or as part" },
+        { kind := .duty, who := "respondent", what := "plead counterclaim promptly after grounds are learned", cond := ["grounds learned during cancellation proceeding"], quote := "counterclaim shall be pleaded promptly after" },
+        { kind := .exemption, who := "respondent", what := "need not file counterclaim", cond := ["claim is subject of another proceeding between same parties"], quote := "counterclaim need not be filed if" },
+        { kind := .duty, who := "respondent", what := "promptly inform Board of filing of other proceeding", cond := ["claim subject of another proceeding between same parties"], quote := "respondent and counterclaim plaintiff must promptly inform" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.114», "b/3/ii", some 8⟩, rules := [{ kind := .prohibition, who := "Trademark Trial and Appeal Board", what := "hear attack on validity of pleaded registration", exc := ["counterclaim or separate petition to cancel is filed"], quote := "will not be heard unless a counterclaim" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.114», "b/3/iii", some 9⟩, rules := [{ kind := .effect, who := "§§ 2.111 through 2.115", what := "apply to counterclaims", refs := [⟨UsLaw.Cfr.T37.«s2.111», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.112», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.113», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.114», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.115», "", none⟩], quote := "The provisions of §§ 2.111 through 2.115" },
+        { kind := .duty, who := "Trademark Trial and Appeal Board", what := "designate time to file answer to counterclaim", amt := "not less than thirty days", quote := "A time, not less than thirty days" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "reset response period to answer counterclaim", quote := "response period may be reset as necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.114», "b/3/iv", some 10⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "reset or extend times for pleading, discovery, testimony, briefs, argument", cond := ["necessary to present or meet counterclaim or separate cancellation petition"], quote := "may be reset or extended when necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.114», "c", some 11⟩, rules := [{ kind := .permission, who := "petitioner", what := "withdraw petition or counterclaim petition without prejudice", when := "before answer is filed", quote := "may be withdrawn without prejudice before" },
+        { kind := .prohibition, who := "petitioner", what := "withdraw petition or counterclaim petition without prejudice", exc := ["written consent of registrant or authorized representative"], when := "after answer is filed", quote := "may not be withdrawn without prejudice except" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s2_115 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.115», "", none⟩, rules := [{ kind := .permission, who := "party", what := "amend pleadings as in civil action in district court", quote := "may be amended in the same manner" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_116 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.116»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.116», "a", some 0⟩, rules := [{ kind := .procedure, who := "Trademark Trial and Appeal Board", what := "apply Federal Rules of Civil Procedure in inter partes proceedings", exc := ["otherwise provided"], quote := "shall be governed by the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.116», "b", some 1⟩, rules := [{ kind := .effect, who := "opposer, petitioner, and junior party", what := "hold position of plaintiff", quote := "shall be in the position of plaintiff" },
+        { kind := .effect, who := "applicant, respondent, and senior party", what := "hold position of defendant", quote := "shall be in the position of defendant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.116», "c", some 2⟩, rules := [{ kind := .effect, who := "notice of opposition, petition for cancellation, and answer", what := "correspond to complaint and answer in court proceeding", quote := "correspond to the complaint and answer" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.116», "d", some 3⟩, rules := [{ kind := .effect, who := "assignment of testimony periods", what := "corresponds to setting case for trial in court", quote := "corresponds to setting a case for trial" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.116», "e", some 4⟩, rules := [{ kind := .effect, who := "evidentiary submissions and depositions during testimony periods", what := "correspond to trial in court proceedings", quote := "correspond to the trial in court proceedings" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.116», "f", some 5⟩, rules := [{ kind := .effect, who := "oral hearing of arguments", what := "corresponds to oral summation in court proceedings", cond := ["requested"], quote := "corresponds to oral summation in court proceedings" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.116», "g", some 6⟩, rules := [{ kind := .effect, who := "standard protective order", what := "automatically imposed in all inter partes proceedings", exc := ["parties stipulate to approved alternative order or motion granted"], quote := "standard protective order is automatically imposed" },
+        { kind := .prohibition, who := "Trademark Trial and Appeal Board", what := "treat material as confidential or shielded from public view", exc := ["designated protected under standard or approved alternative protective order"], quote := "No material disclosed or produced by a party" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "treat as not confidential material not reasonably considered confidential", quote := "may treat as not confidential that material" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2_117 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.117»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.117», "a", some 0⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "suspend proceedings until termination of action or proceeding", cond := ["civil action, Board proceeding, expungement, or reexamination may have bearing"], quote := "proceedings before the Board may be suspended" },
+        { kind := .definition, who := "terminated", what := "order or ruling rendered, noticed, and time for review expired", scope := "civil action or proceeding under paragraph (a)", quote := "not considered to have been terminated until" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.117», "b", some 1⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "decide potentially dispositive motion before considering suspension", cond := ["motion to suspend and potentially dispositive motion both pending"], quote := "potentially dispositive motion may be decided before" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.117», "c", some 2⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "suspend proceedings sua sponte, or upon motion or stipulation", quote := "Proceedings may also be suspended sua sponte" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "condition approval of suspension on status information", quote := "retains discretion to condition approval on" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2_118 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.118»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.118», "", none⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "give additional notice by publication in Official Gazette", cond := ["notice returned undelivered"], quote := "additional notice may be given by publication" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_119 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.119»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.119», "a", some 0⟩, rules := [{ kind := .duty, who := "party filing submission", what := "serve submission upon the other party or parties", exc := ["notice of opposition", "petition to cancel"], scope := "inter partes cases", quote := "must be served upon the other party" },
+        { kind := .duty, who := "party filing submission", what := "make proof of service", when := "before submission will be considered", scope := "inter partes cases", quote := "Proof of such service must be made" },
+        { kind := .effect, who := "signed statement of service", what := "accepted as prima facie proof of service", quote := "will be accepted as prima facie proof" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.119», "b", some 1⟩, rules := [{ kind := .duty, who := "serving party", what := "serve on representative, or on party if no representative", quote := "must be on the attorney or other" },
+        { kind := .duty, who := "serving party", what := "serve by email", exc := ["otherwise stipulated", "email service attempted but failed"], quote := "must be made by email, unless otherwise" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.119», "b/1", some 2⟩, rules := [{ kind := .permission, who := "serving party", what := "serve by delivering copy to the person served", cond := ["email service unavailable under paragraph (b)"], refs := [⟨UsLaw.Cfr.T37.«s2.119», "b", some 1⟩], quote := "By delivering a copy of the submission" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.119», "b/2", some 3⟩, rules := [{ kind := .permission, who := "serving party", what := "serve by leaving copy at usual place of business", cond := ["email service unavailable under paragraph (b)"], refs := [⟨UsLaw.Cfr.T37.«s2.119», "b", some 1⟩], quote := "By leaving a copy at the usual" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.119», "b/3", some 4⟩, rules := [{ kind := .permission, who := "serving party", what := "serve by leaving copy at residence with suitable person", cond := ["email service unavailable under paragraph (b)", "person has no usual place of business"], refs := [⟨UsLaw.Cfr.T37.«s2.119», "b", some 1⟩], quote := "by leaving a copy at the person's" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.119», "b/4", some 5⟩, rules := [{ kind := .permission, who := "serving party", what := "serve by Priority Mail Express or first-class mail", cond := ["email service unavailable under paragraph (b)"], exc := ["ineligible under paragraph (d)"], refs := [⟨UsLaw.Cfr.T37.«s2.119», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.119», "d", some 9⟩], quote := "Transmission by the Priority Mail Express®" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.119», "b/5", some 6⟩, rules := [{ kind := .permission, who := "serving party", what := "serve by transmission by overnight courier", cond := ["email service unavailable under paragraph (b)"], refs := [⟨UsLaw.Cfr.T37.«s2.119», "b", some 1⟩], quote := "Transmission by overnight courier" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.119», "b/6", some 7⟩, rules := [{ kind := .permission, who := "serving party", what := "serve by other forms of electronic transmission", cond := ["email service unavailable under paragraph (b)"], refs := [⟨UsLaw.Cfr.T37.«s2.119», "b", some 1⟩], quote := "Other forms of electronic transmission." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.119», "c", some 8⟩, rules := [{ kind := .effect, who := "date of service", what := "date of mailing or delivery to overnight courier", when := "service by mail or overnight courier", quote := "will be considered the date of service." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.119», "d", some 9⟩, rules := [{ kind := .prohibition, who := "all parties to the proceeding", what := "use service option under paragraph (b)(4)", cond := ["a party is nondomiciled and unrepresented domestically"], refs := [⟨UsLaw.Cfr.T37.«s2.119», "b/4", some 5⟩], quote := "none of the parties to the proceeding" },
+        { kind := .permission, who := "nondomiciled party", what := "designate domestic representative residing in the United States", scope := "inter partes proceeding", quote := "may designate by submission filed in the" },
+        { kind := .duty, who := "Office", what := "address official communications to domestic representative", cond := ["domestic representative appointed"], exc := ["proceeding prosecuted by authorized attorney"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "c", some 2⟩], quote := "official communications of the Office will be" },
+        { kind := .duty, who := "Office", what := "send correspondence directly to party", exc := ["domestic representative appointed", "proceeding prosecuted by authorized attorney", "party designates another address"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩], quote := "the Office will send correspondence directly to" },
+        { kind := .effect, who := "domestic representative designation", what := "does not authorize person to prosecute proceeding", exc := ["qualified under § 11.14"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.14», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.17», "f", some 14⟩], quote := "does not authorize the person designated to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.119», "e", some 10⟩, rules := [{ kind := .duty, who := "party or representative", what := "sign submission or extension request", scope := "inter partes proceeding", quote := "must be signed by the party filing" },
+        { kind := .duty, who := "Office", what := "not refuse consideration of unsigned submission", cond := ["signed copy submitted within set time limit"], scope := "inter partes proceeding", quote := "will not be refused consideration if a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s2_120 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Board", what := "specify discovery deadlines and dates in trial order", quote := "The Board will specify the deadline" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "parties", what := "hold discovery conference and discuss Rule 26(f) subjects", when := "no later than opening of discovery", refs := [⟨UsLaw.Cfr.T37.«s2.120», "a/2/i", some 3⟩], quote := "discovery conference shall occur no later" },
+        { kind := .duty, who := "Board Interlocutory Attorney or Administrative Trademark Judge", what := "participate in discovery conference upon timely request or Board need", refs := [⟨UsLaw.Cfr.T37.«s2.120», "a/2/i", some 3⟩], quote := "will participate in the conference upon request" },
+        { kind := .effect, who := "discovery period", what := "set for a period of 180 days", amt := "180 days", quote := "discovery period will be set for a period" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "parties", what := "make initial disclosures", when := "no later than thirty days after opening", amt := "30 days", quote := "Initial disclosures must be made no later" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "parties", what := "disclose expert testimony under Rule 26(a)(2)", exc := ["alternate directions provided by Board"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "a/2/iii", some 5⟩], quote := "Disclosure of expert testimony must occur" },
+        { kind := .duty, who := "party", what := "promptly file motion for leave to use expert testimony", cond := ["expert is retained after disclosure deadline"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "a/2/iii", some 5⟩], quote := "party must promptly file a motion for leave" },
+        { kind := .power, who := "Board", what := "issue order regarding expert discovery or set rebuttal deadline", cond := ["party discloses plans to use expert testimony"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "a/2/iii", some 5⟩], quote := "Board, either on its own initiative or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "a/2/iv", some 6⟩, rules := [{ kind := .permission, who := "parties", what := "stipulate to shorten discovery or limit requests or use disclosures", refs := [⟨UsLaw.Cfr.T37.«s2.120», "a/2/iv", some 6⟩], quote := "parties may stipulate to a shortening" },
+        { kind := .power, who := "Board", what := "grant limited extensions of discovery period", refs := [⟨UsLaw.Cfr.T37.«s2.120», "a/2/iv", some 6⟩], quote := "Limited extensions of the discovery period may" },
+        { kind := .duty, who := "Board", what := "schedule expert disclosure deadline prior to close of discovery", quote := "expert disclosure deadline must always be scheduled" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "a/2/v", some 7⟩, rules := [{ kind := .exemption, who := "parties", what := "preparing or transmitting written discovery conference report", exc := ["agreed to alter obligations or directed by Board"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "a/2/v", some 7⟩], quote := "parties are not required to prepare" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "a/3", some 8⟩, rules := [{ kind := .duty, who := "party", what := "make initial disclosures prior to seeking discovery", exc := ["requirement modified by approved stipulation, motion, or order"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "a/3", some 8⟩], quote := "party must make its initial disclosures prior" },
+        { kind := .duty, who := "party taking discovery", what := "notice and take discovery depositions during discovery period", refs := [⟨UsLaw.Cfr.T37.«s2.120», "a/3", some 8⟩], quote := "Discovery depositions must be properly noticed" },
+        { kind := .duty, who := "party serving discovery", what := "serve written discovery requests to allow responses before close", refs := [⟨UsLaw.Cfr.T37.«s2.120», "a/3", some 8⟩], quote := "Interrogatories, requests for production of documents" },
+        { kind := .duty, who := "party served with discovery", what := "serve responses within thirty days from service date", when := "within thirty days from service", amt := "30 days", refs := [⟨UsLaw.Cfr.T37.«s2.120», "a/3", some 8⟩], quote := "Responses to interrogatories, requests for production" },
+        { kind := .prohibition, who := "party served with discovery", what := "have response due later than close of discovery", refs := [⟨UsLaw.Cfr.T37.«s2.120», "a/3", some 8⟩], quote := "response may not be due later than" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "b", some 9⟩, rules := [{ kind := .procedure, who := "party taking discovery", what := "take natural person deposition in residence or employment district", exc := ["parties agree in writing on another place"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "b", some 9⟩], quote := "deposition of a natural person shall be taken" },
+        { kind := .duty, who := "party taking discovery", what := "secure attendance of non-party proposed deponents", refs := [⟨UsLaw.Cfr.T37.«s2.120», "b", some 9⟩], quote := "responsibility rests wholly with the party taking" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "c/1", some 11⟩, rules := [{ kind := .procedure, who := "party taking discovery", what := "take foreign country deposition under § 2.124", exc := ["Board orders oral examination or parties stipulate"], refs := [⟨UsLaw.Cfr.T37.«s2.124», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.120», "c/1", some 11⟩], quote := "shall, if taken in a foreign country" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "c/2", some 12⟩, rules := [{ kind := .permission, who := "party seeking discovery", what := "depose foreign party present in US by oral examination", cond := ["foreign party present in US during discovery"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "c/2", some 12⟩], quote := "such party may be deposed by oral examination" },
+        { kind := .permission, who := "party seeking discovery", what := "depose foreign party representative present in US by oral examination", cond := ["representative present in US during discovery"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "c/2", some 12⟩], quote := "officer, director, managing agent, or other person" },
+        { kind := .procedure, who := "party seeking discovery", what := "take deposition where witness resides, is employed, or is present", refs := [⟨UsLaw.Cfr.T37.«s2.120», "c/2", some 12⟩], quote := "deposition of a person under this paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "d", some 13⟩, rules := [{ kind := .prohibition, who := "party", what := "serve more than seventy-five written interrogatories counting subparts", exc := ["Board allows additional interrogatories upon motion or stipulation"], amt := "75", refs := [⟨UsLaw.Cfr.T37.«s2.120», "d", some 13⟩], quote := "shall not exceed seventy-five, counting subparts" },
+        { kind := .procedure, who := "moving party", what := "file and obtain grant of motion before serving additional interrogatories", refs := [⟨UsLaw.Cfr.T37.«s2.120», "d", some 13⟩], quote := "motion for leave to serve additional interrogatories" },
+        { kind := .duty, who := "party served with excessive interrogatories", what := "serve general objection within time for serving answers", cond := ["party believes limit exceeded and avoids waiver"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "d", some 13⟩], quote := "party shall, within the time for" },
+        { kind := .duty, who := "inquiring party", what := "accompany motion to compel with interrogatory sets and satisfy paragraph (f)", cond := ["inquiring party files motion to compel"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "d", some 13⟩, ⟨UsLaw.Cfr.T37.«s2.120», "f/1", some 16⟩], quote := "motion must be accompanied by a copy" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "e", some 14⟩, rules := [{ kind := .prohibition, who := "party", what := "serve more than seventy-five requests for production counting subparts", exc := ["Board allows additional requests upon motion or stipulation"], amt := "75", refs := [⟨UsLaw.Cfr.T37.«s2.120», "e", some 14⟩], quote := "shall not exceed seventy-five, counting subparts" },
+        { kind := .procedure, who := "moving party", what := "file and obtain grant of motion before serving additional requests", refs := [⟨UsLaw.Cfr.T37.«s2.120», "e", some 14⟩], quote := "motion for leave to serve additional requests" },
+        { kind := .duty, who := "party served with excessive requests", what := "serve general objection within time for serving responses", cond := ["party believes limit exceeded and avoids waiver"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "e", some 14⟩], quote := "party shall, within the time for" },
+        { kind := .duty, who := "inquiring party", what := "accompany motion to compel with request sets and satisfy paragraph (f)", cond := ["inquiring party files motion to compel"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "e", some 14⟩, ⟨UsLaw.Cfr.T37.«s2.120», "f/1", some 16⟩], quote := "motion must be accompanied by a copy" },
+        { kind := .procedure, who := "producing party", what := "comport time, place, and manner with Rule 34, agreement, or order", refs := [⟨UsLaw.Cfr.T37.«s2.120», "e", some 14⟩], quote := "time, place, and manner for production" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "f/1", some 16⟩, rules := [{ kind := .right, who := "party entitled to disclosure or discovery", what := "file motion to compel upon failure to disclose, designate, attend, or respond", refs := [⟨UsLaw.Cfr.T37.«s2.120», "f/1", some 16⟩], quote := "party entitled to disclosure or seeking discovery" },
+        { kind := .procedure, who := "moving party", what := "file initial disclosure motion to compel within thirty days after deadline", amt := "30 days", refs := [⟨UsLaw.Cfr.T37.«s2.120», "f/1", some 16⟩], quote := "motion to compel initial disclosures must be" },
+        { kind := .procedure, who := "moving party", what := "file expert disclosure motion to compel prior to close of discovery", refs := [⟨UsLaw.Cfr.T37.«s2.120», "f/1", some 16⟩], quote := "motion to compel an expert testimony disclosure" },
+        { kind := .procedure, who := "moving party", what := "file discovery motion to compel before first testimony pretrial disclosure deadline", refs := [⟨UsLaw.Cfr.T37.«s2.120», "f/1", some 16⟩], quote := "motion to compel discovery must be filed" },
+        { kind := .duty, who := "moving party", what := "support motion to compel with showing of good faith effort", refs := [⟨UsLaw.Cfr.T37.«s2.120», "f/1", some 16⟩], quote := "motion to compel initial disclosures, expert testimony" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "f/2", some 17⟩, rules := [{ kind := .effect, who := "proceeding", what := "suspended by Board on matters not germane upon motion to compel", refs := [⟨UsLaw.Cfr.T37.«s2.120», "f/2", some 17⟩], quote := "case will be suspended by the Board" },
+        { kind := .prohibition, who := "party", what := "serve additional discovery until suspension lifted or expired", refs := [⟨UsLaw.Cfr.T37.«s2.120», "f/2", some 17⟩], quote := "Nor may any party serve any additional" },
+        { kind := .effect, who := "filing of motion to compel", what := "does not toll disclosure or discovery compliance deadlines", refs := [⟨UsLaw.Cfr.T37.«s2.120», "f/2", some 17⟩], quote := "filing of a motion to compel any" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "g", some 18⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "make protective order for good cause on motion", refs := [⟨UsLaw.Cfr.T37.«s2.120», "g", some 18⟩], quote := "Board may make any order which justice" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "h/1", some 20⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "make appropriate sanction order for conference or discovery order noncompliance", exc := ["holding person in contempt or awarding expenses"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "h/1", some 20⟩], quote := "Board may make any appropriate order, including" },
+        { kind := .procedure, who := "party moving for sanctions", what := "file conference failure motion prior to initial disclosure deadline", refs := [⟨UsLaw.Cfr.T37.«s2.120», "h/1", some 20⟩], quote := "motion for sanctions against a party for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "h/2", some 21⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "make appropriate sanction order upon notice that disclosures or discovery will not occur", refs := [⟨UsLaw.Cfr.T37.«s2.120», "h/1", some 20⟩, ⟨UsLaw.Cfr.T37.«s2.120», "h/2", some 21⟩], quote := "Board may make any appropriate order, as" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "i", some 22⟩, rules := [{ kind := .prohibition, who := "party", what := "serve more than seventy-five requests for admission counting subparts", exc := ["Board allows additional requests upon motion or stipulation"], amt := "75", refs := [⟨UsLaw.Cfr.T37.«s2.120», "i", some 22⟩], quote := "shall not exceed seventy-five, counting subparts" },
+        { kind := .permission, who := "party", what := "make one comprehensive request for admission authenticating produced documents", refs := [⟨UsLaw.Cfr.T37.«s2.120», "i", some 22⟩], quote := "party may make one comprehensive request for" },
+        { kind := .procedure, who := "moving party", what := "file sufficiency motion before first testimony pretrial disclosure deadline", refs := [⟨UsLaw.Cfr.T37.«s2.120», "i", some 22⟩], quote := "motion by a party to determine the" },
+        { kind := .duty, who := "moving party", what := "support sufficiency motion with written good faith effort statement", refs := [⟨UsLaw.Cfr.T37.«s2.120», "i", some 22⟩], quote := "motion must be supported by a written" },
+        { kind := .effect, who := "proceeding", what := "suspended by Board on non-germane matters upon sufficiency motion", refs := [⟨UsLaw.Cfr.T37.«s2.120», "i", some 22⟩], quote := "case will be suspended by the Board" },
+        { kind := .prohibition, who := "party", what := "serve additional discovery during sufficiency motion suspension", refs := [⟨UsLaw.Cfr.T37.«s2.120», "i", some 22⟩], quote := "Nor may any party serve any additional" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "j/1", some 26⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "schedule telephone conference on own initiative or request", refs := [⟨UsLaw.Cfr.T37.«s2.120», "j/1", some 26⟩], quote := "Board may, upon its own initiative or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "j/2", some 27⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "direct parties to meet with Board for conference", refs := [⟨UsLaw.Cfr.T37.«s2.120», "j/2", some 27⟩], quote := "Board may, upon its own initiative, direct" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "j/3", some 28⟩, rules := [{ kind := .prohibition, who := "parties", what := "make recording of conferences under (j)(1) or (j)(2)", refs := [⟨UsLaw.Cfr.T37.«s2.120», "j/1", some 26⟩, ⟨UsLaw.Cfr.T37.«s2.120», "j/2", some 27⟩, ⟨UsLaw.Cfr.T37.«s2.120», "j/3", some 28⟩], quote := "Parties may not make a recording of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "k/1", some 30⟩, rules := [{ kind := .permission, who := "adverse party", what := "offer in evidence discovery deposition of party or designated representative", refs := [⟨UsLaw.Cfr.T37.«s2.120», "k/1", some 30⟩], quote := "may be offered in evidence by an" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "k/2", some 31⟩, rules := [{ kind := .prohibition, who := "party", what := "offer non-adverse discovery deposition in evidence", exc := ["deponent dead, abroad, unable, unsubpoenaable, stipulated, or exceptional"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "k/1", some 30⟩, ⟨UsLaw.Cfr.T37.«s2.120», "k/2", some 31⟩], quote := "shall not be offered in evidence unless" },
+        { kind := .procedure, who := "party offering deposition", what := "file motion to use discovery deposition when making pretrial disclosures", exc := ["exceptional circumstances justify late motion prompt filing"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "k/2", some 31⟩], quote := "motion, which shall be filed when" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "k/3/i", some 33⟩, rules := [{ kind := .procedure, who := "party", what := "make eligible deposition, answer, admission, or disclosure of record", refs := [⟨UsLaw.Cfr.T37.«s2.122», "g", some 12⟩, ⟨UsLaw.Cfr.T37.«s2.120», "k/3/i", some 33⟩], quote := "may be made of record in the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "k/3/ii", some 34⟩, rules := [{ kind := .prohibition, who := "party", what := "make obtained documents of record by notice of reliance alone", exc := ["admissible under § 2.122(e) or authenticated by admission or stipulation"], refs := [⟨UsLaw.Cfr.T37.«s2.122», "e", some 8⟩, ⟨UsLaw.Cfr.T37.«s2.120», "k/3/ii", some 34⟩], quote := "may not make the documents of record" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "k/4", some 35⟩, rules := [{ kind := .right, who := "adverse party", what := "introduce additional deposition parts to cure misleading offer", cond := ["only part of discovery deposition submitted by party"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "k/4", some 35⟩], quote := "adverse party may introduce under a notice" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "k/5", some 36⟩, rules := [{ kind := .right, who := "disclosing or responding party", what := "introduce additional disclosures or answers to cure misleading offer", cond := ["receiving or inquiring party offered fewer than all"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "k/5", some 36⟩], quote := "disclosing or responding party may introduce under" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "k/6", some 37⟩, rules := [{ kind := .effect, who := "paragraph (k)", what := "does not preclude reading or using discovery materials during testimony period", refs := [⟨UsLaw.Cfr.T37.«s2.120», "k/1", some 30⟩, ⟨UsLaw.Cfr.T37.«s2.120», "k/2", some 31⟩, ⟨UsLaw.Cfr.T37.«s2.120», "k/3/i", some 33⟩, ⟨UsLaw.Cfr.T37.«s2.120», "k/3/ii", some 34⟩, ⟨UsLaw.Cfr.T37.«s2.120», "k/4", some 35⟩, ⟨UsLaw.Cfr.T37.«s2.120», "k/5", some 36⟩, ⟨UsLaw.Cfr.T37.«s2.120», "k/6", some 37⟩, ⟨UsLaw.Cfr.T37.«s2.120», "k/7", some 38⟩, ⟨UsLaw.Cfr.T37.«s2.120», "k/8", some 39⟩], quote := "will not be interpreted to preclude reading" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "k/7", some 38⟩, rules := [{ kind := .permission, who := "any party", what := "refer to record discovery materials for any Federal Evidence Rules purpose", refs := [⟨UsLaw.Cfr.T37.«s2.120», "k/3/i", some 33⟩, ⟨UsLaw.Cfr.T37.«s2.120», "k/7", some 38⟩], quote := "may be referred to by any party" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.120», "k/8", some 39⟩, rules := [{ kind := .prohibition, who := "parties", what := "file written disclosures, requests, responses, or depositions with Board", exc := ["submitted with discovery motion, summary judgment, or permitted notice"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "k/8", some 39⟩], quote := "should not be filed with the Board" }] }],
+    worded := [some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 20, some 21, some 22, some 26, some 27, some 28, some 30, some 31, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
+
+noncomputable def c_s2_121 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.121», "a", some 0⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "issue trial order setting pretrial disclosure deadlines and testimony periods | | | |", quote := "will issue a trial order setting" },
+        { kind := .prohibition, who := "any party", what := "take testimony or present evidence outside assigned times | | | | q: No testimony shall be taken or", exc := ["approved stipulation", "granted motion", "Board order"], quote := "" },
+        { kind := .power, who := "parties and Trademark Trial and Appeal Board", what := "reschedule pretrial disclosure deadlines and testimony periods | | | |", quote := "may be rescheduled by stipulation" },
+        { kind := .effect, who := "pretrial disclosure deadline or testimony period", what := "remain as set | | | | q: may remain as set.", cond := ["motion to reschedule is denied"], quote := "" },
+        { kind := .effect, who := "pretrial disclosure deadlines and testimony periods", what := "rescheduled without action by any party | |", when := "closing date for discovery is reset", quote := "will result in the rescheduling of" },
+        { kind := .effect, who := "remaining pretrial disclosure deadlines", what := "rescheduled without action by any party | |", when := "party's testimony period is reset", quote := "will result in the rescheduling of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.121», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "schedule plaintiff's case-in-chief, defendant's case, and plaintiff's rebuttal periods | | | |", quote := "will schedule a testimony period for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.121», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "schedule testimony periods for each party's case and rebuttal | | | | q: will schedule testimony periods so that", cond := ["counterclaim, consolidated proceedings, interference, or multiparty concurrent use"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.121», "c", some 4⟩, rules := [{ kind := .effect, who := "testimony period", what := "set for fifteen days | | amt: 15 days | | q: solely for rebuttal will be set", cond := ["solely for rebuttal"], quote := "" },
+        { kind := .effect, who := "testimony period", what := "set for thirty days | | amt: 30 days | | q: All other testimony periods will be", exc := ["solely for rebuttal"], quote := "" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "shorten or extend testimony periods by approved stipulation, motion, or order | | | |", quote := "may be shortened or extended by" },
+        { kind := .effect, who := "testimony periods and disclosure deadlines", what := "remain as set | | | | q: may remain as set.", cond := ["motion for extension is denied"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.121», "d", some 5⟩, rules := [{ kind := .procedure, who := "parties", what := "submit stipulation or agreed motion rescheduling dates via ESTTA | | | | q: shall be submitted to the Board", cond := ["stipulating to rescheduling deadlines or periods"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.121», "e", some 6⟩, rules := [{ kind := .exemption, who := "party", what := "disclose prior to testimony period notices of reliance to be filed | | | |", quote := "need not disclose, prior to its" },
+        { kind := .duty, who := "party scheduled to present evidence", what := "disclose witness identifying information, expected testimony subjects, and exhibits | | unless: alternate schedule provided by Board order | | refs: /us/cfr/t37/s2.123", when := "at least 15 days before period", quote := "must disclose the name and, if" },
+        { kind := .permission, who := "party", what := "take testimony upon oral examination or present as affidavit or declaration | | | | refs: /us/cfr/t37/s2.123", quote := "may be taken upon oral examination" },
+        { kind := .effect, who := "pretrial disclosure of a witness", what := "does not substitute for notice of examination | | | | refs: /us/cfr/t37/s2.123/c, /us/cfr/t37/s2.124/b", quote := "does not substitute for issuance of" },
+        { kind := .duty, who := "party", what := "state in pretrial disclosure that no witness testimony will be taken | | | | q: must so state in its pretrial", cond := ["party does not plan witness testimony"], quote := "" },
+        { kind := .right, who := "adverse party", what := "move to delay or reset deadlines or periods | | | | q: may have remedy by way of", cond := ["party fails to make required disclosures"], quote := "" },
+        { kind := .permission, who := "party", what := "move to quash noticed testimony deposition of improperly disclosed witness | | | | q: may move to quash a noticed", when := "before the deposition", quote := "" },
+        { kind := .procedure, who := "adverse party", what := "promptly file motion to strike undisclosed affidavit or declaration testimony | |", cond := ["testimony presented without earlier pretrial disclosure"], refs := [⟨UsLaw.Cfr.T37.«s2.123», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.124», "", none⟩], quote := "remedy for any adverse party is" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2_122 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.122», "a", some 0⟩, rules := [{ kind := .effect, who := "rules of evidence for Board proceedings", what := "are Federal Rules of Evidence, relevant FRCP, Title 28, and part | | | | q: rules of evidence for proceedings before", exc := ["parties otherwise stipulate"], quote := "" },
+        { kind := .permission, who := "any party", what := "refer to evidence of record for any purpose under FRE | | | |", quote := "may be referred to by any" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.122», "b/1", some 2⟩, rules := [{ kind := .effect, who := "application or registration file specified in proceeding", what := "forms part of record without party action | | | | refs: b/2", quote := "forms part of the record of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.122», "b/2", some 3⟩, rules := [{ kind := .effect, who := "date of use allegation in application or registration", what := "is not evidence on behalf of applicant or registrant | | | | q: is not evidence on behalf of", quote := "" },
+        { kind := .effect, who := "specimens in application or registration file", what := "not evidence on behalf of applicant or registrant | | | | q: are not evidence on behalf of", exc := ["introduced as exhibits during testimony period"], quote := "" },
+        { kind := .effect, who := "statements in affidavit or declaration in file", what := "are not testimony on behalf of applicant or registrant | | | | q: are not testimony on behalf of", quote := "" },
+        { kind := .effect, who := "truth of matters asserted in application or registration files", what := "governed by FRE, relevant FRCP, Title 28, and this part | | | |", quote := "shall be governed by the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.122», "c", some 4⟩, rules := [{ kind := .effect, who := "exhibit attached to pleading", what := "is not evidence on behalf of attaching party | |", exc := ["provided in paragraph (d)(1)"], refs := [⟨UsLaw.Cfr.T37.«s2.122», "d/1", some 6⟩], quote := "is not evidence on behalf of" },
+        { kind := .duty, who := "party", what := "identify and introduce pleading exhibit during testimony period | |", exc := ["provided in paragraph (d)(1)"], refs := [⟨UsLaw.Cfr.T37.«s2.122», "d/1", some 6⟩], quote := "must be identified and introduced in" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.122», "d/1", some 6⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "receive pleaded registration in evidence and make part of record | |", cond := ["accompanied by Office copy showing current status and title"], quote := "will be received in evidence and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.122», "d/2", some 7⟩, rules := [{ kind := .permission, who := "party", what := "make owned registration of record by introduction or notice of reliance | | | | refs: g", quote := "may be made of record in" },
+        { kind := .procedure, who := "party", what := "file notice of reliance with copy showing status and title during testimony period | |", cond := ["registration made of record by notice"], refs := [⟨UsLaw.Cfr.T37.«s2.122», "g", some 12⟩], quote := "accompanied by a copy (original or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.122», "e/1", some 9⟩, rules := [{ kind := .permission, who := "party", what := "introduce public printed publications and official records by notice of reliance | |", cond := ["competent evidence and relevant to an issue"], refs := [⟨UsLaw.Cfr.T37.«s2.122», "g", some 12⟩], quote := "may be introduced in evidence by" },
+        { kind := .procedure, who := "party", what := "specify publication or record and pages, and attach authentic copy | | | | q: The notice of reliance shall specify", cond := ["offering printed publication or official record"], quote := "" },
+        { kind := .exemption, who := "party", what := "certify copy of Office official record to offer in evidence | | | |", quote := "need not be certified to be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.122», "e/2", some 10⟩, rules := [{ kind := .permission, who := "party", what := "admit internet materials into evidence under notice of reliance | |", cond := ["date accessed and source are provided"], refs := [⟨UsLaw.Cfr.T37.«s2.122», "g", some 12⟩], quote := "may be admitted into evidence under" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.122», "f", some 11⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "order that testimony from other proceeding between parties be used | | | |", quote := "By order of the Trademark Trial" },
+        { kind := .right, who := "adverse party", what := "recall or demand recall of witness and rebut testimony | | | | q: subject, however, to the right", cond := ["prior testimony from other proceeding is offered"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.122», "g", some 12⟩, rules := [{ kind := .effect, who := "notice of reliance evidence types", what := "are identified in paragraphs (d)(2), (e)(1)-(2), and § 2.120(k) | | | | refs: d/2, e/1, e/2, /us/cfr/t37/s2.120/k", quote := "types of evidence admissible by notice" },
+        { kind := .procedure, who := "offering party", what := "file notice of reliance during party's testimony period | | | |", quote := "shall be filed during the testimony" },
+        { kind := .duty, who := "offering party", what := "indicate general relevance and associate evidence with issues in proceeding | | | |", quote := "notice must indicate generally the relevance" },
+        { kind := .right, who := "offering party", what := "cure failure to identify relevance or associate with issues | within: time set by Board order | |", quote := "can be cured by the offering" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s2_123 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "a/1", some 1⟩, rules := [{ kind := .permission, who := "proffering party", what := "submit witness testimony by affidavit, declaration, oral deposition, or written questions | | | | refs: /us/cfr/t37/s2.20, c, /us/cfr/t37/s2.124", when := "during party's testimony period", quote := "testimony of witnesses in inter partes" },
+        { kind := .right, who := "adverse party", what := "elect and take oral cross-examination or cross-examination by written questions | |", cond := ["witness within US or outside US respectively"], refs := [⟨UsLaw.Cfr.T37.«s2.123», "c", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.124», "", none⟩], quote := "right of any adverse party to" },
+        { kind := .duty, who := "offering party", what := "make affidavit or declaration witness available for cross-examination | | | |", quote := "offering party must make that witness" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "a/2", some 2⟩, rules := [{ kind := .duty, who := "party taking foreign testimony", what := "take by written questions or by affidavit/declaration | |", exc := ["Board orders oral examination or parties stipulate"], refs := [⟨UsLaw.Cfr.T37.«s2.124», "", none⟩], quote := "Testimony taken in a foreign country" },
+        { kind := .right, who := "adverse party", what := "move for oral deposition of witness present within United States | |", cond := ["notice of written questions deposition served"], when := "within 20 days of notice service", quote := "may, within twenty days from the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "b", some 3⟩, rules := [{ kind := .permission, who := "parties", what := "stipulate in writing to deposition procedures, witness testimony, or facts | | | |", quote := "If the parties so stipulate in" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "c", some 4⟩, rules := [{ kind := .duty, who := "party taking oral deposition", what := "give written notice of time, place, matter, and witnesses | | | | refs: /us/cfr/t37/s2.119/b", when := "before taking depositions", quote := "due notice in writing shall be" },
+        { kind := .permission, who := "party", what := "notice depositions for any reasonable time and place in United States | | | |", quote := "may be noticed for any reasonable" },
+        { kind := .prohibition, who := "party", what := "notice deposition for place in foreign country | |", exc := ["provided in paragraph (a)(2)"], refs := [⟨UsLaw.Cfr.T37.«s2.123», "a/2", some 2⟩], quote := "may not be noticed for a" },
+        { kind := .prohibition, who := "party", what := "take depositions in multiple places simultaneously or without reasonable travel opportunity | | | |", quote := "No party shall take depositions in" },
+        { kind := .procedure, who := "party electing oral cross-examination", what := "serve notice on adverse party and file with Board | | when: within 20 days of affidavit service | |", quote := "notice of such election must be" },
+        { kind := .duty, who := "party electing oral cross-examination", what := "complete oral cross-examination | | when: within 30 days of election notice | |", quote := "completed within 30 days from the" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "extend periods for electing and taking oral cross-examination | | | |", quote := "Board may extend the periods for" },
+        { kind := .duty, who := "Trademark Trial and Appeal Board", what := "suspend or reschedule proceedings to complete oral cross-examinations | |", cond := ["election cannot be completed within testimony period"], when := "after close of testimony period", quote := "Board, after the close of that" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "d", some 5⟩, rules := [{ kind := .permission, who := "party", what := "take depositions before persons designated by FRCP Rule 28 | | | |", quote := "may be taken before persons designated" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "e/1", some 7⟩, rules := [{ kind := .duty, who := "officer taking deposition", what := "duly swear witness before oral testimony | | | |", quote := "shall be duly sworn according to" },
+        { kind := .right, who := "adverse party", what := "cross-examine witness at oral deposition or elect oral cross-examination | | | | refs: /us/cfr/t37/s2.124", quote := "every adverse party shall have a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "e/2", some 8⟩, rules := [{ kind := .procedure, who := "officer or designated person", what := "record questions and answers in regular order in officer's presence | | | | q: questions and answers recorded in their", exc := ["officer's presence waived on record by agreement"], quote := "" },
+        { kind := .duty, who := "parties", what := "record and transcribe testimony | | | | q: testimony shall be recorded and transcribed", exc := ["parties present agree otherwise"], quote := "" },
+        { kind := .effect, who := "marked and identified exhibits", what := "deemed offered into evidence | | | | q: will be deemed to have been", exc := ["contrary intention clearly expressed"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "e/3", some 9⟩, rules := [{ kind := .permission, who := "adverse party", what := "cross-examine under protest if disclosures or notice improper or inadequate | | | | refs: c", quote := "may cross-examine that witness under" },
+        { kind := .duty, who := "adverse party", what := "move to strike testimony promptly after completion to preserve objection | | | |", quote := "shall move to strike the testimony" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "e/3/i", some 10⟩, rules := [{ kind := .permission, who := "adverse party", what := "seek exclusion of entire testimony or portion not adequately disclosed | |", cond := ["moving to strike for lack of pretrial disclosure"], refs := [⟨UsLaw.Cfr.T37.«s2.121», "e", some 6⟩], quote := "may seek exclusion of the entire" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "e/3/ii", some 11⟩, rules := [{ kind := .duty, who := "adverse party", what := "request exclusion of entire witness testimony and not only part | | | | q: must request the exclusion of the", cond := ["moving to strike for lack of notice"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "e/4", some 12⟩, rules := [{ kind := .duty, who := "officer taking deposition", what := "note on deposition all objections made at oral examination | | | |", quote := "shall be noted by the officer" },
+        { kind := .effect, who := "evidence objected to at oral examination", what := "taken subject to the objections | | | |", quote := "Evidence objected to shall be taken" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "e/5", some 13⟩, rules := [{ kind := .duty, who := "witness and officer", what := "read transcript and sign in presence of authorized officer | |", exc := ["waived on record by all parties"], when := "when oral deposition has been transcribed", quote := "deposition transcript shall be carefully read" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "f/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "f/1/i", some 16⟩, rules := [{ kind := .duty, who := "officer", what := "annex certificate showing due administration of oath to witness | | | |", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "f/1/ii", some 17⟩, rules := [{ kind := .duty, who := "officer", what := "annex certificate showing who recorded deposition and officer's presence | | | |", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "f/1/iii", some 18⟩, rules := [{ kind := .duty, who := "officer", what := "annex certificate showing presence or absence of adverse party | | | |", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "f/1/iv", some 19⟩, rules := [{ kind := .duty, who := "officer", what := "annex certificate showing place, day, and hour of deposition | | | |", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "f/1/v", some 20⟩, rules := [{ kind := .duty, who := "officer", what := "annex certificate showing officer was not disqualified under FRCP Rule 28 | | | |", quote := "fact that the officer was not" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "f/2", some 21⟩, rules := [{ kind := .duty, who := "officer", what := "state waivers in certificate, sign, and affix seal if available | | | | refs: f/1", quote := "certificate shall so state. The officer" },
+        { kind := .duty, who := "party taking deposition", what := "promptly file transcript and exhibits electronically using ESTTA | | | |", quote := "shall then promptly file the transcript" },
+        { kind := .duty, who := "party taking deposition", what := "submit exhibit by mail | | | | q: shall be submitted by mail by", cond := ["nature of exhibit precludes ESTTA transmission"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "g/1", some 23⟩, rules := [{ kind := .duty, who := "party", what := "consecutively number pages, put witness name on top, and submit full-sized | | | |", quote := "pages of each deposition must be" },
+        { kind := .duty, who := "party", what := "consecutively number questions unless pages have numbered lines | | | |", quote := "questions propounded to each witness must" },
+        { kind := .duty, who := "party", what := "follow each question with its answer in written deposition | | | |", quote := "Each question must be followed by" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "g/2", some 24⟩, rules := [{ kind := .duty, who := "party offering exhibit", what := "consecutively number or letter exhibits and mark with case and party info | | | |", quote := "Exhibits must be numbered or lettered" },
+        { kind := .power, who := "Office", what := "refuse entry and consideration to improperly marked exhibits | | | |", quote := "Entry and consideration may be refused" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "g/3", some 25⟩, rules := [{ kind := .duty, who := "party", what := "include word index, witness name index, and exhibit index in deposition | | | |", quote := "Each deposition must contain a word" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "h", some 26⟩, rules := [{ kind := .duty, who := "party", what := "duly file all taken depositions in Office | | | |", quote := "All depositions which are taken must" },
+        { kind := .power, who := "Office", what := "refuse to hear contestant who refuses to file, or receive copy | | | |", quote := "Office at its discretion will not" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "i", some 27⟩, rules := [{ kind := .effect, who := "errors and irregularities in depositions", what := "governed by FRCP Rule 32(d)(1), (2), and (3)(A)-(B) | | | |", quote := "Rule 32(d)(1), (2), and (3)(A)" },
+        { kind := .prohibition, who := "Office", what := "take notice of formal or technical objections without substantial injury | | | |", quote := "Notice will not be taken of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "j", some 28⟩, rules := [{ kind := .permission, who := "party", what := "object to receiving declaration, affidavit, deposition, or other evidence | | | | refs: i", quote := "objection may be made to receiving" },
+        { kind := .duty, who := "party", what := "raise witness competency or testimony competency/relevancy/materiality objections under FRCP 32(d)(3)(A) | | | |", quote := "must be raised at the time" },
+        { kind := .prohibition, who := "Office", what := "consider competency, relevancy, or materiality objections until final hearing | | | |", quote := "objections may not be considered until" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.123», "k", some 29⟩, rules := [{ kind := .prohibition, who := "Office", what := "consider evidence not obtained and filed in compliance with sections | | | |", quote := "Evidence not obtained and filed in" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s2_124 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.124», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "take deposition upon written questions", quote := "deposition upon written questions may be taken" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.124», "b/1", some 2⟩, rules := [{ kind := .duty, who := "party", what := "serve notice of testimonial deposition upon each adverse party", when := "within ten days from opening date", quote := "shall serve notice thereof upon each adverse party" },
+        { kind := .duty, who := "party", what := "file copy of testimonial deposition notice with Board", quote := "shall be filed with the Trademark Trial" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.124», "b/2", some 3⟩, rules := [{ kind := .duty, who := "party", what := "serve notice of discovery deposition and file with Board", quote := "shall serve notice thereof upon each adverse" },
+        { kind := .duty, who := "party from whom deposition taken", what := "designate persons to be deposed", cond := ["name of person is not known"], quote := "shall designate one or more persons" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.124», "b/3", some 4⟩, rules := [{ kind := .duty, who := "party", what := "serve and file notice to cross-examine witness by written questions", quote := "shall serve notice thereof upon each adverse" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.124», "c", some 5⟩, rules := [{ kind := .duty, who := "party", what := "accompany notice with name or descriptive title of officer", refs := [⟨UsLaw.Cfr.T37.«s2.124», "b", some 1⟩], quote := "Every notice given under the provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.124», "d/1", some 7⟩, rules := [{ kind := .duty, who := "party", what := "accompany notice with written questions", refs := [⟨UsLaw.Cfr.T37.«s2.124», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.124», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.124», "b/3", some 4⟩], quote := "shall be accompanied by the written questions" },
+        { kind := .permission, who := "adverse party", what := "serve cross questions", when := "within twenty days from notice service", quote := "any adverse party may serve cross questions" },
+        { kind := .duty, who := "party", what := "serve cross questions on every other adverse party", refs := [⟨UsLaw.Cfr.T37.«s2.124», "b/3", some 4⟩], quote := "shall also serve every other adverse party" },
+        { kind := .permission, who := "party", what := "serve redirect questions on every adverse party", when := "within ten days from cross questions service", quote := "may serve redirect questions on every adverse" },
+        { kind := .permission, who := "party", what := "serve recross questions", when := "within ten days from redirect service", quote := "may serve recross questions upon the party" },
+        { kind := .duty, who := "party", what := "serve recross questions on every other adverse party", quote := "shall also serve every other adverse party" },
+        { kind := .permission, who := "party", what := "serve written objections to questions", quote := "Written objections to questions may be served" },
+        { kind := .duty, who := "party", what := "serve copy of objections on every other adverse party", quote := "any party who objects shall serve" },
+        { kind := .permission, who := "party", what := "serve substitute questions in response to objections", when := "within ten days of objections service", quote := "substitute questions may be served on the" },
+        { kind := .duty, who := "party", what := "serve substitute questions on every other adverse party", quote := "substitute questions shall be served on every" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.124», "d/2", some 8⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "extend any time periods", refs := [⟨UsLaw.Cfr.T37.«s2.124», "d/1", some 7⟩], quote := "Board may extend any of the time" },
+        { kind := .duty, who := "Trademark Trial and Appeal Board", what := "suspend or reschedule proceedings to allow orderly completion", quote := "shall suspend or reschedule other proceedings" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.124», "d/3", some 9⟩, rules := [{ kind := .procedure, who := "person", what := "serve written questions and responses under § 2.119(b)", refs := [⟨UsLaw.Cfr.T37.«s2.119», "b", some 1⟩], quote := "Service of written questions, responses, and cross-examination" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.124», "e", some 10⟩, rules := [{ kind := .duty, who := "party taking deposition", what := "mail notice and questions to officer and serve parties", when := "within ten days after last service date", quote := "shall mail a copy of the notice" },
+        { kind := .duty, who := "officer", what := "take testimony, record answers, certify transcript, and mail", quote := "The officer designated in the notice shall" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.124», "f", some 11⟩, rules := [{ kind := .duty, who := "party taking deposition", what := "promptly serve copy of transcript and exhibits on parties", refs := [⟨UsLaw.Cfr.T37.«s2.125», "c", some 2⟩], quote := "shall promptly serve a copy of the" },
+        { kind := .permission, who := "party", what := "make discovery deposition of record under § 2.120(k)", cond := ["deposition is a discovery deposition"], refs := [⟨UsLaw.Cfr.T37.«s2.120», "k", some 29⟩], quote := "may be made of record as provided" },
+        { kind := .duty, who := "party", what := "promptly file original testimonial transcript and exhibits with Board", cond := ["deposition is a testimonial deposition"], quote := "shall be filed promptly with the Trademark" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.124», "g", some 12⟩, rules := [{ kind := .effect, who := "Trademark Trial and Appeal Board", what := "may consider objections to questions and answers at final hearing", quote := "may be considered at final hearing" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s2_125 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.125», "a", some 0⟩, rules := [{ kind := .duty, who := "party", what := "serve declaration or affidavit with exhibits on each adverse party", refs := [⟨UsLaw.Cfr.T37.«s2.123», "", none⟩], quote := "shall be served on each adverse party" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.125», "b", some 1⟩, rules := [{ kind := .duty, who := "party taking testimony", what := "serve transcript of testimony deposition within thirty days", when := "within thirty days after completion", refs := [⟨UsLaw.Cfr.T37.«s2.123», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.124», "", none⟩], quote := "shall be served on each adverse party" },
+        { kind := .right, who := "adverse party", what := "move Board to reset testimony or briefing periods", cond := ["transcript not served within thirty days"], quote := "may have remedy by way of a" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "strike deposition, enter default judgment, or take appropriate action", cond := ["deposing party fails to obey order"], quote := "Board, in its discretion, may strike" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.125», "c", some 2⟩, rules := [{ kind := .duty, who := "party taking testimony", what := "correct transcript errors on notice and serve corrected transcript", refs := [⟨UsLaw.Cfr.T37.«s2.125», "d", some 3⟩], quote := "is responsible for having all typographical errors" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.125», "d", some 3⟩, rules := [{ kind := .duty, who := "party", what := "file one certified transcript and exhibits with Board", quote := "One certified transcript and exhibits shall be" },
+        { kind := .duty, who := "party", what := "serve notice of filing on adverse party and Board", quote := "Notice of such filing shall be served" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.125», "e", some 4⟩, rules := [{ kind := .duty, who := "transcript", what := "comply with § 2.123(g) arrangement, indexing and form", refs := [⟨UsLaw.Cfr.T37.«s2.123», "g", some 22⟩], quote := "Each transcript shall comply with § 2.123(g)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.125», "f", some 5⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "order confidential matter filed under seal upon motion", refs := [⟨UsLaw.Cfr.T37.«s2.27», "e", some 4⟩], quote := "Board may order that any part of" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "impose sanctions authorized by § 2.120(h)", refs := [⟨UsLaw.Cfr.T37.«s2.120», "h", some 19⟩], quote := "Board may impose any of the sanctions" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s2_126 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.126»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.126», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "submit filings to Trademark Trial and Appeal Board via ESTTA", quote := "Submissions must be made to the Trademark" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.126», "a/1", some 1⟩, rules := [{ kind := .duty, who := "person", what := "format electronic text in at least 11-point type and double-spaced", quote := "Text in an electronic submission must be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.126», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person", what := "file exhibits electronically as legible attachments", quote := "Exhibits pertaining to an electronic submission must" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.126», "b", some 3⟩, rules := [{ kind := .permission, who := "person", what := "file submissions in paper form", cond := ["ESTTA unavailable or extraordinary circumstances present"], refs := [⟨UsLaw.Cfr.T37.«s2.101», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.102», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.106», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.111», "c/2", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.114», "b/1", some 4⟩], quote := "submissions may be filed in paper form" },
+        { kind := .duty, who := "person", what := "include written explanation in paper submissions", exc := ["excepted paper filings"], refs := [⟨UsLaw.Cfr.T37.«s2.101», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.102», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.106», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.111», "c/2", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.114», "b/1", some 4⟩], quote := "must include a written explanation of such" },
+        { kind := .effect, who := "paper submission", what := "will not be considered if failing required showing", quote := "will not be considered" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.126», "b/1", some 4⟩, rules := [{ kind := .duty, who := "paper submission", what := "be printed in at least 11-point double-spaced single-sided", quote := "must be printed in at least 11-point" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.126», "b/2", some 5⟩, rules := [{ kind := .duty, who := "paper submission", what := "measure 8-8.5 by 11-11.69 inches without extending tabs", quote := "must be 8 to 8.5 inches" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.126», "b/3", some 6⟩, rules := [{ kind := .duty, who := "divider", what := "have no extruding tabs and match submission paper", cond := ["paper submission contains dividers"], quote := "dividers must not have any extruding tabs" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.126», "b/4", some 7⟩, rules := [{ kind := .prohibition, who := "paper submission", what := "must not be stapled or bound", quote := "must not be stapled or bound" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.126», "b/5", some 8⟩, rules := [{ kind := .duty, who := "paper submission", what := "have numbered pages and identified exhibits under § 2.123(g)(2)", refs := [⟨UsLaw.Cfr.T37.«s2.123», "g/2", some 24⟩], quote := "All pages of a paper submission must" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.126», "b/6", some 9⟩, rules := [{ kind := .duty, who := "exhibit", what := "be filed on paper complying with paper submission requirements", quote := "Exhibits pertaining to a paper submission must" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.126», "c", some 10⟩, rules := [{ kind := .duty, who := "person", what := "submit confidential filings via ESTTA Confidential selection or paper cover", refs := [⟨UsLaw.Cfr.T37.«s2.125», "f", some 5⟩], quote := "must be submitted using the “Confidential” selection" },
+        { kind := .duty, who := "person", what := "mark submission and cover confidential with case number and parties", quote := "Both the submission and its cover must" },
+        { kind := .duty, who := "person", what := "submit public redacted copy concurrently", quote := "copy of the submission for public viewing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s2_127 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.127»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.127», "a", some 0⟩, rules := [{ kind := .duty, who := "motion", what := "be written and meet § 2.126 requirements with grounds and brief", refs := [⟨UsLaw.Cfr.T37.«s2.126», "", none⟩], quote := "Every motion must be submitted in written" },
+        { kind := .duty, who := "responding party", what := "file response brief within twenty days", exc := ["Board specifies otherwise", "extension granted", "paragraph (e)(1) applies"], when := "within twenty days from motion service", refs := [⟨UsLaw.Cfr.T37.«s2.127», "e/1", some 5⟩], quote := "brief in response to a motion shall" },
+        { kind := .duty, who := "moving party", what := "file reply brief within twenty days from response brief service", exc := ["paragraph (e)(1) applies"], when := "within twenty days from response service", refs := [⟨UsLaw.Cfr.T37.«s2.127», "e/1", some 5⟩], quote := "reply brief, if filed, shall be" },
+        { kind := .effect, who := "Trademark Trial and Appeal Board", what := "will not extend or reopen time for reply brief", quote := "time for filing a reply brief will" },
+        { kind := .duty, who := "brief", what := "not exceed twenty-five pages for motion or response brief", quote := "Neither the brief in support of a" },
+        { kind := .duty, who := "reply brief", what := "not exceed ten pages", amt := "10 pages", quote := "reply brief shall not exceed ten pages" },
+        { kind := .effect, who := "exhibits", what := "not counted as part of brief length", quote := "Exhibits submitted in support of or in" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "treat motion as conceded if no response brief filed", quote := "Board may treat the motion as conceded" },
+        { kind := .prohibition, who := "Trademark Trial and Appeal Board", what := "hold oral hearing on motion", exc := ["ordered by Board"], quote := "oral hearing will not be held on" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.127», "b", some 1⟩, rules := [{ kind := .duty, who := "party", what := "file request for reconsideration of motion order within one month", when := "within one month from date thereof", quote := "Any request for reconsideration or modification of" },
+        { kind := .duty, who := "responding party", what := "file response brief within twenty days from request service", when := "within twenty days from request service", quote := "brief in response must be filed within" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.127», "c", some 2⟩, rules := [{ kind := .power, who := "single Administrative Trademark Judge, Interlocutory Attorney, Paralegal, or ESTTA", what := "act on interlocutory and non-dispositive matters", quote := "may be acted upon by a single" },
+        { kind := .effect, who := "order entitled “By the Trademark Trial and Appeal Board”", what := "has legal effect of order by three-judge panel", quote := "have the same legal effect as orders" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.127», "d", some 3⟩, rules := [{ kind := .effect, who := "proceeding", what := "suspended as to non-germane matters upon timely potentially dispositive motion", quote := "case is suspended by the Trademark Trial" },
+        { kind := .duty, who := "party", what := "refrain from filing papers not germane to suspended motion", exc := ["specified in Board order"], quote := "no party should file any paper which" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.127», "e/1", some 5⟩, rules := [{ kind := .prohibition, who := "party", what := "file summary judgment motion before making initial disclosures", exc := ["asserting preclusion or lack of Board jurisdiction"], quote := "party may not file a motion for" },
+        { kind := .duty, who := "party", what := "file summary judgment motion before pretrial disclosure deadline", quote := "must be filed before the day of" },
+        { kind := .duty, who := "party", what := "file Rule 56(d) motion within thirty days from summary judgment service", when := "within thirty days from service date", quote := "motion under Rule 56(d) of the" },
+        { kind := .effect, who := "Trademark Trial and Appeal Board", what := "will not extend or reopen time for Rule 56(d) motion", quote := "time for filing a motion under Rule" },
+        { kind := .duty, who := "party", what := "file summary judgment response brief within thirty days", exc := ["Rule 56(d) motion filed", "extension granted"], when := "within thirty days from service date", quote := "brief in response to the motion for" },
+        { kind := .duty, who := "party", what := "file summary judgment reply brief within twenty days", when := "within twenty days from response service", quote := "reply brief, if filed, shall be" },
+        { kind := .effect, who := "Trademark Trial and Appeal Board", what := "will not extend or reopen reply brief deadline", quote := "time for filing a reply brief will not be extended" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.127», "e/2", some 6⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "consider listed materials provided with summary judgment brief", quote := "Board will consider any of the following" },
+        { kind := .permission, who := "parties", what := "stipulate that summary judgment materials be considered trial evidence", cond := ["summary judgment motion is denied"], quote := "parties may stipulate that the materials" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.127», "f", some 7⟩, rules := [{ kind := .prohibition, who := "Trademark Trial and Appeal Board", what := "hold person in contempt or award attorneys' fees or expenses", quote := "Board will not hold any person in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7] }
+
+noncomputable def c_s2_128 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.128»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.128», "a/1", some 1⟩, rules := [{ kind := .duty, who := "plaintiff", what := "file brief not later than sixty days after rebuttal testimony close", when := "not later than sixty days after close", quote := "brief of the party in the position" },
+        { kind := .duty, who := "defendant", what := "file brief not later than thirty days after plaintiff's brief", when := "not later than thirty days after due", quote := "brief of the party in the position of defendant" },
+        { kind := .duty, who := "plaintiff", what := "file reply brief not later than fifteen days after defendant's brief", when := "not later than fifteen days after due", quote := "reply brief by the party in the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.128», "a/2", some 2⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "set brief due dates in multi-party, consolidated, or counterclaim cases", quote := "Board will set the due dates for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.128», "a/3", some 3⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "issue order to show cause if plaintiff fails to file main brief", quote := "order may be issued allowing plaintiff until" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "enter judgment against plaintiff", cond := ["plaintiff fails to respond or loses interest"], quote := "judgment may be entered against plaintiff" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "enter judgment against plaintiff for failure to submit evidence", cond := ["good cause shown without record evidence or reopened period"], quote := "judgment may be entered against plaintiff for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.128», "b", some 4⟩, rules := [{ kind := .duty, who := "brief", what := "meet § 2.126 requirements and contain alphabetical index of cited cases", refs := [⟨UsLaw.Cfr.T37.«s2.126», "", none⟩], quote := "Briefs must be submitted in written form" },
+        { kind := .duty, who := "main brief", what := "not exceed fifty-five pages in length in its entirety", exc := ["prior Board leave granted"], amt := "55 pages", quote := "main brief on the case shall not" },
+        { kind := .duty, who := "reply brief", what := "not exceed twenty-five pages in its entirety", exc := ["prior Board leave granted"], amt := "25 pages", quote := "reply brief shall not exceed twenty-five" },
+        { kind := .permission, who := "party", what := "raise evidentiary objections in appendix or separate statement", quote := "Evidentiary objections that may properly be" },
+        { kind := .effect, who := "evidentiary objections appendix", what := "not included within page limit", quote := "appendix or separate statement is not included" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "refuse to consider briefs exceeding page limits or with improper attachments", quote := "may not be considered by the Board" }] }],
+    worded := [some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2_129 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.129»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.129», "a", some 0⟩, rules := [{ kind := .duty, who := "party", what := "request final oral argument by separate notice within ten days", when := "not later than ten days after reply", quote := "party shall request such argument by a" },
+        { kind := .duty, who := "Trademark Trial and Appeal Board", what := "hear oral arguments by at least three statutory members", quote := "Oral arguments will be heard by at" },
+        { kind := .right, who := "party", what := "be heard at oral argument", cond := ["party appears at specified time"], quote := "that party will be heard" },
+        { kind := .permission, who := "person", what := "attend oral argument in person or remotely", quote := "Parties and members of the Board may" },
+        { kind := .effect, who := "oral argument", what := "limited to thirty minutes for each party in inter partes case", exc := ["otherwise permitted"], amt := "30 minutes", quote := "limited to thirty minutes for each party" },
+        { kind := .permission, who := "plaintiff", what := "reserve part of oral argument time for rebuttal", quote := "plaintiff may reserve part of the time" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.129», "b", some 1⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "reset date or time of hearing", quote := "date or time of a hearing may" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "deny request to reset hearing date", cond := ["lack of good cause or multiple requests"], quote := "Board may, however, deny a request" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.129», "c", some 2⟩, rules := [{ kind := .duty, who := "party", what := "file rehearing or reconsideration request within one month", when := "within one month from decision date", quote := "Any request for rehearing or reconsideration or" },
+        { kind := .duty, who := "party", what := "file response brief within twenty days from request service", when := "within twenty days from service date", quote := "brief in response must be filed within" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "extend rehearing request and response times on motion", quote := "times specified may be extended by order" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.129», "d", some 3⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "enter judgment subject to establishment of constructive use", cond := ["party cannot prevail without constructive use"], refs := [⟨UsLaw.Usc.T15.«s1051», "b", some 15⟩, ⟨UsLaw.Usc.T15.«s1057», "c", some 2⟩], quote := "Board will enter a judgment in favor" },
+        { kind := .effect, who := "time for appeal or civil action", what := "runs from date of entry of judgment", refs := [⟨UsLaw.Usc.T15.«s1071», "", none⟩], quote := "shall run from the date of the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2_130 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.130»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.130», "", none⟩, rules := [{ kind := .duty, who := "trademark examining attorney", what := "request remand of application if mark appears unregistrable", cond := ["inter partes proceeding pending", "facts appear"], refs := [⟨UsLaw.Usc.T15.«s1051», "", none⟩, ⟨UsLaw.Usc.T15.«s1126», "", none⟩], quote := "examining attorney should request that the Board" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "suspend proceeding and remand application for ex parte determination", quote := "Board may suspend the proceeding and remand" },
+        { kind := .duty, who := "Trademark Trial and Appeal Board", what := "furnish copy of examining attorney's final action to parties", quote := "final action will be furnished to" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "consider application for further inter partes action", quote := "Board will consider the application for such" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_131 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.131»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.131», "", none⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "remand application for reexamination if unpleaded facts show unregistrability", refs := [⟨UsLaw.Usc.T15.«s1051», "", none⟩, ⟨UsLaw.Usc.T15.«s1126», "", none⟩], quote := "may remand the application to the trademark" },
+        { kind := .duty, who := "trademark examining attorney", what := "reexamine application upon remand in light of referenced matter", quote := "trademark examining attorney shall reexamine the" },
+        { kind := .right, who := "applicant", what := "appeal final refusal of registration under §§ 2.141 and 2.142", refs := [⟨UsLaw.Cfr.T37.«s2.141», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.142», "", none⟩], quote := "an appeal may be taken as provided" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_132 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.132»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.132», "a", some 0⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "grant judgment for the defendant", cond := ["plaintiff time for taking testimony expired", "plaintiff took no testimony or evidence"], quote := "the Board may grant judgment for" },
+        { kind := .permission, who := "defendant party", what := "move for dismissal for failure of plaintiff to prosecute", quote := "move for dismissal on the ground" },
+        { kind := .procedure, who := "plaintiff party", what := "show cause why judgment should not be rendered dismissing case", when := "within twenty days of service", quote := "shall have twenty days from the" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "render judgment against plaintiff party", exc := ["showing of excusable neglect"], quote := "judgment may be rendered against the" },
+        { kind := .duty, who := "Trademark Trial and Appeal Board", what := "reset testimony periods for defendant and rebuttal", cond := ["motion to dismiss is denied"], quote := "testimony periods will be reset for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.132», "b", some 1⟩, rules := [{ kind := .permission, who := "defendant party", what := "move for dismissal for no right to relief", cond := ["plaintiff offered only Office records of status and title"], quote := "move for dismissal on the ground" },
+        { kind := .procedure, who := "plaintiff party", what := "file brief in response to dismissal motion", when := "within twenty days of service", quote := "shall have twenty days from the" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "render judgment against plaintiff or decline until all testimony periods pass", quote := "may render judgment against the party" },
+        { kind := .duty, who := "Trademark Trial and Appeal Board", what := "reset testimony periods for defendant and rebuttal", cond := ["judgment is not rendered on motion"], quote := "testimony periods will be reset for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.132», "c", some 2⟩, rules := [{ kind := .procedure, who := "moving party", what := "file motion under paragraph (a) or (b) before testimony period opens", refs := [⟨UsLaw.Cfr.T37.«s2.132», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.132», "b", some 1⟩], quote := "must be filed before the opening" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "grant paragraph (a) motion filed after opening of testimony period", refs := [⟨UsLaw.Cfr.T37.«s2.132», "a", some 0⟩], quote := "may in its discretion grant a" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2_133 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.133»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.133», "a", some 0⟩, rules := [{ kind := .prohibition, who := "applicant or registrant", what := "amend application or amend or disclaim registration subject to proceeding", exc := ["consent of other parties and Board approval", "or motion granted by Board"], quote := "may not be amended in substance" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.133», "b", some 1⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "allow party time to file motion to amend to conform", cond := ["party not entitled to registration without restriction"], quote := "Board will allow the party time" },
+        { kind := .effect, who := "Trademark Trial and Appeal Board", what := "enter judgment against party", cond := ["party fails to file conforming amendment motion"], quote := "failing which judgment will be entered" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.133», "c", some 2⟩, rules := [{ kind := .procedure, who := "Trademark Trial and Appeal Board", what := "consider geographic limitations only in concurrent use registration proceeding", quote := "considered and determined by the Trademark" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.133», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Trademark Trial and Appeal Board", what := "restrict pleaded registration without counterclaim to cancel", exc := ["registration subject of another proceeding between parties"], quote := "pleaded registration will not be restricted" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2_134 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.134»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.134», "a", some 0⟩, rules := [{ kind := .effect, who := "respondent", what := "have judgment entered against respondent", cond := ["respondent applies to cancel registration without adverse consent"], quote := "judgment shall be entered against the" },
+        { kind := .permission, who := "adverse party representative", what := "sign written consent for adverse party", quote := "written consent of an adverse party" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.134», "b", some 1⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "issue order allowing respondent time to show cause", cond := ["respondent permitted registration to be cancelled or expired"], quote := "an order may be issued allowing" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "enter judgment against respondent", exc := ["showing of good and sufficient cause"], refs := [⟨UsLaw.Cfr.T37.«s2.134», "a", some 0⟩], quote := "judgment may be entered against respondent" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2_135 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.135»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.135», "", none⟩, rules := [{ kind := .effect, who := "applicant", what := "have judgment entered against applicant", cond := ["applicant abandons application or mark without adverse consent"], quote := "judgment shall be entered against the" },
+        { kind := .permission, who := "adverse party representative", what := "sign written consent for adverse party", quote := "written consent of an adverse party" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_136 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.136»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.136», "", none⟩, rules := [{ kind := .duty, who := "Trademark Trial and Appeal Board", what := "terminate proceeding", when := "appeal time expired or appeal affirmed", quote := "proceeding will be terminated by the" },
+        { kind := .effect, who := "subject application or registration", what := "return to pre-proceeding status or remain unaffected", cond := ["judgment is not adverse to applicant/registrant"], quote := "subject application returns to the status" },
+        { kind := .effect, who := "subject application or registration", what := "stand refused or be cancelled without further action", cond := ["judgment is adverse to applicant/registrant"], quote := "application stands refused or the registration" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_141 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.141»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.141», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "appeal final refusal of application to Board", refs := [⟨UsLaw.Cfr.T37.«s2.142», "a/1", some 1⟩], quote := "applicant may appeal to the Trademark" },
+        { kind := .effect, who := "applicant", what := "consider second refusal on same grounds as final for appeal", quote := "second refusal on the same grounds" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.141», "b", some 1⟩, rules := [{ kind := .permission, who := "registrant", what := "appeal final Office action in expungement/reexamination to Board", refs := [⟨UsLaw.Cfr.T37.«s2.93», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.142», "a/2", some 2⟩], quote := "registrant may appeal to the Trademark" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.141», "c", some 2⟩, rules := [{ kind := .duty, who := "appellant", what := "pay prescribed appeal fee for each class appealed", quote := "applicant or registrant must pay an" },
+        { kind := .effect, who := "application or proceeding", what := "be abandoned or terminated", cond := ["appeal fee not paid for at least one class"], quote := "application will be abandoned or, when" },
+        { kind := .duty, who := "appellant", what := "specify classes appealed", cond := ["fee submitted for fewer than all classes"], quote := "applicant or registrant must specify the" },
+        { kind := .duty, who := "Trademark Trial and Appeal Board", what := "issue written notice setting time to pay or specify classes", cond := ["fee covers some but not all classes unspecified"], quote := "Board will issue a written notice" },
+        { kind := .duty, who := "Trademark Trial and Appeal Board", what := "apply fees to classes in ascending order", cond := ["fee or specification not submitted within set time"], quote := "Board will apply the fee(s) to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2_142 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.142»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "appellant", what := "file appeal from final refusal within time under § 2.62(a)", refs := [⟨UsLaw.Cfr.T37.«s2.62», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.141», "a", some 0⟩], quote := "must be filed within the time" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "appellant", what := "file appeal from expungement/reexamination within three months of final action", when := "within three months from issue date", refs := [⟨UsLaw.Cfr.T37.«s2.141», "b", some 1⟩], quote := "must be filed within three months" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "appellant", what := "take appeal by filing notice of appeal and paying fee", refs := [⟨UsLaw.Cfr.T37.«s2.126», "", none⟩], quote := "An appeal is taken by filing" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "appellant", what := "file brief within sixty days from date of appeal", when := "within sixty days from appeal date", quote := "brief of appellant shall be filed" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "dismiss appeal", cond := ["appellant brief not timely filed"], quote := "the appeal may be dismissed" },
+        { kind := .duty, who := "examining attorney", what := "file answer brief and send copy to appellant", when := "within sixty days after appellant brief sent", quote := "examining attorney shall, within sixty days" },
+        { kind := .permission, who := "appellant", what := "file reply brief within twenty days of mailing of answer", when := "within twenty days from date of mailing", quote := "appellant may file a reply brief" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "appellant and examining attorney", what := "meet § 2.126 brief requirements and length limits", refs := [⟨UsLaw.Cfr.T37.«s2.126», "", none⟩], quote := "Briefs must meet the requirements prescribed" },
+        { kind := .prohibition, who := "appellant and examining attorney", what := "file brief exceeding twenty-five pages", exc := ["prior leave of Board"], quote := "shall not exceed twenty-five pages in" },
+        { kind := .prohibition, who := "appellant", what := "file reply brief exceeding ten pages", quote := "shall not exceed ten pages in" },
+        { kind := .prohibition, who := "appellant and examining attorney", what := "file further briefs", exc := ["authorized by Board"], quote := "no further briefs are permitted" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "b/3", some 7⟩, rules := [{ kind := .procedure, who := "appellant and examining attorney", what := "cite evidence by date, paper name, and electronic page number", quote := "Citation to evidence in briefs should" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "c", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with unappealed requirements prior to filing appeal", when := "prior to filing of an appeal", quote := "not the subject of appeal shall" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "d", some 9⟩, rules := [{ kind := .procedure, who := "appellant and examining attorney", what := "complete record prior to appeal and not file evidence after", quote := "Evidence should not be filed with" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "d/1", some 10⟩, rules := [{ kind := .procedure, who := "appellant or examining attorney", what := "request Board suspend appeal and remand application for additional evidence", scope := "refusal to register appeal", quote := "should submit a request to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "d/2", some 11⟩, rules := [{ kind := .prohibition, who := "appellant or examining attorney", what := "include additional evidence after appeal is filed", scope := "expungement or reexamination appeal", quote := "no additional evidence may be included" },
+        { kind := .prohibition, who := "Trademark Trial and Appeal Board", what := "remand for further examination", scope := "expungement or reexamination appeal", quote := "Board may not remand for further" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "e/1", some 13⟩, rules := [{ kind := .procedure, who := "appellant", what := "request oral hearing by separate notice", when := "within ten days after reply brief due", quote := "request should be made by a" },
+        { kind := .duty, who := "Trademark Trial and Appeal Board", what := "hear oral argument by at least three members", quote := "Oral argument will be heard by" },
+        { kind := .permission, who := "hearing participants", what := "attend oral argument in person or remotely at Board discretion", quote := "may attend in person or, at" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "e/2", some 14⟩, rules := [{ kind := .duty, who := "examining attorney", what := "present oral argument", cond := ["appellant requests oral argument"], quote := "shall present an oral argument" },
+        { kind := .effect, who := "Trademark Trial and Appeal Board", what := "decide appeal on record and briefs", cond := ["no oral hearing requested"], quote := "appeal will be decided on the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "e/3", some 15⟩, rules := [{ kind := .effect, who := "appellant and examining attorney", what := "limit oral argument to twenty and ten minutes respectively", amt := "20 min appellant, 10 min examiner", quote := "Oral argument will be limited to" },
+        { kind := .permission, who := "appellant", what := "reserve oral argument time for rebuttal", quote := "may reserve part of the time" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "f/1", some 17⟩, rules := [{ kind := .power, who := "Trademark Trial and Appeal Board", what := "suspend appeal and remand application to examining attorney", cond := ["issue not previously raised may render mark unregistrable"], quote := "Board may suspend the appeal and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "f/2", some 18⟩, rules := [{ kind := .duty, who := "examining attorney", what := "return application to Board with written statement", cond := ["further examination yields no additional refusal ground"], quote := "examining attorney shall promptly return the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "f/3", some 19⟩, rules := [{ kind := .procedure, who := "examining attorney and appellant", what := "proceed under §§ 2.61, 2.62, and 2.63", cond := ["further examination results in additional refusal ground"], refs := [⟨UsLaw.Cfr.T37.«s2.61», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.62», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.63», "", none⟩], quote := "examining attorney and appellant shall proceed" },
+        { kind := .duty, who := "examining attorney", what := "return application to Board after final refusal", quote := "examining attorney shall return the application" },
+        { kind := .duty, who := "Trademark Trial and Appeal Board", what := "order appellant sixty days to file supplemental brief", quote := "Board, which shall thereupon issue an" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "dismiss appeal", cond := ["supplemental brief not timely filed"], quote := "appeal may be dismissed" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "f/4", some 20⟩, rules := [{ kind := .duty, who := "examining attorney", what := "file and serve answering brief to supplemental brief within sixty days", when := "within sixty days after supplemental brief", quote := "examining attorney shall, within sixty days" },
+        { kind := .permission, who := "appellant", what := "file reply brief within twenty days of mailing of answer", when := "within twenty days from date of mailing", quote := "appellant may file a reply brief" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "f/5", some 21⟩, rules := [{ kind := .procedure, who := "appellant", what := "obtain oral hearing on additional ground", refs := [⟨UsLaw.Cfr.T37.«s2.142», "e", some 12⟩], quote := "oral hearing will be set and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "f/6", some 22⟩, rules := [{ kind := .permission, who := "examining attorney", what := "request Board suspend appeal and remand application for unaddressed issue", quote := "examining attorney may, by written request" },
+        { kind := .procedure, who := "examining attorney and appellant", what := "proceed under §§ 2.61, 2.62, and 2.63 on grant of request", refs := [⟨UsLaw.Cfr.T37.«s2.61», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.62», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.63», "", none⟩], quote := "examining attorney and appellant shall proceed" },
+        { kind := .duty, who := "examining attorney", what := "return application to Board after ground withdrawn or made final", quote := "examining attorney shall return the application" },
+        { kind := .duty, who := "Trademark Trial and Appeal Board", what := "resume appeal proceedings and take appropriate action", quote := "Board, which shall resume proceedings in" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.142», "g", some 23⟩, rules := [{ kind := .prohibition, who := "Trademark Trial and Appeal Board", what := "reopen application decided on appeal", exc := ["disclaimer entry under section 6", "or Director order"], quote := "will not be reopened except for" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s2_144 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.144»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.144», "", none⟩, rules := [{ kind := .procedure, who := "appellant", what := "file request for rehearing, reconsideration, or modification", when := "within one month from decision date", quote := "must be filed within one month" },
+        { kind := .power, who := "Trademark Trial and Appeal Board", what := "extend time for rehearing request", cond := ["showing of sufficient cause"], quote := "time may be extended by the" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_145 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.145»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "a/1", some 1⟩, rules := [{ kind := .permission, who := "dissatisfied party or registrant", what := "appeal to the Federal Circuit", refs := [⟨UsLaw.Cfr.T37.«s2.145», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.145», "a/3", some 6⟩, ⟨UsLaw.Cfr.T37.«s2.165», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.184», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.40», "", none⟩], quote := "may appeal to the United States" },
+        { kind := .procedure, who := "appellant", what := "make any reconsideration request before filing notice of appeal", quote := "must be made before filing a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "a/2/i", some 3⟩, rules := [{ kind := .procedure, who := "appellant", what := "file notice of appeal with Director by email or designated mail", refs := [⟨UsLaw.Cfr.T37.«s2.145», "a/2", some 2⟩], quote := "File the notice of appeal with" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "a/2/ii", some 4⟩, rules := [{ kind := .procedure, who := "appellant", what := "file copy of notice of appeal with TTAB via ESTTA", refs := [⟨UsLaw.Cfr.T37.«s2.145», "a/2", some 2⟩], quote := "File a copy of the notice" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "a/2/iii", some 5⟩, rules := [{ kind := .procedure, who := "appellant", what := "comply with Federal Rules of Appellate Procedure and Circuit rules", refs := [⟨UsLaw.Cfr.T37.«s2.145», "a/2", some 2⟩], quote := "Comply with the requirements of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "a/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "a/3/i", some 7⟩, rules := [{ kind := .procedure, who := "notice of appeal", what := "specify parties and designate decision appealed from", refs := [⟨UsLaw.Cfr.T37.«s2.145», "a/3", some 6⟩], quote := "shall specify the party or parties" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "a/3/ii", some 8⟩, rules := [{ kind := .procedure, who := "appellant", what := "serve notice of appeal as provided in section 2.119", scope := "inter partes proceedings", refs := [⟨UsLaw.Cfr.T37.«s2.119», "", none⟩], quote := "notice of appeal must be served" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "b/1", some 10⟩, rules := [{ kind := .effect, who := "applicant or registrant in ex parte case", what := "waives right to proceed under section 21(b) of Act", when := "takes appeal to Federal Circuit", quote := "waives any right to proceed under" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "b/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "b/2/i", some 12⟩, rules := [{ kind := .procedure, who := "adverse party", what := "file notice of election with Director by email or mail", cond := ["elects section 21(b) review"], refs := [⟨UsLaw.Cfr.T37.«s2.145», "b/2", some 11⟩], quote := "File a notice of election with" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "b/2/ii", some 13⟩, rules := [{ kind := .procedure, who := "adverse party", what := "file copy of notice of election with TTAB via ESTTA", cond := ["elects section 21(b) review"], refs := [⟨UsLaw.Cfr.T37.«s2.145», "b/2", some 11⟩], quote := "File a copy of the notice" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "b/2/iii", some 14⟩, rules := [{ kind := .procedure, who := "adverse party", what := "serve notice of election as provided in section 2.119", cond := ["elects section 21(b) review"], refs := [⟨UsLaw.Cfr.T37.«s2.119», "", none⟩], quote := "Serve the notice of election as" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "c/1", some 16⟩, rules := [{ kind := .right, who := "qualified person", what := "have remedy by civil action under section 21(b)", exc := ["registrant subject to expungement or reexamination"], refs := [⟨UsLaw.Cfr.T37.«s2.145», "a", some 0⟩], quote := "may have remedy by civil action" },
+        { kind := .procedure, who := "plaintiff", what := "make any reconsideration request before filing civil action", quote := "must be made before filing a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "c/2", some 17⟩, rules := [{ kind := .procedure, who := "applicant or registrant", what := "serve summons and complaint pursuant to FRCP 4(i) and section 104.2", scope := "ex parte cases", refs := [⟨UsLaw.Cfr.T37.«s104.2», "", none⟩], quote := "must serve the summons and complaint" },
+        { kind := .procedure, who := "applicant or registrant", what := "file copy of complaint with TTAB via ESTTA", scope := "ex parte cases", quote := "copy of the complaint must also" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "c/3", some 18⟩, rules := [{ kind := .procedure, who := "initiating party", what := "file action notice with TTAB via ESTTA within five business days", when := "within 5 business days after filing complaint", scope := "inter partes cases", quote := "must file notice thereof with the" },
+        { kind := .permission, who := "TTAB", what := "terminate proceeding upon failure to file required notice", cond := ["failure to file required notice"], scope := "inter partes cases", quote := "can result in termination of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "d", some 19⟩, rules := [{ kind := .procedure, who := "appellant", what := "file notice of appeal with Director within 63 days", when := "within 63 days from final decision date", quote := "must be filed with the Director" },
+        { kind := .procedure, who := "cross-appellant", what := "file notice of cross-appeal within specified deadline", when := "14 days after service or 63 days from decision", scope := "inter partes cases", quote := "time for filing a notice of" },
+        { kind := .procedure, who := "electing party or plaintiff", what := "observe statutory deadlines for notice of election and civil action", quote := "governed by section 21(a)(1) of the" },
+        { kind := .procedure, who := "plaintiff", what := "commence civil action within 63 days after final decision", when := "within 63 days after final decision date", quote := "must be commenced no later than" },
+        { kind := .procedure, who := "cross-action plaintiff", what := "file cross-action within specified deadline", when := "14 days after service or 63 days from decision", scope := "inter partes cases", quote := "time for filing a cross-action expires" },
+        { kind := .effect, who := "appeal or civil action period", what := "expires no later than 63 days after action on rehearing", cond := ["timely request for rehearing or reconsideration filed"], refs := [⟨UsLaw.Cfr.T37.«s2.127», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.129», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.144», "", none⟩], quote := "shall expire no later than sixty-three" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "d/4/ii", some 25⟩, rules := [{ kind := .effect, who := "day counts", what := "are calendar days", quote := "specified in this section in days" },
+        { kind := .effect, who := "deadline", what := "extends to next non-holiday business day when ending on weekend/holiday", cond := ["last day falls on weekend or holiday"], refs := [⟨UsLaw.Cfr.T37.«s2.196», "", none⟩], quote := "time is extended to the next" },
+        { kind := .power, who := "Director or designee", what := "extend time for appeal or civil action upon written request", refs := [⟨UsLaw.Cfr.T37.«s2.145», "e/1/i", some 28⟩, ⟨UsLaw.Cfr.T37.«s2.145», "e/1/ii", some 29⟩], quote := "may extend the time for filing" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "e/1/i", some 28⟩, rules := [{ kind := .procedure, who := "requester", what := "request extension before period expires upon showing good cause", quote := "Requested before the expiration of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.145», "e/1/ii", some 29⟩, rules := [{ kind := .procedure, who := "requester", what := "request extension after period expires upon showing excusable neglect", quote := "Requested after the expiration of the" },
+        { kind := .procedure, who := "requester", what := "file extension request with Director by email or designated mail", quote := "request must be filed with the" },
+        { kind := .procedure, who := "requester", what := "file copy of extension request with TTAB via ESTTA", quote := "copy of the request should also" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 25, some 28, some 29] }
+
+noncomputable def c_s2_146 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.146»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "a/1", some 1⟩, rules := [{ kind := .permission, who := "party", what := "petition Director from repeated or final examiner requirement", cond := ["permitted by section 2.63(a) and (b)"], refs := [⟨UsLaw.Cfr.T37.«s2.146», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.63», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.63», "b", some 3⟩], quote := "From any repeated or final formal" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "a/2", some 2⟩, rules := [{ kind := .permission, who := "party", what := "petition Director where specified by statute or regulations", refs := [⟨UsLaw.Cfr.T37.«s2.146», "a", some 0⟩], quote := "specifies that the matter is to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "a/3", some 3⟩, rules := [{ kind := .permission, who := "party", what := "petition Director to invoke supervisory authority", refs := [⟨UsLaw.Cfr.T37.«s2.146», "a", some 0⟩], quote := "invoke the supervisory authority of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "a/4", some 4⟩, rules := [{ kind := .permission, who := "party", what := "petition Director in case not specifically provided for by regulations", refs := [⟨UsLaw.Cfr.T37.«s2.146», "a", some 0⟩], quote := "not specifically defined and provided for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "a/5", some 5⟩, rules := [{ kind := .permission, who := "party", what := "petition Director to request suspension or waiver of rules", cond := ["extraordinary situation", "justice requires", "no other party injured"], refs := [⟨UsLaw.Cfr.T37.«s2.146», "a", some 0⟩], quote := "request a suspension or waiver of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "b", some 6⟩, rules := [{ kind := .prohibition, who := "petitioner", what := "raise questions of substance from ex parte prosecution or expungement/reexamination", quote := "are not appropriate subject matter for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "c/1", some 8⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include facts, points, relief requested, and fee in petition", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "Every petition to the Director shall" },
+        { kind := .procedure, who := "petitioner", what := "sign petition pursuant to section 2.193(e)(5)", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e/5", some 18⟩], quote := "petition must be signed by the" },
+        { kind := .procedure, who := "petitioner", what := "submit proof by verified statements when facts must be proved", quote := "submit proof in the form of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "c/2", some 9⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include response to Office action or appeal with petition", refs := [⟨UsLaw.Cfr.T37.«s2.193», "", none⟩], quote := "must include a response to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "d/1", some 11⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file petition within two months after issue date or receipt", exc := ["different deadline specified elsewhere"], when := "within 2 months after action/receipt", refs := [⟨UsLaw.Cfr.T37.«s2.146», "d", some 10⟩], quote := "Two months after the issue date" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "d/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "d/2/i", some 13⟩, rules := [{ kind := .procedure, who := "applicant", what := "file petition within 2 months of knowledge and 6 of abandonment", when := "within 2 months knowledge and 6 months record", refs := [⟨UsLaw.Cfr.T37.«s2.146», "d/2", some 12⟩, ⟨UsLaw.Cfr.T37.«s2.20», "", none⟩], quote := "Two months of actual knowledge of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "d/2/ii", some 14⟩, rules := [{ kind := .procedure, who := "registrant", what := "file petition within 2 months of knowledge and 6 of cancellation", when := "within 2 months knowledge and 6 months record", refs := [⟨UsLaw.Cfr.T37.«s2.146», "d/2", some 12⟩, ⟨UsLaw.Cfr.T37.«s2.20», "", none⟩], quote := "two months after the date of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "d/2/iii", some 15⟩, rules := [{ kind := .procedure, who := "applicant", what := "file petition within 2 months of knowledge and 6 of denial", when := "within 2 months knowledge and 6 months record", refs := [⟨UsLaw.Cfr.T37.«s2.146», "d/2", some 12⟩, ⟨UsLaw.Cfr.T37.«s7.13», "", none⟩], quote := "Two months after the date of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "d/2/iv", some 16⟩, rules := [{ kind := .procedure, who := "registrant", what := "file petition within 2 months of knowledge and 6 of cancellation", when := "within 2 months knowledge and 6 months record", refs := [⟨UsLaw.Cfr.T37.«s2.146», "d/2", some 12⟩, ⟨UsLaw.Cfr.T37.«s2.92», "", none⟩], quote := "two months after the date of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "e/1", some 18⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file petition from extension grant or denial within 15 days", when := "within 15 days after issue date", refs := [⟨UsLaw.Cfr.T37.«s2.119», "", none⟩], quote := "must be filed by not later" },
+        { kind := .procedure, who := "petitioner", what := "serve extension petition on opposing party or representative", refs := [⟨UsLaw.Cfr.T37.«s2.119», "", none⟩], quote := "must be served on the attorney" },
+        { kind := .permission, who := "potential opposer or applicant", what := "file response within 15 days after service of petition", when := "within 15 days after service date", refs := [⟨UsLaw.Cfr.T37.«s2.119», "", none⟩], quote := "may file a response by not" },
+        { kind := .prohibition, who := "any person", what := "file further document relating to extension petition", quote := "No further document relating to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "e/2", some 19⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file interlocutory petition within 30 days after order issue date", when := "within 30 days after order issue", refs := [⟨UsLaw.Cfr.T37.«s2.119», "", none⟩], quote := "must be filed by not later" },
+        { kind := .procedure, who := "respondent", what := "file response brief within 15 days after petition service", when := "within 15 days after service date", refs := [⟨UsLaw.Cfr.T37.«s2.119», "", none⟩], quote := "must be filed, with any supporting" },
+        { kind := .procedure, who := "parties", what := "serve petitions, responses, and accompanying documents on every adverse party", refs := [⟨UsLaw.Cfr.T37.«s2.119», "", none⟩], quote := "must be served on every adverse" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "f", some 20⟩, rules := [{ kind := .prohibition, who := "Director", what := "hold oral hearing on petition", exc := ["considered necessary by Director"], quote := "oral hearing will not be held" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "g", some 21⟩, rules := [{ kind := .effect, who := "filing of petition", what := "does not stay pending appeal, proceeding, or reply period", exc := ["stay specifically requested and granted", "sections 2.63 and 2.65 apply"], refs := [⟨UsLaw.Cfr.T37.«s2.63», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.63», "b", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.65», "a", some 0⟩], quote := "will not act as a stay" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "h", some 22⟩, rules := [{ kind := .power, who := "Director", what := "delegate authority to act on petitions", quote := "may be delegated by the Director" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "i", some 23⟩, rules := [{ kind := .right, who := "petitioner", what := "request reconsideration of petition denial", cond := ["Director denies petition"], refs := [⟨UsLaw.Cfr.T37.«s2.146», "i/1", some 24⟩, ⟨UsLaw.Cfr.T37.«s2.146», "i/1/i", some 25⟩, ⟨UsLaw.Cfr.T37.«s2.146», "i/1/ii", some 26⟩], quote := "petitioner may request reconsideration, if" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "i/1", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "i/1/i", some 25⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file reconsideration request within 2 months after denial issue date", when := "within 2 months after decision issue", refs := [⟨UsLaw.Cfr.T37.«s2.146», "i", some 23⟩, ⟨UsLaw.Cfr.T37.«s2.146», "i/1", some 24⟩], quote := "Two months after the issue date" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.146», "i/1/ii", some 26⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file reconsideration request within 2 months knowledge and 6 issue", when := "within 2 months knowledge and 6 months issue", refs := [⟨UsLaw.Cfr.T37.«s2.146», "i", some 23⟩, ⟨UsLaw.Cfr.T37.«s2.146», "i/1", some 24⟩, ⟨UsLaw.Cfr.T37.«s2.20», "", none⟩], quote := "Two months after the date of" },
+        { kind := .procedure, who := "petitioner", what := "pay second petition fee under section 2.6", refs := [⟨UsLaw.Cfr.T37.«s2.146», "i", some 23⟩, ⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "petitioner pays a second petition fee" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s2_147 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.147»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "a/1", some 1⟩, rules := [{ kind := .permission, who := "applicant or registrant", what := "petition Director requesting acceptance of paper submission", cond := ["TEAS unavailable on deadline", "petition timely filed"], refs := [⟨UsLaw.Cfr.T37.«s2.147», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.147», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.147», "a/2", some 4⟩], quote := "may file a petition to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "a/2/i", some 5⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include paper submission with petition", refs := [⟨UsLaw.Cfr.T37.«s2.147», "a/2", some 4⟩], quote := "The paper submission" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "a/2/ii", some 6⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include proof that TEAS was unavailable on deadline date", refs := [⟨UsLaw.Cfr.T37.«s2.147», "a/2", some 4⟩], quote := "Proof that TEAS was unavailable on" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "a/2/iii", some 7⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include declared statement of facts signed by authorized person", refs := [⟨UsLaw.Cfr.T37.«s2.147», "a/2", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.20», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.14», "", none⟩], quote := "statement of the facts relevant to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "a/2/iv", some 8⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include paper petition fee under section 2.6(a)(15)(i)", refs := [⟨UsLaw.Cfr.T37.«s2.147», "a/2", some 4⟩], quote := "fee for a petition filed on" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "a/2/v", some 9⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include other required fees under section 2.6 for paper submission", refs := [⟨UsLaw.Cfr.T37.«s2.147», "a/2", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "Any other required fee(s) under" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "b/1", some 11⟩, rules := [{ kind := .permission, who := "applicant, registrant, or cancellation petitioner", what := "petition Director requesting acceptance of unexamined paper submission", cond := ["timely submitted on paper", "rejected non-electronically", "unable to resubmit electronically"], refs := [⟨UsLaw.Cfr.T37.«s2.147», "b/1/i", some 12⟩, ⟨UsLaw.Cfr.T37.«s2.147», "b/1/ii", some 13⟩, ⟨UsLaw.Cfr.T37.«s2.147», "b/1/iii", some 14⟩, ⟨UsLaw.Cfr.T37.«s2.147», "b/1/iv", some 15⟩, ⟨UsLaw.Cfr.T37.«s2.147», "b/1/v", some 16⟩, ⟨UsLaw.Cfr.T37.«s2.147», "b/1/vi", some 17⟩, ⟨UsLaw.Cfr.T37.«s2.147», "b/2", some 18⟩], quote := "may file a petition to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "b/1/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "b/1/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "b/1/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "b/1/iv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "b/1/v", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "b/1/vi", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "b/2", some 18⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file petition within two months after denial notice issue date", when := "within 2 months after issue date", refs := [⟨UsLaw.Cfr.T37.«s2.147», "b/2/i", some 19⟩, ⟨UsLaw.Cfr.T37.«s2.147», "b/2/ii", some 20⟩, ⟨UsLaw.Cfr.T37.«s2.147», "b/2/iii", some 21⟩, ⟨UsLaw.Cfr.T37.«s2.147», "b/2/iv", some 22⟩, ⟨UsLaw.Cfr.T37.«s2.147», "b/2/v", some 23⟩], quote := "must be filed by not later" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "b/2/i", some 19⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include declared statement of facts signed by authorized person", refs := [⟨UsLaw.Cfr.T37.«s2.147», "b/2", some 18⟩, ⟨UsLaw.Cfr.T37.«s2.20», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.14», "", none⟩], quote := "statement of the facts relevant to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "b/2/ii", some 20⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include copy of paper submission and proof of timely filing", refs := [⟨UsLaw.Cfr.T37.«s2.147», "b/2", some 18⟩], quote := "copy of the relevant paper submission" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "b/2/iii", some 21⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include proof sufficient fee accompanied original paper submission", refs := [⟨UsLaw.Cfr.T37.«s2.147», "b/2", some 18⟩], quote := "Proof that a sufficient fee accompanied" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "b/2/iv", some 22⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include required fees under section 2.6 for paper submission", refs := [⟨UsLaw.Cfr.T37.«s2.147», "b/2", some 18⟩, ⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "required fee(s) under § 2.6" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "b/2/v", some 23⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include petition fee under section 2.6(a)(15)", refs := [⟨UsLaw.Cfr.T37.«s2.147», "b/2", some 18⟩], quote := "relevant petition fee under § 2.6(a)(15)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "c", some 24⟩, rules := [{ kind := .permission, who := "applicant or registrant", what := "submit petition under section 2.146(a)(5) requesting waiver of rules", cond := ["unable to meet paragraph (a) or (b) requirements"], refs := [⟨UsLaw.Cfr.T37.«s2.146», "a/5", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.21», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.23», "a", some 0⟩], quote := "may submit a petition to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.147», "d", some 25⟩, rules := [{ kind := .exemption, who := "paper submissions to TTAB", what := "section 2.147 requirements do not apply", exc := ["as specified in paragraph (b)(1)(vi)"], refs := [⟨UsLaw.Cfr.T37.«s2.147», "b/1/vi", some 17⟩], quote := "does not apply to requirements for" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s2_148 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.148»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.148», "", none⟩, rules := [{ kind := .power, who := "Director", what := "suspend or waive non-statutory rule requirements in parts 2, 3, 6, 7", cond := ["extraordinary situation", "justice requires", "no other party injured"], quote := "may be suspended or waived by" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_149 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.149»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "a", some 0⟩, rules := [{ kind := .permission, who := "third party", what := "submit objective evidence relevant to examination of trademark application", cond := ["submission made in accordance with this section"], quote := "third party may submit, for consideration" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "b", some 1⟩, rules := [{ kind := .duty, who := "party protesting multiple applications", what := "file separate submission for each application", quote := "must file a separate submission under" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "c", some 2⟩, rules := [{ kind := .duty, who := "submitter", what := "file submission no later than 30 days after publication", quote := "must be filed no later than" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "d/1", some 4⟩, rules := [{ kind := .duty, who := "protestor", what := "provide evidence relevant to identified grounds for refusal", cond := ["letter filed before publication of subject application"], quote := "evidence must be relevant to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "d/2", some 5⟩, rules := [{ kind := .duty, who := "protestor", what := "provide evidence establishing prima facie case for refusal", cond := ["letter filed on or within 30 days"], refs := [⟨UsLaw.Cfr.T37.«s2.149», "d/2", some 5⟩], quote := "evidence must establish a prima facie" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "e", some 6⟩, rules := [{ kind := .effect, who := "filing of submission", what := "does not stay or extend time for filing opposition notice", quote := "does not stay or extend the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "f", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "f/1", some 8⟩, rules := [{ kind := .duty, who := "submitter", what := "include required fee", quote := "The fee required by § 2.6(a)(25)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "f/2", some 9⟩, rules := [{ kind := .duty, who := "submitter", what := "include serial number of pending application", quote := "serial number of the pending application" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "f/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "f/3/i", some 11⟩, rules := [{ kind := .duty, who := "submitter", what := "include identification of documents submitted as evidence", quote := "An identification of the documents, or" },
+        { kind := .prohibition, who := "submitter", what := "submit more than 10 items or 75 pages", exc := ["explanation establishes special circumstances"], quote := "may not total more than 10" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "f/3/ii", some 12⟩, rules := [{ kind := .duty, who := "submitter", what := "include concise factual statement of relevant refusal grounds", quote := "concise factual statement of the relevant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "f/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "f/4/i", some 14⟩, rules := [{ kind := .duty, who := "submitter", what := "submit third-party registrations from Office electronic records showing status", quote := "come from the electronic records of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "f/4/ii", some 15⟩, rules := [{ kind := .duty, who := "submitter", what := "include date published or accessed and complete URL", cond := ["evidence from internet"], quote := "includes the date the evidence was" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "f/4/iii", some 16⟩, rules := [{ kind := .duty, who := "submitter", what := "identify publication name and date of publication", cond := ["copies of printed publications"], quote := "identify the publication name and date" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "g", some 17⟩, rules := [{ kind := .power, who := "Office", what := "refuse entry or consideration of submission", cond := ["noncompliant", "already considered", "or precluded"], refs := [⟨UsLaw.Cfr.T37.«s2.149», "g/1", some 18⟩, ⟨UsLaw.Cfr.T37.«s2.149», "g/2", some 19⟩, ⟨UsLaw.Cfr.T37.«s2.149», "g/3", some 20⟩], quote := "may not be entered or considered" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "g/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "g/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "g/3", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "h", some 21⟩, rules := [{ kind := .duty, who := "Office", what := "include only specified grounds and relevant evidence in record", cond := ["submission compliant with section"], quote := "only the specified ground(s) for refusal" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "i", some 22⟩, rules := [{ kind := .effect, who := "Office determination", what := "final and non-reviewable and does not prejudice rights", quote := "final and non-reviewable, and a determination" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "j", some 23⟩, rules := [{ kind := .effect, who := "third party", what := "receives only receipt acknowledgement and compliance notification", quote := "will not receive any communication from" },
+        { kind := .prohibition, who := "Office", what := "accept amendments to non-compliant submission previously filed", quote := "Office will not accept amendments to" },
+        { kind := .permission, who := "third party", what := "file another compliant submission", cond := ["time period in paragraph (c) has not closed"], refs := [⟨UsLaw.Cfr.T37.«s2.149», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.149», "f", some 7⟩], quote := "may file another submission that meets" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.149», "k", some 24⟩, rules := [{ kind := .effect, who := "third party", what := "limited involvement ends with filing submission", quote := "limited involvement of the third party" },
+        { kind := .prohibition, who := "third party", what := "directly contact examining attorney assigned to application", quote := "may not directly contact the examining" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s2_151 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.151»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.151», "", none⟩, rules := [{ kind := .duty, who := "Office", what := "issue certificate of registration on Principal or Supplemental Register", when := "Office determines mark is registrable", quote := "Office will issue to the owner" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_153 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.153»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.153», "", none⟩, rules := [{ kind := .permission, who := "owner of mark registered under 1881 or 1905 Act", what := "file signed affidavit claiming benefits of Act of 1946", when := "prior to expiration of registration or renewal", refs := [⟨UsLaw.Cfr.T37.«s2.20», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e/1", some 9⟩], quote := "may at any time prior to" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_154 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.154»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.154», "", none⟩, rules := [{ kind := .duty, who := "Office", what := "publish claim of benefits notice and mark in Official Gazette", when := "as soon as practicable", quote := "will then be published in the" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_155 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.155», "", none⟩, rules := [{ kind := .duty, who := "Office", what := "send registrant notice of publication and section 8 requirements", quote := "Office will send the registrant a" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_156 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.156»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.156», "", none⟩, rules := [{ kind := .effect, who := "published mark", what := "not subject to opposition but subject to cancellation", refs := [⟨UsLaw.Cfr.T37.«s2.111», "", none⟩], quote := "published mark is not subject to" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_158 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.158»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.158», "", none⟩, rules := [{ kind := .permission, who := "owner of mark under 1881, 1905, or 1920 Act", what := "reregister mark under Act of 1946", quote := "may be reregistered under the Act" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_160 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.160»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.160», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.160», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "owner of 1946 Act registration", what := "file affidavit of continued use or excusable nonuse", when := "between fifth and sixth anniversaries of registration", quote := "on or after the fifth anniversary" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.160», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "owner of prior Act registration", what := "file affidavit of continued use or excusable nonuse", when := "between fifth and sixth anniversaries of publication", quote := "no later than the sixth anniversary" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.160», "a/2", some 4⟩, rules := [{ kind := .duty, who := "owner of registration", what := "file affidavit of continued use or excusable nonuse", when := "within year before end of every ten-year period", quote := "within the year before the end" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.160», "a/3", some 5⟩, rules := [{ kind := .permission, who := "owner of registration", what := "file affidavit within six-month grace period with surcharge", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "may be filed within a grace" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.160», "b", some 6⟩, rules := [{ kind := .effect, who := "registrant", what := "see § 2.161 for affidavit requirements", refs := [⟨UsLaw.Cfr.T37.«s2.161», "", none⟩], quote := "requirements for the affidavit or declaration" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2_161 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.161»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner", what := "file affidavit within period set forth in § 2.160(a)", refs := [⟨UsLaw.Cfr.T37.«s2.160», "a", some 0⟩], quote := "Be filed by the owner within" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/2", some 2⟩, rules := [{ kind := .duty, who := "owner", what := "include verified statement of use or excusable nonuse", refs := [⟨UsLaw.Cfr.T37.«s2.160», "a", some 0⟩], quote := "Include a verified statement attesting to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/3", some 3⟩, rules := [{ kind := .duty, who := "owner", what := "include U.S. registration number", quote := "Include the U.S. registration number" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "owner", what := "include required fee for each covered class", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "Include the fee required by § 2.6" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "owner", what := "include grace period surcharge per class", cond := ["filed during grace period"], refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "include the grace period surcharge per" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/4/iii", some 7⟩, rules := [{ kind := .duty, who := "Office", what := "issue notice requiring additional fees or class specification", cond := ["fee insufficient and classes unspecified"], refs := [⟨UsLaw.Cfr.T37.«s2.164», "", none⟩], quote := "Office will issue a notice requiring" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/5/i", some 9⟩, rules := [{ kind := .duty, who := "owner", what := "specify goods, services, or nature of organization used", refs := [⟨UsLaw.Cfr.T37.«s2.161», "a/6/ii", some 13⟩], quote := "Specify the goods, services, or nature" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/5/ii", some 10⟩, rules := [{ kind := .duty, who := "owner", what := "specify deleted goods, services, or classes", cond := ["affidavit covers fewer than all in registration"], quote := "Specify the goods, services, or classes" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/6/i", some 12⟩, rules := [{ kind := .duty, who := "owner", what := "state that registered mark is in use in commerce", exc := ["excusable nonuse claimed under (a)(6)(ii)"], refs := [⟨UsLaw.Cfr.T37.«s2.161», "a/6/ii", some 13⟩], quote := "State that the registered mark is" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/6/ii", some 13⟩, rules := [{ kind := .duty, who := "owner", what := "set forth nonuse dates and facts showing excusable nonuse", cond := ["mark not in use for all specified classes"], quote := "set forth the date when such" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/7", some 14⟩, rules := [{ kind := .duty, who := "owner", what := "include one specimen of mark use per class", exc := ["excusable nonuse claimed"], refs := [⟨UsLaw.Cfr.T37.«s2.161», "a/6/ii", some 13⟩, ⟨UsLaw.Cfr.T37.«s2.56», "", none⟩], quote := "Include one specimen showing how the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/8", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/8/i", some 16⟩, rules := [{ kind := .duty, who := "owner of collective mark", what := "state owner exercises legitimate control over mark use", quote := "State that the owner is exercising" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/8/ii", some 17⟩, rules := [{ kind := .duty, who := "owner of section 44 collective mark", what := "state nature of control over mark use by members", when := "in first affidavit under (a)(1)", refs := [⟨UsLaw.Cfr.T37.«s2.161», "a/1", some 1⟩], quote := "state the nature of the owner's" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/9", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/9/i", some 19⟩, rules := [{ kind := .duty, who := "owner of certification mark", what := "include copy of certification standards", refs := [⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/B", some 7⟩], quote := "Include a copy of the certification" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/9/i/A", some 20⟩, rules := [{ kind := .duty, who := "owner of section 44 certification mark", what := "include copy of standards in first affidavit", refs := [⟨UsLaw.Cfr.T37.«s2.161», "a/1", some 1⟩], quote := "include a copy of the certification" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/9/i/B", some 21⟩, rules := [{ kind := .duty, who := "owner of certification mark", what := "state unchanged standards or submit copy of revised standards", quote := "include a statement to that effect" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/9/ii", some 22⟩, rules := [{ kind := .duty, who := "owner of certification mark", what := "state owner exercises legitimate control over mark use", quote := "owner is exercising legitimate control over" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/9/iii", some 23⟩, rules := [{ kind := .duty, who := "owner of certification mark", what := "satisfy requirements of § 2.45(a)(4)(i)(A) and (C)", refs := [⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/A", some 6⟩, ⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/C", some 8⟩], quote := "Satisfy the requirements of § 2.45(a)(4)(i)(A)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "a/10", some 24⟩, rules := [{ kind := .effect, who := "applicant", what := "see § 7.37 for section 66(a) affidavit requirements", refs := [⟨UsLaw.Cfr.T37.«s7.37», "", none⟩], quote := "section 66(a) basis application, see" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "b", some 25⟩, rules := [{ kind := .power, who := "Office", what := "require owner to furnish additional information, exhibits, and specimens", quote := "Office may require the owner to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.161», "c", some 26⟩, rules := [{ kind := .duty, who := "owner", what := "pay deletion fee when deleting goods or classes", quote := "must be accompanied by the relevant" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s2_162 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.162»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.162», "", none⟩, rules := [{ kind := .duty, who := "owner", what := "file affidavit or declaration within required time period", quote := "affidavit or declaration must be filed" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_163 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.163»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.163», "", none⟩, rules := [{ kind := .duty, who := "Office", what := "issue notice of acceptance or reasons for refusal", quote := "Office will issue a notice as" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.163», "a", some 0⟩, rules := [{ kind := .permission, who := "owner", what := "correct deficiencies after notification if § 2.164 met", cond := ["affidavit timely filed under section 8"], refs := [⟨UsLaw.Cfr.T37.«s2.164», "", none⟩], quote := "deficiencies may be corrected after notification" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.163», "b", some 1⟩, rules := [{ kind := .duty, who := "owner", what := "file response to refusal within six months or filing period", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e/2", some 13⟩], quote := "response to the refusal must be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.163», "c", some 2⟩, rules := [{ kind := .effect, who := "Office", what := "cancel registration", cond := ["no response filed within response period"], exc := ["time remains in grace period"], quote := "the registration will be cancelled, unless" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s2_164 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.164»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.164», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.164», "a/1", some 1⟩, rules := [{ kind := .permission, who := "owner", what := "correct deficiencies before end of filing period without surcharge", cond := ["timely filed under section 8(a)(1) or (2)"], quote := "deficiencies may be corrected before the" },
+        { kind := .permission, who := "owner", what := "correct deficiencies after filing period upon paying surcharge", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "Deficiencies may be corrected after the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.164», "a/2", some 2⟩, rules := [{ kind := .permission, who := "owner", what := "correct deficiencies during grace period without paying surcharge", cond := ["filed during grace period"], quote := "deficiencies may be corrected before the" },
+        { kind := .permission, who := "owner", what := "correct deficiencies after grace period upon paying surcharge", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "Deficiencies may be corrected after the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.164», "b", some 3⟩, rules := [{ kind := .effect, who := "Office", what := "cancel registration", cond := ["affidavit not filed within section 8 periods"], quote := "the registration will be cancelled." }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2_165 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.165»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.165», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.165», "a", some 0⟩, rules := [{ kind := .duty, who := "owner", what := "respond to initial refusal before filing petition to Director", exc := ["examiner directs otherwise"], refs := [⟨UsLaw.Cfr.T37.«s2.163», "b", some 1⟩], quote := "response to the examiner's initial refusal" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.165», "b", some 1⟩, rules := [{ kind := .permission, who := "owner", what := "file petition to Director to review refusal maintenance", when := "within six months of maintained refusal", quote := "owner may file a petition to" },
+        { kind := .effect, who := "Office", what := "cancel registration and issue notice of cancellation", cond := ["petition not filed within six months"], quote := "Office will cancel the registration and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.165», "c", some 2⟩, rules := [{ kind := .effect, who := "owner", what := "Director decision necessary before court appeal or action", quote := "decision by the Director is necessary" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s2_166 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.166»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.166», "", none⟩, rules := [{ kind := .permission, who := "owner", what := "combine section 8 affidavit and section 9 renewal application", cond := ["document meets requirements of both sections"], quote := "may be combined into a single" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_167 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.167»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.167», "", none⟩, rules := [{ kind := .duty, who := "owner", what := "meet requirements (a) through (g) for incontestability affidavit", refs := [⟨UsLaw.Cfr.T37.«s2.20», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.153», "", none⟩], quote := "The affidavit or declaration in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.167», "a", some 0⟩, rules := [{ kind := .duty, who := "owner", what := "verify affidavit or declaration under section 15", quote := "Be verified" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.167», "b", some 1⟩, rules := [{ kind := .duty, who := "owner", what := "identify certificate by certificate number and registration date", quote := "Identify the certificate of registration by" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.167», "c", some 2⟩, rules := [{ kind := .duty, who := "owner", what := "recite goods or describe organization with 5-year continuous use", quote := "recite the goods or services stated" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.167», "d", some 3⟩, rules := [{ kind := .duty, who := "owner", what := "specify no adverse final decision exists against ownership rights", quote := "Specify that there has been no" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.167», "e", some 4⟩, rules := [{ kind := .duty, who := "owner", what := "specify no proceeding involving rights is pending", quote := "Specify that there is no proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.167», "f", some 5⟩, rules := [{ kind := .duty, who := "owner", what := "file within one year after 5-year continuous use period", quote := "Be filed within one year after" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.167», "g", some 6⟩, rules := [{ kind := .duty, who := "owner", what := "include fee required by § 2.6 for each class", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "Include the fee required by § 2.6" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.167», "h", some 7⟩, rules := [{ kind := .effect, who := "Office", what := "issue Office action or abandon affidavit", cond := ["affidavit fails requirements in paragraphs (a) through (g)"], refs := [⟨UsLaw.Cfr.T37.«s2.167», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.167», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.167», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.167», "d", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.167», "e", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.167», "f", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.167», "g", some 6⟩], quote := "affidavit or declaration will be abandoned" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.167», "i", some 8⟩, rules := [{ kind := .duty, who := "Office", what := "issue notice of acknowledgement", cond := ["affidavit satisfies paragraphs (a) through (g)"], refs := [⟨UsLaw.Cfr.T37.«s2.167», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.167», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.167», "c", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.167», "d", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.167», "e", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.167», "f", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.167», "g", some 6⟩], quote := "Office will issue a notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.167», "j", some 9⟩, rules := [{ kind := .permission, who := "owner", what := "abandon affidavit upon petition to Director under § 2.146", refs := [⟨UsLaw.Cfr.T37.«s2.146», "", none⟩], quote := "may be abandoned by the owner" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.167», "k", some 10⟩, rules := [{ kind := .permission, who := "owner", what := "file new affidavit or declaration with new filing fee", cond := ["affidavit or declaration is abandoned"], quote := "owner may file a new affidavit" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s2_168 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.168»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.168», "a", some 0⟩, rules := [{ kind := .permission, who := "owner", what := "use section 15 affidavit as section 8 affidavit", cond := ["meets requirements of sections 8 and 15"], quote := "may also be used as the" },
+        { kind := .permission, who := "owner", what := "use section 15 affidavit as section 71 affidavit", cond := ["meets requirements of sections 71 and 15"], quote := "may also be used as the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.168», "b", some 1⟩, rules := [{ kind := .permission, who := "owner", what := "combine section 15 affidavit with section 9 renewal", cond := ["requirements of sections 9 and 15 met"], quote := "may be combined with an application" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2_17 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "a", some 0⟩, rules := [{ kind := .prohibition, who := "an individual", what := "represent applicant, registrant, or party in trademark case", exc := ["qualified to practice under § 11.14"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩], quote := "Only an individual qualified to practice" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "b/1/i", some 3⟩, rules := [{ kind := .permission, who := "practitioner qualified under § 11.14", what := "file compliant power of attorney for recognition", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.17», "c", some 9⟩], quote := "File a power of attorney that meets" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "b/1/ii", some 4⟩, rules := [{ kind := .permission, who := "practitioner qualified under § 11.14", what := "sign document on behalf of unrepresented party", exc := ["already represented by practitioner from different firm"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩], quote := "Sign a document on behalf of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "b/1/iii", some 5⟩, rules := [{ kind := .permission, who := "practitioner qualified under § 11.14", what := "appear by identification as representative in submitted document", exc := ["already represented by practitioner from different firm"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩], quote := "Appear by being identified as the representative" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "b/2", some 6⟩, rules := [{ kind := .effect, who := "signature or appearance", what := "constitutes representation of authority to represent", refs := [⟨UsLaw.Cfr.T37.«s2.17», "b", some 1⟩], quote := "shall constitute a representation to the Office" },
+        { kind := .power, who := "Office", what := "require further proof of authority to act", quote := "Office may require further proof of authority" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "b/3", some 7⟩, rules := [{ kind := .duty, who := "practitioner qualified under § 11.14(a)", what := "provide state, admission date, and bar license number", refs := [⟨UsLaw.Cfr.T37.«s11.14», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s11.1», "", none⟩], quote := "will be required to provide the name" },
+        { kind := .power, who := "Office", what := "require evidence practitioner is active member in good standing", quote := "may be required to provide evidence" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "b/4", some 8⟩, rules := [{ kind := .effect, who := "false, fraudulent, or mistaken designation", what := "has no effect and practitioner is not recognized", cond := ["designated without practitioner's prior authorization or knowledge"], refs := [⟨UsLaw.Cfr.T37.«s2.17», "b/1", some 2⟩], quote := "such a designation shall have no effect" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "c/1", some 10⟩, rules := [{ kind := .duty, who := "power of attorney", what := "designate by name at least one qualified practitioner", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩], quote := "Designate by name at least one practitioner" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "c/2", some 11⟩, rules := [{ kind := .duty, who := "applicant, registrant, or binding authority", what := "sign power of attorney", quote := "Be signed by the individual applicant" },
+        { kind := .duty, who := "joint applicants or joint registrants", what := "all sign power of attorney", quote := "In the case of joint applicants" },
+        { kind := .permission, who := "designated qualified practitioner", what := "sign associate power appointing another qualified practitioner", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩], quote := "practitioner may sign an associate power" },
+        { kind := .effect, who := "revocation of original power", what := "discharges any associate power signed by revoked practitioner", refs := [⟨UsLaw.Cfr.T37.«s2.19», "a", some 0⟩], quote := "revocation discharges any associate power signed" },
+        { kind := .effect, who := "withdrawal of practitioner", what := "discharges associate power upon Office acceptance of withdrawal", refs := [⟨UsLaw.Cfr.T37.«s2.19», "b", some 5⟩], quote := "withdrawal discharges any associate power signed" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "d", some 12⟩, rules := [{ kind := .permission, who := "owner of application or registration", what := "appoint qualified practitioner for all identical-owner-name applications/registrations", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩], quote := "may appoint a practitioner(s) qualified to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "e", some 13⟩, rules := [{ kind := .other, who := "Office", what := "recognition governed by § 11.14(c) of this chapter", refs := [⟨UsLaw.Cfr.T37.«s11.14», "c", some 2⟩], quote := "Recognition to practice before the Office" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "f", some 14⟩, rules := [{ kind := .prohibition, who := "non-lawyer", what := "act as representative", exc := ["in limited circumstances under § 11.14(b)"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "b", some 1⟩], quote := "A non-lawyer may not act" },
+        { kind := .duty, who := "non-lawyer", what := "have filed signed written authorization before taking action", refs := [⟨UsLaw.Cfr.T37.«s11.14», "b", some 1⟩], quote := "a written authorization must be filed" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "g/1", some 16⟩, rules := [{ kind := .effect, who := "recognition as to pending application", what := "ends when mark registers, ownership changes, or abandoned", quote := "considers recognition as to a pending application" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.17», "g/2", some 17⟩, rules := [{ kind := .effect, who := "post-registration recognition", what := "ends when mark cancelled or expired or ownership changes", quote := "considers recognition obtained after registration to" },
+        { kind := .effect, who := "recognition in post-registration filings", what := "ends upon acceptance or final rejection of filing", quote := "recognition is deemed to end upon acceptance" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17] }
+
+noncomputable def c_s2_171 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.171»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.171», "a", some 0⟩, rules := [{ kind := .permission, who := "new owner", what := "request issuance of new certificate of registration", cond := ["ownership of registered mark changes"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.22», "", none⟩], quote := "new owner may request that a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.171», "b/1", some 2⟩, rules := [{ kind := .permission, who := "owner(s)", what := "request registration be divided into separate registrations", cond := ["ownership changed for some goods or services"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e/2", some 13⟩], quote := "owner(s) may file a request" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.171», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "Office", what := "divide parent registration and publish notice", when := "IB notifies registration divided", quote := "Office will update Office records" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.171», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "Office", what := "create registration number and enter child registration", quote := "Office will create a new registration" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.171», "b/2/iii", some 6⟩, rules := [{ kind := .prohibition, who := "Office", what := "divide registered extension of protection", exc := ["International Bureau notifies registration divided"], quote := "Office will not divide a registered" }] }],
+    worded := [some 0, some 2, some 4, some 5, some 6] }
+
+noncomputable def c_s2_172 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.172»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.172», "", none⟩, rules := [{ kind := .power, who := "Director", what := "permit registration to be surrendered for cancellation", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.173», "", none⟩], quote := "Director may permit any registration to" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_173 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.173»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.173», "a", some 0⟩, rules := [{ kind := .permission, who := "owner of registration", what := "apply to amend registration or disclaim mark part", refs := [⟨UsLaw.Cfr.T37.«s2.173», "b", some 1⟩], quote := "owner of a registration may apply" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.173», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.173», "b/1", some 2⟩, rules := [{ kind := .duty, who := "requester", what := "include required fee", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "Include the fee required by § 2.6" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.173», "b/2", some 3⟩, rules := [{ kind := .duty, who := "requester", what := "verify and sign request", refs := [⟨UsLaw.Cfr.T37.«s2.193», "e/6", some 21⟩], quote := "Be verified and signed in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.173», "b/3", some 4⟩, rules := [{ kind := .duty, who := "requester", what := "provide specimens statement and new drawing", cond := ["amendment involves change in mark"], quote := "one new specimen per class showing" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.173», "b/4", some 5⟩, rules := [{ kind := .power, who := "Office", what := "require specimens information exhibits affidavits or declarations", quote := "Office may require the owner to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.173», "c", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "maintain registrable matter in mark and registration", quote := "mark as amended must be registrable" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.173», "d", some 7⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "permit amendment materially altering mark character", quote := "An amendment or disclaimer that materially" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.173», "e", some 8⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "permit identification amendment requiring republication", exc := ["restricting identification or non-republication change"], quote := "No amendment in the identification of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.173», "f", some 9⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "permit amendment materially altering certification statement", refs := [⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/A", some 6⟩, ⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii/A", some 13⟩], quote := "materially alter the certification statement will" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.173», "g", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "include request to make necessary conforming amendments", cond := ["registration includes disclaimer or statement"], quote := "must include a request to make" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.173», "h", some 11⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "permit elimination of disclaimer", exc := ["deletion of disclaimed portion sought"], quote := "No amendment seeking the elimination of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.173», "h/i", some 12⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "permit addition or deletion of section 2(f) claim", quote := "An amendment seeking the addition or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s2_174 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.174»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.174», "", none⟩, rules := [{ kind := .duty, who := "Office", what := "issue certificate of correction without charge", cond := ["material mistake incurred through Office fault"], quote := "Office will issue a certificate of" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_175 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.175»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.175», "a", some 0⟩, rules := [{ kind := .power, who := "Director", what := "issue certificate of correction or new certificate", cond := ["mistake occurred through owner fault"], quote := "Director may issue a certificate of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.175», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.175», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.175», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "specify mistake for which correction is sought", quote := "Specification of the mistake for which" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.175», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "describe manner in which mistake arose", quote := "Description of the manner in which" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.175», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "show mistake occurred in good faith", quote := "A showing that it occurred in" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.175», "b/2", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "verify application", quote := "Be verified; and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.175», "b/3", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "accompany application with required fee", quote := "Be accompanied by the required fee." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s2_176 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.176»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.176», "", none⟩, rules := [{ kind := .procedure, who := "Post Registration examiners", what := "consider matters under §§ 2.171 to 2.175", exc := ["TTAB inter partes registration amendments"], refs := [⟨UsLaw.Cfr.T37.«s2.171», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.175», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.173», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.146», "", none⟩], quote := "matters in §§ 2.171 to 2.175" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_177 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.177»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.177», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.177», "a/1", some 1⟩, rules := [{ kind := .duty, who := "party", what := "submit certified order copy to Director", refs := [⟨UsLaw.Cfr.T37.«s104.2», "", none⟩], quote := "Submit a certified copy of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.177», "a/2", some 2⟩, rules := [{ kind := .duty, who := "party", what := "file order copy with TTAB via ESTTA", cond := ["aware of pending TTAB proceedings"], quote := "file a copy of such order" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.177», "b", some 3⟩, rules := [{ kind := .procedure, who := "party", what := "submit court order after final determination", quote := "should not be made until after" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.177», "c", some 4⟩, rules := [{ kind := .power, who := "Director", what := "issue show cause order or request order clarification", quote := "show cause or other order may" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2_18 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.18», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.18», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Office", what := "send correspondence to applicant, registrant, or proceeding party", cond := ["attorney not recognized under § 2.17(b)(1)"], refs := [⟨UsLaw.Cfr.T37.«s2.17», "b/1", some 2⟩], quote := "Office will send correspondence to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.18», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Office", what := "correspond only with recognized attorney", exc := ["exceptions in paragraphs (a)(2)(i) through (iv) apply"], refs := [⟨UsLaw.Cfr.T37.«s2.17», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.18», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.18», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.18», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.18», "a/2/iv", some 6⟩], quote := "correspond only with that attorney, except" },
+        { kind := .effect, who := "request to change correspondence address", what := "does not revoke power of attorney", quote := "does not revoke a power of attorney" },
+        { kind := .prohibition, who := "Office", what := "correspond with different firm attorney or directly with party", exc := ["petition service or institution notices", "or exceptions apply"], refs := [⟨UsLaw.Cfr.T37.«s2.18», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.18», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.18», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.18», "a/2/iv", some 6⟩], quote := "Office will not correspond with another" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.18», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "party", what := "direct correspondence permitted upon power revocation or new power", refs := [⟨UsLaw.Cfr.T37.«s2.19», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.17», "c", some 9⟩], quote := "files a revocation of the power" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.18», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "party", what := "direct correspondence permitted if attorney suspended or excluded", quote := "attorney has been suspended or excluded" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.18», "a/2/iii", some 5⟩, rules := [{ kind := .effect, who := "party", what := "direct correspondence permitted if attorney recognition ended", refs := [⟨UsLaw.Cfr.T37.«s2.17», "g", some 15⟩], quote := "Recognition of the attorney has ended" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.18», "a/2/iv", some 6⟩, rules := [{ kind := .effect, who := "party", what := "direct correspondence permitted if attorney falsely designated", refs := [⟨UsLaw.Cfr.T37.«s2.17», "b/4", some 8⟩], quote := "falsely, fraudulently, or mistakenly designated" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.18», "b", some 7⟩, rules := [{ kind := .effect, who := "ex parte matter", what := "only one correspondence address may be designated", quote := "Only one correspondence address may be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.18», "c", some 8⟩, rules := [{ kind := .duty, who := "applicant, registrant, or party", what := "maintain current and accurate correspondence addresses", refs := [⟨UsLaw.Cfr.T37.«s2.23», "", none⟩], quote := "must maintain current and accurate correspondence" },
+        { kind := .duty, who := "applicant, registrant, or party", what := "promptly file compliant address change request", when := "any correspondence address changes", refs := [⟨UsLaw.Cfr.T37.«s2.193», "e/9", some 24⟩], quote := "request to change the address, signed" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.18», "d", some 9⟩, rules := [{ kind := .duty, who := "Office", what := "change correspondence address upon examination if address provided", refs := [⟨UsLaw.Cfr.T37.«s2.18», "a", some 0⟩], quote := "Office will change the correspondence address" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s2_181 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.181»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.181», "a/1", some 1⟩, rules := [{ kind := .effect, who := "registration", what := "remains in force for twenty years", cond := ["issued or renewed before 1989-11-16"], exc := ["previously cancelled or surrendered"], quote := "remain in force for twenty years" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.181», "a/2", some 2⟩, rules := [{ kind := .effect, who := "registration", what := "remains in force for ten years", cond := ["issued or renewed on or after 1989-11-16"], exc := ["previously cancelled or surrendered"], quote := "remain in force for ten years" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.181», "b", some 3⟩, rules := [{ kind := .effect, who := "Acts of 1905 and 1881 registrations", what := "remain in force for unexpired terms", quote := "remain in force for their unexpired" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.181», "c", some 4⟩, rules := [{ kind := .prohibition, who := "registrant", what := "renew Act of 1920 registrations", exc := ["required to support foreign registrations"], quote := "Act of 1920 cannot be" }] }],
+    worded := [some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2_182 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.182»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.182», "", none⟩, rules := [{ kind := .duty, who := "registrant", what := "file renewal application within one year or grace period", quote := "application for renewal must be filed" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_183 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.183»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.183», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.183», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "include request for renewal signed by registrant", quote := "A request for renewal of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.183», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include required fee for each class", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "fee required by § 2.6 for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.183», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include additional fee for each class", cond := ["filed during six-month grace period"], refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "additional fee required by § 2.6" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.183», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "list specific goods services or classes renewed", cond := ["covering less than all classes"], quote := "list specifying the particular goods, services," }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.183», "e", some 4⟩, rules := [{ kind := .duty, who := "Office", what := "issue fee notice or presume ascending class coverage", cond := ["fee insufficient for multiple-class registration"], refs := [⟨UsLaw.Cfr.T37.«s2.185», "", none⟩], quote := "Office will issue a notice requiring" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.183», "f", some 5⟩, rules := [{ kind := .procedure, who := "Office", what := "process renewals using prior classification system", exc := ["registration amended to international classification"], refs := [⟨UsLaw.Cfr.T37.«s2.85», "e/3", some 11⟩], quote := "Renewals of registrations issued under a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s2_184 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.184»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.184», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.184», "a", some 0⟩, rules := [{ kind := .duty, who := "Office", what := "issue notice stating refusal reasons", cond := ["renewal application is not acceptable"], quote := "Office will issue a notice stating" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.184», "b/1", some 2⟩, rules := [{ kind := .duty, who := "registrant", what := "file response within six months or before expiration", quote := "registrant must file a response to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.184», "b/2", some 3⟩, rules := [{ kind := .duty, who := "respondent", what := "sign response under requirements", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e/2", some 13⟩], quote := "response must be signed by the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.184», "c", some 4⟩, rules := [{ kind := .effect, who := "registration", what := "expires if application not filed timely", quote := "registration will expire." }] }],
+    worded := [none, some 0, some 2, some 3, some 4] }
+
+noncomputable def c_s2_185 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.185»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.185», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.185», "a/1", some 1⟩, rules := [{ kind := .right, who := "registrant", what := "correct deficiencies before expiration or with surcharge", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "deficiencies may be corrected before the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.185», "a/2", some 2⟩, rules := [{ kind := .right, who := "registrant", what := "correct deficiencies before grace period expires or with surcharge", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "deficiencies may be corrected before the expiration" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.185», "b", some 3⟩, rules := [{ kind := .effect, who := "registration", what := "expires if renewal not timely filed", quote := "registration will expire. This deficiency cannot" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s2_186 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.186»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.186», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.186», "a", some 0⟩, rules := [{ kind := .duty, who := "petitioner", what := "respond to initial refusal before filing petition", exc := ["examiner directs otherwise"], refs := [⟨UsLaw.Cfr.T37.«s2.184», "b", some 1⟩], quote := "response to the examiner's initial refusal" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.186», "b", some 1⟩, rules := [{ kind := .procedure, who := "registrant", what := "file petition within six months of refusal action", quote := "petition must be filed within six" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.186», "c", some 2⟩, rules := [{ kind := .procedure, who := "registrant", what := "obtain Director decision before filing court appeal", quote := "decision by the Director is necessary" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s2_189 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.189»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.189», "", none⟩, rules := [{ kind := .duty, who := "applicant or registrant", what := "provide and keep current domicile address", refs := [⟨UsLaw.Cfr.T37.«s2.2», "o", some 21⟩], quote := "provide and keep current the address" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_19 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.19», "a/1", some 1⟩, rules := [{ kind := .power, who := "applicant, registrant, or authorized representative", what := "revoke representation authority at any proceeding stage", quote := "may be revoked at any stage" },
+        { kind := .duty, who := "joint applicants or joint registrants", what := "all sign written revocation notification", quote := "In the case of joint applicants" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.19», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Office", what := "communicate directly with party, new attorney, or representative", when := "power of attorney is revoked", quote := "Office will communicate directly with the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.19», "a/3", some 3⟩, rules := [{ kind := .effect, who := "request to change correspondence address", what := "does not revoke power of attorney", quote := "request to change the correspondence address" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.19», "a/4", some 4⟩, rules := [{ kind := .effect, who := "compliant new power of attorney", what := "treated as revocation of previous power", refs := [⟨UsLaw.Cfr.T37.«s2.17», "c", some 9⟩], quote := "treated as a revocation of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.19», "b", some 5⟩, rules := [{ kind := .permission, who := "authorized practitioner", what := "withdraw upon application and approval or granted motion", cond := ["requirements of § 11.116 are met"], refs := [⟨UsLaw.Cfr.T37.«s11.116», "", none⟩], quote := "may withdraw upon application to and" },
+        { kind := .procedure, who := "practitioner", what := "file withdrawal request soon after notifying client", quote := "practitioner should file the request to" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.19», "b/1", some 6⟩, rules := [{ kind := .duty, who := "withdrawal request", what := "include application serial, registration, or proceeding number", quote := "application serial number, registration number, or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.19», "b/2", some 7⟩, rules := [{ kind := .duty, who := "withdrawal request", what := "include statement of reasons for request", quote := "statement of the reason(s) for the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.19», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.19», "b/3/i", some 9⟩, rules := [{ kind := .duty, who := "withdrawal request", what := "include statement of client notice, property delivery, and deadlines", quote := "statement that the practitioner has given" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.19», "b/3/ii", some 10⟩, rules := [{ kind := .duty, who := "withdrawal request", what := "include statement of ongoing representation by co-counsel", cond := ["more than one qualified practitioner of record"], quote := "statement that representation by co-counsel is" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.19», "c", some 11⟩, rules := [{ kind := .exemption, who := "party or practitioner", what := "revocation or withdrawal not required", cond := ["recognition not effective under § 2.17(b)(4)"], refs := [⟨UsLaw.Cfr.T37.«s2.17», "b/4", some 8⟩, ⟨UsLaw.Cfr.T37.«s2.19», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.19», "b", some 5⟩], quote := "revocation under paragraph (a) of this" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s2_190 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.190»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.190», "a", some 0⟩, rules := [{ kind := .duty, who := "sender", what := "address paper trademark documents to designated address", quote := "trademark documents to be delivered by" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.190», "b", some 1⟩, rules := [{ kind := .duty, who := "filer", what := "submit electronic trademark documents through TEAS or ESTTA", quote := "filed electronically must be submitted through" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.190», "c", some 2⟩, rules := [{ kind := .permission, who := "filer", what := "file assignment documents electronically through ETAS", refs := [⟨UsLaw.Cfr.T37.«s3.27», "", none⟩], quote := "Requests to record documents in the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.190», "d", some 3⟩, rules := [{ kind := .duty, who := "requester", what := "address paper requests for certified copies as specified", quote := "Paper requests for certified copies of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.190», "e", some 4⟩, rules := [{ kind := .duty, who := "filer", what := "address specified international application documents to MPU", refs := [⟨UsLaw.Cfr.T37.«s7.11», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.21», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.23», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.24», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.28», "", none⟩, ⟨UsLaw.Cfr.T37.«s7.31», "", none⟩], quote := "must be addressed to: Madrid Processing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2_191 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.191»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.191», "", none⟩, rules := [{ kind := .duty, who := "Office and public", what := "transact business in writing based on written record", quote := "All business with the Office must" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_192 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.192»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.192», "", none⟩, rules := [{ kind := .duty, who := "participants and attorneys", what := "conduct business with decorum and courtesy", quote := "required to conduct their business with" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_193 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.193»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "a/1", some 1⟩, rules := [{ kind := .duty, who := "correspondence signer", what := "bear a handwritten signature personally signed in permanent ink or copy", refs := [⟨UsLaw.Cfr.T37.«s2.193», "a", some 0⟩], quote := "A handwritten signature personally signed" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "a/2", some 2⟩, rules := [{ kind := .duty, who := "correspondence signer", what := "bear an electronic signature personally entered meeting paragraph c requirements", refs := [⟨UsLaw.Cfr.T37.«s2.193», "c", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.193», "a", some 0⟩], quote := "An electronic signature that meets" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "b", some 3⟩, rules := [{ kind := .procedure, who := "filer", what := "retain original signature as evidence of authenticity", when := "if copy filed", quote := "filer should retain the original" },
+        { kind := .power, who := "Office", what := "require submission of the original signature", when := "if question of authenticity arises", quote := "may require submission of the original" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "document signer", what := "personally enter signature between two forward slashes in block", refs := [⟨UsLaw.Cfr.T37.«s2.193», "c", some 4⟩], quote := "Personally enter any combination of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "document signer", what := "sign using other electronic signature form specified by Director", refs := [⟨UsLaw.Cfr.T37.«s2.193», "c", some 4⟩], quote := "Sign the document using some" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "d", some 7⟩, rules := [{ kind := .duty, who := "document signer", what := "set forth first and last name and title below signature", quote := "first and last name, and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/1", some 9⟩, rules := [{ kind := .duty, who := "document signer", what := "satisfy § 2.2(n) and be signed by owner or authorized person", refs := [⟨UsLaw.Cfr.T37.«s2.2», "n", some 20⟩, ⟨UsLaw.Cfr.T37.«s2.76», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.88», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.89», "", none⟩], quote := "satisfy the requirements of § 2.2(n)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/1/i", some 10⟩, rules := [{ kind := .definition, who := "person authorized to verify facts", what := "person with legal authority to bind owner", refs := [⟨UsLaw.Cfr.T37.«s2.193», "e/1", some 9⟩], quote := "person with legal authority to bind" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/1/ii", some 11⟩, rules := [{ kind := .definition, who := "person authorized to verify facts", what := "person with firsthand knowledge and actual or implied authority", refs := [⟨UsLaw.Cfr.T37.«s2.193», "e/1", some 9⟩], quote := "person with firsthand knowledge of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/1/iii", some 12⟩, rules := [{ kind := .definition, who := "person authorized to verify facts", what := "attorney under § 11.1 with power of attorney", refs := [⟨UsLaw.Cfr.T37.«s2.193», "e/1", some 9⟩, ⟨UsLaw.Cfr.T37.«s11.1», "", none⟩], quote := "attorney as defined in § 11.1" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/2/i", some 14⟩, rules := [{ kind := .duty, who := "qualified practitioner", what := "sign correspondence if owner represented by qualified practitioner", exc := ["owner is required to sign correspondence"], refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e/2", some 13⟩], quote := "the practitioner must sign, except" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/2/ii", some 15⟩, rules := [{ kind := .duty, who := "owner", what := "sign correspondence if owner not represented by qualified practitioner", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e/2", some 13⟩], quote := "individual owner or someone with" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/3", some 16⟩, rules := [{ kind := .duty, who := "applicant, registrant, or party", what := "sign power of attorney and revocation", refs := [⟨UsLaw.Cfr.T37.«s2.193», "e", some 8⟩], quote := "must be signed by the individual" },
+        { kind := .permission, who := "named practitioner", what := "sign associate power of attorney appointing another qualified practitioner", when := "once designated by applicant, registrant, or party", refs := [⟨UsLaw.Cfr.T37.«s2.193», "e", some 8⟩], quote := "named practitioner may sign an associate" },
+        { kind := .effect, who := "original power revocation", what := "discharges any associate power signed by revoked practitioner", refs := [⟨UsLaw.Cfr.T37.«s2.193», "e", some 8⟩], quote := "revocation discharges any associate power" },
+        { kind := .effect, who := "practitioner withdrawal", what := "discharges any associate power signed by withdrawing practitioner upon Office acceptance", refs := [⟨UsLaw.Cfr.T37.«s2.193», "e", some 8⟩], quote := "withdrawal discharges any associate power" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/4", some 17⟩, rules := [{ kind := .duty, who := "document signer", what := "sign petition to revive if possessing firsthand knowledge of unintentional delay", refs := [⟨UsLaw.Cfr.T37.«s2.66», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e", some 8⟩], quote := "must be signed by someone with" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/5", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/5/i", some 19⟩, rules := [{ kind := .duty, who := "qualified practitioner", what := "sign petition under § 2.146, § 2.147, or § 2.91 if petitioner represented", refs := [⟨UsLaw.Cfr.T37.«s2.146», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.147», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.91», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e/5", some 18⟩], quote := "the practitioner must sign; or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/5/ii", some 20⟩, rules := [{ kind := .duty, who := "petitioner", what := "sign petition under § 2.146, § 2.147, or § 2.91 if not represented", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e/5", some 18⟩], quote := "individual petitioner or someone with" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/6", some 21⟩, rules := [{ kind := .duty, who := "owner or practitioner", what := "sign request for correction, amendment, or surrender of registration", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e", some 8⟩], quote := "must be signed by the owner" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/7", some 22⟩, rules := [{ kind := .duty, who := "registrant or representative", what := "sign renewal application", refs := [⟨UsLaw.Cfr.T37.«s2.193», "e", some 8⟩], quote := "must be signed by the registrant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/8", some 23⟩, rules := [{ kind := .duty, who := "applicant, registrant, or practitioner", what := "sign designation or revocation of domestic representative", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e", some 8⟩], quote := "must be signed by the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/9", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/9/i", some 25⟩, rules := [{ kind := .duty, who := "qualified practitioner", what := "sign correspondence address change notice if applicant or registrant represented", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e/9", some 24⟩], quote := "the practitioner must sign; or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/9/ii", some 26⟩, rules := [{ kind := .duty, who := "applicant or registrant", what := "sign correspondence address change notice if not represented", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e/9", some 24⟩], quote := "individual applicant or registrant or someone" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "e/10", some 27⟩, rules := [{ kind := .permission, who := "transmitter of paper documents", what := "sign cover letter or transmittal letter", refs := [⟨UsLaw.Cfr.T37.«s2.193», "e", some 8⟩], quote := "may sign a cover letter or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "f", some 28⟩, rules := [{ kind := .effect, who := "document presentation", what := "constitutes certification under § 11.18(b)", refs := [⟨UsLaw.Cfr.T37.«s11.18», "b", some 1⟩], quote := "constitutes a certification under § 11.18(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "g/1", some 30⟩, rules := [{ kind := .duty, who := "filer", what := "furnish separate copy of every document for each file", quote := "separate copy of every document filed" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "g/2", some 31⟩, rules := [{ kind := .prohibition, who := "parties", what := "file duplicate copies of documents in single file", exc := ["Office requires filing of duplicate copies"], quote := "Parties should not file duplicate" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "h", some 32⟩, rules := [{ kind := .duty, who := "correspondent", what := "contain each distinct subject, inquiry, or order in separate document", quote := "each distinct subject, inquiry or order" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "h/i", some 33⟩, rules := [{ kind := .prohibition, who := "filer", what := "submit copy or facsimile transmission of certification when certification required by statute", quote := "copy or facsimile transmission of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s2_194 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.194»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.194», "a", some 0⟩, rules := [{ kind := .procedure, who := "filer", what := "avoid filing correspondence prior to receipt of application serial number", quote := "No correspondence relating to a trademark" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.194», "b", some 1⟩, rules := [{ kind := .procedure, who := "correspondent", what := "identify serial number, applicant name, and mark in letter about application", quote := "identify the serial number, the name" },
+        { kind := .procedure, who := "correspondent", what := "identify registration number, registrant name, and mark in letter about registration", quote := "identify the registration number, the name" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2_195 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.195»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.195», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.195», "a", some 0⟩, rules := [{ kind := .effect, who := "electronic submission", what := "filing date is date Office receives submission based on Eastern Time", refs := [⟨UsLaw.Cfr.T37.«s2.195», "", none⟩], quote := "filing date of an electronic submission" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.195», "b", some 1⟩, rules := [{ kind := .effect, who := "paper correspondence", what := "filing date is date Office receives submission", exc := ["Priority Mail Express or certificate of mailing"], refs := [⟨UsLaw.Cfr.T37.«s2.195», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.195», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.195», "b/2", some 3⟩], quote := "filing date of a submission submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.195», "b/1", some 2⟩, rules := [{ kind := .effect, who := "paper correspondence", what := "filing date is date of deposit with USPS under § 2.198", refs := [⟨UsLaw.Cfr.T37.«s2.198», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.195», "b", some 1⟩], quote := "date of deposit with the USPS" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.195», "b/2", some 3⟩, rules := [{ kind := .effect, who := "paper correspondence", what := "filing date is date of deposit with USPS under § 2.197", refs := [⟨UsLaw.Cfr.T37.«s2.197», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.195», "b", some 1⟩], quote := "date of deposit with the USPS," }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.195», "b/3", some 4⟩, rules := [{ kind := .effect, who := "Office", what := "not open to receive paper correspondence on weekends or Federal holidays", refs := [⟨UsLaw.Cfr.T37.«s2.195», "b", some 1⟩], quote := "Office is not open to receive" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.195», "c", some 5⟩, rules := [{ kind := .prohibition, who := "correspondent", what := "submit correspondence by email or facsimile", quote := "Email and facsimile submissions are not" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.195», "d", some 6⟩, rules := [{ kind := .right, who := "correspondent", what := "petition Director to consider correspondence filed on particular date", cond := ["Director designates postal service interruption or emergency", "unable to deposit"], refs := [⟨UsLaw.Usc.T35.«s21», "a", some 0⟩], quote := "may petition the Director to consider" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.195», "d/1", some 7⟩, rules := [{ kind := .duty, who := "petitioner", what := "file petition promptly after ending of designated interruption or emergency", refs := [⟨UsLaw.Cfr.T37.«s2.195», "d", some 6⟩], quote := "Be filed promptly after the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.195», "d/2", some 8⟩, rules := [{ kind := .duty, who := "petitioner", what := "include original correspondence or copy in petition", refs := [⟨UsLaw.Cfr.T37.«s2.195», "d", some 6⟩], quote := "Include the original correspondence or a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.195», "d/3", some 9⟩, rules := [{ kind := .duty, who := "petitioner", what := "include statement of attempted deposit and authenticity in petition", refs := [⟨UsLaw.Cfr.T37.«s2.195», "d", some 6⟩], quote := "Include a statement that the correspondence" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s2_196 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.196»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.196», "", none⟩, rules := [{ kind := .effect, who := "period of time in days", what := "intended as calendar days", quote := "calendar days are intended" },
+        { kind := .permission, who := "actor or fee payer", what := "take action or pay fee on next succeeding business day", when := "last day falls on weekend or Federal holiday", quote := "action may be taken, or the" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_197 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.197»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.197», "a", some 0⟩, rules := [{ kind := .effect, who := "correspondence", what := "filing date is deposit date with USPS", cond := ["addressed under § 2.190, sufficient first-class postage", "includes certificate"], refs := [⟨UsLaw.Cfr.T37.«s2.197», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.197», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.190», "", none⟩], quote := "filing date of correspondence submitted under" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.197», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.197», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.197», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "certificate of mailing", what := "attest to mailing and address used", refs := [⟨UsLaw.Cfr.T37.«s2.197», "a/2", some 2⟩], quote := "Attests to the mailing and the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.197», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "certificate of mailing", what := "include document name and serial, reference, or registration number", refs := [⟨UsLaw.Cfr.T37.«s2.197», "a/2", some 2⟩], quote := "Includes the name of the document" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.197», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "certificate of mailing", what := "be signed separately by person expecting mailing on indicated date", refs := [⟨UsLaw.Cfr.T37.«s2.197», "a/2", some 2⟩], quote := "signed separately from any signature for" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.197», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "certificate of mailing", what := "set forth date of deposit with USPS", refs := [⟨UsLaw.Cfr.T37.«s2.197», "a/2", some 2⟩], quote := "Sets forth the date of deposit" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.197», "b", some 7⟩, rules := [{ kind := .right, who := "mailing party", what := "petition Director under § 2.146(a)(2) to consider correspondence filed on deposit date", cond := ["mailed under paragraph (a) but not received"], refs := [⟨UsLaw.Cfr.T37.«s2.146», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.197», "a", some 0⟩], quote := "may file a petition to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.197», "b/1", some 8⟩, rules := [{ kind := .duty, who := "petitioner", what := "file petition within two months after mailing date", refs := [⟨UsLaw.Cfr.T37.«s2.197», "b", some 7⟩], quote := "filed within two months after the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.197», "b/2", some 9⟩, rules := [{ kind := .duty, who := "petitioner", what := "include copy of previously mailed correspondence and certificate", refs := [⟨UsLaw.Cfr.T37.«s2.197», "b", some 7⟩], quote := "Include a copy of the previously" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.197», "b/3", some 10⟩, rules := [{ kind := .duty, who := "petitioner", what := "include verified statement attesting to facts of original mailing", refs := [⟨UsLaw.Cfr.T37.«s2.197», "b", some 7⟩], quote := "verified statement attesting to the facts" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.197», "c", some 11⟩, rules := [{ kind := .effect, who := "correspondence", what := "filing date is date Office receives submission", cond := ["certificate does not meet paragraph (a)(2) requirements"], refs := [⟨UsLaw.Cfr.T37.«s2.197», "a/2", some 2⟩], quote := "filing date is the date the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s2_198 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.198»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.198», "a", some 0⟩, rules := [{ kind := .effect, who := "correspondence", what := "filing date is date of deposit with USPS shown on label", quote := "filing date of correspondence submitted under" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.198», "b", some 1⟩, rules := [{ kind := .effect, who := "correspondence", what := "filing date is date Office receives submission", cond := ["USPS deposit date cannot be determined"], quote := "filing date is the date the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.198», "c", some 2⟩, rules := [{ kind := .right, who := "submitting party", what := "petition Director under § 2.146(a)(2) to accord date accepted as filing date", cond := ["discrepancy between Office filing date and date accepted"], refs := [⟨UsLaw.Cfr.T37.«s2.146», "a/2", some 2⟩], quote := "may file a petition to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.198», "c/1", some 3⟩, rules := [{ kind := .duty, who := "petitioner", what := "file petition within two months after date of deposit", refs := [⟨UsLaw.Cfr.T37.«s2.198», "c", some 2⟩], quote := "filed within two months after the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.198», "c/2", some 4⟩, rules := [{ kind := .duty, who := "petitioner", what := "include true copy of Priority Mail Express label showing date accepted", refs := [⟨UsLaw.Cfr.T37.«s2.198», "c", some 2⟩], quote := "true copy of the Priority Mail" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.198», "c/3", some 5⟩, rules := [{ kind := .duty, who := "petitioner", what := "include verified statement attesting to facts of original mailing", refs := [⟨UsLaw.Cfr.T37.«s2.198», "c", some 2⟩], quote := "verified statement attesting to the facts" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.198», "d", some 6⟩, rules := [{ kind := .right, who := "submitting party", what := "petition Director under § 2.146(a)(2) to accord deposit date", cond := ["date accepted was incorrectly entered or omitted"], refs := [⟨UsLaw.Cfr.T37.«s2.146», "a/2", some 2⟩], quote := "may file a petition to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.198», "d/1", some 7⟩, rules := [{ kind := .duty, who := "petitioner", what := "file petition within two months after date of deposit", refs := [⟨UsLaw.Cfr.T37.«s2.198», "d", some 6⟩], quote := "filed within two months after the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.198», "d/2", some 8⟩, rules := [{ kind := .duty, who := "petitioner", what := "include corroborated proof of deposit prior to last scheduled pickup", refs := [⟨UsLaw.Cfr.T37.«s2.198», "d", some 6⟩], quote := "Include proof that the correspondence was" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.198», "d/3", some 9⟩, rules := [{ kind := .duty, who := "petitioner", what := "include verified statement attesting to facts of original mailing", refs := [⟨UsLaw.Cfr.T37.«s2.198», "d", some 6⟩], quote := "verified statement attesting to the facts" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.198», "e", some 10⟩, rules := [{ kind := .right, who := "submitting party", what := "petition Director under § 2.146(a)(2) to consider correspondence filed on deposit date", cond := ["properly addressed and deposited but not received"], refs := [⟨UsLaw.Cfr.T37.«s2.146», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.190», "", none⟩], quote := "may file a petition to the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.198», "e/1", some 11⟩, rules := [{ kind := .duty, who := "petitioner", what := "file petition within two months after date of deposit", refs := [⟨UsLaw.Cfr.T37.«s2.198», "e", some 10⟩], quote := "filed within two months after the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.198», "e/2", some 12⟩, rules := [{ kind := .duty, who := "petitioner", what := "include copy of mailed correspondence showing Priority Mail Express label number", refs := [⟨UsLaw.Cfr.T37.«s2.198», "e", some 10⟩], quote := "Include a copy of the previously" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.198», "e/3", some 13⟩, rules := [{ kind := .duty, who := "petitioner", what := "include verified statement attesting to facts of original mailing", refs := [⟨UsLaw.Cfr.T37.«s2.198», "e", some 10⟩], quote := "verified statement attesting to the facts" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s2_2 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "a", some 0⟩, rules := [{ kind := .definition, who := "The Act", what := "Trademark Act of 1946 codified in 15 U.S.C. 1051 et seq", scope := "this part", refs := [⟨UsLaw.Usc.T15.«s1051», "", none⟩], quote := "means the Trademark Act of 1946" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Entity", what := "both natural and juristic persons", scope := "this part", quote := "includes both natural and juristic persons" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Director", what := "Under Secretary of Commerce for IP and Director of USPTO", exc := ["part 11"], scope := "this chapter", quote := "means the Under Secretary of Commerce" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Federal holiday within the District of Columbia", what := "any day except weekends when USPTO is officially closed all day", quote := "means any day, except Saturdays and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Office or USPTO", what := "United States Patent and Trademark Office", quote := "means the United States Patent and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "f", some 5⟩, rules := [{ kind := .definition, who := "TEAS", what := "Trademark Electronic Application System and related required electronic systems", scope := "this part", quote := "means the Trademark Electronic Application System" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "g", some 6⟩, rules := [{ kind := .definition, who := "ESTTA", what := "Electronic System for Trademark Trials and Appeals and related electronic systems", scope := "this part", quote := "means the Electronic System for Trademark" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "h", some 7⟩, rules := [{ kind := .definition, who := "international application", what := "Madrid Protocol extension application in initial designation plus section 60 definition", scope := "this part", quote := "means, in addition to the definition" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "i", some 8⟩, rules := [{ kind := .definition, who := "subsequent designation", what := "request for extension of protection made after International Bureau registration", scope := "this part", quote := "means a request for extension of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "j", some 9⟩, rules := [{ kind := .definition, who := "holder", what := "person in whose name international registration extension is recorded", scope := "this part", quote := "means, in addition to the definition" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "k", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "k/1", some 11⟩, rules := [{ kind := .definition, who := "use in commerce", what := "mark use by applicant, owner, or holder on specified goods/services", scope := "trademark or service mark", quote := "use of the mark in commerce" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "k/2", some 12⟩, rules := [{ kind := .definition, who := "use in commerce", what := "mark use by members on or in connection with goods/services", scope := "collective trademark or collective service mark", quote := "use of the mark in commerce" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "k/3", some 13⟩, rules := [{ kind := .definition, who := "use in commerce", what := "mark use by members to indicate collective organization membership", scope := "collective membership mark", quote := "use of the mark in commerce" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "k/4", some 14⟩, rules := [{ kind := .definition, who := "use in commerce", what := "mark use by authorized users on or with goods/services", scope := "certification mark", quote := "use of the mark in commerce" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "l", some 15⟩, rules := [{ kind := .definition, who := "bona fide intention to use the mark in commerce", what := "intention of applicant or holder to use mark on specified goods/services", scope := "trademark or service mark", quote := "that an applicant or holder has" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "m", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "m/1", some 17⟩, rules := [{ kind := .definition, who := "bona fide intention, and is entitled, to exercise legitimate control over the use of the mark in commerce", what := "intention and entitlement to control mark use by members", scope := "collective trademark or collective service mark", quote := "has a bona fide intention, and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "m/2", some 18⟩, rules := [{ kind := .definition, who := "bona fide intention, and is entitled, to exercise legitimate control over the use of the mark in commerce", what := "intention and entitlement to control membership mark use by members", scope := "collective membership mark", quote := "has a bona fide intention, and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "m/3", some 19⟩, rules := [{ kind := .definition, who := "bona fide intention, and is entitled, to exercise legitimate control over the use of the mark in commerce", what := "intention and entitlement to control mark use by authorized users", scope := "certification mark", quote := "has a bona fide intention, and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "n", some 20⟩, rules := [{ kind := .definition, who := "verified statement", what := "statement sworn to, under oath/affidavit, or per § 2.20 or 28 U.S.C. 1746", scope := "this part", refs := [⟨UsLaw.Usc.T28.«s1746», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.20», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "", none⟩], quote := "refers to a statement that is" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "o", some 21⟩, rules := [{ kind := .definition, who := "domicile", what := "permanent legal residence of natural person or principal place of business", scope := "this part", quote := "means the permanent legal place of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "p", some 22⟩, rules := [{ kind := .definition, who := "principal place of business", what := "headquarters location where senior executives ordinarily direct and control activities", scope := "this part", quote := "means the location of a juristic" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "q", some 23⟩, rules := [{ kind := .definition, who := "ETAS", what := "Electronic Trademark Assignment System and related required electronic systems", scope := "this part", quote := "means the Electronic Trademark Assignment System" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "r", some 24⟩, rules := [{ kind := .definition, who := "Eastern Time", what := "Eastern Standard Time or Eastern Daylight Time, as appropriate", quote := "means Eastern Standard Time or Eastern" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "s", some 25⟩, rules := [{ kind := .definition, who := "electronic submission", what := "submission through Office website electronic filing system, excluding email or fax", scope := "this part", quote := "refers to any submission made through" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.2», "t", some 26⟩, rules := [{ kind := .definition, who := "USPS", what := "U.S. Postal Service", scope := "this part", quote := "means the U.S. Postal Service" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s2_20 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.20», "", none⟩, rules := [{ kind := .permission, who := "signatory", what := "use language of 28 U.S.C. 1746 or specified declaration", refs := [⟨UsLaw.Usc.T28.«s1746», "", none⟩, ⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "language of 28 U.S.C. 1746" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_200 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.200», "a/1", some 1⟩, rules := [{ kind := .effect, who := "trademark assignment records", what := "open to public inspection at Office for assignments on or after 1955-01-01", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "open to public inspection at the" },
+        { kind := .right, who := "requester", what := "obtain copies of post-1954 assignment records upon payment of § 2.6 fee", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "copies of those assignment records may" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.200», "a/2", some 2⟩, rules := [{ kind := .effect, who := "pre-1955 trademark assignment records", what := "maintained by NARA and open to public inspection", quote := "maintained by the National Archives and" },
+        { kind := .duty, who := "NARA", what := "provide certified and uncertified copies upon request and fee payment", quote := "copies of those assignment records are" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.200», "b", some 3⟩, rules := [{ kind := .procedure, who := "requester", what := "identify reel and frame number in order for assignment copy", quote := "identify the reel and frame number" }] }],
+    worded := [some 1, some 2, some 3] }
+
+noncomputable def c_s2_201 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.201», "a", some 0⟩, rules := [{ kind := .duty, who := "Office", what := "furnish non-certified copies of trademark registrations and records upon fee payment", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "Non-certified copies of trademark registrations and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.201», "b", some 1⟩, rules := [{ kind := .duty, who := "Office", what := "authenticate and furnish certified copies under seal upon fee payment", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "Certified copies of trademark registrations and" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2_206 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.206»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.206», "a", some 0⟩, rules := [{ kind := .duty, who := "payor", what := "pay trademark fees and charges in advance upon requesting action", quote := "required to be paid in advance" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.206», "b", some 1⟩, rules := [{ kind := .duty, who := "payor", what := "itemize all fees paid to Office in each file or proceeding", quote := "All fees paid to the Office" },
+        { kind := .power, who := "Office", what := "return fees that are not itemized", quote := "Office may return fees that are" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2_207 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.207»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.207», "a", some 0⟩, rules := [{ kind := .duty, who := "payor", what := "pay fees in U.S. dollars via check, Treasury/bank note, or money order", quote := "All payments of money required in" },
+        { kind := .power, who := "Office", what := "delay or cancel credit until collection if payment in other form", quote := "Office may delay or cancel the" },
+        { kind := .duty, who := "payor", what := "make checks and money orders payable to Director", quote := "Checks and money orders must be" },
+        { kind := .duty, who := "foreign payor", what := "make payments payable and immediately negotiable in U.S. for full fee", quote := "Payments from foreign countries must be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.207», "b", some 1⟩, rules := [{ kind := .permission, who := "payor", what := "pay trademark fees by credit card", exc := ["replenishing a deposit account"], quote := "may also be made by credit" },
+        { kind := .duty, who := "credit card payor", what := "specify amount to be charged and processing information", quote := "Payment of a fee by credit" },
+        { kind := .prohibition, who := "Office", what := "accept general authorization to charge fees to credit card", quote := "Office will not accept a general" },
+        { kind := .effect, who := "Office", what := "not liable if credit card number on non-USPTO form becomes public", quote := "Office will not be liable if" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2_208 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.208»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.208», "a", some 0⟩, rules := [{ kind := .permission, who := "attorneys and public", what := "establish deposit accounts in Office", amt := "$1,000 minimum deposit", quote := "deposit accounts may be established in" },
+        { kind := .duty, who := "Office", what := "issue deposit account statement at end of each month", quote := "Office will issue a deposit account" },
+        { kind := .duty, who := "deposit account holder", what := "make remittance promptly upon receipt of statement to restore account", quote := "remittance must be made promptly upon" },
+        { kind := .duty, who := "deposit account holder", what := "maintain sufficient funds on deposit to cover requested items", quote := "amount sufficient to cover all fees" },
+        { kind := .prohibition, who := "Office", what := "accept charges to deposit accounts with insufficient funds", quote := "Charges to accounts with insufficient funds" },
+        { kind := .penalty, who := "deposit account holder", what := "assess service charge under § 2.6(b)(11) if month-end balance below $1,000", amt := "$1,000", quote := "service charge (§ 2.6(b)(11)) will" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.208», "b", some 1⟩, rules := [{ kind := .permission, who := "applicant", what := "file general authorization to charge fees to deposit account with sufficient funds", quote := "general authorization to charge all fees" },
+        { kind := .effect, who := "authorization to charge", what := "not considered payment on effective date unless sufficient funds are present", quote := "will not be considered payment of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.208», "c", some 2⟩, rules := [{ kind := .permission, who := "deposit account holder", what := "replenish deposit account by submitting payment to Office under paragraph (c)", refs := [⟨UsLaw.Cfr.T37.«s2.208», "c/1", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.208», "c/2", some 8⟩, ⟨UsLaw.Cfr.T37.«s2.208», "c/3", some 9⟩], quote := "replenish the deposit account by submitting" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.208», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "deposit account holder", what := "replenish deposit account by electronic funds transfer through Fedwire System", refs := [⟨UsLaw.Cfr.T37.«s2.208», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.208», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.208», "c/1/iii", some 6⟩, ⟨UsLaw.Cfr.T37.«s2.208», "c/1/iv", some 7⟩], quote := "payment to replenish a deposit account" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.208», "c/1/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.208», "c/1/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.208», "c/1/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.208», "c/1/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.208», "c/2", some 8⟩, rules := [{ kind := .procedure, who := "deposit account holder", what := "replenish deposit account by electronic funds transfer over Office website", quote := "payment to replenish a deposit account" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.208», "c/3", some 9⟩, rules := [{ kind := .procedure, who := "deposit account holder", what := "replenish deposit account by mail to Mail Stop Deposit Accounts", quote := "payment to replenish a deposit account" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s2_209 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.209»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.209», "a", some 0⟩, rules := [{ kind := .permission, who := "Director", what := "refund fee paid by mistake or in excess", quote := "Director may refund any fee paid" },
+        { kind := .effect, who := "payor", what := "no entitlement to refund upon change of purpose", quote := "will not entitle a party to a refund" },
+        { kind := .duty, who := "Office", what := "refuse refund and notification", exc := ["refund is specifically requested"], amt := "<= $25", quote := "The Office will not refund amounts" },
+        { kind := .power, who := "Director", what := "require banking information or use payment instrument", cond := ["party does not provide required refund instructions"], refs := [⟨UsLaw.Usc.T31.«s3332», "", none⟩], quote := "Director may require such information, or use" },
+        { kind := .effect, who := "payor", what := "credit refund to original credit card account", cond := ["fee was paid by credit card"], quote := "will be by a credit to the credit card" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.209», "b", some 1⟩, rules := [{ kind := .duty, who := "payor", what := "file refund request within two years from payment", exc := ["deposit account charged other than as authorized"], when := "within two years from fee payment", quote := "must be filed within two years from the date" },
+        { kind := .duty, who := "payor", what := "file refund request and copy of statement", cond := ["deposit account charged other than as authorized"], when := "within two years from statement date", refs := [⟨UsLaw.Cfr.T37.«s2.208», "b", some 1⟩], quote := "must be filed within two years from the date of the deposit account statement" },
+        { kind := .effect, who := "payor", what := "refund request time periods are not extendable", quote := "time periods set forth in this paragraph are not extendable" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2_21 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.21», "a", some 0⟩, rules := [{ kind := .duty, who := "Office", what := "grant filing date to English TEAS application meeting elements", refs := [⟨UsLaw.Cfr.T37.«s2.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.21», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.21», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.21», "a/4", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.21», "a/5", some 5⟩], quote := "Office will grant a filing date" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.21», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "provide name, address, and email address", quote := "name, address, and email address of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.21», "a/2", some 2⟩, rules := [{ kind := .duty, who := "represented applicant", what := "provide qualified practitioner's name, postal address, and email", refs := [⟨UsLaw.Cfr.T37.«s11.14», "", none⟩], quote := "practitioner's name, postal address, and email" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.21», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "provide clear drawing of mark", quote := "A clear drawing of the mark" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.21», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "provide listing of goods or services", quote := "A listing of the goods or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.21», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "pay filing fee for at least one class", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "filing fee required under § 2.6" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.21», "b", some 6⟩, rules := [{ kind := .duty, who := "Office", what := "deny application filing date", cond := ["paragraph (a) elements not satisfied"], exc := ["paragraph (c) requirements met"], refs := [⟨UsLaw.Cfr.T37.«s2.21», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.21», "c", some 7⟩], quote := "Office will deny a filing date" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.21», "c", some 7⟩, rules := [{ kind := .exemption, who := "national of TLT-only acceding country", what := "TEAS filing and email address requirements do not apply", refs := [⟨UsLaw.Cfr.T37.«s2.21», "a", some 0⟩], quote := "requirements of paragraph (a) of this" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s2_22 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a", some 0⟩, rules := [{ kind := .effect, who := "compliant application meeting filing date requirements", what := "subject only to fee under § 2.6(a)(1)(iii)", cond := ["satisfies paragraphs (a)(1) through (a)(20)"], refs := [⟨UsLaw.Cfr.T37.«s2.21», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/3", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/4", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/5", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/6", some 6⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/7", some 7⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/8", some 8⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/9", some 9⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/10", some 10⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/11", some 11⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/12", some 12⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/13", some 13⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/14", some 14⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/15", some 15⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/16", some 16⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/17", some 19⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/18", some 20⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/19", some 21⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/20", some 22⟩], quote := "subject only to the filing fee" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include applicant's name and domicile address", quote := "applicant's name and domicile address" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include applicant's legal entity", quote := "The applicant's legal entity" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include citizenship or organization jurisdiction of applicant", quote := "citizenship of each individual applicant, or" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/4", some 4⟩, rules := [{ kind := .duty, who := "domestic partnership or joint venture applicant", what := "include names and citizenship of partners or active members", quote := "names and citizenship of the general" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/5", some 5⟩, rules := [{ kind := .duty, who := "sole proprietorship applicant", what := "include organization state and proprietor name and citizenship", quote := "state of organization of the sole" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/6", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include one or more valid filing bases", refs := [⟨UsLaw.Cfr.T37.«s2.34», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.44», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.45», "", none⟩], quote := "One or more bases for filing" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/7", some 7⟩, rules := [{ kind := .duty, who := "multi-class applicant", what := "comply with § 2.86", refs := [⟨UsLaw.Cfr.T37.«s2.86», "", none⟩], quote := "compliance with § 2.86" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/8", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "pay filing fee for each class", quote := "filing fee for each class of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/9", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "include compliant, dated, signed verified statement", refs := [⟨UsLaw.Cfr.T37.«s2.33», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.44», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.45», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.193», "e/1", some 9⟩], quote := "verified statement that meets the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/10", some 10⟩, rules := [{ kind := .duty, who := "applicant not claiming standard characters", what := "attach digitized mark image and show color if included", quote := "attach a digitized image of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/11", some 11⟩, rules := [{ kind := .duty, who := "applicant claiming standard characters", what := "use mark comprised only of standard character set", quote := "characters in the Office's standard character" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/12", some 12⟩, rules := [{ kind := .duty, who := "applicant with color mark", what := "include color statement, description, and feature claim", quote := "statement naming the color(s) and describing" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/13", some 13⟩, rules := [{ kind := .duty, who := "applicant with non-standard characters mark", what := "include description of mark", quote := "description of the mark" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/14", some 14⟩, rules := [{ kind := .duty, who := "applicant with non-English wording mark", what := "include English translation of wording", quote := "English translation of that wording" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/15", some 15⟩, rules := [{ kind := .duty, who := "applicant with non-Latin characters mark", what := "include transliteration of characters", quote := "transliteration of those characters" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/16", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/16/i", some 17⟩, rules := [{ kind := .duty, who := "applicant with mark including living individual's likeness", what := "include statement identifying individual and written consent", quote := "statement that identifies the living individual" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/16/ii", some 18⟩, rules := [{ kind := .duty, who := "applicant with mark including non-living individual likeness", what := "include statement that name/likeness does not identify living", quote := "statement that the name or likeness" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/17", some 19⟩, rules := [{ kind := .duty, who := "applicant owning prior registration with different owner name", what := "include claim of ownership identified by registration numbers", refs := [⟨UsLaw.Cfr.T37.«s2.36», "", none⟩], quote := "claim of ownership of the registration(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/18", some 20⟩, rules := [{ kind := .duty, who := "concurrent use applicant", what := "comply with § 2.42", refs := [⟨UsLaw.Cfr.T37.«s2.42», "", none⟩], quote := "compliance with § 2.42" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/19", some 21⟩, rules := [{ kind := .duty, who := "applicant not domiciled in US or territories", what := "designate qualified attorney and include contact/bar information", refs := [⟨UsLaw.Cfr.T37.«s2.11», "a", some 0⟩], quote := "designate an attorney as the applicant's" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "a/20", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "include correctly classified goods/services from Acceptable Identification Manual", quote := "Correctly classified goods and/or services, with" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "b", some 23⟩, rules := [{ kind := .duty, who := "applicant", what := "pay fee required by § 2.6(a)(1)(iv)", cond := ["application fails any requirement of (a)(1) through (19)"], refs := [⟨UsLaw.Cfr.T37.«s2.22», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.22», "a/19", some 21⟩], quote := "applicant must pay the fee required" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "c", some 24⟩, rules := [{ kind := .duty, who := "applicant", what := "pay fee required by § 2.6(a)(1)(v)", cond := ["application fails requirements of paragraph (a)(20)"], refs := [⟨UsLaw.Cfr.T37.«s2.22», "a/20", some 22⟩], quote := "pay the fee required by § 2.6(a)(1)(v)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.22», "d", some 25⟩, rules := [{ kind := .duty, who := "applicant", what := "pay fee under § 2.6(a)(1)(vi) for each affected class", cond := ["fails (a)(20) and class identification exceeds 1,000 characters"], refs := [⟨UsLaw.Cfr.T37.«s2.22», "a/20", some 22⟩], quote := "pay the fee required by § 2.6(a)(1)(vi)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s2_23 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.23», "a", some 0⟩, rules := [{ kind := .duty, who := "person filing trademark correspondence", what := "submit all trademark correspondence through TEAS", exc := ["stated otherwise in this chapter"], quote := "all trademark correspondence must be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.23», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant, registrant, or proceeding party", what := "provide and maintain valid correspondence email address", quote := "must provide and maintain a valid" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.23», "c", some 2⟩, rules := [{ kind := .exemption, who := "national of TLT-only acceding country", what := "exempt from TEAS and email requirements", exc := ["submissions under §§ 2.91, 2.93, and 2.149"], refs := [⟨UsLaw.Cfr.T37.«s2.23», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.23», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.91», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.93», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.149», "", none⟩], quote := "paragraphs (a) and (b) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.23», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant and registrant", what := "monitor application/registration status in USPTO electronic systems", refs := [⟨UsLaw.Cfr.T37.«s2.23», "d/1", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.23», "d/2", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.23», "d/3", some 6⟩], quote := "responsible for monitoring the status of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.23», "d/1", some 4⟩, rules := [{ kind := .duty, who := "applicant and registrant", what := "monitor status at least every six months", when := "between filing date and registration issuance", quote := "least every six months between the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.23», "d/2", some 5⟩, rules := [{ kind := .duty, who := "registrant", what := "monitor status at least every six months", when := "from post-registration filing until notice of acceptance", quote := "least every six months until the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.23», "d/3", some 6⟩, rules := [{ kind := .duty, who := "registrant", what := "monitor status at least every three months", when := "after notice of expungement/reexamination until termination notice", refs := [⟨UsLaw.Cfr.T37.«s2.92», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.94», "", none⟩], quote := "least every three months until the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s2_24 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.24», "a", some 0⟩, rules := [{ kind := .permission, who := "non-US-domiciled applicant or registrant", what := "designate domestic representative", quote := "may designate a domestic representative" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.24», "b", some 1⟩, rules := [{ kind := .duty, who := "person designating, changing, or revoking representative", what := "provide representative name, email, postal address, and signature", refs := [⟨UsLaw.Cfr.T37.«s2.193», "e/8", some 23⟩], quote := "must set forth the name, email" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.24», "c", some 2⟩, rules := [{ kind := .effect, who := "domestic representative designation", what := "does not authorize person to represent applicant/registrant", quote := "does not authorize the person designated" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2_25 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.25», "", none⟩, rules := [{ kind := .effect, who := "documents filed by applicant or registrant", what := "become official record and will not be returned/removed", exc := ["provided in § 2.27(e)"], refs := [⟨UsLaw.Cfr.T37.«s2.27», "e", some 4⟩], quote := "become part of the official record" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_27 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.27», "a", some 0⟩, rules := [{ kind := .right, who := "public", what := "inspect index of pending applications as soon as practicable", quote := "will be available for public inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.27», "b", some 1⟩, rules := [{ kind := .right, who := "person requesting in writing", what := "access pending application file prior to publication", exc := ["provided in paragraph (e)"], refs := [⟨UsLaw.Cfr.T37.«s2.80», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.27», "e", some 4⟩], quote := "access to the file of a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.27», "c", some 2⟩, rules := [{ kind := .effect, who := "Director and TTAB decisions in applications/proceedings", what := "published or available for inspection or publication", quote := "Decisions of the Director and the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.27», "d", some 3⟩, rules := [{ kind := .right, who := "public", what := "inspect official records of applications and obtain copies", exc := ["provided in paragraph (e)"], refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.27», "e", some 4⟩], quote := "available for public inspection and copies" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.27», "e", some 4⟩, rules := [{ kind := .duty, who := "Office, court, or Board", what := "keep sealed filings confidential and not publicly available", exc := ["otherwise ordered or voluntarily disclosed by protected party"], quote := "shall be kept confidential and shall" },
+        { kind := .duty, who := "filer", what := "file only confidential portions of TTAB filings under seal", when := "possible", quote := "only confidential portions of filings with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s2_32 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit application in English", refs := [⟨UsLaw.Cfr.T37.«s2.32», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s2.32», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.32», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.32», "a/4", some 9⟩, ⟨UsLaw.Cfr.T37.«s2.32», "a/5", some 10⟩, ⟨UsLaw.Cfr.T37.«s2.32», "a/6", some 11⟩, ⟨UsLaw.Cfr.T37.«s2.32», "a/7", some 12⟩, ⟨UsLaw.Cfr.T37.«s2.32», "a/8", some 13⟩, ⟨UsLaw.Cfr.T37.«s2.32», "a/9", some 14⟩, ⟨UsLaw.Cfr.T37.«s2.32», "a/10", some 15⟩], quote := "application must be in English and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include request for registration", quote := "A request for registration" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include name, domicile address, and email address", exc := ["national of TLT-only country (email exempt)"], quote := "name, domicile address, and email address" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include legal entity type and citizenship of applicant", quote := "legal entity type and citizenship of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "juristic applicant", what := "include organizing jurisdiction", quote := "jurisdiction (usually state or nation) under" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "domestic partnership applicant", what := "include names and citizenship of general partners", quote := "names and citizenship of the general" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "a/3/iv", some 7⟩, rules := [{ kind := .duty, who := "domestic joint venture applicant", what := "include names and citizenship of active members", quote := "names and citizenship of the active" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "a/3/v", some 8⟩, rules := [{ kind := .duty, who := "sole proprietorship applicant", what := "include organization state and proprietor name and citizenship", quote := "state of organization of the sole" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "a/4", some 9⟩, rules := [{ kind := .duty, who := "applicant represented by attorney", what := "include attorney name, postal address, email, and bar info", refs := [⟨UsLaw.Cfr.T37.«s11.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s11.14», "", none⟩], quote := "attorney's name, postal address, email address" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "a/5", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "include one or more bases", refs := [⟨UsLaw.Cfr.T37.«s2.34», "a", some 0⟩], quote := "One or more bases, as required" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "a/6", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "list goods or services used or intended to use", quote := "list of the particular goods or" },
+        { kind := .prohibition, who := "applicant under section 44", what := "exceed scope of foreign application or registration goods/services", quote := "may not exceed the scope of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "a/7", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "include international class of goods or services, if known", refs := [⟨UsLaw.Cfr.T37.«s6.1», "", none⟩], quote := "international class of goods or services" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "a/8", some 13⟩, rules := [{ kind := .duty, who := "applicant with non-standard characters mark", what := "include description of mark", quote := "description of the mark" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "a/9", some 14⟩, rules := [{ kind := .duty, who := "applicant with non-English wording mark", what := "include English translation of wording", quote := "English translation of that wording" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "a/10", some 15⟩, rules := [{ kind := .duty, who := "applicant with non-Latin characters mark", what := "include transliteration and English translation or statement", quote := "transliteration of those characters, and either" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "b", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "include compliant verified statement", refs := [⟨UsLaw.Cfr.T37.«s2.33», "", none⟩], quote := "must include a verified statement that" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "c", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "include drawing meeting § 2.51 and § 2.52", refs := [⟨UsLaw.Cfr.T37.«s2.51», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.52», "", none⟩], quote := "must include a drawing that meets" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "d", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "pay fee required by § 2.6 per class", refs := [⟨UsLaw.Cfr.T37.«s2.6», "", none⟩], quote := "include the fee required by §" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "e", some 19⟩, rules := [{ kind := .other, who := "multiple-class applicant", what := "requirements set forth in § 2.86", refs := [⟨UsLaw.Cfr.T37.«s2.86», "", none⟩], quote := "For the requirements of a multiple-class" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "f", some 20⟩, rules := [{ kind := .other, who := "collective mark applicant", what := "requirements set forth in § 2.44", refs := [⟨UsLaw.Cfr.T37.«s2.44», "", none⟩], quote := "requirements of all collective mark applications" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.32», "g", some 21⟩, rules := [{ kind := .other, who := "certification mark applicant", what := "requirements set forth in § 2.45", refs := [⟨UsLaw.Cfr.T37.«s2.45», "", none⟩], quote := "requirements of a certification mark application" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s2_33 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.33», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "include a verified statement in the application", quote := "application must include a verified statement." }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.33», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "allege required facts in verified statement for section 1(a) application", scope := "application under section 1(a)", quote := "verified statement must allege: That the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.33», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "allege required facts in verified statement for section 1(b) or 44 application", scope := "application under section 1(b) or 44", quote := "verified statement must allege: That the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.33», "c", some 4⟩, rules := [{ kind := .power, who := "Office", what := "require applicant to submit substitute verified statement", cond := ["statement not filed within reasonable time after signing"], quote := "Office may require the applicant to submit" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.33», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.33», "e", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include specified allegations in verified statement", scope := "application under section 66(a)", quote := "verified statement, which is part of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.33», "f", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "modify verified statement to state no other person except as specified", scope := "application for concurrent use under § 2.42", refs := [⟨UsLaw.Cfr.T37.«s2.33», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.42», "", none⟩], quote := "verified statement in paragraph (b)(1) of" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s2_34 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "include one or more of five specified filing bases", quote := "must include one or more of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit verified statement mark is in use in commerce", scope := "application under section 1(a)", quote := "applicant's verified statement that the mark" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "specify date of first use of mark anywhere", scope := "application under section 1(a)", quote := "date of the applicant's first use" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "specify date of first use of mark in commerce", scope := "application under section 1(a)", quote := "date of the applicant's first use" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "submit one specimen showing use of mark in commerce", scope := "application under section 1(a)", quote := "One specimen showing how the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/1/v", some 6⟩, rules := [{ kind := .exemption, who := "applicant", what := "provide dates of use for only one item per class", cond := ["application specifies multiple items in class"], refs := [⟨UsLaw.Cfr.T37.«s2.34», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.34», "a/1/iii", some 4⟩], quote := "dates of use in paragraphs (a)(1)(ii)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/2", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "verify bona fide intention to use mark in commerce", scope := "application under section 1(b)", quote := "applicant must verify that the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/3/i", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "submit verified statement of bona fide intent to use", scope := "application under section 44(e)", quote := "applicant's verified statement that the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/3/ii", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "submit copy of registration and translation if not English", scope := "application under section 44(e)", quote := "true copy, a photocopy, a certification," }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/3/iii", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "submit proof of renewal and translation if not English", cond := ["foreign registration expires before US registration issues"], scope := "application under section 44(e)", quote := "submit a true copy, a photocopy," }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/4/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/4/i/A", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "specify filing date, serial number, and country of application", exc := ["applicant states basis under paragraph (a)(4)(i)(B)"], when := "before publication or registration on Supplemental Register", scope := "application under section 44(d)", refs := [⟨UsLaw.Cfr.T37.«s2.34», "a/4/i/B", some 15⟩], quote := "Specify the filing date, serial number" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/4/i/B", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "state application is based upon subsequent regularly filed application", exc := ["applicant specifies details under paragraph (a)(4)(i)(A)"], when := "before publication or registration on Supplemental Register", scope := "application under section 44(d)", refs := [⟨UsLaw.Cfr.T37.«s2.34», "a/4/i/A", some 14⟩], quote := "State that the application is based" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/4/ii", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "submit verified statement of bona fide intent to use", scope := "application under section 44(d)", quote := "applicant's verified statement that the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/4/iii", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "establish basis under section 1 or 44 of Act", when := "before approval for publication or Supplemental Register", scope := "application under section 44(d)", quote := "applicant must establish a basis under section" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "a/5", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "include signed declaration meeting § 2.33(a), (e) requirements", scope := "application under section 66(a)", refs := [⟨UsLaw.Cfr.T37.«s2.33», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.33», "e", some 6⟩], quote := "must contain a signed declaration that meets" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.34», "b", some 19⟩, rules := [{ kind := .permission, who := "applicant", what := "claim more than one basis in application", cond := ["applicant satisfies all requirements for bases claimed"], scope := "application under section 1 or 44", quote := "applicant may claim more than one basis," }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s2_35 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.35», "a", some 0⟩, rules := [{ kind := .prohibition, who := "applicant", what := "add, substitute or delete a basis", exc := ["applicant meets transformation requirements under section 70(c) and § 7.31"], scope := "application under section 66(a)", refs := [⟨UsLaw.Cfr.T37.«s7.31», "", none⟩], quote := "applicant may not add, substitute or delete" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.35», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.35», "b/1", some 2⟩, rules := [{ kind := .permission, who := "applicant", what := "add, substitute, or delete a basis", cond := ["applicant meets all requirements for new basis"], when := "before publication for opposition", scope := "application under section 1 or 44", refs := [⟨UsLaw.Cfr.T37.«s2.34», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.44», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.45», "", none⟩], quote := "applicant may add or substitute a basis," }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.35», "b/2", some 3⟩, rules := [{ kind := .permission, who := "applicant", what := "add or substitute a basis with Director's express permission", cond := ["application not subject of inter partes proceeding"], when := "after publication", scope := "application under section 1 or 44", refs := [⟨UsLaw.Cfr.T37.«s2.133», "a", some 0⟩], quote := "only with the express permission of the" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.35», "b/3", some 4⟩, rules := [{ kind := .effect, who := "Office", what := "presume continuing valid basis and retain original filing date", exc := ["contradictory evidence in the record"], when := "applicant substitutes one basis for another", quote := "Office will presume that there was a" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.35», "b/4", some 5⟩, rules := [{ kind := .right, who := "applicant", what := "retain section 44(d) priority filing date", cond := ["section 44(d) basis properly claimed with another basis"], quote := "applicant will retain the priority filing date" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.35», "b/5", some 6⟩, rules := [{ kind := .permission, who := "applicant", what := "add or substitute section 44(d) basis", when := "within six-month priority period", quote := "add or substitute a section 44(d)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.35», "b/6", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "list each basis and specify goods, services, or organization", when := "applicant adds or substitutes a basis", quote := "applicant must list each basis and specify" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.35», "b/7", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "delete items covered solely by deleted basis", when := "applicant deletes a basis", quote := "applicant must also delete any goods, services," }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.35», "b/8", some 9⟩, rules := [{ kind := .prohibition, who := "applicant", what := "amend application to seek registration under section 1(a)", cond := ["section 1(b) basis claimed for identical items"], exc := ["applicant files allegation of use under 1(c) or 1(d)"], quote := "applicant may not amend the application to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s2_36 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.36», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "identify prior registrations of same or similar marks", cond := ["owner in Office records differs from application"], quote := "Prior registrations of the same or similar" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_37 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.37», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "include description of mark", cond := ["mark not in standard characters or required by attorney"], quote := "description of the mark must be included" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_38 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.38»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.38», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "assert dates of first use with explanatory statement", cond := ["first use by predecessor or related company"], refs := [⟨UsLaw.Cfr.T37.«s2.34», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.34», "a/1/iii", some 4⟩], quote := "dates of first use (§§ 2.34(a)(1) (ii)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.38», "b", some 1⟩, rules := [{ kind := .power, who := "Office", what := "require relationship details and proofs showing use inures to applicant", quote := "Office may require such details concerning" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2_41 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.41», "a", some 0⟩, rules := [{ kind := .permission, who := "Office", what := "accept prior registration, 5-year use, or evidence as prima facie distinctiveness", scope := "trademark or service mark", quote := "may be accepted as prima facie" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.41», "b", some 4⟩, rules := [{ kind := .permission, who := "Office", what := "accept prior registration, 5-year use, or evidence as prima facie distinctiveness", scope := "collective trademark or collective service mark", refs := [⟨UsLaw.Cfr.T37.«s2.41», "a", some 0⟩], quote := "may be accepted as prima facie" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.41», "c", some 8⟩, rules := [{ kind := .permission, who := "Office", what := "accept prior registration, 5-year use, or evidence as prima facie distinctiveness", scope := "collective membership mark", quote := "may be accepted as prima facie" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.41», "d", some 12⟩, rules := [{ kind := .permission, who := "Office", what := "accept prior registration, 5-year use, or evidence as prima facie distinctiveness", scope := "certification mark", refs := [⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/C", some 8⟩], quote := "may be accepted as prima facie" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.41», "e", some 16⟩, rules := [{ kind := .exemption, who := "applicant", what := "paragraph (d) does not apply to geographical regional origin certification marks", refs := [⟨UsLaw.Cfr.T37.«s2.41», "d", some 12⟩], quote := "Paragraph (d) of this section does" }] }],
+    worded := [some 0, some 4, some 8, some 12, some 16] }
+
+noncomputable def c_s2_42 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.42», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "assert use in commerce and include required application elements", when := "prior to seeking concurrent use", refs := [⟨UsLaw.Cfr.T37.«s2.44», "", none⟩, ⟨UsLaw.Cfr.T37.«s2.45», "", none⟩], quote := "application for registration on the Principal Register" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.42», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include verified statement indicating specified concurrent use information", refs := [⟨UsLaw.Cfr.T37.«s2.42», "b/1", some 2⟩, ⟨UsLaw.Cfr.T37.«s2.42», "b/2", some 3⟩, ⟨UsLaw.Cfr.T37.«s2.42», "b/3", some 4⟩, ⟨UsLaw.Cfr.T37.«s2.42», "b/4", some 5⟩, ⟨UsLaw.Cfr.T37.«s2.42», "b/5", some 6⟩, ⟨UsLaw.Cfr.T37.«s2.42», "b/6", some 7⟩, ⟨UsLaw.Cfr.T37.«s2.42», "b/7", some 8⟩, ⟨UsLaw.Cfr.T37.«s2.42», "b/8", some 9⟩, ⟨UsLaw.Cfr.T37.«s2.42», "b/9", some 10⟩], quote := "applicant must also include a verified statement" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.42», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.42», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.42», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.42», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.42», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.42», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.42», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.42», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.42», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.42», "c", some 11⟩, rules := [{ kind := .other, who := "applicant", what := "see § 2.73 for requirements to amend to concurrent use", refs := [⟨UsLaw.Cfr.T37.«s2.73», "", none⟩], quote := "requirements to amend an application to concurrent" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.42», "d", some 12⟩, rules := [{ kind := .other, who := "applicant", what := "see § 2.99 for requirements of concurrent use proceeding", refs := [⟨UsLaw.Cfr.T37.«s2.99», "", none⟩], quote := "requirements of a concurrent use proceeding, see" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s2_43 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.43», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "specify and contain required elements modified for services", scope := "application to register a service mark", quote := "application shall specify and contain all" }] }],
+    worded := [none] }
+
+noncomputable def c_s2_44 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include requirements under specified subsections", refs := [⟨UsLaw.Cfr.T37.«s2.32», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.32», "c", some 17⟩, ⟨UsLaw.Cfr.T37.«s2.32», "d", some 18⟩], quote := "The requirements specified in § 2.32(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "list goods or services members use or intend", quote := "list of the particular goods or services" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "describe nature of membership organization", quote := "description of the nature of the membership" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/2/iii", some 5⟩, rules := [{ kind := .prohibition, who := "applicant", what := "exceed scope in foreign application or registration", scope := "U.S. application under section 44", quote := "may not exceed the scope" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/3/i", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "specify international class if known", refs := [⟨UsLaw.Cfr.T37.«s6.1», "", none⟩], quote := "international class of goods or services, if" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/3/ii", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "specify class 200 or assigned international classes", quote := "classification in U.S. Class 200" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/4/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/4/i/A", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "specify nature of control over mark use", scope := "application under section 1(a)", quote := "statement specifying the nature of the applicant's" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/4/i/B", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "provide member dates of first use", scope := "application under section 1(a)", quote := "date of the applicant's member's first" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/4/i/C", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "submit one specimen showing member use", scope := "application under section 1(a)", quote := "One specimen showing how a member uses" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/4/i/D", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "submit verified statement alleging specified facts", scope := "application under section 1(a)", quote := "verified statement alleging: That the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/4/ii", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "submit verified statement alleging specified intent facts", scope := "application under section 1(b)", quote := "verified statement alleging: That the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/4/iii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/4/iii/A", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "satisfy requirements of § 2.34(a)(3)(ii) and (iii)", scope := "application under section 44(e)", refs := [⟨UsLaw.Cfr.T37.«s2.34», "a/3/ii", some 10⟩, ⟨UsLaw.Cfr.T37.«s2.34», "a/3/iii", some 11⟩], quote := "The requirements of § 2.34(a)(3)(ii) and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/4/iii/B", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "submit verified statement under paragraph (a)(4)(ii)", scope := "application under section 44(e)", refs := [⟨UsLaw.Cfr.T37.«s2.44», "a/4/ii", some 15⟩], quote := "verified statement in accordance with paragraph (a)(4)(ii)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/4/iv", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/4/iv/A", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "satisfy requirements of § 2.34(a)(4)(i) and (iii)", scope := "application under section 44(d)", refs := [⟨UsLaw.Cfr.T37.«s2.34», "a/4/i", some 13⟩, ⟨UsLaw.Cfr.T37.«s2.34», "a/4/iii", some 17⟩], quote := "The requirements of § 2.34(a)(4)(i) and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/4/iv/B", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "submit verified statement under paragraph (a)(4)(ii)", scope := "application under section 44(d)", refs := [⟨UsLaw.Cfr.T37.«s2.44», "a/4/ii", some 15⟩], quote := "verified statement in accordance with paragraph (a)(4)(ii)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "a/4/v", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "submit verified statement alleging specified intent facts", scope := "application under section 66(a)", quote := "verified statement alleging that the applicant/holder" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "b/1", some 24⟩, rules := [{ kind := .power, who := "Office", what := "require applicant to submit substitute verified statement", cond := ["verified statement not filed within reasonable time"], refs := [⟨UsLaw.Cfr.T37.«s2.44», "a/4/i/D", some 14⟩, ⟨UsLaw.Cfr.T37.«s2.44», "a/4/ii", some 15⟩, ⟨UsLaw.Cfr.T37.«s2.44», "a/4/iii/B", some 18⟩, ⟨UsLaw.Cfr.T37.«s2.44», "a/4/iv/B", some 21⟩], quote := "Office may require the applicant to submit" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "b/2", some 25⟩, rules := [{ kind := .duty, who := "applicant", what := "allege use or intention as of filing date", cond := ["verified statement not filed with initial application"], refs := [⟨UsLaw.Cfr.T37.«s2.44», "a/4/i/D", some 14⟩, ⟨UsLaw.Cfr.T37.«s2.44», "a/4/ii", some 15⟩, ⟨UsLaw.Cfr.T37.«s2.44», "a/4/iii/B", some 18⟩, ⟨UsLaw.Cfr.T37.«s2.44», "a/4/iv/B", some 21⟩, ⟨UsLaw.Cfr.T37.«s2.44», "a/4/v", some 22⟩], quote := "verified statement must also allege that, as" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "c", some 26⟩, rules := [{ kind := .permission, who := "applicant", what := "claim more than one basis", cond := ["applicant satisfies all requirements for bases claimed"], scope := "application under section 1 or 44", quote := "applicant may claim more than one basis" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "d", some 27⟩, rules := [{ kind := .duty, who := "applicant", what := "modify verified statement to include concurrent users", scope := "application for concurrent use under § 2.42", refs := [⟨UsLaw.Cfr.T37.«s2.44», "a/4/i/D", some 14⟩, ⟨UsLaw.Cfr.T37.«s2.42», "", none⟩], quote := "verified statement in paragraph (a)(4)(i)(D) of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.44», "e", some 28⟩, rules := [{ kind := .procedure, who := "applicant", what := "see § 2.86 for multiple-class applications", refs := [⟨UsLaw.Cfr.T37.«s2.86», "", none⟩], quote := "For the requirements of a multiple-class application" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s2_45 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include requirements under specified subsections", refs := [⟨UsLaw.Cfr.T37.«s2.32», "a", some 0⟩, ⟨UsLaw.Cfr.T37.«s2.32», "c", some 17⟩, ⟨UsLaw.Cfr.T37.«s2.32», "d", some 18⟩], quote := "The requirements specified in § 2.32(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "list goods or services authorized users use", quote := "list of the particular goods or services" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "classify under Class A, B, or international", quote := "classification in U.S. Class A" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/A", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "specify certification content about goods or services", scope := "application under section 1(a)", quote := "statement specifying what the applicant is certifying" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/B", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "submit copy of certification standards", scope := "application under section 1(a)", quote := "copy of the certification standards governing use" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/C", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "state applicant is not engaged in production", scope := "application under section 1(a)", quote := "statement that the applicant is not engaged" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/D", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "specify dates of authorized user first use", scope := "application under section 1(a)", quote := "date of the applicant's authorized user's" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/E", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "provide specimen of authorized user mark use", scope := "application under section 1(a)", quote := "One specimen showing how an authorized user" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/F", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "submit verified statement alleging specified facts", scope := "application under section 1(a)", quote := "verified statement alleging: That the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii/A", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "specify certification content about goods or services", scope := "application under section 1(b)", quote := "statement specifying what the applicant will be" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii/B", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "state applicant will not engage in production", scope := "application under section 1(b)", quote := "statement that the applicant will not engage" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii/C", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "submit verified statement alleging specified intent facts", scope := "application under section 1(b)", quote := "verified statement alleging: That the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/iii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/iii/A", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "satisfy requirements of § 2.34(a)(3)(ii) and (iii)", scope := "application under section 44(e)", refs := [⟨UsLaw.Cfr.T37.«s2.34», "a/3/ii", some 10⟩, ⟨UsLaw.Cfr.T37.«s2.34», "a/3/iii", some 11⟩], quote := "The requirements of § 2.34(a)(3)(ii) and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/iii/B", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "satisfy requirements in paragraphs (a)(4)(ii)(A) and (B)", scope := "application under section 44(e)", refs := [⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii/A", some 13⟩, ⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii/B", some 14⟩], quote := "The requirements in paragraphs (a)(4)(ii)(A) and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/iii/C", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "submit verified statement under paragraph (a)(4)(ii)(C)", scope := "application under section 44(e)", refs := [⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii/C", some 15⟩], quote := "verified statement in accordance with paragraph (a)(4)(ii)(C)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/iv", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/iv/A", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "satisfy requirements of § 2.34(a)(4)(i) and (iii)", scope := "application under section 44(d)", refs := [⟨UsLaw.Cfr.T37.«s2.34», "a/4/i", some 13⟩, ⟨UsLaw.Cfr.T37.«s2.34», "a/4/iii", some 17⟩], quote := "The requirements of § 2.34(a)(4)(i) and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/iv/B", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "satisfy requirements in paragraphs (a)(4)(ii)(A) and (B)", scope := "application under section 44(d)", refs := [⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii/A", some 13⟩, ⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii/B", some 14⟩], quote := "The requirements in paragraphs (a)(4)(ii)(A) and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/iv/C", some 23⟩, rules := [{ kind := .duty, who := "applicant", what := "submit verified statement under paragraph (a)(4)(ii)(C)", scope := "application under section 44(d)", refs := [⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii/C", some 15⟩], quote := "verified statement in accordance with paragraph (a)(4)(ii)(C)" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/v", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/v/A", some 25⟩, rules := [{ kind := .duty, who := "applicant", what := "satisfy requirements of paragraphs (a)(4)(ii)(A) and (B)", scope := "application under section 66(a)", refs := [⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii/A", some 13⟩, ⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii/B", some 14⟩], quote := "The requirements of paragraphs (a)(4)(ii)(A) and" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "a/4/v/B", some 26⟩, rules := [{ kind := .duty, who := "applicant", what := "submit verified statement alleging specified intent facts", scope := "application under section 66(a)", quote := "verified statement alleging that the applicant/holder" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "b/1", some 28⟩, rules := [{ kind := .power, who := "Office", what := "require applicant to submit substitute verified statement", cond := ["verified statement not filed within reasonable time"], refs := [⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/F", some 11⟩, ⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii/C", some 15⟩, ⟨UsLaw.Cfr.T37.«s2.45», "a/4/iii/C", some 19⟩, ⟨UsLaw.Cfr.T37.«s2.45», "a/4/iv/C", some 23⟩], quote := "Office may require the applicant to submit" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "b/2", some 29⟩, rules := [{ kind := .duty, who := "applicant", what := "allege use or intention as of filing date", cond := ["verified statement not filed with initial application"], refs := [⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/F", some 11⟩, ⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii/C", some 15⟩, ⟨UsLaw.Cfr.T37.«s2.45», "a/4/iii/C", some 19⟩, ⟨UsLaw.Cfr.T37.«s2.45», "a/4/iv/C", some 23⟩, ⟨UsLaw.Cfr.T37.«s2.45», "a/4/v/B", some 26⟩], quote := "verified statement must also allege that, as" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "c", some 30⟩, rules := [{ kind := .permission, who := "applicant", what := "claim more than one basis", cond := ["applicant satisfies all requirements for bases claimed"], scope := "application under section 1 or 44", quote := "applicant may claim more than one basis" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "d", some 31⟩, rules := [{ kind := .duty, who := "applicant", what := "modify verified statement to include concurrent users", scope := "application for concurrent use under § 2.42", refs := [⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/F", some 11⟩, ⟨UsLaw.Cfr.T37.«s2.42», "", none⟩], quote := "verified statement in paragraph (a)(4)(i)(F) of" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "e", some 32⟩, rules := [{ kind := .procedure, who := "applicant", what := "see § 2.86 for multiple-class applications", refs := [⟨UsLaw.Cfr.T37.«s2.86», "", none⟩], quote := "For the requirements of a multiple-class application" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s2.45», "f", some 33⟩, rules := [{ kind := .prohibition, who := "applicant", what := "include certification mark and another mark in application", quote := "single application may not include a certification" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s2_46 : Coverage :=
+  { sec := UsLaw.Cfr.T37.«s2.46»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T37.«s2.46», "", none⟩, rules := [{ kind := .effect, who := "all applications", what := "treated as seeking registration on Principal Register", exc := ["otherwise stated in the application"], quote := "All applications will be treated as seeking" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s11_802, c_s11_803, c_s11_804, c_s11_9, c_s11_901, c_s150_1, c_s150_2, c_s150_3, c_s150_4, c_s150_5, c_s150_6, c_s2_101, c_s2_102, c_s2_104, c_s2_105, c_s2_106, c_s2_107, c_s2_11, c_s2_111, c_s2_112, c_s2_113, c_s2_114, c_s2_115, c_s2_116, c_s2_117, c_s2_118, c_s2_119, c_s2_120, c_s2_121, c_s2_122, c_s2_123, c_s2_124, c_s2_125, c_s2_126, c_s2_127, c_s2_128, c_s2_129, c_s2_130, c_s2_131, c_s2_132, c_s2_133, c_s2_134, c_s2_135, c_s2_136, c_s2_141, c_s2_142, c_s2_144, c_s2_145, c_s2_146, c_s2_147, c_s2_148, c_s2_149, c_s2_151, c_s2_153, c_s2_154, c_s2_155, c_s2_156, c_s2_158, c_s2_160, c_s2_161, c_s2_162, c_s2_163, c_s2_164, c_s2_165, c_s2_166, c_s2_167, c_s2_168, c_s2_17, c_s2_171, c_s2_172, c_s2_173, c_s2_174, c_s2_175, c_s2_176, c_s2_177, c_s2_18, c_s2_181, c_s2_182, c_s2_183, c_s2_184, c_s2_185, c_s2_186, c_s2_189, c_s2_19, c_s2_190, c_s2_191, c_s2_192, c_s2_193, c_s2_194, c_s2_195, c_s2_196, c_s2_197, c_s2_198, c_s2_2, c_s2_20, c_s2_200, c_s2_201, c_s2_206, c_s2_207, c_s2_208, c_s2_209, c_s2_21, c_s2_22, c_s2_23, c_s2_24, c_s2_25, c_s2_27, c_s2_32, c_s2_33, c_s2_34, c_s2_35, c_s2_36, c_s2_37, c_s2_38, c_s2_41, c_s2_42, c_s2_43, c_s2_44, c_s2_45, c_s2_46]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s2_84, c_s2_85, c_s2_86, c_s2_87, c_s2_88, c_s2_89, c_s2_91, c_s2_92, c_s2_93, c_s2_94, c_s2_99, c_s3_1, c_s3_11, c_s3_16, c_s3_21, c_s3_24, c_s3_25, c_s3_26, c_s3_27, c_s3_28, c_s3_31, c_s3_34, c_s3_41, c_s3_51, c_s3_54, c_s3_56, c_s3_58, c_s3_61, c_s3_71, c_s3_73, c_s3_81, c_s3_85, c_s4_1, c_s4_2, c_s4_3, c_s4_4, c_s4_5, c_s4_6, c_s5_1, c_s5_11].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s5_12, c_s5_13, c_s5_14, c_s5_15, c_s5_18, c_s5_19, c_s5_2, c_s5_20, c_s5_25, c_s5_3, c_s5_4, c_s5_5, c_s6_1, c_s6_2, c_s6_3, c_s6_4, c_s7_1, c_s7_11, c_s7_12, c_s7_13, c_s7_14, c_s7_21, c_s7_22, c_s7_23, c_s7_24, c_s7_25, c_s7_26, c_s7_27, c_s7_28, c_s7_29, c_s7_3, c_s7_30, c_s7_31, c_s7_36, c_s7_4, c_s7_6, c_s7_7, c_s102_1, c_s102_2, c_s102_3, c_s102_4, c_s102_5, c_s102_6, c_s102_7, c_s102_9, c_s11_1, c_s11_10, c_s11_101, c_s11_102, c_s11_103].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s11_104, c_s11_105, c_s11_106, c_s11_107, c_s11_108, c_s11_109, c_s11_11, c_s11_110, c_s11_111, c_s11_112, c_s11_113, c_s11_114, c_s11_115, c_s11_116, c_s11_117, c_s11_118, c_s11_14, c_s11_15, c_s11_16, c_s11_17, c_s11_18].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s11_19, c_s11_2, c_s11_20, c_s11_201, c_s11_203, c_s11_204, c_s11_21, c_s11_22, c_s11_23].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s11_802, c_s11_803, c_s11_804, c_s11_9, c_s11_901, c_s150_1, c_s150_2, c_s150_3, c_s150_4, c_s150_5, c_s150_6, c_s2_101, c_s2_102, c_s2_104, c_s2_105, c_s2_106, c_s2_107, c_s2_11, c_s2_111, c_s2_112, c_s2_113, c_s2_114, c_s2_115, c_s2_116, c_s2_117, c_s2_118, c_s2_119, c_s2_120, c_s2_121, c_s2_122, c_s2_123, c_s2_124, c_s2_125, c_s2_126, c_s2_127, c_s2_128, c_s2_129, c_s2_130, c_s2_131].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s2_132, c_s2_133, c_s2_134, c_s2_135, c_s2_136, c_s2_141, c_s2_142, c_s2_144, c_s2_145, c_s2_146, c_s2_147, c_s2_148, c_s2_149, c_s2_151, c_s2_153, c_s2_154, c_s2_155, c_s2_156, c_s2_158, c_s2_160, c_s2_161, c_s2_162, c_s2_163, c_s2_164, c_s2_165, c_s2_166, c_s2_167, c_s2_168, c_s2_17, c_s2_171, c_s2_172, c_s2_173, c_s2_174, c_s2_175, c_s2_176, c_s2_177, c_s2_18, c_s2_181, c_s2_182, c_s2_183, c_s2_184, c_s2_185, c_s2_186, c_s2_189, c_s2_19, c_s2_190, c_s2_191, c_s2_192, c_s2_193].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s2_194, c_s2_195, c_s2_196, c_s2_197, c_s2_198, c_s2_2, c_s2_20, c_s2_200, c_s2_201, c_s2_206, c_s2_207, c_s2_208, c_s2_209, c_s2_21, c_s2_22, c_s2_23, c_s2_24, c_s2_25, c_s2_27, c_s2_32, c_s2_33, c_s2_34, c_s2_35, c_s2_36, c_s2_37, c_s2_38, c_s2_41, c_s2_42, c_s2_43, c_s2_44, c_s2_45, c_s2_46].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T37.N4

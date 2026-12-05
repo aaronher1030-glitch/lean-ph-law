@@ -1,1934 +1,1494 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T14.S13
 import UsLaw.Cfr.T14.S14
-import UsLaw.Usc.T49.S3
 
 namespace UsLaw.Rules.Cfr.T14.N15
 open UsLaw
 
-noncomputable def c_s161_413 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s161.413»,
+noncomputable def c_s29_1309 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1309»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s161.413», "a", some 0⟩, rules := [{ kind := .duty, who := "each aircraft operator requesting reevaluation", what := "submit analysis, review evidence, and request to FAA", refs := [⟨UsLaw.Cfr.T14.«s161.413», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s161.413», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s161.413», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s161.409», "", none⟩, ⟨UsLaw.Cfr.T14.«s161.407», "", none⟩, ⟨UsLaw.Cfr.T14.«s161.411», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.413», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.413», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.413», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.413», "b", some 4⟩, rules := [{ kind := .duty, who := "the FAA", what := "publish notice with 45-day comment period or return incomplete submission", amt := "45 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.413», "c", some 5⟩, rules := [{ kind := .duty, who := "the FAA", what := "review submitted documentation and comments under § 161.305 conditions", refs := [⟨UsLaw.Cfr.T14.«s161.305», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1309», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "design and install required equipment to perform intended functions", quote := "The equipment, systems, and installations whose" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1309», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "analyze design to identify failure affecting capability or crew", quote := "The design of each item of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1309», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1309», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "design and install equipment so catastrophic failure is extremely improbable", quote := "The occurrence of any catastrophic failure" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1309», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "design and install equipment so major failure is improbable", quote := "The occurrence of any major failure" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1309», "b/3", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "ensure intermediate failure probability is inversely proportional to consequences", quote := "probability of the failure condition must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1309», "c", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "provide crew failure alerting means and minimize crew error", quote := "A means to alert the crew" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1309», "d", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "show compliance by analysis and tests accounting for factors", refs := [⟨UsLaw.Cfr.T14.«s29.1309», "d/1", some 7⟩, ⟨UsLaw.Cfr.T14.«s29.1309», "d/2", some 8⟩, ⟨UsLaw.Cfr.T14.«s29.1309», "d/3", some 9⟩, ⟨UsLaw.Cfr.T14.«s29.1309», "d/4", some 10⟩], quote := "Compliance with the requirements of this" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1309», "d/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1309», "d/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1309», "d/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1309», "d/4", some 10⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s161_415 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s161.415»,
+noncomputable def c_s29_1316 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1316»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s161.415», "a", some 0⟩, rules := [{ kind := .duty, who := "the FAA", what := "issue appropriate orders on whether criteria are met", when := "upon completing the reevaluation", refs := [⟨UsLaw.Cfr.T14.«s161.305», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.415», "b", some 1⟩, rules := [{ kind := .power, who := "the FAA", what := "withdraw approval or specify unmet criteria", cond := ["reevaluation concludes restriction does not meet criteria"], refs := [⟨UsLaw.Cfr.T14.«s161.305», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.415», "c", some 2⟩, rules := [{ kind := .duty, who := "the FAA", what := "publish reevaluation findings and notify petitioner and airport operator", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s161_417 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s161.417»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s161.417», "", none⟩, rules := [{ kind := .duty, who := "the operator of the affected airport", what := "rescind withdrawn restriction, notify FAA, and cease enforcement", refs := [⟨UsLaw.Cfr.T14.«s161.305», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s161_5 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s161.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s161.5», "", none⟩, rules := [{ kind := .definition, who := "Agreement", what := "written document signed by operator, affected operators, and new entrants", quote := "Agreement means a document in writing" },
-        { kind := .definition, who := "Aircraft operator", what := "owner operating aircraft, lessee operating aircraft, or their representative", quote := "Aircraft operator, for purposes of this part," },
-        { kind := .definition, who := "Airport", what := "land or water area used for landing/takeoff and appurtenant facilities", quote := "Airport means any area of land" },
-        { kind := .definition, who := "Airport noise study area", what := "area around airport within applicant-selected noise contour", quote := "Airport noise study area means that" },
-        { kind := .definition, who := "Airport operator", what := "airport proprietor", quote := "Airport operator means the airport proprietor." },
-        { kind := .definition, who := "Aviation user class", what := "specified air carrier, commuter, general aviation, military, government categories", quote := "Aviation user class means the following" },
-        { kind := .definition, who := "Day-night average sound level (DNL)", what := "24-hour average sound level in decibels with night weighting", quote := "Day-night average sound level (DNL) means" },
-        { kind := .definition, who := "Noise or access restrictions", what := "restrictions affecting access or noise from Stage 2 or 3 aircraft", quote := "Noise or access restrictions means restrictions" },
-        { kind := .definition, who := "Stage 2 aircraft", what := "aircraft complying with Stage 2 requirements", quote := "Stage 2 aircraft means an aircraft" },
-        { kind := .definition, who := "Stage 3 aircraft", what := "aircraft complying with Stage 3 requirements", quote := "Stage 3 aircraft means an aircraft" }] }],
-    worded := [none] }
-
-noncomputable def c_s161_501 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s161.501»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s161.501», "a", some 0⟩, rules := [{ kind := .procedure, who := "the FAA", what := "terminate grant eligibility and passenger facility charge authority", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.501», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any airport operator", what := "receive grant revenues or impose or collect PFC", cond := ["FAA determines airport imposes noncompliant restriction"], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s161_503 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s161.503»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s161.503», "", none⟩, rules := [{ kind := .duty, who := "the FAA", what := "undertake informal resolution upon complaint or evidence of violation", quote := "" },
-        { kind := .duty, who := "the airport operator", what := "respond in writing within 20 days and address deferral", when := "not later than 20 days after receipt", amt := "20 days", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s161_505 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s161.505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s161.505», "a", some 0⟩, rules := [{ kind := .procedure, who := "the FAA", what := "begin termination proceedings only if informal resolution fails", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.505», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.505», "b/1", some 2⟩, rules := [{ kind := .duty, who := "the FAA", what := "issue and publish notice of proposed termination", amt := "60 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.505», "b/2", some 3⟩, rules := [{ kind := .duty, who := "the FAA", what := "review submissions and consult with operator for at least 30 days", amt := "30 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.505», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.505», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "the airport operator", what := "advise FAA in writing to complete corrective action within 30 days", when := "within 10 days of receipt", amt := "10 days; 30 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.505», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "the airport operator", what := "provide FAA list of air carriers remitting PFC revenue", when := "within 10 days of receipt", amt := "10 days; 12 months", refs := [⟨UsLaw.Cfr.T14.«s158.3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.505», "b/4", some 7⟩, rules := [{ kind := .duty, who := "the FAA", what := "notify of compliance or issue termination order", refs := [⟨UsLaw.Cfr.T14.«s161.505», "b/4/i", some 8⟩, ⟨UsLaw.Cfr.T14.«s161.505», "b/4/ii", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.505», "b/4/i", some 8⟩, rules := [{ kind := .effect, who := "an order of the FAA", what := "terminate eligibility for new grants and discontinue grant payments", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.505», "b/4/ii", some 9⟩, rules := [{ kind := .effect, who := "an order of the FAA", what := "terminate authority to collect PFC or deny future applications", refs := [⟨UsLaw.Cfr.T14.«s158.29», "a/1/v", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.505», "b/5", some 10⟩, rules := [{ kind := .duty, who := "the FAA", what := "publish order and notify air carriers", refs := [⟨UsLaw.Cfr.T14.«s158.85», "f", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.505», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.505», "c/1", some 12⟩, rules := [{ kind := .duty, who := "the FAA", what := "issue and publish notice of proposed termination", amt := "30 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.505», "c/2", some 13⟩, rules := [{ kind := .duty, who := "the FAA", what := "review operator submissions and publish compliance notice if compliant", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.505», "c/3", some 14⟩, rules := [{ kind := .procedure, who := "the FAA", what := "follow paragraphs (b)(3) through (b)(5) procedures", cond := ["restriction is determined to violate Act or part"], refs := [⟨UsLaw.Cfr.T14.«s161.505», "b/3", some 4⟩, ⟨UsLaw.Cfr.T14.«s161.505», "b/4", some 7⟩, ⟨UsLaw.Cfr.T14.«s161.505», "b/5", some 10⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s161_7 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s161.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s161.7», "a", some 0⟩, rules := [{ kind := .exemption, who := "operational procedures submitted to FAA", what := "exempt from part 161 requirements", exc := ["procedures limit total operations or operating hours"], quote := "Aircraft operational procedures that must be" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.7», "b", some 1⟩, rules := [{ kind := .exemption, who := "airports with specified preexisting restrictions", what := "exempt from notice review and approval requirements", refs := [⟨UsLaw.Cfr.T14.«s161.7», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s161.7», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s161.7», "b/3", some 4⟩, ⟨UsLaw.Cfr.T14.«s161.7», "b/4", some 5⟩, ⟨UsLaw.Cfr.T14.«s161.7», "b/5", some 6⟩, ⟨UsLaw.Cfr.T14.«s161.7», "b/6", some 7⟩, ⟨UsLaw.Cfr.T14.«s161.7», "b/7", some 8⟩], quote := "do not apply to airports with" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.7», "b/1", some 2⟩, rules := [{ kind := .effect, who := "negotiated noise agreement in effect Nov 5 1990", what := "qualifies for exemption from notice, review, and approval requirements", when := "on November 5, 1990", refs := [⟨UsLaw.Cfr.T14.«s161.7», "b", some 1⟩], quote := "local action to enforce a negotiated" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.7», "b/2", some 3⟩, rules := [{ kind := .effect, who := "negotiated restriction agreed before Nov 5 1990", what := "qualifies for exemption from notice, review, and approval requirements", when := "before November 5, 1990", refs := [⟨UsLaw.Cfr.T14.«s161.7», "b", some 1⟩], quote := "local action to enforce a negotiated" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.7», "b/3", some 4⟩, rules := [{ kind := .effect, who := "intergovernmental agreement in effect Nov 5 1990", what := "qualifies for exemption from notice, review, and approval requirements", when := "on November 5, 1990", refs := [⟨UsLaw.Cfr.T14.«s161.7», "b", some 1⟩], quote := "intergovernmental agreement including airport aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.7», "b/4", some 5⟩, rules := [{ kind := .effect, who := "non-reducing amendment to restriction in effect Nov 5 1990", what := "qualifies for exemption from notice, review, and approval requirements", refs := [⟨UsLaw.Cfr.T14.«s161.7», "b", some 1⟩], quote := "subsequent amendment to an airport aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.7», "b/5", some 6⟩, rules := [{ kind := .effect, who := "stayed restriction adopted on or before Oct 1 1990", what := "qualifies for exemption if subsequently allowed by court", refs := [⟨UsLaw.Cfr.T14.«s161.7», "b", some 1⟩], quote := "restriction that was adopted by an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.7», "b/6", some 7⟩, rules := [{ kind := .effect, who := "replacement restriction not prohibiting Nov 5 1990 operations", what := "qualifies for exemption from notice, review, and approval requirements", refs := [⟨UsLaw.Cfr.T14.«s161.7», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s161.7», "b/5", some 6⟩], quote := "new restriction imposed by an airport" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.7», "b/7", some 8⟩, rules := [{ kind := .effect, who := "final portion of staged restriction adopted during 1988", what := "qualifies for exemption from notice, review, and approval requirements", refs := [⟨UsLaw.Cfr.T14.«s161.7», "b", some 1⟩], quote := "local action that represents the adoption" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.7», "c", some 9⟩, rules := [{ kind := .exemption, who := "Stage 3 restrictions with pre-Nov 5 1990 FAA working group", what := "exempt from subpart D requirements", exc := ["agreement entered with majority air carriers enforces restrictions"], quote := "requirements of subpart D of this" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.7», "d", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.7», "d/1", some 11⟩, rules := [{ kind := .effect, who := "existing law", what := "not eliminated, invalidated, or superseded by part 161", quote := "Existing law with respect to airport" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.7», "d/2", some 12⟩, rules := [{ kind := .effect, who := "proposed general aviation regulation initiated on or before Oct 1 1990", what := "not eliminated, invalidated, or superseded by part 161", when := "on or before October 1, 1990", quote := "Any proposed airport noise or access" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.7», "d/3", some 13⟩, rules := [{ kind := .effect, who := "Secretary of Transportation legal remedy authority", what := "not eliminated, invalidated, or superseded by part 161", quote := "authority of the Secretary of Transportation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s161_9 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s161.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s161.9», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.9», "a", some 0⟩, rules := [{ kind := .duty, who := "airport operator", what := "establish airport sound level and noise exposure under appendix A", quote := "must be established in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s161.9», "b", some 1⟩, rules := [{ kind := .duty, who := "airport operator", what := "use computer models to create noise contours under appendix A", quote := "must be in accordance with the" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s169_1 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s169.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s169.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "interested person", what := "apply for recommendation and certification", quote := "provide that any interested person may apply" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.1», "b", some 1⟩, rules := [{ kind := .exemption, who := "military or FAA projects", what := "exempt from this part", quote := "This part does not apply to projects" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s169_3 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s169.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s169.3», "a", some 0⟩, rules := [{ kind := .permission, who := "interested person", what := "apply to Administrator for recommendation and certification", quote := "Any interested person may apply to the Administrator" },
-        { kind := .procedure, who := "applicant", what := "file application with appropriate Regional or District Office", refs := [⟨UsLaw.Cfr.T14.«s169.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s169.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s169.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s169.3», "a/4", some 4⟩, ⟨UsLaw.Cfr.T14.«s169.3», "a/5", some 5⟩], quote := "The application shall be filed with the Regional" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.3», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "state required names, addresses, and interest", refs := [⟨UsLaw.Cfr.T14.«s169.3», "a", some 0⟩], quote := "The name and address of the applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.3», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "state location of airport and navigation facilities", refs := [⟨UsLaw.Cfr.T14.«s169.3», "a", some 0⟩], quote := "The location of the airport, and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.3», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "applicant", what := "state technical description of project", refs := [⟨UsLaw.Cfr.T14.«s169.3», "a", some 0⟩], quote := "A technical description of the project" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.3», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "state information in notice required by § 157.3", refs := [⟨UsLaw.Cfr.T14.«s169.3», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s157.3», "", none⟩], quote := "The information contained in the notice" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.3», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "state data relating to necessity for air commerce", refs := [⟨UsLaw.Cfr.T14.«s169.3», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s169.3», "a/5/i", some 6⟩, ⟨UsLaw.Cfr.T14.«s169.3», "a/5/ii", some 7⟩, ⟨UsLaw.Cfr.T14.«s169.3», "a/5/iii", some 8⟩, ⟨UsLaw.Cfr.T14.«s169.3», "a/5/iv", some 9⟩], quote := "All available pertinent data relating to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.3», "a/5/i", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "state number and type of aircraft", refs := [⟨UsLaw.Cfr.T14.«s169.3», "a/5", some 5⟩], quote := "The number and type of aircraft that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.3», "a/5/ii", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "state present and expected level of activity", refs := [⟨UsLaw.Cfr.T14.«s169.3», "a/5", some 5⟩], quote := "The present and expected level of activity" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.3», "a/5/iii", some 8⟩, rules := [{ kind := .procedure, who := "applicant", what := "state special use of airport or facility", refs := [⟨UsLaw.Cfr.T14.«s169.3», "a/5", some 5⟩], quote := "Any special use of the airport or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.3», "a/5/iv", some 9⟩, rules := [{ kind := .procedure, who := "applicant", what := "state relationship to other Federal agency functions", refs := [⟨UsLaw.Cfr.T14.«s169.3», "a/5", some 5⟩], quote := "the relationship of the airport or facility" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.3», "b", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.3», "b/1", some 11⟩, rules := [{ kind := .effect, who := "project approval under 49 U.S.C. 1701", what := "has effect of recommendation and certification", quote := "has the effect of a recommendation" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.3», "b/2", some 12⟩, rules := [{ kind := .effect, who := "inclusion in National Airport System Plan", what := "has effect of recommendation and certification", cond := ["notice given under § 157.3", "no objection determined"], refs := [⟨UsLaw.Cfr.T14.«s169.3», "b/2/i", some 13⟩, ⟨UsLaw.Cfr.T14.«s169.3», "b/2/ii", some 14⟩, ⟨UsLaw.Cfr.T14.«s157.3», "", none⟩], quote := "has the effect of a recommendation" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.3», "b/2/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.3», "b/2/ii", some 14⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s169_5 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s169.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s169.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "issue recommendation and certification", cond := ["facility necessary", "conforms to airspace plans", "complies with law"], quote := "The Administrator issues a recommendation and certification" },
-        { kind := .power, who := "Administrator", what := "grant recommendation and certification subject to conditions", quote := "The Administrator may grant the recommendation" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.5», "b", some 1⟩, rules := [{ kind := .effect, who := "recommendation and certification", what := "does not extend to modified version or additional area", quote := "does not extend to a modified version" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.5», "c", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify applicant of grounds for denial", cond := ["application is denied"], quote := "If the application is denied the Administrator" },
-        { kind := .power, who := "Administrator", what := "revoke recommendation and certification for proper cause", quote := "The Administrator may revoke a recommendation" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s169.5», "d", some 3⟩, rules := [{ kind := .power, who := "Regional Airports Division Managers", what := "exercise authority of Administrator within their respective regions", quote := "The authority of the Administrator under this" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1316», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1316», "a/1", some 1⟩, rules := [{ kind := .duty, who := "critical electrical/electronic system", what := "ensure function not adversely affected by lightning", quote := "The function is not adversely affected" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1316», "a/2", some 2⟩, rules := [{ kind := .duty, who := "critical electrical/electronic system", what := "automatically recover normal operation timely after lightning", quote := "The system automatically recovers normal operation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1316», "b", some 3⟩, rules := [{ kind := .duty, who := "adverse-condition electrical/electronic system", what := "recover normal operation timely after lightning exposure", quote := "recovers normal operation in a timely" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s170_1 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s170.1»,
+noncomputable def c_s29_1317 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1317»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s170.1», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "set forth establishment and discontinuance criteria", quote := "sets forth establishment and discontinuance criteria" }] }],
-    worded := [none] }
-
-noncomputable def c_s170_11 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s170.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s170.11», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "set forth ATCT establishment and discontinuance criteria", quote := "sets forth establishment and discontinuance criteria" }] }],
-    worded := [none] }
-
-noncomputable def c_s170_13 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s170.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s170.13», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s170.13», "a/1", some 1⟩, rules := [{ kind := .duty, who := "candidate airport", what := "be open and available for use by public", quote := "must be open to and available for" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s170.13», "a/2", some 2⟩, rules := [{ kind := .duty, who := "candidate airport", what := "be recognized and contained in NPIAS", quote := "must be recognized by and contained within" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s170.13», "a/3", some 3⟩, rules := [{ kind := .duty, who := "airport owners/authorities", what := "enter into assurances guaranteeing operation during amortization period", quote := "must have entered into appropriate assurances" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s170.13», "a/4", some 4⟩, rules := [{ kind := .duty, who := "candidate airport", what := "furnish FAA appropriate land without cost for ATCT", quote := "must be furnished appropriate land without" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s170.13», "a/5", some 5⟩, rules := [{ kind := .duty, who := "candidate airport", what := "meet benefit-cost ratio criteria utilizing counts and projections", quote := "must meet the benefit-cost ratio criteria" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s170.13», "b", some 6⟩, rules := [{ kind := .effect, who := "candidate airport", what := "meets establishment criteria", cond := ["a/1", "a/2", "a/3", "a/4", "a/5", "BPV/CPV>=1.0"], refs := [⟨UsLaw.Cfr.T14.«s170.13», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s170.13», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s170.13», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s170.13», "a/4", some 4⟩, ⟨UsLaw.Cfr.T14.«s170.13», "a/5", some 5⟩, ⟨UsLaw.Cfr.T14.«s170.3», "", none⟩], quote := "meets the establishment criteria when it satisfies" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s170.13», "c", some 7⟩, rules := [{ kind := .effect, who := "satisfaction of criteria", what := "does not guarantee receipt of ATCT", refs := [⟨UsLaw.Cfr.T14.«s170.13», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s170.13», "b", some 6⟩], quote := "does not guarantee that the airport will" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s170_15 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s170.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s170.15», "", none⟩, rules := [{ kind := .effect, who := "ATCT", what := "subject to discontinuance", cond := ["BPV/CMPV<1.0"], quote := "subject to discontinuance when the continued operation" }] }],
-    worded := [none] }
-
-noncomputable def c_s170_3 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s170.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s170.3», "", none⟩, rules := [{ kind := .definition, who := "Air navigation facility (NAVAID)", what := "facility used, available, or designated for air navigation aid", quote := "Air navigation facility (NAVAID) means any" },
-        { kind := .definition, who := "Air traffic clearance", what := "ATC authorization to proceed under specified conditions", quote := "Air traffic clearance means an authorization by" },
-        { kind := .definition, who := "Air traffic control (ATC)", what := "service promoting safe, orderly, expeditious air traffic flow", quote := "Air traffic control (ATC) means a service" },
-        { kind := .definition, who := "Air traffic controller", what := "person authorized to provide air traffic service", quote := "Air traffic controller means a person authorized" },
-        { kind := .definition, who := "Aircraft operations", what := "airborne movement in terminal areas and fix counts", refs := [⟨UsLaw.Cfr.T14.«s170.3», "1", some 0⟩, ⟨UsLaw.Cfr.T14.«s170.3», "2", some 4⟩], quote := "Aircraft operations means the airborne movement" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s170.3», "1", some 0⟩, rules := [{ kind := .definition, who := "Local operations", what := "aircraft operations in local pattern, sight, or practice", refs := [⟨UsLaw.Cfr.T14.«s170.3», "1/i", some 1⟩, ⟨UsLaw.Cfr.T14.«s170.3», "1/ii", some 2⟩, ⟨UsLaw.Cfr.T14.«s170.3», "1/iii", some 3⟩], quote := "Local operations mean operations performed by aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s170.3», "1/i", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s170.3», "1/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s170.3», "1/iii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s170.3», "2", some 4⟩, rules := [{ kind := .definition, who := "Itinerant operations", what := "all aircraft operations other than local operations", refs := [⟨UsLaw.Cfr.T14.«s170.3», "1", some 0⟩], quote := "Itinerant operations mean all aircraft operations" },
-        { kind := .definition, who := "Airport traffic control tower", what := "terminal facility providing ATC services via communications", quote := "Airport traffic control tower means a terminal" },
-        { kind := .definition, who := "Alternate airport", what := "airport specified on flight plan for diversion", quote := "Alternate airport means an airport, specified on" },
-        { kind := .definition, who := "Approach", what := "flight path established by FAA for landing", quote := "Approach means the flight path established by" },
-        { kind := .definition, who := "Approach control facility", what := "terminal ATC facility providing approach control service", quote := "Approach control facility means a terminal air" },
-        { kind := .definition, who := "Arrival", what := "any aircraft arriving at an airport", quote := "Arrival means any aircraft arriving at an" },
-        { kind := .definition, who := "Benefit-cost ratio", what := "discounted life cycle benefits divided by life cycle costs", quote := "Benefit-cost ratio means the quotient of" },
-        { kind := .definition, who := "Ceiling", what := "vertical distance to lowest broken, overcast, or obscuring layer", quote := "Ceiling means the vertical distance between the" },
-        { kind := .definition, who := "Criteria", what := "standards used by FAA for establishment or discontinuance", quote := "Criteria means the standards used by the" },
-        { kind := .definition, who := "Departure", what := "any aircraft taking off from an airport", quote := "Departure means any aircraft taking off from" },
-        { kind := .definition, who := "Discontinuance", what := "withdrawal of service or facility from airport", quote := "Discontinuance means the withdrawal of a service" },
-        { kind := .definition, who := "Establishment", what := "provision of service or facility at candidate airport", quote := "Establishment means the provision of a service" },
-        { kind := .definition, who := "Instrument approach", what := "series of predetermined maneuvers under instrument flight conditions", quote := "Instrument approach means a series of predetermined" },
-        { kind := .definition, who := "Instrument flight rules (IFR)", what := "rules governing flight procedures under IMC", quote := "Instrument flight rules (IFR) means rules" },
-        { kind := .definition, who := "Instrument landing system (ILS)", what := "landing system guiding approach solely by cockpit instruments", quote := "Instrument landing system (ILS) means an" },
-        { kind := .definition, who := "Instrument meteorological conditions (IMC)", what := "weather conditions below minimums prescribed for VFR", quote := "Instrument meteorological conditions (IMC) means weather" },
-        { kind := .definition, who := "Instrument operation", what := "operation under IFR flight plan or ATC separation", quote := "Instrument operation means an aircraft operation in" },
-        { kind := .definition, who := "Life cycle benefits", what := "value of services provided to users over lifespan", quote := "Life cycle benefits means the value of" },
-        { kind := .definition, who := "Life cycle costs", what := "value of R&D, investment, O&M, and termination costs", quote := "Life cycle costs means the value of" },
-        { kind := .definition, who := "Maintenance costs", what := "costs incurred in servicing and maintaining facility", quote := "Maintenance costs means the costs incurred in" },
-        { kind := .definition, who := "Mean sea level (MSL)", what := "base commonly used in measuring altitudes", quote := "Mean sea level (MSL) means the base" },
-        { kind := .definition, who := "Microwave landing system (MLS)", what := "landing system enabling curved, closely spaced approaches", quote := "Microwave landing system (MLS) means a" },
-        { kind := .definition, who := "Noncommercial traffic", what := "aircraft operations conducted free of compensation", quote := "Noncommercial traffic means all aircraft operations" },
-        { kind := .definition, who := "Nonprecision approach procedure", what := "FAA standard for approaching IFR runway without glideslope", quote := "Nonprecision approach procedure means an FAA" },
-        { kind := .definition, who := "Nonscheduled commercial service", what := "carriage in air commerce not operated regularly", quote := "Nonscheduled commercial service means the carriage" },
-        { kind := .definition, who := "Present value (PV)", what := "discounted value of stream of future benefits/costs", quote := "Present value (PV) means the value" },
-        { kind := .definition, who := "PVB or BPV", what := "discounted value of life cycle benefits", quote := "PVB or BPV means the discounted value" },
-        { kind := .definition, who := "PVC or CPV", what := "discounted value of life cycle costs", quote := "PVC or CPV means the discounted value" },
-        { kind := .definition, who := "PVCM or CMPV", what := "discounted O&M costs less termination costs over life", quote := "PVCM or CMPV means the discounted value" },
-        { kind := .definition, who := "Runway", what := "defined rectangular area prepared for landing and takeoff", quote := "Runway means a defined rectangular area on" },
-        { kind := .definition, who := "Runway visual range", what := "horizontal distance pilot sees down runway from approach", quote := "Runway visual range means an instrumentally" },
-        { kind := .definition, who := "Scheduled commercial service", what := "carriage under parts 121 and 135 on schedule", quote := "Scheduled commercial service means the carriage" },
-        { kind := .definition, who := "Separation", what := "spacing of aircraft to achieve safe, orderly movement", quote := "Separation means the spacing of aircraft in" },
-        { kind := .definition, who := "Takeoff clearance", what := "airport traffic control tower authorization to take off", quote := "Takeoff clearance means authorization by an" },
-        { kind := .definition, who := "Tower cab", what := "ATC facility directing ground traffic, takeoffs, landings", quote := "Tower cab means an ATC facility located" },
-        { kind := .definition, who := "Traffic advisories", what := "advisories alerting pilots to proximate air traffic", quote := "Traffic advisories means advisories issued to" },
-        { kind := .definition, who := "Traffic pattern", what := "flow of aircraft on and near airport", quote := "Traffic pattern means the flow of aircraft" },
-        { kind := .definition, who := "VFR traffic", what := "aircraft operated solely in accordance with VFR", quote := "VFR traffic means aircraft operated solely" },
-        { kind := .definition, who := "Visual flight rules (VFR)", what := "rules governing flight procedures under visual conditions", quote := "Visual flight rules (VFR) means rules" },
-        { kind := .definition, who := "Visual meteorological conditions (VMC)", what := "meteorological conditions equal to or better than minima", quote := "Visual meteorological conditions (VMC) means meteorological" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s171_1 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.1», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "set forth requirements for non-Federal VOR approval", quote := "sets forth minimum requirements for the approval" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_101 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.101», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "set minimum requirements for approval and operation of non-Federal SDFs", quote := "This subpart sets forth minimum requirements" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_103 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.103», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit required facility information with IFR procedure request", refs := [⟨UsLaw.Cfr.T14.«s171.103», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.103», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s171.103», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.103», "a/4", some 4⟩, ⟨UsLaw.Cfr.T14.«s171.103», "a/5", some 5⟩], quote := "Each person who requests an IFR" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.103», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.103», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.103», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.103», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.103», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.103», "b", some 6⟩, rules := [{ kind := .duty, who := "Federal Aviation Administration", what := "advise owner of inspection results and required changes", when := "after FAA inspects and evaluates facility", quote := "advises the owner of the results" },
-        { kind := .duty, who := "owner", what := "correct deficiencies and operate facility for FAA in-service evaluation", when := "after FAA advice of results", quote := "owner must then correct the deficiencies" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s171_105 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.105», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.105», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "have suitable frequency channel available for IFR procedure approval", refs := [⟨UsLaw.Cfr.T14.«s171.105», "a", some 0⟩], quote := "suitable frequency channel must be available" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.105», "a/2", some 2⟩, rules := [{ kind := .duty, who := "facility", what := "meet performance requirements of §§ 171.109 and 171.111", refs := [⟨UsLaw.Cfr.T14.«s171.105», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.109», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.111», "", none⟩], quote := "performance, as determined by air and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.105», "a/3", some 3⟩, rules := [{ kind := .duty, who := "facility", what := "meet equipment installation requirements of § 171.113", refs := [⟨UsLaw.Cfr.T14.«s171.105», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.113», "", none⟩], quote := "installation of the equipment must meet" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.105», "a/4", some 4⟩, rules := [{ kind := .duty, who := "owner", what := "agree to operate and maintain facility per § 171.115", refs := [⟨UsLaw.Cfr.T14.«s171.105», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.115», "", none⟩], quote := "owner must agree to operate and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.105», "a/5", some 5⟩, rules := [{ kind := .duty, who := "owner", what := "agree to furnish periodic reports and permit FAA inspections", refs := [⟨UsLaw.Cfr.T14.«s171.105», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.117», "", none⟩], quote := "agree to furnish periodic reports as" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.105», "a/6", some 6⟩, rules := [{ kind := .duty, who := "owner", what := "assure FAA not to withdraw facility without permission", refs := [⟨UsLaw.Cfr.T14.«s171.105», "a", some 0⟩], quote := "assure the FAA that he will" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.105», "a/7", some 7⟩, rules := [{ kind := .duty, who := "owner", what := "bear all costs of requirements and pre-commissioning inspections", exc := ["FAA bears costs subject to budget"], refs := [⟨UsLaw.Cfr.T14.«s171.105», "a", some 0⟩], quote := "owner must bear all costs of" },
-        { kind := .permission, who := "FAA", what := "bear certain inspection and compliance costs", refs := [⟨UsLaw.Cfr.T14.«s171.105», "a", some 0⟩], quote := "FAA may bear certain of these" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.105», "b", some 8⟩, rules := [{ kind := .duty, who := "FAA", what := "commission facility as prerequisite to IFR procedure approval", cond := ["applicant meets requirements of paragraph (a)"], refs := [⟨UsLaw.Cfr.T14.«s171.105», "a", some 0⟩], quote := "FAA commissions the facility as a" },
-        { kind := .effect, who := "IFR approval", what := "withdrawn whenever facility fails to meet requirements", refs := [⟨UsLaw.Cfr.T14.«s171.105», "a", some 0⟩], quote := "approval is withdrawn at any time" },
-        { kind := .duty, who := "Federal Aviation Administration", what := "recommend cancellation or nonrenewal of FCC license", when := "frequency channel needed for higher priority", quote := "recommends cancellation or nonrenewal of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s171_107 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.107», "", none⟩, rules := [{ kind := .definition, who := "SDF (simplified directional facility)", what := "directional aid facility providing only lateral guidance for approach", quote := "SDF (simplified directional facility) means a" },
-        { kind := .definition, who := "DDM (difference in depth of modulation)", what := "percentage depth difference of larger and smaller signals divided by 100", quote := "DDM (difference in depth of modulation)" },
-        { kind := .definition, who := "Angular displacement sensitivity", what := "ratio of measured DDM to angular displacement from reference line", quote := "Angular displacement sensitivity means the ratio" },
-        { kind := .definition, who := "Back course sector", what := "course sector on opposite end of runway from front course", quote := "Back course sector means the course" },
-        { kind := .definition, who := "Course line", what := "locus of points along final approach course where DDM zero", quote := "Course line means the locus of" },
-        { kind := .definition, who := "Course sector", what := "horizontal sector containing course line limited by points DDM 0.155", quote := "Course sector means a sector in" },
-        { kind := .definition, who := "Displacement sensitivity", what := "ratio of measured DDM to lateral displacement from reference line", quote := "Displacement sensitivity means the ratio of" },
-        { kind := .definition, who := "Front course sector", what := "sector centered on course line in direction of normal approach", quote := "Front course sector means the course" },
-        { kind := .definition, who := "Half course sector", what := "horizontal sector containing course line limited by points DDM 0.0775", quote := "Half course sector means the sector" },
-        { kind := .definition, who := "Point A", what := "point on front course four nautical miles from threshold", amt := "4 nautical miles", quote := "Point A means a point on" },
-        { kind := .definition, who := "Point A1", what := "point on front course one statute mile from threshold", amt := "1 statute mile", quote := "Point A1 means a point on" },
-        { kind := .definition, who := "Point A2", what := "point on the front course at the threshold", quote := "Point A2 means a point on" },
-        { kind := .definition, who := "Reference datum", what := "point at specified height vertically above course and threshold intersection", quote := "Reference datum means a point at" },
-        { kind := .definition, who := "Missed approach point", what := "point on final approach course where approach must be abandoned", quote := "Missed approach point means the point" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_109 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.109»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/1", some 1⟩, rules := [{ kind := .duty, who := "SDF antenna system radiation", what := "produce composite field pattern amplitude modulated by specified tones", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩], quote := "must produce a composite field pattern" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/2", some 2⟩, rules := [{ kind := .duty, who := "depth of modulation", what := "predominate on right for 150 Hz and left for 90 Hz", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩], quote := "must predominate on his right hand" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/3", some 3⟩, rules := [{ kind := .duty, who := "horizontal angles", what := "originate from center of front course antenna system", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩], quote := "must originate from the center" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/4", some 4⟩, rules := [{ kind := .duty, who := "SDF", what := "operate on specified frequencies with tolerance within ±0.002 percent", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩], quote := "must operate on odd tenths" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/5", some 5⟩, rules := [{ kind := .duty, who := "SDF radiated emission", what := "be horizontally polarized with limited course line vertical polarization", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩], quote := "must be horizontally polarized" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/6", some 6⟩, rules := [{ kind := .duty, who := "SDF", what := "provide sufficient signals within specified distances and sector altitudes", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩], quote := "must provide signals sufficient to allow" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/7", some 7⟩, rules := [{ kind := .duty, who := "modulation tones", what := "be phase-locked within 20° without mandatory half-course measurement", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩], quote := "must be phase-locked so that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/8", some 8⟩, rules := [{ kind := .duty, who := "SDF final approach course", what := "align within 30° convergence and meet alignment limits", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩], quote := "must not exceed 30°" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/9", some 9⟩, rules := [{ kind := .duty, who := "SDF", what := "maintain displacement sensitivity and course sector width standards", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩], quote := "must be adjusted and maintained within" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/10", some 10⟩, rules := [{ kind := .duty, who := "off-course clearance signal", what := "increase substantially linearly and meet minimum deflection levels", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩], quote := "must increase at a substantially linear" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/11", some 11⟩, rules := [{ kind := .permission, who := "SDF", what := "provide simultaneous ground-to-air radiotelephone communication channel", cond := ["operation does not interfere with basic function"], refs := [⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩], quote := "may provide a ground-to-air radiotelephone" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/11/i", some 12⟩, rules := [{ kind := .duty, who := "radiotelephone channel", what := "share carrier, be horizontally polarized, and avoid nulls", cond := ["channel is provided"], refs := [⟨UsLaw.Cfr.T14.«s171.109», "a/11", some 11⟩], quote := "must be on the same radio" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/11/ii", some 13⟩, rules := [{ kind := .duty, who := "radiotelephone carrier", what := "limit peak modulation depth to 50 percent with 9:1 ratio", cond := ["channel is provided"], refs := [⟨UsLaw.Cfr.T14.«s171.109», "a/11", some 11⟩], quote := "must not exceed 50 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/11/iii", some 14⟩, rules := [{ kind := .duty, who := "radiotelephone channel audio", what := "remain flat within 3 dB between 300 and 3,000 Hz", cond := ["channel is provided"], refs := [⟨UsLaw.Cfr.T14.«s171.109», "a/11", some 11⟩], quote := "must be flat to within 3 db" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/12/i", some 16⟩, rules := [{ kind := .duty, who := "SDF", what := "provide simultaneous non-interfering identification signal on same carrier", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩], quote := "must provide for the simultaneous transmission" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/12/ii", some 17⟩, rules := [{ kind := .duty, who := "identification signal", what := "use Class A2 modulation with specified tone, depth, and polarization", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩], quote := "must be produced by Class A2" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/12/iii", some 18⟩, rules := [{ kind := .duty, who := "identification signal", what := "employ International Morse Code consisting of three letters", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩], quote := "must employ the International Morse Code" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "a/12/iv", some 19⟩, rules := [{ kind := .duty, who := "SDF", what := "transmit identification signal at seven wpm and suppress when unavailable", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a", some 0⟩], quote := "must be transmitted at a speed" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "b", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "show equipment design prevents unsafe operation from failure or deterioration", quote := "must be shown during ground inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "c", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "check monitor periodically and meet calibration and stability tolerances", refs := [⟨UsLaw.Cfr.T14.«s171.111», "j", some 18⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c", some 2⟩], quote := "must be checked periodically during" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "d", some 22⟩, rules := [{ kind := .duty, who := "monitor system", what := "warn control points upon § 171.111(j) conditions within specified periods", refs := [⟨UsLaw.Cfr.T14.«s171.111», "j", some 18⟩], quote := "must provide a warning to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "e", some 23⟩, rules := [{ kind := .duty, who := "flight inspector", what := "conduct inspection per manual and meet section 217 tolerances", refs := [⟨UsLaw.Cfr.T14.«s171.109», "f", some 24⟩], quote := "must be conducted in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "f", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "f/1", some 25⟩, rules := [{ kind := .duty, who := "SDF", what := "maintain course sector width within ±17 percent of nominal", refs := [⟨UsLaw.Cfr.T14.«s171.109», "f", some 24⟩], quote := "must be adjusted and maintained within" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "f/2", some 26⟩, rules := [{ kind := .duty, who := "SDF", what := "maintain mean course line within ±10 percent of nominal width", refs := [⟨UsLaw.Cfr.T14.«s171.109», "f", some 24⟩], quote := "must be adjusted and maintained within" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "f/3", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "f/3/i", some 28⟩, rules := [{ kind := .duty, who := "front course", what := "maintain course structure and monitor tolerances within specified limits", refs := [⟨UsLaw.Cfr.T14.«s171.109», "f", some 24⟩], quote := "must not exceed ±40 microamperes" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.109», "f/3/ii", some 29⟩, rules := [{ kind := .duty, who := "back course", what := "maintain course structure and monitor tolerances within specified limits", refs := [⟨UsLaw.Cfr.T14.«s171.109», "f", some 24⟩], quote := "must not exceed ±40 microamperes" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s171_11 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "a", some 0⟩, rules := [{ kind := .duty, who := "owner of the facility", what := "establish adequate maintenance system and provide qualified maintenance personnel", quote := "must establish an adequate maintenance system" },
-        { kind := .duty, who := "person who maintains a facility", what := "meet FCC licensing requirements and show knowledge and skills", quote := "must meet at least the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/1", some 2⟩, rules := [{ kind := .duty, who := "owner", what := "prepare and obtain approval of manual with security instructions", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "prepare, and obtain FAA approval" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/2", some 3⟩, rules := [{ kind := .duty, who := "owner", what := "include instructions for maintenance and operations by authorized persons", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "Maintenance and operations by authorized persons" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/3", some 4⟩, rules := [{ kind := .duty, who := "owner", what := "include FCC licensing requirements in manual", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "FCC licensing requirements for operating" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/4", some 5⟩, rules := [{ kind := .duty, who := "owner", what := "include instructions on posting licenses and signs", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "Posting of licenses and signs." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/5", some 6⟩, rules := [{ kind := .duty, who := "owner", what := "include relations with FAA air traffic control facilities", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "Relations between the facility and FAA" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/6", some 7⟩, rules := [{ kind := .duty, who := "owner", what := "include instructions for notice to Administrator of suspension", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "Notice to the Administrator of any" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/7", some 8⟩, rules := [{ kind := .duty, who := "owner", what := "include detailed maintenance procedures and servicing guides", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "Detailed and specific maintenance procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/8", some 9⟩, rules := [{ kind := .duty, who := "owner", what := "include air-ground communications instructions if provided", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "Air-ground communications, if provided, expressly" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/9", some 10⟩, rules := [{ kind := .duty, who := "owner", what := "include keeping logs and submitting required reports", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.13», "", none⟩], quote := "Keeping of station logs and other" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/10", some 11⟩, rules := [{ kind := .duty, who := "owner", what := "include instructions on monitoring of the facility", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "Monitoring of the facility." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/11", some 12⟩, rules := [{ kind := .duty, who := "owner", what := "include instructions on inspections by United States personnel", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "Inspections by United States personnel." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/12", some 13⟩, rules := [{ kind := .duty, who := "owner", what := "include emergency notification contacts in manual", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "Names, addresses, and telephone numbers" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/13", some 14⟩, rules := [{ kind := .duty, who := "owner", what := "include instructions for shutdowns and Notices to Airmen", exc := ["private use facilities omit Notices"], refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "Shutdowns for routine maintenance and issue" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/14", some 15⟩, rules := [{ kind := .duty, who := "owner", what := "include explanation of vicinity activity requiring shutdown or recertification", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "An explanation of the kinds of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/15", some 16⟩, rules := [{ kind := .duty, who := "owner", what := "include procedures for ground check of course accuracy", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "Procedures for conducting a ground check" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/16", some 17⟩, rules := [{ kind := .duty, who := "owner", what := "include instructions on commissioning of the facility", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "Commissioning of the facility." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/17", some 18⟩, rules := [{ kind := .duty, who := "owner", what := "include acceptable procedure for amending or revising manual", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩], quote := "An acceptable procedure for amending or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/18", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/18/i", some 20⟩, rules := [{ kind := .duty, who := "owner", what := "include location by coordinates and position regarding airport", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.11», "b/18", some 19⟩], quote := "Location by latitude and longitude to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/18/ii", some 21⟩, rules := [{ kind := .duty, who := "owner", what := "include type, make, and model of radio equipment", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.11», "b/18", some 19⟩], quote := "The type, make, and model" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/18/iii", some 22⟩, rules := [{ kind := .duty, who := "owner", what := "include station power emission and frequency", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.11», "b/18", some 19⟩], quote := "The station power emission and frequency." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/18/iv", some 23⟩, rules := [{ kind := .duty, who := "owner", what := "include hours of operation in manual", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.11», "b/18", some 19⟩], quote := "The hours of operation." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/18/v", some 24⟩, rules := [{ kind := .duty, who := "owner", what := "include station identification call letters, method, and spacing", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.11», "b/18", some 19⟩], quote := "Station identification call letters and method" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "b/18/vi", some 25⟩, rules := [{ kind := .duty, who := "owner", what := "include description of critical parts requiring flight check", refs := [⟨UsLaw.Cfr.T14.«s171.11», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.11», "b/18", some 19⟩], quote := "A description of the critical parts" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "c", some 26⟩, rules := [{ kind := .duty, who := "owner", what := "ground check course accuracy monthly and report results", refs := [⟨UsLaw.Cfr.T14.«s171.13», "", none⟩], quote := "shall make a ground check of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "d", some 27⟩, rules := [{ kind := .duty, who := "owner", what := "submit modification proposal to FAA", cond := ["owner desires to modify facility"], quote := "must submit the proposal to the" },
-        { kind := .prohibition, who := "owner", what := "allow any modifications to be made without specific approval", quote := "may not allow any modifications to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "e", some 28⟩, rules := [{ kind := .duty, who := "owner's maintenance personnel", what := "participate in initial inspections made by FAA", quote := "must participate in initial inspections made" },
-        { kind := .duty, who := "owner or representative", what := "participate in subsequent inspections", quote := "the owner or his representative shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "f", some 29⟩, rules := [{ kind := .duty, who := "owner", what := "incorporate improvements in VOR maintenance", when := "required by the FAA", quote := "shall incorporate improvements in VOR maintenance" },
-        { kind := .duty, who := "owner", what := "provide stock of spare parts including vacuum tubes", quote := "shall provide a stock of spare" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "g", some 30⟩, rules := [{ kind := .duty, who := "owner", what := "provide approved test instruments needed for maintenance", quote := "shall provide all approved test instruments" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.11», "h", some 31⟩, rules := [{ kind := .duty, who := "owner", what := "close facility upon two successive pilot malfunctioning reports", quote := "shall close the facility upon receiving" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s171_111 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "", none⟩, rules := [{ kind := .duty, who := "applicant or operator", what := "show and maintain compliance with this section", quote := "Compliance with this section must be" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "a/1", some 1⟩, rules := [{ kind := .duty, who := "SDF", what := "operate on specified frequencies within carrier tolerance ±0.002 percent", quote := "must operate on odd tenths" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "a/2", some 2⟩, rules := [{ kind := .duty, who := "modulating tones", what := "be 90 Hz and 150 Hz within ±2.5 percent", quote := "must be 90 Hz and 150" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "a/3", some 3⟩, rules := [{ kind := .duty, who := "identification signal", what := "be 1020 Hz within ±50 Hz", quote := "must be 1020 Hz within" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "a/4", some 4⟩, rules := [{ kind := .duty, who := "90 Hz tone", what := "not exceed 10 percent total harmonic content", quote := "must not exceed 10 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "a/5", some 5⟩, rules := [{ kind := .duty, who := "150 Hz tone", what := "not exceed 10 percent total harmonic content", quote := "must not exceed 10 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "b", some 6⟩, rules := [{ kind := .duty, who := "carrier power output", what := "provide required coverage when reduced by 3 dB", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a/6", some 6⟩, ⟨UsLaw.Cfr.T14.«s171.111», "j/3", some 21⟩], quote := "must be of a value which" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "c/1", some 8⟩, rules := [{ kind := .duty, who := "feedlines VSWR", what := "be nominal 1/1 and not exceed 1.2/1", quote := "must be a nominal value of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "c/2", some 9⟩, rules := [{ kind := .duty, who := "sponsor", what := "provide additional manufacturer standards and tolerances for peculiar VSWR parameters", refs := [⟨UsLaw.Cfr.T14.«s171.109», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.111», "", none⟩], quote := "will also provide additional manufacturer's" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "d", some 10⟩, rules := [{ kind := .duty, who := "coaxial feedlines", what := "have insulation resistance greater than 20 megohms", quote := "must be greater than 20 megohms" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "e/1", some 12⟩, rules := [{ kind := .duty, who := "depth of modulation", what := "be 20 percent ±2 percent along course line", quote := "must be 20 percent ±2 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "e/2", some 13⟩, rules := [{ kind := .duty, who := "identification signal depth of modulation", what := "be within 5 percent to 15 percent", quote := "must be within 5 percent to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "f", some 14⟩, rules := [{ kind := .duty, who := "course sector width", what := "be 6° or 12° maintained within ±17 percent", quote := "must be maintained with ±17 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "g", some 15⟩, rules := [{ kind := .duty, who := "course alignment", what := "comply with § 171.109(a)(8)", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a/8", some 8⟩], quote := "must be as specified in § 171.109(a)(8)" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "h", some 16⟩, rules := [{ kind := .duty, who := "back course sector width and alignment", what := "meet standards and tolerances of paragraphs (f) and (g)", cond := ["back course is provided"], refs := [⟨UsLaw.Cfr.T14.«s171.111», "f", some 14⟩, ⟨UsLaw.Cfr.T14.«s171.111», "g", some 15⟩], quote := "must be the same as course" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "i", some 17⟩, rules := [{ kind := .duty, who := "clearance", what := "comply with § 171.109(a)(10)", refs := [⟨UsLaw.Cfr.T14.«s171.109», "a/10", some 10⟩], quote := "must be as specified in § 171.109(a)(10)" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "j/1", some 19⟩, rules := [{ kind := .duty, who := "monitor system", what := "warn control points when described conditions occur within specified periods", refs := [⟨UsLaw.Cfr.T14.«s171.111», "j/6", some 24⟩], quote := "must provide a warning to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "j/2", some 20⟩, rules := [{ kind := .duty, who := "monitor or SDF", what := "alarm and cease radiation or remove signals upon course shift", quote := "The monitor must alarm and cause" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "j/3", some 21⟩, rules := [{ kind := .duty, who := "monitor or SDF", what := "alarm and cease radiation or remove signals upon power reduction", quote := "The monitor must alarm and cause" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "j/4", some 22⟩, rules := [{ kind := .duty, who := "monitor or SDF", what := "alarm and cease radiation or remove signals upon modulation drop", quote := "The monitor must alarm and cause" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "j/5", some 23⟩, rules := [{ kind := .duty, who := "monitor or SDF", what := "alarm and cease radiation or remove signals upon width change", quote := "The monitor must alarm and cause" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "j/6", some 24⟩, rules := [{ kind := .duty, who := "SDF", what := "cease radiation within 10 seconds and pause at least 20", quote := "Radiation must cease, or identification and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "k", some 25⟩, rules := [{ kind := .duty, who := "transmitting and monitor equipment", what := "maintain mean time between failures of at least 800 hours", quote := "must not be less than 800" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.111», "l", some 26⟩, rules := [{ kind := .duty, who := "course alignment drift", what := "not exceed one-half the monitor limit in 1-week period", quote := "must not exceed one-half the monitor" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s171_113 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.113»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "a", some 0⟩, rules := [{ kind := .duty, who := "installer", what := "install facility per engineering practices, electrical/safety codes, and FCC requirements", quote := "must be installed according to accepted" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "b/1", some 2⟩, rules := [{ kind := .duty, who := "SDF facility", what := "include VHF SDF equipment and associated monitor system", refs := [⟨UsLaw.Cfr.T14.«s171.113», "b", some 1⟩], quote := "VHF SDF equipment and associated monitor" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "b/2", some 3⟩, rules := [{ kind := .duty, who := "SDF facility", what := "include remote control and indicator equipment when required by FAA", refs := [⟨UsLaw.Cfr.T14.«s171.113», "b", some 1⟩], quote := "Remote control, and indicator equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "b/3", some 4⟩, rules := [{ kind := .duty, who := "SDF facility", what := "include a final approach fix", refs := [⟨UsLaw.Cfr.T14.«s171.113», "b", some 1⟩], quote := "A final approach fix; and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "b/4", some 5⟩, rules := [{ kind := .duty, who := "SDF facility", what := "include COMLO or marker if suitable fixes/routes unavailable", refs := [⟨UsLaw.Cfr.T14.«s171.113», "b", some 1⟩], quote := "Compass locator (COMLO) or marker" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "c", some 6⟩, rules := [{ kind := .duty, who := "SDF facility", what := "have reliable primary power source and adequate capacity", quote := "must have a reliable source of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "d", some 7⟩, rules := [{ kind := .power, who := "Federal Aviation Administration", what := "determine whether airport facility requires dual transmitting equipment with changeover", quote := "A determination by the Federal Aviation" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "e", some 8⟩, rules := [{ kind := .duty, who := "installer", what := "provide means for determining equipment performance from ground", quote := "There must be a means for" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "f", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "f/1", some 10⟩, rules := [{ kind := .duty, who := "SDF facility outside controlled airspace", what := "provide ground-air communications from airport served", refs := [⟨UsLaw.Cfr.T14.«s171.113», "f", some 9⟩], quote := "there must be ground-air communications" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "f/2", some 11⟩, rules := [{ kind := .duty, who := "SDF facility in or near controlled airspace", what := "provide required ground/air communications and reliable landline communications", exc := ["adjacent FAA facility can communicate throughout approach", "traffic density is low and FAA communicates to MDA"], refs := [⟨UsLaw.Cfr.T14.«s171.113», "f", some 9⟩, ⟨UsLaw.Cfr.T14.«s171.113», "f/1", some 10⟩], quote := "there must be ground/air communications" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "g", some 12⟩, rules := [{ kind := .duty, who := "dual SDF facilities", what := "ensure via interlock that only approach direction in use radiates", exc := ["no operationally harmful interference results"], quote := "an interlock must insure that only" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "h", some 13⟩, rules := [{ kind := .duty, who := "same-frequency SDF facilities", what := "ensure via interlock that facility not in use cannot radiate", quote := "an interlock must insure that the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "i", some 14⟩, rules := [{ kind := .duty, who := "SDF facility", what := "include provisions for maintenance and operations by authorized persons only", quote := "Provisions for maintenance and operations by" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.113», "j", some 15⟩, rules := [{ kind := .permission, who := "installer", what := "omit a back course", when := "operational advantage exists", quote := "the installation may omit a back" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s171_115 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "a", some 0⟩, rules := [{ kind := .duty, who := "owner of facility", what := "establish maintenance system and provide qualified licensed maintenance personnel", quote := "The owner of the facility shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "b", some 1⟩, rules := [{ kind := .duty, who := "facility operator", what := "maintain SDF safely and remove from operation upon out-of-tolerance conditions", quote := "The SDF must be designed and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c", some 2⟩, rules := [{ kind := .duty, who := "owner", what := "prepare and obtain approval of operations and maintenance manual", refs := [⟨UsLaw.Cfr.T14.«s171.115», "c/1", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/2", some 4⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/3", some 5⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/4", some 6⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/5", some 7⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/6", some 8⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/7", some 9⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/8", some 10⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/9", some 11⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/10", some 12⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/11", some 13⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/12", some 14⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/13", some 15⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/14", some 16⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/15", some 17⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/16", some 18⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/17", some 19⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/18/i", some 21⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/18/ii", some 22⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/18/iii", some 23⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/18/iv", some 24⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/18/v", some 25⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/18/vi", some 26⟩], quote := "The owner must prepare, and obtain" },
-        { kind := .duty, who := "each person operating or maintaining facility", what := "comply with approved operations and maintenance manual", refs := [⟨UsLaw.Cfr.T14.«s171.115», "c/1", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/2", some 4⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/3", some 5⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/4", some 6⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/5", some 7⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/6", some 8⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/7", some 9⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/8", some 10⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/9", some 11⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/10", some 12⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/11", some 13⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/12", some 14⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/13", some 15⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/14", some 16⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/15", some 17⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/16", some 18⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/17", some 19⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/18/i", some 21⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/18/ii", some 22⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/18/iii", some 23⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/18/iv", some 24⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/18/v", some 25⟩, ⟨UsLaw.Cfr.T14.«s171.115», "c/18/vi", some 26⟩], quote := "each person operating or maintaining the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/7", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/8", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/9", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/10", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/11", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/12", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/13", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/14", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/15", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/16", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/17", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/18", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/18/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/18/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/18/iii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/18/iv", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/18/v", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "c/18/vi", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "d", some 27⟩, rules := [{ kind := .duty, who := "owner", what := "ground check facility monthly per procedures and report results", refs := [⟨UsLaw.Cfr.T14.«s171.117», "", none⟩], quote := "The owner shall make a ground" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "e", some 28⟩, rules := [{ kind := .duty, who := "owner", what := "submit modification proposals to FAA and obtain specific approval before modifying", quote := "If the owner desires to modify" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "f", some 29⟩, rules := [{ kind := .duty, who := "owner", what := "have maintenance personnel or representatives participate in FAA inspections", quote := "The owner's maintenance personnel shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "g", some 30⟩, rules := [{ kind := .duty, who := "owner", what := "incorporate required maintenance improvements and maintain adequate spare parts stock", quote := "Whenever it is required by the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "h", some 31⟩, rules := [{ kind := .duty, who := "owner", what := "provide FAA-approved test instruments needed for facility maintenance", quote := "The owner shall provide Federal Aviation" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.115», "h/i", some 32⟩, rules := [{ kind := .duty, who := "owner", what := "close facility and issue Notice to Airmen upon two malfunction reports", exc := ["private use facilities may omit Notices to Airmen"], quote := "The owner shall close the facility" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s171_117 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.117»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.117», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.117», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner", what := "submit Form FAA-198 to FAA Regional Office", when := "commissioning; major repair, modification, or retuning", quote := "The owner shall revise the form" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.117», "b", some 1⟩, rules := [{ kind := .duty, who := "facility owner", what := "keep original and send Form 6030-1 copy to FAA", when := "end of each month prepared", quote := "send a copy to the appropriate Regional" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.117», "c", some 2⟩, rules := [{ kind := .duty, who := "facility owner", what := "keep original and send Form FAA-418 copy to FAA", quote := "The owner shall keep the original" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s171_13 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.13», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.13», "a", some 0⟩, rules := [{ kind := .duty, who := "owner", what := "file Form FAA-198 at commissioning, keep one copy, send two", refs := [⟨UsLaw.Cfr.T14.«s171.13», "", none⟩], quote := "Record of meter readings and adjustments" },
-        { kind := .duty, who := "owner", what := "revise Form FAA-198 after major repair, modernization, or returning", quote := "shall revise the form after any" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.13», "b", some 1⟩, rules := [{ kind := .duty, who := "owner", what := "maintain Form 6003-1, keep original, send copy monthly", refs := [⟨UsLaw.Cfr.T14.«s171.13», "", none⟩], quote := "keep the original of each report" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.13», "c", some 2⟩, rules := [{ kind := .duty, who := "owner", what := "maintain Form FAA-418, keep original, send copy monthly", refs := [⟨UsLaw.Cfr.T14.«s171.13», "", none⟩], quote := "keep the original of each month's" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.13», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.13», "e", some 4⟩, rules := [{ kind := .duty, who := "owner", what := "keep originals of Forms FAA-2396/2397 and send copies monthly", refs := [⟨UsLaw.Cfr.T14.«s171.13», "", none⟩], quote := "keep the originals in the facility" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s171_151 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.151»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.151», "", none⟩, rules := [{ kind := .purpose, who := "non-Federal DME facilities", what := "minimum requirements for approval and operation of DME facilities", quote := "This subpart sets forth minimum requirements" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_153 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.153»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.153», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.153», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit facility description and performance and installation evidence", refs := [⟨UsLaw.Cfr.T14.«s171.157», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.159», "", none⟩], quote := "A description of the facility and evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.153», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit proposed procedure for operating facility", quote := "A proposed procedure for operating the facility." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.153», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit proposed maintenance organization and manual", refs := [⟨UsLaw.Cfr.T14.«s171.161», "", none⟩], quote := "A proposed maintenance organization and maintenance manual" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.153», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "submit statement of intention to meet requirements", quote := "A statement of intention to meet the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.153», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "show acceptable level of operational reliability and performance", quote := "A showing that the facility has an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.153», "b", some 6⟩, rules := [{ kind := .duty, who := "Federal Aviation Administration", what := "advise owner of results and required changes | after: FAA inspects and evaluates the facility", quote := "it advises the owner of the results" },
-        { kind := .duty, who := "facility owner", what := "correct deficiencies and operate for FAA evaluation | after: FAA advises owner of results", quote := "The owner must then correct the deficiencies" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s171_155 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.155»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.155», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.155», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "have suitable frequency channel available", quote := "A suitable frequency channel must be available." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.155», "a/2", some 2⟩, rules := [{ kind := .duty, who := "non-Federal DME", what := "meet performance requirements of § 171.157", refs := [⟨UsLaw.Cfr.T14.«s171.157», "", none⟩], quote := "must meet the requirements of § 171.157." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.155», "a/3", some 3⟩, rules := [{ kind := .duty, who := "equipment installation", what := "meet requirements of § 171.159", refs := [⟨UsLaw.Cfr.T14.«s171.159», "", none⟩], quote := "must meet the requirements of § 171.159." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.155», "a/4", some 4⟩, rules := [{ kind := .duty, who := "facility owner", what := "agree to operate and maintain per § 171.161", refs := [⟨UsLaw.Cfr.T14.«s171.161», "", none⟩], quote := "agree to operate and maintain the facility" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.155», "a/5", some 5⟩, rules := [{ kind := .duty, who := "facility owner", what := "agree to furnish reports and allow FAA inspections", refs := [⟨UsLaw.Cfr.T14.«s171.163», "", none⟩], quote := "agree to furnish periodic reports, as set" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.155», "a/6", some 6⟩, rules := [{ kind := .duty, who := "facility owner", what := "assure facility will not be withdrawn without permission", quote := "will not withdraw the facility from service" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.155», "a/7", some 7⟩, rules := [{ kind := .duty, who := "facility owner", what := "bear all costs of meeting requirements and precommissioning inspections", exc := ["FAA bears costs within budget and policy"], quote := "The owner must bear all costs" },
-        { kind := .power, who := "Federal Aviation Administration", what := "bear certain costs subject to budget limitations and policy", quote := "Federal Aviation Administration may bear certain of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.155», "b", some 8⟩, rules := [{ kind := .duty, who := "Federal Aviation Administration", what := "commission facility as prerequisite to IFR approval", cond := ["applicant meets paragraph (a) requirements"], refs := [⟨UsLaw.Cfr.T14.«s171.155», "a", some 0⟩], quote := "commissions the facility as a prerequisite to" },
-        { kind := .effect, who := "Federal Aviation Administration approval", what := "approval is withdrawn", when := "facility ceases meeting requirements", refs := [⟨UsLaw.Cfr.T14.«s171.155», "a", some 0⟩], quote := "approval is withdrawn at any time the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s171_157 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.157»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.157», "a", some 0⟩, rules := [{ kind := .duty, who := "DME", what := "meet Annex 10 Paragraph 3.5 performance requirements", quote := "The DME must meet the performance requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.157», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "show design prevents unsafe operations from failure or deterioration", quote := "It must be shown during ground inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.157», "c", some 2⟩, rules := [{ kind := .duty, who := "facility owner", what := "periodically check monitor and conduct ground tests per manual", refs := [⟨UsLaw.Cfr.T14.«s171.161», "b", some 1⟩], quote := "The monitor must be checked periodically" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.157», "d", some 3⟩, rules := [{ kind := .duty, who := "facility inspector", what := "accomplish flight inspection in accordance with US Standard Manual", quote := "Flight inspection to determine the adequacy of" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s171_159 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.159»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.159», "a", some 0⟩, rules := [{ kind := .duty, who := "facility installer", what := "install facility per engineering practices, safety codes, and FCC", quote := "The facility must be installed according to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.159», "b", some 1⟩, rules := [{ kind := .duty, who := "DME facility", what := "have reliable primary power source with supplemental standby system", quote := "The facility must have a reliable source" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.159», "c", some 2⟩, rules := [{ kind := .permission, who := "facility installer", what := "use dual transmitting equipment with automatic changeover", quote := "Dual transmitting equipment with automatic changeover is" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.159», "d", some 3⟩, rules := [{ kind := .duty, who := "DME facility", what := "provide ground means for determining equipment performance", quote := "There must be a means for determining" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.159», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.159», "e/1", some 5⟩, rules := [{ kind := .duty, who := "DME facility", what := "provide ground-air communications from airport served", scope := "outside and not adjacent to controlled airspace", quote := "there must be ground-air communications from" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.159», "e/2", some 6⟩, rules := [{ kind := .duty, who := "DME facility", what := "provide ground-air communications and reliable communications to FAA", exc := ["adjacent FAA facility communicates with aircraft", "low traffic density airport exception applies"], scope := "within or adjacent to controlled airspace", refs := [⟨UsLaw.Cfr.T14.«s171.159», "e/1", some 5⟩], quote := "there must be the ground-air communications" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s171_161 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.161»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner", what := "establish maintenance system and provide qualified maintenance personnel", quote := "The owner of the facility shall establish" },
-        { kind := .duty, who := "maintenance personnel", what := "meet FCC licensing requirements and show needed skills", quote := "Each person who maintains a facility shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b", some 1⟩, rules := [{ kind := .duty, who := "facility owner", what := "prepare and obtain FAA approval of operations manual", refs := [⟨UsLaw.Cfr.T14.«s171.161», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/3", some 4⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/4", some 5⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/5", some 6⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/6", some 7⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/7", some 8⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/8", some 9⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/9", some 10⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/10", some 11⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/11", some 12⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/12", some 13⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/13", some 14⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/14", some 15⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/15", some 16⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/16", some 17⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/17", some 18⟩], quote := "The owner must prepare and obtain Federal" },
-        { kind := .duty, who := "operating or maintaining personnel", what := "comply with approved operations and maintenance manual", refs := [⟨UsLaw.Cfr.T14.«s171.161», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/3", some 4⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/4", some 5⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/5", some 6⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/6", some 7⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/7", some 8⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/8", some 9⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/9", some 10⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/10", some 11⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/11", some 12⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/12", some 13⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/13", some 14⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/14", some 15⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/15", some 16⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/16", some 17⟩, ⟨UsLaw.Cfr.T14.«s171.161», "b/17", some 18⟩], quote := "each person operating or maintaining the facility" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/14", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/15", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/16", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/17", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/17/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/17/ii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/17/iii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/17/iv", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/17/v", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "b/17/vi", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "c", some 25⟩, rules := [{ kind := .duty, who := "facility owner", what := "make monthly ground operational check and report results", refs := [⟨UsLaw.Cfr.T14.«s171.163», "", none⟩], quote := "The owner shall make a monthly ground" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "d", some 26⟩, rules := [{ kind := .duty, who := "facility owner", what := "submit modification proposals to FAA and obtain specific approval", quote := "If the owner desires to modify the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "e", some 27⟩, rules := [{ kind := .duty, who := "maintenance personnel", what := "participate in initial FAA inspections", quote := "The owner's maintenance personnel shall participate" },
-        { kind := .duty, who := "facility owner", what := "participate in subsequent FAA inspections", quote := "the owner or his representative shall participate." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "f", some 28⟩, rules := [{ kind := .duty, who := "facility owner", what := "incorporate improvements in DME maintenance required by FAA", quote := "the owner shall incorporate improvements in DME" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "g", some 29⟩, rules := [{ kind := .duty, who := "facility owner", what := "provide stock of spare parts for prompt replacement", quote := "The owner shall provide a stock of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "h", some 30⟩, rules := [{ kind := .duty, who := "facility owner", what := "provide FAA-approved test instruments needed for maintenance", quote := "The owner shall provide FAA-approved test instruments" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.161», "h/i", some 31⟩, rules := [{ kind := .duty, who := "facility owner", what := "cease radiation and issue NOTAM upon two pilot reports", when := "receiving two successive pilot reports of malfunctioning", quote := "The owner shall shut down the facility" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s171_163 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.163»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.163», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.163», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner", what := "submit Form FAA-198 to FAA Regional Office", when := "commissioning; major repair, modification, or returning", quote := "The owner shall revise the form after" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.163», "b", some 1⟩, rules := [{ kind := .duty, who := "facility owner", what := "keep original and send Form 6030-1 copy to FAA", when := "end of month in which prepared", quote := "send a copy to the appropriate Regional" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.163», "c", some 2⟩, rules := [{ kind := .duty, who := "facility owner", what := "keep original and send Form FAA-418 copy to FAA", quote := "The owner shall keep the original" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s171_201 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.201», "a", some 0⟩, rules := [{ kind := .purpose, who := "non-Federal VHF marker beacon facilities", what := "minimum requirements for approval and operation of marker beacons", quote := "This subpart sets forth minimum requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.201», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s171_203 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.203», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.203», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit facility description and performance and installation evidence", refs := [⟨UsLaw.Cfr.T14.«s171.207», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.209», "", none⟩], quote := "A description of the facility and evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.203», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit proposed procedure for operating facility", quote := "A proposed procedure for operating the facility." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.203», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit proposed maintenance organization and manual", refs := [⟨UsLaw.Cfr.T14.«s171.211», "", none⟩], quote := "A proposed maintenance organization and a maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.203», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "submit statement of intent to meet requirements", quote := "A statement of intent to meet the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.203», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "show acceptable level of operational reliability and performance", quote := "A showing that the facility has an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.203», "b", some 6⟩, rules := [{ kind := .duty, who := "Federal Aviation Administration", what := "advise owner of results and required changes | after: FAA inspects and evaluates the facility", quote := "it advises the owner of the results" },
-        { kind := .duty, who := "facility owner", what := "correct deficiencies and operate facility for FAA evaluation | after: FAA advises owner of results", quote := "The owner shall then correct the deficiencies" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s171_205 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.205», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.205», "a/1", some 1⟩, rules := [{ kind := .duty, who := "non-Federal VHF marker beacon facility", what := "meet performance requirements of § 171.207", refs := [⟨UsLaw.Cfr.T14.«s171.207», "", none⟩], quote := "must meet the requirements of § 171.207." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.205», "a/2", some 2⟩, rules := [{ kind := .duty, who := "equipment installation", what := "meet requirements of § 171.209", refs := [⟨UsLaw.Cfr.T14.«s171.209», "", none⟩], quote := "must meet the requirements of § 171.209." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.205», "a/3", some 3⟩, rules := [{ kind := .duty, who := "facility owner", what := "agree to operate and maintain facility per § 171.211", refs := [⟨UsLaw.Cfr.T14.«s171.211», "", none⟩], quote := "agree to operate and maintain the facility" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.205», "a/4", some 4⟩, rules := [{ kind := .duty, who := "facility owner", what := "agree to furnish reports and allow FAA inspections", refs := [⟨UsLaw.Cfr.T14.«s171.213», "", none⟩], quote := "agree to furnish periodic reports, as set" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.205», "a/5", some 5⟩, rules := [{ kind := .duty, who := "facility owner", what := "assure facility will not be withdrawn without permission", quote := "will not withdraw the facility from service" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.205», "a/6", some 6⟩, rules := [{ kind := .duty, who := "facility owner", what := "bear all costs of meeting requirements and precommissioning inspections", exc := ["FAA bears costs within budget and policy"], quote := "The owner must bear all costs" },
-        { kind := .power, who := "Federal Aviation Administration", what := "bear certain costs subject to budget limitations and policy", quote := "Federal Aviation Administration may bear certain of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.205», "b", some 7⟩, rules := [{ kind := .duty, who := "Federal Aviation Administration", what := "commission facility as prerequisite to IFR approval", cond := ["applicant meets paragraph (a) requirements"], refs := [⟨UsLaw.Cfr.T14.«s171.205», "a", some 0⟩], quote := "commissions the facility as a prerequisite to" },
-        { kind := .effect, who := "Federal Aviation Administration approval", what := "approval is withdrawn", when := "facility ceases meeting requirements", refs := [⟨UsLaw.Cfr.T14.«s171.205», "a", some 0⟩], quote := "approval is withdrawn at any time the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s171_207 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.207», "a", some 0⟩, rules := [{ kind := .duty, who := "VHF marker beacon", what := "meet Annex 10 performance requirements and § 219 identification", quote := "VHF Marker Beacons must meet the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.207», "b", some 1⟩, rules := [{ kind := .duty, who := "VHF marker beacon facility", what := "perform per good electronic engineering practices", quote := "The facility must perform in accordance with" },
-        { kind := .duty, who := "facility owner", what := "check monitor periodically and conduct radiation tests per manual", refs := [⟨UsLaw.Cfr.T14.«s171.211», "b", some 1⟩], quote := "The facility must be checked periodically" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.207», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "show design prevents unsafe operations from failure or deterioration", quote := "It must be shown during ground inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.207», "d", some 3⟩, rules := [{ kind := .duty, who := "Federal Aviation Administration", what := "conduct original flight inspection", refs := [⟨UsLaw.Cfr.T14.«s171.207», "", none⟩], quote := "The original test is made by the" },
-        { kind := .duty, who := "facility owner", what := "make satisfactory arrangements for subsequent flight inspections", refs := [⟨UsLaw.Cfr.T14.«s171.207», "", none⟩], quote := "later tests must be made under" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s171_209 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.209»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.209», "a", some 0⟩, rules := [{ kind := .duty, who := "facility installer", what := "install facility per engineering practices, safety codes, and FCC", quote := "The facility must be installed according to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.209», "b", some 1⟩, rules := [{ kind := .duty, who := "VHF marker beacon facility", what := "have reliable source of suitable primary power", quote := "The facility must have a reliable source" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.209», "c", some 2⟩, rules := [{ kind := .permission, who := "facility installer", what := "use dual transmitting equipment to support certain IFR procedures", quote := "Dual transmitting equipment may be required" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.209», "d", some 3⟩, rules := [{ kind := .duty, who := "VHF marker beacon facility", what := "provide ground-air communications or reliable communications to FAA", exc := ["adjacent FAA facility communicates with aircraft", "low traffic density airport exception applies"], scope := "within or adjacent to controlled airspace", quote := "there must be ground-air communications or" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s171_21 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.21», "a", some 0⟩, rules := [{ kind := .purpose, who := "non-Federal, nondirectional radio beacon facilities", what := "sets minimum requirements for approval and operation under subpart", quote := "sets forth minimum requirements for the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.21», "b", some 1⟩, rules := [{ kind := .definition, who := "nondirectional radio beacon", what := "carrier of approximately equal intensity at all azimuths modulated at 1020 cps", quote := "radiates a continuous carrier of approximately" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s171_211 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.211»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner", what := "establish maintenance system and provide qualified maintenance personnel", quote := "The owner of the facility shall establish" },
-        { kind := .duty, who := "maintenance personnel", what := "meet FCC licensing requirements and show needed skills", quote := "Each person who maintains a facility shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b", some 1⟩, rules := [{ kind := .duty, who := "facility owner", what := "prepare and obtain FAA approval of operations manual", refs := [⟨UsLaw.Cfr.T14.«s171.211», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/3", some 4⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/4", some 5⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/5", some 6⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/6", some 7⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/7", some 8⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/8", some 9⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/9", some 10⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/10", some 11⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/11", some 12⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/12", some 13⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/13", some 14⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/14", some 15⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/15", some 16⟩], quote := "The owner must prepare, and obtain approval" },
-        { kind := .duty, who := "operating or maintaining personnel", what := "comply with approved operations and maintenance manual", refs := [⟨UsLaw.Cfr.T14.«s171.211», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/3", some 4⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/4", some 5⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/5", some 6⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/6", some 7⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/7", some 8⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/8", some 9⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/9", some 10⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/10", some 11⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/11", some 12⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/12", some 13⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/13", some 14⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/14", some 15⟩, ⟨UsLaw.Cfr.T14.«s171.211», "b/15", some 16⟩], quote := "each person who operates or maintains the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/14", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/15", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/15/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/15/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/15/iii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/15/iv", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "b/15/v", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "c", some 22⟩, rules := [{ kind := .duty, who := "facility owner", what := "submit modification proposals to FAA and meet FCC requirements", quote := "If the owner desires to modify the" },
-        { kind := .prohibition, who := "facility owner", what := "allow any modification without specific FAA approval", quote := "must not allow any modification to be" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "d", some 23⟩, rules := [{ kind := .duty, who := "maintenance personnel", what := "participate in initial FAA inspections", quote := "The owner's maintenance personnel shall participate" },
-        { kind := .duty, who := "facility owner", what := "participate in subsequent FAA inspections", quote := "the owner or his representative shall participate." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "e", some 24⟩, rules := [{ kind := .duty, who := "facility owner", what := "provide stock of spare parts for prompt replacement", quote := "The owner shall provide a stock of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.211», "f", some 25⟩, rules := [{ kind := .duty, who := "facility owner", what := "cease radiation and issue Notice to Airmen", exc := ["private use facility omitting Notice to Airmen"], when := "receiving two successive pilot reports of malfunctioning", quote := "The owner shall shut down the facility" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s171_213 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.213»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.213», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.213», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner", what := "submit completed Form FAA-198 to FAA Regional Office", quote := "The owner must revise the form" },
-        { kind := .duty, who := "facility owner", what := "retain one Form FAA-198 copy in permanent records", quote := "one copy to be kept in" },
-        { kind := .duty, who := "facility owner", what := "revise Form FAA-198 after major repair, modification, retuning", when := "after any major repair, modification, retuning", quote := "owner must revise the form after" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.213», "b", some 1⟩, rules := [{ kind := .duty, who := "facility owner", what := "retain original Form 6030-1 at facility", quote := "owner shall keep the original of" },
-        { kind := .duty, who := "facility owner", what := "send copy of Form 6030-1 to Regional Office monthly", when := "end of month prepared", quote := "send a copy to the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.213», "c", some 2⟩, rules := [{ kind := .duty, who := "facility owner", what := "retain original Form FAA-418 at facility", quote := "owner shall keep the original of" },
-        { kind := .duty, who := "facility owner", what := "send copy of Form FAA-418 to Regional Office", quote := "send a copy of it to" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s171_23 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.23», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.23», "a/1", some 1⟩, rules := [{ kind := .duty, who := "requester of IFR procedure", what := "submit description and evidence equipment meets §§ 171.27 and 171.29", refs := [⟨UsLaw.Cfr.T14.«s171.23», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.27», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.29», "", none⟩], quote := "A description of the facility and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.23», "a/2", some 2⟩, rules := [{ kind := .duty, who := "requester of IFR procedure", what := "submit proposed procedure for operating facility", refs := [⟨UsLaw.Cfr.T14.«s171.23», "a", some 0⟩], quote := "A proposed procedure for operating the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.23», "a/3", some 3⟩, rules := [{ kind := .duty, who := "requester of IFR procedure", what := "submit proposed maintenance arrangement and manual meeting § 171.31", refs := [⟨UsLaw.Cfr.T14.«s171.23», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.31», "", none⟩], quote := "A proposed maintenance arrangement and a" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.23», "a/4", some 4⟩, rules := [{ kind := .duty, who := "requester of IFR procedure", what := "submit statement of intention to meet subpart requirements", refs := [⟨UsLaw.Cfr.T14.«s171.23», "a", some 0⟩], quote := "A statement of intention to meet" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.23», "a/5", some 5⟩, rules := [{ kind := .duty, who := "requester of IFR procedure", what := "show acceptable operational reliability and performance standard", refs := [⟨UsLaw.Cfr.T14.«s171.23», "a", some 0⟩], quote := "A showing that the facility has" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.23», "b", some 6⟩, rules := [{ kind := .duty, who := "FAA", what := "advise owner of inspection results and required changes", quote := "it advises the owner of the" },
-        { kind := .duty, who := "owner", what := "correct deficiencies and operate facility for in-service evaluation", quote := "must then correct the deficiencies, if" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s171_25 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.25», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.25», "a/1", some 1⟩, rules := [{ kind := .duty, who := "facility", what := "meet performance requirements of § 171.27", refs := [⟨UsLaw.Cfr.T14.«s171.25», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.27», "", none⟩], quote := "must meet the requirements of §" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.25», "a/2", some 2⟩, rules := [{ kind := .duty, who := "facility", what := "meet installation requirements of § 171.29", refs := [⟨UsLaw.Cfr.T14.«s171.25», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.29», "", none⟩], quote := "must meet the requirements of §" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.25», "a/3", some 3⟩, rules := [{ kind := .duty, who := "owner", what := "agree to operate and maintain facility per § 171.31", refs := [⟨UsLaw.Cfr.T14.«s171.25», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.31», "", none⟩], quote := "agree to operate and maintain the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.25», "a/4", some 4⟩, rules := [{ kind := .duty, who := "owner", what := "agree to furnish § 171.33 reports and allow FAA inspections", refs := [⟨UsLaw.Cfr.T14.«s171.25», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.33», "", none⟩], quote := "agree to furnish periodic reports, as" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.25», "a/5", some 5⟩, rules := [{ kind := .duty, who := "owner", what := "assure withdrawal from service requires FAA permission", refs := [⟨UsLaw.Cfr.T14.«s171.25», "a", some 0⟩], quote := "assure the FAA that he will" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.25», "a/6", some 6⟩, rules := [{ kind := .duty, who := "owner", what := "bear all costs of meeting requirements and pre-commission inspections", exc := ["FAA bears certain costs"], refs := [⟨UsLaw.Cfr.T14.«s171.25», "a", some 0⟩], quote := "must bear all costs of meeting" },
-        { kind := .permission, who := "FAA", what := "bear certain inspection and compliance costs", refs := [⟨UsLaw.Cfr.T14.«s171.25», "a", some 0⟩], quote := "may bear certain of these costs" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.25», "b", some 7⟩, rules := [{ kind := .duty, who := "FAA", what := "commission facility as prerequisite to IFR approval", cond := ["applicant meets paragraph (a) requirements"], refs := [⟨UsLaw.Cfr.T14.«s171.25», "a", some 0⟩], quote := "the FAA commissions the facility as" },
-        { kind := .effect, who := "IFR approval", what := "withdrawn when facility does not meet requirements", refs := [⟨UsLaw.Cfr.T14.«s171.25», "a", some 0⟩], quote := "approval is withdrawn at any time" },
-        { kind := .power, who := "FAA", what := "decommission facility whenever frequency channel is needed", quote := "may be de-commissioned whenever the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s171_251 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.251»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.251», "", none⟩, rules := [{ kind := .purpose, who := "FAA", what := "set minimum requirements for approval of non-Federal ISMLS", quote := "sets forth minimum requirements for the" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_253 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.253»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.253», "", none⟩, rules := [{ kind := .definition, who := "Angular displacement sensitivity (Glide Slope)", what := "ratio of measured DDM to angular displacement", quote := "Angular displacement sensitivity (Glide Slope) means" },
-        { kind := .definition, who := "Collocated ground station", what := "ground station transmitting multiple guidance signals simultaneously", quote := "Collocated ground station means the type" },
-        { kind := .definition, who := "Course line", what := "locus nearest runway centerline where DDM is zero", quote := "Course line means the locus of" },
-        { kind := .definition, who := "Course sector (full)", what := "horizontal sector containing course line where DDM <= 0.155", quote := "Course sector (full) means a" },
-        { kind := .definition, who := "Course sector (half)", what := "horizontal sector containing course line where DDM <= 0.0775", quote := "Course sector (half) means the" },
-        { kind := .definition, who := "DDM", what := "difference in depth of modulation", quote := "DDM means difference in depth of" },
-        { kind := .definition, who := "Displacement sensitivity (Localizer)", what := "ratio of measured DDM to lateral displacement", quote := "Displacement sensitivity (Localizer) means the" },
-        { kind := .definition, who := "Facility Performance Category I—ISMLS", what := "ISMLS providing guidance to threshold intercept height <= 200 feet", quote := "Facility Performance Category I—ISMLS means" },
-        { kind := .definition, who := "Glide path", what := "locus in vertical plane where DDM is zero closest horizontally", quote := "Glide path means that locus of" },
-        { kind := .definition, who := "Glide path angle (θ)", what := "angle between ISMLS glide path mean and horizontal", quote := "Glide path angle (θ) means the" },
-        { kind := .definition, who := "Glide path sector (full)", what := "vertical sector containing glide path where DDM <= 0.175", quote := "Glide path sector (full) means the" },
-        { kind := .definition, who := "Glide path sector (half)", what := "vertical sector containing glide path where DDM <= 0.0875", quote := "Glide path sector (half) means the" },
-        { kind := .definition, who := "ISMLS Point ‘A’", what := "point four nautical miles from runway threshold", quote := "ISMLS Point ‘A’ means an" },
-        { kind := .definition, who := "ISMLS Point ‘B’", what := "point 3500 feet from runway threshold", quote := "ISMLS Point ‘B’ means an" },
-        { kind := .definition, who := "ISMLS Point ‘C’", what := "point where downward extended glide path reaches 100 feet height", quote := "ISMLS Point ‘C’ means a" },
-        { kind := .definition, who := "Interim standard microwave landing system (ISMLS)", what := "ground station transmitting azimuth and elevation guidance", refs := [⟨UsLaw.Cfr.T14.«s171.259», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.261», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.263», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.265», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.267», "", none⟩], quote := "Interim standard microwave landing system (ISMLS)" },
-        { kind := .definition, who := "Integrity", what := "quality relating to trust in information supplied", quote := "Integrity means that quality which" },
-        { kind := .definition, who := "Mean corrective time", what := "average time required to correct failure after reaching facility", quote := "Mean corrective time means the average" },
-        { kind := .definition, who := "Mean time between failures", what := "average time between equipment failures over given period", quote := "Mean time between failures means the" },
-        { kind := .definition, who := "Reference datum", what := "point above centerline-threshold intersection through which glide path passes", quote := "Reference datum means a point at" },
-        { kind := .definition, who := "Split type ground station", what := "ground station with azimuth and elevation components housed separately", quote := "Split type ground station means the" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_255 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.255»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.255», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.255», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit facility description and performance compliance evidence with request", refs := [⟨UsLaw.Cfr.T14.«s171.259», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.261», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.263», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.265», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.267», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.269», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.271», "", none⟩], quote := "A description of the facility and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.255», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit proposed operating procedure with request", quote := "A proposed procedure for operating" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.255», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit proposed maintenance organization and manual with request", refs := [⟨UsLaw.Cfr.T14.«s171.273», "", none⟩], quote := "A proposed maintenance organization and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.255», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "submit statement of intent to meet subpart requirements", quote := "A statement of intent to meet" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.255», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "submit showing of acceptable reliability, maintainability, and performance", quote := "A showing that the ISMLS facility" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.255», "b", some 6⟩, rules := [{ kind := .duty, who := "FAA", what := "advise owner of inspection results and required changes", when := "after inspecting and evaluating facility", quote := "it advises the owner of the" },
-        { kind := .duty, who := "facility owner", what := "correct deficiencies and operate facility for FAA inservice evaluation", when := "after FAA inspection advice", quote := "The owner must then correct the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s171_257 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.257»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.257», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.257», "a/1", some 1⟩, rules := [{ kind := .duty, who := "ISMLS facility", what := "meet specified performance requirements under FAA flight/ground inspection", refs := [⟨UsLaw.Cfr.T14.«s171.259», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.261», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.263», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.265», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.267», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.269», "", none⟩], quote := "The performance of the ISMLS facility" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.257», "a/2", some 2⟩, rules := [{ kind := .duty, who := "ISMLS facility", what := "meet equipment installation requirements of § 171.271", refs := [⟨UsLaw.Cfr.T14.«s171.271», "", none⟩], quote := "The installation of the equipment must" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.257», "a/3", some 3⟩, rules := [{ kind := .duty, who := "facility owner", what := "agree to operate and maintain facility per § 171.273", refs := [⟨UsLaw.Cfr.T14.«s171.273», "", none⟩], quote := "The owner must agree to operate" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.257», "a/4", some 4⟩, rules := [{ kind := .duty, who := "facility owner", what := "agree to furnish reports per § 171.275 and permit FAA inspections", refs := [⟨UsLaw.Cfr.T14.«s171.275», "", none⟩], quote := "The owner must agree to furnish" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.257», "a/5", some 5⟩, rules := [{ kind := .duty, who := "facility owner", what := "assure FAA not to withdraw facility without FAA permission", quote := "The owner must assure the FAA" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.257», "a/6", some 6⟩, rules := [{ kind := .duty, who := "facility owner", what := "bear all approval and pre-commissioning inspection costs", exc := ["FAA bears costs under policy and budget"], refs := [⟨UsLaw.Cfr.T14.«s171.257», "a", some 0⟩], quote := "The owner must bear all costs" },
-        { kind := .permission, who := "FAA", what := "bear certain inspection and approval costs", quote := "FAA may bear certain costs subject" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.257», "b", some 7⟩, rules := [{ kind := .duty, who := "FAA", what := "approve ISMLS facility for IFR procedure use", cond := ["applicant meets paragraph (a) requirements"], refs := [⟨UsLaw.Cfr.T14.«s171.257», "a", some 0⟩], quote := "the FAA approves the ISMLS facility" },
-        { kind := .effect, who := "ISMLS facility approval", what := "approval withdrawn when facility ceases meeting requirements", quote := "The approval is withdrawn at any" },
-        { kind := .power, who := "FAA", what := "decommission ISMLS facility when channel needed for higher priority service", quote := "ISMLS facility may be de-commissioned" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s171_259 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.259»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "a/1", some 1⟩, rules := [{ kind := .effect, who := "ISMLS", what := "includes C-band localizer equipment, monitor system, and remote indicator", quote := "C-Band (5000 MHz-5030 MHz) localizer equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "a/2", some 2⟩, rules := [{ kind := .effect, who := "ISMLS", what := "includes C-band glide path equipment, monitor system, and remote indicator", quote := "C-Band (5220 MHz-5250 MHz) glide path equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "a/3", some 3⟩, rules := [{ kind := .effect, who := "ISMLS", what := "includes VHF marker beacons, monitor systems, and remote indicator equipment", quote := "VHF marker beacons (75 MHz), associated" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "a/4", some 4⟩, rules := [{ kind := .effect, who := "ISMLS", what := "includes ISMLS airborne receiver or modified VHF/UHF ILS receiver", quote := "An ISMLS airborne receiver or a" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "b", some 5⟩, rules := [{ kind := .duty, who := "ISMLS electronic ground equipment", what := "operate on nominal 120/240V 60Hz single-phase AC power source", refs := [⟨UsLaw.Cfr.T14.«s171.259», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.259», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s171.259», "a/3", some 3⟩], quote := "must be designed to operate on" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "c/1", some 7⟩, rules := [{ kind := .duty, who := "ISMLS ground equipment", what := "satisfy specified AC/DC voltages, frequency, elevation, and continuous duty", amt := "0 to 10,000 ft", quote := "AC line parameters, DC voltage, elevation" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "c/2", some 8⟩, rules := [{ kind := .duty, who := "localizer and glide path equipment", what := "withstand ambient temperatures −10°C to +50°C and 5%-90% humidity", amt := "-10 °C to + 50 °C, 5% to 90%", quote := "Ambient conditions for localizer and glide" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "c/3", some 9⟩, rules := [{ kind := .duty, who := "outdoor ISMLS equipment", what := "withstand ambient temperatures −50°C to +70°C and 5%-100% humidity", amt := "-50 °C. to + 70 °C, 5% to 100%", quote := "Ambient conditions for marker beacon facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "c/4", some 10⟩, rules := [{ kind := .duty, who := "outdoor ISMLS equipment", what := "operate under 0-100 MPH wind, 1/2″ hailstones, heavy rain, clear ice", amt := "0-100 MPH, 1/2″", quote := "All equipment installed outdoors must operate" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "d/1", some 12⟩, rules := [{ kind := .duty, who := "ISMLS", what := "provide consistent aircraft indications across ground installations", quote := "The ISMLS must be constructed and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "d/2", some 13⟩, rules := [{ kind := .duty, who := "localizer and glide path components", what := "comply with standard performance requirements specified", refs := [⟨UsLaw.Cfr.T14.«s171.259», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.259», "a/2", some 2⟩], quote := "comply at least with the standard" },
-        { kind := .duty, who := "marker beacon components", what := "comply with standard performance requirements in subpart H", refs := [⟨UsLaw.Cfr.T14.«s171.259», "a/3", some 3⟩], quote := "comply at least with the standard" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "d/3", some 14⟩, rules := [{ kind := .duty, who := "ISMLS", what := "maintain probability of operation within § 171.273(k) requirements", refs := [⟨UsLaw.Cfr.T14.«s171.273», "k", some 34⟩], quote := "probability of operation is within the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "e", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "e/1", some 16⟩, rules := [{ kind := .duty, who := "localizer and glide slope stations", what := "transmit angular guidance on C-band carrier within ±0.0001% tolerance", quote := "localizer and glide slope stations must" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "e/2", some 17⟩, rules := [{ kind := .duty, who := "ISMLS ground stations", what := "impress guidance modulation as summation of 90Hz and 150Hz", quote := "Guidance modulation must be impressed on" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "e/3", some 18⟩, rules := [{ kind := .duty, who := "ISMLS ground stations", what := "sequence beam illumination with appropriate 90/150 Hz waveform sample", quote := "Each of the effective beam positions" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "e/4", some 19⟩, rules := [{ kind := .prohibition, who := "ISMLS scanning beam", what := "exceed 0.6 beam width proportional step or 0.8 clearance step", quote := "incremental step must not exceed 0.6" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "e/5", some 20⟩, rules := [{ kind := .duty, who := "ISMLS scanning beam", what := "provide at least one pdm sample pulse per beam width", quote := "At least one pulse duration modulation" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "e/6", some 21⟩, rules := [{ kind := .duty, who := "ISMLS", what := "maintain pulse duration of at least 40 microseconds", amt := "40 microseconds", quote := "minimum pulse duration must be 40" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "e/7", some 22⟩, rules := [{ kind := .duty, who := "ISMLS", what := "maintain minimum beam scan cycle of 600 Hz", amt := "600 Hz", quote := "minimum beam scan cycle must be" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "e/8", some 23⟩, rules := [{ kind := .prohibition, who := "ISMLS", what := "produce detected duty ratio less than 0.1 in coverage areas", amt := "0.1", quote := "detectable by a receiver located anywhere" },
-        { kind := .definition, who := "Detected duty ratio", what := "ratio of detected average energy per scan to total transmitted", quote := "Detected duty ratio means the ratio" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.259», "e/9", some 24⟩, rules := [{ kind := .duty, who := "localizer", what := "produce C-band unmodulated reference frequency per FAA-approved plan", quote := "localizer must produce a C-band" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s171_261 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.261»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "a/1", some 1⟩, rules := [{ kind := .duty, who := "localizer antenna system", what := "be located on runway centerline extended at stop end", quote := "located on the extension of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "a/2", some 2⟩, rules := [{ kind := .duty, who := "localizer antenna system", what := "be adjusted so course line is on vertical plane of centerline", quote := "adjusted so that the course line" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "a/3", some 3⟩, rules := [{ kind := .duty, who := "localizer antenna system", what := "have minimum height necessary to comply with paragraph (j)", refs := [⟨UsLaw.Cfr.T14.«s171.261», "j", some 15⟩], quote := "Have the minimum height necessary to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "a/4", some 4⟩, rules := [{ kind := .duty, who := "localizer antenna system", what := "be located consistent with safe obstruction clearance practices", quote := "located at a distance from the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "localizer antenna system", what := "obscure any light of the approach landing system", quote := "Not obscure any light of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "a/6", some 6⟩, rules := [{ kind := .duty, who := "localizer antenna system", what := "be installed on frangible mounts or beyond 1000' light bar", amt := "1000 feet", quote := "installed on frangible mounts or beyond" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "b", some 7⟩, rules := [{ kind := .permission, who := "facility owner", what := "offset localizer antenna array where terrain prevents centerline placement", quote := "antenna array may be offset, including" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "c", some 8⟩, rules := [{ kind := .duty, who := "ISMLS facility", what := "ensure interlock radiates only facility for approach direction in use", quote := "an interlock must ensure that only" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "d", some 9⟩, rules := [{ kind := .duty, who := "localizer antenna system", what := "produce PDM field pattern with 90Hz left and 150Hz right tones", quote := "radiation from the localizer antenna system" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "e", some 10⟩, rules := [{ kind := .duty, who := "ISMLS localizer", what := "originate horizontal pattern angles from center of antenna system", quote := "All horizontal angles employed in specifying" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "f", some 11⟩, rules := [{ kind := .duty, who := "ISMLS localizer", what := "maintain course sector angle adjustable between 3 and 9 degrees", amt := "3 degrees to 9 degrees", quote := "course sector angle must be adjustable" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "g", some 12⟩, rules := [{ kind := .duty, who := "ISMLS localizer", what := "operate in 5000-5030 MHz band with tolerance within ±0.0001 percent", amt := "5000 MHz to 5030 MHz, ±0.0001 percent", quote := "ISMLS localizer must operate in the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "h", some 13⟩, rules := [{ kind := .duty, who := "ISMLS localizer", what := "radiate vertically polarized emission meeting maximum horizontal DDM error", amt := "0.016 DDM", quote := "emission from the localizer must be" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "i", some 14⟩, rules := [{ kind := .duty, who := "ISMLS localizer", what := "provide signals satisfying specified coverage sector distances and elevation", amt := "18 nautical miles, 10 nautical miles", quote := "localizer coverage sector must extend from" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "j", some 15⟩, rules := [{ kind := .duty, who := "ISMLS localizer", what := "maintain peak field strength at least −87 dBW/m2", exc := ["paragraph (k) applies"], amt := "-87 dBW/m2", refs := [⟨UsLaw.Cfr.T14.«s171.261», "k", some 16⟩, ⟨UsLaw.Cfr.T14.«s171.261», "i", some 14⟩], quote := "peak field strength may not be" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "k", some 16⟩, rules := [{ kind := .duty, who := "ISMLS localizer", what := "maintain peak field strength at least −87 dBW/m2 on glide path", amt := "-87 dBW/m2", quote := "not be less than + 87" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "l", some 17⟩, rules := [{ kind := .duty, who := "ISMLS localizer", what := "reduce signals above 16 degrees as low as practicable", amt := "16 degrees", quote := "localizer signals must be reduced to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "m", some 18⟩, rules := [{ kind := .prohibition, who := "ISMLS localizer", what := "produce course line bends exceeding specified zone DDM amplitudes", refs := [⟨UsLaw.Cfr.T14.«s171.253», "", none⟩], quote := "Bends in the course line may" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "n", some 19⟩, rules := [{ kind := .definition, who := "amplitudes referred to in paragraph (m)", what := "DDMs due to bends realized on mean course line", refs := [⟨UsLaw.Cfr.T14.«s171.261», "m", some 18⟩], quote := "amplitudes referred to in paragraph (m)" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "o", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "o/1", some 21⟩, rules := [{ kind := .duty, who := "radio frequency carrier", what := "have 20 percent nominal modulation depth along course line", amt := "20 percent", quote := "nominal depth of modulation of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "o/2", some 22⟩, rules := [{ kind := .duty, who := "radio frequency carrier", what := "maintain modulation depth between 18 and 22 percent", amt := "18 to 22 percent", quote := "carrier due to each of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "o/3", some 23⟩, rules := [{ kind := .duty, who := "modulated tones", what := "maintain frequency tolerance within ±2.5 percent", amt := "±2.5 percent", quote := "frequency tolerance of the 90 Hz" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "o/4", some 24⟩, rules := [{ kind := .prohibition, who := "90 Hz tone", what := "exceed 10 percent total harmonic content", amt := "10 percent", quote := "harmonic content of the 90 Hz" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "o/5", some 25⟩, rules := [{ kind := .prohibition, who := "150 Hz tone", what := "exceed 10 percent harmonic content", amt := "10 percent", quote := "harmonic content of the 150 Hz" },
-        { kind := .permission, who := "ISMLS localizer", what := "transmit a 300 Hz tone for identification purposes", amt := "300 Hz", quote := "300 Hz tone may be transmitted" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "o/6", some 26⟩, rules := [{ kind := .duty, who := "modulation tones", what := "maintain phase-lock within 20 degrees relative to 150 Hz", amt := "20 degrees", quote := "modulation tones must be phase-locked so" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "p", some 27⟩, rules := [{ kind := .duty, who := "ISMLS localizer", what := "adjust and maintain mean course line within ±0.015 DDM", amt := "±0.015 DDM", quote := "mean course line must be adjusted" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "q", some 28⟩, rules := [{ kind := .duty, who := "ISMLS localizer", what := "adjust displacement sensitivity to 0.00145 DDM/meter or as near possible", amt := "0.00145 DDM/meter", quote := "nominal displacement sensitivity within the half" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "r", some 29⟩, rules := [{ kind := .duty, who := "ISMLS localizer", what := "maintain lateral displacement sensitivity within 17 percent of nominal", amt := "17 percent", quote := "lateral displacement sensitivity must be adjusted" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "s", some 30⟩, rules := [{ kind := .duty, who := "ISMLS localizer", what := "maintain linear DDM increase up to 0.180 and minimums beyond", amt := "0.180, 0.155", quote := "increase of DDM must be substantially" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "t", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "t/1", some 32⟩, rules := [{ kind := .duty, who := "identification signal", what := "be specific to runway/direction on same localizer carrier", quote := "specific to the runway and approach" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "t/2", some 33⟩, rules := [{ kind := .prohibition, who := "identification signal", what := "interfere with basic localizer function", quote := "may not interfere in any way" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "t/3", some 34⟩, rules := [{ kind := .duty, who := "identification signal", what := "be produced by PDM yielding 1020 Hz ±50Hz detected audio tone", amt := "1020 Hz ±50Hz", quote := "produced by pulse duration modulation of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "t/4", some 35⟩, rules := [{ kind := .duty, who := "identification signal", what := "maintain depth of modulation between 10 and 12 percent", amt := "10 to 12 percent", quote := "depth of modulation must be between" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "t/5", some 36⟩, rules := [{ kind := .duty, who := "identification signal emissions", what := "be vertically polarized", quote := "emissions carrying the identification signal must" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "t/6", some 37⟩, rules := [{ kind := .duty, who := "identification signal", what := "consist of three Morse Code letters, preceded by M where necessary", quote := "identification signal must employ the International" },
-        { kind := .duty, who := "ISMLS and ILS facilities", what := "have different identification call signs when co-located at airport", quote := "each facility must have a different" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.261», "t/7", some 38⟩, rules := [{ kind := .duty, who := "identification signal", what := "transmit at ~7 wpm repeated at least 6 times per minute", amt := "7 wpm, 6 times per minute", quote := "transmitted at a speed corresponding to" },
-        { kind := .duty, who := "facility", what := "suppress identification signal when localizer unavailable for transmission", quote := "identification signal must be suppressed" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
-
-noncomputable def c_s171_263 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.263»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.263», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.263», "a/1", some 1⟩, rules := [{ kind := .duty, who := "ISMLS localizer automatic monitor system", what := "transmit warning to control points", cond := ["mean course line shifts >0.015 DDM"], quote := "transmits a warning to designated local" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.263», "a/2", some 2⟩, rules := [{ kind := .duty, who := "ISMLS localizer automatic monitor system", what := "transmit warning to control points", cond := ["power reduced <50 percent or identification lost"], scope := "single-frequency localizers", quote := "transmits a warning to designated local" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.263», "a/3", some 3⟩, rules := [{ kind := .duty, who := "ISMLS localizer automatic monitor system", what := "transmit warning to control points", cond := ["displacement sensitivity changes >17 percent from nominal"], quote := "transmits a warning to designated local" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.263», "a/4", some 4⟩, rules := [{ kind := .duty, who := "ISMLS localizer automatic monitor system", what := "transmit warning and produce malfunctioning results", cond := ["any part of monitor itself fails"], quote := "Failure of any part of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.263», "b", some 5⟩, rules := [{ kind := .duty, who := "ISMLS localizer equipment", what := "cease signal radiation or remove navigation and identification components", when := "within 10 seconds of paragraph (a) condition", refs := [⟨UsLaw.Cfr.T14.«s171.263», "a", some 0⟩], quote := "localizer signal radiation must cease or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s171_265 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.265»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "", none⟩, rules := [{ kind := .purpose, who := "FAA", what := "prescribe ISMLS glide path performance requirements", quote := "prescribes the performance requirements for glide" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "a", some 0⟩, rules := [{ kind := .duty, who := "glide slope antenna system", what := "be located near runway approach end and adjusted to sloping plane", refs := [⟨UsLaw.Cfr.T14.«s171.265», "g", some 6⟩], quote := "antenna system must be located near" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "b", some 1⟩, rules := [{ kind := .effect, who := "θ", what := "denote nominal glide path angle", quote := "denotes the nominal glide path angle" },
-        { kind := .duty, who := "glide path antenna system radiation", what := "produce composite field pattern with descent path within limits", amt := "0.075θ", quote := "radiation from the glide path antenna" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "c", some 2⟩, rules := [{ kind := .duty, who := "glide path equipment", what := "produce radiated glide path from 3 to 9 degrees", amt := "3 to 9 degrees", quote := "capable of producing a radiated glide" },
-        { kind := .permission, who := "facility operator", what := "use glide path angles over 3 degrees", cond := ["in accordance with subpart C criteria"], quote := "angles in excess of 3 degrees" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "d", some 3⟩, rules := [{ kind := .duty, who := "ISMLS glide path downward extended straight portion", what := "pass through reference datum ensuring safe guidance", quote := "pass through the ISMLS reference datum" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "e", some 4⟩, rules := [{ kind := .duty, who := "glide path equipment", what := "operate in band 5220 to 5250 MHz within ±0.0001 percent", amt := "5220 MHz to 5250 MHz, ±0.0001%", quote := "operate in the band 5220 MHz" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "f", some 5⟩, rules := [{ kind := .duty, who := "glide path equipment emission", what := "be vertically polarized", quote := "emission from the glide path equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "g", some 6⟩, rules := [{ kind := .duty, who := "glide path equipment", what := "provide sufficient signals within 8 degrees to 10 nautical miles", amt := "8 degrees, 10 nautical miles", quote := "provide signals sufficient to allow satisfactory" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "h", some 7⟩, rules := [{ kind := .duty, who := "glide path equipment", what := "provide minimum peak field strength of −82 dBW/m 2", amt := "-82 dBW/m2", refs := [⟨UsLaw.Cfr.T14.«s171.265», "g", some 6⟩], quote := "minimum peak field strength within this" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "i", some 8⟩, rules := [{ kind := .prohibition, who := "glide path bends", what := "exceed amplitude of 0.035 DDM", amt := "0.035 DDM", quote := "may not have amplitudes which exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "j", some 9⟩, rules := [{ kind := .duty, who := "glide slope signal carrier", what := "have guidance modulation impressed as specified", quote := "Guidance modulation must be impressed on" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "k", some 10⟩, rules := [{ kind := .duty, who := "carrier radio frequency", what := "have nominal modulation depth of 40 percent within 37.5-42.5 percent", amt := "40%, 37.5% to 42.5%", quote := "nominal depth of modulation of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "l", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "l/1", some 12⟩, rules := [{ kind := .duty, who := "modulating tones", what := "be 90 Hz and 150 Hz within 2.5 percent", amt := "90 Hz, 150 Hz, 2.5%", quote := "modulating tones must be 90 Hz" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "l/2", some 13⟩, rules := [{ kind := .prohibition, who := "90 Hz tone total harmonic content", what := "exceed 10 percent", amt := "10%", quote := "total harmonic content of the 90" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "l/3", some 14⟩, rules := [{ kind := .prohibition, who := "150 Hz tone total harmonic content", what := "exceed 10 percent", amt := "10%", quote := "total harmonic content of the 150" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "m", some 15⟩, rules := [{ kind := .duty, who := "modulation", what := "be phase-locked within 20 degrees relative to 150 Hz component", amt := "20 degrees", quote := "modulation must be phase-locked so that" },
-        { kind := .exemption, who := "facility operator", what := "need not measure phase within ISMLS half glide path sector", quote := "phase need not be measured within" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "n", some 16⟩, rules := [{ kind := .duty, who := "glide path equipment", what := "maintain nominal angular displacement sensitivity of 0.0875 DDM within ±25%", amt := "0.0875 DDM, ±25%", quote := "nominal angular displacement sensitivity must correspond" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.265», "o", some 17⟩, rules := [{ kind := .duty, who := "DDM below ISMLS glide path", what := "increase smoothly until reaching 0.22 DDM not below 0.30θ", amt := "0.22 DDM", quote := "DDM below the ISMLS glide path" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s171_267 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.267»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.267», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.267», "a/1", some 1⟩, rules := [{ kind := .duty, who := "ISMLS glide path automatic monitor system", what := "transmit warning to control points", cond := ["mean glide path angle shifts >0.075θ"], quote := "transmits a warning to designated local" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.267», "a/2", some 2⟩, rules := [{ kind := .duty, who := "ISMLS glide path automatic monitor system", what := "transmit warning to control points", cond := ["power output reduced <50 percent"], scope := "single frequency systems", quote := "transmits a warning to designated local" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.267», "a/3", some 3⟩, rules := [{ kind := .duty, who := "ISMLS glide path automatic monitor system", what := "transmit warning to control points", cond := ["angle at 0.0875 DDM changes >±0.0375θ"], quote := "transmits a warning to designated local" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.267», "a/4", some 4⟩, rules := [{ kind := .duty, who := "ISMLS glide path automatic monitor system", what := "transmit warning to control points", cond := ["line at 0.0875 DDM lowers <0.75θ from horizontal"], quote := "transmits a warning to designated local" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.267», "a/5", some 5⟩, rules := [{ kind := .duty, who := "ISMLS glide path automatic monitor system", what := "transmit warning and produce malfunctioning results", cond := ["any part of monitor itself fails"], quote := "Failure of any part of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.267», "b", some 6⟩, rules := [{ kind := .permission, who := "facility operator", what := "adjust monitor operating limits to protect against sector deviations below 0.75θ", quote := "adjustment to the monitor operating limits" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.267», "c", some 7⟩, rules := [{ kind := .duty, who := "ISMLS glide path equipment", what := "cease signal radiation", when := "within 10 seconds of paragraph (a) condition", refs := [⟨UsLaw.Cfr.T14.«s171.267», "a", some 0⟩], quote := "glide path signal radiation must cease" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s171_269 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.269»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.269», "", none⟩, rules := [{ kind := .duty, who := "ISMLS marker beacon equipment", what := "meet performance requirements prescribed in subpart H", quote := "meet the performance requirements prescribed in" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_27 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.27», "a", some 0⟩, rules := [{ kind := .duty, who := "facility", what := "meet Annex 10 standards or carrier separation alternate", quote := "must meet the performance requirements set" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.27», "b", some 1⟩, rules := [{ kind := .duty, who := "facility", what := "perform in accordance with accepted good electronic engineering practices", quote := "must perform in accordance with recognized" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.27», "c", some 2⟩, rules := [{ kind := .definition, who := "ground inspection", what := "examination of equipment design features to ensure safe operations", quote := "Ground inspection consists of an examination" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.27», "d", some 3⟩, rules := [{ kind := .procedure, who := "FAA and owner", what := "conduct flight tests per U.S. Standard Flight Inspection Manual", quote := "Flight tests to determine the facility's" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s171_271 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.271»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.271», "a", some 0⟩, rules := [{ kind := .duty, who := "ISMLS facility", what := "be permanent, constructed, and installed under applicable codes and standards", refs := [⟨UsLaw.Cfr.T14.«s171.261», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.261», "c", some 8⟩], quote := "must be permanent in nature, located" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.271», "b", some 1⟩, rules := [{ kind := .duty, who := "ISMLS facility", what := "have reliable primary power source with adequate capacity for equipment", quote := "have a reliable source of suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.271», "c", some 2⟩, rules := [{ kind := .duty, who := "ISMLS facility", what := "maintain floating battery source operating at least 2 hours", amt := "2 hours, 24 hours", quote := "continuously engaged or floating battery power" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.271», "d", some 3⟩, rules := [{ kind := .duty, who := "ISMLS facility", what := "have means for determining equipment performance from ground", quote := "means for determining, from the ground" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.271», "e", some 4⟩, rules := [{ kind := .duty, who := "ISMLS facility", what := "have ground-air or landline communications services", exc := ["adjacent FAA facility can communicate as specified"], quote := "have, or be supplemented by, ground-air" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.271», "f", some 5⟩, rules := [{ kind := .duty, who := "facility operator", what := "ensure interlock prevents dual opposite-end radiation", exc := ["no operationally harmful interference will result"], quote := "interlock must ensure that only the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s171_273 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.273»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "a", some 0⟩, rules := [{ kind := .duty, who := "owner of ISMLS facility", what := "establish adequate maintenance system and provide qualified personnel", quote := "establish an adequate maintenance system and" },
-        { kind := .duty, who := "maintenance personnel", what := "meet FCC licensing requirements and show required knowledge and skills", quote := "meet at least the Federal Communications" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "b", some 1⟩, rules := [{ kind := .duty, who := "owner of ISMLS facility", what := "close facility and issue NOTAM", when := "two successive pilot reports indicate out-of-tolerance or malfunction", quote := "close the facility be ceasing radiation" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c", some 2⟩, rules := [{ kind := .duty, who := "owner of ISMLS facility", what := "prepare and obtain approval of operations and maintenance manual", refs := [⟨UsLaw.Cfr.T14.«s171.273», "c/1", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/2", some 4⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/3", some 5⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/4", some 6⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/5", some 7⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/6", some 8⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/7", some 9⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/8", some 10⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/9", some 11⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/10", some 12⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/11", some 13⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/12", some 14⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/13", some 15⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/14", some 16⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/15", some 17⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/16", some 18⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/17", some 19⟩, ⟨UsLaw.Cfr.T14.«s171.273», "c/18", some 20⟩], quote := "prepare, and obtain approval of, an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/7", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/8", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/9", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/10", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/11", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/12", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/13", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/14", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/15", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/16", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/17", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/18", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/18/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/18/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/18/iii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/18/iv", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/18/v", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "c/18/vi", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "d", some 27⟩, rules := [{ kind := .duty, who := "owner or maintenance representative", what := "make periodic ground checks and report results", refs := [⟨UsLaw.Cfr.T14.«s171.275», "", none⟩], quote := "make a ground check of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "e", some 28⟩, rules := [{ kind := .prohibition, who := "owner of ISMLS facility", what := "modify ISMLS facility", exc := ["proposed modification approved by FAA"], quote := "Modifications to an ISMLS facility may" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "f", some 29⟩, rules := [{ kind := .duty, who := "owner or maintenance representative", what := "participate in FAA inspections", quote := "participate in inspections made by the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "g", some 30⟩, rules := [{ kind := .duty, who := "owner of ISMLS facility", what := "incorporate improvements in ISMLS maintenance", when := "required by FAA", quote := "incorporate improvements in ISMLS maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "h", some 31⟩, rules := [{ kind := .duty, who := "owner or maintenance representative", what := "provide sufficient stock of spare parts and modules", quote := "provide a sufficient stock of spare" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "i", some 32⟩, rules := [{ kind := .duty, who := "maintenance personnel", what := "use FAA approved test instruments for maintenance", quote := "approved test instruments must be used" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "j", some 33⟩, rules := [{ kind := .duty, who := "ISMLS equipment", what := "have mean corrective maintenance time ≤0.5 hours and max ≤1.5 hours", amt := "0.5 hours, 1.5 hours", quote := "mean corrective maintenance time of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "k", some 34⟩, rules := [{ kind := .duty, who := "ISMLS equipment", what := "have mean time between failures of at least 1,500 hours", amt := "1500 hours", quote := "mean time between failures of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "l", some 35⟩, rules := [{ kind := .definition, who := "inspection", what := "examination of ISMLS equipment to ensure unsafe operating conditions do not exist", quote := "Inspection consists of an examination of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.273», "m", some 36⟩, rules := [{ kind := .duty, who := "monitor", what := "be checked periodically during in-service evaluation for calibration and stability", quote := "monitor must be checked periodically during" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
-
-noncomputable def c_s171_275 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.275»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.275», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.275», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or maintenance representative", what := "complete and submit FAA Form 198 and revisions", refs := [⟨UsLaw.Cfr.T14.«s171.275», "", none⟩], quote := "FAA Form 198 shall be filled" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.275», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or maintenance representative", what := "maintain FAA Form 6030-1 and submit monthly copies to FAA", exc := ["FAA-approved remote monitoring system is installed"], refs := [⟨UsLaw.Cfr.T14.«s171.275», "", none⟩], quote := "keep the original of each form" },
-        { kind := .duty, who := "remote monitoring control point operator", what := "forward monthly remote monitoring reports and retain hard copy", cond := ["FAA-approved remote monitoring system installed"], refs := [⟨UsLaw.Cfr.T14.«s171.275», "", none⟩], quote := "monthly reports from the remote monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.275», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or maintenance representative", what := "maintain FAA Form 418 and send copy to FAA", refs := [⟨UsLaw.Cfr.T14.«s171.275», "", none⟩], quote := "keep the original of each month's" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s171_29 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.29», "a", some 0⟩, rules := [{ kind := .duty, who := "facility", what := "be installed per good engineering practices, codes, and FCC requirements", quote := "must be installed according to accepted" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.29», "b", some 1⟩, rules := [{ kind := .duty, who := "facility", what := "have reliable source of suitable primary power", quote := "must have a reliable source of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.29», "c", some 2⟩, rules := [{ kind := .other, who := "transmitting equipment", what := "dual equipment may be required for some IFR procedures", quote := "Dual transmitting equipment may be required" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.29», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.29», "d/1", some 4⟩, rules := [{ kind := .duty, who := "facility", what := "provide ground-air communications from airport served", when := "outside of and not adjacent to controlled airspace", refs := [⟨UsLaw.Cfr.T14.«s171.29», "d", some 3⟩], quote := "there must be ground-air communications" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.29», "d/2", some 5⟩, rules := [{ kind := .duty, who := "facility", what := "provide ground-air communications and landline to FAA facility", exc := ["adjacent FAA facility communicates with aircraft"], when := "within or immediately adjacent to controlled airspace", refs := [⟨UsLaw.Cfr.T14.«s171.29», "d", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.29», "d/1", some 4⟩], quote := "there must be the ground-air communications" },
-        { kind := .permission, who := "facility", what := "reduce requirement to landline phone", cond := ["low traffic density and FAA communicates down to MEA"], refs := [⟨UsLaw.Cfr.T14.«s171.29», "d", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.29», "d/1", some 4⟩], quote := "may be reduced to reliable communications" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s171_3 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "person requesting IFR procedure", what := "submit specified information with request", refs := [⟨UsLaw.Cfr.T14.«s171.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s171.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.3», "a/4", some 4⟩, ⟨UsLaw.Cfr.T14.«s171.3», "a/5", some 5⟩], quote := "must submit the following information with" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.3», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "person requesting IFR procedure", what := "submit facility description and evidence of meeting performance requirements", refs := [⟨UsLaw.Cfr.T14.«s171.3», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.9», "", none⟩], quote := "A description of the facility and evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.3», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "person requesting IFR procedure", what := "submit proposed operating procedure", refs := [⟨UsLaw.Cfr.T14.«s171.3», "a", some 0⟩], quote := "A proposed procedure for operating the facility." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.3», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "person requesting IFR procedure", what := "submit proposed maintenance organization and manual", refs := [⟨UsLaw.Cfr.T14.«s171.3», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.11», "", none⟩], quote := "A proposed maintenance organization and maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.3», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "person requesting IFR procedure", what := "submit statement of intention to meet subpart requirements", refs := [⟨UsLaw.Cfr.T14.«s171.3», "a", some 0⟩], quote := "A statement of intention to meet the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.3», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "person requesting IFR procedure", what := "submit showing of acceptable reliability and performance standard", refs := [⟨UsLaw.Cfr.T14.«s171.3», "a", some 0⟩], quote := "A showing that the facility has an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.3», "b", some 6⟩, rules := [{ kind := .duty, who := "FAA", what := "advise owner of inspection results and required changes", when := "after FAA inspects and evaluates facility", quote := "it advises the owner of the results" },
-        { kind := .duty, who := "facility owner", what := "correct deficiencies and operate facility for in-service evaluation", refs := [⟨UsLaw.Cfr.T14.«s171.3», "a", some 0⟩], quote := "The owner must then correct the deficiencies" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s171_301 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.301», "", none⟩, rules := [{ kind := .purpose, who := "FAA", what := "set minimum requirements for non-Federal Microwave Landing System facilities", quote := "sets forth minimum requirements for the" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_303 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.303»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.303», "", none⟩, rules := [{ kind := .definition, who := "Auxiliary data", what := "data transmitted in addition to basic data", quote := "Auxiliary data means data transmitted" },
-        { kind := .definition, who := "Basic data", what := "data transmitted by ground equipment directly associated with landing guidance", quote := "Basic data means data transmitted" },
-        { kind := .definition, who := "Beam center", what := "midpoint between -3 dB points on scanning beam main lobe", quote := "Beam center means the midpoint" },
-        { kind := .definition, who := "Beamwidth", what := "width of scanning beam main lobe measured at -3 dB points", quote := "Beamwidth means the width of" },
-        { kind := .definition, who := "Clearance guidance sector", what := "volume inside coverage sector where guidance is constant fly-left or fly-right", quote := "Clearance guidance sector means the" },
-        { kind := .definition, who := "Control Motion Noise (CMN)", what := "fluctuations in guidance affecting aircraft attitude, control surfaces, column, or wheels", quote := "Control Motion Noise (CMN) means" },
-        { kind := .definition, who := "Data rate", what := "average transmissions per second for a given function", quote := "Data rate means the average" },
-        { kind := .definition, who := "Differential Phase Shift Keying (DPSK)", what := "differential phase modulation with relative phase states 0 or 180 degrees", quote := "Differential Phase Shift Keying (DPSK)" },
-        { kind := .definition, who := "Failure", what := "inability of item to perform within previously specified limits", quote := "Failure means the inability of" },
-        { kind := .definition, who := "Guard time", what := "unused period in transmitted signal format for equipment tolerances", quote := "Guard time means an unused" },
-        { kind := .definition, who := "Integrity", what := "quality relating to trust in correctness of facility-supplied information", quote := "Integrity means that quality which" },
-        { kind := .definition, who := "Mean corrective time", what := "average time required to correct equipment failure after technician reaches facility", quote := "Mean corrective time means the" },
-        { kind := .definition, who := "Mean course error", what := "mean value of azimuth error along specified radial", quote := "Mean course error means the" },
-        { kind := .definition, who := "Mean glide path error", what := "mean value of elevation error along specified glidepath", quote := "Mean glide path error means" },
-        { kind := .definition, who := "Mean-time-between-failures (MTBF)", what := "average time between equipment failures over given period", quote := "Mean-time-between-failures (MTBF) means the" },
-        { kind := .definition, who := "Microwave Landing System (MLS)", what := "MLS selected by ICAO for international standardization", quote := "Microwave Landing System (MLS) means" },
-        { kind := .definition, who := "Minimum glidepath", what := "lowest angle of descent along zero degree azimuth consistent with criteria", quote := "Minimum glidepath means the lowest" },
-        { kind := .definition, who := "MLS Approach Reference Datum", what := "point at specified height vertically above runway centerline and threshold intersection", quote := "MLS Approach Reference Datum is" },
-        { kind := .definition, who := "MLS back azimuth reference datum", what := "point 15 meters above runway centerline at runway midpoint", quote := "MLS back azimuth reference datum means" },
-        { kind := .definition, who := "MLS datum point", what := "point of runway centerline and perpendicular vertical plane through elevation antenna", quote := "MLS datum point means a point" },
-        { kind := .definition, who := "Out of coverage indication (OCI)", what := "signal radiated outside coverage sector to prevent invalid warning removal", quote := "Out of coverage indication (OCI) means" },
-        { kind := .definition, who := "Path Following Error (PFE)", what := "guidance perturbations causing aircraft displacement from desired course or glidepath", quote := "Path Following Error (PFE) means" },
-        { kind := .definition, who := "Path following noise (PFN)", what := "guidance error portion causing displacement from actual mean course or glidepath", quote := "Path following noise (PFN) means" },
-        { kind := .definition, who := "Split-site ground station", what := "ground station with azimuth near stop end and elevation near approach", quote := "Split-site ground station means the" },
-        { kind := .definition, who := "Time division multiplex (TDM)", what := "each function transmitted on same frequency sequentially with distinct preamble", quote := "Time division multiplex (TDM) means" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_305 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.305», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.305», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit facility description and performance and fabrication/installation evidence", refs := [⟨UsLaw.Cfr.T14.«s171.309», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.311», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.313», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.315», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.317», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.319», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.321», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.323», "", none⟩], quote := "submit the following information with" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.305», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit proposed procedure for operating facility", quote := "A proposed procedure for operating" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.305», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit proposed maintenance organization and manual meeting § 171.325", refs := [⟨UsLaw.Cfr.T14.«s171.325», "", none⟩], quote := "A proposed maintenance organization and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.305», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "submit statement of intent to meet subpart requirements", quote := "A statement of intent to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.305», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "submit showing of acceptable operational reliability and performance standard", quote := "A showing that the facility" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.305», "b", some 6⟩, rules := [{ kind := .duty, who := "FAA", what := "inspect and evaluate MLS facility and advise owner of results", quote := "FAA inspects and evaluates the" },
-        { kind := .duty, who := "owner", what := "correct deficiencies and operate MLS facility for FAA in-service evaluation", quote := "The owner must then correct" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s171_307 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.307»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.307», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.307», "a/1", some 1⟩, rules := [{ kind := .duty, who := "non-Federal MLS facility", what := "meet performance requirements of listed sections as determined by FAA inspections", refs := [⟨UsLaw.Cfr.T14.«s171.309», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.311», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.313», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.315», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.317», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.319», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.321», "", none⟩], quote := "The performance of the MLS" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.307», "a/2", some 2⟩, rules := [{ kind := .duty, who := "equipment", what := "meet fabrication and installation requirements of § 171.323", refs := [⟨UsLaw.Cfr.T14.«s171.323», "", none⟩], quote := "The fabrication and installation of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.307», "a/3", some 3⟩, rules := [{ kind := .duty, who := "owner", what := "agree to operate and maintain facility under § 171.325", refs := [⟨UsLaw.Cfr.T14.«s171.325», "", none⟩], quote := "The owner must agree to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.307», "a/4", some 4⟩, rules := [{ kind := .duty, who := "owner", what := "agree to furnish records under § 171.327 and allow FAA inspections", refs := [⟨UsLaw.Cfr.T14.«s171.327», "", none⟩], quote := "The owner must agree to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.307», "a/5", some 5⟩, rules := [{ kind := .duty, who := "owner", what := "assure FAA facility will not be withdrawn without FAA permission", quote := "The owner must assure the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.307», "a/6", some 6⟩, rules := [{ kind := .duty, who := "owner", what := "bear all costs of meeting section requirements and pre-commissioning inspections", quote := "The owner must bear all" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.307», "b", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s171_309 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.309»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "", none⟩, rules := [{ kind := .purpose, who := "FAA", what := "MLS provides precision guidance via azimuth, elevation, and range measurements", quote := "The MLS is a precision" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "a/1", some 1⟩, rules := [{ kind := .duty, who := "MLS", what := "include approach azimuth equipment, monitor, remote control, and indicator equipment", quote := "Approach azimuth equipment, associated monitor," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "a/2", some 2⟩, rules := [{ kind := .duty, who := "MLS", what := "include approach elevation equipment, monitor, remote control, and indicator equipment", quote := "Approach elevation equipment, associated monitor," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "a/3", some 3⟩, rules := [{ kind := .duty, who := "MLS", what := "include essential data encoding and transmission means, monitor, controls, indicators", quote := "A means for the encoding" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "a/4", some 4⟩, rules := [{ kind := .duty, who := "MLS", what := "include DME, associated monitor, remote control, and indicator equipment", exc := ["a/6"], quote := "Distance measuring equipment (DME), associated" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "a/5", some 5⟩, rules := [{ kind := .duty, who := "remote controls", what := "include on/off and reset capabilities and may be integrated", refs := [⟨UsLaw.Cfr.T14.«s171.309», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.309», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s171.309», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.309», "a/4", some 4⟩], quote := "Remote controls for paragraphs (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "a/6", some 6⟩, rules := [{ kind := .permission, who := "MLS owner", what := "use installed VHF marker beacon (75 MHz) in lieu of DME", refs := [⟨UsLaw.Cfr.T14.«s171.309», "a/4", some 4⟩], quote := "it may be used in" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "b/1", some 8⟩, rules := [{ kind := .permission, who := "MLS", what := "include back azimuth equipment, monitor, remote control, indicator, and data transmission", quote := "Back azimuth equipment, associated monitor," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "b/2", some 9⟩, rules := [{ kind := .permission, who := "MLS", what := "include wider proportional guidance sector exceeding minimums", refs := [⟨UsLaw.Cfr.T14.«s171.313», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.317», "", none⟩], quote := "A wider proportional guidance sector" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "b/3", some 10⟩, rules := [{ kind := .permission, who := "MLS", what := "include precision DME, associated monitor, remote control, and indicator equipment", quote := "Precision DME, associated monitor, remote" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "b/4", some 11⟩, rules := [{ kind := .permission, who := "MLS", what := "include VHF marker beacon (75 MHz), monitor, controls, and indicators", quote := "VHF marker beacon (75 MHz)," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "b/5", some 12⟩, rules := [{ kind := .permission, who := "MLS", what := "accommodate additional functions, with remote controls having on/off and reset", refs := [⟨UsLaw.Cfr.T14.«s171.309», "b/1", some 8⟩, ⟨UsLaw.Cfr.T14.«s171.309», "b/3", some 10⟩, ⟨UsLaw.Cfr.T14.«s171.309», "b/4", some 11⟩], quote := "The MLS signal format will" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "b/6", some 13⟩, rules := [{ kind := .permission, who := "MLS", what := "provide for encoding/transmitting additional auxiliary data words, monitor, controls, indicators", quote := "Provisions for the encoding and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "c", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "c/1", some 15⟩, rules := [{ kind := .duty, who := "MLS ground equipment", what := "operate on nominal 120/240V, 60Hz single phase AC and specified limits", quote := "MLS ground equipment must be" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "c/2", some 16⟩, rules := [{ kind := .duty, who := "electronic equipment", what := "operate within shelter ambient temperature -10°C to +50°C and 5%-90% humidity", quote := "Ambient conditions within the shelter" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "c/3", some 17⟩, rules := [{ kind := .duty, who := "outdoor equipment", what := "operate under ambient temperature -50°C to +70°C and 5%-100% humidity", quote := "Ambient conditions for electronic equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "c/4", some 18⟩, rules := [{ kind := .duty, who := "outdoor equipment", what := "operate satisfactorily under specified wind, hail, rain, ice, and de-icing", quote := "All equipment installed outdoors must" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "d", some 19⟩, rules := [{ kind := .duty, who := "MLS", what := "maintain transmitter frequencies in accordance with FAA-approved frequency plan", quote := "The transmitter frequencies of an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "e", some 20⟩, rules := [{ kind := .duty, who := "DME component", what := "comply with minimum standard performance requirements in subpart G", refs := [⟨UsLaw.Cfr.T14.«s171.309», "a/4", some 4⟩], quote := "The DME component listed in" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.309», "f", some 21⟩, rules := [{ kind := .duty, who := "marker beacon component", what := "comply with minimum standard performance requirements in subpart H", refs := [⟨UsLaw.Cfr.T14.«s171.309», "b/4", some 11⟩], quote := "The marker beacon components listed" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s171_31 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "a", some 0⟩, rules := [{ kind := .duty, who := "owner of the facility", what := "establish adequate maintenance system and provide qualified personnel", quote := "must establish an adequate maintenance system" },
-        { kind := .duty, who := "person who maintains a facility", what := "meet FCC licensing requirements and demonstrate knowledge and skills", quote := "must meet at least the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/1", some 2⟩, rules := [{ kind := .duty, who := "owner", what := "prepare and obtain approval of manual including security instructions", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩], quote := "prepare, and obtain approval of," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/2", some 3⟩, rules := [{ kind := .duty, who := "owner", what := "include instructions for maintenance and operations by authorized persons", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩], quote := "Maintenance and operations by authorized persons" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/3", some 4⟩, rules := [{ kind := .duty, who := "owner", what := "include FCC licensing requirements in manual", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩], quote := "FCC licensing requirements for operating and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/4", some 5⟩, rules := [{ kind := .duty, who := "owner", what := "include posting of licenses and signs in manual", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩], quote := "Posting of licenses and signs." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/5", some 6⟩, rules := [{ kind := .duty, who := "owner", what := "include relations with FAA air traffic control facilities", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩], quote := "Relations between the facility and FAA" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/6", some 7⟩, rules := [{ kind := .duty, who := "owner", what := "include instructions for notice to Administrator of suspension", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩], quote := "Notice to the Administrator of any" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/7", some 8⟩, rules := [{ kind := .duty, who := "owner", what := "include maintenance flight inspection and servicing arrangements", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩], quote := "Detailed arrangements for maintenance flight inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/8", some 9⟩, rules := [{ kind := .duty, who := "owner", what := "include air-ground communications instructions if provided", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩], quote := "Air-ground communications, if provided, expressly" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/9", some 10⟩, rules := [{ kind := .duty, who := "owner", what := "include keeping station logs and submitting § 171.33 reports", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.33», "", none⟩], quote := "Keeping of station logs and other" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/10", some 11⟩, rules := [{ kind := .duty, who := "owner", what := "include instructions for monitoring facility at least half-hourly", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩], quote := "Monitoring of the facility, at least" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/11", some 12⟩, rules := [{ kind := .duty, who := "owner", what := "include instructions on inspections by United States personnel", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩], quote := "Inspections by United States personnel." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/12", some 13⟩, rules := [{ kind := .duty, who := "owner", what := "include emergency notification contacts in manual", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩], quote := "Names, addresses, and telephone numbers" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/13", some 14⟩, rules := [{ kind := .duty, who := "owner", what := "include instructions for shutdowns and Notices to Airmen", exc := ["private use facilities omit Notices"], refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩], quote := "Shutdowns for routine maintenance and issue" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/14", some 15⟩, rules := [{ kind := .duty, who := "owner", what := "include commissioning instructions in manual", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩], quote := "Commissioning of the facility." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/15", some 16⟩, rules := [{ kind := .duty, who := "owner", what := "include acceptable procedure for amending or revising manual", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩], quote := "An acceptable procedure for amending or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/16", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/16/i", some 18⟩, rules := [{ kind := .duty, who := "owner", what := "include location coordinates and position relative to airport", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.31», "b/16", some 17⟩], quote := "Location by latitude and longitude to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/16/ii", some 19⟩, rules := [{ kind := .duty, who := "owner", what := "include equipment type, make, and model in manual", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.31», "b/16", some 17⟩], quote := "The type, make, and model" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/16/iii", some 20⟩, rules := [{ kind := .duty, who := "owner", what := "include station power emission and frequency in manual", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.31», "b/16", some 17⟩], quote := "The station power emission and frequency." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/16/iv", some 21⟩, rules := [{ kind := .duty, who := "owner", what := "include hours of operation in manual", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.31», "b/16", some 17⟩], quote := "The hours of operation." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "b/16/v", some 22⟩, rules := [{ kind := .duty, who := "owner", what := "include station call letters, identification method, and timing", refs := [⟨UsLaw.Cfr.T14.«s171.31», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.31», "b/16", some 17⟩], quote := "Station identification call letters and method" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "c", some 23⟩, rules := [{ kind := .duty, who := "owner", what := "submit modification proposal to FAA and meet FCC requirements", cond := ["owner desires to modify facility"], quote := "must submit the proposal to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "d", some 24⟩, rules := [{ kind := .duty, who := "owner's maintenance personnel", what := "participate in initial FAA inspections", quote := "must participate in initial inspections made" },
-        { kind := .duty, who := "owner or representative", what := "participate in subsequent inspections", quote := "the owner or his representative shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "e", some 25⟩, rules := [{ kind := .duty, who := "owner", what := "provide stock of spare parts including vacuum tubes", quote := "shall provide a stock of spare" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.31», "f", some 26⟩, rules := [{ kind := .duty, who := "owner", what := "close facility upon receiving two successive malfunction reports", quote := "shall close the facility upon receiving" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s171_311 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.311»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "", none⟩, rules := [{ kind := .duty, who := "MLS radiated signals", what := "conform to sequential C-band angle and data signal format", quote := "signals radiated by the MLS must" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "a", some 0⟩, rules := [{ kind := .duty, who := "ground components", what := "operate on single channel using time division multiplexing", exc := ["DME or Marker Beacon"], quote := "ground components (except DME/Marker Beacon)" },
-        { kind := .duty, who := "ground components", what := "be capable of operating on any of 200 channels", quote := "capable of operating on any one" },
-        { kind := .prohibition, who := "all ground components", what := "operating radio frequencies vary more than ±10 KHz", quote := "must not vary by more than ±10" },
-        { kind := .prohibition, who := "any one transmitter", what := "frequency vary more than ±50 Hz in one second", quote := "must not vary more than ±50" },
-        { kind := .duty, who := "MLS angle/data and DME equipment", what := "operate on paired channels per Table 1b", quote := "must operate on one of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "b/1", some 2⟩, rules := [{ kind := .duty, who := "ground equipment", what := "emit radio frequency nominally vertically polarized", quote := "emissions from all ground equipment must" },
-        { kind := .prohibition, who := "ground equipment", what := "emit horizontally polarized component with incorrect angle coding exceeding limits", refs := [⟨UsLaw.Cfr.T14.«s171.311», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.311», "b/1", some 2⟩], quote := "must not have incorrectly coded angle" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "receiving antenna", what := "cause path following error exceeding allowed error upon thirty degree rotation", quote := "Rotation of the receiving antenna thirty" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "c", some 4⟩, rules := [{ kind := .power, who := "each function transmitter", what := "use DPSK and continuous wave RF carrier modulations", quote := "Each function transmitter must be capable" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "c/1", some 5⟩, rules := [{ kind := .duty, who := "DPSK signal", what := "conform to specified bit rate, length, phase characteristics", quote := "DPSK signal must have the following" },
-        { kind := .prohibition, who := "DPSK transmitter", what := "use amplitude modulation during phase transition period", quote := "Amplitude modulation during the phase transition" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "c/2", some 6⟩, rules := [{ kind := .duty, who := "CW pulse and angle transmissions", what := "meet requirements of paragraph (d)", refs := [⟨UsLaw.Cfr.T14.«s171.311», "d", some 7⟩], quote := "CW pulse transmissions and the CW" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "d", some 7⟩, rules := [{ kind := .prohibition, who := "transmitted signal", what := "exceed specified mean power density limits above 600 meters", quote := "mean power density above a height" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "e", some 8⟩, rules := [{ kind := .duty, who := "azimuth and elevation components", what := "be synchronized and provided with synchronization monitoring", quote := "Synchronization between the azimuth and elevation" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "f", some 9⟩, rules := [{ kind := .duty, who := "angle guidance and data signals", what := "be transmitted at specified average repetition rates", quote := "must be transmitted at the following" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "g", some 10⟩, rules := [{ kind := .effect, who := "sequences of angle transmissions", what := "generate required repetition rates per Figures 2 and 3", quote := "Sequences of angle transmissions which will" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "h", some 11⟩, rules := [{ kind := .duty, who := "MLS transmitter", what := "vary time periods between angle sequences to prevent repetitions under 0.5s", quote := "time periods between angle transmission sequences" },
-        { kind := .permission, who := "MLS transmitter", what := "transmit data during open times within or between sequences", quote := "Data may be transmitted during suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "h/i", some 12⟩, rules := [{ kind := .duty, who := "each angle function", what := "contain preamble, sector signals, and TO and FRO scan", quote := "Each angle function must contain the" },
-        { kind := .duty, who := "each data function", what := "contain preamble and data transmission period", quote := "Each data function must contain a" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "h/i/1", some 13⟩, rules := [{ kind := .duty, who := "angle and data functions", what := "use preamble format per Figure 6 and Table 2", quote := "transmitted angle and date functions must" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "i", some 14⟩, rules := [{ kind := .duty, who := "preamble", what := "use Barker code 11101 and function ID codes per Table 3", quote := "coding used in the preamble for" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii", some 15⟩, rules := [{ kind := .duty, who := "preamble digital code portions", what := "be DPSK modulated and transmitted throughout function coverage volume", refs := [⟨UsLaw.Cfr.T14.«s171.311», "c/1", some 5⟩], quote := "portions of the preamble must be" },
-        { kind := .duty, who := "angle transmissions", what := "time transmissions per Tables 4a, 4b, and 5", refs := [⟨UsLaw.Cfr.T14.«s171.313», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.317», "", none⟩], quote := "timing of the angle transmissions must" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/i", some 16⟩, rules := [{ kind := .duty, who := "preamble", what := "comply with preamble requirements", refs := [⟨UsLaw.Cfr.T14.«s171.311», "h/i/1", some 13⟩], quote := "Must be in accordance with requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/ii", some 17⟩, rules := [{ kind := .duty, who := "all azimuth formats", what := "transmit sector signals for identification, antenna selection, and test", quote := "sector signals must be transmitted to" },
-        { kind := .duty, who := "installed ground component", what := "radiate OCI signals where valid guidance would incorrectly exist", quote := "OCI signals must be radiated as" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/ii/A", some 18⟩, rules := [{ kind := .duty, who := "all azimuth functions", what := "include four-letter Morse Code identification starting with M", quote := "permit Morse Code facility identification in" },
-        { kind := .duty, who := "ground subsystem", what := "suppress Morse Code identification signal when transmissions are not available", quote := "ground subsystem are not available, the" },
-        { kind := .duty, who := "approach and back azimuth", what := "transmit code within ±0.08 seconds when back azimuth provided", quote := "transmitted by the approach azimuth and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/ii/B", some 19⟩, rules := [{ kind := .duty, who := "ground subsystem", what := "transmit airborne antenna selection signal as zero DPSK for six bits", quote := "signal for airborne antenna selection shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/ii/C", some 20⟩, rules := [{ kind := .duty, who := "OCI pulses", what := "meet relative amplitude requirements compared to guidance and clearance signals", cond := ["OCI pulses are used"], quote := "Where OCI pulses are used, they" },
-        { kind := .duty, who := "OCI pulses", what := "have duration of at least 100 microseconds or 50 if paired", quote := "duration of each pulse measured at" },
-        { kind := .duty, who := "OCI pulses", what := "separate overlapping coverage antenna pulses by at least 10 microseconds", quote := "antennas with overlapping coverage patterns shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/ii/D", some 21⟩, rules := [{ kind := .exemption, who := "ground subsystem", what := "transmit TO and FRO test pulses", quote := "radiation of these pulses is not" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iii/A", some 23⟩, rules := [{ kind := .duty, who := "azimuth and elevation equipment", what := "encode angles by TO and FRO narrow beam scan", quote := "Azimuth and elevation angles are encoded" },
-        { kind := .duty, who := "TO and FRO transmissions", what := "be symmetrically disposed about midscan point within ±10 microseconds", quote := "TO and FRO transmissions must be" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iii/B", some 24⟩, rules := [{ kind := .duty, who := "guidance angle transmission", what := "consist of clockwise TO scan followed by counterclockwise FRO scan", quote := "Each guidance angle transmitted must consist" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iii/C", some 25⟩, rules := [{ kind := .duty, who := "elevation equipment", what := "produce beam scanning from horizon up and back down", quote := "radiation from elevation equipment must produce" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iv", some 26⟩, rules := [{ kind := .duty, who := "azimuth elements", what := "provide clearance guidance pulses adjacent to scanning beam stop/start times", cond := ["proportional coverage is less than ±40 degrees"], quote := "clearance guidance information must be provided" },
-        { kind := .duty, who := "clearance pulses", what := "have duration of 50 ±5 microseconds and rise time under 10 microseconds", quote := "duration of each clearance pulse must" },
-        { kind := .duty, who := "basic data words", what := "be transmitted from approach or back azimuth antenna", quote := "Basic data words must be transmitted" },
-        { kind := .duty, who := "basic data", what := "transmit using DPSK modulation with least significant bit first", quote := "Basic data must be transmitted using" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iv/1", some 27⟩, rules := [{ kind := .definition, who := "Approach azimuth to threshold distance", what := "minimum distance from approach azimuth phase center to landing threshold plane", quote := "Approach azimuth to threshold distance shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iv/2", some 28⟩, rules := [{ kind := .definition, who := "Approach azimuth proportional coverage limit", what := "limit of sector where proportional approach azimuth guidance is transmitted", quote := "Approach azimuth proportional coverage limit shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iv/3", some 29⟩, rules := [{ kind := .definition, who := "Clearance signal type", what := "type of clearance signal when used", refs := [⟨UsLaw.Cfr.T14.«s171.311», "ii/iv", some 26⟩], quote := "Clearance signal type shall represent the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iv/4", some 30⟩, rules := [{ kind := .definition, who := "Minimum glidepath", what := "lowest angle of descent along zero degree azimuth consistent with criteria", quote := "Minimum glidepath the lowest angle of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iv/5", some 31⟩, rules := [{ kind := .definition, who := "Back azimuth status", what := "operational status of the Back Azimuth equipment", quote := "Back azimuth status shall represent the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iv/6", some 32⟩, rules := [{ kind := .definition, who := "DME status", what := "operational status of the DME equipment", quote := "DME status shall represent the operational" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iv/7", some 33⟩, rules := [{ kind := .definition, who := "Approach azimuth status", what := "operational status of the approach azimuth equipment", quote := "Approach azimuth status shall represent the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iv/8", some 34⟩, rules := [{ kind := .definition, who := "Approach elevation status", what := "operational status of the approach elevation equipment", quote := "Approach elevation status shall represent the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iv/9", some 35⟩, rules := [{ kind := .definition, who := "Beamwidth", what := "width of scanning beam main lobe at −3 dB points", quote := "Beamwidth the width of the scanning" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iv/10", some 36⟩, rules := [{ kind := .definition, who := "DME distance", what := "minimum distance between DME phase center and MLS datum point plane", quote := "DME distance shall represent the minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iv/11", some 37⟩, rules := [{ kind := .definition, who := "Approach azimuth magnetic orientation", what := "horizontal angle clockwise from Magnetic North to zero-degree guidance radial", quote := "Approach azimuth magnetic orientation shall represent" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iv/12", some 38⟩, rules := [{ kind := .definition, who := "Back azimuth magnetic orientation", what := "horizontal angle clockwise from Magnetic North to zero-degree guidance radial", quote := "Back azimuth magnetic orientation shall represent" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iv/13", some 39⟩, rules := [{ kind := .definition, who := "Back azimuth proportional coverage limit", what := "limit of sector where proportional back azimuth guidance is transmitted", quote := "Back azimuth proportional coverage limit shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/iv/14", some 40⟩, rules := [{ kind := .definition, who := "MLS ground equipment identification", what := "last three characters of system identification encoded in IA-5", refs := [⟨UsLaw.Cfr.T14.«s171.311», "ii/ii", some 17⟩], quote := "MLS ground equipment identification shall represent" },
-        { kind := .prohibition, who := "MLS function transmitter", what := "emit residual radiation adversely affecting reception of other functions", quote := "residual radiation of a transmitter associated" },
-        { kind := .duty, who := "MLS function transmitter", what := "maintain residual radiation at least 70 dB down during other radiation", quote := "shall be at least 70 dB" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/l", some 41⟩, rules := [{ kind := .duty, who := "TO and FRO scan transmissions", what := "be symmetrically disposed about mid-scan point within ±10 microseconds", quote := "TO and FRO scan transmissions shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.311», "ii/m", some 42⟩, rules := [{ kind := .definition, who := "Auxiliary data addresses", what := "reserved function identification codes for Auxiliary Data A, B, and C", quote := "Three function identification codes are reserved" },
-        { kind := .duty, who := "digital auxiliary data", what := "be organized and timed per Table 7b with LSB first", quote := "organization and timing of digital auxiliary" },
-        { kind := .duty, who := "alphanumeric auxiliary data", what := "be ASCII encoded with even parity and timed per Table 7c", quote := "Alphanumeric data characters must be" },
-        { kind := .definition, who := "Auxiliary Data A content", what := "siting and antenna parameters specified in paragraph (m)(3)", quote := "data items specified in Table 8c" }] }],
-    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
-
-noncomputable def c_s171_313 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.313»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "a", some 0⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "provide guidance information in at least specified volume", refs := [⟨UsLaw.Cfr.T14.«s171.313», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.313», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s171.313», "a/3", some 6⟩], quote := "The approach azimuth equipment must provide guidance" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "a/1", some 1⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "provide coverage horizontally within ±40 degrees to 20 nautical miles", quote := "Horizontally within a sector plus or minus" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "provide vertical coverage down to lower inclined conical surface", quote := "A conical surface originating 2.5 meters" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "provide vertical coverage up to 15 degree conical surface", quote := "A conical surface originating at the azimuth" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "provide vertical coverage to minimum line of sight", cond := ["obstacles penetrate lower surface"], quote := "coverage need be provided only to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "a/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "a/3/i", some 7⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "provide horizontal proportional guidance within runway region", exc := ["offset azimuth installations"], quote := "Proportional guidance horizontally within a sector" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "a/3/ii", some 8⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "provide vertical guidance within runway region", exc := ["offset azimuth installations"], quote := "Vertically between a horizontal surface which" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "a/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "a/4/i", some 10⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "meet minimum power densities allowing for transmitter power degradation", refs := [⟨UsLaw.Cfr.T14.«s171.313», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.313», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s171.313», "a/3", some 6⟩], quote := "the power densities must not be less" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "a/4/ii", some 11⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "design for rain loss of −2.2 dB at coverage extremes", quote := "Rain loss of −2.2 dB" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "b", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "b/1", some 13⟩, rules := [{ kind := .duty, who := "approach azimuth antenna system", what := "be located on centerline extension beyond stop end", exc := ["allowed in paragraph (c)"], refs := [⟨UsLaw.Cfr.T14.«s171.313», "c", some 19⟩], quote := "Be located on the extension of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "b/2", some 14⟩, rules := [{ kind := .duty, who := "approach azimuth antenna system", what := "be adjusted with zero degree plane containing runway centerline", exc := ["allowed in paragraph (c)"], refs := [⟨UsLaw.Cfr.T14.«s171.313», "c", some 19⟩], quote := "Be adjusted so that the zero" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "b/3", some 15⟩, rules := [{ kind := .duty, who := "approach azimuth antenna system", what := "have minimum height necessary to comply with coverage requirements", exc := ["allowed in paragraph (c)"], refs := [⟨UsLaw.Cfr.T14.«s171.313», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.313», "c", some 19⟩], quote := "Have the minimum height necessary to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "b/4", some 16⟩, rules := [{ kind := .duty, who := "approach azimuth antenna system", what := "be located at distance consistent with safe obstruction clearance", exc := ["allowed in paragraph (c)"], refs := [⟨UsLaw.Cfr.T14.«s171.313», "c", some 19⟩], quote := "Be located at a distance from" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "b/5", some 17⟩, rules := [{ kind := .prohibition, who := "approach azimuth antenna system", what := "not obscure any light of approach lighting system", exc := ["allowed in paragraph (c)"], refs := [⟨UsLaw.Cfr.T14.«s171.313», "c", some 19⟩], quote := "Not obscure any light of an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "b/6", some 18⟩, rules := [{ kind := .duty, who := "approach azimuth antenna system", what := "be installed on frangible mounts or beyond light bar", exc := ["allowed in paragraph (c)"], refs := [⟨UsLaw.Cfr.T14.«s171.313», "c", some 19⟩], quote := "Be installed on frangible mounts or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "c", some 19⟩, rules := [{ kind := .permission, who := "operator", what := "offset azimuth antenna", cond := ["limited terrain and landfill or tower cost prohibitive"], quote := "the azimuth antenna may be offset." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "d", some 20⟩, rules := [{ kind := .permission, who := "approach azimuth equipment", what := "transmit scanning beams that are conical or planar", quote := "scanning beams transmitted by the approach azimuth" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "e/1", some 22⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "maintain system and subsystem errors within Table 10 limits", refs := [⟨UsLaw.Cfr.T14.«s171.313», "e/1/i", some 23⟩, ⟨UsLaw.Cfr.T14.«s171.313», "e/1/ii", some 24⟩, ⟨UsLaw.Cfr.T14.«s171.313», "e/1/iii", some 25⟩, ⟨UsLaw.Cfr.T14.«s171.313», "e/1/iv", some 26⟩], quote := "system and subsystem errors shall not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "e/1/i", some 23⟩, rules := [{ kind := .permission, who := "approach azimuth equipment", what := "linearly increase PFE, PFN and CMN limits with distance", quote := "With distance along the runway centerline" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "e/1/ii", some 24⟩, rules := [{ kind := .permission, who := "approach azimuth equipment", what := "linearly increase PFE, PFN and CMN limits with azimuth", quote := "With azimuth angle, by a factor" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "e/1/iii", some 25⟩, rules := [{ kind := .permission, who := "approach azimuth equipment", what := "linearly increase PFE and PFN limits with elevation angle", quote := "With elevation angle from + 9" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "e/1/iv", some 26⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "maintain PFE and CMN within maximum angular limits", quote := "The PFE limits shall not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "f", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "f/1", some 28⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "limit drift to ±0.07 degree over service conditions", refs := [⟨UsLaw.Cfr.T14.«s171.309», "d", some 19⟩], quote := "Any azimuth angle as encoded by" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "f/2", some 29⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "limit beam pointing errors within ±0.05 degree", quote := "The azimuth angle as encoded by" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "f/3", some 30⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "equip antenna for alignment and electronic steerable bias adjustment", quote := "The antenna must be equipped with" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "f/4", some 31⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "conform mainlobe pattern to Figure 10 within beamwidth limits", refs := [⟨UsLaw.Cfr.T14.«s171.313», "f/4/i", some 32⟩, ⟨UsLaw.Cfr.T14.«s171.313», "f/4/ii", some 33⟩], quote := "On boresight, the azimuth antenna mainlobe" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "f/4/i", some 32⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "maintain dynamic sidelobe levels at least 10 dB down", quote := "With the antenna scanning normally, the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "f/4/ii", some 33⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "maintain effective sidelobe levels not exceeding angular equivalent of 9 feet", quote := "With the antenna scanning normally, the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "f/5", some 34⟩, rules := [{ kind := .duty, who := "approach azimuth equipment", what := "satisfy radiation pattern limits in vertical plane", quote := "The azimuth antenna free space radiation" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "f/6", some 35⟩, rules := [{ kind := .duty, who := "data antenna", what := "have horizontal and vertical patterns required for function", quote := "The data antenna must have horizontal" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "g", some 36⟩, rules := [{ kind := .duty, who := "back azimuth equipment", what := "provide guidance information in at least specified volume", cond := ["back azimuth equipment used"], refs := [⟨UsLaw.Cfr.T14.«s171.313», "g/1", some 37⟩, ⟨UsLaw.Cfr.T14.«s171.313», "g/2", some 38⟩, ⟨UsLaw.Cfr.T14.«s171.313», "g/3", some 41⟩], quote := "back azimuth equipment where used must" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "g/1", some 37⟩, rules := [{ kind := .duty, who := "back azimuth equipment", what := "provide coverage horizontally within ±40 degrees to 20 nautical miles", quote := "Horizontally within a sector ±40 degrees" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "g/2", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "g/2/i", some 39⟩, rules := [{ kind := .duty, who := "back azimuth equipment", what := "provide runway coverage above horizontal surface 2.5 meters above centerline", quote := "A horizontal surface 2.5 meters (8" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "g/2/ii", some 40⟩, rules := [{ kind := .duty, who := "back azimuth equipment", what := "provide runway coverage up to 20 degree conical surface", quote := "A conical surface originating at the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "g/3", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "g/3/i", some 42⟩, rules := [{ kind := .duty, who := "back azimuth equipment", what := "provide back azimuth coverage above 0.9 degree conical surface", quote := "A conical surface originating 2.5 meters" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "g/3/ii", some 43⟩, rules := [{ kind := .duty, who := "back azimuth equipment", what := "provide back azimuth coverage up to 15 degree conical surface", quote := "A conical surface orginating at the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "g/3/iii", some 44⟩, rules := [{ kind := .duty, who := "back azimuth equipment", what := "provide coverage to minimum line of sight where obstacles penetrate", quote := "Where obstacles penetrate the lower coverage" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "g/4", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "g/4/i", some 46⟩, rules := [{ kind := .duty, who := "back azimuth equipment", what := "meet minimum power densities allowing for transmitter power degradation", refs := [⟨UsLaw.Cfr.T14.«s171.313», "g/1", some 37⟩, ⟨UsLaw.Cfr.T14.«s171.313», "g/2", some 38⟩, ⟨UsLaw.Cfr.T14.«s171.313», "g/3", some 41⟩], quote := "Within the back azimuth coverage sector" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "g/4/ii", some 47⟩, rules := [{ kind := .duty, who := "back azimuth equipment", what := "design for rain loss of −2.2 dB at coverage extremes", quote := "Rain loss of −2.2 dB" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "h", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "h/1", some 49⟩, rules := [{ kind := .duty, who := "back azimuth equipment antenna", what := "normally be located on runway centerline extension at threshold", quote := "Normally be located on the extension" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "h/2", some 50⟩, rules := [{ kind := .duty, who := "back azimuth equipment antenna", what := "be adjusted so zero degree course line contains reference datum", quote := "Be adjusted so that the vertical" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "h/3", some 51⟩, rules := [{ kind := .duty, who := "back azimuth equipment antenna", what := "have minimum height necessary to comply with coverage requirements", refs := [⟨UsLaw.Cfr.T14.«s171.313», "g", some 36⟩], quote := "Have minimum height necessary to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "h/4", some 52⟩, rules := [{ kind := .duty, who := "back azimuth equipment antenna", what := "be located at safe distance from threshold end", quote := "Be located at a distance from" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "h/5", some 53⟩, rules := [{ kind := .prohibition, who := "back azimuth equipment antenna", what := "not obscure any light of approach lighting system", quote := "Not obscure any light of an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "h/6", some 54⟩, rules := [{ kind := .duty, who := "back azimuth equipment antenna", what := "be installed on frangible mounts or beyond light bar", quote := "Be installed on frangible mounts or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "i", some 55⟩, rules := [{ kind := .permission, who := "back azimuth equipment", what := "transmit scanning beams that are conical or planar", quote := "scanning beams transmitted by the back" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "j", some 56⟩, rules := [{ kind := .duty, who := "back azimuth equipment", what := "satisfy accuracy requirements specified in § 171.313(e) at back reference datum", refs := [⟨UsLaw.Cfr.T14.«s171.313», "e/1", some 22⟩], quote := "requirements specified in § 171.313(e) apply" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "k", some 57⟩, rules := [{ kind := .duty, who := "back azimuth equipment", what := "satisfy antenna characteristics specified in § 171.313(f)", refs := [⟨UsLaw.Cfr.T14.«s171.313», "f/1", some 28⟩, ⟨UsLaw.Cfr.T14.«s171.313», "f/2", some 29⟩, ⟨UsLaw.Cfr.T14.«s171.313», "f/3", some 30⟩, ⟨UsLaw.Cfr.T14.«s171.313», "f/4", some 31⟩, ⟨UsLaw.Cfr.T14.«s171.313», "f/5", some 34⟩, ⟨UsLaw.Cfr.T14.«s171.313», "f/6", some 35⟩], quote := "requirements specified in § 171.313(f) apply." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "l", some 58⟩, rules := [{ kind := .effect, who := "Figure 12", what := "show approach azimuth and back azimuth scanning conventions", quote := "Figure 12 shows the approach azimuth" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.313», "m", some 59⟩, rules := [{ kind := .prohibition, who := "MLS", what := "false courses that can be tracked must not exist anywhere", quote := "False courses which can be acquired" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59] }
-
-noncomputable def c_s171_315 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.315»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.315», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.315», "a/1", some 1⟩, rules := [{ kind := .duty, who := "monitor system", what := "cease radiation and provide warning", cond := ["ground equipment mean course error exceeds limits over 1 second"], refs := [⟨UsLaw.Cfr.T14.«s171.313», "e/1", some 22⟩, ⟨UsLaw.Cfr.T14.«s171.313», "j", some 56⟩], quote := "cause the radiation to cease and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.315», "a/2", some 2⟩, rules := [{ kind := .duty, who := "monitor system", what := "cease radiation and provide warning", cond := ["errors occur in 2 consecutive transmissions of specified Basic Data Words"], quote := "There are errors in two consecutive" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.315», "a/3", some 3⟩, rules := [{ kind := .duty, who := "monitor system", what := "cease radiation and provide warning", cond := ["radiated power drops below level specified for over 1 second"], refs := [⟨UsLaw.Cfr.T14.«s171.313», "a/4", some 9⟩, ⟨UsLaw.Cfr.T14.«s171.313», "g/4", some 45⟩], quote := "There is a reduction in the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.315», "a/4", some 4⟩, rules := [{ kind := .duty, who := "monitor system", what := "cease radiation and provide warning", cond := ["DPSK preamble error occurs more than once in 1 second"], quote := "error in the preamble DPSK transmissions" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.315», "a/5", some 5⟩, rules := [{ kind := .duty, who := "monitor system", what := "cease radiation and provide warning", cond := ["TDM synchronization fails § 171.311(e) requirement over 1 second"], refs := [⟨UsLaw.Cfr.T14.«s171.311», "e", some 8⟩], quote := "error in the time division multiplex" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.315», "a/6", some 6⟩, rules := [{ kind := .duty, who := "monitor system", what := "cease radiation and provide warning", cond := ["failure of monitor is detected"], quote := "A failure of the monitor is" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.315», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.315», "b/1", some 8⟩, rules := [{ kind := .duty, who := "ground equipment", what := "cease Morse Code radiation and provide warning", cond := ["errors in 2 consecutive transmissions"], quote := "Radiation of the following fuctions must" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.315», "b/2", some 9⟩, rules := [{ kind := .duty, who := "ground equipment", what := "cease Basic Data Words 3 and 6 radiation and provide warning", cond := ["errors in 2 consecutive transmissions"], quote := "Radiation of the following fuctions must" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.315», "b/3", some 10⟩, rules := [{ kind := .duty, who := "ground equipment", what := "cease Auxiliary Data Words radiation and provide warning", cond := ["errors in 2 consecutive transmissions"], quote := "Radiation of the following fuctions must" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.315», "c", some 11⟩, rules := [{ kind := .prohibition, who := "operator", what := "not attempt to restore service until 20 seconds elapse after shutdown", refs := [⟨UsLaw.Cfr.T14.«s171.315», "a", some 0⟩], quote := "no attempt must be made to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s171_317 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.317»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "a", some 0⟩, rules := [{ kind := .duty, who := "approach elevation facility", what := "provide proportional guidance information in volume", refs := [⟨UsLaw.Cfr.T14.«s171.317», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.317», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s171.317», "a/3", some 3⟩], quote := "must provide proportional guidance information" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "a/1", some 1⟩, rules := [{ kind := .other, who := "approach elevation facility", what := "cover sector at least equal to azimuth sector", scope := "laterally", quote := "at least equal to the proportional" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "a/2", some 2⟩, rules := [{ kind := .other, who := "approach elevation facility", what := "cover from 75 meters to 20 nautical miles", scope := "longitudinally", quote := "from 75 meters (250 feet) from" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "a/3/i", some 4⟩, rules := [{ kind := .other, who := "approach elevation facility", what := "be bounded by locus 2.5 meters above runway", scope := "vertically", quote := "2.5 meters (8 feet) above" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "a/3/ii", some 5⟩, rules := [{ kind := .other, who := "approach elevation facility", what := "be bounded by 0.9 degree conical surface", scope := "vertically", quote := "conical surface originating at the datum" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "a/3/iii", some 6⟩, rules := [{ kind := .exemption, who := "approach elevation facility", what := "omit guidance below 0.9 degree conical surface", cond := ["approach characteristics prevent standard achievement"], quote := "guidance need not be provided below" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "a/4", some 7⟩, rules := [{ kind := .duty, who := "equipment design", what := "maintain power densities and allow degradation and loss", refs := [⟨UsLaw.Cfr.T14.«s171.317», "a/4/i", some 8⟩, ⟨UsLaw.Cfr.T14.«s171.317», "a/4/ii", some 9⟩], quote := "power densities must not be less" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "a/4/i", some 8⟩, rules := [{ kind := .duty, who := "equipment design", what := "allow transmitter power degradation by −1.5 dB", amt := "-1.5 dB", quote := "Transmitter power degradation from normal" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "a/4/ii", some 9⟩, rules := [{ kind := .duty, who := "equipment design", what := "allow rain loss of −2.2 dB at extremes", amt := "-2.2 dB", quote := "Rain loss of −2.2 dB" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "b", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "b/1", some 11⟩, rules := [{ kind := .duty, who := "Elevation Antenna System", what := "be located as close to centerline as possible", quote := "Be located as close to runway" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "b/2", some 12⟩, rules := [{ kind := .duty, who := "Elevation Antenna System", what := "be located near threshold for specified glidepath asymptote", quote := "Be located near runway threshold such" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "b/3", some 13⟩, rules := [{ kind := .duty, who := "Elevation Antenna System", what := "ensure MLS and ILS datums coincident within tolerance", cond := ["MLS installed on runway with qualified ILS"], amt := "3 feet", quote := "coincident within a tolerance of 3" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "c", some 14⟩, rules := [{ kind := .duty, who := "elevation subsystem", what := "transmit conical scanning beams", quote := "scanning beams transmitted by the elevation" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "d/1", some 16⟩, rules := [{ kind := .duty, who := "approach elevation facility", what := "meet Table 13 accuracies at reference datum", refs := [⟨UsLaw.Cfr.T14.«s171.317», "d/1/i", some 17⟩, ⟨UsLaw.Cfr.T14.«s171.317», "d/1/ii", some 18⟩, ⟨UsLaw.Cfr.T14.«s171.317», "d/1/iii", some 19⟩, ⟨UsLaw.Cfr.T14.«s171.317», "d/1/iv", some 20⟩], quote := "accuracies shown in Table 13 are" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "d/1/i", some 17⟩, rules := [{ kind := .permission, who := "approach elevation facility", what := "linearly increase limits along centerline extended", amt := "factor of 1.2, ±0.10 degree", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "d/1/ii", some 18⟩, rules := [{ kind := .permission, who := "approach elevation facility", what := "linearly increase limits with azimuth angle", amt := "factor of 1.2, factor of 2.0", quote := "With azimuth angle, from runway centerline" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "d/1/iii", some 19⟩, rules := [{ kind := .permission, who := "approach elevation facility", what := "linearly increase limits with elevation angle to 15°", amt := "factor of 2.0", quote := "With increasing elevation angles from + 3" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "d/1/iv", some 20⟩, rules := [{ kind := .permission, who := "approach elevation facility", what := "linearly increase limits with decreasing elevation angle", amt := "factor of 3", quote := "With decreasing elevation angle from + 3" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "d/1/v", some 21⟩, rules := [{ kind := .prohibition, who := "approach elevation facility", what := "allow CMN limits to exceed ±0.10 degree", amt := "±0.10 degree", refs := [⟨UsLaw.Cfr.T14.«s171.317», "d/1/iv", some 20⟩], quote := "CMN limits shall not exceed ±0.10" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "d/2", some 22⟩, rules := [{ kind := .duty, who := "approach elevation facility", what := "demonstrate accuracies at commissioning as maximum limits", quote := "to be demonstrated at commissioning" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "e", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "e/1", some 24⟩, rules := [{ kind := .duty, who := "elevation antenna", what := "limit drift to 0.04 degree without controls", amt := "0.04 degree", refs := [⟨UsLaw.Cfr.T14.«s171.309», "d", some 19⟩], quote := "must not vary more than 0.04" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "e/2", some 25⟩, rules := [{ kind := .duty, who := "elevation antenna", what := "limit beam pointing errors to specified degrees", amt := "±0.04 degree, ±0.1 degree", quote := "must not deviate from the true" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "e/3", some 26⟩, rules := [{ kind := .duty, who := "antenna", what := "be equipped for alignment and electronic steerable bias", amt := "0.01 degree, 0.005 degrees", quote := "must be equipped with suitable optical" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "e/4", some 27⟩, rules := [{ kind := .duty, who := "antenna", what := "conform mainlobe to Figure 10 and limits", amt := "2 degrees, 25 microseconds, 250 microseconds", refs := [⟨UsLaw.Cfr.T14.«s171.317», "e/4/i", some 28⟩, ⟨UsLaw.Cfr.T14.«s171.317», "e/4/ii", some 29⟩], quote := "antenna mainlobe pattern must conform to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "e/4/i", some 28⟩, rules := [{ kind := .duty, who := "antenna", what := "ensure dynamic sidelobe level down at least 10dB", amt := "10 dB", quote := "dynamic sidelobe level that is detected" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "e/4/ii", some 29⟩, rules := [{ kind := .duty, who := "antenna", what := "limit sidelobe levels so PFE <= 0.083 degrees", amt := "0.083 degrees", quote := "resultant PFE along any glidepath does" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "e/5", some 30⟩, rules := [{ kind := .duty, who := "antenna", what := "gradually de-emphasize signal away from antenna boresight", quote := "horizontal pattern of the antenna must" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "e/6", some 31⟩, rules := [{ kind := .duty, who := "data antenna", what := "have horizontal and vertical patterns required for function", quote := "data antenna must have horizontal and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.317», "f", some 32⟩, rules := [{ kind := .prohibition, who := "MLS", what := "allow false courses acquired and tracked by aircraft", quote := "False courses which can be acquired" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s171_319 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.319»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.319», "a", some 0⟩, rules := [{ kind := .duty, who := "monitor system", what := "ensure specified conditions do not persist beyond periods", refs := [⟨UsLaw.Cfr.T14.«s171.319», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.319», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s171.319», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.319», "a/4", some 4⟩, ⟨UsLaw.Cfr.T14.«s171.319», "a/5", some 5⟩], quote := "monitor system must act to ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.319», "a/1", some 1⟩, rules := [{ kind := .other, who := "monitor system", what := "ensure PFE limit excess does not exceed one second", when := "for period over one second", refs := [⟨UsLaw.Cfr.T14.«s171.317», "d", some 15⟩], quote := "exceeds the limits specified in § 171.317(d)" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.319», "a/2", some 2⟩, rules := [{ kind := .other, who := "monitor system", what := "ensure radiated power reduction does not exceed one second", when := "for period over one second", refs := [⟨UsLaw.Cfr.T14.«s171.317», "a/4", some 7⟩], quote := "reduction in the radiated power to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.319», "a/3", some 3⟩, rules := [{ kind := .other, who := "monitor system", what := "ensure DPSK transmission error occurs at most once", when := "in any one second period", quote := "error in the preamble DPSK transmission" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.319», "a/4", some 4⟩, rules := [{ kind := .other, who := "monitor system", what := "ensure TDM synchronization error does not persist", when := "for more than one second", refs := [⟨UsLaw.Cfr.T14.«s171.311», "e", some 8⟩], quote := "time division multiplex synchronization of a" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.319», "a/5", some 5⟩, rules := [{ kind := .other, who := "monitor system", what := "ensure monitor failure does not persist", quote := "failure of the monitor is detected" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.319», "b", some 6⟩, rules := [{ kind := .duty, who := "monitor system", what := "cease radiation and wait 20 seconds before restoration", amt := "20 seconds", refs := [⟨UsLaw.Cfr.T14.«s171.319», "a", some 0⟩], quote := "If the fault is not cleared" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s171_321 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.321»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.321», "a", some 0⟩, rules := [{ kind := .duty, who := "DME equipment", what := "meet performance requirements prescribed in subpart G", quote := "DME equipment must meet the performance" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.321», "b", some 1⟩, rules := [{ kind := .duty, who := "MLS marker beacon equipment", what := "meet performance requirements prescribed in subpart H", quote := "MLS marker beacon equipment must meet" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s171_323 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.323»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.323», "a", some 0⟩, rules := [{ kind := .duty, who := "MLS facility", what := "be permanent and located/constructed under engineering/FCC/siting rules", refs := [⟨UsLaw.Cfr.T14.«s171.313», "b", some 12⟩, ⟨UsLaw.Cfr.T14.«s171.317», "b", some 10⟩], quote := "MLS facility must be permanent and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.323», "b", some 1⟩, rules := [{ kind := .duty, who := "MLS facility components", what := "utilize solid state technology with common modularity", exc := ["traveling wave tube amplifiers are used"], quote := "facility components must utilize solid state" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.323», "c", some 2⟩, rules := [{ kind := .duty, who := "MLS facility", what := "provide approved monitoring capability transmitting status and pre-alarm", quote := "approved monitoring capability must be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.323», "d", some 3⟩, rules := [{ kind := .duty, who := "MLS equipment", what := "maintain mean corrective time <= 0.5hr, max <= 1.5hr", amt := "0.5 hours, 1.5 hours", quote := "mean corrective maintenance time of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.323», "e", some 4⟩, rules := [{ kind := .duty, who := "MLS angle system", what := "maintain mean-time-between-failures not less than 1,500 hours", amt := "1,500 hours", quote := "mean-time-between-failures of the MLS angle" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.323», "f", some 5⟩, rules := [{ kind := .duty, who := "MLS facility", what := "have reliable source of suitable primary power", quote := "facility must have a reliable source" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.323», "g", some 6⟩, rules := [{ kind := .duty, who := "MLS facility", what := "have continuous/floating battery backup operating for 2 hours", amt := "2 hours, 24 hours", quote := "continuously engaged or floating battery power" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.323», "h", some 7⟩, rules := [{ kind := .duty, who := "MLS facility", what := "have means for determining system performance from ground", quote := "means for determining, from the ground" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.323», "i", some 8⟩, rules := [{ kind := .duty, who := "MLS facility", what := "have or be supplemented by communications services", quote := "facility must have, or be supplemented" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.323», "j", some 9⟩, rules := [{ kind := .duty, who := "MLS facility", what := "clearly mark phase center location on antenna enclosures", quote := "location of the phase center for" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.323», "k", some 10⟩, rules := [{ kind := .duty, who := "owner", what := "determine coordinates and offsets by survey and bear costs", amt := "±3 meters, ±0.3 meter, ±0.03 meter", refs := [⟨UsLaw.Cfr.T14.«s171.325», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.327», "", none⟩], quote := "owner must bear all costs of" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1317», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1317», "a/1", some 1⟩, rules := [{ kind := .duty, who := "critical electrical/electronic system", what := "ensure function not adversely affected in HIRF environment I", exc := ["meeting paragraph (d) conditions"], refs := [⟨UsLaw.Cfr.T14.«s29.1317», "d", some 7⟩], quote := "The function is not adversely affected" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1317», "a/2", some 2⟩, rules := [{ kind := .duty, who := "critical electrical/electronic system", what := "automatically recover normal operation timely after HIRF environment I", exc := ["conflicting with other requirements", "or meeting paragraph (d) conditions"], refs := [⟨UsLaw.Cfr.T14.«s29.1317», "d", some 7⟩], quote := "The system automatically recovers normal operation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1317», "a/3", some 3⟩, rules := [{ kind := .duty, who := "critical electrical/electronic system", what := "ensure system not adversely affected in HIRF environment II", exc := ["meeting paragraph (d) conditions"], refs := [⟨UsLaw.Cfr.T14.«s29.1317», "d", some 7⟩], quote := "The system is not adversely affected" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1317», "a/4", some 4⟩, rules := [{ kind := .duty, who := "critical electrical/electronic system", what := "ensure VFR function not adversely affected in HIRF environment III", exc := ["meeting paragraph (d) conditions"], refs := [⟨UsLaw.Cfr.T14.«s29.1317», "d", some 7⟩], quote := "Each function required during operation under" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1317», "b", some 5⟩, rules := [{ kind := .duty, who := "adverse-condition electrical/electronic system", what := "ensure system not adversely affected at test level 1/2", quote := "the system is not adversely affected" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1317», "c", some 6⟩, rules := [{ kind := .duty, who := "adverse-condition electrical/electronic system", what := "ensure system not adversely affected at test level 3", quote := "the system is not adversely affected" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1317», "d", some 7⟩, rules := [{ kind := .permission, who := "applicant", what := "install critical system without meeting paragraph (a)", cond := ["compliance shown before December 1, 2012"], when := "before December 1, 2012", refs := [⟨UsLaw.Cfr.T14.«s29.1317», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.1317», "d/1", some 8⟩, ⟨UsLaw.Cfr.T14.«s29.1317», "d/2", some 9⟩, ⟨UsLaw.Cfr.T14.«s29.1317», "d/3", some 10⟩], quote := "may be designed and installed without" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1317», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1317», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1317», "d/3", some 10⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s171_325 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.325»,
+noncomputable def c_s29_1321 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1321»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "a", some 0⟩, rules := [{ kind := .duty, who := "owner", what := "establish maintenance system and provide qualified maintenance personnel", quote := "owner of the facility must establish" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "b", some 1⟩, rules := [{ kind := .duty, who := "owner", what := "cease radiation and issue NOTAM upon two pilot reports", quote := "owner must close the facility by" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c", some 2⟩, rules := [{ kind := .duty, who := "owner", what := "prepare and obtain approval of operations and maintenance manual", refs := [⟨UsLaw.Cfr.T14.«s171.325», "c/1", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/2", some 4⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/3", some 5⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/4", some 6⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/5", some 7⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/6", some 8⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/7", some 9⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/8", some 10⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/9", some 11⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/10", some 12⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/11", some 13⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/12", some 14⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/13", some 15⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/14", some 16⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/15", some 17⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/16", some 18⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/17", some 19⟩, ⟨UsLaw.Cfr.T14.«s171.325», "c/18", some 20⟩], quote := "owner must prepare, and obtain approval" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/7", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/8", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/9", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/10", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/11", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/12", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/13", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/14", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/15", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/16", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/17", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/18", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/18/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/18/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/18/iii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/18/iv", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/18/v", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "c/18/vi", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "d", some 27⟩, rules := [{ kind := .duty, who := "owner or maintenance representative", what := "ground check facility periodically and report results", refs := [⟨UsLaw.Cfr.T14.«s171.327», "", none⟩], quote := "make a ground check of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "e", some 28⟩, rules := [{ kind := .duty, who := "owner or sponsor", what := "incorporate only FAA-approved manufacturer modifications into equipment", quote := "only modifications permitted are those that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "f", some 29⟩, rules := [{ kind := .duty, who := "owner or maintenance representative", what := "participate in inspections made by FAA", quote := "maintenance representative must participate in inspections" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "g", some 30⟩, rules := [{ kind := .duty, who := "owner", what := "ensure availability of sufficient stock of spare parts", quote := "owner must ensure the availability of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "h", some 31⟩, rules := [{ kind := .duty, who := "owner", what := "use FAA approved test instruments for facility maintenance", quote := "approved test instruments must be used" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "i", some 32⟩, rules := [{ kind := .definition, who := "Inspection", what := "examination of MLS equipment ensuring no unsafe conditions", quote := "Inspection consists of an examination of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.325», "j", some 33⟩, rules := [{ kind := .duty, who := "owner", what := "ensure signal integrity and check monitor daily during burn-in", when := "during 96 hour burn in", quote := "monitor must be checked daily during" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1321», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "make pilot instruments easily visible with minimum deviation", quote := "Each flight, navigation, and powerplant instrument" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1321», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "group and center safe operation instruments about pilot's vision", refs := [⟨UsLaw.Cfr.T14.«s29.1321», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s29.1321», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s29.1321», "b/3", some 4⟩, ⟨UsLaw.Cfr.T14.«s29.1321», "b/4", some 5⟩], quote := "Each instrument necessary for safe operation," }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1321», "b/1", some 2⟩, rules := [{ kind := .duty, who := "IFR rotorcraft", what := "place attitude instrument in panel top center position", quote := "The instrument that most effectively indicates" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1321», "b/2", some 3⟩, rules := [{ kind := .duty, who := "IFR rotorcraft", what := "place direction instrument directly below attitude instrument", quote := "The instrument that most effectively indicates" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1321», "b/3", some 4⟩, rules := [{ kind := .duty, who := "IFR rotorcraft", what := "place airspeed instrument directly left of attitude instrument", quote := "The instrument that most effectively indicates" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1321», "b/4", some 5⟩, rules := [{ kind := .duty, who := "IFR rotorcraft", what := "place altitude instrument directly right of attitude instrument", quote := "The instrument that most effectively indicates" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1321», "c", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "closely group other required powerplant instruments on panel", quote := "Other required powerplant instruments must be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1321», "d", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "locate identical powerplant instruments to prevent engine confusion", quote := "Identical powerplant instruments for the engines" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1321», "e", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "make vital powerplant instruments plainly visible to crewmembers", quote := "Each powerplant instrument vital to safe" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1321», "f", some 9⟩, rules := [{ kind := .prohibition, who := "instrument panel vibration", what := "not damage or impair readability/accuracy of instruments", quote := "Instrument panel vibration may not damage," }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1321», "g", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "ensure visual instrument malfunction indicator is effective in cockpit", cond := ["visual indicator is provided"], quote := "If a visual indicator is provided" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s171_327 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.327»,
+noncomputable def c_s29_1322 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1322»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.327», "", none⟩, rules := [{ kind := .duty, who := "owner or maintenance representative", what := "submit operational records to FAA regional office", refs := [⟨UsLaw.Cfr.T14.«s171.327», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.327», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.327», "c", some 2⟩], quote := "owner of the MLS facility or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.327», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or maintenance representative", what := "complete, retain, and submit FAA Form 198", quote := "FAA Form 198 shall be filled" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.327», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or maintenance representative", what := "keep original Form 6030-1 and submit monthly copies", when := "at the end of each month", quote := "keep the original of each form" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.327», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or maintenance representative", what := "record parameters on visits, keep original, send copy", quote := "record of system parameters as specified" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s171_33 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.33», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.33», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or maintenance representative", what := "complete Form FAA-198, keep copy, send two to FAA", refs := [⟨UsLaw.Cfr.T14.«s171.33», "", none⟩], quote := "Record of meter readings and adjustments" },
-        { kind := .duty, who := "owner", what := "revise Form FAA-198 after major repair, modernization, or returning", quote := "shall revise the form after any" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.33», "b", some 1⟩, rules := [{ kind := .duty, who := "owner", what := "maintain Form 6030-1, keep original, send copy monthly", refs := [⟨UsLaw.Cfr.T14.«s171.33», "", none⟩], quote := "keep the original of each report" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.33», "c", some 2⟩, rules := [{ kind := .duty, who := "owner", what := "maintain Form FAA-418, keep original, send copy monthly", refs := [⟨UsLaw.Cfr.T14.«s171.33», "", none⟩], quote := "keep the original of each month's" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s171_41 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.41», "", none⟩, rules := [{ kind := .purpose, who := "non-Federal ILS facilities", what := "sets minimum requirements for approval and operation under subpart", quote := "sets forth minimum requirements for the" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_43 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.43», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.43», "a/1", some 1⟩, rules := [{ kind := .duty, who := "requester of IFR procedure", what := "submit facility description and evidence meeting §§ 171.47 and 171.49", refs := [⟨UsLaw.Cfr.T14.«s171.43», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.47», "", none⟩, ⟨UsLaw.Cfr.T14.«s171.49», "", none⟩], quote := "A description of the facility and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.43», "a/2", some 2⟩, rules := [{ kind := .duty, who := "requester of IFR procedure", what := "submit proposed procedure for operating facility", refs := [⟨UsLaw.Cfr.T14.«s171.43», "a", some 0⟩], quote := "A proposed procedure for operating the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.43», "a/3", some 3⟩, rules := [{ kind := .duty, who := "requester of IFR procedure", what := "submit proposed maintenance organization and manual meeting § 171.51", refs := [⟨UsLaw.Cfr.T14.«s171.43», "a", some 0⟩], quote := "A proposed maintenance organization and a" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.43», "a/4", some 4⟩, rules := [{ kind := .duty, who := "requester of IFR procedure", what := "submit statement of intent to meet subpart requirements", refs := [⟨UsLaw.Cfr.T14.«s171.43», "a", some 0⟩], quote := "A statement of intent to meet" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.43», "a/5", some 5⟩, rules := [{ kind := .duty, who := "requester of IFR procedure", what := "show acceptable operational reliability and performance standard", refs := [⟨UsLaw.Cfr.T14.«s171.43», "a", some 0⟩], quote := "A showing that the facility has" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.43», "b", some 6⟩, rules := [{ kind := .duty, who := "FAA", what := "advise owner of inspection results and required changes", quote := "it advises the owner of the" },
-        { kind := .duty, who := "owner", what := "correct deficiencies and operate facility for in-service evaluation", quote := "must then correct the deficiencies, if" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s171_45 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.45», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.45», "a/1", some 1⟩, rules := [{ kind := .duty, who := "facility", what := "meet performance requirements of § 171.47", refs := [⟨UsLaw.Cfr.T14.«s171.45», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.47», "", none⟩], quote := "must meet the requirements of §" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.45», "a/2", some 2⟩, rules := [{ kind := .duty, who := "facility", what := "meet installation requirements of § 171.49", refs := [⟨UsLaw.Cfr.T14.«s171.45», "a", some 0⟩], quote := "must meet the requirements of §" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.45», "a/3", some 3⟩, rules := [{ kind := .duty, who := "owner", what := "agree to operate and maintain facility per § 171.51", refs := [⟨UsLaw.Cfr.T14.«s171.45», "a", some 0⟩], quote := "agree to operate and maintain the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.45», "a/4", some 4⟩, rules := [{ kind := .duty, who := "owner", what := "agree to furnish § 171.53 reports and permit FAA inspections", refs := [⟨UsLaw.Cfr.T14.«s171.45», "a", some 0⟩], quote := "agree to furnish periodic reports, as" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.45», "a/5", some 5⟩, rules := [{ kind := .duty, who := "owner", what := "assure withdrawal requires FAA permission", refs := [⟨UsLaw.Cfr.T14.«s171.45», "a", some 0⟩], quote := "assure the FAA that he will" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.45», "a/6", some 6⟩, rules := [{ kind := .duty, who := "owner", what := "bear all costs of meeting requirements and pre-commission inspections", exc := ["FAA bears certain costs"], refs := [⟨UsLaw.Cfr.T14.«s171.45», "a", some 0⟩], quote := "must bear all costs of meeting" },
-        { kind := .permission, who := "FAA", what := "bear certain inspection and compliance costs", refs := [⟨UsLaw.Cfr.T14.«s171.45», "a", some 0⟩], quote := "may bear certain of these costs" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.45», "b", some 7⟩, rules := [{ kind := .duty, who := "FAA", what := "commission facility as prerequisite to IFR approval", cond := ["applicant meets paragraph (a) requirements"], refs := [⟨UsLaw.Cfr.T14.«s171.45», "a", some 0⟩], quote := "the FAA commissions the facility as" },
-        { kind := .effect, who := "IFR approval", what := "withdrawn when facility does not meet requirements", refs := [⟨UsLaw.Cfr.T14.«s171.45», "a", some 0⟩], quote := "approval is withdrawn at any time" },
-        { kind := .power, who := "FAA", what := "decommission facility whenever frequency channel is needed", quote := "may be de-commissioned whenever the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s171_47 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.47»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.47», "a", some 0⟩, rules := [{ kind := .duty, who := "Instrument Landing System", what := "perform in accordance with Annex 10 standards", exc := ["excepted under paragraphs (a)(1) through (a)(4)"], refs := [⟨UsLaw.Cfr.T14.«s171.47», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.47», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s171.47», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.47», "a/4", some 4⟩], quote := "must perform in accordance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.47», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "localizer", what := "first part of Annex 10 paragraph 3.1.3 does not apply", refs := [⟨UsLaw.Cfr.T14.«s171.47», "a", some 0⟩], quote := "paragraph 3.1.3, relating to suppression" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.47», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Instrument Landing System", what := "conform radiation patterns to limits in 3.1.3.3 and 3.1.3.4", refs := [⟨UsLaw.Cfr.T14.«s171.47», "a", some 0⟩], quote := "Radiation patterns must conform to limits" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.47», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "Instrument Landing System", what := "third marker beacon (inner marker) not required", refs := [⟨UsLaw.Cfr.T14.«s171.47», "a", some 0⟩], quote := "A third marker beacon (inner marker)" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.47», "a/4", some 4⟩, rules := [{ kind := .duty, who := "radio frequency carrier", what := "keep frequency tolerance within plus or minus 0.002 percent", amt := "±0.002%", refs := [⟨UsLaw.Cfr.T14.«s171.47», "a", some 0⟩], quote := "frequency tolerance of the radio frequency" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.47», "b", some 5⟩, rules := [{ kind := .definition, who := "ground inspection", what := "examination of equipment design features to determine safety conditions", quote := "Ground inspection consists of an examination" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.47», "c", some 6⟩, rules := [{ kind := .procedure, who := "FAA and owner", what := "periodically check monitor and conduct radiation ground checks", quote := "monitor is checked periodically, during the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.47», "d", some 7⟩, rules := [{ kind := .procedure, who := "FAA and owner", what := "conduct flight tests per U.S. Flight Inspection Manual", quote := "Flight tests to determine the facility's" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s171_49 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.49»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.49», "a", some 0⟩, rules := [{ kind := .duty, who := "facility", what := "comply with ICAO, engineering, electrical, and FCC requirements", quote := "must be of a permanent nature" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.49», "b", some 1⟩, rules := [{ kind := .duty, who := "facility", what := "have a reliable source of suitable primary power", quote := "must have a reliable source" },
-        { kind := .power, who := "Administrator", what := "require stand-by power for localizer, glide slope, and monitors", quote := "A determination by the Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.49», "c", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "require dual transmitting equipment with automatic changeover", quote := "A determination by the Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.49», "d", some 3⟩, rules := [{ kind := .duty, who := "facility", what := "provide means to determine equipment performance from ground", quote := "There must be a means" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.49», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.49», "e/1", some 5⟩, rules := [{ kind := .duty, who := "facility operator", what := "provide ground-air communications from airport served", exc := ["/us/cfr/t14/s171.49/e/2"], scope := "facilities outside and not adjacent to controlled airspace", refs := [⟨UsLaw.Cfr.T14.«s171.49», "e/2", some 6⟩], quote := "there must be ground-air communications" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.49», "e/2", some 6⟩, rules := [{ kind := .duty, who := "facility operator", what := "provide ground-air communications and reliable landline communications", exc := ["adjacent FAA facility communicates on ground and during approach"], scope := "facilities within or adjacent to controlled airspace", refs := [⟨UsLaw.Cfr.T14.«s171.49», "e/1", some 5⟩], quote := "there must be the ground-air communications" },
-        { kind := .permission, who := "facility operator", what := "reduce communications to reliable landline telephone to FAA facility", cond := ["low traffic density", "delays not a factor", "adjacent FAA facility communicates"], scope := "low traffic density airports", refs := [⟨UsLaw.Cfr.T14.«s171.49», "e/1", some 5⟩, ⟨UsLaw.Cfr.T14.«s171.49», "e/2", some 6⟩], quote := "requirements of paragraphs (e)(1) and (e)(2)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s171_5 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "VOR facility", what := "meet performance requirements of § 171.7", refs := [⟨UsLaw.Cfr.T14.«s171.7», "", none⟩], quote := "must meet the requirements of § 171.7." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "VOR facility", what := "meet installation requirements of § 171.9", refs := [⟨UsLaw.Cfr.T14.«s171.9», "", none⟩], quote := "The installation of the equipment must meet" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.5», "a/3", some 3⟩, rules := [{ kind := .duty, who := "facility owner", what := "agree to operate and maintain facility under § 171.11", refs := [⟨UsLaw.Cfr.T14.«s171.11», "", none⟩], quote := "The owner must agree to operate and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.5», "a/4", some 4⟩, rules := [{ kind := .duty, who := "facility owner", what := "agree to furnish periodic reports and allow inspection", refs := [⟨UsLaw.Cfr.T14.«s171.13», "", none⟩], quote := "The owner must agree to furnish periodic" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.5», "a/5", some 5⟩, rules := [{ kind := .duty, who := "facility owner", what := "assure withdrawal will not occur without FAA permission", quote := "The owner must assure the FAA that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.5», "a/6", some 6⟩, rules := [{ kind := .duty, who := "facility owner", what := "bear all pre-commissioning inspection and compliance costs", exc := ["FAA bears costs subject to limitations"], quote := "The owner must bear all costs of" },
-        { kind := .permission, who := "FAA", what := "bear certain pre-commissioning costs subject to limitations", quote := "Federal Aviation Administration may bear certain of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.5», "b", some 7⟩, rules := [{ kind := .duty, who := "FAA", what := "commission facility as prerequisite to IFR procedure approval", cond := ["applicant meets requirements of paragraph (a)"], refs := [⟨UsLaw.Cfr.T14.«s171.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s171.5», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.5», "a/4", some 4⟩, ⟨UsLaw.Cfr.T14.«s171.5», "a/5", some 5⟩, ⟨UsLaw.Cfr.T14.«s171.5», "a/6", some 6⟩], quote := "FAA commissions the facility as a prerequisite" },
-        { kind := .duty, who := "FAA", what := "withdraw approval", when := "facility does not continue to meet requirements", refs := [⟨UsLaw.Cfr.T14.«s171.5», "a", some 0⟩], quote := "approval is withdrawn at any time the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s171_51 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "a", some 0⟩, rules := [{ kind := .duty, who := "owner of the facility", what := "establish adequate maintenance system and provide qualified personnel", quote := "owner of the facility must establish" },
-        { kind := .duty, who := "facility maintainer", what := "meet FCC licensing requirements and demonstrate required competence", quote := "Each person who maintains a facility" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b", some 1⟩, rules := [{ kind := .duty, who := "owner", what := "prepare and obtain approval of operations and maintenance manual", refs := [⟨UsLaw.Cfr.T14.«s171.51», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/3", some 4⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/4", some 5⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/5", some 6⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/6", some 7⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/7", some 8⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/8", some 9⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/9", some 10⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/10", some 11⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/11", some 12⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/12", some 13⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/13", some 14⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/14", some 15⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/15", some 16⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/16", some 17⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/17", some 18⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/18/i", some 20⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/18/ii", some 21⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/18/iii", some 22⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/18/iv", some 23⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/18/v", some 24⟩, ⟨UsLaw.Cfr.T14.«s171.51», "b/18/vi", some 25⟩], quote := "owner must prepare, and obtain approval" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/14", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/15", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/16", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/17", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/18", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/18/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/18/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/18/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/18/iv", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/18/v", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "b/18/vi", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "c", some 26⟩, rules := [{ kind := .duty, who := "owner", what := "make monthly ground check and report results", when := "each month", refs := [⟨UsLaw.Cfr.T14.«s171.53», "", none⟩], quote := "owner shall make a ground check" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "d", some 27⟩, rules := [{ kind := .duty, who := "owner", what := "submit modification proposal to FAA", quote := "must submit the proposal to the" },
-        { kind := .prohibition, who := "owner", what := "allow modifications without specific FAA approval", quote := "may not allow any modifications" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "e", some 28⟩, rules := [{ kind := .duty, who := "owner's maintenance personnel", what := "participate in initial FAA inspections", quote := "maintenance personnel must participate in initial" },
-        { kind := .duty, who := "owner or representative", what := "participate in subsequent FAA inspections", quote := "owner or his representative shall participate" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "f", some 29⟩, rules := [{ kind := .duty, who := "owner", what := "incorporate ILS maintenance improvements required by FAA", cond := ["required by the FAA"], quote := "owner shall incorporate improvements in ILS" },
-        { kind := .duty, who := "owner", what := "provide stock of spare parts including vacuum tubes", quote := "shall provide a stock of spare" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "g", some 30⟩, rules := [{ kind := .duty, who := "owner", what := "provide FAA approved test instruments for facility maintenance", quote := "owner shall provide FAA approved test" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.51», "h", some 31⟩, rules := [{ kind := .duty, who := "owner", what := "close facility upon receiving two successive malfunction reports", when := "upon receiving two successive pilot reports", quote := "owner shall close the facility upon" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s171_53 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.53», "", none⟩, rules := [{ kind := .duty, who := "owner", what := "make required reports to appropriate FAA Regional Office", refs := [⟨UsLaw.Cfr.T14.«s171.53», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s171.53», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s171.53», "c", some 2⟩], quote := "shall make the following reports, at" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.53», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or maintenance representative", what := "record readings, retain copy, send two copies to FAA", when := "as of the time of commissioning", quote := "To be filled out by the" },
-        { kind := .duty, who := "owner", what := "revise Form FAA-198 after major repair, modernization, or retuning", when := "after any major repair, modernization, or", quote := "owner shall revise the form after" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.53», "b", some 1⟩, rules := [{ kind := .duty, who := "owner", what := "log malfunctions, keep original at facility, send monthly copy", when := "at the end of each month", quote := "keep the original of each report" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.53», "c", some 2⟩, rules := [{ kind := .duty, who := "owner", what := "keep monthly radio record at facility and send FAA copy", when := "each month", quote := "keep the original of each month's" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s171_61 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.61», "a", some 0⟩, rules := [{ kind := .effect, who := "certificate and application", what := "revoke lawful authority certificate and terminate pending application", exc := ["/us/cfr/t14/s171.61/b"], refs := [⟨UsLaw.Cfr.T14.«s171.61», "b", some 1⟩], quote := "is hereby revoked, and each application" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.61», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.61», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "certificate", what := "exempt Federal-Aid Airport Program sponsor certificates not surrendered", refs := [⟨UsLaw.Cfr.T14.«s151.86», "e", some 14⟩, ⟨UsLaw.Cfr.T14.«s171.61», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.61», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "application", what := "exempt Federal-Aid Airport Program sponsor applications not terminated", refs := [⟨UsLaw.Cfr.T14.«s151.86», "e", some 14⟩, ⟨UsLaw.Cfr.T14.«s171.61», "a", some 0⟩], quote := "An application made by a Federal-Aid" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s171_7 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.7», "a", some 0⟩, rules := [{ kind := .duty, who := "VOR", what := "perform under Annex 10 with specified modifications", quote := "The VOR must perform in accordance with" },
-        { kind := .duty, who := "VOR", what := "keep carrier frequency tolerance within plus or minus 0.002 percent", quote := "frequency tolerance of the radio frequency carrier" },
-        { kind := .duty, who := "VOR", what := "remove all radiation during deviations and monitor failure", quote := "all radiation must be removed during the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.7», "b", some 1⟩, rules := [{ kind := .definition, who := "Ground inspection", what := "examination of equipment design features for component failure risks", quote := "Ground inspection consists of an examination of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.7», "c", some 2⟩, rules := [{ kind := .duty, who := "FAA", what := "check monitor periodically during test evaluation period", quote := "The monitor is checked periodi- cally, during" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.7», "d", some 3⟩, rules := [{ kind := .procedure, who := "FAA", what := "conduct flight tests in accordance with Flight Inspection Manual", quote := "Flight tests to determine the facility's adequacy" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.7», "e", some 4⟩, rules := [{ kind := .duty, who := "VOR owner", what := "modify facility to perform under Annex 10", when := "within 180 days after receipt of notice", quote := "owner of the VOR shall modify the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s171_71 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.71», "", none⟩, rules := [{ kind := .right, who := "interested persons", what := "access standards and documents incorporated by reference at FAA offices", quote := "Copies of standards, recommended practices and" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_73 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.73»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.73», "", none⟩, rules := [{ kind := .permission, who := "Regional Administrator", what := "accept report in non-FAA format containing required information", quote := "Regional Administrator may accept any report" }] }],
-    worded := [none] }
-
-noncomputable def c_s171_75 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.75»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.75», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit facility approval or deviation requests to Advanced Systems Director", cond := ["design and operational characteristics not identical"], quote := "must be submitted to the Director" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.75», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.75», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit identical facility approval or deviation requests to Regional Administrator", refs := [⟨UsLaw.Cfr.T14.«s171.75», "b", some 1⟩], quote := "must be submitted to the Regional" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.75», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit deviation requests for approved facilities to Regional Administrator", refs := [⟨UsLaw.Cfr.T14.«s171.75», "b", some 1⟩], quote := "Requests for deviations from this part" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.75», "b/3", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "submit modification requests for approved facilities to Regional Administrator", refs := [⟨UsLaw.Cfr.T14.«s171.75», "b", some 1⟩], quote := "Requests for modification of facilities currently" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s171_9 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s171.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s171.9», "a", some 0⟩, rules := [{ kind := .duty, who := "VOR facility", what := "be installed per engineering practices, safety codes, and FCC", quote := "The facility must be installed according to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.9», "b", some 1⟩, rules := [{ kind := .duty, who := "VOR facility", what := "have reliable primary power source and standby system", quote := "The facility must have a reliable source" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.9», "c", some 2⟩, rules := [{ kind := .permission, who := "FAA", what := "require dual transmitting equipment with automatic changeover", quote := "may be required to support certain IFR" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.9», "d", some 3⟩, rules := [{ kind := .duty, who := "VOR facility", what := "provide ground means to determine equipment performance", quote := "There must be a means for determining," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.9», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.9», "e/1", some 5⟩, rules := [{ kind := .duty, who := "non-adjacent VOR facility", what := "have ground-air communications from airport served", exc := ["adjacent FAA facility communicates on ground and approach"], scope := "outside and not immediately adjacent to controlled airspace", refs := [⟨UsLaw.Cfr.T14.«s171.9», "e/2", some 6⟩], quote := "there must be ground-air communications from" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s171.9», "e/2", some 6⟩, rules := [{ kind := .duty, who := "adjacent VOR facility", what := "have ground-air and landline communications from airport", exc := ["adjacent FAA facility communicates on ground and approach"], scope := "within or immediately adjacent to controlled airspace", refs := [⟨UsLaw.Cfr.T14.«s171.9», "e/1", some 5⟩], quote := "there must be the ground-air communications" },
-        { kind := .permission, who := "FAA", what := "reduce communications requirements to landline at low-traffic airports", cond := ["adjacent FAA facility communicates down to MEA"], scope := "low traffic density airports within controlled airspace", refs := [⟨UsLaw.Cfr.T14.«s171.9», "e/1", some 5⟩], quote := "requirements of paragraphs (e) (1) and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s183_1 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.1», "", none⟩, rules := [{ kind := .purpose, who := "Administrator", what := "describe requirements, privileges, and rules for designated representatives", refs := [⟨UsLaw.Cfr.T14.«s183.1», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s183.1», "b", some 1⟩], quote := "This part describes the requirements for" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.1», "a", some 0⟩, rules := [{ kind := .permission, who := "individual", what := "be designated as representative under subparts B or C", quote := "individual may be designated as a" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.1», "b", some 1⟩, rules := [{ kind := .permission, who := "organization", what := "be designated as representative by obtaining ODA under subpart D", quote := "organization may be designated as a" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s183_11 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.11», "a", some 0⟩, rules := [{ kind := .power, who := "Federal Air Surgeon", what := "select Aviation Medical Examiners from qualified physician applicants", quote := "may select Aviation Medical Examiners from" },
-        { kind := .power, who := "Federal Air Surgeon", what := "designate qualified forensic pathologists for accident investigations", quote := "may designate qualified forensic pathologists" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.11», "b", some 1⟩, rules := [{ kind := .power, who := "Flight Standards Inspector", what := "select pilot examiner, technical examiner, or maintenance inspector", cond := ["inspector determines need exists"], quote := "may select a pilot examiner" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.11», "c/1", some 3⟩, rules := [{ kind := .power, who := "Aircraft Certification Service", what := "select Designated Engineering Representatives from qualified applicants", refs := [⟨UsLaw.Cfr.T14.«s183.11», "c/1", some 3⟩], quote := "may select Designated Engineering Representatives" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.11», "c/2", some 4⟩, rules := [{ kind := .power, who := "Aircraft Certification Service", what := "select Designated Manufacturing Inspection Representatives from applicants", refs := [⟨UsLaw.Cfr.T14.«s183.11», "c/2", some 4⟩], quote := "may select Designated Manufacturing Inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.11», "d", some 5⟩, rules := [{ kind := .power, who := "Associate Administrator for Aviation Safety", what := "select Designated Air Traffic Control Tower Operator Examiners", quote := "may select Designated Air Traffic Control" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.11», "e", some 6⟩, rules := [{ kind := .power, who := "Aircraft Certification Service", what := "select Designated Airworthiness Representatives from qualified applicants", refs := [⟨UsLaw.Cfr.T14.«s183.11», "e", some 6⟩], quote := "may select Designated Airworthiness Representatives" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s183_13 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.13», "a", some 0⟩, rules := [{ kind := .effect, who := "Aviation Medical Examiner or forensic pathologist", what := "receives Certificate of Designation and Identification Card", refs := [⟨UsLaw.Cfr.T14.«s183.11», "a", some 0⟩], quote := "is issued to each Aviation Medical" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.13», "b", some 1⟩, rules := [{ kind := .effect, who := "Flight Standards Designated Representative", what := "receives Certificate of Authority and Certificate of Designation", quote := "is issued to each Flight Standards" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.13», "c", some 2⟩, rules := [{ kind := .effect, who := "Designated Airworthiness Representative", what := "receives Certificate of Authority and Certificate of Designation", quote := "is issued to each Designated Airworthiness" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s183_15 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.15», "a", some 0⟩, rules := [{ kind := .effect, who := "designation", what := "is effective until expiration date shown", exc := ["sooner terminated under paragraph (b)"], refs := [⟨UsLaw.Cfr.T14.«s183.15», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s183.15», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s183.21», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.23», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.25», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.27», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.29», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.31», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.33», "", none⟩], quote := "is effective until the expiration date" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.15», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.15», "b/1", some 2⟩, rules := [{ kind := .effect, who := "designation", what := "terminates upon written request of representative", refs := [⟨UsLaw.Cfr.T14.«s183.15», "b", some 1⟩], quote := "Upon the written request of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.15», "b/2", some 3⟩, rules := [{ kind := .effect, who := "designation", what := "terminates upon written request of employer", cond := ["employer recommendation required for designation"], refs := [⟨UsLaw.Cfr.T14.«s183.15», "b", some 1⟩], quote := "Upon the written request of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.15», "b/3", some 4⟩, rules := [{ kind := .effect, who := "designation", what := "terminates upon representative separation from recommending employer", refs := [⟨UsLaw.Cfr.T14.«s183.15», "b", some 1⟩], quote := "Upon the representative being separated from" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.15», "b/4", some 5⟩, rules := [{ kind := .effect, who := "designation", what := "terminates upon finding duties were not properly performed", refs := [⟨UsLaw.Cfr.T14.«s183.15», "b", some 1⟩], quote := "Upon a finding by the Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.15», "b/5", some 6⟩, rules := [{ kind := .effect, who := "designation", what := "terminates upon assistance no longer being needed", refs := [⟨UsLaw.Cfr.T14.«s183.15», "b", some 1⟩], quote := "Upon the assistance of the representative" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.15», "b/6", some 7⟩, rules := [{ kind := .effect, who := "designation", what := "terminates for any reason Administrator considers appropriate", refs := [⟨UsLaw.Cfr.T14.«s183.15», "b", some 1⟩], quote := "For any reason the Administrator considers" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s183_17 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.17», "", none⟩, rules := [{ kind := .duty, who := "representative designated under part", what := "make reports prescribed by Administrator", quote := "shall make such reports as are" }] }],
-    worded := [none] }
-
-noncomputable def c_s183_21 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.21», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.21», "a", some 0⟩, rules := [{ kind := .permission, who := "Aviation Medical Examiner", what := "accept physical examination applications under part 67", refs := [⟨UsLaw.Cfr.T14.«s183.21», "", none⟩], quote := "Accept applications for physical examinations necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.21», "b", some 1⟩, rules := [{ kind := .permission, who := "Aviation Medical Examiner", what := "conduct physical examinations under general supervision", refs := [⟨UsLaw.Cfr.T14.«s183.21», "", none⟩], quote := "conduct those physical examinations" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.21», "c", some 2⟩, rules := [{ kind := .permission, who := "Aviation Medical Examiner", what := "issue or deny medical certificates under part 67", refs := [⟨UsLaw.Cfr.T14.«s183.21», "", none⟩], quote := "Issue or deny medical certificates in" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.21», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.21», "e", some 4⟩, rules := [{ kind := .permission, who := "Aviation Medical Examiner", what := "participate in investigating aircraft accidents as requested", refs := [⟨UsLaw.Cfr.T14.«s183.21», "", none⟩], quote := "participate in investigating aircraft accidents" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s183_23 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.23», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.23», "a", some 0⟩, rules := [{ kind := .permission, who := "pilot examiner", what := "accept applications for flight tests as authorized", refs := [⟨UsLaw.Cfr.T14.«s183.23», "", none⟩], quote := "accept applications for flight tests necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.23», "b", some 1⟩, rules := [{ kind := .permission, who := "pilot examiner", what := "conduct flight tests under general supervision", refs := [⟨UsLaw.Cfr.T14.«s183.23», "", none⟩], quote := "conduct those tests" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.23», "c", some 2⟩, rules := [{ kind := .permission, who := "pilot examiner", what := "issue temporary pilot certificates and ratings to qualified applicants", refs := [⟨UsLaw.Cfr.T14.«s183.23», "", none⟩], quote := "issue temporary pilot certificates and ratings" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.23», "d", some 3⟩, rules := [{ kind := .permission, who := "pilot examiner", what := "accept remote pilot certificate application and verify applicant identity", refs := [⟨UsLaw.Cfr.T14.«s183.23», "", none⟩], quote := "Accept an application for a remote" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1322», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1322», "a", some 0⟩, rules := [{ kind := .effect, who := "warning lights", what := "red color indicates hazard requiring immediate corrective action", exc := ["otherwise approved by Administrator"], quote := "Red, for warning lights (lights" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1322», "b", some 1⟩, rules := [{ kind := .effect, who := "caution lights", what := "amber color indicates possible need for future corrective action", exc := ["otherwise approved by Administrator"], quote := "Amber, for caution lights (lights" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1322», "c", some 2⟩, rules := [{ kind := .effect, who := "safe operation lights", what := "green color indicates safe operation", exc := ["otherwise approved by Administrator"], quote := "Green, for safe operation lights;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1322», "d", some 3⟩, rules := [{ kind := .effect, who := "other cockpit lights", what := "any color differing sufficiently from warning, caution, safe colors", exc := ["otherwise approved by Administrator"], refs := [⟨UsLaw.Cfr.T14.«s29.1322», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.1322», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.1322», "c", some 2⟩], quote := "Any other color, including white," }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s183_25 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.25»,
+noncomputable def c_s29_1323 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1323»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "a/1", some 1⟩, rules := [{ kind := .permission, who := "designated mechanic examiner", what := "accept applications for and conduct mechanic tests under part 65", refs := [⟨UsLaw.Cfr.T14.«s183.25», "a", some 0⟩], quote := "Accept applications for, and conduct, mechanic" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "a/2", some 2⟩, rules := [{ kind := .permission, who := "designated mechanic examiner", what := "issue temporary mechanic certificates to qualified applicants", refs := [⟨UsLaw.Cfr.T14.«s183.25», "a", some 0⟩], quote := "issue temporary mechanic certificates to qualified" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "b/1", some 4⟩, rules := [{ kind := .permission, who := "designated parachute rigger examiner", what := "accept applications for and conduct parachute rigger tests", refs := [⟨UsLaw.Cfr.T14.«s183.25», "b", some 3⟩], quote := "Accept applications for, and conduct, oral" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "b/2", some 5⟩, rules := [{ kind := .permission, who := "designated parachute rigger examiner", what := "issue temporary parachute rigger certificates to qualified applicants", refs := [⟨UsLaw.Cfr.T14.«s183.25», "b", some 3⟩], quote := "issue temporary parachute rigger certificates to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "c/1", some 7⟩, rules := [{ kind := .permission, who := "designated air traffic control tower operator examiner", what := "accept applications for and conduct tower operator tests", refs := [⟨UsLaw.Cfr.T14.«s183.25», "c", some 6⟩], quote := "Accept applications for, and conduct, written" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "c/2", some 8⟩, rules := [{ kind := .permission, who := "designated air traffic control tower operator examiner", what := "issue temporary control tower operator certificates to qualified applicants", refs := [⟨UsLaw.Cfr.T14.«s183.25», "c", some 6⟩], quote := "issue temporary control tower operator certificates" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "d/1", some 10⟩, rules := [{ kind := .permission, who := "designated flight engineer examiner", what := "accept applications for and conduct flight engineer tests", refs := [⟨UsLaw.Cfr.T14.«s183.25», "d", some 9⟩], quote := "Accept applications for, and conduct, oral" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "d/2", some 11⟩, rules := [{ kind := .permission, who := "designated flight engineer examiner", what := "issue temporary flight engineer certificates to qualified applicants", refs := [⟨UsLaw.Cfr.T14.«s183.25», "d", some 9⟩], quote := "issue temporary flight engineer certificates to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "e", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "e/1", some 13⟩, rules := [{ kind := .permission, who := "designated flight navigator examiner", what := "accept applications for and conduct flight navigator tests", refs := [⟨UsLaw.Cfr.T14.«s183.25», "e", some 12⟩], quote := "Accept applications for, and conduct, oral" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "e/2", some 14⟩, rules := [{ kind := .permission, who := "designated flight navigator examiner", what := "issue temporary flight navigator certificates to qualified applicants", refs := [⟨UsLaw.Cfr.T14.«s183.25», "e", some 12⟩], quote := "issue temporary flight navigator certificates to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "f", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "f/1", some 16⟩, rules := [{ kind := .permission, who := "designated aircraft dispatcher examiner", what := "accept applications for and conduct aircraft dispatcher tests", refs := [⟨UsLaw.Cfr.T14.«s183.25», "f", some 15⟩], quote := "Accept applications for, and conduct, written" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.25», "f/2", some 17⟩, rules := [{ kind := .permission, who := "designated aircraft dispatcher examiner", what := "issue temporary aircraft dispatcher certificates to qualified applicants", refs := [⟨UsLaw.Cfr.T14.«s183.25», "f", some 15⟩], quote := "issue temporary aircraft dispatcher certificates to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1323», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1323», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "calibrate airspeed indicator to indicate true airspeed", quote := "Each airspeed indicating instrument must be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1323», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1323», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "determine system calibration error at 20 knots and greater", quote := "In level flight at speeds of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1323», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "determine takeoff calibration error ensuring repeatable indications", refs := [⟨UsLaw.Cfr.T14.«s29.1323», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T14.«s29.1323», "b/2/ii", some 5⟩], quote := "During takeoff, with repeatable and readable" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1323», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1323», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1323», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1323», "c/1", some 7⟩, rules := [{ kind := .duty, who := "Category A rotorcraft airspeed indication", what := "allow consistent definition of takeoff decision point", quote := "The indication must allow consistent definition" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1323», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1323», "c/2/i", some 9⟩, rules := [{ kind := .prohibition, who := "Category A system error", what := "not exceed greater of 3 percent or 5 knots", amt := "max greater of 3% or 5 knots", quote := "Three percent or 5 knots, whichever" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1323», "c/2/ii", some 10⟩, rules := [{ kind := .prohibition, who := "Category A system error", what := "not exceed 10 knots in specified climb conditions", amt := "max 10 knots", quote := "Ten knots in climb at speeds" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1323», "d", some 11⟩, rules := [{ kind := .prohibition, who := "Category B system error", what := "not exceed greater of 3 percent or 5 knots", amt := "max greater of 3% or 5 knots", refs := [⟨UsLaw.Cfr.T14.«s29.63», "", none⟩], quote := "the system error, excluding the airspeed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1323», "e", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "arrange airspeed system to prevent moisture or dirt malfunction", quote := "Each system must be arranged, so" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1323», "f", some 13⟩, rules := [{ kind := .duty, who := "airspeed system", what := "have heated pitot tube or equivalent anti-icing means", quote := "Each system must have a heated" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s183_27 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.27»,
+noncomputable def c_s29_1325 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1325»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.27», "", none⟩, rules := [{ kind := .permission, who := "designated aircraft maintenance inspector", what := "approve maintenance on civil aircraft used by military flying clubs", scope := "foreign countries", quote := "may approve maintenance on civil aircraft" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1325», "a", some 0⟩, rules := [{ kind := .duty, who := "instrument with static air case connections", what := "be vented to outside atmosphere through appropriate piping system", quote := "must be vented to the outside" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1325», "b", some 1⟩, rules := [{ kind := .duty, who := "vent", what := "be located where orifices least affected by airflow variation, moisture, matter", quote := "Each vent must be located" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1325», "c", some 2⟩, rules := [{ kind := .duty, who := "static pressure port", what := "be designed and located so correlation not altered in icing conditions", quote := "Each static pressure port must" },
+        { kind := .permission, who := "applicant", what := "use anti-icing means or alternate static pressure source for compliance", quote := "may be used in showing compliance" },
+        { kind := .duty, who := "applicant", what := "provide correction card for alternate static system", cond := ["reading differs from primary system by over 50 feet"], quote := "a correction card must be provided" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1325», "d", some 3⟩, rules := [{ kind := .duty, who := "static pressure system", what := "be airtight", exc := ["vent into the atmosphere"], quote := "each system must be airtight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1325», "e", some 4⟩, rules := [{ kind := .duty, who := "pressure altimeter", what := "be approved and calibrated to indicate altitude with minimum practicable error", quote := "Each pressure altimeter must be approved" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1325», "f", some 5⟩, rules := [{ kind := .duty, who := "static pressure system", what := "be designed and installed within indicated pressure altitude error limits", quote := "Each system must be designed and installed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1325», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1325», "g/1", some 7⟩, rules := [{ kind := .duty, who := "source selecting means", what := "block off other source when either source is selected", cond := ["system incorporates primary and alternate static pressure sources"], exc := ["rotorcraft unpressurized under (h)"], refs := [⟨UsLaw.Cfr.T14.«s29.1325», "g", some 6⟩, ⟨UsLaw.Cfr.T14.«s29.1325», "h", some 9⟩], quote := "the other is blocked off" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1325», "g/2", some 8⟩, rules := [{ kind := .prohibition, who := "source selecting means", what := "block off both sources simultaneously", cond := ["system incorporates primary and alternate static pressure sources"], exc := ["rotorcraft unpressurized under (h)"], refs := [⟨UsLaw.Cfr.T14.«s29.1325», "g", some 6⟩, ⟨UsLaw.Cfr.T14.«s29.1325», "h", some 9⟩], quote := "Both sources cannot be blocked off" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1325», "h", some 9⟩, rules := [{ kind := .exemption, who := "unpressurized rotorcraft", what := "(g)(1) does not apply", cond := ["calibration with either source unaffected by other source status"], refs := [⟨UsLaw.Cfr.T14.«s29.1325», "g/1", some 7⟩], quote := "paragraph (g)(1) of this section does not apply" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s183_29 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.29»,
+noncomputable def c_s29_1327 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1327»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.29», "a", some 0⟩, rules := [{ kind := .permission, who := "structural engineering representative", what := "approve structural engineering information complying with regulations", quote := "may approve structural engineering information and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.29», "b", some 1⟩, rules := [{ kind := .permission, who := "power plant engineering representative", what := "approve power plant installation information complying with regulations", quote := "may approve information relating to power" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.29», "c", some 2⟩, rules := [{ kind := .permission, who := "systems and equipment engineering representative", what := "approve systems and equipment information complying with regulations", quote := "may approve engineering information relating to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.29», "d", some 3⟩, rules := [{ kind := .permission, who := "radio engineering representative", what := "approve radio equipment engineering information complying with regulations", quote := "may approve engineering information relating to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.29», "e", some 4⟩, rules := [{ kind := .permission, who := "engine engineering representative", what := "approve engine engineering information complying with regulations", quote := "may approve engineering information relating to engine" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.29», "f", some 5⟩, rules := [{ kind := .permission, who := "propeller engineering representative", what := "approve propeller engineering information complying with regulations", quote := "may approve engineering information relating to propeller" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.29», "g", some 6⟩, rules := [{ kind := .permission, who := "flight analyst representative", what := "approve flight test information complying with regulations", quote := "may approve flight test information, within" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.29», "h", some 7⟩, rules := [{ kind := .permission, who := "flight test pilot representative", what := "make flight tests and prepare and approve compliance information", quote := "may make flight tests, and prepare" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.29», "h/i", some 8⟩, rules := [{ kind := .permission, who := "acoustical engineering representative", what := "witness and approve noise tests and approve noise data", quote := "may witness and approve aircraft noise" },
-        { kind := .prohibition, who := "designated acoustical engineering representative", what := "determine type change non-acoustical or approve procedure equivalencies", quote := "No designated acoustical engineering representative may" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1327», "a", some 0⟩, rules := [{ kind := .duty, who := "magnetic direction indicator", what := "be installed so accuracy not excessively affected by vibration or magnetic fields", quote := "Each magnetic direction indicator must be installed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1327», "b", some 1⟩, rules := [{ kind := .prohibition, who := "compensated installation", what := "have deviation in level flight greater than 10 degrees on any heading", amt := "10 degrees", quote := "may not have a deviation" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s183_31 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.31»,
+noncomputable def c_s29_1329 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1329»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.31», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.31», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.31», "a/1", some 1⟩, rules := [{ kind := .permission, who := "designated manufacturing inspection representative", what := "issue original airworthiness certificates and product part approvals", refs := [⟨UsLaw.Cfr.T14.«s183.31», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.31», "a", some 0⟩], quote := "Original airworthiness certificates for aircraft and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.31», "a/2", some 2⟩, rules := [{ kind := .permission, who := "designated manufacturing inspection representative", what := "issue export certificates of airworthiness and approval tags", refs := [⟨UsLaw.Cfr.T14.«s183.31», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.31», "a", some 0⟩], quote := "Export certificates of airworthiness and airworthiness" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.31», "a/3", some 3⟩, rules := [{ kind := .permission, who := "designated manufacturing inspection representative", what := "issue experimental certificates for aircraft requiring flight test", refs := [⟨UsLaw.Cfr.T14.«s183.31», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.31», "a", some 0⟩], quote := "Experimental certificates for aircraft for which" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.31», "a/4", some 4⟩, rules := [{ kind := .permission, who := "designated manufacturing inspection representative", what := "issue special flight permits to export aircraft", refs := [⟨UsLaw.Cfr.T14.«s183.31», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.31», "a", some 0⟩], quote := "Special flight permits to export aircraft." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.31», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.31», "b/1", some 6⟩, rules := [{ kind := .permission, who := "designated manufacturing inspection representative", what := "conduct inspections determining prototype products conform to specifications", refs := [⟨UsLaw.Cfr.T14.«s183.31», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.31», "b", some 5⟩], quote := "Prototype products and related parts conform" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.31», "b/2", some 7⟩, rules := [{ kind := .permission, who := "designated manufacturing inspection representative", what := "conduct inspections determining production products conform and are safe", refs := [⟨UsLaw.Cfr.T14.«s183.31», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.31», "b", some 5⟩], quote := "Production products and related parts conform" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.31», "c", some 8⟩, rules := [{ kind := .permission, who := "designated manufacturing inspection representative", what := "perform authorized functions at any FAA-authorized location", refs := [⟨UsLaw.Cfr.T14.«s183.31», "", none⟩], quote := "Perform functions authorized by this section" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1329», "", none⟩, rules := [{ kind := .definition, who := "automatic pilot and flight guidance system", what := "autopilot, flight director, or component interacting with stability augmentation or trim", scope := "this subpart", quote := "an automatic pilot and flight guidance system" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1329», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1329», "a/1", some 1⟩, rules := [{ kind := .duty, who := "automatic pilot and flight guidance system", what := "be overpowerable by one pilot to allow control of the rotorcraft", quote := "Can be overpowered by one pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1329», "a/2", some 2⟩, rules := [{ kind := .duty, who := "automatic pilot and flight guidance system", what := "provide means for each pilot to disengage system or malfunctioning component", quote := "Provides a means to disengage the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1329», "a/3", some 3⟩, rules := [{ kind := .duty, who := "automatic pilot and flight guidance system", what := "provide means to indicate current mode of operation to flight crew", quote := "Provides a means to indicate to" },
+        { kind := .prohibition, who := "selector switch position", what := "serve as acceptable means of indication", quote := "Selector switch position is not acceptable" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1329», "b", some 4⟩, rules := [{ kind := .duty, who := "automatic pilot and flight guidance system", what := "have means to indicate actuating device alignment relative to control system", exc := ["there is automatic synchronization"], quote := "each system must have a means" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1329», "c", some 5⟩, rules := [{ kind := .duty, who := "manually operated control for system operation", what := "be readily accessible to the pilots", quote := "must be readily accessible to the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1329», "d", some 6⟩, rules := [{ kind := .duty, who := "automatic pilot and flight guidance system", what := "be designed to prevent hazardous loads or flight path deviations", quote := "The system must be designed so" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1329», "e", some 7⟩, rules := [{ kind := .duty, who := "automatic pilot and flight guidance system", what := "include means to prevent improper operation", cond := ["integrating or furnishing signals with other equipment"], quote := "there must be a means to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1329», "f", some 8⟩, rules := [{ kind := .duty, who := "automatic pilot system", what := "provide means to indicate current mode of operation to pilots", cond := ["system can be coupled to airborne navigation equipment"], quote := "means must be provided to indicate" },
+        { kind := .prohibition, who := "selector switch position", what := "serve as acceptable means of indication", quote := "Selector switch position is not acceptable" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s183_33 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.33»,
+noncomputable def c_s29_1331 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1331»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.33», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.33», "a", some 0⟩, rules := [{ kind := .permission, who := "Designated Airworthiness Representative", what := "perform examination, inspection, and testing services, including certificates", refs := [⟨UsLaw.Cfr.T14.«s183.33», "", none⟩], quote := "Perform examination, inspection, and testing services" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.33», "b", some 1⟩, rules := [{ kind := .permission, who := "Designated Airworthiness Representative", what := "charge fee for services", refs := [⟨UsLaw.Cfr.T14.«s183.33», "", none⟩], quote := "Charge a fee for his or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.33», "c", some 2⟩, rules := [{ kind := .permission, who := "Designated Airworthiness Representative", what := "perform authorized functions at any authorized location", refs := [⟨UsLaw.Cfr.T14.«s183.33», "", none⟩], quote := "Perform authorized functions at any authorized" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s183_41 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.41», "a", some 0⟩, rules := [{ kind := .purpose, who := "subpart", what := "contain procedures to obtain Organization Designation Authorization", quote := "contains the procedures required to obtain" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.41», "b", some 1⟩, rules := [{ kind := .definition, who := "Organization Designation Authorization", what := "authorization to perform approved functions for Administrator", quote := "Organization Designation Authorization (ODA) means the" },
-        { kind := .definition, who := "ODA Holder", what := "organization obtaining authorization from Administrator via Letter of Designation", quote := "ODA Holder means the organization that" },
-        { kind := .definition, who := "ODA Unit", what := "identifiable group of individuals performing authorized functions", quote := "ODA Unit means an identifiable group" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s183_43 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.43», "", none⟩, rules := [{ kind := .permission, who := "applicant", what := "submit application for ODA", when := "after November 14, 2006", quote := "application for an ODA may be" },
-        { kind := .duty, who := "applicant", what := "submit application in prescribed form and manner", refs := [⟨UsLaw.Cfr.T14.«s183.43», "", none⟩], quote := "must be submitted in a form" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.43», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "describe functions for which authorization is requested", refs := [⟨UsLaw.Cfr.T14.«s183.43», "", none⟩], quote := "A description of the functions for" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.43», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "describe how applicant satisfies 14 CFR 183.47", refs := [⟨UsLaw.Cfr.T14.«s183.43», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.47», "", none⟩], quote := "A description of how the applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.43», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "describe organizational structure including proposed ODA Unit", refs := [⟨UsLaw.Cfr.T14.«s183.43», "", none⟩], quote := "A description of the applicant's organizational" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.43», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "provide proposed procedures manual as described in 183.53", refs := [⟨UsLaw.Cfr.T14.«s183.43», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "", none⟩], quote := "A proposed procedures manual as described" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s183_45 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.45», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "issue ODA Letter of Designation", cond := ["applicant meets requirements", "need exists for delegation"], refs := [⟨UsLaw.Cfr.T14.«s183.45», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s183.45», "a/2", some 2⟩], quote := "may issue an ODA Letter of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.45», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.45», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.45», "b", some 3⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "apply to and obtain approval for proposed function changes", quote := "must apply to and obtain approval" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s183_47 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.47»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.47», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.47», "a", some 0⟩, rules := [{ kind := .duty, who := "ODA applicant", what := "have sufficient facilities, resources, and personnel", refs := [⟨UsLaw.Cfr.T14.«s183.47», "", none⟩], quote := "Have sufficient facilities, resources, and personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.47», "b", some 1⟩, rules := [{ kind := .duty, who := "ODA applicant", what := "have sufficient experience with FAA requirements and procedures", refs := [⟨UsLaw.Cfr.T14.«s183.47», "", none⟩], quote := "Have sufficient experience with FAA requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.47», "c", some 2⟩, rules := [{ kind := .duty, who := "ODA applicant", what := "have sufficient relevant experience", refs := [⟨UsLaw.Cfr.T14.«s183.47», "", none⟩], quote := "Have sufficient, relevant experience to perform" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s183_49 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.49»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.49», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "delegate appropriate functions under 49 U.S.C. 44702(d)", refs := [⟨UsLaw.Usc.T49.«s44702», "d", some 9⟩], quote := "may delegate any function determined appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.49», "b", some 1⟩, rules := [{ kind := .duty, who := "ODA Unit", what := "perform only functions and observe limitations in manual", quote := "may perform only those functions, and" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s183_51 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.51», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.51», "a", some 0⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "have at least one qualified ODA administrator", refs := [⟨UsLaw.Cfr.T14.«s183.51», "", none⟩], quote := "At least one qualified ODA administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.51», "b", some 1⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "have technical staff needed to perform authorized functions", exc := ["operations staff maintained under paragraph (c)"], refs := [⟨UsLaw.Cfr.T14.«s183.51», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.51», "c", some 2⟩], quote := "A staff consisting of the engineering" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.51», "c", some 2⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "have operations staff needed to perform authorized functions", exc := ["technical staff maintained under paragraph (b)"], refs := [⟨UsLaw.Cfr.T14.«s183.51», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.51», "b", some 1⟩], quote := "A staff consisting of operations personnel" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s183_53 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "issue ODA Letter of Designation before manual approval", quote := "No ODA Letter of Designation may" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "a", some 0⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "make approved manual available to each Unit member", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩], quote := "Be available to each member of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "b", some 1⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "describe allowable manual changes and obtain FAA approval", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩], quote := "Include a description of those changes" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c/1", some 3⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "include authorized functions, limitations, products, and ratings in manual", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩], quote := "The authorized functions and limitations, including" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c/2", some 4⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "include procedures for performing authorized functions in manual", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩], quote := "The procedures for performing the authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c/3", some 5⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "include organizational structure and responsibilities description in manual", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩], quote := "Description of the ODA Holder's and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c/4", some 6⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "include facility descriptions in manual", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩], quote := "A description of the facilities at" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c/5", some 7⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "include periodic audit process and procedures in manual", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩], quote := "A process and a procedure for" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c/6", some 8⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "include audit corrective action procedures in manual", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩], quote := "The procedures outlining actions required based" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c/7", some 9⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "include FAA communication procedures in manual", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩], quote := "The procedures for communicating with the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c/8", some 10⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "include regulatory guidance maintenance procedures in manual", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩], quote := "The procedures for acquiring and maintaining" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c/9", some 11⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "include ODA Unit personnel training requirements in manual", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩], quote := "The training requirements for ODA Unit" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c/10", some 12⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "include records maintenance and submission procedures in manual", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩], quote := "the procedures and requirements related to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c/11", some 13⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "include position descriptions and knowledge requirements in manual", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩], quote := "A description of each ODA Unit" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c/12", some 14⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "include Unit member appointment and documentation procedures in manual", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s183.61», "a/4", some 6⟩], quote := "The procedures for appointing ODA Unit" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c/13", some 15⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "include 183.63 and 183.65 activity procedures in manual", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s183.63», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.65», "", none⟩], quote := "The procedures for performing the activities" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c/14", some 16⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "include manual revision procedures under paragraph (b)", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩], quote := "The procedures for revising the manual" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.53», "c/15", some 17⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "include other information required by Administrator in manual", refs := [⟨UsLaw.Cfr.T14.«s183.53», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.53», "c", some 2⟩], quote := "Any other information required by the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s183_55 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.55», "a", some 0⟩, rules := [{ kind := .prohibition, who := "ODA Unit member", what := "perform function after qualification change until notified and approved", quote := "no Unit member may perform that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.55», "b", some 1⟩, rules := [{ kind := .prohibition, who := "ODA Unit member", what := "issue approval before reserved Administrator findings are made", quote := "No ODA Unit member may issue" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.55», "c", some 2⟩, rules := [{ kind := .effect, who := "ODA Holder", what := "subject to other limitations specified by Administrator", quote := "is subject to any other limitations" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s183_57 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.57», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.57», "a", some 0⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "comply with approved procedures manual", refs := [⟨UsLaw.Cfr.T14.«s183.57», "", none⟩], quote := "Comply with the procedures contained in" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.57», "b", some 1⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "grant Unit members sufficient authority to perform functions", refs := [⟨UsLaw.Cfr.T14.«s183.57», "", none⟩], quote := "Give ODA Unit members sufficient authority" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.57», "c", some 2⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "ensure no conflicting duties interfere with authorized functions", refs := [⟨UsLaw.Cfr.T14.«s183.57», "", none⟩], quote := "Ensure that no conflicting non-ODA Unit" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.57», "d", some 3⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "cooperate with Administrator oversight of Holder and Unit", refs := [⟨UsLaw.Cfr.T14.«s183.57», "", none⟩], quote := "Cooperate with the Administrator in his" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.57», "e", some 4⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "notify Administrator within 48 hours of capability changes", when := "within 48 hours of change", refs := [⟨UsLaw.Cfr.T14.«s183.57», "", none⟩], quote := "Notify the Administrator of any change" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1331», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1331», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1331», "a/1", some 1⟩, rules := [{ kind := .duty, who := "required flight instrument using a power supply", what := "have two independent sources of power", scope := "category A rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.1331», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1331», "a", some 0⟩], quote := "Two independent sources of power" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1331», "a/2", some 2⟩, rules := [{ kind := .duty, who := "required flight instrument using a power supply", what := "have means of selecting either power source", scope := "category A rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.1331», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1331», "a", some 0⟩], quote := "A means of selecting either power" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1331», "a/3", some 3⟩, rules := [{ kind := .duty, who := "required flight instrument using a power supply", what := "have integral visual means to indicate inadequate power", scope := "category A rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.1331», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1331», "a", some 0⟩], quote := "A visual means integral with each" },
+        { kind := .duty, who := "installer", what := "measure power at or near point where it enters instrument", scope := "category A rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.1331», "", none⟩], quote := "The power must be measured at" },
+        { kind := .effect, who := "power for electrical instruments", what := "deemed adequate when voltage is within approved limits", scope := "category A rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.1331», "", none⟩], quote := "power is considered to be adequate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1331», "b", some 4⟩, rules := [{ kind := .duty, who := "installation and power supply system", what := "prevent failure or fault in one source from interfering with other source", scope := "category A rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.1331», "", none⟩], quote := "The installation and power supply system" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s183_59 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.59»,
+noncomputable def c_s29_1333 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1333»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.59», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "inspect Holder or applicant facilities, products, and records", quote := "may inspect an ODA Holder's or" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1333», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1333», "a", some 0⟩, rules := [{ kind := .prohibition, who := "pneumatic system operating required flight instruments", what := "connect required flight instruments other than for first pilot to system", refs := [⟨UsLaw.Cfr.T14.«s29.1333», "", none⟩], quote := "only the required flight instruments for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1333», "b", some 1⟩, rules := [{ kind := .duty, who := "equipment, systems, and installations", what := "remain available to pilot after non-extremely-improbable failure without additional crew action", refs := [⟨UsLaw.Cfr.T14.«s29.1333», "", none⟩], quote := "one display of the information essential" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1333», "c", some 2⟩, rules := [{ kind := .prohibition, who := "applicant", what := "connect additional instruments, systems, or equipment to second pilot operating system", exc := ["provisions ensure continued normal functioning of required instruments during malfunctions"], refs := [⟨UsLaw.Cfr.T14.«s29.1333», "", none⟩], quote := "Additional instruments, systems, or equipment" }] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s183_61 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.61»,
+noncomputable def c_s29_1337 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1337»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "maintain application and submitted data for authorization duration", when := "for the duration of authorization", refs := [⟨UsLaw.Cfr.T14.«s183.61», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s183.61», "a/2", some 2⟩], quote := "The application and data required to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "maintain approval documentation data for authorization duration", when := "for the duration of authorization", refs := [⟨UsLaw.Cfr.T14.«s183.61», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s183.61», "a/2", some 2⟩], quote := "The data and records documenting the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "a/3", some 5⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "maintain product list for duration of authorization", when := "for the duration of authorization", refs := [⟨UsLaw.Cfr.T14.«s183.61», "a", some 0⟩], quote := "A list of the products, components" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "a/4", some 6⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "maintain Unit member information for authorization duration", when := "for the duration of authorization", refs := [⟨UsLaw.Cfr.T14.«s183.61», "a", some 0⟩], quote := "The names, responsibilities, qualifications and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "a/5", some 7⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "maintain approved manuals and history for authorization duration", when := "for the duration of authorization", refs := [⟨UsLaw.Cfr.T14.«s183.61», "a", some 0⟩], quote := "A copy of each manual approved" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "a/6", some 8⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "maintain training records for authorization duration", when := "for the duration of authorization", refs := [⟨UsLaw.Cfr.T14.«s183.61», "a", some 0⟩], quote := "Training records for ODA Unit members" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "a/7", some 9⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "maintain manual-specified records for authorization duration", when := "for the duration of authorization", refs := [⟨UsLaw.Cfr.T14.«s183.61», "a", some 0⟩], quote := "Any other records specified in the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "a/8", some 10⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "maintain procedures manual and changes for authorization duration", when := "for the duration of authorization", refs := [⟨UsLaw.Cfr.T14.«s183.61», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s183.53», "", none⟩], quote := "The procedures manual required under §" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "b", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "b/1", some 12⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "maintain audit records and corrective actions for five years", when := "for five years", refs := [⟨UsLaw.Cfr.T14.«s183.61», "b", some 11⟩], quote := "A record of each periodic audit" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "b/2", some 13⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "maintain reported service difficulties record for five years", when := "for five years", refs := [⟨UsLaw.Cfr.T14.«s183.61», "b", some 11⟩], quote := "A record of any reported service" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "c", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "c/1", some 15⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "maintain application and data for two years", when := "for two years", refs := [⟨UsLaw.Cfr.T14.«s183.61», "c", some 14⟩], quote := "The application and data required to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "c/2", some 16⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "maintain approval and compliance records for two years", when := "for two years", refs := [⟨UsLaw.Cfr.T14.«s183.61», "c", some 14⟩], quote := "The data and records documenting the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "d", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "d/1", some 18⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "keep records available for Administrator inspection at any time", refs := [⟨UsLaw.Cfr.T14.«s183.61», "d", some 17⟩], quote := "Ensure that the records and data" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "d/2", some 19⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "submit records to Administrator upon surrender or termination", refs := [⟨UsLaw.Cfr.T14.«s183.61», "d", some 17⟩], quote := "Submit all records and data to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.61», "e", some 20⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "compile and submit reports required by Administrator", quote := "compile and submit any report required" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "a/1", some 1⟩, rules := [{ kind := .duty, who := "powerplant and auxiliary power unit instrument line", what := "meet requirements of §§ 29.993 and 29.1183", refs := [⟨UsLaw.Cfr.T14.«s29.993», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1183», "", none⟩], quote := "must meet the requirements of §§ 29.993" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "line carrying flammable fluids under pressure", what := "have restricting orifices or safety devices at pressure source", quote := "Have restricting orifices or other safety" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "line carrying flammable fluids under pressure", what := "be installed and located so fluid escape would not create hazard", quote := "Be installed and located so that" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "a/3", some 5⟩, rules := [{ kind := .duty, who := "powerplant and APU instrument utilizing flammable fluids", what := "be installed and located so fluid escape would not create hazard", quote := "Each powerplant and auxiliary power unit" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "b", some 6⟩, rules := [{ kind := .duty, who := "fuel system", what := "provide means indicating usable fuel quantity in each tank in flight", quote := "There must be means to indicate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "b/1", some 7⟩, rules := [{ kind := .duty, who := "fuel quantity indicator", what := "be calibrated to read zero in level flight at unusable fuel level", refs := [⟨UsLaw.Cfr.T14.«s29.959», "", none⟩], quote := "Each fuel quantity indicator must be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "b/2", some 8⟩, rules := [{ kind := .duty, who := "fuel system", what := "install at least one fuel quantity indicator", cond := ["tanks closely interconnected by gravity feed and vented separately"], quote := "at least one fuel quantity indicator" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "b/3", some 9⟩, rules := [{ kind := .permission, who := "fuel system", what := "treat tanks with interconnected outlets and airspaces as one tank", quote := "may be treated as one tank" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "b/4", some 10⟩, rules := [{ kind := .duty, who := "exposed sight gauge used as fuel quantity indicator", what := "be protected against damage", quote := "Each exposed sight gauge used as" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "c", some 11⟩, rules := [{ kind := .duty, who := "fuel metering component", what := "have means for bypassing fuel supply if malfunction severely restricts flow", cond := ["fuel flowmeter system is installed"], quote := "each metering component must have a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "d", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "d/1", some 13⟩, rules := [{ kind := .duty, who := "oil system", what := "provide stick gauge or equivalent indicating oil quantity in each tank", refs := [⟨UsLaw.Cfr.T14.«s29.1337», "d", some 12⟩], quote := "There must be a stick gauge" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "d/2", some 14⟩, rules := [{ kind := .duty, who := "oil system", what := "provide stick gauge or equivalent indicating oil quantity in each transmission gearbox", refs := [⟨UsLaw.Cfr.T14.«s29.1337», "d", some 12⟩], quote := "In each transmission gearbox." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "e", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "e/1", some 16⟩, rules := [{ kind := .duty, who := "chip detector", what := "be designed to provide signal to indicator required by § 29.1305(a)(23)", cond := ["drive system transmissions or gearboxes utilize ferromagnetic materials"], refs := [⟨UsLaw.Cfr.T14.«s29.1337», "e", some 15⟩, ⟨UsLaw.Cfr.T14.«s29.1305», "a/23", some 28⟩], quote := "Be designed to provide a signal" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1337», "e/2", some 17⟩, rules := [{ kind := .duty, who := "chip detector", what := "provide means for crewmembers to check detector circuit and signal in flight", cond := ["drive system transmissions or gearboxes utilize ferromagnetic materials"], refs := [⟨UsLaw.Cfr.T14.«s29.1337», "e", some 15⟩], quote := "Be provided with a means to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s29_1351 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1351»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "a/1", some 1⟩, rules := [{ kind := .duty, who := "required generating capacity and power sources", what := "be determined by electrical load analysis", refs := [⟨UsLaw.Cfr.T14.«s29.1351», "a", some 0⟩], quote := "Be determined by an electrical load" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "a/2", some 2⟩, rules := [{ kind := .duty, who := "required generating capacity and power sources", what := "meet requirements of § 29.1309", refs := [⟨UsLaw.Cfr.T14.«s29.1351», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.1309», "", none⟩], quote := "Meet the requirements of § 29.1309." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "b/1", some 4⟩, rules := [{ kind := .duty, who := "generating system", what := "ensure power sources function properly independently and in combination", refs := [⟨UsLaw.Cfr.T14.«s29.1351», "b", some 3⟩], quote := "Power sources function properly when independent" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "b/2", some 5⟩, rules := [{ kind := .duty, who := "generating system", what := "prevent power source failure or malfunction from hazarding or impairing remaining sources", refs := [⟨UsLaw.Cfr.T14.«s29.1351», "b", some 3⟩], quote := "No failure or malfunction of any" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "b/3", some 6⟩, rules := [{ kind := .duty, who := "generating system", what := "maintain voltage and frequency at essential load terminals within limits", refs := [⟨UsLaw.Cfr.T14.«s29.1351», "b", some 3⟩], quote := "The system voltage and frequency (as" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "b/4", some 7⟩, rules := [{ kind := .duty, who := "generating system", what := "ensure system transients do not disable essential loads or cause hazard", refs := [⟨UsLaw.Cfr.T14.«s29.1351», "b", some 3⟩], quote := "System transients due to switching, fault" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "b/5", some 8⟩, rules := [{ kind := .duty, who := "generating system", what := "provide flight-accessible means for individual and collective power source disconnection", refs := [⟨UsLaw.Cfr.T14.«s29.1351», "b", some 3⟩], quote := "There are means accessible in flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "b/6", some 9⟩, rules := [{ kind := .duty, who := "generating system", what := "provide means to indicate essential generating system quantities to crewmembers", refs := [⟨UsLaw.Cfr.T14.«s29.1351», "b", some 3⟩], quote := "There are means to indicate to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "c", some 10⟩, rules := [{ kind := .duty, who := "external power installation", what := "ensure no reverse polarity or phase sequence supply can power rotorcraft", cond := ["external power connects to equipment other than engine starting"], quote := "means must be provided to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "d", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "d/1", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "show by analysis or tests safe VFR operation for at least 5 minutes", cond := ["normal generating system inoperative at max altitude"], amt := "5 minutes", quote := "It must be shown by analysis" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "d/1/i", some 13⟩, rules := [{ kind := .permission, who := "electrical system parts", what := "remain on during inoperative test", cond := ["single malfunction cannot cause loss of turned-off and turned-on parts"], refs := [⟨UsLaw.Cfr.T14.«s29.1351», "d/1", some 12⟩], quote := "Parts of the electrical system may" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "d/1/ii", some 14⟩, rules := [{ kind := .permission, who := "electrical system parts", what := "remain on during inoperative test", cond := ["turned-on parts are electrically and mechanically isolated from turned-off parts"], refs := [⟨UsLaw.Cfr.T14.«s29.1351», "d/1", some 12⟩], quote := "The parts turned on are electrically" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "d/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "d/2/i", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "provide independent emergency electrical power system powering safe flight and landing", exc := ["loss of normal generating system is extremely improbable"], scope := "Category A Rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.1351», "d/2", some 15⟩], quote := "an emergency electrical power system, independent" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "d/2/ii", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "show failures causing loss of normal and emergency systems are extremely improbable", scope := "Category A Rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.1351», "d/2", some 15⟩], quote := "must be shown to be extremely" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "d/2/iii", some 18⟩, rules := [{ kind := .duty, who := "systems necessary for immediate safety", what := "continue to operate following normal generating system loss without crew action", scope := "Category A Rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.1351», "d/2", some 15⟩], quote := "Systems necessary for immediate safety must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "e", some 19⟩, rules := [{ kind := .duty, who := "electrical equipment, controls, and wiring", what := "be installed so operation of one unit will not adversely affect other essential units", quote := "Electrical equipment, controls, and wiring must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1351», "f", some 20⟩, rules := [{ kind := .duty, who := "cables", what := "be grouped, routed, and spaced to minimize damage to essential circuits", quote := "Cables must be grouped, routed, and" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
-noncomputable def c_s183_63 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.63»,
+noncomputable def c_s29_1353 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1353»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.63», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.63», "a", some 0⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "monitor reported service problems related to held approvals", refs := [⟨UsLaw.Cfr.T14.«s183.63», "", none⟩], quote := "Monitor reported service problems related to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.63», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.63», "b/1", some 2⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "notify Administrator of condition potentially unsafe", refs := [⟨UsLaw.Cfr.T14.«s183.63», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.63», "b", some 1⟩], quote := "A condition in a product, part" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.63», "b/2", some 3⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "notify Administrator of product failing airworthiness requirements", refs := [⟨UsLaw.Cfr.T14.«s183.63», "", none⟩, ⟨UsLaw.Cfr.T14.«s183.63», "b", some 1⟩], quote := "A product, part or appliance not" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.63», "c", some 4⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "investigate unsafe conditions and report results to Administrator", refs := [⟨UsLaw.Cfr.T14.«s183.63», "", none⟩], quote := "Investigate any suspected unsafe condition or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.63», "d", some 5⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "submit corrective action information to Administrator for safety", refs := [⟨UsLaw.Cfr.T14.«s183.63», "", none⟩], quote := "Submit to the Administrator the information" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1353», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1353», "a", some 0⟩, rules := [{ kind := .duty, who := "energy storage system", what := "provide automatic protective features against conditions preventing safe flight and landing", refs := [⟨UsLaw.Cfr.T14.«s29.1353», "", none⟩], quote := "Energy storage systems must provide automatic" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1353», "b", some 1⟩, rules := [{ kind := .prohibition, who := "energy storage system", what := "emit flammable, explosive, or toxic gases, smoke, or fluids in hazardous quantities", refs := [⟨UsLaw.Cfr.T14.«s29.1353», "", none⟩], quote := "Energy storage systems must not emit" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1353», "c", some 2⟩, rules := [{ kind := .prohibition, who := "corrosive fluids or gases escaping system", what := "damage surrounding structures, adjacent equipment, or safe flight systems", refs := [⟨UsLaw.Cfr.T14.«s29.1353», "", none⟩], quote := "Corrosive fluids or gases that escape" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1353», "d", some 3⟩, rules := [{ kind := .prohibition, who := "energy storage system heat and pressure", what := "result in hazardous effect on structure, equipment, or safe flight systems", refs := [⟨UsLaw.Cfr.T14.«s29.1353», "", none⟩], quote := "The maximum amount of heat and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1353», "e", some 4⟩, rules := [{ kind := .duty, who := "energy storage system installation", what := "have monitoring features and means to indicate critical system parameter status", cond := ["required for continued safe flight and landing"], refs := [⟨UsLaw.Cfr.T14.«s29.1353», "", none⟩], quote := "must have monitoring features and a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s183_65 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.65»,
+noncomputable def c_s29_1355 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1355»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.65», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.65», "a", some 0⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "notify Administrator of errors in issuing authorizations", refs := [⟨UsLaw.Cfr.T14.«s183.65», "", none⟩], quote := "Notify the Administrator of any error" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.65», "b", some 1⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "notify Administrator of authorizations issued to unqualified applicants", refs := [⟨UsLaw.Cfr.T14.«s183.65», "", none⟩], quote := "Notify the Administrator of any authorization" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.65», "c", some 2⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "investigate authorization issuance problems when required", refs := [⟨UsLaw.Cfr.T14.«s183.65», "", none⟩], quote := "When required by the Administrator, investigate" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.65», "d", some 3⟩, rules := [{ kind := .duty, who := "ODA Holder", what := "suspend issuing similar authorizations when notified by Administrator", refs := [⟨UsLaw.Cfr.T14.«s183.65», "", none⟩], quote := "When notified by the Administrator, suspend" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1355», "a", some 0⟩, rules := [{ kind := .definition, who := "distribution system", what := "distribution busses, associated feeders, and each control and protective device", quote := "The distribution system includes the distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1355», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "provide another power source automatically or manually selectable", cond := ["two independent electrical power sources are required and one fails"], quote := "another power source (including its separate" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s183_67 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s183.67»,
+noncomputable def c_s29_1357 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1357»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s183.67», "a", some 0⟩, rules := [{ kind := .effect, who := "ODA", what := "effective until date on Letter unless sooner terminated", exc := ["sooner terminated by Administrator"], quote := "effective until the date shown on" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.67», "b", some 1⟩, rules := [{ kind := .prohibition, who := "ODA Holder", what := "transfer ODA", quote := "No ODA may be transferred at" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.67», "c", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "terminate or temporarily suspend ODA for any reason", refs := [⟨UsLaw.Cfr.T14.«s183.67», "c/1", some 3⟩, ⟨UsLaw.Cfr.T14.«s183.67», "c/2", some 4⟩, ⟨UsLaw.Cfr.T14.«s183.67», "c/3", some 5⟩, ⟨UsLaw.Cfr.T14.«s183.67», "c/4", some 6⟩], quote := "may terminate or temporarily suspend an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.67», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.67», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.67», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s183.67», "c/4", some 6⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1357», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "use automatic protective devices to minimize electrical system distress and rotorcraft hazard", quote := "Automatic protective devices must be used" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1357», "b", some 1⟩, rules := [{ kind := .duty, who := "protective and control devices in generating system", what := "de-energize and disconnect faulty sources and transmission equipment with sufficient rapidity", quote := "The protective and control devices in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1357», "c", some 2⟩, rules := [{ kind := .duty, who := "resettable circuit protective device", what := "open circuit on overload or fault regardless of operating control position", quote := "Each resettable circuit protective device must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1357», "d", some 3⟩, rules := [{ kind := .duty, who := "circuit breaker or fuse", what := "be located and identified for ready reset or replacement in flight", cond := ["reset or replacement is essential to safety in flight"], quote := "that circuit breaker or fuse must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1357», "e", some 4⟩, rules := [{ kind := .duty, who := "essential load", what := "have individual circuit protection", quote := "Each essential load must have individual" },
+        { kind := .exemption, who := "each circuit in essential load system", what := "individual circuit protection is not required", quote := "individual protection for each circuit in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1357», "f", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "provide spare fuses for flight of at least 50 percent of each rating", cond := ["fuses are used"], amt := "50 percent", quote := "there must be spare fuses for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1357», "g", some 6⟩, rules := [{ kind := .permission, who := "applicant", what := "use automatic reset circuit breakers as integral protectors for electrical equipment", cond := ["cable supplying power has circuit protection"], quote := "Automatic reset circuit breakers may be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s185_1 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s185.1»,
+noncomputable def c_s29_1359 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1359»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s185.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "FAA", what := "name officials for service and testimony functions", quote := "The purpose of this part is to name" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s185.1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s185.1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s185.1», "b", some 3⟩, rules := [{ kind := .definition, who := "legal proceedings", what := "any proceeding before court, administrative board, hearing officer, or body", quote := "“legal proceedings” includes any proceeding before a court" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1359», "a", some 0⟩, rules := [{ kind := .duty, who := "electrical system components", what := "meet applicable fire and smoke protection provisions of §§ 29.831 and 29.863", refs := [⟨UsLaw.Cfr.T14.«s29.831», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.863», "", none⟩], quote := "Components of the electrical system must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1359», "b", some 1⟩, rules := [{ kind := .duty, who := "cables, terminals, and equipment used in emergency procedures", what := "be at least fire resistant", scope := "designated fire zones", quote := "must be at least fire resistant" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1359», "c", some 2⟩, rules := [{ kind := .duty, who := "electrical wire and cable insulation installed in rotorcraft", what := "be self-extinguishing when tested under Appendix F, Part I(a)(3) of part 25", quote := "must be self-extinguishing when tested in" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s185_3 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s185.3»,
+noncomputable def c_s29_1363 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1363»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s185.3», "", none⟩, rules := [{ kind := .permission, who := "server", what := "serve legal process or pleadings on designated FAA officials", quote := "may be served, at the option of the server" },
-        { kind := .duty, who := "official accepting service", what := "acknowledge service and take further action as appropriate", quote := "acknowledges the service and takes further action as appropriate" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1363», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1363», "a/1", some 1⟩, rules := [{ kind := .duty, who := "laboratory tests", what := "be performed on mock-up using rotorcraft generating equipment", when := "laboratory tests of electrical system are conducted", refs := [⟨UsLaw.Cfr.T14.«s29.1363», "a", some 0⟩], quote := "The tests must be performed on" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1363», "a/2", some 2⟩, rules := [{ kind := .duty, who := "laboratory test equipment", what := "simulate electrical characteristics of wiring and loads for valid test results", when := "laboratory tests of electrical system are conducted", refs := [⟨UsLaw.Cfr.T14.«s29.1363», "a", some 0⟩], quote := "The equipment must simulate the electrical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1363», "a/3", some 3⟩, rules := [{ kind := .duty, who := "laboratory generator drives", what := "simulate rotorcraft prime movers regarding reaction to loading", when := "laboratory tests of electrical system are conducted", refs := [⟨UsLaw.Cfr.T14.«s29.1363», "a", some 0⟩], quote := "Laboratory generator drives must simulate the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1363», "b", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "make flight tests | for: flight conditions not adequately simulated in laboratory or ground tests", quote := "flight tests must be made." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s29_1381 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1381»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1381», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1381», "a", some 0⟩, rules := [{ kind := .duty, who := "instrument lights", what := "make each provided instrument, switch, and device easily readable", refs := [⟨UsLaw.Cfr.T14.«s29.1381», "", none⟩], quote := "Make each instrument, switch, and other" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1381», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1381», "b/1", some 2⟩, rules := [{ kind := .duty, who := "instrument lights", what := "be installed with direct rays shielded from pilot's eyes", refs := [⟨UsLaw.Cfr.T14.«s29.1381», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1381», "b", some 1⟩], quote := "Their direct rays are shielded from" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1381», "b/2", some 3⟩, rules := [{ kind := .duty, who := "instrument lights", what := "be installed so no objectionable reflections are visible to pilot", refs := [⟨UsLaw.Cfr.T14.«s29.1381», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1381», "b", some 1⟩], quote := "No objectionable reflections are visible to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s29_1383 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1383»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1383», "a", some 0⟩, rules := [{ kind := .duty, who := "required landing or hovering light", what := "be approved", quote := "Each required landing or hovering light" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1383», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1383», "b/1", some 2⟩, rules := [{ kind := .duty, who := "landing light", what := "be installed so no objectionable glare is visible to pilot", refs := [⟨UsLaw.Cfr.T14.«s29.1383», "b", some 1⟩], quote := "No objectionable glare is visible to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1383», "b/2", some 3⟩, rules := [{ kind := .duty, who := "landing light", what := "be installed so pilot is not adversely affected by halation", refs := [⟨UsLaw.Cfr.T14.«s29.1383», "b", some 1⟩], quote := "The pilot is not adversely affected" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1383», "b/3", some 4⟩, rules := [{ kind := .duty, who := "landing light", what := "provide enough light for night operation including hovering and landing", refs := [⟨UsLaw.Cfr.T14.«s29.1383», "b", some 1⟩], quote := "It provides enough light for night" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1383», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1383», "c/1", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide at least one separate switch for each separately installed landing light", refs := [⟨UsLaw.Cfr.T14.«s29.1383», "c", some 5⟩], quote := "For each separately installed landing light" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1383», "c/2", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "provide at least one separate switch for each common-location landing light group", refs := [⟨UsLaw.Cfr.T14.«s29.1383», "c", some 5⟩], quote := "For each group of landing lights" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s29_1385 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1385»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1385», "a", some 0⟩, rules := [{ kind := .duty, who := "position light system", what := "meet requirements of this section and §§ 29.1387 through 29.1397", refs := [⟨UsLaw.Cfr.T14.«s29.1387», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1397», "", none⟩], quote := "each system as a whole must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1385», "b", some 1⟩, rules := [{ kind := .duty, who := "forward position lights", what := "consist of approved red left and green right lights spaced laterally", quote := "Forward position lights must consist of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1385», "c", some 2⟩, rules := [{ kind := .duty, who := "rear position light", what := "be an approved white light mounted as far aft as practicable", quote := "The rear position light must be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1385», "d", some 3⟩, rules := [{ kind := .duty, who := "forward and rear position lights", what := "make a single circuit", quote := "must make a single circuit." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1385», "e", some 4⟩, rules := [{ kind := .duty, who := "light cover or color filter", what := "be at least flame resistant and retain color, shape, transmission", quote := "Each light cover or color filter" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s29_1387 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1387»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1387», "a", some 0⟩, rules := [{ kind := .duty, who := "forward and rear position light", what := "show unbroken light within dihedral angles described in section", exc := ["rear light obstructed under paragraph (e)"], refs := [⟨UsLaw.Cfr.T14.«s29.1387», "e", some 4⟩], quote := "each forward and rear position light" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1387», "b", some 1⟩, rules := [{ kind := .definition, who := "Dihedral angle L (left)", what := "angle formed by two intersecting vertical planes parallel and 110° left", amt := "110 degrees", quote := "Dihedral angle L (left) is formed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1387», "c", some 2⟩, rules := [{ kind := .definition, who := "Dihedral angle R (right)", what := "angle formed by two intersecting vertical planes parallel and 110° right", amt := "110 degrees", quote := "Dihedral angle R (right) is formed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1387», "d", some 3⟩, rules := [{ kind := .definition, who := "Dihedral angle A (aft)", what := "angle formed by two intersecting vertical planes 70° right and left", amt := "70 degrees", quote := "Dihedral angle A (aft) is formed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1387», "e", some 4⟩, rules := [{ kind := .permission, who := "rear position light", what := "have obstructed visibility up to 0.04 steradians within specified cone", cond := ["cannot show unbroken light within dihedral angle A"], amt := "0.04 steradians", refs := [⟨UsLaw.Cfr.T14.«s29.1387», "d", some 3⟩, ⟨UsLaw.Cfr.T14.«s29.1385», "c", some 2⟩], quote := "a solid angle or angles of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s29_1389 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1389»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1389», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "provide prescribed intensities by new equipment with covers and filters installed", refs := [⟨UsLaw.Cfr.T14.«s29.1389», "b", some 1⟩], quote := "The intensities prescribed in this section" },
+        { kind := .procedure, who := "applicant", what := "determine intensities at steady average luminous output at normal operating voltage", quote := "Intensities must be determined with the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1389», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1389», "b/1", some 2⟩, rules := [{ kind := .duty, who := "forward and rear position light", what := "equal or exceed horizontal plane intensity values in § 29.1391", refs := [⟨UsLaw.Cfr.T14.«s29.1389», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.1391», "", none⟩], quote := "Each intensity in the horizontal plane" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1389», "b/2", some 3⟩, rules := [{ kind := .duty, who := "forward and rear position light", what := "equal or exceed vertical plane intensity values in § 29.1393", refs := [⟨UsLaw.Cfr.T14.«s29.1389», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.1391», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1393», "", none⟩], quote := "Each intensity in any vertical plane" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1389», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "position light overlap intensity", what := "exceed values in § 29.1395", exc := ["higher main beam intensities used without adversely affecting clarity"], refs := [⟨UsLaw.Cfr.T14.«s29.1389», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.1391», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1393», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1395», "", none⟩], quote := "No intensity in any overlap between" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s29_1391 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1391»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1391», "", none⟩, rules := [{ kind := .duty, who := "position light", what := "equal or exceed applicable intensity values in specified table", quote := "Each position light intensity must equal" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s161_413, c_s161_415, c_s161_417, c_s161_5, c_s161_501, c_s161_503, c_s161_505, c_s161_7, c_s161_9, c_s169_1, c_s169_3, c_s169_5, c_s170_1, c_s170_11, c_s170_13, c_s170_15, c_s170_3, c_s171_1, c_s171_101, c_s171_103, c_s171_105, c_s171_107, c_s171_109, c_s171_11, c_s171_111, c_s171_113, c_s171_115, c_s171_117, c_s171_13, c_s171_151, c_s171_153, c_s171_155, c_s171_157, c_s171_159, c_s171_161, c_s171_163, c_s171_201, c_s171_203, c_s171_205, c_s171_207, c_s171_209, c_s171_21, c_s171_211, c_s171_213, c_s171_23, c_s171_25, c_s171_251, c_s171_253, c_s171_255, c_s171_257, c_s171_259, c_s171_261, c_s171_263, c_s171_265, c_s171_267, c_s171_269, c_s171_27, c_s171_271, c_s171_273, c_s171_275, c_s171_29, c_s171_3, c_s171_301, c_s171_303, c_s171_305, c_s171_307, c_s171_309, c_s171_31, c_s171_311, c_s171_313, c_s171_315, c_s171_317, c_s171_319, c_s171_321, c_s171_323, c_s171_325, c_s171_327, c_s171_33, c_s171_41, c_s171_43, c_s171_45, c_s171_47, c_s171_49, c_s171_5, c_s171_51, c_s171_53, c_s171_61, c_s171_7, c_s171_71, c_s171_73, c_s171_75, c_s171_9, c_s183_1, c_s183_11, c_s183_13, c_s183_15, c_s183_17, c_s183_21, c_s183_23, c_s183_25, c_s183_27, c_s183_29, c_s183_31, c_s183_33, c_s183_41, c_s183_43, c_s183_45, c_s183_47, c_s183_49, c_s183_51, c_s183_53, c_s183_55, c_s183_57, c_s183_59, c_s183_61, c_s183_63, c_s183_65, c_s183_67, c_s185_1, c_s185_3]
+noncomputable def c_s29_1393 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1393»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1393», "", none⟩, rules := [{ kind := .duty, who := "position light", what := "equal or exceed applicable vertical plane intensity values in table", quote := "Each position light intensity must equal" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_1395 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1395»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1395», "", none⟩, rules := [{ kind := .prohibition, who := "position light intensity", what := "exceed applicable overlap intensity values in table", exc := ["provided in § 29.1389(b)(3)"], refs := [⟨UsLaw.Cfr.T14.«s29.1389», "b/3", some 4⟩], quote := "No position light intensity may exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1395», "a", some 0⟩, rules := [{ kind := .definition, who := "Area A", what := "directions intersecting common boundary plane at >10° but <20°", amt := "10 degrees to 20 degrees", quote := "Area A includes all directions in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1395», "b", some 1⟩, rules := [{ kind := .definition, who := "Area B", what := "directions intersecting common boundary plane at more than 20 degrees", amt := "20 degrees", quote := "Area B includes all directions in" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s29_1397 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1397»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1397», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1397», "a", some 0⟩, rules := [{ kind := .duty, who := "aviation red position light color", what := "meet specified CIE chromaticity coordinates", refs := [⟨UsLaw.Cfr.T14.«s29.1397», "", none⟩], quote := "Aviation red— y is not greater" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1397», "b", some 1⟩, rules := [{ kind := .duty, who := "aviation green position light color", what := "meet specified CIE chromaticity coordinates", refs := [⟨UsLaw.Cfr.T14.«s29.1397», "", none⟩], quote := "Aviation green— x is not greater" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1397», "c", some 2⟩, rules := [{ kind := .duty, who := "aviation white position light color", what := "meet specified CIE chromaticity coordinates", refs := [⟨UsLaw.Cfr.T14.«s29.1397», "", none⟩], quote := "Aviation white— x is not less" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s29_1399 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1399»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1399», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1399», "a/1", some 1⟩, rules := [{ kind := .duty, who := "riding light", what := "show white light for at least two miles at night", amt := "2 miles", refs := [⟨UsLaw.Cfr.T14.«s29.1399», "a", some 0⟩], quote := "Show a white light for at" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1399», "a/2", some 2⟩, rules := [{ kind := .duty, who := "riding light", what := "show maximum practicable unbroken light with rotorcraft on water", refs := [⟨UsLaw.Cfr.T14.«s29.1399», "a", some 0⟩], quote := "Show a maximum practicable unbroken light" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1399», "b", some 3⟩, rules := [{ kind := .permission, who := "applicant", what := "use externally hung lights for riding light", quote := "Externally hung lights may be used." }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s29_1401 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1401», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1401», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "locate approved anticollision lights safely", cond := ["certification for night operation is requested"], quote := "Consists of one or more approved" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1401», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "meet requirements of paragraphs (b) through (f)", cond := ["certification for night operation is requested"], refs := [⟨UsLaw.Cfr.T14.«s29.1401», "b", some 3⟩, ⟨UsLaw.Cfr.T14.«s29.1401», "c", some 4⟩, ⟨UsLaw.Cfr.T14.«s29.1401», "d", some 5⟩, ⟨UsLaw.Cfr.T14.«s29.1401», "e", some 6⟩, ⟨UsLaw.Cfr.T14.«s29.1401», "f", some 7⟩], quote := "Meets the requirements of paragraphs (b)" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1401», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "provide 30 degree vertical coverage with lights", quote := "The field of coverage must extend" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1401», "c", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "provide effective flash frequency 40 to 100 cpm", quote := "must give an effective flash frequency" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1401», "d", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "provide aviation red light per § 29.1397", refs := [⟨UsLaw.Cfr.T14.«s29.1397», "", none⟩], quote := "Each anticollision light must be aviation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1401», "e", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "satisfy light intensity requirements of paragraph (f)", refs := [⟨UsLaw.Cfr.T14.«s29.1401», "f", some 7⟩], quote := "must meet the requirements of paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1401», "f", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "equal or exceed specified table intensities", quote := "Each anticollision light effective intensity" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s29_141 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.141»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.141», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.141», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.141», "a/1", some 1⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "meet flight characteristics requirements at approved altitudes and temperatures", refs := [⟨UsLaw.Cfr.T14.«s29.141», "a", some 0⟩], quote := "approved operating altitudes and temperatures" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.141», "a/2", some 2⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "meet flight characteristics under critical weight and CG loading", refs := [⟨UsLaw.Cfr.T14.«s29.141», "a", some 0⟩], quote := "under any critical loading condition within" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.141», "a/3", some 3⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "meet flight characteristics for power-on operations under requested conditions", refs := [⟨UsLaw.Cfr.T14.«s29.141», "a", some 0⟩], quote := "power-on operations, under any condition" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.141», "a/4", some 4⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "meet flight characteristics for power-off operations under requested conditions", refs := [⟨UsLaw.Cfr.T14.«s29.141», "a", some 0⟩], quote := "power-off operations, under any condition" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.141», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.141», "b/1", some 6⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "maintain flight condition and transition without exceptional skill after engine failure", scope := "multiengine Category A isolated rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.141», "b", some 5⟩], quote := "Sudden failure of one engine, for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.141», "b/2", some 7⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "maintain flight condition and transition without exceptional skill after power failure", scope := "other rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.141», "b", some 5⟩], quote := "Sudden, complete power failure, for other" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.141», "b/3", some 8⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "maintain flight condition and transition after specified control system failures", refs := [⟨UsLaw.Cfr.T14.«s29.141», "b", some 5⟩, ⟨UsLaw.Cfr.T14.«s29.695», "", none⟩], quote := "Sudden, complete control system failures specified" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.141», "c", some 9⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "have additional characteristics required for requested night or instrument operations", quote := "additional characteristics required for night or" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s29_1411 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1411»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1411», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "ensure required crew emergency equipment is accessible", quote := "Required safety equipment to be used" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1411», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1411», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "arrange stowage for direct and obvious access", quote := "Be arranged so that the equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1411», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "protect safety equipment from inadvertent damage", quote := "Protect the safety equipment from inadvertent" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1411», "c", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "locate descent device stowage at intended exits", refs := [⟨UsLaw.Cfr.T14.«s29.809», "f", some 5⟩], quote := "The stowage provisions for the emergency" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1411», "d", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "stow liferafts near ditching exits with static line", refs := [⟨UsLaw.Cfr.T14.«s29.1415», "", none⟩], quote := "Liferafts must be stowed near exits" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1411», "e", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "stow long-range signaling device near ditching exit", refs := [⟨UsLaw.Cfr.T14.«s29.1415», "", none⟩], quote := "The stowage provisions for the long-range" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1411», "f", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "place life preserver within reach of occupant", quote := "Each life preserver must be within" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s29_1413 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1413»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1413», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "install passenger belt warning operable from pilot seats", cond := ["passenger warning means are installed"], quote := "they must be installed to be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1413», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "equip each safety belt with metal latching", quote := "Each safety belt must be equipped" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s29_1415 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1415»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1415», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "ensure emergency flotation and signaling equipment meets section", quote := "Emergency flotation and signaling equipment required" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1415», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1415», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "provide approved liferafts with adequate capacity", amt := ">= 2 rafts", quote := "Provide not less than two rafts" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1415», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "equip each raft with trailing and static line", quote := "Each raft must have a trailing" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1415», "c", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "attach approved survival equipment to each liferaft", quote := "Approved survival equipment must be attached" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1415», "d", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "provide approved survival emergency locator transmitter", amt := "1 ELT", quote := "There must be an approved survival" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s29_1419 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1419»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1419», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "show compliance with section for icing flight", cond := ["certification for flight into icing is requested"], quote := "compliance with this section must be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1419», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate safe operation and analyze protection adequacy", quote := "It must be demonstrated that the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1419», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1419», "c/1", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "conduct natural icing tests and component dry/simulated tests", cond := ["found necessary to determine adequacy"], refs := [⟨UsLaw.Cfr.T14.«s29.1419», "b", some 1⟩], quote := "Laboratory dry air or simulated icing" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1419», "c/2", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "conduct natural icing tests and flight dry-air tests", cond := ["found necessary to determine adequacy"], refs := [⟨UsLaw.Cfr.T14.«s29.1419», "b", some 1⟩], quote := "Flight dry air tests of the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1419», "c/3", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "conduct natural icing tests and flight simulated-icing tests", cond := ["found necessary to determine adequacy"], refs := [⟨UsLaw.Cfr.T14.«s29.1419», "b", some 1⟩], quote := "Flight tests of the rotorcraft or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1419», "d", some 6⟩, rules := [{ kind := .other, who := "FAA", what := "designate ice protection primarily for airframe", quote := "The ice protection provisions of this" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1419», "e", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "provide ice detection means and manual information", quote := "A means must be identified or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s29_143 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.143»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "a/1", some 1⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "be safely controllable and maneuverable during steady flight", refs := [⟨UsLaw.Cfr.T14.«s29.143», "a", some 0⟩], quote := "during steady flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "a/2", some 2⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "be safely controllable and maneuverable during maneuvers appropriate to type", refs := [⟨UsLaw.Cfr.T14.«s29.143», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.143», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T14.«s29.143», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T14.«s29.143», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T14.«s29.143», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T14.«s29.143», "a/2/v", some 7⟩, ⟨UsLaw.Cfr.T14.«s29.143», "a/2/vi", some 8⟩], quote := "during any maneuver appropriate to the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "a/2/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "a/2/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "b", some 9⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "provide cyclic margin allowing satisfactory pitch and roll at VNE", refs := [⟨UsLaw.Cfr.T14.«s29.143», "b/1", some 10⟩, ⟨UsLaw.Cfr.T14.«s29.143», "b/2", some 11⟩, ⟨UsLaw.Cfr.T14.«s29.143», "b/3", some 12⟩, ⟨UsLaw.Cfr.T14.«s29.143», "b/4", some 13⟩, ⟨UsLaw.Cfr.T14.«s29.143», "f", some 27⟩], quote := "margin of cyclic control must allow" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "b/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "b/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "b/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "b/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "c", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "establish 0 to 17 knot wind envelope for ground control", amt := "0 to 17 knots", refs := [⟨UsLaw.Cfr.T14.«s29.143», "c/1", some 15⟩, ⟨UsLaw.Cfr.T14.«s29.143», "c/2", some 16⟩, ⟨UsLaw.Cfr.T14.«s29.143», "c/3", some 17⟩, ⟨UsLaw.Cfr.T14.«s29.143», "c/4", some 18⟩], quote := "Wind velocities from zero to at" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "c/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "c/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "c/3", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "c/4", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "d", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "establish 0 to 17 knot wind envelope for OGE control", amt := "0 to 17 knots", refs := [⟨UsLaw.Cfr.T14.«s29.143», "d/1", some 20⟩, ⟨UsLaw.Cfr.T14.«s29.143», "d/2", some 21⟩, ⟨UsLaw.Cfr.T14.«s29.143», "d/3", some 22⟩, ⟨UsLaw.Cfr.T14.«s29.143», "d/4", some 23⟩], quote := "Wind velocities from zero to at" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "d/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "d/2", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "d/3", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "d/4", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "e", some 24⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "be controllable over requested speed and altitude range after power failure", refs := [⟨UsLaw.Cfr.T14.«s29.143», "e/i", some 25⟩, ⟨UsLaw.Cfr.T14.«s29.143», "e/ii", some 26⟩], quote := "controllable over the range of speeds" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "e/i", some 25⟩, rules := [{ kind := .prohibition, who := "applicant", what := "use corrective action delay under one second or reaction time", scope := "cruise condition", refs := [⟨UsLaw.Cfr.T14.«s29.143», "e", some 24⟩], quote := "delay for any condition following power" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "e/ii", some 26⟩, rules := [{ kind := .prohibition, who := "applicant", what := "use corrective action delay under normal pilot reaction time", scope := "any non-cruise condition", refs := [⟨UsLaw.Cfr.T14.«s29.143», "e", some 24⟩], quote := "any other condition, normal pilot reaction" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "f", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "f/1", some 28⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate helicopter safely slows to power-off VNE without exceptional skill", refs := [⟨UsLaw.Cfr.T14.«s29.143», "f", some 27⟩, ⟨UsLaw.Cfr.T14.«s29.1505», "c", some 9⟩], quote := "safely slowed to VNE (power-off), without" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.143», "f/2", some 29⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate cyclic margin allows roll and pitch control at 1.1 VNE", amt := "1.1 VNE (power-off)", refs := [⟨UsLaw.Cfr.T14.«s29.143», "f", some 27⟩], quote := "margin of cyclic control must allow" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s29_1431 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1431»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1431», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "install hazard-free radio communication and navigation equipment", quote := "Radio communication and navigation equipment installations" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1431», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "install equipment preventing adverse interference", quote := "Radio communication and navigation equipment, controls," }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s29_1433 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1433»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1433», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "provide automatic discharge pressure relief for unsafe air", quote := "There must be means, in addition" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1433», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with § 29.1183 for discharge lines", cond := ["in a designated fire zone"], refs := [⟨UsLaw.Cfr.T14.«s29.1183», "", none⟩], quote := "Each vacuum air system line and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1433», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "ensure vacuum components are at least fire resistant", cond := ["in designated fire zones"], quote := "Other vacuum air system components in" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s29_1435 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1435»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1435», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1435», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "design hydraulic elements to withstand simultaneous loads", quote := "Each element of the hydraulic system" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1435», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "design hydraulic elements to withstand burst pressures", refs := [⟨UsLaw.Cfr.T14.«s29.1435», "b", some 7⟩], quote := "Each element of the hydraulic system" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1435», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "provide means indicating main hydraulic power pressure", quote := "There must be means to indicate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1435», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "provide means preventing excessive system pressures", quote := "There must be means to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1435», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "install lines preventing excessive vibration and damage", quote := "Each hydraulic line, fitting, and component" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1435», "a/6", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "use flexible connections between moving points", quote := "Means for providing flexibility must be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1435», "b", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "test each element to 1.5 times maximum pressure", amt := "1.5 times maximum pressure", quote := "Each element of the system must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1435», "c", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "meet fire protection requirements for flammable fluids", refs := [⟨UsLaw.Cfr.T14.«s29.861», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1183», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1185», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1189», "", none⟩], quote := "Each hydraulic system using flammable hydraulic" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s29_1439 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1439»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1439», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "provide protective breathing equipment for crewmember", cond := ["cargo or baggage compartments accessible in flight"], quote := "protective breathing equipment must be available" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1439», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1439», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "design equipment protecting crew from smoke and gases", quote := "That equipment must be designed to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1439», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1439», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include masks covering eyes, nose, and mouth", refs := [⟨UsLaw.Cfr.T14.«s29.1439», "b/2", some 3⟩], quote := "Masks covering the eyes, nose, and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1439», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "include masks covering nose and mouth plus eye-protection", refs := [⟨UsLaw.Cfr.T14.«s29.1439», "b/2", some 3⟩], quote := "Masks covering the nose and mouth," }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1439», "b/3", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "supply protective oxygen for 10 minutes per crewmember", amt := "10 minutes", quote := "That equipment must supply protective oxygen" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s29_1457 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1457»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "record transmitted and received radio communications", quote := "Voice communications transmitted from or received" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "record voice communications of flight crew on flightdeck", quote := "Voice communications of flight crewmembers on" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "record interphone flight crew communications", quote := "Voice communications of flight crewmembers on" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "record audio navigation or approach aid signals", quote := "Voice or audio signals identifying navigation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "record flight crew passenger loudspeaker communications", cond := ["loudspeaker system installed", "fourth channel available per (c)(4)(ii)"], refs := [⟨UsLaw.Cfr.T14.«s29.1457», "c/4/ii", some 16⟩], quote := "Voice communications of flight crewmembers using" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "a/6", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "record datalink communications from translator output", cond := ["datalink communication equipment is installed"], quote := "If datalink communication equipment is installed," }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "b/1", some 8⟩, rules := [{ kind := .permission, who := "applicant", what := "meet recording requirements via cockpit area microphone", refs := [⟨UsLaw.Cfr.T14.«s29.1457», "a/2", some 2⟩], quote := "By installing a cockpit-mounted area microphone," }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "b/2", some 9⟩, rules := [{ kind := .permission, who := "applicant", what := "meet recording requirements via lip microphone", refs := [⟨UsLaw.Cfr.T14.«s29.1457», "a/2", some 2⟩], quote := "By installing a continually energized or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "c/1", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "record first pilot station audio on first channel", refs := [⟨UsLaw.Cfr.T14.«s29.1457», "a", some 0⟩], quote := "For the first channel, from each" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "c/2", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "record second pilot station audio on second channel", refs := [⟨UsLaw.Cfr.T14.«s29.1457», "a", some 0⟩], quote := "For the second channel, from each" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "c/3", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "record area or lip microphones on third channel", refs := [⟨UsLaw.Cfr.T14.«s29.1457», "a", some 0⟩], quote := "For the third channel, from the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "c/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "c/4/i", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "record third and fourth crewmembers on fourth channel", refs := [⟨UsLaw.Cfr.T14.«s29.1457», "a", some 0⟩], quote := "Each microphone, headset, or speaker used" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "c/4/ii", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "record passenger loudspeaker flightdeck microphones on fourth channel", cond := ["3rd and 4th stations not required or picked up"], refs := [⟨UsLaw.Cfr.T14.«s29.1457», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.1457», "c/4/i", some 15⟩], quote := "If the stations specified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "c/4/iii", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "record rotorcraft loudspeaker flightdeck microphones on fourth channel", refs := [⟨UsLaw.Cfr.T14.«s29.1457», "a", some 0⟩], quote := "Each microphone on the flight deck" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "d", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "d/1/i", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "power recorder from bus providing maximum reliability", quote := "It receives its electrical power from" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "d/1/ii", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "keep recorder powered as long as possible safely", quote := "It remains powered for as long" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "d/2", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "provide automatic stop and anti-erasure within 10 minutes", amt := "10 minutes", quote := "There is an automatic means to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "d/3", some 23⟩, rules := [{ kind := .duty, who := "applicant", what := "provide preflight checking means for recorder", quote := "There is an aural or visual" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "d/4", some 24⟩, rules := [{ kind := .duty, who := "applicant", what := "prevent single failure disabling CVR and DFDR", quote := "no single electrical failure external to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "d/5", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "d/5/i", some 26⟩, rules := [{ kind := .duty, who := "applicant", what := "provide 10 +/- 1 minutes independent electrical power", amt := "10 plus/minus 1 minutes", quote := "That provides 10 ±1 minutes of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "d/5/ii", some 27⟩, rules := [{ kind := .duty, who := "applicant", what := "locate independent power close to recorder", quote := "That is located as close as" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "d/5/iii", some 28⟩, rules := [{ kind := .duty, who := "applicant", what := "automatically switch to independent power on loss", quote := "To which the cockpit voice recorder" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "e", some 29⟩, rules := [{ kind := .duty, who := "applicant", what := "locate container to minimize crash and fire damage", quote := "The record container must be located" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "f", some 30⟩, rules := [{ kind := .duty, who := "applicant", what := "minimize inadvertent bulk erasure operation during crash", cond := ["cockpit voice recorder has bulk erasure device"], quote := "If the cockpit voice recorder has" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "g", some 31⟩, rules := [{ kind := .duty, who := "applicant", what := "paint recorder container bright orange or bright yellow", quote := "Each recorder container must be either" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1457», "h", some 32⟩, rules := [{ kind := .permission, who := "applicant", what := "install one combination CVR and FDR unit", cond := ["all other CVR and FDR requirements met"], quote := "one combination unit may be installed," }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s29_1459 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1459»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1459», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1459», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "supply flight recorder with approved sensor data", refs := [⟨UsLaw.Cfr.T14.«s29.1323», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1325», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1327», "", none⟩], quote := "It is supplied with airspeed, altitude," }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1459», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "rigidly attach vertical acceleration sensor within CG limits", quote := "The vertical acceleration sensor is rigidly" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1459», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "power recorder from bus providing maximum reliability", quote := "It receives its electrical power from" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1459», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "keep recorder powered as long as possible safely", quote := "It remains powered for as long" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1459», "a/4", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide means for preflight checking of recording", quote := "There is an aural or visual" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1459», "a/5", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "provide automatic stop and anti-erasure within 10 minutes", exc := ["recorder powered solely by engine-drive generator"], amt := "10 minutes", quote := "Except for recorders powered solely by" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1459», "a/6", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "prevent single failure disabling CVR and DFDR", quote := "no single electrical failure external to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1459», "b", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "mount container to minimize crash rupture and fire", quote := "Each nonejectable recorder container must be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1459», "c", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "establish correlation between recorder and pilot instruments", amt := "360 degrees", quote := "A correlation must be established between" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1459», "d", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1459», "d/1", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "paint recorder container bright orange or bright yellow", quote := "Be either bright orange or bright" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1459», "d/2", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "affix reflective tape to external surface of container", quote := "Have a reflective tape affixed to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1459», "d/3", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "secure underwater locating device to recorder container", cond := ["required by operating rules"], quote := "Have an underwater locating device, when" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1459», "e", some 15⟩, rules := [{ kind := .permission, who := "applicant", what := "install combination CVR and FDR unit", cond := ["all other CVR and FDR requirements met"], quote := "one combination unit may be installed," }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s29_1461 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1461»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1461», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "meet requirements of paragraph (b), (c), or (d)", refs := [⟨UsLaw.Cfr.T14.«s29.1461», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.1461», "c", some 4⟩, ⟨UsLaw.Cfr.T14.«s29.1461», "d", some 5⟩], quote := "Equipment containing high energy rotors must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1461», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1461», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "design auxiliary rotor cases to contain blade failure", quote := "Auxiliary rotor cases must be able" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1461», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "ensure control devices prevent exceeding operating limits", quote := "Equipment control devices, systems, and instrumentation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1461», "c", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "show containment of high energy rotor failure by test", quote := "It must be shown by test" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1461», "d", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "locate equipment where rotor failure will not endanger", quote := "Equipment containing high energy rotors must" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s29_1501 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1501», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "establish specified operating limitations and safe information", refs := [⟨UsLaw.Cfr.T14.«s29.1503», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1525», "", none⟩], quote := "Each operating limitation specified in §§ 29.1503" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1501», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "make operating limitations available to crewmembers", refs := [⟨UsLaw.Cfr.T14.«s29.1541», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1589», "", none⟩], quote := "The operating limitations and other information" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s29_1503 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1503»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1503», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "establish operating speed range", quote := "An operating speed range must be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1503», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "establish airspeed limitations for critical combinations of factors", cond := ["airspeed limitations depend on factors"], quote := "When airspeed limitations are a function" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s29_1505 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1505»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "establish VNE not less than 40 knots", amt := ">= 40 knots CAS", quote := "Not less than 40 knots (CAS);" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "limit VNE to 0.9 times maximum forward speed", amt := "<= 0.9 times forward speed", refs := [⟨UsLaw.Cfr.T14.«s29.309», "", none⟩], quote := "0.9 times the maximum forward" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "limit VNE to 0.9 times maximum demonstrated speed", amt := "<= 0.9 times demonstrated speed", refs := [⟨UsLaw.Cfr.T14.«s29.251», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.629», "", none⟩], quote := "0.9 times the maximum speed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "limit VNE to 0.9 times mach-substantiated speed", amt := "<= 0.9 times substantiated speed", quote := "0.9 times the maximum speed substantiated" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "b", some 6⟩, rules := [{ kind := .permission, who := "applicant", what := "vary VNE with altitude, rpm, temperature, and weight", cond := ["conditions of (b)(1) and (b)(2) are met"], refs := [⟨UsLaw.Cfr.T14.«s29.1505», "b/1", some 7⟩, ⟨UsLaw.Cfr.T14.«s29.1505», "b/2", some 8⟩], quote := "VNE may vary with altitude, r.p.m.," }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "c/1/i", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "set helicopter VNE (power-off) per § 29.67(a)(3) criteria", cond := ["establishing VNE (power-off) for Category A"], refs := [⟨UsLaw.Cfr.T14.«s29.1505», "c", some 9⟩, ⟨UsLaw.Cfr.T14.«s29.67», "a/3", some 9⟩], quote := "§ 29.67(a)(3) for Category A helicopters;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "c/1/ii", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "set helicopter VNE (power-off) per § 29.65(a) criteria", cond := ["establishing VNE (power-off) for Category B"], refs := [⟨UsLaw.Cfr.T14.«s29.1505», "c", some 9⟩, ⟨UsLaw.Cfr.T14.«s29.65», "a", some 0⟩], quote := "§ 29.65(a) for Category B helicopters," }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "c/1/iii", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "set helicopter VNE (power-off) per § 29.67(b) criteria", cond := ["establishing VNE (power-off) for multi-engine Cat B"], refs := [⟨UsLaw.Cfr.T14.«s29.1505», "c", some 9⟩, ⟨UsLaw.Cfr.T14.«s29.67», "b", some 13⟩], quote := "§ 29.67(b) for multi-engine Category B" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "c/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "c/2/i", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "set VNE (power-off) as a constant airspeed", cond := ["establishing VNE (power-off)"], refs := [⟨UsLaw.Cfr.T14.«s29.1505», "c", some 9⟩], quote := "A constant airspeed;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "c/2/ii", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "set VNE (power-off) constant amount below power-on", cond := ["establishing VNE (power-off)"], refs := [⟨UsLaw.Cfr.T14.«s29.1505», "c", some 9⟩], quote := "A constant amount less than power-on" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1505», "c/2/iii", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "set VNE (power-off) varying by altitude portions", cond := ["establishing VNE (power-off)"], refs := [⟨UsLaw.Cfr.T14.«s29.1505», "c", some 9⟩], quote := "A constant airspeed for a portion" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s29_1509 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1509»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1509», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "establish maximum power-off rotor speed below limits", amt := "<= 95 percent", refs := [⟨UsLaw.Cfr.T14.«s29.1509», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.1509», "a/2", some 2⟩], quote := "Maximum power-off (autorotation). The maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1509», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1509», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1509», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "establish minimum power-off rotor speed above limits", amt := ">= 105 percent", refs := [⟨UsLaw.Cfr.T14.«s29.1509», "b/1", some 4⟩, ⟨UsLaw.Cfr.T14.«s29.1509», "b/2", some 5⟩], quote := "Minimum power-off. The minimum power-off" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1509», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1509», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1509», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1509», "c/1", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "establish minimum power-on rotor speed at or above limits", refs := [⟨UsLaw.Cfr.T14.«s29.1509», "c/1/i", some 8⟩, ⟨UsLaw.Cfr.T14.«s29.1509», "c/1/ii", some 9⟩], quote := "Not less than the greater of—" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1509», "c/1/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1509», "c/1/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1509», "c/2", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "establish minimum power-on rotor speed at or below limits", refs := [⟨UsLaw.Cfr.T14.«s29.33», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.33», "c/1", some 8⟩], quote := "Not more than a value determined" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s29_151 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.151»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.151», "a", some 0⟩, rules := [{ kind := .prohibition, who := "applicant", what := "permit excessive breakout force, friction, or preload in flight controls", quote := "controls may not exhibit excessive breakout" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.151», "b", some 1⟩, rules := [{ kind := .prohibition, who := "applicant", what := "permit control forces or free play to inhibit direct response", quote := "free play may not inhibit a" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s29_1517 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1517»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1517», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "establish limiting height-velocity envelope and pertinent info", cond := ["safe landing impossible in height range after failure"], scope := "Category A rotorcraft", quote := "the range of heights and its" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_1519 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1519»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1519», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "establish weight and center of gravity operating limitations", refs := [⟨UsLaw.Cfr.T14.«s29.25», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.27», "", none⟩], quote := "The weight and center of gravity" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_1521 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1521»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "establish powerplant limitations within engine type certification limits", quote := "powerplant limitations prescribed in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "limit takeoff rotational speed to rotor design maximum", quote := "maximum value determined by the rotor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "limit takeoff rotational speed to type test maximum", quote := "maximum value shown during the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "b/2", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "limit takeoff operation by maximum allowable manifold pressure", scope := "reciprocating engines", quote := "maximum allowable manifold pressure (for reciprocating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "b/3", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "limit takeoff operation by maximum turbine gas temperature", scope := "turbine engines", quote := "maximum allowable turbine inlet or turbine" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "b/4", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "limit takeoff operation by all-engines transmission power or torque", quote := "power input limitations of the transmission" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "b/5", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "limit takeoff operation by one-engine-inoperative transmission power or torque", quote := "transmission with one engine inoperative" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "b/6", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "limit time for use of takeoff power", refs := [⟨UsLaw.Cfr.T14.«s29.1521», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s29.1521», "b/2", some 5⟩, ⟨UsLaw.Cfr.T14.«s29.1521», "b/3", some 6⟩, ⟨UsLaw.Cfr.T14.«s29.1521», "b/4", some 7⟩, ⟨UsLaw.Cfr.T14.«s29.1521», "b/5", some 8⟩], quote := "time limit for the use of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "b/7", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "b/7/i", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "limit cylinder head or coolant temperature if time exceeds 2 minutes", cond := ["takeoff time limit exceeds 2 minutes"], scope := "reciprocating engines", refs := [⟨UsLaw.Cfr.T14.«s29.1521», "b/6", some 9⟩], quote := "maximum allowable cylinder head or coolant" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "b/7/ii", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "limit engine and transmission oil temperatures if time exceeds 2 minutes", cond := ["takeoff time limit exceeds 2 minutes"], refs := [⟨UsLaw.Cfr.T14.«s29.1521», "b/6", some 9⟩], quote := "maximum allowable engine and transmission oil" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "c/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "c/1/i", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "limit continuous rotational speed to rotor design maximum", quote := "maximum value determined by the rotor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "c/1/ii", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "limit continuous rotational speed to type test maximum", quote := "maximum value shown during the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "c/2", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "limit continuous operation by minimum rotational speed under § 29.1509(c)", refs := [⟨UsLaw.Cfr.T14.«s29.1509», "c", some 6⟩], quote := "minimum rotational speed shown under the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "c/3", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "limit continuous operation by maximum allowable manifold pressure", scope := "reciprocating engines", quote := "maximum allowable manifold pressure (for reciprocating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "c/4", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "limit continuous operation by maximum turbine gas temperature", scope := "turbine engines", quote := "maximum allowable turbine inlet or turbine" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "c/5", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "limit continuous operation by all-engines transmission power or torque", quote := "considering the power input limitations of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "c/6", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "limit continuous operation by one-engine-inoperative transmission power or torque", quote := "transmission with one engine inoperative; and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "c/7", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "c/7/i", some 23⟩, rules := [{ kind := .duty, who := "applicant", what := "limit continuous operation by cylinder head or coolant outlet temperature", scope := "reciprocating engines", quote := "cylinder head or coolant outlet (for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "c/7/ii", some 24⟩, rules := [{ kind := .duty, who := "applicant", what := "limit continuous operation by engine oil temperature", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "c/7/iii", some 25⟩, rules := [{ kind := .duty, who := "applicant", what := "limit continuous operation by transmission oil temperature", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "d", some 26⟩, rules := [{ kind := .duty, who := "applicant", what := "establish minimum fuel grade or designation required under paragraphs (b) and (c)", refs := [⟨UsLaw.Cfr.T14.«s29.1521», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.1521», "c", some 13⟩], quote := "minimum fuel grade (for reciprocating engines)" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "e", some 27⟩, rules := [{ kind := .duty, who := "applicant", what := "establish ambient temperature limitations showing compliance with cooling provisions", refs := [⟨UsLaw.Cfr.T14.«s29.1041», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1049», "", none⟩], quote := "maximum ambient atmospheric temperature at which" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "f", some 28⟩, rules := [{ kind := .duty, who := "operator", what := "limit 2 1/2-minute OEI power to multiengine turbine failure for 2.5 minutes", exc := ["otherwise authorized"], quote := "use of 2 1/2-minute OEI" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "f/1", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "f/1/i", some 30⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 2 1/2-minute OEI rotational speed to rotor design maximum", quote := "maximum value determined by the rotor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "f/1/ii", some 31⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 2 1/2-minute OEI rotational speed to type test maximum", quote := "maximum value shown during the type" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "f/2", some 32⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 2 1/2-minute OEI power by maximum allowable gas temperature", quote := "maximum allowable gas temperature;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "f/3", some 33⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 2 1/2-minute OEI power by maximum allowable torque", quote := "maximum allowable torque; and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "f/4", some 34⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 2 1/2-minute OEI power by maximum allowable oil temperature", quote := "maximum allowable oil temperature." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "g", some 35⟩, rules := [{ kind := .duty, who := "operator", what := "limit 30-minute OEI power to multiengine turbine failure for 30 minutes", exc := ["otherwise authorized"], quote := "use of 30-minute OEI power" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "g/1", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "g/1/i", some 37⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 30-minute OEI rotational speed to rotor design maximum", quote := "maximum value determined by the rotor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "g/1/ii", some 38⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 30-minute OEI rotational speed to type test maximum", quote := "maximum value shown during the type" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "g/2", some 39⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 30-minute OEI power by maximum allowable gas temperature", quote := "maximum allowable gas temperature;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "g/3", some 40⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 30-minute OEI power by maximum allowable torque", quote := "maximum allowable torque; and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "g/4", some 41⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 30-minute OEI power by maximum allowable oil temperature", quote := "maximum allowable oil temperature." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "h", some 42⟩, rules := [{ kind := .duty, who := "operator", what := "limit continuous OEI power to multiengine turbine flight after engine failure", exc := ["otherwise authorized"], quote := "continuous OEI power must be limited" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "h/1", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "h/1/i", some 44⟩, rules := [{ kind := .duty, who := "applicant", what := "limit continuous OEI rotational speed to rotor design maximum", quote := "maximum value determined by the rotor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "h/1/ii", some 45⟩, rules := [{ kind := .duty, who := "applicant", what := "limit continuous OEI rotational speed to type test maximum", quote := "maximum value shown during the type" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "h/2", some 46⟩, rules := [{ kind := .duty, who := "applicant", what := "limit continuous OEI power by maximum allowable gas temperature", quote := "maximum allowable gas temperature;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "h/3", some 47⟩, rules := [{ kind := .duty, who := "applicant", what := "limit continuous OEI power by maximum allowable torque", quote := "maximum allowable torque; and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "h/4", some 48⟩, rules := [{ kind := .duty, who := "applicant", what := "limit continuous OEI power by maximum allowable oil temperature", quote := "maximum allowable oil temperature." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "i", some 49⟩, rules := [{ kind := .permission, who := "operator", what := "use rated 30-second OEI power for continued operation after engine shutdown", cond := ["rotorcraft certificated for rated 2-minute OEI"], quote := "Rated 30-second OEI power is" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "i/1/i", some 51⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 30-second OEI rotational speed to rotor design maximum", quote := "maximum value determined by the rotor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "i/1/ii", some 52⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 2-minute OEI power by rotational speed, gas temperature, and torque", cond := ["rotorcraft certificated for rated 30-second OEI"], refs := [⟨UsLaw.Cfr.T14.«s29.1521», "j/1", some 56⟩, ⟨UsLaw.Cfr.T14.«s29.1521», "j/2", some 59⟩, ⟨UsLaw.Cfr.T14.«s29.1521», "j/3", some 60⟩], quote := "Rated 2-minute OEI power is" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "j/1", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "j/1/i", some 57⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 2-minute OEI rotational speed to rotor design maximum", quote := "maximum value determined by the rotor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "j/1/ii", some 58⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 2-minute OEI rotational speed to type test demonstrated maximum", quote := "maximum value demonstrated during the type" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "j/2", some 59⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 2-minute OEI power by maximum allowable gas temperature", quote := "maximum allowable gas temperature; and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1521», "j/3", some 60⟩, rules := [{ kind := .duty, who := "applicant", what := "limit 2-minute OEI power by maximum allowable torque", quote := "maximum allowable torque." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 51, some 52, some 56, some 57, some 58, some 59, some 60] }
+
+noncomputable def c_s29_1522 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1522»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1522», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "specify APU operating limitations under TSO-C77 as rotorcraft operating limitations", cond := ["APU meeting TSO-C77 installed in rotorcraft"], quote := "limitations established for that auxiliary power" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_1523 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1523»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1523», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "establish minimum flight crew sufficient for safe operation considering factors", refs := [⟨UsLaw.Cfr.T14.«s29.1523», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.1523», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.1523», "c", some 2⟩], quote := "minimum flight crew must be established" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1523», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1523», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1523», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s29_1525 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1525»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1525», "", none⟩, rules := [{ kind := .effect, who := "rotorcraft", what := "approved kinds of operations are established by compliance and installed equipment", quote := "kinds of operations (such as VFR," }] }],
+    worded := [none] }
+
+noncomputable def c_s29_1527 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1527»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1527», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "establish maximum operating altitude limited by flight and equipment characteristics", quote := "maximum altitude up to which operation" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_1529 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1529»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1529», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "prepare Instructions for Continued Airworthiness acceptable to Administrator per appendix A", quote := "applicant must prepare Instructions for Continued" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_1541 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1541»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1541», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1541», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "provide markings and placards specified in §§ 29.1545 through 29.1565", refs := [⟨UsLaw.Cfr.T14.«s29.1545», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1565», "", none⟩], quote := "markings and placards specified in §§" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1541», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "provide additional markings and placards required for unusual characteristics", cond := ["rotorcraft has unusual characteristics"], quote := "additional information, instrument markings, and placards" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1541», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1541», "b/1", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "display each prescribed marking and placard conspicuously", refs := [⟨UsLaw.Cfr.T14.«s29.1541», "a", some 0⟩], quote := "displayed in a conspicuous place; and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1541», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "applicant", what := "make prescribed markings or placards easily erased, disfigured, or obscured", refs := [⟨UsLaw.Cfr.T14.«s29.1541», "a", some 0⟩], quote := "not be easily erased, disfigured, or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s29_1543 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1543»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1543», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1543», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "provide means to maintain correct glass alignment for cover markings", when := "markings are on cover glass", quote := "means to maintain the correct alignment" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1543», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "make each instrument arc and line wide and visible", quote := "wide enough, and located to be" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s29_1545 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1545»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1545», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "mark airspeed indicator per paragraph (b) at indicated airspeeds", refs := [⟨UsLaw.Cfr.T14.«s29.1545», "b", some 1⟩], quote := "airspeed indicator must be marked as" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1545», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1545», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1545», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "mark red line at VNE", scope := "rotorcraft other than helicopters", quote := "For rotorcraft other than helicopters, at" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1545», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "mark red line at VNE (power-on)", scope := "helicopters", quote := "For helicopters, at VNE (power-on)." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1545», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "mark red line at VNE (power-off) distinguishable from power-on", scope := "helicopters", quote := "red line at VNE (power-off)" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1545», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1545», "b/3", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "mark yellow range for caution range on airspeed indicator", quote := "caution range, a yellow range." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1545», "b/4", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "mark green or unmarked range for normal operating range", quote := "normal operating range, a green or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s29_1547 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1547»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1547», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "install placard on or near magnetic direction indicator", quote := "placard meeting the requirements of this" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1547», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "show instrument calibration in level flight with engines operating", quote := "placard must show the calibration of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1547», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "state on placard whether calibration used radio receivers on or off", quote := "state whether the calibration was made" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1547», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "give calibration readings in magnetic heading increments of 45 degrees maximum", quote := "terms of magnetic heading in not" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s29_1549 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1549»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1549», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1549», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "mark maximum and minimum safe operating limits with red line", quote := "safe operating limit must be marked" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1549», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "mark normal operating range as green or unmarked range", quote := "normal operating range must be marked" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1549», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "mark takeoff and precautionary range with yellow range or line", quote := "takeoff and precautionary range must be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1549», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "mark vibration-restricted engine or rotor ranges with red", quote := "restricted because of excessive vibration stresses" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1549», "e", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "mark OEI limit or operating range clearly differentiated from other markings", exc := ["30-second OEI limit"], refs := [⟨UsLaw.Cfr.T14.«s29.1549», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.1549», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.1549», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s29.1549», "d", some 3⟩], quote := "clearly differentiated from the markings of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s29_1551 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1551»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1551», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "mark oil quantity indicator with increments to indicate quantity readily", quote := "marked with enough increments to indicate" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_1553 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1553»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1553», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "mark red arc from zero to lowest level-flight reading", cond := ["unusable fuel exceeds 1 gallon or 5 percent capacity"], quote := "red arc must be marked on" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_1555 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1555»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1555», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "plainly mark cockpit control as to function and method of operation", exc := ["primary flight control", "function is obvious"], quote := "cockpit control, other than primary flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1555», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1555», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "mark fuel selector valve control to indicate tank and cross-feed positions", quote := "marked to indicate the position corresponding" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1555», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "mark required fuel tank use sequence on or adjacent to selector", cond := ["safe operation requires specific tank sequence"], quote := "sequence must be marked on, or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1555», "b/3", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "mark engine valve control to indicate corresponding engine controlled", scope := "multiengine rotorcraft", quote := "marked to indicate the position corresponding" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1555», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1555», "c/1", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "indicate usable fuel capacity at quantity indicator for selectorless systems", exc := ["accessible via other equipment and contained in RFM limitations"], refs := [⟨UsLaw.Cfr.T14.«s29.1555», "c/1/i", some 7⟩, ⟨UsLaw.Cfr.T14.«s29.1555», "c/1/ii", some 8⟩], quote := "indicated at the fuel quantity indicator" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1555», "c/1/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1555», "c/1/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1555», "c/2", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "indicate usable fuel capacity near selector control for systems with selectors", quote := "usable fuel capacity available at each" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1555», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1555», "d/1", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "mark essential visual position indicators to show unit position", quote := "marked so that each crewmember can" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1555», "d/2", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "make each emergency control red and mark its method of operation", quote := "emergency control must be red and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1555», "e", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "display maximum landing gear operating speed in clear pilot view", cond := ["rotorcraft incorporates retractable landing gear"], quote := "landing gear operating speed must be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s29_1557 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1557»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1557», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "placard baggage compartments and ballast locations stating loading limitations", quote := "placard stating any limitations on contents," }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1557», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "attach placard to seat structure stating seat weight limit under 170 lb", cond := ["seat maximum allowable weight is under 170 pounds"], quote := "placard stating the lesser weight must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1557», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1557», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1557», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "mark fuel filler openings at or near cover with word fuel", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1557», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "mark minimum fuel grade at or near fuel filler cover", scope := "reciprocating engine powered rotorcraft", quote := "minimum fuel grade;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1557», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "mark permissible fuel designations at or near fuel filler cover", scope := "turbine-engine-powered rotorcraft", quote := "permissible fuel designations, except that if" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1557», "c/1/iv", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "mark maximum fueling supply pressure and defueling pressure", scope := "pressure fueling systems", quote := "maximum permissible fueling supply pressure and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1557», "c/2", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "mark oil filler openings at or near cover with word oil", quote := "marked at or near the filler cover with the word “oil”." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1557», "d", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "provide emergency exit markings differing in color with location and operation placards", refs := [⟨UsLaw.Cfr.T14.«s29.811», "f/2", some 13⟩], quote := "differ in color from the surrounding" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s29_1559 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1559»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1559», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "install placard in clear view of pilot specifying approved operations", quote := "placard in clear view of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_1561 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1561»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1561», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "plainly mark emergency safety equipment controls as to method of operation", quote := "plainly marked as to its method" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1561», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "mark each emergency equipment storage location", quote := "carries any fire extinguishing, signaling, or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1561», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "conspicuously mark emergency equipment stowage to identify contents and facilitate removal", quote := "identify the contents and facilitate removal" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1561», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "provide obviously marked operating instructions on each liferaft", quote := "obviously marked operating instructions." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1561», "e", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "mark approved survival equipment for identification and method of operation", quote := "marked for identification and method of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s29_1565 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1565»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1565», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "mark tail rotor disc to be conspicuous under daylight ground conditions", quote := "marked so that its disc is" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_1581 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1581»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1581», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1581», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish Rotorcraft Flight Manual containing information required by §§ 29.1583 through 29.1589", refs := [⟨UsLaw.Cfr.T14.«s29.1583», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1589», "", none⟩], quote := "Information required by §§ 29.1583 through" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1581», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include necessary safe operation information in Rotorcraft Flight Manual", quote := "Other information that is necessary for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1581», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish, verify, approve, and segregate appropriate manual parts", refs := [⟨UsLaw.Cfr.T14.«s29.1583», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1589», "", none⟩], quote := "furnished, verified, and approved, and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1581», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1581», "d", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "include table of contents if complexity indicates need", cond := ["complexity of the manual indicates need"], quote := "include a table of contents if" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s29_1583 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1583»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1583», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish airspeed and rotor limitation marking info and color explanations", quote := "marking of airspeed and rotor limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1583», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1583», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish limitations required by § 29.1521 in Rotorcraft Flight Manual", refs := [⟨UsLaw.Cfr.T14.«s29.1521», "", none⟩], quote := "Limitations required by § 29.1521." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1583», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish explanation of powerplant limitations when appropriate", quote := "Explanation of the limitations, when appropriate." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1583», "b/3", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish info to mark instruments required by §§ 29.1549 through 29.1553", refs := [⟨UsLaw.Cfr.T14.«s29.1549», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.1553», "", none⟩], quote := "marking the instruments required by §§" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1583», "c", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish weight and center of gravity limits and loading instructions", refs := [⟨UsLaw.Cfr.T14.«s29.25», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.27», "", none⟩], quote := "weight and center of gravity limits" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1583», "d", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish number and functions of minimum flight crew", cond := ["flight crew of more than one required"], refs := [⟨UsLaw.Cfr.T14.«s29.1523», "", none⟩], quote := "number and functions of the minimum" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1583», "e", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "list each approved kind of operation in Rotorcraft Flight Manual", quote := "kind of operation for which the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1583», "f", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish enough information to allow compliance with § 29.1517", refs := [⟨UsLaw.Cfr.T14.«s29.1517», "", none⟩], quote := "allow compliance with § 29.1517." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1583», "g", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish maximum allowable wind for safe operation near ground", scope := "Category A rotorcraft", quote := "maximum allowable wind for safe operation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1583», "h", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish altitude established under § 29.1527 and explanation of limiting factors", refs := [⟨UsLaw.Cfr.T14.«s29.1527», "", none⟩], quote := "altitude established under § 29.1527 and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1583», "h/i", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish maximum and minimum ambient temperature limitations", quote := "Maximum and minimum ambient temperature limitations" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s29_1585 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1585»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1585», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "provide normal and emergency operating procedures and failure procedures", quote := "normal and emergency procedures, and other" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1585», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "identify fuel system independence operating conditions and configuration instructions", scope := "multiengine rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.953», "", none⟩], quote := "fuel system independence prescribed in §" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1585», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish explanation and procedures for VNE (power-off) airspeed reduction", cond := ["VNE (power-off) established under § 29.1505(c)"], scope := "helicopters", refs := [⟨UsLaw.Cfr.T14.«s29.1505», "c", some 9⟩], quote := "procedures for reducing airspeed to not" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1585», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish procedures for disconnecting battery from charging source", cond := ["complying with § 29.1353(c)(6)(ii) or (iii)"], quote := "procedures for disconnecting the battery from" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1585», "e", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish info that remaining fuel cannot be used when zero indicated", cond := ["unusable fuel exceeds 5 percent capacity or 1 gallon"], quote := "fuel remaining in the fuel tank" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1585», "f", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish information on total usable fuel quantity for each tank", quote := "total quantity of usable fuel for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1585», "g", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide minimum sink and best glide airspeeds and rotor speeds", scope := "Category B rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.71», "", none⟩], quote := "airspeeds and corresponding rotor speeds for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s29_1587 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1587»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "", none⟩, rules := [{ kind := .permission, who := "applicant", what := "show performance exceeding operating limitations only for presentation clarity or options", quote := "Flight manual performance information which exceeds" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish takeoff indicated airspeeds and critical engine failure procedures", scope := "Category A rotorcraft", quote := "indicated airspeeds corresponding with those determined" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish airspeed calibrations", scope := "Category A rotorcraft", quote := "The airspeed calibrations;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish techniques, airspeeds, and rates of descent for autorotative landings", scope := "Category A rotorcraft", quote := "techniques, associated airspeeds, and rates" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish rejected takeoff and takeoff distances", scope := "Category A rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.61», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.62», "", none⟩], quote := "rejected takeoff distance determined under §" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish landing data determined under § 29.81 and § 29.85", scope := "Category A rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.81», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.85», "", none⟩], quote := "landing data determined under § 29.81" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "a/6/i", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish steady climb gradient from takeoff distance end to 200 feet", scope := "Category A rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.67», "a/1", some 1⟩], quote := "steady gradient of climb for each" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "a/6/ii", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish steady climb gradient between 200 and 1000 feet", scope := "Category A rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.67», "a/2", some 5⟩], quote := "steady gradient of climb for each" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "a/7", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish out-of-ground effect hover performance and 17-knot wind maximum weight", scope := "Category A rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.49», "", none⟩], quote := "Out-of-ground effect hover performance determined under" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "b/1", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish takeoff distance, climbout speed, and autorotative flight path", scope := "Category B rotorcraft", quote := "takeoff distance and the climbout speed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "b/2", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish steady climb rates, hovering ceiling, and corresponding airspeeds", scope := "Category B rotorcraft", quote := "steady rates of climb and in-ground-effect" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "b/3", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish landing distance, airspeed, surface type, and related conditions", scope := "Category B rotorcraft", quote := "landing distance, appropriate airspeed, and type" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "b/4", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish maximum safe wind for operation near ground", scope := "Category B rotorcraft", quote := "maximum safe wind for operation near" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "b/5", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish airspeed calibrations", scope := "Category B rotorcraft", quote := "The airspeed calibrations;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "b/6", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish height-velocity envelope", exc := ["rotorcraft incorporates envelope as operating limitation"], scope := "Category B rotorcraft", quote := "height-velocity envelope except for rotorcraft" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "b/7", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish autorotation glide distance as function of altitude", scope := "Category B rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.71», "", none⟩], quote := "Glide distance as a function of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "b/8", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish OGE hover performance and maximum safe wind", scope := "Category B rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.49», "", none⟩], quote := "Out-of-ground effect hover performance determined under" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1587», "b/9", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish additional performance data necessary for operating rules", scope := "Category B rotorcraft", quote := "Any additional performance data necessary for" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s29_1589 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.1589»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.1589», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "provide loading instructions for loading conditions yielding out-of-limit CG", refs := [⟨UsLaw.Cfr.T14.«s29.25», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.27», "", none⟩], quote := "loading instructions for each possible loading" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_161 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.161»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.161», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.161», "a", some 0⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "trim steady longitudinal, lateral, and collective forces to zero", refs := [⟨UsLaw.Cfr.T14.«s29.161», "", none⟩], quote := "trim any steady longitudinal, lateral, and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.161», "b", some 1⟩, rules := [{ kind := .prohibition, who := "rotorcraft", what := "introduce undesirable discontinuities in control force gradients", refs := [⟨UsLaw.Cfr.T14.«s29.161», "", none⟩], quote := "introduce any undesirable discontinuities in control" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s29_171 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.171»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.171», "", none⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "be flyable without undue fatigue throughout expected operational periods", quote := "flown, without undue pilot fatigue or" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_173 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.173»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.173», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "design longitudinal control requiring rearward motion for slower airspeed", quote := "longitudinal control must be designed so" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.173», "b", some 1⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "maintain positive slope of control position versus airspeed curve", refs := [⟨UsLaw.Cfr.T14.«s29.175», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.175», "b", some 6⟩, ⟨UsLaw.Cfr.T14.«s29.175», "c", some 12⟩, ⟨UsLaw.Cfr.T14.«s29.175», "d", some 18⟩], quote := "slope of the control position versus" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s29_175 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.175»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "show static longitudinal stability in climb condition", refs := [⟨UsLaw.Cfr.T14.«s29.175», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.175», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s29.175», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s29.175», "a/4", some 4⟩, ⟨UsLaw.Cfr.T14.«s29.175», "a/5", some 5⟩], quote := "Static longitudinal stability must be shown" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "b", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "show static longitudinal stability in cruise condition", refs := [⟨UsLaw.Cfr.T14.«s29.175», "b/1", some 7⟩, ⟨UsLaw.Cfr.T14.«s29.175», "b/2", some 8⟩, ⟨UsLaw.Cfr.T14.«s29.175», "b/3", some 9⟩, ⟨UsLaw.Cfr.T14.«s29.175», "b/4", some 10⟩, ⟨UsLaw.Cfr.T14.«s29.175», "b/5", some 11⟩], quote := "Static longitudinal stability must be shown" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "b/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "b/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "b/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "c", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "show static longitudinal stability at speeds from VNE-20 kt to VNE", refs := [⟨UsLaw.Cfr.T14.«s29.175», "c/1", some 13⟩, ⟨UsLaw.Cfr.T14.«s29.175», "c/2", some 14⟩, ⟨UsLaw.Cfr.T14.«s29.175», "c/3", some 15⟩, ⟨UsLaw.Cfr.T14.«s29.175», "c/4", some 16⟩, ⟨UsLaw.Cfr.T14.«s29.175», "c/5", some 17⟩], quote := "Static longitudinal stability must be shown" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "c/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "c/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "c/3", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "c/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "c/5", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "d", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "d/1", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "show static longitudinal stability around minimum rate of descent airspeed", refs := [⟨UsLaw.Cfr.T14.«s29.175», "d", some 18⟩, ⟨UsLaw.Cfr.T14.«s29.175», "d/1/i", some 20⟩, ⟨UsLaw.Cfr.T14.«s29.175», "d/1/ii", some 21⟩, ⟨UsLaw.Cfr.T14.«s29.175», "d/1/iii", some 22⟩, ⟨UsLaw.Cfr.T14.«s29.175», "d/1/iv", some 23⟩], quote := "Airspeeds from the minimum rate of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "d/1/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "d/1/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "d/1/iii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "d/1/iv", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "d/2", some 24⟩, rules := [{ kind := .duty, who := "applicant", what := "show static longitudinal stability around best angle-of-glide airspeed", refs := [⟨UsLaw.Cfr.T14.«s29.175», "d", some 18⟩, ⟨UsLaw.Cfr.T14.«s29.175», "d/2/i", some 25⟩, ⟨UsLaw.Cfr.T14.«s29.175», "d/2/ii", some 26⟩, ⟨UsLaw.Cfr.T14.«s29.175», "d/2/iii", some 27⟩, ⟨UsLaw.Cfr.T14.«s29.175», "d/2/iv", some 28⟩], quote := "Airspeeds from the best angle-of-glide airspeed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "d/2/i", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "d/2/ii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "d/2/iii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.175», "d/2/iv", some 28⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s29_177 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.177»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.177», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "ensure directional controls and sideslip angles operate in pedal direction", refs := [⟨UsLaw.Cfr.T14.«s29.177», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.177», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s29.177», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s29.177», "a/4", some 4⟩, ⟨UsLaw.Cfr.T14.«s29.175», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.175», "b", some 6⟩, ⟨UsLaw.Cfr.T14.«s29.175», "c", some 12⟩, ⟨UsLaw.Cfr.T14.«s29.175», "d", some 18⟩], quote := "directional controls must operate in such" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.177», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.177», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.177», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.177», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.177», "b", some 5⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "provide sufficient cues alerting pilot when approaching sideslip limits", quote := "Sufficient cues must accompany the sideslip" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.177», "c", some 6⟩, rules := [{ kind := .permission, who := "rotorcraft", what := "have negative slope around trim if heading maintained without skill", refs := [⟨UsLaw.Cfr.T14.«s29.177», "a", some 0⟩], quote := "curve may have a negative slope" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s29_181 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.181»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.181», "", none⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "positively damp short-period oscillations from VY to VNE", scope := "Category A rotorcraft", quote := "short-period oscillation occurring at any speed" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_2 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.2», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "show each seat has safety belt and shoulder harness", when := "manufactured after September 16, 1992", refs := [⟨UsLaw.Cfr.T14.«s29.2», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.2», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.2», "c", some 2⟩], quote := "each applicant must show that each" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.2», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "provide combined safety belt and harness with single-point release and securing means", quote := "occupant's seat must have a combined" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.2», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "protect occupant from serious head injury with belt and shoulder harness", quote := "protected from serious head injury by" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.2», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "meet static and dynamic strength requirements for belt and harness", cond := ["applicable under type certification basis"], quote := "must meet the static and dynamic" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.2», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.2», "d/1", some 4⟩, rules := [{ kind := .definition, who := "date of manufacture", what := "date inspection acceptance records reflect rotorcraft is complete and meets design", quote := "date the inspection acceptance records, or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.2», "d/2", some 5⟩, rules := [{ kind := .definition, who := "date of manufacture", what := "date foreign authority certifies rotorcraft complete and issues standard airworthiness certificate", quote := "date that the foreign civil airworthiness" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s29_21 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.21», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "meet each subpart requirement at each appropriate weight and cg combination", quote := "Each requirement of this subpart must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.21», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "show compliance by tests or equally accurate calculations", quote := "By tests upon a rotorcraft of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.21», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "show compliance by systematic investigation if inference is not reasonable", quote := "By systematic investigation of each required" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s29_231 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.231»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.231», "", none⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "have satisfactory ground and water handling characteristics", quote := "satisfactory ground and water handling characteristics" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_235 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.235»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.235», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "design rotorcraft to withstand roughest expected ground taxiing loads", quote := "designed to withstand the loads that" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_239 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.239»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.239», "", none⟩, rules := [{ kind := .prohibition, who := "rotorcraft", what := "obscure pilot vision or damage parts with spray", cond := ["certification for water operation requested"], quote := "no spray characteristics during taxiing, takeoff" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_241 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.241»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.241», "", none⟩, rules := [{ kind := .prohibition, who := "rotorcraft", what := "exhibit dangerous tendency to oscillate on ground with rotor turning", quote := "dangerous tendency to oscillate on the" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_25 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.25», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.25», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "establish maximum weight not exceeding highest weight selected", quote := "highest weight selected by the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.25», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "establish maximum weight not exceeding design maximum weight", quote := "design maximum weight (the highest weight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.25», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "establish maximum weight not exceeding highest flight requirement compliance weight", quote := "highest weight at which compliance with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.25», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "state ground operating envelopes in Limitations section of Rotorcraft Flight Manual", scope := "Category B rotorcraft with <=9 passenger seats", refs := [⟨UsLaw.Cfr.T14.«s29.143», "c", some 14⟩], quote := "operating envelopes must be stated in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.25», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.25», "b/1", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "establish minimum weight not less than lowest weight selected", quote := "lowest weight selected by the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.25», "b/2", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "establish minimum weight not less than design minimum weight", quote := "design minimum weight (the lowest weight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.25», "b/3", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "establish minimum weight not less than lowest flight requirement compliance weight", quote := "lowest weight at which compliance with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.25», "c", some 9⟩, rules := [{ kind := .permission, who := "applicant", what := "establish total weight with jettisonable external load exceeding maximum weight", cond := ["c/1", "c/2", "c/3", "c/4", "c/5"], refs := [⟨UsLaw.Cfr.T14.«s29.25», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.25», "c/1", some 10⟩, ⟨UsLaw.Cfr.T14.«s29.25», "c/2", some 11⟩, ⟨UsLaw.Cfr.T14.«s29.25», "c/3", some 12⟩, ⟨UsLaw.Cfr.T14.«s29.25», "c/4", some 13⟩, ⟨UsLaw.Cfr.T14.«s29.25», "c/5", some 14⟩], quote := "total weight for the rotorcraft with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.25», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.25», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.25», "c/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.25», "c/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.25», "c/5", some 14⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s29_251 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.251»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.251», "", none⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "be free from excessive vibration under appropriate speed and power", quote := "free from excessive vibration under each" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_27 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.27», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "establish extreme forward, aft, and critical lateral center of gravity limits", refs := [⟨UsLaw.Cfr.T14.«s29.25», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.27», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.27», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.27», "c", some 2⟩], quote := "centers of gravity must be established" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.27», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.27», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.27», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s29_29 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.29», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "determine empty weight and center of gravity without crew and payload", quote := "empty weight and corresponding center of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.29», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "weigh empty rotorcraft with fixed ballast", quote := "Fixed ballast" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.29», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "weigh empty rotorcraft with unusable fuel", quote := "Unusable fuel; and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.29», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.29», "a/3/i", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "weigh empty rotorcraft with oil", quote := "Oil" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.29», "a/3/ii", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "weigh empty rotorcraft with hydraulic fluid", quote := "Hydraulic fluid; and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.29», "a/3/iii", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "weigh empty rotorcraft with required operational fluids", exc := ["water intended for engine injection"], quote := "Other fluids required for normal operation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.29», "b", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "determine empty weight under well-defined and easily repeated condition", quote := "condition of the rotorcraft at the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s29_301 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.301», "a", some 0⟩, rules := [{ kind := .effect, who := "prescribed loads", what := "deemed limit loads unless otherwise provided", quote := "prescribed loads are limit loads" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.301», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "balance air, ground, water loads with inertia loads in equilibrium", quote := "specified air, ground, and water loads" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.301», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "account for load redistribution caused by structural deflections", quote := "redistribution must be taken into account" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s29_303 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.303», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "use factor of safety of 1.5 unless provided otherwise", amt := "1.5", quote := "factor of safety of 1.5 must" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_305 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.305»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.305», "a", some 0⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "support limit loads without detrimental or permanent deformation", quote := "support limit loads without detrimental or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.305», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate structure supports ultimate loads without failure", refs := [⟨UsLaw.Cfr.T14.«s29.305», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s29.305», "b/2", some 3⟩], quote := "structure must be able to support" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.305», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.305», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s29_307 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.307»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.307», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "prove compliance with strength and deformation requirements for critical loadings", quote := "Compliance with the strength and deformation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.307», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include specified dynamic, limit, operation, stress, and drop tests", refs := [⟨UsLaw.Cfr.T14.«s29.307», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s29.307», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s29.307», "b/3", some 4⟩, ⟨UsLaw.Cfr.T14.«s29.307», "b/4", some 5⟩, ⟨UsLaw.Cfr.T14.«s29.307», "b/5", some 6⟩, ⟨UsLaw.Cfr.T14.«s29.307», "b/6", some 7⟩], quote := "Proof of compliance with the strength" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.307», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.307», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.307», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.307», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.307», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.307», "b/6", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s29_309 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.309»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.309», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.309», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "establish design maximum and minimum weights", refs := [⟨UsLaw.Cfr.T14.«s29.309», "", none⟩], quote := "design maximum and design minimum weights" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.309», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "establish main rotor rpm ranges for power on and off", refs := [⟨UsLaw.Cfr.T14.«s29.309», "", none⟩], quote := "main rotor r.p.m. ranges, power" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.309», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "establish maximum forward speeds for established main rotor rpm ranges", refs := [⟨UsLaw.Cfr.T14.«s29.309», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.309», "b", some 1⟩], quote := "maximum forward speeds for each main" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.309», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "establish maximum rearward and sideward flight speeds", refs := [⟨UsLaw.Cfr.T14.«s29.309», "", none⟩], quote := "maximum rearward and sideward flight speeds" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.309», "e", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "establish center of gravity limits corresponding to speed and rpm limits", refs := [⟨UsLaw.Cfr.T14.«s29.309», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.309», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.309», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s29.309», "d", some 3⟩], quote := "center of gravity limits corresponding to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.309», "f", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "establish rotational speed ratios between powerplant and rotating components", refs := [⟨UsLaw.Cfr.T14.«s29.309», "", none⟩], quote := "rotational speed ratios between each powerplant" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.309», "g", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "establish positive and negative limit maneuvering load factors", refs := [⟨UsLaw.Cfr.T14.«s29.309», "", none⟩], quote := "positive and negative limit maneuvering load" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s29_31 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.31», "", none⟩, rules := [{ kind := .permission, who := "applicant", what := "use removable ballast to show flight requirement compliance", quote := "Removable ballast may be used in" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_321 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.321»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.321», "a", some 0⟩, rules := [{ kind := .effect, who := "flight load factor", what := "acts normal to longitudinal axis and opposite inertia load factor", quote := "flight load factor must be assumed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.321», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.321», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "show compliance from design minimum to design maximum weight", refs := [⟨UsLaw.Cfr.T14.«s29.321», "b", some 1⟩], quote := "design minimum weight to the design" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.321», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "show compliance with practical disposable load distributions", refs := [⟨UsLaw.Cfr.T14.«s29.321», "b", some 1⟩], quote := "practical distribution of disposable load within" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s29_33 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "establish main rotor speed limits for power-on and power-off maneuvers", quote := "range of main rotor speeds must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "establish power-on main rotor speed limits with adequate margin", quote := "With power on, provides adequate margin" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "establish power-off main rotor speed limits allowing autorotative maneuvers", quote := "With power off, allows each appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "show power-on main rotor speeds substantially below minimum will not occur", exc := ["rotorcraft required to have low speed warning"], refs := [⟨UsLaw.Cfr.T14.«s29.33», "e", some 11⟩, ⟨UsLaw.Cfr.T14.«s29.33», "b/1", some 4⟩, ⟨UsLaw.Cfr.T14.«s29.33», "b/2", some 5⟩, ⟨UsLaw.Cfr.T14.«s29.33», "b/3", some 6⟩], quote := "must be shown, with power on" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "c", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "show power-off low pitch limit provides sufficient speed and prevents overspeed", quote := "must be shown, with power off" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "d", some 10⟩, rules := [{ kind := .permission, who := "applicant", what := "provide additional emergency pitch if high pitch stop cannot be exceeded inadvertently", refs := [⟨UsLaw.Cfr.T14.«s29.33», "b/1", some 4⟩], quote := "additional pitch may be made available" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "e", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "provide main rotor low speed warning meeting specified requirements", scope := "single engine or non-auto-power multiengine helicopters", refs := [⟨UsLaw.Cfr.T14.«s29.33», "e/1", some 12⟩, ⟨UsLaw.Cfr.T14.«s29.33», "e/2", some 13⟩, ⟨UsLaw.Cfr.T14.«s29.33», "e/3", some 14⟩, ⟨UsLaw.Cfr.T14.«s29.33», "e/4", some 15⟩], quote := "there must be a main rotor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "e/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "e/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "e/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.33», "e/4", some 15⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s29_337 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.337»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.337», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.337», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "design rotorcraft for maneuvering load factor from +3.5 to -1.0", amt := "+3.5 to -1.0", refs := [⟨UsLaw.Cfr.T14.«s29.337», "", none⟩], quote := "positive limit of 3.5 to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.337», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "design rotorcraft for alternate load factors if exceedance extremely remote", amt := ">= +2.0 and >= -0.5", refs := [⟨UsLaw.Cfr.T14.«s29.337», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.337», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s29.337», "b/2", some 3⟩], quote := "positive limit maneuvering load factor not" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.337», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.337», "b/2", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s29_339 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.339»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.339», "", none⟩, rules := [{ kind := .effect, who := "resultant maneuvering loads", what := "assumed to act at rotor hubs and auxiliary lifting surfaces", quote := "loads resulting from the application of" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_341 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.341»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.341», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "design rotorcraft to withstand 30 fps vertical and horizontal gusts", amt := "30 feet per second", quote := "vertical and horizontal gusts of 30" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_351 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.351»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.351», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.351», "a/1", some 1⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "be designed for loads from specified maneuvers with unbalanced moments reacted rationally", refs := [⟨UsLaw.Cfr.T14.«s29.351», "b", some 3⟩, ⟨UsLaw.Cfr.T14.«s29.351», "c", some 7⟩], quote := "Each rotorcraft must be designed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.351», "a/2", some 2⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "be designed for loads from specified maneuvers with maximum main rotor speed", refs := [⟨UsLaw.Cfr.T14.«s29.351», "b", some 3⟩, ⟨UsLaw.Cfr.T14.«s29.351», "c", some 7⟩], quote := "Maximum main rotor speed." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.351», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.351», "b/1", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "displace cockpit directional control suddenly to maximum deflection under specified conditions", when := "speeds zero up to 0.6 VNE", refs := [⟨UsLaw.Cfr.T14.«s29.397», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.351», "a", some 0⟩], quote := "Displace the cockpit directional control suddenly" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.351», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "attain resulting sideslip angle or 90 degrees, whichever is less", when := "speeds zero up to 0.6 VNE", refs := [⟨UsLaw.Cfr.T14.«s29.351», "a", some 0⟩], quote := "Attain a resulting sideslip angle" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.351», "b/3", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "return directional control suddenly to neutral", when := "speeds zero up to 0.6 VNE", refs := [⟨UsLaw.Cfr.T14.«s29.351», "a", some 0⟩], quote := "Return the directional control suddenly to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.351», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.351», "c/1", some 8⟩, rules := [{ kind := .procedure, who := "applicant", what := "displace cockpit directional control suddenly to maximum deflection under specified conditions", when := "speeds 0.6 VNE up to lesser of VNE or VH", refs := [⟨UsLaw.Cfr.T14.«s29.397», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.351», "a", some 0⟩], quote := "Displace the cockpit directional control suddenly" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.351», "c/2", some 9⟩, rules := [{ kind := .procedure, who := "applicant", what := "attain resulting sideslip angle or 15 degrees, whichever is less", when := "at lesser of VNE or VH", refs := [⟨UsLaw.Cfr.T14.«s29.351», "a", some 0⟩], quote := "Attain a resulting sideslip angle or 15°" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.351», "c/3", some 10⟩, rules := [{ kind := .procedure, who := "applicant", what := "vary sideslip angles of paragraphs (b)(2) and (c)(2) directly with speed", refs := [⟨UsLaw.Cfr.T14.«s29.351», "b/2", some 5⟩, ⟨UsLaw.Cfr.T14.«s29.351», "c/2", some 9⟩], quote := "Vary the sideslip angles of paragraphs" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.351», "c/4", some 11⟩, rules := [{ kind := .procedure, who := "applicant", what := "return directional control suddenly to neutral", when := "speeds 0.6 VNE up to lesser of VNE or VH", refs := [⟨UsLaw.Cfr.T14.«s29.351», "a", some 0⟩], quote := "Return the directional control suddenly to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s29_361 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.361»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.361», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.361», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.361», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "design limit engine torque not less than mean continuous torque times 1.25", cond := ["turbine engines"], quote := "The mean torque for maximum continuous" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.361», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "design limit engine torque not less than torque required by § 29.923", cond := ["turbine engines"], refs := [⟨UsLaw.Cfr.T14.«s29.923», "", none⟩], quote := "The torque required by § 29.923;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.361», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "design limit engine torque not less than torque required by § 29.927", cond := ["turbine engines"], refs := [⟨UsLaw.Cfr.T14.«s29.927», "", none⟩], quote := "The torque required by § 29.927;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.361», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "design limit engine torque not less than torque from sudden engine stoppage", cond := ["turbine engines"], quote := "The torque imposed by sudden engine" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.361», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.361», "b/1", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "design limit torque not less than continuous mean torque times 1.33", cond := ["reciprocating engines with five or more cylinders"], quote := "1.33, for engines with five or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.361», "b/2", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "design limit torque not less than continuous mean torque times cylinder-factor", cond := ["reciprocating engines with 4, 3, or 2 cylinders"], quote := "Two, three, and four, for engines" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s29_391 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.391»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.391», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "ensure auxiliary rotors, stabilizing/control surfaces, and control systems meet specified requirements", refs := [⟨UsLaw.Cfr.T14.«s29.395», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.397», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.399», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.411», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.427», "", none⟩], quote := "Each auxiliary rotor, each fixed or movable" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_395 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.395»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.395», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.395», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "provide reaction to § 29.397 loads by control stops only", refs := [⟨UsLaw.Cfr.T14.«s29.397», "", none⟩], quote := "The control stops only;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.395», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "provide reaction to § 29.397 loads by control locks only", refs := [⟨UsLaw.Cfr.T14.«s29.397», "", none⟩], quote := "The control locks only;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.395», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "provide reaction to § 29.397 loads by irreversible mechanism only", refs := [⟨UsLaw.Cfr.T14.«s29.397», "", none⟩], quote := "The irreversible mechanism only (with the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.395», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "provide reaction to § 29.397 loads by control system rotor blade horn attachment", refs := [⟨UsLaw.Cfr.T14.«s29.397», "", none⟩], quote := "The attachment of the control system" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.395», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "provide reaction to § 29.397 loads by control system control surface horn attachment", refs := [⟨UsLaw.Cfr.T14.«s29.397», "", none⟩], quote := "The attachment of the control system" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.395», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.395», "b/1", some 7⟩, rules := [{ kind := .duty, who := "primary control system", what := "withstand loads resulting from limit pilot forces prescribed in § 29.397", refs := [⟨UsLaw.Cfr.T14.«s29.397», "", none⟩], quote := "The system must withstand loads resulting" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.395», "b/2", some 8⟩, rules := [{ kind := .duty, who := "primary control system", what := "withstand limit pilot forces in conjunction with power device outputs", cond := ["power-operated actuator or power boost controls used"], refs := [⟨UsLaw.Cfr.T14.«s29.397», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.395», "b/3", some 9⟩], quote := "Notwithstanding paragraph (b)(3) of this section," }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.395», "b/3", some 9⟩, rules := [{ kind := .duty, who := "primary control system", what := "withstand maximum normal operation loads if unable to react limit pilot forces", refs := [⟨UsLaw.Cfr.T14.«s29.397», "", none⟩], quote := "If the system design or the normal" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.395», "b/4", some 10⟩, rules := [{ kind := .duty, who := "primary control system", what := "withstand limit pilot forces specified in § 29.397 without yielding", cond := ["operational loads exceeded by jamming, gusts, inertia, or friction"], refs := [⟨UsLaw.Cfr.T14.«s29.397», "", none⟩], quote := "If operational loads may be exceeded through" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s29_397 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.397»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.397», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.397», "a/1", some 1⟩, rules := [{ kind := .effect, who := "foot controls", what := "limit pilot force is 130 pounds", exc := ["specified operating controls in paragraph (b) apply"], amt := "130 pounds", refs := [⟨UsLaw.Cfr.T14.«s29.397», "b", some 3⟩], quote := "For foot controls, 130 pounds." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.397», "a/2", some 2⟩, rules := [{ kind := .effect, who := "stick controls", what := "limit pilot force is 100 pounds fore-aft, 67 pounds laterally", exc := ["specified operating controls in paragraph (b) apply"], amt := "100 pounds fore-aft, 67 pounds lateral", refs := [⟨UsLaw.Cfr.T14.«s29.397», "b", some 3⟩], quote := "For stick controls, 100 pounds fore" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.397», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.397», "b/1", some 4⟩, rules := [{ kind := .effect, who := "crank, wheel, and lever controls", what := "limit force is (1+R)/3 * 50 pounds, bounded by 50-100/130 pounds", cond := ["flap, tab, stabilizer, rotor brake, or landing gear controls"], refs := [⟨UsLaw.Cfr.T14.«s29.397», "a", some 0⟩], quote := "Crank wheel, and lever controls, [1" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.397», "b/2", some 5⟩, rules := [{ kind := .effect, who := "twist controls", what := "limit torque is 80R inch-pounds", cond := ["flap, tab, stabilizer, rotor brake, or landing gear controls"], amt := "80R in-lb", refs := [⟨UsLaw.Cfr.T14.«s29.397», "a", some 0⟩], quote := "Twist controls, 80R inch-pounds." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s29_399 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.399»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.399», "", none⟩, rules := [{ kind := .duty, who := "dual primary flight control system", what := "withstand loads from at least 0.75 times § 29.395 pilot forces", refs := [⟨UsLaw.Cfr.T14.«s29.399», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.399», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.395», "", none⟩], quote := "Each dual primary flight control system must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.399», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.399», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s29_411 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.411»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.411», "a", some 0⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "make tail rotor contact with landing surface impossible during normal landing", quote := "It must be impossible for the tail" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.411», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.411», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "establish suitable design loads for tail rotor guard", cond := ["tail rotor guard required to show paragraph (a) compliance"], refs := [⟨UsLaw.Cfr.T14.«s29.411», "a", some 0⟩], quote := "Suitable design loads must be established for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.411», "b/2", some 3⟩, rules := [{ kind := .duty, who := "tail rotor guard", what := "withstand established design loads", cond := ["tail rotor guard required to show paragraph (a) compliance"], refs := [⟨UsLaw.Cfr.T14.«s29.411», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s29.411», "b/1", some 2⟩], quote := "The guard and its supporting structure must" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s29_427 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.427»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.427», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "design horizontal tail surfaces and supporting structure for unsymmetrical loads", quote := "Horizontal tail surfaces and their supporting structure" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.427», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.427», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "apply 100 percent maximum loading on one side and zero on other", cond := ["rational data absent"], amt := "100%", refs := [⟨UsLaw.Cfr.T14.«s29.427», "a", some 0⟩], quote := "One hundred percent of the maximum loading" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.427», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "apply 50 percent maximum loading on each side in opposite directions", cond := ["rational data absent"], amt := "50%", refs := [⟨UsLaw.Cfr.T14.«s29.427», "a", some 0⟩], quote := "Fifty percent of the maximum loading from" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.427», "c", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "design vertical tail surfaces and supporting structure for combined loads", cond := ["horizontal tail surfaces supported by vertical tail surfaces"], refs := [⟨UsLaw.Cfr.T14.«s29.427», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s29.427», "b/2", some 3⟩], quote := "For empennage arrangements where the horizontal" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s29_45 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.45», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "determine performance with normal piloting skill and without exceptionally favorable conditions", quote := "performance prescribed in this subpart must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.45», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.45», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.45», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "show performance compliance for still air at sea level and atmospheric variables", quote := "Compliance with the performance requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.45», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.45», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.45», "c", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "determine available power from approved engine power less installation and accessory losses", quote := "available power must correspond to engine" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.45», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.45», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.45», "d", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "base reciprocating engine rotorcraft performance on 80 percent relative humidity", scope := "reciprocating engine-powered rotorcraft", quote := "must be based on a relative" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.45», "e", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "base turbine engine rotorcraft performance on specified variable relative humidity", scope := "turbine engine-powered rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s29.45», "e/1", some 11⟩, ⟨UsLaw.Cfr.T14.«s29.45», "e/2", some 12⟩], quote := "performance, as affected by engine power," }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.45», "e/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.45», "e/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.45», "f", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "provide pilot means to determine pre-takeoff engine power capability", scope := "turbine-engine-powered rotorcraft", quote := "means must be provided to permit" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s29_471 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.471»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.471», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.471», "a/1", some 1⟩, rules := [{ kind := .effect, who := "limit ground loads", what := "treated as external loads occurring if rotorcraft acted as rigid body", quote := "The limit ground loads obtained in the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.471», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "place external ground loads in equilibrium with linear and angular inertia loads", quote := "In each specified landing condition, the external" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.471», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "select critical centers of gravity yielding maximum design loads in gear elements", quote := "The critical centers of gravity within the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s29_473 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.473»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.473», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "use design maximum weight not less than maximum weight and bound lift", amt := "<= 2/3 design max weight", quote := "For specified landing conditions, a design maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.473», "b", some 1⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "be designed for limit load factor not less than § 29.725 factor", exc := ["otherwise prescribed"], refs := [⟨UsLaw.Cfr.T14.«s29.725», "", none⟩], quote := "Unless otherwise prescribed, for each specified landing" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.473», "c", some 2⟩, rules := [{ kind := .prohibition, who := "triggering or actuating devices", what := "not fail under energy absorption test loads without applying § 29.303 factor", refs := [⟨UsLaw.Cfr.T14.«s29.303», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.725», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.727», "", none⟩], quote := "Triggering or actuating devices for additional or" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s29_475 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.475»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.475», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "assume tires in static position and shock absorbers in most critical position", exc := ["otherwise prescribed"], quote := "Unless otherwise prescribed, for each specified landing" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_477 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.477»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.477», "", none⟩, rules := [{ kind := .effect, who := "specified sections", what := "apply to landing gear with two aft wheels and forward wheels", refs := [⟨UsLaw.Cfr.T14.«s29.235», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.479», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.481», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.483», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.485», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.493», "", none⟩], quote := "Sections 29.235, 29.479 through 29.485, and" }] }],
+    worded := [none] }
+
+noncomputable def c_s29_479 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.479»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.479», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.479», "a/1", some 1⟩, rules := [{ kind := .effect, who := "rotorcraft", what := "assumed in attitude where each wheel contacts ground simultaneously", refs := [⟨UsLaw.Cfr.T14.«s29.479», "b", some 3⟩], quote := "An attitude in which each wheel contacts" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.479», "a/2", some 2⟩, rules := [{ kind := .effect, who := "rotorcraft", what := "assumed in attitude where aft wheels contact and forward wheels clear", refs := [⟨UsLaw.Cfr.T14.«s29.479», "b", some 3⟩], quote := "An attitude in which the aft wheels" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.479», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.479», "b/1", some 4⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "be designed for vertical loads applied under § 29.471", refs := [⟨UsLaw.Cfr.T14.«s29.471», "", none⟩], quote := "Vertical loads applied under § 29.471." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.479», "b/2", some 5⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "be designed for combined vertical and drag loads at each wheel", amt := ">= 25% vertical load", refs := [⟨UsLaw.Cfr.T14.«s29.479», "b/1", some 4⟩], quote := "The loads resulting from a combination of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.479», "b/3", some 6⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "be designed for peak drag vertical load combined with spin-up drag", refs := [⟨UsLaw.Cfr.T14.«s29.479», "b/3/i", some 7⟩, ⟨UsLaw.Cfr.T14.«s29.479», "b/3/ii", some 8⟩], quote := "The vertical load at the instant of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.479», "b/3/i", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "design for autorotation ground speed spin-up loads", amt := "at least 75 percent", quote := "The ground speed for determination of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.479», "b/3/ii", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "apply paragraph (b) loading to landing gear and structure", refs := [⟨UsLaw.Cfr.T14.«s29.479», "b", some 3⟩], quote := "The loading conditions of paragraph (b)" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.479», "b/4", some 9⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "distribute forward wheel loads in 40:60 ratio", cond := ["two wheels forward"], refs := [⟨UsLaw.Cfr.T14.«s29.479», "b/1", some 4⟩, ⟨UsLaw.Cfr.T14.«s29.479», "b/2", some 5⟩], quote := "If there are two wheels forward, a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.479», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.479», "c/1", some 11⟩, rules := [{ kind := .effect, who := "pitching moments", what := "assumed resisted by forward landing gear for attitude in paragraph (a)(1)", refs := [⟨UsLaw.Cfr.T14.«s29.479», "a/1", some 1⟩], quote := "In the case of the attitude in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.479», "c/2", some 12⟩, rules := [{ kind := .effect, who := "angular inertia forces", what := "assumed to resist pitching moments for attitude in paragraph (a)(2)", refs := [⟨UsLaw.Cfr.T14.«s29.479», "a/2", some 2⟩], quote := "In the case of the attitude in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s29_481 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.481»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.481», "a", some 0⟩, rules := [{ kind := .effect, who := "rotorcraft", what := "assumed in maximum nose-up attitude allowing ground clearance", quote := "The rotorcraft is assumed to be in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.481», "b", some 1⟩, rules := [{ kind := .effect, who := "ground loads", what := "assumed to act perpendicular to ground in tail-down attitude", refs := [⟨UsLaw.Cfr.T14.«s29.481», "a", some 0⟩], quote := "In this attitude, ground loads are assumed" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s29_483 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.483»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.483», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.483», "a", some 0⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "withstand vertical load equal to that obtained under § 29.479(b)(1)", refs := [⟨UsLaw.Cfr.T14.«s29.479», "b/1", some 4⟩], quote := "The vertical load must be the same" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.483», "b", some 1⟩, rules := [{ kind := .effect, who := "rotorcraft inertia", what := "react unbalanced external loads in one-wheel landing condition", quote := "The unbalanced external loads must be reacted" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s29_485 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.485»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.485», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.485», "a/1", some 1⟩, rules := [{ kind := .effect, who := "rotorcraft", what := "assumed in level landing attitude with side loads and half-maximum reactions", refs := [⟨UsLaw.Cfr.T14.«s29.479», "b/1", some 4⟩], quote := "Side loads combined with one-half of the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.485», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.485», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "rotorcraft", what := "paragraph (a)(1) loads applied at ground contact point", refs := [⟨UsLaw.Cfr.T14.«s29.485», "a/1", some 1⟩], quote := "At the ground contact point; or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.485», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "rotorcraft", what := "paragraph (a)(1) loads applied at center of axle for full-swiveling gear", cond := ["full-swiveling gear"], refs := [⟨UsLaw.Cfr.T14.«s29.485», "a/1", some 1⟩], quote := "For full-swiveling gear, at the center" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.485», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.485», "b/1", some 6⟩, rules := [{ kind := .duty, who := "rotorcraft", what := "withstand specified asymmetric side loads combined with vertical loads", when := "only aft wheels contact ground", refs := [⟨UsLaw.Cfr.T14.«s29.485», "a", some 0⟩], quote := "When only the aft wheels contact the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.485», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.485», "b/2/i", some 8⟩, rules := [{ kind := .duty, who := "aft wheels", what := "withstand side loads specified in paragraph (b)(1)", when := "wheels contact ground simultaneously", refs := [⟨UsLaw.Cfr.T14.«s29.485», "b/1", some 6⟩], quote := "For the aft wheels, the side loads" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.485», "b/2/ii", some 9⟩, rules := [{ kind := .duty, who := "forward wheels", what := "withstand 0.8 vertical reaction side load with vertical load", when := "wheels contact ground simultaneously", refs := [⟨UsLaw.Cfr.T14.«s29.485», "a", some 0⟩], quote := "For the forward wheels, a side load" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s29_49 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.49»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.49», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "determine hovering performance over scheduled weight, altitude, and temperature ranges", scope := "Category A helicopters", refs := [⟨UsLaw.Cfr.T14.«s29.49», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.49», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s29.49», "a/3", some 3⟩], quote := "hovering performance must be determined over" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.49», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.49», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.49», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.49», "b", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "determine hovering performance over requested ranges in ground effect", scope := "Category B helicopters", refs := [⟨UsLaw.Cfr.T14.«s29.49», "b/1", some 5⟩, ⟨UsLaw.Cfr.T14.«s29.49», "b/2", some 6⟩, ⟨UsLaw.Cfr.T14.«s29.49», "b/3", some 7⟩], quote := "hovering performance must be determined over the ranges of weight, altitude, and temperature for which certification is requested, with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.49», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.49», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.49», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.49», "c", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "determine out-of-ground effect hovering performance with takeoff power", scope := "all helicopters", quote := "out-of-ground effect hovering performance must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.49», "d", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "determine steady rate of climb at minimum operating speed", scope := "rotorcraft other than helicopters", refs := [⟨UsLaw.Cfr.T14.«s29.49», "d/1", some 10⟩, ⟨UsLaw.Cfr.T14.«s29.49», "d/2", some 11⟩], quote := "steady rate of climb at the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.49», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.49», "d/2", some 11⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s29_493 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.493»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.493», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.493», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.493», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "base limit vertical load on load factor of at least 1.33", when := "attitude specified in § 29.479(a)(1)", amt := ">= 1.33", refs := [⟨UsLaw.Cfr.T14.«s29.479», "a/1", some 1⟩], quote := "1.33, for the attitude specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.493», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "base limit vertical load on load factor of at least 1.0", when := "attitude specified in § 29.479(a)(2)", amt := ">= 1.0", refs := [⟨UsLaw.Cfr.T14.«s29.479», "a/2", some 2⟩], quote := "1.0, for the attitude specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.493», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.493», "b/1", some 4⟩, rules := [{ kind := .duty, who := "rotorcraft structure", what := "withstand braked roll drag load based on friction coefficient of 0.8", amt := "vertical load * 0.8", refs := [⟨UsLaw.Cfr.T14.«s29.493», "b/2", some 5⟩], quote := "The vertical load multiplied by a coefficient" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.493», "b/2", some 5⟩, rules := [{ kind := .duty, who := "rotorcraft structure", what := "withstand braked roll drag load based on limiting brake torque", refs := [⟨UsLaw.Cfr.T14.«s29.493», "b/1", some 4⟩], quote := "The maximum value based on limiting brake" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s29_497 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.497»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "a", some 0⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "be designed for loading conditions prescribed in this section", quote := "Rotorcraft with landing gear with two wheels" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "b/1", some 2⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "apply vertical loads under §§ 29.471 through 29.475", when := "level landing with forward wheels contacting only", refs := [⟨UsLaw.Cfr.T14.«s29.471», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.473», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.475», "", none⟩], quote := "The vertical loads must be applied under" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "b/2", some 3⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "combine vertical load at axle with drag load >= 25 percent", when := "level landing with forward wheels contacting only", amt := ">= 25% vertical load", refs := [⟨UsLaw.Cfr.T14.«s29.497», "b/1", some 2⟩], quote := "The vertical load at each axle must" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "b/3", some 4⟩, rules := [{ kind := .effect, who := "angular inertia forces", what := "resist unbalanced pitching moments", when := "level landing with forward wheels contacting only", quote := "Unbalanced pitching moments are assumed to be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "c", some 5⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "design for paragraph (b) loading conditions", when := "level landing with all wheels contacting simultaneously", refs := [⟨UsLaw.Cfr.T14.«s29.497», "b", some 1⟩], quote := "In this attitude, the rotorcraft must be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "d/1", some 7⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "apply determined rear wheel ground loads using rational moment method", exc := ["extreme remoteness shown under (d)(2)"], when := "nose-up attitude with rear wheel contacting only", refs := [⟨UsLaw.Cfr.T14.«s29.497», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s29.497», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s29.497», "d/2", some 8⟩], quote := "The appropriate ground loads specified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "d/2", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "show landing contact probability on rear wheel is extremely remote", exc := ["ground loads applied under (d)(1)"], when := "nose-up attitude with rear wheel contacting only", refs := [⟨UsLaw.Cfr.T14.«s29.497», "d/1", some 7⟩], quote := "The probability of landing with initial contact" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "e", some 9⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "design for ground loads specified in paragraphs (b)(1) and (b)(3)", when := "level landing with one forward wheel contacting", refs := [⟨UsLaw.Cfr.T14.«s29.497», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s29.497», "b/3", some 4⟩], quote := "In this attitude, the rotorcraft must be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "f", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "f/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "f/1/i", some 12⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "combine half-vertical reaction with specified side loads on forward wheels", when := "level landing attitudes (b) and (c)", refs := [⟨UsLaw.Cfr.T14.«s29.497», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.497», "c", some 5⟩], quote := "For the forward wheels, 0.8 times" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "f/1/ii", some 13⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "combine half-vertical reaction with 0.8 vertical reaction rear side load", when := "level landing attitudes (b) and (c)", refs := [⟨UsLaw.Cfr.T14.«s29.497», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s29.497», "c", some 5⟩], quote := "For the rear wheel, 0.8 times" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "f/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "f/2/i", some 15⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "apply paragraph (f)(1) loads at ground contact point with trailing wheel", cond := ["non-full swiveling or locked/damped gear"], refs := [⟨UsLaw.Cfr.T14.«s29.497», "f/1", some 11⟩], quote := "At the ground contact point with the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "f/2/ii", some 16⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "apply paragraph (f)(1) loads at axle center", cond := ["full swiveling gear without lock or damper"], refs := [⟨UsLaw.Cfr.T14.«s29.497», "f/1", some 11⟩], quote := "At the center of the axle (for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "g", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "g/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "g/1/i", some 19⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "base vertical load on limit factor >= 1.0", when := "braked roll in paragraph (b) attitude", amt := ">= 1.0", refs := [⟨UsLaw.Cfr.T14.«s29.497», "b", some 1⟩], quote := "1.0, for the attitude specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "g/1/ii", some 20⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "base vertical load on limit factor >= 1.33", when := "braked roll in paragraph (c) attitude", amt := ">= 1.33", refs := [⟨UsLaw.Cfr.T14.«s29.497», "c", some 5⟩], quote := "1.33, for the attitude specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "g/2", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "g/2/i", some 22⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "apply drag load of 0.8 times vertical load at ground contact", when := "braked roll on each braked wheel", amt := "0.8 * vertical load", refs := [⟨UsLaw.Cfr.T14.«s29.497», "g/2/ii", some 23⟩], quote := "0.8 times the vertical load; and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "g/2/ii", some 23⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "apply maximum drag load based on limiting brake torque", when := "braked roll on each braked wheel", refs := [⟨UsLaw.Cfr.T14.«s29.497», "g/2/i", some 22⟩], quote := "The maximum based on limiting brake torque." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "h", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "h/1", some 25⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "combine static rear wheel vertical reaction with equal side load", when := "static ground attitude", quote := "A vertical ground reaction equal to the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "h/2", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "h/2/i", some 27⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "apply paragraph (h)(1) loads through axle", when := "static ground attitude with swiveled wheel", refs := [⟨UsLaw.Cfr.T14.«s29.497», "h/1", some 25⟩], quote := "Through the axle, if there is a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "h/2/ii", some 28⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "apply paragraph (h)(1) loads at ground contact point", when := "static ground attitude with locked wheel", refs := [⟨UsLaw.Cfr.T14.«s29.497», "h/1", some 25⟩], quote := "At the ground contact point if there" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.497», "i", some 29⟩, rules := [{ kind := .duty, who := "rotorcraft with tail wheels", what := "design rotorcraft and landing gear for rough taxiing loads", quote := "The rotorcraft and its landing gear must" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s29_501 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "determine maximum weight, center of gravity, and load factor under §§ 29.471-29.475", refs := [⟨UsLaw.Cfr.T14.«s29.471», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.473», "", none⟩, ⟨UsLaw.Cfr.T14.«s29.475», "", none⟩], quote := "The design maximum weight, center of gravity," }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "a/2", some 2⟩, rules := [{ kind := .permission, who := "applicant", what := "allow structural yielding of elastic spring members under limit loads", quote := "Structural yielding of elastic spring members under" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "elastic spring members", what := "design ultimate loads need not exceed specified drop test loads", refs := [⟨UsLaw.Cfr.T14.«s29.725», "", none⟩], quote := "Design ultimate loads for elastic spring members" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "a/4", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "show compliance with (b)-(e) with gear critically deflected and reactions distributed", refs := [⟨UsLaw.Cfr.T14.«s29.501», "b", some 9⟩, ⟨UsLaw.Cfr.T14.«s29.501», "c", some 10⟩, ⟨UsLaw.Cfr.T14.«s29.501», "d", some 13⟩, ⟨UsLaw.Cfr.T14.«s29.501», "e", some 23⟩], quote := "Compliance with paragraph (b) through (e)" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "a/4/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "a/4/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "b", some 9⟩, rules := [{ kind := .duty, who := "skid landing gear", what := "apply vertical reactions under paragraph (a) in level attitude", refs := [⟨UsLaw.Cfr.T14.«s29.501», "a", some 0⟩], quote := "In the level attitude, and with the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "c/1", some 11⟩, rules := [{ kind := .duty, who := "skid landing gear", what := "combine vertical reactions with 50 percent horizontal drag reactions", when := "level landing on both skids", amt := "50% vertical reaction", refs := [⟨UsLaw.Cfr.T14.«s29.501», "b", some 9⟩], quote := "The vertical reactions must be combined with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "c/2", some 12⟩, rules := [{ kind := .duty, who := "skid landing gear", what := "ensure resultant ground loads equal vertical load specified in paragraph (b)", when := "level landing on both skids", refs := [⟨UsLaw.Cfr.T14.«s29.501», "b", some 9⟩], quote := "The resultant ground loads must equal the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "d", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "d/1", some 14⟩, rules := [{ kind := .duty, who := "skid landing gear", what := "divide paragraph (b) vertical ground reactions equally among skids", when := "level landing on both skids", refs := [⟨UsLaw.Cfr.T14.«s29.501», "b", some 9⟩], quote := "Equal to the vertical loads obtained in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "d/1/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "d/1/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "d/2", some 17⟩, rules := [{ kind := .duty, who := "skid landing gear", what := "combine vertical ground reactions with horizontal sideload of 25 percent", when := "level landing on both skids", amt := "25% vertical reaction", refs := [⟨UsLaw.Cfr.T14.«s29.501», "d/1", some 14⟩], quote := "The vertical ground reactions must be combined" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "d/3", some 18⟩, rules := [{ kind := .duty, who := "skid landing gear", what := "apply total sideload equally between skids and along skid length", when := "level landing on both skids", refs := [⟨UsLaw.Cfr.T14.«s29.501», "d/2", some 17⟩], quote := "The total sideload must be applied equally" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "d/4", some 19⟩, rules := [{ kind := .effect, who := "angular inertia", what := "assumed to resist unbalanced moments in level landing sideload condition", when := "level landing on both skids", quote := "The unbalanced moments are assumed to be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "d/5", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "investigate skid gear for inward and outward acting sideloads", when := "level landing on both skids", quote := "The skid gear must be investigated for—" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "d/5/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "d/5/ii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "e", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "e/1", some 24⟩, rules := [{ kind := .duty, who := "skid landing gear", what := "sustain contact-side vertical load equal to paragraph (b) condition", when := "level landing on one skid only", refs := [⟨UsLaw.Cfr.T14.«s29.501», "b", some 9⟩], quote := "The vertical load on the ground contact" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "e/2", some 25⟩, rules := [{ kind := .effect, who := "angular inertia", what := "assumed to resist unbalanced moments in one-skid landing condition", when := "level landing on one skid only", quote := "The unbalanced moments are assumed to be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "f", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "f/1", some 27⟩, rules := [{ kind := .duty, who := "rotorcraft with skids", what := "design for 1.33 max weight load acting 45 degrees up and aft", amt := "1.33 * max weight", quote := "A ground reaction load acting up and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "f/1/i", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "f/1/ii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "f/1/iii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "f/1/iv", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "f/2", some 32⟩, rules := [{ kind := .duty, who := "rotorcraft with skids", what := "design for half-vertical reaction distributed over central 33.3 percent of skid", amt := "0.5 * paragraph (b) load", refs := [⟨UsLaw.Cfr.T14.«s29.501», "b", some 9⟩], quote := "With the rotorcraft in the level landing" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "f/2/i", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s29.501», "f/2/ii", some 34⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
+
+noncomputable def all : List Coverage := [c_s29_1309, c_s29_1316, c_s29_1317, c_s29_1321, c_s29_1322, c_s29_1323, c_s29_1325, c_s29_1327, c_s29_1329, c_s29_1331, c_s29_1333, c_s29_1337, c_s29_1351, c_s29_1353, c_s29_1355, c_s29_1357, c_s29_1359, c_s29_1363, c_s29_1381, c_s29_1383, c_s29_1385, c_s29_1387, c_s29_1389, c_s29_1391, c_s29_1393, c_s29_1395, c_s29_1397, c_s29_1399, c_s29_1401, c_s29_141, c_s29_1411, c_s29_1413, c_s29_1415, c_s29_1419, c_s29_143, c_s29_1431, c_s29_1433, c_s29_1435, c_s29_1439, c_s29_1457, c_s29_1459, c_s29_1461, c_s29_1501, c_s29_1503, c_s29_1505, c_s29_1509, c_s29_151, c_s29_1517, c_s29_1519, c_s29_1521, c_s29_1522, c_s29_1523, c_s29_1525, c_s29_1527, c_s29_1529, c_s29_1541, c_s29_1543, c_s29_1545, c_s29_1547, c_s29_1549, c_s29_1551, c_s29_1553, c_s29_1555, c_s29_1557, c_s29_1559, c_s29_1561, c_s29_1565, c_s29_1581, c_s29_1583, c_s29_1585, c_s29_1587, c_s29_1589, c_s29_161, c_s29_171, c_s29_173, c_s29_175, c_s29_177, c_s29_181, c_s29_2, c_s29_21, c_s29_231, c_s29_235, c_s29_239, c_s29_241, c_s29_25, c_s29_251, c_s29_27, c_s29_29, c_s29_301, c_s29_303, c_s29_305, c_s29_307, c_s29_309, c_s29_31, c_s29_321, c_s29_33, c_s29_337, c_s29_339, c_s29_341, c_s29_351, c_s29_361, c_s29_391, c_s29_395, c_s29_397, c_s29_399, c_s29_411, c_s29_427, c_s29_45, c_s29_471, c_s29_473, c_s29_475, c_s29_477, c_s29_479, c_s29_481, c_s29_483, c_s29_485, c_s29_49, c_s29_493, c_s29_497, c_s29_501]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s161_413, c_s161_415, c_s161_417, c_s161_5, c_s161_501, c_s161_503, c_s161_505, c_s161_7, c_s161_9, c_s169_1, c_s169_3, c_s169_5, c_s170_1, c_s170_11, c_s170_13, c_s170_15, c_s170_3, c_s171_1, c_s171_101, c_s171_103, c_s171_105, c_s171_107, c_s171_109, c_s171_11, c_s171_111, c_s171_113, c_s171_115, c_s171_117, c_s171_13, c_s171_151, c_s171_153, c_s171_155, c_s171_157, c_s171_159, c_s171_161].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s171_163, c_s171_201, c_s171_203, c_s171_205, c_s171_207, c_s171_209, c_s171_21, c_s171_211, c_s171_213, c_s171_23, c_s171_25, c_s171_251, c_s171_253, c_s171_255, c_s171_257, c_s171_259, c_s171_261, c_s171_263, c_s171_265, c_s171_267, c_s171_269, c_s171_27, c_s171_271, c_s171_273, c_s171_275, c_s171_29, c_s171_3, c_s171_301, c_s171_303, c_s171_305, c_s171_307, c_s171_309, c_s171_31].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s171_311, c_s171_313, c_s171_315, c_s171_317, c_s171_319, c_s171_321, c_s171_323, c_s171_325, c_s171_327, c_s171_33, c_s171_41, c_s171_43, c_s171_45, c_s171_47, c_s171_49, c_s171_5, c_s171_51, c_s171_53, c_s171_61, c_s171_7, c_s171_71, c_s171_73, c_s171_75].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s171_9, c_s183_1, c_s183_11, c_s183_13, c_s183_15, c_s183_17, c_s183_21, c_s183_23, c_s183_25, c_s183_27, c_s183_29, c_s183_31, c_s183_33, c_s183_41, c_s183_43, c_s183_45, c_s183_47, c_s183_49, c_s183_51, c_s183_53, c_s183_55, c_s183_57, c_s183_59, c_s183_61, c_s183_63, c_s183_65, c_s183_67, c_s185_1, c_s185_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s29_1309, c_s29_1316, c_s29_1317, c_s29_1321, c_s29_1322, c_s29_1323, c_s29_1325, c_s29_1327, c_s29_1329, c_s29_1331, c_s29_1333, c_s29_1337, c_s29_1351, c_s29_1353, c_s29_1355, c_s29_1357, c_s29_1359, c_s29_1363, c_s29_1381, c_s29_1383, c_s29_1385, c_s29_1387, c_s29_1389, c_s29_1391, c_s29_1393, c_s29_1395, c_s29_1397, c_s29_1399, c_s29_1401, c_s29_141, c_s29_1411, c_s29_1413, c_s29_1415, c_s29_1419, c_s29_143, c_s29_1431, c_s29_1433, c_s29_1435, c_s29_1439, c_s29_1457].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s29_1459, c_s29_1461, c_s29_1501, c_s29_1503, c_s29_1505, c_s29_1509, c_s29_151, c_s29_1517, c_s29_1519, c_s29_1521, c_s29_1522, c_s29_1523, c_s29_1525, c_s29_1527, c_s29_1529, c_s29_1541, c_s29_1543, c_s29_1545, c_s29_1547, c_s29_1549, c_s29_1551, c_s29_1553, c_s29_1555, c_s29_1557, c_s29_1559, c_s29_1561, c_s29_1565, c_s29_1581, c_s29_1583, c_s29_1585, c_s29_1587, c_s29_1589, c_s29_161, c_s29_171, c_s29_173, c_s29_175, c_s29_177, c_s29_181, c_s29_2, c_s29_21, c_s29_231, c_s29_235, c_s29_239, c_s29_241, c_s29_25].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s29_251, c_s29_27, c_s29_29, c_s29_301, c_s29_303, c_s29_305, c_s29_307, c_s29_309, c_s29_31, c_s29_321, c_s29_33, c_s29_337, c_s29_339, c_s29_341, c_s29_351, c_s29_361, c_s29_391, c_s29_395, c_s29_397, c_s29_399, c_s29_411, c_s29_427, c_s29_45, c_s29_471, c_s29_473, c_s29_475, c_s29_477, c_s29_479, c_s29_481, c_s29_483, c_s29_485, c_s29_49, c_s29_493, c_s29_497, c_s29_501].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T14.N15

@@ -1,5 +1,5 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T25.S7
+import UsLaw.Usc.T25.S6
 import UsLaw.Usc.T49.S3
 import UsLaw.Usc.T54.S0
 

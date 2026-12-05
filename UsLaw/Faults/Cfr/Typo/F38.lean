@@ -1,6 +1,7 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T27.S1
-import UsLaw.Cfr.T27.S2
+import UsLaw.Cfr.T27.S12
+import UsLaw.Cfr.T27.S13
+import UsLaw.Cfr.T28.A0
 import UsLaw.Cfr.T28.S0
 import UsLaw.Cfr.T28.S1
 import UsLaw.Cfr.T28.S2
@@ -8,8 +9,6 @@ import UsLaw.Cfr.T28.S3
 import UsLaw.Cfr.T28.S4
 import UsLaw.Cfr.T28.S5
 import UsLaw.Cfr.T28.S6
-import UsLaw.Cfr.T28.S7
-import UsLaw.Cfr.T28.S8
 
 namespace UsLaw.Faults.Cfr.Typo.F38
 open UsLaw
@@ -90,8 +89,8 @@ noncomputable def f_749d2ce15f66 : Fault := { id := "749d2ce15f66", kind := .typ
 noncomputable def f_952260acbb8c : Fault := { id := "952260acbb8c", kind := .typo, site := ⟨UsLaw.Cfr.T27.«s9.74», "c/52", some 64⟩, words := "between R. 12 E. and R. 13. to the", evidence := .reading "between R. 12 E. and R. 13. to the" "\"R. 13.\" omits the directional indicator \"E.\", which appears in the preceding paragraph (c)(51).", note := "\"R. 13.\" omits the directional indicator \"E.\", which appears in the preceding paragraph (c)(51)." }
 /-- /us/cfr/t27/s9.85/c: Paragraph (c) omits a verb such as 'follows' between 'the boundary line' and 'the 1,000-foot contour line'. -/
 noncomputable def f_281a2dd55fae : Fault := { id := "281a2dd55fae", kind := .typo, site := ⟨UsLaw.Cfr.T27.«s9.85», "c", some 2⟩, words := "the boundary line the 1,000-foot contour", evidence := .reading "the boundary line the 1,000-foot contour" "Paragraph (c) omits a verb such as 'follows' between 'the boundary line' and 'the 1,000-foot contour line'.", note := "Paragraph (c) omits a verb such as 'follows' between 'the boundary line' and 'the 1,000-foot contour line'." }
-/-- /us/cfr/t27/s9.88/ii: "is" is a typo for "in" in "From there is a straight line". -/
-noncomputable def f_ba8e8d7e53ad : Fault := { id := "ba8e8d7e53ad", kind := .typo, site := ⟨UsLaw.Cfr.T27.«s9.88», "ii", some 5⟩, words := "From there is a straight line", evidence := .reading "From there is a straight line" "\"is\" is a typo for \"in\" in \"From there is a straight line\".", note := "\"is\" is a typo for \"in\" in \"From there is a straight line\"." }
+/-- /us/cfr/t27/s9.88/c/2/ii: "is" is a typo for "in" in "From there is a straight line". -/
+noncomputable def f_ba8e8d7e53ad : Fault := { id := "ba8e8d7e53ad", kind := .typo, site := ⟨UsLaw.Cfr.T27.«s9.88», "c/2/ii", some 8⟩, words := "From there is a straight line", evidence := .reading "From there is a straight line" "\"is\" is a typo for \"in\" in \"From there is a straight line\".", note := "\"is\" is a typo for \"in\" in \"From there is a straight line\"." }
 /-- /us/cfr/t27/s9.97/c: Heading (c) misspells 'Boundary' as 'Bouldary'. -/
 noncomputable def f_20fbff043923 : Fault := { id := "20fbff043923", kind := .typo, site := ⟨UsLaw.Cfr.T27.«s9.97», "c", some 9⟩, words := "Bouldary—(1) General.", evidence := .reading "Bouldary—(1) General." "Heading (c) misspells 'Boundary' as 'Bouldary'.", note := "Heading (c) misspells 'Boundary' as 'Bouldary'." }
 /-- /us/cfr/t28/p74/app-Appendix-A-to-Part-74/3: The extraneous word 'who' in 'while the deceased eligible individual who was employed' breaks the clause's grammar. -/
@@ -121,7 +120,7 @@ noncomputable def f_b1d2284723e8 : Fault := { id := "b1d2284723e8", kind := .typ
 /-- /us/cfr/t28/s16.101/a: The citation writes '5 U.S.C. 552(a)(c)' instead of '5 U.S.C. 552a(c)' for the Privacy Act. -/
 noncomputable def f_3bb34c8e4033 : Fault := { id := "3bb34c8e4033", kind := .typo, site := ⟨UsLaw.Cfr.T28.«s16.101», "a", some 0⟩, words := "5 U.S.C. 552(a)(c) (3) and (4)", evidence := .reading "5 U.S.C. 552(a)(c) (3) and (4)" "The citation writes '5 U.S.C. 552(a)(c)' instead of '5 U.S.C. 552a(c)' for the Privacy Act.", note := "The citation writes '5 U.S.C. 552(a)(c)' instead of '5 U.S.C. 552a(c)' for the Privacy Act." }
 /-- /us/cfr/t28/s16.101/t/2: In paragraph (t)(2), 'in necessary' is a typographical error for 'is necessary'. -/
-noncomputable def f_d126451e556b : Fault := { id := "d126451e556b", kind := .typo, site := ⟨UsLaw.Cfr.T28.«s16.101», "t/2", some 103⟩, words := "subsection (d)(2) in necessary to the", evidence := .reading "subsection (d)(2) in necessary to the" "In paragraph (t)(2), 'in necessary' is a typographical error for 'is necessary'.", note := "In paragraph (t)(2), 'in necessary' is a typographical error for 'is necessary'." }
+noncomputable def f_d126451e556b : Fault := { id := "d126451e556b", kind := .typo, site := ⟨UsLaw.Cfr.T28.«s16.101», "t/2", some 104⟩, words := "subsection (d)(2) in necessary to the", evidence := .reading "subsection (d)(2) in necessary to the" "In paragraph (t)(2), 'in necessary' is a typographical error for 'is necessary'.", note := "In paragraph (t)(2), 'in necessary' is a typographical error for 'is necessary'." }
 /-- /us/cfr/t28/s16.131/b/5: Omits '(e)' before '(4)(G)' (and lacks a space in 'and(H)'), whereas paragraph (a) cites '(e)...(4)(G) and (H)'. -/
 noncomputable def f_43ddb54d90bd : Fault := { id := "43ddb54d90bd", kind := .typo, site := ⟨UsLaw.Cfr.T28.«s16.131», "b/5", some 6⟩, words := "From subsection (4)(G) and(H)", evidence := .reading "From subsection (4)(G) and(H)" "Omits '(e)' before '(4)(G)' (and lacks a space in 'and(H)'), whereas paragraph (a) cites '(e)...(4)(G) and (H)'.", note := "Omits '(e)' before '(4)(G)' (and lacks a space in 'and(H)'), whereas paragraph (a) cites '(e)...(4)(G) and (H)'." }
 /-- /us/cfr/t28/s16.203/a/7/ii: In paragraph (a)(7)(ii), 'fair trail' is a typographical error for 'fair trial'. -/

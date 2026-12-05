@@ -1,44 +1,45 @@
 import UsLaw.Kernel.Fault
 import UsLaw.Cfr.T23.S1
-import UsLaw.Cfr.T23.S2
-import UsLaw.Cfr.T24.S0
-import UsLaw.Cfr.T24.S1
+import UsLaw.Cfr.T23.S3
+import UsLaw.Cfr.T24.S10
 import UsLaw.Cfr.T24.S11
-import UsLaw.Cfr.T24.S15
-import UsLaw.Cfr.T24.S16
+import UsLaw.Cfr.T24.S12
+import UsLaw.Cfr.T24.S14
 import UsLaw.Cfr.T24.S2
-import UsLaw.Cfr.T24.S8
+import UsLaw.Cfr.T24.S6
+import UsLaw.Cfr.T24.S7
 import UsLaw.Cfr.T24.S9
+import UsLaw.Cfr.T25.S1
 import UsLaw.Cfr.T25.S10
-import UsLaw.Cfr.T25.S11
-import UsLaw.Cfr.T25.S13
-import UsLaw.Cfr.T25.S4
+import UsLaw.Cfr.T25.S12
+import UsLaw.Cfr.T25.S14
+import UsLaw.Cfr.T25.S3
 import UsLaw.Cfr.T25.S5
-import UsLaw.Cfr.T25.S7
+import UsLaw.Cfr.T25.S8
 import UsLaw.Cfr.T25.S9
+import UsLaw.Cfr.T26.S0
 import UsLaw.Cfr.T26.S1
-import UsLaw.Cfr.T26.S10
 import UsLaw.Cfr.T26.S11
 import UsLaw.Cfr.T26.S12
+import UsLaw.Cfr.T26.S13
 import UsLaw.Cfr.T26.S14
 import UsLaw.Cfr.T26.S15
 import UsLaw.Cfr.T26.S16
-import UsLaw.Cfr.T26.S18
+import UsLaw.Cfr.T26.S17
 import UsLaw.Cfr.T26.S19
 import UsLaw.Cfr.T26.S2
 import UsLaw.Cfr.T26.S20
 import UsLaw.Cfr.T26.S3
+import UsLaw.Cfr.T26.S4
 import UsLaw.Cfr.T26.S8
-import UsLaw.Cfr.T26.S9
+import UsLaw.Cfr.T27.S10
 import UsLaw.Cfr.T27.S11
-import UsLaw.Cfr.T27.S12
-import UsLaw.Cfr.T27.S7
+import UsLaw.Cfr.T27.S5
+import UsLaw.Cfr.T28.A0
 import UsLaw.Cfr.T28.S0
 import UsLaw.Cfr.T28.S1
-import UsLaw.Cfr.T28.S10
-import UsLaw.Cfr.T28.S2
 import UsLaw.Cfr.T28.S3
-import UsLaw.Cfr.T28.S5
+import UsLaw.Cfr.T28.S4
 
 namespace UsLaw.Faults.Cfr.StaleName.F2
 open UsLaw
@@ -131,16 +132,16 @@ noncomputable def f_c526815a2e14 : Fault := { id := "c526815a2e14", kind := .sta
 noncomputable def f_0145c2cfd88d : Fault := { id := "0145c2cfd88d", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s1.1015-1», "a/3", some 3⟩, words := "district director", evidence := .reading "district director" "The IRS abolished the district director position following the IRS Restructuring and Reform Act of 1998.", note := "The IRS abolished the district director position following the IRS Restructuring and Reform Act of 1998." }
 /-- /us/cfr/t26/s1.1348-1: Internal Revenue Code section 153 (determination of marital status) was repealed by the Tax Reform Act of 1976. -/
 noncomputable def f_1f153944122c : Fault := { id := "1f153944122c", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s1.1348-1», "", none⟩, words := "marital status shall be determined under section 153", evidence := .reading "marital status shall be determined under section 153" "Internal Revenue Code section 153 (determination of marital status) was repealed by the Tax Reform Act of 1976.", note := "Internal Revenue Code section 153 (determination of marital status) was repealed by the Tax Reform Act of 1976." }
-/-- /us/cfr/t26/s1.1402(h)-1/ii: The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979. -/
-noncomputable def f_ef0dfc978a0b : Fault := { id := "ef0dfc978a0b", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s1.1402(h)-1», "ii", some 5⟩, words := "Secretary of Health, Education, and Welfare", evidence := .reading "Secretary of Health, Education, and Welfare" "The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979.", note := "The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979." }
-/-- /us/cfr/t26/s1.1402(h)-1/ii/ii: The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979. -/
-noncomputable def f_ab12b0822c76 : Fault := { id := "ab12b0822c76", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s1.1402(h)-1», "ii/ii", some 7⟩, words := "Secretary of Health, Education, and Welfare", evidence := .reading "Secretary of Health, Education, and Welfare" "The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979.", note := "The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979." }
-/-- /us/cfr/t26/s1.1402(h)-1/ii/iii: The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979. -/
-noncomputable def f_97fae973da90 : Fault := { id := "97fae973da90", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s1.1402(h)-1», "ii/iii", some 8⟩, words := "Secretary of Health, Education, and Welfare", evidence := .reading "Secretary of Health, Education, and Welfare" "The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979.", note := "The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979." }
-/-- /us/cfr/t26/s1.166-2/ii/4/ii: The text names the Office of Thrift Supervision as a current regulator, but it was abolished by the Dodd-Frank Act in 2011. -/
-noncomputable def f_b557e61447d3 : Fault := { id := "b557e61447d3", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s1.166-2», "ii/4/ii", some 13⟩, words := "Office of Thrift Supervision", evidence := .reading "Office of Thrift Supervision" "The text names the Office of Thrift Supervision as a current regulator, but it was abolished by the Dodd-Frank Act in 2011.", note := "The text names the Office of Thrift Supervision as a current regulator, but it was abolished by the Dodd-Frank Act in 2011." }
-/-- /us/cfr/t26/s1.170A-15/ii: OPM eliminated Principal Combined Fund Organizations from 5 CFR part 950 in 2014, replacing them with the Central Campaign Administrator. -/
-noncomputable def f_50ba7b32690d : Fault := { id := "50ba7b32690d", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s1.170A-15», "ii", some 9⟩, words := "a Principal Combined Fund Organization (PCFO) for purposes of the Combined Federal Campaign (CFC)", evidence := .reading "a Principal Combined Fund Organization (PCFO) for purposes of the Combined Federal Campaign (CFC)" "OPM eliminated Principal Combined Fund Organizations from 5 CFR part 950 in 2014, replacing them with the Central Campaign Administrator.", note := "OPM eliminated Principal Combined Fund Organizations from 5 CFR part 950 in 2014, replacing them with the Central Campaign Administrator." }
+/-- /us/cfr/t26/s1.1402(h)-1/c/2/ii: The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979. -/
+noncomputable def f_ef0dfc978a0b : Fault := { id := "ef0dfc978a0b", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s1.1402(h)-1», "c/2/ii", some 10⟩, words := "Secretary of Health, Education, and Welfare", evidence := .reading "Secretary of Health, Education, and Welfare" "The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979.", note := "The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979." }
+/-- /us/cfr/t26/s1.1402(h)-1/e/2/ii: The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979. -/
+noncomputable def f_ab12b0822c76 : Fault := { id := "ab12b0822c76", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s1.1402(h)-1», "e/2/ii", some 18⟩, words := "Secretary of Health, Education, and Welfare", evidence := .reading "Secretary of Health, Education, and Welfare" "The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979.", note := "The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979." }
+/-- /us/cfr/t26/s1.1402(h)-1/e/2/iii: The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979. -/
+noncomputable def f_97fae973da90 : Fault := { id := "97fae973da90", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s1.1402(h)-1», "e/2/iii", some 19⟩, words := "Secretary of Health, Education, and Welfare", evidence := .reading "Secretary of Health, Education, and Welfare" "The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979.", note := "The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979." }
+/-- /us/cfr/t26/s1.166-2/d/4/ii: The text names the Office of Thrift Supervision as a current regulator, but it was abolished by the Dodd-Frank Act in 2011. -/
+noncomputable def f_b557e61447d3 : Fault := { id := "b557e61447d3", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s1.166-2», "d/4/ii", some 47⟩, words := "Office of Thrift Supervision", evidence := .reading "Office of Thrift Supervision" "The text names the Office of Thrift Supervision as a current regulator, but it was abolished by the Dodd-Frank Act in 2011.", note := "The text names the Office of Thrift Supervision as a current regulator, but it was abolished by the Dodd-Frank Act in 2011." }
+/-- /us/cfr/t26/s1.170A-15/d/2/ii: OPM eliminated Principal Combined Fund Organizations from 5 CFR part 950 in 2014, replacing them with the Central Campaign Administrator. -/
+noncomputable def f_50ba7b32690d : Fault := { id := "50ba7b32690d", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s1.170A-15», "d/2/ii", some 17⟩, words := "a Principal Combined Fund Organization (PCFO) for purposes of the Combined Federal Campaign (CFC)", evidence := .reading "a Principal Combined Fund Organization (PCFO) for purposes of the Combined Federal Campaign (CFC)" "OPM eliminated Principal Combined Fund Organizations from 5 CFR part 950 in 2014, replacing them with the Central Campaign Administrator.", note := "OPM eliminated Principal Combined Fund Organizations from 5 CFR part 950 in 2014, replacing them with the Central Campaign Administrator." }
 /-- /us/cfr/t26/s1.354-1/c/2: The Interstate Commerce Commission was abolished effective January 1, 1996, by the ICC Termination Act of 1995. -/
 noncomputable def f_7d084afcca58 : Fault := { id := "7d084afcca58", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s1.354-1», "c/2", some 6⟩, words := "Interstate Commerce Commission", evidence := .reading "Interstate Commerce Commission" "The Interstate Commerce Commission was abolished effective January 1, 1996, by the ICC Termination Act of 1995.", note := "The Interstate Commerce Commission was abolished effective January 1, 1996, by the ICC Termination Act of 1995." }
 /-- /us/cfr/t26/s1.6038A-3/a: The office of IRS District Director was abolished in the reorganization under the IRS Restructuring and Reform Act of 1998. -/
@@ -155,8 +156,8 @@ noncomputable def f_2cf4ea53c94c : Fault := { id := "2cf4ea53c94c", kind := .sta
 noncomputable def f_aba7d32ba792 : Fault := { id := "aba7d32ba792", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s301.6105-1», "", none⟩, words := "Tax Court of the United States", evidence := .reading "Tax Court of the United States" "The Tax Court of the United States was renamed the United States Tax Court by the Tax Reform Act of 1969.", note := "The Tax Court of the United States was renamed the United States Tax Court by the Tax Reform Act of 1969." }
 /-- /us/cfr/t26/s301.6110-4/b: The Joint Committee on Internal Revenue Taxation was renamed the Joint Committee on Taxation by the Tax Reform Act of 1976. -/
 noncomputable def f_68b2952f6cff : Fault := { id := "68b2952f6cff", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s301.6110-4», "b", some 1⟩, words := "Joint Committee on Internal Revenue Taxation", evidence := .reading "Joint Committee on Internal Revenue Taxation" "The Joint Committee on Internal Revenue Taxation was renamed the Joint Committee on Taxation by the Tax Reform Act of 1976.", note := "The Joint Committee on Internal Revenue Taxation was renamed the Joint Committee on Taxation by the Tax Reform Act of 1976." }
-/-- /us/cfr/t26/s301.6110-7/c/A: The Court of Claims was abolished in 1982; its trial jurisdiction is now in the U.S. Court of Federal Claims. -/
-noncomputable def f_f4616279ac4d : Fault := { id := "f4616279ac4d", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s301.6110-7», "c/A", some 3⟩, words := "remedy against the Commissioner shall exist in the Court of Claims", evidence := .reading "remedy against the Commissioner shall exist in the Court of Claims" "The Court of Claims was abolished in 1982; its trial jurisdiction is now in the U.S. Court of Federal Claims.", note := "The Court of Claims was abolished in 1982; its trial jurisdiction is now in the U.S. Court of Federal Claims." }
+/-- /us/cfr/t26/s301.6110-7/c/1/i/A: The Court of Claims was abolished in 1982; its trial jurisdiction is now in the U.S. Court of Federal Claims. -/
+noncomputable def f_f4616279ac4d : Fault := { id := "f4616279ac4d", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s301.6110-7», "c/1/i/A", some 7⟩, words := "remedy against the Commissioner shall exist in the Court of Claims", evidence := .reading "remedy against the Commissioner shall exist in the Court of Claims" "The Court of Claims was abolished in 1982; its trial jurisdiction is now in the U.S. Court of Federal Claims.", note := "The Court of Claims was abolished in 1982; its trial jurisdiction is now in the U.S. Court of Federal Claims." }
 /-- /us/cfr/t26/s301.6301-1: The office of district director of internal revenue was abolished in 2000 following the IRS Restructuring and Reform Act of 1998. -/
 noncomputable def f_b1c1d1538e33 : Fault := { id := "b1c1d1538e33", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s301.6301-1», "", none⟩, words := "district directors of internal revenue", evidence := .reading "district directors of internal revenue" "The office of district director of internal revenue was abolished in 2000 following the IRS Restructuring and Reform Act of 1998.", note := "The office of district director of internal revenue was abolished in 2000 following the IRS Restructuring and Reform Act of 1998." }
 /-- /us/cfr/t26/s301.6303-1/a: IRS district director and regional service center director offices were eliminated in 2000 following the IRS Restructuring and Reform Act of 1998. -/
@@ -164,13 +165,13 @@ noncomputable def f_1e1a3f17486b : Fault := { id := "1e1a3f17486b", kind := .sta
 /-- /us/cfr/t26/s301.6402-2/f/3: Revised Statutes § 3477 (31 U.S.C. 203) was repealed and recodified as 31 U.S.C. 3727 by Public Law 97-258 in 1982. -/
 noncomputable def f_34c20b149ac4 : Fault := { id := "34c20b149ac4", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s301.6402-2», "f/3", some 12⟩, words := "section 3477 of the Revised Statutes (31 U.S.C. 203)", evidence := .reading "section 3477 of the Revised Statutes (31 U.S.C. 203)" "Revised Statutes § 3477 (31 U.S.C. 203) was repealed and recodified as 31 U.S.C. 3727 by Public Law 97-258 in 1982.", note := "Revised Statutes § 3477 (31 U.S.C. 203) was repealed and recodified as 31 U.S.C. 3727 by Public Law 97-258 in 1982." }
 /-- /us/cfr/t26/s301.6402-7/b/3/ii: The Resolution Trust Corporation is listed as a current fiduciary, though it was abolished effective December 31, 1995. -/
-noncomputable def f_afe4f30be13c : Fault := { id := "afe4f30be13c", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s301.6402-7», "b/3/ii", some 8⟩, words := "The Resolution Trust Corporation; or", evidence := .reading "The Resolution Trust Corporation; or" "The Resolution Trust Corporation is listed as a current fiduciary, though it was abolished effective December 31, 1995.", note := "The Resolution Trust Corporation is listed as a current fiduciary, though it was abolished effective December 31, 1995." }
+noncomputable def f_afe4f30be13c : Fault := { id := "afe4f30be13c", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s301.6402-7», "b/3/ii", some 10⟩, words := "The Resolution Trust Corporation; or", evidence := .reading "The Resolution Trust Corporation; or" "The Resolution Trust Corporation is listed as a current fiduciary, though it was abolished effective December 31, 1995.", note := "The Resolution Trust Corporation is listed as a current fiduciary, though it was abolished effective December 31, 1995." }
 /-- /us/cfr/t26/s301.6872-1: The Bankruptcy Act of 1898 (11 U.S.C. chs. 1-14) was repealed and replaced by the Bankruptcy Code in 1978. -/
 noncomputable def f_eac11e2f5aa1 : Fault := { id := "eac11e2f5aa1", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s301.6872-1», "", none⟩, words := "Bankruptcy Act (11 U.S.C. chapters 1-14)", evidence := .reading "Bankruptcy Act (11 U.S.C. chapters 1-14)" "The Bankruptcy Act of 1898 (11 U.S.C. chs. 1-14) was repealed and replaced by the Bankruptcy Code in 1978.", note := "The Bankruptcy Act of 1898 (11 U.S.C. chs. 1-14) was repealed and replaced by the Bankruptcy Code in 1978." }
 /-- /us/cfr/t26/s301.6873-1: The Bankruptcy Act of 1898 (11 U.S.C. chs. 1-14) was repealed and replaced by the Bankruptcy Code in 1978. -/
 noncomputable def f_b65c16614f81 : Fault := { id := "b65c16614f81", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s301.6873-1», "", none⟩, words := "Bankruptcy Act (11 U.S.C. chs. 1-14)", evidence := .reading "Bankruptcy Act (11 U.S.C. chs. 1-14)" "The Bankruptcy Act of 1898 (11 U.S.C. chs. 1-14) was repealed and replaced by the Bankruptcy Code in 1978.", note := "The Bankruptcy Act of 1898 (11 U.S.C. chs. 1-14) was repealed and replaced by the Bankruptcy Code in 1978." }
 /-- /us/cfr/t26/s301.7701(b)-7/b: The Immigration and Naturalization Service was abolished in 2003 and its functions transferred to DHS. -/
-noncomputable def f_58bd0494f35a : Fault := { id := "58bd0494f35a", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s301.7701(b)-7», "b", some 1⟩, words := "Immigration and Naturalization Service", evidence := .reading "Immigration and Naturalization Service" "The Immigration and Naturalization Service was abolished in 2003 and its functions transferred to DHS.", note := "The Immigration and Naturalization Service was abolished in 2003 and its functions transferred to DHS." }
+noncomputable def f_58bd0494f35a : Fault := { id := "58bd0494f35a", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s301.7701(b)-7», "b", some 5⟩, words := "Immigration and Naturalization Service", evidence := .reading "Immigration and Naturalization Service" "The Immigration and Naturalization Service was abolished in 2003 and its functions transferred to DHS.", note := "The Immigration and Naturalization Service was abolished in 2003 and its functions transferred to DHS." }
 /-- /us/cfr/t26/s31.0-2/a/2: The Internal Revenue Code of 1954 was renamed the Internal Revenue Code of 1986 by the Tax Reform Act of 1986. -/
 noncomputable def f_6559bde4cba8 : Fault := { id := "6559bde4cba8", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s31.0-2», "a/2", some 2⟩, words := "Internal Revenue Code of 1954 means", evidence := .reading "Internal Revenue Code of 1954 means" "The Internal Revenue Code of 1954 was renamed the Internal Revenue Code of 1986 by the Tax Reform Act of 1986.", note := "The Internal Revenue Code of 1954 was renamed the Internal Revenue Code of 1986 by the Tax Reform Act of 1986." }
 /-- /us/cfr/t26/s31.3102-2: The office of district director of internal revenue was abolished after the IRS Restructuring and Reform Act of 1998. -/
@@ -178,7 +179,7 @@ noncomputable def f_70076e24a4a2 : Fault := { id := "70076e24a4a2", kind := .sta
 /-- /us/cfr/t26/s31.3401(a)(5)-1/a/1: Alaska and Hawaii ceased to be Territories and became States in 1959. -/
 noncomputable def f_2a10e5e89e67 : Fault := { id := "2a10e5e89e67", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s31.3401(a)(5)-1», "a/1", some 1⟩, words := "Territory of Alaska or Hawaii", evidence := .reading "Territory of Alaska or Hawaii" "Alaska and Hawaii ceased to be Territories and became States in 1959.", note := "Alaska and Hawaii ceased to be Territories and became States in 1959." }
 /-- /us/cfr/t26/s31.3506-1/b: The Internal Revenue Code of 1954 was renamed the Internal Revenue Code of 1986 by the Tax Reform Act of 1986. -/
-noncomputable def f_055e9596886e : Fault := { id := "055e9596886e", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s31.3506-1», "b", some 1⟩, words := "Internal Revenue Code of 1954", evidence := .reading "Internal Revenue Code of 1954" "The Internal Revenue Code of 1954 was renamed the Internal Revenue Code of 1986 by the Tax Reform Act of 1986.", note := "The Internal Revenue Code of 1954 was renamed the Internal Revenue Code of 1986 by the Tax Reform Act of 1986." }
+noncomputable def f_055e9596886e : Fault := { id := "055e9596886e", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s31.3506-1», "b", some 3⟩, words := "Internal Revenue Code of 1954", evidence := .reading "Internal Revenue Code of 1954" "The Internal Revenue Code of 1954 was renamed the Internal Revenue Code of 1986 by the Tax Reform Act of 1986.", note := "The Internal Revenue Code of 1954 was renamed the Internal Revenue Code of 1986 by the Tax Reform Act of 1986." }
 /-- /us/cfr/t26/s36.3121(l)(1)-1/c: The Department of Health, Education, and Welfare was renamed the Department of Health and Human Services in 1979 (effective 1980). -/
 noncomputable def f_1eb00aba276d : Fault := { id := "1eb00aba276d", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s36.3121(l)(1)-1», "c", some 11⟩, words := "Department of Health, Education, and Welfare", evidence := .reading "Department of Health, Education, and Welfare" "The Department of Health, Education, and Welfare was renamed the Department of Health and Human Services in 1979 (effective 1980).", note := "The Department of Health, Education, and Welfare was renamed the Department of Health and Human Services in 1979 (effective 1980)." }
 /-- /us/cfr/t26/s36.3121(l)(1)-2/d: The Department of Health, Education, and Welfare was renamed the Department of Health and Human Services in 1979 (effective 1980). -/
@@ -193,12 +194,12 @@ noncomputable def f_7424a6aedb0b : Fault := { id := "7424a6aedb0b", kind := .sta
 noncomputable def f_05b22185236b : Fault := { id := "05b22185236b", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s36.3121(l)(4)-1», "a", some 0⟩, words := "Secretary of Health, Education, and Welfare", evidence := .reading "Secretary of Health, Education, and Welfare" "The Department of Health, Education, and Welfare was reorganized into HHS and Education in 1979.", note := "The Department of Health, Education, and Welfare was reorganized into HHS and Education in 1979." }
 /-- /us/cfr/t26/s36.3121(l)(4)-1/b: The Department of Health, Education, and Welfare was reorganized into HHS and Education in 1979. -/
 noncomputable def f_e39c624e2716 : Fault := { id := "e39c624e2716", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s36.3121(l)(4)-1», "b", some 1⟩, words := "Secretary of Health, Education and Welfare", evidence := .reading "Secretary of Health, Education and Welfare" "The Department of Health, Education, and Welfare was reorganized into HHS and Education in 1979.", note := "The Department of Health, Education, and Welfare was reorganized into HHS and Education in 1979." }
-/-- /us/cfr/t26/s52.4681-1/ii/B/2/i: The Trust Territory of the Pacific Islands ceased to exist in 1994 when Palau gained independence, yet it is listed as current. -/
-noncomputable def f_b0f86bbf039f : Fault := { id := "b0f86bbf039f", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s52.4681-1», "ii/B/2/i", some 14⟩, words := "Trust Territory of the Pacific Islands", evidence := .reading "Trust Territory of the Pacific Islands" "The Trust Territory of the Pacific Islands ceased to exist in 1994 when Palau gained independence, yet it is listed as current.", note := "The Trust Territory of the Pacific Islands ceased to exist in 1994 when Palau gained independence, yet it is listed as current." }
-/-- /us/cfr/t26/s601.103: The United States Claims Court was renamed the United States Court of Federal Claims in 1992. -/
-noncomputable def f_33d9cc0cca47 : Fault := { id := "33d9cc0cca47", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s601.103», "", none⟩, words := "United States Claims Court", evidence := .reading "United States Claims Court" "The United States Claims Court was renamed the United States Court of Federal Claims in 1992.", note := "The United States Claims Court was renamed the United States Court of Federal Claims in 1992." }
+/-- /us/cfr/t26/s52.4681-1/c/2/i: The Trust Territory of the Pacific Islands ceased to exist in 1994 when Palau gained independence, yet it is listed as current. -/
+noncomputable def f_b0f86bbf039f : Fault := { id := "b0f86bbf039f", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s52.4681-1», "c/2/i", some 22⟩, words := "Trust Territory of the Pacific Islands", evidence := .reading "Trust Territory of the Pacific Islands" "The Trust Territory of the Pacific Islands ceased to exist in 1994 when Palau gained independence, yet it is listed as current.", note := "The Trust Territory of the Pacific Islands ceased to exist in 1994 when Palau gained independence, yet it is listed as current." }
+/-- /us/cfr/t26/s601.103/c/3: The United States Claims Court was renamed the United States Court of Federal Claims in 1992. -/
+noncomputable def f_33d9cc0cca47 : Fault := { id := "33d9cc0cca47", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s601.103», "c/3", some 5⟩, words := "United States Claims Court", evidence := .reading "United States Claims Court" "The United States Claims Court was renamed the United States Court of Federal Claims in 1992.", note := "The United States Claims Court was renamed the United States Court of Federal Claims in 1992." }
 /-- /us/cfr/t26/s601.201/n: The IRS abolished its key district offices and district directors following the IRS Restructuring and Reform Act of 1998. -/
-noncomputable def f_3cfb9eddb22d : Fault := { id := "3cfb9eddb22d", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s601.201», "n", some 95⟩, words := "19 key district offices that process the applications", evidence := .reading "19 key district offices that process the applications" "The IRS abolished its key district offices and district directors following the IRS Restructuring and Reform Act of 1998.", note := "The IRS abolished its key district offices and district directors following the IRS Restructuring and Reform Act of 1998." }
+noncomputable def f_3cfb9eddb22d : Fault := { id := "3cfb9eddb22d", kind := .staleName, site := ⟨UsLaw.Cfr.T26.«s601.201», "n", some 99⟩, words := "19 key district offices that process the applications", evidence := .reading "19 key district offices that process the applications" "The IRS abolished its key district offices and district directors following the IRS Restructuring and Reform Act of 1998.", note := "The IRS abolished its key district offices and district directors following the IRS Restructuring and Reform Act of 1998." }
 /-- /us/cfr/t27/s28.281: The position of district director of customs was abolished in 1995 and replaced by port directors. -/
 noncomputable def f_f804718b54ca : Fault := { id := "f804718b54ca", kind := .staleName, site := ⟨UsLaw.Cfr.T27.«s28.281», "", none⟩, words := "district director of customs", evidence := .reading "district director of customs" "The position of district director of customs was abolished in 1995 and replaced by port directors.", note := "The position of district director of customs was abolished in 1995 and replaced by port directors." }
 /-- /us/cfr/t27/s555.11/2/c: The Immigration and Naturalization Service (INS) was abolished in 2003, with its functions transferred to the Department of Homeland Security. -/
@@ -208,7 +209,7 @@ noncomputable def f_95d59d18571f : Fault := { id := "95d59d18571f", kind := .sta
 /-- /us/cfr/t27/s555.26/d/6/ii/D: The Director of Central Intelligence was abolished in 2004 and replaced by the Director of National Intelligence and Director of the CIA. -/
 noncomputable def f_032969492f4e : Fault := { id := "032969492f4e", kind := .staleName, site := ⟨UsLaw.Cfr.T27.«s555.26», "d/6/ii/D", some 31⟩, words := "Director of Central Intelligence", evidence := .reading "Director of Central Intelligence" "The Director of Central Intelligence was abolished in 2004 and replaced by the Director of National Intelligence and Director of the CIA.", note := "The Director of Central Intelligence was abolished in 2004 and replaced by the Director of National Intelligence and Director of the CIA." }
 /-- /us/cfr/t27/s70.413/e: The Office of Emergency Preparedness was abolished in 1973, with disaster functions later moved to FEMA. -/
-noncomputable def f_0247b5aa07d5 : Fault := { id := "0247b5aa07d5", kind := .staleName, site := ⟨UsLaw.Cfr.T27.«s70.413», "e", some 12⟩, words := "Director, Office of Emergency Preparedness", evidence := .reading "Director, Office of Emergency Preparedness" "The Office of Emergency Preparedness was abolished in 1973, with disaster functions later moved to FEMA.", note := "The Office of Emergency Preparedness was abolished in 1973, with disaster functions later moved to FEMA." }
+noncomputable def f_0247b5aa07d5 : Fault := { id := "0247b5aa07d5", kind := .staleName, site := ⟨UsLaw.Cfr.T27.«s70.413», "e", some 14⟩, words := "Director, Office of Emergency Preparedness", evidence := .reading "Director, Office of Emergency Preparedness" "The Office of Emergency Preparedness was abolished in 1973, with disaster functions later moved to FEMA.", note := "The Office of Emergency Preparedness was abolished in 1973, with disaster functions later moved to FEMA." }
 /-- /us/cfr/t27/s70.435/f: The Office of Emergency Preparedness was abolished in 1973 by Reorganization Plan No. 1. -/
 noncomputable def f_c1687465c36f : Fault := { id := "c1687465c36f", kind := .staleName, site := ⟨UsLaw.Cfr.T27.«s70.435», "f", some 5⟩, words := "Director, Office of Emergency Preparedness", evidence := .reading "Director, Office of Emergency Preparedness" "The Office of Emergency Preparedness was abolished in 1973 by Reorganization Plan No. 1.", note := "The Office of Emergency Preparedness was abolished in 1973 by Reorganization Plan No. 1." }
 /-- /us/cfr/t27/s72.2/b: The U.S. Government Printing Office was renamed the Government Publishing Office in 2014. -/

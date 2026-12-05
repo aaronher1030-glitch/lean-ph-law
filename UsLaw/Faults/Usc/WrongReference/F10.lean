@@ -1,5 +1,5 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T49.S0
+import UsLaw.Usc.T49.S1
 import UsLaw.Usc.T49.S2
 import UsLaw.Usc.T49.S3
 import UsLaw.Usc.T49.S4
@@ -12,6 +12,8 @@ import UsLaw.Usc.T50.S1
 import UsLaw.Usc.T50.S2
 import UsLaw.Usc.T50.S3
 import UsLaw.Usc.T50.S4
+import UsLaw.Usc.T50.S5
+import UsLaw.Usc.T50.S6
 import UsLaw.Usc.T51.S0
 import UsLaw.Usc.T52.S0
 import UsLaw.Usc.T54.S0
@@ -19,12 +21,14 @@ import UsLaw.Usc.T54.S1
 import UsLaw.Usc.T6.S0
 import UsLaw.Usc.T6.S1
 import UsLaw.Usc.T7.S0
+import UsLaw.Usc.T7.S1
 import UsLaw.Usc.T7.S2
 import UsLaw.Usc.T7.S3
 import UsLaw.Usc.T7.S4
 import UsLaw.Usc.T7.S5
 import UsLaw.Usc.T7.S6
 import UsLaw.Usc.T7.S7
+import UsLaw.Usc.T7.S8
 
 namespace UsLaw.Faults.Usc.WrongReference.F10
 open UsLaw

@@ -1,1521 +1,1199 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T28.S1
 import UsLaw.Cfr.T29.S0
-import UsLaw.Cfr.T29.S7
-import UsLaw.Cfr.T29.S8
-import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T23.S0
-import UsLaw.Usc.T26.S1
-import UsLaw.Usc.T26.S5
-import UsLaw.Usc.T28.S2
+import UsLaw.Cfr.T29.S1
+import UsLaw.Cfr.T31.S17
+import UsLaw.Cfr.T31.S3
+import UsLaw.Usc.T11.S0
+import UsLaw.Usc.T25.S5
+import UsLaw.Usc.T28.S1
 import UsLaw.Usc.T29.S0
 import UsLaw.Usc.T29.S1
+import UsLaw.Usc.T29.S3
+import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T31.S1
 import UsLaw.Usc.T40.S0
 import UsLaw.Usc.T41.S0
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T44.S0
 import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T29.N1
 open UsLaw
 
-noncomputable def c_s4_123 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.123»,
+noncomputable def c_s10_22 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.22»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "allow reasonable variations, tolerances, and exemptions from Act", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "b", some 1⟩, rules := [{ kind := .procedure, who := "person requesting exemption", what := "show exemption is necessary and proper under statutory standards", quote := "" },
-        { kind := .procedure, who := "person requesting action", what := "submit safety or health request to Assistant Secretary", cond := ["wage payment or safety/health issues involved"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "c", some 2⟩, rules := [{ kind := .right, who := "public", what := "inspect official record of administrative action", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "d/1", some 4⟩, rules := [{ kind := .exemption, who := "common carrier mail contract", what := "exempt from Service Contract Act", cond := ["insubstantial portion of revenue"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "d/2", some 5⟩, rules := [{ kind := .exemption, who := "individual owner-operator mail contract", what := "exempt from Service Contract Act", cond := ["not contemplated owner-operator will hire service employee"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "d/3", some 6⟩, rules := [{ kind := .exemption, who := "carriage of freight or personnel", what := "exempt from Service Contract Act", cond := ["subject to rates covered by Interstate Commerce Act"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/1/i", some 9⟩, rules := [{ kind := .exemption, who := "equipment maintenance contract", what := "exempt from Service Contract Act", cond := ["conditions in paragraph (e)(1)(ii) met"], refs := [⟨UsLaw.Cfr.T29.«s4.123», "e/1/ii", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/1/i/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/1/i/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/1/i/C", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/1/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/1/ii/A", some 14⟩, rules := [{ kind := .effect, who := "items of equipment", what := "must be commercial items sold in substantial quantities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/1/ii/B", some 15⟩, rules := [{ kind := .effect, who := "contract services", what := "must be furnished at catalog or market prices", quote := "" },
-        { kind := .definition, who := "established catalog price", what := "price in regularly maintained catalog for general public", quote := "" },
-        { kind := .definition, who := "established market price", what := "current price established between buyers and sellers", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/1/ii/C", some 16⟩, rules := [{ kind := .duty, who := "contractor", what := "utilize same compensation plan as for commercial customers", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/1/ii/D", some 17⟩, rules := [{ kind := .duty, who := "contractor", what := "certify to provisions in paragraph (e)(1)(ii)", refs := [⟨UsLaw.Cfr.T29.«s4.123», "e/1/ii", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/1/iii/A", some 19⟩, rules := [{ kind := .duty, who := "contracting officer", what := "determine exemption applicability on or before contract award", when := "on or before contract award", refs := [⟨UsLaw.Cfr.T29.«s4.123», "e/1", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/1/iii/B", some 20⟩, rules := [{ kind := .duty, who := "prime contractor", what := "determine exemption applicability to subcontracts on or before award", when := "on or before subcontract award", refs := [⟨UsLaw.Cfr.T29.«s4.123», "e/1", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/1/iv/A", some 22⟩, rules := [{ kind := .effect, who := "prime contract", what := "becomes subject to Act upon Administrator's noncompliance determination", refs := [⟨UsLaw.Cfr.T29.«s4.5», "c", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/1/iv/B", some 23⟩, rules := [{ kind := .effect, who := "prime contractor", what := "responsible for subcontractor compliance with Service Contract Act", refs := [⟨UsLaw.Cfr.T29.«s4.114», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/i", some 25⟩, rules := [{ kind := .exemption, who := "specified commercial services contract", what := "exempt from Service Contract Act", cond := ["criteria in paragraph (e)(2)(ii) met"], exc := ["excluded by paragraph (e)(2)(iv)"], refs := [⟨UsLaw.Cfr.T29.«s4.123», "e/2/ii", some 33⟩, ⟨UsLaw.Cfr.T29.«s4.123», "e/2/iv", some 44⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/i/A", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/i/B", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/i/C", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/i/D", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/i/E", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/i/F", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/i/G", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/ii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/ii/A", some 34⟩, rules := [{ kind := .effect, who := "services", what := "must be commercial and sold regularly to general public", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/ii/B", some 35⟩, rules := [{ kind := .effect, who := "contract award", what := "must be sole source or based on non-price factors", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/ii/C", some 36⟩, rules := [{ kind := .effect, who := "contract prices", what := "must be catalog or market prices", quote := "" },
-        { kind := .definition, who := "established price", what := "price in regularly maintained schedule for general public", quote := "" },
-        { kind := .definition, who := "established market price", what := "current price substantiated independently", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/ii/D", some 37⟩, rules := [{ kind := .effect, who := "service employee", what := "must spend less than 20 percent time servicing contract", amt := "20 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/ii/E", some 38⟩, rules := [{ kind := .duty, who := "contractor", what := "utilize same compensation plan as for commercial customers", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/ii/F", some 39⟩, rules := [{ kind := .duty, who := "contracting officer", what := "determine in advance that all or nearly all offerors qualify", refs := [⟨UsLaw.Cfr.T29.«s4.123», "e/2/ii", some 33⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/ii/G", some 40⟩, rules := [{ kind := .duty, who := "contractor", what := "certify in contract to criteria compliance", refs := [⟨UsLaw.Cfr.T29.«s4.123», "e/2/ii/A", some 34⟩, ⟨UsLaw.Cfr.T29.«s4.123», "e/2/ii/C", some 36⟩, ⟨UsLaw.Cfr.T29.«s4.123», "e/2/ii/D", some 37⟩, ⟨UsLaw.Cfr.T29.«s4.123», "e/2/ii/E", some 38⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/iii/A", some 42⟩, rules := [{ kind := .effect, who := "prime contract", what := "becomes subject to Act upon Administrator's noncompliance determination", refs := [⟨UsLaw.Cfr.T29.«s4.5», "c", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/iii/B", some 43⟩, rules := [{ kind := .effect, who := "prime contractor", what := "responsible for subcontractor compliance with Act", refs := [⟨UsLaw.Cfr.T29.«s4.114», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/iv", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/iv/A", some 45⟩, rules := [{ kind := .prohibition, who := "solicitations and contracts", what := "exempt under paragraph (e)(2) if under Javits-Wagner-O'Day Act", refs := [⟨UsLaw.Cfr.T29.«s4.123», "e/2", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/iv/B", some 46⟩, rules := [{ kind := .prohibition, who := "solicitations and contracts", what := "exempt under paragraph (e)(2) if for facility operation", refs := [⟨UsLaw.Cfr.T29.«s4.123», "e/2", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.123», "e/2/iv/C", some 47⟩, rules := [{ kind := .prohibition, who := "solicitations and contracts", what := "exempt under paragraph (e)(2) if subject to section 4(c)", refs := [⟨UsLaw.Cfr.T29.«s4.123», "e/2", some 24⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 46, some 47] }
-
-noncomputable def c_s4_130 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a", some 0⟩, rules := [{ kind := .effect, who := "covered service contracts", what := "includes illustrated types of service contracts", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/10", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/11", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/12", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/13", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/14", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/15", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/16", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/17", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/18", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/19", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/20", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/21", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/22", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/23", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/24", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/25", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/26", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/27", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/28", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/29", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/30", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/31", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/32", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/33", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/34", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/35", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/36", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/37", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/38", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/39", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/40", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/41", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/42", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/43", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/44", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/45", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/46", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/47", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/48", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/49", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/50", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/51", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/52", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/53", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/54", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.130», "a/55", some 55⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55] }
-
-noncomputable def c_s4_131 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.131»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.131», "a", some 0⟩, rules := [{ kind := .effect, who := "Act", what := "apply to contract", cond := ["principal purpose is furnishing services using service employees"], exc := ["an exemption applies"], refs := [⟨UsLaw.Cfr.T29.«s4.115», "", none⟩], quote := "the Act will apply to the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.131», "b", some 1⟩, rules := [{ kind := .effect, who := "contract for maintenance and repair of typewriters", what := "remain subject to the Act", quote := "the contract remains subject to the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.131», "c", some 2⟩, rules := [{ kind := .effect, who := "contract for recurrent supply of laundered items", what := "be covered by the Act", quote := "typical of those intended to be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.131», "d", some 3⟩, rules := [{ kind := .effect, who := "rental of equipment with operators for services", what := "be covered by the Act", exc := ["for construction of public building or work"], refs := [⟨UsLaw.Cfr.T29.«s4.116», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.130», "", none⟩], quote := "rental of equipment with operators for" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.131», "e", some 4⟩, rules := [{ kind := .effect, who := "contracts for data collection, surveys, computer services", what := "be within general coverage of the Act", quote := "Contracts for data collection, surveys, computer" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.131», "f", some 5⟩, rules := [{ kind := .effect, who := "contract exchanging government tangible items for services", what := "be covered by the Act", cond := ["furnishing services is principal purpose", "principal purpose is not sales"], refs := [⟨UsLaw.Cfr.T29.«s4.111», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s4.116», "b", some 1⟩], quote := "Contracts under which the contractor receives" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s4_132 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.132»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.132», "", none⟩, rules := [{ kind := .effect, who := "service specifications in combined contract", what := "be subject to the Act", cond := ["principal purpose is to furnish services"], exc := ["specifications subject to Walsh-Healey or Davis-Bacon"], refs := [⟨UsLaw.Cfr.T29.«s4.116», "c", some 2⟩], quote := "the Act would apply to service" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_133 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.133»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.133», "a", some 0⟩, rules := [{ kind := .effect, who := "covered contract", what := "be covered regardless of direct beneficiary or funding", cond := ["principal purpose is services by service employees"], quote := "covered by the Act, regardless of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.133», "b", some 1⟩, rules := [{ kind := .exemption, who := "concession contract providing specified public services", what := "be exempt from provisions of the Act", exc := ["contract includes substantial requirements for other services"], refs := [⟨UsLaw.Cfr.T29.«s4.123», "", none⟩], quote := "concession contracts (such as those entered" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4_134 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.134»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.134», "a", some 0⟩, rules := [{ kind := .exemption, who := "contracts entered into by non-federal non-DC agencies", what := "be excluded from purview of the Act", refs := [⟨UsLaw.Cfr.T29.«s4.107», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.108», "", none⟩], quote := "not within the purview of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.134», "b", some 1⟩, rules := [{ kind := .exemption, who := "contracts not principally for services by service employees", what := "be excluded from coverage of the Act", refs := [⟨UsLaw.Cfr.T29.«s4.111», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.112», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.113», "", none⟩], quote := "Clearly outside the Act's coverage for" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.134», "c", some 2⟩, rules := [{ kind := .effect, who := "contracts ordinarily non-service", what := "be subject to Act if chiefly for services", quote := "facts would show its purpose to" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s10.22», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor", what := "pay workers no less than applicable EO minimum wage", exc := ["worker is exempt under § 10.4"], refs := [⟨UsLaw.Cfr.T29.«s10.4», "", none⟩], quote := "contractor must pay each worker performing work" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.22», "b", some 1⟩, rules := [{ kind := .prohibition, who := "contractor", what := "discharge minimum wage obligation by furnishing fringe benefits or cash equivalent", quote := "contractor may not discharge any part of its minimum" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.22», "c", some 2⟩, rules := [{ kind := .permission, who := "contractor", what := "satisfy wage obligation to tipped employee via cash wage and tip credit", refs := [⟨UsLaw.Cfr.T29.«s10.28», "", none⟩], quote := "contractor may satisfy the wage payment obligation to a" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s4_140 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.140»,
+noncomputable def c_s10_23 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.23»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.140», "", none⟩, rules := [{ kind := .other, who := "contractor obligations", what := "differ depending on whether contract exceeds $2,500", amt := "$2,500", refs := [⟨UsLaw.Cfr.T29.«s4.6», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.104», "", none⟩], quote := "differ in the case of a" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s10.23», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.23», "a", some 0⟩, rules := [{ kind := .permission, who := "contractor", what := "make deductions required by Federal, State, or local law", quote := "Deduction required by Federal, State, or local law" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.23», "b", some 1⟩, rules := [{ kind := .permission, who := "contractor", what := "make deductions for payments to third parties under court order", quote := "Deduction for payments made to third parties pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.23», "c", some 2⟩, rules := [{ kind := .permission, who := "contractor", what := "make deductions directed by voluntary assignment of worker", quote := "Deduction directed by a voluntary assignment of the worker" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.23», "d", some 3⟩, rules := [{ kind := .permission, who := "contractor", what := "make deductions for reasonable cost of board, lodging, or facilities", refs := [⟨UsLaw.Usc.T29.«s203», "m", some 37⟩], quote := "Deduction for the reasonable cost or fair value" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s10_24 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s10.24», "a", some 0⟩, rules := [{ kind := .effect, who := "overtime payment", what := "overtime pay is not less than 1.5 times regular rate", when := "for hours worked over 40 in workweek", quote := "overtime payment of not less than one and one-half" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.24», "b", some 1⟩, rules := [{ kind := .effect, who := "regular rate of pay", what := "includes cash wages and tip credit but excludes excess tips", refs := [⟨UsLaw.Cfr.T29.«s10.22», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s10.28», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s10.28», "a/2", some 5⟩], quote := "regular rate of pay includes both the cash wages" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_25 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s10.25», "", none⟩, rules := [{ kind := .duty, who := "contractor", what := "make wage payments within one pay period; pay period semi-monthly max", quote := "Wage payments to workers shall be made no later" }] }],
     worded := [none] }
 
-noncomputable def c_s4_141 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.141»,
+noncomputable def c_s10_26 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.26»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.141», "a", some 0⟩, rules := [{ kind := .effect, who := "contract amount", what := "be measured by agreed consideration", amt := "$2,500", quote := "contract amount is measured by the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.141», "b", some 1⟩, rules := [{ kind := .effect, who := "aggregate contract amount", what := "be determined by grouped bids or transactions", amt := "$2,500", refs := [⟨UsLaw.Cfr.T29.«s4.142», "b", some 1⟩], quote := "total award to such person will" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.141», "c", some 2⟩, rules := [{ kind := .effect, who := "contract issued in excess of $2,500", what := "govern despite prompt payment or penalty deductions", amt := "$2,500", quote := "this amount will govern for purposes" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor", what := "make, maintain for three years, and make available specified records", refs := [⟨UsLaw.Cfr.T29.«s10.26», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s10.26», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s10.26», "a/3", some 3⟩, ⟨UsLaw.Cfr.T29.«s10.26», "a/4", some 4⟩, ⟨UsLaw.Cfr.T29.«s10.26», "a/5", some 5⟩, ⟨UsLaw.Cfr.T29.«s10.26», "a/6", some 6⟩], quote := "make and maintain, for three years, records containing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "record worker name, address, and social security number", refs := [⟨UsLaw.Cfr.T29.«s10.26», "a", some 0⟩], quote := "Name, address, and social security number of each" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contractor", what := "record worker occupation or classification", refs := [⟨UsLaw.Cfr.T29.«s10.26», "a", some 0⟩], quote := "worker's occupation(s) or classification(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "a/3", some 3⟩, rules := [{ kind := .duty, who := "contractor", what := "record rate or rates of wages paid", refs := [⟨UsLaw.Cfr.T29.«s10.26», "a", some 0⟩], quote := "rate or rates of wages paid" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "a/4", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "record number of daily and weekly hours worked", refs := [⟨UsLaw.Cfr.T29.«s10.26», "a", some 0⟩], quote := "number of daily and weekly hours worked by each" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "a/5", some 5⟩, rules := [{ kind := .duty, who := "contractor", what := "record any deductions made", refs := [⟨UsLaw.Cfr.T29.«s10.26», "a", some 0⟩], quote := "Any deductions made" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "a/6", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "record total wages paid", refs := [⟨UsLaw.Cfr.T29.«s10.26», "a", some 0⟩], quote := "total wages paid" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "b", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "permit Wage and Hour Division to conduct worker interviews during work hours", quote := "contractor shall permit authorized representatives of the Wage" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.26», "c", some 8⟩, rules := [{ kind := .other, who := "contractor", what := "recordkeeping duties under other labor acts not limited or modified", quote := "Nothing in this part limits or otherwise modifies" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s10_27 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s10.27», "", none⟩, rules := [{ kind := .duty, who := "contractor", what := "pay wages free and clear; kickbacks directly or indirectly prohibited", exc := ["deduction permitted under § 10.23"], refs := [⟨UsLaw.Cfr.T29.«s10.23», "", none⟩], quote := "wages paid to workers performing on or in connection" }] }],
+    worded := [none] }
+
+noncomputable def c_s10_28 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.28»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "tipped employee cash wage", what := "$4.90 an hour", when := "beginning on January 1, 2015", quote := "$4.90 an hour beginning on January" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "tipped employee cash wage", what := "prior cash wage plus lesser of $0.95 or 70% target", when := "succeeding 1-year periods until 70%", refs := [⟨UsLaw.Cfr.T29.«s10.28», "a/1/i", some 2⟩], quote := "the hourly cash wage applicable in the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a/1/iii", some 4⟩, rules := [{ kind := .effect, who := "tipped employee cash wage", what := "70% of Executive Order wage rounded to $0.05", when := "subsequent years", quote := "70 percent of the wage in effect" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a/2", some 5⟩, rules := [{ kind := .effect, who := "tip credit", what := "difference between cash wage and Executive Order wage", refs := [⟨UsLaw.Cfr.T29.«s10.28», "a/1", some 1⟩], quote := "equal to the difference between the hourly" },
+        { kind := .duty, who := "employer", what := "increase cash wage to make up tip shortfall", cond := ["tips received are less than tip credit"], refs := [⟨UsLaw.Cfr.T29.«s10.28», "a/1", some 1⟩], quote := "employer must increase the cash wage paid" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a/3", some 6⟩, rules := [{ kind := .permission, who := "employer", what := "pay higher cash wage and take lower tip credit", refs := [⟨UsLaw.Cfr.T29.«s10.28», "a/1", some 1⟩], quote := "employer may pay a higher cash wage" },
+        { kind := .prohibition, who := "employer", what := "pay lower cash wage and take greater tip credit", refs := [⟨UsLaw.Cfr.T29.«s10.28», "a/1", some 1⟩], quote := "may not pay a lower cash wage" },
+        { kind := .duty, who := "employer", what := "pay balance of claimed tip credit on regular payday", cond := ["worker received less than claimed tip credit"], quote := "employer is required to pay the balance" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "a/4", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "pay cash difference if another law requires higher wage", cond := ["another law requires higher wage"], refs := [⟨UsLaw.Usc.T41.«s6701», "", none⟩], quote := "employer shall pay additional cash wages equal" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/1", some 9⟩, rules := [{ kind := .definition, who := "tipped employee", what := "covered worker customarily and regularly receiving over $30/month tips", refs := [⟨UsLaw.Cfr.T29.«s10.2», "", none⟩], quote := "“tipped employee” when he or she customarily" },
+        { kind := .duty, who := "employer", what := "pay full minimum wage without tip credit", cond := ["worker does not receive over $30/month tips"], quote := "must receive the full minimum wage in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/2", some 10⟩, rules := [{ kind := .effect, who := "dual jobs employee", what := "engaged in tipped occupation only when employed as server", cond := ["receives at least $30/month in tips"], quote := "engaged in a tipped occupation only when" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3", some 11⟩, rules := [{ kind := .permission, who := "employer", what := "take tip credit only for tipped occupation work", quote := "employer may only take a tip credit" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/i/A", some 13⟩, rules := [{ kind := .definition, who := "work that is part of the tipped occupation", what := "work that produces tips", quote := "Work that produces tips" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/i/B", some 14⟩, rules := [{ kind := .definition, who := "work that is part of the tipped occupation", what := "work directly supporting tip-producing work not substantial", quote := "Work that directly supports the tip-producing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/ii/A", some 16⟩, rules := [{ kind := .definition, who := "tip-producing work", what := "work providing service to customers for which employee receives tips", quote := "any work performed by a tipped employee" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/ii/B", some 17⟩, rules := [{ kind := .other, who := "Administrator", what := "illustrative examples of tip-producing work", quote := "The following examples illustrate tip-producing work" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/iii/A", some 19⟩, rules := [{ kind := .definition, who := "directly supporting work", what := "work in preparation of or assisting tip-producing work", quote := "work performed by a tipped employee in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/iii/B", some 20⟩, rules := [{ kind := .other, who := "Administrator", what := "illustrative examples of directly supporting work", quote := "The following examples illustrate tasks that are" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/iv", some 21⟩, rules := [{ kind := .permission, who := "employer", what := "take tip credit for directly supporting work", exc := ["performed for a substantial amount of time"], quote := "employer can take a tip credit for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/iv/A", some 22⟩, rules := [{ kind := .prohibition, who := "employer", what := "take tip credit exceeding 20 percent workweek tolerance", cond := ["directly supporting work exceeds 20 percent tolerance"], quote := "employer cannot take a tip credit for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/iv/B", some 23⟩, rules := [{ kind := .prohibition, who := "employer", what := "take tip credit for continuous supporting work over 30 minutes", cond := ["directly supporting work exceeds continuous 30 minutes"], refs := [⟨UsLaw.Cfr.T29.«s10.28», "b/3/iv/A", some 22⟩], quote := "employer cannot take a tip credit for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/v/A", some 25⟩, rules := [{ kind := .definition, who := "work that is not part of the tipped occupation", what := "work neither providing customer service for tips nor directly supporting", quote := "any work that does not provide service" },
+        { kind := .prohibition, who := "employer", what := "take tip credit for work not part of occupation", cond := ["employee performs work outside tipped occupation"], quote := "employer may not take a tip credit" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "b/3/v/B", some 26⟩, rules := [{ kind := .other, who := "Administrator", what := "illustrative examples of non-tipped work", quote := "The following examples illustrate work that is" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "c", some 27⟩, rules := [{ kind := .definition, who := "tip", what := "sum presented by customer as gift or gratuity", quote := "sum presented by a customer as a" },
+        { kind := .effect, who := "non-cash special gifts", what := "not counted as tips for determining wages paid", quote := "Special gifts in forms other than money" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "d/1", some 29⟩, rules := [{ kind := .effect, who := "compulsory service charge", what := "not a tip for tipped employee determination", quote := "compulsory charge for service, such as 15" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "d/2", some 30⟩, rules := [{ kind := .permission, who := "employer", what := "use distributed service charges to satisfy minimum wage", quote := "they may be used in their entirety" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "e", some 31⟩, rules := [{ kind := .permission, who := "employer", what := "implement mandatory tip pools without maximum contribution percentage", quote := "There is no maximum contribution percentage on" },
+        { kind := .duty, who := "employer", what := "notify employees of required tip pool contribution", quote := "employer must notify its employees of any" },
+        { kind := .prohibition, who := "employer", what := "retain employees' tips for any other purpose", quote := "may not retain any of the employees'" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.28», "f", some 32⟩, rules := [{ kind := .duty, who := "employer", what := "inform tipped employees in advance of tip credit terms", exc := ["employer does not take tip credit"], refs := [⟨UsLaw.Cfr.T29.«s10.28», "a/1", some 1⟩], quote := "employer must inform the tipped employee of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s10_29 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s10.29», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor", what := "notify workers of applicable minimum wage rate", quote := "contractor must notify all workers performing work" },
+        { kind := .permission, who := "contractor", what := "satisfy notice by posting wage determination at worksite", cond := ["covered by Service Contract Act or Davis-Bacon"], quote := "contractor may meet this requirement by posting" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.29», "b", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "post Department of Labor notice at worksite", cond := ["workers' wages are governed by FLSA"], quote := "contractor must post a notice provided by" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.29», "c", some 2⟩, rules := [{ kind := .permission, who := "contractor", what := "post required notice electronically", cond := ["contractor customarily posts notices electronically", "displayed prominently"], quote := "Contractors that customarily post notices to workers" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s4_142 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.142»,
+noncomputable def c_s10_3 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.142», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor and contracting agency", what := "include § 4.6 clauses in indefinite contracts", exc := ["contracting officer definitely knows amount won't exceed $2,500"], amt := "$2,500", refs := [⟨UsLaw.Cfr.T29.«s4.6», "", none⟩], quote := "required to contain the clauses prescribed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.142», "b", some 1⟩, rules := [{ kind := .effect, who := "blanket service ordering agreement or call contract", what := "be indefinite amount contract subject to paragraph (a)", refs := [⟨UsLaw.Cfr.T29.«s4.142», "a", some 0⟩], quote := "Since the amount of the contract" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "a", some 0⟩, rules := [{ kind := .effect, who := "part 10", what := "applies to new Federal contracts meeting specified conditions", exc := ["excluded by § 10.4"], refs := [⟨UsLaw.Cfr.T29.«s10.4», "", none⟩, ⟨UsLaw.Cfr.T29.«s10.3», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T29.«s10.3», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T29.«s10.3», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T29.«s10.3», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T29.«s10.3», "a/2", some 6⟩], quote := "This part applies to any new contract" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "a/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "b", some 7⟩, rules := [{ kind := .effect, who := "part 10", what := "applies to SCA or DBA prime contracts at statutory thresholds", refs := [⟨UsLaw.Usc.T40.«s3141», "", none⟩, ⟨UsLaw.Usc.T41.«s6701», "", none⟩], quote := "applies to prime contracts only at the" },
+        { kind := .effect, who := "part 10", what := "applies to FLSA prime contracts exceeding micro-purchase threshold", refs := [⟨UsLaw.Usc.T29.«s201», "", none⟩, ⟨UsLaw.Usc.T41.«s1902», "a", some 0⟩], quote := "prime contract exceeds the micro-purchase threshold," }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "c", some 8⟩, rules := [{ kind := .effect, who := "part 10", what := "applies only to Federal contract performance within United States", quote := "only applies to contracts with the Federal" },
+        { kind := .effect, who := "Executive Order 13658 and part 10", what := "applies only to contract portion performed within United States", quote := "apply with respect to that part of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.3», "d", some 9⟩, rules := [{ kind := .exemption, who := "manufacturing or furnishing contracts subject to Walsh-Healey Act", what := "exempt from part 10", refs := [⟨UsLaw.Usc.T41.«s6501», "", none⟩], quote := "This part does not apply to contracts" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s10_4 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "a", some 0⟩, rules := [{ kind := .exemption, who := "grants under Federal Grant and Cooperative Agreement Act", what := "exempt from part 10", refs := [⟨UsLaw.Usc.T31.«s6301», "", none⟩], quote := "requirements of this part do not apply" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "b", some 1⟩, rules := [{ kind := .exemption, who := "contracts, agreements, and grants to Indian Tribes under ISDEAA", what := "exempt from part 10", refs := [⟨UsLaw.Usc.T25.«s450», "", none⟩], quote := "part does not apply to contracts and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "c", some 2⟩, rules := [{ kind := .exemption, who := "construction procurement contracts not covered by Davis-Bacon Act", what := "exempt from part 10", refs := [⟨UsLaw.Usc.T40.«s3141», "", none⟩], quote := "contracts for construction that are not covered" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "d", some 3⟩, rules := [{ kind := .exemption, who := "service contracts exempted from Service Contract Act", what := "exempt from part 10", exc := ["expressly covered by § 10.3(a)(1)(iii) or (iv)"], refs := [⟨UsLaw.Cfr.T29.«s10.3», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T29.«s10.3», "a/1/iv", some 5⟩, ⟨UsLaw.Usc.T41.«s6702», "b", some 4⟩], quote := "not subject to this part." }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "e", some 4⟩, rules := [{ kind := .exemption, who := "employees exempt from FLSA minimum wage", what := "exempt from part 10", exc := ["covered by Davis-Bacon Act or Service Contract Act"], refs := [⟨UsLaw.Usc.T29.«s206», "a/1", some 1⟩, ⟨UsLaw.Usc.T29.«s213», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s214», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s214», "b", some 1⟩, ⟨UsLaw.Usc.T40.«s3141», "", none⟩, ⟨UsLaw.Usc.T41.«s6701», "", none⟩], quote := "does not apply to employees who are" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "e/1", some 5⟩, rules := [{ kind := .exemption, who := "learners, apprentices, or messengers under 29 U.S.C. 214(a) certificates", what := "exempt from part 10", refs := [⟨UsLaw.Usc.T29.«s214», "a", some 0⟩], quote := "does not apply to learners, apprentices, or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "e/2", some 6⟩, rules := [{ kind := .exemption, who := "student workers under 29 U.S.C. 214(b) special certificates", what := "exempt from part 10", refs := [⟨UsLaw.Usc.T29.«s214», "b", some 1⟩], quote := "does not apply to student workers whose" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "e/3", some 7⟩, rules := [{ kind := .exemption, who := "individuals employed in executive, administrative, or professional capacity", what := "exempt from part 10", quote := "does not apply to workers who are" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.4», "f", some 8⟩, rules := [{ kind := .exemption, who := "FLSA workers in connection with covered contracts under 20% hours", what := "exempt from part 10", quote := "does not apply to FLSA-covered workers" },
+        { kind := .effect, who := "workers performing directly on covered contracts", what := "not exempt under paragraph (f)", refs := [⟨UsLaw.Cfr.T29.«s10.4», "f", some 8⟩], quote := "exclusion is inapplicable to covered workers performing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s10_41 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s10.41», "a", some 0⟩, rules := [{ kind := .permission, who := "any person", what := "file Executive Order or part complaint with Wage and Hour", quote := "may file a complaint with any office" },
+        { kind := .duty, who := "Wage and Hour Division", what := "accept complaint in any language", cond := ["complainant unable to file in English"], quote := "Wage and Hour Division will accept the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.41», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Department of Labor", what := "disclose identity of complainant or confidential source", exc := ["prior consent of individual", "to Federal officials"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "shall not be disclosed in any manner" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s4_143 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.143»,
+noncomputable def c_s10_42 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.42»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.143», "a", some 0⟩, rules := [{ kind := .effect, who := "changed service contract", what := "apply Act as to wholly new contract", cond := ["significant changes made affecting labor requirements"], quote := "provisions of the Act and the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.143», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting agency", what := "insert new or revised wage determination", when := "term of existing contract extended", refs := [⟨UsLaw.Cfr.T29.«s4.5», "", none⟩], quote := "require the insertion of a new" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4_144 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.144»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.144», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "obtain and insert wage determination and clauses", when := "contract modified so amount may exceed $2,500", amt := "$2,500", quote := "contracting officer shall immediately obtain a" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s10.42», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "resolve complaint through conciliation", when := "after receipt of a complaint", quote := "Administrator may seek to resolve the matter" }] }],
     worded := [none] }
 
-noncomputable def c_s4_145 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.145»,
+noncomputable def c_s10_43 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.43»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.145», "a", some 0⟩, rules := [{ kind := .effect, who := "multi-year contract subject to annual appropriations", what := "be deemed entered into on fiscal anniversary date", refs := [⟨UsLaw.Cfr.T29.«s4.143», "b", some 1⟩], quote := "deemed entered into upon the contract" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.145», "b", some 1⟩, rules := [{ kind := .effect, who := "multi-year contract not subject to annual appropriations", what := "be treated as new contract every two years", exc := ["contracting agency is notified to contrary"], quote := "treated as wholly new contracts for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4_146 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.146»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.146», "", none⟩, rules := [{ kind := .duty, who := "covered contractor", what := "compensate employees for preliminary training or phase-in work", refs := [⟨UsLaw.Cfr.T29.«s4.179», "", none⟩], quote := "must be compensated for even though" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s10.43», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "investigate possible violations and inspect records and interview workers", quote := "Administrator may investigate possible violations of the" },
+        { kind := .duty, who := "Federal agencies and contractors", what := "cooperate with authorized Department of Labor representatives in investigations", quote := "Federal agencies and contractors shall cooperate with" }] }],
     worded := [none] }
 
-noncomputable def c_s4_150 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.150»,
+noncomputable def c_s10_44 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.44»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.150», "", none⟩, rules := [{ kind := .duty, who := "covered contractor", what := "pay service employees FLSA minimum or higher wage", refs := [⟨UsLaw.Cfr.T29.«s4.115», "", none⟩, ⟨UsLaw.Usc.T29.«s206», "a/1", some 1⟩], quote := "must be paid wages at a" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_151 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.151»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.151», "", none⟩, rules := [{ kind := .effect, who := "service employee", what := "labor standards requirements apply to service employees", cond := ["contract exceeds $2,500", "entered by US or DC"], exc := ["otherwise specifically provided"], refs := [⟨UsLaw.Cfr.T29.«s4.113», "b", some 5⟩], quote := "apply to all service employees engaged" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_152 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.152»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.152», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor", what := "pay not less than established applicable rate", refs := [⟨UsLaw.Cfr.T29.«s4.6», "b/2", some 3⟩], quote := "must be paid not less than" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.152», "b", some 1⟩, rules := [{ kind := .effect, who := "employee", what := "actual duties govern classification and pay rate", quote := "duties which an employee actually performs" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.152», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "contractor", what := "establish lower level through conformance", cond := ["lowest level listed for classification family"], refs := [⟨UsLaw.Cfr.T29.«s4.6», "b/2", some 3⟩], quote := "establishment of a lower level through" },
-        { kind := .prohibition, who := "contractor", what := "conform trainee classifications", quote := "trainee classifications cannot be conformed" },
-        { kind := .permission, who := "contractor", what := "use skilled maintenance trade helpers", cond := ["listed on wage determination"], quote := "may also be used if listed" },
-        { kind := .prohibition, who := "contractor", what := "conform skilled maintenance trade helpers", quote := "but cannot be conformed" },
-        { kind := .prohibition, who := "contractor", what := "artificially split or subdivide listed classifications", quote := "Conformance may not be used to" },
-        { kind := .permission, who := "contractor", what := "use conforming procedures", cond := ["work not within listed classification scope"], quote := "conforming procedures may be used if" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.152», "c/2", some 4⟩, rules := [{ kind := .permission, who := "contractor", what := "pay subminimum rates under specified conditions", refs := [⟨UsLaw.Cfr.T29.«s4.6», "o", some 45⟩, ⟨UsLaw.Cfr.T29.«s4.6», "p", some 49⟩], quote := "Subminimum rates for apprentices, student learners" }] }],
-    worded := [some 0, some 1, some 3, some 4] }
-
-noncomputable def c_s4_153 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.153»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.153», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "pay FLSA section 6(a)(1) minimum wage", cond := ["employees necessary but not directly engaged"], exc := ["specifically exempt"], refs := [⟨UsLaw.Cfr.T29.«s4.150», "", none⟩], quote := "subject to the minimum wage provision" },
-        { kind := .duty, who := "employer", what := "pay conformed wages and fringe benefits", cond := ["rates not specified for performing class"], refs := [⟨UsLaw.Cfr.T29.«s4.6», "b", some 1⟩], quote := "required to pay the monetary wages" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_154 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.154»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.154», "", none⟩, rules := [{ kind := .effect, who := "service employee", what := "safety, health, and notice requirements apply", exc := ["specific exemption"], refs := [⟨UsLaw.Cfr.T29.«s4.183», "", none⟩], quote := "are applicable, in the absence of" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_155 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.155»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.155», "", none⟩, rules := [{ kind := .definition, who := "service employee", what := "person performing work called for by contract", exc := ["discussed in § 4.156"], refs := [⟨UsLaw.Cfr.T29.«s4.156», "", none⟩], quote := "is, per se, a service employee" },
-        { kind := .duty, who := "contractor", what := "compensate service employees per Act's requirements", quote := "must be compensated in accordance with" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_156 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.156»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.156», "", none⟩, rules := [{ kind := .exemption, who := "executive, administrative, or professional employee", what := "excluded from definition of service employee", cond := ["meets tests in 29 CFR 541"], quote := "does not include persons employed in" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_159 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.159»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.159», "", none⟩, rules := [{ kind := .prohibition, who := "contractor", what := "pay employees less than FLSA minimum wage", refs := [⟨UsLaw.Cfr.T29.«s4.6», "", none⟩], quote := "shall pay any employee engaged in" },
-        { kind := .effect, who := "contractor", what := "FLSA minimum wage increase automatically increases contract minimum", when := "on its effective date", quote := "any increase in such Fair Labor" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_160 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.160», "", none⟩, rules := [{ kind := .duty, who := "contractor", what := "pay all employees FLSA minimum wage", quote := "required to pay all employees, including" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_161 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.161»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.161», "", none⟩, rules := [{ kind := .duty, who := "contracting agency", what := "specify minimum monetary wages in covered contract", cond := ["contract in excess of $2,500"], refs := [⟨UsLaw.Cfr.T29.«s4.6», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.163», "", none⟩], quote := "shall contain a provision specifying the" },
-        { kind := .prohibition, who := "contractor", what := "pay wages lower than FLSA minimum wage", quote := "In no case may such wages" },
-        { kind := .duty, who := "employer", what := "pay amended FLSA rate if determined wages fall below", when := "as of effective date", quote := "obligated under section 2(b)(1) of" },
-        { kind := .effect, who := "contractor", what := "wage rate continues throughout contract performance", exc := ["FLSA change", "contract modification", "4(c) applies"], refs := [⟨UsLaw.Cfr.T29.«s4.5», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s4.5», "c", some 14⟩, ⟨UsLaw.Cfr.T29.«s4.143», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.144», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.145», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.163», "", none⟩], quote := "will continue to apply throughout the" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_162 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.162»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.162», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting agency", what := "specify fringe benefits in covered contract", cond := ["contract in excess of $2,500"], refs := [⟨UsLaw.Cfr.T29.«s4.163», "", none⟩], quote := "shall contain a provision specifying the" },
-        { kind := .definition, who := "fringe benefits", what := "specified health, retirement, disability, and other benefits", quote := "fringe benefits include medical or hospital" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.162», "b", some 1⟩, rules := [{ kind := .effect, who := "contractor", what := "subsequent prevailing determinations do not alter contract benefits", exc := ["contracts not yet awarded", "contract changes"], refs := [⟨UsLaw.Cfr.T29.«s4.5», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s4.6», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.143», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.144», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.145», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.163», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.170», "", none⟩], quote := "A change in the fringe benefits" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4_163 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.163»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.163», "a", some 0⟩, rules := [{ kind := .prohibition, who := "contractor or subcontractor", what := "pay service employee less than predecessor collective bargaining wages and fringes", exc := ["Secretary finds variance after hearing"], refs := [⟨UsLaw.Cfr.T29.«s4.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.163», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.163», "b", some 1⟩, rules := [{ kind := .duty, who := "successor contractor", what := "pay wages and fringes in predecessor collective bargaining agreement", exc := ["variation in § 4.1b(b) applies"], refs := [⟨UsLaw.Cfr.T29.«s4.1b», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.163», "c", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "issue new wage determination per ALJ or ARB decision", cond := ["variance found at hearing"], refs := [⟨UsLaw.Cfr.T29.«s4.10», "", none⟩], quote := "" },
-        { kind := .duty, who := "contracting officer", what := "amend solicitation or contract to incorporate new wage determination", cond := ["new wage determination issued after variance hearing"], refs := [⟨UsLaw.Cfr.T29.«s4.163», "c", some 2⟩], quote := "" },
-        { kind := .effect, who := "new wage determination", what := "applies as of date of ALJ or ARB decision", refs := [⟨UsLaw.Cfr.T29.«s4.163», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.163», "d", some 3⟩, rules := [{ kind := .effect, who := "section 4(c) requirements", what := "apply only to successor contracts in excess of $2,500", amt := "$2500", refs := [⟨UsLaw.Cfr.T29.«s4.141», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.142», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.163», "e", some 4⟩, rules := [{ kind := .effect, who := "section 4(c) provisions", what := "apply without regard to whether successor was predecessor contractor", refs := [⟨UsLaw.Cfr.T29.«s4.143», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.144», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.145», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.163», "f", some 5⟩, rules := [{ kind := .effect, who := "section 4(c) provisions", what := "apply only if predecessor employees paid per collective bargaining agreement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.163», "g", some 6⟩, rules := [{ kind := .effect, who := "section 4(c) protections", what := "follow identifiable work requirements into reconfigured contracts", cond := ["services furnished in same locality"], refs := [⟨UsLaw.Cfr.T29.«s4.163», "i", some 8⟩], quote := "" },
-        { kind := .effect, who := "predecessor contract covering greater portion of work", what := "deemed the predecessor contract for section 4(c) purposes", cond := ["multiple predecessor contracts for same work function"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.163», "h", some 7⟩, rules := [{ kind := .effect, who := "section 4(c) requirements", what := "apply to full term successor contract despite service interruption", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.163», "i", some 8⟩, rules := [{ kind := .effect, who := "section 4(c) requirements", what := "apply to contracts for substantially same services in same locality", refs := [⟨UsLaw.Cfr.T29.«s4.4», "a/2", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.163», "j", some 9⟩, rules := [{ kind := .permission, who := "contractor", what := "satisfy fringe benefit obligations by equivalent benefits or cash", refs := [⟨UsLaw.Cfr.T29.«s4.177», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.163», "k", some 10⟩, rules := [{ kind := .prohibition, who := "successor contractor", what := "include board or lodging costs as minimum wage", exc := ["predecessor collective bargaining agreement allowed deduction"], refs := [⟨UsLaw.Cfr.T29.«s4.167», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "successor contractor", what := "take tip credit toward minimum wage requirements", exc := ["predecessor collective bargaining agreement allowed tip credit"], refs := [⟨UsLaw.Cfr.T29.«s4.6», "q", some 50⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s4_165 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.165»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.165», "a/1", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "pay monetary wages promptly within one pay period following earning", refs := [⟨UsLaw.Cfr.T29.«s4.177», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "employer", what := "make deductions, rebates, or refunds from monetary wages", exc := ["authorized by regulation"], refs := [⟨UsLaw.Cfr.T29.«s4.167», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.168», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.165», "a/2", some 2⟩, rules := [{ kind := .effect, who := "wage and fringe benefit determinations", what := "apply equally to temporary, part-time, and full-time service employees", exc := ["express limitation"], refs := [⟨UsLaw.Cfr.T29.«s4.176», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.165», "b", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "calculate wages and hours on fixed regularly recurring workweek", quote := "" },
-        { kind := .permission, who := "employer", what := "use bi-weekly or semimonthly pay period", cond := ["advance notification is given to affected employees"], quote := "" },
-        { kind := .prohibition, who := "employer", what := "use pay period longer than semimonthly for service employees", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.165», "c", some 4⟩, rules := [{ kind := .permission, who := "contractor", what := "pay wage rates in excess of prevailing wage determinations", quote := "" },
-        { kind := .duty, who := "contractor", what := "observe higher wage or fringe benefit provision of wage determination", cond := ["determination specifies higher rate than union agreement"], quote := "" }] }],
-    worded := [some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s4_166 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.166»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.166», "", none⟩, rules := [{ kind := .permission, who := "employer", what := "pay employees on daily, weekly, piece, or task rate basis", cond := ["converted hourly rate meets statutory minimum each workweek"], quote := "" },
-        { kind := .duty, who := "employer", what := "compensate each hour of contract work at not less than minimum", quote := "" },
-        { kind := .prohibition, who := "employer", what := "reallocate payments from other hours to cure rate deficiencies", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_167 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.167»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.167», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "pay monetary wages finally and unconditionally in cash or par instrument", quote := "" },
-        { kind := .prohibition, who := "employer", what := "pay wages using scrip, tokens, coupons, or similar delay devices", quote := "" },
-        { kind := .prohibition, who := "employer", what := "credit fringe benefit costs toward required monetary wages", refs := [⟨UsLaw.Cfr.T29.«s4.170», "", none⟩], quote := "" },
-        { kind := .permission, who := "employer", what := "include reasonable cost or fair value of board or lodging", cond := ["customary, voluntary, uncoerced, and for employee convenience"], refs := [⟨UsLaw.Cfr.T29.«s4.163», "k", some 10⟩], quote := "" },
-        { kind := .permission, who := "employer", what := "include tip credit in wages up to maximum allowable", cond := ["employee informed and retains all tips"], exc := ["predecessor collective bargaining agreement barred tip credit", "tips exceed amount received"], amt := "$2.13", refs := [⟨UsLaw.Cfr.T29.«s4.6», "q", some 50⟩, ⟨UsLaw.Cfr.T29.«s4.163», "k", some 10⟩], quote := "" },
-        { kind := .prohibition, who := "employer", what := "claim tip credit", exc := ["employer informed employee and employee retains all tips"], refs := [⟨UsLaw.Cfr.T29.«s4.167», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_168 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.168»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.168», "a", some 0⟩, rules := [{ kind := .prohibition, who := "contractor", what := "make unauthorized deductions reducing wage below required minimum", refs := [⟨UsLaw.Cfr.T29.«s4.167», "", none⟩, ⟨UsLaw.Cfr.T29.«s531.38», "", none⟩, ⟨UsLaw.Cfr.T29.«s531.39», "", none⟩, ⟨UsLaw.Cfr.T29.«s531.40», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.168», "b/1", some 2⟩, rules := [{ kind := .effect, who := "uniform cost", what := "deemed a business expense of the employer", cond := ["employees required to wear uniforms"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.168», "b/1/i", some 3⟩, rules := [{ kind := .procedure, who := "contractor", what := "furnish uniforms without cost or reimburse actual cost", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.168», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "reimburse cleaning and maintenance at $3.35 weekly or 67 cents daily", cond := ["maintenance is employee responsibility"], amt := "$3.35/week, $0.67/day", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.168», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "contractor", what := "exempt from uniform maintenance reimbursement for wash and wear uniforms", exc := ["different provision in wage determination"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.168», "c", some 6⟩, rules := [{ kind := .prohibition, who := "employer", what := "claim credit toward monetary obligations for third-party stipends", quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s4_169 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.169»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.169», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "pay highest applicable rate for all hours in workweek", exc := ["records or proof segregate hours worked"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_170 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.170»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.170», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor or subcontractor", what := "furnish fringe benefits separate from monetary wages without wage offset", refs := [⟨UsLaw.Cfr.T29.«s4.177», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.170», "b", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "discharge fringe benefit obligation through bona fide plan or equivalents", refs := [⟨UsLaw.Cfr.T29.«s4.162», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s4.177», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4_171 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.171»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.171», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.171», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "specify plan in writing and communicate to affected employees", refs := [⟨UsLaw.Cfr.T29.«s4.168», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.171», "a/2", some 2⟩, rules := [{ kind := .definition, who := "bona fide fringe benefit plan", what := "plan providing systematically for employee benefits upon specified contingencies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.171», "a/3", some 3⟩, rules := [{ kind := .definition, who := "bona fide fringe benefit plan", what := "plan containing definite formulas for contributions and benefits", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.171», "a/4", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "pay contributions irrevocably to a trustee or third person", exc := ["approved unfunded self-insured plan"], refs := [⟨UsLaw.Cfr.T29.«s4.171», "b/1", some 8⟩, ⟨UsLaw.Cfr.T29.«s4.171», "b/2", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.171», "a/5", some 5⟩, rules := [{ kind := .effect, who := "disapproved plan or trust", what := "not deemed a bona fide plan for the Act", refs := [⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s1001», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.171», "a/6", some 6⟩, rules := [{ kind := .effect, who := "fringe benefit plan", what := "must meet part 778 criteria for FLSA overtime exclusion", refs := [⟨UsLaw.Cfr.T29.«s4.180», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.181», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.182», "", none⟩, ⟨UsLaw.Cfr.T29.«s778.215», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.171», "b/1", some 8⟩, rules := [{ kind := .effect, who := "unfunded self-insured fringe benefit plan", what := "not normally considered bona fide plan or equivalent benefit", refs := [⟨UsLaw.Cfr.T29.«s4.171», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.171», "b/2", some 9⟩, rules := [{ kind := .power, who := "Administrator", what := "approve unfunded self-insured plan and direct asset protections", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.171», "c", some 10⟩, rules := [{ kind := .effect, who := "legally required benefit", what := "not a fringe benefit for purposes of the Act", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.171», "d", some 11⟩, rules := [{ kind := .prohibition, who := "employer", what := "use board, lodging, or facilities to offset fringe benefit obligations", refs := [⟨UsLaw.Cfr.T29.«s4.167», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.171», "e", some 12⟩, rules := [{ kind := .effect, who := "convenience facility or employer business expense", what := "not a bona fide fringe benefit or wage payment", refs := [⟨UsLaw.Cfr.T29.«s4.168», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.171», "f", some 13⟩, rules := [{ kind := .prohibition, who := "contractor", what := "offset wages or fringe benefits with social or convenience contributions", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s4_172 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.172»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.172», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "furnish required fringe benefits up to 40 hours weekly and 2,080 yearly", amt := "40 hours/week, 2080 hours/year", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_173 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.173»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "a", some 0⟩, rules := [{ kind := .purpose, who := "incumbent contractor", what := "consider liability for vacation benefits when bidding", quote := "must consider his liability for vacation" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "consider total continuous service of present contractor", exc := ["specified otherwise in an applicable determination"], refs := [⟨UsLaw.Cfr.T29.«s4.173», "a/1", some 1⟩], quote := "employer must take the following two" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "consider continuous service of predecessor contractor at same facility", exc := ["specified otherwise in an applicable determination"], refs := [⟨UsLaw.Cfr.T29.«s4.173», "a/1", some 1⟩], quote := "total length of time spent in" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "a/2", some 4⟩, rules := [{ kind := .effect, who := "employee", what := "meets service test and is eligible for vacation", cond := ["total service adds up to more than one year"], quote := "employee would be eligible for the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "a/3", some 5⟩, rules := [{ kind := .effect, who := "employee eligibility", what := "not affected by agency change, division, or combination", refs := [⟨UsLaw.Cfr.T29.«s4.173», "a/1", some 1⟩], quote := "" },
-        { kind := .prohibition, who := "contractor", what := "count prior Federal service toward vacation eligibility", quote := "prior service as a Federal employee" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "a/4", some 6⟩, rules := [{ kind := .effect, who := "employer", what := "consider only present contractor employment when computing service", cond := ["determination requires service with employer"], quote := "only the time spent in performing" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "a/5", some 7⟩, rules := [{ kind := .effect, who := "service test", what := "predecessor contract determination coverage is immaterial", quote := "predecessor contract(s) was covered by a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "b", some 8⟩, rules := [{ kind := .effect, who := "employee", what := "eligible for vacation with pay", cond := ["continuous service is not less than one year"], quote := "employee is eligible for vacation with" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "b/1", some 9⟩, rules := [{ kind := .effect, who := "employee", what := "leave, permitted absence, or uncontrollable lack of work is no break", quote := "there would not be a break" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "b/1/i", some 10⟩, rules := [{ kind := .effect, who := "employee", what := "absence of five months due to illness is no break", quote := "absent for five months due to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "b/1/ii", some 11⟩, rules := [{ kind := .effect, who := "employee", what := "strike after which employees returned is no break", quote := "strike after which employees returned to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "b/1/iii", some 12⟩, rules := [{ kind := .effect, who := "employee", what := "three-month interim period between contracts is no break", quote := "interim period of three months between" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "b/1/iv", some 13⟩, rules := [{ kind := .effect, who := "employee", what := "temporary layoff during three-month mess hall closure is no break", quote := "mess hall closed three months for" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "b/2", some 14⟩, rules := [{ kind := .effect, who := "employee", what := "quitting, firing for cause, or non-layoff termination is break", quote := "there would be a break in" },
-        { kind := .prohibition, who := "employer", what := "discharge and rehire employee to evade vacation requirement", quote := "may not be discharged and rehired" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "c/1", some 16⟩, rules := [{ kind := .effect, who := "employee", what := "continuous year of service vests vacation eligibility on anniversary", refs := [⟨UsLaw.Cfr.T29.«s4.173», "a/1", some 1⟩], quote := "" },
-        { kind := .effect, who := "vacation eligibility", what := "no accrual or vesting before employee anniversary date", exc := ["specifically provided for in a determination"], quote := "no accrual or vesting of vacation" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "c/2", some 17⟩, rules := [{ kind := .procedure, who := "employer", what := "schedule vacation under mutually agreed reasonable plan communicated to employees", quote := "vacation may be scheduled according to" },
-        { kind := .duty, who := "employer", what := "furnish vacation or payment before earliest required date", when := "before next anniversary, contract completion, or termination", quote := "required vacation must be given or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "d/1", some 19⟩, rules := [{ kind := .duty, who := "contractor", what := "provide full vacation benefit required on anniversary date", exc := ["specifically provided under a determination"], quote := "contractor by whom a person is" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "d/2", some 20⟩, rules := [{ kind := .duty, who := "contractor", what := "provide vacation benefits despite difficulty obtaining hiring data", refs := [⟨UsLaw.Cfr.T29.«s4.6», "", none⟩], quote := "contractor is not relieved from any" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "e/1", some 22⟩, rules := [{ kind := .effect, who := "computation rate", what := "use hourly rate in effect during workweek vacation provided", cond := ["wage rate increases during contract period"], exc := ["wage determination specifies method and rate"], quote := "rate applicable to the computation of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.173», "e/2", some 23⟩, rules := [{ kind := .duty, who := "employer", what := "compensate employee on paid vacation for applicable fringe benefits", refs := [⟨UsLaw.Cfr.T29.«s4.172», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.177», "", none⟩], quote := "employee on paid vacation leave would" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 19, some 20, some 22, some 23] }
-
-noncomputable def c_s4_174 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.174»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.174», "a/1", some 1⟩, rules := [{ kind := .right, who := "employee", what := "entitled to holiday benefit if performing work during workweek", exc := ["specified otherwise in an applicable determination"], quote := "employee who performs any work during" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.174», "a/2", some 2⟩, rules := [{ kind := .effect, who := "employee", what := "not entitled to holiday benefit if performing no work", exc := ["on paid vacation or sick leave", "contractor uses layoff as subterfuge"], quote := "employee who performs no work during" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.174», "a/3", some 3⟩, rules := [{ kind := .permission, who := "contractor", what := "discharge holiday obligation by furnishing substitute paid day off", quote := "obligation to furnish holiday pay for" },
-        { kind := .permission, who := "contractor", what := "select holidays according to communicated plan", cond := ["determination specifies holiday count without naming"], quote := "contractor is free to select the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.174», "b", some 4⟩, rules := [{ kind := .exemption, who := "contractor", what := "compensate newly hired employee for holiday occurring before hire", exc := ["named holiday falls in contract first week"], quote := "contractor generally is not required to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.174», "c/1", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "pay full-time employee full day pay up to 8 hours", exc := ["different standard used in determination"], amt := "up to 8 hours", refs := [⟨UsLaw.Cfr.T29.«s4.172», "", none⟩], quote := "must receive a full day's pay" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.174», "c/2", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "pay holiday worker cash equivalent up to 8 hours or substitute", exc := ["different standard used in wage determination"], amt := "up to 8 hours", quote := "full-time employee who works on" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.174», "c/3", some 8⟩, rules := [{ kind := .permission, who := "contractor", what := "discharge birthday holiday obligation by substitute day, extra pay, or double", cond := ["birthday coincides with another listed holiday"], quote := "discharge his obligation to furnish payment" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.174», "c/4", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "pay terminated employee vested holiday benefits as final payment", refs := [⟨UsLaw.Cfr.T29.«s4.174», "a/1", some 1⟩], quote := "any employee who is terminated before" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.174», "c/5", some 10⟩, rules := [{ kind := .other, who := "employer", what := "follow temporary and part-time employee holiday pay rules", refs := [⟨UsLaw.Cfr.T29.«s4.176», "", none⟩], quote := "rules and regulations for furnishing holiday" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.174», "c/6", some 11⟩, rules := [{ kind := .other, who := "employer", what := "follow equivalent fringe benefits and cash equivalent rules", refs := [⟨UsLaw.Cfr.T29.«s4.177», "", none⟩], quote := "rules and regulations for furnishing equivalent" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s4_175 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.175»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.175», "a/1", some 1⟩, rules := [{ kind := .effect, who := "fringe benefit payments", what := "due for all paid hours up to 40 weekly, 2,080 yearly", exc := ["specified otherwise in applicable determination"], amt := "max 40 hrs/wk, 2080 hrs/yr", refs := [⟨UsLaw.Cfr.T29.«s4.172», "", none⟩], quote := "payments are due for all hours" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.175», "a/1/i", some 2⟩, rules := [{ kind := .right, who := "employee working 4 days at 10 hours", what := "entitled to 40 hours of fringe benefits", amt := "40 hours", quote := "entitled to 40 hours of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.175», "a/1/ii", some 3⟩, rules := [{ kind := .right, who := "employee working 32 hours plus 8 holiday hours", what := "entitled to maximum 40 hours of fringe payments", amt := "40 hours", quote := "entitled to the maximum of 40" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.175», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "pay 80 hours fringe benefits during 80-hour vacation", when := "during vacation period", amt := "80 hours", quote := "must also receive payment for the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.175», "a/1/iv", some 5⟩, rules := [{ kind := .prohibition, who := "employee working 52 weeks receiving 2080 fringe hours", what := "receive additional 80 hours fringe benefits in vacation pay", amt := "80 hours", quote := "not be entitled to have an" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.175», "a/2", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "make up contribution shortfall in cash or equivalent benefits", cond := ["benefit obtained for less than required contribution"], refs := [⟨UsLaw.Cfr.T29.«s4.171», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.172», "", none⟩], quote := "make up the difference in cash" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.175», "a/3", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "consider commercial and government contract hours for benefit eligibility", quote := "must take into account time spent" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.175», "b", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "make up deficiency in cash or equivalent benefits promptly", cond := ["contributions average less than required determination"], when := "on following payday", quote := "firm must make up the deficiency" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.175», "c/1", some 10⟩, rules := [{ kind := .duty, who := "employer", what := "furnish equivalent fringe benefits or cash equivalent to excluded employees", cond := ["employees excluded from participation in plan"], refs := [⟨UsLaw.Cfr.T29.«s4.175», "a/2", some 6⟩], quote := "must be furnished equivalent bona fide" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.175», "c/2", some 11⟩, rules := [{ kind := .effect, who := "contractor fringe benefit credit", what := "allowed for waiting period contributions, disallowed if no contributions made", quote := "Contributions made on behalf of such" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.175», "d/1", some 13⟩, rules := [{ kind := .permission, who := "contractor", what := "make plan payments periodically not less often than quarterly", amt := "not less often than quarterly", quote := "may be made on a periodic" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.175», "d/2", some 14⟩, rules := [{ kind := .other, who := "contractor", what := "follow temporary and part-time employee benefit rules in § 4.176", refs := [⟨UsLaw.Cfr.T29.«s4.176», "", none⟩], quote := "are discussed in § 4.176" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.175», "d/3", some 15⟩, rules := [{ kind := .other, who := "contractor", what := "follow equivalent fringe benefit rules in § 4.177", refs := [⟨UsLaw.Cfr.T29.«s4.177», "", none⟩], quote := "are discussed in § 4.177" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 13, some 14, some 15] }
-
-noncomputable def c_s4_176 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.176»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.176», "a", some 0⟩, rules := [{ kind := .right, who := "temporary and part-time service employees", what := "entitled to fringe benefits proportionate to covered work time", refs := [⟨UsLaw.Cfr.T29.«s4.165», "a/2", some 2⟩], quote := "proportionate to the amount of time" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.176», "a/1", some 1⟩, rules := [{ kind := .right, who := "part-time employee scheduled 16 hours weekly", what := "entitled to 16 hours vacation or equivalent yearly", cond := ["full-time vacation is 40 hours"], amt := "16 hours", quote := "entitled to 16 hours of paid" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.176», "a/2", some 2⟩, rules := [{ kind := .right, who := "part-time employee scheduled 16 hours weekly", what := "entitled to two-fifths of full-time holiday pay", amt := "2/5", refs := [⟨UsLaw.Cfr.T29.«s4.174», "b", some 4⟩], quote := "entitled to two-fifths of the holiday" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.176», "a/3", some 3⟩, rules := [{ kind := .permission, who := "employer", what := "discharge irregular schedule fringe obligations proportionally based on prior hours", quote := "may be discharged by paying such" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.176», "a/3/i", some 4⟩, rules := [{ kind := .right, who := "employee working 10 hours in week preceding holiday", what := "entitled to 10/40 of full-time holiday pay", amt := "2 hours", quote := "entitled to 10/40 of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.176», "a/3/ii", some 5⟩, rules := [{ kind := .right, who := "part-time employee working 520 hours annually", what := "entitled to 10 hours paid vacation", amt := "10 hours", quote := "entitled to 520/2,080 times 40" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.176», "a/4", some 6⟩, rules := [{ kind := .right, who := "part-time employee scheduled 20 hours weekly", what := "entitled to one-half of specified fringe benefits", amt := "1/2", quote := "entitled to one-half of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.176», "b", some 7⟩, rules := [{ kind := .permission, who := "contractor", what := "discharge fringe obligations to part-time employees via equivalent means", refs := [⟨UsLaw.Cfr.T29.«s4.177», "", none⟩], quote := "discharged by furnishing equivalent benefits" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s4_177 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.177»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.177», "a/1", some 1⟩, rules := [{ kind := .permission, who := "employer", what := "discharge fringe obligation by equivalent bona fide benefits or cash", refs := [⟨UsLaw.Usc.T41.«s6703», "", none⟩], quote := "permits an employer to discharge his" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.177», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contractor", what := "use bona fide fringe benefits when substituting unspecified benefits", refs := [⟨UsLaw.Cfr.T29.«s4.171», "", none⟩], quote := "must be “bona fide” fringe benefits" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.177», "a/3", some 3⟩, rules := [{ kind := .definition, who := "equivalent fringe benefit and cash equivalent", what := "equal in terms of monetary cost to the contractor", refs := [⟨UsLaw.Cfr.T29.«s4.172», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.175», "a/2", some 6⟩], quote := "mean equal in terms of monetary" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.177», "b/1", some 5⟩, rules := [{ kind := .effect, who := "specified cash amount fringe obligation", what := "deemed met by furnishing bona fide fringe benefits costing equally", refs := [⟨UsLaw.Cfr.T29.«s4.171», "c", some 10⟩], quote := "deemed to be met if, instead" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.177», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "contractor", what := "determine equivalent cash value of non-cash benefits per paragraph (c)", refs := [⟨UsLaw.Cfr.T29.«s4.177», "c", some 7⟩], quote := "must first determine the equivalent cash" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.177», "c/1", some 8⟩, rules := [{ kind := .permission, who := "employer", what := "discharge fringe obligation by paying hourly cash equivalent on payday", when := "on regular payday", quote := "paying to the employee on his" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.177», "c/2", some 9⟩, rules := [{ kind := .procedure, who := "employer", what := "calculate hourly cash equivalent using higher of regular or minimum wage", quote := "former must be used for this" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.177», "c/3", some 10⟩, rules := [{ kind := .procedure, who := "employer", what := "determine percentage fringe equivalent by multiplying percentage by greater rate", quote := "multiplying the stated percentage by the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.177», "c/4", some 11⟩, rules := [{ kind := .procedure, who := "employer", what := "determine weekly fringe cash equivalent by dividing by attributable working hours", quote := "dividing the amount stated in the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.177», "c/5", some 12⟩, rules := [{ kind := .procedure, who := "employer", what := "determine non-cash holiday or vacation equivalent by dividing annual cost by 2,080", amt := "2080 hours", quote := "divided by 2,080, the standard" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.177», "c/5/i", some 13⟩, rules := [{ kind := .effect, who := "hourly cash equivalent for nine holidays at $4.50 rate", what := "equals $0.1557 per hour", amt := "$0.1557 per hour", refs := [⟨UsLaw.Cfr.T29.«s4.174», "c/4", some 9⟩], quote := "arrive at the hourly cash equivalent," }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.177», "c/5/ii", some 14⟩, rules := [{ kind := .effect, who := "hourly cash equivalent for one week vacation at $4.50 rate", what := "equals $0.0865 per hour", amt := "$0.0865 per hour", quote := "arrive at the hourly cash equivalent, $0.0865" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.177», "c/6", some 15⟩, rules := [{ kind := .duty, who := "employer", what := "pay remaining vested vacation cash difference upon employee termination", cond := ["employee terminates before receiving full vested benefits"], when := "as final cash payment", refs := [⟨UsLaw.Cfr.T29.«s4.173», "e", some 21⟩, ⟨UsLaw.Cfr.T29.«s4.177», "c/5", some 12⟩], quote := "must be paid the full amount" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.177», "d", some 16⟩, rules := [{ kind := .permission, who := "contractor", what := "discharge fringe obligations by combination of cash and equivalent fringe benefits", quote := "discharged by furnishing any combination of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.177», "e", some 17⟩, rules := [{ kind := .permission, who := "contractor", what := "exclude equivalent fringe payments from overtime regular rate computation", exc := ["exclusion reduces regular rate below applicable minimum wage"], refs := [⟨UsLaw.Usc.T29.«s207», "e", some 14⟩], quote := "may be excluded pursuant to this" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s4_178 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.178»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.178», "", none⟩, rules := [{ kind := .procedure, who := "Department of Labor", what := "determine hours worked under Fair Labor Standards Act principles in part 785", exc := ["hours adequately segregated or affirmative proof given"], refs := [⟨UsLaw.Cfr.T29.«s4.179», "", none⟩], quote := "Determinations of hours worked will be" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_179 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.179»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.179», "", none⟩, rules := [{ kind := .duty, who := "contractors and subcontractors", what := "comply with compensation requirements throughout contract performance", scope := "employees performing covered work", quote := "required to comply with its compensation requirements" },
-        { kind := .duty, who := "contractor", what := "accurately identify periods when each employee performed covered contract work", cond := ["contractor is not exclusively engaged in covered contracts"], quote := "necessary for the contractor to identify accurately" },
-        { kind := .exemption, who := "contractor", what := "need not pay Act compensation for non-contract work hours", cond := ["adequate records segregate contract from non-contract work"], quote := "need not be paid for hours spent" },
-        { kind := .effect, who := "employee", what := "presumed to have worked on contract during performance period", cond := ["records adequately segregating non-covered work are absent"], exc := ["affirmative proof to contrary is presented"], scope := "department or establishment where covered work performed", quote := "presumed to have worked on or in connection" },
-        { kind := .effect, who := "employee", what := "presumed to perform covered work throughout workweek", cond := ["records adequately segregating non-covered work are absent", "employee performed any covered work in workweek"], exc := ["affirmative proof to contrary is presented"], quote := "presumed to have continued to perform" },
-        { kind := .duty, who := "contractor", what := "comply with FLSA section 6(e) requirements", refs := [⟨UsLaw.Cfr.T29.«s4.160», "", none⟩], quote := "comply with the requirements of section 6(e)" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_180 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.180», "", none⟩, rules := [{ kind := .effect, who := "regular or basic hourly rate", what := "excludes fringe benefit payments excluded from FLSA regular rate", refs := [⟨UsLaw.Cfr.T29.«s4.177», "e", some 17⟩, ⟨UsLaw.Cfr.T29.«s4.181», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.182», "", none⟩], quote := "regular or basic hourly rate of such an employee shall not include" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_181 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.181»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.181», "a", some 0⟩, rules := [{ kind := .duty, who := "covered employer", what := "pay overtime at rate not less than 1 1/2 times regular rate", exc := ["otherwise specifically provided in FLSA"], when := "hours worked exceed applicable workweek standard", amt := ">= 1.5 times regular rate", quote := "must receive overtime compensation at a rate" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.181», "b/1", some 2⟩, rules := [{ kind := .duty, who := "contractor", what := "pay laborers and mechanics overtime at not less than 1 1/2 basic rate", exc := ["exempt transportation, communications, open market, or Walsh-Healey work"], when := "hours worked in workweek exceed 40", amt := ">= 1.5 times basic rate", scope := "service contracts exceeding $100,000", quote := "must include compensation at a rate not less" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.181», "b/2", some 3⟩, rules := [{ kind := .permission, who := "contractor", what := "compute overtime pay in same manner as under FLSA", quote := "permit overtime pay to be computed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.181», "c", some 4⟩, rules := [{ kind := .exemption, who := "employee", what := "exempt from McNamara-O'Hara Service Contract Act", when := "engaged in work subject to Walsh-Healey Act", refs := [⟨UsLaw.Cfr.T29.«s4.117», "", none⟩], quote := "are, when so engaged, exempt from" },
-        { kind := .duty, who := "employer", what := "pay overtime at not less than 1 1/2 times basic rate", when := "weekly hours exceed 40 and any work is subject to Walsh-Healey", amt := ">= 1.5 times basic rate", quote := "requires payment of overtime compensation at a rate" }] }],
-    worded := [some 0, some 2, some 3, some 4] }
-
-noncomputable def c_s4_182 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.182»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.182», "", none⟩, rules := [{ kind := .permission, who := "employer", what := "exclude qualifying fringe benefits and cash equivalents from regular rate", refs := [⟨UsLaw.Cfr.T29.«s4.177», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.180», "", none⟩], quote := "may be excluded from the regular or basic rate" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.182», "a", some 0⟩, rules := [{ kind := .effect, who := "regular or basic rate", what := "computed on regular or basic rate of $4 an hour", amt := "$4.00 per hour", quote := "computed on a regular or basic rate" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.182», "b", some 1⟩, rules := [{ kind := .permission, who := "B company", what := "credit 25 cent contribution toward fringe benefit obligation", amt := "$0.25 per hour", quote := "may credit the 25 cent welfare and pension" },
-        { kind := .duty, who := "B company", what := "make additional 25 cent contribution or cash payment", amt := "$0.25 per hour", quote := "must also make an additional contribution" },
-        { kind := .effect, who := "regular rate", what := "remains $4.25 per hour excluding additional 25 cent contribution or cash payment", amt := "$4.25 per hour", quote := "rate which remains $4.25, the rate" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.182», "c", some 2⟩, rules := [{ kind := .duty, who := "C company", what := "pay at least $4 an hour in monetary wages", amt := ">= $4.00 per hour", quote := "required to continue to pay at least $4" },
-        { kind := .permission, who := "C company", what := "exclude 50 cent fringe benefit contributions from regular rate", amt := "$0.50 per hour", refs := [⟨UsLaw.Cfr.T29.«s4.177», "", none⟩], quote := "may exclude such fringe benefit contributions from" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s4_183 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.183»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.183», "", none⟩, rules := [{ kind := .duty, who := "contract subject to the Act", what := "contain clause requiring notice to employees commencing contract work", scope := "contracts exceeding $2,500", refs := [⟨UsLaw.Cfr.T29.«s4.6», "e", some 18⟩, ⟨UsLaw.Cfr.T29.«s4.184», "", none⟩], quote := "require all contracts subject to the Act" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_184 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.184»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.184», "", none⟩, rules := [{ kind := .procedure, who := "contractor or subcontractor", what := "post Wage and Hour Division notice at prominent worksite location", refs := [⟨UsLaw.Cfr.T29.«s4.6», "e", some 18⟩], quote := "Posting of the notice provided by the Wage and Hour Division shall be" },
-        { kind := .duty, who := "contractor or subcontractor", what := "notify each employee of compensation due or attach wage determination to poster", quote := "required to notify each employee of the compensation" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_185 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.185»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.185», "", none⟩, rules := [{ kind := .duty, who := "contractor or subcontractor", what := "keep specified employment records for each service employee each workweek", refs := [⟨UsLaw.Cfr.T29.«s4.6», "g", some 20⟩], quote := "required to keep concerning employment of employees" },
-        { kind := .duty, who := "contractor or subcontractor", what := "maintain records for 3 years from completion of work", when := "3 years from completion of work", quote := "required to be maintained for 3 years" },
-        { kind := .duty, who := "contractor or subcontractor", what := "make records available for inspection and transcription by Administrator representatives", quote := "must be made available for inspection" },
-        { kind := .effect, who := "service employee", what := "presumed engaged in covered work during performance period", cond := ["records not separately kept for service employees on contract"], exc := ["affirmative proof to contrary is presented"], scope := "department or establishment where contract performed", refs := [⟨UsLaw.Cfr.T29.«s4.179», "", none⟩], quote := "will be presumed, in the absence of affirmative proof" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_187 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.187»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "a", some 0⟩, rules := [{ kind := .effect, who := "party responsible", what := "liable for deductions, rebates, refunds, or underpayments", cond := ["contract stipulations violated"], quote := "shall render the party responsible liable" },
-        { kind := .power, who := "Government", what := "withhold accrued payments due on any contract into deposit fund", quote := "may be withheld in a deposit fund" },
-        { kind := .duty, who := "contracting agency", what := "comply with withholding request under requirements-type contract", quote := "responsibility for complying with a withholding request" },
-        { kind := .duty, who := "Secretary", what := "order payment of underpayments directly from withheld accrued payments", quote := "shall be paid directly to the underpaid" },
-        { kind := .duty, who := "contracting agency", what := "transfer withheld funds to Department of Labor", quote := "withheld funds shall be transferred" },
-        { kind := .prohibition, who := "contracting agency", what := "pay withheld funds directly to employees", exc := ["express prior consent of Department of Labor"], quote := "are not paid directly to such employees" },
-        { kind := .duty, who := "contracting officer", what := "adhere to request from Department of Labor to withhold funds", cond := ["funds are available"], quote := "mandatory for a contracting officer to adhere" },
-        { kind := .power, who := "Secretary", what := "withhold contract funds prior to instituting administrative proceedings", quote := "withheld prior to the institution of administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "b", some 1⟩, rules := [{ kind := .effect, who := "employee wage claims", what := "have priority over Internal Revenue Service tax levy", quote := "wage claims priority over an Internal Revenue" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "b/1", some 2⟩, rules := [{ kind := .other, who := "Comptroller General", what := "construed labor statutes liberally for worker benefits and recovery", quote := "they are to be liberally construed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "contracting agency", what := "use or set aside withheld deposit funds for reprocurement costs", quote := "monies so held may not be used" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "b/3", some 4⟩, rules := [{ kind := .effect, who := "wage claims", what := "have priority over reprocurement costs and tax liens", quote := "Wage claims have priority over reprocurement" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "b/4", some 5⟩, rules := [{ kind := .effect, who := "wages due underpaid workers", what := "have priority over assignee of contractor", quote := "priority over any assignee of the contractor" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "b/5", some 6⟩, rules := [{ kind := .effect, who := "wage underpayments under the Act", what := "have priority over claim by trustee in bankruptcy", quote := "priority over any claim by the trustee" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "c", some 7⟩, rules := [{ kind := .power, who := "United States", what := "bring action against contractor, subcontractor, or sureties for underpayments", cond := ["accrued payments withheld are insufficient"], refs := [⟨UsLaw.Usc.T28.«s2415», "", none⟩], quote := "United States may bring action" },
-        { kind := .duty, who := "United States", what := "hold recovered sums in deposit fund", quote := "sums thus recovered by the United States" },
-        { kind := .duty, who := "Secretary", what := "order direct payment of recovered sums to underpaid employees", quote := "shall be paid, on the order" },
-        { kind := .duty, who := "United States", what := "cover unpaid sum into Treasury as miscellaneous receipts", when := "not paid to employee within 3 years", quote := "shall be covered into the Treasury" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "d", some 8⟩, rules := [{ kind := .effect, who := "releases or waivers executed by employees", what := "are without legal effect", quote := "due them are without legal effect" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "e/1", some 10⟩, rules := [{ kind := .effect, who := "corporate officer directing contract performance", what := "is party responsible and liable individually and jointly", quote := "is a party responsible and liable" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "e/2", some 11⟩, rules := [{ kind := .effect, who := "corporate officer controlling corporate entity", what := "bears personal liability for violations of contract stipulations", quote := "imposes personal liability for violations" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "e/3", some 12⟩, rules := [{ kind := .effect, who := "corporate official controlling day-to-day operations", what := "is personally liable for underpayments caused or permitted", quote := "corporate officers who control the day-to-day" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "e/4", some 13⟩, rules := [{ kind := .effect, who := "person exercising control over contract performance", what := "is personally liable for violations caused or permitted", refs := [⟨UsLaw.Cfr.T29.«s4.6», "", none⟩], quote := "personal responsibility and liability of individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "e/5", some 14⟩, rules := [{ kind := .effect, who := "advice from contracting agency or unauthorized Labor officials", what := "is not a defense against back wages liability", quote := "is not a defense against a contractor's" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "f", some 15⟩, rules := [{ kind := .procedure, who := "contractor or subcontractor", what := "dispute violation findings under procedures in parts 6 and 8", quote := "dispute findings regarding violations of the Act" },
-        { kind := .prohibition, who := "contractor or subcontractor", what := "appeal violation findings under contract disputes clause", quote := "cannot be appealed under the disputes clause" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.187», "g", some 16⟩, rules := [{ kind := .effect, who := "surety guaranteeing performance", what := "is jointly liable for underpayments up to bond amount", cond := ["bond guarantees fulfillment of contract undertakings"], quote := "surety-guarantor is jointly liable for underpayments" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s4_188 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.188»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.188», "a", some 0⟩, rules := [{ kind := .effect, who := "violator of the Act", what := "ineligible to receive further Federal contracts", exc := ["Secretary recommends otherwise for unusual circumstances"], quote := "shall be declared ineligible to receive" },
-        { kind := .duty, who := "Comptroller General", what := "distribute ineligible list to all Government agencies", quote := "directs the Comptroller General to distribute" },
-        { kind := .prohibition, who := "contracting officer", what := "award contract to listed persons or their substantial interests", when := "within 3 years of publication", quote := "No contract of the United States" },
-        { kind := .effect, who := "violator of the Act", what := "subject to new three-year debarment upon republication", cond := ["found to have again violated"], quote := "a new, three-year debarment term" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.188», "b/1", some 2⟩, rules := [{ kind := .effect, who := "violator of the Act", what := "bears burden of establishing unusual circumstances", quote := "violator of the Act has the burden" },
-        { kind := .effect, who := "unusual circumstances", what := "excludes common circumstances, negligence, willful disregard, or ignorance", quote := "unusual circumstances do not include" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.188», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.188», "b/3/i", some 5⟩, rules := [{ kind := .effect, who := "violator of the Act", what := "relief from debarment unavailable for aggravated or repeated violations", cond := ["conduct is willful or repeat violations"], quote := "relief from the debarment sanction cannot" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.188», "b/3/ii", some 6⟩, rules := [{ kind := .procedure, who := "Secretary", what := "evaluate compliance history and specified factors before granting relief", quote := "a variety of factors must still" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.188», "b/4", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "seek advice from Department of Labor on pay practices", quote := "must seek advice from the Department" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.188», "b/5", some 8⟩, rules := [{ kind := .effect, who := "contractor", what := "cannot avoid debarment by shifting responsibility to subordinates", quote := "cannot be relieved from debarment by" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.188», "b/6", some 9⟩, rules := [{ kind := .effect, who := "unusual circumstances", what := "negligence per se does not constitute unusual circumstances", quote := "Negligence per se does not constitute" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.188», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.188», "c/1", some 11⟩, rules := [{ kind := .definition, who := "substantial interest", what := "ownership or control of more than 5 percent", quote := "direct or beneficial ownership or control" },
-        { kind := .definition, who := "substantial interest", what := "status as officer, director, or shared common management", quote := "officer or director in a firm" },
-        { kind := .effect, who := "new firm", what := "debarred if participant has comparable authority", quote := "such new firm would also be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.188», "c/2", some 12⟩, rules := [{ kind := .effect, who := "substantial interest", what := "deemed from contract negotiation, signature, or labor policy management", quote := "deemed to have a “substantial interest”" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.188», "c/3", some 13⟩, rules := [{ kind := .duty, who := "contracting agency", what := "terminate contract with firm having substantial interest", when := "after initiation of original debarment period", refs := [⟨UsLaw.Cfr.T29.«s4.12», "", none⟩], quote := "contracting agencies are to terminate any" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s4_189 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.189»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.189», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "hold hearings and make factual decisions to enforce Act", quote := "authorized pursuant to the provisions of" },
-        { kind := .effect, who := "Secretary's findings of fact", what := "conclusive upon agencies and courts if supported by preponderance", quote := "conclusive upon all agencies of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_190 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.190»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.190», "a", some 0⟩, rules := [{ kind := .power, who := "contracting agency", what := "cancel contract upon written notice for stipulation violation", quote := "contract is subject upon written notice" },
-        { kind := .effect, who := "original contractor", what := "charged additional cost for completion of original contract", quote := "charging any additional cost to the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.190», "b", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "certify non-disqualification under debarment list", refs := [⟨UsLaw.Cfr.T29.«s4.6», "n", some 41⟩, ⟨UsLaw.Cfr.T29.«s4.188», "", none⟩], quote := "Every contractor shall certify pursuant to" },
-        { kind := .power, who := "contracting agency", what := "immediately cancel contract upon discovering false certification", refs := [⟨UsLaw.Cfr.T29.«s4.190», "a", some 0⟩], quote := "subject upon written notice to immediate" },
-        { kind := .effect, who := "illegal contract", what := "void ab initio and any derived profit forfeited", refs := [⟨UsLaw.Cfr.T29.«s4.190», "a", some 0⟩], quote := "void ab initio" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s4_191 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.191»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.191», "a", some 0⟩, rules := [{ kind := .permission, who := "person or organization", what := "report violations to Wage and Hour Division or OSHA", quote := "may report to any office of" },
-        { kind := .prohibition, who := "Department of Labor", what := "disclose identity of confidential employee without prior consent", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "will not be disclosed without the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.191», "b", some 1⟩, rules := [{ kind := .permission, who := "reporter", what := "submit written safety and health violation report to OSHA", quote := "may be in writing and addressed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.191», "c", some 2⟩, rules := [{ kind := .permission, who := "reporter", what := "submit other written violation report to Wage and Hour", quote := "may be in writing and addressed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.191», "d", some 3⟩, rules := [{ kind := .duty, who := "Regional Administrator of Wage and Hour", what := "notify OSHA Regional Administrator of safety and health violations", quote := "Regional Administrator of the Wage and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.191», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.191», "e/1", some 5⟩, rules := [{ kind := .procedure, who := "reporter", what := "include full name and address in report", quote := "full name and address of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.191», "e/2", some 6⟩, rules := [{ kind := .procedure, who := "reporter", what := "include full name and address of reported party", quote := "full name and address of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.191», "e/3", some 7⟩, rules := [{ kind := .procedure, who := "reporter", what := "include clear statement of alleged facts in report", quote := "clear and concise statement of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s4_1a : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.1a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1a», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1a», "a", some 0⟩, rules := [{ kind := .definition, who := "Act", what := "Service Contract Act of 1965 as amended", scope := "/us/cfr/t29/pt4", quote := "Act, Service Contract Act, McNamara-O'Hara Act" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1a», "b", some 1⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Labor or their authorized representative", scope := "/us/cfr/t29/pt4", quote := "Secretary includes the Secretary of Labor" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1a», "c", some 2⟩, rules := [{ kind := .definition, who := "Wage and Hour Division", what := "organizational unit performing Secretary's functions under the Act", scope := "/us/cfr/t29/pt4", quote := "Wage and Hour Division means the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1a», "d", some 3⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of the Wage and Hour Division, or authorized representative", scope := "/us/cfr/t29/pt4", quote := "Administrator means the Administrator of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1a», "e", some 4⟩, rules := [{ kind := .definition, who := "Contract", what := "contract subject to Act and subcontract of any tier", scope := "/us/cfr/t29/pt4", refs := [⟨UsLaw.Cfr.T29.«s4.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.134», "", none⟩], quote := "Contract includes any contract subject wholly" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1a», "f", some 5⟩, rules := [{ kind := .definition, who := "Contractor", what := "subcontractor subject to Act; employer used interchangeably; excludes US Government", scope := "/us/cfr/t29/pt4", quote := "Contractor includes a subcontractor whose subcontract" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1a», "g", some 6⟩, rules := [{ kind := .definition, who := "Affiliate or affiliated person", what := "relative, partner, connected corporation, or entity with mutual control", scope := "/us/cfr/t29/pt4", quote := "Affiliate or affiliated person includes a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1a», "h", some 7⟩, rules := [{ kind := .definition, who := "Wage determination", what := "minimum wage rates or fringe benefits determination under the Act", amt := "$2,500", scope := "/us/cfr/t29/pt4", quote := "Wage determination includes any determination of" },
-        { kind := .effect, who := "wage determination", what := "effective upon publication on WDOL or agency receipt of e98", refs := [⟨UsLaw.Cfr.T29.«s4.1a», "i", some 8⟩, ⟨UsLaw.Cfr.T29.«s4.1a», "j", some 9⟩], quote := "A wage determination is effective upon" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1a», "i", some 8⟩, rules := [{ kind := .definition, who := "Wage Determinations OnLine (WDOL)", what := "Government website for wage determinations or DOL-approved successor", scope := "/us/cfr/t29/pt4", quote := "Wage Determinations OnLine (WDOL) means" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1a», "j", some 9⟩, rules := [{ kind := .definition, who := "e98", what := "DOL-approved electronic application for contracting officer wage determination requests", scope := "/us/cfr/t29/pt4", quote := "The e98 means a Department of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s4_1b : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.1b»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1b», "a", some 0⟩, rules := [{ kind := .prohibition, who := "contractor or subcontractor", what := "not pay service employee less than predecessor collective bargaining wages", exc := ["Secretary finds wages substantially at variance", "wages found at variance"], refs := [⟨UsLaw.Cfr.T29.«s4.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.163», "c", some 2⟩], quote := "no such contractor or subcontractor shall pay" },
-        { kind := .effect, who := "wage determination", what := "variance wages do not apply and new wage determination issues", cond := ["Secretary finds wages substantially at variance"], refs := [⟨UsLaw.Cfr.T29.«s4.10», "", none⟩], quote := "those wages and/or fringe benefits in" },
-        { kind := .effect, who := "contractor or subcontractor", what := "new wage determination applies from ALJ or ARB decision date", cond := ["contract awarded and work begun before variance finding"], refs := [⟨UsLaw.Cfr.T29.«s4.163», "c", some 2⟩], quote := "payment obligation of such contractor or subcontractor" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1b», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1b», "b/1", some 2⟩, rules := [{ kind := .effect, who := "collective bargaining agreement terms", what := "terms not effective for successor contract", cond := ["notice received under 10 days before bid opening", "agency finds not reasonable time to notify bidders", "30-day notice given under (b)(3)"], refs := [⟨UsLaw.Cfr.T29.«s4.1b», "b/3", some 4⟩], quote := "notice of the terms of such new" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1b», "b/2", some 3⟩, rules := [{ kind := .effect, who := "collective bargaining agreement terms", what := "terms not effective for successor contract", cond := ["notice received after award and performance starts within 30 days", "30-day notice given under (b)(3)"], refs := [⟨UsLaw.Cfr.T29.«s4.1b», "b/3", some 4⟩], quote := "Notice of the terms of a new" },
-        { kind := .effect, who := "collective bargaining agreement terms", what := "notice not under 10 days before commencement is effective", cond := ["performance does not start within 30-day period"], quote := "any notice of the terms of a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.1b», "b/3", some 4⟩, rules := [{ kind := .effect, who := "limitations in (b)(1) or (b)(2)", what := "limitations apply only if officer gave 30 days advance notice", refs := [⟨UsLaw.Cfr.T29.«s4.1b», "b/1", some 2⟩, ⟨UsLaw.Cfr.T29.«s4.1b», "b/2", some 3⟩], quote := "limitations in paragraph (b)(1) or (2)" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s10.44», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify contractor and contracting agency of unpaid wage violation", when := "contractor failed to pay Executive Order wage", quote := "Administrator will notify the contractor and the" },
+        { kind := .duty, who := "Administrator", what := "direct contractor to pay unpaid wages in findings letter", cond := ["contractor does not remedy violation"], refs := [⟨UsLaw.Cfr.T29.«s10.51», "", none⟩], quote := "Administrator shall direct the contractor to pay" },
+        { kind := .power, who := "Administrator", what := "direct contract payments withheld to pay unpaid wages", quote := "Administrator may additionally direct that payments due" },
+        { kind := .power, who := "Administrator", what := "direct contracting agency to transfer withheld funds to DOL", when := "final order of Secretary that wages due", quote := "Administrator may direct the relevant contracting agency" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.44», "b", some 1⟩, rules := [{ kind := .power, who := "Administrator", what := "provide appropriate relief to worker for retaliation", when := "contractor retaliated against worker", quote := "Administrator may provide for any relief to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.44», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "debar contractor and responsible officers up to three years", when := "contractor disregarded obligations", quote := "shall be ineligible to be awarded any" },
+        { kind := .right, who := "contractor", what := "hearing before Administrative Law Judge before debarment", quote := "affording the contractor or responsible officers an" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.44», "d", some 3⟩, rules := [{ kind := .power, who := "Department of Labor", what := "sue contractor to recover underpayments exceeding withheld funds", when := "following final order of Secretary", refs := [⟨UsLaw.Cfr.T29.«s10.11», "c", some 2⟩], quote := "Department of Labor, following a final order" },
+        { kind := .duty, who := "Department of Labor", what := "pay recovered underpayment sums directly to underpaid workers", quote := "Department of Labor shall, to the" },
+        { kind := .duty, who := "Department of Labor", what := "transfer unclaimed recovered sums to Treasury as miscellaneous receipts", when := "not paid to worker within 3 years", quote := "shall be transferred into the Treasury of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.44», "e", some 4⟩, rules := [{ kind := .duty, who := "contracting agency", what := "incorporate contract clause retroactively", cond := ["agency failed to include contract clause"], when := "on initiative or within 15 days notice", quote := "contracting agency, on its own initiative" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s4_2 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.2»,
+noncomputable def c_s10_5 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.2», "", none⟩, rules := [{ kind := .prohibition, who := "contractor or subcontractor", what := "not pay service employees less than FLSA section 6(a)(1) wage", quote := "no contractor or subcontractor performing work under" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "a/1", some 1⟩, rules := [{ kind := .effect, who := "minimum hourly wage rate", what := "wage is at least $10.10 per hour", when := "beginning January 1, 2015", amt := "$10.10 per hour", quote := "$10.10 per hour beginning January 1, 2015" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine applicable minimum wage rate on covered contracts annually", when := "at least 90 days before effective", refs := [⟨UsLaw.Cfr.T29.«s10.5», "b", some 3⟩], quote := "Secretary will determine the applicable minimum wage" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "b/1", some 4⟩, rules := [{ kind := .effect, who := "minimum wage", what := "wage is at least $10.10 per hour", when := "beginning January 1, 2015", amt := "$10.10 per hour", refs := [⟨UsLaw.Usc.T29.«s214», "c", some 26⟩], quote := "$10.10 per hour beginning January 1, 2015" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine applicable minimum wage annually using CPI-W methodology", when := "beginning January 1, 2016", refs := [⟨UsLaw.Cfr.T29.«s10.5», "b/2/i", some 6⟩, ⟨UsLaw.Cfr.T29.«s10.5», "b/2/ii", some 7⟩, ⟨UsLaw.Cfr.T29.«s10.5», "b/2/iii", some 8⟩], quote := "An amount determined by the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "b/2/i", some 6⟩, rules := [{ kind := .effect, who := "minimum wage", what := "wage is not less than amount in effect on determination date", quote := "Not less than the amount in effect" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "b/2/ii", some 7⟩, rules := [{ kind := .effect, who := "minimum wage", what := "increase by annual percentage increase in CPI-W", quote := "Increased from such amount by the annual percentage increase" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "b/2/iii", some 8⟩, rules := [{ kind := .effect, who := "minimum wage", what := "round to nearest multiple of $0.05", amt := "$0.05", quote := "Rounded to the nearest multiple of $0.05" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.5», "c", some 9⟩, rules := [{ kind := .other, who := "covered contract", what := "does not excuse noncompliance with higher minimum wage laws; subject to EO 14026 if on or after January 30, 2022", quote := "Nothing in the Executive Order or this part" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s4_3 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.3»,
+noncomputable def c_s10_51 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.51»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "issue wage determinations specifying minimum wages and fringe benefits", quote := "will be set forth in wage determinations" },
-        { kind := .duty, who := "Administrator", what := "issue wage determinations for contracts employing more than 5 service employees", amt := "> 5 service employees", quote := "will be issued for all contracts entered" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.3», "b", some 1⟩, rules := [{ kind := .other, who := "Department of Labor", what := "determine applicable type of wage determination based on solicitation facts", quote := "facts related to a specific solicitation and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.3», "c", some 2⟩, rules := [{ kind := .procedure, who := "Administrator", what := "determine wage rates and fringe benefits from prevailing rates or CBAs", refs := [⟨UsLaw.Usc.T5.«s5332», "", none⟩, ⟨UsLaw.Usc.T5.«s5341», "", none⟩], quote := "wage rates and fringe benefits set forth" },
-        { kind := .duty, who := "contracting parties", what := "make wage determination rates applicable by contract to covered service employees", quote := "shall be made applicable by contract to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.3», "d", some 3⟩, rules := [{ kind := .other, who := "Administrator", what := "include wage rates for identified potential performance localities when unknown", refs := [⟨UsLaw.Cfr.T29.«s4.4», "a/3/i", some 10⟩], quote := "will contain minimum monetary wages and fringe" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.3», "e", some 4⟩, rules := [{ kind := .right, who := "public", what := "inspect wage determinations at Wage and Hour Division and online", quote := "will be available for public inspection during" },
-        { kind := .prohibition, who := "contracting officers", what := "not use archived wage determination without prior approval of Labor", quote := "Contracting officers should not use an archived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s4_4 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting agency", what := "obtain wage determination prior to procurement actions listed", cond := ["contract and bid specification exceeds $2,500"], amt := "> $2500", refs := [⟨UsLaw.Cfr.T29.«s4.4», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T29.«s4.4», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T29.«s4.4», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T29.«s4.4», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T29.«s4.4», "a/1/v", some 6⟩, ⟨UsLaw.Cfr.T29.«s4.4», "a/1/vi", some 7⟩], quote := "contracting agency, therefore, must obtain a" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "a/1/v", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "a/1/vi", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "a/2", some 8⟩, rules := [{ kind := .permission, who := "contracting agency", what := "obtain wage determination via e98 or WDOL", refs := [⟨UsLaw.Cfr.T29.«s4.4», "b", some 13⟩, ⟨UsLaw.Cfr.T29.«s4.4», "c", some 20⟩], quote := "wage determinations may be obtained from the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "a/3/i", some 10⟩, rules := [{ kind := .exemption, who := "solicitation", what := "solicitation need not initially contain wage determination", cond := ["place of performance unknown at solicitation"], quote := "solicitation need not initially contain a wage" },
-        { kind := .duty, who := "contracting agency", what := "obtain wage determination for each location indicated by participating firms", cond := ["place of performance unknown at solicitation"], quote := "shall obtain a wage determination for each" },
-        { kind := .duty, who := "contracting agency", what := "incorporate appropriate wage determination in resultant contract documents", quote := "appropriate wage determination shall be incorporated in" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "a/3/ii", some 11⟩, rules := [{ kind := .power, who := "Department of Labor", what := "authorize modified procedure issuing determinations for composite localities", quote := "Department may authorize a modified procedure" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "a/4", some 12⟩, rules := [{ kind := .prohibition, who := "contracting agency", what := "not award contract without wage determination", cond := ["more than 5 service employees contemplated"], amt := "> 5 service employees", quote := "In no event may a contract" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "b", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "b/1", some 14⟩, rules := [{ kind := .procedure, who := "Wage and Hour Division", what := "process e98 electronic requests and provide applicable wage determinations", quote := "e98 is an electronic application used" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "b/2", some 15⟩, rules := [{ kind := .duty, who := "requester", what := "complete all requested information on e98 accurately and fully", quote := "important that all information requested be completed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "b/3", some 16⟩, rules := [{ kind := .duty, who := "contracting agency", what := "monitor listed email address during full solicitation stage", quote := "email address listed on the e98 must" },
-        { kind := .duty, who := "contracting agency", what := "update email address through e98 help process if unmonitored", quote := "contracting agency must update the email address" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "b/4", some 17⟩, rules := [{ kind := .duty, who := "contracting agency", what := "submit revised e98", cond := ["bid opening or commencement delayed over 60 days"], amt := "> 60 days", quote := "contracting agency shall submit a revised e98" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "b/5", some 18⟩, rules := [{ kind := .duty, who := "contracting agency", what := "reference union and collective bargaining agreement on e98", cond := ["contract succeeds incumbent with collective bargaining agreement"], refs := [⟨UsLaw.Cfr.T29.«s4.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.11», "", none⟩], quote := "contracting agency shall reference the union and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "b/6", some 19⟩, rules := [{ kind := .duty, who := "contracting agency", what := "state funding type and contemplated term on e98", cond := ["multi-year contract subject to non-annual appropriations"], quote := "contracting agency shall provide a statement in" },
-        { kind := .duty, who := "contracting agency", what := "obtain new wage determination on each biennial anniversary date", cond := ["multi-year contract term exceeds two years"], exc := ["advised that wage determination required on annual anniversary"], amt := "> 2 years", quote := "new wage determination shall be obtained on" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "c", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "c/1", some 21⟩, rules := [{ kind := .permission, who := "contracting agency", what := "use WDOL website to select applicable prevailing wage determination", refs := [⟨UsLaw.Cfr.T29.«s4.5», "", none⟩], quote := "Contracting agencies may use the WDOL Web" },
-        { kind := .duty, who := "contracting agency", what := "amend contract to incorporate correct wage determination upon Labor determination", refs := [⟨UsLaw.Cfr.T29.«s4.5», "", none⟩], quote := "contracting agency, in accordance with § 4.5," }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "c/2", some 22⟩, rules := [{ kind := .duty, who := "contracting agency", what := "submit e98", cond := ["applicable prevailing wage determination not available on WDOL"], refs := [⟨UsLaw.Cfr.T29.«s4.4», "b", some 13⟩], quote := "contracting agency must submit an e98" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "c/3", some 23⟩, rules := [{ kind := .duty, who := "contracting agency", what := "monitor WDOL site to determine whether wage determination revised", refs := [⟨UsLaw.Cfr.T29.«s4.5», "a/2", some 2⟩], quote := "contracting agency shall monitor the WDOL" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "c/4", some 24⟩, rules := [{ kind := .permission, who := "contracting agency", what := "prepare wage determination referencing collective bargaining agreement on WDOL", cond := ["contract succeeds incumbent with collective bargaining agreement"], refs := [⟨UsLaw.Cfr.T29.«s4.4», "a/3", some 9⟩, ⟨UsLaw.Cfr.T29.«s4.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.11», "", none⟩], quote := "contracting agency may prepare a wage determination" },
-        { kind := .duty, who := "contracting agency", what := "include wage determination based on agreement until hearing or ruling", refs := [⟨UsLaw.Cfr.T29.«s4.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.11», "", none⟩], quote := "wage determination based upon the collective bargaining" },
-        { kind := .duty, who := "contracting agency", what := "refer questions regarding timeliness or applicability to Labor", quote := "Any questions regarding timeliness or applicability of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.4», "c/5", some 25⟩, rules := [{ kind := .duty, who := "contracting agency", what := "obtain new wage determination on each biennial anniversary date", cond := ["multi-year contract term exceeds two years"], exc := ["otherwise advised by Wage and Hour Division"], amt := "> 2 years", quote := "obtain a new wage determination on each" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s4_5 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.5», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting agency", what := "attach applicable currently effective wage determination", cond := ["contract in excess of $2,500"], refs := [⟨UsLaw.Cfr.T29.«s4.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T29.«s4.5», "a/2", some 2⟩], quote := "Any contract in excess of $2,500 shall contain" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.5», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "revision of wage determination", what := "is ineffective", cond := ["competitive bidding", "received later than 10 days before bid opening", "agency finds not reasonable time to notify bidders"], refs := [⟨UsLaw.Cfr.T29.«s4.5», "a/2", some 2⟩], quote := "shall not be effective if the Federal agency finds" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.5», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "revision of wage determination", what := "is ineffective", cond := ["negotiated procurement, option, or extension", "received after award", "start of performance within 30 days"], refs := [⟨UsLaw.Cfr.T29.«s4.5», "a/2", some 2⟩], quote := "shall not be effective provided that the contract start" },
-        { kind := .effect, who := "notice of wage determination revision", what := "is effective", cond := ["negotiated procurement, option, or extension", "received not less than 10 days before commencement", "a/2/ii/A or a/2/ii/B applies"], refs := [⟨UsLaw.Cfr.T29.«s4.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s4.5», "a/2/ii/A", some 5⟩, ⟨UsLaw.Cfr.T29.«s4.5», "a/2/ii/B", some 6⟩], quote := "Any notice of a revision received by the agency" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.5», "a/2/ii/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.5», "a/2/ii/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.5», "a/2/iii", some 7⟩, rules := [{ kind := .effect, who := "§ 4.1b(b) provisions", what := "apply to situations arising under section 4(c) of the Act", refs := [⟨UsLaw.Cfr.T29.«s4.1b», "b", some 1⟩], quote := "the provisions in § 4.1b(b) apply" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.5», "a/3", some 8⟩, rules := [{ kind := .definition, who := "date of receipt", what := "date of WDOL website publication or actual notice via e98", quote := "date of receipt by the contracting agency will be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.5», "b/1", some 10⟩, rules := [{ kind := .exemption, who := "contract employing five or fewer service employees", what := "exempt from determined wages and fringe benefits", cond := ["no wage or fringe determination issued"], exc := ["b/2", "b/3", "b/4"], refs := [⟨UsLaw.Cfr.T29.«s4.5», "b/2", some 11⟩, ⟨UsLaw.Cfr.T29.«s4.5», "b/3", some 12⟩, ⟨UsLaw.Cfr.T29.«s4.5», "b/4", some 13⟩], quote := "provide exemption from the determined wage and fringe benefits" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.5», "b/2", some 11⟩, rules := [{ kind := .effect, who := "exemption under paragraph (b)(1)", what := "does not extend to undetermined wages in partially determined contracts", refs := [⟨UsLaw.Cfr.T29.«s4.5», "b/1", some 10⟩, ⟨UsLaw.Cfr.T29.«s4.6», "b", some 1⟩], quote := "does not extend to undetermined wages or fringe benefits" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.5», "b/3", some 12⟩, rules := [{ kind := .effect, who := "exemption under paragraph (b)(1)", what := "does not exempt contracts from section 4(c) successor provisions", refs := [⟨UsLaw.Cfr.T29.«s4.5», "b/1", some 10⟩], quote := "does not exempt any contract from the application" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.5», "b/4", some 13⟩, rules := [{ kind := .effect, who := "exemption under paragraph (b)(1)", what := "does not apply if section 10 requires wage determination", refs := [⟨UsLaw.Cfr.T29.«s4.5», "b/1", some 10⟩], quote := "does not apply to any contract for which" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.5», "c", some 14⟩, rules := [{ kind := .duty, who := "contracting agency", what := "include § 4.6 stipulations and applicable wage determination in contract", cond := ["Labor finds erroneous determination or failure to include determination"], when := "within 30 days of Labor notification", refs := [⟨UsLaw.Cfr.T29.«s4.6», "", none⟩], quote := "shall include in the contract the stipulations" },
-        { kind := .power, who := "Administrator", what := "require retroactive application of wage determination", cond := ["contract subject to section 10 of Act"], quote := "Administrator may require retroactive application of such wage determination" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.5», "d", some 15⟩, rules := [{ kind := .duty, who := "contracting agency", what := "contact Wage and Hour Division by email or telephone", cond := ["filed e98 without response", "section 10 and § 4.3 mandate wage determination"], refs := [⟨UsLaw.Cfr.T29.«s4.3», "", none⟩], quote := "contracting agency shall, with respect to any contract" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s4_50 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.50», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.50», "a/1", some 1⟩, rules := [{ kind := .effect, who := "prevailing wage determinations", what := "set minimum wages and fringes prevailing locally", quote := "Determinations that set forth minimum monetary" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.50», "a/2", some 2⟩, rules := [{ kind := .other, who := "Department of Labor", what := "apply different prevailing wage determinations by contract", quote := "application of these different prevailing wage" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.50», "b", some 3⟩, rules := [{ kind := .effect, who := "successorship wage determinations", what := "set wages and fringes from predecessor CBA", quote := "Determinations that set forth the wage" }] }],
-    worded := [none, some 1, some 2, some 3] }
-
-noncomputable def c_s4_51 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.51», "a", some 0⟩, rules := [{ kind := .procedure, who := "Secretary", what := "base determinations on all available pertinent information", quote := "based on all available pertinent information" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.51», "b", some 1⟩, rules := [{ kind := .effect, who := "single rate", what := "prevails if paid to majority of class", cond := ["paid to 50 percent or more"], quote := "Where a single rate is paid" },
-        { kind := .procedure, who := "Secretary", what := "use median rate generally for survey data", quote := "Use of the median is the" },
-        { kind := .permission, who := "Secretary", what := "use mean rate if median unreliable", quote := "mean (average) rate may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.51», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.51», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.51», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.51», "c", some 5⟩, rules := [{ kind := .procedure, who := "Secretary", what := "derive wage rate using slotting procedure", cond := ["insufficient data for job classification"], quote := "Establishment of a prevailing wage rate" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.51», "d", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "give due consideration to federal pay rates", quote := "section 2(a)(5) of the Act requires" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s4_52 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.52», "a", some 0⟩, rules := [{ kind := .effect, who := "wage determinations", what := "contain prescribed minimum rates for benefits not legally required", refs := [⟨UsLaw.Cfr.T29.«s4.123», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.52», "b", some 1⟩, rules := [{ kind := .effect, who := "minimum rate for non-statutory benefits", what := "equals rate prescribed in paragraph (a)", refs := [⟨UsLaw.Cfr.T29.«s4.52», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.52», "c", some 2⟩, rules := [{ kind := .effect, who := "single fringe benefit rate", what := "prevails if paid to majority of class workers", refs := [⟨UsLaw.Cfr.T29.«s4.51», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.52», "d", some 3⟩, rules := [{ kind := .effect, who := "prevailing fringe benefit rate", what := "continues at $2.56 until general rate reaches $2.56", amt := "$2.56 per hour", refs := [⟨UsLaw.Cfr.T29.«s4.52», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s4.52», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.52», "e/1", some 5⟩, rules := [{ kind := .power, who := "Department of Labor", what := "may consider variations from paragraph (a) fringe benefit methodology", refs := [⟨UsLaw.Cfr.T29.«s4.52», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s4.123», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.52», "e/2", some 6⟩, rules := [{ kind := .duty, who := "contracting agency", what := "must provide survey data and annual updates to maintain variance", refs := [⟨UsLaw.Cfr.T29.«s4.52», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6] }
-
-noncomputable def c_s4_53 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.53», "", none⟩, rules := [{ kind := .effect, who := "collective bargaining agreement determination", what := "sets forth predecessor's wage and fringe benefit provisions", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_54 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.54», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "may define locality based on facts and circumstances", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.54», "b", some 1⟩, rules := [{ kind := .effect, who := "Wage and Hour Division", what := "issues wage determinations for localities identified by agency", refs := [⟨UsLaw.Cfr.T29.«s4.4», "a/3/i", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.54», "c", some 2⟩, rules := [{ kind := .effect, who := "locality", what := "is geographic area where predecessor contract was performed", refs := [⟨UsLaw.Cfr.T29.«s4.163», "i", some 8⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s4_55 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.55», "a", some 0⟩, rules := [{ kind := .duty, who := "Wage and Hour Division", what := "must periodically review and revise wage determinations", refs := [⟨UsLaw.Cfr.T29.«s4.5», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.55», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting agency", what := "must incorporate determinations into solicitations and contract specifications", refs := [⟨UsLaw.Cfr.T29.«s4.5», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.55», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting agency", what := "must incorporate determinations into solicitations and specifications", refs := [⟨UsLaw.Cfr.T29.«s4.5», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s4_56 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.56»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.56», "a/1", some 1⟩, rules := [{ kind := .right, who := "interested party", what := "may request Administrator review and reconsideration before procurement deadlines", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.56», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "must review data and decide or request time within 30 days", when := "within 30 days of receipt", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.56», "b", some 3⟩, rules := [{ kind := .right, who := "person", what := "may appeal Administrator decision to Administrative Review Board", when := "within 20 days of issuance", quote := "" }] }],
-    worded := [some 1, some 2, some 3] }
-
-noncomputable def c_s4_6 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s4.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "", none⟩, rules := [{ kind := .duty, who := "contracting agency", what := "include specified clauses in full", cond := ["contract enters into US or DC", "contract exceeds $2,500 or indefinite", "principal purpose furnishes services via service employees"], amt := "> $2500", quote := "clauses set forth in the following" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "a", some 0⟩, rules := [{ kind := .effect, who := "this contract", what := "subject to Service Contract Act and regulations", quote := "subject to the Service Contract Act" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "b/1", some 2⟩, rules := [{ kind := .duty, who := "contractor or subcontractor", what := "pay minimum monetary wages and furnish fringe benefits", refs := [⟨UsLaw.Cfr.T29.«s4.6», "b/2/i", some 4⟩], quote := "paid not less than the minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "require contractor to classify unlisted service employee class", cond := ["wage determination attached to this contract"], refs := [⟨UsLaw.Cfr.T29.«s4.6», "b/2/ii", some 5⟩], quote := "contracting officer shall require that any" },
-        { kind := .duty, who := "contractor", what := "pay conformed class determined wages and fringe benefits", refs := [⟨UsLaw.Cfr.T29.«s4.6», "b/2/ii", some 5⟩], quote := "conformed class of employees shall be paid" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "b/2/ii", some 5⟩, rules := [{ kind := .procedure, who := "contractor", what := "initiate conforming procedure prior to employee contract work", quote := "conforming procedure shall be initiated by" },
-        { kind := .duty, who := "contractor", what := "submit written report of proposed conforming action", when := "within 30 days after unlisted class performs work", quote := "written report of the proposed conforming action" },
-        { kind := .duty, who := "contracting officer", what := "review proposed action and submit report to Wage and Hour Division", quote := "review the proposed action and promptly" },
-        { kind := .duty, who := "Wage and Hour Division", what := "decide proposed action or notify contracting officer", when := "within 30 days of receipt", quote := "approve, modify, or disapprove the action" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "contracting officer", what := "promptly notify contractor of conformance action final determination", quote := "promptly notify the contractor of the action" },
-        { kind := .duty, who := "contractor", what := "furnish written copy of determination or post as wage determination", quote := "furnished by the contractor with a written" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "b/2/iv/A", some 8⟩, rules := [{ kind := .other, who := "contractor", what := "establish conformed wage and fringe rates reasonably related to determination", quote := "process of establishing wage and fringe benefit" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "b/2/iv/B", some 9⟩, rules := [{ kind := .permission, who := "contractor", what := "assign new conformed wage rate and fringe benefits by indexing", cond := ["contract modification, option, extension, or successor contract"], refs := [⟨UsLaw.Cfr.T29.«s4.6», "b/2/ii", some 5⟩], quote := "new conformed wage rate and fringe benefits" },
-        { kind := .duty, who := "contractor", what := "advise contracting officer of indexing action taken", cond := ["conforming actions accomplished prior to contract work"], exc := ["other procedures in paragraph (b)(2)(ii) followed"], refs := [⟨UsLaw.Cfr.T29.«s4.6», "b/2/ii", some 5⟩], quote := "contractor shall advise the contracting officer" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "b/2/iv/C", some 10⟩, rules := [{ kind := .prohibition, who := "contractor or subcontractor", what := "pay employee less than FLSA section 6(a)(1) minimum wage", quote := "in any event be paid less" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "b/2/v", some 11⟩, rules := [{ kind := .duty, who := "contractor", what := "pay finally determined wage rate and fringe benefits retroactively", when := "from first day contract work performed", refs := [⟨UsLaw.Cfr.T29.«s4.6», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T29.«s4.6», "b/2/ii", some 5⟩], quote := "paid to all employees performing in the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "b/2/vi", some 12⟩, rules := [{ kind := .duty, who := "Wage and Hour Division", what := "make final retroactive determination upon discovering failure to comply", refs := [⟨UsLaw.Cfr.T29.«s4.6», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T29.«s4.6», "b/2/v", some 11⟩], quote := "make a final determination of conformed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "b/3", some 13⟩, rules := [{ kind := .effect, who := "minimum wages and fringe benefits", what := "subject to adjustment after 1 year and biennially", cond := ["contract term is more than 1 year"], quote := "subject to adjustment after 1 year" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "c", some 14⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "discharge fringe benefit obligations through equivalent combinations or cash payments", quote := "discharge the obligation to furnish fringe" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "d/1", some 16⟩, rules := [{ kind := .prohibition, who := "contractor or subcontractor", what := "pay any contract worker less than FLSA minimum wage", cond := ["minimum wage attachment absent"], quote := "pay any person performing work under" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "d/2", some 17⟩, rules := [{ kind := .duty, who := "contractor or subcontractor", what := "pay predecessor collective bargaining wages and fringe benefits", cond := ["contract succeeds SCA contract in locality without attachment"], exc := ["4.1b(b) applies", "variance found", "non-arms-length found"], refs := [⟨UsLaw.Cfr.T29.«s4.1b», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s4.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.11», "", none⟩], quote := "pay any service employee performing any" },
-        { kind := .duty, who := "Department of Labor", what := "issue new or revised wage determination setting applicable rates", cond := ["variance found or non-arms-length negotiation found"], refs := [⟨UsLaw.Cfr.T29.«s4.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.11», "", none⟩], quote := "Department will issue a new or revised" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "e", some 18⟩, rules := [{ kind := .duty, who := "contractor and subcontractor", what := "notify service employees of minimum wage and fringe benefits or post", quote := "notify each service employee commencing work" },
-        { kind := .duty, who := "contractor and subcontractor", what := "post Department of Labor poster WH 1313 in prominent worksite place", quote := "poster provided by the Department of Labor" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "f", some 19⟩, rules := [{ kind := .prohibition, who := "contractor or subcontractor", what := "permit services in unsanitary, hazardous, or dangerous conditions", quote := "not permit any part of the services" },
-        { kind := .duty, who := "contractor or subcontractor", what := "comply with safety and health standards under 29 CFR part 1925", quote := "comply with the safety and health standards" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "g/1", some 21⟩, rules := [{ kind := .duty, who := "contractor and subcontractor", what := "make, maintain for 3 years, and make available employment records", when := "3 years from work completion", refs := [⟨UsLaw.Cfr.T29.«s4.6», "g/1/i", some 22⟩, ⟨UsLaw.Cfr.T29.«s4.6», "g/1/vi", some 27⟩], quote := "make and maintain for 3 years" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "g/1/i", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "g/1/ii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "g/1/iii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "g/1/iv", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "g/1/v", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "g/1/vi", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "g/2", some 28⟩, rules := [{ kind := .duty, who := "contractor", what := "make contract copy available for inspection and transcription", quote := "make available a copy of this contract" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "g/3", some 29⟩, rules := [{ kind := .duty, who := "contracting officer", what := "cause suspension of payment or fund advance upon Labor direction", cond := ["failure to produce required records"], refs := [⟨UsLaw.Cfr.T29.«s4.6», "g/1", some 21⟩], quote := "cause suspension of any further payment" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "g/4", some 30⟩, rules := [{ kind := .duty, who := "contractor", what := "permit Wage and Hour Division representatives to conduct worksite interviews", quote := "permit authorized representatives of the Wage" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "h", some 31⟩, rules := [{ kind := .duty, who := "contractor", what := "unconditionally pay employees all wages due without deduction or kickback", when := "within one pay period following regular pay period", quote := "unconditionally pay to each employee subject" },
-        { kind := .prohibition, who := "contractor", what := "use pay period longer than semi-monthly", quote := "pay period under this Act may not" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "i", some 32⟩, rules := [{ kind := .duty, who := "contracting officer", what := "withhold sums requested by Labor or needed to pay underpaid employees", quote := "withhold or cause to be withheld from" },
-        { kind := .permission, who := "agency", what := "cause suspension of further payments or fund advances", cond := ["failure to pay wages or fringe benefits"], quote := "take action to cause suspension of any" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "j", some 33⟩, rules := [{ kind := .duty, who := "contractor", what := "insert section clauses in all subcontracts subject to Act", refs := [⟨UsLaw.Cfr.T29.«s4.6», "", none⟩], quote := "insert these clauses in this section relating" },
-        { kind := .effect, who := "contractor", what := "deemed to refer to subcontractor when used in subcontract clauses", quote := "deemed to refer to the subcontractor" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "k/1", some 35⟩, rules := [{ kind := .definition, who := "service employee", what := "person performing contract except bona fide executive, administrative, professional capacity", quote := "service employee means any person engaged" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "k/2", some 36⟩, rules := [{ kind := .other, who := "contracting agency", what := "include statement of comparable Federal employee rates for informational purposes", quote := "informational purposes only: The following classes" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "l/1", some 38⟩, rules := [{ kind := .duty, who := "Government prime contractor", what := "report collective bargaining agreement wages, fringe benefits, and terms", quote := "report such fact to the contracting officer" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "l/2", some 39⟩, rules := [{ kind := .duty, who := "incumbent prime contractor", what := "furnish certified list of service employees and anniversary dates", when := "not less than 10 days prior to contract completion", refs := [⟨UsLaw.Cfr.T29.«s4.173», "", none⟩], quote := "furnish to the contracting officer a certified" },
-        { kind := .duty, who := "contracting officer", what := "turn over employee list to successor contractor at contract commencement", refs := [⟨UsLaw.Cfr.T29.«s4.6», "l/2", some 39⟩], quote := "turn over such list to the successor" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "m", some 40⟩, rules := [{ kind := .other, who := "Department of Labor", what := "provide Service Contract Act rulings and interpretations in 29 CFR part 4", quote := "Rulings and interpretations of the Service" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "n/1", some 42⟩, rules := [{ kind := .duty, who := "contractor", what := "certify non-ineligibility of self and substantially interested persons", quote := "certifies that neither it (nor he or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "n/2", some 43⟩, rules := [{ kind := .prohibition, who := "contractor", what := "subcontract any part of contract to person or firm ineligible under section 5", quote := "No part of this contract shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "n/3", some 44⟩, rules := [{ kind := .penalty, who := "false statement maker", what := "penalty prescribed in 18 U.S.C. 1001", quote := "penalty for making false statements is prescribed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "o", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "o/1", some 46⟩, rules := [{ kind := .permission, who := "contractor", what := "employ apprentices, student-learners, impaired workers at lower wages", quote := "may be employed at wages lower than" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "o/2", some 47⟩, rules := [{ kind := .power, who := "Administrator", what := "issue certificates authorizing appropriate minimum wage rates for specified workers", quote := "Administrator will issue certificates under the Service" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "o/3", some 48⟩, rules := [{ kind := .power, who := "Administrator", what := "withdraw, annul, or cancel certificates", quote := "withdraw, annul, or cancel such certificates" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "p", some 49⟩, rules := [{ kind := .permission, who := "registered apprentice", what := "work at less than predetermined rate when individually registered", quote := "permitted to work at less than the" },
-        { kind := .duty, who := "contractor", what := "pay non-registered apprentice journeyman classification wage and fringe benefits", quote := "paid the wage rate and fringe benefits" },
-        { kind := .prohibition, who := "contractor", what := "pay registered apprentice less than program progress level wage rate", quote := "shall not be less than the wage" },
-        { kind := .prohibition, who := "contractor", what := "exceed registered program ratio of apprentices to journeymen on contract work", quote := "ratio of apprentices to journeymen employed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "q", some 50⟩, rules := [{ kind := .permission, who := "employer", what := "credit tips against minimum wage for employees customarily receiving >$30/month", cond := ["conditions in paragraphs (q)(1) through (q)(4) met"], amt := "> $30 per month", refs := [⟨UsLaw.Cfr.T29.«s4.6», "q/1", some 51⟩, ⟨UsLaw.Cfr.T29.«s4.6», "q/4", some 54⟩], quote := "tips received by the employee may be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "q/1", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "q/2", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "q/3", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "q/4", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s4.6», "r", some 55⟩, rules := [{ kind := .prohibition, who := "parties to contract", what := "submit labor standards disputes to general disputes clause", quote := "not be subject to the general disputes" },
-        { kind := .procedure, who := "parties to contract", what := "resolve labor standards disputes under 29 CFR parts 4, 6, and 8", quote := "resolved in accordance with the procedures of" }] }],
-    worded := [none, some 0, some 2, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 35, some 36, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55] }
-
-noncomputable def c_s5_1 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Secretary of Labor", what := "coordinate administration and enforcement of Davis-Bacon Related Acts", refs := [⟨UsLaw.Usc.T18.«s874», "", none⟩, ⟨UsLaw.Usc.T40.«s3141», "", none⟩, ⟨UsLaw.Usc.T40.«s3145», "", none⟩], quote := "coordinate the administration and enforcement of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.1», "a/1", some 1⟩, rules := [{ kind := .other, who := "Department of Labor", what := "maintains online list of Davis-Bacon labor standards laws", quote := "listing of laws requiring Davis-Bacon" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.1», "b", some 3⟩, rules := [{ kind := .other, who := "Department of Labor", what := "part 1 contains wage determination procedural rules", quote := "Part 1 of this subtitle contains" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s5_10 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.10», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agency or Department of Labor representative", what := "request restitution with interest for underpayments or monetary damages", exc := ["matter forwarded to Attorney General"], refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.5», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.10», "b", some 1⟩, ⟨UsLaw.Usc.T40.«s3141», "2/B", some 3⟩], quote := "" },
-        { kind := .effect, who := "interest", what := "calculated using tax underpayment rate and compounded daily", refs := [⟨UsLaw.Usc.T26.«s6621», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.10», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency Head or Administrator", what := "forward matter to Attorney General of the United States", cond := ["substantial evidence violations willful and criminal", "facts warrant prosecution"], quote := "" },
-        { kind := .duty, who := "Agency Head", what := "inform Administrator simultaneously of forwarding to Attorney General", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s5_11 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.11», "a", some 0⟩, rules := [{ kind := .procedure, who := "Administrator", what := "initiate dispute resolution procedures", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.11», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify affected contractor and subcontractor of findings", cond := ["relevant facts are at issue"], refs := [⟨UsLaw.Cfr.T29.«s5.11», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.11», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "contractor or subcontractor", what := "request hearing within 30 days of notification", when := "within 30 days of notification", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.11», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer case to Chief Administrative Law Judge", when := "upon receipt of timely request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.11», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify contractor and subcontractor and issue legal ruling", cond := ["no relevant facts at issue"], refs := [⟨UsLaw.Cfr.T29.«s5.11», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s5.12», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.11», "c/2/i", some 8⟩, rules := [{ kind := .procedure, who := "contractor or subcontractor", what := "advise Administrator within 30 days of factual dispute", when := "within 30 days of notification", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.11», "c/2/ii", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer case to Chief ALJ or rule no factual dispute", refs := [⟨UsLaw.Cfr.T29.«s5.11», "c/2/i", some 8⟩, ⟨UsLaw.Cfr.T29.«s5.11», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.11», "c/3", some 10⟩, rules := [{ kind := .procedure, who := "contractor or subcontractor", what := "file petition for review within 30 days of ruling", when := "within 30 days of ruling", refs := [⟨UsLaw.Cfr.T29.«s5.11», "c/1", some 6⟩, ⟨UsLaw.Cfr.T29.«s5.11», "c/2/ii", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.11», "d", some 11⟩, rules := [{ kind := .effect, who := "Administrator findings or ruling", what := "become final unless timely response or petition filed", refs := [⟨UsLaw.Cfr.T29.«s5.12», "a/2", some 2⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "a", some 0⟩, rules := [{ kind := .procedure, who := "Administrator or contractor", what := "may initiate compliance dispute resolution procedures", refs := [⟨UsLaw.Cfr.T29.«s10.51», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify affected and prime contractors of findings by certified mail", cond := ["relevant facts are at issue"], refs := [⟨UsLaw.Cfr.T29.«s10.51», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "contractor", what := "request hearing by letter postmarked within 30 calendar days", when := "within 30 calendar days of letter", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer case to Chief ALJ by Order of Reference", when := "upon receipt of timely hearing request", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify contractor and issue ruling on disputed legal issues", cond := ["no relevant facts at issue", "no cause for debarment"], refs := [⟨UsLaw.Cfr.T29.«s10.51», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s10.52», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "c/2/i", some 8⟩, rules := [{ kind := .procedure, who := "contractor", what := "advise Administrator of disputed facts by letter postmarked within 30 days", when := "within 30 calendar days of letter", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "c/2/ii", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "examine response and refer to Chief ALJ or rule no factual dispute", when := "upon receipt of timely response", refs := [⟨UsLaw.Cfr.T29.«s10.51», "c/2/i", some 8⟩, ⟨UsLaw.Cfr.T29.«s10.51», "b/3", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "c/3", some 10⟩, rules := [{ kind := .procedure, who := "contractor", what := "file petition for review with Administrative Review Board within 30 days", when := "within 30 calendar days of ruling", refs := [⟨UsLaw.Cfr.T29.«s10.51», "c/1", some 6⟩, ⟨UsLaw.Cfr.T29.«s10.51», "c/2/ii", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.51», "d", some 11⟩, rules := [{ kind := .effect, who := "Administrator findings letter", what := "becomes final order of Secretary", exc := ["timely response or petition for review filed"], quote := "" }] }],
     worded := [some 0, some 2, some 3, some 4, some 6, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s5_12 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.12»,
+noncomputable def c_s10_52 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.52»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "a/1", some 1⟩, rules := [{ kind := .effect, who := "contractor or subcontractor", what := "ineligible for government contracts for 3 years", cond := ["found to disregard obligations to workers"], amt := "3 years", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "transmit names to Comptroller General or determine debarred names", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify contractor, subcontractor, and responsible parties of debarment findings", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.11», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "afford opportunity for hearing and furnish summary of findings", refs := [⟨UsLaw.Cfr.T29.«s5.12», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "b/1/ii", some 6⟩, rules := [{ kind := .procedure, who := "notified party", what := "request debarment hearing within 30 days of notification", when := "within 30 days of notification", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "b/1/iii", some 7⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer case to Chief Administrative Law Judge", when := "upon timely receipt of request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "b/1/iv", some 8⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "issue debarment order or recommendation under 40 U.S.C. 3144(b)", refs := [⟨UsLaw.Cfr.T29.«s5.12», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "b/2", some 9⟩, rules := [{ kind := .effect, who := "Administrator findings", what := "become final if no hearing requested within 30 days", when := "within 30 days of notification", refs := [⟨UsLaw.Cfr.T29.«s5.12», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "c/1", some 11⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "find whether debarred parties have interest in other firms", refs := [⟨UsLaw.Cfr.T29.«s5.12», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "c/2/i", some 13⟩, rules := [{ kind := .power, who := "Administrator", what := "make finding on issue of interest", refs := [⟨UsLaw.Cfr.T29.«s5.12», "c/3/i", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "c/2/ii", some 14⟩, rules := [{ kind := .permission, who := "Administrator", what := "refer interest issue to Chief Administrative Law Judge", refs := [⟨UsLaw.Cfr.T29.«s5.12», "c/4", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "c/2/iii", some 15⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify requesting party when no interest exists", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "c/2/iv/A", some 17⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify affected person or firm if interest found", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "c/2/iv/B", some 18⟩, rules := [{ kind := .procedure, who := "person or firm affected", what := "request hearing within 20 days of Administrator ruling", when := "within 20 days of ruling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "c/2/iv/C", some 19⟩, rules := [{ kind := .effect, who := "Administrator finding", what := "becomes final if no hearing requested within 20 days", refs := [⟨UsLaw.Cfr.T29.«s5.12», "c/2/iv/B", some 18⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "c/3/i", some 21⟩, rules := [{ kind := .procedure, who := "interested party", what := "submit request for interest determination to Administrator", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "c/3/ii", some 22⟩, rules := [{ kind := .procedure, who := "petitioner", what := "state why listed party has interest in contract entity", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "c/4", some 23⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer interest dispute to Chief Administrative Law Judge", refs := [⟨UsLaw.Cfr.T29.«s5.12», "c/2/ii", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.12», "c/5", some 24⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer undisputed interest record to Administrative Review Board", cond := ["affected party requests hearing and facts undisputed"], quote := "" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 13, some 14, some 15, some 17, some 18, some 19, some 21, some 22, some 23, some 24] }
+      { loc := ⟨UsLaw.Cfr.T29.«s10.52», "a", some 0⟩, rules := [{ kind := .penalty, who := "contractor and affiliated entities", what := "ineligible for contracts or subcontracts for up to three years", cond := ["found to have disregarded obligations under EO 13658"], amt := "up to 3 years", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.52», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify contractor by certified mail and afford hearing opportunity", cond := ["reasonable cause of violation disregarding obligations"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.52», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Administrator findings", what := "become final order of Secretary", cond := ["no hearing requested within 30 calendar days"], when := "after 30 calendar days of letter", quote := "" }] }],
+    worded := [some 0, some 2, some 3] }
 
-noncomputable def c_s5_13 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.13»,
+noncomputable def c_s10_53 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.53»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.13», "a", some 0⟩, rules := [{ kind := .duty, who := "public", what := "refer wage interpretation questions to Administrator", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.13», "b", some 1⟩, rules := [{ kind := .right, who := "interested party", what := "seek reconsideration of ruling by Administrator", refs := [⟨UsLaw.Cfr.T29.«s1.8», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s10.53», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer case to Chief ALJ by Order of Reference", when := "upon timely hearing request", refs := [⟨UsLaw.Cfr.T29.«s10.51», "", none⟩, ⟨UsLaw.Cfr.T29.«s10.52», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.53», "b", some 1⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "permit amendment or supplementation of complaint or answer", when := "prior to closing of hearing record", refs := [⟨UsLaw.Cfr.T29.«s10.51», "", none⟩, ⟨UsLaw.Cfr.T29.«s10.52», "", none⟩], quote := "" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s5_14 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.14»,
+noncomputable def c_s10_54 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.54»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.14», "", none⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "make regulatory variations, tolerances, and exemptions", exc := ["statute specifically prohibits or omits authority"], refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s10.54», "a", some 0⟩, rules := [{ kind := .permission, who := "parties", what := "enter into consent findings and order disposing of proceeding", when := "prior to evidence or ALJ decision", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.54», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.54», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agreement", what := "provide order has same force and effect as full hearing", refs := [⟨UsLaw.Cfr.T29.«s10.54», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.54», "b/2", some 3⟩, rules := [{ kind := .duty, who := "agreement", what := "provide record consists solely of findings letter and agreement", refs := [⟨UsLaw.Cfr.T29.«s10.54», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.54», "b/3", some 4⟩, rules := [{ kind := .duty, who := "agreement", what := "provide waiver of further procedural steps before ALJ and ARB", refs := [⟨UsLaw.Cfr.T29.«s10.54», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.54», "b/4", some 5⟩, rules := [{ kind := .duty, who := "agreement", what := "provide waiver of right to challenge validity of findings and order", refs := [⟨UsLaw.Cfr.T29.«s10.54», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.54», "c", some 6⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "accept agreement within 30 days or conduct hearing on remaining matters", when := "within 30 calendar days after receipt", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s10_55 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s10.55», "a", some 0⟩, rules := [{ kind := .power, who := "Office of Administrative Law Judges", what := "hear and decide appeals concerning law and fact", refs := [⟨UsLaw.Cfr.T29.«s10.51», "", none⟩, ⟨UsLaw.Cfr.T29.«s10.52», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.55», "b", some 1⟩, rules := [{ kind := .procedure, who := "party", what := "file and serve proposed findings, conclusions, and order within 20 days", when := "within 20 calendar days of transcript", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.55», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "issue decision containing findings, conclusions, and order", refs := [⟨UsLaw.Cfr.T29.«s10.55», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s10.54», "c", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.55», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "issue order regarding placement on ineligible list", cond := ["respondent violated EO 13658 and debarment requested"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.55», "d", some 5⟩, rules := [{ kind := .prohibition, who := "Administrative Law Judge", what := "must not award attorney fees or expenses under EAJA", refs := [⟨UsLaw.Usc.T5.«s504», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.55», "e", some 6⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "mandate remedy for violation and determine appropriateness of debarment", cond := ["concluded a violation occurred"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.55», "f", some 7⟩, rules := [{ kind := .effect, who := "Administrative Law Judge decision", what := "becomes final order of Secretary", exc := ["timely petition for review filed with ARB"], quote := "" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s10_56 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s10.56», "a", some 0⟩, rules := [{ kind := .procedure, who := "aggrieved party", what := "file and serve petition for review within 30 calendar days", when := "within 30 calendar days after decision", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.56», "b", some 1⟩, rules := [{ kind := .effect, who := "Administrative Law Judge decision", what := "inoperative pending ARB decision unless petition concerns only debarment", cond := ["timely petition for review filed"], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_57 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s10.57», "a", some 0⟩, rules := [{ kind := .power, who := "Administrative Review Board", what := "hear and decide appeals from findings letters, rulings, and ALJ decisions", refs := [⟨UsLaw.Cfr.T29.«s10.51», "c/1", some 6⟩, ⟨UsLaw.Cfr.T29.«s10.51», "c/2", some 7⟩, ⟨UsLaw.Cfr.T29.«s10.58», "", none⟩, ⟨UsLaw.Cfr.T29.«s10.55», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.57», "a/2/ii", some 4⟩, rules := [{ kind := .prohibition, who := "Administrative Review Board", what := "must not award attorney fees or expenses under EAJA", refs := [⟨UsLaw.Usc.T5.«s504», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 4] }
+
+noncomputable def c_s10_58 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.58»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s10.58», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "issue appropriate ruling on application and interpretation questions", when := "questions referred to Administrator", refs := [⟨UsLaw.Cfr.T29.«s10.58», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s10.58», "b", some 1⟩, rules := [{ kind := .right, who := "interested party", what := "appeal final ruling to Administrative Review Board within 30 days", when := "within 30 calendar days of ruling", refs := [⟨UsLaw.Cfr.T29.«s10.58», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s10_6 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s10.6», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "discharge or discriminate against worker for complaint or proceeding", quote := "unlawful for any person to discharge or in any other manner discriminate" }] }],
     worded := [none] }
 
-noncomputable def c_s5_15 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.15»,
+noncomputable def c_s10_7 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s10.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "provide reasonable limitations, variations, tolerances, and exemptions under CWHSSA", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "workplace contract work", what := "Contract Work Hours and Safety Standards Act", scope := "foreign country or excluded U.S. territory", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "Commodity Credit Corporation agreements", what := "Contract Work Hours and Safety Standards Act", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "Tennessee Valley Authority power sales", what := "Contract Work Hours and Safety Standards Act", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "c/1", some 6⟩, rules := [{ kind := .effect, who := "basic rate of pay", what := "may equal FLSA time-and-one-half equivalent hourly rate", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "c/2", some 7⟩, rules := [{ kind := .effect, who := "vacation and occasional payments", what := "excludable from basic rate under CWHSSA", refs := [⟨UsLaw.Cfr.T29.«s5.15», "c/1", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "c/3", some 8⟩, rules := [{ kind := .other, who := "agency heads", what := "see delegated tolerance authority for liquidated damages adjustments", amt := "$500 or less", refs := [⟨UsLaw.Cfr.T29.«s5.8», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "c/4/i", some 10⟩, rules := [{ kind := .exemption, who := "apprentice supplemental instruction time", what := "excluded from working time", cond := ["criteria in (c)(4)(ii) and (iii) met"], refs := [⟨UsLaw.Cfr.T29.«s5.15», "c/4/ii", some 11⟩, ⟨UsLaw.Cfr.T29.«s5.15», "c/4/iii", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "c/4/ii", some 11⟩, rules := [{ kind := .other, who := "apprentice", what := "apprentice meets definition in § 5.2", refs := [⟨UsLaw.Cfr.T29.«s5.2», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "c/4/iii", some 12⟩, rules := [{ kind := .other, who := "instruction time", what := "time does not involve productive work or regular duties", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "d/1", some 14⟩, rules := [{ kind := .procedure, who := "Federal agency", what := "prioritize withheld funds for workers before liquidated damages", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "d/2", some 15⟩, rules := [{ kind := .exemption, who := "veteran nursing home contractor", what := "deemed compliant with overtime if 14-day overtime plan paid", cond := ["14-day period agreement and premium paid"], amt := "14 consecutive days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "d/3", some 16⟩, rules := [{ kind := .exemption, who := "firefighting service contractor", what := "deemed compliant with overtime for aircraft pilots under specified terms", cond := ["conditions in (d)(3)(i) and (ii) satisfied"], refs := [⟨UsLaw.Cfr.T29.«s5.15», "c/1", some 6⟩, ⟨UsLaw.Cfr.T29.«s5.15», "d/3/i/A", some 18⟩, ⟨UsLaw.Cfr.T29.«s5.15», "d/3/i/B", some 19⟩, ⟨UsLaw.Cfr.T29.«s5.15», "d/3/ii", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "d/3/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "d/3/i/A", some 18⟩, rules := [{ kind := .other, who := "pilot employee", what := "employee receives gross wages of at least $300 weekly", amt := "$300 per week", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "d/3/i/B", some 19⟩, rules := [{ kind := .other, who := "pilot employee", what := "weekly wages meet SCA minimum and overtime premium standards", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.15», "d/3/ii", some 20⟩, rules := [{ kind := .duty, who := "contractor", what := "maintain accurate records of daily and weekly hours worked", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s5_18 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.18», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify specified parties and request remedy of violation", cond := ["Administrator finds discrimination in violation of specified provisions"], quote := "the Administrator will notify the person" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.18», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "direct appropriate make-whole relief and remedial action", cond := ["person and contractors do not remedy violation"], refs := [⟨UsLaw.Cfr.T29.«s5.11», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.12», "", none⟩], quote := "the Administrator in the notification of violation" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.18», "c", some 2⟩, rules := [{ kind := .effect, who := "make-whole relief and remedial actions", what := "may include employment, reinstatement, front pay, back pay, and damages", quote := "Such relief and remedial actions may include" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s5_2 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "", none⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of the Wage and Hour Division or authorized representative", quote := "\"Administrator\" means the Administrator of" },
-        { kind := .definition, who := "agency", what := "entity entering contract or assisting project subject to Davis-Bacon standards", quote := "\"agency\" means any Federal, State," }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "1", some 0⟩, rules := [{ kind := .definition, who := "Federal agency", what := "agency or instrumentality of United States or District of Columbia", quote := "\"Federal agency\" means an agency" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "2", some 1⟩, rules := [{ kind := .definition, who := "Agency Head", what := "principal official of an agency including authorized representatives", quote := "\"Agency Head\" means the principal" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "2/i", some 2⟩, rules := [{ kind := .definition, who := "apprentice", what := "person registered in registered bona fide apprenticeship program", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "2/ii", some 3⟩, rules := [{ kind := .definition, who := "apprentice", what := "probationary person in first 90 days certified as eligible", quote := "person in the first 90 days" },
-        { kind := .exemption, who := "Secretary of Transportation", what := "Davis-Bacon apprentice provisions do not apply to certified programs", refs := [⟨UsLaw.Usc.T23.«s113», "", none⟩, ⟨UsLaw.Usc.T23.«s113», "c", some 2⟩], quote := "provisions do not apply to apprentices" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3", some 4⟩, rules := [{ kind := .duty, who := "Administrator", what := "issue distinct helper classification in wage determinations", cond := ["helper duties distinct", "helper prevailing practice", "helper not informal trainee"], refs := [⟨UsLaw.Cfr.T29.«s5.2», "3/i", some 5⟩, ⟨UsLaw.Cfr.T29.«s5.2», "3/ii", some 6⟩, ⟨UsLaw.Cfr.T29.«s5.2», "3/iii", some 7⟩], quote := "distinct classification of helper will be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3/i", some 5⟩, rules := [{ kind := .other, who := "helper duties", what := "duties clearly defined and distinct from other classifications", quote := "duties of the helper are clearly" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3/ii", some 6⟩, rules := [{ kind := .other, who := "helper use", what := "use of helpers is established prevailing practice in area", quote := "use of such helpers is an" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3/iii", some 7⟩, rules := [{ kind := .other, who := "helper employment", what := "helper not employed as trainee in informal program", quote := "helper is not employed as a" },
-        { kind := .duty, who := "Administrator", what := "add helper classification to wage determination", cond := ["work to be performed not performed by existing classification"], quote := "helper\" classification will be added to" },
-        { kind := .definition, who := "building or work", what := "construction activities including buildings, structures, and improvements", quote := "\"building or work\" generally includes" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3/iii/A", some 8⟩, rules := [{ kind := .definition, who := "construction, prosecution, completion, or repair", what := "manufacturing or furnishing materials done by laborers on site", refs := [⟨UsLaw.Cfr.T29.«s5.2», "3/iii", some 7⟩], quote := "Employed by a contractor or subcontractor," }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3/iii/B", some 9⟩, rules := [{ kind := .definition, who := "construction, prosecution, completion, or repair", what := "manufacturing or furnishing materials in project development under statute", refs := [⟨UsLaw.Cfr.T29.«s5.2», "3/iii", some 7⟩], quote := "construction or development of a project" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3/iv/A", some 11⟩, rules := [{ kind := .definition, who := "covered transportation", what := "transportation entirely within site of the work", refs := [⟨UsLaw.Cfr.T29.«s5.2», "3/iv", some 10⟩], quote := "Transportation that takes place entirely within" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3/iv/B", some 12⟩, rules := [{ kind := .definition, who := "covered transportation", what := "transportation of significant portion between secondary and primary sites", refs := [⟨UsLaw.Cfr.T29.«s5.2», "3/iv", some 10⟩], quote := "Transportation of one or more \"significant" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3/iv/C", some 13⟩, rules := [{ kind := .definition, who := "covered transportation", what := "transportation between dedicated support site and primary or secondary site", refs := [⟨UsLaw.Cfr.T29.«s5.2», "3/iv", some 10⟩], quote := "Transportation between an \"adjacent or virtually" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3/iv/D", some 14⟩, rules := [{ kind := .definition, who := "covered transportation", what := "non-de minimis onsite activities essential or incidental to transportation", refs := [⟨UsLaw.Cfr.T29.«s5.2», "3/iv", some 10⟩], quote := "Onsite activities essential or incidental to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3/iv/E", some 15⟩, rules := [{ kind := .definition, who := "covered transportation", what := "transportation and related activities by laborers under development statute", refs := [⟨UsLaw.Cfr.T29.«s5.2», "3/iv", some 10⟩], quote := "transportation and related activities, whether on" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3/v", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3/v/A", some 17⟩, rules := [{ kind := .definition, who := "demolition and/or removal", what := "activities themselves constituting construction, alteration, or repair", refs := [⟨UsLaw.Cfr.T29.«s5.2», "3/v", some 16⟩], quote := "demolition and/or removal activities themselves constitute" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3/v/B", some 18⟩, rules := [{ kind := .definition, who := "demolition and/or removal", what := "activities where subsequent covered construction is contemplated at site", refs := [⟨UsLaw.Cfr.T29.«s5.2», "3/v", some 16⟩], quote := "subsequent construction covered in whole or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.2», "3/v/C", some 19⟩, rules := [{ kind := .definition, who := "demolition and/or removal", what := "demolition and/or removal required by statute", refs := [⟨UsLaw.Cfr.T29.«s5.2», "3/v", some 16⟩], quote := "Where otherwise required by statute." },
-        { kind := .definition, who := "contract", what := "prime contract subject to covered labor standards and subcontracts", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "\"contract\" means any prime contract" },
-        { kind := .definition, who := "contracting officer", what := "individual authorized to enter into contracts on agency's behalf", quote := "\"contracting officer\" means the individual," },
-        { kind := .definition, who := "contractor", what := "legal entity entering covered contract, including sureties", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "\"contractor\" means any individual or" },
-        { kind := .duty, who := "State and local recipients", what := "pay workers according to Davis-Bacon labor standards", cond := ["under development statutes or prevailing wage statutes"], quote := "recipients of Federal-aid must pay these" },
-        { kind := .definition, who := "Davis-Bacon labor standards", what := "requirements of Davis-Bacon, CWHSSA, Copeland Act, and regulations", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "\"Davis-Bacon labor standards\" as used in" },
-        { kind := .definition, who := "development statute", what := "housing statutes requiring prevailing wages where clear intent exists", quote := "\"development statute\" includes the United" },
-        { kind := .definition, who := "employed", what := "performing duties of laborer or mechanic on covered work", quote := "Every person performing the duties of" },
-        { kind := .definition, who := "laborer or mechanic", what := "manual or physical workers including apprentices and helpers", quote := "\"laborer or mechanic\" includes at least" },
-        { kind := .definition, who := "material supplier", what := "entity whose only obligations are delivery and incidental pickup", quote := "\"material supplier\" is defined as follows:" },
-        { kind := .definition, who := "prime contractor", what := "person or entity entering contract with agency, including controlling entities", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.5», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.9», "", none⟩], quote := "\"prime contractor\" means any person or" },
-        { kind := .definition, who := "public building or public work", what := "building or work carried on with Federal agency authority/funds", quote := "\"public building or public work\" includes" },
-        { kind := .definition, who := "Secretary", what := "Secretary of Labor and their authorized representative", quote := "\"Secretary\" includes the Secretary of" },
-        { kind := .definition, who := "site of the work", what := "primary construction sites, secondary sites, and dedicated support sites", quote := "\"Site of the work\" includes all" },
-        { kind := .definition, who := "subcontractor", what := "contractor agreeing to perform any part of covered contract", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "\"subcontractor\" means any contractor that" },
-        { kind := .definition, who := "United States or the District of Columbia", what := "United States, DC, and their departments, agencies, and instrumentalities", quote := "\"United States or the District of" },
-        { kind := .definition, who := "wages", what := "basic hourly rate plus bona fide fringe benefits", quote := "\"wages\" means the basic hourly" },
-        { kind := .definition, who := "wage determination", what := "original decision and subsequent decisions changing its provisions", refs := [⟨UsLaw.Cfr.T29.«s1.6», "", none⟩], quote := "\"wage determination\" includes the original" },
-        { kind := .duty, who := "Administrator", what := "apply wage determinations in accordance with § 1.6", refs := [⟨UsLaw.Cfr.T29.«s1.6», "", none⟩], quote := "wage determination must be in accordance" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s5_20 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.20», "", none⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "explain fringe benefits amendments and provide official interpretations", refs := [⟨UsLaw.Usc.T29.«s259», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.13», "", none⟩], quote := "The purpose of this subpart is" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s10.7», "", none⟩, rules := [{ kind := .prohibition, who := "contractors", what := "induce workers to waive rights under EO 13658 or part 10; workers cannot waive", quote := "Workers cannot waive, nor may contractors induce" }] }],
     worded := [none] }
 
-noncomputable def c_s5_22 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.22»,
+noncomputable def c_s100_101 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.22», "", none⟩, rules := [{ kind := .effect, who := "Secretary of Labor", what := "predetermine prevailing wage rates including bona fide fringe benefits", refs := [⟨UsLaw.Cfr.T29.«s1.1», "", none⟩, ⟨UsLaw.Cfr.T29.«s1.2», "", none⟩], quote := "confer upon the Secretary of Labor" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.101», "", none⟩, rules := [{ kind := .other, who := "Employees of the NLRB", what := "should refer to specified executive branch-wide conduct and disclosure rules", quote := "Employees of the National Labor Relations" }] }],
     worded := [none] }
 
-noncomputable def c_s5_23 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.23»,
+noncomputable def c_s100_201 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.201»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.23», "", none⟩, rules := [{ kind := .definition, who := "prevailing wages", what := "basic hourly rate plus bona fide fringe benefits costs or contributions", refs := [⟨UsLaw.Usc.T40.«s3141», "2", some 1⟩, ⟨UsLaw.Cfr.T29.«s5.29», "", none⟩], quote := "the term “prevailing wages” and similar" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.201», "a", some 0⟩, rules := [{ kind := .duty, who := "Employees", what := "cooperate fully with OIG or Agency audits and investigations", refs := [⟨UsLaw.Cfr.T29.«s100.201», "b", some 1⟩], quote := "Employees shall cooperate fully with" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.201», "b", some 1⟩, rules := [{ kind := .effect, who := "employee", what := "disciplinary action may result from obstruction, concealment, or false statements", refs := [⟨UsLaw.Cfr.T29.«s100.201», "a", some 0⟩], quote := "may result in disciplinary action against" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s100_401 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.401», "a", some 0⟩, rules := [{ kind := .effect, who := "administrative claims", what := "subpart applies to administrative tort claims against United States", refs := [⟨UsLaw.Usc.T28.«s2672», "", none⟩], quote := "These regulations apply to administrative claims" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.401», "b", some 1⟩, rules := [{ kind := .permission, who := "claimant", what := "submit claim within 2 years after accrual", when := "within 2 years after accrual", refs := [⟨UsLaw.Cfr.T28.«s14.3», "", none⟩, ⟨UsLaw.Cfr.T28.«s14.4», "", none⟩], quote := "Claims may be submitted to the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.401», "c", some 2⟩, rules := [{ kind := .permission, who := "claimant", what := "amend claim prior to final action or option exercise", refs := [⟨UsLaw.Usc.T28.«s2675», "a", some 0⟩], quote := "may be amended by the claimant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.401», "d", some 3⟩, rules := [{ kind := .power, who := "Associate General Counsel, Division of Legal Counsel", what := "consider, ascertain, adjust, determine, compromise, or settle claim", refs := [⟨UsLaw.Cfr.T29.«s100.401», "a", some 0⟩, ⟨UsLaw.Usc.T28.«s2672», "", none⟩], quote := "shall have the power to consider" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.401», "e", some 4⟩, rules := [{ kind := .duty, who := "National Labor Relations Board", what := "obtain legal review if proposed settlement or award exceeds $5,000", amt := "> $5,000", refs := [⟨UsLaw.Usc.T28.«s2672», "", none⟩, ⟨UsLaw.Cfr.T28.«s14.5», "", none⟩], quote := "legal review is required if the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.401», "f", some 5⟩, rules := [{ kind := .duty, who := "Chief Financial Officer", what := "pay award, compromise, or settlement of $2,500 or less", amt := "<= $2,500", refs := [⟨UsLaw.Cfr.T28.«s14.10», "", none⟩], quote := "will be paid by the Chief" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.401», "g", some 6⟩, rules := [{ kind := .effect, who := "claimant", what := "acceptance of payment constitutes complete release of claims", quote := "shall constitute a complete release of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s100_501 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.501», "", none⟩, rules := [{ kind := .purpose, who := "National Labor Relations Board", what := "effectuate Rehabilitation Act prohibition against handicap discrimination", refs := [⟨UsLaw.Usc.T29.«s794», "", none⟩], quote := "The purpose of this regulation is" }] }],
     worded := [none] }
 
-noncomputable def c_s5_24 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.24»,
+noncomputable def c_s100_502 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.502»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.24», "", none⟩, rules := [{ kind := .definition, who := "The basic hourly rate of pay", what := "cash portion of wages excluding fringe benefits", quote := "“The basic hourly rate of pay” is" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.502», "", none⟩, rules := [{ kind := .other, who := "National Labor Relations Board", what := "applies to all agency-conducted programs or activities", exc := ["outside US without individuals with handicaps in US"], refs := [⟨UsLaw.Cfr.T29.«s100.501», "", none⟩, ⟨UsLaw.Cfr.T29.«s100.570», "", none⟩], quote := "applies to all programs or activities" }] }],
     worded := [none] }
 
-noncomputable def c_s5_25 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.25»,
+noncomputable def c_s100_503 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.503»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.25», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "make separate finding of rate of contribution or cost", quote := "the Secretary is obligated to make" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.25», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "express fringe benefit rate in formula or convert to hourly", quote := "the Secretary may in his discretion" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.25», "c", some 2⟩, rules := [{ kind := .duty, who := "contractors", what := "annualize all fringe benefit contributions or unfunded plan costs", exc := ["excepted under this section"], quote := "contractors must “annualize” all contributions" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.25», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "contractor", what := "divide total fringe benefit cost by total hours worked", quote := "a contractor must divide the total" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.25», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "contractors, plans, and other interested parties", what := "request exception from annualization requirement from WHD Administrator", refs := [⟨UsLaw.Cfr.T29.«s5.25», "c/3", some 5⟩], quote := "may request an exception from the" },
-        { kind := .exemption, who := "defined contribution pension plans", what := "excepted from annualization requirement without exception request", cond := ["requirements of c/3 satisfied", "provides immediate participation and essentially immediate vesting"], refs := [⟨UsLaw.Cfr.T29.«s5.25», "c/3", some 5⟩], quote := "Contributions to defined contribution pension plans" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.25», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.25», "c/3/i", some 6⟩, rules := [{ kind := .definition, who := "exception requirements", what := "benefit provided is not continuous in nature", quote := "The benefit provided is not continuous" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.25», "c/3/ii", some 7⟩, rules := [{ kind := .definition, who := "exception requirements", what := "benefit does not compensate both private work and DBRA-covered work", quote := "The benefit does not compensate both" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T29.«s100.503», "", none⟩, rules := [{ kind := .definition, who := "Assistant Attorney General", what := "Assistant Attorney General, Civil Rights Division, Department of Justice", quote := "Assistant Attorney General means the Assistant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.503», "1", some 0⟩, rules := [{ kind := .definition, who := "Physical or mental impairment", what := "physiological disorder, cosmetic disfigurement, anatomical loss, mental disorder", refs := [⟨UsLaw.Cfr.T29.«s100.503», "1/i", some 1⟩, ⟨UsLaw.Cfr.T29.«s100.503», "1/ii", some 2⟩], quote := "Physical or mental impairment includes" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.503», "1/i", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.503», "1/ii", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.503», "2", some 3⟩, rules := [{ kind := .definition, who := "Major life activities", what := "functions such as caring for self, walking, seeing, working", quote := "Major life activities includes functions such" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.503», "3", some 4⟩, rules := [{ kind := .definition, who := "Has a record of such an impairment", what := "history of or misclassified as having substantially limiting impairment", quote := "Has a record of such an impairment" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.503», "4", some 5⟩, rules := [{ kind := .definition, who := "Is regarded as having an impairment", what := "treated as impaired, or limited only by others' attitudes", refs := [⟨UsLaw.Cfr.T29.«s100.503», "4/i", some 6⟩, ⟨UsLaw.Cfr.T29.«s100.503», "4/ii", some 7⟩, ⟨UsLaw.Cfr.T29.«s100.503», "4/iii", some 8⟩], quote := "Is regarded as having an impairment" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.503», "4/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.503», "4/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.503», "4/iii", some 8⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s5_26 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.26»,
+noncomputable def c_s100_510 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.510»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.26», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.26», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contractor or subcontractor", what := "make fringe benefit contributions irrevocably", quote := "Such contributions must be made irrevocably" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.26», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "trustee or third person", what := "must not be affiliated with contractor or subcontractor", quote := "The trustee or third person may" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.26», "a/3", some 3⟩, rules := [{ kind := .duty, who := "trustee", what := "adhere to applicable fiduciary responsibilities under law", quote := "A trustee must adhere to any" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.26», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "trust or fund", what := "must not permit contractor or subcontractor to recapture or divert funds", quote := "The trust or fund must not" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.26», "b", some 5⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "recover sums paid to trustee or third person in excess", quote := "a contractor or subcontractor may recover" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s5_27 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.27», "", none⟩, rules := [{ kind := .duty, who := "contractor or subcontractor", what := "make fringe benefit contributions pursuant to a fund, plan, or program", quote := "The contributions for fringe benefits must" }] }],
-    worded := [none] }
-
-noncomputable def c_s5_28 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.28», "a", some 0⟩, rules := [{ kind := .effect, who := "unfunded plans", what := "reasonably anticipated costs under enforceable commitment are fringe benefits", refs := [⟨UsLaw.Usc.T40.«s3141», "2/B/ii", some 5⟩], quote := "are considered fringe benefits within the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.28», "b", some 1⟩, rules := [{ kind := .prohibition, who := "unfunded plan", what := "must not constitute fringe benefit unless requirements met", refs := [⟨UsLaw.Cfr.T29.«s5.28», "b/1", some 2⟩, ⟨UsLaw.Cfr.T29.«s5.28», "b/2", some 3⟩, ⟨UsLaw.Cfr.T29.«s5.28», "b/3", some 4⟩, ⟨UsLaw.Cfr.T29.«s5.28», "b/4", some 5⟩, ⟨UsLaw.Cfr.T29.«s5.28», "b/5", some 6⟩], quote := "may not constitute a fringe benefit" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.28», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.28», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.28», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.28», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.28», "b/5", some 6⟩, rules := [{ kind := .duty, who := "contractor or subcontractor", what := "request and receive approval of plan or program from Secretary", refs := [⟨UsLaw.Cfr.T29.«s5.28», "c", some 7⟩], quote := "requests and receives approval of the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.28», "c", some 7⟩, rules := [{ kind := .procedure, who := "contractor or subcontractor", what := "demonstrate plan is bona fide and submit written approval request", refs := [⟨UsLaw.Cfr.T29.«s5.28», "b/1", some 2⟩, ⟨UsLaw.Cfr.T29.«s5.28», "b/2", some 3⟩, ⟨UsLaw.Cfr.T29.«s5.28», "b/3", some 4⟩, ⟨UsLaw.Cfr.T29.«s5.28», "b/4", some 5⟩, ⟨UsLaw.Cfr.T29.«s5.28», "c/1", some 8⟩, ⟨UsLaw.Cfr.T29.«s5.28», "c/2", some 9⟩, ⟨UsLaw.Cfr.T29.«s5.28», "c/3", some 10⟩], quote := "To receive approval of an unfunded" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.28», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.28», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.28», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.28», "d", some 11⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "direct setting aside of assets in account under actuarial principles", quote := "the Secretary may direct a contractor" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s5_29 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.29», "a", some 0⟩, rules := [{ kind := .effect, who := "fringe benefits", what := "includes listed benefits where not required by other law", quote := "The act lists all types of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.29», "b", some 1⟩, rules := [{ kind := .other, who := "fringe benefits", what := "assumed majority administered in accordance with NLRA section 302(c)(5)", quote := "It was assumed that the majority" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.29», "c", some 2⟩, rules := [{ kind := .definition, who := "other bona fide fringe benefits", what := "open end provision allowing recognition of new prevailing fringe benefits", quote := "The term “other bona fide fringe" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.29», "d", some 3⟩, rules := [{ kind := .permission, who := "contractors", what := "take credit for conventional funded plans without requesting Secretary approval", quote := "Contractors may take credit for contributions" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.29», "e", some 4⟩, rules := [{ kind := .duty, who := "contractors or subcontractors", what := "request specific approval from Secretary for non-conventional plans", refs := [⟨UsLaw.Cfr.T29.«s5.28», "", none⟩], quote := "must request specific approval from the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.29», "f", some 5⟩, rules := [{ kind := .prohibition, who := "contractor or subcontractor", what := "must not take credit for benefits required by other law", quote := "No credit may be taken under" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.29», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.29», "g/1", some 7⟩, rules := [{ kind := .duty, who := "contractor or subcontractor", what := "register apprenticeship program with OA or recognized State agency", quote := "must be registered with the Department" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.29», "g/2", some 8⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "take credit only for reasonably related actual apprenticeship costs", quote := "The contractor or subcontractor may only" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.29», "g/3", some 9⟩, rules := [{ kind := .prohibition, who := "contractor or subcontractor", what := "must not use apprenticeship costs of one classification for another", quote := "Costs incurred for the apprenticeship for" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.29», "g/4", some 10⟩, rules := [{ kind := .procedure, who := "contractor or subcontractor", what := "annualize apprenticeship credit based on hours in apprentice classification", refs := [⟨UsLaw.Cfr.T29.«s5.25», "", none⟩], quote := "the total number of working hours" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s5_30 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.30», "a", some 0⟩, rules := [{ kind := .effect, who := "Davis-Bacon wage determination", what := "includes fringe benefits when prevailing in area of proposed construction", refs := [⟨UsLaw.Cfr.T29.«s5.30», "c", some 2⟩], quote := "such benefits are includable in any" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.30», "b", some 1⟩, rules := [{ kind := .effect, who := "wage determinations", what := "exclude fringe benefits when not prevailing in area", refs := [⟨UsLaw.Cfr.T29.«s5.30», "c", some 2⟩], quote := "Wage determinations do not include fringe" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.30», "c", some 2⟩, rules := [{ kind := .other, who := "wage determinations", what := "illustrates wage determination examples with and without fringe benefits", refs := [⟨UsLaw.Cfr.T29.«s5.30», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s5.30», "b", some 1⟩], quote := "The following illustrates examples of the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s5_31 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.31», "a", some 0⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "discharge wage determination obligations by cash, fringe benefits, or combination", quote := "may discharge their minimum wage obligations" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.31», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.31», "b/1", some 2⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "pay basic hourly rate plus required fringe benefits contributions", refs := [⟨UsLaw.Cfr.T29.«s5.30», "c", some 2⟩], quote := "By paying not less than the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.31», "b/2", some 3⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "pay basic hourly rate and additional cash in lieu of benefits", refs := [⟨UsLaw.Cfr.T29.«s5.30», "c", some 2⟩], quote := "By paying in cash directly to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.31», "b/3", some 4⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "discharge obligations by combination of cash and fringe benefit payments", refs := [⟨UsLaw.Cfr.T29.«s5.31», "b/1", some 2⟩, ⟨UsLaw.Cfr.T29.«s5.31», "b/2", some 3⟩], quote := "by a combination of the methods" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.510», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "evaluate policies and practices and make required modifications", when := "by September 6, 1989", quote := "agency shall, by September 6, 1989" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.510», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "provide opportunity for interested persons to participate via comments", quote := "agency shall provide an opportunity to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.510», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "maintain files and make available for inspection for three years", when := "for at least three years", refs := [⟨UsLaw.Cfr.T29.«s100.510», "c/1", some 3⟩, ⟨UsLaw.Cfr.T29.«s100.510», "c/2", some 4⟩], quote := "agency shall, for at least three" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.510», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.510», "c/2", some 4⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s5_32 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.32»,
+noncomputable def c_s100_511 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.511»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.32», "a", some 0⟩, rules := [{ kind := .effect, who := "overtime computation", what := "excludes fringe benefit amounts paid by contractor under specified statutes", cond := ["statutes apply concurrently with Davis-Bacon Act"], quote := "The act excludes amounts paid" },
-        { kind := .effect, who := "regular or basic rate", what := "cannot be less than Davis-Bacon basic hourly cash rate", quote := "regular or basic rate upon which" },
-        { kind := .effect, who := "regular or basic rate", what := "includes employee fringe benefit contributions", quote := "Contributions by employees are not excluded" },
-        { kind := .permission, who := "contractor", what := "may exclude fringe benefit contributions or costs in computing overtime rate", exc := ["exclusion reduces rate below basic hourly rate"], quote := "The contractor's contributions or costs" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.32», "b", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "prevent avoidance of overtime requirements under existing law", quote := "intent of the committee was to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.32», "c/1", some 3⟩, rules := [{ kind := .permission, who := "contractor or subcontractor", what := "may pay cash equivalent of prevailing fringe benefits", quote := "The act permits a contractor or" },
-        { kind := .effect, who := "cash equivalent payment", what := "excludable in computing regular or basic rate for overtime", refs := [⟨UsLaw.Cfr.T29.«s5.32», "a", some 0⟩], quote := "cash equivalent would also be excludable" },
-        { kind := .effect, who := "cash payment", what := "not excludable in overtime computation if straight time cash wage", quote := "cash payment is not excludable in" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.32», "c/2", some 4⟩, rules := [{ kind := .other, who := "Secretary of Labor", what := "illustrated basic hourly rate for overtime is actual basic cash wage", quote := "basic hourly rate or regular rate" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.32», "c/3", some 5⟩, rules := [{ kind := .other, who := "Secretary of Labor", what := "illustrated regular rate remains prior basic cash wage despite reduction", quote := "regular or basic hourly rate would continue" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5] }
-
-noncomputable def c_s5_33 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.33», "a", some 0⟩, rules := [{ kind := .right, who := "contractor", what := "credit third-party costs directly related to bona fide fringe benefits", quote := "can be credited towards the contractor's" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.33», "b", some 1⟩, rules := [{ kind := .effect, who := "contractor own administrative expenses", what := "not creditable towards prevailing wage obligations", quote := "therefore not creditable towards the contractor's" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.33», "c", some 2⟩, rules := [{ kind := .procedure, who := "contractor", what := "refer creditable expense questions to Administrator prior to claiming credit", quote := "should be referred to the Administrator" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s5_40 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.40», "", none⟩, rules := [{ kind := .effect, who := "provisions of this part", what := "are separate and severable and operate independently", quote := "are separate and severable and operate" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.511», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "make information on regulation protections available to interested persons", refs := [⟨UsLaw.Usc.T29.«s794», "", none⟩], quote := "agency shall make available to employees" }] }],
     worded := [none] }
 
-noncomputable def c_s5_5 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.5»,
+noncomputable def c_s100_530 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.530»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency head", what := "cause contracting officer to insert required labor standard clauses", cond := ["contract in excess of $2,000"], scope := "covered public building or work contracts", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "Agency head will cause or require" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contractor", what := "unconditionally pay laborers and mechanics predetermined wage rates weekly", quote := "All laborers and mechanics employed or working" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/A", some 3⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "include frequently recurring classifications in wage determinations", refs := [⟨UsLaw.Cfr.T29.«s1.3», "f", some 11⟩], quote := "a wage determination may contain" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/A/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/A/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/A/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/B", some 7⟩, rules := [{ kind := .duty, who := "contracting officer", what := "require unlisted classifications of laborers to conform with determination", quote := "contracting officer must require that any" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/B/1", some 8⟩, rules := [{ kind := .other, who := "proposed classification", what := "work requested is not performed by classification in wage determination", quote := "work to be performed by the classification" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/B/2", some 9⟩, rules := [{ kind := .other, who := "proposed classification", what := "classification is used in area by construction industry", quote := "classification is used in the area" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/B/3", some 10⟩, rules := [{ kind := .other, who := "proposed wage rate", what := "bears reasonable relationship to wage rates in wage determination", quote := "bears a reasonable relationship to the" },
-        { kind := .prohibition, who := "any person", what := "not split, subdivide, or avoid wage determination classifications", refs := [⟨UsLaw.Cfr.T29.«s5.5», "ii/B/3", some 10⟩], quote := "may not be used to split, subdivide" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/C", some 11⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "email agreement on classification and wage rate to DBAconformance@dol.gov", when := "within 30 days of receipt", quote := "report of the action taken will" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/D", some 12⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "refer unagreed proposed classification and rate to Administrator by email", when := "within 30 days of receipt", quote := "refer the questions, including the views" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/E", some 13⟩, rules := [{ kind := .duty, who := "contracting officer", what := "promptly notify contractor of Wage and Hour Division conformance action", quote := "contracting officer must promptly notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/F", some 14⟩, rules := [{ kind := .duty, who := "contractor and subcontractor", what := "maintain regular payrolls and basic records for 3 years", when := "preserved for at least 3 years", quote := "All regular payrolls and other basic" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/F/1", some 15⟩, rules := [{ kind := .duty, who := "contractor or subcontractor", what := "certify certified payroll contains required information and is correct", quote := "certified payroll for the payroll period" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/F/2", some 16⟩, rules := [{ kind := .duty, who := "contractor or subcontractor", what := "certify laborers paid full weekly wages without unauthorized rebates", quote := "paid the full weekly wages earned" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/F/3", some 17⟩, rules := [{ kind := .duty, who := "contractor or subcontractor", what := "certify laborers paid not less than applicable wage rates", quote := "paid not less than the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/G", some 18⟩, rules := [{ kind := .duty, who := "contractor and subcontractor", what := "preserve certified payrolls and contract documents for 3 years", when := "for a period of 3 years", quote := "contractor or subcontractor must preserve all" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/G/i", some 19⟩, rules := [{ kind := .prohibition, who := "any person", what := "retaliate against worker for notifying contractor of suspected violations", quote := "It is unlawful for any person" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/G/ii", some 20⟩, rules := [{ kind := .prohibition, who := "any person", what := "retaliate against worker for filing complaint or initiating proceeding", quote := "Filing any complaint, initiating or causing" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/G/iii", some 21⟩, rules := [{ kind := .prohibition, who := "any person", what := "retaliate against worker for cooperating in investigation or compliance action", quote := "Cooperating in any investigation or other" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/G/iv", some 22⟩, rules := [{ kind := .duty, who := "Agency Head", what := "cause contracting officer to insert CWHSSA clauses in contracts", cond := ["contract in excess of $100,000"], scope := "contracts subject to CWHSSA overtime provisions", quote := "Agency Head must cause or require" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/G/iv/1", some 23⟩, rules := [{ kind := .prohibition, who := "contractor and subcontractor", what := "permit laborers to work over 40 hours weekly without overtime", exc := ["paid 1.5 times basic rate"], amt := "1.5 times basic rate of pay", quote := "require or permit any such laborer" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/G/iv/2", some 24⟩, rules := [{ kind := .penalty, who := "contractor and subcontractor", what := "pay unpaid wages, interest, and liquidated damages for violations", amt := "$33 per calendar day", quote := "sum of $33 for each calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/G/iv/3", some 25⟩, rules := [{ kind := .power, who := "Federal agency", what := "withhold accrued payments to satisfy prime or subcontractor CWHSSA liabilities", refs := [⟨UsLaw.Cfr.T29.«s5.2», "", none⟩], quote := "withhold or cause to be withheld" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/G/iv/4", some 26⟩, rules := [{ kind := .duty, who := "contractor and subcontractor", what := "insert CWHSSA clauses in subcontracts and require lower-tier inclusion", quote := "must insert in any subcontracts the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/G/iv/5", some 27⟩, rules := [{ kind := .prohibition, who := "any person", what := "retaliate against worker or job applicant asserting CWHSSA rights", quote := "unlawful for any person to discharge" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/G/c", some 28⟩, rules := [{ kind := .duty, who := "Agency Head", what := "cause contracting officer to insert CWHSSA records maintenance clause", scope := "contracts subject only to CWHSSA", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "Agency Head must cause or require" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.5», "ii/G/d", some 29⟩, rules := [{ kind := .effect, who := "required contract clauses", what := "incorporation by reference and operation of law take legal effect", exc := ["Administrator grants variance, tolerance, or exemption"], refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "incorporation by reference of the required" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "a", some 0⟩, rules := [{ kind := .prohibition, who := "the agency", what := "exclude, deny benefits to, or discriminate against qualified individuals with handicaps", quote := "No qualified individual with handicaps shall" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/1/i", some 3⟩, rules := [{ kind := .prohibition, who := "the agency", what := "deny qualified individuals with handicaps opportunity to participate or benefit", quote := "Deny a qualified individual with handicaps" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/1/ii", some 4⟩, rules := [{ kind := .prohibition, who := "the agency", what := "afford qualified individuals with handicaps unequal opportunity to participate or benefit", quote := "Afford a qualified individual with handicaps" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/1/iii", some 5⟩, rules := [{ kind := .prohibition, who := "the agency", what := "provide qualified individuals with handicaps aid not as effective as others'", quote := "Provide a qualified individual with handicaps" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/1/iv", some 6⟩, rules := [{ kind := .prohibition, who := "the agency", what := "provide different or separate aid, benefits, or services to individuals with handicaps", exc := ["necessary to provide aid as effective as others'"], quote := "Provide different or separate aid, benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/1/v", some 7⟩, rules := [{ kind := .prohibition, who := "the agency", what := "deny qualified individuals with handicaps opportunity on planning or advisory boards", quote := "Deny a qualified individual with handicaps" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/1/vi", some 8⟩, rules := [{ kind := .prohibition, who := "the agency", what := "limit qualified individuals with handicaps in enjoyment of rights or privileges", quote := "Otherwise limit a qualified individual with" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/2", some 9⟩, rules := [{ kind := .prohibition, who := "the agency", what := "deny participation in nonseparate programs despite existence of separate ones", quote := "deny a qualified individual with handicaps" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/3/i", some 11⟩, rules := [{ kind := .prohibition, who := "the agency", what := "utilize criteria or methods subjecting qualified individuals with handicaps to discrimination", quote := "Subject qualified individuals with handicaps to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/3/ii", some 12⟩, rules := [{ kind := .prohibition, who := "the agency", what := "utilize criteria or methods impairing accomplishment of program objectives for handicaps", quote := "Defeat or substantially impair accomplishment of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/4/i", some 14⟩, rules := [{ kind := .prohibition, who := "the agency", what := "select facility site having discriminatory purpose or effect", quote := "Exclude individuals with handicaps from, deny" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/4/ii", some 15⟩, rules := [{ kind := .prohibition, who := "the agency", what := "select facility site defeating program objectives for individuals with handicaps", quote := "Defeat or substantially impair the accomplishment" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/5", some 16⟩, rules := [{ kind := .prohibition, who := "the agency", what := "use procurement criteria subjecting qualified individuals with handicaps to discrimination", quote := "use criteria that subject qualified individuals" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "b/6", some 17⟩, rules := [{ kind := .prohibition, who := "the agency", what := "administer licensing/certification or set rules subjecting individuals with handicaps to discrimination", quote := "administer a licensing or certification program" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "c", some 18⟩, rules := [{ kind := .effect, who := "exclusion", what := "exclusion permitted when program limited to handicaps by statute or order", quote := "is not prohibited by this regulation" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.530», "d", some 19⟩, rules := [{ kind := .duty, who := "the agency", what := "administer programs and activities in most integrated setting appropriate", quote := "shall administer programs and activities in" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
-noncomputable def c_s5_6 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.6»,
+noncomputable def c_s100_540 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.540»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "Federal agency", what := "ascertain whether required clauses and wage determinations are incorporated", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.5», "", none⟩], quote := "" },
-        { kind := .duty, who := "Federal agency providing assistance", what := "promulgate regulations requiring recipients to insert section 5.5 provisions", refs := [⟨UsLaw.Cfr.T29.«s5.5», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "Federal agency", what := "approve funding unless ensuring required clauses and determinations incorporated", refs := [⟨UsLaw.Cfr.T29.«s5.5», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "Federal agency", what := "approve funding after construction starts without required contractor certification", exc := ["contractor certifies compliance", "contractor certifies substantial dispute"], refs := [⟨UsLaw.Cfr.T29.«s5.5», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "terminate and resolicit or incorporate missing required clauses", cond := ["contract entered without required clauses"], refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.5», "", none⟩], quote := "" },
-        { kind := .duty, who := "agency", what := "ensure assistance recipient incorporates required clauses into contracts", cond := ["agency provided Federal financial assistance"], refs := [⟨UsLaw.Cfr.T29.«s5.5», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "a/1/ii/A", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "make clause incorporation retroactive to award or construction start", exc := ["Administrator directs otherwise"], refs := [⟨UsLaw.Cfr.T29.«s5.5», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "a/1/ii/B", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "incorporate clauses within 30 days of Administrator request", exc := ["agency obtained Administrator extension"], when := "within 30 days of request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "a/1/ii/C", some 6⟩, rules := [{ kind := .right, who := "contractor", what := "receive compensation for wage increases from missing clause incorporation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "a/1/ii/D", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "halt funding until recipient incorporates clauses and refer dispute", cond := ["recipient refuses to incorporate clauses"], refs := [⟨UsLaw.Cfr.T29.«s5.13», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "a/1/ii/E", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "withhold or obligate sufficient funds for back wage liability", when := "before terminating contract pursuant to section", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "a/1/ii/F", some 9⟩, rules := [{ kind := .effect, who := "contract clauses and correct wage determination", what := "effective by operation of law retroactive to construction start", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "a/2/i", some 11⟩, rules := [{ kind := .duty, who := "Federal agency", what := "preserve certified payrolls for 3 years and produce on request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "a/2/ii", some 12⟩, rules := [{ kind := .duty, who := "Federal agency", what := "ensure certified payrolls are provided to Department of Labor", cond := ["agency does not maintain payrolls", "Department requests payrolls"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "a/3", some 13⟩, rules := [{ kind := .duty, who := "Federal agency", what := "cause necessary investigations to be made to assure compliance", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.5», "", none⟩], quote := "" },
-        { kind := .duty, who := "Federal agency", what := "give priority to complaints of alleged violations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "a/4", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "disclose furnished DOL investigatory material to unauthorized persons", exc := ["DOL permission and views requested", "material is back wage/damages computation"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "b/1", some 16⟩, rules := [{ kind := .power, who := "Administrator", what := "investigate and conduct compliance actions to obtain compliance", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "b/2", some 17⟩, rules := [{ kind := .duty, who := "entity", what := "cooperate with authorized DOL representative in inspections and interviews", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "b/3", some 18⟩, rules := [{ kind := .prohibition, who := "person", what := "alter or reduce compliance action findings without DOL approval", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "b/4", some 19⟩, rules := [{ kind := .duty, who := "Department of Labor", what := "furnish Federal agency enforcement report on disclosed violations", cond := ["underpayments total $1,000 or more", "bad faith suspected", "CWHSSA damages assessable"], amt := "$1,000 or more", quote := "" },
-        { kind := .duty, who := "Department of Labor", what := "furnish Federal agency notification summarizing findings", exc := ["underpayments $1,000 or more", "bad faith suspected", "CWHSSA damages assessable"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.6», "c", some 20⟩, rules := [{ kind := .prohibition, who := "Federal official", what := "disclose informant identity or identifying portions without prior consent", exc := ["informant gives prior consent"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "" }] }],
-    worded := [some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s5_7 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.7», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "Federal agency", what := "submitting findings and recommendations to Administrator", cond := ["underpayments under $1,000", "no bad faith", "restitution effected", "future compliance assured"], exc := ["investigation requested by Department of Labor"], amt := "less than $1,000", quote := "" },
-        { kind := .duty, who := "Federal agency", what := "submit factual summary report detailing violations", cond := ["DOL requested investigation", "underpayments under $1,000"], refs := [⟨UsLaw.Cfr.T29.«s5.8», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Federal agency", what := "furnish detailed enforcement report to Administrator within 60 days", cond := ["underpayments total $1,000 or more", "bad faith believed"], when := "within 60 days after investigation completion", amt := "$1,000 or more", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.7», "b", some 3⟩, rules := [{ kind := .duty, who := "Federal agency", what := "furnish semi-annual compliance reports to Administrator", when := "by April 30 and October 31", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.7», "c", some 4⟩, rules := [{ kind := .duty, who := "Agency Head", what := "transmit available contractor and contract information to Administrator", cond := ["Administrator requests information"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.7», "d", some 5⟩, rules := [{ kind := .duty, who := "Federal agency", what := "submit termination report promptly to Administrator and Comptroller General", cond := ["contract terminated for labor standards violations"], refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s5_8 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.8», "a", some 0⟩, rules := [{ kind := .effect, who := "contractor and subcontractor", what := "liable for unpaid overtime wages and liquidated damages", cond := ["required overtime wages not paid"], amt := "$33 per calendar day", quote := "" },
-        { kind := .right, who := "contractor or subcontractor", what := "appeal withholding of liquidated damages to agency head", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.8», "b", some 1⟩, rules := [{ kind := .power, who := "Agency Head", what := "review administrative determination of liquidated damages and issue final order", quote := "" },
-        { kind := .duty, who := "Agency Head", what := "advise Administrator of action taken on liquidated damages", quote := "" },
-        { kind := .permission, who := "Agency Head", what := "recommend Secretary adjust liquidated damages or relieve contractor liability", cond := ["damages sum incorrect or inadvertent", "computed damages exceed $500"], amt := "> $500", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.8», "c", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "review Agency Head recommendations and issue concurring or rejecting order", refs := [⟨UsLaw.Cfr.T29.«s5.8», "b", some 1⟩], quote := "" },
-        { kind := .effect, who := "order", what := "constitutes final decision of Department of Labor", exc := ["timely petition for review filed with ARB"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.8», "d", some 3⟩, rules := [{ kind := .power, who := "Agency Head", what := "adjust liquidated damages or relieve liability without submitting recommendations", cond := ["damages $500 or less", "damages incorrect or violation inadvertent"], amt := "$500 or less", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s5_9 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s5.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s5.9», "a", some 0⟩, rules := [{ kind := .permission, who := "Federal agency", what := "suspend payment, advance, or guarantee of funds", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.5», "", none⟩], quote := "" },
-        { kind := .duty, who := "Federal agency", what := "suspend payment, advance, or guarantee of funds", cond := ["written request of authorized DOL representative"], refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.5», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.9», "b", some 1⟩, rules := [{ kind := .permission, who := "Federal agency", what := "cross-withhold necessary funds under other covered contracts of prime contractor", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s5.9», "c", some 2⟩, rules := [{ kind := .permission, who := "Federal agency", what := "request cross-withholding from contracts of different legal entities", cond := ["entities consented by contract", "clauses incorporated in full or reference"], refs := [⟨UsLaw.Cfr.T29.«s5.2», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "Federal agency", what := "cross-withhold from different legal entity where clauses incorporated only by law", exc := ["exceptional circumstances exist"], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s6_1 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.1», "", none⟩, rules := [{ kind := .purpose, who := "part 6", what := "provides rules of practice for administrative proceedings under listed statutes", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "This part provides the rules of" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.540», "", none⟩, rules := [{ kind := .prohibition, who := "the agency", what := "discriminate in employment on basis of handicap", refs := [⟨UsLaw.Usc.T29.«s791», "", none⟩], quote := "No qualified individual with handicaps shall" }] }],
     worded := [none] }
 
-noncomputable def c_s6_15 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.15»,
+noncomputable def c_s100_549 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.549»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.15», "a", some 0⟩, rules := [{ kind := .power, who := "Associate Solicitor or Regional Solicitor", what := "institute enforcement proceedings by issuing and serving complaint", quote := "may be instituted by the Associate" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.15», "b", some 1⟩, rules := [{ kind := .duty, who := "complainant", what := "include concise factual grounds and relief requested in complaint", quote := "complaint shall contain a clear and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.15», "c", some 2⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "notify parties of time and place for hearing", quote := "Administrative Law Judge shall notify the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s6_16 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.16», "a", some 0⟩, rules := [{ kind := .duty, who := "respondent", what := "file signed answer with Chief ALJ within 30 days", when := "within 30 days after complaint service", quote := "respondent shall file an answer with" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.16», "b", some 1⟩, rules := [{ kind := .duty, who := "respondent", what := "state defense facts, admit, explain, or deny allegations", quote := "answer shall (1) contain a" },
-        { kind := .effect, who := "failure to plead", what := "constitutes admission of complaint allegation", quote := "Failure to file an answer to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.16», "c", some 2⟩, rules := [{ kind := .effect, who := "failure to file answer", what := "grounds for waiver of hearing and default judgment entry", exc := ["respondent shows good cause"], quote := "Failure to file an answer shall" },
-        { kind := .duty, who := "Administrative Law Judge", what := "adopt complaint facts and order relief upon default judgment", quote := "Administrative Law Judge shall adopt as" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s6_17 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.17», "", none⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "permit amendment to complaint or answer prior to record close", when := "prior to close of hearing record", quote := "may be amended with the permission" },
-        { kind := .effect, who := "unpleaded issues tried by consent", what := "treated as if raised in pleadings", cond := ["tried by express or implied consent"], quote := "shall be treated in all respects" },
-        { kind := .duty, who := "Administrative Law Judge", what := "allow amendments when justice and presentation of merits are served", exc := ["prejudice to objecting party occurs"], quote := "Such amendments shall be allowed when" },
-        { kind := .power, who := "Administrative Law Judge", what := "grant continuance or leave record open for new allegations", quote := "continuance in the hearing may be" },
-        { kind := .power, who := "presiding Administrative Law Judge", what := "permit supplemental pleadings regarding transactions since date of pleadings", quote := "permit supplemental pleadings setting forth transactions" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.549», "", none⟩, rules := [{ kind := .prohibition, who := "the agency", what := "discriminate against qualified individuals with handicaps due to inaccessible facilities", exc := ["otherwise provided in § 100.550"], refs := [⟨UsLaw.Cfr.T29.«s100.550», "", none⟩], quote := "no qualified individual with handicaps shall" }] }],
     worded := [none] }
 
-noncomputable def c_s6_18 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.18»,
+noncomputable def c_s100_550 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.550»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.18», "a", some 0⟩, rules := [{ kind := .permission, who := "parties", what := "enter into consent findings and order disposing of proceedings", when := "prior to receipt of evidence or decision", quote := "parties may enter into consent findings" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.18», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.18», "b/1", some 2⟩, rules := [{ kind := .effect, who := "consent order", what := "has same force and effect as order after hearing", quote := "order shall have the same force" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.18», "b/2", some 3⟩, rules := [{ kind := .effect, who := "record for consent order", what := "consists solely of complaint and agreement", quote := "entire record on which any order" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.18», "b/3", some 4⟩, rules := [{ kind := .effect, who := "consent agreement", what := "waives further procedural steps before ALJ and ARB", quote := "waiver of any further procedural steps" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.18», "b/4", some 5⟩, rules := [{ kind := .effect, who := "consent agreement", what := "waives right to contest validity of findings and order", quote := "waiver of any right to challenge" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.18», "c", some 6⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "accept agreement and issue decision within 30 days", cond := ["satisfied with form and substance", "agreement disposes in whole"], when := "within 30 days after receipt", quote := "Administrative Law Judge shall, if satisfied" },
-        { kind := .duty, who := "Administrative Law Judge", what := "conduct hearing on remaining disputed matters", cond := ["agreement disposes of only part"], quote := "hearing shall be conducted on the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T29.«s100.550», "a", some 0⟩, rules := [{ kind := .duty, who := "the agency", what := "operate each program or activity so it is readily accessible", quote := "shall operate each program or activity" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.550», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "the agency", what := "need not make each existing facility accessible", quote := "Necessarily require the agency to make" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.550», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "the agency", what := "need not take action substantially impairing historic features of property", scope := "historic preservation programs", quote := "require the agency to take any" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.550», "a/3", some 3⟩, rules := [{ kind := .duty, who := "the agency", what := "prove undue burden or alteration and take alternate nondiscriminatory action", refs := [⟨UsLaw.Cfr.T29.«s100.550», "a", some 0⟩], quote := "agency has the burden of proving" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.550», "b", some 4⟩, rules := [{ kind := .duty, who := "the agency", what := "meet Architectural Barriers Act standards and prioritize most integrated setting", refs := [⟨UsLaw.Cfr.T29.«s100.550», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s100.550», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s100.550», "a/3", some 3⟩], quote := "shall meet accessibility requirements to the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.550», "b/2/i", some 7⟩, rules := [{ kind := .permission, who := "the agency", what := "use audiovisual materials depicting inaccessible portions of historic property", quote := "Using audio-visual materials and devices to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.550», "b/2/ii", some 8⟩, rules := [{ kind := .permission, who := "the agency", what := "assign persons to guide individuals with handicaps through historic properties", quote := "Assigning persons to guide individuals with" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.550», "b/2/iii", some 9⟩, rules := [{ kind := .permission, who := "the agency", what := "adopt other innovative methods for historic preservation program accessibility", quote := "Adopting other innovative methods" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.550», "c", some 10⟩, rules := [{ kind := .duty, who := "the agency", what := "comply with section obligations by November 7, 1988 or September 1991", when := "by November 7, 1988 or September 6, 1991", quote := "shall comply with the obligations established" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.550», "d", some 11⟩, rules := [{ kind := .duty, who := "the agency", what := "develop transition plan with public comment for structural changes", when := "by March 6, 1989", quote := "shall develop, by March 6, 1989" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.550», "d/1", some 12⟩, rules := [{ kind := .duty, who := "transition plan", what := "identify physical obstacles limiting program accessibility", quote := "Identify physical obstacles in the agency's" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.550», "d/2", some 13⟩, rules := [{ kind := .duty, who := "transition plan", what := "describe in detail methods used to make facilities accessible", quote := "Describe in detail the methods that" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.550», "d/3", some 14⟩, rules := [{ kind := .duty, who := "transition plan", what := "specify schedule and annual steps if longer than one year", quote := "Specify the schedule for taking the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.550», "d/4", some 15⟩, rules := [{ kind := .duty, who := "transition plan", what := "indicate official responsible for implementation of the plan", quote := "Indicate the official responsible for implementation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s6_19 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.19»,
+noncomputable def c_s100_551 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.551»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.19», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file proposed findings, conclusions, and supporting brief within 20 days", when := "within 20 days of transcript filing", quote := "each party may file with the" },
-        { kind := .duty, who := "filing party", what := "serve proposed findings and brief on all parties", quote := "Such proposals and brief shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.19», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "decide within reasonable time or 30 days after consent agreement", quote := "Administrative Law Judge shall make his/her" },
-        { kind := .effect, who := "ALJ decision and order", what := "inoperative pending ARB affirmance if review petition is filed", refs := [⟨UsLaw.Cfr.T29.«s6.20», "", none⟩], quote := "decision and order shall be inoperative" },
-        { kind := .duty, who := "Administrative Law Judge", what := "include findings of fact and conclusions of law with reasons", refs := [⟨UsLaw.Cfr.T29.«s6.16», "", none⟩, ⟨UsLaw.Cfr.T29.«s6.17», "", none⟩, ⟨UsLaw.Cfr.T29.«s6.18», "", none⟩], quote := "decision of the Administrative Law Judge" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.19», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "order regarding ineligible list and unusual circumstances for SCA violations", refs := [⟨UsLaw.Cfr.T29.«s5.12», "a/1", some 1⟩], quote := "order as to whether the respondent" },
-        { kind := .duty, who := "Administrative Law Judge", what := "order regarding CWHSSA ineligible list including aggravated or willful findings", refs := [⟨UsLaw.Cfr.T29.«s5.12», "a/1", some 1⟩], quote := "order as to whether the respondent is to be subject" },
-        { kind := .prohibition, who := "Administrative Law Judge", what := "must not order relief from ineligible list if wages remain unpaid", exc := ["conditioned on payment of wages or benefits"], quote := "no relief from the ineligible list" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.19», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "Administrative Law Judge", what := "must not make findings regarding liquidated damages under CWHSSA", quote := "Administrative Law Judge shall make no" }] }],
-    worded := [some 0, some 2, some 3, some 4] }
-
-noncomputable def c_s6_2 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of Wage and Hour Division or authorized representative", quote := "Administrator means the Administrator of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Associate Solicitor", what := "Associate Solicitor for Fair Labor Standards, Office of Solicitor", quote := "Associate Solicitor means the Associate Solicitor" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Chief Administrative Law Judge", what := "Chief Administrative Law Judge, U.S. Department of Labor", quote := "Chief Administrative Law Judge means the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Respondent", what := "person, contractor, subcontractor, or firm alleged responsible against whom proceeding brought", quote := "Respondent means the contractor, subcontractor, person" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s6_20 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.20», "", none⟩, rules := [{ kind := .right, who := "aggrieved party", what := "file petition for review with ARB within 40 days", when := "within 40 days after ALJ decision", quote := "party aggrieved thereby who desires review" },
-        { kind := .duty, who := "petitioning party", what := "transmit review petition to ARB with copy to Chief ALJ", quote := "transmit the petition in writing to" },
-        { kind := .duty, who := "petitioning party", what := "specify findings, conclusions, order, and statutory ineligibility grounds in petition", quote := "petition shall refer to the specific" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.551», "", none⟩, rules := [{ kind := .duty, who := "the agency", what := "design, construct, or alter buildings to be accessible and usable", quote := "shall be designed, constructed, or altered" }] }],
     worded := [none] }
 
-noncomputable def c_s6_21 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.21»,
+noncomputable def c_s100_560 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.560»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.21», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "forward SCA violator names to Comptroller General within 90 days", exc := ["decision orders relief for unusual circumstances"], when := "within 90 days after final decision", quote := "Administrator shall within 90 days forward" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.21», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "promptly forward CWHSSA violator names to Comptroller General", when := "upon final decision", quote := "Administrator promptly shall forward to the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s6_3 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.3», "a", some 0⟩, rules := [{ kind := .duty, who := "filing party", what := "serve pleading or document by delivery or mail to address", quote := "Service upon any party shall be" },
-        { kind := .duty, who := "filing party", what := "serve attorney when a party is represented by attorney", cond := ["party is represented by an attorney"], quote := "service should be upon the attorney" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.3», "b", some 1⟩, rules := [{ kind := .effect, who := "certificate of service", what := "constitutes proof of service", quote := "shall be proof of the service" },
-        { kind := .effect, who := "mailed service", what := "complete upon mailing", when := "service is made by mail", quote := "service shall be complete upon mailing" },
-        { kind := .effect, who := "document filing", what := "deemed filed only upon receipt by Chief Clerk at OALJ", quote := "not deemed filed until received by" },
-        { kind := .effect, who := "filing period", what := "five days added to prescribed period when filed by mail", when := "documents are filed by mail", quote := "5 days shall be added to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.3», "c", some 2⟩, rules := [{ kind := .duty, who := "filing party", what := "file original and three copies of pleadings with Department", quote := "original and three copies of all" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s6_30 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.30», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer case to Chief ALJ by Order of Reference upon request", refs := [⟨UsLaw.Cfr.T29.«s5.11», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.12», "", none⟩], quote := "Administrator shall refer the case to" },
-        { kind := .duty, who := "Administrator", what := "serve copy of Order of Reference and attachments upon respondent", quote := "Order of Reference and attachments thereto" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.30», "b", some 1⟩, rules := [{ kind := .effect, who := "notification letter and response", what := "given effect of complaint and answer for administrative proceedings", refs := [⟨UsLaw.Cfr.T29.«s5.11», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.12», "b/1", some 4⟩], quote := "shall be given the effect of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s6_31 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.31», "", none⟩, rules := [{ kind := .permission, who := "parties", what := "amend complaint or answer", when := "prior to closing hearing record", refs := [⟨UsLaw.Cfr.T29.«s5.11», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.12», "a/1", some 1⟩], quote := "complaint (notification letter) or answer (response) may" },
-        { kind := .duty, who := "Administrative Law Judge", what := "allow amendments to pleadings", cond := ["justice and presentation of merits served", "no prejudice to objecting party"], quote := "Such amendments shall be allowed when" },
-        { kind := .effect, who := "unpleaded issues", what := "treated as if raised in pleadings", cond := ["within scope of original complaint", "tried by consent of parties"], quote := "they shall be treated in all" },
-        { kind := .power, who := "Administrative Law Judge", what := "permit supplemental pleadings upon reasonable notice", quote := "presiding Administrative Law Judge may, upon" },
-        { kind := .power, who := "Administrative Law Judge", what := "grant continuance or leave record open", quote := "continuance in the hearing may be" }] }],
-    worded := [none] }
-
-noncomputable def c_s6_32 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.32», "a", some 0⟩, rules := [{ kind := .permission, who := "parties", what := "enter into consent findings and order", when := "prior to evidence or ALJ decision", quote := "parties may enter into consent findings" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.32», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.32», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agreement", what := "provide order has full hearing effect", refs := [⟨UsLaw.Cfr.T29.«s6.32», "b", some 1⟩], quote := "order shall have the same force" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.32», "b/2", some 3⟩, rules := [{ kind := .duty, who := "agreement", what := "provide record consists solely of complaint agreement", refs := [⟨UsLaw.Cfr.T29.«s6.32», "b", some 1⟩], quote := "entire record on which any order" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.32», "b/3", some 4⟩, rules := [{ kind := .duty, who := "agreement", what := "provide Davis-Bacon debarment constitutes Comptroller recommendation", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩, ⟨UsLaw.Cfr.T29.«s6.32», "b", some 1⟩], quote := "order concerning debarment under the Davis-Bacon" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.32», "b/4", some 5⟩, rules := [{ kind := .duty, who := "agreement", what := "provide waiver of procedural steps before ALJ ARB", refs := [⟨UsLaw.Cfr.T29.«s6.32», "b", some 1⟩], quote := "waiver of any further procedural steps" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.32», "b/5", some 6⟩, rules := [{ kind := .duty, who := "agreement", what := "provide waiver of right to contest findings", refs := [⟨UsLaw.Cfr.T29.«s6.32», "b", some 1⟩], quote := "waiver of any right to challenge" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.32», "c", some 7⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "accept whole agreement by decision", cond := ["satisfied with form and substance"], when := "within 30 days after receipt", quote := "Administrative Law Judge shall, if satisfied" },
-        { kind := .duty, who := "Administrative Law Judge", what := "conduct hearing on remaining disputed matters", cond := ["agreement disposes of only part"], quote := "hearing shall be conducted on the" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.560», "a", some 0⟩, rules := [{ kind := .duty, who := "the agency", what := "take appropriate steps to ensure effective communication", quote := "shall take appropriate steps to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.560», "a/1", some 1⟩, rules := [{ kind := .duty, who := "the agency", what := "furnish appropriate auxiliary aids for equal opportunity to participate", quote := "shall furnish appropriate auxiliary aids where" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.560», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "the agency", what := "give primary consideration to requests of individual with handicaps", quote := "shall give primary consideration to the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.560», "a/1/ii", some 3⟩, rules := [{ kind := .exemption, who := "the agency", what := "need not provide individually prescribed or personal devices", quote := "need not provide individually prescribed devices" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.560», "a/2", some 4⟩, rules := [{ kind := .duty, who := "the agency", what := "use TDDs or equally effective systems for telephone communications", quote := "telecommunication devices for deaf persons (TDD's)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.560», "b", some 5⟩, rules := [{ kind := .duty, who := "the agency", what := "ensure interested persons can obtain accessibility information", quote := "shall ensure that interested persons, including" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.560», "c", some 6⟩, rules := [{ kind := .duty, who := "the agency", what := "provide signage directing to accessibility info and use international symbol", quote := "shall provide signage at a primary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.560», "d", some 7⟩, rules := [{ kind := .duty, who := "the agency", what := "prove burden or alteration and take alternate accessible action", refs := [⟨UsLaw.Cfr.T29.«s100.560», "", none⟩], quote := "agency has the burden of proving" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s6_33 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.33»,
+noncomputable def c_s100_570 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.570»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.33», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file proposed findings conclusions order and brief", when := "within 20 days of transcript", quote := "each party may file with the" },
-        { kind := .duty, who := "filing party", what := "serve proposals and brief on all parties", quote := "Such proposals and brief shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.33», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "make decision on whole record", when := "reasonable time or within 30 days", refs := [⟨UsLaw.Cfr.T29.«s6.32», "", none⟩, ⟨UsLaw.Cfr.T29.«s6.34», "", none⟩], quote := "Administrative Law Judge shall make his/her" },
-        { kind := .effect, who := "ALJ decision and order", what := "inoperative pending Administrative Review Board review", cond := ["aggrieved party files petition for review"], refs := [⟨UsLaw.Cfr.T29.«s6.34», "", none⟩], quote := "such decision and order shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.33», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "issue order regarding ineligible list debarment", cond := ["non-Davis-Bacon violation found", "debarment action requested"], refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.12», "a/1", some 1⟩], quote := "Administrative Law Judge shall issue an" },
-        { kind := .duty, who := "Administrative Law Judge", what := "issue recommendation regarding ineligible list debarment", cond := ["Davis-Bacon violation found", "debarment action requested"], quote := "Administrative Law Judge shall issue as" },
-        { kind := .prohibition, who := "Administrative Law Judge", what := "order or recommend relief from ineligible list", exc := ["unpaid wages found due are paid"], quote := "no relief from the ineligible list" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.33», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "Administrative Law Judge", what := "make findings regarding CWHSSA liquidated damages", quote := "Administrative Law Judge shall make no" }] }],
-    worded := [some 0, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T29.«s100.570», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "applies to allegations of discrimination on basis of handicap", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T29.«s100.570», "b", some 1⟩], quote := "applies to all allegations of discrimination" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.570», "b", some 1⟩, rules := [{ kind := .duty, who := "the agency", what := "process employment complaints under 29 CFR part 1613", refs := [⟨UsLaw.Usc.T29.«s791», "", none⟩], quote := "shall process complaints alleging violations of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.570», "c", some 2⟩, rules := [{ kind := .duty, who := "Director of Administration", what := "coordinate implementation of this section", quote := "shall be responsible for coordinating implementation" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.570», "d", some 3⟩, rules := [{ kind := .duty, who := "the agency", what := "accept and investigate complete complaints within its jurisdiction", when := "filed within 180 days of discrimination", quote := "shall accept and investigate all complete" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.570», "e", some 4⟩, rules := [{ kind := .duty, who := "the agency", what := "notify complainant and make reasonable efforts to refer complaint", cond := ["agency lacks jurisdiction"], quote := "shall promptly notify the complainant and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.570», "f", some 5⟩, rules := [{ kind := .duty, who := "the agency", what := "notify Architectural and Transportation Barriers Compliance Board of facility complaints", quote := "shall notify the Architectural and Transportation" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.570», "g", some 6⟩, rules := [{ kind := .duty, who := "the agency", what := "notify complainant of investigation results by letter", when := "within 180 days of complete complaint", refs := [⟨UsLaw.Cfr.T29.«s100.570», "g/1", some 7⟩, ⟨UsLaw.Cfr.T29.«s100.570», "g/2", some 8⟩, ⟨UsLaw.Cfr.T29.«s100.570», "g/3", some 9⟩], quote := "shall notify the complainant of the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.570», "g/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.570», "g/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.570», "g/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.570», "h", some 10⟩, rules := [{ kind := .duty, who := "complainant", what := "file appeal within 90 days of receiving investigation letter", when := "within 90 days of receipt", refs := [⟨UsLaw.Cfr.T29.«s100.570», "g", some 6⟩], quote := "must be filed by the complainant" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.570», "i", some 11⟩, rules := [{ kind := .duty, who := "head of the agency", what := "accept and process timely appeals", quote := "Timely appeals shall be accepted and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.570», "j", some 12⟩, rules := [{ kind := .duty, who := "head of the agency", what := "notify complainant of appeal results within 60 days", when := "within 60 days of receipt", quote := "shall notify the complainant of the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.570», "k", some 13⟩, rules := [{ kind := .power, who := "Assistant Attorney General", what := "extend time limits in paragraphs (g) and (j)", refs := [⟨UsLaw.Cfr.T29.«s100.570», "g", some 6⟩, ⟨UsLaw.Cfr.T29.«s100.570», "j", some 12⟩], quote := "may be extended with the permission" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.570», "l", some 14⟩, rules := [{ kind := .power, who := "the agency", what := "delegate complaint investigations to other Federal agencies", exc := ["authority for making final determination"], quote := "may delegate its authority for conducting" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
-noncomputable def c_s6_34 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.34»,
+noncomputable def c_s100_601 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.601»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.34», "", none⟩, rules := [{ kind := .procedure, who := "aggrieved party", what := "file petition for review with Board", when := "within 40 days of decision", quote := "any party aggrieved thereby who desires" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.601», "", none⟩, rules := [{ kind := .purpose, who := "NLRB", what := "prescribe standards and procedures for debt collection and disposition", refs := [⟨UsLaw.Usc.T31.«s3711», "", none⟩], quote := "This part prescribes standards and procedures" }] }],
     worded := [none] }
 
-noncomputable def c_s6_35 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.35»,
+noncomputable def c_s100_602 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.602»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.35», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "forward name to Comptroller General", cond := ["non-Davis-Bacon aggravated willful violation found"], when := "upon final decision", refs := [⟨UsLaw.Cfr.T29.«s5.1», "", none⟩], quote := "Administrator promptly shall foward to the" },
-        { kind := .duty, who := "Administrator", what := "forward debarment recommendation to Comptroller General", cond := ["Davis-Bacon violation final decision"], when := "upon final decision", quote := "Administrator promptly shall forward to the" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.602», "", none⟩, rules := [{ kind := .definition, who := "Administrative Offset", what := "withholding money payable by United States to satisfy a debt", refs := [⟨UsLaw.Usc.T31.«s3716», "", none⟩, ⟨UsLaw.Usc.T31.«s3720A», "a", some 0⟩], quote := "Administrative Offset means withholding money payable" }] }],
     worded := [none] }
 
-noncomputable def c_s6_4 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.4»,
+noncomputable def c_s100_603 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.603»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.4», "", none⟩, rules := [{ kind := .duty, who := "subpoena applicant", what := "apply in writing to Administrative Law Judge under Service Contract Act", quote := "All applications under the Service Contract" },
-        { kind := .duty, who := "subpoena applicant", what := "specify as exactly as possible documents to be produced", scope := "subpoenas duces tecum", quote := "Application for subpoenas duces tecum shall" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.603», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.603», "a/1", some 1⟩, rules := [{ kind := .effect, who := "procedures of this part", what := "apply to internal management debt claims", quote := "Result from certain internal management activities" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.603», "a/2", some 2⟩, rules := [{ kind := .effect, who := "procedures of this part", what := "apply to claims referred to NLRB for collection", quote := "Are referred to the NLRB for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.603», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.603», "b/1", some 4⟩, rules := [{ kind := .exemption, who := "procedures of this part", what := "do not apply to National Labor Relations Act enforcement debts", refs := [⟨UsLaw.Usc.T29.«s151», "", none⟩], quote := "A debt arising from, or ancillary" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.603», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "procedures of this part", what := "do not apply to debts involving fraud or false claims", quote := "A debt involving criminal actions of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.603», "b/3", some 6⟩, rules := [{ kind := .exemption, who := "procedures of this part", what := "do not apply to debts based on antitrust violations", quote := "A debt based in whole or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.603», "b/4", some 7⟩, rules := [{ kind := .exemption, who := "procedures of this part", what := "do not apply to Internal Revenue Code debts", quote := "A debt under the Internal Revenue" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.603», "b/5", some 8⟩, rules := [{ kind := .exemption, who := "procedures of this part", what := "do not apply to interagency debts", quote := "A debt between Federal agencies. Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.603», "b/6", some 9⟩, rules := [{ kind := .exemption, who := "procedures of this part", what := "do not apply to debts subject to salary offset", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "A debt once it becomes subject" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.603», "b/7", some 10⟩, rules := [{ kind := .exemption, who := "procedures of this part", what := "do not apply to debts involving bankruptcy under Title 11", quote := "A debt involving bankruptcy which is" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.603», "c", some 11⟩, rules := [{ kind := .duty, who := "NLRB", what := "promptly refer fraud, false claim, or antitrust debts to DOJ", quote := "will be promptly referred to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s100_604 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.604»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.604», "", none⟩, rules := [{ kind := .effect, who := "NLRB authority", what := "limited to unreferred claims not exceeding $100,000 or Attorney General amount", amt := "<= $100,000", refs := [⟨UsLaw.Usc.T31.«s3711», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s100.604», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s100.604», "b", some 1⟩], quote := "authority to compromise a debt or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.604», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.604», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s100_605 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.605»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.605», "", none⟩, rules := [{ kind := .effect, who := "this part", what := "contains no information collection requirements under Paperwork Reduction Act", refs := [⟨UsLaw.Usc.T44.«s3501», "", none⟩], quote := "contains no information collection requirements, and" }] }],
     worded := [none] }
 
-noncomputable def c_s6_40 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.40»,
+noncomputable def c_s100_606 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.606»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.40», "", none⟩, rules := [{ kind := .purpose, who := "§", what := "state rules determining ineligible list substantial interest", refs := [⟨UsLaw.Cfr.T29.«s4.12», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.12», "a/1", some 1⟩], quote := "states the rules of practice applicable" }] }],
-    worded := [none] }
-
-noncomputable def c_s6_41 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.41», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "refer case to Chief ALJ by Order", when := "upon timely hearing request receipt", refs := [⟨UsLaw.Cfr.T29.«s4.12», "", none⟩, ⟨UsLaw.Cfr.T29.«s5.12», "", none⟩], quote := "Administrator shall refer the case to" },
-        { kind := .duty, who := "Administrator", what := "serve Order of Reference copy on parties", quote := "copy of the Order of Reference" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.41», "b", some 1⟩, rules := [{ kind := .effect, who := "Administrator findings and response", what := "given effect of complaint and answer", quote := "given the effect of a complaint" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.606», "a", some 0⟩, rules := [{ kind := .permission, who := "NLRB", what := "apply omitted Federal Claims Collection Standards provisions", quote := "does not prevent the NLRB from" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.606», "b", some 1⟩, rules := [{ kind := .prohibition, who := "debtor", what := "use NLRB failure to comply with part or FCCS as defense", quote := "may not use the failure of" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s6_42 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.42»,
+noncomputable def c_s100_607 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.607»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.42», "", none⟩, rules := [{ kind := .permission, who := "parties", what := "amend complaint or answer", when := "prior to closing hearing record", quote := "complaint (Administrator's findings) or answer (response)" },
-        { kind := .duty, who := "Administrative Law Judge", what := "allow amendment", cond := ["justice and presentation of merits served", "no prejudice to objecting party"], quote := "Such amendments shall be allowed when" },
-        { kind := .effect, who := "unpleaded issues", what := "treated as if raised in pleadings", cond := ["within scope of original complaint", "tried by consent of parties"], quote := "they shall be treated in all" },
-        { kind := .power, who := "Administrative Law Judge", what := "permit supplemental pleadings on just terms", quote := "presiding Administative Law Judge may, upon" },
-        { kind := .power, who := "Administrative Law Judge", what := "grant continuance or leave record open", quote := "continuance in the hearing may be" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.607», "", none⟩, rules := [{ kind := .permission, who := "NLRB", what := "demand return of specific property or services if contract exists", cond := ["contractual basis exists"], quote := "may demand the return of specific" }] }],
     worded := [none] }
 
-noncomputable def c_s6_43 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.43»,
+noncomputable def c_s100_608 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.608»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.43», "a", some 0⟩, rules := [{ kind := .permission, who := "parties", what := "enter into consent findings and order", when := "prior to evidence or ALJ decision", quote := "parties may enter into consent findings" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.43», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.43», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agreement", what := "provide order has full hearing effect", refs := [⟨UsLaw.Cfr.T29.«s6.43», "b", some 1⟩], quote := "order shall have the same force" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.43», "b/2", some 3⟩, rules := [{ kind := .duty, who := "agreement", what := "provide record consists solely of complaint agreement", refs := [⟨UsLaw.Cfr.T29.«s6.43», "b", some 1⟩], quote := "entire record on which any order" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.43», "b/3", some 4⟩, rules := [{ kind := .duty, who := "agreement", what := "provide waiver of procedural steps before ALJ ARB", refs := [⟨UsLaw.Cfr.T29.«s6.43», "b", some 1⟩], quote := "waiver of any further procedural steps" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.43», "b/4", some 5⟩, rules := [{ kind := .duty, who := "agreement", what := "provide waiver of right to contest findings", refs := [⟨UsLaw.Cfr.T29.«s6.43», "b", some 1⟩], quote := "waiver of any right to challenge" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.43», "c", some 6⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "accept whole agreement by issuing decision", when := "within 30 days after receipt", quote := "Administrative Law Judge shall accept such" },
-        { kind := .duty, who := "Administrative Law Judge", what := "conduct hearing on remaining disputed matters", cond := ["agreement disposes of only part"], quote := "hearing shall be conducted on the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T29.«s100.608», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "subdivide debt to avoid statutory monetary ceiling", refs := [⟨UsLaw.Usc.T31.«s3711», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s100.604», "", none⟩], quote := "A debt may not be subdivided" }] }],
+    worded := [none] }
 
-noncomputable def c_s6_44 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.44»,
+noncomputable def c_s100_609 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.609»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.44», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file proposed findings conclusions order and brief", when := "within 30 days of transcript", quote := "each party may file with the" },
-        { kind := .duty, who := "filing party", what := "serve proposals and brief on all parties", quote := "Such proposals and brief shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.44», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "make decision on whole record", when := "within 60 or 30 days", refs := [⟨UsLaw.Cfr.T29.«s6.43», "", none⟩, ⟨UsLaw.Cfr.T29.«s6.45», "", none⟩], quote := "Administrative Law Judge shall make his/her" },
-        { kind := .effect, who := "ALJ decision and order", what := "inoperative pending Administrative Review Board affirmance", cond := ["aggrieved party files petition for review"], refs := [⟨UsLaw.Cfr.T29.«s6.45», "", none⟩], quote := "such decision and order shall be" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.609», "", none⟩, rules := [{ kind := .duty, who := "NLRB", what := "aggressively collect all claims or debts and follow up promptly", refs := [⟨UsLaw.Cfr.T31.«s901.1», "", none⟩], quote := "shall aggressively collect all claims or" }] }],
+    worded := [none] }
+
+noncomputable def c_s100_610 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.610»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.610», "a", some 0⟩, rules := [{ kind := .duty, who := "NLRB", what := "make written demand upon debtor for payment", quote := "will promptly make written demand" },
+        { kind := .effect, who := "debtor", what := "payment due date is 60 days from demand mailing", amt := "60 days", quote := "will be 60 days from" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.610», "b", some 1⟩, rules := [{ kind := .effect, who := "debtor", what := "omission in demand letter is not a defense", refs := [⟨UsLaw.Cfr.T31.«s901.2», "", none⟩], quote := "is not a defense for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.610», "c", some 2⟩, rules := [{ kind := .permission, who := "NLRB", what := "precede written demand by other appropriate action", cond := ["necessary to protect Government's interest"], quote := "may be preceded by other" },
+        { kind := .permission, who := "NLRB", what := "contact debtor or representative by other means", quote := "may be appropriate to contact" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.610», "d", some 3⟩, rules := [{ kind := .duty, who := "NLRB", what := "cease collection action immediately upon bankruptcy petition", exc := ["automatic stay lifted or not in effect"], refs := [⟨UsLaw.Usc.T11.«s362», "", none⟩], quote := "will cease collection action immediately" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s100_611 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.611»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.611», "a", some 0⟩, rules := [{ kind := .power, who := "NLRB", what := "report delinquent debt to consumer reporting agency", cond := ["debt delinquent for 90 days"], refs := [⟨UsLaw.Cfr.T31.«s901.9», "", none⟩, ⟨UsLaw.Usc.T31.«s3711», "e", some 11⟩], quote := "may report a debt that" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.611», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.611», "b/1", some 2⟩, rules := [{ kind := .effect, who := "NLRB", what := "disclose debtor identity information to agency", refs := [⟨UsLaw.Cfr.T29.«s100.611», "b", some 1⟩], quote := "Information necessary to establish the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.611», "b/2", some 3⟩, rules := [{ kind := .effect, who := "NLRB", what := "disclose amount status and history to agency", refs := [⟨UsLaw.Cfr.T29.«s100.611», "b", some 1⟩], quote := "The amount, status, and history" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.611», "b/3", some 4⟩, rules := [{ kind := .effect, who := "NLRB", what := "disclose activity under which debt arose", refs := [⟨UsLaw.Cfr.T29.«s100.611», "b", some 1⟩], quote := "The NLRB activity under which" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s100_612 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.612»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.612», "a", some 0⟩, rules := [{ kind := .procedure, who := "debtor", what := "provide explanation why debt is incorrect", when := "within 60 days from demand", quote := "should provide the NLRB with" },
+        { kind := .permission, who := "debtor", what := "support explanation by relevant evidence", quote := "may support the explanation by" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.612», "b", some 1⟩, rules := [{ kind := .power, who := "NLRB", what := "waive interest period pending final determination", cond := ["debtor's arguments appear to have merit"], refs := [⟨UsLaw.Cfr.T29.«s100.617», "c", some 2⟩], quote := "may waive the interest period" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.612», "c", some 2⟩, rules := [{ kind := .power, who := "NLRB", what := "investigate facts concerning dispute and arrange conference", quote := "may investigate the facts concerning" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s100_613 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.613»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.613», "", none⟩, rules := [{ kind := .power, who := "NLRB", what := "contract for collection services to recover debts", exc := ["subject to DCIA transfer to Treasury"], quote := "may contract for collection services" }] }],
+    worded := [none] }
+
+noncomputable def c_s100_614 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.614»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.614», "a/1", some 1⟩, rules := [{ kind := .power, who := "NLRB", what := "collect by centralized offset on liquidated claim", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "may administratively undertake collection by" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.614», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "NLRB", what := "offset rules do not apply to section", refs := [⟨UsLaw.Cfr.T31.«s901.3», "a/2", some 2⟩], quote := "does not apply to those" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.614», "a/3", some 3⟩, rules := [{ kind := .power, who := "NLRB", what := "collect debts by offset under common law", exc := ["otherwise provided by contract or law"], refs := [⟨UsLaw.Usc.T31.«s3716», "", none⟩], quote := "may be collected by administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.614», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "NLRB", what := "conduct offset over 10 years after accrual", amt := "10 years", refs := [⟨UsLaw.Usc.T31.«s3716», "", none⟩], quote := "may not be conducted more" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.614», "b/1", some 6⟩, rules := [{ kind := .duty, who := "NLRB", what := "refer past due nontax debts over 180 days delinquent", refs := [⟨UsLaw.Cfr.T31.«s901.3», "b", some 13⟩], quote := "is required to refer past" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.614», "c", some 7⟩, rules := [{ kind := .procedure, who := "NLRB", what := "adopt administrative offset procedures under 31 CFR 901.3", refs := [⟨UsLaw.Cfr.T31.«s901.3», "", none⟩], quote := "adopts the administrative offset procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.614», "d", some 8⟩, rules := [{ kind := .power, who := "NLRB", what := "request payment-authorizing agency conduct non-centralized offset", refs := [⟨UsLaw.Cfr.T31.«s901.3», "c", some 36⟩], quote := "may make a request directly" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.614», "e", some 9⟩, rules := [{ kind := .duty, who := "NLRB", what := "request OPM offset debtor's retirement benefit payments", quote := "will request that OPM offset" },
+        { kind := .duty, who := "OPM", what := "identify and flag debtor account upon request", quote := "OPM will identify and “flag”" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.614», "f", some 10⟩, rules := [{ kind := .duty, who := "NLRB", what := "provide debtor reasonable opportunity for review", refs := [⟨UsLaw.Cfr.T31.«s901.3», "e", some 44⟩], quote := "shall provide the debtor with" },
+        { kind := .duty, who := "NLRB", what := "provide debtor reasonable opportunity for oral hearing", refs := [⟨UsLaw.Cfr.T31.«s285.11», "f", some 20⟩], quote := "will provide the debtor with" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s100_615 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.615»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.615», "a", some 0⟩, rules := [{ kind := .power, who := "NLRB", what := "collect debts by administrative wage garnishment", exc := ["debtor making timely installment payments"], refs := [⟨UsLaw.Usc.T31.«s3720D», "", none⟩, ⟨UsLaw.Cfr.T31.«s285.11», "", none⟩], quote := "authorized to collect debts from" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.615», "b", some 1⟩, rules := [{ kind := .exemption, who := "NLRB", what := "section does not apply to Federal salary offset", quote := "does not apply to Federal" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s6_45 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.45»,
+noncomputable def c_s100_616 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.616»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.45», "", none⟩, rules := [{ kind := .procedure, who := "aggrieved party", what := "file petition for review with Board", when := "within 30 days of decision", refs := [⟨UsLaw.Cfr.T29.«s5.12», "a/1", some 1⟩], quote := "any party aggrieved thereby who desires" }] }],
-    worded := [none] }
-
-noncomputable def c_s6_46 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.46», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "forward substantial interest names to Comptroller General", when := "upon final decision", refs := [⟨UsLaw.Cfr.T29.«s5.12», "a", some 0⟩], quote := "Administrator promptly shall forward to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s6_5 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.5», "", none⟩, rules := [{ kind := .permission, who := "party", what := "serve request for documents or witnesses on other party", quote := "may serve on any other party" },
-        { kind := .duty, who := "served party", what := "respond or object within 15 days unless ordered otherwise", when := "within 15 days", quote := "shall have 15 days to respond" },
-        { kind := .duty, who := "party", what := "produce non-privileged documents and witnesses in control if ordered", cond := ["ordered by Administrative Law Judge"], quote := "parties shall produce documents and witnesses" },
-        { kind := .duty, who := "party", what := "claim privilege specifically in writing prior or orally at hearing", cond := ["privilege is claimed"], quote := "must be specifically claimed in writing" },
-        { kind := .prohibition, who := "Administrative Law Judge", what := "must not order confidential agency statement produced before witness testimony", exc := ["consent of such person obtained"], quote := "In no event shall a statement" }] }],
-    worded := [none] }
-
-noncomputable def c_s6_50 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.50», "", none⟩, rules := [{ kind := .purpose, who := "§", what := "supplement procedures and state practice rules", refs := [⟨UsLaw.Cfr.T29.«s4.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.11», "", none⟩], quote := "supplements the procedures contained in §§" }] }],
-    worded := [none] }
-
-noncomputable def c_s6_51 : Coverage :=
-  { sec := UsLaw.Cfr.T29.«s6.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s6.51», "a", some 0⟩, rules := [{ kind := .procedure, who := "Administrator", what := "refer case to Chief ALJ by Order", refs := [⟨UsLaw.Cfr.T29.«s4.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s4.11», "", none⟩], quote := "Referral pursuant to § 4.10 or" },
-        { kind := .duty, who := "Administrator", what := "send Order copy to listed interested parties", quote := "copy of the Order of Reference" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.51», "b", some 1⟩, rules := [{ kind := .procedure, who := "Administrator", what := "accompany Order with notice to respond", quote := "Accompanying the Order of Reference and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.51», "b/1", some 2⟩, rules := [{ kind := .duty, who := "responding party", what := "include statement of case in response", refs := [⟨UsLaw.Cfr.T29.«s6.51», "b", some 1⟩], quote := "statement of the interested party's case" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.51», "b/2", some 3⟩, rules := [{ kind := .duty, who := "responding party", what := "include witness list summaries and exhibits", refs := [⟨UsLaw.Cfr.T29.«s6.51», "b", some 1⟩], quote := "list of witnesses the interested party" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.51», "b/3", some 4⟩, rules := [{ kind := .duty, who := "responding party", what := "include subpoena requests list and testimony purpose", refs := [⟨UsLaw.Cfr.T29.«s6.51», "b", some 1⟩], quote := "list of persons who have knowledge" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s6.51», "b/4", some 5⟩, rules := [{ kind := .duty, who := "responding party", what := "include certificate of service on interested parties", refs := [⟨UsLaw.Cfr.T29.«s6.3», "", none⟩, ⟨UsLaw.Cfr.T29.«s6.51», "b", some 1⟩], quote := "certificate of service in accordance with" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s100.616», "a", some 0⟩, rules := [{ kind := .duty, who := "NLRB", what := "make effort to collect claim before delinquent", quote := "shall make every effort to" },
+        { kind := .procedure, who := "NLRB", what := "make installment arrangements in writing with charges", exc := ["claim described in 5 U.S.C. 5514"], refs := [⟨UsLaw.Cfr.T31.«s901.8», "", none⟩, ⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "installment payment arrangements must be" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.616», "b", some 1⟩, rules := [{ kind := .duty, who := "NLRB", what := "impose interest penalties and administrative costs", refs := [⟨UsLaw.Cfr.T31.«s901.9», "", none⟩], quote := "shall impose charges for interest" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.616», "c", some 2⟩, rules := [{ kind := .procedure, who := "debtor", what := "pay debt to National Labor Relations Board", exc := ["c/1", "c/2", "c/3"], refs := [⟨UsLaw.Cfr.T29.«s100.616», "c/1", some 3⟩, ⟨UsLaw.Cfr.T29.«s100.616», "c/2", some 4⟩, ⟨UsLaw.Cfr.T29.«s100.616», "c/3", some 5⟩], quote := "Payment of a debt is" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.616», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.616», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.616», "c/3", some 5⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def all : List Coverage := [c_s4_123, c_s4_130, c_s4_131, c_s4_132, c_s4_133, c_s4_134, c_s4_140, c_s4_141, c_s4_142, c_s4_143, c_s4_144, c_s4_145, c_s4_146, c_s4_150, c_s4_151, c_s4_152, c_s4_153, c_s4_154, c_s4_155, c_s4_156, c_s4_159, c_s4_160, c_s4_161, c_s4_162, c_s4_163, c_s4_165, c_s4_166, c_s4_167, c_s4_168, c_s4_169, c_s4_170, c_s4_171, c_s4_172, c_s4_173, c_s4_174, c_s4_175, c_s4_176, c_s4_177, c_s4_178, c_s4_179, c_s4_180, c_s4_181, c_s4_182, c_s4_183, c_s4_184, c_s4_185, c_s4_187, c_s4_188, c_s4_189, c_s4_190, c_s4_191, c_s4_1a, c_s4_1b, c_s4_2, c_s4_3, c_s4_4, c_s4_5, c_s4_50, c_s4_51, c_s4_52, c_s4_53, c_s4_54, c_s4_55, c_s4_56, c_s4_6, c_s5_1, c_s5_10, c_s5_11, c_s5_12, c_s5_13, c_s5_14, c_s5_15, c_s5_18, c_s5_2, c_s5_20, c_s5_22, c_s5_23, c_s5_24, c_s5_25, c_s5_26, c_s5_27, c_s5_28, c_s5_29, c_s5_30, c_s5_31, c_s5_32, c_s5_33, c_s5_40, c_s5_5, c_s5_6, c_s5_7, c_s5_8, c_s5_9, c_s6_1, c_s6_15, c_s6_16, c_s6_17, c_s6_18, c_s6_19, c_s6_2, c_s6_20, c_s6_21, c_s6_3, c_s6_30, c_s6_31, c_s6_32, c_s6_33, c_s6_34, c_s6_35, c_s6_4, c_s6_40, c_s6_41, c_s6_42, c_s6_43, c_s6_44, c_s6_45, c_s6_46, c_s6_5, c_s6_50, c_s6_51]
+noncomputable def c_s100_617 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.617»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.617», "a", some 0⟩, rules := [{ kind := .duty, who := "NLRB", what := "assess interest penalties and administrative costs", refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩, ⟨UsLaw.Cfr.T31.«s901.9», "", none⟩], quote := "shall assess interest, penalties, and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.617», "b", some 1⟩, rules := [{ kind := .duty, who := "NLRB", what := "waive interest if paid within 30 days", amt := "30 days", quote := "shall waive collection of interest" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.617», "c", some 2⟩, rules := [{ kind := .power, who := "NLRB", what := "waive interest during debt investigation or review", cond := ["requested within 30 days", "explanation has merit"], quote := "may waive interest during a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.617», "d", some 3⟩, rules := [{ kind := .power, who := "NLRB", what := "waive interest penalties and costs under conditions", refs := [⟨UsLaw.Cfr.T29.«s100.617», "d/1", some 4⟩, ⟨UsLaw.Cfr.T29.«s100.617», "d/2", some 5⟩, ⟨UsLaw.Cfr.T29.«s100.617», "d/3", some 6⟩, ⟨UsLaw.Cfr.T29.«s100.617», "d/4", some 7⟩], quote := "may waive collection of interest" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.617», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.617», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.617», "d/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.617», "d/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.617», "e", some 8⟩, rules := [{ kind := .power, who := "NLRB", what := "impose interest and charges under common law", refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "authorized to impose interest and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s100_618 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.618»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.618», "", none⟩, rules := [{ kind := .duty, who := "NLRB", what := "seek legal advice from Special Counsel immediately", refs := [⟨UsLaw.Cfr.T31.«s901.2», "h", some 11⟩], quote := "will immediately seek legal advice" }] }],
+    worded := [none] }
+
+noncomputable def c_s100_619 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.619»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.619», "", none⟩, rules := [{ kind := .power, who := "NLRB", what := "compromise debt not exceeding monetary limitation", exc := ["referred to Department of Justice"], quote := "may compromise a debt not" }] }],
+    worded := [none] }
+
+noncomputable def c_s100_620 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.620»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.620», "", none⟩, rules := [{ kind := .procedure, who := "debtor", what := "make offer of compromise in writing signed", quote := "must be in writing and" },
+        { kind := .effect, who := "United States", what := "accepted offer of compromise is final", exc := ["obtained by fraud misrepresentation or mistake"], quote := "is final and conclusive on" }] }],
+    worded := [none] }
+
+noncomputable def c_s100_621 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.621»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.621», "", none⟩, rules := [{ kind := .power, who := "NLRB", what := "suspend or terminate collection on eligible claim", amt := "$100000", quote := "may suspend or terminate collection" }] }],
+    worded := [none] }
+
+noncomputable def c_s100_622 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.622»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.622», "", none⟩, rules := [{ kind := .procedure, who := "NLRB", what := "pursue collection means before terminating collection activity", refs := [⟨UsLaw.Cfr.T31.«s903.3», "b", some 7⟩, ⟨UsLaw.Cfr.T31.«s903.3», "c", some 12⟩], quote := "will have pursued all appropriate" },
+        { kind := .effect, who := "debt", what := "termination of collection activity ceases active collection", quote := "ceases active collection of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s100_623 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.623»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.623», "", none⟩, rules := [{ kind := .power, who := "NLRB", what := "refer debt for litigation despite termination", cond := ["debt meets exceptions in 31 CFR 903.4"], refs := [⟨UsLaw.Cfr.T31.«s903.4», "", none⟩], quote := "may refer it for litigation" }] }],
+    worded := [none] }
+
+noncomputable def c_s100_624 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.624»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.624», "a", some 0⟩, rules := [{ kind := .duty, who := "NLRB", what := "take steps to collect before discharge", refs := [⟨UsLaw.Usc.T31.«s3711», "g", some 40⟩, ⟨UsLaw.Cfr.T31.«s903.5», "", none⟩], quote := "shall take all appropriate steps" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s100.624», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s100_625 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s100.625»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s100.625», "", none⟩, rules := [{ kind := .duty, who := "NLRB", what := "promptly refer uncompromised debts to DOJ", quote := "shall promptly refer debts that" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_1 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.1», "", none⟩, rules := [{ kind := .purpose, who := "NLRB", what := "publish statements of course and method", refs := [⟨UsLaw.Usc.T5.«s552», "a/1/B", some 3⟩], quote := "are issued and published pursuant" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_10 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.10», "a", some 0⟩, rules := [{ kind := .effect, who := "hearing", what := "is open to public and presided over by ALJ", exc := ["extraordinary situations"], quote := "hearing is open to the public" },
+        { kind := .power, who := "counsel, parties, and administrative law judge", what := "call, examine, cross-examine witnesses and introduce evidence", quote := "power to call, examine, and" },
+        { kind := .power, who := "Board", what := "compel attendance of witnesses and production of evidence", quote := "may be compelled by subpoena" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.10», "b", some 1⟩, rules := [{ kind := .permission, who := "administrative law judge or Board employee", what := "withdraw from participating in decisions if biased or prejudiced", quote := "may at any time withdraw if" },
+        { kind := .duty, who := "Board's attorney", what := "bear burden of proof of violations", quote := "has the burden of proof of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.10», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "administrative law judge or Board", what := "impose sanction or issue order unsupported by preponderance evidence", quote := "No sanction is imposed or rule" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.10», "b/2", some 3⟩, rules := [{ kind := .right, who := "every party", what := "present case or defense and conduct cross-examination", quote := "has the right to present its" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.10», "b/3", some 4⟩, rules := [{ kind := .right, who := "any party", what := "show contrary upon timely request when decision officially notices", quote := "afforded a reasonable opportunity to show" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.10», "b/4", some 5⟩, rules := [{ kind := .permission, who := "parties to proceeding", what := "enter stipulation dispensing with transcript and waiving fact exceptions", cond := ["approved by administrative law judge"], quote := "voluntarily may enter into a stipulation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s101_11 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.11», "a", some 0⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "prepare decision stating findings, conclusions, reasons, and recommendations", when := "at conclusion of hearing", quote := "prepares a decision stating findings of" },
+        { kind := .power, who := "administrative law judge", what := "recommend dismissal, sustain complaint, and recommend remedial action", quote := "may recommend dismissal or sustain the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.11», "b", some 1⟩, rules := [{ kind := .procedure, who := "administrative law judge and Board", what := "file decision with Board, serve parties, transfer case", quote := "filed with the Board in Washington" },
+        { kind := .permission, who := "parties or counsel for Board", what := "file exceptions, answering briefs, and cross-exceptions with Board", quote := "may file exceptions to the administrative" },
+        { kind := .prohibition, who := "party filing cross-exceptions", what := "file cross-exceptions if party previously filed exceptions", quote := "Cross-exceptions may be filed only by" },
+        { kind := .permission, who := "parties", what := "request permission to argue orally and submit proposed findings", quote := "may request permission to appear and" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s101_12 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.12», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "review entire record and issue decision and order", cond := ["any party files exceptions"], quote := "reviews the entire record, including the" },
+        { kind := .prohibition, who := "Board", what := "consult with administrative law judge staff or General Counsel agents", quote := "does not consult with members of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.12», "b", some 1⟩, rules := [{ kind := .effect, who := "administrative law judge's decision", what := "automatically becomes decision and order of Board, waiving objections", cond := ["no exceptions are filed"], quote := "automatically become the decision and order" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s101_13 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.13», "a", some 0⟩, rules := [{ kind := .duty, who := "Director of Regional Office", what := "communicate with respondent to obtain compliance with order", when := "shortly after decision and order issued", quote := "communicates with the respondent for the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.13», "b", some 1⟩, rules := [{ kind := .procedure, who := "Regional Director", what := "submit compliance report to Washington DC to close case", cond := ["respondent effects full compliance"], quote := "submits a report to that effect" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s101_14 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.14», "", none⟩, rules := [{ kind := .power, who := "Board", what := "petition appropriate Federal court for enforcement", cond := ["respondent noncompliant or court judgment desirable"], quote := "may petition the appropriate Federal court" },
+        { kind := .right, who := "respondent or aggrieved person", what := "petition circuit court of appeals to review Board order", quote := "may petition the circuit court of" },
+        { kind := .duty, who := "respondent or aggrieved person", what := "ensure Board receives court-stamped copy of review petition", cond := ["petition for review is filed"], quote := "must ensure that the Board receives" },
+        { kind := .power, who := "court", what := "enforce, modify, set aside Board order, or remand", quote := "may enforce, modify, or set" },
+        { kind := .right, who := "Government or private party", what := "petition Supreme Court for review upon writ of certiorari", quote := "may petition the Supreme Court for" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_15 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.15», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "obtain compliance with court judgment enforcing Board order", quote := "responsibility of obtaining compliance with that" },
+        { kind := .duty, who := "Regional Office", what := "investigate respondent's efforts to comply with court judgment", quote := "Investigation is made by the Regional" },
+        { kind := .power, who := "General Counsel", what := "petition court to hold respondent in contempt", cond := ["respondent failed to comply with judgment"], quote := "may, on behalf of the Board" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_16 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.16», "a", some 0⟩, rules := [{ kind := .power, who := "Regional Director", what := "issue backpay specification and notice of hearing", cond := ["informal compliance efforts prove unsuccessful"], quote := "discretion to issue a “backpay specification”" },
+        { kind := .duty, who := "respondent", what := "file answer setting forth defense", when := "within 21 days of receipt", quote := "must file an answer within 21" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.16», "b", some 1⟩, rules := [{ kind := .power, who := "Regional Director", what := "issue notice of hearing without specification", cond := ["informal compliance efforts prove unsuccessful"], quote := "may issue and serve on the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.16», "c", some 2⟩, rules := [{ kind := .procedure, who := "administrative law judge or Board", what := "follow hearing and review procedures for backpay proceedings", refs := [⟨UsLaw.Cfr.T29.«s101.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s101.14», "", none⟩], quote := "procedure before the administrative law judge" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s101_2 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.2», "", none⟩, rules := [{ kind := .procedure, who := "person", what := "initiate ULP investigation by signed written charge", quote := "is initiated by the filing" },
+        { kind := .procedure, who := "person", what := "file charge with Regional Director for Region", quote := "is filed with the Regional" },
+        { kind := .duty, who := "Regional Office", what := "supply blank form for filing upon request", quote := "is supplied by the Regional" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_22 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.22», "a", some 0⟩, rules := [{ kind := .procedure, who := "Regional Office", what := "initiate investigation of section 8(b)(7) violation upon charge", refs := [⟨UsLaw.Cfr.T29.«s101.2», "", none⟩], quote := "initiated by the filing of a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.22», "b", some 1⟩, rules := [{ kind := .duty, who := "Regional Director", what := "issue complaint and apply for section 10(l) injunction", cond := ["charge has merit"], refs := [⟨UsLaw.Cfr.T29.«s101.8», "", none⟩, ⟨UsLaw.Cfr.T29.«s101.37», "", none⟩], quote := "complaint is issued as described in" },
+        { kind := .duty, who := "Regional Director", what := "dismiss charge absent withdrawal", cond := ["charge lacks merit"], quote := "absent a withdrawal of the charge" },
+        { kind := .duty, who := "Regional Director", what := "suspend action on charge pending representation petition investigation", cond := ["complaint warranted but for representation petition"], refs := [⟨UsLaw.Cfr.T29.«s101.23», "", none⟩], quote := "action on the charge is suspended" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s101_23 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.23», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.23», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Regional Office", what := "handle representation petition under expedited procedure", cond := ["employer's operations affect commerce"], quote := "handled under an expedited procedure when" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.23», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "Regional Office", what := "handle representation petition under expedited procedure", cond := ["picketing conducted for proscribed object"], quote := "Picketing of the employer is being" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.23», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "Regional Office", what := "handle representation petition under expedited procedure", cond := ["subparagraph (C) is applicable to picketing"], quote := "Subparagraph (C) of that section" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.23», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "Regional Office", what := "handle representation petition under expedited procedure", cond := ["petition filed within 30 days of picketing"], quote := "petition has been filed within a" },
+        { kind := .duty, who := "regional director's staff", what := "investigate petition to ascertain appropriate unit and election policy", when := "expedited circumstances met", quote := "investigates the petition to ascertain further" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.23», "b", some 5⟩, rules := [{ kind := .power, who := "regional director", what := "direct election without prior hearing in appropriate unit", cond := ["election is warranted"], quote := "may, without a prior hearing, direct" },
+        { kind := .right, who := "aggrieved party", what := "request special permission from Board to appeal election direction", quote := "request with the Board for special" },
+        { kind := .duty, who := "regional director", what := "dismiss petition or make other disposition", cond := ["election is not warranted"], quote := "director dismisses the petition or makes" },
+        { kind := .right, who := "party", what := "request special permission from Board to appeal regional director rulings", quote := "grants such party special permission to" },
+        { kind := .duty, who := "requesting party", what := "request review promptly in writing and immediately serve other parties", quote := "must do so promptly, in writing" },
+        { kind := .effect, who := "request or grant of review", what := "does not stay action taken by regional director", exc := ["specifically ordered by Board"], quote := "Neither the request for review by" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.23», "c", some 6⟩, rules := [{ kind := .power, who := "regional director", what := "order hearing on substantial issues before election", cond := ["substantial issues require determination"], refs := [⟨UsLaw.Cfr.T29.«s102.63», "", none⟩], quote := "may order a hearing on the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.23», "d", some 7⟩, rules := [{ kind := .permission, who := "parties", what := "resolve unit and balloting issues via informal consent procedures", cond := ["approved by regional director"], refs := [⟨UsLaw.Cfr.T29.«s102.62», "a", some 0⟩], quote := "may, with the approval of the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.23», "e", some 8⟩, rules := [{ kind := .power, who := "regional director", what := "process petition under subpart C procedures", cond := ["petition does not meet expedited requirements"], quote := "may process it under the procedures" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s101_24 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.24», "a", some 0⟩, rules := [{ kind := .duty, who := "Regional Director", what := "dismiss charge subject to appeal to General Counsel", cond := ["direction of election warranted on petition"], exc := ["charge withdrawn"], quote := "dismisses it subject to an appeal" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.24», "b", some 1⟩, rules := [{ kind := .duty, who := "Regional Office", what := "resume investigation of charge", cond := ["petition is dismissed or withdrawn"], refs := [⟨UsLaw.Cfr.T29.«s101.22», "", none⟩], quote := "investigation of the charge is resumed" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s101_25 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.25», "", none⟩, rules := [{ kind := .duty, who := "regional director", what := "dismiss petition stating grounds, or advise petitioner of standard processing", quote := "dismisses it, stating the grounds therefor" },
+        { kind := .duty, who := "regional director", what := "inform all parties of dismissal or referral action", quote := "informs all the parties of such" },
+        { kind := .right, who := "aggrieved party", what := "request permission from Board to appeal dismissal or referral action", quote := "Board may grant an aggrieved party" },
+        { kind := .duty, who := "requesting party", what := "request review promptly in writing and immediately serve all parties", quote := "must request such review promptly, in" },
+        { kind := .effect, who := "request or grant of review", what := "does not stay action taken by regional director", exc := ["specifically ordered by Board"], quote := "Neither the request for review by" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_26 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.26», "", none⟩, rules := [{ kind := .right, who := "employees", what := "file petition for rescission of union-security authority", cond := ["representing 30 percent or more employees"], quote := "filing of a petition by an" },
+        { kind := .procedure, who := "petitioner", what := "file signed, notarized or verified petition with regional director", quote := "petition must be in writing and" },
+        { kind := .permission, who := "petitioner", what := "file petition by facsimile or electronically", quote := "petition may be filed by facsimile" },
+        { kind := .duty, who := "petitioner", what := "supply evidence of employee authorization with petition", quote := "must supply with the petition evidence" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_27 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.27», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.27», "a/1", some 1⟩, rules := [{ kind := .duty, who := "field examiner", what := "investigate whether employer operations affect commerce", refs := [⟨UsLaw.Cfr.T29.«s101.27», "a", some 0⟩], quote := "Whether the employer's operations affect commerce" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.27», "a/2", some 2⟩, rules := [{ kind := .duty, who := "field examiner", what := "investigate whether union-security agreement is in effect", refs := [⟨UsLaw.Cfr.T29.«s101.27», "a", some 0⟩], quote := "Whether there is in effect an agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.27», "a/3", some 3⟩, rules := [{ kind := .duty, who := "field examiner", what := "investigate whether petitioner authorized by 30 percent", refs := [⟨UsLaw.Cfr.T29.«s101.27», "a", some 0⟩], quote := "Whether the petitioner has been authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.27», "a/4", some 4⟩, rules := [{ kind := .duty, who := "field examiner", what := "investigate whether election effectuates Act policies", refs := [⟨UsLaw.Cfr.T29.«s101.27», "a", some 0⟩], quote := "Whether an election would effectuate" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.27», "b", some 5⟩, rules := [{ kind := .permission, who := "petitioner", what := "request withdrawal of petition", quote := "petitioner may on its own initiative request" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.27», "c", some 6⟩, rules := [{ kind := .permission, who := "Regional Director", what := "request petitioner to withdraw petition", quote := "Regional Director may request the petitioner" },
+        { kind := .duty, who := "Regional Director", what := "dismiss petition stating grounds and appeal rights", cond := ["petitioner refuses to withdraw"], quote := "Regional Director then dismisses the petition" },
+        { kind := .permission, who := "petitioner", what := "appeal from Regional Director dismissal to Board", when := "within 14 days", quote := "petitioner may within 14 days appeal" },
+        { kind := .duty, who := "petitioner", what := "include complete statement of facts and reasons", quote := "request shall contain a complete statement" },
+        { kind := .power, who := "Board", what := "sustain dismissal or direct Regional Director action", quote := "Board may sustain the dismissal" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s101_28 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.28»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.28», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "make available three informal consent procedures", quote := "Board makes available to the parties" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.28», "b", some 1⟩, rules := [{ kind := .procedure, who := "Board", what := "follow subpart C procedures without runoff elections", quote := "procedures to be used in connection with" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s101_29 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.29», "", none⟩, rules := [{ kind := .procedure, who := "regional director", what := "conduct election quickly and provide tally of ballots", cond := ["case is appropriate without formal hearing"], quote := "election is conducted as quickly as possible" },
+        { kind := .right, who := "parties", what := "make appropriate challenges and objections", quote := "parties, however, have an opportunity" },
+        { kind := .duty, who := "regional director", what := "issue certification of results of election", cond := ["no objections filed within 7 days", "challenges insufficient to affect results"], quote := "regional director issues to the parties" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_30 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.30», "a", some 0⟩, rules := [{ kind := .procedure, who := "regional director", what := "follow representation procedures of subpart C", quote := "procedures are the same as those" },
+        { kind := .duty, who := "regional director", what := "institute formal proceedings by notice of hearing", cond := ["preliminary investigation indicates substantial issues"], quote := "regional director will institute formal proceedings" },
+        { kind := .duty, who := "regional director", what := "serve notice of hearing and petition copy", quote := "notice of hearing together with a copy" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.30», "b", some 1⟩, rules := [{ kind := .procedure, who := "hearing officer", what := "hold hearing to compile record", quote := "hearing, usually open to the public" },
+        { kind := .right, who := "parties", what := "present positions and produce relevant facts", quote := "parties are afforded full opportunity" },
+        { kind := .permission, who := "parties", what := "argue orally on record before hearing officer", quote := "parties are permitted to argue orally" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.30», "c", some 2⟩, rules := [{ kind := .duty, who := "hearing officer", what := "forward entire record and informal analysis", when := "upon close of hearing", quote := "entire record in the case is then forwarded" },
+        { kind := .prohibition, who := "parties", what := "file post-hearing briefs", exc := ["special permission of regional director"], quote := "Post-hearing briefs are filed only upon" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.30», "d", some 3⟩, rules := [{ kind := .right, who := "parties", what := "follow representation postelection procedures for objections", quote := "parties have the same rights" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s101_31 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.31», "", none⟩, rules := [{ kind := .procedure, who := "any person", what := "initiate investigation by filing charge", refs := [⟨UsLaw.Cfr.T29.«s101.2», "", none⟩], quote := "initiated by the filing of a charge" },
+        { kind := .duty, who := "Regional Director", what := "serve charge copy and notice of filing", when := "as soon as possible after filing", quote := "Regional Director serves on the parties" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_32 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.32», "", none⟩, rules := [{ kind := .procedure, who := "Regional Director", what := "handle matters under sections 101.4 to 101.7", refs := [⟨UsLaw.Cfr.T29.«s101.4», "", none⟩, ⟨UsLaw.Cfr.T29.«s101.5», "", none⟩, ⟨UsLaw.Cfr.T29.«s101.6», "", none⟩, ⟨UsLaw.Cfr.T29.«s101.7», "", none⟩], quote := "handled as described in §§ 101.4" },
+        { kind := .procedure, who := "Regional Director", what := "give priority to section 10(l) cases", cond := ["injunctive relief is deemed appropriate"], quote := "given priority over all other cases" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_33 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.33», "", none⟩, rules := [{ kind := .duty, who := "Regional Director", what := "issue and serve notice of hearing", cond := ["Board should determine dispute under section 10(k)"], quote := "Regional Director issues a notice of hearing" },
+        { kind := .procedure, who := "Regional Director", what := "schedule hearing at least 10 days after notice", exc := ["cases involving national defense"], quote := "hearing is scheduled for not less than" },
+        { kind := .duty, who := "Regional Director", what := "withdraw hearing notice and permit charge disposition", cond := ["parties present satisfactory evidence of adjustment"], quote := "Regional Director withdraws the notice of hearing" },
+        { kind := .duty, who := "Regional Director", what := "defer action and withdraw notice of hearing", cond := ["parties submit evidence of agreed adjustment methods"], quote := "Regional Director shall defer action upon" },
+        { kind := .permission, who := "parties", what := "agree on voluntary adjustment method", quote := "parties may agree on an arbitrator" },
+        { kind := .duty, who := "Regional Director", what := "dismiss charge against charged union", cond := ["adjustment method awards work to union"], quote := "Regional Director dismisses the charge against" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_34 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.34», "", none⟩, rules := [{ kind := .procedure, who := "hearing officer", what := "conduct nonadversary hearing to compile record", cond := ["dispute not adjusted and no method agreed"], quote := "hearing, usually open to the public" },
+        { kind := .right, who := "all parties", what := "present positions and produce evidence", quote := "All parties are afforded full opportunity" },
+        { kind := .permission, who := "parties", what := "argue orally on record", quote := "parties are permitted to argue orally" },
+        { kind := .duty, who := "hearing officer", what := "transmit case and analysis without recommendations", when := "at close of hearing", quote := "case is transmitted to the Board" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_35 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.35», "", none⟩, rules := [{ kind := .right, who := "parties", what := "file briefs and request oral argument", exc := ["cases involving national defense"], when := "within 7 days after hearing close", quote := "parties have 7 days after the close" },
+        { kind := .prohibition, who := "parties", what := "file briefs in national defense cases", exc := ["Board grants expeditious leave for good cause"], quote := "parties may not file briefs but" },
+        { kind := .duty, who := "Board", what := "consider record and issue determination", quote := "Board then considers the evidence taken" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_36 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.36», "", none⟩, rules := [{ kind := .duty, who := "Regional Director", what := "communicate with parties regarding compliance", when := "after issuance of determination", quote := "Regional Director in the Region in which" },
+        { kind := .duty, who := "Regional Director", what := "dismiss charge", cond := ["satisfied that parties are complying"], quote := "satisfied that the parties are complying" },
+        { kind := .duty, who := "Regional Director", what := "issue complaint and notice of hearing", cond := ["not satisfied that parties are complying"], refs := [⟨UsLaw.Cfr.T29.«s101.8», "", none⟩, ⟨UsLaw.Cfr.T29.«s101.15», "", none⟩], quote := "Regional Director issues a complaint and" },
+        { kind := .duty, who := "Regional Director", what := "dismiss charge against charged union", cond := ["Board determines union entitled to work"], quote := "Regional Director dismisses the charge against" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_37 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.37», "", none⟩, rules := [{ kind := .duty, who := "officer or regional attorney", what := "apply for temporary relief in district court", cond := ["injunction deemed advisable under specified sections"], exc := ["8(b)(7) violation with meritorious 8(a)(2) charge"], quote := "officer or regional attorney to whom" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_38 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.38»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.38», "", none⟩, rules := [{ kind := .duty, who := "officer or regional attorney", what := "suggest possible change in circumstances to court", cond := ["ALJ recommends dismissal of complaint"], quote := "suggests to the district court which" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_39 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.39»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.39», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.39», "a/1", some 1⟩, rules := [{ kind := .right, who := "agency or court", what := "initiate advisory opinion petition", cond := ["proceeding currently pending before agency or court", "petitioner is agency or court", "facts undisputed or already found"], refs := [⟨UsLaw.Cfr.T29.«s101.39», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s101.39», "a/2", some 2⟩, ⟨UsLaw.Cfr.T29.«s101.39», "a/3", some 3⟩], quote := "proceeding is currently pending before such" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.39», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.39», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.39», "b", some 4⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file signed written petition with Executive Secretary", refs := [⟨UsLaw.Cfr.T29.«s102.99», "", none⟩], quote := "petition must be in writing and" },
+        { kind := .prohibition, who := "petitioner", what := "include information relating to merits", quote := "None of the information sought may" },
+        { kind := .permission, who := "petitioner", what := "withdraw petition", when := "before Board issues advisory opinion", quote := "petition may be withdrawn at any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s101_4 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.4», "", none⟩, rules := [{ kind := .duty, who := "charging party", what := "serve copy of charge timely on respondent", quote := "is the exclusive responsibility of" },
+        { kind := .duty, who := "Regional Office", what := "give priority to specified unfair practice charges", quote := "are given priority over all" },
+        { kind := .power, who := "Regional Director", what := "dispense with portion of investigation", quote := "may exercise discretion to dispense" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_40 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.40», "a", some 0⟩, rules := [{ kind := .duty, who := "petitioner", what := "serve petition copy on parties and Regional Director", quote := "served on all other parties and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.40», "b", some 1⟩, rules := [{ kind := .permission, who := "interested persons", what := "request intervention by written motion", quote := "Interested persons may request intervention by" },
+        { kind := .power, who := "Board", what := "grant intervention", quote := "intervention may be granted at the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.40», "c", some 2⟩, rules := [{ kind := .permission, who := "parties other than petitioner", what := "reply in writing to petition", quote := "Parties other than the petitioner may" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.40», "d", some 3⟩, rules := [{ kind := .prohibition, who := "parties", what := "file briefs", exc := ["special permission of Board"], quote := "No briefs shall be filed except" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.40», "e", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "issue advisory opinion limited to jurisdiction", when := "after review of entire record", quote := "Board issues an advisory opinion as" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s101_41 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.41», "", none⟩, rules := [{ kind := .other, who := "persons", what := "seek informal opinions on jurisdictional questions", quote := "other avenues are available to persons" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_42 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.42», "a", some 0⟩, rules := [{ kind := .power, who := "General Counsel", what := "file petition for declaratory order", cond := ["charge and representation petition pending concurrently"], quote := "General Counsel may file a petition" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.42», "b", some 1⟩, rules := [{ kind := .power, who := "General Counsel", what := "file petition for declaratory Board order", quote := "filed only by the General Counsel" },
+        { kind := .procedure, who := "General Counsel", what := "file signed written petition with Executive Secretary", refs := [⟨UsLaw.Cfr.T29.«s102.106», "", none⟩], quote := "petition to obtain a declaratory Board" },
+        { kind := .prohibition, who := "General Counsel", what := "seek information relating to dispute merits", quote := "None of the information sought relates" },
+        { kind := .permission, who := "General Counsel", what := "withdraw petition", when := "before Board issues declaratory order", quote := "petition may be withdrawn any time" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s101_43 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.43», "a", some 0⟩, rules := [{ kind := .duty, who := "General Counsel", what := "serve petition copy on all other parties", quote := "copy of the petition is served" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.43», "b", some 1⟩, rules := [{ kind := .permission, who := "interested persons", what := "request intervention by written motion", quote := "Interested persons may request intervention by" },
+        { kind := .power, who := "Board", what := "grant intervention", quote := "intervention may be granted at the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.43», "c", some 2⟩, rules := [{ kind := .permission, who := "all other parties", what := "reply to petition in writing", quote := "All other parties may reply to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.43», "d", some 3⟩, rules := [{ kind := .permission, who := "parties", what := "file briefs", quote := "Briefs may be filed" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.43», "e", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "issue declaratory order on jurisdiction", when := "after review of record", quote := "Board issues a declaratory order as" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.43», "f", some 5⟩, rules := [{ kind := .effect, who := "declaratory Board order", what := "bind parties in both cases", quote := "declaratory Board order will be binding" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s101_5 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.5», "", none⟩, rules := [{ kind := .duty, who := "Regional Director", what := "recommend withdrawal if no violation or insufficient evidence", quote := "recommends withdrawal of the charge" },
+        { kind := .duty, who := "Regional Director", what := "notify respondent immediately of charge withdrawal", cond := ["complainant accepts recommendation or requests withdrawal"], quote := "respondent is immediately notified of" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_6 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.6», "", none⟩, rules := [{ kind := .duty, who := "Regional Director", what := "dismiss charge if complainant refuses withdrawal", quote := "Regional Director dismisses the charge" },
+        { kind := .right, who := "complainant", what := "appeal dismissal to General Counsel within 14 days", amt := "14 days", quote := "right of appeal to the" },
+        { kind := .power, who := "General Counsel", what := "sustain dismissal or direct further action", quote := "may sustain the Regional Director's" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_7 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.7», "", none⟩, rules := [{ kind := .duty, who := "Regional Director", what := "afford opportunity for settlement before complaint", exc := ["time nature of proceeding public interest forbid"], quote := "affords an opportunity to all" },
+        { kind := .duty, who := "Regional Director", what := "obtain proof of compliance before case closed", quote := "Proof of compliance is obtained" },
+        { kind := .power, who := "Regional Director", what := "institute formal proceedings if respondent defaults", quote := "may determine to institute formal" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_8 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.8», "", none⟩, rules := [{ kind := .duty, who := "Regional Director", what := "issue complaint if charge has merit without settlement", quote := "institutes formal action by issuance" },
+        { kind := .duty, who := "Regional Director", what := "submit case for advice upon General Counsel direction", quote := "must submit the case for" },
+        { kind := .duty, who := "respondent", what := "file answer to complaint within 14 days", amt := "14 days", quote := "respondent must file an answer" }] }],
+    worded := [none] }
+
+noncomputable def c_s101_9 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s101.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s101.9», "a", some 0⟩, rules := [{ kind := .duty, who := "attorney in charge and Regional Director", what := "afford all parties opportunity for submission of facts and settlement", exc := ["time, nature of proceeding, public interest"], quote := "afford all parties every opportunity for" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.9», "b/1", some 2⟩, rules := [{ kind := .effect, who := "formal settlement agreement", what := "requires Board approval and waives right to hearing", quote := "subject to the approval of the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.9», "b/2", some 3⟩, rules := [{ kind := .power, who := "Regional Director", what := "conclude informal settlement agreement is appropriate", refs := [⟨UsLaw.Cfr.T29.«s101.7», "", none⟩, ⟨UsLaw.Cfr.T29.«s102.18», "", none⟩], quote := "may conclude that an informal settlement" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.9», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "Regional Director", what := "serve proposed settlement on charging party with written reasons", cond := ["charging party will not join settlement"], quote := "serves a copy of the proposed" },
+        { kind := .right, who := "charging party", what := "file written statement of objections to proposed settlement", when := "within 7 days after service", quote := "may file with the Regional Director" },
+        { kind := .duty, who := "Regional Director", what := "consider objections and inform charging party with written reasons", cond := ["settlement approved notwithstanding objections"], quote := "objections will be considered by the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.9», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "General Counsel and Board", what := "review formal settlement agreement and submit to Board", cond := ["approved by Regional Director"], quote := "reviewed by the General Counsel" },
+        { kind := .right, who := "charging party", what := "file statement with Board in support of objections", when := "within 7 days after service", quote := "may file with the Board in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.9», "c/3", some 7⟩, rules := [{ kind := .right, who := "charging party", what := "appeal Regional Director's approval of informal settlement", refs := [⟨UsLaw.Cfr.T29.«s102.19», "", none⟩], quote := "may appeal the Regional Director's action" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.9», "d/1", some 9⟩, rules := [{ kind := .duty, who := "party seeking settlement", what := "submit request for withdrawal of complaint to ALJ", cond := ["hearing opened, before decision, informal"], quote := "request for withdrawal of the complaint" },
+        { kind := .duty, who := "administrative law judge", what := "give non-joining party opportunity to state opposing reasons", cond := ["any party will not join settlement"], quote := "give such party an opportunity to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.9», "d/2", some 10⟩, rules := [{ kind := .right, who := "aggrieved party", what := "ask for leave to appeal ruling to Board", refs := [⟨UsLaw.Cfr.T29.«s102.26», "", none⟩], quote := "may ask for leave to appeal" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.9», "e/1", some 12⟩, rules := [{ kind := .power, who := "Board", what := "petition court to adjudge respondent in contempt", cond := ["respondent fails to comply with stipulation"], quote := "may petition the court to adjudge" },
+        { kind := .power, who := "Board", what := "petition court for enforcement of order pursuant to NLRA", cond := ["respondent refuses to comply with stipulation"], quote := "may petition the court for enforcement" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s101.9», "e/2", some 13⟩, rules := [{ kind := .power, who := "Regional Director", what := "set aside informal settlement agreement and institute proceedings", cond := ["respondent fails to comply with terms"], quote := "may set the agreement aside and" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 9, some 10, some 12, some 13] }
+
+noncomputable def c_s102_1 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.1», "a", some 0⟩, rules := [{ kind := .definition, who := "person, employer, employee, representative, labor organization, commerce, affecting commerce, and unfair labor practice", what := "term defined in Section 2 of Act", quote := "have the meanings set forth in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.1», "b", some 1⟩, rules := [{ kind := .definition, who := "Act", what := "National Labor Relations Act, as amended", quote := "Act means the National Labor" },
+        { kind := .definition, who := "Board", what := "National Labor Relations Board including three-member panels", quote := "Board means the National Labor Relations" },
+        { kind := .definition, who := "Board agent", what := "any Member, agent, or agency of Board", quote := "Board agent means any Member, agent" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.1», "c", some 2⟩, rules := [{ kind := .definition, who := "General Counsel", what := "General Counsel under Section 3(d) of Act", quote := "General Counsel means the General Counsel" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.1», "d", some 3⟩, rules := [{ kind := .definition, who := "Region", what := "United States part fixed by Board", quote := "Region means that part of the" },
+        { kind := .definition, who := "Subregion", what := "area within Region fixed as Subregion", quote := "Subregion means that area within a" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.1», "e", some 4⟩, rules := [{ kind := .definition, who := "Regional Director", what := "agent designated as Regional Director or Officer-in-Charge", quote := "Regional Director means the agent designated" },
+        { kind := .definition, who := "Regional Attorney", what := "attorney designated as Regional Attorney for Region", quote := "Regional Attorney means the attorney designated" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.1», "f", some 5⟩, rules := [{ kind := .definition, who := "Administrative Law Judge", what := "agent conducting unfair labor practice hearing", quote := "Administrative Law Judge means the agent" },
+        { kind := .definition, who := "Hearing Officer", what := "agent conducting Section 9 or 10(k) hearing", quote := "Hearing Officer means the agent of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.1», "g", some 6⟩, rules := [{ kind := .definition, who := "State", what := "District of Columbia, States, territories, and possessions", quote := "State includes the District of Columbia" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.1», "h", some 7⟩, rules := [{ kind := .definition, who := "party", what := "Regional Director and named or admitted persons", quote := "party means the Regional Director in" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.1», "h/i", some 8⟩, rules := [{ kind := .definition, who := "business day", what := "weekdays Agency offices open excluding Federal holidays", quote := "business day means days that Agency" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s102_10 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.10», "", none⟩, rules := [{ kind := .duty, who := "charging party", what := "file charge with Regional Director where unfair practice occurred", exc := ["provided in § 102.33"], quote := "charge must be filed with" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_100 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.100», "", none⟩, rules := [{ kind := .duty, who := "petitioner", what := "serve petition on parties and Regional Director under § 102.5(g)", when := "upon filing of petition", refs := [⟨UsLaw.Cfr.T29.«s102.5», "g", some 6⟩], quote := "" },
+        { kind := .duty, who := "petitioner", what := "file statement of service with petition under § 102.5(h)", refs := [⟨UsLaw.Cfr.T29.«s102.5», "h", some 7⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_101 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.101», "", none⟩, rules := [{ kind := .permission, who := "party served", what := "respond to petition admitting or denying allegations", when := "within 14 days after service", quote := "" },
+        { kind := .duty, who := "responding party", what := "file response with Board and serve other parties", refs := [⟨UsLaw.Cfr.T29.«s102.5», "h", some 7⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_102 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.102», "", none⟩, rules := [{ kind := .procedure, who := "person desiring to intervene", what := "file motion for intervention stating grounds with Board in Washington, DC", quote := "must file a motion for intervention" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_103 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.103», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "determine whether to assert jurisdiction and serve advisory opinion on parties", quote := "determine whether, on the facts before it" },
+        { kind := .prohibition, who := "any person", what := "file briefs", exc := ["special permission of the Board"], quote := "No briefs may be filed except" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_104 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.104», "", none⟩, rules := [{ kind := .permission, who := "petitioner", what := "withdraw the petition", when := "prior to issuance of advisory opinion", quote := "may withdraw the petition at any" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_105 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.105», "", none⟩, rules := [{ kind := .permission, who := "General Counsel", what := "file petition with Board for declaratory order on jurisdiction", cond := ["unfair labor practice and representation cases contemporaneously filed", "General Counsel entertains doubt on Board jurisdiction"], refs := [⟨UsLaw.Cfr.T29.«s102.106», "", none⟩], quote := "may file a petition with the Board" },
+        { kind := .permission, who := "General Counsel", what := "withdraw petition", when := "prior to issuance of Board order", quote := "may be withdrawn at any time" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_106 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.106», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.106», "a/1", some 1⟩, rules := [{ kind := .duty, who := "petitioner", what := "allege name of the employer", quote := "The name of the employer." }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.106», "a/2", some 2⟩, rules := [{ kind := .duty, who := "petitioner", what := "allege general nature of employer's business", quote := "The general nature of the employer's" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.106», "a/3", some 3⟩, rules := [{ kind := .duty, who := "petitioner", what := "allege case numbers of unfair labor practice and representation cases", quote := "The case numbers of the unfair" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.106», "a/4", some 4⟩, rules := [{ kind := .duty, who := "petitioner", what := "allege commerce data relating to operations of business", quote := "The commerce data relating to the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.106», "a/5", some 5⟩, rules := [{ kind := .duty, who := "petitioner", what := "allege whether same subject matter proceeding is pending before State or territory", quote := "Whether any proceeding involving the same" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.106», "b", some 6⟩, rules := [{ kind := .duty, who := "petitioner", what := "file petition with Board in Washington, DC", quote := "must be filed with the Board" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s102_107 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.107», "", none⟩, rules := [{ kind := .duty, who := "General Counsel", what := "serve copy of petition on parties and file statement of service", when := "upon filing petition", refs := [⟨UsLaw.Cfr.T29.«s102.5», "h", some 7⟩], quote := "simultaneously serve a copy thereof on" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_108 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.108», "", none⟩, rules := [{ kind := .permission, who := "party to representation or unfair labor practice case", what := "respond to petition admitting or denying allegations", when := "within 14 days after service", quote := "may, within 14 days after service" },
+        { kind := .duty, who := "responding party", what := "file response with Board in Washington, DC, serve parties, and file statement", refs := [⟨UsLaw.Cfr.T29.«s102.5», "h", some 7⟩], quote := "must be filed with the Board" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_109 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.109», "", none⟩, rules := [{ kind := .procedure, who := "person desiring to intervene", what := "file motion for intervention stating grounds with Board in Washington, DC", quote := "must file a motion for intervention" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_11 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.11», "", none⟩, rules := [{ kind := .duty, who := "charging party", what := "sign charge and swear or declare under penalty of perjury", quote := "Charges must be in writing" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_110 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.110», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "determine jurisdiction by declaratory order and serve on parties", quote := "determine whether, on the facts before" },
+        { kind := .effect, who := "Board", what := "declaratory order has like effect as other Board orders", quote := "with like effect as in the" },
+        { kind := .procedure, who := "party desiring to file brief", what := "file brief with Board in Washington, DC with simultaneous service statement", quote := "must file the brief with the" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_115 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.115», "", none⟩, rules := [{ kind := .duty, who := "Executive Secretary of the Board or designee", what := "certify copies of Board files and records as necessary or desirable", quote := "will certify copies of all papers" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_116 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.116»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.116», "", none⟩, rules := [{ kind := .power, who := "Executive Secretary, Deputy, Associate, or designee", what := "sign all orders of the Board", quote := "is hereby authorized to sign all" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_117 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.117»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "NLRB", what := "process requests for records under FOIA and Privacy Act", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩, ⟨UsLaw.Cfr.T29.«s102.119», "", none⟩], quote := "This subpart contains the Rules" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "a/2/i", some 3⟩, rules := [{ kind := .establishment, who := "FOIA Officer", what := "Assistant General Counsel for the FOIA Branch is FOIA Officer", quote := "Assistant General Counsel for the FOIA Branch is" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "a/2/ii", some 4⟩, rules := [{ kind := .establishment, who := "Chief FOIA Officer", what := "Associate General Counsel for Division of Legal Counsel is Chief FOIA Officer", quote := "Associate General Counsel for the Division of Legal Counsel" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "FOIA Public Liaison", what := "assist in reducing delays and resolving disputes", quote := "official(s) designated by the Chief FOIA Officer" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "a/3", some 6⟩, rules := [{ kind := .power, who := "FOIA Officer", what := "respond on behalf of Board and General Counsel to record requests", exc := ["records maintained by Office of Inspector General"], quote := "FOIA Officer has the authority" },
+        { kind := .power, who := "Office of the Inspector General", what := "respond to requests for records maintained by that Office", quote := "Office of the Inspector General has the authority" },
+        { kind := .power, who := "Chief FOIA Officer", what := "respond to administrative appeals of adverse determinations", quote := "Chief FOIA Officer has the authority" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "a/4", some 7⟩, rules := [{ kind := .right, who := "public", what := "access records required under 5 USC 552(a)(2) on website", refs := [⟨UsLaw.Usc.T5.«s552», "a/2", some 7⟩], quote := "Records that are required by the FOIA" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "b/1", some 9⟩, rules := [{ kind := .right, who := "public", what := "inspect formal documents in proceeding until officially destroyed", quote := "formal documents constituting the record in a case" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "b/2", some 10⟩, rules := [{ kind := .duty, who := "Executive Secretary", what := "certify copies of formal documents maintained by Board", when := "requested reasonable time in advance and paid", quote := "Executive Secretary will certify copies" },
+        { kind := .duty, who := "Deputy General Counsel", what := "certify copies of record maintained by or originating from General Counsel", quote := "Deputy General Counsel will certify copies" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "c/1", some 12⟩, rules := [{ kind := .duty, who := "requester", what := "submit written request reasonably describing records and assuming fees", refs := [⟨UsLaw.Cfr.T29.«s102.117», "d/2", some 68⟩], quote := "Requests for records must be in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "c/1/ii", some 17⟩, rules := [{ kind := .procedure, who := "requester", what := "submit records request to FOIA Branch or Office of Inspector General", quote := "Requests for records maintained by the Agency" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "c/1/ii/A", some 18⟩, rules := [{ kind := .permission, who := "requester", what := "file FOIA requests electronically, by mail, email, or facsimile", quote := "Requesters may file FOIA requests electronically" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "c/1/ii/B", some 19⟩, rules := [{ kind := .duty, who := "requester", what := "clearly mark requests not made through website", exc := ["made through Agency Web site"], quote := "Requests not made through the Agency's Web site" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "c/1/ii/C", some 20⟩, rules := [{ kind := .duty, who := "receiving office", what := "forward request to FOIA Branch", when := "normally within 10 days of receipt", quote := "forwarded to the FOIA Branch by the receiving office" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "c/1/ii/D", some 21⟩, rules := [{ kind := .permission, who := "Agency", what := "refer records originating with another agency to that agency", quote := "Requests made to the Agency for records" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "c/2/iv/A/1", some 37⟩, rules := [{ kind := .definition, who := "Business information", what := "commercial or financial information obtained from submitter possibly exempt under Exemption 4", quote := "Business information means commercial or financial information" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "c/2/iv/A/2", some 38⟩, rules := [{ kind := .definition, who := "Submitter", what := "person or entity from whom Agency obtains business information", quote := "Submitter means any person or entity" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "c/2/iv/E", some 42⟩, rules := [{ kind := .duty, who := "Agency", what := "provide submitter written notice when disclosing business information over objection", quote := "Agency will consider a submitter's objections" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "c/2/iv/F", some 43⟩, rules := [{ kind := .exemption, who := "Agency", what := "notice requirements to submitters do not apply under specified circumstances", refs := [⟨UsLaw.Cfr.T29.«s102.117», "c/2/iv/B", some 39⟩, ⟨UsLaw.Cfr.T29.«s102.117», "c/2/iv/E", some 42⟩], quote := "notice requirements of paragraphs (c)(2)(iv)(B) and (E)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "c/2/iv/G", some 44⟩, rules := [{ kind := .duty, who := "Agency", what := "promptly notify submitter when requester files lawsuit compelling disclosure", quote := "Whenever a requester files a lawsuit" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "c/2/iv/H", some 45⟩, rules := [{ kind := .duty, who := "Agency", what := "notify requesters of submitter notices, disclosure intent, or lawsuits", refs := [⟨UsLaw.Cfr.T29.«s102.117», "c/2/iv/B", some 39⟩, ⟨UsLaw.Cfr.T29.«s102.117», "c/2/iv/E", some 42⟩], quote := "Agency will also notify the requester(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "d/1/i", some 60⟩, rules := [{ kind := .definition, who := "Direct costs", what := "expenditures actually incurred in searching, duplicating, and reviewing documents", quote := "Direct costs means those expenditures" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "d/1/ii", some 61⟩, rules := [{ kind := .definition, who := "Search", what := "process of looking for and retrieving records or information responsive", quote := "Search refers to the process of looking" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "d/1/iii", some 62⟩, rules := [{ kind := .definition, who := "Duplication", what := "process of making a copy of a record necessary to respond", quote := "Duplication refers to the process of making" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "d/1/iv", some 63⟩, rules := [{ kind := .definition, who := "Review", what := "process of examining documents located in commercial request for exemptions", quote := "Review refers to the process of examining" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "d/1/v", some 64⟩, rules := [{ kind := .definition, who := "Commercial use request", what := "request furthering commercial, trade, or profit interests of requester", quote := "Commercial use request refers to a request" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "d/1/vi", some 65⟩, rules := [{ kind := .definition, who := "Educational institution", what := "school operating program of scholarly research not for commercial use", quote := "Educational institution refers to a preschool" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "d/1/vii", some 66⟩, rules := [{ kind := .definition, who := "Representative of the news media", what := "person actively gathering news for entity publishing or broadcasting news", quote := "Representative of the news media refers to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.117», "d/1/viii", some 67⟩, rules := [{ kind := .definition, who := "Working days", what := "calendar days excepting Saturdays, Sundays, and legal holidays", quote := "Working days, as used in this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 12, some 17, some 18, some 19, some 20, some 21, some 37, some 38, some 42, some 43, some 44, some 45, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67] }
+
+noncomputable def c_s102_118 : Coverage :=
+  { sec := UsLaw.Cfr.T29.«s102.118»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T29.«s102.118», "a", some 0⟩, rules := [{ kind := .prohibition, who := "present or former employee or specially designated agent", what := "produce or present files, documents, reports, memoranda, or records", exc := ["written consent of Board, Chairman, or General Counsel"], refs := [⟨UsLaw.Cfr.T29.«s102.117», "", none⟩], quote := "no present or former employee or specially" },
+        { kind := .procedure, who := "requester", what := "request consent in writing identifying documents, proceeding, and purpose", quote := "A request that such consent be granted" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.118», "b", some 1⟩, rules := [{ kind := .prohibition, who := "present or former employee or specially designated agent", what := "testify on behalf of any party regarding official knowledge", exc := ["written consent of Board, Chairman, or General Counsel"], quote := "No present or former employee or specially" },
+        { kind := .procedure, who := "requester", what := "request consent in writing identifying person, proceeding, and purpose", quote := "A request that such consent be granted must" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.118», "c", some 2⟩, rules := [{ kind := .duty, who := "present or former employee or specially designated agent", what := "move to have subpoena invalidated on ground of privilege", exc := ["otherwise expressly directed by Board, Chairman, or General Counsel"], when := "served with subpoena ad testificandum or duces tecum", quote := "that person will, unless otherwise expressly directed" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.118», "d", some 3⟩, rules := [{ kind := .prohibition, who := "present or former employee or specially designated agent", what := "disclose personal information from system of records", exc := ["written request/consent of individual", "in accordance with Privacy Act"], refs := [⟨UsLaw.Usc.T5.«s552a», "e/4", some 71⟩, ⟨UsLaw.Usc.T5.«s552a», "b/1", some 33⟩], quote := "No present or former employee or specially" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.118», "e", some 4⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "order production of statement of witness relating to testimony", cond := ["witness called by General Counsel or Charging Party", "Respondent moves"], refs := [⟨UsLaw.Cfr.T29.«s102.118», "g", some 8⟩], quote := "Administrative Law Judge must, upon motion" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.118», "e/1", some 5⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "order statement delivered directly to respondent for cross-examination", cond := ["entire contents relate to subject matter of testimony"], quote := "the Administrative Law Judge must order the" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.118», "e/2", some 6⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "order statement delivered for inspection in camera", cond := ["General Counsel claims statement contains non-relating matter"], quote := "Administrative Law Judge will order the General" },
+        { kind := .duty, who := "Administrative Law Judge", what := "excise non-relating portions and direct delivery to Respondent", refs := [⟨UsLaw.Cfr.T29.«s102.118», "e/2", some 6⟩], quote := "Administrative Law Judge will excise the portions" },
+        { kind := .power, who := "Administrative Law Judge", what := "decline to excise portions relating to other pleadings matters", quote := "has discretion to decline to excise portions" },
+        { kind := .duty, who := "General Counsel", what := "preserve entire text and make available to Board", cond := ["portion withheld and Respondent objects and files exceptions"], quote := "General Counsel will preserve the entire text" },
+        { kind := .duty, who := "Administrative Law Judge", what := "strike from record the testimony of the witness", cond := ["General Counsel elects not to comply with order"], quote := "the Administrative Law Judge will strike from" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.118», "f", some 7⟩, rules := [{ kind := .effect, who := "provisions of paragraph (e)", what := "apply to postelection hearings with authority exercised by Hearing Officer", refs := [⟨UsLaw.Cfr.T29.«s102.118», "e", some 4⟩, ⟨UsLaw.Cfr.T29.«s102.69», "d", some 16⟩, ⟨UsLaw.Cfr.T29.«s102.118», "g", some 8⟩], quote := "The provisions of paragraph (e) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.118», "g", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.118», "g/1", some 9⟩, rules := [{ kind := .definition, who := "statement", what := "written statement made and signed or adopted by witness", refs := [⟨UsLaw.Cfr.T29.«s102.118», "", none⟩], quote := "A written statement made by the witness" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.118», "g/2", some 10⟩, rules := [{ kind := .definition, who := "statement", what := "recording or transcription of substantially verbatim oral statement", refs := [⟨UsLaw.Cfr.T29.«s102.118», "", none⟩], quote := "A stenographic, mechanical, electrical, or other" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def all : List Coverage := [c_s10_22, c_s10_23, c_s10_24, c_s10_25, c_s10_26, c_s10_27, c_s10_28, c_s10_29, c_s10_3, c_s10_4, c_s10_41, c_s10_42, c_s10_43, c_s10_44, c_s10_5, c_s10_51, c_s10_52, c_s10_53, c_s10_54, c_s10_55, c_s10_56, c_s10_57, c_s10_58, c_s10_6, c_s10_7, c_s100_101, c_s100_201, c_s100_401, c_s100_501, c_s100_502, c_s100_503, c_s100_510, c_s100_511, c_s100_530, c_s100_540, c_s100_549, c_s100_550, c_s100_551, c_s100_560, c_s100_570, c_s100_601, c_s100_602, c_s100_603, c_s100_604, c_s100_605, c_s100_606, c_s100_607, c_s100_608, c_s100_609, c_s100_610, c_s100_611, c_s100_612, c_s100_613, c_s100_614, c_s100_615, c_s100_616, c_s100_617, c_s100_618, c_s100_619, c_s100_620, c_s100_621, c_s100_622, c_s100_623, c_s100_624, c_s100_625, c_s101_1, c_s101_10, c_s101_11, c_s101_12, c_s101_13, c_s101_14, c_s101_15, c_s101_16, c_s101_2, c_s101_22, c_s101_23, c_s101_24, c_s101_25, c_s101_26, c_s101_27, c_s101_28, c_s101_29, c_s101_30, c_s101_31, c_s101_32, c_s101_33, c_s101_34, c_s101_35, c_s101_36, c_s101_37, c_s101_38, c_s101_39, c_s101_4, c_s101_40, c_s101_41, c_s101_42, c_s101_43, c_s101_5, c_s101_6, c_s101_7, c_s101_8, c_s101_9, c_s102_1, c_s102_10, c_s102_100, c_s102_101, c_s102_102, c_s102_103, c_s102_104, c_s102_105, c_s102_106, c_s102_107, c_s102_108, c_s102_109, c_s102_11, c_s102_110, c_s102_115, c_s102_116, c_s102_117, c_s102_118]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s4_123, c_s4_130, c_s4_131, c_s4_132, c_s4_133, c_s4_134, c_s4_140, c_s4_141, c_s4_142, c_s4_143, c_s4_144, c_s4_145, c_s4_146, c_s4_150, c_s4_151, c_s4_152, c_s4_153, c_s4_154, c_s4_155, c_s4_156, c_s4_159, c_s4_160, c_s4_161, c_s4_162, c_s4_163, c_s4_165, c_s4_166, c_s4_167, c_s4_168, c_s4_169, c_s4_170, c_s4_171, c_s4_172, c_s4_173, c_s4_174, c_s4_175, c_s4_176, c_s4_177, c_s4_178, c_s4_179, c_s4_180, c_s4_181, c_s4_182, c_s4_183, c_s4_184, c_s4_185, c_s4_187, c_s4_188, c_s4_189, c_s4_190, c_s4_191, c_s4_1a].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s4_1b, c_s4_2, c_s4_3, c_s4_4, c_s4_5, c_s4_50, c_s4_51, c_s4_52, c_s4_53, c_s4_54, c_s4_55, c_s4_56, c_s4_6, c_s5_1, c_s5_10, c_s5_11, c_s5_12, c_s5_13, c_s5_14, c_s5_15, c_s5_18, c_s5_2, c_s5_20, c_s5_22, c_s5_23, c_s5_24, c_s5_25, c_s5_26, c_s5_27, c_s5_28, c_s5_29, c_s5_30, c_s5_31, c_s5_32, c_s5_33, c_s5_40, c_s5_5, c_s5_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s5_7, c_s5_8, c_s5_9, c_s6_1, c_s6_15, c_s6_16, c_s6_17, c_s6_18, c_s6_19, c_s6_2, c_s6_20, c_s6_21, c_s6_3, c_s6_30, c_s6_31, c_s6_32, c_s6_33, c_s6_34, c_s6_35, c_s6_4, c_s6_40, c_s6_41, c_s6_42, c_s6_43, c_s6_44, c_s6_45, c_s6_46, c_s6_5, c_s6_50, c_s6_51].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s10_22, c_s10_23, c_s10_24, c_s10_25, c_s10_26, c_s10_27, c_s10_28, c_s10_29, c_s10_3, c_s10_4, c_s10_41, c_s10_42, c_s10_43, c_s10_44, c_s10_5, c_s10_51, c_s10_52, c_s10_53, c_s10_54, c_s10_55, c_s10_56, c_s10_57, c_s10_58, c_s10_6, c_s10_7, c_s100_101, c_s100_201, c_s100_401, c_s100_501, c_s100_502, c_s100_503, c_s100_510, c_s100_511, c_s100_530, c_s100_540, c_s100_549, c_s100_550, c_s100_551, c_s100_560, c_s100_570, c_s100_601, c_s100_602, c_s100_603, c_s100_604, c_s100_605, c_s100_606, c_s100_607, c_s100_608, c_s100_609, c_s100_610, c_s100_611, c_s100_612, c_s100_613, c_s100_614, c_s100_615, c_s100_616, c_s100_617, c_s100_618, c_s100_619, c_s100_620, c_s100_621, c_s100_622, c_s100_623, c_s100_624, c_s100_625, c_s101_1, c_s101_10, c_s101_11, c_s101_12, c_s101_13, c_s101_14, c_s101_15, c_s101_16].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s101_2, c_s101_22, c_s101_23, c_s101_24, c_s101_25, c_s101_26, c_s101_27, c_s101_28, c_s101_29, c_s101_30, c_s101_31, c_s101_32, c_s101_33, c_s101_34, c_s101_35, c_s101_36, c_s101_37, c_s101_38, c_s101_39, c_s101_4, c_s101_40, c_s101_41, c_s101_42, c_s101_43, c_s101_5, c_s101_6, c_s101_7, c_s101_8, c_s101_9, c_s102_1, c_s102_10, c_s102_100, c_s102_101, c_s102_102, c_s102_103, c_s102_104, c_s102_105, c_s102_106, c_s102_107, c_s102_108, c_s102_109, c_s102_11, c_s102_110, c_s102_115, c_s102_116, c_s102_117, c_s102_118].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T29.N1

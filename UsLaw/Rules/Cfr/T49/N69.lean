@@ -1,2034 +1,295 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T49.S1
+import UsLaw.Cfr.T49.S23
+import UsLaw.Cfr.T49.S4
 import UsLaw.Cfr.T49.S5
 import UsLaw.Cfr.T49.S6
 import UsLaw.Cfr.T49.S7
 import UsLaw.Cfr.T49.S8
-import UsLaw.Usc.T49.S0
 
 namespace UsLaw.Rules.Cfr.T49.N69
 open UsLaw
 
-noncomputable def c_s178_60 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.60»,
+noncomputable def c_s179_202_13 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.202-13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "a", some 0⟩, rules := [{ kind := .definition, who := "DOT 8AL cylinder", what := "seamless steel cylinder with service pressure 250 psig", quote := "DOT 8AL cylinder is a seamless" },
-        { kind := .permission, who := "person", what := "attach heads by welding, dipping brazing, or circumferential seam", quote := "attachment of heads by welding or" },
-        { kind := .prohibition, who := "person", what := "use longitudinal seams", quote := "Longitudinal seams are not authorized." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "use authorized steel specified in table I of appendix A", quote := "authorized steel is as specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "identify material by suitable method", exc := ["plates and billets for hot-drawn cylinders"], quote := "Material must be identified by any" },
-        { kind := .duty, who := "person", what := "mark plates and billets for hot-drawn cylinders with heat number", when := "plates and billets for hot-drawn cylinders", quote := "plates and billets for hot-drawn cylinders" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "d", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use equipment and processes ensuring cylinder conforms to subpart", quote := "Cylinders must be manufactured using equipment" },
-        { kind := .prohibition, who := "manufacturer", what := "produce cylinder with defect likely to weaken finished cylinder", quote := "No defect is permitted that is" },
-        { kind := .duty, who := "manufacturer", what := "provide reasonably smooth and uniform surface finish", quote := "reasonably smooth and uniform surface finish" },
-        { kind := .duty, who := "manufacturer", what := "qualify welding procedures and operators per CGA Pamphlet C-3", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Welding procedures and operators must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "e", some 4⟩, rules := [{ kind := .duty, who := "person", what := "protect exposed bottom welds with footrings", cond := ["cylinder is over 18 inches long"], quote := "Exposed bottom welds on cylinders over" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "f", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "weld or braze cylinder for any purpose", exc := ["authorized under paragraph (f)(1) or (f)(2)"], refs := [⟨UsLaw.Cfr.T49.«s178.60», "f/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s178.60», "f/2", some 7⟩], quote := "Welding or brazing for any purpose" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "f/1", some 6⟩, rules := [{ kind := .permission, who := "person", what := "attach neckrings, footrings, handlers, bosses, pads, valve protecting rings", cond := ["parts made of weldable steel under 0.25% carbon"], quote := "attachment to the tops or bottoms" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "f/2", some 7⟩, rules := [{ kind := .exemption, who := "person", what := "omit heat treatment after welding or brazing low carbon parts", cond := ["attachments previously properly heat treated", "subsequent heat does not exceed 400 °F"], refs := [⟨UsLaw.Cfr.T49.«s178.60», "f/1", some 6⟩], quote := "Heat treatment is not required after" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "g", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "g/1", some 9⟩, rules := [{ kind := .duty, who := "person", what := "ensure calculated wall stress at 750 psi does not exceed limit", amt := "<= 35000 psi", refs := [⟨UsLaw.Cfr.T49.«s178.60», "l", some 27⟩], quote := "calculated wall stress at 750 psi" },
-        { kind := .prohibition, who := "person", what := "include galvanizing or other protective coating in measured wall thickness", quote := "measured wall thickness may not include" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "g/1/i", some 10⟩, rules := [{ kind := .duty, who := "person", what := "calculate wall stress using specified formula", quote := "Calculation of wall stress must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "g/1/ii", some 11⟩, rules := [{ kind := .duty, who := "person", what := "calculate D or d from relation D = d + 2t", quote := "Either D or d must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "g/2", some 12⟩, rules := [{ kind := .prohibition, who := "person", what := "allow sidewall length to OD ratio to exceed 3.5", cond := ["wall thickness is less than 0.100 inch"], amt := "<= 3.5", quote := "ratio of straight side wall length" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "g/3", some 13⟩, rules := [{ kind := .duty, who := "person", what := "ensure minimum wall thickness is at least 0.087 inch", cond := ["outside diameter is over 5 inches"], amt := ">= 0.087 inch", quote := "minimum wall thickness must be 0.087" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "h", some 14⟩, rules := [{ kind := .duty, who := "person", what := "uniformly and properly heat treat cylinder in excess of 1100 °F", when := "prior to tests; after forming and welding", amt := "> 1100 °F", quote := "uniformly and properly heat treated, prior" },
-        { kind := .prohibition, who := "person", what := "use liquid quenching", quote := "Liquid quenching is not authorized." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "i", some 15⟩, rules := [{ kind := .duty, who := "person", what := "use standard taper pipe threads tapped to gauge in openings", quote := "Standard taper pipe threads required in" },
-        { kind := .duty, who := "person", what := "ensure opening length conforms to American Standard pipe threads", quote := "length of the opening may not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "j", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "j/1/i", some 18⟩, rules := [{ kind := .duty, who := "person", what := "test at least one cylinder per lot of 200 per CGA C-1", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "At least one (1) cylinder selected" },
-        { kind := .duty, who := "person", what := "calibrate testing equipment per CGA C-1", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "testing equipment must be calibrated as" },
-        { kind := .duty, who := "person", what := "maintain testing equipment accuracy within CGA C-1 parameters", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "All testing equipment and pressure indicating" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "j/1/ii", some 19⟩, rules := [{ kind := .duty, who := "person", what := "test selected cylinder to minimum of 750 psig", amt := ">= 750 psig", quote := "selected cylinder must be tested to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "j/1/iii", some 20⟩, rules := [{ kind := .duty, who := "person", what := "maintain test pressure at least 30 seconds for expansion", amt := ">= 30 seconds", quote := "minimum test pressure must be maintained" },
-        { kind := .prohibition, who := "person", what := "apply internal pressure exceeding 90 percent of test pressure", when := "after heat-treatment and prior to official test", amt := "<= 90%", quote := "Any internal pressure applied after heat-treatment" },
-        { kind := .permission, who := "person", what := "repeat test in accordance with CGA C-1 section 5.7.2", cond := ["pressure cannot be maintained due to apparatus or error"], quote := "test may be repeated in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "j/1/iv", some 21⟩, rules := [{ kind := .prohibition, who := "person", what := "allow permanent volumetric expansion to exceed 10 percent", amt := "<= 10%", quote := "Permanent volumetric expansion may not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "j/1/v", some 22⟩, rules := [{ kind := .duty, who := "person", what := "pressure test remaining cylinders in lot per paragraph (j)(2)", cond := ["selected cylinder passes volumetric expansion test"], refs := [⟨UsLaw.Cfr.T49.«s178.60», "j/2/i", some 24⟩, ⟨UsLaw.Cfr.T49.«s178.60», "j/2/ii", some 25⟩], quote := "each remaining cylinder in the lot" },
-        { kind := .duty, who := "person", what := "test each cylinder in lot per CGA C-1 at 750 psig", cond := ["selected cylinder fails"], quote := "each cylinder in the lot must" },
-        { kind := .effect, who := "cylinder", what := "deemed acceptable", cond := ["permanent expansion does not exceed 10%"], amt := "<= 10%", quote := "Each cylinder with a permanent expansion" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "j/2/i", some 24⟩, rules := [{ kind := .duty, who := "person", what := "pressure test remaining cylinders by proof pressure test per CGA C-1", cond := ["selected cylinder passes test"], quote := "remaining cylinders in each lot must" },
-        { kind := .duty, who := "person", what := "maintain minimum test pressure for specific timeframe", quote := "minimum test pressure must be maintained" },
-        { kind := .duty, who := "person", what := "calibrate equipment and maintain accuracy per CGA C-1", quote := "equipment must be calibrated as prescribed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "j/2/ii", some 25⟩, rules := [{ kind := .duty, who := "person", what := "test each cylinder between 500 and 600 psig showing no defect", amt := "500 to 600 psig", quote := "tested between 500 and 600" },
-        { kind := .permission, who := "person", what := "repeat test per CGA C-1 section 5.7.2 or 7.1.2", cond := ["test pressure cannot be maintained"], quote := "test may be repeated in accordance" },
-        { kind := .exemption, who := "person", what := "determine expansion properties", quote := "Determination of expansion properties is not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "k", some 26⟩, rules := [{ kind := .duty, who := "person", what := "perform leakage test at service pressure or higher", when := "cylinders with bottoms closed in by spinning", quote := "leakage tested by setting the interior" },
-        { kind := .duty, who := "person", what := "reject any cylinder that leaks", cond := ["cylinder leaks"], quote := "Any cylinder that leaks must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "l", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "l/1", some 28⟩, rules := [{ kind := .duty, who := "person", what := "conduct physical test on 2 specimens per lot of 200", when := "after heat treatment", quote := "test is required on 2 specimens" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "l/2", some 29⟩, rules := [{ kind := .duty, who := "person", what := "conform specimens to gauge length and width dimensions", quote := "Specimens must conform to a gauge" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "l/3", some 30⟩, rules := [{ kind := .definition, who := "yield strength in tension", what := "stress corresponding to permanent strain of 0.2 percent gauge length", amt := "0.2%", quote := "yield strength in tension must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "l/3/i", some 31⟩, rules := [{ kind := .duty, who := "person", what := "determine yield strength by offset or extension under load method", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "yield strength must be determined by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "l/3/ii", some 32⟩, rules := [{ kind := .duty, who := "person", what := "calculate total strain by specified formula", when := "using extension under load method", quote := "calculating the elastic extension of the" },
-        { kind := .duty, who := "person", what := "plot entire stress-strain diagram and determine from 0.2 offset", cond := ["in the event of controversy"], quote := "entire stress-strain diagram must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "l/3/iii", some 33⟩, rules := [{ kind := .duty, who := "person", what := "set initial strain while specimen under stress of 12,000 psi", amt := "12000 psi", quote := "initial strain must be set while" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "l/3/iv", some 34⟩, rules := [{ kind := .prohibition, who := "person", what := "allow testing machine cross-head speed to exceed 1/8 inch/min", amt := "<= 0.125 inch/min", quote := "Cross-head speed of the testing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "m", some 35⟩, rules := [{ kind := .duty, who := "person", what := "ensure physical test specimens show required elongation", quote := "Physical test specimens must show at" },
-        { kind := .permission, who := "person", what := "reduce elongation percentages for tensile strength above 50,000 psi", amt := "<= 4 increments", quote := "elongation percentages may be reduced numerically" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "n", some 36⟩, rules := [{ kind := .duty, who := "person", what := "cut circumferential weld test specimens and pass prescribed tests", when := "after heat treatment", quote := "pass satisfactorily the following tests" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "n/1", some 37⟩, rules := [{ kind := .duty, who := "person", what := "cut and test weld tensile specimen per CGA Pamphlet C-3", quote := "prepared and tested in accordance with" },
-        { kind := .permission, who := "person", what := "test specimens from two additional cylinders or plates", cond := ["initial specimen fails"], quote := "specimens may be taken from two" },
-        { kind := .duty, who := "person", what := "reject entire lot", cond := ["either retested specimen fails"], quote := "entire lot represented must be rejected." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "n/2", some 38⟩, rules := [{ kind := .duty, who := "person", what := "cut and test root bend specimen per CGA Pamphlet C-3", quote := "Guided bend test. A root bend" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "n/3", some 39⟩, rules := [{ kind := .permission, who := "person", what := "use alternate guided-bend test per CGA Pamphlet C-3", quote := "alternate guided-bend test. This test" },
-        { kind := .duty, who := "person", what := "bend specimen until weld root elongation is at least 20 percent", exc := ["reduced for tensile strength over 50,000 psi"], amt := ">= 20%", refs := [⟨UsLaw.Cfr.T49.«s178.60», "m", some 35⟩], quote := "elongation at the outer surface, adjacent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "o", some 40⟩, rules := [{ kind := .permission, who := "person", what := "reheat treat rejected cylinders", quote := "Reheat treatment of rejected cylinders is" },
-        { kind := .duty, who := "person", what := "ensure reheat-treated cylinders pass all prescribed tests", quote := "cylinders must pass all prescribed tests" },
-        { kind := .permission, who := "person", what := "repair rejected cylinders by welding", quote := "Repair by welding is authorized." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "p/1", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "p/1/i", some 43⟩, rules := [{ kind := .prohibition, who := "person", what := "use porous material that disintegrates or sags when wet", quote := "porous material may not disintegrate or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "p/1/ii", some 44⟩, rules := [{ kind := .duty, who := "person", what := "ensure porous filling material is uniform and free of voids", quote := "filling material must be uniform in" },
-        { kind := .permission, who := "person", what := "drill well beneath valve filled with non-impairing material", quote := "well drilled into the filling material" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "p/1/iii", some 45⟩, rules := [{ kind := .permission, who := "person", what := "allow filling shrinkage within 0.5 percent or 1/8 inch", amt := "<= 0.5%, <= 0.125 inch", quote := "Overall shrinkage of the filling material" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "p/1/iv", some 46⟩, rules := [{ kind := .prohibition, who := "person", what := "allow clearance that impairs functions of filling material", quote := "clearance may not impair the functions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "p/1/v", some 47⟩, rules := [{ kind := .duty, who := "person", what := "ensure installed filling material meets CGA C-12", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "installed filling material must meet the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "p/1/vi", some 48⟩, rules := [{ kind := .prohibition, who := "person", what := "allow filling material porosity to exceed 80 percent", exc := ["tested per CGA Pamphlet C-12 up to 92 percent"], amt := "<= 80%", quote := "Porosity of filling material may not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "p/2", some 49⟩, rules := [{ kind := .duty, who := "person", what := "test random cylinder for porosity per lot of 200 or less", when := "porosity of each cylinder is not known", quote := "cylinder taken at random from a" },
-        { kind := .permission, who := "person", what := "test each cylinder individually in lot", cond := ["initial test cylinder fails"], quote := "each cylinder in the lot may" },
-        { kind := .effect, who := "cylinder", what := "deemed acceptable", cond := ["cylinder passes individual test"], quote := "cylinders that pass the test are" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "p/3", some 50⟩, rules := [{ kind := .permission, who := "person", what := "perform porosity test on sample block taken at random", cond := ["filling molded and dried before insertion"], quote := "porosity test may be made on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "p/4", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "p/4/i", some 52⟩, rules := [{ kind := .prohibition, who := "person", what := "exceed maximum solvent percentage in specified porosity table", cond := ["shell capacity over 20 pounds water capacity"], quote := "Having shell volumetric capacity above 20" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "p/4/ii", some 53⟩, rules := [{ kind := .prohibition, who := "person", what := "exceed maximum solvent percentage in specified porosity table", cond := ["shell capacity is 20 pounds or less water capacity"], quote := "Having volumetric capacity of 20 pounds" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "q", some 54⟩, rules := [{ kind := .definition, who := "tare weight", what := "combined weight of cylinder, filling, valve, solvent, without cap", quote := "tare weight is the combined weight" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "r", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "r/1", some 56⟩, rules := [{ kind := .duty, who := "inspector", what := "certify and verify chemical analyses of steel used", refs := [⟨UsLaw.Cfr.T49.«s178.35», "", none⟩], quote := "Certify chemical analyses of steel used" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "r/2", some 57⟩, rules := [{ kind := .duty, who := "inspector", what := "verify shell compliance, inspect inside, verify heat treatment and test", refs := [⟨UsLaw.Cfr.T49.«s178.35», "", none⟩], quote := "Verify compliance of cylinder shells with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "r/3", some 58⟩, rules := [{ kind := .duty, who := "inspector", what := "report alloying percentages and prepare steel shell manufacturing report", refs := [⟨UsLaw.Cfr.T49.«s178.35», "", none⟩], quote := "Report percentage of each specified alloying" },
-        { kind := .duty, who := "inspector", what := "furnish one copy to manufacturer and three to cylinder completer", quote := "Furnish one copy to manufacturer and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "r/4", some 59⟩, rules := [{ kind := .duty, who := "inspector", what := "determine porosity and tare weights and verify markings", refs := [⟨UsLaw.Cfr.T49.«s178.60», "b", some 1⟩], quote := "Determine porosity of filling and tare" },
-        { kind := .duty, who := "inspector", what := "furnish complete test reports to cylinder completer and purchaser", quote := "furnish complete test reports required by" },
-        { kind := .duty, who := "inspector", what := "retain test reports for 15 years from original test date", amt := "15 years", quote := "test reports must be retained by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "s/1", some 61⟩, rules := [{ kind := .duty, who := "person", what := "mark cylinder tare weight in pounds and ounces on cylinder", quote := "Tare weight of cylinder, in pounds" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "s/2", some 62⟩, rules := [{ kind := .duty, who := "person", what := "mark uncompleted cylinders for identification of each lot of 200", quote := "Cylinders, not completed, when delivered must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "s/3", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "s/3/i", some 64⟩, rules := [{ kind := .duty, who := "person", what := "stamp markings plainly and permanently on qualifying shoulders or heads", amt := ">= 0.087 inch", quote := "On shoulders and top heads not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "s/3/ii", some 65⟩, rules := [{ kind := .duty, who := "person", what := "stamp markings on permanently attached top parts", quote := "On neck, valve boss, valve" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.60», "s/3/iii", some 66⟩, rules := [{ kind := .duty, who := "person", what := "stamp markings on attached ferrous plate at least 1/16 inch thick", amt := ">= 0.0625 inch, >= 1100 °F", quote := "plate of ferrous material attached to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 61, some 62, some 63, some 64, some 65, some 66] }
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "a", some 0⟩, rules := [{ kind := .duty, who := "builder", what := "conform retrofit tank car to general and prescriptive or performance standards", refs := [⟨UsLaw.Cfr.T49.«s179.200», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.202-12», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.202-13», "", none⟩], quote := "Each tank retrofit under these specifications" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "b", some 1⟩, rules := [{ kind := .permission, who := "operator", what := "load tank car up to 286,000 pounds gross rail load", cond := ["approved by FRA Associate Administrator for Safety"], amt := "<= 286,000 pounds", refs := [⟨UsLaw.Cfr.T49.«s179.13», "", none⟩], quote := "A tank car may be loaded" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "c", some 2⟩, rules := [{ kind := .duty, who := "builder", what := "ensure formed tank shell and head wall thickness is at least 7/16-inch", amt := ">= 7/16 inch", quote := "The wall thickness after forming of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "d", some 3⟩, rules := [{ kind := .duty, who := "builder", what := "provide tank head puncture resistance system with full-height shields", amt := ">= 1/2 inch", refs := [⟨UsLaw.Cfr.T49.«s179.16», "c", some 5⟩], quote := "The DOT-117R specification tank car must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "e/1", some 5⟩, rules := [{ kind := .duty, who := "builder", what := "provide thermal protection system meeting § 179.18 and reclosing relief device", refs := [⟨UsLaw.Cfr.T49.«s173.31», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.18», "", none⟩], quote := "The DOT Specification 117R tank car" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "e/2", some 6⟩, rules := [{ kind := .duty, who := "builder", what := "equip non-jacketed modified car with >= 1/2-inch thermal blanket", amt := ">= 1/2 inch", refs := [⟨UsLaw.Cfr.T49.«s179.18», "c", some 6⟩], quote := "A non-jacketed tank car modified to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "f", some 7⟩, rules := [{ kind := .duty, who := "builder", what := "cover thermal protection system with weathertight jacket and protective coatings", amt := ">= 11 gauge", quote := "The entire thermal protection system must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "g", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "remove bottom outlet handle or provide protection safety systems", cond := ["tank car equipped with bottom outlet"], when := "prior to train movement", quote := "If the tank car is equipped" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "h", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "h/1/i", some 11⟩, rules := [{ kind := .duty, who := "builder", what := "size protective housing height to exceed tallest valve or fitting", quote := "The protective housing must have a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "h/1/ii", some 12⟩, rules := [{ kind := .prohibition, who := "builder", what := "reduce flow capacity of pressure relief device below required minimum", quote := "The protective housing or cover may" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "h/1/iii", some 13⟩, rules := [{ kind := .duty, who := "builder", what := "provide protective housing drainage equivalent to six 1-inch weep holes", quote := "The protective housing must provide a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "h/1/iv", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "h/1/iv/A", some 15⟩, rules := [{ kind := .duty, who := "builder", what := "limit housing tensile connection strength to <= 70 percent nozzle-to-tank strength", amt := "<= 70 percent", quote := "no greater than 70 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "h/1/iv/B", some 16⟩, rules := [{ kind := .duty, who := "builder", what := "limit housing tensile connection strength to <= 70 percent cover-plate-to-nozzle strength", amt := "<= 70 percent", quote := "no greater than 70 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "h/1/iv/C", some 17⟩, rules := [{ kind := .duty, who := "builder", what := "ensure housing tensile connection strength meets minimum percentage or bolt shear", amt := ">= 40 percent", quote := "no less than either 40 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-13», "h/2/ii", some 20⟩, rules := [{ kind := .duty, who := "builder", what := "limit height of external pressure relief device to <= 12 inches", amt := "<= 12 inches", quote := "may not exceed the tank car jacket by more than 12" },
+        { kind := .duty, who := "builder", what := "limit height of unused pressure relief device closure to <= 6 inches", amt := "<= 6 inches", quote := "may not exceed the tank car jacket by more than six" },
+        { kind := .permission, who := "builder", what := "equip tank car with alternative release-prevention system instead of housing", quote := "As an alternative to the protective" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 20] }
 
-noncomputable def c_s178_600 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.600»,
+noncomputable def c_s179_202_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.202-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.600», "", none⟩, rules := [{ kind := .purpose, who := "PHMSA", what := "prescribe testing requirements for subpart L performance-oriented packagings", quote := "prescribes certain testing requirements for performance-oriented" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-3», "", none⟩, rules := [{ kind := .permission, who := "operator", what := "load tank car up to 286,000 pounds gross rail load", cond := ["approved by FRA Associate Administrator for Safety"], amt := "<= 286,000 pounds", refs := [⟨UsLaw.Cfr.T49.«s179.13», "", none⟩], quote := "A tank car may be loaded" }] }],
     worded := [none] }
 
-noncomputable def c_s178_601 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.601»,
+noncomputable def c_s179_202_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.202-4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "a", some 0⟩, rules := [{ kind := .duty, who := "packaging manufacturer", what := "manufacture and assemble packagings to pass tests and conform", refs := [⟨UsLaw.Cfr.T49.«s173.24», "", none⟩], quote := "Each packaging must be manufactured and assembled" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "b", some 1⟩, rules := [{ kind := .duty, who := "packaging manufacturer", what := "assure each package is capable of passing prescribed tests", quote := "responsibility of the packaging manufacturer to assure" },
-        { kind := .duty, who := "person offering hazardous material", what := "perform package assembly function under rules", cond := ["performing package assembly function"], refs := [⟨UsLaw.Cfr.T49.«s173.22», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.2», "", none⟩], quote := "responsible for performing the function in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "c/1", some 3⟩, rules := [{ kind := .definition, who := "Design qualification testing", what := "performance of prescribed tests at start of production", refs := [⟨UsLaw.Cfr.T49.«s178.603», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.604», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.605», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.606», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.607», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.608», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.609», "", none⟩], quote := "Design qualification testing is the performance of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "c/2", some 4⟩, rules := [{ kind := .definition, who := "Periodic retesting", what := "performance of drop, leakproofness, hydrostatic, and stacking tests", refs := [⟨UsLaw.Cfr.T49.«s178.603», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.604», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.605», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.606», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.609», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.601», "e", some 14⟩], quote := "Periodic retesting is the performance of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "c/3", some 5⟩, rules := [{ kind := .definition, who := "Production testing", what := "performance of leakproofness test on single or composite liquid packaging", refs := [⟨UsLaw.Cfr.T49.«s178.604», "", none⟩], quote := "Production testing is the performance of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "c/4", some 6⟩, rules := [{ kind := .definition, who := "different packaging", what := "packaging differing in structural design, size, material, thickness, or construction", exc := ["c/4/i", "c/4/ii", "c/4/iii", "c/4/iv", "c/4/v", "c/4/vi"], quote := "A different packaging is one that differs" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "c/4/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "c/4/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "c/4/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "c/4/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "c/4/v", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "c/4/vi", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "d", some 13⟩, rules := [{ kind := .duty, who := "packaging manufacturer", what := "achieve successful design qualification test results at start of production", quote := "manufacturer shall achieve successful test results" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "e", some 14⟩, rules := [{ kind := .duty, who := "packaging manufacturer", what := "achieve successful periodic retest results at established intervals", quote := "packaging manufacturer must achieve successful test results" },
-        { kind := .duty, who := "packaging manufacturer", what := "conduct single or composite packaging periodic retests at least annually", amt := "12 months", quote := "periodic retests must be conducted at least once every 12 months" },
-        { kind := .duty, who := "packaging manufacturer", what := "conduct combination packaging periodic retests at least biennially", amt := "24 months", quote := "periodic retests must be conducted at least once every 24 months" },
-        { kind := .duty, who := "packaging manufacturer", what := "conduct infectious substances packaging periodic retests at least biennially", amt := "24 months", quote := "periodic retests must be conducted at least once every 24 months" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "f", some 15⟩, rules := [{ kind := .duty, who := "packaging manufacturer", what := "conduct qualification and periodic tests using specified random samples", quote := "manufacturer shall conduct the design qualification" },
-        { kind := .duty, who := "packaging manufacturer", what := "perform leakproofness test on each produced packaging when required", quote := "leakproofness test, when required, shall be performed" },
-        { kind := .duty, who := "reconditioner", what := "perform leakproofness test on each packaging prior to reuse", refs := [⟨UsLaw.Cfr.T49.«s173.28», "", none⟩], quote := "each packaging prior to reuse under § 173.28" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g", some 16⟩, rules := [{ kind := .permission, who := "person", what := "conduct selective testing of packagings differing only in minor respects", quote := "selective testing of packagings that differ only" },
-        { kind := .duty, who := "person", what := "comply with air transport requirements for air transport packagings", refs := [⟨UsLaw.Cfr.T49.«s173.27», "c/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s173.27», "c/2", some 8⟩], quote := "packagings must comply with § 173.27(c)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/1", some 17⟩, rules := [{ kind := .permission, who := "person", what := "vary inner packagings without further testing", cond := ["equivalent performance maintained", "g/1/i", "g/1/ii"], refs := [⟨UsLaw.Cfr.T49.«s178.601», "l", some 85⟩], quote := "Variations are permitted in inner packagings" },
-        { kind := .duty, who := "person certifying compliance", what := "document and retain methodology in writing", cond := ["package altered under Variation 1 after October 1, 2010"], refs := [⟨UsLaw.Cfr.T49.«s178.601», "l", some 85⟩], quote := "methodology used to determine that the inner packaging" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/1/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/1/i/A", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/1/i/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/1/i/C", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/1/i/D", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/1/i/E", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/1/i/F", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/1/ii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/2", some 26⟩, rules := [{ kind := .permission, who := "person", what := "assemble and transport inner packagings without testing in outer packaging", cond := ["g/2/i", "g/2/ii", "g/2/iii", "g/2/iv", "g/2/v", "g/2/vi", "g/2/vii"], quote := "may be assembled and transported without testing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/2/i", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/2/ii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/2/iii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/2/iv", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/2/v", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/2/vi", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/2/vii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/3", some 34⟩, rules := [{ kind := .permission, who := "person", what := "use packagings with up to 25 percent reduced external dimensions", cond := ["equivalent performance maintained", "wall thicknesses identical"], amt := "25%", quote := "produced with reductions in external dimensions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/4", some 35⟩, rules := [{ kind := .permission, who := "person", what := "vary outer packagings of tested combination packaging without further testing", cond := ["equivalent performance maintained", "g/4/i", "g/4/ii", "g/4/iii", "g/4/iv", "g/4/v"], quote := "Variations are permitted in outer packagings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/4/i", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/4/ii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/4/iii", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/4/iv", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/4/v", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/5", some 41⟩, rules := [{ kind := .permission, who := "person", what := "use single packagings differing only in closure device or gasketing", cond := ["equivalent performance maintained", "g/5/i", "g/5/ii"], quote := "may be used without further testing, provided" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/5/i", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/5/ii", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/6", some 44⟩, rules := [{ kind := .permission, who := "person", what := "vary inner and intermediate packagings for specified small arms ammunition", cond := ["g/6/i", "g/6/ii", "g/6/iii", "g/6/iv", "g/6/v"], quote := "Variations in inner and intermediate packagings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/6/i", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/6/ii", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/6/iii", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/6/iv", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/6/v", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/7", some 50⟩, rules := [{ kind := .effect, who := "packagings containing articles", what := "Variations 1, 2, and 4 apply analogously to articles", refs := [⟨UsLaw.Cfr.T49.«s178.601», "g/1", some 17⟩, ⟨UsLaw.Cfr.T49.«s178.601», "g/2", some 26⟩, ⟨UsLaw.Cfr.T49.«s178.601», "g/4", some 35⟩], quote := "provisions in Variations 1, 2, and 4" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/8", some 51⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "approve selective testing of packagings differing only in minor respects", refs := [⟨UsLaw.Cfr.T49.«s178.601», "g/1", some 17⟩, ⟨UsLaw.Cfr.T49.«s178.601», "g/2", some 26⟩, ⟨UsLaw.Cfr.T49.«s178.601», "g/3", some 34⟩, ⟨UsLaw.Cfr.T49.«s178.601», "g/4", some 35⟩, ⟨UsLaw.Cfr.T49.«s178.601», "g/5", some 41⟩, ⟨UsLaw.Cfr.T49.«s178.601», "g/6", some 44⟩, ⟨UsLaw.Cfr.T49.«s178.601», "g/7", some 50⟩], quote := "Associate Administrator may approve the selective testing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9", some 52⟩, rules := [{ kind := .effect, who := "steel drum with capacity over 12 L", what := "variations other than specified elements are minor non-different design types", exc := ["g/9/i", "g/9/ii", "g/9/iii", "g/9/iv", "g/9/v", "g/9/vi", "g/9/vii", "g/9/viii", "g/9/ix", "g/9/x", "g/9/xi", "g/9/xii", "g/9/xiii"], refs := [⟨UsLaw.Cfr.T49.«s178.601», "c", some 2⟩], quote := "variations in elements other than the following" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/i", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/ii", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/iii", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/iv", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/v", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/vi", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/vii", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/viii", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/ix", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/x", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/xi", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/xii", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/xiii", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/xiii/A", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/xiii/B", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/xiii/C", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/xiii/D", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "g/9/xiii/E", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "h", some 71⟩, rules := [{ kind := .permission, who := "person", what := "use packagings with different specifications or test methods if approved", cond := ["approved by Associate Administrator", "shown equally effective"], refs := [⟨UsLaw.Cfr.T49.«s178.504», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.523», "", none⟩], quote := "may be used if approved by the Associate Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "h/i", some 72⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "require demonstration of compliance through testing at any time", refs := [⟨UsLaw.Cfr.T49.«s178.601», "e", some 14⟩], quote := "Associate Administrator may at any time require" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "h/i/1", some 73⟩, rules := [{ kind := .duty, who := "packaging manufacturer", what := "conduct performance tests or have independent facility conduct tests", cond := ["required by Associate Administrator"], quote := "Conduct performance tests, or have tests conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "h/i/2", some 74⟩, rules := [{ kind := .duty, who := "packaging manufacturer", what := "supply sufficient packagings to Associate Administrator for testing", cond := ["required by Associate Administrator"], quote := "Supply packagings, in quantities sufficient to conduct" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "j", some 75⟩, rules := [{ kind := .duty, who := "packaging manufacturer", what := "design packaging so inner treatment or coating retains protective properties", cond := ["inner treatment or coating required for safety"], quote := "manufacturer shall design the packaging so that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "k", some 76⟩, rules := [{ kind := .duty, who := "person", what := "use one test sample for each test performed under subpart", exc := ["k/1", "k/2"], quote := "one test sample must be used for each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "k/1", some 77⟩, rules := [{ kind := .permission, who := "person", what := "perform qualification testing of stainless steel drums using three samples", cond := ["validity not affected", "tested under sequence in k/1/i"], amt := "3 samples", quote := "perform the design qualification testing of stainless" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "k/1/i", some 78⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "k/1/i/A", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "k/1/i/B", some 80⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "k/1/i/C", some 81⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "k/1/i/D", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "k/1/ii", some 83⟩, rules := [{ kind := .permission, who := "person", what := "use reduced sample size of one container for periodic retesting", amt := "1 container", quote := "reduced sample size of one container is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "k/2", some 84⟩, rules := [{ kind := .permission, who := "person", what := "perform several tests on one sample", cond := ["validity not affected", "approved by Associate Administrator"], quote := "several tests may be performed on one sample" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "l", some 85⟩, rules := [{ kind := .duty, who := "person performing test", what := "prepare test report following each qualification test and periodic retest", quote := "test report must be prepared" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "l/1", some 86⟩, rules := [{ kind := .duty, who := "person manufacturing packaging", what := "maintain test report as long as manufactured and two years thereafter", amt := "2 years", quote := "Person manufacturing the packaging As long as" },
-        { kind := .duty, who := "person performing design testing", what := "maintain single or composite packaging design test report for six years", amt := "6 years", quote := "maintained for a single or composite packaging for six years" },
-        { kind := .duty, who := "person performing design testing", what := "maintain combination or infectious packaging design test report for seven years", amt := "7 years", quote := "infectious substances for seven years after the test" },
-        { kind := .duty, who := "person performing periodic retesting", what := "maintain single or composite periodic test report for one year", amt := "1 year", quote := "maintained for a single or composite packaging for one year" },
-        { kind := .duty, who := "person performing periodic retesting", what := "maintain combination or infectious periodic test report for two years", amt := "2 years", quote := "infectious substances for two years after the test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "l/2", some 87⟩, rules := [{ kind := .duty, who := "person maintaining test report", what := "make test report available to packaging user or Department upon request", cond := ["requested", "includes l/2/i through l/2/x"], quote := "test report must be made available to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "l/2/i", some 88⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "l/2/ii", some 89⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "l/2/iii", some 90⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "l/2/iv", some 91⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "l/2/v", some 92⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "l/2/vi", some 93⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "l/2/vii", some 94⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "l/2/viii", some 95⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "l/2/ix", some 96⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.601», "l/2/x", some 97⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97] }
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-4», "", none⟩, rules := [{ kind := .duty, who := "builder", what := "ensure formed tank shell and head wall thickness meets minimum", amt := ">= 9/16 inch", refs := [⟨UsLaw.Cfr.T49.«s179.200-7», "b", some 1⟩], quote := "The wall thickness after the forming" }] }],
+    worded := [none] }
 
-noncomputable def c_s178_602 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.602»,
+noncomputable def c_s179_202_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.202-5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.602», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "close packagings and conduct tests as if prepared for transport", quote := "each packaging and package must be closed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.602», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "fill receptacles to 95% capacity for solids, 98% for liquids", refs := [⟨UsLaw.Cfr.T49.«s171.8», "", none⟩], quote := "must be filled to not less than" },
-        { kind := .duty, who := "tester", what := "fill bags containing solids to maximum mass", quote := "Bags containing solids shall be filled" },
-        { kind := .permission, who := "tester", what := "replace lading with non-hazardous material", exc := ["for chemical compatibility testing", "would invalidate test results"], quote := "may be replaced by a non-hazardous" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.602», "c", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "use replacement material with equal or higher specific gravity and similar properties", quote := "material used must be of the same" },
-        { kind := .permission, who := "tester", what := "use water for liquid drop test under specified conditions", refs := [⟨UsLaw.Cfr.T49.«s178.603», "e", some 5⟩], quote := "Water may also be used for the" },
-        { kind := .permission, who := "tester", what := "use additives to achieve total package mass without affecting results", quote := "permissible to use additives, such as bags" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.602», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.602», "d/1", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "condition paper or fiberboard packagings at 50% relative humidity, 23 °C", amt := "24 hours, 50% ±2%, 23 °C±2 °C", quote := "At 50 percent ±2 percent relative" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.602», "d/2", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "condition paper or fiberboard packagings at 65% relative humidity, 20 or 27 °C", amt := "24 hours, 65% ±2%, 20 °C±2 °C, 27 °C±2 °C", quote := "At 65 percent ±2 percent relative" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.602», "d/3", some 6⟩, rules := [{ kind := .duty, who := "tester", what := "condition paper or fiberboard packagings at ambient conditions for periodic intervals", amt := "24 hours", quote := "at ambient conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.602», "e", some 7⟩, rules := [{ kind := .duty, who := "tester", what := "close packaging as for actual shipment using proper techniques and torques", quote := "each packaging must be closed in preparation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.602», "f", some 8⟩, rules := [{ kind := .duty, who := "tester", what := "leave natural wood bung-type barrels filled with water before tests", amt := "24 hours", quote := "must be left filled with water for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-5», "", none⟩, rules := [{ kind := .duty, who := "builder", what := "provide tank head puncture resistance system with full-height shields", amt := ">= 1/2 inch", refs := [⟨UsLaw.Cfr.T49.«s179.16», "c", some 5⟩], quote := "The DOT-117 specification tank car must" }] }],
+    worded := [none] }
 
-noncomputable def c_s178_603 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.603»,
+noncomputable def c_s179_202_6 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.202-6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "conduct drop test for qualification and periodically as specified", refs := [⟨UsLaw.Cfr.T49.«s178.601», "e", some 14⟩], quote := "The drop test must be conducted for" },
-        { kind := .duty, who := "tester", what := "orient package center of gravity vertically over impact point for non-flat drops", quote := "center of gravity of the test packaging" },
-        { kind := .duty, who := "tester", what := "use orientation most likely to cause failure when multiple orientations possible", quote := "orientation most likely to result in failure" },
-        { kind := .duty, who := "tester", what := "perform drop test according to packaging sample numbers and orientations", quote := "number of drops required and the packages'" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "b", some 1⟩, rules := [{ kind := .permission, who := "tester", what := "test stainless steel, nickel, or monel packagings periodically with two samples", quote := "drop test may be conducted with two" },
-        { kind := .power, who := "Associate Administrator", what := "approve sample count exceptions for steel, aluminum, and other metal packagings", quote := "subject to the approval of the Associate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "c/1", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "test plastic packagings at minus 18 °C or lower", amt := "-18 °C", quote := "reduced to −18 °C (0 °F)" },
-        { kind := .duty, who := "tester", what := "keep test liquids in liquid state during cold drop testing", quote := "Test liquids must be kept in the" },
-        { kind := .effect, who := "tester", what := "water and anti-freeze solution with minimum 0.95 specific gravity is acceptable", amt := "0.95", quote := "are considered acceptable test liquids" },
-        { kind := .exemption, who := "tester", what := "packaging conditioned at minus 18 °C exempt from § 178.602(d) conditioning", refs := [⟨UsLaw.Cfr.T49.«s178.602», "d", some 3⟩], quote := "not required to be conditioned in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "d", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "use rigid, non-resilient, flat, horizontal surface target", quote := "target must be a rigid, non-resilient" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "e", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "e/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "e/1/i", some 7⟩, rules := [{ kind := .duty, who := "tester", what := "drop Packing Group I packages from at least 1.8 meters", amt := "1.8 m", quote := "Packing Group I: 1.8 m" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "e/1/ii", some 8⟩, rules := [{ kind := .duty, who := "tester", what := "drop Packing Group II packages from at least 1.2 meters", amt := "1.2 m", quote := "Packing Group II: 1.2 m" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "e/1/iii", some 9⟩, rules := [{ kind := .duty, who := "tester", what := "drop Packing Group III packages from at least 0.8 meters", amt := "0.8 m", quote := "Packing Group III: 0.8 m" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "e/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "e/2/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "e/2/i/A", some 12⟩, rules := [{ kind := .duty, who := "tester", what := "drop Packing Group I water-tested liquid packages from 1.8 meters", cond := ["specific gravity not exceeding 1.2"], amt := "1.8 m", quote := "Packing Group I: 1.8 m (5.9" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "e/2/i/B", some 13⟩, rules := [{ kind := .duty, who := "tester", what := "drop Packing Group II water-tested liquid packages from 1.2 meters", cond := ["specific gravity not exceeding 1.2"], amt := "1.2 m", quote := "Packing Group II: 1.2 m (3.9" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "e/2/i/C", some 14⟩, rules := [{ kind := .duty, who := "tester", what := "drop Packing Group III water-tested liquid packages from 0.8 meters", cond := ["specific gravity not exceeding 1.2"], amt := "0.8 m", quote := "Packing Group III: 0.8 m (2.6" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "e/2/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "e/2/ii/A", some 16⟩, rules := [{ kind := .duty, who := "tester", what := "calculate Packing Group I drop height as SG times 1.5 meters", cond := ["specific gravity exceeding 1.2"], amt := "SG * 1.5 m", quote := "Packing Group I: SG × 1.5" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "e/2/ii/B", some 17⟩, rules := [{ kind := .duty, who := "tester", what := "calculate Packing Group II drop height as SG times 1.0 meters", cond := ["specific gravity exceeding 1.2"], amt := "SG * 1.0 m", quote := "Packing Group II: SG × 1.0" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "e/2/ii/C", some 18⟩, rules := [{ kind := .duty, who := "tester", what := "calculate Packing Group III drop height as SG times 0.67 meters", cond := ["specific gravity exceeding 1.2"], amt := "SG * 0.67 m", quote := "Packing Group III: SG × 0.67" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "f", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "f/1", some 20⟩, rules := [{ kind := .effect, who := "package", what := "passes drop test if liquid packaging does not leak at pressure equilibrium", exc := ["inner packagings of combination packagings"], quote := "each packaging does not leak when equilibrium" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "f/2", some 21⟩, rules := [{ kind := .effect, who := "package", what := "passes drop test if removable head drum inner packaging retains entire contents", quote := "entire contents are retained by an inner" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "f/3", some 22⟩, rules := [{ kind := .effect, who := "package", what := "passes drop test if bag shows no damage likely to affect safety", quote := "neither the outermost ply nor an outer" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "f/4", some 23⟩, rules := [{ kind := .effect, who := "package", what := "passes drop test if composite/combination packaging undamaged and contents retained without leak", quote := "packaging or outer packaging of a composite" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "f/5", some 24⟩, rules := [{ kind := .effect, who := "package", what := "passes drop test if closure discharge is slight and ceases immediately", quote := "Any discharge from a closure is slight" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.603», "f/6", some 25⟩, rules := [{ kind := .prohibition, who := "packagings for Class 1", what := "rupturing to permit spillage of loose explosive substances or articles", quote := "No rupture is permitted in packagings" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-6», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-6», "a", some 0⟩, rules := [{ kind := .duty, who := "builder", what := "conform thermal protection system to § 179.18", refs := [⟨UsLaw.Cfr.T49.«s179.18», "", none⟩], quote := "Conform to § 179.18 of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-6», "b", some 1⟩, rules := [{ kind := .duty, who := "builder", what := "equip thermal protection blanket with at least 1/2-inch-thick material", amt := ">= 1/2 inch", refs := [⟨UsLaw.Cfr.T49.«s179.18», "c", some 6⟩], quote := "Be equipped with a thermal protection" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-6», "c", some 2⟩, rules := [{ kind := .duty, who := "builder", what := "include reclosing pressure relief device under § 173.31", refs := [⟨UsLaw.Cfr.T49.«s173.31», "", none⟩], quote := "Include a reclosing pressure relief device" }] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s178_604 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.604»,
+noncomputable def c_s179_202_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.202-7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.604», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "perform leakproofness test with compressed gas on liquid packagings", quote := "leakproofness test must be performed with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.604», "a/1", some 1⟩, rules := [{ kind := .permission, who := "tester", what := "test composite packaging inner receptacle without outer packaging", cond := ["test results are not affected"], quote := "inner receptacle of a composite packaging" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.604», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "inner packagings of combination packagings", what := "exempt from leakproofness test", quote := "test is not required for inner" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.604», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.604», "b/i", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "test and pass production packagings before first use in transportation", quote := "Before they are first used in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.604», "b/ii", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "test and pass three samples of each packaging type for design/periodic", refs := [⟨UsLaw.Cfr.T49.«s173.28», "", none⟩], quote := "Prior to reuse, when authorized for" },
-        { kind := .power, who := "Associate Administrator", what := "approve exceptions to sample numbers for leakproofness testing", quote := "subject to the approval of the Associate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.604», "c", some 6⟩, rules := [{ kind := .duty, who := "tester", what := "test with closures in place for qualification/periodic testing; seal vents", quote := "tested with closures in place" },
-        { kind := .permission, who := "tester", what := "omit closures and removable heads during production testing", quote := "need not have their closures in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.604», "d", some 7⟩, rules := [{ kind := .duty, who := "tester", what := "restrain packaging under water while applying internal air pressure", quote := "packaging must be restrained under water" },
-        { kind := .duty, who := "tester", what := "conduct non-production leakproofness test for at least five minutes", amt := "5 minutes", quote := "conducted, for other than production testing," },
-        { kind := .permission, who := "tester", what := "use equally effective alternative methods under appendix B", quote := "Other methods, at least equally effective," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.604», "e", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.604», "e/1", some 9⟩, rules := [{ kind := .duty, who := "tester", what := "apply not less than 30 kPa internal air gauge pressure for PG I", amt := "30 kPa", quote := "Packing Group I: Not less than" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.604», "e/2", some 10⟩, rules := [{ kind := .duty, who := "tester", what := "apply not less than 20 kPa internal air gauge pressure for PG II", amt := "20 kPa", quote := "Packing Group II: Not less than" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.604», "e/3", some 11⟩, rules := [{ kind := .duty, who := "tester", what := "apply not less than 20 kPa internal air gauge pressure for PG III", amt := "20 kPa", quote := "Packing Group III: Not less than" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.604», "f", some 12⟩, rules := [{ kind := .effect, who := "packaging", what := "passes leakproofness test if there is no air leakage", quote := "passes the test if there is" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-7», "", none⟩, rules := [{ kind := .duty, who := "builder", what := "cover thermal protection system with weathertight metal jacket", amt := ">= 11 gauge", quote := "The entire thermal protection system must" },
+        { kind := .duty, who := "builder", what := "apply protective coating to carbon steel tank and jacket surfaces", quote := "A protective coating must be applied" }] }],
+    worded := [none] }
 
-noncomputable def c_s178_605 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.605»,
+noncomputable def c_s179_202_8 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.202-8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.605», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "conduct hydrostatic pressure test on metal, plastic, and composite liquid packagings", refs := [⟨UsLaw.Cfr.T49.«s178.601», "e", some 14⟩], quote := "hydrostatic pressure test must be conducted" },
-        { kind := .exemption, who := "inner packagings of combination packagings", what := "exempt from hydrostatic pressure test", refs := [⟨UsLaw.Cfr.T49.«s173.27», "c", some 6⟩], quote := "test is not required for inner" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.605», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "test three samples per packaging, or one sample for stainless/monel/nickel periodic", amt := "3 samples", quote := "Three test samples are required for" },
-        { kind := .power, who := "Associate Administrator", what := "approve sample count exceptions for aluminum and steel hydrostatic testing", quote := "subject to the approval of the Associate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.605», "c", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "replace vented closures with non-vented closures or seal vents", quote := "vented closures must either be replaced" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.605», "d", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "subject non-plastic packagings to test pressure for 5 minutes", amt := "5 minutes", quote := "subjected to the test pressure for 5 minutes" },
-        { kind := .duty, who := "tester", what := "subject plastic packagings to test pressure for 30 minutes", amt := "30 minutes", refs := [⟨UsLaw.Cfr.T49.«s178.503», "a/5", some 10⟩], quote := "subjected to the test pressure for 30 minutes" },
-        { kind := .duty, who := "tester", what := "apply constant hydraulic pressure continuously and evenly to PG I packages", amt := "250 kPa", quote := "tested to a minimum test pressure of 250 kPa" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.605», "d/1", some 4⟩, rules := [{ kind := .effect, who := "test pressure", what := "not less than 1.5 times total gauge pressure at 55 °C", amt := "1.5 * total gauge pressure", refs := [⟨UsLaw.Cfr.T49.«s173.24a», "d", some 31⟩], quote := "Not less than the total gauge" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.605», "d/2", some 5⟩, rules := [{ kind := .effect, who := "test pressure", what := "not less than 1.75 times vapor pressure at 50 °C minus 100 kPa", amt := ">= 100 kPa", quote := "Not less than 1.75 times" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.605», "d/3", some 6⟩, rules := [{ kind := .effect, who := "test pressure", what := "not less than 1.5 times vapor pressure at 55 °C minus 100 kPa", amt := ">= 100 kPa", quote := "Not less than 1.5 times" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.605», "e", some 7⟩, rules := [{ kind := .effect, who := "package", what := "passes hydrostatic test if no liquid leaks from any test sample", quote := "passes the hydrostatic test if, for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-8», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "remove bottom outlet handle or provide protection safety systems", cond := ["tank car equipped with bottom outlet"], when := "prior to train movement", quote := "If the tank car is equipped" }] }],
+    worded := [none] }
 
-noncomputable def c_s178_606 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.606»,
+noncomputable def c_s179_202_9 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.202-9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.606», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "subject all packaging design types other than bags to stacking test", quote := "All packaging design types other than" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.606», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "test three samples, or one for periodic stainless, monel, or nickel", amt := "3 samples", quote := "Three test samples are required for" },
-        { kind := .power, who := "Associate Administrator", what := "approve sample count exceptions for aluminum and steel stacking tests", quote := "subject to the approval of the Associate" },
-        { kind := .permission, who := "tester", what := "stack test combination packagings without inner packagings", exc := ["this would invalidate test results"], refs := [⟨UsLaw.Cfr.T49.«s178.602», "a", some 0⟩], quote := "may be subjected to the stacking" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.606», "c", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "apply top force equal to stack weight for 24 hours", amt := "24 hours, 3.0 m", quote := "subjected to a force applied to" },
-        { kind := .duty, who := "tester", what := "test plastic drums, jerricans, and composite 6HH for 28 days", amt := "28 days, >= 40 °C", quote := "period of 28 days at a" },
-        { kind := .power, who := "Associate Administrator", what := "approve alternative stacking test methods yielding equivalent results", quote := "approved by the Associate Administrator" },
-        { kind := .duty, who := "tester", what := "assess guided load stability by placing two filled packages on sample", amt := "1 hour", quote := "stacking stability must be assessed after" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.606», "c/i", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "perform periodic retesting under § 178.606(c)(1)", refs := [⟨UsLaw.Cfr.T49.«s178.606», "c", some 2⟩], quote := "Section 178.606(c)(1) of this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.606», "c/ii", some 4⟩, rules := [{ kind := .permission, who := "tester", what := "conduct periodic retesting using dynamic compression testing machine", quote := "tested using a dynamic compression testing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.606», "d", some 5⟩, rules := [{ kind := .effect, who := "package", what := "passes stacking test if no leakage, harmful deterioration, or excessive deflection occurs", amt := "<= 1 inch", quote := "No test sample may leak" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s179.202-9», "", none⟩, rules := [{ kind := .duty, who := "builder", what := "equip tank car tank with conforming top fittings protection", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "The tank car tank must be" }] }],
+    worded := [none] }
+
+noncomputable def c_s179_22 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.22», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.22», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car owner", what := "mark each tank car according to appendix C of AAR Specifications", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "marked according to the requirements in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.22», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car owner", what := "substitute letter S for letter A in specification marking", cond := ["tank car requires tank-head puncture-resistance system"], quote := "letter “S” substituted for the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.22», "c", some 2⟩, rules := [{ kind := .duty, who := "tank car owner", what := "substitute letter J for letter A or S in specification marking", cond := ["tank car requires puncture resistance, thermal protection, and metal jacket"], quote := "letter “J” substituted for the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.22», "d", some 3⟩, rules := [{ kind := .duty, who := "tank car owner", what := "substitute letter T for letter A or S in specification marking", cond := ["tank car requires puncture resistance, thermal protection, and no metal jacket"], quote := "letter “T” substituted for the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.22», "e", some 4⟩, rules := [{ kind := .duty, who := "tank car owner", what := "re-mark car with W and delimiter H at next qualification", cond := ["built after March 16, 2009 and before December 28, 2020", "marked I"], refs := [⟨UsLaw.Cfr.T49.«s173.244», "a/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s173.244», "a/3", some 6⟩, ⟨UsLaw.Cfr.T49.«s173.314», "c", some 7⟩, ⟨UsLaw.Cfr.T49.«s173.314», "d", some 8⟩], quote := "shall be re-marked with the letter" },
+        { kind := .duty, who := "tank car manufacturer", what := "mark new tank car with letter W following test pressure with delimiter H", cond := ["manufactured after December 28, 2020"], when := "after December 28, 2020", quote := "manufactured after December 28, 2020 shall" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s179_220_10 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-10», "a", some 0⟩, rules := [{ kind := .duty, who := "builder", what := "fusion weld all joints under AAR Specifications for Tank Cars, appendix W", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "All joints must be fusion welded" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-10», "b", some 1⟩, rules := [{ kind := .exemption, who := "builder", what := "radioscopy of outer shell is not required", quote := "Radioscopy of the outer shell is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-10», "c", some 2⟩, rules := [{ kind := .prohibition, who := "builder", what := "weld on or to ductile iron or malleable iron fittings", quote := "Welding is not permitted on or" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s179_220_11 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-11», "a", some 0⟩, rules := [{ kind := .exemption, who := "inner container", what := "exempt from postweld heat treatment requirement", quote := "is not a specification requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-11», "b", some 1⟩, rules := [{ kind := .duty, who := "outer shell cylindrical portions", what := "comply with AAR Specifications appendix W", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "must comply with AAR Specifications" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-11», "c", some 2⟩, rules := [{ kind := .duty, who := "cold formed heads", what := "be heat treated before welding to shell", cond := ["postweld heat treatment not practicable"], quote := "must be heat treated before" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s179_220_13 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-13», "a", some 0⟩, rules := [{ kind := .duty, who := "inner container manway nozzle", what := "be of approved design with specified dimensions", quote := "must be of approved design" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-13», "b", some 1⟩, rules := [{ kind := .duty, who := "manway covers", what := "be approved and prevent removal under pressure", quote := "Manway covers must be of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-13», "c", some 2⟩, rules := [{ kind := .duty, who := "person installing manway covers", what := "make joints tight against leakage using gaskets", quote := "must be made tight against" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-13», "d", some 3⟩, rules := [{ kind := .duty, who := "manway covers", what := "be metal complying with specified section", refs := [⟨UsLaw.Cfr.T49.«s179.220-7», "g", some 6⟩], quote := "complying with subsection § 179.220-7(g)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-13», "e", some 4⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "provide seal between inner nozzle and outer shell", quote := "seal must be provided between" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s179_220_14 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-14», "", none⟩, rules := [{ kind := .duty, who := "inner container and outer shell", what := "reinforce openings per AAR Specifications appendix E", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "must be reinforced in compliance" }] }],
+    worded := [none] }
+
+noncomputable def c_s179_220_15 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-15», "a", some 0⟩, rules := [{ kind := .duty, who := "inner container support system", what := "support inner container under specified acceleration forces", quote := "must be supported within the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-15», "b", some 1⟩, rules := [{ kind := .permission, who := "tank car designer", what := "reduce longitudinal acceleration to 3G using cushioning", cond := ["cushioning device limits body forces"], amt := "3G, 400,000 pounds, 10 mph", quote := "acceleration may be reduced to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_220_16 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-16», "", none⟩, rules := [{ kind := .duty, who := "inner container shell", what := "provide expansion capacity prescribed in § 179.221-1", refs := [⟨UsLaw.Cfr.T49.«s179.221-1», "", none⟩], quote := "Expansion capacity must be provided" }] }],
+    worded := [none] }
+
+noncomputable def c_s179_220_17 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-17», "a", some 0⟩, rules := [{ kind := .duty, who := "tank fixtures", what := "be approved design, tightly closed, and anchored", quote := "must be of approved design" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-17», "b", some 1⟩, rules := [{ kind := .duty, who := "commodity loading and unloading devices", what := "be provided with protective housing", exc := ["plug or ball-type without handles used"], quote := "shall be provided with a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-17», "c", some 2⟩, rules := [{ kind := .permission, who := "inner container", what := "be equipped with approved vacuum relief valve", quote := "may be equipped with a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-17», "d", some 3⟩, rules := [{ kind := .duty, who := "inner container", what := "provide outage scale visible through manway opening", cond := ["gauging device required in § 179.221-1"], refs := [⟨UsLaw.Cfr.T49.«s179.221-1», "", none⟩], quote := "outage scale visible through the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-17», "e", some 4⟩, rules := [{ kind := .permission, who := "tank shell bottom", what := "be equipped with sump or siphon bowl", quote := "may be equipped with a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-17», "f", some 5⟩, rules := [{ kind := .duty, who := "protective housing", what := "be approved material with walls at least 0.119 inch", amt := "0.119 inch", quote := "must be of approved material" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s178_607 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.607»,
+noncomputable def c_s179_220_18 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-18»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.607», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "test one barrel sample for each different packaging", amt := "1 barrel", quote := "One barrel is required for each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.607», "b", some 1⟩, rules := [{ kind := .procedure, who := "tester", what := "remove hoops above bilge of empty barrel at least two days old", amt := ">= 2 days", quote := "Remove all hoops above the bilge" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.607», "c", some 2⟩, rules := [{ kind := .effect, who := "packaging", what := "passes cooperage test if upper barrel cross-section diameter increases at most 10%", amt := "<= 10%", quote := "diameter of the cross-section of the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s178_608 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.608»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.608», "a", some 0⟩, rules := [{ kind := .duty, who := "packaging", what := "withstand vibration test procedure without rupture or leakage", quote := "capable of withstanding, without rupture or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.608», "b", some 1⟩, rules := [{ kind := .procedure, who := "tester", what := "fill, close, and vibrate three random samples for one hour", amt := "3 samples, 1 hour, 1 inch", quote := "Three sample packagings, selected at random" },
-        { kind := .power, who := "Associate Administrator", what := "approve alternative vibration test methods at least equally effective", quote := "approved by the Associate Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.608», "c", some 2⟩, rules := [{ kind := .effect, who := "packaging", what := "passes vibration test if no rupture, leakage, or harmful deterioration occurs", quote := "passes the vibration test if there" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s178_609 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.609»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "prepare packaging samples and subject them to specified tests", refs := [⟨UsLaw.Cfr.T49.«s178.609», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s178.609», "e", some 16⟩, ⟨UsLaw.Cfr.T49.«s178.609», "f", some 17⟩, ⟨UsLaw.Cfr.T49.«s178.609», "g", some 18⟩, ⟨UsLaw.Cfr.T49.«s178.609», "h", some 19⟩, ⟨UsLaw.Cfr.T49.«s178.609», "i", some 23⟩], quote := "Samples of each packaging must be prepared" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "prepare packaging samples as for transport replacing substance with water", quote := "Samples of each packaging must be prepared" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "c", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "subject packagings prepared for transport to tests in Table I", refs := [⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s178.609», "h", some 19⟩], quote := "Packagings prepared as for transport must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "subject samples to free-fall drops onto rigid surface from 9m", amt := "9 m", refs := [⟨UsLaw.Cfr.T49.«s178.609», "d/1", some 4⟩, ⟨UsLaw.Cfr.T49.«s178.609», "d/2", some 10⟩, ⟨UsLaw.Cfr.T49.«s178.609», "d/3", some 14⟩, ⟨UsLaw.Cfr.T49.«s178.609», "d/4", some 15⟩], quote := "Samples must be subjected to free-fall drops" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "drop box sample flat on the base", cond := ["sample is box shape"], refs := [⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩], quote := "Flat on the base;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "tester", what := "drop box sample flat on the top", cond := ["sample is box shape"], refs := [⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩], quote := "Flat on the top;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "d/1/iii", some 7⟩, rules := [{ kind := .duty, who := "tester", what := "drop box sample flat on the longest side", cond := ["sample is box shape"], refs := [⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩], quote := "Flat on the longest side;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "d/1/iv", some 8⟩, rules := [{ kind := .duty, who := "tester", what := "drop box sample flat on the shortest side", cond := ["sample is box shape"], refs := [⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩], quote := "Flat on the shortest side; and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "d/1/v", some 9⟩, rules := [{ kind := .duty, who := "tester", what := "drop box sample on a corner", cond := ["sample is box shape"], refs := [⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩], quote := "On a corner." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "d/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "d/2/i", some 11⟩, rules := [{ kind := .duty, who := "tester", what := "drop drum or jerrican sample diagonally on top edge", cond := ["sample is drum or jerrican"], refs := [⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩], quote := "Diagonally on the top edge, with the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "d/2/ii", some 12⟩, rules := [{ kind := .duty, who := "tester", what := "drop drum or jerrican sample diagonally on base edge", cond := ["sample is drum or jerrican"], refs := [⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩], quote := "Diagonally on the base edge; and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "d/2/iii", some 13⟩, rules := [{ kind := .duty, who := "tester", what := "drop drum or jerrican sample flat on body or side", cond := ["sample is drum or jerrican"], refs := [⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩], quote := "Flat on the body or side." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "d/3", some 14⟩, rules := [{ kind := .other, who := "tester", what := "sample need not impact in released orientation due to aerodynamic reasons", quote := "it is accepted that for aerodynamic reasons" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "d/4", some 15⟩, rules := [{ kind := .duty, who := "tester", what := "ensure no leakage from primary receptacle protected by absorbent material", refs := [⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩], quote := "there must be no leakage from the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "e", some 16⟩, rules := [{ kind := .duty, who := "tester", what := "subject samples to water spray and then drop test", refs := [⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩], quote := "The samples must be subjected to a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "f", some 17⟩, rules := [{ kind := .duty, who := "tester", what := "condition sample at −18 °C or less before drop test", amt := "-18 °C", refs := [⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩], quote := "The sample must be conditioned in an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "g", some 18⟩, rules := [{ kind := .duty, who := "tester", what := "perform additional drop test after dry ice dissipates", cond := ["packaging intended to contain dry ice"], refs := [⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s178.609», "e", some 16⟩, ⟨UsLaw.Cfr.T49.«s178.609», "f", some 17⟩, ⟨UsLaw.Cfr.T49.«s178.609», "d/1", some 4⟩, ⟨UsLaw.Cfr.T49.«s178.609», "d/2", some 10⟩], quote := "Where packaging is intended to contain dry" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "h", some 19⟩, rules := [{ kind := .duty, who := "tester", what := "test packagings based on gross mass of 7 kg", amt := "7 kg", refs := [⟨UsLaw.Cfr.T49.«s178.609», "h/1", some 20⟩, ⟨UsLaw.Cfr.T49.«s178.609», "h/2", some 21⟩], quote := "Packagings with a gross mass of 7" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "h/1", some 20⟩, rules := [{ kind := .duty, who := "tester", what := "drop steel rod vertically onto samples from 1 m height", amt := "1 m, 7 kg, 38 mm", quote := "Samples must be placed on a level," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "h/2", some 21⟩, rules := [{ kind := .duty, who := "tester", what := "drop packaging samples onto vertical steel rod from 1 m height", amt := "1 m, 38 mm, 200 mm", quote := "Samples must be dropped onto the end" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "h/2/i", some 22⟩, rules := [{ kind := .permission, who := "shipper", what := "vary primary receptacles within secondary packaging without additional testing", refs := [⟨UsLaw.Cfr.T49.«s178.609», "i", some 23⟩, ⟨UsLaw.Cfr.T49.«s178.609», "ii", some 24⟩], quote := "Variations in the primary receptacles placed within" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "i", some 23⟩, rules := [{ kind := .duty, who := "shipper", what := "use primary receptacles of similar design to tested receptacle", cond := ["variation 1 used"], refs := [⟨UsLaw.Cfr.T49.«s178.609», "h/2/i", some 22⟩], quote := "The primary receptacles are of similar design" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "ii", some 24⟩, rules := [{ kind := .duty, who := "shipper", what := "meet material, opening, cushioning, and orientation conditions for variations", refs := [⟨UsLaw.Cfr.T49.«s178.609», "h/2/i", some 22⟩, ⟨UsLaw.Cfr.T49.«s178.609», "ii/i", some 25⟩, ⟨UsLaw.Cfr.T49.«s178.609», "ii/ii", some 26⟩, ⟨UsLaw.Cfr.T49.«s178.609», "ii/iii", some 27⟩, ⟨UsLaw.Cfr.T49.«s178.609», "ii/iv", some 28⟩, ⟨UsLaw.Cfr.T49.«s178.609», "ii/v", some 29⟩, ⟨UsLaw.Cfr.T49.«s178.609», "ii/vi", some 30⟩, ⟨UsLaw.Cfr.T49.«s178.609», "ii/vii", some 31⟩], quote := "The material of construction of the primary" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "ii/i", some 25⟩, rules := [{ kind := .duty, who := "shipper", what := "successfully test secondary and outer packaging with fragile inner receptacles", refs := [⟨UsLaw.Cfr.T49.«s178.609», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s178.609», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s178.609», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s178.609», "e", some 16⟩, ⟨UsLaw.Cfr.T49.«s178.609», "f", some 17⟩, ⟨UsLaw.Cfr.T49.«s178.609», "g", some 18⟩, ⟨UsLaw.Cfr.T49.«s178.609», "h", some 19⟩], quote := "The secondary and outer packaging combination must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "ii/ii", some 26⟩, rules := [{ kind := .prohibition, who := "shipper", what := "exceed one-half gross weight of inner receptacles tested", refs := [⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩], quote := "The total combined gross weight of inner" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "ii/iii", some 27⟩, rules := [{ kind := .duty, who := "shipper", what := "maintain required thickness of cushioning material", refs := [⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩], quote := "The thickness of cushioning material between inner" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "ii/iv", some 28⟩, rules := [{ kind := .duty, who := "shipper", what := "ensure outer packaging passes empty stacking test in § 178.606", refs := [⟨UsLaw.Cfr.T49.«s178.606», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.609», "d", some 3⟩], quote := "The outer packaging must pass the stacking" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "ii/v", some 29⟩, rules := [{ kind := .duty, who := "shipper", what := "provide adequate absorbent material to absorb all liquid contents", cond := ["inner receptacles contain liquids"], quote := "For inner receptacles containing liquids, an adequate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "ii/vi", some 30⟩, rules := [{ kind := .duty, who := "shipper", what := "provide secondary containment means if outer packaging is not leakproof", quote := "If the outer packaging is intended to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.609», "ii/vii", some 31⟩, rules := [{ kind := .duty, who := "shipper", what := "follow marking required in § 178.503(f) with letter U", refs := [⟨UsLaw.Cfr.T49.«s178.503», "f", some 42⟩], quote := "the marking required in § 178.503(f) of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s178_61 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "a", some 0⟩, rules := [{ kind := .definition, who := "DOT 4BW cylinder", what := "spherical or cylindrical design, water capacity 1,000 pounds or less, 225-500 psig", quote := "A DOT 4BW cylinder has" },
-        { kind := .prohibition, who := "any person", what := "make closures by the spinning process", quote := "Closures made by the spinning" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "a/1", some 1⟩, rules := [{ kind := .permission, who := "any person", what := "use only one circumferentially electric-arc welded seam in spherical designs", quote := "Spherical designs are permitted to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "a/2", some 2⟩, rules := [{ kind := .duty, who := "any person", what := "construct cylindrical designs with circumferentially welded electric-arc construction", quote := "Cylindrical designs must be of" },
-        { kind := .permission, who := "any person", what := "include longitudinally electric-arc welded seams on cylindrical designs", quote := "longitudinally electric-arc welded seams are" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "b/1", some 4⟩, rules := [{ kind := .duty, who := "any person", what := "use steel specified in table 1 of appendix A to this part", quote := "steel used in the construction" },
-        { kind := .duty, who := "cylinder manufacturer", what := "maintain a record of intentionally added alloying elements", quote := "cylinder manufacturer must maintain a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "b/2", some 5⟩, rules := [{ kind := .duty, who := "any person", what := "use head material meeting (b)(1) or specified uniform carbon steel", refs := [⟨UsLaw.Cfr.T49.«s178.61», "b/1", some 4⟩], quote := "Material for heads must meet" },
-        { kind := .prohibition, who := "any person", what := "exceed carbon 0.25, manganese 0.60, phosphorus 0.045, or sulfur 0.050 percent", quote := "Content percent may not exceed" },
-        { kind := .duty, who := "any person", what := "form heads hemispherical or ellipsoidal with maximum ratio 2:1", quote := "Heads must be hemispherical or" },
-        { kind := .duty, who := "any person", what := "determine head thickness using 24,000 psi wall stress in (f)(2) formula", cond := ["low carbon steel is used"], refs := [⟨UsLaw.Cfr.T49.«s178.61», "f/2", some 21⟩], quote := "thickness of such heads must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "c", some 6⟩, rules := [{ kind := .duty, who := "any person", what := "identify pressure-retaining materials without compromising cylinder integrity", quote := "Pressure-retaining materials must be identified" },
-        { kind := .duty, who := "any person", what := "mark plates and billets for hotdrawn cylinders with heat number", quote := "Plates and billets for hotdrawn" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "d", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "d/1", some 8⟩, rules := [{ kind := .prohibition, who := "any person", what := "permit defects likely to weaken the finished cylinder appreciably", quote := "No defect is permitted that" },
-        { kind := .duty, who := "any person", what := "provide a reasonably smooth and uniform surface", quote := "A reasonably smooth and uniform" },
-        { kind := .duty, who := "any person", what := "protect exposed bottom welds with footrings", cond := ["cylinder is over 18 inches long"], quote := "Exposed bottom welds on cylinders" },
-        { kind := .duty, who := "any person", what := "maintain head thickness at least 90 percent of sidewall requirement", quote := "Minimum thickness of heads may" },
-        { kind := .duty, who := "any person", what := "make heads concave to pressure", quote := "Heads must be concave to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "d/2", some 9⟩, rules := [{ kind := .duty, who := "any person", what := "make circumferential seams by electric-arc welding", quote := "Circumferential seams must be by" },
-        { kind := .duty, who := "any person", what := "make joints butt with joggle butt or lap joint", quote := "Joints must be butt with" },
-        { kind := .duty, who := "any person", what := "maintain joint overlap at least four times nominal sheet thickness", quote := "Joints must have a minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "d/3", some 10⟩, rules := [{ kind := .duty, who := "any person", what := "make longitudinal electric-arc seams of butt welded type", quote := "Longitudinal electric-arc welded seams" },
-        { kind := .duty, who := "any person", what := "weld by machine process including automatic feed and welding guidance mechanisms", quote := "Welds must be made by" },
-        { kind := .duty, who := "any person", what := "ensure complete joint penetration free from undercuts, overlaps, or ridges", quote := "Longitudinal seams must have complete" },
-        { kind := .prohibition, who := "any person", what := "exceed misalignment of 1/6 sheet thickness or 1/32 inch", quote := "Misalignment of mating butt edges" },
-        { kind := .duty, who := "any person", what := "tightly butt all joints with nominal sheet thickness up to 1/8 inch", quote := "All joints with nominal sheet" },
-        { kind := .duty, who := "any person", what := "gap joint by lesser of one-half thickness or 1/32 inch", cond := ["nominal sheet thickness is greater than 1/8 inch"], quote := "the joint must be gapped" },
-        { kind := .duty, who := "any person", what := "satisfy joint design, preparation, and fit-up requirements of paragraph (d)", refs := [⟨UsLaw.Cfr.T49.«s178.61», "d", some 7⟩], quote := "Joint design, preparation, and fit-up" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "d/4", some 11⟩, rules := [{ kind := .duty, who := "any person", what := "qualify welding procedures and operators under CGA C-3", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Welding procedures and operators must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "d/5/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "d/5/ii", some 14⟩, rules := [{ kind := .duty, who := "any person", what := "perform radioscopy or radiography in conformance with CGA C-3", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Radioscopy or radiography must be" },
-        { kind := .effect, who := "joint efficiency", what := "1.0 when each longitudinal seam is examined completely", amt := "1.0", quote := "Maximum joint efficiency will be 1.0" },
-        { kind := .effect, who := "joint efficiency", what := "0.90 when one cylinder per 50 consecutively welded is spot examined", amt := "0.90", quote := "Maximum joint efficiency will be 0.90" },
-        { kind := .duty, who := "any person", what := "spot examine one of first five cylinders after shutdown exceeding 4 hours", quote := "one out of the first" },
-        { kind := .duty, who := "any person", what := "make spot radiographs of finished cylinder covering specified weld areas", when := "spot radiographs are required", quote := "Spot radiographs, when required, must" },
-        { kind := .effect, who := "joint efficiency", what := "0.75 without radiography or radioscopy", amt := "0.75", quote := "Maximum joint efficiency of 0.75" },
-        { kind := .exemption, who := "any person", what := "retain permanent film records", cond := ["fluoroscopic examination is used"], quote := "permanent film records need not" },
-        { kind := .exemption, who := "any person", what := "examine circumferential welds", exc := ["as part of spot examination"], quote := "Circumferential welds need not be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "e", some 15⟩, rules := [{ kind := .permission, who := "any person", what := "weld specified attachments to tops and bottoms of cylinders", cond := ["attachments and container contact portion are weldable steel under 0.25% carbon"], quote := "The attachment to the tops" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "f/1", some 17⟩, rules := [{ kind := .duty, who := "any person", what := "maintain wall thickness at least 0.078 inch", cond := ["outside diameter is over 6 inches"], amt := "0.078 inch", quote := "minimum wall thickness must be 0.078" },
-        { kind := .duty, who := "any person", what := "maintain wall stress at or below the least of (f)(1)(i)-(iii)", refs := [⟨UsLaw.Cfr.T49.«s178.61», "f/1/i", some 18⟩, ⟨UsLaw.Cfr.T49.«s178.61», "f/1/ii", some 19⟩, ⟨UsLaw.Cfr.T49.«s178.61», "f/1/iii", some 20⟩, ⟨UsLaw.Cfr.T49.«s178.61», "f/2", some 21⟩], quote := "minimum wall thickness must be such" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "f/1/i", some 18⟩, rules := [{ kind := .other, who := "wall stress limit", what := "the value referenced in paragraph (b) for the material", refs := [⟨UsLaw.Cfr.T49.«s178.61», "b/1", some 4⟩, ⟨UsLaw.Cfr.T49.«s178.61», "b/2", some 5⟩], quote := "value referenced in paragraph (b)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "f/1/ii", some 19⟩, rules := [{ kind := .other, who := "wall stress limit", what := "one-half of the minimum tensile strength determined under paragraph (j)", refs := [⟨UsLaw.Cfr.T49.«s178.61», "j", some 45⟩], quote := "One-half of the minimum tensile" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "f/1/iii", some 20⟩, rules := [{ kind := .other, who := "wall stress limit", what := "35,000 psig", amt := "35000 psig", quote := "35,000 psig." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "f/2", some 21⟩, rules := [{ kind := .effect, who := "stress", what := "S = [2P(1.3D^2 + 0.4d^2)]/[E(D^2 - d^2)]", refs := [⟨UsLaw.Cfr.T49.«s178.61», "d/5/ii", some 14⟩], quote := "Stress must be calculated by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "f/3", some 22⟩, rules := [{ kind := .prohibition, who := "any person", what := "exceed 4:1 ratio of tangential length to outside diameter", cond := ["wall thickness is less than 0.100 inch"], quote := "ratio of tangential length to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "g", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "g/1", some 24⟩, rules := [{ kind := .duty, who := "any person", what := "uniformly and properly heat treat cylinder prior to test under appendix A", refs := [⟨UsLaw.Cfr.T49.«s178.61», "m/2", some 67⟩], quote := "Each cylinder must be uniformly" },
-        { kind := .duty, who := "any person", what := "heat treat after all forming and welding operations", exc := ["brazed joints used, may precede, accompany, or follow brazing"], quote := "Heat treatment must be accomplished" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "g/2", some 25⟩, rules := [{ kind := .exemption, who := "any person", what := "heat treat after welding weldable low-carbon parts to treated attachments", cond := ["subsequent welding does not exceed 400 degrees Fahrenheit"], quote := "Heat treatment is not required" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "h", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "h/1", some 27⟩, rules := [{ kind := .duty, who := "any person", what := "place all openings in heads or bases", quote := "All openings must be in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "h/2", some 28⟩, rules := [{ kind := .duty, who := "any person", what := "provide opening in spherical cylinder with fusion-welded weldable steel fitting", quote := "Each opening in a spherical-type" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "h/3", some 29⟩, rules := [{ kind := .duty, who := "any person", what := "provide opening in cylindrical cylinder with welded fitting, boss, or pad", quote := "Each opening in a cylindrical-type" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "h/4", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "h/4/i", some 31⟩, rules := [{ kind := .duty, who := "any person", what := "make threads clean cut, even, without checks, and tapped to gauge", quote := "Threads must be clean cut," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "h/4/ii", some 32⟩, rules := [{ kind := .duty, who := "any person", what := "provide taper threads of length not less than American Standard Taper", quote := "Taper threads must be of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "h/4/iii", some 33⟩, rules := [{ kind := .duty, who := "any person", what := "provide straight threads with tight fit and shear strength 10x test pressure", quote := "Straight threads, having at least" },
-        { kind := .duty, who := "any person", what := "provide gaskets adequate to prevent leakage", quote := "Gaskets, adequate to prevent leakage," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "h/4/iv", some 34⟩, rules := [{ kind := .permission, who := "any person", what := "braze brass fitting to steel boss or flange", cond := ["cylinders used as component parts of handheld fire extinguishers"], quote := "A brass fitting may be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "i", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "i/1/i", some 37⟩, rules := [{ kind := .duty, who := "any person", what := "test at least one random cylinder per lot of 200 by CGA C-1", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "At least one (1) cylinder" },
-        { kind := .duty, who := "any person", what := "calibrate testing equipment and maintain accuracy within CGA C-1 parameters", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "testing equipment must be calibrated" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "i/1/ii", some 38⟩, rules := [{ kind := .duty, who := "any person", what := "test each selected cylinder to at least two times service pressure", quote := "Each selected cylinder must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "i/1/iii", some 39⟩, rules := [{ kind := .duty, who := "any person", what := "maintain test pressure at least 30 seconds and to ensure expansion", quote := "minimum test pressure must be" },
-        { kind := .prohibition, who := "any person", what := "apply internal pressure exceeding 90 percent of test pressure before test", quote := "Any internal pressure applied after" },
-        { kind := .permission, who := "any person", what := "repeat test under CGA C-1 section 5.7.2", cond := ["test pressure cannot be maintained due to apparatus failure or operator error"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "test may be repeated in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "i/1/iv", some 40⟩, rules := [{ kind := .prohibition, who := "any person", what := "exceed permanent volumetric expansion of 10 percent of total expansion", quote := "Permanent volumetric expansion may not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "i/2/i", some 42⟩, rules := [{ kind := .duty, who := "any person", what := "test remaining lot cylinders by proof pressure, water-jacket, or direct expansion", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "remaining cylinders in each lot" },
-        { kind := .duty, who := "any person", what := "maintain minimum test pressure for timeframe and calibrate per CGA C-1", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "minimum test pressure must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "i/2/ii", some 43⟩, rules := [{ kind := .duty, who := "any person", what := "test each cylinder to at least twice service pressure without defect", quote := "Each cylinder must be tested" },
-        { kind := .permission, who := "any person", what := "repeat test under CGA C-1 5.7.2 or 7.1.2", cond := ["test pressure cannot be maintained due to apparatus failure or operator error"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "test may be repeated in" },
-        { kind := .exemption, who := "any person", what := "determine expansion properties", quote := "Determination of expansion properties is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "i/3", some 44⟩, rules := [{ kind := .duty, who := "any person", what := "burst test one cylinder per 500 to four times service pressure", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "One finished cylinder selected at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "j", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "j/1", some 46⟩, rules := [{ kind := .duty, who := "any person", what := "take mechanical test specimens after heat treatment from random cylinder per 200", quote := "Specimens must be taken from" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "j/1/i", some 47⟩, rules := [{ kind := .duty, who := "any person", what := "take one specimen longitudinally from body at least 90 degrees from weld", quote := "One specimen must be taken" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "j/1/ii", some 48⟩, rules := [{ kind := .duty, who := "any person", what := "take one specimen from either head when heads are identical material", quote := "One specimen must be taken" },
-        { kind := .duty, who := "any person", what := "take one specimen from each head", cond := ["two heads are made of differing materials"], quote := "specimen must be taken from" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "j/1/iii", some 49⟩, rules := [{ kind := .permission, who := "any person", what := "take specimen from representative head of same heat treatment", cond := ["insufficient surface on top head due to welded attachments"], quote := "specimen, it may be taken" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "j/2", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "j/2/i", some 51⟩, rules := [{ kind := .permission, who := "any person", what := "use one of three specified gauge lengths", cond := ["cylinder wall is 3/16 inch thick or less"], quote := "one the following gauge lengths" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "j/2/ii", some 52⟩, rules := [{ kind := .prohibition, who := "any person", what := "flatten specimen exclusive of grip ends", quote := "specimen, exclusive of grip ends," },
-        { kind := .permission, who := "any person", what := "flatten grip ends to within 1 inch of reduced section ends", quote := "Grip ends may be flattened" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "j/2/iii", some 53⟩, rules := [{ kind := .permission, who := "any person", what := "take specimens in any location or direction and straighten cold by pressure", cond := ["cylinder size does not permit securing straight specimens"], quote := "specimens may be taken in" },
-        { kind := .duty, who := "inspector", what := "include detailed specimen information in physical test report", cond := ["specimens straightened or flattened cold under this paragraph"], quote := "inspector's report must show," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "j/2/iv", some 54⟩, rules := [{ kind := .prohibition, who := "any person", what := "heat a specimen for any purpose", quote := "Heating of a specimen for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "j/3", some 55⟩, rules := [{ kind := .effect, who := "yield strength in tension", what := "stress corresponding to permanent strain of 0.2 percent of gauge length", quote := "yield strength in tension must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "j/3/i", some 56⟩, rules := [{ kind := .duty, who := "any person", what := "determine yield strength by off-set or extension under load per ASTM E 8", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "yield strength must be determined" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "j/3/ii", some 57⟩, rules := [{ kind := .permission, who := "any person", what := "determine extension under load by calculating elastic extension plus 0.2 percent", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "total strain (or “extension under" },
-        { kind := .duty, who := "any person", what := "base elastic extension calculations on an elastic modulus of 30,000,000", quote := "Elastic extension calculations must be" },
-        { kind := .duty, who := "any person", what := "plot stress-strain diagram and determine yield strength from 0.2-percent offset", cond := ["controversy arises"], quote := "event of controversy, the entire" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "j/3/iii", some 58⟩, rules := [{ kind := .duty, who := "any person", what := "set initial strain reference under 12,000 psig stress and calculated strain reading", quote := "initial strain reference must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "j/3/iv", some 59⟩, rules := [{ kind := .prohibition, who := "any person", what := "exceed testing machine cross-head speed of 1/8 inch per minute", quote := "Cross-head speed of the testing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "k", some 60⟩, rules := [{ kind := .duty, who := "any person", what := "ensure test specimens show at least 40% elongation for 2-inch or 20% otherwise", quote := "Mechanical test specimens must show" },
-        { kind := .permission, who := "any person", what := "reduce elongation by 2% (2-inch) or 1% (other) per 7,500 psi above 50,000 psig", quote := "elongation percentages may be reduced" },
-        { kind := .permission, who := "any person", what := "incrementally increase tensile strength by up to four 7,500 psig increments", quote := "tensile strength may be incrementally" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "l", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "l/1", some 62⟩, rules := [{ kind := .duty, who := "any person", what := "test longitudinal seam tensile specimen from one cylinder per 200 per CGA C-3", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "specimen must be removed from" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "l/2", some 63⟩, rules := [{ kind := .duty, who := "any person", what := "remove root bend specimen across longitudinal seam and test under CGA C-3", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.61», "l/1", some 62⟩], quote := "root bend test specimen must" },
-        { kind := .duty, who := "any person", what := "test specimens from two additional cylinders or test plates", cond := ["root bend test specimen fails requirements"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "one specimen each must be" },
-        { kind := .duty, who := "any person", what := "reject the entire lot", cond := ["either of the two additional bend test specimens fails"], quote := "entire lot represented must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "l/3", some 64⟩, rules := [{ kind := .permission, who := "any person", what := "use alternate guided bend test as required by CGA C-3", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.61», "k", some 60⟩], quote := "Alternate guided bend test. This" },
-        { kind := .duty, who := "any person", what := "test one additional specimen from two additional cylinders or test plates", cond := ["alternate guided bend specimen fails requirements"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "one additional specimen must be" },
-        { kind := .duty, who := "any person", what := "reject the entire lot", cond := ["either of the two additional alternate bend specimens fails"], quote := "If either of these latter" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "m/1", some 66⟩, rules := [{ kind := .duty, who := "any person", what := "select and test two additional specimens from same lot", cond := ["sample cylinder or specimen fails prescribed test"], exc := ["otherwise stated"], quote := "two additional specimens must be" },
-        { kind := .duty, who := "any person", what := "reject entire lot", cond := ["either additional specimen fails prescribed test"], quote := "If either of these fails" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "m/2", some 67⟩, rules := [{ kind := .permission, who := "any person", what := "reheat treat rejected cylinder in accordance with paragraph (m)(2)", refs := [⟨UsLaw.Cfr.T49.«s178.61», "m/2", some 67⟩], quote := "Reheat treatment is authorized for" },
-        { kind := .duty, who := "any person", what := "pass all prescribed tests in this section after reheat treatment", refs := [⟨UsLaw.Cfr.T49.«s178.61», "", none⟩], quote := "cylinder must pass all prescribed" },
-        { kind := .permission, who := "any person", what := "repair welded seams by welding", quote := "Repair of welded seams by" },
-        { kind := .duty, who := "any person", what := "reheat treat cylinder", cond := ["welded seam repairs exceed 1 inch in length on cylinder OD 6 inches or less"], quote := "welded seam repairs greater than" },
-        { kind := .duty, who := "any person", what := "reheat treat cylinder", cond := ["welded seam repairs exceed 3 inches in length on cylinder OD over 6 inches"], quote := "repairs greater than 3 inches" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "n/1", some 69⟩, rules := [{ kind := .duty, who := "any person", what := "mark cylinders per § 178.35 and plainly stamp in one specified location", refs := [⟨UsLaw.Cfr.T49.«s178.35», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.61», "n/1/i", some 70⟩, ⟨UsLaw.Cfr.T49.«s178.61», "n/1/ii", some 71⟩, ⟨UsLaw.Cfr.T49.«s178.61», "n/1/iii", some 72⟩, ⟨UsLaw.Cfr.T49.«s178.61», "n/1/iv", some 73⟩, ⟨UsLaw.Cfr.T49.«s178.61», "n/1/v", some 74⟩, ⟨UsLaw.Cfr.T49.«s178.61», "n/1/vi", some 75⟩], quote := "Markings must be as required" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "n/1/i", some 70⟩, rules := [{ kind := .permission, who := "any person", what := "stamp markings on shoulders and top heads with wall thickness at least 0.087 inch", quote := "On shoulders and top heads" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "n/1/ii", some 71⟩, rules := [{ kind := .permission, who := "any person", what := "stamp markings on side wall adjacent to top head for walls at least 0.090 inch", quote := "On side wall adjacent to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "n/1/iii", some 72⟩, rules := [{ kind := .permission, who := "any person", what := "stamp markings on cylindrical shell portion extending beyond recessed bottom", quote := "On a cylindrical portion of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "n/1/iv", some 73⟩, rules := [{ kind := .permission, who := "any person", what := "stamp markings on attached plate meeting thickness, retest space, and welding rules", quote := "On a plate attached to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "n/1/v", some 74⟩, rules := [{ kind := .permission, who := "any person", what := "stamp markings on neck, neckring, valve boss, or sleeve on cylinder top", quote := "On the neck, neckring, valve" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "n/1/vi", some 75⟩, rules := [{ kind := .permission, who := "any person", what := "stamp markings on permanently attached footring", cond := ["cylinder water capacity does not exceed 30 pounds"], quote := "On the footring permanently attached" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "n/2", some 76⟩, rules := [{ kind := .prohibition, who := "any person", what := "emboss the cylinder head or side wall", quote := "Embossing the cylinder head or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.61», "o", some 77⟩, rules := [{ kind := .duty, who := "inspector", what := "report type and amount of radiography in addition to § 178.35 requirements", refs := [⟨UsLaw.Cfr.T49.«s178.35», "", none⟩], quote := "inspector's report must indicate the" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 66, some 67, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77] }
-
-noncomputable def c_s178_65 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "a", some 0⟩, rules := [{ kind := .definition, who := "DOT 39 cylinder", what := "seamless, welded, or brazed cylinder with specified service pressure", quote := "A DOT 39 cylinder is a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "exceed specified maximum water capacity", quote := "Maximum water capacity may not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "a/2", some 2⟩, rules := [{ kind := .effect, who := "minimum test pressure", what := "greater of maximum contents pressure at 130 °F or 180 psig", amt := "180 p.s.i.g.", quote := "The minimum test pressure is the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "a/3", some 3⟩, rules := [{ kind := .definition, who := "pressure of contents", what := "total pressure of all materials to be shipped", quote := "The term “pressure of contents” as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "b/1/i", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conform steel analysis to specified maximum percentages", refs := [⟨UsLaw.Cfr.T49.«s178.65», "b", some 4⟩], quote := "The steel analysis must conform to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "b/1/ii", some 7⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed specified carbon, phosphorous, or sulfur contents", quote := "content percent for the following may" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "b/1/iii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use adequately killed deep drawing quality steel", cond := ["non-heat treated welded steel cylinder"], quote := "adequately killed deep drawing quality steel" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "b/1/iv", some 9⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "use longitudinal or helical welded cylinders exceeding 500 psig", amt := "500 p.s.i.g.", quote := "Longitudinal or helical welded cylinders are" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "b/2", some 10⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "use aluminum for service pressures exceeding 500 psig", amt := "500 psig", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Aluminum is not authorized for service" },
-        { kind := .duty, who := "manufacturer", what := "conform aluminum analysis to specified Aluminum Association alloys", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "The analysis of the aluminum must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "b/3", some 11⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "use material with seams, cracks, laminations, or defects", quote := "Material with seams, cracks, laminations," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "b/4", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify material used by any suitable method", quote := "Material used must be identified by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "c/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "c/1/i", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure surface finish is uniform and reasonably smooth", quote := "The surface finish must be uniform" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "c/1/ii", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure inside surfaces are clean, dry, loose-particle free", quote := "Inside surfaces must be clean, dry," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "c/1/iii", some 17⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "permit defect likely to weaken finished cylinder", quote := "No defect of any kind is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "c/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "c/2/i", some 19⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "braze on aluminum cylinders", quote := "Brazing is not authorized on aluminum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "c/2/ii", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use brazing material with melting point at least 1,000 °F", amt := "1000 °F", quote := "Brazing material must have a melting" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "c/2/iii", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assemble brazed seams ensuring complete brazing material penetration", quote := "Brazed seams must be assembled with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "c/2/iv", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make brazed joint width at least four times wall thickness", quote := "Minimum width of brazed joints must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "c/2/v", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "design brazed seams with strength at least 1.5 times wall", quote := "Brazed seams must have design strength" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "c/2/vi", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "properly align and weld seams cleanly with adequate penetration", quote := "Welded seams must be properly aligned" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "c/2/vii", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make welded joints strength equal or exceed shell material", quote := "Welded joints must have a strength" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "c/3", some 26⟩, rules := [{ kind := .permission, who := "manufacturer", what := "attach to cylinder by means not detrimental to integrity", quote := "Attachments to the cylinder are permitted" },
-        { kind := .duty, who := "manufacturer", what := "complete welding or brazing of attachments prior to pressure tests", quote := "Welding or brazing of attachments to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "c/4", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "qualify welding procedures and operators per CGA Pamphlet C-3", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Welding procedures and operators must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "d", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain wall thickness so test stress does not exceed yield", quote := "The minimum wall thickness must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "d/1", some 29⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "calculate cylinder wall stress by specified formula: S = [P(1.3D 2 + 0.4d 2)] / (D 2 − d 2)", quote := "Calculation of the stress for cylinders" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "d/2", some 30⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "calculate sphere wall stress by formula: S = PD / 4t", quote := "Calculation of the stress for spheres" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "e", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "e/1", some 32⟩, rules := [{ kind := .permission, who := "manufacturer", what := "place openings and attachments on heads only", quote := "Openings and attachments are permitted on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "e/2", some 33⟩, rules := [{ kind := .duty, who := "manufacturer", what := "place openings and reinforcements within specified concentric circle", amt := "80 percent", quote := "All openings and their reinforcements must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "e/3", some 34⟩, rules := [{ kind := .duty, who := "manufacturer", what := "reinforce opening by attached fitting, boss, pad, collar", exc := ["head has adequate thickness"], quote := "each opening must be reinforced by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "e/4", some 35⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use weldable material compatible with cylinder material", quote := "Material used for welded openings and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "f/1", some 37⟩, rules := [{ kind := .duty, who := "manufacturer", what := "proof pressure test each cylinder per CGA C-1", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Each cylinder must be proof pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "f/1/i", some 38⟩, rules := [{ kind := .duty, who := "tester", what := "conduct leakage test by water submersion or equivalent", quote := "The leakage test must be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "f/1/ii", some 39⟩, rules := [{ kind := .duty, who := "tester", what := "reject cylinder if it leaks, distorts, or shows defects", refs := [⟨UsLaw.Cfr.T49.«s178.65», "h", some 53⟩], quote := "If the cylinder leaks, evidences visible" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "f/1/iii", some 40⟩, rules := [{ kind := .permission, who := "tester", what := "repeat test per CGA C-1 section 7.1.2 upon failure", quote := "the test may be repeated in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "f/2", some 41⟩, rules := [{ kind := .duty, who := "manufacturer", what := "hydrostatically test required sample cylinders to destruction", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "One cylinder taken from the beginning" },
-        { kind := .duty, who := "tester", what := "reject entire lot if specified failure condition occurs", refs := [⟨UsLaw.Cfr.T49.«s178.65», "h", some 53⟩, ⟨UsLaw.Cfr.T49.«s178.65», "f/2/i", some 42⟩, ⟨UsLaw.Cfr.T49.«s178.65», "f/2/ii", some 43⟩, ⟨UsLaw.Cfr.T49.«s178.65», "f/2/iii", some 44⟩, ⟨UsLaw.Cfr.T49.«s178.65», "f/2/iv", some 45⟩], quote := "The entire lot must be rejected" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "f/2/i", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "f/2/ii", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "f/2/iii", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "f/2/iv", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "f/3", some 46⟩, rules := [{ kind := .definition, who := "lot", what := "successively produced cylinders per shift not exceeding 10 hours", amt := "10 hours", quote := "A “lot” is defined as the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "g", some 47⟩, rules := [{ kind := .duty, who := "manufacturer", what := "take cylinder from lot beginning and perform flattening test", refs := [⟨UsLaw.Cfr.T49.«s178.65», "f/3", some 46⟩, ⟨UsLaw.Cfr.T49.«s178.65», "g/1", some 48⟩, ⟨UsLaw.Cfr.T49.«s178.65», "g/2", some 49⟩, ⟨UsLaw.Cfr.T49.«s178.65», "g/3", some 50⟩, ⟨UsLaw.Cfr.T49.«s178.65», "g/4", some 51⟩], quote := "One cylinder must be taken from" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "g/1", some 48⟩, rules := [{ kind := .duty, who := "tester", what := "make flattening test on cylinder tested at test pressure", refs := [⟨UsLaw.Cfr.T49.«s178.65», "g", some 47⟩], quote := "The flattening test must be made" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "g/2", some 49⟩, rules := [{ kind := .permission, who := "tester", what := "flatten ring from cylinder instead of complete cylinder", refs := [⟨UsLaw.Cfr.T49.«s178.65», "g", some 47⟩], quote := "A ring taken from a cylinder" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "g/3", some 50⟩, rules := [{ kind := .duty, who := "tester", what := "flatten cylinder between specified 60-degree wedge knife edges", amt := "0.5 inch", refs := [⟨UsLaw.Cfr.T49.«s178.65», "g", some 47⟩], quote := "The flattening must be between 60" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "g/4", some 51⟩, rules := [{ kind := .prohibition, who := "tester", what := "allow cylinder or test ring to crack under specified flattening", refs := [⟨UsLaw.Cfr.T49.«s178.65», "g", some 47⟩], quote := "Cylinders and test rings may not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "g/5", some 52⟩, rules := [{ kind := .duty, who := "tester", what := "reject lot if cylinder or ring cracks during test", refs := [⟨UsLaw.Cfr.T49.«s178.65», "h", some 53⟩, ⟨UsLaw.Cfr.T49.«s178.65», "g", some 47⟩], quote := "If any cylinder or ring cracks" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "h", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "h/1", some 54⟩, rules := [{ kind := .duty, who := "manufacturer", what := "qualify remaining lot cylinders under f and g after inspection", refs := [⟨UsLaw.Cfr.T49.«s178.65», "f", some 36⟩, ⟨UsLaw.Cfr.T49.«s178.65», "g", some 47⟩], quote := "the remaining cylinders must be qualified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "h/2", some 55⟩, rules := [{ kind := .permission, who := "person", what := "repair welds", quote := "Repairs to welds are permitted." },
-        { kind := .duty, who := "tester", what := "pass pressure test under paragraph (f) following weld repair", refs := [⟨UsLaw.Cfr.T49.«s178.65», "f", some 36⟩], quote := "Following repair, a cylinder must pass" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "h/3", some 56⟩, rules := [{ kind := .duty, who := "manufacturer", what := "heat treat entire lot uniformly if seamless tubing fails", refs := [⟨UsLaw.Cfr.T49.«s178.65», "g", some 47⟩], quote := "suitable uniform heat treatment must be" },
-        { kind := .duty, who := "tester", what := "perform all prescribed tests subsequent to heat treatment", quote := "All prescribed tests must be performed" },
-        { kind := .duty, who := "manufacturer", what := "make required markings durable and waterproof", quote := "The markings required by this section" },
-        { kind := .exemption, who := "manufacturer", what := "markings requirements of § 178.35(h)", quote := "The requirements of § 178.35(h) do" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "i", some 58⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark cylinder with DOT-39", quote := "(i) DOT-39." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "ii", some 59⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark cylinder with NRC, pressures, registration, lot, and date", refs := [⟨UsLaw.Cfr.T49.«s178.65», "ii/A", some 60⟩, ⟨UsLaw.Cfr.T49.«s178.65», "ii/B", some 61⟩], quote := "The service pressure. (iv) The" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "ii/A", some 60⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark specified warning statement on cylinders made before October 1996", when := "before October 1, 1996", quote := "For cylinders manufactured prior to October" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.65», "ii/B", some 61⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark specified warning statement on cylinders made on or after", when := "on or after October 1, 1996", quote := "For cylinders manufactured on or after" },
-        { kind := .duty, who := "manufacturer", what := "display markings sequentially in numbers and letters at least 1/8-inch", amt := "0.125 inch", refs := [⟨UsLaw.Cfr.T49.«s178.65», "i", some 58⟩, ⟨UsLaw.Cfr.T49.«s178.65», "ii", some 59⟩], quote := "must be in numbers and letters" },
-        { kind := .prohibition, who := "person", what := "mark cylinder DOT-39 without compliance and manufacturer registration", quote := "No person may mark any cylinder" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 58, some 59, some 60, some 61] }
-
-noncomputable def c_s178_68 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.68»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "a", some 0⟩, rules := [{ kind := .definition, who := "DOT 4E cylinder", what := "welded aluminum cylinder meeting capacity and service pressure limits", quote := "" },
-        { kind := .duty, who := "cylinder manufacturer", what := "construct cylinder of at most two seamless drawn shells", quote := "" },
-        { kind := .prohibition, who := "cylinder manufacturer", what := "place circumferential weld closer than 20 times wall thickness", quote := "" },
-        { kind := .prohibition, who := "cylinder manufacturer", what := "close cylinders or shells by spinning or use longitudinal seams", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "b/1", some 2⟩, rules := [{ kind := .duty, who := "cylinder manufacturer", what := "construct cylinder of uniform quality aluminum matching authorized analysis", refs := [⟨UsLaw.Cfr.T49.«s178.68», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "b/2", some 3⟩, rules := [{ kind := .duty, who := "cylinder manufacturer", what := "construct cylinder using aluminum specified in Table 1", refs := [⟨UsLaw.Cfr.T49.«s178.68», "b/1", some 2⟩], quote := "" },
-        { kind := .duty, who := "cylinder manufacturer", what := "regularly analyze only elements specifically mentioned in Table 1", refs := [⟨UsLaw.Cfr.T49.«s178.68», "b/1", some 2⟩], quote := "" },
-        { kind := .duty, who := "cylinder manufacturer", what := "maintain record of intentionally added alloying elements", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "c", some 4⟩, rules := [{ kind := .duty, who := "cylinder manufacturer", what := "identify material by suitable method identifying alloy and lot number", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "d", some 5⟩, rules := [{ kind := .duty, who := "cylinder manufacturer", what := "manufacture cylinders using adequate equipment and processes", quote := "" },
-        { kind := .prohibition, who := "cylinder manufacturer", what := "permit defect likely to weaken finished cylinder appreciably", quote := "" },
-        { kind := .duty, who := "cylinder manufacturer", what := "provide reasonably smooth and uniform surface finish", quote := "" },
-        { kind := .duty, who := "cylinder manufacturer", what := "perform all welding by gas shielded arc process", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "e", some 6⟩, rules := [{ kind := .permission, who := "cylinder manufacturer", what := "attach neckrings, flanges, footrings, handles, bosses, pads, rings by welding", scope := "tops and bottoms only", quote := "" },
-        { kind := .duty, who := "cylinder manufacturer", what := "make attachments and attached cylinder portions of weldable aluminum alloys", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "f", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "f/1", some 8⟩, rules := [{ kind := .duty, who := "cylinder manufacturer", what := "maintain minimum wall thickness of at least 0.140 inch", amt := "0.140 inch", quote := "" },
-        { kind := .duty, who := "cylinder manufacturer", what := "limit calculated wall stress at twice service pressure to prescribed maximum", refs := [⟨UsLaw.Cfr.T49.«s178.68», "f/1/i", some 9⟩, ⟨UsLaw.Cfr.T49.«s178.68», "f/1/ii", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "f/1/i", some 9⟩, rules := [{ kind := .effect, who := "wall stress maximum", what := "20,000 psi", amt := "20000 psi", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "f/1/ii", some 10⟩, rules := [{ kind := .effect, who := "wall stress maximum", what := "one-half minimum tensile strength under paragraph (j)", refs := [⟨UsLaw.Cfr.T49.«s178.68», "j", some 35⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "f/2", some 11⟩, rules := [{ kind := .procedure, who := "cylinder manufacturer", what := "calculate wall stress using formula S = [P(1.3D 2 + 0.4d 2)] / (D 2 − d 2)", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "f/3", some 12⟩, rules := [{ kind := .duty, who := "cylinder manufacturer", what := "maintain head and bottom thickness not less than side wall minimum", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "g", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "g/1", some 14⟩, rules := [{ kind := .duty, who := "cylinder manufacturer", what := "place all cylinder openings in heads or bases", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "g/2", some 15⟩, rules := [{ kind := .duty, who := "cylinder manufacturer", what := "provide opening with fitting, boss, or pad securely attached", exc := ["opening is for safety devices"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "g/2/i", some 16⟩, rules := [{ kind := .duty, who := "cylinder manufacturer", what := "provide clean-cut, even, check-free threads cut to gauge", cond := ["threads are used"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "g/2/ii", some 17⟩, rules := [{ kind := .duty, who := "cylinder manufacturer", what := "provide taper threads of length conforming to American Standard", cond := ["threads are used"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "g/2/iii", some 18⟩, rules := [{ kind := .duty, who := "cylinder manufacturer", what := "provide straight threads with tight fit, 10x shear strength, gaskets", cond := ["threads are used"], amt := "4 engaged threads", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "g/3", some 19⟩, rules := [{ kind := .duty, who := "cylinder manufacturer", what := "provide closure of fitting, boss, or pad adequate against leakage", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "h", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "h/1", some 21⟩, rules := [{ kind := .duty, who := "tester", what := "test cylinders over 18,000 psig wall stress by CGA C-1", amt := "18000 psig", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "" },
-        { kind := .duty, who := "tester", what := "calibrate equipment and maintain device accuracy per CGA C-1", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "h/1/i", some 22⟩, rules := [{ kind := .duty, who := "tester", what := "test each cylinder to minimum two times service pressure", amt := "2 times service pressure", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "h/1/ii", some 23⟩, rules := [{ kind := .duty, who := "tester", what := "maintain minimum test pressure at least 30 seconds", amt := "30 seconds", quote := "" },
-        { kind := .prohibition, who := "tester", what := "apply internal pressure prior to test exceeding 90 percent of test pressure", amt := "90 percent", quote := "" },
-        { kind := .permission, who := "tester", what := "repeat test per CGA C-1 section 5.7.2 upon apparatus failure or error", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "h/1/iii", some 24⟩, rules := [{ kind := .duty, who := "tester", what := "ensure permanent volumetric expansion does not exceed 12 percent total expansion", amt := "12 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "h/2/i", some 26⟩, rules := [{ kind := .permission, who := "tester", what := "lot test cylinders with wall stress 18,000 psig or less", amt := "18000 psig", quote := "" },
-        { kind := .duty, who := "tester", what := "test at least one randomly selected cylinder per lot under CGA C-1", amt := "1 cylinder per lot of 200 or less", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "" },
-        { kind := .duty, who := "tester", what := "calibrate equipment and maintain device accuracy per CGA C-1", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "" },
-        { kind := .permission, who := "tester", what := "repeat test per CGA C-1 section 5.7.2 upon apparatus failure or error", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "h/2/ii", some 27⟩, rules := [{ kind := .duty, who := "tester", what := "test each selected cylinder to minimum two times service pressure", amt := "2 times service pressure", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "h/2/iii", some 28⟩, rules := [{ kind := .duty, who := "tester", what := "maintain minimum test pressure at least 30 seconds", amt := "30 seconds", quote := "" },
-        { kind := .prohibition, who := "tester", what := "apply internal pressure prior to test exceeding 90 percent test pressure", amt := "90 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "h/2/iv", some 29⟩, rules := [{ kind := .duty, who := "tester", what := "ensure permanent volumetric expansion does not exceed 12 percent total expansion", amt := "12 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "h/3/i", some 31⟩, rules := [{ kind := .duty, who := "tester", what := "test remaining cylinders of lot by proof, water-jacket, or direct expansion", cond := ["wall stress 18,000 psig or less"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "" },
-        { kind := .duty, who := "tester", what := "maintain test pressure, calibrate equipment, ensure device accuracy per CGA C-1", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "h/3/ii", some 32⟩, rules := [{ kind := .duty, who := "tester", what := "test each cylinder to minimum two times service pressure without defect", amt := "2 times service pressure", quote := "" },
-        { kind := .permission, who := "tester", what := "repeat test in accordance with CGA C-1 5.7.2 or 7.1.2", cond := ["test apparatus fails or operator error occurs"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "" },
-        { kind := .exemption, who := "tester", what := "determine expansion properties", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "h/4", some 33⟩, rules := [{ kind := .duty, who := "tester", what := "hydrostatically test one random cylinder per lot to four times service pressure", amt := "1 cylinder per 1000 or less", quote := "" },
-        { kind := .effect, who := "lot", what := "lot rejection", cond := ["cylinder bursts during test"], quote := "" },
-        { kind := .duty, who := "tester", what := "maintain test equipment and device accuracy within CGA C-1 parameters", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "h/4/i", some 34⟩, rules := [{ kind := .duty, who := "tester", what := "conduct flattening test on one cylinder section per lot after hydrostatic test", amt := "1 section per 200 or less", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "j", some 35⟩, rules := [{ kind := .duty, who := "tester", what := "conduct mechanical test to determine specified strength, elongation, and area reduction", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "j/1", some 36⟩, rules := [{ kind := .duty, who := "tester", what := "test two specimens removed from one random cylinder per lot", amt := "2 specimens per 200 or fewer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "j/2", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "j/2/i", some 38⟩, rules := [{ kind := .duty, who := "tester", what := "conform specimen gauge length and width to specified dimensions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "j/2/ii", some 39⟩, rules := [{ kind := .prohibition, who := "tester", what := "flatten specimen exclusive of grip ends", quote := "" },
-        { kind := .permission, who := "tester", what := "flatten grip ends to within 1 inch of reduced section ends", amt := "1 inch", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "j/2/iii", some 40⟩, rules := [{ kind := .permission, who := "tester", what := "straighten or flatten specimens cold by pressure only", cond := ["size does not permit straight specimens"], quote := "" },
-        { kind := .duty, who := "inspector", what := "show detailed information regarding non-standard specimens in physical test record", cond := ["specimens taken or flattened cold"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "j/2/iv", some 41⟩, rules := [{ kind := .prohibition, who := "tester", what := "heat specimen for any purpose", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "j/3", some 42⟩, rules := [{ kind := .effect, who := "yield strength in tension", what := "stress corresponding to permanent strain of 0.2 percent gauge length", amt := "0.2 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "j/3/i", some 43⟩, rules := [{ kind := .duty, who := "tester", what := "determine yield strength by offset method under ASTM E 8", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "j/3/ii", some 44⟩, rules := [{ kind := .duty, who := "tester", what := "limit cross-head speed to at most 1/8 inch per minute", amt := "1/8 inch per minute", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "k", some 45⟩, rules := [{ kind := .effect, who := "mechanical test results", what := "acceptable if elongation is at least 7 percent and yield strength <=80%", amt := "7 percent, 80 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "l", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "l/1", some 47⟩, rules := [{ kind := .duty, who := "tester", what := "perform reduced section tensile test on specimen from mechanical test cylinder", refs := [⟨UsLaw.Cfr.T49.«s178.68», "j", some 35⟩], quote := "" },
-        { kind := .effect, who := "breaking stress minimum", what := "actual stress at least 30,000 psi and apparent stress at least 2x", amt := "30000 psi", refs := [⟨UsLaw.Cfr.T49.«s178.68», "f/2", some 11⟩], quote := "" },
-        { kind := .effect, who := "lot", what := "rejection of lot with retest allowed on two additional cylinders", cond := ["specimen fails requirements"], quote := "" },
-        { kind := .effect, who := "lot", what := "rejection of entire lot", cond := ["either retested specimen fails requirements"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "l/2", some 48⟩, rules := [{ kind := .duty, who := "tester", what := "remove bend test specimen from paragraph (j) cylinder across circumferential seam", refs := [⟨UsLaw.Cfr.T49.«s178.68», "j", some 35⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "l/2/i", some 49⟩, rules := [{ kind := .duty, who := "tester", what := "bend specimen to refusal in guided bend jig per CGA C-3", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "" },
-        { kind := .duty, who := "tester", what := "reject lot unless additional specimens from two cylinders pass retest", cond := ["crack or open defect exceeds 1/8 inch"], amt := "1/8 inch", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "l/2/ii", some 50⟩, rules := [{ kind := .permission, who := "tester", what := "use alternate guided bend test conforming to Aluminum Association manual", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "" },
-        { kind := .effect, who := "lot", what := "reject entire lot unless two additional specimens pass retest", cond := ["alternate bend test specimen fails"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "m", some 51⟩, rules := [{ kind := .permission, who := "cylinder manufacturer", what := "repair welded seams", quote := "" },
-        { kind := .duty, who := "cylinder manufacturer", what := "ensure acceptable cylinders pass all prescribed tests", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "n/1", some 53⟩, rules := [{ kind := .duty, who := "cylinder manufacturer", what := "mark cylinders per § 178.35 and plainly stamp in specified location", refs := [⟨UsLaw.Cfr.T49.«s178.35», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.68», "n/1/i", some 54⟩, ⟨UsLaw.Cfr.T49.«s178.68», "n/1/ii", some 55⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "n/1/i", some 54⟩, rules := [{ kind := .permission, who := "cylinder manufacturer", what := "stamp markings on permanently attached top part", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "n/1/ii", some 55⟩, rules := [{ kind := .permission, who := "cylinder manufacturer", what := "stamp markings on permanently attached footring", cond := ["water capacity does not exceed 30 pounds"], amt := "30 pounds", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "n/2", some 56⟩, rules := [{ kind := .prohibition, who := "cylinder manufacturer", what := "emboss cylinder head or side wall", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.68», "o", some 57⟩, rules := [{ kind := .duty, who := "inspector", what := "include chemical analysis data for iron, titanium, zinc, magnesium in report", refs := [⟨UsLaw.Cfr.T49.«s178.35», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 53, some 54, some 55, some 56, some 57] }
-
-noncomputable def c_s178_69 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.69»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.69», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with requirements in section", scope := "UN pressure receptacle marked USA", quote := "" },
-        { kind := .duty, who := "manufacturer", what := "maintain quality system, obtain design approval, ensure production compliance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.69», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "have quality system approved by Associate Administrator", quote := "" },
-        { kind := .power, who := "Associate Administrator", what := "assess quality system through audit and notify manufacturer in writing", quote := "" },
-        { kind := .power, who := "Associate Administrator", what := "perform periodic audits to ensure operation under quality system", quote := "" },
-        { kind := .duty, who := "Associate Administrator", what := "provide reports of periodic audits to manufacturer", quote := "" },
-        { kind := .duty, who := "manufacturer", what := "bear cost of audits", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.69», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate documented quality system with English records covering required topics", refs := [⟨UsLaw.Cfr.T49.«s178.70», "", none⟩], quote := "" },
-        { kind := .duty, who := "management", what := "review adequacy of quality system to assure effectiveness and § 178.70 conformance", refs := [⟨UsLaw.Cfr.T49.«s178.70», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.69», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.69», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.69», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.69», "a/2/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.69», "a/2/v", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.69», "a/2/vi", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.69», "a/2/vii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.69», "a/2/viii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.69», "a/2/ix", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.69», "a/3", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain quality system as approved by Associate Administrator", quote := "" },
-        { kind := .duty, who := "manufacturer", what := "notify Associate Administrator of intended changes prior to making change", quote := "" },
-        { kind := .duty, who := "Associate Administrator", what := "evaluate proposed change and notify manufacturer of findings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.69», "b", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "have receptacle design reviewed by IIA and approved by Associate Administrator", refs := [⟨UsLaw.Cfr.T49.«s178.70», "", none⟩], quote := "" },
-        { kind := .effect, who := "cylinder", what := "considered new design as stated in applicable ISO standard", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.69», "c", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure each UN pressure receptacle is inspected and certified under § 178.71", refs := [⟨UsLaw.Cfr.T49.«s178.71», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s178_70 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer of UN pressure receptacle", what := "obtain initial design type approval from Associate Administrator", quote := "must obtain an initial design type approval" },
-        { kind := .duty, who := "manufacturer of UN pressure receptacle", what := "arrange for approved IIA to perform pre-audit", quote := "must arrange for an IIA, approved" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit application for initial design type approval to IIA", quote := "must submit an application for initial design" },
-        { kind := .duty, who := "IIA", what := "examine application, review documentation, and verify prototype lot", quote := "IIA will examine the manufacturer's application" },
-        { kind := .duty, who := "manufacturer", what := "fabricate prototype lot in conformance with technical documentation", cond := ["technical documentation shows conformity"], quote := "manufacturer will fabricate a prototype lot" },
-        { kind := .duty, who := "certifying IIA", what := "prepare letter of recommendation and design type approval certificate", when := "after prototype testing satisfactorily completed", quote := "certifying IIA must prepare a letter" },
-        { kind := .duty, who := "certifying IIA", what := "provide certificate and documentation to manufacturer", quote := "IIA must provide the certificate and documentation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit IIA recommendation letter and design type approval application", cond := ["pre-audit is found satisfactory by IIA"], quote := "manufacturer will submit the letter of recommendation" },
-        { kind := .duty, who := "manufacturer", what := "submit application for each manufacturing facility in English", quote := "must be submitted for each manufacturing facility" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "c/1", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include facility name, address, and representative info in application", quote := "The name and address of the manufacturing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "c/2", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include name and title of quality system individual", refs := [⟨UsLaw.Cfr.T49.«s178.69», "", none⟩], quote := "name and title of the individual responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "c/3", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "include designation of pressure receptacle and relevant standard", quote := "designation of the pressure receptacle and the relevant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "c/4", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include details of any refusal by foreign approval agency", quote := "Details of any refusal of approval" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "c/5", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "include approved production IIA name and address in application", refs := [⟨UsLaw.Cfr.T49.«s178.70», "e", some 13⟩], quote := "name and address of the production IIA" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "c/6", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include documentation on manufacturing facility as specified in § 178.69", refs := [⟨UsLaw.Cfr.T49.«s178.69», "", none⟩], quote := "Documentation on the manufacturing facility as specified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "c/7", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "include design specifications, drawings, calculations, and material specifications", quote := "Design specifications and manufacturing drawings, showing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "c/8", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "include manufacturing procedures and applicable standards", quote := "Manufacturing procedures and any applicable standards" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "c/9", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "include design type approval test reports", quote := "Design type approval test reports detailing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "d", some 12⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "modify approved design type without Associate Administrator approval", exc := ["design modification is covered under UN ISO standard"], quote := "Modification of an approved UN (ISO) pressure" },
-        { kind := .permission, who := "manufacturer", what := "modify approved design type without additional approval", cond := ["design modification covered under UN ISO standard"], quote := "authorized without an additional approval" },
-        { kind := .power, who := "Associate Administrator", what := "require design qualification test data and audit before production", quote := "may be required to submit design qualification" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "e", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "e/1", some 14⟩, rules := [{ kind := .duty, who := "production IIA", what := "witness inspections and tests specified in UN standard", quote := "Witness all inspections and tests specified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "e/2", some 15⟩, rules := [{ kind := .duty, who := "production IIA", what := "verify production inspections performed in accordance with this section", quote := "Verify that the production inspections were performed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "e/3", some 16⟩, rules := [{ kind := .duty, who := "production IIA", what := "select receptacles from prototype lot and witness testing", quote := "Select UN pressure receptacles from a prototype" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "e/4", some 17⟩, rules := [{ kind := .duty, who := "production IIA", what := "ensure design type examinations and tests performed accurately", quote := "Ensure that the various design type approval" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "e/5", some 18⟩, rules := [{ kind := .duty, who := "production IIA", what := "verify pressure receptacle marked per § 178.71", refs := [⟨UsLaw.Cfr.T49.«s178.71», "", none⟩], quote := "Verify that each pressure receptacle is marked" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "e/6", some 19⟩, rules := [{ kind := .duty, who := "production IIA", what := "furnish test reports and retain records for 20 years", amt := "20 years", quote := "Furnish complete test reports to the manufacturer" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "f/1", some 21⟩, rules := [{ kind := .duty, who := "PHMSA", what := "schedule on-site audit of quality system and manufacturing processes", cond := ["application, drawings, and documents found satisfactory"], quote := "PHMSA will schedule an on-site audit" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "f/2", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "produce pressure receptacles to technical standards during audit", quote := "manufacturer will be required to produce pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "f/3", some 23⟩, rules := [{ kind := .duty, who := "production IIA", what := "witness required inspections and verifications during production run", quote := "production IIA must witness the required inspections" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "f/4", some 24⟩, rules := [{ kind := .procedure, who := "Associate Administrator", what := "select random sample receptacles and send for verification testing", cond := ["procedures and controls deemed acceptable"], quote := "test sample pressure receptacles will be selected" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "f/5", some 25⟩, rules := [{ kind := .duty, who := "Associate Administrator", what := "issue approvals and return approved design certificate", cond := ["test samples conform to all applicable requirements"], quote := "Associate Administrator will issue approvals" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "f/6", some 26⟩, rules := [{ kind := .duty, who := "pressure receptacle manufacturer", what := "sign certificate upon receipt from Associate Administrator", quote := "manufacturer must sign the certificate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "g", some 27⟩, rules := [{ kind := .duty, who := "production IIA and manufacturer", what := "retain approval certificate and compliance records for 20 years", amt := "20 years", quote := "retain a copy of the design type" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "h", some 28⟩, rules := [{ kind := .duty, who := "Associate Administrator", what := "notify applicant in writing with reason if application denied", cond := ["design type application is denied"], quote := "Associate Administrator will notify the applicant" },
-        { kind := .right, who := "manufacturer", what := "request Associate Administrator reconsider decision", quote := "manufacturer may request that the Associate Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "h/1", some 29⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "write reconsideration request in English within 60 days", when := "within 60 days of receipt", quote := "written in English and filed within 60" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "h/2", some 30⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "state in detail alleged errors of fact and law", quote := "State in detail any alleged errors" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "h/3", some 31⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "enclose additional information and appeal denied reconsideration | right: appeal to PHMSA Administrator", quote := "Enclose any additional information needed to support" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "i", some 33⟩, rules := [{ kind := .procedure, who := "appellant", what := "file appeal in English within 60 days", when := "within 60 days of receipt", quote := "written in English and filed within 60" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "ii", some 34⟩, rules := [{ kind := .power, who := "PHMSA Administrator", what := "grant or deny relief by final administrative action", quote := "PHMSA Administrator will grant or deny" },
-        { kind := .power, who := "Associate Administrator", what := "terminate approval certificate issued under this section", quote := "Associate Administrator may terminate an approval certificate" },
-        { kind := .duty, who := "Associate Administrator", what := "provide notice and opportunity for evidence before termination", exc := ["withdrawn to preclude significant imminent public safety threat"], quote := "Associate Administrator will provide the manufacturer" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "ii/i", some 35⟩, rules := [{ kind := .procedure, who := "Associate Administrator", what := "provide written notice of facts or conduct warranting withdrawal", quote := "Written notice of the facts or conduct" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "ii/ii", some 36⟩, rules := [{ kind := .procedure, who := "Associate Administrator", what := "provide opportunity to submit oral and written evidence", quote := "Opportunity to submit oral and written evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.70», "ii/iii", some 37⟩, rules := [{ kind := .procedure, who := "Associate Administrator", what := "provide opportunity to achieve compliance with application requirement", quote := "Opportunity to demonstrate or achieve compliance" },
-        { kind := .procedure, who := "Associate Administrator", what := "provide hearing procedures as soon as practicable thereafter", cond := ["certificate withdrawn for significant imminent public safety threat"], quote := "shall be provided as soon as practicable" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s178_700 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.700»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.700», "a", some 0⟩, rules := [{ kind := .purpose, who := "intermediate bulk container", what := "prescribes requirements applying to IBCs for hazardous materials transport", quote := "This subpart prescribes requirements applying to IBCs" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.700», "b", some 1⟩, rules := [{ kind := .other, who := "intermediate bulk container", what := "incorporates definitions from § 171.8 and paragraph (c)", refs := [⟨UsLaw.Cfr.T49.«s171.8», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.700», "c", some 2⟩], quote := "Terms used in this subpart are defined" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.700», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.700», "c/1", some 3⟩, rules := [{ kind := .definition, who := "Body", what := "receptacle proper having volumetric capacity of not more than 3 m3", amt := "3 m3", quote := "Body means the receptacle proper (including openings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.700», "c/2", some 4⟩, rules := [{ kind := .definition, who := "Service equipment", what := "filling, discharge, pressure relief, safety, heating, and measuring instruments", quote := "Service equipment means filling and discharge, pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.700», "c/3", some 5⟩, rules := [{ kind := .definition, who := "Structural equipment", what := "reinforcing, fastening, handling, protective, stabilizing, or load bearing structural members", quote := "Structural equipment means the reinforcing, fastening, handling," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.700», "c/4", some 6⟩, rules := [{ kind := .definition, who := "Maximum permissible gross mass", what := "mass of body, service equipment, structural equipment, and net mass", refs := [⟨UsLaw.Cfr.T49.«s171.8», "", none⟩], quote := "Maximum permissible gross mass means the mass" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s178_702 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.702»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.702», "a", some 0⟩, rules := [{ kind := .effect, who := "intermediate bulk container code", what := "consists of two numerals, capital letters, and category numeral", refs := [⟨UsLaw.Cfr.T49.«s178.702», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s178.702», "a/2", some 2⟩], quote := "Intermediate bulk container code designations consist of:" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.702», "a/1", some 1⟩, rules := [{ kind := .definition, who := "IBC code number designations", what := "numeric codes designating intermediate bulk container types", quote := "IBC code number designations are as follows:" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.702», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Intermediate bulk container code letter designations", what := "capital letters indicating materials of construction", quote := "Intermediate bulk container code letter designations are as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.702», "b", some 3⟩, rules := [{ kind := .effect, who := "composite IBC code", what := "uses two capital letters indicating inner receptacle and outer packaging", refs := [⟨UsLaw.Cfr.T49.«s178.702», "a/1", some 1⟩], quote := "For composite IBCs, two capital letters" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s178_703 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.703»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark every IBC durably and visibly in letters at least 12mm", amt := "12 mm", refs := [⟨UsLaw.Cfr.T49.«s178.703», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T49.«s178.703», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T49.«s178.703», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T49.«s178.703», "a/1/iv", some 8⟩, ⟨UsLaw.Cfr.T49.«s178.703», "a/1/v", some 9⟩, ⟨UsLaw.Cfr.T49.«s178.703», "a/1/vi", some 10⟩, ⟨UsLaw.Cfr.T49.«s178.703», "a/1/vii", some 11⟩, ⟨UsLaw.Cfr.T49.«s178.703», "a/1/viii", some 12⟩], quote := "Mark every IBC in a durable and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark United Nations symbol or UN on metal IBCs", refs := [⟨UsLaw.Cfr.T49.«s178.503», "e/1/i", some 33⟩, ⟨UsLaw.Cfr.T49.«s178.503», "e/1/ii", some 34⟩], quote := "Except as provided in § 178.503(e)(1)(ii), the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark code number designating IBC design type", refs := [⟨UsLaw.Cfr.T49.«s178.702», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s178.801», "i", some 27⟩], quote := "The code number designating IBC design type" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/1/iii/A", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark capital letter X for Packing Group I, II, III", refs := [⟨UsLaw.Cfr.T49.«s178.703», "a/1/iii", some 4⟩], quote := "X—for IBCs meeting Packing Group I," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/1/iii/B", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark capital letter Y for Packing Group II, III", refs := [⟨UsLaw.Cfr.T49.«s178.703», "a/1/iii", some 4⟩], quote := "Y—for IBCs meeting Packing Group II" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/1/iii/C", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark capital letter Z for Packing Group III only", refs := [⟨UsLaw.Cfr.T49.«s178.703», "a/1/iii", some 4⟩], quote := "Z—for IBCs meeting only Packing Group" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/1/iv", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark month and year of manufacture", quote := "The month (designated numerically) and year" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/1/v", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark country authorizing allocation of mark", quote := "The country authorizing the allocation of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/1/vi", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark name and address or registered symbol of manufacturer/agency", quote := "The name and address or symbol of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/1/vii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark stacking test load in kg, or 0 if unstackable", amt := "0 kg", quote := "The stacking test load in kilograms (kg)." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/1/viii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark maximum permissible gross mass in kg", quote := "The maximum permissible gross mass in kg." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/2/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/2/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/2/iii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "a/2/iv", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply additional markings near primary markings accessible for inspection", refs := [⟨UsLaw.Cfr.T49.«s178.703», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/1", some 19⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/2", some 25⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/3", some 33⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/4", some 34⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/5", some 35⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/6", some 36⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/7", some 39⟩], quote := "In addition to markings required in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/1", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark capacity, tare mass, gauge pressure, test and inspection dates", refs := [⟨UsLaw.Cfr.T49.«s178.703», "b/1/i", some 20⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/1/ii", some 21⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/1/iii", some 22⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/1/iv", some 23⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/1/v", some 24⟩], quote := "For each rigid plastic and composite IBC," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/1/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/1/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/1/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/1/iv", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/1/v", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/2", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified markings on corrosion-resistant plate on metal IBC", refs := [⟨UsLaw.Cfr.T49.«s178.703», "b/2/i", some 26⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/2/ii", some 27⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/2/iii", some 28⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/2/iv", some 29⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/2/v", some 30⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/2/vi", some 31⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/2/vii", some 32⟩], quote := "For each metal IBC, the following markings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/2/i", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/2/ii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/2/iii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/2/iv", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/2/v", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/2/vi", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/2/vii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/3", some 33⟩, rules := [{ kind := .permission, who := "manufacturer", what := "precede required markings with narrative description", refs := [⟨UsLaw.Cfr.T49.«s178.703», "b/1", some 19⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/2", some 25⟩], quote := "Markings required by paragraph (b)(1) or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/4", some 34⟩, rules := [{ kind := .duty, who := "manufacturer", what := "show tare mass in kg for fiberboard and wooden IBCs", quote := "For each fiberboard and wooden IBC, the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/5", some 35⟩, rules := [{ kind := .permission, who := "manufacturer", what := "mark flexible IBC with recommended lifting pictogram", quote := "Each flexible IBC may be marked with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/6", some 36⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark inner receptacle of composite IBC with required visible info", refs := [⟨UsLaw.Cfr.T49.«s178.703», "b/6/i", some 37⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/6/ii", some 38⟩], quote := "For each composite IBC, the inner receptacle" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/6/i", some 37⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark design type, manufacturer info, date, and country", refs := [⟨UsLaw.Cfr.T49.«s178.703», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s178.703», "a/1/iv", some 8⟩, ⟨UsLaw.Cfr.T49.«s180.352», "d/1/iv", some 29⟩], quote := "The code number designating the IBC design" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/6/ii", some 38⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark detachable outer casing parts with manufacture date and maker info", cond := ["outer casing is intended to be dismantled"], quote := "When a composite IBC is designed in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/7", some 39⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark stacking symbol on IBCs manufactured, repaired, or remanufactured", refs := [⟨UsLaw.Cfr.T49.«s178.703», "b/7/i", some 40⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/7/ii", some 41⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/7/iii", some 42⟩, ⟨UsLaw.Cfr.T49.«s178.703», "b/7/iv", some 45⟩], quote := "The symbol applicable to an IBC designed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/7/i", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/7/ii", some 41⟩, rules := [{ kind := .duty, who := "manufacturer", what := "display stacking symbol in durable and visible manner", refs := [⟨UsLaw.Cfr.T49.«s178.703», "b/7", some 39⟩], quote := "Display the symbol in a durable and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/7/iii", some 42⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make stacking symbol square at least 100mm by 100mm", amt := "100 mm", refs := [⟨UsLaw.Cfr.T49.«s178.703», "b/7/i", some 40⟩], quote := "The symbol must be a square with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/7/iii/A", some 43⟩, rules := [{ kind := .exemption, who := "manufacturer", what := "apply pre-2015 symbol to IBCs handled between 2011 and 2016", when := "before 2017-01-01", quote := "A marking in conformance with the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/7/iii/B", some 44⟩, rules := [{ kind := .permission, who := "shipper", what := "continue using IBC marked before January 1, 2017 until useful life", scope := "domestic transportation", quote := "For domestic transportation, an IBC marked prior" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.703», "b/7/iv", some 45⟩, rules := [{ kind := .duty, who := "manufacturer", what := "display maximum permitted stacking load with symbol", amt := "12 mm", refs := [⟨UsLaw.Cfr.T49.«s178.703», "a/1/vii", some 11⟩], quote := "For IBCs designed for stacking, the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45] }
-
-noncomputable def c_s178_704 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.704»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.704», "a", some 0⟩, rules := [{ kind := .duty, who := "IBC", what := "be resistant to or protected from deterioration and be sift-proof", quote := "Each IBC must be resistant to, or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.704», "b", some 1⟩, rules := [{ kind := .duty, who := "service equipment", what := "be positioned or protected to minimize content loss from damage", quote := "All service equipment must be so positioned" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.704», "c", some 2⟩, rules := [{ kind := .duty, who := "IBC", what := "withstand internal pressure and normal handling stresses without loss", quote := "Each IBC, including attachments, and service and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.704», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.704», "d/1", some 4⟩, rules := [{ kind := .duty, who := "IBC", what := "prevent framework from damaging body", cond := ["consisting of packaging within framework"], refs := [⟨UsLaw.Cfr.T49.«s178.704», "d", some 3⟩], quote := "The body is not damaged by the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.704», "d/2", some 5⟩, rules := [{ kind := .duty, who := "IBC", what := "retain body within framework at all times", cond := ["consisting of packaging within framework"], refs := [⟨UsLaw.Cfr.T49.«s178.704», "d", some 3⟩], quote := "The body is retained within the framework" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.704», "d/3", some 6⟩, rules := [{ kind := .duty, who := "IBC", what := "fix equipment so relative motion will not damage it", cond := ["consisting of packaging within framework"], refs := [⟨UsLaw.Cfr.T49.«s178.704», "d", some 3⟩], quote := "The service and structural equipment are fixed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.704», "e", some 7⟩, rules := [{ kind := .duty, who := "IBC", what := "secure bottom discharge valves and protect discharge system", quote := "Bottom discharge valves must be secured in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.704», "f", some 8⟩, rules := [{ kind := .duty, who := "IBC", what := "be constructed to allow bottom-lifting or top-lifting", refs := [⟨UsLaw.Cfr.T49.«s178.811», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.812», "", none⟩], quote := "IBC design types must be constructed in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s178_705 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.705»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "a", some 0⟩, rules := [{ kind := .effect, who := "metal IBC", what := "apply to metal IBCs containing liquids and solids", quote := "provisions in this section apply to metal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "a/1", some 1⟩, rules := [{ kind := .effect, who := "11A, 11B, 11N", what := "designate solids loaded or discharged by gravity", quote := "11A, 11B, 11N for solids that are loaded" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "a/2", some 2⟩, rules := [{ kind := .effect, who := "21A, 21B, 21N", what := "designate solids loaded or discharged above 10 kPa", quote := "21A, 21B, 21N for solids that are loaded" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "a/3", some 3⟩, rules := [{ kind := .effect, who := "31A, 31B, 31N", what := "designate metal IBC types for liquids", quote := "31A, 31B, 31N for liquids" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "b/1", some 5⟩, rules := [{ kind := .definition, who := "Metal IBC", what := "IBC with metal body and appropriate equipment", quote := "Metal IBC means an IBC with a metal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "b/2", some 6⟩, rules := [{ kind := .definition, who := "Protected", what := "providing IBC body additional external impact/abrasion protection", quote := "Protected means providing the IBC body with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "c/1", some 8⟩, rules := [{ kind := .duty, who := "metal IBC body manufacturer", what := "make body of ductile metal materials and integrity-maintaining welds", quote := "body must be made of ductile metal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "c/1/i", some 9⟩, rules := [{ kind := .prohibition, who := "metal IBC body manufacturer", what := "use dissimilar metals causing deterioration affecting integrity", quote := "dissimilar metals must not result in deterioration" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "c/1/ii", some 10⟩, rules := [{ kind := .prohibition, who := "aluminum IBC", what := "have unprotected rustable steel movable parts", cond := ["intended to contain flammable liquids"], quote := "must have no movable parts, such as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "c/1/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "c/1/iii/A", some 12⟩, rules := [{ kind := .duty, who := "metal IBC body manufacturer", what := "ensure steel percentage elongation is >= 10000/Rm, min 20%", quote := "percentage elongation at fracture must not be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "c/1/iii/B", some 13⟩, rules := [{ kind := .duty, who := "metal IBC body manufacturer", what := "ensure aluminum percentage elongation is >= 10000/(6Rm), min 8%", quote := "percentage elongation at fracture must not be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "c/1/iii/C", some 14⟩, rules := [{ kind := .duty, who := "test specimen handler", what := "take transversely to rolling direction and secure to formula", quote := "Specimens used to determine the elongation at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "c/1/iv", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "c/1/iv/A", some 16⟩, rules := [{ kind := .duty, who := "metal IBC manufacturer", what := "ensure reference steel wall thickness meets Table 1", cond := ["capacity exceeds 1500 liters"], quote := "wall thickness must not be less than" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "c/1/iv/B", some 17⟩, rules := [{ kind := .effect, who := "non-reference metal IBC", what := "minimum wall thickness is greater of 1.5mm or formula", cond := ["capacity exceeds 1500 liters"], refs := [⟨UsLaw.Cfr.T49.«s178.705», "c/1/iii/A", some 12⟩, ⟨UsLaw.Cfr.T49.«s178.705», "c/1/iv/A", some 16⟩], quote := "minimum wall thickness is the greater of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "c/1/iv/C", some 18⟩, rules := [{ kind := .duty, who := "metal IBC manufacturer", what := "use material standards minimum Rm1, up to +15% stainless", refs := [⟨UsLaw.Cfr.T49.«s178.705», "c/1/iv/B", some 17⟩], quote := "Rm1) must be the minimum value" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "c/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "c/2/i", some 20⟩, rules := [{ kind := .duty, who := "liquid metal IBC", what := "release sufficient vapor in fire engulfment to prevent rupture", quote := "IBCs must be capable of releasing a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "c/2/ii", some 21⟩, rules := [{ kind := .duty, who := "liquid metal IBC", what := "maintain start-to-discharge pressure between specified limits in vapor space", exc := ["fusible devices not only pressure relief source"], refs := [⟨UsLaw.Cfr.T49.«s173.35», "d", some 5⟩], quote := "start-to-discharge pressure may not be higher" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.705», "d", some 22⟩, rules := [{ kind := .prohibition, who := "metal IBC", what := "have capacity greater than 3,000 L or under 450 L", amt := "3000 L, 450 L", quote := "may not have a volumetric capacity greater" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s178_706 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.706»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.706», "a", some 0⟩, rules := [{ kind := .effect, who := "rigid plastic IBC", what := "apply to rigid plastic IBCs for solids/liquids", quote := "provisions in this section apply to rigid" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.706», "a/1", some 1⟩, rules := [{ kind := .effect, who := "11H1", what := "designate stackable rigid plastic IBC for gravity solids", quote := "11H1 fitted with structural equipment designed to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.706», "a/2", some 2⟩, rules := [{ kind := .effect, who := "11H2", what := "designate freestanding rigid plastic IBC for gravity solids", quote := "11H2 freestanding, for solids which are loaded" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.706», "a/3", some 3⟩, rules := [{ kind := .effect, who := "21H1", what := "designate stackable rigid plastic IBC for pressure solids", quote := "21H1 fitted with structural equipment designed to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.706», "a/4", some 4⟩, rules := [{ kind := .effect, who := "21H2", what := "designate freestanding rigid plastic IBC for pressure solids", quote := "21H2 freestanding, for solids which are loaded" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.706», "a/5", some 5⟩, rules := [{ kind := .effect, who := "31H1", what := "designate stackable rigid plastic IBC for liquids", quote := "31H1 fitted with structural equipment designed to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.706», "a/6", some 6⟩, rules := [{ kind := .effect, who := "31H2", what := "designate freestanding rigid plastic IBC for liquids", quote := "31H2 freestanding, for liquids." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.706», "b", some 7⟩, rules := [{ kind := .definition, who := "Rigid plastic IBCs", what := "IBC consisting of rigid plastic body and equipment", quote := "Rigid plastic IBCs consist of a rigid" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.706», "c", some 8⟩, rules := [{ kind := .duty, who := "rigid plastic IBC manufacturer", what := "use plastic of known specifications resistant to aging and UV", refs := [⟨UsLaw.Cfr.T49.«s173.24», "", none⟩], quote := "must be manufactured from plastic material of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.706», "c/1", some 9⟩, rules := [{ kind := .duty, who := "rigid plastic IBC manufacturer", what := "provide UV protection with compatible and lasting additives", cond := ["protection against ultraviolet radiation is necessary"], quote := "it must be provided by the addition" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.706», "c/2", some 10⟩, rules := [{ kind := .permission, who := "rigid plastic IBC manufacturer", what := "include additives to improve aging resistance without adverse effects", quote := "Additives may be included in the composition" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.706», "c/3", some 11⟩, rules := [{ kind := .prohibition, who := "rigid plastic IBC manufacturer", what := "use used material other than same-process regrind/residues", exc := ["approved by the Associate Administrator"], quote := "No used material other than production residues" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.706», "c/4", some 12⟩, rules := [{ kind := .duty, who := "liquid rigid plastic IBC", what := "release sufficient vapor to prevent rupture from excess pressure", quote := "capable of releasing a sufficient amount of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.706», "d", some 13⟩, rules := [{ kind := .prohibition, who := "rigid plastic IBC", what := "have capacity greater than 3,000 L or under 450 L", amt := "3000 L, 450 L", quote := "may not have a volumetric capacity greater" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s178_707 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.707»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "a", some 0⟩, rules := [{ kind := .effect, who := "composite IBC", what := "apply to composite IBCs intended for solids/liquids", refs := [⟨UsLaw.Cfr.T49.«s178.702», "a/2", some 2⟩], quote := "provisions in this section apply to composite" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "a/1", some 1⟩, rules := [{ kind := .effect, who := "11HZ1", what := "designates gravity solid IBC with rigid inner receptacle", quote := "11HZ1 Composite IBCs with a rigid plastic" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "a/2", some 2⟩, rules := [{ kind := .effect, who := "11HZ2", what := "designates gravity solid IBC with flexible inner receptacle", quote := "11HZ2 Composite IBCs with a flexible plastic" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "a/3", some 3⟩, rules := [{ kind := .effect, who := "21HZ1", what := "designates pressure solid IBC with rigid inner receptacle", quote := "21HZ1 Composite IBCs with a rigid plastic" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "a/4", some 4⟩, rules := [{ kind := .effect, who := "21HZ2", what := "designates pressure solid IBC with flexible inner receptacle", quote := "21HZ2 Composite IBCs with a flexible plastic" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "a/5", some 5⟩, rules := [{ kind := .effect, who := "31HZ1", what := "designates liquid composite IBC with rigid inner receptacle", quote := "31HZ1 Composite IBCs with a rigid plastic" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "a/6", some 6⟩, rules := [{ kind := .effect, who := "31HZ2", what := "designates liquid composite IBC with flexible inner receptacle", quote := "31HZ2 Composite IBCs with a flexible plastic" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "b/1", some 8⟩, rules := [{ kind := .definition, who := "composite IBC", what := "rigid outer packaging enclosing plastic inner receptacle", quote := "composite IBC is an IBC which consists" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "b/2", some 9⟩, rules := [{ kind := .definition, who := "plastic", what := "polymeric materials including plastic or rubber", quote := "term plastic means polymeric materials (i.e.," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "b/3", some 10⟩, rules := [{ kind := .definition, who := "rigid inner receptacle", what := "inner receptacle retaining shape empty without closures or outer casing", quote := "rigid” inner receptacle is an inner receptacle" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/1", some 12⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "construct outer packaging of rigid material protecting inner receptacle", quote := "outer packaging must consist of rigid material" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/2", some 13⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "design fully enclosing outer packaging to permit integrity assessment", quote := "fully enclosing outer packaging must be designed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/3", some 14⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "manufacture inner receptacle from known UV/aging-resistant plastic", refs := [⟨UsLaw.Cfr.T49.«s173.24», "", none⟩], quote := "inner receptacle must be manufactured from plastic" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/3/i", some 15⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "provide UV protection with compatible lasting additives if necessary", quote := "protection against ultraviolet radiation must be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/3/ii", some 16⟩, rules := [{ kind := .permission, who := "composite IBC manufacturer", what := "include additives improving aging resistance without adverse property effects", quote := "Additives may be included in the composition" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/3/iii", some 17⟩, rules := [{ kind := .prohibition, who := "composite IBC manufacturer", what := "use used material other than same-process regrind/residues", exc := ["approved by the Associate Administrator"], quote := "No used material, other than production residues" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/3/iv", some 18⟩, rules := [{ kind := .duty, who := "liquid composite IBC", what := "release sufficient vapor to prevent rupture from overpressurization", quote := "capable of releasing a sufficient amount of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/4", some 19⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "ensure outer packaging strength fits capacity, without damaging projections", quote := "strength of the construction material comprising the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/4/i", some 20⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "construct natural wood outer packaging of commercially dry seasoned wood", quote := "Outer packagings of natural wood must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/4/ii", some 21⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "construct plywood outer packaging of seasoned defect-free veneer", quote := "Outer packagings of plywood must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/4/iii", some 22⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "construct reconstituted wood outer packaging of water-resistant reconstituted wood", quote := "Outer packagings of reconstituted wood must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/4/iv", some 23⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "construct fiberboard packaging of strong solid or corrugated fiberboard", quote := "Fiberboard outer packagings must be constructed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/4/iv/A", some 24⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "ensure fiberboard water absorption does not exceed 155 g/m2", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Water resistance of the outer surface must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/4/iv/B", some 25⟩, rules := [{ kind := .permission, who := "composite IBC manufacturer", what := "use wooden frame, ends, or battens on fiberboard packaging", quote := "ends of fiberboard outer packagings may" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/4/iv/C", some 26⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "tape, lap and glue, or staple fiberboard joints", quote := "Manufacturers' joints in the bodies of outer" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/4/iv/D", some 27⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "provide appropriate overlap for lapped joints", quote := "Lapped joints must have an appropriate overlap" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/4/iv/E", some 28⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "use water-resistant adhesive when closing by gluing or taping", quote := "Where closing is effected by gluing or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/4/iv/F", some 29⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "ensure all fiberboard closures are sift-proof", quote := "All closures must be sift-proof." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/4/v", some 30⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "construct plastic outer packagings in accordance with c/3", refs := [⟨UsLaw.Cfr.T49.«s178.707», "c/3", some 14⟩], quote := "Outer packagings of plastic materials must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/5", some 31⟩, rules := [{ kind := .duty, who := "composite IBC pallet", what := "ensure pallet base is suitable for maximum gross mass", quote := "Any integral pallet base forming part of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/5/i", some 32⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "design pallet base to avoid protrusions causing damage", quote := "pallet or integral base must be designed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/5/ii", some 33⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "secure outer packaging to detachable pallet free from sharp protrusions", quote := "outer packaging must be secured to any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/5/iii", some 34⟩, rules := [{ kind := .permission, who := "composite IBC manufacturer", what := "use external strengthening devices to increase stacking performance", quote := "Strengthening devices, such as timber supports" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/5/iv", some 35⟩, rules := [{ kind := .duty, who := "composite IBC manufacturer", what := "distribute stacking loads without support by inner receptacle", quote := "load-bearing surfaces of IBCs intended for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "c/6", some 36⟩, rules := [{ kind := .prohibition, who := "type 31HZ2 composite IBC", what := "have capacity exceeding 1,250 L", amt := "1250 L", quote := "Intermediate IBCs of type 31HZ2 must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.707», "d", some 37⟩, rules := [{ kind := .prohibition, who := "composite IBC", what := "have capacity greater than 3,000 L or under 450 L", amt := "3000 L, 450 L", quote := "may not have a volumetric capacity greater" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s178_708 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.708»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "a", some 0⟩, rules := [{ kind := .effect, who := "11G fiberboard IBC", what := "apply to gravity solids fiberboard IBCs", quote := "provisions of this section apply to fiberboard" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Fiberboard IBCs", what := "fiberboard body with equipment and optional inner liner", quote := "Fiberboard IBCs consist of a fiberboard body" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Liner", what := "separate tube or bag inserted into body", quote := "Liner means a separate tube or bag," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "fiberboard IBC", what := "have top lifting devices", quote := "Top lifting devices are prohibited in fiberboard" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "c/2", some 6⟩, rules := [{ kind := .duty, who := "fiberboard IBC manufacturer", what := "construct of strong fiberboard with water absorption <= 155 g/m2", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Fiberboard IBCs must be constructed of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "c/2/i", some 7⟩, rules := [{ kind := .duty, who := "fiberboard IBC manufacturer", what := "ensure walls maintain minimum puncture resistance of 15 Joules", amt := "15 Joules", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "walls, including top and bottom, must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "c/2/ii", some 8⟩, rules := [{ kind := .duty, who := "fiberboard IBC manufacturer", what := "overlap and secure joints with water-resistant adhesive or protected staples", quote := "Manufacturers' joints in the bodies of IBCs" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "c/3", some 9⟩, rules := [{ kind := .duty, who := "fiberboard IBC liner", what := "ensure liner strength fits intended use with sift-proof joints", quote := "strength of the material used and the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "c/4", some 10⟩, rules := [{ kind := .duty, who := "fiberboard IBC pallet", what := "ensure pallet base supports mechanical handling at maximum mass", quote := "Any integral pallet base forming part of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "c/4/i", some 11⟩, rules := [{ kind := .duty, who := "fiberboard IBC manufacturer", what := "design pallet base to avoid protrusions causing damage", quote := "pallet or integral base must be designed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "c/4/ii", some 12⟩, rules := [{ kind := .duty, who := "fiberboard IBC manufacturer", what := "secure packaging to detachable pallet free from sharp protrusions", quote := "outer packaging must be secured to any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "c/4/iii", some 13⟩, rules := [{ kind := .permission, who := "fiberboard IBC manufacturer", what := "use external strengthening devices to increase stacking performance", quote := "Strengthening devices, such as timber supports" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "c/4/iv", some 14⟩, rules := [{ kind := .duty, who := "stackable fiberboard IBC", what := "design load-bearing surfaces to distribute loads stably", quote := "load-bearing surfaces of IBCs intended for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.708», "d", some 15⟩, rules := [{ kind := .prohibition, who := "fiberboard IBC", what := "have capacity greater than 3,000 L or under 450 L", amt := "3000 L, 450 L", quote := "may not have a volumetric capacity greater" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "a", some 0⟩, rules := [{ kind := .permission, who := "inner container", what := "be equipped with approved bottom outlet", quote := "may be equipped with a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "bottom outlet equipment", what := "project beyond appendix E limits", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "may not be more than" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "a/2", some 2⟩, rules := [{ kind := .duty, who := "bottom outlet", what := "be provided with liquid tight lower closure", quote := "must be provided with a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "a/3", some 3⟩, rules := [{ kind := .duty, who := "valve and operating mechanism", what := "be applied to outside bottom with lock", quote := "must be applied to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "a/4", some 4⟩, rules := [{ kind := .duty, who := "valve nozzle and valve body", what := "be cast, fabricated, or forged metal", quote := "must be of cast, fabricated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "a/5", some 5⟩, rules := [{ kind := .duty, who := "outlet nozzle or valve body", what := "provide threaded cap or bolted flange closure", amt := "1-inch", quote := "must be provided with threaded" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "a/6", some 6⟩, rules := [{ kind := .duty, who := "outlet nozzle extending below shell", what := "have cut V-shaped breakage groove", cond := ["extends below bottom outer shell"], amt := "1/4-inch, 15 inches", quote := "V-shaped breakage groove shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "a/7", some 7⟩, rules := [{ kind := .duty, who := "valve body", what := "have thickness preventing distortion and ensuring breakage", quote := "must be of a thickness" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "a/8", some 8⟩, rules := [{ kind := .prohibition, who := "valve", what := "have wings or stem below breakage groove", quote := "must have no wings or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "b", some 9⟩, rules := [{ kind := .permission, who := "inner container", what := "be equipped with approved bottom washout", quote := "may be equipped with bottom" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "b/1", some 10⟩, rules := [{ kind := .prohibition, who := "bottom washout equipment", what := "project beyond appendix E limits", quote := "may not be more than" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "b/2", some 11⟩, rules := [{ kind := .duty, who := "bottom washout", what := "be cast, forged, or fabricated metal", quote := "must be of cast, forged" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "b/3", some 12⟩, rules := [{ kind := .duty, who := "washout nozzle extending below shell", what := "have cut V-shaped breakage groove", cond := ["extends below bottom outer shell"], amt := "1/4-inch, 15 inches", quote := "V-shaped breakage groove shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "b/4", some 13⟩, rules := [{ kind := .duty, who := "closure plug and seat", what := "be readily accessible or removable for repairs", quote := "must be readily accessible or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "b/5", some 14⟩, rules := [{ kind := .duty, who := "washout nozzle closure", what := "be equipped with solid screw plug chained", amt := "3/4-inch, 1/4-inch", quote := "must be equipped with a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-18», "b/6", some 15⟩, rules := [{ kind := .permission, who := "joints between closures and seats", what := "be gasketed with suitable material", quote := "may be gasketed with suitable" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s178_709 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.709»,
+noncomputable def c_s179_220_20 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "a", some 0⟩, rules := [{ kind := .effect, who := "wooden IBC", what := "apply to wooden IBCs for gravity solids", quote := "provisions in this section apply to wooden" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "a/1", some 1⟩, rules := [{ kind := .effect, who := "11C", what := "designate natural wood IBC with inner liner", quote := "11C Natural wood with inner liner." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "a/2", some 2⟩, rules := [{ kind := .effect, who := "11D", what := "designate plywood IBC with inner liner", quote := "11D Plywood with inner liner." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "a/3", some 3⟩, rules := [{ kind := .effect, who := "11F", what := "designate reconstituted wood IBC with inner liner", quote := "11F Reconstituted wood with inner liner." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "b/1", some 5⟩, rules := [{ kind := .definition, who := "Wooden IBCs", what := "rigid or collapsible wooden body with inner liner", quote := "Wooden IBCs consist of a rigid or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "b/2", some 6⟩, rules := [{ kind := .definition, who := "Liner", what := "separate tube or bag inserted into body", quote := "Liner means a separate tube or bag," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "c/1", some 8⟩, rules := [{ kind := .prohibition, who := "wooden IBC", what := "have top lifting devices", quote := "Top lifting devices are prohibited in wooden" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "c/2", some 9⟩, rules := [{ kind := .duty, who := "wooden IBC manufacturer", what := "ensure materials and construction are appropriate to capacity and use", quote := "strength of the materials used and the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "c/2/i", some 10⟩, rules := [{ kind := .duty, who := "wooden IBC manufacturer", what := "construct with well-seasoned dry defect-free uncut or equivalent wood", quote := "Natural wood used in the construction of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "c/2/ii", some 11⟩, rules := [{ kind := .duty, who := "wooden IBC manufacturer", what := "construct plywood bodies with at least 3 plies and water-resistant adhesive", quote := "Plywood used in construction of bodies must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "c/2/iii", some 12⟩, rules := [{ kind := .duty, who := "wooden IBC manufacturer", what := "construct reconstituted wood bodies from water-resistant reconstituted wood", quote := "Reconstituted wood used in construction of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "c/2/iv", some 13⟩, rules := [{ kind := .duty, who := "wooden IBC manufacturer", what := "nail or secure firmly to corner posts or ends", quote := "Wooden IBCs must be firmly nailed or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "c/3", some 14⟩, rules := [{ kind := .duty, who := "wooden IBC liner", what := "ensure liner strength fits intended use with sift-proof joints", quote := "strength of the material used and the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "c/4", some 15⟩, rules := [{ kind := .duty, who := "wooden IBC pallet", what := "ensure pallet base supports mechanical handling at maximum mass", quote := "Any integral pallet base forming part of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "c/4/i", some 16⟩, rules := [{ kind := .duty, who := "wooden IBC manufacturer", what := "design pallet base to avoid protrusions causing damage", quote := "pallet or integral base must be designed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "c/4/ii", some 17⟩, rules := [{ kind := .duty, who := "wooden IBC manufacturer", what := "secure packaging to detachable pallet free from sharp protrusions", quote := "outer packaging must be secured to any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "c/4/iii", some 18⟩, rules := [{ kind := .permission, who := "wooden IBC manufacturer", what := "use external strengthening devices to increase stacking performance", quote := "Strengthening devices, such as timber supports" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "c/4/iv", some 19⟩, rules := [{ kind := .duty, who := "stackable wooden IBC", what := "design load-bearing surfaces to distribute loads stably", quote := "load-bearing surfaces of IBCs intended for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.709», "d", some 20⟩, rules := [{ kind := .prohibition, who := "wooden IBC", what := "have capacity greater than 3,000 L or under 450 L", amt := "3000 L, 450 L", quote := "may not have a volumetric capacity greater" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s178_71 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "ensure each UN pressure receptacle meets requirements of this section", refs := [⟨UsLaw.Cfr.T49.«s178.71», "", none⟩], quote := "Each UN pressure receptacle must meet" },
-        { kind := .permission, who := "person", what := "continue in use UN pressure receptacles and service equipment subject to qualification", quote := "may continue in use subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "b", some 1⟩, rules := [{ kind := .definition, who := "Alternative arrangement", what := "approval granted by Associate Administrator for MEGC designed to other requirements", quote := "Alternative arrangement means an approval granted" },
-        { kind := .definition, who := "Design type", what := "pressure receptacle design specified by particular pressure receptacle standard", quote := "Design type means a pressure receptacle" },
-        { kind := .definition, who := "Design type approval", what := "overall approval of manufacturer quality system and design type", quote := "Design type approval means an overall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "subject cylinders to proof pressure or hydraulic volumetric expansion test", exc := ["selected for batch testing"], when := "following final heat treatment", quote := "must be subjected to a proof" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "d/1", some 4⟩, rules := [{ kind := .duty, who := "person", what := "design and construct UN pressure receptacle equipment to withstand 1.5 test pressure", exc := ["pressure relief devices"], amt := "1.5 times", quote := "must be designed and constructed to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "d/2", some 5⟩, rules := [{ kind := .duty, who := "person", what := "configure or design service equipment to prevent damage resulting in release", quote := "Service equipment must be configured, or" },
-        { kind := .duty, who := "person", what := "make manifold piping leading to shut-off valves sufficiently flexible", quote := "Manifold piping leading to shut-off" },
-        { kind := .duty, who := "person", what := "secure filling and discharge valves and protective caps against unintended opening", quote := "must be secured against unintended opening" },
-        { kind := .duty, who := "person", what := "conform valves to ISO 10297 or specified standards and protect them", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s173.301b», "f", some 22⟩], quote := "The valves must conform to ISO" },
-        { kind := .duty, who := "person", what := "initially inspect and test valves in accordance with ISO 14246", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "valves must be initially inspected and" },
-        { kind := .duty, who := "person", what := "meet ISO 17879:2017(E) for self-closing valves with inherent protection", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 17879:2017(E) (IBR, see § 171.7" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "d/3", some 6⟩, rules := [{ kind := .duty, who := "person", what := "equip non-manually handled UN pressure receptacles with mechanical handling devices", quote := "must be equipped with devices (e.g.," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "d/4", some 7⟩, rules := [{ kind := .duty, who := "person", what := "equip pressure receptacles filled by volume with a level indicator", cond := ["filled by volume"], quote := "must be equipped with a level" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "e", some 8⟩, rules := [{ kind := .duty, who := "person", what := "structurally support and secure UN pressure receptacles assembled in bundles", quote := "UN pressure receptacles assembled in bundles" },
-        { kind := .duty, who := "person", what := "design frame to ensure stability under normal operating conditions", quote := "frame design must ensure stability under" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "e/1", some 9⟩, rules := [{ kind := .duty, who := "person", what := "retain bundle components securely and protect them from damage during transport", quote := "The frame must securely retain all" },
-        { kind := .duty, who := "person", what := "prevent cylinder movement or rotation causing undue strain on manifold", quote := "method of cylinder restraint must prevent" },
-        { kind := .duty, who := "person", what := "construct bundle assembly to withstand rough handling including drops or overturns", quote := "total assembly must be able to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "e/2", some 10⟩, rules := [{ kind := .duty, who := "person", what := "include handling and transportation features in bundle frame", quote := "frame must include features designed for" },
-        { kind := .duty, who := "person", what := "design lifting rings to withstand 2 times maximum gross weight", amt := "2 times", quote := "lifting rings must be designed to" },
-        { kind := .duty, who := "person", what := "design multi-ring bundles to achieve minimum 45 degree sling angle", amt := "45 degrees", quote := "minimum sling angle of 45 degrees" },
-        { kind := .duty, who := "person", what := "design four lifting rings strong enough to lift bundle by two", cond := ["four lifting rings are used"], quote := "their design must be strong enough" },
-        { kind := .duty, who := "person", what := "align diametrically opposite lifting rings with each other for shackle pins", cond := ["two or four lifting rings used"], quote := "diametrically opposite lifting rings must be" },
-        { kind := .duty, who := "person", what := "provide two forklift pockets per lift side positioned symmetrically to center", cond := ["bundle filled with forklift pockets"], amt := "2 pockets", quote := "must contain two forklift pockets on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "e/3", some 11⟩, rules := [{ kind := .duty, who := "person", what := "design frame structural members for vertical load of 2 times gross weight", amt := "2 times", quote := "members must be designed for a" },
-        { kind := .prohibition, who := "person", what := "exceed 0.9 times material yield strength for frame design stress levels", amt := "0.9 times", quote := "Design stress levels may not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "e/4", some 12⟩, rules := [{ kind := .prohibition, who := "person", what := "include protrusions from exterior frame structure that could cause hazard", quote := "frame must not contain any protrusions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "e/5", some 13⟩, rules := [{ kind := .duty, who := "person", what := "design frame to prevent collection of water or debris increasing tare weight", cond := ["bundles filled by weight"], quote := "frame design must prevent collection of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "e/6", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "allow bundle frame floor to buckle during normal operating conditions", quote := "floor of the bundle frame must" },
-        { kind := .duty, who := "person", what := "design bundle floor to allow drainage of water and debris", quote := "must allow for the drainage of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "e/7", some 15⟩, rules := [{ kind := .duty, who := "person", what := "secure movable doors or covers with latches resisting operational impact loads", cond := ["frame design includes movable doors"], quote := "they must be capable of being" },
-        { kind := .duty, who := "person", what := "make valves operated in normal service or emergency accessible", quote := "Valves that need to be operated" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "e/8", some 16⟩, rules := [{ kind := .effect, who := "bundles of cylinders", what := "marking requirements apply only to individual cylinders not assembly structure", quote := "marking requirements only apply to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "f", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "f/1", some 18⟩, rules := [{ kind := .duty, who := "person", what := "conform refillable welded steel cylinders to ISO 4706", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 4706: Gas cylinders—Refillable welded" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "f/2", some 19⟩, rules := [{ kind := .duty, who := "person", what := "conform refillable welded stainless steel cylinders to ISO 18172-1", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 18172-1: Gas cylinders—Refillable welded" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "f/3", some 20⟩, rules := [{ kind := .duty, who := "person", what := "conform refillable welded aluminum-alloy cylinders to ISO 20703", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 20703: Gas cylinders—Refillable welded" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "f/4", some 21⟩, rules := [{ kind := .duty, who := "person", what := "conform welded steel pressure drums to ISO 21172-1:2015 and Amd 1:2018", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 21172-1:2015(E) Gas cylinders—Welded steel" },
-        { kind := .permission, who := "person", what := "use ISO 21172-1:2015 without amendment until December 31, 2026", when := "until December 31, 2026", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Until December 31, 2026, the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "g", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "g/1", some 23⟩, rules := [{ kind := .duty, who := "person", what := "conform UN refillable seamless steel cylinders to ISO 9809-1:2019(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 9809-1:2019(E), Gas cylinders—Refillable seamless" },
-        { kind := .permission, who := "person", what := "manufacture cylinder conforming to ISO 9809-1:2010(E) until December 31, 2026", when := "until December 31, 2026", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Until December 31, 2026, the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "g/2", some 24⟩, rules := [{ kind := .duty, who := "person", what := "conform UN refillable seamless steel cylinders and tubes to ISO 9809-2:2019(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 9809-2:2019(E), Gas cylinders—Design, construction," },
-        { kind := .permission, who := "person", what := "manufacture cylinder conforming to ISO 9809-2:2010 until December 31, 2026", when := "until December 31, 2026", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Until December 31, 2026, the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "g/3", some 25⟩, rules := [{ kind := .duty, who := "person", what := "conform UN refillable seamless steel cylinders and tubes to ISO 9809-3:2019(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 9809-3:2019(E), Gas cylinders—Design, construction," },
-        { kind := .permission, who := "person", what := "conform cylinder to ISO 9809-3:2010(E) instead until December 31, 2026", when := "until December 31, 2026", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Until December 31, 2026, a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "g/4", some 26⟩, rules := [{ kind := .duty, who := "person", what := "conform UN refillable seamless stainless steel cylinders to ISO 9809-4:2014(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 9809-4:2014(E), Gas cylinders—Refillable seamless" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "h", some 27⟩, rules := [{ kind := .duty, who := "person", what := "conform UN refillable seamless aluminum cylinders to ISO 7866:2012(E) as modified", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "must conform to ISO 7866:2012(E) as" },
-        { kind := .prohibition, who := "person", what := "use Aluminum alloy 6351-T6 or equivalent", quote := "use of Aluminum alloy 6351-T6" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "i", some 28⟩, rules := [{ kind := .duty, who := "person", what := "conform UN non-refillable metal cylinders to ISO 11118:2015(E) with Amd 1:2019", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "must conform to ISO 11118:2015(E) Gas" },
-        { kind := .permission, who := "person", what := "use ISO 11118:2015 without supplemental amendment until December 31, 2026", when := "until December 31, 2026", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Until December 31, 2026, the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "j", some 29⟩, rules := [{ kind := .duty, who := "person", what := "conform UN refillable seamless steel tubes to ISO 11120:2015(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "must conform to ISO 11120:2015(E) Gas" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "k", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "k/1", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "k/1/i", some 32⟩, rules := [{ kind := .duty, who := "person", what := "conform UN acetylene cylinder shell to ISO 9809-1:2019(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 9809-1:2019(E) Gas cylinders—Refillable seamless" },
-        { kind := .permission, who := "person", what := "manufacture cylinder conforming to ISO 9809-1:2010(E) until December 31, 2026", when := "until December 31, 2026", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Until December 31, 2026, the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "k/1/ii", some 33⟩, rules := [{ kind := .duty, who := "person", what := "conform UN acetylene cylinder shell to ISO 9809-3:2019(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 9809-3:2019(E) Gas cylinders—Design, construction," },
-        { kind := .permission, who := "person", what := "manufacture cylinder conforming to ISO 9809-3:2010(E) until December 31, 2026", when := "until December 31, 2026", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Until December 31, 2026, the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "k/2", some 34⟩, rules := [{ kind := .duty, who := "person", what := "conform porous mass in acetylene cylinder to ISO 3807:2013(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "porous mass in an acetylene cylinder" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "l/1", some 36⟩, rules := [{ kind := .duty, who := "person", what := "design UN composite cylinders and tubes for design life of >= 15 years", amt := ">= 15 years", quote := "designed for a design life of" },
-        { kind := .prohibition, who := "person", what := "fill composite cylinders and tubes after 15 years from manufacture", exc := ["design passed service life test program"], when := "after 15 years from manufacture", quote := "must not be filled after 15" },
-        { kind := .duty, who := "person", what := "include service life test program specifying inspections in initial approval", quote := "The service life test program must" },
-        { kind := .duty, who := "person", what := "obtain competent authority approval of service life test program and results", quote := "program and the results must be" },
-        { kind := .prohibition, who := "person", what := "extend service life of composite cylinder or tube beyond initial design life", quote := "must not be extended beyond its" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "l/1/i", some 37⟩, rules := [{ kind := .duty, who := "person", what := "conform composite cylinders and tubes to ISO 11119-1:2012(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 11119-1:2012(E) (IBR, see § 171.7" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "l/1/ii", some 38⟩, rules := [{ kind := .duty, who := "person", what := "conform composite cylinders and tubes to ISO 11119-2:2012(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 11119-2:2012(E) (ISO 11119-2:2012/Amd.1:2014(E)) (IBR, see" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "l/1/iii", some 39⟩, rules := [{ kind := .duty, who := "person", what := "conform composite cylinders and tubes to ISO 11119-3:2013(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 11119-3:2013(E) (IBR, see § 171.7" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "l/1/iv", some 40⟩, rules := [{ kind := .duty, who := "person", what := "conform composite cylinders and tubes to ISO 11119-4:2016(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 11119-4:2016(E) (IBR, see § 171.7" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "l/2", some 41⟩, rules := [{ kind := .duty, who := "person", what := "mark underwater composite gas cylinders with UW", quote := "must bear the “UW” mark" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "m", some 42⟩, rules := [{ kind := .duty, who := "person", what := "conform metal hydride storage systems to ISO 16111:2018(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "storage systems must conform to ISO" },
-        { kind := .permission, who := "person", what := "manufacture UN metal hydride storage system under ISO 16111:2008 until Dec 31 2026", when := "until December 31, 2026", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Until December 31, 2026, the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "n", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "n/1", some 44⟩, rules := [{ kind := .duty, who := "person", what := "conform adsorbed gas cylinders to ISO 11513:2019", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 11513:2019, Gas cylinders—Refillable welded" },
-        { kind := .permission, who := "person", what := "manufacture cylinder conforming to ISO 11513:2011(E) until December 31, 2026", when := "until December 31, 2026", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Until December 31, 2026, the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "n/2", some 45⟩, rules := [{ kind := .duty, who := "person", what := "conform adsorbed gas cylinders to ISO 9809-1:2019(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 9809-1:2019(E): Gas cylinders—Refillable seamless" },
-        { kind := .permission, who := "person", what := "manufacture cylinder conforming to ISO 9809-1:2010(E) until December 31, 2026", when := "until December 31, 2026", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Until December 31, 2026, the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "o", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "o/1", some 47⟩, rules := [{ kind := .duty, who := "person", what := "apply ISO 11114-1:2012(E) and Amd 1:2017(E) for material compatibility", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 11114-1:2012(E) and 11114-1:2012/Amd 1:2017(E)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "o/2", some 48⟩, rules := [{ kind := .duty, who := "person", what := "apply ISO 11114-2:2013(E) for material compatibility", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ISO 11114-2:2013(E) (IBR, see § 171.7" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "p", some 49⟩, rules := [{ kind := .duty, who := "person", what := "conform closures and their protection to 49 CFR 173.301(f)", refs := [⟨UsLaw.Cfr.T49.«s173.301», "f", some 17⟩], quote := "Closures and their protection must conform" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q", some 50⟩, rules := [{ kind := .duty, who := "person", what := "mark UN refillable pressure receptacles clearly, legibly, and permanently as specified", amt := ">= 2.5 mm", quote := "UN refillable pressure receptacles must be" },
-        { kind := .prohibition, who := "person", what := "create harmful stress concentrations via marking depth", quote := "depth of the markings must not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/1", some 51⟩, rules := [{ kind := .duty, who := "person", what := "mark UN packaging symbol on refillable pressure receptacle", quote := "The UN packaging symbol." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/2", some 52⟩, rules := [{ kind := .duty, who := "person", what := "mark ISO standard used for design, construction and testing", quote := "The ISO standard, for example ISO" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/3", some 53⟩, rules := [{ kind := .duty, who := "person", what := "mark country of approval with letters USA if US-approved", quote := "The letters “USA” must be marked" },
-        { kind := .duty, who := "manufacturer", what := "obtain approval number from Associate Administrator and mark following country mark", quote := "manufacturer must obtain an approval number" },
-        { kind := .permission, who := "person", what := "mark each country of approval separated by a comma", cond := ["approved by multiple national authorities"], quote := "may contain the mark of each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/4", some 54⟩, rules := [{ kind := .duty, who := "person", what := "mark identity mark or stamp of IIA", quote := "identity mark or stamp of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/5", some 55⟩, rules := [{ kind := .duty, who := "person", what := "mark date of initial inspection in four-digit year and two-digit month", quote := "date of the initial inspection, the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/6", some 56⟩, rules := [{ kind := .duty, who := "person", what := "mark test pressure in bar preceded by PH and followed by BAR", quote := "test pressure in bar, preceded by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/7", some 57⟩, rules := [{ kind := .duty, who := "person", what := "mark rated charging pressure in bar preceded by RCP and followed by BAR", quote := "rated charging pressure of the metal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/8", some 58⟩, rules := [{ kind := .duty, who := "person", what := "mark empty weight in kg followed by KG", exc := ["acetylene cylinders"], quote := "empty weight is the mass of" },
-        { kind := .duty, who := "person", what := "mark tare weight in kg rounded down to two significant figures", cond := ["acetylene cylinders"], quote := "For acetylene cylinders, the tare weight" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/9", some 59⟩, rules := [{ kind := .duty, who := "person", what := "mark minimum wall thickness in mm followed by MM", exc := ["composite cylinders", "water capacity <= 1.0 L"], amt := "<= 1.0 L", quote := "minimum wall thickness of the pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/10", some 60⟩, rules := [{ kind := .duty, who := "person", what := "mark working pressure in bar preceded by PW", cond := ["transport of compressed gases or UN 1001 acetylene"], quote := "working pressure in bar, proceeded by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/11", some 61⟩, rules := [{ kind := .duty, who := "person", what := "mark water capacity in liters rounded down to three figures followed by L", cond := ["liquefied gases"], quote := "For liquefied gases, the water capacity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/12", some 62⟩, rules := [{ kind := .duty, who := "person", what := "mark identification of cylinder thread type", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Identification of the cylinder thread type" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/13", some 63⟩, rules := [{ kind := .duty, who := "person", what := "mark country of manufacture with USA if manufactured in US", quote := "letters “USA” must be marked on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/14", some 64⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark serial number assigned by manufacturer", quote := "serial number assigned by the manufacturer" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/15", some 65⟩, rules := [{ kind := .duty, who := "person", what := "mark letter H showing compatibility of steel", cond := ["steel pressure receptacles"], refs := [⟨UsLaw.Cfr.T49.«s178.71», "o/1", some 47⟩], quote := "letter “H” showing compatibility of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/16", some 66⟩, rules := [{ kind := .duty, who := "person", what := "mark identification of aluminum alloy", cond := ["applicable"], quote := "Identification of aluminum alloy, if applicable." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/17", some 67⟩, rules := [{ kind := .duty, who := "person", what := "mark stamp for nondestructive testing", cond := ["applicable"], quote := "Stamp for nondestructive testing, if applicable." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/18", some 68⟩, rules := [{ kind := .duty, who := "person", what := "mark stamp for underwater use of composite cylinders", cond := ["applicable"], quote := "Stamp for underwater use of composite" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/19", some 69⟩, rules := [{ kind := .duty, who := "person", what := "mark expiration date preceded by FINAL", cond := ["metal hydride storage systems with limited life"], quote := "date of expiration indicated by the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/20", some 70⟩, rules := [{ kind := .duty, who := "person", what := "mark FINAL followed by design life", cond := ["composite cylinders or tubes with limited design life"], quote := "letters “FINAL” followed by the design" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "q/21", some 71⟩, rules := [{ kind := .duty, who := "person", what := "mark SERVICE followed by date 15 years from manufacture", cond := ["composite cylinder design life > 15 years or non-limited"], amt := "15 years", quote := "letters “SERVICE” followed by the date" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "r", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "r/1", some 73⟩, rules := [{ kind := .duty, who := "person", what := "place manufacturing marks consecutively in top grouping", refs := [⟨UsLaw.Cfr.T49.«s178.71», "q/13", some 63⟩, ⟨UsLaw.Cfr.T49.«s178.71», "q/19", some 69⟩], quote := "top grouping contains manufacturing marks and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "r/2", some 74⟩, rules := [{ kind := .duty, who := "person", what := "place operational marks in middle grouping", refs := [⟨UsLaw.Cfr.T49.«s178.71», "q/6", some 56⟩, ⟨UsLaw.Cfr.T49.«s178.71», "q/11", some 61⟩], quote := "middle grouping contains operational marks described" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "r/3", some 75⟩, rules := [{ kind := .duty, who := "person", what := "place certification marks consecutively in bottom grouping", refs := [⟨UsLaw.Cfr.T49.«s178.71», "q/1", some 51⟩, ⟨UsLaw.Cfr.T49.«s178.71», "q/5", some 55⟩], quote := "bottom grouping contains certification marks and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "s", some 76⟩, rules := [{ kind := .permission, who := "person", what := "place other markings in low stress non-sidewall areas not conflicting with required", quote := "Other markings are allowed in areas" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "t", some 77⟩, rules := [{ kind := .duty, who := "person", what := "mark UN non-refillable pressure receptacles clearly and legibly as prescribed", refs := [⟨UsLaw.Cfr.T49.«s178.71», "q", some 50⟩], quote := "UN non-refillable pressure receptacle must be" },
-        { kind := .permission, who := "person", what := "mark UN non-refillable pressure receptacle by permanent stenciling", quote := "permanent stenciling is authorized. Except when" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "t/1", some 78⟩, rules := [{ kind := .duty, who := "person", what := "mark markings and sequence in q/1 through q/19 with specified exceptions", refs := [⟨UsLaw.Cfr.T49.«s178.71», "q/1", some 51⟩, ⟨UsLaw.Cfr.T49.«s178.71», "q/19", some 69⟩], quote := "marking requirements and sequence listed in" },
-        { kind := .permission, who := "person", what := "replace serial number marking with batch number", refs := [⟨UsLaw.Cfr.T49.«s178.71», "q/14", some 64⟩], quote := "serial number marking in paragraph (q)(14)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "t/2", some 79⟩, rules := [{ kind := .duty, who := "person", what := "mark receptacle with DO NOT REFILL in letters >= 5 mm", amt := ">= 5 mm", quote := "words “DO NOT REFILL” in letters" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "t/3", some 80⟩, rules := [{ kind := .permission, who := "person", what := "substitute required marking with label or reduce size under ISO 7225", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "substitute the marking required by this" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "t/4", some 81⟩, rules := [{ kind := .duty, who := "person", what := "stencil federal penalty statement on non-refillable pressure receptacle", amt := "$500000; 5 years", refs := [⟨UsLaw.Usc.T49.«s5124», "", none⟩], quote := "legibly marked by stenciling the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "u/1", some 83⟩, rules := [{ kind := .duty, who := "person", what := "mark individual cylinders in bundle in accordance with paragraphs (q) through (t)", refs := [⟨UsLaw.Cfr.T49.«s178.71», "q", some 50⟩, ⟨UsLaw.Cfr.T49.«s178.71», "t", some 77⟩], quote := "marked in accordance with paragraphs (q)," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "u/2", some 84⟩, rules := [{ kind := .duty, who := "person", what := "permanently mark refillable UN bundles on frame plate clearly and legibly", amt := ">= 5 mm; >= 10 mm", quote := "Refillable UN bundles of cylinders must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "u/2/i", some 85⟩, rules := [{ kind := .duty, who := "person", what := "mark UN packaging symbol on refillable bundle plate", quote := "The UN packaging symbol;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "u/2/ii", some 86⟩, rules := [{ kind := .duty, who := "person", what := "mark ISO standard used for design, construction and testing on bundle plate", quote := "ISO standard, for example ISO 9809-1," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "u/2/iii", some 87⟩, rules := [{ kind := .duty, who := "person", what := "mark country of approval with USA on bundle plate if US-approved", quote := "letters “USA” must be marked on" },
-        { kind := .duty, who := "manufacturer", what := "obtain approval number and mark after country code on bundle plate", quote := "manufacturer must obtain an approval number" },
-        { kind := .permission, who := "person", what := "mark each country of approval separated by comma on bundle plate", cond := ["approved by multiple national authorities"], quote := "may contain the mark of each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "u/2/iv", some 88⟩, rules := [{ kind := .duty, who := "person", what := "mark identity mark or stamp of IIA on bundle plate", quote := "identity mark or stamp of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "u/2/v", some 89⟩, rules := [{ kind := .duty, who := "person", what := "mark initial inspection date in four-digit year and two-digit month on bundle", quote := "date of the initial inspection, the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "u/2/vi", some 90⟩, rules := [{ kind := .duty, who := "person", what := "mark test pressure in bar preceded by PH and followed by BAR on bundle", quote := "test pressure in bar, preceded by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "u/2/vii", some 91⟩, rules := [{ kind := .duty, who := "person", what := "mark working pressure in bar preceded by PW on bundle", cond := ["compressed gases or UN 1001 acetylene"], quote := "working pressure in bar, proceeded by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "u/2/viii", some 92⟩, rules := [{ kind := .duty, who := "person", what := "mark water capacity in liters rounded down followed by L on bundle", cond := ["liquefied gases"], quote := "water capacity in liters expressed to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "u/2/ix", some 93⟩, rules := [{ kind := .duty, who := "person", what := "mark total mass of frame and attached parts or tare mass for acetylene", quote := "total mass of the frame of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "u/2/x", some 94⟩, rules := [{ kind := .duty, who := "person", what := "mark country of manufacture with USA on bundle plate if made in US", quote := "country of manufacture. The letters “USA”" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "u/2/xi", some 95⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark serial number assigned by manufacturer on bundle plate", quote := "serial number assigned by the manufacturer;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "u/2/xii", some 96⟩, rules := [{ kind := .duty, who := "person", what := "mark letter H showing compatibility of steel on bundle plate", cond := ["steel pressure receptacles"], quote := "letter “H” showing compatibility of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "v", some 97⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "v/1", some 98⟩, rules := [{ kind := .duty, who := "person", what := "place bundle manufacturing marks consecutively in top grouping", refs := [⟨UsLaw.Cfr.T49.«s178.71», "u/2/x", some 94⟩, ⟨UsLaw.Cfr.T49.«s178.71», "u/2/xii", some 96⟩], quote := "top grouping contains manufacturing marks and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "v/2", some 99⟩, rules := [{ kind := .duty, who := "person", what := "place bundle operational marks in middle grouping with working pressure preceding test pressure", refs := [⟨UsLaw.Cfr.T49.«s178.71», "u/2/vi", some 90⟩, ⟨UsLaw.Cfr.T49.«s178.71», "u/2/ix", some 93⟩], quote := "middle grouping contains operational marks described" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.71», "v/3", some 100⟩, rules := [{ kind := .duty, who := "person", what := "place bundle certification marks consecutively in bottom grouping", refs := [⟨UsLaw.Cfr.T49.«s178.71», "u/2/i", some 85⟩, ⟨UsLaw.Cfr.T49.«s178.71», "u/2/v", some 89⟩], quote := "bottom grouping contains certification marks and" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100] }
-
-noncomputable def c_s178_710 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.710»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "a", some 0⟩, rules := [{ kind := .effect, who := "flexible IBC", what := "section applies to flexible IBCs containing solid hazardous materials", quote := "provisions of this section apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "a/1", some 1⟩, rules := [{ kind := .definition, who := "13H1", what := "woven plastic without coating or liner", quote := "13H1 woven plastic without coating" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "a/2", some 2⟩, rules := [{ kind := .definition, who := "13H2", what := "woven plastic, coated", quote := "13H2 woven plastic, coated." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "a/3", some 3⟩, rules := [{ kind := .definition, who := "13H3", what := "woven plastic with liner", quote := "13H3 woven plastic with liner." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "a/4", some 4⟩, rules := [{ kind := .definition, who := "13H4", what := "woven plastic, coated and with liner", quote := "13H4 woven plastic, coated and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "a/5", some 5⟩, rules := [{ kind := .definition, who := "13H5", what := "plastic film", quote := "13H5 plastic film." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "a/6", some 6⟩, rules := [{ kind := .definition, who := "13L1", what := "textile without coating or liner", quote := "13L1 textile without coating or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "a/7", some 7⟩, rules := [{ kind := .definition, who := "13L2", what := "textile, coated", quote := "13L2 textile, coated." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "a/8", some 8⟩, rules := [{ kind := .definition, who := "13L3", what := "textile with liner", quote := "13L3 textile with liner." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "a/9", some 9⟩, rules := [{ kind := .definition, who := "13L4", what := "textile, coated and with liner", quote := "13L4 textile, coated and with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "a/10", some 10⟩, rules := [{ kind := .definition, who := "13M1", what := "paper, multiwall", quote := "13M1 paper, multiwall." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "a/11", some 11⟩, rules := [{ kind := .definition, who := "13M2", what := "paper, multiwall, water resistant", quote := "13M2 paper, multiwall, water resistant." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "b", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "b/1", some 13⟩, rules := [{ kind := .definition, who := "Flexible IBCs", what := "body of film, woven plastic/fabric, paper, with service/handling equipment", quote := "Flexible IBCs consist of a body" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "b/2", some 14⟩, rules := [{ kind := .definition, who := "Woven plastic", what := "material made from stretched tapes or monofilaments", quote := "Woven plastic means a material" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "b/3", some 15⟩, rules := [{ kind := .definition, who := "Handling device", what := "sling, loop, eye, or frame attached to or continuing IBC body", quote := "Handling device means any sling," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "c", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "c/1", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "material strength and construction must be appropriate to capacity and use", quote := "strength of the material and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "c/2", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "materials after 24-hr water immersion must retain 85% tensile strength", scope := "types 13M1 and 13M2", quote := "retain at least 85 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "c/3", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "stitch or form seams by heat sealing, gluing, and secure ends", quote := "Seams must be stitched or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "c/4", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure flexible IBCs resist aging and ultraviolet radiation degradation", refs := [⟨UsLaw.Cfr.T49.«s173.24», "", none⟩], quote := "must be resistant to aging" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "c/5", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide UV protection by compatible pigments or inhibitors", scope := "plastic flexible IBCs", quote := "protection against ultraviolet radiation must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "c/6", some 22⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "not use used material other than production residues or regrind", scope := "plastic flexible IBCs", quote := "No used material other than" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "c/7", some 23⟩, rules := [{ kind := .prohibition, who := "person filling", what := "not exceed 2:1 ratio of height to width when filled", when := "when filled", quote := "ratio of height to width" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.710», "d", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "volumetric capacity between 56 L and 3,000 L, tested to >= 50 kg", quote := "May not have a volumetric" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s178_74 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.74»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "a/1", some 1⟩, rules := [{ kind := .duty, who := "new MEGC design type", what := "have a design approval certificate", quote := "must have a design approval certificate" },
-        { kind := .duty, who := "owner or manufacturer", what := "apply to an approved approval agency", quote := "must apply to an approval agency" },
-        { kind := .effect, who := "design approval certificate", what := "valid for entire series", cond := ["manufactured without change in design"], quote := "valid for the entire series" },
-        { kind := .duty, who := "design approval certificate", what := "refer to report, materials, standards, number", quote := "certificate must refer to the prototype" },
-        { kind := .power, who := "Associate Administrator", what := "vary compliance requirements or test methods", cond := ["level of safety is equivalent or exceeds requirements"], quote := "may be varied when the level" },
-        { kind := .permission, who := "design approval", what := "serve for approval of smaller MEGCs", cond := ["same materials, thickness, fabrication, identical supports"], quote := "may serve for the approval" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include two complete copies of drawings, calculations, data", quote := "Two complete copies of all engineering" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include manufacturer's serial number for each MEGC", quote := "manufacturer's serial number that will be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "include statement whether previously judged unacceptable", quote := "statement as to whether the design" },
-        { kind := .duty, who := "applicant", what := "document affirmative statement with details of non-acceptance", cond := ["affirmative statement"], quote := "Affirmative statements must be documented" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "b", some 6⟩, rules := [{ kind := .duty, who := "approval agency", what := "review application for design type approval", quote := "must review the application for design" },
-        { kind := .duty, who := "approval agency", what := "return incomplete application to applicant with reasons", cond := ["application is incomplete"], quote := "incomplete application will be returned to" },
-        { kind := .duty, who := "approval agency", what := "prepare MEGC design approval certificate", cond := ["application complete and requirements met"], quote := "must prepare a MEGC design approval" },
-        { kind := .duty, who := "approval agency and manufacturer", what := "maintain copy of approved drawings, calculations, data", cond := ["Associate Administrator approves application"], amt := "at least 20 years", quote := "each maintain a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "c", some 7⟩, rules := [{ kind := .duty, who := "approval agency", what := "ensure MEGC conforms to design type approval", quote := "responsible for ensuring that the MEGC" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "c/1", some 8⟩, rules := [{ kind := .duty, who := "approval agency", what := "witness all tests required for MEGC approval", refs := [⟨UsLaw.Cfr.T49.«s178.75», "", none⟩], quote := "Witness all tests required for the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "c/2", some 9⟩, rules := [{ kind := .duty, who := "approval agency", what := "ensure MEGC fabricated in conformance with approved data", quote := "Ensure, through appropriate inspection, that each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "c/3", some 10⟩, rules := [{ kind := .duty, who := "approval agency", what := "determine and ensure MEGC suitable for intended use", quote := "Determine and ensure that the MEGC" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "c/4", some 11⟩, rules := [{ kind := .duty, who := "approval agency", what := "apply name, mark, date to identification plate", when := "upon successful completion of requirements", quote := "Apply its name, identifying mark or" },
-        { kind := .duty, who := "approval agency", what := "indicate Alternate Arrangements on identification plate", refs := [⟨UsLaw.Cfr.T49.«s178.75», "j", some 63⟩, ⟨UsLaw.Cfr.T49.«s178.74», "a", some 0⟩], quote := "must be indicated on the metal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "c/5", some 12⟩, rules := [{ kind := .duty, who := "approval agency", what := "prepare approval certificate for MEGC or series", quote := "Prepare an approval certificate for each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "c/5/i", some 13⟩, rules := [{ kind := .duty, who := "approval agency", what := "include plate information on approval certificate", refs := [⟨UsLaw.Cfr.T49.«s178.75», "j", some 63⟩], quote := "information displayed on the metal identification" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "c/5/ii", some 14⟩, rules := [{ kind := .duty, who := "approval agency", what := "include framework test results on approval certificate", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "results of the applicable framework test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "c/5/iii", some 15⟩, rules := [{ kind := .duty, who := "approval agency", what := "include initial inspection and test results on certificate", refs := [⟨UsLaw.Cfr.T49.«s178.74», "h", some 42⟩], quote := "results of the initial inspection and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "c/5/iv", some 16⟩, rules := [{ kind := .duty, who := "approval agency", what := "include impact test results on approval certificate", refs := [⟨UsLaw.Cfr.T49.«s178.75», "i/4", some 62⟩], quote := "results of the impact test specified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "c/5/v", some 17⟩, rules := [{ kind := .duty, who := "approval agency", what := "include certification documents for cylinders and tubes", quote := "Certification documents verifying that the cylinders" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "c/5/vi", some 18⟩, rules := [{ kind := .duty, who := "approval agency", what := "include certification statement on approval certificate", quote := "statement that the approval agency certifies" },
-        { kind := .effect, who := "approval certificate", what := "valid for entire series of MEGCs", cond := ["manufactured without change in design type"], quote := "certificate may be valid for the" },
-        { kind := .duty, who := "approval agency", what := "include country sign and registration number in approval number", quote := "approval number must consist of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "c/6", some 19⟩, rules := [{ kind := .duty, who := "approval agency", what := "retain copy of approval certificate on file", amt := "at least 20 years", quote := "Retain on file a copy of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "d", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with applicable MEGC specifications", quote := "responsible for compliance with the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "d/1", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with applicable ISO standard requirements", refs := [⟨UsLaw.Cfr.T49.«s178.71», "", none⟩], quote := "Comply with all the requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "d/2", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "obtain and use approval agency", quote := "Obtain and use an approval agency" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "d/3", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide statement in data report certifying MEGC compliance", quote := "Provide a statement in the manufacturers'" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "d/4", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "retain records for MEGCs", amt := "at least 20 years", quote := "Retain records for the MEGCs for" },
-        { kind := .duty, who := "manufacturer", what := "provide copies of records upon request", cond := ["required by specification"], quote := "must provide copies of the records" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "e", some 25⟩, rules := [{ kind := .duty, who := "Associate Administrator", what := "notify applicant in writing with denial reasons", cond := ["Associate Administrator finds MEGC not approved"], quote := "will notify the applicant in writing" },
-        { kind := .permission, who := "manufacturer", what := "request reconsideration of denial decision", quote := "manufacturer may request that the Associate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "e/1", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "file reconsideration request in English within 90 days", when := "within 90 days of receipt", quote := "Be written in English and filed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "e/2", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state in detail alleged errors of fact and law", quote := "State in detail any alleged errors" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "e/3", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "enclose additional supporting information in request", quote := "Enclose any additional information needed to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "f/1", some 30⟩, rules := [{ kind := .right, who := "manufacturer", what := "appeal reconsideration denial to PHMSA Administrator", quote := "reconsideration request is denied may appeal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "f/1/i", some 31⟩, rules := [{ kind := .duty, who := "manufacturer", what := "file appeal in writing within 90 days", when := "within 90 days of receipt", quote := "Be in writing and filed within" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "f/1/ii", some 32⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state in detail alleged errors in appeal", quote := "State in detail any alleged errors" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "f/1/iii", some 33⟩, rules := [{ kind := .duty, who := "manufacturer", what := "enclose additional supporting information in appeal", quote := "Enclose any additional information needed to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "f/1/iv", some 34⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state modification of final decision sought", quote := "State in detail the modification of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "f/2", some 35⟩, rules := [{ kind := .power, who := "PHMSA Administrator", what := "grant or deny relief and inform appellant in writing", quote := "Administrator will grant or deny the" },
-        { kind := .effect, who := "Administrator's decision", what := "is final administrative action", quote := "Administrator's decision is the final administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "g/1", some 37⟩, rules := [{ kind := .duty, who := "MEGC owner", what := "inform approval agency and request modification certification", when := "prior to modification", quote := "owner must inform the approval agency" },
-        { kind := .duty, who := "MEGC owner", what := "supply approval agency with revised drawings, calculations, data", quote := "owner must supply the approval agency" },
-        { kind := .duty, who := "MEGC owner", what := "provide statement whether modification previously judged unacceptable", quote := "owner must also provide a statement" },
-        { kind := .duty, who := "MEGC owner", what := "include rejection details in statement", cond := ["previously rejected"], quote := "written statement must include the name" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "g/2", some 38⟩, rules := [{ kind := .duty, who := "approval agency", what := "review request for modification", quote := "approval agency must review the request" },
-        { kind := .duty, who := "approval agency", what := "reject request in accordance with paragraph (d)", cond := ["proposed modification does not conform"], refs := [⟨UsLaw.Cfr.T49.«s178.74», "d", some 20⟩], quote := "approval agency must reject the request" },
-        { kind := .effect, who := "request for modification", what := "accepted", cond := ["proposed modification conforms fully"], quote := "request is accepted" },
-        { kind := .duty, who := "approval agency", what := "prepare new approval certificate and submit for approval", cond := ["modification alters approval certificate information"], quote := "approval agency must prepare a new" },
-        { kind := .duty, who := "approval agency", what := "ensure necessary changes made to identification plate", when := "after receiving approval from Associate Administrator", quote := "approval agency must ensure that any" },
-        { kind := .duty, who := "approval agency and MEGC owner", what := "retain copy of newly issued approval certificate", amt := "at least 20 years", quote := "retained by the approval agency and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "g/2/i", some 39⟩, rules := [{ kind := .duty, who := "approval agency", what := "retain approved revised drawings, calculations, and data", amt := "at least 20 years", quote := "Retain a set of the approved" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "g/2/ii", some 40⟩, rules := [{ kind := .duty, who := "approval agency", what := "ensure all modifications conform to revised data", quote := "Ensure through appropriate inspection that all" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "g/2/iii", some 41⟩, rules := [{ kind := .duty, who := "approval agency", what := "determine retesting extent and ensure retests performed", quote := "Determine the extent to which retesting" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "h/1", some 43⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "terminate approval issued under this section", cond := ["circumstances changed, fraudulent, necessary, or noncompliant"], quote := "Associate Administrator may terminate an approval" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "h/1/i", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "h/1/ii", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "h/1/iii", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "h/1/iv", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "h/2", some 48⟩, rules := [{ kind := .duty, who := "Associate Administrator", what := "provide written notice, opportunity to submit evidence, opportunity to comply", exc := ["certificate terminated immediately for imminent danger"], quote := "Associate Administrator will provide the person" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "h/2/i", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "h/2/ii", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "h/3", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.74», "h/3/i", some 52⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "terminate certificate of approval immediately", cond := ["to preclude significant and imminent adverse effect"], quote := "Associate Administrator may terminate the certificate" },
-        { kind := .duty, who := "Associate Administrator", what := "provide opportunities of (h)(2) and (3) as soon as practicable", when := "as soon as practicable after immediate termination", refs := [⟨UsLaw.Cfr.T49.«s178.74», "h/2", some 48⟩, ⟨UsLaw.Cfr.T49.«s178.74», "h/3", some 51⟩], quote := "must be provided as soon as" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
-
-noncomputable def c_s178_75 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.75»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "a", some 0⟩, rules := [{ kind := .duty, who := "each MEGC", what := "meet requirements of this section", quote := "Each MEGC must meet the requirements" },
-        { kind := .duty, who := "MEGC meeting CSC container definition", what := "meet requirements of CSC and parts 450-453, and have CSC approval plate", quote := "must meet the requirements of the CSC" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "b", some 1⟩, rules := [{ kind := .permission, who := "technical requirements applicable to MEGCs", what := "be varied", cond := ["safety equivalent or exceeds subchapter", "approved in writing by Associate Administrator"], refs := [⟨UsLaw.Cfr.T49.«s178.75», "j", some 63⟩], quote := "may be varied when the level of safety" },
-        { kind := .duty, who := "MEGCs approved to Alternate Arrangement", what := "be marked as required by paragraph (j)", refs := [⟨UsLaw.Cfr.T49.«s178.75», "j", some 63⟩], quote := "must be marked as required by paragraph (j)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "c", some 2⟩, rules := [{ kind := .definition, who := "Leakproofness test", what := "test using gas subjecting receptacles and service equipment to internal pressure", amt := ">= 20% of test pressure", quote := "Leakproofness test means a test using" },
-        { kind := .definition, who := "Manifold", what := "assembly of piping and valves connecting filling/discharge openings of receptacles", quote := "Manifold means an assembly of piping" },
-        { kind := .definition, who := "Maximum permissible gross mass or MPGM", what := "heaviest load authorized for transport", quote := "Maximum permissible gross mass or MPGM means" },
-        { kind := .definition, who := "Service equipment", what := "manifold system including measuring instruments, piping, and safety devices", quote := "Service equipment means manifold system" },
-        { kind := .definition, who := "Shut-off valve", what := "valve that stops the flow of gas", quote := "Shut-off valve means a valve that stops" },
-        { kind := .definition, who := "Structural equipment", what := "reinforcing, fastening, protective and stabilizing members external to receptacles", quote := "Structural equipment means the reinforcing, fastening" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/1", some 4⟩, rules := [{ kind := .duty, who := "MEGC", what := "be loadable and dischargeable without removing structural equipment", quote := "must be capable of being loaded and discharged" },
-        { kind := .duty, who := "MEGC", what := "possess stabilizing members external to receptacles for structural integrity", quote := "must possess stabilizing members external" },
-        { kind := .duty, who := "MEGCs", what := "be designed and constructed with secure supports and adequate lifting/tie-down attachments", quote := "must be designed and constructed with supports" },
-        { kind := .duty, who := "MEGC", what := "be designed for loading onto vehicle/vessel with mechanical handling accessories", quote := "must be designed to be loaded onto" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/2", some 5⟩, rules := [{ kind := .duty, who := "MEGCs", what := "withstand all normal handling and transportation conditions without contents loss", quote := "must be designed, manufactured and equipped to withstand" },
-        { kind := .duty, who := "MEGC design", what := "take into account effects of dynamic loading and fatigue", quote := "design must take into account the effects" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/3", some 6⟩, rules := [{ kind := .duty, who := "each pressure receptacle of MEGC", what := "be of same design type, seamless steel or composite, and meet ISO", refs := [⟨UsLaw.Cfr.T49.«s178.75», "d/3/i", some 7⟩, ⟨UsLaw.Cfr.T49.«s178.75», "d/3/ii", some 8⟩, ⟨UsLaw.Cfr.T49.«s178.75», "d/3/iii", some 9⟩, ⟨UsLaw.Cfr.T49.«s178.75», "d/3/iv", some 10⟩, ⟨UsLaw.Cfr.T49.«s178.75», "d/3/v", some 11⟩, ⟨UsLaw.Cfr.T49.«s178.75», "d/3/vi", some 12⟩, ⟨UsLaw.Cfr.T49.«s178.75», "d/3/vii", some 13⟩, ⟨UsLaw.Cfr.T49.«s178.75», "d/3/viii", some 14⟩, ⟨UsLaw.Cfr.T49.«s178.75», "d/3/ix", some 15⟩], quote := "Each pressure receptacle of a MEGC must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/3/i", some 7⟩, rules := [{ kind := .permission, who := "cylinder manufacturer", what := "manufacture cylinder conforming to ISO 9809-1:2010(E)", when := "until December 31, 2026", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "manufacture of a cylinder conforming to the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/3/ii", some 8⟩, rules := [{ kind := .permission, who := "cylinder manufacturer", what := "manufacture cylinder conforming to ISO 9809-2:2010(E)", when := "until December 31, 2026", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "manufacture of a cylinder conforming to the requirements in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/3/iii", some 9⟩, rules := [{ kind := .permission, who := "cylinder manufacturer", what := "manufacture cylinder conforming to ISO 9809-3:2010(E)", when := "until December 31, 2026", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "manufacture of a cylinder conforming to the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/3/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/3/v", some 11⟩, rules := [{ kind := .permission, who := "MEGC pressure receptacles", what := "be constructed and tested per ISO 11120:1999(E)", when := "until December 31, 2022", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "pressure receptacles of a MEGC may be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/3/vi", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/3/vii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/3/viii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/3/ix", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/4", some 16⟩, rules := [{ kind := .duty, who := "pressure receptacles, fittings, and pipework", what := "be constructed of material compatible with intended hazardous materials", quote := "must be constructed of a material that is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/5", some 17⟩, rules := [{ kind := .duty, who := "dissimilar metal contact", what := "be prevented by appropriate means to avoid galvanic action damage", quote := "Contact between dissimilar metals that could result" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/6", some 18⟩, rules := [{ kind := .duty, who := "materials of MEGC", what := "have no adverse effect on gases intended for transport", quote := "must have no adverse effect on the gases" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/7", some 19⟩, rules := [{ kind := .duty, who := "MEGCs", what := "withstand internal pressure and normal handling/transport static, dynamic, thermal loads", quote := "must be designed to withstand, without loss" },
-        { kind := .duty, who := "MEGC design", what := "take into account fatigue effects through expected life", quote := "design must take into account the effects of fatigue" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/8", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/8/i", some 21⟩, rules := [{ kind := .duty, who := "MEGCs and fastenings", what := "withstand 2g separately applied static force in travel direction", amt := "2g", refs := [⟨UsLaw.Cfr.T49.«s178.75», "d/8", some 20⟩], quote := "In the direction of travel: 2g" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/8/ii", some 22⟩, rules := [{ kind := .duty, who := "MEGCs and fastenings", what := "withstand 1g horizontally at right angles, or 2g if undetermined", amt := "1g or 2g", refs := [⟨UsLaw.Cfr.T49.«s178.75», "d/8", some 20⟩], quote := "Horizontally at right angles to the direction" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/8/iii", some 23⟩, rules := [{ kind := .duty, who := "MEGCs and fastenings", what := "withstand 1g separately applied static force vertically upwards", amt := "1g", refs := [⟨UsLaw.Cfr.T49.«s178.75», "d/8", some 20⟩], quote := "Vertically upwards: 1g" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/8/iv", some 24⟩, rules := [{ kind := .duty, who := "MEGCs and fastenings", what := "withstand 2g separately applied static force vertically downwards", amt := "2g", refs := [⟨UsLaw.Cfr.T49.«s178.75», "d/8", some 20⟩], quote := "Vertically downwards: 2g" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/9", some 25⟩, rules := [{ kind := .prohibition, who := "MEGC", what := "exceed design specification stress limits under paragraph (d)(8) forces", refs := [⟨UsLaw.Cfr.T49.«s178.75», "d/8", some 20⟩], quote := "stress at the most severely stressed point" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/10", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/10/i", some 27⟩, rules := [{ kind := .duty, who := "framework and fastenings", what := "have safety factor of 1.5 relative to guaranteed yield strength", cond := ["steels have clearly defined yield point"], amt := "1.5", refs := [⟨UsLaw.Cfr.T49.«s178.75», "d/8", some 20⟩], quote := "a safety factor of 1.5 in relation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/10/ii", some 28⟩, rules := [{ kind := .duty, who := "framework and fastenings", what := "have safety factor of 1.5 to proof strength", cond := ["steels have no clearly defined yield point"], amt := "1.5", refs := [⟨UsLaw.Cfr.T49.«s178.75», "d/8", some 20⟩], quote := "safety factor of 1.5 in relation to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/11", some 29⟩, rules := [{ kind := .duty, who := "MEGCs", what := "be capable of being electrically grounded", cond := ["intended for flammable gases"], quote := "must be capable of being electrically grounded" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "d/12", some 30⟩, rules := [{ kind := .duty, who := "MEGC pressure receptacles", what := "be secured to prevent movement causing structural damage or stress", quote := "must be secured in a manner to prevent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "e/1", some 32⟩, rules := [{ kind := .duty, who := "service equipment", what := "be arranged to protect from mechanical damage during handling and transportation", quote := "Service equipment must be arranged so that" },
-        { kind := .duty, who := "equipment", what := "be fastened to allow relative movement when connections allow subassembly movement", cond := ["connections allow relative movement"], quote := "equipment must be fastened to allow movement" },
-        { kind := .duty, who := "manifolds, discharge fittings, shut-off valves", what := "be protected from damage by external forces", quote := "manifolds, discharge fittings (pipe sockets, shut-off" },
-        { kind := .duty, who := "manifold piping", what := "be sufficiently flexible to protect valves and piping", quote := "Manifold piping leading to shut-off valves must" },
-        { kind := .duty, who := "filling and discharge devices and caps", what := "be capable of being secured against unintended opening", quote := "filling and discharge devices, including flanges or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "e/2", some 33⟩, rules := [{ kind := .duty, who := "pressure receptacle", what := "be equipped with individual shut-off valve", cond := ["intended for Division 2.3 gases"], quote := "Each pressure receptacle intended for the transport" },
-        { kind := .duty, who := "manifold for Division 2.3 liquefied gases", what := "allow separate filling and isolated closure during transit", cond := ["intended for Division 2.3 liquefied gases"], quote := "manifold for Division 2.3 liquefied gases must" },
-        { kind := .duty, who := "pressure receptacles", what := "be isolated by individual shut-off valve into <= 3,000 L assemblies", cond := ["intended for Division 2.1 gases"], amt := "<= 3000 L", quote := "pressure receptacles must be isolated by an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "e/3", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "e/3/i", some 35⟩, rules := [{ kind := .duty, who := "discharge and filling pipe", what := "have two valves in series in an accessible position", quote := "Two valves in series must be placed" },
-        { kind := .permission, who := "MEGC designer", what := "use backflow prevention valve as one of two valves in series", quote := "One of the valves may be a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "e/3/ii", some 36⟩, rules := [{ kind := .permission, who := "MEGC designer", what := "equip filling and discharge devices to a manifold", quote := "filling and discharge devices may be equipped" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "e/3/iii", some 37⟩, rules := [{ kind := .duty, who := "MEGC piping sections", what := "provide pressure-relief valve", cond := ["piping closable at both ends and liquid can be trapped"], quote := "pressure-relief valve must be provided to prevent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "e/3/iv", some 38⟩, rules := [{ kind := .duty, who := "MEGC main isolation valves", what := "be clearly marked to indicate directions of closure", quote := "main isolation valves on a MEGC must" },
-        { kind := .duty, who := "shutoff valves", what := "close by clockwise motion of handwheel", quote := "All shutoff valves must close by a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "e/3/v", some 39⟩, rules := [{ kind := .duty, who := "shut-off valve or closure", what := "withstand at least 1.5 times MEGC test pressure", amt := ">= 1.5 times test pressure", quote := "designed and constructed to withstand a pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "e/3/vi", some 40⟩, rules := [{ kind := .duty, who := "shut-off valves with screwed spindles", what := "close by clockwise motion of handwheel", quote := "All shut-off valves with screwed spindles must" },
-        { kind := .duty, who := "other shut-off valves", what := "clearly show open and closed positions and direction of closure", quote := "For other shut-off valves, the open" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "e/3/vii", some 41⟩, rules := [{ kind := .duty, who := "shut-off valves", what := "be designed and positioned to prevent unintentional opening", quote := "All shut-off valves must be designed and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "e/3/viii", some 42⟩, rules := [{ kind := .duty, who := "MEGC manufacturer", what := "use ductile metals in construction of valves or accessories", quote := "Ductile metals must be used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "e/4", some 43⟩, rules := [{ kind := .duty, who := "piping", what := "avoid damage from expansion/contraction, shock, and vibration", quote := "piping must be designed, constructed and installed" },
-        { kind := .duty, who := "tubing joints", what := "be brazed or have equally strong metal union", quote := "Joints in tubing must be brazed or" },
-        { kind := .duty, who := "brazing materials", what := "have melting point no lower than 525 °C (977 °F)", amt := ">= 525 C", quote := "melting point of brazing materials must be" },
-        { kind := .duty, who := "service equipment and manifold", what := "have rated pressure at least two-thirds receptacle test pressure", amt := ">= 2/3 of test pressure", quote := "rated pressure of the service equipment and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "f", some 44⟩, rules := [{ kind := .duty, who := "pressure receptacle", what := "be equipped with pressure relief devices per § 173.301(f)", refs := [⟨UsLaw.Cfr.T49.«s173.301», "f", some 17⟩], quote := "Each pressure receptacle must be equipped with" },
-        { kind := .duty, who := "isolatable receptacle or group", what := "be equipped with one or more pressure relief devices", cond := ["pressure relief devices are installed"], quote := "each pressure receptacle or group of pressure" },
-        { kind := .duty, who := "pressure relief devices", what := "resist dynamic forces and prevent foreign matter, leakage, excess pressure", quote := "Pressure relief devices must be of a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "f/1", some 45⟩, rules := [{ kind := .duty, who := "MEGC manufacturer", what := "use CGA S-1.1 excluding 9.1.1 to determine receptacle relief capacity", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "CGA S-1.1, excluding paragraph 9.1.1" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "f/2", some 46⟩, rules := [{ kind := .duty, who := "connections to pressure relief devices", what := "be sized to pass required discharge unrestricted", quote := "Connections to pressure relief devices must be" },
-        { kind := .prohibition, who := "person", what := "install shut-off valve between receptacle and pressure relief device", exc := ["duplicate devices provided and locked open or interlocked"], refs := [⟨UsLaw.Cfr.T49.«s178.75», "f/1", some 45⟩], quote := "shut-off valve installed between the pressure" },
-        { kind := .prohibition, who := "person", what := "place obstruction in opening to or from vent or pressure-relief device", quote := "No obstruction is permitted in an opening" },
-        { kind := .duty, who := "opening through piping and fittings", what := "have at least same flow area as pressure relief device inlet", quote := "opening through all piping and fittings must" },
-        { kind := .duty, who := "discharge piping", what := "have nominal size at least as large as pressure relief device", quote := "nominal size of the discharge piping must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "f/3", some 47⟩, rules := [{ kind := .duty, who := "pressure relief device", what := "communicate with vapor space under maximum filling conditions", cond := ["liquefied gases"], quote := "pressure relief device must, under maximum filling" },
-        { kind := .duty, who := "pressure relief devices", what := "discharge escaping vapor upwards and unrestrictedly away from MEGC/personnel", quote := "arranged to ensure the escaping vapor is" },
-        { kind := .duty, who := "escaping gas", what := "be directed away from impinging upon other receptacles", cond := ["flammable, pyrophoric, or oxidizing gases"], quote := "escaping gas must be directed away from" },
-        { kind := .permission, who := "MEGC manufacturer", what := "install heat resistant gas deflecting protective devices", cond := ["required relief capacity not reduced"], quote := "Heat resistant protective devices that deflect the" },
-        { kind := .duty, who := "MEGC manufacturer", what := "arrange to prevent unauthorized access and protect devices from rollover", quote := "Arrangements must be made to prevent access" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "g", some 48⟩, rules := [{ kind := .duty, who := "MEGC", what := "be equipped with one or more gauging devices", cond := ["intended to be filled by mass"], quote := "MEGC is intended to be filled by" },
-        { kind := .prohibition, who := "MEGC", what := "use glass level-gauges or gauges of other fragile material", quote := "Glass level-gauges and gauges made of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "h/1", some 50⟩, rules := [{ kind := .duty, who := "MEGCs", what := "be designed and constructed with support structure for secure base", quote := "MEGCs must be designed and constructed with" },
-        { kind := .duty, who := "MEGCs", what := "be protected against damage from lateral/longitudinal impact and overturning", refs := [⟨UsLaw.Cfr.T49.«s178.75», "d/8", some 20⟩, ⟨UsLaw.Cfr.T49.«s178.75», "d/10", some 26⟩], quote := "MEGCs must be protected against damage" },
-        { kind := .exemption, who := "additional protective support structure", what := "not required", cond := ["receptacles and service equipment withstand impact and overturning"], refs := [⟨UsLaw.Cfr.T49.«s178.75», "h/4", some 53⟩], quote := "additional protective support structure is not required" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "h/2", some 51⟩, rules := [{ kind := .prohibition, who := "pressure receptacle mountings and attachments", what := "cause excessive stress in any pressure receptacle", quote := "must not cause excessive stress in any" },
-        { kind := .duty, who := "all MEGCs", what := "be equipped with permanent lifting and tie-down attachments", quote := "Permanent lifting and tie-down attachments must" },
-        { kind := .prohibition, who := "person", what := "weld mountings or attachments onto pressure receptacles", quote := "Any welding of mountings or attachments onto" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "h/3", some 52⟩, rules := [{ kind := .duty, who := "supports and frameworks designer", what := "take into account effects of environmental corrosion", quote := "effects of environmental corrosion must be taken" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "h/4", some 53⟩, rules := [{ kind := .duty, who := "pressure receptacles and service equipment", what := "be protected against damage from impact or overturning", cond := ["MEGCs not protected under paragraph (h)(1)"], refs := [⟨UsLaw.Cfr.T49.«s178.75», "h/1", some 50⟩, ⟨UsLaw.Cfr.T49.«s178.75», "h/4/i", some 54⟩, ⟨UsLaw.Cfr.T49.«s178.75», "h/4/ii", some 55⟩, ⟨UsLaw.Cfr.T49.«s178.75», "h/4/iii", some 56⟩, ⟨UsLaw.Cfr.T49.«s178.75», "h/4/iv", some 57⟩], quote := "pressure receptacles and service equipment must be" },
-        { kind := .duty, who := "external fittings", what := "be protected against contents release upon impact or overturning", quote := "External fittings must be protected against release" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "h/4/i", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "h/4/ii", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "h/4/iii", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "h/4/iv", some 57⟩, rules := [{ kind := .permission, who := "MEGC manufacturer", what := "protect against impact or overturning using ISO frame per ISO 1496-3", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "by use of an ISO frame according" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "i", some 58⟩, rules := [{ kind := .duty, who := "MEGC owner/operator", what := "inspect and test receptacles and equipment before initial service", refs := [⟨UsLaw.Cfr.T49.«s178.75», "i/1", some 59⟩, ⟨UsLaw.Cfr.T49.«s178.75», "i/2", some 60⟩, ⟨UsLaw.Cfr.T49.«s178.75», "i/3", some 61⟩, ⟨UsLaw.Cfr.T49.«s178.75», "i/4", some 62⟩], quote := "must be inspected and tested before being" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "i/1", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "i/2", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "i/3", some 61⟩, rules := [{ kind := .duty, who := "inspector", what := "perform pressure test at pressures specified in § 173.304b(b)(1)-(2)", refs := [⟨UsLaw.Cfr.T49.«s173.304b», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s173.304b», "b/2", some 3⟩], quote := "pressure test performed at the test pressures" },
-        { kind := .permission, who := "inspector", what := "perform manifold pressure test as hydraulic test or using liquid/gas", quote := "pressure test of the manifold may be" },
-        { kind := .duty, who := "inspector", what := "perform leakproofness test and service equipment operation test before service", quote := "leakproofness test and a test of the" },
-        { kind := .duty, who := "inspector", what := "subject receptacles and fittings to leakproof test after assembly", cond := ["receptacles and fittings were pressure-tested separately"], quote := "subjected to a leakproof test after assembly" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "i/4", some 62⟩, rules := [{ kind := .duty, who := "MEGC meeting CSC container definition", what := "be subjected to prototype impact test", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "MEGC that meets the definition of “container”" },
-        { kind := .duty, who := "prototype MEGC", what := "absorb impact forces not less than 4g MPGM", amt := ">= 4g", quote := "capable of absorbing the forces resulting from" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "j/1", some 64⟩, rules := [{ kind := .duty, who := "MEGC", what := "be equipped with corrosion resistant metal plate with required markings", refs := [⟨UsLaw.Cfr.T49.«s178.75», "b", some 1⟩], quote := "Each MEGC must be equipped with" },
-        { kind := .duty, who := "pressure receptacles", what := "be marked according to this section", quote := "pressure receptacles must be marked according to" },
-        { kind := .prohibition, who := "person", what := "affix metal plate to a pressure receptacle", quote := "Affixing the metal plate to a pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.75», "j/2", some 65⟩, rules := [{ kind := .duty, who := "MEGC", what := "have metal plate firmly secured marking operator, load mass, pressures, masses", quote := "following information must be marked on a" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 64, some 65] }
-
-noncomputable def c_s178_800 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.800»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.800», "", none⟩, rules := [{ kind := .purpose, who := "PHMSA", what := "subpart prescribes testing requirements for IBCs identified in subpart N", quote := "prescribes certain testing requirements for" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-20», "", none⟩, rules := [{ kind := .duty, who := "inner container and shell attachments", what := "be applied by approved means", quote := "All attachments to inner container" }] }],
     worded := [none] }
 
-noncomputable def c_s178_801 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.801»,
+noncomputable def c_s179_220_22 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-22»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "manufacture packagings capable of passing tests and conforming to § 173.24", refs := [⟨UsLaw.Cfr.T49.«s173.24», "", none⟩], quote := "must be manufactured and assembled" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "b", some 1⟩, rules := [{ kind := .duty, who := "IBC manufacturer and offeror", what := "ensure IBC passes tests and assembly conforms to §§ 173.22 and 178.2", refs := [⟨UsLaw.Cfr.T49.«s173.22», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.2», "", none⟩], quote := "responsibility of the IBC manufacturer" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "c/1", some 3⟩, rules := [{ kind := .definition, who := "IBC design type", what := "IBC not differing in structural design, size, material, thickness, equipment", quote := "IBC design type refers to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "c/2", some 4⟩, rules := [{ kind := .definition, who := "Design qualification testing", what := "performance of prescribed subpart tests for each design type at start", quote := "Design qualification testing is the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "c/3", some 5⟩, rules := [{ kind := .definition, who := "Periodic design requalification test", what := "performance of applicable tests to requalify design for continued production", refs := [⟨UsLaw.Cfr.T49.«s178.801», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s178.801», "e", some 15⟩], quote := "Periodic design requalification test is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "c/4", some 6⟩, rules := [{ kind := .definition, who := "Production inspection", what := "inspection that must initially be conducted on each newly manufactured IBC", quote := "Production inspection is the inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "c/5", some 7⟩, rules := [{ kind := .definition, who := "Production testing", what := "leakproofness test under paragraph (f) on pressure-discharged solid or liquid IBCs", refs := [⟨UsLaw.Cfr.T49.«s178.801», "f/1", some 21⟩], quote := "Production testing is the performance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "c/6", some 8⟩, rules := [{ kind := .definition, who := "Periodic retest and inspection", what := "performance of tests and inspections at frequency in § 180.352", refs := [⟨UsLaw.Cfr.T49.«s180.352», "", none⟩], quote := "Periodic retest and inspection is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "c/7", some 9⟩, rules := [{ kind := .definition, who := "Different IBC design type", what := "IBC differing in structural design, size, material, wall thickness, construction", quote := "Different IBC design type is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "c/7/i", some 10⟩, rules := [{ kind := .exemption, who := "packaging differing in surface treatment", what := "excluded from different IBC design type", quote := "packaging which differs in surface" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "c/7/ii", some 11⟩, rules := [{ kind := .exemption, who := "packaging with different additives", what := "excluded from different IBC design type", refs := [⟨UsLaw.Cfr.T49.«s178.706», "c", some 8⟩, ⟨UsLaw.Cfr.T49.«s178.707», "c", some 11⟩, ⟨UsLaw.Cfr.T49.«s178.710», "c", some 16⟩], quote := "rigid plastic IBC or composite" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "c/7/iii", some 12⟩, rules := [{ kind := .exemption, who := "packaging with lesser external dimensions", what := "excluded from different IBC design type", cond := ["materials and thickness or fabric weight same"], quote := "packaging which differs only in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "c/7/iv", some 13⟩, rules := [{ kind := .exemption, who := "packaging differing in service equipment", what := "excluded from different IBC design type", quote := "packaging which differs in service" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "d", some 14⟩, rules := [{ kind := .duty, who := "packaging manufacturer", what := "achieve successful design qualification test results at start of production", quote := "manufacturer shall achieve successful test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "e/1", some 16⟩, rules := [{ kind := .duty, who := "IBC manufacturer", what := "conduct periodic design requalification testing at least once every 12 months", amt := "at least once every 12 months", quote := "must be conducted at least" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "e/2", some 17⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "approve changes in frequency of design requalification testing", refs := [⟨UsLaw.Cfr.T49.«s178.801», "e/1", some 16⟩], quote := "authorized if approved by the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "e/2/i", some 18⟩, rules := [{ kind := .procedure, who := "requester", what := "request change based on detailed quality assurance program", quote := "Detailed quality assurance programs that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "e/2/ii", some 19⟩, rules := [{ kind := .procedure, who := "requester", what := "demonstrate each IBC can withstand higher standards", quote := "Demonstrations that each IBC produced" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "f/1", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform leakproofness test on pressure-discharged solid or liquid IBCs", refs := [⟨UsLaw.Cfr.T49.«s178.813», "", none⟩], quote := "must be performed on each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "f/1/i", some 22⟩, rules := [{ kind := .permission, who := "manufacturer", what := "perform leakproofness test without closures except primary bottom closure", quote := "IBC need not have its" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "f/1/ii", some 23⟩, rules := [{ kind := .permission, who := "manufacturer", what := "test inner receptacle of composite IBC without outer body", cond := ["test results are not affected"], quote := "inner receptacle of a composite" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "f/2", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform applicable § 180.352 inspection requirements initially after production", refs := [⟨UsLaw.Cfr.T49.«s180.352», "", none⟩], quote := "must be performed on each" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "g", some 25⟩, rules := [{ kind := .duty, who := "IBC manufacturer", what := "conduct qualification and requalification tests using random samples", quote := "manufacturer shall conduct the design" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "h", some 26⟩, rules := [{ kind := .permission, who := "manufacturer", what := "vary tested design type without further testing", cond := ["selective testing shows equivalent safety", "approved by Associate Administrator"], quote := "Variation of a tested IBC" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "i", some 27⟩, rules := [{ kind := .permission, who := "person", what := "use equivalent packaging or test methods", cond := ["approved by Associate Administrator", "shown equally effective and equivalent"], quote := "may be used if approved" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "j", some 28⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "require demonstration of compliance through testing at any time", refs := [⟨UsLaw.Cfr.T49.«s178.801», "e", some 15⟩], quote := "may at any time require" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "j/1", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct performance tests or use independent testing facility", cond := ["required by Associate Administrator"], quote := "Conduct performance tests or have" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "j/2", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make sample IBC available for testing", cond := ["required by Associate Administrator"], quote := "Make a sample IBC available" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "k", some 31⟩, rules := [{ kind := .duty, who := "manufacturer", what := "design IBC so required inner treatment/coating retains protective properties after tests", quote := "manufacturer shall design the IBC" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "l", some 32⟩, rules := [{ kind := .duty, who := "manufacturer or tester", what := "prepare test report following each qualification test and periodic retest", quote := "test report must be prepared." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "l/1", some 33⟩, rules := [{ kind := .duty, who := "responsible party", what := "maintain test report at packaging location for specified duration", quote := "test report must be maintained" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "l/2", some 34⟩, rules := [{ kind := .duty, who := "responsible party", what := "make test report containing required minimum info available upon request", quote := "test report must be made" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "l/2/i", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "l/2/ii", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "l/2/iii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "l/2/iv", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "l/2/v", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "l/2/vi", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "l/2/vii", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "l/2/viii", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "l/2/ix", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.801», "l/2/x", some 44⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
-
-noncomputable def c_s178_802 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.802»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.802», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "condition fiberboard and composite IBCs for at least 24 hours", amt := "at least 24 hours", quote := "must be conditioned for at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.802», "a/1", some 1⟩, rules := [{ kind := .effect, who := "tester", what := "condition at 50% ±2% RH and 23° ±2 °C", quote := "At 50 percent ±2 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.802», "a/2", some 2⟩, rules := [{ kind := .effect, who := "tester", what := "condition at 65% ±2% RH and 20° or 27° ±2 °C", quote := "At 65 percent ±2 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.802», "b", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "maintain average temperature and humidity within limits; variations up to ±5%", quote := "Average values for temperature and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.802», "c", some 4⟩, rules := [{ kind := .permission, who := "tester", what := "condition fiberboard or composite IBCs at ambient conditions", when := "for periodic design requalification only", quote := "may be at ambient conditions." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s178_803 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.803»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.803», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "subject IBC design type to specified tests in table order", quote := "Tests required for the certification" }] }],
-    worded := [none] }
-
-noncomputable def c_s178_810 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.810»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "conduct drop test for qualification of all IBC design types periodically", refs := [⟨UsLaw.Cfr.T49.«s178.801», "e", some 15⟩], quote := "drop test must be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "b/1", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "fill metal, rigid plastic, and composite IBCs to 95% or 98%", quote := "must be filled to not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "b/2", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "fill fiberboard and wooden IBCs to at least 95% capacity", quote := "must be filled with a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "b/3", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "fill flexible IBCs to maximum permissible gross mass evenly", quote := "must be filled to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "b/4", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "condition plastic and composite IBCs to -18 °C or lower", quote := "conditioned for testing by reducing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "c/1", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "drop IBC onto rigid horizontal surface onto most vulnerable base part", quote := "Samples of all IBC design" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "c/2", some 8⟩, rules := [{ kind := .duty, who := "tester", what := "subject IBCs of 0.45 m3 or less to additional drop test", cond := ["capacity 0.45 cubic meters or less"], quote := "must be subject to an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "d/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "d/1/i", some 11⟩, rules := [{ kind := .effect, who := "tester", what := "drop height is 1.8 m for Packing Group I", amt := "1.8 m", quote := "Packing Group I: 1.8 m" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "d/1/ii", some 12⟩, rules := [{ kind := .effect, who := "tester", what := "drop height is 1.2 m for Packing Group II", amt := "1.2 m", quote := "Packing Group II: 1.2 m" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "d/1/iii", some 13⟩, rules := [{ kind := .effect, who := "tester", what := "drop height is 0.8 m for Packing Group III", amt := "0.8 m", quote := "Packing Group III: 0.8 m" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "d/2", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "perform drop test with transport material or similar non-hazardous material", quote := "Drop tests are to be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "d/3", some 15⟩, rules := [{ kind := .procedure, who := "tester", what := "use liquid with similar specific gravity or water under specified conditions", quote := "specific gravity and viscosity of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "d/3/i", some 16⟩, rules := [{ kind := .effect, who := "tester", what := "drop heights for water are paragraph (d)(1) heights", cond := ["specific gravity not exceeding 1.2"], refs := [⟨UsLaw.Cfr.T49.«s178.810», "d/1", some 10⟩], quote := "drop heights must be those" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "d/3/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "d/3/ii/A", some 18⟩, rules := [{ kind := .effect, who := "tester", what := "drop height is SG x 1.5 m for Packing Group I", cond := ["specific gravity exceeding 1.2"], amt := "SG × 1.5 m", quote := "Packing Group I: SG ×" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "d/3/ii/B", some 19⟩, rules := [{ kind := .effect, who := "tester", what := "drop height is SG x 1.0 m for Packing Group II", cond := ["specific gravity exceeding 1.2"], amt := "SG × 1.0 m", quote := "Packing Group II: SG ×" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "d/3/ii/C", some 20⟩, rules := [{ kind := .effect, who := "tester", what := "drop height is SG x 0.67 m for Packing Group III", cond := ["specific gravity exceeding 1.2"], amt := "SG × 0.67 m", quote := "Packing Group III: SG ×" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.810», "e", some 21⟩, rules := [{ kind := .effect, who := "IBC", what := "passes if no unsafe damage, no loss, and liftable 5 minutes", quote := "Criteria for passing the test." }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s178_811 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.811»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.811», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "conduct bottom lift test on IBCs designed for base lifting", quote := "bottom lift test must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.811», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "load IBC to 1.25 times maximum permissible gross mass evenly", amt := "1.25 times maximum permissible gross mass", quote := "loaded to 1.25 times its" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.811», "c", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "raise and lower IBC twice with forks penetrating three quarters dimension", quote := "raised and lowered twice by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.811», "d", some 3⟩, rules := [{ kind := .effect, who := "IBC", what := "passes if no permanent unsafe deformation and no loss of contents", quote := "Criteria for passing the test." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s178_812 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.812»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.812», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "conduct top lift test on IBCs designed for top or side lifting", quote := "top lift test must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.812», "b/1", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "load metal, rigid plastic, and composite IBCs to twice gross mass", amt := "twice the maximum permissible gross mass", quote := "loaded to twice the maximum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.812», "b/2", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "fill flexible IBC design types to six times maximum net mass", amt := "six times the maximum net mass", quote := "filled to six times the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.812», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "lift metal or flexible IBC clear of floor for 5 minutes", amt := "5 minutes", quote := "maintained in that position for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.812», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.812», "c/2/i", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "lift rigid plastic or composite IBC vertically for 5 minutes", amt := "5 minutes", quote := "forces are applied vertically, for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.812», "c/2/ii", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "lift rigid plastic or composite IBC at 45° for 5 minutes", amt := "5 minutes", quote := "center at 45° to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.812», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.812», "c/3/i", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "fill flexible IBC to 95% full with representative material", amt := "95% full", quote := "Fill the flexible IBC to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.812», "c/3/ii", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "suspend flexible IBC by its lifting devices", quote := "Suspend the flexible IBC by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.812», "c/3/iii", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "apply downward force through platen sized 60% to 80% cross-section", quote := "Apply a constant downward force" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.812», "c/3/iv", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "apply combined mass and force at least six times maximum net mass", amt := "5 minutes", quote := "minimum of six times the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.812», "c/3/v", some 14⟩, rules := [{ kind := .permission, who := "tester", what := "use other top lift methods approved by Associate Administrator", quote := "Other equally effective methods of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.812», "d", some 15⟩, rules := [{ kind := .effect, who := "IBC", what := "passes if no permanent unsafe deformation and no loss of contents", quote := "Criteria for passing the test." }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s178_813 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.813»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.813», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "conduct leakproofness test for qualification and on pressurized solid/liquid production units", quote := "leakproofness test must be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.813», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "replace or seal vented closures and test metal before thermal insulation", quote := "Vented closures must either be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.813», "c", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "apply air pressure of at least 20 kPa and detect leaks", amt := "not less than 20 kPa", refs := [⟨UsLaw.Cfr.T49.«s178.801», "i", some 27⟩], quote := "using air at a gauge" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.813», "d", some 3⟩, rules := [{ kind := .effect, who := "IBC", what := "passes if there is no leakage of air from the IBC", quote := "no leakage of air from" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s178_814 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.814»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "conduct hydrostatic pressure test for qualification", cond := ["intended to contain pressurized solids or liquids"], quote := "hydrostatic pressure test must be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "test metal IBCs before fitting thermal insulation", scope := "metal IBCs", quote := "test must be carried out before" },
-        { kind := .duty, who := "tester", what := "remove pressure relief devices and plug apertures", scope := "all IBCs", quote := "pressure relief devices and vented closures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "c", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "measure hydrostatic gauge pressure at top of IBC", quote := "gauge pressure must be measured at" },
-        { kind := .duty, who := "tester", what := "carry out test for at least 10 minutes", refs := [⟨UsLaw.Cfr.T49.«s178.814», "d", some 3⟩], quote := "test must be carried out for" },
-        { kind := .prohibition, who := "tester", what := "mechanically restrain IBCs during test", quote := "IBCs may not be mechanically restrained" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "d/1", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "apply 65 kPa gauge pressure", amt := "65 kPa", scope := "metal IBC types 31A, 31B, 31N", quote := "65 kPa gauge pressure (9.4 psig)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "d/2", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "apply 200 kPa gauge pressure", amt := "200 kPa", scope := "metal IBCs 21A, 21B, 21N, 31A, 31B, 31N", quote := "200 kPa (29 psig)" },
-        { kind := .duty, who := "tester", what := "conduct (d)(1) and (d)(2) tests consecutively", scope := "metal IBC types 31A, 31B, 31N", refs := [⟨UsLaw.Cfr.T49.«s178.814», "d/1", some 4⟩, ⟨UsLaw.Cfr.T49.«s178.814», "d/2", some 5⟩], quote := "tests in paragraphs (d)(1) and (d)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "d/3", some 6⟩, rules := [{ kind := .duty, who := "tester", what := "apply 250 kPa gauge pressure", amt := "250 kPa", scope := "metal IBCs 21A, 21B, 21N for PG I", quote := "250 kPa (36 psig) gauge" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "d/4", some 7⟩, rules := [{ kind := .duty, who := "tester", what := "apply 75 kPa gauge pressure", amt := "75 kPa", scope := "IBC types 21H1, 21H2, 21HZ1, 21HZ2", quote := "75 kPa (11 psig)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "d/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "d/5/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "d/5/i/A", some 10⟩, rules := [{ kind := .effect, who := "hydrostatic test pressure", what := "measure 55 °C gauge pressure multiplied by 1.5", quote := "multiplied by a safety factor of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "d/5/i/B", some 11⟩, rules := [{ kind := .effect, who := "hydrostatic test pressure", what := "calculate 1.5 times 55 °C vapor pressure minus 100 kPa", amt := ">= 100 kPa", quote := "1.5 multiplied by the vapor pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "d/5/i/C", some 12⟩, rules := [{ kind := .effect, who := "hydrostatic test pressure", what := "calculate 1.75 times 50 °C vapor pressure minus 100 kPa", amt := ">= 100 kPa", quote := "1.75 multiplied by the vapor pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "d/5/ii", some 13⟩, rules := [{ kind := .effect, who := "hydrostatic test pressure", what := "calculate twice greater of bottom static pressure of material or water", quote := "Twice the greater of: (A) The" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "e/1", some 15⟩, rules := [{ kind := .prohibition, who := "tested metal IBC", what := "have leakage or permanent deformation rendering IBC unsafe", cond := ["subjected to 65 kPa test pressure"], refs := [⟨UsLaw.Cfr.T49.«s178.814», "d/1", some 4⟩], quote := "there may be no leakage or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "e/2", some 16⟩, rules := [{ kind := .prohibition, who := "tested metal IBC", what := "have leakage", cond := ["subjected to 200 kPa or 250 kPa test"], refs := [⟨UsLaw.Cfr.T49.«s178.814», "d/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s178.814», "d/3", some 6⟩], quote := "there may be no leakage" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.814», "e/3", some 17⟩, rules := [{ kind := .prohibition, who := "tested plastic or composite IBC", what := "have leakage or unsafe permanent deformation", quote := "no leakage and no permanent deformation" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17] }
-
-noncomputable def c_s178_815 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.815»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "conduct stacking test for qualification", cond := ["intended to be stacked"], quote := "stacking test must be conducted for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "b/1", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "load IBC to maximum permissible gross mass", exc := ["flexible IBC design types"], quote := "loaded to their maximum permissible gross" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "b/2", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "fill flexible IBC to >= 95% capacity and maximum net mass", scope := "flexible IBC", quote := "filled to not less than 95" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "c/1", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "place IBC on base and apply superimposed load for >= 5 minutes", refs := [⟨UsLaw.Cfr.T49.«s178.815», "c/5", some 11⟩], quote := "subjected to a uniformly distributed superimposed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "c/2", some 6⟩, rules := [{ kind := .duty, who := "tester", what := "subject IBC to stacking test for 24 hours", scope := "fiberboard, wooden, non-plastic outer composite IBCs", quote := "subject to the test for 24" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "c/3", some 7⟩, rules := [{ kind := .duty, who := "tester", what := "subject IBC to stacking test for 28 days at 40 °C", amt := "28 days, 40 °C", scope := "rigid plastic and plastic-outer composite IBCs", quote := "subjected to the test for 28" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "c/4/i", some 9⟩, rules := [{ kind := .permission, who := "tester", what := "apply load using loaded IBCs of same type", quote := "One or more IBCs of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "c/4/ii", some 10⟩, rules := [{ kind := .permission, who := "tester", what := "apply calculated superimposed test load weight on plate or base", quote := "calculated superimposed test load weight loaded" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "c/5", some 11⟩, rules := [{ kind := .effect, who := "superimposed test load", what := "1.8 times combined maximum permissible gross mass of stacked IBCs", quote := "1.8 times the combined maximum permissible" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "d/1", some 13⟩, rules := [{ kind := .duty, who := "tester", what := "test package in accordance with paragraph (c)", refs := [⟨UsLaw.Cfr.T49.«s178.815», "c/1", some 5⟩], quote := "tested in accordance with paragraph (c)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "d/2", some 14⟩, rules := [{ kind := .permission, who := "tester", what := "test packaging using dynamic compression testing machine", refs := [⟨UsLaw.Cfr.T49.«s178.815», "c/1", some 5⟩], quote := "packaging may be tested using a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "e/1", some 16⟩, rules := [{ kind := .prohibition, who := "tested IBC", what := "have unsafe permanent deformation or loss of contents", scope := "metal, rigid plastic, composite IBCs", quote := "no permanent deformation, which renders the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "e/2", some 17⟩, rules := [{ kind := .prohibition, who := "tested IBC", what := "have loss of contents or unsafe permanent deformation", scope := "fiberboard and wooden IBCs", quote := "no loss of contents and no" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "e/3", some 18⟩, rules := [{ kind := .prohibition, who := "tested flexible IBC", what := "have unsafe deterioration or loss of contents", scope := "flexible IBCs", quote := "no deterioration, which renders the IBC" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.815», "e/4", some 19⟩, rules := [{ kind := .effect, who := "dynamic compression test", what := "container passes if no unsafe permanent deformation and deflection <= 1 inch", amt := "<= 1 inch", quote := "in no case may the maximum" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s178_816 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.816»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.816», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "conduct topple test for qualification", scope := "flexible IBC design types", quote := "topple test must be conducted for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.816», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "fill flexible IBC to >= 95% capacity and maximum net mass", scope := "flexible IBC", quote := "filled to not less than 95" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.816», "c", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "topple flexible IBC onto top upon rigid flat surface", scope := "flexible IBC", quote := "toppled onto any part of its" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.816», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.816», "d/1", some 4⟩, rules := [{ kind := .effect, who := "topple height", what := "1.8 meters", cond := ["Packing Group I"], amt := "1.8 m", quote := "Packing Group I: 1.8 m" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.816», "d/2", some 5⟩, rules := [{ kind := .effect, who := "topple height", what := "1.2 meters", cond := ["Packing Group II"], amt := "1.2 m", quote := "Packing Group II: 1.2 m" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.816», "d/3", some 6⟩, rules := [{ kind := .effect, who := "topple height", what := "0.8 meters", cond := ["Packing Group III"], amt := "0.8 m", quote := "Packing Group III: 0.8 m" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.816», "e", some 7⟩, rules := [{ kind := .prohibition, who := "tested flexible IBC", what := "lose contents", exc := ["slight discharge upon impact without further leakage"], scope := "flexible IBCs", quote := "there may be no loss of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s178_817 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.817»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.817», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "conduct righting test for qualification", cond := ["designed to be lifted from top or side"], scope := "flexible IBCs", quote := "righting test must be conducted for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.817», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "fill flexible IBC to >= 95% capacity and maximum net mass", scope := "flexible IBC", quote := "filled to not less than 95" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.817», "c", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "lift flexible IBC from side to upright position at >= 0.1 m/s", amt := ">= 0.1 m/s", quote := "lifted at a speed of at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.817», "d", some 3⟩, rules := [{ kind := .prohibition, who := "tested flexible IBC", what := "suffer damage rendering it unsafe for transportation or handling", scope := "flexible IBCs", quote := "no damage to the IBC or" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s178_818 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.818»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.818», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "conduct tear test for qualification", scope := "flexible IBC design types", quote := "tear test must be conducted for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.818», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "fill flexible IBC to >= 95% capacity and maximum net mass", scope := "flexible IBC", quote := "filled to not less than 95" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.818», "c", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "score knife cut, apply superimposed load, and lift if applicable", quote := "100-mm (4-inch) knife score, completely" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.818», "d", some 3⟩, rules := [{ kind := .effect, who := "tear test", what := "IBC passes if cut does not propagate > 25 percent", amt := "<= 25%", quote := "does not propagate more than 25" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s178_819 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.819»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.819», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "conduct vibration test for qualification", scope := "rigid IBC design types", quote := "vibration test must be conducted for" },
-        { kind := .duty, who := "manufacturer", what := "design flexible IBCs capable of withstanding vibration test", scope := "flexible IBC design types", quote := "Flexible IBC design types must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.819», "b/1", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "fill and close random sample IBC as for shipment", quote := "sample IBC, selected at random, must" },
-        { kind := .permission, who := "tester", what := "use water as filling material for liquids vibration test", cond := ["intended for liquids"], quote := "may be tested using water as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.819», "b/2", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "place sample IBC on vibrating platform constrained horizontally", quote := "sample IBC must be placed on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.819», "b/3", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "perform vibration test for one hour at specified raised frequency", amt := "1 hour", refs := [⟨UsLaw.Cfr.T49.«s178.801», "i", some 27⟩], quote := "test must be performed for one" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.819», "c", some 5⟩, rules := [{ kind := .effect, who := "vibration test", what := "IBC passes if there is no rupture or leakage", quote := "passes the vibration test if there" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s178_900 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.900»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.900», "a", some 0⟩, rules := [{ kind := .purpose, who := "PHMSA", what := "prescribes requirements for Large Packaging for hazardous materials", quote := "subpart prescribes requirements for Large Packaging" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.900», "b", some 1⟩, rules := [{ kind := .definition, who := "subpart terms", what := "definitions in § 171.8 of subchapter", refs := [⟨UsLaw.Cfr.T49.«s171.8», "", none⟩], quote := "Terms used in this subpart are" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-22», "a", some 0⟩, rules := [{ kind := .duty, who := "plugs", what := "be solid with NPT threads screwing 6 threads", amt := "6 threads, 3/8-inch", quote := "All plugs must be solid" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-22», "b", some 1⟩, rules := [{ kind := .duty, who := "outer shell openings used in construction", what := "be closed in an approved manner", quote := "must be closed in an" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s178_905 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.905»,
+noncomputable def c_s179_220_23 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-23»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.905», "", none⟩, rules := [{ kind := .definition, who := "Large packaging code designation", what := "two numerals from (a) followed by capital letter(s) from (b)", refs := [⟨UsLaw.Cfr.T49.«s178.905», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s178.905», "b", some 1⟩], quote := "designations consist of: two numerals specified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.905», "a", some 0⟩, rules := [{ kind := .effect, who := "code number 50", what := "designates rigid Large Packagings", quote := "50 for rigid Large Packagings" },
-        { kind := .effect, who := "code number 51", what := "designates flexible Large Packagings", quote := "51 for flexible Large Packagings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.905», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.905», "b/1", some 2⟩, rules := [{ kind := .definition, who := "A", what := "steel (all types and surface treatments)", quote := "“A” means steel (all types" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.905», "b/2", some 3⟩, rules := [{ kind := .definition, who := "B", what := "aluminum", quote := "“B” means aluminum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.905», "b/3", some 4⟩, rules := [{ kind := .definition, who := "C", what := "natural wood", quote := "“C” means natural wood" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.905», "b/4", some 5⟩, rules := [{ kind := .definition, who := "D", what := "plywood", quote := "“D” means plywood" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.905», "b/5", some 6⟩, rules := [{ kind := .definition, who := "F", what := "reconstituted wood", quote := "“F” means reconstituted wood" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.905», "b/6", some 7⟩, rules := [{ kind := .definition, who := "G", what := "fiberboard", quote := "“G” means fiberboard" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.905», "b/7", some 8⟩, rules := [{ kind := .definition, who := "H", what := "plastic", quote := "“H” means plastic" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.905», "b/8", some 9⟩, rules := [{ kind := .definition, who := "M", what := "paper, multiwall", quote := "“M” means paper, multiwall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.905», "b/9", some 10⟩, rules := [{ kind := .definition, who := "N", what := "metal (other than steel or aluminum)", quote := "“N” means metal (other than" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-23», "a", some 0⟩, rules := [{ kind := .duty, who := "inner container or compartment", what := "be hydrostatically tested to specified pressure", amt := "100 °F, 10 minutes", refs := [⟨UsLaw.Cfr.T49.«s179.221-1», "", none⟩], quote := "must be tested hydrostatically to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-23», "b", some 1⟩, rules := [{ kind := .duty, who := "inner container", what := "be pressure tested before outer shell installation", quote := "must be pressure tested before" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-23», "c", some 2⟩, rules := [{ kind := .exemption, who := "outer shell", what := "exempt from pressure testing specification requirement", quote := "is not a specification requirement" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s178_910 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.910»,
+noncomputable def c_s179_220_24 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-24»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark every Large Packaging durably and visibly", cond := ["manufactured after January 1, 2014"], amt := ">= 12 mm height", quote := "Mark every Large Packaging in a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply UN symbol or UN letters on metal packaging", refs := [⟨UsLaw.Cfr.T49.«s178.503», "e/1/i", some 33⟩, ⟨UsLaw.Cfr.T49.«s178.503», "e/1/ii", some 34⟩], quote := "United Nations packaging symbol as illustrated" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark design type code number followed by T or W when applicable", refs := [⟨UsLaw.Cfr.T49.«s178.905», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.955», "", none⟩], quote := "code number designating the Large Packaging" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/1/iii/A", some 5⟩, rules := [{ kind := .effect, who := "X mark", what := "identifies meeting Packing Groups I, II and III tests", quote := "X—for Large Packagings meeting Packing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/1/iii/B", some 6⟩, rules := [{ kind := .effect, who := "Y mark", what := "identifies meeting Packing Groups II and III tests", quote := "Y—for Large Packagings meeting Packing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/1/iii/C", some 7⟩, rules := [{ kind := .effect, who := "Z mark", what := "identifies meeting Packing Group III test", quote := "Z—for Large Packagings meeting Packing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/1/iv", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark numerical month and last two digits of year of manufacture", quote := "month (designated numerically) and year" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/1/v", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark authorizing country with USA for US compliance", quote := "country authorizing the allocation of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/1/vi", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark name and address or registered symbol of certifying entity", quote := "name and address or symbol of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/1/vii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark stacking test load in kg, or 0 if not stackable", amt := "kg", quote := "stacking test load in kilograms (kg)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/1/viii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark maximum gross mass, or maximum net mass for flexible", amt := "kg", quote := "maximum permissible gross mass or for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/2/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/2/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/2/iii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "a/2/iv", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "b", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark stacking or non-stacking symbol on Large Packaging", when := "after January 1, 2015", amt := ">= 100 mm by 100 mm", quote := "must be marked with the symbol" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "b/1", some 19⟩, rules := [{ kind := .exemption, who := "manufacturer", what := "apply 2014 marking instead of new symbol", when := "between January 1, 2015 and December 31, 2016", quote := "Transitional exception—A marking in conformance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.910», "b/2", some 20⟩, rules := [{ kind := .permission, who := "person", what := "continue pre-2017 marked Large Packaging in domestic service for life", when := "until end of useful life", quote := "may continue in service until the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-24», "", none⟩, rules := [{ kind := .duty, who := "safety relief valve", what := "be tested by air or gas before service", refs := [⟨UsLaw.Cfr.T49.«s179.15», "", none⟩], quote := "Each safety relief valve must" }] }],
+    worded := [none] }
 
-noncomputable def c_s178_915 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.915»,
+noncomputable def c_s179_220_25 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-25»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.915», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make Large Packaging resistant to or protected from external deterioration", quote := "resistant to, or protected from, deterioration" },
-        { kind := .duty, who := "manufacturer", what := "make Large Packaging sift-proof and water-resistant", cond := ["intended for solid hazardous materials"], quote := "must be sift-proof and water-resistant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.915», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "position or protect service equipment to minimize loss of contents", quote := "All service equipment must be positioned" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.915», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "design Large Packaging to withstand internal pressure and normal stresses", quote := "designed to withstand, without loss of" },
-        { kind := .duty, who := "manufacturer", what := "design Large Packaging for stacking", cond := ["intended for stacking"], quote := "intended for stacking must be designed" },
-        { kind := .duty, who := "manufacturer", what := "provide lifting or securing features of sufficient strength without distortion", quote := "lifting or securing features of a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.915», "d", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "construct framework packagings so packaging is undamaged and retained", cond := ["consisting of packagings within framework"], quote := "framework must be so constructed that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.915», "e", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "construct Large Packaging to be bottom-lifted or top-lifted", refs := [⟨UsLaw.Cfr.T49.«s178.970», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.975», "", none⟩], quote := "constructed in such a way as" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-25», "a", some 0⟩, rules := [{ kind := .duty, who := "outer shell", what := "be stamped near center of outside heads", amt := "3/8-inch", quote := "must be plainly and permanently" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-25», "b", some 1⟩, rules := [{ kind := .duty, who := "newly constructed DOT tank cars", what := "have information stamped on stainless steel plates", when := "after July 25, 2012", refs := [⟨UsLaw.Cfr.T49.«s179.24», "a", some 0⟩], quote := "must have their DOT specification" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s178_920 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.920»,
+noncomputable def c_s179_220_26 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-26»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.920», "a", some 0⟩, rules := [{ kind := .effect, who := "metal Large Packaging section", what := "applies to metal Large Packagings for liquids and solids", quote := "provisions in this section apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.920», "a/1", some 1⟩, rules := [{ kind := .effect, who := "50A", what := "designates steel metal Large Packaging", quote := "50A steel" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.920», "a/2", some 2⟩, rules := [{ kind := .effect, who := "50B", what := "designates aluminum metal Large Packaging", quote := "50B aluminum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.920», "a/3", some 3⟩, rules := [{ kind := .effect, who := "50N", what := "designates metal Large Packaging other than steel or aluminum", quote := "50N metal (other than steel" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.920», "b", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "construct Large Packaging of suitable ductile metal materials", quote := "made of suitable ductile metal materials" },
-        { kind := .duty, who := "manufacturer", what := "make welds maintaining design type integrity during normal transportation", quote := "Welds must be made so as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.920», "c", some 5⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "use dissimilar metals resulting in deteriorating integrity", quote := "dissimilar metals must not result in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.920», "d", some 6⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "make metal Large Packaging with capacity > 3,000 L or < 450 L", amt := "450 L to 3000 L", quote := "volumetric capacity greater than 3,000" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-26», "a", some 0⟩, rules := [{ kind := .duty, who := "outer shell or jacket", what := "be stenciled complying with appendix C", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "must be stenciled in compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-26», "b", some 1⟩, rules := [{ kind := .duty, who := "person stenciling car", what := "apply temperature limit stenciling on both sides", amt := "1 1/2 inches", quote := "Stenciling must be applied on" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_220_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-3», "a", some 0⟩, rules := [{ kind := .duty, who := "builder", what := "construct tanks with inner container, support system, and outer shell", quote := "Tanks built under these specifications must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-3», "b", some 1⟩, rules := [{ kind := .duty, who := "builder", what := "construct inner container as fusion welded tank with manway on top", quote := "The inner container must be a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-3», "c", some 2⟩, rules := [{ kind := .duty, who := "builder", what := "construct outer shell as fusion welded tank with convex outward heads", quote := "The outer shell must be a" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s179_220_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-4», "", none⟩, rules := [{ kind := .duty, who := "builder", what := "fill annular space with approved insulation material", quote := "The annular space between the inner" }] }],
+    worded := [none] }
+
+noncomputable def c_s179_220_6 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-6», "a", some 0⟩, rules := [{ kind := .duty, who := "builder", what := "maintain minimum plate thickness for inner container shell and ellipsoidal heads", refs := [⟨UsLaw.Cfr.T49.«s179.221-1», "", none⟩], quote := "The wall thickness, after forming of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-6», "b", some 1⟩, rules := [{ kind := .duty, who := "builder", what := "maintain minimum plate thickness for inner container flanged and dished heads", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.221-1», "", none⟩], quote := "The wall thickness after forming of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-6», "c", some 2⟩, rules := [{ kind := .duty, who := "builder", what := "ensure outer shell cylindrical section and heads thickness is at least 7/16-inch", amt := ">= 7/16 inch", quote := "The wall thickness after forming of the cylindrical section" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-6», "d", some 3⟩, rules := [{ kind := .other, who := "builder", what := "see § 179.220-9 for compartment inner container thickness", refs := [⟨UsLaw.Cfr.T49.«s179.220-9», "", none⟩], quote := "See § 179.220-9 for plate" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s179_220_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-7», "a", some 0⟩, rules := [{ kind := .duty, who := "builder", what := "fabricate inner container and nozzles from specified plate materials", quote := "The plate material used to fabricate" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-7», "b", some 1⟩, rules := [{ kind := .duty, who := "builder", what := "limit carbon steel plate carbon content to maximum 0.31 percent", amt := "<= 0.31 percent", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "The maximum allowable carbon content must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-7», "c", some 2⟩, rules := [{ kind := .duty, who := "builder", what := "ensure aluminum alloy plate complies with specifications and weld filler limits", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Aluminum alloy plate must be suitable" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-7», "d", some 3⟩, rules := [{ kind := .duty, who := "builder", what := "ensure high alloy steel plate complies with ASTM A 240/A 240M", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "High alloy steel plate must comply" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-7», "e", some 4⟩, rules := [{ kind := .duty, who := "builder", what := "ensure manganese-molybdenum steel plate complies with ASTM A 302, Gr. B", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Manganese-molybdenum steel plate must be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-7», "f", some 5⟩, rules := [{ kind := .duty, who := "builder", what := "fabricate outer shell and heads from approved materials with <= 0.31% carbon", amt := "<= 0.31 percent", refs := [⟨UsLaw.Cfr.T49.«s179.220-7», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s179.220-7», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s179.220-7», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s179.220-7», "e", some 4⟩], quote := "Plate materials used to fabricate the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-7», "g", some 6⟩, rules := [{ kind := .duty, who := "builder", what := "make inner container appurtenances in contact with lading compatible and corrosion-resistant", quote := "All appurtenances on the inner container" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s178_925 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.925»,
+noncomputable def c_s179_220_8 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.925», "a", some 0⟩, rules := [{ kind := .effect, who := "rigid plastic Large Packaging section", what := "applies to rigid plastic Large Packagings for liquids and solids", quote := "provisions in this section apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.925», "a/1", some 1⟩, rules := [{ kind := .effect, who := "50H", what := "designates rigid plastics Large Packaging", quote := "50H rigid plastics" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.925», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.925», "b", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "manufacture from specified plastic of sufficient strength, resistant to UV", refs := [⟨UsLaw.Cfr.T49.«s173.24», "", none⟩], quote := "manufactured from plastic material of known" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.925», "b/1", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "add compatible UV pigment or inhibitor if UV protection necessary", quote := "If protection against ultraviolet radiation is" },
-        { kind := .permission, who := "manufacturer", what := "omit retesting if UV additive changes do not affect properties", quote := "retesting may be omitted if changes" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.925», "b/2", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include additives improving aging resistance if properties not adversely affected", quote := "Additives may be included in the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.925», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "use used material other than same-process production residues or regrind", quote := "No used material other than production" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.925», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.925», "c/1", some 8⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "make rigid plastic Large Packaging with capacity > 3,000 L", amt := "<= 3000 L", quote := "volumetric capacity greater than 3,000" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.925», "c/2", some 9⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "make rigid plastic Large Packaging with capacity < 450 L", amt := ">= 450 L", quote := "volumetric capacity less than 450" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-8», "a", some 0⟩, rules := [{ kind := .duty, who := "builder", what := "construct inner and outer tank heads with approved contour", quote := "Tank heads of the inner container" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-8», "b", some 1⟩, rules := [{ kind := .duty, who := "builder", what := "comply with radius limits for flanged and dished heads", amt := "<= 10 feet, >= 3 3/4 inches, >= 5 inches", quote := "Flanged and dished heads must have" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-8», "c", some 2⟩, rules := [{ kind := .duty, who := "builder", what := "construct ellipsoidal heads as ellipsoid of revolution with specified axes", quote := "Ellipsoidal heads must be an ellipsoid" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s178_930 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.930»,
+noncomputable def c_s179_220_9 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.220-9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.930», "a", some 0⟩, rules := [{ kind := .effect, who := "fiberboard Large Packaging section", what := "applies to fiberboard Large Packagings intended to contain solids", quote := "provisions in this section apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.930», "a/1", some 1⟩, rules := [{ kind := .effect, who := "50G", what := "designates fiberboard Large Packaging", quote := "50G fiberboard" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.930», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.930», "b/1", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "construct from solid or corrugated fiberboard with limited water absorption", amt := "<= 155 g/m2", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "constructed of strong, solid or double-faced" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.930», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide walls with minimum puncture resistance of 15 Joules", amt := ">= 15 J", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "minimum puncture resistance of 15 Joules" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.930», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "construct joints with proper overlap, water resistant adhesive, or staples", quote := "Manufacturers' joints in the outer packaging" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.930», "b/2/i", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make pallet base suitable for mechanical handling at maximum gross mass", quote := "suitable for mechanical handling with the" },
-        { kind := .duty, who := "manufacturer", what := "make pallet base suitable for mechanical handling at maximum gross mass", quote := "suitable for mechanical handling with the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.930», "b/2/ii", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "design pallet base to avoid protrusions causing damage", quote := "designed to avoid protrusions causing damage" },
-        { kind := .duty, who := "manufacturer", what := "design pallet base to avoid protrusions causing damage", quote := "designed to avoid protrusions causing damage" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.930», "b/2/iii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "secure body to pallet and ensure detachable pallet has no protrusions", quote := "body must be secured to any" },
-        { kind := .duty, who := "manufacturer", what := "secure body to pallet and ensure detachable pallet has no protrusions", quote := "body must be secured to any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.930», "b/3", some 11⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use strengthening devices external to liner to increase stacking performance", quote := "Strengthening devices, such as timber supports" },
-        { kind := .permission, who := "manufacturer", what := "use strengthening devices external to liner to increase stacking performance", quote := "Strengthening devices, such as timber supports" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.930», "b/4", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "design load-bearing surfaces to distribute load in stable manner", cond := ["intended for stacking"], quote := "load-bearing surfaces of Large Packagings" },
-        { kind := .duty, who := "manufacturer", what := "design load-bearing surfaces to distribute load in stable manner", cond := ["intended for stacking"], quote := "load-bearing surfaces of Large Packagings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.930», "c", some 13⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "make fiberboard Large Packaging with capacity > 3,000 L or < 450 L", amt := "450 L to 3000 L", quote := "volumetric capacity greater than 3,000" },
-        { kind := .prohibition, who := "manufacturer", what := "make fiberboard Large Packaging with capacity > 3,000 L or < 450 L", amt := "450 L to 3000 L", quote := "volumetric capacity greater than 3,000" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-9», "a", some 0⟩, rules := [{ kind := .permission, who := "builder", what := "divide inner container into compartments by interior heads or separate containers", quote := "The inner container may be divided" },
+        { kind := .duty, who := "builder", what := "ensure each compartment withstands test pressure separately and in combination", quote := "Each compartment must be capable of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.220-9», "b", some 1⟩, rules := [{ kind := .duty, who := "builder", what := "meet cylinder thickness, fit, and weld spacing requirements for compartments", amt := ">= 1 inch, >= 1 1/2 inches", quote := "When the inner container is divided" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s178_935 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.935»,
+noncomputable def c_s179_221_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.221-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "a", some 0⟩, rules := [{ kind := .effect, who := "wooden Large Packagings", what := "apply to those intended to contain solids", scope := "/us/cfr/t49/s178.935", quote := "The provisions in this section apply" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "a/1", some 1⟩, rules := [{ kind := .definition, who := "50C", what := "natural wood Large Packaging designation", refs := [⟨UsLaw.Cfr.T49.«s178.935», "a", some 0⟩], quote := "50C natural wood." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "a/2", some 2⟩, rules := [{ kind := .definition, who := "50D", what := "plywood Large Packaging designation", refs := [⟨UsLaw.Cfr.T49.«s178.935», "a", some 0⟩], quote := "50D plywood." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "a/3", some 3⟩, rules := [{ kind := .definition, who := "50F", what := "reconstituted wood Large Packaging designation", refs := [⟨UsLaw.Cfr.T49.«s178.935», "a", some 0⟩], quote := "50F reconstituted wood." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "b/1", some 5⟩, rules := [{ kind := .duty, who := "wooden Large Packaging manufacturer", what := "match material strength and construction to capacity and use", quote := "strength of the materials used" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "b/1/i", some 6⟩, rules := [{ kind := .duty, who := "wooden Large Packaging manufacturer", what := "use well-seasoned dry uncut or equivalent wood", quote := "Natural wood used in the construction" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "b/1/ii", some 7⟩, rules := [{ kind := .duty, who := "wooden Large Packaging manufacturer", what := "use at least 3-ply plywood glued water-resistant", quote := "Plywood used in construction must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "b/1/iii", some 8⟩, rules := [{ kind := .duty, who := "wooden Large Packaging manufacturer", what := "use water-resistant reconstituted wood", quote := "Reconstituted wood used in the construction" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "b/1/iv", some 9⟩, rules := [{ kind := .duty, who := "wooden Large Packaging manufacturer", what := "firmly nail, secure, or assemble wooden Large Packagings", quote := "Wooden Large Packagings must be firmly" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "b/2/i", some 11⟩, rules := [{ kind := .duty, who := "pallet", what := "be suitable for mechanical handling at maximum gross mass", quote := "Any integral pallet base forming part" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "b/2/ii", some 12⟩, rules := [{ kind := .duty, who := "pallet", what := "avoid protrusion that may cause damage in handling", quote := "pallet or integral base must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "b/2/iii", some 13⟩, rules := [{ kind := .duty, who := "wooden Large Packaging manufacturer", what := "secure body to detachable pallet with protrusion-free top", quote := "body must be secured to any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "b/3", some 14⟩, rules := [{ kind := .permission, who := "wooden Large Packaging manufacturer", what := "use external strengthening devices", quote := "Strengthening devices, such as timber supports" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "b/4", some 15⟩, rules := [{ kind := .duty, who := "wooden Large Packaging manufacturer", what := "design load bearing surfaces to distribute loads stably", quote := "load bearing surfaces of the Large" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "c", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "c/1", some 17⟩, rules := [{ kind := .prohibition, who := "wooden Large Packaging", what := "exceed volumetric capacity of 3,000 L", amt := "3000 L", quote := "May not have a volumetric capacity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.935», "c/2", some 18⟩, rules := [{ kind := .prohibition, who := "wooden Large Packaging", what := "have volumetric capacity less than 450 L", amt := "450 L", quote := "May not have a volumetric capacity" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s178_940 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.940»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.940», "a", some 0⟩, rules := [{ kind := .effect, who := "flexible Large Packagings", what := "apply to those intended to contain liquids and solids", scope := "/us/cfr/t49/s178.940", quote := "The provisions in this section apply" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.940», "a/1", some 1⟩, rules := [{ kind := .definition, who := "51H", what := "flexible plastics Large Packaging designation", refs := [⟨UsLaw.Cfr.T49.«s178.940», "a", some 0⟩], quote := "51H flexible plastics." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.940», "a/2", some 2⟩, rules := [{ kind := .definition, who := "51M", what := "flexible paper Large Packaging designation", refs := [⟨UsLaw.Cfr.T49.«s178.940», "a", some 0⟩], quote := "51M flexible paper." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.940», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.940», "b/1", some 4⟩, rules := [{ kind := .duty, who := "flexible Large Packaging manufacturer", what := "match material strength and construction to capacity and use", quote := "strength of the material and the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.940», "b/2", some 5⟩, rules := [{ kind := .duty, who := "flexible Large Packaging manufacturer", what := "retain 85 percent tensile strength after 24-hour immersion", cond := ["flexible Large Packagings of types 51M"], amt := "85 percent", quote := "retain at least 85 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.940», "b/3", some 6⟩, rules := [{ kind := .duty, who := "flexible Large Packaging manufacturer", what := "stitch, heat-seal, glue seams and secure stitched seam-ends", quote := "Seams must be stitched or formed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.940», "b/4", some 7⟩, rules := [{ kind := .duty, who := "flexible Large Packaging manufacturer", what := "ensure resistance to UV aging and degradation", refs := [⟨UsLaw.Cfr.T49.«s173.24», "", none⟩], quote := "flexible Large Packaging must be resistant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.940», "b/5", some 8⟩, rules := [{ kind := .duty, who := "flexible Large Packaging manufacturer", what := "provide UV protection by compatible pigments or inhibitors", cond := ["plastic flexible Large Packagings"], quote := "protection against ultraviolet radiation must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.940», "b/6", some 9⟩, rules := [{ kind := .permission, who := "flexible Large Packaging manufacturer", what := "include additives improving resistance to aging", cond := ["additives do not adversely affect properties"], quote := "Additives may be included in the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.940», "b/7", some 10⟩, rules := [{ kind := .prohibition, who := "flexible Large Packaging", what := "exceed height to width ratio of 2:1 when filled", amt := "2:1", quote := "ratio of height to width must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.940», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.940», "c/1", some 12⟩, rules := [{ kind := .prohibition, who := "flexible Large Packaging", what := "exceed volumetric capacity of 3,000 L", amt := "3000 L", quote := "May not have a volumetric capacity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.940», "c/2", some 13⟩, rules := [{ kind := .prohibition, who := "flexible Large Packaging", what := "have volumetric capacity less than 56 L", amt := "56 L", quote := "May not have a volumetric capacity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.940», "c/3", some 14⟩, rules := [{ kind := .duty, who := "flexible Large Packaging manufacturer", what := "design and test to capacity not less than 50 kg", amt := "50 kg", quote := "Must be designed and tested to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s178_950 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.950»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.950», "", none⟩, rules := [{ kind := .purpose, who := "subpart Q", what := "prescribe testing requirements for Large Packagings in subpart P", quote := "This subpart prescribes certain testing requirements" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s179.221-1», "", none⟩, rules := [{ kind := .duty, who := "DOT tank cars", what := "comply with tabulated individual specifications", refs := [⟨UsLaw.Cfr.T49.«s179.220», "", none⟩], quote := "In addition to § 179.220" }] }],
     worded := [none] }
 
-noncomputable def c_s178_955 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.955»,
+noncomputable def c_s179_24 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.24»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "a", some 0⟩, rules := [{ kind := .duty, who := "Large Packaging manufacturer", what := "manufacture packagings capable of passing tests and conforming", refs := [⟨UsLaw.Cfr.T49.«s173.24», "", none⟩], quote := "Each packaging must be manufactured and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "b", some 1⟩, rules := [{ kind := .duty, who := "Large Packaging manufacturer", what := "ensure each Large Packaging is capable of passing tests", refs := [⟨UsLaw.Cfr.T49.«s173.22», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.2», "", none⟩], quote := "Large Packaging manufacturer is responsible for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "c/1", some 3⟩, rules := [{ kind := .definition, who := "Large packaging design type", what := "Large Packaging not differing in structural design, size, material, packing", quote := "Large packaging design type refers to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "c/2", some 4⟩, rules := [{ kind := .definition, who := "Design qualification testing", what := "drop, stacking, bottom-lift or top-lift tests at production start", quote := "Design qualification testing is the performance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "c/3", some 5⟩, rules := [{ kind := .definition, who := "Periodic design requalification test", what := "applicable tests to requalify design for continued production", refs := [⟨UsLaw.Cfr.T49.«s178.955», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s178.955», "e", some 14⟩], quote := "Periodic design requalification test is the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "c/4", some 6⟩, rules := [{ kind := .definition, who := "Production inspection", what := "inspection initially conducted on each newly manufactured Large Packaging", quote := "Production inspection is the inspection, which" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "c/5", some 7⟩, rules := [{ kind := .definition, who := "Different Large Packaging design type", what := "design differing in structural design, size, material, thickness, construction", refs := [⟨UsLaw.Cfr.T49.«s178.925», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s178.940», "b", some 3⟩], quote := "Different Large Packaging design type is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "c/5/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "c/5/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "c/5/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "c/6", some 11⟩, rules := [{ kind := .definition, who := "Remanufactured Large Packaging", what := "metal or rigid Large Packaging produced/converted to UN type", quote := "Remanufactured Large Packaging is a metal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "c/7", some 12⟩, rules := [{ kind := .definition, who := "Reused Large Packaging", what := "refilled Large Packaging examined and found free of defects", refs := [⟨UsLaw.Cfr.T49.«s173.36», "c", some 2⟩], quote := "Reused Large Packaging is a Large" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "d", some 13⟩, rules := [{ kind := .duty, who := "Large Packaging manufacturer", what := "achieve successful test results for design qualification testing", when := "start of production of design type", quote := "packaging manufacturer must achieve successful test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "e/1", some 15⟩, rules := [{ kind := .duty, who := "Large Packaging manufacturer", what := "conduct periodic design requalification tests at least every 24 months", amt := "24 months", quote := "Design requalification tests must be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "e/2", some 16⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "approve changes in periodic design requalification testing frequency", refs := [⟨UsLaw.Cfr.T49.«s178.955», "e/1", some 15⟩], quote := "Changes in the frequency of design" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "f", some 17⟩, rules := [{ kind := .duty, who := "Large Packaging manufacturer", what := "conduct tests using random samples in numbers specified", quote := "manufacturer must conduct the design qualification" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "g", some 18⟩, rules := [{ kind := .permission, who := "person certifying compliance", what := "use selective testing variations for inner packagings", cond := ["equivalent performance maintained and documented"], refs := [⟨UsLaw.Cfr.T49.«s173.27», "c/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s173.27», "c/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s178.955», "j", some 31⟩], quote := "Variations are permitted in inner packagings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "g/1", some 19⟩, rules := [{ kind := .permission, who := "person certifying compliance", what := "use inner packagings of equivalent or smaller size", cond := ["conditions in paragraphs (g)(1)(i) through (vi) met"], refs := [⟨UsLaw.Cfr.T49.«s178.955», "g", some 18⟩], quote := "Inner packagings of equivalent or smaller" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "g/1/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "g/1/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "g/1/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "g/1/iv", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "g/1/v", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "g/1/vi", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "g/2", some 26⟩, rules := [{ kind := .permission, who := "person certifying compliance", what := "use lesser number of tested or alternative inner packagings", refs := [⟨UsLaw.Cfr.T49.«s178.955», "g/1", some 19⟩], quote := "lesser number of the tested inner" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "h", some 27⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "approve Large Packaging differing from standards or alternative testing", quote := "may be used if approved by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "h/i", some 28⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "require demonstration of compliance through testing at any time", refs := [⟨UsLaw.Cfr.T49.«s178.955», "e", some 14⟩], quote := "Associate Administrator, or a designated representative," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "h/i/1", some 29⟩, rules := [{ kind := .duty, who := "Large Packaging manufacturer", what := "conduct performance tests or have tests conducted independently", cond := ["required by Associate Administrator"], refs := [⟨UsLaw.Cfr.T49.«s178.955», "h/i", some 28⟩], quote := "Conduct performance tests or have tests" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "h/i/2", some 30⟩, rules := [{ kind := .duty, who := "Large Packaging manufacturer", what := "make sample Large Packaging available for testing", cond := ["required by Associate Administrator"], refs := [⟨UsLaw.Cfr.T49.«s178.955», "h/i", some 28⟩], quote := "Make a sample Large Packaging available" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "j", some 31⟩, rules := [{ kind := .duty, who := "person performing test", what := "prepare test report following each test", quote := "test report must be prepared." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "j/1", some 32⟩, rules := [{ kind := .duty, who := "responsible party", what := "maintain test report at packaging manufacturing or testing location", quote := "test report must be maintained at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "j/2", some 33⟩, rules := [{ kind := .duty, who := "responsible party", what := "make test report containing required items available upon request", refs := [⟨UsLaw.Cfr.T49.«s178.955», "j/1", some 32⟩], quote := "test report must be made available" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "j/2/i", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "j/2/ii", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "j/2/iii", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "j/2/iv", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "j/2/v", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "j/2/vi", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "j/2/vii", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "j/2/viii", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "j/2/ix", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "j/2/x", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.955», "j/2/xi", some 44⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
-
-noncomputable def c_s178_960 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.960»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.960», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "close Large Packaging and package as for transportation", quote := "each Large Packaging and package must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.960», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "fill inner receptacles to 95% solids, 98% liquids", amt := "95 percent", refs := [⟨UsLaw.Cfr.T49.«s171.8», "", none⟩], quote := "inner receptacles must be filled to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.960», "c", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "use substitute material of equal or higher specific gravity", cond := ["material replaced by non-hazardous material"], quote := "material used must be of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.960», "d", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "condition paper or fiberboard Large Packagings for 24 hours", amt := "24 hours", quote := "Paper or fiberboard Large Packagings must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.960», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.960», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.960», "d/3", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s178_965 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.965»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "a", some 0⟩, rules := [{ kind := .duty, who := "Large Packaging manufacturer", what := "conduct drop test for qualification and periodically", refs := [⟨UsLaw.Cfr.T49.«s178.955», "e", some 14⟩], quote := "drop test must be conducted for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "fill Large Packagings in accordance with § 178.960", refs := [⟨UsLaw.Cfr.T49.«s178.960», "", none⟩], quote := "Large Packagings must be filled in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "c", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "condition rigid plastic packagings to −18 °C or lower", amt := "−18 °C", refs := [⟨UsLaw.Cfr.T49.«s178.960», "d", some 3⟩], quote := "conditioned for testing by reducing the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "d/1", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "drop packaging onto flat surface and restore to upright", quote := "Samples of all Large Packaging design" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "d/2", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "subject packagings of 0.45 m³ or less to additional drop", amt := "0.45 m³", quote := "Large Packaging design types with a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "e/1", some 7⟩, rules := [{ kind := .effect, who := "Large Packaging", what := "drop height specified by packing group", quote := "drop heights are specified as follows" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "e/1/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "e/1/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "e/1/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "e/2", some 11⟩, rules := [{ kind := .duty, who := "tester", what := "perform drop tests with contents or equivalent non-hazardous material", quote := "Drop tests are to be performed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "e/3", some 12⟩, rules := [{ kind := .duty, who := "tester", what := "match specific gravity and viscosity of substituted liquid material", quote := "specific gravity and viscosity of a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "e/3/i", some 13⟩, rules := [{ kind := .effect, who := "Large Packaging", what := "drop heights per (e)(1) when liquid SG <= 1.2", cond := ["water used", "SG not exceeding 1.2"], amt := "1.2", refs := [⟨UsLaw.Cfr.T49.«s178.965», "e/1", some 7⟩], quote := "specific gravity not exceeding 1.2, the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "e/3/ii", some 14⟩, rules := [{ kind := .effect, who := "Large Packaging", what := "drop heights scaled by SG when liquid SG > 1.2", cond := ["water used", "SG exceeding 1.2"], amt := "1.2", quote := "specific gravity exceeding 1.2, the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "e/3/ii/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "e/3/ii/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "e/3/ii/C", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.965», "f", some 18⟩, rules := [{ kind := .effect, who := "Large Packaging", what := "passes drop test if contents retained without ruptures spilling explosives", quote := "sample passes the test if the" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s178_970 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.970»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.970», "a", some 0⟩, rules := [{ kind := .duty, who := "Large Packaging manufacturer", what := "conduct bottom lift test for packagings lifted from base", quote := "bottom lift test must be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.970», "b", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "load Large Packaging to 1.25 times maximum gross mass", amt := "1.25", quote := "loaded to 1.25 times its" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.970», "c", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "raise and lower twice with lift truck forks positioned", quote := "raised and lowered twice by a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.970», "d", some 3⟩, rules := [{ kind := .effect, who := "Large Packaging", what := "passes test if no permanent unsafe deformation and no loss", quote := "Criteria for passing the test." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s178_975 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.975»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.975», "a", some 0⟩, rules := [{ kind := .duty, who := "Large Packaging manufacturer", what := "conduct top lift test for packagings lifted from top/side", quote := "top lift test must be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.975», "b/1", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "load packaging to twice maximum permissible gross mass", cond := ["metal or rigid plastic Large Packaging"], amt := "2", quote := "loaded to twice its maximum permissible" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.975», "b/2", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "fill packaging to six times maximum permissible gross mass", cond := ["flexible Large Packaging"], amt := "6", quote := "filled to six times the maximum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.975», "c/1", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "lift packaging clear of floor and maintain five minutes", amt := "5 minutes", quote := "maintained in that position for a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.975», "c/2", some 6⟩, rules := [{ kind := .duty, who := "tester", what := "lift rigid plastic packagings diagonally vertically and at 45°", amt := "5 minutes", quote := "Rigid plastic Large Packaging design types" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.975», "c/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.975», "c/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.975», "c/3", some 9⟩, rules := [{ kind := .duty, who := "tester", what := "test flexible Large Packaging according to paragraphs (c)(3)(i)–(v)", exc := ["tested under paragraph (c)(1)"], refs := [⟨UsLaw.Cfr.T49.«s178.975», "c/1", some 5⟩], quote := "flexible Large Packaging design type must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.975», "c/3/i", some 10⟩, rules := [{ kind := .duty, who := "tester", what := "fill flexible Large Packaging to 95 percent full", amt := "95 percent", quote := "Fill the flexible Large Packaging to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.975», "c/3/ii", some 11⟩, rules := [{ kind := .duty, who := "tester", what := "suspend flexible Large Packaging by lifting devices", quote := "Suspend the flexible Large Packaging by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.975», "c/3/iii", some 12⟩, rules := [{ kind := .duty, who := "tester", what := "apply downward force through platen of 60 to 80% area", amt := "60 to 80 percent", quote := "Apply a constant downward force through" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.975», "c/3/iv", some 13⟩, rules := [{ kind := .duty, who := "tester", what := "apply minimum six times maximum net mass for five minutes", amt := "5 minutes", quote := "minimum of six times the maximum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.975», "c/3/v", some 14⟩, rules := [{ kind := .permission, who := "tester", what := "use other approved effective top lift testing methods", quote := "Other equally effective methods of top" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.975», "d", some 15⟩, rules := [{ kind := .effect, who := "Large Packaging", what := "passes test if no permanent unsafe deformation and no loss", quote := "no permanent deformation which renders the" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s178_980 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.980»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "conduct stacking test for qualification", cond := ["intended to be stacked"], scope := "Large Packagings", quote := "stacking test must be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "b/1", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "load Large Packaging to maximum permissible gross mass", exc := ["flexible Large Packaging design types"], quote := "loaded to their maximum permissible gross" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "b/2", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "fill flexible Large Packaging to 95% capacity and maximum net mass", scope := "flexible Large Packagings", quote := "filled to not less than 95 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "c/1", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "place packaging on base and apply superimposed load for 5 minutes", refs := [⟨UsLaw.Cfr.T49.«s178.980», "c/5", some 11⟩], quote := "placed on their base on level, hard ground" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "c/2", some 6⟩, rules := [{ kind := .duty, who := "tester", what := "subject packaging to stacking test for 24 hours", scope := "Fiberboard and wooden Large Packagings", quote := "subjected to the test for 24 hours" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "c/3", some 7⟩, rules := [{ kind := .duty, who := "tester", what := "subject packaging to test for 28 days at 40 °C", scope := "Rigid plastic Large Packagings bearing load", quote := "subjected to the test for 28 days" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "c/4/i", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "apply load via stacked Large Packagings loaded to maximum gross mass", quote := "One or more Large Packagings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "c/4/ii", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "apply calculated test load via flat plate or base reproduction", quote := "calculated superimposed test load weight loaded" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "c/5", some 11⟩, rules := [{ kind := .effect, who := "superimposed test load", what := "load is 1.8 times combined maximum permissible gross mass", quote := "load to be placed on the Large Packaging" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "d/1", some 13⟩, rules := [{ kind := .duty, who := "tester", what := "retest package in accordance with paragraph (c)", refs := [⟨UsLaw.Cfr.T49.«s178.980», "c/1", some 5⟩, ⟨UsLaw.Cfr.T49.«s178.980», "c/2", some 6⟩, ⟨UsLaw.Cfr.T49.«s178.980», "c/3", some 7⟩, ⟨UsLaw.Cfr.T49.«s178.980», "c/4", some 8⟩, ⟨UsLaw.Cfr.T49.«s178.980», "c/5", some 11⟩], quote := "tested in accordance with § 178.980(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "d/2", some 14⟩, rules := [{ kind := .permission, who := "tester", what := "test packaging using dynamic compression testing machine under specified conditions", quote := "packaging may be tested using a dynamic compression" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "e/1", some 16⟩, rules := [{ kind := .effect, who := "test result", what := "passes if no unsafe permanent deformation and no loss of contents", scope := "metal or rigid plastic Large Packagings", quote := "no permanent deformation which renders" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "e/2", some 17⟩, rules := [{ kind := .effect, who := "test result", what := "passes if no loss of contents and no unsafe permanent deformation", scope := "fiberboard or wooden Large Packagings", quote := "no loss of contents and no permanent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "e/3", some 18⟩, rules := [{ kind := .effect, who := "test result", what := "passes if no unsafe deterioration and no loss of contents", scope := "flexible Large Packagings", quote := "no deterioration which renders the Large Packaging" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.980», "e/4", some 19⟩, rules := [{ kind := .effect, who := "test result", what := "passes dynamic compression if no unsafe deformation and deflection under 1 inch", quote := "passes the test if, after application" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s178_985 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s178.985»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s178.985», "a", some 0⟩, rules := [{ kind := .duty, who := "Large Packagings", what := "withstand the vibration test", scope := "rigid and flexible Large Packaging", quote := "must be capable of withstanding the vibration" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.985», "b/1", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "fill and close sample Large Packaging as for shipment", quote := "must be filled and closed as for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.985», "b/2", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "place on vibrating platform with 1-inch double-amplitude constrained horizontally", quote := "placed on a vibrating platform that has" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.985», "b/3", some 4⟩, rules := [{ kind := .duty, who := "tester", what := "place on vibrating platform with 1-inch vertical double-amplitude", quote := "vibrating platform that has a vertical double-amplitude" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.985», "b/4", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "perform test for 1 hour at specified bouncing frequency", refs := [⟨UsLaw.Cfr.T49.«s178.801», "i", some 27⟩], quote := "performed for one hour at a frequency" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.985», "c", some 6⟩, rules := [{ kind := .effect, who := "test result", what := "packaging passes if there is no rupture or leakage", quote := "passes the vibration test if there is" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s179_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "tank car tank", what := "specify tank car tanks marked with DOT specification", quote := "part prescribes the specifications for tanks" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.1», "b", some 1⟩, rules := [{ kind := .duty, who := "tank builder", what := "build tanks to part 179 specifications", exc := ["c"], quote := "must be built to the specifications" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.1», "c", some 2⟩, rules := [{ kind := .permission, who := "tank user", what := "continue using tanks built to predating specifications", refs := [⟨UsLaw.Cfr.T49.«s180.507», "", none⟩], quote := "may continue in use as provided" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.1», "d", some 3⟩, rules := [{ kind := .duty, who := "person", what := "perform prescribed function in accordance with part 179", quote := "shall perform that function in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.1», "e", some 4⟩, rules := [{ kind := .duty, who := "tank builder", what := "comply with DOT specification marking requirements", quote := "compliance with that requirement is the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.1», "f", some 5⟩, rules := [{ kind := .permission, who := "tank builder", what := "inform transferee of unmet specification requirements", quote := "builder should inform each person to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s179_10 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.10», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "obtain approval for manner in which tanks attach to car structure", quote := "manner in which tanks are attached" },
-        { kind := .prohibition, who := "person securing anchors to tanks", what := "use rivets to secure anchors to tanks", quote := "The use of rivets to secure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.10», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_11 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.11», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "obtain approval of welding procedures, welders, and fabricators", quote := "Welding procedures, welders and fabricators shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.11», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_12 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.12», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "construct interior heater systems using approved design and materials", quote := "Interior heater systems shall be of" },
-        { kind := .duty, who := "tank car builder", what := "provide separate interior heater system for each compartment", cond := ["tank is divided into compartments"], quote := "separate system shall be provided for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.12», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car builder", what := "hydrostatically test interior heater system at >= 13.79 bar for 10 minutes", amt := ">= 13.79 bar", quote := "hydrostatically tested at not less than" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_13 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.13», "", none⟩, rules := [{ kind := .prohibition, who := "tank car builder", what := "exceed 34,500 gallons capacity or 263,000 pounds gross weight on rail", exc := ["as provided in this section"], when := "built after November 30, 1970 or converted", amt := "34500 gal, 263000 lb", quote := "may not exceed 34,500 gallons" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.13», "a", some 0⟩, rules := [{ kind := .permission, who := "tank car operator", what := "load tank car to gross rail weight up to 286,000 pounds", cond := ["not containing PIH material", "approved by FRA", "under controlled interchange conditions"], amt := "<= 286000 lb", quote := "loaded to a gross weight on" },
-        { kind := .duty, who := "tank car operator", what := "conform to approval conditions and operate only under agreed controlled interchange", cond := ["loaded above 263,000 pounds under FRA approval"], quote := "Tank cars must conform to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.13», "b", some 1⟩, rules := [{ kind := .permission, who := "tank car operator", what := "have gross weight on rail up to 286,000 pounds", cond := ["containing PIH material", "meeting authorized specifications in listed sections"], amt := "<= 286000 lb", refs := [⟨UsLaw.Cfr.T49.«s173.244», "a/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s173.244», "a/3", some 6⟩, ⟨UsLaw.Cfr.T49.«s173.314», "c", some 7⟩, ⟨UsLaw.Cfr.T49.«s173.314», "d", some 8⟩], quote := "may have a gross weight on" },
-        { kind := .permission, who := "tank car operator", what := "load tank car containing PIH material up to 286,000 pounds", cond := ["FRA Associate Administrator for Safety approves"], exc := ["meeting authorized specifications in listed sections"], amt := "<= 286000 lb", refs := [⟨UsLaw.Cfr.T49.«s173.244», "a/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s173.244», "a/3", some 6⟩, ⟨UsLaw.Cfr.T49.«s173.314», "c", some 7⟩, ⟨UsLaw.Cfr.T49.«s173.314», "d", some 8⟩], quote := "only upon approval of the Associate" },
-        { kind := .prohibition, who := "tank car operator", what := "use weight increase above 263,000 pounds to increase contents quantity", amt := "> 263000 lb", quote := "may not be used to increase" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s179_14 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.14», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car", what := "be equipped with couplers sustaining required vertical loads with buff loads", amt := ">= 200000 lb, 2000 lb", quote := "equipped with couplers capable of sustaining," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.14», "b", some 1⟩, rules := [{ kind := .duty, who := "person verifying compliance", what := "achieve compliance by verification testing in accordance with paragraph (c)", exc := ["using couplers authorized under paragraph (d)"], refs := [⟨UsLaw.Cfr.T49.«s179.14», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s179.14», "d", some 9⟩], quote := "compliance with the requirements of paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.14», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.14», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "person testing coupler", what := "test coupler with specified mating coupler or simulated coupler", refs := [⟨UsLaw.Cfr.T49.«s179.14», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s179.14», "c", some 2⟩], quote := "test coupler shall be tested with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.14», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "person testing coupler", what := "use apparatus simulating mating performance without inhibiting failure", refs := [⟨UsLaw.Cfr.T49.«s179.14», "c", some 2⟩], quote := "testing apparatus shall simulate the vertical" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.14», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.14», "c/3/i", some 6⟩, rules := [{ kind := .procedure, who := "person testing coupler", what := "apply >= 200,000 lb downward load continuously for >= 5 min with 2,000 lb buff load", amt := ">= 200000 lb, 2000 lb", refs := [⟨UsLaw.Cfr.T49.«s179.14», "c/3", some 5⟩], quote := "vertical downward load shall be applied" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.14», "c/3/ii", some 7⟩, rules := [{ kind := .procedure, who := "person testing coupler", what := "repeat test procedure with minimum vertical upward load of 200,000 pounds", amt := ">= 200000 lb", refs := [⟨UsLaw.Cfr.T49.«s179.14», "c/3/i", some 6⟩, ⟨UsLaw.Cfr.T49.«s179.14», "c/3", some 5⟩], quote := "repeated with a minimum vertical upward" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.14», "c/3/iii", some 8⟩, rules := [{ kind := .procedure, who := "person testing coupler", what := "perform at least three consecutive successful tests for each load combination", refs := [⟨UsLaw.Cfr.T49.«s179.14», "c/3/i", some 6⟩, ⟨UsLaw.Cfr.T49.«s179.14», "c/3/ii", some 7⟩, ⟨UsLaw.Cfr.T49.«s179.14», "c/3", some 5⟩], quote := "minimum of three consecutive successful tests" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.14», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.14», "d/1", some 10⟩, rules := [{ kind := .permission, who := "tank car builder", what := "use authorized E double shelf couplers listed in catalog numbers", refs := [⟨UsLaw.Cfr.T49.«s179.14», "d", some 9⟩], quote := "E double shelf couplers designated by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.14», "d/2", some 11⟩, rules := [{ kind := .permission, who := "tank car builder", what := "use authorized F double shelf couplers listed in catalog numbers", refs := [⟨UsLaw.Cfr.T49.«s179.14», "d", some 9⟩], quote := "F double shelf couplers designated by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s179_15 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "", none⟩, rules := [{ kind := .duty, who := "tank car", what := "have pressure relief device compatible with lading conforming to section requirements", exc := ["DOT Class 106, 107, 110, or 113"], quote := "tanks must have a pressure relief" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car", what := "equip tank with pressure relief device with sufficient fire flow capacity", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "having sufficient flow capacity to prevent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "reclosing pressure relief valve", what := "have start-to-discharge pressure calculated at 46 °C", cond := ["tank is noninsulated"], exc := ["paragraph (b)(2) applies"], amt := "46 °C", refs := [⟨UsLaw.Cfr.T49.«s179.15», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s179.15», "b/2/i", some 7⟩, ⟨UsLaw.Cfr.T49.«s179.15», "b/2/ii", some 8⟩], quote := "46 °C (115 °F) for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "reclosing pressure relief valve", what := "have start-to-discharge pressure calculated at 43 °C", cond := ["tank has specified jacketed thermal protection system"], exc := ["paragraph (b)(2) applies"], amt := "43 °C", refs := [⟨UsLaw.Cfr.T49.«s179.15», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s179.15», "b/2/i", some 7⟩, ⟨UsLaw.Cfr.T49.«s179.15», "b/2/ii", some 8⟩], quote := "43 °C (110 °F) for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "reclosing pressure relief valve", what := "have start-to-discharge pressure calculated at 41 °C", cond := ["tank is insulated"], exc := ["paragraph (b)(2) applies"], amt := "41 °C", refs := [⟨UsLaw.Cfr.T49.«s179.15», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s179.15», "b/2/i", some 7⟩, ⟨UsLaw.Cfr.T49.«s179.15», "b/2/ii", some 8⟩], quote := "41 °C (105 °F) for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "b/2/i", some 7⟩, rules := [{ kind := .duty, who := "pressure relief device", what := "have start-to-discharge pressure between 5.17 Bar and 33 percent burst pressure", amt := ">= 5.17 Bar, <= 33%", quote := "may not be lower than 5.17" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "b/2/ii", some 8⟩, rules := [{ kind := .permission, who := "tank built prior to October 1, 1997", what := "have valve start-to-discharge pressure between 14.5 and 33 percent burst pressure", cond := ["minimum burst pressure <= 34.47 Bar"], when := "built prior to October 1, 1997", amt := "<= 34.47 Bar, 14.5% to 33%", quote := "equipped with a reclosing pressure relief" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "b/3", some 9⟩, rules := [{ kind := .duty, who := "reclosing pressure relief valve", what := "have vapor tight pressure of at least 80 percent start-to-discharge pressure", amt := ">= 80%", quote := "vapor tight pressure of a reclosing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "b/4", some 10⟩, rules := [{ kind := .effect, who := "reclosing pressure relief valve", what := "flow rating pressure is 110 percent start-to-discharge pressure", cond := ["minimum burst pressure > 34.47 Bar"], amt := "110%, > 34.47 Bar", quote := "flow rating pressure must be 110" },
-        { kind := .effect, who := "reclosing pressure relief valve", what := "flow rating pressure is 110 to 130 percent start-to-discharge pressure", cond := ["minimum burst pressure <= 34.47 Bar"], amt := "110% to 130%, <= 34.47 Bar", quote := "from 110 percent to 130" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "b/5", some 11⟩, rules := [{ kind := .effect, who := "reclosing pressure relief valve", what := "tolerance is ±3 psi", cond := ["start-to-discharge pressure <= 6.89 Bar"], amt := "±3 psi, <= 6.89 Bar", quote := "tolerance for a reclosing pressure relief" },
-        { kind := .effect, who := "reclosing pressure relief valve", what := "tolerance is ±3 percent", cond := ["start-to-discharge pressure > 6.89 Bar"], amt := "±3%, > 6.89 Bar", quote := "±3 percent for valves with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "c", some 12⟩, rules := [{ kind := .duty, who := "reclosing and nonreclosing pressure relief device", what := "conform total flow capacity to appendix A of AAR Specifications", quote := "total flow capacity of each reclosing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "d", some 13⟩, rules := [{ kind := .duty, who := "pressure relief device manufacturer", what := "design and test device in accordance with appendix A of AAR Specifications", quote := "design and test the device in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "e", some 14⟩, rules := [{ kind := .permission, who := "tank car builder", what := "use non-reclosing pressure relief device in series with reclosing valve", quote := "non-reclosing pressure relief device may be" },
-        { kind := .duty, who := "tank car builder", what := "locate pressure relief valve outboard of non-reclosing device", cond := ["non-reclosing device is used in series with reclosing valve"], quote := "valve must be located outboard of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "e/1", some 15⟩, rules := [{ kind := .duty, who := "breaking pin device", what := "design breaking pin to fail at paragraph (b) start-to-discharge pressure", cond := ["used in combination with reclosing valve"], refs := [⟨UsLaw.Cfr.T49.«s179.15», "b", some 1⟩], quote := "breaking pin must be designed to" },
-        { kind := .duty, who := "reclosing pressure relief valve", what := "discharge at <= 95 percent of start-to-discharge pressure", cond := ["used in combination with breaking pin device"], amt := "<= 95%", quote := "discharge at not greater than 95" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "e/2", some 16⟩, rules := [{ kind := .duty, who := "rupture disc", what := "design rupture disc to burst at pressure specified in paragraph (b)", cond := ["used in combination with reclosing valve"], refs := [⟨UsLaw.Cfr.T49.«s179.15», "b", some 1⟩], quote := "rupture disc must be designed to" },
-        { kind := .duty, who := "reclosing pressure relief valve", what := "discharge at <= 95 percent of start-to-discharge pressure", cond := ["used in combination with rupture disc"], amt := "<= 95%", quote := "designed to discharge at not greater" },
-        { kind := .duty, who := "tank car builder", what := "install closed needle valve, trycock, or tell-tale pressure detection device", cond := ["rupture disc used in combination with reclosing valve"], quote := "device must be installed to detect" },
-        { kind := .duty, who := "tank car operator", what := "keep detection device closed during transportation", cond := ["rupture disc used with reclosing pressure relief valve"], quote := "detection device must be closed during" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "e/3", some 17⟩, rules := [{ kind := .effect, who := "combination pressure relief system", what := "base vapor tight pressure and tolerance on discharge setting of valve", quote := "vapor tight pressure and the start-to-discharge" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "f", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "f/1", some 19⟩, rules := [{ kind := .duty, who := "non-reclosing pressure relief device", what := "incorporate rupture disc bursting at greater of 100% test or 33% burst pressure", amt := "100%, 33%", quote := "rupture disc designed to burst at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "f/2", some 20⟩, rules := [{ kind := .prohibition, who := "tank car builder", what := "reduce required minimum flow capacity via approach or discharge channel", quote := "channel may not reduce the required" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "f/3", some 21⟩, rules := [{ kind := .duty, who := "non-reclosing pressure relief device", what := "prevent interchange, clamp disc, and direct discharge downward with cover", quote := "designed to prevent interchange with other" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "f/4", some 22⟩, rules := [{ kind := .duty, who := "non-reclosing pressure relief device", what := "close device with compatible rupture disc with tolerance +0 to −15 percent", amt := "+0% to -15%", quote := "closed with a rupture disc that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "g", some 23⟩, rules := [{ kind := .duty, who := "pressure relief device", what := "communicate with vapor space near longitudinal center line and center of tank", quote := "communicate with the vapor space above" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.15», "h", some 24⟩, rules := [{ kind := .duty, who := "tank car builder", what := "permanently mark each device and rupture disc per appendix A of AAR Specifications", quote := "permanently marked in accordance with the" }] }],
-    worded := [none, some 0, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s179_16 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.16», "a", some 0⟩, rules := [{ kind := .duty, who := "tank-head puncture-resistance system", what := "sustain 29 km/hour impacts without loss of lading under specified test conditions", cond := ["regulations require tank-head puncture-resistance system"], amt := "29 km/hour", refs := [⟨UsLaw.Cfr.T49.«s179.16», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s179.16», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s179.16», "a/3", some 3⟩], quote := "capable of sustaining, without any loss" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.16», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.16», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.16», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.16», "b", some 4⟩, rules := [{ kind := .duty, who := "person verifying compliance", what := "verify compliance with paragraph (a) by full-scale testing per appendix A", exc := ["complying under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s179.16», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s179.16», "c", some 5⟩], quote := "verified by full-scale testing according" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.16», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.16», "c/1", some 6⟩, rules := [{ kind := .duty, who := "full-head protection or full tank-head jacket", what := "be >= 1.27 cm thick, shaped to contour, tensile strength > 379.21 N/mm2", cond := ["used as alternative compliance under paragraph (c)"], amt := ">= 1.27 cm, > 379.21 N/mm2", refs := [⟨UsLaw.Cfr.T49.«s179.16», "c", some 5⟩], quote := "must be at least 1.27" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.16», "c/2", some 7⟩, rules := [{ kind := .duty, who := "full-head protection or full tank-head jacket", what := "meet impact test requirements in Section 5.3 of AAR Specifications", cond := ["used as alternative compliance under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.16», "c", some 5⟩], quote := "meet the impact test requirements in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.16», "c/3", some 8⟩, rules := [{ kind := .duty, who := "full-head protection or full tank-head jacket", what := "meet Section C Part II Chapter 5 AAR freight car workmanship requirements", cond := ["used as alternative compliance under paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.16», "c", some 5⟩], quote := "workmanship must meet the requirements in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s179_18 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.18», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car", what := "maintain thermal resistance preventing lading release except through pressure relief device", cond := ["regulations require thermal protection on tank car"], refs := [⟨UsLaw.Cfr.T49.«s179.18», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s179.18», "a/2", some 2⟩], quote := "sufficient thermal resistance so that there" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.18», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.18», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.18», "b/1", some 4⟩, rules := [{ kind := .duty, who := "person verifying compliance", what := "verify paragraph (a) compliance by analyzing fire effects on entire surface", refs := [⟨UsLaw.Cfr.T49.«s179.18», "a", some 0⟩], quote := "verified by analyzing the fire effects" },
-        { kind := .duty, who := "person verifying compliance", what := "make, retain, and make available complete record of thermal analysis", quote := "complete record of each analysis shall" },
-        { kind := .effect, who := "DOT/FRA/OR&D-84/08.11 procedures", what := "be deemed acceptable for analyzing fire effects on entire tank car surface", quote := "shall be deemed acceptable for analyzing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.18», "b/2", some 5⟩, rules := [{ kind := .duty, who := "person verifying compliance", what := "increase thermal resistance using Department-listed system or appendix B test", cond := ["analysis shows thermal resistance does not conform to paragraph (a)"], refs := [⟨UsLaw.Cfr.T49.«s179.18», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s179.18», "c", some 6⟩], quote := "thermal resistance of the tank car" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.18», "c", some 6⟩, rules := [{ kind := .other, who := "Department", what := "maintain list of thermal protection systems no longer requiring test verification", refs := [⟨UsLaw.Cfr.T49.«s179.18», "b/2", some 5⟩], quote := "Department maintains a list of thermal" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
-
-noncomputable def c_s179_2 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.2», "a/1", some 1⟩, rules := [{ kind := .definition, who := "AAR", what := "Association of American Railroads", quote := "AAR means Association of American Railroads." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.2», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Approved", what := "approval by the AAR Tank Car Committee", quote := "Approved means approval by the AAR" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.2», "a/3", some 3⟩, rules := [{ kind := .definition, who := "ASTM", what := "American Society for Testing and Materials", quote := "ASTM means American Society for Testing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.2», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.2», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Definitions in part 173", what := "definitions in part 173 apply", quote := "Definitions in part 173 of this" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.2», "a/6", some 6⟩, rules := [{ kind := .definition, who := "F", what := "degrees Fahrenheit", quote := "F means degrees Fahrenheit." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.2», "a/7", some 7⟩, rules := [{ kind := .definition, who := "NGT", what := "National Gas Taper Threads", quote := "NGT means National Gas Taper Threads." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.2», "a/8", some 8⟩, rules := [{ kind := .definition, who := "NPT", what := "American Standard Taper Pipe Thread per NBS H-28", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "NPT means an American Standard Taper" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.2», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.2», "a/10", some 10⟩, rules := [{ kind := .definition, who := "Tank car facility", what := "entity that manufactures, repairs, inspects, or tests tanks", quote := "Tank car facility means an entity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.2», "a/11", some 11⟩, rules := [{ kind := .definition, who := "Tanks", what := "tank car tanks", quote := "Tanks means tank car tanks." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.2», "b", some 12⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s179_20 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.20», "", none⟩, rules := [{ kind := .duty, who := "tank car builder", what := "design, construct, and protect bottom connections per E9.00 and E10.00 of AAR Specifications", cond := ["specification authorizes filling or discharge connections in bottom shell"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "connections must be designed, constructed, and" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T49.«s179.24», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "install two identical permanent identification plates", when := "after July 25, 2012", refs := [⟨UsLaw.Cfr.T49.«s179.24», "a/2", some 2⟩], quote := "the tank manufacturer must install two identical permanent" },
+        { kind := .duty, who := "tank manufacturer", what := "install plates on AR and BL body bolsters", when := "after July 25, 2012", quote := "One identification plate must be installed on" },
+        { kind := .duty, who := "tank manufacturer", what := "use corrosion resistant metal at least 3/32 inch thick", when := "after July 25, 2012", amt := "3/32 inch", quote := "plates must be at least 3/32 inch" },
+        { kind := .duty, who := "tank manufacturer", what := "install additional plates on AR and BL corners", cond := ["tank jacket covers bolster web and plates"], when := "after July 25, 2012", quote := "additional identical plates must be installed" },
+        { kind := .permission, who := "tank manufacturer", what := "have plate instead of or in addition to stamping", cond := ["built before July 25, 2012"], quote := "may have the plate instead of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.24», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.24», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "mark full car builder name on plate", amt := "3/16 inch", refs := [⟨UsLaw.Cfr.T49.«s179.24», "a/1", some 1⟩], quote := "Each plate must be stamped, embossed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.24», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "mark tank manufacturer serial number for specific car", amt := "3/16 inch", refs := [⟨UsLaw.Cfr.T49.«s179.24», "a/1", some 1⟩], quote := "Tank Manufacturer's Serial Number (SERIAL NO)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.24», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "mark AAR number from Form 4-2 line 3", amt := "3/16 inch", refs := [⟨UsLaw.Cfr.T49.«s179.24», "a/1", some 1⟩], quote := "AAR Number (AAR NO): The AAR" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.24», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "mark tank specification from Form 4-2 line 7", amt := "3/16 inch", refs := [⟨UsLaw.Cfr.T49.«s179.24», "a/1", some 1⟩], quote := "Tank Specification (SPECIFICATION): The specification" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.24», "a/2/v", some 7⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "mark ASTM or AAR tank shell and head material", amt := "3/16 inch", refs := [⟨UsLaw.Cfr.T49.«s179.24», "a/1", some 1⟩], quote := "Tank Shell Material/Head Material (SHELL MATL/HEAD MATL)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.24», "a/2/vi", some 8⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "mark generic names of thermal protection or insulation layers", amt := "3/16 inch", refs := [⟨UsLaw.Cfr.T49.«s179.24», "a/1", some 1⟩], quote := "Insulation Material (INSULATION MATL): Generic names" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.24», "a/2/vii", some 9⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "mark insulation thickness in inches", amt := "3/16 inch", refs := [⟨UsLaw.Cfr.T49.«s179.24», "a/1", some 1⟩], quote := "Insulation Thickness (INSULATION THICKNESS): In inches." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.24», "a/2/viii", some 10⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "mark underframe or stub sill design from line 32", amt := "3/16 inch", refs := [⟨UsLaw.Cfr.T49.«s179.24», "a/1", some 1⟩], quote := "Underframe/Stub Sill Type (UF/SS DESIGN)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.24», "a/2/ix", some 11⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "mark month and year of tank manufacture and underframe", amt := "3/16 inch", refs := [⟨UsLaw.Cfr.T49.«s179.24», "a/1", some 1⟩], quote := "Date of Manufacture (DATE OF MFR)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.24», "a/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.24», "a/3/i", some 13⟩, rules := [{ kind := .duty, who := "car owner or tank car facility", what := "install variable plate showing modification AAR number", cond := ["modification changes paragraph (a)(2) information"], refs := [⟨UsLaw.Cfr.T49.«s179.24», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s179.24», "a/2", some 2⟩], quote := "must install an additional variable identification plate" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.24», "a/3/ii", some 14⟩, rules := [{ kind := .duty, who := "car owner or tank car facility", what := "mark modified paragraph (a)(2) items with month and year", cond := ["modification changes paragraph (a)(2) information"], refs := [⟨UsLaw.Cfr.T49.«s179.24», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s179.24», "a/2", some 2⟩], quote := "All items of paragraph (a)(2) of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.24», "b", some 15⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s179_3 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s179.3»,
@@ -2038,12 +299,452 @@ noncomputable def c_s179_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s179.3», "c", some 2⟩, rules := [{ kind := .power, who := "AAR Tank Car Committee", what := "recommend service trials if tanks non-compliant under special permit", quote := "Committee may recommend service trials to" }] }],
     worded := [some 0, some 1, some 2] }
 
+noncomputable def c_s179_300_10 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-10», "", none⟩, rules := [{ kind := .duty, who := "steel tanks and welded attachments", what := "be postweld heat treated as a unit", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "steel tanks and all attachments" }] }],
+    worded := [none] }
+
+noncomputable def c_s179_300_12 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-12», "a", some 0⟩, rules := [{ kind := .duty, who := "tanks", what := "afford maximum fittings protection with reduced diameter ends", amt := "2 inches", refs := [⟨UsLaw.Cfr.T49.«s179.300-12», "b", some 1⟩], quote := "afford maximum protection to any" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-12», "b", some 1⟩, rules := [{ kind := .duty, who := "loading and unloading valves", what := "be protected by detachable approved housing", quote := "Loading and unloading valves shall" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_300_13 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-13», "a", some 0⟩, rules := [{ kind := .duty, who := "valves", what := "be approved type and withstand test pressure", quote := "Valves shall be of approved" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-13», "b", some 1⟩, rules := [{ kind := .duty, who := "openings threads", what := "be clean NGT taper threads or approved straight threads", quote := "Threads for openings must be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_300_14 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-14», "", none⟩, rules := [{ kind := .duty, who := "siphon pipes, couplings, and lugs", what := "be fusion-welded before postweld heat treatment", quote := "Siphon pipes and their couplings" }] }],
+    worded := [none] }
+
+noncomputable def c_s179_300_15 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-15», "a", some 0⟩, rules := [{ kind := .duty, who := "tanks", what := "be equipped with approved pressure relief devices", exc := ["prohibited in part 173"], amt := "82.5 percent", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "tanks shall be equipped with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-15», "b", some 1⟩, rules := [{ kind := .duty, who := "openings threads", what := "be National Gas Taper Threads tapped to gage", quote := "Threads for openings shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-15», "c", some 2⟩, rules := [{ kind := .duty, who := "pressure relief devices", what := "not exceed specified start-to-discharge or burst pressures", refs := [⟨UsLaw.Cfr.T49.«s179.301», "", none⟩], quote := "Pressure relief devices shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-15», "d", some 3⟩, rules := [{ kind := .duty, who := "fusible plugs", what := "function under 175 °F and vapor-tight at 130 °F", amt := "175 °F, 130 °F", quote := "Fusible plugs shall function at" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s179_300_16 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-16», "a", some 0⟩, rules := [{ kind := .duty, who := "tanks", what := "pass hydrostatic expansion test after postweld heat treatment", amt := "100 pounds, 30 seconds, 1 percent", refs := [⟨UsLaw.Cfr.T49.«s179.301», "", none⟩], quote := "tanks shall be subjected to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-16», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tested tank", what := "have no leaks and volumetric expansion under 10 percent", amt := "10 percent", quote := "No leaks shall appear and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-16», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-16», "b", some 3⟩, rules := [{ kind := .duty, who := "tested tank", what := "pass 100 psig interior air pressure test", amt := "100 psig", quote := "subjected to interior air pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-16», "c", some 4⟩, rules := [{ kind := .duty, who := "leak repairer", what := "repair leaks using same manufacturing process", quote := "Repairs of leaks detected in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s179_300_17 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-17», "a", some 0⟩, rules := [{ kind := .duty, who := "pressure relief valve", what := "be tested and open at prescribed pressure", refs := [⟨UsLaw.Cfr.T49.«s179.301», "", none⟩], quote := "Each valve shall be tested" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-17», "b", some 1⟩, rules := [{ kind := .duty, who := "rupture disks", what := "be tested and qualified per appendix A, paragraph 5", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Rupture disks of non-reclosing pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-17», "c", some 2⟩, rules := [{ kind := .duty, who := "fusible plug sample", what := "function at temperatures prescribed in § 179.300-15", refs := [⟨UsLaw.Cfr.T49.«s179.300-15», "", none⟩], quote := "sample of the plug used" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-17», "d", some 3⟩, rules := [{ kind := .prohibition, who := "auxiliary closure or combination", what := "affect start-to-discharge and vapor-tight pressures", quote := "pressures shall not be affected" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s179_300_18 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-18», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-18», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "stamp DOT Specification number on valve end chime", refs := [⟨UsLaw.Cfr.T49.«s179.300-18», "a", some 0⟩], quote := "DOT Specification number." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-18», "a/2", some 2⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "stamp material and cladding material below specification number", refs := [⟨UsLaw.Cfr.T49.«s179.300-18», "a", some 0⟩], quote := "Material and cladding material if any" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-18», "a/3", some 3⟩, rules := [{ kind := .duty, who := "tank owner or builder", what := "register identifying symbol with Bureau of Explosives", refs := [⟨UsLaw.Cfr.T49.«s179.300-18», "a", some 0⟩], quote := "The symbol shall be registered with" },
+        { kind := .duty, who := "tank manufacturer", what := "stamp identifying symbol and serial number below material", refs := [⟨UsLaw.Cfr.T49.«s179.300-18», "a", some 0⟩], quote := "Owner's or builder's identifying symbol" },
+        { kind := .prohibition, who := "person", what := "stamp duplicate identifying symbols", refs := [⟨UsLaw.Cfr.T49.«s179.300-18», "a", some 0⟩], quote := "duplications are not authorized." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-18», "a/4", some 4⟩, rules := [{ kind := .duty, who := "inspector", what := "stamp official mark below owner's symbol", refs := [⟨UsLaw.Cfr.T49.«s179.300-18», "a", some 0⟩], quote := "Inspector's official mark (immediately below" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-18», "a/5", some 5⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "stamp date of original tank test", refs := [⟨UsLaw.Cfr.T49.«s179.300-18», "a", some 0⟩], quote := "Date of original tank test" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-18», "a/6", some 6⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "stamp water capacity in pounds", refs := [⟨UsLaw.Cfr.T49.«s179.300-18», "a", some 0⟩], quote := "Water capacity—0000 pounds." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-18», "b", some 7⟩, rules := [{ kind := .permission, who := "person", what := "copy required stamping onto brass plate on head", quote := "stamped on a brass plate secured" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s179_300_19 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-19», "a", some 0⟩, rules := [{ kind := .duty, who := "inspector", what := "inspect tank within United States and Canada", scope := "tanks made in US/Canada", refs := [⟨UsLaw.Cfr.T49.«s179.300-19», "a", some 0⟩], quote := "Tank shall be inspected within the" },
+        { kind := .duty, who := "inspector", what := "inspect tank within United States", scope := "tanks made outside US/Canada", refs := [⟨UsLaw.Cfr.T49.«s179.300-19», "a", some 0⟩], quote := "specified inspection shall be made within" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-19», "b", some 1⟩, rules := [{ kind := .duty, who := "inspector", what := "inspect plates and secure certification records", refs := [⟨UsLaw.Cfr.T49.«s179.300-7», "", none⟩], quote := "inspector shall carefully inspect all plates" },
+        { kind := .duty, who := "inspector", what := "reject plates noncompliant with § 179.300-7", refs := [⟨UsLaw.Cfr.T49.«s179.300-7», "", none⟩], quote := "Plates which do not comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-19», "c", some 2⟩, rules := [{ kind := .duty, who := "inspector", what := "inspect for specification compliance, stress relief, testing", quote := "inspector shall make such inspection as" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-19», "d", some 3⟩, rules := [{ kind := .duty, who := "inspector", what := "stamp official mark on each accepted tank", refs := [⟨UsLaw.Cfr.T49.«s179.300-18», "", none⟩], quote := "inspector shall stamp his official mark" },
+        { kind := .duty, who := "inspector", what := "render required report", refs := [⟨UsLaw.Cfr.T49.«s179.300-20», "", none⟩], quote := "render the report required in § 179.300-20." }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s179_300_20 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-20», "a", some 0⟩, rules := [{ kind := .duty, who := "inspector", what := "furnish compliance report to designated entities", when := "before tank is placed in service", quote := "inspector shall furnish to the builder," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-20», "b", some 1⟩, rules := [{ kind := .other, who := "person", what := "refer to § 179.5(b)-(d) for builder's certificate", refs := [⟨UsLaw.Cfr.T49.«s179.5», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s179.5», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s179.5», "d", some 3⟩], quote := "For builder's Certificate of Construction, see" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_300_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-3», "a", some 0⟩, rules := [{ kind := .duty, who := "tanks", what := "be cylindrical, circular, with approved head openings", quote := "Tanks built under this specification" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-3», "b", some 1⟩, rules := [{ kind := .duty, who := "tank", what := "have water capacity between 1500 and 2600 pounds", amt := "1500 pounds, 2600 pounds", quote := "shall have a water capacity" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-3», "c", some 2⟩, rules := [{ kind := .duty, who := "tanks made in foreign countries", what := "have chemical analysis and tests within United States", scope := "foreign countries", quote := "chemical analysis of materials and" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s179_300_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "tanks", what := "be insulated", quote := "Tanks shall not be insulated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-4», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_300_6 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-6», "a", some 0⟩, rules := [{ kind := .duty, who := "class DOT-110A tanks", what := "meet minimum cylindrical wall thickness requirements", refs := [⟨UsLaw.Cfr.T49.«s179.301», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.300-7», "", none⟩], quote := "must not be less than" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-6», "b", some 1⟩, rules := [{ kind := .duty, who := "class DOT-106A tanks", what := "meet minimum thickness and 15,750 psi stress limit", amt := "15,750 psi", refs := [⟨UsLaw.Cfr.T49.«s179.301», "", none⟩], quote := "wall thickness of the cylindrical" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-6», "c", some 2⟩, rules := [{ kind := .permission, who := "clad plates", what := "include equal strength cladding in thickness determination", quote := "cladding may be considered a" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s179_300_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-7», "a", some 0⟩, rules := [{ kind := .duty, who := "steel plate material", what := "conform to specifications with 0.31 percent max carbon", amt := "0.31 percent", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Steel plate material used to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-7», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-7», "c", some 2⟩, rules := [{ kind := .duty, who := "plates", what := "have stamped heat number and manufacturer name", quote := "All plates must have their" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s179_300_8 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-8», "a", some 0⟩, rules := [{ kind := .duty, who := "class DOT-110A tank heads", what := "be concave fusion-welded ellipsoidal heads of minimum thickness", amt := "1 1/2 inches", refs := [⟨UsLaw.Cfr.T49.«s179.300-6», "a", some 0⟩], quote := "shall have fusion-welded heads formed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-8», "b", some 1⟩, rules := [{ kind := .duty, who := "class DOT-106A tank heads", what := "be convex forge-welded torispherical heads meeting tests", amt := "4 inches", refs := [⟨UsLaw.Cfr.T49.«s179.300-16», "", none⟩], quote := "must have forged-welded heads" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_300_9 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.300-9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-9», "a", some 0⟩, rules := [{ kind := .duty, who := "tank welds", what := "be fusion-welded longitudinal joints and approved procedures", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Longitudinal joints must be fusion" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-9», "b", some 1⟩, rules := [{ kind := .duty, who := "fusion-welded joints", what := "comply with AAR Specifications appendix W", exc := ["circumferential welds in tanks under 36\""], amt := "36 inches", quote := "Fusion-welded joints must be in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.300-9», "c", some 2⟩, rules := [{ kind := .duty, who := "forge-welded joints", what := "be hammered or rolled and inwardly crimped", amt := "1 inch", quote := "Forge-welded joints shall be thoroughly" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s179_301 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.301», "a", some 0⟩, rules := [{ kind := .effect, who := "multi-unit tank car tank", what := "must meet individual specification requirements", refs := [⟨UsLaw.Cfr.T49.«s179.300», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.300-15», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.300-16», "", none⟩], quote := "individual specification requirements are as follows:" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.301», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_302 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.302»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.302», "", none⟩, rules := [{ kind := .permission, who := "tank builder", what := "design, inspect, certify tanks per ASME XII and NBIC", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s173.252», "", none⟩], quote := "may be designed, constructed, inspected, tested," }] }],
+    worded := [none] }
+
 noncomputable def c_s179_4 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s179.4»,
     items := [
       { loc := ⟨UsLaw.Cfr.T49.«s179.4», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit proposed specification changes to AAR Executive Director", quote := "Proposed changes in or additions to" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s179.4», "b", some 1⟩, rules := [{ kind := .duty, who := "AAR Tank Car Committee", what := "report specification recommendations to Department", quote := "Tank Car Committee will review the" }] }],
     worded := [some 0, some 1] }
+
+noncomputable def c_s179_400_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-1», "", none⟩, rules := [{ kind := .duty, who := "tank builder", what := "comply with §§ 179.400 and 179.401", refs := [⟨UsLaw.Cfr.T49.«s179.400», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.401», "", none⟩], quote := "must comply with §§ 179.400 and" }] }],
+    worded := [none] }
+
+noncomputable def c_s179_400_10 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-10», "", none⟩, rules := [{ kind := .permission, who := "tank car manufacturer", what := "place sump or siphon bowl in inner shell", cond := ["a", "b", "c"], quote := "A sump or siphon bowl may" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-10», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-10», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-10», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s179_400_11 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-11», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "make inner tank and jacket joints fusion double welded", exc := ["closure of openings", "two circumferential closing joints"], quote := "each joint of an inner tank" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-11», "b", some 1⟩, rules := [{ kind := .permission, who := "tank car manufacturer", what := "use single welded butt joint with backing strip", quote := "may be a single welded butt" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-11», "c", some 2⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "weld joints in accordance with AAR Appendix W", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "welded in accordance with the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-11», "d", some 3⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "obtain approval for welding procedure, welder, and fabricator", quote := "Each welding procedure, welder, and fabricator" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s179_400_12 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-12», "a", some 0⟩, rules := [{ kind := .exemption, who := "tank car manufacturer", what := "postweld heat treatment of inner tank", quote := "Postweld heat treatment of the inner" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-12», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "postweld heat treat cylindrical portion of outer jacket", exc := ["circumferential closing seams", "b/1", "b/2", "b/3", "b/4"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.400-12», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s179.400-12», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s179.400-12», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s179.400-12», "b/4", some 5⟩], quote := "outer jacket, with the exception of" },
+        { kind := .duty, who := "tank car manufacturer", what := "attach outer jacket items before postweld heat treatment", quote := "Any item to be welded to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-12», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-12», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-12», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-12», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-12», "c", some 6⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "heat treat cold formed heads before welding to shell", cond := ["postweld heat treatment is not practical"], quote := "cold formed heads are used on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s179_400_13 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-13», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car designer", what := "support inner tank with approved support system", quote := "inner tank must be supported within" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-13», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car designer", what := "design support system to withstand specified accelerations", quote := "support system must be designed to" },
+        { kind := .permission, who := "tank car designer", what := "reduce longitudinal acceleration to 3g with approved cushioning", quote := "longitudinal acceleration may be reduced to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-13», "c", some 2⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "bond inner tank and outer jacket electrically", quote := "permanently bonded to each other electrically," }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s179_400_14 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-14», "", none⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "clean and dry inner tank interior before use", when := "prior to use", quote := "interior of the inner tank and" },
+        { kind := .duty, who := "tank car manufacturer", what := "avoid contamination of inner tank system after cleaning", when := "after cleaning", quote := "Proper precautions must be taken to" }] }],
+    worded := [none] }
+
+noncomputable def c_s179_400_15 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-15», "", none⟩, rules := [{ kind := .duty, who := "inspector", what := "radioscopically examine inner and outer tank joints", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "examined along its entire length in" }] }],
+    worded := [none] }
+
+noncomputable def c_s179_400_16 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-16», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "provide inner tank access with minimum diameter 16-inch", amt := "16 inches", quote := "inner tank must be provided with" },
+        { kind := .duty, who := "tank car manufacturer", what := "reinforce access opening with inner tank material", quote := "Reinforcement of the access opening must" },
+        { kind := .duty, who := "tank car manufacturer", what := "use approved material and design for access closure", quote := "access closure must be of an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-16», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car designer", what := "design welded access closure to permit rewelding", cond := ["welded closure is used"], quote := "designed to allow it to be" },
+        { kind := .prohibition, who := "person", what := "use cutting torch on welded access closure", quote := "A cutting torch may not be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_400_17 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-17», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "use compatible piping material for product lines", quote := "piping system for vapor and liquid" },
+        { kind := .duty, who := "tank car manufacturer", what := "locate line outlets to prevent impingement from discharge", quote := "outlets of all vapor phase and" },
+        { kind := .duty, who := "tank car manufacturer", what := "provide for thermal expansion and contraction in piping", quote := "Suitable provison must be made to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-17», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "provide liquid phase transfer line with shut-off valve", quote := "liquid phase transfer line must be" },
+        { kind := .duty, who := "tank car manufacturer", what := "incorporate vapor trap in liquid transfer line", quote := "vapor trap must be incorporated in" },
+        { kind := .duty, who := "tank car manufacturer", what := "vacuum jacket loading/unloading line and valve on DOT-113A60W", scope := "DOT-113A60W tank cars", quote := "any loading and unloading line must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-17», "a/2", some 2⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "connect vapor phase line to inner tank", refs := [⟨UsLaw.Cfr.T49.«s179.400-20», "", none⟩], quote := "vapor phase line must connect to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-17», "a/3", some 3⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "provide blowdown line attached to vapor phase line", refs := [⟨UsLaw.Cfr.T49.«s179.400-17», "a/2", some 2⟩], quote := "blowdown line must be provided. It" },
+        { kind := .duty, who := "tank car manufacturer", what := "provide bypass line with manual shut-off valve", quote := "by-pass line with a manually operated" },
+        { kind := .duty, who := "tank car manufacturer", what := "direct blowdown discharge outside housing upward away from personnel", quote := "discharge from this line must be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-17», "b", some 4⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "approve inner tank pressure building systems", quote := "unloading the liquid lading must be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s179_400_18 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-18», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "pressure test inner tank at prescribed test pressure", refs := [⟨UsLaw.Cfr.T49.«s179.401-1», "", none⟩], quote := "inner tank must be pressure tested" },
+        { kind := .prohibition, who := "tester", what := "pressurize inner tank with medium exceeding 38 °C", amt := "38 °C (100 °F)", quote := "temperature of the pressurizing medium may" },
+        { kind := .duty, who := "inner tank", what := "hold test pressure without leakage for 10 minutes", amt := "10 minutes", quote := "inner tank must hold the prescribed" },
+        { kind := .duty, who := "tester", what := "empty container of water and purge vapor", when := "after a hydrostatic test", quote := "container and piping must be emptied" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-18», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "caulk welded joints to stop test leaks", quote := "Caulking of welded joints to stop" },
+        { kind := .duty, who := "repairer", what := "repair welded joints per AAR Specifications Appendix W", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Repairs to welded joints must be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_400_19 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-19», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "provide manually operated shut-off and control valves where needed", quote := "Manually operated shut-off valves and control" },
+        { kind := .duty, who := "tank manufacturer", what := "make all valves from approved materials compatible with lading", quote := "All valves must be made from" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-19», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "use extended stem design for liquid control valves", quote := "Liquid control valves must be of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-19», "a/2", some 2⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "use packing of approved materials that effectively seals without difficulty", cond := ["packing is used"], quote := "Packing, if used, must be satisfactory" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-19», "a/3", some 3⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "ensure each control and shut-off valve is readily operable", quote := "Each control valve and shut-off valve" },
+        { kind := .duty, who := "tank manufacturer", what := "mount valves so operation does not transmit excessive forces", quote := "These valves must be mounted so" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-19», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-19», "b/1/i", some 6⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "provide approved liquid level gage readily visible or portable with accessible connection", exc := ["fixed length dip tube is provided"], refs := [⟨UsLaw.Cfr.T49.«s179.400-19», "b/1/ii", some 7⟩], quote := "A gage of approved design to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-19», "b/1/ii", some 7⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "provide fixed length dip tube meeting positioning and valve requirements", exc := ["approved liquid level gage is provided"], refs := [⟨UsLaw.Cfr.T49.«s179.400-19», "b/1/i", some 6⟩], quote := "A fixed length dip tube, with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-19», "b/2", some 8⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "provide approved vapor phase pressure gage with shut-off valve", quote := "A vapor phase pressure gage of" },
+        { kind := .duty, who := "tank manufacturer", what := "provide additional fitting for test gage", quote := "An additional fitting for use of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8] }
+
+noncomputable def c_s179_400_20 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-20», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "provide tank with pressure relief devices for tank assembly and piping", quote := "The tank must be provided with" },
+        { kind := .duty, who := "tank manufacturer", what := "direct discharge away from personnel, outer jacket, car structure, trucks, appliances", quote := "The discharge from these devices must" },
+        { kind := .prohibition, who := "anyone", what := "use vent or weep holes in pressure relief devices", quote := "Vent or weep holes in pressure" },
+        { kind := .duty, who := "tank manufacturer", what := "discharge main pressure relief devices outside protective housings", exc := ["installed to protect isolated sections of lines"], quote := "All main pressure relief devices must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-20», "b", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "use pressure relief device materials compatible with lading phases and temperatures", quote := "Materials used in pressure relief devices" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-20», "c", some 2⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "attach inner tank relief devices to vapor piping at ambient temperature", quote := "Pressure relief devices for the inner" },
+        { kind := .duty, who := "tank manufacturer", what := "equip inner tank with pressure relief valves and safety vents without shut-off", exc := ["alternate valve used", "duplicate devices with 3-way valve"], refs := [⟨UsLaw.Cfr.T49.«s179.400-20», "c/3/ii/B", some 13⟩, ⟨UsLaw.Cfr.T49.«s179.400-20», "c/3/iv/C", some 18⟩], quote := "The inner tank must be equipped" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-20», "c/1", some 3⟩, rules := [{ kind := .duty, who := "inner tank safety vent", what := "function at pressure specified in § 179.401-1", refs := [⟨UsLaw.Cfr.T49.«s179.401-1», "", none⟩], quote := "The safety vent shall function at" },
+        { kind := .duty, who := "tank manufacturer", what := "flow rate safety vent per AAR Specifications appendix A", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "The safety vent must be flow" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-20», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-20», "c/2/i", some 5⟩, rules := [{ kind := .duty, who := "pressure relief valve", what := "be set to start-to-discharge at pressure specified in § 179.401-1", refs := [⟨UsLaw.Cfr.T49.«s179.401-1», "", none⟩], quote := "be set to start-to-discharge at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-20», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "pressure relief valve", what := "meet requirements of AAR Specifications appendix A A8.07(b)", quote := "meet the requirements of AAR Specifications" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-20», "c/3", some 7⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "provide inlet piping cross-sectional area and flow characteristics preventing adverse drop", quote := "The opening through all piping and" },
+        { kind := .duty, who := "tank manufacturer", what := "provide connection inlet area sufficient for flow of multiple relief devices", cond := ["multiple relief devices placed on one connection"], quote := "When the required relief capacity is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-20», "c/3/ii/A", some 12⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "provide discharge lines cross-sectional area at least equal to device outlet", quote := "The opening through the discharge lines" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-20», "c/3/ii/B", some 13⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "provide manifold outlet area at least equal to combined device areas", cond := ["multiple devices on common discharge manifold"], quote := "When the required relieving capacity is" },
+        { kind := .permission, who := "tank car builder", what := "use duplicate pressure relief devices with approved 3-way selector valve", quote := "Duplicate pressure relief devices may be" },
+        { kind := .duty, who := "tank manufacturer", what := "conduct flow capacity tests with 3-way valve at extreme and mid-positions", cond := ["duplicate pressure relief devices are used"], quote := "Flow capacity tests must be performed" },
+        { kind := .permission, who := "tank car builder", what := "use alternate pressure relief valve in lieu of safety vent", cond := ["meets flow capacity prescribed in AAR Specifications"], refs := [⟨UsLaw.Cfr.T49.«s179.401-1», "", none⟩], quote := "An alternate pressure relief valve, set" },
+        { kind := .duty, who := "tank manufacturer", what := "provide drainage away from seat and permit periodic drainage of vent piping", cond := ["alternate pressure relief valve is installed"], quote := "Prevent moisture accumulation at the seat" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-20», "c/3/iv/C", some 18⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "prevent accumulation of foreign material in vent system", cond := ["alternate pressure relief valve is installed"], quote := "Prevent accumulation of foreign material in" },
+        { kind := .permission, who := "tank car builder", what := "control routine release of vaporized lading with pressure controlling and mixing device", quote := "The routine release of vaporized lading" },
+        { kind := .duty, who := "tank manufacturer", what := "install pressure controlling and mixing device on each DOT-113A60W car", scope := "DOT-113A60W", quote := "a pressure controlling and mixing device" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-20», "c/4/i", some 20⟩, rules := [{ kind := .duty, who := "pressure controlling and mixing device", what := "be set to start-to-discharge at pressure not exceeding § 179.401-1", refs := [⟨UsLaw.Cfr.T49.«s179.401-1», "", none⟩], quote := "Be set to start-to-discharge at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-20», "c/4/ii", some 21⟩, rules := [{ kind := .duty, who := "pressure controlling and mixing device", what := "have capacity to limit inner tank pressure per § 179.401-1", refs := [⟨UsLaw.Cfr.T49.«s179.401-1», "", none⟩], quote := "Have sufficient capacity to limit the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-20», "c/4/iii", some 22⟩, rules := [{ kind := .duty, who := "pressure controlling and mixing device", what := "prevent atmospheric discharge of gas mixture exceeding 50% lower flammability limit", quote := "Prevent the discharge of a gas" },
+        { kind := .duty, who := "tank manufacturer", what := "ensure safety interlock does not affect relief valve or vent discharge", cond := ["safety interlock is provided"], quote := "the design must be such that" },
+        { kind := .duty, who := "safety interlock", what := "automatically provide unrestricted discharge path for control device in transport", cond := ["safety interlock is provided"], when := "tank car is in transport service", quote := "The safety interlock must automatically provide" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-20», "d", some 24⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "provide outer jacket system preventing annular space pressure exceeding 16 psig", amt := "16 psig", quote := "The outer jacket must be provided" },
+        { kind := .duty, who := "outer jacket relief system", what := "provide minimum relief area of 25 square inches and prevent clogging", amt := "25 square inches", quote := "The total relief area provided by" },
+        { kind := .duty, who := "safety vent", what := "prevent distortion of rupture disc when annular space is evacuated", cond := ["safety vent is part of outer jacket system"], quote := "If a safety vent is a" },
+        { kind := .duty, who := "tank manufacturer", what := "provide means for pressure relief where piping circuit is isolable", quote := "Where a piping circuit can be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 12, some 13, some 18, some 20, some 21, some 22, some 24] }
+
+noncomputable def c_s179_400_21 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-21», "", none⟩, rules := [{ kind := .duty, who := "person putting valve into service", what := "test each valve with air or gas per § 179.401-1 before service", when := "before being put into service", refs := [⟨UsLaw.Cfr.T49.«s179.401-1», "", none⟩], quote := "Each valve must be tested with" }] }],
+    worded := [none] }
+
+noncomputable def c_s179_400_22 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-22», "", none⟩, rules := [{ kind := .duty, who := "tank car builder", what := "enclose each valve, gage, closure, and relief device within protective housing", exc := ["secondary relief valves for isolated piping"], quote := "Each valve, gage, closure and" },
+        { kind := .duty, who := "protective housing", what := "protect enclosed components from direct solar radiation, weather, and mechanical damage", quote := "The protective housing must be adequate" },
+        { kind := .duty, who := "protective housing", what := "provide access and prevent dangerous buildup of vapor concentrations", quote := "It must be designed to provide" },
+        { kind := .duty, who := "tank car builder", what := "ensure equipment in housing is operable wearing heavy gloves with locks/seals", quote := "All equipment within the protective housing" },
+        { kind := .duty, who := "tank car builder", what := "construct protective housing and cover of metal at least 0.119 inch thick", amt := "0.119 inch", quote := "A protective housing and its cover" }] }],
+    worded := [none] }
+
+noncomputable def c_s179_400_23 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-23», "", none⟩, rules := [{ kind := .duty, who := "tank car builder", what := "identify all valves and gages with corrosion-resistant nameplates", quote := "All valves and gages must be" },
+        { kind := .duty, who := "tank car builder", what := "securely mount corrosion-resistant precautionary instruction plate visible to operator", quote := "A plate of corrosion-resistant material bearing" },
+        { kind := .duty, who := "tank car builder", what := "mount instruction plate in each housing containing operating equipment", quote := "The instruction plate must be mounted" },
+        { kind := .duty, who := "tank car builder", what := "include diagram of tank and piping system on instruction plate", quote := "These instructions must include a diagram" }] }],
+    worded := [none] }
+
+noncomputable def c_s179_400_24 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-24», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "stamp specified information into metal on outer jacket head B end", cond := ["tank complies with specification requirements"], exc := ["markings are incorporated on data plate per paragraph (c)"], refs := [⟨UsLaw.Cfr.T49.«s179.400-24», "c", some 2⟩], quote := "A tank that complies with all" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-24», "b", some 1⟩, rules := [{ kind := .prohibition, who := "anyone", what := "stamp on shell or heads of inner tank", quote := "Any stamping on the shell or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-24», "c", some 2⟩, rules := [{ kind := .permission, who := "tank car builder", what := "incorporate specified markings on fillet welded data plate instead of stamping", refs := [⟨UsLaw.Cfr.T49.«s179.400-24», "a", some 0⟩], quote := "In lieu of the stamping required" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s179_400_25 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-25», "", none⟩, rules := [{ kind := .duty, who := "tank car builder", what := "stencil each tank car in compliance with AAR Specifications appendix C", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Each tank car must be stenciled" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-25», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "stencil date of rupture disc replacement and initials on outer jacket", quote := "The date on which the rupture" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-25», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car builder", what := "stencil design service temperature and maximum lading weight adjacent to hazard stencil", quote := "The design service temperature and maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-25», "c", some 2⟩, rules := [{ kind := .duty, who := "tank car builder", what := "stencil net water capacity at 60 °F at coldest operating temperature", quote := "The water capacity, in pounds net" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-25», "d", some 3⟩, rules := [{ kind := .duty, who := "tank car builder", what := "stencil \"Do Not Hump or Cut Off While in Motion\" both sides", quote := "Both sides of the tank car," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-25», "e", some 4⟩, rules := [{ kind := .duty, who := "tank car builder", what := "stencil \"vacuum jacketed\" on outer jacket below tank classification stencil", quote := "The outer jacket, below the tank" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s179_400_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tank builder", what := "construct concentric tanks within ASME out-of-roundness limits", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Consist of an inner tank of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "tank builder", what := "evacuate annular space after filling with insulation", quote := "Have the annular space evacuated after" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-3», "a/3", some 3⟩, rules := [{ kind := .duty, who := "tank builder", what := "design inner tank heads concave to pressure", quote := "Have the inner tank heads designed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-3», "a/4", some 4⟩, rules := [{ kind := .duty, who := "tank builder", what := "design outer jacket heads convex to pressure", quote := "Have the outer jacket heads designed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-3», "b", some 5⟩, rules := [{ kind := .duty, who := "tank builder", what := "equip tank with piping, relief devices, controls", quote := "tank must be equipped with piping" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s179_400_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Standard Heat Transfer Rate (SHTR)", what := "heat transfer rate determining cryogenic tank insulation performance", refs := [⟨UsLaw.Cfr.T49.«s179.401-1», "", none⟩], quote := "Standard Heat Transfer Rate (SHTR), expressed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Test cryogenic liquid", what := "cryogenic liquid used during insulation performance tests", quote := "Test cryogenic liquid means the cryogenic" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Normal evaporation rate (NER)", what := "evaporation rate of test liquid at one atmosphere", quote := "Normal evaporation rate (NER), expressed in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Stabilization period", what := "elapsed time until NER stabilizes or 24 hours", quote := "Stabilization period means the elapsed time" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Calculated heat transfer rate (CHTR)", what := "q = [N(Δ h)(90-tl)] / [V(8.32828)(ts-tf)]", quote := "Calculated heat transfer rate. The calculated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "b/1", some 7⟩, rules := [{ kind := .duty, who := "tank car operator", what := "fill tank car with liquid hydrogen per table", when := "prior to performing NER test", refs := [⟨UsLaw.Cfr.T49.«s173.319», "d/2", some 15⟩], quote := "Be filled with hydrogen, cryogenic liquid" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "b/2", some 8⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "maintain CHTR at or below specified SHTR", refs := [⟨UsLaw.Cfr.T49.«s179.401-1», "", none⟩], quote := "Have a CHTR equal to or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "c/1", some 10⟩, rules := [{ kind := .duty, who := "tank car operator", what := "fill car with ethylene per table or nitrogen", when := "prior to performing NER test", refs := [⟨UsLaw.Cfr.T49.«s173.319», "d/2", some 15⟩], quote := "Be filled with ethylene, cryogenic liquid" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "c/2", some 11⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "maintain CHTR at or below 75 percent SHTR", refs := [⟨UsLaw.Cfr.T49.«s179.401-1», "", none⟩], quote := "Have a CHTR equal to or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "d", some 12⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "use approved insulating materials", quote := "Insulating materials must be approved." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "e", some 13⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "insulate top of cylindrical inner tank with fiberglass", cond := ["insulation consists of powder settling"], quote := "entire top of the cylindrical portion" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "f", some 14⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "provide outer jacket fittings for annular space evacuation", quote := "outer jacket must be provided with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-4», "g", some 15⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "provide device to measure absolute pressure in annulus", quote := "device to measure the absolute pressure" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s179_400_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-5», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "use ASTM A 240 Type 304/304L stainless", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Stainless steel of ASTM A 240/A" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "maintain stainless steel in annealed condition", refs := [⟨UsLaw.Cfr.T49.«s179.400-5», "a", some 0⟩], quote := "In the annealed condition prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "ensure material suitable for lading temperature", refs := [⟨UsLaw.Cfr.T49.«s179.400-5», "a", some 0⟩], quote := "Suitable for use at the temperature" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-5», "a/3", some 3⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "ensure material compatible with lading", refs := [⟨UsLaw.Cfr.T49.«s179.400-5», "a", some 0⟩], quote := "Compatible with the lading." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-5», "b", some 4⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "use specified steel for outer jacket or heads", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Any steel casting, steel forging, steel" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-5», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-5», "c/1", some 6⟩, rules := [{ kind := .duty, who := "tester", what := "conduct impact tests per AAR Specifications appendix W", refs := [⟨UsLaw.Cfr.T49.«s179.400-5», "c", some 5⟩], quote := "Conducted in accordance with AAR Specifications" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-5», "c/2", some 7⟩, rules := [{ kind := .duty, who := "tester", what := "perform impact tests on longitudinal material specimens", refs := [⟨UsLaw.Cfr.T49.«s179.400-5», "c", some 5⟩], quote := "Performed on longitudinal specimens of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-5», "c/3", some 8⟩, rules := [{ kind := .duty, who := "tester", what := "conduct impact tests at design service temperature", refs := [⟨UsLaw.Cfr.T49.«s179.400-5», "c", some 5⟩], quote := "Conducted at the tank design service" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-5», "c/4", some 9⟩, rules := [{ kind := .duty, who := "tester", what := "perform impact tests on cryogenic welds and materials", refs := [⟨UsLaw.Cfr.T49.«s179.400-5», "c", some 5⟩], quote := "Performed on test plate welds and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-5», "d", some 10⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "ensure impact test values meet AAR requirements", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Impact test values must be equal" },
+        { kind := .duty, who := "tester", what := "include test values and lateral expansion in report", quote := "report of impact tests must include" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s179_400_6 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-6», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-6», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car designer", what := "design outer jacket per § 179.400-8(d) and AAR loads", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.400-8», "d", some 3⟩], quote := "outer jacket of the required evacuated" },
+        { kind := .duty, who := "tank car designer", what := "provide for loadings transferred through inner tank supports", quote := "designs and calculations must provide for" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_400_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-7», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "make inner and outer heads flanged-dished or ellipsoidal", quote := "Tank heads of the inner tank" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-7», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "limit main inside dish radius to outside diameter", refs := [⟨UsLaw.Cfr.T49.«s179.400-7», "b", some 1⟩], quote := "main inside dish radius not greater" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-7», "b/2", some 3⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "provide knuckle radius of 6 percent minimum OD", refs := [⟨UsLaw.Cfr.T49.«s179.400-7», "b", some 1⟩], quote := "inside knuckle radius of not less" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-7», "b/3", some 4⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "provide knuckle radius at least three times thickness", refs := [⟨UsLaw.Cfr.T49.«s179.400-7», "b", some 1⟩], quote := "inside knuckle radius of at least" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s179_400_8 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-8», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "maintain inner shell and 2:1 head minimum thickness", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.401-1», "", none⟩], quote := "minimum wall thickness, after forming, of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-8», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "maintain 3:1 ellipsoidal head minimum thickness", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.401-1», "", none⟩], quote := "minimum wall thickness, after forming, of any 3:1" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-8», "c", some 2⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "maintain flanged and dished head minimum thickness", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.401-1», "", none⟩], quote := "minimum wall thickness, after forming, of a flanged" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-8», "d/1", some 4⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "ensure outer jacket shell thickness at least 7/16-inch", amt := "7/16 inch", quote := "outer jacket shell may not be" },
+        { kind := .duty, who := "tank car manufacturer", what := "ensure outer jacket heads thickness at least 1/2-inch", amt := "1/2 inch", refs := [⟨UsLaw.Cfr.T49.«s179.16», "c", some 5⟩], quote := "outer jacket heads may not be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-8», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-8», "d/3", some 6⟩, rules := [{ kind := .duty, who := "tank car designer", what := "design outer jacket to withstand 37.5 psig external", amt := "37.5 psig", quote := "outer jacket between heads, or between" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
+
+noncomputable def c_s179_400_9 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.400-9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-9», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car manufacturer", what := "attach stiffening rings to outer jacket using fillet welds", cond := ["stiffening rings are used"], quote := "attached to the jacket by means" },
+        { kind := .duty, who := "tank car manufacturer", what := "make outside stiffening ring welds continuous on each side", cond := ["stiffening rings are used"], quote := "Outside stiffening ring attachment welds must" },
+        { kind := .permission, who := "tank car manufacturer", what := "use intermittent welds on inside stiffening rings", cond := ["stiffening rings are used"], quote := "Inside stiffening ring attachment welds may" },
+        { kind := .duty, who := "tank car manufacturer", what := "limit space between inside ring welds to 8t", cond := ["stiffening rings are used"], quote := "maximum space between welds may not" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-9», "b", some 1⟩, rules := [{ kind := .effect, who := "tank car designer", what := "W = 0.78(Rt) 0.5", quote := "effective width of jacket plate on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-9», "c", some 2⟩, rules := [{ kind := .permission, who := "tank car designer", what := "include jacket plate between webs up to 2W", cond := ["stiffening ring has two webs"], quote := "jacket plate between the webs may" },
+        { kind := .permission, who := "tank car designer", what := "treat members less than 2W apart as single", cond := ["two separate stiffening members used"], quote := "located less than “2W” apart they" },
+        { kind := .duty, who := "tank car manufacturer", what := "provide drain opening in closed stiffening ring section", quote := "closed section between an external ring" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-9», "d", some 3⟩, rules := [{ kind := .duty, who := "tank car designer", what := "ensure stiffening ring moment of inertia supports critical collapse", quote := "stiffening ring must have a moment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.400-9», "e", some 4⟩, rules := [{ kind := .duty, who := "tank car designer", what := "provide additional rings or inertia to support inner tank", cond := ["support loads applied to jacket/rings"], quote := "additional stiffening rings, or an increased" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s179_401_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.401-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.401-1», "", none⟩, rules := [{ kind := .duty, who := "tank car builder", what := "comply with individual specification requirements for inner tank and appurtenances", refs := [⟨UsLaw.Cfr.T49.«s179.400», "", none⟩], quote := "In addition to § 179.400, the" }] }],
+    worded := [none] }
 
 noncomputable def c_s179_5 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s179.5»,
@@ -2054,6 +755,178 @@ noncomputable def c_s179_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s179.5», "d", some 3⟩, rules := [{ kind := .effect, who := "Certificate of Construction", what := "suffice for each series when submitted to AAR", cond := ["cars covered on one application", "identical in all details", "built in series"], quote := "one certificate shall suffice for each series" },
         { kind := .duty, who := "applicant", what := "furnish copy of Certificate of Construction to AAR for each car number", cond := ["consecutively numbered group covered by original application"], quote := "One copy of the Certificate of Construction must" }] }],
     worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s179_500_10 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.500-10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-10», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "protect safety devices and valves with lockable approved metal housing", quote := "Safety devices, and loading and unloading" },
+        { kind := .duty, who := "tank car builder", what := "provide housing opening equal to twice total relief device discharge area", amt := "2x total discharge area", quote := "Housing shall be provided with opening" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-10», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_500_11 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.500-11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-11», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "mount loading and unloading valves on cover or marked end", refs := [⟨UsLaw.Cfr.T49.«s179.500-3», "c/1", some 3⟩], quote := "Loading and unloading valve or valves" },
+        { kind := .duty, who := "valves", what := "withstand without leakage pressure equal to marked test pressure of tank", refs := [⟨UsLaw.Cfr.T49.«s179.500-3», "c/2", some 4⟩], quote := "shall withstand without leakage a pressure" },
+        { kind := .duty, who := "tank car builder", what := "make provision for closing service outlet of valves", quote := "Provision shall be made for closing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-11», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_500_12 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.500-12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-12», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "equip tank with approved pressure relief devices on cover or non-marked end", quote := "Tank shall be equipped with one" },
+        { kind := .duty, who := "tank car builder", what := "use flanged fittings of corrosion-resistant metal if mounted on cover", cond := ["fittings are mounted on cover"], quote := "If fittings are mounted on a" },
+        { kind := .duty, who := "pressure relief devices", what := "reduce air pressure to 30% marked test pressure within 3 minutes", amt := "3 minutes", quote := "Total flow capacity shall be such" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-12», "b", some 1⟩, rules := [{ kind := .duty, who := "pressure relief devices", what := "open at pressure between 7/10 and marked test pressure", amt := "0.70 to 1.00 marked test pressure", refs := [⟨UsLaw.Cfr.T49.«s179.500-16», "a", some 0⟩], quote := "Pressure relief devices shall open at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-12», "c", some 2⟩, rules := [{ kind := .duty, who := "tank car builder", what := "equip safety devices with approved ignition device for flammable gas service", when := "used for transportation of flammable gases", quote := "Cars used for the transportation of" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s179_500_13 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.500-13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-13», "a", some 0⟩, rules := [{ kind := .prohibition, who := "anyone", what := "add attachments other than cover-mounted fittings or threaded end closures", quote := "Attachments, other than those mounted on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-13», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_500_14 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.500-14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-14», "a", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "hydrostatically test tanks in water jacket or accurate method", when := "after heat-treatment", quote := "tanks shall be subjected to hydrostatic" },
+        { kind := .prohibition, who := "tester", what := "subject tank previously to internal pressure exceeding 90 percent marked", amt := "> 90 percent marked test pressure", quote := "No tank shall have been subjected" },
+        { kind := .duty, who := "tester", what := "test tank to pressure at least marked test pressure", amt := ">= marked test pressure", quote := "Each tank shall be tested to" },
+        { kind := .duty, who := "tester", what := "maintain pressure for 30 seconds and insure complete expansion", amt := ">= 30 seconds", quote := "Pressure shall be maintained for 30" },
+        { kind := .duty, who := "tester", what := "use pressure gauge permitting reading to accuracy of one percent", amt := "1 percent", quote := "Pressure gauge shall permit reading to" },
+        { kind := .duty, who := "tester", what := "use expansion gauge reading total expansion to one percent accuracy", amt := "1 percent", quote := "Expansion gauge shall permit reading of" },
+        { kind := .duty, who := "tester", what := "record expansion in cubic cm", quote := "Expansion shall be recorded in cubic" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-14», "b", some 1⟩, rules := [{ kind := .prohibition, who := "tester", what := "allow leaks to appear during test", quote := "No leaks shall appear and permanent" },
+        { kind := .prohibition, who := "tester", what := "exceed permanent volumetric expansion over 10 percent total volumetric expansion", amt := "<= 10 percent total expansion", quote := "permanent volumetric expansion shall not exceed" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_500_15 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.500-15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-15», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "reheat-treat tanks rejected for failure in prescribed tests", quote := "may be reheat-treated, and will be" },
+        { kind := .effect, who := "reheat-treated tank", what := "acceptable if passing all tests subsequent to reheat-treatment", cond := ["subjected to and pass all tests"], quote := "acceptable if subsequent to reheat-treatment they" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-15», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_500_16 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.500-16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-16», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "test pressure relief valves by air or gas", when := "before being put into service", quote := "Pressure relief valves shall be tested" },
+        { kind := .duty, who := "pressure relief valve", what := "open at pressure not exceeding marked test pressure", amt := "<= marked test pressure", quote := "Valve shall open at pressure not" },
+        { kind := .duty, who := "pressure relief valve", what := "be vapor-tight at 80 percent of marked test pressure", amt := "80 percent marked test pressure", quote := "shall be vapor-tight at 80" },
+        { kind := .prohibition, who := "person", what := "affect limiting pressures by auxiliary closure or other combination", quote := "These limiting pressures shall not be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-16», "b", some 1⟩, rules := [{ kind := .duty, who := "rupture disc sample", what := "burst at pressure not exceeding marked test pressure nor under 7/10", amt := "7/10 to 1 marked test pressure", quote := "samples of the discs used shall" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s179_500_17 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.500-17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-17», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "plainly and permanently mark tank certifying specification compliance", quote := "Each tank shall be plainly and" },
+        { kind := .duty, who := "person", what := "stamp marks into metal of necked-down section at marked end", amt := ">= 1/4 inch high", quote := "These marks shall be stamped into" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-17», "a/1", some 1⟩, rules := [{ kind := .duty, who := "person", what := "stamp Spec. DOT-107A followed by marked test pressure", refs := [⟨UsLaw.Cfr.T49.«s179.500-4», "b", some 1⟩], quote := "Spec. DOT-107A * * * *," },
+        { kind := .prohibition, who := "person", what := "mark test pressure exceeding calculated maximum permitted under § 179.500-4(b)", refs := [⟨UsLaw.Cfr.T49.«s179.500-4», "b", some 1⟩], quote := "This pressure shall not exceed the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-17», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person", what := "stamp serial number immediately below mark specified in paragraph (a)(1)", refs := [⟨UsLaw.Cfr.T49.«s179.500-17», "a/1", some 1⟩], quote := "Serial number immediately below the stamped" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-17», "a/3", some 3⟩, rules := [{ kind := .duty, who := "person", what := "stamp inspector's official mark immediately below mark in paragraph (a)(1)", refs := [⟨UsLaw.Cfr.T49.«s179.500-17», "a/1", some 1⟩], quote := "Inspector's official mark immediately below the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-17», "a/4", some 4⟩, rules := [{ kind := .duty, who := "person", what := "stamp name, mark, or initials of user recorded with Bureau", quote := "Name, mark (other than trademark), or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-17», "a/5", some 5⟩, rules := [{ kind := .duty, who := "person", what := "stamp date of tank test permitting subsequent test dates addition", quote := "Date (such as 1-01, for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-17», "a/6", some 6⟩, rules := [{ kind := .duty, who := "person", what := "stamp latest test date of relief device or rupture disc", cond := ["tank transports flammable gases"], quote := "required only when tank is used" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-17», "b", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s179_500_18 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.500-18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-18», "a", some 0⟩, rules := [{ kind := .duty, who := "car assembler", what := "furnish certified compliance report to owner, Bureau, and AAR Secretary", when := "before tank car placed in service", quote := "party assembling the completed car shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-18», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-18», "b/1", some 2⟩, rules := [{ kind := .duty, who := "inspector", what := "carefully inspect all material and reject noncomplying material", refs := [⟨UsLaw.Cfr.T49.«s179.500-5», "", none⟩], quote := "Inspector shall carefully inspect all material" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-18», "b/2", some 3⟩, rules := [{ kind := .duty, who := "inspector", what := "stamp official mark on accepted forgings or tubes and verify heats", quote := "Inspector shall stamp his official mark" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-18», "b/3", some 4⟩, rules := [{ kind := .duty, who := "inspector", what := "obtain certified chemical analysis of each heat of material", quote := "Inspector shall obtain certified chemical analysis" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-18», "b/4", some 5⟩, rules := [{ kind := .duty, who := "inspector", what := "inspect inside surface of tanks before necking-down for defects", when := "before necking-down", quote := "Inspector shall make inspection of inside" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-18», "b/5", some 6⟩, rules := [{ kind := .duty, who := "inspector", what := "verify compliance, heat treatment, witness tests, and report dimensions", refs := [⟨UsLaw.Cfr.T49.«s179.500-4», "c", some 2⟩], quote := "Inspector shall fully verify compliance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-18», "b/6", some 7⟩, rules := [{ kind := .duty, who := "inspector", what := "stamp mark below serial number and provide certified reports", refs := [⟨UsLaw.Cfr.T49.«s179.500-18», "c", some 8⟩], quote := "Inspector shall stamp his official mark" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-18», "c", some 8⟩, rules := [{ kind := .procedure, who := "inspector", what := "submit inspector's report in prescribed form and certifications", refs := [⟨UsLaw.Cfr.T49.«s179.500-17», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.500-4», "c", some 2⟩], quote := "Inspector's report required herein shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s179_500_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.500-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-3», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "build tanks hollow forged or drawn in one piece", quote := "Tanks built under this specification shall" },
+        { kind := .duty, who := "tank manufacturer", what := "machine forged tanks inside and outside before necking, and machine ends", quote := "Forged tanks shall be machined inside" },
+        { kind := .duty, who := "tank manufacturer", what := "machine seamless steel tubing on ends after necking-down", quote := "Machining not necessary on inside or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-3», "b", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "carry out material chemical analysis and tests within United States", cond := ["tanks made in foreign countries"], refs := [⟨UsLaw.Cfr.T49.«s179.500-18», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s179.500-18», "c", some 8⟩], quote := "For tanks made in foreign countries," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-3», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-3», "c/1", some 3⟩, rules := [{ kind := .definition, who := "marked end", what := "end of tank on which marks prescribed in § 179.500-17 are stamped", refs := [⟨UsLaw.Cfr.T49.«s179.500-17», "", none⟩], quote := "“Marked end” is that end of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-3», "c/2", some 4⟩, rules := [{ kind := .definition, who := "marked test pressure", what := "pressure in psig indicated by figures in DOT-107A marking", quote := "“Marked test pressure” is that pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-3», "d", some 5⟩, rules := [{ kind := .prohibition, who := "tank operator", what := "allow gas pressure at 130 °F to exceed 7/10 marked test pressure", amt := "7/10 marked test pressure", quote := "The gas pressure at 130 °F" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s179_500_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.500-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-4», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "ensure calculated fiber stress times 3.0 does not exceed tensile strength", refs := [⟨UsLaw.Cfr.T49.«s179.500-7», "b", some 1⟩], quote := "Minimum thickness of wall of each" },
+        { kind := .duty, who := "tank manufacturer", what := "maintain minimum wall thickness of at least 1/4 inch", amt := "0.25 inch", quote := "Minimum wall thickness shall be 1/4" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-4», "b", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "calculate maximum marked test pressure permitted by specified formula: P = [10S(D^2 - d^2)] / [7(D^2 + d^2)]", refs := [⟨UsLaw.Cfr.T49.«s179.500-4», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s179.500-7», "b", some 1⟩], quote := "Calculations to determine the maximum marked" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-4», "c", some 2⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "measure d and t and calculate ratio at least 18 inches from end", amt := "18 inches", quote := "Measure at one end, in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-4», "c/1", some 3⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "make similar measurements and calculation for corresponding location at other end", quote := "Make similar measurements and calculation for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-4», "c/2", some 4⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "use smaller result obtained in calculating maximum marked test pressure", refs := [⟨UsLaw.Cfr.T49.«s179.500-4», "b", some 1⟩], quote := "Use the smaller result obtained, from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s179_500_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.500-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-5», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "make tanks from open-hearth or electric steel free from injurious defects", quote := "Tanks shall be made from open-hearth" },
+        { kind := .permission, who := "tank manufacturer", what := "machine or grind surface to eliminate defects", quote := "the surface may be machined or" },
+        { kind := .duty, who := "tank manufacturer", what := "stamp forgings and seamless tubing for tank bodies with heat numbers", quote := "Forgings and seamless tubing for bodies" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-5», "b", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "conform steel chemical composition to specified limits for Classes I, II, III", exc := ["approved alternate steel containing other elements is used"], quote := "Steel (see Note 1) must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-5», "b/1", some 2⟩, rules := [{ kind := .effect, who := "chemical analysis", what := "check chemical analysis according to instructions in § 179.500-18(b)(3)", refs := [⟨UsLaw.Cfr.T49.«s179.500-18», "b/3", some 4⟩], quote := "For instructions as to the obtaining" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-5», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s179_500_6 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.500-6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-6», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "uniformly heat treat each necked-down tank per steel classification", quote := "Each necked-down tank shall be" },
+        { kind := .duty, who := "tank manufacturer", what := "maintain tempering temperatures at not less than 1000 °F", amt := "1000 °F", quote := "Tempering temperatures shall not be less" },
+        { kind := .duty, who := "tank manufacturer", what := "obtain approval for heat treatment of alternate steels", quote := "Heat treatment of alternate steels shall" },
+        { kind := .duty, who := "tank manufacturer", what := "remove all scale from outside of tank sufficient for inspection", quote := "All scale shall be removed from" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-6», "b", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "perform Brinnel hardness tests at 18 inch intervals along longitudinal axis", amt := "18 inch", quote := "To check uniformity of heat treatment," },
+        { kind := .duty, who := "tank manufacturer", what := "maintain hardness variance within 35 points across tank length", amt := "35 points", quote := "The hardness shall not vary more" },
+        { kind := .exemption, who := "tank manufacturer", what := "Brinnel hardness test not required within 12 inches of head-to-shell tangency", amt := "12 inches", quote := "No hardness tests need be taken" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-6», "c", some 2⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "perform magnetic particle inspection after heat treatment on quenched/tempered tanks", quote := "A magnetic particle inspection shall be" },
+        { kind := .duty, who := "tank manufacturer", what := "grind out cracks to sound metal and blend surface smoothly", quote := "Cracks shall be removed to sound" },
+        { kind := .duty, who := "tank manufacturer", what := "check wall thickness of affected area ultrasonically or by acceptable means", quote := "A wall thickness check shall then" },
+        { kind := .duty, who := "tank manufacturer", what := "use remaining wall thickness for stress calculation if less than minimum", cond := ["remaining thickness less than minimum recorded thickness"], refs := [⟨UsLaw.Cfr.T49.«s179.500-4», "b", some 1⟩], quote := "if the remaining wall thickness is" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s179_500_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.500-7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-7», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "perform physical tests on two specimens 180 degrees apart", quote := "Physical tests shall be made on" },
+        { kind := .duty, who := "tank manufacturer", what := "heat treat specimen ring sections or prolongations with represented tank", quote := "These test specimen ring sections or" },
+        { kind := .duty, who := "tank manufacturer", what := "ensure width of test specimen ring section is at least wall thickness", quote := "The width of the test specimen" },
+        { kind := .permission, who := "tank manufacturer", what := "substitute longitudinal test bar if transverse removal not permitted by dimensions", quote := "Only when diameters and wall thickness" },
+        { kind := .duty, who := "tank manufacturer", what := "maintain gauge length ratio of 4 to 1 length to diameter", exc := ["0.505 specimen is used"], amt := "4:1 ratio", quote := "When 0.505 specimen is not" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-7», "b", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "ensure elastic limit does not exceed 70% or 85% tensile strength", quote := "Elastic limit as determined by extensometer," },
+        { kind := .duty, who := "tank manufacturer", what := "determine elastic limit at crosshead speed not over 0.125 inch/minute", amt := "0.125 inch per minute", quote := "Determination shall be made at cross" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "achieve elongation of at least 18 percent and area reduction of 35%", amt := "18 percent; 35 percent", quote := "Elongation shall be at least 18" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-7», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s179_500_8 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s179.500-8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-8», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "close each tank end with cover of forged steel", exc := ["end closed by internal threading"], refs := [⟨UsLaw.Cfr.T49.«s179.500-8», "a/1", some 1⟩], quote := "Each end shall be closed by" },
+        { kind := .duty, who := "tank manufacturer", what := "secure covers with through bolts or studs not entering tank interior", quote := "Covers shall be secured to ends" },
+        { kind := .duty, who := "tank manufacturer", what := "provide cover thickness sufficient to meet test requirements and compensate openings", refs := [⟨UsLaw.Cfr.T49.«s179.500-12», "", none⟩], quote := "Covers shall be of a thickness" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-8», "a/1", some 1⟩, rules := [{ kind := .permission, who := "tank manufacturer", what := "close each end by internal threading to accommodate approved fitting", quote := "It is also provided that each" },
+        { kind := .duty, who := "tank manufacturer", what := "use clean cut, even taper threads matching American Standard taper pipe", cond := ["end closed by internal threading"], quote := "The internal threads as well as" },
+        { kind := .permission, who := "tank manufacturer", what := "use approved external threading on internal threaded ends", quote := "External threading of an approved type" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s179.500-8», "b", some 2⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "make cover joints leak tight against vapor/liquid using confined gasket", quote := "Joints between covers and ends and" }] }],
+    worded := [some 0, some 1, some 2] }
 
 noncomputable def c_s179_6 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s179.6»,
@@ -2096,512 +969,816 @@ noncomputable def c_s179_8 : Coverage :=
         { kind := .permission, who := "state", what := "adopt or continue railroad safety or security law, regulation, or order", cond := ["necessary for local hazard", "compatible with federal law", "no unreasonable burden"], quote := "A state may adopt, or continue" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_p179_app_Appendix_A_to_Part_179 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«p179/app-Appendix-A-to-Part-179»,
+noncomputable def c_s180_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«p179/app-Appendix-A-to-Part-179», "", none⟩, rules := [{ kind := .purpose, who := "Department of Transportation", what := "verify puncture-resistance system integrity and survivability after coupler impact", quote := "This test procedure is designed to" },
-        { kind := .procedure, who := "tester", what := "test tank-head puncture-resistance system under specified conditions and restrictions", quote := "A tank-head puncture-resistance system must be" },
-        { kind := .effect, who := "tank car test", what := "successful if no visible leak occurs for one hour post impact", amt := ">= 1 hour", quote := "A test is successful if there" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s180.1», "", none⟩, rules := [{ kind := .purpose, who := "Department of Transportation", what := "prescribe packaging maintenance, reconditioning, repair, inspection, and testing requirements", quote := "This part prescribes requirements pertaining to" }] }],
     worded := [none] }
 
-noncomputable def c_p179_app_Appendix_B_to_Part_179 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«p179/app-Appendix-B-to-Part-179»,
+noncomputable def c_s180_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«p179/app-Appendix-B-to-Part-179», "", none⟩, rules := [{ kind := .purpose, who := "Department of Transportation", what := "measure thermal effects and survivability under pool and torch fires", quote := "This test procedure is designed to" },
-        { kind := .procedure, who := "tester", what := "simulate pool-fire environment using hydrocarbon fuel and specified bare plate", quote := "A pool-fire environment must be simulated" },
-        { kind := .procedure, who := "tester", what := "test thermal protection system in pool fire for 100 minutes", amt := ">= 100 minutes", quote := "" },
-        { kind := .procedure, who := "tester", what := "simulate torch-fire environment with hydrocarbon fuel at specified velocity", amt := "1204 +/- 55.6 C, 64.4 +/- 16 km/h", quote := "" },
-        { kind := .procedure, who := "tester", what := "test thermal protection system in torch fire for 30 minutes", amt := ">= 30 minutes", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p179/app-Appendix-B-to-Part-179», "1", some 0⟩, rules := [{ kind := .duty, who := "tester", what := "maintain pool-fire flame temperature at 871 plus-or-minus 55.6 degrees Celsius", amt := "871 +/- 55.6 C", quote := "flame temperature of 871 °C" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p179/app-Appendix-B-to-Part-179», "2", some 1⟩, rules := [{ kind := .duty, who := "tester", what := "use square bare plate with nine thermocouples attached to back", amt := ">= 1 ft x 1 ft x 0.625 in", quote := "A square bare plate with thermal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p179/app-Appendix-B-to-Part-179», "3", some 2⟩, rules := [{ kind := .duty, who := "tester", what := "construct simulator to engulf bare plate front with apex centered", quote := "pool-fire simulator must be constructed in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p179/app-Appendix-B-to-Part-179», "4", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "construct bare plate holder restricting back heat transfer to conduction", quote := "bare plate holder must be constructed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p179/app-Appendix-B-to-Part-179», "5", some 4⟩, rules := [{ kind := .prohibition, who := "tester", what := "expose bare plate when any temperature device exceeds limits", amt := "0 to 37.8 C", quote := "none of the temperature recording devices" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p179/app-Appendix-B-to-Part-179», "6", some 5⟩, rules := [{ kind := .duty, who := "tester", what := "ensure two thermocouples indicate 427 degrees Celsius within 12-14 minutes", when := "13 +/- 1 minutes exposure", amt := "427 C", quote := "minimum of two thermocouple devices must" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_p180_app_Appendix_A_to_Part_180 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«p180/app-Appendix-A-to-Part-180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«p180/app-Appendix-A-to-Part-180», "", none⟩, rules := [{ kind := .procedure, who := "person performing test", what := "open stop valves and operate emergency remote actuators", quote := "all internal self-closing stop valves must" }] }],
-    worded := [none] }
-
-noncomputable def c_p180_app_Appendix_B_to_Part_180 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«p180/app-Appendix-B-to-Part-180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«p180/app-Appendix-B-to-Part-180», "", none⟩, rules := [{ kind := .procedure, who := "operator of cargo tank", what := "conduct internal self-closing stop valve leakage tests", quote := "For internal self-closing stop valve leakage" }] }],
-    worded := [none] }
-
-noncomputable def c_p180_app_Appendix_C_to_Part_180 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "", none⟩, rules := [{ kind := .duty, who := "facility performing examination", what := "develop and maintain written procedure and meet equipment standards", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "i", some 0⟩, ⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "ii", some 1⟩, ⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "iii", some 2⟩, ⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "iv", some 3⟩, ⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "vi", some 4⟩, ⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "vii", some 5⟩], quote := "Each facility performing eddy current examination" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "i", some 0⟩, rules := [{ kind := .duty, who := "person maintaining equipment records", what := "record equipment manufacturer, model number, and serial number", refs := [⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "", none⟩], quote := "Equipment manufacturer, model number and serial" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "ii", some 1⟩, rules := [{ kind := .duty, who := "person maintaining equipment records", what := "record probe description, identification, and examination records", refs := [⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "", none⟩, ⟨UsLaw.Cfr.T49.«s172.704», "d", some 15⟩], quote := "Probe description and unique identification" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "iii", some 2⟩, rules := [{ kind := .duty, who := "person maintaining examination records", what := "record name of test operator", refs := [⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "", none⟩], quote := "Name of test operator performing the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "iv", some 3⟩, rules := [{ kind := .duty, who := "person maintaining examination records", what := "record date of eddy current examination", refs := [⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "", none⟩], quote := "Date of eddy current examination." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "vi", some 4⟩, rules := [{ kind := .duty, who := "person maintaining examination records", what := "record acceptance or condemnation results", refs := [⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "", none⟩], quote := "Acceptance/condemnation results (e.g., pass or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "vii", some 5⟩, rules := [{ kind := .duty, who := "person maintaining examination records", what := "record retester identification number and maintain training records", refs := [⟨UsLaw.Cfr.T49.«p180/app-Appendix-C-to-Part-180», "", none⟩, ⟨UsLaw.Cfr.T49.«s172.704», "d", some 15⟩], quote := "Retester identification number. 8. Personnel" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_p180_app_Appendix_D_to_Part_180 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«p180/app-Appendix-D-to-Part-180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«p180/app-Appendix-D-to-Part-180», "", none⟩, rules := [{ kind := .effect, who := "materials listed", what := "deemed corrosive to tanks or service equipment", refs := [⟨UsLaw.Cfr.T49.«s172.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.509», "f/3", some 42⟩], quote := "Materials identified on this list are" }] }],
-    worded := [none] }
-
-noncomputable def c_p191_app_Appendix_A_to_Part_191 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«p191/app-Appendix-A-to-Part-191»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«p191/app-Appendix-A-to-Part-191», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish annual property damage threshold update notice", refs := [⟨UsLaw.Cfr.T49.«s191.3», "", none⟩], quote := "Administrator will publish a notice on PHMSA's website" }] }],
-    worded := [none] }
-
-noncomputable def c_s179_100_10 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.100-10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-10», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "postweld heat treat steel tanks and attachments as unit", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "steel tanks and all attachments welded thereto" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-10», "b", some 1⟩, rules := [{ kind := .prohibition, who := "tank manufacturer", what := "postweld heat treat aluminum tanks", quote := "postweld heat treatment is prohibited." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-10», "c", some 2⟩, rules := [{ kind := .exemption, who := "tank manufacturer", what := "postweld heat treat Type 304L or Type 316L materials", refs := [⟨UsLaw.Cfr.T49.«s179.100-7», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Type 304L or Type 316L materials" },
-        { kind := .duty, who := "tank manufacturer", what := "perform corrosion resistance test under § 179.100-7(c)(2)", refs := [⟨UsLaw.Cfr.T49.«s179.100-7», "c/2", some 4⟩], quote := "materials do require a corrosion resistance test" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s179_100_12 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.100-12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-12», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "provide approved reinforced manway nozzle of specified material and size", amt := "18 inches, 14 inches by 18 inches", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Manway nozzles must be of approved design" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-12», "b", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "machine manway cover to approved dimensions and specified material", refs := [⟨UsLaw.Cfr.T49.«s179.101», "", none⟩], quote := "Manway cover shall be machined to approved" },
-        { kind := .duty, who := "tank manufacturer", what := "attach manway cover with bolts not entering tank", exc := ["as provided in § 179.103-2(a)"], refs := [⟨UsLaw.Cfr.T49.«s179.103-2», "a", some 0⟩], quote := "attached to manway nozzle by through or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-12», "c", some 2⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "bolt protective housing to manway cover per specifications", exc := ["as provided in § 179.103"], amt := "20 studs, 3/4 inch, 1/4 inch", refs := [⟨UsLaw.Cfr.T49.«s179.103», "", none⟩], quote := "protective housing of cast, forged or fabricated" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s179_100_13 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.100-13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-13», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "provide valves withstanding tank test pressure without leakage", quote := "Venting, loading and unloading valves must be" },
-        { kind := .duty, who := "tank manufacturer", what := "bolt valves to seatings on manway cover", exc := ["as provided in § 179.103"], refs := [⟨UsLaw.Cfr.T49.«s179.103», "", none⟩], quote := "valves shall be bolted to seatings on" },
-        { kind := .duty, who := "tank manufacturer", what := "close valve outlets with approved plugs fastened against misplacement", quote := "Valve outlets shall be closed with approved" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-13», "b", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "anchor interior pipes of loading and unloading valves", quote := "interior pipes of the loading and unloading" },
-        { kind := .permission, who := "tank manufacturer", what := "equip interior pipes with approved excess flow valves", exc := ["as prescribed in § 173.314(j), 179.102, or 179.103"], refs := [⟨UsLaw.Cfr.T49.«s179.102», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.103», "", none⟩], quote := "may be equipped with excess flow valves" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-13», "c", some 2⟩, rules := [{ kind := .permission, who := "tank manufacturer", what := "equip car with gauging device, sampling valve, or thermometer well", quote := "Gauging device, sampling valve and thermometer" },
-        { kind := .duty, who := "tank manufacturer", what := "anchor thermometer well interior pipe and provide leak test closure", cond := ["thermometer well is used"], quote := "Interior pipe of the thermometer well shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-13», "d", some 3⟩, rules := [{ kind := .definition, who := "excess flow valve", what := "device closing automatically against outward flow when external valve breaks", quote := "excess flow valve as referred to in" },
-        { kind := .permission, who := "tank manufacturer", what := "design excess flow valves with equalization by-pass", quote := "Excess flow valves may be designed with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-13», "e", some 4⟩, rules := [{ kind := .permission, who := "tank manufacturer", what := "equip tank bottom with welded or pressed sump or siphon", quote := "Bottom of tank shell may be equipped" },
-        { kind := .duty, who := "tank manufacturer", what := "comply with thickness and stress limits for sump or siphon", refs := [⟨UsLaw.Cfr.T49.«s179.100-6», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s179.101-1», "", none⟩, ⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Any portion of a sump or siphon" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s179_100_14 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.100-14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-14», "a", some 0⟩, rules := [{ kind := .prohibition, who := "tank manufacturer", what := "provide bottom outlets for discharge of lading", exc := ["as provided in § 179.103-3"], refs := [⟨UsLaw.Cfr.T49.«s179.103-3», "", none⟩], quote := "Bottom outlets for discharge of lading is" },
-        { kind := .permission, who := "tank manufacturer", what := "equip tank with bottom washout of approved construction", cond := ["indicated in § 179.101"], refs := [⟨UsLaw.Cfr.T49.«s179.101», "", none⟩], quote := "tank may be equipped with a bottom" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-14», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "limit extreme bottom washout projection to AAR appendix E", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "extreme projection of the bottom washout equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-14», "a/2", some 2⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "fusion-weld weldable cast, forged, or fabricated bottom washout", quote := "Bottom washout shall be of cast, forged" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-14», "a/3", some 3⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "cut breakage groove in nozzle extending 6 inches or more", cond := ["bottom washout nozzle extends 6+ inches from shell"], amt := "6 inches, 1/4 inch, 15 inches", quote := "V-shaped breakage groove shall be cut" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-14», "a/4", some 4⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "make closure plug and seat readily accessible or removable", quote := "closure plug and seat shall be readily" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-14», "a/5", some 5⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "equip washout nozzle closure with chained 3/4-inch screw plug", amt := "3/4-inch, 1/4-inch", quote := "closure of the washout nozzle must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-14», "a/6", some 6⟩, rules := [{ kind := .permission, who := "tank manufacturer", what := "gasket joints between closures and seats with suitable material", quote := "Joints between closures and their seats may" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-14», "b", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s179_100_16 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.100-16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-16», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "use reinforcing pads between external brackets and shells", cond := ["attachment welds exceed 6 linear inches per bracket"], amt := "6 linear inches, 1/4 inch", quote := "Reinforcing pads must be used between external" },
-        { kind := .duty, who := "tank manufacturer", what := "make reinforcing pads at least 1/4-inch thick with rounded corners", cond := ["reinforcing pads are used"], amt := "1/4 inch, 1 inch", quote := "must not be less than one-fourth inch" },
-        { kind := .duty, who := "tank manufacturer", what := "limit bracket-to-pad weld shear strength to 85 percent pad-to-tank", cond := ["reinforcing pads are used"], amt := "85 percent", quote := "must not exceed 85 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-16», "b", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "apply attachments not otherwise specified by approved means", quote := "Attachments not otherwise specified shall be applied" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_100_17 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.100-17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-17», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "provide approved closures and plugs screwed at least six threads", amt := "6 threads", quote := "Closures shall be of approved design and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-17», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_100_18 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.100-18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-18», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "test tank with liquid under prescribed pressure for 10 minutes", amt := "100 °F, 10 minutes", refs := [⟨UsLaw.Cfr.T49.«s179.101», "", none⟩], quote := "Each tank shall be tested by completely" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-18», "b", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "test insulated tanks before applying insulation", quote := "Insulated tanks shall be tested before insulation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-18», "c", some 2⟩, rules := [{ kind := .prohibition, who := "tank manufacturer", what := "caulk welded joints to stop leaks developed during test", quote := "Caulking of welded joints to stop leaks" },
-        { kind := .duty, who := "tank manufacturer", what := "repair welded joints per AAR Specifications appendix W", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Repairs in welded joints shall be made" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-18», "d", some 3⟩, rules := [{ kind := .exemption, who := "tank manufacturer", what := "test exterior heaters", quote := "Testing of exterior heaters is not a" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s180.2», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "perform functions prescribed in this part in accordance with part", scope := "/us/cfr/t49/p180", quote := "shall perform that function in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "person", what := "subject to subchapter regulations upon representing compliance with this part", quote := "Makes any representation indicating compliance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.2», "b/2", some 3⟩, rules := [{ kind := .effect, who := "person", what := "subject to subchapter regulations upon reintroducing marked packaging into commerce", quote := "Reintroduces into commerce a packaging that" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s179_100_19 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.100-19»,
+noncomputable def c_s180_201 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.201»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-19», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "test safety relief valves by air or gas before service", refs := [⟨UsLaw.Cfr.T49.«s179.15», "", none⟩], quote := "Each valve shall be tested by air" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-19», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_100_20 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.100-20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-20», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "stamp tank heads permanently with required specifications and data", amt := "3/8 inch", refs := [⟨UsLaw.Cfr.T49.«s179.100-20», "b", some 1⟩], quote := "each tank shall be plainly and permanently" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-20», "b", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "stamp specification and required information on stainless plates", cond := ["newly constructed DOT tank car"], when := "after July 25, 2012", refs := [⟨UsLaw.Cfr.T49.«s179.24», "a", some 0⟩], quote := "newly constructed DOT tank cars must have" },
-        { kind := .permission, who := "tank manufacturer", what := "use identification plates instead of or in addition to stamping", cond := ["built before July 25, 2012"], refs := [⟨UsLaw.Cfr.T49.«s179.24», "a", some 0⟩], quote := "built before July 25, 2012, may" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_100_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.100-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-3», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "build fusion-welded tanks with convex outward heads", quote := "Tanks built under this specification shall be fusion-welded" },
-        { kind := .duty, who := "tank manufacturer", what := "provide circular cross section, manway nozzle, cover, and housing", exc := ["as provided in § 179.103"], refs := [⟨UsLaw.Cfr.T49.«s179.103», "", none⟩], quote := "Except as provided in § 179.103 they" },
-        { kind := .prohibition, who := "tank manufacturer", what := "make other openings in tank", exc := ["provided in part 173 or cited sections"], refs := [⟨UsLaw.Cfr.T49.«s179.100-14», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.101-1», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.102», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.103», "", none⟩], quote := "Other openings in the tank are prohibited" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-3», "b", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "normalize head shields and shells", quote := "Head shields and shells of tanks built" },
-        { kind := .duty, who := "tank manufacturer", what := "normalize tank car heads after forming", exc := ["specific approval is granted for equipment and controls"], quote := "Tank car heads must be normalized after" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_100_4 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.100-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-4», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "insulate tank shell and manway nozzle with approved material", cond := ["insulation is applied"], quote := "If insulation is applied, the tank shell" },
-        { kind := .duty, who := "tank manufacturer", what := "cover insulation with weather-tight 11-gauge nominal metal jacket", cond := ["insulation is applied"], amt := "11 gauge", quote := "The entire insulation must be covered with" },
-        { kind := .duty, who := "tank manufacturer", what := "coat exterior carbon steel tank and interior carbon steel jacket", cond := ["insulation is applied"], quote := "The exterior surface of a carbon steel" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-4», "b", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "provide insulation with thermal conductance at most 0.075 Btu", cond := ["insulation is a specification requirement"], amt := "0.075 Btu per hour", quote := "thermal conductance at 60 °F is not" },
-        { kind := .permission, who := "tank manufacturer", what := "reduce insulation thickness over heater element by one-half", cond := ["exterior heaters are attached to tank"], quote := "thickness of the insulation over each heater" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_100_6 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.100-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-6», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "maintain plate thickness at or above § 179.101 and formula", refs := [⟨UsLaw.Cfr.T49.«s179.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.100-7», "", none⟩], quote := "wall thickness after forming of the tank" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-6», "b", some 1⟩, rules := [{ kind := .permission, who := "tank manufacturer", what := "consider cladding as part of base plate for thickness", cond := ["cladding tensile strength at least equals base plate"], quote := "cladding may be considered a part of" },
-        { kind := .duty, who := "tank manufacturer", what := "meet thickness requirement with base plate alone", cond := ["cladding tensile strength is less than base plate"], quote := "base plate alone shall meet the thickness" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-6», "c", some 2⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "use aluminum bottom sheet at least 60 inches wide", cond := ["aluminum plate is used"], amt := "60 inches", quote := "minimum width of bottom sheet of tank" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s179_100_7 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.100-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-7», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "fabricate steel plate complying with specified limits", amt := "0.31 percent", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Steel plate materials used to fabricate tank" },
-        { kind := .permission, who := "tank manufacturer", what := "clad steel plates with other approved materials", quote := "The plates may be clad with other" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-7», "b", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "fabricate aluminum alloy plate complying with specified limits", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Aluminum alloy plate material used to fabricate" },
-        { kind := .prohibition, who := "tank manufacturer", what := "use weld filler metal 5556", quote := "Weld filler metal 5556 must not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-7», "c/1", some 3⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "conform high alloy steel plate to ASTM A 240/A 240M", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "High alloy steel plate must conform to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-7», "c/2/i", some 5⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "test high alloy steels under ASTM A 262 limits", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "High alloy steels used to fabricate tank" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-7», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "give Type 304L and 316L specimens sensitizing treatment", quote := "Type 304L and 316L test specimens" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-7», "d", some 7⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "use approved weldable material for welded tank attachments", quote := "All attachments welded to tank shell must" }] }],
-    worded := [some 0, some 1, some 3, some 5, some 6, some 7] }
-
-noncomputable def c_s179_100_8 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.100-8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-8», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "form tank head as specified ellipsoid of revolution", quote := "tank head shape shall be an ellipsoid" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-8», "b", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "normalize fine grain steel hot formed over 1700 °F", amt := "1550° to 1700 °F", quote := "must be normalized after forming by heating" },
-        { kind := .duty, who := "tank manufacturer", what := "use quench and temper treatment specified in material specification", cond := ["material specification requires quenching and tempering"], quote := "treatment specified in that specification must be" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_100_9 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.100-9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-9», "a", some 0⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "fusion-weld all joints per AAR appendix W", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "All joints shall be fusion-welded in" },
-        { kind := .duty, who := "tank manufacturer", what := "obtain approval for welding procedures, welders, and fabricators", quote := "Welding procedures, welders and fabricators shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.100-9», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_101_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.101-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.101-1», "", none⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "meet individual specification table requirements for pressure tank cars", refs := [⟨UsLaw.Cfr.T49.«s179.100», "", none⟩, ⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.103-2», "", none⟩], quote := "In addition to § 179.100, the" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s180.201», "", none⟩, rules := [{ kind := .purpose, who := "Department of Transportation", what := "prescribe continuing qualification, maintenance, and requalification rules for cylinders", quote := "This subpart prescribes requirements, in addition" }] }],
     worded := [none] }
 
-noncomputable def c_s179_102 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.102»,
+noncomputable def c_s180_203 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.203»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_102_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.102-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "fabricate tank, nozzle, and anchorage from specified steel", cond := ["used to transport carbon dioxide, refrigerated liquid"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Tank cars used to transport carbon dioxide" },
-        { kind := .permission, who := "tank manufacturer", what := "fabricate anchor legs of specified stainless steel without impact tests", cond := ["used to transport carbon dioxide, refrigerated liquid"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "As an alternate, anchor legs may be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-1», "b", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s179_102_17 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.102-17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "comply with Specification DOT-105J600W and low temperature loading design", amt := "-50 °F", quote := "The tank car must comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car builder", what := "fabricate plates and appurtenances from listed materials", refs := [⟨UsLaw.Cfr.T49.«s179.102-17», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s179.102-17», "b/2", some 3⟩], quote := "All plates for the tank must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "tank car builder", what := "omit impact tests", cond := ["fabricated of specified stainless steel"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "in which case impact tests are" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "tank car builder", what := "meet Charpy V-notch test requirements of ASTM A 20/A 20M", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ASTM A 516/A 516M and A 537/A 537M" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "tank car builder", what := "meet specified TC 128 Charpy V-notch test requirements", amt := "15 ft.-lb. minimum average, 10 ft.-lb. minimum", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "AAR Specification TC 128 material must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "b/2/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "b/2/iii/A", some 7⟩, rules := [{ kind := .duty, who := "tank car builder", what := "prepare test plates per AAR appendix W, W4.00", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Be prepared in accordance with AAR" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "b/2/iii/B", some 8⟩, rules := [{ kind := .duty, who := "tank car builder", what := "include weld metal and heat affected zone specimens", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "include impact test specimens of weld" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "b/2/iii/C", some 9⟩, rules := [{ kind := .duty, who := "tank car builder", what := "meet same impact requirements as plate material", quote := "meet the same impact requirements as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "c", some 10⟩, rules := [{ kind := .duty, who := "tank car builder", what := "use approved material for insulation", quote := "Insulation must be of approved material." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "d", some 11⟩, rules := [{ kind := .duty, who := "tank car builder", what := "equip pressure relief valves with specified trim, disc, and venting", quote := "Pressure relief valves must be trimmed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "e", some 12⟩, rules := [{ kind := .duty, who := "tank car builder", what := "equip valves with specified trim, markings, and excess flow valves", exc := ["safety relief valves"], quote := "Loading and unloading valves must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "f", some 13⟩, rules := [{ kind := .permission, who := "tank car builder", what := "install thermometer well", quote := "A thermometer well may be installed." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "g", some 14⟩, rules := [{ kind := .prohibition, who := "tank car builder", what := "install unapproved gaging device", quote := "Only an approved gaging device may" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "h", some 15⟩, rules := [{ kind := .duty, who := "tank car builder", what := "install sump in bottom of tank under liquid pipes", quote := "A sump must be installed in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "i", some 16⟩, rules := [{ kind := .duty, who := "tank car builder", what := "make gaskets of polytetrafluoroethylene or approved material", quote := "All gaskets must be made of," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "j", some 17⟩, rules := [{ kind := .permission, who := "tank car builder", what := "equip tank car tank with exterior cooling coils on top", quote := "The tank car tank may be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "k", some 18⟩, rules := [{ kind := .duty, who := "tank car builder", what := "stencil jacket with minimum operating temperature", quote := "The jacket must be stenciled, adjacent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "l", some 19⟩, rules := [{ kind := .duty, who := "tank car builder", what := "design car and insulation to prevent pressure limit within 30 days", amt := "30 days, 90 °F", quote := "The tank car and insulation must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-17», "m", some 20⟩, rules := [{ kind := .duty, who := "tank car builder", what := "meet authorized tank car specification in § 173.314(c)", cond := ["built on or after March 16, 2009"], exc := ["provided in § 173.314(d)"], refs := [⟨UsLaw.Cfr.T49.«s173.314», "c", some 7⟩, ⟨UsLaw.Cfr.T49.«s173.314», "d", some 8⟩], quote := "tank cars built on or after" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s179_102_2 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.102-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tank manufacturer", what := "fabricate chlorine tank car tanks from specified carbon steel", cond := ["used to transport chlorine"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Tanks must be fabricated from carbon steel" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-2», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-2», "b", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s179_102_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.102-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-3», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "enclose service equipment within protective housing and cover", cond := ["built after March 16, 2009", "for material poisonous by inhalation"], refs := [⟨UsLaw.Cfr.T49.«s179.100-12», "c", some 2⟩], quote := "enclose the service equipment within a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tank car builder", what := "equip car with top fitting protection system and nozzle", quote := "Tank cars must be equipped with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-3», "a/2", some 2⟩, rules := [{ kind := .permission, who := "tank car builder", what := "equip car with system preventing product release if sheared off", refs := [⟨UsLaw.Cfr.T49.«s179.102-3», "a/1", some 1⟩], quote := "the tank car may be equipped" },
-        { kind := .duty, who := "tank car builder", what := "satisfy performance standard in paragraph (a)(1) of section", refs := [⟨UsLaw.Cfr.T49.«s179.102-3», "a/1", some 1⟩], quote := "The tank nozzle must meet the" },
-        { kind := .prohibition, who := "tank car builder", what := "use non-mechanically operated excess flow devices", quote := "only mechanically operated excess flow devices" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-3», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include engineering analysis coupling demonstration in tank car application", refs := [⟨UsLaw.Cfr.T49.«s173.244», "a/3", some 6⟩, ⟨UsLaw.Cfr.T49.«s173.314», "d", some 8⟩], quote := "An application for approval of a" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s179_102_4 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.102-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "fabricate plates and appurtenances from listed materials", refs := [⟨UsLaw.Cfr.T49.«s179.102-4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s179.102-4», "a/2", some 2⟩], quote := "All plates for the tank must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "tank car builder", what := "omit impact tests", cond := ["fabricated of specified stainless steel"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "in which case impact tests are" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "tank car builder", what := "meet Charpy V-Notch test requirements of ASTM A 20/A 20M", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "ASTM A 516/A 516M and A 537/A 537M" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "tank car builder", what := "meet specified TC 128 Charpy V-Notch test requirements", amt := "15 ft.-lb. minimum average, 10 ft.-lb. minimum", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "AAR Specification TC 128 material must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "a/2/iii/A", some 6⟩, rules := [{ kind := .duty, who := "tank car builder", what := "prepare test plates per AAR appendix W, W4.00", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Be prepared in accordance with AAR" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "a/2/iii/B", some 7⟩, rules := [{ kind := .duty, who := "tank car builder", what := "include weld metal and heat affected zone specimens", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Include impact specimens of weld metal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "a/2/iii/C", some 8⟩, rules := [{ kind := .duty, who := "tank car builder", what := "meet same impact requirements as plate material", quote := "Meet the same impact requirements as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "b", some 9⟩, rules := [{ kind := .duty, who := "tank car builder", what := "use approved material for insulation", quote := "Insulation must be of approved material." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "c", some 10⟩, rules := [{ kind := .duty, who := "tank car builder", what := "install excess flow valves under liquid and vapor valves", exc := ["safety relief valves"], quote := "Excess flow valves must be installed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "d", some 11⟩, rules := [{ kind := .permission, who := "tank car builder", what := "install thermometer well", quote := "A thermometer well may be installed." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "e", some 12⟩, rules := [{ kind := .prohibition, who := "tank car builder", what := "install unapproved gaging device", quote := "Only an approved gaging device may" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "f", some 13⟩, rules := [{ kind := .permission, who := "tank car builder", what := "install pressure gage", quote := "A pressure gage may be installed." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "g", some 14⟩, rules := [{ kind := .prohibition, who := "tank car builder", what := "use aluminum, copper, silver, zinc, or alloys thereof", quote := "Aluminum, copper, silver, zinc, or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "h", some 15⟩, rules := [{ kind := .duty, who := "tank car builder", what := "stencil jacket with minimum operating temperature", quote := "The jacket must be stenciled, adjacent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "h/i", some 16⟩, rules := [{ kind := .duty, who := "tank car builder", what := "design car and insulation to prevent pressure limit within 30 days", amt := "30 days, 90 °F", quote := "The tank car and insulation must" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s179_103 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "comply with § 179.103 requirements for class 114A tanks", refs := [⟨UsLaw.Cfr.T49.«s179.100», "", none⟩, ⟨UsLaw.Cfr.T49.«s179.101», "", none⟩], quote := "In addition to the applicable requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_103_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.103-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-1», "a", some 0⟩, rules := [{ kind := .permission, who := "tank car builder", what := "construct tanks of any approved cross section", quote := "Tanks built under this section may" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-1», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car builder", what := "reinforce non-circular shells to meet stress and thickness standards", refs := [⟨UsLaw.Cfr.T49.«s179.100-6», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s179.100-6», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s179.101», "", none⟩], quote := "Any portion of the tank shell" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-1», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-1», "d", some 3⟩, rules := [{ kind := .exemption, who := "tank car builder", what := "omit mounting valves and fittings on manway cover", quote := "Valves and fittings need not be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-1», "e", some 4⟩, rules := [{ kind := .permission, who := "tank car builder", what := "provide one opening in each head for purging interior", amt := "1 opening per head", quote := "One opening may be provided in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s179_103_2 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.103-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-2», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "use approved design for manway cover", quote := "The manway cover must be an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-2», "b", some 1⟩, rules := [{ kind := .exemption, who := "tank car builder", what := "omit protective housing", cond := ["no valves or devices mounted on manway cover"], quote := "no protective housing is required." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_103_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.103-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-3», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "attach valves and devices to shell or head nozzles", quote := "Venting, loading and unloading valves, measuring" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-3», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car builder", what := "group valves and provide protective housing or recess", exc := ["provided in § 179.103-5"], refs := [⟨UsLaw.Cfr.T49.«s179.103-5», "", none⟩], quote := "These valves and appurtenances must be" },
-        { kind := .permission, who := "tank car builder", what := "provide additional set of grouped valves in another location", quote := "An additional set grouped in another" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-3», "c", some 2⟩, rules := [{ kind := .duty, who := "tank car builder", what := "equip pipes of valves and gaging devices with protection", cond := ["car transports liquefied flammable gases"], quote := "When tank car is used to" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s179_103_4 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.103-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-4», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "locate relief devices and regulators on top near center", quote := "Safety relief devices and pressure regulators" },
-        { kind := .prohibition, who := "tank car builder", what := "allow through or stud bolts to enter tank", quote := "bolts, if used, must not enter" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-4», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car builder", what := "provide metal guard of approved design to protect devices", quote := "Metal guard of approved design must" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_103_5 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.103-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-5», "a", some 0⟩, rules := [{ kind := .permission, who := "tank car builder", what := "equip tanks with approved bottom outlet valves", refs := [⟨UsLaw.Cfr.T49.«s179.103-3», "", none⟩], quote := "tanks may be equipped with approved" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tank car builder", what := "follow specified mounting, location, and locking rules for ball valve", amt := "2 1/2 inches", quote := "On cars with center sills, a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "tank car builder", what := "equip bottom outlet with excess flow valve", cond := ["used in liquefied flammable gas service"], exc := ["quick-closing internal valve of approved design used"], quote := "the outlet of the valve must" },
-        { kind := .exemption, who := "tank car builder", what := "omit protective housing", cond := ["internal bottom outlet valve used"], quote := "Protective housing is not required." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-5», "a/3", some 3⟩, rules := [{ kind := .duty, who := "tank car builder", what := "equip bottom outlet with liquid tight closure at lower end", quote := "Bottom outlet must be equipped with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-5», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-5», "b/1", some 5⟩, rules := [{ kind := .prohibition, who := "tank car builder", what := "allow extreme projection beyond appendix E limits", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "The extreme projection of the bottom" },
-        { kind := .duty, who := "tank car builder", what := "secure bottom outlet reducers and closures by chain", amt := "3/8 inch chain, 1/4 inch chain", quote := "All bottom outlet reducers and closures" },
-        { kind := .duty, who := "tank car builder", what := "close pipe connection by plug, cap, or quick coupling", cond := ["closure is combination cap and valve type"], quote := "the pipe connection to the valve" },
-        { kind := .duty, who := "tank car builder", what := "obtain AAR Tank Cars Committee approval for supplementary fittings", quote := "The permanent attachment of supplementary exterior" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-5», "b/2", some 6⟩, rules := [{ kind := .duty, who := "tank car builder", what := "provide discharge end with one of specified arrangements", refs := [⟨UsLaw.Cfr.T49.«s179.103-5», "b/2/i", some 7⟩, ⟨UsLaw.Cfr.T49.«s179.103-5», "b/2/ii", some 8⟩, ⟨UsLaw.Cfr.T49.«s179.103-5», "b/2/iii", some 9⟩, ⟨UsLaw.Cfr.T49.«s179.103-5», "b/2/iv", some 10⟩], quote := "To provide for the attachment of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-5», "b/2/i", some 7⟩, rules := [{ kind := .permission, who := "tank car builder", what := "provide bolted flange closure arrangement", amt := "minimum 1-inch NPT", quote := "A bolted flange closure arrangement including" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-5», "b/2/ii", some 8⟩, rules := [{ kind := .permission, who := "tank car builder", what := "provide threaded cap closure arrangement", amt := "minimum 1-inch NPT", quote := "A threaded cap closure arrangement including" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-5», "b/2/iii", some 9⟩, rules := [{ kind := .permission, who := "tank car builder", what := "provide quick-coupling device using plug or threaded cap closure", amt := "minimum 1-inch NPT", quote := "A quick-coupling device using a threaded" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-5», "b/2/iv", some 10⟩, rules := [{ kind := .duty, who := "tank car builder", what := "include in-line auxiliary valve and minimum 1-inch NPT closure", cond := ["two-piece quick-coupling device uses clamped dust cap"], amt := "minimum 1-inch NPT", quote := "A two-piece quick-coupling device using" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-5», "b/3", some 11⟩, rules := [{ kind := .duty, who := "tank car builder", what := "provide valve operating mechanism with positive closure locking arrangement", quote := "The valve operating mechanism must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-5», "b/4", some 12⟩, rules := [{ kind := .duty, who := "tank car builder", what := "cut V-shaped breakage groove in upper outlet nozzle", cond := ["outlet nozzle extends 6 inches or more"], amt := "6 inches, 1/4-inch, 15 inches", quote := "If the outlet nozzle extends 6" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.103-5», "b/5", some 13⟩, rules := [{ kind := .duty, who := "tank car builder", what := "construct valve body of thickness ensuring breakage at/below V groove", quote := "The valve body must be of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s179_200_10 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.200-10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-10», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "fusion-weld all joints per AAR Specifications appendix W", quote := "All joints shall be fusion-welded" },
-        { kind := .duty, who := "tank car builder", what := "use approved welding procedures, welders, and fabricators", quote := "Welding procedures, welders and fabricators shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-10», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "weld on or to ductile iron or malleable iron fittings", quote := "Welding is not permitted on or to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s179_200_11 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.200-11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-11», "", none⟩, rules := [{ kind := .duty, who := "tank car builder", what := "postweld heat-treat per AAR Specifications appendix W", cond := ["specified in § 179.201-1"], when := "after welding is complete", refs := [⟨UsLaw.Cfr.T49.«s179.201-1», "", none⟩], quote := "postweld heat treatment must be in compliance" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s180.203», "", none⟩, rules := [{ kind := .definition, who := "cylinder", what := "includes UN pressure receptacles", scope := "/us/cfr/t49/s180.203", quote := "the word “cylinder” includes UN pressure" },
+        { kind := .definition, who := "commercially free of corrosive components", what := "hazardous material having moisture under 55 ppm and non-reactive", amt := "< 55 ppm", scope := "/us/cfr/t49/p180/spC", quote := "Commercially free of corrosive components means" },
+        { kind := .definition, who := "condemn", what := "determination that cylinder is unserviceable and unrestorable by any procedure", scope := "/us/cfr/t49/p180/spC", quote := "Condemn means a determination that a" },
+        { kind := .definition, who := "filled or charged", what := "introduction or presence of hazardous material in a cylinder", scope := "/us/cfr/t49/p180/spC", quote := "Filled or charged means an introduction" },
+        { kind := .definition, who := "mobile unit", what := "vehicle authorized under RIN to conduct requalification operations", scope := "/us/cfr/t49/p180/spC", quote := "Mobile unit means a vehicle specifically" },
+        { kind := .duty, who := "mobile unit", what := "comply with approval issuance letter requirements from Associate Administrator", refs := [⟨UsLaw.Cfr.T49.«s107.805», "", none⟩], quote := "Mobile units must comply with the" },
+        { kind := .definition, who := "non-corrosive service", what := "hazardous material non-corrosive to cylinder materials in moisture's presence", scope := "/us/cfr/t49/p180/spC", quote := "Non-corrosive service means a hazardous" },
+        { kind := .definition, who := "over-heated", what := "temperature reaching 176 C for aluminum or 343 C steel/nickel", amt := ">= 176 C or >= 343 C", scope := "/us/cfr/t49/p180/spC", quote := "Over-heated means a condition in which" },
+        { kind := .definition, who := "over-pressurized", what := "internal pressure applied to cylinder reaching or exceeding yield point", scope := "/us/cfr/t49/p180/spC", quote := "Over-pressurized means a condition in which" },
+        { kind := .definition, who := "permanent expansion", what := "permanent increase in cylinder volume after test pressure release", scope := "/us/cfr/t49/p180/spC", quote := "Permanent expansion means a permanent increase" },
+        { kind := .definition, who := "proof pressure test", what := "liquid-based interior pressurization test without determining cylinder expansion", scope := "/us/cfr/t49/p180/spC", quote := "Proof pressure test means a liquid-based" },
+        { kind := .definition, who := "rebuild", what := "replacement of a pressure part by welding", scope := "/us/cfr/t49/p180/spC", quote := "Rebuild means the replacement of a" },
+        { kind := .definition, who := "repair", what := "procedure for correction of rejected cylinder that may involve welding", scope := "/us/cfr/t49/p180/spC", quote := "Repair means a procedure for correction" },
+        { kind := .definition, who := "requalification", what := "visual inspection or tests determining cylinder suitability for continued service", scope := "/us/cfr/t49/p180/spC", quote := "Requalification means the completion of a" },
+        { kind := .definition, who := "requalification identification number or RIN", what := "code assigned by DOT uniquely identifying requalification, repair, rebuilding facility", scope := "/us/cfr/t49/p180/spC", quote := "Requalification identification number or RIN means" }] }],
     worded := [none] }
 
-noncomputable def c_s179_200_13 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.200-13»,
+noncomputable def c_s180_205 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.205»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-13», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "fusion weld attachments and reinforce per AAR appendix E figure 10", quote := "attachments shall be fusion welded to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-13», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car builder", what := "provide manway ring opening diameter of at least 16 inches", exc := ["acid resistant lined"], amt := "16 inches", quote := "opening in the manway ring must be" },
-        { kind := .duty, who := "tank car builder", what := "provide manway ring opening diameter of at least 18 inches before lining", cond := ["acid resistant lined"], amt := "18 inches", quote := "acid resistant lined manways must be at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-13», "c", some 2⟩, rules := [{ kind := .duty, who := "tank car builder", what := "make manway ring or flange of cast, forged, or fabricated metal", quote := "manway ring or flange, shall be made" },
-        { kind := .duty, who := "tank car builder", what := "ensure dome, tank, or nozzle metal is compatible with manway ring", quote := "metal of the dome, tank, or nozzle" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-13», "d", some 3⟩, rules := [{ kind := .duty, who := "tank car builder", what := "reinforce openings for manway or other fittings in approved manner", quote := "openings for the manway or other fittings" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "a", some 0⟩, rules := [{ kind := .duty, who := "cylinder used for hazardous materials", what := "be an authorized packaging conforming to specified requirements", quote := "Each cylinder used for the transportation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "represent cylinder repair or requalification without current approval", quote := "No person may represent that a repair" },
+        { kind := .prohibition, who := "person", what := "mark cylinder with RIN or represent requalified unless requirements met", quote := "No person may mark a cylinder" },
+        { kind := .duty, who := "person who requalifies cylinders", what := "maintain prescribed records at each inspection, testing, or marking location", refs := [⟨UsLaw.Cfr.T49.«s180.215», "", none⟩], quote := "A person who requalifies cylinders must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "c", some 2⟩, rules := [{ kind := .duty, who := "cylinder bearing specified specification marking", what := "be requalified and marked as specified or by registered facility", refs := [⟨UsLaw.Cfr.T49.«s180.209», "a", some 0⟩], quote := "Each cylinder bearing a DOT, CRC" },
+        { kind := .duty, who := "cylinder bearing TC and DOT marking", what := "be requalified and marked as specified or by registered facility", refs := [⟨UsLaw.Cfr.T49.«s180.209», "a", some 0⟩], quote := "Each cylinder bearing both a TC" },
+        { kind := .duty, who := "cylinder bearing special permit number", what := "be requalified and marked per section and special permit terms", quote := "Each cylinder bearing a DOT special permit" },
+        { kind := .duty, who := "cylinder bearing only a TC mark", what := "be requalified and marked per Transport Canada TDG Regulations", quote := "Each cylinder bearing only a TC mark" },
+        { kind := .prohibition, who := "cylinder", what := "be filled and offered in commerce unless requalified and marked", quote := "No cylinder may be filled with a" },
+        { kind := .permission, who := "person", what := "requalify cylinder at any time during or before due date", quote := "A cylinder may be requalified at any" },
+        { kind := .permission, who := "cylinder", what := "remain in service until emptied if filled before requalification due", quote := "a cylinder filled before the requalification" },
+        { kind := .prohibition, who := "cylinder", what := "be refilled and offered after authorized service life has expired", quote := "A cylinder with a specified service life" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "c/1", some 3⟩, rules := [{ kind := .duty, who := "cylinder requalified per section", what := "be marked per § 180.213 or Transport Canada TDG Regulations", refs := [⟨UsLaw.Cfr.T49.«s180.213», "", none⟩], quote := "Each cylinder that is requalified in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "c/2/i", some 5⟩, rules := [{ kind := .permission, who := "cylinder failing requalification", what := "be repaired or rebuilt in accordance with § 180.211 or § 180.212", refs := [⟨UsLaw.Cfr.T49.«s180.211», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.212», "", none⟩], quote := "Rejected and may be repaired or rebuilt" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "cylinder failing requalification", what := "be condemned in accordance with paragraph (j) of this section", refs := [⟨UsLaw.Cfr.T49.«s180.205», "i", some 46⟩], quote := "Condemned in accordance with paragraph (i)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "c/3", some 7⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "approve change of marked service pressure for DOT specification cylinders", quote := "marked service pressure may be changed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "c/4", some 8⟩, rules := [{ kind := .duty, who := "cylinder specification 3 series", what := "have pressure relief device burst pressure at test pressure", exc := ["CG-2, CG-3, CG-9 or CG-7 device used"], amt := "+0% to -10%", quote := "burst pressure of a CG-1" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "c/5", some 9⟩, rules := [{ kind := .duty, who := "3-series specification cylinder", what := "be inspected at requalification in accordance with CGA C-23", cond := ["12 feet or longer", "diameter >= 18 inches", "supported by neck"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "must be inspected at the time" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "d/1", some 11⟩, rules := [{ kind := .duty, who := "cylinder", what := "be tested and inspected in accordance with section prior to use", cond := ["shows evidence of dents, corrosion, cracked areas, or leakage"], quote := "The cylinder shows evidence of dents" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "d/2", some 12⟩, rules := [{ kind := .duty, who := "cylinder", what := "be tested and inspected in accordance with section prior to use", cond := ["cylinder has been in accident and retention adversely affected"], quote := "cylinder has been in an accident" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "d/3", some 13⟩, rules := [{ kind := .duty, who := "cylinder", what := "be tested and inspected in accordance with section prior to use", cond := ["cylinder shows evidence of thermal damage or overheating"], quote := "cylinder shows evidence of or is known" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "d/4", some 14⟩, rules := [{ kind := .duty, who := "cylinder", what := "be tested and inspected in accordance with section prior to use", cond := ["evidence of removal of wall thickness"], exc := ["associated with an authorized repair"], quote := "Except in association with an authorized repair" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "d/5", some 15⟩, rules := [{ kind := .duty, who := "cylinder subject to (c)(5)", what := "be removed and examined per CGA C-23 before returning to service", cond := ["visible corrosion around neck or flange/sleeve"], refs := [⟨UsLaw.Cfr.T49.«s180.205», "c/5", some 9⟩], quote := "must be removed and examined in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "d/6", some 16⟩, rules := [{ kind := .duty, who := "cylinder", what := "be tested and inspected in accordance with section prior to use", cond := ["Associate Administrator determines cylinder may be unsafe"], quote := "Associate Administrator determines that the cylinder" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "e", some 17⟩, rules := [{ kind := .prohibition, who := "cylinder previously containing Class 8 liquid", what := "transport Class 2 material in commerce", exc := ["inspected, requalified, marked, and decontaminated"], refs := [⟨UsLaw.Cfr.T49.«s180.205», "e/1", some 18⟩, ⟨UsLaw.Cfr.T49.«s180.205», "e/2", some 19⟩, ⟨UsLaw.Cfr.T49.«s180.205», "e/3", some 20⟩, ⟨UsLaw.Cfr.T49.«s180.205», "e/4", some 21⟩], quote := "may not be used to transport" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "e/1", some 18⟩, rules := [{ kind := .duty, who := "cylinder", what := "be visually inspected internally and externally and inspection recorded", refs := [⟨UsLaw.Cfr.T49.«s180.205», "f", some 22⟩, ⟨UsLaw.Cfr.T49.«s180.215», "", none⟩], quote := "Visually inspected, internally and externally" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "e/2", some 19⟩, rules := [{ kind := .duty, who := "cylinder", what := "be requalified in accordance with section", refs := [⟨UsLaw.Cfr.T49.«s180.205», "e/1", some 18⟩], quote := "Requalified in accordance with this section" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "e/3", some 20⟩, rules := [{ kind := .duty, who := "cylinder", what := "be marked in accordance with § 180.213", refs := [⟨UsLaw.Cfr.T49.«s180.213», "", none⟩], quote := "Marked in accordance with § 180.213" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "e/4", some 21⟩, rules := [{ kind := .duty, who := "cylinder", what := "be decontaminated to remove all significant residue or impregnation", quote := "Decontaminated to remove all significant residue" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "f", some 22⟩, rules := [{ kind := .duty, who := "cylinder", what := "be given internal and external visual inspection each pressure test", exc := ["otherwise provided in subpart"], quote := "each time a cylinder is pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "f/1", some 23⟩, rules := [{ kind := .duty, who := "visual inspection", what := "be performed in accordance with specified CGA standards", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "visual inspection must be performed in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "f/2", some 24⟩, rules := [{ kind := .exemption, who := "cylinder or tube requalified by UE", what := "exempt from internal visual inspection", quote := "only an external visual inspection is required" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "f/3", some 25⟩, rules := [{ kind := .duty, who := "person performing visual inspection", what := "remove coating or attachments that inhibit inspection before inspecting", quote := "coating or attachments must be removed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "f/4", some 26⟩, rules := [{ kind := .duty, who := "cylinder subject to visual inspection", what := "be approved, rejected, or condemned according to CGA standard", quote := "Each cylinder subject to visual inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "f/5", some 27⟩, rules := [{ kind := .duty, who := "cylinder of aluminum alloy 6351-T6", what := "be inspected for sustained load cracking per appendix C every five years", quote := "must be inspected for sustained load" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "f/6", some 28⟩, rules := [{ kind := .prohibition, who := "person", what := "remove wall thickness via grinding, sanding, or other means", exc := ["associated with authorized repair"], quote := "removal of wall thickness via grinding" },
+        { kind := .permission, who := "person", what := "remove paint or loose material to prepare cylinder for inspection", quote := "Removal of paint or loose material" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "f/7", some 29⟩, rules := [{ kind := .permission, who := "person", what := "chase cylinder threads to clean them without metal removal", quote := "Chasing of cylinder threads to clean" },
+        { kind := .prohibition, who := "person", what := "re-tap cylinder threads", exc := ["by original manufacturer as provided in § 180.212"], refs := [⟨UsLaw.Cfr.T49.«s180.212», "", none⟩], quote := "Re-tapping of cylinder threads is not" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "g/1", some 31⟩, rules := [{ kind := .duty, who := "cylinder required to be retested", what := "be retested by means suitable for measuring expansion per CGA C-1", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "each cylinder required to be retested" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "g/2", some 32⟩, rules := [{ kind := .duty, who := "pressure indicating device and expansion indicating device", what := "meet resolution requirements of CGA C-1", quote := "pressure indicating device and expansion indicating" },
+        { kind := .permission, who := "tester", what := "use midpoint visual interpolation", quote := "Midpoint visual interpolation is allowed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "g/3", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "g/3/i", some 34⟩, rules := [{ kind := .duty, who := "retester", what := "confirm pressure-indicating device accuracy within ±1.0% of test pressure", when := "each day before retesting", amt := "±1.0%", quote := "The pressure-indicating device, as part of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "g/3/ii", some 35⟩, rules := [{ kind := .duty, who := "retester", what := "confirm expansion-indicating device meets accuracy requirements of CGA C-1", when := "each day before retesting", quote := "expansion-indicating device, as part of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "g/4", some 36⟩, rules := [{ kind := .duty, who := "test equipment", what := "be verified each day before retesting as required in CGA C-1", when := "each day before retesting", quote := "Test equipment must be verified each" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "g/4/i", some 37⟩, rules := [{ kind := .duty, who := "retester", what := "demonstrate calibration in conformance with paragraph (g) to inspector", when := "any day it retests cylinders", refs := [⟨UsLaw.Cfr.T49.«s180.205», "g/1", some 31⟩], quote := "retester must demonstrate calibration in conformance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "g/4/ii", some 38⟩, rules := [{ kind := .duty, who := "retester", what := "maintain calibrated cylinder certificates in conformance with § 180.215(b)(4)", refs := [⟨UsLaw.Cfr.T49.«s180.215», "b/4", some 11⟩], quote := "retester must maintain calibrated cylinder certificates" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "g/5", some 39⟩, rules := [{ kind := .permission, who := "tester", what := "perform system check at or below 90% test pressure prior to retest", amt := "90%", quote := "system check may be performed at" },
+        { kind := .permission, who := "tester", what := "repeat test per CGA C-1 section 5.7.1 upon malfunction or error", exc := ["cylinder required to be condemned under paragraph (j)"], refs := [⟨UsLaw.Cfr.T49.«s180.205», "i", some 46⟩], quote := "test may be repeated in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "h", some 40⟩, rules := [{ kind := .duty, who := "requalification using UE", what := "be performed in accordance with CGA C-20", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Requalification of cylinders and tubes using" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "h/i", some 41⟩, rules := [{ kind := .duty, who := "cylinder", what := "be rejected when meeting visual rejection condition", refs := [⟨UsLaw.Cfr.T49.«s180.205», "f", some 22⟩], quote := "cylinder must be rejected when" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "h/i/1", some 42⟩, rules := [{ kind := .prohibition, who := "rejected cylinder", what := "be marked as meeting requirements of section", exc := ["provided in (i)(3) and (4)"], refs := [⟨UsLaw.Cfr.T49.«s180.205», "h/i/3", some 44⟩, ⟨UsLaw.Cfr.T49.«s180.205», "h/i/4", some 45⟩], quote := "cylinder that is rejected may not" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "h/i/2", some 43⟩, rules := [{ kind := .duty, who := "requalifier", what := "notify cylinder owner in writing that cylinder has been rejected", quote := "requalifier must notify the cylinder owner" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "h/i/3", some 44⟩, rules := [{ kind := .prohibition, who := "cylinder", what := "be filled and offered in commerce where specification packaging required", exc := ["repaired or rebuilt per § 180.211"], refs := [⟨UsLaw.Cfr.T49.«s180.211», "", none⟩], quote := "it may not be filled with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "h/i/4", some 45⟩, rules := [{ kind := .permission, who := "rejected cylinder with service pressure < 900 psig", what := "be requalified and marked if repaired/rebuilt and inspected/tested", amt := "900 psig", refs := [⟨UsLaw.Cfr.T49.«s180.205», "i", some 46⟩, ⟨UsLaw.Cfr.T49.«s180.205», "i", some 46⟩, ⟨UsLaw.Cfr.T49.«s180.211», "", none⟩], quote := "rejected cylinder with a service pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "i", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/1/i", some 49⟩, rules := [{ kind := .duty, who := "cylinder", what := "be condemned when meeting visual condemnation condition", refs := [⟨UsLaw.Cfr.T49.«s180.205», "f", some 22⟩], quote := "cylinder meets a condition for condemnation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/1/ii", some 50⟩, rules := [{ kind := .duty, who := "cylinder", what := "be condemned when cylinder leaks through its wall", quote := "The cylinder leaks through its wall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/1/iii", some 51⟩, rules := [{ kind := .duty, who := "cylinder", what := "be condemned when evidence of cracking appreciably weakens cylinder", quote := "Evidence of cracking exists to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/1/iv", some 52⟩, rules := [{ kind := .duty, who := "DOT specification cylinder", what := "be condemned when permanent expansion exceeds 10 percent of total expansion", exc := ["DOT 4E aluminum or special permit cylinder"], amt := "10%", quote := "permanent expansion exceeds 10 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/1/v", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/1/v/A", some 54⟩, rules := [{ kind := .duty, who := "DOT 3HT cylinder", what := "be condemned when elastic expansion exceeds marked REE value", quote := "elastic expansion exceeding the marked rejection" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/1/v/B", some 55⟩, rules := [{ kind := .duty, who := "DOT 3HT cylinder", what := "be condemned when cylinder shows evidence of denting or bulging", quote := "cylinder shows evidence of denting or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/1/v/C", some 56⟩, rules := [{ kind := .duty, who := "DOT 3HT cylinder", what := "be condemned when test date exceeds 24 years or 4380 pressurizations", amt := "24 years, 4380 pressurizations", quote := "original test date older than twenty-four" },
+        { kind := .duty, who := "cylinder owner or agent", what := "maintain accurate record of rechargings", cond := ["cylinder refilled > once every other day on average"], quote := "accurate record of the number of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/1/vi", some 57⟩, rules := [{ kind := .duty, who := "DOT 4E aluminum cylinder", what := "be condemned when permanent expansion exceeds 12 percent of total expansion", amt := "12%", quote := "permanent expansion exceeds 12 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/1/vii", some 58⟩, rules := [{ kind := .duty, who := "DOT special permit cylinder", what := "be condemned when permanent expansion exceeds special permit limit or criteria", quote := "permanent expansion exceeds the limit in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/1/viii", some 59⟩, rules := [{ kind := .duty, who := "aluminum or aluminum-lined composite cylinder", what := "be condemned when known to have been or shows overheating", quote := "shows evidence of having been overheated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/1/ix", some 60⟩, rules := [{ kind := .duty, who := "cylinder", what := "be condemned when known to have been or shows over-pressurization", quote := "shows evidence of having been over-pressurized" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/1/x", some 61⟩, rules := [{ kind := .duty, who := "cylinder with specified service life", what := "be condemned when authorized service life has expired", quote := "its authorized service life has expired" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/1/xi", some 62⟩, rules := [{ kind := .duty, who := "cylinder", what := "be condemned when stamped on sidewall", exc := ["as provided in part 178"], quote := "stamped on the sidewall, except as" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/2/i/A", some 65⟩, rules := [{ kind := .duty, who := "requalifier", what := "communicate condemnation by stamping Xs or CONDEMNED with steel stamp", quote := "Stamp a series of Xs over" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/2/i/B", some 66⟩, rules := [{ kind := .duty, who := "requalifier", what := "communicate condemnation by affixing CONDEMNED label overcoated with epoxy", scope := "composite cylinders", quote := "securely affix to the cylinder a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.205», "j/2/i/C", some 67⟩, rules := [{ kind := .permission, who := "requalifier", what := "render cylinder incapable of holding pressure at direction of owner", quote := "render the cylinder incapable of holding" },
+        { kind := .duty, who := "requalifier", what := "stamp CONDEMNED and affix UN REJECTED label if containing hazardous materials", cond := ["condemned cylinder contains hazardous materials"], quote := "requalifier must stamp the cylinder “CONDEMNED”" },
+        { kind := .permission, who := "requalifier", what := "transport condemned cylinder by private motor carriage to safe facility", cond := ["condemned cylinder contains hazardous materials"], quote := "requalifier may only transport the condemned" },
+        { kind := .duty, who := "requalifier", what := "notify cylinder owner in writing that cylinder is condemned", quote := "Notify the cylinder owner, in writing" },
+        { kind := .prohibition, who := "person", what := "remove, obliterate, or alter required condemnation communication", quote := "No person may remove, obliterate, or" },
+        { kind := .permission, who := "person", what := "use training materials to train persons requalifying cylinders", quote := "Training materials may be used for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 65, some 66, some 67] }
 
-noncomputable def c_s179_200_14 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.200-14»,
+noncomputable def c_s180_207 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.207»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-14», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "provide expansion capacity in tank for DOT-111A cars", scope := "Class DOT-111A cars", quote := "This capacity shall be provided in the" },
-        { kind := .duty, who := "tank car builder", what := "provide expansion capacity in dome for DOT-103 and 104 cars", scope := "Class DOT-103 and 104 cars", quote := "or in a dome for Class DOT-103" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-14», "b", some 1⟩, rules := [{ kind := .definition, who := "expansion capacity", what := "total capacity of tank and dome combined", scope := "tank cars having an expansion dome", quote := "expansion capacity is the total capacity" },
-        { kind := .procedure, who := "tank car builder", what := "measure dome capacity inside shell to inside top or vent pipe bottom", exc := ["pressure relief device applied to dome side"], scope := "tank cars having an expansion dome", quote := "capacity of the dome shall be measured" },
-        { kind := .procedure, who := "tank car builder", what := "measure dome capacity from top of pressure relief device opening", cond := ["pressure relief device applied to dome side"], scope := "tank cars having an expansion dome", quote := "effective capacity of the dome shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-14», "c", some 2⟩, rules := [{ kind := .duty, who := "tank car builder", what := "make tank shell opening within dome at least 29 inches in diameter", amt := "29 inches", quote := "opening in the tank shell within the" },
-        { kind := .duty, who := "tank car builder", what := "reinforce tank shell opening exceeding 30 inches diameter in approved manner", cond := ["opening exceeds 30 inches diameter"], amt := "30 inches", quote := "opening shall be reinforced in an approved" },
-        { kind := .permission, who := "tank car builder", what := "reinforce opening using flued-type or AAR appendix E reinforcing", cond := ["opening exceeds 30 inches diameter"], quote := "additional reinforcement may be accomplished by the" },
-        { kind := .duty, who := "tank car builder", what := "provide dome pocket drain holes with nipples projecting at least 1 inch", cond := ["opening is less than dome diameter", "dome pocket not closed off"], amt := "1 inch", quote := "dome pocket drain holes shall be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-14», "d", some 3⟩, rules := [{ kind := .duty, who := "tank car builder", what := "make dome head of approved contour designed for concave side pressure", quote := "dome head shall be of approved contour" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-14», "e", some 4⟩, rules := [{ kind := .duty, who := "tank car builder", what := "calculate dome shell thickness by formula in § 179.200-6(a)", scope := "aluminum alloy domes", refs := [⟨UsLaw.Cfr.T49.«s179.200-6», "a", some 0⟩], quote := "dome shell thickness shall be calculated" },
-        { kind := .permission, who := "tank car builder", what := "use ellipsoid of revolution dome head per specified axis and formula", scope := "aluminum alloy domes", refs := [⟨UsLaw.Cfr.T49.«s179.200-6», "a", some 0⟩], quote := "dome head may be an ellipsoid of" },
-        { kind := .duty, who := "tank car builder", what := "dish dome head to radius not exceeding 96 inches", cond := ["dome head is dished"], amt := "96 inches", scope := "aluminum alloy domes", quote := "must be dished to a radius not" },
-        { kind := .duty, who := "tank car builder", what := "calculate dished dome head thickness by formula in § 179.200-6(c)", cond := ["dome head is dished"], scope := "aluminum alloy domes", refs := [⟨UsLaw.Cfr.T49.«s179.200-6», "c", some 2⟩], quote := "Thickness of dished dome head must be" },
-        { kind := .duty, who := "tank car builder", what := "reinforce tank shell with adequate plate or seamless butt-welded saddle plate", scope := "aluminum alloy domes", quote := "Tank shell shall be reinforced by the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "a/1", some 1⟩, rules := [{ kind := .duty, who := "UN pressure receptacle", what := "conform to requirements in § 180.205(a), (b), and (d)", refs := [⟨UsLaw.Cfr.T49.«s180.205», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s180.205», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s180.205», "d", some 10⟩], quote := "Each UN pressure receptacle used for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "pressure receptacle due for requalification", what := "be filled and offered in commerce unless requalified and marked", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "No pressure receptacle due for requalification" },
+        { kind := .permission, who := "pressure receptacle", what := "be requalified at any time during or before due date", quote := "pressure receptacle may be requalified at" },
+        { kind := .permission, who := "pressure receptacle", what := "remain in service until emptied if filled before requalification due", quote := "pressure receptacle filled before the requalification" },
+        { kind := .permission, who := "domestic requalifier", what := "requalify CAN marked UN cylinder in US per Transport Canada Regulations", refs := [⟨UsLaw.Cfr.T49.«s178.69», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.70», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.71», "", none⟩], quote := "CAN marked UN cylinder may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "pressure receptacle with specified service life", what := "be requalified after authorized service life has expired", quote := "may not be requalified after" },
+        { kind := .prohibition, who := "pressure receptacle with specified service life", what := "be refilled and offered after authorized service life has expired", exc := ["written approval obtained from Associate Administrator"], quote := "may not be refilled and offered" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "b/1", some 5⟩, rules := [{ kind := .duty, who := "pressure receptacle successfully requalified", what := "be marked in accordance with § 180.213", refs := [⟨UsLaw.Cfr.T49.«s180.213», "", none⟩], quote := "Each pressure receptacle that is successfully" },
+        { kind := .duty, who := "requalifier", what := "record requalification results in accordance with § 180.215", refs := [⟨UsLaw.Cfr.T49.«s180.215», "", none⟩], quote := "requalification results must be recorded in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "b/2", some 6⟩, rules := [{ kind := .duty, who := "pressure receptacle failing requalification", what := "be rejected or condemned in accordance with applicable ISO standard", quote := "Each pressure receptacle that fails requalification" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "c", some 7⟩, rules := [{ kind := .duty, who := "UN pressure receptacle due for requalification", what := "be requalified before being filled at interval specified in Table 1", quote := "Each UN pressure receptacle that becomes" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "d", some 8⟩, rules := [{ kind := .duty, who := "UN pressure receptacle", what := "be requalified in conformance with applicable standards", refs := [⟨UsLaw.Cfr.T49.«s180.205», "g", some 30⟩], quote := "Each UN pressure receptacle must be" },
+        { kind := .duty, who := "tester", what := "perform water jacket volumetric expansion test or hydraulic proof pressure test", when := "pressure test performed on UN pressure receptacle", quote := "test must be a water jacket" },
+        { kind := .power, who := "Associate Administrator", what := "approve alternative methods or requalification procedures in writing", quote := "Alternative methods (e.g., acoustic emission) or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "d/1/i", some 10⟩, rules := [{ kind := .duty, who := "seamless steel UN pressure receptacle", what := "be requalified in accordance with ISO 6406:2005(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Each seamless steel UN pressure receptacle" },
+        { kind := .duty, who := "UN cylinder with tensile strength >= 950 MPa", what := "be requalified by ultrasonic examination per ISO 6406:2005(E)", amt := ">= 950 MPa", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "tensile strength greater than or equal" },
+        { kind := .permission, who := "tester", what := "replace internal inspection and hydraulic test with ISO 16148:2016(E) procedure", scope := "seamless steel cylinders and tubes", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "hydraulic pressure test may be replaced" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "d/1/ii", some 11⟩, rules := [{ kind := .duty, who := "seamless steel UN pressure receptacle", what := "be inspected at requalification in accordance with CGA C-23", cond := ["12 feet or longer", "diameter >= 18 inches", "neck mounted"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "inspected at the time of requalification" },
+        { kind := .duty, who := "seamless steel UN pressure receptacle", what := "be removed and examined per Section 6 CGA C-23", cond := ["shows visible corrosion around neck or under flange/sleeve"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "must be removed and examined in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "d/2", some 12⟩, rules := [{ kind := .duty, who := "seamless aluminum UN pressure receptacle", what := "be requalified in accordance with ISO 10461", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Each seamless aluminum UN pressure receptacle" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "d/3", some 13⟩, rules := [{ kind := .duty, who := "dissolved acetylene cylinder", what := "be requalified in accordance with ISO 10462:2013(E)/Amd 1:2019", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Each dissolved acetylene cylinder must be" },
+        { kind := .permission, who := "cylinder", what := "continue to be used until next requalification", cond := ["requalified in accordance with ISO 10462:2013(E) until December 31, 2018"], when := "until December 31, 2018", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "requalified in accordance with ISO 10462:2013(E) until" },
+        { kind := .duty, who := "porous mass and shell", what := "be requalified no sooner than 3 years 6 months from manufacture", amt := "3 years, 6 months", quote := "porous mass and the shell must" },
+        { kind := .duty, who := "porous mass and shell", what := "undergo subsequent requalifications at least once every 10 years", amt := "10 years", quote := "subsequent requalifications of the porous mass" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "d/4", some 14⟩, rules := [{ kind := .duty, who := "composite UN cylinder", what := "be inspected and tested in accordance with ISO 11623:2015(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Each composite cylinder must be inspected" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "d/5", some 15⟩, rules := [{ kind := .duty, who := "UN cylinder for adsorbed gases", what := "be inspected and tested per § 173.302c and ISO 11513:2019(E)", refs := [⟨UsLaw.Cfr.T49.«s173.302c», "", none⟩, ⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Each UN cylinder for adsorbed gases" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "d/6", some 16⟩, rules := [{ kind := .duty, who := "cylinder valves", what := "undergo inspection and maintenance in accordance with ISO 22434:2006", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Inspection and maintenance of cylinder valves" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "d/7", some 17⟩, rules := [{ kind := .duty, who := "UN cylinder bundles containing compressed, liquefied, dissolved gas", what := "be inspected and tested in accordance with ISO 20475:2018(E)", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "UN cylinder bundles containing compressed, liquefied" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.207», "d/8", some 18⟩, rules := [{ kind := .duty, who := "UN pressure drums", what := "be inspected and tested in accordance with ISO 23088:2020", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "UN pressure drums must be inspected" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
-noncomputable def c_s179_200_15 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.200-15»,
+noncomputable def c_s180_209 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.209»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-15», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "use approved type manway covers", quote := "Manway covers must be of approved type" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-15», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car builder", what := "design manway covers to provide secure closure", quote := "Manway covers shall be designed to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-15», "c", some 2⟩, rules := [{ kind := .duty, who := "tank car builder", what := "make manway covers of approved cast, forged, or fabricated metals", quote := "Manway covers must be of approved cast" },
-        { kind := .duty, who := "tank car builder", what := "ensure malleable iron complies with ASTM A 47 Grade 35018", cond := ["malleable iron used"], quote := "Malleable iron, if used, must comply" },
-        { kind := .prohibition, who := "tank car builder", what := "use cast iron manway covers", quote := "Cast iron manway covers must not be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-15», "d", some 3⟩, rules := [{ kind := .duty, who := "tank car builder", what := "make joints between covers and seats tight using suitable gaskets", quote := "All joints between manway covers and their" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-15», "e", some 4⟩, rules := [{ kind := .other, who := "person", what := "see § 179.201-1 for other manway cover requirements", refs := [⟨UsLaw.Cfr.T49.«s179.201-1», "", none⟩], quote := "other manway cover requirements see § 179.201-1" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or requalifier", what := "requalify and mark cylinder in conformance with this subpart", refs := [⟨UsLaw.Cfr.T49.«s180.215», "", none⟩], quote := "must be requalified and marked in conformance" },
+        { kind := .duty, who := "owner or requalifier", what := "maintain requalification records in accordance with § 180.215", refs := [⟨UsLaw.Cfr.T49.«s180.215», "", none⟩], quote := "Requalification records must be maintained in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/1", some 2⟩, rules := [{ kind := .permission, who := "owner or requalifier", what := "requalify cylinder every 10 years instead of five", cond := ["cylinder conforms to all conditions in (b)(1)"], refs := [⟨UsLaw.Cfr.T49.«s180.209», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T49.«s180.209», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T49.«s180.209», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T49.«s180.209», "b/1/v", some 7⟩, ⟨UsLaw.Cfr.T49.«s180.209», "b/1/vi", some 8⟩], quote := "may be requalified every ten years" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/1/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/1/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/2", some 9⟩, rules := [{ kind := .permission, who := "owner or requalifier", what := "requalify cylinder by hydrostatic testing or UE every 10 years", cond := ["cylinder conforms to all conditions in (b)(2)"], refs := [⟨UsLaw.Cfr.T49.«s180.205», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.209», "b/2/i", some 10⟩, ⟨UsLaw.Cfr.T49.«s180.209», "b/2/ii", some 11⟩, ⟨UsLaw.Cfr.T49.«s180.209», "b/2/iii", some 12⟩, ⟨UsLaw.Cfr.T49.«s180.209», "b/2/iv", some 13⟩, ⟨UsLaw.Cfr.T49.«s180.209», "b/2/v", some 14⟩, ⟨UsLaw.Cfr.T49.«s180.209», "b/2/vi", some 15⟩, ⟨UsLaw.Cfr.T49.«s180.209», "b/2/vii", some 16⟩], quote := "may be requalified by either hydrostatic testing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/2/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/2/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/2/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/2/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/2/v", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/2/vi", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/2/vii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/3", some 17⟩, rules := [{ kind := .permission, who := "owner or requalifier", what := "requalify cylinder every 10 years instead of five", cond := ["first requalified and examined per cited provisions"], refs := [⟨UsLaw.Cfr.T49.«s180.209», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T49.«s180.209», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s173.302a», "b/2", some 9⟩, ⟨UsLaw.Cfr.T49.«s173.302a», "b/3", some 10⟩, ⟨UsLaw.Cfr.T49.«s173.302a», "b/4", some 16⟩], quote := "may be requalified every 10 years" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "b/4", some 18⟩, rules := [{ kind := .duty, who := "owner or requalifier", what := "obliterate star following most recent test date", exc := ["specified in paragraph (b)(3) of this section"], refs := [⟨UsLaw.Cfr.T49.«s180.209», "b/3", some 17⟩, ⟨UsLaw.Cfr.T49.«s180.209», "b/1/ii", some 4⟩], quote := "star following the most recent test date" },
+        { kind := .duty, who := "owner or requalifier", what := "requalify cylinder five years from test date or before filling", exc := ["specified in paragraph (b)(3) of this section"], refs := [⟨UsLaw.Cfr.T49.«s180.209», "b/3", some 17⟩], quote := "must be requalified five years from the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "c", some 19⟩, rules := [{ kind := .duty, who := "person offering cylinder", what := "requalify cylinder before refilling and offering for transportation", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "must be requalified before being refilled" },
+        { kind := .duty, who := "person testing cylinder", what := "record actual tare weight on test report and mark cylinder", quote := "actual tare weight must be recorded as" },
+        { kind := .duty, who := "person testing cylinder", what := "strike-line through previous tare weight without obliterating", quote := "previous tare weight must be strike-lined through" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "d", some 20⟩, rules := [{ kind := .duty, who := "person requalifying cylinder", what := "give complete external visual inspection when periodic requalification becomes due", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "must be given a complete external visual" },
+        { kind := .permission, who := "person requalifying cylinder", what := "proof pressure test cylinder", quote := "cylinder may be proof pressure tested" },
+        { kind := .duty, who := "person requalifying cylinder", what := "mark cylinder in accordance with § 180.213", refs := [⟨UsLaw.Cfr.T49.«s180.205», "j/1/ii", some 50⟩, ⟨UsLaw.Cfr.T49.«s180.205», "j/1/iii", some 51⟩, ⟨UsLaw.Cfr.T49.«s180.213», "", none⟩], quote := "cylinder must be marked in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "e", some 21⟩, rules := [{ kind := .permission, who := "person requalifying cylinder", what := "requalify cylinder by volumetric expansion testing every 12 years", quote := "may be requalified by volumetric expansion testing" },
+        { kind := .permission, who := "person requalifying cylinder", what := "subject cylinder to proof pressure test at least twice service pressure", quote := "cylinder may be subjected to a proof" },
+        { kind := .duty, who := "person testing cylinder", what := "examine under test pressure and remove from service if defective", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "carefully examined under test pressure and removed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "f", some 22⟩, rules := [{ kind := .permission, who := "person testing cylinder", what := "test cylinder every 10 years instead of five", cond := ["visual examination conducted every five years"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "may be tested every 10 years instead" },
+        { kind := .duty, who := "person filling cylinder", what := "examine cylinder at each filling and reject if weakness indicated", quote := "must be examined at each filling, and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "g", some 23⟩, rules := [{ kind := .permission, who := "person requalifying cylinder", what := "give complete external visual inspection instead of periodic hydrostatic test", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "may, instead of a periodic hydrostatic test" },
+        { kind := .duty, who := "person inspecting cylinder", what := "inspect at five-year intervals after first visual inspection", quote := "subsequent inspections are required at five-year intervals" },
+        { kind := .duty, who := "person inspecting cylinder", what := "hold current RIN and record and maintain results per § 180.215", refs := [⟨UsLaw.Cfr.T49.«s180.215», "", none⟩], quote := "Inspections must be made only by persons" },
+        { kind := .duty, who := "person inspecting cylinder", what := "mark passing cylinder in conformance with § 180.213", refs := [⟨UsLaw.Cfr.T49.«s180.213», "", none⟩], quote := "must be marked in conformance with § 180.213" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "h", some 24⟩, rules := [{ kind := .permission, who := "person requalifying cylinder", what := "requalify cylinder every 10 years instead of five", quote := "may be requalified every 10 years instead" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "i/1", some 26⟩, rules := [{ kind := .duty, who := "cylinder owner", what := "have cylinder shell and porous filler requalified per CGA C-13", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Each owner of a DOT-8 series cylinder" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "i/2", some 27⟩, rules := [{ kind := .duty, who := "person requalifying cylinder", what := "hold current RIN", exc := ["requalified and marked per CGA C-13 before October 1, 1994"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "must be requalified by a person who" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "i/3", some 28⟩, rules := [{ kind := .duty, who := "person replacing valve", what := "use valve of same weight or adjust tare weight differential", quote := "cylinder valve of the same weight must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "i/4", some 29⟩, rules := [{ kind := .duty, who := "person inspecting or requalifying", what := "record results as specified in § 180.215", refs := [⟨UsLaw.Cfr.T49.«s180.215», "", none⟩], quote := "must record the results as specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "i/5", some 30⟩, rules := [{ kind := .duty, who := "person inspecting or requalifying", what := "mark cylinder as specified in § 180.213", refs := [⟨UsLaw.Cfr.T49.«s180.213», "", none⟩], quote := "must mark the cylinder as specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "j", some 31⟩, rules := [{ kind := .permission, who := "person requalifying cylinder", what := "requalify cylinder in conformance with paragraph (j)", refs := [⟨UsLaw.Cfr.T49.«s173.309», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Only a DOT-specification cylinder used as a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "j/1", some 32⟩, rules := [{ kind := .permission, who := "person testing cylinder", what := "test fire extinguisher cylinder under paragraph (j)(1)", refs := [⟨UsLaw.Cfr.T49.«s180.209», "j/1/i", some 33⟩, ⟨UsLaw.Cfr.T49.«s180.209», "j/1/ii", some 37⟩], quote := "used as a fire extinguisher may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "j/1/i", some 33⟩, rules := [{ kind := .duty, who := "person requalifying cylinder", what := "requalify by 12 years after original test date and every 12 thereafter", amt := "<= 5.44 kg water capacity", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "requalification must be performed by the end" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "j/1/i/A", some 34⟩, rules := [{ kind := .duty, who := "person testing cylinder", what := "test cylinder to minimum of 2 times service pressure", quote := "Each cylinder must be tested to a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "j/1/i/B", some 35⟩, rules := [{ kind := .prohibition, who := "person testing cylinder", what := "exceed 10 percent permanent volumetric expansion at test pressure", quote := "permanent volumetric expansion may not exceed 10" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "j/1/i/C", some 36⟩, rules := [{ kind := .duty, who := "person testing cylinder", what := "examine under test pressure and remove from service if defective", quote := "examined under test pressure and removed from" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "j/1/ii", some 37⟩, rules := [{ kind := .duty, who := "person requalifying cylinder", what := "requalify under schedule specified for test method", amt := "> 5.44 kg water capacity", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "requalification must be performed by the end of 12 years" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "j/1/ii/A", some 38⟩, rules := [{ kind := .duty, who := "person testing cylinder", what := "test cylinder to minimum of 2 times service pressure", quote := "Each cylinder must be tested to a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "j/1/ii/B", some 39⟩, rules := [{ kind := .prohibition, who := "person testing cylinder", what := "exceed 10 percent permanent volumetric expansion at test pressure", quote := "permanent volumetric expansion may not exceed 10" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "j/1/ii/C", some 40⟩, rules := [{ kind := .duty, who := "person testing cylinder", what := "examine under test pressure and remove from service if defective", quote := "examined under test pressure and removed from" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "j/2", some 41⟩, rules := [{ kind := .duty, who := "person requalifying cylinder", what := "requalify cylinder by water-jacket or direct expansion method", refs := [⟨UsLaw.Cfr.T49.«s180.209», "j/2/i", some 42⟩, ⟨UsLaw.Cfr.T49.«s180.209», "j/2/ii", some 43⟩, ⟨UsLaw.Cfr.T49.«s180.209», "j/2/iii", some 44⟩], quote := "DOT 3A, 3AA, or 3AL cylinder" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "j/2/i", some 42⟩, rules := [{ kind := .duty, who := "person requalifying cylinder", what := "requalify 12 years after original test date and every 12 thereafter", quote := "requalification must be performed 12 years" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "j/2/ii", some 43⟩, rules := [{ kind := .duty, who := "person testing cylinder", what := "test cylinder to minimum of 5/3 times service pressure", quote := "tested to a minimum of 5/3" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "j/2/iii", some 44⟩, rules := [{ kind := .prohibition, who := "person testing cylinder", what := "exceed 10 percent permanent volumetric expansion at test pressure", quote := "permanent volumetric expansion may not exceed 10" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "k", some 45⟩, rules := [{ kind := .duty, who := "person requalifying cylinder", what := "requalify cylinder marked DOT-3HT in accordance with CGA C-8", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "cylinder marked DOT-3HT must be requalified" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "l", some 46⟩, rules := [{ kind := .permission, who := "person filling cylinder", what := "fill foreign cylinder and ship solely for export", cond := ["meets requirements of paragraphs (l)(1) and (l)(2)"], refs := [⟨UsLaw.Cfr.T49.«s171.12», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s171.23», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s180.209», "l/1", some 47⟩, ⟨UsLaw.Cfr.T49.«s180.209», "l/2", some 48⟩], quote := "may be filled with compressed gas in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "l/1", some 47⟩, rules := [{ kind := .duty, who := "person filling cylinder", what := "ensure foreign cylinder inspected, tested, and marked or authorized", quote := "inspected, tested and marked in conformance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "l/2", some 48⟩, rules := [{ kind := .duty, who := "person offering cylinder", what := "offer foreign cylinder in conformance with § 171.12(a)(4) or § 171.23(a)(5)", refs := [⟨UsLaw.Cfr.T49.«s171.12», "a/4", some 9⟩, ⟨UsLaw.Cfr.T49.«s171.23», "a/5", some 15⟩], quote := "offered for transportation in conformance with the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.209», "m", some 49⟩, rules := [{ kind := .duty, who := "person requalifying cylinder", what := "requalify and inspect cylinder for sustained load cracking per table", refs := [⟨UsLaw.Cfr.T49.«s180.205», "", none⟩], quote := "each cylinder manufactured of aluminum alloy 6351-T6" },
+        { kind := .duty, who := "person inspecting cylinder", what := "condemn cylinder with sustained load cracking expanded into neck threads", refs := [⟨UsLaw.Cfr.T49.«s180.205», "j", some 47⟩], quote := "Each cylinder with sustained load cracking that" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49] }
 
-noncomputable def c_s179_200_16 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.200-16»,
+noncomputable def c_s180_211 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.211»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-16», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "ensure installed devices are approved, prevent interchange, and tightly closed", cond := ["installed"], quote := "devices shall be of an approved design" },
-        { kind := .duty, who := "tank car builder", what := "securely anchor unloading pipes within tank", cond := ["unloading pipes installed"], quote := "Unloading pipes shall be securely anchored within" },
-        { kind := .permission, who := "tank car builder", what := "equip each tank or compartment with one separate air connection", quote := "Each tank or compartment may be equipped" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-16», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car builder", what := "provide approved devices, valves, and protective housing", cond := ["commodity characteristics require loading and unloading valves"], exc := ["plug or ball valves with handles removed used"], quote := "valves, shall be of an approved design" },
-        { kind := .duty, who := "tank car builder", what := "provide means for closing pipe connections of valves", cond := ["commodity characteristics require loading and unloading valves"], quote := "Provision shall be made for closing pipe" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-16», "c", some 2⟩, rules := [{ kind := .permission, who := "tank car builder", what := "equip tank with vacuum relief valve of approved design", quote := "tank may be equipped with a vacuum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-16», "d", some 3⟩, rules := [{ kind := .duty, who := "tank car builder", what := "provide outage scale visible through manway opening", cond := ["using visual gauging device with hinged manway cover"], exc := ["other approved devices used"], quote := "outage scale visible through the manway opening" },
-        { kind := .permission, who := "tank car builder", what := "provide telltale pipe capable of determining outage", cond := ["loading devices permit loading with cover closed"], exc := ["other approved devices used"], quote := "telltale pipe may be provided" },
-        { kind := .duty, who := "tank car builder", what := "equip telltale pipe with at least 1/4-inch NPT external control valve", cond := ["telltale pipe provided"], amt := "0.25 inch", quote := "Pipe shall be equipped with 1/4" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-16», "e", some 4⟩, rules := [{ kind := .permission, who := "tank car builder", what := "equip tank bottom with welded or pressed sump or siphon bowl", quote := "Bottom of tank shell may be equipped" },
-        { kind := .duty, who := "tank car builder", what := "make sumps or siphon bowls of weldable cast, forged, or fabricated metal", cond := ["sump or siphon bowl applied"], quote := "must be made of cast, forged, or" },
-        { kind := .duty, who := "tank car builder", what := "ensure pressed section wall thickness is at least shell thickness", cond := ["sump or siphon bowl pressed in tank bottom"], quote := "wall thickness of the pressed section must" },
-        { kind := .exemption, who := "tank car builder", what := "section attached to sump or bowl exempt from out-of-roundness requirement", refs := [⟨UsLaw.Cfr.T49.«s179.200-16», "e", some 4⟩], quote := "need not comply with the out-of-roundness" },
-        { kind := .duty, who := "tank car builder", what := "reinforce non-cylindrical sump or bowl to withstand internal pressure stresses", cond := ["sump or siphon bowl applied"], refs := [⟨UsLaw.Cfr.T49.«s179.200-6», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s179.200-6», "d", some 3⟩], quote := "walls of such thickness and be so" },
-        { kind := .duty, who := "tank car builder", what := "maintain wall thickness not less than specified in § 179.201-1", cond := ["sump or siphon bowl applied"], refs := [⟨UsLaw.Cfr.T49.«s179.201-1», "", none⟩], quote := "In no case shall the wall thickness" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-16», "f", some 5⟩, rules := [{ kind := .duty, who := "tank car builder", what := "apply shutoff valves directly to pads or nozzles in protective housing", cond := ["installed with exposed piping to removed location"], quote := "shutoff valves must be applied directly" },
-        { kind := .duty, who := "tank car builder", what := "include breakage grooves and suitable bracing in piping", cond := ["installed with exposed piping to removed location"], quote := "piping must include breakage grooves, and" },
-        { kind := .duty, who := "tank car builder", what := "apply relief valves to liquid lines", cond := ["installed with exposed piping to removed location"], quote := "Relief valves must be applied to liquid" },
-        { kind := .duty, who := "tank car builder", what := "provide means to ensure valve closure while in transit", cond := ["installed with exposed piping to removed location"], quote := "Provision must be made to insure closure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-16», "g", some 6⟩, rules := [{ kind := .duty, who := "tank car builder", what := "fabricate protective housing of approved material at least 0.119 inch thick", cond := ["protective housing required"], amt := "0.119 inch", quote := "cover and sidewalls not less than 0.119" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "a", some 0⟩, rules := [{ kind := .duty, who := "person performing repair or rebuilding", what := "hold approval under § 107.805 or be registered Canadian facility", refs := [⟨UsLaw.Cfr.T49.«s107.805», "", none⟩, ⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "must be performed by a person holding" },
+        { kind := .effect, who := "person performing rebuild function", what := "deemed manufacturer subject to § 178.2(a)(2) and part 178 subpart C", refs := [⟨UsLaw.Cfr.T49.«s178.2», "a/2", some 4⟩], quote := "considered a manufacturer subject to the requirements" },
+        { kind := .duty, who := "person performing repair, rebuild, or reheat treatment", what := "record test results as specified in § 180.215", refs := [⟨UsLaw.Cfr.T49.«s180.215», "", none⟩], quote := "must record the test results as specified" },
+        { kind := .duty, who := "person successfully repairing or rebuilding cylinder", what := "mark cylinder in accordance with § 180.213", refs := [⟨UsLaw.Cfr.T49.«s180.213», "", none⟩], quote := "must be marked in accordance with § 180.213" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "b/1", some 2⟩, rules := [{ kind := .duty, who := "person repairing cylinder", what := "perform repair and inspection under cylinder specification", quote := "repair and the inspection of the work" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person performing repair", what := "use procedure, equipment, and filler authorized under § 107.805", refs := [⟨UsLaw.Cfr.T49.«s107.805», "", none⟩], quote := "must use the procedure, equipment, and filler" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "b/3", some 4⟩, rules := [{ kind := .duty, who := "person welding or brazing", what := "perform on area free from contaminants", quote := "must be performed on an area free" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "b/4", some 5⟩, rules := [{ kind := .duty, who := "person re-welding", what := "completely remove weld defect before re-welding", quote := "must be completely removed before re-welding" },
+        { kind := .prohibition, who := "person removing weld defect", what := "use puddling", exc := ["using tungsten inert gas shielded arc process"], quote := "Puddling may be used to remove" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "b/5", some 6⟩, rules := [{ kind := .duty, who := "person replacing non-pressure attachment", what := "visually inspect cylinder under § 180.205(f) after removal and before replacement", refs := [⟨UsLaw.Cfr.T49.«s180.205», "f", some 22⟩], quote := "must be given a visual inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "b/6", some 7⟩, rules := [{ kind := .exemption, who := "person replacing non-pressure attachments", what := "reheat treatment of DOT 4B, 4BA, 4BW cylinder", cond := ["total weld material ≤ 20.3 cm", "individual welds ≥ 7.6 cm apart"], amt := "20.3 cm, 7.6 cm", quote := "is not required when the total weld" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "b/7", some 8⟩, rules := [{ kind := .duty, who := "person repairing DOT 4B, 4BA or 4BW cylinder", what := "leak test weld area at service pressure", quote := "weld area must be leak tested at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "b/8", some 9⟩, rules := [{ kind := .duty, who := "person repairing weld defect", what := "ensure repair of weld defect is crack-free", quote := "must be free of cracks" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "b/9", some 10⟩, rules := [{ kind := .duty, who := "person replacing non-pressure attachment", what := "transfer all original specification markings to replaced attachment", cond := ["non-pressure attachment had original cylinder specification markings"], quote := "all markings must be transferred to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "b/10", some 11⟩, rules := [{ kind := .prohibition, who := "person repairing cylinder", what := "repair walls, heads, or bottoms with base metal defects or leaks", quote := "with defects or leaks in base metal may not be repaired" },
+        { kind := .permission, who := "person repairing cylinder", what := "replace defective walls, heads, or bottoms under paragraph (d)", refs := [⟨UsLaw.Cfr.T49.«s180.211», "d", some 22⟩], quote := "but may be replaced as provided for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "c/1", some 13⟩, rules := [{ kind := .duty, who := "person repairing DOT 4L cylinder", what := "comply with paragraphs (a) and (b)", refs := [⟨UsLaw.Cfr.T49.«s180.211», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s180.211», "b", some 1⟩], quote := "must be performed in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "c/1/i", some 14⟩, rules := [{ kind := .permission, who := "person repairing DOT 4L cylinder", what := "remove either end of insulation jacket to permit access", quote := "removal of either end of the insulation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "c/1/ii", some 15⟩, rules := [{ kind := .duty, who := "person replacing neck tube", what := "weld replacement neck tube to protruding original tube", cond := ["original neck tube protrudes ≥ 13 mm", "original weld is sound"], amt := "13 mm", quote := "replacement neck tube must be welded to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "c/1/iii", some 16⟩, rules := [{ kind := .permission, who := "person repairing DOT 4L cylinder", what := "replace material within insulation space with equivalent material", quote := "replacement of material such as, but not" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "c/1/iv", some 17⟩, rules := [{ kind := .permission, who := "person repairing DOT 4L cylinder", what := "use welding procedures permitted by CGA C-3 not excluded as rebuild", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Other welding procedures that are permitted by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "c/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "c/2/i", some 19⟩, rules := [{ kind := .duty, who := "person repairing DOT 4L cylinder", what := "pressure test under original manufacturing specifications after repair", quote := "Pressure tested in accordance with the specifications" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "c/2/ii", some 20⟩, rules := [{ kind := .duty, who := "person repairing DOT 4L cylinder", what := "leak test using mass spectrometer before and after jacket assembly", quote := "Leak tested before and after assembly of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "c/2/iii", some 21⟩, rules := [{ kind := .duty, who := "person repairing DOT 4L cylinder", what := "test cylinder for heat conductivity requirements after repair", quote := "Tested for heat conductivity requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/1", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/1/i", some 24⟩, rules := [{ kind := .duty, who := "person rebuilding cylinder", what := "use procedures and equipment authorized under § 107.805", refs := [⟨UsLaw.Cfr.T49.«s107.805», "", none⟩], quote := "must use the procedures and equipment as" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/1/ii", some 25⟩, rules := [{ kind := .duty, who := "person rebuilding cylinder", what := "visually inspect cylinder under CGA Pamphlet C-6", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "must be visually inspected in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/1/iii", some 26⟩, rules := [{ kind := .permission, who := "rebuilder", what := "replace head of DOT 4B, 4BA, 4BW cylinder using circumferential joint", cond := ["cylinder water capacity ≥ 9.07 kg", "weld joint on cylindrical section"], amt := "9.07 kg", quote := "rebuilder may rebuild a DOT 4B," },
+        { kind := .duty, who := "rebuilder", what := "note modification on Manufacturer's Report of Rebuilding", cond := ["circumferential weld joint not at original welded joint"], refs := [⟨UsLaw.Cfr.T49.«s180.215», "c/2", some 14⟩], quote := "notation of this modification must be shown" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/1/iv", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/1/iv/A", some 28⟩, rules := [{ kind := .prohibition, who := "person rebuilding cylinder", what := "perform joint subject to internal pressure", exc := ["performed by fusion welding"], quote := "Rebuilding of any cylinder involving a joint" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/1/iv/B", some 29⟩, rules := [{ kind := .duty, who := "person welding rebuilt cylinder", what := "weld on area free from contaminants", quote := "must be performed on an area free" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/1/iv/C", some 30⟩, rules := [{ kind := .duty, who := "person re-welding rebuilt cylinder", what := "completely remove weld defect before re-welding", quote := "must be completely removed before re-welding" },
+        { kind := .prohibition, who := "person removing weld defect", what := "use puddling", exc := ["using tungsten inert gas shielded arc process"], quote := "Puddling may be used to remove" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/2", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/2/i", some 32⟩, rules := [{ kind := .duty, who := "rebuilder", what := "heat treat rebuilt cylinder under paragraph (f)", refs := [⟨UsLaw.Cfr.T49.«s180.211», "f", some 46⟩], quote := "Heat treated in accordance with paragraph (f)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/2/ii", some 33⟩, rules := [{ kind := .duty, who := "rebuilder", what := "subject each cylinder to volumetric expansion test conforming to specification", quote := "Subjected to a volumetric expansion test on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/2/iii", some 34⟩, rules := [{ kind := .duty, who := "rebuilder", what := "inspect and review test data for specification conformance", quote := "Inspected and have test data reviewed to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/2/iv", some 35⟩, rules := [{ kind := .duty, who := "rebuilder", what := "ensure replaced part conforms to specification via testing", quote := "Made of material conforming to the specification" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/3", some 36⟩, rules := [{ kind := .duty, who := "person rebuilding cylinder", what := "prepare inspector's report with information listed in § 180.215(c)", refs := [⟨UsLaw.Cfr.T49.«s180.215», "c", some 12⟩], quote := "inspector's report must be prepared to include" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/4", some 37⟩, rules := [{ kind := .prohibition, who := "person rebuilding cylinder", what := "rebuild cylinder with brazed seams", quote := "Rebuilding a cylinder with brazed seams is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "d/5", some 38⟩, rules := [{ kind := .duty, who := "rebuilder", what := "transfer all markings to rebuilt cylinder when end replaced", quote := "all markings must be transferred to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "e/1", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "e/1/i", some 41⟩, rules := [{ kind := .definition, who := "rebuilding of a DOT 4L cylinder", what := "substituting or adding non-identical material in insulation space", quote := "Substituting or adding material in the insulation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "e/1/ii", some 42⟩, rules := [{ kind := .definition, who := "rebuilding of a DOT 4L cylinder", what := "weld repair exceeding 150 mm longitudinally or 300 mm circumferentially", amt := "150 mm, 300 mm", quote := "Making a weld repair not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "e/1/iii", some 43⟩, rules := [{ kind := .definition, who := "rebuilding of a DOT 4L cylinder", what := "replacing the outer jacket", quote := "Replacing the outer jacket" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "e/2", some 44⟩, rules := [{ kind := .prohibition, who := "person rebuilding DOT 4L cylinder", what := "reheat treat cylinders", quote := "Reheat treatment of cylinders is prohibited" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "e/3", some 45⟩, rules := [{ kind := .duty, who := "person rebuilding DOT 4L cylinder", what := "proof pressure test inner vessel at 2 times service pressure", amt := "2 times service pressure", quote := "must be proof pressure tested at 2" },
+        { kind := .duty, who := "person rebuilding DOT 4L cylinder", what := "leak-test completed assembly using mass spectrometer", quote := "Each completed assembly must be leak-tested" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "f/1", some 47⟩, rules := [{ kind := .duty, who := "person reheat treating cylinder", what := "visually inspect internally and externally under § 180.205(f)", refs := [⟨UsLaw.Cfr.T49.«s180.205», "f", some 22⟩], quote := "must be given a visual inspection, internally" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "f/2", some 48⟩, rules := [{ kind := .duty, who := "person reheat treating cylinders", what := "segregate cylinders in lots and treat per specification", exc := ["provided in paragraph (f)(4)"], refs := [⟨UsLaw.Cfr.T49.«s180.211», "f/4", some 50⟩], quote := "Cylinders must be segregated in lots for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "f/3", some 49⟩, rules := [{ kind := .duty, who := "person reheat treating cylinders", what := "perform volumetric expansion test or scrap cylinder", quote := "must be subjected to a volumetric expansion" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "f/4", some 50⟩, rules := [{ kind := .duty, who := "person reheat treating cylinders", what := "test new weld and record results under § 180.215", refs := [⟨UsLaw.Cfr.T49.«s180.215», "", none⟩], quote := "test of the new weld must be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.211», "g", some 51⟩, rules := [{ kind := .permission, who := "registered facility in Canada", what := "repair, rebuild, or reheat treat DOT-4 cylinders under TDG Regulations", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "performed by a registered facility in Canada" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 40, some 41, some 42, some 43, some 44, some 45, some 47, some 48, some 49, some 50, some 51] }
+
+noncomputable def c_s180_212 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.212»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s180.212», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.212», "a/1/i", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "repair DOT 3-series cylinder or seamless UN pressure receptacle", exc := ["repair facility holds approval under § 107.805"], refs := [⟨UsLaw.Cfr.T49.«s107.805», "", none⟩], quote := "repair facility holds an approval issued under" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.212», "a/1/ii", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "repair DOT 3-series cylinder or seamless UN pressure receptacle", exc := ["performed under approval or registered Canadian facility and conforms"], refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.212», "b", some 10⟩], quote := "performed under the provisions of an approval" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.212», "a/2", some 4⟩, rules := [{ kind := .duty, who := "person performing repair", what := "prepare report containing results prescribed in § 180.215", refs := [⟨UsLaw.Cfr.T49.«s180.215», "", none⟩], quote := "must prepare a report containing, at a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.212», "a/3", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "use grinding to remove arc burns from cylinder", quote := "Grinding must not be used to remove" },
+        { kind := .duty, who := "person", what := "condemn cylinder with arc burns", quote := "as such a cylinder must be condemned" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.212», "a/3/i", some 6⟩, rules := [{ kind := .duty, who := "person performing grinding", what := "conduct ultrasonic examination measuring thickness in ≥ 3 areas per 10 sq in", amt := "3 areas, 10 square inches", quote := "Ultrasonic examination must be conducted to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.212», "a/3/ii", some 7⟩, rules := [{ kind := .duty, who := "person performing grinding", what := "requalify cylinder in conformance with § 180.205", refs := [⟨UsLaw.Cfr.T49.«s180.205», "", none⟩], quote := "cylinder must be requalified in conformance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.212», "a/3/iii", some 8⟩, rules := [{ kind := .duty, who := "person performing grinding", what := "mark cylinder in accordance with § 180.213(f)(10)", refs := [⟨UsLaw.Cfr.T49.«s180.213», "f/10", some 27⟩, ⟨UsLaw.Cfr.T49.«s180.212», "a/3", some 5⟩], quote := "must be marked in accordance with § 180.213(f)(10)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.212», "a/4", some 9⟩, rules := [{ kind := .permission, who := "repair facility", what := "process DOT 3-series seamless steel tubes over 9 5/8 in OD for derating", amt := "9 5/8 in", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "processed by a repair facility for derating" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.212», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.212», "b/1", some 11⟩, rules := [{ kind := .exemption, who := "repair facility or cylinder manufacturer", what := "prior approval requirement for neck ring or foot ring replacement", refs := [⟨UsLaw.Cfr.T49.«s180.212», "a/1", some 1⟩], quote := "Approval is not required for the following" },
+        { kind := .permission, who := "repair facility or cylinder manufacturer", what := "remove and replace neck or foot ring by welding or brazing", cond := ["repair does not affect pressure part"], quote := "repair may be made by welding or" },
+        { kind := .duty, who := "repair facility or cylinder manufacturer", what := "visually inspect cylinder after removal and reject defective cylinder", quote := "cylinder must be visually inspected and any" },
+        { kind := .duty, who := "repair facility or cylinder manufacturer", what := "perform heat treatment, testing, inspection under supervisor per specification", quote := "must be performed under the supervision of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.212», "b/2", some 12⟩, rules := [{ kind := .exemption, who := "cylinder manufacturer", what := "prior approval requirement for external or internal rethreading or post-manufacture threading", refs := [⟨UsLaw.Cfr.T49.«s180.212», "a/1", some 1⟩], quote := "Approval is not required for the following" },
+        { kind := .duty, who := "cylinder manufacturer", what := "perform repair work under supervision of independent inspection agency", quote := "must be performed under the supervision of" },
+        { kind := .duty, who := "cylinder manufacturer", what := "gauge threads under Federal Standard H-28 or equivalent", quote := "threads must be gauged in accordance with" },
+        { kind := .duty, who := "cylinder manufacturer", what := "stamp cylinder shoulder, head, or neck clearly with RETHREAD or POST-THREAD", quote := "must be stamped clearly and legibly with" },
+        { kind := .prohibition, who := "person", what := "rethread DOT specification cylinder or UN receptacle more than once", exc := ["approved by Associate Administrator"], amt := "1 time", quote := "rethreaded more than one time without approval" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s180_213 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.213»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "a", some 0⟩, rules := [{ kind := .duty, who := "person requalifying cylinder or UN receptacle", what := "mark cylinder or receptacle as specified in section", cond := ["requalified with acceptable results"], quote := "must be marked as specified in this" },
+        { kind := .prohibition, who := "person", what := "alter or remove required specification markings", quote := "Required specification markings may not be altered" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "b", some 1⟩, rules := [{ kind := .duty, who := "person marking cylinder", what := "mark plainly and permanently on metal as permitted by specification", quote := "plainly and permanently marked on the metal" },
+        { kind := .prohibition, who := "person", what := "mark on cylinder sidewall", exc := ["authorized by cylinder specification"], quote := "marking on the cylinder sidewall is prohibited" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "b/1", some 2⟩, rules := [{ kind := .duty, who := "person marking cylinder", what := "ensure requalification and required specification markings are legible and visible", quote := "markings must be legible so as to" },
+        { kind := .permission, who := "person", what := "remark illegible specification markings or reproduce on attached metal plate", quote := "Illegible specification markings may be remarked" },
+        { kind := .permission, who := "person", what := "place requalification markings on upper end excluding sidewall", quote := "Requalification markings may be placed on any" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "obliterate previous requalification markings", exc := ["space filled and additional dates added per conditions"], refs := [⟨UsLaw.Cfr.T49.«s180.213», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T49.«s180.213», "b/2/ii", some 8⟩], quote := "Previous requalification markings may not be obliterated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "b/2/i", some 4⟩, rules := [{ kind := .permission, who := "person", what := "remove preceding requalification dates by peening", cond := ["owner permits", "minimum wall thickness maintained", "original test date retained"], refs := [⟨UsLaw.Cfr.T49.«s180.213», "b/2/i/A", some 5⟩, ⟨UsLaw.Cfr.T49.«s180.213», "b/2/i/B", some 6⟩, ⟨UsLaw.Cfr.T49.«s180.213», "b/2/i/C", some 7⟩], quote := "preceding requalification dates may be removed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "b/2/i/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "b/2/i/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "b/2/i/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "b/2/ii", some 8⟩, rules := [{ kind := .permission, who := "person", what := "mark additional dates on external surface of footring", cond := ["cylinder fitted with footring"], quote := "additional dates may be marked on the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "c", some 9⟩, rules := [{ kind := .prohibition, who := "person marking cylinder", what := "mark requalification depth greater than specified in applicable specification", quote := "depth of requalification markings may not be" },
+        { kind := .duty, who := "person marking cylinder", what := "make markings by stamping, engraving, scribing, or epoxy-embedded label", quote := "markings must be made by stamping, engraving" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "c/1", some 10⟩, rules := [{ kind := .permission, who := "person marking fire extinguisher cylinder", what := "mark cylinder using pressure sensitive label", refs := [⟨UsLaw.Cfr.T49.«s180.209», "j", some 31⟩], quote := "fire extinguisher (see § 180.209(j)) may" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "c/2", some 11⟩, rules := [{ kind := .duty, who := "person stamping DOT 3HT cylinder", what := "apply test date and RIN with low-stress stamps no deeper than manufacture", quote := "applied by low-stress steel stamps to a" },
+        { kind := .prohibition, who := "person stamping DOT 3HT cylinder", what := "stamp on sidewall", quote := "Stamping on the sidewall is not authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "c/3", some 12⟩, rules := [{ kind := .duty, who := "person marking composite cylinder", what := "apply markings on pressure sensitive label affixed and overcoated with epoxy", quote := "must be applied on a pressure sensitive" },
+        { kind := .prohibition, who := "person marking composite cylinder", what := "stamp composite surface", quote := "Stamping of the composite surface is not" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "d", some 13⟩, rules := [{ kind := .duty, who := "person requalifying cylinder", what := "mark square pattern RIN between month and year on metal or plate", cond := ["cylinder successfully passes requalification"], refs := [⟨UsLaw.Cfr.T49.«s180.213», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s180.213», "f/2", some 19⟩, ⟨UsLaw.Cfr.T49.«s180.213», "f/8", some 25⟩], quote := "marked with the RIN set in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "d/1", some 14⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "approve variation from marking requirement upon written request", quote := "variation from the marking requirement may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "d/2", some 15⟩, rules := [{ kind := .duty, who := "person requalifying export cylinder under § 171.23(a)(5)", what := "mark date, RIN, and EX or mark per Associate Administrator authorization", refs := [⟨UsLaw.Cfr.T49.«s171.23», "a/5", some 15⟩, ⟨UsLaw.Cfr.T49.«s180.213», "d", some 13⟩, ⟨UsLaw.Cfr.T49.«s180.213», "f/11", some 28⟩, ⟨UsLaw.Cfr.T49.«s171.23», "a/5/i", some 16⟩], quote := "marked with the date and RIN in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "e", some 16⟩, rules := [{ kind := .duty, who := "person marking cylinder", what := "make markings ≥ 6.35 mm high with RIN characters ≥ 3.18 mm high", amt := "6.35 mm, 3.18 mm", quote := "size of the markings must be at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "f", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "f/1", some 18⟩, rules := [{ kind := .effect, who := "volumetric expansion test marking", what := "consists of month, square RIN, and year without extra symbol", refs := [⟨UsLaw.Cfr.T49.«s180.213», "d", some 13⟩, ⟨UsLaw.Cfr.T49.«s180.209», "f", some 22⟩, ⟨UsLaw.Cfr.T49.«s180.209», "h", some 24⟩, ⟨UsLaw.Cfr.T49.«s173.309», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s180.209», "e", some 21⟩, ⟨UsLaw.Cfr.T49.«s180.209», "g", some 23⟩], quote := "marking is as illustrated in paragraph (d)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "f/2", some 19⟩, rules := [{ kind := .effect, who := "10-year volumetric expansion test designation", what := "replaces X in paragraph (d) marking with 5-point star", refs := [⟨UsLaw.Cfr.T49.«s180.213», "d", some 13⟩, ⟨UsLaw.Cfr.T49.«s180.209», "b", some 1⟩], quote := "replaced with a five-point star" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "f/3", some 20⟩, rules := [{ kind := .effect, who := "special filling limit designation", what := "replaces X in paragraph (d) marking with plus sign", refs := [⟨UsLaw.Cfr.T49.«s180.213», "d", some 13⟩, ⟨UsLaw.Cfr.T49.«s173.302a», "b", some 7⟩], quote := "replaced with a plus sign “ +" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "f/4", some 21⟩, rules := [{ kind := .effect, who := "proof pressure test designation", what := "replaces X in paragraph (d) marking with letter S", refs := [⟨UsLaw.Cfr.T49.«s180.213», "d", some 13⟩], quote := "replaced with the letter “S”." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "f/5", some 22⟩, rules := [{ kind := .effect, who := "5-year external visual inspection designation", what := "replaces X in paragraph (d) marking with letter E", refs := [⟨UsLaw.Cfr.T49.«s180.213», "d", some 13⟩, ⟨UsLaw.Cfr.T49.«s180.209», "g", some 23⟩], quote := "replaced with the letter “E”." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "f/6", some 23⟩, rules := [{ kind := .effect, who := "DOT 8 shell requalification designation", what := "replaces X in paragraph (d) marking with letter S", refs := [⟨UsLaw.Cfr.T49.«s180.213», "d", some 13⟩], quote := "replaced with the letter “S”." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "f/7", some 24⟩, rules := [{ kind := .effect, who := "DOT 8 and UN shell and porous filler designation", what := "replaces X in paragraph (d) marking with letters FS", refs := [⟨UsLaw.Cfr.T49.«s180.213», "d", some 13⟩], quote := "replaced with the letters “FS.”" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "f/8", some 25⟩, rules := [{ kind := .effect, who := "NDE combined with visual inspection designation", what := "replaces X in paragraph (d) marking with test type letters", refs := [⟨UsLaw.Cfr.T49.«s180.213», "d", some 13⟩], quote := "replaced with the type of test performed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "f/9", some 26⟩, rules := [{ kind := .effect, who := "eddy current with visual inspection designation", what := "replaces X in paragraph (d) marking with letters VE", refs := [⟨UsLaw.Cfr.T49.«s180.213», "d", some 13⟩], quote := "replaced with the letters “VE.”" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "f/10", some 27⟩, rules := [{ kind := .effect, who := "grinding with ultrasonic examination designation", what := "replaces X in paragraph (d) marking with letter R", refs := [⟨UsLaw.Cfr.T49.«s180.213», "d", some 13⟩], quote := "replaced with the letter “R”." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "f/11", some 28⟩, rules := [{ kind := .effect, who := "foreign cylinder requalification designation", what := "replaces X in paragraph (d) marking with letters EX", refs := [⟨UsLaw.Cfr.T49.«s171.23», "a/5", some 15⟩, ⟨UsLaw.Cfr.T49.«s180.209», "l", some 46⟩, ⟨UsLaw.Cfr.T49.«s180.213», "d", some 13⟩], quote := "replaced with the letters “EX” to indicate" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.213», "g/1", some 30⟩, rules := [{ kind := .permission, who := "person performing visual inspection", what := "mark visual inspection number instead of paragraph (d) and (f)(5) markings", cond := ["cylinder successfully passes visual inspection under § 180.209(g)"], refs := [⟨UsLaw.Cfr.T49.«s180.213», "d", some 13⟩, ⟨UsLaw.Cfr.T49.«s180.213», "f/5", some 22⟩, ⟨UsLaw.Cfr.T49.«s180.209», "g", some 23⟩], quote := "Alternative to the marking requirements of paragraphs" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30] }
+
+noncomputable def c_s180_215 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.215»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "a", some 0⟩, rules := [{ kind := .duty, who := "person who requalifies, repairs or rebuilds cylinders", what := "maintain specified facility records where requalification is performed", quote := "must maintain the following records" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "a/1", some 1⟩, rules := [{ kind := .duty, who := "person who requalifies, repairs or rebuilds cylinders", what := "maintain current RIN issuance letter", refs := [⟨UsLaw.Cfr.T49.«s180.215», "a", some 0⟩], quote := "Current RIN issuance letter" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person who requalifies, repairs or rebuilds cylinders", what := "maintain copy of renewal request", cond := ["RIN expired and renewal is pending"], refs := [⟨UsLaw.Cfr.T49.«s180.215», "a", some 0⟩], quote := "copy of the renewal request" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "a/3", some 3⟩, rules := [{ kind := .duty, who := "person who requalifies, repairs or rebuilds cylinders", what := "maintain copies of notifications to Associate Administrator", refs := [⟨UsLaw.Cfr.T49.«s180.215», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s107.805», "", none⟩], quote := "Copies of notifications to Associate Administrator" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "a/4", some 4⟩, rules := [{ kind := .duty, who := "person who requalifies, repairs or rebuilds cylinders", what := "maintain current applicable subchapter portions at that location", refs := [⟨UsLaw.Cfr.T49.«s180.215», "a", some 0⟩], quote := "Current copies of those portions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "a/5", some 5⟩, rules := [{ kind := .duty, who := "person who requalifies, repairs or rebuilds cylinders", what := "maintain current copies of governing special permits", refs := [⟨UsLaw.Cfr.T49.«s180.215», "a", some 0⟩], quote := "Current copies of all special permits" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "a/6", some 6⟩, rules := [{ kind := .duty, who := "person who requalifies, repairs or rebuilds cylinders", what := "maintain information in applicable CGA or ASTM standards", refs := [⟨UsLaw.Cfr.T49.«s180.215», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "The information contained in each" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "b", some 7⟩, rules := [{ kind := .duty, who := "person who performs cylinder requalification", what := "maintain daily inspection and test records until expiration or requalification", quote := "must be maintained by the person" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "b/1", some 8⟩, rules := [{ kind := .duty, who := "person who performs cylinder requalification", what := "include specified calibration test details and demonstrate correspondence", refs := [⟨UsLaw.Cfr.T49.«s180.215», "b", some 7⟩], quote := "Calibration test records. For each test" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "b/2", some 9⟩, rules := [{ kind := .duty, who := "person who performs cylinder requalification", what := "record pressure test and visual inspection details", refs := [⟨UsLaw.Cfr.T49.«s180.215», "b", some 7⟩, ⟨UsLaw.Cfr.T49.«s173.302a», "b/5", some 17⟩], quote := "Pressure test and visual inspection records" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "b/3", some 10⟩, rules := [{ kind := .duty, who := "person who performs cylinder requalification", what := "record wall stress calculations pursuant to § 173.302a(b)(3)", cond := ["performed"], refs := [⟨UsLaw.Cfr.T49.«s180.215», "b", some 7⟩, ⟨UsLaw.Cfr.T49.«s173.302a», "b/3", some 10⟩], quote := "Calculations of average and maximum wall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "b/4", some 11⟩, rules := [{ kind := .duty, who := "person who performs cylinder requalification", what := "maintain most recent calibration certificate for calibrated equipment", refs := [⟨UsLaw.Cfr.T49.«s180.215», "b", some 7⟩], quote := "most recent certificate of calibration must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/1", some 13⟩, rules := [{ kind := .duty, who := "approved facility", what := "retain welding, brazing, rebuilding, or reheat records 15 years", amt := "15 years", quote := "shall be retained for a minimum" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/2", some 14⟩, rules := [{ kind := .duty, who := "person rebuilding cylinder", what := "complete record of rebuilding per § 180.211(d)", refs := [⟨UsLaw.Cfr.T49.«s180.211», "d", some 22⟩], quote := "must be completed for each cylinder" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/2/i", some 15⟩, rules := [{ kind := .duty, who := "person rebuilding cylinder", what := "include facility name, address, report date, and original manufacturer", refs := [⟨UsLaw.Cfr.T49.«s180.215», "c/2", some 14⟩], quote := "Name and address of test facility" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/2/ii", some 16⟩, rules := [{ kind := .duty, who := "person rebuilding cylinder", what := "include stamped marks on cylinder", refs := [⟨UsLaw.Cfr.T49.«s180.215», "c/2", some 14⟩], quote := "Marks stamped on cylinder to include" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/2/iii", some 17⟩, rules := [{ kind := .duty, who := "person rebuilding cylinder", what := "include cylinder outside diameter and length in inches", refs := [⟨UsLaw.Cfr.T49.«s180.215», "c/2", some 14⟩], quote := "Cylinder outside diameter and length" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/2/iv", some 18⟩, rules := [{ kind := .duty, who := "person rebuilding cylinder", what := "include rebuild process description", refs := [⟨UsLaw.Cfr.T49.«s180.215», "c/2", some 14⟩], quote := "Rebuild process (welded, brazed, type" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/2/v", some 19⟩, rules := [{ kind := .duty, who := "person rebuilding cylinder", what := "include description of assembly and replaced attachments", refs := [⟨UsLaw.Cfr.T49.«s180.215», "c/2", some 14⟩], quote := "Description of assembly and any attachments" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/2/vi", some 20⟩, rules := [{ kind := .duty, who := "person rebuilding cylinder", what := "include chemical analysis and physical test results of material", refs := [⟨UsLaw.Cfr.T49.«s180.215», "c/2", some 14⟩], quote := "Chemical analysis of material for the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/2/vii", some 21⟩, rules := [{ kind := .duty, who := "person rebuilding cylinder", what := "include cylinder test results conforming to limits", refs := [⟨UsLaw.Cfr.T49.«s180.215», "c/2", some 14⟩], quote := "Results of a test on a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/2/viii", some 22⟩, rules := [{ kind := .duty, who := "rebuild technician and facility principal", what := "sign certified rebuilding statement on each report", refs := [⟨UsLaw.Cfr.T49.«s180.215», "c/2", some 14⟩], quote := "Each report must include the following" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/3", some 23⟩, rules := [{ kind := .duty, who := "person performing grinding on cylinder", what := "complete record of grinding and ultrasonic examination", refs := [⟨UsLaw.Cfr.T49.«s180.212», "a/3", some 5⟩], quote := "must be completed for each cylinder" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/3/i", some 24⟩, rules := [{ kind := .duty, who := "person performing grinding on cylinder", what := "include facility name, address, report date, and manufacturer", refs := [⟨UsLaw.Cfr.T49.«s180.215», "c/3", some 23⟩], quote := "Name and address of the test" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/3/ii", some 25⟩, rules := [{ kind := .duty, who := "person performing grinding on cylinder", what := "include marks stamped on cylinder", refs := [⟨UsLaw.Cfr.T49.«s180.215», "c/3", some 23⟩], quote := "Marks stamped on cylinder to include" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/3/iii", some 26⟩, rules := [{ kind := .duty, who := "person performing grinding on cylinder", what := "include cylinder outside diameter and length in inches", refs := [⟨UsLaw.Cfr.T49.«s180.215», "c/3", some 23⟩], quote := "Cylinder outside diameter and length in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/3/iv", some 27⟩, rules := [{ kind := .duty, who := "person performing grinding on cylinder", what := "include detailed map of grinding location", refs := [⟨UsLaw.Cfr.T49.«s180.215», "c/3", some 23⟩], quote := "Detailed map of where the grinding" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.215», "c/3/v", some 28⟩, rules := [{ kind := .duty, who := "person performing grinding on cylinder", what := "include wall thickness measurements in grind area", refs := [⟨UsLaw.Cfr.T49.«s180.215», "c/3", some 23⟩, ⟨UsLaw.Cfr.T49.«s180.212», "a/3/i", some 6⟩], quote := "Wall thickness measurements in grind area" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s180_217 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.217»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s180.217», "a", some 0⟩, rules := [{ kind := .duty, who := "MEGC owner or operator", what := "visually inspect and test MEGC initially and every five years", refs := [⟨UsLaw.Cfr.T49.«s178.75», "i", some 58⟩, ⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "Each MEGC must be given an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.217», "b", some 1⟩, rules := [{ kind := .duty, who := "MEGC owner or operator", what := "perform exceptional inspection and test", cond := ["damaged, corroded, leaking, or integrity deficient"], refs := [⟨UsLaw.Cfr.T49.«s180.217», "a", some 0⟩], quote := "an exceptional inspection and test must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.217», "c", some 2⟩, rules := [{ kind := .prohibition, who := "MEGC owner or operator", what := "return MEGC to service", cond := ["evidence of unsafe condition discovered"], exc := ["condition corrected and MEGC requalified"], quote := "may not be returned to service" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.217», "d", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "modify approved MEGC affecting design type, safety, ISO standard, retention", quote := "No person may perform a modification" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.217», "e", some 4⟩, rules := [{ kind := .duty, who := "MEGC owner or approval agency", what := "durably and legibly mark MEGC with requalification details", quote := "Each MEGC must be durably and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.217», "f", some 5⟩, rules := [{ kind := .duty, who := "MEGC owner or authorized agent", what := "retain MEGC repair, test, and inspection records for specified periods", quote := "retain a written record of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s180_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s180.3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "represent, mark, certify, sell, or offer packaging as compliant", exc := ["compliant with part, approval, or special permit"], refs := [⟨UsLaw.Cfr.T49.«s180.3», "b", some 1⟩], quote := "No person may represent, mark, certify" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.3», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.3», "b/1", some 2⟩, rules := [{ kind := .effect, who := "representation", what := "includes identifications that include DOT, MC, ICC, or UN letters", scope := "a", quote := "Identifications that include the letters “DOT”" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.3», "b/2", some 3⟩, rules := [{ kind := .effect, who := "representation", what := "includes special permit, approval, and registration numbers with DOT letters", scope := "a", quote := "Special permit, approval, and registration numbers" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.3», "b/3", some 4⟩, rules := [{ kind := .effect, who := "representation", what := "includes test dates displayed indicating conformance to test or retest requirements", scope := "a", quote := "Test dates displayed in association with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.3», "b/4", some 5⟩, rules := [{ kind := .effect, who := "representation", what := "includes documents indicating conformance to testing, inspection, maintenance, or qualifications", scope := "a", quote := "Documents indicating conformance to the testing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.3», "b/5", some 6⟩, rules := [{ kind := .effect, who := "representation", what := "includes sales literature or advertising indicating packaging conforms to regulations", scope := "a", quote := "Sales literature, including advertising, indicating that" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s179_200_17 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.200-17»,
+noncomputable def c_s180_350 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.350»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "tank car builder", what := "project bottom outlet equipment beyond AAR appendix E limits", quote := "extreme projection of the bottom outlet equipment" },
-        { kind := .duty, who := "tank car builder", what := "secure bottom outlet reducers and closures with chain", amt := "0.375 inch", quote := "All bottom outlet reducers and closures" },
-        { kind := .duty, who := "tank car builder", what := "close valve pipe connection with plug, cap, or quick coupling", cond := ["bottom outlet closure is combination cap and valve"], quote := "pipe connection to the valve shall be" },
-        { kind := .duty, who := "tank car builder", what := "obtain AAR Committee on Tank Cars approval for exterior fittings", cond := ["supplementary exterior fittings permanently attached"], quote := "attachment of supplementary exterior fittings shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "a/2", some 2⟩, rules := [{ kind := .duty, who := "tank car builder", what := "provide approved bottom outlet with liquid-tight closure at lower end", quote := "Bottom outlet must be of approved construction" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "a/3", some 3⟩, rules := [{ kind := .duty, who := "tank car builder", what := "meet center sill mounting and breakage groove limits for ball valve", cond := ["ball valve applied"], scope := "cars with center sills", quote := "ball valve may be welded to the" },
-        { kind := .duty, who := "tank car builder", what := "meet mounting pad thickness and height limits for ball valve", cond := ["ball valve applied"], amt := "2.5 inches", scope := "cars without continuous center sills", quote := "mounting pad must have a maximum thickness" },
-        { kind := .duty, who := "tank car builder", what := "provide valve operating mechanism with locking arrangement for transit", cond := ["ball valve applied"], quote := "valve operating mechanism must be provided with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "a/4", some 4⟩, rules := [{ kind := .duty, who := "tank car builder", what := "ensure interior valve operating mechanism and nozzle prevent unseating", cond := ["valves applied to interior of tank"], quote := "valve operating mechanism for valves applied to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "a/5", some 5⟩, rules := [{ kind := .duty, who := "tank car builder", what := "use weldable cast, fabricated, or forged metal for nozzles and valves", quote := "Bottom outlet nozzle of interior valves and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "a/6/i", some 7⟩, rules := [{ kind := .permission, who := "tank car builder", what := "use bolted flange closure with minimum 1-inch NPT pipe plug", amt := "1 inch", quote := "bolted flange closure arrangement including a minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "a/6/ii", some 8⟩, rules := [{ kind := .permission, who := "tank car builder", what := "use threaded cap closure with minimum 1-inch NPT pipe plug", amt := "1 inch", quote := "threaded cap closure arrangement including a minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "a/6/iii", some 9⟩, rules := [{ kind := .permission, who := "tank car builder", what := "use quick-coupling device with minimum 1-inch NPT closure or valve", amt := "1 inch", quote := "quick-coupling device using a threaded plug" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "a/6/iv", some 10⟩, rules := [{ kind := .duty, who := "tank car builder", what := "include in-line auxiliary valve and minimum 1-inch NPT closure", cond := ["using clamped dust cap two-piece quick-coupling"], amt := "1 inch", quote := "clamped dust cap must include an in-line" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "a/7", some 11⟩, rules := [{ kind := .duty, who := "tank car builder", what := "cut V-shaped breakage groove if nozzle extends 6 inches or more", cond := ["outlet nozzle extends 6 inches or more"], amt := "6 inches, 0.25 inch", quote := "V-shaped breakage groove shall be cut" },
-        { kind := .duty, who := "tank car builder", what := "place breakage groove below steam chamber but above sill bottom", cond := ["nozzle or valve body is steam jacketed"], quote := "breakage groove or its equivalent must be" },
-        { kind := .duty, who := "tank car builder", what := "provide equivalent of breakage groove", cond := ["nozzle not single piece, or exterior valves applied"], quote := "provisions shall be made for the equivalent" },
-        { kind := .duty, who := "tank car builder", what := "locate breakage groove no more than 15 inches below shell", amt := "15 inches", scope := "cars without continuous center sills", quote := "breakage groove or its equivalent must be" },
-        { kind := .duty, who := "tank car builder", what := "locate breakage groove above bottom of center sill construction", scope := "cars with continuous center sills", quote := "breakage groove or its equivalent must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "a/8", some 12⟩, rules := [{ kind := .duty, who := "tank car builder", what := "provide flange thickness preventing distortion and ensuring breakage at groove", quote := "flange on the outlet nozzle or the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "a/9", some 13⟩, rules := [{ kind := .prohibition, who := "tank car builder", what := "project valve wings or stem below V groove or equivalent", quote := "valve must have no wings or stem" },
-        { kind := .duty, who := "tank car builder", what := "make valve and seat readily accessible or removable for repairs", quote := "valve and seat must be readily accessible" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "a/10", some 14⟩, rules := [{ kind := .duty, who := "tank car builder", what := "provide compensation for vertical diameter variation on interior valves", cond := ["interior valve applied"], quote := "valve operating mechanism on interior valves must" },
-        { kind := .duty, who := "tank car builder", what := "seal rod with stuffing box or seals and cap", cond := ["operating rod carried through dome or shell"], quote := "leakage must be prevented by packing in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "b", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "b/1", some 16⟩, rules := [{ kind := .prohibition, who := "tank car builder", what := "project bottom washout equipment beyond AAR appendix E limits", cond := ["bottom washout applied"], quote := "extreme projection of the bottom washout equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "b/2", some 17⟩, rules := [{ kind := .duty, who := "tank car builder", what := "use weldable cast, forged, or fabricated metal for washout", cond := ["bottom washout applied"], quote := "Bottom washout shall be of cast, forged" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "b/3", some 18⟩, rules := [{ kind := .duty, who := "tank car builder", what := "cut V-shaped breakage groove if nozzle extends 6 inches or more", cond := ["bottom washout nozzle extends 6+ inches"], amt := "6 inches, 0.25 inch", quote := "V-shaped breakage groove shall be cut" },
-        { kind := .duty, who := "tank car builder", what := "provide equivalent of breakage groove if nozzle not single piece", cond := ["washout nozzle is not a single piece"], quote := "provisions shall be made for the equivalent" },
-        { kind := .duty, who := "tank car builder", what := "ensure nozzle thickness forces breakage at or below groove", cond := ["bottom washout applied"], quote := "nozzle must be of a thickness to" },
-        { kind := .duty, who := "tank car builder", what := "locate breakage groove no more than 15 inches below shell", cond := ["bottom washout applied"], amt := "15 inches", scope := "cars without continuous center sills", quote := "breakage groove or its equivalent may not" },
-        { kind := .duty, who := "tank car builder", what := "locate breakage groove above bottom of center sill construction", cond := ["bottom washout applied"], scope := "cars with continuous center sills", quote := "breakage groove or its equivalent must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "b/4", some 19⟩, rules := [{ kind := .duty, who := "tank car builder", what := "make closure plug and seat readily accessible or removable", cond := ["bottom washout applied"], quote := "closure plug and seat must be readily" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "b/5", some 20⟩, rules := [{ kind := .duty, who := "tank car builder", what := "equip washout nozzle closure with 3/4-inch plug and 1/4-inch chain", cond := ["bottom washout applied"], amt := "0.75 inch, 0.25 inch", quote := "closure of the washout nozzle must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-17», "b/6", some 21⟩, rules := [{ kind := .permission, who := "tank car builder", what := "gasket joints between closures and seats with suitable material", cond := ["bottom washout applied"], quote := "Joints between closures and their seats may" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+      { loc := ⟨UsLaw.Cfr.T49.«s180.350», "", none⟩, rules := [{ kind := .effect, who := "person responsible for continuing qualification, maintenance, or retesting of IBC", what := "subject to subpart requirements", quote := "This subpart prescribes requirements, in addition" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.350», "a", some 0⟩, rules := [{ kind := .definition, who := "Remanufactured IBCs", what := "metal, rigid plastic or composite IBCs produced as UN from non-UN", refs := [⟨UsLaw.Cfr.T49.«s178.801», "c/1", some 3⟩], quote := "Remanufactured IBCs are metal, rigid plastic" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.350», "b", some 1⟩, rules := [{ kind := .definition, who := "Repaired IBCs", what := "metal, rigid plastic or composite IBCs restored to conform to type", refs := [⟨UsLaw.Cfr.T49.«s180.350», "c", some 2⟩], quote := "Repaired IBCs are metal, rigid plastic" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.350», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.350», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.350», "c/1/i", some 4⟩, rules := [{ kind := .definition, who := "Routine maintenance of IBCs", what := "cleaning of metal, rigid plastic, or composite IBCs", refs := [⟨UsLaw.Cfr.T49.«s180.350», "c", some 2⟩], quote := "Cleaning" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.350», "c/1/ii", some 5⟩, rules := [{ kind := .definition, who := "Routine maintenance of IBCs", what := "replacing body closures or conforming service equipment on verified leaktight IBCs", refs := [⟨UsLaw.Cfr.T49.«s180.350», "c", some 2⟩], quote := "Removal and reinstallation or replacement of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.350», "c/1/iii", some 6⟩, rules := [{ kind := .definition, who := "Routine maintenance of IBCs", what := "restoring non-containment structural equipment without affecting IBC containment function", refs := [⟨UsLaw.Cfr.T49.«s180.350», "c", some 2⟩], quote := "Restoration of structural equipment not directly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.350», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.350», "c/2/i", some 8⟩, rules := [{ kind := .definition, who := "Routine maintenance of IBCs", what := "cleaning of plastics or textile flexible IBCs", refs := [⟨UsLaw.Cfr.T49.«s180.350», "c", some 2⟩], quote := "Cleaning" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.350», "c/2/ii", some 9⟩, rules := [{ kind := .definition, who := "Routine maintenance of IBCs", what := "replacing non-integral components with conforming parts preserving containment and design", refs := [⟨UsLaw.Cfr.T49.«s180.350», "c", some 2⟩], quote := "Replacement of non-integral components, such" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s179_200_19 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s179.200-19»,
+noncomputable def c_s180_351 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.351»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-19», "a", some 0⟩, rules := [{ kind := .duty, who := "tank car builder", what := "apply all attachments to tank and dome by approved means", quote := "attachments to tank and dome shall be" },
-        { kind := .duty, who := "tank car builder", what := "caulk rivets inside and outside", cond := ["rivets used"], quote := "Rivets if used shall be caulked" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.200-19», "b", some 1⟩, rules := [{ kind := .duty, who := "tank car builder", what := "use reinforcing pads when bracket welds exceed 6 lineal inches", cond := ["attachment welds exceed 6 lineal inches"], amt := "6 inches", quote := "Reinforcing pads must be used between external" },
-        { kind := .duty, who := "tank car builder", what := "ensure pad is >= 1/4 inch thick with 1-inch rounded corners", cond := ["reinforcing pads used"], amt := "0.25 inch, 1 inch", quote := "" },
-        { kind := .duty, who := "tank car builder", what := "attach pad to tank by continuous fillet welds except venting", cond := ["reinforcing pads used"], quote := "attached to the tank by continuous fillet" },
-        { kind := .duty, who := "tank car builder", what := "limit bracket weld shear strength to 85% of pad weld", cond := ["reinforcing pads used"], amt := "85 percent", quote := "ultimate shear strength of the bracket to" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s180.351», "a", some 0⟩, rules := [{ kind := .duty, who := "person transporting hazardous materials", what := "use authorized packaging for hazardous materials transportation in IBC", quote := "must be an authorized packaging" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.351», "b", some 1⟩, rules := [{ kind := .duty, who := "person qualifying IBC", what := "conform to subpart, part 173, and part 178 subparts N/O", quote := "each IBC must conform to this" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s178_60, c_s178_600, c_s178_601, c_s178_602, c_s178_603, c_s178_604, c_s178_605, c_s178_606, c_s178_607, c_s178_608, c_s178_609, c_s178_61, c_s178_65, c_s178_68, c_s178_69, c_s178_70, c_s178_700, c_s178_702, c_s178_703, c_s178_704, c_s178_705, c_s178_706, c_s178_707, c_s178_708, c_s178_709, c_s178_71, c_s178_710, c_s178_74, c_s178_75, c_s178_800, c_s178_801, c_s178_802, c_s178_803, c_s178_810, c_s178_811, c_s178_812, c_s178_813, c_s178_814, c_s178_815, c_s178_816, c_s178_817, c_s178_818, c_s178_819, c_s178_900, c_s178_905, c_s178_910, c_s178_915, c_s178_920, c_s178_925, c_s178_930, c_s178_935, c_s178_940, c_s178_950, c_s178_955, c_s178_960, c_s178_965, c_s178_970, c_s178_975, c_s178_980, c_s178_985, c_s179_1, c_s179_10, c_s179_11, c_s179_12, c_s179_13, c_s179_14, c_s179_15, c_s179_16, c_s179_18, c_s179_2, c_s179_20, c_s179_3, c_s179_4, c_s179_5, c_s179_6, c_s179_7, c_s179_8, c_p179_app_Appendix_A_to_Part_179, c_p179_app_Appendix_B_to_Part_179, c_p180_app_Appendix_A_to_Part_180, c_p180_app_Appendix_B_to_Part_180, c_p180_app_Appendix_C_to_Part_180, c_p180_app_Appendix_D_to_Part_180, c_p191_app_Appendix_A_to_Part_191, c_s179_100_10, c_s179_100_12, c_s179_100_13, c_s179_100_14, c_s179_100_16, c_s179_100_17, c_s179_100_18, c_s179_100_19, c_s179_100_20, c_s179_100_3, c_s179_100_4, c_s179_100_6, c_s179_100_7, c_s179_100_8, c_s179_100_9, c_s179_101_1, c_s179_102, c_s179_102_1, c_s179_102_17, c_s179_102_2, c_s179_102_3, c_s179_102_4, c_s179_103, c_s179_103_1, c_s179_103_2, c_s179_103_3, c_s179_103_4, c_s179_103_5, c_s179_200_10, c_s179_200_11, c_s179_200_13, c_s179_200_14, c_s179_200_15, c_s179_200_16, c_s179_200_17, c_s179_200_19]
+noncomputable def c_s180_352 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.352»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "fill and offer or transport UN IBC before successful test/inspection", exc := ["filled prior to due date", "DOT 56/57 tank"], refs := [⟨UsLaw.Cfr.T49.«s180.352», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s180.352», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s180.352», "b/3", some 7⟩], quote := "may not be filled and offered" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "b/1", some 2⟩, rules := [{ kind := .duty, who := "person qualifying IBC", what := "leakproofness test IBC initially and every 2.5 years", refs := [⟨UsLaw.Cfr.T49.«s178.813», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.352», "d/1", some 25⟩], quote := "must be tested in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person qualifying IBC", what := "conduct external visual inspection initially and every 2.5 years", refs := [⟨UsLaw.Cfr.T49.«s180.352», "d/1", some 25⟩], quote := "An external visual inspection must be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "person qualifying IBC", what := "ensure marking complies and restore missing or damaged markings", refs := [⟨UsLaw.Cfr.T49.«s178.703», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.352», "b/2", some 3⟩], quote := "marked in accordance with requirements in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "person qualifying IBC", what := "ensure service equipment is functional and repair or replace parts", refs := [⟨UsLaw.Cfr.T49.«s180.352», "b/2", some 3⟩], quote := "Service equipment is fully functional and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "person inspecting IBC", what := "externally inspect for damage and remove defective IBC from service", refs := [⟨UsLaw.Cfr.T49.«s180.352», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s180.352», "d", some 24⟩], quote := "The IBC must be externally inspected" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "b/3", some 7⟩, rules := [{ kind := .duty, who := "person qualifying IBC", what := "internally inspect metal, rigid plastic, and composite IBCs every five years", quote := "must be internally inspected at least" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "b/3/i", some 8⟩, rules := [{ kind := .duty, who := "person inspecting IBC", what := "remove damaged IBC from hazardous materials service until restored", refs := [⟨UsLaw.Cfr.T49.«s180.352», "b/3", some 7⟩], quote := "An IBC found with such defects" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "b/3/ii", some 9⟩, rules := [{ kind := .duty, who := "person inspecting IBC", what := "ensure metal IBC meets minimum wall thickness or remove from service", refs := [⟨UsLaw.Cfr.T49.«s180.352», "b/3", some 7⟩, ⟨UsLaw.Cfr.T49.«s178.705», "c/1/iv", some 15⟩], quote := "Metal IBCs must be inspected to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "c/1", some 11⟩, rules := [{ kind := .duty, who := "person placing hazardous materials in IBC", what := "visually inspect markings on flexible, fiberboard, or wooden IBCs", refs := [⟨UsLaw.Cfr.T49.«s180.352», "c", some 10⟩, ⟨UsLaw.Cfr.T49.«s178.703», "", none⟩], quote := "The IBC is marked in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "c/2/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "c/2/i/A", some 14⟩, rules := [{ kind := .duty, who := "person inspecting flexible IBC", what := "ensure lifting straps are securely fastened per design type", refs := [⟨UsLaw.Cfr.T49.«s180.352», "c", some 10⟩, ⟨UsLaw.Cfr.T49.«s180.352», "c/2/i", some 13⟩], quote := "Lifting straps if used, are securely" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "c/2/i/B", some 15⟩, rules := [{ kind := .duty, who := "person inspecting flexible IBC", what := "ensure seams are free from unsafe defects and seam-ends secure", refs := [⟨UsLaw.Cfr.T49.«s180.352», "c", some 10⟩, ⟨UsLaw.Cfr.T49.«s180.352», "c/2/i", some 13⟩], quote := "Seams are free from defects in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "c/2/i/C", some 16⟩, rules := [{ kind := .duty, who := "person inspecting flexible IBC", what := "ensure fabric is free from cuts, tears, punctures, unsafe scoring", refs := [⟨UsLaw.Cfr.T49.«s180.352», "c", some 10⟩, ⟨UsLaw.Cfr.T49.«s180.352», "c/2/i", some 13⟩], quote := "Fabric used to construct the IBC" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "c/2/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "c/2/ii/A", some 18⟩, rules := [{ kind := .duty, who := "person inspecting fiberboard IBC", what := "ensure fluting or corrugated fiberboard is firmly glued to facings", refs := [⟨UsLaw.Cfr.T49.«s180.352», "c", some 10⟩, ⟨UsLaw.Cfr.T49.«s180.352», "c/2/ii", some 17⟩], quote := "Fluting or corrugated fiberboard is firmly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "c/2/ii/B", some 19⟩, rules := [{ kind := .duty, who := "person inspecting fiberboard IBC", what := "ensure seams are creased and free from scoring, cuts, scratches", refs := [⟨UsLaw.Cfr.T49.«s180.352», "c", some 10⟩, ⟨UsLaw.Cfr.T49.«s180.352», "c/2/ii", some 17⟩], quote := "Seams are creased and free from" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "c/2/ii/C", some 20⟩, rules := [{ kind := .duty, who := "person inspecting fiberboard IBC", what := "ensure joints are overlapped and protect protruding staple-ends", refs := [⟨UsLaw.Cfr.T49.«s180.352», "c", some 10⟩, ⟨UsLaw.Cfr.T49.«s180.352», "c/2/ii", some 17⟩], quote := "Joints are appropriately overlapped and glued" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "c/2/iii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "c/2/iii/A", some 22⟩, rules := [{ kind := .duty, who := "person inspecting wooden IBC", what := "ensure end joints are secured as prescribed by design", refs := [⟨UsLaw.Cfr.T49.«s180.352», "c", some 10⟩, ⟨UsLaw.Cfr.T49.«s180.352», "c/2/iii", some 21⟩], quote := "End joints are secured in the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "c/2/iii/B", some 23⟩, rules := [{ kind := .duty, who := "person inspecting wooden IBC", what := "ensure walls lack defects and inner liner protrusions covered", refs := [⟨UsLaw.Cfr.T49.«s180.352», "c", some 10⟩, ⟨UsLaw.Cfr.T49.«s180.352», "c/2/iii", some 21⟩], quote := "IBC walls are free from defects" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/1", some 25⟩, rules := [{ kind := .permission, who := "person repairing IBC", what := "repair damaged IBCs and replace composite inner receptacles", exc := ["flexible or fiberboard IBC", "rigid plastic/composite body"], refs := [⟨UsLaw.Cfr.T49.«s180.352», "d/1/i", some 26⟩, ⟨UsLaw.Cfr.T49.«s180.352», "d/1/ii", some 27⟩, ⟨UsLaw.Cfr.T49.«s180.352», "d/1/iii", some 28⟩, ⟨UsLaw.Cfr.T49.«s180.352», "d/1/iv", some 29⟩], quote := "damaged IBCs may be repaired and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/1/i", some 26⟩, rules := [{ kind := .duty, who := "person repairing IBC", what := "ensure repaired IBC conforms, passes qualification tests, and is inspected", refs := [⟨UsLaw.Cfr.T49.«s180.352», "d/1", some 25⟩], quote := "repaired IBC conforms to the original" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/1/ii", some 27⟩, rules := [{ kind := .duty, who := "person repairing IBC", what := "perform leakproofness test and mark test date", refs := [⟨UsLaw.Cfr.T49.«s180.352», "d/1", some 25⟩, ⟨UsLaw.Cfr.T49.«s178.813», "", none⟩], quote := "subjected to a leakproofness test as" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/1/iii", some 28⟩, rules := [{ kind := .duty, who := "person repairing IBC", what := "subject repaired IBC to internal and external inspection requirements", refs := [⟨UsLaw.Cfr.T49.«s180.352», "d/1", some 25⟩, ⟨UsLaw.Cfr.T49.«s180.352», "b", some 1⟩], quote := "subjected to the internal and external" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/1/iv", some 29⟩, rules := [{ kind := .duty, who := "person performing repair tests and inspections", what := "durably mark country, identity, and test date on IBC", refs := [⟨UsLaw.Cfr.T49.«s180.352», "d/1", some 25⟩, ⟨UsLaw.Cfr.T49.«s180.352», "d/1/iv/A", some 30⟩, ⟨UsLaw.Cfr.T49.«s180.352», "d/1/iv/B", some 31⟩, ⟨UsLaw.Cfr.T49.«s180.352», "d/1/iv/C", some 32⟩], quote := "must durably mark the IBC near" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/1/iv/A", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/1/iv/B", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/1/iv/C", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/1/v", some 33⟩, rules := [{ kind := .permission, who := "person qualifying IBC", what := "satisfy 2.5-year and 5-year periodic retest/inspection requirements with repair retests", refs := [⟨UsLaw.Cfr.T49.«s180.352», "d/1/i", some 26⟩, ⟨UsLaw.Cfr.T49.«s180.352», "d/1/ii", some 27⟩, ⟨UsLaw.Cfr.T49.«s180.352», "b", some 1⟩], quote := "may be used to satisfy the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/2", some 34⟩, rules := [{ kind := .permission, who := "person repairing IBC", what := "repair structural equipment of IBC and return to service", exc := ["flexible or fiberboard IBC"], refs := [⟨UsLaw.Cfr.T49.«s180.352», "d/2/i", some 35⟩, ⟨UsLaw.Cfr.T49.«s180.352», "d/2/ii", some 36⟩], quote := "the structural equipment of an IBC" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/2/i", some 35⟩, rules := [{ kind := .duty, who := "person repairing IBC structural equipment", what := "ensure repaired IBC conforms to design and withstands qualification tests", refs := [⟨UsLaw.Cfr.T49.«s180.352», "d/2", some 34⟩], quote := "repaired IBC conforms to the original" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/2/ii", some 36⟩, rules := [{ kind := .duty, who := "person repairing IBC structural equipment", what := "subject IBC to internal and external inspection requirements", refs := [⟨UsLaw.Cfr.T49.«s180.352», "d/2", some 34⟩, ⟨UsLaw.Cfr.T49.«s180.352», "b", some 1⟩], quote := "subjected to the internal and external" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/3", some 37⟩, rules := [{ kind := .permission, who := "person repairing IBC", what := "replace service equipment", refs := [⟨UsLaw.Cfr.T49.«s180.352», "d/3/i", some 38⟩, ⟨UsLaw.Cfr.T49.«s180.352», "d/3/ii", some 39⟩, ⟨UsLaw.Cfr.T49.«s180.352», "d/3/iii", some 40⟩], quote := "Service equipment may be replaced provided" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/3/i", some 38⟩, rules := [{ kind := .duty, who := "person replacing IBC service equipment", what := "ensure repaired IBC conforms to design and withstands qualification tests", refs := [⟨UsLaw.Cfr.T49.«s180.352», "d/3", some 37⟩], quote := "repaired IBC conforms to the original" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/3/ii", some 39⟩, rules := [{ kind := .duty, who := "person replacing IBC service equipment", what := "subject IBC to external visual inspection", refs := [⟨UsLaw.Cfr.T49.«s180.352», "d/3", some 37⟩, ⟨UsLaw.Cfr.T49.«s180.352», "b", some 1⟩], quote := "subjected to the external visual inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "d/3/iii", some 40⟩, rules := [{ kind := .duty, who := "person replacing IBC service equipment", what := "verify proper functioning and leak tightness of service equipment", refs := [⟨UsLaw.Cfr.T49.«s180.352», "d/3", some 37⟩], quote := "proper functioning and leak tightness of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "e", some 41⟩, rules := [{ kind := .duty, who := "party performing routine maintenance on IBC", what := "durably mark country and identity near manufacturer's UN mark", exc := ["marked owner maintains metal, plastic, or composite IBC"], refs := [⟨UsLaw.Cfr.T49.«s180.352», "e/1", some 42⟩, ⟨UsLaw.Cfr.T49.«s180.352», "e/2", some 43⟩], quote := "party performing the routine maintenance shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "e/1", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "e/2", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "f", some 44⟩, rules := [{ kind := .duty, who := "person performing periodic retest", what := "mark date of most recent periodic retest per § 178.703(b)", refs := [⟨UsLaw.Cfr.T49.«s178.703», "b", some 18⟩], quote := "date of the most recent periodic" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "g/1", some 46⟩, rules := [{ kind := .duty, who := "owner or lessee of IBC", what := "keep records of periodic retests, inspections, and repair tests", quote := "must keep records of periodic retests" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "g/2", some 47⟩, rules := [{ kind := .duty, who := "owner or lessee of IBC", what := "include specified design, dates, facility, personnel, and results in records", refs := [⟨UsLaw.Cfr.T49.«s180.352», "g/1", some 46⟩], quote := "Records must include design types and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.352», "g/3", some 48⟩, rules := [{ kind := .duty, who := "owner or lessee of IBC", what := "retain records at test location until retested or 2.5 years", amt := "2.5 years", refs := [⟨UsLaw.Cfr.T49.«s180.352», "g/1", some 46⟩], quote := "Records must be kept for each" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 46, some 47, some 48] }
+
+noncomputable def c_s180_401 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s180.401», "", none⟩, rules := [{ kind := .effect, who := "person responsible for continuing qualification, maintenance, testing of cargo tank", what := "subject to subpart requirements", quote := "This subpart prescribes requirements, in addition" }] }],
+    worded := [none] }
+
+noncomputable def c_s180_402 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.402»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s180.402», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.402», "a", some 0⟩, rules := [{ kind := .duty, who := "person qualifying, maintaining, or testing cargo tank", what := "use NBIC for continued service of ASME Section XII tanks", refs := [⟨UsLaw.Cfr.T49.«s173.252», "", none⟩, ⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.301», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.401», "", none⟩], quote := "Must be used for the continuing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.402», "b", some 1⟩, rules := [{ kind := .permission, who := "person qualifying, maintaining, or testing cargo tank", what := "use NBIC with this part for ASME Section VIII tanks", refs := [⟨UsLaw.Cfr.T49.«s173.252», "", none⟩, ⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.401», "", none⟩], quote := "May be used, in combination with" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s180_403 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s180.403», "", none⟩, rules := [{ kind := .definition, who := "Corroded or abraded", what := "visible reduction in thickness affecting safety or serviceability", scope := "subpart", refs := [⟨UsLaw.Cfr.T49.«s171.8», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.320», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s178.345-1», "", none⟩], quote := "Corroded or abraded means any visible reduction" },
+        { kind := .definition, who := "Corrosive to the tank or valve", what := "lading shown to reduce thickness of material of construction", scope := "subpart", quote := "Corrosive to the tank or valve means" },
+        { kind := .definition, who := "Delivery hose assembly", what := "liquid delivery hose and its attached couplings", scope := "subpart", quote := "Delivery hose assembly means a liquid delivery" },
+        { kind := .definition, who := "Modification", what := "change to design/construction affecting structural integrity or lading retention", exc := ["1, 2"], scope := "subpart", refs := [⟨UsLaw.Cfr.T49.«s173.315», "n/2", some 108⟩], quote := "Modification means any change to the original" },
+        { kind := .duty, who := "person performing modification", what := "meet all requirements for Repair", cond := ["involves welding on cargo tank wall"], refs := [⟨UsLaw.Cfr.T49.«s180.403», "2", some 1⟩], quote := "Any modification that involves welding on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.403», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.403», "2", some 1⟩, rules := [{ kind := .definition, who := "Owner", what := "person owning cargo tank motor vehicle or authorized agent", scope := "subpart", quote := "Owner means the person who owns" },
+        { kind := .definition, who := "Piping system", what := "cargo tank delivery component containing product during loading/unloading", scope := "subpart", quote := "Piping system means any component of" },
+        { kind := .definition, who := "Rebarrelling", what := "replacing more than 50 percent combined shell and head", scope := "subpart", quote := "Rebarrelling means replacing more than 50" },
+        { kind := .definition, who := "Repair", what := "welding on cargo tank wall to return to specification", exc := ["1, 2, 3"], scope := "subpart", quote := "Repair means any welding on a cargo" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.403», "3", some 2⟩, rules := [{ kind := .definition, who := "Replacement of a barrel", what := "replace existing tank on chassis with unused new tank", scope := "subpart", refs := [⟨UsLaw.Cfr.T49.«s178.320», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.345», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.338-1», "", none⟩], quote := "Replacement of a barrel means to replace" },
+        { kind := .definition, who := "Stretching", what := "change in dimensions or undercarriage affecting structural integrity", scope := "subpart", quote := "Stretching means any change in length" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s180_405 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.405»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "a", some 0⟩, rules := [{ kind := .duty, who := "person using cargo tank", what := "use authorized packaging for hazardous material transportation", quote := "each cargo tank used for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "b/1", some 2⟩, rules := [{ kind := .duty, who := "cargo tank", what := "conform to subpart, part 173, and applicable construction specification", refs := [⟨UsLaw.Cfr.T49.«s178.337», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.338», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.345», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.346», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.347», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.348», "", none⟩], quote := "To qualify as an authorized packaging" },
+        { kind := .prohibition, who := "person", what := "mark or certify cargo tank to specified superseded specification", exc := ["b/2, d, e, f/5, f/6"], when := "after August 31, 1995", refs := [⟨UsLaw.Cfr.T49.«s180.405», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s180.405», "d", some 21⟩, ⟨UsLaw.Cfr.T49.«s180.405», "e", some 24⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/5", some 41⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/6", some 46⟩], quote := "no cargo tank may be marked" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "b/2", some 3⟩, rules := [{ kind := .permission, who := "owner of cargo tank", what := "recertify cargo tank originally manufactured to MC 306, 307, 312", cond := ["b/2/i", "b/2/ii", "b/2/iii", "b/2/iv", "b/2/v"], refs := [⟨UsLaw.Cfr.T49.«s180.405», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T49.«s180.405», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T49.«s180.405», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T49.«s180.405», "b/2/iv", some 7⟩, ⟨UsLaw.Cfr.T49.«s180.405», "b/2/v", some 8⟩], quote := "may be recertified to the original" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "have records available verifying original manufacturing specification", refs := [⟨UsLaw.Cfr.T49.«s180.405», "b/2", some 3⟩], quote := "Records are available verifying the cargo" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "have records verifying stretching, rebarrelling, or modification conformance", cond := ["cargo tank was stretched, rebarrelled, or modified"], refs := [⟨UsLaw.Cfr.T49.«s180.405», "b/2", some 3⟩], quote := "records are available verifying that the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "Design Certifying Engineer or Registered Inspector", what := "verify specification conformance and furnish written structural design verification", refs := [⟨UsLaw.Cfr.T49.«s180.405», "b/2", some 3⟩], quote := "verifies the cargo tank conforms" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "cargo tank", what := "meet all applicable tests and inspections required by § 180.407(c)", refs := [⟨UsLaw.Cfr.T49.«s180.407», "c", some 16⟩, ⟨UsLaw.Cfr.T49.«s180.405», "b/2", some 3⟩], quote := "meets all applicable tests and inspections" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "b/2/v", some 8⟩, rules := [{ kind := .duty, who := "person recertifying cargo tank", what := "recertify in accordance with § 180.417 reporting and retention provisions", refs := [⟨UsLaw.Cfr.T49.«s180.417», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.417», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s180.405», "b/2", some 3⟩], quote := "recertified to the original specification" },
+        { kind := .duty, who := "person recertifying cargo tank", what := "include original certification date and recertification date in certification documents", refs := [⟨UsLaw.Cfr.T49.«s180.417», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s180.405», "b/2", some 3⟩], quote := "must include both the date the" },
+        { kind := .duty, who := "owner of cargo tank", what := "display original certification date on specification plate", refs := [⟨UsLaw.Cfr.T49.«s180.405», "b/2", some 3⟩], quote := "specification plate on the cargo tank" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "c/1/i", some 11⟩, rules := [{ kind := .permission, who := "person", what := "use Table 1 cargo tank when authorized in this part", cond := ["initial construction began on or before listed Table 1 date"], refs := [⟨UsLaw.Cfr.T49.«s180.405», "c/1", some 10⟩], quote := "initial construction began on or before" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "c/1/ii", some 12⟩, rules := [{ kind := .permission, who := "person", what := "use Table 2 cargo tank when authorized in this part", cond := ["marked or certified before September 1, 1995"], refs := [⟨UsLaw.Cfr.T49.«s180.405», "c/1", some 10⟩], quote := "marked or certified before the date" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "c/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "c/2/i", some 14⟩, rules := [{ kind := .permission, who := "owner of cargo tank", what := "modify pressure relief devices and outlets to MC 306/DOT 406", refs := [⟨UsLaw.Cfr.T49.«s178.346-3», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.346-4», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.405», "c/1", some 10⟩], quote := "conform with a Specification MC 306" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "c/2/ii", some 15⟩, rules := [{ kind := .permission, who := "owner of cargo tank", what := "modify pressure relief devices and outlets to Specification DOT 406", refs := [⟨UsLaw.Cfr.T49.«s178.346-3», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.346-4», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.405», "c/1", some 10⟩], quote := "conform to a Specification DOT 406" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "c/2/iii", some 16⟩, rules := [{ kind := .permission, who := "owner of cargo tank", what := "modify pressure relief devices and outlets to MC 307/DOT 407", refs := [⟨UsLaw.Cfr.T49.«s178.347-4», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.345-11», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.405», "c/1", some 10⟩], quote := "conform with a Specification MC 307" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "c/2/iv", some 17⟩, rules := [{ kind := .permission, who := "owner of cargo tank", what := "modify pressure relief devices and outlets to Specification DOT 407", refs := [⟨UsLaw.Cfr.T49.«s178.347-4», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.345-11», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.405», "c/1", some 10⟩], quote := "conform with a Specification DOT 407" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "c/2/v", some 18⟩, rules := [{ kind := .permission, who := "owner of cargo tank", what := "modify pressure relief devices and outlets to MC 312/DOT 412", refs := [⟨UsLaw.Cfr.T49.«s178.348-4», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.345-11», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.405», "c/1", some 10⟩], quote := "conform with a Specification MC 312" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "c/2/vi", some 19⟩, rules := [{ kind := .permission, who := "owner of cargo tank", what := "modify pressure relief devices and outlets to Specification DOT 412", refs := [⟨UsLaw.Cfr.T49.«s178.348-4», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.345-11», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.405», "c/1", some 10⟩], quote := "conform with a Specification DOT 412" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "c/2/vii", some 20⟩, rules := [{ kind := .permission, who := "owner of cargo tank", what := "modify pressure relief devices and outlets to Specification MC 331", exc := ["specifically required by § 173.315"], refs := [⟨UsLaw.Cfr.T49.«s173.315», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.337-8», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.337-9», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.405», "c/1", some 10⟩], quote := "conform with a Specification MC 331" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "d", some 21⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "remove exemption number and stamp plate DOT MC 338 and number", refs := [⟨UsLaw.Cfr.T49.«s180.405», "d", some 21⟩], quote := "shall remove the exemption number stenciled" },
+        { kind := .duty, who := "owner of cargo tank", what := "remark cargo tank prior to exemption expiration date", refs := [⟨UsLaw.Cfr.T49.«s180.405», "d", some 21⟩], quote := "must be remarked prior to the" },
+        { kind := .duty, who := "owner of cargo tank", what := "retain copy of last exemption in effect during service period", refs := [⟨UsLaw.Cfr.T49.«s180.405», "d", some 21⟩], quote := "must retain at its principal place" },
+        { kind := .prohibition, who := "person", what := "construct new cargo tanks pursuant to such exemption", refs := [⟨UsLaw.Cfr.T49.«s180.405», "d", some 21⟩], quote := "No new construction of cargo tanks" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "d/1", some 22⟩, rules := [{ kind := .duty, who := "manufacturer or owner of cargo tank", what := "determine holding time per § 178.338-9 on tank or design type", refs := [⟨UsLaw.Cfr.T49.«s178.338-9», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.320», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.405», "d", some 21⟩], quote := "holding time must be determined" },
+        { kind := .duty, who := "manufacturer or owner of cargo tank", what := "perform optional test regimen during first shipment if not individually tested", refs := [⟨UsLaw.Cfr.T49.«s178.338-9», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s178.338-9», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s180.405», "d", some 21⟩], quote := "must have the optional test regimen" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "d/2", some 23⟩, rules := [{ kind := .permission, who := "owner or manufacturer of cargo tank", what := "use holding time test for establishing holding time of other liquids", refs := [⟨UsLaw.Cfr.T49.«s180.405», "d", some 21⟩], quote := "may be used as the basis" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "e", some 24⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "remove stenciled exemption number and stamp exemption number on specification plate", refs := [⟨UsLaw.Cfr.T49.«s178.337», "", none⟩], quote := "shall remove the exemption number stenciled" },
+        { kind := .duty, who := "owner of cargo tank", what := "remark cargo tank prior to expiration date of exemption", refs := [⟨UsLaw.Cfr.T49.«s180.405», "e", some 24⟩], quote := "must be remarked prior to the" },
+        { kind := .duty, who := "owner of cargo tank", what := "retain copy of last exemption in effect during service period", refs := [⟨UsLaw.Cfr.T49.«s180.405», "e", some 24⟩], quote := "must retain at the owner's principal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f", some 25⟩, rules := [{ kind := .duty, who := "Registered Inspector or Design Certifying Engineer and owner", what := "examine cargo tank motor vehicle and design for specification compliance", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f", some 25⟩], quote := "shall examine the cargo tank motor" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/1", some 26⟩, rules := [{ kind := .permission, who := "owner of cargo tank", what := "remark and certify cargo tank motor vehicle", cond := ["f/1/i", "f/1/ii", "f/1/iii", "f/1/iv", "f/1/v"], refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/1/i", some 27⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/1/ii", some 28⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/1/iii", some 31⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/1/iv", some 32⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/1/v", some 33⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/5", some 41⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/6", some 46⟩], quote := "may be remarked and certified in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/1/i", some 27⟩, rules := [{ kind := .duty, who := "vacuum-loaded cargo tank", what := "have marked design pressure 25 psig min internal, 15 psig external", amt := "25 psig internal, 15 psig external", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/1", some 26⟩], quote := "marked with a minimum internal design" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/1/ii", some 28⟩, rules := [{ kind := .duty, who := "cargo tank", what := "protect external stop-valve and piping within accident damage protection device", refs := [⟨UsLaw.Cfr.T49.«s178.345-8», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.345-11», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/1", some 26⟩], quote := "must have the stop valve and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/1/ii/A", some 29⟩, rules := [{ kind := .duty, who := "cargo tank in non-corrosive service", what := "equip remote closure activated manually/mechanically and automatically by heat", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/1/ii", some 28⟩], quote := "activated for closure by manual or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/1/ii/B", some 30⟩, rules := [{ kind := .permission, who := "cargo tank in corrosive service", what := "actuate remote means of closure by manual or mechanical means only", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/1/ii", some 28⟩], quote := "may be actuated by manual or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/1/iii", some 31⟩, rules := [{ kind := .duty, who := "cargo tank", what := "locate circumferential reinforcement to achieve required structural integrity", cond := ["unreinforced shell portion exceeds 60 inches"], amt := "60 inches", refs := [⟨UsLaw.Cfr.T49.«s178.345-3», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/1", some 26⟩], quote := "must have the circumferential reinforcement located" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/1/iv", some 32⟩, rules := [{ kind := .permission, who := "cargo tank", what := "have projection containing lading within rear-end or damage protection device", cond := ["projection is as strong as tank shell or head"], refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/1", some 26⟩], quote := "projection from the tank shell or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/1/v", some 33⟩, rules := [{ kind := .permission, who := "cargo tank", what := "be constructed of nickel, titanium, or other ASME materials under exemption", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/1", some 26⟩], quote := "may be constructed of nickel, titanium" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/2", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/2/i", some 35⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "equip external valve outlet with self-closing system", when := "prior to September 1, 1993", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/2", some 34⟩], quote := "Must be equipped with a self-closing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/2/ii", some 36⟩, rules := [{ kind := .permission, who := "owner of cargo tank", what := "remark and certify cargo tank per (f)(5) and (6) after retrofit", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/2", some 34⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/5", some 41⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/6", some 46⟩], quote := "May be remarked and certified in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/3", some 37⟩, rules := [{ kind := .permission, who := "owner of cargo tank", what := "remark and certify pre-August 1, 1981 vacuum-loaded cargo tank", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/1", some 26⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/1/i", some 27⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/5", some 41⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/6", some 46⟩], quote := "may be remarked and certified in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/4", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/4/i", some 39⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "equip external valve outlet with self-closing system", when := "prior to September 1, 1993", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/4", some 38⟩], quote := "Must be equipped with a self-closing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/4/ii", some 40⟩, rules := [{ kind := .permission, who := "owner of cargo tank", what := "remark and certify cargo tank per (f)(5) and (6) after retrofit", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/4", some 38⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/5", some 41⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/6", some 46⟩], quote := "May be remarked and certified in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/5", some 41⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "complete and sign written certification containing specified information", cond := ["determination made under (f)(1), (2), (3), or (4)"], refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/1", some 26⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/2", some 34⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/3", some 37⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/4", some 38⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/5/i", some 42⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/5/ii", some 43⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/5/iii", some 44⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/5/iv", some 45⟩], quote := "shall complete a written certification, in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/5/i", some 42⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "include statement certifying cargo tank conforms to paragraph (f)(1)–(4)", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/5", some 41⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/1", some 26⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/2", some 34⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/3", some 37⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/4", some 38⟩], quote := "A statement certifying that each cargo" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/5/ii", some 43⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "include exemption number, specification number, and tank serial numbers", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/5", some 41⟩], quote := "applicable DOT exemption number, the applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/5/iii", some 44⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "include statement setting forth modifications made for conformance", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/5", some 41⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/1", some 26⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/2", some 34⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/3", some 37⟩, ⟨UsLaw.Cfr.T49.«s180.405», "f/4", some 38⟩], quote := "statement setting forth any modifications made" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/5/iv", some 45⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "include statement identifying certifying person and date of certification", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f/5", some 41⟩], quote := "statement identifying the person certifying the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/6", some 46⟩, rules := [{ kind := .duty, who := "owner of certified cargo tank", what := "remove exemption number and durably mark specification plate with MC-E code", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f", some 25⟩], quote := "shall remove the exemption number stenciled" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/7", some 47⟩, rules := [{ kind := .exemption, who := "cargo tank remarked and certified per paragraph (f)", what := "compliance with § 180.405(c)", refs := [⟨UsLaw.Cfr.T49.«s180.405», "c/1", some 10⟩, ⟨UsLaw.Cfr.T49.«s180.405», "c/2", some 13⟩], quote := "excepted from the provisions of § 180.405(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "f/8", some 48⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "retain certificate and last exemption copy in service plus one year", refs := [⟨UsLaw.Cfr.T49.«s180.405», "f", some 25⟩], quote := "must retain on file at its" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "g/1", some 50⟩, rules := [{ kind := .duty, who := "cargo tank", what := "equip manhole assemblies conforming with § 178.345-5", refs := [⟨UsLaw.Cfr.T49.«s178.345-5», "", none⟩], quote := "must be equipped with manhole assemblies" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "g/2", some 51⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "equip cargo tank with conforming manhole assemblies", exc := ["g/2/i", "g/2/ii", "g/2/iii"], when := "on or before August 31, 1995", refs := [⟨UsLaw.Cfr.T49.«s178.345-5», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.345-5», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s178.345-5», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s178.345-5», "e", some 6⟩, ⟨UsLaw.Cfr.T49.«s180.405», "g/2/i", some 52⟩, ⟨UsLaw.Cfr.T49.«s180.405», "g/2/ii", some 53⟩, ⟨UsLaw.Cfr.T49.«s180.405», "g/2/iii", some 54⟩], quote := "must have the cargo tank equipped" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "g/2/i", some 52⟩, rules := [{ kind := .effect, who := "manhole assembly", what := "considered in compliance with paragraph (g)(2)", refs := [⟨UsLaw.Cfr.T49.«s178.345-5», "", none⟩, ⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.405», "g/2", some 51⟩], quote := "considered to be in compliance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "g/2/ii", some 53⟩, rules := [{ kind := .effect, who := "manhole assemblies on MC 304 and MC 307", what := "considered in compliance with paragraph (g)(2)", refs := [⟨UsLaw.Cfr.T49.«s180.405», "g/2", some 51⟩], quote := "Manhole assemblies on MC 304 and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "g/2/iii", some 54⟩, rules := [{ kind := .effect, who := "manhole assemblies with test pressure 36 psig or greater", what := "considered in compliance with paragraph (g)(2)", amt := "36 psig", refs := [⟨UsLaw.Cfr.T49.«s180.405», "g/2", some 51⟩], quote := "with a test pressure of 36" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "g/3", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "h", some 56⟩, rules := [{ kind := .exemption, who := "reclosing pressure relief valves and frangible or fusible vents", what := "replacement", cond := ["properly functioning"], quote := "need not be replaced" },
+        { kind := .permission, who := "owner of cargo tank", what := "replace reclosing pressure relief valves on MC-specification cargo tanks", refs := [⟨UsLaw.Cfr.T49.«s180.405», "h/1", some 57⟩, ⟨UsLaw.Cfr.T49.«s180.405», "h/2", some 58⟩, ⟨UsLaw.Cfr.T49.«s180.405», "h/3", some 59⟩], quote := "replacement of reclosing pressure relief valves" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "h/1", some 57⟩, rules := [{ kind := .permission, who := "owner of cargo tank", what := "replace reclosing device with superseded-specification compliant device", when := "until August 31, 1998", refs := [⟨UsLaw.Cfr.T49.«s180.405», "g/1", some 50⟩, ⟨UsLaw.Cfr.T49.«s180.405», "g/2", some 51⟩], quote := "may replace a reclosing pressure relief" },
+        { kind := .duty, who := "owner of cargo tank", what := "ensure integral manhole cover complies with paragraph (g)", cond := ["relief device installed as integral part of manhole cover"], refs := [⟨UsLaw.Cfr.T49.«s180.405», "g/1", some 50⟩, ⟨UsLaw.Cfr.T49.«s180.405», "g/2", some 51⟩], quote := "manhole cover must comply with the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "h/2", some 58⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "ensure replacement valve reseats leak-tight and releases at most 1 L", when := "after August 31, 1998", amt := "max 1 L", refs := [⟨UsLaw.Cfr.T49.«s178.345-10», "b/3", some 4⟩], quote := "replacement for any reclosing pressure relief" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "h/3", some 59⟩, rules := [{ kind := .permission, who := "owner of cargo tank", what := "modify reclosing pressure relief devices to more recent specifications", refs := [⟨UsLaw.Cfr.T49.«s180.405», "c/2", some 13⟩], quote := "may elect to modify reclosing pressure" },
+        { kind := .duty, who := "owner of cargo tank", what := "provide original minimum venting capacity on replacement devices", refs := [⟨UsLaw.Cfr.T49.«s178.345-10», "", none⟩], quote := "must provide the minimum venting capacity" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "i", some 60⟩, rules := [{ kind := .duty, who := "person using cargo tank", what := "examine cargo tank after each shipment to determine actual holding time", refs := [⟨UsLaw.Cfr.T49.«s173.318», "g/3", some 69⟩], quote := "must be examined after each shipment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "j", some 61⟩, rules := [{ kind := .prohibition, who := "person", what := "use nonconforming cargo tank for hazardous materials", exc := ["repaired and retested per §§ 180.413 and 180.407"], refs := [⟨UsLaw.Cfr.T49.«s180.413», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.407», "", none⟩], quote := "may not be used to transport" },
+        { kind := .duty, who := "owner of cargo tank", what := "remove, obliterate, or securely cover specification plate", cond := ["tank not in conformance with applicable specification"], refs := [⟨UsLaw.Cfr.T49.«s180.405», "j", some 61⟩], quote := "specification plate on the cargo tank" },
+        { kind := .duty, who := "person withdrawing certification", what := "record and sign conditions necessitating withdrawal on written certificate", refs := [⟨UsLaw.Cfr.T49.«s180.405», "j", some 61⟩], quote := "details of the conditions necessitating withdrawal" },
+        { kind := .duty, who := "vehicle owner", what := "retain certificate for at least 1 year after certification withdrawal", amt := "1 year", refs := [⟨UsLaw.Cfr.T49.«s180.405», "j", some 61⟩], quote := "owner shall retain the certificate for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "k", some 62⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "mark or remark tank with MAWP/design pressure 3 psig or more", amt := "3 psig", quote := "must mark or remark the cargo" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "l/1", some 64⟩, rules := [{ kind := .exemption, who := "cargo tank truck (power unit)", what := "rear bumper or rear-end tank protection device requirements", cond := ["l/1/i", "l/1/ii", "l/1/iii"], when := "until July 1, 1992", refs := [⟨UsLaw.Cfr.T49.«s180.405», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s180.405», "l/1/i", some 65⟩, ⟨UsLaw.Cfr.T49.«s180.405», "l/1/ii", some 66⟩, ⟨UsLaw.Cfr.T49.«s180.405», "l/1/iii", some 67⟩], quote := "does not apply to a cargo" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "l/1/i", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "l/1/ii", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "l/1/iii", some 67⟩, rules := [{ kind := .permission, who := "operator of cargo tank truck", what := "operate empty truck without rear protection one-time to repair facility", quote := "may be operated without the required" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "l/2", some 68⟩, rules := [{ kind := .duty, who := "owner of cargo tank", what := "provide rear accident damage protection device meeting § 178.345-8(d) or bumper", refs := [⟨UsLaw.Cfr.T49.«s178.345-8», "d", some 15⟩, ⟨UsLaw.Cfr.T49.«s180.405», "l/2/i", some 69⟩, ⟨UsLaw.Cfr.T49.«s180.405», "l/2/ii", some 70⟩, ⟨UsLaw.Cfr.T49.«s180.405», "l/2/iii", some 71⟩], quote := "shall be provided with a rear" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "l/2/i", some 69⟩, rules := [{ kind := .duty, who := "rear bumper", what := "be located at least 6 inches rear of lading/loading components", amt := "6 inches", refs := [⟨UsLaw.Cfr.T49.«s180.405», "l/2", some 68⟩], quote := "located at least 6 inches to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "l/2/ii", some 70⟩, rules := [{ kind := .duty, who := "rear bumper", what := "conform in dimensions to § 393.86", refs := [⟨UsLaw.Cfr.T49.«s393.86», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.405», "l/2", some 68⟩], quote := "dimensions of the bumper shall conform" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "l/2/iii", some 71⟩, rules := [{ kind := .duty, who := "rear bumper", what := "be designed in accordance with § 178.345-8(d)(3)", refs := [⟨UsLaw.Cfr.T49.«s178.345-8», "d/3", some 21⟩, ⟨UsLaw.Cfr.T49.«s180.405», "l/2", some 68⟩], quote := "structure of the bumper must be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "m", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "n", some 76⟩, rules := [{ kind := .duty, who := "cargo tank motor vehicle", what := "be equipped with thermal activation means for internal self-closing stop valve", when := "no later than first test after July 1, 1999", amt := "<= 13,247.5 L (3,500 gallons)", refs := [⟨UsLaw.Cfr.T49.«s173.315», "k", some 60⟩, ⟨UsLaw.Cfr.T49.«s178.337-8», "a/4", some 4⟩], quote := "must be equipped with a means" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "o", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "o/1", some 78⟩, rules := [{ kind := .duty, who := "owner of MC 330 or MC 331 cargo tank", what := "equip on-vehicle remote closure for internal stop valve per § 178.337-8(a)(4)", exc := ["used only for carbon dioxide or chlorine service"], when := "on or before October 2, 2006", refs := [⟨UsLaw.Cfr.T49.«s178.337-8», "a/4", some 4⟩], quote := "must equip the cargo tank with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "o/2", some 79⟩, rules := [{ kind := .duty, who := "owner of MC 338 cargo tank motor vehicle", what := "equip shutoff valve with on-vehicle remote automatic closure per § 178.338-11(c)", exc := ["used for argon, CO2, helium, krypton, neon, nitrogen, xenon"], when := "on or before October 2, 2006", refs := [⟨UsLaw.Cfr.T49.«s178.338-11», "c", some 2⟩], quote := "must equip each remotely controlled shutoff" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "m/1", some 73⟩, rules := [{ kind := .duty, who := "cargo tank motor vehicle", what := "have emergency discharge control capability specified in § 173.315(n)", when := "no later than first scheduled test after July 1, 2001", refs := [⟨UsLaw.Cfr.T49.«s173.315», "k", some 60⟩, ⟨UsLaw.Cfr.T49.«s173.315», "n", some 106⟩], quote := "must have an emergency discharge control" },
+        { kind := .duty, who := "Design Certifying Engineer", what := "certify passive shut-off system installed prior to July 1, 2001 meets § 173.315(n)(2)", refs := [⟨UsLaw.Cfr.T49.«s173.315», "n/2", some 108⟩], quote := "must be certified by a Design" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "m/2", some 74⟩, rules := [{ kind := .exemption, who := "cargo tank max 3,500 gal with pre-July 1, 2000 remote shut-off", what := "paragraph (m)(1) emergency discharge control requirements", amt := "13,247.5 L (3,500 gallons)", refs := [⟨UsLaw.Cfr.T49.«s180.405», "m/1", some 73⟩], quote := "requirement in paragraph (m)(1) of this" },
+        { kind := .duty, who := "off-truck remote shut-off device", what := "stop transfer of lading via transmitter carried by qualified attendant", refs := [⟨UsLaw.Cfr.T49.«s180.405», "m/2", some 74⟩], quote := "must be capable of stopping the" },
+        { kind := .duty, who := "off-truck remote shut-off device", what := "undergo daily test at 45.72 meters (150 feet) under § 177.840(o)", amt := "45.72 meters (150 feet)", refs := [⟨UsLaw.Cfr.T49.«s177.840», "o", some 43⟩], quote := "subject to the requirement in §" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.405», "m/3", some 75⟩, rules := [{ kind := .duty, who := "cargo tank motor vehicle", what := "have emergency discharge control capability per §§ 173.315(n) and 177.840", when := "earlier of first test after July 1, 2001 or July 1, 2003", amt := "> 13,247.5 L (3,500 gallons)", refs := [⟨UsLaw.Cfr.T49.«s173.315», "n", some 106⟩, ⟨UsLaw.Cfr.T49.«s177.840», "", none⟩], quote := "must have an emergency discharge control" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 76, some 77, some 78, some 79] }
+
+noncomputable def c_s180_407 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.407»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not fill, offer, or transport overdue cargo tank", exc := ["filled prior to due date"], quote := "may not be filled and offered" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "not subject cargo tank above design pressure or MAWP", exc := ["during a pressure test"], quote := "may not be subjected to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "a/3", some 3⟩, rules := [{ kind := .duty, who := "person witnessing or performing test", what := "meet minimum qualifications in 180.409", refs := [⟨UsLaw.Cfr.T49.«s180.409», "", none⟩], quote := "must meet the minimum qualifications" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "a/4", some 4⟩, rules := [{ kind := .duty, who := "person evaluating cargo tank", what := "evaluate cargo tank under 180.411", refs := [⟨UsLaw.Cfr.T49.«s180.411», "", none⟩], quote := "must be evaluated in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "a/5", some 5⟩, rules := [{ kind := .duty, who := "person", what := "mark cargo tank passing test under 180.415", refs := [⟨UsLaw.Cfr.T49.«s180.415», "", none⟩], quote := "must be marked in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "a/6/i", some 7⟩, rules := [{ kind := .duty, who := "cargo tank owner or operator", what := "repair and retest cargo tank under 180.413", cond := ["cargo tank fails prescribed test", "not removed from service"], refs := [⟨UsLaw.Cfr.T49.«s180.413», "", none⟩], quote := "Be repaired and retested in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "a/6/ii", some 8⟩, rules := [{ kind := .duty, who := "cargo tank owner or operator", what := "remove tank from hazmat service and secure plate", cond := ["cargo tank fails prescribed test", "not repaired and retested"], quote := "Be removed from hazardous materials service" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "a/7", some 9⟩, rules := [{ kind := .permission, who := "person testing or inspecting", what := "use video cameras or fiber optic equipment", cond := ["all required areas can be viewed"], quote := "The use of video cameras or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "b/1", some 11⟩, rules := [{ kind := .duty, who := "cargo tank owner or operator", what := "thickness test damaged areas and repair leaks", cond := ["cargo tank shows dents, leakage, or defects"], refs := [⟨UsLaw.Cfr.T49.«s180.411», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.413», "", none⟩], quote := "must be thickness tested in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "b/2", some 12⟩, rules := [{ kind := .duty, who := "cargo tank owner or operator", what := "pressure test damaged cargo tank under paragraph (g)", cond := ["damage may adversely affect retention capability"], quote := "A damaged cargo tank must be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "b/3", some 13⟩, rules := [{ kind := .duty, who := "cargo tank owner or operator", what := "pressure test cargo tank under paragraph (g)", cond := ["out of hazmat service for year or more"], refs := [⟨UsLaw.Cfr.T49.«s180.407», "g", some 55⟩], quote := "must be pressure tested in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "b/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "b/5", some 15⟩, rules := [{ kind := .duty, who := "cargo tank owner or operator", what := "test and inspect cargo tank under this section", cond := ["Department requires based on probable cause"], quote := "The Department so requires based on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "c", some 16⟩, rules := [{ kind := .duty, who := "cargo tank owner or operator", what := "test and inspect cargo tank per periodic table", refs := [⟨UsLaw.Cfr.T49.«s180.409», "", none⟩], quote := "Each specification cargo tank must be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/1", some 18⟩, rules := [{ kind := .duty, who := "inspector", what := "perform internal inspection or pressure test if precluded", cond := ["external visual inspection precluded"], quote := "Where insulation precludes a complete external" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/2/i", some 20⟩, rules := [{ kind := .duty, who := "inspector", what := "inspect tank shell and heads for defects", quote := "The tank shell and heads must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/2/ii", some 21⟩, rules := [{ kind := .duty, who := "inspector", what := "inspect piping, valves, and gaskets for defects", quote := "The piping, valves, and gaskets must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/2/iii", some 22⟩, rules := [{ kind := .duty, who := "inspector", what := "ensure manhole cover tightening devices operate without leak", quote := "All devices for tightening manhole covers" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/2/iv", some 23⟩, rules := [{ kind := .duty, who := "inspector", what := "inspect and function remote closure and stop valves", quote := "All emergency devices and valves including" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/2/v", some 24⟩, rules := [{ kind := .duty, who := "inspector", what := "replace missing bolts, nuts, and links, tighten loose", quote := "Missing bolts, nuts and fusible links" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/2/vi", some 25⟩, rules := [{ kind := .duty, who := "inspector", what := "ensure required cargo tank markings are legible", quote := "All markings on the cargo tank" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/2/vii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/2/viii", some 27⟩, rules := [{ kind := .duty, who := "inspector", what := "inspect major appurtenances and structural attachments", quote := "All major appurtenances and structural attachments" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/2/ix", some 28⟩, rules := [{ kind := .duty, who := "inspector", what := "inspect fifth wheel area with assembly removed biennially", cond := ["cargo tank transports corrosive lading"], quote := "For cargo tanks transporting lading corrosive" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/3", some 29⟩, rules := [{ kind := .duty, who := "inspector", what := "inspect, remove, and test reclosing relief valves", cond := ["valves carry corrosive lading"], refs := [⟨UsLaw.Cfr.T49.«s180.407», "i/4/x", some 101⟩], quote := "All reclosing pressure relief valves must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/4", some 30⟩, rules := [{ kind := .duty, who := "inspector", what := "thickness test ring stiffeners and air cavities", cond := ["mild or low-alloy steel creates cavities"], quote := "Ring stiffeners or other appurtenances, installed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/5", some 31⟩, rules := [{ kind := .duty, who := "inspector", what := "thickness test corroded or abraded tank wall areas", quote := "Corroded or abraded areas of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/6", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/6/i", some 33⟩, rules := [{ kind := .duty, who := "inspector", what := "visually inspect gaskets on full opening rear head", quote := "Visually inspected for cracks or splits" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/6/ii", some 34⟩, rules := [{ kind := .duty, who := "inspector", what := "replace defective gaskets on full opening rear head", quote := "Replaced if cuts or cracks which" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "d/7", some 35⟩, rules := [{ kind := .duty, who := "inspector", what := "record external visual examination results under 180.417(b)", refs := [⟨UsLaw.Cfr.T49.«s180.417», "b", some 6⟩], quote := "The inspector must record the results" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "e/1", some 37⟩, rules := [{ kind := .duty, who := "cargo tank owner or operator", what := "pressure test tank lacking manhole or internal access", quote := "When the cargo tank is not" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "e/2", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "e/2/i", some 39⟩, rules := [{ kind := .duty, who := "inspector", what := "inspect internal tank shell and heads for defects", quote := "The tank shell and heads must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "e/2/ii", some 40⟩, rules := [{ kind := .duty, who := "inspector", what := "inspect tank liners under paragraph (f)", refs := [⟨UsLaw.Cfr.T49.«s180.407», "f", some 43⟩], quote := "Tank liners must be inspected as" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "e/3", some 41⟩, rules := [{ kind := .duty, who := "inspector", what := "thickness test corroded or abraded internal tank areas", quote := "Corroded or abraded areas of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "e/4", some 42⟩, rules := [{ kind := .duty, who := "inspector", what := "record internal visual inspection results under 180.417(b)", refs := [⟨UsLaw.Cfr.T49.«s180.417», "b", some 6⟩], quote := "The inspector must record the results" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "f", some 43⟩, rules := [{ kind := .duty, who := "cargo tank owner or operator", what := "verify lining integrity at least annually", quote := "The integrity of the lining on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "f/1", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "f/1/i", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "f/1/i/A", some 46⟩, rules := [{ kind := .duty, who := "inspector", what := "use high frequency spark tester producing sufficient voltage", quote := "A high frequency spark tester capable" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "f/1/i/B", some 47⟩, rules := [{ kind := .duty, who := "inspector", what := "use specified probe for elastomeric lining test", amt := "2.4 mm diameter, 30.5 cm leg", quote := "A probe with an “L” shaped" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "f/1/i/C", some 48⟩, rules := [{ kind := .duty, who := "inspector", what := "use steel calibration coupon with test hole", amt := "30.5 cm x 30.5 cm", quote := "A steel calibration coupon 30.5 cm" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "f/1/ii", some 49⟩, rules := [{ kind := .duty, who := "inspector", what := "calibrate spark tester over calibration coupon periodically", quote := "The probe must be passed over" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "f/1/iii", some 50⟩, rules := [{ kind := .duty, who := "inspector", what := "pass probe over lining in uninterrupted stroke", quote := "After calibration, the probe must be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "f/1/iv", some 51⟩, rules := [{ kind := .duty, who := "inspector", what := "repair lining holes using manufacturer or installer procedures", quote := "Holes that are found must be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "f/2", some 52⟩, rules := [{ kind := .duty, who := "inspector", what := "test non-rubber linings using manufacturer or installer procedures", quote := "Linings made of other than rubber" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "f/3", some 53⟩, rules := [{ kind := .duty, who := "inspector", what := "remove degraded liner and thickness test corroded substrate", quote := "Degraded or defective areas of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "f/4", some 54⟩, rules := [{ kind := .duty, who := "inspector", what := "record lining inspection results under 180.417(b)", refs := [⟨UsLaw.Cfr.T49.«s180.417», "b", some 6⟩], quote := "The inspector must record the results" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "g", some 55⟩, rules := [{ kind := .duty, who := "cargo tank owner or operator", what := "pressure test cargo tank wall components", refs := [⟨UsLaw.Cfr.T49.«s178.320», "a", some 0⟩], quote := "All components of the cargo tank" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "g/1", some 56⟩, rules := [{ kind := .duty, who := "inspector", what := "perform external and internal visual inspection", exc := ["MC 338 or no inspection opening"], quote := "As part of the pressure test," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "g/1/ii", some 58⟩, rules := [{ kind := .duty, who := "inspector", what := "remove and bench test self-closing relief valves", refs := [⟨UsLaw.Cfr.T49.«s180.407», "i/4/x", some 101⟩], quote := "All self-closing pressure relief valves, including" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "g/6/i", some 73⟩, rules := [{ kind := .effect, who := "cargo tank with leaky heating system", what := "remain in service as unheated tank", cond := ["structurally sound and no lading leaks"], quote := "The heating system remains in place" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "g/6/ii", some 74⟩, rules := [{ kind := .duty, who := "cargo tank owner or operator", what := "update specification plate to show no heating system", cond := ["heating system does not hold pressure"], quote := "The specification plate heating system information" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "h/1", some 77⟩, rules := [{ kind := .duty, who := "cargo tank owner or operator", what := "perform leakage test per paragraph (c)", refs := [⟨UsLaw.Cfr.T49.«s180.407», "c", some 16⟩], quote := "Each cargo tank must be tested" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "h/1/iii", some 80⟩, rules := [{ kind := .permission, who := "operator", what := "check stop valve leak tightness by meter creep", refs := [⟨UsLaw.Cfr.T49.«s173.315», "k", some 60⟩], quote := "An operator of a specification MC" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "h/1/iv", some 81⟩, rules := [{ kind := .permission, who := "cargo tank owner or operator", what := "leakage test anhydrous ammonia tank at 60 psig", amt := "414 kPa, 60 psig", quote := "An MC 330 or MC 331" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "h/1/v", some 82⟩, rules := [{ kind := .duty, who := "cargo tank owner or operator", what := "leakage test non-specification cargo tank", amt := "16.6 kPa, 2.4 psig", refs := [⟨UsLaw.Cfr.T49.«s173.8», "d", some 3⟩], quote := "A non-specification cargo tank required by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "i/4/vi", some 97⟩, rules := [{ kind := .duty, who := "inspector", what := "perform thickness testing around appurtenance attachments", quote := "Areas around appurtenance attachments;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "i/4/vii", some 98⟩, rules := [{ kind := .duty, who := "inspector", what := "perform thickness testing near fifth wheel attachments", quote := "Areas near upper coupler (fifth wheel)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "i/4/viii", some 99⟩, rules := [{ kind := .duty, who := "inspector", what := "perform thickness testing near suspension attachments", quote := "Areas near suspension system attachments and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "i/4/ix", some 100⟩, rules := [{ kind := .duty, who := "inspector", what := "perform thickness testing at known thin areas", quote := "Known thin areas in the tank" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "i/4/x", some 101⟩, rules := [{ kind := .duty, who := "inspector", what := "perform thickness testing at carbon steel connecting structures", quote := "Connecting structures joining multiple cargo tanks" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "j/1", some 111⟩, rules := [{ kind := .duty, who := "inspector", what := "test relief valve to open and reseat", quote := "Each self-closing pressure relief valve must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "j/1/i/A", some 113⟩, rules := [{ kind := .duty, who := "inspector", what := "test MC 306 relief valve opening and reseating", amt := "3 psi to 4.4 psi, >= 2.7 psi", quote := "With MC 306 reclosing pressure relief" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "j/1/i/B", some 114⟩, rules := [{ kind := .duty, who := "inspector", what := "test modified relief valve to DOT 406 pressures", refs := [⟨UsLaw.Cfr.T49.«s178.346-3», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.405», "c", some 9⟩], quote := "With reclosing pressure relief valves modified" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "j/2", some 124⟩, rules := [{ kind := .duty, who := "inspector", what := "test normal vents according to manufacturer criteria", quote := "Normal vents (1 psig vents) must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.407», "j/3", some 125⟩, rules := [{ kind := .duty, who := "cargo tank owner or operator", what := "repair or replace failed or untested relief devices", quote := "Self-closing pressure relief devices not tested" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 58, some 73, some 74, some 77, some 80, some 81, some 82, some 97, some 98, some 99, some 100, some 101, some 111, some 113, some 114, some 124, some 125] }
+
+noncomputable def c_s180_409 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.409»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s180.409», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.409», "a/1", some 1⟩, rules := [{ kind := .duty, who := "inspector or tester", what := "register with FMCSA under subpart F", refs := [⟨UsLaw.Cfr.T49.«s180.407», "c", some 16⟩], quote := "Be registered with the Federal Motor" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.409», "a/2", some 2⟩, rules := [{ kind := .duty, who := "inspector or tester", what := "be familiar with DOT tanks and trained", refs := [⟨UsLaw.Cfr.T49.«s180.407», "c", some 16⟩], quote := "Be familiar with DOT-specification cargo tanks" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.409», "a/3", some 3⟩, rules := [{ kind := .duty, who := "inspector or tester", what := "meet definition of Registered Inspector", refs := [⟨UsLaw.Cfr.T49.«s180.407», "c", some 16⟩, ⟨UsLaw.Cfr.T49.«s171.8», "", none⟩], quote := "Have the training and experience required" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.409», "b", some 4⟩, rules := [{ kind := .exemption, who := "person inspecting small petroleum tank", what := "Registered Inspector education and experience rules", cond := ["performs only visual inspections and leakage tests", "owns or operates cargo tank motor vehicle", "vehicle under 13250 L capacity", "used exclusively for flammable petroleum"], refs := [⟨UsLaw.Cfr.T49.«s171.8», "", none⟩], quote := "is not required to meet the" },
+        { kind := .duty, who := "person inspecting small petroleum tank", what := "have knowledge, perform required tests, register", cond := ["performs visual inspections or leakage tests"], quote := "must have the knowledge and ability" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.409», "c", some 5⟩, rules := [{ kind := .exemption, who := "person inspecting non-bulk petroleum tank", what := "registration requirements under subpart F", cond := ["performs only visual inspections and tests", "tank permanently mounted non-bulk", "owned or operated by that person", "tank authorized by § 173.8(c)"], refs := [⟨UsLaw.Cfr.T49.«s173.8», "c", some 2⟩], quote := "is not required to be registered" },
+        { kind := .exemption, who := "report signer for non-bulk petroleum tank", what := "registration requirements under subpart F", refs := [⟨UsLaw.Cfr.T49.«s180.417», "b", some 6⟩], quote := "is not required to be registered." },
+        { kind := .duty, who := "person inspecting non-bulk petroleum tank", what := "have knowledge and ability and perform properly", cond := ["performs inspections or signs reports"], quote := "must have the knowledge and ability" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.409», "d", some 6⟩, rules := [{ kind := .permission, who := "motor carrier or tank owner", what := "use non-Registered Inspector employee for pressure retest", cond := ["employer meets paragraph (a)", "employee meets d/1", "employer submits certification under d/2", "employer retains qualifications under d/3"], refs := [⟨UsLaw.Cfr.T49.«s180.409», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s180.407», "g", some 55⟩, ⟨UsLaw.Cfr.T49.«s180.409», "d/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s180.409», "d/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s180.409», "d/3", some 9⟩], quote := "may use an employee who is" },
+        { kind := .duty, who := "motor carrier or tank owner", what := "accomplish visual inspections by Registered Inspector", refs := [⟨UsLaw.Cfr.T49.«s180.407», "g", some 55⟩], quote := "External and internal visual inspections must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.409», "d/1", some 7⟩, rules := [{ kind := .duty, who := "employee tester", what := "be familiar with tank and trained", quote := "The employee is familiar with the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.409», "d/2", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "submit certification of employee qualifications to PHMSA", quote := "The employer submits certification that such" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.409», "d/3", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "retain tester qualifications copy with required documents", refs := [⟨UsLaw.Cfr.T49.«s180.417», "b", some 6⟩], quote := "The employer retains a copy of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s180_411 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.411»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s180.411», "a", some 0⟩, rules := [{ kind := .prohibition, who := "cargo tank", what := "thickness less than prescribed in applicable specification", scope := "corroded or abraded areas", quote := "The minimum thickness may not be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.411», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.411», "b/1", some 2⟩, rules := [{ kind := .effect, who := "cargo tank dent depth", what := "maximum depth 1/2 inch at welds", scope := "dents at or including a weld", quote := "maximum allowable depth is 1/2 inch." },
+        { kind := .effect, who := "cargo tank dent depth", what := "maximum depth 1/10 greatest dimension up-to-1-inch", amt := "1 inch", scope := "dents away from welds", quote := "maximum allowable depth is 1/10" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.411», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "cargo tank", what := "thickness beneath cut or gouge below specification", quote := "The minimum thickness remaining beneath a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.411», "c", some 4⟩, rules := [{ kind := .duty, who := "person responsible", what := "take cargo tank out of hazmat service", cond := ["weld defect or structural defect exists"], when := "until repaired", quote := "must be taken out of hazardous" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.411», "d", some 5⟩, rules := [{ kind := .duty, who := "person responsible", what := "properly repair all leakage sources", when := "prior to returning tank to service", quote := "All sources of leakage must be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.411», "e", some 6⟩, rules := [{ kind := .duty, who := "person responsible", what := "repair or replace failed pressure relief valve", cond := ["fails to open and reclose properly"], quote := "must be repaired or replaced." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.411», "f", some 7⟩, rules := [{ kind := .duty, who := "person responsible", what := "properly repair liner defect shown by test", quote := "Any defect shown by the test" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.411», "g", some 8⟩, rules := [{ kind := .duty, who := "person responsible", what := "properly repair tank failing pressure test acceptance", quote := "must be properly repaired." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s180_413 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.413»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "a", some 0⟩, rules := [{ kind := .duty, who := "person working on cargo tank", what := "perform work in conformance with section", quote := "Any repair, modification, stretching, rebarrelling," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "a/1", some 1⟩, rules := [{ kind := .duty, who := "repair facility", what := "hold National Board R stamp and follow NBIC", exc := ["otherwise provided in section"], quote := "must be performed by a repair" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "a/1/i/A", some 3⟩, rules := [{ kind := .permission, who := "cargo tank manufacturer", what := "perform work on non-ASME tanks using U-stamp", cond := ["holds ASME Certificate with U stamp", "uses quality control procedures"], quote := "A cargo tank manufacturer holding a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "a/1/i/B", some 4⟩, rules := [{ kind := .permission, who := "repair facility", what := "perform work on non-ASME tanks using R-stamp", cond := ["holds National Board Certificate with R-stamp", "uses quality control procedures"], quote := "A repair facility holding a valid" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "a/1/ii", some 5⟩, rules := [{ kind := .exemption, who := "non-ASME stamped cargo tank", what := "inspector certification, R-1 form, and R stamp", quote := "may be done without certification by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "a/1/iii", some 6⟩, rules := [{ kind := .permission, who := "Canadian facility", what := "repair DOT specification cargo tank under TDG", cond := ["holds provincial certificate", "registered under TDG for TC spec", "uses quality control procedures"], refs := [⟨UsLaw.Cfr.T49.«s180.403», "", none⟩, ⟨UsLaw.Cfr.T49.«s171.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.413», "a/1/iii/A", some 7⟩, ⟨UsLaw.Cfr.T49.«s180.413», "a/1/iii/B", some 8⟩, ⟨UsLaw.Cfr.T49.«s180.413», "a/1/iii/C", some 9⟩], quote := "may be performed by a facility" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "a/1/iii/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "a/1/iii/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "a/1/iii/C", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "a/2", some 10⟩, rules := [{ kind := .duty, who := "person working on cargo tank", what := "empty vehicle of hazardous material lading", when := "prior to repair, modification, or mounting", quote := "the cargo tank motor vehicle must" },
+        { kind := .duty, who := "person working on cargo tank", what := "clean residue and purge vapors of hazard", cond := ["vehicle transports flammable or toxic lading"], when := "prior to repair, modification, or mounting", quote := "cargo tank motor vehicles used to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "a/3", some 11⟩, rules := [{ kind := .duty, who := "person working on cargo tank", what := "register in accordance with subpart F", quote := "must be registered in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "b", some 12⟩, rules := [{ kind := .duty, who := "person repairing cargo tank", what := "determine suitability by testing under spec or § 180.407(g)(1)(iv)", refs := [⟨UsLaw.Cfr.T49.«s180.407», "g/1/iv", some 60⟩], quote := "The suitability of each repair affecting" },
+        { kind := .duty, who := "person repairing cargo tank", what := "certify shell or head welding by Registered Inspector", exc := ["repair performed by Canadian facility under (a)(1)(iii)"], refs := [⟨UsLaw.Cfr.T49.«s180.413», "a/1/iii", some 6⟩], quote := "each repair of a cargo tank" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "b/1", some 13⟩, rules := [{ kind := .duty, who := "person repairing cargo tank", what := "repair DOT 406/407/412 tanks under current spec", quote := "DOT 406, DOT 407, and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "b/2", some 14⟩, rules := [{ kind := .duty, who := "person repairing cargo tank", what := "repair MC 300-series tanks under original or DOT 406", quote := "MC 300, MC 301, MC" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "b/3", some 15⟩, rules := [{ kind := .duty, who := "person repairing cargo tank", what := "repair MC 304/307 tanks under original or DOT 407", quote := "MC 304 and MC 307" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "b/4", some 16⟩, rules := [{ kind := .duty, who := "person repairing cargo tank", what := "repair MC 310-312 tanks under original or DOT 412", quote := "MC 310, MC 311, and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "b/5", some 17⟩, rules := [{ kind := .duty, who := "person repairing cargo tank", what := "repair MC 338 tanks under current spec", quote := "MC 338 cargo tanks must be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "b/6", some 18⟩, rules := [{ kind := .duty, who := "person repairing cargo tank", what := "repair MC 330/331 tanks under TB-2 and NBIC", refs := [⟨UsLaw.Cfr.T49.«s171.7», "", none⟩], quote := "MC 330 and MC 331" },
+        { kind := .duty, who := "person repairing cargo tank", what := "meet § 178.337-16 inspection, test, and heat treatment", exc := ["postweld heat treatment after minor weld repairs"], refs := [⟨UsLaw.Cfr.T49.«s178.337-16», "", none⟩], quote := "Each cargo tank having cracks or" },
+        { kind := .duty, who := "person repairing cargo tank", what := "re-examine affected area by wet fluorescent magnetic particle", cond := ["defects revealed by wet fluorescent magnetic particle"], when := "after hydrostatic testing", quote := "affected area of the cargo tank" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "c", some 19⟩, rules := [{ kind := .duty, who := "person servicing cargo tank", what := "install component in accordance with applicable specification", when := "before cargo tank returned to service", quote := "that component must be installed in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "c/1", some 20⟩, rules := [{ kind := .duty, who := "person servicing cargo tank", what := "test repaired or replaced component for leaks", cond := ["does not involve welding on wall"], refs := [⟨UsLaw.Cfr.T49.«s180.407», "h/1", some 77⟩], quote := "the repaired or replaced piping, valve," },
+        { kind := .permission, who := "person servicing cargo tank", what := "test hose before or after installation", quote := "A hose may be tested before" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "c/2", some 21⟩, rules := [{ kind := .duty, who := "person servicing cargo tank", what := "pressure test tank under spec or § 180.407(g)(1)(iv)", cond := ["repair involves welding on cargo tank wall"], refs := [⟨UsLaw.Cfr.T49.«s180.407», "g/1/iv", some 60⟩], quote := "the cargo tank must be pressure" },
+        { kind := .duty, who := "person servicing cargo tank", what := "test affected piping, valve, or fitting under (c)(1)", cond := ["repair involves welding on cargo tank wall"], refs := [⟨UsLaw.Cfr.T49.«s180.413», "c/1", some 20⟩], quote := "In addition, the affected piping, valve," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "c/3", some 22⟩, rules := [{ kind := .exemption, who := "hoses in liquefied compressed gas service", what := "testing requirements under paragraph (c)", exc := ["carbon dioxide service"], refs := [⟨UsLaw.Cfr.T49.«s180.413», "c", some 19⟩, ⟨UsLaw.Cfr.T49.«s180.416», "f", some 10⟩], quote := "Hoses on cargo tanks in dedicated" },
+        { kind := .duty, who := "person servicing cargo tank", what := "test hoses in accordance with § 180.416(f)", refs := [⟨UsLaw.Cfr.T49.«s180.416», "f", some 10⟩], quote := "but must be tested in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d/1", some 24⟩, rules := [{ kind := .duty, who := "Design Certifying Engineer", what := "certify vehicle design meets structural integrity and damage rules", quote := "The design of the modified, stretched," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d/2", some 25⟩, rules := [{ kind := .duty, who := "person modifying cargo tank", what := "ensure material and equipment meet current spec requirements", exc := ["paragraph (d)(2)(v) applies"], refs := [⟨UsLaw.Cfr.T49.«s180.413», "d/2/v", some 30⟩, ⟨UsLaw.Cfr.T49.«s178.337-3», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.338-3», "", none⟩, ⟨UsLaw.Cfr.T49.«s178.345-3», "", none⟩], quote := "all new material and equipment affected" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d/2/i", some 26⟩, rules := [{ kind := .duty, who := "person modifying cargo tank", what := "conform MC 300-306 modifications to DOT 406", when := "after August 31, 1995", quote := "thereafter to specification DOT 406 only;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d/2/ii", some 27⟩, rules := [{ kind := .duty, who := "person modifying cargo tank", what := "conform MC 304/307 modifications to DOT 407", when := "after August 31, 1995", quote := "thereafter to specification DOT 407 only;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d/2/iii", some 28⟩, rules := [{ kind := .duty, who := "person modifying cargo tank", what := "conform MC 310-312 modifications to DOT 412", when := "after August 31, 1995", quote := "thereafter to specification DOT 412 only;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d/2/iv", some 29⟩, rules := [{ kind := .duty, who := "person modifying cargo tank", what := "conform MC 330 modifications to MC 331", quote := "For specification MC 330 cargo tanks," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d/2/v", some 30⟩, rules := [{ kind := .duty, who := "person modifying cargo tank", what := "conform MC 338 modifications to MC 338", quote := "For specification MC 338 cargo tanks," },
+        { kind := .permission, who := "person modifying cargo tank", what := "conform authorized MC 338 modifications to ASME Code", cond := ["structural integrity equivalent to original"], refs := [⟨UsLaw.Cfr.T49.«s180.405», "d", some 21⟩], quote := "structural modifications to MC 338 cargo" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d/3", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d/3/i", some 32⟩, rules := [{ kind := .duty, who := "modifier, stretcher, or rebarreller", what := "have knowledge of original design concept", quote := "Have knowledge of the original design" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d/3/ii", some 33⟩, rules := [{ kind := .duty, who := "modifier, stretcher, or rebarreller", what := "assure compliance with structural integrity, venting, damage protection", quote := "Assure compliance of the rebuilt cargo" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d/3/iii", some 34⟩, rules := [{ kind := .duty, who := "modifier, stretcher, or rebarreller", what := "assure compliance with FMCSR for newly installed equipment", quote := "Assure compliance with all applicable Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d/3/iv", some 35⟩, rules := [{ kind := .duty, who := "modifier, stretcher, or rebarreller", what := "test suitability of work affecting lading retention", refs := [⟨UsLaw.Cfr.T49.«s180.407», "g/1/iv", some 60⟩], quote := "Assure the suitability of each modification," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d/3/v", some 36⟩, rules := [{ kind := .duty, who := "modifier, stretcher, or rebarreller", what := "install supplemental specification plate or nameplate", cond := ["modification changes specification plate information"], quote := "requires the installation of a supplemental" },
+        { kind := .duty, who := "modifier, stretcher, or rebarreller", what := "install supplemental plate immediately adjacent to existing plate", quote := "The supplemental plates must be installed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d/3/vi", some 37⟩, rules := [{ kind := .duty, who := "modifier, stretcher, or rebarreller", what := "install variable plate and replace specification on original", scope := "on a variable specification cargo tank", quote := "On a variable specification cargo tank," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "d/4", some 38⟩, rules := [{ kind := .duty, who := "Registered Inspector", what := "certify modified tank conforms by issuing compliance certificate", quote := "A Registered Inspector must certify that" },
+        { kind := .duty, who := "Registered Inspector", what := "enter registration number on certificate of compliance", quote := "The registration number of the Registered" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "e", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "e/1", some 40⟩, rules := [{ kind := .duty, who := "Design Certifying Engineer", what := "certify mounting under paragraph (d)(2)", cond := ["mounting involves shell welding or attachment changes"], refs := [⟨UsLaw.Cfr.T49.«s180.413», "d/2", some 25⟩], quote := "Performed as required by paragraph (d)(2)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "e/2", some 41⟩, rules := [{ kind := .duty, who := "person mounting cargo tank", what := "mount under chassis specification and Registered Inspector supervision", cond := ["mounting lacks shell welding and attachment changes"], quote := "In accordance with the original specification" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.413», "f", some 42⟩, rules := [{ kind := .duty, who := "cargo tank owner", what := "retain repair, modification, and test records", when := "during service and for 1 year thereafter", quote := "Each owner of a cargo tank" },
+        { kind := .duty, who := "motor carrier", what := "retain repair and modification records at principal business", cond := ["carrier is not tank owner"], when := "during period vehicle is in service", quote := "Copies of these records must be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
+
+noncomputable def c_s180_415 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s180.415»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s180.415», "a", some 0⟩, rules := [{ kind := .duty, who := "person testing cargo tank", what := "mark cargo tank completing test and inspection requirements", refs := [⟨UsLaw.Cfr.T49.«s180.407», "", none⟩], quote := "Each cargo tank successfully completing the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.415», "b", some 1⟩, rules := [{ kind := .duty, who := "person marking cargo tank", what := "mark tank durably and legibly in English with date and test", quote := "Each cargo tank must be durably" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.415», "b/1", some 2⟩, rules := [{ kind := .duty, who := "person marking cargo tank", what := "ensure date is readily identifiable with test or inspection", quote := "The date must be readily identifiable" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.415», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person marking cargo tank", what := "place markings at least 32 mm high near plate or front head", amt := "32 mm", quote := "markings must be in letters and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.415», "b/3", some 4⟩, rules := [{ kind := .permission, who := "person marking cargo tank", what := "abbreviate type of test or inspection per list", refs := [⟨UsLaw.Cfr.T49.«s180.415», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T49.«s180.415», "b/3/ii", some 6⟩, ⟨UsLaw.Cfr.T49.«s180.415», "b/3/iii", some 7⟩, ⟨UsLaw.Cfr.T49.«s180.415», "b/3/iv", some 8⟩, ⟨UsLaw.Cfr.T49.«s180.415», "b/3/v", some 9⟩, ⟨UsLaw.Cfr.T49.«s180.415», "b/3/vi", some 10⟩, ⟨UsLaw.Cfr.T49.«s180.415», "b/3/vii", some 11⟩], quote := "The type of test or inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.415», "b/3/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.415», "b/3/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.415», "b/3/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.415», "b/3/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.415», "b/3/v", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.415», "b/3/vi", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.415», "b/3/vii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s180.415», "c", some 12⟩, rules := [{ kind := .permission, who := "person marking cargo tank", what := "use one set of markings for identical tanks tested together", scope := "multiple cargo tanks with same specification", quote := "one set of test and inspection" },
+        { kind := .duty, who := "person marking cargo tank", what := "mark cargo tanks in order from front to rear", scope := "multiple cargo tanks with different specifications", quote := "markings must appear in the order" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def all : List Coverage := [c_s179_202_13, c_s179_202_3, c_s179_202_4, c_s179_202_5, c_s179_202_6, c_s179_202_7, c_s179_202_8, c_s179_202_9, c_s179_22, c_s179_220_10, c_s179_220_11, c_s179_220_13, c_s179_220_14, c_s179_220_15, c_s179_220_16, c_s179_220_17, c_s179_220_18, c_s179_220_20, c_s179_220_22, c_s179_220_23, c_s179_220_24, c_s179_220_25, c_s179_220_26, c_s179_220_3, c_s179_220_4, c_s179_220_6, c_s179_220_7, c_s179_220_8, c_s179_220_9, c_s179_221_1, c_s179_24, c_s179_3, c_s179_300_10, c_s179_300_12, c_s179_300_13, c_s179_300_14, c_s179_300_15, c_s179_300_16, c_s179_300_17, c_s179_300_18, c_s179_300_19, c_s179_300_20, c_s179_300_3, c_s179_300_4, c_s179_300_6, c_s179_300_7, c_s179_300_8, c_s179_300_9, c_s179_301, c_s179_302, c_s179_4, c_s179_400_1, c_s179_400_10, c_s179_400_11, c_s179_400_12, c_s179_400_13, c_s179_400_14, c_s179_400_15, c_s179_400_16, c_s179_400_17, c_s179_400_18, c_s179_400_19, c_s179_400_20, c_s179_400_21, c_s179_400_22, c_s179_400_23, c_s179_400_24, c_s179_400_25, c_s179_400_3, c_s179_400_4, c_s179_400_5, c_s179_400_6, c_s179_400_7, c_s179_400_8, c_s179_400_9, c_s179_401_1, c_s179_5, c_s179_500_10, c_s179_500_11, c_s179_500_12, c_s179_500_13, c_s179_500_14, c_s179_500_15, c_s179_500_16, c_s179_500_17, c_s179_500_18, c_s179_500_3, c_s179_500_4, c_s179_500_5, c_s179_500_6, c_s179_500_7, c_s179_500_8, c_s179_6, c_s179_7, c_s179_8, c_s180_1, c_s180_2, c_s180_201, c_s180_203, c_s180_205, c_s180_207, c_s180_209, c_s180_211, c_s180_212, c_s180_213, c_s180_215, c_s180_217, c_s180_3, c_s180_350, c_s180_351, c_s180_352, c_s180_401, c_s180_402, c_s180_403, c_s180_405, c_s180_407, c_s180_409, c_s180_411, c_s180_413, c_s180_415]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s178_60, c_s178_600, c_s178_601, c_s178_602, c_s178_603, c_s178_604, c_s178_605, c_s178_606, c_s178_607, c_s178_608, c_s178_609, c_s178_61].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s178_65, c_s178_68, c_s178_69, c_s178_70, c_s178_700, c_s178_702, c_s178_703, c_s178_704, c_s178_705, c_s178_706, c_s178_707].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s178_708, c_s178_709, c_s178_71, c_s178_710, c_s178_74, c_s178_75, c_s178_800, c_s178_801].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s178_802, c_s178_803, c_s178_810, c_s178_811, c_s178_812, c_s178_813, c_s178_814, c_s178_815, c_s178_816, c_s178_817, c_s178_818, c_s178_819, c_s178_900, c_s178_905, c_s178_910, c_s178_915, c_s178_920, c_s178_925, c_s178_930, c_s178_935, c_s178_940, c_s178_950, c_s178_955, c_s178_960, c_s178_965, c_s178_970, c_s178_975, c_s178_980].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s178_985, c_s179_1, c_s179_10, c_s179_11, c_s179_12, c_s179_13, c_s179_14, c_s179_15, c_s179_16, c_s179_18, c_s179_2, c_s179_20, c_s179_3, c_s179_4, c_s179_5, c_s179_6, c_s179_7, c_s179_8, c_p179_app_Appendix_A_to_Part_179, c_p179_app_Appendix_B_to_Part_179, c_p180_app_Appendix_A_to_Part_180, c_p180_app_Appendix_B_to_Part_180, c_p180_app_Appendix_C_to_Part_180, c_p180_app_Appendix_D_to_Part_180, c_p191_app_Appendix_A_to_Part_191, c_s179_100_10, c_s179_100_12, c_s179_100_13, c_s179_100_14, c_s179_100_16, c_s179_100_17, c_s179_100_18, c_s179_100_19, c_s179_100_20, c_s179_100_3, c_s179_100_4, c_s179_100_6, c_s179_100_7, c_s179_100_8, c_s179_100_9, c_s179_101_1, c_s179_102, c_s179_102_1, c_s179_102_17, c_s179_102_2, c_s179_102_3, c_s179_102_4, c_s179_103, c_s179_103_1, c_s179_103_2, c_s179_103_3, c_s179_103_4, c_s179_103_5, c_s179_200_10, c_s179_200_11, c_s179_200_13, c_s179_200_14, c_s179_200_15, c_s179_200_16, c_s179_200_17].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s179_200_19].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s179_202_13, c_s179_202_3, c_s179_202_4, c_s179_202_5, c_s179_202_6, c_s179_202_7, c_s179_202_8, c_s179_202_9, c_s179_22, c_s179_220_10, c_s179_220_11, c_s179_220_13, c_s179_220_14, c_s179_220_15, c_s179_220_16, c_s179_220_17, c_s179_220_18, c_s179_220_20, c_s179_220_22, c_s179_220_23, c_s179_220_24, c_s179_220_25, c_s179_220_26, c_s179_220_3, c_s179_220_4, c_s179_220_6, c_s179_220_7, c_s179_220_8, c_s179_220_9, c_s179_221_1, c_s179_24, c_s179_3, c_s179_300_10, c_s179_300_12, c_s179_300_13, c_s179_300_14, c_s179_300_15, c_s179_300_16, c_s179_300_17, c_s179_300_18, c_s179_300_19, c_s179_300_20, c_s179_300_3, c_s179_300_4, c_s179_300_6, c_s179_300_7, c_s179_300_8, c_s179_300_9, c_s179_301, c_s179_302, c_s179_4, c_s179_400_1, c_s179_400_10, c_s179_400_11, c_s179_400_12, c_s179_400_13, c_s179_400_14, c_s179_400_15, c_s179_400_16, c_s179_400_17, c_s179_400_18, c_s179_400_19, c_s179_400_20, c_s179_400_21, c_s179_400_22, c_s179_400_23, c_s179_400_24, c_s179_400_25, c_s179_400_3, c_s179_400_4, c_s179_400_5, c_s179_400_6, c_s179_400_7, c_s179_400_8, c_s179_400_9, c_s179_401_1, c_s179_5, c_s179_500_10, c_s179_500_11, c_s179_500_12].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s179_500_13, c_s179_500_14, c_s179_500_15, c_s179_500_16, c_s179_500_17, c_s179_500_18, c_s179_500_3, c_s179_500_4, c_s179_500_5, c_s179_500_6, c_s179_500_7, c_s179_500_8, c_s179_6, c_s179_7, c_s179_8, c_s180_1, c_s180_2, c_s180_201, c_s180_203, c_s180_205, c_s180_207, c_s180_209, c_s180_211, c_s180_212, c_s180_213, c_s180_215].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s180_217, c_s180_3, c_s180_350, c_s180_351, c_s180_352, c_s180_401, c_s180_402, c_s180_403, c_s180_405, c_s180_407, c_s180_409, c_s180_411, c_s180_413, c_s180_415].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T49.N69

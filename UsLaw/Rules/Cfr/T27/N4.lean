@@ -2,3202 +2,1492 @@ import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T27.S0
 import UsLaw.Cfr.T27.S1
 import UsLaw.Cfr.T27.S10
+import UsLaw.Cfr.T27.S2
+import UsLaw.Cfr.T27.S3
+import UsLaw.Cfr.T27.S5
+import UsLaw.Cfr.T27.S6
 import UsLaw.Cfr.T27.S9
+import UsLaw.Usc.T19.S0
+import UsLaw.Usc.T19.S4
+import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T26.S4
 
 namespace UsLaw.Rules.Cfr.T27.N4
 open UsLaw
 
-noncomputable def c_s9_243 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.243»,
+noncomputable def c_s19_453 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.453»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "a", some 0⟩, rules := [{ kind := .definition, who := "“Paso Robles Highlands District” and “Paso Robles Highlands”", what := "terms of viticultural significance", scope := "/us/cfr/t27/pt4", quote := "“Paso Robles Highlands District” and “Paso Robles Highlands” are" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "b", some 1⟩, rules := [{ kind := .other, who := "Paso Robles Highlands District viticultural area boundary", what := "USGS topographic maps used to determine boundaries", refs := [⟨UsLaw.Cfr.T27.«s9.243», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.243», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.243», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.243», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.243», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.243», "b/6", some 7⟩], quote := "The six United States Geological Survey" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c", some 8⟩, rules := [{ kind := .effect, who := "Paso Robles Highlands District viticultural area", what := "located in San Luis Obispo County, California", refs := [⟨UsLaw.Cfr.T27.«s9.243», "c/1", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/2", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/3", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/4", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/5", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/6", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/7", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/8", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/9", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/10", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/11", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/12", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/13", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/14", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/15", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/16", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.243», "c/17", some 25⟩], quote := "The Paso Robles Highlands District viticultural area is located" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/6", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/7", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/8", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/9", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/10", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/11", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/12", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/13", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/14", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/15", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/16", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.243», "c/17", some 25⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s9_244 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.244»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "a", some 0⟩, rules := [{ kind := .definition, who := "“Paso Robles Willow Creek District”", what := "term of viticultural significance", scope := "/us/cfr/t27/pt4", quote := "“Paso Robles Willow Creek District” is a term" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "b", some 1⟩, rules := [{ kind := .other, who := "Paso Robles Willow Creek District viticultural area boundary", what := "USGS topographic maps used to determine boundaries", refs := [⟨UsLaw.Cfr.T27.«s9.244», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.244», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.244», "b/3", some 4⟩], quote := "The three United States Geological Survey" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c", some 5⟩, rules := [{ kind := .effect, who := "Paso Robles Willow Creek District", what := "located in San Luis Obispo County, California", refs := [⟨UsLaw.Cfr.T27.«s9.244», "c/1", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/2", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/3", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/4", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/5", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/6", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/7", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/8", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/9", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/10", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/11", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/12", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/13", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/14", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/15", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/16", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/17", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/18", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/19", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/20", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/21", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/22", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/23", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/24", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.244», "c/25", some 30⟩], quote := "The Paso Robles Willow Creek District is located" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/7", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/8", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/9", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/10", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/11", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/12", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/13", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/14", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/15", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/16", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/17", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/18", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/19", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/20", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/21", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/22", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/23", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/24", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.244», "c/25", some 30⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
-
-noncomputable def c_s9_245 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.245»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "a", some 0⟩, rules := [{ kind := .definition, who := "“San Juan Creek”", what := "term of viticultural significance", scope := "/us/cfr/t27/pt4", quote := "“San Juan Creek” is a term of viticultural" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "b", some 1⟩, rules := [{ kind := .other, who := "San Juan Creek viticultural area boundary", what := "USGS topographic maps used to determine boundaries", refs := [⟨UsLaw.Cfr.T27.«s9.245», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.245», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.245», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.245», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.245», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.245», "b/6", some 7⟩], quote := "The six United States Geological Survey" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c", some 8⟩, rules := [{ kind := .effect, who := "San Juan Creek viticultural area", what := "located in San Luis Obispo County, California", refs := [⟨UsLaw.Cfr.T27.«s9.245», "c/1", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/2", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/3", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/4", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/5", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/6", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/7", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/8", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/9", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/10", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/11", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/12", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/13", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/14", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/15", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/16", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/17", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/18", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/19", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/20", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/21", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.245», "c/22", some 30⟩], quote := "The San Juan Creek viticultural area is located" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/6", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/7", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/8", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/9", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/10", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/11", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/12", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/13", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/14", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/15", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/16", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/17", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/18", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/19", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/20", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/21", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.245», "c/22", some 30⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
-
-noncomputable def c_s9_246 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.246»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.246», "a", some 0⟩, rules := [{ kind := .definition, who := "“San Miguel District”", what := "name of viticultural area and term of viticultural significance", quote := "“San Miguel District” is a term" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.246», "b", some 1⟩, rules := [{ kind := .other, who := "approved maps", what := "USGS maps used to determine boundary of viticultural area", quote := "The three United States Geological Survey" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.246», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.246», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.246», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.246», "c", some 5⟩, rules := [{ kind := .effect, who := "San Miguel District boundary", what := "boundary description located in San Luis Obispo County, California", quote := "The San Miguel District is located" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.246», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.246», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.246», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.246», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.246», "c/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.246», "c/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.246», "c/7", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.246», "c/8", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.246», "c/9", some 14⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s9_247 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.247»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "a", some 0⟩, rules := [{ kind := .definition, who := "“Santa Margarita Ranch”", what := "name of viticultural area and term of viticultural significance", quote := "“Santa Margarita Ranch” is a term" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "b", some 1⟩, rules := [{ kind := .other, who := "approved maps", what := "USGS maps used to determine boundary of viticultural area", quote := "The four United States Geological Survey" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c", some 6⟩, rules := [{ kind := .effect, who := "Santa Margarita Ranch boundary", what := "boundary description located in San Luis Obispo County, California", quote := "The Santa Margarita Ranch is located" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c/7", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c/8", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c/9", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c/10", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c/11", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c/12", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c/13", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c/14", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.247», "c/15", some 21⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s9_248 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.248»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "a", some 0⟩, rules := [{ kind := .definition, who := "“Templeton Gap District”", what := "name of viticultural area and term of viticultural significance", quote := "“Templeton Gap District” is a term" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "b", some 1⟩, rules := [{ kind := .other, who := "approved maps", what := "USGS maps used to determine boundary of viticultural area", quote := "The two United States Geological Survey" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c", some 4⟩, rules := [{ kind := .effect, who := "Templeton Gap District boundary", what := "boundary description located in San Luis Obispo County, California", quote := "The boundary of the Templeton Gap" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/8", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/9", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/10", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/11", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/12", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/13", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/14", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/15", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/16", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/17", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/18", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/19", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/20", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/21", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/22", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/23", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/24", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/25", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/26", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/27", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/28", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/29", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/30", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/31", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.248», "c/32", some 36⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
-
-noncomputable def c_s9_249 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.249»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "a", some 0⟩, rules := [{ kind := .definition, who := "“The Rocks District of Milton-Freewater” and “The Rocks of Milton-Freewater”", what := "name of viticultural area and terms of viticultural significance", quote := "are terms of viticultural significance." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "b", some 1⟩, rules := [{ kind := .other, who := "approved maps", what := "USGS maps used to determine boundary of viticultural area", quote := "The two United States Geological Survey" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "c", some 4⟩, rules := [{ kind := .effect, who := "The Rocks District of Milton-Freewater boundary", what := "boundary description located in Umatilla County, Oregon", quote := "The boundary of The Rocks District" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "c/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "c/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "c/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "c/8", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "c/9", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "c/10", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.249», "c/11", some 15⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s9_25 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.25», "a", some 0⟩, rules := [{ kind := .definition, who := "San Pasqual Valley viticultural area", what := "viticultural area described in this section", quote := "The name of the viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.25», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps for San Pasqual Valley AVA", what := "Escondido, San Pasqual, and Valley Center 7.5 minute quadrangles", quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.25», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.25», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.25», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.25», "c", some 5⟩, rules := [{ kind := .effect, who := "San Pasqual Valley viticultural area boundaries", what := "boundary in San Diego County following 500-foot contour and I-15", scope := "San Diego County, California", quote := "San Pasqual Valley viticultural area is" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.25», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.25», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.25», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.25», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.25», "c/5", some 10⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s9_250 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "a", some 0⟩, rules := [{ kind := .definition, who := "“Fountaingrove District”", what := "name of viticultural area and term of viticultural significance", quote := "“Fountaingrove District” is a term" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "b", some 1⟩, rules := [{ kind := .other, who := "approved maps", what := "USGS maps used to determine boundary of viticultural area", quote := "The four United States Geological Survey" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c", some 6⟩, rules := [{ kind := .effect, who := "Fountaingrove District boundary", what := "boundary description located in Sonoma County, California", quote := "The boundary of the Fountaingrove District" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/7", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/8", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/9", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/10", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/11", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/12", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/13", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/14", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/15", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.250», "c/16", some 22⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s9_251 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.251»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "a", some 0⟩, rules := [{ kind := .definition, who := "“Squaw Valley-Miramonte”", what := "name of viticultural area and term of viticultural significance", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "USGS maps used to determine Squaw Valley-Miramonte boundary", quote := "topographic maps used to determine the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "c", some 8⟩, rules := [{ kind := .effect, who := "Squaw Valley-Miramonte", what := "boundary established in Fresno County, California", scope := "Fresno County, CA", quote := "boundary of the Squaw Valley-Miramonte viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "c/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "c/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "c/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "c/6", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "c/7", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "c/8", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "c/9", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "c/10", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.251», "c/11", some 19⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s9_252 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.252»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "a", some 0⟩, rules := [{ kind := .definition, who := "“Eagle Foothills”", what := "name of viticultural area and term of viticultural significance", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "USGS maps used to determine Eagle Foothills boundary", quote := "topographic maps used to determine the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c", some 8⟩, rules := [{ kind := .effect, who := "Eagle Foothills", what := "boundary established in Gem and Ada Counties, Idaho", scope := "Gem and Ada Counties, ID", quote := "boundary of the Eagle Foothills viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/6", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/7", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/8", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/9", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/10", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/11", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/12", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/13", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/14", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/15", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/16", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/17", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/18", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/19", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/20", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/21", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/22", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/23", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/24", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/25", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.252», "c/26", some 34⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s9_253 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.253»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "a", some 0⟩, rules := [{ kind := .definition, who := "“Los Olivos District”", what := "name of viticultural area and term of viticultural significance", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "USGS maps used to determine Los Olivos District boundary", quote := "topographic maps used to determine the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c", some 6⟩, rules := [{ kind := .effect, who := "Los Olivos District", what := "boundary established in Santa Barbara County, California", scope := "Santa Barbara County, CA", quote := "boundary of the Los Olivos District viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/7", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/8", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/9", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/10", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/11", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/12", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/13", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/14", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/15", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/16", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.253», "c/17", some 23⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s9_254 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.254»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "a", some 0⟩, rules := [{ kind := .definition, who := "“Lamorinda”", what := "name of viticultural area and term of viticultural significance", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "USGS maps used to determine Lamorinda boundary", quote := "topographic maps used to determine the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c", some 6⟩, rules := [{ kind := .effect, who := "Lamorinda", what := "boundary established in Contra Costa County, California", scope := "Contra Costa County, CA", quote := "boundary of the Lamorinda viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/7", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/8", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/9", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/10", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/11", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/12", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/13", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/14", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/15", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/16", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/17", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/18", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/19", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.254», "c/20", some 26⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s9_255 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.255»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "a", some 0⟩, rules := [{ kind := .definition, who := "“Loess Hills District”", what := "name of viticultural area described in this section", refs := [⟨UsLaw.Cfr.T27.«s9.255», "", none⟩], quote := "name of the viticultural area described" },
-        { kind := .effect, who := "“Loess Hills District”", what := "term of viticultural significance", quote := "is a term of viticultural significance" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c", some 15⟩, rules := [{ kind := .effect, who := "Loess Hills District viticultural area", what := "boundary as described in subdivisions (c)(1) through (50)", refs := [⟨UsLaw.Cfr.T27.«s9.255», "c/1", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/2", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/3", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/4", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/5", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/6", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/7", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/8", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/9", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/10", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/11", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/12", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/13", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/14", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/15", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/16", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/17", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/18", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/19", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/20", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/21", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/22", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/23", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/24", some 39⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/25", some 40⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/26", some 41⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/27", some 42⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/28", some 43⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/29", some 44⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/30", some 45⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/31", some 46⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/32", some 47⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/33", some 48⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/34", some 49⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/35", some 50⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/36", some 51⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/37", some 52⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/38", some 53⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/39", some 54⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/40", some 55⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/41", some 56⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/42", some 57⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/43", some 58⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/44", some 59⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/45", some 60⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/46", some 61⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/47", some 62⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/48", some 63⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/49", some 64⟩, ⟨UsLaw.Cfr.T27.«s9.255», "c/50", some 65⟩], quote := "boundary of the Loess Hills District" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/4", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/5", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/6", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/7", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/8", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/9", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/10", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/11", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/12", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/13", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/14", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/15", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/16", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/17", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/18", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/19", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/20", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/21", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/22", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/23", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/24", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/25", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/26", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/27", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/28", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/29", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/30", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/31", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/32", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/33", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/34", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/35", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/36", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/37", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/38", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/39", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/40", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/41", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/42", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/43", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/44", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/45", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/46", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/47", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/48", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/49", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.255», "c/50", some 65⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65] }
-
-noncomputable def c_s9_256 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.256»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "a", some 0⟩, rules := [{ kind := .definition, who := "“Lewis-Clark Valley”", what := "name of viticultural area described in this section", refs := [⟨UsLaw.Cfr.T27.«s9.256», "", none⟩], quote := "name of the viticultural area described" },
-        { kind := .effect, who := "“Lewis-Clark Valley”", what := "term of viticultural significance", quote := "is a term of viticultural significance" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c", some 5⟩, rules := [{ kind := .effect, who := "Lewis-Clark Valley viticultural area", what := "boundary as described in subdivisions (c)(1) through (20)", refs := [⟨UsLaw.Cfr.T27.«s9.256», "c/1", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/2", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/3", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/4", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/5", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/6", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/7", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/8", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/9", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/10", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/11", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/12", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/13", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/14", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/15", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/16", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/17", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/18", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/19", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.256», "c/20", some 25⟩], quote := "boundary of the Lewis-Clark Valley" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/7", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/8", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/9", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/10", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/11", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/12", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/13", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/14", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/15", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/16", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/17", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/18", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/19", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.256», "c/20", some 25⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s9_257 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.257»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.257», "a", some 0⟩, rules := [{ kind := .definition, who := "“Tip of the Mitt”", what := "name of viticultural area described in this section", refs := [⟨UsLaw.Cfr.T27.«s9.257», "", none⟩], quote := "name of the viticultural area described" },
-        { kind := .effect, who := "“Tip of the Mitt”", what := "term of viticultural significance", quote := "is a term of viticultural significance" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.257», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.257», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.257», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.257», "c", some 4⟩, rules := [{ kind := .effect, who := "Tip of the Mitt viticultural area", what := "boundary as described in subdivisions (c)(1) through (9)", refs := [⟨UsLaw.Cfr.T27.«s9.257», "c/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.257», "c/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.257», "c/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.257», "c/4", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.257», "c/5", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.257», "c/6", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.257», "c/7", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.257», "c/8", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.257», "c/9", some 13⟩], quote := "boundary of the Tip of the Mitt" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.257», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.257», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.257», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.257», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.257», "c/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.257», "c/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.257», "c/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.257», "c/8", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.257», "c/9", some 13⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s9_258 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.258»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "a", some 0⟩, rules := [{ kind := .definition, who := "Champlain Valley of New York", what := "name of viticultural area and term of viticultural significance", quote := "“Champlain Valley of New York” is a term" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "b", some 1⟩, rules := [{ kind := .effect, who := "USGS maps", what := "two topographic maps used to determine boundary", quote := "maps used to determine the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c", some 4⟩, rules := [{ kind := .effect, who := "Champlain Valley of New York", what := "boundary located in Clinton and Essex Counties New York", quote := "located in Clinton and Essex Counties" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/8", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/9", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/10", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/11", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/12", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/13", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/14", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/15", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/16", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/17", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/18", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/19", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/20", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/21", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/22", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/23", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/24", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/25", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/26", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/27", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/28", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.258», "c/29", some 33⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
-
-noncomputable def c_s9_259 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.259»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "a", some 0⟩, rules := [{ kind := .definition, who := "Willcox", what := "name of viticultural area and term of viticultural significance", quote := "“Willcox” is a term of viticultural" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b", some 1⟩, rules := [{ kind := .effect, who := "USGS maps", what := "21 topographic maps used to determine boundary", quote := "maps used to determine the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/14", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/15", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/16", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/17", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/18", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/19", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/20", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "b/21", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c", some 23⟩, rules := [{ kind := .effect, who := "Willcox", what := "boundary located in Cochise and Graham Counties Arizona", quote := "located in Cochise and Graham Counties" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/1", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/2", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/3", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/4", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/5", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/6", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/7", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/8", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/9", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/10", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/11", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/12", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/13", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/14", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/15", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/16", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/17", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/18", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/19", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/20", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.259», "c/21", some 44⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
-
-noncomputable def c_s9_26 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.26», "a", some 0⟩, rules := [{ kind := .definition, who := "Guenoc Valley viticultural area", what := "viticultural area described in this section", quote := "The name of the viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.26», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps for Guenoc Valley AVA", what := "four specified USGS 7.5 minute quadrangles", quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.26», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.26», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.26», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.26», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.26», "c", some 6⟩, rules := [{ kind := .effect, who := "Guenoc Valley viticultural area boundaries", what := "boundary in Lake County defined by survey coordinates from Station 20", scope := "Lake County, California", quote := "Guenoc Valley viticultural area is located" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.26», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.26», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.26», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.26», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.26», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.26», "c/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.26», "c/7", some 13⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s9_260 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.260»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "a", some 0⟩, rules := [{ kind := .definition, who := "Appalachian High Country", what := "name of viticultural area and term of viticultural significance", quote := "“Appalachian High Country” is a term" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b", some 1⟩, rules := [{ kind := .effect, who := "USGS maps", what := "46 topographic maps used to determine boundary", quote := "maps used to determine the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/14", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/15", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/16", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/17", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/18", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/19", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/20", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/21", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/22", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/23", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/24", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/25", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/26", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/27", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/28", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/29", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/30", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/31", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/32", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/33", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/34", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/35", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/36", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/37", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/38", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/39", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/40", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/41", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/42", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/43", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/44", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/45", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "b/46", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c", some 48⟩, rules := [{ kind := .effect, who := "Appalachian High Country", what := "boundary located in NC TN and VA counties", quote := "located in all or portions of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/1", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/2", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/3", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/4", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/5", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/6", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/7", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/8", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/9", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/10", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/11", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/12", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/13", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/14", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/15", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/16", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/17", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/18", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/19", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/20", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/21", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/22", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/23", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/24", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/25", some 73⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/26", some 74⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/27", some 75⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/28", some 76⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/29", some 77⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/30", some 78⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/31", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/32", some 80⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/33", some 81⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.260», "c/34", some 82⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82] }
-
-noncomputable def c_s9_261 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.261»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "a", some 0⟩, rules := [{ kind := .definition, who := "“Petaluma Gap”", what := "viticultural area name and term of viticultural significance", quote := "“Petaluma Gap” is a term" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "12 USGS topographic maps used to determine boundaries", refs := [⟨UsLaw.Cfr.T27.«s9.261», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.261», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.261», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.261», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.261», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.261», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.261», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.261», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.261», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.261», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.261», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.261», "b/12", some 13⟩], quote := "maps used to determine the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c", some 14⟩, rules := [{ kind := .effect, who := "Petaluma Gap viticultural area", what := "boundary described in paragraphs (c)(1) through (48)", scope := "Sonoma and Marin Counties, CA", refs := [⟨UsLaw.Cfr.T27.«s9.261», "c/1", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/2", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/3", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/4", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/5", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/6", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/7", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/8", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/9", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/10", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/11", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/12", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/13", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/14", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/15", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/16", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/17", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/18", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/19", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/20", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/21", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/22", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/23", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/24", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/25", some 39⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/26", some 40⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/27", some 41⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/28", some 42⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/29", some 43⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/30", some 44⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/31", some 45⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/32", some 46⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/33", some 47⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/34", some 48⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/35", some 49⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/36", some 50⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/37", some 51⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/38", some 52⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/39", some 53⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/40", some 54⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/41", some 55⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/42", some 56⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/43", some 57⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/44", some 58⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/45", some 59⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/46", some 60⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/47", some 61⟩, ⟨UsLaw.Cfr.T27.«s9.261», "c/48", some 62⟩], quote := "The boundary of the Petaluma Gap" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/5", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/6", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/7", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/8", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/9", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/10", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/11", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/12", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/13", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/14", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/15", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/16", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/17", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/18", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/19", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/20", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/21", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/22", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/23", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/24", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/25", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/26", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/27", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/28", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/29", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/30", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/31", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/32", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/33", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/34", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/35", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/36", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/37", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/38", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/39", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/40", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/41", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/42", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/43", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/44", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/45", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/46", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/47", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.261», "c/48", some 62⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62] }
-
-noncomputable def c_s9_262 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.262»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "a", some 0⟩, rules := [{ kind := .definition, who := "“Cape May Peninsula”", what := "viticultural area name and term of viticultural significance", quote := "“Cape May Peninsula” is a term" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "11 USGS topographic maps used to determine boundaries", refs := [⟨UsLaw.Cfr.T27.«s9.262», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.262», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.262», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.262», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.262», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.262», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.262», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.262», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.262», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.262», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.262», "b/11", some 12⟩], quote := "maps used to determine the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c", some 13⟩, rules := [{ kind := .effect, who := "Cape May Peninsula viticultural area", what := "boundary described in paragraphs (c)(1) through (23)", scope := "Cape May and Cumberland Counties, NJ", refs := [⟨UsLaw.Cfr.T27.«s9.262», "c/1", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/2", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/3", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/4", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/5", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/6", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/7", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/8", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/9", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/10", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/11", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/12", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/13", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/14", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/15", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/16", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/17", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/18", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/19", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/20", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/21", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/22", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.262», "c/23", some 36⟩], quote := "The boundary of the Cape May Peninsula" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/4", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/5", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/6", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/7", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/8", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/9", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/10", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/11", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/12", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/13", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/14", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/15", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/16", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/17", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/18", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/19", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/20", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/21", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/22", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.262», "c/23", some 36⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
-
-noncomputable def c_s9_263 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.263»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "a", some 0⟩, rules := [{ kind := .definition, who := "“Dahlonega Plateau”", what := "viticultural area name and term of viticultural significance", quote := "“Dahlonega Plateau” is a term" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "9 USGS topographic maps used to determine boundaries", refs := [⟨UsLaw.Cfr.T27.«s9.263», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.263», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.263», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.263», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.263», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.263», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.263», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.263», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.263», "b/9", some 10⟩], quote := "maps used to determine the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c", some 11⟩, rules := [{ kind := .effect, who := "Dahlonega Plateau viticultural area", what := "boundary described in paragraphs (c)(1) through (21)", scope := "Lumpkin and White Counties, GA", refs := [⟨UsLaw.Cfr.T27.«s9.263», "c/1", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/2", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/3", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/4", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/5", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/6", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/7", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/8", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/9", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/10", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/11", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/12", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/13", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/14", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/15", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/16", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/17", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/18", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/19", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/20", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.263», "c/21", some 32⟩], quote := "The boundary of the Dahlonega Plateau" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/3", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/5", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/6", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/7", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/8", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/9", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/10", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/11", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/12", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/13", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/14", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/15", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/16", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/17", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/18", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/19", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/20", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.263», "c/21", some 32⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s9_264 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.264»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "a", some 0⟩, rules := [{ kind := .definition, who := "“Upper Hudson”", what := "viticultural area name and term of viticultural significance", quote := "“Upper Hudson” is a term" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "4 USGS topographic maps used to determine boundaries", refs := [⟨UsLaw.Cfr.T27.«s9.264», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.264», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.264», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.264», "b/4", some 5⟩], quote := "maps used to determine the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c", some 6⟩, rules := [{ kind := .effect, who := "Upper Hudson viticultural area", what := "boundary described in paragraphs (c)(1) through (19)", scope := "Albany, Montgomery, Rensselaer, Saratoga, Schenectady, Schoharie, and Washington Counties, NY", refs := [⟨UsLaw.Cfr.T27.«s9.264», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/5", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/6", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/7", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/8", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/9", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/10", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/11", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/12", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/13", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/14", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/15", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/16", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/17", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/18", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.264», "c/19", some 25⟩], quote := "The boundary of the Upper Hudson" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/7", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/8", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/9", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/10", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/11", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/12", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/13", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/14", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/15", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/16", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/17", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/18", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.264», "c/19", some 25⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s9_27 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.27», "a", some 0⟩, rules := [{ kind := .definition, who := "Lime Kiln Valley viticultural area", what := "viticultural area described in this section", quote := "The name of the viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.27», "b", some 1⟩, rules := [{ kind := .effect, who := "approved map for Lime Kiln Valley AVA", what := "Paicines Quadrangle, California 1968 7.5 minute series", quote := "appropriate map for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.27», "c", some 2⟩, rules := [{ kind := .effect, who := "Lime Kiln Valley viticultural area boundaries", what := "boundary in San Benito County following 1400-foot contour and roads", scope := "San Benito County, California", quote := "Lime Kiln Valley viticultural area is" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.27», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.27», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.27», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.27», "c/4", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s9_28 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "a", some 0⟩, rules := [{ kind := .definition, who := "“Santa Maria Valley”", what := "name of the viticultural area described in this section", quote := "The name of the viticultural area" },
-        { kind := .effect, who := "“Santa Maria Valley”", what := "term of viticultural significance for part 4", quote := "is a term of viticultural significance." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "c", some 8⟩, rules := [{ kind := .definition, who := "Santa Maria Valley viticultural area", what := "viticultural area bounded as specified", scope := "Santa Barbara and San Luis Obispo Counties, California", refs := [⟨UsLaw.Cfr.T27.«s9.28», "c/1", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.28», "c/2", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.28», "c/3", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.28», "c/4", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.28», "c/5", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.28», "c/6", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.28», "c/7", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.28», "c/8", some 16⟩], quote := "The Santa Maria Valley viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "c/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "c/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "c/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "c/6", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "c/7", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.28», "c/8", some 16⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s9_29 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "a", some 0⟩, rules := [{ kind := .definition, who := "“Sonoma Valley”", what := "name of the viticultural area described in this section", quote := "The name of the viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "c", some 11⟩, rules := [{ kind := .definition, who := "Sonoma Valley viticultural area", what := "viticultural area bounded as specified", scope := "Sonoma County, California", refs := [⟨UsLaw.Cfr.T27.«s9.29», "c/1", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.29», "c/2", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.29», "c/3", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.29», "c/4", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.29», "c/5", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.29», "c/6", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.29», "c/7", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.29», "c/8", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.29», "c/9", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.29», "c/10", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.29», "c/11", some 22⟩], quote := "The Sonoma Valley viticultural area is" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "c/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "c/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "c/3", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "c/4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "c/5", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "c/6", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "c/7", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "c/8", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "c/9", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "c/10", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.29», "c/11", some 22⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s9_3 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.3», "", none⟩, rules := [{ kind := .effect, who := "regulatory authorities", what := "delegated to appropriate TTB officers under TTB Order 1135.9", quote := "delegated to appropriate TTB officers." },
-        { kind := .permission, who := "person", what := "obtain copy of order via website or mail request", quote := "You may obtain a copy of" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.453», "", none⟩, rules := [{ kind := .permission, who := "proprietor", what := "return bottled distilled spirits for relabeling reclosing", quote := "may return bottled distilled spirits to" },
+        { kind := .prohibition, who := "proprietor", what := "claim credit or refund on returned spirits", when := "returned for relabeling or reclosing", quote := "may not claim credit or refund" },
+        { kind := .effect, who := "spirits", what := "owe no tax on subsequent removal", when := "returned for relabeling or reclosing", quote := "no tax will be due on" },
+        { kind := .duty, who := "proprietor", what := "relabel or reclose bottles immediately", quote := "must relabel or reclose the bottles" },
+        { kind := .duty, who := "proprietor", what := "promptly remove spirits from bonded premises", quote := "must promptly remove the spirits from" }] }],
     worded := [none] }
 
-noncomputable def c_s9_30 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.30»,
+noncomputable def c_s19_454 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.454»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "a", some 0⟩, rules := [{ kind := .definition, who := "“North Coast”", what := "name of the viticultural area described in this section", quote := "The name of the viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c", some 7⟩, rules := [{ kind := .definition, who := "North Coast viticultural area", what := "viticultural area bounded as specified", scope := "Lake, Marin, Mendocino, Napa, Solano, and Sonoma Counties, California", refs := [⟨UsLaw.Cfr.T27.«s9.30», "c/1", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/2", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/3", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/4", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/5", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/6", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/7", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/8", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/9", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/10", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/11", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/12", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/13", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/14", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/15", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/16", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/17", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/18", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/19", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/20", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/21", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/22", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/23", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/24", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/25", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/26", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/27", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.30», "c/28", some 35⟩], quote := "The North Coast viticultural area is" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/6", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/7", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/8", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/9", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/10", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/11", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/12", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/13", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/14", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/15", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/16", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/17", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/18", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/19", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/20", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/21", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/22", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/23", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/24", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/25", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/26", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/27", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.30», "c/28", some 35⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+      { loc := ⟨UsLaw.Cfr.T27.«s19.454», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "gauge returned products upon receipt", quote := "All of these products must be" }] }],
+    worded := [none] }
 
-noncomputable def c_s9_31 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.31»,
+noncomputable def c_s19_455 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.455»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "a", some 0⟩, rules := [{ kind := .definition, who := "“Santa Cruz Mountains”", what := "name of the viticultural area described in this section", quote := "The name of the viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/14", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/15", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/16", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/17", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/18", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/19", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/20", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/21", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/22", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/23", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "b/24", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c", some 26⟩, rules := [{ kind := .definition, who := "Santa Cruz Mountains viticultural area", what := "viticultural area bounded as specified", scope := "San Mateo, Santa Clara, and Santa Cruz Counties, California", refs := [⟨UsLaw.Cfr.T27.«s9.31», "c/1", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/2", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/3", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/4", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/5", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/6", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/7", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/8", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/9", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/10", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/11", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/12", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/13", some 39⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/14", some 40⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/15", some 41⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/16", some 42⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/17", some 43⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/18", some 44⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/19", some 45⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/20", some 46⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/21", some 47⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/22", some 48⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/23", some 49⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/24", some 50⟩, ⟨UsLaw.Cfr.T27.«s9.31», "c/25", some 51⟩], quote := "The Santa Cruz Mountains viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/1", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/2", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/3", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/4", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/5", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/6", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/7", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/8", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/9", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/10", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/11", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/12", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/13", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/14", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/15", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/16", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/17", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/18", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/19", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/20", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/21", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/22", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/23", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/24", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.31», "c/25", some 51⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51] }
-
-noncomputable def c_s9_32 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "a", some 0⟩, rules := [{ kind := .definition, who := "“Los Carneros”", what := "name of the viticultural area described in this section", quote := "The name of the viticultural area" },
-        { kind := .permission, who := "person", what := "use “Carneros” as the name of the viticultural area", quote := "“Carneros” may also be used as" },
-        { kind := .effect, who := "“Los Carneros” and “Carneros”", what := "terms of viticultural significance for part 4", quote := "are terms of viticultural significance." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c", some 8⟩, rules := [{ kind := .definition, who := "Carneros viticultural area", what := "viticultural area bounded as specified", scope := "Napa and Sonoma Counties, California", refs := [⟨UsLaw.Cfr.T27.«s9.32», "c/1", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/2", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/3", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/4", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/5", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/6", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/7", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/8", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/9", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/10", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/11", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/12", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/13", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/14", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/15", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/16", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/17", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/18", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/19", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/20", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/21", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/22", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/23", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/24", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/25", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/26", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.32», "c/27", some 35⟩], quote := "The boundaries of the Carneros viticultural" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/6", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/7", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/8", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/9", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/10", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/11", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/12", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/13", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/14", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/15", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/16", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/17", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/18", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/19", some 27⟩, rules := [{ kind := .procedure, who := "boundary of Los Carneros viticultural area", what := "proceeds westward along Highway 37 to Highway 121", quote := "The westward along Highway 37 to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/20", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/21", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/22", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/23", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/24", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/25", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/26", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.32», "c/27", some 35⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
-
-noncomputable def c_s9_33 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.33», "a", some 0⟩, rules := [{ kind := .definition, who := "“Fennville”", what := "name of the viticultural area described in this section", quote := "The name of the viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.33», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.33», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.33», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.33», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.33», "c", some 5⟩, rules := [{ kind := .definition, who := "Fennville viticultural area", what := "viticultural area bounded as specified", scope := "Allegan and Van Buren Counties, Michigan", refs := [⟨UsLaw.Cfr.T27.«s9.33», "c/1", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.33», "c/2", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.33», "c/3", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.33», "c/4", some 9⟩], quote := "The Fennville viticultural area is primarily" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.33», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.33», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.33», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.33», "c/4", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s9_34 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "a", some 0⟩, rules := [{ kind := .definition, who := "“Finger Lakes”", what := "name of the viticultural area described in this section", quote := "The name of the viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c", some 4⟩, rules := [{ kind := .definition, who := "Finger Lakes viticultural area", what := "viticultural area bounded as specified", refs := [⟨UsLaw.Cfr.T27.«s9.34», "c/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/4", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/5", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/6", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/7", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/8", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/9", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/10", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/11", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/12", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/13", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/14", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/15", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/16", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.34», "c/17", some 21⟩], quote := "The boundaries of the Finger Lakes" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/8", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/9", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/10", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/11", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/12", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/13", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/14", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/15", some 19⟩, rules := [{ kind := .procedure, who := "boundary of Finger Lakes viticultural area", what := "proceeds northwest on NY-63 to NY-39 intersection", amt := "approximately 18 miles", quote := "Then northwest on NY-63 approximately 18" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/16", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.34», "c/17", some 21⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s9_35 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.35», "a", some 0⟩, rules := [{ kind := .definition, who := "Edna Valley", what := "viticultural area named Edna Valley", quote := "viticultural area described in this section is “Edna Valley.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.35», "b", some 1⟩, rules := [{ kind := .effect, who := "Edna Valley boundary maps", what := "four listed U.S.G.S. maps for determining boundaries", refs := [⟨UsLaw.Cfr.T27.«s9.35», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.35», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.35», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.35», "b/4", some 5⟩], quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.35», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.35», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.35», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.35», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.35», "c", some 6⟩, rules := [{ kind := .procedure, who := "Edna Valley boundary", what := "begins at Cuesta Canyon County Park", scope := "San Luis Obispo County, California", quote := "located in San Luis Obispo County, California." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.35», "c/1", some 7⟩, rules := [{ kind := .procedure, who := "Edna Valley boundary", what := "runs southwesterly along creek .7 mile south of confluence", refs := [⟨UsLaw.Cfr.T27.«s9.35», "c", some 6⟩], quote := "boundary runs southwesterly along San Luis Obispo Creek" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.35», "c/2", some 8⟩, rules := [{ kind := .procedure, who := "Edna Valley boundary", what := "runs due east to 400-foot contour line intersection", refs := [⟨UsLaw.Cfr.T27.«s9.35», "c/1", some 7⟩], quote := "due east to the intersection with the 400-foot" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.35», "c/3", some 9⟩, rules := [{ kind := .procedure, who := "Edna Valley boundary", what := "runs easterly and southeasterly along 400-foot contour to township line", refs := [⟨UsLaw.Cfr.T27.«s9.35», "c/2", some 8⟩], quote := "along this 400-foot contour line of the northeastern flank" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.35», "c/4", some 10⟩, rules := [{ kind := .procedure, who := "Edna Valley boundary", what := "runs east along township line across Price Canyon to Tiber", refs := [⟨UsLaw.Cfr.T27.«s9.35», "c/3", some 9⟩], quote := "east along township line “T31S/T32S”, across Price Canyon" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.35», "c/5", some 11⟩, rules := [{ kind := .procedure, who := "Edna Valley boundary", what := "runs easterly along 400-foot contour line to longitude 120°32′30″", refs := [⟨UsLaw.Cfr.T27.«s9.35», "c/4", some 10⟩], quote := "continuing along the 400-foot contour line to longitude line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.35», "c/6", some 12⟩, rules := [{ kind := .procedure, who := "Edna Valley boundary", what := "runs north along longitude line to 600-foot contour line", refs := [⟨UsLaw.Cfr.T27.«s9.35», "c/5", some 11⟩], quote := "north along longitude line 120°32′30″ to the 600-foot" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.35», "c/7", some 13⟩, rules := [{ kind := .procedure, who := "Edna Valley boundary", what := "runs northwesterly along 600-foot contour line to beginning point", refs := [⟨UsLaw.Cfr.T27.«s9.35», "c", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.35», "c/6", some 12⟩], quote := "northwesterly direction along the 600-foot contour line" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s9_36 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "a", some 0⟩, rules := [{ kind := .definition, who := "McDowell Valley", what := "viticultural area named McDowell Valley", quote := "viticultural area described in this section is “McDowell Valley.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "b", some 1⟩, rules := [{ kind := .effect, who := "McDowell Valley boundary map", what := "USGS Hopland Quadrangle 7.5 minute series map", quote := "appropriate map for determining the boundaries of the McDowell" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "McDowell Valley boundary", what := "begins at northwest corner of Section 22 T13N R11W", quote := "Beginning at the northwest corner of Section 22" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "McDowell Valley boundary", what := "runs southerly approximately 1700 feet along section line to ridge", refs := [⟨UsLaw.Cfr.T27.«s9.36», "c/1", some 3⟩], quote := "southerly along the section line between Sections 22 and 21" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "McDowell Valley boundary", what := "runs southeasterly along ridge line to 1000-foot contour line", refs := [⟨UsLaw.Cfr.T27.«s9.36», "c/2", some 4⟩], quote := "southeasterly along the ridge line (highest elevation line)" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "McDowell Valley boundary", what := "runs southeasterly along 1000-foot contour line to south section line", refs := [⟨UsLaw.Cfr.T27.«s9.36», "c/3", some 5⟩], quote := "southeasterly and on the McDowell Creek Valley side" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "McDowell Valley boundary", what := "runs easterly along section lines to centerline of Younce Road", refs := [⟨UsLaw.Cfr.T27.«s9.36», "c/4", some 6⟩], quote := "easterly along the section line between Sections 27 and 34" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "c/6", some 8⟩, rules := [{ kind := .procedure, who := "McDowell Valley boundary", what := "runs southeasterly then northeasterly along Younce Road to section line", refs := [⟨UsLaw.Cfr.T27.«s9.36», "c/5", some 7⟩], quote := "southeasterly and then northeasterly along Younce Road" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "c/7", some 9⟩, rules := [{ kind := .procedure, who := "McDowell Valley boundary", what := "runs north across Coleman Creek approximately 1250 feet to contour", refs := [⟨UsLaw.Cfr.T27.«s9.36», "c/6", some 8⟩], quote := "due north from the section line, across Coleman Creek" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "c/8", some 10⟩, rules := [{ kind := .procedure, who := "McDowell Valley boundary", what := "runs westerly then meandering to contour and section line intersection", refs := [⟨UsLaw.Cfr.T27.«s9.36», "c/7", some 9⟩], quote := "westerly and then meandering generally to the north" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "c/9", some 11⟩, rules := [{ kind := .procedure, who := "McDowell Valley boundary", what := "continues along 1000-foot contour easterly and northwesterly to section line", refs := [⟨UsLaw.Cfr.T27.«s9.36», "c/8", some 10⟩], quote := "continuing along the 1000-foot contour line easterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "c/10", some 12⟩, rules := [{ kind := .procedure, who := "McDowell Valley boundary", what := "runs northerly along 1000-foot contour line to section line", refs := [⟨UsLaw.Cfr.T27.«s9.36», "c/9", some 11⟩], quote := "northerly along the 1000-foot contour line to the intersection" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "c/11", some 13⟩, rules := [{ kind := .procedure, who := "McDowell Valley boundary", what := "runs northerly across Highway 175 approximately 1000 feet to contour", refs := [⟨UsLaw.Cfr.T27.«s9.36», "c/10", some 12⟩], quote := "northerly along the section line across State Highway 175" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "c/12", some 14⟩, rules := [{ kind := .procedure, who := "McDowell Valley boundary", what := "runs northwesterly along 1000-foot contour line to unnamed creek flowline", refs := [⟨UsLaw.Cfr.T27.«s9.36», "c/11", some 13⟩], quote := "generally to the northwest along the 1000-foot contour line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "c/13", some 15⟩, rules := [{ kind := .procedure, who := "McDowell Valley boundary", what := "runs southwesterly downstream along flowline to section line", refs := [⟨UsLaw.Cfr.T27.«s9.36», "c/12", some 14⟩], quote := "southwesterly and down stream along the flowline of said" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.36», "c/14", some 16⟩, rules := [{ kind := .procedure, who := "McDowell Valley boundary", what := "runs southerly along section approximately 100 feet to beginning point", refs := [⟨UsLaw.Cfr.T27.«s9.36», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.36», "c/13", some 15⟩], quote := "southerly along the section approximately 100 feet" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s9_37 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.37», "a", some 0⟩, rules := [{ kind := .definition, who := "California Shenandoah Valley", what := "viticultural area named Shenandoah Valley qualified by California", quote := "“Shenandoah Valley” qualified by the word “California”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.37», "b", some 1⟩, rules := [{ kind := .effect, who := "California Shenandoah Valley boundary maps", what := "two 1962 U.S.G.S. 7.5 minute quadrangle maps", quote := "appropriate maps for determining the boundaries of the California" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.37», "c", some 2⟩, rules := [{ kind := .procedure, who := "California Shenandoah Valley boundary", what := "located in Amador and El Dorado Counties", scope := "Amador and El Dorado Counties, California", quote := "located in portions of Amador and El Dorado Counties" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.37», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "California Shenandoah Valley boundary", what := "begins where Consumnes River meets Big Indian Creek", refs := [⟨UsLaw.Cfr.T27.«s9.37», "c", some 2⟩], quote := "Beginning at the point where the Consumnes River" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.37», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "California Shenandoah Valley boundary", what := "runs south along Big Indian Creek to section boundary", refs := [⟨UsLaw.Cfr.T27.«s9.37», "c/1", some 3⟩], quote := "south, following Big Indian Creek, until Big Indian Creek" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.37», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "California Shenandoah Valley boundary", what := "follows boundary south until meeting Oleta (Fiddletown) Road", refs := [⟨UsLaw.Cfr.T27.«s9.37», "c/2", some 4⟩], quote := "following this boundary south until it meets the Oleta" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.37», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "California Shenandoah Valley boundary", what := "follows Oleta Road east until meeting section boundary", refs := [⟨UsLaw.Cfr.T27.«s9.37», "c/3", some 5⟩], quote := "following the Oleta Road east until it meets" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.37», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "California Shenandoah Valley boundary", what := "follows boundary north into T8N R11E to Big Indian Creek", refs := [⟨UsLaw.Cfr.T27.«s9.37», "c/4", some 6⟩], quote := "following that boundary north into Township 8 North" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.37», "c/6", some 8⟩, rules := [{ kind := .procedure, who := "California Shenandoah Valley boundary", what := "follows Big Indian Creek northeasterly to section boundary", refs := [⟨UsLaw.Cfr.T27.«s9.37», "c/5", some 7⟩], quote := "following Big Indian Creek in a northeasterly direction" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.37», "c/7", some 9⟩, rules := [{ kind := .procedure, who := "California Shenandoah Valley boundary", what := "follows boundary north to southeast corner of Section 21", refs := [⟨UsLaw.Cfr.T27.«s9.37», "c/6", some 8⟩], quote := "following this boundary north until it reaches the southeast" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.37», "c/8", some 10⟩, rules := [{ kind := .procedure, who := "California Shenandoah Valley boundary", what := "proceeds east, north, west along boundary to section intersection", refs := [⟨UsLaw.Cfr.T27.«s9.37», "c/7", some 9⟩], quote := "proceeds east, then north, then west along the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.37», "c/9", some 11⟩, rules := [{ kind := .procedure, who := "California Shenandoah Valley boundary", what := "proceeds north along section boundary lines to four-section intersection", refs := [⟨UsLaw.Cfr.T27.«s9.37», "c/8", some 10⟩], quote := "proceeding north along the boundary line between Sections 16" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.37», "c/10", some 12⟩, rules := [{ kind := .procedure, who := "California Shenandoah Valley boundary", what := "proceeds west along boundary of Sections 9 and 4", refs := [⟨UsLaw.Cfr.T27.«s9.37», "c/9", some 11⟩], quote := "proceeding west along the boundary of Sections 9 and 4." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.37», "c/11", some 13⟩, rules := [{ kind := .procedure, who := "California Shenandoah Valley boundary", what := "continues west along section boundary to Consumnes River", refs := [⟨UsLaw.Cfr.T27.«s9.37», "c/10", some 12⟩], quote := "continuing west along the boundary of Sections 5 and 8" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.37», "c/12", some 14⟩, rules := [{ kind := .procedure, who := "California Shenandoah Valley boundary", what := "proceeds west along Consumnes River to beginning point", refs := [⟨UsLaw.Cfr.T27.«s9.37», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.37», "c/11", some 13⟩], quote := "proceeds west along the Consumnes River to the point" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s9_38 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "a", some 0⟩, rules := [{ kind := .definition, who := "Cienega Valley", what := "viticultural area named Cienega Valley", quote := "viticultural area described in this section is “Cienega Valley.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "b", some 1⟩, rules := [{ kind := .effect, who := "Cienega Valley boundary maps", what := "four listed U.S.G.S. 7.5 minute quadrangle maps", refs := [⟨UsLaw.Cfr.T27.«s9.38», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.38», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.38», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.38», "b/4", some 5⟩], quote := "appropriate maps for determining the boundaries of the Cienega" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "c", some 6⟩, rules := [{ kind := .procedure, who := "Cienega Valley boundary", what := "begins at Gaging Station in San Benito County", scope := "San Benito County, California", quote := "located in San Benito County, California. The beginning point" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "c/1", some 7⟩, rules := [{ kind := .procedure, who := "Cienega Valley boundary", what := "follows creek bed southeasterly then unimproved road southwesterly .5 mile", refs := [⟨UsLaw.Cfr.T27.«s9.38», "c", some 6⟩], quote := "follows the Pescadero Creek Bed in a southeasterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "c/2", some 8⟩, rules := [{ kind := .procedure, who := "Cienega Valley boundary", what := "runs straight line to 1400-foot contour intersection at south border", refs := [⟨UsLaw.Cfr.T27.«s9.38», "c/1", some 7⟩], quote := "straight line to the southwest portion of Section 28" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "c/3", some 9⟩, rules := [{ kind := .procedure, who := "Cienega Valley boundary", what := "follows 1400-foot contour line through listed sections to section line", refs := [⟨UsLaw.Cfr.T27.«s9.38», "c/2", some 8⟩], quote := "following the 1400-foot contour line through the following sections" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "c/4", some 10⟩, rules := [{ kind := .procedure, who := "Cienega Valley boundary", what := "runs straight line due north to 1200-foot contour line", refs := [⟨UsLaw.Cfr.T27.«s9.38», "c/3", some 9⟩], quote := "straight line due north to the intersection with the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "c/5", some 11⟩, rules := [{ kind := .procedure, who := "Cienega Valley boundary", what := "follows 1200-foot contour, section boundary, and 1600-foot contour to road", refs := [⟨UsLaw.Cfr.T27.«s9.38», "c/4", some 10⟩], quote := "following the 1200-foot contour line in a generally northwesterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "c/6", some 12⟩, rules := [{ kind := .procedure, who := "Cienega Valley boundary", what := "loops along unimproved roads and Cienega Road past Vineyard School", refs := [⟨UsLaw.Cfr.T27.«s9.38», "c/5", some 11⟩], quote := "looping southward along the unimproved road and continuing" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "c/7", some 13⟩, rules := [{ kind := .procedure, who := "Cienega Valley boundary", what := "follows unimproved road to section border then south to corner", refs := [⟨UsLaw.Cfr.T27.«s9.38», "c/6", some 12⟩], quote := "crossing Township 13 South to Township 14 South" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "c/8", some 14⟩, rules := [{ kind := .procedure, who := "Cienega Valley boundary", what := "runs diagonally to southeast corner then .25 mile west to road", refs := [⟨UsLaw.Cfr.T27.«s9.38», "c/7", some 13⟩], quote := "continuing in a straight diagonal line to the southeast" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.38», "c/9", some 15⟩, rules := [{ kind := .procedure, who := "Cienega Valley boundary", what := "follows unimproved road southeasterly to Gaging Station", refs := [⟨UsLaw.Cfr.T27.«s9.38», "c", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.38», "c/8", some 14⟩], quote := "following this unimproved road in a southeasterly direction" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s9_39 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.39»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.39», "a", some 0⟩, rules := [{ kind := .definition, who := "Paicines", what := "viticultural area named Paicines", quote := "viticultural area described in this section is “Paicines.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.39», "b", some 1⟩, rules := [{ kind := .effect, who := "Paicines boundary maps", what := "three listed U.S.G.S. 7.5 minute quadrangle maps", refs := [⟨UsLaw.Cfr.T27.«s9.39», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.39», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.39», "b/3", some 4⟩], quote := "appropriate maps for determining the boundaries of the Paicines" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.39», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.39», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.39», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.39», "c", some 5⟩, rules := [{ kind := .procedure, who := "Paicines boundary", what := "begins at northwest corner of Section 3, T14S R6E", scope := "San Benito County, California", quote := "located in San Benito County, California. The beginning point" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.39», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "Paicines boundary", what := "runs east along north border of Sections 3, 2, 1", refs := [⟨UsLaw.Cfr.T27.«s9.39», "c", some 5⟩], quote := "boundary runs east along the north border of Sections" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.39», "c/2", some 7⟩, rules := [{ kind := .procedure, who := "Paicines boundary", what := "runs south, east, and south along section borders", refs := [⟨UsLaw.Cfr.T27.«s9.39», "c/1", some 6⟩], quote := "south along the east border of Section 1" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.39», "c/3", some 8⟩, rules := [{ kind := .procedure, who := "Paicines boundary", what := "runs south, east, and south along specified section borders", refs := [⟨UsLaw.Cfr.T27.«s9.39», "c/2", some 7⟩], quote := "continuing south along the east border of Section 18" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.39», "c/4", some 9⟩, rules := [{ kind := .procedure, who := "Paicines boundary", what := "runs south along east borders of sections to latitude 36°37′30″", refs := [⟨UsLaw.Cfr.T27.«s9.39», "c/3", some 8⟩], quote := "south along the east border of Sections 8 and" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.39», "c/5", some 10⟩, rules := [{ kind := .procedure, who := "Paicines boundary", what := "runs west along latitude 36°37′30″ to section west border", refs := [⟨UsLaw.Cfr.T27.«s9.39», "c/4", some 9⟩], quote := "west along latitude line 36°37′30″ to the west" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.39», "c/6", some 11⟩, rules := [{ kind := .procedure, who := "Paicines boundary", what := "runs north, west, north, and northwesterly along 800-foot contour", refs := [⟨UsLaw.Cfr.T27.«s9.39», "c/5", some 10⟩], quote := "north along the west border of Sections 18 and" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.39», "c/7", some 12⟩, rules := [{ kind := .procedure, who := "Paicines boundary", what := "runs west, north, and northwesterly along section borders", refs := [⟨UsLaw.Cfr.T27.«s9.39», "c/6", some 11⟩], quote := "west along the south border of Section 35" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.39», "c/8", some 13⟩, rules := [{ kind := .procedure, who := "Paicines boundary", what := "continues northwesterly, follows unimproved road and San Benito River", refs := [⟨UsLaw.Cfr.T27.«s9.39», "c/7", some 12⟩], quote := "continuing in a northwest direction to the northeast border" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.39», "c/9", some 14⟩, rules := [{ kind := .procedure, who := "Paicines boundary", what := "continues north along east border of Section 4 to beginning", refs := [⟨UsLaw.Cfr.T27.«s9.39», "c", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.39», "c/8", some 13⟩], quote := "continuing north along the east border of Section 4" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s9_40 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.40», "a", some 0⟩, rules := [{ kind := .definition, who := "Leelanau Peninsula", what := "viticultural area named Leelanau Peninsula", quote := "viticultural area described in this section is “Leelanau Peninsula.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.40», "b", some 1⟩, rules := [{ kind := .effect, who := "Leelanau Peninsula boundary maps", what := "four listed U.S.G.S. 15 minute series maps", refs := [⟨UsLaw.Cfr.T27.«s9.40», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.40», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.40», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.40», "b/4", some 5⟩], quote := "appropriate maps for determining the boundaries of the Leelanau" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.40», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.40», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.40», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.40», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.40», "c", some 6⟩, rules := [{ kind := .procedure, who := "Leelanau Peninsula boundary", what := "encompasses all Leelanau County excluding offshore islands", scope := "Leelanau County, Michigan", quote := "encompasses all of Leelanau County, Michigan, excluding the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s9_41 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "a", some 0⟩, rules := [{ kind := .definition, who := "Lancaster Valley", what := "viticultural area named Lancaster Valley", quote := "viticultural area described in this section is “Lancaster Valley.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "b", some 1⟩, rules := [{ kind := .effect, who := "Lancaster Valley boundary maps", what := "two listed U.S.G.S. maps", refs := [⟨UsLaw.Cfr.T27.«s9.41», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.41», "b/2", some 3⟩], quote := "appropriate maps for determining the boundaries of the Lancaster" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c", some 4⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "begins where PA-23 crosses Lancaster-Berks County boundary", scope := "Lancaster County and Chester County, Pennsylvania", quote := "located in Lancaster County and Chester County, Pennsylvania." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows Lancaster County boundary southeasterly ~0.9 mile to 500-foot contour", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c", some 4⟩], quote := "following the Lancaster County boundary for approximately 0.9 mile" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows 500-foot contour southwesterly to township boundary", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/1", some 5⟩], quote := "following the 500 foot contour in a southwesterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows township boundary south approximately 0.1 mile to US-322", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/2", some 6⟩], quote := "south approximately 0.1 mile following the Caernarvon-East Earl" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows US-322 west approximately 1.7 miles to transmission line", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/3", some 7⟩], quote := "west following U.S. Highway 322 for approximately 1.7" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/5", some 9⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs southwest straight line approximately 5.2 miles to Mill Creek", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/4", some 8⟩], quote := "southwest in a straight line for approximately 5.2 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/6", some 10⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows township boundary southeast to four-township intersection", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/5", some 9⟩], quote := "southeast following the boundary between Earl Township and Leacock" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/7", some 11⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs east straight line approximately 4.8 miles to Pequea Creek", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/6", some 10⟩], quote := "east in a straight line for approximately 4.8 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/8", some 12⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows 500-foot contour line past Cole Hill to longitude line", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/7", some 11⟩], quote := "following the 500 foot contour line past Cole Hill" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/9", some 13⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs southwest straight line approximately 7.7 miles to Boehm Church", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/8", some 12⟩], quote := "southwest in a straight line for approximately 7.7 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/10", some 14⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs northwest straight line approximately 1.2 miles to West Willow", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/9", some 13⟩], quote := "The northwest in a straight line for approximately 1.2" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/11", some 15⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs west straight line 4.2 miles to confluence", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/10", some 14⟩], quote := "west in a straight line for 4.2 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/12", some 16⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs northwest straight line approximately 0.5 mile to confluence", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/11", some 15⟩], quote := "northwest in a straight line for approximately 0.5 mile" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/13", some 17⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows Indian Run west approximately 3.6 miles to source", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/12", some 16⟩], quote := "west following Indian Run for approximately 3.6 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/14", some 18⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs northwest straight line approximately 0.25 mile to Wisslers Run", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/13", some 17⟩], quote := "northwest in a straight line for approximately 0.25 mile" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/15", some 19⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows Wisslers Run downstream approximately 0.7 mile to contour", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/14", some 18⟩], quote := "west following Wisslers Run downstream for approximately 0.7 mile" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/16", some 20⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows 300-foot contour line north to PA-999 intersection", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/15", some 19⟩], quote := "north following the 300 foot contour line to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/17", some 21⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows PA-999 east to school in Central Manor", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/16", some 20⟩], quote := "east following Pennsylvania Highway 999 to the school" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/18", some 22⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs northeast straight line approximately 2.7 miles to PA-462", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/17", some 21⟩], quote := "northeast in a straight line for approximately 2.7 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/19", some 23⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows PA-462 west approximately 1.5 miles to Strickler Run", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/18", some 22⟩], quote := "west following Pennsylvania Highway 462 for approximately 1.5" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/20", some 24⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows Strickler Run southwest to Columbia municipal boundary", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/19", some 23⟩], quote := "following Strickler Run southwest to the Columbia municipal boundary." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/21", some 25⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows eastern boundary of Columbia north to Shawnee Run", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/20", some 24⟩], quote := "north following the eastern boundary of Columbia to Shawnee" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/22", some 26⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs northeast straight line approximately 5.8 miles to intersection", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/21", some 25⟩], quote := "northeast in a straight line for approximately 5.8 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/23", some 27⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows PA-23 east approximately 0.5 mile to 400-foot contour", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/22", some 26⟩], quote := "east following Pennsylvania Highway 23 for approximately 0.5" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/24", some 28⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows 400-foot contour line north until intersecting unnamed stream", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/23", some 27⟩], quote := "following the 400 foot contour line north around" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/25", some 29⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs due south straight line approximately 0.8 mile to PA-23", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/24", some 28⟩], quote := "due south in a straight line for approximately 0.8" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/26", some 30⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows PA-23 west to PA-441 intersection at Marietta", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/25", some 29⟩], quote := "west following Pennsylvania Highway 23 to the intersection" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/27", some 31⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows PA-441 west to PA-241 near Bainbridge", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/26", some 30⟩], quote := "west following Pennsylvania Highway 441 to Pennsylvania Highway" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/28", some 32⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs northwest straight line approximately 5.5 miles to Rheems", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/27", some 31⟩], quote := "northwest in a straight line for approximately 5.5 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/29", some 33⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs east straight line approximately 3.3 miles to Mt. Pleasant", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/28", some 32⟩], quote := "east in a straight line for approximately 3.3 miles to the Mt." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/30", some 34⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs east straight line approximately 3.8 miles to Erismans Church", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/29", some 33⟩], quote := "east in a straight line for approximately 3.8 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/31", some 35⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs east straight line ~3.3 miles to PA-72 crossing", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/30", some 34⟩], quote := "east in a straight line for approximately 3.3 miles to the point" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/32", some 36⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows 400-foot contour line east to PA-501", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/31", some 35⟩], quote := "following the 400 foot contour line east to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/33", some 37⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs east straight line approximately 2.9 miles to Union Meetinghouse", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/32", some 36⟩], quote := "east in a straight line for approximately 2.9 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/34", some 38⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs southeast straight line approximately 1.0 miles to Cocalico Creek", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/33", some 37⟩], quote := "southeast in a straight line for approximately 1.0 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/35", some 39⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "follows West Earl Township boundary northwest to US-322 intersection", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/34", some 38⟩], quote := "northwest following the West Earl Township boundary to its" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/36", some 40⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs east straight line ~3.4 miles to Lincoln Independence School", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/35", some 39⟩], quote := "east in a straight line for approximately 3.4 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/37", some 41⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs southeast straight line ~1.7 miles to West Terre Hill", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c/36", some 40⟩], quote := "southeast in a straight line for approximately 1.7 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.41», "c/38", some 42⟩, rules := [{ kind := .procedure, who := "Lancaster Valley boundary", what := "runs east straight line approximately 8.5 miles to beginning point", refs := [⟨UsLaw.Cfr.T27.«s9.41», "c", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.41», "c/37", some 41⟩], quote := "east in a straight line for approximately 8.5 miles" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
-
-noncomputable def c_s9_42 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.42», "a", some 0⟩, rules := [{ kind := .definition, who := "Cole Ranch", what := "viticultural area named Cole Ranch", quote := "viticultural area described in this section is “Cole Ranch.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.42», "b", some 1⟩, rules := [{ kind := .effect, who := "Cole Ranch boundary map", what := "USGS Elledge Peak Quadrangle 7.5 minute series map", quote := "approved map for the Cole Ranch viticultural area is" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.42», "c", some 2⟩, rules := [{ kind := .procedure, who := "Cole Ranch boundary", what := "located in Mendocino County California", scope := "Mendocino County, California", quote := "boundaries of the Cole Ranch viticultural area are located" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.42», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "Cole Ranch boundary", what := "begins at 1480-foot contour and road intersection near Section 13 corner", refs := [⟨UsLaw.Cfr.T27.«s9.42», "c", some 2⟩], quote := "point of beginning is the intersection of the 1480-foot-elevation" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.42», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "Cole Ranch boundary", what := "follows 1480-foot contour then proceeds west on north section line", refs := [⟨UsLaw.Cfr.T27.«s9.42», "c/1", some 3⟩], quote := "Boundary follows the 1480-foot-elevation contour line southerly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.42», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "Cole Ranch boundary", what := "follows Boonville-Ukiah Cutoff Road northwesterly to beginning point", refs := [⟨UsLaw.Cfr.T27.«s9.42», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.42», "c/2", some 4⟩], quote := "boundary follows this road northwesterly to the point" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s9_43 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.43», "a", some 0⟩, rules := [{ kind := .definition, who := "Rocky Knob", what := "viticultural area named Rocky Knob", quote := "viticultural area described in this section is “Rocky Knob.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.43», "b", some 1⟩, rules := [{ kind := .effect, who := "Rocky Knob boundary maps", what := "two 1968 U.S.G.S. 7.5 minute quadrangle maps", quote := "appropriate maps for determining the boundaries of the Rocky" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.43», "c", some 2⟩, rules := [{ kind := .procedure, who := "Rocky Knob boundary", what := "located in Floyd and Patrick Counties, Virginia", scope := "Floyd and Patrick Counties, Virginia", quote := "located in Floyd and Patrick Counties in southern Virginia." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.43», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "Rocky Knob boundary", what := "begins at intersection of State Routes 776 and 799", refs := [⟨UsLaw.Cfr.T27.«s9.43», "c", some 2⟩], quote := "beginning point is the intersection of Virginia State Route" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.43», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "Rocky Knob boundary", what := "follows Route 799 south and east to Blue Ridge Parkway", refs := [⟨UsLaw.Cfr.T27.«s9.43», "c/1", some 3⟩], quote := "follow State Route No. 799 south and east" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.43», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "Rocky Knob boundary", what := "follows parkway south to first intersection with Route 758", refs := [⟨UsLaw.Cfr.T27.«s9.43», "c/2", some 4⟩], quote := "south on the parkway to its first intersection with" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.43», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "Rocky Knob boundary", what := "follows Route 758 east to Route 726 intersection", refs := [⟨UsLaw.Cfr.T27.«s9.43», "c/3", some 5⟩], quote := "follow State Route No. 758 east to the intersection" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.43», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "Rocky Knob boundary", what := "follows Rocky Knob Recreation Area boundary south and northeast to Route 8", refs := [⟨UsLaw.Cfr.T27.«s9.43», "c/4", some 6⟩], quote := "follow the boundary of the Rocky Knob Recreation Area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.43», "c/6", some 8⟩, rules := [{ kind := .procedure, who := "Rocky Knob boundary", what := "proceeds northeast straight line to Route 719 and Widgeon Creek", refs := [⟨UsLaw.Cfr.T27.«s9.43», "c/5", some 7⟩], quote := "proceed northeast in a straight line to State Route" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.43», "c/7", some 9⟩, rules := [{ kind := .procedure, who := "Rocky Knob boundary", what := "proceeds northwest straight line to Route 710 and Parkway", refs := [⟨UsLaw.Cfr.T27.«s9.43», "c/6", some 8⟩], quote := "proceed northwest in a straight line to the intersection" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.43», "c/8", some 10⟩, rules := [{ kind := .procedure, who := "Rocky Knob boundary", what := "follows Parkway southwest to Route 726 intersection", refs := [⟨UsLaw.Cfr.T27.«s9.43», "c/7", some 9⟩], quote := "follow the Parkway southwest to the intersection with State" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.43», "c/9", some 11⟩, rules := [{ kind := .procedure, who := "Rocky Knob boundary", what := "proceeds 0.6 mile on Route 726 to elevation point 3308", refs := [⟨UsLaw.Cfr.T27.«s9.43», "c/8", some 10⟩], quote := "turn right on State Route No. 726 and" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.43», "c/10", some 12⟩, rules := [{ kind := .procedure, who := "Rocky Knob boundary", what := "proceeds west straight line back to Connors Grove beginning point", refs := [⟨UsLaw.Cfr.T27.«s9.43», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.43», "c/9", some 11⟩], quote := "proceed west in a straight line back to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s9_44 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.44», "a", some 0⟩, rules := [{ kind := .definition, who := "Green Valley", what := "named viticultural area qualified by Solano County", refs := [⟨UsLaw.Cfr.T27.«s4.38», "b", some 1⟩], quote := "" },
-        { kind := .permission, who := "any person", what := "reduce type size of Solano County on label", refs := [⟨UsLaw.Cfr.T27.«s4.38», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.44», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.44», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.44», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.44», "c", some 4⟩, rules := [{ kind := .procedure, who := "any person", what := "identify Green Valley viticultural area boundaries", refs := [⟨UsLaw.Cfr.T27.«s9.44», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.44», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.44», "c/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.44», "c/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.44», "c/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.44», "c/4", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.44», "c/5", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.44», "c/6", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.44», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.44», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.44», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.44», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.44», "c/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.44», "c/6", some 10⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s9_45 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.45», "a", some 0⟩, rules := [{ kind := .definition, who := "Suisun Valley", what := "named viticultural area described in section", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.45», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.45», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.45», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.45», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.45», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.45», "c", some 6⟩, rules := [{ kind := .procedure, who := "any person", what := "identify Suisun Valley viticultural area boundaries", refs := [⟨UsLaw.Cfr.T27.«s9.45», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.45», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.45», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.45», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.45», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.45», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.45», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.45», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.45», "c/5", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.45», "c/6", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.45», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.45», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.45», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.45», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.45», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.45», "c/6", some 12⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s9_46 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "a", some 0⟩, rules := [{ kind := .definition, who := "Livermore Valley", what := "named viticultural area described in section", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c", some 15⟩, rules := [{ kind := .procedure, who := "any person", what := "identify Livermore Valley viticultural area boundary", refs := [⟨UsLaw.Cfr.T27.«s9.46», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.46», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.46», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.46», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.46», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.46», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.46», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.46», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.46», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.46», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.46», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.46», "b/12", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.46», "b/13", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/1", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/2", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/3", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/4", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/5", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/6", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/7", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/8", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/9", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/10", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/11", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/12", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/13", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/14", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/15", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/16", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/17", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/18", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/19", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/20", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/21", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/22", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/23", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/24", some 39⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/25", some 40⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/26", some 41⟩, ⟨UsLaw.Cfr.T27.«s9.46», "c/27", some 42⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/4", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/5", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/6", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/7", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/8", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/9", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/10", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/11", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/12", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/13", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/14", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/15", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/16", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/17", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/18", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/19", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/20", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/21", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/22", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/23", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/24", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/25", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/26", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.46», "c/27", some 42⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
-
-noncomputable def c_s9_47 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.47»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "a", some 0⟩, rules := [{ kind := .definition, who := "Hudson River Region", what := "named viticultural area described in section", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c", some 6⟩, rules := [{ kind := .procedure, who := "any person", what := "identify Hudson River Region viticultural area boundary", refs := [⟨UsLaw.Cfr.T27.«s9.47», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.47», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.47», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.47», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.47», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.47», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.47», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.47», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.47», "c/5", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.47», "c/6", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.47», "c/7", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.47», "c/8", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.47», "c/9", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.47», "c/10", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.47», "c/11", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.47», "c/12", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.47», "c/13", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.47», "c/14", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.47», "c/15", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c/7", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c/8", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c/9", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c/10", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c/11", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c/12", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c/13", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c/14", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.47», "c/15", some 21⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s9_48 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.48»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "a", some 0⟩, rules := [{ kind := .definition, who := "Monticello", what := "named viticultural area described in section", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "any person", what := "identify Monticello viticultural area boundaries", refs := [⟨UsLaw.Cfr.T27.«s9.48», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.48», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.48», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/2", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/3", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/4", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/5", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/6", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/7", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/8", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/9", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/10", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/11", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/12", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/13", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/14", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/15", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/16", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/17", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/18", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.48», "c/19", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/7", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/8", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/9", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/10", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/11", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/12", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/13", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/14", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/15", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/16", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/17", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/18", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.48», "c/19", some 24⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s9_49 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.49»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.49», "a", some 0⟩, rules := [{ kind := .definition, who := "Central Delaware Valley", what := "named viticultural area described in section", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.49», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.49», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.49», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.49», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.49», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.49», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.49», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.49», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.49», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.49», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.49», "c", some 11⟩, rules := [{ kind := .procedure, who := "any person", what := "identify Central Delaware Valley viticultural area boundary", refs := [⟨UsLaw.Cfr.T27.«s9.49», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.49», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.49», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.49», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.49», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.49», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.49», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.49», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.49», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.49», "ii", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.49», "xx", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.49», "ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.49», "xx", some 13⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s9_50 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "a", some 0⟩, rules := [{ kind := .definition, who := "Temecula Valley", what := "viticultural area described in this section", quote := "is “Temecula Valley.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "b", some 1⟩, rules := [{ kind := .definition, who := "approved map", what := "seven USGS quadrangle maps in 7.5 minute series", quote := "The approved maps for determining" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c", some 9⟩, rules := [{ kind := .definition, who := "Temecula Valley boundary", what := "boundary located in Riverside County described in paragraphs (c)(1)–(27)", scope := "Riverside County, California", refs := [⟨UsLaw.Cfr.T27.«s9.50», "c/1", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/2", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/3", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/4", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/5", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/6", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/7", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/8", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/9", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/10", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/11", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/12", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/13", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/14", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/15", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/16", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/17", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/18", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/19", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/20", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/21", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/22", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/23", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/24", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/25", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/26", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.50», "c/27", some 36⟩], quote := "The boundary is as follows:" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/6", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/7", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/8", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/9", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/10", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/11", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/12", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/13", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/14", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/15", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/16", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/17", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/18", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/19", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/20", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/21", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/22", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/23", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/24", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/25", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/26", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "c/27", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.50», "d", some 37⟩, rules := [{ kind := .effect, who := "certificate of label approval", what := "revoked by operation of regulation", when := "on June 19, 2006", quote := "will be revoked by operation of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s9_51 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.51», "a", some 0⟩, rules := [{ kind := .definition, who := "Isle St. George", what := "viticultural area described in this section", quote := "is “Isle St. George.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.51», "b", some 1⟩, rules := [{ kind := .definition, who := "approved map", what := "USGS quadrangle map Put-in-Bay Ohio 1969", quote := "The approved map for determining" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.51», "c", some 2⟩, rules := [{ kind := .definition, who := "Isle St. George boundary", what := "shoreline of North Bass Island comprising entire island", scope := "Ottawa County, Ohio", quote := "shoreline of the island named “North" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s9_52 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "a", some 0⟩, rules := [{ kind := .definition, who := "Chalk Hill", what := "viticultural area described in this section", quote := "is “Chalk Hill.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "b", some 1⟩, rules := [{ kind := .definition, who := "approved maps", what := "Mark West Springs and Healdsburg quadrangle maps", quote := "The appropriate maps for determining" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c", some 2⟩, rules := [{ kind := .definition, who := "Chalk Hill boundary", what := "boundary near Windsor in Sonoma County described in (c)(1)–(30)", scope := "Sonoma County, California", refs := [⟨UsLaw.Cfr.T27.«s9.52», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/2", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/3", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/4", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/5", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/6", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/7", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/8", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/9", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/10", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/11", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/12", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/13", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/14", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/15", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/16", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/17", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/18", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/19", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/20", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/21", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/22", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/23", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/24", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/25", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/26", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/27", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/28", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/29", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.52», "c/30", some 32⟩], quote := "boundary proceeds—" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/7", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/8", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/9", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/10", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/11", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/12", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/13", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/14", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/15", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/16", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/17", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/18", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/19", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/20", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/21", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/22", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/23", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/24", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/25", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/26", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/27", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/28", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/29", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.52», "c/30", some 32⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s9_53 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "a", some 0⟩, rules := [{ kind := .definition, who := "Alexander Valley", what := "viticultural area described in this section", quote := "is “Alexander Valley.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "b", some 1⟩, rules := [{ kind := .definition, who := "approved maps", what := "seven USGS 7.5 minute series maps listed", quote := "The appropriate maps for determining the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c", some 9⟩, rules := [{ kind := .definition, who := "Alexander Valley boundary", what := "boundary in northeastern Sonoma County described in (c)(1)–(47)", scope := "Sonoma County, California", refs := [⟨UsLaw.Cfr.T27.«s9.53», "c/1", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/2", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/3", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/4", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/5", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/6", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/7", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/8", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/9", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/11", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/12", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/13", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/14", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/15", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/16", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/17", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/18", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/19", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/20", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/21", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/22", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/23", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/24", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/25", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/26", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/27", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/28", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/29", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/30", some 39⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/31", some 40⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/32", some 41⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/33", some 42⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/34", some 43⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/35", some 44⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/36", some 45⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/37", some 46⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/38", some 47⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/39", some 48⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/40", some 49⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/41", some 50⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/42", some 51⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/43", some 52⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/44", some 53⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/45", some 54⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/46", some 55⟩, ⟨UsLaw.Cfr.T27.«s9.53», "c/47", some 56⟩], quote := "the boundary runs—" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/6", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/7", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/8", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/9", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/10", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/11", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/12", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/13", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/14", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/15", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/16", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/17", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/18", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/19", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/20", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/21", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/22", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/23", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/24", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/25", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/26", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/27", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/28", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/29", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/30", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/31", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/32", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/33", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/34", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/35", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/36", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/37", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/38", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/39", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/40", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/41", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/42", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/43", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/44", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/45", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/46", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.53», "c/47", some 56⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56] }
-
-noncomputable def c_s9_54 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "a", some 0⟩, rules := [{ kind := .definition, who := "Santa Ynez Valley", what := "viticultural area described in this section", quote := "“Santa Ynez Valley.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "b", some 1⟩, rules := [{ kind := .effect, who := "Santa Ynez Valley", what := "boundary determined by 12 listed USGS maps", refs := [⟨UsLaw.Cfr.T27.«s9.54», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.54», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.54», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.54», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.54», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.54», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.54», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.54», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.54», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.54», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.54», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.54», "b/12", some 13⟩], quote := "are 12 U.S.G.S. quadrangle maps." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c", some 14⟩, rules := [{ kind := .effect, who := "Santa Ynez Valley", what := "boundaries located in Santa Barbara County, California", refs := [⟨UsLaw.Cfr.T27.«s9.54», "c/1", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/2", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/3", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/4", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/5", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/6", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/7", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/8", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/9", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/10", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/11", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/12", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/13", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/14", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/15", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/16", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/17", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/18", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/19", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.54», "c/20", some 34⟩], quote := "located within Santa Barbara County, California." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/5", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/6", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/7", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/8", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/9", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/10", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/11", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/12", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/13", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/14", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/15", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/16", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/17", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/18", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/19", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.54», "c/20", some 34⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s9_55 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.55», "a", some 0⟩, rules := [{ kind := .definition, who := "Bell Mountain", what := "viticultural area described in this section", quote := "“Bell Mountain.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.55», "b", some 1⟩, rules := [{ kind := .effect, who := "Bell Mountain", what := "boundary determined by Willow City Quadrangle map", quote := "Willow City Quadrangle, 7.5 minute series," }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.55», "c", some 2⟩, rules := [{ kind := .effect, who := "Bell Mountain", what := "boundary located in Gillespie County, Texas", refs := [⟨UsLaw.Cfr.T27.«s9.55», "ii", some 3⟩], quote := "located in Gillespie County, Texas." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.55», "ii", some 3⟩, rules := [{ kind := .effect, who := "Bell Mountain", what := "boundary continues through points to Bell Mountain summit", quote := "Then southeastward in a straight line" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.455», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.455», "a/1", some 1⟩, rules := [{ kind := .permission, who := "person", what := "return drawback spirits to plant bonded premises", refs := [⟨UsLaw.Cfr.T27.«s19.452», "", none⟩], quote := "bonded premises of the distilled spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.455», "a/2", some 2⟩, rules := [{ kind := .permission, who := "person", what := "return drawback spirits to wholesale dealer or storeroom", quote := "wholesale liquor dealer or taxpaid storeroom" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.455», "b", some 3⟩, rules := [{ kind := .effect, who := "claims for export drawback", what := "reduced by tax paid or determined on returns", refs := [⟨UsLaw.Cfr.T27.«s19.455», "a", some 0⟩], quote := "shall be reduced by the amount" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s9_56 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.56»,
+noncomputable def c_s19_457 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.457»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.56», "a", some 0⟩, rules := [{ kind := .definition, who := "San Lucas", what := "viticultural area described in this section", quote := "“San Lucas.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.56», "b", some 1⟩, rules := [{ kind := .effect, who := "San Lucas", what := "boundary determined by four listed USGS maps", quote := "following four U.S.G.S. topographical maps" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.56», "c", some 2⟩, rules := [{ kind := .effect, who := "San Lucas", what := "boundaries located in Monterey County, California", quote := "located in Monterey County in the State" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s9_57 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "a", some 0⟩, rules := [{ kind := .definition, who := "Green Valley of Russian River Valley", what := "viticultural area described in this section", quote := "“Green Valley of Russian River Valley”." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "b", some 1⟩, rules := [{ kind := .effect, who := "Green Valley of Russian River Valley", what := "boundary determined by three listed USGS maps", refs := [⟨UsLaw.Cfr.T27.«s9.57», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.57», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.57», "b/3", some 4⟩], quote := "are three United States Geological Survey" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c", some 5⟩, rules := [{ kind := .effect, who := "Green Valley of Russian River Valley", what := "boundary located in Sonoma County, California", refs := [⟨UsLaw.Cfr.T27.«s9.57», "c/1", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.57», "c/2", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.57», "c/3", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.57», "c/4", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.57», "c/5", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.57», "c/6", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.57», "c/7", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.57», "c/8", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.57», "c/9", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.57», "c/10", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.57», "c/11", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.57», "c/12", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.57», "c/13", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.57», "c/14", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.57», "c/15", some 20⟩], quote := "located in Sonoma County, California." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c/7", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c/8", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c/9", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c/10", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c/11", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c/12", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c/13", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c/14", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "c/15", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.57», "d", some 21⟩, rules := [{ kind := .effect, who := "certificate of label approval", what := "revoked by operation of regulation", when := "on April 23, 2009", quote := "revoked by operation of this regulation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s9_58 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.58»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "a", some 0⟩, rules := [{ kind := .definition, who := "Carmel Valley", what := "viticultural area described in this section", quote := "“Carmel Valley.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "b", some 1⟩, rules := [{ kind := .effect, who := "Carmel Valley", what := "boundary determined by five listed USGS maps", refs := [⟨UsLaw.Cfr.T27.«s9.58», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.58», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.58», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.58», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.58», "b/5", some 6⟩], quote := "are five U.S.G.S. topographic maps" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c", some 7⟩, rules := [{ kind := .effect, who := "Carmel Valley", what := "boundary located in Monterey County, California", refs := [⟨UsLaw.Cfr.T27.«s9.58», "c/1", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.58», "c/2", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.58», "c/3", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.58», "c/4", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.58», "c/5", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.58», "c/6", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.58», "c/7", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.58», "c/8", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.58», "c/9", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.58», "c/10", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.58», "c/11", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.58», "c/12", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.58», "c/13", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.58», "c/14", some 25⟩], quote := "located in Monterey County, California." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/4/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/4/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/4/iii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/4/iv", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/5", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/6", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/7", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/8", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/9", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/10", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/11", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/12", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/13", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.58», "c/14", some 25⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s9_59 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.59»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "a", some 0⟩, rules := [{ kind := .definition, who := "Arroyo Seco", what := "viticultural area described in this section", quote := "“Arroyo Seco.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "b", some 1⟩, rules := [{ kind := .effect, who := "Arroyo Seco", what := "boundary determined by four listed USGS maps", refs := [⟨UsLaw.Cfr.T27.«s9.59», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.59», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.59», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.59», "b/4", some 5⟩], quote := "are four U.S.G.S. quadrangle maps." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c", some 6⟩, rules := [{ kind := .effect, who := "Arroyo Seco", what := "boundaries located in Monterey County, California", refs := [⟨UsLaw.Cfr.T27.«s9.59», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/5", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/6", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/7", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/8", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/9", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/10", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/11", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/12", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/13", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/14", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/15", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/16", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/17", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/18", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/19", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/20", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/21", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/22", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/23", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/24", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.59», "c/25", some 31⟩], quote := "located in Monterey County, California." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/7", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/8", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/9", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/10", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/11", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/12", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/13", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/14", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/15", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/16", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/17", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/18", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/19", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/20", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/21", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/22", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/23", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/24", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "c/25", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.59», "d", some 32⟩, rules := [{ kind := .permission, who := "wine bottler", what := "use Arroyo Seco brand or appellation label", cond := ["approved before September 24, 2021", "wine conforms to prior standards"], when := "bottled before August 25, 2023", refs := [⟨UsLaw.Cfr.T27.«s4.25», "", none⟩], quote := "may be used on wine bottled" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s9_60 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "a", some 0⟩, rules := [{ kind := .definition, who := "Shenandoah Valley", what := "name of the viticultural area described in this section", quote := "“Shenandoah Valley.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "b", some 1⟩, rules := [{ kind := .other, who := "Shenandoah Valley viticultural area", what := "boundaries determined by four specified U.S.G.S. 1:250,000 scale maps", quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "boundary", what := "starts at Potomac River and Virginia-West Virginia line", scope := "/us/cfr/t27/s9.60", refs := [⟨UsLaw.Cfr.T27.«s9.60», "c/13", some 15⟩], quote := "boundary line starts at the point" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceeds southwesterly 14.8 miles to Clarke County western border", scope := "/us/cfr/t27/s9.60", quote := "boundary proceeds southwesterly approximately 14.8" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "boundary", what := "continues 13.8 miles southwesterly to Warren County western boundary", scope := "/us/cfr/t27/s9.60", quote := "boundary continues approximately 13.8 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "boundary", what := "continues 15 miles along Warren County line to Skyline Drive", scope := "/us/cfr/t27/s9.60", quote := "boundary continues approximately 15 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "boundary", what := "continues 71 miles southwesterly to Blue Ridge Parkway", scope := "/us/cfr/t27/s9.60", quote := "continues approximately 71 miles in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "c/6", some 8⟩, rules := [{ kind := .procedure, who := "boundary", what := "continues 53 miles southeasterly to James River", scope := "/us/cfr/t27/s9.60", quote := "continues approximately 53 miles in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "c/7", some 9⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceeds 44 miles west-northwesterly to Jefferson National Forest northwest boundary", scope := "/us/cfr/t27/s9.60", quote := "proceeds approximately 44 miles along" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "c/8", some 10⟩, rules := [{ kind := .procedure, who := "boundary", what := "proceeds 10.5 miles northeasterly to Rockbridge County western boundary", scope := "/us/cfr/t27/s9.60", quote := "proceeds approximately 10.5 miles in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "c/9", some 11⟩, rules := [{ kind := .procedure, who := "boundary", what := "continues 23 miles northeasterly to Chesapeake and Ohio Railroad", scope := "/us/cfr/t27/s9.60", quote := "continues approximately 23 miles along" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "c/10", some 12⟩, rules := [{ kind := .procedure, who := "boundary", what := "continues 23 miles to George Washington National Forest boundary", scope := "/us/cfr/t27/s9.60", quote := "continues approximately 23 miles along the railroad" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "c/11", some 13⟩, rules := [{ kind := .procedure, who := "boundary", what := "continues 81 miles northeasterly to Vertical Control Station", scope := "/us/cfr/t27/s9.60", quote := "continues approximately 81 miles northeasterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "c/12", some 14⟩, rules := [{ kind := .procedure, who := "boundary", what := "continues 53 miles northeasterly to Potomac River", scope := "/us/cfr/t27/s9.60", quote := "line continues approximately 53 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.60», "c/13", some 15⟩, rules := [{ kind := .procedure, who := "boundary", what := "continues 47.4 miles southeasterly along Potomac River to beginning", scope := "/us/cfr/t27/s9.60", refs := [⟨UsLaw.Cfr.T27.«s9.60», "c/1", some 3⟩], quote := "continues approximately 47.4 miles southeasterly" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s9_61 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "a", some 0⟩, rules := [{ kind := .definition, who := "El Dorado", what := "name of the viticultural area described in this section", quote := "“El Dorado.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b", some 1⟩, rules := [{ kind := .other, who := "El Dorado viticultural area", what := "boundaries shown by 21 specified U.S.G.S. topographic maps", refs := [⟨UsLaw.Cfr.T27.«s9.61», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/12", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/13", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/14", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/15", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/16", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/17", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/18", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/19", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/20", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.61», "b/21", some 22⟩], quote := "approved U.S.G.S. topographic maps" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/14", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/15", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/16", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/17", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/18", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/19", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/20", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "b/21", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/1", some 24⟩, rules := [{ kind := .procedure, who := "boundaries", what := "begin at North Fork American River and T.11N./T.12N. intersection", scope := "/us/cfr/t27/s9.61", refs := [⟨UsLaw.Cfr.T27.«s9.61», "c/19", some 42⟩], quote := "beginning point of the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/2", some 25⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run northeast along North Fork and Middle Fork to Rubicon River", scope := "/us/cfr/t27/s9.61", quote := "Thence northeast along the North Fork" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/3", some 26⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run southeast along Rubicon River to range line R.11E./R.12E.", scope := "/us/cfr/t27/s9.61", quote := "Thence southeast along the Rubicon River" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/4", some 27⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run south along range line to township line T.12N./T.11N.", scope := "/us/cfr/t27/s9.61", quote := "Thence south along the range line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/5", some 28⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run east along range line to range line R.12E./R.13E.", scope := "/us/cfr/t27/s9.61", quote := "Thence east along the range line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/6", some 29⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run south along range line to township line T.11N./T.10N.", scope := "/us/cfr/t27/s9.61", quote := "Thence south along the range line to its intersection" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/7", some 30⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run east along township line to range line R.13E./R.14E.", scope := "/us/cfr/t27/s9.61", quote := "Thence east along the township line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/8", some 31⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run south along range line to South Fork Cosumnes River", scope := "/us/cfr/t27/s9.61", quote := "Thence south along the range line through" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/9", some 32⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run west and northwest along South Fork Cosumnes to R.11E./R.10E.", scope := "/us/cfr/t27/s9.61", quote := "Thence west and northwest along the South" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/10", some 33⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run north along range line to township line T.8N./T.9N.", scope := "/us/cfr/t27/s9.61", quote := "Thence north along the range line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/11", some 34⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run west along township line to range line R.10E./R.9E.", scope := "/us/cfr/t27/s9.61", quote := "Thence west along the township line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/12", some 35⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run north along range line to U.S. Route 50", scope := "/us/cfr/t27/s9.61", quote := "Thence north along the range line to its intersection with U.S. Route 50" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/13", some 36⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run west along U.S. Route 50 to Cameron Park Drive", scope := "/us/cfr/t27/s9.61", quote := "Thence west along U.S. Route 50" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/14", some 37⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run north along Cameron Park Drive to Green Valley Road", scope := "/us/cfr/t27/s9.61", quote := "Thence north along Cameron Park Drive" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/15", some 38⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run east along Green Valley Road to range line R.10E./R.9E.", scope := "/us/cfr/t27/s9.61", quote := "Thence east along Green Valley Road" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/16", some 39⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run north along range line to township line T.10N./T.11N.", scope := "/us/cfr/t27/s9.61", quote := "Thence north along the range line to its intersection with the township line T.10" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/17", some 40⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run east 4,000 feet along township line to R.9E./R.10E.", amt := "4000 ft", scope := "/us/cfr/t27/s9.61", quote := "Thence east along the township line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/18", some 41⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run north on range line to township line T.11N./T.12N.", scope := "/us/cfr/t27/s9.61", quote := "Thence north on the range line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.61», "c/19", some 42⟩, rules := [{ kind := .procedure, who := "boundaries", what := "run west along township line to point of beginning", scope := "/us/cfr/t27/s9.61", refs := [⟨UsLaw.Cfr.T27.«s9.61», "c/1", some 24⟩], quote := "Thence west along the township line" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
-
-noncomputable def c_s9_62 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.62», "a", some 0⟩, rules := [{ kind := .definition, who := "Loramie Creek", what := "name of the viticultural area described in this section", quote := "“Loramie Creek.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.62», "b", some 1⟩, rules := [{ kind := .other, who := "Loramie Creek viticultural area", what := "boundary determined by specified U.S.G.S. topographic map", quote := "approved map for the Loramie Creek" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.62», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.62», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs south 1 3/8 miles on Wright-Puthoff Road to railroad", amt := "1.375 mi", scope := "/us/cfr/t27/s9.62", refs := [⟨UsLaw.Cfr.T27.«s9.62», "c/4", some 6⟩], quote := "runs southward on Wright-Puthoff Road" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.62», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs southwesterly 2 1/8 miles along railroad to Loramie Creek", amt := "2.125 mi", scope := "/us/cfr/t27/s9.62", quote := "Then along the Consolidated Railroad Corporation" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.62», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs northwesterly 3 1/2 miles upstream Loramie Creek to Route 47", amt := "3.5 mi", scope := "/us/cfr/t27/s9.62", quote := "upstream along Loramie Creek in a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.62», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs east 4 1/8 miles on Route 47 to beginning", amt := "4.125 mi", scope := "/us/cfr/t27/s9.62", refs := [⟨UsLaw.Cfr.T27.«s9.62», "c/1", some 3⟩], quote := "eastward on State Route 47 for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s9_63 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "a", some 0⟩, rules := [{ kind := .definition, who := "Linganore", what := "name of the viticultural area described in this section", quote := "“Linganore.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "b", some 1⟩, rules := [{ kind := .other, who := "Linganore viticultural area", what := "boundaries determined by five specified U.S.G.S. topographic maps", refs := [⟨UsLaw.Cfr.T27.«s9.63», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.63», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.63», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.63», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.63», "b/5", some 6⟩], quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "c/1", some 8⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs south-southeasterly 5,000 feet straight line to Bartonsville intersection", amt := "5000 ft", scope := "/us/cfr/t27/s9.63", refs := [⟨UsLaw.Cfr.T27.«s9.63», "c/11", some 18⟩], quote := "South-southeasterly 5,000 feet in a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "c/2", some 9⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs east-southeasterly 15,500 feet to Mussetter Road and latitude 39°22'30\"", amt := "15500 ft", scope := "/us/cfr/t27/s9.63", quote := "east-southeasterly 15,500 feet in a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "c/3", some 10⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs east-northeasterly 8,125 feet to Mill Road and Highway 144", amt := "8125 ft", scope := "/us/cfr/t27/s9.63", quote := "east-northeasterly 8,125 feet in a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "c/4", some 11⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs easterly along State Highway 144 to State Highway 27", scope := "/us/cfr/t27/s9.63", quote := "easterly along State Highway 144 on" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "c/5", some 12⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs northeasterly along State Highway 27 to State Highway 26", scope := "/us/cfr/t27/s9.63", quote := "northeasterly along State Highway 27 on" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "c/6", some 13⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs northerly 2,750 feet straight line to 850-foot elevation peak", amt := "2750 ft", scope := "/us/cfr/t27/s9.63", quote := "northerly 2,750 feet in a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "c/7", some 14⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs northwesterly 21,000 feet to Highway 31 and latitude 39°30'", amt := "21000 ft", scope := "/us/cfr/t27/s9.63", quote := "northwesterly 21,000 feet in a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "c/8", some 15⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs westerly 15,625 feet along latitude 39°30' to Copper Mine Road", amt := "15625 ft", scope := "/us/cfr/t27/s9.63", quote := "westerly 15,625 feet along latitude" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "c/9", some 16⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs northwesterly along Copper Mine Road to longitude line 77°15'", scope := "/us/cfr/t27/s9.63", quote := "northwesterly along Copper Mine Road on" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "c/10", some 17⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs southerly 5,250 feet along longitude 77°15' to latitude 39°30'", amt := "5250 ft", scope := "/us/cfr/t27/s9.63", quote := "southerly 5,250 feet along longitude" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.63», "c/11", some 18⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs southwesterly 46,750 feet straight line to beginning point", amt := "46750 ft", scope := "/us/cfr/t27/s9.63", refs := [⟨UsLaw.Cfr.T27.«s9.63», "c/1", some 8⟩], quote := "southwesterly 46,750 feet in a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s9_64 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.64»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "a", some 0⟩, rules := [{ kind := .definition, who := "Dry Creek Valley", what := "name of the viticultural area described in this section", quote := "“Dry Creek Valley.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "b", some 1⟩, rules := [{ kind := .other, who := "Dry Creek Valley viticultural area", what := "boundaries determined by six specified U.S.G.S. topographic maps", refs := [⟨UsLaw.Cfr.T27.«s9.64», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.64», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.64», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.64», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.64», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.64», "b/6", some 7⟩], quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/1", some 9⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs southeasterly 11,000 feet to Section 9 northeast corner", amt := "11000 ft", scope := "/us/cfr/t27/s9.64", refs := [⟨UsLaw.Cfr.T27.«s9.64», "c/29", some 37⟩], quote := "Southeasterly in a straight line approximately" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/2", some 10⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs southerly along Section 9 east line to southeast corner", scope := "/us/cfr/t27/s9.64", quote := "southerly along the east line of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/3", some 11⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs S. 74° E. 2,800 feet to small unnamed lake", amt := "2800 ft", scope := "/us/cfr/t27/s9.64", quote := "S. 74 degrees, E. 2,800" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/4", some 12⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs N. 57° E. 2,300 feet to Section 10 southeast corner", amt := "2300 ft", scope := "/us/cfr/t27/s9.64", quote := "N. 57 degrees, E. 2,300" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/5", some 13⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs S. 16° E. 1,800 feet to 664-foot peak", amt := "1800 ft", scope := "/us/cfr/t27/s9.64", quote := "S. 16 degrees, E. 1,800" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/6", some 14⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs S. 55° E. 7,900 feet to Olive Hill cemetery", amt := "7900 ft", scope := "/us/cfr/t27/s9.64", quote := "S. 55 degrees, E. 7,900" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/7", some 15⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs southeasterly along Olive Hill cemetery northeasterly line", scope := "/us/cfr/t27/s9.64", quote := "southeasterly along the northeasterly line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/8", some 16⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs S. 2° E. 3,100 feet to Wood Creek westerly fork", amt := "3100 ft", scope := "/us/cfr/t27/s9.64", quote := "S. 2 degrees, E. 3,100" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/9", some 17⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs southerly 3,000 feet along west fork of Wood Creek", amt := "3000 ft", scope := "/us/cfr/t27/s9.64", quote := "southerly 3,000 feet along the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/10", some 18⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs southerly 400 feet to 781-foot peak", amt := "400 ft", scope := "/us/cfr/t27/s9.64", quote := "southerly 400 feet in a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/11", some 19⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs S. 50 1/2° E. 15,500 feet to Lytton Creek", amt := "15500 ft", scope := "/us/cfr/t27/s9.64", quote := "S. 50 1/2 degrees, E." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/12", some 20⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs southerly along Lytton Creek to Lytton Springs Road", scope := "/us/cfr/t27/s9.64", quote := "southerly along the meanders of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/13", some 21⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs easterly along Lytton Springs Road to U.S. Highway 101", scope := "/us/cfr/t27/s9.64", quote := "easterly along Lytton Springs Road" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/14", some 22⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs southerly along U.S. Highway 101 to Chiquita Road", scope := "/us/cfr/t27/s9.64", quote := "southerly along U.S. Highway 101" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/15", some 23⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs easterly along unnamed light duty road to Healdsburg Avenue", scope := "/us/cfr/t27/s9.64", quote := "easterly along the unnamed light duty" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/16", some 24⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs southerly along Healdsburg Avenue to Russian River", scope := "/us/cfr/t27/s9.64", quote := "southerly along the unnamed heavy duty" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/17", some 25⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs southerly along Russian River to confluence of Dry Creek", scope := "/us/cfr/t27/s9.64", quote := "southerly along the meanders of the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/18", some 26⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs west-southwesterly 1,300 feet to Foreman Lane", amt := "1300 ft", scope := "/us/cfr/t27/s9.64", quote := "west-southwesterly 1,300 feet in a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/19", some 27⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs westerly along unnamed light duty road to Felta Creek", scope := "/us/cfr/t27/s9.64", quote := "westerly along the unnamed light duty" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/20", some 28⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs southwesterly 18,000 feet along Felta Creek to three springs", amt := "18000 ft", scope := "/us/cfr/t27/s9.64", quote := "southwesterly 18,000 feet along the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/21", some 29⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs S. 58° W. 15,000 feet to Section 9 southwest corner", amt := "15000 ft", scope := "/us/cfr/t27/s9.64", quote := "S. 58 degrees, W. 15,000" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/22", some 30⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs northerly along Sections 9, 4, 33 west line", scope := "/us/cfr/t27/s9.64", quote := "northerly along the west line of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/23", some 31⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs westerly along Sections 29, 30 south line to Section 30", scope := "/us/cfr/t27/s9.64", quote := "westerly along the south line of Sections 29" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/24", some 32⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs northerly along Sections 30, 19 west line to northwest corner", scope := "/us/cfr/t27/s9.64", quote := "northerly along the west line of Sections 30" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/25", some 33⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs westerly along Section 13 south line to southwest corner", scope := "/us/cfr/t27/s9.64", quote := "westerly along the south line of Section 13" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/26", some 34⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs southwesterly 14,200 feet to Section 20 northeast corner", amt := "14200 ft", scope := "/us/cfr/t27/s9.64", quote := "southwesterly 14,200 feet in a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/27", some 35⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs westerly along Section 20 north line to northwest corner", scope := "/us/cfr/t27/s9.64", quote := "westerly along the north line of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/28", some 36⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs northerly along section east lines to latitude 38°45'", scope := "/us/cfr/t27/s9.64", quote := "northerly along the east line of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.64», "c/29", some 37⟩, rules := [{ kind := .procedure, who := "boundary", what := "runs easterly along latitude 38°45' to point of beginning", scope := "/us/cfr/t27/s9.64", refs := [⟨UsLaw.Cfr.T27.«s9.64», "c/1", some 9⟩], quote := "easterly along latitude line 38 degrees" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s9_65 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "a", some 0⟩, rules := [{ kind := .definition, who := "North Fork of Roanoke", what := "name of the viticultural area described in this section", quote := "“North Fork of Roanoke.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "b", some 1⟩, rules := [{ kind := .other, who := "North Fork of Roanoke viticultural area", what := "boundaries determined by six specified U.S.G.S. 7.5 minute series maps", refs := [⟨UsLaw.Cfr.T27.«s9.65», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.65», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.65», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.65», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.65», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.65», "b/6", some 7⟩], quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "c/1", some 9⟩, rules := [{ kind := .procedure, who := "boundary", what := "begins at State Routes 785 and 697 intersection", scope := "/us/cfr/t27/s9.65", refs := [⟨UsLaw.Cfr.T27.«s9.65», "c/10", some 18⟩], quote := "point of the beginning is" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "c/2", some 10⟩, rules := [{ kind := .procedure, who := "boundary", what := "follows State Route 697 northeast to State Route 624", scope := "/us/cfr/t27/s9.65", quote := "boundary follows State Route 697" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "c/3", some 11⟩, rules := [{ kind := .procedure, who := "boundary", what := "turns southwest on State Route 624 to U.S. 460 business", scope := "/us/cfr/t27/s9.65", quote := "boundary turns southwest on State" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "c/4", some 12⟩, rules := [{ kind := .procedure, who := "boundary", what := "follows U.S. Route 460 business south through Blacksburg", scope := "/us/cfr/t27/s9.65", quote := "boundary follows U.S. Route 460" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "c/5", some 13⟩, rules := [{ kind := .procedure, who := "boundary", what := "continues on U.S. Route 460 bypass to Interstate 81", amt := "1 mi", scope := "/us/cfr/t27/s9.65", quote := "continues on U.S. Route 460" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "c/6", some 14⟩, rules := [{ kind := .procedure, who := "boundary", what := "continues northeast on Interstate 81 to State Route 603", scope := "/us/cfr/t27/s9.65", quote := "continues northeast on Interstate Highway" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "c/7", some 15⟩, rules := [{ kind := .procedure, who := "boundary", what := "continues northwest on State Route 603 to State Route 629", scope := "/us/cfr/t27/s9.65", quote := "continues northwest on State Route" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "c/8", some 16⟩, rules := [{ kind := .procedure, who := "boundary", what := "follows State Route 629 2 miles across Roanoke County line", amt := "2 mi", scope := "/us/cfr/t27/s9.65", quote := "follows State Route 629 (which" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "c/9", some 17⟩, rules := [{ kind := .procedure, who := "boundary", what := "turns northwest along C & P right-of-way to Route 785", amt := "0.25 mi", scope := "/us/cfr/t27/s9.65", quote := "boundary turns northwest along the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.65», "c/10", some 18⟩, rules := [{ kind := .procedure, who := "boundary", what := "follows State Route 784 back to the beginning point", scope := "/us/cfr/t27/s9.65", refs := [⟨UsLaw.Cfr.T27.«s9.65», "c/1", some 9⟩], quote := "follows State Route 784 back" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s9_66 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.66»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "a", some 0⟩, rules := [{ kind := .definition, who := "Russian River Valley", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "maps for determining the boundaries", quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c", some 14⟩, rules := [{ kind := .effect, who := "Russian River Valley viticultural area", what := "located in Sonoma County, California", refs := [⟨UsLaw.Cfr.T27.«s9.66», "c/1", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/2", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/3", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/4", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/5", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/6", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/7", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/8", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/9", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/10", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/11", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/12", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/13", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/14", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/15", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/16", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/17", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/18", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/19", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/20", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/21", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/22", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/23", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/24", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/25", some 39⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/26", some 40⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/27", some 41⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/28", some 42⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/29", some 43⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/30", some 44⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/31", some 45⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/32", some 46⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/33", some 47⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/34", some 48⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/35", some 49⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/36", some 50⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/37", some 51⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/38", some 52⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/39", some 53⟩, ⟨UsLaw.Cfr.T27.«s9.66», "c/40", some 54⟩], quote := "viticultural area is located in Sonoma" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/5", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/6", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/7", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/8", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/9", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/10", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/11", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/12", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/13", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/14", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/15", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/16", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/17", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/18", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/19", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/20", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/21", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/22", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/23", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/24", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/25", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/26", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/27", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/28", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/29", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/30", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/31", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/32", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/33", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/34", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/35", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/36", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/37", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/38", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/39", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.66», "c/40", some 54⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54] }
-
-noncomputable def c_s9_67 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.67»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "a", some 0⟩, rules := [{ kind := .definition, who := "Catoctin", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "maps for determining the boundaries", quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "c", some 15⟩, rules := [{ kind := .effect, who := "Catoctin viticultural area", what := "located in western Maryland", refs := [⟨UsLaw.Cfr.T27.«s9.67», "c/1", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.67», "c/2", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.67», "c/3", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.67», "c/4", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.67», "c/5", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.67», "c/6", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.67», "c/7", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.67», "c/8", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.67», "c/9", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.67», "c/10", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.67», "c/11", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.67», "c/12", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.67», "c/13", some 28⟩], quote := "viticultural area is located in western" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "c/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "c/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "c/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "c/4", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "c/5", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "c/6", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "c/7", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "c/8", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "c/9", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "c/10", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "c/11", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "c/12", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.67», "c/13", some 28⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s9_68 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.68»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.68», "a", some 0⟩, rules := [{ kind := .definition, who := "Merritt Island", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.68», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "maps for determining the boundaries", quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.68», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.68», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.68», "c", some 4⟩, rules := [{ kind := .effect, who := "Merritt Island viticultural area", what := "located in Yolo County, California", refs := [⟨UsLaw.Cfr.T27.«s9.68», "c/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.68», "c/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.68», "c/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.68», "c/4", some 8⟩], quote := "viticultural area is located in Yolo" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.68», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.68», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.68», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.68», "c/4", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s9_69 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.69»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "a", some 0⟩, rules := [{ kind := .definition, who := "Yakima Valley", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "maps used to determine the boundary", quote := "maps used to determine the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c", some 7⟩, rules := [{ kind := .effect, who := "Yakima Valley viticultural area", what := "located in Benton and Yakima Counties", refs := [⟨UsLaw.Cfr.T27.«s9.69», "c/1", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.69», "c/2", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.69», "c/3", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.69», "c/4", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.69», "c/5", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.69», "c/6", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.69», "c/7", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.69», "c/8", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.69», "c/9", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.69», "c/10", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.69», "c/11", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.69», "c/12", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.69», "c/13", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.69», "c/14", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.69», "c/15", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.69», "c/16", some 23⟩], quote := "viticultural area is located in Benton" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/6", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/7", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/8", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/9", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/10", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/11", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/12", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/13", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/14", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/15", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.69», "c/16", some 23⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s9_70 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "a", some 0⟩, rules := [{ kind := .definition, who := "Northern Sonoma", what := "viticultural area described in this section", quote := "name of the viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "b", some 1⟩, rules := [{ kind := .other, who := "Northern Sonoma viticultural area", what := "boundary determined using nine specified USGS maps", quote := "Approved Maps. The nine United States" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c", some 11⟩, rules := [{ kind := .effect, who := "Northern Sonoma viticultural area", what := "located in Sonoma County with specified boundary", refs := [⟨UsLaw.Cfr.T27.«s9.70», "c/1", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/2", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/3", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/4", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/5", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/6", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/7", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/8", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/9", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/10", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/11", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/12", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/13", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/14", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/15", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/16", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/17", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/18", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/19", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/20", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/21", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/22", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/23", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/24", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/25", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/26", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/27", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/28", some 39⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/29", some 40⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/30", some 41⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/31", some 42⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/32", some 43⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/33", some 44⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/34", some 45⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/35", some 46⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/36", some 47⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/37", some 48⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/38", some 49⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/39", some 50⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/40", some 51⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/41", some 52⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/42", some 53⟩, ⟨UsLaw.Cfr.T27.«s9.70», "c/43", some 54⟩], quote := "located in Sonoma County, California" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/1", some 12⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "begins in Monte Rio at Russian River and Bohemian Highway", quote := "beginning point is on the Sonoma County" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/2", some 13⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows Bohemian Highway southeasterly then northeasterly to Bodega Road", quote := "boundary follows this secondary highway" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/3", some 14⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows Bodega Road northeasterly to Jonive and Barnett Valley Roads", quote := "follows Bodega Road northeasterly 0.9 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/4", some 15⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows Barnett Valley Road south then east to Burnside Road", quote := "follows Barnett Valley Road south 2.2 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/5", some 16⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows Burnside Road southeast to unnamed medium duty road", quote := "follows Burnside Road southeast 3.3 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/6", some 17⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows straight line southeast to 610-foot elevation peak", quote := "follows a straight line southeast 0.6 mile" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/7", some 18⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows straight line east-southeast to 641-foot elevation peak", quote := "follows a straight line east-southeast 0.75 mile" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/8", some 19⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows straight line northeast to common Ranges 8 and 9 line", quote := "follows a straight line northeast 0.85 mile" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/9", some 20⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows straight line southeast to 524-foot elevation peak", quote := "follows a straight line southeast 0.5 mile" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/10", some 21⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows straight line southeast to dirt road and Roblar Road", quote := "follows a straight line southeast 0.75 mile" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/11", some 22⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows straight line south to 678-foot elevation peak", quote := "follows a straight line south 0.5 mile" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/12", some 23⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows straight line east-southeast to 599-foot elevation peak", quote := "follows a straight line east-southeast 0.8 mile" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/13", some 24⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows straight line east-southeast to 604-foot elevation peak", quote := "follows a straight line east-southeast 0.7 mile" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/14", some 25⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows straight line east-southeast to light-duty road and Meacham Road", quote := "follows a straight line east-southeast 0.9 mile" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/15", some 26⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows Meacham Road north-northeast to Stony Point Road", quote := "follows Meacham Road north-northeast 0.75 mile" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/16", some 27⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows Stony Point Road southeast to 200-foot elevation contour line", quote := "follows Stony Point Road southeast 1.1 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/17", some 28⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows straight line north-northeast to intermittent stream at U.S. 101", quote := "follows a straight line north-northeast 0.5 mile" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/18", some 29⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows U.S. Route 101 north to Santa Rosa Avenue exit", quote := "follows U.S. Route 101 north 4.25 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/19", some 30⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows Santa Rosa Avenue north to Todd Road", quote := "follows Santa Rosa Avenue north 1.1 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/20", some 31⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows Santa Rosa Avenue and Mendocino Avenue north to Bicentennial Way", quote := "follows Santa Rosa Avenue generally north 5.8 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/21", some 32⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows straight line north to Mark West Springs Road", quote := "follows a straight line north 2.5 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/22", some 33⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows Mark West Springs Road, Porter Road, and Petrified Forest Road to county line", quote := "follows the unnamed secondary highway, Mark West" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/23", some 34⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows Sonoma County-Napa County line northerly to Lake County line", quote := "follows the Sonoma County-Napa County line northerly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/24", some 35⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows Sonoma County-Lake County line northwesterly to section 11 line", quote := "follows the Sonoma County-Lake County line northwesterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/25", some 36⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows section line west to northwest corner of section 9", quote := "follows this section line west to the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/26", some 37⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "follows section line south to southwest corner of section 4", quote := "follows the section line south to the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/27", some 38⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds northerly along western lines of specified sections", quote := "proceeds northerly along the western lines of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/28", some 39⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds westerly along northern lines of specified sections", quote := "proceeds westerly along the northern lines of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/29", some 40⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds northwesterly to eastern line of section 3 at 38°45′", quote := "proceeds northwesterly in a straight line to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/30", some 41⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds westerly along 38°45′ latitude to 122°52′30″ longitude", quote := "proceeds westerly along latitude line 38 degrees" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/31", some 42⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds northwesterly to southeast corner of section 4", quote := "proceeds northwesterly in a straight line to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/32", some 43⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds northeasterly to southeast corner of section 34", quote := "proceeds northeasterly in a straight line to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/33", some 44⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds north along east boundary of section 34 to county line", quote := "proceeds north along the east boundary of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/34", some 45⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds along Sonoma County-Mendocino County line to southwest corner section 34", quote := "proceeds along the Sonoma County-Mendocino County line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/35", some 46⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds east southeasterly to southeast corner of section 2", quote := "proceeds in a straight line east southeasterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/36", some 47⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds south southeasterly to southeast corner of section 24", quote := "proceeds in a straight line south southeasterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/37", some 48⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds southeasterly to 38°45′N latitude and 123°00′W longitude in section 5", quote := "proceeds in a straight line southeasterly across" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/38", some 49⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds along latitude parallel west to west line of section 5", quote := "proceeds along this latitude parallel west to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/39", some 50⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds along section line south to southeast corner of section 18", quote := "proceeds along the section line south to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/40", some 51⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds southwesterly approximately 5 miles to Big Oat Mountain peak", quote := "proceeds in a straight line southwesterly approximately" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/41", some 52⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds southerly approximately 2 3/4 miles to Pole Mountain peak", quote := "proceeds in a straight line southerly approximately" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/42", some 53⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds southeasterly approximately 4 3/4 miles to Austin Creek and Russian River", quote := "proceeds in a straight line southeasterly approximately" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.70», "c/43", some 54⟩, rules := [{ kind := .procedure, who := "Northern Sonoma boundary", what := "proceeds along Russian River northeasterly then southeasterly to beginning point", quote := "proceeds along the Russian River northeasterly" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54] }
-
-noncomputable def c_s9_71 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "a", some 0⟩, rules := [{ kind := .definition, who := "Hermann", what := "viticultural area described in this section", quote := "name of the viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "b", some 1⟩, rules := [{ kind := .other, who := "Hermann viticultural area", what := "boundaries determined using six specified USGS 7.5-minute maps", quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "c", some 8⟩, rules := [{ kind := .effect, who := "Hermann viticultural area", what := "located in Gasconade and Franklin Counties with specified boundaries", refs := [⟨UsLaw.Cfr.T27.«s9.71», "c/1", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.71», "c/2", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.71», "c/3", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.71», "c/4", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.71», "c/5", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.71», "c/6", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.71», "c/7", some 15⟩], quote := "located in central Missouri along and" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "c/1", some 9⟩, rules := [{ kind := .procedure, who := "Hermann boundary", what := "starts at intersection of Gasconade River and Missouri River", quote := "Starting at the intersection of the Gasconade" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "c/2", some 10⟩, rules := [{ kind := .procedure, who := "Hermann boundary", what := "continues east and northeast along railroad to Gasconade/Franklin County line", quote := "continuing east and northeast approximately 16.5" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "c/3", some 11⟩, rules := [{ kind := .procedure, who := "Hermann boundary", what := "continues southeast along railroad approximately 8.5 miles to Big Berger Creek", quote := "continuing along the Missouri Pacific Railroad" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "c/4", some 12⟩, rules := [{ kind := .procedure, who := "Hermann boundary", what := "continues southwest along Big Berger Creek to Township line T.44/45N", quote := "southwest along the winding course of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "c/5", some 13⟩, rules := [{ kind := .procedure, who := "Hermann boundary", what := "continues west along T.44/45N line approximately 15.5 miles to First Creek", quote := "west along the T.44/45N. line approximately" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "c/6", some 14⟩, rules := [{ kind := .procedure, who := "Hermann boundary", what := "continues north and northwest along First Creek to Gasconade River", quote := "north and northwest along the course" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.71», "c/7", some 15⟩, rules := [{ kind := .procedure, who := "Hermann boundary", what := "continues northeast along Gasconade River approximately 3.8 miles to beginning", quote := "northeast along the course of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s9_72 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.72»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "a", some 0⟩, rules := [{ kind := .definition, who := "Southeastern New England", what := "viticultural area described in this section", quote := "name of the viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "b", some 1⟩, rules := [{ kind := .other, who := "Southeastern New England viticultural area", what := "boundary determined using three specified USGS maps", quote := "approved maps for determining the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c", some 5⟩, rules := [{ kind := .effect, who := "Southeastern New England viticultural area", what := "located in specified CT, RI, and MA counties with specified boundary", refs := [⟨UsLaw.Cfr.T27.«s9.72», "c/1", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.72», "c/2", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.72», "c/3", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.72», "c/4", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.72», "c/5", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.72», "c/6", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.72», "c/7", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.72», "c/8", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.72», "c/9", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.72», "c/10", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.72», "c/11", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.72», "c/12", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.72», "c/13", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.72», "c/14", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.72», "c/15", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.72», "c/16", some 21⟩], quote := "located in the counties of New Haven" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "follows Quinnipiac River north to U.S. Interstate 91", quote := "north following the Quinnipiac River to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/2", some 7⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "follows U.S. Interstate 91 east to Connecticut Highway 80", quote := "east following U.S. Interstate 91 to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/3", some 8⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "follows Connecticut Highway 80 east to Connecticut Highway 9", quote := "east following Connecticut Highway 80 to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/4", some 9⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "follows Connecticut Highway 9 north to Connecticut Highway 82", quote := "north following Connecticut Highway 9 to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/5", some 10⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "follows Connecticut Highways 82 and 182 to Connecticut Highway 2", quote := "north, east, south and east following" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/6", some 11⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "follows Connecticut Highway 2 east to Connecticut Highway 165", quote := "east following Connecticut Highway 2 to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/7", some 12⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "follows Highway 165 east to Interstate Highway 95", quote := "east following Connecticut and Rhode Island" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/8", some 13⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "follows Interstate Highway 95 north to Kent County-Washington County boundary", quote := "north following Interstate Highway 95 to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/9", some 14⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "follows Kent County-Washington County boundary east into Narragansett Bay", quote := "east following the Kent County-Washington County" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/10", some 15⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "proceeds north through Narragansett Bay and rivers to State boundary", quote := "north through Narragansett Bay, the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/11", some 16⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "follows Rhode Island-Massachusetts boundary to Norfolk-Bristol County boundary", quote := "east and south following the Rhode" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/12", some 17⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "follows Norfolk-Bristol County boundary northeast to Amtrak right-of-way", quote := "northeast following the Norfolk-Bristol (Mass.) County" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/13", some 18⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "follows Amtrak right-of-way north to Neponset River", quote := "north following the Amtrak right-of-way to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/14", some 19⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "follows Neponset River northeast into Dorchester Bay", quote := "northeast following the Neponset River into" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/15", some 20⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "follows Norfolk-Suffolk and Plymouth-Suffolk county boundaries east into Massachusetts Bay", quote := "east following the Norfolk-Suffolk County boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.72», "c/16", some 21⟩, rules := [{ kind := .procedure, who := "Southeastern New England boundary", what := "returns to beginning point via waters and includes specified offshore islands", quote := "returning to the point of beginning" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s9_73 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.73»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.73», "a", some 0⟩, rules := [{ kind := .definition, who := "Martha's Vineyard", what := "viticultural area described in this section", quote := "name of the viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.73», "b", some 1⟩, rules := [{ kind := .other, who := "Martha's Vineyard viticultural area", what := "boundary determined using specified Providence USGS map", quote := "approved map for determining the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.73», "c", some 2⟩, rules := [{ kind := .effect, who := "Martha's Vineyard viticultural area", what := "comprises entire area of Martha's Vineyard and Chappaquiddic Island", quote := "shoreline of the islands named “Martha's" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s9_74 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.74»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "a", some 0⟩, rules := [{ kind := .definition, who := "Columbia Valley", what := "name of the viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "b", some 1⟩, rules := [{ kind := .effect, who := "Columbia Valley viticultural area", what := "boundary determined by listed nine 1:250,000 maps and one 1:100,000 map", refs := [⟨UsLaw.Cfr.T27.«s9.74», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.74», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.74», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.74», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.74», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.74», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.74», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.74», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.74», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.74», "b/10", some 11⟩], quote := "approved maps for determining the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c", some 12⟩, rules := [{ kind := .effect, who := "Columbia Valley viticultural area", what := "located within specified counties and defined by described boundary", refs := [⟨UsLaw.Cfr.T27.«s9.74», "c/1", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/2", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/3", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/4", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/5", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/6", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/7", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/8", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/9", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/10", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/11", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/12", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/13", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/14", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/15", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/16", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/17", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/18", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/19", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/20", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/21", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/22", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/23", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/24", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/25", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/26", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/27", some 39⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/28", some 40⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/29", some 41⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/30", some 42⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/31", some 43⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/32", some 44⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/33", some 45⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/34", some 46⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/35", some 47⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/36", some 48⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/37", some 49⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/38", some 50⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/39", some 51⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/40", some 52⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/41", some 53⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/42", some 54⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/43", some 55⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/44", some 56⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/45", some 57⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/46", some 58⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/47", some 59⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/48", some 60⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/49", some 61⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/50", some 62⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/51", some 63⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/52", some 64⟩, ⟨UsLaw.Cfr.T27.«s9.74», "c/53", some 65⟩], quote := "Columbia Valley viticultural area is located in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/4", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/5", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/6", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/7", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/8", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/9", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/10", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/11", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/12", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/13", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/14", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/15", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/16", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/17", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/18", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/19", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/20", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/21", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/22", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/23", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/24", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/25", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/26", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/27", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/28", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/29", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/30", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/31", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/32", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/33", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/34", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/35", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/36", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/37", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/38", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/39", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/40", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/41", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/42", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/43", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/44", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/45", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/46", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/47", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/48", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/49", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/50", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/51", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/52", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "c/53", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.74», "d", some 66⟩, rules := [{ kind := .permission, who := "person", what := "use Columbia Valley label approved before May 20, 2016", cond := ["wine bottled before May 21, 2018", "wine conforms to prior standards"], refs := [⟨UsLaw.Cfr.T27.«s4.25», "", none⟩], quote := "label containing the words “Columbia Valley”" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66] }
-
-noncomputable def c_s9_75 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.75»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "a", some 0⟩, rules := [{ kind := .definition, who := "Central Coast", what := "name of the viticultural area described in this section", quote := "is “Central Coast.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b", some 1⟩, rules := [{ kind := .effect, who := "Central Coast viticultural area boundary", what := "determined by following 55 USGS topographic maps", refs := [⟨UsLaw.Cfr.T27.«s9.75», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/12", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/13", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/14", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/15", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/16", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/17", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/18", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/19", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/20", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/21", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/22", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/23", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/24", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/25", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/26", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/27", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/28", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/29", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/30", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/31", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/32", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/33", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/34", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/35", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/36", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/37", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/38", some 39⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/39", some 40⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/40", some 41⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/41", some 42⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/42", some 43⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/43", some 44⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/44", some 45⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/45", some 46⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/46", some 47⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/47", some 48⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/48", some 49⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/49", some 50⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/50", some 51⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/51", some 52⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/52", some 53⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/53", some 54⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/54", some 55⟩, ⟨UsLaw.Cfr.T27.«s9.75», "b/55", some 56⟩], quote := "approved maps for determining the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/14", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/15", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/16", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/17", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/18", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/19", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/20", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/21", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/22", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/23", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/24", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/25", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/26", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/27", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/28", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/29", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/30", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/31", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/32", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/33", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/34", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/35", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/36", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/37", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/38", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/39", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/40", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/41", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/42", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/43", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/44", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/45", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/46", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/47", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/48", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/49", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/50", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/51", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/52", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/53", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/54", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "b/55", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c", some 57⟩, rules := [{ kind := .effect, who := "Central Coast viticultural area", what := "located in specified California counties excluding Santa Cruz Mountains area", refs := [⟨UsLaw.Cfr.T27.«s9.31», "", none⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/1", some 58⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/2", some 59⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/3", some 60⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/4", some 61⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/5", some 62⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/6", some 63⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/7", some 64⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/8", some 65⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/9", some 66⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/10", some 67⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/11", some 68⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/12", some 69⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/13", some 70⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/14", some 71⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/15", some 72⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/16", some 73⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/17", some 74⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/18", some 75⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/19", some 76⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/20", some 77⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/21", some 78⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/22", some 79⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/23", some 80⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/24", some 81⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/25", some 82⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/26", some 83⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/27", some 84⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/28", some 85⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/29", some 86⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/30", some 87⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/31", some 88⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/32", some 89⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/33", some 90⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/34", some 91⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/35", some 92⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/36", some 93⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/37", some 94⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/38", some 95⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/39", some 96⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/40", some 97⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/41", some 98⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/42", some 99⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/43", some 100⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/44", some 101⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/45", some 102⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/46", some 103⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/47", some 104⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/48", some 105⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/49", some 106⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/50", some 107⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/51", some 108⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/52", some 109⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/53", some 110⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/54", some 111⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/55", some 112⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/56", some 113⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/57", some 114⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/58", some 115⟩, ⟨UsLaw.Cfr.T27.«s9.75», "c/59", some 116⟩], quote := "located in the following California counties" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/1", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/2", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/3", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/4", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/5", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/6", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/7", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/8", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/9", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/10", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/11", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/12", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/13", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/14", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/15", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/16", some 73⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/17", some 74⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/18", some 75⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/19", some 76⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/20", some 77⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/21", some 78⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/22", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/23", some 80⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/24", some 81⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/25", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/26", some 83⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/27", some 84⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/28", some 85⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/29", some 86⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/30", some 87⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/31", some 88⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/32", some 89⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/33", some 90⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/34", some 91⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/35", some 92⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/36", some 93⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/37", some 94⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/38", some 95⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/39", some 96⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/40", some 97⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/41", some 98⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/42", some 99⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/43", some 100⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/44", some 101⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/45", some 102⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/46", some 103⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/47", some 104⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/48", some 105⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/49", some 106⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/50", some 107⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/51", some 108⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/52", some 109⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/53", some 110⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/54", some 111⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/55", some 112⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/56", some 113⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/57", some 114⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/58", some 115⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.75», "c/59", some 116⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116] }
-
-noncomputable def c_s9_76 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.76»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "a", some 0⟩, rules := [{ kind := .definition, who := "Knights Valley", what := "name of the viticultural area described in this section", quote := "is “Knights Valley.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "b", some 1⟩, rules := [{ kind := .effect, who := "Knights Valley viticultural area boundary", what := "determined by four specified USGS maps", refs := [⟨UsLaw.Cfr.T27.«s9.76», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.76», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.76», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.76», "b/4", some 5⟩], quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "c", some 6⟩, rules := [{ kind := .effect, who := "Knights Valley viticultural area", what := "located in northeastern Sonoma County, California, bounded as described", refs := [⟨UsLaw.Cfr.T27.«s9.76», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.76», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.76», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.76», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.76», "c/5", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.76», "c/6", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.76», "c/7", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.76», "c/8", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.76», "c/9", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.76», "c/10", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.76», "c/11", some 17⟩], quote := "located in northeastern Sonoma County, California." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "c/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "c/7", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "c/8", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "c/9", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "c/10", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.76», "c/11", some 17⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s9_77 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.77»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.77», "a", some 0⟩, rules := [{ kind := .definition, who := "Altus", what := "name of the viticultural area described in this section", quote := "is “Altus.”" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.77», "b", some 1⟩, rules := [{ kind := .effect, who := "Altus viticultural area boundary", what := "determined by five specified USGS 7.5 minute maps", refs := [⟨UsLaw.Cfr.T27.«s9.77», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.77», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.77», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.77», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.77», "b/5", some 6⟩], quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.77», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.77», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.77», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.77», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.77», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.77», "c", some 7⟩, rules := [{ kind := .effect, who := "Altus viticultural area", what := "located in Arkansas, with boundaries described from Gar Creek railroad crossing", refs := [⟨UsLaw.Cfr.T27.«s9.77», "c/i", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.77», "c/ii", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.77», "c/iii", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.77», "c/iv", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.77», "c/v", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.77», "c/vi", some 13⟩], quote := "Altus viticultural area is located in Arkansas." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.77», "c/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.77», "c/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.77», "c/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.77», "c/iv", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.77», "c/v", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.77», "c/vi", some 13⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s9_78 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.78»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "a", some 0⟩, rules := [{ kind := .definition, who := "Ohio River Valley", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "12 USGS topographic maps in scale 1:250000", quote := "approved maps for determining the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c", some 14⟩, rules := [{ kind := .effect, who := "Ohio River Valley viticultural area", what := "located in Indiana, Ohio, West Virginia, and Kentucky", quote := "located in portions of Indiana, Ohio" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/1", some 15⟩, rules := [{ kind := .effect, who := "boundary", what := "starts where Kentucky, Illinois, and Indiana lines converge", quote := "The beginning point is the point" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/2", some 16⟩, rules := [{ kind := .effect, who := "boundary", what := "follows Illinois-Indiana line northerly to Interstate Route 64", quote := "follows the Illinois-Indiana State line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/3", some 17⟩, rules := [{ kind := .effect, who := "boundary", what := "straight northeasterly line to Oatsville, Pike County, Indiana", quote := "proceeds in a straight line northeasterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/4", some 18⟩, rules := [{ kind := .effect, who := "boundary", what := "straight southeasterly line to State Route 162/US 460 divergence", quote := "proceeds in a straight line southeasterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/5", some 19⟩, rules := [{ kind := .effect, who := "boundary", what := "straight southeasterly line to Anderson and Ohio Rivers confluence", quote := "proceeds in a straight line southeasterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/6", some 20⟩, rules := [{ kind := .effect, who := "boundary", what := "easterly along Indiana shoreline of Ohio River to French Creek", quote := "proceeds along the Indiana shoreline" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/7", some 21⟩, rules := [{ kind := .effect, who := "boundary", what := "straight northerly and north-northeasterly line to St. Joseph", quote := "proceeds in a straight line northerly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/8", some 22⟩, rules := [{ kind := .effect, who := "boundary", what := "proceeds on routes 111 and 60, then to Underwood", quote := "proceeds on State Route 111 northerly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/9", some 23⟩, rules := [{ kind := .effect, who := "boundary", what := "straight northwesterly line to Leota, Scott County, Indiana", quote := "proceeds in a straight line northwesterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/10", some 24⟩, rules := [{ kind := .effect, who := "boundary", what := "straight northeasterly line to New Marion, Ripley County", quote := "proceeds in a straight line northeasterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/11", some 25⟩, rules := [{ kind := .effect, who := "boundary", what := "straight northerly line to Clarksburg, Decatur County, Indiana", quote := "proceeds in a straight line northerly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/12", some 26⟩, rules := [{ kind := .effect, who := "boundary", what := "straight easterly line to Ridgeville, Warren County, Ohio", quote := "proceeds in a straight line easterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/13", some 27⟩, rules := [{ kind := .effect, who := "boundary", what := "straight southeasterly line to Chapman, Jackson County, Ohio", quote := "proceeds in a straight line southeasterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/14", some 28⟩, rules := [{ kind := .effect, who := "boundary", what := "straight northeasterly line to Hesboro/Ilesboro, Hocking County, Ohio", quote := "proceeds in a straight line northeasterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/15", some 29⟩, rules := [{ kind := .effect, who := "boundary", what := "straight northeasterly line to Tacoma, Belmont County, Ohio", quote := "proceeds in a straight line northeasterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/16", some 30⟩, rules := [{ kind := .effect, who := "boundary", what := "straight easterly line to Valley Grove, Ohio County", quote := "proceeds in a straight line easterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/17", some 31⟩, rules := [{ kind := .effect, who := "boundary", what := "straight southerly line to Jarvisville, Harrison County, West Virginia", quote := "proceeds in a straight line southerly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/18", some 32⟩, rules := [{ kind := .effect, who := "boundary", what := "straight southwesterly line to Gandeeville, Roane County West Virginia", quote := "proceeds in a straight line southwesterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/19", some 33⟩, rules := [{ kind := .effect, who := "boundary", what := "straight southwesterly line to Atenville, Lincoln County West Virginia", quote := "proceeds in a straight line southwesterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/20", some 34⟩, rules := [{ kind := .effect, who := "boundary", what := "straight westerly line to Isonville, Elliott County, Kentucky", quote := "proceeds in a straight line westerly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/21", some 35⟩, rules := [{ kind := .effect, who := "boundary", what := "straight northwesterly line to Berlin, Bracken County, Kentucky", quote := "proceeds in a straight line northwesterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/22", some 36⟩, rules := [{ kind := .effect, who := "boundary", what := "straight westerly line to Dry Ridge, Grant County, Kentucky", quote := "proceeds in a straight line westerly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/23", some 37⟩, rules := [{ kind := .effect, who := "boundary", what := "straight southwesterly line to Crest, Hardin County, Kentucky", quote := "proceeds in a straight line southwesterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/24", some 38⟩, rules := [{ kind := .effect, who := "boundary", what := "straight westerly line to Sebree in Webster County, Kentucky", quote := "proceeds in a straight line westerly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "c/25", some 39⟩, rules := [{ kind := .effect, who := "boundary", what := "straight northwesterly line to beginning point", quote := "proceeds in a straight line northwesterly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.78», "d", some 40⟩, rules := [{ kind := .permission, who := "person", what := "may use transition label on wine bottled before March 9, 2015", cond := ["approved prior to March 7, 2013", "wine conforms to prior label standards"], refs := [⟨UsLaw.Cfr.T27.«s4.25», "", none⟩], quote := "may be used on wine bottled before" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
-
-noncomputable def c_s9_79 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.79»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.79», "a", some 0⟩, rules := [{ kind := .definition, who := "Lake Michigan Shore", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.79», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "four USGS 1:250000 series maps named Chicago, Fort Wayne, Racine, Grand Rapids", quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.79», "c", some 2⟩, rules := [{ kind := .effect, who := "Lake Michigan Shore viticultural area", what := "located in southwestern corner of Michigan", quote := "located in the southwestern corner" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.79», "c/1", some 3⟩, rules := [{ kind := .effect, who := "boundary", what := "starts at intersection of Kalamazoo River with Lake Michigan", quote := "Starting at the most northern point" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.79», "c/2", some 4⟩, rules := [{ kind := .effect, who := "boundary", what := "southeast along Kalamazoo River approximately 35 miles to railroad line", quote := "Then southeast along the winding course" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.79», "c/3", some 5⟩, rules := [{ kind := .effect, who := "boundary", what := "south along Penn Central railroad line approximately 25 miles to Schoolcraft", quote := "Then south along the Penn Central" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.79», "c/4", some 6⟩, rules := [{ kind := .effect, who := "boundary", what := "southwest along Grand Trunk Western railroad approximately 35 miles to border", quote := "Then southwest along the Grand Trunk" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.79», "c/5", some 7⟩, rules := [{ kind := .effect, who := "boundary", what := "west along Michigan-Indiana line approximately 38 miles to Lake Michigan", quote := "Then west along the Michigan-Indiana" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.79», "c/6", some 8⟩, rules := [{ kind := .effect, who := "boundary", what := "north along eastern Lake Michigan shore approximately 72 miles to start", quote := "Then north along the eastern shore" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s9_80 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.80»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.80», "a", some 0⟩, rules := [{ kind := .definition, who := "York Mountain", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.80», "b", some 1⟩, rules := [{ kind := .effect, who := "approved map", what := "USGS map York Mountain Quadrangle 7.5 minute series 1949 photorevised 1979", quote := "approved map for the York Mountain" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.80», "c", some 2⟩, rules := [{ kind := .effect, who := "York Mountain viticultural area", what := "located in San Luis Obispo County, California", quote := "located in San Luis Obispo County" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.80», "c/1", some 3⟩, rules := [{ kind := .effect, who := "boundary", what := "proceeds east along Dover Canyon Road 1.5 miles from northwest corner", quote := "From the beginning point at the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.80», "c/2", some 4⟩, rules := [{ kind := .effect, who := "boundary", what := "follows Rancho Paso de Robles western line southwest 6.0 miles", quote := "Follow the western boundary line of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.80», "c/3", some 5⟩, rules := [{ kind := .effect, who := "boundary", what := "turns right at Santa Rita Creek and follows creek 5 miles", quote := "Turn right at Santa Rita Creek" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.80», "c/4", some 6⟩, rules := [{ kind := .effect, who := "boundary", what := "north along Dover Canyon Creek and Dover Canyon Road to start", quote := "Then proceed north along Dover Canyon" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s9_81 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.81»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.81», "a", some 0⟩, rules := [{ kind := .definition, who := "Fiddletown", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.81», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "four 7.5 minute USGS maps listed", quote := "approved maps for the Fiddletown viticultural" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.81», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.81», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.81», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.81», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.81», "c", some 6⟩, rules := [{ kind := .effect, who := "Fiddletown viticultural area", what := "located in Amador County, California", quote := "located in Amador County, California" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.81», "c/1", some 7⟩, rules := [{ kind := .effect, who := "boundary", what := "southwesterly along Big Indian Creek from north boundary", quote := "From the beginning point at the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.81», "c/2", some 8⟩, rules := [{ kind := .effect, who := "boundary", what := "southerly along section lines to South Fork of Dry Creek", quote := "Then in a southerly direction follow" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.81», "c/3", some 9⟩, rules := [{ kind := .effect, who := "boundary", what := "easterly along South Fork of Dry Creek across specified sections", quote := "Then following the South Fork of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.81», "c/4", some 10⟩, rules := [{ kind := .effect, who := "boundary", what := "north along section lines to Big Indian Creek", quote := "Then north following the Section line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.81», "c/5", some 11⟩, rules := [{ kind := .effect, who := "boundary", what := "northwesterly along Big Indian Creek returning to beginning point", quote := "Then following Big Indian Creek in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s9_82 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.82»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.82», "a", some 0⟩, rules := [{ kind := .definition, who := "Potter Valley", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.82», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "USGS 15 minute maps Potter Valley Quadrangle and Ukiah Quadrangle", quote := "approved maps for the Potter Valley" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.82», "c", some 2⟩, rules := [{ kind := .effect, who := "Potter Valley viticultural area", what := "located in Mendocino County, California", quote := "located in Mendocino County, California" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.82», "c/1", some 3⟩, rules := [{ kind := .effect, who := "boundary", what := "northwest from southeast corner of quadrant 36 to quadrant 4", quote := "runs northwest to the northeastern corner" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.82», "c/2", some 4⟩, rules := [{ kind := .effect, who := "boundary", what := "west to northwest corner of quadrant 1", quote := "Then west to the northwest corner" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.82», "c/3", some 5⟩, rules := [{ kind := .effect, who := "boundary", what := "south to southwest corner of quadrant 36", quote := "Then south to the southwest corner" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.82», "c/4", some 6⟩, rules := [{ kind := .effect, who := "boundary", what := "east to R. 12 W.-R. 11 W. range line", quote := "Then east to R. 12 W.-R." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.82», "c/5", some 7⟩, rules := [{ kind := .effect, who := "boundary", what := "south to Highway 20", quote := "Then south to Highway 20" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.82», "c/6", some 8⟩, rules := [{ kind := .effect, who := "boundary", what := "southeast on Highway 20 to where it passes into quadrant 21", quote := "Then southeast on Highway 20 to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.82», "c/7", some 9⟩, rules := [{ kind := .effect, who := "boundary", what := "northeast returning to point of beginning", quote := "Thence northeast, returning to the point" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s9_83 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.83»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "a", some 0⟩, rules := [{ kind := .definition, who := "Lake Erie", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "four USGS 1:250000 maps: Toledo, Cleveland, Erie, Buffalo", quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "c", some 6⟩, rules := [{ kind := .effect, who := "Lake Erie viticultural area", what := "located along shore and islands across New York, Pennsylvania, Ohio", quote := "located along the shore and on" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "c/1", some 7⟩, rules := [{ kind := .effect, who := "boundary", what := "proceeds up Buffalo Creek to Cazenovia Creek confluence", quote := "proceeds up Buffalo Creek to the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "c/2", some 8⟩, rules := [{ kind := .effect, who := "boundary", what := "proceeds up Cazenovia Creek and west branch to point 12 miles inland", quote := "proceeds up Cazenovia Creek and thence" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "c/3", some 9⟩, rules := [{ kind := .effect, who := "boundary", what := "southwestward along line 12 statute miles inland to 1,300-foot contour line", quote := "proceeds southwestward and along a line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "c/4", some 10⟩, rules := [{ kind := .effect, who := "boundary", what := "southwestward along 1,300-foot contour line to point 6 statute miles inland", quote := "proceeds generally southwestward along the 1,300-foot" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "c/5", some 11⟩, rules := [{ kind := .effect, who := "boundary", what := "southwestward along line 6 statute miles inland to Ohio Route 45", quote := "proceeds southwestward along a line exactly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "c/6", some 12⟩, rules := [{ kind := .effect, who := "boundary", what := "southward along Ohio Route 45 to point 14 miles inland", quote := "proceeds southward along Ohio Route 45" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "c/7", some 13⟩, rules := [{ kind := .effect, who := "boundary", what := "southwestward, westward, northwestward along 14-mile line to Ohio-Michigan boundary", quote := "proceeds southwestward, then westward, then northwestward" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "c/8", some 14⟩, rules := [{ kind := .effect, who := "boundary", what := "follows border to Lake Erie, then north to US-Canada border", quote := "follows the Ohio-Michigan border in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.83», "c/9", some 15⟩, rules := [{ kind := .effect, who := "boundary", what := "south to Lake Erie shoreline, then northeasterly to Buffalo Creek", quote := "proceeds due south until it reaches" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s9_84 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.84»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.84», "a", some 0⟩, rules := [{ kind := .definition, who := "Paso Robles", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.84», "b", some 1⟩, rules := [{ kind := .effect, who := "approved map", what := "USGS 1:250000 San Luis Obispo map 1956 revised 1969/1979", quote := "appropriate map for determining the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.84», "c", some 2⟩, rules := [{ kind := .effect, who := "Paso Robles viticultural area", what := "located within San Luis Obispo County, California", quote := "located within San Luis Obispo County" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.84», "c/1", some 3⟩, rules := [{ kind := .effect, who := "boundary", what := "westerly along county line for 42 miles to range line", quote := "westerly direction along this county line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.84», "c/2", some 4⟩, rules := [{ kind := .effect, who := "boundary", what := "southerly for 12 miles along range line to T.26S./R.10E.", quote := "southerly direction for 12 miles along" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.84», "c/3", some 5⟩, rules := [{ kind := .effect, who := "boundary", what := "southeasterly approximately 5.5 miles to Dover Canyon Jeep Trail/Road", quote := "southeasterly direction, approximately 5.5 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.84», "c/4", some 6⟩, rules := [{ kind := .effect, who := "boundary", what := "easterly along Dover Canyon Road approximately 1.5 miles to border", quote := "easterly direction along Dover Canyon Road" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.84», "c/5", some 7⟩, rules := [{ kind := .effect, who := "boundary", what := "follows Rancho Paso de Robles border to R.11E./R.12E. line", quote := "following the border of the Paso" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.84», "c/6", some 8⟩, rules := [{ kind := .effect, who := "boundary", what := "southeasterly approximately 16.5 miles to T.29S./T.30S. and R.12E./R.13E. intersection", quote := "southeasterly for approximately 16.5 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.84», "c/7", some 9⟩, rules := [{ kind := .effect, who := "boundary", what := "easterly along township line approximately 3.1 miles to forest boundary", quote := "easterly direction along the T.29S." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.84», "c/8", some 10⟩, rules := [{ kind := .effect, who := "boundary", what := "southeasterly along Los Padres National Forest boundary approximately 4.1 miles", quote := "southeasterly direction along the eastern" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.84», "c/9", some 11⟩, rules := [{ kind := .effect, who := "boundary", what := "northerly along R.13E./R.14E. line approximately 8.7 miles", quote := "northerly direction along the R.13E." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.84», "c/10", some 12⟩, rules := [{ kind := .effect, who := "boundary", what := "easterly approximately 18 miles to R.16E./R.17E. range line", quote := "easterly direction for approximately 18 miles" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.84», "c/11", some 13⟩, rules := [{ kind := .effect, who := "boundary", what := "northerly approximately 24 miles to point of beginning", quote := "northerly direction for approximately 24 miles" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s9_85 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.85»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.85», "a", some 0⟩, rules := [{ kind := .definition, who := "Willow Creek", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.85», "b", some 1⟩, rules := [{ kind := .effect, who := "approved map", what := "USGS 15 minute series Willow Creek Quadrangle California 1952", quote := "map showing the boundary of the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.85», "c", some 2⟩, rules := [{ kind := .effect, who := "Willow Creek viticultural area", what := "located within portions of Humboldt and Trinity Counties, California", quote := "located within portions of Humboldt and" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.85», "c/1", some 3⟩, rules := [{ kind := .effect, who := "boundary", what := "follows contour line southerly to north line of section 27", quote := "point of intersection between the 1,000-foot" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.85», "c/2", some 4⟩, rules := [{ kind := .effect, who := "boundary", what := "straight northeasterly line to east line of section 13", quote := "straight, north easterly line to the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.85», "c/3", some 5⟩, rules := [{ kind := .effect, who := "boundary", what := "straight northwesterly line to north line of section 11", quote := "straight, northwesterly line to the point" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.85», "c/4", some 6⟩, rules := [{ kind := .effect, who := "boundary", what := "straight south-southwesterly line to east line of section 15", quote := "straight, south-southwesterly line to the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.85», "c/5", some 7⟩, rules := [{ kind := .effect, who := "boundary", what := "follows 1,000-foot contour westerly to Coons Creek", quote := "following the 1,000-foot contour line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.85», "c/6", some 8⟩, rules := [{ kind := .effect, who := "boundary", what := "straight westerly line to point of beginning", quote := "straight, westerly line to the point" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s9_86 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.86»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.86», "a", some 0⟩, rules := [{ kind := .definition, who := "Anderson Valley", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.86», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "three 15 minute series USGS maps: Navarro, Boonville, Ornbaun Valley", quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.86», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.86», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.86», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.86», "c", some 5⟩, rules := [{ kind := .effect, who := "Anderson Valley viticultural area", what := "located in western Mendocino County, California", quote := "located in the western part of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.86», "c/1", some 6⟩, rules := [{ kind := .effect, who := "boundary", what := "straight southeasterly line from start to unnamed hilltop", quote := "boundary runs southeasterly in a straight" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.86», "c/2", some 7⟩, rules := [{ kind := .effect, who := "boundary", what := "straight southwesterly line to Benchmark (BM) 680", quote := "southwesterly in a straight line to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.86», "c/3", some 8⟩, rules := [{ kind := .effect, who := "boundary", what := "straight northwesterly line to creek and section 14 line", quote := "northwesterly in a straight line to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.86», "c/4", some 9⟩, rules := [{ kind := .effect, who := "boundary", what := "westerly along south section lines to Greenwood Creek", quote := "westerly direction along the south section" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.86», "c/5", some 10⟩, rules := [{ kind := .effect, who := "boundary", what := "southwesterly and northwesterly along Greenwood Creek to point in Section 33", quote := "southwesterly and then a northwesterly direction" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.86», "c/6", some 11⟩, rules := [{ kind := .effect, who := "boundary", what := "directly north in straight line to BM 1057", quote := "directly north in a straight line" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.86», "c/7", some 12⟩, rules := [{ kind := .effect, who := "boundary", what := "northeasterly in straight line to beginning point", quote := "northeasterly direction in a straight line" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s9_87 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.87»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.87», "a", some 0⟩, rules := [{ kind := .definition, who := "Grand River Valley", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.87», "b", some 1⟩, rules := [{ kind := .effect, who := "approved map", what := "USGS 1:250000 map Cleveland NK 17-8 1956 revised 1972", quote := "approved map for determining the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.87», "c", some 2⟩, rules := [{ kind := .effect, who := "Grand River Valley viticultural area", what := "Lake Erie viticultural area land within 2 miles of Grand River", refs := [⟨UsLaw.Cfr.T27.«s9.83», "", none⟩], quote := "Grand River Valley viticultural area is" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s9_88 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.88»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.88», "a", some 0⟩, rules := [{ kind := .definition, who := "Pacheco Pass", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.88», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "two 7.5 minute series USGS maps: San Felipe Quadrangle, Three Sisters Quadrangle", quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.88», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.88», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.88», "c", some 4⟩, rules := [{ kind := .effect, who := "Pacheco Pass viticultural area", what := "located in California, starting at Highway 156 and Pacheco Creek", quote := "Pacheco Pass viticultural area is located" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.88», "ii", some 5⟩, rules := [{ kind := .effect, who := "boundary", what := "follows Highway 156, Highway 152, latitude line, land line to start", quote := "From there in a straight line" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s9_89 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.89»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.89», "a", some 0⟩, rules := [{ kind := .definition, who := "Umpqua Valley", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.89», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "two U.S.G.S. maps titled Roseburg and Medford", refs := [⟨UsLaw.Cfr.T27.«s9.89», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.89», "b/2", some 3⟩], quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.89», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.89», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.89», "c", some 4⟩, rules := [{ kind := .effect, who := "Umpqua Valley", what := "boundaries in Douglas County described by landmarks", refs := [⟨UsLaw.Cfr.T27.«s9.89», "c/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.89», "c/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.89», "c/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.89», "c/4", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.89», "c/5", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.89», "c/6", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.89», "c/7", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.89», "c/8", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.89», "c/9", some 13⟩], quote := "located entirely within Douglas County, Oregon" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.89», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.89», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.89», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.89», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.89», "c/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.89», "c/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.89», "c/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.89», "c/8", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.89», "c/9", some 13⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s9_90 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.90»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "a", some 0⟩, rules := [{ kind := .definition, who := "Willamette Valley", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "four U.S.G.S. Oregon maps listed in paragraphs", refs := [⟨UsLaw.Cfr.T27.«s9.90», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.90», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.90», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.90», "b/4", some 5⟩], quote := "approved maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c", some 6⟩, rules := [{ kind := .effect, who := "Willamette Valley", what := "boundaries in northwestern Oregon described by landmarks", refs := [⟨UsLaw.Cfr.T27.«s9.90», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/4", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/5", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/6", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/7", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/8", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/9", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/10", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/11", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/12", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/13", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/14", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/15", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/16", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/17", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/18", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/19", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/20", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/21", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/22", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/23", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/24", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/25", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/26", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/27", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/28", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/29", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/30", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/31", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/32", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/33", some 39⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/34", some 40⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/35", some 41⟩, ⟨UsLaw.Cfr.T27.«s9.90», "c/36", some 42⟩], quote := "located in the northwestern part of Oregon" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/7", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/8", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/9", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/10", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/11", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/12", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/13", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/14", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/15", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/16", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/17", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/18", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/19", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/20", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/21", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/22", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/23", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/24", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/25", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/26", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/27", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/28", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/29", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/30", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/31", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/32", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/33", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/34", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/35", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.90», "c/36", some 42⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
-
-noncomputable def c_s9_91 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.91»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.91», "a", some 0⟩, rules := [{ kind := .definition, who := "Walla Walla Valley", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.91», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "two U.S.G.S. maps titled Walla Walla and Pendleton", refs := [⟨UsLaw.Cfr.T27.«s9.91», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.91», "b/2", some 3⟩], quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.91», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.91», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.91», "c", some 4⟩, rules := [{ kind := .effect, who := "Walla Walla Valley", what := "boundaries in Washington and Oregon described by landmarks", refs := [⟨UsLaw.Cfr.T27.«s9.91», "c/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.91», "c/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.91», "c/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.91», "c/4", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.91», "c/5", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.91», "c/6", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.91», "c/7", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.91», "c/8", some 12⟩], quote := "located within Walla Walla County in Washington" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.91», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.91», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.91», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.91», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.91», "c/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.91», "c/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.91», "c/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.91», "c/8", some 12⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s9_92 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.92»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "a", some 0⟩, rules := [{ kind := .definition, who := "Madera", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "eleven U.S.G.S. maps listed in paragraphs", refs := [⟨UsLaw.Cfr.T27.«s9.92», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.92», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.92», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.92», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.92», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.92», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.92», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.92», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.92», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.92», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.92», "b/11", some 12⟩], quote := "approved maps for determining the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "c", some 13⟩, rules := [{ kind := .effect, who := "Madera", what := "boundaries in Madera and Fresno Counties described by landmarks", refs := [⟨UsLaw.Cfr.T27.«s9.92», "c/1", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.92», "c/2", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.92», "c/3", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.92», "c/4", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.92», "c/5", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.92», "c/6", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.92», "c/7", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.92», "c/8", some 21⟩], quote := "located in Madera and Fresno Counties, California" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "c/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "c/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "c/3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "c/4", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "c/5", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "c/6", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "c/7", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.92», "c/8", some 21⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s9_93 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.93»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "a", some 0⟩, rules := [{ kind := .definition, who := "Mendocino", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "seven U.S.G.S. maps listed in paragraphs", refs := [⟨UsLaw.Cfr.T27.«s9.93», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.93», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.93», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.93», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.93», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.93», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.93», "b/7", some 8⟩], quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c", some 9⟩, rules := [{ kind := .effect, who := "Mendocino", what := "boundaries in Mendocino County described by landmarks", refs := [⟨UsLaw.Cfr.T27.«s9.93», "c/1", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/2", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/3", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/4", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/5", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/6", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/7", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/8", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/9", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/10", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/11", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/12", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/13", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/14", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/15", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/16", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/17", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/18", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/19", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/20", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/21", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/22", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/23", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/24", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/25", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/26", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.93», "c/27", some 36⟩], quote := "located entirely within Mendocino County, California" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/6", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/7", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/8", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/9", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/10", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/11", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/12", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/13", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/14", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/15", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/16", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/17", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/18", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/19", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/20", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/21", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/22", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/23", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/24", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/25", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/26", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "c/27", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.93», "d", some 37⟩, rules := [{ kind := .permission, who := "bottler", what := "use specified Mendocino brand or appellation label", cond := ["label approved prior to November 10, 2014", "wine conforms to prior § 4.25 or § 4.39(i) standards"], when := "wine bottled before November 10, 2016", refs := [⟨UsLaw.Cfr.T27.«s4.25», "", none⟩], quote := "label containing the word “Mendocino”" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s9_94 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.94»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.94», "a", some 0⟩, rules := [{ kind := .definition, who := "Howell Mountain", what := "viticultural area described in this section", quote := "name of the viticultural area described" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.94», "b", some 1⟩, rules := [{ kind := .effect, who := "approved maps", what := "four U.S.G.S. topographic maps listed in paragraphs", refs := [⟨UsLaw.Cfr.T27.«s9.94», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.94», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.94», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.94», "b/4", some 5⟩], quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.94», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.94», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.94», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.94», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.94», "c", some 6⟩, rules := [{ kind := .effect, who := "Howell Mountain", what := "boundaries in Napa County described by landmarks", refs := [⟨UsLaw.Cfr.T27.«s9.94», "c/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.94», "c/2", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.94», "c/3", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.94», "c/4", some 10⟩], quote := "located in Napa County, California" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.94», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.94», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.94», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.94», "c/4", some 10⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s9_95 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.95»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "a", some 0⟩, rules := [{ kind := .definition, who := "Clarksburg", what := "viticultural area described in this section", quote := "viticultural area described in this section" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "b", some 1⟩, rules := [{ kind := .effect, who := "Clarksburg viticultural area", what := "boundaries determined by listed USGS maps", refs := [⟨UsLaw.Cfr.T27.«s9.95», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.95», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.95», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.95», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.95», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.95», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.95», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.95», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.95», "b/9", some 10⟩], quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "c", some 11⟩, rules := [{ kind := .effect, who := "Clarksburg viticultural area", what := "bounded as described in paragraphs (c)(1) through (c)(13)", refs := [⟨UsLaw.Cfr.T27.«s9.95», "c/1", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.95», "c/2", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.95», "c/3", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.95», "c/4", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.95», "c/5", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.95», "c/6", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.95», "c/7", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.95», "c/8", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.95», "c/9", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.95», "c/10", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.95», "c/11", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.95», "c/12", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.95», "c/13", some 24⟩], quote := "Beginning at a point" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "c/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "c/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "c/3", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "c/4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "c/5", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "c/6", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "c/7", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "c/8", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "c/9", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "c/10", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "c/11", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "c/12", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.95», "c/13", some 24⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s9_96 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.96»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.96», "a", some 0⟩, rules := [{ kind := .definition, who := "Mississippi Delta", what := "viticultural area described in this section", quote := "viticultural area described in this section" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.96», "b", some 1⟩, rules := [{ kind := .effect, who := "Mississippi Delta viticultural area", what := "boundaries determined by listed USGS maps", refs := [⟨UsLaw.Cfr.T27.«s9.96», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.96», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.96», "b/3", some 4⟩], quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.96», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.96», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.96», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.96», "c", some 5⟩, rules := [{ kind := .effect, who := "Mississippi Delta viticultural area", what := "located in MS, LA, TN; bounded as described", refs := [⟨UsLaw.Cfr.T27.«s9.96», "ii", some 6⟩], quote := "located in Mississippi, Louisiana, and Tennessee." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.96», "ii", some 6⟩, rules := [{ kind := .effect, who := "Mississippi Delta viticultural area", what := "bounded as described in continuous narrative clauses", quote := "From the intersection described in paragraph" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s9_97 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.97»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.97», "a", some 0⟩, rules := [{ kind := .definition, who := "Sonoita", what := "viticultural area described in this section", quote := "viticultural area described in this section" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.97», "b", some 1⟩, rules := [{ kind := .effect, who := "Sonoita viticultural area", what := "boundaries determined by listed USGS maps", refs := [⟨UsLaw.Cfr.T27.«s9.97», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.97», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.97», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.97», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.97», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.97», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.97», "b/7", some 8⟩], quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.97», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.97», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.97», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.97», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.97», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.97», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.97», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.97», "c", some 9⟩, rules := [{ kind := .effect, who := "Sonoita viticultural area", what := "located in Arizona; bounded as described", refs := [⟨UsLaw.Cfr.T27.«s9.97», "ii", some 10⟩], quote := "Sonoita viticultural area is located" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.97», "ii", some 10⟩, rules := [{ kind := .effect, who := "Sonoita viticultural area", what := "bounded as described in continuous narrative clauses", quote := "From there in a straight line" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s9_98 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.98»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "a", some 0⟩, rules := [{ kind := .definition, who := "Monterey", what := "viticultural area described in this section", quote := "viticultural area described in this section" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b", some 1⟩, rules := [{ kind := .effect, who := "Monterey viticultural area", what := "boundaries determined by listed USGS maps", refs := [⟨UsLaw.Cfr.T27.«s9.98», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/12", some 13⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/13", some 14⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/14", some 15⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/15", some 16⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/16", some 17⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/17", some 18⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/18", some 19⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/19", some 20⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/20", some 21⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/21", some 22⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/22", some 23⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/23", some 24⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/24", some 25⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/25", some 26⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/26", some 27⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/27", some 28⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/28", some 29⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/29", some 30⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/30", some 31⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/31", some 32⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/32", some 33⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/33", some 34⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/34", some 35⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/35", some 36⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/36", some 37⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/37", some 38⟩, ⟨UsLaw.Cfr.T27.«s9.98», "b/38", some 39⟩], quote := "approved maps for determining the boundary" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/14", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/15", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/16", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/17", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/18", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/19", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/20", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/21", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/22", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/23", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/24", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/25", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/26", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/27", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/28", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/29", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/30", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/31", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/32", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/33", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/34", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/35", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/36", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/37", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "b/38", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c", some 40⟩, rules := [{ kind := .effect, who := "Monterey viticultural area", what := "located in Monterey County, CA; bounded as described", refs := [⟨UsLaw.Cfr.T27.«s9.98», "c/1", some 41⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/2", some 42⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/3", some 43⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/4", some 44⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/5", some 45⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/6", some 46⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/7", some 47⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/8", some 48⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/9", some 49⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/10", some 50⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/11", some 51⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/12", some 52⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/13", some 53⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/14", some 54⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/15", some 55⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/16", some 56⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/17", some 57⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/18", some 58⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/19", some 59⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/20", some 60⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/21", some 61⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/22", some 62⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/23", some 63⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/24", some 64⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/25", some 65⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/26", some 66⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/27", some 67⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/28", some 68⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/29", some 69⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/30", some 70⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/31", some 71⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/32", some 72⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/33", some 73⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/34", some 74⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/35", some 75⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/36", some 76⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/37", some 77⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/38", some 78⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/39", some 79⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/40", some 80⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/41", some 81⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/42", some 82⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/43", some 83⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/44", some 84⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/45", some 85⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/46", some 86⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/47", some 87⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/48", some 88⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/49", some 89⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/50", some 90⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/51", some 91⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/52", some 92⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/53", some 93⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/54", some 94⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/55", some 95⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/56", some 96⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/57", some 97⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/58", some 98⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/59", some 99⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/60", some 100⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/61", some 101⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/62", some 102⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/63", some 103⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/64", some 104⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/65", some 105⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/66", some 106⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/67", some 107⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/68", some 108⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/69", some 109⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/70", some 110⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/71", some 111⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/72", some 112⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/73", some 113⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/74", some 114⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/75", some 115⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/76", some 116⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/77", some 117⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/78", some 118⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/79", some 119⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/80", some 120⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/81", some 121⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/82", some 122⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/83", some 123⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/84", some 124⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/85", some 125⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/86", some 126⟩, ⟨UsLaw.Cfr.T27.«s9.98», "c/87", some 127⟩], quote := "Monterey viticultural area is located in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/1", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/2", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/3", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/4", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/5", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/6", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/7", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/8", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/9", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/10", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/11", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/12", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/13", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/14", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/15", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/16", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/17", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/18", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/19", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/20", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/21", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/22", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/23", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/24", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/25", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/26", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/27", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/28", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/29", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/30", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/31", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/32", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/33", some 73⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/34", some 74⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/35", some 75⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/36", some 76⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/37", some 77⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/38", some 78⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/39", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/40", some 80⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/41", some 81⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/42", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/43", some 83⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/44", some 84⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/45", some 85⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/46", some 86⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/47", some 87⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/48", some 88⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/49", some 89⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/50", some 90⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/51", some 91⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/52", some 92⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/53", some 93⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/54", some 94⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/55", some 95⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/56", some 96⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/57", some 97⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/58", some 98⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/59", some 99⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/60", some 100⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/61", some 101⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/62", some 102⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/63", some 103⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/64", some 104⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/65", some 105⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/66", some 106⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/67", some 107⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/68", some 108⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/69", some 109⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/70", some 110⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/71", some 111⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/72", some 112⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/73", some 113⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/74", some 114⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/75", some 115⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/76", some 116⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/77", some 117⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/78", some 118⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/79", some 119⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/80", some 120⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/81", some 121⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/82", some 122⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/83", some 123⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/84", some 124⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/85", some 125⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/86", some 126⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.98», "c/87", some 127⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 127] }
-
-noncomputable def c_s9_99 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s9.99»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.99», "a", some 0⟩, rules := [{ kind := .definition, who := "Clear Lake", what := "viticultural area described in this section", quote := "The name of the viticultural area" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.99», "b", some 1⟩, rules := [{ kind := .effect, who := "Clear Lake viticultural area", what := "boundaries determined by approved maps listed", refs := [⟨UsLaw.Cfr.T27.«s9.99», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.99», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.99», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.99», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.99», "b/5", some 6⟩], quote := "appropriate maps for determining the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.99», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.99», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.99», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.99», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.99», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s9.99», "c", some 7⟩, rules := [{ kind := .effect, who := "Clear Lake viticultural area", what := "bounded as described", refs := [⟨UsLaw.Cfr.T27.«s9.99», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s9.99», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s9.99», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s9.99», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s9.99», "b/5", some 6⟩], quote := "The descriptive boundaries of the viticultural" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s44_210 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.210», "", none⟩, rules := [{ kind := .permission, who := "manufacturer or export warehouse proprietor", what := "return unexported tobacco articles to factory or warehouse", cond := ["authorized by appropriate TTB officer"], quote := "may return to his factory or export" },
-        { kind := .duty, who := "manufacturer or export warehouse proprietor", what := "apply for return permission with two Form 5200.14 copies", when := "prior to returning articles", quote := "shall, prior to returning the articles to" },
-        { kind := .duty, who := "manufacturer or export warehouse proprietor", what := "set forth articles to be returned and disposition of remainder", cond := ["less than entire shipment returned"], quote := "application shall set forth accurately the articles" },
-        { kind := .duty, who := "appropriate TTB officer", what := "endorse approval, specify approved articles, and return both copies", cond := ["approving application"], quote := "he shall so indicate by endorsement to" },
-        { kind := .duty, who := "manufacturer or export warehouse proprietor", what := "return articles, modify receipt certificate, return copy, retain copy", when := "upon receipt of endorsed notice copies", quote := "shall return the articles to his factory" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.457», "", none⟩, rules := [{ kind := .permission, who := "United States", what := "sell abandoned spirits without tax for denaturation", quote := "may be sold, without payment of" },
+        { kind := .duty, who := "proprietor", what := "gauge abandoned spirits upon receipt", quote := "must gauge the spirits upon receipt" },
+        { kind := .duty, who := "proprietor", what := "keep abandoned spirits apart until denatured", quote := "must keep the spirits apart from" }] }],
     worded := [none] }
 
-noncomputable def c_s44_212 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.212»,
+noncomputable def c_s19_459 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.459»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.212», "", none⟩, rules := [{ kind := .permission, who := "manufacturer or export warehouse proprietor", what := "properly store articles at port for not more than 30 days", cond := ["vessel or aircraft not prepared to receive articles"], amt := "30 days", quote := "may be properly stored at the port" },
-        { kind := .duty, who := "manufacturer or export warehouse proprietor", what := "report further delay facts to appropriate TTB officer", cond := ["delay exceeds 30 days"], quote := "facts shall be reported by the manufacturer" },
-        { kind := .duty, who := "manufacturer or export warehouse proprietor", what := "return shipment to factory or export warehouse", exc := ["appropriate TTB officer approves extension of time"], quote := "it must be returned to the factory" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_213 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.213»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.213», "", none⟩, rules := [{ kind := .duty, who := "export warehouse proprietor", what := "notify appropriate TTB officer of destruction details", cond := ["desiring to destroy stored articles"], quote := "shall notify the appropriate TTB officer of" },
-        { kind := .duty, who := "export warehouse proprietor", what := "prepare Form 5200.14 describing articles to be destroyed", quote := "shall prepare a notice of removal, Form" },
-        { kind := .duty, who := "appropriate TTB officer", what := "certify destruction on two copies and return to proprietor", when := "after witnessing destruction of articles", quote := "shall certify to their destruction on two" },
-        { kind := .duty, who := "export warehouse proprietor", what := "retain one copy and file other with TTB officer", when := "after receiving certified copies", quote := "shall retain one copy for his records" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_221 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.221»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.221», "", none⟩, rules := [{ kind := .right, who := "taxpaid article shipper", what := "drawback of tax paid on exported tobacco articles", cond := ["tax paid and shipped abroad, PR, VI, or possession"], quote := "Allowance of drawback of tax shall apply" },
-        { kind := .right, who := "taxpayer", what := "receive drawback upon filing claim and complying with subpart", quote := "Such drawback shall be allowed only to" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_222 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.222»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.222», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "file drawback claim on Form 5620.7", when := "in sufficient time for inspection and labeling", refs := [⟨UsLaw.Cfr.T27.«s44.224», "", none⟩], quote := "must be filed on Form 5620.7" },
-        { kind := .duty, who := "appropriate TTB officer", what := "proceed to articles and perform inspection functions", when := "upon receipt of bond-supported claim", refs := [⟨UsLaw.Cfr.T27.«s44.224», "", none⟩], quote := "will proceed to the place where the" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_223 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.223»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.223», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "accompany drawback claim with satisfactory Form 5200.17 bond", amt := "not less than tax claimed", refs := [⟨UsLaw.Cfr.T27.«s44.121», "", none⟩, ⟨UsLaw.Cfr.T27.«s44.122», "", none⟩], quote := "shall be accompanied by a bond, Form" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_224 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.224»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.224», "a", some 0⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "examine articles and verify accuracy of schedule", quote := "will examine the tobacco products, and cigarette" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s44.224», "b", some 1⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "verify tax payment by return and required labeling", cond := ["tax paid by return"], refs := [⟨UsLaw.Cfr.T27.«s44.222», "", none⟩], quote := "must be satisfied that the articles have" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s44.224», "c", some 2⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "supervise packing of articles in shipping containers", quote := "will supervise the packing of such articles" },
-        { kind := .duty, who := "claimant", what := "number each container and affix required drawback notice", quote := "Each container must be numbered and have" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s44.224», "d", some 3⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "return two copies to claimant and send copy to TTB", when := "after completing report of inspection", quote := "will return two copies to the claimant" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s44.224», "e", some 4⟩, rules := [{ kind := .duty, who := "appropriate TTB office", what := "release shipment to claimant for port delivery", when := "after executing report of inspection", quote := "will release the shipment to the claimant" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.459», "a", some 0⟩, rules := [{ kind := .permission, who := "proprietor", what := "voluntarily destroy spirits or wines on bonded premises", quote := "may voluntarily destroy spirits, denatured spirits" },
+        { kind := .effect, who := "spirits", what := "incur no tax liability upon voluntary destruction", quote := "There is no tax liability on" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.459», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "file notice of intent before destroying wine", quote := "only after the proprietor has filed" },
+        { kind := .permission, who := "proprietor", what := "destroy wine after filing notice of intent", quote := "wine may be destroyed after the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.459», "c", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "gauge spirits denatured spirits articles or wines", quote := "must gauge all spirits, denatured spirits" },
+        { kind := .permission, who := "proprietor", what := "establish bottled spirits gauge from case markings", refs := [⟨UsLaw.Cfr.T27.«s19.286», "", none⟩], quote := "may establish the gauge of spirits" },
+        { kind := .duty, who := "proprietor", what := "individually count bottles in partial cases", quote := "must individually count bottles in partial" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.459», "d", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "file consent of surety before off-premises destruction", cond := ["destroying off bonded premises"], quote := "must file a consent of surety" },
+        { kind := .duty, who := "proprietor", what := "comply with environmental laws during off-plant destruction", cond := ["destruction takes place off plant premises"], quote := "must comply with applicable Federal, State" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.459», "e", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "record destruction of spirits articles or wines", refs := [⟨UsLaw.Cfr.T27.«s19.617», "", none⟩], quote := "must record the destruction of spirits" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s44_225 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.225»,
+noncomputable def c_s19_461 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.461»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.225», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "deliver articles to port of exportation for customs processing", when := "upon release of articles", quote := "shall be responsible for delivery of such" },
-        { kind := .duty, who := "claimant", what := "file two Form 5620.7 copies with customs director", when := "in sufficient time prior to lading", refs := [⟨UsLaw.Cfr.T27.«s44.224», "", none⟩], quote := "shall file with the district director of" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.461», "a", some 0⟩, rules := [{ kind := .prohibition, who := "TTB", what := "collect tax on bonded spirits lost or destroyed", exc := ["b"], quote := "TTB will not collect tax on" },
+        { kind := .duty, who := "TTB", what := "refund tax paid on bonded spirits lost", exc := ["b"], quote := "TTB will refund the tax" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.461», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.461», "b/1", some 2⟩, rules := [{ kind := .duty, who := "TTB", what := "collect tax on theft", exc := ["theft occurred without collusion fraud or negligence"], quote := "TTB will collect the tax in" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.461», "b/2", some 3⟩, rules := [{ kind := .duty, who := "TTB", what := "collect tax on voluntary destruction outside subpart Q", quote := "Voluntary destruction carried out other than" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.461», "b/3", some 4⟩, rules := [{ kind := .duty, who := "TTB", what := "collect tax on unexplained shortage of bottled spirits", quote := "unexplained shortage of bottled spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.461», "c", some 5⟩, rules := [{ kind := .duty, who := "person", what := "prove theft lacked connivance collusion fraud negligence", when := "it appears theft occurred", quote := "burden of proof will be on" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.461», "d", some 6⟩, rules := [{ kind := .procedure, who := "claimant", what := "file loss shortage claims under subpart J", quote := "must be filed in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.461», "e", some 7⟩, rules := [{ kind := .power, who := "TTB", what := "abate remit credit refund theft taxes", scope := "only to extent not indemnified recompensed", quote := "TTB will abate, remit, credit, or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s19_462 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.462»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.462», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.462», "a/1", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "determine loss each time tank or conveyance emptied", quote := "Each time a tank or bulk" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.462», "a/2", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "determine loss upon discovery of accident or variation", quote := "Upon discovery of an accident or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.462», "a/3", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "determine loss when required to take inventory", quote := "When required to take a physical" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.462», "b", some 4⟩, rules := [{ kind := .permission, who := "proprietor", what := "elect voluntarily to pay tax on lost quantity", when := "spirits lost by theft tampering destruction", quote := "may elect voluntarily to pay the" },
+        { kind := .duty, who := "proprietor", what := "promptly report loss or destruction to TTB", exc := ["proprietor elects to pay the tax"], quote := "must promptly report the loss or" },
+        { kind := .power, who := "TTB", what := "require proprietor file claim for relief under § 19.263", refs := [⟨UsLaw.Cfr.T27.«s19.263», "", none⟩], quote := "TTB may require that the proprietor" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.462», "c", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "promptly report unlocated packages to TTB officer", quote := "promptly report that fact to the" },
+        { kind := .duty, who := "proprietor", what := "pay tax or file claim for relief", when := "packages cannot be located or accounted for", refs := [⟨UsLaw.Cfr.T27.«s19.263», "", none⟩], quote := "must either pay the tax on" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.462», "d", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "promptly report excessive in-transit losses to TTB", quote := "promptly report excessive in-transit losses to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.462», "e", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "pay tax on excessive storage account losses", exc := ["claim for remission filed and allowed"], refs := [⟨UsLaw.Cfr.T27.«s19.263», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.268», "", none⟩], quote := "must pay the tax on excessive" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s19_463 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.463»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.463», "a", some 0⟩, rules := [{ kind := .power, who := "TTB", what := "require proprietor pay tax on tampering or theft", exc := ["proprietor shows loss lacked fraud or negligence"], quote := "may require that a proprietor pay" },
+        { kind := .permission, who := "proprietor", what := "exclude normal storage losses from tax assessment quantity", cond := ["package sustained normal storage losses prior"], quote := "may exclude the amount of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.463», "b", some 1⟩, rules := [{ kind := .power, who := "TTB", what := "assess tax on 5 proof gallons per package", cond := ["proprietor failed to use effective controls"], amt := "5 proof gallons", refs := [⟨UsLaw.Cfr.T27.«s19.463», "a", some 0⟩], quote := "may assess on each package showing" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s19_464 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.464»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.464», "", none⟩, rules := [{ kind := .permission, who := "proprietor", what := "file claim for loss after tax determination", when := "prior to completion of physical removal", quote := "may file a claim in accordance" }] }],
     worded := [none] }
 
-noncomputable def c_s44_226 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.226»,
+noncomputable def c_s19_465 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.465»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.226», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "stamp or write and sign mail withdrawal waiver on container", cond := ["shipping by parcel post"], quote := "waiver of his right to withdraw such" },
-        { kind := .duty, who := "claimant", what := "request postmaster execute certificate of mailing on Form 5620.7", refs := [⟨UsLaw.Cfr.T27.«s44.224», "", none⟩], quote := "shall request the postmaster or his agent" },
-        { kind := .duty, who := "claimant", what := "transmit executed Form 5620.7 at once to TTB officer", when := "at once when executed by postal authorities", quote := "shall be transmitted at once to the" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.465», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "compare recorded spirits to physical inventory results", refs := [⟨UsLaw.Cfr.T27.«s19.372», "", none⟩], quote := "must be made by comparing the" },
+        { kind := .definition, who := "unexplained shortage", what := "difference when recorded quantity exceeds physical inventory quantity", quote := "difference is an unexplained shortage" },
+        { kind := .duty, who := "proprietor", what := "adjust records to reflect physical inventory results", quote := "must adjust its records to reflect" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.465», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.465», "b/1", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "pay tax on shortage immediately on prepayment return", refs := [⟨UsLaw.Cfr.T27.«s19.465», "b/2", some 3⟩], quote := "Immediately on a prepayment return on" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.465», "b/2", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "pay tax on shortage on deferred payment return", refs := [⟨UsLaw.Cfr.T27.«s19.465», "b/1", some 2⟩], quote := "On a deferred payment return on" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s19_471 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.471»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.471», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "comply with container and marking requirements", quote := "must comply with the container and" }] }],
     worded := [none] }
 
-noncomputable def c_s44_227 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.227»,
+noncomputable def c_s19_472 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.472»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.227», "", none⟩, rules := [{ kind := .duty, who := "customs officer", what := "verify articles, note discrepancies, certify lading, deliver copies", quote := "customs officer shall satisfy himself that the" },
-        { kind := .duty, who := "district director of customs", what := "execute certificate of exportation, retain copy, and transmit copy", when := "after carrier clearance", quote := "district director of customs shall execute the" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "", none⟩, rules := [{ kind := .purpose, who := "spirits", what := "container and marking requirements based on use", scope := "this subpart", quote := "Many of the container and marking" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "a", some 0⟩, rules := [{ kind := .definition, who := "“industrial” use", what := "meaning in §§ 1.60 and 1.62", scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s1.60», "", none⟩, ⟨UsLaw.Cfr.T27.«s1.62», "", none⟩], quote := "The word “industrial” when used" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "a/1", some 1⟩, rules := [{ kind := .definition, who := "“industrial” use", what := "free of tax use by governmental bodies", scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.472», "a", some 0⟩], quote := "Free of tax by, and for" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "“industrial” use", what := "free of tax nonbeverage educational organization use", scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.472», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s170», "b/1/A/ii", some 10⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩], quote := "For the use of any educational" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "“industrial” use", what := "free of tax nonbeverage scientific laboratory use", scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.472», "a", some 0⟩], quote := "For any laboratory for use exclusively" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "a/2/iii", some 5⟩, rules := [{ kind := .definition, who := "“industrial” use", what := "free of tax nonbeverage hospital laboratory use", scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.472», "a", some 0⟩], quote := "For use at any hospital, blood" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "a/2/iv", some 6⟩, rules := [{ kind := .definition, who := "“industrial” use", what := "free of tax nonbeverage charitable clinic use", scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.472», "a", some 0⟩], quote := "For the use of any clinic" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "a/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "a/3/i", some 8⟩, rules := [{ kind := .definition, who := "“industrial” use", what := "free of tax denatured chemical manufacturing use", scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.472», "a", some 0⟩], quote := "Use in the manufacture of ether" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "a/3/ii", some 9⟩, rules := [{ kind := .definition, who := "“industrial” use", what := "free of tax denatured arts fuel use", scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.472», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s5273», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s5273», "d", some 5⟩], quote := "Any other use in the arts" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "a/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "a/4/i", some 11⟩, rules := [{ kind := .definition, who := "“industrial” use", what := "experimental and medicinal product manufacturing use", scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.472», "a", some 0⟩], quote := "Medicinal, pharmaceutical, or antiseptic products" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "a/4/ii", some 12⟩, rules := [{ kind := .definition, who := "“industrial” use", what := "experimental and toilet preparation manufacturing use", scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.472», "a", some 0⟩], quote := "Toilet preparations" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "a/4/iii", some 13⟩, rules := [{ kind := .definition, who := "“industrial” use", what := "experimental and flavoring or food manufacturing use", scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.472», "a", some 0⟩], quote := "Flavoring extracts, syrups, or food" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "a/4/iv", some 14⟩, rules := [{ kind := .definition, who := "“industrial” use", what := "experimental and industrial product manufacturing use", cond := ["unfit for beverage use"], scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.472», "a", some 0⟩], quote := "Scientific, chemical, mechanical, or industrial" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "b", some 15⟩, rules := [{ kind := .definition, who := "“nonindustrial” use", what := "any use not listed as industrial use", scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.472», "a", some 0⟩], quote := "The word “nonindustrial” when used" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "b/1", some 16⟩, rules := [{ kind := .definition, who := "“nonindustrial” use", what := "use for beverage purposes", scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.472», "b", some 15⟩], quote := "For beverage purposes" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "b/2", some 17⟩, rules := [{ kind := .definition, who := "“nonindustrial” use", what := "beverage manufacturing food preparation or medicine use", scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.472», "b", some 15⟩], quote := "In the manufacture, rectification, or blending" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.472», "b/3", some 18⟩, rules := [{ kind := .definition, who := "“nonindustrial” use", what := "spirits in containers of 1 gallon or less", exc := ["anhydrous alcohol", "withdrawn free of tax"], scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.472», "b", some 15⟩], quote := "Distilled spirits in containers with a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s19_473 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.473»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.473», "a", some 0⟩, rules := [{ kind := .prohibition, who := "proprietor", what := "use unauthorized containers for spirits or denatured spirits", scope := "this part", quote := "A proprietor may only use containers" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.473», "b", some 1⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "approve another container type for particular purpose", cond := ["protection equal or greater", "administration not hindered"], refs := [⟨UsLaw.Cfr.T27.«s19.473», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.473», "b/2", some 3⟩], quote := "The appropriate TTB officer may approve" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.473», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.473», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.473», "c", some 4⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "approve container of other material and specifications", cond := ["prescribed material is unsuitable"], scope := "this subpart", quote := "The appropriate TTB officer may approve" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s19_474 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.474»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.474», "a", some 0⟩, rules := [{ kind := .permission, who := "proprietor", what := "fill nonindustrial spirits into packages or containers", cond := ["consistent with part 5"], quote := "A proprietor may fill spirits for" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.474», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "comply with packaging and labeling rules", quote := "The provisions of subpart T of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.474», "c", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "place containers in breakage-protective cases", cond := ["container capacity is one gallon or less"], amt := "<= 1 gallon", quote := "the proprietor must place the containers" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s19_475 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.475»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.475», "a", some 0⟩, rules := [{ kind := .permission, who := "proprietor", what := "fill industrial or denatured spirits into suitable containers", quote := "A proprietor may fill denatured spirits" },
+        { kind := .duty, who := "proprietor", what := "ensure food-product spirits containers comply with FDA laws", quote := "The proprietor must ensure that all" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.475», "b", some 1⟩, rules := [{ kind := .permission, who := "proprietor", what := "encase unlabeled industrial spirits containers", cond := ["opening unexposed", "marks exterior", "portion attached", "warning statement"], refs := [⟨UsLaw.Cfr.T27.«s19.475», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.475», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.475», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.475», "b/4", some 5⟩], quote := "A proprietor may encase unlabeled containers" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.475», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.475», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.475», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.475», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.475», "c", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "place industrial containers in breakage-protective cases", cond := ["capacity not more than 1 gallon"], exc := ["encased containers covered in paragraph (b)"], amt := "<= 1 gallon", refs := [⟨UsLaw.Cfr.T27.«s19.475», "b", some 1⟩], quote := "the proprietor must place the containers" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s19_476 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.476»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.476», "", none⟩, rules := [{ kind := .permission, who := "proprietor", what := "use packages on bonded premises", quote := "A proprietor may use packages on" },
+        { kind := .duty, who := "proprietor", what := "construct packages capable of secure closure", quote := "Packages must be constructed so as" }] }],
     worded := [none] }
 
-noncomputable def c_s44_228 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.228»,
+noncomputable def c_s19_477 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.477»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.228», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "provide landing certificate or evidence of loss", refs := [⟨UsLaw.Cfr.T27.«s44.223», "", none⟩], quote := "will furnish, within a reasonable time, evidence" },
-        { kind := .duty, who := "claimant", what := "file properly executed landing certificate with appropriate TTB officer", when := "within 6 months from clearance date", amt := "6 months", quote := "landing certificate shall be filed with the" },
-        { kind := .duty, who := "claimant", what := "accompany foreign language certificate with accurate English translation", cond := ["prepared in foreign language"], quote := "shall be accompanied by an accurate translation" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.477», "", none⟩, rules := [{ kind := .permission, who := "proprietor", what := "use bulk conveyances on bonded premises", cond := ["meets s19.478 or approved under s19.473(b)"], refs := [⟨UsLaw.Cfr.T27.«s19.478», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.473», "b", some 1⟩], quote := "a proprietor may use the bulk" },
+        { kind := .permission, who := "proprietor", what := "withdraw spirits free of tax via bulk conveyance", cond := ["for US use or authorized consignee"], refs := [⟨UsLaw.Cfr.T27.«s19.473», "b", some 1⟩], quote := "A proprietor may use such a" },
+        { kind := .permission, who := "proprietor", what := "withdraw spirits tax-free via bulk conveyance for export", cond := ["authorized under 26 USC 5214(a)(4)"], refs := [⟨UsLaw.Cfr.T27.«s19.477», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s5214», "a/4", some 11⟩], quote := "withdraw spirits without payment of tax" },
+        { kind := .permission, who := "proprietor", what := "withdraw spirits tax-free to customs manufacturing warehouse", cond := ["authorized under 19 USC 1311"], refs := [⟨UsLaw.Cfr.T27.«s19.477», "b", some 1⟩, ⟨UsLaw.Usc.T19.«s1311», "", none⟩], quote := "" },
+        { kind := .permission, who := "proprietor", what := "withdraw spirits tax-free to foreign trade zone", cond := ["authorized under 19 USC 81c"], refs := [⟨UsLaw.Cfr.T27.«s19.477», "c", some 2⟩, ⟨UsLaw.Usc.T19.«s81c», "", none⟩], quote := "" },
+        { kind := .permission, who := "proprietor", what := "withdraw spirits tax-free to customs bonded warehouse", cond := ["authorized under 26 USC 5066 or 5214(a)(9)"], refs := [⟨UsLaw.Cfr.T27.«s19.477», "d", some 3⟩, ⟨UsLaw.Usc.T26.«s5066», "", none⟩, ⟨UsLaw.Usc.T26.«s5214», "a/9", some 16⟩], quote := "" },
+        { kind := .permission, who := "proprietor", what := "withdraw spirits tax-free for wine production", cond := ["authorized under 26 USC 5373"], refs := [⟨UsLaw.Cfr.T27.«s19.477», "e", some 4⟩, ⟨UsLaw.Usc.T26.«s5373», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.477», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.477», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.477», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.477», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.477», "e", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s19_478 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.478»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.478», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.478», "a/1", some 1⟩, rules := [{ kind := .duty, who := "bulk conveyance builder", what := "construct compartments without cross-access when emptying", cond := ["conveyance consists of multiple compartments"], quote := "each compartment must be constructed or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.478», "a/2", some 2⟩, rules := [{ kind := .duty, who := "bulk conveyance builder", what := "arrange conveyance or compartments for complete drainage", quote := "The conveyance (or in the case" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.478», "a/3", some 3⟩, rules := [{ kind := .duty, who := "bulk conveyance owner", what := "mark tank car or truck permanently and legibly", quote := "Each tank car or tank truck" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.478», "a/4", some 4⟩, rules := [{ kind := .duty, who := "bulk conveyance owner", what := "identify compartments by number and wine gallon capacity", cond := ["conveyance has two or more compartments"], quote := "each compartment must be identified by" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.478», "a/5", some 5⟩, rules := [{ kind := .duty, who := "bulk conveyance owner", what := "provide route board or device for marks", quote := "The conveyance must have a route" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.478», "a/6", some 6⟩, rules := [{ kind := .duty, who := "bulk conveyance owner", what := "make calibrated compartment capacity charts available", quote := "Calibrated charts, showing the capacity of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.478», "b", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "examine bulk conveyance before filling", refs := [⟨UsLaw.Cfr.T27.«s19.478», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.473», "b", some 1⟩], quote := "Before filling any bulk conveyance, a" },
+        { kind := .prohibition, who := "proprietor", what := "use conveyance failing applicable requirements", quote := "A proprietor must refrain from using" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s19_479 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.479»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.479», "a", some 0⟩, rules := [{ kind := .prohibition, who := "proprietor", what := "sell bulk nonindustrial spirits over one gallon", exc := ["to persons and purposes in § 1.80"], amt := "> 1 wine gallon", refs := [⟨UsLaw.Cfr.T27.«s1.80», "", none⟩], quote := "A proprietor may sell or dispose" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.479», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "ship bulk industrial spirits directly to user", cond := ["withdrawn from bond", "over one wine gallon"], exc := ["alcohol or neutral spirits"], amt := "> 1 wine gallon", refs := [⟨UsLaw.Cfr.T27.«s1.95», "", none⟩], quote := "the proprietor must ship or deliver" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s19_482 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.482»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.482», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark, identify, and label all spirits containers", scope := "this part", quote := "A proprietor must mark, identify, and" }] }],
     worded := [none] }
 
-noncomputable def c_s44_229 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.229»,
+noncomputable def c_s19_483 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.483»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.229», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "promptly apply for relief with required collateral evidence", cond := ["unable to furnish prescribed evidence of landing"], refs := [⟨UsLaw.Cfr.T27.«s44.228», "", none⟩], quote := "application for relief shall be promptly made" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.483», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "place readable, contrasting, legible, durable marks on containers", scope := "this subpart", refs := [⟨UsLaw.Cfr.T27.«s19.483», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.483», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.483», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.483», "a/4", some 4⟩], quote := "A proprietor must place the marks" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.483», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.483», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.483», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.483», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.483», "b", some 5⟩, rules := [{ kind := .permission, who := "proprietor", what := "use labels to apply prescribed marks", cond := ["labels meet paragraph (a) requirements"], refs := [⟨UsLaw.Cfr.T27.«s19.483», "a", some 0⟩], quote := "A proprietor may use labels as" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.483», "c", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "place prescribed marks on side or package head", quote := "A proprietor must place the prescribed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s19_484 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.484»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.484», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark packages filled in production or storage", exc := ["otherwise provided in this part"], refs := [⟨UsLaw.Cfr.T27.«s19.484», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.484», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.484», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.484», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.484», "a/5", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.484», "a/6", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.484», "a/7", some 7⟩], quote := "a proprietor must mark packages of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.484», "a/1", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark producer name or trade name on packages", refs := [⟨UsLaw.Cfr.T27.«s19.484», "b", some 8⟩], quote := "The name of the producer, or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.484», "a/2", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark distilled spirits plant number of producer", quote := "The distilled spirits plant number of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.484», "a/3", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark kind of spirits or distillate", refs := [⟨UsLaw.Cfr.T27.«s19.307», "", none⟩], quote := "The kind of spirits or, in" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.484», "a/4", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark package identification number", quote := "The package identification number" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.484», "a/5", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark BSA or OC if spirits treated", cond := ["treated with caramel or oak chips"], quote := "“BSA” or “OC” when spirits are" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.484», "a/6", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark rated capacity in gallons as RC-G", quote := "The rated capacity of the package" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.484», "a/7", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark packaging proprietor name and plant number", cond := ["190°+ proof filled by non-producer"], amt := ">= 190 proof", quote := "The name or trade name and" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.484», "b", some 8⟩, rules := [{ kind := .permission, who := "proprietor", what := "place real or trade name on package", cond := ["at time of gauge or original packaging"], refs := [⟨UsLaw.Cfr.T27.«s19.94», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.305», "", none⟩], quote := "The producer's or other proprietor's real" },
+        { kind := .prohibition, who := "proprietor", what := "use non-associated producer name on mingled spirits package", cond := ["spirits mingled under § 19.326"], refs := [⟨UsLaw.Cfr.T27.«s19.326», "", none⟩], quote := "the proprietor may use only a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s19_485 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.485»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.485», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark package with lot identification number", refs := [⟨UsLaw.Cfr.T27.«s19.485», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.485», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.485», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.485», "a/4", some 4⟩], quote := "A proprietor must mark with a" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.485», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.485», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.485», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.485», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.485», "b", some 5⟩, rules := [{ kind := .effect, who := "packages", what := "receive same lot identification number", cond := ["filled same day", "conditions met"], refs := [⟨UsLaw.Cfr.T27.«s19.485», "b/1", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.485», "b/2", some 7⟩, ⟨UsLaw.Cfr.T27.«s19.485», "b/3", some 8⟩, ⟨UsLaw.Cfr.T27.«s19.485», "b/4", some 9⟩], quote := "Packages of spirits, including any remnant" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.485», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.485», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.485», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.485», "b/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.485», "c", some 10⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "require serial numbers in conjunction with lot number", quote := "the appropriate TTB officer may require" },
+        { kind := .duty, who := "proprietor", what := "assign temporary serial numbers to packages", cond := ["transferred in unsecured conveyance or gauged after tampering"], quote := "The proprietor must assign temporary serial" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s19_486 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.486»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.486», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "give new package same number, marks, and label", when := "transferring spirits to another package", refs := [⟨UsLaw.Cfr.T27.«s19.325», "", none⟩], quote := "the proprietor must give the new" }] }],
     worded := [none] }
 
-noncomputable def c_s44_230 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.230»,
+noncomputable def c_s19_487 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.487»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.230», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "apply for relief stating loss details and furnish affidavits", cond := ["unable to procure landing certificate due to loss"], refs := [⟨UsLaw.Cfr.T27.«s44.228», "", none⟩], quote := "his application for relief shall set forth" },
-        { kind := .duty, who := "claimant", what := "furnish proof to TTB officer within 6 months of clearance", when := "within 6 months from clearance date", amt := "6 months", quote := "aforesaid proof shall be furnished to the" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.487», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "use designations consistent with part 5", scope := "bonded premises", refs := [⟨UsLaw.Cfr.T27.«s19.487», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.487», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.487», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.487», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.487», "a/5", some 5⟩], quote := "The designations of kind of spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.487», "a/1", some 1⟩, rules := [{ kind := .permission, who := "proprietor", what := "designate neutral spirits over 160 proof as “Alcohol”", amt := "> 160 proof", quote := "A proprietor may designate as “Alcohol”" },
+        { kind := .duty, who := "proprietor", what := "include material description with “Alcohol”", when := "withdrawn on determination of tax", quote := "the designation must consist of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.487», "a/2", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "include producing material in vodka, spirits, or gin", quote := "The designation for vodka, neutral spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.487», "a/3", some 3⟩, rules := [{ kind := .permission, who := "proprietor", what := "designate neutral spirits under 190 proof as “Spirits”", amt := "< 190 proof", quote := "A proprietor may designate as “Spirits”" },
+        { kind := .prohibition, who := "proprietor", what := "designate spirits as “Spirits grain” or “Grain spirits”", quote := "However, the proprietor may not designate" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.487», "a/4", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "designate 190+ fruit spirits as “Neutral Spirits—Fruit”", cond := ["intended for wine production"], amt := ">= 190 proof", quote := "A proprietor must designate spirits distilled" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.487», "a/5", some 5⟩, rules := [{ kind := .permission, who := "proprietor", what := "designate qualified mash spirits as “Whisky”", cond := ["reused cooperage", "mash >= 51 percent"], amt := "<= 160 proof", quote := "A proprietor may designate as “Whisky”" },
+        { kind := .duty, who := "proprietor", what := "designate 80+ percent corn mash spirits as “Corn Whisky”", cond := ["distilled from >= 80% corn mash"], amt := ">= 80 percent", quote := "must, if distilled from a fermented" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.487», "b", some 6⟩, rules := [{ kind := .permission, who := "proprietor", what := "change original spirits designation to approved new designation", cond := ["written application and TTB approval"], when := "before withdrawal from bonded premises", quote := "After written application to, and approval" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.487», "c", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "apply to TTB for designation and designate accordingly", cond := ["proposed spirits designation not prescribed"], quote := "the proprietor must first make written" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.487», "d", some 8⟩, rules := [{ kind := .prohibition, who := "proprietor", what := "apply nonconforming part 5 designations for nonindustrial use", quote := "A proprietor may not treat the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s19_488 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.488»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.488», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark packages filled in processing", exc := ["otherwise provided in this part"], refs := [⟨UsLaw.Cfr.T27.«s19.488», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.488», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.488», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.488», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.488», "a/5", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.488», "a/6", some 6⟩], quote := "a proprietor must mark packages of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.488», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.488», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.488», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.488», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.488», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.488», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.488», "b", some 7⟩, rules := [{ kind := .permission, who := "proprietor", what := "place real or trade name on processing package", refs := [⟨UsLaw.Cfr.T27.«s19.94», "", none⟩], quote := "The proprietor's real name or any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s19_489 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.489»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.489», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark prescribed information on cases filled in processing", exc := ["marked in accordance with § 19.496"], refs := [⟨UsLaw.Cfr.T27.«s19.483», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.496», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.489», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.489», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.489», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.489», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.489», "a/5", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.489», "a/6", some 6⟩], quote := "a proprietor must mark in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.489», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.489», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.489», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.489», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.489», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.489», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.489», "b", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "include part 28 export marks on certain cases", refs := [⟨UsLaw.Cfr.T27.«s19.489», "a", some 0⟩], quote := "the proprietor must include the marks" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.489», "c", some 8⟩, rules := [{ kind := .permission, who := "proprietor", what := "include additional marks on cases", exc := ["interfere with or detract from marks"], refs := [⟨UsLaw.Cfr.T27.«s19.489», "c/1", some 9⟩, ⟨UsLaw.Cfr.T27.«s19.489», "c/2", some 10⟩, ⟨UsLaw.Cfr.T27.«s19.489», "c/3", some 11⟩, ⟨UsLaw.Cfr.T27.«s19.489», "c/4", some 12⟩, ⟨UsLaw.Cfr.T27.«s19.489», "c/5", some 13⟩, ⟨UsLaw.Cfr.T27.«s19.489», "c/6", some 14⟩], quote := "A proprietor may include other marks" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.489», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.489», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.489», "c/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.489», "c/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.489», "c/5", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.489», "c/6", some 14⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s19_490 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.490»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.490», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "number processing packages consecutively 1 to 1,000,000", amt := "1 to 1000000", quote := "the proprietor must identify the packages" },
+        { kind := .permission, who := "proprietor", what := "begin new package series with prefix or suffix", when := "series reaches 1,000,000", amt := "1000000", quote := "the proprietor may begin a new" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.490», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "number processing cases consecutively 1 to 1,000,000", amt := "1 to 1000000", refs := [⟨UsLaw.Cfr.T27.«s19.490», "a", some 0⟩], quote := "the proprietor must identify the cases" },
+        { kind := .permission, who := "proprietor", what := "begin new case series at 1", when := "series reaches 1,000,000", amt := "1000000", quote := "the proprietor may begin a new" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.490», "c", some 2⟩, rules := [{ kind := .permission, who := "proprietor", what := "establish separate identifier series by prefix or suffix", cond := ["written notice to TTB officer"], quote := "A proprietor may establish separate series" },
+        { kind := .duty, who := "proprietor", what := "mark remnant case with last identifier and “R”", quote := "The proprietor must identify remnant cases" },
+        { kind := .permission, who := "proprietor", what := "continue series when proprietor name changes", when := "change in name or trade name", quote := "all series in use may be" },
+        { kind := .duty, who := "proprietor", what := "commence new series when proprietorship changes", when := "change in proprietorship", quote := "However, if there is a change" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.490», "d", some 3⟩, rules := [{ kind := .permission, who := "proprietor", what := "mark industrial spirits using lot identification numbers", refs := [⟨UsLaw.Cfr.T27.«s19.485», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.490», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.490», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.490», "c", some 2⟩], quote := "A proprietor may mark packages and" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s19_491 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.491»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.491», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.491», "a/1", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark or label container to show quantity in gallons", quote := "mark or label each package, case" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.491», "a/2", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark or label container with serial or lot number", quote := "serial number or lot identification number" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.491», "a/3", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark or label container with plant number", quote := "plant number of the proprietor" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.491», "a/4", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark or label container with kind designation", quote := "designation or abbreviation of the specially" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.491», "a/5", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark or label container with applicable formula number", quote := "applicable formula number; and" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.491», "a/6", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark or label container with proof of spirits", cond := ["denatured at other than 190 proof"], quote := "proof of the spirits, if they" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.491», "b", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark or label bottle with prescribed information", refs := [⟨UsLaw.Cfr.T27.«s19.491», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.491», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.491», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.491», "a/5", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.491», "a/6", some 6⟩], quote := "mark or label each bottle to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.491», "c", some 8⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark container or case with denaturants used", when := "formula authorizes choice of denaturants", quote := "mark the container or case to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s19_492 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.492»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.492», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.492», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark container with name of filling proprietor", exc := ["transported by pipelines or bulk conveyances"], quote := "name of the proprietor who filled" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.492», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark container with plant number where filled", exc := ["transported by pipelines or bulk conveyances"], quote := "plant number where the container was" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.492», "c", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark container with contents in wine gallons", exc := ["transported by pipelines or bulk conveyances"], quote := "container's contents in wine gallons" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.492», "d", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark container with apparent proof", exc := ["transported by pipelines or bulk conveyances"], quote := "apparent proof" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.492», "e", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark container with “Completely Denatured Alcohol”", exc := ["transported by pipelines or bulk conveyances"], quote := "words “Completely Denatured Alcohol”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.492», "f", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark container with applicable formula number", exc := ["transported by pipelines or bulk conveyances"], quote := "applicable formula number" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s19_493 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.493»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.493», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "place prescribed label on container", cond := ["five gallons or less sold or offered"], quote := "place a label containing the words" },
+        { kind := .duty, who := "proprietor", what := "write caution label in plain legible letters", quote := "written in plain, legible letters" },
+        { kind := .permission, who := "proprietor", what := "print name and address of denaturer on label", quote := "print the name and address of" },
+        { kind := .prohibition, who := "proprietor", what := "include nonessential matter on label without approval", quote := "not include any other nonessential matter" },
+        { kind := .prohibition, who := "proprietor", what := "allow word “pure” on label or container", quote := "word “pure” may not appear on" }] }],
     worded := [none] }
 
-noncomputable def c_s44_231 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.231»,
+noncomputable def c_s19_494 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.494»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.231», "", none⟩, rules := [{ kind := .permission, who := "claimant", what := "apply for extension of time to furnish landing evidence", cond := ["unable to furnish evidence from causes beyond control"], quote := "may make an application to the appropriate" },
-        { kind := .power, who := "appropriate TTB officer", what := "grant up to two 3-month extensions", cond := ["surety assents in writing"], amt := "two extensions of 3 months each", quote := "Two extensions of three months each may" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.494», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.494», "a/1", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark portable containers in accordance with part 28", cond := ["withdrawn without tax payment for export"], quote := "In addition to the other marks" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.494», "a/2", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark portable containers with “Tax-Free”", cond := ["withdrawn tax-free"], quote := "with the word “Tax-Free.”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.494», "b", some 3⟩, rules := [{ kind := .permission, who := "proprietor", what := "show optional information on portable containers", quote := "show other optional information such as" },
+        { kind := .prohibition, who := "proprietor", what := "allow optional mark to conceal required markings", quote := "must not conceal, obscure, interfere with" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s19_495 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.495»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.495», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.495», "a/1", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "attach label to bulk conveyance showing consignor info", exc := ["accompanied by qualifying documentation"], quote := "name, plant number, and location of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.495», "a/2", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "attach label to bulk conveyance showing consignee info", exc := ["accompanied by qualifying documentation"], quote := "name, distilled spirits plant number, permit" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.495», "a/3", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "attach label to bulk conveyance showing shipment date", exc := ["accompanied by qualifying documentation"], quote := "date of shipment" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.495», "a/4", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "attach label to bulk conveyance showing quantity", exc := ["accompanied by qualifying documentation"], quote := "quantity (proof gallons for spirits, wine" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.495», "a/5", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "attach label to bulk conveyance showing formula number", exc := ["accompanied by qualifying documentation"], quote := "formula number for denatured spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.495», "b", some 6⟩, rules := [{ kind := .exemption, who := "proprietor", what := "labeling each bulk conveyance or compartment", cond := ["conveyance accompanied by specified documentation"], refs := [⟨UsLaw.Cfr.T27.«s19.495», "a", some 0⟩], quote := "not required to label each conveyance" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.495», "c", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "conform export shipments to part 28", quote := "conform to the requirements of part" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s19_496 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.496»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.496», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.496», "a/1", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark case and container with “Alcohol”", quote := "designation “Alcohol”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.496», "a/2", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark case and container with serial or lot number", quote := "serial number or lot identification number" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.496», "a/3", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark case and container with plant number", quote := "distilled spirits plant number of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.496», "a/4", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark case and container with proof", quote := "proof" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.496», "a/5", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark case and container with proof gallons", quote := "proof gallons" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.496», "a/6", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark case and container with “Tax-Free”", quote := "designation “Tax-Free”" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.496», "a/7", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "mark case and container with part 28 information", cond := ["withdrawn for export, transfer, or vessels"], quote := "Any information required by part 28" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.496», "b", some 8⟩, rules := [{ kind := .permission, who := "proprietor", what := "mark cases of industrial alcohol with other marks", quote := "mark cases of industrial alcohol with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s19_497 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.497»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.497», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "destroy or alter required marks before container emptied", exc := ["otherwise provided in § 19.487(b)"], refs := [⟨UsLaw.Cfr.T27.«s19.487», "b", some 6⟩], quote := "must not be destroyed or altered" }] }],
     worded := [none] }
 
-noncomputable def c_s44_232 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.232»,
+noncomputable def c_s19_498 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.498»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.232», "", none⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "allow or disallow claim upon receiving executed Form 5620.7", when := "on receipt of executed Form 5620.7", quote := "will allow or disallow the claim in" },
-        { kind := .duty, who := "appropriate TTB officer", what := "notify claimant in writing of reasons for disallowance", cond := ["claim not allowed in full"], quote := "will notify the claimant, in writing, of" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.498», "", none⟩, rules := [{ kind := .permission, who := "proprietor", what := "relabel, affix brand labels, or reclose spirits", cond := ["off-premises location operated with plant"], quote := "may relabel, affix brand labels, or" },
+        { kind := .duty, who := "relabeling proprietor", what := "keep on file consent statement from original bottler", cond := ["products originally bottled by another proprietor"], quote := "must have on file a statement" }] }],
     worded := [none] }
 
-noncomputable def c_s44_241 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.241»,
+noncomputable def c_s19_499 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.499»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.241», "", none⟩, rules := [{ kind := .permission, who := "customs warehouse proprietor", what := "withdraw cigars without tax for export or delivery for export", quote := "may be withdrawn under this subpart, without" },
-        { kind := .prohibition, who := "customs warehouse proprietor", what := "recover duties paid on tobacco used in exported cigars", quote := "Duties paid on the tobacco used in" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.499», "", none⟩, rules := [{ kind := .permission, who := "proprietor", what := "use listed abbreviations to identify marks", quote := "use the following abbreviations to identify" }] }],
     worded := [none] }
 
-noncomputable def c_s44_242 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.242»,
+noncomputable def c_s19_5 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.242», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "pay tax on withdrawn cigars until relieved by proper evidence", quote := "shall be responsible for payment of such" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "furnish evidence within 90 days of withdrawal date", when := "within 90 days of withdrawal", amt := "90 days", quote := "evidence shall be furnished within 90 days" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.5», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.5», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "qualifying manufacturer", what := "need not register or qualify as distilled spirits plant", exc := ["ref b", "ref c"], refs := [⟨UsLaw.Cfr.T27.«s19.5», "b", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.5», "c", some 7⟩, ⟨UsLaw.Cfr.T27.«s17.131», "", none⟩, ⟨UsLaw.Cfr.T27.«s17.137», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.5», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "qualifying manufacturer", what := "need not register or qualify as distilled spirits plant", exc := ["ref b"], refs := [⟨UsLaw.Cfr.T27.«s19.5», "b", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.5», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "qualifying manufacturer", what := "need not register or qualify as distilled spirits plant", exc := ["ref b"], refs := [⟨UsLaw.Cfr.T27.«s19.5», "b", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.5», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "qualifying manufacturer", what := "need not register or qualify as distilled spirits plant", exc := ["ref b"], refs := [⟨UsLaw.Cfr.T27.«s19.5», "b", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.5», "a/5", some 5⟩, rules := [{ kind := .exemption, who := "qualifying manufacturer", what := "need not register or qualify as distilled spirits plant", exc := ["ref b"], refs := [⟨UsLaw.Cfr.T27.«s19.5», "b", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.5», "b", some 6⟩, rules := [{ kind := .duty, who := "manufacturer of beverage products", what := "manufacture products on bonded premises of distilled spirits plant", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.5», "c", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit formula and sample to appropriate TTB officer", refs := [⟨UsLaw.Cfr.T27.«s19.5», "a", some 0⟩], quote := "" },
+        { kind := .power, who := "TTB", what := "determine unfitness for beverage use and qualification exemption", refs := [⟨UsLaw.Cfr.T27.«s19.5», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.5», "d", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "stop manufacturing product until formula is changed and approved", cond := ["TTB finds product used for beverage purposes"], refs := [⟨UsLaw.Cfr.T27.«s19.5», "a", some 0⟩], quote := "" },
+        { kind := .permission, who := "person", what := "use products unfit for beverage use for flavoring drinks", amt := "small quantities", refs := [⟨UsLaw.Cfr.T27.«s19.5», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s19_51 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.51», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "produce distilled spirits at home for personal use", quote := "" },
+        { kind := .prohibition, who := "person", what := "produce distilled spirits outside registered distilled spirits plant", exc := ["otherwise provided by law"], refs := [⟨UsLaw.Usc.T26.«s5171», "", none⟩], quote := "" },
+        { kind := .effect, who := "distilled spirits produced in United States", what := "subject to tax imposed by 26 U.S.C. 5001", refs := [⟨UsLaw.Usc.T26.«s5001», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s44_243 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.243»,
+noncomputable def c_s19_511 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.511»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.243», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "file Form 2104 (5200.15) bond prior to first withdrawal", when := "prior to making first withdrawal", refs := [⟨UsLaw.Cfr.T27.«s44.121», "", none⟩, ⟨UsLaw.Cfr.T27.«s44.122», "", none⟩], quote := "shall, prior to making the first withdrawal" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.511», "", none⟩, rules := [{ kind := .duty, who := "liquor bottle", what := "conform to bottle size in part 5 subpart K", quote := "conform to a bottle size specified" }] }],
     worded := [none] }
 
-noncomputable def c_s44_244 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.244»,
+noncomputable def c_s19_512 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.512»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.244», "", none⟩, rules := [{ kind := .effect, who := "bond amount", what := "not less than estimated amount of tax", amt := ">= $1,000, <= $25,000", refs := [⟨UsLaw.Cfr.T27.«s44.243», "", none⟩], quote := "" },
-        { kind := .effect, who := "charges against bond", what := "increased as withdrawals made and decreased upon exportation evidence", quote := "" },
-        { kind := .prohibition, who := "customs warehouse proprietor", what := "make withdrawals under bond when liability limit reached | until: strengthening or superseding bond is filed", refs := [⟨UsLaw.Cfr.T27.«s44.245», "", none⟩, ⟨UsLaw.Cfr.T27.«s44.246», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.512», "", none⟩, rules := [{ kind := .prohibition, who := "proprietor", what := "use liquor bottle found misleading under § 5.202", refs := [⟨UsLaw.Cfr.T27.«s5.202», "", none⟩], quote := "may not use any liquor bottle" },
+        { kind := .effect, who := "misleading liquor bottle", what := "is not an approved container under this part", quote := "Misleading liquor bottles do not constitute" },
+        { kind := .prohibition, who := "proprietor", what := "package distilled spirits for domestic purposes in misleading bottles", quote := "may not use them for packaging" }] }],
     worded := [none] }
 
-noncomputable def c_s44_245 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.245»,
+noncomputable def c_s19_513 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.513»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.245», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "require proprietor to file strengthening bond with same surety", cond := ["bond does not adequately protect revenue", "bond amount is less than $25,000"], refs := [⟨UsLaw.Cfr.T27.«s44.244», "", none⟩], quote := "" },
-        { kind := .duty, who := "appropriate TTB officer", what := "refuse to approve strengthening bond", cond := ["notation construed as release or limiting amount"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.513», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "submit form TTB F 5100.31 for distinctive bottle approval", quote := "submit form TTB F 5100.31" },
+        { kind := .duty, who := "proprietor", what := "certify total capacity on each copy of form", quote := "certify as to the total capacity" },
+        { kind := .duty, who := "proprietor", what := "affix photograph and labels to front of form", quote := "affix a readily legible photograph" },
+        { kind := .duty, who := "proprietor", what := "submit actual bottle or model only when requested", when := "specifically requested", quote := "submit to TTB an actual bottle" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.513», "b", some 1⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "approve distinctive liquor bottle on form TTB F 5100.31", cond := ["bottle meets paragraphs (b)(1) through (b)(5)"], refs := [⟨UsLaw.Cfr.T27.«s19.513», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.513», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.513», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.513», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.513», "b/5", some 6⟩], quote := "will approve a distinctive liquor bottle" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.513», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.513», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.513», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.513», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.513», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.513», "c", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "keep copy of approved form TTB F 5100.31", quote := "keep on file at their premises" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.513», "d", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s19_516 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.516»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.516», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "obtain certificate of label approval or exemption", quote := "obtain a certificate of label approval" },
+        { kind := .duty, who := "proprietor", what := "provide evidence of label approval or exemption upon request", when := "upon request by TTB officer", quote := "provide evidence of label approval, or" }] }],
     worded := [none] }
 
-noncomputable def c_s44_246 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.246»,
+noncomputable def c_s19_517 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.517»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.246», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "file new bond to supersede current bond", when := "surety insolvent; termination approved; payment made; or officer considers necessary", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.517», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.517», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "conform brand name on label to § 5.64", refs := [⟨UsLaw.Cfr.T27.«s5.64», "", none⟩], quote := "conform to the requirements of §" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.517», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "conform class and type on label to part 5", quote := "conform to the requirements of subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.517», "c", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "conform alcohol content on label to § 5.65", refs := [⟨UsLaw.Cfr.T27.«s5.65», "", none⟩], quote := "conform to the requirements of §" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.517», "d", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "conform whisky state of distillation to § 5.66(f)", cond := ["whisky"], refs := [⟨UsLaw.Cfr.T27.«s5.66», "f", some 17⟩], quote := "conform to the requirements of §" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.517», "e", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "show net contents on label", exc := ["permanently marked on bottle"], quote := "label must show the net contents" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.517», "f", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "conform bottler name and address to § 19.518", refs := [⟨UsLaw.Cfr.T27.«s19.518», "", none⟩], quote := "conform to the requirements of §" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.517», "g", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "conform age and percentage statements to § 5.74", cond := ["whisky containing no neutral spirits"], refs := [⟨UsLaw.Cfr.T27.«s5.74», "", none⟩], quote := "conform to the requirements of §" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.517», "h", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "state age and percentages of whiskies and spirits", cond := ["whisky containing neutral spirits"], refs := [⟨UsLaw.Cfr.T27.«s5.74», "", none⟩], quote := "state the age of the whisky" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.517», "i", some 8⟩, rules := [{ kind := .duty, who := "proprietor", what := "state age on brandy label", cond := ["brandy aged less than two years"], quote := "label must state the age" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.517», "j", some 9⟩, rules := [{ kind := .duty, who := "proprietor", what := "indicate neutral spirits or additives per §§ 5.71-5.73", refs := [⟨UsLaw.Cfr.T27.«s5.71», "", none⟩, ⟨UsLaw.Cfr.T27.«s5.72», "", none⟩, ⟨UsLaw.Cfr.T27.«s5.73», "", none⟩], quote := "indicate the presence of neutral spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.517», "k", some 10⟩, rules := [{ kind := .duty, who := "proprietor", what := "state country of origin on imported spirits label", cond := ["imported spirits"], quote := "state the country of origin in" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s19_518 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.518»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.518», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "include specified bottler phrase, name, and place on label", refs := [⟨UsLaw.Cfr.T27.«s19.517», "f", some 5⟩], quote := "label must contain the words “Bottled" },
+        { kind := .permission, who := "proprietor", what := "include addresses of all plants if proprietor of multiple", quote := "include the addresses of all such" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.518», "a", some 0⟩, rules := [{ kind := .permission, who := "proprietor", what := "state “Distilled by” with distiller name and address", cond := ["bottled by or for the distiller"], quote := "state, in lieu of the words" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.518», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "label combined straight whiskies per introductory paragraph", exc := ["alternative distiller labeling applies"], quote := "" },
+        { kind := .permission, who := "proprietor", what := "state “Distilled by” with multiple distillers and percentages", cond := ["bottled by or for distillers"], quote := "contain, in lieu of the wording" },
+        { kind := .permission, who := "proprietor", what := "state “Distilled by” with proprietor name and plant addresses", cond := ["mixture from same proprietor's plants"], quote := "contain, in lieu of the wording" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.518», "c", some 2⟩, rules := [{ kind := .permission, who := "proprietor", what := "state “Blended by”, “Made by”, or other process phrase", cond := ["bottled by or for DSP proprietor"], quote := "state, in lieu of the words" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.518», "d", some 3⟩, rules := [{ kind := .permission, who := "proprietor", what := "state name and address of retailer or other person", cond := ["bottled for non-proprietor retailer or person"], quote := "state the name and address of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.518», "e", some 4⟩, rules := [{ kind := .permission, who := "proprietor", what := "state principal place of business in lieu of place", cond := ["operation location coded and TTB notified"], quote := "state the address of the proprietor's" },
+        { kind := .duty, who := "proprietor", what := "send notice to TTB explaining coding system", when := "prior to using coding system", quote := "send a notice to the appropriate" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s19_519 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.519»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.519», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.519», "a/1", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "show kind of spirits on export label", quote := "kind (class and type) of spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.519», "a/2", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "show percentage of alcohol by volume on export label", quote := "percentage of alcohol by volume (ABV)" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.519», "a/3", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "show net contents on export label", exc := ["markings on bottle indicate such contents"], quote := "net contents, unless the markings on" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.519», "a/4", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "show name of bottler on export label", quote := "name (or trade name) of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.519», "b", some 5⟩, rules := [{ kind := .permission, who := "bottler", what := "place additional non-inconsistent information on export label", refs := [⟨UsLaw.Cfr.T27.«s19.519», "a", some 0⟩], quote := "place additional information on the export" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.519», "c", some 6⟩, rules := [{ kind := .permission, who := "proprietor", what := "show export label info in foreign language", cond := ["English translation kept on file"], quote := "appear in the language of the" },
+        { kind := .permission, who := "proprietor", what := "state net contents and ABV in foreign units", cond := ["equivalent units record maintained"], quote := "state the net contents and percentage" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.519», "d", some 7⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "waive export label information required by section", exc := ["kind of spirits"], quote := "waive the requirement to show any" },
+        { kind := .power, who := "appropriate TTB officer", what := "waive “diluted” designation for below-proof spirits", refs := [⟨UsLaw.Cfr.T27.«s5.63», "a/2", some 2⟩], quote := "waive the designation required by §" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s19_52 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.52», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.52», "a", some 0⟩, rules := [{ kind := .prohibition, who := "prospective plant founder", what := "locate plant in residence, shed, yard, or connected enclosure", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.52», "b", some 1⟩, rules := [{ kind := .prohibition, who := "prospective plant founder", what := "locate plant on vessel or boat", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.52», "c", some 2⟩, rules := [{ kind := .prohibition, who := "prospective plant founder", what := "locate plant where beer or wine is produced", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.52», "d", some 3⟩, rules := [{ kind := .prohibition, who := "prospective plant founder", what := "locate plant where liquors are sold at retail", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.52», "e", some 4⟩, rules := [{ kind := .prohibition, who := "prospective plant founder", what := "locate plant where other business is conducted", exc := ["ref /us/cfr/t27/s19.54"], refs := [⟨UsLaw.Cfr.T27.«s19.54», "", none⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s19_520 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.520»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.520», "", none⟩, rules := [{ kind := .effect, who := "spirits removed for shipment to Puerto Rico", what := "subject to part 5 labeling and standards of fill", quote := "subject to the provisions of part" }] }],
     worded := [none] }
 
-noncomputable def c_s44_247 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.247»,
+noncomputable def c_s19_523 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.523»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.247», "", none⟩, rules := [{ kind := .effect, who := "liability of surety on bond", what := "terminated only as to operations on or after effective date", quote := "" },
-        { kind := .effect, who := "surety", what := "remain bound for unpaid taxes penalties and interest incurred", amt := "<= amount of bond", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s19.523», "", none⟩, rules := [{ kind := .duty, who := "person", what := "securely affix breaking closure to one gallon or less container", when := "prior to withdrawal from bond/custody", amt := "<= 1 gallon", quote := "securely affixed to the container prior" },
+        { kind := .duty, who := "closure", what := "require breaking in order to gain access", quote := "require breaking in order to gain" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s9_243, c_s9_244, c_s9_245, c_s9_246, c_s9_247, c_s9_248, c_s9_249, c_s9_25, c_s9_250, c_s9_251, c_s9_252, c_s9_253, c_s9_254, c_s9_255, c_s9_256, c_s9_257, c_s9_258, c_s9_259, c_s9_26, c_s9_260, c_s9_261, c_s9_262, c_s9_263, c_s9_264, c_s9_27, c_s9_28, c_s9_29, c_s9_3, c_s9_30, c_s9_31, c_s9_32, c_s9_33, c_s9_34, c_s9_35, c_s9_36, c_s9_37, c_s9_38, c_s9_39, c_s9_40, c_s9_41, c_s9_42, c_s9_43, c_s9_44, c_s9_45, c_s9_46, c_s9_47, c_s9_48, c_s9_49, c_s9_50, c_s9_51, c_s9_52, c_s9_53, c_s9_54, c_s9_55, c_s9_56, c_s9_57, c_s9_58, c_s9_59, c_s9_60, c_s9_61, c_s9_62, c_s9_63, c_s9_64, c_s9_65, c_s9_66, c_s9_67, c_s9_68, c_s9_69, c_s9_70, c_s9_71, c_s9_72, c_s9_73, c_s9_74, c_s9_75, c_s9_76, c_s9_77, c_s9_78, c_s9_79, c_s9_80, c_s9_81, c_s9_82, c_s9_83, c_s9_84, c_s9_85, c_s9_86, c_s9_87, c_s9_88, c_s9_89, c_s9_90, c_s9_91, c_s9_92, c_s9_93, c_s9_94, c_s9_95, c_s9_96, c_s9_97, c_s9_98, c_s9_99, c_s44_210, c_s44_212, c_s44_213, c_s44_221, c_s44_222, c_s44_223, c_s44_224, c_s44_225, c_s44_226, c_s44_227, c_s44_228, c_s44_229, c_s44_230, c_s44_231, c_s44_232, c_s44_241, c_s44_242, c_s44_243, c_s44_244, c_s44_245, c_s44_246, c_s44_247]
+noncomputable def c_s19_525 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.525»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.525», "", none⟩, rules := [{ kind := .permission, who := "proprietor", what := "reclose bottles filled on bonded premises", quote := "reclose bottles of distilled spirits filled" },
+        { kind := .permission, who := "proprietor", what := "reclose bottles affixed with closures per § 19.498", refs := [⟨UsLaw.Cfr.T27.«s19.498», "", none⟩], quote := "reclose bottles of distilled spirits to" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_53 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.53», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "maintain continuous premises", exc := ["separated by waterways, roads, or carrier rights-of-way", "approved by TTB under paragraphs (a) and (b)"], quote := "premises of a distilled spirits plant must be continuous" },
+        { kind := .power, who := "appropriate TTB officer", what := "approve registration of separated plant", cond := ["all parts in same general location", "revenue not jeopardized", "no administrative problems"], refs := [⟨UsLaw.Cfr.T27.«s19.53», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.53», "b", some 1⟩], quote := "appropriate TTB officer may approve the registration" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.53», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.53», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s19_54 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.54», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "conduct business on premises", exc := ["authorized by registration or under § 19.55"], refs := [⟨UsLaw.Cfr.T27.«s19.55», "", none⟩], quote := "may not conduct any business or operation" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.54», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "use bonded premises exclusively for distilled spirits operations", quote := "must use the bonded premises of a distilled" },
+        { kind := .duty, who := "proprietor", what := "store packaged spirits in bonded room or building", exc := ["alternate method approved by TTB"], refs := [⟨UsLaw.Cfr.T27.«s19.27», "", none⟩], quote := "must store packaged spirits, cases of spirits" },
+        { kind := .power, who := "TTB", what := "approve alternate method of storage", refs := [⟨UsLaw.Cfr.T27.«s19.27», "", none⟩], quote := "TTB may approve another method of storage" },
+        { kind := .duty, who := "proprietor", what := "apply and receive approval before using alternate storage", refs := [⟨UsLaw.Cfr.T27.«s19.27», "", none⟩], quote := "proprietor must apply for, and receive approval" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.54», "c", some 2⟩, rules := [{ kind := .definition, who := "general premises", what := "portion of plant described in registration other than bonded", quote := "General premises are any portion of the distilled" },
+        { kind := .prohibition, who := "person", what := "use general premises for bonded-required operations", quote := "may not use the general premises of a" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s19_55 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.55», "a", some 0⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "authorize other business on plant premises", cond := ["not prohibited by statute", "revenue not jeopardized", "will not hinder administration", "not contrary to law"], refs := [⟨UsLaw.Usc.T26.«s5601», "a/6", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.55», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.55», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.55», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.55», "a/4", some 4⟩], quote := "appropriate TTB officer may authorize the conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.55», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.55», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.55», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.55», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.55», "b", some 5⟩, rules := [{ kind := .duty, who := "person", what := "apply and receive approval before operating other business", refs := [⟨UsLaw.Cfr.T27.«s19.73», "b", some 24⟩, ⟨UsLaw.Cfr.T27.«s19.120», "b", some 3⟩], quote := "must apply for such authorization in accordance with" },
+        { kind := .effect, who := "approval", what := "specify conduct on bonded or general premises", quote := "approval will specify whether the other business" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s19_56 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.56», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "have 250,000 wine gallon capacity and show need", exc := ["qualified for production, contiguous, or less capacity approved"], amt := "250,000 wine gallons", quote := "proposed warehouse must have a minimum capacity" },
+        { kind := .power, who := "TTB", what := "consider application for warehouse with less capacity", cond := ["need is clearly shown"], quote := "TTB may consider an application to establish" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.56», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit separate written request explaining warehouse need", quote := "applicant must submit a separate written request" },
+        { kind := .power, who := "TTB", what := "approve application for registration", cond := ["location will not jeopardize revenue", "sufficient need shown"], refs := [⟨UsLaw.Cfr.T27.«s19.56», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.56», "b/2", some 3⟩], quote := "TTB may approve the application for registration" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.56», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.56», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.56», "c", some 4⟩, rules := [{ kind := .power, who := "TTB", what := "limit operations conducted at bonded warehouse", quote := "TTB may limit the type of operations" },
+        { kind := .prohibition, who := "proprietor", what := "expand or change limited warehouse operation", exc := ["applied to and approved by TTB officer"], quote := "may not expand or change the operation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s19_571 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.571»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.571», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain records accurately reflecting plant operations", quote := "maintain records that accurately reflect the" },
+        { kind := .duty, who := "proprietor", what := "record activities in production, storage, and processing accounts", quote := "recording activities and transactions related to" },
+        { kind := .duty, who := "proprietor", what := "keep required forms, records, summaries, and source documents", refs := [⟨UsLaw.Cfr.T27.«s19.571», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.571», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.571», "c", some 2⟩], quote := "types of records that a proprietor" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.571», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.571», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.571», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s19_572 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.572»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.572», "", none⟩, rules := [{ kind := .permission, who := "proprietor", what := "keep required records in any format or medium", cond := ["readily retrievable in hardcopy format"], quote := "keep their records in any particular" },
+        { kind := .permission, who := "proprietor", what := "use ordinary course of business documents as records", cond := ["documents meet paragraphs (a) through (c)"], refs := [⟨UsLaw.Cfr.T27.«s19.572», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.572», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.572», "c", some 2⟩], quote := "consist of documents created in the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.572», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.572», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.572», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s19_573 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.573»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.573», "", none⟩, rules := [{ kind := .permission, who := "proprietor", what := "keep records at plant or central recordkeeping location", quote := "keep the records required by this" },
+        { kind := .duty, who := "proprietor", what := "provide letterhead notice to Director NRC of record location", cond := ["records kept off-plant"], quote := "provide a letterhead notice to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_574 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.574»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.574», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "make records available for TTB inspection", when := "during normal business hours", quote := "available for inspection by the appropriate" },
+        { kind := .duty, who := "proprietor", what := "produce off-site records at plant upon request", when := "within two days of request", quote := "produced within two days of the" },
+        { kind := .duty, who := "proprietor", what := "retrieve data accumulated on electronic media", when := "within five business days", quote := "retrievable within five business days" },
+        { kind := .duty, who := "proprietor", what := "make data processing programs available for examination", when := "if requested by TTB officer", quote := "made available for examination if requested" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_575 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.575»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.575», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "retain required records for at least three years", amt := ">= 3 years", quote := "retain any records required by this" },
+        { kind := .power, who := "appropriate TTB officer", what := "require retention of records for up to additional three years", amt := "<= 3 years", quote := "require a proprietor to keep records" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_576 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.576»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.576», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain records ensuring readability and availability", quote := "maintain required records in a manner" },
+        { kind := .duty, who := "proprietor", what := "create accurate and legible reproduction of deteriorated record", when := "condition renders record unsuitable", quote := "create an accurate and legible reproduction" },
+        { kind := .effect, who := "reproduced record", what := "treated as original record under law", quote := "treat the reproduced record as an" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_577 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.577»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.577», "", none⟩, rules := [{ kind := .definition, who := "records", what := "does not include qualifying documents or bonds", quote := "term “records” as used in" },
+        { kind := .duty, who := "proprietor", what := "maintain approved formulas, plant registrations, and similar permanent records", quote := "maintained in a permanent file" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_578 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.578»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.578», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s19_58 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.58»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.58», "", none⟩, rules := [{ kind := .permission, who := "proprietor", what := "move taxpaid or tax-determined spirits or wines across bonded premises", quote := "proprietor may move tax paid or tax determined" },
+        { kind := .prohibition, who := "proprietor", what := "store taxpaid spirits or wines on bonded premises", exc := ["returned under 26 U.S.C. 5215"], refs := [⟨UsLaw.Usc.T26.«s5215», "", none⟩], quote := "tax paid or tax determined spirits or wines may not be stored" },
+        { kind := .duty, who := "proprietor", what := "keep taxpaid spirits or wines separate from untaxpaid", quote := "proprietor must keep tax paid or tax determined" },
+        { kind := .permission, who := "proprietor", what := "keep spirits returned under 26 U.S.C. 5215 on bonded premises", refs := [⟨UsLaw.Usc.T26.«s5215», "", none⟩], quote := "Spirits returned to bonded premises under the provisions" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_580 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.580»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.580», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "make daily record entries not later than next business day", quote := "make entries required by this part" },
+        { kind := .permission, who := "proprietor", what := "make daily entries by third business day", cond := ["supplemental or auxiliary records prepared timely"], quote := "make entries into the daily records" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.580», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "enter tax determination and taxable removal on same day", when := "on day determination/removal occurs", quote := "enter the tax determination and the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s19_581 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.581»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.581», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.581», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "record date of each operation or transaction", refs := [⟨UsLaw.Cfr.T27.«s19.581», "", none⟩], quote := "date of each operation or transaction" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.581», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "record kind and quantity in proof gallons", refs := [⟨UsLaw.Cfr.T27.«s19.581», "", none⟩], quote := "kind and the quantity in proof" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.581», "c", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "record formula number and wine gallons quantity", refs := [⟨UsLaw.Cfr.T27.«s19.581», "", none⟩], quote := "formula number and the quantity in" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.581», "d", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "record distilling materials and received byproducts information", refs := [⟨UsLaw.Cfr.T27.«s19.581», "", none⟩], quote := "kind and the quantity in wine" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.581», "e", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "record kind, wine gallons, and alcohol percent", refs := [⟨UsLaw.Cfr.T27.«s19.581», "", none⟩], quote := "kind, the quantity in wine gallons" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.581», "f", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "record kind, formula number, and proof gallons", refs := [⟨UsLaw.Cfr.T27.«s19.581», "", none⟩], quote := "kind, formula number (if any), and" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.581», "g", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "record container and case identification details", refs := [⟨UsLaw.Cfr.T27.«s19.581», "", none⟩], quote := "type, serial number, and the number" },
+        { kind := .permission, who := "proprietor", what := "withdraw spirits without recording case serial numbers", exc := ["TTB officer requires such recording"], quote := "withdraw spirits in cases without recording" },
+        { kind := .duty, who := "proprietor", what := "record package identification numbers on deposit records", refs := [⟨UsLaw.Cfr.T27.«s19.581», "", none⟩], quote := "record package identification numbers, number of" },
+        { kind := .effect, who := "proprietor", what := "need show only lot identification for package transactions", exc := ["package identification numbers specifically required"], quote := "need show only the lot identification" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.581», "h", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "record kind and quantity of production materials", refs := [⟨UsLaw.Cfr.T27.«s19.581», "", none⟩], quote := "kind and the quantity, with liquids" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.581», "i", some 8⟩, rules := [{ kind := .duty, who := "proprietor", what := "record consignee or consignor name, address, and numbers", refs := [⟨UsLaw.Cfr.T27.«s19.581», "", none⟩], quote := "name and address of the consignee" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.581», "j", some 9⟩, rules := [{ kind := .duty, who := "proprietor", what := "record serial number of tank used", refs := [⟨UsLaw.Cfr.T27.«s19.581», "", none⟩], quote := "serial number of any tank used" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.581», "k", some 10⟩, rules := [{ kind := .duty, who := "proprietor", what := "record duty rate on imported spirits", refs := [⟨UsLaw.Cfr.T27.«s19.581», "", none⟩], quote := "rate of duty paid on imported" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.581», "l", some 11⟩, rules := [{ kind := .duty, who := "proprietor", what := "identify imported, Puerto Rican, or Virgin Islands spirits", refs := [⟨UsLaw.Cfr.T27.«s19.581», "", none⟩], quote := "Identification of imported spirits, spirits from" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.581», "m", some 12⟩, rules := [{ kind := .duty, who := "proprietor", what := "identify spirits exclusively for fuel use", refs := [⟨UsLaw.Cfr.T27.«s19.581», "", none⟩], quote := "used exclusively for fuel use" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s19_582 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.582»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.582», "", none⟩, rules := [{ kind := .procedure, who := "proprietor", what := "multiply liters by 0.264172 for wine gallons", when := "liters converted to wine gallons", quote := "multiply the quantity in liters by" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.582», "a", some 0⟩, rules := [{ kind := .procedure, who := "proprietor", what := "round quantity in US units to sixth decimal", cond := ["converted before multiplying by case count"], quote := "rounded to the sixth decimal" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.582», "b", some 1⟩, rules := [{ kind := .procedure, who := "proprietor", what := "round quantity in US units to nearest hundredth", cond := ["converted after multiplying by case count"], quote := "rounded to the nearest hundredth" },
+        { kind := .duty, who := "proprietor", what := "determine proof gallons of spirits in cases", refs := [⟨UsLaw.Cfr.T27.«s30.52», "", none⟩], quote := "determine the proof gallons of spirits" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s19_584 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.584»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.584», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain daily records of distilled spirits production materials", quote := "maintain daily records of materials produced" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.584», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "record receipt and use of nonalcoholic production materials", refs := [⟨UsLaw.Cfr.T27.«s19.584», "", none⟩], quote := "Receipt and use of fermenting material" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.584», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "record receipt and use for redistillation", refs := [⟨UsLaw.Cfr.T27.«s19.584», "", none⟩], quote := "articles, and spirits residues for redistillation" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.584», "c", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "record distilling materials produced, received, and used", refs := [⟨UsLaw.Cfr.T27.«s19.584», "", none⟩], quote := "Distilling materials produced, received for production" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.584», "d", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "record receipt of beer from brewery premises", refs := [⟨UsLaw.Usc.T26.«s5222», "b", some 7⟩, ⟨UsLaw.Cfr.T27.«s19.584», "", none⟩], quote := "Receipt of beer from brewery premises" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.584», "e", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "record distilling material destroyed or removed before distillation", refs := [⟨UsLaw.Cfr.T27.«s19.584», "", none⟩], quote := "Distilling material destroyed in, or removed" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.584», "f", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "record fusel oils or chemicals removed, disposition, and tests", refs := [⟨UsLaw.Cfr.T27.«s19.584», "", none⟩], quote := "quantity of fusel oils or other" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.584», "g", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "record kind and quantity of distillates removed", refs := [⟨UsLaw.Cfr.T27.«s19.307», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.584», "", none⟩], quote := "kind and quantity of distillates removed" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s19_585 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.585»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "a/1", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain daily records of distilled spirits produced", quote := "maintain daily production account records of" },
+        { kind := .duty, who := "proprietor", what := "record details of packages filled for immediate withdrawal", cond := ["filled for immediate withdrawal from bond"], quote := "record the details of the individual" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "a/2", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "record spirits lost or destroyed prior to gauge", quote := "maintain daily records of spirits lost" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "a/3", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain production records to trace spirits to mash", quote := "ensure the tracing of spirits through" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "b", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain daily records of spirits withdrawn from production", quote := "maintain daily records of the distilled" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "b/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "b/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "b/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "b/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "b/8", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "b/9", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "b/10", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "b/11", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.585», "b/12", some 16⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s19_586 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.586»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.586», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.586», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "record materials received and used in byproduct production", refs := [⟨UsLaw.Cfr.T27.«s19.586», "", none⟩], quote := "kind and quantity of materials received" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.586», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "record byproduct spirits produced and disposed of", refs := [⟨UsLaw.Cfr.T27.«s19.586», "", none⟩], quote := "kind and quantity of spirits produced" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.586», "c", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "record kind and quantity of other substances produced", refs := [⟨UsLaw.Cfr.T27.«s19.586», "", none⟩], quote := "kind and quantity of other substances" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s19_59 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.59»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.59», "a", some 0⟩, rules := [{ kind := .permission, who := "proprietor", what := "move untaxpaid spirits or wines within plant or over thoroughfares", refs := [⟨UsLaw.Cfr.T27.«s19.59», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.59», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.59», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.59», "b", some 4⟩], quote := "proprietor may move untaxpaid spirits or wines" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.59», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.59», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.59», "a/3", some 3⟩, rules := [{ kind := .duty, who := "owner or lessee of private roadway", what := "agree in writing to allow TTB officer access", when := "untaxpaid spirits moved over private roadway", quote := "owner or lessee of the private roadway must agree" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.59», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.59», "b/1", some 5⟩, rules := [{ kind := .prohibition, who := "proprietor", what := "store untaxpaid spirits on non-bonded premises", quote := "May not store or allow the untaxpaid spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.59», "b/2", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "keep untaxpaid spirits separate from taxpaid spirits", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.59», "b/3", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "submit description of route and roadway agreements", quote := "Must submit to the appropriate TTB officer" },
+        { kind := .duty, who := "appropriate TTB officer", what := "approve proposed means, route, and agreements", quote := "appropriate TTB officer must approve the proposed" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.59», "b/4", some 8⟩, rules := [{ kind := .duty, who := "proprietor", what := "provide consent of surety extending bond coverage", refs := [⟨UsLaw.Cfr.T27.«s19.59», "a", some 0⟩], quote := "Must provide a consent of surety on the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s19_590 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.590»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "record kind and quantity of spirits and wines received", quote := "maintain daily records of the kind" },
+        { kind := .duty, who := "proprietor", what := "use copies of gauge, transfer, and tank records", quote := "use copies of gauge records, transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "b", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "record storage account activities and operations", quote := "maintain daily records of the activities" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "b/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "b/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "b/6", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c", some 12⟩, rules := [{ kind := .duty, who := "proprietor", what := "record spirits or wines withdrawn from storage", quote := "maintain daily records of the kind and quantity of distilled spirits or wines withdrawn" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c/3", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c/5", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c/6", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c/7", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c/8", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c/9", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c/10", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c/11", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c/12", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c/13", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c/14", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.590», "c/15", some 27⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s19_591 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.591»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.591», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "keep current summary records for spirits or wine packages", quote := "keep current summary records for each" },
+        { kind := .duty, who := "proprietor", what := "keep separate records by origin and wine", quote := "keep separate records for domestic spirits" },
+        { kind := .permission, who := "proprietor", what := "keep package records according to filling season or year", quote := "keep package records for spirits according" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.591», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "arrange package summary records by specified origin classifications", refs := [⟨UsLaw.Usc.T26.«s5041», "", none⟩], quote := "prepare and arrange separately package summary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.591», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.591», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.591», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.591», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.591», "c", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "include specified details in package summary records", quote := "Package summary records must show the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.591», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.591», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.591», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.591», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.591», "c/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.591», "d", some 12⟩, rules := [{ kind := .duty, who := "proprietor", what := "consolidate package summary records", when := "end of month or when required", quote := "consolidate package summary records at the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s19_592 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.592»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "keep record for each tank of wine or sub-190° spirits", quote := "keep a record for each tank" },
+        { kind := .duty, who := "proprietor", what := "prepare new record when depositing into empty tank", quote := "prepare a new record each time" },
+        { kind := .duty, who := "proprietor", what := "make entries each day transactions occur", quote := "make entries each day that transactions" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "show tank identification on tank record", refs := [⟨UsLaw.Cfr.T27.«s19.592», "", none⟩], quote := "identification of the tank" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "show tank record serial number beginning with 1", refs := [⟨UsLaw.Cfr.T27.«s19.592», "", none⟩], quote := "tank record serial number, beginning with" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "c", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "show date of each transaction on tank record", refs := [⟨UsLaw.Cfr.T27.«s19.592», "", none⟩], quote := "date of each transaction" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "d", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "show kind of spirits and applicable details", refs := [⟨UsLaw.Cfr.T27.«s19.592», "", none⟩], quote := "kind of spirits and, as applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "d/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "d/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "d/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "e", some 9⟩, rules := [{ kind := .duty, who := "proprietor", what := "show wine kind and section 5041 tax rate", refs := [⟨UsLaw.Usc.T26.«s5041», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.592», "", none⟩], quote := "kind and the tax rate imposed" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "f", some 10⟩, rules := [{ kind := .duty, who := "proprietor", what := "show wine gallons or proof gallons deposited", refs := [⟨UsLaw.Cfr.T27.«s19.592», "", none⟩], quote := "deposited into the tank" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "g", some 11⟩, rules := [{ kind := .duty, who := "proprietor", what := "show wine gallons or proof gallons withdrawn", refs := [⟨UsLaw.Cfr.T27.«s19.592», "", none⟩], quote := "withdrawn from the tank" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "h", some 12⟩, rules := [{ kind := .duty, who := "proprietor", what := "show related transaction form or record and serial number", refs := [⟨UsLaw.Cfr.T27.«s19.592», "", none⟩], quote := "related transaction form or record and" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "i", some 13⟩, rules := [{ kind := .duty, who := "proprietor", what := "record remaining gallons at end of each month", refs := [⟨UsLaw.Cfr.T27.«s19.592», "", none⟩], quote := "recorded at the end of each" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.592», "j", some 14⟩, rules := [{ kind := .duty, who := "proprietor", what := "show gain or loss disclosed by inventory or emptying", refs := [⟨UsLaw.Cfr.T27.«s19.592», "", none⟩], quote := "gain or loss disclosed by inventory" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s19_593 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.593»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.593», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "keep tank summary record for spirits 190° or more", quote := "keep a tank summary record for" },
+        { kind := .duty, who := "proprietor", what := "prepare separate record for each kind of spirits", quote := "prepare a separate tank summary record" },
+        { kind := .duty, who := "proprietor", what := "make daily entry summarizing deposit records", quote := "make an entry for each day" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.593», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "arrange tank summary records by producer or warehouseman", quote := "prepare and arrange the tank summary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.593», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.593», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.593», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.593», "c", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "show specified transaction and proof gallon details", quote := "Tank summary records must show the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.593», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.593», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.593», "c/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.593», "c/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.593», "c/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.593», "c/6", some 11⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s19_596 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.596»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.596», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.596», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "record manufacture of distilled spirits products", refs := [⟨UsLaw.Cfr.T27.«s19.596», "", none⟩], quote := "manufacture of distilled spirits products" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.596», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "record finished products in processing account", refs := [⟨UsLaw.Cfr.T27.«s19.596», "", none⟩], quote := "Finished products" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.596», "c", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "record denaturation of spirits in processing account", refs := [⟨UsLaw.Cfr.T27.«s19.596», "", none⟩], quote := "denaturation of spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.596», "d", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "record manufacture of articles in processing account", refs := [⟨UsLaw.Cfr.T27.«s19.596», "", none⟩], quote := "manufacture of articles" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s19_597 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.597»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain daily records of processing account receipts", quote := "maintain daily records of the spirits" },
+        { kind := .duty, who := "proprietor", what := "summarize total receipts by source categories", quote := "Total receipts must be summarized showing" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "b", some 8⟩, rules := [{ kind := .duty, who := "proprietor", what := "show producer, processor, warehouseman, or importer details", refs := [⟨UsLaw.Cfr.T27.«s19.597», "a", some 0⟩], quote := "records described in paragraph (a) of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "c", some 9⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain daily records of processing ingredient usage", refs := [⟨UsLaw.Cfr.T27.«s19.598», "", none⟩], quote := "ingredients used in the manufacture of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "d", some 10⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain daily records of batch bottling or packaging", refs := [⟨UsLaw.Cfr.T27.«s19.599», "", none⟩], quote := "bottling or packaging of each batch" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "e", some 11⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain daily records of other dispositions", quote := "maintain daily records of all other" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "e/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "e/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "e/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "e/4", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "e/5", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.597», "e/6", some 17⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s19_598 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.598»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain dump/batch records containing applicable processing information", refs := [⟨UsLaw.Cfr.T27.«s19.247», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.598», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.598», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.598», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.598», "d", some 7⟩, ⟨UsLaw.Cfr.T27.«s19.598», "e", some 8⟩, ⟨UsLaw.Cfr.T27.«s19.598», "f", some 9⟩, ⟨UsLaw.Cfr.T27.«s19.598», "g", some 10⟩, ⟨UsLaw.Cfr.T27.«s19.598», "h", some 11⟩, ⟨UsLaw.Cfr.T27.«s19.598», "i", some 12⟩, ⟨UsLaw.Cfr.T27.«s19.598», "j", some 13⟩, ⟨UsLaw.Cfr.T27.«s19.598», "k", some 14⟩, ⟨UsLaw.Cfr.T27.«s19.598», "l", some 15⟩, ⟨UsLaw.Cfr.T27.«s19.598», "m", some 16⟩, ⟨UsLaw.Cfr.T27.«s19.598», "n", some 17⟩, ⟨UsLaw.Cfr.T27.«s19.598», "o", some 18⟩, ⟨UsLaw.Cfr.T27.«s19.598», "p", some 19⟩, ⟨UsLaw.Cfr.T27.«s19.598», "q", some 20⟩, ⟨UsLaw.Cfr.T27.«s19.598», "r", some 21⟩], quote := "maintain “dump/batch” records setting forth" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "e", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "f", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "g", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "h", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "j", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "k", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "l", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "m", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "n", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "o", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "p", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "q", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.598», "r", some 21⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s19_599 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.599»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.599», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "prepare bottling and packaging record containing specified information", refs := [⟨UsLaw.Cfr.T27.«s19.599», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.599», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.599», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.599», "d", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.599», "e", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.599», "f", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.599», "g", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.599», "h", some 7⟩, ⟨UsLaw.Cfr.T27.«s19.599», "i", some 8⟩, ⟨UsLaw.Cfr.T27.«s19.599», "j", some 9⟩, ⟨UsLaw.Cfr.T27.«s19.599», "k", some 10⟩, ⟨UsLaw.Cfr.T27.«s19.599», "l", some 11⟩, ⟨UsLaw.Cfr.T27.«s19.599», "m", some 12⟩], quote := "prepare a “bottling and packaging” record" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.599», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.599», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.599», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.599», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.599», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.599», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.599», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.599», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.599», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.599», "j", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.599», "k", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.599», "l", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.599», "m", some 12⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s19_60 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.60», "", none⟩, rules := [{ kind := .permission, who := "proprietor", what := "move customs custody spirits across plant premises", cond := ["conditions in paragraphs (a) through (d) met"], refs := [⟨UsLaw.Cfr.T27.«s19.60», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.60», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.60», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.60», "d", some 3⟩], quote := "proprietor may move distilled spirits that are" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.60», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "submit route description and receive approval from TTB", quote := "Submits to the appropriate TTB officer a description" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.60», "b", some 1⟩, rules := [{ kind := .prohibition, who := "proprietor", what := "store customs custody spirits on plant premises", quote := "Does not store or allow the spirits to remain" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.60», "c", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "move customs custody spirits expeditiously and keep separate", quote := "Moves the spirits expeditiously, and keeps the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.60», "d", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "provide consent of surety covering conveyance", quote := "Provides a consent of surety on the operations" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s19_600 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.600»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.600», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "record results of alcohol content and fill tests", refs := [⟨UsLaw.Cfr.T27.«s19.356», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.600», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.600», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.600», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.600», "d", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.600», "e", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.600», "f", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.600», "g", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.600», "h", some 7⟩, ⟨UsLaw.Cfr.T27.«s19.600», "i", some 8⟩, ⟨UsLaw.Cfr.T27.«s19.600», "j", some 9⟩], quote := "maintain a record of the results" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.600», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.600», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.600», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.600», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.600», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.600», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.600», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.600», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.600», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.600», "j", some 9⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s19_601 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain daily transaction and summary finished product records", quote := "maintain daily transaction records and a" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "b", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain daily records of finished product dispositions", quote := "maintain daily records of the disposition" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "b/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "b/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "b/6", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "b/7", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "b/8", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "b/9", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "b/10", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.601», "b/11", some 15⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s19_602 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.602»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.602», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "record kind and quantity of spirits redistilled", cond := ["proprietor redistills spirits in processing account"], quote := "prepare a record of the redistillation" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_603 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.603»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.603», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain records of liquor bottles", quote := "maintain records of the receipt, use" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_604 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.604»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.604», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "prepare bottling and packaging record for rebottling", cond := ["proprietor dumps spirits for rebottling"], refs := [⟨UsLaw.Cfr.T27.«s19.599», "", none⟩], quote := "prepare in accordance with § 19.599" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.604», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "record relabeling or reclosing operations", cond := ["proprietor relabels or recloses bottled products"], refs := [⟨UsLaw.Cfr.T27.«s19.363», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.604», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.604», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.604», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.604», "b/4", some 5⟩], quote := "maintain records of the operation that" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.604», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.604», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.604», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.604», "b/4", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s19_606 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.606»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.606», "a", some 0⟩, rules := [{ kind := .duty, who := "processor", what := "maintain daily denaturation records", refs := [⟨UsLaw.Cfr.T27.«s19.392», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.606», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.606», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.606», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.606», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.606», "a/5", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.606», "a/6", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.606», "a/7", some 7⟩, ⟨UsLaw.Cfr.T27.«s19.606», "a/8", some 8⟩, ⟨UsLaw.Cfr.T27.«s19.606», "a/9", some 9⟩], quote := "maintain daily records of denaturation showing" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.606», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.606», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.606», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.606», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.606», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.606», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.606», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.606», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.606», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.606», "b", some 10⟩, rules := [{ kind := .duty, who := "proprietor", what := "prepare record of denaturation each time spirits denatured", quote := "prepare a record that shows the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s19_607 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.607»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.607», "", none⟩, rules := [{ kind := .duty, who := "processor", what := "maintain daily article manufacturing and disposition records", quote := "maintain daily manufacturing and disposition records" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_611 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.611»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.611», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "gauge and determine tax on spirits", when := "spirits withdrawn from bond", refs := [⟨UsLaw.Cfr.T27.«s19.611», "b", some 1⟩], quote := "a proprietor must gauge and determine" },
+        { kind := .duty, who := "proprietor", what := "prepare record of tax determination", when := "spirits withdrawn from bond", refs := [⟨UsLaw.Cfr.T27.«s19.611», "b", some 1⟩], quote := "proprietor must also prepare a record" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.611», "b", some 1⟩, rules := [{ kind := .effect, who := "serially numbered signed or initialed invoice or shipping document", what := "constitutes record of tax determination", quote := "will constitute the record of tax" },
+        { kind := .duty, who := "proprietor", what := "include information sufficient for TTB officers to determine totals", refs := [⟨UsLaw.Cfr.T27.«s19.611», "b", some 1⟩], quote := "each invoice or shipping document must contain" },
+        { kind := .effect, who := "total proof gallons from each invoice or shipping document", what := "constitutes single withdrawal", quote := "total proof gallons calculated from each invoice" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s19_612 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.612»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.612», "", none⟩, rules := [{ kind := .duty, who := "proprietor withdrawing spirits on tax determination before payment", what := "maintain daily summary record of tax determinations", refs := [⟨UsLaw.Cfr.T27.«s19.612», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.612», "b", some 1⟩], quote := "Each proprietor that withdraws distilled spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.612», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "show serial numbers, total proof gallons at each rate, total tax", when := "tax determinations occur; using option a", refs := [⟨UsLaw.Cfr.T27.«s19.612», "", none⟩], quote := "serial numbers of the records of tax" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.612», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "show serial numbers, total tax per record, and total tax", when := "tax determinations occur; using option b", refs := [⟨UsLaw.Cfr.T27.«s19.612», "", none⟩], quote := "serial numbers of the records of tax" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s19_613 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.613»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.613», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "prepare daily summary record showing batch information", refs := [⟨UsLaw.Cfr.T27.«s19.613», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.613», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.613», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.249», "", none⟩], quote := "proprietor must prepare a daily summary record" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.613», "a/1", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "show serial number of batch record of each batch", refs := [⟨UsLaw.Cfr.T27.«s19.613», "a", some 0⟩], quote := "serial number of the batch record" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.613», "a/2", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "show proof gallons derived from spirits, wine, and flavors", refs := [⟨UsLaw.Cfr.T27.«s19.613», "a", some 0⟩], quote := "proof gallons in each such batch" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.613», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.613», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "tax liability portion", what := "distilled spirits proof gallons times 26 USC 5001 rate", refs := [⟨UsLaw.Usc.T26.«s5001», "", none⟩], quote := "Proof gallons of all distilled spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.613», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "tax liability portion", what := "eligible wine gallons times 26 USC 5041(b) rate", refs := [⟨UsLaw.Usc.T26.«s5041», "b/1", some 2⟩, ⟨UsLaw.Usc.T26.«s5041», "b/2", some 3⟩, ⟨UsLaw.Usc.T26.«s5041», "b/3", some 4⟩], quote := "Wine gallons of each eligible wine" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.613», "a/3/iii", some 6⟩, rules := [{ kind := .effect, who := "tax liability portion", what := "flavor spirits over 2.5 percent times 5001 rate", refs := [⟨UsLaw.Usc.T26.«s5001», "", none⟩], quote := "Proof gallons of all distilled spirits derived" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.613», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.613», "b/1", some 8⟩, rules := [{ kind := .duty, who := "proprietor", what := "determine total proof gallons and tax for each summary record", when := "at end of each manufacturing month", refs := [⟨UsLaw.Cfr.T27.«s19.613», "a", some 0⟩], quote := "Determine the total proof gallons and total" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.613», "b/2", some 9⟩, rules := [{ kind := .duty, who := "proprietor", what := "add sums under (b)(1) to sums of preceding 5 months", when := "at end of each manufacturing month", refs := [⟨UsLaw.Cfr.T27.«s19.613», "b/1", some 8⟩], quote := "Add the sums derived under paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.613», "b/3", some 10⟩, rules := [{ kind := .duty, who := "proprietor", what := "divide total tax liabilities by total proof gallons", when := "at end of each manufacturing month", refs := [⟨UsLaw.Cfr.T27.«s19.613», "b/2", some 9⟩], quote := "Divide the total tax liabilities by the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s19_614 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.614»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.614», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "establish inventory reserve account", refs := [⟨UsLaw.Cfr.T27.«s19.250», "", none⟩], quote := "proprietor must establish an inventory reserve account" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.614», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "enter deposit record into inventory reserve account", refs := [⟨UsLaw.Cfr.T27.«s19.614», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.614», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.614», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.614», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.614», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.599», "", none⟩], quote := "enter into the inventory reserve account" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.614», "b/1", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "show name of product on deposit record", refs := [⟨UsLaw.Cfr.T27.«s19.614», "b", some 1⟩], quote := "name of the product" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.614», "b/2", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "show bottling and packaging record serial number", refs := [⟨UsLaw.Cfr.T27.«s19.614», "b", some 1⟩], quote := "bottling and packaging record serial number" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.614», "b/3", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "show date bottling or packaging was completed", refs := [⟨UsLaw.Cfr.T27.«s19.614», "b", some 1⟩], quote := "date the bottling or packaging was completed" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.614», "b/4", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "show total proof gallons bottled and packaged", refs := [⟨UsLaw.Cfr.T27.«s19.614», "b", some 1⟩], quote := "total proof gallons bottled and packaged" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.614», "b/5", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "show effective tax rate computed under § 19.246", refs := [⟨UsLaw.Cfr.T27.«s19.614», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.246», "", none⟩], quote := "effective tax rate of the product computed" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.614», "c", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "deplete inventory reserve account in order entered", quote := "must be depleted in the same order" },
+        { kind := .duty, who := "proprietor", what := "record depletion by entering required info on deposit record", refs := [⟨UsLaw.Cfr.T27.«s19.614», "c/1", some 8⟩, ⟨UsLaw.Cfr.T27.«s19.614», "c/2", some 9⟩, ⟨UsLaw.Cfr.T27.«s19.614», "c/3", some 10⟩, ⟨UsLaw.Cfr.T27.«s19.614», "c/4", some 11⟩], quote := "proprietor must record a depletion for each" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.614», "c/1", some 8⟩, rules := [{ kind := .duty, who := "proprietor", what := "enter transaction date", refs := [⟨UsLaw.Cfr.T27.«s19.614», "c", some 7⟩], quote := "transaction date" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.614», "c/2", some 9⟩, rules := [{ kind := .duty, who := "proprietor", what := "enter transaction record serial number", refs := [⟨UsLaw.Cfr.T27.«s19.614», "c", some 7⟩], quote := "transaction record serial number" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.614», "c/3", some 10⟩, rules := [{ kind := .duty, who := "proprietor", what := "enter proof gallons disposed of", refs := [⟨UsLaw.Cfr.T27.«s19.614», "c", some 7⟩], quote := "proof gallons disposed of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.614», "c/4", some 11⟩, rules := [{ kind := .duty, who := "proprietor", what := "enter proof gallons remaining, closing record if depleted", refs := [⟨UsLaw.Cfr.T27.«s19.614», "c", some 7⟩], quote := "proof gallons remaining. If any depletion" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s19_615 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.615»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.615», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "prepare record of standard effective tax rate computation", refs := [⟨UsLaw.Cfr.T27.«s19.615», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.615», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.615», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.615», "d", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.615», "e", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.248», "", none⟩], quote := "proprietor must prepare a record of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.615», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "show name of product", refs := [⟨UsLaw.Cfr.T27.«s19.615», "", none⟩], quote := "name of the product" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.615», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "show least quantity of each eligible flavor, or 0.025", amt := "0.025 proof gallon", refs := [⟨UsLaw.Cfr.T27.«s19.615», "", none⟩], quote := "least quantity of each eligible flavor that" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.615», "c", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "show least quantity of each eligible wine", refs := [⟨UsLaw.Cfr.T27.«s19.615», "", none⟩], quote := "least quantity of each eligible wine that" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.615», "d", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "show greatest effective tax rate calculated under § 19.246", refs := [⟨UsLaw.Cfr.T27.«s19.615», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.615», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.615», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.246», "", none⟩], quote := "greatest effective tax rate applicable to the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.615», "e", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "show date use of standard effective tax rate commenced", refs := [⟨UsLaw.Cfr.T27.«s19.615», "", none⟩], quote := "date on which the use of the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s19_616 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.616»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.616», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain records of samples taken under §§ 19.434-19.435", refs := [⟨UsLaw.Cfr.T27.«s19.616», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.616», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.616», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.616», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.616», "a/5", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.616», "a/6", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.616», "a/7", some 7⟩, ⟨UsLaw.Cfr.T27.«s19.434», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.435», "", none⟩], quote := "A proprietor must maintain records of all" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.616», "a/1", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "show date samples were taken", refs := [⟨UsLaw.Cfr.T27.«s19.616», "a", some 0⟩], quote := "date that the samples were taken" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.616», "a/2", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "show account from which taken", refs := [⟨UsLaw.Cfr.T27.«s19.616», "a", some 0⟩], quote := "account from which taken" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.616», "a/3", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "show purpose for which taken", refs := [⟨UsLaw.Cfr.T27.«s19.616», "a", some 0⟩], quote := "purpose for which taken" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.616», "a/4", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "show size and number of samples taken", refs := [⟨UsLaw.Cfr.T27.«s19.616», "a", some 0⟩], quote := "size and number of samples taken" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.616», "a/5", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "show kind of spirits", refs := [⟨UsLaw.Cfr.T27.«s19.616», "a", some 0⟩], quote := "kind of spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.616», "a/6", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "show disposition of each sample", refs := [⟨UsLaw.Cfr.T27.«s19.616», "a", some 0⟩], quote := "disposition of each sample" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.616», "a/7", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "show name and address of recipient if analyzed elsewhere", refs := [⟨UsLaw.Cfr.T27.«s19.616», "a", some 0⟩], quote := "name and address of the recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.616», "b", some 8⟩, rules := [{ kind := .permission, who := "proprietor", what := "maintain established schedule as required record", cond := ["contains info under paragraphs (a)(2) through (a)(7)"], refs := [⟨UsLaw.Cfr.T27.«s19.616», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.616», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.616», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.616», "a/5", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.616», "a/6", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.616», "a/7", some 7⟩], quote := "proprietor may maintain the schedule as the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s19_617 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.617»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.617», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "prepare destruction record setting forth required information", when := "voluntarily destroys spirits, denatured spirits, articles, wines", refs := [⟨UsLaw.Cfr.T27.«s19.617», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.617», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.617», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.617», "d", some 3⟩], quote := "proprietor must prepare a record of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.617», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "set forth identification of spirits, articles, or wines", refs := [⟨UsLaw.Cfr.T27.«s19.617», "", none⟩], quote := "identification of the spirits, denatured spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.617», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "set forth date, time, place and manner of destruction", refs := [⟨UsLaw.Cfr.T27.«s19.617», "", none⟩], quote := "date, time, place and manner of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.617», "c", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "set forth statement regarding previous withdrawal and return", refs := [⟨UsLaw.Cfr.T27.«s19.617», "", none⟩], quote := "statement that the spirits had, or had" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.617», "d", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "set forth name and title of representative supervising destruction", refs := [⟨UsLaw.Cfr.T27.«s19.617», "", none⟩], quote := "name and title of any representative" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s19_618 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.618»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "prepare gauge record showing required information", when := "gauge record required by this part", refs := [⟨UsLaw.Cfr.T27.«s19.618», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.618», "b", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.618», "c", some 9⟩, ⟨UsLaw.Cfr.T27.«s19.618», "d", some 10⟩, ⟨UsLaw.Cfr.T27.«s19.618», "e", some 11⟩, ⟨UsLaw.Cfr.T27.«s19.618», "f", some 12⟩, ⟨UsLaw.Cfr.T27.«s19.618», "g", some 13⟩, ⟨UsLaw.Cfr.T27.«s19.618», "h", some 14⟩, ⟨UsLaw.Cfr.T27.«s19.618», "i", some 15⟩, ⟨UsLaw.Cfr.T27.«s19.618», "j", some 16⟩], quote := "proprietor must prepare the gauge record in" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "a/1", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "number gauge record starting with 1 each year", refs := [⟨UsLaw.Cfr.T27.«s19.618», "a", some 0⟩], quote := "Commence with “1” at the start" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "a/2", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "assign unique identifying number that is not repeated", refs := [⟨UsLaw.Cfr.T27.«s19.618», "a", some 0⟩], quote := "unique identifying number that is not repeated" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "b", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "show applicable circumstances requiring the gauge", refs := [⟨UsLaw.Cfr.T27.«s19.618», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.618», "b/1", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.618», "b/2", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.618», "b/3", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.618», "b/4", some 7⟩, ⟨UsLaw.Cfr.T27.«s19.618», "b/5", some 8⟩], quote := "applicable circumstances requiring the gauge" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "b/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "c", some 9⟩, rules := [{ kind := .duty, who := "proprietor", what := "show date of the gauge", refs := [⟨UsLaw.Cfr.T27.«s19.618», "", none⟩], quote := "date of the gauge" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "d", some 10⟩, rules := [{ kind := .duty, who := "proprietor", what := "show any related form or record", refs := [⟨UsLaw.Cfr.T27.«s19.618», "", none⟩], quote := "Any related form or record" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "e", some 11⟩, rules := [{ kind := .duty, who := "proprietor", what := "show kind of spirits or denatured spirits formula number", refs := [⟨UsLaw.Cfr.T27.«s19.618», "", none⟩], quote := "kind of spirits or formula number for" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "f", some 12⟩, rules := [{ kind := .duty, who := "proprietor", what := "show proof of distillation", exc := ["denatured spirits, spirits for redistillation, or >=190 proof"], refs := [⟨UsLaw.Cfr.T27.«s19.618», "", none⟩], quote := "proof of distillation" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "g", some 13⟩, rules := [{ kind := .duty, who := "proprietor", what := "show type and number of containers", when := "containers are to be filled", refs := [⟨UsLaw.Cfr.T27.«s19.618», "", none⟩], quote := "When containers are to be filled" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "h", some 14⟩, rules := [{ kind := .duty, who := "proprietor", what := "show age of the spirits", refs := [⟨UsLaw.Cfr.T27.«s19.618», "", none⟩], quote := "age of the spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "i", some 15⟩, rules := [{ kind := .duty, who := "proprietor", what := "show name and plant number of producer or warehouseman", refs := [⟨UsLaw.Cfr.T27.«s19.618», "", none⟩], quote := "name and distilled spirits plant number" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "j", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "j/1", some 17⟩, rules := [{ kind := .duty, who := "proprietor", what := "show package identification, tank number, gauge details, proof, gallons", refs := [⟨UsLaw.Cfr.T27.«s19.618», "j", some 16⟩], quote := "Package identification, tank number, volumetric or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "j/2", some 18⟩, rules := [{ kind := .duty, who := "proprietor", what := "show cooperage identification", refs := [⟨UsLaw.Cfr.T27.«s19.618», "j", some 16⟩], quote := "Cooperage identification (“C” for charred" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "j/3", some 19⟩, rules := [{ kind := .duty, who := "proprietor", what := "show entry proof for whiskey", refs := [⟨UsLaw.Cfr.T27.«s19.618», "j", some 16⟩], quote := "Entry proof for whiskey" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "j/4", some 20⟩, rules := [{ kind := .duty, who := "proprietor", what := "show proof gallons per filled package", refs := [⟨UsLaw.Cfr.T27.«s19.618», "j", some 16⟩], quote := "Proof gallons per filled package" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.618», "j/5", some 21⟩, rules := [{ kind := .duty, who := "proprietor", what := "show total proof gallons or wine gallons", refs := [⟨UsLaw.Cfr.T27.«s19.618», "j", some 16⟩], quote := "Total proof gallons of spirits or wine" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s19_619 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.619»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "prepare package gauge record showing required details", when := "required to gauge packages of spirits", refs := [⟨UsLaw.Cfr.T27.«s19.619», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.619», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.619», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.619», "d", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.619», "e", some 4⟩], quote := "proprietor must prepare a package gauge record" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "show date record is prepared", refs := [⟨UsLaw.Cfr.T27.«s19.619», "", none⟩], quote := "date the record is prepared" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "show identity and serial number of transaction form or record", refs := [⟨UsLaw.Cfr.T27.«s19.619», "", none⟩], quote := "identity of the related transaction form" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "c", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "show name and distilled spirits plant number of producer/processor", refs := [⟨UsLaw.Cfr.T27.«s19.619», "", none⟩], quote := "name and distilled spirits plant number" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "d", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "show proof of distillation for spirits not over 190 proof", refs := [⟨UsLaw.Cfr.T27.«s19.619», "", none⟩], quote := "proof of distillation for spirits not over" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "e/1", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "show serial or identification number for each package", refs := [⟨UsLaw.Cfr.T27.«s19.619», "e", some 4⟩], quote := "serial or identification number" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "e/2", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "show designation for wooden barrels for each package", refs := [⟨UsLaw.Cfr.T27.«s19.619», "e", some 4⟩], quote := "designation for wooden barrels" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "e/3", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "show kind of spirits for each package", refs := [⟨UsLaw.Cfr.T27.«s19.619», "e", some 4⟩], quote := "kind of spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "e/4", some 8⟩, rules := [{ kind := .duty, who := "proprietor", what := "show gross weight for each package", refs := [⟨UsLaw.Cfr.T27.«s19.619», "e", some 4⟩], quote := "gross weight determined at the time" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "e/5", some 9⟩, rules := [{ kind := .duty, who := "proprietor", what := "show present tare on regauge for each package", refs := [⟨UsLaw.Cfr.T27.«s19.619», "e", some 4⟩], quote := "present tare on regauge" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "e/6", some 10⟩, rules := [{ kind := .duty, who := "proprietor", what := "show net weight for filling gauge or regauge", refs := [⟨UsLaw.Cfr.T27.«s19.619», "e", some 4⟩], quote := "net weight for filling gauge or regauge" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "e/7", some 11⟩, rules := [{ kind := .duty, who := "proprietor", what := "show proof for each package", refs := [⟨UsLaw.Cfr.T27.«s19.619», "e", some 4⟩], quote := "The proof" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "e/8", some 12⟩, rules := [{ kind := .duty, who := "proprietor", what := "show proof gallons for regauge for each package", refs := [⟨UsLaw.Cfr.T27.«s19.619», "e", some 4⟩], quote := "proof gallons for regauge" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "e/9", some 13⟩, rules := [{ kind := .duty, who := "proprietor", what := "show original proof gallons for each package", refs := [⟨UsLaw.Cfr.T27.«s19.619», "e", some 4⟩], quote := "original proof gallons" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.619», "e/10", some 14⟩, rules := [{ kind := .duty, who := "proprietor", what := "show receiving weights when material difference appears on receipt", refs := [⟨UsLaw.Cfr.T27.«s19.619», "e", some 4⟩], quote := "receiving weights, when a material difference" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s19_620 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.620»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "", none⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "prepare transfer record including required information", when := "shipping spirits, denatured spirits, or wines in bond", refs := [⟨UsLaw.Cfr.T27.«s19.620», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.620», "b", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.620», "c", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.620», "d", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.620», "e", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.620», "f", some 7⟩, ⟨UsLaw.Cfr.T27.«s19.620», "g", some 18⟩, ⟨UsLaw.Cfr.T27.«s19.620», "h", some 19⟩, ⟨UsLaw.Cfr.T27.«s19.620», "i", some 20⟩, ⟨UsLaw.Cfr.T27.«s19.620», "j", some 21⟩, ⟨UsLaw.Cfr.T27.«s19.620», "k", some 22⟩], quote := "transfer record must include" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "a/1", some 1⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "number transfer record starting with 1 each year", refs := [⟨UsLaw.Cfr.T27.«s19.620», "a", some 0⟩], quote := "Commence with “1” at the start" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "a/2", some 2⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "assign unique identifying number that is not repeated", refs := [⟨UsLaw.Cfr.T27.«s19.620», "a", some 0⟩], quote := "unique identifying number that is not repeated" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "b", some 3⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show serial number and date of form TTB F 5100.16", exc := ["wine spirits withdrawn for wine production"], refs := [⟨UsLaw.Cfr.T27.«s19.620», "", none⟩], quote := "serial number and date of form TTB" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "c", some 4⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show name and plant number of consignor proprietor", refs := [⟨UsLaw.Cfr.T27.«s19.620», "", none⟩], quote := "name and distilled spirits plant number of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "d", some 5⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show name and plant or bonded wine cellar number of consignee", refs := [⟨UsLaw.Cfr.T27.«s19.620», "", none⟩], quote := "name and distilled spirits plant number or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "e", some 6⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show account from which spirits or wines were removed", refs := [⟨UsLaw.Cfr.T27.«s19.620», "", none⟩], quote := "account from which the spirits or wines" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "f", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "f/1", some 8⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show producer, warehouseman, or processor details", exc := ["denatured spirits or wine"], refs := [⟨UsLaw.Cfr.T27.«s19.620», "f", some 7⟩], quote := "name and plant number of the producer" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "f/2", some 9⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show kind of spirits or wines and specified descriptions", refs := [⟨UsLaw.Cfr.T27.«s19.620», "f", some 7⟩], quote := "kind of spirits or wines" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "f/3", some 10⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show age and year of production", refs := [⟨UsLaw.Cfr.T27.«s19.620», "f", some 7⟩], quote := "age (in years, months, and days)" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "f/4", some 11⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show number of packages or cases with lot/serial numbers and fill dates", refs := [⟨UsLaw.Cfr.T27.«s19.620», "f", some 7⟩], quote := "number of packages or cases with their" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "f/5", some 12⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show type of container", refs := [⟨UsLaw.Cfr.T27.«s19.620», "f", some 7⟩], quote := "type of container" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "f/6", some 13⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show proof gallons for spirits, or wine gallons", refs := [⟨UsLaw.Cfr.T27.«s19.620», "f", some 7⟩], quote := "proof gallons for distilled spirits, or wine" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "f/7", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "f/7/i", some 15⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show proof gallons of distilled spirits exclusive of flavors", refs := [⟨UsLaw.Cfr.T27.«s19.620», "f/7", some 14⟩], quote := "Proof gallons of distilled spirits (exclusive of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "f/7/ii", some 16⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show wine gallons and ABV percentage of each wine", refs := [⟨UsLaw.Cfr.T27.«s19.620», "f/7", some 14⟩], quote := "Wine gallons of each eligible wine and" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "f/7/iii", some 17⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show proof gallons of spirits derived from eligible flavors", refs := [⟨UsLaw.Cfr.T27.«s19.620», "f/7", some 14⟩], quote := "Proof gallons of distilled spirits derived from" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "g", some 18⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "include notation when transferring in bond from production facility", refs := [⟨UsLaw.Cfr.T27.«s19.620», "", none⟩], quote := "notation to indicate when spirits are being" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "h", some 19⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show identification of conveyance", refs := [⟨UsLaw.Cfr.T27.«s19.620», "", none⟩], quote := "identification of the conveyance" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "i", some 20⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show identity of seals, locks, or other devices affixed", exc := ["permanent intact seals with permanent record maintained"], refs := [⟨UsLaw.Cfr.T27.«s19.620», "", none⟩], quote := "identity of the seals, locks, or other" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "j", some 21⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "show date of transfer", refs := [⟨UsLaw.Cfr.T27.«s19.620», "", none⟩], quote := "date of transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.620», "k", some 22⟩, rules := [{ kind := .duty, who := "consignor proprietor", what := "sign and provide title with penalty-of-perjury statement", refs := [⟨UsLaw.Cfr.T27.«s19.620», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.45», "", none⟩], quote := "signature and title of the consignor" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s19_621 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.621»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.621», "a", some 0⟩, rules := [{ kind := .duty, who := "consignee proprietor", what := "complete transfer record in accordance with § 24.284", when := "receiving wine in bond from bonded wine cellar", refs := [⟨UsLaw.Cfr.T27.«s24.284», "", none⟩], quote := "complete the transfer record covering the transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.621», "b", some 1⟩, rules := [{ kind := .duty, who := "consignee proprietor", what := "record receipt results on related transfer record", when := "receiving spirits, denatured spirits, or wine", refs := [⟨UsLaw.Cfr.T27.«s19.621», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.621», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.621», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.621», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.621», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.621», "b/6", some 7⟩], quote := "record the results of the receipt by" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.621», "b/1", some 2⟩, rules := [{ kind := .duty, who := "consignee proprietor", what := "show date of receipt", refs := [⟨UsLaw.Cfr.T27.«s19.621», "b", some 1⟩], quote := "date of receipt" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.621», "b/2", some 3⟩, rules := [{ kind := .duty, who := "consignee proprietor", what := "note whether securing devices on conveyance were intact", exc := ["denatured spirits or unsecured conveyances"], refs := [⟨UsLaw.Cfr.T27.«s19.621», "b", some 1⟩], quote := "notation that the securing devices on the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.621», "b/3", some 4⟩, rules := [{ kind := .duty, who := "consignee proprietor", what := "show gauge of spirits, denatured spirits, or wine", refs := [⟨UsLaw.Cfr.T27.«s19.621», "b", some 1⟩], quote := "gauge of spirits, denatured spirits, or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.621», "b/4", some 5⟩, rules := [{ kind := .duty, who := "consignee proprietor", what := "note excessive in-transit loss, missing packages, tampering, or theft", refs := [⟨UsLaw.Cfr.T27.«s19.621», "b", some 1⟩], quote := "notation of any excessive in-transit loss" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.621», "b/5", some 6⟩, rules := [{ kind := .duty, who := "consignee proprietor", what := "show account into which spirits, denatured spirits, or wines deposited", refs := [⟨UsLaw.Cfr.T27.«s19.621», "b", some 1⟩], quote := "account into which the spirits, denatured" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.621», "b/6", some 7⟩, rules := [{ kind := .duty, who := "consignee proprietor", what := "sign and state title with penalty-of-perjury statement", refs := [⟨UsLaw.Cfr.T27.«s19.621», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.45», "", none⟩], quote := "signature and title of the consignee proprietor" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.621», "c", some 8⟩, rules := [{ kind := .duty, who := "consignee proprietor", what := "include information specified in § 27.138 on transfer record", when := "spirits are transferred from customs custody", refs := [⟨UsLaw.Cfr.T27.«s27.138», "", none⟩], quote := "transfer record must contain the information" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s19_622 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.622»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain daily records covering receipt, disposition, reclosing, relabeling", when := "conducting wholesale liquor dealer or taxpaid storeroom operations", refs := [⟨UsLaw.Cfr.T27.«s19.622», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.622», "d", some 11⟩], quote := "proprietor must maintain daily records covering" },
+        { kind := .duty, who := "proprietor", what := "keep separate records for each qualifying premises", refs := [⟨UsLaw.Cfr.T27.«s19.622», "a", some 0⟩], quote := "proprietor must keep separate records for each" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "show required transaction, consignor/consignee, product, and container details", refs := [⟨UsLaw.Cfr.T27.«s19.622», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.622», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.622», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.622», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.622», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.622», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s19.622», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s19.622», "b/8", some 9⟩], quote := "records covering receipt and disposition of distilled" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "b/1", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "show date of transaction or discovery", refs := [⟨UsLaw.Cfr.T27.«s19.622», "b", some 1⟩], quote := "date of the transaction (or date of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "b/2", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "show name and address of consignor or consignee", refs := [⟨UsLaw.Cfr.T27.«s19.622», "b", some 1⟩], quote := "name and address of each consignor or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "b/3", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "show brand name", refs := [⟨UsLaw.Cfr.T27.«s19.622», "b", some 1⟩], quote := "brand name" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "b/4", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "show kind of spirits", refs := [⟨UsLaw.Cfr.T27.«s19.622», "b", some 1⟩], quote := "kind of spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "b/5", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "show actual quantity of distilled spirits involved", refs := [⟨UsLaw.Cfr.T27.«s19.622», "b", some 1⟩], quote := "actual quantity of distilled spirits involved" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "b/6", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "show package identification or serial numbers", refs := [⟨UsLaw.Cfr.T27.«s19.622», "b", some 1⟩], quote := "package identification or serial numbers of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "b/7", some 8⟩, rules := [{ kind := .duty, who := "proprietor", what := "show name of producer", refs := [⟨UsLaw.Cfr.T27.«s19.622», "b", some 1⟩], quote := "name of the producer" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "b/8", some 9⟩, rules := [{ kind := .duty, who := "proprietor", what := "show country of origin for imported spirits", refs := [⟨UsLaw.Cfr.T27.«s19.622», "b", some 1⟩], quote := "country of origin in the case of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "c", some 10⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "require proprietor upon notice to record case serial numbers", refs := [⟨UsLaw.Cfr.T27.«s19.622», "b", some 1⟩], quote := "appropriate TTB officer may, upon notice" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "d", some 11⟩, rules := [{ kind := .duty, who := "proprietor", what := "include transaction date, case serials, bottle count, and bottler", refs := [⟨UsLaw.Cfr.T27.«s19.622», "d/1", some 12⟩, ⟨UsLaw.Cfr.T27.«s19.622», "d/2", some 13⟩, ⟨UsLaw.Cfr.T27.«s19.622», "d/3", some 14⟩, ⟨UsLaw.Cfr.T27.«s19.622», "d/4", some 15⟩], quote := "records of reclosing and relabeling required" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "d/1", some 12⟩, rules := [{ kind := .duty, who := "proprietor", what := "show date of transaction", refs := [⟨UsLaw.Cfr.T27.«s19.622», "d", some 11⟩], quote := "date of the transaction" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "d/2", some 13⟩, rules := [{ kind := .duty, who := "proprietor", what := "show serial numbers of cases involved", refs := [⟨UsLaw.Cfr.T27.«s19.622», "d", some 11⟩], quote := "serial numbers of the cases involved" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "d/3", some 14⟩, rules := [{ kind := .duty, who := "proprietor", what := "show total number of bottles", refs := [⟨UsLaw.Cfr.T27.«s19.622», "d", some 11⟩], quote := "total number of bottles" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.622», "d/4", some 15⟩, rules := [{ kind := .duty, who := "proprietor", what := "show name of bottler", refs := [⟨UsLaw.Cfr.T27.«s19.622», "d", some 11⟩], quote := "name of the bottler" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s19_623 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.623»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.623», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "prepare record of inventory taken", when := "conducting inventory required by this part", refs := [⟨UsLaw.Cfr.T27.«s19.623», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.623», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.623», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.623», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.623», "a/5", some 5⟩], quote := "proprietor must prepare a record of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.623», "a/1", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "show date of inventory", refs := [⟨UsLaw.Cfr.T27.«s19.623», "a", some 0⟩], quote := "date of the inventory" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.623», "a/2", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "show identity of containers", refs := [⟨UsLaw.Cfr.T27.«s19.623», "a", some 0⟩], quote := "identity of the container(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.623», "a/3", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "show kind and quantity of spirits, denatured spirits, wines", refs := [⟨UsLaw.Cfr.T27.«s19.623», "a", some 0⟩], quote := "kind and quantity of spirits, denatured" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.623», "a/4", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "show any losses, gains, or shortages", refs := [⟨UsLaw.Cfr.T27.«s19.623», "a", some 0⟩], quote := "Any losses (whether by theft, voluntary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.623», "a/5", some 5⟩, rules := [{ kind := .duty, who := "proprietor or person taking inventory", what := "sign record with penalties of perjury statement", refs := [⟨UsLaw.Cfr.T27.«s19.623», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.45», "", none⟩], quote := "proprietor's signature, or the signature of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.623», "b", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "record overages, gains, or losses in specified daily records", refs := [⟨UsLaw.Cfr.T27.«s19.623», "a", some 0⟩], quote := "proprietor must record in the daily records" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.623», "c", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "retain inventory records and make available for TTB inspection", refs := [⟨UsLaw.Cfr.T27.«s19.623», "a", some 0⟩], quote := "proprietor must retain inventory records and make" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s19_624 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.624»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.624», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "maintain separate accounts in proof gallons of specified rum categories", when := "removed from processing account on tax determination", refs := [⟨UsLaw.Cfr.T27.«s19.624», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.624», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.624», "d", some 3⟩], quote := "proprietor must maintain separate accounts, in proof" },
+        { kind := .permission, who := "proprietor", what := "determine spirits quantities in mixed products using (b), (c), or (d)", refs := [⟨UsLaw.Cfr.T27.«s19.624», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.624», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.624», "d", some 3⟩], quote := "proprietor may determine the quantities of spirits" },
+        { kind := .duty, who := "proprietor", what := "report specified rum quantities on monthly report of operations", refs := [⟨UsLaw.Cfr.T27.«s19.632», "", none⟩], quote := "proprietor must report these quantities on the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.624», "b", some 1⟩, rules := [{ kind := .permission, who := "proprietor", what := "determine rum quantities based on least amount stated in formula", refs := [⟨UsLaw.Cfr.T27.«s19.624», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.624», "b", some 1⟩], quote := "proprietor may determine the quantities of spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.624», "c", some 2⟩, rules := [{ kind := .permission, who := "proprietor", what := "determine rum quantities by six-month product batch average", refs := [⟨UsLaw.Cfr.T27.«s19.624», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.624», "c", some 2⟩], quote := "proprietor may determine the quantities of spirits" },
+        { kind := .duty, who := "proprietor", what := "adjust average at end of each month to preceding six months", when := "using averaging method", refs := [⟨UsLaw.Cfr.T27.«s19.624», "c", some 2⟩], quote := "average must be adjusted at the end" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.624», "d", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "file written application describing method and reasons", when := "seeking to use alternative method", refs := [⟨UsLaw.Cfr.T27.«s19.624», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.624», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.624», "c", some 2⟩], quote := "proprietor must file an application with the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s19_625 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.625»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "prepare shipping record", when := "tax-free withdrawals under §§ 19.424 or 19.427 occur", refs := [⟨UsLaw.Cfr.T27.«s19.625», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.625», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.625», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.625», "b", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.625», "c", some 15⟩, ⟨UsLaw.Cfr.T27.«s19.424», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.427», "", none⟩], quote := "proprietor must prepare a shipping record when" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "b", some 4⟩, rules := [{ kind := .permission, who := "proprietor", what := "use any commercial document reflecting required items as shipping record", refs := [⟨UsLaw.Cfr.T27.«s19.625», "b/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.625», "b/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.625», "b/3", some 7⟩, ⟨UsLaw.Cfr.T27.«s19.625», "b/4", some 8⟩, ⟨UsLaw.Cfr.T27.«s19.625», "b/5", some 9⟩, ⟨UsLaw.Cfr.T27.«s19.625», "b/6", some 10⟩, ⟨UsLaw.Cfr.T27.«s19.625», "b/7", some 11⟩, ⟨UsLaw.Cfr.T27.«s19.625», "b/8", some 12⟩, ⟨UsLaw.Cfr.T27.«s19.625», "b/9", some 13⟩, ⟨UsLaw.Cfr.T27.«s19.625», "b/10", some 14⟩], quote := "may be any commercial document, such as" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "b/1", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "show name and address of consignor", refs := [⟨UsLaw.Cfr.T27.«s19.625», "b", some 4⟩], quote := "name and address of the consignor" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "b/2", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "show serial number", refs := [⟨UsLaw.Cfr.T27.«s19.625», "b", some 4⟩], quote := "A serial number" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "b/3", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "show date of shipment", refs := [⟨UsLaw.Cfr.T27.«s19.625», "b", some 4⟩], quote := "date of shipment" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "b/4", some 8⟩, rules := [{ kind := .duty, who := "proprietor", what := "show name, address, and permit number of consignee", refs := [⟨UsLaw.Cfr.T27.«s19.625», "b", some 4⟩], quote := "name, address, and permit number of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "b/5", some 9⟩, rules := [{ kind := .duty, who := "proprietor", what := "show kind of spirits", refs := [⟨UsLaw.Cfr.T27.«s19.625», "b", some 4⟩], quote := "kind of the spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "b/6", some 10⟩, rules := [{ kind := .duty, who := "proprietor", what := "show proof of spirits", refs := [⟨UsLaw.Cfr.T27.«s19.625», "b", some 4⟩], quote := "proof of the spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "b/7", some 11⟩, rules := [{ kind := .duty, who := "proprietor", what := "show formula numbers for specially denatured spirits", refs := [⟨UsLaw.Cfr.T27.«s19.625», "b", some 4⟩], quote := "formula number(s), for specially denatured spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "b/8", some 12⟩, rules := [{ kind := .duty, who := "proprietor", what := "show number and size of shipping containers", refs := [⟨UsLaw.Cfr.T27.«s19.625», "b", some 4⟩], quote := "number and size of the shipping containers" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "b/9", some 13⟩, rules := [{ kind := .duty, who := "proprietor", what := "show container package identification or serial numbers", refs := [⟨UsLaw.Cfr.T27.«s19.625», "b", some 4⟩], quote := "package identification numbers or serial numbers of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "b/10", some 14⟩, rules := [{ kind := .duty, who := "proprietor", what := "show total wine gallons or total proof gallons", refs := [⟨UsLaw.Cfr.T27.«s19.625», "b", some 4⟩], quote := "total wine gallons (specially denatured spirits)" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.625», "c", some 15⟩, rules := [{ kind := .duty, who := "proprietor", what := "forward copy of shipping record to recipient and retain copy", refs := [⟨UsLaw.Cfr.T27.«s19.625», "a", some 0⟩], quote := "proprietor must forward a copy of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s19_626 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.626»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.626», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "prepare shipment record, forward original, retain copy", when := "shipping spirits to nonbeverage products manufacturer", refs := [⟨UsLaw.Cfr.T27.«s19.626», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.626», "c", some 2⟩], quote := "proprietor must prepare a record of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.626», "b", some 1⟩, rules := [{ kind := .permission, who := "proprietor", what := "use tax determination record or document with (c) info", refs := [⟨UsLaw.Cfr.T27.«s19.626», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.611», "", none⟩], quote := "record of shipment referred to in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.626», "c", some 2⟩, rules := [{ kind := .duty, who := "proprietor", what := "include specified shipment, container, tax, and wine/flavor information", refs := [⟨UsLaw.Cfr.T27.«s19.626», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.626», "c/2", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.626», "c/3", some 5⟩, ⟨UsLaw.Cfr.T27.«s19.626», "c/4", some 6⟩, ⟨UsLaw.Cfr.T27.«s19.626», "c/5", some 7⟩, ⟨UsLaw.Cfr.T27.«s19.626», "c/6", some 8⟩, ⟨UsLaw.Cfr.T27.«s19.626», "c/7", some 9⟩, ⟨UsLaw.Cfr.T27.«s19.626», "c/8", some 10⟩], quote := "record of shipment required under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.626», "c/1", some 3⟩, rules := [{ kind := .duty, who := "proprietor", what := "show name, address, and registry number of proprietor", refs := [⟨UsLaw.Cfr.T27.«s19.626», "c", some 2⟩], quote := "name, address, and registry number of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.626», "c/2", some 4⟩, rules := [{ kind := .duty, who := "proprietor", what := "show date of shipment", refs := [⟨UsLaw.Cfr.T27.«s19.626», "c", some 2⟩], quote := "date of shipment" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.626», "c/3", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "show name and address of consignee", refs := [⟨UsLaw.Cfr.T27.«s19.626», "c", some 2⟩], quote := "name and address of the consignee" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.626», "c/4", some 6⟩, rules := [{ kind := .duty, who := "proprietor", what := "show kind, proof, and quantity in each container", refs := [⟨UsLaw.Cfr.T27.«s19.626», "c", some 2⟩], quote := "kind, proof, and quantity of distilled" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.626», "c/5", some 7⟩, rules := [{ kind := .duty, who := "proprietor", what := "show number of shipping containers of each size", refs := [⟨UsLaw.Cfr.T27.«s19.626», "c", some 2⟩], quote := "number of shipping containers of each" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.626», "c/6", some 8⟩, rules := [{ kind := .duty, who := "proprietor", what := "show container package identification or serial numbers", refs := [⟨UsLaw.Cfr.T27.«s19.626», "c", some 2⟩], quote := "package identification numbers or serial numbers of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.626», "c/7", some 9⟩, rules := [{ kind := .duty, who := "proprietor", what := "show serial number of applicable tax determination record", refs := [⟨UsLaw.Cfr.T27.«s19.626», "c", some 2⟩], quote := "serial number of the applicable record of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.626», "c/8", some 10⟩, rules := [{ kind := .duty, who := "proprietor", what := "show effective tax rate for spirits with wine or flavors", refs := [⟨UsLaw.Cfr.T27.«s19.626», "c", some 2⟩], quote := "effective tax rate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s19_627 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.627»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.627», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "record or maintain specified alternation information", cond := ["distilled spirits premises alternated under approved plan"], refs := [⟨UsLaw.Cfr.T27.«s19.627», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.627», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.627», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.627», "d", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.627», "e", some 4⟩], quote := "the proprietor must record in a logbook" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.627», "a", some 0⟩, rules := [{ kind := .effect, who := "date and hour", what := "part of alternating premises record", quote := "The date and hour of the alternation" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.627», "b", some 1⟩, rules := [{ kind := .effect, who := "curtailed premises kind and plant ID", what := "part of alternating premises record", quote := "The kind of premises being curtailed" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.627», "c", some 2⟩, rules := [{ kind := .effect, who := "extended premises kind and plant ID", what := "part of alternating premises record", quote := "The kind of premises being extended" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.627», "d", some 3⟩, rules := [{ kind := .effect, who := "diagrams identity", what := "part of alternating premises record", quote := "The identity of the special diagrams" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.627», "e", some 4⟩, rules := [{ kind := .effect, who := "alternation purpose", what := "part of alternating premises record", quote := "The purpose of the alternation" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s19_631 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.631»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.631», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "submit transaction form to appropriate TTB officer", when := "by close of business 3rd business day", quote := "proprietor must submit the form no later" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_632 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.632»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.632», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "submit monthly reports to TTB and retain copy", refs := [⟨UsLaw.Cfr.T27.«s19.632», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.632», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.632», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.632», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.632», "b", some 5⟩], quote := "Each proprietor must submit monthly reports" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.632», "a/1", some 1⟩, rules := [{ kind := .effect, who := "form TTB F 5110.40", what := "required monthly report of production operations", exc := ["production operations suspended under § 19.292"], refs := [⟨UsLaw.Cfr.T27.«s19.292», "", none⟩], quote := "Monthly Report of Production Operations, form" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.632», "a/2", some 2⟩, rules := [{ kind := .effect, who := "form TTB F 5110.11", what := "required monthly report of storage operations", quote := "Monthly Report of Storage Operations, form" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.632», "a/3", some 3⟩, rules := [{ kind := .effect, who := "form TTB F 5110.28", what := "required monthly report of processing operations", quote := "Monthly Report of Processing Operations, form" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.632», "a/4", some 4⟩, rules := [{ kind := .effect, who := "form TTB F 5110.43", what := "required monthly report of processing denaturing operations", quote := "Monthly Report of Processing (Denaturing) Operations" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.632», "b", some 5⟩, rules := [{ kind := .duty, who := "proprietor", what := "submit specified reports to Director National Revenue Center", when := "not later than 15th day following month", refs := [⟨UsLaw.Cfr.T27.«s19.632», "a", some 0⟩], quote := "Each proprietor must submit the monthly reports" },
+        { kind := .permission, who := "proprietor", what := "submit monthly reports in paper format or via Pay.gov", refs := [⟨UsLaw.Cfr.T27.«s19.632», "a", some 0⟩], quote := "proprietor may submit monthly reports in either" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s19_634 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.634»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.634», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.634», "a", some 0⟩, rules := [{ kind := .duty, who := "computer-generated report or form", what := "approximate physical layout of corresponding TTB form", quote := "must approximate the physical layout" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.634», "b", some 1⟩, rules := [{ kind := .duty, who := "computer-generated report or form", what := "exactly match official TTB report or form", quote := "must exactly match the official TTB" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.634», "c", some 2⟩, rules := [{ kind := .duty, who := "penalty of perjury statement", what := "be reproduced in its entirety", quote := "must be reproduced in its entirety" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s19_641 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.641»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.641», "a", some 0⟩, rules := [{ kind := .purpose, who := "subpart", what := "cover production of vinegar by vaporizing process", quote := "This subpart covers the production of vinegar" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.641», "b", some 1⟩, rules := [{ kind := .exemption, who := "vinegar plants using vaporizing process", what := "subparts A through V and subpart X do not apply", exc := ["specified sections apply"], refs := [⟨UsLaw.Cfr.T27.«s19.1», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.11», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.12», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.52», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.55», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.79», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.573», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.574», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.575», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.576», "", none⟩], quote := "subparts A through V and subpart X" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s19_643 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.643»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.643», "", none⟩, rules := [{ kind := .duty, who := "person", what := "apply to appropriate TTB officer and receive approval", when := "before manufacturing vinegar by vaporizing process", refs := [⟨UsLaw.Cfr.T27.«s19.643», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.643», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.643», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.643», "d", some 3⟩], quote := "a person must make written application" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.643», "a", some 0⟩, rules := [{ kind := .effect, who := "applicant name and principal and plant business addresses", what := "required in application under § 19.643", quote := "The applicant's name and principal business" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.643», "b", some 1⟩, rules := [{ kind := .effect, who := "description of plant premises", what := "required in application under § 19.643", quote := "A description of the plant premises" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.643», "c", some 2⟩, rules := [{ kind := .effect, who := "description of operations to be conducted", what := "required in application under § 19.643", quote := "A description of the operations to be" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.643», "d", some 3⟩, rules := [{ kind := .effect, who := "description of each still", what := "required in application under § 19.643", quote := "A description of each still, including" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s19_644 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.644»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.644», "", none⟩, rules := [{ kind := .duty, who := "vinegar plant proprietor", what := "immediately notify appropriate TTB officer in writing of change", cond := ["change in information in approved application"], quote := "proprietor of the vinegar plant must immediately" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_645 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.645»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.645», "", none⟩, rules := [{ kind := .duty, who := "vinegar plant proprietor", what := "notify appropriate TTB officer in writing with still status", cond := ["deciding to permanently discontinue operations"], quote := "proprietor must so notify the appropriate TTB" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_646 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.646»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.646», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.646», "a", some 0⟩, rules := [{ kind := .duty, who := "vinegar plant proprietor", what := "construct and equip plant to condense vapors into liquid", quote := "must construct and equip the plant to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.646», "b", some 1⟩, rules := [{ kind := .duty, who := "vinegar plant proprietor", what := "construct and equip plant to secure spirits accurately", quote := "spirits produced are accurately accounted for and" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s19_647 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.647»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.647», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.647», "a", some 0⟩, rules := [{ kind := .permission, who := "vinegar plant qualified", what := "produce vinegar by vaporizing process", cond := ["after approval of application by TTB"], quote := "Produce vinegar by the vaporizing process" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.647», "b", some 1⟩, rules := [{ kind := .permission, who := "vinegar plant qualified", what := "produce distilled spirits of 30° proof or less", cond := ["after approval", "for manufacture of vinegar"], amt := "<= 30° proof", quote := "Produce distilled spirits of 30° of" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s19_648 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.648»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.648», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.648», "a", some 0⟩, rules := [{ kind := .permission, who := "qualified vinegar manufacturer", what := "separate distilled spirits from mash by vaporizing process", quote := "Separate by a vaporizing process the distilled" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.648», "b", some 1⟩, rules := [{ kind := .permission, who := "qualified vinegar manufacturer", what := "condense distilled spirits vapors by introducing into liquid", quote := "Condense the distilled spirits vapors by introducing" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s19_649 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.649»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.649», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "remove vinegar, fluid, or material exceeding 2% alcohol", amt := "> 2% alcohol by volume", quote := "No person may remove from the vinegar" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_650 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.650»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.650», "", none⟩, rules := [{ kind := .duty, who := "vinegar manufacturer", what := "keep accurate and complete daily records of operations", refs := [⟨UsLaw.Cfr.T27.«s19.650», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.650», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.650», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.650», "d", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.650», "e", some 4⟩, ⟨UsLaw.Cfr.T27.«s19.650», "f", some 5⟩], quote := "Each manufacturer of vinegar by the vaporizing" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.650», "a", some 0⟩, rules := [{ kind := .effect, who := "kind and quantity of materials received", what := "required in daily records", quote := "The kind and quantity of fermenting or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.650», "b", some 1⟩, rules := [{ kind := .effect, who := "kind and quantity of materials fermented or mashed", what := "required in daily records", quote := "The kind and quantity of materials fermented" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.650», "c", some 2⟩, rules := [{ kind := .effect, who := "proof gallons of distilled spirits produced", what := "required in daily records", quote := "The proof gallons of distilled spirits produced" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.650», "d", some 3⟩, rules := [{ kind := .effect, who := "proof gallons of distilled spirits used", what := "required in daily records", quote := "The proof gallons of distilled spirits used" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.650», "e", some 4⟩, rules := [{ kind := .effect, who := "wine gallons of vinegar produced", what := "required in daily records", quote := "The wine gallons of vinegar produced" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.650», "f", some 5⟩, rules := [{ kind := .effect, who := "wine gallons of vinegar removed", what := "required in daily records", quote := "The wine gallons of vinegar removed from" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s19_651 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.651»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.651», "", none⟩, rules := [{ kind := .duty, who := "taxpayer", what := "pay 26 U.S.C. 5001 distilled spirits excise tax", cond := ["spirits produced or removed in violation"], refs := [⟨UsLaw.Usc.T26.«s5001», "", none⟩], quote := "distilled spirits excise tax imposed by 26" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_661 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.661»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.661», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "cover establishment and operation of alcohol fuel plants", quote := "This subpart covers the establishment and operation" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_662 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.662»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.662», "", none⟩, rules := [{ kind := .definition, who := "alcohol fuel plant", what := "special distilled spirits plant authorized under 26 U.S.C. 5181", refs := [⟨UsLaw.Usc.T26.«s5181», "", none⟩], quote := "Alcohol fuel plant. A special type of" },
+        { kind := .definition, who := "bonded premises", what := "premises of alcohol fuel plant described in permit application", refs := [⟨UsLaw.Cfr.T27.«s19.673», "e", some 10⟩], quote := "Bonded premises. The premises of an alcohol" },
+        { kind := .definition, who := "fuel alcohol", what := "distilled spirits made unfit for beverage use", quote := "Fuel alcohol. Distilled spirits that have been" },
+        { kind := .definition, who := "large plant", what := "alcohol fuel plant producing more than 500,000 proof gallons", amt := "> 500000 proof gallons per year", quote := "Large plant. An alcohol fuel plant that" },
+        { kind := .definition, who := "make unfit for beverage use", what := "add materials precluding beverage use without impairing fuel quality", quote := "Make unfit for beverage use. Add materials" },
+        { kind := .definition, who := "medium plant", what := "alcohol fuel plant producing 10,001 to 500,000 proof gallons", amt := "10001 to 500000 proof gallons per year", quote := "Medium plant. An alcohol fuel plant that" },
+        { kind := .definition, who := "permit", what := "document issued pursuant to 26 U.S.C. 5181 authorizing operation", refs := [⟨UsLaw.Usc.T26.«s5181», "", none⟩], quote := "Permit. The document issued pursuant to 26" },
+        { kind := .definition, who := "plant", what := "alcohol fuel plant", quote := "Plant. An alcohol fuel plant." },
+        { kind := .definition, who := "proprietor", what := "person qualified under this subpart to operate plant", quote := "Proprietor. The person qualified under this subpart" },
+        { kind := .definition, who := "small plant", what := "alcohol fuel plant producing not more than 10,000 proof gallons", amt := "<= 10000 proof gallons per year", quote := "Small plant. An alcohol fuel plant that" },
+        { kind := .definition, who := "spirits or distilled spirits", what := "ethyl alcohol, ethanol, or spirits of wine excluding petroleum-derived", quote := "Spirits or distilled spirits. The substance known" },
+        { kind := .definition, who := "transfer in bond", what := "transfer of spirits between eligible plants", refs := [⟨UsLaw.Usc.T26.«s5171», "", none⟩], quote := "Transfer in bond. The transfer of spirits" }] }],
+    worded := [none] }
+
+noncomputable def c_s19_663 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s19.663»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s19.663», "", none⟩, rules := [{ kind := .exemption, who := "alcohol fuel plants", what := "26 U.S.C. chapter 51 and subparts A-W inapplicable", exc := ["specified provisions apply"], refs := [⟨UsLaw.Cfr.T27.«s19.663», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s19.663», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s19.663», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s19.663», "d", some 3⟩, ⟨UsLaw.Cfr.T27.«s19.663», "e", some 4⟩], quote := "provisions of 26 U.S.C. chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.663», "a", some 0⟩, rules := [{ kind := .effect, who := "26 U.S.C. 5181", what := "applies to alcohol fuel plants", refs := [⟨UsLaw.Usc.T26.«s5181», "", none⟩], quote := "26 U.S.C. 5181" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.663», "b", some 1⟩, rules := [{ kind := .effect, who := "19.1 definitions", what := "apply unless defined in subpart", refs := [⟨UsLaw.Cfr.T27.«s19.1», "", none⟩], quote := "The definitions contained in § 19.1" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.663», "c", some 2⟩, rules := [{ kind := .effect, who := "incorporated provisions", what := "apply to alcohol fuel plants", quote := "Any provision incorporated by reference in this" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.663», "d", some 3⟩, rules := [{ kind := .effect, who := "tax payment provisions", what := "apply to alcohol fuel plants", quote := "Any provision requiring the payment of tax" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s19.663», "e", some 4⟩, rules := [{ kind := .effect, who := "penalty seizure or forfeiture provisions", what := "apply to distilled spirits at alcohol fuel plants", quote := "deals with penalty, seizure, or forfeiture" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s555_107 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.107», "", none⟩, rules := [{ kind := .duty, who := "licensee and permittee", what := "keep records of explosive materials as required by subpart G", quote := "Each licensee and permittee shall keep records" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s19_453, c_s19_454, c_s19_455, c_s19_457, c_s19_459, c_s19_461, c_s19_462, c_s19_463, c_s19_464, c_s19_465, c_s19_471, c_s19_472, c_s19_473, c_s19_474, c_s19_475, c_s19_476, c_s19_477, c_s19_478, c_s19_479, c_s19_482, c_s19_483, c_s19_484, c_s19_485, c_s19_486, c_s19_487, c_s19_488, c_s19_489, c_s19_490, c_s19_491, c_s19_492, c_s19_493, c_s19_494, c_s19_495, c_s19_496, c_s19_497, c_s19_498, c_s19_499, c_s19_5, c_s19_51, c_s19_511, c_s19_512, c_s19_513, c_s19_516, c_s19_517, c_s19_518, c_s19_519, c_s19_52, c_s19_520, c_s19_523, c_s19_525, c_s19_53, c_s19_54, c_s19_55, c_s19_56, c_s19_571, c_s19_572, c_s19_573, c_s19_574, c_s19_575, c_s19_576, c_s19_577, c_s19_578, c_s19_58, c_s19_580, c_s19_581, c_s19_582, c_s19_584, c_s19_585, c_s19_586, c_s19_59, c_s19_590, c_s19_591, c_s19_592, c_s19_593, c_s19_596, c_s19_597, c_s19_598, c_s19_599, c_s19_60, c_s19_600, c_s19_601, c_s19_602, c_s19_603, c_s19_604, c_s19_606, c_s19_607, c_s19_611, c_s19_612, c_s19_613, c_s19_614, c_s19_615, c_s19_616, c_s19_617, c_s19_618, c_s19_619, c_s19_620, c_s19_621, c_s19_622, c_s19_623, c_s19_624, c_s19_625, c_s19_626, c_s19_627, c_s19_631, c_s19_632, c_s19_634, c_s19_641, c_s19_643, c_s19_644, c_s19_645, c_s19_646, c_s19_647, c_s19_648, c_s19_649, c_s19_650, c_s19_651, c_s19_661, c_s19_662, c_s19_663, c_s555_107]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s9_243, c_s9_244, c_s9_245, c_s9_246, c_s9_247, c_s9_248, c_s9_249, c_s9_25, c_s9_250, c_s9_251, c_s9_252, c_s9_253, c_s9_254].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s9_255, c_s9_256, c_s9_257, c_s9_258, c_s9_259, c_s9_26, c_s9_260, c_s9_261].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s9_262, c_s9_263, c_s9_264, c_s9_27, c_s9_28, c_s9_29, c_s9_3, c_s9_30, c_s9_31, c_s9_32, c_s9_33, c_s9_34].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s9_35, c_s9_36, c_s9_37, c_s9_38, c_s9_39, c_s9_40, c_s9_41, c_s9_42, c_s9_43, c_s9_44, c_s9_45, c_s9_46, c_s9_47, c_s9_48, c_s9_49, c_s9_50].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s9_51, c_s9_52, c_s9_53, c_s9_54, c_s9_55, c_s9_56, c_s9_57, c_s9_58, c_s9_59, c_s9_60, c_s9_61, c_s9_62, c_s9_63].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s9_64, c_s9_65, c_s9_66, c_s9_67, c_s9_68, c_s9_69, c_s9_70, c_s9_71, c_s9_72, c_s9_73, c_s9_74].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok6 : [c_s9_75, c_s9_76, c_s9_77, c_s9_78, c_s9_79, c_s9_80, c_s9_81, c_s9_82, c_s9_83, c_s9_84, c_s9_85, c_s9_86, c_s9_87, c_s9_88, c_s9_89].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok7 : [c_s9_90, c_s9_91, c_s9_92, c_s9_93, c_s9_94, c_s9_95, c_s9_96, c_s9_97, c_s9_98, c_s9_99].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok8 : [c_s44_210, c_s44_212, c_s44_213, c_s44_221, c_s44_222, c_s44_223, c_s44_224, c_s44_225, c_s44_226, c_s44_227, c_s44_228, c_s44_229, c_s44_230, c_s44_231, c_s44_232, c_s44_241, c_s44_242, c_s44_243, c_s44_244, c_s44_245, c_s44_246, c_s44_247].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s19_453, c_s19_454, c_s19_455, c_s19_457, c_s19_459, c_s19_461, c_s19_462, c_s19_463, c_s19_464, c_s19_465, c_s19_471, c_s19_472, c_s19_473, c_s19_474, c_s19_475, c_s19_476, c_s19_477, c_s19_478, c_s19_479, c_s19_482, c_s19_483, c_s19_484, c_s19_485, c_s19_486, c_s19_487, c_s19_488, c_s19_489, c_s19_490, c_s19_491, c_s19_492, c_s19_493, c_s19_494, c_s19_495, c_s19_496, c_s19_497, c_s19_498, c_s19_499, c_s19_5, c_s19_51, c_s19_511, c_s19_512, c_s19_513, c_s19_516, c_s19_517, c_s19_518, c_s19_519, c_s19_52, c_s19_520, c_s19_523, c_s19_525, c_s19_53, c_s19_54, c_s19_55, c_s19_56, c_s19_571, c_s19_572, c_s19_573, c_s19_574, c_s19_575, c_s19_576, c_s19_577, c_s19_578, c_s19_58, c_s19_580, c_s19_581, c_s19_582].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s19_584, c_s19_585, c_s19_586, c_s19_59, c_s19_590, c_s19_591, c_s19_592, c_s19_593, c_s19_596, c_s19_597, c_s19_598, c_s19_599, c_s19_60, c_s19_600, c_s19_601, c_s19_602, c_s19_603, c_s19_604, c_s19_606, c_s19_607, c_s19_611, c_s19_612, c_s19_613, c_s19_614, c_s19_615, c_s19_616, c_s19_617, c_s19_618, c_s19_619].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s19_620, c_s19_621, c_s19_622, c_s19_623, c_s19_624, c_s19_625, c_s19_626, c_s19_627, c_s19_631, c_s19_632, c_s19_634, c_s19_641, c_s19_643, c_s19_644, c_s19_645, c_s19_646, c_s19_647, c_s19_648, c_s19_649, c_s19_650, c_s19_651, c_s19_661, c_s19_662, c_s19_663, c_s555_107].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T27.N4

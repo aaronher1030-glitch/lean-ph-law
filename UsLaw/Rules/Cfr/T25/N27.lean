@@ -1,1027 +1,1490 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T12.S6
+import UsLaw.Cfr.T25.S4
 import UsLaw.Cfr.T25.S5
-import UsLaw.Usc.T25.S0
-import UsLaw.Usc.T25.S1
+import UsLaw.Cfr.T5.S3
+import UsLaw.Usc.T16.S2
+import UsLaw.Usc.T25.S3
+import UsLaw.Usc.T25.S4
+import UsLaw.Usc.T25.S5
 import UsLaw.Usc.T28.S1
+import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T43.S1
+import UsLaw.Usc.T44.S0
+import UsLaw.Usc.T5.S2
 
 namespace UsLaw.Rules.Cfr.T25.N27
 open UsLaw
 
-noncomputable def c_s122_8 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s122.8»,
+noncomputable def c_s162_565 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.565»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s122.8», "", none⟩, rules := [{ kind := .permission, who := "Osage Tribal Education Committee", what := "use funds available for expenditures in performing duties", quote := "may be used by the Osage" },
-        { kind := .duty, who := "Osage Tribal Education Committee", what := "maintain records and attach proposed expenditures to August 1 budget", when := "August 1", refs := [⟨UsLaw.Cfr.T25.«s122.7», "a", some 0⟩], quote := "Recordkeeping is required and proposed expenditures" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.565», "a", some 0⟩, rules := [{ kind := .duty, who := "BIA", what := "determine lease is in Indian landowners' best interest", when := "before approving WSR lease", refs := [⟨UsLaw.Cfr.T25.«s162.565», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.565», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.565», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.565», "a/4", some 4⟩], quote := "we must determine that the lease" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.565», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.565», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.565», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.565», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.565», "b", some 5⟩, rules := [{ kind := .duty, who := "BIA", what := "promptly notify parties whether lease package is complete", when := "upon receiving WSR lease package", refs := [⟨UsLaw.Cfr.T25.«s162.565», "b", some 5⟩], quote := "promptly notify the parties whether the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.565», "b/1", some 6⟩, rules := [{ kind := .duty, who := "BIA", what := "identify missing information or documents", cond := ["WSR lease package is not complete"], quote := "letter will identify the missing information" },
+        { kind := .permission, who := "parties", what := "take action under § 162.588", cond := ["BIA does not respond to submission"], refs := [⟨UsLaw.Cfr.T25.«s162.588», "", none⟩], quote := "parties may take action under §" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.565», "b/2", some 7⟩, rules := [{ kind := .duty, who := "BIA", what := "notify parties of receipt date", cond := ["WSR lease package is complete"], quote := "notify the parties of the date" },
+        { kind := .duty, who := "BIA", what := "decide, return, or request additional review time", cond := ["WSR lease package is complete"], when := "within 60 days of receipt date", quote := "Within 60 days of the receipt" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.565», "b/2/i", some 8⟩, rules := [{ kind := .duty, who := "BIA", what := "identify initial concerns and invite response in 15 days", cond := ["BIA informs parties additional time needed"], quote := "letter informing the parties that we" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.565», "b/2/ii", some 9⟩, rules := [{ kind := .duty, who := "BIA", what := "approve or disapprove lease", cond := ["BIA informs parties additional time needed"], when := "within 30 days from sending letter", quote := "have 30 days from sending the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.565», "c", some 10⟩, rules := [{ kind := .permission, who := "parties", what := "take appropriate action under § 162.588", cond := ["BIA does not meet deadlines"], refs := [⟨UsLaw.Cfr.T25.«s162.588», "", none⟩], quote := "parties may take appropriate action under" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.565», "d", some 11⟩, rules := [{ kind := .duty, who := "BIA", what := "provide written determination, basis, and appeal rights", quote := "provide any lease approval or disapproval" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.565», "e", some 12⟩, rules := [{ kind := .duty, who := "BIA", what := "provide approved leases to lessee and copy to tribe", scope := "tribal land", quote := "provide approved WSR leases on tribal" },
+        { kind := .duty, who := "BIA", what := "provide approved lease to lessee and landowners on request", scope := "individually owned Indian land", quote := "provide approved WSR leases on individually" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s122_9 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s122.9»,
+noncomputable def c_s162_566 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.566»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s122.9», "", none⟩, rules := [{ kind := .duty, who := "Osage Tribal Education Committee", what := "submit annual report on Form 1076-0106 by November 1", when := "on or before November 1", quote := "submit an annual report on OMB" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.566», "a", some 0⟩, rules := [{ kind := .duty, who := "BIA", what := "approve WSR lease", exc := ["consent lacking, subpart unmet, or compelling reason"], refs := [⟨UsLaw.Cfr.T25.«s162.566», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.566», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.566», "a/3", some 3⟩], quote := "We will approve a WSR lease" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.566», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.566», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.566», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.566», "b", some 4⟩, rules := [{ kind := .duty, who := "BIA", what := "defer to landowners' best interest determination", quote := "defer, to the maximum extent possible" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.566», "c", some 5⟩, rules := [{ kind := .prohibition, who := "BIA", what := "unreasonably withhold approval of WSR lease", quote := "may not unreasonably withhold approval of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s124_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s124.1»,
+noncomputable def c_s162_567 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.567»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s124.1», "", none⟩, rules := [{ kind := .purpose, who := "this part", what := "provide contact information on depositing proceeds from withdrawn lands", quote := "provides contact information on depositing proceeds" },
-        { kind := .duty, who := "Federal agencies and State of Alaska", what := "use this part when depositing proceeds from withdrawn lands", quote := "All Federal agencies and the State" }] }],
-    worded := [none] }
-
-noncomputable def c_s124_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s124.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s124.2», "", none⟩, rules := [{ kind := .duty, who := "Federal agency or State of Alaska", what := "deposit covered proceeds to credit of Special Trustee", quote := "must deposit the proceeds to the" },
-        { kind := .procedure, who := "depositor", what := "contact Office of the Special Trustee for depositing instructions", scope := "4400 Masthead Street NE., Albuquerque, New Mexico 87109", quote := "For further information including depositing instructions" }] }],
-    worded := [none] }
-
-noncomputable def c_s134_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s134.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s134.1», "", none⟩, rules := [{ kind := .duty, who := "owner of irrigable land", what := "pay 5 percent of per acre construction cost annually", when := "on or before November 15", amt := "5 percent", quote := "shall pay, on or before November" },
-        { kind := .effect, who := "per acre cost", what := "total expended for construction divided by total deliverable area", quote := "per acre cost of a given" },
-        { kind := .exemption, who := "lands in allotment or reserved", what := "exempt from irrigation construction payments", quote := "no payments shall be required under" }] }],
-    worded := [none] }
-
-noncomputable def c_s134_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s134.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s134.2», "", none⟩, rules := [{ kind := .purpose, who := "regulations", what := "explain difficulty collecting irrigation charges and resulting accrued charges", quote := "Considerable difficulty has been encountered in" }] }],
-    worded := [none] }
-
-noncomputable def c_s134_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s134.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s134.3», "", none⟩, rules := [{ kind := .purpose, who := "Bureau", what := "reflect policy extending irrigation charge payments over longer period", quote := "policy has been to extend the" }] }],
-    worded := [none] }
-
-noncomputable def c_s134_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s134.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s134.4», "", none⟩, rules := [{ kind := .duty, who := "landowner", what := "pay 2.5 percent of unaccrued construction installments annually", when := "on November 15 of each year", amt := "2.5 percent", quote := "2 1/2 percent of the" },
-        { kind := .procedure, who := "official", what := "calculate per acre cost after deducting accrued charges", amt := "2.5 percent", quote := "ascertain the per acre cost after" },
-        { kind := .duty, who := "Superintendent", what := "submit proposed sales involving irrigable allotments to engineer for checking", quote := "Superintendents are obligated to submit all" },
-        { kind := .duty, who := "Superintendent", what := "accompany sale with executed Form 5-462b and send copy", quote := "Each sale forwarded to the Bureau" },
-        { kind := .duty, who := "disbursing agent", what := "credit and deposit charges paid by purchaser", quote := "charges paid by the purchaser shall" },
-        { kind := .exemption, who := "specified projects and reservations", what := "exempt from regulations of this part", quote := "regulations in this part shall not" }] }],
-    worded := [none] }
-
-noncomputable def c_s134_4a : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s134.4a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s134.4a», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Interior", what := "determine additional construction cost and distribute per acre", when := "upon completion of construction", quote := "Secretary of the Interior or his" },
-        { kind := .duty, who := "non-Indian landowner", what := "pay annually 1/40th of additional per acre construction cost", when := "on November 15", amt := "1/40th per acre", refs := [⟨UsLaw.Cfr.T25.«s134.4», "", none⟩], quote := "1/40th of such per acre" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s134.4a», "b", some 1⟩, rules := [{ kind := .exemption, who := "project lands in Indian ownership", what := "exempt from per acre construction assessment until title extinguished", quote := "not subject to assessment for their" },
-        { kind := .duty, who := "former Indian land owner", what := "pay annual assessment rate over forty year period", when := "beginning November 15 following extinguishment", quote := "assessed against the former Indian lands" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s162.567», "a", some 0⟩, rules := [{ kind := .effect, who := "WSR lease", what := "effective on date BIA approves lease", quote := "effective on the date that we" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.567», "b", some 1⟩, rules := [{ kind := .permission, who := "lease", what := "specify date triggering obligations between parties", quote := "lease may specify a date on" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s134_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s134.5»,
+noncomputable def c_s162_568 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.568»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s134.5», "", none⟩, rules := [{ kind := .duty, who := "payor", what := "pay irrigation charges to disbursing officer for supervising engineer", quote := "Payments under this part shall be" },
-        { kind := .duty, who := "disbursing officer", what := "deposit collected sums in Treasury after crediting land", quote := "deposited in the Treasury of the" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.568», "a", some 0⟩, rules := [{ kind := .duty, who := "parties", what := "record any WSR lease document in LTRO", refs := [⟨UsLaw.Cfr.T25.«s162.568», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.568», "a/2", some 2⟩], quote := "Any WSR lease document must be" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.568», "a/1", some 1⟩, rules := [{ kind := .duty, who := "BIA", what := "record lease document immediately following approval", when := "immediately following approval", quote := "record the lease document immediately following" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.568», "a/2", some 2⟩, rules := [{ kind := .duty, who := "parties", what := "record assignment or sublease in LTRO", cond := ["BIA approval not required"], quote := "parties must record the assignment or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.568», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.568», "b/1", some 4⟩, rules := [{ kind := .duty, who := "tribe", what := "record leases under 25 U.S.C. 477 in LTRO", refs := [⟨UsLaw.Usc.T25.«s477», "", none⟩], quote := "Leases of tribal land that a" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.568», "b/2", some 5⟩, rules := [{ kind := .duty, who := "tribe", what := "record special act leases in LTRO", quote := "Leases of tribal land under a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s134_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s134.6»,
+noncomputable def c_s162_569 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.569»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s134.6», "", none⟩, rules := [{ kind := .definition, who := "owner", what := "person or organization to whom title to irrigable land passed", quote := "word “owner” as used in this" }] }],
-    worded := [none] }
-
-noncomputable def c_s134_7 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s134.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s134.7», "", none⟩, rules := [{ kind := .effect, who := "irrigation assessments", what := "cancelled for Indian-owned lands and deferred until title extinguished", quote := "cancelled all irrigation assessments for construction" }] }],
-    worded := [none] }
-
-noncomputable def c_s135_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s135.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s135.1», "", none⟩, rules := [{ kind := .effect, who := "United States and Districts", what := "executed contracts repaying share of $210,726 over 40 years", amt := "$210,726", quote := "contracts were executed June 28, 1951" }] }],
-    worded := [none] }
-
-noncomputable def c_s135_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s135.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s135.2», "", none⟩, rules := [{ kind := .effect, who := "assessment rate", what := "total charge is $26.38 per acre at $0.66 annually", amt := "$26.38 total, $0.66 annual", quote := "annual per acre rate is hereby" },
-        { kind := .effect, who := "annual installment", what := "calculated by multiplying entitled acreage by annual per acre rate", quote := "amount of each annual installment chargeable" }] }],
-    worded := [none] }
-
-noncomputable def c_s135_20 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s135.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s135.20», "", none⟩, rules := [{ kind := .effect, who := "assessment rate", what := "total charge is $26.38 per acre at $0.66 annually", amt := "$26.38 total, $0.66 annual", quote := "annual rate of assessment will continue" },
-        { kind := .effect, who := "annual installment", what := "calculated by multiplying entitled acreage by per acre annual rate", quote := "multiplying the total acreage, under each" },
-        { kind := .right, who := "private landowners", what := "receive credits due under section 6 of act", quote := "shall be allowed any credits due" },
-        { kind := .duty, who := "billing authority", what := "reflect credits in statements submitted to landowners", quote := "Credits due on behalf of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s135_21 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s135.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s135.21», "", none⟩, rules := [{ kind := .duty, who := "private landowners", what := "pay annual installment to United States by November 15", when := "on or before November 15", quote := "paid by the landowners to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s135_22 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s135.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s135.22», "", none⟩, rules := [{ kind := .penalty, who := "delinquent landowner", what := "0.5 percent per month penalty on unpaid assessments", amt := "0.5 percent per month", quote := "added a penalty of one-half of" }] }],
-    worded := [none] }
-
-noncomputable def c_s135_23 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s135.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s135.23», "", none⟩, rules := [{ kind := .right, who := "United States", what := "refuse water delivery upon default in payment of assessments", quote := "right is reserved to refuse the" }] }],
-    worded := [none] }
-
-noncomputable def c_s135_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s135.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s135.3», "", none⟩, rules := [{ kind := .effect, who := "Lower Little Horn and Lodge Grass Irrigation District", what := "annual assessment of $2,108.05 for 3,196.8 irrigable acres", amt := "$2,108.05", quote := "annual assessment of $2,108.05 to" },
-        { kind := .effect, who := "Upper Little Horn Irrigation District", what := "annual assessment of $1,025.06 for 1,554.7 irrigable acres", amt := "$1,025.06", quote := "annual assessment of $1,025.06 to" },
-        { kind := .right, who := "Districts", what := "receive credits due under section 6 of act", quote := "shall be allowed any credits due" },
-        { kind := .duty, who := "Districts", what := "reflect credits when placing annual assessment on tax rolls", quote := "Credits due on behalf of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s135_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s135.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s135.4», "", none⟩, rules := [{ kind := .duty, who := "Districts", what := "pay assessments to United States half by Feb 1 and July 1", when := "on or before February 1 and July 1", quote := "Annual assessments shall be paid by" }] }],
-    worded := [none] }
-
-noncomputable def c_s135_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s135.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s135.5», "", none⟩, rules := [{ kind := .penalty, who := "delinquent district", what := "0.5 percent per month penalty on unpaid assessments", amt := "0.5 percent per month", quote := "added a penalty of one-half of" }] }],
-    worded := [none] }
-
-noncomputable def c_s135_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s135.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s135.6», "", none⟩, rules := [{ kind := .right, who := "United States", what := "refuse water delivery upon default in assessment or penalty payments", quote := "right is reserved to the United" }] }],
-    worded := [none] }
-
-noncomputable def c_s136_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s136.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s136.1», "", none⟩, rules := [{ kind := .effect, who := "non-Indian landowners", what := "agreed to repay pro rata construction share not exceeding $7.50/acre", amt := "<= $7.50 per acre", quote := "landowners agreed to repay to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s136_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s136.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s136.2», "", none⟩, rules := [{ kind := .effect, who := "construction cost", what := "determined to be $6.986 per acre across 60,000 acres", amt := "$419,186.52 total, $6.986 per acre", quote := "rate of $6.986 per acre" }] }],
-    worded := [none] }
-
-noncomputable def c_s136_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s136.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s136.3», "", none⟩, rules := [{ kind := .duty, who := "landowners", what := "repay construction costs at 17.5 cents per acre annually", when := "on December 1st of each year", amt := "17.5 cents per acre", quote := "annual per acre installment is hereby" },
-        { kind := .effect, who := "charges", what := "remain a lien against lands until paid", quote := "charges remain a lien against the" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s137.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s137.1», "", none⟩, rules := [{ kind := .effect, who := "project works", what := "water cost for 20,000 acres equally distributed over 100,000 acres", scope := "San Carlos irrigation project", quote := "equally distributed over the entire 100,000" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s137.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s137.2», "", none⟩, rules := [{ kind := .effect, who := "Secretary of the Interior", what := "water availability date declared to be December 1, 1932", refs := [⟨UsLaw.Cfr.T25.«s137.1», "", none⟩], quote := "declared to be the 1st day" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s137.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s137.3», "", none⟩, rules := [{ kind := .effect, who := "private land", what := "charged $95.25 per acre construction cost assessable December 1, 1932", amt := "$95.25 per acre", quote := "charged with $95.25 of construction" },
-        { kind := .effect, who := "per acre charge", what := "proportionately increased if designated area is under 50,000 acres", when := "prior to December 1, 1935", quote := "per acre charge fixed in this" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s137.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s137.4», "", none⟩, rules := [{ kind := .duty, who := "landowners and district", what := "repay construction and operation costs pursuant to act and contract", refs := [⟨UsLaw.Cfr.T25.«s137.1», "", none⟩, ⟨UsLaw.Cfr.T25.«s137.2», "", none⟩, ⟨UsLaw.Cfr.T25.«s137.3», "", none⟩], quote := "payment of said construction cost and" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s137.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s137.5», "", none⟩, rules := [{ kind := .effect, who := "San Carlos project costs", what := "cost limit may amount to but shall not exceed $9,556,313.77", exc := ["Secretary and district agree to further sums"], amt := "$9,556,313.77", quote := "" },
-        { kind := .prohibition, who := "United States", what := "expend no further funds for San Carlos project", cond := ["additional sum of $32,815.02 is expended"], exc := ["district authorizes pursuant to repayment contract"], amt := "$32,815.02", scope := "private lands", quote := "" },
-        { kind := .exemption, who := "project expenditures", what := "limitation does not apply to extending distributing and pumping system", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s137.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s137.6», "", none⟩, rules := [{ kind := .effect, who := "Coolidge Dam power development", what := "cost of power development is fixed at $735,000", amt := "$735,000", quote := "" },
-        { kind := .duty, who := "operator of power development", what := "dispose of net revenues as required by 45 Stat. 210", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_7 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s137.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s137.7», "", none⟩, rules := [{ kind := .definition, who := "private ownership", what := "designated San Carlos irrigation project lands outside Gila River Indian Reservation", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_8 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s137.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s137.8», "", none⟩, rules := [{ kind := .exemption, who := "Indian lands", what := "public notice payments rules do not apply to Indian lands", exc := ["advance payment of O&M charges for leased lands"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s138_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s138.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s138.1», "", none⟩, rules := [{ kind := .effect, who := "Ahtanum Unit", what := "construction costs established as $79,833.64 and benefited area as 4,765.2 acres", amt := "$79,833.64", quote := "" },
-        { kind := .duty, who := "owners of benefited lands", what := "repay construction costs to United States Treasury", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s138_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s138.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s138.2», "", none⟩, rules := [{ kind := .effect, who := "Ahtanum Unit land", what := "per acre construction cost is established at $16.7535", amt := "$16.7535", refs := [⟨UsLaw.Cfr.T25.«s138.1», "", none⟩], quote := "" },
-        { kind := .effect, who := "Ahtanum Unit land", what := "annual per acre assessment is fixed at $0.42 per acre", when := "1957 and each succeeding year until repaid", amt := "$0.42", quote := "" },
-        { kind := .permission, who := "landowners", what := "pay at any time the total of then remaining indebtedness", quote := "" },
-        { kind := .effect, who := "unpaid charges", what := "unpaid charges stand as a lien against the lands until paid", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s138_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s138.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s138.3», "", none⟩, rules := [{ kind := .duty, who := "payor", what := "pay assessments to collections official on December 31 each year", when := "December 31 of each year", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s138_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s138.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s138.4», "", none⟩, rules := [{ kind := .prohibition, who := "United States", what := "make no construction cost assessment against Indian-owned land", exc := ["Indian title thereto has been extinguished"], refs := [⟨UsLaw.Usc.T25.«s386a», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s138_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s138.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s138.5», "", none⟩, rules := [{ kind := .duty, who := "owner of former Indian-owned land", what := "pay assessments at $0.42 per acre until $16.7535 paid", when := "due December 31 of year title extinguished", amt := "$0.42", refs := [⟨UsLaw.Cfr.T25.«s138.3», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s139_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s139.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s139.1», "", none⟩, rules := [{ kind := .effect, who := "Wapato-Satus Unit", what := "costs established at $7,903,823.12 project and $1,499,073.62 B lands reservoir share", amt := "$7,903,823.12", quote := "" },
-        { kind := .duty, who := "owners of benefited lands", what := "repay construction costs to United States Treasury", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s139_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s139.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s139.2», "", none⟩, rules := [{ kind := .effect, who := "Wapato-Satus Unit land", what := "per acre cost calculated at $57.8782 for A and $83.9337 for B", amt := "$57.8782", refs := [⟨UsLaw.Cfr.T25.«s139.1», "", none⟩], quote := "" },
-        { kind := .effect, who := "Wapato-Satus Unit land", what := "annual per acre assessment fixed at $1.45 A and $2.10 B", when := "1962 and each succeeding year until repaid", amt := "$1.45", refs := [⟨UsLaw.Cfr.T25.«s139.1», "", none⟩], quote := "" },
-        { kind := .permission, who := "landowners", what := "pay at any time the total of then remaining indebtedness", quote := "" },
-        { kind := .effect, who := "unpaid charges", what := "unpaid charges stand as a lien against the lands until paid", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s139_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s139.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s139.3», "", none⟩, rules := [{ kind := .duty, who := "payor", what := "pay assessments to collections official on December 31 each year", when := "December 31 of each year", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s139_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s139.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s139.4», "", none⟩, rules := [{ kind := .prohibition, who := "United States", what := "make no construction cost assessment against Indian-owned land", exc := ["Indian title thereto has been extinguished"], refs := [⟨UsLaw.Usc.T25.«s386a», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s139_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s139.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s139.5», "", none⟩, rules := [{ kind := .duty, who := "owner of former Indian-owned land", what := "pay forty equal annual assessments established under 75 Stat. 680", when := "first due December 31 of year title extinguished", quote := "" },
-        { kind := .duty, who := "owner of B lands", what := "pay annual reservoir construction cost assessment established in August 1962 report", quote := "" },
-        { kind := .permission, who := "landowners", what := "pay at any time the total of then remaining indebtedness", quote := "" },
-        { kind := .effect, who := "unpaid charges", what := "unpaid charges stand as a lien against the lands until paid", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.1», "", none⟩, rules := [{ kind := .power, who := "Commissioner of Indian Affairs", what := "appoint traders to Indian tribes and prescribe trade regulations", quote := "" },
-        { kind := .permission, who := "person desiring to trade", what := "trade with Indians on reservation under regulations if proven proper person", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_11 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.11», "", none⟩, rules := [{ kind := .prohibition, who := "Commissioner of Indian Affairs", what := "issue license to trade without applicant right to use land", quote := "" },
-        { kind := .effect, who := "trade license", what := "license period corresponds to land lease or is fixed up to 25 years", amt := "25 years", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_12 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.12», "", none⟩, rules := [{ kind := .procedure, who := "applicant for renewal", what := "apply on Form 5-054 through superintendent at least 30 days before expiration", when := "at least 30 days prior to expiration", quote := "" },
-        { kind := .duty, who := "superintendent", what := "report on applicant trader record and fitness under renewal license", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_13 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.13», "", none⟩, rules := [{ kind := .duty, who := "superintendent", what := "immediately report unlicensed trading to Commissioner of Indian Affairs", quote := "" },
-        { kind := .power, who := "Commissioner of Indian Affairs", what := "direct superintendent to close stores of unlicensed traders", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_14 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.14», "", none⟩, rules := [{ kind := .prohibition, who := "trader", what := "trade with Indians at any place other than specified in license", quote := "" },
-        { kind := .duty, who := "trader", what := "furnish separate license and bond for each branch store", quote := "" },
-        { kind := .duty, who := "bonded principal", what := "manage trader business and habitually reside on reservation", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_15 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.15», "", none⟩, rules := [{ kind := .prohibition, who := "trader", what := "lease, sublet, rent, or sell occupied buildings without Commissioner approval", quote := "" },
-        { kind := .effect, who := "license to trade", what := "confers no right or advantage regarding herding or raising reservation livestock", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_16 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.16», "", none⟩, rules := [{ kind := .prohibition, who := "trader", what := "buy, trade for, or possess Government-furnished annuity or welfare goods", quote := "" },
-        { kind := .prohibition, who := "trader", what := "purchase Government-purchased livestock from Indians", exc := ["member of owners' tribe", "tribal agent gives written consent"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_17 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.17», "", none⟩, rules := [{ kind := .prohibition, who := "trader", what := "sell tobacco, cigars, or cigarettes to Indian under 18 years", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_18 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.18», "", none⟩, rules := [{ kind := .prohibition, who := "trader", what := "use or permit premises for unlawful conduct or intoxicating liquors", quote := "" },
-        { kind := .penalty, who := "trader", what := "criminal prosecution and license revocation for unlawful premises or liquor violation", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_19 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.19», "", none⟩, rules := [{ kind := .prohibition, who := "trader", what := "keep for sale, sell, give away, or use specified drugs", quote := "" },
-        { kind := .penalty, who := "trader", what := "revocation of trader license for keeping or distributing specified drugs", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.2», "", none⟩, rules := [{ kind := .power, who := "President", what := "prohibit introduction of goods into tribe and revoke trade licenses", cond := ["public interest may require"], quote := "" },
-        { kind := .prohibition, who := "trader", what := "trade with Indians of or for tribe subject to presidential prohibition", when := "so long as such prohibition exists", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_21 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.21», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "not gamble in licensed trader's store or on premises", scope := "licensed trader's store or premises", quote := "Gambling, by dice, cards, or" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_22 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.22», "", none⟩, rules := [{ kind := .duty, who := "superintendent", what := "ensure prices charged by licensed traders are fair", quote := "duty of the superintendent to see" },
-        { kind := .duty, who := "licensed traders", what := "submit invoices and business info to inspecting officials", when := "on request", quote := "traders shall on request submit to" },
-        { kind := .duty, who := "licensed traders", what := "keep all articles on sale good and merchantable", quote := "quality of all articles kept on" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_23 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.23», "", none⟩, rules := [{ kind := .effect, who := "trader", what := "credit given to Indians is at trader's risk", quote := "Credit given Indians will be at" },
-        { kind := .prohibition, who := "Government officials", what := "not assist in collecting debts against Indians", quote := "no assistance will be given by" },
-        { kind := .prohibition, who := "traders", what := "not accept pawns or personal property pledges from Indians", quote := "Traders shall not accept pawns or" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_24 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.24», "", none⟩, rules := [{ kind := .prohibition, who := "traders", what := "not pay Indians in tokens, tickets, or store orders", quote := "Traders must not pay Indians in" },
-        { kind := .duty, who := "traders", what := "pay Indians in money, or credit if indebted", quote := "Payment must be made in money" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_25 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.25», "", none⟩, rules := [{ kind := .prohibition, who := "traders", what := "not deal in antiquities from US historic ruins", quote := "Traders shall not deal in objects" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_26 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.26», "", none⟩, rules := [{ kind := .prohibition, who := "traders", what := "not introduce, sell, or spread diseased or infested plants", scope := "Indian reservations", quote := "Traders shall not introduce into, sell" },
-        { kind := .permission, who := "State officers", what := "enter Indian reservations to inspect and execute quarantine laws", cond := ["superintendent consents"], scope := "Indian reservations", quote := "State officers may enter Indian reservations" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.3», "", none⟩, rules := [{ kind := .penalty, who := "person trading without license", what := "forfeit merchandise offered or possessed and incur $1,659 penalty", exc := ["full-blood Indian", "trading with Five Civilized Tribes"], amt := "$1,659", quote := "" },
-        { kind := .prohibition, who := "Indian trader", what := "employ white person as clerk", exc := ["trading with Five Civilized Tribes", "Commissioner of Indian Affairs authorizes"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s140_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Indian", what := "member of recognized Indian tribe residing on reservation, trust, or restricted land", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Bureau", what := "Bureau of Indian Affairs and Office of Assistant Secretary for Indian Affairs", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Employee", what := "officer, employee, or agent of the Bureau of Indian Affairs", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Interior", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Contract", what := "agreement with Indian for purchase, transport, or delivery of goods", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "a/6", some 6⟩, rules := [{ kind := .definition, who := "Trading", what := "buying, selling, bartering, renting, leasing, permitting, or acquiring property or services", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "a/7", some 7⟩, rules := [{ kind := .definition, who := "Commercial trading", what := "trading transaction where employee engages in business of buying or selling items", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "b", some 8⟩, rules := [{ kind := .penalty, who := "Bureau employee", what := "fine up to $5,000, prison up to 6 months, and removal", cond := ["holding prohibited interest in Indian contract or purchase or sale"], amt := "$5,000", refs := [⟨UsLaw.Cfr.T25.«s140.5», "b/1", some 9⟩, ⟨UsLaw.Cfr.T25.«s140.5», "b/2", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "b/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "b/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "c", some 11⟩, rules := [{ kind := .prohibition, who := "Bureau employee", what := "commercially sell, resell, trade, or barter property", scope := "contracting and trading authorized under 18 U.S.C. 437", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "d/1", some 13⟩, rules := [{ kind := .permission, who := "Bureau employee", what := "purchase or sell unrestricted property or service with authorized officer approval", refs := [⟨UsLaw.Cfr.T25.«s140.5», "d/2", some 14⟩], quote := "" },
-        { kind := .permission, who := "Bureau employee", what := "purchase unrestricted personal property or motor vehicle under $1,000 without approval", amt := "$1,000", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "d/2", some 14⟩, rules := [{ kind := .definition, who := "authorized officer", what := "designated Bureau official based on employee location and hierarchy", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "e", some 15⟩, rules := [{ kind := .prohibition, who := "Bureau employee", what := "have interest in purchase or sale of trust property or Bureau contract", exc := ["approved by authorized officer and meeting paragraphs (e)(1) and (2)"], refs := [⟨UsLaw.Cfr.T25.«s140.5», "e/1", some 16⟩, ⟨UsLaw.Cfr.T25.«s140.5», "e/2", some 17⟩, ⟨UsLaw.Cfr.T25.«s140.5», "e/3", some 22⟩, ⟨UsLaw.Cfr.T25.«s140.5», "e/4", some 23⟩, ⟨UsLaw.Cfr.T25.«s140.5», "e/5", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "e/1", some 16⟩, rules := [{ kind := .effect, who := "transaction", what := "conveyance of trust or restricted property interest must be authorized by law", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "e/2", some 17⟩, rules := [{ kind := .duty, who := "Bureau employee", what := "conduct trading involving trust or restricted property by sealed bid or auction", exc := ["Assistant Secretary for Indian Affairs waives based on required report"], refs := [⟨UsLaw.Cfr.T25.«s140.5», "e/2/i", some 18⟩, ⟨UsLaw.Cfr.T25.«s140.5», "e/2/ii", some 19⟩, ⟨UsLaw.Cfr.T25.«s140.5», "e/2/iii", some 20⟩, ⟨UsLaw.Cfr.T25.«s140.5», "e/2/iv", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "e/2/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "e/2/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "e/2/iii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "e/2/iv", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "e/3", some 22⟩, rules := [{ kind := .definition, who := "authorized officer", what := "non-relative higher grade officer at Central Office or non-jurisdiction Area Office", scope := "employees on reservations, agencies, or service units", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "e/4", some 23⟩, rules := [{ kind := .definition, who := "authorized officer", what := "non-relative higher grade officer at Washington Central Office", scope := "employees employed in Area offices", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "e/5", some 24⟩, rules := [{ kind := .definition, who := "authorized officer", what := "Secretary", scope := "employees employed at Washington Central Office", refs := [⟨UsLaw.Cfr.T25.«s140.5», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.5», "f", some 25⟩, rules := [{ kind := .exemption, who := "Bureau employee who is Indian", what := "receive benefits available to Indians generally or tribal members", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s140_9 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s140.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s140.9», "a", some 0⟩, rules := [{ kind := .procedure, who := "license applicant", what := "submit written Form 5-052 with testimonials and Superintendent affidavit Form 5-053", quote := "" },
-        { kind := .duty, who := "licensed trader", what := "bear responsibility for conduct of employees", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.9», "b", some 1⟩, rules := [{ kind := .duty, who := "itinerant peddler", what := "obtain license or permit from Superintendent specifying class of trade", quote := "" },
-        { kind := .power, who := "Superintendent", what := "determine license period and require character or credit references for peddlers", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s140.9», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee", what := "pay $5 fee when license or permit to trade is issued", amt := "$5", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s141_1 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.1», "", none⟩, rules := [{ kind := .purpose, who := "reservation business regulations", what := "prescribe rules regulating reservation businesses for Indian consumer protection", scope := "Navajo, Hopi, and Zuni Reservations", refs := [⟨UsLaw.Usc.T25.«s261», "", none⟩, ⟨UsLaw.Usc.T25.«s262», "", none⟩, ⟨UsLaw.Usc.T25.«s263», "", none⟩, ⟨UsLaw.Usc.T25.«s264», "", none⟩], quote := "purpose of the regulations of this" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_10 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.10», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee", what := "pay $50 or $25 prior to initial license", exc := ["member of Navajo tribe"], amt := "$50 or $25", refs := [⟨UsLaw.Cfr.T25.«s141.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s141.10», "a/2", some 2⟩], quote := "each licensee who is not a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.10», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.10», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.10», "b", some 3⟩, rules := [{ kind := .duty, who := "licensed business owner", what := "pay annual license fee by January 10 based on receipts", exc := ["member of Navajo tribe"], when := "on or before January 10 annually", amt := "$50 to $300", refs := [⟨UsLaw.Cfr.T25.«s141.10», "b/1", some 4⟩, ⟨UsLaw.Cfr.T25.«s141.10», "b/2", some 5⟩, ⟨UsLaw.Cfr.T25.«s141.10», "b/3", some 6⟩, ⟨UsLaw.Cfr.T25.«s141.10», "b/4", some 7⟩], quote := "Each licensed business owner who is" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.10», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.10», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.10», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.10», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.10», "c", some 8⟩, rules := [{ kind := .power, who := "Navajo Area Director", what := "set annual license fee for enrolled Navajo members", amt := "20% to 100% of non-member fee", quote := "Navajo Area Director shall determine the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.10», "d", some 9⟩, rules := [{ kind := .duty, who := "licensee", what := "pay all fees to Area Director for Special Deposits account", quote := "All fees are payable to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s141_11 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.11», "a", some 0⟩, rules := [{ kind := .power, who := "tribal councils", what := "assess and collect appropriate fees or taxes from businesses", scope := "Hopi, Navajo, or Zuni Reservations", quote := "Hopi, Navajo, or Zuni tribal" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.11», "b", some 1⟩, rules := [{ kind := .power, who := "tribes", what := "enforce these regulations and consistent tribal ordinances", quote := "tribal enforcement of these regulations or" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s141_12 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.12», "a", some 0⟩, rules := [{ kind := .prohibition, who := "peddler", what := "not offer goods for sale without peddler's permit", exc := ["as provided in paragraph (b)"], scope := "Hopi, Navajo, or Zuni reservations", refs := [⟨UsLaw.Cfr.T25.«s141.12», "b", some 1⟩], quote := "no peddler may offer goods for" },
-        { kind := .prohibition, who := "peddler", what := "not offer goods outside class listed on permit", quote := "No peddler may offer for sale" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.12», "b", some 1⟩, rules := [{ kind := .exemption, who := "peddler", what := "exempt from permit for non-commercial wood, homegrown, meat, arts", cond := ["enrolled member of federally recognized tribe"], refs := [⟨UsLaw.Cfr.T25.«s141.12», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s141.12», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s141.12», "b/3", some 4⟩, ⟨UsLaw.Cfr.T25.«s141.12», "b/4", some 5⟩], quote := "No peddler who is an enrolled" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.12», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.12», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.12», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.12», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.12», "c", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "apply for permit in writing on Commissioner's form", quote := "applicant shall apply for a permit" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.12», "d", some 7⟩, rules := [{ kind := .duty, who := "peddlers", what := "pay fee and post $500 to $10,000 surety bond", amt := "$500 to $10,000", quote := "Peddlers shall pay such fee and" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.12», "e", some 8⟩, rules := [{ kind := .permission, who := "surety", what := "obtain relief from liability by complying with § 141.57", refs := [⟨UsLaw.Cfr.T25.«s141.57», "", none⟩], quote := "Any surety on the bond of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s141_13 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.13», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not operate portable dance, rides, or games without license", scope := "Navajo, Hopi, or Zuni Reservations", quote := "No person may operate a portable" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.13», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "pay fee between $5 and $25 per unit", amt := "$5 to $25 per unit", quote := "licensee shall pay such fee as" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.13», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee", what := "post surety and liability bonds as required by Commissioner", amt := "$5,000 to $50,000", quote := "licensee shall post a surety bond" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.13», "d", some 3⟩, rules := [{ kind := .exemption, who := "amusement companies", what := "exempt from section if tribal contract provides fees and bonds", refs := [⟨UsLaw.Cfr.T25.«s141.13», "c", some 2⟩], quote := "provisions of this section do not" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.13», "e", some 4⟩, rules := [{ kind := .permission, who := "surety", what := "obtain relief from liability by complying with § 141.57", refs := [⟨UsLaw.Cfr.T25.«s141.57», "", none⟩], quote := "Any surety on a bond under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s141_14 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.14», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not purchase livestock from tribal members without special permit", exc := ["enrolled member or wholly member-owned entity"], quote := "No person other than an enrolled" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.14», "b", some 1⟩, rules := [{ kind := .duty, who := "Commissioner", what := "issue permit to fit applicant posting $10,000 bond", amt := "$10,000", quote := "Commissioner shall issue a permit to" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.14», "c", some 2⟩, rules := [{ kind := .permission, who := "surety", what := "obtain relief from liability by complying with § 141.57", refs := [⟨UsLaw.Cfr.T25.«s141.57», "", none⟩], quote := "Any surety on a bond under" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.14», "d", some 3⟩, rules := [{ kind := .exemption, who := "livestock purchaser", what := "purchases at organized public auction exempt from section", quote := "provisions of this section do not" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s162.569», "a", some 0⟩, rules := [{ kind := .power, who := "official to whom appeal is made", what := "require appellant to post appeal bond under part 2", quote := "may require the appellant to post" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.569», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "BIA", what := "require appeal bond for leasehold mortgage decision appeal", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.569», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "BIA", what := "require appeal bond if tribe requests waiver", cond := ["tribe is party to appeal"], quote := "If the tribe is a party" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.569», "b", some 3⟩, rules := [{ kind := .prohibition, who := "appellant", what := "appeal appeal bond decision", quote := "appellant may not appeal the appeal" },
+        { kind := .permission, who := "appellant", what := "request reconsideration of bond decision for extraordinary circumstances", quote := "request that the official to whom" },
+        { kind := .effect, who := "reconsideration decision", what := "final for Department", quote := "Any reconsideration decision is final for" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s141_15 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.15»,
+noncomputable def c_s162_570 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.570»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.15», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "submit self, employees, and agents to tribal court jurisdiction", scope := "Hopi or Zuni Reservation", quote := "each applicant for license under this" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.570», "", none⟩, rules := [{ kind := .permission, who := "parties", what := "amend WSR lease by meeting requirements", refs := [⟨UsLaw.Cfr.T25.«s162.570», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s162.570», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.570», "c", some 2⟩], quote := "parties may amend a WSR lease" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.570», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.570», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.570», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s141_16 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.16»,
+noncomputable def c_s162_571 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.571»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.16», "", none⟩, rules := [{ kind := .duty, who := "seller", what := "mark price plainly and visibly on each article or container", quote := "price of each article offered for" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.571», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "notify all Indian landowners of proposed amendment", exc := ["lease provides otherwise"], quote := "lessee must notify all Indian landowners" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.571», "b", some 1⟩, rules := [{ kind := .duty, who := "Indian landowners", what := "consent to lease amendment under § 162.012", exc := ["lease provides deemed consent or representation"], refs := [⟨UsLaw.Cfr.T25.«s162.012», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.013», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.571», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.571», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.571», "b/3", some 4⟩], quote := "must consent to an amendment of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.571», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.571», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.571», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.571», "c", some 5⟩, rules := [{ kind := .duty, who := "lease", what := "require parties submit execution and mailing proof", cond := ["lease provides for deemed consent"], refs := [⟨UsLaw.Cfr.T25.«s162.571», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.571», "c/1", some 6⟩, ⟨UsLaw.Cfr.T25.«s162.571», "c/2", some 7⟩, ⟨UsLaw.Cfr.T25.«s162.571», "c/3", some 8⟩], quote := "it must require the parties to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.571», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.571», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.571», "c/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.571», "d", some 9⟩, rules := [{ kind := .prohibition, who := "designated representative", what := "negotiate or consent to specified substantive amendments", exc := ["specifically authorized in writing"], refs := [⟨UsLaw.Cfr.T25.«s162.571», "d/1", some 10⟩, ⟨UsLaw.Cfr.T25.«s162.571», "d/2", some 11⟩, ⟨UsLaw.Cfr.T25.«s162.571», "d/3", some 12⟩, ⟨UsLaw.Cfr.T25.«s162.571», "d/4", some 13⟩], quote := "designated representative may not negotiate or" },
+        { kind := .prohibition, who := "Indian landowners", what := "be deemed to have consented to specified amendments", exc := ["specifically authorized in writing"], refs := [⟨UsLaw.Cfr.T25.«s162.571», "d/1", some 10⟩, ⟨UsLaw.Cfr.T25.«s162.571», "d/2", some 11⟩, ⟨UsLaw.Cfr.T25.«s162.571», "d/3", some 12⟩, ⟨UsLaw.Cfr.T25.«s162.571», "d/4", some 13⟩], quote := "Indian landowners may not be deemed" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.571», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.571», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.571», "d/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.571», "d/4", some 13⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s141_17 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.17»,
+noncomputable def c_s162_572 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.572»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.17», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee", what := "keep premises sanitary and avoid contaminating foodstuffs", quote := "Each licensee shall keep both the" },
-        { kind := .prohibition, who := "licensee", what := "not sell goods banned by Federal, tribal, or State authorities", quote := "No licensee may offer for sale" },
-        { kind := .prohibition, who := "licensee", what := "not knowingly offer contaminated food for sale", quote := "No licensee may knowingly offer for" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.17», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "ensure weights and measures conform to applicable standards", refs := [⟨UsLaw.Cfr.T25.«s141.17», "b", some 1⟩], quote := "All weights and measure shall conform" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.17», "c", some 2⟩, rules := [{ kind := .duty, who := "foodhandling employee", what := "complete Indian Health Service foodhandler training before handling food", cond := ["training is available"], quote := "each person working in a reservation" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.17», "d", some 3⟩, rules := [{ kind := .prohibition, who := "reservation business", what := "not employ person with communicable disease as foodhandler", quote := "Any person whom the Service Unit" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.17», "e", some 4⟩, rules := [{ kind := .duty, who := "business", what := "comply with applicable Federal, tribal, and State health regulations", quote := "Each business shall comply with all" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.17», "f", some 5⟩, rules := [{ kind := .effect, who := "section 141.17", what := "does not grant enforcement powers to State agencies", quote := "nothing in this section may be" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.17», "g", some 6⟩, rules := [{ kind := .duty, who := "IHS health officers", what := "make periodic inspections, recommend improvements, and report to Commissioner", quote := "duty of the health officers of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.572», "a", some 0⟩, rules := [{ kind := .duty, who := "BIA", what := "notify parties of receipt date of amendment", when := "upon receiving amendment", quote := "notify the parties of the date" },
+        { kind := .duty, who := "BIA", what := "decide amendment or inform parties additional time needed", when := "within 30 days from receipt", quote := "have 30 days from receipt of" },
+        { kind := .duty, who := "BIA", what := "provide written determination stating basis", quote := "determination whether to approve the amendment" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.572», "b", some 1⟩, rules := [{ kind := .duty, who := "BIA", what := "identify initial concerns and invite 15-day response", cond := ["informing parties additional review time needed"], quote := "letter informing the parties that we" },
+        { kind := .duty, who := "BIA", what := "approve or disapprove amendment", cond := ["informing parties additional review time needed"], when := "within 30 days from sending letter", quote := "have 30 days from sending the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.572», "c", some 2⟩, rules := [{ kind := .effect, who := "amendment", what := "deemed approved to extent consistent with Federal law", cond := ["BIA fails to meet deadlines"], refs := [⟨UsLaw.Cfr.T25.«s162.572», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s162.572», "b", some 1⟩], quote := "amendment is deemed approved to the" },
+        { kind := .effect, who := "inconsistent amendment provisions", what := "severed and unenforceable", cond := ["deemed approved"], exc := ["lease provides otherwise"], quote := "provisions of the amendment that are" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s141_18 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.18»,
+noncomputable def c_s162_573 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.573»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.18», "", none⟩, rules := [{ kind := .duty, who := "licensee", what := "provide authorized employee during business hours for all transactions", when := "during normal business hours", quote := "licensee shall provide during normal business" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_19 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.19», "a", some 0⟩, rules := [{ kind := .permission, who := "reservation business", what := "give negotiable check in addition to currency when cashing drafts", quote := "reservation business may give a fully" },
-        { kind := .prohibition, who := "reservation business", what := "not give scrip, credit, or substitutes when cashing drafts", quote := "reservation business may not give scrip" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.19», "b", some 1⟩, rules := [{ kind := .permission, who := "owner or employee", what := "advise customer cashing draft of outstanding debt obligations", quote := "owner or employee may advise a" },
-        { kind := .prohibition, who := "owner or employee", what := "not withhold draft proceeds on basis of customer debt", quote := "in no event may the owner" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s141_2 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.2», "", none⟩, rules := [{ kind := .effect, who := "part 141 regulations", what := "apply to non-tribal members engaging in retail business", scope := "Navajo, Hopi, and Zuni Reservations", quote := "regulations of this part apply to" },
-        { kind := .exemption, who := "tribal wholly owned and operated businesses", what := "part 141 regulations do not apply", scope := "Navajo, Hopi, and Zuni Reservations", quote := "These regulations do not apply to" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_20 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.20», "a", some 0⟩, rules := [{ kind := .duty, who := "reservation business", what := "pay for Indian goods or services with cash or check", quote := "reservation business shall pay for the" },
-        { kind := .prohibition, who := "reservation business", what := "not pay for Indian goods or services with trade slips", quote := "reservation business may not pay for" },
-        { kind := .duty, who := "reservation business", what := "furnish and retain signed bill of sale for Navajo goods", scope := "Navajo Reservation", quote := "reservation business shall furnish a bill" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.20», "b", some 1⟩, rules := [{ kind := .permission, who := "owner or employee", what := "advise customer selling goods of existing credit obligations", quote := "owner or employee may advise a" },
-        { kind := .prohibition, who := "owner or employee", what := "not withhold sale proceeds on basis of customer debt", quote := "in no event may the owner" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s141_21 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.21», "", none⟩, rules := [{ kind := .duty, who := "licensee", what := "confine reservation trade to license premises", exc := ["buying or selling livestock under § 141.14"], scope := "on the reservation", refs := [⟨UsLaw.Cfr.T25.«s141.14», "", none⟩], quote := "licensee shall confine all trade on" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_22 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.22», "", none⟩, rules := [{ kind := .prohibition, who := "licensee", what := "not lease, sublet, rent, or sell building without approvals", exc := ["approved by Commissioner and tribe"], quote := "No licensee may lease, sublet, rent" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_23 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.23», "", none⟩, rules := [{ kind := .duty, who := "licensee", what := "display prominent notice of business ownership and entity details", quote := "licensee of a reservation business shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_24 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.24», "", none⟩, rules := [{ kind := .duty, who := "licensee", what := "attend semi-annual tribal meeting to respond to customers", when := "upon request of designated tribal official", quote := "each licensee shall attend a semi-annual" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_25 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.25», "", none⟩, rules := [{ kind := .prohibition, who := "owner or employee", what := "not open, withhold, or delay delivery of mail", scope := "reservation business", quote := "No owner or employee of a" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_26 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.26», "", none⟩, rules := [{ kind := .prohibition, who := "licensee", what := "not knowingly trade in pre-1930 artifacts from ruins", quote := "No licensee may knowingly buy, sell" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_27 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.27», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "not introduce or possess imitation Indian handicrafts", scope := "Hopi, Navajo, or Zuni Reservations", quote := "No person may introduce or possess" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_28 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.28», "", none⟩, rules := [{ kind := .prohibition, who := "licensee", what := "not permit gambling on premises of licensed business", scope := "premises of licensed business", quote := "No licensee may permit any person" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_29 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.29», "", none⟩, rules := [{ kind := .prohibition, who := "reservation business owner ineligible to vote in Navajo election", what := "not donate money or goods to Navajo tribal office candidate", quote := "No reservation business owner who is ineligible" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_3 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Annual percentage rate", what := "annual percentage rate determined under 12 CFR 226.5", refs := [⟨UsLaw.Cfr.T12.«s226.5», "", none⟩], quote := "Annual percentage rate means the annual" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Consumer credit transaction", what := "grant of credit or loan primarily for personal purposes", quote := "Consumer credit transaction means a grant" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "c", some 2⟩, rules := [{ kind := .definition, who := "Draft", what := "writing directed to pay meeting five specified criteria", refs := [⟨UsLaw.Cfr.T25.«s141.3», "c/1", some 3⟩, ⟨UsLaw.Cfr.T25.«s141.3», "c/2", some 4⟩, ⟨UsLaw.Cfr.T25.«s141.3», "c/3", some 5⟩, ⟨UsLaw.Cfr.T25.«s141.3», "c/4", some 6⟩, ⟨UsLaw.Cfr.T25.«s141.3», "c/5", some 7⟩], quote := "Draft means a writing that is" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "d", some 8⟩, rules := [{ kind := .definition, who := "Finance charge", what := "cost of credit determined in accordance with 12 CFR 226.4", refs := [⟨UsLaw.Cfr.T12.«s226.4», "", none⟩], quote := "Finance charge means the cost of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "e", some 9⟩, rules := [{ kind := .definition, who := "Firm", what := "corporation or partnership", quote := "Firm means a corporation or a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "f", some 10⟩, rules := [{ kind := .definition, who := "Gross receipts", what := "receipts including cash, wholesale, retail, off-reservation, trades, and loan finance charges", refs := [⟨UsLaw.Cfr.T25.«s141.3», "f/1", some 11⟩, ⟨UsLaw.Cfr.T25.«s141.3», "f/2", some 12⟩, ⟨UsLaw.Cfr.T25.«s141.3», "f/3", some 13⟩, ⟨UsLaw.Cfr.T25.«s141.3», "f/4", some 14⟩, ⟨UsLaw.Cfr.T25.«s141.3», "f/5", some 15⟩, ⟨UsLaw.Cfr.T25.«s141.3», "f/6", some 16⟩], quote := "Gross receipts include the following" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "f/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "f/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "f/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "f/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "f/5", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "f/6", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "g", some 17⟩, rules := [{ kind := .definition, who := "Open end credit", what := "consumer credit under plan permitting purchases, balance privileges, and finance charges", refs := [⟨UsLaw.Cfr.T25.«s141.3», "g/1", some 18⟩, ⟨UsLaw.Cfr.T25.«s141.3», "g/2", some 19⟩, ⟨UsLaw.Cfr.T25.«s141.3», "g/3", some 20⟩], quote := "Open end credit means consumer credit" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "g/1", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "g/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "g/3", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "h", some 21⟩, rules := [{ kind := .definition, who := "Pawnbroker", what := "person lending money secured by deposited personal property", quote := "Pawnbroker means a person whose business" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "i", some 22⟩, rules := [{ kind := .definition, who := "Peddler", what := "person offering goods without a fixed reservation site", scope := "Hopi, Navajo, or Zuni Reservations", quote := "Peddler means a person who offers" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "j", some 23⟩, rules := [{ kind := .definition, who := "Person", what := "natural person, corporation, trust, estate, partnership, cooperative, or association", quote := "Person includes a natural person, a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "k", some 24⟩, rules := [{ kind := .definition, who := "Replacement value", what := "present cost to owner of replacing item equivalently", quote := "Replacement value means the present cost" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.3», "l", some 25⟩, rules := [{ kind := .definition, who := "Reservation business", what := "fixed-site business trading with Indians excluding banks and certain member-owned businesses", scope := "Navajo, Hopi, or Zuni Reservations", quote := "Reservation business means a person that" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s141_30 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.30», "", none⟩, rules := [{ kind := .prohibition, who := "licensee", what := "not refuse service to retaliate for enforcing these regulations", quote := "No licensee may refuse service to any" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_31 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.31», "a", some 0⟩, rules := [{ kind := .prohibition, who := "US Indian Affairs employee", what := "not have any interest in trade with Indian or organization", exc := ["authorized in this section"], quote := "no person employed by the U.S." }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.31», "a/1", some 1⟩, rules := [{ kind := .permission, who := "US Government employee", what := "purchase goods or services from Indian or Indian organization", cond := ["amount involved is $500 or less", "not for profit-making activity"], amt := "$500", quote := "a U.S. Government employee may purchase" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.31», "a/2", some 2⟩, rules := [{ kind := .permission, who := "US Government employee", what := "purchase goods or services from Indian or Indian organization", cond := ["approved by Secretary of the Interior", "not for profit-making activity"], when := "amount involved is greater than $500", amt := "> $500", quote := "a U.S. Government employee may, with" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.31», "b", some 3⟩, rules := [{ kind := .duty, who := "parties to transaction", what := "make lease or sale on sealed bids with required affidavit", exc := ["Commissioner waives requirement on qualifying report"], refs := [⟨UsLaw.Cfr.T25.«s141.31», "b/1", some 4⟩, ⟨UsLaw.Cfr.T25.«s141.31», "b/2", some 5⟩, ⟨UsLaw.Cfr.T25.«s141.31», "b/3", some 6⟩, ⟨UsLaw.Cfr.T25.«s152.5», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s152.5», "c", some 2⟩], quote := "shall be made on sealed bids" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.31», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.31», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.31», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.31», "c", some 7⟩, rules := [{ kind := .exemption, who := "reservation business", what := "contract with Federal Government to provide postal services", scope := "where Government postal service is unavailable", quote := "This section does not prohibit any" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.31», "d", some 8⟩, rules := [{ kind := .exemption, who := "Indian employee", what := "receive benefits from membership in Indian tribe, corporation, or cooperative", quote := "Nothing in this section prohibits an Indian" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.31», "e", some 9⟩, rules := [{ kind := .penalty, who := "violating US Government employee", what := "removal from office and penalty of $5,000", amt := "$5000", quote := "liable to a penalty of five thousand" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s141_32 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.32», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not accept pawns or pledges from an Indian", exc := ["qualified financial institution agent", "or satisfies paragraphs (1) through (3)"], scope := "Navajo, Hopi or Zuni Reservations", refs := [⟨UsLaw.Cfr.T25.«s141.32», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s141.32», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s141.32», "a/3", some 3⟩], quote := "No person may accept pawns or" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.32», "a/1", some 1⟩, rules := [{ kind := .duty, who := "prospective pawnee", what := "hold valid license to operate a reservation business", quote := "Holds a valid license to operate a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.32», "a/2", some 2⟩, rules := [{ kind := .duty, who := "prospective pawnee", what := "hold valid reservation pawnbroker license", quote := "Holds a valid reservation pawnbroker license" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.32», "a/3", some 3⟩, rules := [{ kind := .duty, who := "prospective pawnee", what := "post required bond of at least $25,000 with approved sureties", amt := "$25000", quote := "Posts a bond on a form provided" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.32», "b", some 4⟩, rules := [{ kind := .procedure, who := "applicant for reservation pawnbroker license", what := "apply in writing on form provided by Commissioner", quote := "An applicant for a reservation pawnbroker" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.32», "c", some 5⟩, rules := [{ kind := .effect, who := "bond required by paragraph (a)", what := "run to US to indemnify customers recovering judgment", refs := [⟨UsLaw.Cfr.T25.«s141.32», "a", some 0⟩], quote := "The bond required by paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.32», "d", some 6⟩, rules := [{ kind := .permission, who := "surety on a bond", what := "be relieved of liability by complying with § 141.57", refs := [⟨UsLaw.Cfr.T25.«s141.57», "", none⟩], quote := "Any surety on a bond under this" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.32», "e", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "not accept pawns or pledges after tribal ban becomes effective", when := "after effective date of tribal ordinance", scope := "on the reservation", quote := "No person may accept pawns or pledges" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s162.573», "a", some 0⟩, rules := [{ kind := .power, who := "BIA", what := "disapprove WSR lease amendment only for specified grounds", refs := [⟨UsLaw.Cfr.T25.«s162.573», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.573», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.573», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.573», "a/4", some 4⟩, ⟨UsLaw.Cfr.T25.«s162.573», "a/5", some 5⟩], quote := "disapprove a WSR lease amendment only" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.573», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.573», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.573», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.573», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.573», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.573», "b", some 6⟩, rules := [{ kind := .duty, who := "BIA", what := "defer to landowners' best interest determination", quote := "defer, to the maximum extent possible" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.573», "c", some 7⟩, rules := [{ kind := .prohibition, who := "BIA", what := "unreasonably withhold approval of amendment", quote := "may not unreasonably withhold approval of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s141_33 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.33»,
+noncomputable def c_s162_574 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.574»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.33», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.33», "a/1", some 1⟩, rules := [{ kind := .duty, who := "non-Navajo licensee", what := "pay initial pawnbroker license fee of $200", when := "license is issued before July 1", amt := "$200", refs := [⟨UsLaw.Cfr.T25.«s141.33», "d", some 5⟩], quote := "the licensee shall pay two hundred dollars" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.33», "a/2", some 2⟩, rules := [{ kind := .duty, who := "non-Navajo licensee", what := "pay initial pawnbroker license fee of $100", when := "license issued on or after July 1", amt := "$100", refs := [⟨UsLaw.Cfr.T25.«s141.33», "d", some 5⟩], quote := "the licensee shall pay one hundred dollars" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.33», "b", some 3⟩, rules := [{ kind := .duty, who := "non-Navajo licensed pawnbroker", what := "pay annual license fee of $200", when := "on or before January 10 each year", amt := "$200", refs := [⟨UsLaw.Cfr.T25.«s141.33», "d", some 5⟩], quote := "Each licensed pawnbroker who is not" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.33», "c", some 4⟩, rules := [{ kind := .power, who := "Area Director", what := "determine annual license fee for enrolled Navajo Tribe members", amt := "20% to 100% of nonmember fee", quote := "The Area Director shall determine the annual" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.33», "d", some 5⟩, rules := [{ kind := .procedure, who := "licensee", what := "pay all fees to Area Director for Special Deposits account", quote := "All fees are payable to the Area" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.574», "a", some 0⟩, rules := [{ kind := .permission, who := "lessee", what := "assign WSR lease", cond := ["consent and approval met or under (b)/(c)"], refs := [⟨UsLaw.Cfr.T25.«s162.575», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.576», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.577», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.574», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.574», "c", some 4⟩], quote := "lessee may assign a WSR lease" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.574», "b", some 1⟩, rules := [{ kind := .permission, who := "lessee", what := "assign lease to specified entities without consent/approval", cond := ["lease provides", "BIA notified within 30 days"], refs := [⟨UsLaw.Cfr.T25.«s162.574», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.574», "b/2", some 3⟩], quote := "lessee may assign the lease to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.574», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.574», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.574», "c", some 4⟩, rules := [{ kind := .permission, who := "lessee", what := "assign lease without approval or consent", cond := ["conditions in (c)(1)-(3) met"], refs := [⟨UsLaw.Cfr.T25.«s162.574», "c/1", some 5⟩, ⟨UsLaw.Cfr.T25.«s162.574», "c/2", some 6⟩, ⟨UsLaw.Cfr.T25.«s162.574», "c/3", some 7⟩], quote := "assign the lease without our approval" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.574», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.574», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.574», "c/3", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s141_34 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.34»,
+noncomputable def c_s162_575 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.575»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "", none⟩, rules := [{ kind := .duty, who := "pawnbroker", what := "keep written record of transaction details specified in paragraphs", refs := [⟨UsLaw.Cfr.T25.«s141.34», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s141.34», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s141.34», "c", some 2⟩, ⟨UsLaw.Cfr.T25.«s141.34», "d", some 3⟩, ⟨UsLaw.Cfr.T25.«s141.34», "e", some 4⟩, ⟨UsLaw.Cfr.T25.«s141.34», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s141.34», "g", some 6⟩, ⟨UsLaw.Cfr.T25.«s141.34», "h", some 7⟩, ⟨UsLaw.Cfr.T25.«s141.34», "i", some 8⟩, ⟨UsLaw.Cfr.T25.«s141.34», "j", some 9⟩, ⟨UsLaw.Cfr.T25.«s141.34», "k", some 10⟩, ⟨UsLaw.Cfr.T25.«s141.34», "l", some 11⟩, ⟨UsLaw.Cfr.T25.«s141.34», "m", some 12⟩, ⟨UsLaw.Cfr.T25.«s141.34», "n", some 13⟩, ⟨UsLaw.Cfr.T25.«s141.34», "o", some 14⟩, ⟨UsLaw.Cfr.T25.«s141.34», "p", some 15⟩, ⟨UsLaw.Cfr.T25.«s141.34», "q", some 16⟩, ⟨UsLaw.Cfr.T25.«s141.34», "r", some 17⟩], quote := "Each pawnbroker shall keep a written" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "j", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "k", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "l", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "m", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "n", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "o", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "p", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "q", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.34», "r", some 17⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.575», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "notify all Indian landowners of proposed assignment", exc := ["lease provides otherwise"], quote := "lessee must notify all Indian landowners" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.575», "b", some 1⟩, rules := [{ kind := .duty, who := "Indian landowners", what := "consent to assignment under § 162.012", exc := ["lease provides deemed consent or representation"], refs := [⟨UsLaw.Cfr.T25.«s162.012», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.013», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.575», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.575», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.575», "b/3", some 4⟩], quote := "must consent to an assignment in" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.575», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.575», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.575», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.575», "c", some 5⟩, rules := [{ kind := .duty, who := "lease", what := "require submission of executed assignment and mailing proof", cond := ["lease provides for deemed consent"], refs := [⟨UsLaw.Cfr.T25.«s162.575», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.575», "c/1", some 6⟩, ⟨UsLaw.Cfr.T25.«s162.575», "c/2", some 7⟩, ⟨UsLaw.Cfr.T25.«s162.575», "c/3", some 8⟩], quote := "it must require the parties to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.575», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.575», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.575», "c/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.575», "d", some 9⟩, rules := [{ kind := .duty, who := "lessee", what := "obtain consent of bond or mortgage holders", quote := "lessee must obtain the consent of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s141_35 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.35»,
+noncomputable def c_s162_576 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.576»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.35», "", none⟩, rules := [{ kind := .duty, who := "lender", what := "give borrower written ticket or receipt disclosing transaction details", refs := [⟨UsLaw.Cfr.T25.«s141.35», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s141.35», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s141.35», "c", some 2⟩, ⟨UsLaw.Cfr.T25.«s141.35», "d", some 3⟩, ⟨UsLaw.Cfr.T25.«s141.35», "e", some 4⟩, ⟨UsLaw.Cfr.T25.«s141.35», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s141.35», "g", some 6⟩, ⟨UsLaw.Cfr.T25.«s141.35», "h", some 7⟩, ⟨UsLaw.Cfr.T25.«s141.35», "i", some 8⟩, ⟨UsLaw.Cfr.T25.«s141.35», "j", some 9⟩, ⟨UsLaw.Cfr.T25.«s141.35», "k", some 10⟩], quote := "In all transactions in which pawn is" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.35», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.35», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.35», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.35», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.35», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.35», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.35», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.35», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.35», "i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.35», "j", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.35», "k", some 10⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s141_36 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.36», "", none⟩, rules := [{ kind := .prohibition, who := "pawnbroker", what := "not exceed 24 percent annual finance charge nor assess late charges", amt := "24%", quote := "No pawnbroker may impose an annual" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_37 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.37», "a", some 0⟩, rules := [{ kind := .right, who := "pledgor", what := "prepay unpaid balance in full or part at any time", exc := ["provisions of paragraph (b)"], refs := [⟨UsLaw.Cfr.T25.«s141.37», "b", some 1⟩], quote := "the pledgor may prepay in full" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.37», "b", some 1⟩, rules := [{ kind := .permission, who := "lender", what := "collect earned finance charge or administrative fee on prepayment", amt := "<= max(10% unearned, $2)", quote := "the lender may collect the earned portion" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s162.576», "a", some 0⟩, rules := [{ kind := .duty, who := "BIA", what := "notify parties of assignment receipt date", when := "upon receiving assignment meeting requirements", quote := "notify the parties of the date" },
+        { kind := .duty, who := "BIA", what := "approve or disapprove assignment in writing with basis", cond := ["BIA approval required"], when := "within 30 days from receipt", quote := "have 30 days from receipt of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.576», "b", some 1⟩, rules := [{ kind := .permission, who := "lessee or Indian landowners", what := "take appropriate action under § 162.588", cond := ["BIA does not meet deadlines"], refs := [⟨UsLaw.Cfr.T25.«s162.588», "", none⟩], quote := "lessee or Indian landowners may take" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s141_38 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.38»,
+noncomputable def c_s162_577 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.577»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.38», "a", some 0⟩, rules := [{ kind := .duty, who := "lender", what := "pay loan proceeds only in cash or fully negotiable check", cond := ["secured by pawn and finance charge imposed"], quote := "The proceeds of all loans secured by" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.38», "b", some 1⟩, rules := [{ kind := .duty, who := "lender", what := "set pawn loan period to no less than 12 months", exc := ["modified pursuant to paragraph (c)"], refs := [⟨UsLaw.Cfr.T25.«s141.38», "c", some 2⟩], quote := "The period of all such loans shall" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.38», "c", some 2⟩, rules := [{ kind := .permission, who := "pledgee", what := "declare intention to proceed with pawn sale via notice to pledgor", when := "30 days prior to end of loan period", quote := "Thirty (30) days prior to the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.38», "d", some 3⟩, rules := [{ kind := .duty, who := "pledgee", what := "send required sale notice to pledgor and obtain delivery proof", refs := [⟨UsLaw.Cfr.T25.«s141.38», "c", some 2⟩], quote := "The notice required in paragraph (c)" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.38», "e", some 4⟩, rules := [{ kind := .exemption, who := "business owner", what := "hold pawn longer than original loan period without notice and sale", quote := "Nothing in this section requires the business" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.38», "f", some 5⟩, rules := [{ kind := .prohibition, who := "lender", what := "not impose finance charge after loan period", exc := ["notice given under paragraph (c) or loan refinanced"], refs := [⟨UsLaw.Cfr.T25.«s141.38», "c", some 2⟩, ⟨UsLaw.Cfr.T25.«s141.41», "", none⟩], quote := "no finance charge may be imposed for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.577», "a", some 0⟩, rules := [{ kind := .power, who := "BIA", what := "disapprove assignment of WSR lease", refs := [⟨UsLaw.Cfr.T25.«s162.577», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.577», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.577», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.577», "a/4", some 4⟩, ⟨UsLaw.Cfr.T25.«s162.577», "a/5", some 5⟩, ⟨UsLaw.Cfr.T25.«s162.577», "a/6", some 6⟩], quote := "We may disapprove an assignment" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.577», "a/1", some 1⟩, rules := [{ kind := .effect, who := "BIA", what := "disapprove assignment", cond := ["landowners have not consented", "consent is required"], refs := [⟨UsLaw.Cfr.T25.«s162.577», "a", some 0⟩], quote := "The Indian landowners have not consented" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.577», "a/2", some 2⟩, rules := [{ kind := .effect, who := "BIA", what := "disapprove assignment", cond := ["mortgagees or sureties have not consented"], refs := [⟨UsLaw.Cfr.T25.«s162.577», "a", some 0⟩], quote := "The lessee's mortgagees or sureties have" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.577», "a/3", some 3⟩, rules := [{ kind := .effect, who := "BIA", what := "disapprove assignment", cond := ["lessee is in violation of lease"], refs := [⟨UsLaw.Cfr.T25.«s162.577», "a", some 0⟩], quote := "The lessee is in violation of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.577», "a/4", some 4⟩, rules := [{ kind := .effect, who := "BIA", what := "disapprove assignment", cond := ["assignee does not agree to terms"], refs := [⟨UsLaw.Cfr.T25.«s162.577», "a", some 0⟩], quote := "The assignee does not agree to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.577», "a/5", some 5⟩, rules := [{ kind := .effect, who := "BIA", what := "disapprove assignment", cond := ["requirements of subpart not met"], refs := [⟨UsLaw.Cfr.T25.«s162.577», "a", some 0⟩], quote := "The requirements of this subpart have" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.577», "a/6", some 6⟩, rules := [{ kind := .effect, who := "BIA", what := "disapprove assignment", cond := ["compelling reason protects landowners' best interests"], refs := [⟨UsLaw.Cfr.T25.«s162.577», "a", some 0⟩], quote := "We find a compelling reason to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.577», "b", some 7⟩, rules := [{ kind := .power, who := "BIA", what := "consider adverse value and bond sufficiency", refs := [⟨UsLaw.Cfr.T25.«s162.577», "a/6", some 6⟩, ⟨UsLaw.Cfr.T25.«s162.577», "b/1", some 8⟩, ⟨UsLaw.Cfr.T25.«s162.577», "b/2", some 9⟩], quote := "we may consider whether" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.577», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.577», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.577», "b/2/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.577», "b/2/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.577», "c", some 12⟩, rules := [{ kind := .duty, who := "BIA", what := "defer to landowners' best interest determination", quote := "We will defer, to the maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.577», "d", some 13⟩, rules := [{ kind := .prohibition, who := "BIA", what := "unreasonably withhold approval of assignment", quote := "We may not unreasonably withhold approval" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s141_39 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.39»,
+noncomputable def c_s162_578 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.578»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.39», "a", some 0⟩, rules := [{ kind := .permission, who := "pledgee", what := "proceed with sale of pawn", cond := ["retention period expired and notice sent and received"], refs := [⟨UsLaw.Cfr.T25.«s141.38», "", none⟩], quote := "the pledgee may proceed with the sale" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.39», "b", some 1⟩, rules := [{ kind := .duty, who := "pledgee", what := "sell pawn publicly within 30 days to 12 months post-notice", when := "30 days to 12 months post-notice", quote := "The pawn shall be sold no sooner" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.39», "c", some 2⟩, rules := [{ kind := .right, who := "pledgor", what := "redeem pawn before sale day by tendering principal and charges", quote := "A pledgor may redeem pawn which has" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.39», "d", some 3⟩, rules := [{ kind := .permission, who := "pledgee", what := "buy collateral at own sale", cond := ["customarily sold in recognized market or standardized quotations"], quote := "The pledgee may buy at the pledgee's" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.39», "e", some 4⟩, rules := [{ kind := .prohibition, who := "pledgee", what := "not sell pawn held over 12 months after notice", when := "held > 12 months post-notice", refs := [⟨UsLaw.Cfr.T25.«s141.39», "b", some 1⟩], quote := "Pawn held for more than twelve (12)" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s162.578», "a", some 0⟩, rules := [{ kind := .permission, who := "lessee", what := "sublease WSR lease", refs := [⟨UsLaw.Cfr.T25.«s162.579», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.580», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.581», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.578», "b", some 1⟩], quote := "A lessee may sublease a WSR" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.578», "b", some 1⟩, rules := [{ kind := .permission, who := "lessee", what := "sublease without consent or BIA approval", cond := ["lease provides", "liability remains", "copy provided within 30 days"], refs := [⟨UsLaw.Cfr.T25.«s162.578», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.578», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.578», "b/3", some 4⟩], quote := "The lessee may sublease without meeting" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.578», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.578», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.578», "b/3", some 4⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s141_4 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.4»,
+noncomputable def c_s162_579 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.579»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.4», "a", some 0⟩, rules := [{ kind := .definition, who := "Area Director", what := "BIA Area Director or Joint Use Area Administrator", quote := "Area Director refers to the Area" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.4», "b", some 1⟩, rules := [{ kind := .definition, who := "Commissioner", what := "Commissioner of Indian Affairs or delegated authority", refs := [⟨UsLaw.Usc.T25.«s261», "", none⟩, ⟨UsLaw.Usc.T25.«s262», "", none⟩, ⟨UsLaw.Usc.T25.«s263», "", none⟩, ⟨UsLaw.Usc.T25.«s264», "", none⟩], quote := "Commissioner refers to the Commissioner of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.4», "c", some 2⟩, rules := [{ kind := .definition, who := "Superintendent", what := "BIA Superintendent with jurisdiction over relevant land", quote := "Superintendent refers to the Superintendent of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.4», "d", some 3⟩, rules := [{ kind := .definition, who := "Tribe", what := "tribe having jurisdiction over relevant land", quote := "Tribe refers to the tribe that" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s162.579», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "notify Indian landowners of proposed sublease", exc := ["lease provides otherwise"], quote := "the lessee must notify all Indian" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.579», "b", some 1⟩, rules := [{ kind := .duty, who := "Indian landowners", what := "consent to sublease as new lease", exc := ["lease deems consent, delegates, or designates BIA"], refs := [⟨UsLaw.Cfr.T25.«s162.012», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.013», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.579», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.579», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.579», "b/3", some 4⟩], quote := "must consent to a sublease in" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.579», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.579», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.579», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.579», "c", some 5⟩, rules := [{ kind := .duty, who := "lease", what := "require parties to submit documents to BIA", cond := ["lease provides for deemed consent"], refs := [⟨UsLaw.Cfr.T25.«s162.579», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.579», "c/1", some 6⟩, ⟨UsLaw.Cfr.T25.«s162.579», "c/2", some 7⟩, ⟨UsLaw.Cfr.T25.«s162.579», "c/3", some 8⟩], quote := "it must require the parties to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.579», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.579», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.579», "c/3", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s162_580 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.580»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.580», "a", some 0⟩, rules := [{ kind := .duty, who := "BIA", what := "notify parties of receipt and decide sublease", when := "within 30 days of receipt", quote := "When we receive a sublease that" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.580», "b", some 1⟩, rules := [{ kind := .duty, who := "BIA", what := "identify concerns, invite response, and decide sublease", when := "within 30 days from letter", quote := "Our letter informing parties that we" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.580», "c", some 2⟩, rules := [{ kind := .effect, who := "sublease", what := "deemed approved to extent consistent with law", cond := ["BIA misses deadline"], exc := ["lease provides otherwise"], refs := [⟨UsLaw.Cfr.T25.«s162.580», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s162.580», "b", some 1⟩], quote := "the sublease is deemed approved to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s162_581 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.581»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.581», "a", some 0⟩, rules := [{ kind := .power, who := "BIA", what := "disapprove sublease of WSR lease", refs := [⟨UsLaw.Cfr.T25.«s162.581», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.581», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.581», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.581», "a/4", some 4⟩, ⟨UsLaw.Cfr.T25.«s162.581», "a/5", some 5⟩], quote := "We may disapprove a sublease of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.581», "a/1", some 1⟩, rules := [{ kind := .effect, who := "BIA", what := "disapprove sublease", cond := ["landowners have not consented", "consent is required"], refs := [⟨UsLaw.Cfr.T25.«s162.581», "a", some 0⟩], quote := "The Indian landowners have not consented" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.581», "a/2", some 2⟩, rules := [{ kind := .effect, who := "BIA", what := "disapprove sublease", cond := ["mortgagees or sureties have not consented"], refs := [⟨UsLaw.Cfr.T25.«s162.581», "a", some 0⟩], quote := "The lessee's mortgagees or sureties have" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.581», "a/3", some 3⟩, rules := [{ kind := .effect, who := "BIA", what := "disapprove sublease", cond := ["lessee is in violation of lease"], refs := [⟨UsLaw.Cfr.T25.«s162.581», "a", some 0⟩], quote := "The lessee is in violation of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.581», "a/4", some 4⟩, rules := [{ kind := .effect, who := "BIA", what := "disapprove sublease", cond := ["lessee will not remain liable"], refs := [⟨UsLaw.Cfr.T25.«s162.581», "a", some 0⟩], quote := "The lessee will not remain liable" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.581», "a/5", some 5⟩, rules := [{ kind := .effect, who := "BIA", what := "disapprove sublease", cond := ["compelling reason protects landowners' best interests"], refs := [⟨UsLaw.Cfr.T25.«s162.581», "a", some 0⟩], quote := "We find a compelling reason to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.581», "b", some 6⟩, rules := [{ kind := .power, who := "BIA", what := "consider whether value of premises adversely affected", refs := [⟨UsLaw.Cfr.T25.«s162.581», "a/5", some 5⟩], quote := "we may consider whether the value" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.581», "c", some 7⟩, rules := [{ kind := .duty, who := "BIA", what := "defer to landowners' best interest determination", quote := "We will defer, to the maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.581», "d", some 8⟩, rules := [{ kind := .prohibition, who := "BIA", what := "unreasonably withhold approval of sublease", quote := "We may not unreasonably withhold approval" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s162_582 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.582»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.582», "a", some 0⟩, rules := [{ kind := .permission, who := "lessee", what := "mortgage WSR lease", refs := [⟨UsLaw.Cfr.T25.«s162.583», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.584», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.585», "", none⟩], quote := "A lessee may mortgage a WSR" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.582», "b", some 1⟩, rules := [{ kind := .other, who := "lessee", what := "see 162.574(c) for foreclosure rules", refs := [⟨UsLaw.Cfr.T25.«s162.574», "c", some 4⟩], quote := "Refer to § 162.574(c) for information" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s162_583 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.583»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.583», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "notify Indian landowners of proposed mortgage", exc := ["lease provides otherwise"], quote := "the lessee must notify all Indian" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.583», "b", some 1⟩, rules := [{ kind := .duty, who := "Indian landowners", what := "consent to leasehold mortgage as new lease", exc := ["lease excuses consent, deems, delegates, designates"], refs := [⟨UsLaw.Cfr.T25.«s162.012», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.013», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.583», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.583», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.583», "b/3", some 4⟩, ⟨UsLaw.Cfr.T25.«s162.583», "b/4", some 5⟩], quote := "must consent to a leasehold mortgage" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.583», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.583», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.583», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.583», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.583», "c", some 6⟩, rules := [{ kind := .duty, who := "lease", what := "require parties to submit documents to BIA", cond := ["lease provides for deemed consent"], refs := [⟨UsLaw.Cfr.T25.«s162.583», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.583», "c/1", some 7⟩, ⟨UsLaw.Cfr.T25.«s162.583», "c/2", some 8⟩, ⟨UsLaw.Cfr.T25.«s162.583», "c/3", some 9⟩], quote := "it must require the parties to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.583», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.583», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.583», "c/3", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s162_584 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.584»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.584», "a", some 0⟩, rules := [{ kind := .duty, who := "BIA", what := "notify receipt and decide leasehold mortgage", when := "within 20 days from receipt", quote := "When we receive a leasehold mortgage" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.584», "b", some 1⟩, rules := [{ kind := .permission, who := "lessee", what := "take appropriate action under section 162.588", cond := ["BIA does not meet deadline"], refs := [⟨UsLaw.Cfr.T25.«s162.584», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s162.588», "", none⟩], quote := "the lessee may take appropriate action" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s162_585 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.585»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.585», "a", some 0⟩, rules := [{ kind := .power, who := "BIA", what := "disapprove leasehold mortgage of WSR lease", refs := [⟨UsLaw.Cfr.T25.«s162.585», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.585», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.585», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.585», "a/4", some 4⟩], quote := "We may disapprove a leasehold mortgage" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.585», "a/1", some 1⟩, rules := [{ kind := .effect, who := "BIA", what := "disapprove leasehold mortgage", cond := ["landowners have not consented", "consent is required"], refs := [⟨UsLaw.Cfr.T25.«s162.585», "a", some 0⟩], quote := "The Indian landowners have not consented" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.585», "a/2", some 2⟩, rules := [{ kind := .effect, who := "BIA", what := "disapprove leasehold mortgage", cond := ["mortgagees or sureties have not consented"], refs := [⟨UsLaw.Cfr.T25.«s162.585», "a", some 0⟩], quote := "The lessee's mortgagees or sureties have" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.585», "a/3", some 3⟩, rules := [{ kind := .effect, who := "BIA", what := "disapprove leasehold mortgage", cond := ["requirements of subpart not met"], refs := [⟨UsLaw.Cfr.T25.«s162.585», "a", some 0⟩], quote := "The requirements of this subpart have" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.585», "a/4", some 4⟩, rules := [{ kind := .effect, who := "BIA", what := "disapprove leasehold mortgage", cond := ["compelling reason protects landowners' best interests"], refs := [⟨UsLaw.Cfr.T25.«s162.585», "a", some 0⟩], quote := "We find a compelling reason to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.585», "b", some 5⟩, rules := [{ kind := .power, who := "BIA", what := "consider use of proceeds and mortgage scope", refs := [⟨UsLaw.Cfr.T25.«s162.585», "a/4", some 4⟩, ⟨UsLaw.Cfr.T25.«s162.585», "b/1", some 6⟩, ⟨UsLaw.Cfr.T25.«s162.585», "b/2", some 7⟩], quote := "we may consider whether" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.585», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.585», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.585», "c", some 8⟩, rules := [{ kind := .duty, who := "BIA", what := "defer to landowners' best interest determination", quote := "We will defer, to the maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.585», "d", some 9⟩, rules := [{ kind := .prohibition, who := "BIA", what := "unreasonably withhold leasehold mortgage approval", quote := "We may not unreasonably withhold approval" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s162_586 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.586»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.586», "a", some 0⟩, rules := [{ kind := .effect, who := "WSR lease document", what := "effective upon approval", exc := ["deemed approved", "approval not required"], refs := [⟨UsLaw.Cfr.T25.«s162.586», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.586», "a/2", some 2⟩], quote := "An amendment, assignment, sublease, or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.586», "a/1", some 1⟩, rules := [{ kind := .effect, who := "amendment or sublease", what := "effective 45 days after delivery or letter", cond := ["deemed approved"], refs := [⟨UsLaw.Cfr.T25.«s162.572», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.580», "b", some 1⟩], quote := "becomes effective 45 days from the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.586», "a/2", some 2⟩, rules := [{ kind := .effect, who := "assignment or sublease", what := "effective on specified date or execution", cond := ["approval not required"], refs := [⟨UsLaw.Cfr.T25.«s162.574», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.578», "b", some 1⟩], quote := "becomes effective on the effective date" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.586», "b", some 3⟩, rules := [{ kind := .duty, who := "BIA", what := "provide copies of approved documents", quote := "We will provide copies of approved" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s141_40 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.40»,
+noncomputable def c_s162_587 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.587»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.40», "a", some 0⟩, rules := [{ kind := .duty, who := "seller", what := "deduct listed items from pawn sale proceeds in priority order", refs := [⟨UsLaw.Cfr.T25.«s141.40», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s141.40», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s141.40», "a/3", some 3⟩], quote := "The following items shall be deducted from" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.40», "a/1", some 1⟩, rules := [{ kind := .effect, who := "deduction priority 1", what := "advertising and sale expense not exceeding 10 percent of loan", amt := "<= 10% loan amount", quote := "The expense of advertising and conducting the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.40», "a/2", some 2⟩, rules := [{ kind := .effect, who := "deduction priority 2", what := "principal amount of loan plus accrued finance charges", quote := "The principal amount of the loan, plus" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.40», "a/3", some 3⟩, rules := [{ kind := .effect, who := "deduction priority 3", what := "finance charge at original APR from default to sale date", quote := "The finance charge calculated at the annual" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.40», "b", some 4⟩, rules := [{ kind := .duty, who := "pledgee", what := "send notice of sale details and surplus to pledgor", when := "within 10 days after sale", quote := "Within ten (10) days after the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.40», "c", some 5⟩, rules := [{ kind := .duty, who := "pledgee", what := "pay remaining surplus proceeds over to pledgor or estate", refs := [⟨UsLaw.Cfr.T25.«s141.40», "a", some 0⟩], quote := "Any proceeds of the sale remaining after" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.40», "d", some 6⟩, rules := [{ kind := .effect, who := "sale and proceeds application", what := "extinguish all pledgee rights of action for unpaid loan amounts", quote := "The sale of pledged goods and the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.587», "", none⟩, rules := [{ kind := .duty, who := "BIA", what := "notify parties immediately and advise appeal rights", cond := ["BIA disapproves document"], quote := "we will notify the parties immediately" }] }],
+    worded := [none] }
 
-noncomputable def c_s141_41 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.41»,
+noncomputable def c_s162_588 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.588»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.41», "a", some 0⟩, rules := [{ kind := .permission, who := "parties to pawn agreement", what := "refinance pawn agreement by mutual agreement", quote := "Any pawn agreement may be refinanced, either" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.41», "b", some 1⟩, rules := [{ kind := .duty, who := "lender", what := "issue new ticket or receipt and comply with disclosure rules", quote := "Such refinancing constitutes a new transaction for" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.41», "c", some 2⟩, rules := [{ kind := .prohibition, who := "lender", what := "not exceed maximum finance charge rate under § 141.36", refs := [⟨UsLaw.Cfr.T25.«s141.36», "", none⟩], quote := "The rate of the additional finance charge" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.41», "d", some 3⟩, rules := [{ kind := .prohibition, who := "lender", what := "not exceed sum of permissible prepayment and extension finance charges", refs := [⟨UsLaw.Cfr.T25.«s141.41», "d/1", some 4⟩, ⟨UsLaw.Cfr.T25.«s141.41», "d/2", some 5⟩, ⟨UsLaw.Cfr.T25.«s141.37», "", none⟩], quote := "The total finance charges in a refinancing" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.41», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.41», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.41», "e", some 6⟩, rules := [{ kind := .effect, who := "refinanced pawn transaction", what := "default and sale procedures apply as to original pawn transaction", quote := "The default and sale procedures of this" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.588», "a", some 0⟩, rules := [{ kind := .permission, who := "parties", what := "file notice to compel with Regional Director", cond := ["Superintendent misses decision deadline"], quote := "the parties may file a written" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.588», "b", some 1⟩, rules := [{ kind := .duty, who := "Regional Director", what := "decide or order Superintendent decision", when := "within 15 days from receiving notice", refs := [⟨UsLaw.Cfr.T25.«s162.588», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.588», "b/2", some 3⟩], quote := "The Regional Director has 15 days" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.588», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.588», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.588», "c", some 4⟩, rules := [{ kind := .permission, who := "parties", what := "file notice to compel with BIA Director", cond := ["Regional Director or Superintendent misses deadline"], refs := [⟨UsLaw.Cfr.T25.«s162.588», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.588», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.588», "c/1", some 5⟩, ⟨UsLaw.Cfr.T25.«s162.588», "c/2", some 6⟩, ⟨UsLaw.Cfr.T25.«s162.588», "c/3", some 7⟩], quote := "The parties may file a written" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.588», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.588», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.588», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.588», "d", some 8⟩, rules := [{ kind := .duty, who := "BIA Director", what := "decide or order official to decide", when := "within 15 days from receiving notice", refs := [⟨UsLaw.Cfr.T25.«s162.588», "d/1", some 9⟩, ⟨UsLaw.Cfr.T25.«s162.588», "d/2", some 10⟩], quote := "The BIA Director has 15 days" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.588», "d/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.588», "d/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.588», "e", some 11⟩, rules := [{ kind := .duty, who := "BIA Director", what := "issue decision", cond := ["official does not issue decision ordered"], when := "within 15 days from order expiration", refs := [⟨UsLaw.Cfr.T25.«s162.588», "d/2", some 10⟩], quote := "then the BIA Director must issue" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.588», "f", some 12⟩, rules := [{ kind := .permission, who := "parties", what := "file appeal to IBIA from BIA inaction", cond := ["Director does not meet deadline"], refs := [⟨UsLaw.Cfr.T25.«s162.588», "d", some 8⟩, ⟨UsLaw.Cfr.T25.«s162.588», "e", some 11⟩], quote := "The parties may file an appeal" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.588», "g", some 13⟩, rules := [{ kind := .exemption, who := "BIA official inaction", what := "25 CFR 2.8 does not apply", scope := "under this subpart", quote := "The provisions of 25 CFR 2.8" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s141_42 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.42»,
+noncomputable def c_s162_589 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.589»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.42», "a", some 0⟩, rules := [{ kind := .prohibition, who := "pledgee", what := "not deny redemption solely for lack of ticket if described", quote := "Redemption may not be denied on the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.42», "b", some 1⟩, rules := [{ kind := .prohibition, who := "lender", what := "not impose additional charges for loss of pawn ticket", quote := "No additional charges may be imposed for" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s162.589», "a", some 0⟩, rules := [{ kind := .power, who := "BIA", what := "enter leased premises to determine lease compliance", quote := "We may enter the leased premises" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.589», "b", some 1⟩, rules := [{ kind := .duty, who := "BIA", what := "promptly initiate investigation of lease violation", cond := ["landowner notifies BIA of violation"], quote := "we will promptly initiate an appropriate" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s141_43 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.43»,
+noncomputable def c_s162_590 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.590»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.43», "", none⟩, rules := [{ kind := .duty, who := "pledgee", what := "apply redemption payments toward pawn redemption and allow redemption", quote := "If the pledgor tenders payment to be" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.590», "a", some 0⟩, rules := [{ kind := .permission, who := "WSR tribal lease", what := "provide negotiated remedies including lease termination", refs := [⟨UsLaw.Cfr.T25.«s162.590», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.590», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.590», "a/3", some 3⟩], quote := "A WSR lease of tribal land" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.590», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "lease termination", what := "BIA approval of termination not required", cond := ["lease provides termination power"], scope := "tribal land", refs := [⟨UsLaw.Cfr.T25.«s162.590», "a", some 0⟩], quote := "BIA approval of the termination is" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.590», "a/2", some 2⟩, rules := [{ kind := .effect, who := "lease termination", what := "effective without BIA cancellation", cond := ["lease provides termination power"], scope := "tribal land", refs := [⟨UsLaw.Cfr.T25.«s162.590», "a", some 0⟩], quote := "The termination is effective without BIA" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.590», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Indian landowners", what := "notify BIA of termination for LTRO recording", cond := ["lease provides termination power"], scope := "tribal land", refs := [⟨UsLaw.Cfr.T25.«s162.590», "a", some 0⟩], quote := "The Indian landowners must notify us" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.590», "b", some 4⟩, rules := [{ kind := .permission, who := "WSR individual lease", what := "provide negotiated remedies specifying exercise manner", refs := [⟨UsLaw.Cfr.T25.«s162.012», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.590», "b/1", some 5⟩, ⟨UsLaw.Cfr.T25.«s162.590», "b/2", some 6⟩], quote := "A WSR lease of individually owned" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.590», "b/1", some 5⟩, rules := [{ kind := .duty, who := "BIA", what := "concur with termination to ensure required consent", cond := ["lease provides termination power"], scope := "individually owned Indian land", refs := [⟨UsLaw.Cfr.T25.«s162.590», "b", some 4⟩], quote := "BIA concurrence with the termination is" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.590», "b/2", some 6⟩, rules := [{ kind := .duty, who := "BIA", what := "record termination in LTRO", cond := ["lease provides termination power"], scope := "individually owned Indian land", refs := [⟨UsLaw.Cfr.T25.«s162.590», "b", some 4⟩], quote := "BIA will record the termination in" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.590», "c", some 7⟩, rules := [{ kind := .duty, who := "parties", what := "notify surety or mortgagee of lease termination", quote := "The parties must notify any surety" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.590», "d", some 8⟩, rules := [{ kind := .effect, who := "negotiated remedies", what := "apply in addition to or instead of cancellation", quote := "Negotiated remedies may apply in addition" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.590», "e", some 9⟩, rules := [{ kind := .permission, who := "WSR lease", what := "provide dispute resolution by tribal or other forum", quote := "A WSR lease may provide that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s141_44 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.44»,
+noncomputable def c_s162_591 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.591»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.44», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee lending on pledge", what := "maintain invault all risk insurance based on monthly replacement value", quote := "Any licensee under this part who lends" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.44», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "keep policy available for inspection and file copy with Commissioner", quote := "A copy of the insurance policy shall" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s162.591», "a", some 0⟩, rules := [{ kind := .duty, who := "BIA", what := "follow violation procedures", cond := ["no deferral to dispute proceedings"], refs := [⟨UsLaw.Cfr.T25.«s162.590», "e", some 9⟩, ⟨UsLaw.Cfr.T25.«s162.591», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.591», "c", some 8⟩], quote := "we will follow the procedures in" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.591», "b", some 1⟩, rules := [{ kind := .duty, who := "BIA", what := "send notice of non-monetary violation", cond := ["lease violation determined"], refs := [⟨UsLaw.Cfr.T25.«s162.591», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.591», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.591», "b/3", some 7⟩], quote := "we will promptly send the lessee" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.591», "b/1", some 2⟩, rules := [{ kind := .duty, who := "BIA", what := "send violation notice copy or constructive notice", scope := "tribal land or individually owned land", refs := [⟨UsLaw.Cfr.T25.«s162.591», "b", some 1⟩], quote := "We will send a copy of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.591», "b/2", some 3⟩, rules := [{ kind := .duty, who := "notice of violation", what := "advise cure, dispute, or extension options", when := "within 10 business days of receipt", refs := [⟨UsLaw.Cfr.T25.«s162.591», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.591», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T25.«s162.591», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T25.«s162.591», "b/2/iii", some 6⟩], quote := "The notice of violation will advise" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.591», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.591», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.591», "b/2/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.591», "b/3", some 7⟩, rules := [{ kind := .power, who := "notice of violation", what := "order lessee to cease operations under lease", refs := [⟨UsLaw.Cfr.T25.«s162.591», "b", some 1⟩], quote := "The notice of violation may order" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.591», "c", some 8⟩, rules := [{ kind := .duty, who := "BIA", what := "issue notice of violation for payment failure", refs := [⟨UsLaw.Cfr.T25.«s162.591», "c/1", some 9⟩, ⟨UsLaw.Cfr.T25.«s162.591», "c/2", some 12⟩, ⟨UsLaw.Cfr.T25.«s162.591», "c/3", some 13⟩], quote := "we will issue a notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.591», "c/1", some 9⟩, rules := [{ kind := .duty, who := "BIA", what := "send payment violation notice by certified mail", refs := [⟨UsLaw.Cfr.T25.«s162.591», "c", some 8⟩, ⟨UsLaw.Cfr.T25.«s162.591», "c/1/i", some 10⟩, ⟨UsLaw.Cfr.T25.«s162.591», "c/1/ii", some 11⟩], quote := "We will send the lessees and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.591», "c/1/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.591», "c/1/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.591», "c/2", some 12⟩, rules := [{ kind := .duty, who := "BIA", what := "send payment violation copy or constructive notice", scope := "tribal land or individually owned land", refs := [⟨UsLaw.Cfr.T25.«s162.591», "c", some 8⟩], quote := "We will send a copy of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.591», "c/3", some 13⟩, rules := [{ kind := .duty, who := "notice of violation", what := "require lessee to provide proof of payment", refs := [⟨UsLaw.Cfr.T25.«s162.591», "c", some 8⟩], quote := "The notice of violation will require" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.591», "d", some 14⟩, rules := [{ kind := .duty, who := "lessee", what := "continue responsibility for obligations until lease ends", quote := "The lessee and its sureties will" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s162_592 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.592»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.592», "a", some 0⟩, rules := [{ kind := .duty, who := "BIA", what := "consult landowners and determine violation response", cond := ["lessee fails to cure or prove payment"], refs := [⟨UsLaw.Cfr.T25.«s162.592», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.592», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s162.592», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.592», "a/4", some 4⟩], quote := "we will consult with the tribe" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.592», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.592», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.592», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.592», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.592», "b", some 5⟩, rules := [{ kind := .power, who := "BIA", what := "take action to recover unpaid compensation", refs := [⟨UsLaw.Cfr.T25.«s162.592», "b/1", some 6⟩, ⟨UsLaw.Cfr.T25.«s162.592», "b/2", some 7⟩], quote := "we may take action to recover" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.592», "b/1", some 6⟩, rules := [{ kind := .exemption, who := "BIA", what := "cancellation or further notice not required", refs := [⟨UsLaw.Cfr.T25.«s162.592», "b", some 5⟩], quote := "We do not have to cancel" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.592», "b/2", some 7⟩, rules := [{ kind := .power, who := "BIA", what := "recover unpaid compensation after lease cancellation", refs := [⟨UsLaw.Cfr.T25.«s162.592», "b", some 5⟩], quote := "We may still take action to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.592», "c", some 8⟩, rules := [{ kind := .duty, who := "BIA", what := "send cancellation letter and notify landowners", cond := ["BIA decides to cancel lease"], when := "within 5 business days of decision", refs := [⟨UsLaw.Cfr.T25.«s162.592», "c/1", some 9⟩, ⟨UsLaw.Cfr.T25.«s162.592», "c/2", some 10⟩, ⟨UsLaw.Cfr.T25.«s162.592», "c/3", some 11⟩, ⟨UsLaw.Cfr.T25.«s162.592», "c/4", some 12⟩, ⟨UsLaw.Cfr.T25.«s162.592», "c/5", some 13⟩], quote := "we will send the lessee and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.592», "c/1", some 9⟩, rules := [{ kind := .duty, who := "cancellation letter", what := "explain grounds for cancellation", refs := [⟨UsLaw.Cfr.T25.«s162.592», "c", some 8⟩], quote := "Explain the grounds for cancellation" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.592», "c/2", some 10⟩, rules := [{ kind := .duty, who := "cancellation letter", what := "notify unpaid compensation and late charges due", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T25.«s162.592», "c", some 8⟩], quote := "notify the lessee of the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.592», "c/3", some 11⟩, rules := [{ kind := .duty, who := "cancellation letter", what := "notify appeal rights and possible appeal bond", refs := [⟨UsLaw.Cfr.T25.«s162.592», "c", some 8⟩], quote := "Notify the lessee of the lessee's" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.592», "c/4", some 12⟩, rules := [{ kind := .duty, who := "cancellation letter", what := "order vacation within 31 days unless appealed", refs := [⟨UsLaw.Cfr.T25.«s162.592», "c", some 8⟩], quote := "Order the lessee to vacate the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.592», "c/5", some 13⟩, rules := [{ kind := .duty, who := "cancellation letter", what := "order lessee actions BIA deems necessary", refs := [⟨UsLaw.Cfr.T25.«s162.592», "c", some 8⟩], quote := "Order the lessee to take any" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.592», "d", some 14⟩, rules := [{ kind := .power, who := "BIA", what := "invoke other remedies under lease", quote := "We may invoke any other remedies" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s162_593 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.593»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.593», "a", some 0⟩, rules := [{ kind := .effect, who := "late payment charges", what := "apply as specified in lease; unpaid is violation", quote := "Late payment charges will apply as" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.593», "b", some 1⟩, rules := [{ kind := .power, who := "BIA", what := "assess special fees covering administrative costs", cond := ["compensation delinquent"], amt := "$50.00 dishonored check, $15.00 notice letter, 18% balance", quote := "We may assess the following special" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s141_45 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.45»,
+noncomputable def c_s162_594 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.594»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.45», "", none⟩, rules := [{ kind := .duty, who := "reservation business offering non-pawn credit", what := "provide application, decide within 30 days, and notify customer", when := "within 30 days of application", quote := "Any reservation business offering credit which is" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s162.594», "", none⟩, rules := [{ kind := .right, who := "Indian landowners", what := "receive payment rights unless lease allocates otherwise", quote := "the Indian landowners will be entitled" }] }],
     worded := [none] }
 
-noncomputable def c_s141_46 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.46»,
+noncomputable def c_s162_595 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.595»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.46», "", none⟩, rules := [{ kind := .duty, who := "lender", what := "provide written disclosure statement containing required credit terms", when := "upon approval of credit application", refs := [⟨UsLaw.Cfr.T25.«s141.46», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s141.46», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s141.46», "c", some 2⟩, ⟨UsLaw.Cfr.T25.«s141.46», "d", some 3⟩, ⟨UsLaw.Cfr.T25.«s141.46», "e", some 4⟩, ⟨UsLaw.Cfr.T25.«s141.46», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s141.46», "g", some 6⟩, ⟨UsLaw.Cfr.T25.«s141.46», "h", some 7⟩, ⟨UsLaw.Cfr.T25.«s141.46», "h/i", some 8⟩], quote := "Upon approval of a credit application the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.46», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.46», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.46», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.46», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.46», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.46», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.46», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.46», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.46», "h/i", some 8⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.595», "a", some 0⟩, rules := [{ kind := .effect, who := "WSR lease cancellation", what := "effective 31 days from receipt or 41 mailed", quote := "A cancellation involving a WSR lease" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.595», "b", some 1⟩, rules := [{ kind := .effect, who := "WSR lease cancellation", what := "ineffective if appealed unless made immediately effective", quote := "The cancellation decision will not be" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s141_47 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.47»,
+noncomputable def c_s162_596 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.596»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.47», "", none⟩, rules := [{ kind := .duty, who := "licensee", what := "issue monthly billing statement containing required credit information", when := "monthly", refs := [⟨UsLaw.Cfr.T25.«s141.47», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s141.47», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s141.47», "c", some 2⟩, ⟨UsLaw.Cfr.T25.«s141.47», "d", some 3⟩, ⟨UsLaw.Cfr.T25.«s141.47», "e", some 4⟩, ⟨UsLaw.Cfr.T25.«s141.47», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s141.47», "g", some 6⟩], quote := "On all credit accounts on which a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.47», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.47», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.47», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.47», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.47», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.47», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.47», "g", some 6⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s141_48 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.48»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.48», "", none⟩, rules := [{ kind := .duty, who := "lender", what := "make disclosures in writing and translate orally for non-English speakers", refs := [⟨UsLaw.Cfr.T25.«s141.46», "", none⟩, ⟨UsLaw.Cfr.T25.«s141.47», "", none⟩], quote := "Disclosure required by §§ 141.46 and" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s162.596», "", none⟩, rules := [{ kind := .power, who := "BIA", what := "treat holdover as trespass and recover possession", exc := ["landowners negotiating good faith for lease"], refs := [⟨UsLaw.Cfr.T25.«s162.012», "", none⟩], quote := "we may treat the unauthorized possession" }] }],
     worded := [none] }
 
-noncomputable def c_s141_49 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.49»,
+noncomputable def c_s162_597 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.597»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.49», "", none⟩, rules := [{ kind := .prohibition, who := "reservation business", what := "not charge finance charge exceeding principal plus 24 percent annually", amt := "24%", quote := "No reservation business may take or receive" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s162.597», "a", some 0⟩, rules := [{ kind := .effect, who := "appeal bond provisions in part 2", what := "apply to appeals from cancellation decisions", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T25.«s162.597», "b", some 1⟩], quote := "the appeal bond provisions in part" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.597», "b", some 1⟩, rules := [{ kind := .prohibition, who := "lessee", what := "appeal appeal bond decision", quote := "The lessee may not appeal the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s162_598 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.598»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.598», "", none⟩, rules := [{ kind := .duty, who := "BIA", what := "issue appeal decision", when := "within 60 days of pleadings receipt", quote := "BIA will issue a decision on" }] }],
     worded := [none] }
 
-noncomputable def c_s141_5 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.5»,
+noncomputable def c_s162_599 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.599»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.5», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not own or lease reservation business without license", quote := "No person may own or lease" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.5», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "apply in writing on Commissioner's form providing specified details", refs := [⟨UsLaw.Cfr.T25.«s141.5», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s141.5», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s141.5», "b/3", some 4⟩, ⟨UsLaw.Cfr.T25.«s141.5», "b/4", some 5⟩, ⟨UsLaw.Cfr.T25.«s141.5», "b/5", some 6⟩], quote := "applicant shall apply in writing on" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.5», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.5», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.5», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.5», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.5», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.5», "c", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish capital, lender, and contract information", when := "upon request of Commissioner", refs := [⟨UsLaw.Cfr.T25.«s141.5», "c/1", some 8⟩, ⟨UsLaw.Cfr.T25.«s141.5», "c/2", some 9⟩, ⟨UsLaw.Cfr.T25.«s141.5», "c/3", some 10⟩], quote := "Upon the request of the Commissioner" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.5», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.5», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.5», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.5», "d", some 11⟩, rules := [{ kind := .duty, who := "Commissioner", what := "keep confidential applicant information affecting competitive position", quote := "Information that if released might adversely" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s162.599», "", none⟩, rules := [{ kind := .effect, who := "abandonment", what := "treated as violation of WSR lease", quote := "we will treat the abandonment as" }] }],
+    worded := [none] }
+
+noncomputable def c_s162_600 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.600»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.600», "a", some 0⟩, rules := [{ kind := .permission, who := "competent Crow Indians", what := "lease their and minor children's trust lands without approval", quote := "may lease their trust lands" },
+        { kind := .permission, who := "competent Crow Indians", what := "authorize Secretary to lease or assist in leasing", quote := "may authorize the Secretary to lease" },
+        { kind := .procedure, who := "Bureau of Indian Affairs", what := "make appropriate notice of leasing authorization a matter of record", when := "authorization exercised", quote := "notice of such action shall be made" },
+        { kind := .effect, who := "general regulations of part 162", what := "apply to leasing of competent Crow Indian trust lands", when := "Secretary authorized to lease", refs := [⟨UsLaw.Cfr.T25.«s162.600», "a", some 0⟩], quote := "general regulations contained in this part" },
+        { kind := .duty, who := "parties to lease", what := "obtain approval of Secretary", cond := ["signed by non-competent Indians or multi-devisee lands"], refs := [⟨UsLaw.Cfr.T25.«s162.600», "a", some 0⟩], quote := "Approval of the Secretary is required" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.600», "b", some 1⟩, rules := [{ kind := .prohibition, who := "lessor and lessee", what := "lease for farming or grazing exceeding statutory term limits", amt := "5 years or 10 years", quote := "no lease for farming or grazing" },
+        { kind := .prohibition, who := "lessor and lessee", what := "provide lessee preference right extending encumbrance beyond statutory term", quote := "No such lease shall provide the lessee" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.600», "c", some 2⟩, rules := [{ kind := .duty, who := "parties to lease", what := "record leases entered into by competent Crow Indians at Agency", refs := [⟨UsLaw.Cfr.T25.«s162.600», "a", some 0⟩], quote := "must be recorded at the Crow Agency" },
+        { kind := .effect, who := "recording at Crow Agency", what := "constitutes notice to all persons", refs := [⟨UsLaw.Cfr.T25.«s162.600», "c", some 2⟩], quote := "Such recording shall constitute notice to" },
+        { kind := .prohibition, who := "Agency recording official", what := "record leases violating statutory limits or executed beyond advance deadlines", quote := "will not be recorded" },
+        { kind := .prohibition, who := "Agency recording official", what := "record lease not in accordance with approved tribal program instrument", quote := "will be returned without recordation" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.600», "d", some 3⟩, rules := [{ kind := .procedure, who := "Agency recording official", what := "record lease and notify lessee and lessor upon discovering specified condition", refs := [⟨UsLaw.Cfr.T25.«s162.600», "d/1", some 4⟩, ⟨UsLaw.Cfr.T25.«s162.600», "d/2", some 5⟩, ⟨UsLaw.Cfr.T25.«s162.600», "d/3", some 6⟩, ⟨UsLaw.Cfr.T25.«s162.600», "d/4", some 7⟩], quote := "leases will be recorded but the lessee" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.600», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.600», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.600», "d/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.600», "d/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.600», "e", some 8⟩, rules := [{ kind := .right, who := "adult competent Crow Indian", what := "have full responsibility for obtaining lease compliance", quote := "shall have the full responsibility for obtaining" },
+        { kind := .power, who := "Secretary", what := "take action to assure conservation and protection of trust lands", quote := "assure conservation and protection of these" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.600», "f", some 9⟩, rules := [{ kind := .effect, who := "competent Crow Indian leases", what := "subject to permits, leases, and grants for minerals or rights-of-way", quote := "subject to the right to issue" },
+        { kind := .duty, who := "issuing authority", what := "give due consideration to interests and damages of lessees", when := "issuing mineral permits or rights-of-way", quote := "due consideration will be given to" },
+        { kind := .power, who := "Secretary", what := "determine final amount of damages in dispute", when := "dispute over damages arises", quote := "determination will be final as to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s162_601 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.601», "", none⟩, rules := [{ kind := .permission, who := "Fort Belknap Indian Reservation", what := "lease allotted and tribal lands for sugar beets and crops", amt := "not to exceed 20,000 acres, <= 10 years", scope := "Fort Belknap Reservation, Montana", quote := "may be leased for the culture" }] }],
+    worded := [none] }
+
+noncomputable def c_s162_602 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.602»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.602», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "lease restricted lands for benefit of owners", cond := ["owners not making beneficial use"], scope := "Cabazon, Augustine, Torres-Martinez Reservations", quote := "may be leased by the Secretary in" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.602», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "file lease for record in county recorder's office and pay cost", scope := "Cabazon, Augustine, Torres-Martinez Reservations", quote := "shall be filed for record in" },
+        { kind := .duty, who := "lessee", what := "file copy of lease with water district", scope := "Cabazon, Augustine, Torres-Martinez Reservations", quote := "copy of each such lease shall" },
+        { kind := .duty, who := "parties to lease", what := "include provision requiring lessee to pay all irrigation charges", scope := "Cabazon, Augustine, Torres-Martinez Reservations", quote := "All such leases shall include a" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s162_603 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.603»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.603», "a", some 0⟩, rules := [{ kind := .effect, who := "regulations in part 162", what := "apply when leases made under 1955 Act", scope := "San Xavier, Salt River Pima-Maricopa", quote := "regulations in part 162 apply" },
+        { kind := .exemption, who := "mining leases on Indian lands", what := "Act of November 2, 1966 not applicable", quote := "1966 Act does not apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.603», "b", some 1⟩, rules := [{ kind := .permission, who := "parties to lease", what := "make leases under 1966 Act for up to 99 years", cond := ["public, religious, educational, recreational, residential, or business"], amt := "not to exceed 99 years", quote := "may be made for terms of" },
+        { kind := .prohibition, who := "parties to lease", what := "make grazing or non-substantial investment farming leases exceeding 10 years", amt := "<= 10 years", quote := "shall not exceed ten years" },
+        { kind := .prohibition, who := "parties to lease", what := "make substantial investment farming leases exceeding 40 years", amt := "<= 40 years", quote := "shall not exceed 40 years" },
+        { kind := .prohibition, who := "parties to lease", what := "include renewal option extending total term beyond maximum term", refs := [⟨UsLaw.Cfr.T25.«s162.603», "b", some 1⟩], quote := "No lease shall contain an option" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.603», "c", some 2⟩, rules := [{ kind := .duty, who := "parties to lease", what := "include covenant against waste, nuisance, or health/property hazard", quote := "Every lease under the 1966 Act" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.603», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify contiguous municipality of proposed lease affecting its governmental interests", cond := ["proposed lease substantially affects municipality"], amt := "<= 30 days for comments", quote := "shall notify the appropriate authority of" },
+        { kind := .power, who := "Secretary", what := "furnish municipality lease outline and consider its comments", cond := ["municipality notified of proposed lease"], quote := "may, in his discretion, furnish such" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.603», "e", some 4⟩, rules := [{ kind := .effect, who := "part 162 regulations", what := "apply to 1966 Act leases unless inconsistent with section", refs := [⟨UsLaw.Cfr.T25.«s162.603», "", none⟩], quote := "apply to leases made under the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.603», "f", some 5⟩, rules := [{ kind := .prohibition, who := "any person", what := "authorize development detracting from Mission San Xavier del Bac", quote := "Nothing in the 1966 Act" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s162_701 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.701»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.701», "a", some 0⟩, rules := [{ kind := .definition, who := "records property of the United States", what := "records satisfying trust function requirements of (a)(1) and (a)(2)", refs := [⟨UsLaw.Cfr.T25.«s162.701», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.701», "a/2", some 2⟩], quote := "Records are the property of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.701», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.701», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.701», "b", some 3⟩, rules := [{ kind := .definition, who := "tribal property records", what := "non-(a) records made or received conducting business with DOI", refs := [⟨UsLaw.Cfr.T25.«s162.701», "a", some 0⟩], quote := "are the property of the tribe" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s162_702 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.702»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.702», "a", some 0⟩, rules := [{ kind := .duty, who := "organization having 162.701(a) records", what := "preserve records under approved Departmental records retention procedures", refs := [⟨UsLaw.Cfr.T25.«s162.701», "a", some 0⟩], quote := "must preserve the records in accordance" },
+        { kind := .effect, who := "162.701(a) records and practices", what := "subject to inspection by Secretary and Archivist of United States", refs := [⟨UsLaw.Cfr.T25.«s162.701», "a", some 0⟩], quote := "subject to inspection by the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.702», "b", some 1⟩, rules := [{ kind := .other, who := "tribe or tribal organization", what := "should preserve 162.701(b) records for period authorized by Archivist", refs := [⟨UsLaw.Cfr.T25.«s162.701», "b", some 3⟩], quote := "should preserve the records identified in" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s162_703 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s162.703»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s162.703», "", none⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "conduct or sponsor collection of information without valid OMB number", quote := "Federal agency may not conduct or" },
+        { kind := .exemption, who := "any person", what := "need not respond to information collection lacking valid OMB number", quote := "not required to respond to, a" }] }],
+    worded := [none] }
+
+noncomputable def c_s163_1 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "", none⟩, rules := [{ kind := .definition, who := "Advance deposits", what := "contract-required deposits in advance of cutting furnished to maintain operating balance", quote := "contract-required deposits in advance of cutting" },
+        { kind := .definition, who := "Advance payments", what := "non-refundable partial payments of estimated value of timber to be cut", quote := "non-refundable partial payments of the estimated" },
+        { kind := .procedure, who := "purchaser", what := "furnish advance payments within 30 days of contract approval and prior to cutting", when := "within 30 days of contract approval and prior to cutting", quote := "Payments are furnished within 30 days" },
+        { kind := .effect, who := "Advance payments", what := "normally 25 percent of estimated value on each allotment", amt := "25 percent", quote := "Advance payments are normally 25 percent" },
+        { kind := .permission, who := "Secretary", what := "require advance payments for tribal land", quote := "Advance payments may be required for" },
+        { kind := .definition, who := "Alaska Native", what := "native defined in section 3(b) of ANCSA", refs := [⟨UsLaw.Usc.T43.«s1604», "", none⟩], quote := "native as defined in section 3(b)" },
+        { kind := .definition, who := "ANCSA corporation", what := "profit and non-profit corporations established pursuant to ANCSA", refs := [⟨UsLaw.Usc.T43.«s1604», "", none⟩], quote := "both profit and non-profit corporations established" },
+        { kind := .definition, who := "Approval", what := "authorization by Secretary, Area Director, Superintendent, tribe or individual Indian", quote := "authorization by the Secretary, Area Director" },
+        { kind := .definition, who := "Approving officer", what := "officer approving instruments of sale or authorized representative", quote := "officer approving instruments of sale for forest" },
+        { kind := .definition, who := "Authorized representative", what := "individual or entity empowered under direct, clear, specific delegation", quote := "individual or entity duly empowered to" },
+        { kind := .definition, who := "Authorized tribal representative", what := "individual or entity empowered under delegation from Indian tribe", quote := "individual or entity duly empowered to make decisions under a direct, clear, and specific delegation of authority from an Indian tribe." },
+        { kind := .definition, who := "Beneficial owner", what := "individual or entity holding ownership interest in Indian land", quote := "individual or entity who holds an" },
+        { kind := .definition, who := "Bid deposit", what := "deposit with bid furnished by prospective purchasers", quote := "deposit with bid furnished by prospective" },
+        { kind := .effect, who := "bid deposit of successful bidder", what := "becomes portion of advance deposit or installment payment at execution", when := "At contract execution", quote := "bid deposit of the successful bidder" },
+        { kind := .definition, who := "Commercial forest land", what := "forest land producing marketable forest products administratively available for intensive management", quote := "forest land that is producing or" },
+        { kind := .definition, who := "Expenditure plan", what := "written agreement between tribe and Secretary documenting forest management commitment", quote := "written agreement between an Indian tribe" },
+        { kind := .definition, who := "Forest or forest land", what := "ecosystem at least one acre with dense tree cover not exclusively non-forest", amt := "1 acre, 10 percent tree crown cover", quote := "ecosystem at least one acre in" },
+        { kind := .definition, who := "Forest land management activities", what := "all activities performed in management of Indian forest land", refs := [⟨UsLaw.Cfr.T25.«s163.1», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s163.1», "b", some 5⟩, ⟨UsLaw.Cfr.T25.«s163.1», "c", some 6⟩, ⟨UsLaw.Cfr.T25.«s163.1», "d", some 7⟩, ⟨UsLaw.Cfr.T25.«s163.1», "e", some 8⟩, ⟨UsLaw.Cfr.T25.«s163.1», "f", some 12⟩, ⟨UsLaw.Cfr.T25.«s163.1», "g", some 13⟩, ⟨UsLaw.Cfr.T25.«s163.1», "h", some 20⟩, ⟨UsLaw.Cfr.T25.«s163.1», "i", some 21⟩, ⟨UsLaw.Cfr.T25.«s163.1», "j", some 22⟩, ⟨UsLaw.Cfr.T25.«s163.1», "k", some 23⟩], quote := "all activities performed in the management" },
+        { kind := .definition, who := "Forest management deduction", what := "percentage of gross sales proceeds collected under 25 U.S.C. 413", refs := [⟨UsLaw.Usc.T25.«s413», "", none⟩], quote := "" },
+        { kind := .definition, who := "Forest management plan", what := "principal document approved by Secretary regulating multiple-use operation of Indian forest land", quote := "" },
+        { kind := .definition, who := "Forest products", what := "marketable products extracted from Indian forests", quote := "" },
+        { kind := .definition, who := "Forestry-related field or forestry-related curriculum", what := "renewable natural resource management field necessary to manage Indian forest land", refs := [⟨UsLaw.Cfr.T25.«s163.40», "a/1", some 1⟩], quote := "" },
+        { kind := .definition, who := "Forest resources", what := "all benefits derived from Indian forest land", quote := "" },
+        { kind := .definition, who := "Forester intern", what := "Indian or Alaska Native technician acquiring forester qualifications appointed under § 163.40(b)", refs := [⟨UsLaw.Cfr.T25.«s163.40», "b", some 3⟩], quote := "" },
+        { kind := .definition, who := "Indian", what := "member of an Indian tribe", quote := "" },
+        { kind := .definition, who := "Indian enterprise", what := "enterprise designated as such by Secretary or tribe", quote := "" },
+        { kind := .definition, who := "Indian forest land", what := "Indian land chiefly valuable for forest products or watershed protection", quote := "" },
+        { kind := .definition, who := "Indian land", what := "land title held in trust or restricted against alienation", quote := "" },
+        { kind := .definition, who := "Indian tribe or tribe", what := "Indian tribe, band, nation, rancheria, Pueblo or eligible organized group", quote := "" },
+        { kind := .definition, who := "Installment payments", what := "scheduled partial payments of total contract value based on bid", quote := "" },
+        { kind := .definition, who := "Integrated resource management plan", what := "document approved by tribe and Secretary coordinating comprehensive natural resources management", quote := "" },
+        { kind := .definition, who := "Noncommercial forest land", what := "forest land available for extensive management incapable of producing sustainable products", quote := "" },
+        { kind := .definition, who := "Productive forest land", what := "forest land producing marketable forest products unavailable for harvest", quote := "" },
+        { kind := .definition, who := "Reservation", what := "Indian reservation established pursuant to treaties, statutes, Executive Orders, and specified lands", quote := "" },
+        { kind := .definition, who := "Secretary", what := "Secretary of the Interior or authorized representative", quote := "" },
+        { kind := .definition, who := "Stumpage rate", what := "stumpage value per unit of measure for forest product", quote := "" },
+        { kind := .definition, who := "Stumpage value", what := "value of forest product prior to extraction from Indian forest land", quote := "" },
+        { kind := .definition, who := "Sustained yield", what := "yield of forest products produced continuously at given management intensity", quote := "" },
+        { kind := .definition, who := "Timberland", what := "forest land stocked or stockable with species utilized for wood products", quote := "" },
+        { kind := .definition, who := "Trespass", what := "unauthorized removal of or damage to forest products on Indian forest land", quote := "" },
+        { kind := .definition, who := "Tribal forest enterprise", what := "Indian enterprise initiated and organized by recognized tribal government", quote := "" },
+        { kind := .definition, who := "Unproductive forest land", what := "forest land not producing marketable products and unavailable for harvest", quote := "" },
+        { kind := .definition, who := "Woodland", what := "forest land stocked with species marketable for products other than timberland products", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "e", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "e/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "e/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "e/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "f", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "g", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "g/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "g/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "g/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "g/4", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "g/5", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "g/6", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "h", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "j", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.1», "k", some 23⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s163_10 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.10», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "undertake forest land management activities directly or through agreements", quote := "Secretary shall undertake forest land management" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.10», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "design management activities to achieve objectives enumerated in § 163.3", refs := [⟨UsLaw.Cfr.T25.«s163.3», "", none⟩], quote := "shall be designed to achieve objectives" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s163_11 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.11», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "prepare and revise forest management plan for all Indian forest lands", refs := [⟨UsLaw.Cfr.T25.«s163.3», "", none⟩], quote := "forest management plan shall be prepared" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.11», "b", some 1⟩, rules := [{ kind := .procedure, who := "Secretary", what := "carry out forest planning through participation in integrated resource management plans", quote := "Forest management planning for Indian forest" },
+        { kind := .duty, who := "Secretary", what := "prepare stand-alone forest management plan if integrated planning not active", cond := ["integrated process not initiated, ongoing, completed"], quote := "stand-alone forest management plan will be" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.11», "c", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "harvest forest products before practical harvest methods prescribed", quote := "will not be authorized until practical" },
+        { kind := .procedure, who := "Secretary", what := "prepare harvest schedules for specified period and update annually", quote := "Harvest schedules will be prepared for" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s163_12 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.12», "a", some 0⟩, rules := [{ kind := .prohibition, who := "anyone", what := "harvest commercial timber without reforestation provisions in harvest plans", quote := "Harvesting timber on commercial forest land" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.12», "b", some 1⟩, rules := [{ kind := .prohibition, who := "anyone", what := "clear large contiguous areas", exc := ["devoted to more beneficial use or silviculturally appropriate"], refs := [⟨UsLaw.Cfr.T25.«s163.3», "", none⟩], quote := "Clearing of large contiguous areas will" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s163_13 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.13», "", none⟩, rules := [{ kind := .permission, who := "Indian tribal forest enterprises", what := "initiate and organize with consent of authorized tribal representatives", quote := "may be initiated and organized with" },
+        { kind := .permission, who := "Indian tribal forest enterprises", what := "contract for purchase of non-Indian owned forest products", quote := "may contract for the purchase of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.13», "a", some 0⟩, rules := [{ kind := .permission, who := "authorized tribal enterprises", what := "enter into formal agreements for use of forest products", cond := ["approved by Secretary"], quote := "enter into formal agreements with tribal" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.13», "b", some 1⟩, rules := [{ kind := .permission, who := "authorized officials of tribal enterprises", what := "sell produced forest products according to accepted trade practices", cond := ["approved by Secretary"], quote := "may sell the forest products produced" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.13», "c", some 2⟩, rules := [{ kind := .permission, who := "Indian tribal forest enterprises", what := "contract without advertisement for Indian forest products at authorized rates", cond := ["approved by Secretary", "consented by beneficial Indian owners"], quote := "without advertisement, contract for the purchase" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.13», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "issue special instructions for payment methods", refs := [⟨UsLaw.Cfr.T25.«s163.22», "", none⟩], quote := "Secretary may issue special instructions for" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.13», "e", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "determine whether performance bonds are required for operations", quote := "as determined by the Secretary." }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s163_14 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.14», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "authorize open market sales of Indian forest products", cond := ["approved by tribal resolution and required consents obtained"], quote := "open market sales of Indian forest" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.14», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "sell forest products on individual land without consent after consultation", cond := ["necessary to prevent loss of value from catastrophe"], quote := "sell the forest products without the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.14», "c", some 2⟩, rules := [{ kind := .prohibition, who := "approving officer", what := "approve forest product sale exceeding $15,000 without examination and report", exc := ["otherwise authorized by the Secretary"], amt := "$15,000", refs := [⟨UsLaw.Cfr.T25.«s163.14», "c/1", some 3⟩, ⟨UsLaw.Cfr.T25.«s163.14», "c/2", some 4⟩], quote := "will not be approved until" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.14», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.14», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.14», "d", some 5⟩, rules := [{ kind := .permission, who := "authorized beneficial Indian owners", what := "sell or transfer forest products for less than appraised value", cond := ["approved by Secretary", "duly apprised of value"], quote := "sell or transfer forest products for" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.14», "e", some 6⟩, rules := [{ kind := .duty, who := "seller", what := "appraise and sell forest products at or above established stumpage rates", exc := ["provided in § 163.14(d)"], refs := [⟨UsLaw.Cfr.T25.«s163.14», "d", some 5⟩], quote := "forest products shall be appraised and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s163_15 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.15», "", none⟩, rules := [{ kind := .duty, who := "seller", what := "sell forest products only after advertising", exc := ["provided in §§ 163.13, 163.14, 163.16, 163.26"], refs := [⟨UsLaw.Cfr.T25.«s163.13», "", none⟩, ⟨UsLaw.Cfr.T25.«s163.14», "", none⟩, ⟨UsLaw.Cfr.T25.«s163.16», "", none⟩, ⟨UsLaw.Cfr.T25.«s163.26», "", none⟩], quote := "sales of forest products shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.15», "a", some 0⟩, rules := [{ kind := .duty, who := "officer approving instrument of sale", what := "approve advertisement of sales of forest products", quote := "advertisement shall be approved by the" },
+        { kind := .procedure, who := "approving officer", what := "make advertised sales under sealed bids, public auction, or combination", quote := "Advertised sales shall be made under" },
+        { kind := .permission, who := "approving officer", what := "limit sales to Indian forest enterprises or members", quote := "advertisement may limit sales of Indian" },
+        { kind := .permission, who := "approving officer", what := "grant Indian forest enterprises or members right to meet non-member bid", quote := "grant to Indian forest enterprises and/or" },
+        { kind := .procedure, who := "approving officer", what := "advertise by posters and circular letters", cond := ["stumpage value does not exceed $15,000"], amt := "$15,000", quote := "advertisement may be made by posters" },
+        { kind := .duty, who := "approving officer", what := "advertise in local newspaper of general circulation", cond := ["stumpage value exceeds $15,000"], amt := "$15,000", quote := "advertisement shall also be made in" },
+        { kind := .duty, who := "approving officer", what := "advertise for not less than 15 days", cond := ["stumpage value does not exceed $50,000"], amt := "$50,000, 15 days", quote := "made for not less than 15" },
+        { kind := .duty, who := "approving officer", what := "advertise for not less than 30 days", cond := ["stumpage value exceeds $50,000 but not $250,000"], amt := "$50,000 to $250,000, 30 days", quote := "not less than 30 days;" },
+        { kind := .duty, who := "approving officer", what := "advertise for not less than 60 days", cond := ["stumpage value exceeds $250,000"], amt := "$250,000, 60 days", quote := "not less than 60 days." }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.15», "b", some 1⟩, rules := [{ kind := .power, who := "approving officer", what := "reduce advertising period because of emergencies or lack of advantage", quote := "approving officer may reduce the advertising" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.15», "c", some 2⟩, rules := [{ kind := .permission, who := "approving officer", what := "permit sale within one year from bid receipt deadline", cond := ["no instrument of sale executed after advertisement"], when := "within one year from the last day", quote := "permit the sale of such forest" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s163_16 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.16», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.16», "a/1", some 1⟩, rules := [{ kind := .permission, who := "approving officer", what := "sell forest products without advertisement", cond := ["cutting in conjunction with right-of-way"], refs := [⟨UsLaw.Cfr.T25.«s163.16», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.16», "a/2", some 2⟩, rules := [{ kind := .permission, who := "approving officer", what := "sell forest products without advertisement", cond := ["granting an authorized occupancy"], refs := [⟨UsLaw.Cfr.T25.«s163.16», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.16», "a/3", some 3⟩, rules := [{ kind := .permission, who := "approving officer", what := "sell forest products without advertisement", cond := ["tribal products purchased by tribal enterprise"], refs := [⟨UsLaw.Cfr.T25.«s163.16», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.16», "a/4", some 4⟩, rules := [{ kind := .permission, who := "approving officer", what := "sell forest products without advertisement", cond := ["formal advertising competition impractical"], refs := [⟨UsLaw.Cfr.T25.«s163.16», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.16», "a/5", some 5⟩, rules := [{ kind := .permission, who := "approving officer", what := "sell forest products without advertisement", cond := ["cutting needed to protect forest"], refs := [⟨UsLaw.Cfr.T25.«s163.16», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.16», "a/6", some 6⟩, rules := [{ kind := .permission, who := "approving officer", what := "sell forest products without advertisement", cond := ["specifically authorized by law"], refs := [⟨UsLaw.Cfr.T25.«s163.16», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.16», "b", some 7⟩, rules := [{ kind := .duty, who := "approving officer", what := "establish documented record of negotiated transaction", refs := [⟨UsLaw.Cfr.T25.«s163.16», "b/1", some 8⟩, ⟨UsLaw.Cfr.T25.«s163.16», "b/2", some 9⟩, ⟨UsLaw.Cfr.T25.«s163.16», "b/3", some 10⟩], quote := "establish a documented record" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.16», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.16», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.16», "b/3", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s163_17 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.17», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.17», "a/1", some 1⟩, rules := [{ kind := .duty, who := "purchaser", what := "deposit at least 10 percent of appraised stumpage value", cond := ["appraised stumpage value under $100,000"], amt := "min $1,000 or full value", refs := [⟨UsLaw.Cfr.T25.«s163.17», "a", some 0⟩], quote := "Ten (10) percent if" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.17», "a/2", some 2⟩, rules := [{ kind := .duty, who := "purchaser", what := "deposit at least 5 percent of appraised stumpage value", cond := ["appraised value $100,000 to $250,000"], amt := "min $10,000", refs := [⟨UsLaw.Cfr.T25.«s163.17», "a", some 0⟩], quote := "Five (5) percent if" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.17», "a/3", some 3⟩, rules := [{ kind := .duty, who := "purchaser", what := "deposit at least 3 percent of appraised stumpage value", cond := ["appraised stumpage value exceeds $250,000"], amt := "min $12,500", refs := [⟨UsLaw.Cfr.T25.«s163.17», "a", some 0⟩], quote := "Three (3) percent if" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.17», "b", some 4⟩, rules := [{ kind := .procedure, who := "purchaser", what := "make deposit by specified check, draft, letter-of-credit, or cash", quote := "Deposits shall be in the form" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.17», "c", some 5⟩, rules := [{ kind := .procedure, who := "approving officer", what := "retain specified deposits and return all other deposits", quote := "will be retained pending acceptance" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.17», "d", some 6⟩, rules := [{ kind := .penalty, who := "successful bidder", what := "forfeit deposit as damages to beneficial owners", cond := ["bidder fails to bond, execute, or perform"], refs := [⟨UsLaw.Cfr.T25.«s163.21», "", none⟩, ⟨UsLaw.Cfr.T25.«s163.17», "d/1", some 7⟩, ⟨UsLaw.Cfr.T25.«s163.17», "d/2", some 8⟩, ⟨UsLaw.Cfr.T25.«s163.17», "d/3", some 9⟩], quote := "will be forfeited and distributed" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.17», "d/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.17», "d/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.17», "d/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.17», "e", some 10⟩, rules := [{ kind := .effect, who := "successful bidder", what := "forfeiture does not limit further damage claims under law or contract", refs := [⟨UsLaw.Cfr.T25.«s163.17», "d", some 6⟩], quote := "does not limit or waive" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.17», "f", some 11⟩, rules := [{ kind := .permission, who := "Secretary", what := "hold bid deposits in escrow account pending appeal", when := "during administrative appeal", quote := "may hold such bid deposits" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s141_50 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.50»,
+noncomputable def c_s163_18 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.18»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.50», "", none⟩, rules := [{ kind := .penalty, who := "unlicensed nonmember trader or resident owner", what := "forfeit all merchandise and pay penalty of $1,659", amt := "$1659", scope := "Navajo, Hopi, or Zuni Reservations", refs := [⟨UsLaw.Usc.T28.«s1345», "", none⟩], quote := "Any person other than an enrolled member" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T25.«s163.18», "a", some 0⟩, rules := [{ kind := .duty, who := "approving officer", what := "accept high bid", exc := ["high bidder unqualified or rejection in Indians' interest"], refs := [⟨UsLaw.Cfr.T25.«s163.18», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s163.18», "a/2", some 2⟩], quote := "high bid received in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.18», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.18», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.18», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.18», "b/1", some 4⟩, rules := [{ kind := .power, who := "approving officer", what := "authorize rejection of all bids", cond := ["high bid is rejected"], refs := [⟨UsLaw.Cfr.T25.«s163.18», "b", some 3⟩], quote := "Rejection of all bids" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.18», "b/2", some 5⟩, rules := [{ kind := .power, who := "approving officer", what := "authorize acceptance of another bidder requesting retention", cond := ["high bid is rejected"], refs := [⟨UsLaw.Cfr.T25.«s163.18», "b", some 3⟩], quote := "Acceptance of the offer of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.18», "c", some 6⟩, rules := [{ kind := .power, who := "authorized officer", what := "waive minor technical defects in advertisements and proposals", quote := "discretion to waive minor technical" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s141_51 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.51»,
+noncomputable def c_s163_19 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.19»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.51», "", none⟩, rules := [{ kind := .duty, who := "Commissioner", what := "close unlicensed reservation business subject to this part", quote := "The Commissioner shall close any reservation business" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_52 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.52», "", none⟩, rules := [{ kind := .effect, who := "reservation business owner", what := "subject to license and lease revocation and bond recovery", refs := [⟨UsLaw.Cfr.T25.«s141.56», "", none⟩], quote := "The reservation business owner is subject to" }] }],
-    worded := [none] }
-
-noncomputable def c_s141_53 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.53», "a", some 0⟩, rules := [{ kind := .power, who := "Commissioner", what := "issue order to show cause why cease and desist order should not issue", refs := [⟨UsLaw.Cfr.T25.«s141.56», "", none⟩], quote := "the Commissioner may order the person believed" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.53», "b", some 1⟩, rules := [{ kind := .duty, who := "Commissioner", what := "issue cease and desist order if person fails to show cause", quote := "the Commissioner shall issue the order" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.53», "c", some 2⟩, rules := [{ kind := .effect, who := "violator of cease and desist order", what := "subject to license revocation after show cause proceeding", refs := [⟨UsLaw.Cfr.T25.«s141.56», "", none⟩], quote := "is liable to revocation of license after" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s163.19», "a", some 0⟩, rules := [{ kind := .duty, who := "parties", what := "use Secretary-approved contract forms", cond := ["appraised stumpage value exceeds $15,000"], exc := ["Secretary approves special form"], amt := "> $15,000", quote := "contract forms approved by the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.19», "b", some 1⟩, rules := [{ kind := .procedure, who := "purchaser", what := "pay proceeds to Bureau of Indian Affairs or designated bank depository", refs := [⟨UsLaw.Cfr.T25.«s163.19», "b", some 1⟩], quote := "paid by remittance drawn to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.19», "c", some 2⟩, rules := [{ kind := .power, who := "approving officer", what := "approve extension, modification, or assignment, and terminate completed contract", quote := "may be extended, modified, or" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s141_54 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.54»,
+noncomputable def c_s163_2 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.54», "a", some 0⟩, rules := [{ kind := .duty, who := "Commissioner", what := "review licenses every 10 years for compliance and community service", when := "at 10-year intervals", quote := "The Commissioner shall review licenses at ten" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.54», "b", some 1⟩, rules := [{ kind := .power, who := "Commissioner", what := "order repeat violator to show cause why license not revoked", refs := [⟨UsLaw.Cfr.T25.«s141.54», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s141.56», "", none⟩], quote := "the Commissioner may order the licensee to" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.54», "c", some 2⟩, rules := [{ kind := .duty, who := "Commissioner", what := "revoke license if licensee fails to show cause", quote := "the Commissioner shall revoke the license" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T25.«s163.2», "", none⟩, rules := [{ kind := .exemption, who := "information collection requirements", what := "OMB approval not required under 44 U.S.C. 3504(h) et seq.", refs := [⟨UsLaw.Usc.T44.«s3504», "h", some 78⟩], quote := "do not require the approval of" }] }],
+    worded := [none] }
 
-noncomputable def c_s141_55 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.55»,
+noncomputable def c_s163_20 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.55», "a", some 0⟩, rules := [{ kind := .prohibition, who := "reservation business", what := "not charge unfair or unreasonable prices", refs := [⟨UsLaw.Cfr.T25.«s141.58», "", none⟩], quote := "A reservation business may not charge its" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.55», "b", some 1⟩, rules := [{ kind := .power, who := "Commissioner", what := "order show cause and order price reduction to reasonable price", refs := [⟨UsLaw.Cfr.T25.«s141.55», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s141.56», "", none⟩], quote := "the Commissioner may order the business owner" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s163.20», "a", some 0⟩, rules := [{ kind := .procedure, who := "authorized tribal representative", what := "execute contract and include authority affidavit; Secretary must approve", quote := "All contracts for the sale" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.20», "b", some 1⟩, rules := [{ kind := .procedure, who := "Indian owner", what := "execute individually owned forest product contracts; Secretary must approve", quote := "Contracts for the sale of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.20», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "execute contracts for minors and non compos mentis owners", quote := "execute contracts on behalf of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.20», "b/2", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "execute contracts for undetermined estate or unlocated persons", quote := "execute contracts for a decedent's" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.20», "b/3", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "include undivided unrestricted interest in trust sale upon owner request", quote := "include such unrestricted interest in" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.20», "b/4", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "execute sale for all owners when majority consent obtained", quote := "execute the sale on behalf" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s163_21 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.21», "a", some 0⟩, rules := [{ kind := .duty, who := "purchaser", what := "provide performance bond for forest product sales", exc := ["tribal enterprise use or cutting permits"], refs := [⟨UsLaw.Cfr.T25.«s163.13», "", none⟩, ⟨UsLaw.Cfr.T25.«s163.26», "", none⟩, ⟨UsLaw.Cfr.T25.«s163.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s163.21», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s163.21», "a/3", some 3⟩, ⟨UsLaw.Cfr.T25.«s163.21», "a/4", some 4⟩], quote := "Performance bonds will be required" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.21», "a/1", some 1⟩, rules := [{ kind := .effect, who := "purchaser", what := "bond at least 20 percent of estimated stumpage value", cond := ["estimated stumpage value not over $15,000"], amt := "min 20%", refs := [⟨UsLaw.Cfr.T25.«s163.21», "a", some 0⟩], quote := "at least 20 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.21», "a/2", some 2⟩, rules := [{ kind := .effect, who := "purchaser", what := "bond at least 15 percent of estimated stumpage value", cond := ["estimated stumpage exceeds $15,000 to $150,000"], amt := "min $3,000", refs := [⟨UsLaw.Cfr.T25.«s163.21», "a", some 0⟩], quote := "at least 15 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.21», "a/3", some 3⟩, rules := [{ kind := .effect, who := "purchaser", what := "bond at least 10 percent of estimated stumpage value", cond := ["estimated stumpage exceeds $150,000 to $350,000"], amt := "min $22,500", refs := [⟨UsLaw.Cfr.T25.«s163.21», "a", some 0⟩], quote := "at least 10 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.21», "a/4", some 4⟩, rules := [{ kind := .effect, who := "purchaser", what := "bond at least 5 percent of estimated stumpage value", cond := ["estimated stumpage exceeds $350,000"], amt := "min $35,000", refs := [⟨UsLaw.Cfr.T25.«s163.21», "a", some 0⟩], quote := "at least 5 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.21», "b", some 5⟩, rules := [{ kind := .procedure, who := "purchaser", what := "furnish bond in form acceptable to approving officer", refs := [⟨UsLaw.Cfr.T25.«s163.21», "b/1", some 6⟩, ⟨UsLaw.Cfr.T25.«s163.21», "b/2", some 7⟩, ⟨UsLaw.Cfr.T25.«s163.21», "b/3", some 8⟩, ⟨UsLaw.Cfr.T25.«s163.21», "b/4", some 9⟩], quote := "form acceptable to the approving" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.21», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.21», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.21», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.21», "b/4", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s163_22 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.22», "a", some 0⟩, rules := [{ kind := .duty, who := "purchaser", what := "pay in advance of cutting timber or removal of products", exc := ["Indian tribal forest enterprises"], refs := [⟨UsLaw.Cfr.T25.«s163.13», "", none⟩], quote := "payment for forest products will" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.22», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "provide that purchaser make advanced deposits or direct payments to tribe", cond := ["requested by Indian tribe"], refs := [⟨UsLaw.Cfr.T25.«s163.25», "", none⟩, ⟨UsLaw.Cfr.T25.«s163.22», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s163.22», "b/2", some 3⟩], quote := "Secretary may provide that the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.22», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.22», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.22», "c", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure format permits written verification of deposits, payments, and disbursements", quote := "format must allow the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.22», "d", some 5⟩, rules := [{ kind := .procedure, who := "parties", what := "specify payment terms for lump sum sales in contract documents", quote := "Terms and conditions for payment" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s163_23 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.23», "a", some 0⟩, rules := [{ kind := .duty, who := "purchaser", what := "make advance payment up to 25 percent within 30 days", cond := ["allotted, trust or restricted land contract"], exc := ["Secretary authorizes otherwise or lump sum sale"], when := "within 30 days of approval", amt := "max 25%", quote := "provide for an advance payment" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.23», "b", some 1⟩, rules := [{ kind := .power, who := "approving officer", what := "require advance payments on tribal land operating under paragraph (a)", refs := [⟨UsLaw.Cfr.T25.«s163.23», "a", some 0⟩], quote := "Advance payments may be required" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s141_56 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.56»,
+noncomputable def c_s163_24 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.24»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.56», "a", some 0⟩, rules := [{ kind := .duty, who := "Commissioner", what := "serve licensee with written notice of alleged violation and remedies", quote := "the Commissioner shall serve the licensee with" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.56», "b", some 1⟩, rules := [{ kind := .right, who := "licensee", what := "have 10 days from receipt of notice to show cause", when := "within 10 days of receipt", quote := "The licensee shall have ten (10)" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.56», "c", some 2⟩, rules := [{ kind := .permission, who := "licensee", what := "take necessary corrective measures if Commissioner agrees violation is correctable", when := "within 10-day period", quote := "the licensee shall be given the opportunity" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.56», "d", some 3⟩, rules := [{ kind := .duty, who := "Commissioner", what := "order appropriate remedial action if licensee fails to show cause", quote := "the Commissioner shall order the appropriate remedial" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.56», "e", some 4⟩, rules := [{ kind := .right, who := "licensee", what := "appeal remedial action under 25 CFR part 2", when := "not later than 30 days after order", quote := "the licensee may appeal under the provisions" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T25.«s163.24», "", none⟩, rules := [{ kind := .effect, who := "purchaser", what := "maximum harvest period is five years from effective date", exc := ["otherwise authorized by the Secretary"], amt := "5 years", quote := "maximum period which shall be" }] }],
+    worded := [none] }
 
-noncomputable def c_s141_57 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.57»,
+noncomputable def c_s163_25 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.25»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.57», "a", some 0⟩, rules := [{ kind := .procedure, who := "surety", what := "file written statement with Commissioner to be relieved of liability", quote := "Any surety who wishes to be relieved" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.57», "b", some 1⟩, rules := [{ kind := .duty, who := "surety", what := "mail statement copy by certified mail to licensee's last address", quote := "The surety shall mail a copy of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.57», "c", some 2⟩, rules := [{ kind := .effect, who := "surety", what := "relieved from liability arising after 20 days post mailing and filing", when := "20 days after mailing and filing", refs := [⟨UsLaw.Cfr.T25.«s141.57», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s141.57», "b", some 1⟩], quote := "Twenty (20) days after the statement" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.57», "d", some 3⟩, rules := [{ kind := .duty, who := "Commissioner", what := "declare license and lease void if sufficient bond not provided", when := "within 20 days after service of statement", quote := "the Commissioner shall declare the license and" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.57», "e", some 4⟩, rules := [{ kind := .effect, who := "surety", what := "not released for claims arising prior to Commissioner's release order", quote := "No surety is released from liability under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T25.«s163.25», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "withhold forest management deduction from gross proceeds of sales", refs := [⟨UsLaw.Usc.T25.«s413», "", none⟩, ⟨UsLaw.Usc.T25.«s3105», "", none⟩], quote := "forest management deduction shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.25», "b", some 1⟩, rules := [{ kind := .definition, who := "Gross proceeds", what := "value in money or money's worth of purchaser consideration", quote := "Gross proceeds shall mean the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.25», "c", some 2⟩, rules := [{ kind := .exemption, who := "purchaser", what := "forest management deductions not withheld if total consideration under $5,001", amt := "< $5,001", quote := "shall not be withheld where" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.25», "d", some 3⟩, rules := [{ kind := .effect, who := "Secretary", what := "deduction cannot exceed lesser of 10 percent or November 28 1990 rate", exc := ["increased or decreased under paragraph (e)"], refs := [⟨UsLaw.Cfr.T25.«s163.25», "e", some 4⟩], quote := "shall not exceed the lesser" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.25», "e", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "increase, decrease to min 1 percent, or waive deduction percentage", refs := [⟨UsLaw.Cfr.T25.«s163.25», "e", some 4⟩], quote := "Secretary may increase the forest" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.25», "f", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "collect unexpended deductions into U.S. Treasury general funds", when := "end of following fiscal year", refs := [⟨UsLaw.Usc.T25.«s413», "", none⟩], quote := "shall be collected into the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.25», "f/1", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "prepare and approve annual written expenditure plan with tribal representatives", scope := "Indian reservation forest lands", refs := [⟨UsLaw.Cfr.T25.«s163.25», "f", some 5⟩], quote := "written expenditure plan for the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.25», "f/2", some 7⟩, rules := [{ kind := .procedure, who := "Secretary", what := "handle off-reservation deduction expenditure plans same as reservation lands", refs := [⟨UsLaw.Cfr.T25.«s163.25», "f/1", some 6⟩], quote := "handled in the same manner" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.25», "f/3", some 8⟩, rules := [{ kind := .power, who := "Secretary", what := "utilize deductions on public domain and Alaska Native allotments under plan", quote := "deductions may be utilized to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.25», "g", some 9⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "use deductions for fire suppression, pest control, or offset appropriations", quote := "shall not be available to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.25», "h", some 10⟩, rules := [{ kind := .duty, who := "tribes", what := "submit written annual report of deduction expenditures within 120 days", when := "within 120 days post-fiscal-year", quote := "submit to the Secretary a" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.25», "i", some 11⟩, rules := [{ kind := .effect, who := "tribal funds", what := "deductions in approved expenditure plan remain available until expended", quote := "remain available until expended" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.25», "j", some 12⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "credit deductions to Federal appropriations or general funds except unexpended", refs := [⟨UsLaw.Cfr.T25.«s163.25», "f", some 5⟩], quote := "No amount collected as forest" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s141_58 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.58»,
+noncomputable def c_s163_26 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.26»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.58», "a", some 0⟩, rules := [{ kind := .power, who := "Commissioner", what := "promulgate model bookkeeping system for reservation businesses", quote := "promulgate a model bookkeeping system" },
-        { kind := .duty, who := "each business owner", what := "keep records per generally accepted accounting principles", exc := ["model bookkeeping system is promulgated"], quote := "keep records in accordance with generally" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.58», "b", some 1⟩, rules := [{ kind := .duty, who := "each reservation business owner", what := "file annual report with Area Director", when := "on or before April 15", refs := [⟨UsLaw.Cfr.T25.«s141.58», "a", some 0⟩], quote := "file with the Area Director an" },
-        { kind := .effect, who := "reports", what := "subject to yearly audit", quote := "subject to a yearly audit" },
-        { kind := .duty, who := "reports", what := "contain names and interests of business participants", quote := "contain the names and respective interests" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.58», "c", some 2⟩, rules := [{ kind := .duty, who := "business owner or employee", what := "record all sales and purchases", quote := "record all sales and purchases whether" },
-        { kind := .duty, who := "owner or employee", what := "supply customer copy of sale transaction", cond := ["business is on Navajo Reservation"], quote := "supply the customer with a copy" },
-        { kind := .effect, who := "cash register receipt", what := "complies with paragraph for cash grocery/dry goods purchases", scope := "Navajo Reservation", refs := [⟨UsLaw.Cfr.T25.«s141.58», "c", some 2⟩], quote := "cash register receipt complies with this" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.58», "d", some 3⟩, rules := [{ kind := .duty, who := "licensee", what := "keep duplicate copy of required writing", when := "not less than 3 years", refs := [⟨UsLaw.Cfr.T25.«s141.58», "c", some 2⟩], quote := "keep a duplicate copy of any" },
-        { kind := .duty, who := "licensee", what := "provide customer or representative copy upon request", refs := [⟨UsLaw.Cfr.T25.«s141.58», "c", some 2⟩], quote := "provide the customer or the customer's" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s163.26», "a", some 0⟩, rules := [{ kind := .duty, who := "permit holder", what := "obtain Secretary-approved permit and required consents before removal", exc := ["excepted under § 163.13 or § 163.27"], refs := [⟨UsLaw.Cfr.T25.«s163.13», "", none⟩, ⟨UsLaw.Cfr.T25.«s163.27», "", none⟩, ⟨UsLaw.Cfr.T25.«s163.19», "", none⟩, ⟨UsLaw.Cfr.T25.«s163.20», "", none⟩], quote := "removal of forest products that" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.26», "b", some 1⟩, rules := [{ kind := .procedure, who := "approving officer", what := "issue free use harvesting permits under $5,000 per fiscal year", amt := "max $5,000 per year", quote := "Free use harvesting permits issued" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.26», "c", some 2⟩, rules := [{ kind := .power, who := "approving officer", what := "issue paid permits up to $25,000 stumpage per fiscal year", exc := ["authorized by the Secretary"], amt := "max $25,000 per year", refs := [⟨UsLaw.Cfr.T25.«s163.25», "", none⟩], quote := "Paid permits subject to forest" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.26», "d", some 3⟩, rules := [{ kind := .power, who := "approving officer", what := "issue Special Allotment Timber Harvest Permit to sole beneficial owner", refs := [⟨UsLaw.Cfr.T25.«s163.21», "", none⟩, ⟨UsLaw.Cfr.T25.«s163.25», "", none⟩], quote := "Special Allotment Timber Harvest Permit" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s141_59 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.59»,
+noncomputable def c_s163_27 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.27»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.59», "a", some 0⟩, rules := [{ kind := .permission, who := "customer of licensee", what := "file complaint with Commissioner alleging violation", quote := "file a complaint with the Commissioner" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.59», "b", some 1⟩, rules := [{ kind := .duty, who := "Commissioner", what := "initiate show cause proceedings", when := "upon receipt of customer complaint", refs := [⟨UsLaw.Cfr.T25.«s141.56», "", none⟩], quote := "initiate show cause proceedings under the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.59», "c", some 2⟩, rules := [{ kind := .permission, who := "complainant", what := "appeal under part 2", cond := ["Commissioner fails to order remedial action"], when := "within 40 to 70 days", quote := "complainant may appeal under the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.59», "d", some 3⟩, rules := [{ kind := .permission, who := "complainant", what := "appeal under part 2", cond := ["Commissioner orders remedial action"], when := "within 30 days of order", quote := "complainant may appeal under the provisions" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s163.27», "", none⟩, rules := [{ kind := .permission, who := "Indians", what := "harvest designated forest products for personal use without permit or charge", cond := ["consented by beneficial owners and Secretary"], quote := "Indians may harvest designated types" }] }],
+    worded := [none] }
+
+noncomputable def c_s163_28 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.28»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.28», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "maintain staff, rent equipment, and extinguish fires on Indian land", quote := "Secretary is authorized to maintain" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.28», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "conduct wildfire prevention program on Indian land", quote := "authorized to conduct a wildfire" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.28», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "expend funds for emergency rehabilitation measures on damaged Indian land", quote := "authorized to expend funds for" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.28», "d", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "use fire as management tool after consulting beneficial Indian owners", quote := "use fire as a management" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s141_6 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.6»,
+noncomputable def c_s163_29 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.29»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Commissioner", what := "approve or deny license and notify applicant within 30 days", when := "no later than 30 days after completed application", quote := "Commissioner shall approve or deny each" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.6», "b", some 1⟩, rules := [{ kind := .effect, who := "license application", what := "not complete until required tribal or Federal clearance obtained", quote := "No application is complete until any" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.6», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Commissioner", what := "not deny license to limit competition", quote := "Commissioner may not deny a license" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.6», "d", some 3⟩, rules := [{ kind := .duty, who := "Commissioner", what := "issue approved license on provided form", cond := ["application is approved"], quote := "license shall be issued on a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.6», "e", some 4⟩, rules := [{ kind := .permission, who := "applicant", what := "appeal denial under 25 CFR part 2 within 30 days", cond := ["Commissioner denies application"], when := "within 30 days after notice", quote := "applicant may appeal under the provisions" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "a", some 0⟩, rules := [{ kind := .effect, who := "trespasser", what := "liable for civil penalties and damages and subject to prosecution", quote := "Trespassers will be liable for civil" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "a/1", some 1⟩, rules := [{ kind := .effect, who := "trespass action in tribal court", what := "damages and penalties follow this section; otherwise tribal law governs", exc := ["otherwise prescribed under federal law"], refs := [⟨UsLaw.Cfr.T25.«s163.29», "", none⟩, ⟨UsLaw.Cfr.T25.«s163.29», "a/1", some 1⟩], quote := "measure of damages, civil penalties, remedies" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "a/2", some 2⟩, rules := [{ kind := .effect, who := "trespass action in federal court", what := "damages and penalties follow this section; otherwise tribal or state law", refs := [⟨UsLaw.Cfr.T25.«s163.29», "", none⟩, ⟨UsLaw.Cfr.T25.«s163.29», "a/2", some 2⟩], quote := "measure of damages, civil penalties, remedies" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "treble damages", what := "based upon highest stumpage value obtainable from raw materials involved", cond := ["person injures, severs, or carries off forest product"], refs := [⟨UsLaw.Cfr.T25.«s163.1», "", none⟩], quote := "Treble damages, whenever any person, without" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "costs of damage to Indian forest land", what := "includes rehabilitation, reforestation, lost future revenue, lost profits, productivity loss", quote := "Payment of costs associated with damage" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "a/3/iii", some 6⟩, rules := [{ kind := .effect, who := "enforcement costs", what := "includes detection, prosecution, collection, survey, appraisal, witness, attorney fees", quote := "Payment of all reasonable costs associated" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "a/3/iv", some 7⟩, rules := [{ kind := .effect, who := "interest", what := "calculated on treble highest stumpage value from trespass date until payment", refs := [⟨UsLaw.Cfr.T25.«s163.29», "a/3/iv", some 7⟩], quote := "Interest calculated at the statutory rate" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "b", some 8⟩, rules := [{ kind := .duty, who := "enforcement agency", what := "apply forfeiture proceeds to civil penalties and return residual funds", refs := [⟨UsLaw.Cfr.T25.«s163.29», "a", some 0⟩], quote := "shall be applied to satisfy civil" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "b/1", some 9⟩, rules := [{ kind := .effect, who := "damages collections", what := "distributed pro rata between owners and restoration costs", cond := ["collections do not exceed highest stumpage value"], quote := "Collection of damages up to the highest" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "b/2", some 10⟩, rules := [{ kind := .effect, who := "damages collections", what := "distributed pro rata between owners, enforcement agency, and restoration costs", cond := ["collections exceed highest stumpage value but less than full"], quote := "Collections exceeding the highest stumpage value" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "c", some 11⟩, rules := [{ kind := .prohibition, who := "Indian beneficial owner involved in trespass", what := "receive beneficial share of civil penalties and damages collected", quote := "shall not receive their beneficial share" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "d", some 12⟩, rules := [{ kind := .effect, who := "civil penalties and damages collected", what := "treated as proceeds from sale of forest products", exc := ["penalties and damages under (a)(3)(ii) or (iii)"], refs := [⟨UsLaw.Cfr.T25.«s163.29», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T25.«s163.29», "a/3/iii", some 6⟩], quote := "treated as proceeds from the sale" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "e", some 13⟩, rules := [{ kind := .power, who := "federal official or authorized tribal representative", what := "seize reservation forest products believed involved in trespass and issue Notice", refs := [⟨UsLaw.Cfr.T25.«s163.29», "j", some 25⟩], quote := "may seize and take possession of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "f", some 14⟩, rules := [{ kind := .duty, who := "federal official or authorized tribal representative", what := "immediately notify land owner or party possessing removed trespass products", quote := "shall immediately provide the following notice" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "f/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "f/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "g", some 17⟩, rules := [{ kind := .duty, who := "representative of Secretary or authorized tribal representative", what := "promptly determine if trespass occurred and issue official Notice of Trespass", refs := [⟨UsLaw.Cfr.T25.«s163.29», "j", some 25⟩], quote := "will promptly determine if a trespass" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "g/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "g/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "g/3", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "g/4", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "g/5", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "h", some 23⟩, rules := [{ kind := .power, who := "Secretary", what := "accept payment of damages in settlement of civil trespass cases", refs := [⟨UsLaw.Cfr.T25.«s163.29», "j", some 25⟩], quote := "Secretary may accept payment of damages" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "i", some 24⟩, rules := [{ kind := .power, who := "Secretary", what := "delegate responsibility for detection and investigation of forest trespass", quote := "may delegate by written agreement or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "j", some 25⟩, rules := [{ kind := .right, who := "Indian tribe adopting this section", what := "has concurrent civil jurisdiction to enforce 25 U.S.C. 3106 and section", refs := [⟨UsLaw.Usc.T25.«s3106», "", none⟩, ⟨UsLaw.Cfr.T25.«s163.29», "", none⟩], quote := "shall have concurrent civil jurisdiction to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "j/1", some 26⟩, rules := [{ kind := .duty, who := "Secretary", what := "acknowledge concurrent civil jurisdiction over trespass upon documented adoption and notification", refs := [⟨UsLaw.Cfr.T25.«s163.29», "j/1/i", some 27⟩, ⟨UsLaw.Cfr.T25.«s163.29», "j/1/ii", some 28⟩], quote := "Secretary shall acknowledge said concurrent civil" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "j/1/i", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "j/1/ii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "j/2", some 29⟩, rules := [{ kind := .duty, who := "Secretary and authorized tribal representatives", what := "jointly coordinate prosecution of trespass actions", refs := [⟨UsLaw.Cfr.T25.«s163.29», "j/1", some 26⟩], quote := "will be jointly responsible to coordinate" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "j/3", some 30⟩, rules := [{ kind := .power, who := "Secretary", what := "rescind tribe's concurrent civil jurisdiction over trespass cases", quote := "Secretary may rescind an Indian tribe's" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.29», "j/4", some 31⟩, rules := [{ kind := .purpose, who := "tribe", what := "preserves authority to prosecute individuals under criminal or civil trespass laws", quote := "Nothing shall be construed to prohibit" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
+
+noncomputable def c_s163_3 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.3», "a", some 0⟩, rules := [{ kind := .effect, who := "regulations in this part", what := "applicable to all Indian forest land", exc := ["superseded by legislation"], quote := "applicable to all Indian forest land" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.3», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "design Indian forest land management activities to achieve specified objectives", refs := [⟨UsLaw.Cfr.T25.«s163.3», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s163.3», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s163.3», "b/3", some 4⟩, ⟨UsLaw.Cfr.T25.«s163.3», "b/4", some 5⟩, ⟨UsLaw.Cfr.T25.«s163.3», "b/5", some 6⟩, ⟨UsLaw.Cfr.T25.«s163.3», "b/6", some 7⟩, ⟨UsLaw.Cfr.T25.«s163.3», "b/7", some 8⟩], quote := "activities undertaken by the Secretary shall" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.3», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.3», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.3», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.3», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.3», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.3», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.3», "b/7", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s163_30 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.30», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "request owners sign revocable permits designating Secretary as agent", refs := [⟨UsLaw.Usc.T25.«s415», "", none⟩], quote := "Secretary may request tribes and/or other" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.30», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "issue revocable road use and construction permits for removing forest products", cond := ["majority of trust interest in tract consented"], quote := "Secretary may issue revocable road use" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.30», "b/1", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "act for minor or non compos mentis owner", cond := ["grant will cause no substantial uncompensated injury"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.30», "b/2", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "act for owner whose whereabouts are unknown", cond := ["majority of owners whose whereabouts are known consent"], quote := "whereabouts of the owner(s) of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.30», "b/3", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "act where heirs or devisees of deceased owner are undetermined", cond := ["grant will cause no substantial injury"], quote := "heirs or devisees of a deceased" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.30», "b/4", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "act where owners of interests are numerous and majority consent impractical", cond := ["grant will cause no substantial uncompensated injury"], quote := "owners of interests in the land" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.30», "c", some 6⟩, rules := [{ kind := .purpose, who := "applicant for right-of-way", what := "section does not preclude acquisition of rights-of-way under part 169", quote := "Nothing in this section shall preclude" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s163_31 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.31», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "protect and preserve Indian forest land from disease or insects", quote := "Secretary is authorized to protect and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.31», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "control harmful effects of insects and diseases coordinated with Agriculture Secretary", refs := [⟨UsLaw.Usc.T16.«s2101», "", none⟩], quote := "Secretary is responsible for controlling and" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s163_32 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.32», "", none⟩, rules := [{ kind := .purpose, who := "forest development program", what := "re-establish, maintain, or improve growth and stocking on commercial forest land", quote := "Forest development funds will be used" }] }],
+    worded := [none] }
+
+noncomputable def c_s163_33 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.33», "", none⟩, rules := [{ kind := .procedure, who := "challenger", what := "challenge action exclusively through administrative appeal under 25 CFR part 2", quote := "shall be exclusively through administrative appeal" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.33», "a", some 0⟩, rules := [{ kind := .effect, who := "administrative appeal under part 163", what := "does not stay action unless otherwise directed by Secretary", quote := "Not stay any action unless otherwise" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.33», "b", some 1⟩, rules := [{ kind := .definition, who := "interested party", what := "person whose own direct economic interest is adversely affected by action", quote := "Define “interested party” for purposes of" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s163_34 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.34», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "comply with NEPA, CEQ regulations, and tribal laws and regulations", quote := "must comply with the National Environmental" }] }],
+    worded := [none] }
+
+noncomputable def c_s163_35 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.35», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "establish tribal-specific forest land assistance accounts within trust fund system", cond := ["requested by authorized tribal representatives"], quote := "Secretary may establish tribal-specific forest land" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.35», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "credit deposits to forest transportation or general forest land management accounts", quote := "Deposits shall be credited either to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.35», "c", some 2⟩, rules := [{ kind := .permission, who := "depositor", what := "deposit non-federal funds, donations, unobligated appropriations, user fees, or transfers", refs := [⟨UsLaw.Cfr.T25.«s163.35», "c/1", some 3⟩, ⟨UsLaw.Cfr.T25.«s163.35», "c/2", some 4⟩, ⟨UsLaw.Cfr.T25.«s163.35», "c/3", some 5⟩, ⟨UsLaw.Cfr.T25.«s163.35», "c/4", some 6⟩, ⟨UsLaw.Cfr.T25.«s163.35», "c/5", some 7⟩], quote := "Deposits into the accounts may include" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.35», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.35», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.35», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.35», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.35», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.35», "d", some 8⟩, rules := [{ kind := .definition, who := "unobligated forestry appropriations", what := "balances remaining unobligated at end of fiscal year appropriated", refs := [⟨UsLaw.Cfr.T25.«s163.35», "c/3", some 5⟩], quote := "unobligated forestry appropriations shall consist of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.35», "e", some 9⟩, rules := [{ kind := .effect, who := "funds in Indian forest land assistance account", what := "remain available until expended and cannot offset federal appropriations", quote := "remain available until expended and shall" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.35», "f", some 10⟩, rules := [{ kind := .duty, who := "account holder", what := "use funds only for forest management activities on designated reservation", quote := "used only for forest land management" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.35», "g", some 11⟩, rules := [{ kind := .duty, who := "account holder", what := "expend funds in accordance with plan approved by tribe and Secretary", quote := "expended in accordance with a plan" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.35», "h", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "conduct audits of forest land assistance accounts and provide results", quote := "Secretary may, where circumstances warrant, at" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s163_36 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "maintain program providing financial support to qualifying tribal forestry programs", quote := "Secretary shall maintain a program to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "b", some 1⟩, rules := [{ kind := .right, who := "authorized tribal representative of category 1, 2, or 3 reservation", what := "apply and qualify for tribal forestry program financial support", refs := [⟨UsLaw.Cfr.T25.«s163.36», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s163.36», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s163.36», "b/3", some 4⟩], quote := "may apply and qualify for tribal" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Category 1", what := "major forested reservation over 10,000 acres timberland or annual harvest exceeding 1,000,000 board feet", amt := "> 10000 acres, > 1000000 board foot", quote := "Category 1 includes major forested reservations" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Category 2", what := "minor forested reservation under 10,000 acres timberland and annual harvest under 1,000,000 board feet", amt := "< 10000 acres, < 1000000 board foot", quote := "Category 2 includes minor forested reservations" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Category 3", what := "significant woodland reservation lacking timberland but of significant commercial woodland value", quote := "Category 3 includes significant woodland reservations" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "c", some 5⟩, rules := [{ kind := .right, who := "group of tribes establishing cooperative forestry program", what := "apply and qualify for support as single reservation", quote := "may apply and qualify for tribal" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "d", some 6⟩, rules := [{ kind := .duty, who := "applicant tribe", what := "submit annual application package documenting program, timeline, and sustained yield", when := "before beginning of each Federal fiscal year", refs := [⟨UsLaw.Cfr.T25.«s163.36», "d/1", some 7⟩, ⟨UsLaw.Cfr.T25.«s163.36», "d/2", some 8⟩, ⟨UsLaw.Cfr.T25.«s163.36», "d/3", some 9⟩], quote := "shall submit application packages to the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "d/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "d/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "d/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "e", some 10⟩, rules := [{ kind := .effect, who := "tribal forestry program financial support", what := "provides professional and technical services based on assistance funding levels", refs := [⟨UsLaw.Cfr.T25.«s163.36», "e/1", some 11⟩, ⟨UsLaw.Cfr.T25.«s163.36», "e/2", some 12⟩, ⟨UsLaw.Cfr.T25.«s163.36», "e/3", some 13⟩], quote := "Tribal forestry program financial support shall" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "e/1", some 11⟩, rules := [{ kind := .effect, who := "level one funding assistance", what := "equivalent to GS-9 step 5 salary plus 40 percent", amt := "40 percent", quote := "Level one funding assistance shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "e/2", some 12⟩, rules := [{ kind := .effect, who := "level two funding assistance", what := "equivalent to additional GS-9 step 5 salary plus 40 percent", amt := "40 percent", quote := "Level two funding assistance shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "e/3", some 13⟩, rules := [{ kind := .effect, who := "level three funding assistance", what := "based on equal distribution of remaining funds among qualifying applicants", quote := "Level three funding assistance shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "f", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "f/1", some 15⟩, rules := [{ kind := .effect, who := "eligible applicant", what := "qualifies for level one assistance if qualification value is 1 or greater", amt := ">= 1", quote := "qualification value of one (1) or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "f/2", some 16⟩, rules := [{ kind := .right, who := "category 1 or 2 reservation", what := "qualified and eligible for level two assistance", refs := [⟨UsLaw.Cfr.T25.«s163.36», "d", some 6⟩], quote := "qualified and eligible for level two" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "f/3", some 17⟩, rules := [{ kind := .right, who := "category 1, 2 or 3 reservation", what := "qualified and eligible for level three assistance", refs := [⟨UsLaw.Cfr.T25.«s163.36», "d", some 6⟩], quote := "qualified and eligible for level three" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "g", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "g/1", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "satisfy level one requests before funding level two", quote := "must be satisfied before funds are" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "g/2", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "satisfy level two requests before funding level three", quote := "must be satisfied before funds are" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.36», "g/3", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "evenly divide funds among qualifying tribes if funding is inadequate", quote := "funds will be evenly divided among" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s163_37 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.37», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "perform forestry research activities on Indian forest land", cond := ["authorized Indian representatives consent"], quote := "authorized to perform forestry research activities" }] }],
+    worded := [none] }
+
+noncomputable def c_s163_4 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.4», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "comply with tribal laws and cooperate with enforcement", exc := ["prohibited by Federal statutory law"], refs := [⟨UsLaw.Cfr.T25.«s163.4», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s163.4», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s163.4», "c", some 2⟩], quote := "Secretary shall comply with tribal laws" },
+        { kind := .effect, who := "cooperation by Secretary", what := "does not constitute waiver of United States sovereign immunity", quote := "does not constitute a waiver of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "assist in enforcement of tribal laws", quote := "Assistance in the enforcement of such" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide notice of tribal laws to persons undertaking activities", quote := "Provision of notice of such laws" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.4», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "appear in tribal forums upon request of Indian tribe", cond := ["requested by an Indian tribe"], quote := "Upon the request of an Indian" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s163_40 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish education committee in BIA Division of Forestry", refs := [⟨UsLaw.Cfr.T25.«s163.40», "c/1", some 28⟩, ⟨UsLaw.Cfr.T25.«s163.40», "c/2", some 29⟩, ⟨UsLaw.Cfr.T25.«s163.40», "c/3", some 30⟩, ⟨UsLaw.Cfr.T25.«s163.40», "c/4", some 33⟩, ⟨UsLaw.Cfr.T25.«s163.40», "c/5", some 34⟩, ⟨UsLaw.Cfr.T25.«s163.40», "c/6", some 35⟩], quote := "Secretary shall establish within the Bureau" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "monitor and evaluate forestry education assistance programs", quote := "Secretary, through the Bureau of Indian Affairs" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/1", some 4⟩, rules := [{ kind := .purpose, who := "forester intern program", what := "ensure future participation of trained Indians and Alaska Natives", quote := "purpose of the forester intern program" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/1/i", some 5⟩, rules := [{ kind := .purpose, who := "BIA, tribes, and Alaska Natives", what := "obtain maximum participation in forester intern program", quote := "obtain the maximum degree of participation" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/1/ii", some 6⟩, rules := [{ kind := .purpose, who := "BIA, tribes, and Alaska Natives", what := "encourage forester interns to complete undergraduate degree", quote := "encourage forester interns to complete" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/1/iii", some 7⟩, rules := [{ kind := .purpose, who := "BIA, tribes, and Alaska Natives", what := "create advancement opportunity to professional resource management positions", quote := "create an opportunity for the advancement" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "maintain at least 20 forester intern positions", amt := "at least 20 positions", refs := [⟨UsLaw.Cfr.T25.«s163.40», "b/3", some 9⟩], quote := "establish and maintain in the Bureau" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/3/i", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "be eligible for Indian preference", quote := "Be eligible for Indian preference as" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/3/ii", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "possess high school diploma or equivalent", quote := "Possess a high school diploma or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/3/iii", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "be able to complete program within three years", amt := "3 years maximum", quote := "successfully complete the intern program within" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/3/iv", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "possess or acquire acceptance letter within 90 days", amt := "90 days", quote := "Possess a letter of acceptance to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/4", some 14⟩, rules := [{ kind := .duty, who := "BIA", what := "advertise forester intern vacancies semiannually by April and October", when := "no later than first day of April and October", quote := "advertise vacancies for forester intern positions" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/5", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/5/i", some 16⟩, rules := [{ kind := .procedure, who := "education committee", what := "select forester interns on competitive basis", refs := [⟨UsLaw.Cfr.T25.«s163.40», "a/1", some 1⟩], quote := "Selection will be on a competitive" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/5/ii", some 17⟩, rules := [{ kind := .procedure, who := "education committee", what := "consider time required to complete intern program", refs := [⟨UsLaw.Cfr.T25.«s163.40», "a/1", some 1⟩], quote := "Selection will take into consideration the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/5/iii", some 18⟩, rules := [{ kind := .procedure, who := "education committee", what := "give priority to employed and recommended candidates", refs := [⟨UsLaw.Cfr.T25.«s163.40», "a/1", some 1⟩], quote := "Priority in selection will be given" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/5/iv", some 19⟩, rules := [{ kind := .power, who := "education committee", what := "cancel selection if acceptance letter not timely secured", refs := [⟨UsLaw.Cfr.T25.«s163.40», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s163.40», "b/3/iv", some 13⟩], quote := "Selection of individuals to the program" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/6", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/6/i", some 21⟩, rules := [{ kind := .duty, who := "forester intern", what := "maintain full-time status in accredited qualifying curriculum", amt := "minimum of 55 semester hours", quote := "Maintain full-time status in a forestry" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/6/ii", some 22⟩, rules := [{ kind := .duty, who := "forester intern", what := "maintain good academic standing", quote := "Maintain good academic standing" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/6/iii", some 23⟩, rules := [{ kind := .duty, who := "forester intern", what := "enter obligated service agreement of two years per year", amt := "2 years per year", quote := "Enter into an obligated service agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/6/iv", some 24⟩, rules := [{ kind := .duty, who := "forester intern", what := "report for service during breaks exceeding three weeks", cond := ["break in attendance exceeds three weeks"], amt := "more than three weeks duration", quote := "Report for service with the Bureau" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/7", some 25⟩, rules := [{ kind := .duty, who := "education committee", what := "evaluate forester intern program participants annually", refs := [⟨UsLaw.Cfr.T25.«s163.40», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s163.40», "b/6", some 20⟩], quote := "education committee established pursuant to § 163.40(a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "b/8", some 26⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay all tuition, books, fees, and living expenses", quote := "Secretary shall pay all costs for" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "c/1", some 28⟩, rules := [{ kind := .purpose, who := "cooperative education program", what := "recruit and develop students for forestry employment", quote := "purpose of the cooperative education program" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "c/2", some 29⟩, rules := [{ kind := .duty, who := "BIA Division of Forestry", what := "operate program in accordance with 5 CFR 213.3202", refs := [⟨UsLaw.Cfr.T5.«s213.3202», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s213.3202», "b", some 1⟩], quote := "program shall be operated by the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "c/3", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "c/3/i", some 31⟩, rules := [{ kind := .duty, who := "applicant", what := "meet eligibility requirements in 5 CFR 213.3202", refs := [⟨UsLaw.Cfr.T5.«s213.3202», "", none⟩], quote := "Meet eligibility requirements stipulated in 5" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "c/3/ii", some 32⟩, rules := [{ kind := .duty, who := "applicant", what := "be accepted or enrolled in qualifying secondary or post-secondary program", amt := "minimum of 55 semester hours", quote := "Be accepted into or enrolled in" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "c/4", some 33⟩, rules := [{ kind := .duty, who := "cooperative education steering committee", what := "select participants based on eligibility without regard to need", refs := [⟨UsLaw.Cfr.T25.«s163.40», "c/3", some 30⟩], quote := "steering committees established at the field" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "c/5", some 34⟩, rules := [{ kind := .duty, who := "participant", what := "enter obligated service agreement for one year per year", amt := "1 year per year", quote := "enter into an obligated service agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "c/6", some 35⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay costs of tuition, books, fees, and transportation", quote := "Secretary shall pay all costs of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "d/1", some 37⟩, rules := [{ kind := .power, who := "Secretary", what := "establish and grant forestry scholarships to enrolled full-time students", quote := "authorized, within the Bureau of Indian" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "d/2", some 38⟩, rules := [{ kind := .duty, who := "education committee", what := "select participants under specified eligibility without regard to need", refs := [⟨UsLaw.Cfr.T25.«s163.40», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s163.40», "d/5", some 41⟩, ⟨UsLaw.Cfr.T25.«s163.40», "d/6", some 44⟩, ⟨UsLaw.Cfr.T25.«s163.40», "d/7", some 47⟩], quote := "education committee established pursuant to this" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "d/3", some 39⟩, rules := [{ kind := .duty, who := "recipient", what := "reapply annually to continue funding beyond initial award", quote := "Recipients of scholarships must reapply annually" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "d/4", some 40⟩, rules := [{ kind := .effect, who := "scholarship fund award", what := "contingent on funds appropriated and subject to yearly changes", quote := "amount of scholarship funds an individual" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "d/5", some 41⟩, rules := [{ kind := .effect, who := "preparatory scholarship", what := "available for maximum of two and one half years", amt := "2.5 academic years", refs := [⟨UsLaw.Cfr.T25.«s163.40», "d/5/i", some 42⟩, ⟨UsLaw.Cfr.T25.«s163.40», "d/5/ii", some 43⟩], quote := "Preparatory scholarships are available for a" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "d/5/i", some 42⟩, rules := [{ kind := .duty, who := "applicant", what := "possess high school diploma or equivalent", quote := "Must possess a high school diploma" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "d/5/ii", some 43⟩, rules := [{ kind := .duty, who := "applicant", what := "be enrolled in good standing or accepted in qualifying school", amt := "minimum of 55 semester hours", quote := "Be enrolled and in good academic" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "d/6", some 44⟩, rules := [{ kind := .effect, who := "pregraduate scholarship", what := "available for maximum of three academic years", amt := "3 academic years", refs := [⟨UsLaw.Cfr.T25.«s163.40», "d/6/i", some 45⟩, ⟨UsLaw.Cfr.T25.«s163.40», "d/6/ii", some 46⟩], quote := "Pregraduate scholarships are available for a" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "d/6/i", some 45⟩, rules := [{ kind := .duty, who := "applicant", what := "complete at least 55 semester hours towards degree", amt := "minimum of 55 semester hours", quote := "Have completed a minimum of 55" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "d/6/ii", some 46⟩, rules := [{ kind := .duty, who := "applicant", what := "be accepted into bachelor degree-granting forestry program", quote := "Be accepted into a forestry or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "d/7", some 47⟩, rules := [{ kind := .effect, who := "graduate scholarship", what := "available for maximum of three academic years", amt := "3 academic years", quote := "Graduate scholarships are available for a" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "d/8", some 48⟩, rules := [{ kind := .duty, who := "recipient", what := "enter obligated service agreement of one year per year", amt := "1 year per year", quote := "enter into an obligated service agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "d/9", some 49⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay all approved scholarships for which funding is available", refs := [⟨UsLaw.Cfr.T25.«s163.40», "a/1", some 1⟩], quote := "Secretary shall pay all scholarships approved" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "e/1", some 51⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish and maintain forestry education outreach program", refs := [⟨UsLaw.Cfr.T25.«s163.40», "e/1/i", some 52⟩, ⟨UsLaw.Cfr.T25.«s163.40», "e/1/ii", some 53⟩, ⟨UsLaw.Cfr.T25.«s163.40», "e/1/iii", some 54⟩, ⟨UsLaw.Cfr.T25.«s163.40», "e/1/iv", some 55⟩], quote := "Secretary shall establish and maintain a" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "e/1/i", some 52⟩, rules := [{ kind := .purpose, who := "Secretary", what := "encourage students to acquire post-secondary math and science skills", quote := "Encourage students to acquire academic skills" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "e/1/ii", some 53⟩, rules := [{ kind := .purpose, who := "Secretary", what := "promote forestry career awareness", quote := "Promote forestry career awareness that could" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "e/1/iii", some 54⟩, rules := [{ kind := .purpose, who := "Secretary", what := "involve students early in forestry-related activities", quote := "Involve students in projects and activities" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "e/1/iv", some 55⟩, rules := [{ kind := .purpose, who := "Secretary", what := "integrate forestry program activities into Indian student education", quote := "Integrate Indian and Alaska Native forestry" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "e/2", some 56⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop and carry out program in consultation with entities", quote := "program shall be developed and carried" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "e/3", some 57⟩, rules := [{ kind := .duty, who := "education committee", what := "coordinate and implement forestry education outreach program nationally", refs := [⟨UsLaw.Cfr.T25.«s163.40», "a/1", some 1⟩], quote := "program shall be coordinated and implemented" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "f/1", some 59⟩, rules := [{ kind := .purpose, who := "postgraduate studies program", what := "enhance professional knowledge of Indian and Alaska Native foresters", quote := "purpose of the postgraduate studies program" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "f/2", some 60⟩, rules := [{ kind := .power, who := "Secretary", what := "pay tuition, fees, books, and salary of qualifying employees", quote := "Secretary is authorized to pay the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "f/3", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "f/3/i", some 62⟩, rules := [{ kind := .purpose, who := "postgraduate study program", what := "encourage participants to obtain additional academic credentials", quote := "goal of the advanced study program" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "f/3/ii", some 63⟩, rules := [{ kind := .prohibition, who := "participant", what := "pursue course work of less than one semester or over three years", amt := "1 semester to 3 years", quote := "duration of course work cannot be" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "f/3/iii", some 64⟩, rules := [{ kind := .duty, who := "student", what := "meet performance standards required by graduate school", quote := "Students in the postgraduate studies program" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "f/4", some 65⟩, rules := [{ kind := .duty, who := "applicant", what := "submit application packages containing SF 171 and endorsement", refs := [⟨UsLaw.Cfr.T25.«s163.40», "a/1", some 1⟩], quote := "Program applicants will submit application packages" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "f/5", some 66⟩, rules := [{ kind := .duty, who := "education committee", what := "select program participants based on specified criteria", refs := [⟨UsLaw.Cfr.T25.«s163.40», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s163.40», "f/5/i", some 67⟩, ⟨UsLaw.Cfr.T25.«s163.40», "f/5/ii", some 68⟩, ⟨UsLaw.Cfr.T25.«s163.40», "f/5/iii", some 69⟩], quote := "education committee established pursuant to § 163.40(a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "f/5/i", some 67⟩, rules := [{ kind := .procedure, who := "education committee", what := "evaluate need for expertise at local and national levels", refs := [⟨UsLaw.Cfr.T25.«s163.40», "a/1", some 1⟩], quote := "Need for the expertise sought at" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "f/5/ii", some 68⟩, rules := [{ kind := .procedure, who := "education committee", what := "evaluate expected benefits to location and nationally", refs := [⟨UsLaw.Cfr.T25.«s163.40», "a/1", some 1⟩], quote := "Expected benefits, both to the location" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "f/5/iii", some 69⟩, rules := [{ kind := .procedure, who := "education committee", what := "evaluate years of experience and service record", refs := [⟨UsLaw.Cfr.T25.«s163.40», "a/1", some 1⟩], quote := "Years of experience and the service" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.40», "f/6", some 70⟩, rules := [{ kind := .duty, who := "participant", what := "enter obligated service agreement of two years per year", amt := "2 years per year", refs := [⟨UsLaw.Cfr.T25.«s163.42», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s163.42», "b", some 6⟩], quote := "Program participants will enter into an" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70] }
+
+noncomputable def c_s163_41 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "postgraduation recruitment program", what := "recruit graduate foresters and technicians into tribal or BIA programs", quote := "purpose of the postgraduation recruitment" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "assume outstanding student loans of qualifying foresters and technicians", quote := "Secretary is authorized to assume outstanding" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "a/3", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "enter obligated service agreement of one year per $5,000 repaid", amt := "1 year per $5,000", refs := [⟨UsLaw.Cfr.T25.«s163.42», "a", some 0⟩], quote := "enter into an obligated service agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "a/4", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "pursue collection of student loans upon breach of agreement", refs := [⟨UsLaw.Cfr.T25.«s163.42», "b", some 6⟩], quote := "Secretary is authorized to pursue collection" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "b/1", some 6⟩, rules := [{ kind := .permission, who := "forestry personnel", what := "apply to Secretary and receive internship within DOI agencies", quote := "Forestry personnel working for the Bureau" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "b/2", some 7⟩, rules := [{ kind := .permission, who := "DOI forestry personnel", what := "apply for internships within BIA or tribal forestry programs", cond := ["tribe or Alaska Native organization consents"], quote := "Foresters or forestry-related personnel from" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "b/3", some 8⟩, rules := [{ kind := .permission, who := "non-DOI forestry personnel", what := "apply for internships within BIA or tribal forestry programs", cond := ["tribe or Alaska Native organization consents"], quote := "Forestry personnel from agencies not within" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "b/4", some 9⟩, rules := [{ kind := .permission, who := "tribal or ANCSA forestry personnel", what := "apply for internships within other tribal or ANCSA programs", quote := "Forestry personnel from a tribe, tribal" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "b/5", some 10⟩, rules := [{ kind := .duty, who := "employing agency", what := "provide continuation of salary and benefits for Federal employees", quote := "employing agency of participating Federal employees" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "b/6", some 11⟩, rules := [{ kind := .duty, who := "host agency", what := "provide salaries and benefits for participating tribal employees", quote := "host agency for participating tribal, tribal" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "b/7", some 12⟩, rules := [{ kind := .permission, who := "host organization", what := "provide bonus pay incentive up to 25 percent of base", cond := ["host agency documents superior performance"], amt := "up to 25 percent", quote := "bonus pay incentive, up to 25" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "c/1", some 14⟩, rules := [{ kind := .purpose, who := "continuing education and training", what := "provide ongoing education and training for forestry personnel", refs := [⟨UsLaw.Cfr.T25.«s163.41», "c/1/i", some 15⟩, ⟨UsLaw.Cfr.T25.«s163.41», "c/1/ii", some 16⟩, ⟨UsLaw.Cfr.T25.«s163.41», "c/1/iii", some 17⟩], quote := "purpose of continuing education and training" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "c/1/i", some 15⟩, rules := [{ kind := .purpose, who := "continuing education and training", what := "emphasize orientation training", quote := "Orientation training, including tribal-Federal relations" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "c/1/ii", some 16⟩, rules := [{ kind := .purpose, who := "continuing education and training", what := "emphasize technical forestry education", quote := "Technical forestry education" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "c/1/iii", some 17⟩, rules := [{ kind := .purpose, who := "continuing education and training", what := "emphasize developmental training in enterprises and marketing", quote := "Developmental training in forest land-based enterprises" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "c/2", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "implement orientation program in BIA Division of Forestry", quote := "Secretary shall implement within the Bureau" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "c/3", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "implement continuing technical forestry education program", quote := "Secretary shall implement within the Bureau of Indian Affairs Division of Forestry, a continuing" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.41», "c/4", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "implement forest enterprise and marketing training program", quote := "Secretary shall implement, within the Bureau" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s163_42 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.42», "a/1", some 1⟩, rules := [{ kind := .permission, who := "qualifying employer", what := "offer full-time permanent employment to participant", when := "within 90 days of education completion", quote := "may be offered full time permanent employment" },
+        { kind := .effect, who := "participant", what := "relieved of obligated service requirements", cond := ["employment not offered within 90 days"], quote := "shall be relieved of obligated service" },
+        { kind := .duty, who := "employer", what := "notify participant of work assignment, location, and start date", when := "not less than 30 days prior", quote := "employer shall notify the participant of the" },
+        { kind := .duty, who := "employer", what := "notify the Secretary of the employment offer", cond := ["employer is other than BIA"], refs := [⟨UsLaw.Cfr.T25.«s163.42», "a/1", some 1⟩], quote := "employer shall notify the Secretary of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.42», "a/2", some 2⟩, rules := [{ kind := .effect, who := "qualifying employment time", what := "begins day after education completed", exc := ["forester intern program under § 163.40(b)(6)(iv)"], refs := [⟨UsLaw.Cfr.T25.«s163.40», "b/6/iv", some 24⟩], quote := "eligible to be credited to fulfilling" },
+        { kind := .effect, who := "service obligation period", what := "minimum is one year full-time employment", quote := "minimum service obligation period shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.42», "a/3", some 3⟩, rules := [{ kind := .right, who := "Secretary or qualifying employer", what := "designate location of employment for service obligation", quote := "reserves the right to designate the location" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.42», "a/4", some 4⟩, rules := [{ kind := .permission, who := "degree recipient", what := "request deferment of obligated service for postgraduate studies", when := "within 30 days of degree completion", quote := "may, within 30 days of the degree" },
+        { kind := .duty, who := "Secretary", what := "issue decision on deferral request", when := "within 30 days of receipt", quote := "Secretary shall issue a decision within 30" },
+        { kind := .power, who := "Secretary", what := "grant request for deferment of obligated service", quote := "Secretary may grant such a request" },
+        { kind := .effect, who := "deferment", what := "does not waive or affect obligated service requirements", quote := "deferments granted in no way waive" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.42», "a/5", some 5⟩, rules := [{ kind := .permission, who := "participant", what := "request waiver of obligated service for hardship", when := "within 30 days of education completion", quote := "request a waiver of obligated service based" },
+        { kind := .power, who := "Secretary", what := "grant full or partial waiver or deny waiver request", quote := "Secretary may grant a full or partial" },
+        { kind := .duty, who := "Secretary", what := "issue decision on waiver request", when := "within 30 days of receipt", quote := "Secretary shall issue a decision within 30" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.42», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.42», "b/1", some 7⟩, rules := [{ kind := .duty, who := "breached participant", what := "repay salary, tuition, books, fees, plus interest", amt := "salary, tuition, books, fees plus interest", refs := [⟨UsLaw.Cfr.T25.«s163.42», "b", some 6⟩], quote := "Amount plus interest equal to the sum" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.42», "b/2", some 8⟩, rules := [{ kind := .duty, who := "breached participant", what := "repay tuition, books, fees, plus interest", amt := "tuition, books, and fees plus interest", refs := [⟨UsLaw.Cfr.T25.«s163.42», "b", some 6⟩], quote := "Amount plus interest equal to the sum" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.42», "b/3", some 9⟩, rules := [{ kind := .duty, who := "breached participant", what := "repay scholarship amount plus interest", amt := "scholarship amounts plus interest", refs := [⟨UsLaw.Cfr.T25.«s163.42», "b", some 6⟩], quote := "Amount plus interest equal to scholarship(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.42», "b/4", some 10⟩, rules := [{ kind := .duty, who := "breached participant", what := "repay assumed student loans plus interest", amt := "assumed student loans plus interest", refs := [⟨UsLaw.Cfr.T25.«s163.42», "b", some 6⟩], quote := "Amount plus interest equal to the sum" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.42», "b/5", some 11⟩, rules := [{ kind := .duty, who := "breached participant", what := "repay salary, tuition, books, fees, plus interest", amt := "salary, tuition, books, fees plus interest", refs := [⟨UsLaw.Cfr.T25.«s163.42», "b", some 6⟩], quote := "Amount plus interest equal to the sum" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.42», "c", some 12⟩, rules := [{ kind := .effect, who := "repayment amount", what := "credited for obligated service performed prior to breach", quote := "amount required for repayment will be adjusted" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s163_60 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.60», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide technical assistance program to ANCSA corporations", quote := "Secretary shall provide a technical assistance program" },
+        { kind := .definition, who := "technical assistance", what := "specialized professional and technical help, advice, or assistance", scope := "/us/cfr/t25/s163", quote := "technical assistance means specialized professional and technical" },
+        { kind := .procedure, who := "Secretary", what := "make technical assistance available via ISDEAA agreements", quote := "technical assistance shall be made available through" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.60», "b", some 1⟩, rules := [{ kind := .effect, who := "this part", what := "does not affect US responsibility toward ANCSA forest land", quote := "Nothing in this part shall be construed" },
+        { kind := .effect, who := "ANCSA corporation", what := "not mandated to apply for technical assistance", quote := "requiring or otherwise mandating an ANCSA corporation" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s163_61 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.61», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish evaluation committee for technical assistance proposals", quote := "Secretary shall establish an evaluation committee to" }] }],
+    worded := [some 0] }
+
+noncomputable def c_s163_62 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.62», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "request annual technical assistance project needs assessment", when := "each year", quote := "Each year, the Secretary will request" },
+        { kind := .duty, who := "evaluation committee", what := "rate needs assessments to make funding recommendations", refs := [⟨UsLaw.Cfr.T25.«s163.61», "", none⟩], quote := "will be rated by the evaluation committee" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.62», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "fund technical assistance projects based on committee recommendations", cond := ["available appropriations permit"], refs := [⟨UsLaw.Cfr.T25.«s163.61», "", none⟩], quote := "Secretary shall fund such projects, to the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s163_63 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.63»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.63», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "advise ANCSA corporations of selected projects and deadlines", when := "budget is known", quote := "Secretary shall advise the ANCSA corporations on" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.63», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.63», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Bureau of Indian Affairs", what := "assist ANCSA corporations with technical parts of application", cond := ["requested", "funds and personnel available"], refs := [⟨UsLaw.Cfr.T25.«s163.63», "b", some 1⟩], quote := "Preparing the technical parts of the contract" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.63», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Bureau of Indian Affairs", what := "assist ANCSA corporations obtaining assistance from Federal agencies", cond := ["requested", "funds and personnel available"], refs := [⟨UsLaw.Cfr.T25.«s163.63», "b", some 1⟩], quote := "Obtaining technical assistance from other Federal agencies" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s163_70 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.70», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "enter cooperative agreements between tribes and Interior agencies", refs := [⟨UsLaw.Cfr.T25.«s163.70», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s163.70», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s163.70», "a/3", some 3⟩], quote := "Secretary is authorized to negotiate and enter" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.70», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.70», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.70», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.70», "b", some 4⟩, rules := [{ kind := .permission, who := "Secretary", what := "enter cooperative agreements when public interest will benefit", quote := "Secretary may enter into such agreements when" },
+        { kind := .effect, who := "Secretary", what := "authority to enter cooperative agreements not limited by § 163.70(a)", refs := [⟨UsLaw.Cfr.T25.«s163.70», "a", some 0⟩], quote := "Nothing in § 163.70(a) shall be construed" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s141_7 : Coverage :=
-  { sec := UsLaw.Cfr.T25.«s141.7»,
+noncomputable def c_s163_71 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.71»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.7», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish $10,000 or greater bond with approved sureties", when := "at time application is submitted", amt := "$10,000", quote := "applicant for a license or renewal" },
-        { kind := .prohibition, who := "licensee", what := "not trade without bond", quote := "No licensee may trade without a" },
-        { kind := .prohibition, who := "surety", what := "not be released from liability until license expires", exc := ["as provided in paragraph (d)"], refs := [⟨UsLaw.Cfr.T25.«s141.7», "d", some 3⟩], quote := "no surety may be released from" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.7», "b", some 1⟩, rules := [{ kind := .effect, who := "bond", what := "run in favor of US and injured customers", quote := "bond shall be in favor of" },
-        { kind := .right, who := "customer", what := "bring suit on bond in own name upon judgment", quote := "customer who recovers such a judgment" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.7», "c", some 2⟩, rules := [{ kind := .duty, who := "surety", what := "agree in writing to tribal court jurisdiction", scope := "Hopi or Zuni Reservation", quote := "surety for a reservation business on" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.7», "d", some 3⟩, rules := [{ kind := .permission, who := "surety", what := "obtain relief from liabilities by complying with § 141.57", refs := [⟨UsLaw.Cfr.T25.«s141.57», "", none⟩], quote := "Any surety on the bond of" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s163.71», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "advance or reimburse funds to contractors in agreements", refs := [⟨UsLaw.Usc.T31.«s3324», "", none⟩], quote := "Secretary is authorized to advance or reimburse" }] }],
+    worded := [none] }
+
+noncomputable def c_s163_72 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.72», "", none⟩, rules := [{ kind := .permission, who := "Indian tribes and employees", what := "perform cooperative work under Interior supervision", quote := "Indian tribes and their employees may perform" },
+        { kind := .effect, who := "Indian tribes and employees", what := "not deemed Federal employees except under specified statutes", refs := [⟨UsLaw.Usc.T28.«s2671», "", none⟩, ⟨UsLaw.Usc.T5.«s8101», "", none⟩], quote := "shall not be deemed to be Federal" }] }],
+    worded := [none] }
+
+noncomputable def c_s163_80 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.80», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "commission decennial independent assessment of Indian forest land", refs := [⟨UsLaw.Cfr.T25.«s163.81», "", none⟩], quote := "Secretary shall commission every ten years an" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.80», "a", some 0⟩, rules := [{ kind := .procedure, who := "assessment", what := "conduct in first year of decade and complete in 24 months", when := "initiate no later than November 28", quote := "Assessments shall be conducted in the first" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.80», "b", some 1⟩, rules := [{ kind := .duty, who := "non-Federal entity", what := "conduct assessment evaluating and comparing forest land investment", exc := ["provided in § 163.83"], refs := [⟨UsLaw.Cfr.T25.«s163.83», "", none⟩], quote := "each assessment shall be conducted by a" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.80», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit reports to congressional committees and Indian tribes", quote := "Completed assessment reports shall be submitted to" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s163_81 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.81», "", none⟩, rules := [{ kind := .effect, who := "assessments", what := "national in scope and include specified evaluations", refs := [⟨UsLaw.Cfr.T25.«s163.81», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s163.81», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s163.81», "c", some 2⟩, ⟨UsLaw.Cfr.T25.«s163.81», "d", some 3⟩, ⟨UsLaw.Cfr.T25.«s163.81», "e", some 4⟩, ⟨UsLaw.Cfr.T25.«s163.81», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s163.81», "g", some 6⟩, ⟨UsLaw.Cfr.T25.«s163.81», "h", some 7⟩, ⟨UsLaw.Cfr.T25.«s163.81», "i", some 8⟩, ⟨UsLaw.Cfr.T25.«s163.81», "j", some 9⟩], quote := "Assessments shall be national in scope and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.81», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.81», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.81», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.81», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.81», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.81», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.81», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.81», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.81», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s163.81», "j", some 9⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s163_82 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.82»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.82», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit annual status report on Indian forest land", when := "within 6 months of fiscal year end", quote := "Secretary shall, within 6 months of" }] }],
+    worded := [none] }
+
+noncomputable def c_s163_83 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s163.83»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s163.83», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "ask Secretary of Agriculture for technical assistance", refs := [⟨UsLaw.Cfr.T25.«s163.80», "", none⟩], quote := "Secretary of the Interior may ask the" }] }],
+    worded := [none] }
+
+noncomputable def c_s166_1 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "BIA", what := "describe authorities, policies, and procedures for grazing permits", quote := "purpose of this part is to describe" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.1», "b", some 1⟩, rules := [{ kind := .exemption, who := "grazing permits", what := "part does not apply if BIA approval not required", quote := "If the BIA's approval is not" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.1», "c", some 2⟩, rules := [{ kind := .exemption, who := "permitted tribal land", what := "part does not apply unless statutes require enforcement", exc := ["statutes require enforcement"], refs := [⟨UsLaw.Usc.T25.«s477», "", none⟩], quote := "These regulations do not apply to any" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.1», "d", some 3⟩, rules := [{ kind := .effect, who := "Section 213 of ILCA Amendments", what := "provisions govern in conflict with this part", quote := "provisions of that act will govern" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.1», "e", some 4⟩, rules := [{ kind := .prohibition, who := "BIA", what := "permit for fee interest owners or collect rent", quote := "BIA will not permit for fee interest" },
+        { kind := .effect, who := "BIA permitting of trust interests", what := "not conditioned on permit from fee interest owners", quote := "will not be conditioned on a permit" },
+        { kind := .permission, who := "BIA", what := "permit remainder interests when tract subject to fee life estate", cond := ["necessary to preserve land value or interests"], quote := "approve a permit of the remainder interests" },
+        { kind := .duty, who := "BIA", what := "permit both trust life estate and trust remainder interest", exc := ["permit is less than one year"], quote := "life estate and remainder interest must both" },
+        { kind := .duty, who := "permit debtor", what := "pay permit rent to life estate holder", exc := ["document or agreement provides otherwise"], quote := "rent payable under the permit must be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s166_100 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.100», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.100», "a/1", some 1⟩, rules := [{ kind := .duty, who := "BIA", what := "waive general prohibition against Indian operator preferences", cond := ["authorized by appropriate tribal resolution"], refs := [⟨UsLaw.Cfr.T25.«s166.221», "", none⟩], quote := "Waive the general prohibition against Indian" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.100», "a/2", some 2⟩, rules := [{ kind := .duty, who := "BIA", what := "waive or modify bond requirement", cond := ["authorized by appropriate tribal resolution"], quote := "Waive or modify the requirement that" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.100», "a/3", some 3⟩, rules := [{ kind := .duty, who := "BIA", what := "provide for posting other collateral in lieu of bonds", cond := ["authorized by appropriate tribal resolution"], quote := "Provide for posting of other collateral" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.100», "a/4", some 4⟩, rules := [{ kind := .duty, who := "BIA", what := "approve permits of tribally-owned lands at tribal rates", cond := ["authorized by appropriate tribal resolution"], quote := "Approve permits of tribally-owned agricultural lands" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.100», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.100», "b/1", some 6⟩, rules := [{ kind := .power, who := "BIA", what := "waive or modify general notice requirement of federal law", cond := ["authorized by tribal resolution", "conditions of paragraph (c) met"], refs := [⟨UsLaw.Cfr.T25.«s166.100», "c", some 8⟩, ⟨UsLaw.Cfr.T25.«s166.100», "c/1", some 9⟩, ⟨UsLaw.Cfr.T25.«s166.100», "c/2", some 10⟩, ⟨UsLaw.Cfr.T25.«s166.100», "c/3", some 11⟩], quote := "Waive or modify any general notice" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.100», "b/2", some 7⟩, rules := [{ kind := .power, who := "BIA", what := "grant or approve permit on highly fractionated lands", cond := ["authorized by tribal resolution", "conditions of paragraph (c) met"], refs := [⟨UsLaw.Cfr.T25.«s166.100», "c", some 8⟩, ⟨UsLaw.Cfr.T25.«s166.100», "c/1", some 9⟩, ⟨UsLaw.Cfr.T25.«s166.100», "c/2", some 10⟩, ⟨UsLaw.Cfr.T25.«s166.100», "c/3", some 11⟩], quote := "Grant or approve a permit on" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.100», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.100», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.100», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.100», "c/3", some 11⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s166_1000 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.1000»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.1000», "a", some 0⟩, rules := [{ kind := .effect, who := "records", what := "are property of the United States", cond := ["made in federal trust function", "evidence federal trust performance"], refs := [⟨UsLaw.Cfr.T25.«s166.1000», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s166.1000», "a/2", some 2⟩, ⟨UsLaw.Usc.T25.«s450f», "", none⟩], quote := "Records are the property of the United" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.1000», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.1000», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.1000», "b", some 3⟩, rules := [{ kind := .effect, who := "records", what := "are property of the tribe", cond := ["not covered by paragraph (a)"], refs := [⟨UsLaw.Cfr.T25.«s166.1000», "a", some 0⟩], quote := "are the property of the tribe" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def all : List Coverage := [c_s122_8, c_s122_9, c_s124_1, c_s124_2, c_s134_1, c_s134_2, c_s134_3, c_s134_4, c_s134_4a, c_s134_5, c_s134_6, c_s134_7, c_s135_1, c_s135_2, c_s135_20, c_s135_21, c_s135_22, c_s135_23, c_s135_3, c_s135_4, c_s135_5, c_s135_6, c_s136_1, c_s136_2, c_s136_3, c_s137_1, c_s137_2, c_s137_3, c_s137_4, c_s137_5, c_s137_6, c_s137_7, c_s137_8, c_s138_1, c_s138_2, c_s138_3, c_s138_4, c_s138_5, c_s139_1, c_s139_2, c_s139_3, c_s139_4, c_s139_5, c_s140_1, c_s140_11, c_s140_12, c_s140_13, c_s140_14, c_s140_15, c_s140_16, c_s140_17, c_s140_18, c_s140_19, c_s140_2, c_s140_21, c_s140_22, c_s140_23, c_s140_24, c_s140_25, c_s140_26, c_s140_3, c_s140_5, c_s140_9, c_s141_1, c_s141_10, c_s141_11, c_s141_12, c_s141_13, c_s141_14, c_s141_15, c_s141_16, c_s141_17, c_s141_18, c_s141_19, c_s141_2, c_s141_20, c_s141_21, c_s141_22, c_s141_23, c_s141_24, c_s141_25, c_s141_26, c_s141_27, c_s141_28, c_s141_29, c_s141_3, c_s141_30, c_s141_31, c_s141_32, c_s141_33, c_s141_34, c_s141_35, c_s141_36, c_s141_37, c_s141_38, c_s141_39, c_s141_4, c_s141_40, c_s141_41, c_s141_42, c_s141_43, c_s141_44, c_s141_45, c_s141_46, c_s141_47, c_s141_48, c_s141_49, c_s141_5, c_s141_50, c_s141_51, c_s141_52, c_s141_53, c_s141_54, c_s141_55, c_s141_56, c_s141_57, c_s141_58, c_s141_59, c_s141_6, c_s141_7]
+noncomputable def c_s166_1001 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.1001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.1001», "a", some 0⟩, rules := [{ kind := .duty, who := "organization", what := "preserve trust records under approved departmental procedures", refs := [⟨UsLaw.Cfr.T25.«s166.1000», "a", some 0⟩], quote := "must preserve the records in accordance with" },
+        { kind := .effect, who := "trust records and practices", what := "subject to inspection by Secretary and Archivist", quote := "are subject to inspection by the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.1001», "b", some 1⟩, rules := [{ kind := .other, who := "tribe or tribal organization", what := "should preserve tribal records for authorized period", refs := [⟨UsLaw.Cfr.T25.«s166.1000», "b", some 3⟩], quote := "should preserve the records identified in § 166.1000(b)" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s166_101 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.101», "a", some 0⟩, rules := [{ kind := .right, who := "individual Indian landowners", what := "exempt land from tribal policy under section 166.100", cond := ["landowners have at least 50% interest", "written objection submitted to BIA"], refs := [⟨UsLaw.Cfr.T25.«s166.101», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s166.101», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s166.100», "", none⟩], quote := "may exempt their land from our" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.101», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.101», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.101», "b", some 3⟩, rules := [{ kind := .duty, who := "BIA", what := "notify tribe of Indian landowners' exemption", when := "upon verification of written objection", quote := "we will notify the tribe of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.101», "c", some 4⟩, rules := [{ kind := .procedure, who := "individual Indian landowners", what := "withdraw approved exemption using procedures in paragraphs (a) and (b)", refs := [⟨UsLaw.Cfr.T25.«s166.101», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s166.101», "b", some 3⟩], quote := "will also apply to withdrawing an" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s166_102 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.102», "", none⟩, rules := [{ kind := .effect, who := "tribal laws", what := "apply to permits of Indian land under tribal jurisdiction", exc := ["inconsistent with applicable federal law"], quote := "Tribal laws will apply to permits" }] }],
+    worded := [none] }
+
+noncomputable def c_s166_103 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.103», "a", some 0⟩, rules := [{ kind := .duty, who := "BIA", what := "recognize and comply with tribal laws regulating agricultural activities", exc := ["prohibited by federal law"], quote := "we will recognize and comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.103», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.103», "b/1", some 2⟩, rules := [{ kind := .duty, who := "BIA", what := "assist in enforcement of tribal laws", quote := "Assist in the enforcement of tribal" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.103», "b/2", some 3⟩, rules := [{ kind := .duty, who := "BIA", what := "provide notice of tribal laws under section 166.104(b)", refs := [⟨UsLaw.Cfr.T25.«s166.104», "b", some 1⟩], quote := "Provide notice of tribal laws to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.103», "b/3", some 4⟩, rules := [{ kind := .duty, who := "BIA", what := "require appropriate federal officials appear in tribal forums", exc := ["inconsistent with regulations", "waives sovereign immunity", "results in tribal review"], when := "requested by the tribe", refs := [⟨UsLaw.Cfr.T25.«s166.103», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T25.«s166.103», "b/3/ii", some 6⟩, ⟨UsLaw.Cfr.T25.«s166.103», "b/3/iii", some 7⟩], quote := "Require appropriate federal officials to appear" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.103», "b/3/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.103», "b/3/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.103», "b/3/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.103», "c", some 8⟩, rules := [{ kind := .power, who := "BIA", what := "waive regulations under part 1 of this title", cond := ["inconsistent with tribal law", "regulations not modifiable under 166.2"], exc := ["violates statute or judicial decision", "conflicts with trust responsibility"], refs := [⟨UsLaw.Cfr.T25.«s166.2», "", none⟩], quote := "we may waive the regulations under" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s166_104 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.104», "a", some 0⟩, rules := [{ kind := .duty, who := "tribes", what := "notify BIA of content and effective dates of laws", quote := "Tribes must notify us of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.104», "b", some 1⟩, rules := [{ kind := .duty, who := "BIA", what := "notify affected Indian landowners and entities of tribal law", refs := [⟨UsLaw.Cfr.T25.«s166.104», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s166.104», "b/2", some 3⟩], quote := "We will then notify affected Indian" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.104», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "BIA", what := "provide individual written notice", quote := "Provide individual written notice; or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.104», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "BIA", what := "post public notice", quote := "Post public notice. This notice will" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s166_2 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.2», "", none⟩, rules := [{ kind := .power, who := "BIA", what := "waive application of regulations", cond := ["regulations conflict with plan or tribal law"], exc := ["waiver violates statute, decision, or trust responsibility"], refs := [⟨UsLaw.Cfr.T25.«s166.311», "", none⟩], quote := "BIA may waive the application of" }] }],
+    worded := [none] }
+
+noncomputable def c_s166_200 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.200», "a", some 0⟩, rules := [{ kind := .duty, who := "any person or legal entity", what := "obtain permit before taking possession of Indian land", exc := ["otherwise provided for in this part"], quote := "must obtain a permit under these" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.200», "b", some 1⟩, rules := [{ kind := .permission, who := "Indian landowner owning 100%", what := "take possession of Indian land without permit or authorization", quote := "may take possession of that Indian" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.200», "c", some 2⟩, rules := [{ kind := .duty, who := "Indian landowner not owning 100%", what := "obtain permit granted by majority interest before using land", quote := "a permit must be granted by" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s166_201 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.201», "", none⟩, rules := [{ kind := .exemption, who := "parents or guardians", what := "permit requirement for minor Indian children's land", cond := ["minor children own 100%", "minor children directly benefit"], refs := [⟨UsLaw.Cfr.T25.«s166.201», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s166.201», "b", some 1⟩], quote := "Parents or guardians need not obtain" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.201», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.201», "b", some 1⟩, rules := [{ kind := .power, who := "BIA", what := "require user provide evidence of direct benefits to minors", quote := "We may require the user to" },
+        { kind := .duty, who := "user", what := "obtain permit from majority interest", when := "one of minor children becomes adult", quote := "the permit will have to be" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s166_202 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.202», "", none⟩, rules := [{ kind := .power, who := "emancipated minor", what := "grant permit", quote := "An emancipated minor may grant a" }] }],
+    worded := [none] }
+
+noncomputable def c_s166_203 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.203», "a", some 0⟩, rules := [{ kind := .power, who := "tribes", what := "grant permits of tribal land and tribally-owned undivided interests", quote := "Tribes grant permits of tribal land," },
+        { kind := .duty, who := "tribes", what := "obtain BIA approval for permit", exc := ["authorized by section 477 charter", "approval not required by federal law"], refs := [⟨UsLaw.Usc.T25.«s477», "", none⟩], quote := "A permit granted by the tribe" },
+        { kind := .duty, who := "assignee and tribe", what := "both grant permit subject to BIA approval", cond := ["beneficial interest assigned to another party"], quote := "assignee and the tribe must both" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.203», "b", some 1⟩, rules := [{ kind := .power, who := "individual Indian landowners", what := "grant permit of their land subject to BIA approval", quote := "Individual Indian landowners may grant a" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.203», "c", some 2⟩, rules := [{ kind := .power, who := "majority interest owners", what := "grant permit without prior notice to minority owners", cond := ["minority interest owners receive fair annual rental"], quote := "grant a permit, subject to our" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s166_204 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.204», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.204», "a", some 0⟩, rules := [{ kind := .power, who := "adult with custody", what := "represent minor children in granting permit", quote := "An adult with custody acting on" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.204», "b", some 1⟩, rules := [{ kind := .power, who := "court-appointed fiduciary", what := "represent individual Indian landowner in granting permit", quote := "A guardian, conservator, or other" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.204», "c", some 2⟩, rules := [{ kind := .power, who := "adult or legal entity", what := "represent landowner pursuant to qualifying written power of attorney", refs := [⟨UsLaw.Cfr.T25.«s166.204», "c/1", some 3⟩, ⟨UsLaw.Cfr.T25.«s166.204», "c/2", some 4⟩, ⟨UsLaw.Cfr.T25.«s166.204», "c/3", some 5⟩], quote := "An adult or legal entity who" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.204», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.204», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.204», "c/3", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s166_205 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.205», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.205», "a/1", some 1⟩, rules := [{ kind := .power, who := "BIA", what := "grant permit for individual adjudicated non compos mentis", quote := "individual who is adjudicated to be" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.205», "a/2", some 2⟩, rules := [{ kind := .power, who := "BIA", what := "grant permit on behalf of orphaned minor", quote := "An orphaned minor;" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.205», "a/3", some 3⟩, rules := [{ kind := .power, who := "BIA", what := "grant permit on behalf of authorizing Indian landowner", quote := "Indian landowner who has granted us" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.205», "a/4", some 4⟩, rules := [{ kind := .power, who := "BIA", what := "grant permit for undetermined heirs of deceased landowner", quote := "The undetermined heirs and devisees of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.205», "a/5", some 5⟩, rules := [{ kind := .power, who := "BIA", what := "grant permit on behalf of unlocatable Indian landowner", quote := "Indian landowner whose whereabouts are unknown" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.205», "a/6", some 6⟩, rules := [{ kind := .power, who := "BIA", what := "grant permit on behalf of unable-to-agree Indian landowners", cond := ["notice given", "negotiation period expired", "land unused under 166.200"], refs := [⟨UsLaw.Cfr.T25.«s166.205», "a/6/i", some 7⟩, ⟨UsLaw.Cfr.T25.«s166.205», "a/6/ii", some 8⟩, ⟨UsLaw.Cfr.T25.«s166.100», "c/2", some 10⟩, ⟨UsLaw.Cfr.T25.«s166.200», "", none⟩], quote := "We have provided written notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.205», "a/6/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.205», "a/6/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.205», "a/7", some 9⟩, rules := [{ kind := .power, who := "BIA", what := "grant permit for owners of fractionated Indian land", cond := ["necessary to protect interests of landowners"], quote := "The individual Indian owners of fractionated" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s166_206 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.206»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.206», "", none⟩, rules := [{ kind := .power, who := "BIA", what := "grant permit on behalf of fractionated tract owners", cond := ["owners receive fair annual rental"], quote := "We may grant a permit on" },
+        { kind := .permission, who := "BIA", what := "offer preference right to qualifying Indian landowner", refs := [⟨UsLaw.Cfr.T25.«s166.206», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s166.206», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s166.206», "c", some 2⟩], quote := "we may offer a preference right" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.206», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.206», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.206», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s166_207 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.207»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "a", some 0⟩, rules := [{ kind := .duty, who := "permit", what := "include authorized user(s)", quote := "Authorized user(s);" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "b", some 1⟩, rules := [{ kind := .duty, who := "permit", what := "include conservation plan requirements", quote := "Conservation plan requirements;" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "c", some 2⟩, rules := [{ kind := .duty, who := "permit", what := "include prohibition against nuisance, illegal activity, waste", quote := "Prohibition against creating a nuisance, any" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "d", some 3⟩, rules := [{ kind := .duty, who := "permit", what := "include numbers and types of livestock allowed", quote := "Numbers and types of livestock allowed;" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "e", some 4⟩, rules := [{ kind := .duty, who := "permit", what := "include season(s) of use", quote := "Season(s) of use;" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "f", some 5⟩, rules := [{ kind := .duty, who := "permit", what := "include grazing rental payment, schedule, interest, penalties", quote := "Grazing rental payment, payment schedule, and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "g", some 6⟩, rules := [{ kind := .duty, who := "permit", what := "include administrative fees", quote := "Administrative fees;" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "h", some 7⟩, rules := [{ kind := .duty, who := "permit", what := "include tribal fees, if applicable", quote := "Tribal fees, if applicable;" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "i", some 8⟩, rules := [{ kind := .duty, who := "permit", what := "include payment method", quote := "Payment method;" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "j", some 9⟩, rules := [{ kind := .duty, who := "permit", what := "include range unit number or name", quote := "Range unit number or name;" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "k", some 10⟩, rules := [{ kind := .duty, who := "permit", what := "include animal identification requirements", quote := "Animal identification requirements;" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "l", some 11⟩, rules := [{ kind := .duty, who := "permit", what := "include description of permitted area", quote := "A description (preferably a legal description)" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "m", some 12⟩, rules := [{ kind := .duty, who := "permit", what := "include term of permit and options", quote := "Term of permit (including beginning and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "n", some 13⟩, rules := [{ kind := .duty, who := "permit", what := "include conditions for making improvements, if any", quote := "Conditions for making improvements, if any;" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "o", some 14⟩, rules := [{ kind := .duty, who := "permit", what := "include BIA right of entry for inspection/enforcement", quote := "A right of entry by the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "p", some 15⟩, rules := [{ kind := .duty, who := "permit", what := "include provision concerning applicability of tribal jurisdiction", quote := "A provision concerning the applicability of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "q", some 16⟩, rules := [{ kind := .duty, who := "permit", what := "include provision stating how trespass proceeds are distributed", quote := "A provision stating how trespass proceeds" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.207», "r", some 17⟩, rules := [{ kind := .duty, who := "permit", what := "include hazardous materials indemnification of US and landowners", quote := "A provision for the permittee to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s166_208 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.208»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.208», "a", some 0⟩, rules := [{ kind := .duty, who := "permit", what := "duration must be reasonable given purpose and investment", quote := "The duration must be reasonable given" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.208», "b", some 1⟩, rules := [{ kind := .duty, who := "BIA", what := "grant or approve permits for maximum two years", amt := "2 years", scope := "undetermined heirs of 100% decedent", quote := "grant or approve permits for a" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.208», "c", some 2⟩, rules := [{ kind := .effect, who := "permit", what := "term will not usually exceed ten years", amt := "10 years", quote := "will not usually exceed ten years." },
+        { kind := .power, who := "BIA", what := "authorize term between 10 and 25 years", cond := ["in landowners' best interest", "substantial investment required"], amt := "25 years", quote := "term longer than ten years, but" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.208», "d", some 3⟩, rules := [{ kind := .power, who := "tribe", what := "determine duration of tribal and government land permits", refs := [⟨UsLaw.Cfr.T25.«s166.208», "c", some 2⟩], quote := "determine the duration of permits composed" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.208», "e", some 4⟩, rules := [{ kind := .duty, who := "permit", what := "specify beginning and ending dates and options", quote := "specify the beginning and ending dates" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.208», "f", some 5⟩, rules := [{ kind := .duty, who := "BIA", what := "limit permits for Indian land protection to 2 years", amt := "2 years", quote := "will be for no more than" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s166_209 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.209»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.209», "", none⟩, rules := [{ kind := .duty, who := "permit", what := "must be recorded in Land Titles and Records Office", quote := "A permit must be recorded in" },
+        { kind := .duty, who := "BIA", what := "record permit immediately following approval", quote := "We will record the permit immediately" }] }],
+    worded := [none] }
+
+noncomputable def c_s166_210 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.210», "", none⟩, rules := [{ kind := .effect, who := "BIA permit approval decision", what := "effective immediately notwithstanding any appeal", quote := "will be effective immediately, notwithstanding any" },
+        { kind := .duty, who := "BIA", what := "provide copies of approved permit to permittee and landowners", quote := "Copies of the approved permit will" }] }],
+    worded := [none] }
+
+noncomputable def c_s166_211 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.211»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.211», "", none⟩, rules := [{ kind := .effect, who := "permit", what := "effective on approval date unless otherwise provided", quote := "permit will be effective on the" },
+        { kind := .prohibition, who := "BIA", what := "grant or approve permit more than one year prior", amt := "1 year", quote := "may not be granted or approved" }] }],
+    worded := [none] }
+
+noncomputable def c_s166_212 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.212»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.212», "", none⟩, rules := [{ kind := .right, who := "permittee", what := "take possession of land on term beginning date", exc := ["BIA has not approved permit"], quote := "may take possession of permitted Indian" }] }],
+    worded := [none] }
+
+noncomputable def c_s166_213 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.213»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.213», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.213», "a", some 0⟩, rules := [{ kind := .duty, who := "permittee", what := "conduct operations in accordance with sustained yield and plans", quote := "Conduct grazing operations in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.213», "b", some 1⟩, rules := [{ kind := .duty, who := "permittee", what := "comply with all applicable legal requirements and pay penalties", quote := "Comply with all applicable laws, ordinances," }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.213», "c", some 2⟩, rules := [{ kind := .duty, who := "permittee", what := "fulfill financial obligations owed to landowners and United States", quote := "Fulfill all financial obligations of your" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.213», "d", some 3⟩, rules := [{ kind := .duty, who := "permittee", what := "conduct only authorized activities", quote := "Conduct only those activities authorized by" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s166_214 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.214»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.214», "", none⟩, rules := [{ kind := .duty, who := "BIA", what := "notify permittee if fee patent issued or restrictions removed", quote := "We will notify the permittee if" },
+        { kind := .effect, who := "BIA", what := "obligation under section 166.228 ceases upon permittee notification", refs := [⟨UsLaw.Cfr.T25.«s166.228», "", none⟩], quote := "our obligation under § 166.228 of" }] }],
+    worded := [none] }
+
+noncomputable def c_s166_215 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.215»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.215», "", none⟩, rules := [{ kind := .permission, who := "applicant", what := "contact local BIA or tribal office regarding available land", quote := "You may contact a local BIA" }] }],
+    worded := [none] }
+
+noncomputable def c_s166_216 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.216»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.216», "", none⟩, rules := [{ kind := .power, who := "Indian landowner", what := "primarily responsible for granting permits with BIA approval", exc := ["otherwise provided by law"], quote := "Indian landowner is primarily responsible for" },
+        { kind := .permission, who := "applicant", what := "contact local BIA or tribal office for assistance", quote := "You may contact the local BIA" }] }],
+    worded := [none] }
+
+noncomputable def c_s166_217 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.217»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.217», "a", some 0⟩, rules := [{ kind := .permission, who := "tribe", what := "grant permit on tribal land through allocation, negotiation, or advertisement", refs := [⟨UsLaw.Cfr.T25.«s166.203», "", none⟩], quote := "A tribe may grant a permit" },
+        { kind := .duty, who := "BIA", what := "approve all permits of tribal land for validity", exc := ["otherwise provided by law"], quote := "We must approve all permits of tribal" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.217», "b", some 1⟩, rules := [{ kind := .permission, who := "individual Indian landowners", what := "grant permit through negotiation or advertisement", refs := [⟨UsLaw.Cfr.T25.«s166.203», "", none⟩], quote := "Individual Indian landowners may grant a permit" },
+        { kind := .duty, who := "BIA", what := "approve all permits of Individual Indian land", quote := "We must approve all permits of Individual" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.217», "c", some 2⟩, rules := [{ kind := .duty, who := "BIA", what := "grant permits through negotiation or advertisement", refs := [⟨UsLaw.Cfr.T25.«s166.205», "", none⟩], quote := "We will grant permits through negotiation" },
+        { kind := .duty, who := "BIA", what := "consult with tribes prior to granting permits", when := "range units include tribal land", quote := "We will consult with tribes prior" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s166_218 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.218»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.218», "a", some 0⟩, rules := [{ kind := .permission, who := "tribe", what := "allocate grazing privileges on qualifying range units", quote := "A tribe may allocate grazing privileges" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.218», "b", some 1⟩, rules := [{ kind := .permission, who := "tribe", what := "allocate grazing privileges without competitive bidding to specified entities", quote := "A tribe may allocate grazing privileges to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.218», "c", some 2⟩, rules := [{ kind := .duty, who := "BIA", what := "implement tribe allocation procedure by authorizing grazing privileges", refs := [⟨UsLaw.Cfr.T25.«s166.400», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s166.400», "c", some 4⟩], quote := "We will implement the tribe's allocation" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.218», "d", some 3⟩, rules := [{ kind := .permission, who := "tribe", what := "prescribe eligibility requirements for allocations", when := "60 days before new permit or expiration", quote := "A tribe may prescribe the eligibility" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.218», "e", some 4⟩, rules := [{ kind := .duty, who := "BIA", what := "notify tribe of 60-day eligibility prescription period", when := "120 days before existing permits expire", quote := "120 days before the expiration of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.218», "f", some 5⟩, rules := [{ kind := .duty, who := "BIA", what := "prescribe eligibility requirements", cond := ["satisfactory action not taken by tribe"], when := "after expiration of 60-day period", quote := "We will prescribe the eligibility requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.218», "g", some 6⟩, rules := [{ kind := .effect, who := "grazing rental rates", what := "equal or exceed rates paid by preceding permittees", scope := "grazing privileges allocated from existing permit", quote := "must equal or exceed the rates" },
+        { kind := .duty, who := "tribal members", what := "pay grazing rental rates established by tribe", scope := "tribal lands", quote := "Tribal members will pay grazing rental" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s166_219 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.219»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.219», "a", some 0⟩, rules := [{ kind := .permission, who := "Indian landowners", what := "negotiate and grant permits with chosen permittee", quote := "Permits may be negotiated and granted" },
+        { kind := .power, who := "BIA", what := "negotiate and grant permits on behalf of Indian landowners", refs := [⟨UsLaw.Cfr.T25.«s166.205», "", none⟩], quote := "The BIA may negotiate and grant" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.219», "b", some 1⟩, rules := [{ kind := .permission, who := "applicant", what := "submit executed permit and supporting documents to BIA", when := "negotiations concluded and conditions satisfied", quote := "you may submit an executed permit" },
+        { kind := .duty, who := "BIA", what := "decide whether to approve permit", when := "within 30 days of receiving documents", quote := "we will decide whether to approve" },
+        { kind := .duty, who := "BIA", what := "notify parties immediately and advise of appeal right", cond := ["decision made to approve or disapprove"], quote := "we will notify the parties immediately" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.219», "c", some 2⟩, rules := [{ kind := .permission, who := "Indian landowners", what := "include land in exchange for share of revenues or profits", quote := "Indian landowners may choose to include" },
+        { kind := .permission, who := "Indian landowners", what := "grant permit to partially owned legal entity", quote := "the permit may be granted to" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.219», "d", some 3⟩, rules := [{ kind := .effect, who := "Indian landowner", what := "receipt of permit payments alone does not create partnership or venture", quote := "will not, of itself, make the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.219», "e", some 4⟩, rules := [{ kind := .duty, who := "BIA", what := "assist prospective permittees in contacting Indian landowners", quote := "We will assist prospective permittees in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s166_220 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.220», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.220», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.220», "a/1", some 1⟩, rules := [{ kind := .duty, who := "BIA or Indian landowner", what := "receive request to permit", quote := "Receive a request to permit from" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.220», "a/2", some 2⟩, rules := [{ kind := .duty, who := "BIA or Indian landowner", what := "prepare permit documents", quote := "Prepare the permit documents; and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.220», "a/3", some 3⟩, rules := [{ kind := .duty, who := "BIA or Indian landowner", what := "grant permit", quote := "Grant the permit." }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.220», "b", some 4⟩, rules := [{ kind := .duty, who := "potential permittee", what := "complete requirements for securing permit", quote := "A potential permittee will complete the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.220», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.220», "c/1", some 6⟩, rules := [{ kind := .duty, who := "BIA", what := "review permit for proper documentation and compliance", quote := "Review the permit for proper documentation" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.220», "c/2", some 7⟩, rules := [{ kind := .duty, who := "BIA", what := "approve permit after review", quote := "Approve the permit after our review;" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.220», "c/3", some 8⟩, rules := [{ kind := .duty, who := "BIA", what := "send approved permit to permittee and on request to landowner", quote := "Send the approved permit to the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.220», "c/4", some 9⟩, rules := [{ kind := .duty, who := "BIA", what := "record and maintain approved permit", quote := "Record and maintain the approved permit." }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s166_221 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.221»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.221», "a", some 0⟩, rules := [{ kind := .permission, who := "Indian landowners", what := "advertise Indian land to identify potential permittees", quote := "Indian landowners may advertise their Indian" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.221», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.221», "b/1", some 2⟩, rules := [{ kind := .duty, who := "BIA", what := "prepare and distribute advertisement of lands available for permit", when := "BIA grants and approves on behalf", quote := "Prepare and distribute an advertisement of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.221», "b/2", some 3⟩, rules := [{ kind := .duty, who := "BIA", what := "solicit sealed bids and conduct public permit sale", when := "BIA grants and approves on behalf", quote := "Solicit sealed bids and conduct the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.221», "b/3", some 4⟩, rules := [{ kind := .duty, who := "BIA", what := "determine and accept highest or best responsible bidder", when := "BIA grants and approves on behalf", quote := "Determine and accept the highest or" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.221», "b/4", some 5⟩, rules := [{ kind := .duty, who := "BIA", what := "prepare permits for successful bidders", when := "BIA grants and approves on behalf", quote := "Prepare permits for successful bidders." }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.221», "c", some 6⟩, rules := [{ kind := .duty, who := "successful bidder", what := "complete and submit permit and satisfy applicable requirements", when := "after completion of paragraph (b) steps", refs := [⟨UsLaw.Cfr.T25.«s166.221», "b", some 1⟩], quote := "the successful bidder must complete and" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.221», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.221», "d/1", some 8⟩, rules := [{ kind := .duty, who := "BIA", what := "grant and approve permit on behalf of landowners", cond := ["authorized by law"], when := "within 30 days after review", quote := "Grant and approve the permit on" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.221», "d/2", some 9⟩, rules := [{ kind := .duty, who := "BIA", what := "distribute approved permit to permittee and on request landowner", when := "within 30 days after review", quote := "Distribute the approved permit to the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s166.221», "d/3", some 10⟩, rules := [{ kind := .duty, who := "BIA", what := "record and maintain approved permit", when := "within 30 days after review", quote := "Record and maintain the approved permit." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s166_222 : Coverage :=
+  { sec := UsLaw.Cfr.T25.«s166.222»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T25.«s166.222», "", none⟩, rules := [{ kind := .effect, who := "standard permit forms", what := "available at BIA agency offices", quote := "Standard permit forms, including bid forms" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s162_565, c_s162_566, c_s162_567, c_s162_568, c_s162_569, c_s162_570, c_s162_571, c_s162_572, c_s162_573, c_s162_574, c_s162_575, c_s162_576, c_s162_577, c_s162_578, c_s162_579, c_s162_580, c_s162_581, c_s162_582, c_s162_583, c_s162_584, c_s162_585, c_s162_586, c_s162_587, c_s162_588, c_s162_589, c_s162_590, c_s162_591, c_s162_592, c_s162_593, c_s162_594, c_s162_595, c_s162_596, c_s162_597, c_s162_598, c_s162_599, c_s162_600, c_s162_601, c_s162_602, c_s162_603, c_s162_701, c_s162_702, c_s162_703, c_s163_1, c_s163_10, c_s163_11, c_s163_12, c_s163_13, c_s163_14, c_s163_15, c_s163_16, c_s163_17, c_s163_18, c_s163_19, c_s163_2, c_s163_20, c_s163_21, c_s163_22, c_s163_23, c_s163_24, c_s163_25, c_s163_26, c_s163_27, c_s163_28, c_s163_29, c_s163_3, c_s163_30, c_s163_31, c_s163_32, c_s163_33, c_s163_34, c_s163_35, c_s163_36, c_s163_37, c_s163_4, c_s163_40, c_s163_41, c_s163_42, c_s163_60, c_s163_61, c_s163_62, c_s163_63, c_s163_70, c_s163_71, c_s163_72, c_s163_80, c_s163_81, c_s163_82, c_s163_83, c_s166_1, c_s166_100, c_s166_1000, c_s166_1001, c_s166_101, c_s166_102, c_s166_103, c_s166_104, c_s166_2, c_s166_200, c_s166_201, c_s166_202, c_s166_203, c_s166_204, c_s166_205, c_s166_206, c_s166_207, c_s166_208, c_s166_209, c_s166_210, c_s166_211, c_s166_212, c_s166_213, c_s166_214, c_s166_215, c_s166_216, c_s166_217, c_s166_218, c_s166_219, c_s166_220, c_s166_221, c_s166_222]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s122_8, c_s122_9, c_s124_1, c_s124_2, c_s134_1, c_s134_2, c_s134_3, c_s134_4, c_s134_4a, c_s134_5, c_s134_6, c_s134_7, c_s135_1, c_s135_2, c_s135_20, c_s135_21, c_s135_22, c_s135_23, c_s135_3, c_s135_4, c_s135_5, c_s135_6, c_s136_1, c_s136_2, c_s136_3, c_s137_1, c_s137_2, c_s137_3, c_s137_4, c_s137_5, c_s137_6, c_s137_7, c_s137_8, c_s138_1, c_s138_2, c_s138_3, c_s138_4, c_s138_5, c_s139_1, c_s139_2, c_s139_3, c_s139_4, c_s139_5, c_s140_1, c_s140_11, c_s140_12, c_s140_13, c_s140_14, c_s140_15, c_s140_16, c_s140_17, c_s140_18, c_s140_19, c_s140_2, c_s140_21, c_s140_22, c_s140_23, c_s140_24, c_s140_25, c_s140_26, c_s140_3, c_s140_5, c_s140_9, c_s141_1, c_s141_10, c_s141_11, c_s141_12, c_s141_13, c_s141_14, c_s141_15, c_s141_16, c_s141_17, c_s141_18, c_s141_19, c_s141_2, c_s141_20, c_s141_21, c_s141_22, c_s141_23, c_s141_24, c_s141_25, c_s141_26, c_s141_27, c_s141_28, c_s141_29, c_s141_3, c_s141_30, c_s141_31, c_s141_32, c_s141_33, c_s141_34, c_s141_35, c_s141_36, c_s141_37, c_s141_38, c_s141_39, c_s141_4, c_s141_40, c_s141_41, c_s141_42, c_s141_43, c_s141_44, c_s141_45, c_s141_46, c_s141_47, c_s141_48, c_s141_49, c_s141_5, c_s141_50, c_s141_51].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s141_52, c_s141_53, c_s141_54, c_s141_55, c_s141_56, c_s141_57, c_s141_58, c_s141_59, c_s141_6, c_s141_7].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s162_565, c_s162_566, c_s162_567, c_s162_568, c_s162_569, c_s162_570, c_s162_571, c_s162_572, c_s162_573, c_s162_574, c_s162_575, c_s162_576, c_s162_577, c_s162_578, c_s162_579, c_s162_580, c_s162_581, c_s162_582, c_s162_583, c_s162_584, c_s162_585, c_s162_586, c_s162_587, c_s162_588, c_s162_589, c_s162_590, c_s162_591, c_s162_592, c_s162_593, c_s162_594, c_s162_595, c_s162_596, c_s162_597, c_s162_598, c_s162_599, c_s162_600, c_s162_601, c_s162_602, c_s162_603, c_s162_701, c_s162_702, c_s162_703, c_s163_1, c_s163_10, c_s163_11, c_s163_12, c_s163_13, c_s163_14, c_s163_15, c_s163_16].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s163_17, c_s163_18, c_s163_19, c_s163_2, c_s163_20, c_s163_21, c_s163_22, c_s163_23, c_s163_24, c_s163_25, c_s163_26, c_s163_27, c_s163_28, c_s163_29, c_s163_3, c_s163_30, c_s163_31, c_s163_32, c_s163_33, c_s163_34, c_s163_35, c_s163_36, c_s163_37, c_s163_4, c_s163_40, c_s163_41, c_s163_42, c_s163_60, c_s163_61, c_s163_62, c_s163_63, c_s163_70, c_s163_71, c_s163_72, c_s163_80, c_s163_81, c_s163_82, c_s163_83, c_s166_1, c_s166_100].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s166_1000, c_s166_1001, c_s166_101, c_s166_102, c_s166_103, c_s166_104, c_s166_2, c_s166_200, c_s166_201, c_s166_202, c_s166_203, c_s166_204, c_s166_205, c_s166_206, c_s166_207, c_s166_208, c_s166_209, c_s166_210, c_s166_211, c_s166_212, c_s166_213, c_s166_214, c_s166_215, c_s166_216, c_s166_217, c_s166_218, c_s166_219, c_s166_220, c_s166_221, c_s166_222].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T25.N27

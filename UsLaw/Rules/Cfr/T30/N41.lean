@@ -1,1456 +1,886 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T30.S1
-import UsLaw.Cfr.T30.S5
-import UsLaw.Cfr.T30.S6
 import UsLaw.Cfr.T30.S7
-import UsLaw.Usc.T30.S1
 
 namespace UsLaw.Rules.Cfr.T30.N41
 open UsLaw
 
-noncomputable def c_s75_902_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.902-2»,
+noncomputable def c_s56_12023 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12023»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.902-2», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "approve ground check systems without pilot check wires", cond := ["system includes fail-safe design opening breaker on continuity break"], quote := "will be approved only if it is" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12023», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "guard uninsulated electrical connections and resistor grids", exc := ["protection is provided by location"], quote := "resistor grids that are difficult or impractical" }] }],
     worded := [none] }
 
-noncomputable def c_s75_902_4 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.902-4»,
+noncomputable def c_s56_12025 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12025»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.902-4», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "use separate connections when practicable", cond := ["practicable"], scope := "grounding equipment frames from resistance grounded systems", quote := "separate connections shall be used when practicable" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12025», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "ground metal enclosing electrical circuits or provide equivalent protection", exc := ["battery-operated equipment"], quote := "All metal enclosing or encasing electrical circuits" }] }],
     worded := [none] }
 
-noncomputable def c_s75_903 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.903»,
+noncomputable def c_s56_12026 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12026»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.903», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "install disconnecting devices in conjunction with circuit breaker", quote := "Disconnecting devices shall be installed in conjunction" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12026», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "ground metal fencing and buildings enclosing transformers and switchgear", quote := "Metal fencing and metal buildings enclosing transformers" }] }],
     worded := [none] }
 
-noncomputable def c_s75_904 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.904»,
+noncomputable def c_s56_12027 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12027»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.904», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "mark circuit breakers for identification", quote := "Circuit breakers shall be marked for identification" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12027», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide frame grounding for mobile equipment with trailing cables", quote := "Frame grounding or equivalent protection shall be" }] }],
     worded := [none] }
 
-noncomputable def c_s75_905 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.905»,
+noncomputable def c_s56_12028 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12028»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.905», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "connect single-phase loads phase-to-phase", quote := "Single-phase loads shall be connected phase-to-phase" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12028», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "test grounding continuity and resistance after work and annually", when := "after installation, repair, modification, annually", quote := "Continuity and resistance of grounding systems shall" },
+        { kind := .duty, who := "mine operator", what := "make grounding resistance test records available upon MSHA request", quote := "A record of the resistance measured during" }] }],
     worded := [none] }
 
-noncomputable def c_s75_906 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.906»,
+noncomputable def c_s56_12030 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12030»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.906», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide trailing cables with ground conductors and insulated check conductor", scope := "trailing cables for mobile equipment", refs := [⟨UsLaw.Cfr.T30.«s75.906», "", none⟩], quote := "Trailing cables for mobile equipment shall contain" },
-        { kind := .power, who := "Secretary", what := "permit extension of time up to 12 months", cond := ["equipment is not available"], amt := "12 months", quote := "extension of time, not in excess of" },
-        { kind := .duty, who := "operator", what := "provide continuity of all components in cable splices", scope := "trailing cable splices", quote := "Splices made in the cables shall provide" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12030», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "correct potentially dangerous condition before energizing equipment or wiring", when := "before equipment or wiring is energized", quote := "it shall be corrected before equipment or" }] }],
     worded := [none] }
 
-noncomputable def c_s75_907 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.907»,
+noncomputable def c_s56_12032 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12032»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.907», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "include grounding conductors, ground check conductor, and metallic shields", exc := ["equipment uses cable reels and insulation is rated 2,000+ volts"], scope := "trailing cables for medium-voltage circuits", quote := "Trailing cables for medium-voltage circuits shall" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12032», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "keep inspection and cover plates in place", exc := ["during testing or repairs"], quote := "junction boxes shall be kept in place" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1432 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1432»,
+noncomputable def c_s56_12033 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12033»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1432», "", none⟩, rules := [{ kind := .duty, who := "examiner", what := "measure newly installed rope diameter and retain dated record", when := "after initial stretch but before visible wear", quote := "rope diameter of newly installed wire" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12033», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not operate hand-held electric tools at high potential voltages", quote := "Hand-held electric tools shall not be" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1433 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1433»,
+noncomputable def c_s56_12034 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12034»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1433», "a", some 0⟩, rules := [{ kind := .duty, who := "examiner", what := "visually examine wire rope every 14 days or daily", when := "every 14 calendar days; daily if reduced strength", quote := "At least once every fourteen calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1433», "b", some 1⟩, rules := [{ kind := .duty, who := "examiner", what := "examine wire rope before hoisting person if unexamined recently", refs := [⟨UsLaw.Cfr.T30.«s75.1433», "a", some 0⟩], quote := "wire rope shall be examined in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1433», "c", some 2⟩, rules := [{ kind := .duty, who := "examiner", what := "conduct nondestructive tests or measure diameter every 6 months", when := "at least once every six months", quote := "nondestructive tests shall be conducted of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1433», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1433», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1433», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1433», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1433», "d", some 7⟩, rules := [{ kind := .duty, who := "examiner", what := "certify examination and record conditions to be kept one year", refs := [⟨UsLaw.Cfr.T30.«s75.1433», "a", some 0⟩], quote := "certify, by signature and date, that" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1433», "e", some 8⟩, rules := [{ kind := .duty, who := "examiner", what := "record test results and date and retain until retirement", refs := [⟨UsLaw.Cfr.T30.«s75.1433», "c", some 2⟩], quote := "record the measurements or test results" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s75_1434 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1434»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1434», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1434», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1434», "a/1", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove wire rope from service for excessive broken wires", exc := ["removed by cutoff"], quote := "Five percent of the total number" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1434», "a/2", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove wire rope from service for excessive strand broken wires", exc := ["removed by cutoff"], quote := "Fifteen percent of the total number" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1434», "b", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove regular lay rope from service for valley break", exc := ["removed by cutoff"], quote := "more than one broken wire in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1434», "c", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove wire rope for outer wire diameter loss exceeding one-third", exc := ["removed by cutoff"], quote := "loss of more than one-third of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1434», "d", some 5⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove wire rope from service for corrosion deterioration", exc := ["removed by cutoff"], quote := "Rope deterioration from corrosion;" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1434», "e", some 6⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove wire rope from service for structural distortion", exc := ["removed by cutoff"], quote := "Distortion of the rope structure;" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1434», "f", some 7⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove wire rope from service for heat damage", exc := ["removed by cutoff"], quote := "Heat damage from any source;" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1434», "g", some 8⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove wire rope for wear diameter reduction exceeding six percent", exc := ["removed by cutoff"], quote := "exceeds six percent of the baseline" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1434», "h", some 9⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove wire rope for strength loss exceeding ten percent", exc := ["removed by cutoff"], quote := "Loss of more than ten percent" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s75_1435 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1435»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1435», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "attach load end developing at least 80 percent strength", amt := "at least 80 percent", quote := "develops at least 80 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1435», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "use zinc for socketing wire ropes unless alternative design", quote := "zinc (spelter) shall be used for" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1435», "c", some 2⟩, rules := [{ kind := .prohibition, who := "mine operator", what := "not use splice methods for load end attachments", quote := "Load end attachment methods using splices" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s75_1436 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1436»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1436», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "attach wire rope to drum end by approved methods", quote := "wire rope shall be attached—" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1436», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1436», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1436», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1436», "b", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain at least three full rope turns on drum", quote := "minimum of three full turns of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s75_1437 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1437»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1437», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove rope by cutoff and reterminate upon specified conditions", quote := "Damaged or deteriorated wire rope shall" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1437», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1437», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1437», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1437», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s75_1438 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1438»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1438», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "replace wire rope attachments when cracked, deformed, or worn", quote := "Wire rope attachments shall be replaced" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12034», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "guard extension lights and lights presenting shock or burn hazard", quote := "other lights that by their location present" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1501 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1501»,
+noncomputable def c_s56_12035 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12035»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "designate responsible person in attendance each underground shift", quote := "responsible person designated by the mine" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "a/1", some 1⟩, rules := [{ kind := .duty, who := "responsible person", what := "maintain current knowledge of mine conditions and plans", quote := "responsible person shall have current knowledge" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "a/2", some 2⟩, rules := [{ kind := .duty, who := "responsible person", what := "undergo annual training in mine emergency response instruction", when := "annually", quote := "responsible person shall be trained annually" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "a/2/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "a/2/v", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "a/2/vi", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "a/2/vii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "a/2/viii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "a/2/ix", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "a/2/x", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "a/2/xi", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "a/3", some 14⟩, rules := [{ kind := .duty, who := "mine operator", what := "certify training completion and keep certification at mine 1 year", quote := "operator shall certify by signature and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "b", some 15⟩, rules := [{ kind := .duty, who := "responsible person", what := "initiate immediate evacuation during mine emergency presenting imminent danger", exc := ["trained, equipped persons essential to respond"], quote := "responsible person shall initiate and conduct" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "c", some 16⟩, rules := [{ kind := .duty, who := "mine operator", what := "instruct miners of responsible person's identity before workshift", quote := "mine operator shall instruct all miners" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1501», "d", some 17⟩, rules := [{ kind := .right, who := "other person", what := "warn of an imminent danger warranting evacuation", quote := "Nothing in this section shall be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12035», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "use weatherproof lamp sockets where exposed to weather or wetness", quote := "Lamp sockets shall be of a weatherproof" }] }],
+    worded := [none] }
 
-noncomputable def c_s75_1502 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1502»,
+noncomputable def c_s56_12036 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12036»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "", none⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "adopt and follow emergency evacuation and firefighting program", quote := "Each operator of an underground coal" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "a", some 0⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "submit program to District Manager and train within 30 days", when := "within 30 days of approval", quote := "operator shall submit this program of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "b", some 1⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "instruct miners in program changes before implementing them", quote := "operator shall instruct miners in the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c", some 2⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "include specified training plans in approved emergency program", quote := "approved program shall include a specific" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/1/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/1/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/1/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/4/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/4/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/4/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/4/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/4/v", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/4/vi", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/5", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/6", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/7", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/8", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/9", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/10", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/11", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "c/12", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "d/1", some 25⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "designate qualified instructor for evacuation training and drills", quote := "mine operator shall designate a person" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1502», "d/2", some 26⟩, rules := [{ kind := .duty, who := "instructor", what := "effectively train and evaluate SCSR donning and transfer capability", quote := "Persons conducting SCSR donning and transferring" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26] }
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12036», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not remove or replace fuses by hand in energized circuit", quote := "Fuses shall not be removed or replaced" },
+        { kind := .prohibition, who := "person", what := "not remove replace fuses in energized circuit without shock techniques", exc := ["shock-preventing equipment and techniques are used"], quote := "they shall not otherwise be removed or" }] }],
+    worded := [none] }
 
-noncomputable def c_s75_1503 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1503»,
+noncomputable def c_s56_12037 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12037»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1503», "", none⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "ensure proficiency in fire suppression equipment use", refs := [⟨UsLaw.Cfr.T30.«s75.1502», "", none⟩], quote := "each operator of an underground coal" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1503», "a", some 0⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "ensure two working section miners proficient in suppression equipment", quote := "At least two miners in each" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1503», "b", some 1⟩, rules := [{ kind := .duty, who := "operator and miner", what := "be proficient in suppression devices on attended equipment", refs := [⟨UsLaw.Cfr.T30.«s75.1107-1», "c/1", some 9⟩, ⟨UsLaw.Cfr.T30.«s75.1107-1», "c/2", some 10⟩], quote := "shall be proficient in the use" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1503», "c", some 2⟩, rules := [{ kind := .duty, who := "shift foreman and miner", what := "be proficient in underground maintenance fire suppression equipment", quote := "shift foreman and at least one" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12037», "", none⟩, rules := [{ kind := .duty, who := "person", what := "use fuse tongs or hotline tools in high-potential circuits", when := "fuses are removed or replaced", quote := "Fuse tongs or hot line tools shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12038 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12038»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12038», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "attach trailing cables to machines preventing damage and strain", quote := "Trailing cables shall be attached to machines" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_12039 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12039»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12039», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12039», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "store surplus trailing cables in cable boats", refs := [⟨UsLaw.Cfr.T30.«s56.12039», "", none⟩], quote := "Stored in cable boats;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12039», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "store surplus trailing cables on equipment-mounted reels", refs := [⟨UsLaw.Cfr.T30.«s56.12039», "", none⟩], quote := "Stored on reels mounted on the equipment;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12039», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "otherwise protect surplus trailing cables from mechanical damage", refs := [⟨UsLaw.Cfr.T30.«s56.12039», "", none⟩], quote := "Otherwise protected from mechanical damage." }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s75_1504 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1504»,
+noncomputable def c_s56_12040 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12040»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "", none⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "conduct mine emergency evacuation training and drills", quote := "Each operator of an underground coal mine" },
-        { kind := .duty, who := "operator of underground coal mine", what := "require all miners to participate in training and drills", quote := "require all miners to participate" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "a", some 0⟩, rules := [{ kind := .duty, who := "miner", what := "participate in evacuation training and drill once each quarter", when := "once each quarter", quote := "Each miner shall participate in a mine" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "a/1", some 1⟩, rules := [{ kind := .duty, who := "newly hired miner", what := "participate in next applicable training and drill", cond := ["not participated within previous 3 months"], quote := "shall participate in the next applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "a/2", some 2⟩, rules := [{ kind := .duty, who := "foreman", what := "travel both escapeways in their entirety", when := "prior to assuming duties", quote := "a foreman shall travel both escapeways" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "include instruction and demonstration in self-rescue device use", scope := "quarterly training and drill", quote := "Instruction and demonstration in the use" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "include complete donning of SCSR in quarterly training", scope := "quarterly training and drill", quote := "The complete donning of the SCSR" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/1/iii", some 7⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "include transferring between self-rescue devices in training", scope := "quarterly training and drill", quote := "Transferring between all applicable self-rescue devices" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/2/i", some 9⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "train to recognize SCSR malfunction and starting sequence", scope := "quarterly training and drill", quote := "Recognizing when the SCSR is not" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/2/ii", some 10⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "emphasize not removing mouthpiece until reaching fresh air", scope := "quarterly training and drill", quote := "Not removing the mouthpiece, even to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/2/iii", some 11⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "emphasize proper SCSR use by controlling breathing", scope := "quarterly training and drill", quote := "Proper use of the SCSR by" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/3/i", some 13⟩, rules := [{ kind := .duty, who := "miner", what := "travel primary or alternate escapeway entirely, alternating quarterly", scope := "quarterly drill", quote := "Travels the primary or alternate escapeway" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/3/ii", some 14⟩, rules := [{ kind := .duty, who := "miner", what := "locate and practice lifelines and locate SCSRs and refuges", scope := "quarterly drill", quote := "Physically locates and practices using the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/3/iii", some 15⟩, rules := [{ kind := .duty, who := "miner", what := "traverse undercasts or overcasts and doors", scope := "quarterly drill", quote := "Traverses undercasts or overcasts and doors" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/3/iv", some 16⟩, rules := [{ kind := .duty, who := "miner", what := "switch escapeways, as applicable", scope := "quarterly drill", quote := "Switches escapeways, as applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/3/v", some 17⟩, rules := [{ kind := .duty, who := "miner", what := "negotiate any other unique escapeway conditions", scope := "quarterly drill", quote := "Negotiates any other unique escapeway conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/4/i", some 19⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "inform miners of fire doors, curtains, route changes, smoke", scope := "quarterly training and drill", quote := "Informing miners of the locations of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/4/ii", some 20⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "review locations of escapeways, exits, routes, abandoned areas, refuges", scope := "quarterly training and drill", quote := "Locating escapeways, exits, routes of travel" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/5", some 21⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "include fire suppression operation and firefighting equipment location in training", scope := "quarterly training and drill", quote := "Operation of the fire suppression equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/6", some 22⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "review procedures for deploying refuge alternatives and components", scope := "quarterly training and drill", quote := "Reviewing the procedures for deploying refuge" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/7", some 23⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "review procedures for constructing 15 psi stoppings", cond := ["miners constructing stoppings prior to event"], scope := "quarterly training and drill", quote := "reviewing the procedures for constructing them" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/8", some 24⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "review procedures for use of refuge alternatives and components", scope := "quarterly training and drill", quote := "Reviewing the procedures for use of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "b/9", some 25⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "include task training in transportation of refuge alternatives", scope := "quarterly training and drill", quote := "Task training in proper transportation of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "c", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "c/1", some 27⟩, rules := [{ kind := .duty, who := "miner", what := "don and transfer SCSRs in smoke or equivalent", when := "over the course of each year", quote := "Donning and transferring SCSRs in smoke" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "c/2", some 28⟩, rules := [{ kind := .duty, who := "miner", what := "breathe through realistic SCSR training unit", when := "over the course of each year", quote := "Breathing through a realistic SCSR training" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "c/3", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "c/3/i", some 30⟩, rules := [{ kind := .duty, who := "miner", what := "participate in deployment and operation of refuge component systems", when := "over the course of each year", quote := "Deployment and operation of component systems" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "c/3/ii", some 31⟩, rules := [{ kind := .duty, who := "miner", what := "receive instruction on when to use refuge alternatives", when := "over the course of each year", quote := "Instruction on when to use refuge" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "c/4", some 32⟩, rules := [{ kind := .duty, who := "miner", what := "participate in expectations training within one quarter of employment", when := "within one quarter of being employed", quote := "A miner shall participate in expectations" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "d", some 33⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "certify training or drill by signature and date", when := "at completion of each training or drill", quote := "the operator shall certify by signature" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "d/1", some 34⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "include miner names, content, escapeway, scenario in certification", refs := [⟨UsLaw.Cfr.T30.«s75.1504», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s75.1504», "c", some 26⟩], quote := "This certification shall include the names" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "d/2", some 35⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "keep certifications at the mine for one year", amt := "1 year", quote := "Certifications shall be kept at the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "d/3", some 36⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "make certifications available to Secretary representative and miner representative", when := "upon request", quote := "the certifications shall be made available" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1504», "d/4", some 37⟩, rules := [{ kind := .duty, who := "operator of underground coal mine", what := "provide copy of training certification to participating miner", when := "upon request", quote := "a copy of the certification that" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s75_1505 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1505», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1505», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "post or make escapeway map accessible in each working section", scope := "each working section", quote := "The escapeway map shall be posted" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1505», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "post or make escapeway map accessible during equipment work", scope := "mechanized mining equipment install or removal", quote := "In each area where mechanized mining" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1505», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "post or make escapeway map accessible at refuge alternative", scope := "at the refuge alternative", quote := "At the refuge alternative" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1505», "a/4", some 4⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "post or make escapeway map accessible where miners congregate", scope := "surface location where miners congregate", quote := "At a surface location of the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1505», "b", some 5⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "keep maps current and show changes by end of shift", when := "by end of shift", quote := "All maps shall be kept up-to-date" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1505», "c", some 6⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "notify underground miners immediately of changes on shift", when := "immediately", quote := "Miners underground on a shift when" },
-        { kind := .duty, who := "operator of coal mine", what := "inform other affected miners of changes before entering underground", when := "before entering underground areas", quote := "other affected miners shall be informed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s75_1506 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1506»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "provide prefabricated self-contained refuge units approved under part 7", quote := "Prefabricated self-contained units, including the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "obtain District Manager approval for 15 psi stopping structures", quote := "The structural components of units consisting" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "a/3", some 3⟩, rules := [{ kind := .permission, who := "operator of coal mine", what := "retain pre-March 2, 2009 approved refuge structures until December 31, 2018", when := "until December 31, 2018", quote := "are permitted until December 31, 2018" },
-        { kind := .permission, who := "operator of coal mine", what := "retain pre-March 2, 2009 approved breathable air components until December 31, 2013", when := "until December 31, 2013", quote := "are permitted until December 31, 2013" },
-        { kind := .permission, who := "operator of coal mine", what := "retain pre-March 2, 2009 approved pre-positioned materials until December 31, 2010", when := "until December 31, 2010", quote := "are permitted until December 31, 2010" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "b", some 4⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "provide refuge alternatives with capacity for all underground persons", exc := ["a/3"], quote := "each operator shall provide refuge alternatives" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "b/1", some 5⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "provide required floor space and volume per person in refuges", amt := "15 sq ft; 30 to 60 cu ft", quote := "Refuge alternatives shall provide at least" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "b/2", some 6⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "size working section refuge alternatives for maximum expected persons", scope := "working sections", quote := "Refuge alternatives for working sections shall" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "b/3", some 7⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "size outby refuge alternatives for reasonably expected persons", scope := "outby areas", quote := "Each refuge alternative for outby areas" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "c/1", some 9⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "provide refuge alternatives within 1,000 feet from working face", exc := ["underground anthracite without electrical face equipment"], amt := "1000 ft", quote := "Within 1,000 feet from the" },
-        { kind := .duty, who := "operator of underground anthracite coal mine", what := "provide refuge alternatives if working face exceeds 2,000 feet", cond := ["anthracite without electrical face equipment"], amt := "2000 ft", quote := "refuge alternatives shall be provided if" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "c/2", some 10⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "space refuge alternatives within one-hour travel in outby areas", exc := ["District Manager approves different location in ERP"], amt := "1 hour", scope := "outby areas", quote := "Spaced within one-hour travel distances" },
-        { kind := .power, who := "District Manager", what := "approve different refuge alternative location in ERP", quote := "District Manager may approve a different" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "d", some 11⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "specify roof and rib support for refuges in plan", scope := "roof control plan", quote := "Roof and rib support for refuge" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "e", some 12⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "protect refuge alternative and contents from damage", quote := "The operator shall protect the refuge" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "f", some 13⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "remove refuge alternative from service if damaged", cond := ["examination reveals damage that interferes"], quote := "A refuge alternative shall be removed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "f/1", some 14⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "withdraw persons from serviced area if refuge alternative removed", exc := ["persons referred to in Mine Act section 104(c)"], quote := "the operator shall withdraw all persons" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "f/2", some 15⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "replace or repair out-of-service refuge components per specifications", quote := "Refuge alternative components removed from service" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "g", some 16⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "keep area around refuge alternative clear of obstructions", when := "at all times", quote := "At all times, the site and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "h", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "h/1", some 18⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "post reflective REFUGE sign conspicuously at refuge alternative", quote := "A sign or marker made of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "h/2", some 19⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "post reflective directional signs leading to refuge alternative", quote := "Directional signs made of a reflective" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "i", some 20⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "monitor and maintain atmospheric limits in refuge alternative during use", when := "during use of the refuge alternative", amt := "<1% CH4; <=1% CO2; <=25 ppm CO; 18.5-23% O2", quote := "the atmosphere within the refuge alternative" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "j", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "j/1", some 22⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "provide fire extinguisher meeting portable extinguisher requirements", scope := "refuge alternatives", quote := "Meets the requirements for portable fire" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "j/2", some 23⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "provide fire extinguisher appropriate for gas removal chemicals", scope := "refuge alternatives", quote := "Is appropriate for extinguishing fires involving" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1506», "j/3", some 24⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "provide fire extinguisher using low-toxicity nonhazardous agent", scope := "refuge alternatives", quote := "Uses a low-toxicity extinguishing agent that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s75_1507 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1507»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "include types of refuge alternatives used in mine in ERP", scope := "ERP", quote := "The types of refuge alternatives used" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "include procedures for maintaining approved refuge alternatives in ERP", scope := "ERP", quote := "Procedures or methods for maintaining approved" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "include capacity, expected users, and air duration in ERP", scope := "ERP", quote := "The rated capacity of each refuge" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "a/4", some 4⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "include methods and capability details for providing breathable air in ERP", scope := "ERP", quote := "The methods for providing breathable air" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "a/5", some 5⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "include methods for providing ready backup oxygen controls in ERP", scope := "ERP", quote := "The methods for providing ready backup" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "a/6", some 6⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "include methods for airlock and airlock breathable air in ERP", exc := ["adequate positive pressure is maintained"], scope := "ERP", quote := "The methods for providing an airlock" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "a/7", some 7⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "include methods for providing sanitation facilities in ERP", scope := "ERP", quote := "The methods for providing sanitation facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "a/8", some 8⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "include methods for harmful gas removal in ERP", scope := "ERP", quote := "The methods for harmful gas removal" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "a/9", some 9⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "include methods for monitoring gas concentrations in ERP", scope := "ERP", quote := "The methods for monitoring gas concentrations" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "a/10", some 10⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "include method for providing sufficient lighting in ERP", scope := "ERP", quote := "The method for providing lighting sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "a/11", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "a/11/i", some 12⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "specify refuge locations not within direct line of sight in ERP", exc := ["District Manager approves alternative location in ERP"], scope := "ERP", quote := "Not within direct line of sight" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "a/11/ii", some 13⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "specify refuge locations not within 500 feet of ignition hazards", exc := ["District Manager approves alternative location in ERP"], amt := "500 ft", scope := "ERP", quote := "Where feasible, not placed in areas" },
-        { kind := .power, who := "District Manager", what := "approve alternative refuge location in ERP", cond := ["two-entry systems or yield pillars prohibit line-of-sight location"], scope := "ERP", quote := "District Manager may approve an alternative" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "a/12", some 14⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "include maximum mine air temperature at refuge locations in ERP", scope := "ERP", quote := "The maximum mine air temperature at" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "b", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "b/1", some 16⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "specify MSHA approval for breathable air components of 15 psi stoppings", scope := "ERP", quote := "The breathable air components shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "b/2", some 17⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "specify 15 psi stopping refuge fire and pressure resistance in ERP", amt := "300 deg F; 3 sec; 15 psi; 0.2 sec", scope := "ERP", quote := "The refuge alternative can withstand exposure" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "c", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "c/1", some 19⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "detail pre-surveyed areas with closure errors under 20,000:1 in ERP", cond := ["refuge sustains persons for only 48 hours"], amt := "20000:1", scope := "ERP", quote := "Pre-surveyed areas for refuge alternatives with" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "c/2", some 20⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "detail drilling analysis to promptly drill within 48 hours in ERP", cond := ["refuge sustains persons for only 48 hours"], amt := "48 hours", scope := "ERP", quote := "An analysis to demonstrate that the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "c/3", some 21⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "detail permissions to cross properties, build roads, construct sites in ERP", cond := ["refuge sustains persons for only 48 hours"], scope := "ERP", quote := "Permissions to cross properties, build roads" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "c/4", some 22⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "detail drilling contractor arrangement to complete hole within 48 hours in ERP", cond := ["refuge sustains persons for only 48 hours"], amt := "48 hours", scope := "ERP", quote := "Arrangement with a drilling contractor or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "c/5", some 23⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "detail capability to transport rig and complete hole within 48 hours", cond := ["refuge sustains persons for only 48 hours"], amt := "48 hours", scope := "ERP", quote := "Capability to promptly transport a drill" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "c/6", some 24⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "detail specifications of pipes, airlines, fans, or compressors in ERP", cond := ["refuge sustains persons for only 48 hours"], scope := "ERP", quote := "The specifications of pipes, air lines" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "c/7", some 25⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "detail method assuring breathable air provided within 48 hours in ERP", cond := ["refuge sustains persons for only 48 hours"], amt := "48 hours", scope := "ERP", quote := "A method for assuring that within" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "c/8", some 26⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "detail backup breathable air and power availability method in ERP", cond := ["refuge sustains persons for only 48 hours"], scope := "ERP", quote := "A method for assuring the immediate" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "d", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "d/1", some 28⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "stock refuge with food and water for 96 or 48 hours", amt := "2000 cal; 2.25 qt; 96 hr; 48 hr", scope := "refuge alternatives", refs := [⟨UsLaw.Cfr.T30.«s75.1507», "c", some 18⟩], quote := "A minimum of 2,000 calories" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "d/2", some 29⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "stock refuge alternative with transportation, operation, and maintenance manual", scope := "refuge alternatives", quote := "A manual that contains sufficient detail" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "d/3", some 30⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "stock refuge alternative with repair materials and tools", scope := "refuge alternatives", quote := "Sufficient quantities of materials and tools" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1507», "d/4", some 31⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "stock refuge alternative with first aid supplies", scope := "refuge alternatives", quote := "First aid supplies" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s75_1508 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1508»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1508», "a", some 0⟩, rules := [{ kind := .duty, who := "person examining, maintaining, or repairing refuge alternatives", what := "receive instruction on performing work", quote := "Persons examining, maintaining, or repairing refuge" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1508», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "assure persons assigned to examine, maintain, repair refuges are trained", quote := "The operator shall assure that all" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1508», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "certify training of refuge maintenance persons by signature and date", quote := "The mine operator shall certify, by" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1508», "b", some 3⟩, rules := [{ kind := .duty, who := "person conducting maintenance or repair", what := "make record of corrective action taken at completion of repair", when := "at completion of each repair", quote := "the person conducting the maintenance or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1508», "c", some 4⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "keep training certifications and repair records for one year", amt := "1 year", quote := "Training certifications and repair records shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s75_1600 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1600»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1600», "", none⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "provide approved telephone service or two-way communications facilities", cond := ["coal mine is more than 100 feet from portal"], amt := "100 ft", quote := "Telephone service or equivalent two-way communication" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12040», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "install operating controls preventing danger of contact with energized conductors", quote := "Operating controls shall be installed so that" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1600_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1600-1»,
+noncomputable def c_s56_12041 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12041»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1600-1», "", none⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "locate protected telephone or two-way facility within 500 feet of portals", amt := "500 ft", quote := "A telephone or equivalent two-way communication" },
-        { kind := .duty, who := "operator of coal mine", what := "locate facility where responsible on-duty person can hear and respond", cond := ["men are underground"], quote := "At least one of these communication" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12041», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide switches and starting boxes of safe design and capacity", quote := "Switches and starting boxes shall be of" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1600_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1600-2»,
+noncomputable def c_s56_12042 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12042»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1600-2», "a", some 0⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "locate section communication facility within 500 feet of crosscut", amt := "500 ft; 800 ft", scope := "working section", quote := "Telephones or equivalent two-way communication facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1600-2», "b", some 1⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "provide audible alarm or visual alarm activated by incoming signal", scope := "working section", quote := "The incoming communication signal shall activate" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1600-2», "c", some 2⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "provide means for continued communication if mine electric power fails", exc := ["trolley phones and telephones are both used"], quote := "means shall be provided to permit" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1600-2», "d", some 3⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "ground trolley phones connected to trolley wire per Subpart H", quote := "Trolley phones connected to the trolley" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1600-2», "e", some 4⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "maintain two-way communication facilities in good operating condition at all times", when := "at all times", quote := "Telephones or equivalent two-way communication" },
-        { kind := .duty, who := "operator of coal mine", what := "start repairs immediately and restore system as soon as possible", cond := ["failure results in loss of communication"], when := "immediately", quote := "repairs shall be started immediately, and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s75_1600_3 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1600-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1600-3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1600-3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "provide two-way mine communication facility usable from inside refuge alternative", scope := "refuge alternatives", quote := "A two-way communication facility that is" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1600-3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "provide additional communication system as defined in approved ERP", scope := "refuge alternatives", quote := "An additional communication system and other" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s75_1700 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1700»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1700», "", none⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "take reasonable measures to locate oil and gas wells", quote := "Each operator of a coal mine" },
-        { kind := .duty, who := "operator of coal mine", what := "establish and maintain barriers around located wells", exc := ["Secretary permits lesser barrier or requires greater barrier"], amt := "300 ft", quote := "such operator shall establish and maintain" },
-        { kind := .power, who := "Secretary", what := "permit lesser barrier or require greater barrier around wells", quote := "unless the Secretary or his authorized" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12042», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "bond or weld joints and crossbond trolley rails every 200ft", cond := ["track serves as return trolley circuit"], amt := "200 feet", quote := "Both rails shall be bonded or welded" },
+        { kind := .duty, who := "mine operator", what := "rebond rails within three working shifts after movement replacement break", amt := "3 shifts", quote := "they shall be rebonded within three working" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1702 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1702»,
+noncomputable def c_s56_12045 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12045»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1702», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "smoke or carry smoking materials underground or near surface hazard areas", scope := "underground or designated surface areas", quote := "No person shall smoke, carry smoking" },
-        { kind := .duty, who := "operator of coal mine", what := "institute approved program to prevent carrying smoking materials underground", quote := "The operator shall institute a program" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12045», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "install overhead high-potential powerlines per National Electrical Code", quote := "Overhead high-potential powerlines shall be installed" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1702_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1702-1»,
+noncomputable def c_s56_12047 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12047»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1702-1», "", none⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "submit smoking program to District Manager for approval", when := "on or before May 30, 1970", quote := "Programs required under § 75.1702 shall" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12047», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "comply with NESC part 2 for transmission guy wires", quote := "Guy wires of poles supporting high-voltage transmission" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1703 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1703»,
+noncomputable def c_s56_12048 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12048»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1703», "", none⟩, rules := [{ kind := .duty, who := "person underground", what := "use only permissible electric lamps approved by Secretary", scope := "underground", quote := "Persons underground shall use only permissible" },
-        { kind := .prohibition, who := "any person", what := "use open flame in underground coal mine", exc := ["permitted under 75.1106"], scope := "underground", refs := [⟨UsLaw.Cfr.T30.«s75.1106», "", none⟩], quote := "No open flame shall be permitted" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12048», "", none⟩, rules := [{ kind := .prohibition, who := "mine operator", what := "not install communication wires on power conductor crossarms", quote := "signal wires shall not be installed on" },
+        { kind := .duty, who := "mine operator", what := "install pole-supported communication wires per National Electrical Code", cond := ["carried on poles supporting powerlines"], quote := "When carried on poles supporting powerlines, they" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1703_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1703-1»,
+noncomputable def c_s56_12050 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12050»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1703-1», "", none⟩, rules := [{ kind := .effect, who := "lamps approved under Part 19 or Part 20", what := "deemed approved lamps for purposes of 75.1703", refs := [⟨UsLaw.Cfr.T30.«s75.1703», "", none⟩], quote := "are approved lamps for the purposes" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12050», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "install trolley wires 7 feet above rails and control sway", cond := ["height permits"], amt := "7 feet", quote := "Trolley wires shall be installed at least" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1707_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1707-1»,
+noncomputable def c_s56_12053 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12053»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1707-1», "", none⟩, rules := [{ kind := .definition, who := "new working section", what := "extension of haulage system in entries for mine development", when := "on and after March 30, 1970", quote := "The term “new working section” as" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12053», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "connect lighting circuit ground wires securely to ground-return circuit", cond := ["lighting circuits powered from trolley wires"], quote := "Ground wires for lighting circuits powered from" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1708 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1708»,
+noncomputable def c_s56_12065 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12065»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1708», "", none⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "construct surface structures within 100 feet of opening fireproof", when := "after March 30, 1970", amt := "100 ft", quote := "all structures erected on the surface" },
-        { kind := .duty, who := "operator of coal mine", what := "erect fire doors in mine openings", exc := ["existing surface structures within 100 feet are fireproof"], amt := "100 ft", quote := "fire doors shall be erected at" },
-        { kind := .duty, who := "operator of coal mine", what := "test fire doors at least monthly", when := "at least monthly", quote := "These doors shall be tested at" },
-        { kind := .duty, who := "operator of coal mine", what := "keep record of tests in surface area minimizing fire destruction", quote := "A record of such tests shall" },
-        { kind := .duty, who := "operator of coal mine", what := "make fire door test records available for inspection", quote := "shall be available for inspection by" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12065», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "protect powerlines trolley wires and telephone circuits from shorts lightning", quote := "telephone circuits shall be protected against short" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1708_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1708-1»,
+noncomputable def c_s56_12066 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12066»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1708-1», "", none⟩, rules := [{ kind := .definition, who := "structures of fireproof construction", what := "structures with fireproof exterior surfaces", quote := "Structures of fireproof construction is interpreted" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12066», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "guard or deenergize trolley wires or bare powerlines", cond := ["metallic tools or equipment can contact lines"], quote := "metallic tools or equipment can come in" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1709 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1709»,
+noncomputable def c_s56_12067 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12067»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1709», "", none⟩, rules := [{ kind := .duty, who := "operator of coal mine", what := "take adequate measures to prevent excessive methane and dust accumulations", scope := "surface coal-handling facilities", quote := "Adequate measures shall be taken to" },
-        { kind := .prohibition, who := "operator of coal mine", what := "permit methane accumulations exceeding limits established by Secretary", when := "on and after March 30, 1971", scope := "surface coal-handling facilities", quote := "but in no event shall methane" },
-        { kind := .duty, who := "operator of coal mine", what := "provide means to avoid dust entering mine where coal dumped", cond := ["coal dumped near air-intake openings"], quote := "provisions shall be made to avoid" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12067», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "enclose elevate house or fence transformers meeting clearance distances", amt := "8 feet, 6 feet, 3 feet", quote := "Transformers shall be totally enclosed, or shall" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1710 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1710»,
+noncomputable def c_s56_12068 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12068»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710», "", none⟩, rules := [{ kind := .power, who := "authorized representative of the Secretary", what := "require substantially constructed canopies or cabs on face equipment", cond := ["height of coalbed permits"], quote := "an authorized representative of the Secretary" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12068», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "keep transformer enclosures locked against unauthorized entry", quote := "Transformer enclosures shall be kept locked against" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1710_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1710-1»,
+noncomputable def c_s56_12069 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12069»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "a", some 0⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "equip face equipment with canopies or cabs", exc := ["approved under paragraph (f)"], when := "on and after dates in paragraphs (a)(1)-(6)", refs := [⟨UsLaw.Cfr.T30.«s75.1710-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s75.1710-1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s75.1710-1», "a/3", some 3⟩, ⟨UsLaw.Cfr.T30.«s75.1710-1», "a/4", some 4⟩, ⟨UsLaw.Cfr.T30.«s75.1710-1», "a/5/i", some 6⟩, ⟨UsLaw.Cfr.T30.«s75.1710-1», "a/5/ii", some 7⟩, ⟨UsLaw.Cfr.T30.«s75.1710-1», "a/6", some 8⟩, ⟨UsLaw.Cfr.T30.«s75.1710-1», "f", some 22⟩], quote := "shall, in accordance with the schedule" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "a/5/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "a/5/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "a/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "b/1", some 10⟩, rules := [{ kind := .definition, who := "canopy", what := "structure providing overhead protection against falls of roof", quote := "canopy means a structure which provides overhead" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "b/2", some 11⟩, rules := [{ kind := .definition, who := "cab", what := "structure providing overhead and lateral protection", quote := "cab means a structure which provides overhead" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "c", some 12⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "consider specified factors when choosing canopies or cabs", refs := [⟨UsLaw.Cfr.T30.«s75.1710-1», "c/1", some 13⟩, ⟨UsLaw.Cfr.T30.«s75.1710-1», "c/2", some 14⟩, ⟨UsLaw.Cfr.T30.«s75.1710-1», "c/3", some 15⟩, ⟨UsLaw.Cfr.T30.«s75.1710-1», "c/4", some 16⟩, ⟨UsLaw.Cfr.T30.«s75.1710-1», "c/5", some 17⟩], quote := "the operator shall consider and take" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "c/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "c/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "c/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "c/4", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "c/5", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "d", some 18⟩, rules := [{ kind := .effect, who := "canopy or cab", what := "considered substantially constructed if certified by registered engineer", refs := [⟨UsLaw.Cfr.T30.«s75.1710-1», "d/1", some 19⟩, ⟨UsLaw.Cfr.T30.«s75.1710-1», "d/2", some 20⟩], quote := "considered to be substantially constructed if" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "d/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "d/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "e", some 21⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "furnish evidence of certification and retain written records", refs := [⟨UsLaw.Cfr.T30.«s75.1710-1», "d", some 18⟩], quote := "Evidence of the certification required by" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1710-1», "f", some 22⟩, rules := [{ kind := .power, who := "Director of Technical Support", what := "approve devices in lieu of canopies or cabs", quote := "may approve such devices if he" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s75_1711 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1711»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1711», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "seal or protect mine openings as prescribed", quote := "shall be sealed by the operator" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12069», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "install lightning arrestors on ungrounded circuits entering underground mine", amt := "100 feet", quote := "directly exposed to lightning shall be equipped" },
+        { kind := .duty, who := "mine operator", what := "connect arrestors to surface ground and separate 25ft from neutral", amt := "25 feet", quote := "separated from neutral grounds by a distance" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1711_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1711-1»,
+noncomputable def c_s56_12071 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.12071»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1711-1», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "seal shaft openings by capping or filling", refs := [⟨UsLaw.Cfr.T30.«s75.1711», "", none⟩], quote := "Shaft openings required to be sealed" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.12071», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "deenergize lines or take precautions when operating within 10 feet", cond := ["clearance is less than 10 feet"], amt := "10 feet", quote := "equipment must be moved or operated near" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1711_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1711-2»,
+noncomputable def c_s56_13001 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.13001»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1711-2», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "seal slope or drift openings with incombustible material", refs := [⟨UsLaw.Cfr.T30.«s75.1711», "", none⟩], quote := "Slope or drift openings required to be" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13001», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "construct install maintain boilers and pressure vessels per ASME Code", quote := "All boilers and pressure vessels shall be" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1711_3 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1711-3»,
+noncomputable def c_s56_13010 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.13010»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1711-3», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "fence or post signs at active mine openings", quote := "adequately fenced or posted with conspicuous" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1712 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1712»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712», "", none⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "require operator to provide bathing, clothes, and sanitary facilities", quote := "Secretary may require any operator to provide" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1712_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1712-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-1», "", none⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "provide bathing facilities, change rooms, and sanitary facilities", exc := ["waiver granted under § 75.1712-4"], refs := [⟨UsLaw.Cfr.T30.«s75.1712-4», "", none⟩], quote := "each operator of an underground coal mine" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1712_10 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1712-10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-10», "", none⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "maintain, service, transport, and dispose of underground wastes properly", quote := "Sanitary toilets shall be regularly maintained" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1712_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1712-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-2», "", none⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "locate surface facilities conveniently for miners", quote := "Bathhouses, change rooms, and sanitary toilet" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1712_3 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1712-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-3», "a", some 0⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "provide adequate light, heat, ventilation, and sanitary condition", quote := "All bathing facilities, change rooms, and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-3», "b", some 1⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "construct surface facilities complying with building and plumbing codes", quote := "shall be constructed and equipped so" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-3», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-3», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "provide showers with hot and cold water", refs := [⟨UsLaw.Cfr.T30.«s75.1712-1», "", none⟩], quote := "Showers shall be provided with both" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-3», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "provide at least one shower head", cond := ["five or fewer miners use showers"], refs := [⟨UsLaw.Cfr.T30.«s75.1712-1», "", none⟩], quote := "At least one shower head shall" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-3», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "provide approximately one shower head per five miners", cond := ["five or more miners use showers"], refs := [⟨UsLaw.Cfr.T30.«s75.1712-1», "", none⟩], quote := "sufficient showers shall be furnished to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-3», "c/1/iv", some 7⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "provide suitable cleansing agent at each shower", refs := [⟨UsLaw.Cfr.T30.«s75.1712-1», "", none⟩], quote := "suitable cleansing agent shall be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-3», "c/2/i", some 9⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "provide at least one sanitary flush toilet", cond := ["10 or fewer miners use facilities"], refs := [⟨UsLaw.Cfr.T30.«s75.1712-1», "", none⟩], quote := "At least one sanitary flush toilet" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-3», "c/2/ii", some 10⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "provide approximately one sanitary flush toilet per 10 miners", cond := ["10 or more miners use facilities"], refs := [⟨UsLaw.Cfr.T30.«s75.1712-1», "", none⟩], quote := "sufficient toilets shall be furnished to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-3», "c/2/iii", some 11⟩, rules := [{ kind := .permission, who := "underground coal mine operator", what := "substitute one urinal for one toilet maintaining 2:1 ratio", cond := ["30 or more miners use facilities"], refs := [⟨UsLaw.Cfr.T30.«s75.1712-1», "", none⟩], quote := "one urinal may be substituted for" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-3», "c/2/iv", some 12⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "provide adequate supply of toilet paper with each toilet", refs := [⟨UsLaw.Cfr.T30.«s75.1712-1», "", none⟩], quote := "adequate supply of toilet paper shall" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-3», "c/2/v", some 13⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "provide adequate handwashing facilities in or adjacent to toilets", refs := [⟨UsLaw.Cfr.T30.«s75.1712-1», "", none⟩], quote := "Adequate handwashing facilities or hand lavatories" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-3», "c/3/i", some 15⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "provide individual clothes storage containers or lockers", refs := [⟨UsLaw.Cfr.T30.«s75.1712-1», "", none⟩], quote := "Individual clothes storage containers or lockers" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-3», "c/3/ii", some 16⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "provide change rooms with ample space for miners", refs := [⟨UsLaw.Cfr.T30.«s75.1712-1», "", none⟩], quote := "Change rooms shall be provided with" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 15, some 16] }
-
-noncomputable def c_s75_1712_4 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1712-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-4», "", none⟩, rules := [{ kind := .power, who := "Coal Mine Safety District Manager", what := "waive surface facilities requirements upon written application", refs := [⟨UsLaw.Cfr.T30.«s75.1712-1», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1712-2», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1712-3», "", none⟩], quote := "may, upon written application by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1712_5 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1712-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-5», "", none⟩, rules := [{ kind := .procedure, who := "applicant for waiver", what := "file application containing specified information with District Manager", refs := [⟨UsLaw.Cfr.T30.«s75.1712-5», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s75.1712-5», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s75.1712-5», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s75.1712-1», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1712-2», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1712-3», "", none⟩], quote := "shall be filed with the Coal" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-5», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-5», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s75_1712_6 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1712-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-6», "a", some 0⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "provide sanitary toilet within 500 feet of working place", exc := ["waiver granted under § 75.1712-7"], refs := [⟨UsLaw.Cfr.T30.«s75.1712-7», "", none⟩], quote := "shall provide and maintain one sanitary" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-6», "b", some 1⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "equip sanitary toilets with toilet seat, lid, and paper", quote := "Sanitary toilets shall have an attached" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-6», "c", some 2⟩, rules := [{ kind := .prohibition, who := "underground coal mine operator", what := "use privies or combustion or incinerating toilets underground", quote := "Privies and combustion or incinerating toilets" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s75_1712_7 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1712-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-7», "", none⟩, rules := [{ kind := .power, who := "Coal Mine Safety District Manager", what := "waive location requirements for underground sanitary facilities", quote := "may, upon written application by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1712_8 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1712-8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-8», "", none⟩, rules := [{ kind := .procedure, who := "applicant for waiver", what := "file application containing specified details with District Manager", refs := [⟨UsLaw.Cfr.T30.«s75.1712-8», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s75.1712-8», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s75.1712-8», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s75.1712-8», "d", some 3⟩, ⟨UsLaw.Cfr.T30.«s75.1712-6», "", none⟩], quote := "shall be filed with the Coal" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-8», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-8», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-8», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-8», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s75_1712_9 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1712-9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1712-9», "", none⟩, rules := [{ kind := .duty, who := "Coal Mine Safety District Manager", what := "issue waiver and designate alternative site upon determination", refs := [⟨UsLaw.Cfr.T30.«s75.1712-6», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1712-8», "", none⟩], quote := "shall, if he determines that the" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1713 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1713»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713», "", none⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "arrange emergency medical assistance, first-aid training, and equipment", quote := "Each operator shall make arrangements in" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1713_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1713-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-1», "a", some 0⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "arrange 24-hour emergency medical assistance", quote := "shall make arrangements with a licensed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-1», "b", some 1⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "arrange or provide 24-hour emergency transportation", quote := "shall make arrangements with an ambulance" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-1», "c", some 2⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "report medical assistance and transportation arrangements to District Manager", when := "on or before December 30, 1970", refs := [⟨UsLaw.Cfr.T30.«s75.1713-1», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s75.1713-1», "b", some 1⟩], quote := "shall, on or before December 30," }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-1», "d", some 3⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "report changes of emergency arrangements within 10 days", when := "within 10 days after change", refs := [⟨UsLaw.Cfr.T30.«s75.1713-1», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s75.1713-1», "b", some 1⟩], quote := "shall, within 10 days after" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-1», "e", some 4⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "post medical assistance and transportation details at mine", refs := [⟨UsLaw.Cfr.T30.«s75.1713-1», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s75.1713-1», "b", some 1⟩], quote := "shall, immediately after making an" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s75_1713_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1713-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-2», "a", some 0⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "establish and maintain emergency communication system to medical assistance", quote := "shall establish and maintain a communication" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-2», "b", some 1⟩, rules := [{ kind := .permission, who := "underground coal mine operator", what := "establish communication system by telephone, radio, or prompt means", refs := [⟨UsLaw.Cfr.T30.«s75.1713-2», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s75.1713-1», "", none⟩], quote := "may be established by telephone or" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13010», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip reciprocating air compressors over 10hp with automatic shutoffs", cond := ["rated over 10 horsepower"], amt := "10 horsepower, 25 percent", quote := "Reciprocating-type air compressors rated over 10 horsepower" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13010», "b", some 1⟩, rules := [{ kind := .exemption, who := "reciprocating air compressor", what := "exempt compressor over 10hp with pre-November 15, 1979 fusible plugs", cond := ["fusible plugs installed before November 15, 1979"], amt := "10 horsepower, 50 degrees", refs := [⟨UsLaw.Cfr.T30.«s56.13010», "a", some 0⟩], quote := "this standard does not apply to reciprocating-type" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s75_1713_3 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1713-3»,
+noncomputable def c_s56_13011 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.13011»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-3», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "conduct first-aid training and certify selected supervisory employees", quote := "The mine operator shall conduct first-aid" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13011», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip air receiver tanks with pressure-relief valves limiting overpressure", amt := "10 percent", quote := "Air receiver tanks shall be equipped with" },
+        { kind := .duty, who := "mine operator", what := "equip air receiver tanks with accurate indicating pressure gauges", quote := "Air receiver tanks also shall be equipped" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1713_4 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1713-4»,
+noncomputable def c_s56_13012 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.13012»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-4», "", none⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "make first-aid instruction course available to all miners", quote := "make available to all miners employed" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13012», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "install compressor air intakes ensuring only clean uncontaminated air enters", quote := "Compressor air intakes shall be installed to" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1713_5 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1713-5»,
+noncomputable def c_s56_13015 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.13015»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-5», "", none⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "conduct annual refresher first-aid training for supervisors and miners", quote := "shall conduct refresher first-aid training courses" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1713_6 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1713-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-6», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "include 10 class hours in first-aid training programs", refs := [⟨UsLaw.Cfr.T30.«s75.1713-3», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1713-4», "", none⟩], quote := "shall include 10 class hours of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-6», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "include five class hours in refresher first-aid training", refs := [⟨UsLaw.Cfr.T30.«s75.1713-5», "", none⟩], quote := "shall include five class hours of" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13015», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "inspect compressed-air receivers by commissioned inspector under NBIC", quote := "Compressed-air receivers and other unfired pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13015», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "keep inspection records under NBIC and make available to Secretary", quote := "Records of inspections shall be kept in" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s75_1713_7 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1713-7»,
+noncomputable def c_s56_13017 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.13017»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "a", some 0⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "maintain first-aid equipment at specified locations", refs := [⟨UsLaw.Cfr.T30.«s75.1713-7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "a/3", some 3⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "b", some 4⟩], quote := "shall maintain a supply of the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "b", some 4⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "supply required first-aid items", refs := [⟨UsLaw.Cfr.T30.«s75.1713-7», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/1", some 5⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/2", some 6⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/3", some 7⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/4", some 8⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/5", some 9⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/6", some 10⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/7", some 11⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/8", some 12⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/9", some 13⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/10", some 14⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/11", some 15⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/12", some 16⟩], quote := "shall include at least the following" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/8", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/9", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/10", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/11", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "b/12", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1713-7», "c", some 17⟩, rules := [{ kind := .duty, who := "underground coal mine operator", what := "store first-aid supplies in suitable containers accessible to miners", refs := [⟨UsLaw.Cfr.T30.«s75.1713-7», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s75.1713-7», "b", some 4⟩], quote := "shall be stored in suitable, sanitary" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13017», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "clean compressor discharge pipes as recommended and at least biannually", amt := "2 years", quote := "Compressor discharge pipes where carbon build-up may" }] }],
+    worded := [none] }
 
-noncomputable def c_s75_1714 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1714»,
+noncomputable def c_s56_13019 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.13019»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "make approved 1-hour self-rescue device available underground", quote := "shall make available to each miner" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "instruct and train persons before going underground", quote := "operator shall instruct and train such" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13019», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not attempt pressure system repairs until pressure is bled off", quote := "Repairs involving the pressure system of compressors" }] }],
+    worded := [none] }
 
-noncomputable def c_s75_1714_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1714-1»,
+noncomputable def c_s56_13020 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.13020»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-1», "", none⟩, rules := [{ kind := .effect, who := "mine operator", what := "satisfy § 75.1714 with approved SCSR or breathing apparatus", refs := [⟨UsLaw.Cfr.T30.«s75.1714-1», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s75.1714-1», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s75.1714-1», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s75.1714», "", none⟩], quote := "requirements of § 75.1714 shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-1», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13020», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not direct compressed air toward a person", quote := "At no time shall compressed air be" },
+        { kind := .duty, who := "person", what := "take necessary precautions protecting persons from injury when using air", quote := "all necessary precautions shall be taken to" }] }],
+    worded := [none] }
 
-noncomputable def c_s75_1714_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1714-2»,
+noncomputable def c_s56_13021 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.13021»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "use and locate self-rescue devices as prescribed", refs := [⟨UsLaw.Cfr.T30.«s75.1714-2», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "d", some 3⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "e", some 4⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "f", some 19⟩], quote := "Self-rescue devices shall be used" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "b", some 1⟩, rules := [{ kind := .duty, who := "each person", what := "wear or carry self-rescue devices at all times", exc := ["c", "d", "e", "f"], scope := "underground", refs := [⟨UsLaw.Cfr.T30.«s75.1714-2», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "d", some 3⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "e", some 4⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "f", some 19⟩], quote := "self-rescue devices shall be worn" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "place self-rescue device within 25 feet", cond := ["wearing or carrying device is hazardous"], amt := "<= 25 feet", quote := "it shall be placed in a readily" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "d", some 3⟩, rules := [{ kind := .permission, who := "person", what := "place self-rescue device on equipment", cond := ["person works on or around equipment"], quote := "may be placed in a readily accessible" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "e", some 4⟩, rules := [{ kind := .permission, who := "mine operator", what := "apply to District Manager to place SCSR further", amt := "> 25 feet", refs := [⟨UsLaw.Cfr.T30.«s75.1502», "", none⟩], quote := "may apply to the District Manager" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1", some 5⟩, rules := [{ kind := .duty, who := "District Manager", what := "consider enumerated factors in deciding SCSR placement", refs := [⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/i", some 6⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/ii", some 7⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/iii", some 8⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/iv", some 9⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/v", some 10⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/vi", some 11⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/vii", some 12⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/viii", some 13⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/ix", some 14⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/x", some 15⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/xi", some 16⟩], quote := "District Manager shall consider the following" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/iv", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/v", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/vi", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/vii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/viii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/ix", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/x", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/1/xi", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/2", some 17⟩, rules := [{ kind := .prohibition, who := "District Manager", what := "approve application without required FSR provision", quote := "Such application shall not be approved" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "e/3", some 18⟩, rules := [{ kind := .prohibition, who := "operator", what := "obtain permission to place SCSRs further for trips", amt := "> 25 feet", refs := [⟨UsLaw.Cfr.T30.«s75.1714-2», "e", some 4⟩], quote := "An operator may not obtain permission" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "f", some 19⟩, rules := [{ kind := .duty, who := "mine operator", what := "obtain approval for SCSR storage place and post signs", cond := ["SCSR not carried out after shift"], quote := "place of storage shall be approved" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "g", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "g/1", some 21⟩, rules := [{ kind := .duty, who := "each person", what := "wear or carry 10-minute device at all times", exc := ["c", "d"], amt := ">= 10 minutes", scope := "underground", refs := [⟨UsLaw.Cfr.T30.«s75.1714-2», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s75.1714-2», "d", some 3⟩, ⟨UsLaw.Cfr.T30.«s75.1714-1», "b", some 1⟩], quote := "device of not less than 10 minutes shall be worn" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-2», "g/2", some 22⟩, rules := [{ kind := .duty, who := "mine operator", what := "make one-hour canister available and post required signs", amt := "1 hour", scope := "underground", refs := [⟨UsLaw.Cfr.T30.«s75.1714-1», "b", some 1⟩], quote := "one-hour canister shall be available" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13021», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "use safety chains or locks on high-pressure hose connections", exc := ["automatic shutoff valves are used"], amt := "0.75 inches", quote := "safety chains or other suitable locking devices" }] }],
+    worded := [none] }
 
-noncomputable def c_s75_1714_3 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1714-3»,
+noncomputable def c_s56_13030 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.13030»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-3», "a", some 0⟩, rules := [{ kind := .duty, who := "each operator", what := "provide for inspection, testing, maintenance, repair by trained person", quote := "Each operator shall provide for proper" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-3», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "inspect device after wear and remove damaged devices", quote := "device shall be inspected for damage" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-3», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "test FSRs every 90 days and remove overweight", exc := ["devices use vacuum containers as sealing"], amt := "<= 90 days, > 10 grams", quote := "tested at intervals not exceeding 90" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-3», "d", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "test SCSRs per instructions and remove failing devices", quote := "SCSRs approved by MSHA and NIOSH" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-3», "e", some 4⟩, rules := [{ kind := .duty, who := "person making tests", what := "certify tests, record corrective actions, and make available", quote := "person making the tests shall certify" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-3», "f", some 5⟩, rules := [{ kind := .duty, who := "mine operator", what := "repair removed devices only by trained person per instructions", quote := "repaired for return to service only" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13030», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip boilers with ASME-approved gauges valves and safety devices", refs := [⟨UsLaw.Cfr.T30.«s56.13030», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s56.13030», "b/2", some 3⟩], quote := "Fired pressure vessels (boilers) shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13030», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "have commissioned inspectors design maintain inspect devices per codes", refs := [⟨UsLaw.Cfr.T30.«s56.13030», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s56.13030», "b/2", some 3⟩], quote := "These gauges, devices and piping shall" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13030», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13030», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13030», "c", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "keep inspection repair records and make available to Secretary", quote := "Records of inspections and repairs shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.13030», "d", some 5⟩, rules := [{ kind := .effect, who := "ASME and NBIC sections", what := "incorporate designated ASME Code and NBIC chapters by reference", refs := [⟨UsLaw.Cfr.T30.«s56.13030», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s56.13030», "b/2", some 3⟩], quote := "are incorporated by reference and made a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s75_1714_4 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1714-4»,
+noncomputable def c_s56_14000 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14000»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide at least one additional one-hour SCSR per person", amt := ">= 1 SCSR, >= 1 hour", scope := "fixed underground work location", quote := "At least one additional SCSR" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "store additional SCSRs along travel routes every 30 minutes", amt := "30 minutes walk", refs := [⟨UsLaw.Cfr.T30.«s75.1714-4», "c/2", some 6⟩], quote := "Additional SCSRs along the normal travel" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "b", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide additional one-hour SCSR per person on mantrips", cond := ["mantrip or mobile equipment used"], amt := ">= 1 SCSR, >= 1 hour", quote := "at least one additional SCSR" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "c", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "store additional SCSRs in each required escapeway", cond := ["miners cannot safely evacuate within 30 minutes"], amt := "30 minutes", quote := "mine operator shall provide additional SCSRs" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "c/1", some 5⟩, rules := [{ kind := .duty, who := "mine operator", what := "store at least one one-hour SCSR per person inby", amt := ">= 1 SCSR, >= 1 hour", quote := "Each storage location shall contain at" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "c/2", some 6⟩, rules := [{ kind := .duty, who := "mine operator", what := "space storage locations at 30-minute travel distances", amt := "<= 30-minute travel distance", refs := [⟨UsLaw.Cfr.T30.«s75.1714-4», "c/2/i", some 7⟩, ⟨UsLaw.Cfr.T30.«s75.1714-4», "c/2/ii", some 8⟩], quote := "Storage locations shall be spaced along" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "c/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "c/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "d/1", some 10⟩, rules := [{ kind := .duty, who := "mine operator", what := "design and construct hardened room to seal criteria", quote := "hardened room shall be designed and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "d/2", some 11⟩, rules := [{ kind := .duty, who := "mine operator", what := "include independent positive pressure surface ventilation in hardened room", quote := "hardened room shall include a means" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "d/3", some 12⟩, rules := [{ kind := .duty, who := "District Manager", what := "approve design and construction of hardened rooms", quote := "District Manager shall approve the design" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "d/4", some 13⟩, rules := [{ kind := .duty, who := "mine operator", what := "space hardened room SCSR storage locations per paragraph (c)", refs := [⟨UsLaw.Cfr.T30.«s75.1714-4», "c", some 4⟩], quote := "SCSR storage locations shall be spaced" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "e", some 14⟩, rules := [{ kind := .duty, who := "mine operator", what := "store required SCSRs conspicuously and readily accessible per instructions", quote := "All SCSRs required under this section" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-4», "f", some 15⟩, rules := [{ kind := .duty, who := "mine operator", what := "conspicuously post reflective SCSR signs and direction signs", quote := "sign made of reflective material with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s75_1714_5 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1714-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-5», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "indicate locations of stored SCSRs on mine maps", refs := [⟨UsLaw.Cfr.T30.«s75.1200», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1505», "", none⟩], quote := "mine operator shall indicate the locations" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14000», "", none⟩, rules := [{ kind := .definition, who := "Travelway", what := "passage regularly used or designated for persons to travel", quote := "Travelway. A passage, walk, or way" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1714_6 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1714-6»,
+noncomputable def c_s56_14100 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14100»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-6», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide and store tether with required additional SCSRs", amt := ">= 1 tether", refs := [⟨UsLaw.Cfr.T30.«s75.1714-4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s75.1714-4», "b", some 3⟩], quote := "At least one tether, which is" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1714_7 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1714-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-7», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide approved multi-gas detector to groups and lone workers", quote := "mine operator shall provide an MSHA-approved" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-7», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure one qualified person per group and lone workers trained", refs := [⟨UsLaw.Cfr.T30.«s75.150», "", none⟩], quote := "At least one person in each" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-7», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain and calibrate multi-gas detectors per § 75.320", refs := [⟨UsLaw.Cfr.T30.«s75.320», "", none⟩], quote := "Multi-gas detectors shall be maintained and" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s75_1714_8 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1714-8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-8», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "submit complete inventory of SCSRs to MSHA", when := "within 3 months of beginning operation", refs := [⟨UsLaw.Cfr.T30.«s75.1714-8», "a/1", some 1⟩], quote := "mine operator shall submit to MSHA" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-8», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-8», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-8», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-8», "a/2", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "report inventory changes to MSHA within the quarter", when := "within the quarter change occurs", quote := "mine operator shall report the change" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-8», "b", some 5⟩, rules := [{ kind := .duty, who := "mine operator", what := "report SCSR defects, performance problems, malfunctions to MSHA", refs := [⟨UsLaw.Cfr.T30.«s75.1714-8», "a/1", some 1⟩], quote := "mine operator shall report to MSHA" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1714-8», "c", some 6⟩, rules := [{ kind := .duty, who := "mine operator", what := "preserve and retain reported problem SCSRs for 60 days", when := "60 days after reporting", amt := "60 days", refs := [⟨UsLaw.Cfr.T30.«s75.1714-8», "b", some 5⟩], quote := "mine operator shall preserve and retain" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s75_1715 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1715»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1715», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "establish identification check-in and check-out system and record", amt := ">= 16 gauge", quote := "Each operator of a coal mine" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1716 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1716»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1716», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "obtain underwater mining permit requiring safety zone and cover", exc := ["water resource reservoir being constructed on 1969-12-30"], refs := [⟨UsLaw.Cfr.T30.«s75.1717», "", none⟩], quote := "such operator shall obtain a permit" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1716_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1716-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1716-1», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "notify Coal Mine Safety District Manager before underwater mining", when := "prior to commencement", quote := "shall give notice to the Coal" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1716_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1716-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1716-2», "", none⟩, rules := [{ kind := .duty, who := "Coal Mine Safety District Manager", what := "notify operator that permit is required", cond := ["mining operations constitute hazard to miners"], refs := [⟨UsLaw.Cfr.T30.«s75.1716-1», "", none⟩], quote := "he shall promptly so notify the" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1716_3 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1716-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1716-3», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "file permit application containing specified general information", refs := [⟨UsLaw.Cfr.T30.«s75.1716-3», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s75.1716-3», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s75.1716-3», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s75.1716-3», "d", some 3⟩, ⟨UsLaw.Cfr.T30.«s75.1716-3», "e", some 4⟩], quote := "An application for a permit required" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1716-3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1716-3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1716-3», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1716-3», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1716-3», "e", some 4⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s75_1716_4 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1716-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1716-4», "", none⟩, rules := [{ kind := .duty, who := "Coal Mine Safety District Manager", what := "issue permit with protective conditions", cond := ["underwater mining operations can be safely conducted"], quote := "he shall issue a permit for" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1717 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1717»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1717», "", none⟩, rules := [{ kind := .exemption, who := "operator", what := "underwater notice and permit requirements do not apply", cond := ["reservoir constructed by Federal agency as of 1969-12-30"], refs := [⟨UsLaw.Cfr.T30.«s75.1716-1», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1716-2», "", none⟩], quote := "No notice under § 75.1716-1 and" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1718 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1718»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1718», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide adequate potable drinking water in sanitary containers", scope := "active workings of the mine", quote := "adequate supply of potable water shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s75_1718_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1718-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1718-1», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure drinking water meets state or community health requirements", refs := [⟨UsLaw.Cfr.T30.«s75.1718», "", none⟩], quote := "Potable water provided in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1718-1», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide drinking water with minimum 0.2 mg free chlorine/liter", cond := ["no state or local health requirements apply"], amt := ">= 0.2 mg/L", refs := [⟨UsLaw.Cfr.T30.«s75.1718», "", none⟩], quote := "shall contain a minimum of 0.2" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s75_1719 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1719»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719», "a", some 0⟩, rules := [{ kind := .purpose, who := "Secretary", what := "prescribe illumination requirements for working places with self-propelled equipment", refs := [⟨UsLaw.Usc.T30.«s877», "e", some 4⟩, ⟨UsLaw.Cfr.T30.«s75.1719-1», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1719-2», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1719-3», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1719-4», "", none⟩], quote := "Section 317(e) of the Act" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "comply with illumination requirements", when := "not later than July 1, 1978", refs := [⟨UsLaw.Cfr.T30.«s75.1719-1», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1719-2», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1719-3», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1719-4», "", none⟩], quote := "Mine operators shall comply with §§ 75.1719" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s75_1719_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1719-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "a", some 0⟩, rules := [{ kind := .duty, who := "each operator", what := "provide working places with prescribed lighting during equipment operation", refs := [⟨UsLaw.Cfr.T30.«s75.1719-1», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1719-2», "", none⟩], quote := "Each operator of an underground coal" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "b", some 1⟩, rules := [{ kind := .definition, who := "self-propelled mining equipment", what := "equipment capable of moving itself or components by power", refs := [⟨UsLaw.Cfr.T30.«s75.1719», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1719-2», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1719-3», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1719-4», "", none⟩], quote := "“self-propelled mining equipment” means equipment which" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "c", some 2⟩, rules := [{ kind := .effect, who := "prescribed lighting", what := "in addition to personal cap lamps", quote := "lighting prescribed in this section shall" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "maintain luminous intensity of working place surfaces at minimum level", amt := ">= 0.06 footlamberts", refs := [⟨UsLaw.Cfr.T30.«s75.1719-3», "", none⟩], quote := "luminous intensity (surface brightness) of surfaces" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/1", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "illuminate continuous miner and coal-loading equipment working areas", refs := [⟨UsLaw.Cfr.T30.«s75.1719-1», "e/1/i", some 6⟩, ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/1/ii", some 7⟩], quote := "In working places in which continuous" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/1/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/1/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/2", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "illuminate self-loading haulage equipment working areas", amt := "5 feet outby", refs := [⟨UsLaw.Cfr.T30.«s75.1719-1», "e/2/i", some 9⟩, ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/2/ii", some 10⟩], quote := "In working places in which self-loading" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/2/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/2/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/3", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "illuminate cutting and drilling equipment working areas", amt := "5 feet outby", refs := [⟨UsLaw.Cfr.T30.«s75.1719-1», "e/3/i", some 12⟩], quote := "In working places in which cutting" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/3/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/4", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "illuminate shortwall and longwall mining equipment working areas", amt := "5 feet horizontally", refs := [⟨UsLaw.Cfr.T30.«s75.1719-1», "e/4/i", some 14⟩, ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/4/ii", some 15⟩, ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/4/iii", some 16⟩], quote := "In working places in which shortwall" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/4/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/4/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/4/iii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/5", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "illuminate roof bolting equipment working areas", amt := "5 feet", refs := [⟨UsLaw.Cfr.T30.«s75.1719-1», "e/5/i", some 18⟩, ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/5/ii", some 19⟩], quote := "In working places in which roof" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/5/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/5/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/6", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "illuminate other self-propelled equipment working areas per requirements", exc := ["entire working place illuminated by stationary lighting"], refs := [⟨UsLaw.Cfr.T30.«s75.1719-1», "e/6/i", some 21⟩, ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/6/ii", some 22⟩, ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/6/iii", some 23⟩], quote := "Unless the entire working place is" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/6/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/6/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/6/iii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "f", some 24⟩, rules := [{ kind := .power, who := "Administrator, Coal Mine Health and Safety, MSHA", what := "specify other working place areas to be illuminated", quote := "Administrator, Coal Mine Health and Safety" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-1», "g", some 25⟩, rules := [{ kind := .duty, who := "operator", what := "limit visual field surface brightness variance and maximum brightness", amt := "<= 50 percent, <= 120 footlamberts", refs := [⟨UsLaw.Cfr.T30.«s75.1719-3», "", none⟩], quote := "Surface brightness of floor, roof, coal" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s75_1719_2 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1719-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-2», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "ensure lighting fixtures are permissible", quote := "Lighting fixtures shall be permissible" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-2», "b", some 1⟩, rules := [{ kind := .permission, who := "operator", what := "install lighting fixtures on machines or use stationary fixtures", quote := "Lighting fixtures may be installed on" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-2», "c/1", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "energize electric lighting fixtures with DC, AC >= 50Hz, or equivalent", amt := ">= 50 cycles per second", quote := "Electrically operated lighting fixtures shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-2», "c/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "comply with stationary AC lighting circuit voltage and grounding specifications", amt := "<= 70 volts, >= 100 volts, <= 5 amperes", refs := [⟨UsLaw.Cfr.T30.«s75.701-4», "", none⟩], quote := "Alternating current circuits supplying power to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-2», "c/3", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "electrically ground machine-mounted fixtures by separate conductor", refs := [⟨UsLaw.Cfr.T30.«s75.701-4», "", none⟩], quote := "Machine-mounted lighting fixtures shall be electrically" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-2», "d", some 6⟩, rules := [{ kind := .prohibition, who := "operator", what := "supply power to stationary light fixtures with DC over 300V", amt := "> 300 volts", quote := "Direct current circuits in excess of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-2», "e", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "treat stationary lighting cables as trailing cables with circuit protection", amt := "<= 50% fault current", quote := "Cables conducting power to stationary lighting" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-2», "f", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "deenergize and remove fixtures before removing shunts from blasting caps", amt := ">= 50 feet", quote := "Before shunts are removed from blasting" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-2», "g", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "design and install lighting fixtures to minimize discomfort glare", quote := "Lighting fixtures shall be designed and" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s75_1719_3 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1719-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-3», "a", some 0⟩, rules := [{ kind := .procedure, who := "MSHA", what := "determine compliance by measuring luminous intensity", refs := [⟨UsLaw.Cfr.T30.«s75.1719-1», "d", some 3⟩], quote := "Compliance with § 75.1719-1(d) shall be determined" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-3», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "MSHA", what := "measure luminous intensity with machine idle and centered near face", amt := "<= 3 feet", refs := [⟨UsLaw.Cfr.T30.«s75.1719-1», "e/1", some 5⟩, ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/2", some 8⟩, ⟨UsLaw.Cfr.T30.«s75.1719-1», "e/3", some 11⟩], quote := "luminous intensity measurements of the face" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-3», "b/2", some 3⟩, rules := [{ kind := .permission, who := "MSHA", what := "measure luminous intensity when longwall or shortwall equipment operated", exc := ["in vicinity of shearers, plows, or continuous miners"], refs := [⟨UsLaw.Cfr.T30.«s75.1719-1», "e/4", some 13⟩], quote := "luminous intensity measurements may be made" },
-        { kind := .duty, who := "mine operator", what := "keep shearers, plows, or continuous miners idle during measurements", when := "measurements made in vicinity", refs := [⟨UsLaw.Cfr.T30.«s75.1719-1», "e/4", some 13⟩], quote := "equipment shall be idle while measurements" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-3», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "MSHA", what := "measure luminous intensity with machine idle positioned at specified distance", refs := [⟨UsLaw.Cfr.T30.«s75.1719-1», "e/5", some 17⟩], quote := "luminous intensity measurements of the face" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-3», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "MSHA", what := "measure coal surface luminous intensity with machine idle and centered", amt := "9 to 10 feet", refs := [⟨UsLaw.Cfr.T30.«s75.1719-1», "e/6", some 20⟩], quote := "luminous intensity measurements of a coal surface" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-3», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "MSHA", what := "divide surfaces to be measured into specified fields", amt := "3 to 5 square feet", quote := "The area of surfaces to be measured" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-3», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "MSHA", what := "hold photometer perpendicular at sufficient distance for field size", amt := "3 to 5 square feet", quote := "Measurements shall be taken with the photometer" },
-        { kind := .effect, who := "luminous intensity", what := "be not less than 0.06 footlambert for each field", amt := ">= 0.06 footlambert", quote := "The luminous intensity of each such field" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-3», "b/7", some 8⟩, rules := [{ kind := .effect, who := "luminous intensity", what := "average four readings when clearances restricted", cond := ["clearance restricted below 3 square feet"], amt := ">= 0.06 footlambert", quote := "luminous intensity shall be considered as the" },
-        { kind := .prohibition, who := "MSHA", what := "exceed 100 square inches for individual restricted clearance reading", cond := ["clearances are restricted"], amt := "<= 100 square inches", quote := "the area of each of the individual" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-3», "b/8", some 9⟩, rules := [{ kind := .prohibition, who := "MSHA", what := "make measurements where shadows are cast by specified obstructions", quote := "Measurements shall not be made where shadows" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-3», "b/9", some 10⟩, rules := [{ kind := .prohibition, who := "MSHA", what := "make measurements of surfaces on or within 1 foot of machine", exc := ["self advancing roof support systems"], amt := "<= 1 foot", quote := "measurements shall not be made of surfaces" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-3», "c", some 11⟩, rules := [{ kind := .power, who := "authorized representative of the Secretary", what := "require installation of temporary roof supports or equipment removal", quote := "an authorized representative of the Secretary may" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-3», "d", some 12⟩, rules := [{ kind := .duty, who := "user", what := "properly calibrate and maintain light measuring instruments traceable to NIST", quote := "Light measuring instruments shall be properly calibrated" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s75_1719_4 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1719-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-4», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "use exterior paint with minimum reflectance of 30 percent", exc := ["cab interiors and surfaces affecting visibility adversely"], amt := ">= 30 percent", quote := "Paint used on exterior surfaces of mining" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-4», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "install red reflectors or reflecting tape on machine ends", amt := ">= 10 square inches", quote := "red reflectors mounted in protective frames or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-4», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "wear approved personal cap lamp or equivalent underground", scope := "underground", quote := "Each person who goes underground shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1719-4», "d", some 3⟩, rules := [{ kind := .duty, who := "person", what := "wear hard hat or hard cap with reflecting material", amt := ">= 6 square inches", scope := "underground", quote := "Each person who goes underground shall be" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14100», "a", some 0⟩, rules := [{ kind := .duty, who := "equipment operator", what := "inspect self-propelled mobile equipment before operating on shift", when := "before being placed in operation on shift", quote := "Self-propelled mobile equipment to be used" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14100», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "timely correct safety defects on equipment machinery and tools", quote := "Defects on any equipment, machinery, and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14100», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "take hazardous defective equipment out of service or tag", cond := ["defects make continued operation hazardous"], quote := "defective items including self-propelled mobile equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14100», "d", some 3⟩, rules := [{ kind := .duty, who := "equipment operator", what := "report uncorrected safety defects on mobile equipment to mine operator", quote := "Defects on self-propelled mobile equipment affecting" },
+        { kind := .duty, who := "mine operator", what := "record uncorrected defects and retain records until corrected", quote := "recorded by the mine operator. The records" },
+        { kind := .duty, who := "mine operator", what := "make defect records available for inspection by Secretary", quote := "Such records shall be made available for" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s75_1720 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1720»,
+noncomputable def c_s56_14101 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1720», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1720», "a", some 0⟩, rules := [{ kind := .duty, who := "miner", what := "wear protective clothing or equipment and eye protection", when := "welding, cutting, working with molten metal or flying particles", scope := "underground coal mine", quote := "Protective clothing or equipment and face-shields or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1720», "b", some 1⟩, rules := [{ kind := .duty, who := "miner", what := "wear suitable protective clothing covering exposed body parts", when := "handling corrosive, toxic, or skin-injuring substances", scope := "underground coal mine", quote := "Suitable protective clothing to cover those parts" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1720», "c", some 2⟩, rules := [{ kind := .duty, who := "miner", what := "wear protective gloves when handling materials causing hand injury", exc := ["gloves would create entanglement hazard"], scope := "underground coal mine", quote := "Protective gloves when handling materials or performing" },
-        { kind := .prohibition, who := "miner", what := "wear gloves where they create entanglement hazard in moving parts", scope := "underground coal mine", quote := "gloves shall not be worn where they" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1720», "d", some 3⟩, rules := [{ kind := .duty, who := "miner", what := "wear suitable hard hat or hard cap with nonmetallic paint", scope := "underground coal mine", quote := "A suitable hard hat or hard cap" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1720», "e", some 4⟩, rules := [{ kind := .duty, who := "miner", what := "wear suitable protective footwear", scope := "underground coal mine", quote := "Suitable protective footwear" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "a/1", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip self-propelled mobile equipment with adequate service brakes", exc := ["not originally equipped with brakes", "rail equipment"], quote := "Self-propelled mobile equipment shall be equipped" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "a/2", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure mobile equipment parking brakes hold load on maximum grade", cond := ["equipped on self-propelled mobile equipment"], quote := "parking brakes shall be capable of holding" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "a/3", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain all installed braking systems in functional condition", quote := "All braking systems installed on the equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "b/1", some 5⟩, rules := [{ kind := .duty, who := "MSHA inspector", what := "conduct service brake tests on reasonable belief of non-compliance", exc := ["mine operator removes equipment for repair"], quote := "Service brake tests shall be conducted when" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "b/2", some 6⟩, rules := [{ kind := .effect, who := "service brakes performance", what := "evaluate service brake performance according to Table M-1", quote := "The performance of the service brakes shall" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "b/3/i", some 8⟩, rules := [{ kind := .procedure, who := "mine operator", what := "conduct brake test with typical load or empty loader bucket", quote := "Equipment capable of traveling at least 10" },
+        { kind := .prohibition, who := "person", what := "not test brake performance carrying hazardous loads", quote := "Equipment shall not be tested when carrying" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "b/3/ii", some 9⟩, rules := [{ kind := .procedure, who := "mine operator", what := "maintain constant speed between 10 and 20 mph on approach", amt := "10 mph, 20 mph, 100 feet", quote := "The approach shall be sufficient length to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "b/3/iii", some 10⟩, rules := [{ kind := .procedure, who := "equipment operator", what := "brake using only normal operating systems excluding emergency brakes", quote := "Braking is to be performed using only" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "b/3/iv", some 11⟩, rules := [{ kind := .procedure, who := "equipment operator", what := "conduct test with transmission in gear appropriate for speed", exc := ["power train designed to disengage during braking"], quote := "The tests shall be conducted with the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "b/3/v", some 12⟩, rules := [{ kind := .procedure, who := "mine operator", what := "maintain testing speeds between 10 and 20 miles per hour", amt := "10 mph, 20 mph", quote := "Testing speeds shall be a minimum of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "b/3/vi", some 13⟩, rules := [{ kind := .procedure, who := "mine operator", what := "measure stopping distances from brake signal point to stop", quote := "Stopping distances shall be measured from the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "b/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "b/4/i", some 15⟩, rules := [{ kind := .effect, who := "service brakes performance", what := "consider performance acceptable if valid run meets Table 1 distance", quote := "performance of the service brakes shall be considered acceptable" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "b/4/ii", some 16⟩, rules := [{ kind := .right, who := "mine operator", what := "request up to four additional runs if initial test fails", amt := "4 runs", quote := "mine operator may request from the inspector" },
+        { kind := .effect, who := "service brakes performance", what := "consider performance acceptable if 3 additional tests pass", amt := "3 tests", quote := "acceptable if the equipment does not exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14101», "b/5", some 17⟩, rules := [{ kind := .effect, who := "service brake test", what := "omit service brake tests if no site or under 10mph", cond := ["not appropriate test site or under 10mph"], amt := "10 mph", quote := "service brake tests will not be conducted" },
+        { kind := .power, who := "MSHA inspector", what := "rely on other evidence to determine service brake compliance", cond := ["service brake tests will not be conducted"], quote := "inspector will rely upon other available evidence" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
-noncomputable def c_s75_1720_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1720-1»,
+noncomputable def c_s56_14102 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1720-1», "", none⟩, rules := [{ kind := .duty, who := "newly employed, inexperienced miner", what := "wear distinctively colored hard hat or hard cap", when := "initial employment year or until certified", amt := ">= 1 year", quote := "Hard hats or hard caps distinctively different" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14102», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain railroad car and locomotive braking systems in functional condition", quote := "Braking systems on railroad cars and locomotives" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1721 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1721»,
+noncomputable def c_s56_14103 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1721», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Manager of approximate opening date prior to opening", refs := [⟨UsLaw.Cfr.T30.«s75.1721», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s75.1721», "c", some 12⟩], quote := "shall prior to opening, reopening or reactivating" },
-        { kind := .duty, who := "operator", what := "submit preliminary plans to District Manager as soon as practicable", refs := [⟨UsLaw.Cfr.T30.«s75.1721», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s75.1721», "c", some 12⟩], quote := "the operator of such mine shall submit" },
-        { kind := .prohibition, who := "operator", what := "develop coalbed before all preliminary plans are approved", refs := [⟨UsLaw.Cfr.T30.«s75.1721», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s75.1721», "c", some 12⟩], quote := "operator shall not develop any part of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1721», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1721», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "submit written preliminary plan stating mine name, location, and MSHA ID", quote := "The name and location of the proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1721», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "submit written preliminary plan stating mine operator name and address", quote := "The name and address of the mine" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1721», "b/3", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "submit written preliminary plan stating designated health and safety official", quote := "The name and address of the principal" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1721», "b/4", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "submit written preliminary plan identifying coalbed and approximate height", quote := "The identification and approximate height of the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1721», "b/5", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "submit written preliminary plan specifying system of mining", quote := "The system of mining to be employed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1721», "b/6", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "submit proposed roof control plan specifying information in § 75.220", refs := [⟨UsLaw.Cfr.T30.«s75.220», "", none⟩], quote := "A proposed roof control plan containing the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1721», "b/7", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "submit proposed mine ventilation plan specifying information in cited sections", refs := [⟨UsLaw.Cfr.T30.«s75.371», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.372», "", none⟩], quote := "A proposed mine ventilation plan containing the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1721», "b/8", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "submit proposed sealing plan specifying information in cited sections", refs := [⟨UsLaw.Cfr.T30.«s75.371», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.372», "", none⟩], quote := "A proposed plan for sealing worked-out areas" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1721», "b/9", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "submit proposed smoking materials search program pursuant to § 75.1702", refs := [⟨UsLaw.Cfr.T30.«s75.1702», "", none⟩], quote := "A proposed program for searching miners for" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1721», "b/10", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "submit proposed emergency medical assistance and communication plan", refs := [⟨UsLaw.Cfr.T30.«s75.1713-1», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1713-2», "", none⟩], quote := "A proposed plan for emergency medical assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1721», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1721», "c/1", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "submit proposed training plan containing information in cited sections", refs := [⟨UsLaw.Cfr.T30.«s48.3», "", none⟩, ⟨UsLaw.Cfr.T30.«s48.23», "", none⟩], quote := "The proposed training plan containing the information" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1721», "c/2", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "submit proposed training plan for certified/qualified persons under § 75.160-1", quote := "A proposed plan for training and retraining" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14103», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "make mobile equipment station windows of safety glass and maintain", cond := ["windows are provided on operators' stations"], quote := "windows shall be made of safety glass" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14103», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "replace or remove damaged windows obscuring visibility or creating hazard", quote := "damaged windows obscure visibility necessary for safe" },
+        { kind := .duty, who := "mine operator", what := "replace damaged windows if absence exposes operator to hazardous conditions", quote := "Damaged windows shall be replaced if absence" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14103», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14103», "c/1", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "keep operator stations free of materials impairing safe operation", refs := [⟨UsLaw.Cfr.T30.«s56.14103», "c", some 2⟩], quote := "Be free of materials that could create" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14103», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "not modify operator stations in manner obscuring necessary visibility", refs := [⟨UsLaw.Cfr.T30.«s56.14103», "c", some 2⟩], quote := "Not be modified, in a manner that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s75_1722 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1722»,
+noncomputable def c_s56_14104 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14104»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1722», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "guard exposed moving machine parts that may contact persons", quote := "similar exposed moving machine parts which may" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1722», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "extend conveyor pulley guards to prevent reaching between belt and pulley", quote := "Guards at conveyor-drive, conveyor-head, and conveyor-tail" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1722», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "securely keep guards in place while machinery operates", exc := ["testing the machinery"], quote := "guards shall be securely in place while" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14104», "a", some 0⟩, rules := [{ kind := .duty, who := "tire repairer", what := "partially remove valve core to allow deflation then remove it", when := "before tire removed from vehicle", quote := "valve core shall be partially removed" },
+        { kind := .duty, who := "persons", what := "stand outside potential trajectory of multi-piece rim lock ring", when := "during deflation", quote := "persons shall stand outside of the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14104», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14104», "b/1", some 2⟩, rules := [{ kind := .duty, who := "tire inflator", what := "use restraining device that constrains rim components", when := "during tire inflation", refs := [⟨UsLaw.Cfr.T30.«s56.14104», "b/2", some 3⟩], quote := "A wheel cage or other restraining" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14104», "b/2", some 3⟩, rules := [{ kind := .duty, who := "tire inflator", what := "use stand-off inflation device permitting safe standing distance", when := "during tire inflation", refs := [⟨UsLaw.Cfr.T30.«s56.14104», "b/1", some 2⟩], quote := "A stand-off inflation device which permits" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s56_14105 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14105», "", none⟩, rules := [{ kind := .prohibition, who := "persons", what := "perform repairs or maintenance unless power off and machinery blocked", exc := ["power off and machinery blocked"], quote := "Repairs or maintenance of machinery or" },
+        { kind := .permission, who := "persons", what := "activate or move machinery to extent adjustments or testing require", cond := ["persons effectively protected from hazardous motion"], quote := "Machinery or equipment motion or activation" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14106 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14106», "a", some 0⟩, rules := [{ kind := .duty, who := "equipment provider", what := "provide fork-lifts, loaders, and bulldozers with FOPS", cond := ["used where falling objects create hazard"], quote := "Fork-lift trucks, front-end loaders, and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14106», "b", some 1⟩, rules := [{ kind := .duty, who := "protective structure", what := "withstand falling object loads to which it would be subjected", quote := "The protective structure shall be capable" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s56_14107 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14107», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "guard moving machine parts that can cause injury", refs := [⟨UsLaw.Cfr.T30.«s56.14107», "b", some 1⟩], quote := "Moving machine parts shall be guarded" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14107», "b", some 1⟩, rules := [{ kind := .exemption, who := "mine operator", what := "omit guards for moving parts at least 7 feet away", cond := ["parts at least 7 feet away"], refs := [⟨UsLaw.Cfr.T30.«s56.14107», "a", some 0⟩], quote := "Guards shall not be required where" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s56_14108 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14108», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "guard overhead drive belts to contain whipping action", cond := ["broken belt action could be hazardous"], quote := "Overhead drive belts shall be guarded" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14109 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14109», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14109», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip conveyor with readily accessible emergency stop devices", refs := [⟨UsLaw.Cfr.T30.«s56.14109», "b", some 1⟩], quote := "Emergency stop devices which are located" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14109», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14109», "b/1", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip conveyor with railings positioned to prevent falls", refs := [⟨UsLaw.Cfr.T30.«s56.14109», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s56.14109», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s56.14109», "b/3", some 4⟩], quote := "Are positioned to prevent persons from" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14109», "b/2", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip conveyor with railings capable of withstanding operating conditions", refs := [⟨UsLaw.Cfr.T30.«s56.14109», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s56.14109», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s56.14109», "b/3", some 4⟩], quote := "Will be able to withstand the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14109», "b/3", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "construct and maintain railings so they do not create hazard", refs := [⟨UsLaw.Cfr.T30.«s56.14109», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s56.14109», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s56.14109», "b/2", some 3⟩], quote := "Are constructed and maintained so that" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s56_14110 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14110», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide guards, shields, or devices against flying or falling materials", cond := ["materials from screens, crushers, conveyors present hazard"], quote := "In areas where flying or falling" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14111 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14111», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip slushers with rollers and covers and anchor securely", cond := ["persons exposed to slushing operations"], when := "before slushing operations start", refs := [⟨UsLaw.Cfr.T30.«s56.14111», "c", some 2⟩], quote := "slushers shall be equipped with rollers" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14111», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip slushers over 10 horsepower with backlash guards", exc := ["equipment operator is otherwise protected"], refs := [⟨UsLaw.Cfr.T30.«s56.14111», "c", some 2⟩], quote := "Slushers rated over 10 horsepower" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14111», "c", some 2⟩, rules := [{ kind := .exemption, who := "air tuggers", what := "standard does not apply", cond := ["10 horsepower or less, one drum"], refs := [⟨UsLaw.Cfr.T30.«s56.14111», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s56.14111», "b", some 1⟩], quote := "This standard does not apply to" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s75_1723 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1723»,
+noncomputable def c_s56_14112 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14112»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1723», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1723», "a/1", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip stationary grinding machines with peripheral hoods under 90° opening", exc := ["special bit grinders"], amt := "< 90°", quote := "Peripheral hoods (less than 90° throat" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1723», "a/2", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip stationary grinding machines with adjustable tool rests", exc := ["special bit grinders"], quote := "Adjustable tool rests set as close as" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1723», "a/3", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip stationary grinding machines with safety washers", exc := ["special bit grinders"], quote := "Safety washers" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1723», "b", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "operate grinding wheels within manufacturer specifications", quote := "Grinding wheels shall be operated within the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1723», "c", some 5⟩, rules := [{ kind := .duty, who := "person", what := "wear face shields or goggles when operating grinding wheel", quote := "Face shields or goggles, in good condition" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14112», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14112», "a/1", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "construct and maintain guards to withstand vibration, shock, wear", quote := "Withstand the vibration, shock, and wear" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14112», "a/2", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "construct and maintain guards not to create a hazard", quote := "Not create a hazard by their" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14112», "b", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "keep guards securely in place while machinery operates", exc := ["testing or adjusting requiring removal of guard"], quote := "Guards shall be securely in place" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s56_14113 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14113», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "install backstops or brakes on inclined conveyor drive units", quote := "Backstops or brakes shall be installed" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14114 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14114»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14114», "", none⟩, rules := [{ kind := .duty, who := "equipment provider", what := "install manual master quick-close air valve on pneumatic equipment", cond := ["hazard of uncontrolled movement exists"], quote := "A manual master quick-close type air" },
+        { kind := .duty, who := "equipment operator", what := "keep manual master air valve closed", exc := ["equipment is being operated"], quote := "The valve shall be closed except" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14115 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14115», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14115», "a", some 0⟩, rules := [{ kind := .duty, who := "machine provider", what := "equip stationary grinding machine with peripheral hoods enclosing >=270 degrees", exc := ["special bit grinders"], quote := "Peripheral hoods capable of withstanding the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14115», "b", some 1⟩, rules := [{ kind := .duty, who := "machine operator", what := "set adjustable tool rests within 1/8 inch of wheel", exc := ["special bit grinders"], quote := "Adjustable tool rests set so that" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14115», "c", some 2⟩, rules := [{ kind := .duty, who := "machine provider", what := "equip stationary grinding machine with safety washer on each side", exc := ["special bit grinders"], quote := "A safety washer on each side" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s56_14116 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14116»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14116», "a", some 0⟩, rules := [{ kind := .duty, who := "tool operator", what := "operate hand-held power tools with constant hand or finger pressure", quote := "Power drills, disc sanders, grinders and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14116», "b", some 1⟩, rules := [{ kind := .prohibition, who := "equipment provider", what := "equip circular saws or chain saws with lock-on controls", quote := "Circular saws and chain saws shall" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s56_14130 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14130»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "a/1", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "install ROPS and seat belts on crawler tractors and loaders", refs := [⟨UsLaw.Cfr.T30.«s56.14130», "f/1", some 19⟩], quote := "Crawler tractors and crawler loaders;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "a/2", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "install ROPS and seat belts on graders", refs := [⟨UsLaw.Cfr.T30.«s56.14130», "f/1", some 19⟩], quote := "Graders;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "a/3", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "install ROPS and seat belts on wheel loaders and tractors", refs := [⟨UsLaw.Cfr.T30.«s56.14130», "f/1", some 19⟩], quote := "Wheel loaders and wheel tractors;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "a/4", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "install ROPS and seat belts on scraper tractor portions", refs := [⟨UsLaw.Cfr.T30.«s56.14130», "f/1", some 19⟩], quote := "The tractor portion of semi-mounted scrapers," }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "a/5", some 5⟩, rules := [{ kind := .duty, who := "mine operator", what := "install ROPS and seat belts on skid-steer loaders", refs := [⟨UsLaw.Cfr.T30.«s56.14130», "f/1", some 19⟩], quote := "Skid-steer loaders; and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "a/6", some 6⟩, rules := [{ kind := .duty, who := "mine operator", what := "install ROPS and seat belts on agricultural tractors", refs := [⟨UsLaw.Cfr.T30.«s56.14130», "f/1", some 19⟩], quote := "Agricultural tractors." }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "b/1", some 8⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure ROPS meets SAE J1040 (1986)", refs := [⟨UsLaw.Cfr.T30.«s56.14130», "b/2", some 9⟩], quote := "SAE J1040, “Performance Criteria for" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "b/2", some 9⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure ROPS meets SAE J1194 (1983)", refs := [⟨UsLaw.Cfr.T30.«s56.14130», "b/1", some 8⟩], quote := "SAE J1194, “Roll-Over Protective Structures" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "c/1", some 11⟩, rules := [{ kind := .duty, who := "mine operator", what := "permanently affix label to ROPS identifying manufacturer name, address", refs := [⟨UsLaw.Cfr.T30.«s56.14130», "c/2", some 12⟩, ⟨UsLaw.Cfr.T30.«s56.14130», "c/3", some 13⟩], quote := "The manufacturer's name and address;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "c/2", some 12⟩, rules := [{ kind := .duty, who := "mine operator", what := "permanently affix label to ROPS identifying ROPS model number", refs := [⟨UsLaw.Cfr.T30.«s56.14130», "c/1", some 11⟩, ⟨UsLaw.Cfr.T30.«s56.14130», "c/3", some 13⟩], quote := "The ROPS model number; and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "c/3", some 13⟩, rules := [{ kind := .duty, who := "mine operator", what := "permanently affix label identifying equipment make and model for ROPS", refs := [⟨UsLaw.Cfr.T30.«s56.14130», "c/1", some 11⟩, ⟨UsLaw.Cfr.T30.«s56.14130», "c/2", some 12⟩], quote := "The make and model number of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "d", some 14⟩, rules := [{ kind := .duty, who := "mine operator", what := "install ROPS according to ROPS manufacturer recommendations", quote := "ROPS shall be installed on the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "e/1", some 16⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain ROPS in condition meeting applicable performance requirements", quote := "ROPS shall be maintained in a" },
+        { kind := .duty, who := "manufacturer or professional engineer", what := "recertify damaged ROPS before it is returned to service", cond := ["ROPS subjected to roll-over or loading"], when := "before returned to service", quote := "equipment manufacturer or a registered professional" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "e/2", some 17⟩, rules := [{ kind := .duty, who := "repairer", what := "perform ROPS alterations or repairs only with approval or instructions", quote := "Alterations or repairs on ROPS shall" },
+        { kind := .duty, who := "manufacturer or professional engineer", what := "certify altered or repaired ROPS meets performance requirements", quote := "manufacturer or engineer shall certify that" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "f/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "f/1/i", some 20⟩, rules := [{ kind := .exemption, who := "mobile equipment", what := "section does not apply", cond := ["manufactured prior to July 1, 1969"], quote := "Self-propelled mobile equipment manufactured prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "f/1/ii", some 21⟩, rules := [{ kind := .exemption, who := "over-the-road tractors", what := "section does not apply", cond := ["pull trailers or vans on highways"], quote := "Over-the-road type tractors that pull" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "f/1/iii", some 22⟩, rules := [{ kind := .exemption, who := "mobile equipment", what := "section does not apply", cond := ["only operated by remote control"], quote := "Equipment that is only operated by" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "f/2", some 23⟩, rules := [{ kind := .effect, who := "mobile equipment", what := "deem pre-Oct 24 1988 equipment meeting 30 CFR 56.9088 compliant", refs := [⟨UsLaw.Cfr.T30.«s56.14130», "b", some 7⟩, ⟨UsLaw.Cfr.T30.«s56.14130», "h", some 25⟩], quote := "Self-propelled mobile equipment manufactured prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "g", some 24⟩, rules := [{ kind := .duty, who := "equipment operator", what := "wear seat belts", exc := ["operating grader standing wearing safety line and harness"], quote := "Seat belts shall be worn by" },
+        { kind := .duty, who := "grader operator", what := "wear safety lines and harness", cond := ["operating grader from standing position"], quote := "grader operator shall wear safety lines" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "h", some 25⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide seat belts meeting SAE J386 or SAE J1194", quote := "Seat belts required under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "i", some 26⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain seat belts and replace when necessary", quote := "Seat belts shall be maintained in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14130», "j", some 27⟩, rules := [{ kind := .procedure, who := "public", what := "examine or purchase incorporated publications", quote := "The incorporation by reference of these" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s56_14131 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14131»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14131», "a", some 0⟩, rules := [{ kind := .duty, who := "haulage truck driver", what := "provide and wear seat belts in haulage trucks", quote := "Seat belts shall be provided and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14131», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain seat belts in functional condition and replace when necessary", quote := "Seat belts shall be maintained in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14131», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure seat belts meet SAE J386", quote := "Seat belts required under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14131», "d", some 3⟩, rules := [{ kind := .procedure, who := "public", what := "inspect or purchase incorporated publications", quote := "The incorporation by reference of these" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s56_14132 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14132»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14132», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain manually-operated horns or audible warning devices in functional condition", quote := "Manually-operated horns or other audible warning" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14132», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14132», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide automatic reverse-activated signal alarm on equipment", cond := ["operator has obstructed rear view"], exc := ["using b/1/ii, b/1/iii, b/1/iv, or b/3"], refs := [⟨UsLaw.Cfr.T30.«s56.14132», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "b/3", some 8⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "c", some 9⟩], quote := "An automatic reverse-activated signal alarm;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14132», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide wheel-mounted bell alarm sounding once per three feet", cond := ["operator has obstructed rear view"], exc := ["using b/1/i, b/1/iii, b/1/iv, or b/3"], refs := [⟨UsLaw.Cfr.T30.«s56.14132», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "b/3", some 8⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "c", some 9⟩], quote := "A wheel-mounted bell alarm which sounds" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14132», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide discriminating backup alarm covering obstructed area", cond := ["operator has obstructed rear view"], exc := ["using b/1/i, b/1/ii, b/1/iv, or b/3"], refs := [⟨UsLaw.Cfr.T30.«s56.14132», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "b/3", some 8⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "c", some 9⟩], quote := "A discriminating backup alarm that covers" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14132», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide observer to signal when safe to reverse", cond := ["operator has obstructed rear view"], exc := ["using b/1/i, b/1/ii, b/1/iii, or b/3"], refs := [⟨UsLaw.Cfr.T30.«s56.14132», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "b/3", some 8⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "c", some 9⟩], quote := "An observer to signal when it" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14132», "b/2", some 7⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure backup alarms are audible above surrounding noise level", refs := [⟨UsLaw.Cfr.T30.«s56.14132», "b/1", some 2⟩], quote := "Alarms shall be audible above the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14132», "b/3", some 8⟩, rules := [{ kind := .permission, who := "equipment operator", what := "use automatic reverse-activated strobe light instead of audible alarm", when := "at night", refs := [⟨UsLaw.Cfr.T30.«s56.14132», "b/1", some 2⟩], quote := "An automatic reverse-activated strobe light may" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14132», "c", some 9⟩, rules := [{ kind := .exemption, who := "rail equipment", what := "section does not apply", refs := [⟨UsLaw.Cfr.T30.«s56.14132», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s56.14132», "b/1", some 2⟩], quote := "This standard does not apply to" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s56_14200 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14200», "", none⟩, rules := [{ kind := .duty, who := "equipment operators", what := "sound audible warning or warn persons exposed to hazard", when := "before starting crushers or moving equipment", quote := "sound a warning that is audible" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14201 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14201», "a", some 0⟩, rules := [{ kind := .duty, who := "conveyor operator", what := "visually check that all persons are clear before starting", cond := ["entire length visible from starting switch"], when := "before starting the conveyor", quote := "visually check to make certain that" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14201», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "install and operate visible or audible warning system", cond := ["entire conveyor length not visible"], quote := "system which provides visible or audible" },
+        { kind := .duty, who := "conveyor operator", what := "start conveyor within 30 seconds after warning or regive warning", cond := ["entire conveyor length not visible"], when := "within 30 seconds after warning", quote := "Within 30 seconds after the warning" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s56_14202 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14202», "", none⟩, rules := [{ kind := .prohibition, who := "persons", what := "clean conveyor pulleys manually while conveyor is in motion", when := "while conveyor is in motion", quote := "Pulleys of conveyors shall not be" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14203 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14203», "", none⟩, rules := [{ kind := .prohibition, who := "persons", what := "apply belt dressings manually while belts are in motion", exc := ["using pressurized applicator from outside guards"], when := "while belts are in motion", quote := "Belt dressings shall not be applied" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14204 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14204», "", none⟩, rules := [{ kind := .prohibition, who := "persons", what := "lubricate machinery manually while in motion if hazard exists", cond := ["lubricant application may expose persons"], when := "while in motion", quote := "Machinery or equipment shall not be" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14205 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14205», "", none⟩, rules := [{ kind := .prohibition, who := "persons", what := "use machinery, equipment, or tools beyond intended design capacity", cond := ["use may create a hazard"], quote := "Machinery, equipment, and tools shall not" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14206 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14206»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14206», "a", some 0⟩, rules := [{ kind := .duty, who := "equipment operator", what := "position movable parts in travel mode and secure if required", when := "moving mobile equipment between workplaces", quote := "booms, forks, buckets, beds, and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14206», "b", some 1⟩, rules := [{ kind := .duty, who := "equipment operator", what := "lower dippers, buckets, blades to ground and secure movable parts", when := "mobile equipment unattended or unused", quote := "dippers, buckets and scraper blades shall" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s56_14207 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14207»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14207», "", none⟩, rules := [{ kind := .prohibition, who := "equipment operator", what := "leave mobile equipment unattended without park position and brake", exc := ["controls in park and brake set"], quote := "Mobile equipment shall not be left" },
+        { kind := .duty, who := "equipment operator", what := "chock wheels/tracks or turn into bank when parked on grade", when := "parked on a grade", quote := "wheels or tracks of mobile equipment" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14208 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14208»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14208», "a", some 0⟩, rules := [{ kind := .duty, who := "equipment operator", what := "use visible warning devices when parked equipment creates hazard", cond := ["parked mobile equipment creates a hazard"], quote := "Visible warning devices shall be used" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14208», "b", some 1⟩, rules := [{ kind := .duty, who := "equipment operator", what := "place warning flag at end of projecting loads", exc := ["forklifts"], quote := "warning flag at the end of" },
+        { kind := .duty, who := "equipment operator", what := "place warning light at end of projecting loads", cond := ["conditions of limited visibility"], exc := ["forklifts"], quote := "warning light at the end of" },
+        { kind := .duty, who := "equipment operator", what := "attach flag/lights to end of projection or carry alongside", exc := ["forklifts"], quote := "flag or lights shall be attached" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s56_14209 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14209»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14209», "a", some 0⟩, rules := [{ kind := .duty, who := "equipment operator", what := "use properly sized tow bar or effective control means", quote := "A properly sized tow bar or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14209», "b", some 1⟩, rules := [{ kind := .duty, who := "equipment operator", what := "use safety chain or wire rope with primary rigging", exc := ["steering and braking controlled on towed equipment"], refs := [⟨UsLaw.Cfr.T30.«s56.14209», "c", some 2⟩], quote := "safety chain or wire rope capable" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14209», "c", some 2⟩, rules := [{ kind := .exemption, who := "rail equipment", what := "provision does not apply", refs := [⟨UsLaw.Cfr.T30.«s56.14209», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s56.14209», "b", some 1⟩], quote := "This provision does not apply to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s56_14210 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14210», "a", some 0⟩, rules := [{ kind := .prohibition, who := "equipment operator", what := "swing dippers, buckets, booms, loads over operators' stations", exc := ["operator is outside station or exempt under b"], refs := [⟨UsLaw.Cfr.T30.«s56.14210», "b", some 1⟩], quote := "Dippers, buckets, loading booms, or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14210», "b", some 1⟩, rules := [{ kind := .exemption, who := "equipment operator", what := "section does not apply", cond := ["equipment designed to protect operator"], refs := [⟨UsLaw.Cfr.T30.«s56.14210», "a", some 0⟩], quote := "This section does not apply when" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s56_14211 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14211»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14211», "a", some 0⟩, rules := [{ kind := .prohibition, who := "persons", what := "work on, under, or from raised mobile equipment unsecured", exc := ["equipment blocked or secured against rolling/falling"], quote := "Persons shall not work on top" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14211», "b", some 1⟩, rules := [{ kind := .prohibition, who := "persons", what := "work on, under, or from unsecured raised component", exc := ["component blocked and equipment secured"], quote := "Persons shall not work on top" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14211», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "secure raised component against accidental lowering", cond := ["persons work on or around equipment"], quote := "raised component must be secured to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14211», "d", some 3⟩, rules := [{ kind := .effect, who := "raised component", what := "deem blocked if provided with load-locking or descent-prevention device", refs := [⟨UsLaw.Cfr.T30.«s56.14211», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s56.14211», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s56.14211», "c", some 2⟩], quote := "Under this section, a raised component" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14211», "e", some 4⟩, rules := [{ kind := .duty, who := "repairer", what := "block or mechanically secure raised component of work platform", when := "during repair or maintenance", quote := "Blocking or mechanical securing of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s56_14212 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14212»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14212», "", none⟩, rules := [{ kind := .duty, who := "persons", what := "mechanically guide chains, ropes, and drive belts onto pulleys", exc := ["equipment designed specifically for hand feeding"], quote := "Chains, ropes, and drive belts shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14213 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14213»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14213», "a", some 0⟩, rules := [{ kind := .duty, who := "welder", what := "shield welding operations", cond := ["arc flash could be hazardous"], quote := "Welding operations shall be shielded when" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14213», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure all welding operations are well-ventilated", quote := "All welding operations shall be well-ventilated." }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s56_14214 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14214»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14214», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14214», "a", some 0⟩, rules := [{ kind := .duty, who := "train operator", what := "sound audible warning immediately prior to moving trains", quote := "Immediately prior to moving trains;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14214», "b", some 1⟩, rules := [{ kind := .duty, who := "train operator", what := "sound audible warning approaching persons, crossings, or trains", quote := "When trains approach persons, crossings, other" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14214», "c", some 2⟩, rules := [{ kind := .duty, who := "train operator", what := "sound audible warning where operator's vision is obscured", quote := "Any place where the train operator's" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s56_14215 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14215»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14215», "", none⟩, rules := [{ kind := .duty, who := "train operator", what := "stop completely then move at minimum tram speed", when := "prior to manual coupling or uncoupling", quote := "trains shall be brought to a" },
+        { kind := .prohibition, who := "persons", what := "couple or uncouple cars from inside curves", exc := ["railroad and cars designed without hazard"], quote := "Coupling or uncoupling shall not be" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14216 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14216»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14216», "", none⟩, rules := [{ kind := .prohibition, who := "trolley operator", what := "backpole trolleys", exc := ["inadequate clearance to reverse pole"], quote := "Backpoling of trolleys is prohibited except" },
+        { kind := .duty, who := "trolley operator", what := "backpole only at minimum tram speed", cond := ["backpoling is required"], quote := "it shall be done only at" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14217 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14217»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14217», "", none⟩, rules := [{ kind := .duty, who := "train operator", what := "block parked railcars securely", exc := ["held effectively by brakes"], quote := "Parked railcars shall be blocked securely" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14218 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14218»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14218», "", none⟩, rules := [{ kind := .duty, who := "equipment operator", what := "use adequate chain, cable, or drawbar on adjacent tracks", when := "locomotive moves equipment on adjacent tracks", quote := "chain, cable, or drawbar shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_14219 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.14219»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.14219», "", none⟩, rules := [{ kind := .duty, who := "train operator", what := "bring train to a stop", cond := ["train operator cannot recognize brakeman signals"], when := "train under direction of brakeman", quote := "train operator shall bring the train" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_15001 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.15001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.15001», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide adequate first-aid materials convenient to working areas", quote := "Adequate first-aid materials, including stretchers" },
+        { kind := .duty, who := "mine operator", what := "make water or neutralizing agents available near harmful substances", cond := ["corrosive chemicals or harmful substances present"], quote := "Water or neutralizing agents shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_15002 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.15002»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.15002», "", none⟩, rules := [{ kind := .duty, who := "all persons", what := "wear suitable hard hats", cond := ["falling objects may create a hazard"], quote := "All persons shall wear suitable hard" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_15003 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.15003»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.15003», "", none⟩, rules := [{ kind := .duty, who := "all persons", what := "wear suitable protective footwear", cond := ["hazard exists that could cause foot injury"], quote := "All persons shall wear suitable protective" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_15004 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.15004»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.15004», "", none⟩, rules := [{ kind := .duty, who := "all persons", what := "wear eye protection devices", cond := ["hazard exists that could cause eye injury"], quote := "All persons shall wear safety glasses," }] }],
+    worded := [none] }
+
+noncomputable def c_s56_15005 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.15005»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.15005», "", none⟩, rules := [{ kind := .duty, who := "persons", what := "wear safety belts and lines", cond := ["danger of falling exists"], quote := "Safety belts and lines shall be" },
+        { kind := .duty, who := "second person", what := "tend lifeline when bins, tanks, or dangerous areas entered", cond := ["bins, tanks, or dangerous areas entered"], quote := "a second person shall tend the" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_15006 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.15006»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.15006», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide and maintain special protective equipment and clothing", cond := ["environmental/chemical/radiological/mechanical hazards encountered"], quote := "Special protective equipment and special protective" },
+        { kind := .duty, who := "persons", what := "wear special protective equipment and clothing", cond := ["environmental/chemical/radiological/mechanical hazards encountered"], quote := "and used whenever hazards of process" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_15007 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.15007»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.15007», "", none⟩, rules := [{ kind := .duty, who := "persons", what := "wear protective clothing/equipment and face shields or goggles", when := "welding, cutting, or working with molten metal", quote := "Protective clothing or equipment and face" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_15014 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.15014»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.15014», "", none⟩, rules := [{ kind := .duty, who := "grinder operator", what := "wear face shields or goggles in good condition", when := "operating a grinding wheel", quote := "Face shields or goggles in good" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_15020 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.15020»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.15020», "", none⟩, rules := [{ kind := .duty, who := "persons", what := "wear life jackets or belts", cond := ["danger from falling into water"], quote := "Life jackets or belts shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_16001 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.16001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16001», "", none⟩, rules := [{ kind := .prohibition, who := "persons", what := "stack or store supplies creating tripping or falling hazards", quote := "Supplies shall not be stacked or" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_16002 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.16002»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16002», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16002», "a/1", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip storage facilities with mechanical handling devices", quote := "Equipped with mechanical devices or other" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16002», "a/2", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip storage facilities with safe supply/discharge controls", quote := "Equipped with supply and discharge operating" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16002», "b", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide suitable walkways or passageways around/over facilities", cond := ["persons required to move around facilities"], quote := "suitable walkways or passageways shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16002», "c", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide ladders, platforms, or staging for entry", cond := ["persons enter for maintenance/inspection"], quote := "ladders, platforms, or staging shall be" },
+        { kind := .prohibition, who := "persons", what := "enter facility until flow ceased and equipment locked out", exc := ["material supply/discharge stopped and locked out"], quote := "No person shall enter the facility" },
+        { kind := .duty, who := "entering person", what := "wear safety belt or harness equipped with lifeline", when := "entering facility", quote := "Persons entering the facility shall wear" },
+        { kind := .duty, who := "second person", what := "station near lifeline attachment and constantly adjust tightness", when := "entering facility", quote := "A second person, similarly equipped, shall" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s56_16003 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.16003»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16003», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "store hazardous materials in manner minimizing dangers", quote := "Materials that can create hazards if" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_16004 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.16004»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16004», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "use approved containers for hazardous materials", quote := "Containers holding hazardous materials must be" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_16005 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.16005»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16005», "", none⟩, rules := [{ kind := .duty, who := "persons", what := "secure compressed and liquid gas cylinders safely", quote := "Compressed and liquid gas cylinders shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_16006 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.16006»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16006», "", none⟩, rules := [{ kind := .duty, who := "persons", what := "protect gas cylinder valves with covers or safe location", quote := "Valves on compressed gas cylinders shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_16007 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.16007»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16007», "a", some 0⟩, rules := [{ kind := .duty, who := "hoist operator", what := "attach taglines to suspended loads requiring steadying", cond := ["load may require steadying or guidance"], quote := "Taglines shall be attached to loads" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16007», "b", some 1⟩, rules := [{ kind := .duty, who := "hoist operator", what := "use hitches and slings suitable for the material", quote := "Hitches and slings used to hoist" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s56_16009 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.16009»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16009», "", none⟩, rules := [{ kind := .duty, who := "persons", what := "stay clear of suspended loads", quote := "Persons shall stay clear of suspended" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_16010 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.16010»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16010», "", none⟩, rules := [{ kind := .prohibition, who := "persons", what := "drop material from overhead before clearing and guarding drop area", exc := ["area cleared and guarded or warned"], quote := "material shall not be dropped from" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_16011 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.16011»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16011», "", none⟩, rules := [{ kind := .prohibition, who := "persons", what := "ride hoisted loads or crane hooks", exc := ["method eliminates a greater hazard"], quote := "Persons shall not ride on loads" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_16012 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.16012»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16012», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "store chemical substances to prevent inadvertent contact", cond := ["contact causes violent reaction or harmful fumes"], quote := "Chemical substances, including concentrated acids and" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_16013 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.16013»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16013», "", none⟩, rules := [{ kind := .duty, who := "persons", what := "give suitable warning before pouring or moving molten metal", when := "before pouring or moving molten metal", quote := "Suitable warning shall be given before" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_16014 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.16014»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16014», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16014», "a", some 0⟩, rules := [{ kind := .duty, who := "crane provider", what := "provide operator-carrying overhead cranes with bumpers at rail ends", quote := "Bumpers at each end of each" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16014», "b", some 1⟩, rules := [{ kind := .duty, who := "crane provider", what := "provide crane with automatic switches halting uptravel", quote := "Automatic switches to halt uptravel of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16014», "c", some 2⟩, rules := [{ kind := .duty, who := "crane provider", what := "provide crane with audible warning signals near operator", quote := "Effective audible warning signals within easy" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16014», "d", some 3⟩, rules := [{ kind := .duty, who := "crane provider", what := "provide crane with means to lock out disconnect switch", quote := "A means to lock out the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s56_16015 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.16015»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16015», "", none⟩, rules := [{ kind := .prohibition, who := "persons", what := "work from or travel on crane bridge without footwalks", exc := ["bridge provided with footwalks, toeboards, railings"], quote := "No person shall work from or" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_16016 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.16016»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16016», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16016», "a", some 0⟩, rules := [{ kind := .duty, who := "lift truck operator", what := "operate lift truck with upright tilted back", quote := "Upright tilted back to steady and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16016», "b", some 1⟩, rules := [{ kind := .duty, who := "lift truck operator", what := "operate lift truck with load upgrade on grades exceeding 10%", cond := ["ascending or descending grades over 10%"], quote := "Load in the upgrade position when" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16016», "c", some 2⟩, rules := [{ kind := .prohibition, who := "lift truck operator", what := "raise or lower load enroute", exc := ["minor adjustments"], quote := "Load not raised or lowered enroute" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.16016», "d", some 3⟩, rules := [{ kind := .duty, who := "lift truck operator", what := "operate unloaded lift truck with load-engaging device downgrade", cond := ["traveling unloaded on any grade"], quote := "Load-engaging device downgrade when traveling" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s56_17001 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.17001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.17001», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide sufficient illumination for safe working conditions", scope := "surface structures, paths, walkways, and work areas", quote := "Illumination sufficient to provide safe working" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_18002 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.18002»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.18002», "a", some 0⟩, rules := [{ kind := .duty, who := "competent person designated by the operator", what := "examine each working place for conditions adversely affecting safety or health", when := "at least once each shift before miners begin work", quote := "examine each working place at least once" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.18002», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "promptly notify miners in affected areas and initiate corrective action", quote := "promptly notify miners in any affected areas" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.18002», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person conducting the examination", what := "bring imminent danger conditions to immediate attention of operator", quote := "brought to the immediate attention of the operator" },
+        { kind := .duty, who := "operator", what := "withdraw all persons from affected area until danger is abated", exc := ["persons referred to in section 104(c) Act"], quote := "withdraw all persons from the area affected" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.18002», "b", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "make examination record containing specified details before shift end", quote := "record of each examination shall be made" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.18002», "c", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "include or supplement examination record with date of corrective action", cond := ["condition adversely affecting safety or health is corrected"], quote := "examination record shall include, or be supplemented" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.18002», "d", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "maintain examination records for at least one year", quote := "maintain the examination records for at least" },
+        { kind := .duty, who := "operator", what := "make records available for inspection and provide copy on request", refs := [⟨UsLaw.Cfr.T30.«s56.18002», "b", some 3⟩], quote := "make the records available for inspection" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s75_1724 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1724»,
+noncomputable def c_s56_18006 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.18006»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1724», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip hand-held power tools with constant-pressure controls or safety devices", quote := "Hand-held power tools shall be equipped with" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.18006», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "indoctrinate new employees in safety rules and procedures", quote := "New employees shall be indoctrinated in safety" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1725 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1725»,
+noncomputable def c_s56_18009 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.18009»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1725», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain machinery and equipment in safe operating condition", quote := "Mobile and stationary machinery and equipment shall" },
-        { kind := .duty, who := "mine operator", what := "immediately remove unsafe machinery or equipment from service", quote := "machinery or equipment in unsafe condition shall" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1725», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "operate machinery and equipment only if authorized", quote := "Machinery and equipment shall be operated only" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1725», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "perform repairs or maintenance before power is off and machine blocked", exc := ["machinery motion necessary to make adjustments"], quote := "Repairs or maintenance shall not be performed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1725», "d", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "lubricate machinery manually while in motion", exc := ["equipped with extended fittings or cups"], quote := "Machinery shall not be lubricated manually while" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T30.«s56.18009», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "have competent person in attendance to take charge during emergencies", cond := ["persons are working at the mine"], quote := "competent person designated by the mine operator" }] }],
+    worded := [none] }
 
-noncomputable def c_s75_1726 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1726»,
+noncomputable def c_s56_18010 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.18010»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1726», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "work on or from raised mobile equipment until securely blocked", exc := ["equipment designed as elevated mobile work platforms"], quote := "Men shall not work on or from" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1726», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "work under raised machinery or equipment until securely blocked", quote := "No work shall be performed under machinery" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T30.«s56.18010», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure individual capable of providing first aid is available", when := "on all shifts", quote := "individual capable of providing first aid shall" },
+        { kind := .duty, who := "mine operator", what := "make first aid training available to all interested miners", quote := "First aid training shall be made available" }] }],
+    worded := [none] }
 
-noncomputable def c_s75_1727 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1727»,
+noncomputable def c_s56_18012 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.18012»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1727», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "shift drive belts in motion", exc := ["machines provided with mechanical shifters"], quote := "Drive belts shall not be shifted while" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1727», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "apply belt dressing while belts in motion", exc := ["applicable without endangering a person"], quote := "Belt dressing shall not be applied while" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T30.«s56.18012», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "post emergency telephone numbers at appropriate telephones", quote := "Emergency telephone numbers shall be posted" }] }],
+    worded := [none] }
 
-noncomputable def c_s75_1728 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1728»,
+noncomputable def c_s56_18013 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.18013»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1728», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "guide belts, chains, or ropes onto moving parts with hands", exc := ["slow-moving equipment designed for hand feeding"], quote := "Belts, chains, and ropes shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1728», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "clean conveyor pulleys manually while conveyor is in motion", quote := "Pulleys of conveyors shall not be cleaned" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1728», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "remove spilled coal beneath conveyor drives/tails while in motion", exc := ["removable without endangering persons"], quote := "Coal spilled beneath belt conveyor drives or" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.18013», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide suitable communication system to obtain emergency assistance", scope := "at the mine", quote := "suitable communication system shall be provided" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_18014 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.18014»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.18014», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "make advance arrangements for emergency medical assistance and transportation", quote := "Arrangements shall be made in advance" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_18020 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.18020»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.18020», "", none⟩, rules := [{ kind := .prohibition, who := "mine operator", what := "assign, allow, or require employee to work alone in hazardous area", exc := ["employee can communicate with others, be heard, or seen"], quote := "No employee shall be assigned, or allowed" }] }],
+    worded := [none] }
+
+noncomputable def c_s56_19000 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.19000»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.19000», "a", some 0⟩, rules := [{ kind := .effect, who := "hoists and appurtenances used for hoisting persons", what := "subpart hoisting standards apply", quote := "hoisting standards in this subpart apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.19000», "b", some 1⟩, rules := [{ kind := .effect, who := "wire ropes used to hoist persons with incline surface hoist", what := "standards 56.19021 through 56.19028 apply", refs := [⟨UsLaw.Cfr.T30.«s56.19021», "", none⟩, ⟨UsLaw.Cfr.T30.«s56.19028», "", none⟩], quote := "Standards 56.19021 through 56.19028 apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s56.19000», "c", some 2⟩, rules := [] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s75_1729 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1729»,
+noncomputable def c_s56_19001 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.19001»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1729», "", none⟩, rules := [{ kind := .duty, who := "person", what := "shield welding operations and ventilate area well", quote := "Welding operations shall be shielded and the" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.19001», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide hoists with rated capacities consistent with loads and rope safety", quote := "Hoists shall have rated capacities consistent" }] }],
     worded := [none] }
 
-noncomputable def c_s75_1730 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1730»,
+noncomputable def c_s56_19002 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.19002»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1730», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "construct, install, and maintain pressure vessels per ASME Code Section VIII", quote := "All pressure vessels shall be constructed, installed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1730», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip compressors and receivers with relief valves, gages, and drains", quote := "Compressors and compressed-air receivers shall be equipped" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1730», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "attempt repairs on pressure system before relieving system pressure", quote := "Repairs involving the pressure system of compressors" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1730», "d", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "direct compressed air toward a person at any time", quote := "At no time shall compressed air be" },
-        { kind := .duty, who := "person", what := "take all necessary precautions to protect persons when using compressed air", quote := "all necessary precautions shall be taken to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1730», "e", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "use safety devices at connections of high-pressure hose lines", cond := ["connection failure would create a hazard"], amt := ">= 0.75 inch, >= 100 psi", quote := "Safety chains, suitable locking devices, or automatic" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s75_1731 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1731»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1731», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "immediately repair or replace damaged rollers or components posing fire hazard", quote := "Damaged rollers, or other damaged belt conveyor" },
-        { kind := .duty, who := "mine operator", what := "repair or replace all other damaged rollers or belt conveyor components", quote := "All other damaged rollers, or other damaged" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1731», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "properly align conveyor belts to prevent rubbing", quote := "Conveyor belts must be properly aligned to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1731», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "allow materials contributing to frictional heating in belt conveyor entry", quote := "Materials shall not be allowed in the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1731», "d", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain flame-resistant properties when splicing approved conveyor belt", quote := "Splicing of any approved conveyor belt must" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s75_1732 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1732»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "install proximity detection systems on certain mobile machines", quote := "Operators must install proximity detection systems on" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "equip continuous mining machines manufactured after 2015-03-16 with proximity detection", when := "2015-11-16; placed in service", refs := [⟨UsLaw.Cfr.T30.«s75.1732», "", none⟩], quote := "Continuous mining machines manufactured after March 16" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "meet proximity detection requirements for previously equipped machines", when := "2016-09-16", refs := [⟨UsLaw.Cfr.T30.«s75.1732», "", none⟩], quote := "Continuous mining machines manufactured and equipped with" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "equip continuous mining machines manufactured on or before 2015-03-16", when := "2018-03-16; placed in service", refs := [⟨UsLaw.Cfr.T30.«s75.1732», "", none⟩], quote := "Continuous mining machines manufactured and not equipped" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "b/1", some 5⟩, rules := [{ kind := .duty, who := "proximity detection system", what := "stop tramming or repositioning machine before contacting miner", exc := ["miner is in on-board operator compartment"], quote := "Cause a machine, which is tramming" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "b/2", some 6⟩, rules := [{ kind := .duty, who := "proximity detection system", what := "provide distinguishable audible and visual warnings before stopping machine", quote := "Provide an audible and visual warning signal" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "b/3", some 7⟩, rules := [{ kind := .duty, who := "proximity detection system", what := "provide visual signal on machine indicating proper component functioning", quote := "Provide a visual signal on the machine" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "b/4", some 8⟩, rules := [{ kind := .duty, who := "proximity detection system", what := "prevent machine movement if machine-mounted component malfunctions", exc := ["warning signal given and movement solely to relocate for repair"], quote := "Prevent movement of the machine if any" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "b/5", some 9⟩, rules := [{ kind := .duty, who := "installer", what := "install proximity detection system to prevent electrical interference", quote := "Be installed to prevent interference that adversely" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "b/6", some 10⟩, rules := [{ kind := .duty, who := "installer", what := "have system installed and maintained by trained person", quote := "Be installed and maintained in proper operating" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "c/1", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "designate person to check machine-mounted components and correct defects", refs := [⟨UsLaw.Cfr.T30.«s75.1732», "c/1/i", some 13⟩, ⟨UsLaw.Cfr.T30.«s75.1732», "c/1/ii", some 14⟩, ⟨UsLaw.Cfr.T30.«s75.1732», "c/1/iii", some 15⟩], quote := "Designate a person who must perform a" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "c/1/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "c/1/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "c/1/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "c/2", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "check miner-wearable components and correct defects before shift use", quote := "Check for proper operation of miner-wearable" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "d", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "d/1", some 18⟩, rules := [{ kind := .duty, who := "certified person under § 75.100", what := "certify machine component check and record defects before shift end", refs := [⟨UsLaw.Cfr.T30.«s75.100», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1732», "c/1", some 12⟩], quote := "a certified person under § 75.100" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "d/2", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "record defects and corrective actions from miner-wearable component check", refs := [⟨UsLaw.Cfr.T30.«s75.1732», "c/2", some 16⟩], quote := "Make a record of the defects found" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "d/3", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "record persons trained in proximity detection installation and maintenance", refs := [⟨UsLaw.Cfr.T30.«s75.1732», "b/6", some 10⟩], quote := "Make a record of the persons trained" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "d/4", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "maintain records securely in book or computer system", quote := "Maintain records in a secure book or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1732», "d/5", some 22⟩, rules := [{ kind := .duty, who := "operator", what := "retain records for inspection for at least one year", amt := ">= 1 year", quote := "Retain records for at least one year" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s75_1900 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1900»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1900», "", none⟩, rules := [{ kind := .definition, who := "Diesel fuel tank", what := "closed metal vessel designed for diesel fuel storage or transport", quote := "Diesel fuel tank. A closed metal vessel" },
-        { kind := .definition, who := "Diesel fuel transportation unit", what := "self-propelled or portable wheeled vehicle transporting a diesel fuel tank", quote := "Diesel fuel transportation unit. A self-propelled" },
-        { kind := .definition, who := "Noncombustible material", what := "material serving function for 1 hour under ASTM E119-88 heat", amt := "1 hour", quote := "Noncombustible material. A material that will" },
-        { kind := .definition, who := "Permanent underground diesel fuel storage facility", what := "non-moving facility designed to remain at one location", quote := "Permanent underground diesel fuel storage facility. A" },
-        { kind := .definition, who := "Safety can", what := "approved metal container of nominal 5-gallon capacity for fuel", amt := "5 gallons", quote := "Safety can. A metal container intended" },
-        { kind := .definition, who := "Temporary underground diesel fuel storage area", what := "mine area for short-term fuel storage moving with mining", quote := "Temporary underground diesel fuel storage area. An" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.19002», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "anchor hoists securely", quote := "Hoists shall be anchored securely." }] }],
     worded := [none] }
 
-noncomputable def c_s75_1901 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1901»,
+noncomputable def c_s56_19003 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.19003»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1901», "a", some 0⟩, rules := [{ kind := .prohibition, who := "mine operator", what := "use underground diesel equipment without compliant diesel fuel", amt := "<= 0.05 percent, >= 100 °F", scope := "underground", quote := "Diesel-powered equipment shall be used underground only" },
-        { kind := .duty, who := "mine operator", what := "provide fuel compliance evidence to authorized representative upon request", quote := "the mine operator shall provide to an" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1901», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "add flammable liquids to diesel fuel used underground", scope := "underground", quote := "Flammable liquids shall not be added to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1901», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "use unregistered diesel fuel additives in underground equipment", scope := "underground", quote := "Only diesel fuel additives that have been" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s75_1902 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1902»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "a/1", some 1⟩, rules := [{ kind := .permission, who := "mine operator", what := "store diesel fuel in tanks in permanent storage facilities", refs := [⟨UsLaw.Cfr.T30.«s75.1902», "a", some 0⟩], quote := "Diesel fuel tanks in permanent underground diesel" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "a/2", some 2⟩, rules := [{ kind := .permission, who := "mine operator", what := "store fuel in transportation unit tanks in designated areas", refs := [⟨UsLaw.Cfr.T30.«s75.1902», "a", some 0⟩], quote := "Diesel fuel tanks on diesel fuel transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "a/3", some 3⟩, rules := [{ kind := .permission, who := "mine operator", what := "store diesel fuel in safety cans", refs := [⟨UsLaw.Cfr.T30.«s75.1902», "a", some 0⟩], quote := "Safety cans" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "b", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "limit stationary diesel storage capacity to 1000 gallons", amt := "<= 1000 gallons", quote := "total capacity of stationary diesel fuel tanks" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "c/1", some 6⟩, rules := [{ kind := .duty, who := "mine operator", what := "allow only one temporary fuel storage area per section", amt := "1", quote := "Only one temporary underground diesel fuel storage" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "c/2/i", some 8⟩, rules := [{ kind := .duty, who := "mine operator", what := "locate temporary fuel storage area within 500 feet of loading", amt := "<= 500 feet", quote := "Within 500 feet of the loading" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "c/2/ii", some 9⟩, rules := [{ kind := .duty, who := "mine operator", what := "locate temporary fuel storage within 500 feet of projected loading", amt := "<= 500 feet", quote := "Within 500 feet of the projected" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "c/2/iii", some 10⟩, rules := [{ kind := .duty, who := "mine operator", what := "locate temporary storage within 500 feet of last loading point", amt := "<= 500 feet", quote := "Within 500 feet of the last" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "c/3", some 11⟩, rules := [{ kind := .prohibition, who := "mine operator", what := "park more than one fuel transportation unit in temporary area", amt := "<= 1", quote := "No more than one diesel fuel transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "d/1", some 13⟩, rules := [{ kind := .duty, who := "mine operator", what := "locate fuel storage facilities at least 100 feet from hazards", amt := ">= 100 feet", quote := "At least 100 feet from shafts" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "d/2", some 14⟩, rules := [{ kind := .duty, who := "mine operator", what := "locate fuel storage facilities at least 25 feet from power sources", amt := ">= 25 feet", quote := "At least 25 feet from trolley" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "d/3", some 15⟩, rules := [{ kind := .duty, who := "mine operator", what := "locate fuel storage in area protected from mobile equipment", quote := "In a location that is protected from" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1902», "e", some 16⟩, rules := [{ kind := .prohibition, who := "mine operator", what := "locate permanent diesel fuel storage facility within primary escapeway", quote := "Permanent underground diesel fuel storage facilities must" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s75_1903 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1903»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "a/1", some 1⟩, rules := [{ kind := .duty, who := "underground diesel fuel storage facilities", what := "be constructed of noncombustible materials", quote := "Constructed of noncombustible materials, including floors" },
-        { kind := .duty, who := "mine operators", what := "cover exposed coal with noncombustible materials", scope := "fuel storage areas", quote := "Exposed coal within fuel storage areas" },
-        { kind := .duty, who := "mine operators", what := "tightly seal bulkheads built or covered noncombustible", cond := ["bulkheads are used"], quote := "bulkheads are used they must be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "a/2", some 2⟩, rules := [{ kind := .duty, who := "underground diesel fuel storage facilities", what := "have self-closing doors or automatic enclosure", quote := "Provided with either self-closing doors or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "a/3", some 3⟩, rules := [{ kind := .duty, who := "underground diesel fuel storage facilities", what := "have personnel enter and exit means after closure", quote := "Provided with a means for personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "a/4", some 4⟩, rules := [{ kind := .duty, who := "underground diesel fuel storage facilities", what := "be ventilated with coursed intake air", refs := [⟨UsLaw.Cfr.T30.«s75.333», "e", some 16⟩], quote := "Ventilated with intake air that is" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "a/5", some 5⟩, rules := [{ kind := .duty, who := "underground diesel fuel storage facilities", what := "have automatic fire suppression system", refs := [⟨UsLaw.Cfr.T30.«s75.1912», "", none⟩], quote := "Equipped with an automatic fire suppression" },
-        { kind := .duty, who := "underground diesel fuel storage facilities", what := "have automatic fire suppression actuate automatic enclosure", quote := "Actuation of the automatic fire suppression" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "a/6", some 6⟩, rules := [{ kind := .duty, who := "underground diesel fuel storage facilities", what := "contain 150 percent maximum fuel storage capacity", amt := "150 percent", quote := "containment capable of holding 150 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "a/7", some 7⟩, rules := [{ kind := .duty, who := "underground diesel fuel storage facilities", what := "have competent concrete floor or equivalent", quote := "Provided with a competent concrete floor" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "b/1", some 9⟩, rules := [{ kind := .duty, who := "mine operators", what := "provide rock dust and two ABC fire extinguishers", exc := ["provided with three ABC extinguishers"], amt := "240 pounds", quote := "Equipped with at least 240 pounds" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "b/2", some 10⟩, rules := [{ kind := .duty, who := "mine operators", what := "provide three portable ABC fire extinguishers", exc := ["rock dust and two extinguishers provided"], quote := "Provided with three portable multipurpose dry" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "b/3", some 11⟩, rules := [{ kind := .duty, who := "underground diesel fuel storage facilities", what := "have conspicuous markings designating diesel fuel storage", quote := "Identified with conspicuous markings designating diesel" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "b/4", some 12⟩, rules := [{ kind := .duty, who := "underground diesel fuel storage facilities", what := "be maintained to prevent water accumulation", quote := "Maintained to prevent the accumulation of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "c", some 13⟩, rules := [{ kind := .prohibition, who := "anyone", what := "perform welding or cutting within 50 feet", exc := ["performed under paragraph (d)"], amt := "50 feet", refs := [⟨UsLaw.Cfr.T30.«s75.1903», "d", some 14⟩], quote := "shall not be performed within 50" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "d", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "d/1", some 15⟩, rules := [{ kind := .prohibition, who := "anyone", what := "cut or weld diesel containers before purging and venting", quote := "Cutting or welding shall not be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1903», "d/2", some 16⟩, rules := [{ kind := .prohibition, who := "anyone", what := "introduce diesel fuel before metal cools to ambient", quote := "Diesel fuel shall not be allowed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s75_1904 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1904»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "a/1", some 1⟩, rules := [{ kind := .duty, who := "underground diesel fuel tanks", what := "have steel walls minimum 3/16-inch or equivalent", amt := "3/16-inch", quote := "Have steel walls of a minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "a/2", some 2⟩, rules := [{ kind := .duty, who := "underground diesel fuel tanks", what := "be protected from corrosion", quote := "Be protected from corrosion" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "a/3", some 3⟩, rules := [{ kind := .duty, who := "underground diesel fuel tanks", what := "be seamless or have liquid tight welded seams", quote := "Be of seamless construction or have" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "a/4", some 4⟩, rules := [{ kind := .duty, who := "underground diesel fuel tanks", what := "not leak", quote := "Not leak" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "a/5", some 5⟩, rules := [{ kind := .duty, who := "stationary diesel fuel tanks", what := "be supported noncombustible at least 12 inches above floor", amt := "12 inches", scope := "permanent underground diesel fuel storage facilities", quote := "be placed on supports constructed of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "b/1", some 7⟩, rules := [{ kind := .duty, who := "underground diesel fuel tanks", what := "have emergency venting opening at pressure at most 2.5 psi", amt := "2.5 psi", quote := "Devices for emergency venting designed to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "b/1/i", some 8⟩, rules := [{ kind := .duty, who := "diesel fuel tanks", what := "have emergency venting area equivalent to 5-inch pipe", cond := ["capacity exceeds 500 gallons"], amt := "500 gallons, 5 inches", quote := "Tanks with a capacity greater than" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "b/1/ii", some 9⟩, rules := [{ kind := .duty, who := "diesel fuel tanks", what := "have emergency venting area equivalent to 4-inch pipe", cond := ["capacity 500 gallons or less"], amt := "500 gallons, 4 inches", quote := "Tanks with a capacity of 500" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "b/2", some 10⟩, rules := [{ kind := .duty, who := "stationary diesel fuel tanks", what := "have tethered or self-closing caps", scope := "permanent underground diesel fuel storage facilities", quote := "Tethered or self-closing caps for stationary" },
-        { kind := .duty, who := "diesel fuel transportation unit tanks", what := "have self-closing caps", quote := "self-closing caps for diesel fuel tanks" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "b/3", some 11⟩, rules := [{ kind := .duty, who := "underground diesel fuel tanks", what := "have vents at least fill connection size and 1.25-inch", amt := "1 1/4 inch", quote := "Vents to permit the free discharge" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "b/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "b/4/i", some 13⟩, rules := [{ kind := .duty, who := "underground diesel fuel tanks", what := "have liquid tight openings conspicuously marked with function", quote := "Identified by conspicuous markings that specify" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "b/4/ii", some 14⟩, rules := [{ kind := .duty, who := "underground diesel fuel tanks", what := "have liquid tight openings closed when not in use", quote := "Closed when not in use" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "b/5", some 15⟩, rules := [{ kind := .duty, who := "underground diesel fuel tanks", what := "have vent pipes draining toward tank without sagging", quote := "Vent pipes that drain toward the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "b/6", some 16⟩, rules := [{ kind := .duty, who := "underground diesel fuel tanks", what := "have shutoff valves close to shell on flow connections", quote := "Shutoff valves located as close as" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "b/7", some 17⟩, rules := [{ kind := .duty, who := "underground diesel fuel tanks", what := "have heat-actuated automatic closing valve on withdrawal connections", quote := "An automatic closing, heat-actuated valve on" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "c", some 18⟩, rules := [{ kind := .duty, who := "underground diesel fuel tanks", what := "have liquid tight tethered or self-closing caps kept closed", cond := ["provided with openings for manual gauging"], exc := ["open for gauging"], quote := "liquid tight, tethered or self-closing" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "d", some 19⟩, rules := [{ kind := .duty, who := "underground diesel fuel tanks", what := "have surfaces and components protected against collision damage", quote := "Surfaces of the tank and its" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "e", some 20⟩, rules := [{ kind := .duty, who := "mine operators", what := "test tanks and components for leakage before service", exc := ["connected directly to piping systems"], quote := "tanks and their associated components must" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "f", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "f/1", some 22⟩, rules := [{ kind := .duty, who := "safety cans", what := "have nominal capacity 5 gallons or less", amt := "5 gallons", quote := "Limited to a nominal capacity of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "f/2", some 23⟩, rules := [{ kind := .duty, who := "safety cans", what := "have flexible or rigid nozzle on valved spout", quote := "Equipped with a flexible or rigid" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "f/3", some 24⟩, rules := [{ kind := .duty, who := "safety cans", what := "have vent valve opening and closing with pouring valve", quote := "Provided with a vent valve designed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1904», "f/4", some 25⟩, rules := [{ kind := .duty, who := "safety cans", what := "safely relieve internal pressure when exposed to fire", quote := "Designed so that they will safely" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s75_1905 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1905»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operators", what := "refuel underground diesel equipment only from designated sources", quote := "may be refueled only from safety" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905», "b/1", some 2⟩, rules := [{ kind := .duty, who := "mine operators", what := "dispense non-can fuel via gravity hose with self-closing nozzle", cond := ["dispensed by gravity feed"], quote := "Gravity feed with a hose equipped" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905», "b/2", some 3⟩, rules := [{ kind := .duty, who := "mine operators", what := "dispense non-can fuel via manual pump self-closing nozzle hose", cond := ["dispensed by manual pump"], quote := "A manual pump with a hose" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "mine operators", what := "provide accessible emergency shutoff switch for each nozzle", cond := ["dispensed by powered pump"], quote := "An accessible emergency shutoff switch for" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "mine operators", what := "provide powered pump hose with self-closing unlatched nozzle", cond := ["dispensed by powered pump"], quote := "A hose equipped with a self-closing" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905», "b/3/iii", some 7⟩, rules := [{ kind := .duty, who := "mine operators", what := "provide powered pump anti-siphoning device", cond := ["dispensed by powered pump"], quote := "An anti-siphoning device" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905», "c", some 8⟩, rules := [{ kind := .prohibition, who := "anyone", what := "dispense diesel fuel using compressed gas", quote := "Diesel fuel must not be dispensed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905», "d", some 9⟩, rules := [{ kind := .prohibition, who := "anyone", what := "dispense diesel fuel to equipment while engine running", quote := "equipment while the equipment engine is" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905», "e", some 10⟩, rules := [{ kind := .duty, who := "mine operators", what := "shut off powered pumps when fuel not being dispensed", quote := "Powered pumps shall be shut off" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s75_1905_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1905-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905-1», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operators", what := "design and operate surface diesel piping as dry systems", exc := ["automatic shutdown and alarm system incorporated"], quote := "designed and operated as dry systems" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905-1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905-1», "b/1", some 2⟩, rules := [{ kind := .duty, who := "mine operators", what := "ensure diesel piping withstands working pressures and stresses", quote := "Capable of withstanding working pressures and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905-1», "b/2", some 3⟩, rules := [{ kind := .duty, who := "mine operators", what := "ensure diesel piping withstands four times static pressures", amt := "4 times", quote := "Capable of withstanding four times" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905-1», "b/3", some 4⟩, rules := [{ kind := .duty, who := "mine operators", what := "ensure diesel piping valves and fittings compatible with fuel", quote := "Compatible with diesel fuel" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905-1», "b/4", some 5⟩, rules := [{ kind := .duty, who := "mine operators", what := "maintain piping valves and fittings to prevent leakage", quote := "Maintained in a manner that prevents" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905-1», "c", some 6⟩, rules := [{ kind := .duty, who := "mine operators", what := "install manual shutoff valves at surface and underground points", quote := "Pipelines must have manual shutoff valves" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905-1», "d", some 7⟩, rules := [{ kind := .duty, who := "mine operators", what := "locate shutoff valves every 300 feet", cond := ["lines not buried sufficiently to protect"], amt := "300 feet", quote := "shutoff valves must be located every" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905-1», "e", some 8⟩, rules := [{ kind := .duty, who := "mine operators", what := "install shutoff valves at each branch line join", quote := "Shutoff valves must be installed at" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905-1», "f", some 9⟩, rules := [{ kind := .duty, who := "mine operators", what := "provide automatic means preventing unintentional surface diesel transfer", quote := "An automatic means must be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905-1», "g", some 10⟩, rules := [{ kind := .duty, who := "mine operators", what := "use surface piping only to transport diesel to storage", scope := "permanent underground diesel fuel storage facility", quote := "shall only be used to transport" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905-1», "h", some 11⟩, rules := [{ kind := .prohibition, who := "anyone", what := "locate diesel fuel piping in borehole with electric cables", quote := "must not be located in a" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905-1», "i", some 12⟩, rules := [{ kind := .prohibition, who := "anyone", what := "locate entry piping on same side as electric cables", quote := "not be located on the same" },
-        { kind := .duty, who := "mine operators", what := "provide guarding where piping crosses electric cables or lines", cond := ["piping crosses electric cables or lines"], quote := "guarding must be provided to prevent" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1905-1», "j", some 13⟩, rules := [{ kind := .duty, who := "mine operators", what := "protect and locate diesel piping to prevent physical damage", quote := "protected and located to prevent physical" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s75_1906 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1906»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1906», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operators", what := "transport diesel fuel only via transportation units or cans", quote := "transported only by diesel fuel transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1906», "b", some 1⟩, rules := [{ kind := .prohibition, who := "anyone", what := "transport more than one safety can on vehicle", amt := "1 safety can", quote := "No more than one safety can" },
-        { kind := .duty, who := "mine operators", what := "protect safety can from damage during transport", quote := "The can must be protected from" },
-        { kind := .duty, who := "mine operators", what := "store all other safety cans in permanent storage facilities", scope := "permanent underground diesel fuel storage facilities", quote := "All other safety cans must be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1906», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operators", what := "promptly remove leaking safety cans from mine", quote := "Safety cans that leak must be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1906», "d", some 3⟩, rules := [{ kind := .duty, who := "mine operators", what := "conspicuously mark transportation unit tanks and cans as diesel", quote := "conspicuously marked as containing diesel fuel" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1906», "e", some 4⟩, rules := [{ kind := .duty, who := "diesel fuel transportation units", what := "transport no more than 500 gallons at a time", amt := "500 gallons", quote := "transport no more than 500 gallons" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1906», "f", some 5⟩, rules := [{ kind := .duty, who := "diesel fuel transportation units", what := "have fixed tanks with total capacity at most 500 gallons", amt := "500 gallons", quote := "permanently fixed to the unit and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1906», "g", some 6⟩, rules := [{ kind := .duty, who := "non-self-propelled transportation units", what := "have fire suppression device meeting fire protection rules", cond := ["equipped with electrical dispensing components connected"], refs := [⟨UsLaw.Cfr.T30.«s75.1107-3», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1107-6», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1107-8», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1107-16», "", none⟩], quote := "protected by a fire suppression device" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1906», "h", some 7⟩, rules := [{ kind := .duty, who := "diesel fuel transportation units", what := "have two ABC fire extinguishers on opposing vehicle sides", amt := "2 fire extinguishers", quote := "at least two multipurpose, dry chemical" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1906», "i", some 8⟩, rules := [{ kind := .duty, who := "diesel fuel transportation units", what := "park only in permanent facilities or temporary areas", when := "not in use", quote := "parked only in permanent underground diesel" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1906», "j", some 9⟩, rules := [{ kind := .duty, who := "mine operators", what := "follow trolley wire safety requirements", cond := ["unit within 12 inches of trolley wire"], amt := "12 inches", refs := [⟨UsLaw.Cfr.T30.«s75.1003-2», "", none⟩], quote := "the requirements of § 75.1003-2 must" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1906», "k", some 10⟩, rules := [{ kind := .prohibition, who := "anyone", what := "transport diesel fuel on mantrips or conveyor belts", quote := "not be transported on or with" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1906», "l", some 11⟩, rules := [{ kind := .duty, who := "mine operators", what := "store and handle diesel fuel under sections 75.1902-75.1906", when := "as of November 25, 1997", refs := [⟨UsLaw.Cfr.T30.«s75.1902», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1906», "", none⟩], quote := "stored and handled in accordance with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s75_1907 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1907»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1907», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operators", what := "approve permissible diesel-powered equipment under part 36", when := "as of November 25, 1996", quote := "approved under part 36 of this" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1907», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1907», "b/1", some 2⟩, rules := [{ kind := .duty, who := "mine operators", what := "provide part 36 diesel equipment with temperature-limiting system", when := "as of April 25, 1997", quote := "have a safety component system that" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1907», "b/2", some 3⟩, rules := [{ kind := .duty, who := "mine operators", what := "provide part 36 diesel equipment fire suppression and extinguisher", when := "as of November 25, 1999", refs := [⟨UsLaw.Cfr.T30.«s75.1911», "", none⟩], quote := "automatic or manual fire suppression system" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1907», "b/3", some 4⟩, rules := [{ kind := .duty, who := "mine operators", what := "provide part 36 diesel equipment compliant brake system", when := "as of November 25, 1999", refs := [⟨UsLaw.Cfr.T30.«s75.1909», "b/6", some 28⟩, ⟨UsLaw.Cfr.T30.«s75.1909», "b/7", some 29⟩, ⟨UsLaw.Cfr.T30.«s75.1909», "b/8", some 30⟩, ⟨UsLaw.Cfr.T30.«s75.1909», "c", some 31⟩, ⟨UsLaw.Cfr.T30.«s75.1909», "d", some 38⟩, ⟨UsLaw.Cfr.T30.«s75.1909», "e", some 39⟩], quote := "brake system that meets the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1907», "b/4", some 5⟩, rules := [{ kind := .duty, who := "mine operators", what := "determine particulate index and dilution air quantity for equipment", when := "as of November 25, 1997", quote := "particulate index and dilution air quantity" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1907», "b/5", some 6⟩, rules := [{ kind := .duty, who := "permissible diesel-powered equipment", what := "incorporate approved subpart F power package", cond := ["manufactured on or after November 25, 1999", "used in underground coal mine"], quote := "incorporate a power package approved in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1907», "c", some 7⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "meet design and performance requirements of 75.1909 and 75.1910", exc := ["special category equipment under 75.1908(d)"], when := "as of November 25, 1999", refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩, ⟨UsLaw.Cfr.T30.«s75.1909», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1910», "", none⟩], quote := "shall meet the requirements of §§" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s75_1908 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1908»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1908», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1908», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Heavy-duty diesel-powered equipment", what := "equipment cutting or moving rock or coal", quote := "Equipment that cuts or moves rock" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1908», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Heavy-duty diesel-powered equipment", what := "equipment performing drilling or bolting functions", quote := "Equipment that performs drilling or bolting" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1908», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Heavy-duty diesel-powered equipment", what := "equipment moving longwall components", quote := "Equipment that moves longwall components" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1908», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Heavy-duty diesel-powered equipment", what := "self-propelled diesel fuel transportation or lube units", quote := "Self-propelled diesel fuel transportation units and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1908», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Heavy-duty diesel-powered equipment", what := "machines transporting portable diesel or lube units", quote := "Machines used to transport portable diesel" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1908», "b", some 6⟩, rules := [{ kind := .definition, who := "Light-duty diesel-powered equipment", what := "diesel-powered equipment not meeting criteria of paragraph (a)", refs := [⟨UsLaw.Cfr.T30.«s75.1908», "a", some 0⟩], quote := "any diesel-powered equipment that does not" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1908», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1908», "c/1", some 8⟩, rules := [{ kind := .definition, who := "attended equipment", what := "machine or device operated by a miner", quote := "machine or device operated by a" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1908», "c/2", some 9⟩, rules := [{ kind := .definition, who := "attended equipment", what := "machine mounted within direct line of sight within 500 feet", amt := "500 feet", quote := "mounted in the direct line of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩, rules := [{ kind := .permission, who := "mine operators", what := "use diesel ambulances and firefighting equipment under plan", refs := [⟨UsLaw.Cfr.T30.«s75.1502», "", none⟩], quote := "may be used underground only in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s75_1909 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1909»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/1", some 1⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "have approved engine with recommended air filter and indicator", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "An engine approved under subpart E" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/2", some 2⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "have accessible portable ABC fire extinguisher protected from damage", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "At least one portable multipurpose dry" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "have fuel tank and fuel lines that do not leak", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "fuel tank and fuel lines that" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "have substantial fuel tank protected against collision damage", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "fuel tank that is substantially constructed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "have tank vent maintaining atmospheric pressure without splashing", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "vent opening that maintains atmospheric pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/3/iv", some 7⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "have self-closing filler cap on fuel tank", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "self-closing filler cap on the fuel" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/3/v", some 8⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "locate fuel tank, filler, and vent away from hot surfaces", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "fuel tank, filler and vent must" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/3/vi", some 9⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "use steel-wire reinforced, fire-resistant synthetic, or metal fuel piping", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "Fuel line piping must be either" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/3/vii", some 10⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "clamp fuel line piping", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "Fuel line piping must be clamped" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/3/viii", some 11⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "locate primary fuel lines so leaks avoid hot surfaces", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "Primary fuel lines must be located" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/3/ix", some 12⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "separate fuel lines from electrical wiring and protect from damage", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "fuel lines must be separated from" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/3/x", some 13⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "install manual shutoff valve in fuel system near tank", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "manual shutoff valve must be installed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/3/xi", some 14⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "provide water separator and fuel filters", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "water separator and fuel filter(s) must" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/4", some 15⟩, rules := [{ kind := .duty, who := "air-cooled diesel engines", what := "have sensor monitoring cylinder head temperature and visual warning", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "sensor to monitor the temperature and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/5", some 16⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "provide guarding for lines near rotating parts or shafts", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "Guarding to protect fuel, hydraulic, and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/6", some 17⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "locate hydraulic components to prevent spillage contacting hot surfaces", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "Hydraulic tanks, fillers, vents, and lines" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/7", some 18⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "mount reflectors or warning lights visible in all directions", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "Reflectors or warning lights mounted on" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/8", some 19⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "direct exhaust gas away from operators and combustible components", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "means to direct exhaust gas away" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/9", some 20⟩, rules := [{ kind := .duty, who := "personnel-elevating work platforms", what := "provide means preventing uncontrolled descent", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "means to prevent unintentional free and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "a/10", some 21⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "provide means preventing line spray ignition on exhaust components", exc := ["special category equipment under 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "means to prevent the spray from" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "b", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "b/1", some 23⟩, rules := [{ kind := .duty, who := "self-propelled nonpermissible diesel equipment", what := "ensure no articulation-causing stored hydraulic energy exists after shutdown", quote := "means to ensure that no stored" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "b/2", some 24⟩, rules := [{ kind := .duty, who := "fluid power transmission vehicles", what := "have neutral start preventing movement during engine cranking", quote := "neutral start feature which ensures that" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "b/3", some 25⟩, rules := [{ kind := .duty, who := "wheeled nonpermissible diesel vehicles", what := "have controls oriented like automobile controls", cond := ["equipped with steering wheel, brake, and accelerator"], quote := "controls which are of automobile orientation" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "b/4", some 26⟩, rules := [{ kind := .duty, who := "self-propelled nonpermissible diesel equipment", what := "provide audible warning device conveniently near operator", quote := "audible warning device conveniently located near" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "b/5", some 27⟩, rules := [{ kind := .duty, who := "self-propelled nonpermissible diesel equipment", what := "provide and maintain lights on both equipment ends", quote := "Lights provided and maintained on both" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "b/6", some 28⟩, rules := [{ kind := .duty, who := "self-propelled nonpermissible diesel equipment", what := "have service brakes acting on all wheels surviving single failure", exc := ["failure of brake actuation pedal"], quote := "Service brakes that act on each" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "b/7", some 29⟩, rules := [{ kind := .duty, who := "self-propelled nonpermissible diesel equipment", what := "have service brakes stopping loaded vehicle on maximum grade", quote := "bring the fully loaded vehicle to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "b/8", some 30⟩, rules := [{ kind := .prohibition, who := "anyone", what := "install fluid-column trapping brake device", exc := ["trapped fluid releases when operator leaves brake"], quote := "No device that traps a column" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "c", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "c/1", some 32⟩, rules := [{ kind := .duty, who := "supplemental braking systems", what := "engage automatically within 5 seconds of engine shutdown", amt := "5 seconds", quote := "Engages automatically within 5 seconds of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "c/2", some 33⟩, rules := [{ kind := .duty, who := "supplemental braking systems", what := "stop fully loaded equipment on maximum operating grade", quote := "Safely brings the equipment when fully" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "c/3", some 34⟩, rules := [{ kind := .duty, who := "supplemental braking systems", what := "hold equipment stationary despite contraction, energy loss, or leakage", quote := "Holds the equipment stationary, despite any" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "c/4", some 35⟩, rules := [{ kind := .duty, who := "supplemental braking systems", what := "release only by manual control operating no other function", quote := "Releases only by a manual control" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "c/5", some 36⟩, rules := [{ kind := .duty, who := "supplemental braking systems", what := "have operator compartment controls to apply, release, and reengage", quote := "means in the equipment operator's compartment" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "c/6", some 37⟩, rules := [{ kind := .duty, who := "supplemental braking systems", what := "ensure brake released before tramming and fully released while tramming", quote := "ensure that the supplemental braking system" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "d", some 38⟩, rules := [{ kind := .duty, who := "self-propelled nonpermissible light-duty equipment", what := "have parking brake holding loaded equipment on maximum grade", exc := ["rail-mounted equipment"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "b", some 6⟩], quote := "provided with a parking brake that" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "e", some 39⟩, rules := [{ kind := .duty, who := "equipment operators", what := "apply supplemental and park brakes", exc := ["operator at controls", "disabled equipment moving"], refs := [⟨UsLaw.Cfr.T30.«s75.1909», "c", some 31⟩, ⟨UsLaw.Cfr.T30.«s75.1909», "d", some 38⟩], quote := "required by paragraphs (c) and (d)" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "f", some 40⟩, rules := [{ kind := .duty, who := "self-propelled personnel-elevating work platforms", what := "ensure parking brake released before tramming and kept released", quote := "ensure that the parking braking system" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "g", some 41⟩, rules := [{ kind := .duty, who := "nonpermissible diesel-powered equipment", what := "have power package approved under part 7 subpart F", cond := ["discharges exhaust directly into return air course"], quote := "provided with a power package approved" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "h", some 42⟩, rules := [{ kind := .duty, who := "self-propelled heavy-duty diesel equipment", what := "have automatic fire suppression system meeting 75.1911", refs := [⟨UsLaw.Cfr.T30.«s75.1908», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s75.1911», "", none⟩], quote := "automatic fire suppression system meeting the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "i", some 43⟩, rules := [{ kind := .duty, who := "self-propelled light-duty diesel equipment", what := "have automatic or manual fire suppression system meeting 75.1911", refs := [⟨UsLaw.Cfr.T30.«s75.1908», "b", some 6⟩, ⟨UsLaw.Cfr.T30.«s75.1911», "", none⟩], quote := "automatic or manual fire suppression system" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "j", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "j/1", some 45⟩, rules := [{ kind := .duty, who := "non-self-propelled nonpermissible equipment", what := "have means to prevent inadvertent movement when parked", quote := "means to prevent inadvertent movement of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "j/2", some 46⟩, rules := [{ kind := .duty, who := "non-self-propelled nonpermissible equipment", what := "have secondary safety connections when being towed", quote := "Safety chains or other suitable secondary" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1909», "j/3", some 47⟩, rules := [{ kind := .duty, who := "non-self-propelled nonpermissible equipment", what := "have automatic fire suppression system meeting 75.1911", refs := [⟨UsLaw.Cfr.T30.«s75.1911», "", none⟩], quote := "automatic fire suppression system meeting the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47] }
-
-noncomputable def c_s75_1910 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1910»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "conform equipment electrical systems to specified requirements", exc := ["equipment under § 75.1908(d)"], refs := [⟨UsLaw.Cfr.T30.«s75.1908», "d", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide overload and short circuit protection", refs := [⟨UsLaw.Cfr.T30.«s75.518», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.518-1», "", none⟩], quote := "Overload and short circuit protection must" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "protect battery-to-starter conductor against short circuit", quote := "Each electric conductor from the battery" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "protect battery-to-generator branch circuit against short circuit", quote := "Each branch circuit conductor connected" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "d", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip electrical system with non-automatic-resetting circuit-interrupting device", quote := "The electrical system shall be equipped" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "e", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "protect each motor and charging generator with overcurrent device", quote := "Each motor and charging generator must" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "f", some 5⟩, rules := [{ kind := .duty, who := "mine operator", what := "insulate ungrounded conductors to meet heat, oil, and standards", refs := [⟨UsLaw.Cfr.T30.«s75.513», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.513-1», "", none⟩], quote := "Each ungrounded conductor must have insulation" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "g", some 6⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide adequate mechanical protection for all wiring", quote := "All wiring must have adequate mechanical" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "h", some 7⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove sharp edges and protect battery box cable insulation", quote := "Sharp edges and corners must be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "i", some 8⟩, rules := [{ kind := .duty, who := "mine operator", what := "bush holes, use fittings, and reinsulate splices", quote := "When insulated wires other than cables" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "j", some 9⟩, rules := [{ kind := .duty, who := "mine operator", what := "secure and protect battery and provide flame-resistant connection insulation", quote := "The battery must be secured to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "k", some 10⟩, rules := [{ kind := .duty, who := "mine operator", what := "construct battery box of 1/8 inch steel or equivalent", amt := "1/8 inch", quote := "A battery box, including the cover" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "l", some 11⟩, rules := [{ kind := .duty, who := "mine operator", what := "line and secure cover and provide 1/2 inch airspace", amt := "1/2 inch", quote := "Battery-box covers must be lined with" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "m", some 12⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide battery box ventilation openings preventing direct terminal access", quote := "Battery boxes must be provided with" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "n", some 13⟩, rules := [{ kind := .duty, who := "mine operator", what := "insulate battery from box walls and support on insulating materials", quote := "The battery must be insulated from" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1910», "o", some 14⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide drainage holes in bottom of battery box", quote := "Drainage holes must be provided in" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s75_1911 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1911»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "a", some 0⟩, rules := [{ kind := .effect, who := "fire suppression system", what := "be listed or approved ABC multipurpose dry chemical type", refs := [⟨UsLaw.Cfr.T30.«s75.1907», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1909», "", none⟩], quote := "The fire suppression system required by" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "a/1", some 1⟩, rules := [{ kind := .duty, who := "installer", what := "install system per manufacturer specifications and approval limitations", quote := "The system shall be installed in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "a/2", some 2⟩, rules := [{ kind := .duty, who := "installer", what := "install system in protected location or guarded", quote := "The system shall be installed in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "a/3", some 3⟩, rules := [{ kind := .duty, who := "installer", what := "secure and protect suppressant distribution tubing or piping", quote := "Suppressant agent distribution tubing or piping" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "a/4", some 4⟩, rules := [{ kind := .duty, who := "installer", what := "position, aim, and protect discharge nozzles", quote := "Discharge nozzles shall be positioned and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "b", some 5⟩, rules := [{ kind := .duty, who := "fire suppression system", what := "provide fire suppression and optional detection for specified areas", quote := "The fire suppression system shall provide" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "c", some 6⟩, rules := [{ kind := .duty, who := "fire suppression system", what := "include audible and visual alarms if automatic", cond := ["system is automatic"], quote := "If automatic, the fire suppression system" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "d", some 7⟩, rules := [{ kind := .duty, who := "fire suppression system", what := "provide automatic engine shutdown, delayable up to 15 seconds", amt := "15 seconds", quote := "The fire suppression system shall provide" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "e", some 8⟩, rules := [{ kind := .duty, who := "fire suppression system", what := "be operable by at least two manual actuators", quote := "The fire suppression system shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "f", some 9⟩, rules := [{ kind := .duty, who := "fire suppression system", what := "remain operative during engine shutdown or equipment system failure", quote := "The fire suppression system shall remain" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "g", some 10⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain fire suppression electrical components permissible or intrinsically safe", cond := ["permissible electric equipment required"], quote := "The electrical components of each fire" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "h", some 11⟩, rules := [{ kind := .duty, who := "mine operator", what := "monitor and indicate status of detection and actuation circuits", quote := "Electrically operated detection and actuation circuits" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "i", some 12⟩, rules := [{ kind := .duty, who := "mine operator", what := "test, maintain, and weekly inspect fire suppression system", quote := "Each fire suppression system shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "j", some 13⟩, rules := [{ kind := .duty, who := "inspector", what := "record when system fails installation or maintenance requirements", refs := [⟨UsLaw.Cfr.T30.«s75.1911», "i", some 12⟩], quote := "Persons performing inspections and tests of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "j/1", some 14⟩, rules := [{ kind := .duty, who := "inspector", what := "include equipment, defect found, and corrective action in record", quote := "The record shall include the equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "j/2", some 15⟩, rules := [{ kind := .duty, who := "mine operator", what := "keep records securely manually or electronically without alteration", quote := "Records are to be kept manually" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "j/3", some 16⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain records at surface for one year for inspection", amt := "1 year", quote := "Records shall be maintained at a" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "k", some 17⟩, rules := [{ kind := .duty, who := "mine operator", what := "instruct active workings miners on system hazards and safeguards", quote := "All miners normally assigned to the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1911», "l", some 18⟩, rules := [{ kind := .effect, who := "fire suppression system", what := "deemed equivalent to system under §§ 75.1107-3 through 75.1107-16", scope := "/us/cfr/t30/s75.380/f", refs := [⟨UsLaw.Cfr.T30.«s75.380», "f", some 25⟩, ⟨UsLaw.Cfr.T30.«s75.1107-3», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1107-16», "", none⟩], quote := "For purposes of § 75.380(f), a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s75_1912 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1912»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "a", some 0⟩, rules := [{ kind := .effect, who := "fire suppression system", what := "be automatic engineered ABC dry chemical system listed or approved", refs := [⟨UsLaw.Cfr.T30.«s75.1903», "", none⟩], quote := "The fire suppression system required by" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "a/1", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "obtain approval for alternate types of fire suppression systems", refs := [⟨UsLaw.Cfr.T30.«s75.1107-13», "", none⟩], quote := "Alternate types of fire suppression systems" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "a/2", some 2⟩, rules := [{ kind := .duty, who := "installer", what := "install system per manufacturer specifications and approval limitations", quote := "The system shall be installed in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "a/3", some 3⟩, rules := [{ kind := .duty, who := "installer", what := "install system in protected location or guard against damage", quote := "The system shall be installed in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "a/4", some 4⟩, rules := [{ kind := .duty, who := "installer", what := "secure and protect distribution tubing or piping against damage", quote := "Suppressant agent distribution tubing or piping" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "a/5", some 5⟩, rules := [{ kind := .duty, who := "installer", what := "position, aim, and protect discharge nozzles in protected areas", quote := "Discharge nozzles shall be positioned and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "b", some 6⟩, rules := [{ kind := .duty, who := "fire suppression system", what := "provide automatic fire detection and suppression for entire facility", quote := "The fire suppression system shall provide" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "c", some 7⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide audible and visual alarms at protected area and surface", refs := [⟨UsLaw.Cfr.T30.«s75.1502», "", none⟩], quote := "Audible and visual alarms to warn" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "d", some 8⟩, rules := [{ kind := .duty, who := "fire suppression system", what := "deenergize all power to fuel storage facility when actuated", exc := ["power required for enclosure and alarms"], quote := "The fire suppression system shall deenergize" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "e", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "e/1", some 10⟩, rules := [{ kind := .duty, who := "fire suppression system", what := "include at least one manual actuator within storage facility", quote := "At least one within the fuel" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "e/2", some 11⟩, rules := [{ kind := .duty, who := "fire suppression system", what := "include manual actuator safe distance upwind in intake air", quote := "At least one a safe distance" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "f", some 12⟩, rules := [{ kind := .duty, who := "fire suppression system", what := "remain operational in event of electrical system failure", quote := "The fire suppression system shall remain" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "g", some 13⟩, rules := [{ kind := .duty, who := "mine operator", what := "monitor and provide status indicators for detection and actuation", quote := "Electrically operated detection and actuation circuits" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "h", some 14⟩, rules := [{ kind := .duty, who := "mine operator", what := "test, maintain, and weekly inspect fire suppression system", quote := "Each fire suppression system shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "h/i", some 15⟩, rules := [{ kind := .duty, who := "inspector", what := "record when system fails installation or maintenance requirements", refs := [⟨UsLaw.Cfr.T30.«s75.1912», "h", some 14⟩], quote := "Persons performing inspections and tests of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "h/i/1", some 16⟩, rules := [{ kind := .duty, who := "inspector", what := "include facility, defect found, and corrective action in record", quote := "The record shall include the facility" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "h/i/2", some 17⟩, rules := [{ kind := .duty, who := "mine operator", what := "keep records securely manually or electronically without alteration", quote := "Records are to be kept manually" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "h/i/3", some 18⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain records at surface for one year for inspection", amt := "1 year", quote := "Records shall be maintained at a" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1912», "j", some 19⟩, rules := [{ kind := .duty, who := "mine operator", what := "instruct active workings miners on system hazards and safeguards", quote := "All miners normally assigned to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s75_1913 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1913»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1913», "a", some 0⟩, rules := [{ kind := .duty, who := "user", what := "use volatile fuel starting aids per manufacturer recommendations", quote := "Volatile fuel starting aids shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1913», "b", some 1⟩, rules := [{ kind := .duty, who := "user", what := "mark starting aid containers and store in marked metal enclosures", quote := "Containers of volatile fuel starting aids" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1913», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1913», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "take or use volatile fuel starting aids where permissible equipment required", quote := "Taken into or used in areas" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1913», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use volatile fuel starting aids near open flames, lamps, welding", quote := "Used in the presence of open" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1913», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "use volatile fuel starting aids where methane concentration reaches 1.0 percent", amt := "1.0 percent", quote := "Used in any area where 1.0" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1913», "d", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "connect compressed oxygen or flammable gases to air-start systems", quote := "Compressed oxygen or compressed flammable gases" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s75_1914 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1914»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain diesel-powered equipment in safe condition or remove from service", quote := "Diesel-powered equipment shall be maintained" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "permit only qualified persons to maintain and repair approved features", refs := [⟨UsLaw.Cfr.T30.«s75.1909», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1910», "", none⟩, ⟨UsLaw.Cfr.T30.«s75.1915», "", none⟩], quote := "Maintenance and repairs of approved features" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "c", some 2⟩, rules := [{ kind := .duty, who := "trained person", what := "drain and flush water scrubber system at least once per shift", quote := "The water scrubber system on diesel-powered" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "d", some 3⟩, rules := [{ kind := .duty, who := "trained person", what := "replace or service intake air filter when indicated or exceeded", quote := "The intake air filter on diesel-powered" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "e", some 4⟩, rules := [{ kind := .duty, who := "equipment operator", what := "visually examine mobile equipment before operation and report safety defects", quote := "Mobile diesel-powered equipment that is" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "f", some 5⟩, rules := [{ kind := .duty, who := "qualified person", what := "examine and test all diesel-powered equipment weekly", refs := [⟨UsLaw.Cfr.T30.«s75.1915», "", none⟩], quote := "All diesel-powered equipment shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "f/1", some 6⟩, rules := [{ kind := .duty, who := "qualified person", what := "conduct weekly examinations and tests per checklists and manuals", quote := "Examinations and tests shall be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "f/2", some 7⟩, rules := [{ kind := .duty, who := "qualified person", what := "record equipment not in approved or safe condition, defect, and action", quote := "Persons performing weekly examinations and tests" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "g", some 8⟩, rules := [{ kind := .duty, who := "trained person", what := "test and evaluate undiluted exhaust emissions weekly", refs := [⟨UsLaw.Cfr.T30.«s75.1908», "a", some 0⟩], quote := "Undiluted exhaust emissions of diesel engines" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "g/1", some 9⟩, rules := [{ kind := .duty, who := "mine operator", what := "specify repeatable loaded engine operating condition method in procedures", quote := "The method of achieving a repeatable" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "g/2", some 10⟩, rules := [{ kind := .duty, who := "mine operator", what := "specify CO sampling and analytical methods in procedures", quote := "Sampling and analytical methods (including calibration" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "g/3", some 11⟩, rules := [{ kind := .duty, who := "mine operator", what := "specify evaluation and interpretation method in procedures", quote := "The method of evaluation and interpretation" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "g/4", some 12⟩, rules := [{ kind := .duty, who := "mine operator", what := "specify performance-change CO levels, not exceeding 2500 ppm", amt := "2500 ppm", quote := "The concentration or changes in concentration" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "g/5", some 13⟩, rules := [{ kind := .duty, who := "mine operator", what := "specify maintenance of records in procedures", quote := "The maintenance of records necessary to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "h", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "h/1", some 15⟩, rules := [{ kind := .duty, who := "mine operator", what := "record inspection and emission records in secure non-alterable format", refs := [⟨UsLaw.Cfr.T30.«s75.1914», "f/2", some 7⟩, ⟨UsLaw.Cfr.T30.«s75.1914», "g/5", some 13⟩], quote := "Recorded in a secure book that" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "h/2", some 16⟩, rules := [{ kind := .duty, who := "mine operator", what := "retain records at surface for 1 year for inspection", amt := "1 year", refs := [⟨UsLaw.Cfr.T30.«s75.1914», "f/2", some 7⟩, ⟨UsLaw.Cfr.T30.«s75.1914», "g/5", some 13⟩], quote := "Retained at a surface location at" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1914», "h/2/i", some 17⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain diesel-powered equipment per part 75", when := "as of November 25, 1997", quote := "Diesel-powered equipment must be maintained" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s75_1915 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1915»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "a", some 0⟩, rules := [{ kind := .duty, who := "person working on diesel equipment", what := "complete training and qualification program and undergo retraining", refs := [⟨UsLaw.Cfr.T30.«s75.1914», "", none⟩], quote := "To be qualified to perform maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "b/1", some 2⟩, rules := [{ kind := .duty, who := "trainer", what := "ensure program is presented by competent instructor", quote := "Be presented by a competent instructor" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "b/2", some 3⟩, rules := [{ kind := .duty, who := "trainer", what := "ensure program prepares or updates ability to perform assigned tasks", quote := "Be sufficient to prepare or update" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "trainer", what := "address subpart T requirements in program", quote := "The requirements of subpart T of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "trainer", what := "address checklist use for equipment condition and emission tests", quote := "Use of appropriate power package or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "b/3/iii", some 7⟩, rules := [{ kind := .duty, who := "trainer", what := "address proper maintenance of approved features and manual use", quote := "Proper maintenance of approved features and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "b/3/iv", some 8⟩, rules := [{ kind := .duty, who := "trainer", what := "address fire suppression system tests and maintenance", quote := "Diesel-powered equipment fire suppression system" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "b/3/v", some 9⟩, rules := [{ kind := .duty, who := "trainer", what := "address fire and ignition source control, elimination, and cleaning", quote := "Fire and ignition sources and their" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "b/3/vi", some 10⟩, rules := [{ kind := .duty, who := "trainer", what := "address safe fueling procedures and fuel system maintenance", quote := "Safe fueling procedures and maintenance of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "b/3/vii", some 11⟩, rules := [{ kind := .duty, who := "trainer", what := "address intake air system maintenance and tests", quote := "Intake air system maintenance and tests" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "b/4", some 12⟩, rules := [{ kind := .duty, who := "trainer", what := "include examination requiring demonstration of task performance", quote := "Include an examination that requires demonstration" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "b/5", some 13⟩, rules := [{ kind := .duty, who := "trainer", what := "put program in writing including course content, materials, methods", quote := "Be in writing. The written program" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "c", some 14⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain copy of program and record of qualified persons", quote := "The operator shall maintain a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "c/1", some 15⟩, rules := [{ kind := .duty, who := "mine operator", what := "make record of qualified persons in secure non-alterable form", quote := "The record of the names of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1915», "c/2", some 16⟩, rules := [{ kind := .duty, who := "mine operator", what := "keep program and record at surface for inspection", quote := "The training and qualification program and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s75_1916 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s75.1916»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1916», "a", some 0⟩, rules := [{ kind := .duty, who := "equipment operator", what := "operate equipment at speed consistent with conditions", quote := "Diesel-powered equipment shall be operated" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1916», "b", some 1⟩, rules := [{ kind := .duty, who := "equipment operator", what := "maintain full control of mobile equipment in motion", quote := "Operators of mobile diesel-powered equipment shall" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1916», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "establish and follow standardized traffic rules", quote := "Standardized traffic rules, including speed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1916», "d", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "idle mobile diesel-powered equipment", exc := ["required in normal mining operations"], quote := "mobile diesel-powered equipment shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.1916», "e", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "operate diesel-powered equipment unattended", quote := "Diesel-powered equipment shall not be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s77_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s77.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s77.1», "", none⟩, rules := [{ kind := .purpose, who := "MSHA", what := "set mandatory safety standards for surface coal mines and surface areas", quote := "This part 77 sets forth mandatory" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.19003», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "use belt, rope, or chains to connect driving mechanisms to man hoists", quote := "Belt, rope, or chains shall not be" }] }],
     worded := [none] }
 
-noncomputable def c_s77_100 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s77.100»,
+noncomputable def c_s56_19004 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.19004»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s77.100», "a/1", some 1⟩, rules := [{ kind := .definition, who := "certified person", what := "person certified under paragraph (b) to perform Part 77 duties", refs := [⟨UsLaw.Cfr.T30.«s77.100», "b", some 3⟩], quote := "A certified person within the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s77.100», "a/2", some 2⟩, rules := [{ kind := .effect, who := "certified person", what := "deemed qualified person except for Subparts F, G, H, I, J", quote := "shall also be considered to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s77.100», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s77.100», "b/1", some 4⟩, rules := [{ kind := .effect, who := "person certified by State", what := "considered certified person to extent of certification", quote := "If he has been certified" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s77.100», "b/2", some 5⟩, rules := [{ kind := .effect, who := "person certified by Secretary", what := "considered certified person while meeting requirements and employed at mine", quote := "If this person has been" },
-        { kind := .duty, who := "mine operator or independent contractor", what := "apply showing person has 2 years coal mine experience and competence", amt := "2 years", quote := "shall make an application which" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s77_1000 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s77.1000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s77.1000», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "establish and follow ground control plan insuring stability and safe working", quote := "Each operator shall establish and follow" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.19004», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip person-hoisting hoist with brakes holding fully loaded conveyance", scope := "at any point in shaft", quote := "equipped with a brake or brakes which" }] }],
     worded := [none] }
 
-noncomputable def c_s77_1000_1 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s77.1000-1»,
+noncomputable def c_s56_19005 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.19005»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s77.1000-1», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "file ground control plan copy and revisions identifying mine and operator", refs := [⟨UsLaw.Cfr.T30.«s77.1000», "", none⟩], quote := "The operator shall file a copy" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.19005», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide man-hoist drum clutch with locking mechanism or brake interlock", quote := "clutch of every man-hoist drum shall" }] }],
     worded := [none] }
 
-noncomputable def c_s77_1001 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s77.1001»,
+noncomputable def c_s56_19006 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.19006»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s77.1001», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "strip loose hazardous material for safe distance and slope or barrier", quote := "Loose hazardous material shall be stripped" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.19006», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide automatic hoists with automatic brake-applying devices on power failure", quote := "provided with devices that automatically apply the" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s75_902_2, c_s75_902_4, c_s75_903, c_s75_904, c_s75_905, c_s75_906, c_s75_907, c_s75_1432, c_s75_1433, c_s75_1434, c_s75_1435, c_s75_1436, c_s75_1437, c_s75_1438, c_s75_1501, c_s75_1502, c_s75_1503, c_s75_1504, c_s75_1505, c_s75_1506, c_s75_1507, c_s75_1508, c_s75_1600, c_s75_1600_1, c_s75_1600_2, c_s75_1600_3, c_s75_1700, c_s75_1702, c_s75_1702_1, c_s75_1703, c_s75_1703_1, c_s75_1707_1, c_s75_1708, c_s75_1708_1, c_s75_1709, c_s75_1710, c_s75_1710_1, c_s75_1711, c_s75_1711_1, c_s75_1711_2, c_s75_1711_3, c_s75_1712, c_s75_1712_1, c_s75_1712_10, c_s75_1712_2, c_s75_1712_3, c_s75_1712_4, c_s75_1712_5, c_s75_1712_6, c_s75_1712_7, c_s75_1712_8, c_s75_1712_9, c_s75_1713, c_s75_1713_1, c_s75_1713_2, c_s75_1713_3, c_s75_1713_4, c_s75_1713_5, c_s75_1713_6, c_s75_1713_7, c_s75_1714, c_s75_1714_1, c_s75_1714_2, c_s75_1714_3, c_s75_1714_4, c_s75_1714_5, c_s75_1714_6, c_s75_1714_7, c_s75_1714_8, c_s75_1715, c_s75_1716, c_s75_1716_1, c_s75_1716_2, c_s75_1716_3, c_s75_1716_4, c_s75_1717, c_s75_1718, c_s75_1718_1, c_s75_1719, c_s75_1719_1, c_s75_1719_2, c_s75_1719_3, c_s75_1719_4, c_s75_1720, c_s75_1720_1, c_s75_1721, c_s75_1722, c_s75_1723, c_s75_1724, c_s75_1725, c_s75_1726, c_s75_1727, c_s75_1728, c_s75_1729, c_s75_1730, c_s75_1731, c_s75_1732, c_s75_1900, c_s75_1901, c_s75_1902, c_s75_1903, c_s75_1904, c_s75_1905, c_s75_1905_1, c_s75_1906, c_s75_1907, c_s75_1908, c_s75_1909, c_s75_1910, c_s75_1911, c_s75_1912, c_s75_1913, c_s75_1914, c_s75_1915, c_s75_1916, c_s77_1, c_s77_100, c_s77_1000, c_s77_1000_1, c_s77_1001]
+noncomputable def c_s56_19007 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s56.19007»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s56.19007», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide all man hoists with overtravel prevention devices", quote := "All man hoists shall be provided with" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s56_12023, c_s56_12025, c_s56_12026, c_s56_12027, c_s56_12028, c_s56_12030, c_s56_12032, c_s56_12033, c_s56_12034, c_s56_12035, c_s56_12036, c_s56_12037, c_s56_12038, c_s56_12039, c_s56_12040, c_s56_12041, c_s56_12042, c_s56_12045, c_s56_12047, c_s56_12048, c_s56_12050, c_s56_12053, c_s56_12065, c_s56_12066, c_s56_12067, c_s56_12068, c_s56_12069, c_s56_12071, c_s56_13001, c_s56_13010, c_s56_13011, c_s56_13012, c_s56_13015, c_s56_13017, c_s56_13019, c_s56_13020, c_s56_13021, c_s56_13030, c_s56_14000, c_s56_14100, c_s56_14101, c_s56_14102, c_s56_14103, c_s56_14104, c_s56_14105, c_s56_14106, c_s56_14107, c_s56_14108, c_s56_14109, c_s56_14110, c_s56_14111, c_s56_14112, c_s56_14113, c_s56_14114, c_s56_14115, c_s56_14116, c_s56_14130, c_s56_14131, c_s56_14132, c_s56_14200, c_s56_14201, c_s56_14202, c_s56_14203, c_s56_14204, c_s56_14205, c_s56_14206, c_s56_14207, c_s56_14208, c_s56_14209, c_s56_14210, c_s56_14211, c_s56_14212, c_s56_14213, c_s56_14214, c_s56_14215, c_s56_14216, c_s56_14217, c_s56_14218, c_s56_14219, c_s56_15001, c_s56_15002, c_s56_15003, c_s56_15004, c_s56_15005, c_s56_15006, c_s56_15007, c_s56_15014, c_s56_15020, c_s56_16001, c_s56_16002, c_s56_16003, c_s56_16004, c_s56_16005, c_s56_16006, c_s56_16007, c_s56_16009, c_s56_16010, c_s56_16011, c_s56_16012, c_s56_16013, c_s56_16014, c_s56_16015, c_s56_16016, c_s56_17001, c_s56_18002, c_s56_18006, c_s56_18009, c_s56_18010, c_s56_18012, c_s56_18013, c_s56_18014, c_s56_18020, c_s56_19000, c_s56_19001, c_s56_19002, c_s56_19003, c_s56_19004, c_s56_19005, c_s56_19006, c_s56_19007]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s75_902_2, c_s75_902_4, c_s75_903, c_s75_904, c_s75_905, c_s75_906, c_s75_907, c_s75_1432, c_s75_1433, c_s75_1434, c_s75_1435, c_s75_1436, c_s75_1437, c_s75_1438, c_s75_1501, c_s75_1502, c_s75_1503, c_s75_1504, c_s75_1505, c_s75_1506, c_s75_1507, c_s75_1508, c_s75_1600, c_s75_1600_1, c_s75_1600_2, c_s75_1600_3, c_s75_1700, c_s75_1702, c_s75_1702_1, c_s75_1703, c_s75_1703_1, c_s75_1707_1, c_s75_1708, c_s75_1708_1, c_s75_1709, c_s75_1710, c_s75_1710_1, c_s75_1711, c_s75_1711_1, c_s75_1711_2, c_s75_1711_3, c_s75_1712, c_s75_1712_1, c_s75_1712_10, c_s75_1712_2, c_s75_1712_3, c_s75_1712_4, c_s75_1712_5, c_s75_1712_6, c_s75_1712_7, c_s75_1712_8, c_s75_1712_9, c_s75_1713, c_s75_1713_1, c_s75_1713_2, c_s75_1713_3, c_s75_1713_4, c_s75_1713_5, c_s75_1713_6, c_s75_1713_7].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s75_1714, c_s75_1714_1, c_s75_1714_2, c_s75_1714_3, c_s75_1714_4, c_s75_1714_5, c_s75_1714_6, c_s75_1714_7, c_s75_1714_8, c_s75_1715, c_s75_1716, c_s75_1716_1, c_s75_1716_2, c_s75_1716_3, c_s75_1716_4, c_s75_1717, c_s75_1718, c_s75_1718_1, c_s75_1719, c_s75_1719_1, c_s75_1719_2, c_s75_1719_3, c_s75_1719_4, c_s75_1720, c_s75_1720_1, c_s75_1721, c_s75_1722, c_s75_1723, c_s75_1724, c_s75_1725, c_s75_1726, c_s75_1727, c_s75_1728, c_s75_1729, c_s75_1730, c_s75_1731, c_s75_1732, c_s75_1900, c_s75_1901, c_s75_1902, c_s75_1903, c_s75_1904, c_s75_1905, c_s75_1905_1, c_s75_1906].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s75_1907, c_s75_1908, c_s75_1909, c_s75_1910, c_s75_1911, c_s75_1912, c_s75_1913, c_s75_1914, c_s75_1915, c_s75_1916, c_s77_1, c_s77_100, c_s77_1000, c_s77_1000_1, c_s77_1001].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s56_12023, c_s56_12025, c_s56_12026, c_s56_12027, c_s56_12028, c_s56_12030, c_s56_12032, c_s56_12033, c_s56_12034, c_s56_12035, c_s56_12036, c_s56_12037, c_s56_12038, c_s56_12039, c_s56_12040, c_s56_12041, c_s56_12042, c_s56_12045, c_s56_12047, c_s56_12048, c_s56_12050, c_s56_12053, c_s56_12065, c_s56_12066, c_s56_12067, c_s56_12068, c_s56_12069, c_s56_12071, c_s56_13001, c_s56_13010, c_s56_13011, c_s56_13012, c_s56_13015, c_s56_13017, c_s56_13019, c_s56_13020, c_s56_13021, c_s56_13030, c_s56_14000, c_s56_14100, c_s56_14101, c_s56_14102, c_s56_14103, c_s56_14104, c_s56_14105, c_s56_14106, c_s56_14107, c_s56_14108, c_s56_14109, c_s56_14110, c_s56_14111, c_s56_14112, c_s56_14113, c_s56_14114, c_s56_14115, c_s56_14116, c_s56_14130, c_s56_14131, c_s56_14132, c_s56_14200, c_s56_14201, c_s56_14202, c_s56_14203, c_s56_14204, c_s56_14205, c_s56_14206, c_s56_14207, c_s56_14208, c_s56_14209, c_s56_14210, c_s56_14211, c_s56_14212, c_s56_14213, c_s56_14214, c_s56_14215, c_s56_14216, c_s56_14217, c_s56_14218, c_s56_14219, c_s56_15001, c_s56_15002, c_s56_15003, c_s56_15004, c_s56_15005, c_s56_15006, c_s56_15007, c_s56_15014, c_s56_15020, c_s56_16001, c_s56_16002, c_s56_16003, c_s56_16004, c_s56_16005, c_s56_16006, c_s56_16007, c_s56_16009, c_s56_16010, c_s56_16011, c_s56_16012, c_s56_16013, c_s56_16014, c_s56_16015, c_s56_16016, c_s56_17001, c_s56_18002, c_s56_18006, c_s56_18009, c_s56_18010, c_s56_18012, c_s56_18013, c_s56_18014, c_s56_18020, c_s56_19000, c_s56_19001, c_s56_19002, c_s56_19003, c_s56_19004, c_s56_19005, c_s56_19006, c_s56_19007].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T30.N41

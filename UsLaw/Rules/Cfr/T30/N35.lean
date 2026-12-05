@@ -1,853 +1,1428 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T30.S11
+import UsLaw.Cfr.T30.S2
 import UsLaw.Cfr.T30.S4
+import UsLaw.Cfr.T30.S5
+import UsLaw.Cfr.T43.S14
+import UsLaw.Usc.T15.S7
+import UsLaw.Usc.T42.S29
+import UsLaw.Usc.T43.S0
+import UsLaw.Usc.T44.S0
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T30.N35
 open UsLaw
 
-noncomputable def c_s57_16003 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.16003»,
+noncomputable def c_s285_602 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.602»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16003», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "store hazardous materials to minimize dangers of accidental liberation", quote := "Materials that can create hazards if" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s285.602», "", none⟩, rules := [{ kind := .duty, who := "lessee or grantee", what := "maintain and provide compliance data to BSEE", when := "until BOEM releases financial assurance", refs := [⟨UsLaw.Cfr.T30.«s585.534», "", none⟩], quote := "you must maintain and provide to" }] }],
     worded := [none] }
 
-noncomputable def c_s57_16004 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.16004»,
+noncomputable def c_s285_614 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.614»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16004», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "store hazardous materials in containers approved by recognized agencies", quote := "Containers holding hazardous materials must be" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_16005 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.16005»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16005», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "secure compressed and liquid gas cylinders safely", quote := "Compressed and liquid gas cylinders shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_16006 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.16006»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16006», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "protect compressed gas cylinder valves with covers or safe location", quote := "Valves on compressed gas cylinders shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_16007 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.16007»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16007», "a", some 0⟩, rules := [{ kind := .duty, who := "person hoisting loads", what := "attach taglines to loads requiring steadying or guidance", quote := "Taglines shall be attached to loads" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16007», "b", some 1⟩, rules := [{ kind := .duty, who := "person hoisting loads", what := "use suitable hitches and slings for material handled", quote := "Hitches and slings used to hoist" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s285.614», "a", some 0⟩, rules := [{ kind := .permission, who := "lessee", what := "begin approved SAP activities", when := "following BOEM approval of SAP", quote := "You may begin conducting the activities" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.614», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "comply with subpart G and submit SMS", cond := ["installing complex or significant facility"], when := "before construction may begin", refs := [⟨UsLaw.Cfr.T30.«s285.810», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.613», "a/1", some 1⟩], quote := "you must comply with the requirements" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s57_16009 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.16009»,
+noncomputable def c_s285_615 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.615»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16009», "", none⟩, rules := [{ kind := .duty, who := "person", what := "stay clear of suspended loads", quote := "Persons shall stay clear of suspended" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s285.615», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "notify BSEE in writing", when := "within 30 days of completing installation", quote := "You must notify BSEE in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.615», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "submit compliance certification and accompanying materials", when := "annually or other BOEM frequency", refs := [⟨UsLaw.Cfr.T30.«s285.615», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.615», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s585.613», "e/1", some 7⟩], quote := "You must submit a certification of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.615», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.615», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s285_631 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.631»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.631», "", none⟩, rules := [{ kind := .duty, who := "lessee", what := "commence construction by schedule date", exc := ["BOEM approves deviation from schedule"], when := "after COP is approved", quote := "you must commence construction by the" }] }],
     worded := [none] }
 
-noncomputable def c_s57_16010 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.16010»,
+noncomputable def c_s285_632 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.632»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16010», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "drop material from elevation before area cleared and guarded or warned", quote := "material shall not be dropped from" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T30.«s285.632», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "submit FDR and FIR to BSEE", when := "before constructing and installing facilities", refs := [⟨UsLaw.Cfr.T30.«s285.701», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.702», "", none⟩], quote := "You must submit to BSEE the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.632», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "submit safety management system", refs := [⟨UsLaw.Cfr.T30.«s285.810», "", none⟩], quote := "You must submit your safety management" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.632», "c", some 2⟩, rules := [{ kind := .duty, who := "lessee", what := "submit revision to COP for BOEM approval", cond := ["activities do not fall within COP scope"], refs := [⟨UsLaw.Cfr.T30.«s585.634», "", none⟩], quote := "you will be required to submit" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s57_16011 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.16011»,
+noncomputable def c_s285_633 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.633»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16011», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "ride hoisted loads or crane hooks", exc := ["eliminates greater hazard"], quote := "Persons shall not ride on loads" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T30.«s285.633», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "submit compliance certification with reports and statement", when := "annually or other BOEM frequency", refs := [⟨UsLaw.Cfr.T30.«s285.633», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s285.633», "a/2", some 2⟩], quote := "You must submit a certification of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.633», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.633», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.633», "b", some 3⟩, rules := [{ kind := .power, who := "BSEE", what := "require submission of supporting data and information", refs := [⟨UsLaw.Cfr.T30.«s285.105», "i", some 8⟩], quote := "BSEE may require you to submit" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s57_16012 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.16012»,
+noncomputable def c_s285_636 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.636»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16012», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "store chemical substances to prevent violent contact or harmful emissions", quote := "Chemical substances, including concentrated acids and" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_16013 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.16013»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16013», "", none⟩, rules := [{ kind := .duty, who := "person", what := "give suitable warning before pouring or moving molten metal", quote := "Suitable warning shall be given before" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_16014 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.16014»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16014», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16014», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide overhead cranes with bumpers at rail ends", refs := [⟨UsLaw.Cfr.T30.«s57.16014», "", none⟩], quote := "Bumpers at each end of each" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16014», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide overhead cranes with automatic block uptravel switches", refs := [⟨UsLaw.Cfr.T30.«s57.16014», "", none⟩], quote := "Automatic switches to halt uptravel of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16014», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide overhead cranes with audible warning signals within reach", refs := [⟨UsLaw.Cfr.T30.«s57.16014», "", none⟩], quote := "Effective audible warning signals within easy" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16014», "d", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide overhead cranes with means to lock out disconnect switch", refs := [⟨UsLaw.Cfr.T30.«s57.16014», "", none⟩], quote := "A means to lock out the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s57_16015 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.16015»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16015», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "work from or travel on crane bridge without footwalks", quote := "No person shall work from or" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_16016 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.16016»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16016», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16016», "a", some 0⟩, rules := [{ kind := .duty, who := "lift truck operator", what := "tilt upright back to steady and secure load", refs := [⟨UsLaw.Cfr.T30.«s57.16016», "", none⟩], quote := "Upright tilted back to steady and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16016», "b", some 1⟩, rules := [{ kind := .duty, who := "lift truck operator", what := "maintain load in upgrade position when on grades exceeding 10 percent", amt := "10 percent", refs := [⟨UsLaw.Cfr.T30.«s57.16016», "", none⟩], quote := "Load in the upgrade position when" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16016», "c", some 2⟩, rules := [{ kind := .prohibition, who := "lift truck operator", what := "raise or lower load enroute except for minor adjustments", refs := [⟨UsLaw.Cfr.T30.«s57.16016», "", none⟩], quote := "Load not raised or lowered enroute" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16016», "d", some 3⟩, rules := [{ kind := .duty, who := "lift truck operator", what := "operate with load-engaging device downgrade when traveling unloaded", refs := [⟨UsLaw.Cfr.T30.«s57.16016», "", none⟩], quote := "Load-engaging device downgrade when traveling" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s57_16017 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.16017»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.16017», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "support conveyances with chairs or blocking before heavy hoisting", cond := ["rope stretch or contraction could create hazard"], quote := "chairs or other suitable blocking shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_17001 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.17001»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.17001», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide sufficient illumination on surface working areas", scope := "surface", quote := "Illumination sufficient to provide safe working" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_17010 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.17010»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.17010», "", none⟩, rules := [{ kind := .duty, who := "person", what := "carry individual electric lamp underground", scope := "underground", quote := "Individual electric lamps shall be carried" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_18002 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.18002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18002», "a", some 0⟩, rules := [{ kind := .duty, who := "competent person", what := "examine each working place for safety/health hazards", when := "at least once each shift before miners begin work", quote := "A competent person designated by the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18002», "a/1", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "notify miners of adverse conditions and initiate corrective action", quote := "The operator shall promptly notify miners" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18002», "a/2", some 2⟩, rules := [{ kind := .duty, who := "competent person", what := "bring imminent danger to immediate attention of operator", quote := "Conditions noted by the person conducting" },
-        { kind := .duty, who := "mine operator", what := "withdraw persons from area until imminent danger abated", quote := "who shall withdraw all persons from" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18002», "b", some 3⟩, rules := [{ kind := .duty, who := "competent person or operator", what := "make record of examination containing required details", when := "before end of shift", quote := "A record of each examination shall" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18002», "c", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "include date of corrective action in examination record", when := "condition is corrected", refs := [⟨UsLaw.Cfr.T30.«s57.18002», "b", some 3⟩], quote := "the examination record shall include, or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18002», "d", some 5⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain examination records for at least one year", amt := "1 year", refs := [⟨UsLaw.Cfr.T30.«s57.18002», "b", some 3⟩], quote := "maintain the examination records for at" },
-        { kind := .duty, who := "mine operator", what := "make examination records available for inspection and provide copies", refs := [⟨UsLaw.Cfr.T30.«s57.18002», "b", some 3⟩], quote := "make the records available for inspection" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s57_18006 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.18006»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18006», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "indoctrinate new employees in safety rules and work procedures", quote := "New employees shall be indoctrinated in" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_18009 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.18009»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18009», "", none⟩, rules := [{ kind := .duty, who := "competent person", what := "attend mine to take charge in case of emergency", when := "persons are working at mine", quote := "a competent person designated by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_18010 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.18010»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18010», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide individual trained in first aid on all shifts", quote := "An individual capable of providing first" },
-        { kind := .duty, who := "mine operator", what := "make first aid training available to all interested miners", quote := "First aid training shall be made" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_18012 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.18012»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18012», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "post emergency telephone numbers at appropriate telephones", quote := "Emergency telephone numbers shall be posted" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_18013 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.18013»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18013», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide suitable emergency communication system at mine", quote := "A suitable communication system shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_18014 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.18014»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18014», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "arrange in advance for emergency medical assistance and transportation", quote := "Arrangements shall be made in advance" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_18020 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.18020»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18020», "", none⟩, rules := [{ kind := .prohibition, who := "employer", what := "assign, allow, or require employee to work alone in hazardous area", exc := ["can communicate with others, be heard, or be seen"], quote := "No employee shall be assigned, or" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_18025 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.18025»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18025», "", none⟩, rules := [{ kind := .prohibition, who := "employer", what := "assign, allow, or require employee to work alone in hazardous area", exc := ["cries for help can be heard or can be seen"], quote := "No employee shall be assigned, or" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_18028 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.18028»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18028», "a", some 0⟩, rules := [{ kind := .duty, who := "all persons required to go underground", what := "receive annual mine emergency training", when := "annually", refs := [⟨UsLaw.Cfr.T30.«s57.18028», "e", some 4⟩], quote := "On an annual basis, all persons" },
-        { kind := .duty, who := "MSHA personnel or certified persons", what := "provide annual mine emergency training instruction", refs := [⟨UsLaw.Cfr.T30.«s57.18028», "e", some 4⟩], quote := "The instruction shall be given by" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18028», "b", some 1⟩, rules := [{ kind := .duty, who := "all persons who go underground", what := "receive annual self-rescuer instruction", when := "annually", refs := [⟨UsLaw.Cfr.T30.«s57.18028», "e", some 4⟩], quote := "On an annual basis, all persons" },
-        { kind := .duty, who := "MSHA personnel or certified persons", what := "provide self-rescuer instruction", exc := ["qualified provisional company personnel instruct"], refs := [⟨UsLaw.Cfr.T30.«s57.18028», "e", some 4⟩], quote := "The instruction shall be given by" },
-        { kind := .permission, who := "qualified company personnel", what := "conduct self-rescuer instruction for new employees", cond := ["certified instructor not immediately available", "provisional approval obtained"], refs := [⟨UsLaw.Cfr.T30.«s57.18028», "e", some 4⟩], quote := "instruction of new employees in self-rescuers" },
-        { kind := .duty, who := "person without recent self-rescuer instruction", what := "be instructed in self-rescuers before going underground", when := "before going underground", refs := [⟨UsLaw.Cfr.T30.«s57.18028», "e", some 4⟩], quote := "Any person who has not had" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18028», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "make instructional materials available for Secretary inspection", refs := [⟨UsLaw.Cfr.T30.«s57.18028», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s57.18028», "b", some 1⟩], quote := "All instructional material, handouts, visual aids" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18028», "d", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "keep instruction records at mine site for two years", amt := "2 years", quote := "Records of all instruction shall be" },
-        { kind := .duty, who := "mine operator", what := "submit copies of instruction record to District Manager", when := "upon completion of instruction", quote := "copies of the record shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.18028», "e", some 4⟩, rules := [{ kind := .effect, who := "Bureau of Mines instruction guides", what := "be incorporated by reference into standard", refs := [⟨UsLaw.Cfr.T30.«s57.18028», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s57.18028», "b", some 1⟩], quote := "instruction guides to which reference is" },
-        { kind := .duty, who := "Metal and Nonmetal district office", what := "provide incorporated instruction guides upon request", refs := [⟨UsLaw.Cfr.T30.«s57.18028», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s57.18028», "b", some 1⟩], quote := "shall be provided upon request made" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s57_19000 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19000», "a", some 0⟩, rules := [{ kind := .effect, who := "hoisting standards in subpart", what := "apply to hoists and appurtenances hoisting persons", scope := "hoists and appurtenances hoisting persons", quote := "hoisting standards in this subpart apply" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19000», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19000», "b/1", some 2⟩, rules := [{ kind := .effect, who := "standards 57.19021 through 57.19028", what := "apply to wire ropes hoisting persons in shafts", refs := [⟨UsLaw.Cfr.T30.«s57.19021», "", none⟩, ⟨UsLaw.Cfr.T30.«s57.19028», "", none⟩], quote := "Persons in shafts and slopes underground" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19000», "b/2", some 3⟩, rules := [{ kind := .effect, who := "standards 57.19021 through 57.19028", what := "apply to wire ropes hoisting persons with incline hoist", refs := [⟨UsLaw.Cfr.T30.«s57.19021», "", none⟩, ⟨UsLaw.Cfr.T30.«s57.19028», "", none⟩], quote := "Persons with an incline hoist on" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19000», "b/3", some 4⟩, rules := [{ kind := .effect, who := "standards 57.19021 through 57.19028", what := "apply to wire ropes hoisting development loads over workers", refs := [⟨UsLaw.Cfr.T30.«s57.19021», "", none⟩, ⟨UsLaw.Cfr.T30.«s57.19028», "", none⟩], quote := "Loads in shaft or slope development" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19000», "b/4", some 5⟩, rules := [{ kind := .exemption, who := "wire ropes used for elevators", what := "exempt from standards 57.19021 through 57.19028", refs := [⟨UsLaw.Cfr.T30.«s57.19021», "", none⟩, ⟨UsLaw.Cfr.T30.«s57.19028», "", none⟩], quote := "These standards do not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19000», "c", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s57_19001 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19001»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19001», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain hoist rated capacities consistent with loads and rope safety", quote := "Hoists shall have rated capacities consistent" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19002 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19002», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "anchor hoists securely", quote := "Hoists shall be anchored securely." }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19003 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19003»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19003», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "use belt, rope, or chains to connect driving mechanisms", scope := "man hoists", quote := "Belt, rope, or chains shall not" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19004 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19004»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19004», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip person-hoists with brakes holding fully loaded conveyance", scope := "any point in shaft", quote := "Any hoist used to hoist persons" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19005 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19005»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19005», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip man-hoist drum clutch with lock or brake interlock", quote := "operating mechanism of the clutch of" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19006 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19006»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19006», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide automatic hoists with power failure automatic braking devices", quote := "Automatic hoists shall be provided with" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19007 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19007»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19007», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide man hoists with overtravel prevention devices", scope := "man hoists", quote := "All man hoists shall be provided" },
-        { kind := .duty, who := "mine operator", what := "provide overspeed devices on man hoists in deep shafts", cond := ["shaft depth exceeds 100 feet"], scope := "shafts exceeding 100 feet depth", quote := "such hoists shall also be provided" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19008 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19008»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19008», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip friction hoists with synchronizing mechanisms", cond := ["creep or slip may alter safety device position"], quote := "friction hoists shall be equipped with" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19009 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19009»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19009», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide accurate conveyance position indicator in shaft", quote := "An accurate and reliable indicator of" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19010 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19010»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19010», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "place or house hoist controls so noise does not prevent hearing", quote := "Hoist controls shall be placed or" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19011 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19011»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19011», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain drum flanges extending minimum radially beyond last wrap", amt := "min(4 inches, 3 rope diameters)", quote := "Flanges on drums shall extend radially" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19012 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19012»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19012», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide grooves of suitable size and pitch for ropes", cond := ["grooved drums are used"], quote := "grooves shall be of suitable size" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19013 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19013»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19013», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip diesel hoist engine air intake with damper cutoff", cond := ["diesel or fuel-injection engine powers hoist"], quote := "engine shall be equipped with a" },
-        { kind := .duty, who := "mine operator", what := "clearly label engine cutoff handle for emergency stopping only", cond := ["diesel or fuel-injection engine powers hoist"], quote := "The control handle shall be clearly" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19014 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19014»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19014», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "install tapered guides or devices preventing conveyance overtravel", scope := "friction hoist installation", quote := "In a friction hoist installation, tapered" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19017 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19017»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19017», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip electric hoist with emergency braking switch within reach", scope := "electric hoists", quote := "Each electric hoist shall be equipped" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19018 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19018»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19018», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure installed overtravel by-pass switch functions only when held", quote := "When an overtravel by-pass switch is" },
-        { kind := .duty, who := "mine operator", what := "ensure overtravel by-pass switch returns automatically to open position", quote := "overtravel by-pass switch shall return automatically" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19019 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19019»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19019», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "meet minimum nominal strength for guide ropes at installation", cond := ["guide ropes used for personnel hoisting not shaft development"], amt := "Static Load × 5.0", scope := "shafts", quote := "nominal strength (manufacturer's published catalog strength)" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19021 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19021»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19021», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19021», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "meet minimum strength for winding drum ropes under 3000 feet", cond := ["rope length less than 3,000 feet"], when := "at installation", amt := "Static Load × (7.0 − 0.001L)", quote := "For rope lengths less than 3,000" },
-        { kind := .duty, who := "mine operator", what := "meet minimum strength for winding drum ropes at least 3000 feet", cond := ["rope length 3,000 feet or greater"], when := "at installation", amt := "Static Load × 4.0", quote := "For rope lengths 3,000 feet" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19021», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "meet minimum strength for friction drum ropes under 4000 feet", cond := ["rope length less than 4,000 feet"], when := "at installation", amt := "Static Load × (7.0 − 0.0005L)", quote := "For rope lengths less than 4,000" },
-        { kind := .duty, who := "mine operator", what := "meet minimum strength for friction drum ropes at least 4000 feet", cond := ["rope length 4,000 feet or greater"], when := "at installation", amt := "Static Load × 5.0", quote := "For rope lengths 4,000 feet" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19021», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "meet minimum nominal strength for tail ropes at installation", when := "at installation", amt := "Weight of Rope × 7.0", quote := "Minimum Value = Weight of Rope" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s285.636», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.636», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "notify BSEE in writing", when := "within 30 days after commencing placement", refs := [⟨UsLaw.Cfr.T30.«s285.636», "", none⟩], quote := "No later than 30 days after" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.636», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "notify BSEE in writing", when := "within 30 days after completing construction", refs := [⟨UsLaw.Cfr.T30.«s285.636», "", none⟩], quote := "No later than 30 days after" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.636», "c", some 2⟩, rules := [{ kind := .duty, who := "lessee", what := "notify BSEE in writing", when := "at least 7 days before commercial operations", refs := [⟨UsLaw.Cfr.T30.«s285.636», "", none⟩], quote := "At least 7 days before commencing" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s57_19022 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19022»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19022», "", none⟩, rules := [{ kind := .duty, who := "person taking measurements", what := "measure newly installed wire rope diameter to establish baseline", when := "after stretch, before visible wear", quote := "rope diameter of newly installed wire" },
-        { kind := .duty, who := "person taking measurements", what := "record rope measurements and date and retain until rope retirement", when := "after taking measurements", quote := "record of the measurements and the" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19023 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19023»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19023», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "visually examine active length of in-service wire rope biweekly", when := "at least once every 14 days", quote := "At least once every fourteen calendar" },
-        { kind := .duty, who := "mine operator", what := "visually examine wire rope stress points for wear and broken wires", when := "at least once every 14 days", quote := "In addition, visual examination for wear" },
-        { kind := .duty, who := "mine operator", what := "examine rope portion daily when condition reduces rope strength", when := "daily", quote := "affected portion of the rope shall" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19023», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "examine wire rope before hoisting person", cond := ["newly installed or unexamined in 14 days"], refs := [⟨UsLaw.Cfr.T30.«s57.19023», "a", some 0⟩], quote := "Before any person is hoisted with" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19023», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "conduct nondestructive tests or rope diameter measurements semiannually", when := "at least once every 6 months", refs := [⟨UsLaw.Cfr.T30.«s57.19023», "c/1", some 3⟩, ⟨UsLaw.Cfr.T30.«s57.19023», "c/2", some 4⟩, ⟨UsLaw.Cfr.T30.«s57.19023», "c/3", some 5⟩, ⟨UsLaw.Cfr.T30.«s57.19023», "c/4", some 6⟩], quote := "At least once every six months" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19023», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19023», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19023», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19023», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19023», "d", some 7⟩, rules := [{ kind := .duty, who := "person making examination", what := "certify by signature and date that wire rope examination was made", when := "at completion of examination", refs := [⟨UsLaw.Cfr.T30.«s57.19023», "a", some 0⟩], quote := "person making the examination shall certify" },
-        { kind := .duty, who := "person conducting examination", what := "record condition and date if rope defect is present", refs := [⟨UsLaw.Cfr.T30.«s57.19023», "a", some 0⟩], quote := "person conducting the examination shall make" },
-        { kind := .duty, who := "mine operator", what := "retain certifications and examination records for one year", amt := "1 year", refs := [⟨UsLaw.Cfr.T30.«s57.19023», "a", some 0⟩], quote := "Certifications and records of examinations shall" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19023», "e", some 8⟩, rules := [{ kind := .duty, who := "person making measurements or tests", what := "record rope measurements or test results and date", refs := [⟨UsLaw.Cfr.T30.«s57.19023», "c", some 2⟩], quote := "person making the measurements or nondestructive" },
-        { kind := .duty, who := "mine operator", what := "retain measurements or test results record until rope retirement", refs := [⟨UsLaw.Cfr.T30.«s57.19023», "c", some 2⟩], quote := "This record shall be retained until" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s57_19024 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19024»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19024», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19024», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19024», "a/1", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove wire rope from service when broken wires exceed 5 percent", exc := ["damage or deterioration removed by cutoff"], amt := "5 percent", refs := [⟨UsLaw.Cfr.T30.«s57.19024», "a", some 0⟩], quote := "Five percent of the total number" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19024», "a/2", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove rope from service when strand broken wires exceed 15 percent", exc := ["damage or deterioration removed by cutoff"], amt := "15 percent", refs := [⟨UsLaw.Cfr.T30.«s57.19024», "a", some 0⟩], quote := "Fifteen percent of the total number" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19024», "b", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove regular lay rope with multiple valley broken wires per lay", exc := ["damage or deterioration removed by cutoff"], quote := "more than one broken wire in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19024», "c", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove rope with outer wire diameter loss exceeding one-third", exc := ["damage or deterioration removed by cutoff"], amt := "1/3", quote := "loss of more than one-third of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19024», "d", some 5⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove wire rope from service for corrosion deterioration", exc := ["damage or deterioration removed by cutoff"], quote := "Rope deterioration from corrosion." }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19024», "e", some 6⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove wire rope from service for structure distortion", exc := ["damage or deterioration removed by cutoff"], quote := "Distortion of the rope structure." }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19024», "f", some 7⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove wire rope from service for heat damage", exc := ["damage or deterioration removed by cutoff"], quote := "Heat damage from any source." }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19024», "g", some 8⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove rope when wear reduces diameter over six percent of baseline", exc := ["damage or deterioration removed by cutoff"], amt := "6 percent", quote := "exceeds six percent of the baseline" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19024», "h", some 9⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove rope losing over ten percent strength by nondestructive testing", exc := ["damage or deterioration removed by cutoff"], amt := "10 percent", quote := "Loss of more than ten percent" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s57_19025 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19025»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19025», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "attach wire rope to load developing 80 percent nominal strength", amt := "80 percent", quote := "method that develops at least 80" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19025», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "use zinc for socketing wire ropes", exc := ["terminations where other material is design feature"], quote := "zinc (spelter) shall be used for" },
-        { kind := .definition, who := "design feature", what := "manufacturer's original design or design approved by registered professional engineer", quote := "Design feature means either the manufacturer's" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19025», "c", some 2⟩, rules := [{ kind := .prohibition, who := "mine operator", what := "use splices for load end attachments", quote := "attachment methods using splices are prohibited." }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s57_19026 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19026»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19026», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19026», "a/1", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "attach wire rope securely by clips after spoke turn", quote := "Securely by clips after making one" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19026», "a/2", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "attach rope securely by clips after shaft turn if fixed", cond := ["drum is fixed to shaft"], quote := "Securely by clips after making one full turn around the shaft" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19026», "a/3", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "attach rope by assembled anchor bolts, clamps, or wedges", cond := ["attachment is design feature of hoist drum"], quote := "By properly assembled anchor bolts, clamps" },
-        { kind := .definition, who := "design feature", what := "manufacturer's original design or design approved by registered professional engineer", quote := "Design feature means either the manufacturer's" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19026», "b", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain minimum three full wire rope turns on drum", when := "rope extended to maximum working length", amt := "3 turns", quote := "minimum of three full turns of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s57_19027 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19027»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19027», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19027», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove rope by cutoff and reterminate if multiple broken wires", refs := [⟨UsLaw.Cfr.T30.«s57.19027», "", none⟩], quote := "More than one broken wire at" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19027», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove rope by cutoff and reterminate for improper attachment installation", refs := [⟨UsLaw.Cfr.T30.«s57.19027», "", none⟩], quote := "Improper installation of an attachment;" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19027», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove rope by cutoff and reterminate where slippage occurs at attachment", refs := [⟨UsLaw.Cfr.T30.«s57.19027», "", none⟩], quote := "Slippage at an attachment; or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19027», "d", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "remove rope by cutoff and reterminate where attachment shows corrosion", refs := [⟨UsLaw.Cfr.T30.«s57.19027», "", none⟩], quote := "Evidence of deterioration from corrosion at" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s57_19028 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19028»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19028», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "replace wire rope attachments when cracked, deformed, or excessively worn", quote := "Wire rope attachments shall be replaced" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19030 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19030»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19030», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "select, install, and maintain safety device attachments per manufacturer specifications", quote := "Safety device attachments to hoist ropes" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19035 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19035»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19035», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "construct headframes allowing for dead, live, and wind loads", quote := "All headframes shall be constructed with" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19036 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19036»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19036», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "construct headframes high enough for overtravel clearance and safe stopping", quote := "Headframes shall be high enough to" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19037 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19037»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19037», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "limit fleet angles to specified maximums on post-1979 hoists", amt := "max(1.5 deg smooth, 2 deg grooved)", scope := "hoists installed after November 15, 1979", quote := "Fleet angles on hoists installed after" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19038 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19038»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19038», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide platforms with toeboards and handrails around elevated sheaves", quote := "Platforms with toeboards and handrails shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19045 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19045»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19045», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "cover man cages and skips with metal bonnet", scope := "vertical or 45-degree inclined shafts", quote := "Man cages and skips used for" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19049 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19049»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19049», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "use buckets to hoist persons", exc := ["shaft sinking, inspection, maintenance, or repairs"], quote := "Buckets shall not be used to" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19050 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19050»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19050», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19050», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "attach bucket securely to crosshead during vertical shaft travel", scope := "vertical shaft sinking operations", refs := [⟨UsLaw.Cfr.T30.«s57.19050», "", none⟩], quote := "Be securely attached to a crosshead" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19050», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide overhead protection on personnel bucket in deep shafts", cond := ["shaft depth exceeds 50 feet"], scope := "vertical shaft sinking operations", refs := [⟨UsLaw.Cfr.T30.«s57.19050», "", none⟩], quote := "Have overhead protection when the shaft" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19050», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide sufficient depth or platform on personnel bucket", scope := "vertical shaft sinking operations", refs := [⟨UsLaw.Cfr.T30.«s57.19050», "", none⟩], quote := "Have sufficient depth or a suitably" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19050», "d", some 3⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide accidental dumping prevention devices on lower-bail supported buckets", scope := "vertical shaft sinking operations", refs := [⟨UsLaw.Cfr.T30.«s57.19050», "", none⟩], quote := "Have devices to prevent accidental dumping" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s57_19054 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19054»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19054», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "use lock coil construction rope guides", cond := ["rope guides used in shafts not shaft sinking"], quote := "rope guides shall be a type" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19055 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19055»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19055», "", none⟩, rules := [{ kind := .duty, who := "qualified hoistman", what := "remain within hearing of phone or signal device", cond := ["manual hoist used and persons underground"], quote := "qualified hoistman shall remain within hearing" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19056 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19056»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19056», "", none⟩, rules := [{ kind := .duty, who := "hoist operator", what := "remain readily available at or near automatic hoist", cond := ["automatic hoisting used and persons underground"], quote := "competent operator of the hoist shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19057 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19057»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19057», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "operate hoist without 12-month physician fitness certification", when := "within preceding 12 months", amt := "12 months", quote := "No person shall operate a hoist" },
-        { kind := .duty, who := "mine operator", what := "make hoist operator medical fitness certification available at mine", quote := "Such certification shall be available at" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19058 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19058»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19058», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "operate hoist unless experienced", exc := ["emergency or training of new hoistmen"], quote := "Only experienced hoistmen shall operate the" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19061 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19061»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19061», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "determine safe hoisting speed for each shaft and not exceed", quote := "safe speed for hoisting persons shall" },
-        { kind := .prohibition, who := "person", what := "hoist persons faster than 2,500 feet per minute", exc := ["in an emergency"], amt := "2,500 fpm", quote := "Persons shall not be hoisted at" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19062 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19062»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19062», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "limit normal operating acceleration and deceleration to 6 ft/sec^2", amt := "6 ft/s^2", quote := "Maximum normal operating acceleration and deceleration" },
-        { kind := .duty, who := "mine operator", what := "limit emergency braking deceleration to 16 ft/sec^2", amt := "16 ft/s^2", quote := "deceleration shall not exceed 16 feet" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19063 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19063»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19063», "", none⟩, rules := [{ kind := .prohibition, who := "unauthorized person", what := "enter or be in hoist rooms", quote := "Only authorized persons shall be in" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19065 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19065»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19065», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "lower conveyances by brakes alone", exc := ["during emergencies"], quote := "Conveyances shall not be lowered by" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19066 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19066»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19066», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "determine and post maximum riders allowed in conveyance", scope := "shafts inclined over 45 degrees", quote := "operator shall determine and post in" },
-        { kind := .duty, who := "mine operator", what := "provide 1.5 square feet floor space per conveyance rider", amt := "1.5 sq ft", scope := "shafts inclined over 45 degrees", quote := "Each person shall be provided a" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19067 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19067»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19067», "", none⟩, rules := [{ kind := .duty, who := "authorized person", what := "be in charge of personnel hoisting trip during shift changes", when := "during shift changes", quote := "authorized person shall be in charge" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19068 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19068»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19068», "", none⟩, rules := [{ kind := .duty, who := "person", what := "enter, ride, and leave conveyances in an orderly manner", quote := "Persons shall enter, ride, and leave" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19069 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19069»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19069», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "enter or leave moving conveyance or after move signal", quote := "Persons shall not enter or leave" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19070 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19070»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19070», "", none⟩, rules := [{ kind := .duty, who := "person", what := "keep cage doors or gates closed while persons hoisted", quote := "Cage doors or gates shall be" },
-        { kind := .prohibition, who := "person", what := "open cage doors or gates before cage stops", quote := "they shall not be opened until" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19071 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19071»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19071», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "ride in skips or buckets with muck, supplies, or non-hand tools", quote := "Persons shall not ride in skips" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19072 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19072»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19072», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "enclose cages and limit speed to man-speed under 1,000 fpm", cond := ["cages and skips combined in same compartment"], amt := "1,000 fpm", refs := [⟨UsLaw.Cfr.T30.«s57.19061», "", none⟩], quote := "cages shall be enclosed to protect" },
-        { kind := .prohibition, who := "person", what := "hoist muck with personnel during shift changes", when := "during shift changes", quote := "Muck shall not be hoisted with" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19073 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19073»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19073», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "hoist rock or supplies in shaft with persons during shift changes", exc := ["shaft compartments and bins partitioned against spillage"], when := "during shift changes", quote := "Rock or supplies shall not be" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19074 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19074»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19074», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "ride bail, rim, bonnet, or crosshead of shaft conveyance", exc := ["inspection/maintenance and suitable protection provided"], quote := "Persons shall not ride the bail" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19075 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19075»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19075», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "use open hooks to hoist buckets or conveyances", quote := "Open hooks shall not be used" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19076 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19076»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19076», "", none⟩, rules := [{ kind := .duty, who := "hoist operator", what := "limit bucket hoisting speeds to 500 fpm generally, 200 fpm near station", amt := "max(500 fpm, 200 fpm)", quote := "speeds shall not exceed 500" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19077 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19077»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19077», "", none⟩, rules := [{ kind := .duty, who := "hoist operator", what := "stop buckets 15 feet from shaft bottom awaiting bottom crew signal", amt := "15 feet", quote := "Buckets shall be stopped about 15" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19078 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19078»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19078», "", none⟩, rules := [{ kind := .duty, who := "hoist operator", what := "stop buckets three feet above shaft bottom until stabilized", amt := "3 feet", quote := "All buckets shall be stopped after" },
-        { kind := .duty, who := "hoist operator", what := "hoist bucket to crosshead at minimum speed after hoisting signal", quote := "hoisting to the crosshead shall be" },
-        { kind := .duty, who := "person", what := "attend signaling device constantly until bucket reaches guides", quote := "signaling device shall be attended constantly" },
-        { kind := .duty, who := "person", what := "attend signaling devices until crosshead is engaged when hoisting persons", cond := ["persons are hoisted"], quote := "signaling devices shall be attended until" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19079 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19079»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19079», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide mine car blocking means at landings and on cage", cond := ["mine cars hoisted by cage or skip"], quote := "means for blocking cars shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19080 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19080»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19080», "", none⟩, rules := [{ kind := .duty, who := "person", what := "secure tools, timbers, or materials hoisted to avoid shaft sides", quote := "tools, timbers, or other materials" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19081 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19081»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19081», "", none⟩, rules := [{ kind := .duty, who := "hoist operator", what := "release and raise or lower idle conveyances suitable distance", when := "conveyances not in use", quote := "conveyances controlled by a hoist operator" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19083 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19083»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19083», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "install manual overtravel backout device on each electric hoist", scope := "electric hoists", quote := "manually operated device shall be installed" },
-        { kind := .duty, who := "mine operator", what := "ensure overtravel backout device holds brake until proper torque developed", scope := "electric hoists", quote := "Such device shall not release the" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19090 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19090»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19090», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide two signaling methods between hoist room and shaft stations", amt := "2 methods", scope := "between shaft stations and hoist room", quote := "least two effective approved methods of" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19091 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19091»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19091», "", none⟩, rules := [{ kind := .duty, who := "hoist operator", what := "accept hoisting instructions only via regular signaling system", exc := ["signaling system is out of order"], quote := "Hoist operators shall accept hoisting instructions" },
-        { kind := .duty, who := "hoist operator", what := "accept conveyance instructions only from authorized persons during emergencies", cond := ["signaling system out of order or other emergency"], quote := "hoist operator shall accept instructions to" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19092 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19092»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19092», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide method to signal hoist operator from conveyances", scope := "any point in shaft", quote := "method shall be provided to signal" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19093 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19093»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19093», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "adopt and use standard code of hoisting signals at mine", quote := "standard code of hoisting signals shall" },
-        { kind := .prohibition, who := "hoist operator", what := "move shaft conveyance on a one bell signal", quote := "movement of a shaft conveyance on" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19094 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19094»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19094», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "post legible signal code prominently in hoist house and stations", quote := "legible signal code shall be posted" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19095 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19095»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19095», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "position signal devices within reach of bottom or attended by person", quote := "Hoisting signal devices shall be positioned" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19096 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19096»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19096», "", none⟩, rules := [{ kind := .duty, who := "person receiving or giving signals", what := "be familiar with posted signaling code", scope := "transporting persons or materials", quote := "Any person responsible for receiving or" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19100 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19100», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip shaft landings with safety gates preventing material passage", quote := "Shaft landings shall be equipped with" },
-        { kind := .duty, who := "person", what := "keep shaft landing gates closed except when loading or unloading", quote := "gates shall be closed except when" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19101 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19101», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "install positive stopblocks or derail switch on collar/landing tracks", scope := "tracks leading to shaft collar or landing", quote := "Positive stopblocks or a derail switch" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19102 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19102», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide means to guide movement of shaft conveyance", quote := "means shall be provided to guide" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19103 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19103», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "construct dumping facilities and loading pockets to minimize spillage", quote := "Dumping facilities and loading pockets shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19104 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19104», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide suitable clearance at shaft stations for safe movement", quote := "Suitable clearance at shaft stations shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19105 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19105», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide safe passage around open shaft compartments on multi-entrance landings", scope := "landings with multiple shaft entrances", quote := "safe means of passage around open" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_19106 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.19106»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.19106», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "keep shaft sets in good repair and clean of hazardous material", quote := "Shaft sets shall be kept in" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_9102 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9102», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "control movement of multiple independent rail equipment on same track safely", quote := "Movement of two or more pieces" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_9103 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9103», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "leave railcars on side tracks", exc := ["clearance is provided for traffic on adjacent tracks"], quote := "Railcars shall not be left on" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_9104 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9104», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "post/guard designated railroad crossings and plank or fill between rails", quote := "Designated railroad crossings shall be posted" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_9160 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9160», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "limit underground train movement carrying rock or material during shift changes", when := "during shift changes", quote := "During shift changes, the movement of" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_9200 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9200», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9200», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "transport persons in dippers, forks, clamshells, or buckets", exc := ["shaft buckets during sinking, inspection, maintenance, or repair"], quote := "Persons shall not be transported" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9200», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9200», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "transport persons in mobile equipment or railcar beds", exc := ["provisions made for secure travel"], quote := "In beds of mobile equipment or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9200», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "transport persons in beds with unloading devices", exc := ["means taken to prevent accidental unloading"], quote := "Means are taken to prevent accidental" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9200», "c", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "transport persons on top of loads in mobile equipment", quote := "On top of loads in mobile" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9200», "d", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "transport persons outside cabs, operator stations, and beds of mobile equipment", exc := ["maintenance, testing, training with secure travel provisions"], scope := "mobile equipment excluding rail equipment", quote := "Outside cabs, equipment operators' stations, and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9200», "e", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "transport persons in train locations exposing them to movement hazards", quote := "Between cars of trains, on the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9200», "e/1", some 7⟩, rules := [{ kind := .exemption, who := "car droppers", what := "rule against riding hazardous train locations does not apply", cond := ["secured with safety belts and lines"], refs := [⟨UsLaw.Cfr.T30.«s57.9200», "e", some 6⟩], quote := "This paragraph does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9200», "e/2", some 8⟩, rules := [{ kind := .prohibition, who := "brakemen and trainmen", what := "ride between cars of moving trains", quote := "Brakemen and trainmen are prohibited from" },
-        { kind := .permission, who := "brakemen and trainmen", what := "ride on leading end or other locations to perform duties", quote := "may ride on the leading end" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9200», "f", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "transport persons in overcrowded mobile equipment", quote := "To and from work areas in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9200», "g", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "transport persons in mobile equipment with unsecured materials or equipment", exc := ["items secured or small and hand-carriable safely"], quote := "In mobile equipment with materials or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9200», "h", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "transport persons on conveyors", exc := ["conveyors designed for safe transportation"], quote := "On conveyors unless the conveyors are" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s57_9201 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9201», "", none⟩, rules := [{ kind := .duty, who := "person", what := "load, transport, and unload equipment and supplies safely", quote := "Equipment and supplies shall be loaded" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_9202 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9202», "", none⟩, rules := [{ kind := .duty, who := "person", what := "break large rocks before loading and load mobile haulage equipment to minimize spillage", quote := "Large rocks shall be broken before" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_9260 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9260»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9260», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "transport supplies, materials, and tools with persons in underground mantrips", exc := ["small items carried by hand"], quote := "Supplies, materials, and tools, other" },
-        { kind := .duty, who := "mine operator", what := "operate mantrips independently of ore or supply trips", quote := "Mantrips shall be operated independently of" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_9261 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9261»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9261», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "carry tools or materials on top of underground locomotives", exc := ["secured rerailing devices creating no hazard"], quote := "Tools or materials shall not be" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_9300 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9300», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide and maintain berms or guardrails on hazardous roadway banks", quote := "Berms or guardrails shall be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9300», "b", some 1⟩, rules := [{ kind := .duty, who := "mine operator", what := "ensure berms or guardrails are at least mid-axle height of largest equipment", quote := "at least mid-axle height of the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9300», "c", some 2⟩, rules := [{ kind := .permission, who := "mine operator", what := "provide openings in berms for roadway drainage", quote := "Berms may have openings to the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9300», "d", some 3⟩, rules := [{ kind := .exemption, who := "elevated roadways", what := "berms or guardrails are not required", cond := ["infrequently traveled by service vehicles and paragraph (d) conditions met"], refs := [⟨UsLaw.Cfr.T30.«s57.9300», "d/1", some 4⟩, ⟨UsLaw.Cfr.T30.«s57.9300», "d/2", some 5⟩, ⟨UsLaw.Cfr.T30.«s57.9300», "d/3", some 6⟩, ⟨UsLaw.Cfr.T30.«s57.9300», "d/4", some 7⟩, ⟨UsLaw.Cfr.T30.«s57.9300», "d/5", some 8⟩], quote := "berms or guardrails are not required" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9300», "d/1", some 4⟩, rules := [{ kind := .duty, who := "mine operator", what := "install locked gates at entrance points to unbermed roadway", quote := "Locked gates are installed at the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9300», "d/2", some 5⟩, rules := [{ kind := .duty, who := "mine operator", what := "post signs warning that roadway is not bermed", quote := "Signs are posted warning that the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9300», "d/3", some 6⟩, rules := [{ kind := .duty, who := "mine operator", what := "install delineators along perimeter visible for both travel directions", quote := "Delineators are installed along the perimeter" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9300», "d/4", some 7⟩, rules := [{ kind := .duty, who := "mine operator", what := "post and observe maximum speed limit considering roadway factors", quote := "A maximum speed limit is posted" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9300», "d/5", some 8⟩, rules := [{ kind := .duty, who := "mine operator", what := "maintain road surface traction or take corrective measures", quote := "Road surface traction is not impaired" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9300», "e", some 9⟩, rules := [{ kind := .exemption, who := "rail beds", what := "berm or guardrail standard does not apply to rail beds", refs := [⟨UsLaw.Cfr.T30.«s57.9300», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s57.9300», "b", some 1⟩], quote := "This standard is not applicable to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s57_9301 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9301», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "provide impeding devices at dumping locations with overtravel or overturning hazard", quote := "Berms, bumper blocks, safety hooks, or" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_9302 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9302»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9302», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "install stopblocks, derail devices, or protective devices against runaway rail equipment", quote := "Stopblocks, derail devices, or other devices" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_9303 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9303»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9303», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "design and construct ramps and dumping facilities to support loads safely", quote := "Ramps and dumping facilities shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s57_9304 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9304»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9304», "a", some 0⟩, rules := [{ kind := .duty, who := "mine operator", what := "visually inspect dumping locations prior to work and as conditions warrant", quote := "Dumping locations shall be visually inspected" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9304», "b", some 1⟩, rules := [{ kind := .duty, who := "mobile equipment operator", what := "dump loads safe distance back from unstable bank edge", when := "evidence ground may fail to support equipment", quote := "loads shall be dumped a safe" }] }],
+noncomputable def c_s285_637 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.637»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.637», "a", some 0⟩, rules := [{ kind := .permission, who := "lessee", what := "commence commercial operations", cond := ["non-FERC license project", "requirements met"], refs := [⟨UsLaw.Cfr.T30.«s285.637», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s285.637», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.637», "a/3", some 3⟩, ⟨UsLaw.Cfr.T30.«s285.637», "a/4", some 4⟩], quote := "you may commence commercial operations after" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.637», "a/1", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "submit information consistent with § 285.702(c) and (d)", refs := [⟨UsLaw.Cfr.T30.«s285.702», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.702», "d", some 3⟩], quote := "You submit information consistent with §" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.637», "a/2", some 2⟩, rules := [{ kind := .duty, who := "CVA", what := "submit project verification report or interim reports", refs := [⟨UsLaw.Cfr.T30.«s285.708», "a/5", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.708», "b/1", some 9⟩, ⟨UsLaw.Cfr.T30.«s285.712», "a", some 0⟩], quote := "Your CVA submits the project verification" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.637», "a/3", some 3⟩, rules := [{ kind := .duty, who := "CVA", what := "submit Critical Safety Systems commissioning records", refs := [⟨UsLaw.Cfr.T30.«s285.708», "a/6", some 6⟩, ⟨UsLaw.Cfr.T30.«s285.712», "a", some 0⟩], quote := "Your CVA submits the Critical Safety" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.637», "a/4", some 4⟩, rules := [{ kind := .permission, who := "lessee", what := "continue commercial operations while BSEE reviews", refs := [⟨UsLaw.Cfr.T30.«s285.700», "d", some 8⟩, ⟨UsLaw.Cfr.T30.«s285.712», "a", some 0⟩], quote := "You may continue commercial operations while" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.637», "b", some 5⟩, rules := [{ kind := .duty, who := "lessee", what := "submit submittals for additional facilities", when := "to continue commercial operations", refs := [⟨UsLaw.Cfr.T30.«s285.637», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s285.637», "a/3", some 3⟩], quote := "you must submit information in paragraphs" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.637», "c", some 6⟩, rules := [{ kind := .duty, who := "lessee", what := "notify BSEE", when := "within 10 business days after commencing", quote := "You must notify BSEE within 10" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s285_638 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.638»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.638», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "decommission project and submit application", when := "upon completion of approved COP activities", refs := [⟨UsLaw.Cfr.T30.«s285.905», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.906», "", none⟩], quote := "you must decommission your project as" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.638», "b", some 1⟩, rules := [{ kind := .effect, who := "FERC license terms", what := "govern decommissioning activities", when := "upon completion of FERC license activities", quote := "the terms of your FERC license" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s57_9305 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9305»,
+noncomputable def c_s285_650 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.650»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9305», "a", some 0⟩, rules := [{ kind := .duty, who := "truck spotter", what := "be in clear while trucks back into dumping position or dump", quote := "they shall be in the clear" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9305», "b", some 1⟩, rules := [{ kind := .duty, who := "truck spotter", what := "use signal lights to direct trucks where visibility is limited", quote := "Spotters shall use signal lights to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9305», "c", some 2⟩, rules := [{ kind := .duty, who := "truck operator", what := "stop truck when spotter signals cannot be clearly recognized", quote := "When a truck operator cannot clearly" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s285.650», "", none⟩, rules := [{ kind := .permission, who := "lessee", what := "begin conducting approved GAP activities", exc := ["involves project easement or complex facility"], when := "after BOEM approves GAP", quote := "you may begin conducting the approved" }] }],
+    worded := [none] }
+
+noncomputable def c_s285_651 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.651»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.651», "", none⟩, rules := [{ kind := .duty, who := "applicant or lessee", what := "comply with subpart G and submit SMS", cond := ["applying for easement or complex facility"], when := "before construction may begin", refs := [⟨UsLaw.Cfr.T30.«s285.810», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.648», "a/1", some 1⟩], quote := "you also must comply with the" }] }],
+    worded := [none] }
+
+noncomputable def c_s285_653 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.653»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.653», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "notify BSEE in writing", when := "within 30 days after completing installation", quote := "You must notify BSEE in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.653», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "submit compliance certification and accompanying materials", when := "annually or other BOEM frequency", refs := [⟨UsLaw.Cfr.T30.«s285.653», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.653», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s585.648», "e/1", some 7⟩], quote := "You must annually (or other frequency" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.653», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.653», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s285_700 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.700»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.700», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "submit FDR and FIR to BSEE", when := "before installing facilities", refs := [⟨UsLaw.Cfr.T30.«s285.700», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s285.700», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s585.614», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s585.632», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s585.651», "", none⟩], quote := "You must submit the following reports" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.700», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.700», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.700», "b", some 3⟩, rules := [{ kind := .permission, who := "lessee", what := "submit separate FDRs and FIRs for integrated packages", exc := ["otherwise agreed to by BSEE"], refs := [⟨UsLaw.Cfr.T30.«s285.700», "b/1", some 4⟩, ⟨UsLaw.Cfr.T30.«s285.700», "b/2", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.700», "b/3", some 6⟩], quote := "You may submit separate FDRs and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.700», "b/1", some 4⟩, rules := [{ kind := .duty, who := "lessee", what := "ensure package FDRs and FIRs are complete", cond := ["separate FDRs and FIRs submitted"], quote := "Ensure FDR(s) and FIR(s) for" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.700», "b/2", some 5⟩, rules := [{ kind := .duty, who := "lessee", what := "explain integrated functioning to BSEE", cond := ["separate FDRs and FIRs submitted"], quote := "Explain to BSEE how all FDR(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.700», "b/3", some 6⟩, rules := [{ kind := .duty, who := "lessee", what := "demonstrate integration verified by CVA", cond := ["separate FDRs and FIRs submitted"], quote := "Demonstrate that such integration has been" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.700», "c", some 7⟩, rules := [{ kind := .permission, who := "lessee", what := "submit FDRs and FIRs before or after approval", quote := "You may submit your FDRs and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.700», "d", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.700», "d/1", some 9⟩, rules := [{ kind := .permission, who := "lessee", what := "commence fabrication and installation on OCS", cond := ["deemed submitted pre-approval", "non-objection or 60 business days"], scope := "OCS", refs := [⟨UsLaw.Cfr.T30.«s285.700», "b", some 3⟩], quote := "you may commence fabrication and installation" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.700», "d/2", some 10⟩, rules := [{ kind := .permission, who := "lessee", what := "commence fabrication and installation on OCS", cond := ["deemed submitted post-approval", "non-objection or 60 business days"], scope := "OCS", refs := [⟨UsLaw.Cfr.T30.«s285.700», "b", some 3⟩], quote := "you may commence fabrication and installation" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.700», "e", some 11⟩, rules := [{ kind := .permission, who := "lessee", what := "commence non-OCS procurement or fabrication", when := "prior to submitting required reports or plans", refs := [⟨UsLaw.Cfr.T30.«s285.700», "a", some 0⟩], quote := "You may commence procurement of discrete" },
+        { kind := .power, who := "BSEE", what := "object to installation of components on OCS", scope := "OCS", refs := [⟨UsLaw.Cfr.T30.«s285.700», "a", some 0⟩], quote := "BSEE may object to the installation" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.700», "f", some 12⟩, rules := [{ kind := .duty, who := "BSEE", what := "notify in writing within 60 business days", when := "if BSEE has objections", quote := "we will notify you in writing" },
+        { kind := .power, who := "BSEE", what := "send correspondence detailing objections and requesting actions", quote := "BSEE may follow up with written" },
+        { kind := .prohibition, who := "lessee", what := "commence OCS fabrication or installation | until: all objections resolved to BSEE satisfaction", scope := "OCS", quote := "You cannot commence fabrication or installation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s285_701 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.701»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "include required items in FDR", refs := [⟨UsLaw.Cfr.T30.«s285.105», "a", some 0⟩], quote := "You must include the following items" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "meet Coast Guard structural requirements and design considerations", cond := ["floating facility"], refs := [⟨UsLaw.Cfr.T30.«s285.701», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s285.701», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.701», "b/2", some 3⟩], quote := "your design must meet the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "c", some 4⟩, rules := [{ kind := .duty, who := "lessee", what := "submit FDR to BSEE and provide records location", refs := [⟨UsLaw.Cfr.T30.«s285.110», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.714», "c", some 8⟩], quote := "You must submit your FDR to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "d", some 5⟩, rules := [{ kind := .duty, who := "lessee", what := "include CVA certification statement in FDR", cond := ["required to use CVA"], quote := "the FDR must include the following" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s285_702 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.702»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.702», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "describe fabrication and installation and include items", refs := [⟨UsLaw.Cfr.T30.«s285.105», "a", some 0⟩], quote := "Your Fabrication and Installation Report must" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.702», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "submit FIR to BSEE", refs := [⟨UsLaw.Cfr.T30.«s285.110», "", none⟩], quote := "You must submit your FIR to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.702», "c", some 2⟩, rules := [{ kind := .duty, who := "lessee", what := "provide location of records", refs := [⟨UsLaw.Cfr.T30.«s285.714», "c", some 8⟩], quote := "You must provide the location of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.702», "d", some 3⟩, rules := [{ kind := .duty, who := "lessee", what := "include CVA certification statement in FIR", cond := ["required to use CVA"], quote := "the FIR must include the following" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s285_703 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.703»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.703», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "submit certified Project Modification or Repair Report", refs := [⟨UsLaw.Cfr.T30.«s285.703», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s285.703», "a/2", some 2⟩], quote := "You must submit a Project Modification" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.703», "a/1", some 1⟩, rules := [{ kind := .definition, who := "major repair", what := "corrective action affecting structural integrity or Critical Safety Systems", refs := [⟨UsLaw.Cfr.T30.«s285.703», "a", some 0⟩], quote := "A “major repair” is a corrective" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.703», "a/2", some 2⟩, rules := [{ kind := .definition, who := "major modification", what := "alteration affecting structural integrity or Critical Safety Systems", refs := [⟨UsLaw.Cfr.T30.«s285.703», "a", some 0⟩], quote := "A “major modification” is an alteration" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.703», "b", some 3⟩, rules := [{ kind := .duty, who := "lessee", what := "identify records location in report", refs := [⟨UsLaw.Cfr.T30.«s285.714», "c", some 8⟩], quote := "The report must also identify the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.703», "c", some 4⟩, rules := [{ kind := .duty, who := "lessee", what := "include CVA certification statement in report", cond := ["required to use CVA"], refs := [⟨UsLaw.Cfr.T30.«s285.703», "a", some 0⟩], quote := "the report described in paragraph (a)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s285_704 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.704»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.704», "a", some 0⟩, rules := [{ kind := .duty, who := "BSEE", what := "review proposed FDR, FIR, or project verification report", when := "within 20 business days after receipt", refs := [⟨UsLaw.Cfr.T30.«s285.701», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.702», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.712», "", none⟩], quote := "BSEE will review your submission" },
+        { kind := .effect, who := "proposed FDR, FIR, or project verification report", what := "deemed submitted", cond := ["sufficiently complete and accurate"], refs := [⟨UsLaw.Cfr.T30.«s285.701», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.702», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.712», "", none⟩], quote := "BSEE will deem your FDR, FIR" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.704», "b", some 1⟩, rules := [{ kind := .duty, who := "BSEE", what := "notify submitter of problem or deficiency", cond := ["submission has not met paragraph (a) conditions"], when := "within 20 business days after receipt", refs := [⟨UsLaw.Cfr.T30.«s285.704», "a", some 0⟩], quote := "BSEE will notify you of the problem" },
+        { kind := .effect, who := "proposed FDR, FIR, or project verification report", what := "not deemed submitted | until: all problems or deficiencies corrected", quote := "BSEE will not deem your FDR" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.704», "c", some 2⟩, rules := [{ kind := .duty, who := "BSEE", what := "notify submitter when reports are deemed submitted", quote := "BSEE will notify you when the FDR" },
+        { kind := .effect, who := "proposed FDR, FIR, or project verification report", what := "deemed submitted", cond := ["BSEE has not notified of problems"], when := "within 20 business days", quote := "it is deemed submitted" },
+        { kind := .effect, who := "time period in § 285.700(d)", what := "does not begin running | until: report is deemed submitted", refs := [⟨UsLaw.Cfr.T30.«s285.700», "d", some 8⟩], quote := "the time period in § 285.700(d)" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s57_9306 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9306»,
+noncomputable def c_s285_705 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.705»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9306», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "install advance warning devices and mark restricted clearance areas conspicuously", quote := "Where restricted clearance creates a hazard" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "use CVAs to review and verify FDRs, FIRs, and reports", exc := ["BSEE waives requirement under paragraph (c)"], refs := [⟨UsLaw.Cfr.T30.«s285.705», "c", some 6⟩], quote := "you must use one or more CVAs" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "CVA", what := "ensure facilities conform with engineering practices, FDRs, FIRs, and location", quote := "Ensure that your facilities are designed" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "CVA", what := "ensure Critical Safety Systems and Equipment are commissioned properly", quote := "Ensure Critical Safety Systems and Equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "CVA", what := "ensure major repairs and modifications conform with engineering practices", quote := "Ensure that major repairs and major" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "b/4", some 5⟩, rules := [{ kind := .purpose, who := "CVA", what := "provide reports of all incidents affecting facility design, fabrication, installation", quote := "Provide BSEE and you with reports" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "c", some 6⟩, rules := [{ kind := .power, who := "BSEE", what := "waive CVA requirement in whole or in part", cond := ["applicant demonstrates standard design, fabrication, installation, or repairs"], quote := "BSEE may waive in whole or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "d", some 7⟩, rules := [{ kind := .duty, who := "lessee", what := "submit CVA waiver request to BSEE in writing", quote := "You must submit a request to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "d/1", some 8⟩, rules := [{ kind := .duty, who := "BSEE", what := "review waiver request and notify lessee of decision", quote := "BSEE will review your request to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "d/2", some 9⟩, rules := [{ kind := .permission, who := "lessee", what := "file an appeal under § 285.118", cond := ["BSEE does not waive CVA requirement"], refs := [⟨UsLaw.Cfr.T30.«s285.118», "", none⟩], quote := "you may file an appeal under" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "d/3", some 10⟩, rules := [{ kind := .duty, who := "project engineer", what := "perform duties and responsibilities of CVA", cond := ["BSEE waives CVA requirement"], quote := "your project engineer must perform the" },
+        { kind := .duty, who := "lessee", what := "submit project engineer qualifications to BSEE in waiver request", quote := "You must submit the project engineer's" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s285_706 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.706»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.706», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "nominate CVA for BSEE approval before verification activities", quote := "A CVA must be nominated by" },
+        { kind := .duty, who := "lessee", what := "nominate general project CVA", cond := ["intending to use multiple CVAs"], when := "no later than COP submission", quote := "you must nominate a general project" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.706», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "submit document list and qualification statement for nominated CVA", refs := [⟨UsLaw.Cfr.T30.«s285.706», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.706», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s285.706», "b/3", some 4⟩, ⟨UsLaw.Cfr.T30.«s285.706», "b/4", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.706», "b/5", some 6⟩, ⟨UsLaw.Cfr.T30.«s285.706», "b/6", some 7⟩, ⟨UsLaw.Cfr.T30.«s285.706», "b/7", some 8⟩], quote := "you must submit to BSEE a" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.706», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.706», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.706», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.706», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.706», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.706», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.706», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.706», "c", some 9⟩, rules := [{ kind := .prohibition, who := "CVA", what := "function in capacity creating conflict of interest", quote := "Individuals or organizations acting as CVAs" },
+        { kind := .prohibition, who := "CVA", what := "have prepared or been involved in plans for verified facilities", quote := "The CVA must not have prepared" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.706», "d", some 10⟩, rules := [{ kind := .duty, who := "CVA", what := "conduct verification by or under registered professional engineer supervision", quote := "The verification and certification must be" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.706», "e", some 11⟩, rules := [{ kind := .power, who := "BSEE", what := "approve or disapprove CVA during review of COP, SAP, or GAP", quote := "BSEE will approve or disapprove your" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.706», "f", some 12⟩, rules := [{ kind := .duty, who := "lessee", what := "nominate new CVA for BSEE approval", cond := ["approved CVA cannot serve or fails requirements"], refs := [⟨UsLaw.Cfr.T30.«s285.706», "f/1", some 13⟩, ⟨UsLaw.Cfr.T30.«s285.706», "f/2", some 14⟩], quote := "You must nominate a new CVA" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.706», "f/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.706», "f/2", some 14⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s285_707 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.707»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "a", some 0⟩, rules := [{ kind := .duty, who := "CVA", what := "use good engineering judgment and practices in facility design assessment", cond := ["required to use a CVA"], refs := [⟨UsLaw.Cfr.T30.«s285.707», "", none⟩], quote := "The CVA must use good engineering" },
+        { kind := .duty, who := "CVA", what := "verify facility designed for environmental/functional load conditions and minimum risk", cond := ["required to use a CVA"], refs := [⟨UsLaw.Cfr.T30.«s285.707», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.105», "a", some 0⟩], quote := "The CVA must verify to BSEE" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "b", some 1⟩, rules := [{ kind := .duty, who := "CVA", what := "conduct independent assessment of proposed design criteria and analyses", cond := ["required to use a CVA"], refs := [⟨UsLaw.Cfr.T30.«s285.707», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.707», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.707», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s285.707», "b/3", some 4⟩, ⟨UsLaw.Cfr.T30.«s285.707», "b/4", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.707», "b/5", some 6⟩, ⟨UsLaw.Cfr.T30.«s285.707», "b/6", some 7⟩, ⟨UsLaw.Cfr.T30.«s285.707», "b/7", some 8⟩, ⟨UsLaw.Cfr.T30.«s285.707», "b/8", some 9⟩, ⟨UsLaw.Cfr.T30.«s285.707», "b/9", some 10⟩, ⟨UsLaw.Cfr.T30.«s285.707», "b/10", some 11⟩], quote := "The CVA must conduct an independent" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "c", some 12⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "verify structural integrity and stability Coast Guard requirements are met", cond := ["floating facility"], refs := [⟨UsLaw.Cfr.T30.«s285.707», "", none⟩], quote := "the CVA or project engineer must" },
+        { kind := .duty, who := "CVA", what := "consider foundations, pilings, templates, anchoring, mooring, tendon, or tethering systems", cond := ["floating facility"], refs := [⟨UsLaw.Cfr.T30.«s285.707», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.707», "c/1", some 13⟩, ⟨UsLaw.Cfr.T30.«s285.707», "c/2", some 14⟩], quote := "The CVA must also consider" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "c/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.707», "c/2", some 14⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s285_708 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.708»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.708», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.708», "a/1", some 1⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "assess fabrication, installation, and Critical Safety Systems commissioning", quote := "Use good engineering judgment and practice" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.708», "a/2", some 2⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "monitor fabrication, installation, and Critical Safety Systems commissioning", refs := [⟨UsLaw.Cfr.T30.«s285.708», "b", some 8⟩], quote := "Monitor the fabrication and installation of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.708», "a/3", some 3⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "make periodic onsite fabrication inspections and verify required items", refs := [⟨UsLaw.Cfr.T30.«s285.709», "", none⟩], quote := "Make periodic onsite inspections while fabrication" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.708», "a/4", some 4⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "make periodic onsite installation inspections satisfying § 285.710", refs := [⟨UsLaw.Cfr.T30.«s285.710», "", none⟩], quote := "Make periodic onsite inspections while installation" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.708», "a/5", some 5⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "certify in Project Verification Reports components are fabricated and installed", refs := [⟨UsLaw.Cfr.T30.«s285.714», "c", some 8⟩], quote := "Certify in Project Verification Reports that" },
+        { kind := .duty, who := "general project CVA", what := "submit final project verification report containing certification", cond := ["multiple CVAs are involved"], quote := "the general project CVA must submit" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.708», "a/6", some 6⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "provide records documenting commissioning of Critical Safety Systems and Equipment", quote := "Provide records documenting that Critical Safety" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.708», "a/7", some 7⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "identify location of records pertaining to Critical Safety Systems commissioning", refs := [⟨UsLaw.Cfr.T30.«s285.714», "c", some 8⟩], quote := "Identify the location of all records" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.708», "b", some 8⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "monitor fabrication, installation, and commissioning against FDRs and FIRs", refs := [⟨UsLaw.Cfr.T30.«s285.708», "a/4", some 4⟩, ⟨UsLaw.Cfr.T30.«s285.708», "a/5", some 5⟩], quote := "the CVA or project engineer must" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.708», "b/1", some 9⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "inform lessee and BSEE of changes to procedures or design", cond := ["procedures changed or specifications modified"], quote := "the CVA or project engineer must" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.708», "b/2", some 10⟩, rules := [{ kind := .duty, who := "lessee", what := "inform BSEE if accepting modifications", cond := ["lessee accepts modifications"], quote := "you must also inform BSEE" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s285_709 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.709»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "a", some 0⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "make periodic onsite inspections and verify fabrication items", refs := [⟨UsLaw.Cfr.T30.«s285.708», "a/3", some 3⟩, ⟨UsLaw.Cfr.T30.«s285.709», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s285.709», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.709», "a/3", some 3⟩, ⟨UsLaw.Cfr.T30.«s285.709», "a/4", some 4⟩, ⟨UsLaw.Cfr.T30.«s285.709», "a/5", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.709», "a/6", some 6⟩, ⟨UsLaw.Cfr.T30.«s285.709», "a/7", some 7⟩, ⟨UsLaw.Cfr.T30.«s285.709», "a/8", some 8⟩, ⟨UsLaw.Cfr.T30.«s285.709», "a/9", some 9⟩, ⟨UsLaw.Cfr.T30.«s285.709», "a/10", some 10⟩, ⟨UsLaw.Cfr.T30.«s285.709», "a/11", some 11⟩, ⟨UsLaw.Cfr.T30.«s285.709», "a/12", some 12⟩, ⟨UsLaw.Cfr.T30.«s285.709», "a/13", some 13⟩, ⟨UsLaw.Cfr.T30.«s285.709», "a/14", some 14⟩], quote := "make periodic onsite inspections while fabrication" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "a/11", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "a/12", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "a/13", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "a/14", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "b", some 15⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "verify Coast Guard structural integrity and stability requirements are met", cond := ["floating facility"], quote := "the CVA or project engineer must" },
+        { kind := .duty, who := "CVA or project engineer", what := "consider foundations, anchoring, mooring, tendon, or tethering systems", cond := ["floating facility"], refs := [⟨UsLaw.Cfr.T30.«s285.709», "b/1", some 16⟩, ⟨UsLaw.Cfr.T30.«s285.709», "b/2", some 17⟩], quote := "The CVA or project engineer must" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "b/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.709», "b/2", some 17⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s285_710 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.710»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "a", some 0⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "make periodic onsite inspections to verify, witness, survey, or check installation", refs := [⟨UsLaw.Cfr.T30.«s285.708», "a/4", some 4⟩], quote := "make periodic onsite inspections while installation" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "b", some 1⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "verify installation procedures, locations, and Critical Safety Systems commissioning", refs := [⟨UsLaw.Cfr.T30.«s285.710», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.710», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s285.710», "b/3", some 4⟩, ⟨UsLaw.Cfr.T30.«s285.710», "b/4", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.710», "b/5", some 6⟩, ⟨UsLaw.Cfr.T30.«s285.710», "b/6", some 7⟩, ⟨UsLaw.Cfr.T30.«s285.710», "b/7", some 8⟩, ⟨UsLaw.Cfr.T30.«s285.710», "b/8", some 9⟩, ⟨UsLaw.Cfr.T30.«s285.710», "b/9", some 10⟩], quote := "verify, as appropriate, all of the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "c", some 11⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "verify proper procedures for loadout, installation, and safety commissioning", cond := ["fixed or floating facility"], refs := [⟨UsLaw.Cfr.T30.«s285.710», "c/1", some 12⟩, ⟨UsLaw.Cfr.T30.«s285.710», "c/2", some 13⟩, ⟨UsLaw.Cfr.T30.«s285.710», "c/3", some 14⟩], quote := "verify that proper procedures were used" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "c/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "c/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "c/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "d", some 15⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "verify structural integrity, stability, ballast, and proper procedures", cond := ["floating facility"], refs := [⟨UsLaw.Cfr.T30.«s285.710», "d/1", some 16⟩, ⟨UsLaw.Cfr.T30.«s285.710», "d/2", some 17⟩, ⟨UsLaw.Cfr.T30.«s285.710», "d/3", some 18⟩], quote := "verify structural integrity, stability, and ballast" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "d/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "d/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "d/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "e", some 19⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "conduct onsite inspection of installed facility per approved scope", quote := "conduct an onsite inspection of the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "f", some 20⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "make periodic onsite inspections to witness commissioning of safety systems", refs := [⟨UsLaw.Cfr.T30.«s285.710», "f/1", some 21⟩, ⟨UsLaw.Cfr.T30.«s285.710», "f/2", some 22⟩], quote := "make periodic onsite inspections to witness" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "f/1", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "f/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.710», "g", some 23⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "spot-check equipment, procedures, and recordkeeping for compliance", quote := "spot-check the equipment, procedures, and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s285_712 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.712»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.712», "a", some 0⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "submit all required reports and records to lessee and BSEE", quote := "prepare and submit to you and" },
+        { kind := .duty, who := "CVA or project engineer", what := "submit interim reports to lessee and BSEE upon BSEE request", quote := "submit interim reports to you and" },
+        { kind := .duty, who := "BSEE", what := "review and respond to interim reports within 30 days", when := "within 30 days", quote := "BSEE will review and respond within" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.712», "b", some 1⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "submit final report to BSEE pursuant to § 285.110", refs := [⟨UsLaw.Cfr.T30.«s285.110», "", none⟩], quote := "submit the final report to BSEE" },
+        { kind := .duty, who := "CVA or project engineer", what := "include required details, descriptions, findings, comments, and issue summaries", refs := [⟨UsLaw.Cfr.T30.«s285.712», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.712», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s285.712», "b/3", some 4⟩, ⟨UsLaw.Cfr.T30.«s285.712», "b/4", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.712», "b/5", some 6⟩], quote := "In each report, the CVA" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.712», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.712», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.712», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.712», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.712», "b/5", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s285_714 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.714»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.714», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "compile, retain, and make available specified records to BSEE | until: BOEM releases financial assurance under 30 CFR 585.534", refs := [⟨UsLaw.Cfr.T30.«s585.534», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.714», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s285.714», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.714», "a/3", some 3⟩, ⟨UsLaw.Cfr.T30.«s285.714», "a/4", some 4⟩, ⟨UsLaw.Cfr.T30.«s285.714», "a/5", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.714», "a/6", some 6⟩], quote := "compile, retain, and make available to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.714», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.714», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.714», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.714», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.714», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.714», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.714», "b", some 7⟩, rules := [{ kind := .duty, who := "lessee", what := "record and retain original material test results of primary structural materials | until: BOEM releases financial assurance under 30 CFR 585.534", refs := [⟨UsLaw.Cfr.T30.«s585.534», "", none⟩], quote := "record and retain the original material" },
+        { kind := .definition, who := "Primary material", what := "material that if failed leads to significant safety/reliability reduction", quote := "Primary material is material that, should" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.714», "c", some 8⟩, rules := [{ kind := .duty, who := "lessee", what := "provide BSEE with location of records", refs := [⟨UsLaw.Cfr.T30.«s285.701», "c", some 4⟩, ⟨UsLaw.Cfr.T30.«s285.701», "d", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.702», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.702», "d", some 3⟩, ⟨UsLaw.Cfr.T30.«s285.703», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s285.708», "a/5", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.708», "a/7", some 7⟩], quote := "provide BSEE with the location of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s285_800 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.800»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.800», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "conduct lease/grant activities per § 285.105(a) using trained personnel and safe technology", refs := [⟨UsLaw.Cfr.T30.«s285.105», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s285.800», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s285.800», "a/2", some 2⟩], quote := "conduct all activities on your lease" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.800», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.800», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.800», "b", some 3⟩, rules := [{ kind := .duty, who := "lessee", what := "certify compliance with terms in approved SAP, COP, or GAP", refs := [⟨UsLaw.Cfr.T30.«s285.615», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s285.633», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s285.653», "b", some 1⟩], quote := "certify compliance with those terms and" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s285_801 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.801»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.801», "", none⟩, rules := [{ kind := .duty, who := "lessee", what := "comply with all measures required under 30 CFR 585.701", refs := [⟨UsLaw.Cfr.T30.«s585.701», "", none⟩], quote := "comply with all measures required under" }] }],
     worded := [none] }
 
-noncomputable def c_s57_9307 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9307»,
+noncomputable def c_s285_802 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.802»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9307», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "design, install, and maintain roadbeds and railroad tracks for safe operation", quote := "Roadbeds and all elements of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s285.802», "", none⟩, rules := [{ kind := .duty, who := "lessee", what := "comply with all measures required under 30 CFR 585.702", refs := [⟨UsLaw.Cfr.T30.«s585.702», "", none⟩], quote := "comply with all measures required under" }] }],
     worded := [none] }
 
-noncomputable def c_s57_9308 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9308»,
+noncomputable def c_s285_803 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.803»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9308», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "install switch throws to provide clearance protecting switchmen from moving trains", quote := "Switch throws shall be installed to" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s285.803», "", none⟩, rules := [{ kind := .duty, who := "lessee", what := "comply with all measures required under 30 CFR 585.703", refs := [⟨UsLaw.Cfr.T30.«s585.703», "", none⟩], quote := "comply with all measures required under" }] }],
     worded := [none] }
 
-noncomputable def c_s57_9309 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9309»,
+noncomputable def c_s285_810 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.810»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9309», "", none⟩, rules := [{ kind := .duty, who := "mine operator", what := "design chute-loading installations to provide safe location for chute pullers", quote := "Chute-loading installations shall be designed" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "", none⟩, rules := [{ kind := .duty, who := "lessee", what := "use Safety Management System for OCS development and operations", quote := "You are required to use a" },
+        { kind := .duty, who := "lessee", what := "provide SMS to BSEE upon request", quote := "provide your SMS to BSEE upon" },
+        { kind := .duty, who := "lessee", what := "submit detailed description of SMS with COP, SAP, or GAP", refs := [⟨UsLaw.Cfr.T30.«s585.627», "d", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.614», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s285.651», "", none⟩], quote := "submit a detailed description of the" },
+        { kind := .duty, who := "lessee", what := "ensure SMS addresses safety, monitoring, emergencies, fire, testing, and training", refs := [⟨UsLaw.Cfr.T30.«s285.810», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s285.810», "b", some 6⟩, ⟨UsLaw.Cfr.T30.«s285.810», "c", some 12⟩, ⟨UsLaw.Cfr.T30.«s285.810», "d", some 18⟩, ⟨UsLaw.Cfr.T30.«s285.810», "e", some 19⟩, ⟨UsLaw.Cfr.T30.«s285.810», "f", some 24⟩], quote := "Your SMS must address" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "b/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "b/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "b/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "c/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "c/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "c/3", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "c/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "c/5", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "d", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "e", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "e/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "e/1/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "e/1/ii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "e/2", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "f", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "f/1", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.810», "f/2", some 26⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s285_811 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.811»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.811», "", none⟩, rules := [{ kind := .exemption, who := "lessee", what := "not required to obtain certification of SMS from accreditation organization", quote := "You are not required to obtain" },
+        { kind := .duty, who := "BSEE", what := "consider SMS certification in determining inspection frequency and corrective oversight scope", quote := "BSEE will consider such certification in" }] }],
     worded := [none] }
 
-noncomputable def c_s57_9310 : Coverage :=
-  { sec := UsLaw.Cfr.T30.«s57.9310»,
+noncomputable def c_s285_812 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.812»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9310», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "warn affected persons and allow clearance time prior to chute-pulling", quote := "Prior to chute-pulling, persons who" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9310», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "be experienced, familiar with task, know hazards, and use proper tools", when := "attempting to free chute hangups", quote := "Persons attempting to free chute hangups" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.9310», "c", some 2⟩, rules := [{ kind := .duty, who := "mine operator", what := "equip empty chute with guard or isolate persons from flying rock", when := "dumping broken rock into empty chute", quote := "the chute shall be equipped with" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s285.812», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "ensure SMS functional before and during any OCS lease activity", quote := "Your SMS must be functional before" },
+        { kind := .duty, who := "lessee", what := "conduct activities described in approved plan in accordance with SMS", refs := [⟨UsLaw.Cfr.T30.«s285.810», "", none⟩], quote := "conduct all activities described in your" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.812», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.812», "b/1", some 2⟩, rules := [{ kind := .duty, who := "lessee", what := "summarize safety and work hour performance data annually", when := "by March 31st of each year", refs := [⟨UsLaw.Cfr.T30.«s285.110», "", none⟩], quote := "summarize safety and work hour performance" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.812», "b/2", some 3⟩, rules := [{ kind := .duty, who := "lessee", what := "provide report summarizing SMS audit results, corrective actions, and updates", when := "once every 3 years and upon request", refs := [⟨UsLaw.Cfr.T30.«s285.110», "", none⟩], quote := "provide a report to BSEE summarizing" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s285_813 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.813»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.813», "a", some 0⟩, rules := [{ kind := .effect, who := "removal of necessary equipment", what := "may result in BSEE applying remedies", quote := "may result in BSEE applying remedies" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.813», "b/1", some 2⟩, rules := [{ kind := .duty, who := "lessee", what := "report removal of plan-necessary equipment within 24 hours", cond := ["equipment removed from service for over 12 hours"], when := "within 24 hours", quote := "You must report within 24 hours" },
+        { kind := .duty, who := "lessee", what := "submit written confirmation of oral removal notice", when := "within 3-business days", refs := [⟨UsLaw.Cfr.T30.«s285.105», "c", some 2⟩], quote := "submit a written confirmation of this" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.813», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "lessee", what := "report removing equipment from service", cond := ["removal is part of planned maintenance or repair"], quote := "You do not have to report" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.813», "b/3", some 4⟩, rules := [{ kind := .duty, who := "lessee", what := "notify BSEE when equipment is returned to service", quote := "notify BSEE when you return the" }] }],
+    worded := [some 0, some 2, some 3, some 4] }
+
+noncomputable def c_s285_815 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.815»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.815», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "make repairs as soon as practicable", cond := ["facility damage or equipment failure occurs"], quote := "you must make repairs as soon" },
+        { kind := .duty, who := "lessee or grant holder", what := "submit a report to BSEE under § 285.703", cond := ["you have a major repair"], refs := [⟨UsLaw.Cfr.T30.«s285.703», "", none⟩], quote := "you must submit a report to BSEE" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.815», "b", some 1⟩, rules := [{ kind := .power, who := "BOEM", what := "require lessee or grant holder to revise SAP, COP, or GAP", cond := ["required to report facility damage or failure"], refs := [⟨UsLaw.Cfr.T30.«s285.831», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.634», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.617», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.655», "", none⟩], quote := "BOEM may require you to revise" },
+        { kind := .duty, who := "lessee or grant holder", what := "submit repair report to BSEE as required in § 285.703", refs := [⟨UsLaw.Cfr.T30.«s285.703», "", none⟩], quote := "You must submit a report of the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.815», "c", some 2⟩, rules := [{ kind := .power, who := "BSEE", what := "require analysis of cable, pipeline, or facility damage or failure", quote := "BSEE may require that you analyze" },
+        { kind := .duty, who := "lessee or grant holder", what := "submit comprehensive written report of failure or damage to BSEE", cond := ["requested by BSEE"], quote := "you must submit a comprehensive written report" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def all : List Coverage := [c_s57_16003, c_s57_16004, c_s57_16005, c_s57_16006, c_s57_16007, c_s57_16009, c_s57_16010, c_s57_16011, c_s57_16012, c_s57_16013, c_s57_16014, c_s57_16015, c_s57_16016, c_s57_16017, c_s57_17001, c_s57_17010, c_s57_18002, c_s57_18006, c_s57_18009, c_s57_18010, c_s57_18012, c_s57_18013, c_s57_18014, c_s57_18020, c_s57_18025, c_s57_18028, c_s57_19000, c_s57_19001, c_s57_19002, c_s57_19003, c_s57_19004, c_s57_19005, c_s57_19006, c_s57_19007, c_s57_19008, c_s57_19009, c_s57_19010, c_s57_19011, c_s57_19012, c_s57_19013, c_s57_19014, c_s57_19017, c_s57_19018, c_s57_19019, c_s57_19021, c_s57_19022, c_s57_19023, c_s57_19024, c_s57_19025, c_s57_19026, c_s57_19027, c_s57_19028, c_s57_19030, c_s57_19035, c_s57_19036, c_s57_19037, c_s57_19038, c_s57_19045, c_s57_19049, c_s57_19050, c_s57_19054, c_s57_19055, c_s57_19056, c_s57_19057, c_s57_19058, c_s57_19061, c_s57_19062, c_s57_19063, c_s57_19065, c_s57_19066, c_s57_19067, c_s57_19068, c_s57_19069, c_s57_19070, c_s57_19071, c_s57_19072, c_s57_19073, c_s57_19074, c_s57_19075, c_s57_19076, c_s57_19077, c_s57_19078, c_s57_19079, c_s57_19080, c_s57_19081, c_s57_19083, c_s57_19090, c_s57_19091, c_s57_19092, c_s57_19093, c_s57_19094, c_s57_19095, c_s57_19096, c_s57_19100, c_s57_19101, c_s57_19102, c_s57_19103, c_s57_19104, c_s57_19105, c_s57_19106, c_s57_9102, c_s57_9103, c_s57_9104, c_s57_9160, c_s57_9200, c_s57_9201, c_s57_9202, c_s57_9260, c_s57_9261, c_s57_9300, c_s57_9301, c_s57_9302, c_s57_9303, c_s57_9304, c_s57_9305, c_s57_9306, c_s57_9307, c_s57_9308, c_s57_9309, c_s57_9310]
+noncomputable def c_s285_816 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.816»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.816», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.816», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "submit corrective action plan to BSEE within 30 days", cond := ["adverse conditions endanger safety or environment"], when := "within 30 days of discovery", quote := "Submit a plan of corrective action" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.816», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "take remedial action described in corrective action plan", cond := ["adverse conditions endanger safety or environment"], quote := "Take remedial action as described" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.816», "c", some 2⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "submit report of remedial action to BSEE", cond := ["adverse conditions endanger safety or environment"], when := "within 30 days after completion", quote := "Submit to the BSEE a report" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s285_820 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.820»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.820», "", none⟩, rules := [{ kind := .power, who := "BSEE", what := "inspect OCS facilities and authorized vessels", quote := "BSEE may inspect OCS facilities and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.820», "a", some 0⟩, rules := [{ kind := .duty, who := "BSEE", what := "verify compliance with OCS Lands Act, regulations, and plans", when := "conducting inspections", quote := "Verify that you are conducting activities" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.820», "b", some 1⟩, rules := [{ kind := .duty, who := "BSEE", what := "determine whether safety equipment is installed and operating properly", when := "conducting inspections", refs := [⟨UsLaw.Cfr.T30.«s285.810», "", none⟩], quote := "Determine whether proper safety equipment has" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s285_821 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.821»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.821», "", none⟩, rules := [{ kind := .power, who := "BSEE", what := "conduct scheduled and unscheduled inspections", quote := "BSEE may conduct both scheduled and" }] }],
+    worded := [none] }
+
+noncomputable def c_s285_822 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.822»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.822», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.822», "a/1", some 1⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "provide access to all lease or grant facilities and vessels", when := "BSEE conducts an inspection", quote := "Provide access to all facilities on" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.822», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.822», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "make lease, ROW grant, or RUE grant area available", when := "BSEE conducts an inspection", quote := "The area covered under a lease" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.822», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "make all improvements, structures, and fixtures available to inspect", when := "BSEE conducts an inspection", quote := "All improvements, structures, and fixtures on" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.822», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "make all design, construction, operation, maintenance, and repair records available", when := "BSEE conducts an inspection", quote := "All records of design, construction, operation" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.822», "b", some 6⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "retain specified records until BOEM releases financial assurance", refs := [⟨UsLaw.Cfr.T30.«s285.822», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T30.«s585.534», "", none⟩], quote := "You must retain the records referenced" },
+        { kind := .duty, who := "lessee or grant holder", what := "provide records to BSEE within specified time period", cond := ["requested by BSEE"], quote := "provide them to BSEE upon request" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.822», "c", some 7⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "demonstrate compliance with safety management system to inspector", quote := "You must demonstrate to the inspector" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s285_823 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.823»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.823», "", none⟩, rules := [{ kind := .duty, who := "BSEE", what := "reimburse food, quarters, and transportation expenses upon request", quote := "BSEE will reimburse you for food" },
+        { kind := .duty, who := "lessee or grant holder", what := "send reimbursement request within 90 days of inspection", when := "within 90 days of inspection", quote := "You must send us your reimbursement" }] }],
+    worded := [none] }
+
+noncomputable def c_s285_824 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.824»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.824», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "develop comprehensive self-inspection plan covering all facilities", quote := "You must develop a comprehensive self-inspection" },
+        { kind := .duty, who := "lessee or grant holder", what := "keep self-inspection plan and make available to BSEE", quote := "You must keep this self-inspection plan" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.824», "a/1", some 1⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "specify type, extent, and frequency of facility inspections", scope := "self-inspection plan", quote := "The type, extent, and frequency of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.824», "a/2", some 2⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "specify how to monitor corrosion protections for structures", scope := "self-inspection plan", quote := "How you will monitor the corrosion" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.824», "a/3", some 3⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "specify fulfillment of annual inspection requirement for safety systems", scope := "self-inspection plan", quote := "How you will fulfill the requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.824», "b", some 4⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "conduct onsite inspection of each facility annually", when := "at least once a year", quote := "You must conduct an onsite inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.824», "b/1", some 5⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "develop and retain annual inspection summary reports", quote := "You must develop and retain summary" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.824», "b/2", some 6⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "retain inspection records and summary reports for 2 years", when := "previous 2 calendar years", quote := "You must retain records of inspections" },
+        { kind := .duty, who := "lessee or grant holder", what := "make inspection records and summary reports available to BSEE", cond := ["requested by BSEE"], quote := "make them available to BSEE on" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.824», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.824», "c/1", some 8⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "submit annual report listing facilities inspected in preceding 12 months", when := "annually no later than November 1st", quote := "A list of facilities inspected for" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.824», "c/2", some 9⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "report type of inspection employed in annual report", when := "annually no later than November 1st", quote := "The type of inspection employed (i.e." }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.824», "c/3", some 10⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "report inspection summary, repairs needed, and overall structural condition", when := "annually no later than November 1st", quote := "A summary of the inspection indicating" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s285_825 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.825»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.825», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "perform structure assessment based on API RP 2A-WSD initiators", refs := [⟨UsLaw.Cfr.T30.«s285.115», "", none⟩], quote := "You must perform an assessment of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.825», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "initiate mitigation actions for structures failing API RP 2A-WSD assessment", quote := "You must initiate mitigation actions for" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.825», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.825», "c/1", some 3⟩, rules := [{ kind := .permission, who := "lessee or grant holder", what := "comply with a later edition of API RP 2A-WSD", cond := ["later edition provides equal or better protection", "prior written approval is obtained"], refs := [⟨UsLaw.Cfr.T30.«s285.825», "c/2", some 4⟩], quote := "You may comply with a later" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.825», "c/2", some 4⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "obtain prior written approval from authorized BSEE official", cond := ["complying with later edition"], quote := "You obtain the prior written approval" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.825», "d", some 5⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "perform other assessments as required by BSEE", quote := "You must perform other assessments as" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s285_830 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.830»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.830», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "report all listed incidents to BSEE", refs := [⟨UsLaw.Cfr.T30.«s285.831», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.832», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.833», "", none⟩], quote := "You must report all incidents listed" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.830», "b", some 1⟩, rules := [{ kind := .effect, who := "incident reporting requirements", what := "apply to lease or grant area incidents from rights exercise", quote := "These reporting requirements apply to incidents" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.830», "c", some 2⟩, rules := [{ kind := .effect, who := "incident reporting requirements", what := "do not relieve reporting required by other regulatory agencies", quote := "Nothing in this subpart relieves you" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.830», "d", some 3⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "report oil or liquid pollutant spills under 30 CFR 250.187(d)", refs := [⟨UsLaw.Cfr.T30.«s250.187», "d", some 3⟩], quote := "You must report all spills of" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s285_831 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.831»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "immediately report specified incidents orally to BSEE", when := "immediately", quote := "You must report the following incidents" },
+        { kind := .duty, who := "lessee or grant holder", what := "submit written follow-up report within 15 business days", when := "within 15-business days after incident", quote := "provide a written follow-up report (paper" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.831», "a/1", some 1⟩, rules := [{ kind := .effect, who := "fatality", what := "constitutes an incident requiring immediate oral and 15-day written report", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Fatalities;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.831», "a/2", some 2⟩, rules := [{ kind := .effect, who := "evacuation incident", what := "constitutes an incident requiring immediate oral and 15-day written report", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Incidents that require the evacuation of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.831», "a/3", some 3⟩, rules := [{ kind := .effect, who := "fire or explosion", what := "constitutes an incident requiring immediate oral and 15-day written report", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Fires and explosions;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.831», "a/4", some 4⟩, rules := [{ kind := .effect, who := "collision with damage over $25,000", what := "constitutes an incident requiring immediate oral and 15-day written report", amt := "> $25000", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Collisions that result in property or" },
+        { kind := .definition, who := "collision", what := "act of a moving vessel striking another vessel or object", quote := "Collision means the act of a" },
+        { kind := .definition, who := "property or equipment damage", what := "cost of labor and material to restore all affected items", quote := "Property or equipment damage means the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.831», "a/5", some 5⟩, rules := [{ kind := .effect, who := "severe structural damage stopping facility activities", what := "constitutes an incident requiring immediate oral and 15-day written report", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Incidents involving structural damage to an" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.831», "a/6", some 6⟩, rules := [{ kind := .effect, who := "crane or material handling incident with fatality, injury, or damage", what := "constitutes an incident requiring immediate oral and 15-day written report", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Incidents involving crane or personnel/material handling" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.831», "a/7", some 7⟩, rules := [{ kind := .effect, who := "incident damaging or disabling safety systems or equipment", what := "constitutes an incident requiring immediate oral and 15-day written report", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Incidents that damage or disable safety" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.831», "a/8", some 8⟩, rules := [{ kind := .effect, who := "other incident resulting in property or equipment damage over $25,000", what := "constitutes an incident requiring immediate oral and 15-day written report", amt := "> $25000", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Other incidents resulting in property or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.831», "a/9", some 9⟩, rules := [{ kind := .effect, who := "incident involving significant environmental damage or harm", what := "constitutes an incident requiring immediate oral and 15-day written report", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Any other incidents involving significant environmental" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.831», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.831», "b/1", some 11⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "provide written report within 15 days of qualifying injury", when := "within 15 days after incident", quote := "Any injuries that result in the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.831», "b/2", some 12⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "provide written report within 15 days of evacuation muster", exc := ["related to weather or drills"], when := "within 15 days after incident", quote := "All incidents that require personnel on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s285_832 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.832»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.832», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.832», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "verbally provide date and time of occurrence to BSEE", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Date and time of occurrence;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.832», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "verbally provide lessee, grant holder, or operator contact info", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Identification and contact information for the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.832», "c", some 2⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "verbally provide contractor name and telephone number", cond := ["contractor is involved in incident"], refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Contractor, and contractor representative's name" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.832», "d", some 3⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "verbally provide lease number, OCS area, and block to BSEE", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Lease number, OCS area, and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.832», "e", some 4⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "verbally provide platform/facility name or segment number to BSEE", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Platform/facility name and number, or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.832», "f", some 5⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "verbally provide type of incident, injury, or fatality", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Type of incident or injury/fatality;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.832», "g", some 6⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "verbally provide activity at time of incident to BSEE", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Activity at time of incident;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.832», "h", some 7⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "verbally provide description of incident, damage, or injury/fatality", refs := [⟨UsLaw.Cfr.T30.«s285.831», "a", some 0⟩], quote := "Description of the incident, damage, or" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s285_833 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.833»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.833», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "submit written report within 15 days after incident", when := "within 15 days after incident", refs := [⟨UsLaw.Cfr.T30.«s285.831», "", none⟩], quote := "you must submit a written report" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.833», "a/1", some 1⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "include date and time of occurrence in written report", refs := [⟨UsLaw.Cfr.T30.«s285.833», "a", some 0⟩], quote := "Date and time of occurrence;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.833», "a/2", some 2⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "include lessee, grant holder, or operator contact info in report", refs := [⟨UsLaw.Cfr.T30.«s285.833», "a", some 0⟩], quote := "Identification and contact information for each" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.833», "a/3", some 3⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "include contractor and representative name and phone in report", cond := ["contractor involved in incident or injury"], refs := [⟨UsLaw.Cfr.T30.«s285.833», "a", some 0⟩], quote := "Name and telephone number of the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.833», "a/4", some 4⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "include lease number, OCS area, and block in report", refs := [⟨UsLaw.Cfr.T30.«s285.833», "a", some 0⟩], quote := "Lease number, OCS area, and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.833», "a/5", some 5⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "include platform/facility name or segment number in report", refs := [⟨UsLaw.Cfr.T30.«s285.833», "a", some 0⟩], quote := "Platform/facility name and number, or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.833», "a/6", some 6⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "include type of incident or injury in written report", refs := [⟨UsLaw.Cfr.T30.«s285.833», "a", some 0⟩], quote := "Type of incident or injury;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.833», "a/7", some 7⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "include activity at time of incident in written report", refs := [⟨UsLaw.Cfr.T30.«s285.833», "a", some 0⟩], quote := "Activity at time of incident;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.833», "a/8", some 8⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "include description of incident, damage, injury, and corrective action", refs := [⟨UsLaw.Cfr.T30.«s285.833», "a", some 0⟩], quote := "Description of incident, damage, or injury" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.833», "a/9", some 9⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "include property or equipment damage estimate in written report", refs := [⟨UsLaw.Cfr.T30.«s285.833», "a", some 0⟩], quote := "Property or equipment damage estimate (in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.833», "b", some 10⟩, rules := [{ kind := .permission, who := "lessee or grant holder", what := "submit another agency report containing all required information", refs := [⟨UsLaw.Cfr.T30.«s285.833», "a", some 0⟩], quote := "You may submit a report or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.833», "c", some 11⟩, rules := [{ kind := .power, who := "BSEE", what := "require additional incident information on case-by-case basis", quote := "BSEE may require you to submit" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s285_900 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.900»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.900», "a", some 0⟩, rules := [{ kind := .effect, who := "lessees", what := "are jointly and severally responsible for decommissioning obligations", quote := "Lessees are jointly and severally responsible" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.900», "b", some 1⟩, rules := [{ kind := .effect, who := "grant holders", what := "are jointly and severally liable for decommissioning obligations", quote := "Grant holders are jointly and severally" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.900», "c", some 2⟩, rules := [{ kind := .effect, who := "other approving authority decommissioning obligation", what := "substitutes for requirements of this subpart", cond := ["facility authorized by authority other than BOEM"], quote := "such obligation will substitute for the" },
+        { kind := .effect, who := "subpart decommissioning requirements", what := "apply if authorizing agency has not imposed or enforced obligation", quote := "decommissioning requirements in this subpart will" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s285_901 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.901»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.901», "", none⟩, rules := [{ kind := .effect, who := "lessee or grant holder", what := "accrues decommissioning obligations upon installing, acquiring, or obstructing", quote := "You accrue decommissioning obligations when you" }] }],
+    worded := [none] }
+
+noncomputable def c_s285_902 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.902»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.902», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.902», "a/1", some 1⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "remove or decommission all facilities, projects, cables, pipelines, obstructions", exc := ["authorized under § 285.909"], when := "within 2 years after termination", refs := [⟨UsLaw.Cfr.T30.«s285.909», "", none⟩], quote := "Remove or decommission all facilities, projects" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.902», "a/2", some 2⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "clear seafloor of all activity obstructions", exc := ["authorized under § 285.909"], when := "within 2 years after termination", refs := [⟨UsLaw.Cfr.T30.«s285.909», "", none⟩], quote := "Clear the seafloor of all obstructions" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.902», "b", some 3⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "submit decommissioning application to and receive approval from BSEE", when := "before decommissioning facilities", quote := "you must submit a decommissioning application" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.902», "c", some 4⟩, rules := [{ kind := .effect, who := "decommissioning concept approval", what := "is not an approval of a decommissioning application", quote := "The approval of the decommissioning concept" },
+        { kind := .permission, who := "lessee or grant holder", what := "submit complete decommissioning application simultaneously with plan", quote := "you may submit your complete decommissioning" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.902», "d", some 5⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "submit decommissioning notice to BSEE", when := "at least 60 days before activities", refs := [⟨UsLaw.Cfr.T30.«s285.908», "", none⟩], quote := "you must submit a decommissioning notice" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.902», "e", some 6⟩, rules := [{ kind := .duty, who := "person discovering archaeological resource", what := "immediately halt bottom-disturbing activities within 1,000 feet", when := "immediately upon discovery", amt := "1000 feet", quote := "you must immediately halt bottom-disturbing" },
+        { kind := .duty, who := "lessee or grant holder", what := "report archaeological discovery within 72 hours", when := "within 72 hours", quote := "report the discovery to us within" },
+        { kind := .duty, who := "BOEM", what := "inform lessee how to investigate and protect archaeological resource", refs := [⟨UsLaw.Cfr.T30.«s585.702», "", none⟩], quote := "BOEM will inform you how to" },
+        { kind := .duty, who := "person discovering archaeological resource", what := "keep discovery location confidential and refrain from adverse action", quote := "keep the location of the discovery" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.902», "f", some 7⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "provide BOEM with documentation of government coordination efforts", quote := "Provide BOEM with documentation of any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s285_903 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.903»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.903», "", none⟩, rules := [{ kind := .duty, who := "lessee", what := "comply with decommissioning requirements in BOEM-issued lease", quote := "You must comply with the decommissioning" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.903», "a", some 0⟩, rules := [{ kind := .power, who := "BOEM", what := "call for forfeiture of bond or financial assurance", cond := ["lessee fails decommissioning lease requirements"], quote := "BOEM may call for the forfeiture" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.903», "b", some 1⟩, rules := [{ kind := .effect, who := "noncompliant lessee", what := "remains liable for removal costs, accidents, or damages", cond := ["failing decommissioning lease requirements"], quote := "You remain liable for removal or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.903», "c", some 2⟩, rules := [{ kind := .power, who := "BSEE", what := "take enforcement action under § 285.400", cond := ["lessee fails decommissioning lease requirements"], refs := [⟨UsLaw.Cfr.T30.«s285.400», "", none⟩], quote := "BSEE may take enforcement action under" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s285_904 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.904»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.904», "", none⟩, rules := [{ kind := .permission, who := "lessee or grant holder", what := "request a departure from decommissioning requirements", refs := [⟨UsLaw.Cfr.T30.«s285.103», "", none⟩], quote := "You may request a departure from" }] }],
+    worded := [none] }
+
+noncomputable def c_s285_905 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.905»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.905», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.905», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "submit decommissioning application 2 years before lease expiration", when := "2 years before expiration", quote := "Two (2) years before the expiration" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.905», "b", some 1⟩, rules := [{ kind := .duty, who := "commercial lessee", what := "submit decommissioning application within 90 days after commercial activities", when := "90 days after commercial activities", quote := "Ninety (90) days after completion of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.905», "c", some 2⟩, rules := [{ kind := .duty, who := "grant holder or limited lessee", what := "submit decommissioning application within 90 days after approved activities", when := "90 days after approved activities", quote := "Ninety (90) days after completion of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.905», "d", some 3⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "submit decommissioning application within 90 days after lease termination", when := "90 days after termination", quote := "Ninety (90) days after cancellation, relinquishment" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.905», "e", some 4⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "submit application within 90 calendar days of BSEE determination", when := "90 calendar days after determination", quote := "Ninety (90) calendar days after BSEE" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s285_906 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.906»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "provide one paper copy and one electronic copy of application", quote := "You must provide one paper copy" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include lease operator, ROW grant holder, or RUE grant holder", scope := "decommissioning application", quote := "Lease operator, ROW grant holder, or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include applicant address", scope := "decommissioning application", quote := "Address;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include contact person and telephone number", scope := "decommissioning application", quote := "Contact person and telephone number; and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include shore base", scope := "decommissioning application", quote := "Shore base." }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "b", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "identify and describe facilities, cables, or pipelines", scope := "decommissioning application", refs := [⟨UsLaw.Cfr.T30.«s285.909», "", none⟩], quote := "Identification and description of the facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "c", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include proposed decommissioning schedule in application", scope := "decommissioning application", quote := "A proposed decommissioning schedule for your" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "d", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "describe removal methods, procedures, equipment, vessels, and moorings", scope := "decommissioning application", quote := "A description of the removal methods" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "e", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "describe site clearance activities", scope := "decommissioning application", quote := "A description of your site clearance" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "f", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "include plans for transportation, disposal, salvage, and approvals", scope := "decommissioning application", quote := "Your plans for transportation and disposal" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "g", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "describe affected resources, conditions, and activities", scope := "decommissioning application", quote := "A description of those resources, conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "h", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "include biological survey results and turtle/mammal observations", scope := "decommissioning application", quote := "The results of any recent biological" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "i", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "include mitigation measures protecting archaeological and sensitive biological features", scope := "decommissioning application", quote := "Mitigation measures you will use to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "j", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "describe measures preventing unauthorized discharge of pollutants", scope := "decommissioning application", quote := "A description of measures you will" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.906», "k", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "include statement regarding diver post-removal surveys", scope := "decommissioning application", quote := "A statement of whether or not" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s285_907 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.907»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.907», "a", some 0⟩, rules := [{ kind := .duty, who := "BSEE", what := "compare application with approved plan to determine required reviews", refs := [⟨UsLaw.Cfr.T30.«s285.906», "", none⟩], quote := "BSEE will compare your decommissioning application" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.907», "b", some 1⟩, rules := [{ kind := .duty, who := "BOEM", what := "begin appropriate NEPA analysis and regulatory reviews", cond := ["decommissioning application triggers specified review criteria"], refs := [⟨UsLaw.Cfr.T30.«s285.907», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.907», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s285.907», "b/3", some 4⟩], quote := "BOEM will begin the appropriate NEPA" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.907», "b/1", some 2⟩, rules := [{ kind := .effect, who := "significant change in impacts", what := "triggers plan revision and BOEM review", quote := "Result in a significant change in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.907», "b/2", some 3⟩, rules := [{ kind := .effect, who := "need for additional Federal permits", what := "triggers plan revision and BOEM review", quote := "Require any additional Federal permits; or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.907», "b/3", some 4⟩, rules := [{ kind := .effect, who := "proposed unreviewed activities", what := "triggers plan revision and BOEM review", quote := "Propose activities not previously identified and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.907», "c", some 5⟩, rules := [{ kind := .power, who := "BSEE", what := "request additional information during review process", quote := "we may request additional information if" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.907», "d", some 6⟩, rules := [{ kind := .power, who := "BSEE", what := "approve, approve with conditions, or disapprove decommissioning application", when := "upon completion of reviews", quote := "we may approve, approve with conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.907», "e", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "resubmit application addressing BSEE concerns", cond := ["BSEE disapproves decommissioning application"], quote := "you must resubmit your application to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s285_908 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.908»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.908», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit decommissioning notice at least 60 days before activities", when := "at least 60 days before", refs := [⟨UsLaw.Cfr.T30.«s285.905», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.906», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.907», "", none⟩], quote := "You must submit a decommissioning notice" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.908», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.908», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "describe changes to approved removal methods, vessels, and equipment", scope := "decommissioning notice", quote := "A description of any changes to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.908», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include updated decommissioning schedule", scope := "decommissioning notice", quote := "An updated decommissioning schedule." }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.908», "c", some 4⟩, rules := [{ kind := .duty, who := "BSEE", what := "review decommissioning notice", quote := "BSEE will review your decommissioning notice" },
+        { kind := .power, who := "BSEE", what := "require applicant to resubmit decommissioning application", cond := ["activities trigger specified change criteria"], refs := [⟨UsLaw.Cfr.T30.«s285.908», "c/1", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.908», "c/2", some 6⟩, ⟨UsLaw.Cfr.T30.«s285.908», "c/3", some 7⟩], quote := "may require you to resubmit a" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.908», "c/1", some 5⟩, rules := [{ kind := .effect, who := "significant impact change", what := "justifies requiring application resubmission", quote := "Result in a significant change in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.908», "c/2", some 6⟩, rules := [{ kind := .effect, who := "additional Federal permit requirement", what := "justifies requiring application resubmission", quote := "Require any additional Federal permits; or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.908», "c/3", some 7⟩, rules := [{ kind := .effect, who := "previously unidentified activities", what := "justifies requiring application resubmission", quote := "Propose activities not previously identified and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s285_909 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.909»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.909», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "request that authorized facilities remain in place", scope := "decommissioning application", quote := "you may request that certain facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.909», "b", some 1⟩, rules := [{ kind := .effect, who := "former lessee or grantee", what := "remains jointly and severally liable for decommissioning", cond := ["BOEM authorizes facilities to remain in place"], exc := ["another party assumes responsibility with adequate financial assurance"], refs := [⟨UsLaw.Cfr.T30.«s285.909», "c", some 2⟩], quote := "former lessee or grantee under this" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.909», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "identify facilities authorized for artificial reef conversion or toppling", scope := "decommissioning application", quote := "In your decommissioning application, identify facilities" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s285_910 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.910», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "remove all facilities to 15 feet below mudline", exc := ["otherwise authorized by BSEE"], amt := "15 feet below mudline", quote := "You must remove all facilities to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.910», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "verify to BSEE that site is cleared", when := "within 60 days after removal", quote := "Within 60 days after you remove" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s285_912 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.912»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.912», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.912», "a", some 0⟩, rules := [{ kind := .duty, who := "person removing facility, cable, or pipeline", what := "submit summary of removal activities and completion date", when := "within 60 days after removal", quote := "A summary of the removal activities" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.912», "b", some 1⟩, rules := [{ kind := .duty, who := "person removing facility, cable, or pipeline", what := "submit description of mitigation measures taken", when := "within 60 days after removal", quote := "A description of any mitigation measures" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.912», "c", some 2⟩, rules := [{ kind := .duty, who := "person removing facility, cable, or pipeline", what := "submit representative-signed explosive compliance certification", cond := ["explosives were used"], when := "within 60 days after removal", quote := "a statement signed by your authorized" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s285_913 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s285.913»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s285.913», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.913», "a", some 0⟩, rules := [{ kind := .power, who := "BOEM", what := "call for bond or financial assurance forfeiture", cond := ["failure to comply with decommissioning plan"], quote := "BOEM may call for the forfeiture" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.913», "b", some 1⟩, rules := [{ kind := .effect, who := "noncompliant party", what := "remains liable for removal costs, accidents, or damages", cond := ["failure to comply with decommissioning plan"], quote := "You remain liable for removal or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.913», "c", some 2⟩, rules := [{ kind := .power, who := "BSEE", what := "take enforcement action under § 285.400", cond := ["failure to comply with decommissioning plan"], refs := [⟨UsLaw.Cfr.T30.«s285.400», "", none⟩], quote := "BSEE may take enforcement action under" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s290_1 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s290.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s290.1», "", none⟩, rules := [{ kind := .purpose, who := "BSEE", what := "explain procedures for appeals of BSEE decisions and orders", quote := "The purpose of this subpart is" }] }],
+    worded := [none] }
+
+noncomputable def c_s290_2 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s290.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s290.2», "", none⟩, rules := [{ kind := .permission, who := "adversely affected person", what := "appeal decision or order to IBLA", cond := ["affected by BSEE final decision or order"], quote := "you may appeal that decision" },
+        { kind := .duty, who := "appellant", what := "conform appeal with procedures", quote := "Your appeal must conform with" }] }],
+    worded := [none] }
+
+noncomputable def c_s290_3 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s290.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s290.3», "", none⟩, rules := [{ kind := .duty, who := "appellant", what := "file appeal within 60 days of receipt", quote := "You must file your appeal within" },
+        { kind := .effect, who := "decision or order", what := "deemed received on receipt date or documented date", quote := "A decision or order is received" }] }],
+    worded := [none] }
+
+noncomputable def c_s290_4 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s290.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s290.4», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s290.4», "a", some 0⟩, rules := [{ kind := .duty, who := "appellant", what := "submit written Notice of Appeal and decision copy", when := "within 60 days after receiving decision", quote := "A written Notice of Appeal together" },
+        { kind := .prohibition, who := "appellant", what := "extend 60-day period for Notice of Appeal", quote := "You cannot extend the 60-day" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s290.4», "b", some 1⟩, rules := [{ kind := .duty, who := "appellant", what := "pay nonrefundable $150 processing fee with Notice", amt := "$150", quote := "A nonrefundable processing fee of $150" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s290.4», "b/1", some 2⟩, rules := [{ kind := .duty, who := "appellant", what := "pay electronically and include Pay.gov receipt copy", refs := [⟨UsLaw.Cfr.T30.«s290.4», "b", some 1⟩], quote := "You must pay electronically through" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s290.4», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "appellant", what := "extend 60-day period for processing fee", refs := [⟨UsLaw.Cfr.T30.«s290.4», "b", some 1⟩], quote := "You cannot extend the 60-day" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s290.4», "c", some 4⟩, rules := [{ kind := .duty, who := "appellant", what := "provide penalty payment notice or proof of compliance", cond := ["appealing civil penalty assessment", "within 60 days of receipt"], exc := ["specifically provided in 30 CFR 250.1409(d)"], refs := [⟨UsLaw.Cfr.T30.«s250.1409», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s250.1409», "d", some 5⟩], quote := "either notification of payment of the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s290_5 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s290.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s290.5», "", none⟩, rules := [{ kind := .prohibition, who := "appellant", what := "obtain extension to file Notice of Appeal", quote := "You cannot obtain an extension" }] }],
+    worded := [none] }
+
+noncomputable def c_s290_6 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s290.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s290.6», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "seek informal resolution with issuing officer supervisor", when := "during 60-day period in § 290.3", refs := [⟨UsLaw.Cfr.T30.«s290.3», "", none⟩], quote := "You may seek informal resolution" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s290.6», "b", some 1⟩, rules := [{ kind := .effect, who := "subpart", what := "not preclude settlement of appeal or pending matter", refs := [⟨UsLaw.Cfr.T30.«s290.3», "", none⟩], quote := "Nothing in this subpart precludes resolution" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s290_7 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s290.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s290.7», "a", some 0⟩, rules := [{ kind := .effect, who := "decision or order", what := "effective during 60-day filing period under § 290.3", exc := ["suspended by BSEE", "surety bond posted under 30 CFR 250.1409"], refs := [⟨UsLaw.Cfr.T30.«s290.3», "", none⟩, ⟨UsLaw.Cfr.T30.«s290.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s290.7», "a/2", some 2⟩], quote := "The decision or order is effective" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s290.7», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s290.7», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s290.7», "b", some 3⟩, rules := [{ kind := .effect, who := "section", what := "applies rather than 43 CFR 4.21(a)", refs := [⟨UsLaw.Cfr.T43.«s4.21», "a", some 0⟩], quote := "This section applies rather than" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s290.7», "c", some 4⟩, rules := [{ kind := .power, who := "IBLA", what := "grant stay of decision or order", refs := [⟨UsLaw.Cfr.T43.«s4.21», "b", some 1⟩], quote := "IBLA may grant a stay" },
+        { kind := .effect, who := "decision or order", what := "remains in effect until stay is granted", refs := [⟨UsLaw.Cfr.T43.«s4.21», "b", some 1⟩], quote := "a decision or order remains in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s290_8 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s290.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s290.8», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient of decision or order", what := "appeal decision or order to IBLA", quote := "you must appeal that decision" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s290.8», "b", some 1⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from appeal requirement to exhaust remedies", cond := ["decision made immediately effective"], refs := [⟨UsLaw.Cfr.T30.«s290.8», "a", some 0⟩], quote := "This section does not apply" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s291_1 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.1», "a", some 0⟩, rules := [{ kind := .other, who := "OMB", what := "approved information collection requirements under OMB Control 1014-0012", refs := [⟨UsLaw.Usc.T44.«s3501», "", none⟩], quote := "The Office of Management and Budget" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.1», "b", some 1⟩, rules := [{ kind := .prohibition, who := "agency", what := "conduct or sponsor unapproved collection of information", quote := "An agency may not conduct or" },
+        { kind := .exemption, who := "person", what := "need not respond without valid OMB control number", quote := "you are not required to respond" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.1», "c", some 2⟩, rules := [{ kind := .purpose, who := "BSEE", what := "determine whether shipper denied OCS pipeline access", refs := [⟨UsLaw.Usc.T43.«s1334», "e", some 18⟩, ⟨UsLaw.Usc.T43.«s1334», "f", some 19⟩], quote := "We use the information collected to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.1», "d", some 3⟩, rules := [{ kind := .effect, who := "responses", what := "required to obtain or retain benefits", quote := "Responses are required to obtain or" },
+        { kind := .duty, who := "BSEE", what := "protect proprietary information under applicable law", quote := "We will protect information considered proprietary" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.1», "e", some 4⟩, rules := [{ kind := .procedure, who := "person", what := "send burden comments to Information Collection Clearance Officer", quote := "Send comments regarding any aspect of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s291_100 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.100», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.100», "a", some 0⟩, rules := [{ kind := .purpose, who := "part", what := "explain procedures for filing access denial complaint", quote := "Explains the procedures for filing a" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.100», "b", some 1⟩, rules := [{ kind := .purpose, who := "part", what := "explain procedures BSEE employs to remedy violations", quote := "Explains the procedures BSEE will employ" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.100», "c", some 2⟩, rules := [{ kind := .purpose, who := "part", what := "provide alternative informal means of resolving access disputes", quote := "Provides for alternative informal means of" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s291_101 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.101», "", none⟩, rules := [{ kind := .definition, who := "Accessory", what := "platform, subsea manifold, or similar attached structure", quote := "Accessory means a platform, a major" },
+        { kind := .definition, who := "Appurtenance", what := "equipment, device, apparatus, or other attached object", quote := "Appurtenance means equipment, device, apparatus," },
+        { kind := .definition, who := "FERC pipeline", what := "pipeline within FERC jurisdiction under NGA or ICA", refs := [⟨UsLaw.Usc.T15.«s717», "", none⟩, ⟨UsLaw.Usc.T42.«s7172», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s7172», "b", some 11⟩], quote := "FERC pipeline means any pipeline within" },
+        { kind := .definition, who := "Grantee", what := "person issued pipeline authorization across OCS", refs := [⟨UsLaw.Usc.T43.«s1337», "p", some 109⟩], quote := "Grantee means any person to whom" },
+        { kind := .definition, who := "IBLA", what := "Interior Board of Land Appeals", quote := "IBLA means the Interior Board of" },
+        { kind := .definition, who := "OCSLA pipeline", what := "oil or gas pipeline with BSEE authority grant", quote := "OCSLA pipeline means any oil or" },
+        { kind := .definition, who := "Outer Continental Shelf", what := "submerged lands seaward of navigable waters under SLA", refs := [⟨UsLaw.Usc.T43.«s1301», "", none⟩], quote := "Outer Continental Shelf means all submerged" },
+        { kind := .definition, who := "Party", what := "person filing complaint, answer, and BSEE", quote := "Party means any person who files" },
+        { kind := .definition, who := "Person", what := "individual, corporation, government, partnership, association, consortium, joint venture", quote := "Person means an individual, corporation, government" },
+        { kind := .definition, who := "Pipeline", what := "piping, risers, accessories and appurtenances installed for transport", quote := "Pipeline is the piping, risers, accessories" },
+        { kind := .definition, who := "Serve", what := "delivering personally or sending with proof of delivery", quote := "Serve means personally delivering a document" },
+        { kind := .definition, who := "Shipper", what := "person contracting or seeking to contract for transportation", quote := "Shipper means a person who contracts" },
+        { kind := .definition, who := "Transportation", what := "movement of oil or gas through OCSLA pipeline", scope := "part 291", quote := "Transportation means, for purposes of this" },
+        { kind := .definition, who := "Transporter", what := "person who owns or operates OCSLA pipeline", scope := "part 291", quote := "Transporter means, for purposes of this" }] }],
+    worded := [none] }
+
+noncomputable def c_s291_102 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.102», "", none⟩, rules := [{ kind := .permission, who := "person", what := "call BSEE Pipeline Open Access Hotline", refs := [⟨UsLaw.Cfr.T30.«s291.106», "", none⟩], quote := "you may attempt to informally resolve" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.102», "a", some 0⟩, rules := [{ kind := .duty, who := "BSEE Hotline staff", what := "seek information and attempt to resolve disputes", quote := "BSEE Hotline staff will informally seek" },
+        { kind := .prohibition, who := "BSEE Hotline staff", what := "attempt to resolve matters in docketed proceedings", quote := "The Hotline staff will not attempt" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.102», "b", some 1⟩, rules := [{ kind := .permission, who := "BSEE Hotline staff", what := "provide information and give informal oral advice", quote := "BSEE Hotline staff may provide information" },
+        { kind := .effect, who := "oral advice", what := "not binding on BSEE, DOI, or others", quote := "The advice given is not binding" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.102», "c", some 2⟩, rules := [{ kind := .duty, who := "BSEE Hotline staff", what := "treat obtained information as non-public and confidential", quote := "BSEE Hotline staff will treat all" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.102», "d", some 3⟩, rules := [{ kind := .permission, who := "caller", what := "call BSEE Hotline anonymously", quote := "You may call the BSEE Hotline" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.102», "e", some 4⟩, rules := [{ kind := .permission, who := "caller", what := "file complaint if informal discussions unsuccessful", quote := "you may file a complaint under" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.102», "f", some 5⟩, rules := [{ kind := .permission, who := "person", what := "terminate BSEE Hotline procedure at any time", quote := "You may terminate use of the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s291_103 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.103», "", none⟩, rules := [{ kind := .permission, who := "person", what := "ask to use ADR before or after complaint", quote := "You may ask to use ADR" },
+        { kind := .procedure, who := "person", what := "request ADR by calling or writing BSEE", quote := "To make a request, call the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.103», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "request ADR administration by listed entities", refs := [⟨UsLaw.Cfr.T30.«s291.103», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s291.103», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s291.103», "a/3", some 3⟩], quote := "You may request that ADR be" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.103», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.103», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.103», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.103», "b", some 4⟩, rules := [{ kind := .duty, who := "party", what := "pay respective share of ADR costs and fees", quote := "Each party must pay its respective" },
+        { kind := .effect, who := "BSEE", what := "not party in ADR proceeding under this section", scope := "/us/cfr/t30/s291.103", quote := "BSEE is not a party in" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s291_104 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.104», "a", some 0⟩, rules := [{ kind := .permission, who := "shipper", what := "file complaint under subpart", cond := ["shipper denied access to non-FERC OCSLA pipeline"], quote := "You may file a complaint under" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.104», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "submit brief to BSEE", cond := ["interests may be affected by complaint precedents"], refs := [⟨UsLaw.Cfr.T30.«s291.107», "", none⟩, ⟨UsLaw.Cfr.T30.«s291.104», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s291.104», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s291.104», "b/3", some 4⟩], quote := "may submit a brief to BSEE" },
+        { kind := .duty, who := "person", what := "serve brief following procedure in § 291.107", refs := [⟨UsLaw.Cfr.T30.«s291.107», "", none⟩], quote := "The brief must be served following" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.104», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.104», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.104», "b/3", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s291_105 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.105», "", none⟩, rules := [{ kind := .definition, who := "complaint", what := "comprehensive written brief stating legal and factual basis", scope := "subpart", quote := "complaint means a comprehensive written brief" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.105», "a", some 0⟩, rules := [{ kind := .duty, who := "complainant", what := "clearly identify action or inaction violating OCSLA", refs := [⟨UsLaw.Usc.T43.«s1334», "e", some 18⟩, ⟨UsLaw.Usc.T43.«s1334», "f/1/A", some 21⟩], quote := "Clearly identify the action or inaction" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.105», "b", some 1⟩, rules := [{ kind := .duty, who := "complainant", what := "explain how action or inaction violates OCSLA", refs := [⟨UsLaw.Usc.T43.«s1334», "e", some 18⟩, ⟨UsLaw.Usc.T43.«s1334», "f/1/A", some 21⟩], quote := "Explain how the action or inaction" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.105», "c", some 2⟩, rules := [{ kind := .duty, who := "complainant", what := "explain how action or inaction affects interests", quote := "Explain how the action or inaction affects" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.105», "d", some 3⟩, rules := [{ kind := .duty, who := "complainant", what := "estimate financial impact or burden", quote := "Estimate any financial impact or burden" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.105», "e", some 4⟩, rules := [{ kind := .duty, who := "complainant", what := "state specific relief or remedy requested", quote := "State the specific relief or remedy" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.105», "f", some 5⟩, rules := [{ kind := .duty, who := "complainant", what := "include all supporting documents", quote := "Include all documents that support the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s291_106 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.106», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.106», "a", some 0⟩, rules := [{ kind := .duty, who := "complainant", what := "file complaint with BSEE Director", quote := "File your complaint with the Director," }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.106», "b", some 1⟩, rules := [{ kind := .duty, who := "complainant", what := "include $7,500 processing fee or reduction/waiver request", amt := "$7,500", refs := [⟨UsLaw.Cfr.T30.«s291.108», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s291.109», "a", some 0⟩], quote := "Include a nonrefundable processing fee of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.106», "c", some 2⟩, rules := [{ kind := .duty, who := "complainant", what := "serve complaint on all named persons", refs := [⟨UsLaw.Cfr.T30.«s291.111», "", none⟩], quote := "Serve your complaint on all persons" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.106», "d", some 3⟩, rules := [{ kind := .prohibition, who := "complainant", what := "file complaint later than 2 years from denial", quote := "Complaints shall not be filed later" },
+        { kind := .duty, who := "BSEE Director", what := "refuse consideration and close case if untimely filed", when := "filed later than 2 years from denial", quote := "BSEE Director will not consider the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s291_107 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.107», "a", some 0⟩, rules := [{ kind := .duty, who := "respondent", what := "file answer within 60 days of receipt", refs := [⟨UsLaw.Cfr.T30.«s291.106», "", none⟩], quote := "you must file an answer within" },
+        { kind := .power, who := "BSEE", what := "disregard answer if deadline missed", quote := "BSEE may disregard your answer" },
+        { kind := .effect, who := "answer", what := "deemed filed when received by BSEE Director", quote := "We consider your answer to be" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.107», "b", some 1⟩, rules := [{ kind := .definition, who := "answer", what := "comprehensive written brief refuting allegations in complaint", scope := "/us/cfr/t30/s291.107/b", quote := "answer means a comprehensive written brief" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.107», "b/1", some 2⟩, rules := [{ kind := .duty, who := "respondent", what := "attach complaint copy or reference docket number", quote := "Attach to your answer a copy" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.107», "b/2", some 3⟩, rules := [{ kind := .duty, who := "respondent", what := "explain why alleged action violates no statute", refs := [⟨UsLaw.Usc.T43.«s1334», "e", some 18⟩, ⟨UsLaw.Usc.T43.«s1334», "f/1/A", some 21⟩], quote := "Explain in your answer why the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.107», "b/3", some 4⟩, rules := [{ kind := .duty, who := "respondent", what := "include all supporting documents in possession", quote := "Include with your answer all documents" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.107», "b/4", some 5⟩, rules := [{ kind := .duty, who := "respondent", what := "serve answer on all named parties and complainant", refs := [⟨UsLaw.Cfr.T30.«s291.111», "", none⟩], quote := "Provide a copy of your answer" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s291_108 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.108», "a", some 0⟩, rules := [{ kind := .duty, who := "complainant", what := "pay processing fee electronically and submit receipt copy", quote := "You must pay the processing fee" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.108», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.108», "b/1", some 2⟩, rules := [{ kind := .duty, who := "payor", what := "include taxpayer identification number with payment", refs := [⟨UsLaw.Cfr.T30.«s291.108», "b", some 1⟩], quote := "Your taxpayer identification number" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.108», "b/2", some 3⟩, rules := [{ kind := .duty, who := "payor", what := "include payor identification number if applicable", refs := [⟨UsLaw.Cfr.T30.«s291.108», "b", some 1⟩], quote := "Your payor identification number, if applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.108», "b/3", some 4⟩, rules := [{ kind := .duty, who := "payor", what := "include complaint caption or identification with payment", refs := [⟨UsLaw.Cfr.T30.«s291.108», "b", some 1⟩], quote := "The complaint caption, or any other" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s291_109 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.109», "a", some 0⟩, rules := [{ kind := .power, who := "BSEE", what := "grant fee waiver or reduction in extraordinary circumstances", quote := "BSEE may grant a fee waiver" },
+        { kind := .permission, who := "complainant", what := "request waiver or reduction of fee", refs := [⟨UsLaw.Cfr.T30.«s291.109», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s291.109», "a/2", some 2⟩], quote := "You may request a waiver or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.109», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.109», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.109», "b", some 3⟩, rules := [{ kind := .duty, who := "BSEE Office of Policy and Analysis", what := "send written decision on fee waiver or reduction", quote := "BSEE Office of Policy and Analysis" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.109», "b/1", some 4⟩, rules := [{ kind := .duty, who := "complainant", what := "pay reduced fee within 30 days of decision", cond := ["request for fee reduction granted"], when := "within 30 days of decision", quote := "you must pay the reduced processing" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.109», "b/2", some 5⟩, rules := [{ kind := .duty, who := "complainant", what := "pay full fee within 30 days of decision", cond := ["request for fee reduction/waiver denied"], when := "within 30 days of decision", quote := "you must pay the entire processing" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.109», "b/3", some 6⟩, rules := [{ kind := .effect, who := "fee waiver or reduction decision", what := "final for Department", quote := "BSEE's decision granting or denying a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s291_110 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.110», "a", some 0⟩, rules := [{ kind := .power, who := "BSEE", what := "require specified entities to provide necessary information", quote := "BSEE may require any lessee, operator" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.110», "b", some 1⟩, rules := [{ kind := .power, who := "BSEE", what := "assess penalties, dismiss complaint, or make adverse presumption", cond := ["party fails to provide required information"], refs := [⟨UsLaw.Cfr.T30.«s291.110», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s291.110», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s291.110», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s291.110», "b/3", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.110», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.110», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.110», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.110», "c", some 5⟩, rules := [{ kind := .power, who := "BSEE", what := "assess civil penalties under part 250 subpart N", cond := ["nonparty fails to provide required information"], refs := [⟨UsLaw.Cfr.T30.«s291.110», "a", some 0⟩], quote := "BSEE may assess civil penalties under" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s291_111 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.111», "a", some 0⟩, rules := [{ kind := .permission, who := "document provider", what := "claim confidentiality for provided document", refs := [⟨UsLaw.Cfr.T30.«s291.111», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s291.111», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s291.111», "a/3", some 3⟩], quote := "may claim that some or all" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.111», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.111», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.111», "a/3", some 3⟩, rules := [{ kind := .duty, who := "document provider", what := "provide second redacted copy of document", refs := [⟨UsLaw.Cfr.T30.«s291.111», "a", some 0⟩], quote := "Provide a second copy of the" },
+        { kind := .power, who := "BSEE", what := "assume no objection to public disclosure", cond := ["second redacted copy not submitted"], refs := [⟨UsLaw.Cfr.T30.«s291.111», "a", some 0⟩], quote := "BSEE may assume that there is" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.111», "b", some 4⟩, rules := [{ kind := .prohibition, who := "BSEE", what := "disclose documents exempt under FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "BSEE will not disclose documents exempt" },
+        { kind := .duty, who := "BSEE", what := "follow 43 CFR part 2 objection procedures", quote := "will follow the procedures set forth" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.111», "c", some 5⟩, rules := [{ kind := .power, who := "BSEE", what := "determine claim of confidentiality", quote := "BSEE retains the right to make" },
+        { kind := .duty, who := "BSEE", what := "notify claimant of denial 10 days before disclosure", quote := "BSEE will notify you of its" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s291_112 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.112», "", none⟩, rules := [{ kind := .duty, who := "BSEE", what := "begin complaint processing upon fee receipt or waiver", quote := "BSEE will begin processing a complaint" },
+        { kind := .duty, who := "BSEE Director", what := "review filings and serve written decision on parties", refs := [⟨UsLaw.Cfr.T30.«s291.112», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s291.112», "b", some 1⟩], quote := "BSEE Director will review the complaint," }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.112», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.112», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s291_113 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.113», "", none⟩, rules := [{ kind := .duty, who := "BSEE Director", what := "describe remedial actions in decision", cond := ["grantee or transporter denied open access"], refs := [⟨UsLaw.Cfr.T30.«s291.112», "", none⟩], quote := "the decision will describe the actions" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.113», "a", some 0⟩, rules := [{ kind := .power, who := "BSEE", what := "order grantees and transporters to provide access", quote := "Ordering grantees and transporters to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.113», "b", some 1⟩, rules := [{ kind := .power, who := "BSEE", what := "assess civil penalties up to $10,000 per day", amt := "up to $10,000 per day", quote := "Assessing civil penalties of up to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.113», "c", some 2⟩, rules := [{ kind := .power, who := "BSEE", what := "request Attorney General institute civil injunctive action", refs := [⟨UsLaw.Usc.T43.«s1334», "e", some 18⟩, ⟨UsLaw.Usc.T43.«s1334», "f/1/A", some 21⟩, ⟨UsLaw.Usc.T43.«s1350», "a", some 0⟩], quote := "Requesting the Attorney General to institute" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.113», "d", some 3⟩, rules := [{ kind := .power, who := "BSEE", what := "initiate proceeding to forfeit right-of-way grant", refs := [⟨UsLaw.Usc.T43.«s1334», "e", some 18⟩], quote := "Initiating a proceeding to forfeit the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s291_114 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.114»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.114», "", none⟩, rules := [{ kind := .right, who := "adversely affected party", what := "appeal Director decision to IBLA", exc := ["decision made effective under § 291.115(b)"], refs := [⟨UsLaw.Cfr.T30.«s291.115», "b", some 1⟩], quote := "may appeal to the Interior Board" }] }],
+    worded := [none] }
+
+noncomputable def c_s291_115 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s291.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s291.115», "a", some 0⟩, rules := [{ kind := .duty, who := "party", what := "appeal to IBLA to exhaust administrative remedies", cond := ["decision not expressly effective upon issuance"], exc := ["b"], quote := "you must appeal the decision to" },
+        { kind := .effect, who := "decision", what := "suspended during appeal filing period and pending appeal", exc := ["b"], quote := "timely filing of a notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.115», "b", some 1⟩, rules := [{ kind := .exemption, who := "decision", what := "exempt from exhaust remedies appeal requirement", cond := ["made effective by Director or Assistant Secretary"], refs := [⟨UsLaw.Cfr.T30.«s291.115», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s291.115», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s291.115», "b/2", some 3⟩], quote := "This section does not apply if" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.115», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s291.115», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3_1 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s3.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s3.1», "", none⟩, rules := [{ kind := .effect, who := "OMB control numbers", what := "displayed table lists approved information collection control numbers", quote := "The collection of information requirements in" }] }],
+    worded := [none] }
+
+noncomputable def c_s33_1 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.1», "", none⟩, rules := [{ kind := .purpose, who := "regulations", what := "set rock drilling dust collector permissibility requirements", quote := "regulations in this part set forth" }] }],
+    worded := [none] }
+
+noncomputable def c_s33_10 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.10», "a", some 0⟩, rules := [{ kind := .duty, who := "MSHA", what := "issue certificate or written notice of disapproval", when := "upon completion of investigation", quote := "MSHA will issue to the applicant" },
+        { kind := .prohibition, who := "MSHA", what := "issue informal notification of approval", quote := "No informal notification of approval will" },
+        { kind := .prohibition, who := "MSHA", what := "accompany certificate with test data or detailed test results", cond := ["certificate is issued"], quote := "no test data or detailed results" },
+        { kind := .duty, who := "MSHA", what := "accompany notice of disapproval with details of defects", cond := ["notice of disapproval is issued"], quote := "will be accompanied by details of" },
+        { kind := .prohibition, who := "MSHA", what := "disclose information on disapproved unit or system except to applicant", quote := "MSHA will not disclose, except to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.10», "b", some 1⟩, rules := [{ kind := .duty, who := "MSHA", what := "accompany certificate with list of drawings and specifications", quote := "A certificate will be accompanied by" },
+        { kind := .duty, who := "applicants", what := "keep duplicates of submitted drawings, specifications, and drawing lists", refs := [⟨UsLaw.Cfr.T30.«s33.6», "d/1", some 11⟩], quote := "Applicants shall keep exact duplicates of" },
+        { kind := .duty, who := "applicants", what := "adhere exactly in production to drawings, specifications, and lists", quote := "these are to be adhered to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s33_11 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.11», "a", some 0⟩, rules := [{ kind := .duty, who := "MSHA", what := "accompany certificate of approval with approval plate design photograph", quote := "A certificate of approval will be" },
+        { kind := .duty, who := "applicant", what := "add statement giving precautions in maintaining approved condition", when := "deemed necessary by MSHA", quote := "appropriate statement shall be added, giving" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.11», "b", some 1⟩, rules := [{ kind := .duty, who := "approval plate", what := "state electrical parts not certified for gassy coal mine", cond := ["unit designed for nongassy coal mine"], refs := [⟨UsLaw.Cfr.T30.«s33.38», "c", some 2⟩], quote := "approval plate for a unit designed" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.11», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "reproduce plate design on each unit to which it relates", quote := "applicant shall reproduce the design either" },
+        { kind := .effect, who := "MSHA", what := "approve size, type, attaching method, and plate location", quote := "are subject to the approval of" },
+        { kind := .prohibition, who := "applicant", what := "affix plate in manner impairing dust-collection or explosion-proof features", quote := "method of affixing the plate shall" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.11», "d", some 3⟩, rules := [{ kind := .effect, who := "approval plate", what := "identify unit as permissible and guarantee compliance with part", quote := "approval plate identifies the unit, to" },
+        { kind := .effect, who := "unit", what := "lack permissible status without approval plate", quote := "Without an approval plate, no unit" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.11», "e", some 4⟩, rules := [{ kind := .effect, who := "approval plate", what := "obligate applicant to maintain quality and manufacture per approved documents", quote := "Use of the approval plate obligates" },
+        { kind := .prohibition, who := "person", what := "use approval plate on units not strictly conforming to approved documents", quote := "Use of the approval plate is" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s33_12 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.12», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "obtain approval before changing feature of certified unit or system", cond := ["desires to change feature"], quote := "he shall first obtain MSHA's approval" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.12», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "apply as for original certificate requesting extension with detailed data", refs := [⟨UsLaw.Cfr.T30.«s33.12», "", none⟩], quote := "Application shall be made as for an" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.12», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.12», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "provide written evidence of laboratory independence and current recognition", cond := ["used independent laboratory under part 6"], quote := "Written evidence of the laboratory's independence" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.12», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "provide complete technical explanation of product compliance with requirements", cond := ["used independent laboratory under part 6"], quote := "Complete technical explanation of how the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.12», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "identify product components or features critical to safety", cond := ["used independent laboratory under part 6"], quote := "Identification of components or features of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.12», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide all documentation submitted to independent laboratory", cond := ["used independent laboratory under part 6"], quote := "All documentation, including drawings and specifications" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.12», "b", some 7⟩, rules := [{ kind := .procedure, who := "MSHA", what := "examine application, determine testing necessity, and inform applicant", quote := "The application will be examined by" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.12», "c", some 8⟩, rules := [{ kind := .effect, who := "applicant", what := "formal extension of certification will be issued", cond := ["proposed modification meets requirements"], quote := "formal extension of certification will be" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s33_13 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.13», "", none⟩, rules := [{ kind := .power, who := "MSHA", what := "rescind for cause at any time any certification granted", quote := "MSHA reserves the right to rescind" }] }],
+    worded := [none] }
+
+noncomputable def c_s33_2 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Permissible", what := "dust collector conforming to part and issued certificate", quote := "Permissible, as applied to a dust" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Bureau", what := "United States Bureau of Mines", quote := "Bureau means the United States Bureau" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Certificate of approval", what := "formal MSHA document authorizing approval plate attachment", quote := "Certificate of approval means a formal" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Certificate of performance", what := "formal MSHA document stating system met Subpart C tests", quote := "Certificate of performance means a formal" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Dust-collector unit", what := "apparatus collecting drilling dust independent of drilling equipment", quote := "Dust-collector unit means a complete assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Combination unit", what := "rock drill or mining equipment with integral dust system", quote := "Combination unit means a rock-drilling device" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Dust-collecting system", what := "dust collection apparatus dependent on attachment to equipment", quote := "Dust-collecting system means an assembly" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Applicant", what := "entity designing, manufacturing, or assembling dust equipment", quote := "Applicant means an individual, partnership, company" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "MSHA", what := "Mine Safety and Health Administration", quote := "MSHA means the United States Department" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s33_20 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.20», "a", some 0⟩, rules := [{ kind := .power, who := "MSHA", what := "refuse testing unsuitable dust collector and modify specified tests", quote := "MSHA will not test or investigate" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.20», "b", some 1⟩, rules := [{ kind := .procedure, who := "MSHA", what := "determine adequacy by dust prevention and explosion or fire protection", exc := ["as provided in § 33.38(b)"], refs := [⟨UsLaw.Cfr.T30.«s33.38», "b", some 1⟩], quote := "Adequacy of design and construction of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s33_21 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.21», "", none⟩, rules := [{ kind := .permission, who := "MSHA", what := "modify unit or system for test purposes without altering performance", quote := "the unit or system may be" }] }],
+    worded := [none] }
+
+noncomputable def c_s33_22 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.22», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "design unit or system for specified drilling positions", quote := "A unit or system may be" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.22», "b", some 1⟩, rules := [{ kind := .permission, who := "applicant", what := "design dust-collector units for specific drilling equipment or speeds", quote := "Dust-collector units may be designed" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s33_23 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.23», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "provide essential parts with mechanical means for proper positioning", quote := "All parts of a unit that" }] }],
+    worded := [none] }
+
+noncomputable def c_s33_3 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.3», "", none⟩, rules := [{ kind := .permission, who := "applicants or representatives", what := "visit MSHA center to discuss proposed designs", quote := "applicants or their representatives may visit" },
+        { kind := .prohibition, who := "MSHA", what := "charge consultation fee or provide written report", quote := "No charge is made for such" }] }],
+    worded := [none] }
+
+noncomputable def c_s33_30 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.30», "", none⟩, rules := [{ kind := .procedure, who := "MSHA", what := "conduct tests at an appropriate location determined by MSHA", quote := "Tests shall be conducted at an" }] }],
+    worded := [none] }
+
+noncomputable def c_s33_31 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.31», "a", some 0⟩, rules := [{ kind := .procedure, who := "MSHA", what := "conduct drilling tests in curtained space of approximately 2,000 cubic feet", amt := "2,000 cubic feet", quote := "Drilling tests shall be conducted in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.31», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "provide mechanical ventilation in test space during drilling test", exc := ["induced by operation of equipment"], quote := "No mechanical ventilation shall be provided" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.31», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "maintain all parts of unit or system within test space", when := "during a drilling test", quote := "All parts of a unit or" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s33_32 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.32», "a", some 0⟩, rules := [{ kind := .procedure, who := "MSHA", what := "determine dust concentration by midget impinger and light-field microscopy", quote := "Concentrations of airborne dust in the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.32», "b", some 1⟩, rules := [{ kind := .procedure, who := "MSHA", what := "wet surfaces, clear dust, and collect 5-minute control sample", when := "before drilling test is started", quote := "Before a drilling test is started" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.32», "c", some 2⟩, rules := [{ kind := .procedure, who := "MSHA", what := "collect test sample in breathing zone during drilling of hole", quote := "A sample of airborne dust, designated" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s33_33 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.33», "a", some 0⟩, rules := [{ kind := .effect, who := "net concentration of airborne dust", what := "= test sample average minus control sample concentration", refs := [⟨UsLaw.Cfr.T30.«s33.33», "a", some 0⟩], quote := "difference shall be designated as the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.33», "b", some 1⟩, rules := [{ kind := .prohibition, who := "applicant", what := "exceed 10 million particles per cubic foot net dust concentration", amt := "10 million particles per cubic foot", refs := [⟨UsLaw.Cfr.T30.«s33.32», "a", some 0⟩], quote := "shall not exceed 10 million particles" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s33_34 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.34», "a", some 0⟩, rules := [{ kind := .procedure, who := "MSHA", what := "conduct drilling test consisting of 10 test holes", quote := "A drilling test shall consist of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.34», "b", some 1⟩, rules := [{ kind := .procedure, who := "MSHA", what := "drill holes 4 feet plus or minus 2 inches deep", amt := "4 feet plus or minus 2 inches", quote := "Holes shall be drilled to a" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.34», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "empty and clean receptacles and filters for collecting drill cuttings", when := "before each drilling test is started", quote := "Receptacles and filters for collecting drill" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.34», "d", some 3⟩, rules := [{ kind := .effect, who := "hole designations", what := "defined by specified degrees of inclination", quote := "Holes designated as “vertical” shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s33_35 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.35», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "conduct all drilling with conventional commercial equipment under applicant specifications", quote := "All drilling shall be done with" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.35», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "follow specified pneumatic-percussion equipment, pressure, drill bit, and steel requirements", quote := "Pneumatic-percussion drilling. A stoper-type drill" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.35», "c", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "follow specified rotary drill, power, drill bit, and steel requirements", quote := "Rotary drilling. A hydraulic-rotary drill" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s33_36 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.36», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "conduct drilling per specifications and instructions or furnish required special bits", refs := [⟨UsLaw.Cfr.T30.«s33.35», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s33.35», "c", some 2⟩], quote := "Drilling shall be conducted in accordance" }] }],
+    worded := [none] }
+
+noncomputable def c_s33_37 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.37», "a", some 0⟩, rules := [{ kind := .procedure, who := "MSHA", what := "drill roof test in friable strata producing large scale-like cuttings", quote := "Drilling shall be done in friable" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.37», "b", some 1⟩, rules := [{ kind := .procedure, who := "MSHA", what := "drill horizontal test in strata comparable to coal-mine draw slate", quote := "Drilling shall be done in strata" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.37», "c", some 2⟩, rules := [{ kind := .procedure, who := "MSHA", what := "drill down test in typical mine floor strata with pneumatic drill", quote := "Drilling shall be done in typical" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.37», "d", some 3⟩, rules := [{ kind := .power, who := "MSHA", what := "accept on-site strata drilling instead of specified strata requirements", refs := [⟨UsLaw.Cfr.T30.«s33.37», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s33.37», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s33.37», "c", some 2⟩], quote := "At MSHA's discretion drilling in “on" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s33_38 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.38»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.38», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "meet Part 18 requirements for units with electric face equipment parts", quote := "meet the requirements of Part 18" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.38», "b", some 1⟩, rules := [{ kind := .exemption, who := "applicant", what := "Part 18 compliance not required for units operating only outby crosscut", quote := "are not required to comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.38», "c", some 2⟩, rules := [{ kind := .exemption, who := "applicant", what := "Part 18 compliance not required for units operated only in nongassy mines", quote := "are not required to comply with" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s33_4 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "MSHA", what := "approve separate parts or subassemblies of dust collectors", quote := "parts or subassemblies will not be" },
+        { kind := .permission, who := "MSHA", what := "grant certificates of approval for completely assembled units", quote := "Certificates of approval will be granted" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.4», "b", some 1⟩, rules := [{ kind := .permission, who := "MSHA", what := "approve dust collectors meeting airborne dust limits", refs := [⟨UsLaw.Cfr.T30.«s33.33», "", none⟩], quote := "The following types of equipment may" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s33_6 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "MSHA", what := "undertake no investigation or testing for certification", exc := ["pursuant to written application accompanied by prescribed materials"], refs := [⟨UsLaw.Cfr.T30.«s33.6», "e", some 15⟩, ⟨UsLaw.Cfr.T30.«s5.40», "", none⟩], quote := "No investigation or testing for certification" },
+        { kind := .procedure, who := "applicant", what := "address application and related matters to Approval and Certification Center", refs := [⟨UsLaw.Cfr.T30.«s33.6», "e", some 15⟩], quote := "The application and all related matters" },
+        { kind := .duty, who := "applicant", what := "submit fees in accordance with § 5.40", refs := [⟨UsLaw.Cfr.T30.«s5.40», "", none⟩], quote := "Fees calculated in accordance with part 5" },
+        { kind := .duty, who := "applicant", what := "apply for certification extension accompanied by detailed drawings and specifications", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "provide written evidence of laboratory independence and current recognition", cond := ["applicant used independent laboratory under part 6"], refs := [⟨UsLaw.Cfr.T30.«s33.6», "a/2", some 2⟩], quote := "Written evidence of the laboratory's independence" },
+        { kind := .duty, who := "applicant", what := "provide written evidence of laboratory independence and current recognition", cond := ["applicant used independent laboratory under part 6"], refs := [⟨UsLaw.Cfr.T30.«s33.6», "a/2", some 2⟩], quote := "Written evidence of the laboratory's independence" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "provide complete technical explanation of compliance with approval requirements", cond := ["applicant used independent laboratory under part 6"], refs := [⟨UsLaw.Cfr.T30.«s33.6», "a/2", some 2⟩], quote := "Complete technical explanation of how the" },
+        { kind := .duty, who := "applicant", what := "provide complete technical explanation of compliance with approval requirements", cond := ["applicant used independent laboratory under part 6"], refs := [⟨UsLaw.Cfr.T30.«s33.6», "a/2", some 2⟩], quote := "Complete technical explanation of how the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "identify product components or features critical to safety", cond := ["applicant used independent laboratory under part 6"], refs := [⟨UsLaw.Cfr.T30.«s33.6», "a/2", some 2⟩], quote := "Identification of components or features of" },
+        { kind := .duty, who := "applicant", what := "identify components or features critical to product safety", cond := ["applicant used independent laboratory under part 6"], refs := [⟨UsLaw.Cfr.T30.«s33.6», "a/2", some 2⟩], quote := "Identification of components or features of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide all documentation submitted to independent laboratory and required", cond := ["applicant used independent laboratory under part 6"], refs := [⟨UsLaw.Cfr.T30.«s33.6», "a/2", some 2⟩], quote := "All documentation, including drawings and specifications," },
+        { kind := .duty, who := "applicant", what := "provide all documentation submitted to independent laboratory and required", cond := ["applicant used independent laboratory under part 6"], refs := [⟨UsLaw.Cfr.T30.«s33.6», "a/2", some 2⟩], quote := "All documentation, including drawings and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "a/3", some 7⟩, rules := [{ kind := .permission, who := "applicant", what := "request testing and evaluation to equivalent non-MSHA safety standards", refs := [⟨UsLaw.Cfr.T30.«s6.20», "", none⟩], quote := "An applicant may request testing and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "b", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "specify in application operating conditions for which certification is requested", refs := [⟨UsLaw.Cfr.T30.«s33.22», "", none⟩], quote := "The application shall specify the operating" },
+        { kind := .duty, who := "applicant", what := "provide assistance in disassembling, preparing, and operating combination units", when := "requested by MSHA", quote := "" },
+        { kind := .duty, who := "MSHA", what := "accompany certificate with list of drawings and specifications", quote := "" },
+        { kind := .duty, who := "applicant", what := "keep exact duplicates of drawings and specifications and adhere strictly", refs := [⟨UsLaw.Cfr.T30.«s33.6», "d/1", some 11⟩], quote := "" },
+        { kind := .duty, who := "applicant", what := "state on approval plate that electrical parts are not certified for gassy mines", cond := ["unit designed for use in nongassy coal mine"], refs := [⟨UsLaw.Cfr.T30.«s33.38», "c", some 2⟩], quote := "" },
+        { kind := .duty, who := "MSHA", what := "examine application and inform applicant whether testing is required", quote := "" },
+        { kind := .effect, who := "adequacy of design and construction", what := "determined by dust suppression and electrical explosion and fire protection", exc := ["as provided in § 33.38(b)"], refs := [⟨UsLaw.Cfr.T30.«s33.38», "b", some 1⟩], quote := "" },
+        { kind := .permission, who := "manufacturer", what := "design dust-collector units for specific drilling equipment or drilling speeds", quote := "" },
+        { kind := .prohibition, who := "person", what := "provide mechanical ventilation in test space during drilling test", exc := ["air movement induced by drilling or dust-collecting equipment"], quote := "" },
+        { kind := .procedure, who := "MSHA", what := "wet test space, clear airborne dust, and collect 5-minute control sample", when := "before drilling test is started", quote := "" },
+        { kind := .duty, who := "applicant", what := "ensure net concentration does not exceed 10 million particles per cubic foot", amt := "10,000,000 particles/cu ft", refs := [⟨UsLaw.Cfr.T30.«s33.32», "a", some 0⟩], quote := "" },
+        { kind := .procedure, who := "MSHA", what := "drill holes 4 feet plus or minus 2 inches deep without interference", amt := "4 ft +- 2 in", quote := "" },
+        { kind := .permission, who := "MSHA", what := "plug each hole after completion", quote := "" },
+        { kind := .procedure, who := "MSHA", what := "use specified stoper, sinker, air pressure, bits, and steel for pneumatic drilling", amt := "85-95 psi", quote := "" },
+        { kind := .procedure, who := "MSHA", what := "perform horizontal drilling in strata comparable to coal-mine draw slate", quote := "" },
+        { kind := .exemption, who := "units with electrical parts", what := "Part 18 requirements", cond := ["designed to operate only outby last open crosscut"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "c", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "defer shipment of equipment until notified of application acceptance", quote := "Shipment of the equipment to be tested" },
+        { kind := .duty, who := "MSHA", what := "issue shipping instructions", quote := "Shipping instructions will be issued by MSHA" },
+        { kind := .duty, who := "applicant", what := "prepay shipping charges", quote := "shipping charges shall be prepaid by" },
+        { kind := .duty, who := "applicant", what := "remove equipment promptly from test site upon notification", refs := [⟨UsLaw.Cfr.T30.«s33.30», "", none⟩], quote := "the applicant shall remove his equipment" },
+        { kind := .duty, who := "applicant", what := "reproduce design as separate plate, stamping, or molding on each unit", quote := "" },
+        { kind := .effect, who := "size, type, attaching method, and location of approval plate", what := "subject to approval of MSHA", quote := "" },
+        { kind := .prohibition, who := "applicant", what := "affix plate in manner impairing dust-collection or explosion-proof features", quote := "" },
+        { kind := .duty, who := "MSHA", what := "issue formal extension of certification accompanied by list of drawings", cond := ["proposed modification meets Part 33 and Part 18 requirements"], quote := "" },
+        { kind := .duty, who := "applicant", what := "ensure all parts of unit or system are within test space", when := "during drilling test", quote := "" },
+        { kind := .procedure, who := "MSHA", what := "collect test sample in drill operators' breathing zone during each hole", quote := "" },
+        { kind := .prohibition, who := "MSHA", what := "consider drill steel changing time as drilling time or sample then", quote := "" },
+        { kind := .duty, who := "applicant", what := "empty and clean receptacles and filters for drill cuttings before test", when := "before each drilling test is started", quote := "" },
+        { kind := .procedure, who := "MSHA", what := "use specified hydraulic-rotary, electric-rotary equipment, bits, and steel for rotary drilling", quote := "" },
+        { kind := .procedure, who := "MSHA", what := "drill five vertical holes and five angle holes in mine floor strata", amt := "10 holes", quote := "" },
+        { kind := .exemption, who := "units with electrical parts", what := "Part 18 requirements", cond := ["designed for operation only in nongassy coal mines"], refs := [⟨UsLaw.Cfr.T30.«s33.11», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "d", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "submit numbered dated drawings showing latest revision and adequate specifications", refs := [⟨UsLaw.Cfr.T30.«s33.6», "d/1", some 11⟩, ⟨UsLaw.Cfr.T30.«s33.6», "d/2", some 12⟩, ⟨UsLaw.Cfr.T30.«s33.6», "d/3", some 13⟩, ⟨UsLaw.Cfr.T30.«s33.6», "d/4", some 14⟩], quote := "Drawings and specifications shall be adequate" },
+        { kind := .effect, who := "approval plate", what := "identifies unit as permissible and constitutes applicant guarantee of compliance", quote := "" },
+        { kind := .effect, who := "unit lacking approval plate", what := "lacks status of permissible under this part", quote := "" },
+        { kind := .procedure, who := "MSHA", what := "drill vertical holes within 10 degrees, angle 30-45 degrees, horizontal within 15 degrees", amt := "10 deg, 30-45 deg, 15 deg", quote := "" },
+        { kind := .power, who := "MSHA", what := "accept drilling in on-site strata in lieu of strata requirements", refs := [⟨UsLaw.Cfr.T30.«s33.20», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s33.6», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s33.6», "b", some 8⟩, ⟨UsLaw.Cfr.T30.«s33.6», "c", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "d/1", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "include details of all dust-collector parts in specifications and drawings", quote := "Details of all dust-collector parts." },
+        { kind := .permission, who := "component manufacturer", what := "submit drawings and specifications direct to MSHA instead of applicant", quote := "may submit drawings and specifications of" },
+        { kind := .duty, who := "MSHA", what := "supply applicant duplicate list of drawing numbers for identification", cond := ["unit or system is certified"], quote := "MSHA will supply the applicant with" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "d/2", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "include details of electrical parts for face equipment under Part 18", refs := [⟨UsLaw.Cfr.T30.«s33.38», "", none⟩], quote := "Details of the electrical parts of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "d/3", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "include storage capacity of dust collection stages in dust separator", quote := "Storage capacity of the various stages" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "d/4", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "include net filter area and complete filtering material specifications", quote := "Net filter area in the dust separator," }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "e", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "submit application in triplicate", cond := ["unit includes electrical parts operating as electric face equipment"], refs := [⟨UsLaw.Cfr.T30.«s33.38», "", none⟩], quote := "the application shall be in triplicate." },
+        { kind := .effect, who := "use of approval plate", what := "obligates applicant to maintain quality and guarantees conformity", quote := "" },
+        { kind := .prohibition, who := "person", what := "use approval plate on units not strictly conforming to certified specifications", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "f", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "state unit is completely developed and of suitable design and materials", quote := "The application shall state that the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "g", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish complete unit or system, spare parts, and special tools", quote := "The applicant shall furnish a complete" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "h", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "inspect unit, record on factory-inspection form, and furnish copy to MSHA", quote := "Each unit or system shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "h/i", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish complete operating and servicing instructions and required power information", quote := "With the application the applicant shall" },
+        { kind := .duty, who := "applicant", what := "submit revised copy of instructions to MSHA after investigation", cond := ["revision of instructions is required"], quote := "a revised copy thereof shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "", none⟩, rules := [{ kind := .effect, who := "date of acceptance", what := "determines order of precedence for testing when multiple applications pending", quote := "" },
+        { kind := .duty, who := "MSHA", what := "notify applicant of date on which tests will begin", quote := "" },
+        { kind := .effect, who := "unit or system", what := "loses order of precedence upon failing to meet any requirements", cond := ["unit or system fails requirements"], quote := "" },
+        { kind := .effect, who := "application to resume testing", what := "treated as new application for determining order of precedence", cond := ["submitted to resume testing after correction"], quote := "" },
+        { kind := .permission, who := "dust-collecting system manufacturer", what := "apply to MSHA for certificate of performance", quote := "" },
+        { kind := .duty, who := "applicant", what := "meet Subpart C test requirements and file adequate specifications", quote := "" },
+        { kind := .prohibition, who := "MSHA", what := "certify individual parts of dust-collecting systems for performance", quote := "" },
+        { kind := .permission, who := "applicant", what := "cite certificate of performance to fabricators of combination units", quote := "" },
+        { kind := .prohibition, who := "person", what := "advertise or label performance-certified dust-collecting systems as permissible or approved", quote := "" },
+        { kind := .permission, who := "person", what := "advertise certified system as suitable for combination units citing performance limits", quote := "" },
+        { kind := .duty, who := "certificate holder", what := "place required label or tag on certified dust-collecting systems", quote := "" },
+        { kind := .duty, who := "MSHA", what := "assign P/T file number in certification letter", quote := "" },
+        { kind := .duty, who := "applicant", what := "obtain MSHA approval before changing any feature of certified unit", refs := [⟨UsLaw.Cfr.T30.«s33.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s33.6», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s33.6», "b", some 8⟩, ⟨UsLaw.Cfr.T30.«s33.6», "c", some 9⟩], quote := "" },
+        { kind := .power, who := "MSHA", what := "rescind for cause at any time any certification granted under part", quote := "" },
+        { kind := .power, who := "MSHA", what := "modify unit or system for test purposes without altering performance", quote := "" },
+        { kind := .duty, who := "manufacturer", what := "provide essential dust-collection parts with mechanical positioning means", quote := "" },
+        { kind := .duty, who := "MSHA", what := "conduct tests at appropriate location determined by MSHA", quote := "" },
+        { kind := .procedure, who := "MSHA", what := "conduct drilling per applicant specifications and operating instructions", quote := "" },
+        { kind := .duty, who := "applicant", what := "furnish special drill bits or drill steel to MSHA", cond := ["special drill bits or steel are required"], quote := "" },
+        { kind := .duty, who := "applicant", what := "comply with drill bit and steel requirements in § 33.35(b) and (c)", exc := ["special drill bits or steel required"], refs := [⟨UsLaw.Cfr.T30.«s33.35», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s33.35», "c", some 2⟩], quote := "" },
+        { kind := .purpose, who := "Part 35", what := "set requirements and application procedures for certifying fire-resistant hydraulic fluids", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "a", some 0⟩, rules := [{ kind := .permission, who := "government personnel, applicant representatives, and agreed persons", what := "observe investigations or tests prior to certificate issuance", quote := "" },
+        { kind := .prohibition, who := "MSHA", what := "disclose principles, patentable features, drawings, specifications, or related materials", quote := "" },
+        { kind := .power, who := "MSHA", what := "conduct public demonstrations and tests deemed appropriate after certificate issuance", quote := "" },
+        { kind := .effect, who := "investigations, tests, and demonstrations", what := "under direction and control of MSHA with others as observers", exc := ["applicant assistance requested under paragraph (b)"], refs := [⟨UsLaw.Cfr.T30.«s33.6», "b", some 8⟩], quote := "" },
+        { kind := .duty, who := "MSHA", what := "issue certificate or written notice of disapproval upon completing investigation", quote := "" },
+        { kind := .prohibition, who := "MSHA", what := "issue informal notification of approval", quote := "" },
+        { kind := .prohibition, who := "MSHA", what := "accompany certificate with test data or detailed test results", cond := ["certificate is issued"], quote := "" },
+        { kind := .duty, who := "MSHA", what := "accompany notice of disapproval with details of defects", cond := ["notice of disapproval is issued"], quote := "" },
+        { kind := .prohibition, who := "MSHA", what := "disclose information on disapproved unit or system except to applicant", quote := "" },
+        { kind := .duty, who := "MSHA", what := "accompany certificate of approval with approval plate design photograph", quote := "" },
+        { kind := .power, who := "MSHA", what := "add statement of precautions for maintaining unit in approved condition", quote := "" },
+        { kind := .prohibition, who := "MSHA", what := "test or investigate dust collector lacking suitable materials, workmanship, or engineering", quote := "" },
+        { kind := .power, who := "MSHA", what := "modify tests in this part to obtain substantially equivalent protection", quote := "" },
+        { kind := .permission, who := "manufacturer", what := "design unit or system for percussion or rotary drilling in specified positions", quote := "" },
+        { kind := .procedure, who := "MSHA", what := "conduct drilling tests in curtained mine space of approximately 2,000 cubic feet", amt := "2,000 cu ft", quote := "" },
+        { kind := .procedure, who := "MSHA", what := "determine airborne dust concentration using midget impinger and light-field microscopy", quote := "" },
+        { kind := .procedure, who := "MSHA", what := "calculate net airborne dust concentration using at least 80 percent of test samples", quote := "" },
+        { kind := .procedure, who := "MSHA", what := "drill set of 10 test holes without undue delay under specified conditions", amt := "10 holes", quote := "" },
+        { kind := .duty, who := "applicant", what := "use all drills in intended manner when controlling dust from multiple drills", cond := ["test involves dust control from multiple drills"], quote := "" },
+        { kind := .procedure, who := "MSHA", what := "perform drilling with conventional commercial equipment according to applicant specifications", quote := "" },
+        { kind := .procedure, who := "MSHA", what := "perform roof drilling in friable strata producing large scale-like cuttings", quote := "" },
+        { kind := .duty, who := "applicant", what := "meet Part 18 requirements for electrical parts operating as face equipment", cond := ["designed to operate as face equipment in gassy mines"], quote := "" },
+        { kind := .effect, who := "electrical parts", what := "examination and testing entirely separate from dust-collecting equipment testing", quote := "" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s33_7 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.7», "", none⟩, rules := [{ kind := .effect, who := "date of acceptance of an application", what := "determine order of precedence for testing pending applications", quote := "date of acceptance of an application will" },
+        { kind := .duty, who := "MSHA", what := "notify applicant of date tests will begin", quote := "applicant will be notified of the" },
+        { kind := .effect, who := "unit or system", what := "lose order of precedence", cond := ["unit or system fails any requirements"], quote := "it shall lose its order of" },
+        { kind := .effect, who := "application to resume testing", what := "treated as new application determining order of precedence", cond := ["submitted after correcting cause of failure"], quote := "treated as a new application and" }] }],
+    worded := [none] }
+
+noncomputable def c_s33_8 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.8», "a", some 0⟩, rules := [{ kind := .permission, who := "government personnel, applicant representatives, and agreed persons", what := "observe investigations or tests", when := "prior to issuance of certificate", refs := [⟨UsLaw.Cfr.T30.«s33.8», "b", some 1⟩], quote := "may observe the investigations or tests" },
+        { kind := .prohibition, who := "MSHA", what := "disclose principles, patentable features, drawings, specifications, or related materials", quote := "shall hold as confidential and shall" },
+        { kind := .power, who := "MSHA", what := "conduct public demonstrations and tests of unit or system", when := "after issuance of certificate", quote := "MSHA may conduct such public demonstrations" },
+        { kind := .duty, who := "MSHA", what := "direct and control all investigations, tests, and demonstrations", quote := "shall be under the direction and" },
+        { kind := .duty, who := "other persons", what := "be present only as observers", exc := ["noted in paragraph (b)"], refs := [⟨UsLaw.Cfr.T30.«s33.8», "b", some 1⟩], quote := "shall be present only as observers" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.8», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "provide assistance in disassembling, preparing, and operating combination units", when := "requested by MSHA", quote := "applicant shall provide assistance in disassembling" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s33_9 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s33.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s33.9», "", none⟩, rules := [{ kind := .permission, who := "manufacturers of dust-collecting systems", what := "apply to MSHA for certificate of performance", quote := "may apply to MSHA to issue" },
+        { kind := .duty, who := "dust-collecting system", what := "meet Subpart C test requirements and have recorded specifications", quote := "dust-collecting system shall have met" },
+        { kind := .prohibition, who := "MSHA", what := "certify individual parts of dust-collecting systems for performance", quote := "Individual parts of dust-collecting systems will" },
+        { kind := .permission, who := "holder", what := "cite certificate of performance to fabricators of combination units", cond := ["drilling equipment requirements do not exceed certified limits"], quote := "Certificates of performance may be cited" },
+        { kind := .prohibition, who := "person", what := "advertise or label certified dust-collecting systems inferring permissibility or approval", quote := "shall not be advertised or labeled" },
+        { kind := .permission, who := "person", what := "advertise certified system as suitable for combination units", cond := ["limits of performance are cited"], quote := "certified system may be advertised as" },
+        { kind := .duty, who := "certified dust-collecting systems", what := "bear labels or tags containing specified text, name, and limitations", quote := "Certified dust-collecting systems shall bear" },
+        { kind := .duty, who := "MSHA", what := "assign P/T file number in certification letter", quote := "MSHA will assign a P/T" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_1 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s35.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s35.1», "", none⟩, rules := [{ kind := .purpose, who := "MSHA", what := "establish requirements and procedures for certification of fire-resistant hydraulic fluids", quote := "The regulations in this part set" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_10 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s35.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s35.10», "a", some 0⟩, rules := [{ kind := .duty, who := "MSHA", what := "accompany certificate of approval with photograph of approval label design", quote := "certificate of approval will be accompanied" },
+        { kind := .duty, who := "approval label", what := "bear MSHA emblem and specified permissible fire-resistant hydraulic fluid text", quote := "bear the emblem of the Mine" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.10», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "attach label securely or mark container with metal stencil", quote := "label so inscribed shall be attached" },
+        { kind := .duty, who := "applicant", what := "use contrasting letters and numbers at least one-half inch high", amt := "0.5 inches", quote := "letters and numbers shall be at" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.10», "c", some 2⟩, rules := [{ kind := .duty, who := "label or marking", what := "indicate certification applies only in exact conformance with instructions", cond := ["for a concentrate"], quote := "label or marking shall clearly indicate" },
+        { kind := .duty, who := "label or marking", what := "indicate exact amount of vehicle to make approved hydraulic fluid", cond := ["for a concentrate"], quote := "indicate the exact amount of water" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.10», "d", some 3⟩, rules := [{ kind := .duty, who := "label or marking", what := "include appropriate instructions and caution statements on handling", quote := "Appropriate instructions and caution statements on" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.10», "e", some 4⟩, rules := [{ kind := .effect, who := "applicant", what := "obligated to maintain characteristics and guaranteed manufactured to specifications", when := "MSHA approval label or marking used", quote := "Use of MSHA's approval label" },
+        { kind := .prohibition, who := "person", what := "use approval label except on containers conforming strictly with specifications", quote := "Use of the approval label or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s35_11 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s35.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s35.11», "", none⟩, rules := [{ kind := .power, who := "MSHA", what := "retain for record all or part of submitted material", quote := "MSHA may retain for record all" },
+        { kind := .duty, who := "MSHA", what := "return unneeded material at applicant expense upon written request", when := "request received within 6 months after test completion", amt := "6 months", quote := "returned to the applicant at his" },
+        { kind := .power, who := "MSHA", what := "dispose of surplus material as deemed appropriate", when := "after expiration of 6-month period", quote := "Thereafter MSHA will dispose of such" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_12 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s35.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s35.12», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "obtain MSHA approval before changing specification or characteristic of certified fluid", quote := "first obtain MSHA's approval of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.12», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "apply for certification extension accompanied by specifications and related material", quote := "Application shall be made, as for" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.12», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.12», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "provide written evidence of laboratory independence and recognition", cond := ["used independent laboratory under part 6"], quote := "Written evidence of the laboratory's independence" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.12», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "provide technical explanation of compliance with MSHA requirements", cond := ["used independent laboratory under part 6"], quote := "Complete technical explanation of how the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.12», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "provide identification of product components or features critical to safety", cond := ["used independent laboratory under part 6"], quote := "Identification of components or features of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.12», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide all documentation submitted to independent laboratory and required by part", cond := ["used independent laboratory under part 6"], quote := "All documentation, including drawings and specifications" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.12», "b", some 7⟩, rules := [{ kind := .duty, who := "MSHA", what := "examine application to determine whether testing of modified fluid required", quote := "examined by MSHA to determine whether" },
+        { kind := .duty, who := "MSHA", what := "inform applicant in writing whether testing of modified fluid required", quote := "MSHA will inform the applicant in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.12», "c", some 8⟩, rules := [{ kind := .duty, who := "MSHA", what := "issue formal extension of certification accompanied by specifications list", cond := ["proposed modification meets requirements of this part"], quote := "formal extension of certification will be" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s35_13 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s35.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s35.13», "", none⟩, rules := [{ kind := .power, who := "MSHA", what := "rescind for cause at any time any certificate of approval", quote := "MSHA reserves the right to rescind" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_2 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s35.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s35.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Permissible", what := "fluid conforming to requirements of part with issued certificate", quote := "Permissible, as applied to hydraulic fluids" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.2», "b", some 1⟩, rules := [{ kind := .definition, who := "MSHA", what := "United States Department of Labor Mine Safety and Health Administration", quote := "MSHA means the United States Department" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Certificate of approval", what := "formal document issued by MESA stating requirements met", refs := [⟨UsLaw.Cfr.T30.«s35.2», "b", some 1⟩], quote := "Certificate of approval means a formal" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Fire-resistant hydraulic fluid", what := "fluid of composition and characteristics resisting flame propagation", quote := "Fire-resistant hydraulic fluid means a fluid" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Concentrate", what := "substance mixed to constitute a fire-resistant hydraulic fluid", refs := [⟨UsLaw.Cfr.T30.«s35.2», "d", some 3⟩], quote := "Concentrate means a substance in concentrated" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Applicant", what := "entity producing fluid or concentrate seeking approval certificate", refs := [⟨UsLaw.Cfr.T30.«s35.2», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s35.2», "d", some 3⟩, ⟨UsLaw.Cfr.T30.«s35.2», "e", some 4⟩], quote := "Applicant means an individual, partnership, company" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s35_20 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s35.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s35.20», "a", some 0⟩, rules := [{ kind := .purpose, who := "ignition-temperature test", what := "determine lowest autogenous-ignition temperature of hydraulic fluid at atmospheric pressure", quote := "purpose of this test, referred to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.20», "b", some 1⟩, rules := [{ kind := .procedure, who := "MSHA", what := "use specified test flask, thermocouples, syringe, timer, and furnace apparatus", quote := "Description of apparatus—(1) Test flask" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.20», "c", some 7⟩, rules := [{ kind := .procedure, who := "MSHA", what := "control temperature within plus or minus 2 degrees Fahrenheit", amt := "2 °F", quote := "temperature at the neck, mid-section" },
+        { kind := .procedure, who := "MSHA", what := "inject 0.07 cc sample, start timer, and withdraw syringe immediately", amt := "0.07 cc", quote := "A 0.07 cc. test sample" },
+        { kind := .procedure, who := "MSHA", what := "deem nonflammable, flush flask, and retest at 50 °F higher", cond := ["flame does not result in 5 minutes"], amt := "5 minutes, 50 °F", quote := "flame does not result in 5" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.20», "c/3/ii", some 12⟩, rules := [{ kind := .procedure, who := "MSHA", what := "note time lag, decrease temperature 5 °F until nonignition occurs", cond := ["ignition observed in 5 minutes or less"], amt := "5 minutes, 5 °F", quote := "ignition (flame) is observed in" },
+        { kind := .procedure, who := "MSHA", what := "retest at 50 °F above first nonignition with 0.10 cc", amt := "50 °F, 0.10 cc", quote := "temperature shall be increased 50 °F" },
+        { kind := .procedure, who := "MSHA", what := "retest in increments of 0.03 cc until lowest temperature obtained", cond := ["0.10 cc lowest ignition temperature is lower"], amt := "0.03 cc", quote := "ignition-temperature test procedure shall be repeated" },
+        { kind := .procedure, who := "MSHA", what := "retest by reducing sample to 0.05 cc then 0.03 cc", cond := ["0.10 cc lowest ignition temperature is greater"], amt := "0.05 cc, 0.03 cc", quote := "repeated by reducing the test sample" },
+        { kind := .effect, who := "fluid", what := "considered fire-resistant under this section", exc := ["test sample ignition temperature is less than 600 °F"], amt := "600 °F", quote := "fluid shall be considered fire-resistant, according" }] }],
+    worded := [some 0, some 1, some 7, some 12] }
+
+noncomputable def c_s35_21 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s35.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s35.21», "a", some 0⟩, rules := [{ kind := .purpose, who := "spray-ignition test", what := "determine hydraulic fluid flammability sprayed over three ignition sources", quote := "purpose of this test shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.21», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "MSHA", what := "use 3-quart pressure vessel for containing and heating fluid", amt := "3 quarts", quote := "3-quart pressure vessel, with the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.21», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "MSHA", what := "connect atomizing round-spray nozzle meeting specified flow and angle criteria", amt := "0.025 inches, 3.28 gal/hr, 90 degrees, 100 psi", quote := "atomizing round-spray nozzle, having a" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.21», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "MSHA", what := "use pressurized cylinder to supply nitrogen to pressure vessel", refs := [⟨UsLaw.Cfr.T30.«s35.21», "b/1", some 2⟩], quote := "commercial pressurized cylinder, containing nitrogen" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.21», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.21», "b/4/i", some 6⟩, rules := [{ kind := .procedure, who := "MSHA", what := "provide kerosene-soaked cotton waste ignited in metal trough ignition source", quote := "metal trough with a metal cover" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.21», "b/4/ii", some 7⟩, rules := [{ kind := .procedure, who := "MSHA", what := "provide 12,000-volt transformer electric arcing device ignition source", amt := "12000 volts", quote := "electric arcing device in which the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.21», "b/4/iii", some 8⟩, rules := [{ kind := .procedure, who := "MSHA", what := "provide propane torch ignition source", quote := "propane torch—Bernzomatic or equivalent" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.21», "b/5", some 9⟩, rules := [{ kind := .procedure, who := "MSHA", what := "provide means of measuring distances from nozzle tip to igniting device", quote := "means of measuring distances from the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.21», "c/1", some 11⟩, rules := [{ kind := .procedure, who := "MSHA", what := "pour 2.5-quart sample and maintain temperature at 145 to 155 °F", amt := "2.5 quarts, 145 °F, 155 °F", quote := "2 1/2-quart sample of the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.21», "c/2", some 12⟩, rules := [{ kind := .procedure, who := "MSHA", what := "introduce nitrogen into vessel at 150 psig", amt := "150 psig", quote := "Nitrogen shall be introduced into the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.21», "c/3", some 13⟩, rules := [{ kind := .procedure, who := "MSHA", what := "spray fluid at each igniting device for up to one minute", amt := "1 minute", refs := [⟨UsLaw.Cfr.T30.«s35.21», "b/4", some 5⟩], quote := "fluid shall be sprayed at each" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.21», "d", some 14⟩, rules := [{ kind := .effect, who := "fluid", what := "considered fire-resistant according to test requirements of this section", cond := ["no ignition occurs", "or flame propagation is not exceeding 6 seconds"], amt := "6 seconds, 18 inches", refs := [⟨UsLaw.Cfr.T30.«s35.21», "c", some 10⟩], quote := "considered fire resistant, according to the" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s35_22 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s35.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s35.22», "a", some 0⟩, rules := [{ kind := .purpose, who := "evaporation test", what := "determine effect of evaporation on fire resistance reduction of fluid", quote := "purpose of this test shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.22», "b", some 1⟩, rules := [{ kind := .procedure, who := "MSHA", what := "use Petri dishes, convection oven at ±2 °F, and pipe cleaners", amt := "2 °F", quote := "Description of apparatus—(1) Petri dish" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.22», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "MSHA", what := "place two samples in 150 °F oven and one at room temperature", amt := "30 ml, 150 °F", quote := "Three 30-milliliter samples of the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.22», "c/2", some 7⟩, rules := [{ kind := .procedure, who := "MSHA", what := "oscillate cycling device at 25 ± 2 cycles per minute", amt := "25 cycles/min, 4 inches", quote := "cycling device, such as an automobile" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.22», "c/3", some 8⟩, rules := [{ kind := .procedure, who := "MSHA", what := "soak pipe cleaners 2 minutes and average cycles to self-sustaining flame", amt := "2 minutes, 5 cleaners", quote := "Each of five 2-inch lengths" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.22», "c/4", some 9⟩, rules := [{ kind := .procedure, who := "MSHA", what := "test 2-hour heated sample after cooling to room temperature", amt := "2 hours", quote := "sample has remained in the oven" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.22», "c/5", some 10⟩, rules := [{ kind := .procedure, who := "MSHA", what := "test 4-hour heated sample after cooling to room temperature", amt := "4 hours", quote := "sample has remained in the oven" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.22», "d", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.22», "d/1", some 12⟩, rules := [{ kind := .effect, who := "fluid", what := "achieves first fire-resistant test result requirement", cond := ["room-temperature sample average cycles before self-sustaining flame are 24 or more"], amt := "24 cycles", refs := [⟨UsLaw.Cfr.T30.«s35.22», "c/3", some 8⟩], quote := "average number of cycles before attaining" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.22», "d/2", some 13⟩, rules := [{ kind := .effect, who := "fluid", what := "achieves second fire-resistant test result requirement", cond := ["2-hour sample average cycles before self-sustaining flame are 18 or more"], amt := "18 cycles", refs := [⟨UsLaw.Cfr.T30.«s35.22», "c/4", some 9⟩], quote := "average number of cycles before attaining" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s35.22», "d/3", some 14⟩, rules := [{ kind := .effect, who := "fluid", what := "achieves third fire-resistant test result requirement", cond := ["4-hour sample average cycles before self-sustaining flame are 12 or more"], amt := "12 cycles", refs := [⟨UsLaw.Cfr.T30.«s35.22», "c/5", some 10⟩], quote := "average number of cycles before attaining" }] }],
+    worded := [some 0, some 1, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s35_23 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s35.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s35.23», "", none⟩, rules := [{ kind := .duty, who := "hydraulic fluid", what := "meet each performance requirement in specified sections", refs := [⟨UsLaw.Cfr.T30.«s35.20», "d", some 16⟩, ⟨UsLaw.Cfr.T30.«s35.21», "d", some 14⟩, ⟨UsLaw.Cfr.T30.«s35.22», "d", some 11⟩], quote := "a hydraulic fluid shall meet each performance" }] }],
+    worded := [none] }
+
+noncomputable def c_s35_3 : Coverage :=
+  { sec := UsLaw.Cfr.T30.«s35.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T30.«s35.3», "", none⟩, rules := [{ kind := .permission, who := "applicants or their representatives", what := "visit MSHA Approval and Certification Center to discuss proposed fluids", quote := "applicants or their representatives may visit" },
+        { kind := .effect, who := "MSHA", what := "no charge made and no written report submitted", quote := "No charge is made for such" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s285_602, c_s285_614, c_s285_615, c_s285_631, c_s285_632, c_s285_633, c_s285_636, c_s285_637, c_s285_638, c_s285_650, c_s285_651, c_s285_653, c_s285_700, c_s285_701, c_s285_702, c_s285_703, c_s285_704, c_s285_705, c_s285_706, c_s285_707, c_s285_708, c_s285_709, c_s285_710, c_s285_712, c_s285_714, c_s285_800, c_s285_801, c_s285_802, c_s285_803, c_s285_810, c_s285_811, c_s285_812, c_s285_813, c_s285_815, c_s285_816, c_s285_820, c_s285_821, c_s285_822, c_s285_823, c_s285_824, c_s285_825, c_s285_830, c_s285_831, c_s285_832, c_s285_833, c_s285_900, c_s285_901, c_s285_902, c_s285_903, c_s285_904, c_s285_905, c_s285_906, c_s285_907, c_s285_908, c_s285_909, c_s285_910, c_s285_912, c_s285_913, c_s290_1, c_s290_2, c_s290_3, c_s290_4, c_s290_5, c_s290_6, c_s290_7, c_s290_8, c_s291_1, c_s291_100, c_s291_101, c_s291_102, c_s291_103, c_s291_104, c_s291_105, c_s291_106, c_s291_107, c_s291_108, c_s291_109, c_s291_110, c_s291_111, c_s291_112, c_s291_113, c_s291_114, c_s291_115, c_s3_1, c_s33_1, c_s33_10, c_s33_11, c_s33_12, c_s33_13, c_s33_2, c_s33_20, c_s33_21, c_s33_22, c_s33_23, c_s33_3, c_s33_30, c_s33_31, c_s33_32, c_s33_33, c_s33_34, c_s33_35, c_s33_36, c_s33_37, c_s33_38, c_s33_4, c_s33_6, c_s33_7, c_s33_8, c_s33_9, c_s35_1, c_s35_10, c_s35_11, c_s35_12, c_s35_13, c_s35_2, c_s35_20, c_s35_21, c_s35_22, c_s35_23, c_s35_3]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s57_16003, c_s57_16004, c_s57_16005, c_s57_16006, c_s57_16007, c_s57_16009, c_s57_16010, c_s57_16011, c_s57_16012, c_s57_16013, c_s57_16014, c_s57_16015, c_s57_16016, c_s57_16017, c_s57_17001, c_s57_17010, c_s57_18002, c_s57_18006, c_s57_18009, c_s57_18010, c_s57_18012, c_s57_18013, c_s57_18014, c_s57_18020, c_s57_18025, c_s57_18028, c_s57_19000, c_s57_19001, c_s57_19002, c_s57_19003, c_s57_19004, c_s57_19005, c_s57_19006, c_s57_19007, c_s57_19008, c_s57_19009, c_s57_19010, c_s57_19011, c_s57_19012, c_s57_19013, c_s57_19014, c_s57_19017, c_s57_19018, c_s57_19019, c_s57_19021, c_s57_19022, c_s57_19023, c_s57_19024, c_s57_19025, c_s57_19026, c_s57_19027, c_s57_19028, c_s57_19030, c_s57_19035, c_s57_19036, c_s57_19037, c_s57_19038, c_s57_19045, c_s57_19049, c_s57_19050, c_s57_19054, c_s57_19055, c_s57_19056, c_s57_19057, c_s57_19058, c_s57_19061, c_s57_19062, c_s57_19063, c_s57_19065, c_s57_19066, c_s57_19067, c_s57_19068, c_s57_19069, c_s57_19070, c_s57_19071, c_s57_19072, c_s57_19073, c_s57_19074, c_s57_19075, c_s57_19076, c_s57_19077, c_s57_19078, c_s57_19079, c_s57_19080, c_s57_19081, c_s57_19083, c_s57_19090, c_s57_19091, c_s57_19092, c_s57_19093, c_s57_19094, c_s57_19095, c_s57_19096, c_s57_19100, c_s57_19101, c_s57_19102, c_s57_19103, c_s57_19104, c_s57_19105, c_s57_19106, c_s57_9102, c_s57_9103, c_s57_9104, c_s57_9160, c_s57_9200, c_s57_9201, c_s57_9202, c_s57_9260, c_s57_9261, c_s57_9300, c_s57_9301, c_s57_9302, c_s57_9303, c_s57_9304, c_s57_9305, c_s57_9306, c_s57_9307, c_s57_9308, c_s57_9309, c_s57_9310].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s285_602, c_s285_614, c_s285_615, c_s285_631, c_s285_632, c_s285_633, c_s285_636, c_s285_637, c_s285_638, c_s285_650, c_s285_651, c_s285_653, c_s285_700, c_s285_701, c_s285_702, c_s285_703, c_s285_704, c_s285_705, c_s285_706, c_s285_707, c_s285_708, c_s285_709, c_s285_710, c_s285_712, c_s285_714, c_s285_800, c_s285_801, c_s285_802, c_s285_803, c_s285_810, c_s285_811, c_s285_812, c_s285_813, c_s285_815, c_s285_816, c_s285_820, c_s285_821, c_s285_822, c_s285_823, c_s285_824, c_s285_825, c_s285_830, c_s285_831, c_s285_832, c_s285_833, c_s285_900, c_s285_901, c_s285_902].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s285_903, c_s285_904, c_s285_905, c_s285_906, c_s285_907, c_s285_908, c_s285_909, c_s285_910, c_s285_912, c_s285_913, c_s290_1, c_s290_2, c_s290_3, c_s290_4, c_s290_5, c_s290_6, c_s290_7, c_s290_8, c_s291_1, c_s291_100, c_s291_101, c_s291_102, c_s291_103, c_s291_104, c_s291_105, c_s291_106, c_s291_107, c_s291_108, c_s291_109, c_s291_110, c_s291_111, c_s291_112, c_s291_113, c_s291_114, c_s291_115, c_s3_1, c_s33_1, c_s33_10, c_s33_11, c_s33_12, c_s33_13, c_s33_2, c_s33_20, c_s33_21, c_s33_22, c_s33_23, c_s33_3, c_s33_30, c_s33_31, c_s33_32, c_s33_33, c_s33_34, c_s33_35, c_s33_36, c_s33_37, c_s33_38, c_s33_4, c_s33_6, c_s33_7, c_s33_8, c_s33_9, c_s35_1, c_s35_10, c_s35_11, c_s35_12, c_s35_13, c_s35_2, c_s35_20, c_s35_21, c_s35_22, c_s35_23, c_s35_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T30.N35

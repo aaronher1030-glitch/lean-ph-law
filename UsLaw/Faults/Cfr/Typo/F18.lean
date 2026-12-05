@@ -1,21 +1,18 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T19.S0
 import UsLaw.Cfr.T19.S10
-import UsLaw.Cfr.T19.S2
+import UsLaw.Cfr.T19.S9
+import UsLaw.Cfr.T2.A0
 import UsLaw.Cfr.T2.S0
 import UsLaw.Cfr.T2.S1
 import UsLaw.Cfr.T2.S2
 import UsLaw.Cfr.T2.S3
 import UsLaw.Cfr.T2.S4
 import UsLaw.Cfr.T2.S5
+import UsLaw.Cfr.T20.A0
 import UsLaw.Cfr.T20.S0
 import UsLaw.Cfr.T20.S1
-import UsLaw.Cfr.T20.S12
-import UsLaw.Cfr.T20.S17
-import UsLaw.Cfr.T20.S18
 import UsLaw.Cfr.T20.S2
 import UsLaw.Cfr.T20.S3
-import UsLaw.Cfr.T20.S9
 
 namespace UsLaw.Faults.Cfr.Typo.F18
 open UsLaw
@@ -24,16 +21,16 @@ open UsLaw
 noncomputable def f_ea202269a170 : Fault := { id := "ea202269a170", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s351.206», "c/2/iii", some 7⟩, words := "whether critical circumstances exists is", evidence := .reading "whether critical circumstances exists is" "Subject-verb agreement error 'critical circumstances exists' instead of 'exist'.", note := "Subject-verb agreement error 'critical circumstances exists' instead of 'exist'." }
 /-- /us/cfr/t19/s351.210/e: 'Within the scheduled date' is broken grammar; 'within' requires a time period rather than a single date. -/
 noncomputable def f_57ea67677d5f : Fault := { id := "57ea67677d5f", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s351.210», "e", some 12⟩, words := "in writing within the scheduled date", evidence := .reading "in writing within the scheduled date" "'Within the scheduled date' is broken grammar; 'within' requires a time period rather than a single date.", note := "'Within the scheduled date' is broken grammar; 'within' requires a time period rather than a single date." }
-/-- /us/cfr/t19/s351.222/ii/C/vii: Typo 'Secretary's determines' instead of 'Secretary determines'. -/
-noncomputable def f_fec03c1ba9bc : Fault := { id := "fec03c1ba9bc", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s351.222», "ii/C/vii", some 32⟩, words := "If the Secretary's determines that changed", evidence := .reading "If the Secretary's determines that changed" "Typo 'Secretary's determines' instead of 'Secretary determines'.", note := "Typo 'Secretary's determines' instead of 'Secretary determines'." }
+/-- /us/cfr/t19/s351.222/g/3/vii: Typo 'Secretary's determines' instead of 'Secretary determines'. -/
+noncomputable def f_fec03c1ba9bc : Fault := { id := "fec03c1ba9bc", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s351.222», "g/3/vii", some 49⟩, words := "If the Secretary's determines that changed", evidence := .reading "If the Secretary's determines that changed" "Typo 'Secretary's determines' instead of 'Secretary determines'.", note := "Typo 'Secretary's determines' instead of 'Secretary determines'." }
 /-- /us/cfr/t19/s351.224/b: Misplaced preposition 'of,' in 'if there is no public announcement of, within five days' breaks the grammar. -/
 noncomputable def f_eb1ccb41ef39 : Fault := { id := "eb1ccb41ef39", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s351.224», "b", some 1⟩, words := "no public announcement of, within five", evidence := .reading "no public announcement of, within five" "Misplaced preposition 'of,' in 'if there is no public announcement of, within five days' breaks the grammar.", note := "Misplaced preposition 'of,' in 'if there is no public announcement of, within five days' breaks the grammar." }
 /-- /us/cfr/t19/s351.225/f: Missing words before 'submitted by' make the rule ungrammatically allow submitting other parties' factual information instead of rebutting or commenting on it. -/
-noncomputable def f_5bf82ae30361 : Fault := { id := "5bf82ae30361", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s351.225», "f", some 32⟩, words := "submit comments and factual information submitted by", evidence := .reading "submit comments and factual information submitted by" "Missing words before 'submitted by' make the rule ungrammatically allow submitting other parties' factual information instead of rebutting or commenting on it.", note := "Missing words before 'submitted by' make the rule ungrammatically allow submitting other parties' factual information instead of rebutting or commenting on it." }
-/-- /us/cfr/t19/s351.226/ii: Paragraph (f)(2) governs circumvention inquiry requests, not 'the scope ruling application' (a copy-paste error from scope ruling rules). -/
-noncomputable def f_a34f91ab2228 : Fault := { id := "a34f91ab2228", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s351.226», "ii", some 20⟩, words := "contained in the scope ruling application", evidence := .reading "contained in the scope ruling application" "Paragraph (f)(2) governs circumvention inquiry requests, not 'the scope ruling application' (a copy-paste error from scope ruling rules).", note := "Paragraph (f)(2) governs circumvention inquiry requests, not 'the scope ruling application' (a copy-paste error from scope ruling rules)." }
+noncomputable def f_5bf82ae30361 : Fault := { id := "5bf82ae30361", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s351.225», "f", some 41⟩, words := "submit comments and factual information submitted by", evidence := .reading "submit comments and factual information submitted by" "Missing words before 'submitted by' make the rule ungrammatically allow submitting other parties' factual information instead of rebutting or commenting on it.", note := "Missing words before 'submitted by' make the rule ungrammatically allow submitting other parties' factual information instead of rebutting or commenting on it." }
+/-- /us/cfr/t19/s351.226/d/2/ii: Paragraph (f)(2) governs circumvention inquiry requests, not 'the scope ruling application' (a copy-paste error from scope ruling rules). -/
+noncomputable def f_a34f91ab2228 : Fault := { id := "a34f91ab2228", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s351.226», "d/2/ii", some 25⟩, words := "contained in the scope ruling application", evidence := .reading "contained in the scope ruling application" "Paragraph (f)(2) governs circumvention inquiry requests, not 'the scope ruling application' (a copy-paste error from scope ruling rules).", note := "Paragraph (f)(2) governs circumvention inquiry requests, not 'the scope ruling application' (a copy-paste error from scope ruling rules)." }
 /-- /us/cfr/t19/s351.227/d/1: Paragraph (d)(1) ends with a spurious fragment 'ies.' after 'other interested parties.'. -/
-noncomputable def f_a2f75009ced3 : Fault := { id := "a2f75009ced3", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s351.227», "d/1", some 11⟩, words := "other interested parties. ies.", evidence := .reading "other interested parties. ies." "Paragraph (d)(1) ends with a spurious fragment 'ies.' after 'other interested parties.'.", note := "Paragraph (d)(1) ends with a spurious fragment 'ies.' after 'other interested parties.'." }
+noncomputable def f_a2f75009ced3 : Fault := { id := "a2f75009ced3", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s351.227», "d/1", some 14⟩, words := "other interested parties. ies.", evidence := .reading "other interested parties. ies." "Paragraph (d)(1) ends with a spurious fragment 'ies.' after 'other interested parties.'.", note := "Paragraph (d)(1) ends with a spurious fragment 'ies.' after 'other interested parties.'." }
 /-- /us/cfr/t19/s351.518/a: 'of this action' is an obvious typo for 'of this section'. -/
 noncomputable def f_e8301615ac51 : Fault := { id := "e8301615ac51", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s351.518», "a", some 0⟩, words := "(a)(3) of this action", evidence := .reading "(a)(3) of this action" "'of this action' is an obvious typo for 'of this section'.", note := "'of this action' is an obvious typo for 'of this section'." }
 /-- /us/cfr/t19/s354.9/a: Paragraph (a) contains a grammatical error, reading 'by submitted a written request' instead of 'by submitting'. -/
@@ -50,8 +47,8 @@ noncomputable def f_0201e06050f2 : Fault := { id := "0201e06050f2", kind := .typ
 noncomputable def f_4272c8bd3f17 : Fault := { id := "4272c8bd3f17", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s4.60», "b/1", some 6⟩, words := "(see 19 U.S.C. 1709(d)).", evidence := .reading "(see 19 U.S.C. 1709(d))." "The opening parenthesis before 'i.e., an undocumented vessel' is never closed at the end of paragraph (b)(1).", note := "The opening parenthesis before 'i.e., an undocumented vessel' is never closed at the end of paragraph (b)(1)." }
 /-- /us/cfr/t19/s4.7a/c/3/ii: 'delaration' is a typographical error for 'declaration'. -/
 noncomputable def f_48ec52c2f338 : Fault := { id := "48ec52c2f338", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s4.7a», "c/3/ii", some 15⟩, words := "placed on the delaration:", evidence := .reading "placed on the delaration:" "'delaration' is a typographical error for 'declaration'.", note := "'delaration' is a typographical error for 'declaration'." }
-/-- /us/cfr/t19/s4.7b/b/i: 'CPB' is a typographical error for 'CBP' (Customs and Border Protection). -/
-noncomputable def f_cb5f45f282fc : Fault := { id := "cb5f45f282fc", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s4.7b», "b/i", some 2⟩, words := "Must be transmitted to CPB at the", evidence := .reading "Must be transmitted to CPB at the" "'CPB' is a typographical error for 'CBP' (Customs and Border Protection).", note := "'CPB' is a typographical error for 'CBP' (Customs and Border Protection)." }
+/-- /us/cfr/t19/s4.7b/b/1/i: 'CPB' is a typographical error for 'CBP' (Customs and Border Protection). -/
+noncomputable def f_cb5f45f282fc : Fault := { id := "cb5f45f282fc", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s4.7b», "b/1/i", some 3⟩, words := "Must be transmitted to CPB at the", evidence := .reading "Must be transmitted to CPB at the" "'CPB' is a typographical error for 'CBP' (Customs and Border Protection).", note := "'CPB' is a typographical error for 'CBP' (Customs and Border Protection)." }
 /-- /us/cfr/t19/s4.84/c/2: The word 'the' is duplicated in 'by the the Census Bureau's'. -/
 noncomputable def f_100ad5cd4a2c : Fault := { id := "100ad5cd4a2c", kind := .typo, site := ⟨UsLaw.Cfr.T19.«s4.84», "c/2", some 4⟩, words := "required by the the Census Bureau's", evidence := .reading "required by the the Census Bureau's" "The word 'the' is duplicated in 'by the the Census Bureau's'.", note := "The word 'the' is duplicated in 'by the the Census Bureau's'." }
 /-- /us/cfr/t19/s4.84/e: 'coastwide' is a typographical error for 'coastwise'. -/
@@ -143,7 +140,7 @@ noncomputable def f_0946cb75f16a : Fault := { id := "0946cb75f16a", kind := .typ
 /-- /us/cfr/t2/s930.345/b: Garbled repetition of 'fails to comply with the articles and requirements of the award' after 'notice of award'. -/
 noncomputable def f_5168bfce6ddc : Fault := { id := "5168bfce6ddc", kind := .typo, site := ⟨UsLaw.Cfr.T2.«s930.345», "b", some 6⟩, words := "or the notice of award fails to comply", evidence := .reading "or the notice of award fails to comply" "Garbled repetition of 'fails to comply with the articles and requirements of the award' after 'notice of award'.", note := "Garbled repetition of 'fails to comply with the articles and requirements of the award' after 'notice of award'." }
 /-- /us/cfr/t20/p416/app-Appendix-to-Subpart-K-of-Part-416/l: Missing closing parenthesis in '(Pub. L. 106-419 (38 U.S.C. 1833(c)).' -/
-noncomputable def f_3f7858bc5a1b : Fault := { id := "3f7858bc5a1b", kind := .typo, site := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "l", some 51⟩, words := "(Pub. L. 106-419 (38 U.S.C. 1833(c)).", evidence := .reading "(Pub. L. 106-419 (38 U.S.C. 1833(c))." "Missing closing parenthesis in '(Pub. L. 106-419 (38 U.S.C. 1833(c)).'", note := "Missing closing parenthesis in '(Pub. L. 106-419 (38 U.S.C. 1833(c)).'" }
+noncomputable def f_3f7858bc5a1b : Fault := { id := "3f7858bc5a1b", kind := .typo, site := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "l", some 56⟩, words := "(Pub. L. 106-419 (38 U.S.C. 1833(c)).", evidence := .reading "(Pub. L. 106-419 (38 U.S.C. 1833(c))." "Missing closing parenthesis in '(Pub. L. 106-419 (38 U.S.C. 1833(c)).'", note := "Missing closing parenthesis in '(Pub. L. 106-419 (38 U.S.C. 1833(c)).'" }
 /-- /us/cfr/t20/p618/app-Appendix-A-to-Part-618: The word 'Act' is omitted after 'Federal Unemployment Tax' in the statutory citation. -/
 noncomputable def f_efb646e6a2b2 : Fault := { id := "efb646e6a2b2", kind := .typo, site := ⟨UsLaw.Cfr.T20.«p618/app-Appendix-A-to-Part-618», "", none⟩, words := "Federal Unemployment Tax and section 303(a)(5)", evidence := .reading "Federal Unemployment Tax and section 303(a)(5)" "The word 'Act' is omitted after 'Federal Unemployment Tax' in the statutory citation.", note := "The word 'Act' is omitted after 'Federal Unemployment Tax' in the statutory citation." }
 /-- /us/cfr/t20/p618/app-Appendix-A-to-Part-618: Missing apostrophe or extra 's' in 'under such States law' instead of 'State's law' or 'State law'. -/
@@ -214,10 +211,10 @@ noncomputable def f_a139c2d0b9de : Fault := { id := "a139c2d0b9de", kind := .typ
 noncomputable def f_1a0d2d29c95a : Fault := { id := "1a0d2d29c95a", kind := .typo, site := ⟨UsLaw.Cfr.T20.«s25.201», "c", some 2⟩, words := "injury (or death from injury) according on", evidence := .reading "injury (or death from injury) according on" "The word 'according' is a clear typographical error for 'occurring'.", note := "The word 'according' is a clear typographical error for 'occurring'." }
 /-- /us/cfr/t20/s260.3/g: "notifed" is a misspelling of "notified". -/
 noncomputable def f_9fa225104713 : Fault := { id := "9fa225104713", kind := .typo, site := ⟨UsLaw.Cfr.T20.«s260.3», "g", some 15⟩, words := "he or she shall be notifed", evidence := .reading "he or she shall be notifed" "\"notifed\" is a misspelling of \"notified\".", note := "\"notifed\" is a misspelling of \"notified\"." }
-/-- /us/cfr/t20/s260.5/h/i/1: Top-level CFR paragraphs are lettered, so '§ 260.5(1)' mistakenly uses the digit '1' instead of the letter 'l'. -/
-noncomputable def f_607d645f3817 : Fault := { id := "607d645f3817", kind := .typo, site := ⟨UsLaw.Cfr.T20.«s260.5», "h/i/1", some 12⟩, words := "§ 260.5(1)", evidence := .reading "§ 260.5(1)" "Top-level CFR paragraphs are lettered, so '§ 260.5(1)' mistakenly uses the digit '1' instead of the letter 'l'.", note := "Top-level CFR paragraphs are lettered, so '§ 260.5(1)' mistakenly uses the digit '1' instead of the letter 'l'." }
-/-- /us/cfr/t20/s266.4/h/3/i: 'there' is an obvious typographical error for 'the'. -/
-noncomputable def f_1ab2ee987354 : Fault := { id := "1ab2ee987354", kind := .typo, site := ⟨UsLaw.Cfr.T20.«s266.4», "h/3/i", some 11⟩, words := "where there annuitant resides", evidence := .reading "where there annuitant resides" "'there' is an obvious typographical error for 'the'.", note := "'there' is an obvious typographical error for 'the'." }
+/-- /us/cfr/t20/s260.5/i/1: Top-level CFR paragraphs are lettered, so '§ 260.5(1)' mistakenly uses the digit '1' instead of the letter 'l'. -/
+noncomputable def f_607d645f3817 : Fault := { id := "607d645f3817", kind := .typo, site := ⟨UsLaw.Cfr.T20.«s260.5», "i/1", some 12⟩, words := "§ 260.5(1)", evidence := .reading "§ 260.5(1)" "Top-level CFR paragraphs are lettered, so '§ 260.5(1)' mistakenly uses the digit '1' instead of the letter 'l'.", note := "Top-level CFR paragraphs are lettered, so '§ 260.5(1)' mistakenly uses the digit '1' instead of the letter 'l'." }
+/-- /us/cfr/t20/s266.4/i: 'there' is an obvious typographical error for 'the'. -/
+noncomputable def f_1ab2ee987354 : Fault := { id := "1ab2ee987354", kind := .typo, site := ⟨UsLaw.Cfr.T20.«s266.4», "i", some 11⟩, words := "where there annuitant resides", evidence := .reading "where there annuitant resides" "'there' is an obvious typographical error for 'the'.", note := "'there' is an obvious typographical error for 'the'." }
 /-- /us/cfr/t20/s295.3/a/5: Uses 'and' instead of 'an' in 'modifying and earlier court decree'. -/
 noncomputable def f_afbaa815a1db : Fault := { id := "afbaa815a1db", kind := .typo, site := ⟨UsLaw.Cfr.T20.«s295.3», "a/5", some 5⟩, words := "modifying and earlier court decree", evidence := .reading "modifying and earlier court decree" "Uses 'and' instead of 'an' in 'modifying and earlier court decree'.", note := "Uses 'and' instead of 'an' in 'modifying and earlier court decree'." }
 

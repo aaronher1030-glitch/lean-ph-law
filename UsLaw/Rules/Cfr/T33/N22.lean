@@ -1,1959 +1,1462 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T21.S25
-import UsLaw.Cfr.T33.S0
-import UsLaw.Cfr.T33.S2
+import UsLaw.Cfr.T29.S5
 import UsLaw.Cfr.T33.S3
-import UsLaw.Cfr.T33.S4
-import UsLaw.Cfr.T49.S30
-import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T33.S0
-import UsLaw.Usc.T42.S1
-import UsLaw.Usc.T46.S0
-import UsLaw.Usc.T46.S3
-import UsLaw.Usc.T5.S0
+import UsLaw.Cfr.T40.S22
+import UsLaw.Cfr.T46.S7
+import UsLaw.Cfr.T49.S4
+import UsLaw.Cfr.T49.S5
+import UsLaw.Cfr.T49.S6
+import UsLaw.Cfr.T49.S9
+import UsLaw.Usc.T46.S2
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T33.N22
 open UsLaw
 
-noncomputable def c_s105_130 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.130»,
+noncomputable def c_s125_27 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.27»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.130», "", none⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "apply for waiver of unnecessary part requirement", when := "prior to operating", quote := "may apply for a waiver of" },
-        { kind := .procedure, who := "facility owner or operator", what := "submit waiver request in writing with justification", quote := "must be submitted in writing with" },
-        { kind := .power, who := "Commandant (CG-5P)", what := "require facility owner or operator to provide data", quote := "may require the facility owner or" },
-        { kind := .power, who := "Commandant (CG-5P)", what := "grant waiver in writing with or without conditions", exc := ["waiver reduces overall security"], quote := "may grant, in writing, a waiver" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s125.27», "", none⟩, rules := [{ kind := .prohibition, who := "Coast Guard", what := "accept Port Security Card application", exc := ["sponsored by authorized employer or labor union official"], quote := "Applications for a Coast Guard Port" },
+        { kind := .duty, who := "company or labor union", what := "file list of authorized sponsor officials with Captain of the Port", quote := "concerned shall file with the appropriate" },
+        { kind := .permission, who := "Coast Guard", what := "accept other sponsorship where circumstances warrant", quote := "Other sponsorship may be accepted where" }] }],
     worded := [none] }
 
-noncomputable def c_s105_135 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.135»,
+noncomputable def c_s125_29 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.29»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.135», "", none⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "propose equivalent for required measure", refs := [⟨UsLaw.Cfr.T33.«s101.130», "", none⟩], quote := "may propose an equivalent as provided" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T33.«s125.29», "a/1", some 1⟩, rules := [{ kind := .power, who := "Commandant", what := "require applicant to furnish further information under oath", cond := ["application lacks sufficient information to satisfy security standard"], refs := [⟨UsLaw.Cfr.T33.«s125.19», "", none⟩], quote := "Commandant may require the applicant to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.29», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Commandant", what := "hold application in abeyance and notify applicant", cond := ["applicant fails or refuses to furnish additional information"], quote := "Commandant shall hold in abeyance further" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.29», "b", some 3⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "refer application and information to tripartite headquarters committee", exc := ["action held in abeyance under § 125.21(b) or (a)(2)"], refs := [⟨UsLaw.Cfr.T33.«s125.21», "b", some 8⟩, ⟨UsLaw.Cfr.T33.«s125.29», "a/2", some 2⟩], quote := "shall be referred, except in those" },
+        { kind := .duty, who := "tripartite committee", what := "prepare analysis and recommend action to Commandant", quote := "committee shall prepare an analysis of" }] }],
+    worded := [some 1, some 2, some 3] }
 
-noncomputable def c_s105_140 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.140»,
+noncomputable def c_s125_31 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.31»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.140», "a", some 0⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "use approved Alternative Security Program", cond := ["ASP is appropriate", "ASP is implemented in entirety"], refs := [⟨UsLaw.Cfr.T33.«s101.120», "", none⟩, ⟨UsLaw.Cfr.T33.«s105.140», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s105.140», "a/2", some 2⟩], quote := "may use an Alternative Security Program" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.140», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.140», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.140», "b", some 3⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "submit Form CG-6025 to cognizant COTP", cond := ["using approved Alternative Security Program"], refs := [⟨UsLaw.Cfr.T33.«s101.120», "", none⟩], quote := "must complete and submit to the" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T33.«s125.31», "a", some 0⟩, rules := [{ kind := .duty, who := "Commandant", what := "direct issuance of Coast Guard Port Security Card to applicant", cond := ["satisfied applicant character/habits not inimical to US security"], quote := "he will direct that a Coast" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.31», "b", some 1⟩, rules := [{ kind := .duty, who := "Commandant", what := "notify applicant in writing under § 125.35", cond := ["not satisfied applicant character/habits not inimical to US security"], refs := [⟨UsLaw.Cfr.T33.«s125.35», "", none⟩], quote := "he will notify the applicant in" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s105_145 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.145»,
+noncomputable def c_s125_33 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.33»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.145», "", none⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "comply with instructions in issued MARSEC Directive", refs := [⟨UsLaw.Cfr.T33.«s101.405», "", none⟩], quote := "must comply with any instructions contained" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_150 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.150», "", none⟩, rules := [{ kind := .right, who := "affected person", what := "appeal decision or action taken under this part", refs := [⟨UsLaw.Cfr.T33.«s101.420», "", none⟩], quote := "may appeal as described in § 101.420" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_200 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure facility operates in compliance with part", quote := "must ensure that the facility operates" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/1", some 2⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "define security organizational structure and support personnel", quote := "Define the organizational structure of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/2", some 3⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "designate FSO in writing and contact details", quote := "Designate, in writing, by name or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/3", some 4⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA is conducted", quote := "Ensure that a Facility Security Assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/4", some 5⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure development and submission of FSP", quote := "Ensure the development and submission for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/5", some 6⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure facility operates in compliance with FSP", quote := "Ensure that the facility operates in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/6", some 7⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure TWIC program is properly implemented", refs := [⟨UsLaw.Cfr.T33.«s105.200», "b/6/i", some 8⟩, ⟨UsLaw.Cfr.T33.«s105.200», "b/6/ii", some 9⟩, ⟨UsLaw.Cfr.T33.«s105.200», "b/6/iii", some 10⟩], quote := "Ensure that the Transportation Worker Identification" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/6/i", some 8⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure only TWIC holders authorized serve as escort", quote := "Ensuring that only individuals who hold" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/6/ii", some 9⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "identify escort actions if unauthorized activities occur", quote := "Identifying what action is to be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/6/iii", some 10⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "notify personnel of secure areas and mark them", quote := "Notifying facility employees, and passengers if" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/7", some 11⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure restricted areas controlled and TWIC coordinated", quote := "Ensure that restricted areas are controlled" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/8", some 12⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure security coordination with calling vessels including DoS", quote := "Ensure that adequate coordination of security" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/9", some 13⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure shore leave, crew change, and access coordination", when := "in advance of vessel arrival", refs := [⟨UsLaw.Cfr.T33.«s105.237», "", none⟩, ⟨UsLaw.Cfr.T33.«s105.237», "b/3", some 4⟩], quote := "Ensure implementation of a system, in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/10", some 14⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement additional security measures for MARSEC Level", when := "within 12 hours of notification", quote := "Ensure, within 12 hours of notification" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/11", some 15⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure security for unattended moored vessels", quote := "Ensure security for unattended vessels moored" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/12", some 16⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "report breaches and TSI to National Response Center", quote := "Ensure the report of all breaches" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/13", some 17⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure consistency between security and safety requirements", quote := "Ensure consistency between security requirements and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/14", some 18⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "inform personnel of TWIC responsibilities and obligations", quote := "Inform facility personnel of their responsibility" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/15", some 19⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure lost, damaged, stolen, or pending TWIC protocols", refs := [⟨UsLaw.Cfr.T33.«s101.550», "", none⟩], quote := "Ensure that protocols consistent with § 101.550" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.200», "b/16", some 20⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure protocols for new hires with pending TWIC", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T33.«s105.257», "", none⟩], quote := "ensure that protocols consistent with § 105.257" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s105_205 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "a/1", some 1⟩, rules := [{ kind := .permission, who := "FSO", what := "perform other duties within organization", cond := ["able to perform required FSO duties"], quote := "may perform other duties within the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "a/2", some 2⟩, rules := [{ kind := .permission, who := "person", what := "serve as FSO for multiple qualifying facilities", amt := "max 50 miles apart", quote := "same person may serve as the" },
-        { kind := .duty, who := "FSO", what := "list facilities in FSP of each facility", cond := ["serving as FSO for multiple facilities"], quote := "must be listed in the Facility" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "a/3", some 3⟩, rules := [{ kind := .permission, who := "FSO", what := "assign security duties to other personnel", quote := "may assign security duties to other" },
-        { kind := .duty, who := "FSO", what := "retain responsibility for assigned security duties", quote := "FSO retains the responsibility for these" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "a/4", some 4⟩, rules := [{ kind := .duty, who := "FSO", what := "maintain a TWIC", quote := "The FSO must maintain a" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/1", some 6⟩, rules := [{ kind := .duty, who := "FSO", what := "have general knowledge of specified facility security topics", refs := [⟨UsLaw.Cfr.T33.«s105.205», "b/1/i", some 7⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/1/ii", some 8⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/1/iii", some 9⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/1/iv", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/1/v", some 11⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/1/vi", some 12⟩], quote := "must have general knowledge, through training" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/1/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/1/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/1/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/1/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/1/v", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/1/vi", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2", some 13⟩, rules := [{ kind := .duty, who := "FSO", what := "have knowledge and training in specified advanced topics", refs := [⟨UsLaw.Cfr.T33.«s105.205», "b/2/i", some 14⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/2/ii", some 15⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/2/iii", some 16⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/2/iv", some 17⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/2/v", some 18⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/2/vi", some 19⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/2/vii", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/2/viii", some 21⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/2/ix", some 22⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/2/x", some 23⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/2/xi", some 24⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/2/xii", some 25⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/2/xiii", some 26⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/2/xiv", some 27⟩, ⟨UsLaw.Cfr.T33.«s105.205», "b/2/xv", some 28⟩], quote := "must have knowledge of and receive" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2/iii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2/iv", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2/v", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2/vi", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2/vii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2/viii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2/ix", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2/x", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2/xi", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2/xii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2/xiii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2/xiv", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "b/2/xv", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/1", some 30⟩, rules := [{ kind := .duty, who := "FSO", what := "ensure FSA is conducted", quote := "Ensure that the Facility Security Assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/2", some 31⟩, rules := [{ kind := .duty, who := "FSO", what := "ensure development and implementation of FSP", quote := "Ensure the development and implementation of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/3", some 32⟩, rules := [{ kind := .duty, who := "FSO", what := "ensure annual audit and necessary FSA and FSP updates", quote := "Ensure that an annual audit is" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/4", some 33⟩, rules := [{ kind := .duty, who := "FSO", what := "ensure FSP is exercised", refs := [⟨UsLaw.Cfr.T33.«s105.220», "", none⟩], quote := "Ensure the FSP is exercised per" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/5", some 34⟩, rules := [{ kind := .duty, who := "FSO", what := "ensure regular facility security inspections are conducted", quote := "Ensure that regular security inspections of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/6", some 35⟩, rules := [{ kind := .duty, who := "FSO", what := "ensure security awareness and vigilance of personnel", quote := "Ensure the security awareness and vigilance" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/7", some 36⟩, rules := [{ kind := .duty, who := "FSO", what := "ensure adequate training for security personnel", quote := "Ensure adequate training to personnel performing" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/8", some 37⟩, rules := [{ kind := .duty, who := "FSO", what := "record and report security threats to owner or operator", quote := "Ensure that occurrences that threaten the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/9", some 38⟩, rules := [{ kind := .duty, who := "FSO", what := "ensure maintenance of required records", quote := "Ensure the maintenance of records required" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/10", some 39⟩, rules := [{ kind := .duty, who := "FSO", what := "ensure preparation and submission of required reports", quote := "Ensure the preparation and the submission" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/11", some 40⟩, rules := [{ kind := .duty, who := "FSO", what := "ensure execution of required Declarations of Security", quote := "Ensure the execution of any required" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/12", some 41⟩, rules := [{ kind := .duty, who := "FSO", what := "ensure coordination of security services per FSP", quote := "Ensure the coordination of security services" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/13", some 42⟩, rules := [{ kind := .duty, who := "FSO", what := "ensure security equipment operation, testing, calibration, maintenance", quote := "Ensure that security equipment is properly" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/14", some 43⟩, rules := [{ kind := .duty, who := "FSO", what := "report attainment changes in MARSEC Levels", quote := "Ensure the recording and reporting of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/15", some 44⟩, rules := [{ kind := .duty, who := "FSO", what := "assist VSO in confirming identities of visitors", when := "requested", quote := "ensure that the Vessel Security Officers" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/16", some 45⟩, rules := [{ kind := .duty, who := "FSO", what := "notify law enforcement and emergency responders timely", quote := "Ensure notification, as soon as possible," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/17", some 46⟩, rules := [{ kind := .duty, who := "FSO", what := "submit FSP and proposed facility changes to COTP", quote := "Ensure that the FSP is submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/18", some 47⟩, rules := [{ kind := .duty, who := "FSO", what := "brief facility personnel of security condition changes", quote := "Ensure that all facility personnel are" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.205», "c/19", some 48⟩, rules := [{ kind := .duty, who := "FSO", what := "ensure TWIC program is properly implemented", quote := "Ensure the TWIC program is being" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
-
-noncomputable def c_s105_210 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.210», "", none⟩, rules := [{ kind := .duty, who := "facility personnel with security duties", what := "maintain a TWIC and have specified knowledge", refs := [⟨UsLaw.Cfr.T33.«s105.210», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s105.210», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s105.210», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s105.210», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s105.210», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s105.210», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s105.210», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s105.210», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s105.210», "i", some 8⟩, ⟨UsLaw.Cfr.T33.«s105.210», "j", some 9⟩, ⟨UsLaw.Cfr.T33.«s105.210», "k", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.210», "l", some 11⟩, ⟨UsLaw.Cfr.T33.«s105.210», "m", some 12⟩, ⟨UsLaw.Cfr.T33.«s105.210», "n", some 13⟩], quote := "must maintain a TWIC, and must" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.210», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.210», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.210», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.210», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.210», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.210», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.210», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.210», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.210», "i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.210», "j", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.210», "k", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.210», "l", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.210», "m", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.210», "n", some 13⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s105_215 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.215»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.215», "", none⟩, rules := [{ kind := .duty, who := "all other facility personnel", what := "have knowledge in specified security topics", refs := [⟨UsLaw.Cfr.T33.«s105.215», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s105.215», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s105.215», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s105.215», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s105.215», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s105.215», "f", some 5⟩], quote := "must have knowledge of, through training" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.215», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.215», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.215», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.215», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.215», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.215», "f", some 5⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s105_220 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.220», "a/1", some 1⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure drills and exercises test proficiency and plan implementation", quote := "Drills and exercises must test the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.220», "a/2", some 2⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "satisfy drill or exercise via MARSEC Level increase implementation", cond := ["facility reports attainment to cognizant COTP"], quote := "may be satisfied with the implementation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.220», "b/1", some 4⟩, rules := [{ kind := .duty, who := "FSO", what := "ensure one security drill conducted every 3 months", amt := "1 drill per 3 months", quote := "FSO must ensure that at least" },
-        { kind := .permission, who := "FSO", what := "hold security drills with non-security drills", cond := ["appropriate"], quote := "drills may be held in conjunction" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.220», "b/2", some 5⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "test individual FSP elements in drills", quote := "Drills must test individual elements of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.220», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "facility owner or operator", what := "require moored vessel personnel participate in drill", cond := ["vessel moored on drill date"], quote := "facility cannot require the vessel or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.220», "c/1", some 8⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "conduct exercises at least once per calendar year", amt := "max 18 months between exercises", quote := "Exercises must be conducted at least" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.220», "c/2", some 9⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "conduct exercises in permitted formats", refs := [⟨UsLaw.Cfr.T33.«s105.220», "c/2/i", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.220», "c/2/ii", some 11⟩, ⟨UsLaw.Cfr.T33.«s105.220», "c/2/iii", some 12⟩, ⟨UsLaw.Cfr.T33.«s105.220», "c/2/iv", some 13⟩], quote := "Exercises may be:" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.220», "c/2/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.220», "c/2/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.220», "c/2/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.220», "c/2/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.220», "c/3", some 14⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "conduct facility-specific or cooperative exercise program", quote := "Exercises may be facility-specific or part" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.220», "c/4", some 15⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "test communication, coordination, resources, and response", quote := "Each exercise must test communication and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.220», "c/5", some 16⟩, rules := [{ kind := .duty, who := "FSO", what := "participate substantially and actively in exercises", quote := "must include substantial and active participation" },
-        { kind := .permission, who := "facility owner or operator", what := "include government authorities and visiting vessels in exercises", quote := "may include government authorities and vessels" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s105_225 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.225»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.225», "a", some 0⟩, rules := [{ kind := .duty, who := "FSO", what := "keep paragraph (b) records and make available", when := "for at least 2 years", refs := [⟨UsLaw.Cfr.T33.«s105.225», "b", some 1⟩], quote := "must keep records of the activities" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.225», "b", some 1⟩, rules := [{ kind := .permission, who := "FSO", what := "keep required records in electronic format", quote := "Records required by this section may" },
-        { kind := .duty, who := "FSO", what := "protect electronic records against deletion, destruction, or amendment", cond := ["kept in electronic format"], quote := "they must be protected against unauthorized" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.225», "b/1", some 2⟩, rules := [{ kind := .duty, who := "FSO", what := "keep training records for sessions", refs := [⟨UsLaw.Cfr.T33.«s105.210», "", none⟩, ⟨UsLaw.Cfr.T33.«s105.535», "", none⟩], quote := "For training under §§ 105.210 and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.225», "b/2", some 3⟩, rules := [{ kind := .duty, who := "FSO", what := "keep drill and exercise records", quote := "For each drill or exercise, the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.225», "b/3", some 4⟩, rules := [{ kind := .duty, who := "FSO", what := "keep incident and breach of security records", quote := "For each incident or breach of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.225», "b/4", some 5⟩, rules := [{ kind := .duty, who := "FSO", what := "keep MARSEC Level change records", quote := "For each change in MARSEC Level," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.225», "b/5", some 6⟩, rules := [{ kind := .duty, who := "FSO", what := "keep security equipment maintenance, calibration, testing records", quote := "For each occurrence of maintenance, calibration," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.225», "b/6", some 7⟩, rules := [{ kind := .duty, who := "FSO", what := "keep security threat records", quote := "For each security threat, the date" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.225», "b/7", some 8⟩, rules := [{ kind := .duty, who := "FSO", what := "keep single-visit and continuing DoS copies", amt := "at least 90 days", quote := "A copy of each single-visit DoS" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.225», "b/8", some 9⟩, rules := [{ kind := .duty, who := "FSO", what := "keep certified letter of annual FSP audit completion", quote := "For each annual audit, a letter" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.225», "b/9", some 10⟩, rules := [{ kind := .duty, who := "FSO", what := "keep TWIC Reader or PACS unescorted access records", refs := [⟨UsLaw.Cfr.T33.«s101.525», "", none⟩], quote := "For each individual granted unescorted access" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.225», "c", some 11⟩, rules := [{ kind := .duty, who := "FSO", what := "protect required records from unauthorized access or disclosure", quote := "Any record required by this part" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s105_230 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.230», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "operate compliant with security requirements for active MARSEC Level", quote := "must ensure the facility operates in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.230», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.230», "b/1", some 2⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "notify affected vessels and revise DoS as necessary", when := "within 96 hours of MARSEC change", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.230», "b/2", some 3⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "comply with additional security measures", when := "within 12 hours", quote := "complies with the required additional security" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.230», "b/3", some 4⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "report compliance or noncompliance to COTP", quote := "The facility reports compliance or noncompliance" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.230», "c", some 5⟩, rules := [{ kind := .duty, who := "FSO", what := "inform personnel of threats and emphasize vigilance", cond := ["MARSEC Levels 2 and 3"], quote := "Facility Security Officer must inform all" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.230», "d", some 6⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "inform COTP and obtain approval before operations", cond := ["facility not in compliance"], quote := "must inform the COTP and obtain" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.230», "e", some 7⟩, rules := [{ kind := .power, who := "Coast Guard", what := "require facility owner or operator implement additional measures", cond := ["MARSEC Level 3"], refs := [⟨UsLaw.Cfr.T33.«s105.230», "e/1", some 8⟩, ⟨UsLaw.Cfr.T33.«s105.230», "e/2", some 9⟩, ⟨UsLaw.Cfr.T33.«s105.230», "e/3", some 10⟩], quote := "may be required to implement additional" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.230», "e/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.230», "e/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.230», "e/3", some 10⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s105_235 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.235»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.235», "a", some 0⟩, rules := [{ kind := .duty, who := "FSO", what := "maintain means to notify personnel of security condition changes", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.235», "b", some 1⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure continuous communication among security personnel, vessels, authorities", quote := "Communication systems and procedures must allow" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.235», "c", some 2⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide emergency contact means at each active access point", quote := "provide a means of contacting police," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.235», "d", some 3⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide backup means for internal and external communications", quote := "communications systems must have a backup" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s105_237 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.237»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement system providing transit access through facility", when := "by June 1, 2020", refs := [⟨UsLaw.Cfr.T33.«s105.237», "c", some 5⟩, ⟨UsLaw.Cfr.T33.«s105.237», "d", some 11⟩], quote := "Each facility owner or operator must implement" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "b", some 1⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide transit access to covered individuals", refs := [⟨UsLaw.Cfr.T33.«s105.237», "b/1", some 2⟩, ⟨UsLaw.Cfr.T33.«s105.237», "b/2", some 3⟩, ⟨UsLaw.Cfr.T33.«s105.237», "b/3", some 4⟩], quote := "The individuals to whom the facility owner" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "c", some 5⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide timely access without unreasonable delay", refs := [⟨UsLaw.Cfr.T33.«s105.237», "c/1", some 6⟩, ⟨UsLaw.Cfr.T33.«s105.237», "c/2", some 7⟩, ⟨UsLaw.Cfr.T33.«s105.237», "c/3", some 8⟩, ⟨UsLaw.Cfr.T33.«s105.237», "c/4", some 9⟩, ⟨UsLaw.Cfr.T33.«s105.237», "c/5", some 10⟩], quote := "The facility owner or operator must provide" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "c/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "d", some 11⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure access is provided through prescribed methods", refs := [⟨UsLaw.Cfr.T33.«s105.237», "d/1", some 12⟩, ⟨UsLaw.Cfr.T33.«s105.237», "d/2", some 13⟩, ⟨UsLaw.Cfr.T33.«s105.237», "d/3", some 14⟩, ⟨UsLaw.Cfr.T33.«s105.237», "d/4", some 15⟩, ⟨UsLaw.Cfr.T33.«s105.237», "d/5", some 16⟩, ⟨UsLaw.Cfr.T33.«s105.237», "d/6", some 17⟩, ⟨UsLaw.Cfr.T33.«s105.237», "d/7", some 18⟩], quote := "The facility owner or operator must ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "d/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "d/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "d/3", some 14⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "pay transit fees if taxi arrangement is sole method", cond := ["taxi services are only method"], quote := "the facility is responsible to pay any" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "d/4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "d/5", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "d/6", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "d/7", some 18⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide back-up access method if third party fails", cond := ["access method relies on third party"], quote := "a back-up access method that will" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "e", some 19⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide access at no cost to covered individual", quote := "must provide the access described in this" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "f", some 20⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "document access system in approved FSP", when := "on or before February 3, 2020", refs := [⟨UsLaw.Cfr.T33.«s105.410», "", none⟩, ⟨UsLaw.Cfr.T33.«s105.415», "", none⟩, ⟨UsLaw.Cfr.T33.«s105.237», "f/1", some 21⟩, ⟨UsLaw.Cfr.T33.«s105.237», "f/2", some 22⟩, ⟨UsLaw.Cfr.T33.«s105.237», "f/3", some 23⟩, ⟨UsLaw.Cfr.T33.«s105.237», "f/4", some 24⟩, ⟨UsLaw.Cfr.T33.«s105.237», "f/5", some 25⟩], quote := "must document the facility's system for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "f/1", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "f/2", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "f/3", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "f/4", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.237», "f/5", some 25⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s105_240 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.240»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.240», "", none⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure measures for interfacing with vessels at all MARSEC Levels", quote := "The facility owner or operator must ensure" }] }],
-    worded := [none] }
-
-noncomputable def c_s105_245 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.245»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.245», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure procedures for requesting and handling DoS requests", quote := "Each facility owner or operator must ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.245», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.245», "b/1", some 2⟩, rules := [{ kind := .duty, who := "FSO and Master or VSO", what := "coordinate security needs and agree upon DoS contents", when := "prior to arrival of vessel; at MARSEC Level 1", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.245», "b/2", some 3⟩, rules := [{ kind := .duty, who := "FSO and Master or VSO", what := "sign written DoS", when := "upon arrival of vessel; at MARSEC Level 1", quote := "must sign the written DoS" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.245», "c", some 4⟩, rules := [{ kind := .prohibition, who := "facility and vessel", what := "embark, disembark, or transfer until DoS signed and implemented", quote := "Neither the facility nor the vessel may" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.245», "d", some 5⟩, rules := [{ kind := .duty, who := "FSO", what := "sign and implement DoSs interfacing with manned vessels", when := "at MARSEC Levels 2 and 3", refs := [⟨UsLaw.Cfr.T33.«s105.245», "b/1", some 2⟩, ⟨UsLaw.Cfr.T33.«s105.245», "b/2", some 3⟩], quote := "must sign and implement DoSs as required" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.245», "e", some 6⟩, rules := [{ kind := .permission, who := "FSO", what := "implement continuing DoS for multiple visits", when := "at MARSEC Levels 1 and 2", refs := [⟨UsLaw.Cfr.T33.«s105.245», "e/1", some 7⟩, ⟨UsLaw.Cfr.T33.«s105.245», "e/2", some 8⟩, ⟨UsLaw.Cfr.T33.«s105.245», "e/3", some 9⟩], quote := "may implement a continuing DoS for multiple" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.245», "e/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.245», "e/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.245», "e/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.245», "f", some 10⟩, rules := [{ kind := .effect, who := "continuing DoS", what := "void when MARSEC Level increases beyond DoS", quote := "the continuing DoS is void and a" },
-        { kind := .duty, who := "facility and vessel", what := "execute new DoS when MARSEC Level increases beyond DoS", quote := "a new DoS must be executed in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.245», "g", some 11⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "keep copy of valid continuing DoSs with FSP", quote := "A copy of all currently valid continuing" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.245», "h", some 12⟩, rules := [{ kind := .power, who := "COTP", what := "require facility to implement DoS prior to interface", quote := "The COTP may require, at any time" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s105_250 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.250», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "inspect, test, calibrate, maintain security systems per manufacturer", quote := "Security systems and equipment must be in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.250», "b", some 1⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "regularly test systems, correct deficiencies promptly, and record results", refs := [⟨UsLaw.Cfr.T33.«s105.225», "", none⟩], quote := "Security systems must be regularly tested in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.250», "c", some 2⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include procedures for failures in FSP", quote := "The FSP must include procedures for identifying" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s105_253 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.253»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.253», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.253», "a/1", some 1⟩, rules := [{ kind := .effect, who := "facility receiving vessels with over 1000 passengers", what := "classified in Risk Group A", when := "beginning June 8, 2020", quote := "Beginning June 8, 2020: Facilities that" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.253», "a/2", some 2⟩, rules := [{ kind := .effect, who := "facility transferring bulk CDC to or from vessel", what := "classified in Risk Group A", when := "beginning May 8, 2029", quote := "Beginning May 8, 2029: Facilities that" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.253», "a/3", some 3⟩, rules := [{ kind := .effect, who := "facility handling bulk CDC without vessel transfer", what := "classified in Risk Group A", when := "beginning May 8, 2029", quote := "Beginning May 8, 2029: Facilities that" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.253», "a/4", some 4⟩, rules := [{ kind := .effect, who := "facility receiving bulk CDC vessel without transfer", what := "classified in Risk Group A", when := "beginning May 8, 2029", quote := "Beginning May 8, 2029: Facilities that" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.253», "b", some 5⟩, rules := [{ kind := .permission, who := "facility", what := "move from one Risk Group classification to another", quote := "Facilities may move from one Risk Group" },
-        { kind := .duty, who := "facility owner or operator", what := "explain timing and transitions between Risk Groups in FSP", quote := "An owner or operator of a facility" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s125.33», "a", some 0⟩, rules := [{ kind := .duty, who := "Commandant", what := "request cardholder to furnish pertinent information under oath in writing", when := "not satisfied cardholder presence not inimical to US security", quote := "he will request the holder to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.33», "b", some 1⟩, rules := [{ kind := .power, who := "Commandant", what := "issue written notice provided in § 125.35(a)", cond := ["holder fails or refuses to furnish information"], when := "after 30 days of request receipt", refs := [⟨UsLaw.Cfr.T33.«s125.35», "a", some 0⟩], quote := "Commandant may issue the written notice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.33», "c", some 2⟩, rules := [{ kind := .effect, who := "holder failure or refusal", what := "precludes determination that character and habits warrant belief presence not inimical", quote := "holder's failure or refusal to furnish" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.33», "d", some 3⟩, rules := [{ kind := .procedure, who := "Commandant", what := "follow procedure prescribed in § 125.29(b)", when := "upon receipt of required information", refs := [⟨UsLaw.Cfr.T33.«s125.29», "b", some 3⟩], quote := "procedure prescribed in § 125.29(b) shall" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.33», "e", some 4⟩, rules := [{ kind := .duty, who := "Commandant", what := "notify holder accordingly", cond := ["satisfied holder character/habits not inimical to US security"], quote := "he shall notify the holder accordingly" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.33», "f", some 5⟩, rules := [{ kind := .duty, who := "Commandant", what := "notify holder in writing under § 125.35", cond := ["not satisfied holder character/habits not inimical to US security"], refs := [⟨UsLaw.Cfr.T33.«s125.35», "", none⟩], quote := "he shall notify the holder in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s105_255 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.255»,
+noncomputable def c_s125_35 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.35»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure implementation of access control security measures", refs := [⟨UsLaw.Cfr.T33.«s105.255», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s105.255», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s105.255», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s105.255», "a/4", some 4⟩], quote := "The facility owner or operator must ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "unescorted individual", what := "entering designated secure area without duly issued TWIC and authorization", quote := "Prevent an unescorted individual from entering" },
-        { kind := .duty, who := "individual seeking unescorted access", what := "pass TWIC inspection required by facility Risk Group", quote := "Individuals seeking unescorted access to a" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "b", some 5⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure access control locations and procedures are specified", refs := [⟨UsLaw.Cfr.T33.«s105.255», "b/1", some 6⟩, ⟨UsLaw.Cfr.T33.«s105.255», "b/2", some 7⟩, ⟨UsLaw.Cfr.T33.«s105.255», "b/3", some 8⟩, ⟨UsLaw.Cfr.T33.«s105.255», "b/4", some 9⟩, ⟨UsLaw.Cfr.T33.«s105.255», "b/5", some 10⟩], quote := "The facility owner or operator must ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "b/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "b/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "c", some 11⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "establish frequency of access controls in approved FSP", quote := "must establish in the approved Facility Security" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d", some 12⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure Level 1 security measures are implemented", when := "at MARSEC Level 1", refs := [⟨UsLaw.Cfr.T33.«s105.255», "d/1", some 13⟩, ⟨UsLaw.Cfr.T33.«s105.255», "d/2", some 14⟩, ⟨UsLaw.Cfr.T33.«s105.255», "d/3", some 15⟩, ⟨UsLaw.Cfr.T33.«s105.255», "d/4", some 18⟩, ⟨UsLaw.Cfr.T33.«s105.255», "d/5", some 25⟩, ⟨UsLaw.Cfr.T33.«s105.255», "d/6", some 26⟩, ⟨UsLaw.Cfr.T33.«s105.255», "d/7", some 27⟩, ⟨UsLaw.Cfr.T33.«s105.255», "d/8", some 28⟩, ⟨UsLaw.Cfr.T33.«s105.255», "d/9", some 29⟩, ⟨UsLaw.Cfr.T33.«s105.255», "d/10", some 30⟩], quote := "The facility owner or operator must ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/3/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/3/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/4/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/4/ii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/4/iii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/4/iv", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/4/v", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/4/vi", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/5", some 25⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "deny or revoke authorization and report incident", cond := ["person unable or unwilling to establish identity"], quote := "Deny or revoke a person's authorization" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/6", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/7", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/8", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/9", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "d/10", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "e", some 31⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement additional Level 2 security measures specified in FSP", when := "at MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.255», "e/1", some 32⟩, ⟨UsLaw.Cfr.T33.«s105.255», "e/2", some 33⟩, ⟨UsLaw.Cfr.T33.«s105.255», "e/3", some 34⟩, ⟨UsLaw.Cfr.T33.«s105.255», "e/4", some 35⟩, ⟨UsLaw.Cfr.T33.«s105.255», "e/5", some 36⟩, ⟨UsLaw.Cfr.T33.«s105.255», "e/6", some 37⟩, ⟨UsLaw.Cfr.T33.«s105.255», "e/7", some 38⟩, ⟨UsLaw.Cfr.T33.«s105.255», "e/8", some 39⟩], quote := "must ensure the implementation of additional security" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "e/1", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "e/2", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "e/3", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "e/4", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "e/5", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "e/6", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "e/7", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "e/8", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "f", some 40⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement additional Level 3 security measures specified in FSP", when := "at MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s105.255», "f/1", some 41⟩, ⟨UsLaw.Cfr.T33.«s105.255», "f/2", some 42⟩, ⟨UsLaw.Cfr.T33.«s105.255», "f/3", some 46⟩, ⟨UsLaw.Cfr.T33.«s105.255», "f/4", some 47⟩, ⟨UsLaw.Cfr.T33.«s105.255», "f/5", some 48⟩, ⟨UsLaw.Cfr.T33.«s105.255», "f/6", some 49⟩, ⟨UsLaw.Cfr.T33.«s105.255», "f/7", some 50⟩, ⟨UsLaw.Cfr.T33.«s105.255», "f/8", some 51⟩, ⟨UsLaw.Cfr.T33.«s105.255», "f/9", some 52⟩, ⟨UsLaw.Cfr.T33.«s105.255», "f/10", some 53⟩], quote := "must ensure the implementation of additional security" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "f/1", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "f/2", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "f/2/i", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "f/2/ii", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "f/2/iii", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "f/3", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "f/4", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "f/5", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "f/6", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "f/7", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "f/8", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "f/9", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.255», "f/10", some 53⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53] }
+      { loc := ⟨UsLaw.Cfr.T33.«s125.35», "a", some 0⟩, rules := [{ kind := .duty, who := "Commandant", what := "include statement of reasons and pertinent information in notice", refs := [⟨UsLaw.Cfr.T33.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T33.«s125.33», "", none⟩], quote := "The notice provided for in §§ 125.31" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.35», "b", some 1⟩, rules := [{ kind := .right, who := "applicant or holder", what := "file written answer with supporting documents within 20 days", when := "within 20 days from receipt", quote := "applicant or holder shall have 20 days" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.35», "c", some 2⟩, rules := [{ kind := .procedure, who := "Commandant", what := "follow procedure prescribed in § 125.29(b) upon receipt", refs := [⟨UsLaw.Cfr.T33.«s125.29», "b", some 3⟩], quote := "Upon receipt of such answer the procedure" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.35», "d", some 3⟩, rules := [{ kind := .duty, who := "Commandant", what := "direct card issuance or notify holder", cond := ["satisfied presence would not be inimical"], quote := "he shall, in the case of an applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.35», "e", some 4⟩, rules := [{ kind := .duty, who := "Commandant", what := "refer matter to Hearing Board for hearing and recommendation", cond := ["not satisfied presence would not be inimical"], quote := "Commandant shall refer the matter to a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s105_257 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.257»,
+noncomputable def c_s125_37 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.37»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.257», "a", some 0⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "grant new hire entry to secure areas for 30 days", cond := ["requirements in paragraph (b) met", "new hire accompanied by TWIC holder"], refs := [⟨UsLaw.Cfr.T33.«s105.257», "b", some 1⟩], quote := "Newly-hired facility employees may be granted" },
-        { kind := .power, who := "COTP", what := "extend new hire access to secure areas for 30 days", cond := ["TSA does not act on TWIC application"], quote := "COTP may further extend access to secure" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.257», "b", some 1⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "grant new hire access provided in paragraph (a)", cond := ["conditions met"], refs := [⟨UsLaw.Cfr.T33.«s105.257», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s105.257», "b/1", some 2⟩, ⟨UsLaw.Cfr.T33.«s105.257», "b/2", some 3⟩, ⟨UsLaw.Cfr.T33.«s105.257», "b/3", some 9⟩, ⟨UsLaw.Cfr.T33.«s105.257», "b/4", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.257», "b/5", some 11⟩], quote := "Newly-hired facility employees may be granted" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.257», "b/1", some 2⟩, rules := [{ kind := .duty, who := "facility owner or operator or FSO", what := "have new hire sign statement and retain until TWIC issued", quote := "must have the new hire sign a" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.257», "b/2", some 3⟩, rules := [{ kind := .duty, who := "facility owner or operator or FSO", what := "enter new hire information into Coast Guard Homeport website", refs := [⟨UsLaw.Cfr.T33.«s105.257», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T33.«s105.257», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T33.«s105.257», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T33.«s105.257», "b/2/iv", some 7⟩, ⟨UsLaw.Cfr.T33.«s105.257», "b/2/v", some 8⟩], quote := "enters the following information on the new" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.257», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.257», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.257», "b/2/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.257», "b/2/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.257», "b/2/v", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.257», "b/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.257», "b/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.257», "b/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.257», "c", some 12⟩, rules := [{ kind := .exemption, who := "individual hired as FSO or for security duties", what := "section 105.257 provisions do not apply", refs := [⟨UsLaw.Cfr.T33.«s105.257», "", none⟩], quote := "This section does not apply to any" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.257», "d", some 13⟩, rules := [{ kind := .prohibition, who := "new hire", what := "begin working under this section prior to initial name check notification", quote := "The new hire may not begin working" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T33.«s125.37», "", none⟩, rules := [{ kind := .power, who := "Commandant", what := "establish Hearing Board in each Coast Guard District", quote := "Commandant may establish a Hearing Board" },
+        { kind := .duty, who := "Commandant", what := "designate Hearing Board Chairman and labor and management members", quote := "Commandant shall designate for each Hearing Board" }] }],
+    worded := [none] }
 
-noncomputable def c_s105_260 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.260»,
+noncomputable def c_s125_39 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.39»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure designation of restricted areas for security purposes", refs := [⟨UsLaw.Cfr.T33.«s105.260», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s105.260», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s105.260», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s105.260», "a/4", some 4⟩, ⟨UsLaw.Cfr.T33.«s105.260», "a/5", some 5⟩, ⟨UsLaw.Cfr.T33.«s105.260», "a/6", some 6⟩, ⟨UsLaw.Cfr.T33.«s105.260», "a/7", some 7⟩], quote := "The facility owner or operator must ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "b", some 8⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure restricted areas are designated and clearly marked", refs := [⟨UsLaw.Cfr.T33.«s105.260», "b/1", some 9⟩, ⟨UsLaw.Cfr.T33.«s105.260», "b/2", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.260», "b/3", some 11⟩, ⟨UsLaw.Cfr.T33.«s105.260», "b/4", some 12⟩, ⟨UsLaw.Cfr.T33.«s105.260», "b/5", some 17⟩, ⟨UsLaw.Cfr.T33.«s105.260», "b/6", some 18⟩, ⟨UsLaw.Cfr.T33.«s105.260», "b/7", some 19⟩, ⟨UsLaw.Cfr.T33.«s105.260», "b/8", some 20⟩], quote := "The facility owner or operator must ensure" },
-        { kind := .permission, who := "facility owner or operator", what := "designate entire facility as restricted area", quote := "may also designate the entire facility as" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "b/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "b/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "b/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "b/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "b/4/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "b/4/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "b/4/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "b/4/iv", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "b/5", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "b/6", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "b/7", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "b/8", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "c", some 21⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure restricted areas have clearly established security measures", refs := [⟨UsLaw.Cfr.T33.«s105.260», "c/1", some 22⟩, ⟨UsLaw.Cfr.T33.«s105.260», "c/2", some 23⟩, ⟨UsLaw.Cfr.T33.«s105.260», "c/3", some 24⟩, ⟨UsLaw.Cfr.T33.«s105.260», "c/4", some 25⟩, ⟨UsLaw.Cfr.T33.«s105.260», "c/5", some 26⟩, ⟨UsLaw.Cfr.T33.«s105.260», "c/6", some 27⟩, ⟨UsLaw.Cfr.T33.«s105.260», "c/7", some 28⟩, ⟨UsLaw.Cfr.T33.«s105.260», "c/8", some 29⟩, ⟨UsLaw.Cfr.T33.«s105.260», "c/9", some 30⟩], quote := "The owner or operator must ensure that" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "c/1", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "c/2", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "c/3", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "c/4", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "c/5", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "c/6", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "c/7", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "c/8", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "c/9", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "d", some 31⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement security measures to prevent unauthorized access or activities", when := "at MARSEC Level 1", refs := [⟨UsLaw.Cfr.T33.«s105.260», "d/1", some 32⟩, ⟨UsLaw.Cfr.T33.«s105.260», "d/2", some 33⟩, ⟨UsLaw.Cfr.T33.«s105.260», "d/3", some 34⟩, ⟨UsLaw.Cfr.T33.«s105.260», "d/4", some 35⟩, ⟨UsLaw.Cfr.T33.«s105.260», "d/5", some 36⟩, ⟨UsLaw.Cfr.T33.«s105.260», "d/6", some 37⟩, ⟨UsLaw.Cfr.T33.«s105.260», "d/7", some 38⟩, ⟨UsLaw.Cfr.T33.«s105.260», "d/8", some 39⟩, ⟨UsLaw.Cfr.T33.«s105.260», "d/9", some 40⟩, ⟨UsLaw.Cfr.T33.«s105.260», "d/10", some 41⟩], quote := "must ensure the implementation of security measures" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "d/1", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "d/2", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "d/3", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "d/4", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "d/5", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "d/6", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "d/7", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "d/8", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "d/9", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "d/10", some 41⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include security sweep requirement in FSP for temporary restricted areas", cond := ["temporary restricted areas are designated"], quote := "the FSP must include a requirement to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "e", some 42⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement additional Level 2 security measures specified in FSP", when := "at MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.260», "e/1", some 43⟩, ⟨UsLaw.Cfr.T33.«s105.260», "e/2", some 44⟩, ⟨UsLaw.Cfr.T33.«s105.260», "e/3", some 45⟩, ⟨UsLaw.Cfr.T33.«s105.260», "e/4", some 46⟩, ⟨UsLaw.Cfr.T33.«s105.260», "e/5", some 47⟩, ⟨UsLaw.Cfr.T33.«s105.260», "e/6", some 48⟩, ⟨UsLaw.Cfr.T33.«s105.260», "e/7", some 49⟩, ⟨UsLaw.Cfr.T33.«s105.260», "e/8", some 50⟩], quote := "must also ensure the implementation of additional" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "e/1", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "e/2", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "e/3", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "e/4", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "e/5", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "e/6", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "e/7", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "e/8", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "f", some 51⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement additional Level 3 security measures specified in FSP", when := "at MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s105.260», "f/1", some 52⟩, ⟨UsLaw.Cfr.T33.«s105.260», "f/2", some 53⟩, ⟨UsLaw.Cfr.T33.«s105.260», "f/3", some 54⟩], quote := "must ensure the implementation of additional security" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "f/1", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "f/2", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.260», "f/3", some 54⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54] }
+      { loc := ⟨UsLaw.Cfr.T33.«s125.39», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.39», "a", some 0⟩, rules := [{ kind := .duty, who := "Hearing Board Chairman", what := "fix time and place of hearing", quote := "Fix the time and place of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.39», "b", some 1⟩, rules := [{ kind := .duty, who := "Hearing Board Chairman", what := "inform applicant or holder of board members, challenges, and hearing", quote := "Inform the applicant or holder of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.39», "c", some 2⟩, rules := [{ kind := .duty, who := "Hearing Board Chairman", what := "inform applicant or holder of privilege to appear and present evidence", quote := "Inform the applicant or holder of his" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.39», "d", some 3⟩, rules := [{ kind := .duty, who := "Hearing Board Chairman", what := "inform applicant or holder board will proceed absent appearance request", quote := "Inform the applicant or holder that if" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s105_265 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.265»,
+noncomputable def c_s125_41 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.41»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "a/1", some 1⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement cargo handling security measures to deter tampering", quote := "The facility owner or operator must ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "a/2", some 2⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement measures preventing unconsented acceptance and storage of non-carriage cargo", quote := "Prevent cargo that is not meant" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "a/3", some 3⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement measures identifying cargo approved for loading onto interfacing vessels", quote := "Identify cargo that is approved for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "a/4", some 4⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement cargo control procedures at facility access points", quote := "Include cargo control procedures at access" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "a/5", some 5⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement measures identifying cargo accepted for temporary restricted area storage", quote := "Identify cargo that is accepted for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "a/6", some 6⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "restrict cargo entry without confirmed loading date as appropriate", quote := "Restrict the entry of cargo to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "a/7", some 7⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure cargo release only to carrier specified in documentation", quote := "Ensure the release of cargo only" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "a/8", some 8⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "coordinate security measures with repeat shipper per established agreement", cond := ["regular or repeated cargo operations occur"], quote := "coordinate security measures with the shipper" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "a/9", some 9⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "maintain continuous inventory and location of dangerous goods and substances", quote := "Create, update, and maintain a" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "b", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "b/1", some 11⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "routinely check cargo, units, and storage areas for tampering", exc := ["unsafe to do so"], when := "MARSEC Level 1", quote := "routinely check cargo, cargo transport units" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "b/2", some 12⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "check that entering cargo and transport units match documentation", when := "MARSEC Level 1", quote := "Check that cargo, containers, or other" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "b/3", some 13⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "screen vehicles", when := "MARSEC Level 1", quote := "Screen vehicles; and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "b/4", some 14⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "check anti-tampering seals upon facility entry and storage", when := "MARSEC Level 1", quote := "Check seals and other methods used" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "c", some 15⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement additional cargo security measures specified in approved FSP", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.265», "b/1", some 11⟩, ⟨UsLaw.Cfr.T33.«s105.265», "b/2", some 12⟩, ⟨UsLaw.Cfr.T33.«s105.265», "b/3", some 13⟩, ⟨UsLaw.Cfr.T33.«s105.265», "b/4", some 14⟩], quote := "must also ensure the implementation of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "c/1", some 16⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "conduct checks of cargo, units, and storage for tampering", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.265», "c", some 15⟩], quote := "Conducting check of cargo, containers or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "c/2", some 17⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "intensify checks ensuring only documented cargo enters, stores, and loads", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.265», "c", some 15⟩], quote := "Intensifying checks, as appropriate, to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "c/3", some 18⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "intensify vehicle screening", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.265», "c", some 15⟩], quote := "Intensifying the screening of vehicles" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "c/4", some 19⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "increase frequency and detail in checking seals and anti-tampering methods", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.265», "c", some 15⟩], quote := "Increasing frequency and detail in checking" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "c/5", some 20⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "coordinate enhanced security measures with shipper under established agreement", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.265», "c", some 15⟩], quote := "Coordinating enhanced security measures with the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "c/6", some 21⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "increase frequency and intensity of visual and physical inspections", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.265», "c", some 15⟩], quote := "Increasing the frequency and intensity of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "c/7", some 22⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "limit locations storing dangerous goods, hazardous substances, or dangerous cargoes", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.265», "c", some 15⟩], quote := "Limiting the number of locations where" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "d", some 23⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement additional cargo security measures specified in approved FSP", when := "MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s105.265», "b", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.265», "c", some 15⟩], quote := "must ensure the implementation of additional" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "d/1", some 24⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "restrict or suspend cargo movements or operations", when := "MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s105.265», "d", some 23⟩], quote := "Restricting or suspending cargo movements or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "d/2", some 25⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "be prepared to cooperate with responders and vessels", when := "MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s105.265», "d", some 23⟩], quote := "Being prepared to cooperate with responders" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.265», "d/3", some 26⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "verify inventory and location of dangerous goods and hazardous substances", when := "MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s105.265», "d", some 23⟩], quote := "Verifying the inventory and location of" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s125.41», "", none⟩, rules := [{ kind := .right, who := "applicant or holder", what := "request disqualification of board member for personal bias or cause", when := "within 5 days after receipt of notice", refs := [⟨UsLaw.Cfr.T33.«s125.39», "", none⟩], quote := "applicant or holder may request disqualification of" },
+        { kind := .duty, who := "applicant or holder", what := "accompany disqualification request with factual affidavit", quote := "request shall be accompanied by an affidavit" },
+        { kind := .permission, who := "applicant or holder", what := "supplement affidavit by oral presentation", quote := "affidavit may be supplemented by an oral" },
+        { kind := .duty, who := "Hearing Board Chairman", what := "notify person challenging and proceed if member qualified", cond := ["Chairman believes challenged member is qualified"], quote := "notify the person who made the challenge" },
+        { kind := .duty, who := "Hearing Board", what := "make exception and disqualification claim data part of record", cond := ["person takes exception to Chairman ruling"], quote := "exception and data relating to the claim" },
+        { kind := .duty, who := "Hearing Board Chairman", what := "furnish alternate member name and proceed with hearing", cond := ["reasonable ground found for disqualification"], quote := "furnish the person who made the challenge" },
+        { kind := .duty, who := "Hearing Board Chairman", what := "notify Commandant of challenge furnishing grounds", cond := ["Chairman is challenged"], quote := "forthwith notify the Commandant, furnishing the" },
+        { kind := .duty, who := "Commandant", what := "act upon Chairman challenge under prescribed procedure", cond := ["Chairman is challenged"], quote := "Commandant shall act upon the challenge in" },
+        { kind := .right, who := "person requesting hearing", what := "exercise two peremptory challenges, one management and one labor", quote := "have two peremptory challenges, one challenge for" },
+        { kind := .right, who := "person challenging", what := "elect replacement by category or non-representative member", quote := "elect to have the management member replaced" }] }],
+    worded := [none] }
+
+noncomputable def c_s125_43 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "a", some 0⟩, rules := [{ kind := .procedure, who := "Hearing Board", what := "conduct hearings in orderly, serious decorum and expedited manner", quote := "Hearings shall be conducted in an orderly" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "b", some 1⟩, rules := [{ kind := .effect, who := "applicant or holder", what := "hearing held in open or closed session at option", quote := "hearing shall be in open or closed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "c", some 2⟩, rules := [{ kind := .procedure, who := "Hearing Board", what := "take testimony under oath or affirmation", quote := "Testimony before the Hearing Board shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Hearing Board Chairman", what := "inform applicant or holder of right to participate", quote := "Participate in the hearing;" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "d/2", some 5⟩, rules := [{ kind := .duty, who := "Hearing Board Chairman", what := "inform applicant or holder of right to counsel", quote := "Be represented by counsel of his choice;" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "d/3", some 6⟩, rules := [{ kind := .duty, who := "Hearing Board Chairman", what := "inform applicant or holder of right to present evidence", quote := "Present witnesses and offer other evidence in" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "d/4", some 7⟩, rules := [{ kind := .duty, who := "Hearing Board Chairman", what := "inform applicant or holder of right to cross-examine witnesses", quote := "Cross-examine any witnesses offered in support" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "e", some 8⟩, rules := [{ kind := .procedure, who := "Hearing Board", what := "open hearings by reading Notice and answer", quote := "Hearings shall be opened by the reading" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "f", some 9⟩, rules := [{ kind := .permission, who := "Hearing Board", what := "invite any person to appear and testify", quote := "Hearing Board may, in its discretion," },
+        { kind := .duty, who := "Hearing Board", what := "make every effort to produce material witnesses for confrontation", quote := "Every effort shall be made to produce" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "g", some 10⟩, rules := [{ kind := .permission, who := "applicant or holder", what := "introduce relevant and pertinent evidence", quote := "applicant or holder may introduce such evidence" },
+        { kind := .power, who := "Hearing Board", what := "impose reasonable restrictions on evidence relevancy, competency, and materiality", quote := "reasonable restrictions may be imposed as to" },
+        { kind := .duty, who := "Hearing Board", what := "consider handicaps from non-disclosure of sources or missing witnesses", cond := ["applicant or holder is or may be handicapped"], quote := "Hearing Board shall take the fact into" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "h", some 11⟩, rules := [{ kind := .right, who := "applicant or holder", what := "control sequence of witnesses called by applicant or holder", quote := "right to control the sequence of witnesses" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "i", some 12⟩, rules := [{ kind := .duty, who := "Hearing Board", what := "give due consideration to documentary evidence developed by investigation", quote := "Hearing Board shall give due consideration to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "j", some 13⟩, rules := [{ kind := .duty, who := "Hearing Board", what := "make verbatim stenographic transcript constituting permanent record", quote := "Complete verbatim stenographic transcription shall be made" },
+        { kind := .duty, who := "Hearing Board", what := "furnish free copy of transcript upon request", quote := "furnished, without cost, a copy of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "k", some 14⟩, rules := [{ kind := .duty, who := "Hearing Board", what := "base determination on hearing information and investigation results", quote := "Board shall reach its conclusion and base" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "l", some 15⟩, rules := [{ kind := .duty, who := "Hearing Board", what := "proceed with consideration if party fails to appear without cause", cond := ["applicant or holder fails to appear"], quote := "Board shall proceed with consideration of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.43», "m", some 16⟩, rules := [{ kind := .duty, who := "Hearing Board", what := "submit written signed recommendation, memorandum, dissent, and record", quote := "recommendation of the Hearing Board shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s125_45 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s125.45», "a", some 0⟩, rules := [{ kind := .duty, who := "Commandant", what := "direct card issuance or notify holder", cond := ["satisfied presence would not be inimical"], quote := "direct that a Coast Guard Port Security" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.45», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.45», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Commandant", what := "notify applicant that card will not be issued", cond := ["not satisfied presence would not be inimical"], quote := "notify him that a Coast Guard Port" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.45», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Commandant", what := "revoke and require surrender of card", cond := ["not satisfied presence would not be inimical"], quote := "revoke and require the surrender of his" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.45», "c", some 4⟩, rules := [{ kind := .right, who := "applicant or holder", what := "appeal under this part within 20 days", when := "within 20 days from receipt", quote := "shall have 20 days from the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s125_47 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.47»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s125.47», "a", some 0⟩, rules := [{ kind := .duty, who := "Commandant", what := "establish Appeal Board and designate members with security clearances", scope := "Coast Guard Headquarters, Washington, DC", quote := "Commandant shall establish at Coast Guard Headquarters" },
+        { kind := .duty, who := "Appeal Board Chairman", what := "make all arrangements incident to Appeal Board business", quote := "Chairman of the Appeal Board shall make" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.47», "b", some 1⟩, rules := [{ kind := .procedure, who := "Appeal Board", what := "handle appeal and challenges under §§ 125.39 and 125.41 procedures", cond := ["appeal filed within 20 days"], refs := [⟨UsLaw.Cfr.T33.«s125.39», "", none⟩, ⟨UsLaw.Cfr.T33.«s125.41», "", none⟩], quote := "appeal shall be handled under the same" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.47», "c", some 2⟩, rules := [{ kind := .procedure, who := "Appeal Board", what := "conduct proceedings in same manner as specified in § 125.43", refs := [⟨UsLaw.Cfr.T33.«s125.43», "", none⟩], quote := "Appeal Board proceedings shall be conducted in" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s125_49 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.49»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s125.49», "a", some 0⟩, rules := [{ kind := .duty, who := "Commandant", what := "direct card issuance or notify holder", cond := ["satisfied presence would not be inimical"], quote := "direct that a Coast Guard Port Security" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.49», "b", some 1⟩, rules := [{ kind := .duty, who := "Commandant", what := "notify applicant or holder that appeal is denied", cond := ["not satisfied presence would not be inimical"], quote := "notify the applicant or holder that his" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s125_51 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s125.51», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "report stolen, lost, or destroyed card to Coast Guard", when := "as soon thereafter as possible", quote := "report that fact to a Coast Guard" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.51», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "apply for replacement card by submitting Form CG 2685A", quote := "may apply for a replacement card by" },
+        { kind := .effect, who := "Commandant", what := "replacement issued only after written explanation, check, and authorization", quote := "replacement will be issued only after a" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.51», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "surrender recovered original card immediately to Coast Guard", cond := ["replacement card issued and original recovered"], quote := "immediately surrender the original card to the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s125_53 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s125.53», "a", some 0⟩, rules := [{ kind := .duty, who := "person desiring vessel access", what := "possess required identification credential", exc := ["public vessels"], refs := [⟨UsLaw.Cfr.T33.«s125.09», "", none⟩, ⟨UsLaw.Cfr.T33.«s125.53», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s125.53», "a/2", some 2⟩], quote := "required to be in possession of one" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.53», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.53», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.53», "b", some 3⟩, rules := [{ kind := .definition, who := "master, person in charge, or member of the crew", what := "person serving on board concerning vessel operation, maintenance, cargo, administration", quote := "master, person in charge, or member" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.53», "c", some 4⟩, rules := [{ kind := .permission, who := "person concerned", what := "apply immediately for Coast Guard Port Security Card", refs := [⟨UsLaw.Cfr.T33.«s125.11», "", none⟩], quote := "application for such card may be made" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.53», "d", some 5⟩, rules := [{ kind := .power, who := "District Commander", what := "issue temporary access letter valid up to 60 days", amt := "60 days", refs := [⟨UsLaw.Cfr.T33.«s125.09», "", none⟩, ⟨UsLaw.Cfr.T33.«s125.53», "d/1", some 6⟩, ⟨UsLaw.Cfr.T33.«s125.53», "d/2", some 7⟩, ⟨UsLaw.Cfr.T33.«s125.53», "d/3", some 8⟩, ⟨UsLaw.Cfr.T33.«s125.53», "d/4", some 9⟩], quote := "may be furnished a letter signed by" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.53», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.53», "d/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.53», "d/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.53», "d/4", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s125_55 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s125.55», "", none⟩, rules := [{ kind := .duty, who := "person", what := "submit new application under this part", cond := ["card applied for and not received before May 1, 1956"], quote := "shall submit a new application in accordance" }] }],
+    worded := [none] }
+
+noncomputable def c_s125_57 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s125.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s125.57», "", none⟩, rules := [{ kind := .permission, who := "person", what := "file new application under this part", cond := ["card denied before May 1, 1956"], quote := "may file a new application for such" }] }],
+    worded := [none] }
+
+noncomputable def c_s126_1 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s126.1», "", none⟩, rules := [{ kind := .effect, who := "Coast Guard", what := "part applies to packaged and bulk-solid dangerous cargo facilities and vessels", quote := "This part applies to waterfront facilities handling" }] }],
+    worded := [none] }
+
+noncomputable def c_s126_11 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s126.11», "", none⟩, rules := [{ kind := .power, who := "Commandant, District Commander, or COTP", what := "waive compliance with §§ 126.15 and 126.16 provisions", refs := [⟨UsLaw.Cfr.T33.«s126.15», "", none⟩, ⟨UsLaw.Cfr.T33.«s126.16», "", none⟩], quote := "may waive compliance with such provision, to" }] }],
+    worded := [none] }
+
+noncomputable def c_s126_12 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s126.12», "a", some 0⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "request COTP allow alternative method of compliance", quote := "may request that the COTP allow the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.12», "b", some 1⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "establish compliance impracticality and equivalent safety level in request", refs := [⟨UsLaw.Cfr.T33.«s126.12», "b/1", some 2⟩, ⟨UsLaw.Cfr.T33.«s126.12», "b/2", some 3⟩], quote := "request must establish, to the COTP's" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.12», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.12», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.12», "c", some 4⟩, rules := [{ kind := .duty, who := "COTP", what := "examine request and provide written answer within 30 days", when := "within 30 days of receipt", quote := "COTP examines the request and provides" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s126_13 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s126.13», "a", some 0⟩, rules := [{ kind := .effect, who := "Coast Guard", what := "facilities meeting § 126.15 designated for handling dangerous cargo", exc := ["waived under § 126.11"], refs := [⟨UsLaw.Cfr.T33.«s126.15», "", none⟩, ⟨UsLaw.Cfr.T33.«s126.11», "", none⟩], quote := "Waterfront facilities which fulfill the conditions required" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.13», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "handle, store, stow, load, discharge, or transport dangerous cargo at undesignated facility", quote := "Handling, storing, stowing, loading, discharging, or" },
+        { kind := .penalty, who := "violator", what := "civil or criminal penalties under 46 U.S.C. 70036", refs := [⟨UsLaw.Usc.T46.«s70036», "", none⟩], quote := "violator to the civil or criminal penalties" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s126_15 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/1", some 1⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "maintain adequate fire extinguishing equipment", refs := [⟨UsLaw.Cfr.T33.«s126.5», "", none⟩], quote := "Fire extinguishing equipment, such as automatic" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/2", some 2⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "mark and make accessible fire appliances", quote := "location of all fire appliances" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/3", some 3⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "install warning signs per NFPA 307", quote := "Warning signs must be constructed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/4", some 4⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "provide lighting for transfer of dangerous cargo", cond := ["facility transfers dangerous cargo between sunset and sunrise"], refs := [⟨UsLaw.Cfr.T33.«s126.5», "", none⟩], quote := "outdoor lighting that adequately illuminates" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/5", some 5⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "have ASTM F-1121 shore connection", cond := ["facility conducts cargo operations involving foreign-flag vessels"], refs := [⟨UsLaw.Cfr.T33.«s126.5», "", none⟩], quote := "international shore connection meeting ASTM F-1121" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/6/i", some 7⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "limit access to facility or vessel workers", when := "dangerous cargo transferred or stored", quote := "Personnel working on the facility" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/6/ii", some 8⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "limit access to authorized delivery personnel", when := "dangerous cargo transferred or stored", quote := "Delivery and service personnel authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/6/iii", some 9⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "limit access to Coast Guard and officials", when := "dangerous cargo transferred or stored", quote := "Coast Guard and other Federal, State" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/6/iv", some 10⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "limit access to local emergency personnel", when := "dangerous cargo transferred or stored", quote := "Local emergency personnel, such as police" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/6/v", some 11⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "limit access to other authorized persons", when := "dangerous cargo transferred or stored", quote := "Other persons authorized by the owner" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/7", some 12⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "station guards or equivalent COTP controls", quote := "Guards must be stationed, or equivalent" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/8", some 13⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "allow Coast Guard personnel to enter", quote := "Coast Guard personnel must be allowed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/9", some 14⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "meet NFPA 307 internal combustion requirements", when := "dangerous cargo is transferred or stored", quote := "internal combustion engines must meet" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/10", some 15⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "post signs marking smoking areas", quote := "Signs must be posted marking authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/11", some 16⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "place rubbish in adequate receptacles", quote := "All rubbish, debris, and waste materials" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "a/12", some 17⟩, rules := [{ kind := .power, who := "COTP", what := "determine equipment or material is inadequate", refs := [⟨UsLaw.Cfr.T33.«s126.15», "a/12", some 17⟩], quote := "COTP may determine that any equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "b", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "b/1", some 19⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "arrange non-unitized cargo per NFPA 307", scope := "designated waterfront facilities handling non-unitized dangerous cargo", quote := "Cargo, freight, merchandise, and other items" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "b/2", some 20⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "maintain portable fire extinguishers per NFPA 10", scope := "designated waterfront facilities handling non-unitized dangerous cargo", quote := "portable fire extinguishers that meet the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "b/3", some 21⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "install and repair electrical systems per NFPA 70", scope := "designated waterfront facilities handling non-unitized dangerous cargo", quote := "All new electrical equipment and wiring" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "b/4", some 22⟩, rules := [{ kind := .prohibition, who := "designated waterfront facility", what := "allow open fires or open-flame lamps", scope := "designated waterfront facilities handling non-unitized dangerous cargo", quote := "Open fires and open-flame lamps are" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "b/5", some 23⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "store maintenance stores and supplies safely", scope := "designated waterfront facilities handling non-unitized dangerous cargo", refs := [⟨UsLaw.Cfr.T33.«s126.5», "", none⟩], quote := "Hazardous material(s) used in the operation" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "c", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "c/1", some 25⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "conform terminal yards to NFPA 307 standards", scope := "designated waterfront facilities handling transport-unit dangerous cargo", quote := "Terminal yards must conform to the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.15», "c/2", some 26⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "stack dangerous cargo containers maximum four high", scope := "designated waterfront facilities handling transport-unit dangerous cargo", quote := "stacked no more than four high" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
 
-noncomputable def c_s105_270 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.270»,
+noncomputable def c_s126_16 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.16»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "a/1", some 1⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement measures checking vessel stores for package integrity", quote := "Check vessel stores for package integrity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "a/2", some 2⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement measures preventing uninspected acceptance of vessel stores", quote := "Prevent vessel stores from being accepted" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "a/3", some 3⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement measures to deter tampering", quote := "Deter tampering;" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "a/4", some 4⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "execute standing arrangements regarding delivery timing and documentation for routine vessels", quote := "establish and execute standing arrangements between" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "a/5/i", some 6⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "check vessel stores by visual examination", refs := [⟨UsLaw.Cfr.T33.«s105.270», "a/5", some 5⟩], quote := "Visual examination;" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "a/5/ii", some 7⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "duty | facility owner or operator | check vessel stores by physical examination", refs := [⟨UsLaw.Cfr.T33.«s105.270», "a/5", some 5⟩], quote := "Physical examination;" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "a/5/iii", some 8⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "check vessel stores by detection devices", refs := [⟨UsLaw.Cfr.T33.«s105.270», "a/5", some 5⟩], quote := "Detection devices, such as scanners; or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "a/5/iv", some 9⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "check vessel stores by canines", refs := [⟨UsLaw.Cfr.T33.«s105.270», "a/5", some 5⟩], quote := "Canines." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "b", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "b/1", some 11⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "screen vessel stores at rate specified in approved FSP", when := "MARSEC Level 1", quote := "Screen vessel stores at the rate" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "b/2", some 12⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "require advance notification of stores or bunkers delivery with details", when := "MARSEC Level 1", quote := "Require advance notification of vessel stores" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "b/3", some 13⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "screen delivery vehicles at frequencies specified in approved FSP", when := "MARSEC Level 1", quote := "Screen delivery vehicles at the frequencies" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "b/4", some 14⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "escort delivery vehicles at rate specified in approved FSP", when := "MARSEC Level 1", quote := "Escort delivery vehicles within the facility" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "c", some 15⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement additional stores delivery security measures specified in approved FSP", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.270», "b", some 10⟩], quote := "must also ensure the implementation of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "c/1", some 16⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "conduct detailed screening of vessel stores", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.270», "c", some 15⟩], quote := "Detailed screening of vessel stores;" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "c/2", some 17⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "conduct detailed screening of all delivery vehicles", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.270», "c", some 15⟩], quote := "Detailed screening of all delivery vehicles;" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "c/3", some 18⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "coordinate with vessel personnel checking order against delivery note", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.270», "c", some 15⟩], quote := "Coordinating with vessel personnel to check" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "c/4", some 19⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "ensure delivery vehicles are escorted within facility", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.270», "c", some 15⟩], quote := "Ensuring delivery vehicles are escorted within" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "c/5", some 20⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "restrict or prohibit entry of stores not leaving within specified period", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.270», "c", some 15⟩], quote := "Restricting or prohibiting the entry of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "d", some 21⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement additional stores security measures specified in approved FSP", when := "MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s105.270», "b", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.270», "c", some 15⟩], quote := "must ensure implementation of additional security" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "d/1", some 22⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "check all vessel stores more extensively", when := "MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s105.270», "d", some 21⟩], quote := "Checking all vessel stores more extensively;" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "d/2", some 23⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "restrict or suspend delivery of vessel stores", when := "MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s105.270», "d", some 21⟩], quote := "Restricting or suspending delivery of vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.270», "d/3", some 24⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "refuse to accept vessel stores on the facility", when := "MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s105.270», "d", some 21⟩], quote := "Refusing to accept vessel stores on" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s105_275 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.275»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "maintain continuous monitoring capability for facility, restricted areas, and vessels", quote := "have the capability to continuously monitor" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "b/1", some 5⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "activate continuously attended alarm when using automatic intrusion-detection devices", when := "MARSEC Level 1", quote := "activates an audible or visual alarm" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "b/2", some 6⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure monitoring is able to function continually", when := "MARSEC Level 1", quote := "Is able to function continually, including" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "b/3", some 7⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "monitor facility area and shore and waterside access", when := "MARSEC Level 1", quote := "Monitors the facility area, including shore" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "b/4", some 8⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "monitor access points, barriers, and restricted areas", when := "MARSEC Level 1", quote := "Monitors access points, barriers and restricted" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "b/5", some 9⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "monitor access and movements adjacent to vessels using facility", when := "MARSEC Level 1", quote := "Monitors access and movements adjacent to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "b/6", some 10⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "limit lighting glare impact on safety, navigation, and security", when := "MARSEC Level 1", quote := "Limits lighting effects, such as glare" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "c", some 11⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement additional monitoring measures specified in approved FSP", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.275», "b", some 4⟩], quote := "must also ensure the implementation of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "c/1", some 12⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "increase coverage and intensity of surveillance equipment", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.275», "c", some 11⟩], quote := "Increasing the coverage and intensity of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "c/2", some 13⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "increase frequency of foot, vehicle, or waterborne patrols", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.275», "c", some 11⟩], quote := "Increasing the frequency of foot, vehicle" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "c/3", some 14⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "assign additional security personnel to monitor and patrol", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.275», "c", some 11⟩], quote := "Assigning additional security personnel to monitor" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "c/4", some 15⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "increase coverage and intensity of lighting", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s105.275», "c", some 11⟩], quote := "Increasing the coverage and intensity of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "d", some 16⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "implement additional monitoring measures specified in approved FSP", when := "MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s105.275», "b", some 4⟩, ⟨UsLaw.Cfr.T33.«s105.275», "c", some 11⟩], quote := "must also ensure implementation of additional" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "d/1", some 17⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "switch on all lighting illuminating facility vicinity", when := "MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s105.275», "d", some 16⟩], quote := "Switching on all lighting within, or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "d/2", some 18⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "switch on all recording surveillance equipment", when := "MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s105.275», "d", some 16⟩], quote := "Switching on all surveillance equipment capable" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "d/3", some 19⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "maximize recording duration of surveillance equipment", when := "MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s105.275», "d", some 16⟩], quote := "Maximizing the length of time such" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.275», "d/4", some 20⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "comply with instructions of security incident responders", when := "MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s105.275», "d", some 16⟩], quote := "Complying with the instructions issued by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s105_280 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.280»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.280», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.280», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO and security personnel can respond and maintain operations", quote := "Respond to security threats or breaches" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.280», "b", some 1⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO and security personnel can evacuate facility", quote := "Evacuate the facility in case of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.280», "c", some 2⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO and security personnel report security incidents", refs := [⟨UsLaw.Cfr.T33.«s101.305», "", none⟩], quote := "Report security incidents as required in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.280», "d", some 3⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO and security personnel brief facility personnel on threats", quote := "Brief all facility personnel on possible" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.280», "e", some 4⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO and security personnel secure non-critical operations", quote := "Secure non-critical operations in order to" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s105_285 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.285»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.285», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.285», "a/1", some 1⟩, rules := [{ kind := .duty, who := "passenger or ferry facility owner or operator", what := "segregate unchecked persons and effects from checked persons and effects", scope := "passenger and ferry facilities", quote := "Establish separate areas to segregate unchecked" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.285», "a/2", some 2⟩, rules := [{ kind := .duty, who := "passenger or ferry facility owner or operator", what := "screen designated percentage of vehicles to be loaded aboard", scope := "passenger and ferry facilities", quote := "Ensure that a defined percentage of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.285», "a/3", some 3⟩, rules := [{ kind := .duty, who := "passenger or ferry facility owner or operator", what := "screen all unaccompanied vehicles loaded on passenger vessels", scope := "passenger and ferry facilities", quote := "Ensure that all unaccompanied vehicles to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.285», "a/4", some 4⟩, rules := [{ kind := .duty, who := "passenger or ferry facility owner or operator", what := "deny passenger access to secure and restricted areas unless escorted", exc := ["escorted by authorized facility security personnel"], scope := "passenger and ferry facilities", quote := "Deny passenger access to secure and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.285», "a/5", some 5⟩, rules := [{ kind := .duty, who := "passenger or ferry facility owner or operator", what := "provide sufficient security personnel to monitor public access area", cond := ["public access area designated under § 105.106"], scope := "passenger and ferry facilities", refs := [⟨UsLaw.Cfr.T33.«s105.106», "", none⟩], quote := "provide sufficient security personnel to monitor" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.285», "b", some 6⟩, rules := [{ kind := .duty, who := "passenger or ferry facility owner or operator", what := "increase intensity of monitoring of public access area", cond := ["public access area designated under § 105.106"], when := "MARSEC Level 2", scope := "passenger and ferry facilities", refs := [⟨UsLaw.Cfr.T33.«s105.285», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s105.106», "", none⟩], quote := "must increase the intensity of monitoring" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.285», "c", some 7⟩, rules := [{ kind := .duty, who := "passenger or ferry facility owner or operator", what := "increase monitoring intensity and assign additional personnel to public access area", cond := ["public access area designated under § 105.106"], when := "MARSEC Level 3", scope := "passenger and ferry facilities", refs := [⟨UsLaw.Cfr.T33.«s105.285», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s105.106», "", none⟩], quote := "increase the intensity of monitoring and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s105_290 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.290»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.290», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.290», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "screen persons, baggage, and effects per subpart E", exc := ["provisions fulfilled by vessel"], quote := "Screen all persons, baggage, and personal" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.290», "b", some 1⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "check identification of all persons seeking entry", refs := [⟨UsLaw.Cfr.T33.«s101.514», "", none⟩, ⟨UsLaw.Cfr.T33.«s101.515», "", none⟩, ⟨UsLaw.Cfr.T33.«s105.255», "", none⟩], quote := "Check the identification of all persons" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.290», "c", some 2⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "designate holding, waiting, or embarkation areas segregating screened from unscreened", quote := "Designate holding, waiting, or embarkation areas" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.290», "d", some 3⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide additional security personnel to designated holding, waiting, or embarkation areas", quote := "Provide additional security personnel to designated" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.290», "e", some 4⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "deny individuals not holding TWIC access unless escorted", exc := ["escorted"], quote := "Deny individuals not holding a TWIC" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s105_292 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.292»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.292», "a", some 0⟩, rules := [{ kind := .duty, who := "cruise ship port of call owner or operator", what := "ensure passengers screened for dangerous substances and devices with ship operator", exc := ["provisions fulfilled by vessel"], refs := [⟨UsLaw.Cfr.T33.«s105.530», "", none⟩, ⟨UsLaw.Cfr.T33.«s105.535», "", none⟩, ⟨UsLaw.Cfr.T33.«s105.545», "", none⟩], quote := "must work with the operator of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.292», "b", some 1⟩, rules := [{ kind := .duty, who := "cruise ship port of call owner or operator", what := "display Prohibited Items List at each screening location", quote := "must display the Prohibited Items List" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s126.16», "a", some 0⟩, rules := [{ kind := .duty, who := "facility of particular hazard", what := "comply with conditions in § 126.15", exc := ["specifically waived by § 126.11"], refs := [⟨UsLaw.Cfr.T33.«s126.15», "", none⟩, ⟨UsLaw.Cfr.T33.«s126.11», "", none⟩], quote := "facility shall comply with all the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.16», "b", some 1⟩, rules := [{ kind := .duty, who := "facility of particular hazard", what := "install warning alarms at waterside", quote := "Warning alarms shall be installed at" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s105_295 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.295»,
+noncomputable def c_s126_17 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.17»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.295», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.295», "a/1", some 1⟩, rules := [{ kind := .duty, who := "CDC facility owner or operator", what := "escort all visitors, contractors, and non-employees without access ID", exc := ["prearranged cargo deliveries"], scope := "CDC facilities", quote := "Escort all visitors, contractors, vendors, and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.295», "a/2", some 2⟩, rules := [{ kind := .duty, who := "CDC facility owner or operator", what := "control vehicle parking, loading, and unloading", scope := "CDC facilities", quote := "Control the parking, loading, and unloading" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.295», "a/3", some 3⟩, rules := [{ kind := .duty, who := "CDC facility owner or operator", what := "require security personnel to record or report presence at key points", scope := "CDC facilities", quote := "Require security personnel to record or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.295», "a/4", some 4⟩, rules := [{ kind := .duty, who := "CDC facility owner or operator", what := "search unmanned waterfront areas prior to vessel arrival", scope := "CDC facilities", quote := "Search unmanned or unmonitored waterfront areas" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.295», "a/5", some 5⟩, rules := [{ kind := .duty, who := "CDC facility owner or operator", what := "provide alternate or independent power source for security and communications", scope := "CDC facilities", quote := "Provide an alternate or independent power" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.295», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.295», "b/1", some 7⟩, rules := [{ kind := .duty, who := "CDC facility owner or operator", what := "release cargo only in presence of FSO or designated representative", when := "MARSEC Level 2", scope := "CDC facilities", refs := [⟨UsLaw.Cfr.T33.«s105.295», "a", some 0⟩], quote := "Release cargo only in the presence" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.295», "b/2", some 8⟩, rules := [{ kind := .duty, who := "CDC facility owner or operator", what := "continuously patrol restricted areas", when := "MARSEC Level 2", scope := "CDC facilities", refs := [⟨UsLaw.Cfr.T33.«s105.295», "a", some 0⟩], quote := "Continuously patrol restricted areas." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.295», "c", some 9⟩, rules := [{ kind := .duty, who := "CDC facility owner or operator", what := "continuously guard facility and patrol restricted areas", when := "MARSEC Level 3", scope := "CDC facilities", refs := [⟨UsLaw.Cfr.T33.«s105.295», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s105.295», "b", some 6⟩], quote := "ensure the facilities are continuously guarded" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s105_296 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.296»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.296», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.296», "a/1", some 1⟩, rules := [{ kind := .duty, who := "barge fleeting facility owner or operator", what := "designate restricted areas for barges carrying bulk regulated cargoes or CDC", when := "MARSEC Level 1", scope := "barge fleeting facilities", quote := "Designate one or more restricted areas" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.296», "a/2", some 2⟩, rules := [{ kind := .duty, who := "barge fleeting facility owner or operator", what := "maintain current list of vessels and cargoes in designated restricted area", when := "MARSEC Level 1", scope := "barge fleeting facilities", quote := "Maintain a current list of vessels" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.296», "a/3", some 3⟩, rules := [{ kind := .duty, who := "barge fleeting facility owner or operator", what := "ensure at least one towing vessel available per 100 barges", when := "MARSEC Level 1", scope := "barge fleeting facilities", quote := "Ensure that at least one towing" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.296», "a/4", some 4⟩, rules := [{ kind := .duty, who := "barge fleeting facility owner or operator", what := "control barge access by implementing TWIC per Risk Group", when := "MARSEC Level 1", scope := "barge fleeting facilities", refs := [⟨UsLaw.Cfr.T33.«s105.253», "", none⟩], quote := "Control access to the barges once" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.296», "b", some 5⟩, rules := [{ kind := .duty, who := "barge fleeting facility owner or operator", what := "assign security personnel to monitor or patrol designated restricted area", when := "MARSEC Level 2", scope := "barge fleeting facilities", refs := [⟨UsLaw.Cfr.T33.«s105.296», "a", some 0⟩], quote := "ensure security personnel are assigned to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.296», "c", some 6⟩, rules := [{ kind := .duty, who := "barge fleeting facility owner or operator", what := "continuously monitor or patrol land and waterside perimeters of restricted area", when := "MARSEC Level 3", scope := "barge fleeting facilities", refs := [⟨UsLaw.Cfr.T33.«s105.296», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s105.296», "b", some 5⟩], quote := "perimeters of the designated restricted area" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s105_300 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "a", some 0⟩, rules := [{ kind := .definition, who := "Facility Security Assessment (FSA)", what := "written document based on background info, survey, and analysis", quote := "The Facility Security Assessment (FSA) is" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "b", some 1⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "conduct common FSA for similar facilities reflecting unique characteristics", quote := "A common FSA may be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "c", some 2⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "use third parties for FSA if qualified and FSO accepts work", quote := "Third parties may be used in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "d", some 3⟩, rules := [{ kind := .duty, who := "person involved in FSA", what := "be able to draw upon expert assistance in listed areas", quote := "Those involved in a FSA must" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "d/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "d/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "d/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "d/7", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "d/8", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "d/9", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "d/10", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "d/11", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "d/12", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.300», "d/13", some 16⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s105_305 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide layout with active and inactive access points", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide number, reliability, and security duties of personnel", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide security doors, barriers, and lighting information", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide location of restricted areas", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide emergency and stand-by equipment information", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/1/vi", some 7⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide maintenance, cargo, storage, and baggage spaces information", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/1/vii", some 8⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide escape, evacuation routes, and assembly stations", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/1/viii", some 9⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide security and safety equipment information", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/2", some 10⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide response procedures for fire or emergencies", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/3", some 11⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide procedures for monitoring personnel, vendors, and workers", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/4", some 12⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide security contracts and municipal agreements", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/5", some 13⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide key and access prevention procedures", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/6", some 14⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide procedures for cargo and vessel stores", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/7", some 15⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide response capability to security incidents", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/8", some 16⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide port threat assessments", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/9", some 17⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide previous reports on security needs", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "a/10", some 18⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "provide other existing security procedures and systems", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "b", some 19⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure on-scene survey of facility is conducted", refs := [⟨UsLaw.Cfr.T33.«s105.305», "a", some 0⟩], quote := "ensure that an on-scene survey" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/1", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/1/i", some 22⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes waterside and shore-side access vulnerabilities", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/1", some 21⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/1/ii", some 23⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes pier and facility structural integrity", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/1", some 21⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/1/iii", some 24⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes existing security measures and identification", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/1", some 21⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/1/iv", some 25⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes measures for services and utilities", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/1", some 21⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/1/v", some 26⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes measures to protect telecommunication equipment", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/1", some 21⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/1/vi", some 27⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes adjacent exploitable areas", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/1", some 21⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/1/vii", some 28⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes areas posing risk if damaged", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/1", some 21⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/1/viii", some 29⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes private security company agreements", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/1", some 21⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/1/ix", some 30⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes conflicting safety and security policies", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/1", some 21⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/1/x", some 31⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes conflicting operations and security assignments", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/1", some 21⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/1/xi", some 32⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes enforcement and personnel constraints", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/1", some 21⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/1/xii", some 33⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes daily operations or training deficiencies", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/1", some 21⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/1/xiii", some 34⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes deficiencies from incidents, alerts, or audits", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/1", some 21⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/2", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/2/i", some 36⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes damage or destruction threats", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/2", some 35⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/2/ii", some 37⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes vessel hijacking or seizure threats", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/2", some 35⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/2/iii", some 38⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes cargo or equipment tampering threats", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/2", some 35⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/2/iv", some 39⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes unauthorized access and stowaway threats", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/2", some 35⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/2/v", some 40⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes dangerous substances smuggling threats", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/2", some 35⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/2/vi", some 41⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes vessel transport of attackers threats", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/2", some 35⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/2/vii", some 42⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes vessel weaponization threats", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/2", some 35⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/2/viii", some 43⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes impact of entrance or lock blockage", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/2", some 35⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/2/ix", some 44⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes facility weapon transfer threats", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩, ⟨UsLaw.Cfr.T33.«s105.305», "c/2", some 35⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/3", some 45⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes Government threat assessments", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/4", some 46⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes vulnerabilities in infrastructure and policies", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/5", some 47⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes aspects making facility an attack target", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/6", some 48⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes likely attack consequences", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "c/7", some 49⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSO analyzes access restriction locations by MARSEC Level", refs := [⟨UsLaw.Cfr.T33.«s105.305», "c", some 20⟩], quote := "ensure that the FSO analyzes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/1", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/1/i", some 52⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report contains summary of survey conduct", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/1", some 51⟩], quote := "report must contain:" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/1/ii", some 53⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report contains existing security measures description", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/1", some 51⟩], quote := "report must contain:" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/1/iii", some 54⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report contains vulnerability descriptions", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/1", some 51⟩], quote := "report must contain:" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/1/iv", some 55⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report contains recommended security measures", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/1", some 51⟩], quote := "report must contain:" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/1/v", some 56⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report lists key protected facility operations", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/1", some 51⟩], quote := "report must contain:" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/1/vi", some 57⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report lists identified facility weaknesses", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/1", some 51⟩], quote := "report must contain:" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/2", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/2/i", some 59⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report describes physical security", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/2", some 58⟩], quote := "A FSA report must describe" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/2/ii", some 60⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report describes structural integrity", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/2", some 58⟩], quote := "A FSA report must describe" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/2/iii", some 61⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report describes personnel protection systems", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/2", some 58⟩], quote := "A FSA report must describe" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/2/iv", some 62⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report describes procedural policies", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/2", some 58⟩], quote := "A FSA report must describe" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/2/v", some 63⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report describes telecommunication systems", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/2", some 58⟩], quote := "A FSA report must describe" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/2/vi", some 64⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report describes transportation infrastructure", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/2", some 58⟩], quote := "A FSA report must describe" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/2/vii", some 65⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report describes utilities", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/2", some 58⟩], quote := "A FSA report must describe" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/3", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/3/i", some 67⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report lists facility personnel to protect", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/3", some 66⟩], quote := "report must list the persons" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/3/ii", some 68⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report lists passengers, visitors, and workers", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/3", some 66⟩], quote := "report must list the persons" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/3/iii", some 69⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report lists emergency response capacity", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/3", some 66⟩], quote := "report must list the persons" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/3/iv", some 70⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report lists cargo to protect", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/3", some 66⟩], quote := "report must list the persons" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/3/v", some 71⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report lists vessel stores delivery", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/3", some 66⟩], quote := "report must list the persons" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/3/vi", some 72⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report lists communication and surveillance systems", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/3", some 66⟩], quote := "report must list the persons" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/3/vii", some 73⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report lists any other security systems", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/3", some 66⟩], quote := "report must list the persons" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/4", some 74⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/4/i", some 75⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report accounts for safety-security conflicts", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/4", some 74⟩], quote := "report must account for any" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/4/ii", some 76⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report accounts for duty-security conflicts", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/4", some 74⟩], quote := "report must account for any" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/4/iii", some 77⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report accounts for watch-keeping and fatigue", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/4", some 74⟩], quote := "report must account for any" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/4/iv", some 78⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report accounts for security training deficiencies", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/4", some 74⟩], quote := "report must account for any" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/4/v", some 79⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report accounts for equipment and systems vulnerabilities", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/4", some 74⟩], quote := "report must account for any" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/5", some 80⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/5/i", some 81⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report evaluates performance of security duties", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/5", some 80⟩], quote := "report must discuss and evaluate" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/5/ii", some 82⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report evaluates access control measures", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/5", some 80⟩], quote := "report must discuss and evaluate" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/5/iii", some 83⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report evaluates embarkation control", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/5", some 80⟩], quote := "report must discuss and evaluate" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/5/iv", some 84⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report evaluates cargo and stores handling", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/5", some 80⟩], quote := "report must discuss and evaluate" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/5/v", some 85⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report evaluates restricted areas monitoring", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/5", some 80⟩], quote := "report must discuss and evaluate" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/5/vi", some 86⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report evaluates facility and pier monitoring", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/5", some 80⟩], quote := "report must discuss and evaluate" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "d/5/vii", some 87⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSA report evaluates availability of communications and equipment", refs := [⟨UsLaw.Cfr.T33.«s105.305», "d/5", some 80⟩], quote := "report must discuss and evaluate" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.305», "e", some 88⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "protect FSA, report, and FSP from unauthorized access", quote := "must be protected from unauthorized" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88] }
-
-noncomputable def c_s105_310 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.310», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "submit completed FSA report with FSP", refs := [⟨UsLaw.Cfr.T33.«s105.410», "", none⟩], quote := "completed FSA report must be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.310», "b", some 1⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "submit single FSA report for multiple similar facilities", cond := ["authorized and approved by cognizant COTP"], quote := "may generate and submit a" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.310», "c", some 2⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "review and validate FSA and update FSA report", when := "FSP submitted for reapproval or revisions", quote := "FSA must be reviewed and" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s105_400 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.400»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.400», "a", some 0⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "ensure FSP is developed and implemented", quote := "Facility Security Officer (FSO) must" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.400», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "identify FSO and provide 24-hour contact information", refs := [⟨UsLaw.Cfr.T33.«s105.400», "a", some 0⟩], quote := "Must identify the FSO by" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.400», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "write FSP in English", refs := [⟨UsLaw.Cfr.T33.«s105.400», "a", some 0⟩], quote := "Must be written in English" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.400», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "address each FSA vulnerability in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.400», "a", some 0⟩], quote := "Must address each vulnerability identified" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.400», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "describe security measures for each MARSEC Level", refs := [⟨UsLaw.Cfr.T33.«s105.400», "a", some 0⟩], quote := "Must describe security measures for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.400», "a/5", some 5⟩, rules := [{ kind := .permission, who := "Facility Security Officer", what := "cover multiple similar facilities in FSP", cond := ["authorized and approved by cognizant COTP"], refs := [⟨UsLaw.Cfr.T33.«s105.400», "a", some 0⟩], quote := "May cover more than one" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.400», "b", some 6⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "submit FSP for approval to cognizant COTP", quote := "FSP must be submitted for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.400», "c", some 7⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "protect FSP in accordance with 49 CFR part 1520", quote := "must be protected in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.400», "d", some 8⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "establish procedures to prevent unauthorized electronic FSP modification", cond := ["FSP kept in electronic format"], quote := "procedures must be in place" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s105_405 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.405»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "ensure FSP consists of listed sections or contains index", quote := "facility owner or operator must" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/1", some 1⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include security administration and organization section in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/2", some 2⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include personnel training section in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/3", some 3⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include drills and exercises section in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/4", some 4⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include records and documentation section in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/5", some 5⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include response to MARSEC Level change in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/6", some 6⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include vessel interface procedures in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/7", some 7⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include Declaration of Security in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/8", some 8⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include communications section in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/9", some 9⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include security systems and equipment maintenance in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/10", some 10⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include access control security measures in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/11", some 11⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include restricted areas security measures in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/12", some 12⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include cargo handling security measures in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/13", some 13⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include stores and bunkers delivery measures in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/14", some 14⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include monitoring security measures in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/15", some 15⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include security incident procedures in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/16", some 16⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include audits and security plan amendments in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/17", some 17⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include FSA report in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/18", some 18⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include Form CG-6025 in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/19", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/21", some 20⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include cruise ship TSP in FSP", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "cruise ship TSP in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "a/22", some 21⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "include system for seafarers' access in FSP", refs := [⟨UsLaw.Cfr.T33.«s105.405», "a", some 0⟩], quote := "consists of the individual sections" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "b", some 22⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "describe in FSP how subpart B requirements are met", quote := "FSP must describe in detail" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.405», "c", some 23⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "complete Form CG-6025 using FSA and FSP information", quote := "Form CG-6025) must be completed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s105_410 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.410»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.410», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.410», "a/1", some 1⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "submit FSP copy and certification letter to COTP", exc := ["operating under Approved Alternative Security Program"], refs := [⟨UsLaw.Cfr.T33.«s105.410», "a", some 0⟩], quote := "Submit one copy of their" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.410», "a/2", some 2⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "submit letter identifying approved Alternative Security Program", cond := ["intending to operate under Alternative Program"], refs := [⟨UsLaw.Cfr.T33.«s105.410», "a", some 0⟩], quote := "letter signed by the facility" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.410», "b", some 3⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "comply with paragraph (a) requirements", cond := ["facility not in service by 2003-12-31"], when := "60 days before operating", refs := [⟨UsLaw.Cfr.T33.«s105.410», "a", some 0⟩], quote := "comply with the requirements in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.410», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.410», "c/1", some 5⟩, rules := [{ kind := .power, who := "COTP", what := "approve submission with conditions and return acceptance letter", refs := [⟨UsLaw.Cfr.T33.«s105.410», "c", some 4⟩], quote := "Approve it and specify any" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.410», "c/2", some 6⟩, rules := [{ kind := .power, who := "COTP", what := "return submission for revision with descriptions of revisions", refs := [⟨UsLaw.Cfr.T33.«s105.410», "c", some 4⟩], quote := "Return it for revision, returning" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.410», "c/3", some 7⟩, rules := [{ kind := .power, who := "COTP", what := "disapprove submission and return copy with statement of reasons", refs := [⟨UsLaw.Cfr.T33.«s105.410», "c", some 4⟩], quote := "Disapprove it, returning a" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.410», "d", some 8⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "submit FSP covering multiple similar facilities", cond := ["authorized and approved by cognizant COTPs"], quote := "FSP may be submitted and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.410», "e", some 9⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "address facility-specific info and complete separate CG-6025 per facility", cond := ["submitting FSP covering multiple facilities"], quote := "Each facility owner or operator" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.410», "f", some 10⟩, rules := [{ kind := .effect, who := "FSP", what := "valid for five years from date of approval", cond := ["approved by cognizant COTP"], quote := "valid for five years from" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s105_415 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.415»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.415», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.415», "a/1/i", some 2⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "initiate amendments to approved FSP", refs := [⟨UsLaw.Cfr.T33.«s105.415», "a/1", some 1⟩], quote := "facility owner or operator; or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.415», "a/1/ii", some 3⟩, rules := [{ kind := .power, who := "COTP", what := "require proposed amendments and notice to owner or operator", refs := [⟨UsLaw.Cfr.T33.«s105.415», "a/1", some 1⟩], quote := "cognizant COTP upon a determination" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.415», "a/2", some 4⟩, rules := [{ kind := .procedure, who := "facility owner or operator", what := "submit proposed amendments to COTP at least 30 days prior", exc := ["COTP allows shorter period"], refs := [⟨UsLaw.Cfr.T33.«s105.410», "", none⟩], quote := "Proposed amendments must be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.415», "a/3", some 5⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "notify COTP rapidly of additional emergency security measures", when := "exigent security situations arise", quote := "owner or operator must notify" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.415», "a/4", some 6⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "amend FSP and submit affected portion to COTP", when := "change in owner or operator", refs := [⟨UsLaw.Cfr.T33.«s105.410», "", none⟩], quote := "Facility Security Officer (FSO) must" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.415», "b/1", some 8⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "ensure annual FSP audit and attach certification letter", when := "annually within one year of approval", quote := "FSO must ensure an audit" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.415», "b/2", some 9⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "audit FSP", when := "change in ownership or facility modifications", quote := "FSP must be audited if" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.415», "b/3", some 10⟩, rules := [{ kind := .permission, who := "facility owner or operator", what := "limit audit to FSP sections affected by modifications", cond := ["audit triggered by facility modifications"], quote := "may be limited to those" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.415», "b/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.415», "b/4/i", some 12⟩, rules := [{ kind := .duty, who := "audit personnel", what := "have knowledge of audit methods and security techniques", exc := ["impracticable due to size/nature"], refs := [⟨UsLaw.Cfr.T33.«s105.415», "b/4", some 11⟩], quote := "Have knowledge of methods for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.415», "b/4/ii", some 13⟩, rules := [{ kind := .prohibition, who := "audit personnel", what := "have regularly assigned security duties", exc := ["impracticable due to size/nature"], refs := [⟨UsLaw.Cfr.T33.«s105.415», "b/4", some 11⟩], quote := "Not have regularly assigned security" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.415», "b/4/iii", some 14⟩, rules := [{ kind := .duty, who := "audit personnel", what := "be independent of security measures being audited", exc := ["impracticable due to size/nature"], refs := [⟨UsLaw.Cfr.T33.«s105.415», "b/4", some 11⟩], quote := "Be independent of any security" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.415», "b/5", some 15⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "submit audit amendments and certification to COTP", when := "within 30 days after audit", refs := [⟨UsLaw.Cfr.T33.«s105.410», "", none⟩], quote := "FSO must submit, in accordance" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s105_500 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.500»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.500», "a", some 0⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "comply with this subpart when receiving cruise ships", quote := "must comply with this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.500», "b", some 1⟩, rules := [{ kind := .purpose, who := "cruise ship terminal screening programs", what := "ensure prohibited items are not in secure areas or ships", quote := "This subpart establishes cruise ship" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.500», "c/1", some 3⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "submit TSP conforming to § 105.505 to COTP", when := "by October 15, 2018", refs := [⟨UsLaw.Cfr.T33.«s105.505», "", none⟩], quote := "No later than October 15," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.500», "c/2", some 4⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "operate in compliance with approved TSP and subpart", when := "by April 18, 2019", quote := "No later than April 18," }] }],
-    worded := [some 0, some 1, some 3, some 4] }
-
-noncomputable def c_s105_505 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "a/1", some 1⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "document all screening procedures in TSP", refs := [⟨UsLaw.Cfr.T33.«s105.505», "a", some 0⟩], quote := "Document all procedures that are" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "a/2", some 2⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "write TSP in English", refs := [⟨UsLaw.Cfr.T33.«s105.505», "a", some 0⟩], quote := "Be written in English; and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "a/3", some 3⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "obtain Coast Guard approval of TSP as part of FSP", refs := [⟨UsLaw.Cfr.T33.«s105.505», "a", some 0⟩], quote := "Be approved by the Coast" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "b/1", some 5⟩, rules := [{ kind := .duty, who := "cruise ship terminal Facility Security Officer", what := "maintain TSP in same or similar location as FSP", refs := [⟨UsLaw.Cfr.T33.«s105.505», "b", some 4⟩, ⟨UsLaw.Cfr.T33.«s105.400», "d", some 8⟩], quote := "Maintain the TSP in the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "b/2", some 6⟩, rules := [{ kind := .duty, who := "cruise ship terminal Facility Security Officer", what := "have accessible complete copy of TSP at terminal", refs := [⟨UsLaw.Cfr.T33.«s105.505», "b", some 4⟩], quote := "Have an accessible, complete copy" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "b/3", some 7⟩, rules := [{ kind := .duty, who := "cruise ship terminal Facility Security Officer", what := "make TSP available for inspection by Coast Guard", refs := [⟨UsLaw.Cfr.T33.«s105.505», "b", some 4⟩], quote := "Have a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "b/4", some 8⟩, rules := [{ kind := .duty, who := "cruise ship terminal Facility Security Officer", what := "maintain and protect TSP as SSI under 49 CFR 1520", refs := [⟨UsLaw.Cfr.T33.«s105.505», "b", some 4⟩], quote := "Maintain the TSP as sensitive" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "b/5", some 9⟩, rules := [{ kind := .duty, who := "cruise ship terminal Facility Security Officer", what := "make current Prohibited Items List publicly available", refs := [⟨UsLaw.Cfr.T33.«s105.505», "b", some 4⟩], quote := "Make a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "c/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "c/1/i", some 12⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "include terminal physical boundaries in line diagram", refs := [⟨UsLaw.Cfr.T33.«s105.505», "c", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.505», "c/1", some 11⟩], quote := "physical boundaries of the terminal" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "c/1/ii", some 13⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "include screening locations in line diagram", refs := [⟨UsLaw.Cfr.T33.«s105.505», "c", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.505», "c/1", some 11⟩], quote := "location(s) where all persons intending" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "c/1/iii", some 14⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "include unscreened pass boundaries in line diagram", refs := [⟨UsLaw.Cfr.T33.«s105.505», "c", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.505», "c/1", some 11⟩], quote := "point(s) in the terminal beyond" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "c/2", some 15⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "include owner or operator screening responsibilities in TSP", refs := [⟨UsLaw.Cfr.T33.«s105.505», "c", some 10⟩], quote := "TSP must include—" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "c/3", some 16⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "include procedure to obtain and maintain PIL in TSP", refs := [⟨UsLaw.Cfr.T33.«s105.505», "c", some 10⟩], quote := "TSP must include—" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "c/4", some 17⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "include screener qualification procedures in TSP", refs := [⟨UsLaw.Cfr.T33.«s105.505», "c", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.530», "", none⟩], quote := "TSP must include—" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "c/5", some 18⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "include screener training procedures in TSP", refs := [⟨UsLaw.Cfr.T33.«s105.505», "c", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.535», "", none⟩], quote := "TSP must include—" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "c/6", some 19⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "include number of screeners needed at each location", refs := [⟨UsLaw.Cfr.T33.«s105.505», "c", some 10⟩], quote := "TSP must include—" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "c/7", some 20⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "include description of screening equipment and procedures in TSP", refs := [⟨UsLaw.Cfr.T33.«s105.505», "c", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.525», "", none⟩], quote := "TSP must include—" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "c/8", some 21⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "include equipment operation, calibration, and maintenance in TSP", refs := [⟨UsLaw.Cfr.T33.«s105.505», "c", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.545», "", none⟩], quote := "TSP must include—" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "c/9", some 22⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "include alternative screening methods and procedures in TSP", refs := [⟨UsLaw.Cfr.T33.«s105.505», "c", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.550», "", none⟩], quote := "TSP must include—" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "c/10", some 23⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "include procedures for detected prohibited items in TSP", refs := [⟨UsLaw.Cfr.T33.«s105.505», "c", some 10⟩], quote := "TSP must include—" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.505», "d", some 24⟩, rules := [{ kind := .effect, who := "cruise ship terminal owner or operator", what := "TSP subject to FSP submission, approval, amendment, and audit rules", refs := [⟨UsLaw.Cfr.T33.«s105.410», "", none⟩, ⟨UsLaw.Cfr.T33.«s105.415», "", none⟩], quote := "requirements in §§ 105.410 and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s105_510 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.510»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.510», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.510», "a", some 0⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "develop TSP and submit to COTP for approval", refs := [⟨UsLaw.Cfr.T33.«s105.510», "", none⟩], quote := "TSP is developed in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.510», "b", some 1⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "ensure screening conducted per this subpart and approved TSP", refs := [⟨UsLaw.Cfr.T33.«s105.510», "", none⟩], quote := "Screening is conducted in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.510», "c", some 2⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "document specific screening responsibilities in Declaration of Security", refs := [⟨UsLaw.Cfr.T33.«s105.510», "", none⟩, ⟨UsLaw.Cfr.T33.«s104.255», "", none⟩, ⟨UsLaw.Cfr.T33.«s105.245», "", none⟩], quote := "Specific screening responsibilities are documented" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.510», "d", some 3⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "establish procedures for reporting and handling prohibited items", refs := [⟨UsLaw.Cfr.T33.«s105.510», "", none⟩], quote := "Procedures are established for reporting" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.510», "e", some 4⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "ensure personal screening is uniform, courteous, and efficient", refs := [⟨UsLaw.Cfr.T33.«s105.510», "", none⟩], quote := "All personal screening is conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.510», "f", some 5⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "employ additional screening measures when MARSEC level increases", refs := [⟨UsLaw.Cfr.T33.«s105.510», "", none⟩], quote := "When the MARSEC (Maritime Security)" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s105_515 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.515»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.515», "a", some 0⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "obtain from Coast Guard and maintain PIL", refs := [⟨UsLaw.Cfr.T33.«s105.290», "a", some 0⟩], quote := "owner or operator of a" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.515», "b", some 1⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "provide PIL to screening personnel for screening procedures", quote := "provided to screening personnel by" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.515», "c", some 2⟩, rules := [{ kind := .duty, who := "cruise ship terminal owner or operator", what := "maintain PIL at screening locations and include in DoS", quote := "list must be present at" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.515», "d", some 3⟩, rules := [{ kind := .duty, who := "facility personnel", what := "report prohibited item introduced through security violation as breach", refs := [⟨UsLaw.Cfr.T33.«s101.305», "b", some 1⟩], quote := "Facility personnel must report the" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s105_525 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.525»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.525», "a/1", some 1⟩, rules := [{ kind := .duty, who := "cruise ship terminal", what := "have screening location for passengers and carry-on items", quote := "must have at least one location" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.525», "a/2", some 2⟩, rules := [{ kind := .duty, who := "screening locations", what := "be adequately staffed and equipped under approved TSP", quote := "must be adequately staffed and equipped" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.525», "a/3", some 3⟩, rules := [{ kind := .duty, who := "facility personnel", what := "check personal identification before proceeding to screening", refs := [⟨UsLaw.Cfr.T33.«s105.290», "b", some 1⟩], quote := "must check personal identification prior to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.525», "a/4", some 4⟩, rules := [{ kind := .duty, who := "screened passengers", what := "remain in designated secure areas until boarding", quote := "must remain in secure areas of" },
-        { kind := .duty, who := "persons leaving secure area", what := "be re-screened", when := "persons leave a secure area", quote := "must be re-screened." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.525», "b", some 5⟩, rules := [{ kind := .duty, who := "crew, visitors, vendors, non-passengers", what := "be screened at passenger or TSP-designated location", quote := "must be screened either at screening" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.525», "c/1", some 7⟩, rules := [{ kind := .duty, who := "cruise ship terminal accepting baggage", what := "have designated location for checked baggage screening", quote := "must have at least one location" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.525», "c/2", some 8⟩, rules := [{ kind := .permission, who := "screening personnel", what := "accept baggage from specified authorized persons", quote := "may only accept baggage from a" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.525», "c/2/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.525», "c/2/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.525», "c/2/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.525», "c/2/iv", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.525», "c/3", some 13⟩, rules := [{ kind := .permission, who := "screening personnel", what := "accept baggage only in TSP-designated manned area", quote := "may only accept baggage in an" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.525», "c/4", some 14⟩, rules := [{ kind := .duty, who := "screening or security personnel", what := "constantly control checked baggage until onboard ship", quote := "must constantly control the checked baggage," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.525», "d/1", some 16⟩, rules := [{ kind := .permission, who := "facility personnel", what := "accept unaccompanied baggage with prior written VSO approval", refs := [⟨UsLaw.Cfr.T33.«s101.105», "", none⟩], quote := "may accept unaccompanied baggage, as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.525», "d/2", some 17⟩, rules := [{ kind := .duty, who := "facility personnel", what := "handle accepted unaccompanied baggage under paragraph (c)", cond := ["facility personnel accept unaccompanied baggage"], refs := [⟨UsLaw.Cfr.T33.«s105.525», "c", some 6⟩], quote := "must handle such baggage in accordance" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17] }
-
-noncomputable def c_s105_530 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.530»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.530», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.530», "a", some 0⟩, rules := [{ kind := .duty, who := "screening personnel at cruise ship terminals", what := "have FSO-determined sufficient education and experience", refs := [⟨UsLaw.Cfr.T33.«s105.210», "", none⟩], quote := "Have a combination of education and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.530», "b", some 1⟩, rules := [{ kind := .duty, who := "screening personnel at cruise ship terminals", what := "be capable of using required screening methods", refs := [⟨UsLaw.Cfr.T33.«s105.210», "", none⟩], quote := "Be capable of using all screening" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s105_535 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.535»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.535», "", none⟩, rules := [{ kind := .duty, who := "screening personnel at cruise ship terminals", what := "demonstrate knowledge and proficiency in specified areas", refs := [⟨UsLaw.Cfr.T33.«s105.210», "", none⟩], quote := "must demonstrate knowledge, understanding, and proficiency" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.535», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.535», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.535», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.535», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.535», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.535», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.535», "g", some 6⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s105_540 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.540»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.540», "", none⟩, rules := [{ kind := .duty, who := "screening personnel", what := "participate in required drills and exercises", refs := [⟨UsLaw.Cfr.T33.«s105.220», "", none⟩], quote := "must participate in drills and exercises" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s126.17», "", none⟩, rules := [{ kind := .prohibition, who := "designated waterfront facility", what := "handle designated dangerous cargo without permit", refs := [⟨UsLaw.Cfr.T33.«s126.17», "", none⟩], quote := "Designated dangerous cargo may be handled" }] }],
     worded := [none] }
 
-noncomputable def c_s105_545 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.545»,
+noncomputable def c_s126_19 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.19»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "", none⟩, rules := [{ kind := .permission, who := "owner or operator of cruise ship terminal", what := "use listed screening equipment documented in TSP", quote := "screening equipment may be used, provided" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "a/1", some 1⟩, rules := [{ kind := .permission, who := "owner or operator of cruise ship terminal", what := "use metal detection device", quote := "may use a metal detection device" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "a/2", some 2⟩, rules := [{ kind := .duty, who := "owner or operator of cruise ship terminal", what := "operate, calibrate, and maintain metal detection devices", quote := "must be operated, calibrated, and maintained" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "b", some 3⟩, rules := [{ kind := .permission, who := "owner or operator of cruise ship terminal", what := "use x-ray system for personal effects and baggage", cond := ["requirements (b)(1) through (b)(6) are satisfied"], refs := [⟨UsLaw.Cfr.T33.«s105.545», "b/1", some 4⟩, ⟨UsLaw.Cfr.T33.«s105.545», "b/2", some 5⟩, ⟨UsLaw.Cfr.T33.«s105.545», "b/3", some 6⟩, ⟨UsLaw.Cfr.T33.«s105.545», "b/4", some 7⟩, ⟨UsLaw.Cfr.T33.«s105.545», "b/5", some 8⟩, ⟨UsLaw.Cfr.T33.«s105.545», "b/6", some 9⟩], quote := "may use an x-ray system for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "b/1", some 4⟩, rules := [{ kind := .duty, who := "x-ray system", what := "meet standards in 21 CFR 1020.40", refs := [⟨UsLaw.Cfr.T21.«s1020.40», "", none⟩], quote := "The system meets the standards for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "b/2", some 5⟩, rules := [{ kind := .duty, who := "familiarization training for screeners", what := "include radiation safety and efficient x-ray use", refs := [⟨UsLaw.Cfr.T33.«s105.535», "", none⟩], quote := "includes training in radiation safety and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "b/3", some 6⟩, rules := [{ kind := .duty, who := "x-ray system", what := "meet imaging requirements in 49 CFR 1544.211", refs := [⟨UsLaw.Cfr.T49.«s1544.211», "", none⟩], quote := "must meet the imaging requirements found" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "b/4", some 7⟩, rules := [{ kind := .duty, who := "owner or operator of cruise ship terminal", what := "operate, calibrate, and maintain x-ray system per instructions", quote := "must be operated, calibrated, and maintained" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "b/5", some 8⟩, rules := [{ kind := .duty, who := "x-ray system", what := "fully comply with FDA defect notice or order", exc := ["FDA advises no significant risk of injury"], quote := "must fully comply with any defect" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "b/6", some 9⟩, rules := [{ kind := .duty, who := "owner or operator of cruise ship terminal", what := "post conspicuous sign at x-ray screening location", refs := [⟨UsLaw.Cfr.T33.«s105.545», "b/6/i", some 10⟩, ⟨UsLaw.Cfr.T33.«s105.545», "b/6/ii", some 11⟩, ⟨UsLaw.Cfr.T33.«s105.545», "b/6/iii", some 12⟩], quote := "must ensure that a sign is" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "b/6/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "b/6/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "b/6/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "c", some 13⟩, rules := [{ kind := .permission, who := "owner or operator of cruise ship terminal", what := "use explosives detection system if requirements met", refs := [⟨UsLaw.Cfr.T33.«s105.545», "c/1", some 14⟩, ⟨UsLaw.Cfr.T33.«s105.545», "c/2", some 15⟩], quote := "may use an explosives detection system" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "c/1", some 14⟩, rules := [{ kind := .duty, who := "terminal owner or operator", what := "post signs where x-ray technology inspects explosives", refs := [⟨UsLaw.Cfr.T33.«s105.545», "b/6", some 9⟩], quote := "must post signs in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s105.545», "c/2", some 15⟩, rules := [{ kind := .duty, who := "terminal owner or operator", what := "operate, calibrate, and maintain explosives detection equipment", quote := "must be operated, calibrated, and maintained" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s105_550 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s105.550»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s105.550», "", none⟩, rules := [{ kind := .duty, who := "owner or operator of U.S. cruise ship terminal", what := "describe alternative equipment and methods in approved TSP", cond := ["choosing alternative screening methods"], refs := [⟨UsLaw.Cfr.T33.«s105.545», "", none⟩], quote := "must be described in detail in" }] }],
-    worded := [none] }
-
-noncomputable def c_s106_100 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.100», "", none⟩, rules := [{ kind := .definition, who := "definitions in part 101 of this subchapter", what := "definitions applicable to this part", exc := ["specifically stated in this subpart"], quote := "definitions in part 101 of this" }] }],
-    worded := [none] }
-
-noncomputable def c_s106_105 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.105», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "apply to owners and operators of OCS facilities", cond := ["operating on OCS under 33 CFR subchapter N"], refs := [⟨UsLaw.Cfr.T33.«s106.105», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s106.105», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s106.105», "a/3", some 3⟩], quote := "apply to owners and operators of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.105», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.105», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.105», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.105», "b", some 4⟩, rules := [{ kind := .exemption, who := "mariners aboard vessels moored at U.S. OCS facilities", what := "TWIC requirements of this part", when := "working immediately adjacent in vessel activities", quote := "TWIC requirements found in this part do" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s106_110 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.110», "a", some 0⟩, rules := [{ kind := .duty, who := "OCS facility owners or operators", what := "submit FSP or Alternative Security Program letter", refs := [⟨UsLaw.Cfr.T33.«s106.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s106.110», "a/2", some 2⟩], quote := "must submit to the cognizant District" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.110», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.110», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.110», "b", some 3⟩, rules := [{ kind := .duty, who := "OCS facilities built on or after July 1, 2004", what := "submit FSP for approval 60 days before operating", when := "60 days prior to beginning operations", quote := "must submit a Facility Security Plan" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s106_115 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.115», "", none⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "make available compliance documentation on facility and request", refs := [⟨UsLaw.Cfr.T33.«s106.115», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s106.115», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s106.115», "c", some 2⟩], quote := "must ensure that copies of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.115», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.115», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.115», "c", some 2⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s126.19», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.19», "a", some 0⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "comply in all respects with subchapter", quote := "facility shall comply in all respect" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.19», "b", some 1⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "limit designated dangerous cargo quantities", exc := ["Class 1 materials for Armed Forces"], quote := "not exceed the limits as to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.19», "c", some 2⟩, rules := [{ kind := .duty, who := "designated waterfront facility", what := "limit Armed Forces Class 1 explosive quantities", quote := "not exceed the limits as to maximum quantity, isolation and remoteness as established" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s106_120 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.120»,
+noncomputable def c_s126_21 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.21»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.120», "", none⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "notify District Commander and suspend or get permission", when := "temporarily deviating from requirements of part", quote := "must notify the cognizant District Commander," }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s126.21», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.21», "a", some 0⟩, rules := [{ kind := .duty, who := "permittee", what := "strictly observe conditions in § 126.15", refs := [⟨UsLaw.Cfr.T33.«s126.15», "", none⟩], quote := "conditions set forth in § 126.15" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.21», "b", some 1⟩, rules := [{ kind := .prohibition, who := "permittee", what := "exceed maximum authorized designated dangerous cargo", exc := ["Class 1 materials for Armed Forces"], quote := "No amount of designated dangerous cargo" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.21», "c", some 2⟩, rules := [{ kind := .prohibition, who := "permittee", what := "bring designated dangerous cargo except vehicle-laden", quote := "not be brought onto the waterfront" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.21», "d", some 3⟩, rules := [{ kind := .prohibition, who := "permittee", what := "have other dangerous cargo during transactions", exc := ["authorized by COTP", "conforming maintenance stores"], refs := [⟨UsLaw.Cfr.T33.«s126.15», "b/5", some 23⟩], quote := "No other dangerous cargo shall be" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s126_23 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s126.23», "", none⟩, rules := [{ kind := .effect, who := "permit", what := "terminates at transaction conclusion or by COTP", refs := [⟨UsLaw.Cfr.T33.«s126.19», "", none⟩], quote := "terminate automatically at the conclusion" }] }],
     worded := [none] }
 
-noncomputable def c_s106_125 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.125»,
+noncomputable def c_s126_25 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.25»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.125», "", none⟩, rules := [{ kind := .permission, who := "OCS facility owner or operator", what := "apply in writing for waiver of any requirement", quote := "may apply for a waiver of" },
-        { kind := .power, who := "cognizant District Commander", what := "require additional data for requested waiver", quote := "may require the OCS facility owner" },
-        { kind := .power, who := "cognizant District Commander", what := "grant waiver with or without conditions in writing", cond := ["waiver will not reduce overall security"], quote := "may grant a waiver, in writing," }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s126.25», "", none⟩, rules := [{ kind := .penalty, who := "responsible person", what := "penalties in 46 USC 70036 apply", refs := [⟨UsLaw.Cfr.T33.«s126.17», "", none⟩, ⟨UsLaw.Usc.T46.«s70036», "", none⟩], quote := "penalties provided in 46 U.S.C. 70036" }] }],
     worded := [none] }
 
-noncomputable def c_s106_130 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.130»,
+noncomputable def c_s126_27 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.27»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.130», "", none⟩, rules := [{ kind := .permission, who := "OCS facility owner or operator", what := "propose equivalent for any measure required", refs := [⟨UsLaw.Cfr.T33.«s101.130», "", none⟩], quote := "may propose an equivalent, as provided" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "a", some 0⟩, rules := [{ kind := .duty, who := "facility", what := "observe conditions in § 126.15", refs := [⟨UsLaw.Cfr.T33.«s126.15», "", none⟩], quote := "conditions set forth in § 126.15" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "b/1", some 2⟩, rules := [{ kind := .duty, who := "facility", what := "notify COTP before handling Division 1.3/1.5 explosives", exc := ["contained within ferry or carfloat transit"], amt := "> 36400 kg", quote := "You must notify the COTP before" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "b/2", some 3⟩, rules := [{ kind := .duty, who := "facility", what := "notify COTP before handling specified gases", exc := ["contained within ferry or carfloat transit"], amt := "> 72800 kg", quote := "materials in bulk packaging; or Division" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "b/3", some 4⟩, rules := [{ kind := .duty, who := "facility", what := "notify COTP before handling radioactive material", exc := ["contained within ferry or carfloat transit"], refs := [⟨UsLaw.Cfr.T49.«s173.403», "", none⟩], quote := "highway route controlled quantity, as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "b/4", some 5⟩, rules := [{ kind := .duty, who := "facility", what := "notify COTP before handling flammable solids/oxidizers", exc := ["contained within ferry or carfloat transit"], amt := "> 100 net tons", quote := "Flammable solids or oxidizers, in excess" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "b/5", some 6⟩, rules := [{ kind := .duty, who := "facility", what := "notify COTP before handling flammable gases", exc := ["contained within ferry or carfloat transit"], amt := "> 10 net tons", quote := "Flammable gases, in excess of 10" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "b/6", some 7⟩, rules := [{ kind := .duty, who := "facility", what := "notify COTP before handling Class A poisons", exc := ["contained within ferry or carfloat transit"], quote := "Poisons (Class A)." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "b/7", some 8⟩, rules := [{ kind := .duty, who := "facility", what := "notify COTP before handling bulk hazardous cargo", exc := ["contained within ferry or carfloat transit"], quote := "bulk shipment of a cargo of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "c", some 9⟩, rules := [{ kind := .prohibition, who := "facility", what := "have prohibited dangerous cargoes present", quote := "No Class 1 (explosive) materials" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "d", some 10⟩, rules := [{ kind := .duty, who := "facility", what := "segregate break-bulk dangerous cargo", refs := [⟨UsLaw.Cfr.T49.«s176.83», "", none⟩], quote := "Break-bulk dangerous cargo must be segregated" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "e", some 11⟩, rules := [{ kind := .duty, who := "facility", what := "segregate transport units and portable tanks", refs := [⟨UsLaw.Cfr.T49.«s176.83», "", none⟩], quote := "Transport units and portable tanks containing" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "f", some 12⟩, rules := [{ kind := .duty, who := "facility", what := "segregate break-bulk cargo from transport units", refs := [⟨UsLaw.Cfr.T49.«s176.83», "e", some 36⟩], quote := "Break-bulk dangerous cargo must be segregated" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "g", some 13⟩, rules := [{ kind := .duty, who := "facility", what := "separate solid dangerous bulk cargo", refs := [⟨UsLaw.Cfr.T49.«s176.83», "", none⟩], quote := "Solid dangerous bulk cargo must be" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "h", some 14⟩, rules := [{ kind := .duty, who := "facility", what := "prevent specified hazardous materials contacting water", quote := "stored in a manner that prevents" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "i", some 15⟩, rules := [{ kind := .duty, who := "facility", what := "prevent corrosive and liquid oxidizers contacting organics", quote := "handled and stored so that, in" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "j", some 16⟩, rules := [{ kind := .duty, who := "facility", what := "arrange dangerous cargo to retard fire", quote := "arranged in a manner that retards" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "k", some 17⟩, rules := [{ kind := .duty, who := "facility", what := "package and label stored cargo per regulations", quote := "packaged, marked, and labeled according to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.27», "l", some 18⟩, rules := [{ kind := .duty, who := "facility", what := "store Class 7 radioactive material per regulations", refs := [⟨UsLaw.Cfr.T49.«s173.447», "", none⟩], quote := "stored as specified in 49 CFR" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
-noncomputable def c_s106_135 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.135»,
+noncomputable def c_s126_28 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.28»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.135», "", none⟩, rules := [{ kind := .permission, who := "OCS facility owner or operator", what := "use approved Alternative Security Program", cond := ["appropriate", "no international vessels", "fully implemented"], refs := [⟨UsLaw.Cfr.T33.«s101.120», "", none⟩, ⟨UsLaw.Cfr.T33.«s106.135», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s106.135», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s106.135», "c", some 2⟩], quote := "may use an Alternative Security Program" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.135», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.135», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.135», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s106_140 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.140», "", none⟩, rules := [{ kind := .duty, who := "OCS facility owners or operators", what := "comply with MARSEC Directive instructions", refs := [⟨UsLaw.Cfr.T33.«s101.405», "", none⟩], quote := "must comply with any instructions contained" }] }],
-    worded := [none] }
-
-noncomputable def c_s106_145 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.145»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.145», "", none⟩, rules := [{ kind := .right, who := "person directly affected by decision or action", what := "appeal Coast Guard decision or action", refs := [⟨UsLaw.Cfr.T33.«s101.420», "", none⟩], quote := "may appeal as described in § 101.420" }] }],
-    worded := [none] }
-
-noncomputable def c_s106_200 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "a", some 0⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure facility operates in compliance with this part", quote := "must ensure that the OCS facility" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b/1", some 2⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "define security organizational structure and provide needed support", quote := "Define the security organizational structure for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b/2", some 3⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "designate in writing CSO and FSO and contact methods", quote := "Designate in writing, by name or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b/3", some 4⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure Facility Security Assessment is conducted", quote := "Ensure that a Facility Security Assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b/4", some 5⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure development and submission of Facility Security Plan", quote := "Ensure the development and submission for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b/5", some 6⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure facility operates in compliance with approved FSP", quote := "Ensure that the OCS facility operates" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b/6", some 7⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure TWIC Program is properly implemented", refs := [⟨UsLaw.Cfr.T33.«s106.200», "b/6/i", some 8⟩, ⟨UsLaw.Cfr.T33.«s106.200», "b/6/ii", some 9⟩], quote := "Ensure that the TWIC Program is" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b/6/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b/6/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b/7", some 10⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure coordination of security issues including DoS execution", quote := "Ensure that adequate coordination of security" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b/8", some 11⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "implement MARSEC increase security measures within 12 hours", when := "within 12 hours of notification", quote := "Ensure, within 12 hours of notification" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b/9", some 12⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure security breaches and incidents are reported", quote := "Ensure all breaches of security and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b/10", some 13⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure consistency between security and safety requirements", quote := "Ensure consistency between security requirements and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b/11", some 14⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "inform facility personnel of TWIC responsibilities and obligations", quote := "Inform OCS facility personnel of their" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b/12", some 15⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure protocols for lost/damaged/stolen/pending TWICs are in place", refs := [⟨UsLaw.Cfr.T33.«s101.550», "", none⟩], quote := "Ensure that protocols consistent with § 101.550" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.200», "b/13", some 16⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure protocols for new hires with pending TWICs", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T33.«s106.262», "", none⟩], quote := "ensure that protocols consistent with § 106.262" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s106_205 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "a/1", some 1⟩, rules := [{ kind := .permission, who := "OCS facility owner or operator", what := "designate single or multiple CSOs", quote := "may designate a single CSO for" },
-        { kind := .duty, who := "OCS facility owner or operator", what := "clearly identify OCS facilities for each CSO", cond := ["designating more than one CSO"], quote := "must clearly identify the OCS facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "a/2", some 2⟩, rules := [{ kind := .permission, who := "CSO", what := "perform other duties including FSO", cond := ["able to perform CSO duties"], quote := "may perform other duties within the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "a/3", some 3⟩, rules := [{ kind := .permission, who := "CSO", what := "delegate duties required by this part", quote := "may delegate duties required by this" },
-        { kind := .effect, who := "CSO", what := "remains responsible for performance of delegated duties", quote := "remains responsible for the performance of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "a/4", some 4⟩, rules := [{ kind := .duty, who := "CSO", what := "maintain a TWIC", quote := "must maintain a TWIC." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "b", some 5⟩, rules := [{ kind := .duty, who := "CSO", what := "have general knowledge through training or experience in items", refs := [⟨UsLaw.Cfr.T33.«s106.205», "b/1", some 6⟩, ⟨UsLaw.Cfr.T33.«s106.205», "b/2", some 7⟩, ⟨UsLaw.Cfr.T33.«s106.205», "b/3", some 8⟩, ⟨UsLaw.Cfr.T33.«s106.205», "b/4", some 9⟩, ⟨UsLaw.Cfr.T33.«s106.205», "b/5", some 10⟩, ⟨UsLaw.Cfr.T33.«s106.205», "b/6", some 11⟩, ⟨UsLaw.Cfr.T33.«s106.205», "b/7", some 12⟩], quote := "must have general knowledge, through training" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "b/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "b/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "b/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "b/7", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "c", some 13⟩, rules := [{ kind := .duty, who := "CSO", what := "have general knowledge in specified topics as appropriate", refs := [⟨UsLaw.Cfr.T33.«s106.205», "c/1", some 14⟩, ⟨UsLaw.Cfr.T33.«s106.205», "c/2", some 15⟩, ⟨UsLaw.Cfr.T33.«s106.205», "c/3", some 16⟩, ⟨UsLaw.Cfr.T33.«s106.205», "c/4", some 17⟩, ⟨UsLaw.Cfr.T33.«s106.205», "c/5", some 18⟩, ⟨UsLaw.Cfr.T33.«s106.205», "c/6", some 19⟩, ⟨UsLaw.Cfr.T33.«s106.205», "c/7", some 20⟩, ⟨UsLaw.Cfr.T33.«s106.205», "c/8", some 21⟩, ⟨UsLaw.Cfr.T33.«s106.205», "c/9", some 22⟩, ⟨UsLaw.Cfr.T33.«s106.205», "c/10", some 23⟩, ⟨UsLaw.Cfr.T33.«s106.205», "c/11", some 24⟩, ⟨UsLaw.Cfr.T33.«s106.205», "c/12", some 25⟩, ⟨UsLaw.Cfr.T33.«s106.205», "c/13", some 26⟩], quote := "must have general knowledge, through training" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "c/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "c/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "c/3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "c/4", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "c/5", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "c/6", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "c/7", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "c/8", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "c/9", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "c/10", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "c/11", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "c/12", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "c/13", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "d", some 27⟩, rules := [{ kind := .duty, who := "CSO", what := "perform specified security responsibilities for each facility", refs := [⟨UsLaw.Cfr.T33.«s106.205», "d/1", some 28⟩, ⟨UsLaw.Cfr.T33.«s106.205», "d/2", some 29⟩, ⟨UsLaw.Cfr.T33.«s106.205», "d/3", some 30⟩, ⟨UsLaw.Cfr.T33.«s106.205», "d/4", some 31⟩, ⟨UsLaw.Cfr.T33.«s106.205», "d/5", some 32⟩, ⟨UsLaw.Cfr.T33.«s106.205», "d/6", some 33⟩, ⟨UsLaw.Cfr.T33.«s106.205», "d/7", some 34⟩, ⟨UsLaw.Cfr.T33.«s106.205», "d/8", some 35⟩, ⟨UsLaw.Cfr.T33.«s106.205», "d/9", some 36⟩, ⟨UsLaw.Cfr.T33.«s106.205», "d/10", some 37⟩, ⟨UsLaw.Cfr.T33.«s106.205», "d/11", some 38⟩, ⟨UsLaw.Cfr.T33.«s106.205», "d/12", some 39⟩, ⟨UsLaw.Cfr.T33.«s106.205», "d/13", some 40⟩], quote := "the CSO must:" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "d/1", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "d/2", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "d/3", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "d/4", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "d/5", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "d/6", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "d/7", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "d/8", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "d/9", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "d/10", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "d/11", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "d/12", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.205», "d/13", some 40⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
-
-noncomputable def c_s106_210 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "a/1", some 1⟩, rules := [{ kind := .permission, who := "FSO", what := "perform other duties within organization", cond := ["able to perform FSO duties"], quote := "may perform other duties within the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "a/2", some 2⟩, rules := [{ kind := .permission, who := "FSO", what := "serve as FSO for multiple proximate OCS facilities", quote := "may serve as the FSO for" },
-        { kind := .duty, who := "OCS facility owner or operator", what := "list each facility name in each FSP", cond := ["person serves as FSO for multiple facilities"], quote := "must be listed in the Facility" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "a/3", some 3⟩, rules := [{ kind := .permission, who := "FSO", what := "assign security duties to other personnel", quote := "may assign security duties to other" },
-        { kind := .effect, who := "FSO", what := "remains responsible for assigned security duties", quote := "remains responsible for these duties." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "a/4", some 4⟩, rules := [{ kind := .duty, who := "FSO", what := "maintain a TWIC", quote := "must maintain a TWIC." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "b", some 5⟩, rules := [{ kind := .duty, who := "FSO", what := "have general knowledge through training or experience", refs := [⟨UsLaw.Cfr.T33.«s106.205», "b", some 5⟩, ⟨UsLaw.Cfr.T33.«s106.205», "c", some 13⟩, ⟨UsLaw.Cfr.T33.«s106.210», "b/2", some 7⟩, ⟨UsLaw.Cfr.T33.«s106.210», "b/3", some 8⟩, ⟨UsLaw.Cfr.T33.«s106.210», "b/4", some 9⟩], quote := "must have general knowledge, through training" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "b/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c", some 10⟩, rules := [{ kind := .duty, who := "FSO", what := "perform specified responsibilities for each designated facility", refs := [⟨UsLaw.Cfr.T33.«s106.210», "c/1", some 11⟩, ⟨UsLaw.Cfr.T33.«s106.210», "c/2", some 12⟩, ⟨UsLaw.Cfr.T33.«s106.210», "c/3", some 13⟩, ⟨UsLaw.Cfr.T33.«s106.210», "c/4", some 14⟩, ⟨UsLaw.Cfr.T33.«s106.210», "c/5", some 15⟩, ⟨UsLaw.Cfr.T33.«s106.210», "c/6", some 16⟩, ⟨UsLaw.Cfr.T33.«s106.210», "c/7", some 17⟩, ⟨UsLaw.Cfr.T33.«s106.210», "c/8", some 18⟩, ⟨UsLaw.Cfr.T33.«s106.210», "c/9", some 19⟩, ⟨UsLaw.Cfr.T33.«s106.210», "c/10", some 20⟩, ⟨UsLaw.Cfr.T33.«s106.210», "c/11", some 21⟩, ⟨UsLaw.Cfr.T33.«s106.210», "c/12", some 22⟩, ⟨UsLaw.Cfr.T33.«s106.210», "c/13", some 23⟩, ⟨UsLaw.Cfr.T33.«s106.210», "c/14", some 24⟩, ⟨UsLaw.Cfr.T33.«s106.210», "c/15", some 25⟩], quote := "the FSO must, for each" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c/5", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c/6", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c/7", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c/8", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c/9", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c/10", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c/11", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c/12", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c/13", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c/14", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.210», "c/15", some 25⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s106_215 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.215»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.215», "", none⟩, rules := [{ kind := .duty, who := "company and OCS facility personnel with security duties", what := "maintain a TWIC", quote := "must maintain a TWIC," },
-        { kind := .duty, who := "company and OCS facility personnel with security duties", what := "have knowledge through training or experience in specified topics", refs := [⟨UsLaw.Cfr.T33.«s106.215», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s106.215», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s106.215», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s106.215», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s106.215», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s106.215», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s106.215», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s106.215», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s106.215», "i", some 8⟩, ⟨UsLaw.Cfr.T33.«s106.215», "j", some 9⟩, ⟨UsLaw.Cfr.T33.«s106.215», "k", some 10⟩, ⟨UsLaw.Cfr.T33.«s106.215», "l", some 11⟩, ⟨UsLaw.Cfr.T33.«s106.215», "m", some 12⟩], quote := "must have knowledge, through training or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.215», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.215», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.215», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.215», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.215», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.215», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.215», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.215», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.215», "i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.215», "j", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.215», "k", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.215», "l", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.215», "m", some 12⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s106_220 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.220», "", none⟩, rules := [{ kind := .duty, who := "all other OCS facility personnel", what := "have knowledge through training or experience in specified topics", refs := [⟨UsLaw.Cfr.T33.«s106.220», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s106.220», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s106.220», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s106.220», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s106.220», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s106.220», "f", some 5⟩], quote := "must have knowledge, through training or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.220», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.220», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.220», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.220», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.220», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.220», "f", some 5⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s106_225 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.225»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.225», "a/1", some 1⟩, rules := [{ kind := .duty, who := "OCS facility", what := "test proficiency and FSP implementation through drills and exercises", quote := "Drills and exercises must test the proficiency" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.225», "a/2", some 2⟩, rules := [{ kind := .permission, who := "OCS facility", what := "satisfy drill or exercise with measures from MARSEC Level increase", cond := ["FSO reports attainment to District Commander"], quote := "may be satisfied with the implementation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.225», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "ensure at least one security drill conducted every 3 months", when := "from date of FSP approval", quote := "FSO must ensure that at least one" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.225», "b/2", some 5⟩, rules := [{ kind := .duty, who := "OCS facility", what := "test individual elements of the FSP in drills", quote := "Drills must test individual elements of the FSP" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.225», "b/3", some 6⟩, rules := [{ kind := .permission, who := "OCS facility", what := "include vessel or vessel personnel in scheduled drill", cond := ["vessel is conducting operations with OCS facility"], quote := "OCS facility may include, but cannot require" },
-        { kind := .prohibition, who := "OCS facility", what := "require vessel or vessel personnel to participate in scheduled drill", cond := ["vessel is conducting operations with OCS facility"], quote := "cannot require, the vessel or vessel personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.225», "c/1", some 8⟩, rules := [{ kind := .duty, who := "OCS facility", what := "conduct exercises at least once per calendar year", when := "from date of FSP approval; no more than 18 months between", quote := "exercises must be conducted at least once" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.225», "c/2", some 9⟩, rules := [{ kind := .permission, who := "OCS facility", what := "conduct exercises as full scale, tabletop, combined, or combination", refs := [⟨UsLaw.Cfr.T33.«s106.225», "c/2/i", some 10⟩, ⟨UsLaw.Cfr.T33.«s106.225», "c/2/ii", some 11⟩, ⟨UsLaw.Cfr.T33.«s106.225», "c/2/iii", some 12⟩, ⟨UsLaw.Cfr.T33.«s106.225», "c/2/iv", some 13⟩], quote := "Exercises may be:" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.225», "c/2/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.225», "c/2/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.225», "c/2/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.225», "c/2/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.225», "c/3", some 14⟩, rules := [{ kind := .permission, who := "OCS facility", what := "conduct facility-specific exercises or participate in cooperative program", quote := "Exercises may be facility-specific or part of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.225», "c/4", some 15⟩, rules := [{ kind := .duty, who := "OCS facility", what := "test communication, notification, coordination, resource availability, and response", quote := "Each exercise must test communication and notification" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.225», "c/5", some 16⟩, rules := [{ kind := .duty, who := "OCS facility", what := "include substantial and active participation of personnel in exercises", quote := "must include substantial and active participation" },
-        { kind := .permission, who := "OCS facility", what := "include governmental authorities and vessels in exercises", quote := "may include governmental authorities and vessels depending" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s106_230 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.230», "a", some 0⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "keep specified records for at least 2 years", exc := ["otherwise specified in this section"], refs := [⟨UsLaw.Cfr.T33.«s106.230», "b", some 1⟩], quote := "FSO) must keep records of the activities" },
-        { kind := .duty, who := "Facility Security Officer", what := "make records available to Coast Guard upon request", quote := "make them available to the Coast Guard" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.230», "b", some 1⟩, rules := [{ kind := .permission, who := "Facility Security Officer", what := "keep required records in electronic format", quote := "Records required by this section may be kept" },
-        { kind := .duty, who := "Facility Security Officer", what := "protect electronic records against unauthorized access, deletion, destruction, amendment, disclosure", cond := ["kept in an electronic format"], quote := "they must be protected against unauthorized access" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.230», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "record date, duration, description, and attendees for training", refs := [⟨UsLaw.Cfr.T33.«s106.215», "", none⟩], quote := "date of each session, duration of session" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.230», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "record date, description, participants, and lessons learned for drills/exercises", quote := "date held, a description of the drill" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.230», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "record date, time, location, description, reporter, and response for incidents", quote := "Date and time of occurrence, location within" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.230», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "record date, time of notification, and compliance time for MARSEC changes", quote := "Date and time of the notification received" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.230», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "record date, time, and specific equipment for maintenance, calibration, testing", quote := "record the date and time, and the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.230», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "record threat details, communication, reporter, description, and response", quote := "Date and time of occurrence, how the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.230», "b/7", some 8⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "keep copy of each DoS for at least 90 days", when := "after end of effective period", quote := "copy of each DoS for at least 90 days" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.230», "b/8", some 9⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "keep certified letter stating date annual FSP audit conducted", quote := "letter certified by the FSO stating the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s106_235 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.235»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.235», "a", some 0⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure facility operates in compliance with MARSEC Level requirements", quote := "owner or operator must ensure the OCS" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.235», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.235», "b/1", some 2⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "notify operating and arriving vessels of MARSEC increase and revise DoS", when := "notified of MARSEC Level increase", refs := [⟨UsLaw.Cfr.T33.«s106.250», "", none⟩], quote := "vessels scheduled to arrive at the OCS" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.235», "b/2", some 3⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "comply with required additional security measures within 12 hours", when := "notified of MARSEC Level increase", quote := "complies with the required additional security measures" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.235», "b/3", some 4⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "report compliance or noncompliance to cognizant District Commander", when := "notified of MARSEC Level increase", quote := "reports compliance or noncompliance to the cognizant" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.235», "c", some 5⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "inform personnel of threats, reporting procedures, and vigilance", cond := ["at MARSEC Level 2 or 3"], quote := "FSO) must inform all OCS facility" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.235», "d", some 6⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "inform District Commander and obtain approval before interfacing or continuing", cond := ["facility is not in compliance with section"], quote := "must so inform the cognizant District Commander" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s106_240 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.240»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.240», "a", some 0⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "have means to effectively notify personnel of security condition changes", quote := "FSO) must have a means to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.240», "b", some 1⟩, rules := [{ kind := .duty, who := "OCS facility", what := "maintain systems allowing continuous communications among facility, vessels, and authorities", quote := "Communication systems and procedures must allow effective" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.240», "c", some 2⟩, rules := [{ kind := .duty, who := "OCS facility", what := "provide backup means for internal and external communications", quote := "communications systems must have a backup means" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s106_245 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.245»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.245», "", none⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure measures for interfacing with vessels at all MARSEC Levels", quote := "owner or operator must ensure that there" }] }],
-    worded := [none] }
-
-noncomputable def c_s106_250 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.250», "a", some 0⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure procedures established for requesting and handling DoS requests", quote := "owner or operator must ensure procedures are" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.250», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.250», "b/1", some 2⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure FSO coordinates and agrees upon DoS with vessel representative", cond := ["MARSEC Level 1", "interfacing with manned vessel carrying CDC in bulk"], when := "prior to arrival of vessel", quote := "ensure the Facility Security Officer (FSO) and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.250», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "sign written DoS with vessel representative", cond := ["MARSEC Level 1", "interfacing with manned vessel carrying CDC in bulk"], when := "upon arrival of vessel", quote := "FSO and Master, VSO, or their" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.250», "c", some 4⟩, rules := [{ kind := .prohibition, who := "OCS facility", what := "embark, disembark, or transfer stores or supplies before DoS is signed", quote := "Neither the OCS facility nor the vessel" },
-        { kind := .prohibition, who := "vessel", what := "embark, disembark, or transfer stores or supplies before DoS is signed", quote := "Neither the OCS facility nor the vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.250», "d", some 5⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "sign and implement DoSs for interfacing manned vessels", cond := ["MARSEC Level 2 or 3", "vessel subject to 33 CFR part 104"], refs := [⟨UsLaw.Cfr.T33.«s106.250», "b/1", some 2⟩, ⟨UsLaw.Cfr.T33.«s106.250», "b/2", some 3⟩], quote := "must sign and implement DoSs as required" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.250», "e", some 6⟩, rules := [{ kind := .permission, who := "Facility Security Officer", what := "implement continuing DoS for multiple visits with same vessel", cond := ["MARSEC Level 1 or 2", "conditions met"], refs := [⟨UsLaw.Cfr.T33.«s106.250», "e/1", some 7⟩, ⟨UsLaw.Cfr.T33.«s106.250», "e/2", some 8⟩, ⟨UsLaw.Cfr.T33.«s106.250», "e/3", some 9⟩], quote := "may implement a continuing DoS for multiple" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.250», "e/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.250», "e/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.250», "e/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.250», "f", some 10⟩, rules := [{ kind := .effect, who := "continuing DoS", what := "void upon increase of MARSEC Level beyond that in DoS", when := "MARSEC Level increases beyond DoS level", quote := "the continuing DoS is void and a" },
-        { kind := .duty, who := "OCS facility", what := "execute new DoS in accordance with section", when := "MARSEC Level increases beyond DoS level", quote := "new DoS must be executed in accordance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s106_255 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.255»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.255», "a", some 0⟩, rules := [{ kind := .duty, who := "OCS facility", what := "maintain security systems and equipment per manufacturers' recommendations", quote := "Security systems and equipment must be in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.255», "b", some 1⟩, rules := [{ kind := .duty, who := "OCS facility", what := "regularly test systems, correct deficiencies promptly, and record results", refs := [⟨UsLaw.Cfr.T33.«s106.230», "b/5", some 6⟩], quote := "Security systems must be regularly tested in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.255», "c", some 2⟩, rules := [{ kind := .duty, who := "OCS facility", what := "include procedures for system and equipment failures in FSP", quote := "FSP) must include procedures for identifying" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s106_258 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.258»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.258», "", none⟩, rules := [{ kind := .effect, who := "OCS facilities", what := "not considered Risk Group A for purposes of subchapter", scope := "33 CFR subchapter H", quote := "no OCS facilities are considered Risk Group" }] }],
-    worded := [none] }
-
-noncomputable def c_s106_260 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.260»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "a", some 0⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure implementation of security measures for access control", refs := [⟨UsLaw.Cfr.T33.«s106.260», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s106.260», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s106.260», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s106.260», "a/4", some 4⟩], quote := "owner or operator must ensure the implementation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "b", some 5⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure access locations, restrictions, identity means, and procedures specified", refs := [⟨UsLaw.Cfr.T33.«s106.260», "b/1", some 6⟩, ⟨UsLaw.Cfr.T33.«s106.260», "b/2", some 7⟩, ⟨UsLaw.Cfr.T33.«s106.260», "b/3", some 8⟩, ⟨UsLaw.Cfr.T33.«s106.260», "b/4", some 9⟩], quote := "owner or operator must ensure that the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "b/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "c", some 10⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "establish frequency of application of access controls in approved FSP", quote := "establish in the approved Facility Security Plan" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "d", some 11⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure implementation of MARSEC Level 1 access control measures", refs := [⟨UsLaw.Cfr.T33.«s106.260», "d/1", some 12⟩, ⟨UsLaw.Cfr.T33.«s106.260», "d/2", some 13⟩, ⟨UsLaw.Cfr.T33.«s106.260», "d/3", some 14⟩, ⟨UsLaw.Cfr.T33.«s106.260», "d/4", some 17⟩, ⟨UsLaw.Cfr.T33.«s106.260», "d/5", some 18⟩, ⟨UsLaw.Cfr.T33.«s106.260», "d/6", some 19⟩, ⟨UsLaw.Cfr.T33.«s106.260», "d/7", some 20⟩, ⟨UsLaw.Cfr.T33.«s106.260», "d/8", some 21⟩, ⟨UsLaw.Cfr.T33.«s106.260», "d/9", some 22⟩, ⟨UsLaw.Cfr.T33.«s106.260», "d/10", some 23⟩, ⟨UsLaw.Cfr.T33.«s106.260», "d/11", some 24⟩], quote := "ensure the following security measures are implemented" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "d/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "d/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "d/3", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "d/3/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "d/3/ii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "d/4", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "d/5", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "d/6", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "d/7", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "d/8", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "d/9", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "d/10", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "d/11", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "e", some 25⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure implementation of approved FSP MARSEC Level 2 security measures", refs := [⟨UsLaw.Cfr.T33.«s106.260», "e/1", some 26⟩, ⟨UsLaw.Cfr.T33.«s106.260», "e/2", some 27⟩, ⟨UsLaw.Cfr.T33.«s106.260», "e/3", some 28⟩, ⟨UsLaw.Cfr.T33.«s106.260», "e/4", some 29⟩, ⟨UsLaw.Cfr.T33.«s106.260», "e/5", some 30⟩], quote := "ensure the implementation of additional security measures," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "e/1", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "e/2", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "e/3", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "e/4", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "e/5", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "f", some 31⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure implementation of approved FSP MARSEC Level 3 security measures", refs := [⟨UsLaw.Cfr.T33.«s106.260», "f/1", some 32⟩, ⟨UsLaw.Cfr.T33.«s106.260», "f/2", some 33⟩, ⟨UsLaw.Cfr.T33.«s106.260», "f/3", some 34⟩, ⟨UsLaw.Cfr.T33.«s106.260», "f/4", some 35⟩, ⟨UsLaw.Cfr.T33.«s106.260», "f/5", some 36⟩, ⟨UsLaw.Cfr.T33.«s106.260», "f/6", some 37⟩, ⟨UsLaw.Cfr.T33.«s106.260», "f/7", some 38⟩, ⟨UsLaw.Cfr.T33.«s106.260», "f/8", some 39⟩, ⟨UsLaw.Cfr.T33.«s106.260», "f/9", some 40⟩], quote := "facility owner or operator must ensure the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "f/1", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "f/2", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "f/3", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "f/4", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "f/5", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "f/6", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "f/7", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "f/8", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.260», "f/9", some 40⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
-
-noncomputable def c_s106_262 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.262»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.262», "a", some 0⟩, rules := [{ kind := .permission, who := "newly-hired OCS facility employee", what := "enter secure areas for up to 30 consecutive calendar days", cond := ["requirements of (b) met", "accompanied by TWIC holder"], amt := "30 days", refs := [⟨UsLaw.Cfr.T33.«s106.262», "b", some 1⟩], quote := "may be granted entry to secure areas" },
-        { kind := .power, who := "Coast Guard COTP", what := "extend access to secure areas for additional 30 days", cond := ["TSA does not act upon TWIC application"], amt := "30 days", quote := "COTP may further extend access to" },
-        { kind := .power, who := "Coast Guard", what := "determine whether practices meet TWIC accompaniment condition", quote := "Coast Guard will determine whether, in particular" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.262», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.262», "b/1", some 2⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "have new hire sign TWIC statement and retain until TWIC received", cond := ["granting entry under paragraph (a)"], refs := [⟨UsLaw.Cfr.T33.«s106.262», "a", some 0⟩], quote := "FSO) must have th enew hire sign" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.262», "b/2", some 3⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "enter specified new hire information into Homeport website", cond := ["granting entry under paragraph (a)"], refs := [⟨UsLaw.Cfr.T33.«s106.262», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s106.262», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T33.«s106.262», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T33.«s106.262», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T33.«s106.262», "b/2/iv", some 7⟩, ⟨UsLaw.Cfr.T33.«s106.262», "b/2/v", some 8⟩], quote := "enters the following information on the new" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.262», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.262», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.262», "b/2/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.262», "b/2/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.262», "b/2/v", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.262», "b/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.262», "b/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.262», "b/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.262», "c", some 12⟩, rules := [{ kind := .exemption, who := "newly-hired employee", what := "section does not apply to CSOs, FSOs, or security duty personnel", quote := "This section does not apply to any" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.262», "d", some 13⟩, rules := [{ kind := .prohibition, who := "newly-hired OCS facility employee", what := "begin working under section until notified initial name check passed", quote := "new hire may not begin working at" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s106_265 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.265»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "a", some 0⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure designation of restricted areas for specified security purposes", refs := [⟨UsLaw.Cfr.T33.«s106.265», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s106.265», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s106.265», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s106.265», "a/4", some 4⟩, ⟨UsLaw.Cfr.T33.«s106.265», "a/5", some 5⟩, ⟨UsLaw.Cfr.T33.«s106.265», "a/6", some 6⟩, ⟨UsLaw.Cfr.T33.«s106.265», "a/7", some 7⟩], quote := "owner or operator must ensure the designation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "b", some 8⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure restricted areas are designated and clearly marked", refs := [⟨UsLaw.Cfr.T33.«s106.265», "b/1", some 9⟩, ⟨UsLaw.Cfr.T33.«s106.265», "b/2", some 10⟩, ⟨UsLaw.Cfr.T33.«s106.265», "b/3", some 11⟩], quote := "ensure restricted areas are designated within the" },
-        { kind := .permission, who := "OCS facility owner or operator", what := "designate entire OCS facility as a restricted area", quote := "may designate the entire OCS facility as" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "b/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "b/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "b/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "b/3/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "b/3/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "b/3/iii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "b/3/iv", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "b/3/v", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "b/3/vi", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "b/3/vii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "c", some 19⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure FSP includes restricted area identification, conditions, extent, times", refs := [⟨UsLaw.Cfr.T33.«s106.265», "c/1", some 20⟩, ⟨UsLaw.Cfr.T33.«s106.265», "c/2", some 21⟩, ⟨UsLaw.Cfr.T33.«s106.265», "c/3", some 22⟩, ⟨UsLaw.Cfr.T33.«s106.265», "c/4", some 23⟩, ⟨UsLaw.Cfr.T33.«s106.265», "c/5", some 24⟩], quote := "ensure that the Facility Security Plan (FSP)" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "c/1", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "c/2", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "c/3", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "c/4", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "c/5", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "d", some 25⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure implementation of MARSEC Level 1 restricted area measures", refs := [⟨UsLaw.Cfr.T33.«s106.265», "d/1", some 26⟩, ⟨UsLaw.Cfr.T33.«s106.265», "d/2", some 27⟩, ⟨UsLaw.Cfr.T33.«s106.265», "d/3", some 28⟩, ⟨UsLaw.Cfr.T33.«s106.265», "d/4", some 29⟩, ⟨UsLaw.Cfr.T33.«s106.265», "d/5", some 30⟩], quote := "ensure the implementation of security measures to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "d/1", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "d/2", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "d/3", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "d/4", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "d/5", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "e", some 31⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure implementation of approved FSP MARSEC Level 2 restricted measures", refs := [⟨UsLaw.Cfr.T33.«s106.265», "e/1", some 32⟩, ⟨UsLaw.Cfr.T33.«s106.265», "e/2", some 33⟩, ⟨UsLaw.Cfr.T33.«s106.265», "e/3", some 34⟩, ⟨UsLaw.Cfr.T33.«s106.265», "e/4", some 35⟩, ⟨UsLaw.Cfr.T33.«s106.265», "e/5", some 36⟩, ⟨UsLaw.Cfr.T33.«s106.265», "e/6", some 37⟩], quote := "also ensure the implementation of additional security" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "e/1", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "e/2", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "e/3", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "e/4", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "e/5", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "e/6", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "f", some 38⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure implementation of approved FSP MARSEC Level 3 restricted measures", refs := [⟨UsLaw.Cfr.T33.«s106.265», "f/1", some 39⟩, ⟨UsLaw.Cfr.T33.«s106.265», "f/2", some 40⟩, ⟨UsLaw.Cfr.T33.«s106.265», "f/3", some 41⟩], quote := "ensure the implementation of additional security measures," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "f/1", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "f/2", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.265», "f/3", some 41⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
-
-noncomputable def c_s106_270 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.270»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.270», "a", some 0⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure security measures implemented for stores and industrial supplies", refs := [⟨UsLaw.Cfr.T33.«s106.270», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s106.270», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s106.270», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s106.270», "a/4", some 4⟩], quote := "owner or operator must ensure that security" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.270», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.270», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.270», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.270», "a/4", some 4⟩, rules := [{ kind := .permission, who := "OCS facility owner or operator", what := "establish standing delivery arrangements with suppliers and routine vessels", quote := "owner or operator may establish and implement" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.270», "b", some 5⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure stores and supplies inspected and verified against order", cond := ["MARSEC Level 1"], refs := [⟨UsLaw.Cfr.T33.«s106.270», "b/1", some 6⟩, ⟨UsLaw.Cfr.T33.«s106.270», "b/2", some 7⟩], quote := "owner or operator must ensure the implementation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.270», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.270», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.270», "c", some 8⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure implementation of approved FSP MARSEC Level 2 delivery measures", refs := [⟨UsLaw.Cfr.T33.«s106.270», "c/1", some 9⟩, ⟨UsLaw.Cfr.T33.«s106.270», "c/2", some 10⟩], quote := "ensure the implementation of additional security measures," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.270», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.270», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.270», "d", some 11⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure implementation of approved FSP MARSEC Level 3 delivery measures", refs := [⟨UsLaw.Cfr.T33.«s106.270», "d/1", some 12⟩, ⟨UsLaw.Cfr.T33.«s106.270», "d/2", some 13⟩, ⟨UsLaw.Cfr.T33.«s106.270», "d/3", some 14⟩], quote := "ensure the implementation of additional security measures," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.270», "d/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.270», "d/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.270», "d/3", some 14⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s106_275 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.275»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "a/1", some 1⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "implement monitoring security measures and maintain continuous monitoring capability", refs := [⟨UsLaw.Cfr.T33.«s106.275», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T33.«s106.275», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T33.«s106.275», "a/1/iii", some 4⟩], quote := "must ensure the implementation of security measures" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "a/2", some 5⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "consider specified lighting factors when establishing lighting level and location", refs := [⟨UsLaw.Cfr.T33.«s106.275», "a/2/i", some 6⟩, ⟨UsLaw.Cfr.T33.«s106.275», "a/2/ii", some 7⟩, ⟨UsLaw.Cfr.T33.«s106.275», "a/2/iii", some 8⟩], quote := "The following must be considered when establishing" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "a/2/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "a/2/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "a/2/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "b", some 9⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "implement monitoring security measures at MARSEC Level 1", when := "MARSEC Level 1", refs := [⟨UsLaw.Cfr.T33.«s106.275», "b/1", some 10⟩, ⟨UsLaw.Cfr.T33.«s106.275», "b/2", some 11⟩, ⟨UsLaw.Cfr.T33.«s106.275», "b/3", some 12⟩, ⟨UsLaw.Cfr.T33.«s106.275», "b/4", some 13⟩, ⟨UsLaw.Cfr.T33.«s106.275», "b/5", some 14⟩], quote := "the OCS facility owner or operator must ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "b/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "b/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "b/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "b/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "b/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "c", some 15⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "implement additional monitoring measures specified in approved FSP", when := "MARSEC Level 2", refs := [⟨UsLaw.Cfr.T33.«s106.275», "c/1", some 16⟩, ⟨UsLaw.Cfr.T33.«s106.275», "c/2", some 17⟩, ⟨UsLaw.Cfr.T33.«s106.275», "c/3", some 18⟩, ⟨UsLaw.Cfr.T33.«s106.275», "c/4", some 19⟩], quote := "must also ensure the implementation of additional" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "c/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "c/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "c/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "c/4", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "d", some 20⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "implement additional monitoring measures specified in approved FSP", when := "MARSEC Level 3", refs := [⟨UsLaw.Cfr.T33.«s106.275», "d/1", some 21⟩, ⟨UsLaw.Cfr.T33.«s106.275», "d/2", some 22⟩, ⟨UsLaw.Cfr.T33.«s106.275», "d/3", some 23⟩, ⟨UsLaw.Cfr.T33.«s106.275», "d/4", some 24⟩, ⟨UsLaw.Cfr.T33.«s106.275», "d/5", some 25⟩], quote := "must ensure the implementation of additional security measures" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "d/1", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "d/2", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "d/3", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "d/4", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.275», "d/5", some 25⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s106_280 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.280»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.280», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.280», "a", some 0⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure FSO and security personnel can respond to security threats", quote := "ensure the Facility Security Officer (FSO) and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.280», "b", some 1⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure FSO and security personnel can deny facility access", exc := ["responding to an emergency"], quote := "Deny access to the OCS facility" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.280», "c", some 2⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure FSO and security personnel can evacuate OCS facility", quote := "Evacuate the OCS facility in case" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.280», "d", some 3⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure FSO and security personnel can report security incidents", refs := [⟨UsLaw.Cfr.T33.«s101.305», "", none⟩], quote := "Report security incidents as required in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.280», "e", some 4⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure FSO and security personnel brief personnel on threats", quote := "Brief all OCS facility personnel on possible" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.280», "f", some 5⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure FSO and security personnel secure non-critical operations", quote := "Secure non-critical operations in order to" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s106_300 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "a", some 0⟩, rules := [{ kind := .definition, who := "Facility Security Assessment", what := "written document based on background info, survey, and analysis", quote := "The Facility Security Assessment (FSA) is" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "b", some 1⟩, rules := [{ kind := .permission, who := "OCS facility owner or operator", what := "perform and apply single FSA to multiple OCS facilities", cond := ["they share physical characteristics, location, and operations"], quote := "A single FSA may be performed and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "c", some 2⟩, rules := [{ kind := .permission, who := "OCS facility owner or operator", what := "use third parties in any aspect of FSA", cond := ["third parties have appropriate skills", "CSO reviews and accepts work"], quote := "Third parties may be used in any" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "d", some 3⟩, rules := [{ kind := .duty, who := "person involved in an FSA", what := "maintain ability to draw upon expert assistance in specified areas", refs := [⟨UsLaw.Cfr.T33.«s106.300», "d/1", some 4⟩, ⟨UsLaw.Cfr.T33.«s106.300», "d/2", some 5⟩, ⟨UsLaw.Cfr.T33.«s106.300», "d/3", some 6⟩, ⟨UsLaw.Cfr.T33.«s106.300», "d/4", some 7⟩, ⟨UsLaw.Cfr.T33.«s106.300», "d/5", some 8⟩, ⟨UsLaw.Cfr.T33.«s106.300», "d/6", some 9⟩, ⟨UsLaw.Cfr.T33.«s106.300», "d/7", some 10⟩, ⟨UsLaw.Cfr.T33.«s106.300», "d/8", some 11⟩, ⟨UsLaw.Cfr.T33.«s106.300», "d/9", some 12⟩, ⟨UsLaw.Cfr.T33.«s106.300», "d/10", some 13⟩, ⟨UsLaw.Cfr.T33.«s106.300», "d/11", some 14⟩, ⟨UsLaw.Cfr.T33.«s106.300», "d/12", some 15⟩, ⟨UsLaw.Cfr.T33.«s106.300», "d/13", some 16⟩], quote := "must be able to draw upon expert" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "d/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "d/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "d/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "d/7", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "d/8", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "d/9", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "d/10", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "d/11", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "d/12", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.300», "d/13", some 16⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s106_305 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a", some 0⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "provide specified background information to assessment conductors", refs := [⟨UsLaw.Cfr.T33.«s106.305», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s106.305», "a/2", some 10⟩, ⟨UsLaw.Cfr.T33.«s106.305», "a/3", some 11⟩, ⟨UsLaw.Cfr.T33.«s106.305», "a/4", some 12⟩, ⟨UsLaw.Cfr.T33.«s106.305», "a/5", some 13⟩, ⟨UsLaw.Cfr.T33.«s106.305», "a/6", some 14⟩, ⟨UsLaw.Cfr.T33.«s106.305», "a/7", some 15⟩, ⟨UsLaw.Cfr.T33.«s106.305», "a/8", some 16⟩], quote := "must ensure that the following background information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/1/v", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/1/vi", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/1/vii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/1/viii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/6", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/7", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "a/8", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "b", some 17⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure on-scene survey of each OCS facility is conducted", refs := [⟨UsLaw.Cfr.T33.«s106.305», "a", some 0⟩], quote := "must ensure that an on-scene survey" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c", some 18⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure CSO analyzes background information and survey and provides recommendations", refs := [⟨UsLaw.Cfr.T33.«s106.305», "c/1", some 19⟩, ⟨UsLaw.Cfr.T33.«s106.305», "c/2", some 30⟩, ⟨UsLaw.Cfr.T33.«s106.305», "c/3", some 36⟩, ⟨UsLaw.Cfr.T33.«s106.305», "c/4", some 37⟩, ⟨UsLaw.Cfr.T33.«s106.305», "c/5", some 38⟩, ⟨UsLaw.Cfr.T33.«s106.305», "c/6", some 39⟩, ⟨UsLaw.Cfr.T33.«s106.305», "c/7", some 40⟩], quote := "must ensure that the Company Security Officer" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/1/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/1/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/1/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/1/iv", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/1/v", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/1/vi", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/1/vii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/1/viii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/1/ix", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/1/x", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/2", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/2/i", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/2/ii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/2/iii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/2/iv", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/2/v", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/3", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/4", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/5", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/6", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "c/7", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/1", some 42⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure written FSA report is prepared and included in FSP", refs := [⟨UsLaw.Cfr.T33.«s106.305», "d/1/i", some 43⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/1/ii", some 44⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/1/iii", some 45⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/1/iv", some 46⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/1/v", some 47⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/1/vi", some 48⟩], quote := "must ensure that a written FSA report" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/1/i", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/1/ii", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/1/iii", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/1/iv", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/1/v", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/1/vi", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/2", some 49⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "describe specified elements within OCS facility in FSA report", refs := [⟨UsLaw.Cfr.T33.«s106.305», "d/2/i", some 50⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/2/ii", some 51⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/2/iii", some 52⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/2/iv", some 53⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/2/v", some 54⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/2/vi", some 55⟩], quote := "A FSA report must describe the following" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/2/i", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/2/ii", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/2/iii", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/2/iv", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/2/v", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/2/vi", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/3", some 56⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "list persons, activities, services, operations to protect in report", refs := [⟨UsLaw.Cfr.T33.«s106.305», "d/3/i", some 57⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/3/ii", some 58⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/3/iii", some 59⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/3/iv", some 60⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/3/v", some 61⟩], quote := "The FSA report must list the persons" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/3/i", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/3/ii", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/3/iii", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/3/iv", some 60⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/3/v", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/4", some 62⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "account for vulnerabilities in specified areas in FSA report", refs := [⟨UsLaw.Cfr.T33.«s106.305», "d/4/i", some 63⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/4/ii", some 64⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/4/iii", some 65⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/4/iv", some 66⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/4/v", some 67⟩], quote := "The FSA report must account for any" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/4/i", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/4/ii", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/4/iii", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/4/iv", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/4/v", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/5", some 68⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "discuss and evaluate key measures and operations in report", refs := [⟨UsLaw.Cfr.T33.«s106.305», "d/5/i", some 69⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/5/ii", some 70⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/5/iii", some 71⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/5/iv", some 72⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/5/v", some 73⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/5/vi", some 74⟩, ⟨UsLaw.Cfr.T33.«s106.305», "d/5/vii", some 75⟩], quote := "must discuss and evaluate key OCS facility" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/5/i", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/5/ii", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/5/iii", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/5/iv", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/5/v", some 73⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/5/vi", some 74⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "d/5/vii", some 75⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.305», "e", some 76⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "protect FSA, FSA report, and FSP from unauthorized disclosure", quote := "must be protected from unauthorized access or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76] }
-
-noncomputable def c_s106_310 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.310», "a", some 0⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "submit completed FSA report with FSP", refs := [⟨UsLaw.Cfr.T33.«s106.410», "", none⟩], quote := "must be submitted with the Facility Security" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.310», "b", some 1⟩, rules := [{ kind := .permission, who := "OCS facility owner or operator", what := "submit report containing FSA for multiple OCS facilities", cond := ["facilities share physical characteristics, location, and operations"], quote := "may generate and submit a report that" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.310», "c", some 2⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "review and validate FSA and update FSA report upon submission", when := "FSP submitted for reapproval or revisions", quote := "The FSA must be reviewed and validated" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s106_400 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.400»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.400», "a", some 0⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure designated FSO develops and implements FSP", refs := [⟨UsLaw.Cfr.T33.«s106.400», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s106.400», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s106.400», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s106.400», "a/4", some 4⟩, ⟨UsLaw.Cfr.T33.«s106.400», "a/5", some 5⟩], quote := "must ensure the FSO develops and implements" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.400», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.400», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.400», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.400», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.400», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.400», "b", some 6⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "submit FSP for approval to cognizant District Commander", quote := "The FSP must be submitted for approval" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.400», "c", some 7⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "protect FSP in accordance with sensitive security information rules", quote := "must be protected in accordance with 49" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.400», "d", some 8⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "maintain procedures preventing unauthorized deletion, destruction, or amendment", cond := ["FSP is kept in electronic format"], quote := "procedures must be in place to prevent" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s126.28», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.28», "a/1", some 1⟩, rules := [{ kind := .duty, who := "handler", what := "mark outside containers with shipping name", quote := "outside containers shall be marked with" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.28», "a/2", some 2⟩, rules := [{ kind := .duty, who := "facility", what := "ventilate building used for storage", quote := "of such construction as to afford" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.28», "a/3", some 3⟩, rules := [{ kind := .duty, who := "facility", what := "store away from electric wiring and heat", quote := "safe distance from electric wiring, steam" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.28», "a/4", some 4⟩, rules := [{ kind := .duty, who := "facility", what := "separate storage by fire wall or 30ft", amt := ">= 30 ft", quote := "separated by a fire resistant wall" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.28», "a/5", some 5⟩, rules := [{ kind := .duty, who := "facility", what := "store in clean area with moisture barrier", quote := "clean area upon clean wood dunnage" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.28», "a/6", some 6⟩, rules := [{ kind := .duty, who := "handler", what := "promptly clean up and flush spilled material", quote := "Any spilled material shall be promptly" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.28», "a/7", some 7⟩, rules := [{ kind := .duty, who := "facility", what := "maintain abundant firefighting water readily available", quote := "abundance of water for firefighting shall" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.28», "a/8", some 8⟩, rules := [{ kind := .duty, who := "facility", what := "eliminate or plug open drains and pits", quote := "drains, traps, pits or pockets which" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s106_405 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.405»,
+noncomputable def c_s126_29 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.29»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a", some 0⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "ensure FSP contains specified sections or an index", refs := [⟨UsLaw.Cfr.T33.«s106.405», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s106.405», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s106.405», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s106.405», "a/4", some 4⟩, ⟨UsLaw.Cfr.T33.«s106.405», "a/5", some 5⟩, ⟨UsLaw.Cfr.T33.«s106.405», "a/6", some 6⟩, ⟨UsLaw.Cfr.T33.«s106.405», "a/7", some 7⟩, ⟨UsLaw.Cfr.T33.«s106.405», "a/8", some 8⟩, ⟨UsLaw.Cfr.T33.«s106.405», "a/9", some 9⟩, ⟨UsLaw.Cfr.T33.«s106.405», "a/10", some 10⟩, ⟨UsLaw.Cfr.T33.«s106.405», "a/11", some 11⟩, ⟨UsLaw.Cfr.T33.«s106.405», "a/12", some 12⟩, ⟨UsLaw.Cfr.T33.«s106.405», "a/13", some 13⟩, ⟨UsLaw.Cfr.T33.«s106.405», "a/14", some 14⟩, ⟨UsLaw.Cfr.T33.«s106.405», "a/15", some 15⟩, ⟨UsLaw.Cfr.T33.«s106.405», "a/16", some 16⟩], quote := "must ensure that the FSP consists of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/10", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/11", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/12", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/13", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/14", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/15", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "a/16", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.405», "b", some 17⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "describe in detail how subpart B requirements will be met", quote := "The FSP must describe in detail how" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+      { loc := ⟨UsLaw.Cfr.T33.«s126.29», "a", some 0⟩, rules := [{ kind := .duty, who := "facility and vessel personnel", what := "obey COTP orders regarding dangerous cargo", quote := "all directions, instructions, and orders" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.29», "b", some 1⟩, rules := [{ kind := .duty, who := "owner, master, or operator", what := "report discharge of dangerous liquid commodities immediately", quote := "immediately reported to the Captain of" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s106_410 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.410»,
+noncomputable def c_s126_3 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.410», "a", some 0⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "submit FSP copy with certification letter or submit ASP letter", refs := [⟨UsLaw.Cfr.T33.«s106.410», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s106.410», "a/2", some 2⟩], quote := "The owner or operator of each OCS" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.410», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.410», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.410», "b", some 3⟩, rules := [{ kind := .duty, who := "owner or operator of OCS facility not in service by 2003-12-31", what := "comply with paragraph (a) 60 days before beginning operations", when := "60 days prior to beginning operations", refs := [⟨UsLaw.Cfr.T33.«s106.410», "a", some 0⟩], quote := "must comply with the requirements in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.410», "c", some 4⟩, rules := [{ kind := .power, who := "cognizant District Commander", what := "approve, return for revision, or disapprove FSP submission", refs := [⟨UsLaw.Cfr.T33.«s106.410», "c/1", some 5⟩, ⟨UsLaw.Cfr.T33.«s106.410», "c/2", some 6⟩, ⟨UsLaw.Cfr.T33.«s106.410», "c/3", some 7⟩], quote := "The cognizant District Commander will examine each" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.410», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.410», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.410», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.410», "d", some 8⟩, rules := [{ kind := .permission, who := "OCS facility owner or operator", what := "submit FSP covering multiple OCS facilities sharing similarities", quote := "An FSP may be submitted and approved" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.410», "e", some 9⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "address facility-specific physical and operational information", cond := ["submitting one FSP covering multiple facilities"], quote := "must address OCS facility-specific information that includes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.410», "f", some 10⟩, rules := [{ kind := .effect, who := "FSP approved by cognizant District Commander", what := "valid for 5 years from date of approval", amt := "5 years", refs := [⟨UsLaw.Cfr.T33.«s106.115», "", none⟩], quote := "is valid for 5 years from the" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s126.3», "", none⟩, rules := [{ kind := .definition, who := "Break-bulk", what := "packages handled individually, palletized, or unitized for transportation", quote := "Break-bulk means packages that are handled individually" },
+        { kind := .definition, who := "Bulk", what := "directly loaded or unloaded hold or tank cargo without containers", quote := "Bulk means without mark or count and" },
+        { kind := .definition, who := "Captain of the port or COTP", what := "Coast Guard officer designated by Commandant directing law enforcement", quote := "Captain of the port or COTP means" },
+        { kind := .definition, who := "Cargo of particular hazard", what := "specified explosives, ammonium nitrate, water-reactive, poison, or radioactive materials", refs := [⟨UsLaw.Cfr.T33.«s126.3», "1", some 0⟩, ⟨UsLaw.Cfr.T33.«s126.3», "2", some 1⟩, ⟨UsLaw.Cfr.T33.«s126.3», "3", some 2⟩, ⟨UsLaw.Cfr.T33.«s126.3», "4", some 3⟩, ⟨UsLaw.Cfr.T33.«s126.3», "5", some 4⟩], quote := "Cargo of particular hazard means any of" },
+        { kind := .definition, who := "Commandant", what := "Commandant of the United States Coast Guard", quote := "" },
+        { kind := .definition, who := "Container", what := "reusable container of at least 1.81 cubic meters volume", amt := "1.81 cubic meters", quote := "" },
+        { kind := .definition, who := "Dangerous cargo", what := "hazardous materials in 49 CFR 170-179 and 46 CFR 148", exc := ["materials preceded by an \"A\""], quote := "" },
+        { kind := .definition, who := "Designated dangerous cargo", what := "Division 1.1 and 1.2 explosives under 49 CFR 173.50", quote := "" },
+        { kind := .definition, who := "Designated waterfront facility", what := "waterfront facility designated under § 126.13 for dangerous cargo", refs := [⟨UsLaw.Cfr.T33.«s126.13», "", none⟩], quote := "" },
+        { kind := .definition, who := "Facility of particular hazard", what := "designated waterfront facility authorized to handle cargo of particular hazard", quote := "" },
+        { kind := .definition, who := "Facility operator", what := "person or company owning, operating, or responsible for waterfront facility", quote := "" },
+        { kind := .definition, who := "Net tons", what := "net weight in tons", quote := "" },
+        { kind := .definition, who := "Net weight", what := "contents weight excluding packaging material or containing devices", quote := "" },
+        { kind := .definition, who := "Transport unit", what := "transport vehicle or container", quote := "" },
+        { kind := .definition, who := "Waterfront facility", what := "structures, proximate land/water, buildings, and equipment for vessel securing", exc := ["facilities directly operated by Defense Department"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.3», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.3», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.3», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.3», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.3», "5", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s126_30 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s126.30», "a", some 0⟩, rules := [{ kind := .duty, who := "facility and vessel operators", what := "ensure welding meets requirements of this section", refs := [⟨UsLaw.Cfr.T33.«s126.30», "", none⟩], quote := "ensure that all welding or hotwork" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.30», "b", some 1⟩, rules := [{ kind := .duty, who := "facility operator", what := "notify COTP before welding near dangerous cargo", refs := [⟨UsLaw.Cfr.T33.«s126.30», "f", some 5⟩], quote := "notify the COTP before conducting welding" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.30», "c", some 2⟩, rules := [{ kind := .duty, who := "worker", what := "remove flammable substances before welding", quote := "flammable vapors, liquids, or solids must" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.30», "d", some 3⟩, rules := [{ kind := .duty, who := "worker", what := "test and certify tanks gas free", when := "before conducting welding or hotwork on tanks", quote := "tested and certified gas free" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.30», "e", some 4⟩, rules := [{ kind := .duty, who := "worker", what := "conduct welding per NFPA 51B", refs := [⟨UsLaw.Cfr.T33.«s126.5», "", none⟩], quote := "conducted according to NFPA 51B" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.30», "f", some 5⟩, rules := [{ kind := .prohibition, who := "worker", what := "weld within specified distances of hazards", amt := "15.25 to 30.5 meters", quote := "Welding or hotwork is prohibited during" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.30», "g", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "station fire watch in adjoining compartment", cond := ["welding on compartment boundary"], refs := [⟨UsLaw.Cfr.T33.«s126.30», "g", some 6⟩], quote := "fire watch, in addition to that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.30», "h", some 7⟩, rules := [{ kind := .duty, who := "fire watch personnel", what := "perform no duties other than watching fire", quote := "have no other duties except to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.30», "i", some 8⟩, rules := [{ kind := .duty, who := "worker", what := "follow purging, inerting, or venting safety precautions", quote := "All safety precautions in relation to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.30», "j", some 9⟩, rules := [{ kind := .duty, who := "worker", what := "follow all local laws and ordinances", quote := "All local laws and ordinances must" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.30», "k", some 10⟩, rules := [{ kind := .duty, who := "worker", what := "shut down hotwork equipment on hazard", cond := ["fire or other hazard occurs"], quote := "all cutting, welding, or other hotwork" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s106_415 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s106.415»,
+noncomputable def c_s126_31 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.31»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s106.415», "a/1", some 1⟩, rules := [{ kind := .power, who := "cognizant District Commander", what := "initiate or approve FSP amendments", refs := [⟨UsLaw.Cfr.T33.«s106.415», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T33.«s106.415», "a/1/ii", some 3⟩], quote := "Amendments to a Facility Security Plan (FSP)" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.415», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.415», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.415», "a/2", some 4⟩, rules := [{ kind := .procedure, who := "OCS facility owner or operator", what := "send proposed amendment to District Commander at least 30 days prior", exc := ["District Commander allows shorter period"], when := "at least 30 days before amendment effective", refs := [⟨UsLaw.Cfr.T33.«s106.410», "", none⟩], quote := "must be submitted at least 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.415», "a/3", some 5⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "notify District Commander rapidly of exigent additional security measures", cond := ["implementing exigent additional security measures"], quote := "the owner or operator must notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.415», "a/4", some 6⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "amend FSP to include new owner/operator info and submit", cond := ["owner or operator has changed"], refs := [⟨UsLaw.Cfr.T33.«s106.410», "", none⟩], quote := "the Facility Security Officer (FSO) must" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.415», "b/1", some 8⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "ensure annual audit of FSP and attach certification letter", when := "annually beginning no later than one year from approval", amt := "1 year", quote := "The FSO must ensure an audit of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.415», "b/2", some 9⟩, rules := [{ kind := .duty, who := "OCS facility owner or operator", what := "audit FSP", cond := ["change in ownership or operations, or modifications to facility"], quote := "the FSP must be audited including but" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.415», "b/3", some 10⟩, rules := [{ kind := .permission, who := "OCS facility owner or operator", what := "limit audit to sections affected by facility modifications", cond := ["auditing result of modifications"], quote := "Auditing the FSP as a result of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.415», "b/4", some 11⟩, rules := [{ kind := .duty, who := "personnel conducting internal audits", what := "meet qualifications and independence requirements", exc := ["impracticable due to size/nature of company/facility"], refs := [⟨UsLaw.Cfr.T33.«s106.415», "b/4/i", some 12⟩, ⟨UsLaw.Cfr.T33.«s106.415», "b/4/ii", some 13⟩, ⟨UsLaw.Cfr.T33.«s106.415», "b/4/iii", some 14⟩], quote := "personnel conducting internal audits of the security" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.415», "b/4/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.415», "b/4/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.415», "b/4/iii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s106.415», "b/5", some 15⟩, rules := [{ kind := .duty, who := "Facility Security Officer", what := "submit audit-required amendments and certification to District Commander", when := "no later than 30 days after audit completion", amt := "30 days", refs := [⟨UsLaw.Cfr.T33.«s106.410», "", none⟩], quote := "the FSO must submit, in accordance" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s107_200 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s107.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s107.200», "", none⟩, rules := [{ kind := .definition, who := "auxiliary vessel", what := "watercraft or contrivance attached to or embarked in another vessel", quote := "Auxiliary vessel includes every description of watercraft" },
-        { kind := .definition, who := "Cuban territorial waters", what := "territorial sea and internal waters of Cuba under international law", quote := "Cuban territorial waters means the territorial sea" },
-        { kind := .definition, who := "Owner, agent, master, officer, or person in charge", what := "persons or entities maintaining operational control over subject vessel", quote := "Owner, agent, master, officer, or person" },
-        { kind := .definition, who := "U.S. territorial waters", what := "same meaning as provided in 46 U.S.C. 70054", refs := [⟨UsLaw.Usc.T46.«s70054», "", none⟩], quote := "U.S. territorial waters has the same" },
-        { kind := .definition, who := "Vessel", what := "watercraft or artificial contrivance for water transportation including auxiliary vessels", quote := "Vessel includes every description of watercraft or" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.200», "1", some 0⟩, rules := [{ kind := .definition, who := "Vessel of the United States", what := "vessel documented under chapter 121 or numbered under chapter 123", quote := "A vessel documented under chapter 121" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.200», "2", some 1⟩, rules := [{ kind := .definition, who := "Vessel of the United States", what := "vessel owned by US, State, citizen, or authorized legal entity", exc := ["granted foreign nationality under 1958 Convention art. 5"], refs := [⟨UsLaw.Cfr.T33.«s107.200», "2/i", some 2⟩, ⟨UsLaw.Cfr.T33.«s107.200», "2/ii", some 3⟩, ⟨UsLaw.Cfr.T33.«s107.200», "2/iii", some 4⟩, ⟨UsLaw.Cfr.T33.«s107.200», "2/iv", some 5⟩], quote := "A vessel owned in whole or part" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.200», "2/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.200», "2/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.200», "2/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.200», "2/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.200», "3", some 6⟩, rules := [{ kind := .definition, who := "Vessel of the United States", what := "previously documented vessel sold or flagged foreign in violation of law", quote := "A vessel that was once documented under" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.200», "4", some 7⟩, rules := [{ kind := .definition, who := "Vessel of the United States", what := "vessel without nationality as defined in 46 U.S.C. app 1903(c)(2)-(3)", quote := "A vessel without nationality as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.200», "5", some 8⟩, rules := [{ kind := .definition, who := "Vessel of the United States", what := "vessel assimilated to vessel without nationality under 1958 Convention", quote := "A vessel assimilated to a vessel without" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s107_205 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s107.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s107.205», "", none⟩, rules := [{ kind := .purpose, who := "Coast Guard", what := "implement Presidential Proclamation 7757 and DHS Order 2004-001", quote := "The purpose of this subpart is to" },
-        { kind := .power, who := "officers of the Coast Guard", what := "delegate powers granted by subpart to other CG officers/agents", exc := ["prohibited by law"], quote := "All powers and authorities granted to officers" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s126.31», "", none⟩, rules := [{ kind := .power, who := "COTP", what := "terminate or suspend general permit", refs := [⟨UsLaw.Cfr.T33.«s126.27», "", none⟩], quote := "Captain of the Port is hereby authorized" }] }],
     worded := [none] }
 
-noncomputable def c_s107_210 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s107.210»,
+noncomputable def c_s126_33 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.33»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s107.210», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.210», "a/1", some 1⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to qualifying US vessels under 100 meters entering Cuban waters", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.210», "a/2", some 2⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to qualifying vessels departing US waters intending to enter Cuba", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.210», "a/3", some 3⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to person knowingly violating subpart or order or obstructing power", quote := "Any person who knowingly fails" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.210», "b", some 4⟩, rules := [{ kind := .exemption, who := "foreign, public non-commercial, and force majeure vessels", what := "exempt from this subpart", refs := [⟨UsLaw.Usc.T46.«s110», "", none⟩, ⟨UsLaw.Usc.T46.«s2101», "", none⟩, ⟨UsLaw.Usc.T46.«s116», "", none⟩], quote := "This subpart does not apply" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T33.«s126.33», "", none⟩, rules := [{ kind := .penalty, who := "responsible person", what := "penalties in 46 USC 70036 apply", refs := [⟨UsLaw.Cfr.T33.«s126.27», "", none⟩, ⟨UsLaw.Usc.T46.«s70036», "", none⟩], quote := "penalties provided in 46 U.S.C. 70036" }] }],
+    worded := [none] }
 
-noncomputable def c_s107_215 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s107.215»,
+noncomputable def c_s126_35 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.35»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s107.215», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person or vessel", what := "must not get underway or depart US waters without written permit", refs := [⟨UsLaw.Cfr.T33.«s107.220», "", none⟩], quote := "may not get underway or depart" },
-        { kind := .duty, who := "owner, agent, master, or person in charge", what := "maintain written permit for vessel on board vessel", quote := "must maintain the written permit" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.215», "b", some 1⟩, rules := [{ kind := .duty, who := "person or vessel", what := "obey oral or written order issued by Coast Guard Commander", quote := "must obey any oral or written" },
-        { kind := .power, who := "Coast Guard Area or District Commander or designee", what := "issue oral or written orders to control anchorage or movement", quote := "may issue oral or written orders" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.215», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person or vessel", what := "must not obstruct or interfere with exercise of subpart power", quote := "No person or vessel to which" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.215», "d", some 3⟩, rules := [{ kind := .power, who := "Coast Guard officer", what := "board, place guards, remove persons, or take control of vessel", quote := "may go or remain on board" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.215», "e", some 4⟩, rules := [{ kind := .power, who := "Coast Guard officer", what := "require verbal assurance vessel will not enter Cuban waters", when := "reasonable articulable basis exists", quote := "may require the owners, agents, masters" },
-        { kind := .power, who := "Coast Guard officer", what := "require identification and verbal assurance of actual notice to persons aboard", when := "reasonable articulable basis exists", quote := "may require the owners, agents, masters" },
-        { kind := .prohibition, who := "Coast Guard officer", what := "must not use failure to provide verbal assurances as sole forfeiture basis", quote := "shall not be used as the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.215», "f", some 5⟩, rules := [{ kind := .effect, who := "provisions of subpart", what := "are in addition to and not in limitation of other powers", quote := "are in addition to any powers" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s126.35», "", none⟩, rules := [{ kind := .other, who := "waterfront and vessel actors", what := "retain primary responsibility for facility security", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s126_37 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s126.37», "", none⟩, rules := [{ kind := .effect, who := "uninvalidated provisions", what := "remain valid if any provision held invalid", quote := "validity of the remainder of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s126_5 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s126.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s126.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "Coast Guard", what := "incorporate approved material by reference under 5 U.S.C. 552(a)", quote := "Certain material is incorporated by reference into" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s126.5», "b", some 1⟩, rules := [{ kind := .effect, who := "Coast Guard", what := "materials approved for incorporation by reference listed", quote := "materials approved for incorporation by reference in" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s127_001 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.001», "a", some 0⟩, rules := [{ kind := .effect, who := "subparts A and B", what := "apply to LNG marine transfer area", quote := "Subparts A and B of this" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.001», "b", some 1⟩, rules := [{ kind := .effect, who := "subpart A and specified sections", what := "apply to active existing LNG facilities", refs := [⟨UsLaw.Cfr.T33.«s127.301», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.617», "", none⟩], quote := "Subpart A of this part and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.001», "c", some 2⟩, rules := [{ kind := .effect, who := "specified sections", what := "apply to LNG inactive facilities", refs := [⟨UsLaw.Cfr.T33.«s127.007», "b", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.007», "c", some 6⟩, ⟨UsLaw.Cfr.T33.«s127.007», "d", some 14⟩, ⟨UsLaw.Cfr.T33.«s127.019», "b", some 1⟩], quote := "Sections 127.007(b), (c), and (d)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.001», "d", some 3⟩, rules := [{ kind := .effect, who := "subparts A and C", what := "apply to active LHG marine transfer area", quote := "Subparts A and C of this" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.001», "e", some 4⟩, rules := [{ kind := .effect, who := "specified sections", what := "apply to LHG inactive facilities", refs := [⟨UsLaw.Cfr.T33.«s127.007», "b", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.007», "c", some 6⟩, ⟨UsLaw.Cfr.T33.«s127.007», "d", some 14⟩, ⟨UsLaw.Cfr.T33.«s127.019», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.1325», "c", some 5⟩], quote := "Sections 127.007 (b), (c), and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.001», "f", some 5⟩, rules := [{ kind := .duty, who := "LNG and LHG waterfront facilities", what := "comply with standards in § 127.003", cond := ["contract awarded after March 4, 2022"], refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.017», "", none⟩], quote := "comply with the applicable standards referenced" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s107_220 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s107.220»,
+noncomputable def c_s127_003 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.003»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s107.220», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "obtain permit application by writing, calling, or other available means", quote := "Applications for a permit may be" },
-        { kind := .procedure, who := "applicant", what := "return completed application via regular mail, facsimile, or other prescribed means", quote := "completed application may be returned" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.220», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "write all applications in English and legibly", quote := "All applications must be written in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.220», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.220», "c/1", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "provide name, address, and telephone number with application", quote := "The name, address, and telephone" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.220», "c/2", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "provide copy of valid vessel registration with application", quote := "A copy of the valid vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.220», "c/3", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "provide Commerce export license copy with application", quote := "A copy of a valid and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.220», "c/4", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide OFAC license copy or written certification of exemption", quote := "A copy of a valid and" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.220», "d", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "provide paragraph (c) documentation for each covered person on board", refs := [⟨UsLaw.Cfr.T33.«s107.220», "c", some 2⟩], quote := "Such applications must provide the documentation" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.220», "e", some 8⟩, rules := [{ kind := .duty, who := "USCG Southeast District Commander", what := "decide application completeness and grant or denial within 10 calendar days", when := "within 10 calendar days from receipt", quote := "has ten (10) calendar days" },
-        { kind := .duty, who := "USCG Southeast District Commander", what := "notify applicant in writing of decision to issue or deny permit", quote := "Applicants will be notified in writing" },
-        { kind := .duty, who := "USCG Southeast District Commander", what := "return incomplete applications to applicant along with reasons", quote := "Incomplete applications will be returned to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "", none⟩, rules := [{ kind := .duty, who := "Coast Guard", what := "publish document in Federal Register before enforcing other edition", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Coast Guard must publish a document" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "a/1", some 1⟩, rules := [{ kind := .effect, who := "API RP 2003", what := "is incorporated by reference", refs := [⟨UsLaw.Cfr.T33.«s127.1101», "h", some 7⟩], quote := "API RP 2003”), Protection Against" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "b/1", some 4⟩, rules := [{ kind := .effect, who := "ASME B16.5-2020", what := "is incorporated by reference", refs := [⟨UsLaw.Cfr.T33.«s127.1102», "a", some 0⟩], quote := "ASME B16.5-2020, Pipe Flanges" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "b/2", some 5⟩, rules := [{ kind := .effect, who := "ASME B31.3-2020", what := "is incorporated by reference", refs := [⟨UsLaw.Cfr.T33.«s127.1101», "a", some 0⟩], quote := "ASME B31.3-2020, Process Piping" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "c/1", some 7⟩, rules := [{ kind := .effect, who := "ASTM E119-20", what := "is incorporated by reference", refs := [⟨UsLaw.Cfr.T33.«s127.005», "", none⟩], quote := "ASTM E119-20, Standard Test Methods" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "c/2", some 8⟩, rules := [{ kind := .effect, who := "ASTM F1121-87 (Reapproved 2019)", what := "is incorporated by reference", refs := [⟨UsLaw.Cfr.T33.«s127.611», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.1511», "", none⟩], quote := "ASTM F1121-87 (Reapproved 2019)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "d/1", some 10⟩, rules := [{ kind := .effect, who := "DNVGL-RP-G105", what := "is incorporated by reference", refs := [⟨UsLaw.Cfr.T33.«s127.008», "d", some 5⟩], quote := "DNVGL-RP-G105, Recommended Practice" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "e", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "e/1", some 13⟩, rules := [{ kind := .effect, who := "IEC 60079-29-1", what := "is incorporated by reference", refs := [⟨UsLaw.Cfr.T33.«s127.1203», "a", some 0⟩], quote := "IEC 60079-29-1, Explosive atmospheres" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "e/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "f", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "f/1", some 16⟩, rules := [{ kind := .effect, who := "ISO/TS 18683:2015(E)", what := "is incorporated by reference", refs := [⟨UsLaw.Cfr.T33.«s127.008», "d/1", some 6⟩], quote := "ISO/TS 18683:2015(E), (“ISO/TS 18683”)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "f/2", some 17⟩, rules := [{ kind := .effect, who := "ISO 28460:2010(E)", what := "is incorporated by reference", refs := [⟨UsLaw.Cfr.T33.«s127.008», "d/2", some 7⟩], quote := "ISO 28460:2010(E), (“ISO 28460”)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "g", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "g/1", some 19⟩, rules := [{ kind := .effect, who := "NFPA 10", what := "is incorporated by reference", refs := [⟨UsLaw.Cfr.T33.«s127.603», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s127.1503», "", none⟩], quote := "NFPA 10, Standard for Portable" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "g/2", some 20⟩, rules := [{ kind := .effect, who := "NFPA 30", what := "is incorporated by reference", refs := [⟨UsLaw.Cfr.T33.«s127.313», "b", some 6⟩, ⟨UsLaw.Cfr.T33.«s127.1313», "b", some 5⟩], quote := "NFPA 30, Flammable and Combustible" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "g/3", some 21⟩, rules := [{ kind := .effect, who := "NFPA 51B", what := "is incorporated by reference", refs := [⟨UsLaw.Cfr.T33.«s127.405», "b", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.1405», "b", some 3⟩], quote := "NFPA 51B, Standard for Fire" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "g/4", some 22⟩, rules := [{ kind := .effect, who := "NFPA 59A", what := "is incorporated by reference", refs := [⟨UsLaw.Cfr.T33.«s127.008», "d", some 5⟩, ⟨UsLaw.Cfr.T33.«s127.101», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.201», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.201», "c", some 4⟩, ⟨UsLaw.Cfr.T33.«s127.405», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s127.405», "b", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.603», "a", some 0⟩], quote := "NFPA 59A, Standard for the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.003», "g/5", some 23⟩, rules := [{ kind := .effect, who := "NFPA 70", what := "is incorporated by reference", refs := [⟨UsLaw.Cfr.T33.«s127.107», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s127.107», "c", some 6⟩, ⟨UsLaw.Cfr.T33.«s127.201», "c", some 4⟩, ⟨UsLaw.Cfr.T33.«s127.1107», "", none⟩], quote := "NFPA 70, National Electrical Code" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
-noncomputable def c_s107_225 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s107.225»,
+noncomputable def c_s127_005 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.005»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s107.225», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "request reconsideration from District Commander within 5 business days", cond := ["application denied"], when := "within 5 business days of receipt", quote := "applicant may request the USCG Southeast" },
-        { kind := .duty, who := "applicant", what := "submit written request for reconsideration with complete supporting documentation", cond := ["requesting reconsideration"], quote := "request to reconsider must be in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.225», "b", some 1⟩, rules := [{ kind := .power, who := "USCG Southeast District Commander", what := "direct representative to gather and submit evidence", quote := "may direct a representative to gather" },
-        { kind := .duty, who := "USCG Southeast District Commander", what := "make copy of gathered documentation and evidence available to applicant", cond := ["representative gathers documentation and evidence"], quote := "shall be made available to the" },
-        { kind := .right, who := "applicant", what := "submit rebuttal materials within 5 business days of receiving evidence", when := "within 5 business days of receipt", quote := "applicant shall be afforded five (5)" },
-        { kind := .duty, who := "USCG Southeast District Commander", what := "issue written ruling on reconsideration on or before 15th calendar day", when := "on or before 15th calendar day", quote := "shall issue a ruling, in writing" },
-        { kind := .duty, who := "USCG Southeast District Commander", what := "state specific basis for denial if initial denial is upheld", cond := ["denial is upheld"], quote := "must contain the specific basis for" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.225», "c", some 2⟩, rules := [{ kind := .effect, who := "denial of request for reconsideration", what := "constitutes final agency action", refs := [⟨UsLaw.Cfr.T33.«s107.225», "b", some 1⟩], quote := "constitutes final agency action" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s107_230 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s107.230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s107.230», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "noncompliant vessel or person", what := "subject to civil penalty", amt := "<= $25,000 per day", refs := [⟨UsLaw.Cfr.T33.«s107.210», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s107.215», "a", some 0⟩], quote := "may be subject to a civil" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.230», "a/2", some 2⟩, rules := [{ kind := .effect, who := "vessel and person under (a)(1)", what := "held strictly liable for unauthorized Cuban entry or permit absence", exc := ["failure results primarily from war, force majeure, US negligence"], refs := [⟨UsLaw.Cfr.T33.«s107.230», "a/1", some 1⟩], quote := "shall be held to a standard" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.230», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.230», "b/1", some 4⟩, rules := [{ kind := .penalty, who := "knowing violator", what := "imprisonment", amt := "<= 10 years", refs := [⟨UsLaw.Cfr.T33.«s107.210», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s107.210», "a/3", some 3⟩], quote := "Imprisonment for not more than 10" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.230», "b/2", some 5⟩, rules := [{ kind := .penalty, who := "knowing violator", what := "monetary penalty", amt := "<= $10,000", refs := [⟨UsLaw.Cfr.T33.«s107.210», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s107.210», "a/3", some 3⟩], quote := "A monetary penalty of not more" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.230», "b/3", some 6⟩, rules := [{ kind := .penalty, who := "knowing violator", what := "seizure and forfeiture of vessel", refs := [⟨UsLaw.Cfr.T33.«s107.210», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s107.210», "a/3", some 3⟩], quote := "Seizure and forfeiture of the vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.230», "b/4", some 7⟩, rules := [{ kind := .penalty, who := "knowing violator", what := "civil penalty", amt := "<= $25,000 per day", refs := [⟨UsLaw.Cfr.T33.«s107.210», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s107.210», "a/3", some 3⟩], quote := "A civil penalty of not more" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.230», "c", some 8⟩, rules := [{ kind := .penalty, who := "violator of 18 U.S.C. 1001", what := "imprisonment or fine or both", amt := "<= 5 years", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "Violation of 18 U.S.C. 1001" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s107.230», "d", some 9⟩, rules := [{ kind := .effect, who := "civil penalties", what := "are separate from and in addition to other agency enforcement", quote := "are separate from and in addition" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s107_240 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s107.240»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s107.240», "", none⟩, rules := [{ kind := .effect, who := "subpart", what := "continues enforced while Cuba national emergency and vessel authority continue", quote := "This subpart will continue to be" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s127.005», "", none⟩, rules := [{ kind := .definition, who := "Active", what := "accomplishing or scheduling transfer of LHG or LNG within 12 months", quote := "Active means accomplishing the transfer" },
+        { kind := .definition, who := "Captain of the Port (COTP)", what := "Coast Guard officer designated by Commandant to command zone or representative", quote := "Captain of the Port (COTP) means" },
+        { kind := .definition, who := "Commandant", what := "Commandant of U.S. Coast Guard or authorized representative", quote := "Commandant means the Commandant of" },
+        { kind := .definition, who := "Control room", what := "space within LNG waterfront facility from which operations are controlled", quote := "Control room means a space" },
+        { kind := .definition, who := "District Commander", what := "Coast Guard officer designated by Commandant to command district or representative", quote := "District Commander means the Coast" },
+        { kind := .definition, who := "Environmentally sensitive areas", what := "public parks, refuges, fishing grounds, wetlands, and other protected areas", quote := "Environmentally sensitive areas include public" },
+        { kind := .definition, who := "Existing", what := "handling LNG under pre-June 2 1988 contract or LHG pre-January 30 1996", quote := "Existing as applied to a waterfront" },
+        { kind := .definition, who := "Facility", what := "waterfront facility handling LHG or LNG, including LNG fuel facilities", quote := "Facility means either a waterfront" },
+        { kind := .definition, who := "Fire endurance rating", what := "duration assembly contains fire or retains integrity under ASTM E119-20 curve", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "Fire endurance rating means the duration" },
+        { kind := .definition, who := "Flammable product", what := "product indicated by F or F + T in Table 127.005", quote := "Flammable product means a product" },
+        { kind := .definition, who := "Inactive", what := "not active", quote := "Inactive means not active." },
+        { kind := .definition, who := "Impounding space", what := "space formed by dikes and floors that confines LHG or LNG spill", quote := "Impounding space means a space" },
+        { kind := .definition, who := "LHG", what := "liquefied hazardous gas", quote := "LHG means liquefied hazardous gas." },
+        { kind := .definition, who := "LHG vessel", what := "vessel constructed or converted to carry LHG, in bulk", quote := "LHG vessel means a vessel" },
+        { kind := .definition, who := "Liquefied hazardous gas (LHG)", what := "liquid containing one or more products listed in Table 127.005", quote := "Liquefied hazardous gas (LHG) means" },
+        { kind := .definition, who := "Liquefied natural gas (LNG)", what := "liquid or semisolid consisting mostly of methane and small quantities other gases", quote := "Liquefied natural gas (LNG) means" },
+        { kind := .definition, who := "Liquefied petroleum gas (LPG)", what := "liquid consisting mostly of propane or butane or both", quote := "Liquefied petroleum gas (LPG) means" },
+        { kind := .definition, who := "LNG", what := "liquefied natural gas", quote := "LNG means liquefied natural gas." },
+        { kind := .definition, who := "LNG fuel facility", what := "waterfront facility handling LNG solely to provide marine fuel to vessels", quote := "LNG fuel facility means a waterfront" },
+        { kind := .definition, who := "LNG vessel", what := "vessel constructed or converted to carry LNG, in bulk", quote := "LNG vessel means a vessel" },
+        { kind := .definition, who := "Loading flange", what := "connection in cargo transfer pipeline connecting facility pipeline to vessel pipeline", quote := "Loading flange means the connection" },
+        { kind := .definition, who := "Marine transfer area for LHG", what := "part of LHG facility between vessel and first pipeline shutoff valve", quote := "Marine transfer area for LHG means" },
+        { kind := .definition, who := "Marine transfer area for LNG", what := "part of LNG facility between vessel and manifold before receiving tanks", quote := "Marine transfer area for LNG means" },
+        { kind := .definition, who := "Mating flange", what := "flange connecting facility product-transfer pipeline to vessel pipeline or transfer hose", quote := "Mating flange means that flange" },
+        { kind := .definition, who := "MAWP", what := "maximum allowable working pressure", quote := "MAWP means maximum allowable working" },
+        { kind := .definition, who := "Maximum allowable working pressure (MAWP)", what := "maximum gauge pressure permissible at top of equipment at design temperature", quote := "Maximum allowable working pressure (MAWP) means" },
+        { kind := .definition, who := "New", what := "handling LNG contracted on/after June 2 1988 or LHG on/after January 30 1996", quote := "New as applied to a waterfront" },
+        { kind := .definition, who := "Person in charge of transfer operations on the vessel", what := "person designated person in charge of cargo transfer under 46 CFR 154.1831", refs := [⟨UsLaw.Cfr.T46.«s154.1831», "", none⟩], quote := "Person in charge of transfer operations" },
+        { kind := .definition, who := "Release", what := "spilling, leaking, pumping, emitting, emptying, discharging, injecting, escaping, leaching, dumping, disposing", exc := ["routine minor LHG release not exceeding LFL or PEL"], refs := [⟨UsLaw.Cfr.T29.«s1910.1000», "", none⟩], quote := "Release means any spilling, leaking," },
+        { kind := .definition, who := "Substructure", what := "deck of pier or wharf and structural components below that deck", quote := "Substructure means the deck of" },
+        { kind := .definition, who := "Toxic product", what := "product indicated by T or F + T in Table 127.005", quote := "Toxic product means a product indicated" },
+        { kind := .definition, who := "Waterfront facility handling LHG", what := "structure on, in, or under navigable waters used to transfer LHG", quote := "Waterfront facility handling LHG means" },
+        { kind := .definition, who := "Waterfront facility handling LNG", what := "structure on, in, or under navigable waters used to transfer LNG", quote := "Waterfront facility handling LNG means" }] }],
     worded := [none] }
 
-noncomputable def c_s109_01 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s109.01»,
+noncomputable def c_s127_007 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.007»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s109.01», "", none⟩, rules := [{ kind := .purpose, who := "subchapter", what := "implement laws and set forth requirements for anchorage areas", quote := "The purpose of the rules and" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit Letter of Intent meeting paragraph (c) to COTP", cond := ["building new facility or expanding terminal increasing marine traffic"], refs := [⟨UsLaw.Cfr.T33.«s127.007», "c", some 6⟩], quote := "must submit a Letter of Intent" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "a/1", some 1⟩, rules := [{ kind := .duty, who := "owner or operator of LNG facility", what := "submit LOI by FERC pre-filing request date and 1 year pre-construction", when := "at least 1 year prior to start of construction", quote := "must submit the LOI to the" },
+        { kind := .duty, who := "owner or operator of LNG facility", what := "include vessel registry, officer nationality, and crew citizenship in LOI", quote := "LOI must include the nation of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "a/2", some 2⟩, rules := [{ kind := .duty, who := "owner or operator of LHG facility", what := "submit LOI by agency filing date and 1 year pre-construction", when := "at least 1 year prior to start of construction", quote := "must submit the LOI to the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "b", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit LOI meeting paragraph (c) to COTP", cond := ["intending to reactivate inactive facility"], refs := [⟨UsLaw.Cfr.T33.«s127.007», "c", some 6⟩], quote := "intending to reactivate an inactive facility" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "b/1", some 4⟩, rules := [{ kind := .duty, who := "owner or operator of LNG facility", what := "submit LOI by FERC pre-filing date and 1 year pre-operations", when := "at least 1 year prior to transfer operations", quote := "must submit the LOI to the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "b/2", some 5⟩, rules := [{ kind := .duty, who := "owner or operator of LHG facility", what := "submit LOI by agency filing date and 1 year pre-operations", when := "at least 1 year prior to transfer operations", quote := "must submit the LOI to the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "c/1", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include name, address, and telephone number of owner and operator", quote := "name, address, and telephone number" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "c/2", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include agency name, address, and telephone number having jurisdiction", quote := "Federal, State, or local agency" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "c/3", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include name, address, and telephone number of facility", quote := "name, address, and telephone number of the facility" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "c/4", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include physical location of facility in LOI", quote := "physical location of the facility" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "c/5", some 11⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include description of facility in LOI", quote := "description of the facility" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "c/6", some 12⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include vessel characteristics and shipment frequency in LOI", quote := "LNG or LHG vessels' characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "c/7", some 13⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include waterway charts identifying areas within at least 25 kilometers", amt := "25 kilometers", quote := "Charts showing waterway channels and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "d/1", some 15⟩, rules := [{ kind := .duty, who := "owner or operator", what := "notify COTP in writing within 15 days of information change", when := "within 15 days", refs := [⟨UsLaw.Cfr.T33.«s127.007», "c/1", some 7⟩, ⟨UsLaw.Cfr.T33.«s127.007», "c/2", some 8⟩, ⟨UsLaw.Cfr.T33.«s127.007», "c/3", some 9⟩, ⟨UsLaw.Cfr.T33.«s127.007», "c/4", some 10⟩, ⟨UsLaw.Cfr.T33.«s127.007», "c/5", some 11⟩, ⟨UsLaw.Cfr.T33.«s127.007», "c/6", some 12⟩, ⟨UsLaw.Cfr.T33.«s127.007», "c/7", some 13⟩], quote := "notify the COTP in writing within" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "d/2", some 16⟩, rules := [{ kind := .duty, who := "owner or operator", what := "notify COTP within 15 days if no transfers scheduled in 12 months", when := "within 15 days", quote := "No LNG or LHG transfer operations" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "e", some 17⟩, rules := [{ kind := .duty, who := "owner or operator", what := "file or update waterway suitability assessment with COTP", cond := ["building new facility or expanding operations increasing marine traffic"], quote := "must file or update as appropriate" },
+        { kind := .power, who := "COTP", what := "request additional information during review of Preliminary or Follow-on WSA", quote := "COTP may request additional information" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "f", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "f/1", some 19⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit Preliminary WSA to COTP with LOI", quote := "Be submitted to the COTP with" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "f/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "f/2/i", some 21⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide initial explanation of port characterization in Preliminary WSA", quote := "Port characterization" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "f/2/ii", some 22⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide characterization of facility and tanker route", quote := "Characterization of the LNG or LHG" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "f/2/iii", some 23⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide initial explanation of risk assessment for safety and security", quote := "Risk assessment for maritime safety" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "f/2/iv", some 24⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide initial explanation of risk management strategies in Preliminary WSA", quote := "Risk management strategies" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "f/2/v", some 25⟩, rules := [{ kind := .duty, who := "owner or operator", what := "provide initial explanation of resource needs for safety, security, response", quote := "Resource needs for maritime safety" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "g", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "g/1", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "g/1/i", some 28⟩, rules := [{ kind := .duty, who := "owner or operator of LNG facility", what := "submit Follow-on WSA by FERC filing or 180 days pre-transfer", when := "at least 180 days before transferring", quote := "must submit the Follow-on WSA" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "g/1/ii", some 29⟩, rules := [{ kind := .duty, who := "owner or operator of LHG facility", what := "submit Follow-on WSA at least 180 days before transferring LHG", when := "at least 180 days before transferring", quote := "must submit the Follow-on WSA to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "g/2", some 30⟩, rules := [{ kind := .duty, who := "owner or operator", what := "contain detailed analysis of elements in §§ 127.007(f)(2), 127.009(d), 127.009(e)", refs := [⟨UsLaw.Cfr.T33.«s127.007», "f/2", some 20⟩, ⟨UsLaw.Cfr.T33.«s127.009», "d", some 14⟩, ⟨UsLaw.Cfr.T33.«s127.009», "e", some 15⟩], quote := "detailed analysis of the elements listed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "h", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "h/1", some 32⟩, rules := [{ kind := .duty, who := "owner or operator", what := "annually review WSA and submit report to COTP until operating", quote := "Annually review their WSAs and submit" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "h/2", some 33⟩, rules := [{ kind := .duty, who := "owner or operator", what := "report details and timeline of necessary WSA revisions to COTP", cond := ["revisions to WSA are needed"], quote := "report to the COTP the details" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "h/3", some 34⟩, rules := [{ kind := .duty, who := "owner or operator", what := "update WSA if conditions change affecting waterway suitability", cond := ["changes in conditions affect suitability"], quote := "Update the WSA if there are" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "h/4", some 35⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit final report to COTP 30 to 60 days before operating", when := "30 to 60 days prior", amt := "30 to 60 days", quote := "Submit a final report to the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.007», "h/4/i", some 36⟩, rules := [{ kind := .permission, who := "owner or operator", what := "comply with § 127.008 in lieu of § 127.007 requirements", cond := ["constructing, modifying, or reactivating LNG fuel facility"], refs := [⟨UsLaw.Cfr.T33.«s127.008», "", none⟩], quote := "may comply with § 127.008 in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
 
-noncomputable def c_s109_05 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s109.05»,
+noncomputable def c_s127_008 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.008»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s109.05», "a", some 0⟩, rules := [{ kind := .other, who := "statute and delegations", what := "note statutory authority and delegations for anchorage grounds", refs := [⟨UsLaw.Usc.T33.«s471», "", none⟩, ⟨UsLaw.Cfr.T33.«s1.05-1», "e/1/i", some 6⟩], quote := "authorizes the establishment of anchorage grounds" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s109.05», "b", some 1⟩, rules := [{ kind := .duty, who := "District Commander", what := "ascertain views of Army Engineers, Naval District, and quarantine officer", when := "anchorage matters under consideration", refs := [⟨UsLaw.Usc.T42.«s267», "", none⟩], quote := "ascertain the view of the District" },
-        { kind := .duty, who := "District Commander", what := "accept quarantine officer views on boundaries insofar as practicable and consistent", quote := "views of the medical officer in" },
-        { kind := .duty, who := "District Commander", what := "issue and mail notice of public hearing to interested parties", quote := "notice of public hearing concerning changes" },
-        { kind := .power, who := "District Commander", what := "issue changes to Anchorage Regulations or forward recommendations to Commandant", quote := "District Commander will, if circumstances so" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s109.05», "c", some 2⟩, rules := [{ kind := .duty, who := "District Commander", what := "publish changes to Anchorage Regulations in Local Notice to Mariners", when := "as soon as Federal Register publication noted", quote := "publish changes to the Anchorage Regulations" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s109_07 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s109.07»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s109.07», "", none⟩, rules := [{ kind := .other, who := "Ports and Waterways Safety Act", what := "note statutory authority for vessel movement, hazardous areas, and anchoring", refs := [⟨UsLaw.Cfr.T33.«s110.1a», "", none⟩], quote := "authorize the Commandant to specify times" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_10 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s109.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s109.10», "", none⟩, rules := [{ kind := .other, who := "Act of April 22, 1940", what := "note authority and standards for designating special anchorage areas", refs := [⟨UsLaw.Usc.T33.«s471», "", none⟩, ⟨UsLaw.Cfr.T33.«s109.05», "", none⟩, ⟨UsLaw.Cfr.T33.«s1.05-1», "e/1/i", some 6⟩], quote := "provides for the designation of special" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_15 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s109.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s109.15», "", none⟩, rules := [{ kind := .procedure, who := "Coast Guard officer", what := "bring Anchorage Regulations proceedings in name of Captain of Port", quote := "Proceedings against a vessel violating the" },
-        { kind := .procedure, who := "District Commander", what := "initiate proceedings in name of District Commander when no officer at port", cond := ["vessel is at port with no Coast Guard officer"], quote := "proceedings will be initiated in the" }] }],
-    worded := [none] }
-
-noncomputable def c_s109_20 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s109.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s109.20», "a", some 0⟩, rules := [{ kind := .other, who := "Section 4 of Administrative Procedure Act", what := "note APA rulemaking notice requirements and statutory exceptions", refs := [⟨UsLaw.Usc.T5.«s553», "", none⟩], quote := "Section 4 of the Administrative Procedure" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s109.20», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "include time, place, authority, and terms or subjects in notice", quote := "General notice of proposed rule making" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s110_1 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.1», "a", some 0⟩, rules := [{ kind := .establishment, who := "subpart A areas", what := "designated as special anchorage areas", refs := [⟨UsLaw.Cfr.T33.«s83.30», "", none⟩, ⟨UsLaw.Cfr.T33.«s83.35», "", none⟩], quote := "designated as special anchorage areas for" },
-        { kind := .exemption, who := "vessel < 20 meters, barge, canal boat, scow, or nondescript craft", what := "exempt from sound signals under rule 35 of Inland Navigation Rules", scope := "subpart A special anchorage areas", refs := [⟨UsLaw.Cfr.T33.«s83.35», "", none⟩], quote := "are not required to sound signals" },
-        { kind := .exemption, who := "vessel < 20 meters", what := "exempt from anchor lights or shapes under rule 30", scope := "subpart A special anchorage areas", refs := [⟨UsLaw.Cfr.T33.«s83.30», "", none⟩], quote := "not required to exhibit anchor lights" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.1», "b", some 1⟩, rules := [{ kind := .establishment, who := "subpart B grounds", what := "established pursuant to section 7 of act of March 4, 1915", refs := [⟨UsLaw.Usc.T33.«s471», "", none⟩], quote := "anchorage grounds for vessels described in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.1», "c", some 2⟩, rules := [{ kind := .effect, who := "bearings in part", what := "refer to true meridian", quote := "All bearings in the part are" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.1», "d", some 3⟩, rules := [{ kind := .prohibition, who := "plotter", what := "must not plot coordinates on NAD 83 charts without labels or corrections", quote := "are not intended for plotting on" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s110_10 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.10», "", none⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Portsmouth Harbor north of Newcastle Island", scope := "Portsmouth Harbor, N.H.", quote := "From the northern most point" }] }],
-    worded := [none] }
-
-noncomputable def c_s110_100 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.100», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.100», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.100», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Area A-2, Part 1", what := "area beginning at channel and jetty intersection within described bounds", scope := "Fish Harbor, Calif.", quote := "Part 1. Beginning at a point" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.100», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Area A-2, Part 2", what := "area beginning at channel and mole intersection within described bounds", scope := "Fish Harbor, Calif.", quote := "Part 2. Beginning at a point" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.100», "c", some 4⟩, rules := [{ kind := .definition, who := "Area B-1", what := "Long Beach outer harbor area within described coordinates", scope := "Long Beach outer harbor, Calif.", quote := "Area B-1. Long Beach outer harbor" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.100», "d", some 5⟩, rules := [{ kind := .definition, who := "Area C-1", what := "Long Beach outer harbor area within described coordinates", scope := "Long Beach outer harbor, Calif.", quote := "Area C-1. Long Beach outer harbor" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.100», "e", some 6⟩, rules := [{ kind := .definition, who := "Area E-1", what := "Long Beach outer harbor area within described coordinates", scope := "Long Beach outer harbor, Calif.", quote := "Area E-1. Long Beach outer harbor" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.100», "f", some 7⟩, rules := [{ kind := .effect, who := "special anchorage areas B-1, C-1, and E-1", what := "reserved for barges on mooring balls", exc := ["authorized by Captain of the Port"], scope := "Areas B-1, C-1, E-1", refs := [⟨UsLaw.Cfr.T33.«s110.100», "c", some 4⟩, ⟨UsLaw.Cfr.T33.«s110.100», "d", some 5⟩, ⟨UsLaw.Cfr.T33.«s110.100», "e", some 6⟩], quote := "Special anchorage areas B-1, C-1, and" },
-        { kind := .power, who := "Captain of the Port Los Angeles-Long Beach", what := "authorize use of special anchorage areas other than mooring barges", scope := "Areas B-1, C-1, E-1", refs := [⟨UsLaw.Cfr.T33.«s110.100», "c", some 4⟩, ⟨UsLaw.Cfr.T33.«s110.100», "d", some 5⟩, ⟨UsLaw.Cfr.T33.«s110.100», "e", some 6⟩], quote := "unless otherwise authorized by the Captain" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s127.008», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit LOI and ORA to COTP 1 year prior to operations", cond := ["electing ORA in lieu of WSA"], when := "at least 1 year prior", refs := [⟨UsLaw.Cfr.T33.«s127.007», "", none⟩], quote := "must submit an LOI and ORA" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.008», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include information in § 127.007(c)(1) through (c)(5) in LOI", refs := [⟨UsLaw.Cfr.T33.«s127.007», "c/1", some 7⟩, ⟨UsLaw.Cfr.T33.«s127.007», "c/2", some 8⟩, ⟨UsLaw.Cfr.T33.«s127.007», "c/3", some 9⟩, ⟨UsLaw.Cfr.T33.«s127.007», "c/4", some 10⟩, ⟨UsLaw.Cfr.T33.«s127.007», "c/5", some 11⟩], quote := "LOI must contain the information in" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.008», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.008», "c/1", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "notify COTP in writing within 15 days of information change", when := "within 15 days", refs := [⟨UsLaw.Cfr.T33.«s127.008», "b", some 1⟩], quote := "There is any change in the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.008», "c/2", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "notify COTP within 15 days if no transfers scheduled in 12 months", when := "within 15 days", quote := "No LNG fuel transfer operations are" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.008», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.008», "d/1", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "perform ORA per ISO/TS 18683, DNVGL-RP-G105, NFPA 59A, or approved method", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "carried out in accordance with Chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.008», "d/2", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "consider ship/shore interface and port operations factors per ISO 28460 in ORA", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "Consider possible factors affecting the ship/shore" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s110_111 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.111»,
+noncomputable def c_s127_009 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.009»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.111», "", none⟩, rules := [{ kind := .definition, who := "Marina del Rey Harbor special anchorage area", what := "area in main channel within described coordinates", scope := "Marina del Rey Harbor, Calif.", quote := "An area in the main channel" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "a", some 0⟩, rules := [{ kind := .duty, who := "COTP", what := "issue Letter of Recommendation to agencies and send copy to owner/operator", refs := [⟨UsLaw.Cfr.T33.«s127.007», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.008», "", none⟩], quote := "COTP issues a Letter of Recommendation" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "a/4/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "a/4/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "a/4/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "a/4/v", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "a/4/vi", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "a/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "b", some 12⟩, rules := [{ kind := .effect, who := "LOR", what := "is recommendation to agency and not agency action under APA", refs := [⟨UsLaw.Cfr.T33.«s127.015», "", none⟩, ⟨UsLaw.Usc.T5.«s551», "", none⟩], quote := "does not constitute agency action for" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "c", some 13⟩, rules := [{ kind := .permission, who := "owner, operator, or local government", what := "request reconsideration under § 127.010", refs := [⟨UsLaw.Cfr.T33.«s127.010», "", none⟩], quote := "may request reconsideration as set forth" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "d", some 14⟩, rules := [{ kind := .permission, who := "other persons", what := "comment on LOR by submitting comments to agency having jurisdiction", refs := [⟨UsLaw.Cfr.T33.«s127.009», "a", some 0⟩], quote := "may comment on the LOR by" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.009», "e", some 15⟩, rules := [{ kind := .effect, who := "paragraphs (c) and (d)", what := "apply to LORs issued after December 28, 2012", when := "after December 28, 2012", refs := [⟨UsLaw.Cfr.T33.«s127.009», "c", some 13⟩, ⟨UsLaw.Cfr.T33.«s127.009», "d", some 14⟩], quote := "apply to LORs issued after December" },
+        { kind := .duty, who := "person requesting reconsideration", what := "follow § 127.015 process for LORs issued before December 28, 2012", when := "prior to December 28, 2012", refs := [⟨UsLaw.Cfr.T33.«s127.015», "", none⟩], quote := "must follow the process set forth" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s127_010 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.010»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.010», "a", some 0⟩, rules := [{ kind := .duty, who := "person requesting reconsideration", what := "submit written request explaining reasons to COTP and copy agency", refs := [⟨UsLaw.Cfr.T33.«s127.009», "c", some 13⟩], quote := "must submit a written request to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.010», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.010», "b/1", some 2⟩, rules := [{ kind := .power, who := "COTP", what := "confirm LOR in writing to agency with copies to requester and owner/operator", quote := "Send a written confirmation of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.010», "b/2", some 3⟩, rules := [{ kind := .power, who := "COTP", what := "revise LOR and send to agency with copies to requester and owner/operator", quote := "Revise the LOR, and send" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.010», "c", some 4⟩, rules := [{ kind := .permission, who := "person whose request resulted in confirmation", what := "request in writing opinion of District Commander", cond := ["not satisfied with confirmation outcome"], refs := [⟨UsLaw.Cfr.T33.«s127.010», "b/1", some 2⟩], quote := "may request, in writing, the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.010», "c/1", some 5⟩, rules := [{ kind := .duty, who := "person requesting opinion", what := "explain why District Commander should instruct COTP to reconsider recommendation", quote := "request must explain why the person" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.010», "c/2", some 6⟩, rules := [{ kind := .duty, who := "person requesting opinion", what := "send copy of request to agency to which LOR issued", quote := "send a copy of the request" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.010», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.010», "c/3/i", some 8⟩, rules := [{ kind := .power, who := "District Commander", what := "send written confirmation of LOR to agency with required copies", quote := "Send a written confirmation of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.010», "c/3/ii", some 9⟩, rules := [{ kind := .power, who := "District Commander", what := "instruct COTP to reconsider LOR and notify agency, requester, and owner/operator", quote := "Instruct the COTP to reconsider the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.010», "d", some 10⟩, rules := [{ kind := .effect, who := "District Commander written confirmation", what := "ends reconsideration process for that specific request", refs := [⟨UsLaw.Cfr.T33.«s127.010», "c/3/i", some 8⟩], quote := "ends the reconsideration process with respect" },
+        { kind := .permission, who := "persons described in § 127.009(c)", what := "request reconsideration of revised LOR beginning under paragraph (a)", refs := [⟨UsLaw.Cfr.T33.«s127.009», "c", some 13⟩, ⟨UsLaw.Cfr.T33.«s127.010», "b/2", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.010», "c/3/ii", some 9⟩, ⟨UsLaw.Cfr.T33.«s127.010», "a", some 0⟩], quote := "may request reconsideration of that revised" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s127_011 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.011»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.011», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "allow COTP reasonable examinations and inspections to determine compliance", quote := "operator must ensure that the COTP" }] }],
     worded := [none] }
 
-noncomputable def c_s110_115 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.115»,
+noncomputable def c_s127_013 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.013»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.115», "", none⟩, rules := [{ kind := .definition, who := "Santa Barbara Harbor special anchorage area", what := "area within described bounds excluding specified Navy pier fairway", scope := "Santa Barbara Harbor, Calif.", quote := "North of the Santa Barbara breakwater;" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T33.«s127.013», "a", some 0⟩, rules := [{ kind := .power, who := "COTP", what := "order operator to suspend LHG or LNG transfer operations", cond := ["condition requires immediate action for structural or resource protection"], refs := [⟨UsLaw.Cfr.T33.«s127.013», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.013», "a/2", some 2⟩], quote := "COTP may issue an order" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.013», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.013», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.013», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.013», "b/1", some 4⟩, rules := [{ kind := .effect, who := "order to suspend transfer operations", what := "is effective immediately", quote := "Is effective immediately;" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.013», "b/2", some 5⟩, rules := [{ kind := .duty, who := "COTP", what := "include statement of each condition requiring immediate action in order", quote := "Contains a statement of each condition" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.013», "b/3", some 6⟩, rules := [{ kind := .duty, who := "COTP", what := "withdraw suspension order when each condition corrected or no longer exists", quote := "Is withdrawn by the COTP whenever" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s110_120 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.120»,
+noncomputable def c_s127_015 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.015»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.120», "a", some 0⟩, rules := [{ kind := .definition, who := "Area A-1", what := "water area bounded by wharf, shoreline, and described line", scope := "San Luis Obispo Bay, Calif.", quote := "Area A-1 is the water area" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.120», "b", some 1⟩, rules := [{ kind := .definition, who := "Area A-2", what := "water area enclosed by described line between breakwater and chimney", scope := "San Luis Obispo Bay, Calif.", quote := "Area A-2 is the water area" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T33.«s127.015», "a", some 0⟩, rules := [{ kind := .permission, who := "any person directly affected", what := "request reconsideration by responsible Coast Guard officer", quote := "may request reconsideration by the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.015», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.015», "b/1", some 2⟩, rules := [{ kind := .permission, who := "any dissatisfied person", what := "appeal ruling in writing to District Commander", exc := ["/us/cfr/t33/s127.015/e applies"], refs := [⟨UsLaw.Cfr.T33.«s127.015», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.015», "e", some 8⟩], quote := "Appeal that ruling in writing to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.015», "b/2", some 3⟩, rules := [{ kind := .permission, who := "appellant", what := "supply supporting documentation and evidence for consideration", exc := ["/us/cfr/t33/s127.015/e applies"], refs := [⟨UsLaw.Cfr.T33.«s127.015», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.015», "e", some 8⟩], quote := "Supply supporting documentation and evidence that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.015», "c", some 4⟩, rules := [{ kind := .duty, who := "District Commander", what := "issue ruling after reviewing appeal", refs := [⟨UsLaw.Cfr.T33.«s127.015», "b", some 1⟩], quote := "The District Commander issues a ruling" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.015», "c/1", some 5⟩, rules := [{ kind := .permission, who := "any dissatisfied person", what := "appeal ruling to Assistant Commandant for Prevention Policy", exc := ["/us/cfr/t33/s127.015/e applies"], refs := [⟨UsLaw.Cfr.T33.«s127.015», "c", some 4⟩, ⟨UsLaw.Cfr.T33.«s127.015», "e", some 8⟩], quote := "Appeal that ruling in writing to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.015», "c/2", some 6⟩, rules := [{ kind := .permission, who := "appellant", what := "supply supporting documentation and evidence for consideration", exc := ["/us/cfr/t33/s127.015/e applies"], refs := [⟨UsLaw.Cfr.T33.«s127.015», "c", some 4⟩, ⟨UsLaw.Cfr.T33.«s127.015», "e", some 8⟩], quote := "Supply supporting documentation and evidence that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.015», "d", some 7⟩, rules := [{ kind := .effect, who := "ruling of Assistant Commandant", what := "constitute final agency action after review", refs := [⟨UsLaw.Cfr.T33.«s127.015», "c", some 4⟩], quote := "which is final agency action." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.015», "e", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.015», "e/1", some 9⟩, rules := [{ kind := .permission, who := "appellant", what := "present appeal orally", cond := ["delay in written appeal harms operations"], refs := [⟨UsLaw.Cfr.T33.«s127.015», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.015», "c", some 4⟩], quote := "May be presented orally; and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.015», "e/2", some 10⟩, rules := [{ kind := .duty, who := "appellant", what := "submit appeal in writing within five days", cond := ["appeal presented orally"], when := "within five days after oral presentation", refs := [⟨UsLaw.Cfr.T33.«s127.015», "e/1", some 9⟩, ⟨UsLaw.Cfr.T33.«s127.015», "e/2/i", some 11⟩, ⟨UsLaw.Cfr.T33.«s127.015», "e/2/ii", some 12⟩], quote := "Must be submitted in writing within" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.015», "e/2/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.015», "e/2/ii", some 12⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s110_125 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.125»,
+noncomputable def c_s127_017 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.017»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.125», "a", some 0⟩, rules := [{ kind := .definition, who := "Area A-1", what := "water area opposite Morro Bay within described bounds", scope := "Morro Bay Harbor, Calif.", quote := "Area A-1. Opposite the City of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.125», "b", some 1⟩, rules := [{ kind := .definition, who := "Area A-2", what := "water area from Fairbanks Point within described bounds", scope := "Morro Bay Harbor, Calif.", quote := "Area A-2. Beginning at a point" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T33.«s127.017», "a", some 0⟩, rules := [{ kind := .power, who := "COTP", what := "allow alternative procedures methods or equipment standards", cond := ["/us/cfr/t33/s127.017/a/1", "/us/cfr/t33/s127.017/a/2"], refs := [⟨UsLaw.Cfr.T33.«s127.017», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.017», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "COTP may allow alternative procedures, methods" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.017», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "operator", what := "submit written request at least 30 days prior", exc := ["COTP authorizes shorter time"], when := "at least 30 days before", quote := "submits a written request for the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.017», "a/2", some 2⟩, rules := [{ kind := .effect, who := "alternative", what := "provide at least same degree of safety", quote := "provides at least the same degree" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.017», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.017», "b/1", some 4⟩, rules := [{ kind := .procedure, who := "COTP", what := "approve or disapprove alternative in writing", refs := [⟨UsLaw.Cfr.T33.«s127.017», "a", some 0⟩], quote := "In writing; or" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.017», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "COTP", what := "approve or disapprove orally with subsequent written confirmation", refs := [⟨UsLaw.Cfr.T33.«s127.017», "a", some 0⟩], quote := "Orally, with subsequent written confirmation." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s110_126 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.126»,
+noncomputable def c_s127_019 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.019»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.126», "", none⟩, rules := [{ kind := .definition, who := "Monterey Harbor special anchorage area", what := "waters between shoreline and described coordinates", scope := "Monterey Harbor, Calif.", quote := "The waters of Monterey Harbor between" }] }],
-    worded := [none] }
-
-noncomputable def c_s110_126a : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.126a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.126a», "", none⟩, rules := [{ kind := .definition, who := "Richardson Bay Anchorage", what := "portion of Richardson Bay north of described line excluding channels", scope := "San Francisco Bay, Calif.", quote := "That portion of Richardson Bay, north" }] }],
-    worded := [none] }
-
-noncomputable def c_s110_127 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.127»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.127», "a", some 0⟩, rules := [{ kind := .definition, who := "Willow Beach anchorage area", what := "portion of Lake Mohave enclosed by shore and described points", scope := "Willow Beach, Ariz.", quote := "That portion of Lake Mohave enclosed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.127», "b", some 1⟩, rules := [{ kind := .definition, who := "Katherine anchorage area", what := "portion of Lake Mohave enclosed by shore and described points", scope := "Katherine, Ariz.", quote := "That portion of Lake Mohave inclosed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.127», "c", some 2⟩, rules := [{ kind := .definition, who := "El Dorado Canyon anchorage area", what := "portion of Lake Mohave enclosed by shore and described points", scope := "El Dorado Canyon, Nev.", quote := "That portion of Lake Mohave inclosed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.127», "d", some 3⟩, rules := [{ kind := .definition, who := "Cottonwood Cove anchorage area", what := "portion of Lake Mohave enclosed by shore and described points", scope := "Cottonwood Cove, Nev.", quote := "That portion of Lake Mohave inclosed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.127», "e", some 4⟩, rules := [{ kind := .definition, who := "Area A, Overton Beach", what := "portion of Lake Mead enclosed by shore and described points", scope := "Overton Beach, Nev.", quote := "That portion of Lake Mead inclosed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.127», "f", some 5⟩, rules := [{ kind := .definition, who := "Echo Bay anchorage area", what := "portion of Lake Mead enclosed by shore and described points", scope := "Echo Bay, Nev.", quote := "That portion of Lake Mead inclosed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.127», "g", some 6⟩, rules := [{ kind := .definition, who := "Callville Bay anchorage area", what := "portion of Lake Mead enclosed by shore and described points", scope := "Callville Bay, Nev.", quote := "That portion of Lake Mead inclosed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.127», "h", some 7⟩, rules := [{ kind := .definition, who := "Las Vegas Wash anchorage area", what := "portion of Lake Mead enclosed by shore and described points", scope := "Las Vegas Wash, Nev.", quote := "That portion of Lake Mead inclosed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.127», "i", some 8⟩, rules := [{ kind := .definition, who := "Hemenway Harbor anchorage area", what := "portion of Lake Mead enclosed by shore and described points", scope := "Hemenway Harbor, Nev.", quote := "That portion of Lake Mead inclosed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.127», "j", some 9⟩, rules := [{ kind := .definition, who := "Kingman Wash anchorage area", what := "portion of Lake Mead enclosed by shore and described points", scope := "Kingman Wash, Ariz.", quote := "That portion of Lake Mead inclosed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.127», "k", some 10⟩, rules := [{ kind := .definition, who := "Temple Bar anchorage area", what := "portion of Lake Mead enclosed by shore and described points", scope := "Temple Bar, Ariz.", quote := "That portion of Lake Mead inclosed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.127», "l", some 11⟩, rules := [{ kind := .definition, who := "Greggs anchorage area", what := "portion of Lake Mead enclosed by shore and described points", scope := "Greggs, Ariz.", quote := "That portion of Lake Mead inclosed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.127», "m", some 12⟩, rules := [{ kind := .definition, who := "Pierce Ferry anchorage area", what := "portion of Lake Mead enclosed by shore and described points", scope := "Pierce Ferry, Ariz.", quote := "That portion of Lake Mead inclosed" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.127», "n", some 13⟩, rules := [{ kind := .definition, who := "South Bay anchorage area", what := "portion of Lake Mead enclosed by shore and described points", scope := "South Bay, Ariz.", quote := "That portion of Lake Mead inclosed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s110_1a : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.1a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.1a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.1a», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Section 110.155 Port of New York", what := "regulated under 46 U.S.C. Chapter 700", refs := [⟨UsLaw.Cfr.T33.«s110.155», "", none⟩], quote := "Section 110.155 Port of New York" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.1a», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.1a», "b", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s110_25 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.25», "a", some 0⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Beverly Harbor north of Salem Neck", scope := "Salem, Mass.", quote := "(a) Beverly Harbor, north of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.25», "b", some 1⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area upstream of Popes Bridge outside dredged channel", scope := "Bass River, Mass.", quote := "(b) Bass River. All of" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.25», "c", some 2⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in South Channel principally for recreational craft", scope := "Salem Sound, Mass.", quote := "(c) South Channel. Bounded by" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.25», "d", some 3⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Beverly and Mackerel Coves", scope := "Beverly Harbor, Mass.", quote := "(d) Beverly and Mackerel Coves," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.25», "e", some 4⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Collins Cove", scope := "Salem, Mass.", refs := [⟨UsLaw.Cfr.T33.«s110.25», "a", some 0⟩], quote := "(e) Collins Cove, Salem, MA." }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s127.019», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator of active facility", what := "submit Operations Manual and Emergency Manual to COTP", quote := "must submit an Operations Manual and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.019», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit manuals to COTP at least 30 days prior", exc := ["manuals examined and unchanged since"], when := "at least 30 days before transferring", quote := "must submit an Operations Manual and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.019», "c", some 2⟩, rules := [{ kind := .duty, who := "submitter", what := "include date or revision identifying information", when := "submitted after September 10, 2021", quote := "must include a date, revision date" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.019», "d", some 3⟩, rules := [{ kind := .duty, who := "COTP", what := "provide examination notice with revision date to facility", cond := ["manuals meet respective required sections"], refs := [⟨UsLaw.Cfr.T33.«s127.305», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.1305», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.307», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.1307», "", none⟩], quote := "COTP will provide notice to the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.019», "e", some 4⟩, rules := [{ kind := .duty, who := "COTP", what := "notify facility explaining why manual fails requirements", cond := ["manual does not meet this part"], quote := "COTP will notify the facility with" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s110_26 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.26»,
+noncomputable def c_s127_101 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.26», "", none⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Marblehead Harbor", scope := "Marblehead Harbor, Mass.", quote := "The area comprises that portion" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T33.«s127.101», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "meet specified criteria in NFPA 59A", scope := "marine transfer area for LNG", refs := [⟨UsLaw.Cfr.T33.«s127.101», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s127.101», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.101», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.101», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.101», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s127.101», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s127.101», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "marine transfer area for LNG must meet" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.101», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.101», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.101», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.101», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.101», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.101», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.101», "g", some 6⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s110_27 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.27»,
+noncomputable def c_s127_103 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.27», "", none⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Lynn Harbor in Broad Sound", scope := "Lynn Harbor, Mass.", quote := "North of a line bearing" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T33.«s127.103», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "design piers and wharves to resist earthquake forces", cond := ["facility handling LNG in earthquake region"], quote := "piers and wharves must be designed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.103», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.103», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "construct specified substructures of concrete or steel", exc := ["moorings and breasting dolphins"], amt := "5 meters, 15 meters", scope := "substructures within 5m pipe or 15m flange", refs := [⟨UsLaw.Cfr.T33.«s127.103», "b", some 1⟩], quote := "Be made of concrete or steel" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.103», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "ensure substructures have two-hour fire endurance rating", exc := ["moorings and breasting dolphins"], amt := "2 hours", scope := "substructures within 5m pipe or 15m flange", refs := [⟨UsLaw.Cfr.T33.«s127.103», "b", some 1⟩], quote := "Have a fire endurance rating of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.103», "c", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "limit LNG or LPG storage tank volume to minimum", refs := [⟨UsLaw.Cfr.T33.«s127.103», "c/1", some 5⟩, ⟨UsLaw.Cfr.T33.«s127.103», "c/2", some 6⟩, ⟨UsLaw.Cfr.T33.«s127.103», "c/3", some 7⟩], quote := "tanks must have the minimum volume" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.103», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.103», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.103», "c/3", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s110_29 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.29»,
+noncomputable def c_s127_105 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.105»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.29», "a", some 0⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in vicinity of Pleasant Park Yacht Club", scope := "Winthrop, Mass.", quote := "(a) Vicinity of Pleasant Park" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.29», "b", some 1⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Mystic River on east side of Tobin Bridge", scope := "Boston Inner Harbor, Mass.", quote := "(b) Mystic River, east side" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.29», "c", some 2⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Mystic River on west side of Tobin Bridge", scope := "Boston Inner Harbor, Mass.", quote := "(c) Mystic River, west side" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.29», "d", some 3⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area Boston Inner Harbor A", scope := "Boston Inner Harbor, Mass.", quote := "(d) Boston Inner Harbor A." }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s127.105», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "locate LNG impounding spaces to avoid fire damage", quote := "LNG impounding spaces must be located" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.105», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.105», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "locate LNG loading flange at least 300m from bridge", amt := "300 meters", refs := [⟨UsLaw.Cfr.T33.«s127.105», "b", some 1⟩], quote := "Each bridge crossing a navigable waterway." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.105», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "locate LNG loading flange at least 300m from tunnel", amt := "300 meters", refs := [⟨UsLaw.Cfr.T33.«s127.105», "b", some 1⟩], quote := "Each entrance to any tunnel under" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s110_3 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.3»,
+noncomputable def c_s127_107 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.107»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.3», "", none⟩, rules := [{ kind := .other, who := "special anchorage areas", what := "regulations for USCG Northeast District appear in §§ 110.4 through 110.60", refs := [⟨UsLaw.Cfr.T33.«s110.4», "", none⟩, ⟨UsLaw.Cfr.T33.«s110.60», "", none⟩], quote := "Regulations designating special anchorage areas in" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s127.107», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "provide independent emergency power source meeting NFPA 70", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "electrical power system must have a" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.107», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "ensure emergency power operates specified shutdown, comms, fire, lighting", refs := [⟨UsLaw.Cfr.T33.«s127.107», "b/1", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.107», "b/2", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.107», "b/3", some 4⟩, ⟨UsLaw.Cfr.T33.«s127.107», "b/4", some 5⟩], quote := "emergency power source must provide enough" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.107», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.107», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.107», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.107», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.107», "c", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "ensure auxiliary generator meets Section 700.12 NFPA 70", cond := ["auxiliary generator used for emergency power"], refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "must meet Section 700.12 of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s127_109 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.109», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "provide lighting system and separate emergency lighting", scope := "marine transfer area for LNG", quote := "marine transfer area for LNG must" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.109», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "locate or shield outdoor lighting against navigational interference", quote := "All outdoor lighting must be located" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.109», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.109», "c/1", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "provide average horizontal illumination of 54 lux at flange", amt := "54 lux", scope := "1 meter above deck at loading flange", refs := [⟨UsLaw.Cfr.T33.«s127.109», "c", some 2⟩], quote := "54 lux (five foot-candles) at" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.109», "c/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "provide average horizontal illumination of 11 lux at work areas", amt := "11 lux", scope := "1 meter above deck at each work area", refs := [⟨UsLaw.Cfr.T33.«s127.109», "c", some 2⟩], quote := "11 lux (one foot-candle) at" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.109», "d", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "provide emergency lighting for shutdown, communications, firefighting", refs := [⟨UsLaw.Cfr.T33.«s127.109», "d/1", some 6⟩, ⟨UsLaw.Cfr.T33.«s127.109», "d/2", some 7⟩, ⟨UsLaw.Cfr.T33.«s127.109», "d/3", some 8⟩], quote := "emergency lighting must provide lighting for" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.109», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.109», "d/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.109», "d/3", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s127_1101 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1101», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1101», "a", some 0⟩, rules := [{ kind := .duty, who := "piping system", what := "comply with ASME B31.3-2020", scope := "marine transfer area for LHG", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "designed and constructed in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1101», "b", some 1⟩, rules := [{ kind := .duty, who := "pipeline", what := "be protected from vehicular damage and comply with 49 CFR 195.248", scope := "pier, wharf, or navigable waters", refs := [⟨UsLaw.Cfr.T49.«s195.248», "", none⟩], quote := "Each pipeline on a pier or wharf" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1101», "c", some 2⟩, rules := [{ kind := .duty, who := "transfer manifold", what := "have isolation valve with bleed discharging safely", scope := "liquid transfer or vapor return line", quote := "have an isolation valve with a bleed" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1101», "d", some 3⟩, rules := [{ kind := .duty, who := "liquid-transfer or vapor return line", what := "have accessible isolation valve near transfer area edge", scope := "marine transfer area for LHG", quote := "readily accessible isolation valve located near" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1101», "e", some 4⟩, rules := [{ kind := .duty, who := "power-operated isolation valve", what := "close without hydraulic shock or excessive stresses", amt := "30 seconds", quote := "timed to close so that it will" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1101», "f", some 5⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "have vapor return line attaching to vessel connection", cond := ["transfers to or from vessel requiring return"], quote := "equipped with a vapor return line" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1101», "g", some 6⟩, rules := [{ kind := .duty, who := "manifold", what := "be marked to indicate each LHG handled", cond := ["two or more LHGs loaded or unloaded"], quote := "identified or marked to indicate each LHG" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1101», "h", some 7⟩, rules := [{ kind := .duty, who := "pipeline", what := "have static, lightning, and stray current precautions per API RP 2003", cond := ["used to transfer flammable liquids or vapors"], refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "precautions against static, lightning, and stray" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s127_1102 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "a/1", some 1⟩, rules := [{ kind := .duty, who := "hose", what := "be made of materials resistant to LHG transferred", scope := "marine transfer area for LHG", quote := "resistant to each LHG transferred" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "a/2", some 2⟩, rules := [{ kind := .duty, who := "hose", what := "withstand foreseeable temperature and pressure with MAWP at least 1030 kPa", amt := "1030 kPa gauge (149.4 psig)", scope := "marine transfer area for LHG", quote := "constructed to withstand the temperature and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "a/3", some 3⟩, rules := [{ kind := .duty, who := "hose", what := "be designed for bursting pressure at least five times MAWP", amt := "5 * MAWP", scope := "marine transfer area for LHG", quote := "minimum bursting pressure of a least" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "hose connection", what := "be full-threaded", scope := "marine transfer area for LHG", quote := "Full-threaded connections" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "hose flange", what := "meet ASME B16.5-2020", scope := "marine transfer area for LHG", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "meet ASME B16.5-2020" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "a/4/iii", some 7⟩, rules := [{ kind := .duty, who := "hose coupling", what := "be quick connect coupling acceptable to Commandant", scope := "marine transfer area for LHG", quote := "Quick connect couplings that are acceptable" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "a/5", some 8⟩, rules := [{ kind := .duty, who := "hose", what := "be adequately supported against parts, LHG, and ice", scope := "marine transfer area for LHG", quote := "adequately supported against the weight of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "a/6", some 9⟩, rules := [{ kind := .duty, who := "hose", what := "have no kinks, bulges, soft spots, or defects", scope := "marine transfer area for LHG", quote := "have no kinks, bulges, soft spots" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "a/7", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "a/7/i", some 11⟩, rules := [{ kind := .duty, who := "hose", what := "be permanently marked with each suitable LHG", scope := "marine transfer area for LHG", quote := "Each LHG for which it is" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "a/7/ii", some 12⟩, rules := [{ kind := .duty, who := "hose", what := "be permanently marked with MAWP at service temperature", scope := "marine transfer area for LHG", quote := "Its MAWP at the corresponding service" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "a/7/iii", some 13⟩, rules := [{ kind := .duty, who := "hose", what := "be permanently marked with minimum service temperature", cond := ["used at other than ambient temperature"], scope := "marine transfer area for LHG", quote := "minimum service temperature" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "b", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "b/1", some 15⟩, rules := [{ kind := .duty, who := "loading arm", what := "be made of materials resistant to LHG transferred", quote := "materials resistant to each LHG transferred" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "b/2", some 16⟩, rules := [{ kind := .duty, who := "loading arm", what := "withstand foreseeable transfer temperature and pressure", quote := "withstand the temperature and pressure foreseeable" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "b/3", some 17⟩, rules := [{ kind := .duty, who := "loading arm", what := "be adequately supported against parts, LHG, and ice", quote := "adequately supported against the weight of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "b/4", some 18⟩, rules := [{ kind := .duty, who := "loading arm", what := "have extension-limit alarm", exc := ["examined Operations Manual requires person doing same"], refs := [⟨UsLaw.Cfr.T33.«s127.1305», "", none⟩], quote := "alarm to indicate when it is" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "b/5", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "b/5/i", some 20⟩, rules := [{ kind := .duty, who := "loading arm", what := "be permanently marked with each LHG it handles", quote := "Each LHG it may handle" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "b/5/ii", some 21⟩, rules := [{ kind := .duty, who := "loading arm", what := "be permanently marked with MAWP at service temperature", quote := "Its MAWP at the corresponding service temperature" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1102», "b/5/iii", some 22⟩, rules := [{ kind := .duty, who := "loading arm", what := "be permanently marked with minimum service temperature", cond := ["used at other than ambient temperature"], quote := "minimum service temperature" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s127_1103 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1103», "a", some 0⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "comply with 49 CFR part 41 seismic standards", scope := "new facilities and new construction", quote := "comply with the standards for seismic" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1103», "b", some 1⟩, rules := [{ kind := .duty, who := "substructure", what := "have fire-endurance rating of at least two hours", exc := ["moorings and breasting dolphins"], amt := "2 hours", scope := "within 4.5m of pipe/equipment or 15m flange", quote := "fire-endurance rating of not less than" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s127_1105 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1105», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1105», "a", some 0⟩, rules := [{ kind := .duty, who := "structure", what := "prevent accumulation of flammable or toxic gases", scope := "marine transfer area for LHG", quote := "prevent the accumulation of flammable or" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1105», "b", some 1⟩, rules := [{ kind := .duty, who := "impounding space", what := "prevent fire heat flux damaging vessel movement", scope := "marine transfer area for LHG", quote := "heat flux from a fire over" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1105», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1105», "c/1", some 3⟩, rules := [{ kind := .duty, who := "manifold, loading arm, or flange", what := "be located at least 60 meters from waterway bridge", amt := "60 meters (197 feet)", quote := "located at least 60 meters (197" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1105», "c/2", some 4⟩, rules := [{ kind := .duty, who := "manifold, loading arm, or flange", what := "be located at least 60 meters from waterway tunnel", amt := "60 meters (197 feet)", quote := "tunnel under a navigable waterway" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1105», "d", some 5⟩, rules := [{ kind := .duty, who := "manifold, loading arm, or flange", what := "be located at least 30 meters from public roadway/railway", amt := "30 meters (98.5 feet)", quote := "located at least 30 meters (98.5" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s127_1107 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1107», "", none⟩, rules := [{ kind := .duty, who := "electrical equipment and wiring", what := "comply with NFPA 70", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "specified by, and must be installed" }] }],
     worded := [none] }
 
-noncomputable def c_s110_30 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.30»,
+noncomputable def c_s127_1109 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1109»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "a", some 0⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in vicinity of South Boston Yacht Club", scope := "South Boston, Mass.", quote := "(a) Vicinity of South Boston" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "b", some 1⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Dorchester Bay near Savin Hill Yacht Club", scope := "Dorchester Bay, Mass.", quote := "(b) Dorchester Bay, in vicinity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "c", some 2⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Dorchester Bay near Dorchester Yacht Club", scope := "Dorchester Bay, Mass.", quote := "(c) Dorchester Bay, in vicinity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "d", some 3⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Quincy Bay near Wollaston Yacht Clubs", scope := "Quincy Bay, Mass.", quote := "(d) Quincy Bay, in vicinity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "e", some 4⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Quincy Bay near Merrymount Yacht Club", scope := "Quincy Bay, Mass.", quote := "(e) Quincy Bay, in vicinity" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "f", some 5⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Weymouth Fore River near Quincy Yacht Club", scope := "Weymouth Fore River, Mass.", quote := "(f) Weymouth Fore River, in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "g", some 6⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Weymouth Fore River near Wessagussett Yacht Club", scope := "Weymouth Fore River, Mass.", quote := "(g) Weymouth Fore River, in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "h", some 7⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Weymouth Fore River near Gull Point", scope := "Weymouth Fore River, Mass.", quote := "(h) Weymouth Fore River, in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "i", some 8⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Weymouth Back River near Eastern Neck", scope := "Weymouth Back River, Mass.", quote := "(i) Weymouth Back River, in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "j", some 9⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Area No. 1 in Allerton Harbor", scope := "Allerton Harbor, Mass.", quote := "(j) Area No. 1 in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "k", some 10⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Area No. 2 in Hull Bay", scope := "Hull Bay, Mass.", quote := "(k) Area No. 2 in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "l", some 11⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Area No. 3 in Hull Bay", scope := "Hull Bay, Mass.", quote := "(l) Area No. 3 in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "m", some 12⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Hingham Harbor Area 1", scope := "Hingham Harbor, Mass.", quote := "(m) Hingham Harbor Area 1." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "n", some 13⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Hingham Harbor Area 2", scope := "Hingham Harbor, Mass.", quote := "(n) Hingham Harbor Area 2." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "o", some 14⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Hingham Harbor Area 3", scope := "Hingham Harbor, Mass.", quote := "(o) Hingham Harbor Area 3." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "p", some 15⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Hingham Harbor Area 4", scope := "Hingham Harbor, Mass.", quote := "(p) Hingham Harbor Area 4." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.30», "q", some 16⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Hingham Harbor Area 5", scope := "Hingham Harbor, Mass.", quote := "(q) Hingham Harbor Area 5." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1109», "a", some 0⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "have outdoor lighting illuminating transfer area", when := "transfers take place sunset to sunrise", scope := "marine transfer area for LHG", quote := "have outdoor lighting that illuminates the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1109», "b", some 1⟩, rules := [{ kind := .duty, who := "outdoor lighting", what := "avoid being mistaken for nav-aids or interfering with navigation", quote := "located or shielded so that it cannot" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1109», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1109», "c/1", some 3⟩, rules := [{ kind := .duty, who := "outdoor lighting", what := "provide at least 54 lux at loading flange", amt := "54 lux (5 foot-candles)", quote := "54 lux (5 foot-candles) at" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1109», "c/2", some 4⟩, rules := [{ kind := .duty, who := "outdoor lighting", what := "provide at least 11 lux across remainder of area", amt := "11 lux (1 foot-candle)", scope := "marine transfer area for LHG", quote := "11 lux (1 foot-candle) for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s110_31 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.31»,
+noncomputable def c_s127_111 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.111»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.31», "a", some 0⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Area No. 1 in Allerton Harbor", scope := "Hull, Mass.", quote := "(a) Area No. 1 in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.31», "b", some 1⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Area No. 2 in Hull Bay", scope := "Hull, Mass.", quote := "(b) Area No. 2 in" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.31», "c", some 2⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Area No. 3 in Hull Bay", scope := "Hull, Mass.", quote := "(c) Area No. 3 in" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s127.111», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "provide ship-to-shore and separate emergency communication system", scope := "marine transfer area for LNG", quote := "marine transfer area for LNG must" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.111», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "ensure ship-to-shore communications system is dedicated voice", quote := "dedicated system that allows voice communication" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s127_1111 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1111», "a", some 0⟩, rules := [{ kind := .duty, who := "marine transfer area for LHG", what := "possess two-way voice communication between vessel and facility PICs", quote := "communication system that enables continuous two" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1111», "b", some 1⟩, rules := [{ kind := .duty, who := "communication system", what := "be usable and effective in all transfer phases and weather", quote := "usable and effective in all phases" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1111», "c", some 2⟩, rules := [{ kind := .duty, who := "communication device", what := "be listed as intrinsically safe", cond := ["used during transfer of flammable LHG"], quote := "listed as intrinsically safe by Underwriters" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s110_32 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.32»,
+noncomputable def c_s127_1113 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1113»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.32», "a", some 0⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Area 1 in Hingham Harbor", scope := "Hingham, Mass.", quote := "(a) Area 1. Beginning at" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.32», "b", some 1⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Area 2 in Hingham Harbor", scope := "Hingham, Mass.", quote := "(b) Area 2. Beginning at" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.32», "c", some 2⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Area 3 in Hingham Harbor", scope := "Hingham, Mass.", quote := "(c) Area 3. Beginning at" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.32», "d", some 3⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Area 4 in Hingham Harbor", scope := "Hingham, Mass.", quote := "(d) Area 4. Beginning at" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.32», "e", some 4⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage Area 5 in Hingham Harbor", scope := "Hingham, Mass.", quote := "(e) Area 5. Beginning at" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1113», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1113», "a/1", some 1⟩, rules := [{ kind := .duty, who := "marine transfer area for LHG", what := "have warning signs meeting paragraph (b)", refs := [⟨UsLaw.Cfr.T33.«s127.1113», "b", some 4⟩], quote := "Meet paragraph (b) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1113», "a/2", some 2⟩, rules := [{ kind := .duty, who := "marine transfer area for LHG", what := "have warning signs visible from shore and water", quote := "Can be seen from the shore" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1113», "a/3", some 3⟩, rules := [{ kind := .duty, who := "marine transfer area for LHG", what := "bear designated warning text", exc := ["paragraph (c) permits omitting specific words"], refs := [⟨UsLaw.Cfr.T33.«s127.1113», "c", some 8⟩], quote := "bear the following text: Warning Dangerous" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1113», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1113», "b/1", some 5⟩, rules := [{ kind := .duty, who := "warning sign letter", what := "be in block style", quote := "In block style" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1113», "b/2", some 6⟩, rules := [{ kind := .duty, who := "warning sign letter", what := "be black on white background", quote := "Black on a white background" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1113», "b/3", some 7⟩, rules := [{ kind := .duty, who := "warning sign letter", what := "be at least 7.6 centimeters high", amt := "7.6 centimeters (3 inches)", quote := "least 7.6 centimeters (3 inches)" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1113», "c", some 8⟩, rules := [{ kind := .permission, who := "facility", what := "omit 'No Smoking' and 'No Open Lights' from warning signs", cond := ["transferred product is not flammable"], quote := "words “No Smoking” and “No Open" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s110_37 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.37»,
+noncomputable def c_s127_113 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.113»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.37», "", none⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Sesuit Harbor southerly of jetties", scope := "Dennis, Mass.", quote := "All the waters of Sesuit" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s127.113», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "install warning signs visible from shore and water", scope := "marine transfer area for LNG", refs := [⟨UsLaw.Cfr.T33.«s127.113», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.113», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.113», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.113», "b", some 4⟩], quote := "marine transfer area for LNG must" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.113», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.113», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.113», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.113», "b", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "ensure warning sign letters are 7.6cm high black block", amt := "7.6 centimeters", refs := [⟨UsLaw.Cfr.T33.«s127.113», "b/1", some 5⟩, ⟨UsLaw.Cfr.T33.«s127.113», "b/2", some 6⟩, ⟨UsLaw.Cfr.T33.«s127.113», "b/3", some 7⟩], quote := "Each letter in the words on" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.113», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.113», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.113», "b/3", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s127_1203 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1203», "a", some 0⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "have at least two portable or one fixed gas detector", cond := ["transfers a flammable LHG"], amt := "2", scope := "marine transfer area for LHG", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "at least two portable gas detectors" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1203», "b", some 1⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "have at least two portable or one fixed gas detector", cond := ["transfers toxic LHG other than anhydrous ammonia"], amt := "2", refs := [⟨UsLaw.Cfr.T29.«s1910.1000», "", none⟩], quote := "transfers a toxic LHG, other than" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1203», "c", some 2⟩, rules := [{ kind := .duty, who := "gas detector", what := "serve to detect leaks, accumulations, and worker exposure", refs := [⟨UsLaw.Cfr.T33.«s127.1203», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s127.1203», "b", some 1⟩], quote := "Each gas detector required by paragraph" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s127_1205 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1205», "a", some 0⟩, rules := [{ kind := .duty, who := "LHG piping system", what := "have quick-closing shutoff valve", refs := [⟨UsLaw.Cfr.T33.«s127.1101», "c", some 2⟩], quote := "have a quick-closing shutoff valve to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1205», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1205», "b/1", some 2⟩, rules := [{ kind := .duty, who := "shutoff valve", what := "close on loss of power", quote := "Close on loss of power" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1205», "b/2", some 3⟩, rules := [{ kind := .duty, who := "shutoff valve", what := "close in 30 seconds or less from activation", amt := "30 seconds", quote := "30 seconds or less" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1205», "b/3", some 4⟩, rules := [{ kind := .duty, who := "shutoff valve", what := "be capable of local manual and remote closing", quote := "capable of local manual closing and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1205», "b/4", some 5⟩, rules := [{ kind := .duty, who := "shutoff valve", what := "have fusible elements melting below 105 °C or sensor", cond := ["piping transfers flammable LHG"], amt := "< 105 °C (221 °F)", quote := "fusible elements that melt at less" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1205», "c", some 6⟩, rules := [{ kind := .duty, who := "remote actuator", what := "be accessible, marked, and auto-shut down transfer pumps", amt := ">= 15 meters (49.2 feet)", quote := "remote actuator for each valve must" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s127_1207 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1207»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1207», "a", some 0⟩, rules := [{ kind := .duty, who := "marine transfer area for LHG", what := "have amber light visible for 1600 meters", amt := "1,600 meters (1 mile)", quote := "rotating or flashing amber light that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1207», "b", some 1⟩, rules := [{ kind := .duty, who := "marine transfer area for LHG", what := "have siren audible for 1600 meters", amt := "1,600 meters (1 mile)", quote := "siren that is audible for at" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1207», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "propose alternative warning devices for COTP approval", cond := ["obstruction prevents meeting visibility or audibility ranges"], refs := [⟨UsLaw.Cfr.T33.«s127.1207», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s127.1207», "b", some 1⟩], quote := "propose for approval by the local" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s127_1209 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1209»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1209», "", none⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "provide 5-minute respiratory protection for employees", cond := ["transferring specified toxic LHGs"], amt := "5 minutes", scope := "marine transfer area for LHG", quote := "provide equipment for respiratory protection for" }] }],
     worded := [none] }
 
-noncomputable def c_s110_38 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.38»,
+noncomputable def c_s127_1301 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1301»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.38», "", none⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Edgartown Harbor easterly of channel", scope := "Edgartown Harbor, Mass.", quote := "An area in the inner" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1301», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "serve or use uncertified PIC of transfers", exc := ["person satisfies qualifications in (a)(1) through (a)(4)"], refs := [⟨UsLaw.Cfr.T33.«s127.1301», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.1301», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.1301», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.1301», "a/4", some 4⟩], quote := "No person may serve, or use" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1301», "a/1", some 1⟩, rules := [{ kind := .duty, who := "PIC candidate", what := "have at least 48 hours transfer experience with LHG", amt := "48 hours", quote := "least 48 hours' transfer experience" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1301», "a/2", some 2⟩, rules := [{ kind := .duty, who := "PIC candidate", what := "know hazards of each LHG being transferred", quote := "Knows the hazards of each LHG" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1301», "a/3", some 3⟩, rules := [{ kind := .duty, who := "PIC candidate", what := "know rules of this subpart", quote := "Knows the rules of this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1301», "a/4", some 4⟩, rules := [{ kind := .duty, who := "PIC candidate", what := "know procedures in Operations and Emergency manuals", quote := "procedures in the examined Operations Manual" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1301», "b", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "certify PIC qualifications in writing and keep available", when := "before PIC supervises transfer", refs := [⟨UsLaw.Cfr.T33.«s127.1301», "a", some 0⟩], quote := "certify in writing that that person" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s127_1302 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1302»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "ensure PICs receive training in specified subjects", refs := [⟨UsLaw.Cfr.T33.«s127.1203», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.1209», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.1503», "", none⟩], quote := "Each operator of a waterfront facility" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "a/9/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "a/9/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "a/9/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "a/9/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "a/10", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "b", some 15⟩, rules := [{ kind := .duty, who := "trained person", what := "receive refresher training at least every 5 years", amt := "5 years", refs := [⟨UsLaw.Cfr.T33.«s127.1302», "a", some 0⟩], quote := "refresher training in the same subjects" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "c", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "maintain training records for employment plus 12 months", amt := "duration + 12 months", refs := [⟨UsLaw.Cfr.T33.«s127.1302», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s127.1302», "b", some 15⟩], quote := "maintain, for each person trained, a" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1302», "d", some 17⟩, rules := [{ kind := .permission, who := "operator", what := "use OSHA or EPA hazard communication training for (a)", refs := [⟨UsLaw.Cfr.T29.«s1910.120», "", none⟩, ⟨UsLaw.Cfr.T40.«s311.1», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.1302», "a", some 0⟩], quote := "may be used to satisfy the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s127_1303 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1303», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "conduct transfer after suspension order | until: COTP withdraws order", cond := ["COTP issues transfer suspension order"], quote := "no transfer may take place at" }] }],
     worded := [none] }
 
-noncomputable def c_s110_4 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.4»,
+noncomputable def c_s127_1305 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1305»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.4», "a", some 0⟩, rules := [{ kind := .establishment, who := "Rockland Harbor special anchorage area", what := "established per described coordinates", amt := "vessels <= 20 meters", quote := "Rockland Harbor. Beginning at a point" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.4», "b", some 1⟩, rules := [{ kind := .establishment, who := "Camden Harbor, Sherman Cove Anchorage A", what := "established per described coordinates", quote := "Anchorage A. All of the waters" },
-        { kind := .establishment, who := "Camden Harbor, Sherman Cove Anchorage B", what := "established per described coordinates", quote := "Anchorage B. All of the waters" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.4», "c", some 2⟩, rules := [{ kind := .establishment, who := "Stonington Harbor, Crotch Island anchorage area", what := "established per described coordinates", quote := "Crotch Island. All of the waters" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.4», "d", some 3⟩, rules := [{ kind := .establishment, who := "Belfast Bay Special anchorage area A", what := "established per described coordinates", quote := "Special anchorage area A. All of" },
-        { kind := .establishment, who := "Belfast Bay Special anchorage area B", what := "established per described coordinates", quote := "Special anchorage area B. All of" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1305», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1305», "a", some 0⟩, rules := [{ kind := .duty, who := "Operations Manual", what := "contain description of transfer systems and diagrams", quote := "description of each liquid-transfer system and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1305», "b", some 1⟩, rules := [{ kind := .duty, who := "Operations Manual", what := "contain duties of persons assigned to transfers", quote := "duties of each person assigned to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1305», "c", some 2⟩, rules := [{ kind := .duty, who := "Operations Manual", what := "contain relief-valve setting or MAWP", quote := "maximum relief-valve setting or MAWP" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1305», "d", some 3⟩, rules := [{ kind := .duty, who := "Operations Manual", what := "contain telephone numbers of supervisors, watch, and security", scope := "marine transfer area for LHG", quote := "telephone numbers of supervisors, persons in" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1305», "e", some 4⟩, rules := [{ kind := .duty, who := "Operations Manual", what := "contain description of security systems", quote := "description for each security system provided" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1305», "f", some 5⟩, rules := [{ kind := .duty, who := "Operations Manual", what := "contain description of training programs under § 127.1302", refs := [⟨UsLaw.Cfr.T33.«s127.1302», "", none⟩], quote := "description of the training programs established" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1305», "g", some 6⟩, rules := [{ kind := .duty, who := "Operations Manual", what := "contain procedures for security violations", quote := "procedures to follow for security violations" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1305», "h", some 7⟩, rules := [{ kind := .duty, who := "Operations Manual", what := "contain transfer procedures for each LHG handled", quote := "procedures for transfer that include" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1305», "h/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1305», "h/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1305», "h/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1305», "h/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1305», "h/5", some 12⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s127_1307 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1307»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Emergency Manual", what := "contain LHG descriptions, hazards, and response procedures", quote := "For each LHG handled" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "a/2", some 7⟩, rules := [{ kind := .duty, who := "Emergency Manual", what := "contain description of emergency shutdown under § 127.1205", refs := [⟨UsLaw.Cfr.T33.«s127.1205», "", none⟩], quote := "description of the emergency shutdown required" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "a/3", some 8⟩, rules := [{ kind := .duty, who := "Emergency Manual", what := "contain procedures for emergency shutdown", quote := "procedures for emergency shutdown" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "a/4", some 9⟩, rules := [{ kind := .duty, who := "Emergency Manual", what := "contain description of required firefighting equipment", refs := [⟨UsLaw.Cfr.T33.«s127.1501», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s127.1503», "", none⟩], quote := "description of the number, kind, place" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "a/5", some 10⟩, rules := [{ kind := .duty, who := "Emergency Manual", what := "contain emergency response phone numbers", quote := "telephone numbers of local Coast Guard" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "a/6", some 11⟩, rules := [{ kind := .duty, who := "Emergency Manual", what := "contain place and provisions of personnel shelters", cond := ["facility has personnel shelters"], quote := "place of and provisions in each" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "a/7", some 12⟩, rules := [{ kind := .duty, who := "Emergency Manual", what := "contain location of first-aid stations", cond := ["facility has first-aid stations"], quote := "location of each station" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "a/8", some 13⟩, rules := [{ kind := .duty, who := "Emergency Manual", what := "contain emergency mooring and unmooring procedures", quote := "Emergency procedures for mooring and unmooring" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "a/9", some 14⟩, rules := [{ kind := .duty, who := "Emergency Manual", what := "contain copy of written agreement under § 127.1505(a)(2)", cond := ["off-site organization furnishes emergency response"], refs := [⟨UsLaw.Cfr.T33.«s127.1505», "a/2", some 2⟩], quote := "copy of the written agreement required" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1307», "b", some 15⟩, rules := [{ kind := .permission, who := "operator", what := "use OSHA emergency plans to satisfy Emergency Manual", refs := [⟨UsLaw.Cfr.T29.«s1910.38», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.1307», "a", some 0⟩], quote := "may be used to comply with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s127_1309 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1309»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1309», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1309», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "ensure manual copy available and display device safe", scope := "marine transfer area", quote := "printed or electronic copy of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1309», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "ensure transfer conducted per Operations Manual", quote := "transfer is conducted in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1309», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "ensure emergency response conducted per Emergency Manual", quote := "emergency response is conducted in accordance" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s127_1311 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1311»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1311», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1311», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "ensure motor vehicle parks only in designated space", when := "LHG is transferred or stored", scope := "marine transfer area", quote := "Stops or parks a motor vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1311», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "ensure no motor vehicle refueling within area", when := "LHG is transferred or stored", scope := "marine transfer area", quote := "Refuels a motor vehicle within the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1311», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "ensure no ignition source vehicle operated near containers", when := "LHG is transferred or stored", amt := "15 meters (49.2 feet)", quote := "Operates a vehicle or other mobile" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1311», "b", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "designate and mark compliant parking spaces", cond := ["motor vehicles permitted to stop in area"], amt := "15 meters (49.2 feet)", scope := "marine transfer area for LHG", quote := "designate and mark parking spaces that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1311», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1311», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1311», "b/3", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s127_1313 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1313»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1313», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "ensure hazardous materials not stored in transfer area", exc := ["exempted under paragraphs (a)(1) through (a)(4)"], scope := "marine transfer area for LHG", refs := [⟨UsLaw.Cfr.T49.«s172.101», "", none⟩], quote := "ensure that no materials listed in" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1313», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1313», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1313», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1313», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1313», "b", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "ensure non-bulk flammable liquids stored per NFPA 30", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "stored in accordance with NFPA 30" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s127_1315 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1315»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "a", some 0⟩, rules := [{ kind := .duty, who := "PIC", what := "inspect transfer piping and equipment before transfer", quote := "Inspect piping and equipment within the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "b", some 1⟩, rules := [{ kind := .duty, who := "PIC", what := "determine storage tank parameters before transfer", quote := "Determine the contents, pressure, temperature, and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "c", some 2⟩, rules := [{ kind := .duty, who := "PIC", what := "confer and agree with vessel PIC before transfer", refs := [⟨UsLaw.Cfr.T33.«s127.1315», "c/1", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.1315», "c/2", some 4⟩, ⟨UsLaw.Cfr.T33.«s127.1315», "c/3", some 5⟩, ⟨UsLaw.Cfr.T33.«s127.1315», "c/4", some 6⟩], quote := "Confer with the person in charge" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "d", some 7⟩, rules := [{ kind := .duty, who := "PIC", what := "ensure vessel securely moored without strain on transfer system", quote := "Ensure that the vessel is securely" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "e", some 8⟩, rules := [{ kind := .duty, who := "PIC", what := "ensure transfer system aligned before transfer", quote := "Ensure that each part of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "f", some 9⟩, rules := [{ kind := .duty, who := "PIC", what := "ensure display of warning signs under § 127.1113", refs := [⟨UsLaw.Cfr.T33.«s127.1113», "", none⟩], quote := "display of the warning signs required" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "g", some 10⟩, rules := [{ kind := .duty, who := "PIC", what := "ensure smoking and fire protection requirements met", quote := "requirements of this part concerning smoking" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "h", some 11⟩, rules := [{ kind := .duty, who := "PIC", what := "ensure qualified personnel on duty per manual and rules", refs := [⟨UsLaw.Cfr.T33.«s127.1301», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.1302», "", none⟩], quote := "Ensure that qualified personnel are on" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "h/i", some 12⟩, rules := [{ kind := .duty, who := "PIC", what := "test communication system and gas detectors before transfer", refs := [⟨UsLaw.Cfr.T33.«s127.1111», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.1203», "", none⟩], quote := "Test the following to determine that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "h/i/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "h/i/2", some 14⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s127_1317 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1317»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1317», "a", some 0⟩, rules := [{ kind := .duty, who := "person in charge of transfer for the facility", what := "ensure no LHG transfer until Declaration of Inspection executed and signed", refs := [⟨UsLaw.Cfr.T33.«s127.1317», "c", some 2⟩], quote := "must ensure that no person transfers LHG" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1317», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person in charge of transfer for the facility", what := "sign Declaration of Inspection", exc := ["fulfilled requirements of § 127.1315 and initialed Declaration"], refs := [⟨UsLaw.Cfr.T33.«s127.1315», "", none⟩], quote := "No person in charge of transfer for" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1317», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1317», "c/1", some 3⟩, rules := [{ kind := .duty, who := "person in charge of transfer", what := "include vessel name and facility name in Declaration", refs := [⟨UsLaw.Cfr.T33.«s127.1317», "c", some 2⟩], quote := "The name of the vessel and that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1317», "c/2", some 4⟩, rules := [{ kind := .duty, who := "person in charge of transfer", what := "include transfer begin date and time in Declaration", refs := [⟨UsLaw.Cfr.T33.«s127.1317», "c", some 2⟩], quote := "The date and time that the transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1317», "c/3", some 5⟩, rules := [{ kind := .duty, who := "person in charge of transfer", what := "list § 127.1315 requirements with initials of both persons in charge", refs := [⟨UsLaw.Cfr.T33.«s127.1317», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.1315», "", none⟩], quote := "A list of the requirements in § 127.1315" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1317», "c/4", some 6⟩, rules := [{ kind := .duty, who := "person in charge of transfer", what := "include signatures of both persons in charge with date and time", refs := [⟨UsLaw.Cfr.T33.«s127.1317», "c", some 2⟩], quote := "The signatures of both the person in" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1317», "c/5", some 7⟩, rules := [{ kind := .duty, who := "person in charge of transfer", what := "include signature, date, and time of each relief person in charge", refs := [⟨UsLaw.Cfr.T33.«s127.1317», "c", some 2⟩], quote := "The signature of each relief person in" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1317», "d", some 8⟩, rules := [{ kind := .duty, who := "person in charge of transfer for the facility", what := "give one signed Declaration copy to vessel person in charge", quote := "must give one signed copy of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1317», "e", some 9⟩, rules := [{ kind := .duty, who := "operator of a facility", what := "retain signed Declaration copy at facility for 30 days after transfer", amt := "30 days", quote := "must retain a signed copy of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s127_1319 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1319»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1319», "a", some 0⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "notify COTP of LHG transfer time and place", when := "at least 4 hours before transfer begins", amt := "4 hours", quote := "must notify the COTP of the time" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1319», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1319», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure marine transfer area supervised by certified person with no other duties", when := "during transfer", scope := "marine transfer area for LHG", quote := "The marine transfer area for LHG is" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1319», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure person in charge supervises transfers only to one vessel at time", exc := ["authorized by the COTP"], when := "during transfer", quote := "The person in charge supervises transfers only" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1319», "b/3", some 4⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure no person transferring fuel or oily waste is involved", when := "during transfer", quote := "No person transferring fuel or oily waste" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1319», "b/4", some 5⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure no vessel is moored outboard of any LHG vessel", exc := ["allowed by COTP or examined Operations Manual"], when := "during transfer", quote := "No vessel is moored outboard of any" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1319», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1319», "c/1", some 7⟩, rules := [{ kind := .duty, who := "person in charge of transfer for the facility", what := "maintain communication with person in charge aboard LHG vessel", when := "during transfer", quote := "Maintain communication with the person in charge" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1319», "c/2", some 8⟩, rules := [{ kind := .duty, who := "person in charge of transfer for the facility", what := "ensure inspection of piping and equipment occurs at least once per transfer", when := "during transfer", quote := "Ensure that an inspection of the transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1319», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1319», "c/3/i", some 10⟩, rules := [{ kind := .duty, who := "person in charge of transfer for the facility", what := "ensure LHG transfer discontinued immediately upon release or fire detection", when := "during transfer", quote := "Transfer of LHG is discontinued as soon" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1319», "c/3/ii", some 11⟩, rules := [{ kind := .duty, who := "person in charge of transfer for the facility", what := "ensure flammable LHG transfer discontinued when storms or uncontrolled fires approach", when := "during transfer", quote := "Transfer of flammable LHG is discontinued when" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1319», "c/4", some 12⟩, rules := [{ kind := .duty, who := "person in charge of transfer for the facility", what := "ensure required outdoor lighting is turned on between sunset and sunrise", when := "between sunset and sunrise", refs := [⟨UsLaw.Cfr.T33.«s127.1109», "", none⟩], quote := "Ensure that the outdoor lighting required by" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1319», "d", some 13⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure hoses and loading arms are drained and depressurized before disconnecting", when := "upon completion of transfer of LHG", quote := "must ensure that hoses and loading arms" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s127_1321 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1321»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1321», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1321», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure no person intentionally releases LHG into the environment", quote := "No person intentionally releases LHG into the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1321», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure warning devices notify vessels or persons threatened outside transfer area", cond := ["release threatens vessels or persons outside transfer area"], quote := "If a release of LHG or its" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1321», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1321», "b/1", some 4⟩, rules := [{ kind := .duty, who := "person in charge of transfer for the facility", what := "immediately notify vessel person in charge that transfer must shut down", cond := ["LHG or its vapor is released"], quote := "Immediately notify the person in charge of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1321», "b/2", some 5⟩, rules := [{ kind := .duty, who := "person in charge of transfer for the facility", what := "shut down transfer in coordination with vessel person in charge", cond := ["LHG or its vapor is released"], quote := "Shut down transfer in coordination with the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1321», "b/3", some 6⟩, rules := [{ kind := .duty, who := "person in charge of transfer for the facility", what := "notify the COTP of the release", cond := ["LHG or its vapor is released"], quote := "Notify the COTP of the release; and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1321», "b/4", some 7⟩, rules := [{ kind := .prohibition, who := "person in charge of transfer for the facility", what := "resume transfer", cond := ["LHG or its vapor is released"], exc := ["authorized by the COTP"], quote := "Not resume transfer until authorized by the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s127_1325 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1325»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1325», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1325», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1325», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "limit access to area to designated work, vessel, delivery, service personnel", scope := "marine transfer area for LHG", quote := "Personnel who work in the area, transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1325», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "permit access to area by Federal, State, and local officials", scope := "marine transfer area for LHG", quote := "Federal, State, and local officials; and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1325», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "permit access to area by other persons authorized by operator", scope := "marine transfer area for LHG", quote := "Other persons authorized by the operator;" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1325», "b", some 4⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure persons entering are positively identified and non-employees display badge", scope := "marine transfer area for LHG", quote := "Each person allowed into the area is" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1325», "c", some 5⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "station guards and install fences or devices to prevent unauthorized access", exc := ["alternative measures approved by COTP where guards impracticable"], scope := "marine transfer area for LHG", quote := "Guards are stationed, and fences or other" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1325», "d", some 6⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "allow Coast Guard personnel access at any time for examination or boarding", quote := "Coast Guard personnel are allowed access to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s127_1401 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1401», "", none⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure equipment is operable and non-igniting equipment used", scope := "marine transfer area for LHG", quote := "Each operator of a waterfront facility handling" }] }],
+    worded := [none] }
+
+noncomputable def c_s127_1403 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1403», "a", some 0⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "conduct visual inspection for defects of untestable pressure relief devices", quote := "Each operator of a waterfront facility handling" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1403», "b", some 1⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "conduct paragraph (a) inspection at least annually, intervals not exceeding 15 months", amt := "15 months", refs := [⟨UsLaw.Cfr.T33.«s127.1403», "a", some 0⟩], quote := "The operator must conduct the inspection required" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s127_1405 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1405»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1405», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1405», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1405», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure equipment is repaired to meet applicable subpart requirements", quote := "The equipment continues to meet the applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1405», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure equipment is repaired so safety is not compromised", quote := "Safety is not compromised; and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1405», "b", some 3⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure welding and cutting meet NFPA 51B", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "Welding and cutting meet NFPA 51B" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s127_1407 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1407»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1407», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1407», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "conduct static liquid-pressure test and verify set pressure after alteration", scope := "marine transfer area for LHG", quote := "After the system or the valves are" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1407», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "conduct static liquid-pressure test and verify set pressure after major repairs", scope := "marine transfer area for LHG", quote := "After major repairs to the system or" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1407», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "conduct static liquid-pressure test and verify set pressure after MAWP increase", scope := "marine transfer area for LHG", quote := "After any increase in the MAWP" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1407», "a/4", some 4⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "conduct static liquid-pressure test and verify set pressure at least annually", amt := "15 months", scope := "marine transfer area for LHG", quote := "At least once each calendar year," }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1407», "b", some 5⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "maintain test pressure at 1.1 times MAWP for 30 minutes", amt := "30 minutes", refs := [⟨UsLaw.Cfr.T33.«s127.1407», "a", some 0⟩], quote := "The pressure for the test under paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1407», "c", some 6⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "test each pressure gauge at least annually, intervals within 15 months", amt := "15 months", quote := "The operator must conduct a test of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1407», "d", some 7⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "test remote operating or indicating equipment annually, intervals within 15 months", amt := "15 months", quote := "The operator must conduct a test of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1407», "e", some 8⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "test emergency shutdown every two months or before each transfer", amt := "2 months", refs := [⟨UsLaw.Cfr.T33.«s127.1205», "", none⟩], quote := "The operator must conduct a test of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1407», "f", some 9⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "test warning alarm every six months or before each transfer", amt := "6 months", refs := [⟨UsLaw.Cfr.T33.«s127.1207», "", none⟩], quote := "The operator must conduct a test of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s127_1409 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1409»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1409», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1409», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "keep on file description of components inspected or tested", refs := [⟨UsLaw.Cfr.T33.«s127.1403», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.1407», "", none⟩], quote := "A description of the components inspected or" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1409», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "keep on file date and results of each inspection or test", refs := [⟨UsLaw.Cfr.T33.«s127.1403», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.1407», "", none⟩], quote := "The date and results of each inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1409», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "keep on file description of repairs made after inspection or test", quote := "A description of any repair made after" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1409», "a/4", some 4⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "keep on file date and description of alteration or major repair", quote := "The date and a description of each" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1409», "b", some 5⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "keep paragraph (a) records on file for at least 24 months", amt := "24 months", refs := [⟨UsLaw.Cfr.T33.«s127.1409», "a", some 0⟩], quote := "The operator must keep this information on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s127_1501 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1501», "a", some 0⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "determine fire equipment by evaluation, describe in Emergency Manual, submit to COTP", refs := [⟨UsLaw.Cfr.T33.«s127.1307», "", none⟩], quote := "The number, kind, and place of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1501», "b", some 1⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "maintain, inspect, and test all fire equipment so it performs intendedly", quote := "All fire equipment for each facility must" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1501», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1501», "c/1", some 3⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "ensure hydrants and standpipes are red or conspicuous and readily accessible", quote := "Hydrants and standpipes." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1501», "c/2", some 4⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "ensure hose stations are red or conspicuous and readily accessible", quote := "Hose stations." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1501», "c/3", some 5⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "ensure portable fire extinguishers are red or conspicuous and readily accessible", quote := "Portable fire extinguishers." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1501», "c/4", some 6⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "ensure fire monitors are red or conspicuous and readily accessible", quote := "Fire monitors." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1501», "d", some 7⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "ensure fire equipment bears approval of UL, FM, or NFPA-recognized laboratory", quote := "Fire equipment must bear the approval, if" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s127_1503 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1503»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1503», "", none⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "provide portable fire extinguishers in marine transfer area under NFPA 10", scope := "marine transfer area for LHG", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "Each operator of a waterfront facility handling" }] }],
+    worded := [none] }
+
+noncomputable def c_s127_1505 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1505»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1505», "a", some 0⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "arrange for emergency response and rescue pending arrival of firefighting resources", quote := "Each waterfront facility handling LHG must arrange" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1505», "a/1", some 1⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "furnish appropriate training and protective equipment to facility response personnel", cond := ["response and rescue performed by facility personnel"], refs := [⟨UsLaw.Cfr.T29.«s1910.120», "", none⟩], quote := "If response and rescue are performed by" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1505», "a/2", some 2⟩, rules := [{ kind := .duty, who := "off-site organization", what := "enter into written agreement specifying services and response time for personnel", cond := ["response and rescue performed by off-site organization"], quote := "If response and rescue are performed by" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1505», "b", some 3⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s110_40 : Coverage :=
-  { sec := UsLaw.Cfr.T33.«s110.40»,
+noncomputable def c_s127_1507 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1507»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s110.40», "", none⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Silver Beach Harbor", scope := "North Falmouth, Mass.", quote := "All the waters of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1507», "a", some 0⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "maintain water supply, distribution means, and specified wharf piping and hose", exc := ["evaluation required by § 127.1501(a) indicates otherwise"], scope := "marine transfer area for LHG", refs := [⟨UsLaw.Cfr.T33.«s127.1501», "a", some 0⟩], quote := "Each waterfront facility handling LHG must have" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1507», "b", some 1⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "ensure water system supplies all fixed systems plus 1000 gpm for 2 hours", amt := "2 hours, 1000 gpm", quote := "Each water system must fully and simultaneously" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s127_1509 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1509»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1509», "a", some 0⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "make available gas-suitable portable or wheeled fire extinguishers at strategic sites", cond := ["facility transfers flammable LHG"], scope := "marine transfer area for LHG", refs := [⟨UsLaw.Cfr.T33.«s127.1501», "a", some 0⟩], quote := "Within each marine transfer area for LHG" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1509», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1509», "b/1", some 2⟩, rules := [{ kind := .permission, who := "waterfront facility handling LHG", what := "specify low-, medium-, or high-expansion foam fixed system in evaluation", refs := [⟨UsLaw.Cfr.T33.«s127.1501», "a", some 0⟩], quote := "Low-, medium-, or high-expansion foam." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1509», "b/2", some 3⟩, rules := [{ kind := .permission, who := "waterfront facility handling LHG", what := "specify dry chemicals fixed system in evaluation", refs := [⟨UsLaw.Cfr.T33.«s127.1501», "a", some 0⟩], quote := "Dry chemicals." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1509», "b/3", some 4⟩, rules := [{ kind := .permission, who := "waterfront facility handling LHG", what := "specify deluge, spray, or sprinkle water fixed system in evaluation", refs := [⟨UsLaw.Cfr.T33.«s127.1501», "a", some 0⟩], quote := "Water applied as deluge, spray, or" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1509», "b/4", some 5⟩, rules := [{ kind := .permission, who := "waterfront facility handling LHG", what := "specify carbon dioxide fixed system in evaluation", refs := [⟨UsLaw.Cfr.T33.«s127.1501», "a", some 0⟩], quote := "Carbon dioxide." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1509», "b/5", some 6⟩, rules := [{ kind := .permission, who := "waterfront facility handling LHG", what := "specify other NFPA approved fire extinguishing media in evaluation", refs := [⟨UsLaw.Cfr.T33.«s127.1501», "a", some 0⟩], quote := "Other NFPA approved fire extinguishing media." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s127_1511 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1511»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1511», "", none⟩, rules := [{ kind := .duty, who := "waterfront facility handling LHG", what := "have international shore connection meeting ASTM F1121-87", cond := ["facility receives foreign flag vessels"], scope := "marine transfer area for LHG", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "Each marine transfer area for LHG that" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s105_130, c_s105_135, c_s105_140, c_s105_145, c_s105_150, c_s105_200, c_s105_205, c_s105_210, c_s105_215, c_s105_220, c_s105_225, c_s105_230, c_s105_235, c_s105_237, c_s105_240, c_s105_245, c_s105_250, c_s105_253, c_s105_255, c_s105_257, c_s105_260, c_s105_265, c_s105_270, c_s105_275, c_s105_280, c_s105_285, c_s105_290, c_s105_292, c_s105_295, c_s105_296, c_s105_300, c_s105_305, c_s105_310, c_s105_400, c_s105_405, c_s105_410, c_s105_415, c_s105_500, c_s105_505, c_s105_510, c_s105_515, c_s105_525, c_s105_530, c_s105_535, c_s105_540, c_s105_545, c_s105_550, c_s106_100, c_s106_105, c_s106_110, c_s106_115, c_s106_120, c_s106_125, c_s106_130, c_s106_135, c_s106_140, c_s106_145, c_s106_200, c_s106_205, c_s106_210, c_s106_215, c_s106_220, c_s106_225, c_s106_230, c_s106_235, c_s106_240, c_s106_245, c_s106_250, c_s106_255, c_s106_258, c_s106_260, c_s106_262, c_s106_265, c_s106_270, c_s106_275, c_s106_280, c_s106_300, c_s106_305, c_s106_310, c_s106_400, c_s106_405, c_s106_410, c_s106_415, c_s107_200, c_s107_205, c_s107_210, c_s107_215, c_s107_220, c_s107_225, c_s107_230, c_s107_240, c_s109_01, c_s109_05, c_s109_07, c_s109_10, c_s109_15, c_s109_20, c_s110_1, c_s110_10, c_s110_100, c_s110_111, c_s110_115, c_s110_120, c_s110_125, c_s110_126, c_s110_126a, c_s110_127, c_s110_1a, c_s110_25, c_s110_26, c_s110_27, c_s110_29, c_s110_3, c_s110_30, c_s110_31, c_s110_32, c_s110_37, c_s110_38, c_s110_4, c_s110_40]
+noncomputable def c_s127_1601 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1601», "", none⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure no person smokes in marine transfer area", exc := ["flammable LHG absent and location designated under local law"], scope := "marine transfer area for LHG", quote := "Each operator of a waterfront facility handling" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1601», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1601», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s127_1603 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1603»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1603», "", none⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure no person conducts hotwork on facility or moored vessel", exc := ["COTP issued permit and permit conditions are met"], quote := "Each operator of a waterfront facility handling" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1603», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1603», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s127_1605 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.1605»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1605», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1605», "a", some 0⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure no open fires or open flame lamps in transfer area", scope := "marine transfer area for LHG", quote := "There are no open fires or open" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1605», "b", some 1⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure heating equipment will not ignite combustible material in transfer area", scope := "marine transfer area for LHG", quote := "Heating equipment will not ignite combustible material;" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1605», "c", some 2⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure chimneys and appliances have spark arrestors where required", scope := "marine transfer area for LHG", quote := "Each chimney and appliance has a spark" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1605», "d", some 3⟩, rules := [{ kind := .duty, who := "operator of waterfront facility handling LHG", what := "ensure rubbish, debris, and waste go into appropriate receptacles", scope := "marine transfer area for LHG", quote := "All rubbish, debris, and waste go" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s127_201 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.201», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "provide audio and visual alarms for fixed sensors", quote := "Fixed sensors must have audio and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.201», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.201», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "install vapor sensors in enclosed accumulation areas", quote := "Be in each enclosed area where" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.201», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "ensure continuous vapor sensors meet Section 16.4 NFPA 59A", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "Meet Section 16.4 of NFPA" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.201», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.201», "c/1", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "install fire sensors in hazardous Class I locations", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "Be in each enclosed or covered" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.201», "c/2", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "ensure continuous fire sensors meet Section 16.4 NFPA 59A", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "Meet Section 16.4 of NFPA" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s127_203 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.203», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "provide at least two portable methane gas detectors", amt := "2", scope := "marine transfer area for LNG", quote := "have at least two portable gas" }] }],
+    worded := [none] }
+
+noncomputable def c_s127_205 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.205», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.205», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "provide emergency shutdown system that activates manually", scope := "each transfer system", quote := "Can be activated manually; and" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.205», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "ensure shutdown activates automatically at 40 percent LFL", amt := "40%", scope := "each transfer system", refs := [⟨UsLaw.Cfr.T33.«s127.201», "b", some 1⟩], quote := "Is activated automatically when the fixed" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s127_207 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.207»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.207», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "provide amber warning light of at least 5000 candelas", amt := "5000 candelas", scope := "marine transfer area for LNG", quote := "rotating or flashing amber light with" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.207», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "provide audible siren of at least 125 decibels", amt := "125 decibels", scope := "marine transfer area for LNG", quote := "siren with a minimum 1/3-octave" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.207», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "ensure light and siren unobstructed for 1.6 kilometers", amt := "1.6 kilometers", quote := "warning alarm is not obstructed for" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s127_301 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.301», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "serve as person in charge of shoreside transfer", exc := ["qualified under paragraphs (a)(1) through (a)(4)"], refs := [⟨UsLaw.Cfr.T33.«s127.301», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.301», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.301», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.301», "a/4", some 4⟩], quote := "No person may serve, and the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.301», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.301», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.301», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.301», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.301», "b", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "certify qualification in writing and retain copy for inspection", when := "before supervising a transfer", refs := [⟨UsLaw.Cfr.T33.«s127.301», "a", some 0⟩], quote := "operator must certify in writing that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s127_303 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.303», "", none⟩, rules := [{ kind := .prohibition, who := "operator or owner", what := "conduct LNG transfer operations during suspension order", cond := ["suspension order given"], exc := ["withdrawn by COTP"], quote := "no LNG transfer operations may be" }] }],
+    worded := [none] }
+
+noncomputable def c_s127_305 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.305»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.305», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "include specified descriptions and procedures in Operations Manual", refs := [⟨UsLaw.Cfr.T33.«s127.305», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s127.305», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.305», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.305», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.305», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s127.305», "f/1", some 6⟩, ⟨UsLaw.Cfr.T33.«s127.305», "f/2", some 7⟩, ⟨UsLaw.Cfr.T33.«s127.305», "f/3", some 8⟩, ⟨UsLaw.Cfr.T33.«s127.305», "f/4", some 9⟩, ⟨UsLaw.Cfr.T33.«s127.305», "g", some 10⟩, ⟨UsLaw.Cfr.T33.«s127.503», "", none⟩], quote := "Each Operations Manual must contain" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.305», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.305», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.305», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.305», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.305», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.305», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.305», "f/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.305», "f/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.305», "f/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.305», "f/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.305», "g", some 10⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s127_307 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.307»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.307», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "include specified emergency procedures and contacts in Emergency Manual", refs := [⟨UsLaw.Cfr.T33.«s127.307», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s127.307», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.307», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.307», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.307», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s127.307», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s127.307», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s127.307», "h", some 7⟩], quote := "Each Emergency Manual must contain" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.307», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.307», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.307», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.307», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.307», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.307», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.307», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.307», "h", some 7⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s127_309 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.309»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.309», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.309», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "ensure manual copies readily available during LNG transfers", scope := "marine transfer area", quote := "LNG transfer operations are not conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.309», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "conduct each transfer operation per examined Operations Manual", quote := "Each transfer operation is conducted in" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.309», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "conduct emergency response per examined Emergency Manual", quote := "Each emergency response is in accordance" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s127_311 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.311»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.311», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "designate and mark parking spaces meeting specified restrictions", refs := [⟨UsLaw.Cfr.T33.«s127.311», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.311», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.311», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.311», "a/4", some 4⟩], quote := "operator must designate and mark parking" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.311», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.311», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.311», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.311», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.311», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.311», "b/1", some 6⟩, rules := [{ kind := .prohibition, who := "any person", what := "stop or park outside designated parking spaces", when := "during transfer operations", quote := "Stop or park a motor vehicle" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.311», "b/2", some 7⟩, rules := [{ kind := .prohibition, who := "any person", what := "refuel any motor vehicle", when := "during transfer operations", quote := "Refuel any motor vehicle." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s127_313 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.313»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.313», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "restrict stored flammable materials in transfer area to enumerated items", scope := "marine transfer area for LNG", refs := [⟨UsLaw.Cfr.T33.«s127.313», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.313», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.313», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.313», "a/4", some 4⟩, ⟨UsLaw.Cfr.T33.«s127.313», "a/5", some 5⟩], quote := "ensure that only the following flammable" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.313», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.313», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.313», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.313», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.313», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.313», "b", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "store flammable liquids in accordance with NFPA 30", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "Flammable liquids must be stored in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s127_315 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.315»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "", none⟩, rules := [{ kind := .duty, who := "person in charge of shoreside transfer", what := "perform pre-transfer inspection and testing requirements before transfer", when := "before transferring LNG", refs := [⟨UsLaw.Cfr.T33.«s127.315», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s127.315», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.315», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.315», "d", some 7⟩, ⟨UsLaw.Cfr.T33.«s127.315», "e", some 8⟩, ⟨UsLaw.Cfr.T33.«s127.315», "f", some 9⟩, ⟨UsLaw.Cfr.T33.«s127.315», "g", some 10⟩, ⟨UsLaw.Cfr.T33.«s127.315», "h", some 11⟩, ⟨UsLaw.Cfr.T33.«s127.315», "h/i", some 12⟩], quote := "person in charge of shoreside transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "e", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "f", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "g", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "h", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "h/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "h/i/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "h/i/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "h/i/3", some 15⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s127_317 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.317»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.317», "a", some 0⟩, rules := [{ kind := .duty, who := "person in charge of shoreside transfer", what := "ensure Declaration of Inspection executed before transfer", when := "after pre-transfer inspection completed", refs := [⟨UsLaw.Cfr.T33.«s127.317», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.315», "", none⟩], quote := "ensure that no person transfers LNG" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.317», "b", some 1⟩, rules := [{ kind := .duty, who := "person in charge of shoreside transfer", what := "distribute signed copies and retain for 30 days", when := "30 days after completion of transfer", amt := "30 days", quote := "retain one signed copy at the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.317», "c", some 2⟩, rules := [{ kind := .duty, who := "person in charge of shoreside transfer", what := "include required details and signatures in Declaration of Inspection", refs := [⟨UsLaw.Cfr.T33.«s127.317», "c/1", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.317», "c/2", some 4⟩, ⟨UsLaw.Cfr.T33.«s127.317», "c/3", some 5⟩, ⟨UsLaw.Cfr.T33.«s127.317», "c/4", some 6⟩, ⟨UsLaw.Cfr.T33.«s127.317», "c/5", some 7⟩, ⟨UsLaw.Cfr.T33.«s127.315», "", none⟩], quote := "Each Declaration of Inspection must contain" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.317», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.317», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.317», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.317», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.317», "c/5", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s127_319 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.319»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.319», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.319», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.319», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "maintain sole supervision of transfer area during transfer", when := "during LNG transfer operations", scope := "marine transfer area for LNG", refs := [⟨UsLaw.Cfr.T33.«s127.319», "", none⟩], quote := "under the supervision of a person" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.319», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "exclude fuel or oily waste handlers from LNG transfer", when := "during LNG transfer operations", refs := [⟨UsLaw.Cfr.T33.«s127.319», "", none⟩], quote := "transferring fuel or oily waste are" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.319», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "prohibit mooring vessels outboard without COTP permission", when := "during LNG transfer operations", refs := [⟨UsLaw.Cfr.T33.«s127.319», "", none⟩], quote := "No vessels are moored outboard of" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.319», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.319», "b/1", some 5⟩, rules := [{ kind := .duty, who := "person in charge of shoreside transfer", what := "maintain continuous communication with vessel person in charge", when := "during LNG transfer operations", refs := [⟨UsLaw.Cfr.T33.«s127.319», "", none⟩], quote := "Be in continuous communication with the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.319», "b/2", some 6⟩, rules := [{ kind := .duty, who := "person in charge of shoreside transfer", what := "inspect piping and equipment for defects at least once per transfer", when := "at least once every transfer", refs := [⟨UsLaw.Cfr.T33.«s127.319», "", none⟩], quote := "conducted at least once every transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.319», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.319», "b/3/i", some 8⟩, rules := [{ kind := .duty, who := "person in charge of shoreside transfer", what := "discontinue transfer before electrical storms or adjacent fires", when := "during LNG transfer operations", refs := [⟨UsLaw.Cfr.T33.«s127.319», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.319», "b/3", some 7⟩], quote := "Before electrical storms or uncontrolled fires" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.319», "b/3/ii", some 9⟩, rules := [{ kind := .duty, who := "person in charge of shoreside transfer", what := "discontinue transfer immediately upon fire detection", when := "as soon as fire detected", refs := [⟨UsLaw.Cfr.T33.«s127.319», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.319», "b/3", some 7⟩], quote := "As soon as a fire is" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.319», "b/4", some 10⟩, rules := [{ kind := .duty, who := "person in charge of shoreside transfer", what := "ensure lighting systems turned on between sunset and sunrise", when := "between sunset and sunrise", refs := [⟨UsLaw.Cfr.T33.«s127.319», "", none⟩], quote := "lighting systems are turned on between" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s127_321 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.321»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.321», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.321», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "prevent LNG release into navigable waters of United States", scope := "navigable waters of the United States", quote := "No person releases LNG into the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.321», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "activate warning alarm to notify nearby vessels of release", cond := ["LNG is released"], quote := "activation of the warning alarm." }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.321», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.321», "b/1", some 4⟩, rules := [{ kind := .duty, who := "person in charge of shoreside transfer", what := "immediately notify vessel transfer person in charge to shutdown", cond := ["LNG is released"], when := "immediately", quote := "Immediately notify the person in charge" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.321», "b/2", some 5⟩, rules := [{ kind := .duty, who := "person in charge of shoreside transfer", what := "shutdown transfer operations", cond := ["LNG is released"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.321», "b/3", some 6⟩, rules := [{ kind := .duty, who := "person in charge of shoreside transfer", what := "notify COTP of release", cond := ["LNG is released"], quote := "Notify the COTP of the release" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.321», "b/4", some 7⟩, rules := [{ kind := .prohibition, who := "person in charge of shoreside transfer", what := "resume transfer operations without COTP authorization", cond := ["LNG was released"], exc := ["authorized by COTP"], quote := "Not resume transfer operations until authorized" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s127_401 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.401», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "maintain equipment in safe condition to avoid release or ignition", quote := "equipment required under this part is" }] }],
+    worded := [none] }
+
+noncomputable def c_s127_403 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.403», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "visually inspect untestable relief devices at least once calendar year", when := "at least once each calendar year", amt := "15 months", refs := [⟨UsLaw.Cfr.T33.«s127.405», "", none⟩], quote := "conduct a visual inspection for defects" }] }],
+    worded := [none] }
+
+noncomputable def c_s127_405 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.405»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.405», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.405», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "repair equipment safely to meet subpart and NFPA 59A", refs := [⟨UsLaw.Cfr.T33.«s127.405», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.405», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "Equipment repairs are made so that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.405», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.405», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.405», "b", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "conduct welding in accordance with NFPA 51B and 59A", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "Welding is done in accordance with" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s127_407 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.407»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.407», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "pressure test transfer system and verify relief valve set pressure", when := "after alteration, repair, MAWP increase, or annually", amt := "15 months", refs := [⟨UsLaw.Cfr.T33.«s127.407», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.407», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.407», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.407», "a/4", some 4⟩, ⟨UsLaw.Cfr.T33.«s127.407», "b", some 5⟩], quote := "operator must pressure test under paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.407», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.407», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.407», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.407», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.407», "b", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "conduct transfer system test at 1.1 times MAWP for 30 minutes", amt := "1.1 times MAWP, 30 minutes", refs := [⟨UsLaw.Cfr.T33.«s127.407», "a", some 0⟩], quote := "pressure for the transfer system test" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s127_409 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.409»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.409», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "maintain file of test description, date, results, and actions", refs := [⟨UsLaw.Cfr.T33.«s127.409», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.409», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.409», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.407», "", none⟩], quote := "operator must keep on file the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.409», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.409», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.409», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.409», "b", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "retain required test information for 24 months", amt := "24 months", refs := [⟨UsLaw.Cfr.T33.«s127.409», "a", some 0⟩], quote := "required by this section must be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s127_501 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.501», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "complete required training before LNG is transferred", when := "before LNG is transferred", quote := "training required by this subpart must" }] }],
+    worded := [none] }
+
+noncomputable def c_s127_503 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.503»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "ensure all full-time employees trained in firefighting and hazards", refs := [⟨UsLaw.Cfr.T33.«s127.503», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.503», "a/2", some 2⟩], quote := "full-time employees have training in" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "b", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "ensure transfer personnel receive specified additional operational training", refs := [⟨UsLaw.Cfr.T33.«s127.503», "b/1", some 4⟩, ⟨UsLaw.Cfr.T33.«s127.503», "b/2", some 5⟩, ⟨UsLaw.Cfr.T33.«s127.503», "b/3", some 6⟩, ⟨UsLaw.Cfr.T33.«s127.503», "b/4", some 7⟩, ⟨UsLaw.Cfr.T33.«s127.503», "b/5", some 8⟩, ⟨UsLaw.Cfr.T33.«s127.503», "b/6/i", some 10⟩, ⟨UsLaw.Cfr.T33.«s127.503», "b/6/ii", some 11⟩, ⟨UsLaw.Cfr.T33.«s127.503», "b/6/iii", some 12⟩, ⟨UsLaw.Cfr.T33.«s127.503», "b/6/iv", some 13⟩], quote := "person assigned for transfer operations has" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "b/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "b/6", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "b/6/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "b/6/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "b/6/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "b/6/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.503», "c", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "provide refresher training at least once every five years", when := "at least once every 5 years", amt := "5 years", refs := [⟨UsLaw.Cfr.T33.«s127.503», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s127.503», "b", some 3⟩], quote := "refresher training in the same subjects" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s127_601 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.601», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "ensure additional fire equipment meets subpart requirements", quote := "Fire equipment and systems provided in" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.601», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "ensure fire devices are accessible and red or conspicuous color", refs := [⟨UsLaw.Cfr.T33.«s127.601», "b/1", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.601», "b/2", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.601», "b/3", some 4⟩, ⟨UsLaw.Cfr.T33.«s127.601», "b/4", some 5⟩], quote := "red or some other conspicuous color" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.601», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.601», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.601», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.601», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.601», "c", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "ensure fire equipment bears UL, FM, or Coast Guard approval", quote := "bear the approval of Underwriters Laboratories" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s127_603 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.603»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.603», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.603», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "provide portable fire extinguishers meeting NFPA 59A and NFPA 10", scope := "marine transfer area for LNG", refs := [⟨UsLaw.Cfr.T33.«s127.003», "", none⟩], quote := "Portable fire extinguishers that meet Section" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.603», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "provide at least one fire extinguisher per parking area", amt := "1", scope := "marine transfer area for LNG", quote := "at least one portable fire extinguisher" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s127_605 : Coverage :=
+  { sec := UsLaw.Cfr.T33.«s127.605»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T33.«s127.605», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "provide emergency outfits with specified equipment for all firefighting personnel", amt := "at least 2 outfits", refs := [⟨UsLaw.Cfr.T33.«s127.605», "a/1", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.605», "a/2", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.605», "a/3", some 3⟩, ⟨UsLaw.Cfr.T33.«s127.605», "a/4", some 4⟩, ⟨UsLaw.Cfr.T33.«s127.605», "a/5", some 5⟩], quote := "at least two emergency outfits. Each" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.605», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.605», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.605», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.605», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.605», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.605», "b", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "ensure emergency outfits are readily accessible and marked", refs := [⟨UsLaw.Cfr.T33.«s127.605», "a", some 0⟩], quote := "Emergency outfits under paragraph (a) of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def all : List Coverage := [c_s125_27, c_s125_29, c_s125_31, c_s125_33, c_s125_35, c_s125_37, c_s125_39, c_s125_41, c_s125_43, c_s125_45, c_s125_47, c_s125_49, c_s125_51, c_s125_53, c_s125_55, c_s125_57, c_s126_1, c_s126_11, c_s126_12, c_s126_13, c_s126_15, c_s126_16, c_s126_17, c_s126_19, c_s126_21, c_s126_23, c_s126_25, c_s126_27, c_s126_28, c_s126_29, c_s126_3, c_s126_30, c_s126_31, c_s126_33, c_s126_35, c_s126_37, c_s126_5, c_s127_001, c_s127_003, c_s127_005, c_s127_007, c_s127_008, c_s127_009, c_s127_010, c_s127_011, c_s127_013, c_s127_015, c_s127_017, c_s127_019, c_s127_101, c_s127_103, c_s127_105, c_s127_107, c_s127_109, c_s127_1101, c_s127_1102, c_s127_1103, c_s127_1105, c_s127_1107, c_s127_1109, c_s127_111, c_s127_1111, c_s127_1113, c_s127_113, c_s127_1203, c_s127_1205, c_s127_1207, c_s127_1209, c_s127_1301, c_s127_1302, c_s127_1303, c_s127_1305, c_s127_1307, c_s127_1309, c_s127_1311, c_s127_1313, c_s127_1315, c_s127_1317, c_s127_1319, c_s127_1321, c_s127_1325, c_s127_1401, c_s127_1403, c_s127_1405, c_s127_1407, c_s127_1409, c_s127_1501, c_s127_1503, c_s127_1505, c_s127_1507, c_s127_1509, c_s127_1511, c_s127_1601, c_s127_1603, c_s127_1605, c_s127_201, c_s127_203, c_s127_205, c_s127_207, c_s127_301, c_s127_303, c_s127_305, c_s127_307, c_s127_309, c_s127_311, c_s127_313, c_s127_315, c_s127_317, c_s127_319, c_s127_321, c_s127_401, c_s127_403, c_s127_405, c_s127_407, c_s127_409, c_s127_501, c_s127_503, c_s127_601, c_s127_603, c_s127_605]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s105_130, c_s105_135, c_s105_140, c_s105_145, c_s105_150, c_s105_200, c_s105_205, c_s105_210, c_s105_215, c_s105_220, c_s105_225, c_s105_230, c_s105_235, c_s105_237, c_s105_240, c_s105_245, c_s105_250, c_s105_253, c_s105_255, c_s105_257, c_s105_260].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s105_265, c_s105_270, c_s105_275, c_s105_280, c_s105_285, c_s105_290, c_s105_292, c_s105_295, c_s105_296, c_s105_300, c_s105_305, c_s105_310, c_s105_400, c_s105_405, c_s105_410, c_s105_415, c_s105_500, c_s105_505].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s105_510, c_s105_515, c_s105_525, c_s105_530, c_s105_535, c_s105_540, c_s105_545, c_s105_550, c_s106_100, c_s106_105, c_s106_110, c_s106_115, c_s106_120, c_s106_125, c_s106_130, c_s106_135, c_s106_140, c_s106_145, c_s106_200, c_s106_205, c_s106_210, c_s106_215, c_s106_220, c_s106_225, c_s106_230, c_s106_235, c_s106_240, c_s106_245, c_s106_250, c_s106_255, c_s106_258, c_s106_260, c_s106_262, c_s106_265].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s106_270, c_s106_275, c_s106_280, c_s106_300, c_s106_305, c_s106_310, c_s106_400, c_s106_405, c_s106_410, c_s106_415, c_s107_200, c_s107_205, c_s107_210, c_s107_215, c_s107_220, c_s107_225, c_s107_230, c_s107_240, c_s109_01, c_s109_05, c_s109_07, c_s109_10, c_s109_15, c_s109_20, c_s110_1, c_s110_10, c_s110_100, c_s110_111, c_s110_115, c_s110_120, c_s110_125, c_s110_126, c_s110_126a, c_s110_127, c_s110_1a, c_s110_25, c_s110_26, c_s110_27, c_s110_29, c_s110_3, c_s110_30].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s110_31, c_s110_32, c_s110_37, c_s110_38, c_s110_4, c_s110_40].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s125_27, c_s125_29, c_s125_31, c_s125_33, c_s125_35, c_s125_37, c_s125_39, c_s125_41, c_s125_43, c_s125_45, c_s125_47, c_s125_49, c_s125_51, c_s125_53, c_s125_55, c_s125_57, c_s126_1, c_s126_11, c_s126_12, c_s126_13, c_s126_15, c_s126_16, c_s126_17, c_s126_19, c_s126_21, c_s126_23, c_s126_25, c_s126_27, c_s126_28, c_s126_29, c_s126_3, c_s126_30, c_s126_31, c_s126_33, c_s126_35, c_s126_37, c_s126_5, c_s127_001, c_s127_003, c_s127_005, c_s127_007, c_s127_008, c_s127_009, c_s127_010, c_s127_011, c_s127_013, c_s127_015, c_s127_017].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s127_019, c_s127_101, c_s127_103, c_s127_105, c_s127_107, c_s127_109, c_s127_1101, c_s127_1102, c_s127_1103, c_s127_1105, c_s127_1107, c_s127_1109, c_s127_111, c_s127_1111, c_s127_1113, c_s127_113, c_s127_1203, c_s127_1205, c_s127_1207, c_s127_1209, c_s127_1301, c_s127_1302, c_s127_1303, c_s127_1305, c_s127_1307, c_s127_1309, c_s127_1311, c_s127_1313, c_s127_1315, c_s127_1317, c_s127_1319, c_s127_1321, c_s127_1325, c_s127_1401, c_s127_1403, c_s127_1405, c_s127_1407, c_s127_1409, c_s127_1501, c_s127_1503, c_s127_1505, c_s127_1507, c_s127_1509, c_s127_1511].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s127_1601, c_s127_1603, c_s127_1605, c_s127_201, c_s127_203, c_s127_205, c_s127_207, c_s127_301, c_s127_303, c_s127_305, c_s127_307, c_s127_309, c_s127_311, c_s127_313, c_s127_315, c_s127_317, c_s127_319, c_s127_321, c_s127_401, c_s127_403, c_s127_405, c_s127_407, c_s127_409, c_s127_501, c_s127_503, c_s127_601, c_s127_603, c_s127_605].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T33.N22

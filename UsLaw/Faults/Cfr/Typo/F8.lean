@@ -1,15 +1,14 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T14.S0
-import UsLaw.Cfr.T14.S1
+import UsLaw.Cfr.T14.S10
 import UsLaw.Cfr.T14.S11
 import UsLaw.Cfr.T14.S12
 import UsLaw.Cfr.T14.S13
-import UsLaw.Cfr.T14.S14
-import UsLaw.Cfr.T14.S15
-import UsLaw.Cfr.T14.S2
-import UsLaw.Cfr.T14.S21
-import UsLaw.Cfr.T14.S3
 import UsLaw.Cfr.T14.S4
+import UsLaw.Cfr.T14.S5
+import UsLaw.Cfr.T14.S6
+import UsLaw.Cfr.T14.S7
+import UsLaw.Cfr.T14.S8
+import UsLaw.Cfr.T14.S9
 
 namespace UsLaw.Faults.Cfr.Typo.F8
 open UsLaw
@@ -144,8 +143,8 @@ noncomputable def f_4c405488de01 : Fault := { id := "4c405488de01", kind := .typ
 noncomputable def f_366494513575 : Fault := { id := "366494513575", kind := .typo, site := ⟨UsLaw.Cfr.T14.«s234.2», "2", some 0⟩, words := "scheduled-passenger revenus in the most", evidence := .reading "scheduled-passenger revenus in the most" "Clear typographical error: 'revenus' should be 'revenues'.", note := "Clear typographical error: 'revenus' should be 'revenues'." }
 /-- /us/cfr/t14/s234.4/h/4: Wrong word/typo: 'breech of security' should be 'breach of security'. -/
 noncomputable def f_7f7e984b2e1f : Fault := { id := "7f7e984b2e1f", kind := .typo, site := ⟨UsLaw.Cfr.T14.«s234.4», "h/4", some 40⟩, words := "breech of security that causes", evidence := .reading "breech of security that causes" "Wrong word/typo: 'breech of security' should be 'breach of security'.", note := "Wrong word/typo: 'breech of security' should be 'breach of security'." }
-/-- /us/cfr/t14/s234.4/h/4/i: Wrong word/typo: 'breech of security' should be 'breach of security'. -/
-noncomputable def f_df437bfd1d8c : Fault := { id := "df437bfd1d8c", kind := .typo, site := ⟨UsLaw.Cfr.T14.«s234.4», "h/4/i", some 41⟩, words := "breech of security that causes", evidence := .reading "breech of security that causes" "Wrong word/typo: 'breech of security' should be 'breach of security'.", note := "Wrong word/typo: 'breech of security' should be 'breach of security'." }
+/-- /us/cfr/t14/s234.4/i: Wrong word/typo: 'breech of security' should be 'breach of security'. -/
+noncomputable def f_df437bfd1d8c : Fault := { id := "df437bfd1d8c", kind := .typo, site := ⟨UsLaw.Cfr.T14.«s234.4», "i", some 41⟩, words := "breech of security that causes", evidence := .reading "breech of security that causes" "Wrong word/typo: 'breech of security' should be 'breach of security'.", note := "Wrong word/typo: 'breech of security' should be 'breach of security'." }
 /-- /us/cfr/t14/s249.2: A comma is missing between 'tabulating equipment listings' and 'punched cards' in the list of record types. -/
 noncomputable def f_1dedcdc8c77e : Fault := { id := "1dedcdc8c77e", kind := .typo, site := ⟨UsLaw.Cfr.T14.«s249.2», "", none⟩, words := "tabulating equipment listings punched cards", evidence := .reading "tabulating equipment listings punched cards" "A comma is missing between 'tabulating equipment listings' and 'punched cards' in the list of record types.", note := "A comma is missing between 'tabulating equipment listings' and 'punched cards' in the list of record types." }
 /-- /us/cfr/t14/s249.7/a/2: 'Satutory' is a misspelling of 'statutory'. -/

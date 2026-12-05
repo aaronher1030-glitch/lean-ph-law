@@ -2,8 +2,7 @@ import UsLaw.Kernel.Fault
 import UsLaw.Usc.T14.S0
 import UsLaw.Usc.T14.S1
 import UsLaw.Usc.T15.S0
-import UsLaw.Usc.T15.S3
-import UsLaw.Usc.T15.S4
+import UsLaw.Usc.T15.S1
 
 namespace UsLaw.Faults.Usc.Typo.F5
 open UsLaw

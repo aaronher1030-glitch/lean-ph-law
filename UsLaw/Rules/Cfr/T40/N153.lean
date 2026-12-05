@@ -1,1056 +1,1492 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T21.S7
-import UsLaw.Cfr.T40.S42
-import UsLaw.Cfr.T40.S43
-import UsLaw.Cfr.T40.S45
-import UsLaw.Cfr.T40.S47
-import UsLaw.Cfr.T40.S52
-import UsLaw.Cfr.T40.S53
-import UsLaw.Cfr.T40.S58
-import UsLaw.Cfr.T40.S67
-import UsLaw.Cfr.T40.S68
-import UsLaw.Usc.T21.S0
-import UsLaw.Usc.T49.S3
-import UsLaw.Usc.T7.S0
+import UsLaw.Cfr.T40.S63
+import UsLaw.Cfr.T40.S64
+import UsLaw.Cfr.T40.S69
+import UsLaw.Cfr.T40.S70
+import UsLaw.Cfr.T40.S71
+import UsLaw.Cfr.T40.S72
+import UsLaw.Cfr.T40.S76
 
 namespace UsLaw.Rules.Cfr.T40.N153
 open UsLaw
 
-noncomputable def c_s444_16 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s444.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s444.16», "", none⟩, rules := [{ kind := .duty, who := "source introducing wastewater pollutants into POTW", what := "comply with part 403 and achieve specified pretreatment standards", exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "must comply with part 403 and achieve" }] }],
-    worded := [none] }
-
-noncomputable def c_s444_17 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s444.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s444.17», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "achieve performance standards specified in 40 CFR 444.13", refs := [⟨UsLaw.Cfr.T40.«s444.13», "", none⟩], quote := "Any new source subject to this subpart" }] }],
-    worded := [none] }
-
-noncomputable def c_s444_18 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s444.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s444.18», "", none⟩, rules := [{ kind := .duty, who := "source introducing wastewater pollutants into POTW", what := "comply with part 403 and achieve pretreatment standards", exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s444.16», "", none⟩], quote := "any source that introduces wastewater pollutants" }] }],
-    worded := [none] }
-
-noncomputable def c_s445_1 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s445.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s445.1», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "applies to discharges of wastewater from landfill units", exc := ["provided in paragraphs (b) through (h)"], refs := [⟨UsLaw.Cfr.T40.«s445.1», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s445.1», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s445.1», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s445.1», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s445.1», "f", some 5⟩, ⟨UsLaw.Cfr.T40.«s445.1», "g", some 6⟩, ⟨UsLaw.Cfr.T40.«s445.1», "h", some 7⟩], quote := "this part applies to discharges of wastewater" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.1», "b", some 1⟩, rules := [{ kind := .exemption, who := "wastewater discharges", what := "exempt from this part", refs := [⟨UsLaw.Cfr.T40.«s257.2», "", none⟩, ⟨UsLaw.Cfr.T40.«s260.10», "", none⟩], quote := "provisions of this part do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.1», "c", some 2⟩, rules := [{ kind := .exemption, who := "wastewater generated off-site", what := "exempt from this part", quote := "do not apply to wastewater generated off-site" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.1», "d", some 3⟩, rules := [{ kind := .exemption, who := "discharges of contaminated groundwater or recovery pumping well wastewater", what := "exempt from this part", quote := "do not apply to discharges of contaminated" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.1», "e", some 4⟩, rules := [{ kind := .exemption, who := "discharges of landfill wastewater", what := "exempt from this part", cond := ["landfill only receives wastes from associated operation"], quote := "This part does not apply to discharges" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.1», "f", some 5⟩, rules := [{ kind := .exemption, who := "discharges of landfill wastewater", what := "exempt from this part", cond := ["other wastes are similar or subject to same provisions"], quote := "This part does not apply to discharges" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.1», "g", some 6⟩, rules := [{ kind := .exemption, who := "landfill operated with CWT facility", what := "exempt from this part", cond := ["CWT commingles landfill wastewater with non-landfill wastewater"], quote := "This part does not apply to landfills" },
-        { kind := .effect, who := "landfill directly associated with CWT facility", what := "subject to this part", cond := ["CWT discharges separately or commingles only with landfills"], quote := "A landfill directly associated with a CWT" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.1», "h", some 7⟩, rules := [{ kind := .exemption, who := "landfill operated with commercial operation", what := "exempt from this part", cond := ["receives public service waste without fee or remuneration"], quote := "This part does not apply to landfills" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s445_10 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s445.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s445.10», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to wastewater discharges from landfills subject to parts 264 or 265", exc := ["provided in 40 CFR 445.1"], refs := [⟨UsLaw.Cfr.T40.«s445.1», "", none⟩], quote := "this subpart applies to discharges of wastewater" }] }],
-    worded := [none] }
-
-noncomputable def c_s445_11 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s445.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s445.11», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve specified BPT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this" }] }],
-    worded := [none] }
-
-noncomputable def c_s445_12 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s445.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s445.12», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve BCT limitations for BOD5, TSS, and pH", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s445.11», "", none⟩], quote := "any existing point source subject to this" }] }],
-    worded := [none] }
-
-noncomputable def c_s445_13 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s445.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s445.13», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve BAT limitations specified in 40 CFR 445.11", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s445.11», "", none⟩], quote := "any existing point source subject to this" }] }],
-    worded := [none] }
-
-noncomputable def c_s445_14 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s445.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s445.14», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart", what := "achieve performance standards specified in 40 CFR 445.11", refs := [⟨UsLaw.Cfr.T40.«s445.11», "", none⟩], quote := "Any new source subject to this subpart" }] }],
-    worded := [none] }
-
-noncomputable def c_s445_2 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s445.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Contaminated ground water", what := "water below land surface in saturation zone contaminated by waste disposal", quote := "Contaminated ground water means water below" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Contaminated storm water", what := "storm water coming in direct contact with landfill wastes or wastewater", refs := [⟨UsLaw.Cfr.T40.«s445.2», "f", some 7⟩], quote := "Contaminated storm water means storm water" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "c/1", some 3⟩, rules := [{ kind := .definition, who := "Landfill directly associated with an industrial or commercial operation", what := "landfill located on same site as operations", quote := "located on the same site" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "c/2", some 4⟩, rules := [{ kind := .definition, who := "Landfill directly associated with an industrial or commercial operation", what := "off-site landfill wholly-owned by facility and primarily receiving its waste", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "d", some 5⟩, rules := [{ kind := .definition, who := "Facility", what := "contiguous property owned, operated, leased, or controlled by same person", quote := "Facility means all contiguous property owned" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "e", some 6⟩, rules := [{ kind := .definition, who := "Landfill unit", what := "land area or excavation for permanent disposal excluding specified units", refs := [⟨UsLaw.Cfr.T40.«s257.2», "", none⟩, ⟨UsLaw.Cfr.T40.«s258.2», "", none⟩, ⟨UsLaw.Cfr.T40.«s264.10», "", none⟩], quote := "Landfill unit means an area of land" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "f", some 7⟩, rules := [{ kind := .definition, who := "Landfill wastewater", what := "wastewater associated with landfilling excluding sanitary, stormwater, and groundwater", refs := [⟨UsLaw.Cfr.T40.«s445.2», "d", some 5⟩], quote := "Landfill wastewater means all wastewater associated" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "g", some 8⟩, rules := [{ kind := .definition, who := "Non-contaminated storm water", what := "storm water not coming in contact with landfill wastes or wastewater", refs := [⟨UsLaw.Cfr.T40.«s445.2», "f", some 7⟩], quote := "Non-contaminated storm water means storm water" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "h", some 9⟩, rules := [{ kind := .definition, who := "Off-site", what := "outside boundaries of a facility", quote := "Off-site means outside the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "i", some 10⟩, rules := [{ kind := .definition, who := "On-site", what := "within boundaries of a facility", quote := "On-site means within the boundaries" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "j", some 11⟩, rules := [{ kind := .definition, who := "Public service", what := "provision of landfill waste disposal services without fee or remuneration", quote := "Public service means the provision of landfill" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "k", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "k/1", some 13⟩, rules := [{ kind := .definition, who := "Ammonia (as N)", what := "ammonia reported as nitrogen, P4", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "Ammonia (as N) means ammonia reported" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "k/2", some 14⟩, rules := [{ kind := .definition, who := "BOD5", what := "5-day biochemical oxygen demand, P9", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "BOD5 means 5-day biochemical oxygen demand" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "k/3", some 15⟩, rules := [{ kind := .definition, who := "Arsenic", what := "total arsenic, P6", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "Arsenic means total arsenic. P6." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "k/4", some 16⟩, rules := [{ kind := .definition, who := "Chromium", what := "total chromium, P19", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "Chromium means total chromium. P19." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "k/5", some 17⟩, rules := [{ kind := .definition, who := "Zinc", what := "total zinc, P75", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "Zinc means total zinc. P75." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "l", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "l/1", some 19⟩, rules := [{ kind := .definition, who := "Naphthalene", what := "regulated parameter P68 in Table 1C", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "Naphthalene. P68." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "l/2", some 20⟩, rules := [{ kind := .definition, who := "Phenol", what := "regulated parameter P85 in Table 1C", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "Phenol. P85." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "m", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "m/1", some 22⟩, rules := [{ kind := .definition, who := "Aniline", what := "regulated parameter listed in Methods 625 and 1625B attachments", quote := "Aniline." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "m/2", some 23⟩, rules := [{ kind := .definition, who := "Benzoic acid", what := "regulated parameter listed in Methods 625 and 1625B attachments", quote := "Benzoic acid." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "m/3", some 24⟩, rules := [{ kind := .definition, who := "p-Cresol", what := "regulated parameter listed in Methods 625 and 1625B attachments", quote := "p-Cresol." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "m/4", some 25⟩, rules := [{ kind := .definition, who := "Pyridine", what := "regulated parameter listed in Methods 625 and 1625B attachments", quote := "Pyridine." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s445.2», "m/5", some 26⟩, rules := [{ kind := .definition, who := "a-Terpineol", what := "regulated parameter listed in Methods 625 and 1625B attachments", quote := "a-Terpineol." }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s445_20 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s445.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s445.20», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to wastewater discharges from landfills subject to parts 257 or 258", exc := ["provided in 40 CFR 445.1"], refs := [⟨UsLaw.Cfr.T40.«s445.1», "", none⟩], quote := "this subpart applies to discharges of wastewater" }] }],
-    worded := [none] }
-
-noncomputable def c_s445_21 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s445.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s445.21», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve specified BPT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this" }] }],
-    worded := [none] }
-
-noncomputable def c_s445_22 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s445.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s445.22», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve BCT limitations for BOD5, TSS, and pH", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s445.21», "", none⟩], quote := "any existing point source subject to this" }] }],
-    worded := [none] }
-
-noncomputable def c_s445_23 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s445.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s445.23», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve BAT limitations specified in 40 CFR 445.21", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s445.21», "", none⟩], quote := "any existing point source subject to this" }] }],
-    worded := [none] }
-
-noncomputable def c_s445_24 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s445.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s445.24», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart", what := "achieve performance standards specified in 40 CFR 445.21", refs := [⟨UsLaw.Cfr.T40.«s445.21», "", none⟩], quote := "Any new source subject to this subpart" }] }],
-    worded := [none] }
-
-noncomputable def c_s445_3 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s445.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s445.3», "", none⟩, rules := [{ kind := .duty, who := "source subject to this part introducing wastewater into POTW", what := "comply with 40 CFR part 403", quote := "must comply with 40 CFR part 403" }] }],
-    worded := [none] }
-
-noncomputable def c_s446_10 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s446.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s446.10», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to discharges from oil-base paint production with solvent cleaning", quote := "The provisions of this subpart are applicable" },
-        { kind := .effect, who := "discharge limitation", what := "aggregate limitations across subcategories if plant covers multiple subcategories", quote := "discharge limitation shall be the aggregate" }] }],
-    worded := [none] }
-
-noncomputable def c_s446_11 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s446.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s446.11», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s446.11», "a", some 0⟩, rules := [{ kind := .effect, who := "general definitions, abbreviations and methods in part 401", what := "apply to this subpart", quote := "general definitions, abbreviations and methods of analysis" }] }],
-    worded := [none, some 0] }
-
-noncomputable def c_s446_12 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s446.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s446.12», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to subpart", what := "discharge process waste water pollutants to navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of process" }] }],
-    worded := [none] }
-
-noncomputable def c_s446_13 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s446.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s446.13», "", none⟩, rules := [{ kind := .prohibition, who := "point source subject to subpart", what := "discharge process waste water pollutants to navigable waters", quote := "There shall be no discharge of process" }] }],
-    worded := [none] }
-
-noncomputable def c_s446_15 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s446.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s446.15», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to subpart", what := "discharge process waste water pollutants to navigable waters", quote := "There shall be no discharge of process" }] }],
-    worded := [none] }
-
-noncomputable def c_s446_16 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s446.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s446.16», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart introducing pollutants to POTW", what := "comply with 40 CFR part 403", quote := "must comply with 40 CFR part 403" },
-        { kind := .prohibition, who := "new source subject to subpart", what := "discharge process water pollutants to a POTW", quote := "There shall be no discharge of process" }] }],
-    worded := [none] }
-
-noncomputable def c_s447_10 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s447.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s447.10», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to discharges from oil-base ink production with solvent washing", quote := "The provisions of this subpart are applicable" },
-        { kind := .effect, who := "discharge limitation", what := "aggregate limitations across subcategories if plant covers multiple subcategories", quote := "discharge limitation shall be the aggregate" }] }],
-    worded := [none] }
-
-noncomputable def c_s447_11 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s447.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s447.11», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s447.11», "a", some 0⟩, rules := [{ kind := .effect, who := "general definitions, abbreviations and methods in part 401", what := "apply to this subpart", quote := "general definitions, abbreviations, and methods of analysis" }] }],
-    worded := [none, some 0] }
-
-noncomputable def c_s447_12 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s447.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s447.12», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to subpart", what := "discharge process waste water pollutants to navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of process" }] }],
-    worded := [none] }
-
-noncomputable def c_s447_13 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s447.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s447.13», "", none⟩, rules := [{ kind := .prohibition, who := "point source subject to subpart", what := "discharge process waste water pollutants to navigable waters", quote := "There shall be no discharge of process" }] }],
-    worded := [none] }
-
-noncomputable def c_s447_15 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s447.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s447.15», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to subpart", what := "discharge process waste water pollutants to navigable waters", quote := "There shall be no discharge of process" }] }],
-    worded := [none] }
-
-noncomputable def c_s447_16 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s447.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s447.16», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart introducing pollutants to POTW", what := "comply with 40 CFR part 403", quote := "must comply with 40 CFR part 403" },
-        { kind := .prohibition, who := "new source subject to subpart", what := "discharge process water pollutants to a POTW", quote := "There shall be no discharge of process" }] }],
-    worded := [none] }
-
-noncomputable def c_s449_1 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s449.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s449.1», "", none⟩, rules := [{ kind := .effect, who := "this part", what := "applies to discharges of pollutants from deicing at Primary Airports", quote := "This part applies to discharges of pollutants" }] }],
-    worded := [none] }
-
-noncomputable def c_s449_10 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s449.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s449.10», "", none⟩, rules := [{ kind := .power, who := "permit authority", what := "determine BAT requirements on site-specific basis", cond := ["source has less than 1,000 annual non-propeller departures"], amt := "1,000 departures", quote := "shall be determined by the permit authority" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.10», "a", some 0⟩, rules := [{ kind := .prohibition, who := "existing point source", what := "discharge airfield pavement deicers containing urea", cond := ["source has at least 1,000 annual non-propeller departures"], exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of airfield" },
-        { kind := .duty, who := "existing point source", what := "certify annually no urea use or achieve numeric ammonia limitations", amt := "14.7 mg/L", quote := "certify annually that it does not use" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.10», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s449_11 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s449.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s449.11», "", none⟩, rules := [{ kind := .power, who := "permit authority", what := "determine NSPS on site-specific basis", cond := ["source has less than 1,000 annual departures"], amt := "1,000 departures", quote := "shall be determined by the permit authority" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.11», "a", some 0⟩, rules := [{ kind := .power, who := "permit authority", what := "determine NSPS on site-specific basis", cond := ["in Alaska or under 10,000 departures within 5 years"], scope := "Alaska", quote := "shall be determined by the permit authority" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "new source", what := "collect at least 60 percent of available ADF", cond := ["qualifying under paragraph (a) and exceeding 10,000 departures"], amt := "60%", refs := [⟨UsLaw.Cfr.T40.«s449.11», "a", some 0⟩], quote := "must collect at least 60 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "new source", what := "achieve Table II performance standards for collected available ADF", cond := ["qualifying under paragraph (a) and exceeding 10,000 departures"], amt := "271 mg/L, 154 mg/L", refs := [⟨UsLaw.Cfr.T40.«s449.11», "a/1", some 1⟩], quote := "must achieve the performance standards in Table" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.11», "b", some 3⟩, rules := [{ kind := .prohibition, who := "new source", what := "discharge airfield pavement deicers containing urea", cond := ["source has at least 1,000 annual non-propeller departures"], quote := "There shall be no discharge of airfield" },
-        { kind := .duty, who := "new source", what := "certify annually no urea use or achieve numeric ammonia limitations", amt := "14.7 mg/L", quote := "certify annually that it does not use" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s449_2 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s449.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s449.2», "", none⟩, rules := [{ kind := .definition, who := "Aircraft deicing fluid (ADF)", what := "fluid applied to aircraft to remove or prevent snow or ice", quote := "Aircraft deicing fluid (ADF) means a fluid" },
-        { kind := .definition, who := "Airfield pavement", what := "all paved surfaces on the airside of an airport", quote := "Airfield pavement means all paved surfaces" },
-        { kind := .definition, who := "Airside", what := "part of airport directly involved in aircraft arrival and departure", quote := "Airside means the part of an airport" },
-        { kind := .definition, who := "Annual non-propeller aircraft departures", what := "average annual departures of commercial jet turbine-engine aircraft tabulated by FAA", quote := "Annual non-propeller aircraft departures means" },
-        { kind := .definition, who := "Available ADF", what := "75 percent normalized Type I plus 10 percent normalized Type IV ADF", amt := "75%, 10%", quote := "Available ADF means 75 percent" },
-        { kind := .definition, who := "Centralized deicing pad", what := "facility designed for aircraft deicing with separate drainage system", quote := "Centralized deicing pad means a facility" },
-        { kind := .definition, who := "COD", what := "Chemical Oxygen Demand", quote := "COD means Chemical Oxygen Demand." },
-        { kind := .definition, who := "Collection requirement", what := "requirement in § 449.11 to collect available ADF", refs := [⟨UsLaw.Cfr.T40.«s449.11», "", none⟩], quote := "Collection requirement means the requirement" },
-        { kind := .definition, who := "Defrosting", what := "removal of frost contamination when there has been no active precipitation", quote := "Defrosting means the removal of frost" },
-        { kind := .definition, who := "Deicing", what := "procedures and practices to remove or prevent accumulation of snow or ice", quote := "Deicing mean procedures and practices" },
-        { kind := .definition, who := "Deicing for safe taxiing", what := "ADF application necessary to prevent damage to taxiing aircraft", quote := "" },
-        { kind := .definition, who := "FAA Advisory Circular", what := "guidance document issued by FAA on methods, procedures, or design", quote := "" },
-        { kind := .definition, who := "Heating degree day", what := "degrees per day daily average temperature is below 65 degrees Fahrenheit", amt := "65 degrees Fahrenheit", quote := "" },
-        { kind := .definition, who := "Normalized Type I or Type IV aircraft deicing fluid", what := "ADF less water added by manufacturer or customer before application", quote := "" },
-        { kind := .definition, who := "Primary Airport", what := "airport defined at 49 U.S.C. 47102(15)", refs := [⟨UsLaw.Usc.T49.«s47102», "15", some 76⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.2», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.2», "2", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s449_20 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s449.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s449.20», "a", some 0⟩, rules := [{ kind := .duty, who := "individual permittee", what := "select ADF collection compliance procedure in permit application", exc := ["/us/cfr/t40/s125.30 to /us/cfr/t40/s125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s449.20», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s449.20», "a/2", some 6⟩, ⟨UsLaw.Cfr.T40.«s449.20», "a/3", some 12⟩, ⟨UsLaw.Cfr.T40.«s449.11», "", none⟩], quote := "an individual permittee shall select a procedure" },
-        { kind := .power, who := "Director", what := "approve inclusion of alternative procedure in permit", refs := [⟨UsLaw.Cfr.T40.«s449.20», "a/2", some 6⟩], quote := "only with the Director's approval" },
-        { kind := .power, who := "Director", what := "determine compliance methods for general permits", scope := "general permits", refs := [⟨UsLaw.Cfr.T40.«s449.11», "", none⟩], quote := "will be at the discretion of the Director" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.20», "a/1", some 1⟩, rules := [{ kind := .duty, who := "permittee", what := "maintain records and certify annually operation of deicing pads", refs := [⟨UsLaw.Cfr.T40.«s449.20», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s449.20», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s449.20», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T40.«s449.20», "a/1/iv", some 5⟩], quote := "permittee shall maintain records to demonstrate, and certify" },
-        { kind := .duty, who := "permitting authority", what := "set technical specifications as express permit requirements", scope := "individual and general permits", refs := [⟨UsLaw.Cfr.T40.«s449.20», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s449.20», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s449.20», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T40.«s449.20», "a/1/iv", some 5⟩], quote := "these technical specifications shall be expressly set forth" },
-        { kind := .effect, who := "demonstration and valid certification", what := "meet NSPS collection requirement without determining numeric collection percentage", refs := [⟨UsLaw.Cfr.T40.«s449.11», "", none⟩], quote := "sufficient to meet the applicable NSPS collection requirement" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.20», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "permittee", what := "size and site centralized deicing pad per FAA circulars", quote := "sized and sited in accordance with all applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.20», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "permittee", what := "activate drainage valves before deicing activities commence", when := "before deicing activities commence", quote := "Drainage valves associated with the centralized deicing pad" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.20», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "permittee", what := "install, maintain, and inspect deicing pad and equipment", when := "at beginning of each deicing season", quote := "installed and maintained per any applicable manufacturers' instructions" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.20», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "aircraft operator", what := "conduct all aircraft deicing on centralized deicing pad", exc := ["defrosting or deicing for safe taxiing"], quote := "All aircraft deicing shall take place" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.20», "a/2/i", some 7⟩, rules := [{ kind := .permission, who := "permit", what := "allow alternative compliance demonstration procedure", refs := [⟨UsLaw.Cfr.T40.«s449.20», "a/2/i/A", some 8⟩, ⟨UsLaw.Cfr.T40.«s449.20», "a/2/i/B", some 9⟩], quote := "permit (or a general permit at the discretion" },
-        { kind := .duty, who := "permittee", what := "submit all documentation supporting alternative procedure request", cond := ["requesting alternative procedure"], quote := "permittee must submit all information and documentation" },
-        { kind := .permission, who := "individual permittee", what := "request alternative procedure in application or modification", refs := [⟨UsLaw.Cfr.T40.«s122.62», "", none⟩], quote := "permittee may request this alternative procedure" },
-        { kind := .duty, who := "Director", what := "approve requested alternative procedure", cond := ["alternative will achieve permit collection requirement"], quote := "the Director shall approve the request" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.20», "a/2/i/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.20», "a/2/i/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.20», "a/2/ii", some 10⟩, rules := [{ kind := .permission, who := "permittee", what := "apply for and obtain credit towards collection requirement", quote := "permittee may apply for, and obtain, full" },
-        { kind := .duty, who := "permittee", what := "demonstrate employment of qualifying pollution prevention technique", cond := ["applying for pollution prevention credit"], quote := "To obtain credit the permittee must demonstrate" },
-        { kind := .effect, who := "pollution prevention credit", what := "equal demonstrated reduction as determined by Director", quote := "credit shall be equivalent to the demonstrated reduction" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.20», "a/2/iii", some 11⟩, rules := [{ kind := .duty, who := "Director", what := "set technical specifications for collection technology in permit", quote := "Director shall set forth technical specifications" },
-        { kind := .duty, who := "permit", what := "require permittee to maintain compliance records", quote := "permit shall also require the permittee to maintain" },
-        { kind := .effect, who := "record demonstration", what := "constitutes compliance with percent capture requirement", quote := "constitutes compliance by the permittee with the percent" },
-        { kind := .duty, who := "permittee", what := "demonstrate alternate technology will achieve capture requirement", when := "before Director approves alternate technology", quote := "permittee must demonstrate to the Director's satisfaction" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.20», "a/3", some 12⟩, rules := [{ kind := .duty, who := "permittee", what := "maintain records and report on ADF volumes", quote := "permittee shall maintain records, by means deemed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.20», "b", some 13⟩, rules := [{ kind := .duty, who := "permittee subject to § 449.11", what := "conduct effluent monitoring for COD", refs := [⟨UsLaw.Cfr.T40.«s449.11», "", none⟩, ⟨UsLaw.Cfr.T40.«p449/app-Appendix-A-to-Part-449», "", none⟩], quote := "must conduct effluent monitoring to demonstrate compliance" },
-        { kind := .duty, who := "permittee complying under urea alternative", what := "conduct effluent monitoring for ammonia where urea deicing occurs", cond := ["complying via urea alternative"], refs := [⟨UsLaw.Cfr.T40.«s449.10», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s449.11», "b", some 3⟩], quote := "must conduct effluent monitoring at all locations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.20», "c/1", some 15⟩, rules := [{ kind := .duty, who := "permit", what := "require permittee to maintain records on site", amt := "up to 5 years", refs := [⟨UsLaw.Cfr.T40.«s449.20», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s449.20», "b", some 13⟩], quote := "permit shall provide that the permittee must maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s449.20», "c/2", some 16⟩, rules := [{ kind := .permission, who := "Director", what := "include permit requirement to record ADF annual usage data", amt := "up to 5 years", quote := "requirement may be included in the permit" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16] }
-
-noncomputable def c_s450_10 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s450.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s450.10», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "applies to construction activity discharges needing NPDES permit", refs := [⟨UsLaw.Cfr.T40.«s122.26», "b/14/x", some 89⟩, ⟨UsLaw.Cfr.T40.«s122.26», "b/15", some 91⟩], quote := "applies to discharges associated with construction activity" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.10», "b", some 1⟩, rules := [{ kind := .exemption, who := "interstate natural gas pipeline construction", what := "exempt from § 450.22(a)", refs := [⟨UsLaw.Cfr.T40.«s450.22», "a", some 0⟩], quote := "do not apply to discharges associated with" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.10», "c", some 2⟩, rules := [{ kind := .effect, who := "§ 450.24 NSPS standards", what := "apply to all new sources", when := "effective February 1, 2010", refs := [⟨UsLaw.Cfr.T40.«s450.24», "", none⟩], quote := "apply to all new sources and are effective" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.10», "d", some 3⟩, rules := [{ kind := .effect, who := "§§ 450.21 through 450.23 effluent limitations", what := "apply to sources not covered by paragraph (c)", when := "effective February 1, 2010", refs := [⟨UsLaw.Cfr.T40.«s450.21», "", none⟩, ⟨UsLaw.Cfr.T40.«s450.22», "", none⟩, ⟨UsLaw.Cfr.T40.«s450.23», "", none⟩, ⟨UsLaw.Cfr.T40.«s450.10», "c", some 2⟩], quote := "apply to all sources not otherwise covered" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s450_11 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s450.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s450.11», "a", some 0⟩, rules := [{ kind := .definition, who := "New source", what := "construction activity source commencing construction after rule effective date", refs := [⟨UsLaw.Cfr.T40.«s122.26», "b/14/x", some 89⟩, ⟨UsLaw.Cfr.T40.«s122.26», "b/15", some 91⟩], quote := "New source means any source, whose discharges" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.11», "b", some 1⟩, rules := [{ kind := .definition, who := "Infeasible", what := "not technologically possible or not economically practicable and achievable", quote := "Infeasible means not technologically possible, or not" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s450_21 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s450.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "", none⟩, rules := [{ kind := .duty, who := "point source", what := "achieve specified BPT effluent limitations", exc := ["/us/cfr/t40/s125.30 to /us/cfr/t40/s125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s450.21», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s450.21», "b", some 9⟩, ⟨UsLaw.Cfr.T40.«s450.21», "c", some 10⟩, ⟨UsLaw.Cfr.T40.«s450.21», "d", some 11⟩, ⟨UsLaw.Cfr.T40.«s450.21», "e", some 15⟩, ⟨UsLaw.Cfr.T40.«s450.21», "f", some 20⟩], quote := "any point source subject to this subpart must" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "a/1", some 1⟩, rules := [{ kind := .duty, who := "point source", what := "control stormwater volume and velocity to minimize soil erosion", quote := "Control stormwater volume and velocity to minimize" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "a/2", some 2⟩, rules := [{ kind := .duty, who := "point source", what := "control stormwater discharges to minimize channel and streambank erosion", quote := "Control stormwater discharges, including both peak flowrates" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "a/3", some 3⟩, rules := [{ kind := .duty, who := "point source", what := "minimize amount of soil exposed during construction activity", quote := "Minimize the amount of soil exposed during" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "a/4", some 4⟩, rules := [{ kind := .duty, who := "point source", what := "minimize disturbance of steep slopes", quote := "Minimize the disturbance of steep slopes" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "a/5", some 5⟩, rules := [{ kind := .duty, who := "point source", what := "minimize sediment discharges addressing precipitation, runoff, and soil characteristics", quote := "Minimize sediment discharges from the site" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "a/6", some 6⟩, rules := [{ kind := .duty, who := "point source", what := "provide natural buffers, direct stormwater to vegetation, maximize infiltration", exc := ["infeasible"], quote := "Provide and maintain natural buffers around waters" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "a/7", some 7⟩, rules := [{ kind := .duty, who := "point source", what := "minimize soil compaction", exc := ["intended function dictates area be compacted"], quote := "Minimize soil compaction. Minimizing soil compaction" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "a/8", some 8⟩, rules := [{ kind := .duty, who := "point source", what := "preserve topsoil", exc := ["infeasible", "intended function dictates topsoil be disturbed or removed"], quote := "preserve topsoil. Preserving topsoil is not" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "b", some 9⟩, rules := [{ kind := .duty, who := "point source", what := "initiate soil stabilization immediately when earth disturbance ceases", exc := ["intended function necessitates area remain disturbed"], quote := "Stabilization of disturbed areas must, at a" },
-        { kind := .duty, who := "point source", what := "employ alternative stabilization specified by permitting authority", cond := ["arid, semiarid, or drought-stricken and vegetative stabilization infeasible"], quote := "alternative stabilization measures must be employed as" },
-        { kind := .duty, who := "point source", what := "complete stabilization within period determined by permitting authority", quote := "Stabilization must be completed within a period" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "c", some 10⟩, rules := [{ kind := .prohibition, who := "point source", what := "discharge from dewatering activities", exc := ["managed by appropriate controls"], quote := "Discharges from dewatering activities, including discharges" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "d/1", some 12⟩, rules := [{ kind := .duty, who := "point source", what := "minimize washing pollutants and treat wash waters prior to discharge", quote := "Minimize the discharge of pollutants from equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "d/2", some 13⟩, rules := [{ kind := .duty, who := "point source", what := "minimize exposure of materials and wastes to precipitation and stormwater", exc := ["exposure causes no discharge", "poses little contamination risk"], quote := "Minimize the exposure of building materials, building" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "d/3", some 14⟩, rules := [{ kind := .duty, who := "point source", what := "minimize discharge from spills and leaks and implement prevention procedures", quote := "Minimize the discharge of pollutants from spills" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "e", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "e/1", some 16⟩, rules := [{ kind := .prohibition, who := "point source", what := "discharge wastewater from concrete washout", exc := ["managed by an appropriate control"], quote := "Wastewater from washout of concrete, unless managed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "e/2", some 17⟩, rules := [{ kind := .prohibition, who := "point source", what := "discharge wastewater from washout and cleanout of construction materials", quote := "Wastewater from washout and cleanout of stucco" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "e/3", some 18⟩, rules := [{ kind := .prohibition, who := "point source", what := "discharge fuels, oils, or pollutants from vehicle operation and maintenance", quote := "Fuels, oils, or other pollutants used in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "e/4", some 19⟩, rules := [{ kind := .prohibition, who := "point source", what := "discharge soaps or solvents used in vehicle and equipment washing", quote := "Soaps or solvents used in vehicle and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.21», "f", some 20⟩, rules := [{ kind := .duty, who := "point source", what := "utilize surface-withdrawing outlet structures when discharging from impoundments", exc := ["infeasible"], quote := "utilize outlet structures that withdraw water from" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s450_22 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s450.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s450.22», "", none⟩, rules := [{ kind := .duty, who := "point source", what := "achieve specified BAT effluent limitations", exc := ["/us/cfr/t40/s125.30 to /us/cfr/t40/s125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s450.22», "c", some 1⟩, ⟨UsLaw.Cfr.T40.«s450.22», "d", some 2⟩, ⟨UsLaw.Cfr.T40.«s450.22», "e", some 3⟩, ⟨UsLaw.Cfr.T40.«s450.22», "f", some 4⟩, ⟨UsLaw.Cfr.T40.«s450.22», "g", some 5⟩, ⟨UsLaw.Cfr.T40.«s450.22», "h", some 6⟩], quote := "point source subject to this subpart must achieve" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.22», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.22», "c", some 1⟩, rules := [{ kind := .effect, who := "BAT erosion and sediment controls", what := "described at § 450.21(a)", refs := [⟨UsLaw.Cfr.T40.«s450.21», "a", some 0⟩], quote := "limitations are described at § 450.21(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.22», "d", some 2⟩, rules := [{ kind := .effect, who := "BAT soil stabilization", what := "described at § 450.21(b)", refs := [⟨UsLaw.Cfr.T40.«s450.21», "b", some 9⟩], quote := "limitations are described at § 450.21(b)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.22», "e", some 3⟩, rules := [{ kind := .effect, who := "BAT dewatering limitations", what := "described at § 450.21(c)", refs := [⟨UsLaw.Cfr.T40.«s450.21», "c", some 10⟩], quote := "limitations are described at § 450.21(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.22», "f", some 4⟩, rules := [{ kind := .effect, who := "BAT pollution prevention measures", what := "described at § 450.21(d)", refs := [⟨UsLaw.Cfr.T40.«s450.21», "d", some 11⟩], quote := "limitations are described at § 450.21(d)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.22», "g", some 5⟩, rules := [{ kind := .effect, who := "BAT prohibited discharges", what := "described at § 450.21(e)", refs := [⟨UsLaw.Cfr.T40.«s450.21», "e", some 15⟩], quote := "limitations are described at § 450.21(e)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s450.22», "h", some 6⟩, rules := [{ kind := .effect, who := "BAT surface outlets", what := "described at § 450.21(f)", refs := [⟨UsLaw.Cfr.T40.«s450.21», "f", some 20⟩], quote := "limitations are described at § 450.21(f)" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s450_23 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s450.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s450.23», "", none⟩, rules := [{ kind := .duty, who := "point source", what := "achieve specified BCT effluent limitations", exc := ["/us/cfr/t40/s125.30 to /us/cfr/t40/s125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s450.21», "", none⟩], quote := "point source subject to this subpart must achieve" }] }],
-    worded := [none] }
-
-noncomputable def c_s450_24 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s450.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s450.24», "", none⟩, rules := [{ kind := .duty, who := "new source", what := "achieve specified NSPS standards", refs := [⟨UsLaw.Cfr.T40.«s450.22», "", none⟩], quote := "Any new source subject to this subpart must" }] }],
-    worded := [none] }
-
-noncomputable def c_s451_1 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s451.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s451.1», "", none⟩, rules := [{ kind := .effect, who := "this part", what := "applies to concentrated aquatic animal production facility discharges", amt := "100,000 pounds or more per year", refs := [⟨UsLaw.Cfr.T40.«s122.24», "", none⟩], quote := "applies to the discharges of pollutants from facilities" }] }],
-    worded := [none] }
-
-noncomputable def c_s451_10 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s451.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s451.10», "", none⟩, rules := [{ kind := .effect, who := "concentrated aquatic animal production facility", what := "subpart applies to pollutant discharges from flow-through or recirculating systems", cond := ["facility produces 100,000 pounds or more per year"], amt := ">= 100000 lb/year", quote := "applies to the discharge of pollutants" }] }],
-    worded := [none] }
-
-noncomputable def c_s451_11 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s451.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "permittee", what := "employ efficient feed management and feeding strategies limiting feed input", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Employ efficient feed management and feeding strategies" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "permittee", what := "implement cleaning procedures and minimize discharge of accumulated solids", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "identify and implement procedures for routine cleaning" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "a/3", some 3⟩, rules := [{ kind := .duty, who := "permittee", what := "remove and dispose of aquatic animal mortalities regularly", exc := ["permitting authority authorizes discharge to benefit aquatic environment", "modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Remove and dispose of aquatic animal mortalities" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "b/1", some 5⟩, rules := [{ kind := .duty, who := "permittee", what := "ensure proper storage of drugs, pesticides, and feed", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Ensure proper storage of drugs, pesticides, and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "b/2", some 6⟩, rules := [{ kind := .duty, who := "permittee", what := "implement procedures for containing, cleaning, and disposing of spilled material", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Implement procedures for properly containing, cleaning," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "c/1", some 8⟩, rules := [{ kind := .duty, who := "permittee", what := "inspect production and wastewater treatment systems routinely for repairs", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Inspect the production system and the wastewater" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "c/2", some 9⟩, rules := [{ kind := .duty, who := "permittee", what := "conduct regular maintenance of production and wastewater treatment systems", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Conduct regular maintenance of the production system" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "d", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "d/1", some 11⟩, rules := [{ kind := .duty, who := "permittee", what := "maintain feed, animal count, and weight records for rearing units", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "maintain records for aquatic animal rearing units" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "d/2", some 12⟩, rules := [{ kind := .duty, who := "permittee", what := "keep records documenting cleaning, inspections, maintenance, and repairs frequency", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Keep records documenting the frequency of cleaning," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "e", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "e/1", some 14⟩, rules := [{ kind := .duty, who := "permittee", what := "train relevant facility personnel in spill prevention and response", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "adequately train all relevant facility personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.11», "e/2", some 15⟩, rules := [{ kind := .duty, who := "permittee", what := "train staff on operation, cleaning, feeding procedures, and equipment use", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Train staff on the proper operation and" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s451_12 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s451.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s451.12», "", none⟩, rules := [{ kind := .duty, who := "existing point source", what := "meet BAT requirements identical to limitations specified in § 451.11", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s451.11», "", none⟩], quote := "meet the following requirements representing the application" }] }],
-    worded := [none] }
-
-noncomputable def c_s451_13 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s451.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s451.13», "", none⟩, rules := [{ kind := .duty, who := "existing point source", what := "meet BCT requirements identical to limitations specified in § 451.11", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s451.11», "", none⟩], quote := "meet the following requirements representing the application" }] }],
-    worded := [none] }
-
-noncomputable def c_s451_14 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s451.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s451.14», "", none⟩, rules := [{ kind := .duty, who := "new source point source", what := "meet NSPS standards identical to limitations specified in § 451.11", refs := [⟨UsLaw.Cfr.T40.«s451.11», "", none⟩], quote := "meet the following requirements: The standards are" }] }],
-    worded := [none] }
-
-noncomputable def c_s451_2 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s451.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s451.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.2», "a", some 0⟩, rules := [{ kind := .effect, who := "general definitions and abbreviations", what := "40 CFR part 401 definitions apply to this part", quote := "general definitions and abbreviations in 40 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Approved dosage", what := "drug dose safe and effective under new animal drug application", quote := "Approved dosage means the dose of a drug" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Aquatic animal containment system", what := "culture or rearing unit used to hold or produce aquatic animals", quote := "Aquatic animal containment system means a culture or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Concentrated aquatic animal production facility", what := "facility defined at 40 CFR 122.24 and appendix C", refs := [⟨UsLaw.Cfr.T40.«s122.24», "", none⟩], quote := "Concentrated aquatic animal production facility is defined at" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Drug", what := "any substance defined in FD&C Act section 201(g)(1)", refs := [⟨UsLaw.Usc.T21.«s321», "g/1", some 9⟩], quote := "Drug means any substance defined as a drug" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Extralabel drug use", what := "approved drug not used per approved label directions", quote := "Extralabel drug use means a drug approved" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Flow-through system", what := "system providing continuous water flow through chambers producing aquatic animals", quote := "Flow-through system means a system designed to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Investigational new animal drug (INAD)", what := "drug exempt under FD&C Act section 512(j) to conduct experiments", refs := [⟨UsLaw.Usc.T21.«s360b», "j", some 132⟩], quote := "Investigational new animal drug (INAD) means a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.2», "i", some 8⟩, rules := [{ kind := .definition, who := "New animal drug application", what := "application defined in FD&C Act section 512(b)(1)", refs := [⟨UsLaw.Usc.T21.«s360b», "b/1", some 27⟩], quote := "New animal drug application is defined in 512(b)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.2», "j", some 9⟩, rules := [{ kind := .definition, who := "Net pen system", what := "stationary, suspended, or floating system of nets, screens, or cages", quote := "Net pen system means a stationary, suspended" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.2», "k", some 10⟩, rules := [{ kind := .definition, who := "Permitting authority", what := "EPA or State agency authorized to administer NPDES program", quote := "Permitting authority means EPA or the State agency" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.2», "l", some 11⟩, rules := [{ kind := .definition, who := "Pesticide", what := "substance defined in FIFRA section 2(u)", refs := [⟨UsLaw.Usc.T7.«s136», "u", some 61⟩], quote := "Pesticide means any substance defined as a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.2», "m", some 12⟩, rules := [{ kind := .definition, who := "Real-time feed monitoring", what := "system tracking feed consumption and detecting uneaten feed passing nets", quote := "Real-time feed monitoring means a system designed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.2», "n", some 13⟩, rules := [{ kind := .definition, who := "Recirculating system", what := "system filtering and reusing production water prior to discharge", quote := "Recirculating system means a system that filters" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s451_20 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s451.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s451.20», "", none⟩, rules := [{ kind := .effect, who := "concentrated aquatic animal production facility", what := "subpart applies to pollutant discharges from net pen or submerged cages", cond := ["facility produces 100,000 pounds or more per year"], exc := ["net pen rears native species released within 4 months"], amt := ">= 100000 lb/year", quote := "applies to the discharge of pollutants from" }] }],
-    worded := [none] }
-
-noncomputable def c_s451_21 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s451.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s451.21», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.21», "a", some 0⟩, rules := [{ kind := .duty, who := "permittee", what := "employ efficient feed management strategies and active monitoring beneath pens", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Employ efficient feed management and feeding strategies" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.21», "b", some 1⟩, rules := [{ kind := .duty, who := "permittee", what := "collect, return to shore, and properly dispose of all waste materials", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Collect, return to shore, and properly dispose" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.21», "c", some 2⟩, rules := [{ kind := .duty, who := "permittee", what := "minimize discharge associated with transport or harvesting of aquatic animals", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Minimize any discharge associated with the transport" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.21», "d", some 3⟩, rules := [{ kind := .duty, who := "permittee", what := "remove and dispose of aquatic animal mortalities properly on regular basis", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Remove and dispose of aquatic animal mortalities" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.21», "e/1", some 5⟩, rules := [{ kind := .duty, who := "permittee", what := "ensure proper storage of drugs, pesticides and feed to prevent spills", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Ensure proper storage of drugs, pesticides and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.21», "e/2", some 6⟩, rules := [{ kind := .duty, who := "permittee", what := "implement procedures for properly containing, cleaning, and disposing of spilled material", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Implement procedures for properly containing, cleaning," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.21», "f/1", some 8⟩, rules := [{ kind := .duty, who := "permittee", what := "inspect production system on routine basis to identify and repair damage", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Inspect the production system on a routine" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.21», "f/2", some 9⟩, rules := [{ kind := .duty, who := "permittee", what := "conduct regular maintenance of production system to ensure proper functioning", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Conduct regular maintenance of the production system" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.21», "g/1", some 11⟩, rules := [{ kind := .duty, who := "permittee", what := "maintain records for aquatic animal net pens documenting feed, count, weight", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "maintain records for aquatic animal net pens" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.21», "g/2", some 12⟩, rules := [{ kind := .duty, who := "permittee", what := "keep records of net changes, inspections and repairs", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Keep records of the net changes, inspections" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.21», "h", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.21», "h/1", some 14⟩, rules := [{ kind := .duty, who := "permittee", what := "train relevant facility personnel in spill prevention and spill response", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "adequately train all relevant facility personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.21», "h/2", some 15⟩, rules := [{ kind := .duty, who := "permittee", what := "train staff on operation, cleaning, feeding procedures, and equipment use", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "Train staff on the proper operation and" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 8, some 9, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s451_22 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s451.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s451.22», "", none⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve BAT effluent limitations identical to limitations in § 451.21", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s451.21», "", none⟩], quote := "achieve the following effluent limitations representing the" }] }],
-    worded := [none] }
-
-noncomputable def c_s451_23 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s451.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s451.23», "", none⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve BCT effluent limitations identical to limitations in § 451.21", exc := ["modified under 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s451.21», "", none⟩], quote := "achieve the following effluent limitations representing the" }] }],
-    worded := [none] }
-
-noncomputable def c_s451_24 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s451.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s451.24», "", none⟩, rules := [{ kind := .duty, who := "new source point source", what := "meet NSPS standards identical to limitations in § 451.21", refs := [⟨UsLaw.Cfr.T40.«s451.21», "", none⟩], quote := "meet the following requirements: The standard is" }] }],
-    worded := [none] }
-
-noncomputable def c_s451_3 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s451.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s451.3», "a", some 0⟩, rules := [{ kind := .duty, who := "permittee", what := "notify permitting authority of INAD or extralabel drug use", exc := ["FDA approved for different species, dosage at/below approved"], quote := "notify the permitting authority of the use" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "permittee", what := "provide written report of impending INAD use within 7 days", when := "within 7 days of agreeing to participate", quote := "provide a written report to the permitting authority" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "permittee", what := "provide oral report of INAD or extralabel drug use", when := "no later than 7 days after initiating use", quote := "provide an oral report to the permitting authority" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.3», "a/3", some 3⟩, rules := [{ kind := .duty, who := "permittee", what := "provide written report of INAD or extralabel drug use", when := "within 30 days after initiating use", quote := "provide a written report to the permitting authority" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.3», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.3», "b/1", some 5⟩, rules := [{ kind := .power, who := "permitting authority", what := "specify in permit what constitutes reportable damage or material discharge", quote := "specify in the permit what constitutes reportable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.3», "b/2", some 6⟩, rules := [{ kind := .duty, who := "permittee", what := "provide oral report of reportable containment failure or damage", when := "within 24 hours of discovery", quote := "provide an oral report within 24 hours" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.3», "b/3", some 7⟩, rules := [{ kind := .duty, who := "permittee", what := "provide written report of containment failure or damage", when := "within 7 days of discovery", quote := "provide a written report within 7 days" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.3», "c", some 8⟩, rules := [{ kind := .duty, who := "permittee", what := "provide oral report within 24 hours and written within 7 days", cond := ["spill of drugs, pesticides or feed discharges to waters"], quote := "provide an oral report of the spill" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.3», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.3», "d/1", some 10⟩, rules := [{ kind := .duty, who := "permittee", what := "develop and maintain on-site BMP plan achieving applicable requirements", refs := [⟨UsLaw.Cfr.T40.«s451.11», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s451.11», "e", some 13⟩, ⟨UsLaw.Cfr.T40.«s451.21», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s451.21», "h", some 13⟩], quote := "Develop and maintain a plan on site" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.3», "d/2", some 11⟩, rules := [{ kind := .duty, who := "permittee", what := "make BMP plan available to permitting authority upon request", quote := "Make the plan available to the permitting" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s451.3», "d/3", some 12⟩, rules := [{ kind := .duty, who := "permittee", what := "certify in writing that BMP plan has been developed", quote := "certify in writing to the permitting authority" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s454_10 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.10», "", none⟩, rules := [{ kind := .effect, who := "point source", what := "subpart applies to discharges from producing char and charcoal briquets", quote := "applicable to discharges resulting from the production" }] }],
-    worded := [none] }
-
-noncomputable def c_s454_11 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.11», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.11», "a", some 0⟩, rules := [{ kind := .effect, who := "40 CFR part 401", what := "part 401 definitions, abbreviations, and methods apply to this subpart", quote := "general definitions, abbreviations and methods of analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.11», "b", some 1⟩, rules := [{ kind := .definition, who := "product", what := "char and charcoal briquets", quote := "The term “product” shall mean char" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s454_12 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.12», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve effluent limitations representing BPT", exc := ["provided in §§ 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.12», "a", some 0⟩, rules := [{ kind := .prohibition, who := "existing point source", what := "discharge process wastewater pollutants to navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "no discharge of process wastewater pollutants to" }] }],
-    worded := [none, some 0] }
-
-noncomputable def c_s454_20 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.20», "", none⟩, rules := [{ kind := .effect, who := "point source", what := "subpart applies to discharges from manufacturing gum rosin and turpentine", quote := "applicable to discharges resulting from the manufacture" }] }],
-    worded := [none] }
-
-noncomputable def c_s454_21 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.21», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.21», "a", some 0⟩, rules := [{ kind := .effect, who := "40 CFR part 401", what := "part 401 definitions, abbreviations, and methods apply to this subpart", quote := "general definitions, abbreviations and methods of analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.21», "b", some 1⟩, rules := [{ kind := .definition, who := "product", what := "gum rosin and turpentine", quote := "The term “product” shall mean gum" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s454_22 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.22», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve effluent limitations representing BPT", exc := ["provided in §§ 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.22», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "comply with BPT effluent limitations for gum rosin and turpentine", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "achieve the following effluent limitations representing the" }] }],
-    worded := [none, some 0] }
-
-noncomputable def c_s454_30 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.30», "", none⟩, rules := [{ kind := .effect, who := "point source", what := "subpart applies to discharges from wood rosin, turpentine, and pine oil", quote := "applicable to discharges resulting from the manufacture" }] }],
-    worded := [none] }
-
-noncomputable def c_s454_31 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.31», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.31», "a", some 0⟩, rules := [{ kind := .effect, who := "40 CFR part 401", what := "part 401 definitions, abbreviations, and methods apply to this subpart", quote := "general definitions, abbreviations and methods of analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.31», "b", some 1⟩, rules := [{ kind := .definition, who := "product", what := "products from wood rosin, turpentine and pine oil", quote := "The term “product” shall mean products" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s454_32 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.32», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve effluent limitations representing BPT", exc := ["provided in §§ 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.32», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "comply with BPT effluent limitations for wood rosin, turpentine, pine oil", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "achieve the following effluent limitations representing the" }] }],
-    worded := [none, some 0] }
-
-noncomputable def c_s454_40 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.40», "", none⟩, rules := [{ kind := .effect, who := "point source", what := "subpart applies to discharges from tall oil rosin, pitch, fatty acids", quote := "applicable to discharges resulting from the manufacture" }] }],
-    worded := [none] }
-
-noncomputable def c_s454_41 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.41», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.41», "a", some 0⟩, rules := [{ kind := .effect, who := "40 CFR part 401", what := "part 401 definitions, abbreviations, and methods apply to this subpart", quote := "general definitions, abbreviations and methods of analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.41», "b", some 1⟩, rules := [{ kind := .definition, who := "product", what := "tall oil rosin, pitch and fatty acids", quote := "The term “product” shall mean tall" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s454_42 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.42», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve effluent limitations representing BPT", exc := ["provided in §§ 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.42», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "comply with BPT effluent limitations for tall oil rosin, pitch, acids", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "achieve the following effluent limitations representing the" }] }],
-    worded := [none, some 0] }
-
-noncomputable def c_s454_50 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.50», "", none⟩, rules := [{ kind := .effect, who := "point source", what := "subpart applies to discharges from essential oils manufacture", quote := "applicable to discharges resulting from the manufacture" }] }],
-    worded := [none] }
-
-noncomputable def c_s454_51 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.51», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.51», "a", some 0⟩, rules := [{ kind := .effect, who := "40 CFR part 401", what := "part 401 definitions, abbreviations, and methods apply to this subpart", quote := "general definitions, abbreviations and methods of analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.51», "b", some 1⟩, rules := [{ kind := .definition, who := "product", what := "essential oils", quote := "The term “product” shall mean essential" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s454_52 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.52», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve effluent limitations representing BPT", exc := ["provided in §§ 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.52», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "comply with BPT effluent limitations for essential oils manufacture", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "achieve the following effluent limitations representing the" }] }],
-    worded := [none, some 0] }
-
-noncomputable def c_s454_60 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.60», "", none⟩, rules := [{ kind := .effect, who := "point source", what := "subpart applies to discharges from rosin-based derivatives manufacture", quote := "applicable to discharges resulting from the manufacture" }] }],
-    worded := [none] }
-
-noncomputable def c_s454_61 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.61», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.61», "a", some 0⟩, rules := [{ kind := .effect, who := "40 CFR part 401", what := "part 401 definitions, abbreviations, and methods apply to this subpart", quote := "general definitions, abbreviations and methods of analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.61», "b", some 1⟩, rules := [{ kind := .definition, who := "product", what := "rosin-based derivatives", quote := "The term “product” shall mean rosin-based" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s454_62 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s454.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s454.62», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve effluent limitations representing BPT", exc := ["provided in §§ 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s454.62», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "comply with BPT effluent limitations for rosin-based derivatives manufacture", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "achieve the following effluent limitations representing the" }] }],
-    worded := [none, some 0] }
-
-noncomputable def c_s455_10 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Pesticide", what := "any substance or mixture intended for pest control", scope := "/us/cfr/t40/s455", quote := "any substance or mixture of substances intended" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "b", some 2⟩, rules := [{ kind := .definition, who := "Active ingredient", what := "ingredient of pesticide intended for pest control", scope := "/us/cfr/t40/s455", quote := "an ingredient of a pesticide which" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "c", some 3⟩, rules := [{ kind := .definition, who := "Pesticide chemicals", what := "sum of active ingredients manufactured at facility", scope := "/us/cfr/t40/s455", refs := [⟨UsLaw.Cfr.T40.«s455.10», "b", some 2⟩], quote := "sum of all active ingredients manufactured" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "d", some 4⟩, rules := [{ kind := .definition, who := "Pest", what := "declared pests under FIFRA section 25(c)(1)", scope := "/us/cfr/t40/s455", quote := "Any insect, rodent, nematode, fungus, weed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "e", some 5⟩, rules := [{ kind := .effect, who := "general definitions and methods in part 401", what := "apply to part 455", scope := "/us/cfr/t40/s455", quote := "general definitions, abbreviations and methods of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "f", some 6⟩, rules := [{ kind := .definition, who := "Priority Pollutants", what := "toxic pollutants listed in part 423 appendix A", scope := "/us/cfr/t40/s455", quote := "toxic pollutants listed in 40 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "g", some 7⟩, rules := [{ kind := .definition, who := "Appropriate pollution control technology", what := "wastewater treatment technology listed in Table 10", scope := "/us/cfr/t40/s455", quote := "wastewater treatment technology listed in Table 10" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "h", some 8⟩, rules := [{ kind := .definition, who := "Equivalent system", what := "wastewater treatment system removing similar PAI or priority pollutants", scope := "/us/cfr/t40/s455", refs := [⟨UsLaw.Cfr.T40.«s455.10», "g", some 7⟩], quote := "wastewater treatment system that is demonstrated" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "i", some 9⟩, rules := [{ kind := .definition, who := "Formulation of pesticide products", what := "mixing, blending or diluting PAIs without intended chemical reaction", scope := "/us/cfr/t40/s455", quote := "process of mixing, blending or diluting" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "j", some 10⟩, rules := [{ kind := .definition, who := "Group 1 mixtures", what := "product whose only active ingredient is food, GRAS, or exempt", scope := "/us/cfr/t40/s455", refs := [⟨UsLaw.Cfr.T40.«s152.25», "", none⟩], quote := "any product whose only pesticidal active" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "k", some 11⟩, rules := [{ kind := .definition, who := "Group 2 mixtures", what := "chemicals listed in Table 9 to part 455", scope := "/us/cfr/t40/s455", quote := "those chemicals listed in Table 9" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "l", some 12⟩, rules := [{ kind := .definition, who := "Inorganic wastewater treatment chemicals", what := "inorganic chemicals commonly used to aid pollutant removal", scope := "/us/cfr/t40/s455", quote := "inorganic chemicals that are commonly used" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "m", some 13⟩, rules := [{ kind := .definition, who := "Interior wastewater sources", what := "wastewater from cleaning interior of PFPR equipment, containers, or contact cooling", scope := "/us/cfr/t40/s455", quote := "wastewater that is generated from cleaning" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "n", some 14⟩, rules := [{ kind := .definition, who := "Microorganisms", what := "registered active ingredients that are biological control agents", scope := "/us/cfr/t40/s455", refs := [⟨UsLaw.Cfr.T40.«s152.20», "a/3", some 3⟩], quote := "registered pesticide active ingredients that are" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "o", some 15⟩, rules := [{ kind := .definition, who := "Packaging of pesticide products", what := "enclosing or placing formulated pesticide into marketable container", scope := "/us/cfr/t40/s455", quote := "enclosing or placing a formulated pesticide" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "p", some 16⟩, rules := [{ kind := .definition, who := "PFPR/Manufacturer", what := "PFPR facility performing manufacturing and commingling process wastewaters", scope := "/us/cfr/t40/s455", quote := "pesticide formulating, packaging and repackaging facility" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "q", some 17⟩, rules := [{ kind := .definition, who := "Pool chemicals", what := "pesticide products intended to disinfect or sanitize pool or spa water", scope := "/us/cfr/t40/s455", quote := "pesticide products that are intended to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "r", some 18⟩, rules := [{ kind := .definition, who := "Refilling establishment", what := "establishment repackaging pesticide product into refillable containers", scope := "/us/cfr/t40/s455", quote := "establishment where the activity of repackaging" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "s", some 19⟩, rules := [{ kind := .definition, who := "Repackaging of pesticide products", what := "transfer of pesticide formulation between containers without composition change", scope := "/us/cfr/t40/s455", quote := "transfer of a pesticide formulation (or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "t", some 20⟩, rules := [{ kind := .definition, who := "Sanitizer products", what := "specified disinfectants/sanitizers discharged to POTWs, solutions, and pool chemicals", scope := "/us/cfr/t40/s455", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.10», "q", some 17⟩, ⟨UsLaw.Cfr.T40.«s455.40», "f", some 5⟩], quote := "pesticide products that are intended to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.10», "u", some 21⟩, rules := [{ kind := .definition, who := "Stand-alone PFPR facility", what := "PFPR facility with no manufacturing or non-commingled manufacturing wastewater", scope := "/us/cfr/t40/s455", quote := "PFPR facility where either: No pesticide" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s455_11 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.11», "", none⟩, rules := [{ kind := .duty, who := "all discharges subject to PSES in subparts A and B", what := "comply with PSES standards", when := "no later than September 28, 1993", refs := [⟨UsLaw.Cfr.T40.«s455.26», "", none⟩], quote := "must comply with the standards no" }] }],
-    worded := [none] }
-
-noncomputable def c_s455_20 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.20», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to organic and organo-tin pesticide active ingredient manufacturing", exc := ["excluded active ingredient", "excluded active ingredient for COD only"], refs := [⟨UsLaw.Cfr.T40.«s455.22», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.23», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.25», "", none⟩], quote := "provisions of this subpart are applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.20», "b", some 1⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to listed organic active ingredients for BPT calculations", refs := [⟨UsLaw.Cfr.T40.«s455.22», "", none⟩], quote := "applicable to discharges resulting from the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.20», "c", some 2⟩, rules := [{ kind := .effect, who := "intermediates, experimental actives, insecticidal pathogens, hormones, extracts, attractants, and botanicals", what := "excluded from subpart A coverage or BPT coverage", refs := [⟨UsLaw.Cfr.T40.«s455.22», "", none⟩], quote := "intermediates used to manufacture the active" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.20», "d", some 3⟩, rules := [{ kind := .duty, who := "plant manufacturing Table 1 pesticide active ingredient", what := "comply with BAT, NSPS, PSES, and PSNS limitations and standards", quote := "plant that manufactures a pesticide active" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.20», "e", some 4⟩, rules := [{ kind := .duty, who := "direct dischargers and control authorities", what := "calculate lead/cyanide mass discharges and determine achievability of cyanide", refs := [⟨UsLaw.Cfr.T40.«s124.8», "", none⟩], quote := "discharge quantity (mass) shall be determined" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s455_21 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.21», "a", some 0⟩, rules := [{ kind := .definition, who := "Organic active ingredients", what := "carbon-containing active ingredients used in pesticides, excluding metalloorganic", scope := "/us/cfr/t40/s455/subpartA", quote := "carbon-containing active ingredients used in pesticides" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.21», "b", some 1⟩, rules := [{ kind := .definition, who := "Total organic active ingredients", what := "sum of organic active ingredients covered by 455.20(a) manufactured at facility", scope := "/us/cfr/t40/s455/subpartA", refs := [⟨UsLaw.Cfr.T40.«s455.20», "a", some 0⟩], quote := "sum of all organic active ingredients" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.21», "c", some 2⟩, rules := [{ kind := .definition, who := "Organic pesticide chemicals", what := "sum of organic active ingredients listed in 455.20(b) manufactured at facility", scope := "/us/cfr/t40/s455/subpartA", refs := [⟨UsLaw.Cfr.T40.«s455.20», "b", some 1⟩], quote := "sum of all organic active ingredients" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.21», "d", some 3⟩, rules := [{ kind := .definition, who := "Process wastewater flow", what := "sum of average daily flows from listed manufacturing wastewater streams", scope := "/us/cfr/t40/s455/subpartA", quote := "sum of the average daily flows" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.21», "e", some 4⟩, rules := [{ kind := .definition, who := "Process wastewater pollutants", what := "pollutants present in process wastewater flow", scope := "/us/cfr/t40/s455/subpartA", refs := [⟨UsLaw.Cfr.T40.«s455.21», "d", some 3⟩], quote := "those pollutants present in process wastewater" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s455_22 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.22», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart A", what := "achieve specified BPT effluent limitations for organic active ingredient manufacture", exc := ["provided in 40 CFR 125.30 through 125.32"], scope := "/us/cfr/t40/s455/subpartA", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "shall achieve the following effluent limitations" }] }],
-    worded := [none] }
-
-noncomputable def c_s455_23 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.23», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart A", what := "achieve specified BCT effluent limitations for BOD, TSS, and pH", exc := ["provided in 40 CFR 125.30 through 125.32"], scope := "/us/cfr/t40/s455/subpartA", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.22», "", none⟩], quote := "must achieve the effluent limitations representing" }] }],
-    worded := [none] }
-
-noncomputable def c_s455_24 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.24», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart A", what := "achieve BAT effluent limitations specified in 455.20(d) and priority pollutant formulas", exc := ["provided in 40 CFR 125.30 through 125.32"], scope := "/us/cfr/t40/s455/subpartA", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.20», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s455.21», "d", some 3⟩], quote := "must achieve the effluent limitations representing" }] }],
-    worded := [none] }
-
-noncomputable def c_s455_25 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.25», "a", some 0⟩, rules := [{ kind := .duty, who := "new source subject to subpart A discharging process wastewater pollutants", what := "achieve specified NSPS standards for BOD5, TSS, COD and pH", refs := [⟨UsLaw.Cfr.T40.«s455.20», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s455.20», "d", some 3⟩], quote := "must achieve the new source performance" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.25», "b", some 1⟩, rules := [{ kind := .duty, who := "new source subject to subpart A discharging process wastewater pollutants", what := "achieve priority pollutant mass limits based on process flow", refs := [⟨UsLaw.Cfr.T40.«s455.21», "d", some 3⟩], quote := "discharges not exceeding the quantity (mass)" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s455_26 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.26», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to subpart A introducing pollutants into POTW", what := "comply with part 403 and achieve PSES under 455.20(d) and Table 6", exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.20», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s455.21», "d", some 3⟩], quote := "must comply with 40 CFR part" }] }],
-    worded := [none] }
-
-noncomputable def c_s455_27 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.27», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart A introducing pollutants into POTW", what := "comply with part 403 and achieve PSNS under 455.20(d) and Table 6", exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.20», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s455.21», "d", some 3⟩], quote := "must comply with 40 CFR part" }] }],
-    worded := [none] }
-
-noncomputable def c_s455_30 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.30», "", none⟩, rules := [{ kind := .effect, who := "subpart B provisions", what := "apply to manufacturing metallo-organic active ingredients with specified metals", exc := ["intermediates used to manufacture active ingredients"], scope := "/us/cfr/t40/s455/subpartB", quote := "provisions of this subpart are applicable" }] }],
-    worded := [none] }
-
-noncomputable def c_s455_31 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.31», "a", some 0⟩, rules := [{ kind := .definition, who := "Metallo-organic active ingredients", what := "carbon containing active ingredients containing metallic atoms in structure", scope := "/us/cfr/t40/s455/subpartB", quote := "carbon containing active ingredients containing one" }] }],
-    worded := [some 0] }
-
-noncomputable def c_s455_32 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.32», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to subpart B", what := "discharge process waste water pollutants to navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], scope := "/us/cfr/t40/s455/subpartB", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] }],
-    worded := [none] }
-
-noncomputable def c_s455_40 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.40», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart C provisions", what := "apply to pesticide formulating, packaging and repackaging operations", exc := ["paragraphs (b), (c), (d), (e), and (f) apply"], scope := "/us/cfr/t40/s455/subpartC", refs := [⟨UsLaw.Cfr.T40.«s455.40», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s455.40», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s455.40», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s455.40», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s455.40», "f", some 5⟩], quote := "provisions of this subpart are applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.40», "b", some 1⟩, rules := [{ kind := .exemption, who := "subpart C provisions", what := "do not apply to agricultural pesticide repackaging at refilling establishments", refs := [⟨UsLaw.Cfr.T40.«s455.60», "", none⟩], quote := "do not apply to repackaging of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.40», "c", some 2⟩, rules := [{ kind := .exemption, who := "subpart C provisions", what := "do not apply to specified non-process utility, safety, or laboratory wastewaters", quote := "do not apply to wastewater discharges" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.40», "d", some 3⟩, rules := [{ kind := .exemption, who := "subpart C provisions", what := "do not apply to discharges from formulating/packaging sanitizers, microorganisms, or listed mixtures", refs := [⟨UsLaw.Cfr.T40.«s455.10», "", none⟩], quote := "formulation, packaging and/or repackaging of sanitizer" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.40», "e", some 4⟩, rules := [{ kind := .exemption, who := "subpart C provisions", what := "do not apply to R&D lab wastewater not produced for sale", quote := "development of new formulations of pesticide" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.40», "f", some 5⟩, rules := [{ kind := .exemption, who := "subpart C provisions", what := "do not apply to formulating/packaging liquid chemical sterilants for critical/semicritical devices", quote := "liquid chemical sterilant products (including any" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s455_41 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "a", some 0⟩, rules := [{ kind := .definition, who := "Initial Certification Statement", what := "written signed submission to permitting authority describing P2 Alternative implementation", refs := [⟨UsLaw.Cfr.T40.«s403.12», "l", some 62⟩, ⟨UsLaw.Cfr.T40.«s122.22», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.41», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s455.41», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s455.41», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s455.41», "a/4", some 4⟩], quote := "Initial Certification Statement for this subpart means" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "b", some 5⟩, rules := [{ kind := .definition, who := "Periodic Certification Statement", what := "written signed submission to permitting authority stating P2 Alternative implementation status", refs := [⟨UsLaw.Cfr.T40.«s403.12», "l", some 62⟩, ⟨UsLaw.Cfr.T40.«s122.22», "", none⟩], quote := "Periodic Certification Statement for this subpart means" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "c", some 6⟩, rules := [{ kind := .definition, who := "On-site Compliance Paperwork", what := "facility data or information supporting certification statements per paragraphs (c)(1)-(6)", refs := [⟨UsLaw.Cfr.T40.«s455.41», "c/1", some 7⟩, ⟨UsLaw.Cfr.T40.«s455.41», "c/2", some 8⟩, ⟨UsLaw.Cfr.T40.«s455.41», "c/3", some 9⟩, ⟨UsLaw.Cfr.T40.«s455.41», "c/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s455.41», "c/5", some 11⟩, ⟨UsLaw.Cfr.T40.«s455.41», "c/6", some 12⟩], quote := "On-site Compliance Paperwork for this subpart means" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "c/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "c/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "c/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "c/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "d", some 13⟩, rules := [{ kind := .definition, who := "Pollution prevention (P2) allowable discharge", what := "remaining pollutant quantity or concentration in process wastewaters per paragraph (d)", scope := "indirect dischargers", refs := [⟨UsLaw.Cfr.T40.«s455.10», "g", some 7⟩, ⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.3», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.5», "", none⟩], quote := "Pollution prevention (P2) allowable discharge (excluding" },
-        { kind := .power, who := "Control Authority (POTW)", what := "modify or waive pretreatment requirements to extent removal credits granted", cond := ["complies with 40 CFR 403.5", "no pass through or interference"], scope := "indirect dischargers", refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.3», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.5», "", none⟩], quote := "Pretreatment requirements may be modified or waived" },
-        { kind := .duty, who := "facility", what := "demonstrate appropriate pollution control technology is properly maintained and operated", scope := "indirect dischargers", quote := "facility must demonstrate that the appropriate pollution" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "e", some 14⟩, rules := [{ kind := .definition, who := "Pollution prevention (P2) allowable discharge", what := "remaining pollutant quantity or concentration in treated process wastewaters", scope := "direct dischargers", refs := [⟨UsLaw.Cfr.T40.«s455.10», "g", some 7⟩], quote := "Pollution prevention (P2) allowable discharge for this" },
-        { kind := .duty, who := "facility", what := "demonstrate appropriate pollution control technology is properly maintained and operated", scope := "direct dischargers", quote := "facility must demonstrate that the appropriate pollution" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.41», "f", some 15⟩, rules := [{ kind := .definition, who := "Process wastewater", what := "all wastewater associated with PFPR except sanitary, cooling, or excluded wastewaters", refs := [⟨UsLaw.Cfr.T40.«s455.40», "", none⟩], quote := "Process wastewater, for this subpart, means" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s455_42 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.42», "", none⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.42», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s455.42», "b", some 1⟩], quote := "any existing point source subject to this" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.42», "a", some 0⟩, rules := [{ kind := .prohibition, who := "existing point source", what := "discharge process wastewater pollutants to navigable waters", exc := ["provided in paragraph (b) of this section"], refs := [⟨UsLaw.Cfr.T40.«s455.42», "b", some 1⟩], quote := "There shall be no discharge of process" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.42», "b", some 1⟩, rules := [{ kind := .permission, who := "existing facility", what := "have pollution prevention allowable discharge to navigable waters", cond := ["discharger agrees to NPDES permit conditions in (b)(1)-(4)"], refs := [⟨UsLaw.Cfr.T40.«s455.41», "e", some 14⟩, ⟨UsLaw.Cfr.T40.«s455.42», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s455.42», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s455.42», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s455.42», "b/4", some 5⟩], quote := "may have a pollution prevention allowable discharge" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.42», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.42», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.42», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.42», "b/4", some 5⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s455_43 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.43», "", none⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve effluent limitations representing BCT degree of effluent reduction", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.43», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s455.43», "b", some 1⟩], quote := "any existing point source subject to this" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.43», "a", some 0⟩, rules := [{ kind := .prohibition, who := "existing point source", what := "discharge process wastewater pollutants to navigable waters", exc := ["provided in paragraph (b) of this section"], refs := [⟨UsLaw.Cfr.T40.«s455.43», "b", some 1⟩], quote := "There shall be no discharge of process" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.43», "b", some 1⟩, rules := [{ kind := .permission, who := "existing facility", what := "have pollution prevention allowable discharge to navigable waters", cond := ["discharger agrees to NPDES permit conditions in (b)(1)-(4)"], refs := [⟨UsLaw.Cfr.T40.«s455.41», "e", some 14⟩, ⟨UsLaw.Cfr.T40.«s455.43», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s455.43», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s455.43», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s455.43», "b/4", some 5⟩], quote := "may have a pollution prevention allowable discharge" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.43», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.43», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.43», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.43», "b/4", some 5⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s455_44 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.44», "", none⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve effluent limitations representing BAT degree of effluent reduction", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.44», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s455.44», "b", some 1⟩], quote := "any existing point source subject to this" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.44», "a", some 0⟩, rules := [{ kind := .prohibition, who := "existing point source", what := "discharge process wastewater pollutants to navigable waters", exc := ["provided in paragraph (b) of this section"], refs := [⟨UsLaw.Cfr.T40.«s455.44», "b", some 1⟩], quote := "There shall be no discharge of process" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.44», "b", some 1⟩, rules := [{ kind := .permission, who := "existing facility", what := "have pollution prevention allowable discharge to navigable waters", cond := ["discharger agrees to NPDES permit conditions in (b)(1)-(4)"], refs := [⟨UsLaw.Cfr.T40.«s455.41», "e", some 14⟩, ⟨UsLaw.Cfr.T40.«s455.44», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s455.44», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s455.44», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s455.44», "b/4", some 5⟩], quote := "may have a pollution prevention allowable discharge" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.44», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.44», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.44», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.44», "b/4", some 5⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s455_45 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.45», "a", some 0⟩, rules := [{ kind := .prohibition, who := "new source", what := "discharge process wastewater pollutants to navigable waters", exc := ["provided in paragraph (b) of this section"], refs := [⟨UsLaw.Cfr.T40.«s455.45», "b", some 1⟩], quote := "There shall be no discharge of process" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.45», "b", some 1⟩, rules := [{ kind := .permission, who := "new source", what := "have pollution prevention allowable discharge to navigable waters", cond := ["discharger agrees to NPDES permit conditions in (b)(1)-(4)"], refs := [⟨UsLaw.Cfr.T40.«s455.41», "e", some 14⟩, ⟨UsLaw.Cfr.T40.«s455.45», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s455.45», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s455.45», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s455.45», "b/4", some 5⟩], quote := "may have a pollution prevention allowable discharge" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.45», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.45», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.45», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.45», "b/4", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s455_46 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.46», "a", some 0⟩, rules := [{ kind := .duty, who := "existing source", what := "comply with 40 CFR part 403 and achieve PSES", exc := ["provided in 40 CFR 403.7, 403.13, or (b)"], when := "no later than November 6, 1999", refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.46», "b", some 1⟩], quote := "must comply with 40 CFR part 403" },
-        { kind := .prohibition, who := "existing source", what := "discharge process wastewater pollutants", exc := ["provided in 40 CFR 403.7, 403.13, or (b)"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.46», "b", some 1⟩], quote := "There shall be no discharge of process" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.46», "b", some 1⟩, rules := [{ kind := .permission, who := "existing source", what := "have pollution prevention allowable discharge of wastewater pollutants", cond := ["agrees to conditions in (b)(1)-(4)", "complies with part 403"], exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.41», "d", some 13⟩, ⟨UsLaw.Cfr.T40.«s455.46», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s455.46», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s455.46», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s455.46», "b/4", some 5⟩], quote := "may have a pollution prevention allowable discharge" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.46», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.46», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.46», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.46», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.46», "c", some 6⟩, rules := [{ kind := .permission, who := "existing source", what := "request waiver of pretreatment of floor wash or final rinse", cond := ["concentrations demonstrated too low to be effectively pretreated"], exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.46», "b", some 1⟩], quote := "may submit a request to its Control" },
-        { kind := .power, who := "Control Authority", what := "waive pretreatment for floor wash or non-reusable final rinse", cond := ["source makes demonstrations and complies with 40 CFR 403.5"], refs := [⟨UsLaw.Cfr.T40.«s403.5», "", none⟩], quote := "Control Authority may waive pretreatment for these" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s455_47 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.47»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.47», "a", some 0⟩, rules := [{ kind := .duty, who := "new source", what := "comply with 40 CFR part 403 and achieve PSNS", exc := ["provided in 40 CFR 403.7, 403.13, or (b)"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.47», "b", some 1⟩], quote := "must comply with 40 CFR part 403" },
-        { kind := .prohibition, who := "new source", what := "discharge process wastewater pollutants", exc := ["provided in 40 CFR 403.7, 403.13, or (b)"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.47», "b", some 1⟩], quote := "There shall be no discharge of process" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.47», "b", some 1⟩, rules := [{ kind := .permission, who := "new source", what := "have pollution prevention allowable discharge of wastewater pollutants", cond := ["agrees to conditions in (b)(1)-(4)", "complies with part 403"], exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.41», "d", some 13⟩, ⟨UsLaw.Cfr.T40.«s455.47», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s455.47», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s455.47», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s455.47», "b/4", some 5⟩], quote := "may have a pollution prevention allowable discharge" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.47», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.47», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.47», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.47», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.47», "c", some 6⟩, rules := [{ kind := .permission, who := "new source", what := "request waiver of pretreatment of floor wash or final rinse", cond := ["concentrations demonstrated too low to be effectively pretreated"], exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.47», "b", some 1⟩], quote := "may submit a request to its Control" },
-        { kind := .power, who := "Control Authority", what := "waive pretreatment for floor wash or non-reusable final rinse", cond := ["new source makes demonstrations and complies with 403.5"], refs := [⟨UsLaw.Cfr.T40.«s403.5», "", none⟩], quote := "Control Authority may waive pretreatment for these" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s455_50 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.50», "", none⟩, rules := [{ kind := .duty, who := "person determining discharge parameters", what := "determine parameter values using analytical method cited in Table IG", exc := ["provided in 40 CFR 136.5"], refs := [⟨UsLaw.Cfr.T40.«s136.3», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s136.5», "", none⟩], quote := "values required under the Clean Water Act" },
-        { kind := .prohibition, who := "pesticide manufacturers", what := "use analytical method in Table IB, IC, or ID", exc := ["method identical to method in Table IG"], refs := [⟨UsLaw.Cfr.T40.«s136.3», "a", some 0⟩], quote := "Pesticide manufacturers may not use the analytical" },
-        { kind := .duty, who := "pesticide chemical manufacturer", what := "request in writing a copy of Compendium from control authority", exc := ["manufacturer already has a copy"], when := "prior to determining discharge parameter values", refs := [⟨UsLaw.Cfr.T40.«s136.3», "a", some 0⟩], quote := "must request in writing a copy of" }] }],
-    worded := [none] }
-
-noncomputable def c_s455_60 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.60», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart provisions", what := "apply to agricultural pesticide repackaging discharges by refilling establishments", exc := ["provided in paragraphs (b), (c) and (d)"], refs := [⟨UsLaw.Cfr.T40.«s455.10», "", none⟩, ⟨UsLaw.Cfr.T40.«s455.60», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s455.60», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s455.60», "d", some 3⟩], quote := "provisions of this subpart are applicable to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.60», "b", some 1⟩, rules := [{ kind := .exemption, who := "subpart provisions", what := "do not apply to custom application or custom blending wastewater discharges", refs := [⟨UsLaw.Cfr.T40.«s167.3», "", none⟩], quote := "provisions of this subpart do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.60», "c", some 2⟩, rules := [{ kind := .exemption, who := "subpart provisions", what := "do not apply to discharges from employee showers, laundry, fire/safety equipment, stormwater", quote := "provisions of this subpart do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s455.60», "d", some 3⟩, rules := [{ kind := .exemption, who := "subpart provisions", what := "do not apply to repackaging microorganisms, Group 1 Mixtures, or non-agricultural products", refs := [⟨UsLaw.Cfr.T40.«s455.10», "", none⟩], quote := "provisions of this subpart do not apply" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s455_61 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.61», "", none⟩, rules := [{ kind := .definition, who := "Process wastewater", what := "all wastewater except sanitary water and wastewaters excluded under § 455.60", refs := [⟨UsLaw.Cfr.T40.«s455.60», "", none⟩], quote := "Process wastewater, for this subpart, means" }] }],
-    worded := [none] }
-
-noncomputable def c_s455_62 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.62», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source", what := "discharge process wastewater pollutants", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of process" }] }],
-    worded := [none] }
-
-noncomputable def c_s455_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.63», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source", what := "discharge process wastewater pollutants", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of process" }] }],
-    worded := [none] }
-
-noncomputable def c_s455_64 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.64»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.64», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source", what := "discharge process wastewater pollutants", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of process" }] }],
-    worded := [none] }
-
-noncomputable def c_s455_65 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.65», "", none⟩, rules := [{ kind := .prohibition, who := "new source", what := "discharge process wastewater pollutants", quote := "There shall be no discharge of process" }] }],
-    worded := [none] }
-
-noncomputable def c_s455_66 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.66»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.66», "", none⟩, rules := [{ kind := .duty, who := "existing source", what := "comply with 40 CFR part 403 and achieve PSES", exc := ["provided in 40 CFR 403.7 and 403.13"], when := "no later than November 6, 1999", refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "must comply with 40 CFR part 403" },
-        { kind := .prohibition, who := "existing source", what := "discharge process wastewater pollutants", exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "There shall be no discharge of process" }] }],
-    worded := [none] }
-
-noncomputable def c_s455_67 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s455.67»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s455.67», "", none⟩, rules := [{ kind := .duty, who := "new source", what := "comply with 40 CFR part 403 and achieve PSNS", exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "must comply with 40 CFR part 403" },
-        { kind := .prohibition, who := "new source", what := "discharge process wastewater pollutants", exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "There shall be no discharge of process" }] }],
-    worded := [none] }
-
-noncomputable def c_s457_10 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s457.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s457.10», "", none⟩, rules := [{ kind := .effect, who := "discharges", what := "subject to this subpart", cond := ["resulting from production of explosives"], quote := "provisions of this subpart are applicable" }] }],
-    worded := [none] }
-
-noncomputable def c_s457_11 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s457.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s457.11», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s457.11», "a", some 0⟩, rules := [{ kind := .effect, who := "40 CFR part 401", what := "general definitions apply to this subpart", exc := ["provided below"], quote := "general definitions, abbreviations and methods" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s457.11», "b", some 1⟩, rules := [{ kind := .definition, who := "product", what := "dynamite, nitroglycerin, RDX, HMX, and TNT", scope := "/us/cfr/t40/pt457/spA", quote := "product” shall mean dynamite, nitroglycerin" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s457_12 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s457.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s457.12», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s457.12», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified BPT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "achieve the following effluent limitations" }] }],
-    worded := [none, some 0] }
-
-noncomputable def c_s457_30 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s457.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s457.30», "", none⟩, rules := [{ kind := .effect, who := "discharges", what := "subject to this subpart", cond := ["resulting from explosives load, assemble, pack"], quote := "provisions of this subpart are applicable" }] }],
-    worded := [none] }
-
-noncomputable def c_s457_31 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s457.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s457.31», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s457.31», "a", some 0⟩, rules := [{ kind := .effect, who := "40 CFR part 401", what := "general definitions apply to this subpart", exc := ["provided below"], quote := "general definitions, abbreviations and methods" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s457.31», "b", some 1⟩, rules := [{ kind := .definition, who := "product", what := "products from specified explosive blending/filling plants", scope := "/us/cfr/t40/pt457/spC", quote := "product” shall mean products from plants" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s457_32 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s457.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s457.32», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s457.32», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified BPT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "achieve the following effluent limitations" }] }],
-    worded := [none, some 0] }
-
-noncomputable def c_s458_10 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s458.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s458.10», "", none⟩, rules := [{ kind := .effect, who := "discharges", what := "subject to this subpart", cond := ["resulting from carbon black furnace process"], quote := "provisions of this subpart are applicable" }] }],
-    worded := [none] }
-
-noncomputable def c_s458_11 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s458.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s458.11», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s458.11», "a", some 0⟩, rules := [{ kind := .effect, who := "40 CFR part 401", what := "general definitions apply to this subpart", exc := ["provided below"], quote := "general definitions, abbreviations and methods" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s458.11», "b", some 1⟩, rules := [{ kind := .definition, who := "product", what := "carbon black manufactured by furnace process", scope := "/us/cfr/t40/pt458/spA", quote := "product” shall mean carbon black manufactured" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s458.11», "c", some 2⟩, rules := [{ kind := .definition, who := "process waste water", what := "waters resulting from baghouse or thermal quench", scope := "/us/cfr/t40/pt458/spA", quote := "process waste water” shall mean waters" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s458_13 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s458.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s458.13», "", none⟩, rules := [{ kind := .prohibition, who := "point source", what := "not discharge process waste water pollutants to navigable waters", scope := "/us/cfr/t40/pt458/spA", quote := "no discharge of process waste water" }] }],
-    worded := [none] }
-
-noncomputable def c_s458_15 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s458.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s458.15», "", none⟩, rules := [{ kind := .prohibition, who := "new source", what := "not discharge process waste water pollutants to navigable waters", scope := "/us/cfr/t40/pt458/spA", quote := "no discharge of process waste water" }] }],
-    worded := [none] }
-
-noncomputable def c_s458_16 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s458.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s458.16», "", none⟩, rules := [{ kind := .duty, who := "new source", what := "comply with 40 CFR part 403 and oil-grease standard", amt := "100 mg/liter", quote := "must comply with 40 CFR part" }] }],
-    worded := [none] }
-
-noncomputable def c_s458_20 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s458.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s458.20», "", none⟩, rules := [{ kind := .effect, who := "discharges", what := "subject to this subpart", cond := ["resulting from carbon black thermal process"], quote := "provisions of this subpart are applicable" }] }],
-    worded := [none] }
-
-noncomputable def c_s458_21 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s458.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s458.21», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s458.21», "a", some 0⟩, rules := [{ kind := .effect, who := "40 CFR part 401", what := "general definitions apply to this subpart", exc := ["provided below"], quote := "general definitions, abbreviations and methods" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s458.21», "b", some 1⟩, rules := [{ kind := .definition, who := "product", what := "carbon black manufactured by thermal process", scope := "/us/cfr/t40/pt458/spB", quote := "product” shall mean carbon black manufactured" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s458.21», "c", some 2⟩, rules := [{ kind := .definition, who := "process waste water", what := "waters resulting from baghouse or thermal quench", scope := "/us/cfr/t40/pt458/spB", quote := "process waste water” shall mean waters" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s458_22 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s458.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s458.22», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source", what := "not discharge process waste water pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "no discharge of process waste water" }] }],
-    worded := [none] }
-
-noncomputable def c_s458_23 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s458.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s458.23», "", none⟩, rules := [{ kind := .prohibition, who := "point source", what := "not discharge process waste water pollutants to navigable waters", scope := "/us/cfr/t40/pt458/spB", quote := "no discharge of process waste water" }] }],
-    worded := [none] }
-
-noncomputable def c_s458_25 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s458.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s458.25», "", none⟩, rules := [{ kind := .prohibition, who := "new source", what := "not discharge process waste water pollutants to navigable waters", scope := "/us/cfr/t40/pt458/spB", quote := "no discharge of process waste water" }] }],
-    worded := [none] }
-
-noncomputable def c_s458_26 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s458.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s458.26», "", none⟩, rules := [{ kind := .duty, who := "new source", what := "comply with 40 CFR part 403 and oil-grease standard", amt := "100 mg/liter", quote := "must comply with 40 CFR part" }] }],
-    worded := [none] }
-
-noncomputable def c_s458_30 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s458.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s458.30», "", none⟩, rules := [{ kind := .effect, who := "discharges", what := "subject to this subpart", cond := ["resulting from carbon black channel process"], quote := "provisions of this subpart are applicable" }] }],
-    worded := [none] }
-
-noncomputable def c_s458_31 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s458.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s458.31», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s458.31», "a", some 0⟩, rules := [{ kind := .effect, who := "40 CFR part 401", what := "general definitions apply to this subpart", exc := ["provided below"], quote := "general definitions, abbreviations and methods" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s458.31», "b", some 1⟩, rules := [{ kind := .definition, who := "product", what := "carbon black manufactured by channel process", scope := "/us/cfr/t40/pt458/spC", quote := "product” shall mean carbon black manufactured" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s458_32 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s458.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s458.32», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source", what := "not discharge process waste water pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "no discharge of process waste water" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s444_16, c_s444_17, c_s444_18, c_s445_1, c_s445_10, c_s445_11, c_s445_12, c_s445_13, c_s445_14, c_s445_2, c_s445_20, c_s445_21, c_s445_22, c_s445_23, c_s445_24, c_s445_3, c_s446_10, c_s446_11, c_s446_12, c_s446_13, c_s446_15, c_s446_16, c_s447_10, c_s447_11, c_s447_12, c_s447_13, c_s447_15, c_s447_16, c_s449_1, c_s449_10, c_s449_11, c_s449_2, c_s449_20, c_s450_10, c_s450_11, c_s450_21, c_s450_22, c_s450_23, c_s450_24, c_s451_1, c_s451_10, c_s451_11, c_s451_12, c_s451_13, c_s451_14, c_s451_2, c_s451_20, c_s451_21, c_s451_22, c_s451_23, c_s451_24, c_s451_3, c_s454_10, c_s454_11, c_s454_12, c_s454_20, c_s454_21, c_s454_22, c_s454_30, c_s454_31, c_s454_32, c_s454_40, c_s454_41, c_s454_42, c_s454_50, c_s454_51, c_s454_52, c_s454_60, c_s454_61, c_s454_62, c_s455_10, c_s455_11, c_s455_20, c_s455_21, c_s455_22, c_s455_23, c_s455_24, c_s455_25, c_s455_26, c_s455_27, c_s455_30, c_s455_31, c_s455_32, c_s455_40, c_s455_41, c_s455_42, c_s455_43, c_s455_44, c_s455_45, c_s455_46, c_s455_47, c_s455_50, c_s455_60, c_s455_61, c_s455_62, c_s455_63, c_s455_64, c_s455_65, c_s455_66, c_s455_67, c_s457_10, c_s457_11, c_s457_12, c_s457_30, c_s457_31, c_s457_32, c_s458_10, c_s458_11, c_s458_13, c_s458_15, c_s458_16, c_s458_20, c_s458_21, c_s458_22, c_s458_23, c_s458_25, c_s458_26, c_s458_30, c_s458_31, c_s458_32]
+noncomputable def c_s721_10109 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10109», "a/1", some 1⟩, rules := [{ kind := .effect, who := "hexanoic acid, 2-ethyl-, mixed triesters with benzoic acid and trimethylolpropane", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10109», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10109», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10109», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "industrial, commercial, and consumer activities requirements", what := "designated as significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.80», "f", some 5⟩], quote := "Requirements as specified in § 721.80(f)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10109», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "release to water requirements", what := "designated as significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10109», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10109», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Record keeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10109», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10110 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10110», "a/1", some 1⟩, rules := [{ kind := .effect, who := "hexanoic acid, 2-ethyl-, mixed diesters with benzoic acid and neopentlyl glycol", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10110», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10110», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10110», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "industrial, commercial, and consumer activities requirements", what := "designated as significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.80», "f", some 5⟩], quote := "Requirements as specified in § 721.80(f)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10110», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "release to water requirements", what := "designated as significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10110», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10110», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10110», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10111 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10111», "a/1", some 1⟩, rules := [{ kind := .effect, who := "hexanoic acid, 2-ethyl-, mixed diesters with benzoic acid and diethylene glycol", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10111», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10111», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10111», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "industrial, commercial, and consumer activities requirements", what := "designated as significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.80», "f", some 5⟩], quote := "Requirements as specified in § 721.80(f)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10111», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "release to water requirements", what := "designated as significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10111», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10111», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10111», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10112 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10112», "a/1", some 1⟩, rules := [{ kind := .effect, who := "ethanone, 2-chloro-1-(1-chlorocyclopropyl)-", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10112», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10112», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10112», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "industrial, commercial, and consumer activities requirements", what := "designated as significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.80», "g", some 6⟩], quote := "Requirements as specified in § 721.80(g)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10112», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "release to water requirements", what := "designated as significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10112», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10112», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10112», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10113 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10113», "a/1", some 1⟩, rules := [{ kind := .effect, who := "thioether epoxy", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10113», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10113», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10113», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "industrial, commercial, and consumer activities requirements", what := "designated as significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10113», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "release to water requirements", what := "designated as significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10113», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10113», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10113», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10113», "b/3", some 8⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1)", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10114 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10114»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10114», "a/1", some 1⟩, rules := [{ kind := .effect, who := "polyhydroxyaminoether salts", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10114», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10114», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10114», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "release to water requirements", what := "designated as significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10114», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10114», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10114», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of those substances", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10114», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10115 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10115», "a/1", some 1⟩, rules := [{ kind := .effect, who := "1-hexadecanaminium, N,N-dibutyl-N-(2-hydroxyethyl)-, bromide (1:1)", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10115», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10115», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10115», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "release to water requirements", what := "designated as significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10115», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10115», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10115», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10115», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10116 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10116»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10116», "a/1", some 1⟩, rules := [{ kind := .effect, who := "blocked polymeric isocyanate", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10116», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10116», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10116», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "blocked polymeric isocyanate", what := "significant new use specified in § 721.80(j)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10116», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10116», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10116», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10116», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10116», "b/3", some 8⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1) provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10117 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10117»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10117», "a/1", some 1⟩, rules := [{ kind := .effect, who := "heteromonocyclo-beta-(2,4-dichlorophenyl) -1-propanol", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10117», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10117», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10117», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "heteromonocyclo-beta-(2,4-dichlorophenyl) -1-propanol", what := "significant new use specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90 (a)(1)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10117», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10117», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10117», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10117», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10118 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10118»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10118», "a/1", some 1⟩, rules := [{ kind := .effect, who := "substituted aryl acetonitrile", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10118», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10118», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10118», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "substituted aryl acetonitrile", what := "significant new use specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90 (a)(1)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10118», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10118», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10118», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10118», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10119 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10119»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10119», "a/1", some 1⟩, rules := [{ kind := .effect, who := "siloxane modified silica nanoparticles", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10119», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10119», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10119», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "siloxane modified silica nanoparticles", what := "significant new use specified in § 721.63", amt := "1 percent; APF of 10-25", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/5", some 11⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/6/ii", some 51⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63 (a)(1)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10119», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "siloxane modified silica nanoparticles", what := "significant new use specified in § 721.80(j), (v)(1), (w)(1), and (x)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩, ⟨UsLaw.Cfr.T40.«s721.80», "v/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.80», "w/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s721.80», "x/1", some 32⟩], quote := "Requirements as specified in § 721.80 (j)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10119», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10119», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a) through (e), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10119», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10119», "b/3", some 8⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1) provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10120 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10120», "a/1", some 1⟩, rules := [{ kind := .effect, who := "siloxane modified alumina nanoparticles", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10120», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10120», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10120», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "siloxane modified alumina nanoparticles", what := "significant new use specified in § 721.63", amt := "1 percent; APF of 10-25", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/5", some 11⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/6/ii", some 51⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63 (a)(1)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10120», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "siloxane modified alumina nanoparticles", what := "significant new use specified in § 721.80(j), (v)(1), (w)(1), and (x)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩, ⟨UsLaw.Cfr.T40.«s721.80», "v/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.80», "w/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s721.80», "x/1", some 32⟩], quote := "Requirements as specified in § 721.80 (j)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10120», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10120», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a) through (e), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Requirements as specified in § 721.125 (a)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10120», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10120», "b/3", some 8⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1) provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10121 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10121», "a/1", some 1⟩, rules := [{ kind := .effect, who := "poly[oxy(methyl-1,2-ethanediyl)], .alpha.-methyl-.omega.-(4-nonylphenoxy)-, branched", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10121», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10121», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10121», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "poly[oxy(methyl-1,2-ethanediyl)], .alpha.-methyl-.omega.-(4-nonylphenoxy)-, branched", what := "significant new use specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90 (a)(1)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10121», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10121», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10121», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10121», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10122 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10122», "a/1", some 1⟩, rules := [{ kind := .effect, who := "2-propenoic acid, 2-methyl-, 1,1′-[2-ethyl-2-[[(2-methyl-1-oxo-2-propen-1-yl)oxy]methyl]- 1,3-propanediyl] ester, polymer with 1,3-butadiene, ethenylbenzene and 2-hydroxyethyl 2-methyl-2-propenoate", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10122», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10122», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10122», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "2-propenoic acid, 2-methyl-, 1,1′-[2-ethyl-2-[[(2-methyl-1-oxo-2-propen-1-yl)oxy]methyl]- 1,3-propanediyl] ester, polymer with 1,3-butadiene, ethenylbenzene and 2-hydroxyethyl 2-methyl-2-propenoate", what := "significant new use specified in § 721.80(j)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10122», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10122», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10122», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of these substances", what := "maintain records as specified in § 721.125(a), (b), (c), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10122», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10123 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10123», "a/1", some 1⟩, rules := [{ kind := .effect, who := "[1,2,4-triazolo[1,5-a]pyrimidin-2-amine, 5,7-dimethoxy-]", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10123», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10123», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10123», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "[1,2,4-triazolo[1,5-a]pyrimidin-2-amine, 5,7-dimethoxy-]", what := "significant new use specified in § 721.90(a)(4), (b)(4), and (c)(4)", amt := "N = 5", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩], quote := "Requirements as specified in § 721.90 (a)(4)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10123», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10123», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10123», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10123», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10124 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10124», "a/1", some 1⟩, rules := [{ kind := .effect, who := "brominated polyaromatic compound", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10124», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10124», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10124», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "brominated polyaromatic compound", what := "significant new use specified in § 721.63(a)(1), (a)(2)(i), (a)(3), (b), and (c)", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63 (a)(1)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10124», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "brominated polyaromatic compound", what := "significant new use specified in § 721.80(g)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "g", some 6⟩], quote := "Requirements as specified in § 721.80(g)." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10124», "a/2/iii", some 5⟩, rules := [{ kind := .effect, who := "brominated polyaromatic compound", what := "significant new use specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90 (a)(1)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10124», "b", some 6⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10124», "b/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a) through (e), (i), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10124», "b/2", some 8⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10125 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10125», "a/1", some 1⟩, rules := [{ kind := .effect, who := "alkenedioic acid, dialkyl ester, reaction products with polyaminocarbomonocycle and alkenoic acid alkyl ester", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10125», "a/2", some 2⟩], quote := "are subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10125», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10125», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "alkenedioic acid, dialkyl ester, reaction products with polyaminocarbomonocycle and alkenoic acid alkyl ester", what := "significant new use specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90 (a)(1)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10125», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10125», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10125», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of these substances", what := "maintain records as specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10125», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10126 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10126»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10126», "a/1", some 1⟩, rules := [{ kind := .effect, who := "alkyl amino substituted triazine amino substituted benezenesulfonic acid reaction product with naphthalenesulfonato azo substituted phenyl azo substituted benzenesulfonic acid copper compound", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10126», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10126», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10126», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "alkyl amino substituted triazine amino substituted benezenesulfonic acid reaction product with naphthalenesulfonato azo substituted phenyl azo substituted benzenesulfonic acid copper compound", what := "significant new use specified in § 721.80(f)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "f", some 5⟩], quote := "Requirements as specified in § 721.80(f)." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10126», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10126», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10126», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10126», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10127 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10127»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10127», "a/1", some 1⟩, rules := [{ kind := .effect, who := "alkenyl dimethyl betaine", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10127», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10127», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10127», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "alkenyl dimethyl betaine", what := "significant new use specified in § 721.80(j)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10127», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10127», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10127», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10127», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10127», "b/3", some 8⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1) provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10128 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10128»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10128», "a/1", some 1⟩, rules := [{ kind := .effect, who := "modified imidazole", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10128», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10128», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10128», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "modified imidazole", what := "significant new use specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90 (a)(1)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10128», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10128», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10128», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10128», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10129 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10129»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10129», "a/1", some 1⟩, rules := [{ kind := .effect, who := "alkylamine ethoxylated", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10129», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10129», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10129», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "alkylamine ethoxylated", what := "significant new use specified in § 721.80(j)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10129», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10129», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10129», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10129», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10130 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10130»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10130», "a/1", some 1⟩, rules := [{ kind := .effect, who := "quino[2,3-b]acridine-7,14-dione, 5,12-dihydro-ar-[4-[[2-(sulfooxy)ethyl]substituted]phenyl]-, monosodium salt", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10130», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10130», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10130», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "quino[2,3-b]acridine-7,14-dione, 5,12-dihydro-ar-[4-[[2-(sulfooxy)ethyl]substituted]phenyl]-, monosodium salt", what := "significant new use specified in § 721.80(j)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10130», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10130», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10130», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10130», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10130», "b/3", some 8⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1) provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10131 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10131»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10131», "a/1", some 1⟩, rules := [{ kind := .effect, who := "isononanamide, N-(2-ethylhexyl)-", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10131», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10131», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10131», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "isononanamide, N-(2-ethylhexyl)-", what := "significant new use specified in § 721.80(j)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10131», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10131», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10131», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10131», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10132 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10132»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10132», "a/1", some 1⟩, rules := [{ kind := .effect, who := "phosphoramidic acid, carbomonocyclic-, diphenylester", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10132», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10132», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10132», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "phosphoramidic acid, carbomonocyclic-, diphenylester", what := "significant new use specified in § 721.80(j) and (s)", amt := "100,000 kilograms", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩, ⟨UsLaw.Cfr.T40.«s721.80», "s", some 18⟩], quote := "Requirements as specified in § 721.80 (j)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10132», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10132», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10132», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10132», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10132», "b/3", some 8⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1) provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10133 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10133»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10133», "a/1", some 1⟩, rules := [{ kind := .effect, who := "2-propenoic acid, 2-methyl, 2-hydroxyethyl ester, homopolymer", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10133», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10133», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10133», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "2-propenoic acid, 2-methyl, 2-hydroxyethyl ester, homopolymer", what := "significant new use specified in § 721.63", amt := "APF of at least 1,000", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/5", some 11⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/6", some 49⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63 (a)(4)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10133», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "2-propenoic acid, 2-methyl, 2-hydroxyethyl ester, homopolymer", what := "significant new use specified in § 721.72", amt := "0.1 percent", refs := [⟨UsLaw.Cfr.T40.«s721.72», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.72», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.72», "c", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.72», "d", some 44⟩, ⟨UsLaw.Cfr.T40.«s721.72», "e", some 54⟩, ⟨UsLaw.Cfr.T40.«s721.72», "f", some 55⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/1/vii", some 64⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/2/iv", some 76⟩], quote := "Requirements as specified in § 721.72 (a)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10133», "a/2/iii", some 5⟩, rules := [{ kind := .effect, who := "2-propenoic acid, 2-methyl, 2-hydroxyethyl ester, homopolymer", what := "significant new use specified in § 721.80(j)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10133», "b", some 6⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10133», "b/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a) through (d), and (f) through (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "f", some 5⟩, ⟨UsLaw.Cfr.T40.«s721.125», "g", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.125», "h", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10133», "b/2", some 8⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10133», "b/3", some 9⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1) provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s721_10134 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10134»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10134», "a/1", some 1⟩, rules := [{ kind := .effect, who := "formaldehyde, polymer with dialkylphenylamine, dialkylphenol and trimethylhexanediamine", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10134», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10134», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10134», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "formaldehyde, polymer with dialkylphenylamine, dialkylphenol and trimethylhexanediamine", what := "significant new use specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90 (a)(1)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10134», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10134», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10134», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10134», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10135 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10135»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10135», "a/1", some 1⟩, rules := [{ kind := .effect, who := "phosphinic acid, P,P-diethyl-, zinc salt (2:1)", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10135», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10135», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10135», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "phosphinic acid, P,P-diethyl-, zinc salt (2:1)", what := "significant new use specified in § 721.90(a)(4), (b)(4), and (c)(4)", amt := "N = 12", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩], quote := "Requirements as specified in § 721.90 (a)(4)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10135», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10135», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10135», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10135», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10136 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10136»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10136», "a/1", some 1⟩, rules := [{ kind := .effect, who := "2-propenoic acid, 2-methyl-, 2-hydroxyethyl ester, reaction products with hexakis(alkoxyalkyl)melamine", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10136», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10136», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10136», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "2-propenoic acid, 2-methyl-, 2-hydroxyethyl ester, reaction products with hexakis(alkoxyalkyl)melamine", what := "significant new use specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90 (a)(1)," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10136», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10136», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to section except as modified", quote := "provisions of subpart A of this part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10136», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10136», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10137 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10137»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10137», "a/1", some 1⟩, rules := [{ kind := .effect, who := "halogenated phenoxy aromatic (PMN P-05-329)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10137», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10137», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10137», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10137», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10137», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10137», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10137», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10138 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10138»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10138», "a/1", some 1⟩, rules := [{ kind := .effect, who := "3-isoxazolecarboxylic acid, 4,5-dihydro-5,5-diphenyl-, ethyl ester", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10138», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10138», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10138», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10138», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10138», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10138», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10138», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10139 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10139»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10139», "a/1", some 1⟩, rules := [{ kind := .effect, who := "ethanone, 1-(1-chlorocyclopropyl)-", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10139», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10139», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10139», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(g)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "g", some 6⟩], quote := "Requirements as specified in § 721.80(g)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10139», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(4), (b)(4), and (c)(4)", amt := "N = 500", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10139», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10139», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), (i), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10139», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10140 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10140»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10140», "a/1", some 1⟩, rules := [{ kind := .effect, who := "phosphoric acid, tin (2 + ) salt (2:3)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10140», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10140», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10140», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(f)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "f", some 5⟩], quote := "Requirements as specified in § 721.80(f)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10140», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(b)(1) and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10140», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10140», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), (i), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10140», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10141 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10141»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10141», "a/1", some 1⟩, rules := [{ kind := .effect, who := "oils, ginger, zingiber purpureum", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10141», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10141», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10141», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63(a)(1), (a)(2)(i), (a)(3), (b), and (c)", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10141», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(f)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "f", some 5⟩], quote := "Requirements as specified in § 721.80(f)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10141», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10141», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), (d), (e), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10141», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10142 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10142»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10142», "a/1", some 1⟩, rules := [{ kind := .effect, who := "oxabicycloalkane carboxylic acid alkanediyl ester (PMN P-06-199)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10142», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10142», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10142», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10142», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10142», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10142», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10142», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10143 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10143»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10143», "a/1", some 1⟩, rules := [{ kind := .effect, who := "amines, bis (C11-14-branched and linear alkyl)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10143», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10143», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10143», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10143», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10143», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10143», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10143», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10144 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10144»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10144», "a/1", some 1⟩, rules := [{ kind := .effect, who := "modified thiocarbamate (PMN P-06-805)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10144», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10144», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10144», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10144», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10144», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10144», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10144», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10145 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10145»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10145», "a/1", some 1⟩, rules := [{ kind := .effect, who := "modified reaction products (PMN P-06-816)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10145», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10145», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10145», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(k) and (q)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "k", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.80», "q", some 16⟩], quote := "Requirements as specified in § 721.80(k)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10145», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10145», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10145», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10145», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10145», "b/3", some 8⟩, rules := [{ kind := .effect, who := "provisions of § 721.1725(b)(1)", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10146 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10146»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10146», "a/1", some 1⟩, rules := [{ kind := .effect, who := "partially fluorinated condensation polymer (PMN P-07-87)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10146», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10146», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10146», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(k), (l), (o), and (q)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "k", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.80», "l", some 11⟩, ⟨UsLaw.Cfr.T40.«s721.80», "o", some 14⟩, ⟨UsLaw.Cfr.T40.«s721.80», "q", some 16⟩], quote := "Requirements as specified in § 721.80(k)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10146», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10146», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10146», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10146», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10146», "b/3", some 8⟩, rules := [{ kind := .effect, who := "provisions of § 721.1725(b)(1)", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10147 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10147»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10147», "a/1", some 1⟩, rules := [{ kind := .effect, who := "acrylate derivative (PMN P-07-198)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10147», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10147», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10147», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63(a)(1), (a)(2)(i), (a)(3), (b), and (c)", amt := "concentration set at 1 percent", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10147», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(j), (v)(1), (w)(1), and (x)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩, ⟨UsLaw.Cfr.T40.«s721.80», "v/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.80», "w/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s721.80», "x/1", some 32⟩], quote := "Requirements as specified in § 721.80" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10147», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10147», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), (d), (e), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10147», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10147», "b/3", some 8⟩, rules := [{ kind := .effect, who := "provisions of § 721.1725(b)(1)", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10148 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10148»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10148», "a/1", some 1⟩, rules := [{ kind := .effect, who := "acryloxy alkanoic alkane derivative with mixed metal oxides (PMN P-07-330)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10148», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10148», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10148», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63(a)(1), (a)(2)(i), (a)(3), (b), and (c)", amt := "concentration set at 1 percent", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10148», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(j), (v)(1), (w)(1), and (x)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩, ⟨UsLaw.Cfr.T40.«s721.80», "v/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.80», "w/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s721.80», "x/1", some 32⟩], quote := "Requirements as specified in § 721.80" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10148», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10148», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), (d), (e), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10148», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10148», "b/3", some 8⟩, rules := [{ kind := .effect, who := "provisions of § 721.1725(b)(1)", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10149 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10149»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10149», "a/1", some 1⟩, rules := [{ kind := .effect, who := "carbon black, (3-methylphenyl)-modified, substituted (PMN P-07-522)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10149», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10149», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10149», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63(a)(1), (a)(2)(i), (a)(3), (b), and (c)", amt := "concentration set at 1 percent", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10149», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(j), (v)(1), (w)(1), and (x)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩, ⟨UsLaw.Cfr.T40.«s721.80», "v/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.80», "w/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s721.80», "x/1", some 32⟩], quote := "Requirements as specified in § 721.80" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10149», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10149», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of these substances", what := "maintain records specified in § 721.125(a), (b), (c), (d), (e), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10149», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10149», "b/3", some 8⟩, rules := [{ kind := .effect, who := "provisions of § 721.1725(b)(1)", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10150 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10150», "a/1", some 1⟩, rules := [{ kind := .effect, who := "carbon black, (4-methylphenyl)-modified, substituted (PMN P-07-523)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10150», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10150», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10150», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63(a)(1), (a)(2)(i), (a)(3), (b), and (c)", amt := "concentration set at 1 percent", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10150», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(j), (v)(1), (w)(1), and (x)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩, ⟨UsLaw.Cfr.T40.«s721.80», "v/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.80», "w/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s721.80», "x/1", some 32⟩], quote := "Requirements as specified in § 721.80" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10150», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10150», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of these substances", what := "maintain records specified in § 721.125(a), (b), (c), (d), (e), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10150», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10150», "b/3", some 8⟩, rules := [{ kind := .effect, who := "provisions of § 721.1725(b)(1)", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10151 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10151»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10151», "a/1", some 1⟩, rules := [{ kind := .effect, who := "modified styrene, divinylbenzene polymer (PMN P-07-642)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10151», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10151», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10151», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63(a)(1), (a)(2)(i), (a)(3), (b), and (c)", amt := "concentration set at 1 percent", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10151», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(j), (v)(1), (w)(1), and (x)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩, ⟨UsLaw.Cfr.T40.«s721.80», "v/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.80», "w/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s721.80», "x/1", some 32⟩], quote := "Requirements as specified in § 721.80" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10151», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10151», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of these substances", what := "maintain records specified in § 721.125(a), (b), (c), (d), (e), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10151», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10151», "b/3", some 8⟩, rules := [{ kind := .effect, who := "provisions of § 721.1725(b)(1)", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10152 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10152»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10152», "a/1", some 1⟩, rules := [{ kind := .effect, who := "oxirane, substituted silylmethyl-, hydrolysis products (PMN P-07-674)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10152», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10152», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10152», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63(a)(1), (a)(2)(i), (a)(3), (b), and (c)", amt := "concentration set at 1 percent", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10152», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(a), (j), (v)(1), (w)(1), and (x)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩, ⟨UsLaw.Cfr.T40.«s721.80», "v/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.80», "w/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s721.80», "x/1", some 32⟩], quote := "Requirements as specified in § 721.80" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10152», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10152», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of these substances", what := "maintain records specified in § 721.125(a), (b), (c), (d), (e), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10152», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10152», "b/3", some 8⟩, rules := [{ kind := .effect, who := "provisions of § 721.1725(b)(1)", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10153 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10153»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10153», "a/1", some 1⟩, rules := [{ kind := .effect, who := "modified methyl methacrylate, 2-hydroxyethyl methacrylate polymer (PMN P-08-6)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10153», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10153», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10153», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63(a)(1), (a)(2)(i), (a)(3), (b), and (c)", amt := "concentration set at 1 percent", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10153», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(j), (v)(1), (w)(1), and (x)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩, ⟨UsLaw.Cfr.T40.«s721.80», "v/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.80», "w/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s721.80», "x/1", some 32⟩], quote := "Requirements as specified in § 721.80" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10153», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10153», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of these substances", what := "maintain records specified in § 721.125(a), (b), (c), (d), (e), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10153», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10153», "b/3", some 8⟩, rules := [{ kind := .effect, who := "provisions of § 721.1725(b)(1)", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10154 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10154»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10154», "a/1", some 1⟩, rules := [{ kind := .effect, who := "quaternary ammonium compounds (PMN P-08-157; CAS No. 956147-76-5)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10154», "a/2", some 2⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10154», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10154», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63(a)(1), (a)(2)(i), (a)(3), (b), and (c)", amt := "concentration set at 1 percent", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10154», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(j), (v)(1), (w)(1), and (x)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩, ⟨UsLaw.Cfr.T40.«s721.80», "v/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.80», "w/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s721.80», "x/1", some 32⟩], quote := "Requirements as specified in § 721.80" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10154», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10154», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of these substances", what := "maintain records specified in § 721.125(a), (b), (c), (d), (e), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10154», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10154», "b/3", some 8⟩, rules := [{ kind := .effect, who := "provisions of § 721.1725(b)(1)", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10155 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10155», "a", some 0⟩, rules := [{ kind := .effect, who := "multi-walled carbon nanotubes (PMN P-08-177)", what := "subject to reporting under this section for significant new uses", exc := ["completely reacted", "embedded into reacted polymer matrix", "embedded in permanent solid polymer"], refs := [⟨UsLaw.Cfr.T40.«s721.10155», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.10155», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.10155», "a/2/iii", some 5⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10155», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63(a)(1), (a)(2)(i), (a)(2)(ii), (a)(3), (a)(4), (a)(5), (a)(6)(i), and (c)", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/5", some 11⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/6/i", some 50⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10155», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(k) and (q)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "k", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.80», "q", some 16⟩], quote := "Requirements as specified in § 721.80(k)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10155», "a/2/iii", some 5⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90(a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10155», "b", some 6⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", quote := "provisions of subpart A of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10155», "b/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this chemical substance", what := "maintain records specified in § 721.125(a), (b), (c), (d), (e), (i), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10155», "b/2", some 8⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10155», "b/3", some 9⟩, rules := [{ kind := .effect, who := "provisions of § 721.1725(b)(1)", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s721_10156 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10156»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10156», "a", some 0⟩, rules := [{ kind := .effect, who := "single-walled carbon nanotubes (PMN P-08-328)", what := "subject to reporting under this section for significant new uses", exc := ["completely reacted", "embedded into reacted polymer matrix", "embedded in permanent solid polymer"], refs := [⟨UsLaw.Cfr.T40.«s721.10156», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.10156», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.10156», "a/2/iii", some 5⟩], quote := "is subject to reporting under this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10156», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10156», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors", what := "comply with requirements specified in § 721.80(k) and (q)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "k", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.80», "q", some 16⟩], quote := "Requirements as specified in § 721.80(k)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10156», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors", what := "comply with requirements in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90(a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10156», "b", some 6⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified by this paragraph", quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10156», "b/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors", what := "comply with recordkeeping requirements in § 721.125(a)-(e), (i), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10156», "b/2", some 8⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10156», "b/3", some 9⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1) provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s721_10157 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10157»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10157», "a/1", some 1⟩, rules := [{ kind := .effect, who := "benzeneethanol,halo-,halocycloalkyl-,hydrazinealkyl", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10157», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10157», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10157», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow workplace protection requirements", amt := "1.0%", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10157», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "person", what := "follow hazard communication program requirements", amt := "1.0%, 0.1 ppb", refs := [⟨UsLaw.Cfr.T40.«s721.72», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.72», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.72», "c", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.72», "d", some 44⟩, ⟨UsLaw.Cfr.T40.«s721.72», "e", some 54⟩, ⟨UsLaw.Cfr.T40.«s721.72», "f", some 55⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/1/i", some 58⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/1/iii", some 60⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/1/iv", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/1/viii", some 65⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/1/ix", some 66⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/2/i", some 73⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/2/v", some 77⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/3/i", some 82⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/3/ii", some 83⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/4", some 85⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/5", some 90⟩], quote := "Requirements as specified in § 721.72" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10157», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "person", what := "follow water release requirements", amt := "N = 0.1", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10157», "b", some 6⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10157», "b", some 6⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10157», "b/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "f", some 5⟩, ⟨UsLaw.Cfr.T40.«s721.125», "g", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.125», "h", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10157», "b/2", some 8⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10158 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10158»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10158», "a/1", some 1⟩, rules := [{ kind := .effect, who := "2-pentanone, 3,5-dichloro-", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10158», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10158», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10158», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow workplace protection requirements with respirator APF at least 50", amt := "1.0%, APF 50", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/5", some 11⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/6", some 49⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10158», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "person", what := "follow hazard communication program requirements", amt := "1.0%, 0.1 ppb", refs := [⟨UsLaw.Cfr.T40.«s721.72», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.72», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.72», "c", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.72», "d", some 44⟩, ⟨UsLaw.Cfr.T40.«s721.72», "e", some 54⟩, ⟨UsLaw.Cfr.T40.«s721.72», "f", some 55⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/1/i", some 58⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/1/ii", some 59⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/1/iii", some 60⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/1/iv", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/1/viii", some 65⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/1/ix", some 66⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/2/i", some 73⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/2/ii", some 74⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/2/iii", some 75⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/2/iv", some 76⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/2/v", some 77⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/3/i", some 82⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/3/ii", some 83⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/4", some 85⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/5", some 90⟩], quote := "Requirements as specified in § 721.72" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10158», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "person", what := "follow water release requirements", amt := "N = 0.1", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10158», "b", some 6⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10158», "b", some 6⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10158», "b/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "f", some 5⟩, ⟨UsLaw.Cfr.T40.«s721.125», "g", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.125», "h", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10158», "b/2", some 8⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10159 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10159»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10159», "a/1", some 1⟩, rules := [{ kind := .effect, who := "1-docosanamine, N,N-dimethyl-", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10159», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10159», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10159», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow water release requirements", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10159», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10159», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10159», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10159», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10159», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10160 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10160»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10160», "a/1", some 1⟩, rules := [{ kind := .effect, who := "poly(oxy-1,2-ethanediyl), .alpha.-[(13Z)-1-oxo-13-docosen-1-yl]-.omega.-[[(13Z)-1-oxo-13-docosen-1-yl]oxy]-", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10160», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10160», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10160», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow industrial, commercial, and consumer activities requirements", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10160», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10160», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10160», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10160», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10160», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10160», "b/3", some 8⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1) provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10161 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10161»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10161», "a/1", some 1⟩, rules := [{ kind := .effect, who := "substituted silyl methacrylate", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10161», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10161», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10161», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow water release requirements", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10161», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10161», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10161», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10161», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10161», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10162 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10162»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10162», "a/1", some 1⟩, rules := [{ kind := .effect, who := "1,3 dioxolane-4-butanol, 2-ethenyl-", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10162», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10162», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10162», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow industrial, commercial, and consumer activities requirements", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10162», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10162», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10162», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10162», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10162», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10162», "b/3", some 8⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1) provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10163 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10163»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10163», "a/1", some 1⟩, rules := [{ kind := .effect, who := "chloro fluoro alkane", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10163», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10163», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10163», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow industrial, commercial, and consumer activities requirements", amt := "50,000 kilograms", refs := [⟨UsLaw.Cfr.T40.«s721.80», "f", some 5⟩, ⟨UsLaw.Cfr.T40.«s721.80», "s", some 18⟩], quote := "Requirements as specified in § 721.80" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10163», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "person", what := "follow water release requirements", refs := [⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10163», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10163», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10163», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10163», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10164 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10164»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10164», "a/1", some 1⟩, rules := [{ kind := .effect, who := "benzenecarboximidamide, N-hydroxy-4-nitro-", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10164», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10164», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10164», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow water release requirements", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10164», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10164», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10164», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10164», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10164», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10165 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10165»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10165», "a/1", some 1⟩, rules := [{ kind := .effect, who := "carbonotrithioic acid, bis(phenylmethyl) ester", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10165», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10165», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10165», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow industrial, commercial, and consumer activities requirements", refs := [⟨UsLaw.Cfr.T40.«s721.80», "f", some 5⟩], quote := "Requirements as specified in § 721.80(f)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10165», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "person", what := "follow water release requirements", refs := [⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10165», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10165», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10165», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10165», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10166 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10166»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10166», "a/1", some 1⟩, rules := [{ kind := .effect, who := "1,3-cyclohexanedione, 2-[2-chloro-4-(methylsulfonyl)-3-[(2,2,2-trifluoroethoxy)methyl]benzoyl]-, ion(1-), potassium salt (1:1)", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10166», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10166», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10166», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow water release requirements", amt := "N= 0.1", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10166», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10166», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10166», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10166», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10166», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10167 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10167»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10167», "a/1", some 1⟩, rules := [{ kind := .effect, who := "tetrafluoro nitrotoluene", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10167», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10167», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10167», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow water release requirements", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10167», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10167», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10167», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10167», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10167», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10168 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10168»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10168», "a/1", some 1⟩, rules := [{ kind := .effect, who := "cesium tungsten oxide", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10168», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10168», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10168», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow industrial, commercial, and consumer activities requirements", refs := [⟨UsLaw.Cfr.T40.«s721.80», "v/2", some 23⟩, ⟨UsLaw.Cfr.T40.«s721.80», "w/2", some 28⟩, ⟨UsLaw.Cfr.T40.«s721.80», "x/2", some 33⟩], quote := "Requirements as specified in § 721.80" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10168», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10168», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10168», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10168», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10168», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10169 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10169»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10169», "a/1", some 1⟩, rules := [{ kind := .effect, who := "cyclopentane, methoxy-", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10169», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10169», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10169», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow industrial, commercial, and consumer activities requirements", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in 721.80(j)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10169», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10169», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10169», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10169», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10169», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10169», "b/3", some 8⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1) provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10170 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10170»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10170», "a/1", some 1⟩, rules := [{ kind := .effect, who := "polyoxyethylene polyalkylarylphenylether sulfate ammonium salt", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10170», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10170», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10170», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow industrial, commercial, and consumer activities requirements", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10170», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10170», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10170», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10170», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10170», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10170», "b/3", some 8⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1) provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10171 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10171»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10171», "a/1", some 1⟩, rules := [{ kind := .effect, who := "1H-benz(e)indolium, 1,1,2,3-tetramethyl-, 4-methylbenzenesulfonic acid (1:1)", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10171», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10171», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10171», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow workplace protection requirements with respirator APF at least 10", amt := "1 percent, APF 10", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/5", some 11⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10171», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "person", what := "follow industrial, commercial, and consumer activities requirements", amt := "11,000 kilograms", refs := [⟨UsLaw.Cfr.T40.«s721.80», "s", some 18⟩], quote := "Requirements as specified in § 721.80(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10171», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10171», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10171», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10171», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10172 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10172»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10172», "a/1", some 1⟩, rules := [{ kind := .effect, who := "alkylamide derivative", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10172», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10172», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10172», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow water release requirements", amt := "N = 1", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10172», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10172», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10172», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10172», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10172», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10173 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10173»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10173», "a/1", some 1⟩, rules := [{ kind := .effect, who := "silanamine,1,1,1-triethoxy-N,N-diethyl-", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10173», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10173», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10173», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow industrial, commercial, and consumer activities requirements", refs := [⟨UsLaw.Cfr.T40.«s721.80», "f", some 5⟩], quote := "Requirements as specified in § 721.80(f)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10173», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10173», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10173», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10173», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10173», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10174 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10174»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10174», "a/1", some 1⟩, rules := [{ kind := .effect, who := "1-Propanaminium, 3-amino-N-(carboxymethyl)-N,N-dimethyl-, N-peanut-oil acyl derivs., inner salts", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10174», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10174», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10174», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow workplace protection requirements", amt := "1 percent", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10174», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "person", what := "follow industrial, commercial, and consumer activities requirements", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10174», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10174», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10174», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10174», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10174», "b/3", some 8⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1) provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10175 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10175»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10175», "a/1", some 1⟩, rules := [{ kind := .effect, who := "1-Propanaminium, N-(3-aminopropyl)-2-hydroxy-N,N-dimethyl-3-sulfo-, N-(C12-18 and C18-unsatd. acyl) derivs., inner salts", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10175», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10175», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10175», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow water release requirements", amt := "N = 6", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10175», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10175», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10175», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10175», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10175», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10176 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10176»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10176», "a/1", some 1⟩, rules := [{ kind := .effect, who := "amides, peanut-oil, N-[3-(dimethylamino)propyl]", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10176», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10176», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10176», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow water release requirements", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10176», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10176», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10176», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10176», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10176», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10177 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10177»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10177», "a/1", some 1⟩, rules := [{ kind := .effect, who := "phosphoric acid, yttrium(3 + ) salt (1:1)", what := "subject to reporting for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10177», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10177», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10177», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "follow industrial, commercial, and consumer activities requirements", refs := [⟨UsLaw.Cfr.T40.«s721.80», "f", some 5⟩], quote := "Requirements as specified in § 721.80(f)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10177», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "person", what := "follow water release requirements", amt := "N = 6", refs := [⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10177», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A provisions", what := "apply to this section except as modified", refs := [⟨UsLaw.Cfr.T40.«s721.10177», "b", some 5⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10177», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10177», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185 provisions", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10178 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10178»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10178», "a/1", some 1⟩, rules := [{ kind := .effect, who := "distillates (Fischer-Tropsch), hydroisomerized middle, C10-13-branched alkane fraction", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10178», "a/2", some 2⟩], quote := "is subject to reporting under" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10178», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10178», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet workplace protection requirements under 40 CFR 721.63", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/5", some 11⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10178», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet industrial, commercial, and consumer activities requirements under 40 CFR 721.80(f)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "f", some 5⟩], quote := "Requirements as specified in § 721.80(f)." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10178», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet water release requirements under 40 CFR 721.90(b)(1) and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10178», "b", some 6⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10178», "b/1", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.10178», "b/2", some 8⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10178», "b/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10178», "b/2", some 8⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10179 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10179»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10179», "a/1", some 1⟩, rules := [{ kind := .effect, who := "copolymers of phenol and aromatic hydocarbon", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10179», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10179», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10179», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "comply with 40 CFR 721.80(k) and sample testing requirements", refs := [⟨UsLaw.Cfr.T40.«s721.80», "k", some 10⟩], quote := "Requirements as specified in § 721.80(k)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10179», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10179», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10179», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10179», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10179», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of these substances", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10179», "b/2", some 7⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10180 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10180»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10180», "a/1", some 1⟩, rules := [{ kind := .effect, who := "trifunctional acrylic ester", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10180», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10180», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10180», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "comply with 40 CFR 721.80(k) and sample testing requirements", refs := [⟨UsLaw.Cfr.T40.«s721.80», "k", some 10⟩], quote := "Requirement as specified in § 721.80(k)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10180», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10180», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10180», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10180», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10180», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10180», "b/2", some 7⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10181 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10181»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10181», "a/1", some 1⟩, rules := [{ kind := .effect, who := "halide salt of an alkylamine", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10181», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10181», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10181», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet industrial, commercial, and consumer activities requirements under 40 CFR 721.80(j)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10181», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10181», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10181», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10181», "b/2", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.10181», "b/3", some 8⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10181», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10181», "b/2", some 7⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10181», "b/3", some 8⟩, rules := [{ kind := .effect, who := "40 CFR 721.1725(b)(1)", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10182 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10182»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10182», "a/1", some 1⟩, rules := [{ kind := .effect, who := "1-propene, 2,3,3,3-tetrafluoro-", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10182», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10182», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10182», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10182», "a/2/i/A", some 4⟩, rules := [{ kind := .effect, who := "use other than specified refrigeration or air conditioning uses", what := "significant new use", refs := [⟨UsLaw.Cfr.T40.«s82.32», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s82.32», "d", some 3⟩], quote := "Use other than as a refrigerant:" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10182», "a/2/i/B", some 5⟩, rules := [{ kind := .effect, who := "commercial use other than specified refrigeration or air conditioning uses", what := "significant new use under 40 CFR 721.80(m)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "m", some 12⟩], quote := "commercial use other than: In passenger cars" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10182», "a/2/i/C", some 6⟩, rules := [{ kind := .effect, who := "use in consumer products other than specified recharge products", what := "significant new use under 40 CFR 721.80(o)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "o", some 14⟩], quote := "use in consumer products other than products" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10182», "a/2/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10182», "b", some 8⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10182», "b/1", some 9⟩, ⟨UsLaw.Cfr.T40.«s721.10182», "b/2", some 10⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10182», "b/1", some 9⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this chemical substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10182», "b/2", some 10⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s721_10183 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10183»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10183», "a/1", some 1⟩, rules := [{ kind := .effect, who := "multi-walled carbon nanotubes", what := "subject to reporting under this section", exc := ["completely reacted, cured, or permanently embedded"], refs := [⟨UsLaw.Cfr.T40.«s721.10183», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10183», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10183», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet workplace protection requirements under 40 CFR 721.63", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/5", some 11⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/6/i", some 50⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10183», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet industrial, commercial, and consumer activities requirements under 40 CFR 721.80(j)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10183», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10183», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10183», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10183», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this chemical substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10183», "b/2", some 7⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10184 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10184»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10184», "a/1", some 1⟩, rules := [{ kind := .effect, who := "aliphatic triamine", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10184», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10184», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10184», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet industrial, commercial, and consumer activities requirements under 40 CFR 721.80(y)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "y/1", some 37⟩], quote := "Requirements as specified in § 721.80(y)(1)." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10184», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet water release requirements under 40 CFR 721.90", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10184», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10184», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10184», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10184», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10184», "b/2", some 7⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10185 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10185»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10185», "a/1", some 1⟩, rules := [{ kind := .effect, who := "1,2-propanediol, 3-(diethylamino)-, polymers with 5-isocyanato-1- (isocyanatomethyl)-1,3,3-trimethylcyclohexane, propylene glycol and reduced Me esters of reduced polymd. oxidized tetrafluoroethylene, 2-ethyl-1-hexanol-blocked, acetates (salts)", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10185», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10185», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10185», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet industrial, commercial, and consumer activities requirements under 40 CFR 721.80(y)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "y/1", some 37⟩], quote := "Requirements as specified in § 721.80(y)(l)." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10185», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10185», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10185», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10185», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10185», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10185», "b/2", some 7⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10186 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10186»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10186», "a/1", some 1⟩, rules := [{ kind := .effect, who := "ethylhexyl oxetane", what := "subject to reporting under this section", exc := ["completely reacted (cured)"], refs := [⟨UsLaw.Cfr.T40.«s721.10186», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10186», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10186», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet workplace protection requirements under 40 CFR 721.63", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3/i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10186», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet hazard communication requirements under 40 CFR 721.72", refs := [⟨UsLaw.Cfr.T40.«s721.72», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.72», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.72», "c", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.72», "d", some 44⟩, ⟨UsLaw.Cfr.T40.«s721.72», "e", some 54⟩, ⟨UsLaw.Cfr.T40.«s721.72», "f", some 55⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/1/iii", some 60⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/1/iv", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/2/i", some 73⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/2/v", some 77⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/3/ii", some 83⟩, ⟨UsLaw.Cfr.T40.«s721.72», "g/5", some 90⟩], quote := "Requirements as specified in § 721.72" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10186», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet industrial, commercial, and consumer activities requirements under 40 CFR 721.80(k)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "k", some 10⟩], quote := "Requirements as specified in § 721.80(k)." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10186», "b", some 6⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10186», "b/1", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.10186», "b/2", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.10186», "b/3", some 9⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10186», "b/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "f", some 5⟩, ⟨UsLaw.Cfr.T40.«s721.125», "g", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.125», "h", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10186», "b/2", some 8⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10186», "b/3", some 9⟩, rules := [{ kind := .effect, who := "40 CFR 721.1725(b)(1)", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s721_10187 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10187»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10187», "a/1", some 1⟩, rules := [{ kind := .effect, who := "4-morpholinepropanamine, N-(1,3-dimethylbutylidene)-", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10187», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10187», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10187», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet water release requirements under 40 CFR 721.90 with specified N", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩, ⟨UsLaw.Cfr.T40.«s721.10188», "", none⟩, ⟨UsLaw.Cfr.T40.«s721.10189», "", none⟩, ⟨UsLaw.Cfr.T40.«s721.10190», "", none⟩, ⟨UsLaw.Cfr.T40.«s721.91», "a", some 0⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10187», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10187», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10187», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10187», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10187», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10187», "b/2", some 7⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10188 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10188»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10188», "a/1", some 1⟩, rules := [{ kind := .effect, who := "fatty acids, tall-oil, reaction products with 4-methyl-2-pentanone and aliphatic polyamine", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10188», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10188», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10188», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet water release requirements under 40 CFR 721.90 with specified N", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩, ⟨UsLaw.Cfr.T40.«s721.10187», "", none⟩, ⟨UsLaw.Cfr.T40.«s721.10189», "", none⟩, ⟨UsLaw.Cfr.T40.«s721.10190», "", none⟩, ⟨UsLaw.Cfr.T40.«s721.91», "a", some 0⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10188», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10188», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10188», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10188», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10188», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10188», "b/2", some 7⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10189 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10189»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10189», "a/1", some 1⟩, rules := [{ kind := .effect, who := "fatty acids, tall-oil, reaction products with (butoxymethyl) oxirane formaldehyde-phenol polymer glycidyl ether, morpholinepropanamine, propylene glycol diamine and aliphatic polyamine, N-(1,3 -dimethylbutylidene) derivs", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10189», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10189», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10189», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet water release requirements under 40 CFR 721.90 with specified N", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩, ⟨UsLaw.Cfr.T40.«s721.10187», "", none⟩, ⟨UsLaw.Cfr.T40.«s721.10188», "", none⟩, ⟨UsLaw.Cfr.T40.«s721.10190», "", none⟩, ⟨UsLaw.Cfr.T40.«s721.91», "a", some 0⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10189», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10189», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10189», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10189», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10189», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10189», "b/2", some 7⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10190 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10190»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10190», "a/1", some 1⟩, rules := [{ kind := .effect, who := "formaldehyde, polymer with aliphatic diamine and phenol, reaction products with 4-methyl-2-pentanone", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10190», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10190», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10190», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet water release requirements under 40 CFR 721.90 with specified N", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩, ⟨UsLaw.Cfr.T40.«s721.10187», "", none⟩, ⟨UsLaw.Cfr.T40.«s721.10188», "", none⟩, ⟨UsLaw.Cfr.T40.«s721.10189», "", none⟩, ⟨UsLaw.Cfr.T40.«s721.91», "a", some 0⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10190», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10190», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10190», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10190», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10190», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10190», "b/2", some 7⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10191 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10191»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10191», "a/1", some 1⟩, rules := [{ kind := .effect, who := "amides, coco, N-[3-(dibutylamino)propyl]", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10191», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10191», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10191», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet water release requirements under 40 CFR 721.90", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10191», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10191», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10191», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10191», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10191», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10191», "b/2", some 7⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10192 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10192»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10192», "a/1", some 1⟩, rules := [{ kind := .effect, who := "amides, coco, N-[3-(dibutylamino)propyl], acrylates", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10192», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10192», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10192», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet water release requirements under 40 CFR 721.90", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10192», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10192», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10192», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10192», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10192», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10192», "b/2", some 7⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10193 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10193»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10193», "a/1", some 1⟩, rules := [{ kind := .effect, who := "1-butanaminium, N-(3-aminopropyl)-N-butyl-N-(2-carboxyethyl)-, N-coco acyl derivs., inner salts", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10193», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10193», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10193», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet water release requirements under 40 CFR 721.90", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10193», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10193», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10193», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10193», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10193», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10193», "b/2", some 7⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10194 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10194»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10194», "a/1", some 1⟩, rules := [{ kind := .effect, who := "dialkylcocoamidoalkylpropionate", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10194», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10194», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10194», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet water release requirements under 40 CFR 721.90", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10194», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10194», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10194», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10194», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10194», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10194», "b/2", some 7⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10195 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10195»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10195», "a/1", some 1⟩, rules := [{ kind := .effect, who := "dialkylcornoilamidoalkylamine", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10195», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10195», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10195», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "person subject to reporting", what := "meet water release requirements under 40 CFR 721.90", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10195», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10195», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10195», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10195», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10195», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in 40 CFR 721.125", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10195», "b/2", some 7⟩, rules := [{ kind := .effect, who := "40 CFR 721.185", what := "applies to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10196 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10196»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10196», "a/1", some 1⟩, rules := [{ kind := .effect, who := "dialkylcornoilamidoacrylate (PMN P-06-266, Chemical A)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10196», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10196», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10196», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10196», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10196», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10196», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10196», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10196», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10196», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10197 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10197»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10197», "a/1", some 1⟩, rules := [{ kind := .effect, who := "dialkycornoilamidoalkylbetaine (PMN P-06-266, Chemical B)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10197», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10197», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10197», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10197», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10197», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10197», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10197», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10197», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10197», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10198 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10198»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10198», "a/1", some 1⟩, rules := [{ kind := .effect, who := "dialkylcornoilamidopropionate (PMN P-06-267)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10198», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10198», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10198», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10198», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10198», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10198», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10198», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10198», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10198», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10199 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10199»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10199», "a/1", some 1⟩, rules := [{ kind := .effect, who := "substituted aliphatic amine (PMN P-06-702)", what := "subject to reporting under this section for significant new uses", exc := ["completely reacted (cured)"], refs := [⟨UsLaw.Cfr.T40.«s721.10199», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10199», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10199», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63", amt := "1.0 percent, APF at least 50, NCEL 0.14 mg/m3", refs := [⟨UsLaw.Cfr.T40.«s721.63», "", none⟩, ⟨UsLaw.Cfr.T40.«s721.30», "", none⟩], quote := "Protection in the workplace. Requirements as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10199», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "hazard communication program requirements specified in § 721.72", amt := "1.0 percent", refs := [⟨UsLaw.Cfr.T40.«s721.72», "", none⟩], quote := "Hazard communication program. Requirements as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10199», "a/2/iii", some 5⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(r)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "r", some 17⟩], quote := "Requirements as specified in § 721.80(r)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10199», "a/2/iv", some 6⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10199», "b", some 7⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10199», "b/1", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.10199», "b/2", some 9⟩, ⟨UsLaw.Cfr.T40.«s721.10199», "b/3", some 10⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10199», "b/1", some 8⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a) through (i), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "", none⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10199», "b/2", some 9⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10199», "b/3", some 10⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1)", what := "provisions of § 721.1725(b)(1) apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s721_10200 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10200», "a/1", some 1⟩, rules := [{ kind := .effect, who := "benzenacetonitrile, cyclohexylidene-alkyl substituted (PMN P-09-75)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10200», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10200», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10200», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(s)", amt := "10,000 kg", refs := [⟨UsLaw.Cfr.T40.«s721.80», "s", some 18⟩], quote := "Requirements as specified in § 721.80(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10200», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(4), (b)(4), and (c)(4)", amt := "N = 123", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10200», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10200», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10200», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10200», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), (i), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10200», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10201 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10201», "a/1", some 1⟩, rules := [{ kind := .effect, who := "cobalt lithium manganese nickel oxide (PMN P-04-269; CAS No. 182442-95-1)", what := "subject to reporting under this section for significant new uses", exc := ["completely reacted (cured)"], refs := [⟨UsLaw.Cfr.T40.«s721.10201», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10201», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10201», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63", amt := "0.1 percent, APF at least 150, NCEL 0.1 mg/m3", refs := [⟨UsLaw.Cfr.T40.«s721.63», "", none⟩, ⟨UsLaw.Cfr.T40.«s721.30», "", none⟩], quote := "Protection in the workplace. Requirements as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10201», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "hazard communication program requirements specified in § 721.72", amt := "0.1 percent", refs := [⟨UsLaw.Cfr.T40.«s721.72», "", none⟩], quote := "Hazard communication program. Requirements as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10201», "a/2/iii", some 5⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90(a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10201», "b", some 6⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10201», "b/1", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.10201», "b/2", some 8⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10201», "b/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this chemical substance", what := "maintain records specified in § 721.125(a) through (h), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "", none⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10201», "b/2", some 8⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10202 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10202», "a/1", some 1⟩, rules := [{ kind := .effect, who := "benzoic acid, 4-chloro-2-[(substituted)azo]-, strontium salt (1:1) (PMN P-08-701)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10202», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10202», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10202», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(j)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10202», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10202», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10202», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10202», "b/2", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.10202», "b/3", some 8⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10202», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10202», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10202», "b/3", some 8⟩, rules := [{ kind := .effect, who := "§ 721.1725(b)(1)", what := "provisions of § 721.1725(b)(1) apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "provisions of § 721.1725(b)(1) apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10203 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10203», "a/1", some 1⟩, rules := [{ kind := .effect, who := "phosphonium, tetrabutyl-, hydroxide (1:1) (PMN P-08-742; CAS No. 14518-69-5)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10203», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10203», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10203», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10203», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10203», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10203», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10203», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10203», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10203», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10204 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10204», "a/1", some 1⟩, rules := [{ kind := .effect, who := "aryloxyacrylate (PMN P-08-754)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10204», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10204», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10204», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(4), (b)(4), and (c)(4)", amt := "N = 3", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10204», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10204», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10204», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10204», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10204», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10204», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10205 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10205», "a/1", some 1⟩, rules := [{ kind := .effect, who := "formaldehyde, polymer with 1,3-benzenediol and 1,1′-methylenebis[isocyanatobenzene] (PMN P-09-4; CAS No. 1067881-45-1)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10205», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10205», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10205», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10205», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10205», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10205», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10205», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10205», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10205», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10206 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10206»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10206», "a/1", some 1⟩, rules := [{ kind := .effect, who := "4-cyclohexene-1,2-dicarboxylic acid, 1,2-bis(2-oxiranylmethyl) ester (PMN P-09-19; CAS No. 21544-03-6)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10206», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10206», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10206», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63", amt := "0.1 percent", refs := [⟨UsLaw.Cfr.T40.«s721.63», "", none⟩], quote := "Protection in the workplace. Requirements as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10206», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "hazard communication program requirements specified in § 721.72", amt := "0.1 percent", refs := [⟨UsLaw.Cfr.T40.«s721.72», "", none⟩], quote := "Hazard communication program. Requirements as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10206», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10206», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10206», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10206», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), (d), (e), (f), and (h)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "", none⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10206», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10207 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10207»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10207», "a/1", some 1⟩, rules := [{ kind := .effect, who := "1,3-cyclohexanedimethanamine, N1,N3-bis(2-methylpropylidene)- (PMN P-09-38; CAS No. 173904-11-5)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10207», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10207», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10207», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10207», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10207», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10207», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10207», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10207», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10207», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10208 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10208»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10208», "a/1", some 1⟩, rules := [{ kind := .effect, who := "amines, di-C11-14-isoalkyl, C13-rich (PMN P-09-71; CAS No. 1005516-89-1)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10208», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10208», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10208», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(4), (b)(4), and (c)(4)", amt := "N = 2", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10208», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10208», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10208», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10208», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10208», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10208», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10209 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10209»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10209», "a/1", some 1⟩, rules := [{ kind := .effect, who := "epoxy terminated, hydrolyzed trialkoxysilane and glycidyl ether of phenol-formaldehyde resin (PMN P-09-120)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10209», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10209», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10209», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10209», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10209», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10209», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10209», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10209», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10209», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10210 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10210», "a/1", some 1⟩, rules := [{ kind := .effect, who := "soybean oil, epoxidized, reaction products with diethanolamine (PMN P-09-130; CAS No. 1002761-12-7)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10210», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10210», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10210», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10210», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10210», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10210», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10210», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10210», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10210», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10211 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10211»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10211», "a/1", some 1⟩, rules := [{ kind := .effect, who := "octadecanoic acid, reaction products with diethylenetriamine and urea, acetates (PMN P-09-172; CAS No. 84962-05-0)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10211», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10211», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10211», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(s)", amt := "10,000 kilograms", refs := [⟨UsLaw.Cfr.T40.«s721.80», "s", some 18⟩], quote := "Requirements as specified in § 721.80(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10211», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10211», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10211», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10211», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10211», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10211», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10212 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10212»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10212», "a/1", some 1⟩, rules := [{ kind := .effect, who := "1,2-ethanediol, reaction products with epichlorohydrin (PMN P-09-241; CAS No. 705265-31-2)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10212», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10212», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10212», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(s)", amt := "100,000 kilograms", refs := [⟨UsLaw.Cfr.T40.«s721.80», "s", some 18⟩], quote := "Requirements as specified in § 721.80(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10212», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10212», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10212», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10212», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10212», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10212», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10213 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10213»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10213», "a/1", some 1⟩, rules := [{ kind := .effect, who := "polyether polyester copolymer phosphate (PMN P-09-253)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10213», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10213», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10213», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10213», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10213», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10213», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10213», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10213», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10213», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10214 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10214»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10214», "a/1", some 1⟩, rules := [{ kind := .effect, who := "poly(oxyalkylenediyl),.alpha.-substituted carbomonocycle-.omega.-substituted carbomonocycle (PMN P-09-286)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10214», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10214», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10214», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10214», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10214», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10214», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10214», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10214», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10214», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10215 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10215»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10215», "a/1", some 1⟩, rules := [{ kind := .effect, who := "benzenepropanol, .beta.-methyl- (PMN P-09-385; CAS No.7384-80-7)", what := "subject to reporting under this section for significant new uses", refs := [⟨UsLaw.Cfr.T40.«s721.10215», "a/2", some 2⟩], quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10215», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10215», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63", amt := "1.0 percent", refs := [⟨UsLaw.Cfr.T40.«s721.63», "", none⟩], quote := "Protection in the workplace. Requirements as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10215», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(g)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "g", some 6⟩], quote := "Requirements as specified in § 721.80(g)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10215», "b", some 5⟩, rules := [{ kind := .effect, who := "subpart A of this part", what := "applies to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10215», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10215», "b/2", some 7⟩], quote := "subpart A of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10215», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records specified in § 721.125(a), (b), (c), (d), (e), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10215», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 721.185", what := "provisions of § 721.185 apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10216 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10216»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10216», "a/1", some 1⟩, rules := [{ kind := .effect, who := "2-propenoic acid, 3-(5,5,6-trimethylbicyclo[2.2.1]hept-2-yl)cyclohexyl ester", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10216», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10216», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10216», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "disposal requirements specified in § 721.85(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.85», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.85», "b/1", some 5⟩, ⟨UsLaw.Cfr.T40.«s721.85», "c/1", some 9⟩], quote := "Requirements as specified in § 721.85" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10216», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10216», "b", some 5⟩, rules := [{ kind := .effect, who := "provisions of subpart A of this part", what := "apply to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10216», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10216», "b/2", some 7⟩], quote := "apply to this section except as modified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10216», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), (j), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "j", some 9⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10216», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply to this section." }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10217 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10217»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10217», "a/1", some 1⟩, rules := [{ kind := .effect, who := "branched and linear alcohols (generic)", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10217», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10217», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10217», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(4), (b)(4), and (c)(4)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10217», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10217», "b", some 5⟩, rules := [{ kind := .effect, who := "provisions of subpart A of this part", what := "apply to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10217», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10217», "b/2", some 7⟩], quote := "apply to this section except as modified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10217», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10217», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply to this section." }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10218 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10218»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10218», "a/1", some 1⟩, rules := [{ kind := .effect, who := "specified 2-propenoic acid, 2-methyl- esters telomers generic chemical substance", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10218», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10218», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10218», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩], quote := "Requirements as specified in § 721.90(a)(1)." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10218», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10218», "b", some 5⟩, rules := [{ kind := .effect, who := "provisions of subpart A of this part", what := "apply to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10218», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10218», "b/2", some 7⟩], quote := "apply to this section except as modified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10218», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10218», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply to this section." }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10219 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10219»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10219», "a/1", some 1⟩, rules := [{ kind := .effect, who := "butanamide,N-[substituted phenyl]-[(alkoxynitrophenyl)diazenyl]-3-oxo- (generic)", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10219», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10219», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10219», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10219», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10219», "b", some 5⟩, rules := [{ kind := .effect, who := "provisions of subpart A of this part", what := "apply to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10219», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10219», "b/2", some 7⟩], quote := "apply to this section except as modified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10219», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10219», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply to this section." }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10220 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10220», "a/1", some 1⟩, rules := [{ kind := .effect, who := "phosphoric acid, polymer with cycloaliphatic diglycidyl ether, alkylethers (generic)", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10220», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10220», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10220», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10220», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10220», "b", some 5⟩, rules := [{ kind := .effect, who := "provisions of subpart A of this part", what := "apply to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10220», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10220», "b/2", some 7⟩], quote := "apply to this section except as modified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10220», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10220», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply to this section." }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10221 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10221»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10221», "a/1", some 1⟩, rules := [{ kind := .effect, who := "3-nonen-1-ol, 1-acetate, (3Z)-", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10221», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10221», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10221», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(4), (b)(4), and (c)(4)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/4", some 21⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/4", some 32⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10221», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10221», "b", some 5⟩, rules := [{ kind := .effect, who := "provisions of subpart A of this part", what := "apply to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10221», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10221», "b/2", some 7⟩], quote := "apply to this section except as modified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10221», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), and (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10221», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply to this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10222 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10222»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10222», "a/1", some 1⟩, rules := [{ kind := .effect, who := "styrenyl surface treated manganese ferrite (generic)", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10222», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10222», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10222», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63(a)(4), (a)(5), (a)(6), (b), (c)", amt := "concentration set at 1.0 percent, APF at least 10", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/5", some 11⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/6", some 49⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10222», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(j)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10222», "b", some 5⟩, rules := [{ kind := .effect, who := "provisions of subpart A of this part", what := "apply to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10222», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10222», "b/2", some 7⟩], quote := "apply to this section except as modified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10222», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), (d), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10222», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply to this section." }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10223 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10223»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10223», "a/1", some 1⟩, rules := [{ kind := .effect, who := "styrenyl surface treated manganese ferrite with acrylic ester polymer (generic)", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10223», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10223», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10223», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63(a)(4), (a)(5), (a)(6), (b), (c)", amt := "concentration set at 1.0 percent, APF at least 10", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/4", some 10⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/5", some 11⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/6", some 49⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10223», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(j)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩], quote := "Requirements as specified in § 721.80(j)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10223», "b", some 5⟩, rules := [{ kind := .effect, who := "provisions of subpart A of this part", what := "apply to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10223», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10223», "b/2", some 7⟩], quote := "apply to this section except as modified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10223», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), (d), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10223», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply to this section." }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s721_10224 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10224»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10224», "a/1", some 1⟩, rules := [{ kind := .effect, who := "diglycidylaniline (generic)", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10224», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10224», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10224», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63(a)(1), (a)(2)(i), (a)(3), (b), (c)", amt := "concentration set at 0.1 percent", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10224», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(v)(1), (w)(1), (x)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "v/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.80», "w/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s721.80», "x/1", some 32⟩], quote := "Requirements as specified in § 721.80" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10224», "a/2/iii", some 5⟩, rules := [{ kind := .definition, who := "significant new uses", what := "release to water requirements specified in § 721.90(a)(1), (b)(1), and (c)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.90», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.90», "b/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s721.90», "c/1", some 23⟩], quote := "Requirements as specified in § 721.90" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10224», "b", some 6⟩, rules := [{ kind := .effect, who := "provisions of subpart A of this part", what := "apply to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10224», "b/1", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.10224», "b/2", some 8⟩], quote := "apply to this section except as modified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10224», "b/1", some 7⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), (d), (e), (i), (k)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s721.125», "k", some 10⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10224», "b/2", some 8⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply to this section." }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10225 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10225»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10225», "a/1", some 1⟩, rules := [{ kind := .effect, who := "specified quino[2,3-b] acridine-7,14-dione generic chemical substance", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10225», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10225», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10225», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "significant new uses", what := "workplace protection requirements specified in § 721.63(a)(1), (a)(2)(i), (a)(2)(iii), (a)(3), (b), (c)", amt := "concentration set at 1.0 percent", refs := [⟨UsLaw.Cfr.T40.«s721.63», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T40.«s721.63», "a/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.63», "b", some 61⟩, ⟨UsLaw.Cfr.T40.«s721.63», "c", some 62⟩], quote := "Requirements as specified in § 721.63" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10225», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "significant new uses", what := "industrial, commercial, and consumer activities specified in § 721.80(j), (v)(1), (w)(1), (x)(1)", refs := [⟨UsLaw.Cfr.T40.«s721.80», "j", some 9⟩, ⟨UsLaw.Cfr.T40.«s721.80», "v/1", some 22⟩, ⟨UsLaw.Cfr.T40.«s721.80», "w/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s721.80», "x/1", some 32⟩], quote := "Requirements as specified in § 721.80" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10225», "b", some 5⟩, rules := [{ kind := .effect, who := "provisions of subpart A of this part", what := "apply to this section except as modified by this paragraph", refs := [⟨UsLaw.Cfr.T40.«s721.10225», "b/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s721.10225», "b/2", some 7⟩, ⟨UsLaw.Cfr.T40.«s721.10225», "b/3", some 8⟩], quote := "apply to this section except as modified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10225», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturers, importers, and processors of this substance", what := "maintain records as specified in § 721.125(a), (b), (c), (d), (e), and (i)", refs := [⟨UsLaw.Cfr.T40.«s721.125», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s721.125», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s721.125», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s721.125», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s721.125», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s721.125», "i", some 8⟩], quote := "Recordkeeping requirements as specified in § 721.125" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10225», "b/2", some 7⟩, rules := [{ kind := .effect, who := "provisions of § 721.185", what := "apply to this section", refs := [⟨UsLaw.Cfr.T40.«s721.185», "", none⟩], quote := "The provisions of § 721.185 apply to this section." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10225», "b/3", some 8⟩, rules := [{ kind := .effect, who := "provisions of § 721.1725(b)(1)", what := "apply to this section for determining whether specific use is subject", refs := [⟨UsLaw.Cfr.T40.«s721.1725», "b/1", some 4⟩], quote := "The provisions of § 721.1725(b)(1) apply" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s721_10226 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10226»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10226», "a/1", some 1⟩, rules := [{ kind := .effect, who := "di-n-pentyl phthalate (DnPP)", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10226», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10226», "a/2", some 2⟩, rules := [{ kind := .definition, who := "significant new use", what := "any use other than as chemical standard for analytical experiments", quote := "Any use other than use as a chemical standard" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10226», "b", some 3⟩, rules := [] }],
+    worded := [some 1, some 2, some 3] }
+
+noncomputable def c_s721_10227 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10227»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10227», "a/1", some 1⟩, rules := [{ kind := .effect, who := "alkanes, C12-13, chloro (CAS No. 71011-12-6)", what := "subject to reporting under this section", refs := [⟨UsLaw.Cfr.T40.«s721.10227», "a/2", some 2⟩], quote := "is subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10227», "a/2", some 2⟩, rules := [{ kind := .definition, who := "significant new use", what := "any use", quote := "The significant new use is: Any use." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10227», "b", some 3⟩, rules := [{ kind := .effect, who := "provisions of subpart A of this part", what := "apply to this section except as modified by this paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s721.10227», "b/1", some 4⟩], quote := "apply to this section except as modified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10227», "b/1", some 4⟩, rules := [{ kind := .duty, who := "person intending to manufacture and distribute in commerce substance", what := "submit a significant new use notice", refs := [⟨UsLaw.Cfr.T40.«s721.5», "", none⟩, ⟨UsLaw.Cfr.T40.«s721.10227», "a/1", some 1⟩], quote := "must submit a significant new use notice." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10227», "b/2", some 5⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s721_10229 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s721.10229»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10229», "a/1", some 1⟩, rules := [{ kind := .effect, who := "chemical substances identified in Table 1 of this paragraph", what := "subject to reporting under this section for significant new uses in Table 1", quote := "subject to reporting under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10229», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s721.10229», "b", some 3⟩, rules := [] }],
+    worded := [some 1, some 2, some 3] }
+
+noncomputable def all : List Coverage := [c_s721_10109, c_s721_10110, c_s721_10111, c_s721_10112, c_s721_10113, c_s721_10114, c_s721_10115, c_s721_10116, c_s721_10117, c_s721_10118, c_s721_10119, c_s721_10120, c_s721_10121, c_s721_10122, c_s721_10123, c_s721_10124, c_s721_10125, c_s721_10126, c_s721_10127, c_s721_10128, c_s721_10129, c_s721_10130, c_s721_10131, c_s721_10132, c_s721_10133, c_s721_10134, c_s721_10135, c_s721_10136, c_s721_10137, c_s721_10138, c_s721_10139, c_s721_10140, c_s721_10141, c_s721_10142, c_s721_10143, c_s721_10144, c_s721_10145, c_s721_10146, c_s721_10147, c_s721_10148, c_s721_10149, c_s721_10150, c_s721_10151, c_s721_10152, c_s721_10153, c_s721_10154, c_s721_10155, c_s721_10156, c_s721_10157, c_s721_10158, c_s721_10159, c_s721_10160, c_s721_10161, c_s721_10162, c_s721_10163, c_s721_10164, c_s721_10165, c_s721_10166, c_s721_10167, c_s721_10168, c_s721_10169, c_s721_10170, c_s721_10171, c_s721_10172, c_s721_10173, c_s721_10174, c_s721_10175, c_s721_10176, c_s721_10177, c_s721_10178, c_s721_10179, c_s721_10180, c_s721_10181, c_s721_10182, c_s721_10183, c_s721_10184, c_s721_10185, c_s721_10186, c_s721_10187, c_s721_10188, c_s721_10189, c_s721_10190, c_s721_10191, c_s721_10192, c_s721_10193, c_s721_10194, c_s721_10195, c_s721_10196, c_s721_10197, c_s721_10198, c_s721_10199, c_s721_10200, c_s721_10201, c_s721_10202, c_s721_10203, c_s721_10204, c_s721_10205, c_s721_10206, c_s721_10207, c_s721_10208, c_s721_10209, c_s721_10210, c_s721_10211, c_s721_10212, c_s721_10213, c_s721_10214, c_s721_10215, c_s721_10216, c_s721_10217, c_s721_10218, c_s721_10219, c_s721_10220, c_s721_10221, c_s721_10222, c_s721_10223, c_s721_10224, c_s721_10225, c_s721_10226, c_s721_10227, c_s721_10229]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s444_16, c_s444_17, c_s444_18, c_s445_1, c_s445_10, c_s445_11, c_s445_12, c_s445_13, c_s445_14, c_s445_2, c_s445_20, c_s445_21, c_s445_22, c_s445_23, c_s445_24, c_s445_3, c_s446_10, c_s446_11, c_s446_12, c_s446_13, c_s446_15, c_s446_16, c_s447_10, c_s447_11, c_s447_12, c_s447_13, c_s447_15, c_s447_16, c_s449_1, c_s449_10, c_s449_11, c_s449_2, c_s449_20, c_s450_10, c_s450_11, c_s450_21, c_s450_22, c_s450_23, c_s450_24, c_s451_1, c_s451_10, c_s451_11, c_s451_12, c_s451_13, c_s451_14, c_s451_2, c_s451_20, c_s451_21, c_s451_22, c_s451_23, c_s451_24, c_s451_3, c_s454_10, c_s454_11, c_s454_12, c_s454_20, c_s454_21, c_s454_22, c_s454_30, c_s454_31, c_s454_32, c_s454_40, c_s454_41, c_s454_42, c_s454_50, c_s454_51, c_s454_52, c_s454_60, c_s454_61, c_s454_62, c_s455_10, c_s455_11, c_s455_20, c_s455_21, c_s455_22, c_s455_23, c_s455_24, c_s455_25, c_s455_26, c_s455_27, c_s455_30, c_s455_31, c_s455_32, c_s455_40, c_s455_41, c_s455_42].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s455_43, c_s455_44, c_s455_45, c_s455_46, c_s455_47, c_s455_50, c_s455_60, c_s455_61, c_s455_62, c_s455_63, c_s455_64, c_s455_65, c_s455_66, c_s455_67, c_s457_10, c_s457_11, c_s457_12, c_s457_30, c_s457_31, c_s457_32, c_s458_10, c_s458_11, c_s458_13, c_s458_15, c_s458_16, c_s458_20, c_s458_21, c_s458_22, c_s458_23, c_s458_25, c_s458_26, c_s458_30, c_s458_31, c_s458_32].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s721_10109, c_s721_10110, c_s721_10111, c_s721_10112, c_s721_10113, c_s721_10114, c_s721_10115, c_s721_10116, c_s721_10117, c_s721_10118, c_s721_10119, c_s721_10120, c_s721_10121, c_s721_10122, c_s721_10123, c_s721_10124, c_s721_10125, c_s721_10126, c_s721_10127, c_s721_10128, c_s721_10129, c_s721_10130, c_s721_10131, c_s721_10132, c_s721_10133, c_s721_10134, c_s721_10135, c_s721_10136, c_s721_10137, c_s721_10138, c_s721_10139, c_s721_10140, c_s721_10141, c_s721_10142, c_s721_10143, c_s721_10144, c_s721_10145, c_s721_10146, c_s721_10147, c_s721_10148, c_s721_10149].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s721_10150, c_s721_10151, c_s721_10152, c_s721_10153, c_s721_10154, c_s721_10155, c_s721_10156, c_s721_10157, c_s721_10158, c_s721_10159, c_s721_10160, c_s721_10161, c_s721_10162, c_s721_10163, c_s721_10164, c_s721_10165, c_s721_10166, c_s721_10167, c_s721_10168, c_s721_10169, c_s721_10170, c_s721_10171, c_s721_10172, c_s721_10173, c_s721_10174, c_s721_10175, c_s721_10176, c_s721_10177, c_s721_10178, c_s721_10179, c_s721_10180, c_s721_10181, c_s721_10182, c_s721_10183, c_s721_10184, c_s721_10185, c_s721_10186, c_s721_10187, c_s721_10188, c_s721_10189].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s721_10190, c_s721_10191, c_s721_10192, c_s721_10193, c_s721_10194, c_s721_10195, c_s721_10196, c_s721_10197, c_s721_10198, c_s721_10199, c_s721_10200, c_s721_10201, c_s721_10202, c_s721_10203, c_s721_10204, c_s721_10205, c_s721_10206, c_s721_10207, c_s721_10208, c_s721_10209, c_s721_10210, c_s721_10211, c_s721_10212, c_s721_10213, c_s721_10214, c_s721_10215, c_s721_10216, c_s721_10217, c_s721_10218, c_s721_10219, c_s721_10220, c_s721_10221, c_s721_10222, c_s721_10223, c_s721_10224, c_s721_10225, c_s721_10226, c_s721_10227, c_s721_10229].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N153

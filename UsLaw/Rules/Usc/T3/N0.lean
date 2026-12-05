@@ -642,7 +642,7 @@ noncomputable def c_s453 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T3.«s453», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T3.«s453», "1", some 0⟩, rules := [{ kind := .permission, who := "covered employee", what := "file complaint with appropriate agency", when := "30 to 90 days after mediation ends", refs := [⟨UsLaw.Usc.T3.«s454», "", none⟩], quote := "file a complaint with the appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T3.«s453», "2", some 1⟩, rules := [{ kind := .permission, who := "covered employee", what := "file civil action", when := "30 to 90 days after mediation ends", quote := "file a civil action under [ref]" }] }],
+      { loc := ⟨UsLaw.Usc.T3.«s453», "2", some 1⟩, rules := [{ kind := .permission, who := "covered employee", what := "file civil action", when := "30 to 90 days after mediation ends", quote := "file a civil action under section 1346(g) of title 28" }] }],
     worded := [none, some 0, some 1] }
 
 noncomputable def c_s454 : Coverage :=

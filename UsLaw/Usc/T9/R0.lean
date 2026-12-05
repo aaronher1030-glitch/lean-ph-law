@@ -1,7 +1,8 @@
-import UsLaw.Usc.T18.S2
+import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T5.S2
 import UsLaw.Usc.T9.S0
 
 namespace UsLaw.Usc.T9.Refs0

@@ -1,1181 +1,1245 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T21.S0
 import UsLaw.Cfr.T27.S0
+import UsLaw.Cfr.T27.S2
 import UsLaw.Cfr.T27.S4
 import UsLaw.Cfr.T27.S5
 import UsLaw.Cfr.T27.S6
-import UsLaw.Cfr.T27.S8
+import UsLaw.Cfr.T27.S9
 import UsLaw.Usc.T26.S0
-import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T26.S4
+import UsLaw.Usc.T26.S5
+import UsLaw.Usc.T26.S6
 import UsLaw.Usc.T27.S0
 
 namespace UsLaw.Rules.Cfr.T27.N20
 open UsLaw
 
-noncomputable def c_s21_115 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.115»,
+noncomputable def c_s26_301 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.301»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.115», "a", some 0⟩, rules := [{ kind := .effect, who := "kerosene (deodorized)", what := "have distillation range from 340 °F to 570 °F", quote := "No distillate should come over below 340" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.115», "b", some 1⟩, rules := [{ kind := .effect, who := "kerosene (deodorized)", what := "have flash point 155 °F minimum", quote := "Flash point. 155 °F. minimum." }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.301», "a/1", some 1⟩, rules := [{ kind := .duty, who := "importer", what := "prepare separate transfer record according to 26.273a for each conveyance", refs := [⟨UsLaw.Cfr.T27.«s26.273a», "", none⟩], quote := "must prepare a transfer record according" },
+        { kind := .duty, who := "importer", what := "maintain records under 26.276 and make available upon request", refs := [⟨UsLaw.Cfr.T27.«s26.276», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.301», "b", some 3⟩], quote := "must maintain these records and any" },
+        { kind := .duty, who := "importer", what := "provide copy of transfer record to recipient", cond := ["recipient is not the importer"], quote := "must also provide a copy of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.301», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person bringing spirits into US", what := "possess package gauge record for each bulk container", when := "at withdrawal from customs custody", refs := [⟨UsLaw.Cfr.T27.«s26.273b», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.204», "", none⟩], quote := "must be in possession of a" },
+        { kind := .permission, who := "insular gauger or insular consignor", what := "prepare package gauge record", refs := [⟨UsLaw.Cfr.T27.«s26.204», "", none⟩], quote := "package gauge record may be prepared" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.301», "b", some 3⟩, rules := [{ kind := .duty, who := "person filing electronically", what := "file specified information with CBP when filing entry or entry summary", quote := "must file with U.S. Customs and" },
+        { kind := .duty, who := "importer", what := "retain all required information and make available for inspection", quote := "importer must retain all of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.301», "b/1", some 4⟩, rules := [{ kind := .duty, who := "person filing electronically", what := "file basic permit number and associated EIN", refs := [⟨UsLaw.Cfr.T27.«s1.20», "", none⟩], quote := "number of the importer's basic permit" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.301», "b/2", some 5⟩, rules := [{ kind := .duty, who := "person filing electronically", what := "file name and address of ultimate consignee", quote := "name and address of the ultimate" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.301», "b/3", some 6⟩, rules := [{ kind := .duty, who := "person filing electronically", what := "file TTB-issued IRC registry number of ultimate consignee", quote := "TTB-issued IRC registry number of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.301», "b/4", some 7⟩, rules := [{ kind := .duty, who := "person filing electronically", what := "file quantity of each distilled spirit, natural wine, or beer", quote := "quantity of each distilled spirit, natural" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.301», "b/5", some 8⟩, rules := [{ kind := .duty, who := "person filing electronically", what := "file information identifying each product for IRC or FAA Act purposes", quote := "Information identifying each product for Internal" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.301», "c", some 9⟩, rules := [{ kind := .duty, who := "importer", what := "maintain substantiating records under 26.276 and provide upon request", refs := [⟨UsLaw.Cfr.T27.«s26.276», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.301», "b", some 3⟩], quote := "must maintain records to substantiate the" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s26_304 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.304»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.304», "", none⟩, rules := [{ kind := .duty, who := "customs officer", what := "seal all bulk conveyance openings with customs seals", when := "shipment from customs custody to plant", quote := "all openings affording access to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_305 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.305»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.305», "", none⟩, rules := [{ kind := .duty, who := "proprietor of distilled spirits plant", what := "follow 27 CFR part 19 requirements for spirits received in bond", quote := "shall follow the requirements in 27" },
+        { kind := .exemption, who := "proprietor of distilled spirits plant", what := "filing application on TTB Form 5100.16 to receive Virgin Islands spirits", quote := "not required to file application on" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_306 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.306»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.306», "", none⟩, rules := [{ kind := .right, who := "person bringing eligible articles into US", what := "claim drawback of distilled spirits excise taxes paid", quote := "may claim drawback of the distilled" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_307 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.307»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.307», "", none⟩, rules := [{ kind := .duty, who := "person filing drawback claim", what := "register annually as nonbeverage domestic drawback claimant", quote := "must register annually as a nonbeverage" },
+        { kind := .procedure, who := "claimant", what := "accomplish registration by submitting first drawback claim of year with data", quote := "Registration will be accomplished when the" },
+        { kind := .effect, who := "business location", what := "treated as place of manufacture for registration purposes", quote := "treated as a place of manufacture" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_308 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.308»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.308», "a", some 0⟩, rules := [{ kind := .duty, who := "person intending monthly drawback claims", what := "obtain bond on Form 5154.3", quote := "shall obtain a bond on Form" },
+        { kind := .power, who := "appropriate TTB officer", what := "suspend further monthly drawback claims when bond liability limit reached", quote := "further drawback on monthly claims may" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.308», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person bringing eligible articles into US", what := "file monthly claims for drawback before bond is approved", quote := "No person bringing eligible articles into" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s21_115_T1 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.115-T1»,
+noncomputable def c_s26_309 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.309»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.115-T1», "a", some 0⟩, rules := [{ kind := .effect, who := "lemon oil", what := "have specific gravity at 25 °C of 0.850 to 0.860", quote := "Specific gravity at 25 °C. 0.850 to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.115-T1», "b", some 1⟩, rules := [{ kind := .effect, who := "lemon oil", what := "have refractive index at 20 °C of 1.4570 to 1.4580", quote := "Refractive index at 20 °C. 1.4570 to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.115-T1», "c", some 2⟩, rules := [{ kind := .effect, who := "lemon oil", what := "have optical rotation at 20 °C of +55° to +65°", quote := "Optical rotation at 20 °C. +55° to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.115-T1», "d", some 3⟩, rules := [{ kind := .effect, who := "lemon oil", what := "have terpene content 65 percent minimum", quote := "Terpene content (as limonene). 65 percent minimum." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "a", some 0⟩, rules := [{ kind := .duty, who := "person bringing eligible articles into US", what := "file claim for drawback on TTB Form 2635", quote := "must file claim for drawback on" },
+        { kind := .duty, who := "appropriate TTB officer", what := "allow drawback at $1 less than applicable rate", amt := "$1 less than applicable rate", refs := [⟨UsLaw.Usc.T26.«s7652», "f", some 26⟩], quote := "will allow the drawback at $1" },
+        { kind := .duty, who := "claimant", what := "file Virgin Islands product claims separately from US product claims", quote := "Claims for products manufactured in the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "b/2", some 3⟩, rules := [{ kind := .duty, who := "claimant", what := "set forth in claim that eligible articles are fully taxpaid or tax-determined", quote := "articles brought into the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "b/3", some 4⟩, rules := [{ kind := .duty, who := "claimant", what := "set forth in claim that eligible articles are nonbeverage products", quote := "articles on which drawback is claimed" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "b/4", some 5⟩, rules := [{ kind := .duty, who := "claimant", what := "set forth in claim that articles complied with approved formulas", refs := [⟨UsLaw.Cfr.T27.«s26.221», "", none⟩], quote := "manufactured in the Virgin Islands in" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "c", some 6⟩, rules := [{ kind := .duty, who := "claimant", what := "accompany each claim with specified supporting data", quote := "Each claim shall be accompanied by" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "c/1", some 7⟩, rules := [{ kind := .duty, who := "claimant", what := "provide claimant's employer identification number in supporting data", quote := "claimant's employer identification number, as required" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "c/2/i", some 9⟩, rules := [{ kind := .duty, who := "claimant", what := "provide name and type of each product", quote := "Name and type of each product" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "c/2/ii", some 10⟩, rules := [{ kind := .duty, who := "claimant", what := "provide name and address of manufacturer of each product", quote := "Name and address of the manufacturer" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "c/2/iii", some 11⟩, rules := [{ kind := .duty, who := "claimant", what := "provide formula number under which each product was manufactured", quote := "Formula number under which each product" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "c/2/iv", some 12⟩, rules := [{ kind := .duty, who := "claimant", what := "provide alcohol content of each product", quote := "Alcohol content of each product" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "c/2/v", some 13⟩, rules := [{ kind := .duty, who := "claimant", what := "provide quantity of each product", quote := "Quantity of each product" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "c/2/vi", some 14⟩, rules := [{ kind := .duty, who := "claimant", what := "provide proof gallons of distilled spirits contained in each product", quote := "Proof gallons of distilled spirits contained" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "c/2/vii", some 15⟩, rules := [{ kind := .duty, who := "claimant", what := "provide date of entry of eligible product into United States", quote := "Date of entry of the eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "c/2/viii", some 16⟩, rules := [{ kind := .duty, who := "claimant", what := "provide evidence of taxpayment of distilled spirits", refs := [⟨UsLaw.Cfr.T27.«s26.266», "", none⟩], quote := "Evidence of taxpayment of distilled spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.309», "d", some 17⟩, rules := [{ kind := .procedure, who := "claimant", what := "file quarterly drawback claims within 6 months succeeding quarter of entry", quote := "Quarterly claims for drawback shall be" },
+        { kind := .procedure, who := "claimant", what := "file monthly drawback claims after month end and within 6 months succeeding quarter", quote := "Monthly claims for drawback may be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
-noncomputable def c_s21_115_T2 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.115-T2»,
+noncomputable def c_s26_31 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.31»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.115-T2», "a", some 0⟩, rules := [{ kind := .effect, who := "L(-)-Carvone", what := "have specific gravity at 25 °C of 0.955 to 0.965", quote := "Specific gravity at 25 °C. 0.955 to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.115-T2», "b", some 1⟩, rules := [{ kind := .effect, who := "L(-)-Carvone", what := "have refractive index at 20 °C of 1.495 to 1.500", quote := "Refractive index at 20 °C. 1.495 to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.115-T2», "c", some 2⟩, rules := [{ kind := .effect, who := "L(-)-Carvone", what := "have angular rotation -57° to -62°", quote := "Angular rotation. -57° to -62°." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.115-T2», "d", some 3⟩, rules := [{ kind := .effect, who := "L(-)-Carvone", what := "have assay not less than 97.0 percent", quote := "Assay. Not less than 97.0 percent." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T27.«s26.31», "a", some 0⟩, rules := [{ kind := .duty, who := "United States", what := "deposit rum excise taxes into PR and VI Treasuries using base percentages", amt := "87.626889%; 12.373111%", refs := [⟨UsLaw.Usc.T26.«s7652», "f", some 26⟩, ⟨UsLaw.Cfr.T27.«s26.31», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s26.31», "a/2", some 2⟩], quote := "amount of excise taxes collected on" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.31», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "United States", what := "multiply total rum excise taxes by base percentages for PR and VI", amt := "87.626889%; 12.373111%", quote := "Take the total amount of excise" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.31», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "United States", what := "subtract collections from share and divide by non-possession collections", refs := [⟨UsLaw.Cfr.T27.«s26.31», "a/1", some 1⟩], quote := "Subtract from the share allotted to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.31», "b", some 3⟩, rules := [{ kind := .effect, who := "Virgin Islands share", what := "bounded between 12.373111 percent and 49 percent", amt := "12.373111% to 49%", refs := [⟨UsLaw.Cfr.T27.«s26.31», "a", some 0⟩], quote := "Virgin Islands' share of the excise" },
+        { kind := .effect, who := "Puerto Rico share", what := "bounded between 51 percent and 87.626889 percent", amt := "51% to 87.626889%", refs := [⟨UsLaw.Cfr.T27.«s26.31», "a", some 0⟩], quote := "Puerto Rico's share of the excise" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.31», "c", some 4⟩, rules := [{ kind := .effect, who := "distribution percentage", what := "effective March 1 annually for one year", when := "March 1", quote := "percentage for the distribution of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.31», "d", some 5⟩, rules := [{ kind := .procedure, who := "United States", what := "transfer collections using distilled spirits method from Puerto Rico", quote := "method for transferring the excise tax" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.31», "e", some 6⟩, rules := [{ kind := .effect, who := "formula", what := "effective March 1, 1987", when := "March 1, 1987", quote := "formula prescribed in this section shall" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s21_116 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.116»,
+noncomputable def c_s26_310 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.310»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.116», "", none⟩, rules := [{ kind := .effect, who := "methyl alcohol", what := "have specific gravity at 15.56 °/15.56 °C 0.810 maximum", quote := "Specific gravity at 15.56 °/15.56 °C. 0.810 maximum." }] }],
-    worded := [none] }
-
-noncomputable def c_s21_117 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.117»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.117», "a", some 0⟩, rules := [{ kind := .effect, who := "methyl isobutyl ketone", what := "have acidity 0.02 percent by weight maximum", quote := "0.02 percent by weight, maximum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.117», "b", some 1⟩, rules := [{ kind := .effect, who := "methyl isobutyl ketone", what := "be colorless", quote := "(b) Color. Colorless." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.117», "c", some 2⟩, rules := [{ kind := .effect, who := "methyl isobutyl ketone", what := "have distillation range 111 °C to 117 °C under ASTM method", refs := [⟨UsLaw.Cfr.T27.«s21.6», "b", some 1⟩], quote := "No distillate should come over below 111" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.117», "d", some 3⟩, rules := [{ kind := .effect, who := "methyl isobutyl ketone", what := "have characteristic odor", quote := "(d) Odor. Characteristic odor." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.117», "e", some 4⟩, rules := [{ kind := .effect, who := "methyl isobutyl ketone", what := "have specific gravity at 20 °/20 °C of 0.799 to 0.804", quote := "0.799 to 0.804." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s21_118 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.118»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118», "a", some 0⟩, rules := [{ kind := .effect, who := "methyl n-butyl ketone", what := "have acidity 0.02 percent by weight maximum", quote := "0.02 percent by weight, maximum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118», "b", some 1⟩, rules := [{ kind := .effect, who := "methyl n-butyl ketone", what := "be colorless", quote := "(b) Color. Colorless." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118», "c", some 2⟩, rules := [{ kind := .effect, who := "methyl n-butyl ketone", what := "have characteristic odor", quote := "(c) Odor. Characteristic odor." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118», "d", some 3⟩, rules := [{ kind := .effect, who := "methyl n-butyl ketone", what := "have refractive index at 20 °C of 1.396 to 1.404", quote := "1.396 to 1.404." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118», "e", some 4⟩, rules := [{ kind := .effect, who := "methyl n-butyl ketone", what := "have specific gravity at 20 °/20 °C of 0.800 to 0.835", quote := "0.800 to 0.835." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118», "f", some 5⟩, rules := [{ kind := .effect, who := "methyl n-butyl ketone", what := "have distillation range from 123 °C to 129 °C", quote := "No distillate should come over below 123" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s21_118_T1 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.118-T1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T1», "a", some 0⟩, rules := [{ kind := .effect, who := "methyl tertiary butyl ether", what := "have purity ≥ 97.0 percent", quote := "Purity. ≥ 97.0 percent." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T1», "b", some 1⟩, rules := [{ kind := .effect, who := "methyl tertiary butyl ether", what := "be clear, colorless", quote := "Color. Clear, colorless." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T1», "c", some 2⟩, rules := [{ kind := .effect, who := "methyl tertiary butyl ether", what := "have turpentine-like odor", quote := "(c) Odor. Turpentine-like." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T1», "d", some 3⟩, rules := [{ kind := .effect, who := "methyl tertiary butyl ether", what := "have specific gravity at 20 °C of 0.70 to 0.80", quote := "Specific Gravity at 20 °C. 0.70 to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T1», "e", some 4⟩, rules := [{ kind := .effect, who := "methyl tertiary butyl ether", what := "have boiling point of 55 °C", quote := "Boiling Point ( °C). 55." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s21_118_T2 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.118-T2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T2», "a", some 0⟩, rules := [{ kind := .effect, who := "naphtha", what := "have API gravity at 60 °F of 30 to 85", quote := "API Gravity at 60 °F. 30" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T2», "b", some 1⟩, rules := [{ kind := .effect, who := "naphtha", what := "have Reid vapor pressure of 8 PSI maximum", quote := "Reid Vapor Pressure (PSI). 8 maximum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T2», "c", some 2⟩, rules := [{ kind := .effect, who := "naphtha", what := "have specific gravity at 20 °C of 0.70 to 0.80", quote := "Specific Gravity at 20 °C. 0.70" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T2», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T2», "d/i", some 4⟩, rules := [{ kind := .effect, who := "naphtha", what := "have I.B.P. distillation at 85 °F maximum", quote := "(i) I.B.P. 85 maximum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T2», "d/ii", some 5⟩, rules := [{ kind := .effect, who := "naphtha", what := "have 10 percent distillation at 130 °F maximum", quote := "(ii) 10 percent. 130 maximum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T2», "d/iii", some 6⟩, rules := [{ kind := .effect, who := "naphtha", what := "have 50 percent distillation at 250 °F maximum", quote := "(iii) 50 percent. 250 maximum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T2», "d/iv", some 7⟩, rules := [{ kind := .effect, who := "naphtha", what := "have 90 percent distillation at 340 °F maximum", quote := "(iv) 90 percent. 340 maximum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T2», "e", some 8⟩, rules := [{ kind := .effect, who := "naphtha", what := "have end point distillation at 380 °F maximum", quote := "End point distillation. 380 maximum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T2», "f", some 9⟩, rules := [{ kind := .effect, who := "naphtha", what := "have copper corrosion rating of one (1)", quote := "Copper corrosion. One (1)." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T2», "g", some 10⟩, rules := [{ kind := .effect, who := "naphtha", what := "have Saybolt color of 28 minimum", quote := "Sabolt color. 28 minimum." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s21_118_T3 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.118-T3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.118-T3», "", none⟩, rules := [{ kind := .definition, who := "natural gasoline", what := "mixture of alkanes extracted from natural gas meeting distillation criteria", quote := "Natural gasoline is a mixture of various alkanes" }] }],
-    worded := [none] }
-
-noncomputable def c_s21_119 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.119»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.119», "a", some 0⟩, rules := [{ kind := .effect, who := "nicotine solution", what := "consist of specified nicotine, methylene blue, and water", quote := "Composition. Five gallons of an aqueous solution" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.119», "b", some 1⟩, rules := [{ kind := .effect, who := "nicotine solution", what := "equal or exceed standard color solution intensity", quote := "color intensity of the solution tested should" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.119», "c", some 2⟩, rules := [{ kind := .effect, who := "nicotine solution", what := "contain not less than 1.88 percent nicotine determined by process", quote := "must contain not less than 1.88" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s21_120 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.120», "a", some 0⟩, rules := [{ kind := .effect, who := "mixed isomers of nitropropane", what := "have nitropropane content minimum 94 percent by weight", quote := "A minimum of 94 percent by weight." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.120», "b", some 1⟩, rules := [{ kind := .effect, who := "mixed isomers of nitropropane", what := "have total nitroparaffin content minimum 99 percent by weight", quote := "Total nitroparaffin content. A minimum of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.120», "c", some 2⟩, rules := [{ kind := .effect, who := "mixed isomers of nitropropane", what := "have distillation range 119° to 113 °C", quote := "Distillation range. 119° to 113 °C." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.120», "d", some 3⟩, rules := [{ kind := .effect, who := "mixed isomers of nitropropane", what := "have specific gravity at 20°/20 °C of 0.992 to 1.003", quote := "0.992 to 1.003." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s21_121 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.121», "a", some 0⟩, rules := [{ kind := .effect, who := "terpeneless peppermint oil", what := "have specific gravity at 25 °C of 0.890 to 0.910", quote := "Specific gravity at 25 °C. 0.890 to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.121», "b", some 1⟩, rules := [{ kind := .effect, who := "terpeneless peppermint oil", what := "have refractive index at 20 °C of 1.455 to 1.465", quote := "Refractive index at 20 °C. 1.455 to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.121», "c", some 2⟩, rules := [{ kind := .effect, who := "terpeneless peppermint oil", what := "have esters as menthyl acetate 5 percent minimum", quote := "Esters as menthyl acetate. 5 percent minimum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.121», "d", some 3⟩, rules := [{ kind := .effect, who := "terpeneless peppermint oil", what := "have menthol (free and esters) 5 percent minimum", quote := "Menthol (free and esters). 5 percent minimum." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s21_122 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.122», "a", some 0⟩, rules := [{ kind := .effect, who := "potassium hydroxide", what := "be white or yellow", quote := "Color. White or yellow." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.122», "b", some 1⟩, rules := [{ kind := .effect, who := "potassium hydroxide", what := "have specific gravity at 20 °C of 1.95 to 2.10", quote := "Specific gravity at 20 °C. 1.95 to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.122», "c", some 2⟩, rules := [{ kind := .effect, who := "potassium hydroxide", what := "have melting point of 360 °C", quote := "Melting point. 360 °C." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.122», "d", some 3⟩, rules := [{ kind := .effect, who := "potassium hydroxide", what := "have boiling point of 1320 °C", quote := "Boiling point. 1320 °C." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.122», "e", some 4⟩, rules := [{ kind := .effect, who := "potassium hydroxide", what := "have pH of 13.5 in 0.1M solution", quote := "pH (0.1M solution). 13.5." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s21_123 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.123»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.123», "", none⟩, rules := [{ kind := .definition, who := "pyronate", what := "product of destructive distillation of hardwood meeting specified requirements", quote := "Pyronate is a product of the destructive" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.123», "a", some 0⟩, rules := [{ kind := .effect, who := "pyronate", what := "have acidity not more than 0.1 percent by weight", quote := "Not more than 0.1 percent by" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.123», "b", some 1⟩, rules := [{ kind := .effect, who := "pyronate", what := "have color no darker than specified potassium dichromate solution", quote := "The color shall be no darker than" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.123», "c", some 2⟩, rules := [{ kind := .effect, who := "pyronate", what := "meet specified distillation range limits", quote := "When 100 mL are distilled not" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s21_124 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.124»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.124», "a", some 0⟩, rules := [{ kind := .definition, who := "quassin", what := "bitter principle of quassia wood standardized as to bitterness", quote := "Quassin is the bitter principle of quassia" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.124», "b", some 1⟩, rules := [{ kind := .effect, who := "quassin", what := "be distinctly bitter at 1 to 250,000 dilution", quote := "An aqueous solution of quassin shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.124», "c", some 2⟩, rules := [{ kind := .effect, who := "quassin", what := "develop red color in identification test", quote := "A red color develops." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.124», "d", some 3⟩, rules := [{ kind := .effect, who := "quassin", what := "have optical absorbance not less than 0.400 at 258 millimicrons", quote := "absorbance of the solution in a 1" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.124», "e", some 4⟩, rules := [{ kind := .effect, who := "quassin", what := "dissolve completely in 25 mL of 190 proof alcohol", quote := "it shall dissolve completely." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s21_124_T : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.124-T»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.124-T», "a", some 0⟩, rules := [{ kind := .definition, who := "Raffinate", what := "API gravity at 60 °F of 30 to 85", quote := "30 to 85." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.124-T», "b", some 1⟩, rules := [{ kind := .definition, who := "Raffinate", what := "Reid Vapor Pressure of 5 to 11 PSI", quote := "5 to 11." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.124-T», "c", some 2⟩, rules := [{ kind := .definition, who := "Raffinate", what := "Octane (R+M/2) of 66 to 70", quote := "66 to 70." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.124-T», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.124-T», "d/i", some 4⟩, rules := [{ kind := .definition, who := "Raffinate", what := "10 percent distillation at 120 to 150 °F", quote := "10 percent. 120 to 150." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.124-T», "d/ii", some 5⟩, rules := [{ kind := .definition, who := "Raffinate", what := "50 percent distillation at 144 to 180 °F", quote := "50 percent. 144 to 180." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.124-T», "d/iii", some 6⟩, rules := [{ kind := .definition, who := "Raffinate", what := "90 percent distillation at 168 to 200 °F", quote := "90 percent. 168 to 200." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.124-T», "d/iv", some 7⟩, rules := [{ kind := .definition, who := "Raffinate", what := "End point distillation at 216 to 285 °F", quote := "End point distillation. 216 to 285." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s21_125 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.125», "a", some 0⟩, rules := [{ kind := .definition, who := "Rubber hydrocarbon solvent", what := "petroleum derivative", quote := "petroleum derivative." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.125», "b", some 1⟩, rules := [{ kind := .definition, who := "Rubber hydrocarbon solvent", what := "distillation range specifications", quote := "thermometer shall not read more than 170 °F." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s21_126 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.126»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.126», "a", some 0⟩, rules := [{ kind := .definition, who := "Safrole", what := "congealing point 10.0° to 11.2 °C", quote := "10.0° to 11.2 °C." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.126», "b", some 1⟩, rules := [{ kind := .definition, who := "Safrole", what := "refractive index at 20 °C 1.5363 to 1.5385", quote := "1.5363 to 1.5385." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.126», "c", some 2⟩, rules := [{ kind := .definition, who := "Safrole", what := "specific gravity at 15 °/15 °C 1.100 to 1.107", quote := "1.100 to 1.107." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.126», "d", some 3⟩, rules := [{ kind := .definition, who := "Safrole", what := "characteristic odor", quote := "Characteristic odor." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s21_127 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.127»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.127», "a", some 0⟩, rules := [{ kind := .definition, who := "Shellac (refined)", what := "arsenic content not more than 1.4 ppm by Gutzeit Method", refs := [⟨UsLaw.Cfr.T27.«s21.6», "c", some 2⟩], quote := "Not more than 1.4 parts per million" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.127», "b", some 1⟩, rules := [{ kind := .definition, who := "Shellac (refined)", what := "white or orange color", quote := "White or orange." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.127», "c", some 2⟩, rules := [{ kind := .definition, who := "Shellac (refined)", what := "no rosin content when tested by prescribed method", quote := "None when tested by the following method" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s21_129 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.129»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.129», "a", some 0⟩, rules := [{ kind := .definition, who := "Spearmint oil, terpeneless", what := "carvone content not less than 85 percent by weight", quote := "Not less than 85 percent by weight." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.129», "b", some 1⟩, rules := [{ kind := .definition, who := "Spearmint oil, terpeneless", what := "refractive index at 20 °C 1.4930 to 1.4980", quote := "1.4930 to 1.4980." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.129», "c", some 2⟩, rules := [{ kind := .definition, who := "Spearmint oil, terpeneless", what := "specific gravity at 25 °/25 °C 0.949 to 0.956", quote := "0.949 to 0.956." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.129», "d", some 3⟩, rules := [{ kind := .definition, who := "Spearmint oil, terpeneless", what := "characteristic odor", quote := "Characteristic odor." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s21_130 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130», "a", some 0⟩, rules := [{ kind := .definition, who := "Spike lavender oil, natural", what := "alcohol content (as borneol) not less than 30 percent by weight", quote := "Not less than 30 percent by weight." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130», "b", some 1⟩, rules := [{ kind := .definition, who := "Spike lavender oil, natural", what := "esters (as bornyl acetate) not less than 1.5 percent by weight", quote := "Not less than 1.5 percent by weight." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130», "c", some 2⟩, rules := [{ kind := .definition, who := "Spike lavender oil, natural", what := "refractive index at 20 °C 1.4630 to 1.4680", quote := "1.4630 to 1.4680." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130», "d", some 3⟩, rules := [{ kind := .definition, who := "Spike lavender oil, natural", what := "specific gravity at 25 °/25 °C 0.893 to 0.909", quote := "0.893 to 0.909." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130», "e", some 4⟩, rules := [{ kind := .definition, who := "Spike lavender oil, natural", what := "characteristic odor", quote := "Characteristic odor." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s21_130_T : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.130-T»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130-T», "a", some 0⟩, rules := [{ kind := .definition, who := "Straight run gasoline", what := "hydrocarbon mixture from atmospheric distillation or oil/gas recovery", refs := [⟨UsLaw.Cfr.T27.«s21.130-T», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s21.130-T», "a/2", some 2⟩], quote := "Straight run gasoline is a mixture consisting predominantly" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130-T», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130-T», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130-T», "b", some 3⟩, rules := [{ kind := .definition, who := "Straight run gasoline", what := "API gravity 72° minimum, 85° maximum", quote := "72° minimum, 85° maximum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130-T», "c", some 4⟩, rules := [{ kind := .definition, who := "Straight run gasoline", what := "Reid vapor pressure 15 PSI maximum", quote := "15 maximum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130-T», "d", some 5⟩, rules := [{ kind := .definition, who := "Straight run gasoline", what := "sulfur 120 ppm maximum", quote := "120 ppm maximum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130-T», "e", some 6⟩, rules := [{ kind := .definition, who := "Straight run gasoline", what := "benzene 1.1 percent by volume maximum", quote := "1.1 percent by volume maximum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130-T», "f", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130-T», "f/1", some 8⟩, rules := [{ kind := .definition, who := "Straight run gasoline", what := "10 percent distillation 97 °F minimum, 158 °F maximum", quote := "97 minimum, 158 maximum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130-T», "f/2", some 9⟩, rules := [{ kind := .definition, who := "Straight run gasoline", what := "50 percent distillation 250 °F maximum", quote := "250 maximum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.130-T», "f/3", some 10⟩, rules := [{ kind := .definition, who := "Straight run gasoline", what := "final boiling point 437 °F maximum", quote := "437 maximum." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s21_131 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.131»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.131», "a", some 0⟩, rules := [{ kind := .definition, who := "Sucrose octaacetate", what := "organic acetylation product occurring as bitter white or cream-colored powder", quote := "organic acetylation product occurring as a white" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.131», "b", some 1⟩, rules := [{ kind := .definition, who := "Sucrose octaacetate", what := "free acid (as acetic acid) maximum 0.15 percent by weight", quote := "Maximum percentage 0.15 by weight" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.131», "c", some 2⟩, rules := [{ kind := .definition, who := "Sucrose octaacetate", what := "insoluble matter 0.30 percent by weight maximum", quote := "0.30 percent by weight maximum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.131», "d", some 3⟩, rules := [{ kind := .definition, who := "Sucrose octaacetate", what := "melting point not less than 78.0 °C", quote := "Not less than 78.0 °C." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.131», "e", some 4⟩, rules := [{ kind := .definition, who := "Sucrose octaacetate", what := "sucrose octaacetate 98 percent minimum by weight", quote := "Sucrose octaacetate 98 percent minimum by weight" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s21_132 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.132»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.132», "a", some 0⟩, rules := [{ kind := .definition, who := "Toluene", what := "specific gravity at 15.56°/15.56 °C 0.80 to 0.90", quote := "0.80 to 0.90." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.132», "b", some 1⟩, rules := [{ kind := .definition, who := "Toluene", what := "boiling point 110.6 °C", quote := "110.6." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.132», "c", some 2⟩, rules := [{ kind := .definition, who := "Toluene", what := "distillation range specifications", quote := "Not more than 1 percent by volume" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.132», "d", some 3⟩, rules := [{ kind := .definition, who := "Toluene", what := "characteristic odor", quote := "Characteristic odor." }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s21_133 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.133»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.133», "a", some 0⟩, rules := [{ kind := .definition, who := "Vinegar, 90-grain", what := "acidity (as acetic acid) 9.0 percent by weight minimum", quote := "9.0 percent by weight, minimum." }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s21.133», "b", some 1⟩, rules := [{ kind := .definition, who := "Vinegar, 60-grain", what := "acidity (as acetic acid) 6.0 percent by weight minimum", quote := "6.0 percent by weight, minimum." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s21_141 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.141»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.141», "", none⟩, rules := [{ kind := .effect, who := "person", what := "authorized formulas and codes for specially denatured spirits uses", refs := [⟨UsLaw.Cfr.T27.«s21.31», "c", some 2⟩], quote := "lists, alphabetically by product or process, formulas" }] }],
-    worded := [none] }
-
-noncomputable def c_s21_151 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.151»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.151», "", none⟩, rules := [{ kind := .effect, who := "person", what := "listing of authorized denaturants for denatured spirits", quote := "alphabetical listing of denaturants authorized for use" }] }],
-    worded := [none] }
-
-noncomputable def c_s21_161 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s21.161»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s21.161», "", none⟩, rules := [{ kind := .effect, who := "person", what := "listing of weights and specific gravities of specially denatured alcohol", quote := "weight of one gallon of each formula" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_1 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.1», "", none⟩, rules := [{ kind := .purpose, who := "anyone", what := "covers procurement, storage, use, and recovery of tax-free alcohol", quote := "relate to tax-free alcohol and cover" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_101 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.101», "", none⟩, rules := [{ kind := .permission, who := "State, political subdivision, or DC", what := "withdraw alcohol free of tax for nonbeverage purposes", quote := "Alcohol may be withdrawn free of tax" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.101», "a", some 0⟩, rules := [{ kind := .permission, who := "educational organization or scientific college", what := "withdraw tax-free alcohol for its use", refs := [⟨UsLaw.Cfr.T27.«s22.101», "", none⟩, ⟨UsLaw.Usc.T26.«s170», "b/1/A", some 8⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩], quote := "For the use of any educational organization" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.101», "b", some 1⟩, rules := [{ kind := .permission, who := "laboratory", what := "withdraw tax-free alcohol exclusively for scientific research", refs := [⟨UsLaw.Cfr.T27.«s22.101», "", none⟩], quote := "For any laboratory for use exclusively in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.101», "c", some 2⟩, rules := [{ kind := .permission, who := "hospital, blood bank, sanitarium, or lab", what := "withdraw tax-free alcohol for authorized uses", refs := [⟨UsLaw.Cfr.T27.«s22.101», "", none⟩], quote := "For use at any hospital, blood bank" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.101», "d", some 3⟩, rules := [{ kind := .permission, who := "charitable non-profit clinic", what := "withdraw tax-free alcohol for clinic use", refs := [⟨UsLaw.Cfr.T27.«s22.101», "", none⟩], quote := "For the use of any clinic operated" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s22_102 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.102», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person qualified under this part", what := "use tax-free alcohol for beverage or food products", quote := "Under no circumstances may tax-free alcohol" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.102», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person qualified under this part", what := "sell tax-free alcohol or products resulting therefrom", exc := ["separate charge by hospital/clinic for dispensed medicine"], refs := [⟨UsLaw.Cfr.T27.«s22.105», "", none⟩, ⟨UsLaw.Cfr.T27.«s22.106», "", none⟩], quote := "Persons qualified under this part are prohibited" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.102», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person qualified under this part", what := "remove tax-free alcohol or products from premises", exc := ["authorized by permit or TTB", "non-alcohol research product", "non-profit clinic medicine"], refs := [⟨UsLaw.Cfr.T27.«s22.102», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s22.102», "c/2", some 4⟩], quote := "Persons qualified under this part may not" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.102», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "person qualified under this part", what := "remove non-alcohol products to other premises for research", refs := [⟨UsLaw.Cfr.T27.«s22.102», "c", some 2⟩], quote := "Products made through the use of tax-free" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.102», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "charitable non-profit clinic", what := "dispense medicine for outside use without payment condition", refs := [⟨UsLaw.Cfr.T27.«s22.102», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s22.105», "", none⟩, ⟨UsLaw.Cfr.T27.«s22.106», "", none⟩], quote := "Under the provisions of §§ 22.105 and" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.102», "d", some 5⟩, rules := [{ kind := .effect, who := "permittee using alcohol improperly", what := "liable for tax on alcohol and subject to part 31", quote := "become liable for the tax on the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s22_103 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.103», "", none⟩, rules := [{ kind := .duty, who := "State, political subdivision, or DC", what := "confine tax-free alcohol to mechanical, scientific, and premises", exc := ["approved by TTB officer", "used in specified establishments"], refs := [⟨UsLaw.Cfr.T27.«s22.104», "", none⟩, ⟨UsLaw.Cfr.T27.«s22.105», "", none⟩, ⟨UsLaw.Cfr.T27.«s22.106», "", none⟩, ⟨UsLaw.Cfr.T27.«s22.107», "", none⟩, ⟨UsLaw.Cfr.T27.«s22.108», "", none⟩], quote := "shall be used solely for mechanical and" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_104 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.104», "a", some 0⟩, rules := [{ kind := .definition, who := "educational organizations", what := "organizations with regular faculty, curriculum, students, and tax exemption", refs := [⟨UsLaw.Cfr.T27.«s22.101», "", none⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩], quote := "Educational organizations authorized to withdraw and" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.104», "b", some 1⟩, rules := [{ kind := .definition, who := "colleges of learning", what := "institutions with recognized curriculum conferring degrees after attendance", quote := "Colleges of learning, for the purposes of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.104», "c", some 2⟩, rules := [{ kind := .definition, who := "scientific universities", what := "university incorporated under law providing training in sciences", quote := "Scientific universities include any university incorporated" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.104», "d", some 3⟩, rules := [{ kind := .duty, who := "educational organization, college, or university", what := "use tax-free alcohol only for scientific, medicinal, mechanical purposes", refs := [⟨UsLaw.Cfr.T27.«s22.102», "", none⟩], quote := "shall be used only for scientific, medicinal" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s22_105 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.105», "a", some 0⟩, rules := [{ kind := .duty, who := "hospital, blood bank, or sanitarium", what := "confine alcohol to medicinal, mechanical, scientific, premises purposes", exc := ["separate charge made for compounded medicine"], refs := [⟨UsLaw.Cfr.T27.«s22.102», "", none⟩], quote := "shall be used exclusively for medicinal" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.105», "b", some 1⟩, rules := [{ kind := .permission, who := "hospital operating charitable clinic", what := "withdraw tax-free alcohol and dispense compounded medicine", cond := ["clinic operated for charity", "dispensing not conditioned on payment"], quote := "may withdraw tax-free alcohol for use" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.105», "c", some 2⟩, rules := [{ kind := .permission, who := "hospital or sanitarium operating laboratory", what := "withdraw tax-free alcohol for authorized laboratory use", quote := "may withdraw tax-free alcohol for authorized" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s22_106 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.106»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.106», "", none⟩, rules := [{ kind := .duty, who := "charitable non-profit clinic", what := "confine tax-free alcohol to medicinal, scientific, mechanical purposes", exc := ["medicine dispensed for off-premises use", "separate charge made"], refs := [⟨UsLaw.Cfr.T27.«s22.102», "", none⟩], quote := "shall be used only for medicinal, scientific" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_107 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.107», "a", some 0⟩, rules := [{ kind := .permission, who := "non-hospital pathological laboratory", what := "withdraw and use tax-free alcohol", cond := ["exclusively engaged in analyses for hospitals"], quote := "may withdraw and use tax-free alcohol" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.107», "b", some 1⟩, rules := [{ kind := .effect, who := "pathological laboratory using alcohol improperly", what := "liable for tax on alcohol", quote := "shall become liable for the tax on" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.107», "c", some 2⟩, rules := [{ kind := .duty, who := "pathological laboratory", what := "confine tax-free alcohol strictly to permit premises", refs := [⟨UsLaw.Cfr.T27.«s22.102», "", none⟩], quote := "shall be confined strictly to the permit" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s22_108 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.108»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.108», "", none⟩, rules := [{ kind := .permission, who := "non-pathological laboratory", what := "withdraw and use tax-free alcohol exclusively in research", refs := [⟨UsLaw.Cfr.T27.«s22.102», "", none⟩, ⟨UsLaw.Cfr.T27.«s22.107», "", none⟩], quote := "may withdraw and use tax-free alcohol" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_11 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.11», "", none⟩, rules := [{ kind := .definition, who := "Meaning of terms", what := "meanings assigned for part 22", refs := [⟨UsLaw.Usc.T26.«s5271», "a", some 0⟩], quote := "following terms have the meanings given" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_111 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.111», "a", some 0⟩, rules := [{ kind := .right, who := "permit holder", what := "withdraw tax-free alcohol or receive from GSA", refs := [⟨UsLaw.Usc.T26.«s5688», "a/2/B", some 4⟩], quote := "authorizes a person to withdraw tax-free" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.111», "b/1", some 2⟩, rules := [{ kind := .permission, who := "permittee", what := "make photocopies of permit to prove withdrawal authorization", refs := [⟨UsLaw.Cfr.T27.«s22.54», "", none⟩], quote := "may make photocopies of its permit" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.111», "b/2", some 3⟩, rules := [{ kind := .duty, who := "permittee", what := "furnish photocopy of permit for initial order only", quote := "need only furnish the photocopy of its" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.111», "b/3", some 4⟩, rules := [{ kind := .duty, who := "permittee", what := "sign, date, and mark COPY on photocopy", quote := "each copy shall be signed, dated" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.111», "b/4", some 5⟩, rules := [{ kind := .duty, who := "permittee", what := "obtain and destroy photocopies of permit from plants", when := "permit amended, canceled, revoked, or discontinued", quote := "responsible for obtaining and, as applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.111», "c/1", some 7⟩, rules := [{ kind := .duty, who := "permittee placing initial order", what := "forward signed copy of permit with purchase request", quote := "shall forward a signed copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.111», "c/2", some 8⟩, rules := [{ kind := .duty, who := "permittee placing subsequent order", what := "include permit number and valid permit statement in request", quote := "shall contain the permit identification number along" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.111», "c/3", some 9⟩, rules := [{ kind := .prohibition, who := "proprietor of distilled spirits plant", what := "ship tax-free alcohol without signed copy of permit", exc := ["authorized by appropriate TTB officer"], quote := "Shipments shall not be made by a" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8, some 9] }
-
-noncomputable def c_s22_112 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.112», "a", some 0⟩, rules := [{ kind := .duty, who := "permittee", what := "regulate withdrawals within storage capacity and permit limit", amt := "1 calendar year", quote := "Each permittee shall regulate its withdrawals of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.112», "b", some 1⟩, rules := [{ kind := .definition, who := "unaccounted for", what := "lost without allowed claim or disposed of improperly", quote := "considered as unaccounted for if lost under" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s22_113 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.113»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.113», "a", some 0⟩, rules := [{ kind := .duty, who := "permittee", what := "place alcohol in locked storage and keep in packages", exc := ["required by fire code", "authorized by TTB or permit"], refs := [⟨UsLaw.Cfr.T27.«s22.91», "", none⟩], quote := "shall be placed in the storage facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.113», "b", some 1⟩, rules := [{ kind := .duty, who := "permittee receiving alcohol", what := "ascertain and account for transit losses on receipt record", refs := [⟨UsLaw.Cfr.T27.«s22.113», "c", some 2⟩], quote := "ascertain and account for any losses in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.113», "c", some 2⟩, rules := [{ kind := .procedure, who := "permittee", what := "file consignor invoice or bill in systematic filing system", quote := "Records of receipt shall consist of the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s22_114 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.114»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.114», "", none⟩, rules := [{ kind := .duty, who := "nonprofit charitable institution receiving GSA alcohol", what := "include GSA alcohol in calendar year limit and store locked", refs := [⟨UsLaw.Cfr.T27.«s22.91», "", none⟩, ⟨UsLaw.Usc.T26.«s5688», "a/2/B", some 4⟩], quote := "shall include any quantity of alcohol received" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_121 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.121», "a", some 0⟩, rules := [{ kind := .effect, who := "carrier transporting tax-free alcohol", what := "responsible for safe delivery and accountable for undelivered alcohol", quote := "responsible for the safe delivery and is" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.121», "b", some 1⟩, rules := [{ kind := .effect, who := "carrier violating tax-free alcohol law", what := "subject to provisions relating to alcohol and must pay tax", quote := "shall be required to pay the tax" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s22_122 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.122», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier discovering transit loss", what := "inform consignee immediately in writing, and notify TTB if theft", quote := "immediately inform the consignee, in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.122», "b", some 1⟩, rules := [{ kind := .duty, who := "consignee receiving shipment or loss report", what := "determine loss quantity and record on receiving document", refs := [⟨UsLaw.Cfr.T27.«s22.113», "", none⟩], quote := "consignee shall determine the quantity of tax-free" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.122», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.122», "c/1", some 3⟩, rules := [{ kind := .duty, who := "consignee", what := "file claim for allowance of entire quantity lost", cond := ["loss exceeds 1 percent", "loss is more than 5 proof gallons"], amt := "> 1 percent; > 5 proof gallons", refs := [⟨UsLaw.Cfr.T27.«s22.125», "", none⟩], quote := "consignee shall file a claim for allowance" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.122», "c/2", some 4⟩, rules := [{ kind := .duty, who := "consignee", what := "file claim for allowances of entire quantity lost", cond := ["loss due to theft or unlawful removal"], refs := [⟨UsLaw.Cfr.T27.«s22.125», "", none⟩], quote := "file a claim for allowances of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s22_123 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.123»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.123», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.123», "a/1", some 1⟩, rules := [{ kind := .duty, who := "permittee", what := "record tax-free or recovered alcohol lost on premises", when := "at end of semi-annual period", refs := [⟨UsLaw.Cfr.T27.«s22.162», "", none⟩], quote := "At the end of each semi-annual" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.123», "a/2", some 2⟩, rules := [{ kind := .duty, who := "permittee", what := "record tax-free or recovered alcohol lost on premises", when := "immediately upon discovery of casualty or theft", quote := "Immediately upon the discovery of any loss" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.123», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.123», "b/1", some 4⟩, rules := [{ kind := .duty, who := "permittee", what := "file claim for allowances of losses of tax-free alcohol", cond := ["lost quantity exceeds 1 percent", "lost quantity is more than 10 proof gallons"], amt := "> 1 percent; > 10 proof gallons", refs := [⟨UsLaw.Cfr.T27.«s22.125», "", none⟩], quote := "exceeds 1 percent of the quantity" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.123», "b/2", some 5⟩, rules := [{ kind := .duty, who := "permittee", what := "file claim for allowances of losses of tax-free alcohol", cond := ["loss due to theft or unlawful use"], refs := [⟨UsLaw.Cfr.T27.«s22.125», "", none⟩], quote := "file a claim for allowances of losses" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s22_124 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.124»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.124», "a", some 0⟩, rules := [{ kind := .permission, who := "carrier", what := "return undeliverable shipment with non-theft loss to plant", quote := "carrier may return the shipment to the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.124», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier returning alcohol", what := "inform plant proprietor in writing, and notify TTB if theft", quote := "carrier shall inform the proprietor, in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.124», "c", some 2⟩, rules := [{ kind := .duty, who := "distilled spirits plant proprietor", what := "file claim for allowance of entire quantity lost", refs := [⟨UsLaw.Cfr.T27.«s22.122», "", none⟩, ⟨UsLaw.Cfr.T27.«s22.125», "", none⟩], quote := "proprietor of the distilled spirits plant shall" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s22_125 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.125», "a", some 0⟩, rules := [{ kind := .duty, who := "claimant", what := "file loss claim on Form 2635 within 30 days", when := "within 30 days from loss ascertained", refs := [⟨UsLaw.Cfr.T27.«s22.125», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s22.125», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s22.125», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s22.125», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s22.125», "a/5", some 5⟩], quote := "shall be filed, on Form 2635" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.125», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.125», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.125», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.125», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.125», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.125», "b", some 6⟩, rules := [{ kind := .duty, who := "claimant", what := "accompany claim with carrier statement regarding transit loss", refs := [⟨UsLaw.Cfr.T27.«s22.122», "", none⟩, ⟨UsLaw.Cfr.T27.«s22.124», "", none⟩], quote := "The carriers statement regarding a loss in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.125», "c", some 7⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "require additional evidence in support of loss claim", quote := "may require additional evidence to be submitted" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s22_131 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.131»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.131», "", none⟩, rules := [{ kind := .duty, who := "person conducting tax-free alcohol recovery", what := "be qualified by permit; restore only on premises or plant", quote := "shall be qualified by the terms of" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_132 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.132»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.132», "a", some 0⟩, rules := [{ kind := .duty, who := "permittee", what := "accumulate recovered alcohol in tanks and measure before reuse", refs := [⟨UsLaw.Cfr.T27.«s22.93», "", none⟩], quote := "Recovered alcohol shall be accumulated and kept" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.132», "b", some 1⟩, rules := [{ kind := .permission, who := "permittee", what := "remove recovered alcohol from tanks for shipment to plant", quote := "Recovered alcohol may be removed from" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s22_133 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.133»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.133», "a", some 0⟩, rules := [{ kind := .duty, who := "permittee", what := "ship recovered alcohol in containers to plant for restoration", exc := ["permittee intends to redistill to original state"], quote := "shall be shipped in containers to a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.133», "b", some 1⟩, rules := [{ kind := .duty, who := "permittee", what := "label containers of recovered alcohol", refs := [⟨UsLaw.Cfr.T27.«s22.133», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s22.133», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s22.133», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s22.133», "b/4", some 5⟩], quote := "Containers shall be labeled with—" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.133», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.133», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.133», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.133», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.133», "c/1", some 7⟩, rules := [{ kind := .procedure, who := "permittee", what := "derive package identification number uniformly across same-lot packages", refs := [⟨UsLaw.Cfr.T27.«s22.133», "c/1/i", some 8⟩, ⟨UsLaw.Cfr.T27.«s22.133», "c/1/ii", some 9⟩, ⟨UsLaw.Cfr.T27.«s22.133», "c/1/iii", some 10⟩, ⟨UsLaw.Cfr.T27.«s22.133», "c/1/iv", some 11⟩], quote := "A package identification number shall apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.133», "c/1/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.133», "c/1/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.133», "c/1/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.133», "c/1/iv", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.133», "c/2", some 12⟩, rules := [{ kind := .procedure, who := "permittee", what := "mark consecutive serial number on each package beginning with 1", quote := "A consecutive serial number shall be marked" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s22_134 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.134»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.134», "", none⟩, rules := [{ kind := .duty, who := "consignor shipping alcohol to plant", what := "prepare and forward record of shipment and file copy", refs := [⟨UsLaw.Cfr.T27.«s22.161», "", none⟩], quote := "shall prepare and forward a record of" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_141 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.141»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.141», "", none⟩, rules := [{ kind := .right, who := "permittee destroying tax-free or recovered alcohol", what := "terminate liability for payment of tax", quote := "may terminate liability for payment of tax" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_142 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.142»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.142», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.142», "a/1", some 1⟩, rules := [{ kind := .permission, who := "permittee", what := "destroy tax-free or recovered alcohol", cond := ["filing notice at least 7 days prior"], refs := [⟨UsLaw.Cfr.T27.«s22.142», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s22.142», "b", some 3⟩], quote := "A permittee may destroy tax-free" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.142», "a/2", some 2⟩, rules := [{ kind := .permission, who := "permittee", what := "destroy tax-free or recovered alcohol", cond := ["furnishing notice to officer at premises"], refs := [⟨UsLaw.Cfr.T27.«s22.142», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s22.142», "b", some 3⟩], quote := "Furnishing the notice to an appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.142», "b", some 3⟩, rules := [{ kind := .duty, who := "permittee", what := "include specified details in notice", refs := [⟨UsLaw.Cfr.T27.«s22.142», "b/1", some 4⟩, ⟨UsLaw.Cfr.T27.«s22.142», "b/2", some 5⟩, ⟨UsLaw.Cfr.T27.«s22.142», "b/3", some 6⟩], quote := "The notice of intention to destroy" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.142», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.142», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.142», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.142», "c", some 7⟩, rules := [{ kind := .permission, who := "permittee", what := "destroy spirits in manner stated in notice", cond := ["officer has not supervised or advised contrary"], when := "by date and time in notice", refs := [⟨UsLaw.Cfr.T27.«s22.142», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s22.142», "b", some 3⟩], quote := "the spirits may be destroyed in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.142», "d", some 8⟩, rules := [{ kind := .duty, who := "permittee", what := "annotate notice and maintain with required records", cond := ["unsupervised by a TTB officer"], when := "following the destruction", refs := [⟨UsLaw.Cfr.T27.«s22.161», "", none⟩], quote := "the permittee shall annotate a copy" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.310», "a", some 0⟩, rules := [{ kind := .duty, who := "person intending drawback claim", what := "keep permanent records at business premises and make available for inspection", quote := "shall keep permanent records of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.310», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.310», "b/1", some 2⟩, rules := [{ kind := .duty, who := "person intending drawback claim", what := "maintain records showing name, description, quantity, and formula number", quote := "name, description, quantity, and formula" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.310», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person intending drawback claim", what := "maintain records showing alcohol content of each article", quote := "alcohol content of each such article" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.310», "b/3", some 4⟩, rules := [{ kind := .duty, who := "person intending drawback claim", what := "maintain records showing manufacturer, shipper, and entry date", quote := "Name and address of the manufacturer" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.310», "b/4", some 5⟩, rules := [{ kind := .duty, who := "person intending drawback claim", what := "maintain records showing evidence of taxpayment under paragraph (e)", refs := [⟨UsLaw.Cfr.T27.«s26.310», "e", some 8⟩], quote := "Evidence of taxpayment of distilled spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.310», "c", some 6⟩, rules := [{ kind := .effect, who := "drawback claimant", what := "no particular form of record is prescribed", quote := "No particular form of record is" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.310», "d", some 7⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "maintain evidence of taxpayment to support claim data", quote := "Evidence of taxpayment of eligible articles" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.310», "e", some 8⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "retain records, commercial invoices, shipping documents, and bills of lading", when := "not less than three years", quote := "retain for a period of not" },
+        { kind := .duty, who := "manufacturer of eligible articles", what := "retain copy of returned approved formula", when := "not less than three years", quote := "copy of each approved formula returned" },
+        { kind := .duty, who := "drawback claimant", what := "keep records, forms, and formulas available during regular business hours", quote := "readily available during regular business hours" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s22_151 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.151»,
+noncomputable def c_s26_311 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.311»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.151», "", none⟩, rules := [{ kind := .permission, who := "permittee", what := "return spirits to any distilled spirits plant", cond := ["consignee consents to the shipment"], quote := "return the spirits to any distilled" },
-        { kind := .duty, who := "consignor", what := "prepare record of shipment as prescribed in 22.134", refs := [⟨UsLaw.Cfr.T27.«s22.134», "", none⟩], quote := "prepare a record of shipment in" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.311», "", none⟩, rules := [{ kind := .effect, who := "subpart provisions", what := "apply only to liquor bottles of 200 ml or more capacity", exc := ["expressly applied to bottles under 200 ml"], quote := "apply only to liquor bottles having" }] }],
     worded := [none] }
 
-noncomputable def c_s22_152 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.152»,
+noncomputable def c_s26_312 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.312»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.152», "a", some 0⟩, rules := [{ kind := .permission, who := "permittee", what := "reconsign alcohol to permittee or return", cond := ["unsuitable, shipped in error, or rejected"], quote := "Tax-free alcohol may be reconsigned" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.152», "b", some 1⟩, rules := [{ kind := .duty, who := "consignor", what := "cancel initial record and prepare new record of shipment", cond := ["shipment is to another permittee"], when := "in case of reconsignment", quote := "cancel the initial record of shipment" },
-        { kind := .duty, who := "consignor", what := "annotate new record of shipment Reconsignment", when := "in case of reconsignment", quote := "shall be annotated “Reconsignment.”" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.312», "", none⟩, rules := [{ kind := .duty, who := "person bringing distilled spirits into US", what := "use liquor bottles conforming to standards of fill in 5.47 or 5.47a", scope := "containers of 1 gallon or less", quote := "shall be in liquor bottles, including" },
+        { kind := .permission, who := "person bringing empty bottles into US", what := "bring empty conforming liquor bottles into US for packaging distilled spirits", quote := "Empty liquor bottles, including liquor bottles" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_314 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.314»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.314», "a", some 0⟩, rules := [{ kind := .permission, who := "importer or bottler", what := "bring distinctive liquor bottles into US from Puerto Rico or Virgin Islands", quote := "may be brought into the United" },
+        { kind := .duty, who := "importer", what := "submit TTB Form 5100.31 for approval prior to bringing filled bottles", quote := "importer shall submit TTB Form 5100.31" },
+        { kind := .duty, who := "bottler", what := "obtain approval on TTB Form 5100.31 prior to using empty bottles", quote := "bottler shall obtain approval on TTB" },
+        { kind := .duty, who := "importer or bottler", what := "certify total capacity of sample bottle on each copy of form", quote := "shall certify as to the total" },
+        { kind := .duty, who := "applicant", what := "affix legible front and back photographs and labels to form", quote := "applicant shall affix a readily legible" },
+        { kind := .prohibition, who := "applicant", what := "submit actual bottle or authentic model", exc := ["specifically requested to do so"], quote := "applicant shall not submit an actual" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.314», "b/1", some 2⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "approve properly submitted Form 5100.31 if bottles meet five criteria", quote := "shall be approved provided such bottles" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.314», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.314», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.314», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.314», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.314», "b/1/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.314», "b/2", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "keep copy of approved form and photographs on file at premises", quote := "applicant shall keep a copy of" },
+        { kind := .duty, who := "appropriate TTB officer", what := "notify applicant of decision and reasons if Form 5100.31 is disapproved", quote := "applicant shall be notified of the" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s26_316 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.316»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.316», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "disapprove any bottle determined to be deceptive for use as liquor bottle", quote := "authorized to disapprove any bottle, including" },
+        { kind := .prohibition, who := "any person", what := "bring disapproved bottles into US from Virgin Islands or Puerto Rico", quote := "Disapproved bottles may not be brought" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_317 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.317»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.317», "", none⟩, rules := [{ kind := .permission, who := "any person", what := "bring empty liquor bottles into US and furnish to dealers for display", cond := ["marked to show display purpose"], quote := "Empty liquor bottles may be brought" },
+        { kind := .duty, who := "any person", what := "ensure paper strip sealing bottle is solid color without design or printing", exc := ["design formed entirely of specified legend"], quote := "paper strip used to seal the" },
+        { kind := .duty, who := "any person", what := "keep records of receipt and disposition of display bottles", quote := "Records shall be kept of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_318 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.318»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.318», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "bring filled nonconforming liquor bottles into US", exc := ["exception provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T27.«s26.318», "b", some 1⟩], quote := "may not be brought into the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.318», "b", some 1⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "authorize bringing nonconforming liquor bottles into US", cond := ["unintentional error", "not deceptive", "revenue not jeopardized"], refs := [⟨UsLaw.Cfr.T27.«s26.316», "", none⟩], quote := "may, in nonrecurring cases, authorize" },
+        { kind := .duty, who := "person bringing bottles under authorization", what := "maintain proof of authorization for three years and make available", when := "not less than three years", quote := "must maintain for not less than" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s22_153 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.153»,
+noncomputable def c_s26_319 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.319»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.153», "", none⟩, rules := [{ kind := .permission, who := "former permittee", what := "lawfully possess tax-free alcohol for disposal", when := "60 days following revocation date", quote := "may be lawfully possessed by the" },
-        { kind := .effect, who := "tax-free or recovered alcohol", what := "subject to seizure and forfeiture", exc := ["disposed of within specified 60-day period"], quote := "is subject to seizure and forfeiture." }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.319», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "authorize importer to receive assembled liquor bottles", refs := [⟨UsLaw.Cfr.T27.«s31.203», "", none⟩], quote := "may pursuant to letterhead application, authorize" },
+        { kind := .permission, who := "importer", what := "store received used liquor bottles pending return to Puerto Rico or Virgin Islands", quote := "may be stored at any suitable" },
+        { kind := .duty, who := "importer", what := "keep records of receipt and disposition of used liquor bottles", quote := "Records shall be kept of the" }] }],
     worded := [none] }
 
-noncomputable def c_s22_154 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.154»,
+noncomputable def c_s26_331 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.331»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.154», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.154», "a/1", some 1⟩, rules := [{ kind := .permission, who := "permittee", what := "return alcohol to distilled spirits plant", when := "upon discontinuance of use", refs := [⟨UsLaw.Cfr.T27.«s22.151», "", none⟩], quote := "Returning the spirits to a distilled" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.154», "a/2", some 2⟩, rules := [{ kind := .permission, who := "permittee", what := "destroy tax-free alcohol", when := "upon discontinuance of use", refs := [⟨UsLaw.Cfr.T27.«s22.142», "", none⟩], quote := "Destruction, as provided in § 22.142" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.154», "a/3", some 3⟩, rules := [{ kind := .permission, who := "permittee", what := "ship alcohol to another permittee", when := "upon discontinuance of use", refs := [⟨UsLaw.Cfr.T27.«s22.155», "", none⟩], quote := "Shipping to another permittee, in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.154», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.154», "b/1", some 5⟩, rules := [{ kind := .permission, who := "permittee", what := "ship recovered alcohol to spirits plant", when := "upon permanent discontinuance of use", refs := [⟨UsLaw.Cfr.T27.«s22.133», "", none⟩], quote := "Shipment to a distilled spirits plant" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.154», "b/2", some 6⟩, rules := [{ kind := .permission, who := "permittee", what := "destroy recovered tax-free alcohol", when := "upon permanent discontinuance of use", refs := [⟨UsLaw.Cfr.T27.«s22.142», "", none⟩], quote := "Destruction, as provided in § 22.142" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.154», "b/3", some 7⟩, rules := [{ kind := .permission, who := "permittee", what := "dispose of recovered alcohol by approved method", cond := ["application filed with appropriate TTB officer"], when := "upon permanent discontinuance of use", quote := "any other approved method" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.331», "a", some 0⟩, rules := [{ kind := .duty, who := "person desiring alternate method", what := "file application with appropriate TTB officer", quote := "shall file application with the appropriate" },
+        { kind := .duty, who := "applicant", what := "submit separate application for each place of business", cond := ["several places of business"], quote := "separate application shall be submitted for" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.331», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "specify name, address, and permit number in application", quote := "Specify the name, address, and" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.331», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "state purpose in application", quote := "State the purpose for which filed" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.331», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "describe alternate method or procedure and set forth reasons", quote := "Specifically describe the alternate method or" },
+        { kind := .prohibition, who := "appropriate TTB officer", what := "authorize alternate method relating to assessment, payment, or collection of tax", quote := "No alternate method or procedure relating" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.331», "b", some 4⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "determine whether approval would unduly hinder administration or jeopardize revenue", quote := "appropriate TTB officer shall determine whether" },
+        { kind := .power, who := "appropriate TTB officer", what := "approve alternate method or procedure upon making three findings", quote := "may approve the alternate method or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.331», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.331», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.331», "b/3", some 7⟩, rules := [{ kind := .prohibition, who := "any person", what := "use alternate method or procedure until approval has been received", quote := "No alternate method or procedure shall" },
+        { kind := .power, who := "appropriate TTB officer", what := "withdraw authorization for alternate method if revenue jeopardized or administration hindered", quote := "Authorization for the alternate method or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s22_155 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.155»,
+noncomputable def c_s26_35 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.35»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.155», "a", some 0⟩, rules := [{ kind := .permission, who := "permittee", what := "dispose of tax-free alcohol to another permittee", cond := ["notice filed with appropriate TTB officer", "quantity does not exceed 10 proof gallons"], when := "in case of an emergency", quote := "dispose of tax-free alcohol to another" },
-        { kind := .power, who := "appropriate TTB officer", what := "verbally approve disposals exceeding 10 proof gallons", when := "medical emergency or disaster", quote := "authorized to verbally approve, with the" },
-        { kind := .duty, who := "permittee", what := "dispose of alcohol in original unopened containers", quote := "shall be in original unopened containers." },
-        { kind := .duty, who := "consignor", what := "prepare record of shipment as prescribed in 22.134", refs := [⟨UsLaw.Cfr.T27.«s22.134», "", none⟩], quote := "prepare a record of shipment in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.155», "b", some 1⟩, rules := [{ kind := .duty, who := "permittee", what := "include specified emergency details in notice", refs := [⟨UsLaw.Cfr.T27.«s22.155», "a", some 0⟩], quote := "The notice required by this section" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.155», "c", some 2⟩, rules := [{ kind := .prohibition, who := "consignor permittee", what := "receive remuneration for emergency tax-free alcohol", refs := [⟨UsLaw.Cfr.T27.«s22.155», "a", some 0⟩], quote := "consignor permittee may not receive remuneration" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.35», "a", some 0⟩, rules := [{ kind := .effect, who := "liquors from Puerto Rico", what := "subject to tax equal to US domestic internal revenue tax", exc := ["/us/cfr/t27/s26.36 applies"], refs := [⟨UsLaw.Cfr.T27.«s26.36», "", none⟩], quote := "subject to a tax equal to" },
+        { kind := .effect, who := "articles from Puerto Rico", what := "subject to tax on liquors contained at domestic rates", exc := ["/us/cfr/t27/s26.36 applies"], refs := [⟨UsLaw.Cfr.T27.«s26.36», "", none⟩], quote := "subject to tax on the liquors" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.35», "b", some 1⟩, rules := [{ kind := .duty, who := "United States", what := "deposit distilled spirits excise taxes into Treasury of Puerto Rico", cond := ["alcoholic content is at least 92% rum"], amt := "$10.50 per proof gallon", refs := [⟨UsLaw.Usc.T26.«s5001», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s5010», "", none⟩], quote := "deposited into the Treasury of Puerto" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.35», "c", some 2⟩, rules := [{ kind := .prohibition, who := "United States", what := "deposit excise taxes into Puerto Rico Treasury if disparate subsidy provided", exc := ["product described in 26 USC 7652(c)"], refs := [⟨UsLaw.Usc.T26.«s7652», "c", some 10⟩], quote := "no excise taxes shall be deposited" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s22_161 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.161»,
+noncomputable def c_s26_36 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.36»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.161», "a", some 0⟩, rules := [{ kind := .duty, who := "qualified persons", what := "keep accurate records of specified operations", quote := "shall keep accurate records of all" },
-        { kind := .duty, who := "qualified persons", what := "keep records current at all times", quote := "Records shall be kept current at" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.161», "b", some 1⟩, rules := [{ kind := .definition, who := "records of receipt and shipment", what := "invoice, bill or bill of lading, or other document", quote := "shall consist of the consignor's or" },
-        { kind := .duty, who := "qualified persons", what := "record only quantity of tax-free alcohol actually received", quote := "shall record only the quantity of" },
-        { kind := .effect, who := "losses in transit", what := "not considered as received", quote := "Losses in transit shall not be" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.161», "c", some 2⟩, rules := [{ kind := .definition, who := "used", what := "permanently removed from supply storeroom, compartment, or tank", quote := "shall be considered as “used” when" },
-        { kind := .duty, who := "permittee", what := "identify alcohol by quantity, proof, and removal purpose", quote := "shall identify the tax-free alcohol by" },
-        { kind := .duty, who := "permittee", what := "list separately tax-free, recovered, and GSA alcohol usage", quote := "record shall list separately, the usage" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.161», "d", some 3⟩, rules := [{ kind := .definition, who := "records of destruction", what := "copy of notice prescribed in § 22.141", refs := [⟨UsLaw.Cfr.T27.«s22.141», "", none⟩], quote := "Records of destruction shall consist of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.161», "e", some 4⟩, rules := [{ kind := .definition, who := "claims", what := "Forms 2635 (5620.8) and supporting data", quote := "Claims for allowance of losses of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T27.«s26.36», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "bring industrial spirits, denatured spirits, products into United States", scope := "Puerto Rico", refs := [⟨UsLaw.Usc.T26.«s5001», "", none⟩, ⟨UsLaw.Usc.T26.«s7652», "", none⟩], quote := "may be brought into the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.36», "b", some 1⟩, rules := [{ kind := .permission, who := "distiller of industrial spirits", what := "ship industrial spirits to permitted tax-free alcohol user", cond := ["registers and files bond under part 19", "recipient holds part 22 permit"], quote := "may ship industrial spirits to a tax-free" },
+        { kind := .duty, who := "distiller of industrial spirits", what := "make shipments in accordance with parts 19 and 22", quote := "shipments shall be made in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.36», "c", some 2⟩, rules := [{ kind := .permission, who := "distiller", what := "ship completely denatured alcohol to anyone in United States", cond := ["registers and bonds under part 19", "denatures under parts 19 and 21"], quote := "may ship completely denatured alcohol to anyone" },
+        { kind := .permission, who := "distiller", what := "ship specially denatured spirits to permitted dealer or user", cond := ["registers and bonds under part 19", "denatures under parts 19 and 21", "recipient holds part 20 permit"], quote := "may ship specially denatured spirits to a dealer" },
+        { kind := .duty, who := "distiller", what := "make shipments in accordance with parts 19, 20, and subpart Ia", quote := "These shipments shall be made in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.36», "d/1", some 4⟩, rules := [{ kind := .permission, who := "person in Puerto Rico", what := "ship products made with completely denatured alcohol to United States", cond := ["manufactures in accordance with part 20"], quote := "may ship those products to the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.36», "d/2", some 5⟩, rules := [{ kind := .permission, who := "person in Puerto Rico", what := "ship products made with specially denatured spirits to United States", cond := ["obtains part 20 permit", "complies with part 20 and subpart Ia"], quote := "may ship those products to the United States" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5] }
 
-noncomputable def c_s22_162 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.162»,
+noncomputable def c_s26_36c : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.36c»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.162», "", none⟩, rules := [{ kind := .duty, who := "permittee", what := "take semi-annual physical inventory of alcohol", quote := "shall take a physical inventory of" },
-        { kind := .permission, who := "permittee", what := "record inventories separately or in record of usage", quote := "inventories may be recorded separately or" },
-        { kind := .duty, who := "permittee", what := "file claim for allowance of loss", cond := ["inventory results in excess loss"], quote := "shall file a claim for allowance" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.36c», "", none⟩, rules := [{ kind := .permission, who := "person", what := "bring bulk distilled spirits into United States without tax payment", cond := ["for transfer to qualified distilled spirits plant"], scope := "Puerto Rico to US", quote := "Bulk distilled spirits may be brought into" }] }],
     worded := [none] }
 
-noncomputable def c_s22_163 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.163»,
+noncomputable def c_s26_37 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.37»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.163», "", none⟩, rules := [{ kind := .duty, who := "person conducting recorded operation", what := "enter operation in records on same day", quote := "shall enter that operation in the" },
-        { kind := .permission, who := "permittee", what := "defer daily posting of records to normal cycle", cond := ["supporting records prepared", "no revenue jeopardy"], quote := "posting of records may be deferred" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.37», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officers", what := "collect internal revenue taxes on liquors and taxable articles", quote := "are authorized to collect internal revenue taxes" }] }],
     worded := [none] }
 
-noncomputable def c_s22_164 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.164»,
+noncomputable def c_s26_38 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.38»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.164», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.164», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "retain records and claim copies 3 years", when := "period may be extended 3 years", quote := "Keep on file all records and" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.164», "b", some 1⟩, rules := [{ kind := .duty, who := "person required to maintain records", what := "maintain all records at permit premises", exc := ["central location kept by eligible jurisdiction"], quote := "Maintain all records at the permit" }] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T27.«s26.38», "", none⟩, rules := [{ kind := .duty, who := "person", what := "conform distilled spirits containers to subpart P requirements", cond := ["capacity not more than 1 gallon"], amt := "<= 1 gallon", scope := "Puerto Rico to US", quote := "shall conform to the requirements of subpart" }] }],
+    worded := [none] }
 
-noncomputable def c_s22_165 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.165»,
+noncomputable def c_s26_39 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.39»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.165», "a", some 0⟩, rules := [{ kind := .permission, who := "permittee", what := "record, copy, or reproduce required records", quote := "Permittees may record, copy, or reproduce" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.165», "b", some 1⟩, rules := [{ kind := .duty, who := "permittee", what := "preserve reproduced records in conveniently accessible files", when := "records are reproduced under this section", quote := "reproduced records shall be preserved in" },
-        { kind := .duty, who := "permittee", what := "provide for examining, viewing, and using reproduced records", when := "records are reproduced under this section", quote := "provisions shall be made for examining," },
-        { kind := .effect, who := "reproduced records", what := "treated for all purposes as original record", quote := "treated and considered for all purposes" },
-        { kind := .definition, who := "original record", what := "record required by part to be maintained", quote := "“original record” means the record required" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.39», "", none⟩, rules := [{ kind := .duty, who := "person", what := "conform bottle labels to FAA Act and implementing regulations", quote := "All labels affixed to bottles of liquors" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_40 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.40», "", none⟩, rules := [{ kind := .duty, who := "distiller, rectifier, or bottler", what := "serially number each container filled for shipment to United States", quote := "shall serially number each case, barrel, cask" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.40», "a", some 0⟩, rules := [{ kind := .duty, who := "distiller, rectifier, or bottler", what := "print, stamp, or stencil name on container", quote := "The name of the distiller, rectifier, or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.40», "b", some 1⟩, rules := [{ kind := .duty, who := "distiller, rectifier, or bottler", what := "print, stamp, or stencil brand name and kind", quote := "The brand name and kind of liquor" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.40», "c", some 2⟩, rules := [{ kind := .duty, who := "distiller, rectifier, or bottler", what := "print, stamp, or stencil wine and proof gallons or metric contents", quote := "The wine and proof gallon contents; or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.40», "d", some 3⟩, rules := [{ kind := .duty, who := "distiller, rectifier, or bottler", what := "print, stamp, or stencil permit serial number prefixed on barrels or casks", quote := "serial number of the permit to ship" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.40», "e", some 4⟩, rules := [{ kind := .duty, who := "distiller, rectifier, or bottler", what := "print, stamp, or stencil TTB Form 5110.31 serial number on bulk containers", quote := "serial number of the application and permit" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s26_41 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.41», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "remove, obscure, or obliterate marks, brands, and serial numbers", exc := ["contents have been removed"], quote := "shall not be removed or obscured or" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_43 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.43», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "require submission of liquor and article samples for analysis", quote := "may require samples of liquors and articles" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_44 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.44», "", none⟩, rules := [{ kind := .duty, who := "person bringing liquors into United States", what := "register and keep records as liquor dealer under part 31", cond := ["sells or offers for sale such liquors"], scope := "Puerto Rico to US", quote := "must register and keep records as a wholesale" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_45 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.45», "", none⟩, rules := [{ kind := .effect, who := "sale of warehouse receipts for distilled spirits", what := "deemed equivalent to sale of distilled spirits", quote := "is equivalent to the sale of distilled" },
+        { kind := .duty, who := "person bringing distilled spirits into United States", what := "register and keep records as liquor dealer where receipts sold", cond := ["sells or offers warehouse receipts"], scope := "Puerto Rico to US", quote := "must register and keep records as a dealer" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_50 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.50», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "submit formulas on TTB Form 5110.38 for distilled spirits", exc := ["exempt from tax under § 26.36"], scope := "Puerto Rico to US", refs := [⟨UsLaw.Cfr.T27.«s26.36», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.54», "", none⟩], quote := "formulas are required by part 5 of" },
+        { kind := .duty, who := "person", what := "include statement in formula if spirits transfer under 26 USC 5232", refs := [⟨UsLaw.Usc.T26.«s5232», "", none⟩], quote := "the formula shall include a statement to" },
+        { kind := .duty, who := "person", what := "state country of origin on formula if containing non-Puerto Rico liquors", quote := "the country of origin for each such liquor" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.50», "b", some 1⟩, rules := [{ kind := .duty, who := "persons in Puerto Rico", what := "comply with formula requirements of part 24 for wine shipments", quote := "Persons in Puerto Rico who ship wine" },
+        { kind := .duty, who := "persons in Puerto Rico", what := "state country of origin on formula for non-Puerto Rico liquors", quote := "the country of origin for each such liquor" },
+        { kind := .duty, who := "persons in Puerto Rico", what := "submit wine formulas on TTB Form 698 Supplemental", refs := [⟨UsLaw.Cfr.T27.«s26.54», "", none⟩], quote := "All formulas required by this paragraph shall" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s22_171 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.171»,
+noncomputable def c_s26_50a : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.50a»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.171», "a", some 0⟩, rules := [{ kind := .permission, who := "United States or Government agencies", what := "withdraw tax-free spirits for nonbeverage purposes", refs := [⟨UsLaw.Usc.T26.«s5214», "a/2", some 5⟩], quote := "may withdraw tax-free spirits for nonbeverage" },
-        { kind := .duty, who := "United States or Government agencies", what := "obtain permit to procure spirits from TTB", when := "before any tax-free spirits withdrawn", quote := "permit to procure the spirits shall" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.171», "b", some 1⟩, rules := [{ kind := .other, who := "United States or Government agency", what := "withdrawal of imported spirits covered by part 27", quote := "subpart M of 27 CFR part" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s22_172 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.172»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.172», "a", some 0⟩, rules := [{ kind := .effect, who := "permit on Form 1444", what := "remains valid and regulated as Form 5150.33", refs := [⟨UsLaw.Cfr.T27.«s22.172», "b", some 1⟩], quote := "Form 1444 shall remain valid" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.172», "b", some 1⟩, rules := [{ kind := .duty, who := "Government agency", what := "apply for procurement permit on Form 5150.33", quote := "apply for a permit to obtain" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.172», "c", some 2⟩, rules := [{ kind := .permission, who := "Government agency", what := "specify single permit or apply by location", refs := [⟨UsLaw.Cfr.T27.«s22.172», "b", some 1⟩], quote := "specify on its application for a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.172», "d", some 3⟩, rules := [{ kind := .duty, who := "Government agency", what := "sign permit application and furnish authorization evidence", refs := [⟨UsLaw.Cfr.T27.«s22.172», "b", some 1⟩], quote := "application for a permit shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.172», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Government agency", what := "use tax-free spirits for non-Government purposes", quote := "may not be used for non-Government" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s22_173 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.173»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.173», "", none⟩, rules := [{ kind := .duty, who := "Government agency", what := "retain original permit Form 5150.33 on file", quote := "retain the original of its permit," },
-        { kind := .duty, who := "Government agency", what := "forward photocopy of permit with initial purchase order", when := "placing an initial order with vendor", quote := "forward a photocopy of its permit" },
-        { kind := .duty, who := "agency holding single multi-location permit", what := "attach list of authorized procurement locations to permit", quote := "photocopy of the permit shall contain" },
-        { kind := .permission, who := "Government agency", what := "include only permit number on subsequent purchase orders", when := "subsequent purchases from same vendor", quote := "subsequent purchases from the same vendor" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_174 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.174»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.174», "", none⟩, rules := [{ kind := .duty, who := "Government agency representative", what := "inspect shipment for any loss or deficiency", when := "on receipt of tax-free spirits shipment", quote := "shall inspect the shipment for any" },
-        { kind := .duty, who := "Government agency", what := "annotate receiving document and forward copy to TTB", when := "in case of loss or deficiency", quote := "annotate the receiving document and forward" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_175 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.175»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.175», "", none⟩, rules := [{ kind := .duty, who := "Government agency", what := "return permit to appropriate TTB officer for cancellation", when := "agency no longer intends to procure", quote := "permit shall be returned to the" },
-        { kind := .duty, who := "vendor", what := "return all permit photocopies to agency for destruction", when := "agency no longer intends to procure", quote := "All photocopies of the permit furnished" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_176 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.176»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.176», "", none⟩, rules := [{ kind := .permission, who := "Government agency", what := "dispose of excess tax-free spirits", when := "at discontinuance of use", quote := "may dispose of any excess tax-free" },
-        { kind := .prohibition, who := "Government agency", what := "dispose of tax-free spirits to general public", quote := "may not be disposed of to" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_2 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.2», "", none⟩, rules := [{ kind := .effect, who := "anyone", what := "applies to the several States and the District of Columbia", quote := "applies to the several States of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_20 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.20», "", none⟩, rules := [{ kind := .effect, who := "appropriate TTB officers", what := "regulatory authorities of the Administrator in part 22 are delegated", quote := "authorities of the Administrator contained in this part are delegated" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_21 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.21», "a", some 0⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "prescribe all forms required by this part", quote := "is authorized to prescribe all forms" },
-        { kind := .duty, who := "any person", what := "furnish all information called for on forms and regulations", quote := "All of the information called for" },
-        { kind := .procedure, who := "any person", what := "file form in accordance with its instructions", quote := "The form will be filed in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.21», "b", some 1⟩, rules := [{ kind := .effect, who := "prescribed forms", what := "are available online or by mail request", quote := "Forms prescribed by this part are available" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s22_22 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.22», "a", some 0⟩, rules := [{ kind := .permission, who := "permittee", what := "use alternate method or procedure in lieu of prescribed method", cond := ["approved by appropriate TTB officer"], refs := [⟨UsLaw.Cfr.T27.«s22.22», "a/i", some 1⟩, ⟨UsLaw.Cfr.T27.«s22.22», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T27.«s22.22», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T27.«s22.22», "a/iv", some 4⟩], quote := "may use an alternate method or procedure" },
-        { kind := .permission, who := "permittee", what := "apply to appropriate TTB officer for alternate method", quote := "wishing to use an alternate method or" },
-        { kind := .duty, who := "permittee", what := "describe proposed method and set forth reasons for use", quote := "The permittee shall describe the proposed" },
-        { kind := .power, who := "appropriate TTB officer", what := "approve alternate method or procedure", cond := ["applicant shows good cause", "consistent with purpose and provides equal security", "not contrary to law", "no government cost increase and no hindrance"], refs := [⟨UsLaw.Cfr.T27.«s22.22», "a/i", some 1⟩, ⟨UsLaw.Cfr.T27.«s22.22», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T27.«s22.22», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T27.«s22.22», "a/iv", some 4⟩], quote := "may approve the use of an alternate" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.22», "a/i", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.22», "a/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.22», "a/iii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.22», "a/iv", some 4⟩, rules := [{ kind := .prohibition, who := "appropriate TTB officer", what := "authorize alternate method relating to giving a bond", quote := "will not authorize an alternate method or" },
-        { kind := .prohibition, who := "permittee", what := "employ alternate method until approved", quote := "may not employ an alternate method or" },
-        { kind := .duty, who := "permittee", what := "comply with terms of approved application during authorization", quote := "comply with the terms of the approved" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.22», "b", some 5⟩, rules := [{ kind := .permission, who := "permittee", what := "apply for variation from construction, equipment, operations requirements", when := "emergency exists", quote := "may apply to the appropriate TTB officer" },
-        { kind := .duty, who := "permittee", what := "describe proposed variation and set forth reasons", quote := "The permittee shall describe the proposed variation" },
-        { kind := .power, who := "appropriate TTB officer", what := "approve emergency variation from requirements", cond := ["emergency exists", "variation necessary", "affords same security and protection", "does not hinder administration", "not contrary to law"], refs := [⟨UsLaw.Cfr.T27.«s22.22», "b/i", some 6⟩, ⟨UsLaw.Cfr.T27.«s22.22», "b/ii", some 7⟩, ⟨UsLaw.Cfr.T27.«s22.22», "b/iii", some 8⟩, ⟨UsLaw.Cfr.T27.«s22.22», "b/iv", some 9⟩, ⟨UsLaw.Cfr.T27.«s22.22», "b/v", some 10⟩], quote := "may approve an emergency variation from" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.22», "b/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.22», "b/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.22», "b/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.22», "b/iv", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.22», "b/v", some 10⟩, rules := [{ kind := .prohibition, who := "permittee", what := "employ emergency variation until approved", quote := "may not employ an emergency variation from" },
-        { kind := .effect, who := "approval of variations", what := "conditioned upon compliance with approval conditions and limitations", quote := "conditioned upon compliance with the conditions" },
-        { kind := .effect, who := "authority for variation", what := "automatically terminated upon failure to comply in good faith", quote := "authority for the variation from requirements" },
-        { kind := .duty, who := "permittee", what := "comply with prescribed requirements upon termination of variation", cond := ["failure to comply with approval"], quote := "required to comply with prescribed requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.22», "c", some 11⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "withdraw approval for alternate method or emergency variation", cond := ["revenue is jeopardized or administration hindered"], refs := [⟨UsLaw.Cfr.T27.«s22.22», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s22.22», "b", some 5⟩], quote := "may withdraw approval for an alternate method" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s22_23 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.23», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "allow claims for losses of tax-free alcohol", quote := "authorized to allow claims for losses" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_24 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.24», "a", some 0⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "issue permits on Form 5150.33 for governmental withdrawals", refs := [⟨UsLaw.Cfr.T27.«s22.172», "", none⟩], quote := "shall issue permits on Form 5150.33" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.24», "b", some 1⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "issue permit Form 5150.9 to withdraw and use tax-free alcohol", quote := "shall issue the permit to withdraw and" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s22_25 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.25», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "enter premises during business or operating hours to inspect records", quote := "may enter, during business hours or at" },
-        { kind := .power, who := "appropriate TTB officer", what := "inspect and take samples of tax-free alcohol", quote := "may also inspect and take samples" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_26 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.26», "a", some 0⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "detain container believed to involve unlawful tax-free alcohol", quote := "may detain any container containing, or supposed" },
-        { kind := .duty, who := "appropriate TTB officer", what := "hold detained container at safe place pending forfeiture determination", quote := "shall hold the container at a safe" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.26», "b", some 1⟩, rules := [{ kind := .effect, who := "summary detention", what := "may not exceed 72 hours without process or intervention", amt := "72 hours", quote := "Summary detention may not exceed 72 hours" },
-        { kind := .permission, who := "possessor of container", what := "prepare waiver of 72-hour limitation to keep container on premises", amt := "72 hours", quote := "may prepare a waiver of the 72" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s22_3 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.3», "", none⟩, rules := [{ kind := .other, who := "anyone", what := "lists regulations related to part 22", quote := "Regulations related to this part are listed" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_31 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.31», "", none⟩, rules := [{ kind := .effect, who := "unlawful tax-free alcohol", what := "subject to taxable alcohol laws including payment of tax", quote := "is subject to all provisions of law" },
-        { kind := .duty, who := "person removing, selling, transporting, or using unlawful alcohol", what := "pay distilled spirits tax on the alcohol", quote := "shall be required to pay the distilled" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_33 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.33», "a", some 0⟩, rules := [{ kind := .duty, who := "person emptying package", what := "immediately destroy or obliterate marks, brands, and labels", quote := "shall immediately destroy or obliterate the marks" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.33», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "destroy or obliterate marks, brands, or labels before emptying", quote := "may not destroy or obliterate the marks" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s22_35 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.35», "a", some 0⟩, rules := [{ kind := .duty, who := "permittee or authorized person", what := "insert perjury declaration and sign document", refs := [⟨UsLaw.Cfr.T27.«s22.35», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s22.35», "a/2", some 2⟩], quote := "the permittee or other authorized person shall" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.35», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.35», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.35», "b", some 3⟩, rules := [{ kind := .duty, who := "permittee or authorized person", what := "sign required document already bearing perjury declaration", quote := "shall sign the document" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s22_36 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.36», "", none⟩, rules := [{ kind := .duty, who := "permittee or other person", what := "keep returned qualifying documents readily available for inspection during business hours", exc := ["otherwise provided"], quote := "shall except as otherwise provided, be kept" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_41 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.41», "a", some 0⟩, rules := [{ kind := .duty, who := "person desiring to withdraw and use tax-free alcohol", what := "file application Form 5150.22 and obtain permit Form 5150.9", exc := ["previously qualified permittees on effective date"], when := "before commencing business", quote := "shall, before commencing business, file an application" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.41», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "file applications and supporting documents with appropriate TTB officer", quote := "shall be filed with the appropriate TTB" },
-        { kind := .effect, who := "supporting documents", what := "considered part of application", quote := "are considered a part of the application" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.41», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "accompany application with evidence of signatory authority", quote := "shall be accompanied by evidence establishing the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.41», "b/2", some 3⟩, rules := [{ kind := .permission, who := "State, political subdivision, or DC", what := "specify desire for single permit covering multiple institutions", quote := "may specify in the application that it" },
-        { kind := .duty, who := "State, political subdivision, or DC", what := "show distribution and accounting method for tax-free alcohol", cond := ["single permit requested for multiple institutions"], quote := "shall clearly show the method of distributing" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s22_42 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.42», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "include specified application data on Form 5150.22", exc := ["waived under § 22.43"], refs := [⟨UsLaw.Cfr.T27.«s22.42», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/5", some 5⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/6", some 6⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/7", some 7⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/8", some 8⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/9", some 9⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/10", some 10⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/11", some 11⟩, ⟨UsLaw.Cfr.T27.«s22.43», "", none⟩], quote := "each application on Form 5150.22 shall" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.42», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.42», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.42», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.42», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.42», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.42», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.42», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.42», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.42», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.42», "a/10", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.42», "a/11", some 11⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "require additional information to establish permit entitlement and officer background", refs := [⟨UsLaw.Cfr.T27.«s22.45», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s22.45», "c", some 5⟩], quote := "as the appropriate TTB officer may require" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.42», "b", some 12⟩, rules := [{ kind := .permission, who := "applicant", what := "incorporate required information by reference if already on file", refs := [⟨UsLaw.Cfr.T27.«s22.42», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/5", some 5⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/6", some 6⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/7", some 7⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/8", some 8⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/9", some 9⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/10", some 10⟩], quote := "may incorporate this information by reference by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s22_43 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.43», "a", some 0⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "waive detailed application requirements for States, DC, or low-risk applicants", refs := [⟨UsLaw.Cfr.T27.«s22.43», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s22.43», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/6", some 6⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/8", some 8⟩], quote := "may waive detailed application and supporting data" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.43», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.43», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.43», "b", some 3⟩, rules := [{ kind := .effect, who := "application waiver", what := "terminates upon amended permit application if justifying conditions end", exc := ["States, political subdivisions, or DC"], quote := "waiver provided for in this section will" },
-        { kind := .duty, who := "permittee", what := "furnish information on previously waived items upon waiver termination", quote := "the permittee will furnish the information in" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s22_44 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.44», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "disapprove permit application under part 71", cond := ["applicant unauthorized, untrustworthy, made false statements, or inadequate premises"], refs := [⟨UsLaw.Cfr.T27.«s22.44», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s22.44», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s22.44», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s22.44», "d", some 3⟩, ⟨UsLaw.Usc.T26.«stE», "ch51", some 0⟩], quote := "disapprove an application for a permit to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.44», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.44», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.44», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.44», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s22_45 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.45», "", none⟩, rules := [{ kind := .effect, who := "supporting information required by § 22.42(a)(7)", what := "includes specified corporate, partnership, and interest documents", refs := [⟨UsLaw.Cfr.T27.«s22.45», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s22.45», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s22.45», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s22.45», "b", some 4⟩, ⟨UsLaw.Cfr.T27.«s22.45», "c/1", some 6⟩, ⟨UsLaw.Cfr.T27.«s22.45», "c/2", some 7⟩, ⟨UsLaw.Cfr.T27.«s22.42», "a/7", some 7⟩], quote := "supporting information required by § 22.42(a)(7) includes" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.45», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.45», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.45», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.45», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.45», "c/1", some 6⟩, rules := [{ kind := .effect, who := "10 percent parent corporation owners", what := "considered interested persons in subsidiary business", amt := "10%", quote := "are considered to be the persons interested" },
-        { kind := .duty, who := "applicant", what := "submit parent company owner details if specifically requested", quote := "must be submitted to the appropriate TTB" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.45», "c/2", some 7⟩, rules := [] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 6, some 7] }
-
-noncomputable def c_s22_48 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.48»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.48», "", none⟩, rules := [{ kind := .effect, who := "permit to withdraw and use tax-free alcohol", what := "designates permitted acts and includes part 22 provisions", quote := "will designate the acts which are permitted" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_49 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.49»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.49», "", none⟩, rules := [{ kind := .effect, who := "permit to withdraw and use tax-free alcohol", what := "continues until terminated, suspended, revoked, or surrendered", refs := [⟨UsLaw.Cfr.T27.«s22.51», "", none⟩, ⟨UsLaw.Cfr.T27.«s22.58», "", none⟩], quote := "are continuing unless automatically terminated by the" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_50 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.50», "", none⟩, rules := [{ kind := .duty, who := "permittee", what := "immediately return permit to appropriate TTB officer for correction", when := "error on permit is discovered", quote := "shall immediately return the permit to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_51 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.51», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "institute part 71 proceedings to suspend or revoke permit", cond := ["noncompliance, violation, false statement, liquor felony, inactivity, or lack of warrant"], refs := [⟨UsLaw.Cfr.T27.«s22.51», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s22.51», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s22.51», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s22.51», "d", some 3⟩, ⟨UsLaw.Cfr.T27.«s22.51», "e", some 4⟩, ⟨UsLaw.Cfr.T27.«s22.51», "f", some 5⟩, ⟨UsLaw.Cfr.T27.«s22.51», "g", some 6⟩, ⟨UsLaw.Usc.T26.«stE», "ch51", some 0⟩], quote := "institute proceedings under part 71 of this" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.51», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.51», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.51», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.51», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.51», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.51», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.51», "g", some 6⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s22_52 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.52», "", none⟩, rules := [{ kind := .effect, who := "27 CFR part 71 regulations", what := "apply to disapproval, suspension, or revocation permit proceedings", quote := "apply to the procedure and practice in" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_53 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.53», "", none⟩, rules := [{ kind := .duty, who := "applicant or permittee", what := "execute and file Form 1534 for each authorized representative", exc := ["authority furnished under § 22.42(a)(10)"], refs := [⟨UsLaw.Cfr.T27.«s22.42», "a/10", some 10⟩], quote := "shall execute and file a Form 1534" },
-        { kind := .exemption, who := "representative authorized under § 22.42(a)(10)", what := "Form 1534 is not required", refs := [⟨UsLaw.Cfr.T27.«s22.42», "a/10", some 10⟩], quote := "Form 1534 is not required for" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_54 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.54», "", none⟩, rules := [{ kind := .permission, who := "permittee", what := "make photocopies of permit exclusively to prove withdrawal authorization", quote := "may make photocopies of its permit exclusively" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_55 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.55», "", none⟩, rules := [{ kind := .duty, who := "permittee", what := "keep permit posted and available for inspection on premises", quote := "will be kept posted and available for" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_57 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.57», "a", some 0⟩, rules := [{ kind := .duty, who := "permittee", what := "file written notice within 30 days to amend application", exc := ["otherwise provided"], when := "change to application information occurs", amt := "30 days", refs := [⟨UsLaw.Cfr.T27.«s22.57», "a/i", some 1⟩, ⟨UsLaw.Cfr.T27.«s22.57», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T27.«s22.57», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T27.«s22.57», "a/iv", some 4⟩, ⟨UsLaw.Cfr.T27.«s22.57», "a/v", some 5⟩], quote := "shall, within 30 days (except as" },
-        { kind := .duty, who := "permittee", what := "include current information for previously waived items", when := "waiver terminated by change to application", refs := [⟨UsLaw.Cfr.T27.«s22.57», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s22.43», "", none⟩], quote := "shall include the current information as to" },
-        { kind := .effect, who := "written notice amending application", what := "serves as application to amend permit", when := "terms of permit affected by change", refs := [⟨UsLaw.Cfr.T27.«s22.57», "a", some 0⟩], quote := "will serve as an application to amend" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.57», "a/i", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.57», "a/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.57», "a/iii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.57», "a/iv", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.57», "a/v", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.57», "b", some 6⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "require permittee to file amended Form 5150.22", cond := ["changes excessive or notice untimelily filed"], refs := [⟨UsLaw.Cfr.T27.«s22.57», "a", some 0⟩], quote := "may require a permittee to file an" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.57», "c", some 7⟩, rules := [{ kind := .effect, who := "notice for changes in corporate officers", what := "applies only to offices responsible for permit operations", exc := ["otherwise required in writing"], refs := [⟨UsLaw.Cfr.T27.«s22.57», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s22.45», "a/2", some 2⟩], quote := "shall only apply (unless otherwise required, in" },
-        { kind := .duty, who := "permittee", what := "reflect changes in directors in notice to amend", refs := [⟨UsLaw.Cfr.T27.«s22.57», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s22.45», "a/2", some 2⟩], quote := "notice required by paragraph (a)(1) of" },
-        { kind := .permission, who := "permittee", what := "file annual notice of stockholder changes in lieu of 30-day reporting", exc := ["change in ownership/control under § 22.58"], refs := [⟨UsLaw.Cfr.T27.«s22.45», "c/1", some 6⟩, ⟨UsLaw.Cfr.T27.«s22.58», "", none⟩], quote := "may, upon filing written notice to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s22_58 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.58»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.58», "a", some 0⟩, rules := [{ kind := .effect, who := "permit issued under this part", what := "is not transferable", quote := "Permits issued under this part are not" },
-        { kind := .effect, who := "permit", what := "automatically terminates upon lease, sale, or transfer", exc := ["provided in this section"], quote := "the permit shall, except as provided" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.58», "b/1", some 2⟩, rules := [{ kind := .duty, who := "corporate permittee", what := "give written notice of corporate control change within 10 days", amt := "10 days", quote := "within 10 days of the change" },
-        { kind := .duty, who := "corporate permittee", what := "file Form 5150.22 for new permit within 30 days of control change", amt := "30 days", quote := "an application and supporting documents on Form" },
-        { kind := .effect, who := "outstanding permit", what := "automatically terminates if new application not filed within 30 days", amt := "30 days", quote := "outstanding permit will automatically terminate" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.58», "b/2", some 3⟩, rules := [{ kind := .effect, who := "outstanding permit", what := "remains in effect pending final action on timely new application", refs := [⟨UsLaw.Cfr.T27.«s22.58», "b/1", some 2⟩], quote := "will remain in effect until final action" },
-        { kind := .effect, who := "outstanding permit", what := "automatically terminates when final action taken on new application", quote := "When final action is taken, the outstanding" },
-        { kind := .duty, who := "permittee", what := "forward terminated permit to appropriate TTB officer for cancellation", when := "final action is taken", quote := "permittee shall forward it to the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.58», "c", some 4⟩, rules := [{ kind := .duty, who := "successor proprietor", what := "file written notice and apply for new permit under paragraph (b) conditions", refs := [⟨UsLaw.Cfr.T27.«s22.58», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s22.58», "b/2", some 3⟩], quote := "successor shall file written notice and make" }] }],
-    worded := [some 0, some 2, some 3, some 4] }
-
-noncomputable def c_s22_59 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.59»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.59», "", none⟩, rules := [{ kind := .permission, who := "fiduciary", what := "file written notice and documents amending predecessor permit in lieu of qualifying", quote := "fiduciary may, in lieu of qualifying as" },
-        { kind := .effect, who := "fiduciary qualifying documents", what := "effective date coincides with court order or assumption date", quote := "effective date of the qualifying documents filed" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_60 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.60», "a", some 0⟩, rules := [{ kind := .permission, who := "surviving partner", what := "continue to withdraw and use tax-free alcohol during liquidation", cond := ["partnership continues under State law and partner has exclusive control"], quote := "surviving partner may continue to withdraw and" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.60», "b", some 1⟩, rules := [{ kind := .duty, who := "surviving partner", what := "qualify as new proprietor under § 22.58(b) upon acquiring business", refs := [⟨UsLaw.Cfr.T27.«s22.58», "b", some 1⟩], quote := "partner shall qualify as a new proprietor" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.60», "c", some 2⟩, rules := [{ kind := .effect, who := "rules of this section", what := "apply when there is more than one surviving partner", refs := [⟨UsLaw.Cfr.T27.«s22.60», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s22.60», "b", some 1⟩], quote := "also applies if there is more than" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s22_61 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.61», "", none⟩, rules := [{ kind := .prohibition, who := "permittee", what := "conduct operations under new name before notice filed and amended permit issued", cond := ["only change is individual, firm, or corporate name"], quote := "may not conduct operations under the new" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_62 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.62», "", none⟩, rules := [{ kind := .prohibition, who := "permittee", what := "conduct operations under new trade name", exc := ["written notice filed", "amended permit issued by TTB officer"], quote := "may not conduct operations under the new" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_63 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.63», "", none⟩, rules := [{ kind := .prohibition, who := "permittee", what := "conduct operations at new location", exc := ["written notice with info filed", "amended permit issued by TTB officer"], quote := "may not conduct operations at the new" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_64 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.64»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.64», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.64», "a", some 0⟩, rules := [{ kind := .duty, who := "permittee", what := "obtain and destroy photocopies of previous permit", when := "following termination, surrender, revocation, or amendment", refs := [⟨UsLaw.Cfr.T27.«s22.64», "", none⟩], quote := "Obtain and destroy all photocopies of the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.64», "b", some 1⟩, rules := [{ kind := .duty, who := "permittee", what := "return original or obsolete permit for cancellation", when := "following termination, surrender, revocation, or amendment", refs := [⟨UsLaw.Cfr.T27.«s22.64», "", none⟩], quote := "Return the original of the permit or" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s22_66 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.66»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.66», "", none⟩, rules := [{ kind := .effect, who := "still listed in permit application", what := "constitutes registration of the still", cond := ["listed in Form 5150.22", "application approved"], refs := [⟨UsLaw.Cfr.T27.«s29.55», "", none⟩], quote := "constitutes registration of the still" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_68 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.68»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.68», "", none⟩, rules := [{ kind := .duty, who := "permittee discontinuing tax-free alcohol", what := "file written notice accompanied by permit", refs := [⟨UsLaw.Cfr.T27.«s22.68», "1", some 0⟩, ⟨UsLaw.Cfr.T27.«s22.68», "2", some 1⟩, ⟨UsLaw.Cfr.T27.«s22.68», "3", some 2⟩], quote := "shall file a written notice with the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.68», "1", some 0⟩, rules := [{ kind := .duty, who := "permittee discontinuing tax-free alcohol", what := "include request to cancel permit", refs := [⟨UsLaw.Cfr.T27.«s22.68», "", none⟩], quote := "A request to cancel the permit" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.68», "2", some 1⟩, rules := [{ kind := .duty, who := "permittee discontinuing tax-free alcohol", what := "include statement of alcohol disposition", refs := [⟨UsLaw.Cfr.T27.«s22.68», "", none⟩, ⟨UsLaw.Cfr.T27.«s22.154», "", none⟩], quote := "A statement of the disposition made, as" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.68», "3", some 2⟩, rules := [{ kind := .duty, who := "permittee discontinuing tax-free alcohol", what := "include date of discontinuance", refs := [⟨UsLaw.Cfr.T27.«s22.68», "", none⟩], quote := "The date of discontinuance." }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s22_91 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.91»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.91», "", none⟩, rules := [{ kind := .duty, who := "person qualified to withdraw tax-free alcohol", what := "have suitable premises and provide storage facilities", quote := "shall have premises suitable for the business" }] }],
-    worded := [none] }
-
-noncomputable def c_s22_92 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.92»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.92», "a", some 0⟩, rules := [{ kind := .duty, who := "person qualified to withdraw tax-free alcohol", what := "construct storerooms to prevent access and hold maximum quantity", quote := "shall be so constructed and secured as" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.92», "b", some 1⟩, rules := [{ kind := .duty, who := "person qualified to withdraw tax-free alcohol", what := "equip stationary storage tanks for locking and measuring", quote := "Each stationary storage tank used to hold" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.92», "c", some 2⟩, rules := [{ kind := .duty, who := "person qualified to withdraw tax-free alcohol", what := "keep storerooms and storage tanks locked when unattended", quote := "Storerooms and storage tanks shall be kept" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s22_93 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s22.93»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s22.93», "a", some 0⟩, rules := [{ kind := .duty, who := "person restoring tax-free alcohol", what := "locate recovery equipment on permit premises", quote := "All equipment used to recover and restore" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.93», "b/1", some 2⟩, rules := [{ kind := .duty, who := "person restoring tax-free alcohol", what := "construct recovery equipment to prevent access and permit inspection", quote := "Distilling apparatus, pipelines and other equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.93», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.93», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "person restoring tax-free alcohol", what := "durably mark storage tank as to use and capacity", refs := [⟨UsLaw.Cfr.T27.«s22.93», "b/2", some 3⟩], quote := "Be durably marked as to use" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.93», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "person restoring tax-free alcohol", what := "equip storage tank for measuring spirits", refs := [⟨UsLaw.Cfr.T27.«s22.93», "b/2", some 3⟩], quote := "Be equipped with, or for, an" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s22.93», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "person restoring tax-free alcohol", what := "equip storage tank for locking", refs := [⟨UsLaw.Cfr.T27.«s22.93», "b/2", some 3⟩], quote := "Be equipped for locking to control" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s24_1 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s24.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s24.1», "", none⟩, rules := [{ kind := .purpose, who := "regulations in this part", what := "relate to wine premises and wine", quote := "The regulations in this part relate" }] }],
-    worded := [none] }
-
-noncomputable def c_s24_10 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s24.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s24.10», "", none⟩, rules := [{ kind := .definition, who := "terms", what := "ascribed meanings in this section", scope := "/us/cfr/t27/p24", quote := "terms will have the meanings ascribed" },
-        { kind := .definition, who := "Administrator", what := "Administrator, Alcohol and Tobacco Tax and Trade Bureau", quote := "Administrator. The Administrator, Alcohol and Tobacco" },
-        { kind := .definition, who := "Affiliated persons or firms", what := "associated farm cooperative members or affiliated proprietors", refs := [⟨UsLaw.Usc.T27.«s211», "", none⟩], quote := "Affiliated persons or firms. When used" },
-        { kind := .definition, who := "Agricultural wine", what := "wine made from suitable non-fruit agricultural products", quote := "Agricultural wine. Wine made from suitable" },
-        { kind := .definition, who := "Allied products", what := "non-taxable commercial fruit products and by-products", quote := "Allied products. Commercial fruit products and" },
-        { kind := .definition, who := "Amelioration", what := "addition of water or sugar adjusting acid level", quote := "Amelioration. The addition to juice or" },
-        { kind := .definition, who := "Appropriate TTB officer", what := "TTB officer or employee authorized under delegation order", quote := "Appropriate TTB officer. An officer or" },
-        { kind := .definition, who := "Artificially carbonated hard cider", what := "hard cider artificially injected with carbon dioxide within limits", amt := ">0.392 to <=0.64 g CO2 per 100 mL", quote := "Artificially carbonated hard cider. Hard cider" },
-        { kind := .definition, who := "Artificially carbonated wine", what := "non-cider wine artificially injected exceeding CO2 limit", amt := ">0.392 g CO2 per 100 mL", quote := "Artificially carbonated wine. Wine (other than" },
-        { kind := .definition, who := "Bonded wine cellar", what := "premises established under this part for wine operations", refs := [⟨UsLaw.Cfr.T27.«s24.146», "d", some 3⟩], quote := "Bonded wine cellar. Premises established under" },
-        { kind := .definition, who := "Bonded wine premises", what := "premises authorized for untaxpaid wine operations", refs := [⟨UsLaw.Cfr.T27.«s24.146», "d", some 3⟩], quote := "Bonded wine premises. Premises established under" },
-        { kind := .definition, who := "Bonded wine warehouse", what := "bonded warehouse facilities for wine and allied products", refs := [⟨UsLaw.Cfr.T27.«s24.146», "d", some 3⟩], quote := "Bonded wine warehouse. Bonded warehouse facilities" },
-        { kind := .definition, who := "Bonded winery", what := "premises on which wine production operations are conducted", refs := [⟨UsLaw.Cfr.T27.«s24.146», "d", some 3⟩], quote := "Bonded winery. Premises established under the" },
-        { kind := .definition, who := "Bottle", what := "container 4 liters or less capacity", amt := "<=4 L", quote := "Bottle. A container four liters or" },
-        { kind := .definition, who := "Bottler", what := "proprietor who fills wine into a bottle", quote := "Bottler. A proprietor of wine premises" },
-        { kind := .definition, who := "Brix", what := "grams of sucrose in 100 grams solution", quote := "Brix. The quantity of dissolved solids" },
-        { kind := .definition, who := "Bulk container", what := "any container larger than 60 liters", amt := ">60 L", quote := "Bulk container. Any container larger than" },
-        { kind := .definition, who := "Business day", what := "day other than Saturday, Sunday, or legal holiday", quote := "Business day. Any day, other than" },
-        { kind := .definition, who := "Calendar quarter and quarterly", what := "three-month periods ending Mar, Jun, Sep, Dec", quote := "Calendar quarter and quarterly. These terms" },
-        { kind := .definition, who := "Calendar year", what := "period beginning January 1 and ending December 31", quote := "Calendar year. The period which begins" },
-        { kind := .definition, who := "Case", what := "two or more bottles or large containers boxed", amt := ">=2 bottles or >=1 container >4 L", quote := "Case. Two or more bottles, or" },
-        { kind := .definition, who := "Chaptalization (Brix adjustment)", what := "addition of sugar or concentrated juice before/during fermentation", quote := "Chaptalization (Brix adjustment). The addition of" },
-        { kind := .definition, who := "Cider", what := "hard cider or tax exempt cider", refs := [⟨UsLaw.Cfr.T27.«s4.21», "e/5", some 19⟩], quote := "Cider. See definitions for hard cider" },
-        { kind := .definition, who := "Concentrate plant", what := "establishment qualified for volatile fruit-flavor concentrate production", quote := "Concentrate plant. An establishment qualified under" },
-        { kind := .definition, who := "Container", what := "receptacle used to store or remove wine", quote := "Container. A receptacle, regardless of the" },
-        { kind := .definition, who := "Director of the service center", what := "director of an internal revenue service center", quote := "Director of the service center. A director" },
-        { kind := .definition, who := "Distilled spirits plant", what := "establishment qualified under part 19 for spirits operations", quote := "Distilled spirits plant. An establishment qualified" },
-        { kind := .definition, who := "Distilling material", what := "alcoholic substance for original distillation of spirits", quote := "Distilling material. Any fermented or other" },
-        { kind := .definition, who := "District director", what := "district director of internal revenue", quote := "District director. A district director of" },
-        { kind := .definition, who := "Effervescent wine", what := "wine containing over 0.392 g CO2 per 100 mL", amt := ">0.392 g CO2 per 100 mL", quote := "Effervescent wine. A wine containing more" },
-        { kind := .definition, who := "Electronic fund transfer (EFT)", what := "transfer via FRCS or Fedwire to Treasury Account", quote := "Electronic fund transfer (EFT). Any transfer" },
-        { kind := .definition, who := "Executed under penalties of perjury", what := "signed with prescribed perjury declaration", quote := "Executed under penalties of perjury. Signed" },
-        { kind := .definition, who := "Export or exportation", what := "severance of goods with intention of foreign uniting", quote := "Export or exportation. A severance of" },
-        { kind := .definition, who := "Fiduciary", what := "person acting in any fiduciary capacity", quote := "Fiduciary. A guardian, trustee, executor, receiver" },
-        { kind := .definition, who := "Financial institution", what := "bank or institution with FRCS or Fedwire access", quote := "Financial institution. A bank or other" },
-        { kind := .definition, who := "Fold", what := "ratio of fruit juice volume to concentrate volume", quote := "Fold. The ratio of the volume" },
-        { kind := .definition, who := "Foreign wine", what := "wine produced outside the United States", quote := "Foreign wine. Wine produced outside the" },
-        { kind := .definition, who := "Formula wine", what := "wine produced under approved formula", quote := "Formula wine. Special natural wine, agricultural" },
-        { kind := .definition, who := "From bond", what := "withdrawals from premises authorized for untaxpaid wine", refs := [⟨UsLaw.Cfr.T27.«s24.146», "d", some 3⟩], quote := "From bond. When used with reference" },
-        { kind := .definition, who := "Fruit wine", what := "wine from juice of ripe non-grape fruit", quote := "Fruit wine. Wine made from the" },
-        { kind := .definition, who := "Gallon or wine gallon", what := "United States gallon of 231 cubic inches", amt := "231 in^3", quote := "Gallon or wine gallon. A United" },
-        { kind := .definition, who := "Grams per liter", what := "unit equivalent to parts per thousand IRC measure", quote := "Grams per liter. For the purposes" },
-        { kind := .definition, who := "Grape wine", what := "wine made from juice of ripe grapes", quote := "Grape wine. Wine made from the" },
-        { kind := .definition, who := "Hard cider", what := "wine meeting eligibility requirements for hard cider tax", refs := [⟨UsLaw.Cfr.T27.«s24.270», "", none⟩, ⟨UsLaw.Cfr.T27.«s24.331», "", none⟩], quote := "Hard cider. A wine that meets" },
-        { kind := .definition, who := "Heavy bodied blending wine", what := "natural wine from fruit without added sugar exceeding solids", quote := "Heavy bodied blending wine. Wine made from" },
-        { kind := .definition, who := "High-proof concentrate", what := "nonpotable volatile fruit-flavor concentrate exceeding 24 percent alcohol", amt := ">24% alcohol", quote := "High-proof concentrate. A volatile fruit-flavor concentrate" },
-        { kind := .definition, who := "In bond", what := "wine or spirits possessed under bond securing tax", refs := [⟨UsLaw.Usc.T26.«s5214», "a/13", some 20⟩, ⟨UsLaw.Usc.T26.«s5214», "a/5", some 12⟩, ⟨UsLaw.Usc.T26.«s5362», "", none⟩], quote := "In bond. When used with respect" },
-        { kind := .definition, who := "Invert sugar syrup", what := "substantially colorless invert sugar solution at least 60 Brix", amt := ">=60 Brix", quote := "Invert sugar syrup. A substantially colorless" },
-        { kind := .definition, who := "Juice", what := "unfermented juice of grapes, fruit, or agricultural products", quote := "Juice. The unfermented juice (concentrated" },
-        { kind := .definition, who := "Kind", what := "class and type of wine prescribed in regulations", quote := "Kind. Kind means the class and" },
-        { kind := .definition, who := "Lees", what := "settlings of wine", quote := "Lees. The settlings of wine." },
-        { kind := .definition, who := "Liquid sugar", what := "refined sugar and water solution at least 60 Brix", amt := ">=60 Brix", quote := "Liquid sugar. A substantially colorless refined" },
-        { kind := .definition, who := "Liter", what := "metric unit equal to 1,000 cubic centimeters", amt := "1000 cm^3", quote := "Liter. A metric unit of capacity" },
-        { kind := .definition, who := "Lot", what := "wine of the same type", quote := "Lot. Wine of the same type." },
-        { kind := .definition, who := "Must", what := "unfermented juice or mixture of fruit components", quote := "Must. Unfermented juice or any mixture" },
-        { kind := .definition, who := "Natural wine", what := "juice/must product containing total solids up to 21 Brix", amt := "<=21 Brix", quote := "Natural wine. The product of the" },
-        { kind := .definition, who := "Nonbeverage wine", what := "wine rendered unfit for beverage use under regulations", refs := [⟨UsLaw.Cfr.T27.«s24.215», "", none⟩], quote := "Nonbeverage wine. Wine, or wine products" },
-        { kind := .definition, who := "Own production", what := "wine produced by fermentation in the same bonded winery", quote := "Own production. When used with reference" },
-        { kind := .definition, who := "Packer", what := "proprietor filling wine into container larger than 4 liters", amt := ">4 L", quote := "Packer. A proprietor of wine premises" },
-        { kind := .definition, who := "Person", what := "individual, trust, estate, partnership, association, company, or corporation", quote := "Person. An individual, trust, estate, partnership" },
-        { kind := .definition, who := "Proof", what := "twice the percent of ethyl alcohol by volume", quote := "Proof. The ethyl alcohol content of" },
-        { kind := .definition, who := "Proof gallon", what := "gallon at 60 F containing 50 percent ethyl alcohol", amt := "1 gal", quote := "Proof gallon. A United States gallon" },
-        { kind := .definition, who := "Proprietor", what := "person qualified to operate wine premises, including winemaker", quote := "Proprietor. The person qualified under this" },
-        { kind := .definition, who := "Pure dry sugar", what := "refined sugar at least 95 percent dry and dextrose", amt := ">=95%", quote := "Pure dry sugar. Refined sugar 95" },
-        { kind := .definition, who := "Reconditioning", what := "operations after original packaging restoring wine to merchantable condition", quote := "Reconditioning. The conduct of operations, after" },
-        { kind := .definition, who := "Same kind of fruit", what := "all species and varieties of given kind of fruit", quote := "Same kind of fruit. In the" },
-        { kind := .definition, who := "Secretary of the Treasury or Secretary", what := "Secretary of the Treasury or delegate", quote := "Secretary of the Treasury or Secretary. The" },
-        { kind := .definition, who := "Sparkling hard cider", what := "hard cider over 0.392 to 0.64 g CO2 from secondary fermentation", amt := ">0.392 to <=0.64 g CO2 per 100 mL", quote := "Sparkling hard cider. Hard cider containing" },
-        { kind := .definition, who := "Sparkling wine or champagne", what := "non-cider wine over 0.392 g CO2 from secondary fermentation", amt := ">0.392 g CO2 per 100 mL", quote := "Sparkling wine or champagne. Wine (other" },
-        { kind := .definition, who := "Special natural wine", what := "natural wine product with natural flavorings made under formula", quote := "Special natural wine. A product produced" },
-        { kind := .definition, who := "Specially sweetened natural wine", what := "natural wine product over 17 Brix solids up to 14% alcohol", amt := ">17 Brix solids, <=14% alcohol", quote := "Specially sweetened natural wine. A product" },
-        { kind := .definition, who := "Spirits", what := "ethyl alcohol, ethanol, or spirits of wine", quote := "Spirits. That substance known as ethyl" },
-        { kind := .definition, who := "Standard wine", what := "natural, specially sweetened, special natural, or standard agricultural wine", quote := "Standard wine. Natural wine, specially sweetened" },
-        { kind := .definition, who := "Still hard cider", what := "hard cider containing not more than 0.392 g CO2", amt := "<=0.392 g CO2 per 100 mL", quote := "Still hard cider. A hard cider" },
-        { kind := .definition, who := "Still wine", what := "non-cider wine containing not more than 0.392 g CO2", amt := "<=0.392 g CO2 per 100 mL", quote := "Still wine. Wine (other than hard" },
-        { kind := .definition, who := "Sugar", what := "pure dry sugar, liquid sugar, and invert sugar syrup", quote := "Sugar. Pure dry sugar, liquid sugar" },
-        { kind := .definition, who := "Sweetening", what := "addition of juice or sugar after fermentation before taxpayment", quote := "Sweetening. The addition of juice, concentrated" },
-        { kind := .definition, who := "Tax exempt cider", what := "cider produced in accordance with section 24.76", refs := [⟨UsLaw.Cfr.T27.«s24.76», "", none⟩], quote := "Tax exempt cider. Cider produced in" },
-        { kind := .definition, who := "Tax year", what := "period from July 1 through June 30 following", quote := "Tax year. The period from July" },
-        { kind := .definition, who := "Taxpaid wine", what := "wine on which wine tax has been determined", quote := "Taxpaid wine. Wine on which the" },
-        { kind := .definition, who := "Taxpaid wine bottling house", what := "premises established primarily for bottling or packing taxpaid wine", quote := "Taxpaid wine bottling house. Premises established" },
-        { kind := .definition, who := "Taxpaid wine premises", what := "premises authorized for non-bottling taxpaid wine operations", quote := "Taxpaid wine premises. Premises established under" },
-        { kind := .definition, who := "This chapter", what := "Title 27, Code of Federal Regulations, chapter I", quote := "This chapter. Title 27, Code of" },
-        { kind := .definition, who := "To bond", what := "returns to premises authorized for untaxpaid wine", refs := [⟨UsLaw.Cfr.T27.«s24.146», "d", some 3⟩], quote := "To bond. When used with reference" },
-        { kind := .definition, who := "Total solids", what := "degrees Brix of unfermented juice or dealcoholized wine", quote := "Total solids. The degrees Brix of" },
-        { kind := .definition, who := "Treasury Account", what := "Department of Treasury's General Account at NY Fed", quote := "Treasury Account. The Department of Treasury's" },
-        { kind := .definition, who := "U.S.C.", what := "United States Code", quote := "U.S.C. The United States Code." },
-        { kind := .definition, who := "United States wine", what := "wine produced on bonded wine premises in US", quote := "United States wine. Wine produced on" },
-        { kind := .definition, who := "Vinegar", what := "nonbeverage wine product with at least 4.0 grams volatile acidity", amt := ">=4.0 g per 100 mL", quote := "Vinegar. A wine or wine product" },
-        { kind := .definition, who := "Volatile fruit-flavor concentrate", what := "concentrate produced by processes including evaporation from fruit mash/juice", quote := "Volatile fruit-flavor concentrate. Any concentrate produced" },
-        { kind := .definition, who := "Wine", what := "alcoholic product produced on bonded wine premises up to 24% alcohol", amt := "<=24% alcohol", quote := "Wine. When used without qualification, the" },
-        { kind := .definition, who := "Wine premises", what := "premises established for authorized wine operations", quote := "Wine premises. Premises established under the" },
-        { kind := .definition, who := "Wine spirits", what := "brandy or wine spirits authorized for wine production", refs := [⟨UsLaw.Cfr.T27.«s24.225», "", none⟩, ⟨UsLaw.Usc.T26.«s5373», "", none⟩], quote := "Wine spirits. Brandy or wine spirits" }] }],
-    worded := [none] }
-
-noncomputable def c_s24_100 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s24.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s24.100», "", none⟩, rules := [{ kind := .duty, who := "wine producer", what := "establish premises, apply under § 24.105, file bond, and receive permission", exc := ["producing wine tax-free under §§ 24.75 through 24.77"], refs := [⟨UsLaw.Cfr.T27.«s24.101», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s24.75», "", none⟩, ⟨UsLaw.Cfr.T27.«s24.76», "", none⟩, ⟨UsLaw.Cfr.T27.«s24.77», "", none⟩, ⟨UsLaw.Cfr.T27.«s24.105», "", none⟩], quote := "establish wine premises, make application as" },
-        { kind := .duty, who := "proprietor", what := "use designated bonded winery for production operations", refs := [⟨UsLaw.Cfr.T27.«s24.107», "", none⟩], quote := "bonded winery will be used if" }] }],
-    worded := [none] }
-
-noncomputable def c_s24_101 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s24.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s24.101», "a", some 0⟩, rules := [{ kind := .duty, who := "person conducting untaxpaid wine operations", what := "file application and required bond under § 24.105", refs := [⟨UsLaw.Cfr.T27.«s24.105», "", none⟩], quote := "shall file an application and any" },
-        { kind := .permission, who := "warehouse company or other person", what := "establish bonded wine warehouse for credit storage", refs := [⟨UsLaw.Cfr.T27.«s24.108», "", none⟩], quote := "establish at the wine premises a" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.101», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.101», "b/1", some 2⟩, rules := [{ kind := .permission, who := "proprietor", what := "receive, produce, blend, treat, store, bottle, pack untaxpaid wine", scope := "bonded wine premises", quote := "receipt, production, blending, cellar treatment" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.101», "b/2", some 3⟩, rules := [{ kind := .permission, who := "proprietor", what := "use wine spirits in beverage and spirits in nonbeverage wine", scope := "bonded wine premises", quote := "The use of wine spirits in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.101», "b/3", some 4⟩, rules := [{ kind := .permission, who := "proprietor", what := "receive, prepare, use, or remove wine production materials", scope := "bonded wine premises", quote := "receipt, preparation, use, or removal" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.101», "b/4", some 5⟩, rules := [{ kind := .permission, who := "proprietor", what := "prepare, store, or remove non-taxable commercial fruit products", scope := "bonded wine premises", quote := "preparation, storage, or removal of" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.50a», "a", some 0⟩, rules := [{ kind := .duty, who := "person shipping distilled spirits", what := "request and receive statement of eligibility before first tax determination", when := "after December 1, 1990; before first tax determination", quote := "shall, before the first tax determination at" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.50a», "b", some 1⟩, rules := [{ kind := .procedure, who := "person shipping distilled spirits", what := "submit 8-ounce sample and statement of composition to laboratory", refs := [⟨UsLaw.Cfr.T27.«s26.50a», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s26.50a», "b/2", some 3⟩], quote := "person shipping the distilled spirits shall submit" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.50a», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.50a», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.50a», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.50a», "b/2/ii", some 5⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s24_102 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s24.102»,
+noncomputable def c_s26_51 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.51»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s24.102», "", none⟩, rules := [{ kind := .duty, who := "person desiring to bottle or pack taxpaid wine", what := "file application under § 24.105 for taxpaid bottling house", refs := [⟨UsLaw.Cfr.T27.«s24.105», "", none⟩], quote := "file an application as provided in" },
-        { kind := .duty, who := "person conducting non-bottling taxpaid wine operations", what := "apply under § 24.109 to establish taxpaid wine premises", refs := [⟨UsLaw.Cfr.T27.«s24.109», "", none⟩], quote := "include in their application, as" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.102», "a", some 0⟩, rules := [{ kind := .definition, who := "Taxpaid wine premises", what := "premises to receive, store, blend, recondition, remove taxpaid wine", quote := "Premises on which taxpaid United States" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.102», "b", some 1⟩, rules := [{ kind := .definition, who := "Taxpaid wine bottling house premises", what := "premises to receive, store, mix, recondition, bottle, pack, remove taxpaid wine", quote := "Premises on which taxpaid United States" }] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T27.«s26.51», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "show distilled spirits quantity, proof, and finished alcohol percentage on formulas", quote := "Formulas for articles made with distilled spirits" },
+        { kind := .duty, who := "person", what := "show kind, liquid measure quantity, and alcohol percentage on formulas", quote := "Formulas for articles made with beer or" },
+        { kind := .duty, who := "person", what := "provide formulas and samples for eligible articles under part 17 subpart F", quote := "Formulas and samples for eligible articles are" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.51», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "manufacture products with denatured spirits in accordance with part 20 formulas", quote := "Products manufactured with denatured spirits shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.51», "b/1", some 2⟩, rules := [{ kind := .permission, who := "person", what := "make products with completely denatured alcohol for sale without approved formula", quote := "Products may be made with completely denatured" },
+        { kind := .prohibition, who := "person", what := "mark, brand, or sell product as completely denatured alcohol", cond := ["added ingredients materially change composition and character"], quote := "may not be marked, branded, or sold" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.51», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person", what := "make products with specially denatured spirits under approved formula", quote := "Products made with specially denatured spirits shall" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.51», "c", some 4⟩, rules := [{ kind := .duty, who := "person", what := "submit formulas on Form 5150.19, or Form 5154.1 for eligible articles", refs := [⟨UsLaw.Cfr.T27.«s26.54», "", none⟩], quote := "Formulas required by this section shall be" },
+        { kind := .effect, who := "formula for eligible article approved prior to October 23, 1986", what := "continues valid until revoked or voluntarily surrendered", when := "approved prior to October 23, 1986", quote := "shall continue to be valid until revoked" },
+        { kind := .exemption, who := "person holding eligible article formula approved prior to October 23, 1986", what := "submit new formula", quote := "is not required to submit a new" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s24_103 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s24.103»,
+noncomputable def c_s26_52 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.52»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s24.103», "", none⟩, rules := [{ kind := .permission, who := "proprietor", what := "conduct other operations on wine premises upon TTB approval", quote := "other operations not provided for in" },
-        { kind := .duty, who := "applicant", what := "submit application describing other operation, premises, and equipment", quote := "submitting an application to the appropriate" },
-        { kind := .power, who := "appropriate TTB officer", what := "withdraw authority for other operations", quote := "Authority to conduct other operations may" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.52», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "have up to 0.392 gram carbon dioxide per 100 ml still wine", amt := "<= 0.392 g / 100 ml", quote := "Still wines may contain not more than" },
+        { kind := .permission, who := "person", what := "exceed limitation by up to 0.009 gram CO2 per 100 ml", cond := ["excess due to uncontrollable mechanical variations"], exc := ["limitation continuously or intentionally exceeded", "equipment not commercial practice"], amt := "<= 0.009 g / 100 ml", quote := "a tolerance to this maximum limitation, not" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.52», "b", some 1⟩, rules := [{ kind := .duty, who := "proprietor", what := "submit notice to appropriate TTB officer before shipping carbonated still wine", scope := "Puerto Rico to US", quote := "shall submit a notice to the appropriate" },
+        { kind := .duty, who := "proprietor", what := "file corrected notice if information in notice changes", exc := ["minor changes"], quote := "A corrected notice shall be filed if" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.52», "c", some 2⟩, rules := [{ kind := .procedure, who := "proprietor", what := "submit notice in quadruplicate to appropriate TTB officer", refs := [⟨UsLaw.Cfr.T27.«s26.52», "b", some 1⟩], quote := "notice required by paragraph (b) of this" },
+        { kind := .duty, who := "appropriate TTB officer", what := "distribute copies of notice to Secretary, revenue agent, and proprietor", quote := "shall retain one copy, forward one copy" },
+        { kind := .duty, who := "proprietor", what := "keep notice available for examination by revenue agents", quote := "proprietor shall keep the notice available for" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s26_53 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.53», "", none⟩, rules := [{ kind := .effect, who := "change in ingredients of covered product", what := "necessitates submission of a new formula", quote := "Any change in the ingredients composing a" }] }],
     worded := [none] }
 
-noncomputable def c_s24_105 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s24.105»,
+noncomputable def c_s26_54 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.54»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s24.105», "", none⟩, rules := [{ kind := .duty, who := "person establishing wine premises", what := "file application on TTB F 5120.25 under perjury penalty", quote := "file an application on TTB F" },
-        { kind := .prohibition, who := "person", what := "use premises for operations without valid approved application", quote := "premises may not be used for" },
-        { kind := .effect, who := "approved application", what := "becomes invalid when required bond or permit lapses", refs := [⟨UsLaw.Cfr.T27.«s24.146», "", none⟩], quote := "currently approved application will not be" },
-        { kind := .duty, who := "proprietor", what := "refile application before operating if bond or permit lapsed", exc := ["strengthening, new, or superseding bond under § 24.153 or § 24.154"], refs := [⟨UsLaw.Cfr.T27.«s24.153», "", none⟩, ⟨UsLaw.Cfr.T27.«s24.154», "", none⟩], quote := "again file an application and obtain" },
-        { kind := .power, who := "appropriate TTB officer", what := "require new or amended application if currently approved is inadequate", quote := "require the filing of a new" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.54», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "submit and dispose of formulas per TTB form instructions", quote := "Formulas required by this subpart must be" },
+        { kind := .duty, who := "applicant", what := "maintain copies of approved formulas available for examination", quote := "applicant shall maintain copies of approved formulas" }] }],
     worded := [none] }
 
-noncomputable def c_s24_106 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s24.106»,
+noncomputable def c_s26_55 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.55»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s24.106», "", none⟩, rules := [{ kind := .duty, who := "wine producer, blender, or wholesale purchaser", what := "obtain basic permit under Federal Alcohol Administration Act", refs := [⟨UsLaw.Usc.T27.«s203», "", none⟩], quote := "required under the Federal Alcohol Administration" },
-        { kind := .exemption, who := "State or political subdivision or official", what := "basic permit requirement", quote := "State or political subdivision acting in" },
-        { kind := .duty, who := "applicant", what := "file basic permit application concurrently with TTB F 5120.25", quote := "filed at the time of filing" },
-        { kind := .prohibition, who := "applicant", what := "conduct permit-required operations before basic permit approval", quote := "Operations requiring a basic permit may" },
-        { kind := .exemption, who := "bonded wine cellar established only for storing untaxpaid wine", what := "basic permit requirement", quote := "No Wine Producer's and Blender's Basic" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.55», "", none⟩, rules := [{ kind := .effect, who := "formula approved on Form 27-B Supplemental prior to January 1, 1980", what := "remains valid until revoked or surrendered", when := "prior to January 1, 1980", quote := "shall continue to be valid until revoked" },
+        { kind := .exemption, who := "person holding formula approved on Form 27-B Supplemental", what := "submit new formula", quote := "is not required to submit a new" },
+        { kind := .exemption, who := "person holding approved Form 27-B Supplemental indicating carbon dioxide", what := "notice requirement of § 26.52", refs := [⟨UsLaw.Cfr.T27.«s26.52», "", none⟩], quote := "the notice requirement of § 26.52" }] }],
     worded := [none] }
 
-noncomputable def c_s24_107 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s24.107»,
+noncomputable def c_s26_61 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.61»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s24.107», "", none⟩, rules := [{ kind := .effect, who := "bonded wine premises for wine production", what := "designated a bonded winery unless proprietor applies for cellar", quote := "designated a bonded winery unless the" },
-        { kind := .power, who := "appropriate TTB officer", what := "reclassify bonded winery without production to bonded wine cellar", quote := "designation of the premises is changed" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.61», "", none⟩, rules := [{ kind := .duty, who := "person filing bond or consent of surety", what := "file in accordance with form instructions", quote := "Every person filing a bond under this" }] }],
     worded := [none] }
 
-noncomputable def c_s24_108 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s24.108»,
+noncomputable def c_s26_62 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.62»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s24.108», "", none⟩, rules := [{ kind := .duty, who := "warehouse company or other person", what := "file letter application with proprietor statement and surety consent", when := "establishing bonded wine warehouse for credit storage", quote := "file an application, in letter form" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s26.62», "a", some 0⟩, rules := [{ kind := .duty, who := "principal", what := "give surety bonds only with authorized corporate sureties", quote := "Surety bonds may be given only with" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.62», "b", some 1⟩, rules := [{ kind := .other, who := "Treasury Department", what := "publish Circular 570 annually in Federal Register", quote := "U.S. Treasury Department Circular 570 is" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s26_62a : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.62a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.62a», "", none⟩, rules := [{ kind := .duty, who := "person", what := "accompany bond or consent with power of attorney", quote := "Each bond, and each consent to changes" },
+        { kind := .power, who := "appropriate TTB officer", what := "require additional evidence of authority to execute bond or consent", quote := "may, when he deems it necessary, require" }] }],
     worded := [none] }
 
-noncomputable def c_s24_109 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s24.109»,
+noncomputable def c_s26_62b : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.62b»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s24.109», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.109», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.109», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.109», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.109», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.109», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.109», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.109», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.109», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.109», "i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.109», "j", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.109», "k", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.109», "l", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.109», "m", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish additional information required by TTB officer", quote := "furnish as part of the application" },
-        { kind := .duty, who := "applicant", what := "immediately notify TTB officer of changed application information", when := "during pending application", quote := "immediately notify the appropriate TTB officer" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T27.«s26.62b», "", none⟩, rules := [{ kind := .duty, who := "surety company", what := "prepare power of attorney on company form under corporate seal", quote := "power of attorney shall be prepared on" },
+        { kind := .duty, who := "person", what := "submit certification of validity if power of attorney not manually signed", quote := "shall be accompanied by certification of its" }] }],
+    worded := [none] }
 
-noncomputable def c_s24_110 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s24.110»,
+noncomputable def c_s26_63 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.63»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s24.110», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.110», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include corporate charter or certificate of corporate existence or incorporation", refs := [⟨UsLaw.Cfr.T27.«s24.109», "c", some 2⟩], quote := "Corporate charter or a certificate of corporate existence" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.110», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include list of directors and officers showing names and addresses", refs := [⟨UsLaw.Cfr.T27.«s24.109», "c", some 2⟩], quote := "List of the directors and officers, showing their" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.110», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include certified extracts authorizing individuals to sign for corporation", refs := [⟨UsLaw.Cfr.T27.«s24.109», "c", some 2⟩], quote := "Certified extracts or digests of minutes of meetings" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.110», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include statement showing shares authorized, outstanding, and voting rights", refs := [⟨UsLaw.Cfr.T27.«s24.109», "c", some 2⟩], quote := "Statement showing the number of shares of each" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.110», "b", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "include true copies of articles and certificate of partnership", refs := [⟨UsLaw.Cfr.T27.«s24.109», "c", some 2⟩], quote := "True copies of the articles of partnership" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.110», "c/1", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "include statement of interest for 10 largest owners", exc := ["parent corporation persons furnished only upon request of TTB"], refs := [⟨UsLaw.Cfr.T27.«s24.109», "c", some 2⟩], quote := "Names and addresses of the 10 persons" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.110», "c/2", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include name and address of each person interested in premises", refs := [⟨UsLaw.Cfr.T27.«s24.109», "c", some 2⟩], quote := "the name and address of each person interested" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s24.110», "d", some 9⟩, rules := [{ kind := .duty, who := "proprietor", what := "make originals and required additional documents available upon request", quote := "must be made available to any appropriate TTB" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T27.«s26.63», "a", some 0⟩, rules := [{ kind := .permission, who := "principal", what := "pledge and deposit guaranteed US securities in lieu of corporate surety", quote := "principal may pledge and deposit, as surety" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.63», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "file bond by submitting cash or cash equivalent", quote := "person can file a bond that guarantees" },
+        { kind := .duty, who := "person", what := "provide cash or equivalent not less than required penal sums", amt := ">= penal sum", quote := "must be no less than the penal" },
+        { kind := .duty, who := "person", what := "make cash equivalents payable to TTB", quote := "Cash equivalents must be payable to the" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s21_115, c_s21_115_T1, c_s21_115_T2, c_s21_116, c_s21_117, c_s21_118, c_s21_118_T1, c_s21_118_T2, c_s21_118_T3, c_s21_119, c_s21_120, c_s21_121, c_s21_122, c_s21_123, c_s21_124, c_s21_124_T, c_s21_125, c_s21_126, c_s21_127, c_s21_129, c_s21_130, c_s21_130_T, c_s21_131, c_s21_132, c_s21_133, c_s21_141, c_s21_151, c_s21_161, c_s22_1, c_s22_101, c_s22_102, c_s22_103, c_s22_104, c_s22_105, c_s22_106, c_s22_107, c_s22_108, c_s22_11, c_s22_111, c_s22_112, c_s22_113, c_s22_114, c_s22_121, c_s22_122, c_s22_123, c_s22_124, c_s22_125, c_s22_131, c_s22_132, c_s22_133, c_s22_134, c_s22_141, c_s22_142, c_s22_151, c_s22_152, c_s22_153, c_s22_154, c_s22_155, c_s22_161, c_s22_162, c_s22_163, c_s22_164, c_s22_165, c_s22_171, c_s22_172, c_s22_173, c_s22_174, c_s22_175, c_s22_176, c_s22_2, c_s22_20, c_s22_21, c_s22_22, c_s22_23, c_s22_24, c_s22_25, c_s22_26, c_s22_3, c_s22_31, c_s22_33, c_s22_35, c_s22_36, c_s22_41, c_s22_42, c_s22_43, c_s22_44, c_s22_45, c_s22_48, c_s22_49, c_s22_50, c_s22_51, c_s22_52, c_s22_53, c_s22_54, c_s22_55, c_s22_57, c_s22_58, c_s22_59, c_s22_60, c_s22_61, c_s22_62, c_s22_63, c_s22_64, c_s22_66, c_s22_68, c_s22_91, c_s22_92, c_s22_93, c_s24_1, c_s24_10, c_s24_100, c_s24_101, c_s24_102, c_s24_103, c_s24_105, c_s24_106, c_s24_107, c_s24_108, c_s24_109, c_s24_110]
+noncomputable def c_s26_64 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.64»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.64», "", none⟩, rules := [{ kind := .duty, who := "principal and surety", what := "execute consents of surety on TTB Form 5000.18", quote := "Consents of surety to changes in the" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_65 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.65»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.65», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "approve all bonds and consents of surety filed under part", quote := "is authorized to approve all bonds and" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_66 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.66»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.66», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "furnish bond on TTB Form 5110.50 before shipping distilled spirits", exc := ["paragraph (c) applies"], when := "before making shipment", amt := "$1,000 to $1,000,000", refs := [⟨UsLaw.Cfr.T27.«s26.66», "c", some 2⟩, ⟨UsLaw.Usc.T26.«s7652», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s5001», "a/1", some 1⟩], quote := "person must, before making any such shipment" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.66», "b", some 1⟩, rules := [{ kind := .permission, who := "proprietor of multiple premises", what := "furnish blanket bond on TTB Form 5110.50 in lieu of separate bonds", refs := [⟨UsLaw.Cfr.T27.«s26.66», "a", some 0⟩], quote := "may, in lieu of furnishing two or" },
+        { kind := .duty, who := "proprietor of multiple premises", what := "show each premises and allocate penal sum on blanket bond", quote := "blanket bond on TTB Form 5110.50" },
+        { kind := .prohibition, who := "proprietor of multiple premises", what := "exceed permissible transaction quantity based on allocated penal sum", quote := "transactions at such premises shall not exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.66», "c", some 2⟩, rules := [{ kind := .exemption, who := "person paying deferred tax on annual or quarterly return period", what := "furnish bond under section for nonindustrial distilled spirits", refs := [⟨UsLaw.Cfr.T27.«s26.112», "", none⟩], quote := "is not required to furnish a bond" },
+        { kind := .power, who := "TTB", what := "require person who defaulted on payment to prepay tax", refs := [⟨UsLaw.Cfr.T27.«s26.112», "e", some 26⟩], quote := "TTB may require a person who has" },
+        { kind := .duty, who := "person", what := "furnish bond under section for industrial distilled spirits", refs := [⟨UsLaw.Cfr.T27.«s26.112», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.36», "", none⟩], quote := "person is required to furnish a bond" },
+        { kind := .definition, who := "nonindustrial use and industrial use", what := "defined in 27 CFR part 1 subpart D", quote := "nonindustrial and industrial uses of distilled spirits" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s26_67 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.67»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.67», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "furnish bond on TTB Form 5120.32 before withdrawing wine", exc := ["paragraph (b) applies"], when := "before making withdrawal", amt := "$500 to $250,000", refs := [⟨UsLaw.Cfr.T27.«s26.67», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s7652», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s5041», "", none⟩], quote := "proprietor must, before making any such withdrawal" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.67», "b", some 1⟩, rules := [{ kind := .exemption, who := "proprietor paying deferred tax on annual or quarterly return period", what := "furnish bond under section for nonindustrial wine shipments", refs := [⟨UsLaw.Cfr.T27.«s26.112», "", none⟩], quote := "is not required to furnish a bond" },
+        { kind := .power, who := "TTB", what := "require proprietor who defaulted on payment to prepay tax", refs := [⟨UsLaw.Cfr.T27.«s26.112», "e", some 26⟩], quote := "TTB may require a proprietor who has" },
+        { kind := .duty, who := "proprietor", what := "furnish bond under section for industrial wine shipments", refs := [⟨UsLaw.Cfr.T27.«s26.112», "", none⟩], quote := "proprietor is required to furnish a bond" },
+        { kind := .definition, who := "nonindustrial use and industrial use", what := "defined in 27 CFR part 1 subpart D", quote := "nonindustrial and industrial uses of wine are" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s26_68 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.68»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.68», "a", some 0⟩, rules := [{ kind := .duty, who := "brewer", what := "furnish bond on TTB Form 5130.16 before withdrawing beer", exc := ["paragraph (b) applies"], when := "before making withdrawal", amt := "$1,000 to $500,000", refs := [⟨UsLaw.Cfr.T27.«s26.68», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s7652», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s5051», "", none⟩], quote := "brewer must, before making any such withdrawal" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.68», "b", some 1⟩, rules := [{ kind := .exemption, who := "brewer paying deferred tax on annual or quarterly return period", what := "furnish bond under section for beer shipments", refs := [⟨UsLaw.Cfr.T27.«s26.112», "", none⟩], quote := "is not required to furnish a bond" },
+        { kind := .power, who := "TTB", what := "require brewer who defaulted on payment to prepay tax", refs := [⟨UsLaw.Cfr.T27.«s26.112», "e", some 26⟩], quote := "TTB may require a brewer who has" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s26_68a : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.68a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.68a», "", none⟩, rules := [{ kind := .duty, who := "person filing bond", what := "keep account of bond charges and credits", cond := ["bond penal sum or allocation is less than maximum"], refs := [⟨UsLaw.Cfr.T27.«s26.66», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s26.66», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s26.67», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.68», "", none⟩], quote := "shall keep an account of the charges" },
+        { kind := .procedure, who := "person filing bond", what := "charge bond on executing form and credit upon tax payment", quote := "shall charge the bond with the amount" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_69 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.69»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.69», "", none⟩, rules := [{ kind := .duty, who := "principal", what := "give strengthening bond with same surety or give new bond", cond := ["penal sum of bond becomes insufficient"], quote := "principal shall either give a strengthening bond" },
+        { kind := .prohibition, who := "TTB", what := "approve strengthening bond releasing former bond or limiting penal sum", quote := "Strengthening bonds will not be approved where" },
+        { kind := .duty, who := "principal", what := "show current date of execution and effective date on strengthening bond", quote := "Strengthening bonds shall show the current date" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_70 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.70», "a", some 0⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "require superseding bond", cond := ["surety insolvent or removed"], quote := "Superseding bonds will be required in" },
+        { kind := .power, who := "appropriate TTB officer", what := "require superseding bond in other contingencies", quote := "may, at the discretion of the" },
+        { kind := .duty, who := "fiduciary", what := "execute superseding bond or obtain surety consent", cond := ["continuing or liquidating business of principal"], quote := "must execute and file a superseding" },
+        { kind := .duty, who := "principal", what := "file valid superseding bond", cond := ["surety applied for relief under § 26.72", "principal desires to continue operations"], when := "on or before date in notice", refs := [⟨UsLaw.Cfr.T27.«s26.72», "", none⟩], quote := "he must file a valid superseding" },
+        { kind := .duty, who := "principal", what := "show current execution date and effective date", scope := "on superseding bonds", quote := "Superseding bonds must show the current" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.70», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "furnish bond to cover shipments", cond := ["exempt under cited sections", "aggregate calendar year tax exceeds $50,000"], when := "following date tax exceeds $50,000", amt := "$50,000", refs := [⟨UsLaw.Cfr.T27.«s26.66», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s26.67», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s26.68», "b", some 1⟩], quote := "the person must furnish a bond" },
+        { kind := .duty, who := "person", what := "prepay tax on shipments under § 26.112(e)", cond := ["person has not furnished required bond"], refs := [⟨UsLaw.Cfr.T27.«s26.112», "e", some 26⟩], quote := "must prepay tax on those shipments" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s26_70a : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.70a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.70a», "", none⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "notify Secretary and revenue agent of bond sum", when := "upon approval of bond", quote := "shall notify the Secretary, and the" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_71 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.71», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.71», "a", some 0⟩, rules := [{ kind := .effect, who := "bond given under this subpart", what := "terminated as to future transactions", cond := ["pursuant to surety application under § 26.72"], refs := [⟨UsLaw.Cfr.T27.«s26.72», "", none⟩], quote := "Pursuant to application of surety as" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.71», "b", some 1⟩, rules := [{ kind := .effect, who := "bond given under this subpart", what := "terminated as to future transactions", cond := ["on approval of a superseding bond"], quote := "On approval of a superseding bond" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.71», "c", some 2⟩, rules := [{ kind := .effect, who := "bond given under this subpart", what := "terminated as to future transactions", cond := ["principal notifies officer transactions discontinued"], refs := [⟨UsLaw.Cfr.T27.«s26.66», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s26.67», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s26.68», "b", some 1⟩], quote := "On notification by the principal to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.71», "d", some 3⟩, rules := [{ kind := .effect, who := "bond given under this subpart", what := "terminated as to future transactions", cond := ["principal notifies officer business discontinued"], quote := "On notification by the principal to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s26_72 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.72», "", none⟩, rules := [{ kind := .permission, who := "surety", what := "notify principal and officer of desire for relief", quote := "may at any time in writing" },
+        { kind := .duty, who := "surety", what := "name date not less than 10 days", scope := "in relief notice", quote := "Such date shall be not less" },
+        { kind := .duty, who := "surety", what := "file proof of service on principal with officer", quote := "The surety shall also file with" },
+        { kind := .effect, who := "principal", what := "rights supported by bond terminated", cond := ["notice not withdrawn in writing"], when := "on date named in notice", quote := "rights of the principal as supported" },
+        { kind := .effect, who := "surety", what := "relieved from liability to extent in § 26.73", cond := ["notice not withdrawn in writing"], refs := [⟨UsLaw.Cfr.T27.«s26.73», "", none⟩], quote := "surety shall be relieved from liability" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_73 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.73», "", none⟩, rules := [{ kind := .effect, who := "surety", what := "relieved from liability for future transactions", cond := ["surety filed application under § 26.72"], when := "wholly after notice date or new bond", refs := [⟨UsLaw.Cfr.T27.«s26.72», "", none⟩], quote := "surety shall be relieved from liability" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_74 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.74»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.74», "", none⟩, rules := [{ kind := .procedure, who := "appropriate TTB officer", what := "release pledged US securities per 31 CFR 225", refs := [⟨UsLaw.Cfr.T27.«s26.63», "a", some 0⟩], quote := "will be released only in accordance" },
+        { kind := .prohibition, who := "appropriate TTB officer", what := "release pledged securities or cash", exc := ["bond liability has been terminated"], quote := "will not be released by the" },
+        { kind := .duty, who := "appropriate TTB officer", what := "fix release date for securities and cash", when := "satisfied that they may be released", quote := "will fix the date or dates" },
+        { kind := .power, who := "appropriate TTB officer", what := "extend date of release", when := "prior to release", quote := "may extend the date of release" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_75 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.75», "", none⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "issue TTB Form 5000.23 PR and forward", when := "satisfied bond may be terminated", quote := "shall issue TTB Form 5000.23 PR" },
+        { kind := .duty, who := "appropriate TTB officer", what := "notify Secretary and revenue agent of termination", when := "prior to termination date", quote := "shall, prior to the termination date," }] }],
+    worded := [none] }
+
+noncomputable def c_s26_76 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.76»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.76», "", none⟩, rules := [{ kind := .duty, who := "person", what := "obtain insular permit before shipping liquors to US", refs := [⟨UsLaw.Usc.T26.«s7652», "a", some 0⟩], quote := "an insular permit, TTB Form 5110.51" },
+        { kind := .prohibition, who := "person", what := "ship products to US without permit to ship", exc := ["permit to ship obtained from Secretary"], quote := "may not be shipped to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_77 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.77»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.77», "a", some 0⟩, rules := [{ kind := .effect, who := "distilled spirits of Puerto Rican manufacture", what := "subject to tax equal to 26 USC 5001", when := "brought into US and withdrawn", refs := [⟨UsLaw.Usc.T26.«s5001», "", none⟩], quote := "subject to a tax equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.77», "b", some 1⟩, rules := [{ kind := .right, who := "person liable for tax", what := "credit under 26 USC 5010 for wine/flavors", refs := [⟨UsLaw.Usc.T26.«s7652», "", none⟩, ⟨UsLaw.Usc.T26.«s5010», "", none⟩], quote := "A credit against the tax imposed" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.77», "c", some 2⟩, rules := [{ kind := .duty, who := "person liable for tax", what := "establish effective tax rate per § 26.79a", cond := ["credit against tax is desired"], refs := [⟨UsLaw.Cfr.T27.«s26.79a», "", none⟩], quote := "shall establish an effective tax rate" },
+        { kind := .effect, who := "effective tax rate", what := "applied to each withdrawal or disposition", quote := "The effective tax rate established will" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s26_78 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.78»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.78», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "apply for withdrawal permit on Form 5110.51", quote := "Application for permit to compute the" },
+        { kind := .duty, who := "proprietor", what := "forward all copies to Secretary", quote := "proprietor shall forward all copies of" },
+        { kind := .duty, who := "Secretary", what := "execute permit and forward copies", cond := ["application properly prepared and in order"], quote := "Secretary or their delegate shall execute" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_79 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.79»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.79», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.79», "a", some 0⟩, rules := [{ kind := .duty, who := "revenue agent", what := "prepare gauge record, compute tax, and attach", cond := ["spirits in packages"], refs := [⟨UsLaw.Cfr.T27.«s26.164a», "", none⟩], quote := "prepare a gauge record as provided" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.79», "b", some 1⟩, rules := [{ kind := .duty, who := "revenue agent", what := "verify quantity by inspection", cond := ["spirits in cases"], quote := "verify by inspection the quantity of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.79», "c", some 2⟩, rules := [{ kind := .duty, who := "revenue agent", what := "verify quantity by gauge or inspection", cond := ["spirits in bulk conveyance"], quote := "verify by gauge or inspection the" },
+        { kind := .duty, who := "revenue agent", what := "amend and initial Form 5110.51 part I", cond := ["variation between gauge and form quantity"], quote := "amend and initial the data in" },
+        { kind := .duty, who := "revenue agent", what := "deliver Form 5110.51 copies to proprietor", quote := "deliver all copies of Form 5110.51" },
+        { kind := .duty, who := "proprietor", what := "compute and enter tax on Form 5110.51", quote := "proprietor shall then compute and enter" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s26_79a : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.79a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.79a», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "compute effective tax rate as specified ratio", refs := [⟨UsLaw.Usc.T26.«s5001», "", none⟩, ⟨UsLaw.Usc.T26.«s5041», "b", some 1⟩], quote := "compute the effective tax rate for" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.79a», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.79a», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.79a», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.79a», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.79a», "a/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.79a», "a/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.79a», "a/2/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.79a», "b", some 8⟩, rules := [{ kind := .procedure, who := "proprietor", what := "express quantities to nearest tenth proof gallon", quote := "will be expressed to the nearest" },
+        { kind := .permission, who := "proprietor", what := "round effective tax rate to decimal places", quote := "may be rounded to as many" },
+        { kind := .procedure, who := "proprietor", what := "express rate no less exact than whole cent", quote := "expressed no less exactly than the" },
+        { kind := .procedure, who := "proprietor", what := "add unit if five or over, else drop", quote := "if it is five or over" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.79a», "c", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s26_80 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.80», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "execute agreement on Form 5110.51", cond := ["proprietor wishes to defer tax payment"], refs := [⟨UsLaw.Cfr.T27.«s26.66», "", none⟩], quote := "must execute an agreement on TTB" },
+        { kind := .duty, who := "proprietor", what := "certify bond sufficiency under perjury penalties", cond := ["bond required under § 26.66"], refs := [⟨UsLaw.Cfr.T27.«s26.66», "", none⟩], quote := "must certify, under the penalties of" },
+        { kind := .duty, who := "proprietor", what := "certify tax and non-industrial status under perjury", cond := ["bond not required under § 26.66"], amt := "$50,000", refs := [⟨UsLaw.Cfr.T27.«s26.66», "", none⟩], quote := "proprietor must certify under the penalties" },
+        { kind := .duty, who := "proprietor", what := "deliver Form 5110.51 copies to revenue agent", refs := [⟨UsLaw.Cfr.T27.«s26.164a», "", none⟩], quote := "proprietor must deliver all copies of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.80», "b", some 1⟩, rules := [{ kind := .duty, who := "revenue agent", what := "verify tax computation on Form 5110.51", quote := "revenue agent shall verify the computation" },
+        { kind := .duty, who := "revenue agent", what := "execute release report and release spirits", cond := ["proprietor has sufficient bond"], quote := "execute his report of release on" },
+        { kind := .duty, who := "revenue agent", what := "distribute Form 5110.51 according to instructions", quote := "distribute TTB Form 5110.51 and" },
+        { kind := .duty, who := "revenue agent", what := "return Form 5110.51 copies with reasons", cond := ["bond insufficient or proprietor in default"], quote := "shall return all copies of TTB" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s26_81 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.81», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "enter computed tax and execute prepayment statement", cond := ["spirits released after payment of tax"], quote := "proprietor shall enter the amount of" },
+        { kind := .duty, who := "proprietor", what := "send Form 5000.25, Form 5110.51, and remittance", refs := [⟨UsLaw.Cfr.T27.«s26.164a», "", none⟩], quote := "send the original with all copies" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.81», "b", some 1⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "execute receipts and forward remaining form copies", quote := "shall execute the receipt on TTB" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.81», "c", some 2⟩, rules := [{ kind := .duty, who := "revenue agent", what := "execute report of release and release spirits", when := "on receipt of executed Form 5110.51", quote := "revenue agent shall execute the report" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s26_82 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.82»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.82», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "ship distilled spirits to United States", exc := ["shipment permit obtained under cited sections"], refs := [⟨UsLaw.Cfr.T27.«s26.114», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.115», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.116», "", none⟩], quote := "may not be shipped to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_86 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.86»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.86», "", none⟩, rules := [{ kind := .duty, who := "shipper", what := "obtain Secretary approval for bulk spirit shipment", cond := ["spirits in containers over one gallon"], quote := "prior approval for such shipment be" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_87 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.87»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.87», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "submit sworn evidence of taxpayment or permit", when := "applying under § 26.86", refs := [⟨UsLaw.Cfr.T27.«s26.80», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.81», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.78», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.86», "", none⟩], quote := "submit sworn evidence to the Secretary" },
+        { kind := .duty, who := "Secretary", what := "note approval on sworn application and return", when := "satisfied shipper complied with tax provisions", quote := "shall note his approval on both" },
+        { kind := .duty, who := "shipper", what := "submit application for permit to ship Form 5170.7", when := "on receipt of approved application", refs := [⟨UsLaw.Cfr.T27.«s26.114», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.115», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.116», "", none⟩], quote := "shipper shall submit application for permit" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_92 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.92»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.92», "a", some 0⟩, rules := [{ kind := .effect, who := "wine of Puerto Rican manufacture", what := "subject to tax under 26 USC 5041", when := "coming into US and withdrawn", refs := [⟨UsLaw.Usc.T26.«s5041», "", none⟩], quote := "subject to a tax equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.92», "b", some 1⟩, rules := [{ kind := .duty, who := "Treasury", what := "deposit wine excise taxes in PR Treasury", cond := ["PR materials and processing cost >= 50%"], amt := "50 percent", quote := "shall be deposited in the Treasury" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s26_93 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.93»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.93», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "apply for withdrawal permit on Form 5100.21", when := "wine withdrawn for US shipment", quote := "application for permit to compute the" },
+        { kind := .duty, who := "proprietor", what := "report container details and taxable grades", cond := ["withdrawal in bulk casks, barrels, kegs"], quote := "If the withdrawal is to be" },
+        { kind := .duty, who := "proprietor", what := "report bottle count, sizes, and taxable grade", cond := ["withdrawal in bottles"], quote := "proprietor shall show the number of" },
+        { kind := .duty, who := "proprietor", what := "forward all copies to Secretary", quote := "proprietor shall forward all copies of" },
+        { kind := .duty, who := "Secretary", what := "execute permit and return copies to proprietor", cond := ["application properly prepared and in order"], quote := "Secretary or their delegate shall execute" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_94 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.94»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.94», "", none⟩, rules := [{ kind := .duty, who := "proprietor", what := "compute and enter tax on Form 2900", when := "on receipt of permit", quote := "compute and enter the amount of" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_95 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.95»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.95», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "execute agreement on Form 5100.21", cond := ["proprietor wishes to defer tax payment"], refs := [⟨UsLaw.Cfr.T27.«s26.67», "", none⟩], quote := "must execute the agreement on TTB" },
+        { kind := .duty, who := "proprietor", what := "certify bond sufficiency under perjury penalties", cond := ["bond required under § 26.67"], refs := [⟨UsLaw.Cfr.T27.«s26.67», "", none⟩], quote := "must certify under the penalties of" },
+        { kind := .duty, who := "proprietor", what := "certify tax and non-industrial status under perjury", cond := ["bond not required under § 26.67"], amt := "$50,000", refs := [⟨UsLaw.Cfr.T27.«s26.67», "", none⟩], quote := "proprietor must certify under the penalties" },
+        { kind := .duty, who := "proprietor", what := "deliver all copies of Form 5100.21 to agent", quote := "deliver all copies of TTB Form" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.95», "b", some 1⟩, rules := [{ kind := .duty, who := "revenue agent", what := "verify tax computation on Form 5100.21", quote := "revenue agent shall verify the computation" },
+        { kind := .duty, who := "revenue agent", what := "execute release report and release wine", cond := ["proprietor has good and sufficient bond"], refs := [⟨UsLaw.Cfr.T27.«s26.80», "b", some 1⟩], quote := "execute his report of release on" },
+        { kind := .duty, who := "revenue agent", what := "return Form 5100.21 copies with reasons", cond := ["bond insufficient or proprietor in default"], quote := "shall return all copies of TTB" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s26_96 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.96»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.96», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "enter computed tax and execute prepayment statement", cond := ["wine withdrawn after payment of tax"], quote := "proprietor shall enter the amount of" },
+        { kind := .duty, who := "proprietor", what := "send Form 5000.25, Form 2900, and remittance", quote := "prepare TTB Form 5000.25 in duplicate" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.96», "b", some 1⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "execute receipts and forward remaining form copies", quote := "shall execute the receipt on TTB" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s26.96», "c", some 2⟩, rules := [{ kind := .duty, who := "revenue agent", what := "execute release report and release wine", when := "on receipt of executed Form 2900", quote := "revenue agent shall execute the report" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s26_96b : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.96b»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.96b», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "ship released wine to United States", exc := ["shipment permit obtained under cited sections"], refs := [⟨UsLaw.Cfr.T27.«s26.95», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.96», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.114», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.115», "", none⟩, ⟨UsLaw.Cfr.T27.«s26.116», "", none⟩], quote := "may not be shipped to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_97 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s26.97»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s26.97», "", none⟩, rules := [{ kind := .duty, who := "shipper", what := "mark containers of wine with specified particulars", quote := "must be marked with the name" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_1 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.1», "", none⟩, rules := [{ kind := .purpose, who := "part 27", what := "prescribe procedural and substantive requirements for importing distilled spirits, wines, and beer", quote := "contains procedural and substantive requirements relative" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_11 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.11», "", none⟩, rules := [{ kind := .definition, who := "terms", what := "terms have ascribed meanings in this part and prescribed forms", scope := "/us/cfr/t27/s27", quote := "terms shall have the meaning ascribed" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.11», "1", some 0⟩, rules := [{ kind := .definition, who := "Eligible flavor", what := "flavor eligible for drawback under 26 U.S.C. 5114", refs := [⟨UsLaw.Usc.T26.«s5114», "", none⟩], quote := "eligible for drawback of tax under" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.11», "2", some 1⟩, rules := [{ kind := .definition, who := "Eligible flavor", what := "flavor not manufactured on distilled spirits plant premises", quote := "Was not manufactured on the premises" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.11», "3", some 2⟩, rules := [{ kind := .definition, who := "Eligible flavor", what := "flavor not distilled on DSP premises leaving flavor absent in product", quote := "Was not subjected to distillation on" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s27_120 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.120», "", none⟩, rules := [{ kind := .permission, who := "person importing distilled spirits in bulk", what := "enter spirits into class 8 warehouse for bottling", amt := "capacity in excess of 1 gallon", quote := "may be entered into a class 8" },
+        { kind := .permission, who := "person importing distilled spirits in bulk", what := "withdraw spirits from customs custody", cond := ["entered for exportation", "or authorized bulk recipient under FAA Act"], amt := "capacity in excess of 1 gallon", refs := [⟨UsLaw.Usc.T27.«s206», "", none⟩], quote := "may be withdrawn from customs custody only if" },
+        { kind := .duty, who := "importer of bulk distilled spirits", what := "report importation and disposition as prescribed", refs := [⟨UsLaw.Cfr.T27.«s27.133», "", none⟩, ⟨UsLaw.Cfr.T27.«s27.134», "", none⟩], quote := "reported as prescribed by §§ 27.133 to 27.134" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_121 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.121», "", none⟩, rules := [{ kind := .permission, who := "bottler of imported distilled spirits", what := "bottle in conforming domestic or imported containers", quote := "may be bottled in either domestic or imported" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_133 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.133»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.133», "", none⟩, rules := [{ kind := .duty, who := "importer of distilled spirits, wines, or beer", what := "keep records and render reports under part 31", exc := ["provided in § 27.134"], refs := [⟨UsLaw.Cfr.T27.«s27.134», "", none⟩], quote := "shall keep such records and render such reports" },
+        { kind := .duty, who := "importer not taking physical possession at release", what := "keep chronological commercial records reflecting release from custody", quote := "keep commercial records reflecting such release" },
+        { kind := .exemption, who := "importer of liquors", what := "exempt from records and reports while in customs custody", quote := "will not be required under this part" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_134 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.134»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.134», "", none⟩, rules := [{ kind := .duty, who := "proprietor of qualified premises conducting importing", what := "record and report operations under governing premises regulations", quote := "recorded and reported in accordance with the regulations" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_136 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.136»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.136», "a", some 0⟩, rules := [{ kind := .duty, who := "importer", what := "maintain records and reports separately by date at business", quote := "All records and reports required by this part" },
+        { kind := .power, who := "appropriate TTB officer", what := "authorize maintaining files at another business location", quote := "authorize files, or an individual file, to be maintained" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.136», "b", some 1⟩, rules := [{ kind := .duty, who := "importer conducting wholesale operations", what := "file receipt and disposition record within one business day", when := "not later than one business day", quote := "shall be filed not later than one business" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.136», "c", some 2⟩, rules := [{ kind := .permission, who := "importer conducting only retail operations", what := "maintain loose-leaf or book daily receipt records", quote := "may maintain either loose-leaf or book records" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.136», "d", some 3⟩, rules := [{ kind := .permission, who := "importer", what := "file supporting documents under regular accounting practices", quote := "may be filed in accordance with the importer's" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s27_137 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.137»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.137», "", none⟩, rules := [{ kind := .duty, who := "importer", what := "retain records, supporting documents, and reports for three years", when := "not less than three years following withdrawal", quote := "must be retained for not less than three" },
+        { kind := .duty, who := "person retaining records", what := "make records available upon request", quote := "" },
+        { kind := .power, who := "appropriate TTB officer", what := "require records kept for up to three additional years", amt := "not more than three years", quote := "require these records to be kept for an additional" },
+        { kind := .duty, who := "person holding required records or copies", what := "make records available for inspection and copying", quote := "made available for inspection and copying" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_138 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.138»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "a", some 0⟩, rules := [{ kind := .duty, who := "person preparing transfer record for distilled spirits", what := "show importer and required spirit details", refs := [⟨UsLaw.Cfr.T27.«s27.172», "", none⟩, ⟨UsLaw.Cfr.T27.«s27.138», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s27.138», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s27.138», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s27.138», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s27.138», "a/5", some 5⟩, ⟨UsLaw.Cfr.T27.«s27.138», "a/6", some 6⟩, ⟨UsLaw.Cfr.T27.«s27.138», "a/7", some 7⟩, ⟨UsLaw.Cfr.T27.«s27.138», "a/8", some 8⟩, ⟨UsLaw.Cfr.T27.«s27.138», "a/9", some 9⟩, ⟨UsLaw.Cfr.T27.«s27.138», "a/10", some 10⟩, ⟨UsLaw.Cfr.T27.«s27.138», "a/11", some 11⟩], quote := "must identify the importer and show the following" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "a/11", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "b", some 12⟩, rules := [{ kind := .duty, who := "person preparing transfer record for wine", what := "show importer and required wine details", refs := [⟨UsLaw.Cfr.T27.«s27.172», "", none⟩, ⟨UsLaw.Cfr.T27.«s27.138», "b/1", some 13⟩, ⟨UsLaw.Cfr.T27.«s27.138», "b/2", some 14⟩, ⟨UsLaw.Cfr.T27.«s27.138», "b/3", some 15⟩, ⟨UsLaw.Cfr.T27.«s27.138», "b/4", some 16⟩, ⟨UsLaw.Cfr.T27.«s27.138», "b/5", some 17⟩, ⟨UsLaw.Cfr.T27.«s27.138», "b/6", some 18⟩, ⟨UsLaw.Cfr.T27.«s27.138», "b/7", some 19⟩, ⟨UsLaw.Cfr.T27.«s27.138», "b/8", some 20⟩], quote := "must identify the importer and show the following" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "b/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "b/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "b/3", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "b/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "b/5", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "b/6", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "b/7", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "b/8", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "c", some 21⟩, rules := [{ kind := .duty, who := "person preparing transfer record for beer", what := "show importer and required beer details", refs := [⟨UsLaw.Cfr.T27.«s27.172», "", none⟩, ⟨UsLaw.Cfr.T27.«s27.138», "c/1", some 22⟩, ⟨UsLaw.Cfr.T27.«s27.138», "c/2", some 23⟩, ⟨UsLaw.Cfr.T27.«s27.138», "c/3", some 24⟩, ⟨UsLaw.Cfr.T27.«s27.138», "c/4", some 25⟩, ⟨UsLaw.Cfr.T27.«s27.138», "c/5", some 26⟩, ⟨UsLaw.Cfr.T27.«s27.138», "c/6", some 27⟩, ⟨UsLaw.Cfr.T27.«s27.138», "c/7", some 28⟩, ⟨UsLaw.Cfr.T27.«s27.138», "c/8", some 29⟩], quote := "must identify the importer and show the following" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "c/1", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "c/2", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "c/3", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "c/4", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "c/5", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "c/6", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "c/7", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.138», "c/8", some 29⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s27_139 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.139»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.139», "", none⟩, rules := [{ kind := .duty, who := "person preparing package gauge record", what := "prepare record showing date, transaction, and package details", refs := [⟨UsLaw.Cfr.T27.«s27.139», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s27.139», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s27.139», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s27.139», "c/2", some 4⟩, ⟨UsLaw.Cfr.T27.«s27.139», "c/3", some 5⟩, ⟨UsLaw.Cfr.T27.«s27.139», "c/4", some 6⟩, ⟨UsLaw.Cfr.T27.«s27.139», "c/5", some 7⟩, ⟨UsLaw.Cfr.T27.«s27.139», "c/6", some 8⟩, ⟨UsLaw.Cfr.T27.«s27.139», "c/7", some 9⟩], quote := "package gauge record shall be prepared to show" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.139», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.139», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.139», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.139», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.139», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.139», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.139», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.139», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.139», "c/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.139», "c/7", some 9⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s27_140 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.140»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "a", some 0⟩, rules := [{ kind := .definition, who := "Affiliate", what := "entity controlling or under common control with another", quote := "Affiliate means any one of" },
+        { kind := .definition, who := "Produced", what := "removed from the fermenter", quote := "Produced, when used with reference" },
+        { kind := .definition, who := "Proper cellar treatment", what := "authorized production practice for natural wine", quote := "Proper cellar treatment means a" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "b", some 1⟩, rules := [{ kind := .duty, who := "importer of natural wine", what := "possess producing country certification of proper cellar treatment", exc := ["b/iii/A", "b/iii/B", "ii/A", "ii/B", "ii/C", "ii/D"], when := "at time of filing entry", refs := [⟨UsLaw.Cfr.T27.«s27.140», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T27.«s27.140», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T27.«s27.140», "b/1/iii", some 5⟩], quote := "importer of natural wine must have" },
+        { kind := .duty, who := "bottler of bulk wine", what := "possess producing country certification of proper cellar treatment", when := "when wine withdrawn from premises", refs := [⟨UsLaw.Cfr.T27.«s27.140», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T27.«s27.140», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T27.«s27.140», "b/1/iii", some 5⟩], quote := "bottler of bulk wine must be" },
+        { kind := .duty, who := "importer or bottler", what := "provide certificate upon request to TTB or customs", quote := "must provide the certificate upon request" },
+        { kind := .permission, who := "importer or bottler", what := "satisfy requirement by providing original, photocopy, or electronic copy", quote := "satisfied by providing the original certification" },
+        { kind := .duty, who := "importer or bottler", what := "provide certificate info upon request for 3 years", amt := "3 years", quote := "importer or bottler must provide, such" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "certification", what := "be from authorized governmental entity of producing country", quote := "Must be from a governmental or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "certification", what := "include results of wine laboratory analysis", quote := "Must include the results of a" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "importer", what := "possess certification at time of release from customs", when := "at release from customs custody", quote := "Must be in the possession of" },
+        { kind := .permission, who := "importer", what := "cover multiple importations meeting specified identity criteria with one certification", quote := "may cover multiple importations provided that" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "b/2/i/A", some 8⟩, rules := [{ kind := .exemption, who := "importer", what := "exempt from producing country certification and analysis requirements", cond := ["wine imported subject to international agreement"], exc := ["international agreement requires certification"], quote := "no producing country certification and laboratory" },
+        { kind := .duty, who := "importer", what := "possess certification if required by international agreement", cond := ["international agreement requires certification"], when := "at release from customs custody", quote := "importer must have in his or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "b/2/i/B", some 9⟩, rules := [{ kind := .permission, who := "importer", what := "self-certify proper cellar treatment", cond := ["owns or controls basic-permitted winery"], quote := "importer may self-certify that the" },
+        { kind := .duty, who := "importer", what := "possess completed self-certification and qualifying records", cond := ["importer self-certifies"], when := "at release from customs custody", refs := [⟨UsLaw.Cfr.T27.«s27.140», "b/2/ii/D", some 14⟩], quote := "must be in the possession of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "b/2/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "b/2/ii/A", some 11⟩, rules := [{ kind := .exemption, who := "natural wine produced before January 1, 2005", what := "exempt from certification requirements under section", quote := "following are exempt from any certification" },
+        { kind := .duty, who := "importer", what := "possess records establishing wine produced before January 1, 2005", cond := ["wine produced before January 1, 2005"], when := "at release from customs custody", quote := "importer must have in his or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "b/2/ii/B", some 12⟩, rules := [{ kind := .exemption, who := "personal non-commercial importations of natural wine", what := "exempt from certification requirements under section", quote := "personal, non-commercial nature" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "b/2/ii/C", some 13⟩, rules := [{ kind := .exemption, who := "commercial samples of natural wine", what := "exempt from certification requirements under section", quote := "constitute commercial samples" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "b/2/ii/D", some 14⟩, rules := [{ kind := .exemption, who := "imported natural wine on international passenger carriers", what := "exempt from certification requirements under section", quote := "held on board international passenger carriers" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "d/1", some 17⟩, rules := [{ kind := .duty, who := "certifier", what := "state legal name and address of producer in block 1", quote := "Block 1 must state the legal" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "d/2", some 18⟩, rules := [{ kind := .duty, who := "certifier", what := "include complete description of wine in block 2", quote := "Block 2 must include a complete" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "d/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "d/3/i", some 20⟩, rules := [{ kind := .duty, who := "importer", what := "check box 3a and ensure completion of blocks 4-5", cond := ["no alternative certification applies"], refs := [⟨UsLaw.Cfr.T27.«s27.140», "b/1/iii", some 5⟩], quote := "check box 3a and ensure that" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "d/3/ii", some 21⟩, rules := [{ kind := .duty, who := "importer", what := "check box 3b and complete block 4", cond := ["self-certification under (b)(2)(i)(B) applies"], refs := [⟨UsLaw.Cfr.T27.«s27.140», "b/2/i/B", some 9⟩], quote := "check box 3b and complete the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.140», "d/4", some 22⟩, rules := [{ kind := .duty, who := "importer", what := "complete block 6 with TTB label approval identification number", cond := ["submitted subsequent to label approval"], quote := "importer must complete block 6 by" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s27_171 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.171»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.171», "a", some 0⟩, rules := [{ kind := .permission, who := "proprietor of a distilled spirits plant", what := "withdraw bulk imported distilled spirits from customs tax-free to bonded premises", refs := [⟨UsLaw.Usc.T26.«s5001», "", none⟩], quote := "Imported distilled spirits in bulk containers" },
+        { kind := .prohibition, who := "proprietor of a distilled spirits plant", what := "redistill or denature imported spirits unless 185 proof or more", exc := ["185 degrees or more of proof"], quote := "redistilled or denatured only if of" },
+        { kind := .permission, who := "proprietor of a distilled spirits plant", what := "withdraw imported spirits from bonded premises for IRC ch 51 purposes", quote := "withdrawn from the bonded premises of" },
+        { kind := .duty, who := "proprietor of a distilled spirits plant", what := "receive, store, withdraw, transfer imported spirits under part 19", quote := "subject to the applicable provisions of" },
+        { kind := .exemption, who := "distilled spirits plant proprietors", what := "exempt from filing TTB Form 5100.16 to receive imported spirits", quote := "not required to file application on" },
+        { kind := .effect, who := "proprietor of bonded premises", what := "becomes liable for tax on spirits withdrawn from customs custody", when := "upon release from customs custody", refs := [⟨UsLaw.Usc.T26.«s5232», "", none⟩], quote := "shall become liable for the tax" },
+        { kind := .effect, who := "importer", what := "relieved of tax liability upon release of spirits to DSP", when := "upon release of the spirits from", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.171», "b", some 1⟩, rules := [{ kind := .permission, who := "proprietor of a bonded wine cellar", what := "withdraw bulk natural wine from customs tax-free to bonded premises", refs := [⟨UsLaw.Cfr.T27.«s27.11», "", none⟩, ⟨UsLaw.Usc.T26.«s5041», "", none⟩], quote := "Imported “natural wine,” as defined in" },
+        { kind := .permission, who := "proprietor of a bonded wine cellar", what := "withdraw transferred imported wine for any IRC ch 51 purpose", quote := "withdrawn from a bonded wine cellar" },
+        { kind := .effect, who := "proprietor of bonded wine premises", what := "becomes liable for tax on wine transferred under 26 USC 5364", refs := [⟨UsLaw.Usc.T26.«s5364», "", none⟩], quote := "becomes liable for the tax on" },
+        { kind := .effect, who := "importer", what := "relieved of tax liability upon release of wine from customs", when := "Upon release of the wine from", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.171», "c", some 2⟩, rules := [{ kind := .permission, who := "proprietor of a bonded brewery", what := "withdraw bulk beer from customs tax-free to brewery premises", refs := [⟨UsLaw.Usc.T26.«s5051», "", none⟩], quote := "Imported bulk beer may, under the" },
+        { kind := .permission, who := "proprietor of a bonded brewery", what := "withdraw transferred imported beer for any IRC ch 51 purpose", quote := "withdrawn from a brewery's the premises" },
+        { kind := .effect, who := "proprietor of bonded brewery", what := "becomes liable for tax on beer transferred under 26 USC 5418", refs := [⟨UsLaw.Usc.T26.«s5418», "", none⟩], quote := "becomes liable for the tax on" },
+        { kind := .effect, who := "importer", what := "relieved of tax liability upon release of beer from customs", when := "Upon release of the beer from", quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s27_172 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.172»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.172», "a/1", some 1⟩, rules := [{ kind := .duty, who := "importer", what := "prepare separate transfer record per conveyance according to § 27.138", refs := [⟨UsLaw.Cfr.T27.«s27.138», "", none⟩], quote := "must prepare a transfer record according" },
+        { kind := .duty, who := "importer", what := "maintain records and substantiations pursuant to § 27.137", refs := [⟨UsLaw.Cfr.T27.«s27.137», "", none⟩, ⟨UsLaw.Cfr.T27.«s27.172», "b", some 3⟩], quote := "importer must maintain these records and" },
+        { kind := .duty, who := "importer", what := "make records available upon request to TTB or customs", quote := "make them available upon request of" },
+        { kind := .duty, who := "importer", what := "provide copy of transfer record to recipient", cond := ["recipient is not importer"], quote := "provide a copy of the record" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.172», "a/2", some 2⟩, rules := [{ kind := .duty, who := "importer", what := "prepare package gauge record under § 27.139 and maintain with transfer record", cond := ["distilled spirits in packages"], refs := [⟨UsLaw.Cfr.T27.«s27.139», "", none⟩], quote := "importer must prepare a package gauge" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.172», "b", some 3⟩, rules := [{ kind := .duty, who := "importer", what := "file required entry information with CBP when filing electronically", cond := ["filing electronically"], when := "at filing entry or entry summary", refs := [⟨UsLaw.Cfr.T27.«s27.172», "b/1", some 4⟩, ⟨UsLaw.Cfr.T27.«s27.172», "b/2", some 5⟩, ⟨UsLaw.Cfr.T27.«s27.172», "b/3", some 6⟩, ⟨UsLaw.Cfr.T27.«s27.172», "b/4", some 7⟩, ⟨UsLaw.Cfr.T27.«s27.172», "b/5", some 8⟩], quote := "importer, if filing electronically, must file" },
+        { kind := .effect, who := "required information", what := "satisfied if required by and filed with CBP on entry", quote := "will satisfy the requirements of this" },
+        { kind := .duty, who := "importer", what := "retain required information and supporting documentation as records", quote := "Regardless of the method of filing," },
+        { kind := .duty, who := "importer", what := "make retained records available for inspection", quote := "make such records available for inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.172», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.172», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.172», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.172», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.172», "b/5", some 8⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s27_174 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.174»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.174», "", none⟩, rules := [{ kind := .duty, who := "customs officer", what := "seal openings of tank car or tank truck with customs seals", cond := ["spirits transported by tank car or tank truck"], quote := "all openings affording access to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_175 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.175»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.175», "", none⟩, rules := [{ kind := .duty, who := "proprietors of distilled spirits plants", what := "follow 27 CFR part 19 requirements for spirits received in bond", quote := "shall follow the requirements in 27" },
+        { kind := .permission, who := "proprietors of distilled spirits plants", what := "receive imported spirits without bond if exempt under § 19.151(d)", refs := [⟨UsLaw.Cfr.T27.«s19.151», "d", some 3⟩], quote := "may receive such imported spirits even" },
+        { kind := .exemption, who := "proprietors of distilled spirits plants", what := "exempt from filing Form 5100.16 application to receive imported spirits", quote := "not required to file application on" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_181 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.181»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.181», "a", some 0⟩, rules := [{ kind := .permission, who := "United States or any Government agency", what := "withdraw imported distilled spirits tax-free upon filing proper entry", refs := [⟨UsLaw.Usc.T26.«s5313», "", none⟩], quote := "may, upon filing proper customs entry," },
+        { kind := .duty, who := "United States or any Government agency", what := "obtain permit from TTB prior to withdrawing distilled spirits", when := "before any distilled spirits withdrawn", quote := "a permit to procure the spirits" },
+        { kind := .exemption, who := "Government agency", what := "exempt from bond to procure and withdraw tax-free spirits", quote := "A bond is not required for" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.181», "b", some 1⟩, rules := [{ kind := .other, who := "United States or any Government agency", what := "withdrawals of domestic tax-free spirits governed by part 22 subpart N", quote := "provisions of subpart N of part" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s27_182 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.182»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.182», "a", some 0⟩, rules := [{ kind := .effect, who := "existing permits on Form 1444", what := "remain valid and regulated under subpart provisions for Form 5150.33", quote := "All permits previously issued to the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.182», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Government agency", what := "apply on Form 5150.33 for permit to withdraw spirits tax-free", quote := "must apply for a permit to" },
+        { kind := .duty, who := "appropriate TTB officer", what := "return approved Form 5150.33 to agency", when := "upon approval", quote := "Form 5150.33 will be returned" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.182», "b/2", some 3⟩, rules := [{ kind := .permission, who := "Government agency", what := "annotate Form 5150.33 to cover withdrawals under part 22", quote := "Form 5150.33 may be annotated" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.182», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "Government agency", what := "separate permit not required for each port of entry", quote := "A separate permit is not required" },
+        { kind := .permission, who := "Government agency", what := "indicate multiple applicable ports of entry on Form 5150.33", quote := "may be completed to indicate the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.182», "b/4", some 5⟩, rules := [{ kind := .permission, who := "Government agency", what := "request single subpart/part 22 permit for sub-agencies, or file individually", quote := "single permit authorizing all sub-agencies under" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.182», "b/5", some 6⟩, rules := [{ kind := .duty, who := "applicant Government agency", what := "sign application by authorized head or incumbent and furnish evidence", quote := "Each application for a permit shall" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.182», "c", some 7⟩, rules := [{ kind := .prohibition, who := "Government agency", what := "use spirits withdrawn under subpart for non-Government purposes", quote := "may not be used for non-Government" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.182», "d", some 8⟩, rules := [{ kind := .effect, who := "permits on Form 5150.33 and Form 1444", what := "remain in force until surrendered or canceled", quote := "remain in force until surrendered or" },
+        { kind := .duty, who := "Government agency", what := "destroy port director copies and forward original permit upon cancellation", when := "upon surrender or cancellation", quote := "obtain and destroy all photocopies of" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s27_183 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.183»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.183», "", none⟩, rules := [{ kind := .duty, who := "Government agency", what := "retain original permit Form 5150.33 on file", quote := "must retain the original of its" },
+        { kind := .duty, who := "Government agency", what := "attach list of all authorized locations to single permit", cond := ["agency holds single permit for sub-agencies"], quote := "attachment to the permit must list" },
+        { kind := .duty, who := "Government agency", what := "file permit number with customs entry if filing electronically", cond := ["filing electronically"], when := "when withdrawing spirits tax-free", quote := "must file its TTB-issued permit number" },
+        { kind := .duty, who := "Government agency", what := "make permit copy available to customs officer upon request", cond := ["not filing electronically"], when := "upon request", quote := "make a copy of the permit" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_184 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.184»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.184», "", none⟩, rules := [{ kind := .duty, who := "Government agencies", what := "file total spirits quantity and electronic permit number on entry", refs := [⟨UsLaw.Cfr.T27.«s27.183», "", none⟩], quote := "must file, along with filing the" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_2 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.2», "a", some 0⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "prescribe all forms required by this part", quote := "authorized to prescribe all forms required" },
+        { kind := .duty, who := "person submitting form", what := "furnish all called-for information and file per instructions", quote := "All of the information called for" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.2», "b", some 1⟩, rules := [{ kind := .other, who := "TTB", what := "make prescribed forms available online or by mail request", quote := "Forms prescribed by this part are" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s27_201 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.201», "", none⟩, rules := [{ kind := .effect, who := "subpart provisions", what := "apply only to liquor bottles of 200 ml or more", exc := ["expressly applied to bottles under 200 ml"], amt := "200 ml", quote := "apply only to liquor bottles having" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_202 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.202», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "import distilled spirits in containers <= 1 gallon nonconforming to § 5.203", amt := "1 gallon", refs := [⟨UsLaw.Cfr.T27.«s5.203», "", none⟩], quote := "shall be imported only in liquor" },
+        { kind := .permission, who := "person", what := "import empty liquor bottles conforming to regulations for packaging distilled spirits", quote := "Empty liquor bottles, including liquor bottles" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_204 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.204», "a", some 0⟩, rules := [{ kind := .permission, who := "importer or bottler", what := "import distinctive liquor bottles", quote := "distinctive shape or design, including bottles" },
+        { kind := .duty, who := "importer", what := "submit Form 5100.31 for approval prior to importing filled bottles", when := "prior to importation", quote := "importer shall submit TTB Form 5100.31" },
+        { kind := .duty, who := "bottler", what := "obtain approval on Form 5100.31 prior to using empty bottles", when := "prior to using the bottles", quote := "bottler shall obtain approval from the" },
+        { kind := .duty, who := "importer or bottler", what := "certify total bottle capacity in milliliters on Form 5100.31", quote := "certify as to the total capacity" },
+        { kind := .duty, who := "applicant", what := "affix bottle photograph and label to each Form 5100.31 copy", quote := "affix a readily legible photograph" },
+        { kind := .prohibition, who := "applicant", what := "submit actual bottle or model unless specifically requested", exc := ["specifically requested to do so"], quote := "shall not submit an actual bottle" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.204», "b/1", some 2⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "approve Form 5100.31 if bottle meets specified criteria", refs := [⟨UsLaw.Cfr.T27.«s27.204», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T27.«s27.204», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T27.«s27.204», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T27.«s27.204», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T27.«s27.204», "b/1/v", some 7⟩], quote := "shall be approved provided such bottles" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.204», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.204», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.204», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.204», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.204», "b/1/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.204», "b/2", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "keep copy of approved Form 5100.31 and photograph on file", quote := "keep a copy of the approved" },
+        { kind := .duty, who := "appropriate TTB officer", what := "notify applicant of disapproval decision and reasons", cond := ["Form 5100.31 is disapproved"], quote := "applicant shall be notified of the" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s27_206 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.206»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.206», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "disapprove deceptive bottle for use as liquor bottle", quote := "authorized to disapprove any bottle, including" },
+        { kind := .prohibition, who := "person", what := "import disapproved bottles into the United States", quote := "Disapproved bottles may not be imported" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_207 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.207»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.207», "", none⟩, rules := [{ kind := .permission, who := "person", what := "import and furnish empty liquor bottles for display if marked", quote := "Empty liquor bottles may be imported" },
+        { kind := .duty, who := "importer", what := "keep receipt and disposition records of display bottles", quote := "importer shall keep records of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_208 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.208»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.208», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "authorize bringing nonconforming liquor bottles upon letterhead application", refs := [⟨UsLaw.Cfr.T27.«s27.206», "", none⟩], quote := "may, in nonrecurring cases, authorize" },
+        { kind := .duty, who := "person bringing authorized nonconforming bottles", what := "maintain proof of authorization for at least 3 years", amt := "3 years", quote := "must maintain proof of such authorization" },
+        { kind := .duty, who := "person bringing authorized nonconforming bottles", what := "make authorization proof available upon request", quote := "make it available upon request by" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_209 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.209»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.209», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "authorize importer to receive assembled used liquor bottles", refs := [⟨UsLaw.Cfr.T27.«s31.203», "", none⟩], quote := "may pursuant to letterhead application authorize" },
+        { kind := .permission, who := "importer", what := "store received used liquor bottles pending export for reuse", quote := "stored at any suitable location pending" },
+        { kind := .duty, who := "importer", what := "keep records of receipt and disposition of used bottles", quote := "importer shall keep records of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_221 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.221»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.221», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "file application with appropriate TTB officer for alternate method", refs := [⟨UsLaw.Cfr.T27.«s27.221», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s27.221», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s27.221», "a/3", some 3⟩], quote := "must file an application with the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.221», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.221», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.221», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "appropriate TTB officer", what := "authorize alternate method relating to assessment, payment, or collection of tax", quote := "No alternate method or procedure relating" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.221», "b", some 4⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "determine if alternate method hinders administration or jeopardizes revenue", when := "When an application for use of", quote := "" },
+        { kind := .power, who := "appropriate TTB officer", what := "approve alternate method if finding good cause and statutory criteria", refs := [⟨UsLaw.Cfr.T27.«s27.221», "b/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s27.221», "b/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s27.221», "b/3", some 7⟩], quote := "appropriate TTB officer may approve the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.221», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.221», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.221», "b/3", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "use alternate method or procedure prior to receiving approval", quote := "No alternate method or procedure shall" },
+        { kind := .power, who := "appropriate TTB officer", what := "withdraw alternate method authorization when revenue jeopardized or administration hindered", quote := "Authorization for the alternate method or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s27_222 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.222»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.222», "", none⟩, rules := [{ kind := .effect, who := "denatured spirits and fuel alcohol", what := "treated as spirits and subject to tax", refs := [⟨UsLaw.Cfr.T27.«s27.40», "a", some 0⟩], quote := "treated as spirits for purposes of this part" },
+        { kind := .duty, who := "importer", what := "pay tax upon importation", exc := ["withdrawn for US use under subpart M", "transferred to distilled spirits plant under subpart L"], when := "upon importation", refs := [⟨UsLaw.Cfr.T27.«s27.40», "a", some 0⟩], quote := "The tax must be paid upon importation" },
+        { kind := .permission, who := "person", what := "withdraw spirits from customs custody free of tax for US use", scope := "subpart M", quote := "withdrawn from customs custody free of tax" },
+        { kind := .permission, who := "person", what := "withdraw spirits without payment of tax to distilled spirits plant", scope := "subpart L", quote := "transferred to a distilled spirits plant" },
+        { kind := .permission, who := "person", what := "withdraw denatured spirits or fuel alcohol free of tax", cond := ["conforms to formula in part 21 or § 19.746"], refs := [⟨UsLaw.Cfr.T27.«s19.746», "", none⟩], quote := "may be withdrawn free of tax" },
+        { kind := .effect, who := "denaturation or rendering unfit", what := "deemed to have occurred at distilled spirits plant", quote := "deemed to have occurred at the distilled" },
+        { kind := .duty, who := "proprietor of distilled spirits plant", what := "comply with part 21 or § 19.746", refs := [⟨UsLaw.Cfr.T27.«s19.746», "", none⟩], quote := "proprietor of which is responsible for compliance" },
+        { kind := .duty, who := "importer", what := "conform imported fuel alcohol to requirements of § 19.742", refs := [⟨UsLaw.Cfr.T27.«s19.742», "", none⟩], quote := "Imported fuel alcohol shall also conform to" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_250 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.250»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.250», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "procedural requirements for imported alcohol internal revenue tax refunds", refs := [⟨UsLaw.Usc.T26.«s5001», "c/4", some 32⟩, ⟨UsLaw.Usc.T26.«s5041», "c/7", some 37⟩, ⟨UsLaw.Usc.T26.«s5051», "a/6", some 26⟩], quote := "procedural requirements relative to the refunds" },
+        { kind := .effect, who := "subpart refunds", what := "apply only to imported products entered on or after January 1, 2023", when := "on or after January 1, 2023", quote := "apply only to imported products entered" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_252 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.252»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.252», "", none⟩, rules := [{ kind := .definition, who := "CBMA", what := "Craft Beverage Modernization Act provisions of Public Law 115-97", quote := "The Craft Beverage Modernization Act provisions" },
+        { kind := .definition, who := "CBMA importer refund claims system", what := "electronic system established by TTB for refund claims", refs := [⟨UsLaw.Cfr.T27.«s27.264», "", none⟩], quote := "The electronic system established by TTB for the collection" },
+        { kind := .definition, who := "CBMA tax benefits", what := "reduced tax rates or tax credits under CBMA", refs := [⟨UsLaw.Usc.T26.«s5001», "c/1", some 12⟩, ⟨UsLaw.Usc.T26.«s5041», "c/1", some 9⟩, ⟨UsLaw.Usc.T26.«s5051», "a/1", some 1⟩], quote := "The reduced tax rates or tax credits" },
+        { kind := .definition, who := "Foreign producer", what := "foreign distilled spirits operation, wine producer, or brewer", quote := "A foreign distilled spirits operation, wine producer" },
+        { kind := .definition, who := "Foreign Producer ID", what := "identification number issued to registered foreign producer", refs := [⟨UsLaw.Cfr.T27.«s27.254», "", none⟩], quote := "The identification number issued to a foreign" },
+        { kind := .definition, who := "Foreign producer registration and assignment system", what := "electronic system established by TTB for registration and assignment", refs := [⟨UsLaw.Cfr.T27.«s27.254», "", none⟩, ⟨UsLaw.Cfr.T27.«s27.262», "", none⟩], quote := "The electronic system established by TTB for the collection of information related" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_254 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.254»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.254», "a", some 0⟩, rules := [{ kind := .duty, who := "foreign producer electing to assign CBMA benefits", what := "register with TTB and receive Foreign Producer ID", quote := "must first register with TTB and receive" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.254», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.254», "b/1", some 2⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide name, country of residence, and principal business address", quote := "The name, country of residence, and principal" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.254», "b/2", some 3⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide authorized employee or owner details", quote := "The name, title, country of residence" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.254», "b/3", some 4⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide submitter details if different than authorized individual", cond := ["different than the individual in b/2"], refs := [⟨UsLaw.Cfr.T27.«s27.254», "b/2", some 3⟩], quote := "If different than the individual identified" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.254», "b/4", some 5⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide FDA Food Facility Registration numbers", refs := [⟨UsLaw.Cfr.T21.«s1.225», "", none⟩, ⟨UsLaw.Cfr.T21.«s1.281», "a/6/ii", some 12⟩], quote := "The Food Facility Registration number(s) obtained from" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.254», "b/5", some 6⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide ownership identifying information or certification", refs := [⟨UsLaw.Cfr.T27.«s27.256», "", none⟩], quote := "Identifying information for the individuals and/or entities" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.254», "b/6", some 7⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide prescribed certifications, acknowledgment, and consent to electronic revocation notice", quote := "Any prescribed certifications attesting to the authority" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.254», "b/7", some 8⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide additional information required to verify identity", refs := [⟨UsLaw.Usc.T26.«s6109», "", none⟩], quote := "Any additional information required by the appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.254», "b/8", some 9⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide additional information required on case-by-case basis", quote := "Any additional information required by the appropriate TTB officer on a case-by-case" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.254», "c", some 10⟩, rules := [{ kind := .duty, who := "foreign producer", what := "submit registration information in English and English alphabet", exc := ["name or street in foreign language"], quote := "All registration information must be submitted in" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.254», "d", some 11⟩, rules := [{ kind := .duty, who := "foreign producer", what := "submit registration information electronically using TTB format", refs := [⟨UsLaw.Cfr.T27.«s27.254», "b", some 1⟩], quote := "must submit the information required by paragraph" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s27_256 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.256»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.256», "a", some 0⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide ownership information under paragraph b", cond := ["10% owner also owns domestic or assigning producer"], exc := ["foreign producer certifies scenario does not apply"], refs := [⟨UsLaw.Cfr.T27.«s27.256», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s27.254», "", none⟩], quote := "provide, as part of the registration" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.256», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.256», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide name, address, and phone number of individual owner", cond := ["required by paragraph a"], refs := [⟨UsLaw.Cfr.T27.«s27.256», "a", some 0⟩], quote := "The name, address, and phone number" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.256», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.256», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide name, address, and phone number of entity owner", cond := ["required by paragraph a"], refs := [⟨UsLaw.Cfr.T27.«s27.256», "a", some 0⟩], quote := "The name, address, and phone number of the entity" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.256», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide Employer Identification Number or DUNS number of entity owner", cond := ["required by paragraph a", "entity has such number"], refs := [⟨UsLaw.Cfr.T27.«s27.256», "a", some 0⟩], quote := "If the entity is a U.S. entity" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 6, some 7] }
+
+noncomputable def c_s27_258 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.258»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.258», "", none⟩, rules := [{ kind := .duty, who := "foreign producer", what := "update registration with new information within 60 days", when := "change to submitted information", refs := [⟨UsLaw.Cfr.T27.«s27.254», "", none⟩], quote := "must update its registration with the new" },
+        { kind := .effect, who := "foreign producer registration", what := "deemed invalid and foreign producer unable to assign benefits", cond := ["TTB determines failure to update registration"], exc := ["registration updated or TTB satisfied no update required"], quote := "registration is deemed invalid and the foreign" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_260 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.260»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.260», "a", some 0⟩, rules := [{ kind := .duty, who := "foreign producer", what := "identify at least one authorized person", quote := "must identify at least one person authorized" },
+        { kind := .duty, who := "initial registrant", what := "have authorization to register, edit, designate persons, and assign", refs := [⟨UsLaw.Cfr.T27.«s27.254», "", none⟩], quote := "must have authorization from the foreign producer" },
+        { kind := .duty, who := "authorized representative", what := "have authority to receive and respond to TTB communications", refs := [⟨UsLaw.Cfr.T27.«s27.268», "b", some 1⟩], quote := "must have authority to receive and respond" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.260», "b/1", some 2⟩, rules := [{ kind := .permission, who := "foreign producer", what := "authorize more than one person within system", quote := "may authorize more than one person to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.260», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide name and email address to designate person", quote := "The name and email address of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.260», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide appropriate system role for designated person", refs := [⟨UsLaw.Cfr.T27.«s27.260», "a", some 0⟩], quote := "The appropriate system role for the person" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.260», "b/2", some 5⟩, rules := [{ kind := .power, who := "TTB", what := "collect additional identity verification information from additional person", refs := [⟨UsLaw.Usc.T26.«s6109», "", none⟩], quote := "TTB may collect additional information from" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.260», "c", some 6⟩, rules := [{ kind := .duty, who := "individual acting for foreign producer", what := "maintain proof of authority and provide to TTB upon request", quote := "must maintain documentation establishing the individual's" },
+        { kind := .duty, who := "representative", what := "be authorized pursuant to power of attorney or acceptable document", quote := "Any representative must be authorized by the" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s27_262 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.262»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "a", some 0⟩, rules := [{ kind := .permission, who := "registered foreign producer", what := "assign CBMA tax benefits to importers", refs := [⟨UsLaw.Cfr.T27.«s27.254», "", none⟩], quote := "may assign its CBMA tax benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b/1", some 2⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide calendar year of assigned benefits", quote := "The calendar year for which the CBMA" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b/2", some 3⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide importer permit or TTB reference number", quote := "The TTB importer permit number or TTB-assigned" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b/3", some 4⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide IRC classification of product", quote := "The Internal Revenue Code classification of the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b/4/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b/4/i/A", some 7⟩, rules := [{ kind := .permission, who := "foreign producer", what := "assign $2.70 per proof gallon rate on first 100,000 gallons", amt := "$2.70/proof gallon; 100000 proof gallons", quote := "The reduced tax rate of $2.70" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b/4/i/B", some 8⟩, rules := [{ kind := .permission, who := "foreign producer", what := "assign $13.34 per proof gallon rate on next 22.13M gallons", amt := "$13.34/proof gallon; 22130000 proof gallons", quote := "The reduced tax rate of $13.34" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b/4/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b/4/ii/A", some 10⟩, rules := [{ kind := .permission, who := "foreign producer", what := "assign wine credit on first 30,000 wine gallons", amt := "$1.00/gallon; 6.2 cents/gallon; 30000 gallons", quote := "The tax credit of $1 per wine" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b/4/ii/B", some 11⟩, rules := [{ kind := .permission, who := "foreign producer", what := "assign wine credit on next 100,000 wine gallons", amt := "90 cents/gallon; 5.6 cents/gallon; 100000 gallons", quote := "The tax credit of 90 cents per" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b/4/ii/C", some 12⟩, rules := [{ kind := .permission, who := "foreign producer", what := "assign wine credit on next 620,000 wine gallons", amt := "53.5 cents/gallon; 3.3 cents/gallon; 620000 gallons", quote := "The tax credit of 53.5 cents per" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b/4/iii", some 13⟩, rules := [{ kind := .permission, who := "foreign producer", what := "assign beer rate of $16 per barrel on first 6M barrels", amt := "$16/barrel; 6000000 barrels", quote := "the reduced tax rate of $16 per" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b/5", some 14⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide quantity of assigned rate or credit", quote := "The quantity by proof gallons, wine gallons" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b/6", some 15⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide certifications attesting authority and acknowledging limitations", quote := "Any prescribed certifications attesting to the submitter's" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "b/7", some 16⟩, rules := [{ kind := .duty, who := "foreign producer", what := "provide additional information required case-by-case", quote := "Any additional information required by the appropriate TTB officer on a case-by-case basis" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "c", some 17⟩, rules := [{ kind := .prohibition, who := "foreign producer", what := "assign CBMA benefits on products it did not produce", exc := ["it produced the product"], quote := "may not assign CBMA tax benefits on" },
+        { kind := .duty, who := "foreign producer", what := "limit assignments to statutory limits and projected import quantities", refs := [⟨UsLaw.Cfr.T27.«s27.262», "b/4", some 5⟩], quote := "cannot exceed the quantities of the foreign" },
+        { kind := .effect, who := "producers under common ownership", what := "grouped together for assignment quantity limitations", refs := [⟨UsLaw.Cfr.T27.«s27.262», "c/2/i", some 20⟩, ⟨UsLaw.Cfr.T27.«s27.262», "c/2/ii", some 21⟩, ⟨UsLaw.Cfr.T27.«s27.262», "c/2/iii", some 22⟩, ⟨UsLaw.Cfr.T27.«s27.262», "c/2/iv", some 23⟩], quote := "grouped together when applying the quantity limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "c/2/i", some 20⟩, rules := [{ kind := .effect, who := "parent-subsidiary controlled group", what := "subject to common quantity limitations", refs := [⟨UsLaw.Usc.T26.«s1563», "", none⟩, ⟨UsLaw.Usc.T26.«s5051», "a/5/A", some 23⟩], quote := "parent-subsidiary controlled group" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "c/2/ii", some 21⟩, rules := [{ kind := .effect, who := "brother-sister controlled group", what := "subject to common quantity limitations", refs := [⟨UsLaw.Usc.T26.«s1563», "", none⟩, ⟨UsLaw.Usc.T26.«s5051», "a/5/A", some 23⟩], quote := "brother-sister controlled group" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "c/2/iii", some 22⟩, rules := [{ kind := .effect, who := "combined group", what := "subject to common quantity limitations", refs := [⟨UsLaw.Usc.T26.«s1563», "", none⟩, ⟨UsLaw.Usc.T26.«s5051», "a/5/A", some 23⟩], quote := "combined group" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "c/2/iv", some 23⟩, rules := [{ kind := .effect, who := "non-corporate shared ownership structure", what := "subject to common quantity limitations", refs := [⟨UsLaw.Cfr.T27.«s27.262», "c/2/i", some 20⟩, ⟨UsLaw.Cfr.T27.«s27.262», "c/2/ii", some 21⟩, ⟨UsLaw.Cfr.T27.«s27.262», "c/2/iii", some 22⟩], quote := "Shared ownership structures similar to those described" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "d", some 24⟩, rules := [{ kind := .prohibition, who := "foreign producer", what := "submit assignments earlier than October 1st prior to assignment year", when := "before October 1st prior calendar year", quote := "beginning no earlier than October 1st" },
+        { kind := .duty, who := "foreign producer", what := "submit assignments on or before March 31 following assignment year", when := "on or before March 31 following", quote := "must be submitted on or before March" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "e", some 25⟩, rules := [{ kind := .prohibition, who := "foreign producer", what := "revoke or reduce assignment once made", exc := ["assignee importer has rejected assignment"], quote := "may not revoke or reduce an assignment" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.262», "f", some 26⟩, rules := [{ kind := .duty, who := "foreign producer", what := "submit assignment information electronically using TTB format", refs := [⟨UsLaw.Cfr.T27.«s27.262», "b", some 1⟩], quote := "must submit the information required by paragraph" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s27_264 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.264»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "a", some 0⟩, rules := [{ kind := .right, who := "importer assigned CBMA benefits", what := "file quarterly claim for partial refund of tax paid to CBP", refs := [⟨UsLaw.Usc.T26.«s5001», "c/4/B", some 36⟩, ⟨UsLaw.Usc.T26.«s5041», "c/7/B", some 41⟩, ⟨UsLaw.Usc.T26.«s5051», "a/6/B", some 30⟩], quote := "may file a claim in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "b", some 1⟩, rules := [{ kind := .effect, who := "importer assigned CBMA benefits", what := "presumed to elect receipt until rejecting assignment online before claim", quote := "presumed to have elected to receive such" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "c", some 2⟩, rules := [{ kind := .duty, who := "importer", what := "submit required entry information and indicate refund intent on entry summary", refs := [⟨UsLaw.Cfr.T27.«s27.48», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s27.266», "", none⟩], quote := "must submit electronically the information required by" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "c/1", some 3⟩, rules := [{ kind := .duty, who := "importer", what := "submit Foreign Producer ID in entry summary", quote := "The TTB-issued Foreign Producer ID" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "c/2", some 4⟩, rules := [{ kind := .duty, who := "importer", what := "submit foreign producer name in entry summary", quote := "The name of the foreign producer who" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "c/3", some 5⟩, rules := [{ kind := .duty, who := "importer", what := "submit flavor content credit statement in entry summary", refs := [⟨UsLaw.Cfr.T27.«s27.76», "", none⟩, ⟨UsLaw.Cfr.T27.«s27.77», "", none⟩], quote := "A statement of whether the importer is" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "c/4", some 6⟩, rules := [{ kind := .duty, who := "importer", what := "submit CBMA rate or credit indicator in entry summary", quote := "An indicator or set of indicators specifying" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "d/1", some 8⟩, rules := [{ kind := .duty, who := "importer", what := "submit date of entry for consumption in claim", quote := "The date of the entry for consumption" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "d/2", some 9⟩, rules := [{ kind := .duty, who := "importer", what := "submit year of importation if different than entry year", quote := "The year of importation, if different than" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "d/3", some 10⟩, rules := [{ kind := .duty, who := "importer", what := "submit entry summary number and line number in claim", quote := "The entry summary number and the entry" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "d/4", some 11⟩, rules := [{ kind := .duty, who := "importer", what := "submit CBMA rate or credit assigned in claim", quote := "The particular CBMA reduced tax rate or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "d/5", some 12⟩, rules := [{ kind := .duty, who := "importer", what := "submit quantity entered for consumption subject to rate or credit", refs := [⟨UsLaw.Cfr.T27.«s27.264», "d/4", some 11⟩], quote := "The quantity of proof gallons, wine gallons" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "d/6", some 13⟩, rules := [{ kind := .duty, who := "importer", what := "submit Foreign Producer ID in claim", quote := "The TTB-issued Foreign Producer ID of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "d/7", some 14⟩, rules := [{ kind := .duty, who := "importer", what := "submit amount of tax determined and paid in claim", quote := "The amount of tax determined and paid" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "d/8", some 15⟩, rules := [{ kind := .duty, who := "importer", what := "submit amount of refund sought in claim", quote := "The amount of the refund sought by" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "d/9", some 16⟩, rules := [{ kind := .duty, who := "importer", what := "submit payment arrangement information in claim", quote := "Information allowing the appropriate TTB officer to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "d/10", some 17⟩, rules := [{ kind := .duty, who := "importer", what := "submit prescribed certifications attesting authority and truthfulness", quote := "Any prescribed certifications attesting to submitter's authority" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "d/11", some 18⟩, rules := [{ kind := .duty, who := "importer", what := "submit additional case-by-case information needed by TTB", quote := "Any additional information, as needed by TTB" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "e", some 19⟩, rules := [{ kind := .prohibition, who := "importer", what := "submit claim before calendar quarter ends", when := "before end of calendar quarter of entries", quote := "submitted only after the end of the" },
+        { kind := .duty, who := "importer", what := "file claim within 26 U.S.C. 6511 limitations period", refs := [⟨UsLaw.Usc.T26.«s6511», "", none⟩], quote := "Claims must be filed within the limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "f", some 20⟩, rules := [{ kind := .duty, who := "person acting for importer", what := "be authorized pursuant to duly executed power of attorney", quote := "must be authorized pursuant to a duly" },
+        { kind := .power, who := "TTB", what := "collect identity verification information from authorized person", refs := [⟨UsLaw.Usc.T26.«s6109», "", none⟩], quote := "TTB may collect additional information from the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.264», "g", some 21⟩, rules := [{ kind := .duty, who := "importer", what := "submit information electronically in CBP and TTB prescribed formats", refs := [⟨UsLaw.Cfr.T27.«s27.264», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s27.264», "d", some 7⟩], quote := "must submit the information required by paragraphs" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s27_266 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.266»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.266», "", none⟩, rules := [{ kind := .duty, who := "importer without FAA Act basic permit", what := "obtain reference number before receiving CBMA assignments", refs := [⟨UsLaw.Cfr.T27.«s27.262», "", none⟩], quote := "must request and receive a reference number" },
+        { kind := .duty, who := "importer", what := "provide reference number to assigning foreign producers", quote := "must provide this reference number to any" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_268 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.268»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.268», "a", some 0⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "revoke foreign producer eligibility to assign CBMA benefits", cond := ["foreign producer provides erroneous or fraudulent information", "information is material to eligibility"], amt := "up to 3 calendar years", refs := [⟨UsLaw.Cfr.T27.«s27.262», "", none⟩, ⟨UsLaw.Cfr.T27.«s27.268», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s27.268», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s27.268», "d", some 3⟩, ⟨UsLaw.Cfr.T27.«s27.268», "e", some 4⟩], quote := "" },
+        { kind := .power, who := "appropriate TTB officer", what := "revoke eligibility permanently", cond := ["eligibility previously revoked under this section"], quote := "" },
+        { kind := .effect, who := "foreign producer", what := "eligibility permanently revoked", cond := ["criminal conviction results from erroneous or fraudulent information"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.268», "b", some 1⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "provide written notice of contemplated revocation", cond := ["officer has reason to believe information erroneous or fraudulent"], refs := [⟨UsLaw.Cfr.T27.«s27.268», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s27.260», "", none⟩], quote := "" },
+        { kind := .procedure, who := "appropriate TTB officer", what := "provide notice electronically within foreign producer registration system", refs := [⟨UsLaw.Cfr.T27.«s27.260», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.268», "c", some 2⟩, rules := [{ kind := .permission, who := "foreign producer", what := "submit written response explaining why information not erroneous or material", refs := [⟨UsLaw.Cfr.T27.«s27.268», "b", some 1⟩], quote := "" },
+        { kind := .procedure, who := "foreign producer", what := "submit response electronically within 45 days of receipt", when := "within 45 days of receipt", quote := "" },
+        { kind := .duty, who := "representative of foreign producer", what := "be authorized pursuant to power of attorney or acceptable document", quote := "" },
+        { kind := .duty, who := "appropriate TTB officer", what := "issue order of revocation", cond := ["foreign producer does not submit response within 45 days"], refs := [⟨UsLaw.Cfr.T27.«s27.268», "d", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.268», "d", some 3⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "consider response arguments and issue dismissal or revocation order", refs := [⟨UsLaw.Cfr.T27.«s27.268», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s27.268», "c", some 2⟩], quote := "" },
+        { kind := .procedure, who := "appropriate TTB officer", what := "provide order electronically to foreign producer or representative", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.268», "e", some 4⟩, rules := [{ kind := .permission, who := "foreign producer", what := "appeal order of revocation within 45 days of receipt", when := "within 45 days of receipt", refs := [⟨UsLaw.Cfr.T27.«s27.268», "d", some 3⟩], quote := "" },
+        { kind := .procedure, who := "foreign producer", what := "submit appeal electronically with supporting facts and analysis", quote := "" },
+        { kind := .duty, who := "appropriate TTB officer", what := "notify foreign producer of appeal decision within 90 days", when := "within 90 days of receipt", quote := "" },
+        { kind := .power, who := "appropriate TTB officer", what := "extend appeal decision period once by additional 90 days", when := "within the initial 90-day period", quote := "" },
+        { kind := .effect, who := "foreign producer appeal", what := "appeal denied and denial is final decision", cond := ["officer fails to issue decision within deadline"], quote := "" },
+        { kind := .procedure, who := "foreign producer", what := "obtain final decision following appeal prior to judicial review", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.268», "f", some 7⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "notify affected importers of revocation of foreign producer eligibility", cond := ["order imposing revocation is issued"], refs := [⟨UsLaw.Cfr.T27.«s27.268», "d", some 3⟩], quote := "" },
+        { kind := .duty, who := "appropriate TTB officer", what := "notify affected importers of dismissal of revocation", cond := ["revocation appeal is granted"], refs := [⟨UsLaw.Cfr.T27.«s27.268», "e", some 4⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 7] }
+
+noncomputable def c_s27_3 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.3», "", none⟩, rules := [{ kind := .effect, who := "Administrator", what := "regulatory authorities are delegated to appropriate TTB officers", quote := "regulatory authorities of the Administrator contained" },
+        { kind := .permission, who := "person", what := "may obtain copy of TTB Order 1135.27", quote := "You may obtain a copy of" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_30 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.30», "", none⟩, rules := [{ kind := .effect, who := "importers", what := "subject to part 31 provisions relating to dealer registration and records", quote := "subject to the provisions of part" },
+        { kind := .duty, who := "dealer", what := "must file amended registration and give termination notice per part 31", quote := "dealer must file an amended registration" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_31 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.31», "", none⟩, rules := [{ kind := .effect, who := "sale of warehouse receipts", what := "sale of warehouse receipts is equivalent to sale of distilled spirits", quote := "sale of warehouse receipts for distilled" },
+        { kind := .duty, who := "importer of distilled spirits", what := "must register and keep records as liquor dealer where receipts sold", quote := "must register and keep records as" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_40 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.40», "a", some 0⟩, rules := [{ kind := .effect, who := "distilled spirits", what := "tax imposed at rate prescribed by 26 U.S.C. 5001", refs := [⟨UsLaw.Usc.T26.«s5001», "", none⟩], quote := "tax is imposed on all distilled" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.40», "b", some 1⟩, rules := [{ kind := .right, who := "person liable", what := "allowable tax credit for alcohol derived from eligible wine or flavors", refs := [⟨UsLaw.Usc.T26.«s5010», "", none⟩], quote := "credit against the tax imposed on" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.40», "c", some 2⟩, rules := [{ kind := .duty, who := "person liable", what := "shall establish effective tax rate per § 27.41", cond := ["credit against tax is desired"], refs := [⟨UsLaw.Cfr.T27.«s27.41», "", none⟩], quote := "person liable for the tax shall" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s27_41 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.41», "a", some 0⟩, rules := [{ kind := .duty, who := "proprietor", what := "compute effective tax rate as ratio of numerator to denominator", refs := [⟨UsLaw.Cfr.T27.«s27.41», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s27.41», "a/2", some 5⟩], quote := "proprietor shall compute the effective tax" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.41», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.41», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "numerator", what := "includes proof gallons times 26 U.S.C. 5001 tax rate", refs := [⟨UsLaw.Usc.T26.«s5001», "", none⟩], quote := "multiplied by the tax rate prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.41», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "numerator", what := "includes wine gallons times applicable 26 U.S.C. 5041(b) tax rate", refs := [⟨UsLaw.Usc.T26.«s5041», "b", some 1⟩], quote := "multiplied by the tax rate prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.41», "a/1/iii", some 4⟩, rules := [{ kind := .effect, who := "numerator", what := "includes proof gallons exceeding 2.5% of denominator times tax rate", refs := [⟨UsLaw.Usc.T26.«s5001», "", none⟩, ⟨UsLaw.Cfr.T27.«s27.41», "a/2", some 5⟩], quote := "multiplied by the tax rate prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.41», "a/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.41», "a/2/i", some 6⟩, rules := [{ kind := .effect, who := "denominator", what := "includes proof gallons of all distilled spirits used in product", quote := "proof gallons of all distilled spirits" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.41», "a/2/ii", some 7⟩, rules := [{ kind := .effect, who := "denominator", what := "includes wine gallons multiplied by twice percentage ABV divided by 100", quote := "multiplied by twice the percentage of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.41», "b", some 8⟩, rules := [{ kind := .procedure, who := "proprietor", what := "expresses quantities to nearest tenth proof gallon and rounds effective rate", quote := "In determining the effective tax rate" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s27.41», "c", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s27_42 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.42», "", none⟩, rules := [{ kind := .effect, who := "wines", what := "subject to internal revenue tax at rates prescribed by law", amt := "$0", quote := "subject to an internal revenue tax" },
+        { kind := .effect, who := "wines over 24 percent ABV", what := "classed and taxed as distilled spirits", cond := ["containing more than 24 percent alcohol"], quote := "classed as distilled spirits and shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_42a : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.42a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.42a», "", none⟩, rules := [{ kind := .permission, who := "still wines", what := "may contain not more than 0.392g CO2 per 100mL wine", amt := "0.392 g CO2/100 mL", quote := "Still wines may contain not more" },
+        { kind := .exemption, who := "still wines", what := "tolerance up to 0.009g CO2 per 100mL allowed for mechanical variations", exc := ["limitation is continuously or intentionally exceeded"], amt := "0.009 g CO2/100 mL", quote := "tolerance to this maximum limitation, not" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_43 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.43», "", none⟩, rules := [{ kind := .effect, who := "liqueurs, cordials, and similar compounds", what := "tax imposed by 26 U.S.C. 5001 on each proof gallon", refs := [⟨UsLaw.Usc.T26.«s5001», "", none⟩], quote := "tax is imposed by 26 U.S.C." },
+        { kind := .effect, who := "flavored wines without distilled spirits", what := "classified as flavored wines and taxed at rates applicable to wines", quote := "considered to be flavored wines only" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_44 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.44», "", none⟩, rules := [{ kind := .effect, who := "other compounds containing distilled spirits", what := "subject to tax at rates applicable to distilled spirits", quote := "subject to internal revenue tax at" },
+        { kind := .effect, who := "other compounds containing wine without spirits", what := "subject to tax at rates applicable to wines", cond := ["sold as wine"], quote := "subject to internal revenue tax at" }] }],
+    worded := [none] }
+
+noncomputable def c_s27_45 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s27.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s27.45», "", none⟩, rules := [{ kind := .effect, who := "beer", what := "tax imposed by 26 U.S.C. 5051 on all imported beer", refs := [⟨UsLaw.Usc.T26.«s5051», "", none⟩], quote := "tax is imposed by 26 U.S.C." }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s26_301, c_s26_304, c_s26_305, c_s26_306, c_s26_307, c_s26_308, c_s26_309, c_s26_31, c_s26_310, c_s26_311, c_s26_312, c_s26_314, c_s26_316, c_s26_317, c_s26_318, c_s26_319, c_s26_331, c_s26_35, c_s26_36, c_s26_36c, c_s26_37, c_s26_38, c_s26_39, c_s26_40, c_s26_41, c_s26_43, c_s26_44, c_s26_45, c_s26_50, c_s26_50a, c_s26_51, c_s26_52, c_s26_53, c_s26_54, c_s26_55, c_s26_61, c_s26_62, c_s26_62a, c_s26_62b, c_s26_63, c_s26_64, c_s26_65, c_s26_66, c_s26_67, c_s26_68, c_s26_68a, c_s26_69, c_s26_70, c_s26_70a, c_s26_71, c_s26_72, c_s26_73, c_s26_74, c_s26_75, c_s26_76, c_s26_77, c_s26_78, c_s26_79, c_s26_79a, c_s26_80, c_s26_81, c_s26_82, c_s26_86, c_s26_87, c_s26_92, c_s26_93, c_s26_94, c_s26_95, c_s26_96, c_s26_96b, c_s26_97, c_s27_1, c_s27_11, c_s27_120, c_s27_121, c_s27_133, c_s27_134, c_s27_136, c_s27_137, c_s27_138, c_s27_139, c_s27_140, c_s27_171, c_s27_172, c_s27_174, c_s27_175, c_s27_181, c_s27_182, c_s27_183, c_s27_184, c_s27_2, c_s27_201, c_s27_202, c_s27_204, c_s27_206, c_s27_207, c_s27_208, c_s27_209, c_s27_221, c_s27_222, c_s27_250, c_s27_252, c_s27_254, c_s27_256, c_s27_258, c_s27_260, c_s27_262, c_s27_264, c_s27_266, c_s27_268, c_s27_3, c_s27_30, c_s27_31, c_s27_40, c_s27_41, c_s27_42, c_s27_42a, c_s27_43, c_s27_44, c_s27_45]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s21_115, c_s21_115_T1, c_s21_115_T2, c_s21_116, c_s21_117, c_s21_118, c_s21_118_T1, c_s21_118_T2, c_s21_118_T3, c_s21_119, c_s21_120, c_s21_121, c_s21_122, c_s21_123, c_s21_124, c_s21_124_T, c_s21_125, c_s21_126, c_s21_127, c_s21_129, c_s21_130, c_s21_130_T, c_s21_131, c_s21_132, c_s21_133, c_s21_141, c_s21_151, c_s21_161, c_s22_1, c_s22_101, c_s22_102, c_s22_103, c_s22_104, c_s22_105, c_s22_106, c_s22_107, c_s22_108, c_s22_11, c_s22_111, c_s22_112, c_s22_113, c_s22_114, c_s22_121, c_s22_122, c_s22_123, c_s22_124, c_s22_125, c_s22_131, c_s22_132, c_s22_133, c_s22_134, c_s22_141, c_s22_142, c_s22_151, c_s22_152, c_s22_153, c_s22_154, c_s22_155, c_s22_161, c_s22_162, c_s22_163, c_s22_164, c_s22_165, c_s22_171, c_s22_172, c_s22_173, c_s22_174, c_s22_175, c_s22_176, c_s22_2, c_s22_20, c_s22_21, c_s22_22, c_s22_23, c_s22_24, c_s22_25, c_s22_26, c_s22_3, c_s22_31, c_s22_33, c_s22_35, c_s22_36, c_s22_41, c_s22_42, c_s22_43, c_s22_44].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s22_45, c_s22_48, c_s22_49, c_s22_50, c_s22_51, c_s22_52, c_s22_53, c_s22_54, c_s22_55, c_s22_57, c_s22_58, c_s22_59, c_s22_60, c_s22_61, c_s22_62, c_s22_63, c_s22_64, c_s22_66, c_s22_68, c_s22_91, c_s22_92, c_s22_93, c_s24_1, c_s24_10, c_s24_100, c_s24_101, c_s24_102, c_s24_103, c_s24_105, c_s24_106, c_s24_107, c_s24_108, c_s24_109, c_s24_110].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s26_301, c_s26_304, c_s26_305, c_s26_306, c_s26_307, c_s26_308, c_s26_309, c_s26_31, c_s26_310, c_s26_311, c_s26_312, c_s26_314, c_s26_316, c_s26_317, c_s26_318, c_s26_319, c_s26_331, c_s26_35, c_s26_36, c_s26_36c, c_s26_37, c_s26_38, c_s26_39, c_s26_40, c_s26_41, c_s26_43, c_s26_44, c_s26_45, c_s26_50, c_s26_50a, c_s26_51, c_s26_52, c_s26_53, c_s26_54, c_s26_55, c_s26_61, c_s26_62, c_s26_62a, c_s26_62b, c_s26_63, c_s26_64, c_s26_65, c_s26_66, c_s26_67, c_s26_68, c_s26_68a, c_s26_69, c_s26_70, c_s26_70a, c_s26_71, c_s26_72, c_s26_73, c_s26_74, c_s26_75, c_s26_76, c_s26_77, c_s26_78, c_s26_79, c_s26_79a, c_s26_80, c_s26_81, c_s26_82, c_s26_86, c_s26_87, c_s26_92, c_s26_93, c_s26_94, c_s26_95, c_s26_96, c_s26_96b, c_s26_97, c_s27_1, c_s27_11, c_s27_120, c_s27_121, c_s27_133, c_s27_134, c_s27_136, c_s27_137, c_s27_138, c_s27_139, c_s27_140, c_s27_171, c_s27_172, c_s27_174, c_s27_175, c_s27_181, c_s27_182, c_s27_183, c_s27_184, c_s27_2, c_s27_201, c_s27_202, c_s27_204, c_s27_206, c_s27_207, c_s27_208, c_s27_209, c_s27_221].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s27_222, c_s27_250, c_s27_252, c_s27_254, c_s27_256, c_s27_258, c_s27_260, c_s27_262, c_s27_264, c_s27_266, c_s27_268, c_s27_3, c_s27_30, c_s27_31, c_s27_40, c_s27_41, c_s27_42, c_s27_42a, c_s27_43, c_s27_44, c_s27_45].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T27.N20

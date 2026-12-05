@@ -1,1442 +1,1401 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T28.S3
-import UsLaw.Cfr.T49.S2
-import UsLaw.Cfr.T49.S3
-import UsLaw.Cfr.T49.S4
-import UsLaw.Usc.T29.S1
-import UsLaw.Usc.T42.S21
-import UsLaw.Usc.T47.S0
+import UsLaw.Cfr.T45.S7
+import UsLaw.Cfr.T46.S19
+import UsLaw.Cfr.T46.S20
+import UsLaw.Cfr.T49.S29
+import UsLaw.Usc.T12.S0
+import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T49.S0
+import UsLaw.Usc.T49.S2
+import UsLaw.Usc.T49.S3
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T49.N56
 open UsLaw
 
-noncomputable def c_s38_155 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.155»,
+noncomputable def c_s821_33 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.33»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.155», "a", some 0⟩, rules := [{ kind := .duty, who := "vehicle manufacturer or operator", what := "provide entrance handrails and stanchions meeting grasping specifications", quote := "Handrails and stanchions shall be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.155», "b", some 1⟩, rules := [{ kind := .duty, who := "vehicle manufacturer or operator", what := "ensure passenger compartment handrails or stanchions permit safe circulation", cond := ["provided within passenger compartments"], quote := "handrails or stanchions shall be sufficient" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s38_157 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.157»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.157», "a", some 0⟩, rules := [{ kind := .duty, who := "vehicle operator", what := "provide at least 2 foot-candles step tread illumination", when := "door is open", amt := "2 foot-candles", quote := "shall have, when the door is open" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.157», "b", some 1⟩, rules := [{ kind := .duty, who := "vehicle operator", what := "provide shielded doorway lighting illuminating pathway at least 1 foot-candle", when := "door is open", amt := "1 foot-candle", quote := "vehicle doorway shall have outside light(s)" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s38_159 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.159»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.159», "a/1", some 1⟩, rules := [{ kind := .duty, who := "vehicle manufacturer or operator", what := "provide compliant boarding device and two securement locations and devices", refs := [⟨UsLaw.Cfr.T49.«s38.159», "b", some 3⟩], quote := "All vehicles covered by this subpart shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.159», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "vehicle manufacturer or operator", what := "omit vehicle-borne boarding device", cond := ["accessible portable or station-based lifts or ramps provided"], refs := [⟨UsLaw.Cfr.T49.«s38.159», "a/1", some 1⟩], quote := "bus is not required to be equipped" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.159», "b", some 3⟩, rules := [{ kind := .duty, who := "vehicle manufacturer or operator", what := "comply with lift design load, controls, interlocks, and operation standards", quote := "design load of the lift shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.159», "ii", some 4⟩, rules := [{ kind := .duty, who := "vehicle manufacturer or operator", what := "satisfy vehicle lift platform, gap, threshold, deflection, ramp, and handrail specifications", exc := ["rotary lift intended to be stowed while occupied"], quote := "lift platform shall be equipped with barriers" }] }],
-    worded := [some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s38_161 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.161»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.161», "", none⟩, rules := [{ kind := .duty, who := "vehicle manufacturer or operator", what := "provide moveable aisle armrests on at least 50% of aisle seats", amt := "50%", quote := "minimum of 50% of aisle seats" }] }],
-    worded := [none] }
-
-noncomputable def c_s38_171 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.171»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.171», "a", some 0⟩, rules := [{ kind := .duty, who := "covered entity", what := "ensure non-covered system vehicles comply with this subpart for accessibility", quote := "shall comply with this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.171», "b", some 1⟩, rules := [{ kind := .duty, who := "covered entity", what := "ensure modified portions affect accessibility comply to extent practicable", quote := "each such portion shall comply, to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.171», "c", some 2⟩, rules := [{ kind := .power, who := "Department of Transportation", what := "determine requirements for uncovered vehicles and systems in consultation with Access Board", quote := "Requirements for vehicles and systems not covered" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s38_173 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.173»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.173», "a", some 0⟩, rules := [{ kind := .duty, who := "vehicle manufacturer or operator", what := "comply with rapid rail standards for slow-speed AGT vehicles", refs := [⟨UsLaw.Cfr.T49.«s38.53», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s38.53», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s38.53», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s38.55», "", none⟩], quote := "shall comply with the provisions of § 38.53" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.173», "b", some 1⟩, rules := [{ kind := .duty, who := "vehicle manufacturer or operator", what := "coordinate vehicle design to meet door gap and floor height limits", cond := ["vehicle operates in accessible station"], refs := [⟨UsLaw.Cfr.T49.«s38.173», "a", some 0⟩], quote := "design of vehicles shall be coordinated" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.173», "c", some 2⟩, rules := [{ kind := .duty, who := "station operator", what := "provide system preventing stepping off unprotected open platforms between cars", quote := "suitable device or system shall be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.173», "d", some 3⟩, rules := [{ kind := .duty, who := "vehicle manufacturer or operator", what := "comply with light rail or rapid rail subparts for AGT systems", quote := "Light rail and rapid rail AGT vehicles" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s38_175 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.175»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.175», "a", some 0⟩, rules := [{ kind := .duty, who := "high-speed rail car manufacturer or operator", what := "design cars for level boarding meeting door gap, height, and lighting", refs := [⟨UsLaw.Cfr.T49.«s38.111», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s38.111», "d", some 11⟩, ⟨UsLaw.Cfr.T49.«s38.113», "", none⟩], quote := "shall be designed for high-platform, level boarding" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.175», "b", some 1⟩, rules := [{ kind := .duty, who := "high-speed rail car manufacturer or operator", what := "comply with subpart F for all other high-speed rail cars", quote := "All other high-speed rail cars shall comply" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s38_179 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.179»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.179», "a", some 0⟩, rules := [{ kind := .effect, who := "tram or train", what := "calculate capacity as total combined seating capacity plus driver", refs := [⟨UsLaw.Cfr.T49.«s37.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s37.103», "", none⟩, ⟨UsLaw.Cfr.T49.«s37.105», "", none⟩], quote := "capacity of such a vehicle or “train”" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.179», "b", some 1⟩, rules := [{ kind := .duty, who := "vehicle manufacturer or operator", what := "ensure tram tractor and trailer units meet specified accessible boarding requirements", exc := ["complete operating unit already accommodates two mobility aid users"], refs := [⟨UsLaw.Cfr.T49.«s38.23», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s38.25», "", none⟩, ⟨UsLaw.Cfr.T49.«s38.29», "", none⟩], quote := "Each tractor unit which accommodates passengers" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s38_2 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.2», "", none⟩, rules := [{ kind := .permission, who := "vehicle designer or operator", what := "depart from guidelines using alternative designs and technologies", cond := ["alternatives provide substantially equivalent or greater access and usability"], refs := [⟨UsLaw.Cfr.T49.«s37.7», "", none⟩], quote := "Departures from particular technical and scoping requirements" }] }],
-    worded := [none] }
-
-noncomputable def c_s38_21 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.21», "a", some 0⟩, rules := [{ kind := .duty, who := "new, used or remanufactured buses and vans", what := "comply with applicable provisions of this subpart", exc := ["over-the-road buses covered by subpart G"], scope := "considered accessible under 49 CFR part 37", quote := "shall comply with the applicable provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.21», "b", some 1⟩, rules := [{ kind := .duty, who := "entity modifying portions of vehicle affecting accessibility", what := "ensure each modified portion complies to extent practicable", quote := "each such portion shall comply, to the" },
-        { kind := .exemption, who := "inaccessible buses", what := "need not be retrofitted with lifts, ramps or boarding devices", quote := "does not require that inaccessible buses be" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s38_23 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.23», "a", some 0⟩, rules := [{ kind := .duty, who := "vehicles covered by this subpart", what := "provide level-change mechanism and sufficient clearances", refs := [⟨UsLaw.Cfr.T49.«s38.23», "b", some 1⟩], quote := "All vehicles covered by this subpart shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.23», "b", some 1⟩, rules := [{ kind := .duty, who := "covered vehicle lift", what := "comply with specifications for design, controls, operation", refs := [⟨UsLaw.Cfr.T49.«s38.23», "ii", some 2⟩], quote := "The design load of the lift shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.23», "ii", some 2⟩, rules := [{ kind := .duty, who := "vehicle lift, ramp, securement systems", what := "comply with specified emergency, barrier, and securement rules", quote := "The lift shall incorporate an emergency method" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s38_25 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.25», "a", some 0⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "provide slip-resistant surfaces on aisles, steps, floors", quote := "All aisles, steps, floor areas where people" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.25», "b", some 1⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "provide contrasting color band on step edges and thresholds", quote := "All step edges, thresholds and the boarding" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.25», "c", some 2⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "provide specified door opening overhead clearance", quote := "For vehicles in excess of 22 feet" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s38_27 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.27», "a", some 0⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "contain priority seating signs indicating front priority seats", quote := "Each vehicle shall contain sign(s) which indicate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.27», "b", some 1⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "have sign designating each securement location", quote := "Each securement location shall have a sign" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.27», "c", some 2⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "meet specified character dimensions and contrast on signs", refs := [⟨UsLaw.Cfr.T49.«s38.27», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s38.27», "b", some 1⟩], quote := "Characters on signs required by paragraphs (a)" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s38_29 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.29», "a", some 0⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "provide handrails and stanchions allowing wheelchair maneuvering space", quote := "Interior handrails and stanchions shall permit sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.29», "b", some 1⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "provide handrails and stanchions in vehicle entrance", quote := "Handrails and stanchions shall be provided in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.29», "c", some 2⟩, rules := [{ kind := .duty, who := "vehicles in excess of 22 feet in length", what := "provide continuous overhead handrail except rear doorway gap", quote := "For vehicles in excess of 22 feet" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.29», "d", some 3⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "provide handrails and stanchions sufficient for safe assistance", quote := "Handrails and stanchions shall be sufficient to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.29», "e", some 4⟩, rules := [{ kind := .duty, who := "vehicles in excess of 22 feet in length", what := "configure vertical stanchions behind driver as specified", quote := "vertical stanchions immediately behind the driver shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.29», "f", some 5⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "provide specified minimum interior height along path", quote := "For vehicles in excess of 22 feet" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s38_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.3», "", none⟩, rules := [{ kind := .definition, who := "definitions", what := "incorporate definitions set forth in 49 CFR 37.3", refs := [⟨UsLaw.Cfr.T49.«s37.3», "", none⟩], quote := "See § 37.3 of this title." }] }],
-    worded := [none] }
-
-noncomputable def c_s38_31 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.31», "a", some 0⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "provide at least 2 foot-candles illumination when door open", when := "door open", amt := "2 foot-candles", quote := "Any stepwell or doorway immediately adjacent to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.31», "b", some 1⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "provide at least 2 foot-candles illumination at all times", amt := "2 foot-candles", quote := "Other stepwells and doorways, including doorways in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.31», "c", some 2⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "provide at least 1 foot-candle illumination on street", when := "door open", amt := "1 foot-candle, 3 feet", quote := "The vehicle doorways, including doorways in which" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s38_33 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.33», "", none⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "locate farebox forward and avoid obstructing traffic", cond := ["farebox provided"], quote := "Where provided, the farebox shall be located" }] }],
-    worded := [none] }
-
-noncomputable def c_s38_35 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.35», "a", some 0⟩, rules := [{ kind := .duty, who := "vehicles over 22 feet in fixed-route service", what := "equip public address system to announce stops", quote := "Vehicles in excess of 22 feet in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.35», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s38_37 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.37», "a", some 0⟩, rules := [{ kind := .duty, who := "vehicles over 22 feet in multiple-stop service", what := "provide stop request controls adjacent to securement location", cond := ["passengers may board or alight at multiple stops"], quote := "Where passengers may board or alight at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.37», "b", some 1⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "meet mounting height and operation specifications for controls", amt := "15 inches to 48 inches, 5 lbf", refs := [⟨UsLaw.Cfr.T49.«s38.37», "a", some 0⟩], quote := "Controls required by paragraph (a) of this" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s38_39 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.39»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.39», "a", some 0⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "have illuminated signs on front and boarding side", cond := ["destination or route information displayed on exterior"], quote := "Where destination or route information is displayed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.39», "b", some 1⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "meet character proportion, size, spacing, and contrast specs", refs := [⟨UsLaw.Cfr.T49.«s38.39», "a", some 0⟩], quote := "Characters on signs required by paragraph (a)" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s38_4 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.4», "a", some 0⟩, rules := [{ kind := .effect, who := "dimensions not noted as minimum or maximum", what := "deemed absolute", quote := "Dimensions that are not noted as minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.4», "b", some 1⟩, rules := [{ kind := .effect, who := "all dimensions", what := "subject to conventional engineering tolerances", quote := "All dimensions are subject to conventional engineering" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.4», "c", some 2⟩, rules := [{ kind := .effect, who := "additional information, explanations, and advisory materials", what := "located in the Appendix", quote := "Additional information, explanations, and advisory materials" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.4», "d/1", some 4⟩, rules := [{ kind := .definition, who := "Comply with", what := "meet one or more specification of these guidelines", quote := "Comply with means meet one or more" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.4», "d/2", some 5⟩, rules := [{ kind := .definition, who := "If or if * * * then", what := "denotes specification applying only when conditions described are present", quote := "If or if * * * then denotes" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.4», "d/3", some 6⟩, rules := [{ kind := .definition, who := "May", what := "denotes an option or alternative", quote := "May denotes an option or alternative." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.4», "d/4", some 7⟩, rules := [{ kind := .definition, who := "Shall", what := "denotes a mandatory specification or requirement", quote := "Shall denotes a mandatory specification or requirement." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.4», "d/5", some 8⟩, rules := [{ kind := .definition, who := "Should", what := "denotes an advisory specification or recommendation", quote := "Should denotes an advisory specification or recommendation." }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s38_51 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.51», "a", some 0⟩, rules := [{ kind := .duty, who := "new, used, remanufactured rapid rail vehicles", what := "comply with this subpart to be considered accessible", quote := "New, used and remanufactured rapid rail vehicles," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.51», "b", some 1⟩, rules := [{ kind := .duty, who := "rapid rail vehicles", what := "comply with applicable subpart provisions on modified portions", cond := ["portions modified affecting accessibility"], quote := "If portions of the vehicle are modified in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.51», "c", some 2⟩, rules := [{ kind := .duty, who := "retrofitted existing rapid rail vehicles", what := "comply with specified provisions for one-car-per-train rule", refs := [⟨UsLaw.Cfr.T49.«s37.93», "", none⟩, ⟨UsLaw.Cfr.T49.«s38.55», "", none⟩, ⟨UsLaw.Cfr.T49.«s38.57», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s38.59», "", none⟩, ⟨UsLaw.Cfr.T49.«s38.53», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s38.53», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s38.53», "d", some 5⟩], quote := "Existing vehicles which are retrofitted to comply" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s38_53 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.53», "a/1", some 1⟩, rules := [{ kind := .duty, who := "passenger doorways on vehicle sides", what := "have clear openings at least 32 inches wide", when := "open", amt := "32 inches", quote := "Passenger doorways on vehicle sides shall have" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.53», "a/2", some 2⟩, rules := [{ kind := .duty, who := "doorways connecting adjoining cars", what := "have minimum clear opening of 30 inches", cond := ["connected by 30-inch aisle to wheelchair spaces"], amt := "30 inches", quote := "then such doorway shall have a minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.53», "b", some 3⟩, rules := [{ kind := .duty, who := "accessible rapid rail vehicles", what := "display International Symbol of Accessibility on exterior", exc := ["all vehicles accessible and not marked"], quote := "The International Symbol of Accessibility shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.53», "c", some 4⟩, rules := [{ kind := .duty, who := "rapid rail vehicles", what := "provide auditory and visual warning signals for doors", quote := "Auditory and visual warning signals shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.53», "d", some 5⟩, rules := [{ kind := .duty, who := "designer of vehicles and boarding platforms", what := "coordinate horizontal gap and vehicle floor height", quote := "design of vehicles shall be coordinated" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s38_55 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.55», "a", some 0⟩, rules := [{ kind := .duty, who := "each vehicle", what := "contain signs indicating priority seating for disabled persons", quote := "Each vehicle shall contain sign(s) which" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.55», "b", some 1⟩, rules := [{ kind := .duty, who := "priority seating signs", what := "meet character dimension, spacing, and contrast standards", refs := [⟨UsLaw.Cfr.T49.«s38.55», "a", some 0⟩], quote := "Characters on signs required by paragraph (a)" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s38_57 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.57», "a", some 0⟩, rules := [{ kind := .duty, who := "rapid rail vehicles", what := "provide handrails and stanchions for passenger assistance", quote := "Handrails and stanchions shall be provided to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.57», "b", some 1⟩, rules := [{ kind := .duty, who := "vehicle interior components", what := "allow 32-inch route to two 48-by-30-inch areas", amt := "32 inches, 48 inches by 30 inches", quote := "Handrails, stanchions, and seats shall allow" },
-        { kind := .duty, who := "vehicle interior components", what := "provide ample vertical stanchions from ceiling to seat-back rails", quote := "Ample vertical stanchions from ceiling to seat-back" },
-        { kind := .prohibition, who := "vertical stanchions from ceiling to floor", what := "interfere with circulation or abound near doors", quote := "Vertical stanchions from ceiling to floor shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.57», "c", some 2⟩, rules := [{ kind := .duty, who := "handrails and stanchions", what := "have gripping surface diameter and minimum clearance", amt := "diameter 1.25 to 1.5 in, clearance 1.5 in", quote := "The diameter or width of the gripping" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s38_59 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.59»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.59», "", none⟩, rules := [{ kind := .duty, who := "floor surfaces", what := "be slip-resistant on designated passenger areas", quote := "Floor surfaces on aisles, places for standees" }] }],
-    worded := [none] }
-
-noncomputable def c_s38_61 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.61», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each vehicle", what := "equip public address system for announcements", quote := "Each vehicle shall be equipped with a" },
-        { kind := .permission, who := "each vehicle", what := "use alternative systems or devices providing equivalent access", quote := "Alternative systems or devices which provide equivalent" },
-        { kind := .duty, who := "each vehicle on multiple lines", what := "have external public address system", scope := "stations with multiple lines", quote := "Each vehicle operating in stations having more" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.61», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "external train speaker", what := "need not be provided where station systems announce", refs := [⟨UsLaw.Cfr.T49.«s38.61», "a/1", some 1⟩], quote := "an external train speaker is not required" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.61», "b", some 3⟩, rules := [] }],
-    worded := [some 1, some 2, some 3] }
-
-noncomputable def c_s38_63 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.63», "a", some 0⟩, rules := [{ kind := .duty, who := "rapid rail operators", what := "provide devices preventing stepping off platform between cars", quote := "Suitable devices or systems shall be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.63», "b", some 1⟩, rules := [{ kind := .exemption, who := "between-car barriers", what := "need not be provided where platform screens exist", refs := [⟨UsLaw.Cfr.T49.«s38.63», "a", some 0⟩], quote := "Between-car barriers are not required where" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s38_71 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.71», "a", some 0⟩, rules := [{ kind := .duty, who := "light rail vehicles", what := "comply with subpart to be considered accessible", quote := "New, used and remanufactured light rail" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.71», "b/1", some 2⟩, rules := [{ kind := .duty, who := "dedicated right-of-way light rail vehicles", what := "provide level boarding complying with designated sections", refs := [⟨UsLaw.Cfr.T49.«s37.21», "", none⟩, ⟨UsLaw.Cfr.T49.«s37.23», "", none⟩, ⟨UsLaw.Cfr.T49.«s38.85», "", none⟩], quote := "Vehicles intended to be operated solely in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.71», "b/2", some 3⟩, rules := [{ kind := .duty, who := "mall or street light rail vehicles", what := "provide lifts, mini-high platforms, or compliant access", refs := [⟨UsLaw.Cfr.T49.«s38.83», "b", some 3⟩], quote := "Vehicles designed for, and operated on, pedestrian" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.71», "c", some 4⟩, rules := [{ kind := .duty, who := "vehicle modified portions", what := "comply with applicable provisions to extent practicable", exc := ["requiring retrofit of inaccessible vehicles"], quote := "If portions of the vehicle are modified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.71», "d", some 5⟩, rules := [{ kind := .duty, who := "existing retrofitted vehicles", what := "comply with designated sections for one-car-per-train rule", refs := [⟨UsLaw.Cfr.T49.«s37.93», "", none⟩, ⟨UsLaw.Cfr.T49.«s38.73», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s38.73», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s38.73», "d", some 5⟩, ⟨UsLaw.Cfr.T49.«s38.75», "", none⟩, ⟨UsLaw.Cfr.T49.«s38.77», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s38.79», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s38.83», "a", some 0⟩], quote := "Existing vehicles retrofitted to comply with the" },
-        { kind := .permission, who := "previously conforming vehicles", what := "be used to satisfy one-car-per-train requirements", refs := [⟨UsLaw.Cfr.T49.«s37.93», "", none⟩], quote := "Vehicles previously designed and manufactured in accordance" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s38_73 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.73»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.73», "a/1", some 1⟩, rules := [{ kind := .duty, who := "passenger doorways on vehicle sides", what := "have minimum clear openings of 32 inches", when := "open", amt := "32 inches", quote := "All passenger doorways on vehicle sides shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.73», "a/2", some 2⟩, rules := [{ kind := .duty, who := "doorways connecting adjoining cars", what := "have minimum clear opening of 30 inches", cond := ["connected by 30-inch aisle to wheelchair spaces"], amt := "30 inches", quote := "then such doorway shall have a minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.73», "b", some 3⟩, rules := [{ kind := .duty, who := "light rail vehicles", what := "display International Symbol of Accessibility on exterior", exc := ["all vehicles accessible and not marked"], quote := "The International Symbol of Accessibility shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.73», "c", some 4⟩, rules := [{ kind := .duty, who := "light rail vehicles", what := "provide auditory and visual warning signals for doors", quote := "Auditory and visual warning signals shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.73», "d", some 5⟩, rules := [{ kind := .duty, who := "designer of level-entry vehicles and platforms", what := "coordinate horizontal gap and vehicle floor height", quote := "The design of level-entry vehicles shall" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s38_75 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.75»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.75», "a", some 0⟩, rules := [{ kind := .duty, who := "each vehicle", what := "contain signs indicating priority seating for disabled persons", quote := "Each vehicle shall contain sign(s) which" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.75», "b", some 1⟩, rules := [{ kind := .duty, who := "light rail vehicles", what := "display signs indicating designated wheelchair seating locations", cond := ["designated locations are provided"], quote := "Where designated wheelchair or mobility aid seating" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.75», "c", some 2⟩, rules := [{ kind := .duty, who := "required signs", what := "meet character dimension, spacing, and contrast standards", refs := [⟨UsLaw.Cfr.T49.«s38.75», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s38.75», "b", some 1⟩], quote := "Characters on signs required by paragraphs (a)" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s38_77 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.77»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.77», "a", some 0⟩, rules := [{ kind := .duty, who := "light rail vehicles", what := "provide sufficient handrails and stanchions for passenger assistance", quote := "Handrails and stanchions shall be sufficient to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.77», "b", some 1⟩, rules := [{ kind := .duty, who := "vehicles with stepped entrances", what := "provide handrails and stanchions graspable from outside", quote := "At entrances equipped with steps, handrails and" },
-        { kind := .duty, who := "handrails at stepped entrances", what := "meet cross-sectional diameter, eased edges, and clearance standards", amt := "diameter 1.25 to 1.5 in, clearance 1.5 in", quote := "Handrails shall have a cross-sectional diameter" },
-        { kind := .duty, who := "vehicles with fare collection devices", what := "provide horizontal passenger assist protecting against injuries", cond := ["on-board fare collection devices used"], quote := "a horizontal passenger assist shall be located" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.77», "c", some 2⟩, rules := [{ kind := .duty, who := "accessible doorways and components", what := "allow 32-inch route to two 48-by-30-inch areas", amt := "32 inches, 48 inches by 30 inches", quote := "handrails, stanchions, passenger seats, vehicle driver" },
-        { kind := .duty, who := "light rail vehicles", what := "provide ample vertical stanchions from ceiling to seat-back rails", quote := "Ample vertical stanchions from ceiling to seat-back" },
-        { kind := .prohibition, who := "vertical stanchions from ceiling to floor", what := "interfere with circulation or abound near doors", quote := "Vertical stanchions from ceiling to floor shall" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s38_79 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.79»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.79», "a", some 0⟩, rules := [{ kind := .duty, who := "floor surfaces", what := "be slip-resistant on designated passenger areas", quote := "Floor surfaces on aisles, step treads, places" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.79», "b", some 1⟩, rules := [{ kind := .duty, who := "thresholds and step edges", what := "have contrasting color band running full width", quote := "All thresholds and step edges shall have" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s38_81 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.81»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.81», "a", some 0⟩, rules := [{ kind := .duty, who := "doorways adjacent to driver", what := "have at least 2 foot-candles illumination", when := "door is open", amt := "2 foot-candles", quote := "Any stepwell or doorway with a lift," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.81», "b", some 1⟩, rules := [{ kind := .duty, who := "other stepwells and accessible doorways", what := "have at least 2 foot-candles illumination at all times", amt := "2 foot-candles", quote := "Other stepwells, and doorways with lifts, ramps" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.81», "c", some 2⟩, rules := [{ kind := .duty, who := "doorways of unlighted platform vehicles", what := "have outside lights providing at least 1 foot-candle illumination", amt := "1 foot-candle, 3 feet", quote := "The doorways of vehicles not operating at" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s38_83 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.83»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.83», "a/1", some 1⟩, rules := [{ kind := .duty, who := "new light rail vehicles", what := "provide level-change mechanism and clearances for two wheelchair users", exc := ["level entry vehicles"], refs := [⟨UsLaw.Cfr.T49.«s38.83», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s38.83», "ii", some 4⟩], quote := "All new light rail vehicles, other" },
-        { kind := .permission, who := "covered entities", what := "provide wheelchair accommodation space within normal standee area", quote := "Space to accommodate wheelchairs and mobility aids" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.83», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "covered vehicles", what := "vehicle need not have car-borne boarding device", cond := ["accessible boarding device or mini-high platform provided"], refs := [⟨UsLaw.Cfr.T49.«s38.73», "d", some 5⟩], quote := "the vehicle is not required to" },
-        { kind := .exemption, who := "covered entities", what := "additional platform-mounted access devices not required for each vehicle", cond := ["single compatible platform device accommodates each vehicle"], quote := "additional systems or devices are not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.83», "b", some 3⟩, rules := [{ kind := .duty, who := "covered vehicle lift", what := "meet design load, interlocks, and operational controls", refs := [⟨UsLaw.Cfr.T49.«s38.83», "ii", some 4⟩], quote := "The design load of the lift" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.83», "ii", some 4⟩, rules := [{ kind := .permission, who := "transportation entity", what := "specify rotary lift pivoting into or out of vehicle", cond := ["physical or safety constraints prevent perpendicular deployment"], quote := "the transportation entity may specify a" },
-        { kind := .exemption, who := "rotary lift", what := "lift stowing prohibition while occupied does not apply", cond := ["stowed within passenger compartment and intended occupied"], refs := [⟨UsLaw.Cfr.T49.«s38.83», "b", some 3⟩], quote := "prohibiting the lift from being stowed" },
-        { kind := .exemption, who := "station platform mounted lift", what := "brake or propulsion system interlocks requirement does not apply", cond := ["system ensures vehicles do not move during use"], refs := [⟨UsLaw.Cfr.T49.«s38.83», "b", some 3⟩], quote := "interlocks requirement does not apply to" },
-        { kind := .duty, who := "vehicle lift", what := "satisfy emergency operation, failure, barrier, surface, and other specs", quote := "The lift shall incorporate an emergency" },
-        { kind := .duty, who := "vehicle ramp or bridge plate", what := "meet design load, surface, barrier, slope, attachment, and handrails", refs := [⟨UsLaw.Cfr.T49.«s38.83», "b", some 3⟩], quote := "Ramps or bridge plates 30 inches" }] }],
-    worded := [some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s38_85 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.85»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.85», "", none⟩, rules := [{ kind := .duty, who := "covered vehicles", what := "provide devices or systems preventing stepping off between cars", cond := ["operating in high-platform level-boarding mode"], quote := "devices or systems shall be provided" }] }],
-    worded := [none] }
-
-noncomputable def c_s38_87 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.87»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.87», "a", some 0⟩, rules := [{ kind := .duty, who := "each vehicle", what := "equip interior public address system for announcements", quote := "Each vehicle shall be equipped with" },
-        { kind := .permission, who := "covered entities", what := "provide alternative systems or devices providing equivalent access", quote := "Alternative systems or devices which provide" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.87», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s38_91 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.91»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.91», "a", some 0⟩, rules := [{ kind := .duty, who := "new, used, and remanufactured commuter rail cars", what := "comply with subpart to be considered accessible", quote := "shall comply with this subpart." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.91», "b", some 1⟩, rules := [{ kind := .duty, who := "commuter rail car modifier", what := "make modified portions comply to extent practicable", cond := ["portions modified affecting accessibility"], quote := "each such portion shall comply, to" },
-        { kind := .exemption, who := "commuter rail car owner", what := "retrofitting inaccessible cars with boarding devices not required", quote := "This provision does not require that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.91», "c/1", some 3⟩, rules := [{ kind := .duty, who := "commuter rail cars", what := "comply with level boarding requirements", exc := ["structurally or operationally impracticable"], refs := [⟨UsLaw.Cfr.T49.«s38.93», "d", some 5⟩, ⟨UsLaw.Cfr.T49.«s38.109», "", none⟩], quote := "Commuter rail cars shall comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.91», "c/2", some 4⟩, rules := [{ kind := .duty, who := "commuter rail cars", what := "comply with boarding device specifications", cond := ["level boarding is structurally or operationally impracticable"], refs := [⟨UsLaw.Cfr.T49.«s38.95», "", none⟩], quote := "commuter rail cars shall comply §" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.91», "d", some 5⟩, rules := [{ kind := .duty, who := "existing retrofitted commuter rail vehicles", what := "comply with specified rules and doorway standards", cond := ["retrofitted under one-car-per-train rule"], refs := [⟨UsLaw.Cfr.T49.«s37.93», "", none⟩, ⟨UsLaw.Cfr.T49.«s38.93», "d", some 5⟩, ⟨UsLaw.Cfr.T49.«s38.93», "e", some 6⟩, ⟨UsLaw.Cfr.T49.«s38.95», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s38.107», "", none⟩], quote := "Existing vehicles retrofitted to comply with" },
-        { kind := .permission, who := "covered entities", what := "use vehicles meeting prior Section 504 rules for compliance", refs := [⟨UsLaw.Cfr.T49.«s37.93», "", none⟩], quote := "may be used to satisfy the" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5] }
-
-noncomputable def c_s38_93 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.93»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.93», "a/1", some 1⟩, rules := [{ kind := .duty, who := "commuter rail car", what := "provide minimum 32-inch clear opening for boarding doors", amt := "32 inches", quote := "shall have a minimum clear opening" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.93», "a/2", some 2⟩, rules := [{ kind := .duty, who := "commuter rail car", what := "provide 30-inch clear opening for inter-car doorways to extent practicable", cond := ["connecting doorway connects to wheelchair space by aisle"], amt := "30 inches", quote := "then such doorway shall have, to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.93», "b", some 3⟩, rules := [{ kind := .duty, who := "commuter rail car", what := "provide 32-inch wide passageway and 42-inch vestibule to accessible seating", amt := "32 inches", refs := [⟨UsLaw.Cfr.T49.«s38.93», "a/1", some 1⟩], quote := "A route at least 32 inches" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.93», "c", some 4⟩, rules := [{ kind := .duty, who := "commuter rail car", what := "provide auditory and visual closing signals", cond := ["platform doors close automatically or remotely"], quote := "auditory and visual warning signals shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.93», "d", some 5⟩, rules := [{ kind := .duty, who := "cars operating in high-platform stations", what := "coordinate car horizontal gap and floor height with platform", amt := "3 inches", quote := "Cars operating in stations with high" },
-        { kind := .exemption, who := "new vehicles operating in existing stations", what := "car floor height may be within 1.5 inches of platform", amt := "1.5 inches", quote := "may have a floor height within" },
-        { kind := .duty, who := "car operator", what := "provide lifts, ramps, or bridge plates", cond := ["platform set-backs prevent required gap or alignment"], refs := [⟨UsLaw.Cfr.T49.«s37.42», "", none⟩, ⟨UsLaw.Cfr.T49.«s38.95», "b", some 3⟩], quote := "lifts complying with § 38.95(b) of" },
-        { kind := .duty, who := "retrofitted vehicles", what := "coordinate with new and key station platforms within tolerances", amt := "4 inches", quote := "Retrofitted vehicles shall be coordinated with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.93», "e", some 6⟩, rules := [{ kind := .duty, who := "commuter rail car", what := "display International Symbol of Accessibility on exterior accessible doors", exc := ["all cars are accessible and unmarked"], quote := "The International Symbol of Accessibility shall" },
-        { kind := .duty, who := "commuter rail car", what := "indicate accessible doors adjacent to accessible restroom", cond := ["car has accessible restroom"], quote := "Appropriate signage shall also indicate which" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s38_95 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.95»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.95», "a/1", some 1⟩, rules := [{ kind := .duty, who := "commuter rail cars", what := "provide level-change device, clearances, and seating locations", exc := ["level entry cars"], refs := [⟨UsLaw.Cfr.T49.«s38.95», "b", some 3⟩], quote := "All new commuter rail cars, other" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.95», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "car", what := "need not equip car-borne device", cond := ["accessible station platform boarding devices provided"], refs := [⟨UsLaw.Cfr.T49.«s38.93», "d", some 5⟩, ⟨UsLaw.Cfr.T49.«s37.42», "", none⟩], quote := "the car is not required to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.95», "b", some 3⟩, rules := [{ kind := .duty, who := "car lift", what := "meet design load, factors, controls, and sequencing", amt := ">= 600 pounds", quote := "The design load of the lift" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.95», "ii", some 4⟩, rules := [{ kind := .permission, who := "transportation entity", what := "specify rotary lift pivoting into or out of car", cond := ["physical or safety constraints prevent perpendicular deployment"], quote := "the transportation entity may specify a" },
-        { kind := .exemption, who := "rotary lift", what := "lift stowed while occupied prohibition does not apply", cond := ["stowed in passenger compartment and intended occupied"], quote := "prohibiting the lift from being stowed" },
-        { kind := .exemption, who := "platform mounted or portable lift", what := "brake or propulsion system interlock requirement does not apply", cond := ["system ensures cars do not move"], quote := "The brake or propulsion system interlock" },
-        { kind := .duty, who := "lift", what := "meet emergency operation, failure protection, and dimension rules", quote := "The lift shall incorporate an emergency" },
-        { kind := .duty, who := "car ramp or bridge plate", what := "meet design load, surface, slope, attachment, and handrails", amt := ">= 300 pounds", quote := "Ramps or bridge plates 30 inches" },
-        { kind := .permission, who := "transportation entity", what := "use platform attached and deployed ramps or bridge plates", cond := ["displacement requirements of paragraph (c)(6)(i) met"], quote := "Ramps or bridge plates which are" },
-        { kind := .duty, who := "mobility aid seating location", what := "provide minimum clear floor space 48 by 30 inches", amt := "48 inches by 30 inches", quote := "Spaces for persons who wish to" }] }],
-    worded := [some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s38_97 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.97»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.97», "a", some 0⟩, rules := [{ kind := .duty, who := "handrails or stanchions", what := "provide turning space, gripping surface, and knuckle clearance", cond := ["provided within passenger compartment"], amt := "1 1/2 inches", quote := "handrails or stanchions within the passenger" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.97», "b", some 1⟩, rules := [{ kind := .duty, who := "handrails or stanchions", what := "permit safe boarding, circulation, seating, standing, and alighting", cond := ["provided"], quote := "handrails or stanchions shall be sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.97», "c", some 2⟩, rules := [{ kind := .duty, who := "passenger rail car", what := "provide entrance handrails or stanchions usable from outside", scope := "entrances equipped with steps", quote := "handrails or stanchions shall be provided" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s38_99 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s38.99»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s38.99», "a", some 0⟩, rules := [{ kind := .duty, who := "floor surfaces", what := "be slip-resistant", scope := "aisles, step treads, standees, wheelchair areas", quote := "Floor surfaces on aisles, step treads" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s38.99», "b", some 1⟩, rules := [{ kind := .duty, who := "thresholds and step edges", what := "have full-width contrasting color band", quote := "All thresholds and step edges shall" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s39_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.1», "", none⟩, rules := [{ kind := .purpose, who := "passenger vessel rules", what := "carry out ADA and Rehabilitation Act for vessels", quote := "The purpose of this Part" },
-        { kind := .prohibition, who := "owners and operators of passenger vessels", what := "not discriminate against passengers on disability basis", quote := "This rule prohibits owners and" },
-        { kind := .duty, who := "vessels and related facilities", what := "be accessible", quote := "requires vessels and related facilities" },
-        { kind := .duty, who := "owners and operators of vessels", what := "take steps to accommodate passengers with disabilities", quote := "requires owners and operators of" }] }],
-    worded := [none] }
-
-noncomputable def c_s39_101 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.101», "a", some 0⟩, rules := [{ kind := .duty, who := "PVO", what := "designate one or more Complaints Resolution Officials", quote := "you must designate one or more" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.101», "b", some 1⟩, rules := [{ kind := .duty, who := "PVO", what := "make CRO available on each vessel and terminal", quote := "You must make a CRO available" },
-        { kind := .duty, who := "PVO", what := "provide TTY or TRS service for CRO", cond := ["telephone link used"], quote := "TTY or TRS service must be" },
-        { kind := .duty, who := "PVO", what := "provide CRO service in available public languages", quote := "You must make CRO service available" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.101», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.101», "c/1", some 3⟩, rules := [{ kind := .duty, who := "PVO personnel", what := "inform passenger of CRO contact and location", cond := ["disability complaint not immediately resolved"], quote := "your personnel must immediately inform the" },
-        { kind := .duty, who := "PVO personnel", what := "provide CRO information in usable format", cond := ["disability complaint not immediately resolved"], quote := "Your personnel must provide this information" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.101», "c/2", some 4⟩, rules := [{ kind := .duty, who := "PVO agents and sites", what := "provide equivalent CRO contact information to disabled passengers", refs := [⟨UsLaw.Cfr.T49.«s39.101», "c/1", some 3⟩], quote := "must provide information equivalent to that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.101», "d", some 5⟩, rules := [{ kind := .duty, who := "CRO", what := "be thoroughly familiar with Part and procedures", quote := "Each CRO must be thoroughly familiar" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.101», "e", some 6⟩, rules := [{ kind := .duty, who := "PVO", what := "ensure CRO has dispositive authority over complaints", quote := "You must ensure that each of" },
-        { kind := .prohibition, who := "PVO", what := "authorize CRO to countermand vessel master safety decision", quote := "CRO may not be given authority" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s39_103 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.103», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.103», "a", some 0⟩, rules := [{ kind := .duty, who := "CRO", what := "take action to ensure compliance", cond := ["complaint made before violation has occurred"], quote := "the CRO must take, or direct" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.103», "b", some 1⟩, rules := [{ kind := .duty, who := "CRO", what := "provide written factual summary and proposed steps", cond := ["violation already occurred and CRO agrees"], quote := "the CRO must provide to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.103», "c", some 2⟩, rules := [{ kind := .duty, who := "CRO", what := "provide written factual summary and determination reasons", cond := ["CRO determines action does not violate Part"], quote := "the CRO must provide to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.103», "d", some 3⟩, rules := [{ kind := .duty, who := "CRO", what := "inform complainant in writing of enforcement complaint rights", refs := [⟨UsLaw.Cfr.T49.«s39.103», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s39.103», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s39.103», "c", some 2⟩], quote := "The statements required to be provided" },
-        { kind := .duty, who := "CRO", what := "provide statement in person or within 10 days", refs := [⟨UsLaw.Cfr.T49.«s39.103», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s39.103», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s39.103», "c", some 2⟩], quote := "The CRO must provide the statement" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s821.33», "", none⟩, rules := [{ kind := .permission, who := "respondent", what := "move to dismiss allegations as stale", cond := ["offenses occurred over 6 months before notice"], refs := [⟨UsLaw.Usc.T49.«s44709», "c", some 10⟩], quote := "respondent may move to dismiss such" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.33», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.33», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "show good cause or sanction warranted in public interest", cond := ["complaint does not allege lack of qualification"], when := "reply within 15 days after motion", quote := "Administrator shall be required to show" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.33», "a/2", some 2⟩, rules := [{ kind := .duty, who := "law judge", what := "dismiss stale allegations and proceed to adjudicate remaining complaint", cond := ["Administrator fails to establish good cause or public interest"], quote := "law judge shall dismiss the stale" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.33», "b", some 3⟩, rules := [{ kind := .duty, who := "law judge", what := "determine whether lack of qualification presented assuming all allegations true", cond := ["complaint alleges lack of qualification"], quote := "law judge shall first determine whether" },
+        { kind := .duty, who := "law judge", what := "deny respondent's motion to dismiss stale complaint", cond := ["issue of lack of qualification presented"], quote := "law judge shall deny the respondent's" },
+        { kind := .duty, who := "law judge", what := "proceed as in paragraph (a)", cond := ["issue of lack of qualification not presented"], refs := [⟨UsLaw.Cfr.T49.«s821.33», "a", some 0⟩], quote := "law judge shall proceed as in" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s39_105 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.105»,
+noncomputable def c_s821_35 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.35»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.105», "a", some 0⟩, rules := [{ kind := .duty, who := "PVO", what := "respond to written complaints covered by Part", quote := "you must respond to written complaints" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.105», "b", some 1⟩, rules := [{ kind := .duty, who := "passenger", what := "state CRO contact details in written complaint", quote := "must state whether he or she" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.105», "c", some 2⟩, rules := [{ kind := .exemption, who := "PVO", what := "respond to complaint postmarked over 45 days", cond := ["complaint transmitted over 45 days post-incident"], quote := "you are not required to respond" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.105», "d", some 3⟩, rules := [{ kind := .duty, who := "PVO", what := "make dispositive written response within 30 days", quote := "you must make a dispositive written" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.105», "d/1", some 4⟩, rules := [{ kind := .duty, who := "PVO", what := "provide written factual summary and response steps", cond := ["PVO admits violation occurred"], quote := "you must provide to the complainant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.105», "d/2", some 5⟩, rules := [{ kind := .duty, who := "PVO", what := "provide factual summary and reasons for determination", cond := ["PVO denies violation occurred"], quote := "your response must include a summary" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.105», "d/3", some 6⟩, rules := [{ kind := .duty, who := "PVO", what := "inform complainant of DOT or DOJ enforcement rights", quote := "Your response must also inform the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T49.«s821.35», "a", some 0⟩, rules := [{ kind := .duty, who := "chief law judge", what := "assign law judge to preside over each proceeding", quote := "chief law judge shall assign a" },
+        { kind := .duty, who := "parties", what := "address motions, requests, and documents to Case Manager", when := "until assignment of law judge", quote := "motions, requests and documents shall be" },
+        { kind := .permission, who := "chief law judge", what := "handle pre-assignment matters personally or delegate to other judges", quote := "who may handle these matters personally" },
+        { kind := .duty, who := "parties", what := "address all motions, requests, and documents to assigned judge", when := "after assignment of proceeding", quote := "all motions, requests and documents shall" },
+        { kind := .effect, who := "assigned law judge", what := "authority terminates upon expiration of appeal period or withdrawal", quote := "authority of the assigned law judge" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.35», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.35», "b/1", some 2⟩, rules := [{ kind := .power, who := "law judges", what := "give notice, hold prehearing conferences and hearings, consolidate proceedings", quote := "To give notice of, and to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.35», "b/2", some 3⟩, rules := [{ kind := .power, who := "law judges", what := "hold conferences for settlement or simplification of issues", quote := "To hold conferences, before or during" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.35», "b/3", some 4⟩, rules := [{ kind := .power, who := "law judges", what := "issue subpoenas, and take or cause depositions", quote := "To issue subpoenas, and to take" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.35», "b/4", some 5⟩, rules := [{ kind := .power, who := "law judges", what := "dispose of procedural requests or similar matters", quote := "To dispose of procedural requests or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.35», "b/5", some 6⟩, rules := [{ kind := .power, who := "law judges", what := "rule on motions", quote := "To rule on motions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.35», "b/6", some 7⟩, rules := [{ kind := .power, who := "law judges", what := "regulate conduct of hearings", quote := "To regulate the conduct of hearings" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.35», "b/7", some 8⟩, rules := [{ kind := .power, who := "law judges", what := "administer oaths and affirmations", quote := "To administer oaths and affirmations" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.35», "b/8", some 9⟩, rules := [{ kind := .power, who := "law judges", what := "examine witnesses", quote := "To examine witnesses" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.35», "b/9", some 10⟩, rules := [{ kind := .power, who := "law judges", what := "receive evidence and rule upon objections and offers of proof", quote := "To receive evidence and rule upon" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.35», "b/10", some 11⟩, rules := [{ kind := .power, who := "law judges", what := "issue initial decisions and dispositional orders", quote := "To issue initial decisions and dispositional" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.35», "c", some 12⟩, rules := [{ kind := .duty, who := "law judge", what := "withdraw from proceeding if deemed disqualified", quote := "law judge shall withdraw from a" },
+        { kind := .duty, who := "Board", what := "determine on motion whether judge should have withdrawn and order relief", cond := ["judge did not withdraw", "appeal from initial decision filed"], quote := "Board will, on motion of a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s39_107 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.107»,
+noncomputable def c_s821_37 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.37»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.107», "", none⟩, rules := [{ kind := .right, who := "person", what := "obtain Part 39 assistance from DOT offices", quote := "A passenger, PVO, or any" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s821.37», "a", some 0⟩, rules := [{ kind := .duty, who := "assigned law judge or chief judge", what := "set reasonable date, time, and place for hearing", quote := "shall set a reasonable date, time" },
+        { kind := .duty, who := "assigned law judge or chief judge", what := "serve written notice of hearing on parties", exc := ["emergency proceedings under § 821.56(a)"], when := "at least 30 days before hearing", refs := [⟨UsLaw.Cfr.T49.«s821.56», "a", some 0⟩], quote := "notice of hearing shall be served" },
+        { kind := .permission, who := "law judge", what := "set hearing date fewer than 30 days after notice", cond := ["all parties consent"], quote := "law judge may set the hearing" },
+        { kind := .duty, who := "assigned law judge or chief judge", what := "consider discovery needs, location of incident, convenience, and funds", quote := "due regard shall be given to" },
+        { kind := .duty, who := "assigned law judge or chief judge", what := "consider foreign country hearing site only in most extraordinary circumstances", quote := "Only in the most extraordinary circumstances" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.37», "b", some 1⟩, rules := [{ kind := .permission, who := "law judge", what := "hold hearing in multiple sessions at same or different locations", quote := "law judge may hold a hearing" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s821_38 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.38»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.38», "", none⟩, rules := [{ kind := .effect, who := "evidence", what := "admissible if relevant, material, reliable, probative, and not repetitious", quote := "all evidence which is relevant, material" },
+        { kind := .effect, who := "evidence", what := "excluded if not relevant, material, reliable, probative, or if repetitious", quote := "All other evidence shall be excluded" },
+        { kind := .procedure, who := "Board", what := "apply Federal Rules of Evidence to extent practicable", quote := "Federal Rules of Evidence will be" }] }],
     worded := [none] }
 
-noncomputable def c_s39_109 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.109»,
+noncomputable def c_s821_39 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.39»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.109», "a", some 0⟩, rules := [{ kind := .power, who := "Department of Transportation", what := "investigate complaints and review Title II PVO compliance", quote := "The Department of Transportation investigates complaints" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.109», "b", some 1⟩, rules := [{ kind := .duty, who := "PVO", what := "provide written explanation when restricting disabled individuals", scope := "PVO subject to ADA Title II", quote := "you must be prepared to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.109», "c", some 2⟩, rules := [{ kind := .power, who := "Department of Transportation", what := "investigate complaints and review federally assisted PVO compliance", quote := "The Department of Transportation investigates complaints conducts" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.109», "d", some 3⟩, rules := [{ kind := .power, who := "Department of Transportation", what := "refer PVO compliance matters to DOJ", quote := "The Department may refer any matter" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.109», "e", some 4⟩, rules := [{ kind := .power, who := "Department of Justice", what := "investigate complaints and review Title III PVO compliance", quote := "The Department of Justice investigates complaints" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.109», "f", some 5⟩, rules := [{ kind := .power, who := "Department of Justice", what := "file suit in Federal court against PVOs", quote := "The Department of Justice may file" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s821.39», "", none⟩, rules := [{ kind := .duty, who := "law judge", what := "give parties adequate opportunity for arguments at hearing", quote := "law judge shall give the parties" },
+        { kind := .right, who := "parties", what := "submit proposed findings, conclusions, and supporting reasons", when := "prior to issuance of initial decision", quote := "parties shall be afforded a reasonable" }] }],
+    worded := [none] }
+
+noncomputable def c_s821_40 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.40», "", none⟩, rules := [{ kind := .effect, who := "record of proceeding", what := "consists exclusively of transcript, exhibits, papers, requests, and rulings", quote := "shall constitute the exclusive record of" },
+        { kind := .right, who := "party", what := "obtain transcript copies upon payment of reasonable cost", quote := "Copies of the transcript may be" },
+        { kind := .right, who := "person", what := "examine transcript copy at Public Docket Section", quote := "transcript may be examined at the" }] }],
+    worded := [none] }
+
+noncomputable def c_s821_42 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.42», "a", some 0⟩, rules := [{ kind := .permission, who := "law judge", what := "render initial decision orally at close of hearing or in writing", exc := ["emergency proceedings under § 821.56(c)"], refs := [⟨UsLaw.Cfr.T49.«s821.56», "c", some 2⟩], quote := "law judge may render his or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.42», "b", some 1⟩, rules := [{ kind := .duty, who := "law judge", what := "include findings, conclusions, and reasons in initial decision", quote := "initial decision shall include findings and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.42», "c", some 2⟩, rules := [{ kind := .duty, who := "Office of Administrative Law Judges", what := "furnish parties with transcript copy of oral initial decision", cond := ["initial decision rendered orally"], quote := "shall be furnished to the parties" },
+        { kind := .effect, who := "oral initial decision", what := "issuance date is date orally rendered", quote := "issuance date of the decision shall" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s821_43 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.43», "", none⟩, rules := [{ kind := .effect, who := "initial decision or appealable order", what := "becomes final as to parties but not binding precedent for Board", cond := ["no timely appeal filed"], quote := "initial decision or order shall become" },
+        { kind := .effect, who := "law judge's initial decision or order", what := "effectiveness stayed by timely notice of appeal", exc := ["decision or order based on lack of Board jurisdiction"], quote := "shall stay the effectiveness of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s821_47 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.47»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.47», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "appeal initial decision or appealable order to Board", exc := ["emergency proceedings under § 821.57(a)"], when := "within 10 days after rendered or served", refs := [⟨UsLaw.Cfr.T49.«s821.57», "a", some 0⟩], quote := "party may appeal from a law" },
+        { kind := .permission, who := "law judge", what := "reopen matter on notice to parties for good cause", when := "before appeal time limit has passed", quote := "law judge may, for good cause" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.47», "b", some 1⟩, rules := [{ kind := .prohibition, who := "law judge", what := "reconsider initial decision or order", when := "after appeal time expired or appeal filed", quote := "law judge may not reconsider an" },
+        { kind := .effect, who := "deadline for filing appeal", what := "stayed until 10 days after reconsideration decision served", cond := ["timely reconsideration request filed before appeal taken"], quote := "will stay the deadline for filing" },
+        { kind := .effect, who := "reconsideration request", what := "deemed filed first if filed on same day as notice of appeal", quote := "reconsideration request will be deemed to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s821_48 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.48»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.48», "a", some 0⟩, rules := [{ kind := .duty, who := "appellant", what := "perfect appeal by filing and serving brief in support", exc := ["emergency proceedings under § 821.57(b)"], when := "within 50 days oral, 30 days written", refs := [⟨UsLaw.Cfr.T49.«s821.57», "b", some 1⟩], quote := "each appeal must be perfected, within" },
+        { kind := .power, who := "Board", what := "dismiss appeal for failure to file timely appeal brief", quote := "appeal may be dismissed by the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.48», "b/1", some 2⟩, rules := [{ kind := .duty, who := "party", what := "prepare appeal brief typewritten, double-spaced on 8.5x11 inch paper", refs := [⟨UsLaw.Cfr.T49.«s821.7», "c/2", some 8⟩], quote := "appeal brief must be typewritten, double-spaced" },
+        { kind := .duty, who := "party", what := "set forth contact information of party or representative in brief", quote := "appeal brief shall set forth the" },
+        { kind := .prohibition, who := "party", what := "include more than 35 pages of text in appeal brief", exc := ["prior leave of General Counsel for good cause"], amt := "35 pages", quote := "No appeal brief may contain more" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.48», "b/2", some 3⟩, rules := [{ kind := .duty, who := "appealing party", what := "enumerate objections, state reasons, and include legal precedent", quote := "appeal brief shall enumerate the appealing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.48», "b/3", some 4⟩, rules := [{ kind := .effect, who := "unobjected error", what := "error in initial decision not objected to may be deemed waived", quote := "not objected to in the appeal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.48», "c", some 5⟩, rules := [{ kind := .permission, who := "other party", what := "file reply brief", exc := ["emergency proceedings under § 821.57(b)"], when := "within 30 days after appeal brief served", refs := [⟨UsLaw.Cfr.T49.«s821.57», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s821.48», "b/1", some 2⟩], quote := "Any other party to the proceeding" },
+        { kind := .duty, who := "other party", what := "simultaneously serve reply brief on appealing party and other parties", quote := "copy of the reply brief shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.48», "d", some 6⟩, rules := [{ kind := .permission, who := "parties", what := "file citations to supplemental authorities identifying new relevant authority", quote := "parties may file citations to supplemental" },
+        { kind := .prohibition, who := "parties", what := "include argument or use supplemental filing to correct omissions", quote := "No argument may be included with" },
+        { kind := .duty, who := "filing party", what := "include reference to brief page in supplemental authority filing", quote := "filing shall include a reference to" },
+        { kind := .duty, who := "responding party", what := "file response to supplemental filing", when := "within 10 days of service", quote := "Any response shall be filed within" },
+        { kind := .prohibition, who := "parties", what := "make other submissions", exc := ["leave of Board upon showing of good cause"], quote := "parties may make no other submissions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.48», "e", some 7⟩, rules := [{ kind := .effect, who := "oral argument", what := "not held before Board", exc := ["Board determines oral argument is needed"], quote := "Oral argument before the Board will" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s821_49 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.49»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.49», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.49», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Board", what := "considers whether findings of fact supported by preponderance of evidence", scope := "issues on appeal", quote := "findings of fact each supported by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.49», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Board", what := "considers whether conclusions made in accordance with law, precedent, policy", scope := "issues on appeal", quote := "conclusions made in accordance with law" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.49», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Board", what := "considers whether questions on appeal are substantial", scope := "issues on appeal", quote := "questions on appeal substantial" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.49», "a/4", some 4⟩, rules := [{ kind := .effect, who := "Board", what := "considers whether any prejudicial errors occurred", scope := "issues on appeal", quote := "any prejudicial errors occurred" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.49», "b", some 5⟩, rules := [{ kind := .power, who := "Board", what := "make findings, issue substitute order, or remand proceeding", cond := ["law judge erred or decision should be changed"], quote := "Board may make any necessary findings" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s39_13 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.13»,
+noncomputable def c_s821_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.13», "", none⟩, rules := [{ kind := .duty, who := "PVO", what := "comply with requirements of this Part", when := "beginning November 3, 2010", quote := "You are required to comply with" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s821.5», "", none⟩, rules := [{ kind := .procedure, who := "parties and Board", what := "follow Federal Rules of Civil Procedure where no rule covers", scope := "subparts C, D, F, and I", quote := "Federal Rules of Civil Procedure will" }] }],
     worded := [none] }
 
-noncomputable def c_s39_21 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.21»,
+noncomputable def c_s821_50 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.50»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.21», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.21», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "PVO", what := "discriminate against qualified individual with disability regarding vessel use", quote := "You must not discriminate against any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.21», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "PVO", what := "require qualified individual with disability to accept unrequested special services", quote := "You must not require a qualified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.21», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "PVO", what := "exclude or deny qualified disabled individual vessel transportation or services", exc := ["specifically permitted by this Part"], quote := "You must not exclude a qualified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.21», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "PVO", what := "act against individual for asserting rights protected by this part or ADA", refs := [⟨UsLaw.Usc.T42.«s12101», "", none⟩], quote := "You must not take any action" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.21», "b/1", some 6⟩, rules := [{ kind := .duty, who := "private entity PVO", what := "make reasonable modifications in policies, practices, or procedures", exc := ["modifications would fundamentally alter nature of accommodations"], quote := "As a PVO that is a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.21», "b/2", some 7⟩, rules := [{ kind := .duty, who := "public entity PVO", what := "make reasonable modifications in policies, practices, or procedures", exc := ["modifications would fundamentally alter nature of offerings"], quote := "As a PVO that is a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T49.«s821.50», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "petition Board for rehearing, reargument, reconsideration, or modification", quote := "party to a proceeding may petition" },
+        { kind := .prohibition, who := "party", what := "petition under this section regarding unappealed final initial decision", quote := "may not be the subject of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.50», "b", some 1⟩, rules := [{ kind := .duty, who := "petitioner", what := "file petition and simultaneously serve parties", when := "within 30 days after service of order", quote := "petition must be filed with the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.50», "c", some 2⟩, rules := [{ kind := .duty, who := "petitioner", what := "state matters erroneously decided, grounds, and support for new matter", quote := "petition shall state briefly and specifically" },
+        { kind := .prohibition, who := "Board", what := "consider arguments that could have been made in earlier briefs", exc := ["petition based upon new matter"], quote := "Board will not consider arguments that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.50», "d", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "summarily dismiss repetitious petitions", quote := "Repetitious petitions will not be entertained" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.50», "e", some 4⟩, rules := [{ kind := .permission, who := "other party", what := "file and simultaneously serve reply to petition", when := "within 15 days after petition served", quote := "other party to the proceeding may" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.50», "f", some 5⟩, rules := [{ kind := .effect, who := "Board's order", what := "effective date stayed by filing of petition", exc := ["Board directs otherwise"], quote := "operate to stay the effective date" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s39_23 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.23»,
+noncomputable def c_s821_52 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.52»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.23», "a", some 0⟩, rules := [{ kind := .duty, who := "PVO", what := "ensure contracting party meets applicable requirements of this Part", cond := ["entering arrangement to provide passenger services"], quote := "you must ensure that the other" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.23», "b", some 1⟩, rules := [{ kind := .duty, who := "PVO", what := "include Part compliance assurance in public contractor contracts", quote := "you must include an assurance of" },
-        { kind := .effect, who := "contractor", what := "noncompliance with Part assurance is material breach of contract", refs := [⟨UsLaw.Cfr.T49.«s39.23», "b", some 1⟩], quote := "Noncompliance with this assurance is a" },
-        { kind := .duty, who := "PVO", what := "ensure assurance included in existing contracts", when := "by November 3, 2011 or next renewal", refs := [⟨UsLaw.Cfr.T49.«s39.23», "b", some 1⟩], quote := "you must ensure the inclusion of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.23», "b/1", some 2⟩, rules := [{ kind := .duty, who := "PVO", what := "commit contractor to Part compliance in assurance", refs := [⟨UsLaw.Cfr.T49.«s39.23», "b", some 1⟩], quote := "This assurance must commit the contractor" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.23», "b/2", some 3⟩, rules := [{ kind := .duty, who := "PVO", what := "commit contractor to CRO directives in assurance", refs := [⟨UsLaw.Cfr.T49.«s39.23», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s39.103», "", none⟩], quote := "The assurance must also commit the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.23», "c", some 4⟩, rules := [{ kind := .duty, who := "PVO", what := "include Part compliance assurance in contracts with U.S. travel agents", quote := "you must also include such an" },
-        { kind := .duty, who := "PVO", what := "ensure assurance included in existing U.S. travel agent contracts", when := "by November 3, 2011 or next renewal", refs := [⟨UsLaw.Cfr.T49.«s39.23», "c", some 4⟩], quote := "you must ensure the inclusion of" },
-        { kind := .exemption, who := "PVO", what := "need not include compliance assurance in foreign travel agent contracts", refs := [⟨UsLaw.Cfr.T49.«s39.23», "c", some 4⟩], quote := "You are not required to include" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.23», "d", some 5⟩, rules := [{ kind := .effect, who := "PVO", what := "remains responsible for compliance of contractors and U.S. travel agents", quote := "You remain responsible for your contractors'" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.23», "e", some 6⟩, rules := [{ kind := .effect, who := "PVO", what := "contractor or travel agent action is no defense to enforcement action", quote := "It is not a defense to" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s821.52», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to emergency and immediately effective orders under 44709", refs := [⟨UsLaw.Usc.T49.«s44709», "", none⟩], quote := "This subpart shall apply to any" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.52», "b", some 1⟩, rules := [{ kind := .effect, who := "emergency procedure", what := "applies when written advice of emergency character received and docketed", quote := "procedure set forth herein shall apply" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.52», "c", some 2⟩, rules := [{ kind := .procedure, who := "parties", what := "compute time in accordance with § 821.10", refs := [⟨UsLaw.Cfr.T49.«s821.10», "", none⟩], quote := "Time shall be computed in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.52», "d", some 3⟩, rules := [{ kind := .permission, who := "certificate holder", what := "waive applicability of accelerated time limits", exc := ["§ 821.54(f) applies", "unduly burdens party or Board"], refs := [⟨UsLaw.Cfr.T49.«s821.54», "f", some 5⟩], quote := "respondent) affected by an emergency or" },
+        { kind := .effect, who := "waiver", what := "does not lengthen any time period expired before waiver date", quote := "waiver shall not serve to lengthen" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.52», "e", some 4⟩, rules := [{ kind := .duty, who := "party", what := "file documents by overnight delivery, fax, or email", quote := "All documents submitted by a party" },
+        { kind := .duty, who := "party", what := "simultaneously serve documents on all parties by same filing means", quote := "simultaneously served on all other parties" },
+        { kind := .duty, who := "parties", what := "adhere to § 821.7(a)(3) when filing by electronic mail", refs := [⟨UsLaw.Cfr.T49.«s821.7», "a/3", some 3⟩], quote := "parties must adhere to the requirements" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s821_53 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.53», "a", some 0⟩, rules := [{ kind := .duty, who := "respondent", what := "file appeal from emergency or immediately effective order", when := "within 10 days after order served", quote := "must be filed within 10 days" },
+        { kind := .duty, who := "respondent", what := "simultaneously serve copy of appeal on Administrator", quote := "respondent shall simultaneously serve a copy" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.53», "b", some 1⟩, rules := [{ kind := .permission, who := "respondent", what := "submit appeal in letter form", quote := "appeal may be in letter form" },
+        { kind := .duty, who := "respondent", what := "identify certificates affected and indicate appeal of emergency order", quote := "It shall identify the certificate or" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s821_54 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.54», "a", some 0⟩, rules := [{ kind := .permission, who := "respondent", what := "file petition for review of emergency determination with Board", when := "within 2 days after receipt", refs := [⟨UsLaw.Cfr.T49.«s821.53», "", none⟩], quote := "" },
+        { kind := .effect, who := "petition", what := "deemed simultaneously filed appeal from order under § 821.53", cond := ["respondent has not previously filed appeal"], refs := [⟨UsLaw.Cfr.T49.«s821.53», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.54», "b", some 1⟩, rules := [{ kind := .permission, who := "respondent", what := "submit petition in letter form", quote := "" },
+        { kind := .duty, who := "respondent", what := "attach copy of Administrator's order to petition", quote := "" },
+        { kind := .effect, who := "petition", what := "dismissed", cond := ["copy of order is not attached"], quote := "" },
+        { kind := .permission, who := "respondent", what := "enumerate reasons emergency determination is not warranted", quote := "" },
+        { kind := .permission, who := "respondent", what := "include evidentiary attachments supporting reasons enumerated in petition", quote := "" },
+        { kind := .duty, who := "respondent", what := "file petition by overnight delivery service or facsimile", quote := "" },
+        { kind := .duty, who := "respondent", what := "simultaneously serve petition on Administrator by same means", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.54», "c", some 2⟩, rules := [{ kind := .permission, who := "Administrator", what := "file reply strictly limited to rebuttal", cond := ["petition enumerates reasons emergency determination unwarranted"], when := "within 2 days after service", refs := [⟨UsLaw.Cfr.T49.«s821.54», "d", some 3⟩], quote := "" },
+        { kind := .prohibition, who := "Board", what := "accept submissions other than petition and reply", exc := ["in accordance with paragraph (d)"], refs := [⟨UsLaw.Cfr.T49.«s821.54», "d", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.54», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Board", what := "hold hearing on petition for review of emergency determination", quote := "" },
+        { kind := .power, who := "law judge", what := "solicit additional information from parties on own initiative", refs := [⟨UsLaw.Cfr.T49.«s821.61», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.54», "e", some 4⟩, rules := [{ kind := .duty, who := "chief law judge or assigned law judge", what := "dispose of petition by written order", when := "within 5 days after Board receipt", quote := "" },
+        { kind := .duty, who := "law judge", what := "permit evidence presented with petition and reply", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.54», "f", some 5⟩, rules := [{ kind := .effect, who := "Administrator's order", what := "stayed until final disposition of respondent's appeal", cond := ["law judge grants petition"], refs := [⟨UsLaw.Cfr.T49.«s821.55», "", none⟩, ⟨UsLaw.Cfr.T49.«s821.56», "", none⟩, ⟨UsLaw.Cfr.T49.«s821.57», "", none⟩], quote := "" },
+        { kind := .effect, who := "Administrator's order", what := "remains in effect", cond := ["petition is denied"], refs := [⟨UsLaw.Cfr.T49.«s821.55», "", none⟩, ⟨UsLaw.Cfr.T49.«s821.56», "", none⟩, ⟨UsLaw.Cfr.T49.«s821.57», "", none⟩], quote := "" },
+        { kind := .effect, who := "law judge's ruling on petition", what := "final and not appealable to Board", quote := "" },
+        { kind := .power, who := "Board", what := "note views on petition ruling serving as binding precedent", cond := ["appeal to Board from decision on merits"], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s821_55 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.55», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "file and simultaneously serve complaint on respondent", when := "within 3 days after trigger date", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.55», "b", some 1⟩, rules := [{ kind := .duty, who := "respondent", what := "file answer and simultaneously serve copy on Administrator", when := "within 5 days after service", quote := "" },
+        { kind := .effect, who := "failure to deny allegation", what := "deemed an admission of truth of allegation", quote := "" },
+        { kind := .duty, who := "respondent", what := "identify affirmative defenses intended to be raised at hearing", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.55», "c", some 2⟩, rules := [{ kind := .prohibition, who := "parties", what := "make motion to dismiss complaint or for more definite statement", quote := "" },
+        { kind := .power, who := "law judge", what := "permit or require more definite statement or amendment at hearing", when := "upon good cause shown", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.55», "d", some 3⟩, rules := [{ kind := .duty, who := "parties", what := "cooperate to ensure timely completion of discovery prior to hearing", refs := [⟨UsLaw.Cfr.T49.«s821.19», "", none⟩], quote := "" },
+        { kind := .duty, who := "parties", what := "serve discovery requests as soon as possible", refs := [⟨UsLaw.Cfr.T49.«s821.19», "", none⟩], quote := "" },
+        { kind := .duty, who := "law judge", what := "promptly rule on motion to compel discovery", refs := [⟨UsLaw.Cfr.T49.«s821.19», "", none⟩], quote := "" },
+        { kind := .duty, who := "parties", what := "set discovery time limits accommodating accelerated adjudication schedule", refs := [⟨UsLaw.Cfr.T49.«s821.19», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s821_56 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.56», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "serve parties written notice of hearing", when := "within 3 days after trigger", refs := [⟨UsLaw.Cfr.T49.«s821.37», "a", some 0⟩], quote := "" },
+        { kind := .procedure, who := "Board", what := "set hearing date within 30 days of docketing", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.56», "b", some 1⟩, rules := [{ kind := .effect, who := "proceedings governed by subpart", what := "subject to §§ 821.38, 821.39, and 821.40", refs := [⟨UsLaw.Cfr.T49.«s821.38», "", none⟩, ⟨UsLaw.Cfr.T49.«s821.39», "", none⟩, ⟨UsLaw.Cfr.T49.«s821.40», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.56», "c", some 2⟩, rules := [{ kind := .duty, who := "law judge", what := "make initial decision orally on record at termination of hearing", refs := [⟨UsLaw.Cfr.T49.«s821.42», "", none⟩, ⟨UsLaw.Cfr.T49.«s821.43», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s821_57 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.57», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "appeal by filing notice of appeal and serving other parties", when := "within 2 days after decision or order", quote := "" },
+        { kind := .prohibition, who := "Board", what := "extend appeal document filing time limitations for transcript unavailability", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.57», "b", some 1⟩, rules := [{ kind := .duty, who := "appellant", what := "perfect appeal by filing and serving appeal brief", when := "within 5 days after notice of appeal", refs := [⟨UsLaw.Cfr.T49.«s821.7», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s821.48», "", none⟩], quote := "" },
+        { kind := .permission, who := "other party", what := "file reply brief and simultaneously serve all parties", when := "within 7 days after service of brief", refs := [⟨UsLaw.Cfr.T49.«s821.7», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s821.48», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.57», "c", some 2⟩, rules := [{ kind := .effect, who := "proceedings governed by subpart", what := "governed by § 821.49(a) and (b)", refs := [⟨UsLaw.Cfr.T49.«s821.49», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s821.49», "b", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.57», "d", some 3⟩, rules := [{ kind := .duty, who := "petitioner", what := "file petition for rehearing only based on newly discovered matter", refs := [⟨UsLaw.Cfr.T49.«s821.57», "d/1", some 4⟩, ⟨UsLaw.Cfr.T49.«s821.57», "d/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s821.57», "d/3", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.57», "d/1", some 4⟩, rules := [{ kind := .duty, who := "petitioner", what := "set forth new matter in petition", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.57», "d/2", some 5⟩, rules := [{ kind := .duty, who := "petitioner", what := "contain witness affidavits, authenticated documents, or explanation of unavailability", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.57», "d/3", some 6⟩, rules := [{ kind := .duty, who := "petitioner", what := "contain statement explaining why matter was undiscoverable with due diligence", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s39_25 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.25»,
+noncomputable def c_s821_6 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.25», "a", some 0⟩, rules := [{ kind := .prohibition, who := "PVO", what := "refuse transportation or vessel use on basis of disability", exc := ["specifically permitted by this Part"], quote := "you must not refuse to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.25», "b", some 1⟩, rules := [{ kind := .prohibition, who := "PVO", what := "refuse transportation or vessel use because disability results in offending appearance or behavior", quote := "You must not refuse to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.25», "c", some 2⟩, rules := [{ kind := .duty, who := "PVO", what := "provide written reason statement to passenger within 10 calendar days", cond := ["refusing transportation or vessel use based on disability"], when := "within 10 calendar days of refusal", refs := [⟨UsLaw.Cfr.T49.«s39.27», "", none⟩], quote := "you must provide to the person" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T49.«s821.6», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "appear and be heard in person or by representative", quote := "Any party to a proceeding may" },
+        { kind := .power, who := "Board", what := "suspend or bar person from practicing before it", cond := ["upon hearing, for good cause shown"], quote := "may suspend or bar any person" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.6», "b", some 1⟩, rules := [{ kind := .permission, who := "appearing person", what := "be accompanied, represented, advised, and examined by counsel", quote := "Any person appearing in any proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.6», "c", some 2⟩, rules := [{ kind := .right, who := "submitting person", what := "procure copy of submitted document or testimony transcript", cond := ["upon timely request and payment of costs"], quote := "procure a copy of any document" },
+        { kind := .permission, who := "party", what := "retain original documents upon substitution of copy", cond := ["permitted by law judge or Board"], quote := "Original documents, data or evidence may" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.6», "d", some 3⟩, rules := [{ kind := .duty, who := "represented party", what := "notify Board in writing of attorney or representative details", refs := [⟨UsLaw.Cfr.T49.«s821.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s821.8», "", none⟩], quote := "notify the Board of the name" },
+        { kind := .duty, who := "party", what := "immediately notify Board and parties before new attorney participates", cond := ["change or withdrawal of representation occurs"], refs := [⟨UsLaw.Cfr.T49.«s821.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s821.8», "", none⟩], quote := "immediately, in a separate written document" },
+        { kind := .duty, who := "parties and representatives", what := "notify Board immediately of contact information changes", quote := "must notify the Board immediately of" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s39_27 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.27»,
+noncomputable def c_s821_60 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.60»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.27», "a", some 0⟩, rules := [{ kind := .permission, who := "PVO", what := "deny transportation or restrict services to disabled passenger", cond := ["necessitated by legitimate safety requirements"], quote := "you may take action to deny" },
-        { kind := .duty, who := "PVO", what := "base safety requirements on actual risks rather than speculation or stereotypes", quote := "Safety requirements must be based on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.27», "b", some 1⟩, rules := [{ kind := .duty, who := "PVO", what := "take safety action imposing minimum feasible burdens on passenger", refs := [⟨UsLaw.Cfr.T49.«s39.27», "a", some 0⟩], quote := "you must take the action that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.27», "c", some 2⟩, rules := [{ kind := .permission, who := "PVO", what := "deny transportation or restrict services to passenger", cond := ["passenger poses direct threat to others"], quote := "You may take action to deny" },
-        { kind := .duty, who := "PVO", what := "make individualized assessment relying on objective evidence before finding direct threat", refs := [⟨UsLaw.Cfr.T49.«s39.27», "c", some 2⟩], quote := "the PVO must make an individualized" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s39_29 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.29», "", none⟩, rules := [{ kind := .prohibition, who := "PVO", what := "limit number of passengers with non-mobility disability", quote := "you must not limit the number" },
-        { kind := .permission, who := "PVO", what := "limit passengers with mobility aids", cond := ["Captain judges weight or stability conflicts with safety"], quote := "number of passengers with mobility aids" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s821.60», "", none⟩, rules := [{ kind := .definition, who := "Board decisional employee", what := "Board Member, law judge, or involved decisional employee", quote := "" },
+        { kind := .definition, who := "Ex parte communication", what := "oral or written communication not on public record without notice", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s39_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.3»,
+noncomputable def c_s821_61 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.61»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.3», "", none⟩, rules := [{ kind := .definition, who := "Accessible", what := "complying with applicable requirements of this Part", scope := "vessels and facilities", quote := "" },
-        { kind := .definition, who := "The Act or ADA", what := "Americans with Disabilities Act of 1990 as amended", refs := [⟨UsLaw.Usc.T42.«s12101», "", none⟩, ⟨UsLaw.Usc.T47.«s225», "", none⟩, ⟨UsLaw.Usc.T47.«s611», "", none⟩], quote := "" },
-        { kind := .definition, who := "Assistive device", what := "equipment assisting passenger with disability to cope with disability effects", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.3», "1", some 0⟩, rules := [{ kind := .definition, who := "Auxiliary aids and services", what := "listed qualified interpreters, transcription, amplifiers, captioning, telecommunications, or similar aurally delivered methods", quote := "Qualified interpreters on-site or through video" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.3», "2", some 1⟩, rules := [{ kind := .definition, who := "Auxiliary aids and services", what := "listed qualified readers, audio recordings, braille, screen readers, magnification, or visually delivered methods", quote := "Qualified readers, taped texts, audio recordings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.3», "3", some 2⟩, rules := [{ kind := .definition, who := "Auxiliary aids and services", what := "acquisition or modification of equipment or devices", quote := "Acquisition or modification of equipment or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.3», "4", some 3⟩, rules := [{ kind := .definition, who := "Auxiliary aids and services", what := "other similar services or actions", quote := "Other similar services or actions." },
-        { kind := .definition, who := "Coast Guard", what := "United States Coast Guard in Department of Homeland Security", quote := "" },
-        { kind := .definition, who := "Commerce", what := "travel, trade, transportation, or communication across state or international borders", quote := "" },
-        { kind := .definition, who := "Department or DOT", what := "United States Department of Transportation and its agencies", quote := "" },
-        { kind := .definition, who := "Designated public transportation", what := "public entity regular continuing passenger vessel transportation to general public", quote := "" },
-        { kind := .definition, who := "Direct threat", what := "significant risk to others' health or safety not eliminable by modifications", quote := "" },
-        { kind := .definition, who := "Disability", what := "substantially limiting impairment, record of impairment, or being regarded as impaired", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.3», "4/i", some 4⟩, rules := [{ kind := .definition, who := "physical or mental impairment", what := "physiological disorder, cosmetic disfigurement, or anatomical loss affecting body systems", quote := "Any physiological disorder or condition, cosmetic" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.3», "4/ii", some 5⟩, rules := [{ kind := .definition, who := "physical or mental impairment", what := "mental or psychological disorder, illness, or specific learning disabilities", quote := "Any mental or psychological disorder, such" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.3», "4/iii", some 6⟩, rules := [{ kind := .definition, who := "physical or mental impairment", what := "contagious or noncontagious diseases, listed medical conditions, addiction, alcoholism", quote := "The term physical or mental impairment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.3», "4/iv", some 7⟩, rules := [{ kind := .definition, who := "physical or mental impairment", what := "excludes homosexuality or bisexuality", quote := "phrase physical or mental impairment does" },
-        { kind := .definition, who := "major life activities", what := "functions such as self-care, manual tasks, walking, seeing, hearing, breathing, working", quote := "phrase major life activities means functions" },
-        { kind := .definition, who := "has a record of such an impairment", what := "history of or misclassification as having substantially limiting impairment", quote := "has a record of such an impairment" },
-        { kind := .definition, who := "is regarded as having such an impairment", what := "treated as substantially limited, limited only by others' attitudes, or wrongly treated", quote := "is regarded as having such an impairment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.3», "5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.3», "5/i", some 9⟩, rules := [{ kind := .definition, who := "disability", what := "excludes listed sexual behavior disorders and non-physical gender identity disorders", quote := "Transvestism, transsexualism, pedophilia, exhibitionism, voyeurism" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.3», "5/ii", some 10⟩, rules := [{ kind := .definition, who := "disability", what := "excludes compulsive gambling, kleptomania, or pyromania", quote := "Compulsive gambling, kleptomania, or pyromania" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.3», "5/iii", some 11⟩, rules := [{ kind := .definition, who := "disability", what := "excludes psychoactive substance abuse disorders from current illegal drug use", quote := "Psychoactive substance abuse disorders resulting from" },
-        { kind := .definition, who := "Facility", what := "buildings, structures, sites, complexes, equipment, roads, property, or sites thereof", quote := "" },
-        { kind := .definition, who := "Individual with a disability", what := "person with disability, excluding current illegal drug users when acted on that basis", quote := "" },
-        { kind := .definition, who := "Operates", what := "providing transportation directly or through contractual or other arrangement", scope := "passenger vessel service", quote := "" },
-        { kind := .definition, who := "Passenger for hire", what := "passenger for whom consideration is contributed as carriage condition", quote := "" },
-        { kind := .definition, who := "Passenger vessel", what := "ship, boat, or water craft accepting passengers, excluding certain consumer-rented craft", quote := "" },
-        { kind := .definition, who := "Passenger vessel owner or operator (PVO)", what := "public or private entity that owns or operates passenger vessel", quote := "Passenger vessel owner or operator (PVO)" },
-        { kind := .duty, who := "passenger vessel owner and operator", what := "both comply with this Part", cond := ["vessel owner is different party from operator"], quote := "both are responsible for complying with" },
-        { kind := .definition, who := "Private entity", what := "non-public entity primarily engaged in business of transporting people", quote := "" },
-        { kind := .definition, who := "Public entity", what := "State or local government, or department, agency, or instrumentality thereof", quote := "" },
-        { kind := .definition, who := "Qualified individual with a disability", what := "individual with disability meeting valid ticketing, public presence, and nondiscriminatory requirements", quote := "" },
-        { kind := .definition, who := "Secretary", what := "Secretary of Transportation or designee", quote := "" },
-        { kind := .definition, who := "Section 504", what := "section 504 of Rehabilitation Act of 1973 as amended", refs := [⟨UsLaw.Usc.T29.«s794», "", none⟩], quote := "" },
-        { kind := .definition, who := "Service animal", what := "guide, signal, or individually trained animal performing tasks for disabled individual", quote := "" },
-        { kind := .definition, who := "Specified public transportation", what := "private entity regular continuing passenger vessel transportation to general public", quote := "" },
-        { kind := .definition, who := "Terminal", what := "property adjacent to boarding means, shelters, waiting, ticketing, or baggage areas", scope := "passenger vessel transportation", quote := "" },
-        { kind := .definition, who := "United States or U.S.", what := "United States of America, including territories, commonwealths, and possessions", quote := "" },
-        { kind := .definition, who := "Wheelchair", what := "mobility aid in class of 3- or 4-wheeled devices usable indoors", quote := "" },
-        { kind := .definition, who := "You", what := "owner or operator of a passenger vessel", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T49.«s821.61», "a", some 0⟩, rules := [{ kind := .effect, who := "section prohibitions", what := "apply from filing or acquiring knowledge thereof until final disposition", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.61», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.61», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "interested person outside Board", what := "make merits ex parte communication to Board decisional employee", exc := ["disposition of ex parte matters authorized by law"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.61», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Board decisional employee", what := "make merits ex parte communication to interested person outside Board", exc := ["disposition of ex parte matters authorized by law"], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s39_31 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.31»,
+noncomputable def c_s821_62 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.62»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.31», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.31», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "PVO", what := "refuse transportation or vessel use to passenger", exc := ["condition of paragraph (b) exists"], refs := [⟨UsLaw.Cfr.T49.«s39.31», "b", some 5⟩], quote := "Refuse to provide transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.31», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "PVO", what := "delay passenger's transportation or vessel use", exc := ["condition of paragraph (b) exists"], refs := [⟨UsLaw.Cfr.T49.«s39.31», "b", some 5⟩], quote := "Delay the passenger's transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.31», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "PVO", what := "impose conditions not imposed on other passengers", exc := ["condition of paragraph (b) exists"], refs := [⟨UsLaw.Cfr.T49.«s39.31», "b", some 5⟩], quote := "Impose on the passenger any condition" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.31», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "PVO", what := "require passenger provide medical certificate", exc := ["condition of paragraph (b) exists"], refs := [⟨UsLaw.Cfr.T49.«s39.31», "b", some 5⟩], quote := "Require the passenger to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.31», "b", some 5⟩, rules := [{ kind := .permission, who := "PVO", what := "take paragraph (a) actions", cond := ["conditions in (b)(1) or (2) met"], refs := [⟨UsLaw.Cfr.T49.«s39.31», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s39.31», "b/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s39.31», "b/2", some 7⟩], quote := "You may take actions listed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.31», "b/1", some 6⟩, rules := [{ kind := .other, who := "public health authorities", what := "determine travel conditions or prohibitions for condition", quote := "U.S. or international public health" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.31», "b/2", some 7⟩, rules := [{ kind := .other, who := "individual", what := "have readily transmissible condition with serious consequences", quote := "An individual has a condition that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.31», "c", some 8⟩, rules := [{ kind := .duty, who := "PVO", what := "use least drastic action to protect health", refs := [⟨UsLaw.Cfr.T49.«s39.31», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s39.31», "b", some 5⟩], quote := "must be the least drastic action" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.31», "d", some 9⟩, rules := [{ kind := .definition, who := "medical certificate", what := "written physician statement regarding disease non-transmissibility", refs := [⟨UsLaw.Cfr.T49.«s39.31», "a/4", some 4⟩], quote := "a medical certificate is a written" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.31», "e", some 10⟩, rules := [{ kind := .duty, who := "PVO", what := "allow rescheduled travel or provide refund", cond := ["action results in transportation postponement"], amt := "within 1 year", quote := "you must permit the passenger to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.31», "f", some 11⟩, rules := [{ kind := .duty, who := "PVO", what := "provide written explanation within 10 days", cond := ["passenger requests after restriction"], amt := "10 days", quote := "provide a written explanation within 10" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s821.62», "", none⟩, rules := [{ kind := .duty, who := "Board decisional employee", what := "place prohibited communication materials in public record of proceeding", refs := [⟨UsLaw.Cfr.T49.«s821.62», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s821.62», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s821.62», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.62», "a", some 0⟩, rules := [{ kind := .duty, who := "Board decisional employee", what := "place all prohibited written communications in public record", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.62», "b", some 1⟩, rules := [{ kind := .duty, who := "Board decisional employee", what := "place memoranda stating substance of prohibited oral communications in record", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.62», "c", some 2⟩, rules := [{ kind := .duty, who := "Board decisional employee", what := "place all written and oral response memoranda in public record", refs := [⟨UsLaw.Cfr.T49.«s821.62», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s821.62», "b", some 1⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s821_63 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.63»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.63», "a", some 0⟩, rules := [{ kind := .power, who := "presiding law judge, chief law judge, or Board", what := "require party violating § 821.61 to show cause against adverse effect", refs := [⟨UsLaw.Cfr.T49.«s821.61», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.63», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "consider § 821.61 violation grounds for adverse decision against party", refs := [⟨UsLaw.Cfr.T49.«s821.61», "", none⟩], quote := "" },
+        { kind := .power, who := "Board", what := "impose sanction on violating party's attorney or representative", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s821_64 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.64»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.64», "a", some 0⟩, rules := [{ kind := .right, who := "party", what := "seek judicial review of final Board order", when := "within 60 days of entry date", refs := [⟨UsLaw.Usc.T49.«s1153», "", none⟩, ⟨UsLaw.Usc.T49.«s46110», "", none⟩, ⟨UsLaw.Usc.T49.«s44703», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.64», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board", what := "entertain stay request not served within 15 days of order", quote := "" },
+        { kind := .permission, who := "non-moving party", what := "file reply to stay motion within 5 days of service", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s821_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.7», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "filer", what := "file documents with Office of Administrative Law Judges", exc := ["appeal or interlocutory appeal filed", "appeal expiration occurred"], refs := [⟨UsLaw.Cfr.T49.«s821.7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s821.7», "a/3", some 3⟩], quote := "documents are to be filed" },
+        { kind := .procedure, who := "filer", what := "address documents to assigned law judge", exc := ["proceeding not assigned to law judge"], quote := "addressed to the assigned law judge" },
+        { kind := .procedure, who := "filer", what := "address documents to Case Manager", cond := ["proceeding not yet assigned law judge"], quote := "shall be addressed to the Case Manager" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.7», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "filer", what := "file all documents with Office of General Counsel", when := "notice of appeal filed; interlocutory appeal permitted; appeal period expired", refs := [⟨UsLaw.Cfr.T49.«s821.7», "a/3", some 3⟩], quote := "all documents are to be filed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.7», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "filer", what := "file documents by authorized delivery or transmission methods", quote := "Documents shall be filed: By personal delivery" },
+        { kind := .procedure, who := "filer", what := "sign and transmit electronic mail files as specified", cond := ["filed by electronic mail"], quote := "must be signed and transmitted as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.7», "a/4", some 4⟩, rules := [{ kind := .effect, who := "document", what := "deemed filed on date of delivery, sending, or mailing", refs := [⟨UsLaw.Cfr.T49.«s821.7», "a/4", some 4⟩], quote := "Documents shall be deemed filed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.7», "b", some 5⟩, rules := [{ kind := .procedure, who := "server", what := "serve executed original and 3 copies on Board", scope := "petitions, appeals from orders, notices of appeal", quote := "shall be by executed original and 3" },
+        { kind := .procedure, who := "server", what := "serve executed original and one copy on Board", scope := "all other documents", quote := "shall be by executed original and one" },
+        { kind := .procedure, who := "server", what := "show name of person signing original on copies", quote := "name of the person signing the original" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.7», "c/1", some 7⟩, rules := [{ kind := .permission, who := "petitioner or appealing party", what := "submit petition or notice of appeal as signed letter", quote := "may be in the form of a" },
+        { kind := .procedure, who := "petitioner or appealing party", what := "ensure document is typewritten or in legible handwriting", quote := "shall be typewritten or in legible handwriting" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.7», "c/2", some 8⟩, rules := [{ kind := .permission, who := "filer", what := "affix multipage document only in upper left-hand corner", quote := "may be affixed only in the upper" },
+        { kind := .prohibition, who := "filer", what := "bound or hole-punch multipage documents filed with Board", quote := "shall not be bound or hole-punched" },
+        { kind := .effect, who := "noncompliant document", what := "subject to return to filing party", quote := "is subject to being returned" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.7», "d", some 9⟩, rules := [{ kind := .procedure, who := "filing party", what := "state concise and complete facts and relief sought", quote := "Each document filed with the Board shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.7», "e", some 10⟩, rules := [{ kind := .procedure, who := "filing party", what := "sign original of every document filed", quote := "The original of every document filed shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.7», "f", some 11⟩, rules := [{ kind := .procedure, who := "party", what := "show on first page contact information of designee", refs := [⟨UsLaw.Cfr.T49.«s821.6», "d", some 3⟩], quote := "shall show on the first page" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.7», "g", some 12⟩, rules := [{ kind := .procedure, who := "submitter", what := "designate and address document to assigned law judge", cond := ["proceeding assigned to law judge"], scope := "petitions for review and appeals from orders", quote := "shall designate, and be addressed to" },
+        { kind := .procedure, who := "submitter", what := "designate unassigned and address document to Case Manager", cond := ["proceeding not yet assigned law judge"], scope := "petitions for review and appeals from orders", quote := "shall bear the designation “unassigned,” and" },
+        { kind := .procedure, who := "submitter", what := "address motions, requests, and documents to General Counsel", when := "appeal or interlocutory appeal filed; appeal period expired", quote := "shall be addressed to the Board's" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s821_8 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.8», "a/1", some 1⟩, rules := [{ kind := .duty, who := "filer", what := "simultaneously serve copies of filed documents on all parties", when := "date of filing", quote := "Copies of all documents filed with the" },
+        { kind := .procedure, who := "filer", what := "include certificate of service certifying concurrent service", quote := "A certificate of service shall be a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.8», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "server", what := "make service on person designated under § 821.7(f)", refs := [⟨UsLaw.Cfr.T49.«s821.7», "f", some 11⟩], quote := "Service shall be made on the person" },
+        { kind := .procedure, who := "server", what := "make service directly on party", cond := ["no person designated under § 821.7(f)"], refs := [⟨UsLaw.Cfr.T49.«s821.7», "f", some 11⟩], quote := "service shall be made directly on the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.8», "b/1", some 4⟩, rules := [{ kind := .procedure, who := "party", what := "accomplish service by method prescribed in § 821.7(a)(3)", refs := [⟨UsLaw.Cfr.T49.«s821.7», "a/3", some 3⟩], quote := "Service of documents by any party on" },
+        { kind := .permission, who := "party", what := "elect service solely by electronic mail by filing notice", quote := "A party may waive the applicability of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.8», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "serve specified decisions and orders by certified mail", scope := "parties other than Administrator", quote := "shall be served by the Board on" },
+        { kind := .permission, who := "Board", what := "serve specified decisions and orders by first-class mail/fax", scope := "Administrator", quote := "Such documents may be served on the" },
+        { kind := .permission, who := "Board", what := "serve all other documents on parties by mail/fax", quote := "The Board may serve all other documents" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.8», "c", some 6⟩, rules := [{ kind := .procedure, who := "server", what := "serve parties at official record address", exc := ["electronic mail", "personal service"], refs := [⟨UsLaw.Cfr.T49.«s821.6», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s821.7», "f", some 11⟩], quote := "parties shall be served at the address" },
+        { kind := .procedure, who := "server", what := "serve designated air carrier agent only at office/residence", scope := "agent designated under 49 U.S.C. 46103", refs := [⟨UsLaw.Usc.T49.«s46103», "", none⟩], quote := "service may be accomplished only at the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.8», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.8», "d/1", some 8⟩, rules := [{ kind := .effect, who := "service", what := "presumed lawful upon acknowledged receipt by customary mail recipient", refs := [⟨UsLaw.Cfr.T49.«s821.7», "f", some 11⟩], quote := "There shall be a presumption of lawful" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.8», "d/2", some 9⟩, rules := [{ kind := .effect, who := "service", what := "presumed lawful when properly addressed envelope returned unclaimed/refused", quote := "When a properly addressed envelope, sent to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.8», "d/3", some 10⟩, rules := [{ kind := .effect, who := "service", what := "presumed lawful when transmission confirmation evidence exists", scope := "facsimile or electronic mail", quote := "When a document is transmitted by facsimile" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.8», "e", some 11⟩, rules := [{ kind := .effect, who := "date of service", what := "determined in same manner as filing date", refs := [⟨UsLaw.Cfr.T49.«s821.7», "a/4", some 4⟩], quote := "The date of service shall be determined" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s821_9 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s821.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s821.9», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "move for leave to intervene and become party", cond := ["legitimate interest not adequately represented", "issues not unduly broadened"], quote := "Any person may move for leave to" },
+        { kind := .prohibition, who := "law judge", what := "entertain intervention motion filed under 15 days pre-hearing", exc := ["good cause shown"], quote := "no motion for leave to intervene will" },
+        { kind := .power, who := "law judge", what := "determine extent to which intervenor may participate", quote := "wholly within the law judge's discretion" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s821.9», "b", some 1⟩, rules := [{ kind := .permission, who := "amicus curiae", what := "file amicus curiae brief on appeal", cond := ["party consent given or leave granted"], quote := "A brief of amicus curiae in" },
+        { kind := .permission, who := "amicus curiae", what := "conditionally file brief with motion for leave", quote := "A brief may be conditionally filed with" },
+        { kind := .procedure, who := "movant", what := "identify interest and state reasons in motion for leave", quote := "The motion for leave shall identify the" },
+        { kind := .procedure, who := "movant", what := "file amicus brief within supported party's briefing time", exc := ["good cause for late filing shown"], quote := "Such brief and motion shall be filed" },
+        { kind := .power, who := "General Counsel", what := "provide opportunity for response regarding late amicus brief", cond := ["good cause for late filing shown"], quote := "General Counsel may provide an opportunity" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s825_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s825.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s825.1», "", none⟩, rules := [{ kind := .effect, who := "provisions of this part", what := "govern Board appeals from specified Coast Guard Commandant decisions", when := "on or after April 1, 1975", refs := [⟨UsLaw.Cfr.T49.«s825.1», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s825.1», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s825.1», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.1», "a", some 0⟩, rules := [{ kind := .effect, who := "part 825 applicability", what := "applies to proceedings under R.S. 4450, as amended", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.1», "b", some 1⟩, rules := [{ kind := .effect, who := "part 825 applicability", what := "applies to proceedings under Act of July 15, 1954", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.1», "c", some 2⟩, rules := [{ kind := .effect, who := "part 825 applicability", what := "applies to proceedings under Section 4, Great Lakes Pilotage Act", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s825_10 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s825.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s825.10», "", none⟩, rules := [{ kind := .duty, who := "Commandant", what := "transmit complete hearing record to Board immediately upon notice of appeal", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s825_15 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s825.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s825.15», "", none⟩, rules := [{ kind := .effect, who := "issues considered on appeal", what := "limited to issues specified in paragraphs (a) through (d)", refs := [⟨UsLaw.Cfr.T49.«s825.15», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s825.15», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s825.15», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s825.15», "d", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.15», "a", some 0⟩, rules := [{ kind := .effect, who := "issue on appeal", what := "error in finding of material fact", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.15», "b", some 1⟩, rules := [{ kind := .effect, who := "issue on appeal", what := "legal conclusion without precedent or contrary to law", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.15», "c", some 2⟩, rules := [{ kind := .effect, who := "issue on appeal", what := "substantial and important question of law, policy, or discretion", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.15», "d", some 3⟩, rules := [{ kind := .effect, who := "issue on appeal", what := "prejudicial procedural error", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s825_20 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s825.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s825.20», "a", some 0⟩, rules := [{ kind := .duty, who := "appellant", what := "file appeal brief within 20 days after notice of appeal", refs := [⟨UsLaw.Cfr.T49.«s825.5», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.20», "b", some 1⟩, rules := [{ kind := .duty, who := "appellant", what := "set forth required items (1) through (7) in brief", refs := [⟨UsLaw.Cfr.T49.«s825.20», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s825.20», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s825.20», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s825.20», "b/4", some 5⟩, ⟨UsLaw.Cfr.T49.«s825.20», "b/5", some 6⟩, ⟨UsLaw.Cfr.T49.«s825.20», "b/6", some 7⟩, ⟨UsLaw.Cfr.T49.«s825.20», "b/7", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.20», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.20», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.20», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.20», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.20», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.20», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.20», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.20», "c", some 9⟩, rules := [{ kind := .exemption, who := "Board", what := "disregard objection based on evidence without specific record citation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.20», "d", some 10⟩, rules := [{ kind := .permission, who := "Coast Guard", what := "submit reply brief to Board within 15 days of service", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.20», "e", some 11⟩, rules := [{ kind := .power, who := "Board", what := "dismiss appeal on own initiative or motion if unperfected", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s39_33 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.33»,
+noncomputable def c_s825_25 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s825.25»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.33», "", none⟩, rules := [{ kind := .prohibition, who := "PVO", what := "require disability passenger have medical certificate", exc := ["provided in § 39.31"], refs := [⟨UsLaw.Cfr.T49.«s39.31», "", none⟩], quote := "you must not require a passenger" }] }],
-    worded := [none] }
-
-noncomputable def c_s39_35 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.35», "", none⟩, rules := [{ kind := .prohibition, who := "PVO", what := "require advance notice when no particular services sought", quote := "you must not require a passenger" }] }],
-    worded := [none] }
-
-noncomputable def c_s39_37 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.37», "a", some 0⟩, rules := [{ kind := .prohibition, who := "PVO", what := "require advance notice for Part required services", exc := ["provided in this section"], refs := [⟨UsLaw.Cfr.T49.«s39.37», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s39.37», "c", some 2⟩], quote := "you must not require a passenger" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.37», "b", some 1⟩, rules := [{ kind := .permission, who := "PVO", what := "require 72 hours advance notice for group", cond := ["10 or more disability passengers travel"], amt := "72 hours, 10 passengers", quote := "you may require 72 hours advance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.37», "c", some 2⟩, rules := [{ kind := .permission, who := "PVO", what := "request reasonable advance notice for auxiliary aids", quote := "you may request reasonable advance notice" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.37», "d", some 3⟩, rules := [{ kind := .duty, who := "PVO reservation systems", what := "ensure required advance notice is communicated timely", quote := "Your reservation and other administrative systems" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s39_39 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.39»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.39», "a", some 0⟩, rules := [{ kind := .duty, who := "PVO", what := "ensure nondiscriminatory access to accessible cabins", quote := "you must follow the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.39», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.39», "b/1", some 2⟩, rules := [{ kind := .duty, who := "PVO", what := "modify policies so disabled can make reservations", quote := "Modify your policies, practices, or procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.39», "b/2", some 3⟩, rules := [{ kind := .duty, who := "PVO", what := "identify and describe accessible cabin features", quote := "Identify and describe accessible features" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.39», "b/3", some 4⟩, rules := [{ kind := .duty, who := "PVO", what := "hold accessible cabins until others rented", quote := "Ensure that accessible cabins are held" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.39», "b/4", some 5⟩, rules := [{ kind := .duty, who := "PVO", what := "reserve and hold specific accessible cabin requested", quote := "Reserve accessible cabins upon request" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.39», "c", some 6⟩, rules := [{ kind := .permission, who := "PVO", what := "release unsold accessible cabins to non-disabled", when := "all other same-class cabins reserved", quote := "You may release unsold accessible cabins" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.39», "d", some 7⟩, rules := [{ kind := .duty, who := "PVO", what := "allow reserving accessible cabin at lower class price", cond := ["requested class lacks available accessible cabin"], quote := "you must allow the passenger to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.39», "e", some 8⟩, rules := [{ kind := .right, who := "PVO", what := "not deny transportation to reserved passenger", quote := "you are never required to deny" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.39», "f", some 9⟩, rules := [{ kind := .prohibition, who := "PVO", what := "require proof of disability before cabin reservation", quote := "You must not require proof of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.39», "g", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.39», "g/1", some 11⟩, rules := [{ kind := .duty, who := "PVO", what := "inquire whether person requires accessible features", quote := "Must inquire of persons seeking" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.39», "g/2", some 12⟩, rules := [{ kind := .permission, who := "PVO", what := "require written attestation cabin is for disabled", quote := "May require a written attestation from" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.39», "h", some 13⟩, rules := [{ kind := .duty, who := "PVO", what := "investigate potential fraudulent misuse of accessible cabins", quote := "You must investigate the potential misuse" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s39_41 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.41», "a", some 0⟩, rules := [{ kind := .prohibition, who := "PVO", what := "require disability passenger travel with another person", quote := "You must not require that a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.41», "b", some 1⟩, rules := [{ kind := .exemption, who := "PVO personnel", what := "not required to perform personal tasks", quote := "Your personnel are not required to" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s825.25», "a", some 0⟩, rules := [{ kind := .duty, who := "party", what := "request oral argument leave in brief filed under § 825.20", refs := [⟨UsLaw.Cfr.T49.«s825.20», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.25», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "grant oral argument upon finding good cause", quote := "" },
+        { kind := .duty, who := "Board", what := "advise parties of date if oral argument is granted", quote := "" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s39_43 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.43»,
+noncomputable def c_s825_30 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s825.30»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.43», "a", some 0⟩, rules := [{ kind := .prohibition, who := "PVO", what := "charge higher fares or fees to disabled", quote := "you must not charge higher fares" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.43», "b", some 1⟩, rules := [{ kind := .duty, who := "PVO", what := "provide accessible accommodation at requested lower price", cond := ["accessible accommodation only in more expensive class"], quote := "you must provide the accessible accommodation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.43», "c", some 2⟩, rules := [{ kind := .prohibition, who := "PVO", what := "impose special charges for required accommodations", quote := "You must not impose special or" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s39_45 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.45», "a", some 0⟩, rules := [{ kind := .prohibition, who := "PVO", what := "subject disability passengers to unequal restrictions", exc := ["explicitly permitted in this part"], refs := [⟨UsLaw.Cfr.T49.«s39.45», "c", some 7⟩], quote := "you must not subject passengers with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.45», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.45», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "PVO", what := "restrict passenger movement within vessel or terminal", quote := "Restricting passengers' movement within the vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.45», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "PVO", what := "require passengers remain in holding area", quote := "Requiring passengers to remain in a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.45», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.45», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "PVO", what := "require passengers wear special identification", quote := "Requiring passengers to wear badges or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.45», "b/5", some 6⟩, rules := [{ kind := .prohibition, who := "PVO", what := "require ambulatory passengers use mobility device", quote := "Requiring ambulatory passengers, including but not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.45», "c", some 7⟩, rules := [{ kind := .permission, who := "PVO", what := "designate special muster stations for emergency evacuation", quote := "Special muster stations for disabled individuals" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s39_47 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.47»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.47», "a", some 0⟩, rules := [{ kind := .prohibition, who := "PVO", what := "require disability passengers sign extra liability waivers", quote := "you must not require passengers with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.47», "b", some 1⟩, rules := [{ kind := .prohibition, who := "PVO", what := "require waivers for assistive device damage", quote := "You must not require passengers with" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s39_5 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.5», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this Part", what := "applies to owner or operator that provides designated public transportation", scope := "passenger vessel", refs := [⟨UsLaw.Cfr.T49.«s39.5», "b", some 3⟩], quote := "A public entity that provides designated" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.5», "a/2", some 2⟩, rules := [{ kind := .effect, who := "this Part", what := "applies to owner or operator providing specified public transportation affecting commerce", scope := "passenger vessel", refs := [⟨UsLaw.Cfr.T49.«s39.5», "b", some 3⟩], quote := "A private entity primarily engaged in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.5», "b", some 3⟩, rules := [{ kind := .effect, who := "this Part", what := "applies to foreign-flag passenger vessel PVO only if picking up US passengers", scope := "foreign-flag passenger vessel", quote := "this Part applies to you only" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s39_51 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.51», "a", some 0⟩, rules := [{ kind := .duty, who := "public PVO", what := "furnish auxiliary aids for equal opportunity", quote := "you must furnish appropriate auxiliary aids" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.51», "b", some 1⟩, rules := [{ kind := .duty, who := "private PVO", what := "furnish auxiliary aids for effective communication", quote := "you must furnish appropriate auxiliary aids" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.51», "c", some 2⟩, rules := [{ kind := .duty, who := "PVO", what := "provide alternative auxiliary aid avoiding undue burden", cond := ["particular aid creates undue burden"], quote := "you shall provide an alternative auxiliary" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.51», "d", some 3⟩, rules := [{ kind := .duty, who := "PVO", what := "provide needed auxiliary aids and services", quote := "it is your responsibility, not that" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s39_53 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.53», "", none⟩, rules := [{ kind := .duty, who := "PVO", what := "provide specified accessibility information upon inquiry", refs := [⟨UsLaw.Cfr.T49.«s39.53», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s39.53», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s39.53», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s39.53», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s39.53», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s39.53», "f", some 5⟩, ⟨UsLaw.Cfr.T49.«s39.53», "g", some 6⟩, ⟨UsLaw.Cfr.T49.«s39.53», "h", some 7⟩], quote := "you must provide the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.53», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.53», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.53», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.53», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.53», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.53», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.53», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.53», "h", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s39_55 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.55», "", none⟩, rules := [{ kind := .other, who := "PVO", what := "apply section to US information and reservation services", scope := "United States", quote := "This section applies to information and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.55», "a", some 0⟩, rules := [{ kind := .duty, who := "PVO", what := "provide TTY or TRS telephone services", cond := ["public telephone reservation service provided"], refs := [⟨UsLaw.Cfr.T49.«s39.55», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s39.55», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s39.55», "a/3", some 3⟩], quote := "you must make this service available" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.55», "a/1", some 1⟩, rules := [{ kind := .duty, who := "PVO", what := "provide TTY/TRS during same general hours", refs := [⟨UsLaw.Cfr.T49.«s39.55», "a", some 0⟩], quote := "You must make service to TTY/TRS" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.55», "a/2", some 2⟩, rules := [{ kind := .duty, who := "PVO", what := "maintain equivalent response time for TTY/TRS", refs := [⟨UsLaw.Cfr.T49.«s39.55», "a", some 0⟩], quote := "Your response time to TTY/TRS" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.55», "a/3", some 3⟩, rules := [{ kind := .duty, who := "PVO", what := "meet requirement by effective date deadline", refs := [⟨UsLaw.Cfr.T49.«s39.55», "a", some 0⟩], quote := "You must meet this requirement by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.55», "b", some 4⟩, rules := [{ kind := .duty, who := "PVO", what := "communicate written information effectively on request to persons with vision impairments", scope := "United States", quote := "you must ensure that this information" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s39_57 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.57», "", none⟩, rules := [{ kind := .duty, who := "PVO", what := "keep Part copy on vessels and terminals", refs := [⟨UsLaw.Cfr.T49.«s39.51», "c", some 2⟩], quote := "you must keep a current copy" }] }],
-    worded := [none] }
-
-noncomputable def c_s39_61 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.61», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.61», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.61», "a/1", some 1⟩, rules := [{ kind := .duty, who := "PVO", what := "ensure new terminal facilities are accessible", scope := "United States", refs := [⟨UsLaw.Cfr.T49.«s37.9», "", none⟩], quote := "You must ensure that terminal facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.61», "a/2", some 2⟩, rules := [{ kind := .duty, who := "PVO", what := "ensure accessible route between terminal and boarding", scope := "United States", refs := [⟨UsLaw.Cfr.T49.«s37.9», "", none⟩], quote := "You must ensure that there is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.61», "b", some 3⟩, rules := [{ kind := .duty, who := "PVO", what := "ensure altered facility portions meet new standards", scope := "United States", refs := [⟨UsLaw.Cfr.T49.«s39.61», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s39.61», "a/2", some 2⟩], quote := "the altered portion must meet the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.61», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.61», "c/1", some 5⟩, rules := [{ kind := .duty, who := "public PVO", what := "ensure terminals meet program accessibility requirements", scope := "United States", refs := [⟨UsLaw.Cfr.T28.«s35.150», "", none⟩], quote := "you must ensure that your terminals" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.61», "c/2", some 6⟩, rules := [{ kind := .duty, who := "private PVO", what := "remove architectural barriers where readily achievable", scope := "United States", refs := [⟨UsLaw.Cfr.T28.«s36.304», "", none⟩, ⟨UsLaw.Cfr.T28.«s36.305», "", none⟩], quote := "you are required to remove architectural" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.61», "d", some 7⟩, rules := [{ kind := .effect, who := "PVO", what := "joint and several liability for facility accessibility", scope := "United States", quote := "you and the other entity are" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s39_63 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.63», "a", some 0⟩, rules := [{ kind := .duty, who := "PVO", what := "communicate terminal information effectively to sensory impaired", refs := [⟨UsLaw.Cfr.T49.«s39.63», "b", some 1⟩], quote := "you must ensure that the information" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.63», "b", some 1⟩, rules := [{ kind := .other, who := "terminal information", what := "includes ticketing, fares, schedules, delays, and luggage", refs := [⟨UsLaw.Cfr.T49.«s39.63», "a", some 0⟩], quote := "The types of information you must" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s39_7 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.7», "a", some 0⟩, rules := [{ kind := .effect, who := "DOT Federal financial assistance recipient", what := "Part compliance is condition of receiving assistance and section 504 compliance", refs := [⟨UsLaw.Usc.T29.«s794», "", none⟩], quote := "compliance with applicable requirements of this" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.7», "b", some 1⟩, rules := [{ kind := .effect, who := "passenger vessel owner or operator", what := "subject to DOJ ADA regulations", quote := "You are also subject to ADA" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s39_81 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.81»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.81», "a", some 0⟩, rules := [{ kind := .duty, who := "PVO", what := "ensure passenger vessel transfer service is accessible", scope := "United States", quote := "you must ensure that the transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.81», "b", some 1⟩, rules := [{ kind := .duty, who := "PVO", what := "provide requested assistance moving through terminal", scope := "United States", quote := "You must also provide assistance requested" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s39_83 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.83»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.83», "a", some 0⟩, rules := [{ kind := .exemption, who := "PVO", what := "not required provide boarding assistance to independent passengers", quote := "you are not required to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.83», "b", some 1⟩, rules := [{ kind := .duty, who := "PVO", what := "promptly assist passengers unable to board independently", quote := "you must promptly provide assistance that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.83», "c", some 2⟩, rules := [{ kind := .permission, who := "PVO", what := "use any consented means for boarding assistance", quote := "you may use any available means" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s39_85 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.85»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.85», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.85», "a", some 0⟩, rules := [{ kind := .duty, who := "PVO", what := "assist moving about vessel over physical barriers", quote := "Assistance in moving about the vessel" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.85», "b", some 1⟩, rules := [{ kind := .duty, who := "PVO", what := "assist in preparation for eating", cond := ["food is provided to passengers"], quote := "assistance in preparation for eating, such" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.85», "c", some 2⟩, rules := [{ kind := .duty, who := "PVO", what := "ensure effective communication with sensory-impaired passengers", quote := "Effective communication with passengers who have" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s39_87 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.87»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.87», "", none⟩, rules := [{ kind := .exemption, who := "PVO", what := "not required to provide extensive special assistance", refs := [⟨UsLaw.Cfr.T49.«s39.87», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s39.87», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s39.87», "c", some 2⟩], quote := "you are not required to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.87», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.87», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.87», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s39_89 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.89»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.89», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.89», "a", some 0⟩, rules := [{ kind := .duty, who := "PVO", what := "effectively communicate briefings and safety info to sensory impaired", quote := "You must provide the briefings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.89», "b", some 1⟩, rules := [{ kind := .prohibition, who := "PVO", what := "require disabled passenger demonstrate comprehension", exc := ["requirement imposed on all passengers"], quote := "You must not require any passenger" },
-        { kind := .prohibition, who := "PVO", what := "act adversely because disabled passenger unaccepted briefing", quote := "You must not take any action" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.89», "c", some 2⟩, rules := [{ kind := .duty, who := "PVO", what := "ensure safety-video presentation is accessible to hearing-impaired", cond := ["safety briefings presented on video screens"], quote := "you must ensure that the safety-video" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.89», "d", some 3⟩, rules := [{ kind := .duty, who := "PVO", what := "provide necessary assistance for evacuation drills participation", quote := "You must provide whatever assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.89», "e", some 4⟩, rules := [{ kind := .duty, who := "PVO", what := "maintain accessible evacuation programs, info, and equipment", quote := "You must maintain evacuation programs" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s39_9 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.9», "a", some 0⟩, rules := [{ kind := .permission, who := "foreign-flag vessel PVO", what := "request waiver of provision of this Part", cond := ["foreign legal requirement precludes compliance"], quote := "you may request a waiver of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.9», "b", some 1⟩, rules := [{ kind := .duty, who := "foreign-flag vessel PVO", what := "send waiver request to Department", refs := [⟨UsLaw.Cfr.T49.«s39.9», "a", some 0⟩], quote := "You must send such a waiver" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.9», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.9», "c/1", some 3⟩, rules := [{ kind := .duty, who := "foreign-flag vessel PVO", what := "include English copy of foreign law in waiver request", refs := [⟨UsLaw.Cfr.T49.«s39.9», "a", some 0⟩], quote := "A copy, in the English language" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.9», "c/2", some 4⟩, rules := [{ kind := .duty, who := "foreign-flag vessel PVO", what := "include description of preclusion in waiver request", refs := [⟨UsLaw.Cfr.T49.«s39.9», "a", some 0⟩], quote := "A description of how the binding" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.9», "c/3", some 5⟩, rules := [{ kind := .duty, who := "foreign-flag vessel PVO", what := "include alternative means or impossibility justification in waiver request", refs := [⟨UsLaw.Cfr.T49.«s39.9», "a", some 0⟩], quote := "A description of the alternative means" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.9», "d", some 6⟩, rules := [{ kind := .permission, who := "foreign-flag vessel PVO", what := "continue applying foreign requirement pending response", cond := ["waiver request submitted before November 3, 2010"], when := "pending response", refs := [⟨UsLaw.Cfr.T49.«s39.9», "a", some 0⟩], quote := "you may continue to apply the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.9», "e", some 7⟩, rules := [{ kind := .duty, who := "Department", what := "grant waiver request", cond := ["foreign law precludes compliance and effective alternative or impossibility proved"], refs := [⟨UsLaw.Cfr.T49.«s39.9», "a", some 0⟩], quote := "The Department shall grant the waiver" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s39_91 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.91»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.91», "a", some 0⟩, rules := [{ kind := .duty, who := "PVO", what := "permit service animals to accompany disabled passengers", quote := "you must permit service animals" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.91», "b", some 1⟩, rules := [{ kind := .duty, who := "PVO", what := "permit service animal in all passenger locations", quote := "You must permit the service animal" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.91», "c", some 2⟩, rules := [{ kind := .duty, who := "PVO", what := "permit reasonable food for service animal free", quote := "You must permit the passenger accompanied" },
-        { kind := .duty, who := "PVO", what := "provide refrigeration space for service animal food", cond := ["vessel provides overnight accommodations"], quote := "you must also provide reasonable refrigeration" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.91», "d", some 3⟩, rules := [{ kind := .duty, who := "PVO", what := "accept enumerated items as service animal evidence", quote := "You must accept the following as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.91», "e", some 4⟩, rules := [{ kind := .permission, who := "PVO", what := "require service animal remain on board", cond := ["foreign legal requirements prohibit disembarkation"], quote := "you may require the animal to" },
-        { kind := .duty, who := "PVO", what := "ensure proper care for animal during absence", cond := ["animal required to remain on board"], quote := "You must work with the animal's" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s825.30», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "affirm Commandant's decision if no reversible error is found", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.30», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.30», "b/1", some 2⟩, rules := [{ kind := .power, who := "Board", what := "set aside entire decision and dismiss charges for incurable error", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.30», "b/2", some 3⟩, rules := [{ kind := .power, who := "Board", what := "set aside and remand to Commandant for curable error", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.30», "c", some 4⟩, rules := [{ kind := .power, who := "Commandant", what := "act on remand order or further remand to administrative law judge", refs := [⟨UsLaw.Cfr.T49.«s825.30», "b", some 1⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s39_93 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.93»,
+noncomputable def c_s825_35 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s825.35»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.93», "a", some 0⟩, rules := [{ kind := .duty, who := "PVO", what := "permit manual mobility aids in pedestrian areas", scope := "PVO subject to ADA Title III", quote := "you must permit individuals with mobility" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.93», "b/1", some 2⟩, rules := [{ kind := .duty, who := "PVO", what := "modify policies to permit other power-driven devices", exc := ["device cannot operate consistent with safety"], scope := "PVO subject to ADA Title III", refs := [⟨UsLaw.Cfr.T49.«s39.93», "b/2", some 3⟩], quote := "you must make reasonable modifications" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.93», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.93», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "PVO", what := "consider device type, size, weight, dimensions, speed", scope := "PVO subject to ADA Title III", refs := [⟨UsLaw.Cfr.T49.«s39.93», "b/1", some 2⟩], quote := "The type, size, weight, dimensions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.93», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "PVO", what := "consider vessel volume of pedestrian traffic", scope := "PVO subject to ADA Title III", refs := [⟨UsLaw.Cfr.T49.«s39.93», "b/1", some 2⟩], quote := "The vessel's volume of pedestrian" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.93», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "PVO", what := "consider vessel design and operational characteristics", scope := "PVO subject to ADA Title III", refs := [⟨UsLaw.Cfr.T49.«s39.93», "b/1", some 2⟩], quote := "The vessel's design and operational" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.93», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "PVO", what := "consider whether legitimate safety requirements can permit operation", scope := "PVO subject to ADA Title III", refs := [⟨UsLaw.Cfr.T49.«s39.93», "b/1", some 2⟩], quote := "Whether legitimate safety requirements can" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.93», "c/1", some 9⟩, rules := [{ kind := .prohibition, who := "PVO", what := "ask individual about nature and extent of disability", scope := "PVO subject to ADA Title III", quote := "you must not ask an individual" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.93», "c/2", some 10⟩, rules := [{ kind := .permission, who := "PVO", what := "ask user for credible assurance mobility device required", quote := "You may ask a person using" },
-        { kind := .duty, who := "PVO", what := "accept disability parking credential or proof as assurance", quote := "you must accept the presentation of" },
-        { kind := .duty, who := "PVO", what := "accept uncontradicted verbal representation as assurance", quote := "PVO shall accept as a credible" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.93», "d", some 11⟩, rules := [{ kind := .duty, who := "PVO", what := "follow mobility device requirements of paragraphs (a)-(c)", scope := "PVO subject to ADA Title II", refs := [⟨UsLaw.Cfr.T49.«s39.93», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s39.93», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s39.93», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s39.93», "c/1", some 9⟩, ⟨UsLaw.Cfr.T49.«s39.93», "c/2", some 10⟩], quote := "you must follow the requirements of" },
-        { kind := .duty, who := "PVO", what := "limit other powered mobility device restrictions minimally", scope := "PVO subject to ADA Title II", quote := "any restriction you impose on the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s39.93», "e", some 12⟩, rules := [{ kind := .exemption, who := "PVO", what := "permit mobility devices into evacuation survival craft", quote := "you are not required to permit" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s39_95 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s39.95»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s39.95», "", none⟩, rules := [{ kind := .prohibition, who := "PVO", what := "apply liability limits to lost or damaged devices", quote := "you must not apply any liability" },
-        { kind := .effect, who := "compensation for lost or damaged device", what := "original purchase price of the device", quote := "The criterion for calculating the compensation" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s825.35», "", none⟩, rules := [{ kind := .right, who := "party", what := "retain review rights under 46 CFR part 5 and part 825", refs := [⟨UsLaw.Cfr.T49.«s825.30», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s40_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.1»,
+noncomputable def c_s825_40 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s825.40»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Department of Transportation", what := "prescribe drug and alcohol testing procedures", quote := "This part tells all parties who" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "Department of Transportation", what := "regulate employers, safety employees, and service agents", quote := "This part concerns the activities of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.1», "c", some 2⟩, rules := [{ kind := .effect, who := "49 CFR 219.200", what := "not superseded or conflicted by Part 40", quote := "Nothing in this part is intended" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s40_101 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.101», "a", some 0⟩, rules := [{ kind := .prohibition, who := "laboratory", what := "enter relationship with MRO creating actual or apparent conflict", quote := "you may not enter into any" },
-        { kind := .prohibition, who := "laboratory", what := "derive financial benefit by having employer use specific MRO", quote := "You may not derive any financial" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.101», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.101», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.101», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.101», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.101», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.101», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.101», "b/6", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s40_107 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.107», "", none⟩, rules := [{ kind := .duty, who := "laboratory", what := "permit inspection by ODAPC, DOT agency, employer, or employer designee", quote := "you must permit an inspection, with" }] }],
-    worded := [none] }
-
-noncomputable def c_s40_109 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.109»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.109», "a", some 0⟩, rules := [{ kind := .duty, who := "laboratory", what := "retain records pertaining to each employee urine specimen for two years", amt := "2 years", scope := "urine", quote := "you must retain all records pertaining" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.109», "b", some 1⟩, rules := [{ kind := .duty, who := "laboratory", what := "keep required employer-specific data for two years", amt := "2 years", refs := [⟨UsLaw.Cfr.T49.«s40.111», "", none⟩], quote := "you must also keep for two" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.109», "c", some 2⟩, rules := [{ kind := .duty, who := "laboratory", what := "retain records for requested additional period", cond := ["written retention request received within two-year period"], refs := [⟨UsLaw.Cfr.T49.«s40.109», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s40.109», "b", some 1⟩], quote := "you must comply with it" },
-        { kind := .permission, who := "laboratory", what := "discard records at end of two-year period", exc := ["written retention request received within two-year period"], amt := "2 years", refs := [⟨UsLaw.Cfr.T49.«s40.109», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s40.109», "b", some 1⟩], quote := "you may discard the records at" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s40_11 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.11», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "meet all applicable requirements and procedures of Part 40", scope := "/us/cfr/t49/pt40", quote := "responsible for meeting all applicable requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.11», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "bear responsibility for actions of officials and agents", quote := "responsible for all actions of your officials" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.11», "c", some 2⟩, rules := [{ kind := .effect, who := "employer-service agent agreements", what := "deemed as matter of law to require compliance", scope := "/us/cfr/t49/pt40", quote := "deemed, as a matter of law, to require" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s40_111 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.111», "a", some 0⟩, rules := [{ kind := .duty, who := "laboratory", what := "transmit aggregate statistical summary of Appendix D data semi-annually", quote := "you must transmit an aggregate statistical" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.111», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "laboratory", what := "reveal identity of any employee in summary", quote := "summary must not reveal the identity" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.111», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "laboratory", what := "send summary to employer with fewer than five aggregate test results", amt := "5", quote := "you must not send a summary" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.111», "a/3", some 3⟩, rules := [{ kind := .duty, who := "laboratory", what := "send summary for July 1 through Dec 31 by Jan 20", when := "by January 20", quote := "summary must be sent by January" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.111», "a/4", some 4⟩, rules := [{ kind := .duty, who := "laboratory", what := "send summary for Jan 1 through June 30 by July 20", when := "by July 20", quote := "summary must also be sent by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.111», "b", some 5⟩, rules := [{ kind := .duty, who := "laboratory", what := "provide summary upon employer request", cond := ["employer requests summary for DOT inspection", "employer has >= 5 results"], refs := [⟨UsLaw.Cfr.T49.«s40.111», "a/2", some 2⟩], quote := "you must provide it unless the" },
-        { kind := .duty, who := "laboratory", what := "send report that testing was insufficient to warrant summary", cond := ["employer requests summary for DOT inspection", "employer has < 5 results"], refs := [⟨UsLaw.Cfr.T49.«s40.111», "a/2", some 2⟩], quote := "you must send the employer a" },
-        { kind := .permission, who := "laboratory", what := "transmit summary or report by hard copy, fax, or electronic means", quote := "You may transmit the summary or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.111», "c", some 6⟩, rules := [{ kind := .duty, who := "laboratory", what := "release information to appropriate parties", refs := [⟨UsLaw.Cfr.T49.«s40.329», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.331», "", none⟩], quote := "You must also release information to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.111», "d", some 7⟩, rules := [{ kind := .duty, who := "laboratory", what := "transmit Appendix E aggregate statistical summary to DOT semi-annually", when := "by January 31 and July 31", quote := "you must transmit an aggregate statistical" },
-        { kind := .duty, who := "laboratory", what := "provide aggregate statistical summary to DOT employers and ODAPC", cond := ["laboratory withdraws or is removed from NLCP certification"], quote := "you must provide the aggregate statistical" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s40_121 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO candidate", what := "be a licensed Doctor of Medicine or Osteopathy", quote := "You must be a licensed physician" },
-        { kind := .permission, who := "MRO candidate", what := "perform MRO services for all covered employees wherever located", cond := ["licensed in US, Canadian, or Mexican jurisdiction and qualified"], quote := "you are authorized to perform MRO" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "b/1", some 2⟩, rules := [{ kind := .duty, who := "MRO candidate", what := "be knowledgeable about controlled substances abuse disorders and clinical alternatives", quote := "You must be knowledgeable about and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "b/2", some 3⟩, rules := [{ kind := .duty, who := "MRO candidate", what := "be knowledgeable about adulterated, substituted, and invalid specimen issues", quote := "You must be knowledgeable about issues" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "b/3", some 4⟩, rules := [{ kind := .duty, who := "MRO candidate", what := "be knowledgeable about part 40, guidelines, regulations, and changes", quote := "You must be knowledgeable about this" },
-        { kind := .duty, who := "MRO candidate", what := "subscribe to ODAPC list-serve", quote := "You must subscribe to the ODAPC" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "c", some 5⟩, rules := [{ kind := .duty, who := "prospective MRO", what := "receive qualification training meeting requirements of paragraph (c)", quote := "must receive qualification training meeting the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "c/1", some 6⟩, rules := [{ kind := .duty, who := "MRO candidate", what := "receive qualification training covering required subjects", refs := [⟨UsLaw.Cfr.T49.«s40.121», "c/1/i", some 7⟩, ⟨UsLaw.Cfr.T49.«s40.121», "c/1/ii", some 8⟩, ⟨UsLaw.Cfr.T49.«s40.121», "c/1/iii", some 9⟩, ⟨UsLaw.Cfr.T49.«s40.121», "c/1/iv", some 10⟩, ⟨UsLaw.Cfr.T49.«s40.121», "c/1/v", some 11⟩, ⟨UsLaw.Cfr.T49.«s40.121», "c/1/vi", some 12⟩], quote := "You must receive qualification training meeting" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "c/1/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "c/1/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "c/1/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "c/1/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "c/1/v", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "c/1/vi", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "c/2", some 13⟩, rules := [{ kind := .duty, who := "MRO candidate", what := "satisfactorily complete examination by recognized MRO certification board", quote := "you must satisfactorily complete an examination" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "c/3", some 14⟩, rules := [{ kind := .duty, who := "MRO candidate", what := "meet credential, knowledge, and training requirements before performing MRO functions", refs := [⟨UsLaw.Cfr.T49.«s40.121», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s40.121», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s40.121», "c", some 5⟩], quote := "You must meet the requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "d", some 15⟩, rules := [{ kind := .duty, who := "MRO", what := "complete requalification training meeting paragraph (c)(1) requirements", when := "during each five-year period", refs := [⟨UsLaw.Cfr.T49.«s40.121», "c/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s40.121», "c/2", some 13⟩], quote := "you must complete requalification training" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "d/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "d/2", some 17⟩, rules := [{ kind := .duty, who := "MRO", what := "satisfactorily complete requalification examination by recognized MRO certification board", refs := [⟨UsLaw.Cfr.T49.«s40.121», "c/1", some 6⟩], quote := "you must satisfactorily complete an examination" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.121», "e", some 18⟩, rules := [{ kind := .duty, who := "MRO", what := "maintain documentation showing current compliance with all requirements", quote := "You must maintain documentation showing that" },
-        { kind := .duty, who := "MRO", what := "provide compliance documentation on request to DOT, employers, and C/TPAs", quote := "You must provide this documentation on" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s40_123 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.123»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.123», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.123», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "act as independent gatekeeper and advocate for process accuracy", quote := "Acting as an independent and impartial" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.123», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.123», "b/1", some 2⟩, rules := [{ kind := .duty, who := "MRO", what := "ensure review of CCF on all specimen collections", refs := [⟨UsLaw.Cfr.T49.«s40.199», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.203», "", none⟩], quote := "Ensuring the review of the CCF" },
-        { kind := .exemption, who := "MRO", what := "review laboratory internal chain of custody documentation", quote := "you are not required to review" },
-        { kind := .prohibition, who := "all", what := "cancel test because MRO did not review internal chain of custody", quote := "No one is permitted to cancel" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.123», "b/2", some 3⟩, rules := [{ kind := .duty, who := "MRO", what := "provide performance feedback to employers, collection sites, and laboratories", quote := "Providing feedback to employers, collection sites" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.123», "b/3", some 4⟩, rules := [{ kind := .permission, who := "MRO", what := "report to and consult with ODAPC or relevant DOT agency", quote := "Reporting to and consulting with the" },
-        { kind := .prohibition, who := "employer or service agent", what := "limit MRO access to DOT or retaliate against MRO", quote := "you are prohibited from limiting or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.123», "c", some 5⟩, rules := [{ kind := .duty, who := "MRO", what := "determine whether legitimate medical explanation exists for non-negative results", quote := "You must determine whether there is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.123», "d", some 6⟩, rules := [{ kind := .effect, who := "all", what := "MRO review does not deem establishment of doctor-patient relationship", quote := "this part does not deem that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.123», "e", some 7⟩, rules := [{ kind := .duty, who := "MRO", what := "investigate and correct problems and notify appropriate parties when needed", quote := "You must act to investigate and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.123», "f", some 8⟩, rules := [{ kind := .duty, who := "MRO", what := "ensure timely flow of test results and information to employers", quote := "You must ensure the timely flow" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.123», "g", some 9⟩, rules := [{ kind := .duty, who := "MRO", what := "protect confidentiality of drug testing information", quote := "You must protect the confidentiality of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.123», "h", some 10⟩, rules := [{ kind := .duty, who := "MRO", what := "perform all functions in compliance with part and DOT regulations", quote := "You must perform all your functions" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s40_125 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.125», "", none⟩, rules := [{ kind := .prohibition, who := "MRO", what := "enter relationship with employer's laboratory creating actual or apparent conflict", refs := [⟨UsLaw.Cfr.T49.«s40.101», "b", some 1⟩], quote := "you may not enter into any" },
-        { kind := .prohibition, who := "MRO", what := "derive financial benefit from employer using specific laboratory", quote := "You may not derive any financial" }] }],
-    worded := [none] }
-
-noncomputable def c_s40_127 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.127»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.127», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.127», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "review CCF Copy 2 for fatal or correctable errors", refs := [⟨UsLaw.Cfr.T49.«s40.199», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.203», "", none⟩], quote := "Review Copy 2 of the CCF" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.127», "b", some 1⟩, rules := [{ kind := .duty, who := "MRO", what := "review negative result and ensure consistency with CCF", quote := "Review the negative laboratory test result" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.127», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.127», "c/1", some 3⟩, rules := [{ kind := .duty, who := "MRO", what := "possess CCF Copy 2 or copy with employee signature", when := "before reporting negative test result", quote := "Copy 2 of the CCF, a legible copy" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.127», "c/2", some 4⟩, rules := [{ kind := .duty, who := "MRO", what := "possess legible Copy 1 or electronic negative report", when := "before reporting negative test result", quote := "A legible copy (fax, photocopy, image)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.127», "d", some 5⟩, rules := [{ kind := .duty, who := "MRO", what := "request legible copy from collector or laboratory", cond := ["copy provided appears unclear"], quote := "request that the collector or laboratory send" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.127», "e", some 6⟩, rules := [{ kind := .duty, who := "MRO", what := "check Negative box, provide name, sign and date", quote := "place a check mark in the “Negative” box" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.127», "f", some 7⟩, rules := [{ kind := .duty, who := "MRO", what := "report result in confidential manner", refs := [⟨UsLaw.Cfr.T49.«s40.163», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.167», "", none⟩], quote := "Report the result in a confidential manner" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.127», "g", some 8⟩, rules := [{ kind := .permission, who := "staff under MRO supervision", what := "perform administrative functions of section for MRO", quote := "Staff under your direct, personal supervision may" },
-        { kind := .prohibition, who := "staff under MRO supervision", what := "cancel a test", quote := "only you can cancel a test" },
-        { kind := .duty, who := "MRO", what := "check Test Cancelled box, annotate, sign, and date", cond := ["MRO cancels laboratory-confirmed negative result"], quote := "check the “Test Cancelled” box (Step 6)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.127», "g/1", some 9⟩, rules := [{ kind := .duty, who := "MRO", what := "assure quality of staff work on specimen results", quote := "responsible for assuring the quality of their work" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.127», "g/2", some 10⟩, rules := [{ kind := .duty, who := "MRO", what := "review at least 5 percent of staff-reviewed CCFs", when := "quarterly", amt := "min 5 percent, max 500 negative results", quote := "personally review at least 5 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.127», "g/3", some 11⟩, rules := [{ kind := .duty, who := "MRO", what := "include CCF, result, corrective documents, and employer report", scope := "quarterly CCF review", quote := "Your review must, as a minimum, include" },
-        { kind := .duty, who := "MRO", what := "correct discovered errors and ensure staff compliance", scope := "quarterly CCF review", quote := "You must correct any errors that you" },
-        { kind := .duty, who := "MRO", what := "attest to quality assurance review by initialing CCFs", scope := "quarterly CCF review", quote := "attest to the quality assurance review by initialing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.127», "g/4", some 12⟩, rules := [{ kind := .duty, who := "MRO", what := "make reviewed CCFs easily identifiable and retrievable", quote := "make these CCFs easily identifiable and retrievable" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s40_129 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.129»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "a/1", some 1⟩, rules := [{ kind := .duty, who := "MRO", what := "review CCF Copy 2 for fatal or correctable errors", refs := [⟨UsLaw.Cfr.T49.«s40.199», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.203», "", none⟩], quote := "Review Copy 2 of the CCF to determine" },
-        { kind := .permission, who := "staff under MRO supervision", what := "conduct administrative review of CCF Copy 2", quote := "Staff under your direct, personal supervision may" },
-        { kind := .prohibition, who := "staff under MRO supervision", what := "verify or cancel a test", quote := "only you may verify or cancel a test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "a/2", some 2⟩, rules := [{ kind := .duty, who := "MRO", what := "review CCF Copy 1 for consistency, legibility, signature", quote := "Review Copy 1 of the CCF and ensure" },
-        { kind := .exemption, who := "MRO", what := "reviewing other laboratory handling or analysis documentation", quote := "not required to review any other documentation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "a/3", some 3⟩, rules := [{ kind := .duty, who := "MRO", what := "request legible copy from collector or laboratory", cond := ["copy provided appears unclear"], quote := "request that the collector or laboratory send" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "a/4", some 4⟩, rules := [{ kind := .duty, who := "MRO", what := "conduct verification interview with direct contact", exc := ["circumstances spelled out in § 40.133"], refs := [⟨UsLaw.Cfr.T49.«s40.133», "", none⟩], quote := "conduct a verification interview" },
-        { kind := .permission, who := "MRO", what := "initiate verification process based on laboratory results report", quote := "initiate the verification process based on the laboratory" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "a/5/i", some 6⟩, rules := [{ kind := .duty, who := "MRO", what := "verify result as negative, cancelled, or positive/refusal", refs := [⟨UsLaw.Cfr.T49.«s40.135», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.145», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.159», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.160», "", none⟩], quote := "Negative; or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "a/5/ii", some 7⟩, rules := [{ kind := .duty, who := "MRO", what := "verify result as negative, cancelled, or positive/refusal", refs := [⟨UsLaw.Cfr.T49.«s40.135», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.145», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.159», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.160», "", none⟩], quote := "Cancelled; or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "a/5/iii", some 8⟩, rules := [{ kind := .duty, who := "MRO", what := "verify result as negative, cancelled, or positive/refusal", refs := [⟨UsLaw.Cfr.T49.«s40.135», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.145», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.159», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.160», "", none⟩], quote := "Positive, and/or refusal to test because of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "b", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "b/1", some 10⟩, rules := [{ kind := .duty, who := "MRO", what := "possess CCF Copy 2 or copy with employee signature", when := "before reporting verified result", quote := "Copy 2 of the CCF, a legible copy" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "b/2", some 11⟩, rules := [{ kind := .duty, who := "MRO", what := "possess legible Copy 1 containing certifying scientist signature", when := "before reporting verified result", quote := "A legible copy (fax, photocopy, image) of Copy 1" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "c", some 12⟩, rules := [{ kind := .duty, who := "MRO", what := "check Positive box, indicate drug, sign and date", scope := "verified positive test results", quote := "place a checkmark in the “Positive” box" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "d", some 13⟩, rules := [{ kind := .duty, who := "MRO", what := "check test cancelled box, annotate remarks, sign, date", cond := ["MRO cancels confirmed positive/adulterated/substituted/invalid result"], quote := "check the “test cancelled” box (Step 6)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "e", some 14⟩, rules := [{ kind := .duty, who := "MRO", what := "report result in confidential manner", refs := [⟨UsLaw.Cfr.T49.«s40.163», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.167», "", none⟩], quote := "Report the result in a confidential manner" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "f", some 15⟩, rules := [{ kind := .duty, who := "MRO", what := "check refusal box, check Adulterated/Substituted, annotate, sign, date", scope := "adulteration or substitution test results", quote := "check the “refusal to test because:” box" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "g", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "g/1", some 17⟩, rules := [{ kind := .permission, who := "MRO", what := "report receipt of confirmed result to DER under waiver", cond := ["employer has stand-down policy meeting § 40.21"], refs := [⟨UsLaw.Cfr.T49.«s40.21», "", none⟩], quote := "may report to the DER that you have" },
-        { kind := .prohibition, who := "MRO", what := "provide further details about test result under waiver", cond := ["employer has stand-down policy meeting § 40.21"], refs := [⟨UsLaw.Cfr.T49.«s40.21», "", none⟩], quote := "must not provide any further details" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.129», "g/2", some 18⟩, rules := [{ kind := .prohibition, who := "MRO", what := "inform employer of confirmed result before verification", exc := ["employer has stand-down policy meeting § 40.21"], refs := [⟨UsLaw.Cfr.T49.«s40.21», "", none⟩], quote := "must not inform the employer that you have" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s40_13 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.13», "a", some 0⟩, rules := [{ kind := .duty, who := "covered person", what := "keep DOT tests completely separate from non-DOT tests", quote := "DOT tests must be completely separate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.13», "b", some 1⟩, rules := [{ kind := .duty, who := "covered person", what := "give DOT tests priority and complete before non-DOT", quote := "DOT tests must take priority" },
-        { kind := .duty, who := "covered person", what := "discard excess urine and collect separate void", cond := ["conducting urine DOT drug test"], quote := "discard any excess urine left over" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.13», "c", some 2⟩, rules := [{ kind := .prohibition, who := "covered person", what := "perform unauthorized tests on DOT specimens", exc := ["paragraph (d) of this section applies"], refs := [⟨UsLaw.Cfr.T49.«s40.13», "d", some 3⟩], quote := "must not perform any tests on DOT specimens" },
-        { kind := .prohibition, who := "laboratory", what := "make DOT specimen available for identity testing", quote := "laboratory is prohibited from making a DOT specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.13», "d", some 3⟩, rules := [{ kind := .permission, who := "covered person", what := "conduct physical examination medical tests on remaining specimen", cond := ["collection conducted as part of DOT physical examination"], quote := "permissible to conduct medical tests related" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.13», "e", some 4⟩, rules := [{ kind := .effect, who := "non-DOT drug or alcohol test", what := "not a DOT test with no Part 40 consequences", cond := ["administered as physical exam for license qualification"], scope := "/us/cfr/t49/pt40", quote := "not a DOT drug or alcohol test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.13», "f", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "change or disregard DOT test results based on non-DOT", quote := "No one is permitted to change or disregard" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.13», "g", some 6⟩, rules := [{ kind := .prohibition, who := "employer", what := "use CCF or ATF in non-DOT testing programs", quote := "must not use the CCF or the ATF" },
-        { kind := .duty, who := "employer", what := "use CCF and ATF for all DOT tests", quote := "always use the CCF and ATF" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.13», "h", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "conduct DOT drug or alcohol test on non-DOT employee", quote := "No one is permitted to conduct a DOT" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s40_131 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.131»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "contact employee directly on confidential basis and explain consequences", when := "receiving confirmed non-negative laboratory result", quote := "contact the employee directly (i.e., actually talk" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "b/1", some 2⟩, rules := [{ kind := .duty, who := "staff under MRO supervision", what := "limit initial contact to scheduling and explaining consequences", quote := "staff contact must be limited to scheduling" },
-        { kind := .duty, who := "staff under MRO supervision", what := "document employee decision with date and time", cond := ["employee declines to speak with MRO"], quote := "staff person must document the employee's decision" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "staff under MRO supervision", what := "gather medical information or explanations for test result", quote := "staff person must not gather any medical" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "b/3", some 4⟩, rules := [{ kind := .permission, who := "staff under MRO supervision", what := "advise employee to have medical information ready", quote := "staff person may advise an employee to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "staff under MRO supervision", what := "inquire if employee wishes to speak with MRO", quote := "staff must not inquire if the employee wishes" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "c", some 6⟩, rules := [{ kind := .duty, who := "MRO or MRO staff", what := "make reasonable efforts to reach employee at listed numbers", amt := "min 3 attempts within 24 hours", quote := "make reasonable efforts to reach the employee" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "c/1", some 7⟩, rules := [{ kind := .duty, who := "MRO or MRO staff", what := "document contact efforts including dates and times", quote := "Document the efforts you made to contact" },
-        { kind := .permission, who := "MRO or MRO staff", what := "contact DER without waiting full 24-hour period", cond := ["both employee phone numbers are incorrect"], refs := [⟨UsLaw.Cfr.T49.«s40.131», "c/2", some 8⟩], quote := "take the actions listed in paragraph (c)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "c/2", some 8⟩, rules := [{ kind := .duty, who := "MRO or staff", what := "contact DER instructing DER to contact employee", cond := ["cannot reach employee directly after efforts"], quote := "Contact the DER, instructing the DER" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "c/2/i", some 9⟩, rules := [{ kind := .duty, who := "MRO or MRO staff", what := "direct DER to inform employee to contact MRO", quote := "simply direct the DER to inform the employee" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "c/2/ii", some 10⟩, rules := [{ kind := .prohibition, who := "MRO or MRO staff", what := "inform DER of confirmed non-negative test result", quote := "must not inform the DER that the employee" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "c/2/iii", some 11⟩, rules := [{ kind := .duty, who := "MRO or MRO staff", what := "document DER contact attempts, DER name, dates, times", quote := "document the dates and times of your attempts" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "d", some 12⟩, rules := [{ kind := .duty, who := "DER", what := "attempt employee contact immediately preserving confidentiality", quote := "attempt to contact the employee immediately" },
-        { kind := .duty, who := "DER", what := "document contact time, inform MRO, instruct employee immediately", cond := ["DER successfully contacts employee"], refs := [⟨UsLaw.Cfr.T49.«s40.133», "a/2", some 2⟩], quote := "document the date and time of the contact" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "d/1", some 13⟩, rules := [{ kind := .prohibition, who := "DER", what := "inform anyone at employer of seeking employee for MRO", quote := "must not inform anyone else working for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "d/2", some 14⟩, rules := [{ kind := .permission, who := "DER", what := "place employee on temporary medically unqualified or medical leave", cond := ["reasonable efforts to contact employee failed"], amt := "min 3 attempts within 24 hours", quote := "place the employee on temporary medically unqualified" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "d/2/i", some 15⟩, rules := [{ kind := .duty, who := "DER", what := "document dates and times of contact efforts", quote := "document the dates and times of these efforts" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.131», "d/2/ii", some 16⟩, rules := [{ kind := .duty, who := "DER", what := "leave message for employee and inform MRO", cond := ["unable to contact employee within 24-hour period"], quote := "leave a message for the employee by any" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s40_133 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.133»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.133», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.133», "a/1", some 1⟩, rules := [{ kind := .permission, who := "MRO", what := "verify result as positive or refusal without interview", cond := ["employee expressly declines opportunity to discuss test"], quote := "verify a test result as a positive or refusal to test, as applicable, if the employee" },
-        { kind := .duty, who := "MRO", what := "maintain complete documentation of occurrence and warnings", cond := ["employee expressly declines discussion"], quote := "maintain complete documentation of this occurrence" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.133», "a/2", some 2⟩, rules := [{ kind := .permission, who := "MRO", what := "verify result as positive or refusal without interview", cond := ["DER documented contact and over 72 hours passed"], amt := "72 hours", quote := "verify a test result as a positive or refusal to test, as applicable, if the DER" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.133», "a/3", some 3⟩, rules := [{ kind := .permission, who := "MRO", what := "verify result as positive or refusal without interview", cond := ["employee unreachable after reasonable efforts for 10 days"], when := "within 10 days of receiving confirmed result", amt := "10 days", quote := "verify a test result as a positive or refusal to test, as applicable, if neither" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.133», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.133», "b/1", some 5⟩, rules := [{ kind := .permission, who := "MRO", what := "verify invalid result as cancelled without interview", cond := ["employee expressly declines opportunity to discuss test"], refs := [⟨UsLaw.Cfr.T49.«s40.159», "", none⟩], quote := "verify an invalid test result as cancelled" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.133», "b/2", some 6⟩, rules := [{ kind := .permission, who := "MRO", what := "verify invalid result as cancelled without interview", cond := ["DER documented contact and over 72 hours passed"], amt := "72 hours", refs := [⟨UsLaw.Cfr.T49.«s40.159», "", none⟩], quote := "verify an invalid test result as cancelled" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.133», "b/3", some 7⟩, rules := [{ kind := .permission, who := "MRO", what := "verify invalid result as cancelled without interview", cond := ["employee unreachable after reasonable efforts for 10 days"], amt := "10 days", refs := [⟨UsLaw.Cfr.T49.«s40.159», "", none⟩], quote := "verify an invalid test result as cancelled" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.133», "c", some 8⟩, rules := [{ kind := .duty, who := "MRO", what := "document date, time, and reason under § 40.163", cond := ["verifying positive or refusal under this section"], refs := [⟨UsLaw.Cfr.T49.«s40.163», "", none⟩], quote := "document the date and time and reason" },
-        { kind := .duty, who := "MRO", what := "follow cancellation instructions in § 40.159(a)(5)", cond := ["cancelling test due to invalid result under section"], refs := [⟨UsLaw.Cfr.T49.«s40.159», "a/5", some 8⟩], quote := "follow the instructions in § 40.159(a)(5)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.133», "d", some 9⟩, rules := [{ kind := .duty, who := "MRO", what := "allow employee to present unavoidable preclusion documentation", when := "within 60 days of verification", amt := "60 days", quote := "allow the employee to present information to you" },
-        { kind := .permission, who := "MRO", what := "reopen verification to consider legitimate medical explanation", cond := ["serious circumstances unavoidably precluded contact"], quote := "reopen the verification, allowing the employee to present" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s40_135 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.135»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.135», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "inform employee of laboratory non-negative determination and details", quote := "tell the employee that the laboratory has determined" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.135», "b", some 1⟩, rules := [{ kind := .duty, who := "MRO", what := "explain verification interview process and basis for decision", quote := "explain the verification interview process to the employee" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.135», "c", some 2⟩, rules := [{ kind := .duty, who := "MRO", what := "explain duty to comply with medical evaluation request", quote := "explain that, if further medical evaluation is needed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.135», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.135», "d/1", some 4⟩, rules := [{ kind := .duty, who := "MRO", what := "warn employee about third-party disclosures before obtaining medical information", refs := [⟨UsLaw.Cfr.T49.«s40.327», "", none⟩], quote := "give this warning to the employee before obtaining" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.135», "d/2", some 5⟩, rules := [{ kind := .definition, who := "medical information", what := "medications, substances affecting safety duties, or employee medical conditions", refs := [⟨UsLaw.Cfr.T49.«s40.135», "d", some 3⟩], quote := "medical information includes information on medications or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.135», "d/3", some 6⟩, rules := [{ kind := .definition, who := "persons to whom this information may be provided", what := "employer, evaluating SAP, DOT, or Federal or State safety agency", refs := [⟨UsLaw.Cfr.T49.«s40.135», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s40.293», "g", some 8⟩], quote := "persons to whom this information may be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.135», "e", some 7⟩, rules := [{ kind := .duty, who := "MRO", what := "advise employee of 5-day period for prescribing physician contact", amt := "5 business days", refs := [⟨UsLaw.Cfr.T49.«s40.327», "", none⟩], quote := "advise the employee that, before informing any third" },
-        { kind := .duty, who := "MRO", what := "follow § 40.327", cond := ["qualification issue or safety risk remains after physician contact or 5 days"], amt := "5 business days", refs := [⟨UsLaw.Cfr.T49.«s40.327», "", none⟩], quote := "follow § 40.327" },
-        { kind := .duty, who := "MRO", what := "transmit risk-eliminating information to previously informed third parties", cond := ["receiving information eliminating qualification issue or safety risk"], refs := [⟨UsLaw.Cfr.T49.«s40.327», "", none⟩], quote := "transmit this information to any third party" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s40_137 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.137»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.137», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "verify confirmed positive result unless legitimate medical explanation exists", exc := ["employee presents legitimate medical explanation"], quote := "verify a confirmed positive test result for marijuana" },
-        { kind := .prohibition, who := "MRO", what := "question whether physician should have prescribed substance", quote := "must not question whether the prescribing physician should" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.137», "b", some 1⟩, rules := [{ kind := .duty, who := "MRO", what := "offer employee opportunity to present legitimate medical explanation", quote := "offer the employee an opportunity to present" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.137», "c", some 2⟩, rules := [{ kind := .duty, who := "employee", what := "present information meeting burden of proof for medical explanation", when := "at time of verification interview", quote := "employee has the burden of proof that" },
-        { kind := .permission, who := "MRO", what := "extend time for employee to produce explanation evidence", amt := "up to 5 days", quote := "discretion to extend the time available to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.137», "d", some 3⟩, rules := [{ kind := .duty, who := "MRO", what := "verify test result as negative", cond := ["MRO determines legitimate medical explanation exists"], quote := "verify the test result as negative" },
-        { kind := .duty, who := "MRO", what := "verify test result as positive", exc := ["MRO determines legitimate medical explanation exists"], quote := "verify the test result as positive" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.137», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.137», "e/1", some 5⟩, rules := [{ kind := .effect, who := "foreign medication explanation", what := "valid only if substance obtained legally in foreign country", quote := "only with respect to a substance that is obtained legally" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.137», "e/2", some 6⟩, rules := [{ kind := .effect, who := "foreign medication explanation", what := "inapplicable to drugs of abuse or substances lacking medical use", refs := [⟨UsLaw.Cfr.T49.«s40.151», "f", some 5⟩, ⟨UsLaw.Cfr.T49.«s40.151», "g", some 6⟩], quote := "never be the basis for a legitimate medical explanation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.137», "e/3", some 7⟩, rules := [{ kind := .effect, who := "foreign medication explanation", what := "valid only if substance used consistently with proper purpose", quote := "only if it is used consistently with its proper" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.137», "e/4", some 8⟩, rules := [{ kind := .permission, who := "MRO", what := "raise fitness-for-duty considerations with employer", refs := [⟨UsLaw.Cfr.T49.«s40.327», "", none⟩], quote := "responsibility to raise fitness-for-duty considerations with the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s40_139 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.139»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.139», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.139», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "verify test result positive", cond := ["laboratory confirms presence of 6-AM"], quote := "verify the test result positive" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.139», "b", some 1⟩, rules := [{ kind := .duty, who := "MRO", what := "verify test result positive", cond := ["morphine or codeine at or above cutoff and no 6-AM"], exc := ["employee presents legitimate medical explanation"], amt := "15,000 ng/mL urine, 150 ng/mL oral fluid", refs := [⟨UsLaw.Cfr.T49.«s40.137», "", none⟩], quote := "verify the test result as positive, unless" },
-        { kind := .prohibition, who := "MRO", what := "consider food product consumption as legitimate medical explanation", scope := "morphine or codeine at or above cutoff", quote := "Consumption of food products (e.g., poppy seeds) must not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.139», "c", some 2⟩, rules := [{ kind := .duty, who := "MRO", what := "verify confirmed positive only with clinical evidence of unauthorized use", scope := "codeine and morphine results below cutoff", quote := "verify a confirmed positive test result only if" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.139», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.139», "c/1/i", some 4⟩, rules := [{ kind := .permission, who := "MRO", what := "consider recent needle tracks", quote := "Recent needle tracks" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.139», "c/1/ii", some 5⟩, rules := [{ kind := .permission, who := "MRO", what := "consider behavioral and psychological signs of intoxication", quote := "Behavioral and psychological signs of acute" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.139», "c/1/iii", some 6⟩, rules := [{ kind := .permission, who := "MRO", what := "consider clinical history of recent unauthorized use", quote := "Clinical history of unauthorized use recent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.139», "c/1/iv", some 7⟩, rules := [{ kind := .permission, who := "MRO", what := "consider use of medication from foreign country", refs := [⟨UsLaw.Cfr.T49.«s40.137», "e", some 4⟩], quote := "Use of a medication from a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.139», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.139», "c/2/i", some 9⟩, rules := [{ kind := .duty, who := "MRO", what := "conduct or cause physician to conduct face-to-face examination", scope := "needle tracks or acute intoxication/withdrawal evidence", refs := [⟨UsLaw.Cfr.T49.«s40.139», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T49.«s40.139», "c/1/ii", some 5⟩], quote := "conduct, or cause another physician to conduct, a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.139», "c/2/ii", some 10⟩, rules := [{ kind := .exemption, who := "MRO", what := "face-to-face examination requirement", scope := "clinical history or foreign medication evidence", refs := [⟨UsLaw.Cfr.T49.«s40.139», "c/1/iii", some 6⟩, ⟨UsLaw.Cfr.T49.«s40.139», "c/1/iv", some 7⟩], quote := "No face-to-face examination is needed in establishing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.139», "c/3", some 11⟩, rules := [{ kind := .duty, who := "MRO", what := "base positive verification only on clinical evidence for found drug", scope := "codeine or morphine results", quote := "clinical evidence you find must concern a drug" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.139», "c/4", some 12⟩, rules := [{ kind := .duty, who := "MRO", what := "verify test as negative", cond := ["clinical evidence of unauthorized opiate use not established"], quote := "verify the test as negative" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s40_14 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.14», "", none⟩, rules := [{ kind := .duty, who := "employer or service agent", what := "ensure collector has required information during collection", refs := [⟨UsLaw.Cfr.T49.«s40.14», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s40.14», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s40.14», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s40.14», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s40.14», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s40.14», "f", some 5⟩, ⟨UsLaw.Cfr.T49.«s40.14», "g", some 6⟩, ⟨UsLaw.Cfr.T49.«s40.14», "h", some 7⟩, ⟨UsLaw.Cfr.T49.«s40.14», "i", some 8⟩, ⟨UsLaw.Cfr.T49.«s40.14», "k", some 10⟩], quote := "ensure the collector has the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.14», "a", some 0⟩, rules := [{ kind := .other, who := "collector", what := "receive full name of employee being tested", refs := [⟨UsLaw.Cfr.T49.«s40.14», "", none⟩], quote := "Full name of the employee being tested" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.14», "b", some 1⟩, rules := [{ kind := .other, who := "collector", what := "receive SSN or Employee ID No", refs := [⟨UsLaw.Cfr.T49.«s40.14», "", none⟩], quote := "SSN or Employee ID No" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.14», "c", some 2⟩, rules := [{ kind := .other, who := "collector", what := "receive laboratory name and address", refs := [⟨UsLaw.Cfr.T49.«s40.14», "", none⟩], quote := "Laboratory name and address" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.14», "d", some 3⟩, rules := [{ kind := .other, who := "collector", what := "receive employer name, address, phone, and fax number", refs := [⟨UsLaw.Cfr.T49.«s40.14», "", none⟩], quote := "Employer name, address, phone number, and fax" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.14», "e", some 4⟩, rules := [{ kind := .other, who := "collector", what := "receive DER information required at § 40.36", refs := [⟨UsLaw.Cfr.T49.«s40.14», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.36», "", none⟩], quote := "DER information required at § 40.36" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.14», "f", some 5⟩, rules := [{ kind := .other, who := "collector", what := "receive MRO name, address, phone, and fax number", refs := [⟨UsLaw.Cfr.T49.«s40.14», "", none⟩], quote := "MRO name, address, phone number, and fax" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.14», "g", some 6⟩, rules := [{ kind := .other, who := "collector", what := "receive DOT Agency regulating employee's safety-sensitive duties", refs := [⟨UsLaw.Cfr.T49.«s40.14», "", none⟩], quote := "DOT Agency which regulates the employee's safety-sensitive" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.14», "h", some 7⟩, rules := [{ kind := .other, who := "collector", what := "receive appropriate test reason", refs := [⟨UsLaw.Cfr.T49.«s40.14», "", none⟩], quote := "Test reason, as appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.14», "i", some 8⟩, rules := [{ kind := .other, who := "collector", what := "receive information whether test is observed", refs := [⟨UsLaw.Cfr.T49.«s40.14», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.67», "", none⟩], quote := "Whether the test is to be observed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.14», "j", some 9⟩, rules := [{ kind := .permission, who := "employer or service agent", what := "provide C/TPA name, address, phone, and fax number", quote := "(Optional) C/TPA name, address, phone" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.14», "k", some 10⟩, rules := [{ kind := .other, who := "collector", what := "receive specimen type to be collected", refs := [⟨UsLaw.Cfr.T49.«s40.14», "", none⟩], quote := "Specimen type to be collected" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s40_141 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.141»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.141», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.141», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "conduct medical interview and review medical history and biomedical factors", quote := "You must conduct a medical interview" },
-        { kind := .permission, who := "MRO", what := "direct employee to undergo further medical evaluation", quote := "You may direct the employee" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.141», "b", some 1⟩, rules := [{ kind := .duty, who := "MRO", what := "review and verify authenticity of provided medical records", cond := ["employee asserts presence from prescription medication"], quote := "you must review and take all reasonable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.141», "b/1", some 2⟩, rules := [{ kind := .permission, who := "MRO", what := "contact employee's physician or medical personnel for information", quote := "You may contact the employee's physician" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.141», "b/1/i", some 3⟩, rules := [{ kind := .permission, who := "MRO or staff under operational control", what := "contact pharmacy to authenticate prescription filled", cond := ["MRO decides to contact employee's pharmacy"], quote := "you or staff under your operational" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.141», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "MRO", what := "ensure operational control over staff and oversee pharmacy inquiry", cond := ["utilizing staff to perform pharmacy inquiry"], refs := [⟨UsLaw.Cfr.T49.«s40.141», "b/1/i", some 3⟩], quote := "you must ensure operational control over" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.141», "b/2", some 5⟩, rules := [{ kind := .permission, who := "MRO", what := "request HHS-certified lab test stereoisomers or THC-V", when := "verifying lab results", refs := [⟨UsLaw.Cfr.T49.«s40.81», "c", some 4⟩], quote := "You may request an HHS-certified laboratory" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s40_145 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.145»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "treat adulterated or substituted report same as confirmed positive", when := "receiving adulterated or substituted lab report", quote := "you must treat that report in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "b", some 1⟩, rules := [{ kind := .duty, who := "MRO", what := "follow same procedures used for confirmed positive verification", exc := ["otherwise provided in this section"], refs := [⟨UsLaw.Cfr.T49.«s40.129», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.131», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.133», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.135», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.141», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.151», "", none⟩], quote := "You must follow the same procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "c", some 2⟩, rules := [{ kind := .duty, who := "MRO", what := "explain findings to employee and address technical questions", when := "in verification interview", quote := "you must explain the laboratory findings" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "d", some 3⟩, rules := [{ kind := .duty, who := "MRO", what := "offer employee opportunity to present legitimate medical explanation", quote := "You must offer the employee the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "e", some 4⟩, rules := [{ kind := .effect, who := "employee", what := "bears burden of proof of legitimate medical explanation", quote := "The employee has the burden of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "e/1", some 5⟩, rules := [{ kind := .duty, who := "employee", what := "demonstrate adulterant entered specimen through physiological means", cond := ["specimen adulterated"], quote := "the employee must demonstrate that the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "e/2", some 6⟩, rules := [{ kind := .duty, who := "employee", what := "demonstrate producing urine physiologically meeting creatinine and specific gravity criteria", cond := ["specimen substituted"], refs := [⟨UsLaw.Cfr.T49.«s40.88», "b", some 3⟩], quote := "the employee must demonstrate that he" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "e/3", some 7⟩, rules := [{ kind := .duty, who := "employee", what := "present information meeting burden at verification interview", quote := "The employee must present information meeting" },
-        { kind := .power, who := "MRO", what := "extend time available up to five days before verifying", cond := ["reasonable basis to believe evidence producible"], amt := "5 days", quote := "you have discretion to extend the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "f", some 8⟩, rules := [{ kind := .exemption, who := "MRO or employer", what := "not responsible for arranging, conducting, or paying for studies", quote := "you are not responsible for arranging" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "g", some 9⟩, rules := [{ kind := .duty, who := "MRO", what := "exercise best professional judgment deciding legitimate medical explanation", quote := "you must exercise your best professional" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "g/1", some 10⟩, rules := [{ kind := .duty, who := "MRO", what := "report test to DER as verified refusal to test", cond := ["explanation lacks reasonable basis for medical explanation"], quote := "you must report the test to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "g/2", some 11⟩, rules := [{ kind := .duty, who := "MRO", what := "direct employee to obtain further medical evaluation", cond := ["explanation may present reasonable basis"], when := "within five-day period in paragraph (e)(3)", refs := [⟨UsLaw.Cfr.T49.«s40.145», "e/3", some 7⟩], quote := "you must direct the employee to" },
-        { kind := .permission, who := "MRO", what := "perform further medical evaluation if possessing appropriate expertise", quote := "The MRO may perform this evaluation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "g/2/i", some 12⟩, rules := [{ kind := .exemption, who := "MRO or employer", what := "not responsible for finding or paying referral physician", quote := "you are not responsible for finding" },
-        { kind := .duty, who := "MRO or employer", what := "provide reasonable assistance to employee finding referral physician", cond := ["requested by employee"], quote := "you must provide reasonable assistance to" },
-        { kind := .right, who := "employee", what := "make final choice of referral physician acceptable to MRO", quote := "The final choice of the referral" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "g/2/ii", some 13⟩, rules := [{ kind := .duty, who := "MRO", what := "consult with referral physician and provide required guidance and information", refs := [⟨UsLaw.Cfr.T49.«s40.145», "g/2/ii/A", some 14⟩, ⟨UsLaw.Cfr.T49.«s40.145», "g/2/ii/B", some 15⟩, ⟨UsLaw.Cfr.T49.«s40.145», "g/2/ii/C", some 16⟩, ⟨UsLaw.Cfr.T49.«s40.145», "g/2/ii/D", some 17⟩], quote := "you must consult with the referral" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "g/2/ii/A", some 14⟩, rules := [{ kind := .duty, who := "MRO", what := "inform referral physician specimen was reported adulterated or substituted", quote := "That the employee was required to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "g/2/ii/B", some 15⟩, rules := [{ kind := .duty, who := "MRO", what := "inform referral physician consequences of refusal under DOT regulation", quote := "The consequences of the appropriate DOT" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "g/2/ii/C", some 16⟩, rules := [{ kind := .duty, who := "MRO", what := "inform referral physician of agreement to follow required paragraphs", refs := [⟨UsLaw.Cfr.T49.«s40.145», "g/3", some 18⟩, ⟨UsLaw.Cfr.T49.«s40.145», "g/4", some 19⟩], quote := "That the referral physician must agree" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "g/2/ii/D", some 17⟩, rules := [{ kind := .duty, who := "MRO", what := "inform referral physician to provide signed recommendation statement", quote := "That the referral physician must provide" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "g/3", some 18⟩, rules := [{ kind := .duty, who := "referral physician", what := "evaluate employee and consider presented evidence", quote := "you must evaluate the employee and" },
-        { kind := .permission, who := "referral physician", what := "conduct additional tests to determine legitimate medical explanation", quote := "You may conduct additional tests to" },
-        { kind := .duty, who := "referral physician", what := "perform any additional drug tests in HHS-certified laboratory", quote := "Any additional drug tests must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "g/4", some 19⟩, rules := [{ kind := .duty, who := "referral physician", what := "make written recommendation to MRO regarding legitimate medical explanation", quote := "you must then make a written" },
-        { kind := .duty, who := "MRO", what := "seriously consider and assess referral physician's recommendation", quote := "you must seriously consider and assess" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "g/5", some 20⟩, rules := [{ kind := .duty, who := "MRO", what := "cancel test and inform ODAPC in writing with basis", cond := ["determining legitimate medical explanation exists"], quote := "you must cancel the test and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "g/6", some 21⟩, rules := [{ kind := .duty, who := "MRO", what := "report test to DER as verified refusal to test", cond := ["determining legitimate medical explanation does not exist"], quote := "you must report the test to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "h", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "h/1", some 23⟩, rules := [{ kind := .effect, who := "evidence", what := "constitutes evidence supporting legitimate medical explanation", cond := ["medically valid demonstrating capable of producing urine"], refs := [⟨UsLaw.Cfr.T49.«s40.88», "b", some 3⟩], quote := "Medically valid evidence demonstrating that the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "h/1/i", some 24⟩, rules := [{ kind := .effect, who := "evidence", what := "regarded as medically valid only if gathered using appropriate methodology", quote := "To be regarded as medically valid" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "h/1/ii", some 25⟩, rules := [{ kind := .effect, who := "assertion", what := "personal characteristics alone do not constitute legitimate medical explanation", quote := "Assertion by the employee that his" },
-        { kind := .duty, who := "employee", what := "present evidence that personal characteristics result in meeting criteria", cond := ["asserting personal characteristics"], refs := [⟨UsLaw.Cfr.T49.«s40.88», "b", some 3⟩], quote := "the employee must present evidence showing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "h/2", some 26⟩, rules := [{ kind := .effect, who := "information", what := "constitutes evidence supporting legitimate medical explanation", cond := ["from medical evaluation showing medical condition causing production"], refs := [⟨UsLaw.Cfr.T49.«s40.145», "g", some 9⟩, ⟨UsLaw.Cfr.T49.«s40.88», "b", some 3⟩], quote := "Information from a medical evaluation under" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "h/2/i", some 27⟩, rules := [{ kind := .effect, who := "finding or diagnosis", what := "medical condition diagnosis alone does not constitute legitimate medical explanation", quote := "A finding or diagnosis by the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.145», "h/2/ii", some 28⟩, rules := [{ kind := .duty, who := "employee", what := "demonstrate cited medical condition results in meeting criteria", cond := ["seeking to establish legitimate medical explanation"], refs := [⟨UsLaw.Cfr.T49.«s40.88», "b", some 3⟩], quote := "the employee must demonstrate that the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s40_149 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.149»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.149», "a", some 0⟩, rules := [{ kind := .permission, who := "MRO", what := "change verified test result", exc := ["not in specified situations"], refs := [⟨UsLaw.Cfr.T49.«s40.149», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s40.149», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s40.149», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s40.149», "a/4", some 6⟩, ⟨UsLaw.Cfr.T49.«s40.149», "a/5", some 7⟩], quote := "you may change a verified test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.149», "a/1", some 1⟩, rules := [{ kind := .effect, who := "MRO", what := "may change result when reopening verification done without interview", refs := [⟨UsLaw.Cfr.T49.«s40.133», "d", some 9⟩], quote := "When you have reopened a verification" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.149», "a/2", some 2⟩, rules := [{ kind := .effect, who := "MRO", what := "may change result if post-verification info demonstrates laboratory error", quote := "If you receive information, not available" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.149», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.149», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "MRO", what := "may change result if receiving unavailable info of legitimate explanation", when := "within 60 days of original verification", amt := "60 days", quote := "You receive information that could not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.149», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "MRO", what := "may change result if receiving credible evidence of legitimate explanation", when := "within 60 days of original verification", amt := "60 days", quote := "You receive credible new or additional" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.149», "a/4", some 6⟩, rules := [{ kind := .duty, who := "MRO", what := "consult with ODAPC prior to changing result", cond := ["receiving paragraph (a)(3) info after 60-day period"], refs := [⟨UsLaw.Cfr.T49.«s40.149», "a/3", some 3⟩], quote := "you must consult with ODAPC prior" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.149», "a/5", some 7⟩, rules := [{ kind := .effect, who := "MRO", what := "may change result when MRO made administrative error", quote := "When you have made an administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.149», "b", some 8⟩, rules := [{ kind := .duty, who := "MRO", what := "immediately notify DER in writing", cond := ["MRO changes result"], refs := [⟨UsLaw.Cfr.T49.«s40.163», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.165», "", none⟩], quote := "you must immediately notify the DER" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.149», "c", some 9⟩, rules := [{ kind := .right, who := "MRO", what := "has sole authority to change verified test result", quote := "You are the only person permitted" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s40_15 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.15», "a", some 0⟩, rules := [{ kind := .permission, who := "employer", what := "use service agent to perform Part 40 compliance tasks", quote := "you may use a service agent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.15», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "ensure used service agents meet Part 40 qualifications", refs := [⟨UsLaw.Cfr.T49.«s40.121», "", none⟩], quote := "you are responsible for ensuring" },
-        { kind := .permission, who := "employer", what := "require service agents to show qualification documentation", refs := [⟨UsLaw.Cfr.T49.«s40.121», "e", some 18⟩], quote := "You may require service agents to show" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.15», "c", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "remain responsible for compliance when using service agents", quote := "You remain responsible for compliance" },
-        { kind := .effect, who := "employer", what := "good faith use of service agent is no defense", quote := "Your good faith use of a service" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.15», "d", some 3⟩, rules := [{ kind := .prohibition, who := "employer", what := "permit service agent to act as DER", quote := "you must not permit a service agent" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s40_151 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.151»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.151», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.151», "a", some 0⟩, rules := [{ kind := .prohibition, who := "MRO", what := "consider evidence from drug tests not collected or tested under part", quote := "You must not consider any evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.151», "b", some 1⟩, rules := [{ kind := .prohibition, who := "MRO", what := "decide factual disputes between employee and collector outside CCF", quote := "It is not your function to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.151», "c", some 2⟩, rules := [{ kind := .prohibition, who := "MRO", what := "determine whether employer should have directed test", quote := "It is not your function to" },
-        { kind := .duty, who := "MRO", what := "inform employee MRO cannot decide test direction issues", cond := ["employee raises improper test direction"], quote := "you must inform the employee that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.151», "d", some 3⟩, rules := [{ kind := .prohibition, who := "MRO", what := "consider explanations of positive, adulterated, or substituted not legally legitimate", quote := "It is not your function to" },
-        { kind := .prohibition, who := "MRO", what := "declare test negative based on non-legitimate explanations", quote := "you must not declare a test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.151», "e", some 4⟩, rules := [{ kind := .prohibition, who := "MRO", what := "verify test negative based on physician Schedule I recommendation", quote := "You must not verify a test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.151», "f", some 5⟩, rules := [{ kind := .prohibition, who := "MRO", what := "verify marijuana negative based on hemp or non-prescription product", quote := "You must not accept an assertion" },
-        { kind := .prohibition, who := "MRO", what := "verify cocaine negative based on coca tea consumption", quote := "You also must not accept such" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.151», "g", some 6⟩, rules := [{ kind := .prohibition, who := "MRO", what := "accept legitimate medical explanation for PCP, 6-AM, MDMA, or MDA", quote := "You must not accept an assertion" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.151», "h", some 7⟩, rules := [{ kind := .prohibition, who := "MRO", what := "accept soap, bleach, or glutaraldehyde as physiological explanation", quote := "You must not accept, as a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.151», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "MRO", what := "accept creatinine below detection limit as physiological explanation", quote := "You must not accept, as a" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s40_153 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.153»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.153», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "notify employee of right and procedures for split specimen test", when := "verifying positive, adulterated, or substituted test", quote := "you must notify the employee of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.153», "b", some 1⟩, rules := [{ kind := .duty, who := "MRO", what := "inform employee of 72-hour deadline to request split test", amt := "72 hours", quote := "You must inform the employee that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.153», "c", some 2⟩, rules := [{ kind := .duty, who := "MRO", what := "inform employee how to contact MRO and provide phone numbers", quote := "You must tell the employee how" },
-        { kind := .duty, who := "MRO", what := "maintain ability to receive employee calls throughout 72-hour period", amt := "72 hours", quote := "you must have the ability to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.153», "d", some 3⟩, rules := [{ kind := .duty, who := "MRO", what := "inform employee employer must ensure test and cannot require advance payment", quote := "You must tell the employee that" },
-        { kind := .duty, who := "MRO", what := "inform employee employer may seek reimbursement for split test", refs := [⟨UsLaw.Cfr.T49.«s40.173», "", none⟩], quote := "You must also tell the employee" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.153», "e", some 4⟩, rules := [{ kind := .duty, who := "MRO", what := "inform employee additional tests of specimen are not authorized", quote := "You must tell the employee that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s40_155 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.155»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.155», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "report to DER that specimen is dilute in addition to result", when := "laboratory reports specimen is dilute", quote := "you must, as the MRO, report" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.155», "b", some 1⟩, rules := [{ kind := .duty, who := "MRO", what := "check dilute box Step 6 on Copy 2 of CCF", quote := "You must check the “dilute” box" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.155», "c", some 2⟩, rules := [{ kind := .duty, who := "MRO", what := "explain employer's § 40.197 obligations including observed recollection requirement", when := "reporting dilute specimen to DER", amt := "2 mg/dL to 5 mg/dL", refs := [⟨UsLaw.Cfr.T49.«s40.197», "", none⟩], quote := "you must explain to the DER" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.155», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.155», "d/1", some 4⟩, rules := [{ kind := .duty, who := "MRO", what := "review CCF to ensure direct observation was documented", when := "observed recollection results in another negative-dilute", refs := [⟨UsLaw.Cfr.T49.«s40.155», "c", some 2⟩], quote := "Review the CCF to ensure that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.155», "d/2", some 5⟩, rules := [{ kind := .duty, who := "MRO", what := "report result to DER as negative-dilute", cond := ["CCF shows recollection was directly observed"], quote := "report this result to the DER" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.155», "d/3", some 6⟩, rules := [{ kind := .prohibition, who := "MRO", what := "report result", cond := ["CCF indicates recollection was not directly observed"], quote := "do not report a result but" },
-        { kind := .duty, who := "MRO", what := "explain to DER immediate directly observed recollection is required", cond := ["CCF indicates recollection was not directly observed"], quote := "again explain to the DER that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s40_159 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.159»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/1", some 1⟩, rules := [{ kind := .duty, who := "MRO", what := "discuss lab results with certifying scientist", refs := [⟨UsLaw.Cfr.T49.«s40.87», "e", some 7⟩, ⟨UsLaw.Cfr.T49.«s40.90», "b", some 1⟩], quote := "Discuss the laboratory results with a" },
-        { kind := .duty, who := "MRO", what := "contact the laboratory", cond := ["lab did not contact MRO as required"], refs := [⟨UsLaw.Cfr.T49.«s40.87», "e", some 7⟩, ⟨UsLaw.Cfr.T49.«s40.90», "b", some 1⟩], quote := "you must contact the laboratory." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/2", some 2⟩, rules := [{ kind := .duty, who := "MRO", what := "contact employee and inform specimen was invalid", cond := ["determined no further testing is necessary"], refs := [⟨UsLaw.Cfr.T49.«s40.131», "", none⟩], quote := "contact the employee and inform the employee" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/3", some 3⟩, rules := [{ kind := .duty, who := "MRO", what := "determine if employee has medical explanation", refs := [⟨UsLaw.Cfr.T49.«s40.135», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s40.327», "", none⟩], quote := "you must determine if the employee has" },
-        { kind := .duty, who := "MRO", what := "inquire about medications employee may have taken", quote := "You must inquire about the medications" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "MRO", what := "mark Test Cancelled and enter required Remarks", cond := ["employee gives acceptable explanation"], quote := "Place a check mark in the “Test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "MRO", what := "report to DER test cancelled and no action", cond := ["employee gives acceptable explanation"], exc := ["negative test result is required"], quote := "Report to the DER that the test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/4/iii", some 7⟩, rules := [{ kind := .duty, who := "MRO", what := "follow clinical evidence procedures of § 40.160", cond := ["negative result required", "medical condition precludes valid specimen"], refs := [⟨UsLaw.Cfr.T49.«s40.160», "", none⟩], quote := "you must follow the procedures outlined at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/5/i", some 9⟩, rules := [{ kind := .duty, who := "MRO", what := "mark Test Cancelled and enter required Remarks", cond := ["no acceptable explanation provided and denies adulteration"], quote := "Place a check mark in the “Test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/5/ii", some 10⟩, rules := [{ kind := .duty, who := "MRO", what := "report cancellation and direct immediate observed collection", cond := ["no acceptable explanation provided and denies adulteration"], quote := "Report to the DER that the test" },
-        { kind := .duty, who := "MRO", what := "recommend collecting alternate specimen if practicable", cond := ["no acceptable explanation provided and denies adulteration"], quote := "Recommend to the employer that an alternate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/5/iii", some 11⟩, rules := [{ kind := .duty, who := "MRO", what := "instruct employer to give minimum advance notice", cond := ["no acceptable explanation provided and denies adulteration"], quote := "Instruct the employer to ensure that the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/6", some 12⟩, rules := [{ kind := .duty, who := "MRO", what := "consider evidence of elapsed time and temperature", cond := ["pH 9.0 to 9.5", "no other medical explanation"], quote := "you should consider whether there is evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/6/i", some 13⟩, rules := [{ kind := .power, who := "MRO", what := "consider likely temperature conditions and elapsed time", quote := "You are authorized to consider the temperature" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/6/ii", some 14⟩, rules := [{ kind := .permission, who := "MRO", what := "talk with collection site and laboratory", quote := "You may talk with the collection site" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/6/iii", some 15⟩, rules := [{ kind := .duty, who := "MRO", what := "cancel test and take no further action", cond := ["time and temperature account for pH value"], refs := [⟨UsLaw.Cfr.T49.«s40.159», "a/4", some 4⟩], quote := "you must cancel the test and take" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "a/6/iv", some 16⟩, rules := [{ kind := .duty, who := "MRO", what := "cancel test and direct observed collection", cond := ["time and temperature fail to account for pH"], refs := [⟨UsLaw.Cfr.T49.«s40.159», "a/5", some 8⟩], quote := "you must cancel the test and direct" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "b", some 17⟩, rules := [{ kind := .duty, who := "MRO", what := "possess legible Copy 1 and signed copy CCF", scope := "reporting invalid test result", quote := "You may only report an invalid test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "c", some 18⟩, rules := [{ kind := .duty, who := "MRO", what := "report refusal to test", cond := ["employee admits adulterating or substituting specimen"], refs := [⟨UsLaw.Cfr.T49.«s40.163», "", none⟩], quote := "You must then report a refusal to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "d", some 19⟩, rules := [{ kind := .duty, who := "MRO", what := "write and sign statement of employee admission", cond := ["employee admits to using a drug"], when := "same day", quote := "write and sign your own statement of" },
-        { kind := .duty, who := "MRO", what := "report admission to DER for appropriate action", cond := ["employee admits to using a drug"], quote := "report that admission to the DER for" },
-        { kind := .effect, who := "employee", what := "test reported as cancelled with reason noted", cond := ["employee admits to using a drug"], quote := "This test will be reported as cancelled" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "e", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "e/1", some 21⟩, rules := [{ kind := .duty, who := "MRO", what := "review CCF for directly observed documentation", cond := ["recollection invalid for same reason"], refs := [⟨UsLaw.Cfr.T49.«s40.159», "a/5", some 8⟩], quote := "Review the CCF to ensure that there" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "e/2", some 22⟩, rules := [{ kind := .duty, who := "MRO", what := "document another specimen invalid for same reason", cond := ["recollection invalid for same reason", "directly observed"], quote := "document that the employee had another specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "e/3", some 23⟩, rules := [{ kind := .duty, who := "MRO", what := "follow recording and reporting procedures", cond := ["recollection invalid for same reason", "directly observed"], refs := [⟨UsLaw.Cfr.T49.«s40.159», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T49.«s40.159», "a/4/ii", some 6⟩], quote := "Follow the recording and reporting procedures at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "e/4", some 24⟩, rules := [{ kind := .duty, who := "MRO", what := "follow clinical evidence procedures of § 40.160", cond := ["recollection invalid for same reason", "negative result required"], refs := [⟨UsLaw.Cfr.T49.«s40.160», "", none⟩], quote := "follow the procedures at § 40.160" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "e/5", some 25⟩, rules := [{ kind := .prohibition, who := "MRO", what := "report result", cond := ["recollection invalid for same reason", "not directly observed"], quote := "do not report a result but again" },
-        { kind := .duty, who := "MRO", what := "explain to DER immediate recollection required", cond := ["recollection invalid for same reason", "not directly observed"], quote := "explain to the DER that there must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "f", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "f/1", some 27⟩, rules := [{ kind := .duty, who := "MRO", what := "review CCF for directly observed documentation", cond := ["recollection invalid for different reason"], refs := [⟨UsLaw.Cfr.T49.«s40.159», "a/5", some 8⟩], quote := "Review the CCF to ensure that there" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "f/2", some 28⟩, rules := [{ kind := .duty, who := "MRO", what := "document another specimen invalid for different reason", cond := ["recollection invalid for different reason", "directly observed"], quote := "document that the employee had another specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "f/3", some 29⟩, rules := [{ kind := .prohibition, who := "MRO", what := "contact employee to discuss result", cond := ["recollection invalid for different reason", "directly observed"], quote := "you should not contact the employee to" },
-        { kind := .duty, who := "MRO", what := "direct DER to conduct immediate observed recollection", cond := ["recollection invalid for different reason", "directly observed"], quote := "direct the DER to conduct an immediate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "f/4", some 30⟩, rules := [{ kind := .prohibition, who := "MRO", what := "report result", cond := ["recollection invalid for different reason", "not directly observed"], quote := "do not report a result but again" },
-        { kind := .duty, who := "MRO", what := "explain to DER immediate recollection required", cond := ["recollection invalid for different reason", "not directly observed"], quote := "explain to the DER that there must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.159», "g", some 31⟩, rules := [{ kind := .prohibition, who := "MRO", what := "report invalid result", cond := ["verified positive, adulterated, or substituted"], exc := ["split fails to reconfirm primary result"], quote := "you do not report the invalid result" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s40_160 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.160», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "determine if clinical evidence of illicit drug use", cond := ["valid result unavailable", "negative result required"], refs := [⟨UsLaw.Cfr.T49.«s40.159», "a/5/iii", some 11⟩, ⟨UsLaw.Cfr.T49.«s40.159», "e/4", some 24⟩], quote := "you must determine if there is clinical" },
-        { kind := .duty, who := "MRO", what := "conduct or cause medical evaluation", cond := ["valid result unavailable", "negative result required"], quote := "personally conducting, or causing to be conducted," },
-        { kind := .permission, who := "MRO", what := "consult with employee's physician", cond := ["valid result unavailable", "negative result required"], quote := "you may also consult with the employee's" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.160», "b", some 1⟩, rules := [{ kind := .duty, who := "MRO", what := "ensure evaluation conducted by acceptable licensed physician", cond := ["MRO does not personally conduct evaluation"], quote := "you must ensure that one is conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.160», "c", some 2⟩, rules := [{ kind := .permission, who := "MRO or evaluating physician", what := "conduct alternative test as medically appropriate", quote := "may conduct an alternative test (e.g., blood)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.160», "d", some 3⟩, rules := [{ kind := .duty, who := "MRO", what := "report negative test result with written notations", cond := ["medical evaluation reveals no clinical drug use"], quote := "report this to the employer as a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.160», "d/1", some 4⟩, rules := [{ kind := .duty, who := "MRO", what := "check Negative on CCF", cond := ["medical evaluation reveals no clinical drug use"], quote := "Check “Negative” (Step 6) on the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.160», "d/2", some 5⟩, rules := [{ kind := .duty, who := "MRO", what := "sign and date CCF", cond := ["medical evaluation reveals no clinical drug use"], quote := "Sign and date the CCF." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.160», "e", some 6⟩, rules := [{ kind := .duty, who := "MRO", what := "report cancelled test with written notations", cond := ["medical evaluation reveals clinical drug use"], quote := "report the result to the employer as" },
-        { kind := .effect, who := "cancelled test", what := "does not serve as actual negative result", cond := ["medical evaluation reveals clinical drug use"], quote := "it does not serve the purpose of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s40_161 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.161»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.161», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.161», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "check Test Cancelled and enter reason on CCF", cond := ["specimen rejected for testing", "possesses Copy 2"], quote := "Place a check mark in the “Test" },
-        { kind := .duty, who := "MRO", what := "enter Test Cancelled and reason on report", cond := ["specimen rejected for testing", "lacks Copy 2"], refs := [⟨UsLaw.Cfr.T49.«s40.163», "c", some 2⟩], quote := "enter “Test Cancelled” and the reason" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.161», "b", some 1⟩, rules := [{ kind := .duty, who := "MRO", what := "report to DER test cancelled and reason", cond := ["specimen rejected for testing"], exc := ["negative test required"], quote := "Report to the DER that the test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.161», "c", some 2⟩, rules := [{ kind := .duty, who := "MRO", what := "possess legible Copy 1 and employee signature copy", scope := "reporting rejected for testing test result", quote := "You may only report a test cancelled" },
-        { kind := .duty, who := "MRO", what := "enter Test Cancelled and reason on report", cond := ["specimen rejected for testing", "lacks Copy 2"], refs := [⟨UsLaw.Cfr.T49.«s40.163», "c", some 2⟩], quote := "then enter “Test Cancelled” and the" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s40_162 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.162»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.162», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "report all verified non-negative results to DER", cond := ["one collection has multiple non-negative results"], quote := "you must report them all to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.162», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.162», "b/1", some 2⟩, rules := [{ kind := .duty, who := "MRO", what := "report result as negative", cond := ["two specimens sent", "both verified negative"], quote := "report the result as negative." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.162», "b/2", some 3⟩, rules := [{ kind := .duty, who := "MRO", what := "report non-negative results only", cond := ["two specimens sent", "one negative, other non-negative"], quote := "report the non-negative result(s) only." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.162», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "MRO", what := "hold first specimen result until second received", cond := ["two specimens sent", "first negative, second pending"], quote := "you should hold—not report—the result of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.162», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "MRO", what := "report non-negative result immediately", cond := ["two specimens sent", "first reported non-negative"], quote := "you should report the result immediately and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.162», "b/3", some 6⟩, rules := [{ kind := .duty, who := "MRO", what := "report all non-negative results", cond := ["two specimens sent", "both verified non-negative"], quote := "report all of the non-negative results." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.162», "c", some 7⟩, rules := [{ kind := .exemption, who := "MRO", what := "follow § 40.159(g) rather than paragraphs (a)-(b)", cond := ["verified non-negative result is also invalid"], refs := [⟨UsLaw.Cfr.T49.«s40.159», "g", some 31⟩, ⟨UsLaw.Cfr.T49.«s40.162», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s40.162», "b", some 1⟩], quote := "you must follow procedures at § 40.159(g)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s40_163 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.163»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "report all drug test results to employer", quote := "your responsibility to report all drug test" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "b", some 1⟩, rules := [{ kind := .permission, who := "MRO", what := "use signed or stamped dated Copy 2", scope := "reporting test results", quote := "You may use a signed or stamped" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "c", some 2⟩, rules := [{ kind := .duty, who := "MRO", what := "provide written report containing required minimum information", cond := ["not reporting using Copy 2"], refs := [⟨UsLaw.Cfr.T49.«s40.163», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s40.163», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s40.163», "c/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s40.163», "c/4", some 6⟩, ⟨UsLaw.Cfr.T49.«s40.163», "c/5", some 7⟩, ⟨UsLaw.Cfr.T49.«s40.163», "c/6", some 8⟩, ⟨UsLaw.Cfr.T49.«s40.163», "c/7", some 9⟩, ⟨UsLaw.Cfr.T49.«s40.163», "c/8", some 10⟩, ⟨UsLaw.Cfr.T49.«s40.163», "c/9", some 11⟩], quote := "you must provide a written report (e.g.," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "c/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "c/7", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "c/8", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "c/9", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "d", some 12⟩, rules := [{ kind := .permission, who := "MRO", what := "report negative results using electronic data file", refs := [⟨UsLaw.Cfr.T49.«s40.163», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s40.163», "c", some 2⟩], quote := "the MRO may report negative results" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "d/1", some 13⟩, rules := [{ kind := .duty, who := "MRO", what := "include paragraph (c) information in data file", cond := ["reporting negatives by electronic data file"], refs := [⟨UsLaw.Cfr.T49.«s40.163», "c", some 2⟩], quote := "the report must contain, as a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "d/2", some 14⟩, rules := [{ kind := .duty, who := "MRO", what := "include contact and reporter details in file", cond := ["reporting negatives by electronic data file"], quote := "In addition, the report must contain" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "e", some 15⟩, rules := [{ kind := .duty, who := "MRO", what := "retain copy of written report", cond := ["written report used to report results"], refs := [⟨UsLaw.Cfr.T49.«s40.163», "c", some 2⟩], quote := "you must retain a copy of the" },
-        { kind := .duty, who := "MRO", what := "retain retrievable copy of electronic file", cond := ["electronic data file used for negatives"], refs := [⟨UsLaw.Cfr.T49.«s40.163», "d", some 12⟩], quote := "you must retain a retrievable copy" },
-        { kind := .duty, who := "MRO", what := "keep completed Copy 2 of CCF", quote := "you must keep the completed Copy 2" },
-        { kind := .duty, who := "MRO or MRO staff", what := "sign or stamp and date Copy 2", quote := "either the MRO must sign and date" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "f", some 16⟩, rules := [{ kind := .prohibition, who := "MRO", what := "use Copy 1 to report drug results", quote := "You must not use Copy 1 of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "g", some 17⟩, rules := [{ kind := .prohibition, who := "MRO", what := "provide quantitative values to DER or C/TPA", quote := "You must not provide quantitative values to" },
-        { kind := .duty, who := "MRO", what := "provide test information to consulting SAP", refs := [⟨UsLaw.Cfr.T49.«s40.293», "g", some 8⟩], quote := "you must provide the test information in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.163», "h", some 18⟩, rules := [{ kind := .duty, who := "MRO", what := "retain negative and cancelled records 1 year", amt := "1 year", quote := "maintain reports and records related to negatives" },
-        { kind := .duty, who := "MRO", what := "retain positive and refusal records 5 years", amt := "5 years", quote := "maintain reports and records related to positives" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s40_165 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.165»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.165», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO", what := "report all drug test results to DER", exc := ["circumstances provided for in § 40.345"], refs := [⟨UsLaw.Cfr.T49.«s40.345», "", none⟩], quote := "you must report all drug test results" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.165», "b", some 1⟩, rules := [{ kind := .duty, who := "MRO", what := "report results through designated C/TPA", cond := ["employer elects results through C/TPA intermediary"], refs := [⟨UsLaw.Cfr.T49.«s40.345», "", none⟩], quote := "you must report the results through the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s40_167 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.167»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.167», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.167», "a", some 0⟩, rules := [{ kind := .duty, who := "MRO or C/TPA", what := "report results in confidential manner", quote := "You must report the results in a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.167», "b", some 1⟩, rules := [{ kind := .duty, who := "MRO or C/TPA", what := "transmit priority results to DER", when := "same day or next business day", quote := "You must transmit to the DER on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.167», "b/1", some 2⟩, rules := [{ kind := .duty, who := "MRO or C/TPA", what := "follow up phone call with appropriate documentation", refs := [⟨UsLaw.Cfr.T49.«s40.163», "", none⟩], quote := "Follow up your phone call with appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.167», "b/2", some 3⟩, rules := [{ kind := .duty, who := "MRO or C/TPA", what := "identify self to DER", quote := "You are responsible for identifying yourself to" },
-        { kind := .duty, who := "DER", what := "have means to confirm MRO/CTPA identification", quote := "DER must have a means to confirm" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.167», "b/3", some 4⟩, rules := [{ kind := .duty, who := "MRO or C/TPA", what := "include in report all § 40.163 information", refs := [⟨UsLaw.Cfr.T49.«s40.163», "", none⟩], quote := "report that you transmit to the employer" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.167», "c", some 5⟩, rules := [{ kind := .duty, who := "MRO or C/TPA", what := "transmit report so DER receives within 2 days", when := "within 2 days of verification", quote := "DER receives it within two days of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.167», "c/1", some 6⟩, rules := [{ kind := .duty, who := "MRO or C/TPA", what := "transmit image or copy of Copy 2/report", refs := [⟨UsLaw.Cfr.T49.«s40.163», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s40.163», "c", some 2⟩], quote := "You must fax, courier, mail, or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.167», "c/2", some 7⟩, rules := [{ kind := .exemption, who := "negative results reported electronically", what := "require image of Copy 2 or written report", quote := "do not require an image of Copy" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.167», "d", some 8⟩, rules := [{ kind := .duty, who := "MRO, C/TPA, or employer", what := "ensure security of transmission and limit access", quote := "ensure the security of the transmission and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.167», "e", some 9⟩, rules := [{ kind := .prohibition, who := "person other than MRO", what := "modify or change MRO reports", refs := [⟨UsLaw.Cfr.T49.«s40.149», "c", some 9⟩], quote := "MRO reports are not subject to modification" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s40_17 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.17», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "obtain Part 40 required information from service agents", quote := "you are responsible for obtaining information" },
-        { kind := .prohibition, who := "employer", what := "permit applicant to work before receiving test result", quote := "You must not assume that" }] }],
-    worded := [none] }
-
-noncomputable def c_s40_171 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.171»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.171», "a", some 0⟩, rules := [{ kind := .right, who := "employee", what := "request test of split specimen", when := "within 72 hours of notification", quote := "have 72 hours from the time of" },
-        { kind := .effect, who := "employee split request", what := "triggers requirements for split specimen test", cond := ["requested within 72 hours"], quote := "you trigger the requirements of this section" },
-        { kind := .exemption, who := "invalid result", what := "split specimen testing", quote := "There is no split specimen testing for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.171», "b/1", some 2⟩, rules := [{ kind := .right, who := "employee", what := "present documentation of unavoidable delay", cond := ["split test not requested within 72 hours"], quote := "you may present to the MRO information" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.171», "b/2", some 3⟩, rules := [{ kind := .duty, who := "MRO", what := "direct test of split specimen", cond := ["legitimate reason found for failing 72-hour deadline"], quote := "you must direct that the test of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.171», "c", some 4⟩, rules := [{ kind := .duty, who := "MRO", what := "direct primary lab to forward split to second", cond := ["timely split request made"], when := "immediately", refs := [⟨UsLaw.Cfr.T49.«s40.171», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s40.171», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s40.171», "b/2", some 3⟩], quote := "immediately provide written notice to the laboratory" },
-        { kind := .duty, who := "MRO", what := "document date and time of employee request", cond := ["timely split request made"], refs := [⟨UsLaw.Cfr.T49.«s40.171», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s40.171», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s40.171», "b/2", some 3⟩], quote := "document the date and time of the" }] }],
-    worded := [some 0, some 2, some 3, some 4] }
-
-noncomputable def c_s40_173 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.173»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.173», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "ensure entities perform split functions timely", cond := ["timely split request made"], refs := [⟨UsLaw.Cfr.T49.«s40.175», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.185», "", none⟩], quote := "responsible for making sure (e.g., by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.173», "b", some 1⟩, rules := [{ kind := .prohibition, who := "employer", what := "condition split test compliance on employee payment", quote := "must not condition your compliance with these" },
-        { kind := .duty, who := "employer", what := "ensure split test takes place timely", cond := ["employee unwilling or unable to pay"], quote := "ensure that the test takes place in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.173», "c", some 2⟩, rules := [{ kind := .permission, who := "employer", what := "seek payment or reimbursement from employee", quote := "may seek payment or reimbursement of all" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s40_175 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.175»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.175», "a", some 0⟩, rules := [{ kind := .duty, who := "first laboratory", what := "check whether split specimen available", quote := "check to see whether the split specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.175», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.175», "b/1", some 2⟩, rules := [{ kind := .duty, who := "first laboratory", what := "continue primary specimen testing and report results", cond := ["split specimen unavailable or insufficient"], quote := "Continue the testing process for the primary" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.175», "b/2", some 3⟩, rules := [{ kind := .duty, who := "first laboratory", what := "report split specimen unavailable with cause details", cond := ["split specimen unavailable", "MRO forwarding letter received"], quote := "report to the MRO that the split" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.175», "c", some 4⟩, rules := [{ kind := .prohibition, who := "first laboratory", what := "open split specimen", exc := ["redesignated under § 40.83"], refs := [⟨UsLaw.Cfr.T49.«s40.83», "", none⟩], quote := "not authorized to open the split specimen" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.175», "d", some 5⟩, rules := [{ kind := .duty, who := "first laboratory", what := "forward split, request copy, and CCF copy", cond := ["written notice from MRO received"], refs := [⟨UsLaw.Cfr.T49.«s40.175», "d/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s40.175», "d/2", some 7⟩, ⟨UsLaw.Cfr.T49.«s40.175», "d/3", some 8⟩], quote := "you must forward the following items to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.175», "d/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.175», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.175», "d/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.175», "e", some 9⟩, rules := [{ kind := .prohibition, who := "first laboratory", what := "send employee identity information to second lab", quote := "You must not send to the second" },
-        { kind := .effect, who := "inadvertent disclosure", what := "does not cause fatal flaw", quote := "Inadvertent disclosure does not, however, cause" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.175», "f", some 10⟩, rules := [{ kind := .other, who := "HHS-certified split laboratory choice", what := "left to parties involved", quote := "That decision is left to the parties" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s825.40», "a", some 0⟩, rules := [{ kind := .definition, who := "Board decisional employee", what := "Board Member or employee involved in decisional process", quote := "" },
+        { kind := .definition, who := "Ex parte communication", what := "oral or written communication not on public record without notice", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.40», "b", some 1⟩, rules := [{ kind := .effect, who := "paragraph (c) prohibition", what := "applies from notice for hearing or knowledge thereof", refs := [⟨UsLaw.Cfr.T49.«s825.40», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.40», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.40», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "interested person outside Board", what := "make merits ex parte communication to Board employee", exc := ["disposition of ex parte matters authorized by law"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.40», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "Board employee", what := "make merits ex parte communication to interested person outside Board", exc := ["disposition of ex parte matters authorized by law"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.40», "d", some 5⟩, rules := [{ kind := .duty, who := "Board employee", what := "place prohibited communication materials on public record", refs := [⟨UsLaw.Cfr.T49.«s825.40», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s825.40», "d/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s825.40», "d/2", some 7⟩, ⟨UsLaw.Cfr.T49.«s825.40», "d/3", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.40», "d/1", some 6⟩, rules := [{ kind := .duty, who := "Board employee", what := "place all prohibited written communications on public record", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.40», "d/2", some 7⟩, rules := [{ kind := .duty, who := "Board employee", what := "place memoranda stating substance of prohibited oral communications on record", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.40», "d/3", some 8⟩, rules := [{ kind := .duty, who := "Board employee", what := "place all written and oral response memoranda on public record", refs := [⟨UsLaw.Cfr.T49.«s825.40», "d/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s825.40», "d/2", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.40», "e", some 9⟩, rules := [{ kind := .power, who := "Board", what := "require party violating paragraph (c) to show cause", refs := [⟨UsLaw.Cfr.T49.«s825.40», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.40», "f", some 10⟩, rules := [{ kind := .power, who := "Board", what := "treat knowing violation as sufficient grounds for adverse decision", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s40_177 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.177»,
+noncomputable def c_s825_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s825.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.177», "a", some 0⟩, rules := [{ kind := .duty, who := "second laboratory", what := "test split for drug/metabolite confirmed in primary", quote := "test the split specimen for the drug(s)/drug" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.177», "b", some 1⟩, rules := [{ kind := .duty, who := "second laboratory", what := "test without regard to cutoff concentrations", refs := [⟨UsLaw.Cfr.T49.«s40.85», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.91», "", none⟩], quote := "conduct this test without regard to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.177», "c", some 2⟩, rules := [{ kind := .duty, who := "second laboratory", what := "conduct validity tests", cond := ["test fails to reconfirm drug/metabolite"], refs := [⟨UsLaw.Cfr.T49.«s40.87», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.93», "", none⟩], quote := "you must conduct validity tests in an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.177», "d", some 3⟩, rules := [{ kind := .permission, who := "second laboratory", what := "send split to another HHS lab for reconfirmation", cond := ["test fails to reconfirm drug/metabolite"], quote := "you may send the specimen or an" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T49.«s825.5», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "appeal Commandant decision by filing notice within 10 days", refs := [⟨UsLaw.Cfr.T49.«s825.1», "", none⟩], quote := "" },
+        { kind := .power, who := "Board", what := "extend time for filing notice of appeal upon good cause", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.5», "b", some 1⟩, rules := [{ kind := .duty, who := "party", what := "address notice of appeal to Docket Clerk, NTSB", quote := "" },
+        { kind := .duty, who := "party", what := "serve copy of notice of appeal on Commandant (GL)", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s825.5», "c", some 2⟩, rules := [{ kind := .duty, who := "appellant", what := "state party name, decision number, and grounds in notice", quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s40_179 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.179»,
+noncomputable def c_s826_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.179», "a", some 0⟩, rules := [{ kind := .duty, who := "second laboratory", what := "test split for adulterant using required criteria", refs := [⟨UsLaw.Cfr.T49.«s40.89», "", none⟩, ⟨UsLaw.Cfr.T49.«s40.93», "", none⟩], quote := "test the split specimen for the adulterant" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.179», "b", some 1⟩, rules := [{ kind := .permission, who := "second laboratory", what := "send split to another HHS lab for reconfirmation", cond := ["test fails to reconfirm adulterant"], quote := "you may send the specimen or an" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s40_181 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s40.181»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s40.181», "", none⟩, rules := [{ kind := .duty, who := "second laboratory", what := "test split for creatinine and specific gravity", refs := [⟨UsLaw.Cfr.T49.«s40.88», "", none⟩], quote := "test the split specimen using the confirmatory" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s826.1», "", none⟩, rules := [{ kind := .purpose, who := "National Transportation Safety Board", what := "state rules for awarding attorney fees under EAJA", refs := [⟨UsLaw.Usc.T5.«s504», "", none⟩], quote := "" },
+        { kind := .right, who := "eligible party", what := "receive fee award when prevailing over FAA", exc := ["FAA position substantially justified or award unjust"], refs := [⟨UsLaw.Usc.T5.«s504», "", none⟩], quote := "" },
+        { kind := .definition, who := "Administrator", what := "Administrator of the FAA", quote := "" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s38_155, c_s38_157, c_s38_159, c_s38_161, c_s38_171, c_s38_173, c_s38_175, c_s38_179, c_s38_2, c_s38_21, c_s38_23, c_s38_25, c_s38_27, c_s38_29, c_s38_3, c_s38_31, c_s38_33, c_s38_35, c_s38_37, c_s38_39, c_s38_4, c_s38_51, c_s38_53, c_s38_55, c_s38_57, c_s38_59, c_s38_61, c_s38_63, c_s38_71, c_s38_73, c_s38_75, c_s38_77, c_s38_79, c_s38_81, c_s38_83, c_s38_85, c_s38_87, c_s38_91, c_s38_93, c_s38_95, c_s38_97, c_s38_99, c_s39_1, c_s39_101, c_s39_103, c_s39_105, c_s39_107, c_s39_109, c_s39_13, c_s39_21, c_s39_23, c_s39_25, c_s39_27, c_s39_29, c_s39_3, c_s39_31, c_s39_33, c_s39_35, c_s39_37, c_s39_39, c_s39_41, c_s39_43, c_s39_45, c_s39_47, c_s39_5, c_s39_51, c_s39_53, c_s39_55, c_s39_57, c_s39_61, c_s39_63, c_s39_7, c_s39_81, c_s39_83, c_s39_85, c_s39_87, c_s39_89, c_s39_9, c_s39_91, c_s39_93, c_s39_95, c_s40_1, c_s40_101, c_s40_107, c_s40_109, c_s40_11, c_s40_111, c_s40_121, c_s40_123, c_s40_125, c_s40_127, c_s40_129, c_s40_13, c_s40_131, c_s40_133, c_s40_135, c_s40_137, c_s40_139, c_s40_14, c_s40_141, c_s40_145, c_s40_149, c_s40_15, c_s40_151, c_s40_153, c_s40_155, c_s40_159, c_s40_160, c_s40_161, c_s40_162, c_s40_163, c_s40_165, c_s40_167, c_s40_17, c_s40_171, c_s40_173, c_s40_175, c_s40_177, c_s40_179, c_s40_181]
+noncomputable def c_s826_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.2», "", none⟩, rules := [{ kind := .effect, who := "Act", what := "applies to adversary adjudications identified in § 826.3", refs := [⟨UsLaw.Cfr.T49.«s826.3», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s826_21 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.21», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "application must identify applicant, proceeding, and alleged unjustified position", quote := "application for an award of fees" },
+        { kind := .duty, who := "applicant", what := "application must state employee count and describe organization", exc := ["applicant is an individual"], quote := "application shall also state the number" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.21», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "application must state net worth within applicable statutory limit", exc := ["b/1", "b/2"], amt := "$2000000, $7000000", quote := "application shall also include a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.21», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "applicant", what := "applicant may omit net worth statement by attaching 501(c)(3) documentation", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "attaches a copy of a ruling" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.21», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "applicant", what := "applicant may omit net worth statement by stating cooperative association status", refs := [⟨UsLaw.Usc.T12.«s1141j», "a", some 0⟩], quote := "states that it is a cooperative" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.21», "c", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "application shall state amount of fees and expenses sought", quote := "application shall state the amount of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.21», "d", some 5⟩, rules := [{ kind := .permission, who := "applicant", what := "application may include other matters for agency consideration", quote := "application may also include any other" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.21», "e", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "application must be signed and verified under oath or perjury", quote := "application shall be signed by the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s826_22 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.22», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "applicant must provide detailed net worth exhibit with application", exc := ["qualified tax-exempt organization", "cooperative association"], refs := [⟨UsLaw.Cfr.T49.«s826.4», "f", some 10⟩], quote := "must provide with its application a" },
+        { kind := .power, who := "administrative law judge", what := "ALJ may require applicant to file additional eligibility information", quote := "administrative law judge may require an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.22», "b", some 1⟩, rules := [{ kind := .effect, who := "net worth exhibit", what := "net worth exhibit ordinarily included in public record", quote := "net worth exhibit will be included" },
+        { kind := .procedure, who := "applicant", what := "applicant may submit confidential financial information with withholding motion", quote := "may submit that portion of the" },
+        { kind := .duty, who := "applicant", what := "confidential material shall be served on agency counsel", quote := "material in question shall be served" },
+        { kind := .procedure, who := "administrative law judge", what := "exhibit placed in public record if ALJ denies withholding", quote := "placed in the public record of" },
+        { kind := .procedure, who := "Board", what := "inspection requests disposed under FOIA and Part 801 rules", cond := ["material withheld from public record"], refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "disposed of in accordance with the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s826_23 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.23», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "application must include full documentation and separate itemized statements", quote := "application shall be accompanied by full" },
+        { kind := .power, who := "administrative law judge", what := "ALJ may require applicant to provide substantiation for expenses", quote := "administrative law judge may require the" }] }],
+    worded := [none] }
+
+noncomputable def c_s826_24 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.24», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "applicant may file application whenever prevailing in proceeding", quote := "application may be filed whenever the" },
+        { kind := .prohibition, who := "applicant", what := "application must not be filed later than 30 days post-disposition", when := "within 30 days after final disposition", quote := "no case no later than the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.24», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "fee award proceedings stayed pending final disposition of underlying controversy", cond := ["review or reconsideration sought or taken"], quote := "proceedings for the award of fees" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.24», "c", some 2⟩, rules := [{ kind := .definition, who := "final disposition", what := "later of administrative finality, reconsideration order, deadline, or unreviewable order", quote := "final disposition means the later of" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s826_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.3», "a", some 0⟩, rules := [{ kind := .effect, who := "/us/act/eaqa", what := "Act applies to certain adversary adjudications conducted by Board", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩, ⟨UsLaw.Usc.T49.«s44101», "", none⟩, ⟨UsLaw.Usc.T49.«s44715», "", none⟩, ⟨UsLaw.Usc.T49.«s46301», "", none⟩], quote := "Act applies to certain adversary adjudications" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.3», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "Board may designate proceeding as adversary adjudication for Act", quote := "Board may also designate a proceeding" },
+        { kind := .right, who := "party", what := "party may file application believing proceeding covered", quote := "shall not preclude the filing of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.3», "c", some 2⟩, rules := [{ kind := .effect, who := "award", what := "award includes only fees and expenses for covered issues", cond := ["proceeding includes covered and excluded matters"], quote := "will include only fees and expenses" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s826_31 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.31», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t49/pt821", what := "rules in Part 821 apply to Act proceedings", exc := ["superseded by or inconsistent with Part 826"], quote := "rules contained in 49 CFR part" }] }],
+    worded := [none] }
+
+noncomputable def c_s826_32 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.32», "a", some 0⟩, rules := [{ kind := .permission, who := "agency counsel", what := "agency counsel may file answer within 30 days of service", when := "within 30 days after service", quote := "agency against which an award is" },
+        { kind := .effect, who := "agency", what := "failure to timely answer treated as consent to requested award", exc := ["extension requested", "statement of intent to negotiate filed"], quote := "treated as a consent to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.32», "b", some 1⟩, rules := [{ kind := .permission, who := "agency counsel, applicant", what := "parties may jointly file statement of intent to negotiate settlement", quote := "jointly file a statement of their" },
+        { kind := .effect, who := "answer deadline", what := "filing intent statement extends answer filing deadline by 30 days", amt := "30 days", quote := "extend the time for filing an" },
+        { kind := .power, who := "administrative law judge", what := "ALJ may grant further extensions upon joint request", quote := "further extensions may be granted by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.32», "c", some 2⟩, rules := [{ kind := .duty, who := "agency counsel", what := "answer shall explain objections, state facts, and attach affidavits", refs := [⟨UsLaw.Cfr.T49.«s826.36», "", none⟩], quote := "answer shall explain in detail any" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s826_33 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.33», "", none⟩, rules := [{ kind := .permission, who := "applicant", what := "applicant may file reply within 15 days after answer service", when := "within 15 days after service of answer", refs := [⟨UsLaw.Cfr.T49.«s826.36», "", none⟩], quote := "applicant may file a reply" }] }],
+    worded := [none] }
+
+noncomputable def c_s826_34 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.34», "", none⟩, rules := [{ kind := .permission, who := "party", what := "non-agency other party may file comments on application or answer", when := "within 30 days of application; within 15 days of answer", quote := "Any party to a proceeding other" },
+        { kind := .prohibition, who := "commenting party", what := "commenting party must not participate further", exc := ["ALJ determines public interest requires participation"], quote := "commenting party may not participate further" }] }],
+    worded := [none] }
+
+noncomputable def c_s826_35 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.35», "", none⟩, rules := [{ kind := .permission, who := "applicant, agency counsel", what := "parties may agree on proposed fee settlement before final action", quote := "agree on a proposed settlement of" },
+        { kind := .duty, who := "prevailing party, agency counsel", what := "application shall be filed with proposed settlement", cond := ["settlement agreed upon before application filed"], quote := "application shall be filed with the" }] }],
+    worded := [none] }
+
+noncomputable def c_s826_36 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.36», "a", some 0⟩, rules := [{ kind := .effect, who := "award determination", what := "award determination ordinarily made on written record", quote := "determination of an award will be" },
+        { kind := .power, who := "administrative law judge", what := "ALJ may order further proceedings", cond := ["necessary for full and fair resolution of issues"], quote := "administrative law judge assigned to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.36», "b", some 1⟩, rules := [{ kind := .duty, who := "requesting party", what := "request for further proceedings must identify information and explain necessity", quote := "request that the administrative law judge" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s826_37 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.37», "", none⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "ALJ must issue initial decision within 60 days of proceedings", when := "within 60 days after proceedings completion", quote := "administrative law judge shall issue an" }] }],
+    worded := [none] }
+
+noncomputable def c_s826_38 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.38»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.38», "", none⟩, rules := [{ kind := .right, who := "applicant, agency counsel", what := "applicant or agency counsel may seek review of initial decision", quote := "Either the applicant or agency counsel" },
+        { kind := .power, who := "Board", what := "Board may review initial decision on own initiative", quote := "Board may decide to review the" },
+        { kind := .effect, who := "initial decision", what := "initial decision becomes final Board decision 30 days post-issuance", exc := ["review sought by party or taken by Board"], when := "30 days after issuance", quote := "become a final decision of the" },
+        { kind := .duty, who := "Board", what := "Board will issue final decision or remand application to ALJ", cond := ["review is taken"], quote := "Board will issue a final decision" }] }],
+    worded := [none] }
+
+noncomputable def c_s826_39 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.39»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.39», "", none⟩, rules := [{ kind := .right, who := "party", what := "party may seek judicial review of final Board award decision", refs := [⟨UsLaw.Usc.T5.«s504», "c/2", some 16⟩], quote := "Judicial review of final Board decisions" }] }],
+    worded := [none] }
+
+noncomputable def c_s826_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "applicant eligible for award of fees and expenses", cond := ["applicant party to adversary adjudication", "meets all conditions of eligibility"], refs := [⟨UsLaw.Usc.T5.«s551», "3", some 10⟩], quote := "To be eligible for an award" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "b/1", some 2⟩, rules := [{ kind := .definition, who := "eligible applicant", what := "individual with net worth not more than $2 million", amt := "$2000000", quote := "individual with a net worth of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "b/2", some 3⟩, rules := [{ kind := .definition, who := "eligible applicant", what := "sole owner of unincorporated business within worth and employee limits", amt := "$7000000, 500 employees", quote := "sole owner of an unincorporated business" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "b/3", some 4⟩, rules := [{ kind := .definition, who := "eligible applicant", what := "section 501(c)(3) organization with not more than 500 employees", amt := "500 employees", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "charitable or other tax-exempt organization described" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "b/4", some 5⟩, rules := [{ kind := .definition, who := "eligible applicant", what := "cooperative association with not more than 500 employees", amt := "500 employees", refs := [⟨UsLaw.Usc.T12.«s1141j», "a", some 0⟩], quote := "cooperative association as defined in section" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "b/5", some 6⟩, rules := [{ kind := .definition, who := "eligible applicant", what := "entity with net worth not exceeding $7M and 500 employees", amt := "$7000000, 500 employees", quote := "Any other partnership, corporation, association" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "c", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "net worth and employees determined as of proceeding initiation date", quote := "determined as of the date the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "d", some 8⟩, rules := [{ kind := .effect, who := "applicant", what := "applicant considered individual rather than sole owner", cond := ["prevailing issues related primarily to personal interests"], quote := "will be considered an “individual” rather" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "e", some 9⟩, rules := [{ kind := .definition, who := "employees", what := "all persons regularly performing services for remuneration under direction", quote := "include all persons who regularly perform" },
+        { kind := .effect, who := "part-time employees", what := "part-time employees included on proportional basis", quote := "Part-time employees shall be included on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "f", some 10⟩, rules := [{ kind := .procedure, who := "applicant", what := "net worth and employees of applicant and affiliates aggregated", exc := ["ALJ determines treatment unjust and contrary to Act"], quote := "of its affiliates shall be aggregated" },
+        { kind := .definition, who := "affiliate", what := "entity controlling or controlled by applicant through majority voting interest", exc := ["ALJ determines treatment unjust and contrary to Act"], quote := "will be considered an affiliate for" },
+        { kind := .power, who := "administrative law judge", what := "ALJ may determine financial relationships constitute special circumstances", quote := "administrative law judge may determine that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.4», "g", some 11⟩, rules := [{ kind := .prohibition, who := "applicant", what := "applicant participating primarily for ineligible entity is ineligible", cond := ["participating primarily for ineligible entity"], quote := "is not itself eligible for an" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s826_40 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.40», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "Administrator must transmit award instructions within 5 days of decision", when := "within 5 days of service", quote := "Administrator shall transmit to the applicant" },
+        { kind := .duty, who := "Administrator", what := "Administrator must pay awarded amount within 60 days of information", exc := ["judicial review sought by any proceeding party"], when := "within 60 days of receiving information", quote := "Administrator will pay the applicant the" }] }],
+    worded := [none] }
+
+noncomputable def c_s826_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.5», "a", some 0⟩, rules := [{ kind := .right, who := "prevailing applicant", what := "prevailing applicant may receive award for fees and expenses", exc := ["agency position was substantially justified"], quote := "prevailing applicant may receive an award" },
+        { kind := .procedure, who := "agency counsel", what := "agency counsel bears burden of proof that award inappropriate", quote := "burden of proof that an award" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "award reduced or denied for undue protraction or injustice", cond := ["applicant protracted proceeding", "special circumstances make award unjust"], quote := "An award will be reduced or" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s826_6 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "a", some 0⟩, rules := [{ kind := .effect, who := "award", what := "awards based on customary rates charged by professionals", quote := "Awards will be based on rates" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "Board", what := "fee award for attorney or agent must not exceed $75 indexed", amt := "$75", refs := [⟨UsLaw.Cfr.T49.«s821.6», "c", some 2⟩], quote := "No award for the fee of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Board", what := "expert witness fee must not exceed highest agency rate", quote := "No award to compensate an expert" },
+        { kind := .permission, who := "Board", what := "award may include reasonable expenses of attorney, agent, or witness", cond := ["professional ordinarily charges clients separately for expenses"], quote := "award may also include the reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "ALJ considers customary fee or fully allocated cost of services", quote := "customary fee for similar services, or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "ALJ considers community prevailing rate for similar services", quote := "prevailing rate for similar services in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "ALJ considers time actually spent in representation of applicant", quote := "time actually spent in the representation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "ALJ considers time reasonably spent given difficulty or complexity", quote := "time reasonably spent in light of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "c/5", some 9⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "ALJ considers other factors bearing on value of services", quote := "Such other factors as may bear" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.6», "d", some 10⟩, rules := [{ kind := .permission, who := "Board", what := "reasonable cost of study, analysis, or test may be awarded", cond := ["charge within prevailing rate", "matter necessary for applicant case"], quote := "reasonable cost of any study, analysis" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s826_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.7», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "Board may increase attorney fees beyond $75 cap by rulemaking", cond := ["special factors warrant increase"], refs := [⟨UsLaw.Cfr.T49.«s826.6», "", none⟩], quote := "may also be increased beyond the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s826.7», "b", some 1⟩, rules := [{ kind := .right, who := "person", what := "person may file petition for rulemaking to increase maximum rate", quote := "person may file with the Board" },
+        { kind := .duty, who := "petitioner", what := "petition shall identify rate, proceedings, and full reasons", quote := "petition shall identify the rate the" },
+        { kind := .duty, who := "Board", what := "Board must respond to petition within 60 days after filing", when := "within 60 days after filing", quote := "Board will respond to the petition" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s826_8 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s826.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s826.8», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "award made against agency taking position not substantially justified", cond := ["applicant prevails over participating federal agency lacking substantial justification"], quote := "award shall be made against that" }] }],
+    worded := [none] }
+
+noncomputable def c_s830_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s830.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s830.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.1», "a", some 0⟩, rules := [{ kind := .effect, who := "Part 830", what := "rules apply to notification and reporting of aircraft occurrences", scope := "civil aircraft, certain public aircraft, foreign aircraft in US", quote := "Initial notification and later reporting of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.1», "b", some 1⟩, rules := [{ kind := .effect, who := "Part 830", what := "rules apply to preservation of aircraft wreckage, cargo, and records", scope := "civil and certain public aircraft accidents in US", quote := "Preservation of aircraft wreckage, mail, cargo" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s830_10 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s830.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s830.10», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "preserve aircraft wreckage, cargo, mail, and operation/maintenance records | until: Board takes custody or release is granted", refs := [⟨UsLaw.Cfr.T49.«s831.12», "b", some 1⟩], quote := "responsible for preserving to the extent possible" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.10», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "disturb or move aircraft wreckage, mail, or cargo | until: Board or authorized representative takes custody", exc := ["necessary to remove injured, protect wreckage, or protect public"], refs := [⟨UsLaw.Cfr.T49.«s830.10», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s830.10», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s830.10», "b/3", some 4⟩], quote := "may not be disturbed or moved except" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.10», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.10», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.10», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.10», "c", some 5⟩, rules := [{ kind := .duty, who := "person moving wreckage", what := "make sketches, descriptive notes, and photographs of original positions and condition", cond := ["necessary to move wreckage, mail, or cargo"], quote := "sketches, descriptive notes, and photographs shall" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.10», "d", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "retain all records, reports, internal documents, and memoranda | until: authorized by the Board to the contrary", quote := "shall retain all records, reports, internal documents" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s830_15 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s830.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s830.15», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "file report on Board Form 6120.1/2", when := "within 10 days after accident, or 7 missing", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "shall file a report on Board Form" },
+        { kind := .duty, who := "operator", what := "file incident report only as requested by authorized Board representative", cond := ["immediate notification required by § 830.5(a)"], refs := [⟨UsLaw.Cfr.T49.«s830.5», "a", some 0⟩], quote := "shall be filed only as requested by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.15», "b", some 1⟩, rules := [{ kind := .duty, who := "crewmember", what := "attach statement setting forth facts, conditions, and circumstances", when := "report submitted or as soon as physically able", quote := "shall attach a statement setting forth the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.15», "c", some 2⟩, rules := [{ kind := .procedure, who := "operator", what := "file any report with Board field office nearest accident or incident", quote := "shall file any report with the field" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s830_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s830.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s830.2», "", none⟩, rules := [{ kind := .definition, who := "Aircraft accident", what := "occurrence associated with aircraft operation causing death, serious injury, or substantial damage", refs := [⟨UsLaw.Cfr.T49.«s830.2», "1", some 0⟩, ⟨UsLaw.Cfr.T49.«s830.2», "2", some 1⟩], quote := "means an occurrence associated with the operation" },
+        { kind := .definition, who := "Civil aircraft", what := "any aircraft other than a public aircraft", quote := "means any aircraft other than a public" },
+        { kind := .definition, who := "Fatal injury", what := "injury which results in death within 30 days of accident", quote := "means any injury which results in death" },
+        { kind := .definition, who := "Incident", what := "occurrence other than accident associated with aircraft operation affecting flight safety", quote := "means an occurrence other than an accident" },
+        { kind := .definition, who := "Operator", what := "person who causes or authorizes the operation of an aircraft", quote := "means any person who causes or authorizes" },
+        { kind := .definition, who := "Public aircraft", what := "aircraft used only for US Government or leased/operated by qualifying government", quote := "means an aircraft used only for the" },
+        { kind := .definition, who := "Serious injury", what := "injury requiring hospitalization over 48 hours, fracture, severe damage, or burns", quote := "means any injury which:" },
+        { kind := .definition, who := "Substantial damage", what := "damage or failure adversely affecting structural strength, performance, or flight characteristics", quote := "means damage or failure which adversely affects" },
+        { kind := .definition, who := "Unmanned aircraft accident", what := "public or civil UAS occurrence between flight activation and mission deactivation", refs := [⟨UsLaw.Cfr.T49.«s830.2», "1", some 0⟩, ⟨UsLaw.Cfr.T49.«s830.2», "2", some 1⟩], quote := "means an occurrence associated with the operation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.2», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.2», "2", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s830_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s830.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "notify nearest NTSB office immediately by most expeditious means available", when := "qualifying accident or serious incident occurs", refs := [⟨UsLaw.Cfr.T49.«s830.5», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s830.5», "b", some 23⟩], quote := "shall immediately, and by the most expeditious" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Flight control system malfunction or failure", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Flight control system malfunction or failure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/2", some 2⟩, rules := [{ kind := .effect, who := "required flight crewmember inability to perform duties", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Inability of any required flight crewmember" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/3", some 3⟩, rules := [{ kind := .effect, who := "internal turbine engine component failure with uncontained debris", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Failure of any internal turbine engine" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/4", some 4⟩, rules := [{ kind := .effect, who := "in-flight fire", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "In-flight fire" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/5", some 5⟩, rules := [{ kind := .effect, who := "aircraft collision in flight", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Aircraft collision in flight" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/6", some 6⟩, rules := [{ kind := .effect, who := "non-aircraft property damage exceeding $25,000", what := "serious incident requiring immediate notification to NTSB", amt := "$25,000", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Damage to property, other than the aircraft" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/7/i", some 8⟩, rules := [{ kind := .effect, who := "large multiengine aircraft electrical system in-flight failure requiring emergency bus", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "In-flight failure of electrical systems which requires" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/7/ii", some 9⟩, rules := [{ kind := .effect, who := "large multiengine aircraft hydraulic system in-flight failure with sole reliance", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "In-flight failure of hydraulic systems that results" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/7/iii", some 10⟩, rules := [{ kind := .effect, who := "large multiengine aircraft sustained power loss of two or more engines", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Sustained loss of the power or thrust" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/7/iv", some 11⟩, rules := [{ kind := .effect, who := "large multiengine aircraft evacuation utilizing emergency egress system", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "An evacuation of an aircraft in which" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/8", some 12⟩, rules := [{ kind := .effect, who := "propeller blade release excluding release solely from ground contact", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Release of all or a portion of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/9", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/9/i", some 14⟩, rules := [{ kind := .effect, who := "complete loss of over 50 percent of EFIS cockpit displays", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Electronic Flight Instrument System (EFIS) displays" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/9/ii", some 15⟩, rules := [{ kind := .effect, who := "complete loss of over 50 percent of EICAS cockpit displays", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Engine Indication and Crew Alerting System (EICAS)" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/9/iii", some 16⟩, rules := [{ kind := .effect, who := "complete loss of over 50 percent of ECAM cockpit displays", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Electronic Centralized Aircraft Monitor (ECAM) displays" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/9/iv", some 17⟩, rules := [{ kind := .effect, who := "complete loss of over 50 percent of qualifying cockpit displays", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Other displays of this type, which generally" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/10", some 18⟩, rules := [{ kind := .effect, who := "ACAS resolution advisories necessary to avert collision under IFR", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Airborne Collision and Avoidance System (ACAS) resolution" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/11", some 19⟩, rules := [{ kind := .effect, who := "helicopter tail or main rotor blade damage requiring major repair", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Damage to helicopter tail or main rotor" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/12", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/12/i", some 21⟩, rules := [{ kind := .effect, who := "air carrier land airport taxiway, wrong runway, or off-runway landing/departure", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Lands or departs on a taxiway, incorrect" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "a/12/ii", some 22⟩, rules := [{ kind := .effect, who := "air carrier land airport runway incursion requiring immediate corrective action", what := "serious incident requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Experiences a runway incursion that requires the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.5», "b", some 23⟩, rules := [{ kind := .effect, who := "overdue aircraft believed to have been involved in an accident", what := "condition requiring immediate notification to NTSB", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "An aircraft is overdue and is believed" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s830_6 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s830.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s830.6», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.6», "a", some 0⟩, rules := [{ kind := .procedure, who := "notifier", what := "include type, nationality, and registration marks of aircraft", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Type, nationality, and registration marks of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.6», "b", some 1⟩, rules := [{ kind := .procedure, who := "notifier", what := "include name of owner and operator of aircraft", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Name of owner, and operator of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.6», "c", some 2⟩, rules := [{ kind := .procedure, who := "notifier", what := "include name of pilot-in-command", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Name of the pilot-in-command" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.6», "d", some 3⟩, rules := [{ kind := .procedure, who := "notifier", what := "include date and time of accident", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Date and time of the accident" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.6», "e", some 4⟩, rules := [{ kind := .procedure, who := "notifier", what := "include last point of departure and point of intended landing", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Last point of departure and point of intended" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.6», "f", some 5⟩, rules := [{ kind := .procedure, who := "notifier", what := "include position of aircraft with reference to easily defined geographical point", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Position of the aircraft with reference to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.6», "g", some 6⟩, rules := [{ kind := .procedure, who := "notifier", what := "include number of persons aboard, killed, and seriously injured", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Number of persons aboard, number killed, and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.6», "h", some 7⟩, rules := [{ kind := .procedure, who := "notifier", what := "include nature of accident, weather, and known extent of damage", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Nature of the accident, the weather and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s830.6», "h/i", some 8⟩, rules := [{ kind := .procedure, who := "notifier", what := "include description of explosives, radioactive materials, or dangerous articles carried", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "A description of any explosives, radioactive materials" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s831_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.1», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart provisions", what := "apply to all statutory NTSB investigations", exc := ["marine casualties under Subpart E, or specified otherwise"], quote := "apply to all NTSB investigations conducted under" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.1», "b", some 1⟩, rules := [{ kind := .effect, who := "accident", what := "includes accidents, collisions, crashes, derailments, explosions, incidents, mishaps, ruptures, or similar", quote := "Use of the term “accident” throughout this" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.1», "c", some 2⟩, rules := [{ kind := .definition, who := "IIC", what := "the NTSB investigator-in-charge", quote := "term “IIC” means the NTSB investigator-in-charge" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s831_10 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.10», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.10», "a", some 0⟩, rules := [{ kind := .power, who := "NTSB", what := "obtain copy of State or local autopsy report on deceased person", quote := "authorized to obtain, with or without reimbursement" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.10», "b", some 1⟩, rules := [{ kind := .power, who := "NTSB", what := "order autopsy or other postmortem tests related to accident investigation", quote := "may order an autopsy or other postmortem" },
+        { kind := .power, who := "IIC", what := "direct performance of autopsy or other postmortem test if necessary", quote := "may direct that an autopsy or other" },
+        { kind := .duty, who := "NTSB", what := "observe local laws protecting religious beliefs regarding autopsies", exc := ["inconsistent with needs of investigation"], quote := "Provisions of local law protecting religious beliefs" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s831_11 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "a/1", some 1⟩, rules := [{ kind := .power, who := "IIC", what := "designate entities to serve as parties in an investigation", quote := "IIC may designate one or more" },
+        { kind := .definition, who := "Party status", what := "limited to entities involved with suitable qualified technical personnel", quote := "Party status is limited to" },
+        { kind := .prohibition, who := "party organizations", what := "propose representatives with direct involvement in accident under investigation", scope := "to the extent practicable", quote := "may not be a person who" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "a/2", some 2⟩, rules := [{ kind := .right, who := "FAA", what := "participate in an NTSB investigation as a party", quote := "Except for the FAA, no entity" },
+        { kind := .prohibition, who := "non-FAA entities", what := "claim right to participate in NTSB investigation as party", exc := ["entity is the FAA"], quote := "no entity has a right to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Participants in an investigation", what := "follow all directions and instructions from NTSB representatives", quote := "must follow all directions and instructions" },
+        { kind := .power, who := "NTSB", what := "revoke or suspend party status", cond := ["party noncompliant, withholds information, or acts prejudicially"], quote := "Party status may be revoked or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "b/1", some 6⟩, rules := [{ kind := .prohibition, who := "party representative", what := "occupy legal position or represent claimants or insurers", refs := [⟨UsLaw.Cfr.T49.«s845.6», "", none⟩], quote := "no party representative may occupy a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "b/2", some 7⟩, rules := [{ kind := .penalty, who := "noncompliant party representative", what := "subject to sanctions, including loss of party status", quote := "may result in sanctions, including loss" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "c/1", some 9⟩, rules := [{ kind := .permission, who := "NTSB", what := "disclose names of party and representative in public docket", quote := "may be disclosed in documents the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "c/2", some 10⟩, rules := [{ kind := .permission, who := "NTSB", what := "share proprietary or confidential information with other parties", quote := "NTSB may share information considered proprietary" },
+        { kind := .duty, who := "NTSB", what := "preserve confidentiality of shared information to greatest extent possible", quote := "will preserve the confidentiality of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "c/3", some 11⟩, rules := [{ kind := .duty, who := "NTSB", what := "de-identify source of voluntarily submitted safety information when sharing", refs := [⟨UsLaw.Cfr.T49.«s831.6», "d", some 3⟩], quote := "will de-identify the source of such" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "d", some 12⟩, rules := [{ kind := .duty, who := "non-Federal party representatives", what := "sign Statement of Party Representatives upon acceptance of party status", exc := ["representative of another Federal agency"], quote := "all party representatives must sign the" },
+        { kind := .penalty, who := "non-Federal party representatives", what := "sanctions including loss of party status for failure to timely sign", quote := "Failure to timely sign the statement" },
+        { kind := .duty, who := "NTSB", what := "provide notice of responsibilities and limitations to other Federal agency representatives", quote := "will be provided notice of and" },
+        { kind := .duty, who := "other Federal agency representatives", what := "comply with responsibilities and limitations set forth in agreement", quote := "must comply with the responsibilities and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "e/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "e/1/i", some 15⟩, rules := [{ kind := .duty, who := "reviewing party", what := "inform IIC of nature of internal review", quote := "Inform the IIC of the nature" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "e/1/ii", some 16⟩, rules := [{ kind := .duty, who := "reviewing party", what := "provide IIC with findings from internal review", quote := "Provide the IIC with the findings" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "e/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "e/2/i", some 18⟩, rules := [{ kind := .duty, who := "submitting party", what := "inform IIC that review contains privileged information", cond := ["findings contain privileged information"], quote := "submitting party must inform the IIC" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "e/2/ii", some 19⟩, rules := [{ kind := .duty, who := "submitting party", what := "identify privileged content at time of submission to IIC", cond := ["findings contain privileged information"], quote := "submitting party must identify the privileged" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "e/2/iii", some 20⟩, rules := [{ kind := .duty, who := "NTSB", what := "review information for relevancy and determine if public disclosure necessary", cond := ["informed that privileged information is being submitted"], quote := "NTSB must, if informed that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "e/3", some 21⟩, rules := [{ kind := .power, who := "NTSB", what := "use protections described in section 831.6 to protect findings", refs := [⟨UsLaw.Cfr.T49.«s831.6», "", none⟩], quote := "NTSB may use the protections described" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.11», "e/4", some 22⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s831_12 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.12», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "access wreckage, records, mail, or cargo without IIC authorization", quote := "Only persons authorized by the NTSB" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.12», "b", some 1⟩, rules := [{ kind := .duty, who := "NTSB", what := "release wreckage, records, mail, and cargo when no further need", quote := "will be released when the NTSB" },
+        { kind := .duty, who := "recipients of released wreckage", what := "sign acknowledgement of release provided by NTSB", quote := "Recipients of released wreckage must sign" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s831_13 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "a", some 0⟩, rules := [{ kind := .other, who := "§", what := "section applies to specified accident information, investigation records, and status", quote := "This section applies to:" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "b", some 4⟩, rules := [{ kind := .duty, who := "participating person or organization", what := "promptly provide all described investigative information to NTSB", exc := ["NTSB authorizes party to retain information"], refs := [⟨UsLaw.Cfr.T49.«s831.13», "a", some 0⟩], quote := "must be promptly provided to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "c", some 5⟩, rules := [{ kind := .prohibition, who := "parties", what := "release information obtained during investigation prior to NTSB public release", exc := ["release is consistent with specified criteria"], quote := "Parties are prohibited from releasing information" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "c/1/i", some 7⟩, rules := [{ kind := .other, who := "information released at scene", what := "limited to factual information concerning accident released with IIC", quote := "limited to factual information concerning the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "c/1/ii", some 8⟩, rules := [{ kind := .duty, who := "Board Member present at scene", what := "act as official spokesperson for NTSB releasing information at scene", quote := "Will be made by the Board" },
+        { kind := .permission, who := "IIC or OSRC representatives", what := "release information to media, family members, and elected officials", quote := "may release information to media representatives" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "c/2", some 9⟩, rules := [{ kind := .effect, who := "NTSB scene release", what := "does not authorize any party to comment publicly during investigation", refs := [⟨UsLaw.Cfr.T49.«s831.13», "a/1", some 1⟩], quote := "does not authorize any party to" },
+        { kind := .prohibition, who := "party", what := "disseminate factual information except as provided in this section", quote := "Any dissemination of factual information by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "c/3", some 10⟩, rules := [{ kind := .permission, who := "party", what := "disseminate investigation information internally to individuals with need to know", quote := "party may disseminate information related to" },
+        { kind := .duty, who := "party", what := "inform IIC of planned safety improvement timely before implementation", cond := ["internal release results in planned safety improvement"], quote := "party must inform the IIC of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "c/4", some 11⟩, rules := [{ kind := .prohibition, who := "party", what := "release factual information without prior approval by IIC", refs := [⟨UsLaw.Cfr.T49.«s831.13», "c/3", some 10⟩], quote := "must be approved by the IIC" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "c/4/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "c/4/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "c/4/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.13», "d", some 15⟩, rules := [{ kind := .prohibition, who := "any person", what := "release recordings or transcripts from certain recorders contrary to statutory limits", refs := [⟨UsLaw.Usc.T49.«s1114», "c", some 11⟩, ⟨UsLaw.Usc.T49.«s1114», "d", some 17⟩], quote := "may be made only in accordance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s831_14 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.14», "a", some 0⟩, rules := [{ kind := .permission, who := "designated party", what := "submit written proposed findings, probable cause, and safety recommendations", refs := [⟨UsLaw.Cfr.T49.«s831.11», "", none⟩], quote := "may submit to the NTSB written" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.14», "b", some 1⟩, rules := [{ kind := .duty, who := "IIC", what := "inform parties when submissions are due", quote := "IIC will inform parties when submissions" },
+        { kind := .duty, who := "submitting party", what := "ensure all written submissions are received by IIC by due date", quote := "All written submissions must be received" },
+        { kind := .duty, who := "IIC", what := "set due date prior to Federal Register publication date", cond := ["there is a Board meeting"], quote := "due date will be set prior" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s831_15 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.15», "", none⟩, rules := [{ kind := .power, who := "NTSB", what := "assess civil penalty pursuant to 49 U.S.C. 1155(a)", exc := ["armed forces member or DOD employee performing official duties"], amt := "max $2,111", refs := [⟨UsLaw.Usc.T49.«s1132», "", none⟩, ⟨UsLaw.Usc.T49.«s1134», "b", some 3⟩, ⟨UsLaw.Usc.T49.«s1134», "f/1", some 12⟩, ⟨UsLaw.Usc.T49.«s1136», "g", some 25⟩, ⟨UsLaw.Usc.T49.«s1155», "a", some 0⟩], quote := "NTSB may assess a civil penalty" }] }],
+    worded := [none] }
+
+noncomputable def c_s831_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.2», "a", some 0⟩, rules := [{ kind := .duty, who := "NTSB", what := "investigate aviation accidents described in subpart B", quote := "Aviation accidents as described in subpart B" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.2», "b", some 1⟩, rules := [{ kind := .duty, who := "NTSB", what := "investigate highway accidents described in subpart C", quote := "Highway accidents as described in subpart C" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.2», "c", some 2⟩, rules := [{ kind := .duty, who := "NTSB", what := "investigate railroad, pipeline, and hazardous materials accidents described in subpart D", quote := "Railroad, pipeline, and hazardous materials accidents as" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.2», "d", some 3⟩, rules := [{ kind := .duty, who := "NTSB", what := "investigate catastrophic, recurring, or statutory intent transportation accidents", quote := "Any accident that occurs in connection with" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s831_20 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.20», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.20», "a/1", some 1⟩, rules := [{ kind := .power, who := "NTSB", what := "investigate civil aircraft accidents in US or international waters", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.20», "a/2", some 2⟩, rules := [{ kind := .power, who := "NTSB", what := "investigate public aircraft accidents except armed forces or intelligence aircraft", refs := [⟨UsLaw.Usc.T49.«s40102», "a/41", some 76⟩], quote := "Each accident involving a public aircraft" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.20», "a/3", some 3⟩, rules := [{ kind := .power, who := "NTSB", what := "investigate military aircraft accidents involving civil or certain public aircraft", cond := ["with participation of appropriate military authorities"], refs := [⟨UsLaw.Cfr.T49.«s831.20», "a/2", some 2⟩], quote := "With the participation of appropriate military" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.20», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.20», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.20», "b", some 6⟩, rules := [{ kind := .power, who := "credentialed NTSB employee", what := "examine or test involved aircraft, engine, propeller, appliance, or property", refs := [⟨UsLaw.Cfr.T49.«s831.9», "", none⟩], quote := "authorized to examine or test any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s831_21 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.21», "a", some 0⟩, rules := [{ kind := .duty, who := "NTSB", what := "provide for FAA Administrator participation in aircraft accident investigation", when := "participation necessary to carry out Administrator powers", refs := [⟨UsLaw.Usc.T49.«s1132», "c", some 6⟩], quote := "NTSB will provide for the participation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.21», "b", some 1⟩, rules := [{ kind := .other, who := "§", what := "statute provides for appropriate participation by other US entities", refs := [⟨UsLaw.Usc.T49.«s1131», "a/2", some 17⟩], quote := "provides for the appropriate participation by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.21», "c/1", some 3⟩, rules := [{ kind := .effect, who := "FAA and other Federal agency parties", what := "have same rights, privileges, and limitations as other parties", quote := "accorded the same rights and privileges" },
+        { kind := .duty, who := "FAA and other Federal agency parties", what := "timely share with NTSB information developed under investigative authority", quote := "duty to timely share with the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.21», "c/2", some 4⟩, rules := [{ kind := .permission, who := "FAA or other Federal agency", what := "obtain information directly from party to accident under NTSB investigation", quote := "may obtain information directly from a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.21», "c/3", some 5⟩, rules := [{ kind := .duty, who := "other Federal agency", what := "timely share information obtained with NTSB", quote := "Information obtained by another Federal agency" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.21», "c/4", some 6⟩, rules := [{ kind := .duty, who := "other Federal agency", what := "coordinate investigative activities to not interfere with NTSB investigation", quote := "must be coordinated to ensure that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.21», "c/5", some 7⟩, rules := [{ kind := .prohibition, who := "NTSB and Federal agencies", what := "consider NTSB aviation accident investigation a joint investigation", quote := "Under no circumstances may an NTSB" },
+        { kind := .power, who := "NTSB", what := "decide what information to include in public docket", quote := "Decisions about what information to include" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.21», "c/6", some 8⟩, rules := [{ kind := .right, who := "NTSB", what := "determine probable cause of an accident exclusively", quote := "determining the probable cause of an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.21», "d", some 9⟩, rules := [{ kind := .power, who := "designated FAA employee", what := "exercise same authority as NTSB investigator when conducting activities", cond := ["designated to act by NTSB IIC"], quote := "has the same authority as an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.21», "e", some 10⟩, rules := [{ kind := .other, who := "§", what := "section does not inhibit FAA fulfilling statutory requirements or collecting data", refs := [⟨UsLaw.Cfr.T49.«s831.5», "", none⟩], quote := "Nothing in this section may be" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s831_22 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.22», "a/1", some 1⟩, rules := [{ kind := .other, who := "§", what := "Annex 13 contains standards for international civil aviation investigations", quote := "Annex 13 to the Convention on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.22», "a/2", some 2⟩, rules := [{ kind := .other, who := "§", what := "state of occurrence is responsible for investigation under Annex 13", quote := "state of occurrence of an accident" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.22», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.22», "b/1", some 4⟩, rules := [{ kind := .duty, who := "NTSB", what := "fulfill US obligations under Annex 13 in coordination with State", quote := "agency that fulfills the obligations of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.22», "b/2", some 5⟩, rules := [{ kind := .duty, who := "NTSB", what := "participate as accredited representative when accident involves qualifying civil aircraft", quote := "Participates in the investigation as the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.22», "b/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.22», "b/2/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.22», "b/2/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.22», "b/2/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.22», "c", some 10⟩, rules := [{ kind := .power, who := "NTSB", what := "appoint one or more technical advisers under NTSB direction", when := "designated accredited representative in international investigation", quote := "NTSB may elect to receive assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.22», "c/1", some 11⟩, rules := [{ kind := .duty, who := "technical advisers", what := "work at direction and supervision of NTSB accredited representative", quote := "Work at the direction and under" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.22», "c/2", some 12⟩, rules := [{ kind := .duty, who := "technical advisers", what := "comply with section 831.13 provisions", refs := [⟨UsLaw.Cfr.T49.«s831.13», "", none⟩], quote := "subject to the provisions of § 831.13" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.22», "d", some 13⟩, rules := [{ kind := .duty, who := "NTSB", what := "participate in investigation pursuant to US-foreign agreement", cond := ["foreign state non-signatory or aircraft non-civil"], quote := "NTSB will participate in the investigation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.22», "e", some 14⟩, rules := [{ kind := .effect, who := "NTSB", what := "disclosure of foreign investigation records is limited by statute and regulation", refs := [⟨UsLaw.Usc.T49.«s1114», "f", some 33⟩, ⟨UsLaw.Cfr.T49.«s831.6», "", none⟩], quote := "disclosure of records of a foreign" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s831_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.3», "", none⟩, rules := [{ kind := .power, who := "Directors of specified NTSB Offices", what := "order an investigation into any transportation accident", refs := [⟨UsLaw.Cfr.T49.«s831.2», "", none⟩], quote := "may order an investigation into any transportation" }] }],
+    worded := [none] }
+
+noncomputable def c_s831_30 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.30», "a", some 0⟩, rules := [{ kind := .duty, who := "NTSB", what := "investigate selected highway accidents in cooperation with state or local authorities", quote := "responsible for the investigation of selected" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.30», "b", some 1⟩, rules := [{ kind := .power, who := "credentialed NTSB employee", what := "examine or test any vehicle, equipment, or contents involved", refs := [⟨UsLaw.Cfr.T49.«s831.9», "", none⟩], quote := "authorized to examine or test any" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.30», "b/1", some 2⟩, rules := [{ kind := .duty, who := "credentialed NTSB employee", what := "conduct examination without interfering with transportation services", scope := "to the extent practicable", quote := "not interfere with or obstruct the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.30», "b/2", some 3⟩, rules := [{ kind := .duty, who := "credentialed NTSB employee", what := "conduct examination preserving evidence in cooperation with owner or operator", quote := "manner that preserves evidence relating to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.30», "c", some 4⟩, rules := [{ kind := .duty, who := "Federal, state, or local agency", what := "provide results of its highway accident investigation to NTSB", cond := ["investigating same accident NTSB is investigating"], quote := "shall provide the results of its" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s831_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.4», "a", some 0⟩, rules := [{ kind := .duty, who := "NTSB", what := "conduct investigations to determine facts, circumstances, and probable causes", quote := "conducts investigations, or has them conducted, to" },
+        { kind := .duty, who := "NTSB", what := "report on facts and circumstances of investigated accidents", quote := "is required to report on the facts" },
+        { kind := .procedure, who := "NTSB", what := "monitor, assess facts, and notify anticipated affected persons of response", quote := "begins an investigation by monitoring the situation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.4», "b", some 1⟩, rules := [{ kind := .effect, who := "investigation products", what := "may include reports, briefs, factual records, and safety recommendations", quote := "An investigation may result in a report" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.4», "c", some 2⟩, rules := [{ kind := .effect, who := "NTSB investigations", what := "are fact-finding proceedings exempt from APA, determining no rights or blame", quote := "are fact-finding proceedings with no adverse parties" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s831_40 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.40», "a/1", some 1⟩, rules := [{ kind := .duty, who := "NTSB", what := "investigate qualifying railroad accidents, collisions, derailments, and releases", quote := "responsible for the investigation of railroad" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.40», "a/2", some 2⟩, rules := [{ kind := .duty, who := "NTSB", what := "investigate qualifying pipeline accidents, explosions, incidents, and ruptures", exc := ["pipelines only carry water or sewage"], quote := "responsible for the investigation of pipeline" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.40», "a/3", some 3⟩, rules := [{ kind := .duty, who := "NTSB", what := "evaluate adequacy of hazardous materials safeguards, procedures, and Federal performance", quote := "responsible for evaluating the adequacy of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.40», "b", some 4⟩, rules := [{ kind := .power, who := "credentialed NTSB employee", what := "examine or test rolling stock, track, or pipeline components", refs := [⟨UsLaw.Cfr.T49.«s831.9», "", none⟩], quote := "authorized to examine or test any" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.40», "b/1", some 5⟩, rules := [{ kind := .duty, who := "credentialed NTSB employee", what := "conduct examination without interfering with transportation services", scope := "to the extent practicable", quote := "not interfere with or obstruct the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.40», "b/2", some 6⟩, rules := [{ kind := .duty, who := "credentialed NTSB employee", what := "conduct examination preserving evidence consistent with investigation needs", quote := "manner that preserves evidence relating to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s831_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.5», "a/1", some 1⟩, rules := [{ kind := .effect, who := "NTSB investigation", what := "has priority over any investigation conducted by another Federal agency", exc := ["suspected criminal actions under 49 U.S.C. 1131(a)(2)(B) and (C)"], quote := "has priority over any investigation conducted by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "NTSB", what := "provide for appropriate participation by other Federal agencies", quote := "will provide for appropriate participation by other" },
+        { kind := .prohibition, who := "other Federal agencies", what := "participate in the NTSB's probable cause determination", quote := "may not participate in the NTSB's" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.5», "a/3", some 3⟩, rules := [{ kind := .right, who := "NTSB", what := "first right to access wreckage, information, resources, and interview witnesses", quote := "has first right to access wreckage, information" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.5», "a/4", some 4⟩, rules := [{ kind := .power, who := "NTSB", what := "exclusive authority to decide timing and manner of testing evidence", refs := [⟨UsLaw.Cfr.T49.«s831.9», "c", some 11⟩], quote := "has exclusive authority to decide when and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.5», "a/5", some 5⟩, rules := [{ kind := .duty, who := "NTSB and other Federal agencies", what := "exchange information obtained or developed about accident in timely manner", quote := "will exchange information obtained or developed about" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.5», "a/6", some 6⟩, rules := [{ kind := .effect, who := "NTSB", what := "recognizes incident command systems and does not act as first responder", quote := "recognizes the role of incident command systems" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.5», "a/6/i", some 7⟩, rules := [{ kind := .duty, who := "NTSB IIC or designee", what := "participate in incident command system to coordinate investigative needs", quote := "will participate in the incident command system" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.5», "a/6/ii", some 8⟩, rules := [{ kind := .permission, who := "NTSB", what := "collect information and evidence reasonably without interfering with operations", quote := "may collect information and evidence from the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.5», "b/1", some 10⟩, rules := [{ kind := .effect, who := "Federal agency authority", what := "is not limited to investigate accidents or obtain information under law", quote := "Nothing in this section limits the authority" },
+        { kind := .prohibition, who := "other Federal agencies", what := "participate in NTSB probable cause determination", quote := "will not participate in the NTSB's probable" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.5», "b/2", some 11⟩, rules := [{ kind := .prohibition, who := "state and local agencies", what := "participate in NTSB probable cause determination", quote := "These agencies will not participate in the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.5», "b/3", some 12⟩, rules := [{ kind := .permission, who := "NTSB", what := "request accident investigation results from Federal agency for safety improvements", exc := ["highway investigations described in § 831.30"], refs := [⟨UsLaw.Cfr.T49.«s831.30», "", none⟩], quote := "may request that a Federal agency provide" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12] }
+
+noncomputable def c_s831_50 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.50», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart regulations", what := "apply when NTSB leads marine or major marine casualty investigation", quote := "regulations in this subpart apply when" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.50», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.50», "b/1", some 2⟩, rules := [{ kind := .effect, who := "subpart regulations", what := "apply if NTSB leads investigative activity upon USCG assistance request", quote := "NTSB is leading an associated investigative" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.50», "b/2", some 3⟩, rules := [{ kind := .effect, who := "subpart regulations", what := "apply if NTSB collects, tests, or analyzes additional evidence", cond := ["upon coordination with USCG"], quote := "NTSB elects to collect, test" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s831_51 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.51», "", none⟩, rules := [{ kind := .definition, who := "IIC", what := "NTSB investigator-in-charge", quote := "IIC means the NTSB investigator-in-charge" },
+        { kind := .definition, who := "Investigative activity", what := "activity performed by or under NTSB direction during USCG-led casualty investigation", quote := "Investigative activity means an activity performed" },
+        { kind := .definition, who := "Major marine casualty", what := "definition in joint regulations at 49 CFR 850.5(e) and 46 CFR 4.40-5(d)", refs := [⟨UsLaw.Cfr.T49.«s850.5», "e", some 4⟩, ⟨UsLaw.Cfr.T46.«s4.40-5», "d", some 3⟩], quote := "Major marine casualty is defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.51», "1", some 0⟩, rules := [{ kind := .definition, who := "Marine casualty", what := "any casualty, accident or event described in 46 CFR 4.03-1", refs := [⟨UsLaw.Cfr.T46.«s4.03-1», "", none⟩], quote := "Any casualty, accident or event described" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.51», "2", some 1⟩, rules := [{ kind := .definition, who := "Marine casualty", what := "occurrence resulting in vessel abandonment", quote := "occurrence that results in an abandonment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.51», "3", some 2⟩, rules := [{ kind := .definition, who := "Marine casualty", what := "other marine occurrence determined to require investigation by NTSB or USCG", quote := "Other marine occurrences that the NTSB" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s831_52 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.52», "a", some 0⟩, rules := [{ kind := .power, who := "NTSB", what := "conduct investigation of major marine casualty or marine casualty", quote := "may conduct an investigation of a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.52», "b", some 1⟩, rules := [{ kind := .other, who := "§", what := "part not construed to conflict with joint regulations in part 850", refs := [⟨UsLaw.Usc.T49.«s1131», "a/1/E", some 12⟩], quote := "Nothing in this part may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.52», "c", some 2⟩, rules := [{ kind := .power, who := "NTSB", what := "perform separate activities in USCG-led investigation", quote := "NTSB may perform separate activities in" },
+        { kind := .duty, who := "NTSB and USCG", what := "coordinate to avoid duplicating work or hindering investigation progress", quote := "NTSB and USCG will coordinate" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.52», "d", some 3⟩, rules := [{ kind := .duty, who := "NTSB", what := "investigate other accidents including certain marine, boating, and hazardous materials", refs := [⟨UsLaw.Usc.T49.«s1131», "a/1/F", some 13⟩], quote := "NTSB is responsible for the investigation" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s831_53 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.53», "", none⟩, rules := [{ kind := .power, who := "Director, Office of Marine Safety", what := "order investigation into major marine casualty or marine casualty", refs := [⟨UsLaw.Cfr.T49.«s831.52», "", none⟩], quote := "may order an investigation into any" }] }],
+    worded := [none] }
+
+noncomputable def c_s831_54 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.54», "a", some 0⟩, rules := [{ kind := .purpose, who := "NTSB", what := "determine facts, circumstances, probable causes, and issue recommendations for casualties", quote := "conducts investigations, or has them conducted" },
+        { kind := .duty, who := "NTSB", what := "report on facts and circumstances of investigated marine casualties", quote := "required to report on the facts" },
+        { kind := .procedure, who := "NTSB", what := "assess casualty situations and notify anticipated affected persons of response", quote := "begins an investigation by monitoring casualty" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.54», "b", some 1⟩, rules := [{ kind := .other, who := "§", what := "investigation may result in report, brief, records, recommendations, or information", quote := "investigation may result in a report" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.54», "c", some 2⟩, rules := [{ kind := .effect, who := "NTSB investigations", what := "are fact-finding non-adjudicatory proceedings not subject to APA", refs := [⟨UsLaw.Usc.T5.«s551», "", none⟩], quote := "proceedings are not subject to the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s831_55 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.55», "a/1", some 1⟩, rules := [{ kind := .duty, who := "NTSB", what := "conduct marine investigations pursuant to statute and part 850", refs := [⟨UsLaw.Usc.T49.«s1131», "a/1/E", some 12⟩, ⟨UsLaw.Usc.T49.«s1131», "a/1/F", some 13⟩], quote := "conducts marine casualty and major marine" },
+        { kind := .duty, who := "NTSB and USCG", what := "work together to collect evidence related to marine casualties", quote := "NTSB and USCG work together" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.55», "a/2", some 2⟩, rules := [{ kind := .duty, who := "NTSB and USCG", what := "coordinate to avoid duplicative efforts to maximum extent practicable", quote := "coordinate to avoid duplicative efforts to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.55», "a/3", some 3⟩, rules := [{ kind := .duty, who := "NTSB", what := "independently analyze evidence and determine probable cause of casualties", quote := "independently analyzes the evidence and determines" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.55», "b/1", some 5⟩, rules := [{ kind := .right, who := "NTSB", what := "prioritize its investigation over investigation by another Federal agency", exc := ["suspected criminal actions under 49 U.S.C. 1131(a)(2)(B) and (C)"], refs := [⟨UsLaw.Usc.T49.«s1131», "a/2/B", some 19⟩, ⟨UsLaw.Usc.T49.«s1131», "a/2/C", some 20⟩], quote := "has priority over any investigation conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.55», "b/2", some 6⟩, rules := [{ kind := .duty, who := "NTSB", what := "provide for appropriate participation by other Federal agencies", quote := "will provide for appropriate participation by" },
+        { kind := .prohibition, who := "other Federal agencies", what := "participate in NTSB probable cause determination", quote := "agencies may not participate in the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.55», "b/3", some 7⟩, rules := [{ kind := .right, who := "NTSB", what := "first right to access evidence, resources, and interview pertinent witnesses", quote := "has first right to access wreckage" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.55», "b/4", some 8⟩, rules := [{ kind := .duty, who := "NTSB and other Federal agencies", what := "exchange investigative information in a timely manner", quote := "will exchange information obtained or developed" },
+        { kind := .permission, who := "NTSB", what := "share factual information with other agencies", quote := "Nothing in this section prohibits the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.55», "c", some 9⟩, rules := [{ kind := .power, who := "NTSB", what := "determine exclusively when and how evidence testing and examination occur", refs := [⟨UsLaw.Cfr.T49.«s831.59», "c", some 10⟩], quote := "exclusive authority to determine when and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.55», "d", some 10⟩, rules := [{ kind := .power, who := "NTSB", what := "take possession of records, wreckage, or information necessary for investigation", quote := "may take possession of records, wreckage" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.55», "e/1", some 12⟩, rules := [{ kind := .other, who := "§", what := "section does not impair other Federal agency authority to investigate", quote := "Nothing in this section impairs the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.55», "f/1", some 14⟩, rules := [{ kind := .other, who := "NTSB", what := "does not assume role of first responder agency", quote := "does not assume the role of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.55», "f/2", some 15⟩, rules := [{ kind := .duty, who := "NTSB IIC or designee", what := "participate in incident command system to coordinate preservation and collection", quote := "will participate in the incident command" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.55», "f/3", some 16⟩, rules := [{ kind := .duty, who := "NTSB IIC or designee", what := "coordinate with Coast Guard Investigation Officer regarding investigative needs", quote := "will coordinate with the Coast Guard" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.55», "f/4", some 17⟩, rules := [{ kind := .permission, who := "NTSB", what := "collect information and evidence without interfering with incident command operations", quote := "NTSB may collect information and evidence" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s831_56 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.56», "a", some 0⟩, rules := [{ kind := .effect, who := "§ 831.56", what := "applies to information NTSB receives subject to specified disclosure acts", refs := [⟨UsLaw.Usc.T18.«s1905», "", none⟩, ⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.56», "b", some 1⟩, rules := [{ kind := .power, who := "NTSB", what := "may disclose confidential commercial information", cond := ["disclosure supports key finding, safety recommendation, or probable cause"], refs := [⟨UsLaw.Usc.T49.«s1114», "b", some 3⟩, ⟨UsLaw.Usc.T18.«s1905», "", none⟩, ⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.56», "c", some 2⟩, rules := [{ kind := .duty, who := "submitter", what := "must identify trade secret or confidential commercial information on each page", refs := [⟨UsLaw.Usc.T18.«s1905», "", none⟩, ⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" },
+        { kind := .duty, who := "NTSB", what := "must provide submitter opportunity to comment on contemplated disclosure", refs := [⟨UsLaw.Usc.T49.«s1114», "b", some 3⟩], quote := "" },
+        { kind := .duty, who := "NTSB", what := "must provide at least 10 days notice before disclosing information", when := "deciding to disclose pursuant to 49 U.S.C. 1114(b) or 5 U.S.C. 552", refs := [⟨UsLaw.Usc.T49.«s1114», "b", some 3⟩, ⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.56», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "NTSB", what := "must not disclose voluntarily submitted safety-related information", cond := ["not related to investigation authority", "disclosure might inhibit voluntary provision"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.56», "d/2", some 5⟩, rules := [{ kind := .duty, who := "NTSB", what := "must review voluntarily provided safety information for confidential content", quote := "" },
+        { kind := .duty, who := "NTSB", what := "must de-identify or anonymize referenced confidential content", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.56», "e", some 6⟩, rules := [{ kind := .permission, who := "any person", what := "may make written objection to public disclosure of other information", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" },
+        { kind := .power, who := "Board", what := "may order information withheld from public disclosure", cond := ["exempt under FOIA", "release not in public interest"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
+
+noncomputable def c_s831_57 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.57», "a", some 0⟩, rules := [{ kind := .right, who := "interviewed person", what := "is entitled to be accompanied by no more than one representative", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.57», "a/1", some 1⟩, rules := [{ kind := .permission, who := "representative", what := "may be an attorney", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.57», "a/2", some 2⟩, rules := [{ kind := .permission, who := "representative", what := "may provide support and counsel to witness", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.57», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "representative", what := "must not supplement witness testimony", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.57», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "representative", what := "must not advocate for interests of witness other affiliations", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.57», "b", some 5⟩, rules := [{ kind := .power, who := "investigator", what := "may take necessary action to ensure representative compliance and prevent disruption", refs := [⟨UsLaw.Cfr.T49.«s831.57», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s831_58 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.58»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.58», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.58», "a/1", some 1⟩, rules := [{ kind := .power, who := "IIC", what := "may organize, conduct, control, and manage field phase of investigation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.58», "a/2", some 2⟩, rules := [{ kind := .power, who := "IIC", what := "may coordinate resources and direct all persons in on-site investigation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.58», "a/3", some 3⟩, rules := [{ kind := .power, who := "IIC", what := "may work with other Federal agencies participating in investigation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.58», "a/4", some 4⟩, rules := [{ kind := .power, who := "IIC", what := "may work with USCG to prevent duplicative work", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.58», "a/5", some 5⟩, rules := [{ kind := .power, who := "IIC", what := "may continue management responsibilities through all phases including report adoption", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s831_59 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.59»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.59», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.59», "a/1", some 1⟩, rules := [{ kind := .power, who := "NTSB investigator", what := "may conduct hearings", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.59», "a/2", some 2⟩, rules := [{ kind := .power, who := "NTSB investigator", what := "may administer oaths", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.59», "a/3", some 3⟩, rules := [{ kind := .power, who := "NTSB investigator", what := "may require production of evidence and witnesses by subpoena or otherwise", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.59», "a/4", some 4⟩, rules := [{ kind := .power, who := "NTSB investigator", what := "may enter casualty property or wreckage location and conduct complete investigation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.59», "a/5", some 5⟩, rules := [{ kind := .power, who := "NTSB investigator", what := "may inspect, photograph, or copy records, information, and correspondence", refs := [⟨UsLaw.Cfr.T49.«s831.59», "b/2", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.59», "a/6", some 6⟩, rules := [{ kind := .power, who := "NTSB investigator", what := "may question any person having relevant knowledge", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.59», "b", some 7⟩, rules := [{ kind := .power, who := "NTSB", what := "may issue enforceable subpoena to obtain testimony or evidence", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.59», "b/1", some 8⟩, rules := [{ kind := .power, who := "NTSB", what := "subpoena authority includes access to medical records and specimens", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.59», "b/2", some 9⟩, rules := [{ kind := .effect, who := "NTSB", what := "is a public health authority under HIPAA regulations", refs := [⟨UsLaw.Cfr.T45.«s164.501», "", none⟩], quote := "" },
+        { kind := .power, who := "NTSB", what := "may issue subpoena to gain access to protected health information", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.59», "c", some 10⟩, rules := [{ kind := .power, who := "NTSB", what := "has exclusive authority to decide evidence testing, data extraction, and examination", refs := [⟨UsLaw.Usc.T49.«s1134», "d", some 9⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s831_6 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.6», "a", some 0⟩, rules := [{ kind := .effect, who := "section provisions", what := "apply to NTSB information subject to Trade Secrets Act or FOIA", quote := "applies to information the NTSB receives from" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.6», "b", some 1⟩, rules := [{ kind := .power, who := "NTSB", what := "disclose confidential commercial information when necessary for findings, recommendations, or cause", quote := "authorized by 49 U.S.C. 1114(b) to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.6», "c", some 2⟩, rules := [{ kind := .procedure, who := "submitter", what := "identify trade secret or confidential commercial information on each page", quote := "must be so identified by the submitter" },
+        { kind := .duty, who := "NTSB", what := "provide submitter opportunity to comment and 10 days advance notice", when := "contemplating disclosure under 49 U.S.C. 1114(b) or FOIA", quote := "will provide at least 10 days'" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.6», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "NTSB", what := "disclose voluntarily submitted safety information unrelated to authority", cond := ["disclosure might inhibit voluntary provision of information"], quote := "will not disclose safety-related information voluntarily" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.6», "d/2", some 5⟩, rules := [{ kind := .duty, who := "NTSB", what := "review voluntary safety submissions and de-identify confidential content in products", quote := "will review voluntarily provided safety information for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.6», "e", some 6⟩, rules := [{ kind := .right, who := "person", what := "make written objection to public disclosure of other information", quote := "may make written objection to the public" },
+        { kind := .power, who := "NTSB", what := "withhold information from public disclosure under FOIA exemption", cond := ["release is not in public interest"], quote := "may order such information withheld from public" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
+
+noncomputable def c_s831_60 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.60», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.60», "a", some 0⟩, rules := [{ kind := .power, who := "NTSB", what := "may obtain copy of state or local autopsy report", when := "person dies resulting from marine casualty in NTSB jurisdiction", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.60», "b", some 1⟩, rules := [{ kind := .power, who := "NTSB", what := "may order autopsy or postmortem tests of any person", when := "related to investigation of marine casualty", quote := "" },
+        { kind := .power, who := "IIC", what := "may direct that autopsy or other test be performed", cond := ["necessary for investigation"], quote := "" },
+        { kind := .duty, who := "NTSB", what := "must observe local religious belief laws regarding autopsies to extent consistent", quote := "" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s831_61 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "a/1", some 1⟩, rules := [{ kind := .power, who := "IIC", what := "may designate one or more entities as parties in investigation", quote := "" },
+        { kind := .duty, who := "NTSB", what := "must provide USCG opportunity to participate in investigations and activities", quote := "" },
+        { kind := .effect, who := "party status", what := "is limited to qualifying involved entities able to provide qualified personnel", quote := "" },
+        { kind := .prohibition, who := "party organizations", what := "must not propose representative who had direct involvement in casualty", exc := ["practicable"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "a/2", some 2⟩, rules := [{ kind := .right, who := "USCG", what := "has exclusive right among entities to participate as party", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "a/3", some 3⟩, rules := [{ kind := .duty, who := "participants", what := "must respond to direction from NTSB representatives", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "a/4/i", some 5⟩, rules := [{ kind := .prohibition, who := "party representative", what := "must not occupy a legal position", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "a/4/ii", some 6⟩, rules := [{ kind := .prohibition, who := "party representative", what := "must not represent claimants or insurers", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "a/5", some 7⟩, rules := [{ kind := .power, who := "NTSB", what := "may revoke or suspend party status or impose sanctions", refs := [⟨UsLaw.Cfr.T49.«s831.61», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s831.61», "a/4", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "b/1", some 9⟩, rules := [{ kind := .permission, who := "NTSB", what := "may disclose name of party or representative in public docket", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "b/2", some 10⟩, rules := [{ kind := .permission, who := "NTSB", what := "may share confidential information with other parties while preserving confidentiality", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "b/3", some 11⟩, rules := [{ kind := .duty, who := "NTSB", what := "must de-identify source of voluntarily submitted safety information when sharing", refs := [⟨UsLaw.Cfr.T49.«s831.6», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "c", some 12⟩, rules := [{ kind := .duty, who := "party representatives", what := "must sign Statement of Party Representatives upon acceptance of party status", exc := ["representative of a Federal agency"], quote := "" },
+        { kind := .duty, who := "Federal agency representatives", what := "must comply with responsibilities and limitations in agreement", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "d/1", some 14⟩, rules := [{ kind := .duty, who := "party conducting internal review", what := "must timely inform IIC of review nature and provide review findings", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "d/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "d/2/i", some 16⟩, rules := [{ kind := .duty, who := "submitting party", what := "must inform IIC that review contains privileged information", cond := ["review findings contain privileged information"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "d/2/ii", some 17⟩, rules := [{ kind := .duty, who := "submitting party", what := "must identify privileged content at time of submission to IIC", cond := ["review findings contain privileged information"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "d/2/iii", some 18⟩, rules := [{ kind := .duty, who := "NTSB", what := "must review information for relevancy and determine if needed or excluded", when := "informed privileged information is being submitted", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "d/3", some 19⟩, rules := [{ kind := .power, who := "NTSB", what := "may protect certain findings from public disclosure", refs := [⟨UsLaw.Cfr.T49.«s831.56», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.61», "d/4", some 20⟩, rules := [{ kind := .other, who := "§ 831.61(d)(4)", what := "cross references other Federal agency investigations to § 831.55", refs := [⟨UsLaw.Cfr.T49.«s831.55», "", none⟩], quote := "" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s831_62 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.62», "a", some 0⟩, rules := [{ kind := .permission, who := "authorized persons", what := "may access wreckage, records, mail, or cargo", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.62», "b", some 1⟩, rules := [{ kind := .duty, who := "NTSB", what := "must release wreckage, records, mail, and cargo when no longer needed", quote := "" },
+        { kind := .duty, who := "NTSB", what := "must inform USCG prior to release of wreckage or evidence", quote := "" },
+        { kind := .duty, who := "recipients of released wreckage", what := "must sign acknowledgement of release provided by NTSB", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s831_63 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.63»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "a/1", some 1⟩, rules := [{ kind := .effect, who := "§ 831.63", what := "applies to information related to a marine casualty", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "a/2", some 2⟩, rules := [{ kind := .effect, who := "§ 831.63", what := "applies to information collected or compiled by NTSB during investigation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "a/3", some 3⟩, rules := [{ kind := .effect, who := "§ 831.63", what := "applies to information regarding investigation status or activities", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "b", some 4⟩, rules := [{ kind := .duty, who := "participants", what := "must provide to NTSB all investigative information described in paragraph (a)", exc := ["NTSB authorizes party to retain information"], refs := [⟨UsLaw.Cfr.T49.«s831.63», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "c", some 5⟩, rules := [{ kind := .prohibition, who := "parties", what := "must not release investigation information prior to NTSB public release", exc := ["release is consistent with specified criteria"], refs := [⟨UsLaw.Cfr.T49.«s831.63», "c/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s831.63», "c/2", some 9⟩, ⟨UsLaw.Cfr.T49.«s831.63», "c/3", some 10⟩, ⟨UsLaw.Cfr.T49.«s831.63», "c/4", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "c/1/i", some 7⟩, rules := [{ kind := .effect, who := "on-scene released information", what := "is limited to factual developments released in coordination with IIC", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "c/1/ii", some 8⟩, rules := [{ kind := .duty, who := "NTSB spokesperson", what := "must release on-scene information through designated officials", quote := "" },
+        { kind := .duty, who := "NTSB", what := "must inform USCG of planned releases before release occurs", exc := ["impracticable"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "c/2", some 9⟩, rules := [{ kind := .prohibition, who := "party", what := "must not publicly comment on on-scene information released by NTSB", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "c/3", some 10⟩, rules := [{ kind := .permission, who := "party", what := "may disseminate investigation information internally to individuals with need to know", cond := ["purpose is addressing safety issue"], quote := "" },
+        { kind := .duty, who := "party", what := "must inform IIC of planned safety improvement timely before implementation", when := "internal release results in planned safety improvement", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "c/4", some 11⟩, rules := [{ kind := .duty, who := "party", what := "must obtain approval from IIC prior to any other factual release", refs := [⟨UsLaw.Cfr.T49.«s831.63», "c/4/i", some 12⟩, ⟨UsLaw.Cfr.T49.«s831.63», "c/4/ii", some 13⟩, ⟨UsLaw.Cfr.T49.«s831.63», "c/4/iii", some 14⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "c/4/i", some 12⟩, rules := [{ kind := .effect, who := "IIC approval requirement", what := "applies to intra-party dissemination not for safety issues", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "c/4/ii", some 13⟩, rules := [{ kind := .effect, who := "IIC approval requirement", what := "applies to investigation update documents for employees or customers", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "c/4/iii", some 14⟩, rules := [{ kind := .effect, who := "IIC approval requirement", what := "applies to information released to non-party organizations or persons", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.63», "d", some 15⟩, rules := [{ kind := .prohibition, who := "any person", what := "must not release recorder recordings or transcripts except under statutory limitations", refs := [⟨UsLaw.Usc.T49.«s1114», "c", some 11⟩, ⟨UsLaw.Usc.T49.«s1114», "d", some 17⟩, ⟨UsLaw.Usc.T49.«s1154», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s831_64 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.64»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.64», "a", some 0⟩, rules := [{ kind := .permission, who := "designated party", what := "may submit written proposed findings, probable cause, and safety recommendations", refs := [⟨UsLaw.Cfr.T49.«s831.61», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.64», "b", some 1⟩, rules := [{ kind := .duty, who := "IIC", what := "must inform parties when submissions are due", quote := "" },
+        { kind := .duty, who := "submitters", what := "must ensure all written submissions are received by due date", quote := "" },
+        { kind := .duty, who := "IIC", what := "must set due date prior to Federal Register publication date", cond := ["there is a Board meeting"], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s831_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.7», "a", some 0⟩, rules := [{ kind := .right, who := "interviewed person", what := "be accompanied during interview by at most one representative of choice", refs := [⟨UsLaw.Cfr.T49.«s831.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s831.7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s831.7», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s831.7», "a/4", some 4⟩], quote := "has the right to be accompanied during" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.7», "a/1", some 1⟩, rules := [{ kind := .permission, who := "representative", what := "be an attorney", quote := "May be an attorney" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.7», "a/2", some 2⟩, rules := [{ kind := .permission, who := "representative", what := "provide support and counsel to witness", quote := "May provide support and counsel to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.7», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "representative", what := "supplement witness's testimony", quote := "May not supplement the witness's testimony" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.7», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "representative", what := "advocate for interests of witness's other affiliations", quote := "May not advocate for the interests of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.7», "b", some 5⟩, rules := [{ kind := .power, who := "interviewing investigator", what := "take necessary action including removing representative to prevent disruption", refs := [⟨UsLaw.Cfr.T49.«s831.7», "a", some 0⟩], quote := "may take any necessary action (including removal" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s831_8 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.8», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.8», "a", some 0⟩, rules := [{ kind := .power, who := "IIC", what := "organize, conduct, control, and manage field phase of investigation", quote := "Organize, conduct, control, and manage the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.8», "b", some 1⟩, rules := [{ kind := .power, who := "IIC", what := "coordinate resources and supervise persons in on-site investigation", quote := "Coordinate all resources and supervise all persons" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.8», "c", some 2⟩, rules := [{ kind := .power, who := "IIC", what := "continue management responsibilities through all phases including report adoption", quote := "Continue his or her organizational and management" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s831_9 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s831.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s831.9», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.9», "a/1", some 1⟩, rules := [{ kind := .power, who := "NTSB investigator", what := "conduct hearings", quote := "Conduct hearings" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.9», "a/2", some 2⟩, rules := [{ kind := .power, who := "NTSB investigator", what := "administer oaths", quote := "Administer oaths" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.9», "a/3", some 3⟩, rules := [{ kind := .power, who := "NTSB investigator", what := "require production of evidence and witnesses by subpoena or otherwise", quote := "Require, by subpoena or otherwise, the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.9», "a/4", some 4⟩, rules := [{ kind := .power, who := "NTSB investigator", what := "enter accident or wreckage property and take investigation actions", quote := "Enter any property where an accident subject" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.9», "a/5", some 5⟩, rules := [{ kind := .power, who := "NTSB investigator", what := "inspect, photograph, or copy records, medical records, and correspondence", refs := [⟨UsLaw.Cfr.T49.«s831.9», "b/2", some 10⟩], quote := "Inspect, photograph, or copy any records" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.9», "a/6", some 6⟩, rules := [{ kind := .power, who := "NTSB investigator", what := "take possession of wreckage, records, or other information", quote := "Take possession of wreckage, records or other" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.9», "a/7", some 7⟩, rules := [{ kind := .power, who := "NTSB investigator", what := "question any person having knowledge relevant to accident", quote := "Question any person having knowledge relevant to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.9», "b", some 8⟩, rules := [{ kind := .power, who := "NTSB", what := "issue enforceable subpoena for testimony or evidence related to accident", quote := "may issue a subpoena, enforceable in Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.9», "b/1", some 9⟩, rules := [{ kind := .effect, who := "NTSB subpoena authority", what := "includes access to medical records and specimens", refs := [⟨UsLaw.Cfr.T49.«s831.9», "b", some 8⟩], quote := "authority to issue subpoenas includes access to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.9», "b/2", some 10⟩, rules := [{ kind := .effect, who := "NTSB", what := "is public health authority entitled to protected health info under HIPAA", quote := "is a “public health authority” to which" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s831.9», "c", some 11⟩, rules := [{ kind := .power, who := "NTSB", what := "exclusive authority to decide testing, examination of evidence, and data extraction", quote := "has exclusive authority to decide timing, manner" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s835_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s835.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s835.1», "", none⟩, rules := [{ kind := .purpose, who := "Part 835", what := "prescribes policies and procedures regarding NTSB employee testimony in litigation", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s835_10 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s835.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s835.10», "a", some 0⟩, rules := [{ kind := .purpose, who := "Board", what := "prefers deposition testimony and awaiting factual accident report", quote := "the Board prefers that testimony" },
+        { kind := .duty, who := "Board employee", what := "immediately notify General Counsel of intent to seek testimony", when := "intent communicated to employee", quote := "he shall immediately notify the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.10», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board employee", what := "not testify in any matter absent advance approval", refs := [⟨UsLaw.Cfr.T49.«s835.10», "b", some 1⟩], quote := "Board employees are prohibited from" },
+        { kind := .procedure, who := "person issuing subpoena", what := "should serve subpoena on General Counsel rather than employee", quote := "it should be served on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.10», "c", some 2⟩, rules := [{ kind := .procedure, who := "Board employee", what := "limit authorized testimony to factual matters", cond := ["permission to testify is granted"], refs := [⟨UsLaw.Cfr.T49.«s835.3», "", none⟩], quote := "Only factual testimony is authorized" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s835_11 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s835.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s835.11», "", none⟩, rules := [{ kind := .duty, who := "individual requesting testimony", what := "obtain desired documents under applicable rules", quote := "responsibility of the individual requesting" },
+        { kind := .prohibition, who := "witness or deponent", what := "not supply documents or provide copying services at depositions", quote := "Documents will not be supplied" }] }],
+    worded := [none] }
+
+noncomputable def c_s835_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s835.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s835.2», "", none⟩, rules := [{ kind := .definition, who := "Accident", what := "includes incident", quote := "" },
+        { kind := .definition, who := "Board accident report", what := "report containing Board determinations and probable cause issued as narrative or brief", refs := [⟨UsLaw.Usc.T49.«s1154», "b", some 23⟩], quote := "" },
+        { kind := .prohibition, who := "any person", what := "must not admit as evidence or use Board accident report in damages suit", refs := [⟨UsLaw.Usc.T49.«s1154», "b", some 23⟩], quote := "" },
+        { kind := .definition, who := "Factual accident report", what := "report containing results of investigator investigation of accident", quote := "" },
+        { kind := .effect, who := "group chairman factual reports", what := "are factual accident reports in major investigations", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s835_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s835.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s835.3», "a", some 0⟩, rules := [{ kind := .other, who := "§ 835.3(a)", what := "recites statutory preclusion of Board accident reports in litigation", refs := [⟨UsLaw.Usc.T49.«s1154», "b", some 23⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.3», "b", some 1⟩, rules := [{ kind := .permission, who := "Board employees", what := "may testify only as to factual information obtained during investigation", refs := [⟨UsLaw.Cfr.T49.«s835.1», "", none⟩, ⟨UsLaw.Cfr.T49.«s835.3», "a", some 0⟩], quote := "" },
+        { kind := .duty, who := "Board employees", what := "must decline to testify regarding matters beyond scope of investigation", quote := "" },
+        { kind := .prohibition, who := "Board employees", what := "must not give expert or opinion testimony", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.3», "c", some 2⟩, rules := [{ kind := .permission, who := "Board employees", what := "may testify about firsthand information not reasonably available elsewhere", quote := "" },
+        { kind := .prohibition, who := "current Board employees", what := "must not testify regarding other employees reports or analytical Board documents", refs := [⟨UsLaw.Cfr.T49.«s835.1», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.3», "d", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "must not admit or use briefs of accidents in evidence or depositions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.3», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Board employees", what := "must not testify to factual accident report conclusions or prohibited material", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.3», "f", some 5⟩, rules := [{ kind := .prohibition, who := "employee", what := "must not testify in any matter absent advance approval by General Counsel", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s835_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s835.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s835.4», "a", some 0⟩, rules := [{ kind := .permission, who := "Board employees", what := "may use, refer to, and cite factual accident reports they prepared", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.4», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board employee", what := "must not use Board accident report for any purpose during testimony", refs := [⟨UsLaw.Usc.T49.«s1154», "b", some 23⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s835_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s835.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s835.5», "a", some 0⟩, rules := [{ kind := .permission, who := "Board", what := "may make testimony of Board employees available through depositions or written interrogatories", scope := "civil actions or suits for damages", quote := "" },
+        { kind := .prohibition, who := "Board employees", what := "must not appear and testify in court in civil damages actions", scope := "civil actions or suits for damages", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.5», "b", some 1⟩, rules := [{ kind := .procedure, who := "Board employee deposition", what := "normally taken at assigned Board office at time avoiding substantial duty interference", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.5», "c", some 2⟩, rules := [{ kind := .permission, who := "Board employees", what := "are authorized to testify only once regarding any accident investigation", quote := "" },
+        { kind := .duty, who := "requesting counsel", what := "must ascertain and advise all parties to multiple lawsuits of granted deposition", when := "more than one civil lawsuit arises from accident", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.5», "d", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "must provide original transcript to deponent for signature and correction", quote := "" },
+        { kind := .duty, who := "requesting party", what := "must furnish copy of transcript and videotape to General Counsel at headquarters", amt := "requesting party expense", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s835_6 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s835.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s835.6», "a", some 0⟩, rules := [{ kind := .duty, who := "requester", what := "must address written request for testimony to General Counsel with required details", quote := "" },
+        { kind := .power, who := "General Counsel", what := "may approve or deny request for testimony consistent with part", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.6», "b", some 1⟩, rules := [{ kind := .prohibition, who := "General Counsel", what := "must not approve testimony until factual accident report is in public docket", exc := ["report not issued but fact-finding complete", "completed group factual report"], scope := "civil litigation", quote := "" },
+        { kind := .prohibition, who := "General Counsel", what := "must not approve deposition prior to scheduled or contemplated public hearing", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.6», "c", some 2⟩, rules := [{ kind := .duty, who := "General Counsel", what := "must attach reasonable conditions to approval to ensure compliance with part", refs := [⟨UsLaw.Cfr.T49.«s835.1», "", none⟩, ⟨UsLaw.Cfr.T49.«s835.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s835.5», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.6», "d", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "must not serve subpoena upon Board employee regarding civil deposition", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s835_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s835.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s835.7», "", none⟩, rules := [{ kind := .exemption, who := "former Board employee testimony", what := "does not require Board approval and is not limited to depositions", quote := "" },
+        { kind := .effect, who := "former Board employee testimony", what := "remains constrained by limitations of § 835.3 and § 835.4", refs := [⟨UsLaw.Cfr.T49.«s835.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s835.4», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s835_8 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s835.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s835.8», "", none⟩, rules := [{ kind := .prohibition, who := "current Board employee", what := "not give testimony regarding accident or prior expert testimony", exc := ["approved by General Counsel"], refs := [⟨UsLaw.Cfr.T49.«s835.1», "", none⟩, ⟨UsLaw.Cfr.T49.«s835.3», "", none⟩], quote := "Any testimony regarding any accident" },
+        { kind := .power, who := "General Counsel", what := "approve testimony subject to necessary conditions", cond := ["testimony will not violate cited sections"], refs := [⟨UsLaw.Cfr.T49.«s835.1», "", none⟩, ⟨UsLaw.Cfr.T49.«s835.3», "", none⟩], quote := "Approval shall only be given" }] }],
+    worded := [none] }
+
+noncomputable def c_s835_9 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s835.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s835.9», "a", some 0⟩, rules := [{ kind := .prohibition, who := "General Counsel", what := "not approve deposition request until subpoena is withdrawn", cond := ["employee received civil litigation subpoena"], quote := "a request for his deposition" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.9», "b", some 1⟩, rules := [{ kind := .duty, who := "Board employee", what := "immediately notify General Counsel and provide requested information", when := "upon receipt of a subpoena", quote := "the employee shall immediately notify" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s835.9», "c", some 2⟩, rules := [{ kind := .duty, who := "General Counsel", what := "determine course of action and advise employee", quote := "General Counsel shall determine the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s837_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s837.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s837.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "NTSB", what := "sets procedures for requesting material in non-party proceedings", quote := "This part sets forth procedures" },
+        { kind := .definition, who := "Material", what := "any type of physical or documentary evidence", quote := "“Material,” as used in this" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s837.1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s837.1», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "NTSB", what := "conserve time of employees for official business", quote := "Conserve the time of employees" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s837.1», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "NTSB", what := "minimize involving NTSB in unrelated controversial issues", quote := "Minimize the possibility of involving" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s837.1», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "NTSB", what := "maintain impartiality of Board among private litigants", quote := "Maintain the impartiality of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s837.1», "b/4", some 5⟩, rules := [{ kind := .purpose, who := "NTSB", what := "avoid spending United States time and money privately", quote := "Avoid spending the time and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s837.1», "b/5", some 6⟩, rules := [{ kind := .purpose, who := "NTSB", what := "protect confidential information and deliberative processes", quote := "protect confidential, sensitive information, and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s837_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s837.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s837.2», "", none⟩, rules := [{ kind := .effect, who := "part 837", what := "applies to requests to produce official material", quote := "This part applies to requests" },
+        { kind := .prohibition, who := "employee", what := "not produce documents accompanying testimony without compliance and approval", quote := "Document production shall not accompany" }] }],
+    worded := [none] }
+
+noncomputable def c_s837_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s837.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s837.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "requester", what := "submit demands for public docket or database material in writing", quote := "Demands for material contained in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s837.3», "b", some 1⟩, rules := [{ kind := .prohibition, who := "requester", what := "not issue subpoena to obtain paragraph materials", quote := "No subpoena shall be issued" },
+        { kind := .procedure, who := "requester", what := "withdraw any issued subpoena prior to information release", quote := "any subpoena issued shall be" },
+        { kind := .effect, who := "NTSB", what := "may require payment of reproduction fees in advance", quote := "Payment of reproduction fees may" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s837_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s837.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s837.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employee or former employee", what := "not produce NTSB files or official material", exc := ["prior written approval of General Counsel"], refs := [⟨UsLaw.Cfr.T49.«s837.3», "", none⟩], quote := "no employee or former employee" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s837.4», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "requester", what := "submit demands for material to General Counsel at headquarters", quote := "All demands for material shall" },
+        { kind := .duty, who := "employee", what := "immediately forward received demand to General Counsel", quote := "he shall forward it immediately" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s837.4», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "requester", what := "include affidavit of relevance and certification of unavailability", refs := [⟨UsLaw.Cfr.T49.«s837.3», "", none⟩], quote := "Each demand must contain an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s837.4», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "employee", what := "not comply with demand absent General Counsel approval", quote := "employee is not authorized to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s837.4», "b/4", some 5⟩, rules := [{ kind := .duty, who := "General Counsel", what := "advise requester of approval or denial of demand", quote := "General Counsel shall advise the" },
+        { kind := .power, who := "General Counsel", what := "attach conditions to approval or permit exceptions", quote := "may attach whatever conditions to" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s840_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s840.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s840.1», "", none⟩, rules := [{ kind := .purpose, who := "Safety Board", what := "contains accident notification requirements and evidence authority", quote := "This part contains the Safety" }] }],
+    worded := [none] }
+
+noncomputable def c_s840_2 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s840.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s840.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Railroad", what := "any system of surface transportation of persons over rails", quote := "Railroad means any system of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Accident", what := "collision, derailment, explosion, or fatality or evacuation event", quote := "Accident means any collision, derailment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Joint operations", what := "rail operations conducted on jointly used track or train operation", quote := "Joint operations means rail operations" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Fatality", what := "death of person at accident or within 24 hours", quote := "Fatality means the death of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s840_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s840.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s840.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.3», "a", some 0⟩, rules := [{ kind := .duty, who := "operator of a railroad", what := "notify Board via National Response Center within 2 hours", when := "accident results in specified casualties or evacuations", amt := "2 hours", refs := [⟨UsLaw.Cfr.T49.«s840.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s840.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s840.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s840.3», "a/4", some 4⟩], quote := "No later than 2 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.3», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.3», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.3», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.3», "b", some 5⟩, rules := [{ kind := .duty, who := "operator of a railroad", what := "notify Board via National Response Center within 4 hours", when := "qualifying damage without paragraph (a) circumstances", amt := "4 hours", refs := [⟨UsLaw.Cfr.T49.«s840.3», "b/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s840.3», "b/2", some 7⟩], quote := "No later than 4 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.3», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.3», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.3», "c", some 8⟩, rules := [{ kind := .duty, who := "railroad controlling track", what := "report accidents involving joint operations", quote := "Accidents involving joint operations must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.3», "d", some 9⟩, rules := [{ kind := .effect, who := "operator of a railroad", what := "remote area notification time starts upon non-site employee notice", refs := [⟨UsLaw.Cfr.T49.«s840.3», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s840.3», "b", some 5⟩], quote := "time limits set forth in" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s840_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s840.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s840.4», "", none⟩, rules := [{ kind := .duty, who := "operator of a railroad", what := "include listed information in accident notification", refs := [⟨UsLaw.Cfr.T49.«s840.3», "", none⟩, ⟨UsLaw.Cfr.T49.«s840.4», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s840.4», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s840.4», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s840.4», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s840.4», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s840.4», "f", some 5⟩, ⟨UsLaw.Cfr.T49.«s840.4», "g", some 8⟩, ⟨UsLaw.Cfr.T49.«s840.4», "h", some 9⟩], quote := "notice required by § 840.3" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.4», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.4», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.4», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.4», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.4», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.4», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.4», "f/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.4», "f/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.4», "g", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.4», "h", some 9⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s840_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s840.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s840.5», "a", some 0⟩, rules := [{ kind := .power, who := "employee of Safety Board", what := "enter accident property and examine or test evidence", when := "upon presenting appropriate credentials", quote := "authorized to enter any property" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s840.5», "b", some 1⟩, rules := [{ kind := .duty, who := "employee of Safety Board", what := "conduct examination to avoid unnecessary obstruction and preserve evidence", quote := "Any examination or testing shall" },
+        { kind := .power, who := "employee of Safety Board", what := "inspect relevant records, files, processes, and facilities", when := "at reasonable times", quote := "employee may inspect, at reasonable" },
+        { kind := .duty, who := "employee of Safety Board", what := "commence and complete inspection promptly and provide results", quote := "Each inspection shall be commenced" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def all : List Coverage := [c_s821_33, c_s821_35, c_s821_37, c_s821_38, c_s821_39, c_s821_40, c_s821_42, c_s821_43, c_s821_47, c_s821_48, c_s821_49, c_s821_5, c_s821_50, c_s821_52, c_s821_53, c_s821_54, c_s821_55, c_s821_56, c_s821_57, c_s821_6, c_s821_60, c_s821_61, c_s821_62, c_s821_63, c_s821_64, c_s821_7, c_s821_8, c_s821_9, c_s825_1, c_s825_10, c_s825_15, c_s825_20, c_s825_25, c_s825_30, c_s825_35, c_s825_40, c_s825_5, c_s826_1, c_s826_2, c_s826_21, c_s826_22, c_s826_23, c_s826_24, c_s826_3, c_s826_31, c_s826_32, c_s826_33, c_s826_34, c_s826_35, c_s826_36, c_s826_37, c_s826_38, c_s826_39, c_s826_4, c_s826_40, c_s826_5, c_s826_6, c_s826_7, c_s826_8, c_s830_1, c_s830_10, c_s830_15, c_s830_2, c_s830_5, c_s830_6, c_s831_1, c_s831_10, c_s831_11, c_s831_12, c_s831_13, c_s831_14, c_s831_15, c_s831_2, c_s831_20, c_s831_21, c_s831_22, c_s831_3, c_s831_30, c_s831_4, c_s831_40, c_s831_5, c_s831_50, c_s831_51, c_s831_52, c_s831_53, c_s831_54, c_s831_55, c_s831_56, c_s831_57, c_s831_58, c_s831_59, c_s831_6, c_s831_60, c_s831_61, c_s831_62, c_s831_63, c_s831_64, c_s831_7, c_s831_8, c_s831_9, c_s835_1, c_s835_10, c_s835_11, c_s835_2, c_s835_3, c_s835_4, c_s835_5, c_s835_6, c_s835_7, c_s835_8, c_s835_9, c_s837_1, c_s837_2, c_s837_3, c_s837_4, c_s840_1, c_s840_2, c_s840_3, c_s840_4, c_s840_5]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s38_155, c_s38_157, c_s38_159, c_s38_161, c_s38_171, c_s38_173, c_s38_175, c_s38_179, c_s38_2, c_s38_21, c_s38_23, c_s38_25, c_s38_27, c_s38_29, c_s38_3, c_s38_31, c_s38_33, c_s38_35, c_s38_37, c_s38_39, c_s38_4, c_s38_51, c_s38_53, c_s38_55, c_s38_57, c_s38_59, c_s38_61, c_s38_63, c_s38_71, c_s38_73, c_s38_75, c_s38_77, c_s38_79, c_s38_81, c_s38_83, c_s38_85, c_s38_87, c_s38_91, c_s38_93, c_s38_95, c_s38_97, c_s38_99, c_s39_1, c_s39_101, c_s39_103, c_s39_105, c_s39_107, c_s39_109, c_s39_13, c_s39_21, c_s39_23, c_s39_25, c_s39_27, c_s39_29, c_s39_3, c_s39_31, c_s39_33, c_s39_35, c_s39_37, c_s39_39, c_s39_41, c_s39_43, c_s39_45, c_s39_47, c_s39_5, c_s39_51, c_s39_53, c_s39_55, c_s39_57, c_s39_61, c_s39_63, c_s39_7, c_s39_81, c_s39_83, c_s39_85, c_s39_87, c_s39_89, c_s39_9, c_s39_91].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s39_93, c_s39_95, c_s40_1, c_s40_101, c_s40_107, c_s40_109, c_s40_11, c_s40_111, c_s40_121, c_s40_123, c_s40_125, c_s40_127, c_s40_129, c_s40_13, c_s40_131, c_s40_133, c_s40_135, c_s40_137, c_s40_139, c_s40_14, c_s40_141, c_s40_145, c_s40_149, c_s40_15, c_s40_151, c_s40_153, c_s40_155, c_s40_159, c_s40_160, c_s40_161, c_s40_162].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s40_163, c_s40_165, c_s40_167, c_s40_17, c_s40_171, c_s40_173, c_s40_175, c_s40_177, c_s40_179, c_s40_181].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s821_33, c_s821_35, c_s821_37, c_s821_38, c_s821_39, c_s821_40, c_s821_42, c_s821_43, c_s821_47, c_s821_48, c_s821_49, c_s821_5, c_s821_50, c_s821_52, c_s821_53, c_s821_54, c_s821_55, c_s821_56, c_s821_57, c_s821_6, c_s821_60, c_s821_61, c_s821_62, c_s821_63, c_s821_64, c_s821_7, c_s821_8, c_s821_9, c_s825_1, c_s825_10, c_s825_15, c_s825_20, c_s825_25, c_s825_30, c_s825_35, c_s825_40, c_s825_5, c_s826_1, c_s826_2, c_s826_21, c_s826_22, c_s826_23, c_s826_24, c_s826_3, c_s826_31, c_s826_32, c_s826_33, c_s826_34, c_s826_35, c_s826_36, c_s826_37, c_s826_38, c_s826_39, c_s826_4, c_s826_40, c_s826_5, c_s826_6, c_s826_7, c_s826_8, c_s830_1, c_s830_10, c_s830_15, c_s830_2, c_s830_5, c_s830_6, c_s831_1, c_s831_10, c_s831_11, c_s831_12, c_s831_13].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s831_14, c_s831_15, c_s831_2, c_s831_20, c_s831_21, c_s831_22, c_s831_3, c_s831_30, c_s831_4, c_s831_40, c_s831_5, c_s831_50, c_s831_51, c_s831_52, c_s831_53, c_s831_54, c_s831_55, c_s831_56, c_s831_57, c_s831_58, c_s831_59, c_s831_6, c_s831_60, c_s831_61, c_s831_62, c_s831_63, c_s831_64, c_s831_7, c_s831_8, c_s831_9, c_s835_1, c_s835_10, c_s835_11, c_s835_2, c_s835_3, c_s835_4, c_s835_5, c_s835_6, c_s835_7, c_s835_8, c_s835_9, c_s837_1, c_s837_2, c_s837_3, c_s837_4, c_s840_1, c_s840_2, c_s840_3, c_s840_4, c_s840_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T49.N56

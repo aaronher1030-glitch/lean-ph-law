@@ -4,22 +4,35 @@ import UsLaw.Cfr.T13.S1
 import UsLaw.Cfr.T13.S2
 import UsLaw.Cfr.T13.S3
 import UsLaw.Cfr.T13.S4
-import UsLaw.Cfr.T29.S20
-import UsLaw.Cfr.T48.S1
-import UsLaw.Usc.T12.S1
-import UsLaw.Usc.T15.S1
-import UsLaw.Usc.T15.S2
+import UsLaw.Cfr.T29.S11
+import UsLaw.Cfr.T48.S30
+import UsLaw.Usc.T12.S0
+import UsLaw.Usc.T15.S6
+import UsLaw.Usc.T15.S7
+import UsLaw.Usc.T15.S8
 import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T18.S2
 import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T26.S2
 import UsLaw.Usc.T26.S3
-import UsLaw.Usc.T29.S1
+import UsLaw.Usc.T29.S0
 import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T42.S20
-import UsLaw.Usc.T43.S3
+import UsLaw.Usc.T42.S32
+import UsLaw.Usc.T43.S1
 
 namespace UsLaw.Rules.Cfr.T13.N6
 open UsLaw
+
+noncomputable def c_s120_839 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s120.839»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s120.839», "", none⟩, rules := [{ kind := .permission, who := "CDC", what := "apply to make 504 loan outside Area", quote := "may apply to make a 504" },
+        { kind := .duty, who := "applicant CDC", what := "demonstrate adequate fulfillment of 504 program responsibilities", quote := "must demonstrate that it can adequately" },
+        { kind := .duty, who := "applicant CDC", what := "have satisfactory SBA performance", quote := "must have satisfactory SBA performance, as" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.839», "a", some 0⟩, rules := [{ kind := .power, who := "504 loan processing center", what := "approve application to make outside loan", cond := ["applicant CDC previously assisted business or affiliate"], quote := "may approve the application if:" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.839», "b", some 1⟩, rules := [{ kind := .power, who := "504 loan processing center", what := "approve application to make outside loan", cond := ["existing CDCs serving area agree"], quote := "may approve the application if:" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.839», "c", some 2⟩, rules := [{ kind := .power, who := "504 loan processing center", what := "approve application to make outside loan", cond := ["no CDC within Area of Operations"], quote := "may approve the application if:" }] }],
+    worded := [none, some 0, some 1, some 2] }
 
 noncomputable def c_s120_840 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s120.840»,
@@ -70,7 +83,7 @@ noncomputable def c_s120_842 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s120.842», "b", some 1⟩, rules := [{ kind := .duty, who := "ALP CDC", what := "comply with Loan Program Requirements and prudent standards", quote := "must comply with Loan Program Requirements" },
         { kind := .duty, who := "ALP CDC", what := "document decision basis for underwriting, approval, closing, servicing", quote := "must document in its files the" },
         { kind := .duty, who := "ALP CDC", what := "submit required eligibility documents and proposed pre-closing actions", quote := "must submit the documents required by" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.842», "ii", some 2⟩, rules := [{ kind := .duty, who := "ALP CDC", what := "determine applicant creditworthiness and establish terms and conditions", quote := "responsible for properly determining the applicant's" },
+      { loc := ⟨UsLaw.Cfr.T13.«s120.842», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "ALP CDC", what := "determine applicant creditworthiness and establish terms and conditions", quote := "responsible for properly determining the applicant's" },
         { kind := .exemption, who := "ALP CDC credit determination", what := "exempt from SBA review", quote := "determination regarding creditworthiness will not be" },
         { kind := .duty, who := "ALP CDC", what := "notify SBA of credit decision with required documentation", quote := "must notify SBA of its credit" },
         { kind := .duty, who := "SBA", what := "review documents, verify funds, and notify loan number", cond := ["approved"], quote := "will review these documents to determine" },
@@ -79,7 +92,7 @@ noncomputable def c_s120_842 : Coverage :=
         { kind := .power, who := "SBA", what := "elect to handle servicing duties for particular loans", quote := "may in certain circumstances, in its" },
         { kind := .duty, who := "CDC", what := "promptly notify SBA of approved delegated servicing action", quote := "must promptly notify SBA when it" },
         { kind := .prohibition, who := "ALP CDC", what := "process 504 loan application previously withdrawn or declined", quote := "may not process a 504 loan" }] }],
-    worded := [some 0, some 1, some 2] }
+    worded := [some 0, some 1, some 6] }
 
 noncomputable def c_s120_845 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s120.845»,
@@ -876,28 +889,28 @@ noncomputable def c_s121_1003 : Coverage :=
 noncomputable def c_s121_1004 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s121.1004»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "a", some 0⟩, rules := [{ kind := .procedure, who := "protestor", what := "deliver protest within 5 days", when := "5 days after bid opening", refs := [⟨UsLaw.Cfr.T13.«s121.1004», "a/A", some 1⟩, ⟨UsLaw.Cfr.T13.«s121.1004», "a/B", some 2⟩, ⟨UsLaw.Cfr.T13.«s121.1004», "a/C", some 3⟩], quote := "A protest must be received by" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "a/A", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "a/B", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "a/C", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "ii", some 4⟩, rules := [{ kind := .procedure, who := "protestor", what := "deliver protest within 5 days", when := "5 days after bidder notice", quote := "a protest of any other identified" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "ii/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "ii/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "ii/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "ii/iii/A", some 8⟩, rules := [{ kind := .exemption, who := "contracting officer", what := "contract termination not required", refs := [⟨UsLaw.Cfr.T13.«s121.1004», "ii", some 4⟩], quote := "A contracting officer is not required" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "ii/iii/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "ii/c", some 10⟩, rules := [{ kind := .effect, who := "timely filed protest", what := "applies to procurement despite contract award", quote := "A timely filed protest applies to" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "ii/d", some 11⟩, rules := [{ kind := .duty, who := "contracting officer", what := "forward untimely protests to SBA", quote := "A protest received after the allotted" },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "a", some 0⟩, rules := [{ kind := .procedure, who := "protestor", what := "deliver protest within 5 days", when := "5 days after bid opening", refs := [⟨UsLaw.Cfr.T13.«s121.1004», "a/1/i/A", some 3⟩, ⟨UsLaw.Cfr.T13.«s121.1004», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T13.«s121.1004», "a/1/i/C", some 5⟩], quote := "A protest must be received by" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "a/1/i/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "a/1/i/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "a/1/i/C", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "a/1/ii", some 6⟩, rules := [{ kind := .procedure, who := "protestor", what := "deliver protest within 5 days", when := "5 days after bidder notice", quote := "a protest of any other identified" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "a/2/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "a/2/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "a/2/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "a/3/ii/A", some 14⟩, rules := [{ kind := .exemption, who := "contracting officer", what := "contract termination not required", refs := [⟨UsLaw.Cfr.T13.«s121.1004», "a/1/ii", some 6⟩], quote := "A contracting officer is not required" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "a/3/ii/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "c", some 21⟩, rules := [{ kind := .effect, who := "timely filed protest", what := "applies to procurement despite contract award", quote := "A timely filed protest applies to" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "d", some 22⟩, rules := [{ kind := .duty, who := "contracting officer", what := "forward untimely protests to SBA", quote := "A protest received after the allotted" },
         { kind := .duty, who := "SBA", what := "dismiss untimely protests", quote := "SBA will dismiss untimely protests" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "ii/d/1", some 12⟩, rules := [{ kind := .duty, who := "SBA", what := "complete size determination on written request", exc := ["protest involves date of final proposal"], when := "within two business days", quote := "SBA will complete the size determination" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "ii/d/2", some 13⟩, rules := [{ kind := .right, who := "interested parties", what := "protest size within five business days", when := "within five business days", quote := "interested parties will again have the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "g/1", some 26⟩, rules := [{ kind := .duty, who := "SBA", what := "complete size determination on written request", exc := ["protest involves date of final proposal"], when := "within two business days", refs := [⟨UsLaw.Cfr.T13.«s121.404», "d", some 15⟩], quote := "SBA will complete the size determination" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.1004», "g/2", some 27⟩, rules := [{ kind := .right, who := "interested parties", what := "protest size within five business days", when := "within five business days", quote := "interested parties will again have the" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 14, some 15, some 21, some 22, some 26, some 27] }
 
 noncomputable def c_s121_1005 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s121.1005»,
     items := [
       { loc := ⟨UsLaw.Cfr.T13.«s121.1005», "", none⟩, rules := [{ kind := .procedure, who := "protestor", what := "deliver protest by specified methods", quote := "A protest must be delivered to" },
-        { kind := .procedure, who := "protestor", what := "provide confirming letter if telephoned", when := "within 5 days or postmarked", quote := "the contracting officer must later receive" }] }],
+        { kind := .procedure, who := "protestor", what := "provide confirming letter if telephoned", when := "within 5 days or postmarked", refs := [⟨UsLaw.Cfr.T13.«s121.1004», "a/1", some 1⟩], quote := "the contracting officer must later receive" }] }],
     worded := [none] }
 
 noncomputable def c_s121_1006 : Coverage :=
@@ -1413,13 +1426,13 @@ noncomputable def c_s121_404 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s121.404», "b/3", some 4⟩, rules := [{ kind := .effect, who := "SBA", what := "determine size status as of initial offer date", cond := ["concerns not required to submit price initially"], quote := "SBA determines size status for the underlying multiple award contract as of" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s121.404», "c", some 5⟩, rules := [{ kind := .effect, who := "SBA", what := "determine size status for order under unrestricted contract", when := "as of initial offer date for order", quote := "SBA determines size status for each order" },
         { kind := .effect, who := "SBA", what := "determine size status as of multiple award contract offer", exc := ["contracting officer requests recertification for order"], quote := "SBA determines size status as of the" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.404», "c/i", some 6⟩, rules := [{ kind := .effect, who := "size of business concern", what := "be determined as of initial offer for order", cond := ["contracting officer requests size recertification"], quote := "size is determined as of the date" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.404», "c/ii", some 7⟩, rules := [{ kind := .effect, who := "size determination", what := "apply only with respect to that order", cond := ["contracting officer requests order size recertification"], quote := "size is determined only with respect to" },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.404», "c/2/i", some 8⟩, rules := [{ kind := .effect, who := "size of business concern", what := "be determined as of initial offer for order", cond := ["contracting officer requests size recertification"], quote := "size is determined as of the date" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.404», "c/2/ii", some 9⟩, rules := [{ kind := .effect, who := "size determination", what := "apply only with respect to that order", cond := ["contracting officer requests order size recertification"], quote := "size is determined only with respect to" },
         { kind := .permission, who := "contract holder", what := "qualify as small for other contract orders", cond := ["contracting officer does not request recertification"], quote := "may continue to qualify as small for" },
         { kind := .effect, who := "size of business concern", what := "be determined as of initial offer for agreement", scope := "agreements established under FAR part 13", quote := "size is determined as of the date the business concern submits its initial offer, which includes price, for the agreement" },
         { kind := .duty, who := "concern", what := "qualify as small as of initial offer date", scope := "each order issued pursuant to agreement", quote := "concern must also qualify as small as" },
         { kind := .effect, who := "size of business concern", what := "be determined as of initial FSS MAS offer", scope := "orders or BPAs on GSA FSS MAS", quote := "size is determined as of the date the business concern submits its initial offer, which includes price, for the GSA FSS MAS contract" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.404», "ii", some 8⟩, rules := [{ kind := .effect, who := "size of business concern", what := "be determined under § 124.503(i)(1)(iv) when offered", scope := "8(a) sole source orders under MAC", quote := "size is determined in accordance with" },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.404», "c/4/ii", some 13⟩, rules := [{ kind := .effect, who := "size of business concern", what := "be determined under § 124.503(i)(1)(iv) when offered", scope := "8(a) sole source orders under MAC", refs := [⟨UsLaw.Cfr.T13.«s124.503», "i/1/iv", some 48⟩], quote := "size is determined in accordance with" },
         { kind := .effect, who := "size of business concern", what := "be determined on date of required recertification", refs := [⟨UsLaw.Cfr.T13.«s125.12», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s125.12», "b", some 5⟩], quote := "Size is determined on the date of" },
         { kind := .effect, who := "size of business concern", what := "be determined on date of initial price offer", cond := ["requested pursuant to § 125.12(c)"], refs := [⟨UsLaw.Cfr.T13.«s125.12», "c", some 6⟩], quote := "on the date of initial offer which" },
         { kind := .duty, who := "concern", what := "qualify as small as of application date", scope := "8(a), HUBZone, WOSB, or SDVOSB programs", quote := "must qualify as a small business as" },
@@ -1432,9 +1445,9 @@ noncomputable def c_s121_404 : Coverage :=
         { kind := .duty, who := "concern", what := "qualify as small as of subcontract certification date", scope := "subcontracting", refs := [⟨UsLaw.Cfr.T13.«s121.410», "", none⟩], quote := "must qualify as small as of the date" },
         { kind := .permission, who := "prime contractor", what := "rely on self-certification of subcontractor", exc := ["prime has reason to doubt certification"], quote := "prime contractor may rely on the self-certification" },
         { kind := .duty, who := "concern", what := "qualify as small as of initial bid/proposal", scope := "architect-engineering, design/build, two-step bidding", quote := "must qualify as small as of the date that it certifies" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s121.404», "ii/i", some 9⟩, rules := [{ kind := .effect, who := "exceptions in paragraph (c)(4)", what := "have no effect on recertification requirements", refs := [⟨UsLaw.Cfr.T13.«s125.12», "", none⟩, ⟨UsLaw.Cfr.T13.«s121.404», "c/ii", some 7⟩], quote := "None of the exceptions set forth in" },
+      { loc := ⟨UsLaw.Cfr.T13.«s121.404», "i", some 20⟩, rules := [{ kind := .effect, who := "exceptions in paragraph (c)(4)", what := "have no effect on recertification requirements", refs := [⟨UsLaw.Cfr.T13.«s125.12», "", none⟩, ⟨UsLaw.Cfr.T13.«s121.404», "c/2/ii", some 9⟩], quote := "None of the exceptions set forth in" },
         { kind := .effect, who := "size of business concern", what := "be determined as of initial offer with price", scope := "follow-on or renewal contracts", quote := "size is determined as of the date the concern submits a written self-certification" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+    worded := [some 0, some 2, some 3, some 4, some 5, some 8, some 9, some 13, some 20] }
 
 noncomputable def c_s121_405 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s121.405»,
@@ -1659,16 +1672,10 @@ noncomputable def c_s121_601 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s121.601», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "not exceed primary industry size standard", scope := "admission to 8(a) Business Development Program", quote := "must not exceed the size standard" }] }],
     worded := [none] }
 
-noncomputable def c_s121_602 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s121.602»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s121.602», "", none⟩, rules := [{ kind := .duty, who := "8(a) BD applicant", what := "be small for primary industry when certified", when := "at time SBA certifies for admission", quote := "must be small for its primary" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s120_840, c_s120_841, c_s120_842, c_s120_845, c_s120_846, c_s120_847, c_s120_848, c_s120_851, c_s120_853, c_s120_857, c_s120_860, c_s120_861, c_s120_862, c_s120_870, c_s120_871, c_s120_880, c_s120_881, c_s120_882, c_s120_883, c_s120_884, c_s120_890, c_s120_891, c_s120_892, c_s120_900, c_s120_910, c_s120_911, c_s120_912, c_s120_913, c_s120_920, c_s120_921, c_s120_922, c_s120_923, c_s120_926, c_s120_930, c_s120_931, c_s120_932, c_s120_933, c_s120_934, c_s120_935, c_s120_937, c_s120_938, c_s120_939, c_s120_940, c_s120_941, c_s120_950, c_s120_951, c_s120_952, c_s120_953, c_s120_954, c_s120_955, c_s120_956, c_s120_960, c_s120_961, c_s120_970, c_s120_971, c_s120_972, c_s120_975, c_s120_990, c_s120_991, c_s121_1001, c_s121_1002, c_s121_1003, c_s121_1004, c_s121_1005, c_s121_1006, c_s121_1007, c_s121_1008, c_s121_1009, c_s121_101, c_s121_1010, c_s121_102, c_s121_103, c_s121_104, c_s121_105, c_s121_106, c_s121_107, c_s121_108, c_s121_109, c_s121_110, c_s121_1101, c_s121_1102, c_s121_1103, c_s121_1201, c_s121_1202, c_s121_1203, c_s121_1204, c_s121_1205, c_s121_1206, c_s121_201, c_s121_301, c_s121_302, c_s121_303, c_s121_304, c_s121_305, c_s121_401, c_s121_402, c_s121_403, c_s121_404, c_s121_405, c_s121_406, c_s121_407, c_s121_408, c_s121_409, c_s121_410, c_s121_411, c_s121_412, c_s121_501, c_s121_502, c_s121_503, c_s121_504, c_s121_505, c_s121_506, c_s121_507, c_s121_508, c_s121_509, c_s121_510, c_s121_511, c_s121_512, c_s121_601, c_s121_602]
+noncomputable def all : List Coverage := [c_s120_839, c_s120_840, c_s120_841, c_s120_842, c_s120_845, c_s120_846, c_s120_847, c_s120_848, c_s120_851, c_s120_853, c_s120_857, c_s120_860, c_s120_861, c_s120_862, c_s120_870, c_s120_871, c_s120_880, c_s120_881, c_s120_882, c_s120_883, c_s120_884, c_s120_890, c_s120_891, c_s120_892, c_s120_900, c_s120_910, c_s120_911, c_s120_912, c_s120_913, c_s120_920, c_s120_921, c_s120_922, c_s120_923, c_s120_926, c_s120_930, c_s120_931, c_s120_932, c_s120_933, c_s120_934, c_s120_935, c_s120_937, c_s120_938, c_s120_939, c_s120_940, c_s120_941, c_s120_950, c_s120_951, c_s120_952, c_s120_953, c_s120_954, c_s120_955, c_s120_956, c_s120_960, c_s120_961, c_s120_970, c_s120_971, c_s120_972, c_s120_975, c_s120_990, c_s120_991, c_s121_1001, c_s121_1002, c_s121_1003, c_s121_1004, c_s121_1005, c_s121_1006, c_s121_1007, c_s121_1008, c_s121_1009, c_s121_101, c_s121_1010, c_s121_102, c_s121_103, c_s121_104, c_s121_105, c_s121_106, c_s121_107, c_s121_108, c_s121_109, c_s121_110, c_s121_1101, c_s121_1102, c_s121_1103, c_s121_1201, c_s121_1202, c_s121_1203, c_s121_1204, c_s121_1205, c_s121_1206, c_s121_201, c_s121_301, c_s121_302, c_s121_303, c_s121_304, c_s121_305, c_s121_401, c_s121_402, c_s121_403, c_s121_404, c_s121_405, c_s121_406, c_s121_407, c_s121_408, c_s121_409, c_s121_410, c_s121_411, c_s121_412, c_s121_501, c_s121_502, c_s121_503, c_s121_504, c_s121_505, c_s121_506, c_s121_507, c_s121_508, c_s121_509, c_s121_510, c_s121_511, c_s121_512, c_s121_601]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s120_840, c_s120_841, c_s120_842, c_s120_845, c_s120_846, c_s120_847, c_s120_848, c_s120_851, c_s120_853, c_s120_857, c_s120_860, c_s120_861, c_s120_862, c_s120_870, c_s120_871, c_s120_880, c_s120_881, c_s120_882, c_s120_883, c_s120_884, c_s120_890, c_s120_891, c_s120_892, c_s120_900, c_s120_910, c_s120_911, c_s120_912, c_s120_913, c_s120_920, c_s120_921, c_s120_922, c_s120_923, c_s120_926, c_s120_930, c_s120_931, c_s120_932, c_s120_933, c_s120_934, c_s120_935, c_s120_937, c_s120_938, c_s120_939, c_s120_940, c_s120_941, c_s120_950, c_s120_951, c_s120_952, c_s120_953, c_s120_954, c_s120_955, c_s120_956, c_s120_960, c_s120_961, c_s120_970, c_s120_971, c_s120_972, c_s120_975].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s120_839, c_s120_840, c_s120_841, c_s120_842, c_s120_845, c_s120_846, c_s120_847, c_s120_848, c_s120_851, c_s120_853, c_s120_857, c_s120_860, c_s120_861, c_s120_862, c_s120_870, c_s120_871, c_s120_880, c_s120_881, c_s120_882, c_s120_883, c_s120_884, c_s120_890, c_s120_891, c_s120_892, c_s120_900, c_s120_910, c_s120_911, c_s120_912, c_s120_913, c_s120_920, c_s120_921, c_s120_922, c_s120_923, c_s120_926, c_s120_930, c_s120_931, c_s120_932, c_s120_933, c_s120_934, c_s120_935, c_s120_937, c_s120_938, c_s120_939, c_s120_940, c_s120_941, c_s120_950, c_s120_951, c_s120_952, c_s120_953, c_s120_954, c_s120_955, c_s120_956, c_s120_960, c_s120_961, c_s120_970, c_s120_971, c_s120_972, c_s120_975].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s120_990, c_s120_991, c_s121_1001, c_s121_1002, c_s121_1003, c_s121_1004, c_s121_1005, c_s121_1006, c_s121_1007, c_s121_1008, c_s121_1009, c_s121_101, c_s121_1010, c_s121_102, c_s121_103, c_s121_104, c_s121_105, c_s121_106, c_s121_107, c_s121_108, c_s121_109, c_s121_110, c_s121_1101, c_s121_1102, c_s121_1103, c_s121_1201, c_s121_1202].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s121_1203, c_s121_1204, c_s121_1205, c_s121_1206, c_s121_201, c_s121_301, c_s121_302, c_s121_303, c_s121_304, c_s121_305, c_s121_401, c_s121_402, c_s121_403, c_s121_404, c_s121_405, c_s121_406, c_s121_407, c_s121_408, c_s121_409, c_s121_410, c_s121_411, c_s121_412, c_s121_501, c_s121_502, c_s121_503, c_s121_504, c_s121_505, c_s121_506, c_s121_507, c_s121_508, c_s121_509, c_s121_510, c_s121_511, c_s121_512, c_s121_601, c_s121_602].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s121_1203, c_s121_1204, c_s121_1205, c_s121_1206, c_s121_201, c_s121_301, c_s121_302, c_s121_303, c_s121_304, c_s121_305, c_s121_401, c_s121_402, c_s121_403, c_s121_404, c_s121_405, c_s121_406, c_s121_407, c_s121_408, c_s121_409, c_s121_410, c_s121_411, c_s121_412, c_s121_501, c_s121_502, c_s121_503, c_s121_504, c_s121_505, c_s121_506, c_s121_507, c_s121_508, c_s121_509, c_s121_510, c_s121_511, c_s121_512, c_s121_601].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T13.N6

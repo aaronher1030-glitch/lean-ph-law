@@ -1,10 +1,11 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Usc.T11.S0
-import UsLaw.Usc.T15.S0
-import UsLaw.Usc.T26.S5
+import UsLaw.Usc.T15.S8
+import UsLaw.Usc.T26.S4
 import UsLaw.Usc.T45.S0
+import UsLaw.Usc.T45.S1
 import UsLaw.Usc.T49.S0
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S2
 
 namespace UsLaw.Rules.Usc.T11.N0
 open UsLaw
@@ -521,7 +522,7 @@ noncomputable def c_s110 : Coverage :=
       { loc := ⟨UsLaw.Usc.T11.«s110», "e/2/B/vii", some 36⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T11.«s110», "f", some 37⟩, rules := [{ kind := .prohibition, who := "bankruptcy petition preparer", what := "use legal or similar term in advertisements or categories", quote := "shall not use the word “legal”" }] },
       { loc := ⟨UsLaw.Usc.T11.«s110», "g", some 38⟩, rules := [{ kind := .prohibition, who := "bankruptcy petition preparer", what := "collect or receive payment from debtor for court filing fees", quote := "shall not collect or receive any" }] },
-      { loc := ⟨UsLaw.Usc.T11.«s110», "h/1", some 40⟩, rules := [{ kind := .power, who := "Supreme Court or Judicial Conference", what := "promulgate rules or prescribe guidelines setting maximum allowable fee", quote := "may promulgate rules under [ref], or" }] },
+      { loc := ⟨UsLaw.Usc.T11.«s110», "h/1", some 40⟩, rules := [{ kind := .power, who := "Supreme Court or Judicial Conference", what := "promulgate rules or prescribe guidelines setting maximum allowable fee", quote := "may promulgate rules under section 2075 of title 28, or" }] },
       { loc := ⟨UsLaw.Usc.T11.«s110», "h/2", some 41⟩, rules := [{ kind := .duty, who := "bankruptcy petition preparer", what := "file declaration under penalty of perjury disclosing fees received or charged", when := "together with petition", refs := [⟨UsLaw.Usc.T11.«s110», "h/1", some 40⟩], quote := "declaration under penalty of perjury by" }] },
       { loc := ⟨UsLaw.Usc.T11.«s110», "h/3/A", some 43⟩, rules := [{ kind := .duty, who := "court", what := "disallow and order immediate turnover of excessive or unlawful fee", refs := [⟨UsLaw.Usc.T11.«s110», "h/2", some 41⟩, ⟨UsLaw.Usc.T11.«s110», "h/1", some 40⟩], quote := "The court shall disallow and order" }] },
       { loc := ⟨UsLaw.Usc.T11.«s110», "h/3/A/i", some 44⟩, rules := [{ kind := .duty, who := "court", what := "disallow and order turnover of preparer fee exceeding value of services", refs := [⟨UsLaw.Usc.T11.«s110», "h/2", some 41⟩], quote := "found to be in excess of" }] },
@@ -1020,7 +1021,7 @@ noncomputable def c_s1125 : Coverage :=
 noncomputable def c_s1126 : Coverage :=
   { sec := UsLaw.Usc.T11.«s1126»,
     items := [
-      { loc := ⟨UsLaw.Usc.T11.«s1126», "a", some 0⟩, rules := [{ kind := .permission, who := "holder of allowed claim or interest", what := "accept or reject a plan", quote := "allowed under [ref] may accept or reject" },
+      { loc := ⟨UsLaw.Usc.T11.«s1126», "a", some 0⟩, rules := [{ kind := .permission, who := "holder of allowed claim or interest", what := "accept or reject a plan", quote := "allowed under section 502 of this title may accept or reject" },
         { kind := .power, who := "Secretary of the Treasury", what := "accept or reject plan on behalf of United States", cond := ["United States is creditor or equity holder"], quote := "Secretary of the Treasury may accept or" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1126», "b", some 1⟩, rules := [{ kind := .effect, who := "prepetition claim or interest holder", what := "deemed to have accepted or rejected plan", cond := ["solicitation complied with nonbankruptcy law or adequate information"], refs := [⟨UsLaw.Usc.T11.«s1126», "b/1", some 2⟩, ⟨UsLaw.Usc.T11.«s1126», "b/2", some 3⟩, ⟨UsLaw.Usc.T11.«s1126», "c", some 4⟩, ⟨UsLaw.Usc.T11.«s1126», "d", some 5⟩], quote := "deemed to have accepted or rejected such" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1126», "b/1", some 2⟩, rules := [] },
@@ -1088,7 +1089,7 @@ noncomputable def c_s1129 : Coverage :=
       { loc := ⟨UsLaw.Usc.T11.«s1129», "a/9/D", some 28⟩, rules := [{ kind := .effect, who := "governmental secured tax claim", what := "receives cash payments matching subparagraph (C)", refs := [⟨UsLaw.Usc.T11.«s1129», "a/9/C", some 24⟩], quote := "receive on account of that claim, cash" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1129», "a/10", some 29⟩, rules := [{ kind := .effect, who := "impaired class of claims", what := "at least one impaired non-insider class must accept plan", cond := ["class of claims is impaired"], quote := "at least one class of claims that" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1129», "a/11", some 30⟩, rules := [{ kind := .effect, who := "confirmation", what := "must not be likely followed by unintended liquidation or reorganization", quote := "Confirmation of the plan is not likely" }] },
-      { loc := ⟨UsLaw.Usc.T11.«s1129», "a/12", some 31⟩, rules := [{ kind := .effect, who := "statutory fees", what := "must be paid or provided for on effective date", quote := "All fees payable under [ref], as" }] },
+      { loc := ⟨UsLaw.Usc.T11.«s1129», "a/12", some 31⟩, rules := [{ kind := .effect, who := "statutory fees", what := "must be paid or provided for on effective date", quote := "All fees payable under section 1930 of title 28, as" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1129», "a/13", some 32⟩, rules := [{ kind := .effect, who := "retiree benefits", what := "must continue post-effective date at required level for obligated period", quote := "plan provides for the continuation after its" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1129», "a/14", some 33⟩, rules := [{ kind := .effect, who := "domestic support obligation", what := "debtor must have paid postpetition amounts due", quote := "debtor has paid all amounts payable under" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1129», "a/15", some 34⟩, rules := [] },
@@ -1100,7 +1101,7 @@ noncomputable def c_s1129 : Coverage :=
       { loc := ⟨UsLaw.Usc.T11.«s1129», "b/2/A", some 41⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T11.«s1129», "b/2/A/i/I", some 43⟩, rules := [{ kind := .effect, who := "secured claim class", what := "holders retain liens securing claims to allowed amount", quote := "retain the liens securing such claims" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1129», "b/2/A/i/II", some 44⟩, rules := [{ kind := .effect, who := "secured claim class", what := "holders receive deferred cash payments totaling allowed claim and value", quote := "deferred cash payments totaling at least the" }] },
-      { loc := ⟨UsLaw.Usc.T11.«s1129», "b/2/A/ii", some 45⟩, rules := [{ kind := .effect, who := "secured claim class", what := "property sold free and clear with liens attaching to proceeds", quote := "for the sale, subject to [ref]" }] },
+      { loc := ⟨UsLaw.Usc.T11.«s1129», "b/2/A/ii", some 45⟩, rules := [{ kind := .effect, who := "secured claim class", what := "property sold free and clear with liens attaching to proceeds", quote := "for the sale, subject to section 363(k) of this title" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1129», "b/2/A/iii", some 46⟩, rules := [{ kind := .effect, who := "secured claim class", what := "holders realize indubitable equivalent of claims", quote := "for the realization by such holders of" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1129», "b/2/B", some 47⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T11.«s1129», "b/2/B/i", some 48⟩, rules := [{ kind := .effect, who := "unsecured claim class", what := "holders receive or retain full allowed value on effective date", quote := "receive or retain on account of such" }] },
@@ -1249,7 +1250,7 @@ noncomputable def c_s1165 : Coverage :=
 noncomputable def c_s1166 : Coverage :=
   { sec := UsLaw.Usc.T11.«s1166»,
     items := [
-      { loc := ⟨UsLaw.Usc.T11.«s1166», "", none⟩, rules := [{ kind := .effect, who := "trustee and debtor", what := "subject to subtitle IV of title 49 and regulatory orders", exc := ["abandonment, merger, financial modification, or security issuance under plan"], refs := [⟨UsLaw.Usc.T11.«s1166», "1", some 0⟩, ⟨UsLaw.Usc.T11.«s1166», "2", some 1⟩, ⟨UsLaw.Usc.T49.«stIV», "", none⟩], quote := "trustee and the debtor are subject to" }] },
+      { loc := ⟨UsLaw.Usc.T11.«s1166», "", none⟩, rules := [{ kind := .effect, who := "trustee and debtor", what := "subject to subtitle IV of title 49 and regulatory orders", exc := ["abandonment, merger, financial modification, or security issuance under plan"], refs := [⟨UsLaw.Usc.T11.«s1166», "1", some 0⟩, ⟨UsLaw.Usc.T11.«s1166», "2", some 1⟩], quote := "trustee and the debtor are subject to" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1166», "1", some 0⟩, rules := [{ kind := .effect, who := "regulatory order requiring money expenditure from estate", what := "not effective unless approved by court", refs := [⟨UsLaw.Usc.T11.«s1166», "", none⟩], quote := "not effective unless approved by the" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1166», "2", some 1⟩, rules := [{ kind := .effect, who := "provisions of chapter 11", what := "subject to section 601(b) of Regional Rail Reorganization Act", refs := [⟨UsLaw.Usc.T45.«s791», "b", some 4⟩], quote := "provisions of this chapter are subject" }] }],
     worded := [none, some 0, some 1] }
@@ -1289,7 +1290,7 @@ noncomputable def c_s1169 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T11.«s1169», "a", some 0⟩, rules := [{ kind := .duty, who := "lessor of rejected railroad line", what := "operate line after court approval of trustee election not to operate", exc := ["subsection (b) applies"], refs := [⟨UsLaw.Usc.T11.«s1169», "b", some 1⟩, ⟨UsLaw.Usc.T11.«s365», "", none⟩], quote := "lessor under such lease, after such" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1169», "b", some 1⟩, rules := [{ kind := .duty, who := "court", what := "order trustee to continue operation for lessor's account", cond := ["operation by lessor impracticable or contrary to public interest"], refs := [⟨UsLaw.Usc.T11.«s1170», "", none⟩], quote := "court, on request of such lessor" }] },
-      { loc := ⟨UsLaw.Usc.T11.«s1169», "c", some 2⟩, rules := [{ kind := .effect, who := "lessor operating line", what := "deemed carrier subject to subtitle IV of title 49", refs := [⟨UsLaw.Usc.T11.«s1169», "a", some 0⟩, ⟨UsLaw.Usc.T49.«stIV», "", none⟩], quote := "lessor is deemed a carrier subject" }] }],
+      { loc := ⟨UsLaw.Usc.T11.«s1169», "c", some 2⟩, rules := [{ kind := .effect, who := "lessor operating line", what := "deemed carrier subject to subtitle IV of title 49", refs := [⟨UsLaw.Usc.T11.«s1169», "a", some 0⟩], quote := "lessor is deemed a carrier subject" }] }],
     worded := [some 0, some 1, some 2] }
 
 noncomputable def c_s1170 : Coverage :=
@@ -1333,7 +1334,7 @@ noncomputable def c_s1173 : Coverage :=
   { sec := UsLaw.Usc.T11.«s1173»,
     items := [
       { loc := ⟨UsLaw.Usc.T11.«s1173», "a", some 0⟩, rules := [{ kind := .duty, who := "court", what := "confirm a plan", cond := ["a/1", "a/2", "a/3", "a/4"], quote := "The court shall confirm a plan" }] },
-      { loc := ⟨UsLaw.Usc.T11.«s1173», "a/1", some 1⟩, rules := [{ kind := .other, who := "court", what := "applicable requirements of ref met", refs := [⟨UsLaw.Usc.T11.«s1173», "a", some 0⟩], quote := "applicable requirements of [ref] have" }] },
+      { loc := ⟨UsLaw.Usc.T11.«s1173», "a/1", some 1⟩, rules := [{ kind := .other, who := "court", what := "applicable requirements of ref met", refs := [⟨UsLaw.Usc.T11.«s1173», "a", some 0⟩], quote := "applicable requirements of section 1129 of this title have" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1173», "a/2", some 2⟩, rules := [{ kind := .other, who := "court", what := "creditors and equity holders receive railroad liquidation value", refs := [⟨UsLaw.Usc.T11.«s1173», "a", some 0⟩], quote := "receive or retain under the plan" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1173», "a/3", some 3⟩, rules := [{ kind := .other, who := "court", what := "prospective earnings adequately cover fixed charges", refs := [⟨UsLaw.Usc.T11.«s1173», "a", some 0⟩], quote := "there will be adequate coverage by" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1173», "a/4", some 4⟩, rules := [{ kind := .other, who := "court", what := "plan is consistent with public interest", refs := [⟨UsLaw.Usc.T11.«s1173», "a", some 0⟩], quote := "plan is consistent with the public" }] },
@@ -1385,7 +1386,7 @@ noncomputable def c_s1183 : Coverage :=
       { loc := ⟨UsLaw.Usc.T11.«s1183», "b/5", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T11.«s1183», "b/5/A", some 11⟩, rules := [{ kind := .duty, who := "trustee", what := "perform duties under section 704 and 1106", cond := ["debtor ceases as debtor in possession"], quote := "perform the duties specified in section" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1183», "b/5/B", some 12⟩, rules := [{ kind := .power, who := "trustee", what := "operate business of debtor", cond := ["debtor ceases as debtor in possession"], quote := "be authorized to operate the business" }] },
-      { loc := ⟨UsLaw.Usc.T11.«s1183», "b/6", some 13⟩, rules := [{ kind := .duty, who := "trustee", what := "perform specified domestic support obligation duties", cond := ["claim for domestic support obligation exists"], quote := "perform the duties specified in [ref]" }] },
+      { loc := ⟨UsLaw.Usc.T11.«s1183», "b/6", some 13⟩, rules := [{ kind := .duty, who := "trustee", what := "perform specified domestic support obligation duties", cond := ["claim for domestic support obligation exists"], quote := "perform the duties specified in section 704(c) of this title" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1183», "b/7", some 14⟩, rules := [{ kind := .duty, who := "trustee", what := "facilitate development of consensual reorganization plan", quote := "facilitate the development of a consensual" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1183», "c", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T11.«s1183», "c/1", some 16⟩, rules := [{ kind := .effect, who := "trustee", what := "service terminates upon substantial consummation of confirmed plan", exc := ["reappointed by United States trustee"], quote := "service of the trustee in the" }] },
@@ -1420,7 +1421,7 @@ noncomputable def c_s1187 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T11.«s1187», "a", some 0⟩, rules := [{ kind := .duty, who := "debtor", what := "file documents required by ref", when := "upon electing subchapter V", quote := "debtor shall file the documents required" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1187», "b", some 1⟩, rules := [{ kind := .duty, who := "debtor", what := "comply with section 308 and ref requirements", quote := "debtor, in addition to the duties" }] },
-      { loc := ⟨UsLaw.Usc.T11.«s1187», "c", some 2⟩, rules := [{ kind := .effect, who := "debtor", what := "ref applies", cond := ["court orders that ref applies"], quote := "If the court orders under [ref]" }] }],
+      { loc := ⟨UsLaw.Usc.T11.«s1187», "c", some 2⟩, rules := [{ kind := .effect, who := "debtor", what := "ref applies", cond := ["court orders that ref applies"], quote := "If the court orders under section 1181(b) of this title" }] }],
     worded := [some 0, some 1, some 2] }
 
 noncomputable def c_s1188 : Coverage :=
@@ -1505,7 +1506,7 @@ noncomputable def c_s1194 : Coverage :=
 noncomputable def c_s1195 : Coverage :=
   { sec := UsLaw.Usc.T11.«s1195»,
     items := [
-      { loc := ⟨UsLaw.Usc.T11.«s1195», "", none⟩, rules := [{ kind := .exemption, who := "professional creditor", what := "not disqualified for employment solely for prepetition claim under $10,000", amt := "$10,000", quote := "not disqualified for employment under [ref]," }] }],
+      { loc := ⟨UsLaw.Usc.T11.«s1195», "", none⟩, rules := [{ kind := .exemption, who := "professional creditor", what := "not disqualified for employment solely for prepetition claim under $10,000", amt := "$10,000", quote := "not disqualified for employment under section 327 of this title," }] }],
     worded := [none] }
 
 noncomputable def c_s1201 : Coverage :=
@@ -2038,10 +2039,10 @@ noncomputable def c_s1328 : Coverage :=
       { loc := ⟨UsLaw.Usc.T11.«s1328», "b", some 5⟩, rules := [{ kind := .power, who := "court", what := "grant discharge to debtor who has not completed payments", cond := ["b/1-b/3 satisfied"], refs := [⟨UsLaw.Usc.T11.«s1328», "d", some 12⟩], quote := "court may grant a discharge to a debtor" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1328», "b/1", some 6⟩, rules := [{ kind := .other, who := "debtor condition", what := "failure to complete payments is not justly accountable", quote := "failure to complete such payments is due" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1328», "b/2", some 7⟩, rules := [{ kind := .other, who := "distribution condition", what := "unsecured property distributed not less than chapter 7 liquidation value", quote := "not less than the amount that would have been paid" }] },
-      { loc := ⟨UsLaw.Usc.T11.«s1328», "b/3", some 8⟩, rules := [{ kind := .other, who := "modification condition", what := "modification of plan is not practicable", quote := "modification of the plan under [ref] is not practicable" }] },
+      { loc := ⟨UsLaw.Usc.T11.«s1328», "b/3", some 8⟩, rules := [{ kind := .other, who := "modification condition", what := "modification of plan is not practicable", quote := "modification of the plan under section 1329 of this title is not practicable" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1328», "c", some 9⟩, rules := [{ kind := .effect, who := "discharge under subsection (b)", what := "discharges debtor from unsecured debts except debts in c/1-c/2", refs := [⟨UsLaw.Usc.T11.«s1328», "b", some 5⟩], quote := "discharges the debtor from all unsecured debts" }] },
-      { loc := ⟨UsLaw.Usc.T11.«s1328», "c/1", some 10⟩, rules := [{ kind := .exemption, who := "debt under section 1322(b)(5)", what := "excepted from subsection (b) discharge", quote := "provided for under [ref]" }] },
-      { loc := ⟨UsLaw.Usc.T11.«s1328», "c/2", some 11⟩, rules := [{ kind := .exemption, who := "debt specified in section 523(a)", what := "excepted from subsection (b) discharge", quote := "of a kind specified in [ref]" }] },
+      { loc := ⟨UsLaw.Usc.T11.«s1328», "c/1", some 10⟩, rules := [{ kind := .exemption, who := "debt under section 1322(b)(5)", what := "excepted from subsection (b) discharge", quote := "provided for under section 1322(b)(5) of this title" }] },
+      { loc := ⟨UsLaw.Usc.T11.«s1328», "c/2", some 11⟩, rules := [{ kind := .exemption, who := "debt specified in section 523(a)", what := "excepted from subsection (b) discharge", quote := "of a kind specified in section 523(a) of this title" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1328», "d", some 12⟩, rules := [{ kind := .exemption, who := "allowed claim debt", what := "not discharged if prior trustee approval practicable and not obtained", quote := "does not discharge the debtor from any debt" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1328», "e", some 13⟩, rules := [{ kind := .power, who := "court", what := "revoke discharge within 1 year for fraud", cond := ["obtained through fraud", "and requesting party lacked knowledge"], when := "within one year after discharge", quote := "court may revoke such discharge only if" }] },
       { loc := ⟨UsLaw.Usc.T11.«s1328», "e/1", some 14⟩, rules := [{ kind := .other, who := "revocation condition", what := "discharge obtained through debtor's fraud", quote := "discharge was obtained by the debtor through fraud" }] },

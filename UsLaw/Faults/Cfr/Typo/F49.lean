@@ -1,20 +1,18 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T33.S0
-import UsLaw.Cfr.T33.S10
-import UsLaw.Cfr.T33.S11
+import UsLaw.Cfr.T33.S1
+import UsLaw.Cfr.T33.S2
 import UsLaw.Cfr.T33.S3
 import UsLaw.Cfr.T33.S4
 import UsLaw.Cfr.T33.S5
 import UsLaw.Cfr.T33.S6
 import UsLaw.Cfr.T33.S7
 import UsLaw.Cfr.T33.S8
-import UsLaw.Cfr.T33.S9
 
 namespace UsLaw.Faults.Cfr.Typo.F49
 open UsLaw
 
 /-- /us/cfr/t33/s110.159/b/2: "boundry" is a misspelling of "boundary". -/
-noncomputable def f_1f9e90564514 : Fault := { id := "1f9e90564514", kind := .typo, site := ⟨UsLaw.Cfr.T33.«s110.159», "b/2", some 3⟩, words := "southern boundry of the South Anchorage", evidence := .reading "southern boundry of the South Anchorage" "\"boundry\" is a misspelling of \"boundary\".", note := "\"boundry\" is a misspelling of \"boundary\"." }
+noncomputable def f_1f9e90564514 : Fault := { id := "1f9e90564514", kind := .typo, site := ⟨UsLaw.Cfr.T33.«s110.159», "b/2", some 8⟩, words := "southern boundry of the South Anchorage", evidence := .reading "southern boundry of the South Anchorage" "\"boundry\" is a misspelling of \"boundary\".", note := "\"boundry\" is a misspelling of \"boundary\"." }
 /-- /us/cfr/t33/s110.170/b: Uses 'owner' instead of 'owned' in 'any vessel owner, operated, chartered, or leased'. -/
 noncomputable def f_f4f1efbf3772 : Fault := { id := "f4f1efbf3772", kind := .typo, site := ⟨UsLaw.Cfr.T33.«s110.170», "b", some 3⟩, words := "any vessel owner, operated, chartered, or", evidence := .reading "any vessel owner, operated, chartered, or" "Uses 'owner' instead of 'owned' in 'any vessel owner, operated, chartered, or leased'.", note := "Uses 'owner' instead of 'owned' in 'any vessel owner, operated, chartered, or leased'." }
 /-- /us/cfr/t33/s110.30/n: Longitude "70°53′32.6.5″ W." contains a malformed double decimal point. -/
@@ -60,7 +58,7 @@ noncomputable def f_9b2bae8b6b0c : Fault := { id := "9b2bae8b6b0c", kind := .typ
 /-- /us/cfr/t33/s117.716/b/5/ii: The word 'than' is missing in 'not more 30 seconds'. -/
 noncomputable def f_50cdc165bf2e : Fault := { id := "50cdc165bf2e", kind := .typo, site := ⟨UsLaw.Cfr.T33.«s117.716», "b/5/ii", some 15⟩, words := "light not more 30 seconds", evidence := .reading "light not more 30 seconds" "The word 'than' is missing in 'not more 30 seconds'.", note := "The word 'than' is missing in 'not more 30 seconds'." }
 /-- /us/cfr/t33/s117.733/l/4: 'provide in (117.31(b)' has a typo ('provide' for 'provided') and an unbalanced parenthesis replacing '§'. -/
-noncomputable def f_742fe22f11f0 : Fault := { id := "742fe22f11f0", kind := .typo, site := ⟨UsLaw.Cfr.T33.«s117.733», "l/4", some 49⟩, words := "provide in (117.31(b)", evidence := .reading "provide in (117.31(b)" "'provide in (117.31(b)' has a typo ('provide' for 'provided') and an unbalanced parenthesis replacing '§'.", note := "'provide in (117.31(b)' has a typo ('provide' for 'provided') and an unbalanced parenthesis replacing '§'." }
+noncomputable def f_742fe22f11f0 : Fault := { id := "742fe22f11f0", kind := .typo, site := ⟨UsLaw.Cfr.T33.«s117.733», "l/4", some 51⟩, words := "provide in (117.31(b)", evidence := .reading "provide in (117.31(b)" "'provide in (117.31(b)' has a typo ('provide' for 'provided') and an unbalanced parenthesis replacing '§'.", note := "'provide in (117.31(b)' has a typo ('provide' for 'provided') and an unbalanced parenthesis replacing '§'." }
 /-- /us/cfr/t33/s117.793/c/2: 'predicated' is a typo for 'predicted'. -/
 noncomputable def f_8f98208034ec : Fault := { id := "8f98208034ec", kind := .typo, site := ⟨UsLaw.Cfr.T33.«s117.793», "c/2", some 7⟩, words := "six hours after predicated high water", evidence := .reading "six hours after predicated high water" "'predicated' is a typo for 'predicted'.", note := "'predicated' is a typo for 'predicted'." }
 /-- /us/cfr/t33/s117.801/g/1: The words 'of the' are duplicated in 'The draw of the of the Pulaski Bridge'. -/

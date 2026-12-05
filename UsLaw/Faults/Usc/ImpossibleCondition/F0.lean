@@ -1,6 +1,6 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T16.S4
-import UsLaw.Usc.T42.S8
+import UsLaw.Usc.T16.S7
+import UsLaw.Usc.T42.S7
 
 namespace UsLaw.Faults.Usc.ImpossibleCondition.F0
 open UsLaw

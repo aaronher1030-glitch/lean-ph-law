@@ -1,16 +1,14 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T8.S0
+import UsLaw.Cfr.T8.S1
 import UsLaw.Usc.T18.S0
 import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T18.S2
-import UsLaw.Usc.T18.S3
-import UsLaw.Usc.T20.S2
-import UsLaw.Usc.T22.S9
+import UsLaw.Usc.T18.S4
+import UsLaw.Usc.T20.S1
+import UsLaw.Usc.T22.S11
 import UsLaw.Usc.T41.S0
-import UsLaw.Usc.T42.S5
-import UsLaw.Usc.T42.S6
-import UsLaw.Usc.T42.S7
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T42.S26
+import UsLaw.Usc.T42.S4
 import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T50.S2
 import UsLaw.Usc.T8.S0
@@ -64,7 +62,7 @@ noncomputable def c_s1371 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T8.«s1371», "", none⟩, rules := [{ kind := .duty, who := "Attorney General", what := "submit annual report on public charge, indigent sponsors, reimbursements", when := "within 180 days after fiscal year end", refs := [⟨UsLaw.Usc.T8.«s1371», "1", some 0⟩, ⟨UsLaw.Usc.T8.«s1371», "2", some 1⟩, ⟨UsLaw.Usc.T8.«s1371», "3", some 2⟩], quote := "Attorney General shall submit a report to" }] },
       { loc := ⟨UsLaw.Usc.T8.«s1371», "1", some 0⟩, rules := [{ kind := .other, who := "Attorney General", what := "report number of public charge deportations", refs := [⟨UsLaw.Usc.T8.«s1371», "", none⟩], quote := "number of aliens deported on public charge" }] },
-      { loc := ⟨UsLaw.Usc.T8.«s1371», "2", some 1⟩, rules := [{ kind := .other, who := "Attorney General", what := "report number of indigent sponsor determinations", refs := [⟨UsLaw.Usc.T8.«s1371», "", none⟩], quote := "number of determinations made under [ref] during" }] },
+      { loc := ⟨UsLaw.Usc.T8.«s1371», "2", some 1⟩, rules := [{ kind := .other, who := "Attorney General", what := "report number of indigent sponsor determinations", refs := [⟨UsLaw.Usc.T8.«s1371», "", none⟩], quote := "number of determinations made under section 1631(e) of this title during" }] },
       { loc := ⟨UsLaw.Usc.T8.«s1371», "3", some 2⟩, rules := [{ kind := .other, who := "Attorney General", what := "report number and amount of reimbursement actions", refs := [⟨UsLaw.Usc.T8.«s1371», "", none⟩], quote := "number of actions brought, and the amount" }] }],
     worded := [none, some 0, some 1, some 2] }
 
@@ -1530,12 +1528,12 @@ noncomputable def c_s1534 : Coverage :=
       { loc := ⟨UsLaw.Usc.T8.«s1534», "i", some 47⟩, rules := [{ kind := .duty, who := "judge", what := "order alien removed and detained if Government met burden", quote := "the judge shall order the alien" }] },
       { loc := ⟨UsLaw.Usc.T8.«s1534», "j", some 48⟩, rules := [{ kind := .duty, who := "judge", what := "prepare written order stating facts found and legal conclusions", quote := "the judge shall prepare a written" }] },
       { loc := ⟨UsLaw.Usc.T8.«s1534», "k", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T8.«s1534», "k/1", some 50⟩, rules := [{ kind := .prohibition, who := "judge", what := "consider or provide relief based on asylum", refs := [⟨UsLaw.Usc.T8.«s1534», "k", some 49⟩], quote := "asylum under [ref];" }] },
-      { loc := ⟨UsLaw.Usc.T8.«s1534», "k/2", some 51⟩, rules := [{ kind := .prohibition, who := "judge", what := "consider or provide relief based on withholding of removal", refs := [⟨UsLaw.Usc.T8.«s1534», "k", some 49⟩], quote := "by withholding of removal under [ref];" }] },
-      { loc := ⟨UsLaw.Usc.T8.«s1534», "k/3", some 52⟩, rules := [{ kind := .prohibition, who := "judge", what := "consider or provide relief based on cancellation of removal", refs := [⟨UsLaw.Usc.T8.«s1534», "k", some 49⟩], quote := "cancellation of removal under [ref];" }] },
+      { loc := ⟨UsLaw.Usc.T8.«s1534», "k/1", some 50⟩, rules := [{ kind := .prohibition, who := "judge", what := "consider or provide relief based on asylum", refs := [⟨UsLaw.Usc.T8.«s1534», "k", some 49⟩], quote := "asylum under section 1158 of this title;" }] },
+      { loc := ⟨UsLaw.Usc.T8.«s1534», "k/2", some 51⟩, rules := [{ kind := .prohibition, who := "judge", what := "consider or provide relief based on withholding of removal", refs := [⟨UsLaw.Usc.T8.«s1534», "k", some 49⟩], quote := "by withholding of removal under" }] },
+      { loc := ⟨UsLaw.Usc.T8.«s1534», "k/3", some 52⟩, rules := [{ kind := .prohibition, who := "judge", what := "consider or provide relief based on cancellation of removal", refs := [⟨UsLaw.Usc.T8.«s1534», "k", some 49⟩], quote := "cancellation of removal under section 1229b of this title;" }] },
       { loc := ⟨UsLaw.Usc.T8.«s1534», "k/4", some 53⟩, rules := [{ kind := .prohibition, who := "judge", what := "consider or provide relief based on voluntary departure", refs := [⟨UsLaw.Usc.T8.«s1534», "k", some 49⟩], quote := "voluntary departure under section 1254a(e)" }] },
-      { loc := ⟨UsLaw.Usc.T8.«s1534», "k/5", some 54⟩, rules := [{ kind := .prohibition, who := "judge", what := "consider or provide relief based on adjustment of status", refs := [⟨UsLaw.Usc.T8.«s1534», "k", some 49⟩], quote := "adjustment of status under [ref];" }] },
-      { loc := ⟨UsLaw.Usc.T8.«s1534», "k/6", some 55⟩, rules := [{ kind := .prohibition, who := "judge", what := "consider or provide relief based on registry", refs := [⟨UsLaw.Usc.T8.«s1534», "k", some 49⟩], quote := "registry under [ref]." }] },
+      { loc := ⟨UsLaw.Usc.T8.«s1534», "k/5", some 54⟩, rules := [{ kind := .prohibition, who := "judge", what := "consider or provide relief based on adjustment of status", refs := [⟨UsLaw.Usc.T8.«s1534», "k", some 49⟩], quote := "adjustment of status under section 1255 of this title;" }] },
+      { loc := ⟨UsLaw.Usc.T8.«s1534», "k/6", some 55⟩, rules := [{ kind := .prohibition, who := "judge", what := "consider or provide relief based on registry", refs := [⟨UsLaw.Usc.T8.«s1534», "k", some 49⟩], quote := "registry under section 1259 of this title." }] },
       { loc := ⟨UsLaw.Usc.T8.«s1534», "l", some 56⟩, rules := [{ kind := .duty, who := "Attorney General", what := "submit report to Congress on alien terrorist removal proceedings", when := "not later than 3 months from December 28, 2001", quote := "Attorney General shall submit to Congress" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56] }
 

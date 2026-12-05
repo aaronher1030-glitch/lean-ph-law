@@ -1,1001 +1,37 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T12.S5
 import UsLaw.Cfr.T17.S0
 import UsLaw.Cfr.T17.S1
-import UsLaw.Cfr.T17.S2
-import UsLaw.Cfr.T17.S3
-import UsLaw.Cfr.T17.S8
-import UsLaw.Cfr.T5.S13
-import UsLaw.Usc.T15.S0
+import UsLaw.Cfr.T17.S10
+import UsLaw.Cfr.T17.S11
+import UsLaw.Cfr.T17.S4
+import UsLaw.Cfr.T17.S9
+import UsLaw.Cfr.T31.S3
+import UsLaw.Cfr.T32.S3
+import UsLaw.Cfr.T5.S5
+import UsLaw.Cfr.T5.S9
+import UsLaw.Usc.T10.S6
+import UsLaw.Usc.T12.S6
+import UsLaw.Usc.T15.S8
+import UsLaw.Usc.T18.S0
+import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T18.S2
+import UsLaw.Usc.T26.S0
+import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T28.S1
+import UsLaw.Usc.T28.S2
+import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T32.S0
+import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T44.S0
+import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T7.S0
+import UsLaw.Usc.T7.S10
+import UsLaw.Usc.T7.S2
+import UsLaw.Usc.T7.S3
 
 namespace UsLaw.Rules.Cfr.T17.N2
 open UsLaw
-
-noncomputable def c_s5_2 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s5.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s5.2», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "apply to any retail forex transaction", quote := "shall be applicable to any retail" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.2», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "cheat or defraud or attempt to cheat or defraud any person", scope := "retail forex transactions", quote := "To cheat or defraud or attempt" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.2», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "willfully make false reports, statements, or records", scope := "retail forex transactions", quote := "Willfully to make or cause to" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.2», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "any person", what := "willfully deceive or attempt to deceive any person", scope := "retail forex transactions", quote := "Willfully to deceive or attempt to" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.2», "c/1", some 6⟩, rules := [{ kind := .prohibition, who := "counterparty", what := "act as counterparty for account with unauthorized discretion", refs := [⟨UsLaw.Cfr.T17.«s5.2», "c/2", some 7⟩], quote := "No person who acts as the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.2», "c/2", some 7⟩, rules := [{ kind := .definition, who := "affiliate", what := "person controlling, controlled by or under common control with the first person", scope := "c", quote := "an “affiliate” of a person means" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7] }
-
-noncomputable def c_s5_20 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s5.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s5.20», "a", some 0⟩, rules := [{ kind := .procedure, who := "person subject to call", what := "prepare and transmit special call information as specified in call", quote := "All information required upon special call" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.20», "b", some 1⟩, rules := [{ kind := .duty, who := "RFED, FCM, and introducing broker", what := "file names and addresses of persons exercising trading control over accounts", when := "upon call by Commission", quote := "file with the Commission the names" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.20», "c", some 2⟩, rules := [{ kind := .duty, who := "RFED, FCM, or introducing broker", what := "furnish specified information concerning accounts owning or controlling open transaction positions", when := "upon special call by Commission", refs := [⟨UsLaw.Cfr.T17.«s5.20», "c/1", some 3⟩, ⟨UsLaw.Cfr.T17.«s5.20», "c/2", some 4⟩, ⟨UsLaw.Cfr.T17.«s5.20», "c/3", some 5⟩, ⟨UsLaw.Cfr.T17.«s5.20», "c/4", some 6⟩, ⟨UsLaw.Cfr.T17.«s5.20», "c/5", some 7⟩, ⟨UsLaw.Cfr.T17.«s5.20», "c/6", some 8⟩], quote := "furnish to the Commission the following" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.20», "c/1", some 3⟩, rules := [{ kind := .definition, who := "open position account information", what := "name, address, and telephone number of account holder", scope := "c", quote := "name, address, and telephone number" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.20», "c/2", some 4⟩, rules := [{ kind := .definition, who := "open position account information", what := "principal business or occupation of account holder", scope := "c", quote := "principal business or occupation of the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.20», "c/3", some 5⟩, rules := [{ kind := .definition, who := "open position account information", what := "name, address, and principal business of trading controller", scope := "c", quote := "name, address and principal business or" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.20», "c/4", some 6⟩, rules := [{ kind := .definition, who := "open position account information", what := "name and address of person holding ten percent financial interest", scope := "c", quote := "financial interest of ten percent or" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.20», "c/5", some 7⟩, rules := [{ kind := .definition, who := "open position account information", what := "number of open retail forex positions introduced or carried", scope := "c", quote := "number of open retail forex transaction" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.20», "c/6", some 8⟩, rules := [{ kind := .definition, who := "open position account information", what := "total number of retail forex transactions delivered against", scope := "c", quote := "total number of retail forex transactions" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.20», "d", some 9⟩, rules := [{ kind := .power, who := "Director of MPD and Director of Enforcement", what := "issue special calls under section", quote := "delegates, until the Commission orders otherwise" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s5_21 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s5.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s5.21», "", none⟩, rules := [{ kind := .duty, who := "Commission registrant subject to part 5", what := "diligently supervise handling of accounts and registrant business activities", exc := ["associated person with no supervisory duties"], quote := "must diligently supervise the handling by" }] }],
-    worded := [none] }
-
-noncomputable def c_s5_22 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s5.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s5.22», "a", some 0⟩, rules := [{ kind := .duty, who := "person registered as retail foreign exchange dealer", what := "become and remain member of registered futures association", quote := "must become and remain a member" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.22», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.22», "b/1", some 2⟩, rules := [{ kind := .duty, who := "person required to register as introducing broker", what := "become and remain member of registered futures association", cond := ["solicits or accepts retail forex orders"], refs := [⟨UsLaw.Cfr.T17.«s5.22», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.22», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person required to register as commodity pool operator", what := "become and remain member of registered futures association", cond := ["operates or solicits pooled vehicle engaging forex"], refs := [⟨UsLaw.Cfr.T17.«s5.22», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.22», "b/3", some 4⟩, rules := [{ kind := .duty, who := "person required to register as commodity trading advisor", what := "become and remain member of registered futures association", cond := ["exercises or obtains discretionary forex trading authority"], quote := "must become and remain a member" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s5_23 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s5.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "a/1", some 1⟩, rules := [{ kind := .duty, who := "RFED, FCM, or introducing broker", what := "obtain written prior specific consent of retail forex customer", exc := ["made at customer request"], quote := "must obtain the written prior and" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "a/2", some 2⟩, rules := [{ kind := .permission, who := "designated self-regulatory organization", what := "permit assignments or transfers under rules establishing notice requirements", cond := ["absent customer request or written consent"], quote := "may be permitted under rules of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "a/3", some 3⟩, rules := [{ kind := .duty, who := "transferee RFED, FCM, or introducing broker", what := "provide risk disclosure statements and receive signed acknowledgments", exc := ["transferee has clear written evidence", "transfer between introducing brokers under same guarantor"], when := "within 60 days of assignments", refs := [⟨UsLaw.Cfr.T17.«s5.23», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T17.«s5.23», "a/3/ii", some 5⟩], quote := "must provide to the retail forex" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "a/3/i", some 4⟩, rules := [{ kind := .exemption, who := "transferee RFED, FCM, or introducing broker", what := "need not provide disclosures and receive acknowledgments", cond := ["clear written evidence of customer receipt"], refs := [⟨UsLaw.Cfr.T17.«s5.23», "a/3", some 3⟩], quote := "This requirement shall not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "a/3/ii", some 5⟩, rules := [{ kind := .exemption, who := "transferee RFED, FCM, or introducing broker", what := "need not provide disclosures and receive acknowledgments", cond := ["transfer between guaranteed IBs maintaining acknowledgments"], refs := [⟨UsLaw.Cfr.T17.«s5.23», "a/3", some 3⟩], quote := "This requirement shall not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "b", some 6⟩, rules := [{ kind := .duty, who := "RFED, FCM, or introducing broker", what := "file with Commission prior notice of customer account transfer", cond := ["transfer not customer initiated", "involves 50 percent or more accounts"], quote := "shall file with the Commission prior" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "c/1", some 8⟩, rules := [{ kind := .procedure, who := "RFED, FCM, or introducing broker", what := "include transferor name, principal business address, and telephone number", refs := [⟨UsLaw.Cfr.T17.«s5.23», "b", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "c/2", some 9⟩, rules := [{ kind := .procedure, who := "RFED, FCM, or introducing broker", what := "include transferee name, principal business address, and telephone number", refs := [⟨UsLaw.Cfr.T17.«s5.23», "b", some 6⟩], quote := "The name, principal business address and" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "c/3", some 10⟩, rules := [{ kind := .procedure, who := "RFED, FCM, or introducing broker", what := "include designated self-regulatory organization for transferor and transferee firms", refs := [⟨UsLaw.Cfr.T17.«s5.23», "b", some 6⟩], quote := "The designated self-regulatory organization for the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "c/4", some 11⟩, rules := [{ kind := .procedure, who := "RFED, FCM, or introducing broker", what := "include brief statement of reasons for transfer", refs := [⟨UsLaw.Cfr.T17.«s5.23», "b", some 6⟩], quote := "A brief statement as to the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "c/5", some 12⟩, rules := [{ kind := .procedure, who := "RFED, FCM, or introducing broker", what := "include copy of customer notices regarding transfers", refs := [⟨UsLaw.Cfr.T17.«s5.23», "b", some 6⟩], quote := "A copy of any notices to" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "c/6", some 13⟩, rules := [{ kind := .procedure, who := "RFED, FCM, or introducing broker", what := "include statement of number of accounts to be transferred", refs := [⟨UsLaw.Cfr.T17.«s5.23», "b", some 6⟩], quote := "A statement of the number of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "d", some 14⟩, rules := [{ kind := .prohibition, who := "RFED or FCM", what := "initiate bulk liquidation of properly margined retail forex transactions", exc := ["complies with DSRO rules", "provides Commission prior written notice"], quote := "may not initiate the bulk liquidation" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "e", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "e/1", some 16⟩, rules := [{ kind := .procedure, who := "RFED or FCM", what := "include initiating firm name, principal business address, and telephone number", refs := [⟨UsLaw.Cfr.T17.«s5.23», "d", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "e/2", some 17⟩, rules := [{ kind := .procedure, who := "RFED or FCM", what := "include brief statement of reasons for liquidation", refs := [⟨UsLaw.Cfr.T17.«s5.23», "d", some 14⟩], quote := "A brief statement of the reasons" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "e/3", some 18⟩, rules := [{ kind := .procedure, who := "RFED or FCM", what := "include copy of notices to customers regarding liquidation", refs := [⟨UsLaw.Cfr.T17.«s5.23», "d", some 14⟩], quote := "A copy of any notices to" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "e/4", some 19⟩, rules := [{ kind := .procedure, who := "RFED or FCM", what := "include statement of number of accounts to be liquidated", refs := [⟨UsLaw.Cfr.T17.«s5.23», "d", some 14⟩], quote := "A statement of the number of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "f", some 20⟩, rules := [{ kind := .procedure, who := "filer", what := "file notice with designated recipients", when := "five business days prior to transfer or liquidation", refs := [⟨UsLaw.Cfr.T17.«s5.23», "b", some 6⟩, ⟨UsLaw.Cfr.T17.«s5.23», "d", some 14⟩], quote := "shall be filed five business days" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "g", some 21⟩, rules := [{ kind := .effect, who := "requirements of this section", what := "does not affect SRO or customer agreement obligations", quote := "shall not affect the obligations of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.23», "h", some 22⟩, rules := [{ kind := .duty, who := "filer", what := "file corrective notice explaining failure to complete transfer", cond := ["proposed transfer not completed per notice"], when := "within five business days of scheduled date", refs := [⟨UsLaw.Cfr.T17.«s5.23», "b", some 6⟩], quote := "a corrective notice shall be filed" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s5_24 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s5.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s5.24», "", none⟩, rules := [{ kind := .effect, who := "provisions of this chapter", what := "apply to person as if expressly set forth in part 5", cond := ["consistent with requirements of part 5"], quote := "all other provisions of this chapter" }] }],
-    worded := [none] }
-
-noncomputable def c_s5_25 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s5.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s5.25», "", none⟩, rules := [{ kind := .effect, who := "specified provisions of the Act", what := "apply to retail forex transactions subject to part 5", exc := ["otherwise specified", "context otherwise requires"], refs := [⟨UsLaw.Cfr.T17.«s5.1», "", none⟩], quote := "provisions of Sections 4b, 4c(b)" }] }],
-    worded := [none] }
-
-noncomputable def c_s5_3 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s5.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/1/i/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/1/i/B", some 4⟩, rules := [{ kind := .duty, who := "affiliated person of a futures commission merchant", what := "register as retail foreign exchange dealer", cond := ["solicits orders from non-ECP", "accepts money or property or extends credit"], refs := [⟨UsLaw.Cfr.T17.«s5.1», "a", some 0⟩], quote := "is required to register as a" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/1/ii", some 5⟩, rules := [{ kind := .duty, who := "associated person of affiliated person", what := "register as associated person of affiliated person of FCM", refs := [⟨UsLaw.Cfr.T17.«s5.1», "c", some 2⟩], quote := "is required to register as an" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/2/i", some 7⟩, rules := [{ kind := .duty, who := "commodity pool operator", what := "register as a commodity pool operator", refs := [⟨UsLaw.Cfr.T17.«s5.1», "d/1", some 6⟩], quote := "is required to register as a" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/2/ii", some 8⟩, rules := [{ kind := .duty, who := "associated person of commodity pool operator", what := "register as associated person of a commodity pool operator", refs := [⟨UsLaw.Cfr.T17.«s5.1», "d/2", some 7⟩], quote := "is required to register as an" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/3/i", some 10⟩, rules := [{ kind := .duty, who := "commodity trading advisor", what := "register as a commodity trading advisor", refs := [⟨UsLaw.Cfr.T17.«s5.1», "e/1", some 11⟩], quote := "is required to register as a" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/3/ii", some 11⟩, rules := [{ kind := .duty, who := "associated person of commodity trading advisor", what := "register as associated person of a commodity trading advisor", refs := [⟨UsLaw.Cfr.T17.«s5.1», "e/2", some 12⟩], quote := "is required to register as an" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/4/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/4/i/A", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/4/i/B", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/4/i/C", some 16⟩, rules := [{ kind := .duty, who := "futures commission merchant", what := "register as a retail foreign exchange dealer", cond := ["not primarily engaged in specified activities", "solicits non-ECP orders", "accepts funds or extends credit"], quote := "is required to register as a" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/4/ii", some 17⟩, rules := [{ kind := .duty, who := "associated person of futures commission merchant", what := "register as associated person of futures commission merchant", refs := [⟨UsLaw.Cfr.T17.«s5.3», "a/4/i", some 13⟩], quote := "is required to register as an" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/5/i", some 19⟩, rules := [{ kind := .duty, who := "introducing broker", what := "register as an introducing broker", refs := [⟨UsLaw.Cfr.T17.«s5.1», "f/1", some 16⟩], quote := "is required to register as an" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/5/ii", some 20⟩, rules := [{ kind := .duty, who := "associated person of introducing broker", what := "register as an associated person of an introducing broker", refs := [⟨UsLaw.Cfr.T17.«s5.1», "f/2", some 17⟩], quote := "is required to register as an" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/6/i", some 22⟩, rules := [{ kind := .duty, who := "retail foreign exchange dealer", what := "register as a retail foreign exchange dealer", refs := [⟨UsLaw.Cfr.T17.«s5.1», "h/1", some 25⟩], quote := "is required to register as a" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "a/6/ii", some 23⟩, rules := [{ kind := .duty, who := "associated person of retail foreign exchange dealer", what := "register as associated person of retail foreign exchange dealer", refs := [⟨UsLaw.Cfr.T17.«s5.1», "h/2", some 26⟩], quote := "is required to register as an" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.3», "b", some 24⟩, rules := [{ kind := .exemption, who := "person described in paragraph (a)", what := "not register twice in the same capacity", cond := ["already registered in required capacity"], quote := "is not required under this section" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 22, some 23, some 24] }
-
-noncomputable def c_s5_4 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s5.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s5.4», "", none⟩, rules := [{ kind := .effect, who := "Part 4 of this chapter", what := "apply to persons required to register as CPO or CTA", quote := "Part 4 of this chapter applies" }] }],
-    worded := [none] }
-
-noncomputable def c_s5_5 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s5.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s5.5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.5», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "RFED or introducing broker", what := "furnish retail forex customer with separate written disclosure statement", exc := ["/us/cfr/t17/s5.23"], refs := [⟨UsLaw.Cfr.T17.«s5.5», "b", some 5⟩, ⟨UsLaw.Cfr.T17.«s5.5», "e", some 8⟩], quote := "furnishes the retail forex customer with" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.5», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "FCM or introducing broker", what := "furnish customer separate disclosure or as initial page of documents", exc := ["/us/cfr/t17/s5.23"], refs := [⟨UsLaw.Cfr.T17.«s5.5», "b", some 5⟩, ⟨UsLaw.Cfr.T17.«s5.5», "e", some 8⟩, ⟨UsLaw.Cfr.T17.«s1.3», "", none⟩], quote := "furnishes the retail forex customer with" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.5», "a/2", some 4⟩, rules := [{ kind := .duty, who := "RFED, FCM, or introducing broker", what := "receive signed and dated acknowledgment from retail forex customer", exc := ["/us/cfr/t17/s5.23"], when := "before opening account", quote := "Receives from the retail forex customer" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.5», "b", some 5⟩, rules := [{ kind := .procedure, who := "written disclosure statement", what := "include verbatim language prescribed", refs := [⟨UsLaw.Cfr.T17.«s5.5», "a", some 0⟩], quote := "language set forth in the written" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.5», "c", some 6⟩, rules := [{ kind := .duty, who := "RFED, FCM, or introducing broker", what := "retain customer acknowledgment in accordance with § 1.31", refs := [⟨UsLaw.Cfr.T17.«s5.5», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s1.31», "", none⟩], quote := "acknowledgment required by paragraph (a) of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.5», "d", some 7⟩, rules := [{ kind := .effect, who := "this section", what := "not relieve entity from other disclosure obligations", quote := "does not relieve a retail foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.5», "e/1", some 9⟩, rules := [{ kind := .duty, who := "statement required by paragraph (a)", what := "include quarterly account totals and profitability percentages for recent four quarters", refs := [⟨UsLaw.Cfr.T17.«s5.5», "b", some 5⟩, ⟨UsLaw.Cfr.T17.«s5.5», "a", some 0⟩], quote := "Immediately following the language set forth" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.5», "e/1/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.5», "e/1/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.5», "e/1/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.5», "e/2", some 13⟩, rules := [{ kind := .duty, who := "RFED or FCM", what := "provide quarterly non-discretionary account profitability data upon request", refs := [⟨UsLaw.Cfr.T17.«s5.18», "i", some 53⟩], quote := "provide, upon request, to any retail" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s5_6 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s5.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant or registrant FCM or RFED", what := "give immediate telephonic notice confirmed by facsimile of capital deficiency", when := "capital is less than minimum", refs := [⟨UsLaw.Cfr.T17.«s5.7», "", none⟩], quote := "Give telephonic notice, to be confirmed" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant or registrant FCM or RFED", what := "provide documentation reflecting capital condition as of deficiency date", refs := [⟨UsLaw.Cfr.T17.«s5.6», "a/1", some 1⟩], quote := "Provide together with such notice documentation" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant or registrant", what := "file written notice within 24 hours of capital early warning", when := "adjusted net capital below threshold", amt := "$22,000,000", refs := [⟨UsLaw.Cfr.T17.«s5.7», "a/1/i/B", some 4⟩], quote := "file written notice to that effect" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "c", some 7⟩, rules := [{ kind := .duty, who := "applicant or registrant", what := "provide same-day facsimile notice and report within 48 hours of recordkeeping failure", quote := "provide facsimile notice of such fact" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "d", some 8⟩, rules := [{ kind := .duty, who := "applicant or registrant", what := "give facsimile notice within 24 hours and report within 48 hours", when := "notified of material inadequacy", refs := [⟨UsLaw.Cfr.T17.«s1.16», "e/2", some 23⟩, ⟨UsLaw.Cfr.T17.«s1.16», "d/2", some 16⟩], quote := "give facsimile notice of such material" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "e", some 9⟩, rules := [{ kind := .duty, who := "self-regulatory organization", what := "report registrant failure immediately by telephone confirmed by facsimile", refs := [⟨UsLaw.Cfr.T17.«s5.6», "h", some 15⟩], quote := "immediately report this failure by telephone" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "f", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "f/1", some 11⟩, rules := [{ kind := .duty, who := "RFED or FCM", what := "provide notice of 20 percent net capital reduction", when := "within 2 business days", quote := "notice must be provided within two" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "f/2", some 12⟩, rules := [{ kind := .duty, who := "RFED or FCM", what := "provide notice of 30 percent excess net capital reduction", exc := ["ordinary course affiliate transactions settled in 2 days"], when := "at least 2 business days prior", refs := [⟨UsLaw.Cfr.T17.«s1.17», "f", some 178⟩], quote := "notice must be provided at least" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "f/3", some 13⟩, rules := [{ kind := .power, who := "Market Participants Division", what := "require information regarding substantial reduction in capital from FCM or RFED", when := "within 3 business days of request", refs := [⟨UsLaw.Cfr.T17.«s5.10», "a/2", some 9⟩], quote := "may require that the futures commission" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "g", some 14⟩, rules := [{ kind := .duty, who := "FCM or RFED", what := "report retail forex obligation asset deficiency immediately by telephone and facsimile", refs := [⟨UsLaw.Cfr.T17.«s5.8», "", none⟩], quote := "report such deficiency immediately by telephone" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "h", some 15⟩, rules := [{ kind := .procedure, who := "applicant, registrant, or SRO", what := "file notices and reports with Commission regional office, NFA, and Chief Accountant", quote := "Every notice and written report required" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.6», "h/i", some 16⟩, rules := [{ kind := .permission, who := "FCM or RFED", what := "submit notices electronically using assigned user authentication", quote := "may be submitted to the Commission" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s5_7 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s5.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "a/1/i/A", some 3⟩, rules := [{ kind := .duty, who := "FCM or RFED", what := "maintain adjusted net capital", amt := ">= $20,000,000", refs := [⟨UsLaw.Cfr.T17.«s5.7», "a/1/i", some 2⟩], quote := "maintain adjusted net capital equal to" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "a/1/i/B", some 4⟩, rules := [{ kind := .duty, who := "FCM or RFED", what := "maintain adjusted net capital", amt := ">= $20,000,000 + 5% * excess forex obligation", refs := [⟨UsLaw.Cfr.T17.«s5.7», "a/1/i", some 2⟩], quote := "total retail forex obligation in excess" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "a/1/i/C", some 5⟩, rules := [{ kind := .duty, who := "FCM or RFED", what := "maintain adjusted net capital", amt := ">= amount required under § 1.17", refs := [⟨UsLaw.Cfr.T17.«s5.7», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T17.«s1.17», "", none⟩], quote := "any amount required under § 1.17" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "a/1/i/D", some 6⟩, rules := [{ kind := .duty, who := "FCM or RFED", what := "maintain adjusted net capital", amt := ">= RFA adjusted net capital requirement", refs := [⟨UsLaw.Cfr.T17.«s5.7», "a/1/i", some 2⟩], quote := "amount of adjusted net capital required" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "a/1/ii", some 7⟩, rules := [{ kind := .effect, who := "RFED", what := "treat as FCM, applicant, or registrant under § 1.17", refs := [⟨UsLaw.Cfr.T17.«s1.17», "", none⟩], quote := "Section 1.17 of this chapter shall" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "a/2", some 8⟩, rules := [{ kind := .prohibition, who := "Commission", what := "register applicant failing to demonstrate compliance to RFA", refs := [⟨UsLaw.Cfr.T17.«s5.7», "", none⟩], quote := "No person applying for registration as" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "a/3", some 9⟩, rules := [{ kind := .duty, who := "registrant", what := "comply with section at all times and demonstrate compliance", refs := [⟨UsLaw.Cfr.T17.«s5.7», "", none⟩], quote := "must be in compliance with this" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "a/4", some 10⟩, rules := [{ kind := .duty, who := "registrant not in compliance", what := "liquidate or transfer accounts and cease retail forex transactions", exc := ["granted up to 10 days by Commission or DSRO"], refs := [⟨UsLaw.Cfr.T17.«s5.7», "a/3", some 9⟩], quote := "either liquidate or transfer all retail" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b/1", some 12⟩, rules := [{ kind := .effect, who := "applicant or registrant", what := "compute asset or liability under Rule 15c3-1", exc := ["specifically stated otherwise in section or § 1.17"], refs := [⟨UsLaw.Cfr.T17.«s240.15c3-1», "", none⟩, ⟨UsLaw.Cfr.T17.«s1.17», "", none⟩], quote := "shall be in accordance with § 240.15c3-1" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b/2/i", some 14⟩, rules := [{ kind := .duty, who := "applicant or registrant", what := "mark positions to market and adjust daily", quote := "must be marked to market and" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b/2/ii", some 15⟩, rules := [{ kind := .duty, who := "applicant or registrant", what := "exclude deficit or unsecured debit forex accounts from current assets", refs := [⟨UsLaw.Cfr.T17.«s1.17», "c/3", some 71⟩], quote := "Current assets must exclude any retail" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b/2/iii", some 16⟩, rules := [{ kind := .duty, who := "applicant or registrant", what := "exclude unsecured receivables from OTC forex unless from specified ECP", refs := [⟨UsLaw.Cfr.T17.«s5.7», "b/2/iii/A", some 17⟩, ⟨UsLaw.Cfr.T17.«s5.7», "b/2/iii/B", some 18⟩, ⟨UsLaw.Cfr.T17.«s5.7», "b/2/iii/C", some 19⟩, ⟨UsLaw.Cfr.T17.«s5.7», "b/2/iii/D", some 20⟩, ⟨UsLaw.Cfr.T17.«s5.7», "b/2/iii/E", some 21⟩, ⟨UsLaw.Cfr.T17.«s5.7», "b/2/iii/F", some 22⟩], quote := "Current assets must exclude any unsecured" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b/2/iii/A", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b/2/iii/B", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b/2/iii/C", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b/2/iii/D", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b/2/iii/E", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b/2/iii/F", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b/2/iv", some 23⟩, rules := [{ kind := .effect, who := "retail forex option", what := "value at exercise value difference or zero", quote := "value attributed to any retail forex" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b/2/v/A", some 25⟩, rules := [{ kind := .effect, who := "retail forex transactions", what := "apply § 1.17(c)(5)(ii) deductions of 6% or 20%", exc := ["covered by open futures contracts"], refs := [⟨UsLaw.Cfr.T17.«s1.17», "c/5/ii", some 88⟩], quote := "capital deductions set forth in § 1.17(c)(5)(ii)" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b/2/v/B", some 26⟩, rules := [{ kind := .effect, who := "retail forex options", what := "apply capital deductions set forth in § 1.17(c)(5)(vi)", refs := [⟨UsLaw.Cfr.T17.«s1.17», "c/5/vi", some 113⟩], quote := "capital deductions set forth in § 1.17(c)(5)(vi)" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "b/2/v/C", some 27⟩, rules := [{ kind := .effect, who := "retail forex positions", what := "do not constitute cover under § 1.17(j) for proprietary futures", refs := [⟨UsLaw.Cfr.T17.«s1.17», "c/5/x", some 123⟩], quote := "shall not constitute cover under § 1.17(j)" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "c", some 28⟩, rules := [{ kind := .duty, who := "applicant or registrant", what := "prepare and keep current ledgers classified into Form 1-FR-FCM subdivisions", quote := "prepare, and keep current, ledgers" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.7», "d", some 29⟩, rules := [{ kind := .duty, who := "applicant or registrant", what := "make, keep, and make available monthly net capital computations", refs := [⟨UsLaw.Cfr.T17.«s5.14», "", none⟩], quote := "must make and keep as a" }] }],
-    worded := [some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s5_8 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s5.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s5.8», "a", some 0⟩, rules := [{ kind := .duty, who := "RFED and FCM", what := "hold § 1.25 assets at qualifying institutions >= total obligation", refs := [⟨UsLaw.Cfr.T17.«s1.25», "", none⟩, ⟨UsLaw.Cfr.T17.«s1.49», "", none⟩], quote := "hold assets solely of the type" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.8», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.8», "b/1", some 2⟩, rules := [{ kind := .definition, who := "qualifying institution in the US", what := "bank or trust company regulated by US banking regulator", scope := "US", refs := [⟨UsLaw.Cfr.T17.«s5.8», "b", some 1⟩], quote := "bank or trust company regulated by" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.8», "b/2", some 3⟩, rules := [{ kind := .definition, who := "qualifying institution in the US", what := "broker-dealer registered with SEC and member of FINRA", scope := "US", refs := [⟨UsLaw.Cfr.T17.«s5.8», "b", some 1⟩], quote := "broker-dealer registered with the Securities" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.8», "b/3", some 4⟩, rules := [{ kind := .definition, who := "qualifying institution in the US", what := "FCM registered with Commission and member of NFA", scope := "US", refs := [⟨UsLaw.Cfr.T17.«s5.8», "b", some 1⟩], quote := "futures commission merchant registered with" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.8», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.8», "c/1", some 6⟩, rules := [{ kind := .definition, who := "qualifying institution in money center country", what := "regulated bank or trust company with capital > $1 billion", amt := "> $1,000,000,000", refs := [⟨UsLaw.Cfr.T17.«s5.8», "c", some 5⟩], quote := "regulatory capital in excess of $1 billion" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.8», "c/2", some 7⟩, rules := [{ kind := .definition, who := "qualifying institution in money center country", what := "equivalent broker-dealer or FCM with capital > $100 million", amt := "> $100,000,000", refs := [⟨UsLaw.Cfr.T17.«s5.8», "c", some 5⟩], quote := "maintains regulatory capital in excess of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.8», "c/3", some 8⟩, rules := [{ kind := .definition, who := "qualifying institution in money center country", what := "FCM registered with Commission and member of NFA", refs := [⟨UsLaw.Cfr.T17.«s5.8», "c", some 5⟩], quote := "futures commission merchant registered with the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.8», "d", some 9⟩, rules := [{ kind := .prohibition, who := "RFED and FCM", what := "count money center country assets without DSRO information agreement", refs := [⟨UsLaw.Cfr.T17.«s5.8», "a", some 0⟩], quote := "Assets held in a money center" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.8», "e", some 10⟩, rules := [{ kind := .prohibition, who := "RFED or FCM", what := "include aggregate retail forex assets as current assets without liability", refs := [⟨UsLaw.Cfr.T17.«s5.7», "", none⟩], quote := "may not include aggregate retail forex" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s5_9 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s5.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s5.9», "a", some 0⟩, rules := [{ kind := .duty, who := "FCM and RFED", what := "collect minimum security deposit set by registered futures association", refs := [⟨UsLaw.Cfr.T17.«s5.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T17.«s5.9», "a/2", some 2⟩, ⟨UsLaw.Cfr.T17.«s5.9», "a/3", some 3⟩], quote := "must collect from each retail forex" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.9», "a/1", some 1⟩, rules := [{ kind := .effect, who := "security deposit minimum", what := "2% notional for major currency pairs and 5% for others", amt := "2% or 5%", refs := [⟨UsLaw.Cfr.T17.«s5.9», "a", some 0⟩], quote := "2% of the notional value" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.9», "a/2", some 2⟩, rules := [{ kind := .effect, who := "security deposit minimum for short options", what := "2% or 5% notional plus customer premium received", amt := "2% or 5% + premium", refs := [⟨UsLaw.Cfr.T17.«s5.9», "a", some 0⟩], quote := "For short options, 2% for" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.9», "a/3", some 3⟩, rules := [{ kind := .effect, who := "security deposit minimum for long options", what := "full premium charged and received", refs := [⟨UsLaw.Cfr.T17.«s5.9», "a", some 0⟩], quote := "full premium charged and received by" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.9», "b", some 4⟩, rules := [{ kind := .duty, who := "retail forex customer", what := "make security deposits in cash or § 1.25 financial instruments", refs := [⟨UsLaw.Cfr.T17.«s1.25», "", none⟩], quote := "Security deposits must be made in" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.9», "c", some 5⟩, rules := [{ kind := .duty, who := "FCM or RFED", what := "collect additional security deposits or liquidate customer positions", cond := ["customer security deposits insufficient"], quote := "required to collect additional security deposits" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.9», "d", some 6⟩, rules := [{ kind := .effect, who := "major currency pair percentage", what := "applies only when both sides involve major currencies", quote := "only applicable when both sides of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s5.9», "e", some 7⟩, rules := [{ kind := .duty, who := "registered futures association", what := "designate major currencies, review annually, and adjust as necessary", when := "no less frequently than annually", quote := "shall designate which currencies are “major" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s7_1 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s7.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s7.1», "", none⟩, rules := [{ kind := .purpose, who := "part 7", what := "sets forth registered entity rules altered or supplemented by Commission", quote := "This part sets forth registered entity" }] }],
-    worded := [none] }
-
-noncomputable def c_s9_1 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "part 9", what := "governs Commission review of adverse exchange actions under section 8c", quote := "This part governs the review by" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.1», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "arbitration proceeding", what := "excluded from part 9 appeal and stay petition", quote := "This part does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.1», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "summary action imposing minor penalty for decorum, attire, or records", what := "excluded from part 9 appeal and stay petition", exc := ["as provided in referenced sections"], refs := [⟨UsLaw.Cfr.T17.«s9.11», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s9.11», "b/3/i", some 11⟩, ⟨UsLaw.Cfr.T17.«s9.11», "c", some 17⟩, ⟨UsLaw.Cfr.T17.«s9.12», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s9.13», "", none⟩], quote := "This part does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.1», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "exchange action from dispute involving cash market transactions not futures-connected", what := "excluded from part 9 appeal and stay petition", quote := "This part does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.1», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Commission", what := "promptly notify appellant and exchange of refusal to accept appeal", cond := ["matters specified in paragraph (b)"], refs := [⟨UsLaw.Cfr.T17.«s9.1», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s9.21», "b", some 1⟩], quote := "promptly notify the appellant and the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.1», "c", some 6⟩, rules := [{ kind := .effect, who := "part 9 rules", what := "apply in entirety to all appeals and related matters", exc := ["otherwise ordered"], quote := "these rules will apply in their" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s9_11 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "a", some 0⟩, rules := [{ kind := .duty, who := "exchange", what := "provide written notice of action", exc := ["DCM summary decorum or attire penalty"], when := "within 30 days after decision final", refs := [⟨UsLaw.Cfr.T17.«s9.12», "", none⟩], quote := "exchange must, within thirty days" },
-        { kind := .prohibition, who := "exchange", what := "make final action effective", exc := ["as provided in section 9.12"], refs := [⟨UsLaw.Cfr.T17.«s9.12», "", none⟩], quote := "No final disciplinary or access denial" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "designated contract market", what := "provide copy of settlement decision", quote := "must be a copy of a" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "designated contract market", what := "provide copy of written decision", refs := [⟨UsLaw.Cfr.T17.«s38.708», "", none⟩], quote := "Section 38.708 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "designated contract market", what := "provide copy of appeal decision or notice", refs := [⟨UsLaw.Cfr.T17.«s9.11», "b/3/i", some 11⟩, ⟨UsLaw.Cfr.T17.«s9.11», "b/3/ii", some 12⟩, ⟨UsLaw.Cfr.T17.«s9.11», "b/3/iii", some 13⟩, ⟨UsLaw.Cfr.T17.«s9.11», "b/3/iv", some 14⟩, ⟨UsLaw.Cfr.T17.«s9.11», "b/3/v", some 15⟩, ⟨UsLaw.Cfr.T17.«s9.11», "b/3/vi", some 16⟩], quote := "Part 38, appendix B, Core Principle 13" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b/2/i", some 7⟩, rules := [{ kind := .duty, who := "swap execution facility", what := "provide copy of settlement decision", quote := "must be a copy of a" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b/2/ii", some 8⟩, rules := [{ kind := .duty, who := "swap execution facility", what := "provide copy of written decision", refs := [⟨UsLaw.Cfr.T17.«s37.206», "d", some 8⟩], quote := "Section 37.206(d) of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b/2/iii", some 9⟩, rules := [{ kind := .duty, who := "swap execution facility", what := "provide copy of appeal decision or notice", refs := [⟨UsLaw.Cfr.T17.«s9.11», "b/3/i", some 11⟩, ⟨UsLaw.Cfr.T17.«s9.11», "b/3/ii", some 12⟩, ⟨UsLaw.Cfr.T17.«s9.11», "b/3/iii", some 13⟩, ⟨UsLaw.Cfr.T17.«s9.11», "b/3/iv", some 14⟩, ⟨UsLaw.Cfr.T17.«s9.11», "b/3/v", some 15⟩, ⟨UsLaw.Cfr.T17.«s9.11», "b/3/vi", some 16⟩], quote := "Part 37, appendix B, Core Principle 2" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b/3/i", some 11⟩, rules := [{ kind := .duty, who := "exchange", what := "include person's name in NFA notice", refs := [⟨UsLaw.Cfr.T17.«s9.11», "b/3", some 10⟩], quote := "The name of the person" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b/3/ii", some 12⟩, rules := [{ kind := .duty, who := "exchange", what := "include statement of reasons in NFA notice", refs := [⟨UsLaw.Cfr.T17.«s9.11», "b/3", some 10⟩], quote := "A statement of the reasons" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b/3/iii", some 13⟩, rules := [{ kind := .duty, who := "exchange", what := "include conclusions and findings in NFA notice", refs := [⟨UsLaw.Cfr.T17.«s9.11», "b/3", some 10⟩], quote := "A statement of the conclusions" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b/3/iv", some 14⟩, rules := [{ kind := .duty, who := "exchange", what := "include action terms in NFA notice", refs := [⟨UsLaw.Cfr.T17.«s9.11», "b/3", some 10⟩], quote := "The terms of the disciplinary" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b/3/v", some 15⟩, rules := [{ kind := .duty, who := "exchange", what := "include action and effective dates in notice", refs := [⟨UsLaw.Cfr.T17.«s9.11», "b/3", some 10⟩], quote := "The date on which the action" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "b/3/vi", some 16⟩, rules := [{ kind := .duty, who := "exchange", what := "include statement of Commission review availability", exc := ["as provided in section 9.1(b)"], refs := [⟨UsLaw.Cfr.T17.«s9.1», "b", some 1⟩], quote := "statement informing the party subject" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "c", some 17⟩, rules := [{ kind := .procedure, who := "exchange", what := "deliver notice personally, by mail, or email", quote := "Delivery of the notice must be" },
-        { kind := .effect, who := "exchange filing with NFA", what := "accomplished when employee verifies BASIC data", quote := "Filing of the notice with the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "d", some 18⟩, rules := [{ kind := .effect, who := "delivery by mail", what := "complete upon deposit in mail", quote := "Delivery by mail to the person" },
-        { kind := .effect, who := "time to file notice or petition", what := "increased by 3 days", cond := ["delivery effected by mail"], quote := "time within which a notice of" },
-        { kind := .effect, who := "delivery by email", what := "complete upon transmission of email", quote := "Delivery by email will be complete" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.11», "e", some 19⟩, rules := [{ kind := .duty, who := "exchange officer, agent, or employee", what := "certify copies of notice and submissions", quote := "must be certified as true and" },
-        { kind := .effect, who := "notice filed with NFA", what := "deemed certified upon BASIC verification", quote := "Notice filed with the NFA is" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s9_12 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.12», "a", some 0⟩, rules := [{ kind := .effect, who := "disciplinary or access denial action", what := "effective at least 15 days after notice", exc := ["early effectiveness under paragraphs (a)(1) through (a)(4)"], refs := [⟨UsLaw.Cfr.T17.«s9.11», "", none⟩, ⟨UsLaw.Cfr.T17.«s9.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T17.«s9.12», "a/2", some 2⟩, ⟨UsLaw.Cfr.T17.«s9.12», "a/3", some 3⟩, ⟨UsLaw.Cfr.T17.«s9.12», "a/4", some 4⟩], quote := "will not become effective until at" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.12», "a/1", some 1⟩, rules := [{ kind := .power, who := "exchange", what := "cause disciplinary action to become effective early", cond := ["immediate action necessary to protect marketplace"], refs := [⟨UsLaw.Cfr.T17.«s9.12», "a", some 0⟩], quote := "exchange reasonably believes, and so states" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.12», "a/2", some 2⟩, rules := [{ kind := .power, who := "exchange", what := "cause disciplinary action to become effective early", cond := ["person impeded progress of disciplinary hearing"], refs := [⟨UsLaw.Cfr.T17.«s9.12», "a", some 0⟩], quote := "person who is within the exchange's" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.12», "a/3", some 3⟩, rules := [{ kind := .power, who := "exchange", what := "cause disciplinary action to become effective early", cond := ["person violated decorum, records, clearing rules"], refs := [⟨UsLaw.Cfr.T17.«s9.12», "a", some 0⟩], quote := "exchange determines that a person has" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.12», "a/4", some 4⟩, rules := [{ kind := .power, who := "exchange", what := "cause disciplinary action to become effective early", cond := ["person consented to penalty and timing"], refs := [⟨UsLaw.Cfr.T17.«s9.12», "a", some 0⟩], quote := "person against whom the action is" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.12», "b", some 5⟩, rules := [{ kind := .duty, who := "exchange", what := "notify disciplined person in writing of reasons", cond := ["action effective prior to 15 days"], refs := [⟨UsLaw.Cfr.T17.«s9.12», "a/1", some 1⟩], quote := "it must notify the person disciplined" },
-        { kind := .duty, who := "exchange", what := "immediately notify Commission by email", cond := ["action effective prior to 15 days"], refs := [⟨UsLaw.Cfr.T17.«s9.12», "a/1", some 1⟩], quote := "exchange must also immediately notify the" },
-        { kind := .effect, who := "time to file petition for stay", what := "increased by 1 day", cond := ["notice delivered by email"], refs := [⟨UsLaw.Cfr.T17.«s9.24», "a/2", some 2⟩], quote := "time within which the person so" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s9_13 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.13», "", none⟩, rules := [{ kind := .duty, who := "exchange", what := "make public findings by disclosing notice information", when := "action becomes effective", refs := [⟨UsLaw.Cfr.T17.«s9.11», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s9.12», "", none⟩], quote := "must make public its findings by" },
-        { kind := .duty, who := "exchange", what := "post notice on public website", when := "action becomes effective", refs := [⟨UsLaw.Cfr.T17.«s9.12», "", none⟩], quote := "posting a notice on its website" },
-        { kind := .duty, who := "exchange", what := "maintain readily available notice on website", quote := "Such notice must be maintained and" }] }],
-    worded := [none] }
-
-noncomputable def c_s9_2 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.2», "a", some 0⟩, rules := [{ kind := .definition, who := "access denial action", what := "proceeding other than disciplinary action denying or limiting membership privileges", quote := "Access denial action means any proceeding" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.2», "b", some 1⟩, rules := [{ kind := .definition, who := "disciplinary action", what := "penalty imposed on person by exchange for rule violations", quote := "Disciplinary action means any suspension, expulsion" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.2», "c", some 2⟩, rules := [{ kind := .definition, who := "exchange", what := "swap execution facility or board of trade designated contract market", quote := "Exchange means a swap execution facility" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.2», "d", some 3⟩, rules := [{ kind := .definition, who := "exchange proceeding", what := "formal or informal exchange proceeding resulting in adverse action", quote := "Exchange proceeding means any formal or" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.2», "e", some 4⟩, rules := [{ kind := .definition, who := "mail", what := "properly addressed and postpaid first class mail, including overnight delivery", quote := "Mail means properly addressed and postpaid" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.2», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.2», "f/1", some 6⟩, rules := [{ kind := .definition, who := "member of an exchange", what := "person admitted to membership, granted privileges, or associated affiliate", quote := "Any person who is admitted to" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.2», "f/2", some 7⟩, rules := [{ kind := .definition, who := "member of an exchange", what := "person who has trading privileges on an exchange", quote := "Any person who has trading privileges" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.2», "g", some 8⟩, rules := [{ kind := .definition, who := "other adverse action and adverse action", what := "exchange action, other than access denial or disciplinary, adversely affecting person", quote := "Other adverse action and adverse action" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.2», "h", some 9⟩, rules := [{ kind := .definition, who := "party", what := "person filing, subject exchange, participant under 9.25, and participating divisions", refs := [⟨UsLaw.Cfr.T17.«s9.25», "", none⟩, ⟨UsLaw.Cfr.T17.«s9.26», "", none⟩], quote := "Party includes the person filing a" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.2», "i", some 10⟩, rules := [{ kind := .definition, who := "record of the exchange proceeding", what := "testimony, exhibits, papers, findings, transcript, and rules forming basis", quote := "Record of the exchange proceeding means" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.2», "j", some 11⟩, rules := [{ kind := .definition, who := "rules of the exchange", what := "constitutional provision, bylaw, rule, regulation, resolution, interpretation, or policy", quote := "Rules of the exchange means any" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.2», "k", some 12⟩, rules := [{ kind := .definition, who := "summary action", what := "disciplinary action imposing penalty under specified core principle provisions", quote := "Summary action means a disciplinary action" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s9_20 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.20», "a", some 0⟩, rules := [{ kind := .right, who := "person subject to action", what := "file notice of appeal", exc := ["provided in section 9.1(b)"], when := "within 30 days after notice delivered", refs := [⟨UsLaw.Cfr.T17.«s9.1», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s9.11», "", none⟩], quote := "may, at any time within thirty" },
-        { kind := .power, who := "Commission", what := "dismiss appeal for untimely notice", quote := "Commission may dismiss any appeal for" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.20», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.20», "b/1", some 2⟩, rules := [{ kind := .duty, who := "appellant", what := "include name and address in notice", refs := [⟨UsLaw.Cfr.T17.«s9.20», "b", some 1⟩], quote := "The name and address of the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.20», "b/2", some 3⟩, rules := [{ kind := .duty, who := "appellant", what := "include exchange proceeding name and docket", refs := [⟨UsLaw.Cfr.T17.«s9.20», "b", some 1⟩], quote := "The name and docket number of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.20», "b/3", some 4⟩, rules := [{ kind := .duty, who := "appellant", what := "include imposition, decision, and effective dates", refs := [⟨UsLaw.Cfr.T17.«s9.20», "b", some 1⟩], quote := "The date on which the disciplinary" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.20», "b/4", some 5⟩, rules := [{ kind := .duty, who := "appellant", what := "include copy of exchange notice", refs := [⟨UsLaw.Cfr.T17.«s9.20», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s9.11», "", none⟩], quote := "A copy of the notice provided" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.20», "b/5", some 6⟩, rules := [{ kind := .duty, who := "appellant", what := "include relief sought from exchange action", refs := [⟨UsLaw.Cfr.T17.«s9.20», "b", some 1⟩], quote := "The relief sought from the action" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.20», "b/6", some 7⟩, rules := [{ kind := .duty, who := "appellant", what := "request record copy and agree to pay", refs := [⟨UsLaw.Cfr.T17.«s9.20», "b", some 1⟩], quote := "appellant's request for a copy of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.20», "b/7", some 8⟩, rules := [{ kind := .duty, who := "appellant", what := "remit nonrefundable filing fee of $100", amt := "$100", refs := [⟨UsLaw.Cfr.T17.«s9.20», "b", some 1⟩], quote := "nonrefundable filing fee of $100 remitted" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s9_21 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.21», "a", some 0⟩, rules := [{ kind := .duty, who := "exchange", what := "file two copies of proceeding record", when := "within 30 days after notice service", refs := [⟨UsLaw.Cfr.T17.«s9.2», "i", some 10⟩], quote := "exchange must file two copies of" },
-        { kind := .duty, who := "exchange", what := "serve copy on parties agreeing to pay", when := "within 30 days after notice service", quote := "serve a copy on the appellant" },
-        { kind := .procedure, who := "exchange", what := "bind, index, tab, and certify record", quote := "The record must be bound as" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.21», "b", some 1⟩, rules := [{ kind := .permission, who := "exchange", what := "file motion to not accept appeal", when := "within 15 days after notice service", refs := [⟨UsLaw.Cfr.T17.«s9.1», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s9.2», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s9.2», "g", some 8⟩], quote := "exchange may file a motion that" },
-        { kind := .duty, who := "exchange", what := "accompany motion with supporting affidavit", refs := [⟨UsLaw.Cfr.T17.«s9.21», "b", some 1⟩], quote := "Such motion must be accompanied by" },
-        { kind := .effect, who := "filing of motion", what := "stays record filing and subsequent submissions", refs := [⟨UsLaw.Cfr.T17.«s9.21», "b", some 1⟩], quote := "will operate to stay the filing" },
-        { kind := .permission, who := "appellant", what := "serve and file response to motion", when := "within 10 days after motion service", refs := [⟨UsLaw.Cfr.T17.«s9.21», "b", some 1⟩], quote := "appellant may serve and file a" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s9_22 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.22», "a", some 0⟩, rules := [{ kind := .duty, who := "person filing notice of appeal", what := "file appeal brief with Proceedings Clerk", when := "within 30 days after record service", refs := [⟨UsLaw.Cfr.T17.«s9.20», "", none⟩], quote := "must perfect the appeal by filing" },
-        { kind := .power, who := "Commission", what := "dismiss appeal for untimely brief", quote := "Commission may dismiss any appeal for" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.22», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.22», "b/1", some 2⟩, rules := [{ kind := .duty, who := "appellant", what := "include statement of issues in brief", refs := [⟨UsLaw.Cfr.T17.«s9.22», "b", some 1⟩], quote := "A statement of the issues presented" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.22», "b/2", some 3⟩, rules := [{ kind := .duty, who := "appellant", what := "include statement of case in brief", refs := [⟨UsLaw.Cfr.T17.«s9.22», "b", some 1⟩], quote := "A statement of the case" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.22», "b/3", some 4⟩, rules := [{ kind := .duty, who := "appellant", what := "include argument with citations in brief", refs := [⟨UsLaw.Cfr.T17.«s9.22», "b", some 1⟩], quote := "An argument. The argument may be" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.22», "b/4", some 5⟩, rules := [{ kind := .duty, who := "appellant", what := "include conclusion stating precise relief sought", refs := [⟨UsLaw.Cfr.T17.«s9.22», "b", some 1⟩], quote := "A conclusion stating the precise relief" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.22», "c", some 6⟩, rules := [{ kind := .prohibition, who := "appellant", what := "exceed 35 pages for appeal brief", exc := ["prior leave of Commission"], amt := "35 pages", quote := "may not exceed thirty-five pages" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s9_23 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.23», "a", some 0⟩, rules := [{ kind := .duty, who := "exchange", what := "file answering brief with Commission", when := "within 30 days after brief service", quote := "exchange must file with the Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.23», "b", some 1⟩, rules := [{ kind := .procedure, who := "exchange", what := "follow style of appeal brief", quote := "answering brief generally must follow the" },
-        { kind := .permission, who := "exchange", what := "omit statement of issues or case", cond := ["issues or statement not disputed"], quote := "may omit a statement of the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.23», "c", some 2⟩, rules := [{ kind := .prohibition, who := "exchange", what := "exceed 35 pages for answering brief", exc := ["prior leave of Commission"], amt := "35 pages", quote := "may not exceed thirty-five pages" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s9_24 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.24», "a/1", some 1⟩, rules := [{ kind := .right, who := "disciplined or access-denied person", what := "petition Commission to stay action", when := "within 10 days after notice delivery", refs := [⟨UsLaw.Cfr.T17.«s9.11», "", none⟩], quote := "may petition the Commission to stay" },
-        { kind := .duty, who := "petitioner", what := "accompany petition with notice of appeal", refs := [⟨UsLaw.Cfr.T17.«s9.24», "a/1", some 1⟩], quote := "petition for stay must be accompanied" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.24», "a/2", some 2⟩, rules := [{ kind := .right, who := "subject of summary action", what := "petition Commission to stay summary action", when := "within 10 days after notice delivery", refs := [⟨UsLaw.Cfr.T17.«s9.12», "b", some 5⟩], quote := "may petition the Commission to stay" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.24», "a/3", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "deny untimely or nonconforming stay petition", quote := "Commission may deny any petition for" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.24», "b", some 4⟩, rules := [{ kind := .duty, who := "petitioner", what := "state stay reasons, facts, and supporting affidavits", refs := [⟨UsLaw.Cfr.T17.«s9.20», "", none⟩], quote := "petition filed under this section must" },
-        { kind := .power, who := "Commission", what := "order stay of disciplinary or access denial", quote := "Commission, in its discretion, may order" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.24», "c", some 5⟩, rules := [{ kind := .permission, who := "exchange", what := "serve and file response to petition", when := "within 5 days after petition service", quote := "exchange may serve and file a" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.24», "d", some 6⟩, rules := [{ kind := .duty, who := "Commission", what := "promptly determine whether to grant stay", quote := "Commission will promptly determine whether to" },
-        { kind := .permission, who := "Commission", what := "act upon petition without waiting for response", quote := "may act upon a petition at" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.24», "d/1", some 7⟩, rules := [{ kind := .procedure, who := "Commission", what := "consider likelihood of success on merits", refs := [⟨UsLaw.Cfr.T17.«s9.24», "d", some 6⟩], quote := "Petitioner's likelihood of success on the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.24», "d/2", some 8⟩, rules := [{ kind := .procedure, who := "Commission", what := "consider irreparable harm to petitioner", refs := [⟨UsLaw.Cfr.T17.«s9.24», "d", some 6⟩], quote := "That denial of the stay would" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.24», "d/3", some 9⟩, rules := [{ kind := .procedure, who := "Commission", what := "consider market harm or disorderly trading", refs := [⟨UsLaw.Cfr.T17.«s9.24», "d", some 6⟩], quote := "That granting the stay would not" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.24», "d/4", some 10⟩, rules := [{ kind := .procedure, who := "Commission", what := "consider compliance with Act, rules, public interest", refs := [⟨UsLaw.Cfr.T17.«s9.24», "d", some 6⟩], quote := "That granting the stay would not" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.24», "e", some 11⟩, rules := [{ kind := .power, who := "Commission", what := "act upon petition without exchange response", cond := ["petitioner meets requirements of paragraphs (e)(1)-(3)"], refs := [⟨UsLaw.Cfr.T17.«s9.24», "e/1", some 12⟩, ⟨UsLaw.Cfr.T17.«s9.24», "e/2", some 13⟩, ⟨UsLaw.Cfr.T17.«s9.24», "e/3", some 14⟩], quote := "Commission may act upon a petition" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.24», "e/1", some 12⟩, rules := [{ kind := .duty, who := "petitioner", what := "expressly request ex parte stay", refs := [⟨UsLaw.Cfr.T17.«s9.24», "e", some 11⟩], quote := "Expressly requests an ex parte stay" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.24», "e/2", some 13⟩, rules := [{ kind := .duty, who := "petitioner", what := "file proof of service", refs := [⟨UsLaw.Cfr.T17.«s9.24», "e", some 11⟩], quote := "Files a proof of service" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.24», "e/3", some 14⟩, rules := [{ kind := .duty, who := "petitioner", what := "establish immediate and irreparable injury by affidavit", refs := [⟨UsLaw.Cfr.T17.«s9.24», "e", some 11⟩], quote := "Clearly establishes by affidavit that immediate" },
-        { kind := .effect, who := "ex parte stay order", what := "expires within time fixed by Commission", exc := ["extended for good cause or consent"], amt := "at most 10 days", refs := [⟨UsLaw.Cfr.T17.«s9.24», "e", some 11⟩], quote := "Any order granting a stay prior" },
-        { kind := .right, who := "exchange", what := "move for dissolution or modification of stay", refs := [⟨UsLaw.Cfr.T17.«s9.24», "e", some 11⟩], quote := "exchange may move for dissolution or" },
-        { kind := .duty, who := "Commission", what := "expeditiously determine motion to dissolve or modify", refs := [⟨UsLaw.Cfr.T17.«s9.24», "e", some 11⟩], quote := "Commission will proceed to determine such" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s9_25 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.25», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "permit limited participation by interested person", quote := "Commission, in its discretion, may permit" },
-        { kind := .duty, who := "interested person", what := "state interest, reasons, and record agreement", refs := [⟨UsLaw.Cfr.T17.«s9.25», "", none⟩], quote := "motion for leave to participate in" }] }],
-    worded := [none] }
-
-noncomputable def c_s9_26 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.26», "", none⟩, rules := [{ kind := .permission, who := "specified Divisions", what := "file notice of intent to participate", when := "within 20 days after brief receipt", quote := "may file with the Proceedings Clerk" },
-        { kind := .permission, who := "specified Division", what := "file amicus curiae brief", when := "within 30 days after notice filing", quote := "Division may file a brief as" },
-        { kind := .prohibition, who := "specified Division", what := "exceed 35 pages for brief", exc := ["prior leave of Commission"], amt := "35 pages", quote := "brief may not exceed thirty-five pages" },
-        { kind := .duty, who := "specified Division", what := "file and serve brief on parties", quote := "brief must be filed and served" },
-        { kind := .permission, who := "party", what := "file reply to Division's brief", when := "within 10 days after brief service", quote := "any party may file a reply" },
-        { kind := .prohibition, who := "employee of participating Division", what := "communicate off record with Commission decisional employees", when := "after notice of intent filed", quote := "no employee of the Division(s) filing" }] }],
-    worded := [none] }
-
-noncomputable def c_s9_3 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.3», "", none⟩, rules := [{ kind := .effect, who := "specified part 12 reparation rules", what := "apply to part 9", exc := ["otherwise provided in part 9"], refs := [⟨UsLaw.Cfr.T17.«s12.3», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.5», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.6», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.7», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.12», "", none⟩], quote := "the following provisions of the Commission's" }] }],
-    worded := [none] }
-
-noncomputable def c_s9_30 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.30», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "consider sua sponte any record issues", quote := "Commission may, in its discretion, consider" },
-        { kind := .power, who := "Commission", what := "limit issues to statements in briefs", quote := "limit the issues to those presented" },
-        { kind := .power, who := "Commission", what := "issue order notifying parties of sua sponte issues", cond := ["Commission considers unraised issue"], quote := "may issue an order that notifies" }] }],
-    worded := [none] }
-
-noncomputable def c_s9_31 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.31», "a", some 0⟩, rules := [{ kind := .power, who := "Division of Market Oversight or Market Participants Division", what := "request exchange file proceeding record, evidence statement, and documents", exc := ["person appealed exchange decision to Commission"], refs := [⟨UsLaw.Cfr.T17.«s9.11», "", none⟩], quote := "may request that the exchange file" },
-        { kind := .duty, who := "exchange", what := "advise subject person promptly of Division request", quote := "exchange must promptly advise the person" },
-        { kind := .duty, who := "exchange", what := "file requested information with Division within thirty days after service", when := "within thirty days after service", quote := "must file the information requested" },
-        { kind := .duty, who := "exchange", what := "deliver requested information to subject person in manner prescribed", when := "upon request", refs := [⟨UsLaw.Cfr.T17.«s9.11», "c", some 17⟩], quote := "deliver that information to the person" },
-        { kind := .duty, who := "subject person requesting copy", what := "agree to pay reasonable printing fees", cond := ["exchange rules so provide"], quote := "must, if the exchange rules so" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.31», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "institute review of exchange action on its own motion", quote := "may institute review of an exchange" },
-        { kind := .procedure, who := "Commission", what := "initiate review within 180 days after NFA receives notice", exc := ["extraordinary circumstances"], when := "within 180 days after the NFA", refs := [⟨UsLaw.Cfr.T17.«s9.11», "", none⟩], quote := "will be initiated within 180 days" },
-        { kind := .duty, who := "Commission", what := "issue order permitting subject submission and exchange reply", cond := ["Commission institutes review on own motion"], quote := "will issue an order permitting the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s9_32 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.32», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "hear oral argument by parties before decision filed", when := "before the decision of the Commission", quote := "may, in its discretion, hear oral" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.32», "b", some 1⟩, rules := [{ kind := .permission, who := "party", what := "file written request for oral argument concurrently with brief", refs := [⟨UsLaw.Cfr.T17.«s9.32», "b", some 1⟩], quote := "may file with the Proceedings Clerk" },
-        { kind := .power, who := "Commission", what := "grant or deny request for oral argument", quote := "may, in its discretion, grant or" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.32», "c", some 2⟩, rules := [{ kind := .effect, who := "oral argument before Commission", what := "recorded and transcribed", exc := ["Commission directs otherwise"], quote := "will be recorded and transcribed unless" },
-        { kind := .procedure, who := "oral argument", what := "proceed in accordance with 17 CFR 10.103(b) and (d)", cond := ["Commission affords opportunity for oral argument"], refs := [⟨UsLaw.Cfr.T17.«s10.103», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s10.103», "d", some 3⟩], quote := "will proceed in accordance with the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s9_33 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.33», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "affirm, modify, set aside, or remand exchange decision", quote := "may affirm, modify, set aside," },
-        { kind := .procedure, who := "Commission decision", what := "contained in opinion and order based upon record and argument", refs := [⟨UsLaw.Cfr.T17.«s9.32», "", none⟩], quote := "will be contained in its opinion" },
-        { kind := .effect, who := "opinion and order", what := "constitutes final Commission decision effective upon service on parties", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T17.«s9.33», "b", some 1⟩], quote := "will constitute the final decision of" },
-        { kind := .duty, who := "Commission", what := "affirm exchange decision without opinion as final decision", cond := ["Commission is equally divided as to decision"], quote := "will affirm without opinion the decision" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.33», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "summarily affirm exchange decision without opinion by order", cond := ["result substantially correct", "no arguments raise important law or policy"], quote := "may, by appropriate order, summarily" },
-        { kind := .effect, who := "summary affirmance order", what := "does not adopt exchange decision or serve as precedent", exc := ["Commission expressly indicates otherwise in order"], quote := "will serve as a Commission precedent" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.33», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.33», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "consider whether adverse action accorded with exchange rules", scope := "adverse action review", refs := [⟨UsLaw.Cfr.T17.«s9.33», "c", some 2⟩], quote := "was taken in accordance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.33», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "consider whether fundamental fairness was observed in proceeding", scope := "adverse action review", refs := [⟨UsLaw.Cfr.T17.«s9.33», "c", some 2⟩], quote := "Fundamental fairness was observed in the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.33», "c/3/i", some 6⟩, rules := [{ kind := .duty, who := "Commission", what := "consider whether record contains substantial evidence supporting action", scope := "adverse action review", refs := [⟨UsLaw.Cfr.T17.«s9.33», "c", some 2⟩], quote := "record contains substantial evidence of a" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.33», "c/4", some 7⟩, rules := [{ kind := .duty, who := "Commission", what := "consider whether adverse action accords with Act and Commission rules", scope := "adverse action review", refs := [⟨UsLaw.Cfr.T17.«s9.33», "c", some 2⟩], quote := "otherwise accords with the Act and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7] }
-
-noncomputable def c_s9_4 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.4», "a", some 0⟩, rules := [{ kind := .procedure, who := "filing party", what := "file document with Proceedings Clerk in person or by mail", refs := [⟨UsLaw.Cfr.T17.«s10.12», "a/6", some 11⟩], quote := "must be filed by delivering it" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.4», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.4», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.4», "d", some 3⟩, rules := [{ kind := .duty, who := "Proceedings Clerk", what := "establish and maintain official docket and assign docket number", when := "upon receipt of appeal notice or stay petition", refs := [⟨UsLaw.Cfr.T17.«s9.20», "", none⟩, ⟨UsLaw.Cfr.T17.«s9.24», "", none⟩], quote := "Proceedings Clerk will establish and thereafter" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s9_5 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "apply for relief by written motion filed with Proceedings Clerk", quote := "must be made by a written" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.5», "b", some 1⟩, rules := [{ kind := .permission, who := "party", what := "serve and file written response to motion", when := "within ten days after service of motion", quote := "Any party may serve and file" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.5», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "act on procedural motions at any time without awaiting response", quote := "may be acted on at any" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.5», "d", some 3⟩, rules := [{ kind := .prohibition, who := "party", what := "file frivolous or repetitive motions dealing with same subject matter", quote := "Frivolous or repetitive motions dealing with" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s9_6 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.6», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "dismiss proceeding or affirm, modify, set aside, or remand exchange decision", cond := ["party fails to file document or make appearance"], quote := "Commission may, in its discretion, and" }] }],
-    worded := [none] }
-
-noncomputable def c_s9_7 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.7», "", none⟩, rules := [{ kind := .permission, who := "parties", what := "file stipulation for dismissal based on settlement agreement", when := "before final determination by Commission", refs := [⟨UsLaw.Cfr.T17.«s9.20», "", none⟩], quote := "parties may file a stipulation for" }] }],
-    worded := [none] }
-
-noncomputable def c_s9_8 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.8», "a", some 0⟩, rules := [{ kind := .permission, who := "individual, partner, officer, or attorney", what := "appear or represent parties before the Commission", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.8», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "preclude counsel or representative from proceeding for contemptuous conduct", quote := "Commission may order that such person" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.8», "c", some 2⟩, rules := [{ kind := .procedure, who := "counsel or representative", what := "withdraw only by leave of Commission", quote := "Withdrawal from representation of a party" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s9_9 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s9.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s9.9», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "waive any rule in this part", cond := ["no party prejudiced", "ends of justice served"], quote := "Commission may waive any rule" },
-        { kind := .power, who := "Commission", what := "order proceedings in accordance with direction", cond := ["no party prejudiced", "ends of justice served"], quote := "may order proceedings in accordance" },
-        { kind := .duty, who := "Commission", what := "give reasonable notice to parties of action", refs := [⟨UsLaw.Cfr.T17.«s9.9», "a", some 0⟩], quote := "Reasonable notice will be given" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.9», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.9», "b/1/i", some 3⟩, rules := [{ kind := .power, who := "General Counsel or designee", what := "waive or modify requirements of specified rules", refs := [⟨UsLaw.Cfr.T17.«s9.20», "", none⟩, ⟨UsLaw.Cfr.T17.«s9.21», "", none⟩, ⟨UsLaw.Cfr.T17.«s9.22», "", none⟩, ⟨UsLaw.Cfr.T17.«s9.23», "", none⟩, ⟨UsLaw.Cfr.T17.«s9.24», "", none⟩, ⟨UsLaw.Cfr.T17.«s9.25», "", none⟩, ⟨UsLaw.Cfr.T17.«s9.3», "", none⟩], quote := "To waive or modify any" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.9», "b/1/ii", some 4⟩, rules := [{ kind := .power, who := "General Counsel or designee", what := "enter orders under specified sections", refs := [⟨UsLaw.Cfr.T17.«s9.5», "", none⟩, ⟨UsLaw.Cfr.T17.«s9.6», "", none⟩, ⟨UsLaw.Cfr.T17.«s9.7», "", none⟩], quote := "To enter orders under §§ 9.5" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.9», "b/1/iii", some 5⟩, rules := [{ kind := .power, who := "General Counsel or designee", what := "decline excluded notices or stay petitions", refs := [⟨UsLaw.Cfr.T17.«s9.1», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s9.2», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s9.2», "b", some 1⟩], quote := "To decline to accept any notice" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.9», "b/1/iv", some 6⟩, rules := [{ kind := .power, who := "General Counsel or designee", what := "stay effective date of disciplinary action", amt := "at most 4 days", refs := [⟨UsLaw.Cfr.T17.«s9.24», "", none⟩], quote := "To stay the effective date" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.9», "b/1/v", some 7⟩, rules := [{ kind := .power, who := "General Counsel or designee", what := "decline untimely or unperfected documents", quote := "To decline to accept any document" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.9», "b/1/vi", some 8⟩, rules := [{ kind := .power, who := "General Counsel or designee", what := "order filing of exchange proceeding record", refs := [⟨UsLaw.Cfr.T17.«s9.21», "b", some 1⟩], quote := "To order the filing of the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.9», "b/1/vii", some 9⟩, rules := [{ kind := .power, who := "General Counsel or designee", what := "enter order facilitating or expediting review", quote := "To enter any order which will" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.9», "b/2", some 10⟩, rules := [{ kind := .right, who := "party", what := "file petition for Commission reconsideration", when := "within 7 days after ruling service", refs := [⟨UsLaw.Cfr.T17.«s9.9», "b/1", some 2⟩], quote := "party may file with the Proceedings" },
-        { kind := .effect, who := "filing of petition for reconsideration", what := "does not stay effective date of ruling", exc := ["Commission orders otherwise"], refs := [⟨UsLaw.Cfr.T17.«s9.9», "b/1", some 2⟩], quote := "will not operate to stay" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.9», "b/3", some 11⟩, rules := [{ kind := .permission, who := "General Counsel or designee", what := "submit delegated matter to Commission", refs := [⟨UsLaw.Cfr.T17.«s9.9», "b/1", some 2⟩], quote := "may submit to the Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s9.9», "b/4", some 12⟩, rules := [{ kind := .power, who := "Commission", what := "exercise authority delegated under this section", quote := "Commission, at its election, from exercising" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_p17_app_Appendix_C_to_Part_17 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«p17/app-Appendix-C-to-Part-17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«p17/app-Appendix-C-to-Part-17», "", none⟩, rules := [{ kind := .definition, who := "Appendix C Data Elements", what := "required data element definitions for Part 17 position reports", quote := "Appendix C to Part 17—Data Elements" }] }],
-    worded := [none] }
-
-noncomputable def c_p18_app_Appendix_A_to_Part_18 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«p18/app-Appendix-A-to-Part-18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«p18/app-Appendix-A-to-Part-18», "", none⟩, rules := [{ kind := .duty, who := "reporting trader", what := "file Form 40 with Commission", when := "on call by Commission or designee", refs := [⟨UsLaw.Cfr.T17.«s18.04», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s18.04», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s20.5», "", none⟩], quote := "A reporting trader must file a Form 40" },
-        { kind := .procedure, who := "reporting trader", what := "submit Form 40 via web, secure FTP, or instructions", refs := [⟨UsLaw.Cfr.T17.«s18.04», "", none⟩], quote := "The Form 40 should be submitted" },
-        { kind := .duty, who := "reporting trader", what := "contact Commission tech support if electronic submission attempts fail", cond := ["electronic submission attempts fail"], quote := "reporting trader shall contact the Commission at" },
-        { kind := .duty, who := "reporting trader", what := "update and maintain accuracy of Form 40 information", when := "continuing per direction in special call", quote := "will be under a continuing obligation" },
-        { kind := .duty, who := "reporting trader", what := "sign or authenticate each Form 40 submitted", quote := "Each Form 40 submitted to the Commission" },
-        { kind := .duty, who := "reporting trader", what := "complete all questions on Form 40", cond := ["filing pursuant to 17 CFR 18.04(a) or 20.5"], refs := [⟨UsLaw.Cfr.T17.«s18.04», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s20.5», "", none⟩], quote := "must complete all questions" },
-        { kind := .duty, who := "reporting trader", what := "complete all questions on Form 40", cond := ["filing pursuant to 17 CFR 18.04(b)"], exc := ["reporting trader is a natural person"], refs := [⟨UsLaw.Cfr.T17.«s18.04», "b", some 1⟩], quote := "must complete all questions unless they are" },
-        { kind := .duty, who := "reporting trader", what := "mark not applicable for questions 7 and 8", cond := ["filing pursuant to 18.04(b) and a natural person"], refs := [⟨UsLaw.Cfr.T17.«s18.04», "b", some 1⟩], quote := "who are natural persons shall mark not" },
-        { kind := .exemption, who := "respondent", what := "not required to respond without valid OMB control number", refs := [⟨UsLaw.Cfr.T5.«s1320.5», "b/2/i", some 27⟩], quote := "not required to respond to this collection" },
-        { kind := .definition, who := "Commodity (or commodities)", what := "goods, articles, services, rights, and interests dealt in futures", refs := [⟨UsLaw.Usc.T7.«s1a», "9", some 21⟩], quote := "Commodity (or commodities)—generally, all goods" },
-        { kind := .definition, who := "Commodity Index Trading (“CIT”)", what := "investment strategy tracking performance of commodity index", quote := "Commodity Index Trading (“CIT”)—means:" },
-        { kind := .definition, who := "Control", what := "actually direct trading of special or consolidated account", quote := "“control” means to actually direct" },
-        { kind := .definition, who := "Derivatives", what := "futures, options on futures, and swaps", quote := "Derivatives—futures, options on futures, and swaps." },
-        { kind := .definition, who := "Omnibus volume threshold account", what := "trading account carrying reportable volume on omnibus basis", refs := [⟨UsLaw.Usc.T7.«s7», "", none⟩, ⟨UsLaw.Usc.T7.«s7b–1», "", none⟩], quote := "Omnibus volume threshold account—means any trading" },
-        { kind := .definition, who := "Parent", what := "person with direct or indirect controlling interest", quote := "a person is a parent of a" },
-        { kind := .definition, who := "Person", what := "individual, association, partnership, corporation, trust, or government agency", quote := "Person—an individual, association, partnership, corporation" },
-        { kind := .definition, who := "Reportable sub-account", what := "trading sub-account executing reportable trading volume", quote := "Reportable sub-account—means any trading sub-account" },
-        { kind := .definition, who := "Reportable sub-account controller", what := "natural person actually directing trading of reportable sub-account", quote := "Reportable sub-account controller—means a natural person" },
-        { kind := .definition, who := "Reportable trading volume", what := "contract trading volume meeting level specified in regulation", refs := [⟨UsLaw.Cfr.T17.«s15.04», "", none⟩], quote := "Reportable trading volume—means contract trading volume" },
-        { kind := .definition, who := "Reporting trader", what := "person who must file Form 40", refs := [⟨UsLaw.Cfr.T17.«s18.04», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s18.04», "b", some 1⟩], quote := "Reporting trader—a person who must file" },
-        { kind := .definition, who := "Subsidiary", what := "person in which reporting trader has controlling interest", quote := "a person is a subsidiary of a" },
-        { kind := .definition, who := "Volume threshold account", what := "trading account carrying reportable trading volume on reporting market", refs := [⟨UsLaw.Usc.T7.«s7», "", none⟩, ⟨UsLaw.Usc.T7.«s7b–1», "", none⟩], quote := "Volume threshold account—means any trading account" },
-        { kind := .definition, who := "Volume threshold account controller", what := "natural person actually directing trading of volume threshold account", quote := "Volume threshold account controller—means a natural person" }] }],
-    worded := [none] }
-
-noncomputable def c_p20_app_Appendix_A_to_Part_20 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«p20/app-Appendix-A-to-Part-20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«p20/app-Appendix-A-to-Part-20», "", none⟩, rules := [{ kind := .procedure, who := "reporting party", what := "apportion total notional swap quantity to referent futures months based on days", quote := "total notional quantity for each swap" },
-        { kind := .procedure, who := "reporting party", what := "calculate deltas on an economically reasonable and analytically supportable basis", quote := "Deltas should be calculated in an economically" }] }],
-    worded := [none] }
-
-noncomputable def c_p20_app_Appendix_B_to_Part_20 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«p20/app-Appendix-B-to-Part-20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«p20/app-Appendix-B-to-Part-20», "", none⟩, rules := [{ kind := .other, who := "reporting entities", what := "provides explanatory guidance and data record layout examples", refs := [⟨UsLaw.Cfr.T17.«s20.3», "", none⟩, ⟨UsLaw.Cfr.T17.«s20.4», "", none⟩], quote := "covers reporting for a particular clearing organization" }] }],
-    worded := [none] }
-
-noncomputable def c_p23_app_Appendix_A_to_Subpart_E_of_Part_23 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "a/1", some 1⟩, rules := [{ kind := .duty, who := "swap dealer", what := "include executive summary and ultimate holding company in application", refs := [⟨UsLaw.Cfr.T17.«s23.102», "", none⟩], quote := "An executive summary of the information" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "a/2", some 2⟩, rules := [{ kind := .duty, who := "swap dealer", what := "include position categories and calculation methods description in application", refs := [⟨UsLaw.Cfr.T17.«s23.102», "", none⟩], quote := "A list of the categories of positions" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "a/3", some 3⟩, rules := [{ kind := .duty, who := "swap dealer", what := "include description of mathematical models and controls in application", refs := [⟨UsLaw.Cfr.T17.«s23.102», "", none⟩], quote := "A description of the mathematical models" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "a/4", some 4⟩, rules := [{ kind := .duty, who := "swap dealer", what := "include scenario analysis description and justification in application", cond := ["applying to use scenario analysis"], refs := [⟨UsLaw.Cfr.T17.«s23.102», "", none⟩], quote := "a list of those types of positions" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "a/5", some 5⟩, rules := [{ kind := .duty, who := "swap dealer", what := "include description of current exposure calculation in application", refs := [⟨UsLaw.Cfr.T17.«s23.102», "", none⟩], quote := "A description of how the swap dealer" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "a/6", some 6⟩, rules := [{ kind := .duty, who := "swap dealer", what := "include description of internal credit ratings and risk-weights determination", refs := [⟨UsLaw.Cfr.T17.«s23.102», "", none⟩], quote := "A description of how the swap dealer" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "a/7", some 7⟩, rules := [{ kind := .duty, who := "swap dealer", what := "describe differences between swap dealer model and holding company model", refs := [⟨UsLaw.Cfr.T17.«s23.102», "", none⟩], quote := "a description of the difference(s) between" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "a/8", some 8⟩, rules := [{ kind := .duty, who := "swap dealer", what := "include description of process for re-estimating and updating models", refs := [⟨UsLaw.Cfr.T17.«s23.102», "", none⟩], quote := "A description of the swap dealer's" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "a/9", some 9⟩, rules := [{ kind := .duty, who := "swap dealer", what := "include sample risk reports provided to risk management in application", refs := [⟨UsLaw.Cfr.T17.«s23.102», "", none⟩], quote := "Sample risk reports that are provided to" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "b", some 10⟩, rules := [{ kind := .duty, who := "swap dealer", what := "supplement application with requested information", refs := [⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "a", some 0⟩], quote := "The application of the swap dealer shall" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "c", some 11⟩, rules := [{ kind := .permission, who := "person filing application", what := "mark pages with Confidential Treatment Requested", quote := "may clearly mark each page" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "d", some 12⟩, rules := [{ kind := .duty, who := "swap dealer", what := "promptly notify and provide accurate information if application inaccurate", when := "before approval", quote := "must notify the Commission or the registered" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "e", some 13⟩, rules := [{ kind := .power, who := "Commission or registered futures association", what := "approve application or amendment in whole or in part", quote := "may approve the application or an amendment" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "f", some 14⟩, rules := [{ kind := .duty, who := "swap dealer", what := "amend application and submit for approval before material change", quote := "shall amend its application under this Appendix" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "g", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "g/1", some 16⟩, rules := [{ kind := .duty, who := "swap dealer", what := "notify Commission and association 45 days before ceasing model use", quote := "notify the Commission and the registered futures" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "g/2", some 17⟩, rules := [{ kind := .power, who := "Commission or registered futures association", what := "determine notice effective after shorter or longer period", quote := "may determine that the notice will become" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "h", some 18⟩, rules := [{ kind := .power, who := "Commission or registered futures association", what := "revoke approval to use internal models by written order", quote := "may by written order revoke a swap" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "h/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "i", some 21⟩, rules := [{ kind := .duty, who := "swap dealer", what := "integrate VaR model into daily internal risk management system", quote := "must be integrated into the daily internal" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii", some 22⟩, rules := [{ kind := .duty, who := "swap dealer", what := "review VaR model periodically and annually via qualified third party", quote := "must be reviewed both periodically and annually" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/A", some 23⟩, rules := [{ kind := .duty, who := "swap dealer", what := "evaluate conceptual soundness of and empirical support for models", quote := "An evaluation of the conceptual soundness of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/B", some 24⟩, rules := [{ kind := .duty, who := "swap dealer", what := "monitor ongoing processes and compare model outputs to data sources", quote := "An ongoing monitoring process that includes verification" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C", some 25⟩, rules := [{ kind := .duty, who := "swap dealer", what := "conduct outcomes analysis including back-testing and market risk factor modeling", quote := "An outcomes analysis process that includes back-testing" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/1/i", some 27⟩, rules := [{ kind := .duty, who := "swap dealer", what := "calculate stressed VaR measure calibrated to 12-month stress period", quote := "calculate a stressed VaR-based measure for" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/1/ii", some 28⟩, rules := [{ kind := .duty, who := "swap dealer", what := "calculate stressed VaR-based measure at least weekly", amt := ">= VaR-based measure", quote := "must be calculated at least weekly and" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/1/iii", some 29⟩, rules := [{ kind := .duty, who := "swap dealer", what := "maintain policies determining financial stress period and obtain prior approval", quote := "have policies and procedures that describe how" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/1/iv", some 30⟩, rules := [{ kind := .power, who := "Commission or registered futures association", what := "require swap dealer to use different period of financial stress", quote := "Nothing in this appendix prevents the Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/2", some 31⟩, rules := [{ kind := .duty, who := "swap dealer", what := "measure specific risk of proprietary and correlation trading positions", quote := "must use models to measure the specific" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/2/i/1", some 33⟩, rules := [{ kind := .duty, who := "swap dealer", what := "explain historical price variation in portfolio with internal models", cond := ["using internal models for specific risk"], quote := "Explain the historical price variation in the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/2/i/2", some 34⟩, rules := [{ kind := .duty, who := "swap dealer", what := "ensure specific risk internal models respond to market conditions", cond := ["using internal models for specific risk"], quote := "Be responsive to changes in market conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/2/i/3", some 35⟩, rules := [{ kind := .duty, who := "swap dealer", what := "ensure specific risk internal models remain robust to adverse environments", cond := ["using internal models for specific risk"], quote := "Be robust to an adverse environment" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/2/i/4", some 36⟩, rules := [{ kind := .duty, who := "swap dealer", what := "capture all material components of specific risk for portfolio positions", cond := ["using internal models for specific risk"], quote := "Capture all material components of specific risk" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/2/i/4/i", some 37⟩, rules := [{ kind := .duty, who := "swap dealer", what := "capture name-related basis risk", cond := ["using internal models for specific risk"], quote := "Capture name-related basis risk" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/2/i/4/ii", some 38⟩, rules := [{ kind := .duty, who := "swap dealer", what := "capture event risk and idiosyncratic risk", cond := ["using internal models for specific risk"], quote := "Capture event risk and idiosyncratic risk" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/2/i/4/iii", some 39⟩, rules := [{ kind := .duty, who := "swap dealer", what := "capture sensitivity to position differences, portfolio composition, and concentrations", cond := ["using internal models for specific risk"], quote := "Capture and demonstrate sensitivity to material differences" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/2/ii", some 40⟩, rules := [{ kind := .effect, who := "swap dealer", what := "no specific risk add-on applies for fully modeled portfolios", cond := ["VaR measure captures all material aspects"], quote := "has no specific risk add-on for" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/3/i", some 42⟩, rules := [{ kind := .duty, who := "swap dealer", what := "calculate standardized specific-risk add-on for unmodeled specific risk portfolios", refs := [⟨UsLaw.Cfr.T12.«s217.210», "", none⟩], quote := "must calculate a specific-risk add-on for" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/3/ii", some 43⟩, rules := [{ kind := .duty, who := "swap dealer", what := "calculate standardized specific risk add-on for unmodeled securitization positions", quote := "must calculate a specific risk add-on" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/C/3/l", some 44⟩, rules := [{ kind := .duty, who := "swap dealer", what := "calculate weekly incremental risk measure for debt positions", quote := "calculate at least weekly an incremental risk" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/D", some 45⟩, rules := [{ kind := .duty, who := "swap dealer", what := "treat liquidity horizons consistently between incremental and comprehensive risk models", quote := "treatment of liquidity horizons must be consistent" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/D/1/i", some 47⟩, rules := [{ kind := .permission, who := "swap dealer", what := "measure comprehensive risk for correlation trading positions using internal models", cond := ["approved by Commission or registered futures association"], quote := "may use the method in this paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/D/1/ii", some 48⟩, rules := [{ kind := .duty, who := "swap dealer", what := "calculate weekly comprehensive risk measure capturing all price risk", quote := "calculate at least weekly a comprehensive risk" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/D/1/ii/1", some 49⟩, rules := [{ kind := .effect, who := "comprehensive risk measure", what := "includes modeled measure of all price risk", quote := "modeled measure of all price risk determined" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/D/1/ii/2", some 50⟩, rules := [{ kind := .effect, who := "comprehensive risk measure", what := "includes surcharge equal to specific risk add-on times 8.0 percent", quote := "multiplied by 8.0 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/D/2", some 51⟩, rules := [{ kind := .duty, who := "swap dealer", what := "model all price risk for correlation trading positions", cond := ["using internal model for correlation trading positions"], quote := "If a swap dealer uses an internal" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/D/2/i", some 52⟩, rules := [{ kind := .duty, who := "swap dealer", what := "measure comprehensive risk over one-year horizon at 99.9 percent confidence", cond := ["using internal model for correlation trading positions"], quote := "measure comprehensive risk over a one-year" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/D/2/ii", some 53⟩, rules := [{ kind := .duty, who := "swap dealer", what := "capture all material price risk in comprehensive risk model", cond := ["using internal model for correlation trading positions"], quote := "model must capture all material price risk" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/E", some 54⟩, rules := [{ kind := .duty, who := "swap dealer", what := "capture recovery rate volatility affecting tranche prices in model", cond := ["using internal model for correlation trading positions"], quote := "Recovery rate volatility as it relates to" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F", some 55⟩, rules := [{ kind := .duty, who := "swap dealer", what := "recognize static nature of dynamic hedges over liquidity horizon", cond := ["comprehensive risk measure incorporates dynamic hedging benefits"], quote := "static nature of the hedge over the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F/1", some 56⟩, rules := [{ kind := .duty, who := "swap dealer", what := "model rebalancing of hedge consistently over relevant trading positions", cond := ["comprehensive risk measure incorporates dynamic hedging benefits"], quote := "Choose to model the rebalancing of the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F/2", some 57⟩, rules := [{ kind := .duty, who := "swap dealer", what := "demonstrate including rebalancing results in more appropriate risk measurement", cond := ["comprehensive risk measure incorporates dynamic hedging benefits"], quote := "Demonstrate that including rebalancing results in" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F/3", some 58⟩, rules := [{ kind := .duty, who := "swap dealer", what := "demonstrate market for hedge is sufficiently liquid during stress", cond := ["comprehensive risk measure incorporates dynamic hedging benefits"], quote := "market for the hedge is sufficiently liquid" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F/4", some 59⟩, rules := [{ kind := .duty, who := "swap dealer", what := "capture in comprehensive risk model residual risks from hedging strategies", cond := ["comprehensive risk measure incorporates dynamic hedging benefits"], quote := "Capture in the comprehensive risk model any" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F/4/i", some 60⟩, rules := [{ kind := .definition, who := "KG", what := "weighted-average total capital requirement of underlying exposures", quote := "KG is the weighted-average (with unpaid" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F/4/ii", some 61⟩, rules := [{ kind := .definition, who := "Parameter W", what := "ratio of delinquent underlying exposures to total underlying exposures balance", quote := "Parameter W is expressed as a decimal" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F/4/iii", some 62⟩, rules := [{ kind := .definition, who := "Parameter A", what := "attachment point threshold for credit loss allocation", quote := "Parameter A is the attachment point for" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F/4/iv", some 63⟩, rules := [{ kind := .definition, who := "Parameter D", what := "detachment point threshold for total loss of principal", quote := "Parameter D is the detachment point for" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F/4/v", some 64⟩, rules := [{ kind := .definition, who := "p", what := "supervisory calibration parameter equal to 0.5 or 1.5", quote := "A supervisory calibration parameter, p, is equal" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F/4/v/1", some 65⟩, rules := [{ kind := .power, who := "Commission or registered futures association", what := "impose additional conditions on swap dealer", cond := ["regulatory capital is less than $100 million"], quote := "capital is less than $100 million" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F/4/v/2", some 66⟩, rules := [{ kind := .power, who := "Commission or registered futures association", what := "impose additional conditions on swap dealer", cond := ["swap dealer fails reporting under § 23.105"], refs := [⟨UsLaw.Cfr.T17.«s23.105», "", none⟩], quote := "fails to meet the reporting requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F/4/v/3", some 67⟩, rules := [{ kind := .power, who := "Commission or registered futures association", what := "impose additional conditions on swap dealer", cond := ["event specified in § 23.105 occurs"], refs := [⟨UsLaw.Cfr.T17.«s23.105», "", none⟩], quote := "Any event specified in § 23.105" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F/4/v/4", some 68⟩, rules := [{ kind := .power, who := "Commission or registered futures association", what := "impose additional conditions on swap dealer", cond := ["material deficiency in risk controls or models exists"], quote := "material deficiency in the internal risk management" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F/4/v/5", some 69⟩, rules := [{ kind := .power, who := "Commission or registered futures association", what := "impose additional conditions on swap dealer", cond := ["swap dealer fails to comply with Appendix A"], quote := "fails to comply with this Appendix A" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-E-of-Part-23», "ii/F/4/v/6", some 70⟩, rules := [{ kind := .power, who := "Commission or registered futures association", what := "impose additional conditions on swap dealer", cond := ["necessary or appropriate in public interest"], quote := "imposition of other conditions is necessary or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70] }
-
-noncomputable def c_p23_app_Appendix_A_to_Subpart_H_of_Part_23 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-H-of-Part-23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Appendix-A-to-Subpart-H-of-Part-23», "", none⟩, rules := [{ kind := .purpose, who := "swap dealer", what := "provide guidance on the application of §§ 23.434 and 23.440", refs := [⟨UsLaw.Cfr.T17.«s23.434», "", none⟩, ⟨UsLaw.Cfr.T17.«s23.440», "", none⟩], quote := "provides guidance on the application of" }] }],
-    worded := [none] }
-
-noncomputable def c_p23_app_Part_23_Subpart_I_Appendix_1 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«p23/app-Part-23-Subpart-I-Appendix-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«p23/app-Part-23-Subpart-I-Appendix-1», "", none⟩, rules := [{ kind := .procedure, who := "reporting entity", what := "report minimum primary economic terms data fields specified in Exhibits A-D", refs := [⟨UsLaw.Cfr.T17.«s45.6», "", none⟩, ⟨UsLaw.Cfr.T17.«s45.7», "", none⟩], quote := "Minimum Primary Economic Terms Data" }] }],
-    worded := [none] }
-
-noncomputable def c_p30_app_Appendix_A_to_Part_30 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«p30/app-Appendix-A-to-Part-30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-A-to-Part-30», "", none⟩, rules := [{ kind := .procedure, who := "petitioner", what := "set forth factual comparability basis and policy compliance reasons", quote := "A petitioner, therefore, must set forth" },
-        { kind := .prohibition, who := "CFTC", what := "grant no general exemptions", exc := ["petitioner designates agent and notifies NFA"], refs := [⟨UsLaw.Cfr.T17.«s30.5», "", none⟩], quote := "No exemptions of a general nature" },
-        { kind := .duty, who := "exempted person", what := "agree to respond to request confirming US business", quote := "to be exempted, such person must" },
-        { kind := .permission, who := "person outside US", what := "seek exemption directly or through agency or SRO", quote := "Persons located outside the United States" }] }],
-    worded := [none] }
-
-noncomputable def c_p30_app_Appendix_B_to_Part_30 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«p30/app-Appendix-B-to-Part-30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-B-to-Part-30», "", none⟩, rules := [{ kind := .duty, who := "FCM", what := "maintain foreign customer money, securities, property in separate accounts", refs := [⟨UsLaw.Cfr.T17.«s1.3», "", none⟩, ⟨UsLaw.Cfr.T17.«s30.7», "c", some 9⟩], quote := "Rule 30.7 requires FCMs who accept" },
-        { kind := .duty, who := "FCM", what := "obtain and retain depository acknowledgment for Rule 1.31 period", refs := [⟨UsLaw.Cfr.T17.«s1.31», "", none⟩, ⟨UsLaw.Cfr.T17.«s30.7», "c", some 9⟩], quote := "each FCM must obtain and retain" },
-        { kind := .duty, who := "FCM", what := "provide foreign futures or options customer specified written disclosure", refs := [⟨UsLaw.Cfr.T17.«s1.55», "c", some 5⟩], quote := "FCM, at a minimum, must provide" },
-        { kind := .duty, who := "Rule 30.10 firm", what := "provide foreign customer specified or home country comparable disclosure", refs := [⟨UsLaw.Cfr.T17.«s1.55», "c", some 5⟩, ⟨UsLaw.Cfr.T17.«s30.10», "", none⟩], quote := "Rule 30.10 firms must provide each" },
-        { kind := .exemption, who := "firm", what := "obtain acknowledgment of receipt from Rule 1.55(f) customer", refs := [⟨UsLaw.Cfr.T17.«s1.55», "f", some 10⟩], quote := "not necessary for the firm to" },
-        { kind := .exemption, who := "FCM or Rule 30.10 firm", what := "provide additional written disclosure to previously disclosed customers", refs := [⟨UsLaw.Cfr.T17.«s1.55», "c", some 5⟩, ⟨UsLaw.Cfr.T17.«s30.10», "", none⟩], quote := "need not provide those same customers" },
-        { kind := .permission, who := "FCM", what := "include funds in separate account in calculating secured amount", cond := ["initial depository acknowledgment and written disclosure provided"], refs := [⟨UsLaw.Cfr.T17.«s1.55», "c", some 5⟩, ⟨UsLaw.Cfr.T17.«s30.7», "", none⟩], quote := "then it may include all funds" },
-        { kind := .duty, who := "FCM or Rule 30.10 firm", what := "set aside funds with depository and receive acknowledgment", cond := ["fails to receive acknowledgment or provide disclosure"], refs := [⟨UsLaw.Cfr.T17.«s30.7», "", none⟩, ⟨UsLaw.Cfr.T17.«s30.10», "", none⟩], quote := "then it must set aside funds" }] }],
-    worded := [none] }
-
-noncomputable def c_p30_app_Appendix_C_to_Part_30 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«p30/app-Appendix-C-to-Part-30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-C-to-Part-30», "", none⟩, rules := [{ kind := .exemption, who := "designated foreign firms", what := "exempt from certain Part 30 rules pursuant to orders", refs := [⟨UsLaw.Cfr.T17.«s30.10», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_p30_app_Appendix_D_to_Part_30 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«p30/app-Appendix-D-to-Part-30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-D-to-Part-30», "", none⟩, rules := [{ kind := .procedure, who := "Commission", what := "evaluate foreign security index futures contract for certification", refs := [⟨UsLaw.Cfr.T17.«s30.13», "", none⟩], quote := "the Commission will evaluate the contract" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-D-to-Part-30», "1", some 0⟩, rules := [{ kind := .procedure, who := "Commission", what := "evaluate cash settlement contract terms and conditions", quote := "the Commission also evaluates the contract" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-D-to-Part-30», "2", some 1⟩, rules := [{ kind := .procedure, who := "Commission", what := "examine factors regarding index susceptibility to manipulation", quote := "the Commission examines several factors" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-D-to-Part-30», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-D-to-Part-30», "3/i", some 3⟩, rules := [{ kind := .definition, who := "security index", what := "is narrow-based", cond := ["composed of fewer than 10 securities"], refs := [⟨UsLaw.Cfr.T17.«p30/app-Appendix-D-to-Part-30», "3", some 2⟩], quote := "composed of fewer than 10 securities" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-D-to-Part-30», "3/ii", some 4⟩, rules := [{ kind := .definition, who := "security index", what := "is narrow-based", cond := ["single security comprises over 30% weight"], refs := [⟨UsLaw.Cfr.T17.«p30/app-Appendix-D-to-Part-30», "3", some 2⟩], quote := "single security comprises more than 30%" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-D-to-Part-30», "3/iii", some 5⟩, rules := [{ kind := .definition, who := "security index", what := "is narrow-based", cond := ["five largest securities comprise over 60% weight"], refs := [⟨UsLaw.Cfr.T17.«p30/app-Appendix-D-to-Part-30», "3", some 2⟩], quote := "five largest securities comprise more" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-D-to-Part-30», "3/iv", some 6⟩, rules := [{ kind := .definition, who := "security index", what := "is narrow-based", cond := ["lowest-weighted quartile trading volume below threshold"], refs := [⟨UsLaw.Cfr.T17.«p30/app-Appendix-D-to-Part-30», "3", some 2⟩], quote := "lowest-weighted securities that together account" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_p30_app_Appendix_E_to_Part_30 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«p30/app-Appendix-E-to-Part-30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-E-to-Part-30», "", none⟩, rules := [{ kind := .procedure, who := "Futures Commission Merchant", what := "provide standard template acknowledgment letter for 30.7 customer accounts", refs := [⟨UsLaw.Cfr.T17.«s30.7», "", none⟩], quote := "We refer to the Secured Amount" }] }],
-    worded := [none] }
-
-noncomputable def c_p30_app_Appendix_F_to_Part_30 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«p30/app-Appendix-F-to-Part-30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-F-to-Part-30», "", none⟩, rules := [{ kind := .procedure, who := "Futures Commission Merchant", what := "provide standard template acknowledgment letter for government money market account", refs := [⟨UsLaw.Cfr.T17.«s1.25», "", none⟩, ⟨UsLaw.Cfr.T17.«s30.7», "", none⟩], quote := "We propose to invest funds held" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-F-to-Part-30», "1", some 0⟩, rules := [{ kind := .duty, who := "government money market fund", what := "compute and provide net asset value", when := "by 9 a.m. following business day", quote := "The net asset value of the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-F-to-Part-30», "2", some 1⟩, rules := [{ kind := .duty, who := "government money market fund", what := "redeem interest and make payment", exc := ["otherwise specified in 17 CFR 1.25(c)(5)(ii)"], when := "close of business day following request", quote := "The fund must be legally obligated" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p30/app-Appendix-F-to-Part-30», "3", some 2⟩, rules := [{ kind := .prohibition, who := "Futures Commission Merchant", what := "include provision preventing pledging or transferring fund shares", quote := "must not contain any provision that" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_p31_app_Appendix_A_to_Part_31 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«p31/app-Appendix-A-to-Part-31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«p31/app-Appendix-A-to-Part-31», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit fee by check or money order", quote := "Each application for registration of a" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p31/app-Appendix-A-to-Part-31», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "send checks to headquarters Attn Financial Management Branch", quote := "Checks or money orders should be" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p31/app-Appendix-A-to-Part-31», "c", some 2⟩, rules := [{ kind := .effect, who := "Commodity Futures Trading Commission", what := "unfee'd application returned; fees nonrefundable after receipt", quote := "Failure to submit the fee with" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«p31/app-Appendix-A-to-Part-31», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit fee within 10 days of effective date", when := "within 10 days of effective date", quote := "must submit its application fee within" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s12_100 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.100», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart C rules", what := "apply only to proceedings under § 12.26(a)", refs := [⟨UsLaw.Cfr.T17.«s12.26», "a", some 0⟩], quote := "The rules set forth in this subpart" },
-        { kind := .effect, who := "subpart B discovery rules", what := "apply in voluntary decisional proceedings", quote := "The rules of subpart B permitting discovery" },
-        { kind := .exemption, who := "voluntary decisional proceedings", what := "subparts D, E, and F rules do not apply", exc := ["specifically made applicable"], quote := "Unless specifically made applicable, the rules prescribed" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.100», "b", some 1⟩, rules := [{ kind := .effect, who := "electing parties", what := "waive hearing, findings, prejudgment interest, and appeals", refs := [⟨UsLaw.Usc.T7.«s18», "e", some 12⟩], quote := "By electing the voluntary decisional procedure, parties" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s12_101 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.101», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.101», "a", some 0⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "rule on discovery motions and take sanctions", refs := [⟨UsLaw.Cfr.T17.«s12.101», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.35», "", none⟩], quote := "To rule upon discovery-related motions, and" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.101», "b", some 1⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "issue document production and written testimony orders", refs := [⟨UsLaw.Cfr.T17.«s12.101», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.34», "", none⟩], quote := "To issue orders for the production of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.101», "c", some 2⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "issue subpoenas", refs := [⟨UsLaw.Cfr.T17.«s12.101», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.34», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.36», "", none⟩], quote := "To issue subpoenas pursuant to § 12.34" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.101», "d", some 3⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "issue default orders for good cause", refs := [⟨UsLaw.Cfr.T17.«s12.101», "", none⟩], quote := "To issue orders of default for good" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.101», "e", some 4⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "receive submissions of proof", refs := [⟨UsLaw.Cfr.T17.«s12.101», "", none⟩], quote := "To receive submissions of proof;" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.101», "f", some 5⟩, rules := [{ kind := .duty, who := "Administrative Judge", what := "make final decision", refs := [⟨UsLaw.Cfr.T17.«s12.101», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.106», "", none⟩], quote := "Make the final decision in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.101», "g", some 6⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "issue orders necessary for orderly proceeding conduct", refs := [⟨UsLaw.Cfr.T17.«s12.101», "", none⟩], quote := "Issue such orders as are necessary and" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s12_102 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.102», "a", some 0⟩, rules := [{ kind := .permission, who := "Administrative Judge", what := "withdraw from voluntary decisional proceeding", cond := ["disqualified for bias conflict or similar bases"], quote := "An Administrative Judge may withdraw from a" },
-        { kind := .duty, who := "Administrative Judge", what := "notify Commission and parties of withdrawal and basis", cond := ["withdrawing from proceeding"], quote := "the Administrative Judge shall immediately notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.102», "b", some 1⟩, rules := [{ kind := .permission, who := "any party", what := "request Administrative Judge to disqualify themselves", quote := "Any party may request an Administrative Judge" },
-        { kind := .procedure, who := "party", what := "seek interlocutory review of adverse ruling under § 12.309", refs := [⟨UsLaw.Cfr.T17.«s12.309», "", none⟩], quote := "Interlocutory review of an adverse ruling by" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s12_103 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.103», "", none⟩, rules := [{ kind := .duty, who := "filing party", what := "meet form and service requirements", exc := ["otherwise specifically provided"], scope := "voluntary decisional proceedings", refs := [⟨UsLaw.Cfr.T17.«s12.10», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.11», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.12», "", none⟩], quote := "all documents filed in a voluntary decisional" }] }],
-    worded := [none] }
-
-noncomputable def c_s12_104 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.104», "a", some 0⟩, rules := [{ kind := .permission, who := "parties", what := "amend or supplement pleadings by unanimous written consent", when := "prior to issuance of final decision", quote := "the parties may, by unanimous express" },
-        { kind := .effect, who := "supplemental pleadings", what := "may set forth subsequent relevant transactions or events", quote := "Supplemental pleadings may set forth transactions or" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.104», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any party", what := "file motions other than discovery or procedural", exc := ["specifically permitted by rule in subpart C"], scope := "voluntary decisional proceedings", quote := "motions, other than discovery-related motions and" },
-        { kind := .power, who := "Administrative Judge", what := "act upon motions for procedural orders at anytime", quote := "Motions for procedural orders, including motions for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s12_105 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.105», "", none⟩, rules := [{ kind := .effect, who := "proof", what := "may be found in verified documents and tangible evidence", quote := "Proof in support of the complaint and" },
-        { kind := .prohibition, who := "parties or witnesses", what := "offer oral testimony or examination", quote := "No oral testimony by, or examination of," }] }],
-    worded := [none] }
-
-noncomputable def c_s12_106 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.106»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.106», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrative Judge", what := "make final decision after proof received", when := "after all proof submissions received", quote := "the Administrative Judge shall make the final" },
-        { kind := .duty, who := "Administrative Judge", what := "file final decision with Proceedings Clerk", when := "upon issuance", quote := "the final decision shall forthwith be filed" },
-        { kind := .duty, who := "Proceedings Clerk", what := "immediately serve final decision on parties", when := "immediately upon issuance", quote := "immediately served on the parties." },
-        { kind := .duty, who := "Proceedings Clerk", what := "serve notice of § 12.407(c) failure effects", refs := [⟨UsLaw.Cfr.T17.«s12.407», "c", some 2⟩], quote := "The Proceedings Clerk shall also serve a" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.106», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.106», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Administrative Judge", what := "include brief liability conclusion without fact findings", scope := "final decision", quote := "A briefly stated conclusion, not accompanied by" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.106», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Administrative Judge", what := "include brief counterclaim conclusion without fact findings", cond := ["counterclaims permitted"], scope := "final decision", quote := "If one or more counterclaims have been" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.106», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Administrative Judge", what := "determine damages and direct liable party pay award", scope := "final decision", quote := "A determination of the amount of damages," },
-        { kind := .prohibition, who := "Administrative Judge", what := "award damages exceeding amounts claimed", scope := "final decision", quote := "An award in favor of the complainant" },
-        { kind := .effect, who := "paragraph (b)(1) conclusion", what := "not deemed Commission finding for CEA Section 8a", refs := [⟨UsLaw.Cfr.T17.«s12.106», "b/1", some 2⟩], quote := "shall not be deemed a finding of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.106», "c", some 5⟩, rules := [{ kind := .prohibition, who := "Administrative Judge", what := "assess prejudgment interest attorney's fees or costs", exc := ["filing fee or discovery abuse sanction costs"], scope := "voluntary decisional proceedings", quote := "shall not be assessed prejudgment interest, attorney's" },
-        { kind := .duty, who := "Administrative Judge", what := "award post-judgment interest under 28 U.S.C. 1961(a)", refs := [⟨UsLaw.Usc.T28.«s1961», "a", some 0⟩], quote := "Post-judgment interest shall be awarded at" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.106», "d", some 6⟩, rules := [{ kind := .prohibition, who := "party", what := "appeal subpart C final decision to Commission", scope := "subpart C final decisions", quote := "A party may not appeal to the" },
-        { kind := .prohibition, who := "party", what := "appeal final decision to U.S. Court of Appeals", refs := [⟨UsLaw.Cfr.T17.«s12.100», "b", some 1⟩, ⟨UsLaw.Usc.T7.«s18», "e", some 12⟩], quote := "a final decision may not be appealed" },
-        { kind := .effect, who := "final decision", what := "recognized as final order of Commission", refs := [⟨UsLaw.Usc.T7.«s18», "d", some 9⟩], quote := "a final decision shall be recognized as" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.106», "e", some 7⟩, rules := [{ kind := .effect, who := "final decision and order", what := "becomes effective thirty days after service", exc := ["Commission reviews on own motion"], when := "30 days after service", refs := [⟨UsLaw.Cfr.T17.«s12.403», "", none⟩], quote := "shall become effective thirty (30) days" },
-        { kind := .duty, who := "liable party", what := "satisfy reparation award in full within 45 days", exc := ["Commission stays satisfaction duty"], when := "within 45 days after service", refs := [⟨UsLaw.Cfr.T17.«s12.403», "b", some 1⟩], quote := "shall be satisfied in full within forty-five" },
-        { kind := .effect, who := "party failing timely satisfaction", what := "subject to automatic suspension under § 12.407(c)", refs := [⟨UsLaw.Cfr.T17.«s12.407», "c", some 2⟩], quote := "Any party who fails timely to satisfy" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s12_200 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.200», "", none⟩, rules := [{ kind := .effect, who := "subpart D rules", what := "apply only to proceedings under § 12.26(b)", refs := [⟨UsLaw.Cfr.T17.«s12.26», "b", some 1⟩], quote := "The rules set forth in this subpart" },
-        { kind := .effect, who := "subpart B discovery rules", what := "apply in summary decisional proceedings", quote := "The rules in subpart B of this" },
-        { kind := .exemption, who := "summary decisional proceedings", what := "subparts C and E rules do not apply", exc := ["specifically made applicable"], quote := "Unless specifically made applicable, the rules prescribed" },
-        { kind := .permission, who := "parties", what := "elect voluntary decisional procedure by signed agreement", when := "prior to initial decision or disposing order", refs := [⟨UsLaw.Cfr.T17.«s12.26», "b", some 1⟩], quote := "Parties to a proceeding forwarded pursuant to" },
-        { kind := .duty, who := "Administrative Judge", what := "conduct proceeding and render decision under subpart C", cond := ["timely signed stipulation received"], refs := [⟨UsLaw.Cfr.T17.«s12.26», "b", some 1⟩], quote := "the Administrative Judge shall conduct the proceeding" }] }],
-    worded := [none] }
-
-noncomputable def c_s12_201 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.201», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.201», "a", some 0⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "conduct pre-decision conferences in discretion", refs := [⟨UsLaw.Cfr.T17.«s12.201», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.206», "", none⟩], quote := "to conduct pre-decision conferences in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.201», "b", some 1⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "rule on discovery motions and impose sanctions", refs := [⟨UsLaw.Cfr.T17.«s12.201», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.35», "", none⟩], quote := "To rule upon all discovery-related motions," }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.201», "c", some 2⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "issue production and written testimony orders", refs := [⟨UsLaw.Cfr.T17.«s12.201», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.34», "", none⟩], quote := "To issue orders for the production of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.201», "d", some 3⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "take appropriate action under § 12.35", refs := [⟨UsLaw.Cfr.T17.«s12.201», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.34», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.35», "", none⟩], quote := "To take such action as is appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.201», "e", some 4⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "rule on all permitted motions", refs := [⟨UsLaw.Cfr.T17.«s12.201», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.205», "", none⟩], quote := "To rule on all motions permitted pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.201», "f", some 5⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "issue default orders for good cause", refs := [⟨UsLaw.Cfr.T17.«s12.201», "", none⟩], quote := "To issue default orders for good cause" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.201», "g", some 6⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "preside at oral hearing if ordered", cond := ["oral hearing is ordered"], refs := [⟨UsLaw.Cfr.T17.«s12.201», "", none⟩], quote := "If an oral hearing is ordered, to" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.201», "h", some 7⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "issue subpoenas", refs := [⟨UsLaw.Cfr.T17.«s12.201», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.34», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.36», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.209», "", none⟩], quote := "To issue subpoenas in accordance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.201», "i", some 8⟩, rules := [{ kind := .duty, who := "Administrative Judge", what := "make initial decision under § 12.210", refs := [⟨UsLaw.Cfr.T17.«s12.201», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.210», "", none⟩], quote := "To make the initial decision in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.201», "j", some 9⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "issue orders necessary for orderly proceeding conduct", refs := [⟨UsLaw.Cfr.T17.«s12.201», "", none⟩], quote := "To issue such orders as are necessary" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s12_202 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.202», "a", some 0⟩, rules := [{ kind := .permission, who := "Administrative Judge", what := "withdraw from summary decisional proceeding", cond := ["disqualified for bias conflict or similar bases"], quote := "An Administrative Judge may withdraw from a" },
-        { kind := .duty, who := "Administrative Judge", what := "immediately notify Commission and parties of withdrawal", cond := ["withdrawing from proceeding"], quote := "the Administrative Judge shall immediately notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.202», "b", some 1⟩, rules := [{ kind := .permission, who := "any party", what := "request Administrative Judge to disqualify themselves", quote := "Any party may request an Administrative Judge" },
-        { kind := .procedure, who := "party", what := "seek interlocutory review of denial order under § 12.309", refs := [⟨UsLaw.Cfr.T17.«s12.309», "", none⟩], quote := "Interlocutory review of an order denying such" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s12_203 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.203», "", none⟩, rules := [{ kind := .duty, who := "filing party", what := "meet form and service requirements", exc := ["otherwise specifically provided"], scope := "summary decisional proceedings", refs := [⟨UsLaw.Cfr.T17.«s12.10», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.11», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.12», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.34», "", none⟩], quote := "all documents filed in a summary decisional" }] }],
-    worded := [none] }
-
-noncomputable def c_s12_204 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.204»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.204», "a", some 0⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "allow amendments of the pleadings", cond := ["written consent of the parties, or good cause shown", "amended damages not exceeding $30,000"], when := "before parties concluded submission of proof", amt := "$30,000", quote := "may allow amendments of the pleadings" },
-        { kind := .permission, who := "party", what := "file response to motion to amend pleadings", when := "within 10 days after service of motion", quote := "file a response to a motion" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.204», "b", some 1⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "permit party to serve supplemental pleading", cond := ["upon motion", "supplemented damages not exceeding $30,000"], when := "before parties concluded submissions of proof", amt := "$30,000", quote := "permit a party to serve" },
-        { kind := .permission, who := "party", what := "file response to motion to supplement pleadings", when := "within 10 days after service of motion", quote := "file a response to a motion" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.204», "c", some 2⟩, rules := [{ kind := .effect, who := "unraised issues", what := "treated in all respects as if raised in pleadings", cond := ["within scope and tried with parties' consent"], quote := "treated in all respects as if" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s12_205 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.205», "a", some 0⟩, rules := [{ kind := .prohibition, who := "party", what := "make motions for relief not specifically provided for", exc := ["discovery-related motions or extensions of time or similar"], refs := [⟨UsLaw.Cfr.T17.«s12.200», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.210», "", none⟩], quote := "shall not be allowed" },
-        { kind := .duty, who := "movant", what := "direct permitted motion to Administrative Judge", when := "prior to filing of initial decision", quote := "directed to the Administrative Judge prior" },
-        { kind := .duty, who := "movant", what := "direct permitted motion to Commission", when := "after initial decision has been filed", quote := "to the Commission after the initial" },
-        { kind := .power, who := "Administrative Judge or Commission", what := "act upon motions for extensions of time and similar", when := "at any time, without awaiting response", quote := "acted upon at any time, without" },
-        { kind := .right, who := "adversely affected party", what := "request reconsideration, vacation or modification of procedural action", quote := "request reconsideration, vacation or modification" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.205», "b", some 1⟩, rules := [{ kind := .permission, who := "party", what := "serve and file written response to motion", when := "within 10 days after service or directed", quote := "serve and file a written response" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.205», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.205», "c/i", some 3⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "dismiss entire proceeding without prejudice to counterclaims", cond := ["complaint fails to state claim cognizable"], quote := "Dismiss the entire proceeding without prejudice" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.205», "c/ii", some 4⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "order dismissal of any claim, counterclaim, or party", cond := ["claim or counterclaim not cognizable in reparations"], quote := "Order dismissal of any claim, counterclaim" },
-        { kind := .permission, who := "party", what := "file motion for dismissal specifying claims or parties", quote := "file a motion for dismissal specifying" },
-        { kind := .power, who := "Administrative Judge", what := "grant or deny party's motion for dismissal", quote := "grant or deny such motion, in" },
-        { kind := .duty, who := "Administrative Judge", what := "include brief statement of findings and conclusions in order", quote := "contain a brief statement of the" },
-        { kind := .effect, who := "order of dismissal of entire proceeding", what := "have effect of initial decision and appealable to Commission", refs := [⟨UsLaw.Cfr.T17.«s12.401», "", none⟩], quote := "have the effect of an initial" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s12_206 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.206»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.206», "a", some 0⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "conduct pre-decision conferences in DC or by telephone", when := "after summary decisional proceeding commenced", refs := [⟨UsLaw.Cfr.T17.«s12.26», "b", some 1⟩], quote := "conduct one or more pre-decision conferences" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.206», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Administrative Judge", what := "discuss advisability of electing voluntary decisional procedure", quote := "Discussing the advisability of electing" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.206», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Administrative Judge", what := "encourage settlement of entire case or part", quote := "Encouraging settlement of the entire case" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.206», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Administrative Judge", what := "simplify or clarify issues", quote := "Simplifying or clarifying issues" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.206», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Administrative Judge", what := "obtain stipulations and admissions", quote := "Obtaining stipulations, admissions of fact" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.206», "a/5", some 5⟩, rules := [{ kind := .purpose, who := "Administrative Judge", what := "discuss amendments or supplements to pleadings", quote := "Discussing amendments or supplements" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.206», "a/6", some 6⟩, rules := [{ kind := .purpose, who := "Administrative Judge", what := "encourage early settlement of discovery disputes", quote := "Encouraging an early settlement of disputes" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.206», "a/7", some 7⟩, rules := [{ kind := .purpose, who := "Administrative Judge", what := "discuss any matters of relevance in proceeding", quote := "Discussing any matters of relevance" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.206», "b", some 8⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "serve pre-decision memorandum and order", when := "at or following conclusion of conference", quote := "serve a pre-decision memorandum and order" },
-        { kind := .effect, who := "pre-decision order", what := "control subsequent course of proceeding", exc := ["modified to prevent injustice"], quote := "control the subsequent course of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s12_207 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.207», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file motion for summary disposition", when := "until parties concluded submissions of proof", quote := "file a motion for summary disposition" },
-        { kind := .permission, who := "adverse party", what := "file opposing papers or countermove for summary disposition", when := "within 10 days after service of motion", quote := "file and serve opposing papers or" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.207», "b", some 1⟩, rules := [{ kind := .duty, who := "moving party", what := "include statement of material facts supported by evidence", quote := "include a statement of the material" },
-        { kind := .permission, who := "moving party", what := "submit briefs containing points and authorities", quote := "supported by briefs containing points" },
-        { kind := .duty, who := "adverse party", what := "serve and file statement of genuine issue supported by evidence", exc := ["otherwise ordered by Administrative Judge"], quote := "serve and file in response a" },
-        { kind := .permission, who := "adverse party", what := "submit brief of points and authorities", quote := "submit a brief of points and" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.207», "c", some 2⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "direct parties to submit papers for or against summary disposition", quote := "direct the parties to submit papers" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.207», "d", some 3⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "grant summary disposition", refs := [⟨UsLaw.Cfr.T17.«s12.207», "d/1", some 4⟩, ⟨UsLaw.Cfr.T17.«s12.207», "d/2", some 5⟩, ⟨UsLaw.Cfr.T17.«s12.207», "d/3", some 6⟩], quote := "grant summary disposition if the undisputed" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.207», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.207», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.207», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.207», "e", some 7⟩, rules := [{ kind := .prohibition, who := "party", what := "apply for interlocutory review of order denying summary disposition", quote := "interlocutory review of an order denying" },
-        { kind := .effect, who := "order granting summary disposition as to all issues and parties", what := "have effect of initial decision and appealable to Commission", refs := [⟨UsLaw.Cfr.T17.«s12.210», "d", some 8⟩, ⟨UsLaw.Cfr.T17.«s12.401», "", none⟩], quote := "have the same effect as an" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s12_208 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.208»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.208», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file and serve verified statements and non-party affidavits", quote := "file and serve verified statements of" },
-        { kind := .effect, who := "proof", what := "may be found in verified documents, affidavits, exhibits", quote := "Proof in support of the complaint" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.208», "b", some 1⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "order oral hearing for testimony and examination", cond := ["appropriate and necessary for resolving factual issues"], quote := "order an oral hearing for the" },
-        { kind := .procedure, who := "Administrative Judge", what := "convene oral hearing by conference call or in Washington, DC", refs := [⟨UsLaw.Cfr.T17.«s12.209», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s12.209», "c", some 2⟩], quote := "convened by conference telephone call as" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s12_209 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.209»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.209», "a", some 0⟩, rules := [{ kind := .procedure, who := "Administrative Judge", what := "hold oral hearing by telephone or in person in Washington, DC", refs := [⟨UsLaw.Cfr.T17.«s12.209», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s12.209», "c", some 2⟩, ⟨UsLaw.Cfr.T17.«s12.209», "d", some 3⟩], quote := "held either by telephone or in" },
-        { kind := .power, who := "Administrative Judge", what := "determine time and date of oral hearing", quote := "determine the time and date of" },
-        { kind := .power, who := "Administrative Judge", what := "regulate course of testimony and examination and limit issues", quote := "regulate appropriately the course and sequence" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.209», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrative Judge", what := "issue order notifying parties of telephonic hearing", when := "at least 15 days prior to hearing", quote := "issued at least 15 days prior" },
-        { kind := .duty, who := "order", what := "direct parties to confirm telephone numbers with Office of Proceedings", when := "at least 48 hours in advance of hearing", quote := "confirm, at least 48 hours in" },
-        { kind := .permission, who := "attending party", what := "present testimony if opposing party unavailable by telephone", quote := "any other party in attendance may" },
-        { kind := .power, who := "Administrative Judge", what := "impose sanctions listed in § 12.35 for telephone unavailability", refs := [⟨UsLaw.Cfr.T17.«s12.35», "", none⟩], quote := "impose any appropriate sanction listed in" },
-        { kind := .duty, who := "Administrative Judge", what := "record telephonic hearings electronically", quote := "recorded electronically but will be transcribed" },
-        { kind := .right, who := "party", what := "secure copy of recording from Proceedings Clerk upon payment", quote := "secure a copy of the recording" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.209», "c", some 2⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "order in-person hearing in Washington, DC", cond := ["written request by party and agreement of opposing party"], quote := "order an in-person hearing in Washington" },
-        { kind := .duty, who := "Administrative Judge", what := "issue notice of in-person hearing", when := "at least 30 days in advance of hearing", quote := "issue notice of the time, date" },
-        { kind := .procedure, who := "Administrative Judge", what := "hold and record in-person hearing as prescribed in § 12.312(c)-(f)", refs := [⟨UsLaw.Cfr.T17.«s12.312», "c", some 9⟩, ⟨UsLaw.Cfr.T17.«s12.312», "f", some 16⟩], quote := "held and recorded in the manner" },
-        { kind := .power, who := "Administrative Judge", what := "order party not agreeing to appear in DC to participate telephonically", quote := "ordered to participate by telephone" },
-        { kind := .effect, who := "non-appearing party", what := "deemed to waive right to participate, present evidence, or cross-examine", quote := "deemed to have waived the right" },
-        { kind := .power, who := "Administrative Judge", what := "order party failing to appear in DC without good cause to pay costs", quote := "order any party who requests or" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.209», "d", some 3⟩, rules := [{ kind := .permission, who := "party", what := "apply in writing without notice for non-party subpoena", refs := [⟨UsLaw.Cfr.T17.«s12.313», "", none⟩], quote := "application for a subpoena requiring a" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s12_210 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.210», "a", some 0⟩, rules := [{ kind := .prohibition, who := "party", what := "file proposed findings of fact and conclusions of law briefs", quote := "Proposed findings of fact and conclusions" },
-        { kind := .duty, who := "Administrative Judge", what := "make initial decision and file with Proceedings Clerk", when := "as soon as practicable after proof received", quote := "make the initial decision, which will" },
-        { kind := .duty, who := "Proceedings Clerk", what := "serve copy of initial decision and notifications upon parties", when := "immediately upon filing of initial decision", refs := [⟨UsLaw.Cfr.T17.«s12.210», "d", some 8⟩, ⟨UsLaw.Cfr.T17.«s12.210», "e", some 11⟩, ⟨UsLaw.Cfr.T17.«s12.407», "c", some 2⟩], quote := "immediately serve upon the parties a" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.210», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.210», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Administrative Judge", what := "include brief statement of factual findings with record references", quote := "Include a brief statement of the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.210», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Administrative Judge", what := "determine whether respondent violated Act, rule, regulation or order", quote := "Make a determination whether or not" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.210», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Administrative Judge", what := "determine whether complainant is liable on counterclaim", quote := "Make a determination whether the complainant" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.210», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Administrative Judge", what := "determine damages, punitive damages up to $30,000, and counterclaim damages up to $30,000", amt := "$30,000", quote := "Determine the amount of damages, if" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.210», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Administrative Judge", what := "include order directing payment based on difference in liabilities", refs := [⟨UsLaw.Cfr.T17.«s12.210», "b/4", some 5⟩], quote := "Include an order directing either the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.210», "c", some 7⟩, rules := [{ kind := .power, who := "Administrative Judge", what := "award costs, reasonable attorneys' fees, and prejudgment interest", quote := "award costs (including the costs of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.210», "d", some 8⟩, rules := [{ kind := .effect, who := "initial decision", what := "become final decision and order of Commission", exc := ["timely appealed or Commission reviews or stays"], when := "30 days after service", refs := [⟨UsLaw.Cfr.T17.«s12.210», "d/1", some 9⟩, ⟨UsLaw.Cfr.T17.«s12.210», "d/2", some 10⟩, ⟨UsLaw.Cfr.T17.«s12.401», "", none⟩], quote := "become the final decision and order" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.210», "d/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.210», "d/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.210», "e", some 11⟩, rules := [{ kind := .duty, who := "appellant", what := "timely file and perfect appeal to Commission for judicial review", exc := ["Commission takes review on own motion"], quote := "timely filing and perfection of an" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s12_26 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.26», "a", some 0⟩, rules := [{ kind := .duty, who := "Director of the Office of Proceedings", what := "forward pleadings and record to Proceedings Clerk for voluntary procedure", cond := ["both parties elect voluntary procedure", "fee paid", "facts warrant"], refs := [⟨UsLaw.Cfr.T17.«s12.25», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.26», "b", some 1⟩, rules := [{ kind := .duty, who := "Director of the Office of Proceedings", what := "forward pleadings and record to Proceedings Clerk for summary procedure", cond := ["damages not over $30,000", "summary procedure elected", "fee paid"], refs := [⟨UsLaw.Cfr.T17.«s12.25», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.26», "c", some 2⟩, rules := [{ kind := .duty, who := "Director of the Office of Proceedings", what := "forward pleadings and record to Proceedings Clerk for formal procedure", cond := ["damages over $30,000", "formal procedure elected", "fee paid"], refs := [⟨UsLaw.Cfr.T17.«s12.25», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s12_27 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.27», "", none⟩, rules := [{ kind := .effect, who := "pleadings consideration", what := "terminates without prejudice upon Director determination not to proceed", refs := [⟨UsLaw.Cfr.T17.«s12.26», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s12.26», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s12.26», "c", some 2⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s12_30 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.30», "a", some 0⟩, rules := [{ kind := .right, who := "party", what := "obtain discovery by production, deposition on interrogatories, or admissions", refs := [⟨UsLaw.Cfr.T17.«s12.31», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.32», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.33», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.30», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.30», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.30», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.30», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.30», "b/1", some 5⟩, rules := [{ kind := .other, who := "discovery", what := "relevant non-privileged matter, excluding tax returns and personal bank records", exc := ["motion shows need and unavailability elsewhere"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.30», "b/2", some 6⟩, rules := [{ kind := .power, who := "official presiding over discovery", what := "issue protective order", cond := ["motion filed within 20 days", "good cause shown"], when := "within 20 days after request served", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.30», "b/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.30», "b/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.30», "b/2/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.30», "b/2/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.30», "b/2/v", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.30», "b/3", some 12⟩, rules := [{ kind := .duty, who := "party", what := "file motion to compel within 20 days after compliance deadline", cond := ["another party fails to comply with discovery notice"], when := "within 20 days after expiration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.30», "c", some 13⟩, rules := [{ kind := .duty, who := "Administrative Judge or Administrative Law Judge", what := "order unjustified party to pay adverse party's reasonable motion expenses", exc := ["decisionmaking official finds award unjust"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.30», "d", some 14⟩, rules := [{ kind := .duty, who := "parties", what := "serve discovery requests within 30 days and complete within 50", when := "after notification and order served under § 12.26", refs := [⟨UsLaw.Cfr.T17.«s12.26», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s12_300 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.300», "", none⟩, rules := [{ kind := .effect, who := "rules in subpart E", what := "apply to proceedings forwarded pursuant to § 12.26(c)", refs := [⟨UsLaw.Cfr.T17.«s12.26», "c", some 2⟩], quote := "applicable to proceedings forwarded pursuant to" },
-        { kind := .effect, who := "subpart B discovery rules", what := "apply in formal decisional proceeding as supplemented", quote := "rules in subpart B permitting" },
-        { kind := .exemption, who := "formal decisional proceedings", what := "subparts C and D rules do not apply", exc := ["specifically made applicable"], quote := "rules prescribed in subparts C and" },
-        { kind := .permission, who := "parties", what := "elect voluntary decisional procedure by written agreement", when := "prior to initial decision or disposing order", refs := [⟨UsLaw.Cfr.T17.«s12.26», "c", some 2⟩], quote := "elect to have all issues in" },
-        { kind := .duty, who := "Administrative Law Judge", what := "conduct proceeding and render decision pursuant to subpart C", when := "upon receiving timely filed stipulation", quote := "conduct the proceeding and render a" }] }],
-    worded := [none] }
-
-noncomputable def c_s12_303 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s12.303»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.303», "a", some 0⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "conduct pre-decision conferences in DC or by telephone", when := "during discovery period or thereafter", refs := [⟨UsLaw.Cfr.T17.«s12.30», "d", some 14⟩], quote := "conduct one or more pre-decision conferences" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.303», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Administrative Law Judge", what := "discuss advisability of electing voluntary decisional procedure", quote := "Discussing the advisability of electing" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.303», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Administrative Law Judge", what := "encourage settlement of entire case or part", quote := "Encouraging a settlement of the entire" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.303», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Administrative Law Judge", what := "simplify or clarify issues", quote := "Simplifying or clarifying issues" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.303», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Administrative Law Judge", what := "obtain stipulations and admissions", quote := "Obtaining stipulations, admissions of fact" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.303», "a/5", some 5⟩, rules := [{ kind := .purpose, who := "Administrative Law Judge", what := "discuss amendments or supplements to pleadings", quote := "Discussing amendments or supplements" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.303», "a/6", some 6⟩, rules := [{ kind := .purpose, who := "Administrative Law Judge", what := "encourage early settlement of discovery disputes", quote := "Encouraging an early settlement of disputes" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.303», "a/7", some 7⟩, rules := [{ kind := .purpose, who := "Administrative Law Judge", what := "discuss any matters of relevance in proceeding", quote := "Discussing any matters of relevance" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.303», "b", some 8⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "serve pre-decision memorandum and order", when := "at or following conclusion of conference", quote := "serve a pre-decision memorandum and order" },
-        { kind := .effect, who := "pre-decision order", what := "control subsequent course of proceeding", exc := ["modified to prevent injustice"], quote := "control the subsequent course of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s12_304 : Coverage :=
   { sec := UsLaw.Cfr.T17.«s12.304»,
@@ -1051,16 +87,16 @@ noncomputable def c_s12_308 : Coverage :=
         { kind := .procedure, who := "person", what := "direct motion to Commission", exc := ["otherwise provided in these rules"], when := "after initial decision is filed", refs := [⟨UsLaw.Cfr.T17.«s12.308», "a", some 0⟩], quote := "to the Commission after the initial" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s12.308», "b", some 1⟩, rules := [{ kind := .permission, who := "party", what := "serve and file written response to motion", when := "within 10 days after service", refs := [⟨UsLaw.Cfr.T17.«s12.308», "b", some 1⟩], quote := "serve and file a written response" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s12.308», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.308», "c/i", some 3⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "dismiss entire proceeding without prejudice to counterclaims", cond := ["no complaint matters state cognizable claim"], when := "at any time after assignment", refs := [⟨UsLaw.Cfr.T17.«s12.308», "c", some 2⟩, ⟨UsLaw.Cfr.T17.«s12.308», "c/i", some 3⟩], quote := "Dismiss the entire proceeding, without prejudice" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.308», "c/ii", some 4⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "order dismissal of any claim, counterclaim, or party", cond := ["claim or counterclaim is not cognizable"], when := "at any time after assignment", refs := [⟨UsLaw.Cfr.T17.«s12.308», "c", some 2⟩, ⟨UsLaw.Cfr.T17.«s12.308», "c/ii", some 4⟩], quote := "Order dismissal of any claim, counterclaim" },
-        { kind := .permission, who := "party", what := "file motion for dismissal specifying items and reasons", refs := [⟨UsLaw.Cfr.T17.«s12.308», "c/ii", some 4⟩], quote := "may file a motion for dismissal" },
-        { kind := .power, who := "Administrative Law Judge", what := "grant or deny dismissal motion in whole or part", refs := [⟨UsLaw.Cfr.T17.«s12.308», "c/ii", some 4⟩], quote := "may grant or deny such motion" },
-        { kind := .duty, who := "Administrative Law Judge", what := "include findings and conclusions serving as basis for order", refs := [⟨UsLaw.Cfr.T17.«s12.308», "c/ii", some 4⟩], quote := "shall contain a brief statement of" },
-        { kind := .effect, who := "order of dismissal of entire proceeding", what := "has effect of initial decision appealable to Commission", refs := [⟨UsLaw.Cfr.T17.«s12.401», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.308», "c/ii", some 4⟩], quote := "shall have the effect of an" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.308», "d", some 5⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "act on procedural order motions without awaiting response", refs := [⟨UsLaw.Cfr.T17.«s12.308», "d", some 5⟩], quote := "may be acted on at any" },
-        { kind := .right, who := "party", what := "request reconsideration, vacation or modification of procedural order", cond := ["adversely affected by such action"], refs := [⟨UsLaw.Cfr.T17.«s12.308», "d", some 5⟩], quote := "may request reconsideration, vacation or modification" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.308», "e", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "file repetitive or numerous motions on same subject", refs := [⟨UsLaw.Cfr.T17.«s12.308», "e", some 6⟩], quote := "Repetitive or numerous motions dealing with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T17.«s12.308», "c/1/i", some 4⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "dismiss entire proceeding without prejudice to counterclaims", cond := ["no complaint matters state cognizable claim"], when := "at any time after assignment", refs := [⟨UsLaw.Cfr.T17.«s12.308», "c", some 2⟩, ⟨UsLaw.Cfr.T17.«s12.308», "c/1/i", some 4⟩], quote := "Dismiss the entire proceeding, without prejudice" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.308», "c/1/ii", some 5⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "order dismissal of any claim, counterclaim, or party", cond := ["claim or counterclaim is not cognizable"], when := "at any time after assignment", refs := [⟨UsLaw.Cfr.T17.«s12.308», "c", some 2⟩, ⟨UsLaw.Cfr.T17.«s12.308», "c/1/ii", some 5⟩], quote := "Order dismissal of any claim, counterclaim" },
+        { kind := .permission, who := "party", what := "file motion for dismissal specifying items and reasons", refs := [⟨UsLaw.Cfr.T17.«s12.308», "c/1/ii", some 5⟩], quote := "may file a motion for dismissal" },
+        { kind := .power, who := "Administrative Law Judge", what := "grant or deny dismissal motion in whole or part", refs := [⟨UsLaw.Cfr.T17.«s12.308», "c/1/ii", some 5⟩], quote := "may grant or deny such motion" },
+        { kind := .duty, who := "Administrative Law Judge", what := "include findings and conclusions serving as basis for order", refs := [⟨UsLaw.Cfr.T17.«s12.308», "c/1/ii", some 5⟩], quote := "shall contain a brief statement of" },
+        { kind := .effect, who := "order of dismissal of entire proceeding", what := "has effect of initial decision appealable to Commission", refs := [⟨UsLaw.Cfr.T17.«s12.401», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.308», "c/1/ii", some 5⟩], quote := "shall have the effect of an" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.308», "d", some 8⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "act on procedural order motions without awaiting response", refs := [⟨UsLaw.Cfr.T17.«s12.308», "d", some 8⟩], quote := "may be acted on at any" },
+        { kind := .right, who := "party", what := "request reconsideration, vacation or modification of procedural order", cond := ["adversely affected by such action"], refs := [⟨UsLaw.Cfr.T17.«s12.308», "d", some 8⟩], quote := "may request reconsideration, vacation or modification" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.308», "e", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "file repetitive or numerous motions on same subject", refs := [⟨UsLaw.Cfr.T17.«s12.308», "e", some 9⟩], quote := "Repetitive or numerous motions dealing with" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 8, some 9] }
 
 noncomputable def c_s12_309 : Coverage :=
   { sec := UsLaw.Cfr.T17.«s12.309»,
@@ -1184,27 +220,27 @@ noncomputable def c_s12_313 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s12.313», "b/2/iii", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s12.313», "b/3", some 9⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "decide motion and impose public interest terms and conditions", refs := [⟨UsLaw.Cfr.T17.«s12.313», "b/3", some 9⟩], quote := "motion shall be decided by the" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s12.313», "c", some 10⟩, rules := [{ kind := .procedure, who := "person", what := "serve subpoena upon party in accordance with § 12.10", refs := [⟨UsLaw.Cfr.T17.«s12.10», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c", some 10⟩], quote := "Service of a subpoena upon a" },
-        { kind := .procedure, who := "person", what := "serve non-party subpoena with tender of fees and mileage", exc := ["issued for officer or agency of United States"], refs := [⟨UsLaw.Cfr.T17.«s12.313», "c", some 10⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/i", some 11⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/ii", some 12⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/iii", some 13⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/iv", some 14⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/v", some 15⟩, ⟨UsLaw.Cfr.T17.«s12.313», "i", some 16⟩, ⟨UsLaw.Cfr.T17.«s12.313», "ii", some 17⟩], quote := "Service of a subpoena upon any" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.313», "c/i", some 11⟩, rules := [{ kind := .procedure, who := "person", what := "serve natural person by handing subpoena and fees to them", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c", some 10⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/i", some 11⟩], quote := "Handing them to the person" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.313», "c/ii", some 12⟩, rules := [{ kind := .procedure, who := "person", what := "serve natural person by leaving at office with person in charge", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c", some 10⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/ii", some 12⟩], quote := "Leaving them at the person's office" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.313», "c/iii", some 13⟩, rules := [{ kind := .procedure, who := "person", what := "serve natural person by leaving at dwelling with suitable resident", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c", some 10⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/iii", some 13⟩], quote := "Leaving them at the person's dwelling" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.313», "c/iv", some 14⟩, rules := [{ kind := .procedure, who := "person", what := "serve natural person by registered or certified mail", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c", some 10⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/iv", some 14⟩], quote := "Mailing them by registered or certified" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.313», "c/v", some 15⟩, rules := [{ kind := .procedure, who := "person", what := "serve natural person by any method giving actual notice", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c", some 10⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/v", some 15⟩], quote := "Any other method whereby actual notice" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.313», "i", some 16⟩, rules := [{ kind := .procedure, who := "person", what := "serve non-natural person by handing to registered agent or officer", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c/v", some 15⟩, ⟨UsLaw.Cfr.T17.«s12.313», "i", some 16⟩], quote := "Handing them to a registered agent" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.313», "ii", some 17⟩, rules := [{ kind := .procedure, who := "person", what := "serve non-natural person by registered or certified mail", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c/v", some 15⟩, ⟨UsLaw.Cfr.T17.«s12.313», "ii", some 17⟩], quote := "Mailing them by registered or certified" },
-        { kind := .procedure, who := "person", what := "serve non-natural person by any method giving actual notice", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c/v", some 15⟩, ⟨UsLaw.Cfr.T17.«s12.313», "ii", some 17⟩], quote := "Any other method whereby actual notice is given to any such representative" },
-        { kind := .permission, who := "person", what := "file motion to quash or modify subpoena with ALJ", when := "at or before compliance time", refs := [⟨UsLaw.Cfr.T17.«s12.313», "ii", some 17⟩], quote := "may file a motion to quash" },
-        { kind := .power, who := "Administrative Law Judge", what := "quash, modify, or conditionally deny motion to quash", refs := [⟨UsLaw.Cfr.T17.«s12.313», "ii", some 17⟩], quote := "Administrative Law Judge may (1) quash" },
-        { kind := .right, who := "witness summoned by subpoena", what := "entitled to same fees and mileage as federal court witnesses", refs := [⟨UsLaw.Cfr.T17.«s12.313», "ii", some 17⟩], quote := "entitled to the same fees and" },
-        { kind := .duty, who := "subpoenaing party", what := "pay attendance and mileage fees for subpoenaed person", refs := [⟨UsLaw.Cfr.T17.«s12.313», "ii", some 17⟩], quote := "Fees and mileage shall be paid" },
-        { kind := .right, who := "party requesting subpoena", what := "petition Commission to institute district court enforcement action", cond := ["person fails to comply with subpoena"], refs := [⟨UsLaw.Cfr.T17.«s12.313», "ii", some 17⟩], quote := "party may petition the Commission, in" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+        { kind := .procedure, who := "person", what := "serve non-party subpoena with tender of fees and mileage", exc := ["issued for officer or agency of United States"], refs := [⟨UsLaw.Cfr.T17.«s12.313», "c", some 10⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/2/i", some 13⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/2/ii", some 14⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/2/iii", some 15⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/2/iv", some 16⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/2/v", some 17⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/3/i", some 19⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/3/ii", some 20⟩], quote := "Service of a subpoena upon any" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.313», "c/2/i", some 13⟩, rules := [{ kind := .procedure, who := "person", what := "serve natural person by handing subpoena and fees to them", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c", some 10⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/2/i", some 13⟩], quote := "Handing them to the person" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.313», "c/2/ii", some 14⟩, rules := [{ kind := .procedure, who := "person", what := "serve natural person by leaving at office with person in charge", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c", some 10⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/2/ii", some 14⟩], quote := "Leaving them at the person's office" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.313», "c/2/iii", some 15⟩, rules := [{ kind := .procedure, who := "person", what := "serve natural person by leaving at dwelling with suitable resident", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c", some 10⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/2/iii", some 15⟩], quote := "Leaving them at the person's dwelling" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.313», "c/2/iv", some 16⟩, rules := [{ kind := .procedure, who := "person", what := "serve natural person by registered or certified mail", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c", some 10⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/2/iv", some 16⟩], quote := "Mailing them by registered or certified" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.313», "c/2/v", some 17⟩, rules := [{ kind := .procedure, who := "person", what := "serve natural person by any method giving actual notice", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c", some 10⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/2/v", some 17⟩], quote := "Any other method whereby actual notice" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.313», "c/3/i", some 19⟩, rules := [{ kind := .procedure, who := "person", what := "serve non-natural person by handing to registered agent or officer", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c/2/v", some 17⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/3/i", some 19⟩], quote := "Handing them to a registered agent" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.313», "c/3/ii", some 20⟩, rules := [{ kind := .procedure, who := "person", what := "serve non-natural person by registered or certified mail", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c/2/v", some 17⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/3/ii", some 20⟩], quote := "Mailing them by registered or certified" },
+        { kind := .procedure, who := "person", what := "serve non-natural person by any method giving actual notice", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c/2/v", some 17⟩, ⟨UsLaw.Cfr.T17.«s12.313», "c/3/ii", some 20⟩], quote := "Any other method whereby actual notice is given to any such representative" },
+        { kind := .permission, who := "person", what := "file motion to quash or modify subpoena with ALJ", when := "at or before compliance time", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c/3/ii", some 20⟩], quote := "may file a motion to quash" },
+        { kind := .power, who := "Administrative Law Judge", what := "quash, modify, or conditionally deny motion to quash", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c/3/ii", some 20⟩], quote := "Administrative Law Judge may (1) quash" },
+        { kind := .right, who := "witness summoned by subpoena", what := "entitled to same fees and mileage as federal court witnesses", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c/3/ii", some 20⟩], quote := "entitled to the same fees and" },
+        { kind := .duty, who := "subpoenaing party", what := "pay attendance and mileage fees for subpoenaed person", refs := [⟨UsLaw.Cfr.T17.«s12.313», "c/3/ii", some 20⟩], quote := "Fees and mileage shall be paid" },
+        { kind := .right, who := "party requesting subpoena", what := "petition Commission to institute district court enforcement action", cond := ["person fails to comply with subpoena"], refs := [⟨UsLaw.Cfr.T17.«s12.313», "c/3/ii", some 20⟩], quote := "party may petition the Commission, in" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 13, some 14, some 15, some 16, some 17, some 19, some 20] }
 
 noncomputable def c_s12_314 : Coverage :=
   { sec := UsLaw.Cfr.T17.«s12.314»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s12.314», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "render initial decision and file with Proceedings Clerk", when := "after proof completed or oral hearing", refs := [⟨UsLaw.Cfr.T17.«s12.407», "c", some 2⟩, ⟨UsLaw.Cfr.T17.«s12.314», "d", some 8⟩, ⟨UsLaw.Cfr.T17.«s12.314», "e", some 11⟩], quote := "" },
-        { kind := .duty, who := "Proceedings Clerk", what := "serve initial decision and notice on each party", when := "immediately", refs := [⟨UsLaw.Cfr.T17.«s12.407», "c", some 2⟩, ⟨UsLaw.Cfr.T17.«s12.314», "d", some 8⟩, ⟨UsLaw.Cfr.T17.«s12.314», "e", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.314», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "render initial decision and file with Proceedings Clerk", when := "after proof completed or oral hearing", refs := [⟨UsLaw.Cfr.T17.«s12.407», "c", some 4⟩, ⟨UsLaw.Cfr.T17.«s12.314», "d", some 8⟩, ⟨UsLaw.Cfr.T17.«s12.314», "e", some 11⟩], quote := "" },
+        { kind := .duty, who := "Proceedings Clerk", what := "serve initial decision and notice on each party", when := "immediately", refs := [⟨UsLaw.Cfr.T17.«s12.407», "c", some 4⟩, ⟨UsLaw.Cfr.T17.«s12.314», "d", some 8⟩, ⟨UsLaw.Cfr.T17.«s12.314», "e", some 11⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s12.314», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s12.314», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "include brief statement of findings supported by record", refs := [⟨UsLaw.Cfr.T17.«s12.314», "b", some 1⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s12.314», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Administrative Law Judge", what := "determine whether respondent violated Act rule regulation order", refs := [⟨UsLaw.Cfr.T17.«s12.314», "b", some 1⟩], quote := "" }] },
@@ -1273,10 +309,10 @@ noncomputable def c_s12_34 : Coverage :=
         { kind := .duty, who := "person requesting confidential treatment", what := "accompany request with verified statement identifying secrets", quote := "Any such request for confidential treatment shall" },
         { kind := .power, who := "decisionmaking official", what := "delete confidential information and serve modified copies", cond := ["finding information warrants confidentiality and not probative"], quote := "make copies of the documents produced, delete" },
         { kind := .duty, who := "party or person unable to produce", what := "file and serve verified statement of non-production", when := "within time provided in paragraph (b)(1)", quote := "Any party or person who cannot produce" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.34», "c", some 2⟩, rules := [{ kind := .power, who := "decisionmaking official", what := "order witness to submit verified statements or responses", quote := "The decisionmaking official may, upon the" },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.34», "c", some 5⟩, rules := [{ kind := .power, who := "decisionmaking official", what := "order witness to submit verified statements or responses", quote := "The decisionmaking official may, upon the" },
         { kind := .duty, who := "party or person ordered", what := "file and serve affidavits or written responses", when := "within period directed by decisionmaking official", quote := "A party or person ordered to file" },
         { kind := .power, who := "decisionmaking official", what := "issue subpoenas to compel statements and responses", quote := "The official may issue subpoenas to compel" }] }],
-    worded := [some 0, some 1, some 2] }
+    worded := [some 0, some 1, some 5] }
 
 noncomputable def c_s12_35 : Coverage :=
   { sec := UsLaw.Cfr.T17.«s12.35»,
@@ -1296,6 +332,14 @@ noncomputable def c_s12_36 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s12.36», "", none⟩, rules := [{ kind := .permission, who := "any party", what := "apply ex parte in writing for subpoena", refs := [⟨UsLaw.Cfr.T17.«s12.31», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.32», "", none⟩], quote := "An application for a subpoena requiring a" },
         { kind := .procedure, who := "any party", what := "determine subpoena standards service and enforcement by § 12.313", refs := [⟨UsLaw.Cfr.T17.«s12.313», "", none⟩], quote := "The standards for issuance or denial of" }] }],
     worded := [none] }
+
+noncomputable def c_s12_4 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s12.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s12.4», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "suspend, amend, or revoke Part 12 rules with Federal Register notice", quote := "rules may, from time to time" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.4», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "adopt expedited procedures or waive rules upon finding no party prejudiced", quote := "Commission may order the adoption of" },
+        { kind := .duty, who := "Commission", what := "give reasonable notice to all parties of waiver or expedited action", quote := "Reasonable notice shall be given to" }] }],
+    worded := [some 0, some 1] }
 
 noncomputable def c_s12_400 : Coverage :=
   { sec := UsLaw.Cfr.T17.«s12.400»,
@@ -1318,7 +362,7 @@ noncomputable def c_s12_401 : Coverage :=
         { kind := .effect, who := "initial decision", what := "becomes final decision and order upon dismissal order service", when := "upon service of dismissal order", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s12.401», "c", some 2⟩, rules := [{ kind := .permission, who := "served party", what := "file and serve original and copy of answering brief", exc := ["extended by Commission"], when := "within 30 days after service", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s12.401», "d", some 3⟩, rules := [{ kind := .procedure, who := "party filing brief", what := "meet form requirements of § 12.11", refs := [⟨UsLaw.Cfr.T17.«s12.11», "", none⟩], quote := "" },
-        { kind := .procedure, who := "brief", what := "satisfy content requirements of § 10.102(d)", exc := ["leave granted for informal document"], refs := [⟨UsLaw.Cfr.T17.«s10.102», "d", some 8⟩], quote := "" },
+        { kind := .procedure, who := "brief", what := "satisfy content requirements of § 10.102(d)", exc := ["leave granted for informal document"], refs := [⟨UsLaw.Cfr.T17.«s10.102», "d", some 11⟩], quote := "" },
         { kind := .prohibition, who := "brief", what := "exceed thirty-five pages in length", exc := ["leave of the Commission"], amt := "35 pages", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s12.401», "e", some 4⟩, rules := [{ kind := .permission, who := "party", what := "request oral argument before Commission in writing", when := "within time for initial briefs", quote := "" },
         { kind := .power, who := "Commission", what := "grant or deny request for oral argument", quote := "" },
@@ -1376,17 +420,17 @@ noncomputable def c_s12_407 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T17.«s12.407», "a", some 0⟩, rules := [{ kind := .duty, who := "person ordered to pay reparation award", what := "satisfy award in full within forty-five days", exc := ["timely appeal perfected", "effective date stayed"], when := "within 45 days after service", refs := [⟨UsLaw.Cfr.T17.«s12.106», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.401», "", none⟩, ⟨UsLaw.Cfr.T17.«s12.403», "a", some 0⟩], quote := "" },
         { kind := .duty, who := "person ordered to pay under § 12.406", what := "satisfy award in full within fifteen days", exc := ["longer period specified", "petition for review filed"], when := "within 15 days after service", refs := [⟨UsLaw.Cfr.T17.«s12.406», "", none⟩, ⟨UsLaw.Usc.T7.«s18», "e", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.407», "b", some 1⟩, rules := [{ kind := .right, who := "prevailing party", what := "seek enforcement under section 14(d) of Act", cond := ["obligor fails to timely comply"], refs := [⟨UsLaw.Usc.T7.«s18», "d", some 9⟩, ⟨UsLaw.Cfr.T17.«s12.407», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.407», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person required to pay reparation award", what := "trading on all contract markets", exc := ["compliance documents filed and served"], when := "within 15 days after deadline", refs := [⟨UsLaw.Cfr.T17.«s12.407», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s12.407», "c/1", some 3⟩, ⟨UsLaw.Cfr.T17.«s12.407», "c/2", some 4⟩, ⟨UsLaw.Cfr.T17.«s12.407», "c/3", some 5⟩], quote := "" },
-        { kind := .effect, who := "registration of person required to pay", what := "automatically suspended without further notice", exc := ["compliance documents filed and served"], when := "within 15 days after deadline", refs := [⟨UsLaw.Cfr.T17.«s12.407», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s12.407», "c/1", some 3⟩, ⟨UsLaw.Cfr.T17.«s12.407», "c/2", some 4⟩, ⟨UsLaw.Cfr.T17.«s12.407», "c/3", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.407», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "satisfaction filing", what := "copy of certified check or equivalent showing satisfaction", refs := [⟨UsLaw.Cfr.T17.«s12.407», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.407», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "satisfaction filing", what := "sworn release executed by each recipient of award", refs := [⟨UsLaw.Cfr.T17.«s12.407», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.407», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "satisfaction filing", what := "verified statement that judicial appeal filed and perfected", refs := [⟨UsLaw.Cfr.T17.«s12.407», "c", some 2⟩, ⟨UsLaw.Usc.T7.«s18», "e", some 12⟩, ⟨UsLaw.Cfr.T17.«s12.26», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s12.26», "c", some 2⟩, ⟨UsLaw.Cfr.T17.«s12.401», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.407», "d", some 6⟩, rules := [{ kind := .effect, who := "paragraph (c) sanctions", what := "remain in effect until full payment demonstrated", refs := [⟨UsLaw.Cfr.T17.«s12.407», "c", some 2⟩, ⟨UsLaw.Usc.T28.«s1961», "", none⟩], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.407», "b", some 3⟩, rules := [{ kind := .right, who := "prevailing party", what := "seek enforcement under section 14(d) of Act", cond := ["obligor fails to timely comply"], refs := [⟨UsLaw.Usc.T7.«s18», "d", some 9⟩, ⟨UsLaw.Cfr.T17.«s12.407», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.407», "c", some 4⟩, rules := [{ kind := .prohibition, who := "person required to pay reparation award", what := "trading on all contract markets", exc := ["compliance documents filed and served"], when := "within 15 days after deadline", refs := [⟨UsLaw.Cfr.T17.«s12.407», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s12.407», "c/1", some 5⟩, ⟨UsLaw.Cfr.T17.«s12.407», "c/2", some 6⟩, ⟨UsLaw.Cfr.T17.«s12.407», "c/3", some 7⟩], quote := "" },
+        { kind := .effect, who := "registration of person required to pay", what := "automatically suspended without further notice", exc := ["compliance documents filed and served"], when := "within 15 days after deadline", refs := [⟨UsLaw.Cfr.T17.«s12.407», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s12.407», "c/1", some 5⟩, ⟨UsLaw.Cfr.T17.«s12.407», "c/2", some 6⟩, ⟨UsLaw.Cfr.T17.«s12.407», "c/3", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.407», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "satisfaction filing", what := "copy of certified check or equivalent showing satisfaction", refs := [⟨UsLaw.Cfr.T17.«s12.407», "c", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.407», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "satisfaction filing", what := "sworn release executed by each recipient of award", refs := [⟨UsLaw.Cfr.T17.«s12.407», "c", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.407», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "satisfaction filing", what := "verified statement that judicial appeal filed and perfected", refs := [⟨UsLaw.Cfr.T17.«s12.407», "c", some 4⟩, ⟨UsLaw.Usc.T7.«s18», "e", some 12⟩, ⟨UsLaw.Cfr.T17.«s12.26», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s12.26», "c", some 2⟩, ⟨UsLaw.Cfr.T17.«s12.401», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.407», "d", some 8⟩, rules := [{ kind := .effect, who := "paragraph (c) sanctions", what := "remain in effect until full payment demonstrated", refs := [⟨UsLaw.Cfr.T17.«s12.407», "c", some 4⟩, ⟨UsLaw.Usc.T28.«s1961», "", none⟩], quote := "" },
         { kind := .effect, who := "post-judgment interest", what := "runs per 28 U.S.C. 1961 if inadvertently omitted", refs := [⟨UsLaw.Usc.T28.«s1961», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s12.407», "e", some 7⟩, rules := [{ kind := .effect, who := "trading prohibition and registration suspension", what := "effective 30 days after appellate judgment", exc := ["judgment or order satisfied prior"], when := "30 days from appellate judgment", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.407», "e", some 9⟩, rules := [{ kind := .effect, who := "trading prohibition and registration suspension", what := "effective 30 days after appellate judgment", exc := ["judgment or order satisfied prior"], when := "30 days from appellate judgment", quote := "" },
         { kind := .effect, who := "trading prohibition and registration suspension", what := "effective ten days after stay expires", cond := ["judgment stayed by competent court"], exc := ["judgment or order satisfied prior"], when := "10 days after stay expires", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
 noncomputable def c_s12_408 : Coverage :=
   { sec := UsLaw.Cfr.T17.«s12.408»,
@@ -1407,6 +451,62 @@ noncomputable def c_s12_408 : Coverage :=
         { kind := .effect, who := "petition for reconsideration", what := "does not stay effective date of ruling", exc := ["Commission orders otherwise"], quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
+noncomputable def c_s12_5 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s12.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s12.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "Commission, adjudicators, and parties", what := "exclude first day and include last day unless weekend or holiday", quote := "day of the act, event, or" },
+        { kind := .procedure, who := "Commission, adjudicators, and parties", what := "exclude intermediate weekends and holidays only when prescribed period < 7 days", amt := "< 7 days", quote := "Intermediate Saturdays, Sundays, and legal holidays" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.5», "b", some 1⟩, rules := [{ kind := .effect, who := "order service date", what := "is date served by Proceedings Clerk, presumed to be stamped date", quote := "date of service shall be the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s12_6 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s12.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s12.6», "a", some 0⟩, rules := [{ kind := .power, who := "Commission and presiding officials", what := "extend or shorten document filing time limits for good cause", quote := "may at any time extend or" },
+        { kind := .power, who := "Commission and presiding officials", what := "set time limit when none is prescribed", quote := "may set a time limit for" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.6», "b", some 1⟩, rules := [{ kind := .procedure, who := "moving party", what := "file extension request at least 5 days prior to expiration", cond := ["prescribed time limit exceeds seven days from order"], exc := ["extraordinary circumstances"], amt := ">= 5 days, > 7 days", quote := "requests for extension of time shall" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s12_7 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s12.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s12.7», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "interested person outside Commission", what := "make or knowingly cause ex parte communication on merits", quote := "No interested person outside the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.7», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Commissioner, ALJ, or decisional employee", what := "make or knowingly cause ex parte communication on merits", quote := "No Commissioner, Administrative Law Judge, or" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.7», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.7», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.7», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "Commissioner, ALJ, or decisional employee", what := "place all prohibited written ex parte communications on public record", refs := [⟨UsLaw.Cfr.T17.«s12.7», "a", some 0⟩], quote := "Place on the public record of" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.7», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "Commissioner, ALJ, or decisional employee", what := "place memoranda of oral ex parte communications on public record", refs := [⟨UsLaw.Cfr.T17.«s12.7», "a", some 0⟩], quote := "Memoranda stating the substance of all" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.7», "b/1/iii", some 7⟩, rules := [{ kind := .duty, who := "Commissioner, ALJ, or decisional employee", what := "place all written and oral response memoranda on public record", refs := [⟨UsLaw.Cfr.T17.«s12.7», "b/1/i", some 5⟩, ⟨UsLaw.Cfr.T17.«s12.7», "b/1/ii", some 6⟩], quote := "All written responses, and memoranda stating" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.7», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Commissioner, ALJ, or decisional employee", what := "promptly give written notice of ex parte communication to all parties", quote := "Promptly give written notice of such" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.7», "c/1", some 10⟩, rules := [{ kind := .power, who := "Commission, ALJ, or Administrative Judge", what := "order party knowingly violating ex parte ban to show cause against dismissal", refs := [⟨UsLaw.Cfr.T17.«s12.7», "a/1", some 1⟩], quote := "require the parties to show cause" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.7», "c/2", some 11⟩, rules := [{ kind := .effect, who := "attorney or accountant", what := "deemed engaged in unprofessional conduct for knowing ex parte violation", refs := [⟨UsLaw.Cfr.T17.«s12.7», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s14.8», "c", some 2⟩], quote := "deemed to have engaged in unprofessional" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.7», "c/3", some 12⟩, rules := [{ kind := .effect, who := "Commissioner, ALJ, or decisional employee", what := "deemed engaged in prohibited conduct for knowing ex parte violation", refs := [⟨UsLaw.Cfr.T17.«s12.7», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s2635.101», "b", some 1⟩], quote := "deemed to have engaged in conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.7», "d/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.7», "d/1/i", some 15⟩, rules := [{ kind := .other, who := "ex parte prohibitions", what := "apply to persons with actual knowledge of proceeding commencement", quote := "actual knowledge that a proceeding has" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.7», "d/1/ii", some 16⟩, rules := [{ kind := .other, who := "ex parte prohibitions", what := "apply to all persons after public notice of proceeding commencement", quote := "after public notice has been given" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.7», "d/2", some 17⟩, rules := [{ kind := .effect, who := "ex parte prohibitions", what := "remain in effect until final unreviewable order entered in proceeding", quote := "remain in effect until a final" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s12_8 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s12.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s12.8», "a", some 0⟩, rules := [{ kind := .prohibition, who := "officer, employee, or agent of the Commission", what := "supervise or direct an Administrative Judge or Administrative Law Judge", cond := ["engaged in investigative or prosecutorial functions"], quote := "will not be responsible to or subject" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.8», "b", some 1⟩, rules := [{ kind := .prohibition, who := "officer, employee, or agent of the Federal Government", what := "participate or advise in the decision of an ALJ", cond := ["engaged in investigative or prosecutorial functions"], exc := ["witness in the proceeding", "express written consent of the parties", "Commissioners"], quote := "participate or advise in the decision" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s12_9 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s12.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s12.9», "a", some 0⟩, rules := [{ kind := .permission, who := "individual, partner, or officer", what := "appear pro se or represent partner, corporation, trust, association", quote := "Individuals may appear pro se" },
+        { kind := .permission, who := "attorney-at-law", what := "represent parties as attorney in proceedings before the Commission", exc := ["suspended or disbarred under part 14"], quote := "may represent parties as an attorney" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.9», "b/1", some 4⟩, rules := [{ kind := .power, who := "Administrative Judge or Administrative Law Judge", what := "preclude person from acting as counsel or representative", cond := ["counsel or representative guilty of contemptuous conduct"], refs := [⟨UsLaw.Cfr.T17.«s12.309», "", none⟩], quote := "order that such person be precluded" },
+        { kind := .right, who := "party", what := "immediately appeal preclusion order to the Commission", refs := [⟨UsLaw.Cfr.T17.«s12.309», "", none⟩], quote := "An immediate appeal to the Commission" },
+        { kind := .power, who := "Administrative Judge or Administrative Law Judge", what := "suspend proceedings for reasonable time to obtain other counsel", quote := "may suspend the proceedings for a" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.9», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Administrative Judge or Administrative Law Judge", what := "submit report and recommendations to Commission", when := "within a reasonable time after preclusion order", quote := "shall submit to the Commission a" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s12.9», "c", some 6⟩, rules := [{ kind := .duty, who := "counsel or representative", what := "withdraw from representation only by leave of decisionmaking official", quote := "Withdrawal from representation of a party" },
+        { kind := .power, who := "decisionmaking official (or the Commission)", what := "condition leave to withdraw on affidavit submission", quote := "leave to withdraw may be conditioned" }] }],
+    worded := [some 0, some 4, some 5, some 6] }
+
 noncomputable def c_s13_1 : Coverage :=
   { sec := UsLaw.Cfr.T17.«s13.1»,
     items := [
@@ -1419,7 +519,7 @@ noncomputable def c_s13_1 : Coverage :=
 noncomputable def c_s14_1 : Coverage :=
   { sec := UsLaw.Cfr.T17.«s14.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s14.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "describe circumstances for denying appearance or practice privilege", refs := [⟨UsLaw.Cfr.T17.«s10.11», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s11.7», "c/2", some 4⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s14.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "describe circumstances for denying appearance or practice privilege", refs := [⟨UsLaw.Cfr.T17.«s10.11», "b", some 3⟩, ⟨UsLaw.Cfr.T17.«s11.7», "c/2", some 4⟩], quote := "" }] }],
     worded := [none] }
 
 noncomputable def c_s14_10 : Coverage :=
@@ -1503,138 +603,1041 @@ noncomputable def c_s14_9 : Coverage :=
         { kind := .penalty, who := "unfiled person", what := "disqualified from appearing or practicing before Commission", when := "after thirty days after entry until filing", refs := [⟨UsLaw.Cfr.T17.«s14.5», "", none⟩, ⟨UsLaw.Cfr.T17.«s14.6», "", none⟩, ⟨UsLaw.Cfr.T17.«s14.7», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s15_00 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s15.00»,
+noncomputable def c_s140_1 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "a", some 0⟩, rules := [{ kind := .definition, who := "Cash or Spot", what := "actual commodity distinguished from futures or options contract", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "b", some 1⟩, rules := [{ kind := .definition, who := "Clearing member", what := "person member of or clearing through clearing organization", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "c", some 2⟩, rules := [{ kind := .definition, who := "Clearing organization", what := "person or organization acting as medium for clearing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "d", some 3⟩, rules := [{ kind := .definition, who := "Compatible data processing media", what := "data processing media approved by Commission or designee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "e", some 4⟩, rules := [{ kind := .definition, who := "Customer", what := "customer or options customer under section 1.3", refs := [⟨UsLaw.Cfr.T17.«s1.3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "f", some 5⟩, rules := [{ kind := .definition, who := "Customer trading program", what := "system of trading controlling trading and positions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "g", some 6⟩, rules := [{ kind := .definition, who := "Discretionary account", what := "commodity trading account where orders placed under authorization", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "h", some 7⟩, rules := [{ kind := .definition, who := "Exclusively self-cleared contract", what := "cleared contract where only reporting market/clearinghouse accepts margin", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "i", some 8⟩, rules := [{ kind := .definition, who := "Foreign clearing member", what := "clearing member residing or domiciled outside US", refs := [⟨UsLaw.Cfr.T17.«s15.00», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "j", some 9⟩, rules := [{ kind := .definition, who := "Foreign trader", what := "trader residing or domiciled outside US", refs := [⟨UsLaw.Cfr.T17.«s15.00», "s", some 22⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "k", some 10⟩, rules := [{ kind := .definition, who := "Futures, futures contract, future delivery or contract for future delivery", what := "contract for purchase or sale of commodity execution", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "l", some 11⟩, rules := [{ kind := .definition, who := "Guided account program", what := "customer trading program limiting trading to recommended contract", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "m", some 12⟩, rules := [{ kind := .definition, who := "Managed account program", what := "customer trading program including multiple discretionary accounts", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "n", some 13⟩, rules := [{ kind := .definition, who := "Open contracts", what := "open contracts under 1.3 and active option positions", refs := [⟨UsLaw.Cfr.T17.«s1.3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "o", some 14⟩, rules := [{ kind := .definition, who := "Option, options, option contract, or options contract", what := "contract for purchase or sale of commodity option", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "p", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "p/1", some 16⟩, rules := [{ kind := .definition, who := "Reportable position", what := "open contract position meeting quantity specified in 15.03", scope := "parts 17, 18, 19", refs := [⟨UsLaw.Cfr.T17.«s15.00», "p", some 15⟩, ⟨UsLaw.Cfr.T17.«s15.03», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "p/1/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "p/1/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "p/2", some 19⟩, rules := [{ kind := .definition, who := "Reportable position", what := "combined position exceeding net quantity limit in 150.2", scope := "reports under 19.00(a)(1)", refs := [⟨UsLaw.Cfr.T17.«s15.00», "p", some 15⟩, ⟨UsLaw.Cfr.T17.«s150.2», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "q", some 20⟩, rules := [{ kind := .definition, who := "Reporting market", what := "designated contract market or registered entity", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "r", some 21⟩, rules := [{ kind := .definition, who := "Special account", what := "commodity futures or option account with reportable position", refs := [⟨UsLaw.Cfr.T17.«s15.00», "p", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "s", some 22⟩, rules := [{ kind := .definition, who := "Trader", what := "person making or having transactions in futures/options", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "t", some 23⟩, rules := [{ kind := .definition, who := "Control", what := "actually direct trading of special or consolidated account", refs := [⟨UsLaw.Cfr.T17.«s15.00», "r", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "u", some 24⟩, rules := [{ kind := .definition, who := "Reportable trading volume", what := "contract trading volume meeting level specified in 15.04", refs := [⟨UsLaw.Cfr.T17.«s15.04», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "v", some 25⟩, rules := [{ kind := .definition, who := "Omnibus account", what := "trading account carrying combined transactions of multiple accounts", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "w", some 26⟩, rules := [{ kind := .definition, who := "Omnibus account originator", what := "intermediary executing trades via omnibus account carried by another", refs := [⟨UsLaw.Cfr.T17.«s15.00», "v", some 25⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "x", some 27⟩, rules := [{ kind := .definition, who := "Volume threshold account", what := "trading account carrying reportable trading volume on reporting market", refs := [⟨UsLaw.Cfr.T17.«s15.00», "u", some 24⟩, ⟨UsLaw.Cfr.T17.«s15.00», "q", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "y", some 28⟩, rules := [{ kind := .definition, who := "Omnibus volume threshold account", what := "trading account carrying reportable trading volume on omnibus basis", refs := [⟨UsLaw.Cfr.T17.«s15.00», "u", some 24⟩, ⟨UsLaw.Cfr.T17.«s15.00», "q", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "z", some 29⟩, rules := [{ kind := .definition, who := "Omnibus reportable sub-account", what := "trading sub-account executing reportable trading volume omnibus basis", refs := [⟨UsLaw.Cfr.T17.«s15.00», "y", some 28⟩, ⟨UsLaw.Cfr.T17.«s15.00», "u", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "aa", some 30⟩, rules := [{ kind := .definition, who := "Reportable sub-account", what := "trading sub-account executing reportable trading volume", refs := [⟨UsLaw.Cfr.T17.«s15.00», "y", some 28⟩, ⟨UsLaw.Cfr.T17.«s15.00», "z", some 29⟩, ⟨UsLaw.Cfr.T17.«s15.00», "u", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "bb", some 31⟩, rules := [{ kind := .definition, who := "Trading account controller", what := "natural person directing trading of a trading account", scope := "reports under 17.01(a)", refs := [⟨UsLaw.Cfr.T17.«s17.01», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "cc", some 32⟩, rules := [{ kind := .definition, who := "Volume threshold account controller", what := "natural person directing trading of volume threshold account", refs := [⟨UsLaw.Cfr.T17.«s15.00», "x", some 27⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.00», "dd", some 33⟩, rules := [{ kind := .definition, who := "Reportable sub-account controller", what := "natural person directing trading of a reportable sub-account", refs := [⟨UsLaw.Cfr.T17.«s15.00», "aa", some 30⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
-
-noncomputable def c_s15_01 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s15.01»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s15.01», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.01», "a", some 0⟩, rules := [{ kind := .duty, who := "Reporting markets", what := "file reports with Commission", scope := "parts 16, 17, 21", refs := [⟨UsLaw.Cfr.T17.«s15.01», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.01», "b", some 1⟩, rules := [{ kind := .duty, who := "FCMs, clearing members, foreign brokers, introducing brokers, traders", what := "file reports with Commission", scope := "parts 17, 21", refs := [⟨UsLaw.Cfr.T17.«s15.01», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.01», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.01», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Traders holding reportable positions", what := "file reports with Commission", scope := "part 18", refs := [⟨UsLaw.Cfr.T17.«s15.01», "", none⟩, ⟨UsLaw.Cfr.T17.«s15.01», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.01», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Volume threshold account controllers", what := "file reports with Commission", scope := "part 18", refs := [⟨UsLaw.Cfr.T17.«s15.01», "", none⟩, ⟨UsLaw.Cfr.T17.«s15.01», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.01», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Persons owning volume threshold accounts", what := "file reports with Commission", scope := "part 18", refs := [⟨UsLaw.Cfr.T17.«s15.01», "", none⟩, ⟨UsLaw.Cfr.T17.«s15.01», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.01», "c/4", some 6⟩, rules := [{ kind := .duty, who := "Reportable sub-account controllers", what := "file reports with Commission", scope := "part 18", refs := [⟨UsLaw.Cfr.T17.«s15.01», "", none⟩, ⟨UsLaw.Cfr.T17.«s15.01», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.01», "c/5", some 7⟩, rules := [{ kind := .duty, who := "Persons owning reportable sub-accounts", what := "file reports with Commission", scope := "part 18", refs := [⟨UsLaw.Cfr.T17.«s15.01», "", none⟩, ⟨UsLaw.Cfr.T17.«s15.01», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.01», "d", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.01», "d/1", some 9⟩, rules := [{ kind := .duty, who := "Cotton merchants or dealers holding reportable positions", what := "file reports with Commission", scope := "part 19", refs := [⟨UsLaw.Cfr.T17.«s15.01», "", none⟩, ⟨UsLaw.Cfr.T17.«s15.01», "d", some 8⟩, ⟨UsLaw.Cfr.T17.«s15.03», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.01», "d/2", some 10⟩, rules := [{ kind := .duty, who := "Persons receiving special call under 19.00(b)", what := "file reports with Commission", scope := "part 19", refs := [⟨UsLaw.Cfr.T17.«s15.01», "", none⟩, ⟨UsLaw.Cfr.T17.«s15.01», "d", some 8⟩, ⟨UsLaw.Cfr.T17.«s19.00», "b", some 1⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s15_02 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s15.02»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s15.02», "", none⟩, rules := [{ kind := .procedure, who := "reporting person", what := "obtain reporting forms from Commission office or website", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s15_03 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s15.03»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s15.03», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.03», "a", some 0⟩, rules := [{ kind := .definition, who := "Broad-based security index", what := "security index not constituting narrow-based security index", quote := "" },
-        { kind := .definition, who := "HedgeStreet products", what := "contracts offered by HedgeStreet paying up to $10.00", amt := "$10.00", quote := "" },
-        { kind := .definition, who := "Major foreign currency", what := "currency and cross-rates of specified foreign countries", quote := "" },
-        { kind := .definition, who := "Narrow-based security index", what := "meaning under section 1a(25) of CEA", quote := "" },
-        { kind := .definition, who := "Security futures product", what := "meaning under section 1a(32) of CEA", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.03», "b", some 1⟩, rules := [{ kind := .effect, who := "reporting persons", what := "report positions meeting specified contract quantities", scope := "parts 17 and 18", quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s15_04 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s15.04»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s15.04», "", none⟩, rules := [{ kind := .effect, who := "reporting persons", what := "report trading volume of 50 or more contracts", amt := "50 contracts", scope := "parts 17 and 18", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s15_05 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s15.05»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s15.05», "a", some 0⟩, rules := [{ kind := .definition, who := "futures contract", what := "contract for purchase or sale of commodity for future delivery", refs := [⟨UsLaw.Cfr.T17.«s15.05», "h/i", some 8⟩], quote := "the term “futures contract” means" },
-        { kind := .definition, who := "option contract", what := "contract for purchase or sale of commodity option", refs := [⟨UsLaw.Cfr.T17.«s15.05», "h/i", some 8⟩], quote := "the term “option contract” means" },
-        { kind := .definition, who := "customer", what := "person for whose benefit foreign broker makes futures/option contract", quote := "the term “customer” means any person" },
-        { kind := .definition, who := "communication", what := "summons, complaint, order, subpoena, special call, request, notice or correspondence", quote := "the term “communication” means any summons" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.05», "b", some 1⟩, rules := [{ kind := .effect, who := "futures commission merchant or introducing broker", what := "deemed agent of foreign broker or trader for Commission communications", quote := "shall thereupon be deemed to be" },
-        { kind := .effect, who := "futures commission merchant or introducing broker", what := "deemed agent of customers of foreign broker with carried positions", quote := "shall also be the agent of" },
-        { kind := .effect, who := "Commission communication", what := "service to FCM or IB constitutes valid service on foreign entity", quote := "shall constitute valid and effective service" },
-        { kind := .duty, who := "futures commission merchant or introducing broker", what := "promptly transmit served communication to foreign broker, customer, or trader", quote := "shall transmit the communication promptly and" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.05», "c", some 2⟩, rules := [{ kind := .prohibition, who := "futures commission merchant or introducing broker", what := "open account or effect transactions for foreign broker/trader without notice", exc := ["informs foreign broker or trader of requirements"], quote := "It shall be unlawful for any" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.05», "d", some 3⟩, rules := [{ kind := .exemption, who := "account carried by FCM or introduced by IB", what := "exempt from agency and notice requirements", cond := ["foreign person maintains written agency agreement with US person"], refs := [⟨UsLaw.Cfr.T17.«s15.05», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s15.05», "c", some 2⟩], quote := "shall not apply to any account" },
-        { kind := .procedure, who := "futures commission merchant or introducing broker", what := "file written agency agreement with Commission Secretary", refs := [⟨UsLaw.Cfr.T17.«s15.05», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s15.05», "c", some 2⟩], quote := "This agreement must be filed with" },
-        { kind := .duty, who := "foreign broker, customer, or foreign trader", what := "notify Commission immediately if written agency agreement terminated", quote := "shall notify the Commission immediately if" },
-        { kind := .duty, who := "futures commission merchant or introducing broker", what := "notify Secretary of Commission immediately if agreement not in effect", quote := "shall notify the Secretary of the" },
-        { kind := .effect, who := "futures commission merchant, introducing broker, or foreign person", what := "subject to paragraphs (b) and (c) if agency agreement expires", refs := [⟨UsLaw.Cfr.T17.«s15.05», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s15.05», "c", some 2⟩], quote := "are subject to the provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.05», "e", some 4⟩, rules := [{ kind := .effect, who := "designated contract market", what := "deemed agent of foreign broker, customer, or trader for communications", quote := "shall be deemed to be the" },
-        { kind := .effect, who := "Commission communication", what := "service to DCM constitutes valid service on foreign entity", quote := "shall constitute valid and effective service upon" },
-        { kind := .duty, who := "designated contract market", what := "promptly transmit served communication to foreign broker, customer, or trader", quote := "shall transmit the communication promptly and in" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.05», "f", some 5⟩, rules := [{ kind := .prohibition, who := "designated contract market", what := "permit foreign broker, customer, or trader to effect contracts without notice", exc := ["informs foreign broker, customer, or trader of requirements"], quote := "It shall be unlawful for any designated" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.05», "g", some 6⟩, rules := [{ kind := .exemption, who := "contracts, transactions or agreements on DCM", what := "exempt from agency and notice requirements", cond := ["foreign person maintains written agency agreement with US person"], refs := [⟨UsLaw.Cfr.T17.«s15.05», "e", some 4⟩, ⟨UsLaw.Cfr.T17.«s15.05», "f", some 5⟩], quote := "shall not apply to any contracts" },
-        { kind := .procedure, who := "designated contract market", what := "file written agency agreement with Commission Secretary", refs := [⟨UsLaw.Cfr.T17.«s15.05», "e", some 4⟩, ⟨UsLaw.Cfr.T17.«s15.05», "f", some 5⟩], quote := "This agreement must be filed with the" },
-        { kind := .duty, who := "foreign broker, customer, or foreign trader", what := "notify Commission immediately if written agency agreement terminated", quote := "shall notify the Commission immediately if the" },
-        { kind := .duty, who := "designated contract market", what := "notify Secretary of Commission immediately if agreement not in effect", quote := "shall notify the Secretary of the Commission" },
-        { kind := .effect, who := "designated contract market or foreign person", what := "subject to paragraphs (e) and (f) if agency agreement expires", refs := [⟨UsLaw.Cfr.T17.«s15.05», "e", some 4⟩, ⟨UsLaw.Cfr.T17.«s15.05», "f", some 5⟩], quote := "are subject to the provisions of paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.05», "h", some 7⟩, rules := [{ kind := .exemption, who := "designated contract market", what := "exempt from paragraphs (e), (f), and (g)", cond := ["foreign transactions maintained in accounts carried by FCM or IB"], refs := [⟨UsLaw.Cfr.T17.«s15.05», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s15.05», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s15.05», "c", some 2⟩, ⟨UsLaw.Cfr.T17.«s15.05», "d", some 3⟩, ⟨UsLaw.Cfr.T17.«s15.05», "e", some 4⟩, ⟨UsLaw.Cfr.T17.«s15.05», "f", some 5⟩, ⟨UsLaw.Cfr.T17.«s15.05», "g", some 6⟩], quote := "shall not apply to a designated contract" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.05», "h/i", some 8⟩, rules := [{ kind := .effect, who := "reporting market", what := "deemed agent of foreign clearing member or trader for communications", quote := "shall be deemed to be the agent" },
-        { kind := .effect, who := "Commission communication", what := "service to reporting market constitutes valid service on foreign member/trader", quote := "shall constitute valid and effective service upon" },
-        { kind := .duty, who := "reporting market", what := "promptly transmit served communication to foreign clearing member or trader", quote := "shall transmit the communication promptly and in a" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.05», "h/i/1", some 9⟩, rules := [{ kind := .prohibition, who := "reporting market", what := "permit foreign clearing member or trader to clear/effect transactions without notice", exc := ["informs foreign clearing member or trader of requirements"], quote := "It shall be unlawful for any such" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.05», "h/i/2", some 10⟩, rules := [{ kind := .exemption, who := "contracts, transactions or agreements on reporting market", what := "exempt from agency and notice requirements", cond := ["foreign member/trader maintains written agency agreement with US person"], refs := [⟨UsLaw.Cfr.T17.«s15.05», "h/i", some 8⟩, ⟨UsLaw.Cfr.T17.«s15.05», "h/i/1", some 9⟩], quote := "shall not apply to any contracts," },
-        { kind := .procedure, who := "reporting market", what := "file written agency agreement with Commission Secretary", refs := [⟨UsLaw.Cfr.T17.«s15.05», "h/i", some 8⟩, ⟨UsLaw.Cfr.T17.«s15.05», "h/i/1", some 9⟩], quote := "This agreement must be filed with the" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.05», "h/i/3", some 11⟩, rules := [{ kind := .duty, who := "foreign clearing member or foreign trader", what := "notify Commission immediately if written agency agreement terminated", quote := "shall notify the Commission immediately if the" },
-        { kind := .duty, who := "reporting market", what := "notify Secretary of Commission immediately if agreement not in effect", quote := "shall notify the Secretary of the Commission" },
-        { kind := .effect, who := "reporting market, foreign clearing member, or foreign trader", what := "subject to paragraphs (i) and (i)(1) if agreement expires", refs := [⟨UsLaw.Cfr.T17.«s15.05», "h/i", some 8⟩, ⟨UsLaw.Cfr.T17.«s15.05», "h/i/1", some 9⟩], quote := "shall be subject to the provisions of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s15_06 : Coverage :=
-  { sec := UsLaw.Cfr.T17.«s15.06»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s15.06», "a", some 0⟩, rules := [{ kind := .power, who := "Director of the Division of Data", what := "approve data processing media for data submissions", refs := [⟨UsLaw.Cfr.T17.«s15.00», "d", some 3⟩], quote := "authority to approve data processing media" },
-        { kind := .power, who := "Director of the Division of Data", what := "submit delegated matter to Commission for consideration", quote := "Director may submit to the Commission" },
-        { kind := .power, who := "Commission", what := "exercise authority delegated to Director of Division of Data", quote := "from exercising the authority delegated in" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s15.06», "b", some 1⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s140.1», "a", some 0⟩, rules := [{ kind := .effect, who := "CFTC", what := "headquarters office is located at Three Lafayette Centre", quote := "The headquarters office of the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.1», "b", some 1⟩, rules := [] }],
     worded := [some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s5_2, c_s5_20, c_s5_21, c_s5_22, c_s5_23, c_s5_24, c_s5_25, c_s5_3, c_s5_4, c_s5_5, c_s5_6, c_s5_7, c_s5_8, c_s5_9, c_s7_1, c_s9_1, c_s9_11, c_s9_12, c_s9_13, c_s9_2, c_s9_20, c_s9_21, c_s9_22, c_s9_23, c_s9_24, c_s9_25, c_s9_26, c_s9_3, c_s9_30, c_s9_31, c_s9_32, c_s9_33, c_s9_4, c_s9_5, c_s9_6, c_s9_7, c_s9_8, c_s9_9, c_p17_app_Appendix_C_to_Part_17, c_p18_app_Appendix_A_to_Part_18, c_p20_app_Appendix_A_to_Part_20, c_p20_app_Appendix_B_to_Part_20, c_p23_app_Appendix_A_to_Subpart_E_of_Part_23, c_p23_app_Appendix_A_to_Subpart_H_of_Part_23, c_p23_app_Part_23_Subpart_I_Appendix_1, c_p30_app_Appendix_A_to_Part_30, c_p30_app_Appendix_B_to_Part_30, c_p30_app_Appendix_C_to_Part_30, c_p30_app_Appendix_D_to_Part_30, c_p30_app_Appendix_E_to_Part_30, c_p30_app_Appendix_F_to_Part_30, c_p31_app_Appendix_A_to_Part_31, c_s12_100, c_s12_101, c_s12_102, c_s12_103, c_s12_104, c_s12_105, c_s12_106, c_s12_200, c_s12_201, c_s12_202, c_s12_203, c_s12_204, c_s12_205, c_s12_206, c_s12_207, c_s12_208, c_s12_209, c_s12_210, c_s12_26, c_s12_27, c_s12_30, c_s12_300, c_s12_303, c_s12_304, c_s12_305, c_s12_306, c_s12_307, c_s12_308, c_s12_309, c_s12_31, c_s12_310, c_s12_311, c_s12_312, c_s12_313, c_s12_314, c_s12_315, c_s12_32, c_s12_33, c_s12_34, c_s12_35, c_s12_36, c_s12_400, c_s12_401, c_s12_402, c_s12_403, c_s12_404, c_s12_405, c_s12_406, c_s12_407, c_s12_408, c_s13_1, c_s14_1, c_s14_10, c_s14_2, c_s14_3, c_s14_4, c_s14_5, c_s14_6, c_s14_7, c_s14_8, c_s14_9, c_s15_00, c_s15_01, c_s15_02, c_s15_03, c_s15_04, c_s15_05, c_s15_06]
+noncomputable def c_s140_10 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.10», "", none⟩, rules := [{ kind := .establishment, who := "CFTC", what := "composed of Chairman and four Commissioners appointed for 5-year terms", quote := "The Commission is composed of a Chairman" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_11 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.11», "a", some 0⟩, rules := [{ kind := .power, who := "senior Commissioner", what := "take emergency action for Commission", cond := ["quorum not feasible"], quote := "may take emergency action on behalf" },
+        { kind := .effect, who := "Commissioner seniority", what := "determined by order of Chairman then length of service", quote := "Members of the Commission shall be considered" },
+        { kind := .effect, who := "Commissioner seniority", what := "determined by longest unexpired term", cond := ["service commenced on same date"], quote := "Commissioner whose unexpired term in office" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.11», "b", some 1⟩, rules := [{ kind := .power, who := "Senior Commissioner", what := "act for Commission in all functions except rulemaking", exc := ["without required consultation", "public interest does not require action"], refs := [⟨UsLaw.Cfr.T17.«s140.11», "c", some 2⟩, ⟨UsLaw.Cfr.T17.«s140.11», "d", some 3⟩], quote := "may act on behalf of" },
+        { kind := .prohibition, who := "Senior Commissioner", what := "exercise authority without consultation", quote := "shall not exercise any authority" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.11», "c", some 2⟩, rules := [{ kind := .duty, who := "Senior Commissioner", what := "report exercise of authority to Commission", when := "within one business day", quote := "shall be reported to the Commission" },
+        { kind := .duty, who := "Secretariat", what := "record emergency action in Minute Record", quote := "shall be recorded by the Secretariat" },
+        { kind := .duty, who := "Secretariat", what := "promptly notify directly affected persons of emergency action", quote := "The Secretariat shall promptly notify" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.11», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.11», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "review action taken by Senior Commissioner", cond := ["requested by any Commission member"], refs := [⟨UsLaw.Cfr.T17.«s140.11», "d", some 3⟩], quote := "shall be reviewed by the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.11», "d/2", some 5⟩, rules := [{ kind := .right, who := "affected person", what := "have Senior Commissioner action reviewed by Commission", cond := ["action adversely affects license right privilege"], refs := [⟨UsLaw.Cfr.T17.«s140.11», "d", some 3⟩], quote := "shall be entitled to have the action" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.11», "d/3", some 6⟩, rules := [{ kind := .permission, who := "Commission", what := "review action taken by Senior Commissioner", cond := ["petitioned by any other person"], refs := [⟨UsLaw.Cfr.T17.«s140.11», "d", some 3⟩], quote := "Commission may, in its discretion, review" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.11», "e", some 7⟩, rules := [{ kind := .effect, who := "action under Senior Commissioner authority", what := "deemed action of Commission", exc := ["Commission otherwise directs"], quote := "shall be deemed the action of the Commission" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s140_12 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.12», "a", some 0⟩, rules := [{ kind := .permission, who := "Commission", what := "dispose of matter by circulating relevant materials", cond := ["Chairman finds joint deliberation unnecessary"], quote := "may be disposed of by circulation" },
+        { kind := .duty, who := "Commission", what := "circulate relevant materials to each Commission member", exc := ["member unavailable or recused"], quote := "materials shall be circulated to each member" },
+        { kind := .duty, who := "Commission member", what := "report written record of vote to Secretariat", quote := "written record of the vote of each" },
+        { kind := .duty, who := "Secretariat", what := "retain written vote records in Commission records", quote := "retain it in the records of the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.12», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "withdraw matter from circulation and schedule Commission meeting", cond := ["any Commission member requests"], refs := [⟨UsLaw.Cfr.T17.«s140.12», "a", some 0⟩], quote := "shall be withdrawn from circulation and scheduled" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s140_13 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.13», "", none⟩, rules := [{ kind := .duty, who := "remaining Commission members", what := "elect member to serve as acting Chairman", when := "vacancy exists in position of Chairman", quote := "remaining members of the Commission shall elect" },
+        { kind := .power, who := "acting Chairman", what := "exercise executive and administrative functions of Commission", when := "until new Chairman confirmed", refs := [⟨UsLaw.Usc.T7.«s2», "a/6", some 83⟩], quote := "shall exercise the executive and administrative functions" },
+        { kind := .effect, who := "Commissioner appointed Chairman by President", what := "serves as acting Chairman", exc := ["appointment confirmed or rejected by Senate"], quote := "that Commissioner shall serve as acting Chairman" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_14 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.14», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Commission", what := "sign document on behalf of Commission", when := "Commission reached decision and directed issuance", quote := "Secretary of the Commission (or a person" },
+        { kind := .effect, who := "signature by Secretary", what := "ministerial function not discretionary", quote := "Signature by the Secretary shall be a" },
+        { kind := .effect, who := "delegation to Secretary", what := "does not affect other delegations to sign documents", quote := "shall not affect any other delegation" },
+        { kind := .power, who := "Commission", what := "provide for signature by Chairman or other member", quote := "Commission reserves the authority to provide" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_2 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.2», "", none⟩, rules := [{ kind := .power, who := "Regional offices", what := "have delegated authority for enforcement and program administration", quote := "Each regional office has delegated authority" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.2», "a", some 0⟩, rules := [{ kind := .effect, who := "Eastern Regional Office", what := "located in New York and responsible for specified eastern states", quote := "The Eastern Regional Office is located" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.2», "b", some 1⟩, rules := [{ kind := .effect, who := "Central Regional Office", what := "located in Chicago and responsible for specified central states", quote := "The Central Regional Office is located" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.2», "c", some 2⟩, rules := [{ kind := .effect, who := "Southwestern Regional Office", what := "located in Kansas City and responsible for specified western states", quote := "The Southwestern Regional Office is located" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s140_20 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.20», "a", some 0⟩, rules := [{ kind := .power, who := "Executive Director", what := "oversee national security information safeguarding program", quote := "designated to oversee the Commission's program" },
+        { kind := .power, who := "Executive Director", what := "chair information security committee", quote := "to chair a Commission committee composed of" },
+        { kind := .duty, who := "Executive Director", what := "ensure national security information safeguarding practices systematically reviewed", quote := "to ensure that practices for safeguarding" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.20», "b", some 1⟩, rules := [{ kind := .permission, who := "Executive Director", what := "submit designated matter to Commission", refs := [⟨UsLaw.Cfr.T17.«s140.20», "a", some 0⟩], quote := "may submit any matter for which he" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s140_21 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.21», "a", some 0⟩, rules := [{ kind := .definition, who := "Classified information", what := "government owned controlled material designated requiring protection under executive order", refs := [⟨UsLaw.Cfr.T17.«s140.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T17.«s140.21», "a/2", some 2⟩, ⟨UsLaw.Cfr.T17.«s140.21», "a/3", some 3⟩], quote := "Information or material that is:" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.21», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.21», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.21», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.21», "b", some 4⟩, rules := [{ kind := .definition, who := "Compromise", what := "disclosure of classified information to unauthorized persons", quote := "disclosure of classified information to persons not" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.21», "c", some 5⟩, rules := [{ kind := .definition, who := "Custodians", what := "individual possessing or responsible for safeguarding classified information", quote := "individual who has possession of or is" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.21», "d", some 6⟩, rules := [{ kind := .definition, who := "Classification levels", what := "Top Secret, Secret, and Confidential levels", quote := "Refers to Top Secret “(TS)”, Secret" },
+        { kind := .prohibition, who := "person", what := "use FOUO or Limited Official Use for national security information", quote := "shall not be used to identify national" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s140_22 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.22», "a", some 0⟩, rules := [{ kind := .effect, who := "Commodity Futures Trading Commission", what := "has no original classification authority", quote := "Commodity Futures Trading Commission has no original" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.22», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission personnel", what := "respect original classification markings on received information", quote := "Personnel of the Commission shall respect the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.22», "c", some 2⟩, rules := [{ kind := .effect, who := "declassification and downgrading of sensitive material", what := "not applicable to Commission", quote := "declassification and downgrading of sensitive material" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.22», "d", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "care for and return classified information per agency guidelines", quote := "will be cared for and returned in" },
+        { kind := .prohibition, who := "Commission", what := "disseminate classified information without originating agency consent", quote := "may not be disseminated to any other" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s140_23 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.23», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Commission", what := "give access to classified information", exc := ["favorable trustworthiness determination made"], quote := "No person shall be given access" },
+        { kind := .procedure, who := "Commission", what := "base security clearance on investigations per OPM standards", quote := "determination of eligibility, referred to as" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.23», "b", some 1⟩, rules := [{ kind := .effect, who := "person granted clearance", what := "not entitled to classified information solely by clearance", quote := "not entitled to receive classified information solely" },
+        { kind := .duty, who := "person seeking access", what := "have need for access for official duties", quote := "must also have a need for access" },
+        { kind := .power, who := "responsible officials", what := "determine need-to-know for classified information", quote := "determination of that need shall be made" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s140_24 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "", none⟩, rules := [{ kind := .duty, who := "persons entrusted with classified information", what := "protect account for and lock classified information", when := "not in use or directly supervised", quote := "responsible for providing protection and accountability" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "leave classified material in unoccupied or uncleared rooms", quote := "must not be left in unoccupied rooms" },
+        { kind := .prohibition, who := "person", what := "place classified material outside approved storage containers", quote := "Under no circumstances shall classified material" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employees using classified material", what := "take precautions against inspection and keep covered", quote := "shall take every precaution to prevent" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "give copies and informal working materials same classification", quote := "shall be given the same classification and" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "authorized Commission personnel", what := "obtain classified materials and return before close of business", quote := "obtain them from the Executive Director" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "reveal classified information in telephone conversations", quote := "Classified information shall not be revealed in" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "a/6", some 6⟩, rules := [{ kind := .duty, who := "person knowing of loss or compromise", what := "immediately report circumstances to Security Officer or Executive Director", quote := "shall immediately report the circumstances either" },
+        { kind := .duty, who := "Executive Director", what := "initiate preliminary inquiry regarding loss or compromise", quote := "shall initiate a preliminary inquiry to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "b/1", some 8⟩, rules := [{ kind := .duty, who := "Commission", what := "keep copies of classified documents to minimum required", quote := "must be kept to the minimum required" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "b/2", some 9⟩, rules := [{ kind := .prohibition, who := "Commission", what := "reproduce Top Secret documents", exc := ["consent of originator obtained"], quote := "shall not be reproduced without the consent" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "b/3", some 10⟩, rules := [{ kind := .permission, who := "Commission", what := "reproduce Secret and Confidential documents", exc := ["restricted by originating agency"], quote := "Secret and Confidential documents may be reproduced" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "b/4", some 11⟩, rules := [{ kind := .effect, who := "reproduced copies of classified documents", what := "subject to same controls as original documents", quote := "subject to the same accountability and controls" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "b/5", some 12⟩, rules := [{ kind := .duty, who := "Commission", what := "control reproduction by persons with proper clearance level", quote := "Classified reproduction shall be controlled by persons" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "b/6", some 13⟩, rules := [{ kind := .duty, who := "Commission", what := "maintain records of reproduced copies of specified classified documents", quote := "Records shall be maintained to show the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "b/7", some 14⟩, rules := [{ kind := .penalty, who := "unauthorized reproduction of classified material", what := "appropriate disciplinary action", quote := "Unauthorized reproduction of classified material will be" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "c/1", some 16⟩, rules := [{ kind := .duty, who := "Commission", what := "store classified material pursuant to 32 CFR 2001.43", refs := [⟨UsLaw.Cfr.T32.«s2001.43», "", none⟩], quote := "will be stored in accordance with the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.24», "c/2", some 17⟩, rules := [{ kind := .effect, who := "Commission", what := "remains subject to applicable parts of 32 CFR 2001", quote := "Commission remains subject to the provisions of" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17] }
+
+noncomputable def c_s140_72 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.72», "a", some 0⟩, rules := [{ kind := .power, who := "specified CFTC officers", what := "disclose confidential information to registered entities or SROs", refs := [⟨UsLaw.Usc.T15.«s78c», "a/26", some 124⟩], quote := "hereby delegates, until such time as" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.72», "b", some 1⟩, rules := [{ kind := .procedure, who := "Commission", what := "disclose under section only to officials named on filed list", refs := [⟨UsLaw.Cfr.T17.«s140.72», "a", some 0⟩], quote := "Disclosure under this section shall only be" },
+        { kind := .duty, who := "chief executive officer", what := "notify Commission of list additions or deletions", quote := "chief executive officer shall thereafter notify" },
+        { kind := .duty, who := "chief executive officer", what := "file original and supplemental official lists with Secretary", quote := "original list and any supplemental list required" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.72», "c", some 2⟩, rules := [{ kind := .permission, who := "delegated employee", what := "submit disclosure question to Commission", refs := [⟨UsLaw.Cfr.T17.«s140.72», "a", some 0⟩], quote := "may submit to the Commission for" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.72», "d", some 3⟩, rules := [{ kind := .definition, who := "official", what := "officer or committee member charged with surveillance, audit, or investigations", refs := [⟨UsLaw.Cfr.T17.«s140.72», "b", some 1⟩], quote := "term “official” shall mean any officer" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.72», "e", some 4⟩, rules := [{ kind := .definition, who := "self-regulatory organization", what := "same as defined in SEA section 3(a)(26)", refs := [⟨UsLaw.Usc.T15.«s78c», "a/26", some 124⟩], quote := "term “self-regulatory organization” shall mean" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.72», "f", some 5⟩, rules := [{ kind := .prohibition, who := "entity receiving information from Commission", what := "disclose information", exc := ["in self-regulatory action or proceeding"], quote := "shall not disclose such information except that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s140_73 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.73», "a", some 0⟩, rules := [{ kind := .power, who := "specified CFTC officers", what := "furnish information to US, State, or foreign agencies", refs := [⟨UsLaw.Cfr.T17.«s140.73», "a/1", some 1⟩, ⟨UsLaw.Cfr.T17.«s140.73», "a/2", some 2⟩, ⟨UsLaw.Cfr.T17.«s140.73», "a/3", some 3⟩], quote := "hereby delegates, until such time as" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.73», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.73», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.73», "a/3", some 3⟩, rules := [{ kind := .permission, who := "specified CFTC officers", what := "disclose to foreign futures authority or foreign government", cond := ["satisfied information only disclosed in adjudicatory proceeding"], refs := [⟨UsLaw.Usc.T7.«s1a», "10", some 22⟩], quote := "provided that the Commission official making" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.73», "b", some 4⟩, rules := [{ kind := .procedure, who := "specified CFTC officers", what := "obtain concurrence of Enforcement Director for disclosures", exc := ["Market Oversight Director releases ongoing market info"], refs := [⟨UsLaw.Cfr.T17.«s140.73», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s140.73», "a/1", some 1⟩], quote := "shall be made with the concurrence" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.73», "c", some 5⟩, rules := [{ kind := .duty, who := "Commission official", what := "remind recipient agency of CEA section 8(e) disclosure restrictions", refs := [⟨UsLaw.Cfr.T17.«s140.73», "a/1", some 1⟩, ⟨UsLaw.Cfr.T17.«s140.73», "a/2", some 2⟩, ⟨UsLaw.Usc.T7.«s12», "e", some 11⟩], quote := "official making the disclosure shall remind" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.73», "d", some 6⟩, rules := [{ kind := .effect, who := "delegation", what := "does not affect other delegations authorizing furnishing information", quote := "delegation shall not affect any other delegation" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.73», "e", some 7⟩, rules := [{ kind := .permission, who := "delegated employee", what := "submit matter to Commission", refs := [⟨UsLaw.Cfr.T17.«s140.73», "a", some 0⟩], quote := "matter may be submitted to the Commission" },
+        { kind := .power, who := "Commission", what := "exercise authority delegated in paragraph (a)", refs := [⟨UsLaw.Cfr.T17.«s140.73», "a", some 0⟩], quote := "Nothing in this section shall prohibit" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s140_735_1 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.735-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-1», "", none⟩, rules := [{ kind := .purpose, who := "Commodity Futures Trading Commission", what := "set standards of conduct for members and employees", quote := "sets forth specific standards of conduct" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_735_2 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.735-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "a", some 0⟩, rules := [{ kind := .effect, who := "Commission member or employee", what := "deemed to have interest in immediate household transactions", quote := "shall be deemed to have a" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "Commission member or employee", what := "participate directly or indirectly in specified commodity transactions", exc := ["c, d"], quote := "Except as otherwise provided in this" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/1/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/2", some 8⟩, rules := [{ kind := .prohibition, who := "Commission member or employee", what := "effect purchase or sale of commodity option, futures, or swap", exc := ["d"], quote := "Effect any purchase or sale of" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/3", some 9⟩, rules := [{ kind := .prohibition, who := "Commission member or employee", what := "sell unowned security or consummate short sale", exc := ["d"], quote := "Sell a security which he or" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/4", some 10⟩, rules := [{ kind := .prohibition, who := "Commission member or employee", what := "participate in actual commodity investment transaction", cond := ["nonpublic info used, prohibited, or regulated instrument"], quote := "Participate, directly or indirectly, in any" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/4/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/4/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/4/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/5", some 14⟩, rules := [{ kind := .prohibition, who := "Commission member or employee", what := "purchase or sell securities of company involved in matters", quote := "Purchase or sell any securities of" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/5/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/5/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/5/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "b/6", some 18⟩, rules := [{ kind := .prohibition, who := "Commission member or employee", what := "recommend or suggest prohibited transaction where benefiting or influential", quote := "Recommend or suggest to another person" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "c", some 19⟩, rules := [{ kind := .exemption, who := "Commission member or employee", what := "farming, ranching, and natural resource operations exempt from b/1/i,ii,iv", cond := ["no decision involvement, no knowledge, prior notification"], refs := [⟨UsLaw.Cfr.T17.«s140.735-2», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T17.«s140.735-2», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T17.«s140.735-2», "b/1/iv", some 6⟩], quote := "shall not apply to a transaction" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "d", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "d/1", some 21⟩, rules := [{ kind := .exemption, who := "Commission member or employee", what := "pooled investment vehicle transactions exempt from b/1, b/2, b/3", cond := ["no control and not commodity pool operator"], refs := [⟨UsLaw.Cfr.T17.«s140.735-2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T17.«s140.735-2», "b/2", some 8⟩, ⟨UsLaw.Cfr.T17.«s140.735-2», "b/3", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "d/2", some 22⟩, rules := [{ kind := .exemption, who := "Commission member or employee", what := "employer stock option acceptance or exercise exempt from prohibitions", refs := [⟨UsLaw.Cfr.T17.«s140.735-2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T17.«s140.735-2», "b/2", some 8⟩, ⟨UsLaw.Cfr.T17.«s140.735-2», "b/3", some 9⟩], quote := "The acceptance or exercise of any" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "d/3", some 23⟩, rules := [{ kind := .exemption, who := "Commission member or employee", what := "trust or estate transactions where merely beneficiary exempt", refs := [⟨UsLaw.Cfr.T17.«s140.735-2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T17.«s140.735-2», "b/2", some 8⟩, ⟨UsLaw.Cfr.T17.«s140.735-2», "b/3", some 9⟩], quote := "A transaction by any trust or" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "d/4", some 24⟩, rules := [{ kind := .exemption, who := "Commission member or employee", what := "conversion, exchange, or rounding fractional shares exempt", refs := [⟨UsLaw.Cfr.T17.«s140.735-2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T17.«s140.735-2», "b/2", some 8⟩, ⟨UsLaw.Cfr.T17.«s140.735-2», "b/3", some 9⟩], quote := "The exercise of any privilege to" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "d/5", some 25⟩, rules := [{ kind := .exemption, who := "Commission member or employee", what := "stock dividends, dividend reinvestment, periodic investment plans exempt", refs := [⟨UsLaw.Cfr.T17.«s140.735-2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T17.«s140.735-2», "b/2", some 8⟩, ⟨UsLaw.Cfr.T17.«s140.735-2», "b/3", some 9⟩], quote := "The acceptance of stock dividends on" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "d/6", some 26⟩, rules := [{ kind := .exemption, who := "Commission member or employee", what := "investment in FERS fund exempt from prohibitions", refs := [⟨UsLaw.Cfr.T17.«s140.735-2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T17.«s140.735-2», "b/2", some 8⟩, ⟨UsLaw.Cfr.T17.«s140.735-2», "b/3", some 9⟩], quote := "Investment in any fund established pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "e", some 27⟩, rules := [{ kind := .permission, who := "Commission member or employee", what := "purchase, sell, or retain public stock or pooled funds", refs := [⟨UsLaw.Cfr.T17.«s140.735-2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T17.«s140.735-2», "b/2", some 8⟩], quote := "Nothing in paragraph (b)(1) or (2)" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2», "f", some 28⟩, rules := [{ kind := .exemption, who := "legally separated spouse of member or employee", what := "section inapplicable to transactions without member control or advice", quote := "This section shall not apply to" },
+        { kind := .effect, who := "Commission member or employee", what := "disqualification provisions applicable upon knowledge of separated spouse transactions", refs := [⟨UsLaw.Cfr.T17.«s140.735-2a», "d/2/i", some 10⟩, ⟨UsLaw.Cfr.T17.«s140.735-2a», "d/2/ii", some 11⟩, ⟨UsLaw.Cfr.T17.«s140.735-2a», "d/2/iii", some 12⟩, ⟨UsLaw.Usc.T18.«s208», "", none⟩], quote := "disqualification provisions of § 140.735-2a(d)(2)(i)-(iii) and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s140_735_2a : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.735-2a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2a», "a", some 0⟩, rules := [{ kind := .effect, who := "member or employee", what := "deemed to have sufficient interest in household relatives' financial interests", quote := "shall be deemed to have a" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2a», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2a», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "member or employee of the Commission", what := "have a financial interest in registered persons or regulated entities", refs := [⟨UsLaw.Cfr.T17.«s140.735-2a», "c", some 3⟩], quote := "no member or employee of the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2a», "c", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2a», "c/1", some 4⟩, rules := [{ kind := .exemption, who := "member or employee", what := "exempts publicly-available pooled investment vehicles under conditions", refs := [⟨UsLaw.Cfr.T17.«s140.735-2a», "b", some 1⟩], quote := "prohibitions in paragraph (b) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2a», "c/2", some 5⟩, rules := [{ kind := .exemption, who := "member or employee", what := "exempts corporate parent or affiliate under ten percent revenue threshold", refs := [⟨UsLaw.Cfr.T17.«s140.735-2a», "b/1", some 2⟩], quote := "prohibitions in paragraph (b) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2a», "c/3", some 6⟩, rules := [{ kind := .exemption, who := "member or employee", what := "exempts beneficial interest in trust or estate without control power", refs := [⟨UsLaw.Cfr.T17.«s140.735-2a», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s140.735-2a», "d", some 7⟩, ⟨UsLaw.Cfr.T17.«s140.735-2a», "f", some 14⟩], quote := "prohibitions in paragraph (b) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2a», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2a», "d/1", some 8⟩, rules := [{ kind := .permission, who := "member, employee, or household relative", what := "retain pre-existing financial interests", refs := [⟨UsLaw.Cfr.T17.«s140.735-2a», "d/2/i", some 10⟩, ⟨UsLaw.Cfr.T17.«s140.735-2a», "d/2/ii", some 11⟩, ⟨UsLaw.Cfr.T17.«s140.735-2a», "d/2/iii", some 12⟩], quote := "Retaining a financial interest that was" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2a», "d/2", some 9⟩, rules := [{ kind := .permission, who := "member, employee, or household relative", what := "acquire, retain, or control financial interests without specific intent", exc := ["/us/cfr/t17/s140.735-2a/d/2/i", "/us/cfr/t17/s140.735-2a/d/2/ii", "/us/cfr/t17/s140.735-2a/d/2/iii"], quote := "Acquiring, retaining, or controlling an otherwise" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2a», "d/2/i", some 10⟩, rules := [{ kind := .duty, who := "employee", what := "make full disclosure on annual financial disclosure form", quote := "Makes full disclosure of any such" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2a», "d/2/ii", some 11⟩, rules := [{ kind := .duty, who := "employee", what := "make full written disclosure to General Counsel within specified time", when := "within 30 or 20 days", quote := "Makes full written disclosure to the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2a», "d/2/iii", some 12⟩, rules := [{ kind := .duty, who := "member or employee", what := "disqualify from participating in matters with direct effect on interest", quote := "Will be disqualified in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2a», "e", some 13⟩, rules := [{ kind := .exemption, who := "legally separated spouse", what := "section does not apply to interests of legally separated spouse", cond := ["member or employee has no control"], refs := [⟨UsLaw.Cfr.T17.«s140.735-2a», "d/2/i", some 10⟩, ⟨UsLaw.Cfr.T17.«s140.735-2a», "d/2/ii", some 11⟩, ⟨UsLaw.Cfr.T17.«s140.735-2a», "d/2/iii", some 12⟩], quote := "This section shall not apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-2a», "f", some 14⟩, rules := [{ kind := .power, who := "Commission or designee", what := "require member or employee or household relative to divest financial interest", quote := "may require in writing that a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s140_735_3 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.735-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-3», "", none⟩, rules := [{ kind := .prohibition, who := "Commission member or employee", what := "accept employment or compensation from regulated person or entity", quote := "shall not accept employment or compensation" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_735_4 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.735-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Commission member or employee", what := "member, employee, expert, consultant, and certain spouses or dependents", quote := "Commission member or employee means any" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "a/2/A", some 3⟩, rules := [{ kind := .definition, who := "Foreign government", what := "any unit of foreign governmental authority", quote := "Any unit of foreign governmental authority" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "a/2/B", some 4⟩, rules := [{ kind := .definition, who := "Foreign government", what := "international or multinational organization of foreign government units", refs := [⟨UsLaw.Cfr.T17.«s140.735-4», "a/2/A", some 3⟩], quote := "Any international or multinational organization whose" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "a/2/C", some 5⟩, rules := [{ kind := .definition, who := "Foreign government", what := "any agent or representative of unit or organization acting as such", quote := "Any agent or representative of any" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "a/3", some 6⟩, rules := [{ kind := .definition, who := "Gift", what := "tangible or intangible present from foreign government except certain grants", quote := "Gift means a tangible or intangible" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "a/4", some 7⟩, rules := [{ kind := .definition, who := "Decoration", what := "order, device, medal, badge, insignia, emblem, or award", quote := "Decoration means an order, device, medal" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "a/5", some 8⟩, rules := [{ kind := .definition, who := "Minimal value", what := "retail value in United States of $140 or less as adjusted", amt := "$140", quote := "Minimal value means a retail value" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "b/1", some 10⟩, rules := [{ kind := .prohibition, who := "Commission members and employees", what := "request or encourage tender of gift or decoration", quote := "Request or otherwise encourage the tender" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "b/2", some 11⟩, rules := [{ kind := .prohibition, who := "Commission members and employees", what := "accept gift of currency except historical or numismatic currency", quote := "Accept a gift of currency, except" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "b/3", some 12⟩, rules := [{ kind := .prohibition, who := "Commission members and employees", what := "accept travel gifts from foreign governments unless authorized", refs := [⟨UsLaw.Cfr.T17.«s140.735-4», "c/5", some 25⟩], quote := "Accept gifts of travel or gifts" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "b/4", some 13⟩, rules := [{ kind := .prohibition, who := "Commission members and employees", what := "accept any gift or decoration except as authorized", quote := "Accept any gift or decoration, except" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/1", some 15⟩, rules := [{ kind := .permission, who := "Commission members and employees", what := "accept and retain gifts of minimal value", quote := "may accept and retain gifts of" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/2", some 16⟩, rules := [{ kind := .permission, who := "Commission members and employees", what := "accept on behalf of United States gifts of more than minimal value", cond := ["refusal would likely cause offense or embarrassment"], quote := "may accept, on behalf of the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/3", some 17⟩, rules := [{ kind := .permission, who := "Commission members and employees", what := "accept gifts of more than minimal value for scholarships or medical treatment", quote := "may accept a gift of more" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/4", some 18⟩, rules := [{ kind := .duty, who := "Commission member or employee", what := "file statement with Executive Director within 60 days of acceptance", when := "within 60 days after accepting", refs := [⟨UsLaw.Cfr.T17.«s140.735-4», "c/4/A", some 19⟩, ⟨UsLaw.Cfr.T17.«s140.735-4», "c/4/B", some 20⟩, ⟨UsLaw.Cfr.T17.«s140.735-4», "c/4/C", some 21⟩, ⟨UsLaw.Cfr.T17.«s140.735-4», "c/4/D", some 22⟩, ⟨UsLaw.Cfr.T17.«s140.735-4», "c/4/E", some 23⟩, ⟨UsLaw.Cfr.T17.«s140.735-4», "c/4/F", some 24⟩], quote := "shall file a statement with the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/4/A", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/4/B", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/4/C", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/4/D", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/4/E", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/4/F", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/5", some 25⟩, rules := [{ kind := .permission, who := "Commission members and employees", what := "accept gifts of foreign travel expenses of more than minimal value", cond := ["approved by Executive Director"], quote := "authorized to accept from a foreign" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/5/A", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/5/B", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/5/C", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/5/D", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "c/6", some 30⟩, rules := [{ kind := .duty, who := "Executive Director", what := "compile listing of statements and transmit to Secretary of State", when := "not later than January 31", refs := [⟨UsLaw.Cfr.T17.«s140.735-4», "c/4", some 18⟩, ⟨UsLaw.Cfr.T17.«s140.735-4», "c/5", some 25⟩], quote := "Executive Director shall compile a listing" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "d", some 31⟩, rules := [{ kind := .permission, who := "Commission members or employees", what := "accept, retain, and wear decorations for combat or meritorious performance", cond := ["approved by Executive Director"], quote := "may accept, retain and wear decorations" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "e", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "e/1", some 33⟩, rules := [{ kind := .duty, who := "Commission member or employee", what := "deposit unapproved tangible gift or decoration for disposal with Executive Director", when := "within 60 days after acceptance", quote := "Deposit the gift or decoration for" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "e/2", some 34⟩, rules := [{ kind := .duty, who := "Commission member or employee", what := "deposit unapproved tangible gift or decoration with Commission for official use", when := "within 60 days after acceptance", quote := "deposit the gift or decoration with" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "f", some 35⟩, rules := [{ kind := .duty, who := "Executive Director", what := "examine circumstances and return deposited gifts and decorations to donor", quote := "shall be returned to the donor" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "g", some 36⟩, rules := [{ kind := .duty, who := "Executive Director", what := "forward unreturned and non-retained gifts and decorations to GSA Administrator", quote := "shall be forwarded by the Executive" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "h", some 37⟩, rules := [{ kind := .power, who := "U.S. Attorney General", what := "bring civil action and court may assess penalty up to value plus $5,000", amt := "$5000", quote := "U.S. Attorney General may bring" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "i", some 38⟩, rules := [{ kind := .effect, who := "Commission employee", what := "violation of section may be cause for disciplinary action", quote := "violation of the requirements set forth" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "j/1", some 40⟩, rules := [{ kind := .duty, who := "Executive Director", what := "arrange outside appraiser to resolve dispute over minimal value", quote := "Executive Director shall arrange for an" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "j/2", some 41⟩, rules := [{ kind := .duty, who := "Executive Director", what := "arrange appraisal of gift or decoration when requested", quote := "Executive Director shall arrange for an" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-4», "k", some 42⟩, rules := [{ kind := .prohibition, who := "Commission", what := "use appropriated funds to buy foreign gift of more than minimal value", exc := ["approved by Congress"], quote := "No appropriated funds of the Commission" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 40, some 41, some 42] }
+
+noncomputable def c_s140_735_5 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.735-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-5», "", none⟩, rules := [{ kind := .prohibition, who := "Commission employee or former employee", what := "divulge confidential or non-public information or testify without authorization", quote := "shall not divulge, or cause or" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_735_6 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.735-6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-6», "a", some 0⟩, rules := [{ kind := .prohibition, who := "former member or employee", what := "knowingly communicate to or appear before Commission regarding matters personally participated in", quote := "shall ever knowingly make, with the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-6», "b", some 1⟩, rules := [{ kind := .prohibition, who := "former member or employee", what := "communicate to or appear before Commission regarding matters under official responsibility", when := "within two years after employment ceased", quote := "within two years after that employment" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-6», "c", some 2⟩, rules := [{ kind := .prohibition, who := "former senior member or employee", what := "communicate to or appear before Commission seeking official action", when := "within one year after senior employment", quote := "shall not within one year after" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-6», "d", some 3⟩, rules := [{ kind := .exemption, who := "former member or employee", what := "exempts scientific information, testimony under oath, or certain uncompensated statements", refs := [⟨UsLaw.Cfr.T17.«s140.735-6», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s140.735-6», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s140.735-6», "c", some 2⟩], quote := "prohibitions contained in paragraphs (a), (b)" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-6», "e", some 4⟩, rules := [{ kind := .duty, who := "former member or employee", what := "file statement with General Counsel regarding representation before Commission", when := "within ten days", quote := "file with the General Counsel of" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-6», "f", some 5⟩, rules := [{ kind := .definition, who := "appearance before the Commission", what := "formal or informal appearance with intent to influence on another's behalf", quote := "appearance before the Commission” means any" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-6», "g", some 6⟩, rules := [{ kind := .permission, who := "person in doubt", what := "apply for advisory ruling from General Counsel", quote := "may apply for an advisory ruling" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-6», "h", some 7⟩, rules := [{ kind := .power, who := "Commission", what := "conduct investigations, hold hearings, and impose sanctions up to five-year ban", quote := "Commission may prohibit that person from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s140_735_7 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.735-7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-7», "", none⟩, rules := [{ kind := .effect, who := "violator of CEA provisions", what := "violation of CEA 2(a)(7), 8, 9(c), or 9(d) deemed violation of subpart", quote := "deemed to be a violation" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_735_8 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.735-8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-8», "a", some 0⟩, rules := [{ kind := .duty, who := "General Counsel or designee", what := "serve as Counselor and DAEO for Commission", refs := [⟨UsLaw.Cfr.T17.«s140.735-8», "b", some 1⟩], quote := "will serve as Counselor" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-8», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-8», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Counselor", what := "coordinate counseling services and assure availability to Regional Deputy Counselors", refs := [⟨UsLaw.Cfr.T17.«s140.735-8», "c", some 8⟩], quote := "Coordinate the agency's counseling services" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-8», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Counselor", what := "render advice and guidance to headquarters employees", quote := "Render authoritative advice and guidance" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-8», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Counselor", what := "receive, resolve, or forward conflicts of interests to Commission", refs := [⟨UsLaw.Cfr.T17.«s140.735-2a», "d", some 7⟩], quote := "Receive information on, and resolve" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-8», "b/3/i", some 5⟩, rules := [{ kind := .definition, who := "resolved conflict of interests", what := "conflict where employee executed ethics agreement under 5 CFR 2634.801", refs := [⟨UsLaw.Cfr.T5.«s2634.801», "", none⟩], quote := "considered resolved by the General" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-8», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "General Counsel", what := "refer unresolved conflict to Commission for resolution or further action", cond := ["member or employee does not execute agreement"], refs := [⟨UsLaw.Usc.T18.«s208», "", none⟩, ⟨UsLaw.Usc.T28.«s535», "", none⟩], quote := "must be referred to the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-8», "b/3/iii", some 7⟩, rules := [{ kind := .duty, who := "General Counsel", what := "promptly notify affected person in writing of intent to forward", cond := ["unresolved conflict to be forwarded"], quote := "will promptly notify the affected" },
+        { kind := .right, who := "affected member or employee", what := "opportunity to be heard by Commission through written submission", cond := ["unresolved conflict forwarded to Commission"], quote := "afforded an opportunity to be" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-8», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-8», "c/1", some 9⟩, rules := [{ kind := .duty, who := "Regional Deputy Counselors", what := "give advice and guidance to regional office employees", quote := "Give advice and guidance as" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-8», "c/2", some 10⟩, rules := [{ kind := .duty, who := "Regional Deputy Counselors", what := "receive and refer conflicts in Statements to Human Resources Director", quote := "Receive information on and refer" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-8», "d", some 11⟩, rules := [{ kind := .effect, who := "communications", what := "communications with Counselor and Regional Deputy Counselors confidential", exc := ["deemed necessary to carry out purposes"], quote := "Communications between the Counselor and" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-8», "e", some 12⟩, rules := [{ kind := .duty, who := "Director of Human Resources", what := "furnish conduct regulations at entry on duty and annually", quote := "furnish a copy of this" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.735-8», "f", some 13⟩, rules := [{ kind := .duty, who := "Director of Human Resources", what := "notify personnel of counseling services at entry and periodically", quote := "notify each member, employee, and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s140_74 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.74»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.74», "a", some 0⟩, rules := [{ kind := .power, who := "Director of Enforcement", what := "issue special calls for series 03 reports", refs := [⟨UsLaw.Cfr.T17.«s18.00», "", none⟩], quote := "delegates, until such time as the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.74», "b", some 1⟩, rules := [{ kind := .permission, who := "Director of Enforcement", what := "submit delegated matter to Commission", refs := [⟨UsLaw.Cfr.T17.«s140.74», "a", some 0⟩], quote := "may submit any matter which has" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.74», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "exercise authority delegated to Enforcement Director", refs := [⟨UsLaw.Cfr.T17.«s140.74», "a", some 0⟩], quote := "Nothing in this section may prohibit" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s140_75 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.75», "", none⟩, rules := [{ kind := .power, who := "Director of Clearing and Risk", what := "disclose registrant application info to State departments", refs := [⟨UsLaw.Usc.T7.«s2», "a/11", some 107⟩, ⟨UsLaw.Usc.T7.«s12a», "5", some 26⟩, ⟨UsLaw.Usc.T7.«s12», "g", some 15⟩], quote := "delegates to the Director of the Division" },
+        { kind := .procedure, who := "Director of Clearing and Risk", what := "disclose upon reasonable request or without request", quote := "Disclosure under this section may be made" },
+        { kind := .permission, who := "Director of Clearing and Risk", what := "submit matter to Commission", cond := ["Director deems appropriate or Commission requests"], quote := "Director may submit matter to the Commission" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_76 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.76»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.76», "a", some 0⟩, rules := [{ kind := .power, who := "specified CFTC officers", what := "disclose business transactions, market positions, or customer names", cond := ["in specified receivership or bankruptcy proceedings"], quote := "delegates, until such time as the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.76», "b", some 1⟩, rules := [{ kind := .permission, who := "delegated employee", what := "submit matter to Commission", refs := [⟨UsLaw.Cfr.T17.«s140.76», "a", some 0⟩], quote := "matter may be submitted to the Commission" },
+        { kind := .power, who := "Commission", what := "determine whether to grant information request", quote := "Commission reserves to itself the authority" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s140_77 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.77»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.77», "a", some 0⟩, rules := [{ kind := .power, who := "Director of the Division of Market Oversight", what := "determine designated applications are materially incomplete and notify applicant", refs := [⟨UsLaw.Cfr.T17.«s140.77», "a", some 0⟩], quote := "delegates, until such time as" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.77», "b", some 1⟩, rules := [{ kind := .permission, who := "Director of the Division of Market Oversight", what := "submit delegated matter to the Commission for consideration", refs := [⟨UsLaw.Cfr.T17.«s140.77», "a", some 0⟩], quote := "may submit any matter which" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.77», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "exercise authority delegated under paragraph (a)", refs := [⟨UsLaw.Cfr.T17.«s140.77», "a", some 0⟩], quote := "Nothing in this section may prohibit" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s140_80 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.80», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "provide notice to submitter when summons or subpoena received", exc := ["Congressional requests", "public information", "submitter waived notice"], quote := "shall provide notice to any" },
+        { kind := .procedure, who := "Commission", what := "provide notice by mail or by alternative means", quote := "Notice ordinarily will be provided" },
+        { kind := .prohibition, who := "Commission", what := "disclose information before expiration of fourteen days from notice", exc := ["Congressional requests", "public information", "submitter waived notice"], amt := "14 days", quote := "will not disclose such information" }] }],
+    worded := [none] }
+
+noncomputable def c_s140_800 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.800»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.800», "a", some 0⟩, rules := [{ kind := .definition, who := "Agencies", what := "OCC, FRB, FDIC, NCUA, CFPB, FHFA, CFTC, SEC, and Treasury", quote := "Agencies means, collectively, the Office" },
+        { kind := .definition, who := "Agency", what := "any one of the Agencies individually", quote := "Agency means any one of" },
+        { kind := .definition, who := "Collection of information", what := "collection of information as defined in Paperwork Reduction Act", refs := [⟨UsLaw.Usc.T44.«s3501», "", none⟩], quote := "Collection of information means a" },
+        { kind := .definition, who := "Data standard", what := "standard specifying rules describing and recording data", quote := "Data standard means a standard" },
+        { kind := .definition, who := "Geospatial Intelligence Standards Working Group", what := "joint technical working group established in 2005 by NGA", quote := "Geospatial Intelligence Standards Working Group" },
+        { kind := .definition, who := "International Organization for Standardization or ISO", what := "independent non-governmental organization developing international standards", quote := "International Organization for Standardization or" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.800», "b", some 1⟩, rules := [{ kind := .establishment, who := "Agencies", what := "data standards for collections of information under 12 U.S.C. 5334(b)(2)", refs := [⟨UsLaw.Usc.T12.«s5334», "b/2", some 17⟩], quote := "establish the following data standards" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.800», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "Legal entity identifier", what := "LEI established as ISO 17442", quote := "Legal entity identifier is established" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.800», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.800», "b/1/ii/A", some 5⟩, rules := [{ kind := .effect, who := "swaps identifier", what := "ISO 4914 UPI established for swaps and security-based swaps", quote := "ISO 4914—Financial services—Unique product identifier" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.800», "b/1/ii/B", some 6⟩, rules := [{ kind := .effect, who := "financial instrument classifier", what := "ISO 10962 CFI established for non-swap financial instruments", quote := "ISO 10962—Securities and related financial" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.800», "b/1/ii/C", some 7⟩, rules := [{ kind := .effect, who := "date identifier", what := "date defined by ISO 8601 established", quote := "date as defined by ISO" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.800», "b/1/ii/D", some 8⟩, rules := [{ kind := .effect, who := "geographic identifier", what := "USPS Abbreviations in Publication 28 established", quote := "U.S. Postal Service Abbreviations as" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.800», "b/1/ii/E", some 9⟩, rules := [{ kind := .effect, who := "country identifier", what := "GENC country code with subdivision code established", quote := "country code with the code" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.800», "b/1/ii/F", some 10⟩, rules := [{ kind := .effect, who := "currency identifier", what := "ISO 4217 alphabetic currency code established", quote := "alphabetic currency code as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.800», "b/1/iii", some 11⟩, rules := [{ kind := .duty, who := "Agencies", what := "ensure data transmission or schema format meets paragraph (b)(1)(iii)(B) properties", refs := [⟨UsLaw.Cfr.T17.«s140.800», "b/1/iii/B/1", some 14⟩, ⟨UsLaw.Cfr.T17.«s140.800», "b/1/iii/B/2", some 15⟩, ⟨UsLaw.Cfr.T17.«s140.800», "b/1/iii/B/3", some 16⟩, ⟨UsLaw.Cfr.T17.«s140.800», "b/1/iii/B/4", some 17⟩], quote := "establish the data standard that" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.800», "b/1/iii/B/1", some 14⟩, rules := [{ kind := .effect, who := "transmission and schema property", what := "render data fully searchable and machine-readable to extent practicable", quote := "Render data fully searchable and" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.800», "b/1/iii/B/2", some 15⟩, rules := [{ kind := .effect, who := "transmission and schema property", what := "enable high quality data through schemas with metadata in machine-readable models", quote := "Enable high quality data through" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.800», "b/1/iii/B/3", some 16⟩, rules := [{ kind := .effect, who := "transmission and schema property", what := "regulatory data element consistently identified in machine-readable metadata", quote := "Ensure that a data element" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.800», "b/1/iii/B/4", some 17⟩, rules := [{ kind := .effect, who := "transmission and schema property", what := "be nonproprietary or available under open license", quote := "Be nonproprietary or available under" },
+        { kind := .power, who := "Agencies", what := "tailor adopted data standards or adopt standards not established by section", quote := "may tailor the data standards" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s140_91 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.91»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.91», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.91», "a/1", some 1⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 1.10 except § 1.10(g) nonpublic treatment", refs := [⟨UsLaw.Cfr.T17.«s1.10», "", none⟩, ⟨UsLaw.Cfr.T17.«s1.10», "g", some 67⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.91», "a/2", some 2⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 1.12", refs := [⟨UsLaw.Cfr.T17.«s1.12», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.91», "a/3", some 3⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 1.14", refs := [⟨UsLaw.Cfr.T17.«s1.14», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.91», "a/4", some 4⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 1.15", refs := [⟨UsLaw.Cfr.T17.«s1.15», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.91», "a/5", some 5⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 1.16", refs := [⟨UsLaw.Cfr.T17.«s1.16», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.91», "a/6", some 6⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 1.17 except § 1.17(j)(3)", refs := [⟨UsLaw.Cfr.T17.«s1.17», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.91», "a/7", some 7⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 1.20", refs := [⟨UsLaw.Cfr.T17.«s1.20», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.91», "a/8", some 8⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 1.25", refs := [⟨UsLaw.Cfr.T17.«s1.25», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.91», "a/9", some 9⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 1.26", refs := [⟨UsLaw.Cfr.T17.«s1.26», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.91», "a/10", some 10⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 1.52", refs := [⟨UsLaw.Cfr.T17.«s1.52», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.91», "a/11", some 11⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform Commission functions in §§ 23.100-106 except specified model revocation, order, and determinations", refs := [⟨UsLaw.Cfr.T17.«s23.102», "", none⟩, ⟨UsLaw.Cfr.T17.«s23.104», "", none⟩, ⟨UsLaw.Cfr.T17.«s23.106», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.91», "a/12", some 12⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 30.7", refs := [⟨UsLaw.Cfr.T17.«s30.7», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.91», "a/13", some 13⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 41.41 with General Counsel concurrence", refs := [⟨UsLaw.Cfr.T17.«s41.41», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.91», "b", some 14⟩, rules := [{ kind := .permission, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "submit delegated matter to Commission for consideration", refs := [⟨UsLaw.Cfr.T17.«s140.91», "a", some 0⟩], quote := "may submit any matter which" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s140_92 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.92»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.92», "a", some 0⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "grant registrations and renewals", quote := "authority to grant registrations and renewals" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.92», "b", some 1⟩, rules := [{ kind := .permission, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "submit delegated matter to Commission for consideration", refs := [⟨UsLaw.Cfr.T17.«s140.92», "a", some 0⟩], quote := "may submit any matter which" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.92», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "exercise authority delegated under paragraph (a)", refs := [⟨UsLaw.Cfr.T17.«s140.92», "a", some 0⟩], quote := "Nothing in this section may prohibit" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s140_93 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.93»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.93», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.93», "a/1", some 1⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 4.12(a)", refs := [⟨UsLaw.Cfr.T17.«s4.12», "a", some 0⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.93», "a/2", some 2⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 4.22(g)(3)", refs := [⟨UsLaw.Cfr.T17.«s4.22», "g/3", some 128⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.93», "a/3", some 3⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 4.20(a)", refs := [⟨UsLaw.Cfr.T17.«s4.20», "a", some 0⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.93», "a/4", some 4⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 4.5(c)(2)(ii)", refs := [⟨UsLaw.Cfr.T17.«s4.5», "c/2/ii", some 23⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.93», "a/5", some 5⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in § 4.6(b)", refs := [⟨UsLaw.Cfr.T17.«s4.6», "b", some 6⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.93», "a/6", some 6⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "perform all Commission functions in §§ 23.150 through 23.161", refs := [⟨UsLaw.Cfr.T17.«s23.150», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.93», "b", some 7⟩, rules := [{ kind := .permission, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "submit delegated matter to Commission for consideration", refs := [⟨UsLaw.Cfr.T17.«s140.93», "a", some 0⟩], quote := "may submit any matter which" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.93», "c", some 8⟩, rules := [{ kind := .power, who := "Commission", what := "exercise authority delegated under paragraph (a)", refs := [⟨UsLaw.Cfr.T17.«s140.93», "a", some 0⟩], quote := "Nothing in this section may prohibit" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s140_94 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.94»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "a/1", some 1⟩, rules := [{ kind := .power, who := "Director of the Market Participants Division", what := "perform all Commission functions in § 5.7", refs := [⟨UsLaw.Cfr.T17.«s5.7», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "a/2", some 2⟩, rules := [{ kind := .power, who := "Director of the Market Participants Division", what := "perform all functions reserved to the Commission in § 5.10", refs := [⟨UsLaw.Cfr.T17.«s5.10», "", none⟩], quote := "All function reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "a/3", some 3⟩, rules := [{ kind := .power, who := "Director of the Market Participants Division", what := "perform all Commission functions in § 5.11", refs := [⟨UsLaw.Cfr.T17.«s5.11», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "a/4", some 4⟩, rules := [{ kind := .power, who := "Director of the Market Participants Division", what := "perform Commission functions in § 5.12 except § 5.12(i) nonpublic treatment", refs := [⟨UsLaw.Cfr.T17.«s5.12», "", none⟩, ⟨UsLaw.Cfr.T17.«s5.12», "i", some 41⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "a/5", some 5⟩, rules := [{ kind := .power, who := "Director of the Market Participants Division", what := "perform all Commission functions in § 5.14", refs := [⟨UsLaw.Cfr.T17.«s5.14», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "b", some 6⟩, rules := [{ kind := .permission, who := "Director of the Market Participants Division", what := "submit delegated matter to Commission for consideration", refs := [⟨UsLaw.Cfr.T17.«s140.94», "a", some 0⟩], quote := "may submit any matter which" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/1", some 8⟩, rules := [{ kind := .power, who := "Director of the Division of Clearing and Risk", what := "review DCO applications, amendments, and rule submissions and take designated actions", refs := [⟨UsLaw.Cfr.T17.«s39.3», "", none⟩], quote := "authority to review applications for registration" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/2", some 9⟩, rules := [{ kind := .power, who := "Director of the Division of Clearing and Risk", what := "perform all Commission functions in § 39.4(a)", refs := [⟨UsLaw.Cfr.T17.«s39.4», "a", some 0⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/3", some 10⟩, rules := [{ kind := .power, who := "Director of the Division of Clearing and Risk", what := "perform all Commission functions in § 39.5(b)(2), (b)(3)(ix), (c)(1), (d)(3)", refs := [⟨UsLaw.Cfr.T17.«s39.5», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/4", some 11⟩, rules := [{ kind := .power, who := "Director of the Division of Clearing and Risk", what := "perform Commission functions in § 39.6 except granting, conditioning, or terminating exemptions", refs := [⟨UsLaw.Cfr.T17.«s39.6», "", none⟩, ⟨UsLaw.Cfr.T17.«s140.94», "c/4/i", some 12⟩, ⟨UsLaw.Cfr.T17.«s140.94», "c/4/ii", some 13⟩, ⟨UsLaw.Cfr.T17.«s140.94», "c/4/iii", some 14⟩, ⟨UsLaw.Cfr.T17.«s140.94», "c/4/iv", some 15⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/4/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/4/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/4/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/4/iv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/5", some 16⟩, rules := [{ kind := .power, who := "Director of the Division of Clearing and Risk", what := "perform all Commission functions in § 39.10(c)(4)(iv)", refs := [⟨UsLaw.Cfr.T17.«s39.10», "c/4/iv", some 28⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/6", some 17⟩, rules := [{ kind := .power, who := "Director of the Division of Clearing and Risk", what := "perform Commission functions in § 39.11(b)(1)(v), (b)(2)(ii), (c)(1), (c)(3), (f)(1), (f)(2)", refs := [⟨UsLaw.Cfr.T17.«s39.11», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/7", some 18⟩, rules := [{ kind := .power, who := "Director of the Division of Clearing and Risk", what := "perform all Commission functions in § 39.12(a)(5)(iii)", refs := [⟨UsLaw.Cfr.T17.«s39.12», "a/5/iii", some 22⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/8", some 19⟩, rules := [{ kind := .power, who := "Director of the Division of Clearing and Risk", what := "perform Commission functions in § 39.13(g)(8)(ii), (h)(1)(i)(C), (h)(1)(ii), (h)(3)(i)-(ii), (h)(5)(i)(C)", refs := [⟨UsLaw.Cfr.T17.«s39.13», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/9", some 20⟩, rules := [{ kind := .power, who := "Director of the Division of Clearing and Risk", what := "request additional information for rule submissions under §§ 39.13(i)(2) and 39.15(b)(2)(iii)", refs := [⟨UsLaw.Cfr.T17.«s39.13», "i/2", some 91⟩, ⟨UsLaw.Cfr.T17.«s39.15», "b/2/iii", some 6⟩], quote := "authority to request additional information in" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/10", some 21⟩, rules := [{ kind := .power, who := "Director of the Division of Clearing and Risk", what := "perform Commission functions in § 39.19(a), (b)(1), (c)(2), (c)(3)(iv), (c)(5)", refs := [⟨UsLaw.Cfr.T17.«s39.19», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/11", some 22⟩, rules := [{ kind := .power, who := "Director of the Division of Clearing and Risk", what := "perform all Commission functions in § 39.20(a)(5)", refs := [⟨UsLaw.Cfr.T17.«s39.20», "a/5", some 5⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/12", some 23⟩, rules := [{ kind := .power, who := "Director of the Division of Clearing and Risk", what := "perform all Commission functions in § 39.21(c)", refs := [⟨UsLaw.Cfr.T17.«s39.21», "c", some 2⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/13", some 24⟩, rules := [{ kind := .power, who := "Director of the Division of Clearing and Risk", what := "perform all Commission functions in § 39.31", refs := [⟨UsLaw.Cfr.T17.«s39.31», "", none⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/14", some 25⟩, rules := [{ kind := .power, who := "Director of the Division of Clearing and Risk", what := "approve requests described in §§ 39.34(d) and 39.39(f)", refs := [⟨UsLaw.Cfr.T17.«s39.34», "d", some 6⟩, ⟨UsLaw.Cfr.T17.«s39.39», "f", some 17⟩], quote := "authority to approve the requests described" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/15", some 26⟩, rules := [{ kind := .power, who := "Director of the Division of Clearing and Risk", what := "perform Commission functions in § 39.51 except granting, conditioning, or modifying registration", refs := [⟨UsLaw.Cfr.T17.«s39.51», "", none⟩, ⟨UsLaw.Cfr.T17.«s140.94», "c/15/i", some 27⟩, ⟨UsLaw.Cfr.T17.«s140.94», "c/15/ii", some 28⟩, ⟨UsLaw.Cfr.T17.«s140.94», "c/15/iii", some 29⟩], quote := "All functions reserved to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/15/i", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/15/ii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "c/15/iii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "d", some 30⟩, rules := [{ kind := .permission, who := "Director of Clearing and Risk", what := "submit delegated matter to Commission for consideration", refs := [⟨UsLaw.Cfr.T17.«s140.94», "c", some 7⟩], quote := "may submit any matter which" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.94», "e", some 31⟩, rules := [{ kind := .power, who := "Commission", what := "exercise authority delegated under paragraphs (a) or (c)", refs := [⟨UsLaw.Cfr.T17.«s140.94», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s140.94», "c", some 7⟩], quote := "Nothing in this section may prohibit" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
+
+noncomputable def c_s140_95 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.95»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.95», "a", some 0⟩, rules := [{ kind := .power, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "review, postpone, condition, deny, or act on registration withdrawal requests", quote := "authority to review, postpone, condition, deny" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.95», "b", some 1⟩, rules := [{ kind := .permission, who := "Director of Division of Clearing and Risk, Director of Market Participants Division", what := "submit delegated matter to Commission for consideration", refs := [⟨UsLaw.Cfr.T17.«s140.95», "a", some 0⟩], quote := "may submit any matter which" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.95», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "exercise authority delegated under paragraph (a)", refs := [⟨UsLaw.Cfr.T17.«s140.95», "a", some 0⟩], quote := "Nothing in this section shall prohibit" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s140_96 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.96»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.96», "a", some 0⟩, rules := [{ kind := .power, who := "Director of Division of Market Oversight, Director of Division of Data", what := "publish specified application notices and comment requests with General Counsel concurrence", quote := "authority to publish in the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.96», "b", some 1⟩, rules := [{ kind := .power, who := "Directors of Market Oversight, Market Participants, or Clearing and Risk", what := "publish entity rule amendment comment requests with General Counsel concurrence", cond := ["in public interest and assists Commission"], quote := "authority to determine to publish, and" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.96», "c", some 2⟩, rules := [{ kind := .permission, who := "Director of Market Oversight, Market Participants, Clearing and Risk, or Data", what := "submit delegated matter to Commission for consideration", refs := [⟨UsLaw.Cfr.T17.«s140.96», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s140.96», "b", some 1⟩], quote := "may submit any matter which" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.96», "d", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "exercise authority delegated under paragraphs (a) and (b)", refs := [⟨UsLaw.Cfr.T17.«s140.96», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s140.96», "b", some 1⟩], quote := "Nothing in this section may prohibit" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s140_98 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.98»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.98», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.98», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.98», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.98», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "make request and written response available for inspection and copying", exc := ["b", "c", "section 4(c) exemption applications"], when := "as soon as practicable after response", refs := [⟨UsLaw.Cfr.T17.«s140.98», "b", some 4⟩, ⟨UsLaw.Cfr.T17.«s140.98», "c", some 5⟩, ⟨UsLaw.Cfr.T17.«s140.98», "a/1", some 1⟩, ⟨UsLaw.Cfr.T17.«s140.98», "a/2", some 2⟩], quote := "shall be made available, together with" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.98», "b", some 4⟩, rules := [{ kind := .right, who := "person submitting request", what := "submit confidential treatment request for up to 120 days", amt := "120 days", refs := [⟨UsLaw.Cfr.T17.«s140.98», "a", some 0⟩], quote := "may also submit therewith a request" },
+        { kind := .effect, who := "letter and response", what := "withheld from inspection until expiration of period", cond := ["staff grants confidential treatment request"], quote := "will not be made available for" },
+        { kind := .duty, who := "staff", what := "advise requester if confidential treatment should be denied", cond := ["appears request should be denied"], quote := "the staff shall so advise the" },
+        { kind := .permission, who := "requester", what := "withdraw letter within 30 days after denial advice", amt := "30 days", quote := "such person may withdraw the letter" },
+        { kind := .effect, who := "letter and response", what := "non-public if withdrawn, otherwise deemed available for public inspection", refs := [⟨UsLaw.Cfr.T17.«s140.98», "a", some 0⟩], quote := "will not be made public pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.98», "c", some 5⟩, rules := [{ kind := .prohibition, who := "Commission", what := "publish letter or response disclosing transactions, positions, trade secrets, customer names", exc := ["in accordance with section 8 CEA"], refs := [⟨UsLaw.Cfr.T17.«s140.98», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s140.98», "b", some 4⟩], quote := "no portion of a letter or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s140_99 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s140.99»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Exemptive letter", what := "written grant of relief issued by Division staff", quote := "Exemptive letter means a written grant" },
+        { kind := .power, who := "staff of a Division", what := "issue an exemptive letter", cond := ["Commission has exemptive authority", "Commission delegated authority to Division"], quote := "may only be issued by staff" },
+        { kind := .effect, who := "exemptive letter", what := "binds Commission and its staff for relief provided", quote := "binds the Commission and its staff" },
+        { kind := .right, who := "Beneficiary", what := "rely upon the exemptive letter", quote := "Only the Beneficiary may rely" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "a/2", some 2⟩, rules := [{ kind := .definition, who := "No-action letter", what := "written statement of no enforcement action recommendation", quote := "No-action letter means a written statement" },
+        { kind := .effect, who := "no-action letter", what := "binds only issuing Division or Office of General Counsel", quote := "binds only the issuing Division or" },
+        { kind := .right, who := "Beneficiary", what := "rely upon the no-action letter", quote := "Only the Beneficiary may rely" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Interpretative letter", what := "written advice or guidance issued by staff", quote := "Interpretative letter means written advice or" },
+        { kind := .effect, who := "interpretative letter", what := "binds only issuing Division or Office of General Counsel", quote := "binds only the issuing Division or" },
+        { kind := .right, who := "persons in addition to Beneficiary", what := "rely upon the interpretative letter", quote := "may be relied upon by persons" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Letter", what := "exemptive, no-action or interpretative letter", quote := "Letter means an exemptive, no-action or" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Division", what := "specified divisions, Office of General Counsel, or successors", quote := "Division means the Market Participants Division," }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "b/1", some 7⟩, rules := [{ kind := .power, who := "Commission staff", what := "issue a Letter within discretion", quote := "entirely within the discretion of Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "b/2", some 8⟩, rules := [{ kind := .duty, who := "requester", what := "comply with requirements of this section", quote := "must comply with the requirements of" },
+        { kind := .power, who := "Commission staff", what := "reject or decline noncompliant request", quote := "may reject or decline to respond" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "b/3", some 9⟩, rules := [{ kind := .duty, who := "requester", what := "relate request to proposed transaction or activity", quote := "must relate to a proposed transaction" },
+        { kind := .prohibition, who := "Commission staff", what := "issue Letter based on completed transactions or activities", exc := ["extraordinary circumstances"], quote := "will not issue a Letter based" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "b/4", some 10⟩, rules := [{ kind := .duty, who := "requester", what := "make request by or for person whose activities apply", quote := "must be made by or on" },
+        { kind := .prohibition, who := "Commission staff", what := "respond to request made for unidentified person", quote := "will not respond to a request" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "b/5/i", some 12⟩, rules := [{ kind := .duty, who := "requester", what := "set forth all material facts and circumstances", quote := "must set forth as completely as" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "b/5/ii", some 13⟩, rules := [{ kind := .prohibition, who := "Commission staff", what := "respond to request based on hypothetical situation", quote := "will not respond to a request" },
+        { kind := .permission, who := "requester", what := "set forth alternative structures or fact situations", cond := ["complies with section for each alternative"], quote := "may set forth one or more" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/1/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/1/i/A", some 17⟩, rules := [{ kind := .duty, who := "requester", what := "contain person's name, address, telephone, and NFA ID", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/1/i/B", some 18⟩, rules := [{ kind := .duty, who := "requester", what := "contain name and NFA ID of each other beneficiary", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/1/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/1/ii/A", some 20⟩, rules := [{ kind := .duty, who := "requester", what := "contain requester's name, business address, and telephone number", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/1/ii/B", some 21⟩, rules := [{ kind := .duty, who := "requester", what := "contain name and NFA ID of represented person", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/1/ii/C", some 22⟩, rules := [{ kind := .duty, who := "requester", what := "contain name and NFA ID of each other beneficiary", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/1/iii", some 23⟩, rules := [{ kind := .duty, who := "requester", what := "provide contact person name, address, and telephone number", quote := "must provide the name, address and" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/2", some 24⟩, rules := [{ kind := .duty, who := "requester", what := "set forth section number on upper right-hand corner", quote := "must be set forth in the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/3", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/3/i", some 26⟩, rules := [{ kind := .duty, who := "requester", what := "accompany request with certification of true and complete facts", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/3/ii", some 27⟩, rules := [{ kind := .duty, who := "person on whose behalf Letter sought", what := "undertake to promptly inform staff of materially changed facts", quote := "ensure that Commission staff is informed" },
+        { kind := .duty, who := "person on whose behalf Letter sought", what := "promptly inform staff of material change subsequent to issuance", when := "after issuance of Letter", quote := "must promptly so inform Commission staff." }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/4", some 28⟩, rules := [{ kind := .duty, who := "requester", what := "identify relief, state necessity, issues, and policy bases", quote := "must identify the type of relief" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/5", some 29⟩, rules := [{ kind := .duty, who := "requester", what := "cite and discuss relevant authorities and adverse authority", quote := "must contain references to all relevant" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/6", some 30⟩, rules := [{ kind := .duty, who := "requester", what := "identify prior similar Letters and imposed conditions", quote := "must identify prior publicly available Letters" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "c/7", some 31⟩, rules := [{ kind := .permission, who := "requester", what := "ask staff to consider alternative relief if denied", quote := "may ask that, if the requested" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "d", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "d/1", some 33⟩, rules := [{ kind := .duty, who := "requester", what := "submit request in writing and signed", quote := "must be in writing and signed." }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "d/2/i/A", some 36⟩, rules := [{ kind := .duty, who := "requester", what := "file request with Director, Division of Market Oversight", scope := "specified market oversight provisions", quote := "shall be filed with the Director," }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "d/2/i/B", some 37⟩, rules := [{ kind := .duty, who := "requester", what := "file request with Director, Division of Data", scope := "reporting under Parts 15-20, 43, 45, 46, 49", quote := "shall be filed with the Director," }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "d/2/ii", some 38⟩, rules := [{ kind := .duty, who := "requester", what := "file request with Director, Division of Clearing and Risk", scope := "specified clearing and risk provisions", quote := "shall be filed with the Director" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "d/2/iii", some 39⟩, rules := [{ kind := .duty, who := "requester", what := "file request with Director, Market Participants Division", scope := "all other provisions", quote := "shall be filed with the Director" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "d/2/iv", some 40⟩, rules := [{ kind := .duty, who := "requester", what := "submit electronically by email and provide signed paper copy", when := "within ten days", refs := [⟨UsLaw.Cfr.T17.«s140.99», "d/2/i/A", some 36⟩, ⟨UsLaw.Cfr.T17.«s140.99», "d/2/i/B", some 37⟩, ⟨UsLaw.Cfr.T17.«s140.99», "d/2/ii", some 38⟩, ⟨UsLaw.Cfr.T17.«s140.99», "d/2/iii", some 39⟩], quote := "must be submitted electronically using the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "e", some 41⟩, rules := [{ kind := .effect, who := "staff response", what := "effective only if written, signed, and transmitted in final", quote := "No response to any request governed" },
+        { kind := .effect, who := "staff failure to respond", what := "does not constitute approval of request", quote := "does not constitute approval of the" },
+        { kind := .permission, who := "Commission staff", what := "respond by endorsement or abbreviated written form", quote := "responding to a request for a" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "f/1", some 43⟩, rules := [{ kind := .permission, who := "person on whose behalf Letter sought", what := "withdraw request by filing signed written request", quote := "may be withdrawn by filing with" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "f/2", some 44⟩, rules := [{ kind := .permission, who := "authorized representative", what := "withdraw from representation at any time without explanation", cond := ["Commission staff promptly notified"], quote := "may withdraw from representation at any" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "g", some 45⟩, rules := [{ kind := .effect, who := "Commission staff", what := "generally issue denial if information not provided within 30 days", when := "within thirty calendar days", quote := "generally will issue a denial of" },
+        { kind := .power, who := "Commission staff", what := "extend time to provide information or analysis", quote := "in its discretion may issue an" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "h", some 46⟩, rules := [{ kind := .duty, who := "requester", what := "request confidential treatment separately under § 140.98 or § 145.9", refs := [⟨UsLaw.Cfr.T17.«s140.98», "", none⟩, ⟨UsLaw.Cfr.T17.«s145.9», "", none⟩], quote := "must be requested separately in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "h/i", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "h/i/1", some 48⟩, rules := [{ kind := .exemption, who := "person required to make notice filing", what := "section inapplicable to notice filings claiming relief", refs := [⟨UsLaw.Cfr.T17.«s4.5», "", none⟩, ⟨UsLaw.Cfr.T17.«s4.7», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s4.7», "b", some 79⟩, ⟨UsLaw.Cfr.T17.«s4.12», "b", some 3⟩, ⟨UsLaw.Cfr.T17.«s4.13», "b", some 41⟩, ⟨UsLaw.Cfr.T17.«s4.14», "a/8", some 10⟩], quote := "shall not affect the requirements of," }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "h/i/2", some 49⟩, rules := [{ kind := .exemption, who := "person requesting section 4(c) exemption", what := "section inapplicable to section 4(c) exemption requests", quote := "Requests for exemption pursuant to section" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s140.99», "h/i/3", some 50⟩, rules := [{ kind := .exemption, who := "person requesting § 41.33 exemption", what := "section inapplicable to § 41.33 exemption requests", refs := [⟨UsLaw.Cfr.T17.«s41.33», "", none⟩], quote := "Requests for exemption pursuant to §" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 36, some 37, some 38, some 39, some 40, some 41, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50] }
+
+noncomputable def c_s141_1 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s141.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s141.1», "a", some 0⟩, rules := [{ kind := .procedure, who := "Commission and other agencies", what := "offset federal employee salary without consent to satisfy debts", exc := ["employee consents to recovery"], quote := "procedures for the collection by" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.1», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "Internal Revenue Code debt", what := "regulation does not apply to Internal Revenue Code debts or claims", refs := [⟨UsLaw.Usc.T26.«s1», "", none⟩], quote := "regulation does not apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.1», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "Social Security Act debt", what := "regulation does not apply to Social Security Act debts or claims", refs := [⟨UsLaw.Usc.T42.«s301», "", none⟩], quote := "Social Security Act, 42 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.1», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "tariff law debt", what := "regulation does not apply to United States tariff law debts or claims", quote := "tariff laws of the United" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.1», "b/4", some 5⟩, rules := [{ kind := .exemption, who := "statutory debt collection", what := "regulation does not apply where salary offset explicitly provided or prohibited", quote := "explicitly provided for or prohibited" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.1», "c", some 6⟩, rules := [{ kind := .exemption, who := "benefits adjustment", what := "regulation does not apply to federal benefits pay adjustments over 4 pay periods", quote := "selection of coverage or a" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.1», "d", some 7⟩, rules := [{ kind := .effect, who := "collection action", what := "regulation does not preclude compromise, suspension, or termination under FCCA", refs := [⟨UsLaw.Usc.T31.«s3711», "", none⟩], quote := "does not preclude the compromise," }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.1», "e", some 8⟩, rules := [{ kind := .right, who := "employee", what := "request waiver or question debt validity via General Accounting Office", refs := [⟨UsLaw.Usc.T5.«s5584», "", none⟩, ⟨UsLaw.Usc.T10.«s2774», "", none⟩, ⟨UsLaw.Usc.T32.«s716», "", none⟩], quote := "does not preclude an employee" },
+        { kind := .effect, who := "debt amount or validity", what := "waiver request or claim filing does not affect debt until granted", quote := "Neither the requesting of a" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.1», "f", some 9⟩, rules := [{ kind := .procedure, who := "reviewing official", what := "review matters not addressed under Federal Claims Collection Standards", quote := "reviewed in accordance with the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s141_10 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s141.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s141.10», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "collect by salary offset if debt outstanding over 10 years", cond := ["debt outstanding over 10 years after accrual"], exc := ["material facts not reasonably knowable by responsible officials"], quote := "may not collect by salary" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_11 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s141.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s141.11», "", none⟩, rules := [{ kind := .effect, who := "involuntary payment", what := "involuntary payment under regulations not construed as waiver of employee rights", exc := ["statutes or contracts to contrary"], refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "will not be construed as" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_12 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s141.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s141.12», "", none⟩, rules := [{ kind := .power, who := "agency", what := "assess charges for interest, penalties, and administrative costs", quote := "Charges may be assessed for" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_2 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s141.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s141.2», "", none⟩, rules := [{ kind := .definition, who := "Agency", what := "executive agency, postal service, military department, judicial, legislative, or independent entity", refs := [⟨UsLaw.Usc.T5.«s102», "", none⟩, ⟨UsLaw.Usc.T5.«s105», "", none⟩], quote := "Agency means an executive agency" },
+        { kind := .definition, who := "Creditor agency", what := "agency to which the debt is owed", quote := "Creditor agency means the agency" },
+        { kind := .definition, who := "Debt", what := "amount owed to United States from loans, fees, overpayments, penalties, or similar", quote := "Debt means an amount owed" },
+        { kind := .definition, who := "Disposable pay", what := "employee federal pay remaining after deductions required by law", quote := "Disposable pay means the amount" },
+        { kind := .definition, who := "Hearing official", what := "impartial individual responsible for hearing and decision on debt", quote := "Hearing official means an individual" },
+        { kind := .definition, who := "Paying agency", what := "agency employing individual owing debt and authorizing current pay", quote := "Paying agency means the agency" },
+        { kind := .definition, who := "Salary offset", what := "administrative offset under 5 U.S.C. 5514 by deduction from current pay", refs := [⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "Salary offset means an administrative" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_3 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s141.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s141.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.3», "a", some 0⟩, rules := [{ kind := .effect, who := "regulations", what := "regulations apply when Commission owed debt by individual employed by another agency", quote := "Commission is owed a debt" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.3», "b", some 1⟩, rules := [{ kind := .effect, who := "regulations", what := "regulations apply when Commission owed debt by current Commission employee", quote := "individual who is a current" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.3», "c", some 2⟩, rules := [{ kind := .effect, who := "regulations", what := "regulations apply when Commission employs individual owing debt to another agency", quote := "Commission employs an individual who" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s141_4 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s141.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Commission", what := "make salary offset deductions without written notice at least 30 days prior", when := "at least 30 days before salary offset commences", quote := "Deductions shall not be made" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "include debt statement, nature, and amount in written notice", quote := "statement that the debt is" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "include intention to collect via disposable pay deductions in written notice", quote := "agency's intention to collect the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "include deduction amount, frequency, proposed start date, and duration in notice", quote := "amount, frequency, proposed beginning date," }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Commission", what := "include explanation of interest, penalties, and administrative charges in notice", quote := "explanation of interest, penalties, and" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Commission", what := "include employee right to inspect and copy debt records in notice", quote := "employee's right to inspect, request," }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Commission", what := "include opportunity to establish written voluntary repayment schedule in notice", quote := "opportunity to establish a written" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/7", some 8⟩, rules := [{ kind := .duty, who := "Commission", what := "include right to hearing conducted by impartial official in notice", quote := "right to a hearing conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/8", some 9⟩, rules := [{ kind := .duty, who := "Commission", what := "include hearing petition methods and time period in notice", quote := "methods and time period for" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/9", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "include statement that timely hearing petition stays collection proceedings in notice", quote := "timely filing of a petition" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/10", some 11⟩, rules := [{ kind := .duty, who := "Commission", what := "include statement that hearing decision issues within 60 days in notice", exc := ["employee requests and official grants delay"], quote := "final decision on the hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/11/i", some 13⟩, rules := [{ kind := .duty, who := "Commission", what := "include notice that false statements subject employee to disciplinary procedures", quote := "Disciplinary procedures appropriate under chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/11/ii", some 14⟩, rules := [{ kind := .duty, who := "Commission", what := "include notice that false statements subject employee to False Claims Act", refs := [⟨UsLaw.Usc.T31.«s3729», "", none⟩], quote := "Penalties under the False Claims" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/11/iii", some 15⟩, rules := [{ kind := .duty, who := "Commission", what := "include notice that false statements subject employee to criminal penalties", refs := [⟨UsLaw.Usc.T18.«s286», "", none⟩, ⟨UsLaw.Usc.T18.«s287», "", none⟩, ⟨UsLaw.Usc.T18.«s1001», "", none⟩, ⟨UsLaw.Usc.T18.«s1002», "", none⟩], quote := "Criminal penalties under 18 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/12", some 16⟩, rules := [{ kind := .duty, who := "Commission", what := "include statement of other rights and remedies under governing program in notice", quote := "statement of other rights and" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.4», "b/13", some 17⟩, rules := [{ kind := .duty, who := "Commission", what := "include statement that waived or unowed deductions will be promptly refunded", exc := ["contractual or statutory provisions to contrary"], quote := "amounts paid on or deducted" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s141_5 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s141.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s141.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "employee", what := "file hearing petition per instructions in offset notice", refs := [⟨UsLaw.Cfr.T17.«s141.4», "", none⟩], quote := "file a petition for a" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.5», "a/2", some 2⟩, rules := [{ kind := .permission, who := "employee", what := "request hearing by filing written petition with Executive Director", exc := ["good cause shown for deadline failure"], when := "within 15 calendar days after notice", quote := "hearing may be requested by" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.5», "b/1", some 4⟩, rules := [{ kind := .duty, who := "impartial hearing official", what := "preside over hearing", refs := [⟨UsLaw.Cfr.T17.«s141.2», "", none⟩], quote := "hearing will be presided over" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.5», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "hearing", what := "conform to Federal Claims Collection Standards 4 CFR 102.3(c)", quote := "conform to procedures contained in" },
+        { kind := .duty, who := "employee", what := "demonstrate that debt existence or amount is in error", quote := "burden shall be on the" }] }],
+    worded := [some 1, some 2, some 4, some 5] }
+
+noncomputable def c_s141_6 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s141.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s141.6», "a", some 0⟩, rules := [{ kind := .duty, who := "hearing official", what := "issue written opinion within 60 days after hearing", when := "no later than 60 days after hearing", quote := "issue a written opinion no" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.6», "b", some 1⟩, rules := [{ kind := .duty, who := "hearing official", what := "include facts, analysis, conclusions, validity, and repayment schedule in opinion", quote := "written opinion will include a" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s141_7 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s141.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s141.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "arrange for hearing upon proper employee petition", cond := ["Commission is creditor agency"], refs := [⟨UsLaw.Cfr.T17.«s141.5», "", none⟩], quote := "Arrange for a hearing upon" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "certify debt, basis, due date, accrual, and OPM approval in writing", cond := ["Commission is creditor agency"], quote := "Certify to the paying agency" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.7», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "advise paying agency of installment amount or percentage of disposable pay", cond := ["Commission is creditor agency", "collection made in installments"], quote := "advise the paying agency of" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.7», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "advise paying agency of 5 U.S.C. 5514(b) actions and dates taken", cond := ["Commission is creditor agency"], exc := ["employee consented or acknowledged compliance in writing"], refs := [⟨UsLaw.Usc.T5.«s5514», "b", some 12⟩], quote := "Advise the paying agency of" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.7», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Commission", what := "submit debt claim to paying agency if employee is separating", cond := ["Commission is creditor agency", "employee is separating"], refs := [⟨UsLaw.Cfr.T5.«s550.1108», "", none⟩], quote := "submit its debt claim to" },
+        { kind := .duty, who := "paying agency", what := "certify collected amounts, notify employee, and send separation notice to Commission", cond := ["employee separating"], refs := [⟨UsLaw.Cfr.T5.«s550.1108», "", none⟩], quote := "paying agency must certify any" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.7», "a/6", some 6⟩, rules := [{ kind := .permission, who := "Commission", what := "request administrative offset against CSRDF or similar funds", cond := ["employee already separated", "payments due paid"], exc := ["otherwise prohibited"], quote := "may request, unless otherwise prohibited," }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.7», "b/1", some 8⟩, rules := [{ kind := .duty, who := "Commission", what := "schedule deductions to begin at next established pay interval", cond := ["properly certified debt claim received from creditor"], quote := "deductions will be scheduled to" },
+        { kind := .right, who := "employee", what := "receive written notice of certified claim, amount, and start date", cond := ["certified claim received by Commission"], quote := "employee must receive written notice" },
+        { kind := .prohibition, who := "Commission", what := "review merits of creditor agency's debt validity or amount determination", cond := ["Commission is paying agency"], quote := "shall not review the merits" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.7», "b/2", some 9⟩, rules := [{ kind := .duty, who := "Commission", what := "certify total amount collected if employee transfers to another agency", cond := ["employee transfers before debt completely collected"], quote := "Commission must certify the total" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9] }
+
+noncomputable def c_s141_8 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s141.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s141.8», "a", some 0⟩, rules := [{ kind := .procedure, who := "Commission", what := "liquidate debt by method and amount stated in offset notice", refs := [⟨UsLaw.Cfr.T17.«s141.4», "", none⟩], quote := "Deductions to liquidate an employee's" },
+        { kind := .duty, who := "Commission", what := "collect debt in installments if employee financially unable to pay lump sum", cond := ["employee financially unable to pay lump sum"], quote := "collection must be made in" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.8», "b", some 1⟩, rules := [{ kind := .procedure, who := "Commission", what := "collect debt by pay account deduction at established pay intervals", exc := ["alternative repayment arrangements made"], quote := "collected by deduction at officially" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.8», "c", some 2⟩, rules := [{ kind := .procedure, who := "Commission", what := "make installment deductions over period not exceeding anticipated employment", quote := "Installment deductions will be made" },
+        { kind := .effect, who := "installment deductions", what := "deduction per period capped at 15 percent of disposable pay", exc := ["employee agreed in writing to greater deduction"], amt := "<= 15% disposable pay", quote := "must not exceed 15% of" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.8», "d", some 3⟩, rules := [{ kind := .permission, who := "Commission", what := "offset unliquidated debts against final salary, leave, or other payments", cond := ["employee is separated"], refs := [⟨UsLaw.Usc.T31.«s3716», "", none⟩], quote := "Unliquidated debts may be offset" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s141_9 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s141.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s141.9», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "promptly refund deducted amounts when debt waived, not owed, or ordered", cond := ["debt owed to Commission"], quote := "Commission will refund promptly any" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.9», "b", some 1⟩, rules := [{ kind := .duty, who := "creditor agency", what := "promptly return deducted amounts when debt waived, not owed, or ordered", cond := ["debt owed to creditor agency"], quote := "creditor agency will promptly return" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s141.9», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Commission and creditor agency", what := "pay interest on refunds", exc := ["required by law"], quote := "shall not bear interest" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s142_1 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s142.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s142.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "set policy and procedure regarding indemnification of employees sued individually", refs := [⟨UsLaw.Usc.T28.«s2679», "b", some 1⟩], quote := "sets forth the policy and" },
+        { kind := .definition, who := "Commission employees", what := "all present and former Commissioners and employees of the Commission", quote := "Commission employees includes all present" },
+        { kind := .permission, who := "United States", what := "be substituted for individual employee in common law tort suits", quote := "United States may be substituted" }] }],
+    worded := [none] }
+
+noncomputable def c_s142_2 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s142.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s142.2», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "indemnify employee for adverse award from available funds", cond := ["conduct was within scope of employment", "indemnification is in US interest"], quote := "Commission may indemnify its employees" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s142.2», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "settle personal damage claim against employee from funds", cond := ["conduct was within scope of employment", "settlement is in US interest"], quote := "Commission may settle or compromise" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s142.2», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Commission", what := "entertain indemnification or settlement request before adverse award", exc := ["exceptional circumstances exist"], quote := "Commission will not entertain a request" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s142.2», "d", some 3⟩, rules := [{ kind := .procedure, who := "employee", what := "notify General Counsel of pending or threatened action", when := "aware action filed against individual capacity", quote := "employee should immediately notify" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s142.2», "e", some 4⟩, rules := [{ kind := .permission, who := "employee", what := "request indemnification or settlement payment", quote := "employee may thereafter request either" },
+        { kind := .procedure, who := "employee", what := "submit written request with documentation to division head", refs := [⟨UsLaw.Cfr.T17.«s142.2», "e", some 4⟩], quote := "employee shall submit a written request" },
+        { kind := .duty, who := "division head", what := "submit recommended disposition to General Counsel", refs := [⟨UsLaw.Cfr.T17.«s142.2», "e", some 4⟩], quote := "thereupon shall submit to the General Counsel" },
+        { kind := .duty, who := "General Counsel", what := "seek views of Department of Justice", refs := [⟨UsLaw.Cfr.T17.«s142.2», "e", some 4⟩], quote := "General Counsel shall also seek" },
+        { kind := .duty, who := "General Counsel", what := "forward request and recommendations to Commission", refs := [⟨UsLaw.Cfr.T17.«s142.2», "e", some 4⟩], quote := "General Counsel shall forward the request" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s142.2», "f", some 5⟩, rules := [{ kind := .effect, who := "payment under section", what := "conditioned on availability of appropriated funds", refs := [⟨UsLaw.Cfr.T17.«s142.2», "", none⟩], quote := "shall be contingent upon the availability" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s143_1 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s143.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s143.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "collect debts owed US under jurisdictional activities", refs := [⟨UsLaw.Usc.T31.«s3701», "", none⟩, ⟨UsLaw.Cfr.T31.«s285.11», "", none⟩], quote := "This part provides procedures that the" }] }],
+    worded := [none] }
+
+noncomputable def c_s143_10 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s143.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s143.10», "", none⟩, rules := [{ kind := .procedure, who := "Executive Director", what := "designate impartial hearing official with General Counsel concurrence", refs := [⟨UsLaw.Cfr.T31.«s285.11», "f", some 20⟩], quote := "designated by the Executive Director, with" },
+        { kind := .duty, who := "hearing official", what := "hold hearing and issue decision within 60 days", exc := ["otherwise approved in writing"], refs := [⟨UsLaw.Cfr.T17.«s143.10», "", none⟩], quote := "designated hearing official shall hold the" }] }],
+    worded := [none] }
+
+noncomputable def c_s143_2 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s143.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s143.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "send written notice of claim to debtor", quote := "Commission will send a written notice" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.2», "b", some 1⟩, rules := [{ kind := .duty, who := "debtor", what := "respond in writing stating reasons for nonpayment", cond := ["claim disputed"], quote := "debtor shall respond to the notice" },
+        { kind := .duty, who := "debtor", what := "state reasons for failure to make full payment", cond := ["claim undisputed and full payment not timely made"], quote := "debtor shall state the reasons for" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.2», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "take further action under applicable law", cond := ["no or unsatisfactory response received"], refs := [⟨UsLaw.Usc.T31.«s3701», "", none⟩], quote := "Commission may take further action" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s143_3 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s143.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s143.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "assess interest on unpaid claims at Treasury rate", quote := "Commission will assess interest on unpaid" },
+        { kind := .duty, who := "Commission", what := "charge penalty fees on delinquent claim portion", when := "delinquent for more than 90 days", amt := "<= 6 percent per year", quote := "Commission will charge penalty fees of" },
+        { kind := .duty, who := "Commission", what := "impose actual administrative costs for delinquent claims", quote := "Commission will also impose actual administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.3», "b", some 1⟩, rules := [{ kind := .effect, who := "interest on claims", what := "runs from date notice mailed if unpaid in 30 days", quote := "interest on claims will be charged" },
+        { kind := .effect, who := "interest rate", what := "applies only to principal and remains fixed", quote := "Interest will be calculated only on" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.3», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "waive interest penalty charges or administrative costs", refs := [⟨UsLaw.Cfr.T17.«s143.3», "c/1", some 3⟩, ⟨UsLaw.Cfr.T17.«s143.3», "c/2", some 4⟩, ⟨UsLaw.Cfr.T17.«s143.3», "c/3", some 5⟩], quote := "Commission may waive in whole or" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.3», "c/1", some 3⟩, rules := [{ kind := .other, who := "debtor", what := "unable to pay significant sum reasonably", refs := [⟨UsLaw.Cfr.T17.«s143.3», "c", some 2⟩], quote := "debtor is unable to pay any" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.3», "c/2", some 4⟩, rules := [{ kind := .other, who := "collection", what := "collection jeopardizes collection of claim principal", refs := [⟨UsLaw.Cfr.T17.«s143.3», "c", some 2⟩], quote := "Collection of interest or penalty charges" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.3», "c/3", some 5⟩, rules := [{ kind := .other, who := "waiver", what := "waiver is in best interests of United States", refs := [⟨UsLaw.Cfr.T17.«s143.3», "c", some 2⟩], quote := "It is in the best interests" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s143_4 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s143.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s143.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "collect claims by administrative offset whenever feasible", quote := "Commission will collect claims under this" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "notify debtor in writing of intent to offset", exc := ["debtor agrees to repayment"], refs := [⟨UsLaw.Usc.T31.«s3716», "a", some 0⟩], quote := "Commission will notify the debtor in" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.4», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "seek to coordinate administrative offset with agencies", quote := "Commission will seek to coordinate administrative" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s143_5 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s143.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s143.5», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.5», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "settle claims by compromise at less than principal", cond := ["debtor unable to pay within reasonable time"], amt := "<= $100000", quote := "Commission may settle claims not exceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.5», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "settle claims by compromise at less than principal", cond := ["government unable to enforce collection reasonably"], amt := "<= $100000", quote := "Commission may settle claims not exceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.5», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "settle claims by compromise at less than principal", cond := ["cost of full collection not justified"], amt := "<= $100000", quote := "Commission may settle claims not exceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.5», "d", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "settle claims by compromise at less than principal", cond := ["enforcement policy served by compromise"], amt := "<= $100000", quote := "Commission may settle claims not exceeding" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s143_6 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s143.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s143.6», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "refer uncollectible or non-suspendable claims to Justice Department", quote := "Claims that cannot be collected by" }] }],
+    worded := [none] }
+
+noncomputable def c_s143_7 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s143.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s143.7», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "delegate debt collection authority to Executive Director", refs := [⟨UsLaw.Cfr.T31.«s285.11», "", none⟩], quote := "Commission hereby delegates, until such time" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.7», "b", some 1⟩, rules := [{ kind := .procedure, who := "Executive Director", what := "obtain General Counsel and Enforcement concurrences for compromises", refs := [⟨UsLaw.Cfr.T17.«s143.7», "a", some 0⟩], quote := "Delegated waivers or compromise under this" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s143_8 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s143.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s143.8», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "publish notice of annual inflation adjustments", refs := [⟨UsLaw.Cfr.T17.«s143.8», "b", some 1⟩], quote := "Commission will publish notice of these" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.8», "b", some 1⟩, rules := [{ kind := .effect, who := "civil monetary penalty maximums", what := "2025 inflation-adjusted maximum amounts apply", when := "assessed after January 15 2025", refs := [⟨UsLaw.Cfr.T17.«s143.8», "b/1", some 2⟩, ⟨UsLaw.Cfr.T17.«s143.8», "b/2", some 3⟩], quote := "maximum amount of each civil monetary" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.8», "b/1", some 2⟩, rules := [{ kind := .penalty, who := "non-manipulation violator", what := "civil monetary penalty amounts as tabulated", refs := [⟨UsLaw.Usc.T7.«s9», "", none⟩, ⟨UsLaw.Usc.T7.«s13a», "", none⟩, ⟨UsLaw.Usc.T7.«s13a–1», "", none⟩], quote := "For violations other than manipulation or" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s143.8», "b/2", some 3⟩, rules := [{ kind := .penalty, who := "manipulation violator", what := "civil monetary penalty amounts as tabulated", refs := [⟨UsLaw.Usc.T7.«s9», "", none⟩, ⟨UsLaw.Usc.T7.«s13a», "", none⟩, ⟨UsLaw.Usc.T7.«s13a–1», "", none⟩], quote := "For manipulation or attempted manipulation violations" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s143_9 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s143.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s143.9», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "initiate administrative wage garnishment proceedings", refs := [⟨UsLaw.Cfr.T31.«s285.11», "", none⟩], quote := "Commission, or another federal agency collecting" }] }],
+    worded := [none] }
+
+noncomputable def c_s144_0 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s144.0»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s144.0», "a", some 0⟩, rules := [{ kind := .purpose, who := "Commission", what := "establish procedures for responding to court demands", quote := "regulations in this part set forth" },
+        { kind := .definition, who := "Employee", what := "members and employees of the Commission", quote := "Employee as used in this part" },
+        { kind := .definition, who := "Demand", what := "subpoena order or demand excluding Rule 34 requests", quote := "Demand as used in this part" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s144.0», "b", some 1⟩, rules := [{ kind := .exemption, who := "disclosure of information", what := "part does not affect FOIA Privacy or Sunshine Acts", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩, ⟨UsLaw.Usc.T5.«s552b», "", none⟩], quote := "Nothing in this part affects disclosure" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s144.0», "c", some 2⟩, rules := [{ kind := .effect, who := "part 144", what := "creates no enforceable right or benefit against Commission", quote := "not intended to, does not, and" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s144_1 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s144.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s144.1», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Commission", what := "accept service of demands directed to Commission", refs := [⟨UsLaw.Cfr.T17.«s144.1», "e", some 4⟩], quote := "Secretary of the Commission is the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s144.1», "b", some 1⟩, rules := [{ kind := .procedure, who := "demand server", what := "address demand to Secretary at headquarters", refs := [⟨UsLaw.Cfr.T17.«s144.1», "a", some 0⟩], quote := "Any such demand must be addressed" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s144.1», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission employee", what := "decline service of demand unless directed otherwise", refs := [⟨UsLaw.Cfr.T17.«s144.1», "a", some 0⟩], quote := "employee shall respectfully decline to accept" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s144.1», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Commission", what := "advise General Counsel of served demand", refs := [⟨UsLaw.Cfr.T17.«s144.1», "a", some 0⟩], quote := "Secretary shall promptly advise the General" },
+        { kind := .duty, who := "General Counsel", what := "advise Commission regarding served demand", refs := [⟨UsLaw.Cfr.T17.«s144.1», "d", some 3⟩], quote := "General Counsel shall thereafter advise" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s144.1», "e", some 4⟩, rules := [{ kind := .procedure, who := "demand server", what := "serve registration demand upon National Futures Association", refs := [⟨UsLaw.Cfr.T17.«s144.1», "a", some 0⟩], quote := "demand for information contained in the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s144_2 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s144.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s144.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission employee", what := "advise General Counsel promptly when served with demand", quote := "employee of the Commission who is" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s144.2», "b", some 1⟩, rules := [{ kind := .duty, who := "former Commission employee", what := "advise General Counsel promptly when served with demand", quote := "former employee of the Commission who" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s144.2», "c", some 2⟩, rules := [{ kind := .duty, who := "General Counsel", what := "advise Commission concerning served employee demand", refs := [⟨UsLaw.Cfr.T17.«s144.2», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s144.2», "b", some 1⟩], quote := "General Counsel shall advise the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s144_3 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s144.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s144.3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Commission employee", what := "testify regarding Commission business in nonparty proceedings", exc := ["authorized by Commission"], quote := "employee of the Commission shall not" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s144.3», "b", some 1⟩, rules := [{ kind := .prohibition, who := "employee or former employee", what := "testify on non-public Commission business", exc := ["authorized by Commission"], quote := "shall not testify concerning non-public" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s144_4 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s144.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s144.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Commission employee", what := "disclose records or information without authorization", exc := ["demand solely for public records"], quote := "No employee of the Commission shall" },
+        { kind := .prohibition, who := "Commission employee", what := "produce confidential Commission material in litigation without authorization", quote := "no employee may produce any confidential" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s144.4», "b", some 1⟩, rules := [{ kind := .prohibition, who := "former Commission employee", what := "disclose official records without Commission authorization", quote := "No former employee of the Commission" },
+        { kind := .prohibition, who := "former Commission employee", what := "produce confidential material in litigation without authorization", quote := "No former employee may in any" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s144_5 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s144.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s144.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "party seeking testimony", what := "submit affidavit or signed statement to General Counsel", quote := "affidavit or, if that is not" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s144.5», "b", some 1⟩, rules := [{ kind := .procedure, who := "designated Commission attorney", what := "appear and request stay of demand pending instructions", refs := [⟨UsLaw.Cfr.T17.«s144.5», "a", some 0⟩], quote := "Commission attorney shall be designated by" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s144.5», "c", some 2⟩, rules := [{ kind := .duty, who := "employee or former employee", what := "decline compliance if stay is denied", refs := [⟨UsLaw.Cfr.T17.«s144.5», "b", some 1⟩], quote := "respectfully decline to comply with the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s144_6 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s144.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s144.6», "", none⟩, rules := [{ kind := .effect, who := "fee provisions", what := "apply § 145.8 fees to part 144 document production", refs := [⟨UsLaw.Cfr.T17.«s145.8», "", none⟩], quote := "provisions of § 145.8 of these" }] }],
+    worded := [none] }
+
+noncomputable def c_s145_0 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s145.0»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s145.0», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.0», "a", some 0⟩, rules := [{ kind := .definition, who := "FOIA Compliance Staff", what := "staff assigned to respond to FOIA requests", quote := "FOIA Compliance Staff—refers to the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.0», "b", some 1⟩, rules := [{ kind := .definition, who := "Public records", what := "records available upon request under regulations and appendix A", refs := [⟨UsLaw.Cfr.T17.«s145.1», "", none⟩, ⟨UsLaw.Cfr.T17.«s145.2», "", none⟩], quote := "Public records—in addition to the records" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.0», "c", some 2⟩, rules := [{ kind := .definition, who := "Nonpublic records", what := "records not identified as public records", refs := [⟨UsLaw.Cfr.T17.«s145.1», "", none⟩, ⟨UsLaw.Cfr.T17.«s145.2», "", none⟩, ⟨UsLaw.Cfr.T17.«s145.7», "", none⟩], quote := "Nonpublic records—are records not identified" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.0», "d", some 3⟩, rules := [{ kind := .definition, who := "Record", what := "information maintained by Commission excluding personal convenience items", quote := "Record—is any information or agency" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s145_1 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s145.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s145.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.1», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "publish central and field organization in Federal Register", exc := ["§ 145.5 nonpublic matters apply"], refs := [⟨UsLaw.Cfr.T17.«s145.5», "", none⟩], quote := "materials shall be published in the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.1», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "publish course and method of functions in Federal Register", exc := ["§ 145.5 nonpublic matters apply"], refs := [⟨UsLaw.Cfr.T17.«s145.5», "", none⟩], quote := "Statements of the general course and" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.1», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "publish procedural rules and form descriptions in Federal Register", exc := ["§ 145.5 nonpublic matters apply"], refs := [⟨UsLaw.Cfr.T17.«s145.5», "", none⟩], quote := "Rules of procedure, descriptions of forms" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.1», "d", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "publish substantive rules and policy interpretations in Federal Register", exc := ["§ 145.5 nonpublic matters apply"], refs := [⟨UsLaw.Cfr.T17.«s145.5», "", none⟩], quote := "Substantive rules of general applicability adopted" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.1», "e", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "publish amendments revisions or repeals in Federal Register", exc := ["§ 145.5 nonpublic matters apply"], refs := [⟨UsLaw.Cfr.T17.«s145.5», "", none⟩, ⟨UsLaw.Cfr.T17.«s145.1», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s145.1», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s145.1», "c", some 2⟩, ⟨UsLaw.Cfr.T17.«s145.1», "d", some 3⟩], quote := "Each amendment, revision, or repeal" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s145_2 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s145.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s145.2», "", none⟩, rules := [{ kind := .effect, who := "public", what := "specified materials are available for public inspection and copying", exc := ["provided in § 145.5"], scope := "Commission's Public Reading Room and regional offices", refs := [⟨UsLaw.Cfr.T17.«s145.5», "", none⟩, ⟨UsLaw.Cfr.T17.«s145.2», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s145.2», "b", some 4⟩, ⟨UsLaw.Cfr.T17.«s145.2», "c", some 5⟩, ⟨UsLaw.Cfr.T17.«s145.2», "d", some 6⟩, ⟨UsLaw.Cfr.T17.«s145.2», "e", some 7⟩, ⟨UsLaw.Cfr.T17.«s145.2», "f", some 8⟩], quote := "the following materials are available for public" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.2», "a", some 0⟩, rules := [{ kind := .effect, who := "public", what := "guide for requesting records or publicly available information is available", refs := [⟨UsLaw.Cfr.T17.«s145.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T17.«s145.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T17.«s145.2», "a/3", some 3⟩], quote := "A guide for requesting records or" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "public", what := "index of all publicly available information is available", quote := "An index of all publicly available" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "public", what := "description of major information and record locator systems is available", quote := "description of major information and record" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.2», "a/3", some 3⟩, rules := [{ kind := .effect, who := "public", what := "guidance for obtaining public information from the Commission is available", quote := "Guidance for obtaining various types and" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.2», "b", some 4⟩, rules := [{ kind := .effect, who := "public", what := "final opinions and orders of the Commission are available", quote := "Final opinions and orders of the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.2», "c", some 5⟩, rules := [{ kind := .effect, who := "public", what := "adopted statements of policy and interpretations not in Federal Register are available", quote := "Statements of policy and interpretations which have" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.2», "d", some 6⟩, rules := [{ kind := .effect, who := "public", what := "released FOIA records anticipated to be subject to additional requests are available", quote := "Records released in response to FOIA" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.2», "e", some 7⟩, rules := [{ kind := .effect, who := "public", what := "administrative manuals and instructions that affect the public are available", quote := "Administrative manuals and instructions that affect" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.2», "f", some 8⟩, rules := [{ kind := .effect, who := "public", what := "indices providing identifying information as to materials are available", refs := [⟨UsLaw.Cfr.T17.«s145.2», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s145.2», "b", some 4⟩, ⟨UsLaw.Cfr.T17.«s145.2», "c", some 5⟩, ⟨UsLaw.Cfr.T17.«s145.2», "d", some 6⟩, ⟨UsLaw.Cfr.T17.«s145.2», "e", some 7⟩], quote := "Indices providing identifying information to the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s145_4 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s145.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s145.4», "a", some 0⟩, rules := [{ kind := .permission, who := "Commission", what := "delete identifying details from public records", cond := ["required to prevent clearly unwarranted privacy invasion"], refs := [⟨UsLaw.Cfr.T17.«s145.0», "b", some 1⟩], quote := "Commission may delete identifying details when" },
+        { kind := .duty, who := "Commission", what := "explain justification for deletion fully in writing", when := "deleting identifying details under this paragraph", quote := "Commission shall explain the justification for" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.4», "b", some 1⟩, rules := [{ kind := .permission, who := "Commission", what := "make certain nonpublic records available in abridged or summary form", refs := [⟨UsLaw.Cfr.T17.«s145.0», "c", some 2⟩], quote := "may, as authorized by the Commission," }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s145_5 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s145.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "withhold information in nonpublic records", cond := ["foresee harm to protected exemption or prohibited by law"], refs := [⟨UsLaw.Cfr.T17.«s145.0», "c", some 2⟩, ⟨UsLaw.Cfr.T17.«s145.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T17.«s145.5», "b", some 2⟩, ⟨UsLaw.Cfr.T17.«s145.5», "c", some 3⟩, ⟨UsLaw.Cfr.T17.«s145.5», "d", some 6⟩, ⟨UsLaw.Cfr.T17.«s145.5», "e", some 21⟩, ⟨UsLaw.Cfr.T17.«s145.5», "f", some 22⟩, ⟨UsLaw.Cfr.T17.«s145.5», "g", some 26⟩, ⟨UsLaw.Cfr.T17.«s145.5», "h", some 33⟩, ⟨UsLaw.Cfr.T17.«s145.5», "h/2/i", some 36⟩], quote := "Commission shall withhold information in “nonpublic" },
+        { kind := .duty, who := "Commission", what := "consider whether partial disclosure of information is possible", when := "full disclosure is not possible", quote := "Commission shall consider whether partial disclosure" },
+        { kind := .duty, who := "Commission", what := "take reasonable steps to segregate and release nonexempt information", cond := ["portions do not fall within exemption"], refs := [⟨UsLaw.Cfr.T17.«s145.7», "", none⟩, ⟨UsLaw.Cfr.T17.«s145.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T17.«s145.5», "b", some 2⟩, ⟨UsLaw.Cfr.T17.«s145.5», "c", some 3⟩, ⟨UsLaw.Cfr.T17.«s145.5», "d", some 6⟩, ⟨UsLaw.Cfr.T17.«s145.5», "e", some 21⟩, ⟨UsLaw.Cfr.T17.«s145.5», "f", some 22⟩, ⟨UsLaw.Cfr.T17.«s145.5», "g", some 26⟩, ⟨UsLaw.Cfr.T17.«s145.5», "h", some 33⟩, ⟨UsLaw.Cfr.T17.«s145.5», "h/2/i", some 36⟩], quote := "Commission shall take reasonable steps necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "a/1", some 1⟩, rules := [{ kind := .definition, who := "exemption", what := "classified defense or foreign policy secret authorized by executive order", quote := "Specifically authorized under criteria established by" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "b", some 2⟩, rules := [{ kind := .definition, who := "exemption", what := "related solely to internal personnel rules and practices", quote := "Related solely to the internal personnel" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "c", some 3⟩, rules := [{ kind := .definition, who := "exemption", what := "specifically exempted from disclosure by statute", refs := [⟨UsLaw.Cfr.T17.«s145.5», "c/1", some 4⟩, ⟨UsLaw.Cfr.T17.«s145.5», "c/2", some 5⟩], quote := "Specifically exempted from disclosure by statute," }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "c/1", some 4⟩, rules := [{ kind := .definition, who := "exemption", what := "data disclosing business transactions, market positions, trade secrets, customer names", quote := "Data and information which would separately" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "c/2", some 5⟩, rules := [{ kind := .definition, who := "exemption", what := "data concerning or obtained in connection with pending investigation", quote := "Any data or information concerning or" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "d", some 6⟩, rules := [{ kind := .definition, who := "exemption", what := "privileged or confidential trade secrets and commercial or financial information", refs := [⟨UsLaw.Cfr.T17.«s145.5», "d/1/i", some 8⟩, ⟨UsLaw.Cfr.T17.«s145.5», "d/1/ii", some 9⟩, ⟨UsLaw.Cfr.T17.«s145.5», "d/1/iii", some 10⟩, ⟨UsLaw.Cfr.T17.«s145.5», "d/1/iv", some 11⟩, ⟨UsLaw.Cfr.T17.«s145.5», "d/1/v", some 12⟩, ⟨UsLaw.Cfr.T17.«s145.5», "d/1/vi", some 13⟩, ⟨UsLaw.Cfr.T17.«s145.5», "d/1/vii", some 14⟩, ⟨UsLaw.Cfr.T17.«s145.5», "d/1/viii", some 15⟩, ⟨UsLaw.Cfr.T17.«s145.5», "d/2", some 19⟩, ⟨UsLaw.Cfr.T17.«s145.5», "d/3", some 20⟩], quote := "Trade secrets and commercial or financial" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "d/1/i", some 8⟩, rules := [{ kind := .definition, who := "exemption", what := "grain stock reports required pursuant to 17 CFR 1.44", refs := [⟨UsLaw.Cfr.T17.«s1.44», "", none⟩], quote := "Reports of stocks of grain, such" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "d/1/ii", some 9⟩, rules := [{ kind := .definition, who := "exemption", what := "reporting trader statements on Form 40 under 17 CFR 18.04", refs := [⟨UsLaw.Cfr.T17.«s18.04», "", none⟩], quote := "Statements of reporting traders on Form" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "d/1/iii", some 10⟩, rules := [{ kind := .definition, who := "exemption", what := "statements concerning special calls filed pursuant to 17 CFR part 21", quote := "Statements concerning special calls on positions" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "d/1/iv", some 11⟩, rules := [{ kind := .definition, who := "exemption", what := "special account identification on Form 102 under 17 CFR 17.01", refs := [⟨UsLaw.Cfr.T17.«s17.01», "", none⟩], quote := "Statements concerning identification of special accounts" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "d/1/v", some 12⟩, rules := [{ kind := .definition, who := "exemption", what := "reports required under parts 15 through 21 of this chapter", quote := "Reports required to be filed pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "d/1/vi", some 13⟩, rules := [{ kind := .definition, who := "exemption", what := "large trader option position reports under part 16 of this chapter", quote := "Reports concerning option positions of large" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "d/1/vii", some 14⟩, rules := [{ kind := .definition, who := "exemption", what := "Form 188", quote := "Form 188; and" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "d/1/viii", some 15⟩, rules := [{ kind := .definition, who := "exemption", what := "specified financial reports and statements", exc := ["specified in 17 CFR 1.10(g)(2) or 31.13(m)"], refs := [⟨UsLaw.Cfr.T17.«s1.10», "", none⟩, ⟨UsLaw.Cfr.T17.«s1.10», "g/2", some 69⟩, ⟨UsLaw.Cfr.T17.«s1.10», "h", some 75⟩, ⟨UsLaw.Cfr.T17.«s1.16», "c/5", some 18⟩, ⟨UsLaw.Cfr.T17.«s1.17», "c/6", some 137⟩, ⟨UsLaw.Cfr.T17.«s31.13», "", none⟩, ⟨UsLaw.Cfr.T17.«s31.13», "m", some 42⟩, ⟨UsLaw.Cfr.T17.«s145.5», "h", some 33⟩], quote := "The following reports and statements that" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "d/1/viii/A/1", some 17⟩, rules := [{ kind := .definition, who := "exemption", what := "specified portions of Form CPO-PQR under 17 CFR 4.27", refs := [⟨UsLaw.Cfr.T17.«s4.27», "", none⟩], quote := "The following portions of Form CPO-PQR" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "d/1/viii/A/2", some 18⟩, rules := [{ kind := .definition, who := "exemption", what := "specified portions of Form CTA-PR under 17 CFR 4.27", refs := [⟨UsLaw.Cfr.T17.«s4.27», "", none⟩], quote := "The following portions of Form CTA-PR" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "d/2", some 19⟩, rules := [{ kind := .definition, who := "exemption", what := "information arising out of or in connection with examination or investigation", quote := "Information contained in reports, summaries, analyses," }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "d/3", some 20⟩, rules := [{ kind := .definition, who := "exemption", what := "information granted confidential treatment under § 145.9", refs := [⟨UsLaw.Cfr.T17.«s145.9», "", none⟩], quote := "Information for which confidential treatment has" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "e", some 21⟩, rules := [{ kind := .definition, who := "exemption", what := "privileged inter-agency or intra-agency memoranda or letters", exc := ["deliberative process privilege for records 25 years or older"], refs := [⟨UsLaw.Usc.T5.«s552», "b/5", some 128⟩], quote := "Inter-agency or intra-agency memoranda or letters," }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "f", some 22⟩, rules := [{ kind := .definition, who := "exemption", what := "personnel, medical, or similar files invading personal privacy", refs := [⟨UsLaw.Cfr.T17.«s145.5», "f/1", some 23⟩, ⟨UsLaw.Cfr.T17.«s145.5», "f/2", some 24⟩, ⟨UsLaw.Cfr.T17.«s145.5», "f/3", some 25⟩], quote := "Personnel files, medical files and similar" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "f/1", some 23⟩, rules := [{ kind := .definition, who := "exemption", what := "files concerning employees of the Commission", quote := "Files concerning employees of the Commission;" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "f/2", some 24⟩, rules := [{ kind := .definition, who := "exemption", what := "files concerning regulated persons, applications, and biographical supplements", quote := "Files concerning persons subject to regulation" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "f/3", some 25⟩, rules := [{ kind := .definition, who := "exemption", what := "files with confidential treatment granted under § 145.9", refs := [⟨UsLaw.Cfr.T17.«s145.9», "", none⟩], quote := "Files concerning information for which confidential" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "g", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "g/1", some 27⟩, rules := [{ kind := .definition, who := "exemption", what := "law enforcement records expected to interfere with enforcement activities", quote := "Could reasonably be expected to interfere" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "g/2", some 28⟩, rules := [{ kind := .definition, who := "exemption", what := "law enforcement records that would deprive fair trial or impartial adjudication", quote := "Would deprive a person of a" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "g/3", some 29⟩, rules := [{ kind := .definition, who := "exemption", what := "law enforcement records expected to constitute unwarranted privacy invasion", quote := "Could reasonably be expected to constitute" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "g/4", some 30⟩, rules := [{ kind := .definition, who := "exemption", what := "law enforcement records expected to disclose confidential source identity", quote := "Could reasonably be expected to disclose" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "g/5", some 31⟩, rules := [{ kind := .definition, who := "exemption", what := "law enforcement records disclosing techniques, procedures, or guidelines risking circumvention", quote := "Would disclose techniques or procedures or" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "g/6", some 32⟩, rules := [{ kind := .definition, who := "exemption", what := "law enforcement records expected to endanger life or physical safety", quote := "Could reasonably be expected to endanger" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "h", some 33⟩, rules := [{ kind := .definition, who := "exemption", what := "financial institution examination, operating, or condition reports", exc := ["specified in 17 CFR 1.10(g)(2) and 31.13(m)"], refs := [⟨UsLaw.Cfr.T17.«s1.10», "", none⟩, ⟨UsLaw.Cfr.T17.«s1.10», "g/2", some 69⟩, ⟨UsLaw.Cfr.T17.«s1.10», "h", some 75⟩, ⟨UsLaw.Cfr.T17.«s1.16», "c/5", some 18⟩, ⟨UsLaw.Cfr.T17.«s1.17», "c/6", some 137⟩, ⟨UsLaw.Cfr.T17.«s31.13», "", none⟩, ⟨UsLaw.Cfr.T17.«s31.13», "m", some 42⟩, ⟨UsLaw.Cfr.T17.«s145.5», "d/1/viii", some 15⟩], quote := "Contained in or related to examinations," }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "h/1", some 34⟩, rules := [{ kind := .definition, who := "exemption", what := "specified portions of Form CPO-PQR under 17 CFR 4.27", refs := [⟨UsLaw.Cfr.T17.«s4.27», "", none⟩], quote := "The following portions of Form CPO-PQR" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "h/2", some 35⟩, rules := [{ kind := .definition, who := "exemption", what := "specified portions of Form CTA-PR under 17 CFR 4.27", refs := [⟨UsLaw.Cfr.T17.«s4.27», "", none⟩], quote := "The following portions of Form CTA-PR" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.5», "h/2/i", some 36⟩, rules := [{ kind := .definition, who := "exemption", what := "geological and geophysical information and data, including maps, concerning wells", quote := "Geological and geophysical information and data," }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
+
+noncomputable def c_s145_6 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s145.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s145.6», "a", some 0⟩, rules := [{ kind := .procedure, who := "requester", what := "submit non-public record requests in writing or electronically to OGC", quote := "All requests for non-public records shall" },
+        { kind := .procedure, who := "requester", what := "send regional public records requests to the applicable regional office", refs := [⟨UsLaw.Cfr.T17.«s145.2», "", none⟩], quote := "Requests for public records directed to" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.6», "b/1", some 2⟩, rules := [{ kind := .effect, who := "public", what := "publicly available portions of specified registration forms are available", scope := "National Futures Association", quote := "will be available for public inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.6», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.6», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.6», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.6», "b/2/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.6», "b/2/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.6», "b/2/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.6», "b/2/vi", some 9⟩, rules := [{ kind := .effect, who := "public", what := "specified fingerprint cards and attachments are not available for inspection", exc := ["disclosure required under FOIA"], refs := [⟨UsLaw.Cfr.T17.«s145.6», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T17.«s145.6», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T17.«s145.6», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T17.«s145.6», "b/2/iv", some 7⟩, ⟨UsLaw.Cfr.T17.«s145.6», "b/2/v", some 8⟩], quote := "generally will not be available for" },
+        { kind := .duty, who := "compliance staff", what := "decide access requests in accordance with §§ 145.7 and 145.9", when := "fingerprint cards or supplementary attachments on file", refs := [⟨UsLaw.Cfr.T17.«s145.7», "", none⟩, ⟨UsLaw.Cfr.T17.«s145.9», "", none⟩], quote := "compliance staff will decide any request" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s145_7 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s145.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "", none⟩, rules := [{ kind := .duty, who := "requester", what := "specify preferred form or format of the response", quote := "shall specify the preferred form or" },
+        { kind := .duty, who := "Commission", what := "accommodate requesters if record is readily available in format", cond := ["record is readily available in format"], quote := "will accommodate requesters as to form" },
+        { kind := .duty, who := "Commission", what := "respond in form or format most accessible to Commission", when := "requesters do not specify the form", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "obtain information concerning available public records", refs := [⟨UsLaw.Cfr.T17.«s145.2», "", none⟩, ⟨UsLaw.Cfr.T17.«s145.6», "", none⟩], quote := "may be obtained in person, by" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "b", some 1⟩, rules := [{ kind := .duty, who := "requester", what := "submit written request addressed to General Counsel marked FOIA Request", exc := ["provided in paragraph (a)"], refs := [⟨UsLaw.Cfr.T17.«s145.7», "a", some 0⟩], quote := "all requests for records maintained by" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "c", some 2⟩, rules := [{ kind := .procedure, who := "person", what := "promptly forward misdirected written request to Office of General Counsel", quote := "should be promptly forwarded to the" },
+        { kind := .effect, who := "misdirected request", what := "considered received only when actually received by Office of General Counsel", quote := "will be considered to have been" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "d", some 3⟩, rules := [{ kind := .duty, who := "requester", what := "reasonably describe records sought with sufficient specificity to locate them", refs := [⟨UsLaw.Cfr.T17.«s145.7», "b", some 1⟩], quote := "shall reasonably describe the records sought" },
+        { kind := .permission, who := "Commission staff", what := "communicate with requester to reduce burden and minimize fees", quote := "staff may communicate with the requester" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "e", some 4⟩, rules := [{ kind := .duty, who := "requester", what := "identify commercial, educational, noncommercial scientific, or news media category", cond := ["one of these categories is applicable"], quote := "requesters shall reasonable identify themselves as" },
+        { kind := .duty, who := "requester", what := "describe use to which records will be put", quote := "requester shall describe the use to" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "f", some 5⟩, rules := [{ kind := .effect, who := "response", what := "encompass all nonpublic records responsive in existence on receipt date", refs := [⟨UsLaw.Cfr.T17.«s145.7», "f", some 5⟩], quote := "will encompass all nonpublic records identifiable" },
+        { kind := .exemption, who := "Commission", what := "need not create new record in response to FOIA request", quote := "need not create a new record" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "g", some 6⟩, rules := [{ kind := .duty, who := "requester", what := "agree to pay all fees or limit fees to stated amount", refs := [⟨UsLaw.Cfr.T17.«s145.7», "b", some 1⟩], quote := "must indicate the requester's agreement to" },
+        { kind := .prohibition, who := "Commission", what := "do work that will result in fees beyond stated amount", cond := ["requester states fee limitation"], quote := "no work will be done that" },
+        { kind := .duty, who := "requester", what := "show waiver or reduction would be in public interest", cond := ["seeking waiver or reduction of fees"], refs := [⟨UsLaw.Cfr.T17.«s145.7», "b", some 1⟩], quote := "must show that such a waiver" },
+        { kind := .duty, who := "Commission staff", what := "decline to process request until previous unpaid fees paid", cond := ["requester has not paid fees from previous request"], refs := [⟨UsLaw.Cfr.T17.«s145.7», "b", some 1⟩], quote := "staff will decline to process the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "h/1", some 8⟩, rules := [{ kind := .duty, who := "FOIA compliance staff", what := "forward request to divisions or offices likely to maintain records", refs := [⟨UsLaw.Cfr.T17.«s145.0», "c", some 2⟩], quote := "staff of the Commission will forward" },
+        { kind := .duty, who := "FOIA compliance staff", what := "determine whether to comply with request in consultation with office", cond := ["responsive record is located"], quote := "will, in consultation with the Commission" },
+        { kind := .power, who := "FOIA compliance staff", what := "determine whether to comply with portion before considering remainder", quote := "may, in their discretion, determine whether" },
+        { kind := .duty, who := "FOIA compliance staff", what := "inform requester of availability of FOIA Public Liaison", quote := "will inform the requester of the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "h/2", some 9⟩, rules := [{ kind := .duty, who := "FOIA compliance staff", what := "notify requester of denial citing exemptions or provisions of law", cond := ["determined to deny in whole or part"], quote := "will notify the requester of the" },
+        { kind := .procedure, who := "FOIA compliance staff", what := "describe general categories of documents withheld under applicable exemptions", quote := "should describe in general terms what" },
+        { kind := .duty, who := "FOIA compliance staff", what := "include statement of right to seek dispute resolution services", quote := "response will include a statement notifying" },
+        { kind := .exemption, who := "FOIA compliance staff", what := "provide requester with inventory of exempt documents", when := "denying initial request for records", quote := "is not required to provide the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "h/3", some 10⟩, rules := [{ kind := .duty, who := "FOIA compliance staff", what := "issue initial determination within twenty business days after receipt", quote := "will issue an initial determination with" },
+        { kind := .permission, who := "FOIA compliance staff", what := "extend time limit by written notice to requester", cond := ["unusual circumstances"], quote := "time limit may be extended by" },
+        { kind := .duty, who := "FOIA compliance staff", what := "provide opportunity to modify request or arrange alternative time period", when := "extension exceeds ten business days", quote := "will provide the requester with an" },
+        { kind := .duty, who := "FOIA compliance staff", what := "notify requester of right to dispute resolution from OGIS", quote := "will notify the requester of the" },
+        { kind := .definition, who := "unusual circumstances", what := "need to search field facilities, examine voluminous records, or consult", refs := [⟨UsLaw.Cfr.T17.«s145.7», "h/3/i", some 11⟩, ⟨UsLaw.Cfr.T17.«s145.7», "h/3/ii", some 12⟩, ⟨UsLaw.Cfr.T17.«s145.7», "h/3/iii", some 13⟩, ⟨UsLaw.Cfr.T17.«s145.7», "h/3/iv", some 14⟩, ⟨UsLaw.Cfr.T17.«s145.7», "h/3/v", some 15⟩, ⟨UsLaw.Cfr.T17.«s145.7», "h/3/vi", some 16⟩], quote := "“unusual circumstances” means, but only to" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "h/3/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "h/3/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "h/3/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "h/3/iv", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "h/3/v", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "h/3/vi", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/1", some 18⟩, rules := [{ kind := .right, who := "person", what := "file application for review", when := "notified that request denied in whole or part", refs := [⟨UsLaw.Cfr.T17.«s145.7», "g", some 6⟩], quote := "may file an application for review" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/2", some 19⟩, rules := [{ kind := .procedure, who := "applicant", what := "ensure application for review received by General Counsel within 90 days", when := "within 90 days of denial date", refs := [⟨UsLaw.Cfr.T17.«s145.7», "i/2", some 19⟩], quote := "must be received by the Office" },
+        { kind := .duty, who := "requester", what := "serve copy of appeal on submitter of information", cond := ["appeal involves confidential treatment under § 145.9(e)"], refs := [⟨UsLaw.Cfr.T17.«s145.9», "e", some 27⟩], quote := "requester must also serve a copy" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/3", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "attach copy of all relevant correspondence to application for review", quote := "applicant must attach to the application" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/4", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "state facts and cite legal or other authorities", quote := "application for review shall state such" },
+        { kind := .permission, who := "applicant", what := "include description of general public benefit from disclosure", quote := "application may, in addition, include a" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/5", some 22⟩, rules := [{ kind := .right, who := "submitter", what := "respond in writing to appeal within 10 business days", cond := ["information subject to confidential treatment petition"], refs := [⟨UsLaw.Cfr.T17.«s145.9», "", none⟩], quote := "shall have an opportunity to respond" },
+        { kind := .duty, who := "submitter", what := "send response to General Counsel and copies to requester", refs := [⟨UsLaw.Cfr.T17.«s145.7», "i/5", some 22⟩], quote := "Any response shall be sent to" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/6", some 23⟩, rules := [{ kind := .power, who := "General Counsel", what := "consider all appeals from initial determinations", quote := "have the authority to consider all" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/6/i", some 24⟩, rules := [{ kind := .power, who := "General Counsel", what := "affirm or reverse initial determination in whole or part", refs := [⟨UsLaw.Cfr.T17.«s145.7», "i/6", some 23⟩], quote := "Determine either to affirm or to" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/6/ii", some 25⟩, rules := [{ kind := .power, who := "General Counsel", what := "disclose record even if exempt if good cause appears", refs := [⟨UsLaw.Cfr.T17.«s145.7», "i/6", some 23⟩], quote := "Determine to disclose a record, even" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/6/iii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/6/iii/A", some 27⟩, rules := [{ kind := .power, who := "General Counsel", what := "remand matter to staff to correct initial processing deficiency", refs := [⟨UsLaw.Cfr.T17.«s145.7», "i/6", some 23⟩], quote := "To correct a deficiency in the" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/6/iii/B", some 28⟩, rules := [{ kind := .power, who := "General Counsel", what := "remand matter to staff when investigation claimed exempt closed", refs := [⟨UsLaw.Cfr.T17.«s145.7», "i/6", some 23⟩, ⟨UsLaw.Usc.T7.«s12», "a", some 0⟩], quote := "When an investigation as to which" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/6/iv", some 29⟩, rules := [{ kind := .power, who := "General Counsel", what := "refer matter to Commission for decision", refs := [⟨UsLaw.Cfr.T17.«s145.7», "i/6", some 23⟩], quote := "Refer the matter to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/7", some 30⟩, rules := [{ kind := .duty, who := "Office of the General Counsel", what := "advise requester in writing that records will be available", cond := ["initial denial of request is reversed"], refs := [⟨UsLaw.Cfr.T17.«s145.7», "i/7", some 30⟩], quote := "advise the requester that the records" },
+        { kind := .duty, who := "Office of the General Counsel", what := "notify requester in writing of reasons, mediation, and judicial review", cond := ["denial affirmed in whole or part"], refs := [⟨UsLaw.Cfr.T17.«s145.7», "i/7/i", some 31⟩, ⟨UsLaw.Cfr.T17.«s145.7», "i/7/ii", some 32⟩, ⟨UsLaw.Cfr.T17.«s145.7», "i/7/iii", some 33⟩], quote := "person who requested the information shall" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/7/i", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/7/ii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "i/7/iii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s145.7», "j", some 34⟩, rules := [{ kind := .permission, who := "FOIA compliance staff", what := "give request expedited processing if requester demonstrates compelling need", quote := "request may be given expedited processing" },
+        { kind := .definition, who := "compelling need", what := "imminent threat to life/safety or urgency to inform public", quote := "“compelling need” means: That a failure" },
+        { kind := .duty, who := "requester", what := "demonstrate compelling need by submitting certified statement", cond := ["seeking expedited processing"], refs := [⟨UsLaw.Cfr.T17.«s145.7», "j", some 34⟩], quote := "must demonstrate a compelling need by" },
+        { kind := .duty, who := "FOIA compliance staff", what := "determine expedited processing and notify requester within ten days", when := "within ten days after request date", refs := [⟨UsLaw.Cfr.T17.«s145.7», "j", some 34⟩], quote := "will determine whether to provide expedited" },
+        { kind := .right, who := "requester", what := "appeal denial to General Counsel within ten days", cond := ["request for expedited processing is denied"], when := "within ten days of denial date", refs := [⟨UsLaw.Cfr.T17.«s145.7», "j", some 34⟩], quote := "requester may file an appeal with" },
+        { kind := .duty, who := "Office of the General Counsel", what := "respond to appeal within ten days after appeal date", refs := [⟨UsLaw.Cfr.T17.«s145.7», "j", some 34⟩], quote := "will respond to the appeal within" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
+
+noncomputable def c_s145_8 : Coverage :=
+  { sec := UsLaw.Cfr.T17.«s145.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T17.«s145.8», "", none⟩, rules := [{ kind := .effect, who := "Commission", what := "schedule of fees for record services appears in appendix B", quote := "A schedule of fees for record" },
+        { kind := .permission, who := "person", what := "obtain copies of fee schedule from staff or regional office", quote := "schedule of fees may also be" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s12_304, c_s12_305, c_s12_306, c_s12_307, c_s12_308, c_s12_309, c_s12_31, c_s12_310, c_s12_311, c_s12_312, c_s12_313, c_s12_314, c_s12_315, c_s12_32, c_s12_33, c_s12_34, c_s12_35, c_s12_36, c_s12_4, c_s12_400, c_s12_401, c_s12_402, c_s12_403, c_s12_404, c_s12_405, c_s12_406, c_s12_407, c_s12_408, c_s12_5, c_s12_6, c_s12_7, c_s12_8, c_s12_9, c_s13_1, c_s14_1, c_s14_10, c_s14_2, c_s14_3, c_s14_4, c_s14_5, c_s14_6, c_s14_7, c_s14_8, c_s14_9, c_s140_1, c_s140_10, c_s140_11, c_s140_12, c_s140_13, c_s140_14, c_s140_2, c_s140_20, c_s140_21, c_s140_22, c_s140_23, c_s140_24, c_s140_72, c_s140_73, c_s140_735_1, c_s140_735_2, c_s140_735_2a, c_s140_735_3, c_s140_735_4, c_s140_735_5, c_s140_735_6, c_s140_735_7, c_s140_735_8, c_s140_74, c_s140_75, c_s140_76, c_s140_77, c_s140_80, c_s140_800, c_s140_91, c_s140_92, c_s140_93, c_s140_94, c_s140_95, c_s140_96, c_s140_98, c_s140_99, c_s141_1, c_s141_10, c_s141_11, c_s141_12, c_s141_2, c_s141_3, c_s141_4, c_s141_5, c_s141_6, c_s141_7, c_s141_8, c_s141_9, c_s142_1, c_s142_2, c_s143_1, c_s143_10, c_s143_2, c_s143_3, c_s143_4, c_s143_5, c_s143_6, c_s143_7, c_s143_8, c_s143_9, c_s144_0, c_s144_1, c_s144_2, c_s144_3, c_s144_4, c_s144_5, c_s144_6, c_s145_0, c_s145_1, c_s145_2, c_s145_4, c_s145_5, c_s145_6, c_s145_7, c_s145_8]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s5_2, c_s5_20, c_s5_21, c_s5_22, c_s5_23, c_s5_24, c_s5_25, c_s5_3, c_s5_4, c_s5_5, c_s5_6, c_s5_7, c_s5_8, c_s5_9, c_s7_1, c_s9_1, c_s9_11, c_s9_12, c_s9_13, c_s9_2, c_s9_20, c_s9_21, c_s9_22, c_s9_23, c_s9_24, c_s9_25, c_s9_26, c_s9_3, c_s9_30, c_s9_31, c_s9_32, c_s9_33, c_s9_4, c_s9_5, c_s9_6, c_s9_7, c_s9_8, c_s9_9, c_p17_app_Appendix_C_to_Part_17, c_p18_app_Appendix_A_to_Part_18, c_p20_app_Appendix_A_to_Part_20, c_p20_app_Appendix_B_to_Part_20, c_p23_app_Appendix_A_to_Subpart_E_of_Part_23].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_p23_app_Appendix_A_to_Subpart_H_of_Part_23, c_p23_app_Part_23_Subpart_I_Appendix_1, c_p30_app_Appendix_A_to_Part_30, c_p30_app_Appendix_B_to_Part_30, c_p30_app_Appendix_C_to_Part_30, c_p30_app_Appendix_D_to_Part_30, c_p30_app_Appendix_E_to_Part_30, c_p30_app_Appendix_F_to_Part_30, c_p31_app_Appendix_A_to_Part_31, c_s12_100, c_s12_101, c_s12_102, c_s12_103, c_s12_104, c_s12_105, c_s12_106, c_s12_200, c_s12_201, c_s12_202, c_s12_203, c_s12_204, c_s12_205, c_s12_206, c_s12_207, c_s12_208, c_s12_209, c_s12_210, c_s12_26, c_s12_27, c_s12_30, c_s12_300, c_s12_303, c_s12_304, c_s12_305, c_s12_306, c_s12_307, c_s12_308, c_s12_309, c_s12_31, c_s12_310, c_s12_311, c_s12_312, c_s12_313, c_s12_314, c_s12_315, c_s12_32, c_s12_33, c_s12_34, c_s12_35, c_s12_36, c_s12_400, c_s12_401, c_s12_402, c_s12_403, c_s12_404, c_s12_405, c_s12_406, c_s12_407, c_s12_408, c_s13_1, c_s14_1, c_s14_10, c_s14_2, c_s14_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s14_4, c_s14_5, c_s14_6, c_s14_7, c_s14_8, c_s14_9, c_s15_00, c_s15_01, c_s15_02, c_s15_03, c_s15_04, c_s15_05, c_s15_06].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s12_304, c_s12_305, c_s12_306, c_s12_307, c_s12_308, c_s12_309, c_s12_31, c_s12_310, c_s12_311, c_s12_312, c_s12_313, c_s12_314, c_s12_315, c_s12_32, c_s12_33, c_s12_34, c_s12_35, c_s12_36, c_s12_4, c_s12_400, c_s12_401, c_s12_402, c_s12_403, c_s12_404, c_s12_405, c_s12_406, c_s12_407, c_s12_408, c_s12_5, c_s12_6, c_s12_7, c_s12_8, c_s12_9, c_s13_1, c_s14_1, c_s14_10, c_s14_2, c_s14_3, c_s14_4, c_s14_5, c_s14_6, c_s14_7, c_s14_8, c_s14_9, c_s140_1, c_s140_10, c_s140_11, c_s140_12, c_s140_13, c_s140_14, c_s140_2, c_s140_20, c_s140_21, c_s140_22, c_s140_23, c_s140_24, c_s140_72, c_s140_73, c_s140_735_1, c_s140_735_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s140_735_2a, c_s140_735_3, c_s140_735_4, c_s140_735_5, c_s140_735_6, c_s140_735_7, c_s140_735_8, c_s140_74, c_s140_75, c_s140_76, c_s140_77, c_s140_80, c_s140_800, c_s140_91, c_s140_92, c_s140_93, c_s140_94, c_s140_95, c_s140_96, c_s140_98, c_s140_99, c_s141_1, c_s141_10, c_s141_11, c_s141_12, c_s141_2, c_s141_3, c_s141_4, c_s141_5, c_s141_6, c_s141_7, c_s141_8, c_s141_9, c_s142_1, c_s142_2, c_s143_1, c_s143_10, c_s143_2, c_s143_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s143_4, c_s143_5, c_s143_6, c_s143_7, c_s143_8, c_s143_9, c_s144_0, c_s144_1, c_s144_2, c_s144_3, c_s144_4, c_s144_5, c_s144_6, c_s145_0, c_s145_1, c_s145_2, c_s145_4, c_s145_5, c_s145_6, c_s145_7, c_s145_8].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T17.N2

@@ -1,13 +1,11 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T33.S1
+import UsLaw.Cfr.T33.S12
+import UsLaw.Cfr.T33.S13
 import UsLaw.Cfr.T33.S14
 import UsLaw.Cfr.T33.S15
-import UsLaw.Cfr.T33.S2
+import UsLaw.Cfr.T34.A0
 import UsLaw.Cfr.T34.S0
-import UsLaw.Cfr.T34.S10
-import UsLaw.Cfr.T34.S2
-import UsLaw.Cfr.T34.S3
-import UsLaw.Cfr.T34.S5
+import UsLaw.Cfr.T34.S1
 
 namespace UsLaw.Faults.Cfr.Typo.F51
 open UsLaw
@@ -96,8 +94,8 @@ noncomputable def f_fdc5608293f0 : Fault := { id := "fdc5608293f0", kind := .typ
 noncomputable def f_ea0762be290b : Fault := { id := "ea0762be290b", kind := .typo, site := ⟨UsLaw.Cfr.T34.«s104.22», "f", some 9⟩, words := "accessible to and usuable by handicapped", evidence := .reading "accessible to and usuable by handicapped" "Typo 'usuable' instead of 'usable'.", note := "Typo 'usuable' instead of 'usable'." }
 /-- /us/cfr/t34/s104.23/c/2: Typo 'phusical' instead of 'physical'. -/
 noncomputable def f_2f0ad307cb66 : Fault := { id := "2f0ad307cb66", kind := .typo, site := ⟨UsLaw.Cfr.T34.«s104.23», "c/2", some 4⟩, words := "persons with phusical handicaps", evidence := .reading "persons with phusical handicaps" "Typo 'phusical' instead of 'physical'.", note := "Typo 'phusical' instead of 'physical'." }
-/-- /us/cfr/t34/s105.32/ii: Typo 'were' instead of 'where'. -/
-noncomputable def f_e600bd4c323f : Fault := { id := "e600bd4c323f", kind := .typo, site := ⟨UsLaw.Cfr.T34.«s105.32», "ii", some 9⟩, words := "In cases were a physical alteration", evidence := .reading "In cases were a physical alteration" "Typo 'were' instead of 'where'.", note := "Typo 'were' instead of 'where'." }
+/-- /us/cfr/t34/s105.32/b/1/ii: Typo 'were' instead of 'where'. -/
+noncomputable def f_e600bd4c323f : Fault := { id := "e600bd4c323f", kind := .typo, site := ⟨UsLaw.Cfr.T34.«s105.32», "b/1/ii", some 11⟩, words := "In cases were a physical alteration", evidence := .reading "In cases were a physical alteration" "Typo 'were' instead of 'where'.", note := "Typo 'were' instead of 'where'." }
 /-- /us/cfr/t34/s105.41/j: Wrong word 'for' instead of 'from'. -/
 noncomputable def f_cd46af7ced95 : Fault := { id := "cd46af7ced95", kind := .typo, site := ⟨UsLaw.Cfr.T34.«s105.41», "j", some 12⟩, words := "needed for the complainant, he or", evidence := .reading "needed for the complainant, he or" "Wrong word 'for' instead of 'from'.", note := "Wrong word 'for' instead of 'from'." }
 /-- /us/cfr/t34/s1200.130/b/2: "that are no separate or different" is a typo for "that are not separate or different". -/

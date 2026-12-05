@@ -1,23 +1,14 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T26.S0
-import UsLaw.Cfr.T26.S1
-import UsLaw.Cfr.T26.S11
-import UsLaw.Cfr.T26.S12
-import UsLaw.Cfr.T26.S13
+import UsLaw.Cfr.T20.S1
+import UsLaw.Cfr.T26.S10
+import UsLaw.Cfr.T26.S15
 import UsLaw.Cfr.T26.S16
 import UsLaw.Cfr.T26.S17
-import UsLaw.Cfr.T26.S18
-import UsLaw.Cfr.T26.S19
-import UsLaw.Cfr.T26.S3
-import UsLaw.Cfr.T26.S4
 import UsLaw.Cfr.T26.S5
 import UsLaw.Cfr.T26.S6
+import UsLaw.Cfr.T26.S8
 import UsLaw.Cfr.T26.S9
-import UsLaw.Cfr.T31.S0
-import UsLaw.Cfr.T42.S13
-import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T20.S2
-import UsLaw.Usc.T22.S1
+import UsLaw.Usc.T22.S7
 import UsLaw.Usc.T26.S0
 import UsLaw.Usc.T26.S1
 import UsLaw.Usc.T26.S2
@@ -25,2117 +16,1391 @@ import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T26.S4
 import UsLaw.Usc.T26.S5
 import UsLaw.Usc.T26.S6
-import UsLaw.Usc.T26.S7
-import UsLaw.Usc.T42.S6
+import UsLaw.Usc.T42.S23
+import UsLaw.Usc.T42.S24
+import UsLaw.Usc.T45.S0
 import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T5.S3
+import UsLaw.Usc.T50.S6
+import UsLaw.Usc.T8.S0
 
 namespace UsLaw.Rules.Cfr.T26.N21
 open UsLaw
 
-noncomputable def c_s51_10 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s51.10»,
+noncomputable def c_s31_0_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.0-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s51.10», "", none⟩, rules := [{ kind := .procedure, who := "person who paid fee", what := "make refund claim on Form 843", quote := "Any claim for a refund of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Part 31 regulations", what := "relate to subtitle C employment taxes and electronic fund deposits", quote := "regulations in this part relate to the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-1», "b", some 1⟩, rules := [{ kind := .purpose, who := "Part 31 regulations", what := "divided into seven subparts detailing employment taxes and administration", quote := "regulations in this part are divided into" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s31_0_2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.0-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-2», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-2», "a/1", some 1⟩, rules := [{ kind := .definition, who := "term defined in law", what := "meaning assigned in the provisions of law", scope := "/us/cfr/t26/pt31", quote := "The terms defined in the provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-2», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Internal Revenue Code of 1954", what := "act approved August 16 1954 as amended", scope := "/us/cfr/t26/pt31", quote := "Internal Revenue Code of 1954 means" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-2», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Internal Revenue Code of 1939", what := "act approved February 10 1939 as amended", scope := "/us/cfr/t26/pt31", quote := "Internal Revenue Code of 1939 means" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-2», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Social Security Act", what := "act approved August 14 1935 as amended", scope := "/us/cfr/t26/pt31", quote := "Social Security Act means the act" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-2», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Social Security Amendments and other terms", what := "terms defined in paragraph a 5 through b", scope := "/us/cfr/t26/pt31", quote := "Social Security Amendments of 1956 means" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-2», "v/1", some 7⟩, rules := [{ kind := .definition, who := "Act", what := "Federal Insurance Contributions Act", scope := "/us/cfr/t26/pt31/sptB", quote := "Act means the Federal Insurance Contributions" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-2», "v/2", some 8⟩, rules := [{ kind := .definition, who := "Taxes", what := "employee tax and employer tax defined in paragraph", scope := "/us/cfr/t26/pt31/sptB", refs := [⟨UsLaw.Cfr.T26.«s31.0-2», "v/3", some 9⟩, ⟨UsLaw.Cfr.T26.«s31.0-2», "v/4", some 10⟩], quote := "Taxes means the employee tax and" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-2», "v/3", some 9⟩, rules := [{ kind := .definition, who := "Employee tax", what := "tax imposed by section 3101 of the Code", scope := "/us/cfr/t26/pt31/sptB", refs := [⟨UsLaw.Usc.T26.«s3101», "", none⟩], quote := "Employee tax means the tax" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-2», "v/4", some 10⟩, rules := [{ kind := .definition, who := "Employer tax and other terms", what := "employer tax and subpart C through E terms", refs := [⟨UsLaw.Usc.T26.«s3111», "", none⟩, ⟨UsLaw.Usc.T26.«s3201», "", none⟩], quote := "Employer tax means the tax" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-2», "v/5", some 11⟩, rules := [{ kind := .definition, who := "Tax", what := "employee tax employee representative tax or employer tax", scope := "/us/cfr/t26/pt31/sptC", refs := [⟨UsLaw.Cfr.T26.«s31.0-2», "v/6", some 12⟩, ⟨UsLaw.Cfr.T26.«s31.0-2», "v/7", some 13⟩, ⟨UsLaw.Cfr.T26.«s31.0-2», "v/8", some 14⟩], quote := "Tax means the employee tax, the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-2», "v/6", some 12⟩, rules := [{ kind := .definition, who := "Employee tax", what := "tax imposed by section 3201 of Code", scope := "/us/cfr/t26/pt31/sptC", refs := [⟨UsLaw.Usc.T26.«s3201», "", none⟩], quote := "Employee tax means the tax imposed" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-2», "v/7", some 13⟩, rules := [{ kind := .definition, who := "Employee representative tax", what := "tax imposed by section 3211 of Code", scope := "/us/cfr/t26/pt31/sptC", refs := [⟨UsLaw.Usc.T26.«s3211», "", none⟩], quote := "Employee representative tax means the tax" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-2», "v/8", some 14⟩, rules := [{ kind := .definition, who := "Employer tax and other terms", what := "employer tax and definitions for subparts C D E", refs := [⟨UsLaw.Usc.T26.«s3221», "", none⟩, ⟨UsLaw.Usc.T26.«s3301», "", none⟩, ⟨UsLaw.Usc.T26.«s3402», "", none⟩], quote := "Employer tax means the tax imposed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s31_0_3 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.0-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-3», "a", some 0⟩, rules := [{ kind := .purpose, who := "Subpart B regulations", what := "relate to imposition of FICA taxes", quote := "The regulations in Subpart B of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-3», "b", some 1⟩, rules := [{ kind := .purpose, who := "Subpart C regulations", what := "relate to Railroad Retirement Tax Act taxes", quote := "The regulations in Subpart C of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-3», "c", some 2⟩, rules := [{ kind := .purpose, who := "Subpart D regulations", what := "relate to Federal Unemployment Tax Act excise tax", quote := "The regulations in Subpart D of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-3», "d", some 3⟩, rules := [{ kind := .purpose, who := "Subpart E regulations", what := "relate to withholding of income tax at source", quote := "The regulations in Subpart E of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-3», "e", some 4⟩, rules := [{ kind := .purpose, who := "Subpart F regulations", what := "deal with general provisions of chapter 25", quote := "The regulations in Subpart F of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-3», "f", some 5⟩, rules := [{ kind := .purpose, who := "Subpart G regulations", what := "relate to procedural and administrative requirements", quote := "The regulations in Subpart G of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s31_0_4 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.0-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.0-4», "", none⟩, rules := [{ kind := .effect, who := "regulations in this part", what := "supersede 26 CFR 1939 parts 403 406 408 411", scope := "/us/cfr/t26/pt31", quote := "supersede 25 CFR (1939) Parts" }] }],
     worded := [none] }
 
-noncomputable def c_s51_11 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s51.11»,
+noncomputable def c_s31_3101_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3101-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s51.11», "a", some 0⟩, rules := [{ kind := .effect, who := "§§ 51.1 through 51.10", what := "apply on and after July 28, 2014", exc := ["paragraph (b) applies"], when := "on and after July 28, 2014", refs := [⟨UsLaw.Cfr.T26.«s51.1», "", none⟩, ⟨UsLaw.Cfr.T26.«s51.10», "", none⟩], quote := "apply on and after July 28, 2014" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.11», "b", some 1⟩, rules := [{ kind := .effect, who := "§ 51.2(e)(3)", what := "applies on and after July 24, 2017", when := "on and after July 24, 2017", quote := "Section 51.2(e)(3) applies on and after" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3101-1», "", none⟩, rules := [{ kind := .effect, who := "employee tax", what := "measured by wages received after 1954 for employment", refs := [⟨UsLaw.Usc.T26.«s3101», "", none⟩], quote := "employee tax is measured by the" }] }],
+    worded := [none] }
 
-noncomputable def c_s51_2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s51.2»,
+noncomputable def c_s31_3101_2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3101-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Agencies", what := "CMS, VA, and DOD", refs := [⟨UsLaw.Cfr.T26.«s51.2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T26.«s51.2», "b/2", some 3⟩, ⟨UsLaw.Cfr.T26.«s51.2», "b/3", some 4⟩], quote := "The term Agencies means" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "c/i", some 6⟩, rules := [{ kind := .definition, who := "branded prescription drug", what := "prescription drug under FFDCA section 505(b)", quote := "Any prescription drug the application for which" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "c/ii", some 7⟩, rules := [{ kind := .definition, who := "branded prescription drug", what := "biological product licensed under PHSA section 351(a)", quote := "Any biological product the license for which" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "d", some 8⟩, rules := [{ kind := .definition, who := "branded prescription drug sales", what := "sales of branded prescription drugs to government programs", exc := ["sales of orphan drugs"], quote := "The term branded prescription drug sales means" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "e", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "e/i", some 10⟩, rules := [{ kind := .definition, who := "covered entity", what := "single-person covered entity with branded drug sales receipts", quote := "A single-person covered entity" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "e/ii", some 11⟩, rules := [{ kind := .definition, who := "covered entity", what := "controlled group with branded drug sales receipts", quote := "A controlled group" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "i", some 12⟩, rules := [{ kind := .effect, who := "foreign entity subject to tax", what := "included within controlled group under section 52", refs := [⟨UsLaw.Usc.T26.«s881», "", none⟩, ⟨UsLaw.Usc.T26.«s52», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s52», "b", some 3⟩], quote := "A foreign entity subject to tax under" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "ii", some 13⟩, rules := [{ kind := .effect, who := "person", what := "treated as member of controlled group", when := "member on end of day December 31", quote := "treated as being a member of a" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "ii/A", some 14⟩, rules := [{ kind := .other, who := "Entity A", what := "facts illustrating covered entity status rule", quote := "Entity A is a manufacturer with gross" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "ii/B", some 15⟩, rules := [{ kind := .other, who := "Entity A", what := "analysis illustrating covered entity status rule", refs := [⟨UsLaw.Cfr.T26.«s51.5», "c", some 2⟩, ⟨UsLaw.Cfr.T26.«s51.5», "e", some 8⟩], quote := "Entity A is a covered entity beginning" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "ii/B/i", some 16⟩, rules := [{ kind := .duty, who := "designated entity", what := "act for controlled group by filing Form 8947", quote := "Filing Form 8947, “Report of Branded" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "ii/B/ii", some 17⟩, rules := [{ kind := .duty, who := "designated entity", what := "act for group by receiving IRS communications", quote := "Receiving IRS communications about the fee for" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "ii/B/iii", some 18⟩, rules := [{ kind := .duty, who := "designated entity", what := "act for group by filing error report", refs := [⟨UsLaw.Cfr.T26.«s51.7», "", none⟩], quote := "Filing an error report for the group" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "ii/B/iv", some 19⟩, rules := [{ kind := .duty, who := "designated entity", what := "act for group by paying fee to government", quote := "Paying the fee to the government" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "ii/B/iv/1", some 20⟩, rules := [{ kind := .definition, who := "government programs", what := "The Medicare Part B program", quote := "The Medicare Part B program" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "ii/B/iv/2", some 21⟩, rules := [{ kind := .definition, who := "government programs", what := "The Medicare Part D program", quote := "The Medicare Part D program" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "ii/B/iv/3", some 22⟩, rules := [{ kind := .definition, who := "government programs", what := "The Medicaid program", quote := "The Medicaid program" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "ii/B/iv/4", some 23⟩, rules := [{ kind := .definition, who := "government programs", what := "any branded prescription drug program of VA", quote := "Any program under which branded prescription drugs" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "ii/B/iv/5", some 24⟩, rules := [{ kind := .definition, who := "government programs", what := "any branded prescription drug program of DOD", quote := "Any program under which branded prescription drugs are procured by the Department of Defense" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "ii/B/iv/6", some 25⟩, rules := [{ kind := .definition, who := "government programs", what := "TRICARE retail pharmacy program", quote := "The TRICARE retail pharmacy program" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "ii/B/l", some 26⟩, rules := [{ kind := .definition, who := "sales taken into account", what := "branded drug sales after applying percentage adjustment table", quote := "The term sales taken into account means" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.2», "ii/B/m", some 27⟩, rules := [{ kind := .definition, who := "sales year", what := "second calendar year preceding the fee year", quote := "The term sales year means the second" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3101-2», "a", some 0⟩, rules := [{ kind := .effect, who := "OASDI employee tax", what := "rate is 6.2 percent", when := "calendar year 1990 and subsequent", amt := "6.2%", quote := "1990 and subsequent years 6.2" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3101-2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "HI employee tax", what := "rate is 1.45 percent", when := "calendar year 1986 and subsequent", amt := "1.45%", quote := "1986 and subsequent years 1.45" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3101-2», "b/2/i", some 4⟩, rules := [{ kind := .effect, who := "Additional Medicare Tax", what := "rate is 0.9 percent", when := "taxable years beginning after December 31 2012", amt := "0.9%", quote := "Beginning after December 31, 2012" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3101-2», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "individual", what := "pay Additional Medicare Tax on wages exceeding threshold", when := "taxable years beginning after December 31 2012", quote := "Individuals are liable for Additional Medicare" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3101-2», "c", some 6⟩, rules := [{ kind := .effect, who := "employee tax", what := "computed by applying rates in effect when wages received", quote := "employee tax is computed by applying" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3101-2», "d", some 7⟩, rules := [{ kind := .effect, who := "paragraphs a b and c", what := "apply to quarters beginning on or after November 29 2013", when := "on or after November 29 2013", refs := [⟨UsLaw.Cfr.T26.«s31.3101-2», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3101-2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3101-2», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T26.«s31.3101-2», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T26.«s31.3101-2», "c", some 6⟩], quote := "apply to quarters beginning on or" }] }],
+    worded := [some 0, some 2, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s51_3 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s51.3»,
+noncomputable def c_s31_3101_3 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3101-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s51.3», "a", some 0⟩, rules := [{ kind := .permission, who := "covered entity", what := "submit completed Form 8947 annually", quote := "each covered entity may submit a completed" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.3», "b", some 1⟩, rules := [{ kind := .duty, who := "covered entity", what := "file Form 8947 by Internal Revenue Bulletin deadline", quote := "Form 8947 must be filed by" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3101-3», "", none⟩, rules := [{ kind := .effect, who := "employee tax", what := "attaches when wages are received by employee", quote := "employee tax attaches at the time" }] }],
+    worded := [none] }
 
-noncomputable def c_s51_4 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s51.4»,
+noncomputable def c_s31_3102_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3102-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s51.4», "a", some 0⟩, rules := [{ kind := .duty, who := "IRS", what := "compile list of branded prescription drugs by NDC and provide to Agencies", quote := "IRS will compile a list of" },
-        { kind := .duty, who := "Agencies", what := "provide sales year drug sales data to IRS by Program and NDC", quote := "Agencies will provide data to the IRS" },
-        { kind := .permission, who := "Agencies", what := "revise or supplement drug sales data following error report review", quote := "may revise or supplement that data" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.4», "b", some 1⟩, rules := [{ kind := .duty, who := "CMS", what := "aggregate Medicare Part D ingredient costs less price concessions per NDC", quote := "CMS will determine branded prescription drug" },
-        { kind := .duty, who := "CMS", what := "include only timely approved Part D PDE data", quote := "CMS will only include PDE data" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.4», "b/A", some 2⟩, rules := [{ kind := .definition, who := "discounts, rebates, and other price concessions", what := "includes DIR reported on PDE records or Detailed DIR Reports", quote := "Any direct and indirect remuneration (DIR)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.4», "b/B", some 3⟩, rules := [{ kind := .definition, who := "discounts, rebates, and other price concessions", what := "includes any coverage gap discount amount", quote := "Any coverage gap discount amount" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.4», "ii", some 4⟩, rules := [{ kind := .definition, who := "direct and indirect remuneration", what := "meaning found in definition of actually paid in 42 CFR 423.308", refs := [⟨UsLaw.Cfr.T42.«s423.308», "", none⟩], quote := "direct and indirect remuneration (DIR) has" },
-        { kind := .definition, who := "Detailed DIR Report", what := "report containing DIR collected yearly from Part D sponsors at NDC level", quote := "Detailed DIR Report means the report" },
-        { kind := .definition, who := "coverage gap discount amount", what := "50-percent manufacturer-paid discount under SSA section 1860D-14A", quote := "coverage gap discount amount means" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.4», "ii/i", some 5⟩, rules := [{ kind := .duty, who := "CMS", what := "calculate Part B annual weighted ASP per HCPCS code from manufacturer data", quote := "CMS will use data reported by" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.4», "ii/ii", some 6⟩, rules := [{ kind := .duty, who := "CMS", what := "obtain Part B allowed billing units per HCPCS code from summary file", quote := "CMS will use the Medicare Part" },
-        { kind := .procedure, who := "CMS", what := "report Part B sales under one NDC per HCPCS code", quote := "reports sales amounts per HCPCS billing" },
-        { kind := .duty, who := "CMS", what := "multiply annual weighted ASP by allowed units for single-entity HCPCS code", quote := "CMS will multiply the annual weighted" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.4», "ii/ii/A", some 7⟩, rules := [{ kind := .duty, who := "CMS", what := "determine annual weighted ASP for mixed HCPCS code", quote := "The annual weighted ASP for the" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.4», "ii/ii/B", some 8⟩, rules := [{ kind := .duty, who := "CMS", what := "determine allowed billing units paid for mixed HCPCS code", quote := "The total number of allowed billing" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.4», "ii/ii/C", some 9⟩, rules := [{ kind := .duty, who := "CMS", what := "determine manufacturing entity names for each NDC in HCPCS code", quote := "The names of the entities engaged" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.4», "ii/ii/D", some 10⟩, rules := [{ kind := .duty, who := "CMS", what := "determine entities manufacturing branded prescription drugs in HCPCS code", quote := "Those entities (if any) identified" },
-        { kind := .duty, who := "CMS", what := "calculate percentage proportion of sales for each NDC in mixed HCPCS code", quote := "Calculate the proportion of sales, expressed" },
-        { kind := .duty, who := "CMS", what := "multiply ASP and units by NDC sales proportion to determine reportable sales", quote := "multiply the product of the annual" },
-        { kind := .duty, who := "CMS", what := "use Part D utilization percentages if unable to establish NDC sales proportion", quote := "CMS will use Medicare Part D" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.4», "ii/d/1", some 12⟩, rules := [{ kind := .duty, who := "CMS", what := "calculate Medicaid sales as AMP less URA multiplied by state-billed units", quote := "CMS will determine the branded prescription" },
-        { kind := .exemption, who := "Medicaid Drug Rebate Program", what := "excludes state-only pharmaceutical program sales or rebates", quote := "calculated branded prescription drug fee does" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.4», "ii/d/2", some 13⟩, rules := [{ kind := .duty, who := "CMS", what := "adjust Medicaid sales dollar totals by multiplying by Medicaid reimbursement percentage", quote := "CMS will use the following methodology" },
-        { kind := .duty, who := "VA", what := "determine branded drug sales by providing net amount paid by NDC", quote := "VA will determine branded prescription drug" },
-        { kind := .duty, who := "DOD", what := "provide drug sales data net of rebates/refunds for non-TRICARE programs", quote := "DOD will determine branded prescription drug sales to DOD (for DOD programs" },
-        { kind := .duty, who := "DOD", what := "provide drug sales data net of rebates/refunds for TRICARE program", quote := "DOD will determine branded prescription drug sales to DOD for the TRICARE" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-1», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "deduct employee tax from wages as and when paid", refs := [⟨UsLaw.Usc.T26.«s3101», "", none⟩], quote := "employer shall collect from each of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-1», "b/1", some 2⟩, rules := [{ kind := .permission, who := "employer", what := "deduct amounts equivalent to employee tax before threshold", cond := ["nonbusiness service under 31.3121(a)(7)-1"], amt := "$100", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "", none⟩], quote := "permitted, but not required, to deduct" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-1», "b/2", some 3⟩, rules := [{ kind := .permission, who := "employer", what := "deduct amounts equivalent to employee tax before threshold", cond := ["domestic service in private home"], refs := [⟨UsLaw.Usc.T26.«s3121», "x", some 294⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "", none⟩], quote := "The applicable dollar threshold (as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-1», "b/3", some 4⟩, rules := [{ kind := .permission, who := "employer", what := "deduct amounts equivalent to employee tax before threshold", cond := ["agricultural labor under 31.3121(a)(8)-1(c)(1)(i)"], amt := "$150", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "c/1/i", some 4⟩], quote := "$150 in the calendar year," }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-1», "b/4", some 5⟩, rules := [{ kind := .permission, who := "employer", what := "deduct amounts equivalent to employee tax before threshold", cond := ["home worker service under 31.3121(a)(10)-1"], amt := "$100", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(10)-1», "", none⟩], quote := "$100 in the calendar year, for" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-1», "c", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "collect undeducted employee tax once cash payments reach threshold", refs := [⟨UsLaw.Cfr.T26.«s31.3102-1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3102-1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T26.«s31.3102-1», "b/3", some 4⟩, ⟨UsLaw.Cfr.T26.«s31.3102-1», "b/4", some 5⟩], quote := "employer is required to collect from" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-1», "d", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "round fractional cent and remain liable for employee tax", refs := [⟨UsLaw.Usc.T26.«s7501», "", none⟩], quote := "employer shall disregard any fractional part" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-1», "e/1", some 9⟩, rules := [{ kind := .effect, who := "paragraphs a and d", what := "apply to payment made on or after January 1 1955", when := "on or after January 1 1955", refs := [⟨UsLaw.Cfr.T26.«s31.3102-1», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3102-1», "d", some 7⟩], quote := "apply to any payment made on" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-1», "e/2", some 10⟩, rules := [{ kind := .effect, who := "paragraphs b and c", what := "apply to specified services made on or after specified dates", refs := [⟨UsLaw.Cfr.T26.«s31.3102-1», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s31.3102-1», "c", some 6⟩], quote := "provisions of paragraphs (b) and (c)" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-1», "f", some 11⟩, rules := [{ kind := .effect, who := "paragraph a", what := "applies to quarters beginning on or after November 29 2013", when := "on or after November 29 2013", refs := [⟨UsLaw.Cfr.T26.«s31.3102-1», "a", some 0⟩], quote := "Paragraph (a) of this section applies" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11] }
 
-noncomputable def c_s51_5 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s51.5»,
+noncomputable def c_s31_3102_2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3102-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s51.5», "a", some 0⟩, rules := [{ kind := .duty, who := "IRS", what := "calculate covered entity's total fee and allocated fee", quote := "the IRS will calculate a covered entity's" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.5», "b", some 1⟩, rules := [{ kind := .duty, who := "IRS", what := "compile branded drug sales per Program by NDC as of December 31", quote := "IRS will compile each covered entity's" },
-        { kind := .duty, who := "CMS", what := "report Medicaid sales net of state supplemental rebates if available", quote := "CMS will report to the IRS" },
-        { kind := .duty, who := "IRS", what := "reduce Medicaid sales by Form 8947 reported supplemental rebates if CMS data incomplete", quote := "IRS will reduce the branded prescription" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.5», "c/1", some 3⟩, rules := [{ kind := .duty, who := "IRS", what := "calculate covered entity sales taken into account as ratio numerator", quote := "calculate sales taken into account. The" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.5», "c/2", some 4⟩, rules := [{ kind := .duty, who := "IRS", what := "calculate aggregate sales taken into account as ratio denominator", quote := "calculate the aggregate branded prescription drug" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.5», "d", some 5⟩, rules := [{ kind := .duty, who := "IRS", what := "calculate allocated fee by multiplying applicable amount by fraction", quote := "calculate the entity's allocated fee" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.5», "d/1", some 6⟩, rules := [{ kind := .effect, who := "fraction numerator", what := "entity's branded prescription drug sales taken into account during sales year", quote := "numerator of which is the covered" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.5», "d/2", some 7⟩, rules := [{ kind := .effect, who := "fraction denominator", what := "aggregate branded prescription drug sales taken into account for all covered entities", quote := "denominator of which is the aggregate" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.5», "e", some 8⟩, rules := [{ kind := .duty, who := "IRS", what := "calculate adjustment amount reflecting preceding year fee difference using prior calendar data", quote := "IRS will also automatically calculate for" },
-        { kind := .duty, who := "IRS", what := "pay amount due if adjustment reduces fee below zero", quote := "IRS will pay this amount due" },
-        { kind := .exemption, who := "covered entity", what := "need not file Form 843 to receive adjustment amount due", quote := "covered entity does not file Form" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-2», "", none⟩, rules := [{ kind := .procedure, who := "employer or employee", what := "pay employee tax to district director per Subpart G", refs := [⟨UsLaw.Cfr.T26.«s31.3102-3», "d", some 22⟩], quote := "employee tax is payable to the" }] }],
+    worded := [none] }
 
-noncomputable def c_s51_6 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s51.6»,
+noncomputable def c_s31_3102_3 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3102-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s51.6», "a", some 0⟩, rules := [{ kind := .duty, who := "IRS", what := "calculate preliminary fee for each covered entity and notify entity", refs := [⟨UsLaw.Cfr.T26.«s51.5», "", none⟩], quote := "IRS will make a preliminary calculation" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "IRS", what := "include allocated fee in preliminary fee notice", quote := "covered entity's allocated fee" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "IRS", what := "include branded drug sales by NDC and Program in notice", quote := "branded prescription drug sales, by NDC" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.6», "a/3", some 3⟩, rules := [{ kind := .duty, who := "IRS", what := "include sales taken into account in notice", quote := "sales taken into account after application" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.6», "a/4", some 4⟩, rules := [{ kind := .duty, who := "IRS", what := "include aggregate sales taken into account in notice", quote := "aggregate branded prescription drug sales taken" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.6», "a/5", some 5⟩, rules := [{ kind := .duty, who := "IRS", what := "include adjustment amount in notice", refs := [⟨UsLaw.Cfr.T26.«s51.5», "e", some 8⟩], quote := "covered entity's adjustment amount calculated" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.6», "a/6", some 6⟩, rules := [{ kind := .duty, who := "IRS", what := "include reference to fee dispute resolution procedures in notice", quote := "reference to the fee dispute resolution" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.6», "b", some 7⟩, rules := [{ kind := .duty, who := "IRS", what := "send preliminary fee notice by date prescribed in IRB guidance", quote := "IRS will send each covered entity" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-3», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "collect employee tax on tips constituting wages", refs := [⟨UsLaw.Usc.T26.«s3101», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3102-3», "a/2", some 5⟩, ⟨UsLaw.Cfr.T26.«s31.3102-3», "a/3", some 8⟩], quote := "the employer shall collect from each of his employees" },
+        { kind := .procedure, who := "employer", what := "collect employee tax by deducting from controllable wages or employee funds", refs := [⟨UsLaw.Cfr.T26.«s31.3102-3», "a/3", some 8⟩], quote := "employer shall make the collection by deducting" },
+        { kind := .definition, who := "wages (exclusive of tips) which are under the control of the employer", what := "remuneration under 3121(a) excluding noncash and tips, less statutory withholdings", refs := [⟨UsLaw.Usc.T26.«s3121», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3102-3», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3102-3», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T26.«s31.3102-3», "a/1/iii", some 4⟩], quote := "the term “wages (exclusive of tips)" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-3», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-3», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-3», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "collect employee tax only on tips reported under section 6053(a)", refs := [⟨UsLaw.Usc.T26.«s6053», "a", some 0⟩], quote := "required to collect employee tax on tips" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-3», "a/2/i", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "collect employee tax on reported tips to extent deductible within period", exc := ["employer elects estimated basis"], when := "statement submission through 10th of following month", refs := [⟨UsLaw.Cfr.T26.«s31.3102-3», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3102-3», "a/3", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-3», "a/2/ii", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "collect employee tax on reported tips to extent deductible within period", cond := ["employer elects estimated basis"], when := "statement submission through 30th after quarter", refs := [⟨UsLaw.Cfr.T26.«s31.3102-3», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3102-3», "c", some 13⟩], quote := "" },
+        { kind := .permission, who := "employee", what := "furnish employer money equal to tax excess over controllable wages", cond := ["reported tip tax exceeds controllable wages"], when := "period specified in subparagraph (2)(i) or (ii)", refs := [⟨UsLaw.Usc.T26.«s6053», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3102-3», "a/2/i", some 6⟩, ⟨UsLaw.Cfr.T26.«s31.3102-3», "a/2/ii", some 7⟩], quote := "employee may furnish to the employer" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-3», "b/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-3», "b/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-3», "b/3", some 12⟩, rules := [{ kind := .permission, who := "employer", what := "deduct tax on tips from controllable wages or turned over funds", cond := ["statement covers less than month", "statement furnished by 10th of next month", "aggregate monthly reported tips under $20"], amt := "< $20", quote := "employer may deduct amounts equivalent" },
+        { kind := .permission, who := "employer", what := "collect employee tax on reported tips on estimated basis", refs := [⟨UsLaw.Cfr.T26.«s31.3102-3», "c/1/i", some 15⟩, ⟨UsLaw.Cfr.T26.«s31.3102-3», "c/1/ii", some 16⟩, ⟨UsLaw.Cfr.T26.«s31.3102-3», "c/1/iii", some 17⟩], quote := "employer may, at his discretion, make collection" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-3», "c/1/i", some 15⟩, rules := [{ kind := .duty, who := "employer", what := "estimate employee tips reported in calendar quarter under 6053(a)", cond := ["employer elects collection on estimated basis"], refs := [⟨UsLaw.Usc.T26.«s6053», "a", some 0⟩], quote := "make an estimate of the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-3», "c/1/ii", some 16⟩, rules := [{ kind := .duty, who := "employer", what := "determine deduction per wage payment to equal estimated quarterly tip tax", cond := ["employer elects collection on estimated basis"], refs := [⟨UsLaw.Usc.T26.«s3101», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3101», "b", some 1⟩], quote := "Determine the amount which must be deducted" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-3», "c/1/iii", some 17⟩, rules := [{ kind := .duty, who := "employer", what := "deduct from wages or funds amount needed to adjust estimated tax", cond := ["employer elects collection on estimated basis"], refs := [⟨UsLaw.Usc.T26.«s6053», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3102-3», "a", some 0⟩], quote := "Deduct from any payment of such employee's" },
+        { kind := .permission, who := "employer", what := "deduct additional required employee tax upon wage payment or funds", when := "during quarter and within 30 days following", refs := [⟨UsLaw.Cfr.T26.«s31.3102-3», "a", some 0⟩], quote := "additional employee tax required to be collected" },
+        { kind := .procedure, who := "employer", what := "base initial quarterly tip estimate on facts and circumstances of employment", refs := [⟨UsLaw.Cfr.T26.«s31.3102-3», "c/1/i", some 15⟩], quote := "initial estimate of the amount of tips" },
+        { kind := .permission, who := "employer", what := "use initial estimate of one employee for similarly situated employees", refs := [⟨UsLaw.Cfr.T26.«s31.3102-3», "c/1/i", some 15⟩], quote := "initial estimate established for one such employee" },
+        { kind := .duty, who := "employer", what := "adjust estimate if quarterly estimate differs substantially without unusual factors", refs := [⟨UsLaw.Cfr.T26.«s31.3102-3», "c/1/i", some 15⟩], quote := "employer shall make an appropriate adjustment" },
+        { kind := .duty, who := "employer", what := "disclose factors and reasons for estimate reasonableness upon request", refs := [⟨UsLaw.Cfr.T26.«s31.3102-3», "c/1/i", some 15⟩], quote := "employer must be prepared, upon request" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-3», "d", some 22⟩, rules := [{ kind := .effect, who := "employee", what := "liable for payment of tip tax exceeding amount collectible by employer", cond := ["tip tax exceeds amount collectible by employer"], refs := [⟨UsLaw.Usc.T26.«s3101», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3102-3», "a", some 0⟩], quote := "employee shall be liable for the payment" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 10, some 11, some 12, some 15, some 16, some 17, some 22] }
 
-noncomputable def c_s51_6302_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s51.6302-1»,
+noncomputable def c_s31_3102_4 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3102-4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s51.6302-1», "a", some 0⟩, rules := [{ kind := .duty, who := "covered entity", what := "pay branded prescription drug fee by electronic funds transfer", refs := [⟨UsLaw.Cfr.T26.«s51.5», "", none⟩, ⟨UsLaw.Cfr.T26.«s51.8», "", none⟩, ⟨UsLaw.Usc.T26.«s6302», "a", some 0⟩], quote := "must be paid by electronic funds transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.6302-1», "b", some 1⟩, rules := [{ kind := .effect, who := "§ 51.6302-1", what := "applies on and after July 28, 2014", when := "on and after July 28, 2014", quote := "This section applies on and after July" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s51_7 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s51.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s51.7», "a", some 0⟩, rules := [{ kind := .right, who := "covered entity", what := "dispute preliminary fee calculation by submitting error report", quote := "covered entity will have an opportunity" },
-        { kind := .duty, who := "IRS", what := "provide final determination on error reports no later than final fee calculation", quote := "IRS will provide its final determination" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.7», "b", some 1⟩, rules := [{ kind := .duty, who := "covered entity", what := "submit error report with each asserted error on separate line", quote := "covered entity must submit an error" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "covered entity", what := "include name, address, and EIN in error report", quote := "Entity name, address, and Employer" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.7», "b/2", some 3⟩, rules := [{ kind := .duty, who := "covered entity", what := "include contact info for employee or representative in error report", quote := "name, telephone number, fax number" },
-        { kind := .duty, who := "covered entity", what := "file Form 2848 if representative not employee authorized under section 6103", refs := [⟨UsLaw.Usc.T26.«s6103», "", none⟩], quote := "Form 2848, “Power of Attorney" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.7», "b/3", some 4⟩, rules := [{ kind := .duty, who := "covered entity", what := "include Program sales error details and documentation in error report", quote := "For an error in the drug" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.7», "b/4", some 5⟩, rules := [{ kind := .duty, who := "covered entity", what := "include calculation elements and proposed correction in error report", quote := "For a mathematical calculation error, the" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.7», "b/5", some 6⟩, rules := [{ kind := .duty, who := "covered entity", what := "include rebate error details and explanations in error report", quote := "For a rebate data error, the" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.7», "b/6", some 7⟩, rules := [{ kind := .duty, who := "covered entity", what := "include orphan drug NDC and explanations in error report", quote := "For the listing of an NDC" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.7», "b/7", some 8⟩, rules := [{ kind := .duty, who := "covered entity", what := "include nature, effect, and proposed correction for other asserted errors", quote := "For any other asserted error, an" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.7», "b/8", some 9⟩, rules := [{ kind := .duty, who := "covered entity", what := "describe external data source and custodian in error report", quote := "If an entity is using data" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.7», "b/9", some 10⟩, rules := [{ kind := .duty, who := "covered entity", what := "include documentation establishing asserted errors in error report", quote := "Documentation of any rebate and orphan" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.7», "c", some 11⟩, rules := [{ kind := .duty, who := "covered entity", what := "submit error reports in form, manner, and by date in IRB guidance", quote := "covered entity must submit its error" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.7», "d", some 12⟩, rules := [{ kind := .duty, who := "covered entity", what := "assert basis for contesting preliminary fee during dispute resolution period", quote := "covered entity must assert any basis" },
-        { kind := .prohibition, who := "IRS", what := "accept error report or alter final fee calculation after dispute resolution period", quote := "IRS will not accept an error" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s51_8 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s51.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s51.8», "a", some 0⟩, rules := [{ kind := .duty, who := "IRS", what := "send each covered entity final fee calculation", when := "by August 31st of fee year", quote := "IRS will send each covered entity" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.8», "a/1", some 1⟩, rules := [{ kind := .effect, who := "notification", what := "include covered entity's allocated fee", quote := "The covered entity's allocated fee" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.8», "a/2", some 2⟩, rules := [{ kind := .effect, who := "notification", what := "include covered entity's adjustment amount", refs := [⟨UsLaw.Cfr.T26.«s51.5», "", none⟩], quote := "The covered entity's adjustment amount" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.8», "a/3", some 3⟩, rules := [{ kind := .effect, who := "notification", what := "include branded prescription drug sales by NDC and Program", quote := "branded prescription drug sales, by NDC" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.8», "a/4", some 4⟩, rules := [{ kind := .effect, who := "notification", what := "include branded prescription drug sales under section 51.5(a)(4)", quote := "branded prescription drug sales taken into account" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.8», "a/5", some 5⟩, rules := [{ kind := .effect, who := "notification", what := "include aggregate branded prescription drug sales", quote := "The aggregate branded prescription drug sales" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.8», "a/6", some 6⟩, rules := [{ kind := .effect, who := "notification", what := "include final determination on error reports", quote := "final determination with respect to error reports" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.8», "b", some 7⟩, rules := [{ kind := .effect, who := "final fee calculation", what := "may differ from preliminary fee calculation", refs := [⟨UsLaw.Cfr.T26.«s51.7», "", none⟩], quote := "final fee calculation may differ from" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.8», "c", some 8⟩, rules := [{ kind := .duty, who := "covered entity", what := "pay final fee by September 30th", when := "by September 30th of fee year", refs := [⟨UsLaw.Cfr.T26.«s51.6302-1», "", none⟩], quote := "Each covered entity must pay its final" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.8», "d", some 9⟩, rules := [{ kind := .effect, who := "members of controlled group", what := "be jointly and severally liable for fee", quote := "jointly and severally liable for the fee" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s51_9 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s51.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s51.9», "a", some 0⟩, rules := [{ kind := .effect, who := "fee imposed by section 9008", what := "treated as excise tax for subtitle F", refs := [⟨UsLaw.Usc.T26.«stF», "", none⟩], quote := "treated as an excise tax for purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.9», "b", some 1⟩, rules := [{ kind := .exemption, who := "fee imposed by section 9008", what := "exempt from deficiency procedures of sections 6211-6216", refs := [⟨UsLaw.Usc.T26.«s6211», "", none⟩, ⟨UsLaw.Usc.T26.«s6216», "", none⟩], quote := "deficiency procedures of sections 6211-6216 do" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.9», "c", some 2⟩, rules := [{ kind := .duty, who := "IRS", what := "assess fee amount within three years", when := "within three years of September 30th", quote := "IRS must assess the amount of the" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s51.9», "d", some 3⟩, rules := [{ kind := .effect, who := "fee", what := "treated as tax described in section 275(a)(6)", refs := [⟨UsLaw.Usc.T26.«s275», "a/6", some 9⟩], quote := "treated as a tax described in section" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-4», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "collect Additional Medicare Tax only on employee wages exceeding $200,000", amt := "> $200,000", refs := [⟨UsLaw.Usc.T26.«s3101», "b/2", some 3⟩], quote := "employer is required to collect from each" },
+        { kind := .procedure, who := "employer", what := "disregard spousal wages or RRTA compensation and other employer wages", refs := [⟨UsLaw.Usc.T26.«s3101», "b/2", some 3⟩], quote := "employer disregards any amount of wages" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-4», "b", some 1⟩, rules := [{ kind := .effect, who := "employee", what := "liable to pay uncollected Additional Medicare Tax", refs := [⟨UsLaw.Usc.T26.«s3101», "b/2", some 3⟩], quote := "employee is liable to pay the tax" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-4», "c", some 2⟩, rules := [{ kind := .effect, who := "employer", what := "liable for underwithheld Additional Medicare Tax unless employee pays", exc := ["employee pays the tax"], refs := [⟨UsLaw.Usc.T26.«s3101», "b/2", some 3⟩], quote := "liable for the correct amount of tax" },
+        { kind := .effect, who := "employer", what := "not relieved of liability unless showing section 3101(b)(2) tax paid", refs := [⟨UsLaw.Usc.T26.«s3101», "b/2", some 3⟩], quote := "employer will not be relieved of its" },
+        { kind := .effect, who := "employer", what := "remains subject to penalties or additions for failure to withhold", quote := "employer, however, will remain subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3102-4», "d", some 3⟩, rules := [{ kind := .effect, who := "section", what := "applies to quarters beginning on or after November 29, 2013", when := "quarters beginning on or after November 29, 2013", quote := "section applies to quarters beginning on or" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s52_0_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s52.0-1»,
+noncomputable def c_s31_3111_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3111-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s52.0-1», "", none⟩, rules := [{ kind := .purpose, who := "part 52 regulations", what := "designated Environmental Tax Regulations relating to chapter 38", quote := "The regulations in this part 52 are" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3111-1», "", none⟩, rules := [{ kind := .effect, who := "employer tax", what := "measured by wages paid after 1954 for employment after 1936", when := "wages paid after 1954", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "", none⟩], quote := "employer tax is measured by the amount" }] }],
     worded := [none] }
 
-noncomputable def c_s52_4681_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s52.4681-1»,
+noncomputable def c_s31_3111_2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3111-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "manufacturer or importer", what := "owe tax on sold or used ODCs", amt := "weight * base tax amount * ozone-depletion factor", refs := [⟨UsLaw.Cfr.T26.«s52.4682-1», "", none⟩, ⟨UsLaw.Usc.T26.«s4681», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4681», "b/1/B", some 8⟩, ⟨UsLaw.Usc.T26.«s4682», "b", some 5⟩], quote := "imposes a tax on ODCs that are" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "a/2", some 5⟩, rules := [{ kind := .effect, who := "importer", what := "owe tax on sold or used imported taxable products", refs := [⟨UsLaw.Cfr.T26.«s52.4682-3», "", none⟩, ⟨UsLaw.Usc.T26.«s4681», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4681», "a/2", some 2⟩], quote := "imposes a tax on imported taxable products" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "a/3", some 6⟩, rules := [{ kind := .effect, who := "person holding ODCs", what := "owe floor stocks tax on held ODCs", cond := ["held for sale or use in manufacture"], refs := [⟨UsLaw.Usc.T26.«s4682», "h", some 49⟩], quote := "imposes a floor stocks tax on ODCs" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "a/3/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "a/3/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "ii", some 9⟩, rules := [{ kind := .effect, who := "floor stocks tax", what := "imposed on January 1 of each year after 1989", amt := "tentative tax amount - taxes previously imposed", refs := [⟨UsLaw.Cfr.T26.«s52.4682-4», "", none⟩, ⟨UsLaw.Usc.T26.«s4681», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4682», "", none⟩], quote := "floor stocks tax is imposed on January" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "ii/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "ii/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "ii/B/1", some 12⟩, rules := [{ kind := .definition, who := "ozone-depleting chemical", what := "chemical listed in section 4682(a)(2)", refs := [⟨UsLaw.Usc.T26.«s4682», "a/2", some 4⟩], quote := "ozone-depleting chemical” (ODC) means any chemical" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "ii/B/2", some 13⟩, rules := [{ kind := .definition, who := "United States", what := "50 States, DC, PR, possessions, CNMI, and Trust Territory", refs := [⟨UsLaw.Usc.T26.«s4612», "a/4", some 4⟩, ⟨UsLaw.Usc.T26.«s638», "", none⟩], quote := "United States” has the meaning given" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "ii/B/2/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "ii/B/2/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "ii/B/3", some 16⟩, rules := [{ kind := .definition, who := "manufacture", what := "includes production, and manufacturer includes producer", quote := "manufacture” when used with respect to" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "ii/B/4", some 17⟩, rules := [{ kind := .definition, who := "entered into the United States for consumption, use, or warehousing", what := "brought into customs territory, foreign trade zone, or other US", quote := "entered into the United States for consumption" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "ii/C", some 18⟩, rules := [{ kind := .definition, who := "importer", what := "person first selling or using goods after entry", refs := [⟨UsLaw.Cfr.T26.«s52.4681-1», "ii/B/4", some 17⟩], quote := "importer” means the person that first sells" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "ii/C/1", some 19⟩, rules := [{ kind := .effect, who := "post-1989 and post-1990 ODC rules", what := "apply to ODCs first sold or used post-1989 or post-1990", refs := [⟨UsLaw.Cfr.T26.«s52.4682-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s52.4682-2», "", none⟩, ⟨UsLaw.Cfr.T26.«s52.4682-3», "", none⟩, ⟨UsLaw.Cfr.T26.«s52.4682-4», "", none⟩], quote := "Post-1989 ODCs that the manufacturer or" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "ii/C/2", some 20⟩, rules := [{ kind := .effect, who := "imported taxable product rules", what := "apply to products first sold or used after 1989", quote := "Imported taxable products that the importer" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4681-1», "ii/C/3", some 21⟩, rules := [{ kind := .effect, who := "floor stocks tax rules", what := "apply to held post-1989 and post-1990 ODCs", quote := "Post-1989 ODCs held for sale" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3111-2», "a", some 0⟩, rules := [{ kind := .effect, who := "employer tax", what := "old-age, survivors, and disability insurance rate equals designated calendar percent", when := "wages paid in calendar years after 1954", quote := "rates of employer tax for old-age" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3111-2», "b", some 1⟩, rules := [{ kind := .effect, who := "employer tax", what := "hospital insurance rate equals designated calendar year percent", when := "wages paid in calendar years after 1965", quote := "rates of employer tax for hospital" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3111-2», "c", some 2⟩, rules := [{ kind := .procedure, who := "employer", what := "compute employer tax by applying effective rate to wages paid", refs := [⟨UsLaw.Cfr.T26.«s31.3111-2», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3111-2», "b", some 1⟩], quote := "employer tax is computed by applying" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s52_4682_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s52.4682-1»,
+noncomputable def c_s31_3111_3 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3111-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Secretary", what := "provide rules relating to tax imposed on ozone-depleting chemicals", refs := [⟨UsLaw.Usc.T26.«s4681», "", none⟩, ⟨UsLaw.Cfr.T26.«s52.4681-1», "a/1", some 1⟩], quote := "This section provides rules relating to" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "b/A", some 2⟩, rules := [{ kind := .effect, who := "ODC", what := "taxable under section 4681", cond := ["listed in section 4682(a)(2) on sale or use date", "manufactured in US or entered for consumption, use, warehousing"], exc := ["provided in paragraphs (c) through (g)"], refs := [⟨UsLaw.Usc.T26.«s4681», "", none⟩, ⟨UsLaw.Usc.T26.«s4682», "a/2", some 4⟩, ⟨UsLaw.Cfr.T26.«s52.4682-1», "b/B", some 3⟩, ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/D", some 12⟩, ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/D/d", some 15⟩], quote := "an ODC is taxable if" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "b/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii", some 4⟩, rules := [{ kind := .effect, who := "ODC", what := "taxable without regard to storage container type or size", quote := "taxable without regard to the type" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/A", some 5⟩, rules := [{ kind := .effect, who := "tax on post-1989 or post-1990 ODC", what := "imposed when mixture created not on subsequent sale or use", exc := ["provided in paragraphs (b)(2)(iii), (iv), (v)"], refs := [⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/B", some 6⟩, ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/D", some 12⟩], quote := "is imposed when the mixture is created" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/B", some 6⟩, rules := [{ kind := .exemption, who := "post-1989 or post-1990 ODC", what := "exempt from tax under section 4681 for mixtures created before 1990 or 1991", refs := [⟨UsLaw.Usc.T26.«s4681», "", none⟩], quote := "No tax is imposed under section 4681" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/B/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/B/2", some 8⟩, rules := [{ kind := .power, who := "manufacturer or importer", what := "elect to treat mixture sale or use as first sale or use", refs := [⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/B/1", some 7⟩, ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/C", some 9⟩, ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/D", some 12⟩], quote := "may elect to treat the sale" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/C/1", some 10⟩, rules := [{ kind := .effect, who := "1990 election", what := "applies to all post-1989 ODCs in mixtures sold or used post-1989", refs := [⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/B/1", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/C/2", some 11⟩, rules := [{ kind := .effect, who := "1991 election", what := "applies to all post-1990 ODCs in mixtures sold or used post-1990", refs := [⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/B/2", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/D", some 12⟩, rules := [{ kind := .procedure, who := "manufacturer or importer", what := "make mixture election on return reporting section 4681 tax liability", refs := [⟨UsLaw.Usc.T26.«s4681», "", none⟩], quote := "An election under this paragraph (b)(2)(iii) shall" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/D/i", some 13⟩, rules := [{ kind := .exemption, who := "manufacturer or importer", what := "exempt from tax when using ODC as feedstock to manufacture chemical", refs := [⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/D", some 12⟩], quote := "No tax is imposed on an ODC" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/D/ii", some 14⟩, rules := [{ kind := .exemption, who := "manufacturer or importer", what := "exempt from tax when selling ODC in qualifying sale as feedstock", quote := "Sells the ODC in a qualifying" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-1», "ii/D/d", some 15⟩, rules := [{ kind := .effect, who := "tax on ODC", what := "determined under section 4682(g) for rigid foam, halons, sterilants, inhalers", refs := [⟨UsLaw.Usc.T26.«s4682», "g", some 40⟩], quote := "The amount of tax imposed on an" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3111-3», "", none⟩, rules := [{ kind := .effect, who := "employer tax", what := "attaches at time wages are paid by employer", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "", none⟩], quote := "employer tax attaches at the time" }] }],
+    worded := [none] }
 
-noncomputable def c_s52_4682_2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s52.4682-2»,
+noncomputable def c_s31_3111_4 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3111-4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-2», "a/i", some 1⟩, rules := [{ kind := .effect, who := "ODCs sold in qualifying sales", what := "not taxed", scope := "feedstock", refs := [⟨UsLaw.Usc.T26.«s4682», "d/2", some 11⟩], quote := "ODCs sold in qualifying sales are not taxed" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-2», "a/ii", some 2⟩, rules := [{ kind := .effect, who := "ODCs sold in qualifying sales", what := "not taxed in 1990 and taxed at reduced rate in 1991–1993", scope := "rigid foam insulation", refs := [⟨UsLaw.Usc.T26.«s4682», "g", some 40⟩], quote := "not taxed in 1990 and are taxed" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-2», "a/iii", some 3⟩, rules := [{ kind := .effect, who := "ODCs sold in qualifying sales", what := "taxed at a reduced rate in 1993", scope := "medical sterilants", quote := "taxed at a reduced rate in 1993" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-2», "a/iv", some 4⟩, rules := [{ kind := .effect, who := "ODCs sold in qualifying sales", what := "taxed at a reduced rate in years after 1992", scope := "metered-dose inhalers", quote := "taxed at a reduced rate in years after 1992" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-2», "b", some 5⟩, rules := [{ kind := .definition, who := "qualifying sale", what := "sale satisfying requirements of this section", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-2», "b/i", some 6⟩, rules := [{ kind := .procedure, who := "manufacturer or importer", what := "obtain required certificate from purchaser", refs := [⟨UsLaw.Cfr.T26.«s52.4682-2», "ii/d", some 13⟩], quote := "Obtains a certificate in substantially the form" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-2», "b/ii", some 7⟩, rules := [{ kind := .procedure, who := "manufacturer or importer", what := "rely on certificate in good faith", refs := [⟨UsLaw.Cfr.T26.«s52.4682-2», "ii/c", some 12⟩], quote := "Relies on the certificate in good faith" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-2», "i", some 8⟩, rules := [{ kind := .procedure, who := "manufacturer or importer", what := "obtain rigid foam insulation certificate from purchaser", refs := [⟨UsLaw.Cfr.T26.«s52.4682-2», "ii/d", some 13⟩], quote := "Obtains a certificate in substantially the form" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-2», "ii", some 9⟩, rules := [{ kind := .procedure, who := "manufacturer or importer", what := "rely on rigid foam insulation certificate in good faith", refs := [⟨UsLaw.Cfr.T26.«s52.4682-2», "ii/c", some 12⟩], quote := "Relies on the certificate in good faith" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-2», "ii/i", some 10⟩, rules := [{ kind := .procedure, who := "manufacturer or importer", what := "obtain medical sterilant certificate from purchaser", refs := [⟨UsLaw.Cfr.T26.«s52.4682-2», "ii/d", some 13⟩], quote := "Obtains a certificate in substantially the form" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-2», "ii/ii", some 11⟩, rules := [{ kind := .procedure, who := "manufacturer or importer", what := "rely on medical sterilants certificate in good faith", refs := [⟨UsLaw.Cfr.T26.«s52.4682-2», "ii/c", some 12⟩], quote := "Relies on the certificate in good faith" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-2», "ii/c", some 12⟩, rules := [{ kind := .power, who := "Internal Revenue Service", what := "withdraw purchaser's right to provide certificate and notify supplier", quote := "may withdraw the right of a purchaser" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-2», "ii/d", some 13⟩, rules := [{ kind := .procedure, who := "purchaser", what := "execute certificate under penalties of perjury by authorized person", quote := "executed and signed under penalties of perjury" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3111-4», "", none⟩, rules := [{ kind := .effect, who := "employer", what := "liable for employer tax on wages paid for employment", quote := "employer is liable for the employer tax" }] }],
+    worded := [none] }
 
-noncomputable def c_s52_4682_3 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s52.4682-3»,
+noncomputable def c_s31_3111_5 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3111-5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "a", some 0⟩, rules := [{ kind := .purpose, who := "importer", what := "specifies rules for tax on imported taxable products under section 4681", refs := [⟨UsLaw.Usc.T26.«s4681», "", none⟩, ⟨UsLaw.Cfr.T26.«s52.4681-1», "a/2", some 5⟩], quote := "This section provides rules relating" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "a/i", some 1⟩, rules := [{ kind := .definition, who := "Imported Products Table", what := "Table set forth in paragraph (f)(6) of this section", refs := [⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/C/iii/2", some 14⟩], quote := "The term Imported Products Table" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "a/ii", some 2⟩, rules := [{ kind := .definition, who := "current Imported Products Table", what := "Table in effect on date product is first sold or used", quote := "The term current Imported Products" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "b", some 3⟩, rules := [{ kind := .definition, who := "imported taxable product", what := "product entered into US for consumption, use, warehousing listed in Table", exc := ["ii, ii/A, ii/B"], refs := [⟨UsLaw.Cfr.T26.«s52.4682-3», "b/A", some 4⟩, ⟨UsLaw.Cfr.T26.«s52.4682-3», "b/B", some 5⟩, ⟨UsLaw.Cfr.T26.«s52.4682-3», "ii", some 6⟩, ⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/A", some 7⟩, ⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/B", some 8⟩], quote := "the term “imported taxable product”" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "b/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "b/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "ii", some 6⟩, rules := [{ kind := .effect, who := "product", what := "not treated as imported taxable product", cond := ["ii/A", "ii/B"], refs := [⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/A", some 7⟩, ⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/B", some 8⟩], quote := "A product is not treated as" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/C", some 9⟩, rules := [{ kind := .effect, who := "product", what := "no tax is imposed on products entered before January 1, 1990", cond := ["products entered into US before 1990"], when := "before January 1, 1990", refs := [⟨UsLaw.Usc.T26.«s4681», "", none⟩], quote := "No tax is imposed if the" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/C/i", some 10⟩, rules := [{ kind := .effect, who := "ODC", what := "used as material if incorporated into the product", quote := "Incorporated into the product;" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/C/ii", some 11⟩, rules := [{ kind := .effect, who := "ODC", what := "used as material if released into atmosphere during manufacture", quote := "Released into the atmosphere in the" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/C/iii", some 12⟩, rules := [{ kind := .effect, who := "ODC", what := "used as material if otherwise used to extent cost properly allocable", quote := "Otherwise used in the manufacture of" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/C/iii/1", some 13⟩, rules := [{ kind := .effect, who := "imported product", what := "included in unlisted electronic items if component in HTS chapters 84, 85, 90", quote := "Is an electronic component listed in" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/C/iii/2", some 14⟩, rules := [{ kind := .effect, who := "imported product", what := "included if contains components under (1) exceeding 15 percent of product cost", refs := [⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/C/iii/1", some 13⟩], quote := "Contains components described in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/D", some 15⟩, rules := [{ kind := .procedure, who := "requester", what := "request must include Table ODC weight if adding or changing weight", quote := "The Table ODC weight that should" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-3», "ii/E", some 16⟩, rules := [{ kind := .procedure, who := "requester", what := "request must include data supporting the requested modification", quote := "The data supporting the request." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3111-5», "", none⟩, rules := [{ kind := .procedure, who := "employer", what := "pay employer tax to district director under Subpart G regulations", quote := "employer tax is payable to the district" }] }],
+    worded := [none] }
 
-noncomputable def c_s52_4682_4 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s52.4682-4»,
+noncomputable def c_s31_3111_6 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3111-6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-4», "a", some 0⟩, rules := [{ kind := .purpose, who := "person", what := "identify taxable ODCs, determine liability, compute floor stocks tax", refs := [⟨UsLaw.Usc.T26.«s4682», "h/1", some 50⟩, ⟨UsLaw.Cfr.T26.«s52.4681-1», "a/3", some 6⟩], quote := "This section provides rules for identifying" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-4», "b", some 1⟩, rules := [{ kind := .effect, who := "ODC", what := "floor stocks tax applies only if held for sale or further manufacture", quote := "floor stocks tax is imposed only on" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-4», "ii", some 2⟩, rules := [{ kind := .definition, who := "sale", what := "has meaning set forth in § 52.4681-1(c)(6)", quote := "sale shall have the meaning set" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-4», "ii/A", some 3⟩, rules := [{ kind := .definition, who := "held for use in further manufacture", what := "ODC used as material in article manufacture", refs := [⟨UsLaw.Cfr.T26.«s52.4682-4», "ii/B", some 4⟩], quote := "used as a material" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-4», "ii/B", some 4⟩, rules := [{ kind := .definition, who := "held for use in further manufacture", what := "article manufactured with ODC material will be held for sale", refs := [⟨UsLaw.Cfr.T26.«s52.4682-4», "ii/A", some 3⟩], quote := "Such article will be held for" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-4», "ii/B/1", some 5⟩, rules := [{ kind := .definition, who := "used as a material", what := "ODC will be incorporated into the article", quote := "Incorporated into the article" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-4», "ii/B/2", some 6⟩, rules := [{ kind := .definition, who := "used as a material", what := "ODC released into atmosphere in process of manufacturing article", quote := "Released into the atmosphere in the" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-4», "ii/C", some 7⟩, rules := [{ kind := .effect, who := "ODC", what := "tax determined by tentative tax amount and prior taxes", refs := [⟨UsLaw.Cfr.T26.«s52.4682-4», "ii/C/1", some 8⟩, ⟨UsLaw.Cfr.T26.«s52.4682-4», "ii/C/2", some 9⟩], quote := "tentative tax amount is determined" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-4», "ii/C/1", some 8⟩, rules := [{ kind := .effect, who := "tentative tax amount", what := "determined by rate in section 4681(b)(1)(B) and factors in section 4682(b)", refs := [⟨UsLaw.Usc.T26.«s4681», "b/1/B", some 8⟩, ⟨UsLaw.Usc.T26.«s4682», "b", some 5⟩], quote := "reference to the rate of tax" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-4», "ii/C/2", some 9⟩, rules := [{ kind := .effect, who := "floor stocks tax", what := "equals tentative tax amount exceeding taxes previously imposed on ODC", quote := "tentative tax amount exceeds the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-4», "ii/C/2/i", some 10⟩, rules := [{ kind := .definition, who := "ODCs subject to the 1991 floor stocks tax", what := "post-1990 ODCs that are subject to tax", when := "on January 1, 1991", quote := "Post-1990 ODCs that are subject" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-4», "ii/C/2/ii", some 11⟩, rules := [{ kind := .definition, who := "ODCs subject to the 1991 floor stocks tax", what := "post-1989 ODCs described in paragraph (d)(2) or (3)", when := "on January 1, 1991", quote := "Post-1989 ODCs that are described" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-4», "ii/C/2/iii", some 12⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from floor stocks tax unless holding threshold ODC amounts", when := "on January 1, 1994", amt := "at least 20 pounds", quote := "At least 20 pounds of ODCs" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s52_4682_5 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s52.4682-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "a", some 0⟩, rules := [{ kind := .purpose, who := "taxpayer", what := "rules for tax on exported ODCs", refs := [⟨UsLaw.Usc.T26.«s4681», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "b", some 1⟩, rules := [{ kind := .exemption, who := "manufacturer or importer", what := "no tax imposed on ODC sold in qualifying sale", exc := ["tax imposed if exemption amount exceeded"], refs := [⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/B/d", some 10⟩, ⟨UsLaw.Cfr.T26.«s52.4682-5», "b/A", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "b/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "b/B", some 3⟩, rules := [{ kind := .effect, who := "taxpayer", what := "tax equals excess of otherwise imposed tax over exemption amount", refs := [⟨UsLaw.Usc.T26.«s4682», "d/3", some 20⟩, ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/B", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/B", some 6⟩, rules := [{ kind := .effect, who := "taxpayer", what := "tax equals excess of otherwise imposed tax over exemption amount", refs := [⟨UsLaw.Usc.T26.«s4682», "d/3", some 20⟩, ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/B/iii", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/B/i", some 7⟩, rules := [{ kind := .effect, who := "manufacturer or importer", what := "post-1989 exemption amount includes percentage of permitted base production", refs := [⟨UsLaw.Usc.T26.«s4681», "", none⟩, ⟨UsLaw.Usc.T26.«s4682», "d", some 9⟩, ⟨UsLaw.Usc.T26.«s4682», "g", some 40⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/B/ii", some 8⟩, rules := [{ kind := .effect, who := "manufacturer or importer", what := "post-1989 exemption amount includes tax on additional EPA allowance production", refs := [⟨UsLaw.Usc.T26.«s4681», "", none⟩, ⟨UsLaw.Usc.T26.«s4682», "d", some 9⟩, ⟨UsLaw.Usc.T26.«s4682», "g", some 40⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/B/iii", some 9⟩, rules := [{ kind := .effect, who := "manufacturer or importer", what := "post-1989 exemption amount includes tax on imported post-1989 ODCs", refs := [⟨UsLaw.Usc.T26.«s4681», "", none⟩, ⟨UsLaw.Usc.T26.«s4682», "d", some 9⟩, ⟨UsLaw.Usc.T26.«s4682», "g", some 40⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/B/d", some 10⟩, rules := [{ kind := .definition, who := "qualifying sale for export", what := "sale by manufacturer or importer registered with IRS under unexpired certificate", refs := [⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/C/1", some 12⟩, ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/C/2", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/C", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/C/1", some 12⟩, rules := [{ kind := .procedure, who := "seller", what := "seller must hold unexpired purchaser certificate in good faith", refs := [⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/C/2", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/C/2", some 13⟩, rules := [{ kind := .effect, who := "seller", what := "sale not qualifying if seller has reason to disbelieve export", refs := [⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/C/2/i", some 14⟩, ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/C/2/ii", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/C/2/i", some 14⟩, rules := [{ kind := .procedure, who := "purchaser", what := "model certificate executed under penalties of perjury expires within one year", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s52.4682-5», "ii/C/2/ii", some 15⟩, rules := [{ kind := .procedure, who := "exporter", what := "exporter must maintain proof of export required by EPA", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s53_4940_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4940-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "a", some 0⟩, rules := [{ kind := .effect, who := "tax-exempt private foundation", what := "excise tax is 2 percent of net investment income", when := "taxable years beginning after September 30, 1977", amt := "2%", refs := [⟨UsLaw.Usc.T26.«s4940», "", none⟩, ⟨UsLaw.Usc.T26.«s4940», "c", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4940-1», "c", some 8⟩, ⟨UsLaw.Usc.T26.«s509», "", none⟩], quote := "" },
-        { kind := .effect, who := "tax-exempt private foundation", what := "excise tax is 4 percent of net investment income", when := "taxable years between Dec 31, 1969 and Oct 1, 1977", amt := "4%", refs := [⟨UsLaw.Usc.T26.«s4940», "", none⟩], quote := "" },
-        { kind := .procedure, who := "private foundation", what := "report section 4940 tax on annual Form 6033 return", refs := [⟨UsLaw.Usc.T26.«s6033», "", none⟩], quote := "" },
-        { kind := .duty, who := "private foundation", what := "pay tax annually at prescribed return filing time", refs := [⟨UsLaw.Usc.T26.«s6033», "", none⟩], quote := "" },
-        { kind := .effect, who := "non-exempt private foundation", what := "excise tax is imposed as prescribed in paragraph (b)", refs := [⟨UsLaw.Cfr.T26.«s53.4940-1», "b", some 1⟩], quote := "" },
-        { kind := .procedure, who := "non-exempt private foundation", what := "report tax by schedule attached to income tax return", exc := ["trust described in section 4947(a)(1)"], quote := "" },
-        { kind := .procedure, who := "trust described in section 4947(a)(1)", what := "report section 4940(b) tax on Form 5227", when := "taxable years ending on or after December 31, 1975", refs := [⟨UsLaw.Usc.T26.«s4940», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4940-1», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩], quote := "" },
-        { kind := .duty, who := "non-exempt private foundation", what := "pay section 4940(b) tax when Subtitle A income tax is due", refs := [⟨UsLaw.Usc.T26.«s4940», "b", some 1⟩], quote := "" },
-        { kind := .prohibition, who := "private foundation", what := "deduct, exclude, or credit against gross investment income or tax", exc := ["otherwise provided herein"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "b/1", some 2⟩, rules := [{ kind := .effect, who := "non-exempt private foundation", what := "tax equals excess of computed section 4940(a) and 511 over subtitle A", refs := [⟨UsLaw.Cfr.T26.«s53.4940-1», "b/1/i/A", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4940-1», "b/1/i/B", some 5⟩, ⟨UsLaw.Cfr.T26.«s53.4940-1», "b/1/ii", some 6⟩, ⟨UsLaw.Usc.T26.«s4940», "", none⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "b/1/i/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "b/1/i/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "b/1/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "b/2", some 7⟩, rules := [{ kind := .other, who := "private foundation", what := "illustrations of taxable foundation tax computations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "c", some 8⟩, rules := [{ kind := .definition, who := "net investment income", what := "sum of gross investment income and capital gain net income less deductions", refs := [⟨UsLaw.Cfr.T26.«s53.4940-1», "c/i", some 9⟩, ⟨UsLaw.Cfr.T26.«s53.4940-1», "c/ii", some 10⟩, ⟨UsLaw.Usc.T26.«s4940», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "c/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "c/ii", some 10⟩, rules := [{ kind := .effect, who := "private foundation", what := "Subtitle A principles apply to determine net investment income", exc := ["inconsistent with this section"], quote := "" },
-        { kind := .effect, who := "private foundation", what := "sections 103 and 265 apply to compute net investment income", refs := [⟨UsLaw.Usc.T26.«s103», "", none⟩, ⟨UsLaw.Usc.T26.«s265», "", none⟩, ⟨UsLaw.Usc.T26.«s4940», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "d", some 11⟩, rules := [{ kind := .definition, who := "gross investment income", what := "gross interest, dividends, rents, and royalties from all sources", exc := ["included in computing section 511 tax"], refs := [⟨UsLaw.Usc.T26.«s511», "", none⟩], quote := "" },
-        { kind := .effect, who := "private foundation", what := "interest, dividends, rents, and royalties from charitable assets are included", quote := "" },
-        { kind := .effect, who := "private foundation", what := "estate or section 4947(a)(1) or (2) distribution loses character", exc := ["4947(a)(2) post-May 26, 1969 transfer or section 671 applies"], refs := [⟨UsLaw.Usc.T26.«s4940», "", none⟩, ⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s671», "", none⟩], quote := "" },
-        { kind := .effect, who := "redemption distribution", what := "treated as not essentially equivalent to a dividend", cond := ["stock owned May 26, 1969", "required under s4943", "receives FMV"], refs := [⟨UsLaw.Usc.T26.«s302», "b/1", some 2⟩, ⟨UsLaw.Usc.T26.«s4943», "", none⟩, ⟨UsLaw.Usc.T26.«s4946», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s503», "b", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "e", some 12⟩, rules := [{ kind := .right, who := "private foundation", what := "deduct ordinary and necessary expenses for gross investment income", refs := [⟨UsLaw.Usc.T26.«s511», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4940-1», "ii", some 13⟩, ⟨UsLaw.Cfr.T26.«s53.4940-1», "ii/i", some 14⟩, ⟨UsLaw.Cfr.T26.«s53.4940-1», "ii/ii", some 15⟩, ⟨UsLaw.Cfr.T26.«s53.4940-1», "ii/iii", some 16⟩, ⟨UsLaw.Cfr.T26.«s53.4940-1», "ii/iv", some 17⟩], quote := "" },
-        { kind := .duty, who := "private foundation", what := "allocate dual-purpose personnel compensation between investment and exempt activities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "ii", some 13⟩, rules := [{ kind := .duty, who := "private foundation", what := "apportion deductions between exempt and non-exempt property uses", refs := [⟨UsLaw.Usc.T26.«s4940», "c/3", some 7⟩], quote := "" },
-        { kind := .prohibition, who := "private foundation", what := "deduct expenses not paid or incurred for investment purposes", refs := [⟨UsLaw.Usc.T26.«s170», "", none⟩, ⟨UsLaw.Usc.T26.«s172», "", none⟩, ⟨UsLaw.Usc.T26.«s642», "c", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "ii/i", some 14⟩, rules := [{ kind := .permission, who := "private foundation", what := "deduct straight line depreciation under section 167(b)(1) only", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "ii/ii", some 15⟩, rules := [{ kind := .permission, who := "private foundation", what := "deduct cost depletion without regard to section 613 percentage depletion", refs := [⟨UsLaw.Usc.T26.«s613», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "ii/iii", some 16⟩, rules := [{ kind := .effect, who := "private foundation", what := "depreciation and depletion basis determined under Subchapter O Part II", refs := [⟨UsLaw.Usc.T26.«s362», "c", some 4⟩, ⟨UsLaw.Usc.T26.«s4940», "c/3/B", some 9⟩, ⟨UsLaw.Usc.T26.«s4940», "c/4/B", some 14⟩, ⟨UsLaw.Cfr.T26.«s1.1015-1», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "ii/iv", some 17⟩, rules := [{ kind := .effect, who := "private foundation", what := "incidental charitable income expense deduction capped at gross investment income", quote := "" },
-        { kind := .effect, who := "capital gain net income", what := "includes only investment property and section 511 property gains/losses", exc := ["program-related investments under s4944(c)", "s511 tax computation", "exempt property"], refs := [⟨UsLaw.Usc.T26.«s4940», "", none⟩, ⟨UsLaw.Usc.T26.«s4944», "c", some 6⟩, ⟨UsLaw.Usc.T26.«s511», "", none⟩], quote := "" },
-        { kind := .effect, who := "qualifying distribution", what := "distribution of property under section 170(c)(1) or (2)(B) is not sale/disposition", refs := [⟨UsLaw.Usc.T26.«s170», "c/1", some 84⟩, ⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩, ⟨UsLaw.Usc.T26.«s4942», "", none⟩], quote := "" },
-        { kind := .effect, who := "gain basis", what := "basis for determining gain is greater of December 31, 1969 FMV or adjusted basis", refs := [⟨UsLaw.Cfr.T26.«s53.4940-1», "ii/iv/A", some 18⟩, ⟨UsLaw.Cfr.T26.«s53.4940-1», "ii/iv/B", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "ii/iv/A", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4940-1», "ii/iv/B", some 19⟩, rules := [{ kind := .effect, who := "loss basis", what := "basis for determining loss is Subchapter O Part II basis", refs := [⟨UsLaw.Usc.T26.«s362», "c", some 4⟩, ⟨UsLaw.Usc.T26.«s4940», "c/3/B", some 9⟩], quote := "" },
-        { kind := .effect, who := "capital loss", what := "deduct capital losses only against capital gains of the same year", refs := [⟨UsLaw.Usc.T26.«s4940», "c/3", some 7⟩, ⟨UsLaw.Usc.T26.«s4940», "c/4/A", some 13⟩], quote := "" },
-        { kind := .prohibition, who := "private foundation", what := "deduct excess capital losses against gross investment income or other years", refs := [⟨UsLaw.Usc.T26.«s4940», "c/3", some 7⟩], quote := "" },
-        { kind := .other, who := "private foundation", what := "illustrations of basis and capital gain/loss rules", quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s53_4941_a__1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4941(a)-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(a)-1», "a", some 0⟩, rules := [{ kind := .effect, who := "disqualified person", what := "pays excise tax on act of self-dealing", exc := ["a/i"], amt := "5 percent", refs := [⟨UsLaw.Usc.T26.«s4941», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4946», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4941», "e/2", some 41⟩, ⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "b", some 4⟩, ⟨UsLaw.Usc.T26.«s4941», "e/1", some 37⟩], quote := "imposes an excise tax on each act" },
-        { kind := .effect, who := "government official", what := "pays tax only if knowing act was self-dealing", cond := ["is government official participating in self-dealing"], refs := [⟨UsLaw.Usc.T26.«s4946», "a", some 0⟩], quote := "only if he knows that such act" },
-        { kind := .definition, who := "participating in an act of self-dealing", what := "engaging, taking part, or directing person to do", quote := "treated as participating in an act" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(a)-1», "a/i", some 1⟩, rules := [{ kind := .exemption, who := "securities purchase or sale", what := "excluded from being act of self-dealing", cond := ["normal exchange procedures", "parties unaware of identity", "normal volume"], exc := ["dealer is disqualified principal", "under 4941(d)(1)(B)"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(a)-1», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4941(a)-1», "a/iii", some 3⟩, ⟨UsLaw.Usc.T26.«s4941», "d/1/B", some 12⟩], quote := "will not constitute an act of self-dealing" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(a)-1», "a/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(a)-1», "a/iii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(a)-1», "b", some 4⟩, rules := [{ kind := .effect, who := "foundation manager", what := "pays excise tax on participation in self-dealing", cond := ["b/i", "b/ii", "b/iii"], amt := "2 1/2 percent", refs := [⟨UsLaw.Usc.T26.«s4941», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s4941», "a/1", some 1⟩], quote := "imposes an excise tax on the participation" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(a)-1», "b/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(a)-1», "b/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(a)-1», "b/iii", some 7⟩, rules := [{ kind := .definition, who := "participation", what := "silence or inaction when under duty, or action", exc := ["opposed act consistent with foundation responsibilities"], quote := "term “participation” shall include silence or inaction" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(a)-1», "i", some 8⟩, rules := [{ kind := .definition, who := "knowing", what := "actual facts knowledge, tax awareness, and negligence/awareness", refs := [⟨UsLaw.Usc.T26.«s4941», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(a)-1», "ii", some 9⟩, rules := [{ kind := .definition, who := "willful", what := "voluntary, conscious, and intentional", exc := ["unaware transaction is act of self-dealing"], quote := "deemed willful if it is voluntary" },
-        { kind := .definition, who := "due to reasonable cause", what := "exercise of foundation responsibilities with ordinary care", quote := "exercised his responsibility on behalf of" },
-        { kind := .effect, who := "participating person", what := "reliance on reasoned legal opinion negates knowing/willful", cond := ["full factual disclosure made to counsel"], refs := [⟨UsLaw.Usc.T26.«s4941», "", none⟩, ⟨UsLaw.Usc.T26.«s4941», "a/2", some 2⟩], quote := "ordinarily not be considered “knowing” or “willful”" },
-        { kind := .other, who := "person", what := "absence of counsel advice creates no adverse inference", quote := "absence of advice of counsel with respect" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s53_4941_b__1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4941(b)-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(b)-1», "a", some 0⟩, rules := [{ kind := .effect, who := "disqualified person", what := "pays additional excise tax for uncorrected self-dealing", cond := ["initial tax imposed", "uncorrected in taxable period"], amt := "200 percent", refs := [⟨UsLaw.Usc.T26.«s4941», "b/1", some 4⟩, ⟨UsLaw.Usc.T26.«s4941», "a/1", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "a", some 0⟩], quote := "imposes an excise tax in any case" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(b)-1», "b", some 1⟩, rules := [{ kind := .effect, who := "foundation manager", what := "pays tax if refusing correction of self-dealing", cond := ["tax imposed under 4941(b)(1)"], amt := "50 percent", refs := [⟨UsLaw.Usc.T26.«s4941», "b/2", some 5⟩, ⟨UsLaw.Usc.T26.«s4941», "b/1", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4941(c)-1», "b", some 3⟩], quote := "imposes an excise tax to be paid" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s53_4941_c__1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4941(c)-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(c)-1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "multiple liable persons", what := "jointly and severally liable for taxes imposed", refs := [⟨UsLaw.Usc.T26.«s4941», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4941», "b", some 3⟩], quote := "jointly and severally liable for the taxes" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(c)-1», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(c)-1», "b/1", some 4⟩, rules := [{ kind := .effect, who := "all foundation managers", what := "aggregate liability capped per act of self-dealing", amt := "$10,000 under each paragraph", refs := [⟨UsLaw.Usc.T26.«s4941», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s4941», "b/2", some 5⟩], quote := "maximum aggregate amount of tax collectible" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(c)-1», "b/2", some 5⟩, rules := [] }],
-    worded := [some 1, some 2, some 4, some 5] }
-
-noncomputable def c_s53_4941_d__1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4941(d)-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-1», "a", some 0⟩, rules := [{ kind := .definition, who := "self-dealing", what := "direct or indirect transaction described in section 53.4941(d)-2", refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "", none⟩, ⟨UsLaw.Usc.T26.«s4941», "", none⟩], quote := "" },
-        { kind := .exemption, who := "self-dealing", what := "transaction where disqualified person status arises only from transaction", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-1», "b/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-1», "b/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-1», "b/iii", some 4⟩, rules := [{ kind := .exemption, who := "indirect self-dealing", what := "business transaction meeting prior relationship, arm's length, and hardship tests", refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-1», "b/i", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-1», "b/ii", some 3⟩], quote := "" },
-        { kind := .exemption, who := "indirect self-dealing", what := "grant to independent intermediary organization without earmarking for government official", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-1», "i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-1», "ii", some 6⟩, rules := [{ kind := .exemption, who := "indirect self-dealing", what := "estate or revocable trust administration transaction meeting court approval and value", refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-1», "i", some 5⟩, ⟨UsLaw.Cfr.T26.«s1.641(b)-3», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4947», "", none⟩], quote := "" },
-        { kind := .exemption, who := "indirect self-dealing", what := "transaction with noncontrolled entity owned 35 percent or less by disqualified persons", refs := [⟨UsLaw.Usc.T26.«s4946», "a/1", some 1⟩], quote := "" },
-        { kind := .definition, who := "controlled", what := "organization whose actions foundation or managers can require by aggregating votes", refs := [⟨UsLaw.Usc.T26.«s4946», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-1», "ii/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-1», "ii/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-1», "ii/iii", some 9⟩, rules := [{ kind := .exemption, who := "indirect self-dealing", what := "customary retail transaction with controlled entity or between disqualified persons", cond := ["ii/i", "ii/ii", "ii/iii"], amt := "<= $5,000", quote := "" },
-        { kind := .exemption, who := "indirect self-dealing", what := "transaction permitted to private foundation by section 4941(d)(2)", refs := [⟨UsLaw.Usc.T26.«s4941», "d/2", some 17⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s53_4941_d__2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4941(d)-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "a", some 0⟩, rules := [{ kind := .effect, who := "sale or exchange of property", what := "constitutes an act of self-dealing", exc := ["provided in 53.4941(d)-3 or 53.4941(d)-4"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "", none⟩], quote := "constitute an act of self-dealing" },
-        { kind := .effect, who := "mortgaged property transfer", what := "treated as sale or exchange", cond := ["foundation assumes mortgage or takes subject to lien"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "a", some 0⟩], quote := "treated as a sale or exchange" },
-        { kind := .definition, who := "similar lien", what := "includes deeds of trust and vendors liens", exc := ["lien is insignificant to property value"], quote := "term “similar lien” shall include" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "b", some 1⟩, rules := [{ kind := .effect, who := "lease of property", what := "constitutes an act of self-dealing", exc := ["provided in (b)(2) or (b)(3)"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "b/i", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "b/iii", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "b/iv", some 5⟩], quote := "leasing of property between a disqualified person" },
-        { kind := .exemption, who := "lease without charge", what := "not an act of self-dealing", cond := ["lease is without charge"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "b", some 1⟩], quote := "shall not be an act of self-dealing if" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "b/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "b/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "b/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "b/iv", some 5⟩, rules := [{ kind := .exemption, who := "certain leases of office space", what := "not an act of self-dealing", cond := ["leased space has other tenants", "binding lease on October 9 1969", "not prohibited under 503(b)", "terms reflect arm's length transaction"], when := "taxable years beginning after December 31 1979", refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "b/i", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "b/iii", some 4⟩], quote := "shall not be an act of self-dealing if" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "c", some 6⟩, rules := [{ kind := .effect, who := "loan or credit extension", what := "constitutes an act of self-dealing", exc := ["provided in (c)(2), (3), or (4)"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "c", some 6⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "c/i", some 7⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "c/ii", some 8⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "c/iii", some 9⟩], quote := "lending of money or other extension of credit" },
-        { kind := .exemption, who := "loan without interest", what := "not an act of self-dealing", cond := ["loan is without interest or charge"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "c", some 6⟩], quote := "Subparagraph (1) of this paragraph shall not apply" },
-        { kind := .definition, who := "promise or pledge before maturity", what := "is not an extension of credit", cond := ["motivated by charitable intent", "unsupported by consideration"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "c", some 6⟩], quote := "is not an extension of credit" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "c/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "c/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "c/iii", some 9⟩, rules := [{ kind := .exemption, who := "general banking services", what := "not an act of self-dealing", cond := ["services reasonable and necessary", "compensation paid is not excessive", "checking or savings or safekeeping conditions met"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "c", some 6⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "c/i", some 7⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "c/ii", some 8⟩], quote := "not an act of self-dealing, where" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "d", some 10⟩, rules := [{ kind := .effect, who := "furnishing goods services or facilities", what := "constitutes an act of self-dealing", exc := ["provided in (d)(2), (d)(3), or 53.4941(d)-3(b)"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "d", some 10⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "b", some 1⟩], quote := "furnishing of goods, services, or facilities" },
-        { kind := .exemption, who := "furnishing to managers and employees", what := "not an act of self-dealing", cond := ["reasonable and necessary to performance", "compensation is not excessive"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "d", some 10⟩], quote := "is not an act of self-dealing if the value" },
-        { kind := .exemption, who := "furnishing without charge", what := "not an act of self-dealing", cond := ["furnished without charge"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "d", some 10⟩], quote := "shall not be an act of self-dealing if they are" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "e", some 11⟩, rules := [{ kind := .effect, who := "payment of compensation or expenses", what := "constitutes an act of self-dealing", exc := ["provided in 53.4941(d)-3(c)"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "c", some 2⟩], quote := "Payment of compensation" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "f", some 12⟩, rules := [{ kind := .effect, who := "transfer or use of assets", what := "constitutes an act of self-dealing", refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "f", some 12⟩], quote := "transfer to, or use by or for the benefit" },
-        { kind := .exemption, who := "satisfying pre-April 17 1973 pledge", what := "not an act of self-dealing", cond := ["pledge made on or before April 16 1973", "disqualified person obtains no substantial benefit"], when := "on or before April 16, 1973", refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "f", some 12⟩], quote := "shall not constitute an act of self-dealing to which" },
-        { kind := .effect, who := "incidental or tenuous benefit", what := "will not make use self-dealing", refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "f", some 12⟩], quote := "incidental or tenuous benefit from the use" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "f/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "f/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "f/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "f/iii/A", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "f/iii/B", some 17⟩, rules := [{ kind := .exemption, who := "noncompensatory indemnification", what := "4941(d)(1) shall not apply", cond := ["expenses reasonably incurred", "manager has not acted willfully"], exc := ["provided in 53.4941(d)-3(c)"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "c", some 2⟩, ⟨UsLaw.Usc.T26.«s4941», "d/1", some 10⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "f", some 12⟩], quote := "section 4941(d)(1) shall not apply to the indemnification" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "ii", some 18⟩, rules := [{ kind := .exemption, who := "noncompensatory insurance premiums", what := "4941(d)(1) shall not apply", exc := ["provided in 53.4941(d)-3(c)"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "c", some 2⟩, ⟨UsLaw.Usc.T26.«s4941», "d/1", some 10⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "f", some 12⟩], quote := "shall not apply to premiums for insurance" },
-        { kind := .effect, who := "noncompensatory indemnification or premiums", what := "not treated as part of compensation", scope := "chapter 42", refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "f", some 12⟩], quote := "Neither shall an indemnification or payment of insurance" },
-        { kind := .effect, who := "compensatory indemnification", what := "is an act of self-dealing", exc := ["total compensation is reasonable under chapter 42"], scope := "chapter 42", refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "ii/A", some 19⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "ii/B", some 20⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "ii/C", some 21⟩], quote := "compensatory expenses shall be an act of self-dealing" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "ii/A", some 19⟩, rules := [{ kind := .definition, who := "compensatory expense", what := "includes penalty tax or expense owed", scope := "paragraph (f)", quote := "compensatory expense for purposes of this paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "ii/B", some 20⟩, rules := [{ kind := .definition, who := "compensatory expense", what := "includes expense not reasonably incurred", scope := "paragraph (f)", quote := "Any expense not reasonably incurred by the manager" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "ii/C", some 21⟩, rules := [{ kind := .definition, who := "compensatory expense", what := "includes expense from willful conduct", scope := "paragraph (f)", quote := "Any expense resulting from an act or failure" },
-        { kind := .effect, who := "compensatory insurance premiums", what := "is an act of self-dealing", exc := ["total compensation is reasonable under chapter 42"], scope := "chapter 42", refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "ii/A", some 19⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "ii/B", some 20⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "ii/C", some 21⟩], quote := "shall be an act of self-dealing under this paragraph (f)" },
-        { kind := .exemption, who := "private foundation", what := "purchasing allocated combined insurance is not self-dealing", cond := ["premium allocated", "compensatory portion included in manager compensation"], scope := "chapter 42", refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "ii/C", some 21⟩], quote := "shall not be engaged in an act of self-dealing if" },
-        { kind := .definition, who := "indemnification", what := "includes reimbursement and direct payment of expenses", scope := "paragraph (f)", quote := "term indemnification shall include not only reimbursement" },
-        { kind := .effect, who := "taxable income determination", what := "made under chapter 1 regardless of chapter 42", scope := "chapter 1", refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-2», "ii/C", some 21⟩], quote := "gross income for individual income tax purposes is made" },
-        { kind := .effect, who := "de minimis items", what := "disregarded in determining reasonable compensation", scope := "chapter 42", refs := [⟨UsLaw.Usc.T26.«s132», "a/4", some 4⟩], quote := "may be disregarded for purposes of determining" },
-        { kind := .effect, who := "agreement to pay government official", what := "constitutes an act of self-dealing", exc := ["provided in 4941(d)(2)(G) or 53.4941(d)-3(e)"], refs := [⟨UsLaw.Usc.T26.«s4941», "d/2/G", some 24⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "e", some 7⟩, ⟨UsLaw.Usc.T26.«s4946», "c", some 22⟩], quote := "agreement by a private foundation to make any payment" },
-        { kind := .effect, who := "government official on unpaid leave", what := "treated as government official", refs := [⟨UsLaw.Usc.T26.«s4946», "c", some 22⟩], quote := "treated as a government official while on leave" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s53_4941_d__3 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4941(d)-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "a", some 0⟩, rules := [{ kind := .exemption, who := "transaction", what := "not an act of self-dealing", refs := [⟨UsLaw.Usc.T26.«s4941», "d/2/B", some 19⟩, ⟨UsLaw.Usc.T26.«s4941», "d/2/C", some 20⟩, ⟨UsLaw.Usc.T26.«s4941», "d/2/D", some 21⟩, ⟨UsLaw.Usc.T26.«s4941», "d/2/E", some 22⟩, ⟨UsLaw.Usc.T26.«s4941», "d/2/F", some 23⟩, ⟨UsLaw.Usc.T26.«s4941», "d/2/G", some 24⟩, ⟨UsLaw.Usc.T26.«s4941», "d/2/H", some 32⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "b", some 1⟩, rules := [{ kind := .exemption, who := "furnishing of goods, services, or facilities", what := "not an act of self-dealing", cond := ["made available to general public as favorably", "functionally related if furnished after May 16, 1973", "substantial non-disqualified persons actually utilize them"], refs := [⟨UsLaw.Usc.T26.«s4941», "d/2/D", some 21⟩, ⟨UsLaw.Usc.T26.«s4942», "j/5", some 99⟩, ⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "c", some 2⟩, rules := [{ kind := .exemption, who := "payment of compensation or expense reimbursement", what := "not an act of self-dealing", cond := ["for reasonable and necessary personal services", "compensation or reimbursement is not excessive"], exc := ["recipient is a Government official"], refs := [⟨UsLaw.Usc.T26.«s4941», "d/2/E", some 22⟩, ⟨UsLaw.Usc.T26.«s4946», "c", some 22⟩, ⟨UsLaw.Cfr.T26.«s1.162-7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "c/i", some 3⟩, rules := [{ kind := .exemption, who := "foundation", what := "not an act of self-dealing when making advance", cond := ["advance is reasonable in relation to duties"], amt := "ordinarily <= $500", refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "c/ii", some 4⟩, rules := [{ kind := .exemption, who := "foundation", what := "not an act of self-dealing when replenishing funds", cond := ["upon receipt of supporting vouchers"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "c/iii", some 5⟩, rules := [{ kind := .exemption, who := "foundation", what := "not an act of self-dealing when temporarily adding", cond := ["to cover anticipated extraordinary expenses"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "d", some 6⟩, rules := [{ kind := .exemption, who := "corporate transaction", what := "not an act of self-dealing", cond := ["pursuant to liquidation, merger, redemption, or reorganization", "all securities of class on same terms", "foundation receives no less than fair market value"], refs := [⟨UsLaw.Usc.T26.«s4941», "d/2/F", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "e/1", some 8⟩, rules := [{ kind := .exemption, who := "prize or award", what := "26 U.S.C. 4941(d)(1) does not apply", cond := ["excludable under section 74(b)", "official selected from general public"], refs := [⟨UsLaw.Usc.T26.«s4941», "d/1", some 10⟩, ⟨UsLaw.Usc.T26.«s74», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "e/2", some 9⟩, rules := [{ kind := .exemption, who := "scholarship or fellowship grant", what := "26 U.S.C. 4941(d)(1) does not apply", cond := ["excludable under section 117(a)", "for study at qualifying educational institution"], refs := [⟨UsLaw.Usc.T26.«s4941», "d/1", some 10⟩, ⟨UsLaw.Usc.T26.«s117», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "e/3", some 10⟩, rules := [{ kind := .exemption, who := "annuity or other plan payment", what := "26 U.S.C. 4941(d)(1) does not apply", cond := ["from qualified trust under section 401"], refs := [⟨UsLaw.Usc.T26.«s4941», "d/1", some 10⟩, ⟨UsLaw.Usc.T26.«s401», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "e/4", some 11⟩, rules := [{ kind := .exemption, who := "annuity or other payment", what := "26 U.S.C. 4941(d)(1) does not apply", cond := ["under plan meeting section 404(a)(2) requirements"], refs := [⟨UsLaw.Usc.T26.«s4941», "d/1", some 10⟩, ⟨UsLaw.Usc.T26.«s404», "a/2", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "e/5", some 12⟩, rules := [{ kind := .exemption, who := "non-money contribution, gift, services, or facilities", what := "26 U.S.C. 4941(d)(1) does not apply", cond := ["aggregate value <= $25 per calendar year"], amt := "<= $25", refs := [⟨UsLaw.Usc.T26.«s4941», "d/1", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "e/6", some 13⟩, rules := [{ kind := .exemption, who := "payment", what := "26 U.S.C. 4941(d)(1) does not apply", cond := ["made under 5 U.S.C. chapter 41"], refs := [⟨UsLaw.Usc.T26.«s4941», "d/1", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "e/7", some 14⟩, rules := [{ kind := .exemption, who := "travel expense payment or reimbursement", what := "26 U.S.C. 4941(d)(1) does not apply", cond := ["travel solely within United States for exempt purposes", "other travel expenses <= 125% statutory rate"], amt := "transportation actual cost + <= 125% 5 U.S.C. 5702(a) max", refs := [⟨UsLaw.Usc.T26.«s4941», "d/1", some 10⟩, ⟨UsLaw.Usc.T26.«s170», "c", some 83⟩, ⟨UsLaw.Usc.T5.«s5702», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "e/8", some 15⟩, rules := [{ kind := .exemption, who := "agreement to employ or make grant", what := "26 U.S.C. 4941(d)(1) does not apply", cond := ["for period after termination of government service", "entered within 90 days before termination"], refs := [⟨UsLaw.Usc.T26.«s4941», "d/1", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "e/9", some 16⟩, rules := [{ kind := .exemption, who := "conference costs, nonmonetary benefits, expense reimbursement", what := "26 U.S.C. 4941(d)(1) does not apply", cond := ["conference in furtherance of exempt purposes"], refs := [⟨UsLaw.Usc.T26.«s4941», "d/1", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-3», "e/10", some 17⟩, rules := [{ kind := .exemption, who := "compensation or expense reimbursement payment", what := "26 U.S.C. 4941(d)(1) does not apply", cond := ["official on leave without pay on 1969-12-31", "pursuant to commitment on or before 1969-12-31", "period after 1969-12-31 and before 1971-01-01"], refs := [⟨UsLaw.Usc.T26.«s4941», "d/1", some 10⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s53_4941_d__4 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4941(d)-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "a", some 0⟩, rules := [{ kind := .exemption, who := "transaction between foundation and corporation", what := "not act of self-dealing", cond := ["pursuant to terms of corporation's securities", "terms existed when securities acquired", "acquired by foundation before May 27, 1969"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "a", some 0⟩], quote := "shall not be an act of self-dealing" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "b", some 1⟩, rules := [{ kind := .exemption, who := "disposition of property to disqualified person", what := "not act of self-dealing", cond := ["owned by foundation on May 26, 1969", "required to dispose to avoid s4943 tax", "satisfies requirements of subparagraph (2)"], refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "b/i", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "b/ii", some 3⟩], quote := "shall not be an act of self-dealing" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "b/i", some 2⟩, rules := [{ kind := .effect, who := "disposition", what := "requires foundation receive fair market value or more", refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "b", some 1⟩], quote := "equals or exceeds the fair market value" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "b/ii", some 3⟩, rules := [{ kind := .effect, who := "disposition", what := "requires transaction not be prohibited under s503(b)", refs := [⟨UsLaw.Usc.T26.«s503», "b", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "b/i", some 2⟩], quote := "not have constituted a prohibited transaction" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "i", some 4⟩, rules := [{ kind := .effect, who := "property acquired under will or trust", what := "treated as owned on May 26, 1969", cond := ["acquired under will or trust specified"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "ii", some 5⟩, rules := [{ kind := .exemption, who := "leasing or lending between disqualified person and foundation", what := "not act of self-dealing", cond := ["pursuant to binding contract in effect October 9, 1969", "not prohibited transaction under s503(b)", "remains at least as favorable as arm's-length"], when := "taxable years beginning before January 1, 1980", refs := [⟨UsLaw.Usc.T26.«s503», "b", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "ii/i", some 6⟩, ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "ii/ii", some 7⟩], quote := "shall not be an act of self-dealing" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "ii/i", some 6⟩, rules := [{ kind := .effect, who := "leasing or lending contract", what := "must not be prohibited transaction under section 503(b)", refs := [⟨UsLaw.Usc.T26.«s503», "b", some 3⟩], quote := "was not a prohibited transaction" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "ii/ii", some 7⟩, rules := [{ kind := .effect, who := "leasing or lending of money", what := "must remain at least as favorable as arm's-length", quote := "remains throughout the term of the lease" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "ii/d/1", some 9⟩, rules := [{ kind := .exemption, who := "shared goods, services, or facilities", what := "not act of self-dealing", cond := ["pursuant to arrangement in effect before October 9, 1969", "arrangement not prohibited transaction under s503(b)", "arrangement would not be prohibited under s503(b)"], when := "taxable years beginning before January 1, 1980", refs := [⟨UsLaw.Usc.T26.«s503», "b", some 3⟩], quote := "shall not be an act of self-dealing" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "ii/d/2", some 10⟩, rules := [{ kind := .exemption, who := "use of property by foundation and disqualified person", what := "not act of self-dealing", cond := ["interests of both acquired before October 9, 1969"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(d)-4», "ii/d/2", some 10⟩], quote := "will not be an act of self-dealing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10] }
-
-noncomputable def c_s53_4941_e__1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4941(e)-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "a", some 0⟩, rules := [{ kind := .definition, who := "taxable period", what := "period from occurrence to earliest specified termination date", refs := [⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "a/i", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "a/iii", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "a/i", some 1⟩, rules := [{ kind := .effect, who := "taxable period end date", what := "mailing date of deficiency notice under section 6212", refs := [⟨UsLaw.Usc.T26.«s6212», "", none⟩, ⟨UsLaw.Usc.T26.«s4941», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "a/ii", some 2⟩, rules := [{ kind := .effect, who := "taxable period end date", what := "date on which correction is completed", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "a/iii", some 3⟩, rules := [{ kind := .effect, who := "taxable period end date", what := "date tax imposed by section 4941(a)(1) assessed", refs := [⟨UsLaw.Usc.T26.«s4941», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "b", some 4⟩, rules := [{ kind := .definition, who := "amount involved", what := "greater of property given or received", exc := ["/us/cfr/t26/s53.4941(e)-1/ii"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "ii", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "ii", some 5⟩, rules := [{ kind := .effect, who := "amount involved", what := "excess or alternative valuation under specified exception rules", refs := [⟨UsLaw.Usc.T26.«s4941», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4941», "b", some 3⟩, ⟨UsLaw.Usc.T26.«s4941», "d/2/F", some 23⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s53_4941_f__1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4941(f)-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(f)-1», "a", some 0⟩, rules := [{ kind := .effect, who := "§§ 53.4941(a)-1 through 53.4941(e)-1", what := "apply to acts of self-dealing engaged in after December 31, 1969", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T26.«s53.4941(f)-1», "b", some 1⟩], quote := "shall apply to all acts" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(f)-1», "b", some 1⟩, rules := [{ kind := .exemption, who := "payment to government official", what := "section 4941 shall not apply", cond := ["made pursuant to commitment prior to 1970", "in accordance with usual practices", "reasonable in amount"], when := "on or after January 1, 1970", refs := [⟨UsLaw.Cfr.T26.«s53.4941(f)-1», "b/i", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4941(f)-1», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4941(f)-1», "b/iii", some 4⟩], quote := "Section 4941 shall not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(f)-1», "b/i", some 2⟩, rules := [{ kind := .other, who := "disqualified person participation", what := "condition for self-dealing transitional rule", refs := [⟨UsLaw.Cfr.T26.«s53.4941(f)-1», "b", some 1⟩], quote := "participation (as defined in § 53.4941(a)-1(a)(3))" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(f)-1», "b/ii", some 3⟩, rules := [{ kind := .other, who := "transaction", what := "condition for self-dealing transitional rule", refs := [⟨UsLaw.Cfr.T26.«s53.4941(f)-1», "b", some 1⟩], quote := "transaction would not be a prohibited transaction" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4941(f)-1», "b/iii", some 4⟩, rules := [{ kind := .other, who := "act of self-dealing", what := "condition for self-dealing transitional rule", refs := [⟨UsLaw.Cfr.T26.«s53.4941(f)-1», "b", some 1⟩], quote := "act is corrected (within the meaning" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3111-6», "a", some 0⟩, rules := [{ kind := .effect, who := "erroneous refund", what := "treated as underpayment of 3111(a) tax and assessable by Secretary", cond := ["Families First Act credits refunded and employer not entitled"], refs := [⟨UsLaw.Usc.T26.«s3111», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6402», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6413», "b", some 6⟩], quote := "treated as an underpayment of the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3111-6», "b", some 1⟩, rules := [{ kind := .effect, who := "erroneous refund", what := "treated as underpayment of 3111(a) tax and assessable by Secretary", cond := ["CARES Act qualified wage credits refunded and employer not entitled"], refs := [⟨UsLaw.Usc.T26.«s3111», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6402», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6413», "b", some 6⟩], quote := "treated as an underpayment of the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3111-6», "c", some 2⟩, rules := [{ kind := .procedure, who := "Secretary", what := "take into account advance credits under Families First and CARES Acts", refs := [⟨UsLaw.Cfr.T26.«s31.3111-6», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3111-6», "b", some 1⟩], quote := "determination of any amount of credits" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3111-6», "d", some 3⟩, rules := [{ kind := .definition, who := "employers against whom an erroneous refund can be assessed", what := "includes persons treated as employer under sections 3401(d), 3504, 3511 and clients", refs := [⟨UsLaw.Usc.T26.«s3401», "d", some 43⟩, ⟨UsLaw.Usc.T26.«s3504», "", none⟩, ⟨UsLaw.Usc.T26.«s3511», "", none⟩, ⟨UsLaw.Usc.T26.«s3111», "a", some 0⟩], quote := "employers against whom an erroneous refund" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3111-6», "e", some 4⟩, rules := [{ kind := .effect, who := "section", what := "applies to credit refunds advanced or paid on or after July 24, 2020", when := "advanced or paid on or after July 24, 2020", quote := "section applies to all credit refunds" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s53_4942_a__1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4942(a)-1»,
+noncomputable def c_s31_3112_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3112-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "a", some 0⟩, rules := [{ kind := .penalty, who := "private foundation", what := "excise tax imposed on undistributed income", exc := ["provided in paragraph (b)"], amt := "15 percent", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "c/1/i", some 6⟩], quote := "imposes an excise tax of 15 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "b/i", some 2⟩, rules := [{ kind := .exemption, who := "private foundation", what := "initial excise tax does not apply", cond := ["operating foundation for taxable year"], refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "a", some 0⟩], quote := "For any taxable year for which" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "b/ii", some 3⟩, rules := [{ kind := .exemption, who := "private foundation", what := "initial excise tax does not apply to extent of incorrect valuation", cond := ["failure not willful and due reasonable cause", "distributed during allowable distribution period", "notifies Commissioner", "treated as made out of undistributed income"], refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "c/2/i", some 11⟩], quote := "solely because of incorrect valuation of assets" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "c/1/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "c/1/i/A", some 7⟩, rules := [{ kind := .definition, who := "taxable period", what := "beginning first day of taxable year ending mailing date", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "c/1/i", some 6⟩], quote := "period beginning with the first day" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "c/1/i/B", some 8⟩, rules := [{ kind := .definition, who := "taxable period", what := "beginning first day of taxable year ending assessment date", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "c/1/i", some 6⟩], quote := "date on which the initial excise tax" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "c/1/ii", some 9⟩, rules := [{ kind := .effect, who := "date of waiver or payment", what := "treated as end of taxable period", cond := ["notice of deficiency not mailed"], refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "c/1/i", some 6⟩], quote := "treated as the end of the taxable period" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "c/2/i", some 11⟩, rules := [{ kind := .definition, who := "allowable distribution period", what := "period beginning first day of succeeding year ending 90 days after notice", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "b/ii", some 3⟩], quote := "allowable distribution period” means the period" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "c/2/ii", some 12⟩, rules := [{ kind := .effect, who := "date of waiver or payment", what := "treated as end of allowable distribution period", cond := ["notice of deficiency not mailed"], refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "c/2/i", some 11⟩], quote := "treated as the end of the allowable distribution period" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "c/3", some 13⟩, rules := [{ kind := .other, who := "taxable events", what := "cross-reference to sections 4961(a) and 4963(e)", quote := "For rules relating to taxable events" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "c/4", some 14⟩, rules := [{ kind := .other, who := "paragraph (c) provisions", what := "illustrated by examples", quote := "provisions of this paragraph may be illustrated" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-1», "d", some 15⟩, rules := [{ kind := .effect, who := "section 4942 and regulations", what := "apply to taxable years beginning after December 31, 1969", quote := "shall only apply with respect to taxable years" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s53_4942_a__2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4942(a)-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "a", some 0⟩, rules := [{ kind := .definition, who := "undistributed income", what := "distributable amount minus qualifying distributions made before such time", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s4942», "", none⟩], quote := "the amount by which:" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "b/i", some 4⟩, rules := [{ kind := .effect, who := "distributable amount", what := "greater of minimum investment return or adjusted net income", when := "taxable years beginning before January 1, 1982", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii", some 6⟩, ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/d", some 17⟩], quote := "For taxable years beginning before January 1, 1982" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "b/ii", some 5⟩, rules := [{ kind := .effect, who := "distributable amount", what := "minimum investment return less taxes plus trust distributions", when := "taxable years beginning after December 31, 1981", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii", some 6⟩, ⟨UsLaw.Usc.T26.«s4940», "", none⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "For taxable years beginning after December 31, 1981" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii", some 6⟩, rules := [{ kind := .effect, who := "income portion of a distribution", what := "greater of section 643(b) income or guaranteed annuity or fixed percentage", refs := [⟨UsLaw.Usc.T26.«s643», "b", some 11⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "the income portion of a distribution" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/i", some 7⟩, rules := [{ kind := .effect, who := "minimum investment return", what := "net asset excess multiplied by applicable percentage", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/ii", some 8⟩, ⟨UsLaw.Usc.T26.«s514», "c/1", some 25⟩], quote := "The excess of the aggregate fair market value" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/ii", some 8⟩, rules := [{ kind := .definition, who := "aggregate fair market value", what := "monthly average securities, monthly average cash balances, other assets fair value", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/iii", some 9⟩, ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/iv", some 10⟩, ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/v", some 11⟩], quote := "the aggregate fair market value of all assets" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/iii", some 9⟩, rules := [{ kind := .exemption, who := "present interest in trust", what := "excluded from determining minimum investment return", cond := ["created and funded by another person"], refs := [⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "Any present interest of a foundation in any trust" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/iv", some 10⟩, rules := [{ kind := .exemption, who := "pledge", what := "excluded from determining minimum investment return", quote := "Any pledge to the foundation of money" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/v", some 11⟩, rules := [{ kind := .exemption, who := "exempt-purpose assets", what := "excluded from determining minimum investment return", quote := "Any assets used (or held for use) directly" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/v/1", some 12⟩, rules := [{ kind := .definition, who := "functionally related business", what := "trade or business not an unrelated trade or business", refs := [⟨UsLaw.Usc.T26.«s513», "", none⟩], quote := "A trade or business which is not an unrelated" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/v/2", some 13⟩, rules := [{ kind := .definition, who := "functionally related business", what := "related activity carried on within larger aggregate or complex of endeavors", refs := [⟨UsLaw.Usc.T26.«s4944», "c", some 6⟩], quote := "An activity which is carried on within a larger aggregate" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/v/3", some 14⟩, rules := [{ kind := .permission, who := "private foundation", what := "value qualifying securities on monthly basis using any reasonable consistent method", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/v", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/vi", some 15⟩, rules := [{ kind := .permission, who := "private foundation", what := "value annual assets as of any consistent day in taxable year", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/v", some 11⟩], quote := "may be valued as of any day in the private foundation's" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/vii", some 16⟩, rules := [{ kind := .effect, who := "asset held part of year", what := "fair market value multiplied by days held divided by taxable days", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/i", some 7⟩], quote := "any asset described in subparagraph (1)(i) of this paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "ii/d", some 17⟩, rules := [{ kind := .definition, who := "adjusted net income", what := "gross income under modifications minus allowable corporate deductions under modifications", refs := [⟨UsLaw.Usc.T26.«s11», "", none⟩, ⟨UsLaw.Usc.T26.«s103», "", none⟩, ⟨UsLaw.Usc.T26.«s4942», "", none⟩], quote := "the term “adjusted net income” means the excess" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s53_4942_a__3 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4942(a)-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "a", some 0⟩, rules := [{ kind := .effect, who := "qualifying distribution of property", what := "fair market value on date distribution is made", scope := "/us/usc/t26/s4942", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "a/i", some 1⟩, ⟨UsLaw.Usc.T26.«s4942», "", none⟩], quote := "the amount of a qualifying distribution" },
-        { kind := .effect, who := "qualifying distributions", what := "determined solely on cash receipts and disbursements method", scope := "/us/usc/t26/s4942", refs := [⟨UsLaw.Usc.T26.«s446», "c/1", some 3⟩], quote := "determined solely on the cash receipts" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "a/i", some 1⟩, rules := [{ kind := .definition, who := "qualifying distribution", what := "amount paid for section 170(c)(1) or (2)(B) purposes", exc := ["contribution to non-operating foundation or controlled entity"], refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "b", some 2⟩, ⟨UsLaw.Usc.T26.«s170», "c/1", some 84⟩, ⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩, ⟨UsLaw.Usc.T26.«s4944», "c", some 6⟩], quote := "paid to accomplish one or more" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "b", some 2⟩, rules := [{ kind := .definition, who := "qualifying distribution", what := "not contribution to controlled or non-operating org", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii/c", some 9⟩, ⟨UsLaw.Usc.T26.«s4942», "g/4/A/i", some 62⟩, ⟨UsLaw.Usc.T26.«s4942», "g/4/A/ii", some 63⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii", some 3⟩, rules := [{ kind := .definition, who := "qualifying distribution", what := "amount paid to acquire asset used for exempt purposes", refs := [⟨UsLaw.Usc.T26.«s170», "c/1", some 84⟩, ⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩], quote := "Any amount paid to acquire an" },
-        { kind := .definition, who := "qualifying distribution", what := "amount set aside within meaning of paragraph (b)", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii", some 3⟩], quote := "Any amount set aside within the" },
-        { kind := .definition, who := "controlled", what := "persons may require or prevent donee organization expenditures", quote := "require the donee organization to make" },
-        { kind := .effect, who := "qualifying distribution out of borrowed funds", what := "deemed made when borrowed funds actually distributed", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii", some 3⟩], quote := "deemed to have been made only" },
-        { kind := .right, who := "private foundation", what := "elect qualifying distribution at time loan principal repaid", cond := ["borrowed before 1970 and expended for exempt purpose"], refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii", some 3⟩], quote := "at the election of the foundation" },
-        { kind := .procedure, who := "private foundation", what := "elect by statement attached to annual Form 990", refs := [⟨UsLaw.Usc.T26.«s6033», "", none⟩], quote := "attaching a statement to the form" },
-        { kind := .effect, who := "interest payment on borrowed funds", what := "treated as deduction under section 53.4942(a)-2(d)(1)(ii)", quote := "payment of interest with respect to" },
-        { kind := .permission, who := "private foundation", what := "treat conversion of asset to exempt use as qualifying distribution", amt := "fair market value at conversion", quote := "may treat such conversion as a" },
-        { kind := .effect, who := "distribution to foreign organization", what := "treated as to public charity or operating foundation", cond := ["foundation made good faith determination of status"], refs := [⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩, ⟨UsLaw.Usc.T26.«s509», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4942», "j/3", some 88⟩], quote := "treated as a distribution made to" },
-        { kind := .definition, who := "foreign organization", what := "any organization not described in section 170(c)(2)(A)", refs := [⟨UsLaw.Usc.T26.«s170», "c/2/A", some 86⟩], quote := "foreign organization” means any organization that" },
-        { kind := .definition, who := "qualified tax practitioner", what := "attorney, CPA, or enrolled agent subject to Circular 230", quote := "qualified tax practitioner” means an attorney" },
-        { kind := .prohibition, who := "private foundation", what := "do not treat chapter 42 tax payment as qualifying distribution", quote := "payment of any tax imposed under" },
-        { kind := .permission, who := "private foundation", what := "treat approved or cash-distribution set-aside as qualifying distribution", cond := ["paid for specific project within 60 months"], refs := [⟨UsLaw.Usc.T26.«s4942», "g/2", some 44⟩, ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii/i", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii/ii", some 5⟩], quote := "treated as a qualifying distribution in" },
-        { kind := .power, who := "Commissioner", what := "extend 60 month period for paying set-aside amount", cond := ["suitability or cash distribution test satisfied"], quote := "extended by the Commissioner" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii/i", some 4⟩, rules := [{ kind := .effect, who := "suitability test", what := "satisfied if project better accomplished by set-aside", refs := [⟨UsLaw.Usc.T26.«s4944», "c", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii/ii", some 5⟩, rules := [{ kind := .effect, who := "cash distribution test", what := "satisfied if project incomplete and minimum amounts distributed", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii/iii", some 6⟩], quote := "cash distribution test is satisfied if" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii/iii", some 6⟩, rules := [{ kind := .effect, who := "set-aside amount", what := "treated under cash distribution test as distributed when paid", quote := "treated as distributed in the year" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii/iv", some 7⟩, rules := [{ kind := .procedure, who := "private foundation", what := "distribute minimum amount during four-year start-up period", amt := "at least formula sum", refs := [⟨UsLaw.Usc.T26.«s4942», "d", some 11⟩], quote := "" },
-        { kind := .effect, who := "start-up distribution", what := "includes distribution in creation year or within 5.5 months after", cond := ["created after 1971", "or reasonable estimate used"], quote := "treated as a distribution actually made" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii/v", some 8⟩, rules := [{ kind := .duty, who := "private foundation", what := "distribute full-payment period minimum amount in cash", amt := "100 percent of distributable amount", refs := [⟨UsLaw.Usc.T26.«s4942», "d", some 11⟩], quote := "not less than 100 percent" },
-        { kind := .effect, who := "excess cash distribution", what := "reduces full-payment period minimum amount in adjustment period", scope := "5 taxable years immediately following", quote := "excess shall be used to reduce" },
-        { kind := .penalty, who := "private foundation", what := "non-suitability set-aside disallowed if minimum distributions not made", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii/i", some 4⟩, ⟨UsLaw.Usc.T26.«s4942», "a", some 0⟩], quote := "not be treated as a qualifying" },
-        { kind := .permission, who := "private foundation", what := "correct non-willful failure to distribute full-payment minimum amount", cond := ["due to reasonable cause"], quote := "may correct the failure to so" },
-        { kind := .duty, who := "private foundation", what := "apply for Commissioner approval before end of set-aside year", cond := ["set-aside made under suitability test"], refs := [⟨UsLaw.Usc.T26.«s4942», "g/2/B/i", some 47⟩], quote := "apply for the Commissioner's approval of" },
-        { kind := .duty, who := "Commissioner", what := "approve or disapprove set-aside in writing", quote := "either approve or disapprove the set-aside" },
-        { kind := .duty, who := "private foundation", what := "submit attachment with Form 990 for cash test set-aside", refs := [⟨UsLaw.Usc.T26.«s6033», "", none⟩], quote := "submit an attachment with the return" },
-        { kind := .procedure, who := "private foundation", what := "record set-aside on books as pledge or obligation", quote := "evidenced by the entry of a" },
-        { kind := .permission, who := "private foundation", what := "seek contingent set-aside if barred by court order", quote := "seek and obtain a set-aside for" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii/c", some 9⟩, rules := [{ kind := .definition, who := "qualifying distribution", what := "includes contribution to 501(c)(3) org redistributed out of corpus", cond := ["redistributed within 1 year", "adequate records kept"], refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii/d", some 10⟩], quote := "qualifying distribution” includes (in the year" },
-        { kind := .duty, who := "donee organization", what := "distribute value equal to contributions and have no undistributed income", when := "close of first taxable year after", quote := "distribute (within the meaning of this" },
-        { kind := .permission, who := "donee organization", what := "elect to treat prior corpus distribution as current redistribution", cond := ["within preceding 5 years", "not otherwise availed"], refs := [⟨UsLaw.Usc.T26.«s170», "b/1/E/ii", some 36⟩, ⟨UsLaw.Usc.T26.«s6033», "", none⟩], quote := "elect to treat as a current" },
-        { kind := .effect, who := "secondary donee payment", what := "not attributed to distributing foundation if unearmarked and independent", quote := "not be regarded as a contribution" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii/d", some 10⟩, rules := [{ kind := .effect, who := "qualifying distribution", what := "treated as made first from preceding year, then current, then corpus", refs := [⟨UsLaw.Usc.T26.«s4942», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.4942(a)-2», "a", some 0⟩], quote := "treated as made: (i) First out" },
-        { kind := .right, who := "private foundation", what := "elect to treat qualifying distribution as from prior year or corpus", refs := [⟨UsLaw.Usc.T26.«s6033», "", none⟩], quote := "elect to treat any portion of" },
-        { kind := .right, who := "private foundation", what := "revoke election in whole or part during taxable year", refs := [⟨UsLaw.Usc.T26.«s6033», "", none⟩], quote := "election may be revoked in whole" },
-        { kind := .permission, who := "private foundation", what := "carry over excess qualifying distributions to reduce distributable amounts", scope := "5 taxable years in adjustment period", refs := [⟨UsLaw.Usc.T26.«s4942», "a", some 0⟩], quote := "excess may be used to reduce" },
-        { kind := .definition, who := "excess qualifying distributions", what := "qualifying distributions over distributable amount", refs := [⟨UsLaw.Usc.T26.«s170», "b/1/E/ii", some 36⟩, ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii/c", some 9⟩, ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii/d", some 10⟩], quote := "excess of qualifying distributions is created" },
-        { kind := .effect, who := "adjustment period excess carryover", what := "extinguished if organization ceases to be subject to tax", refs := [⟨UsLaw.Usc.T26.«s4942», "a", some 0⟩], quote := "may not be carried over to" },
-        { kind := .effect, who := "paragraphs (a)(2)(i) and (a)(6)", what := "effective with respect to distributions made after September 25, 2015", refs := [⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "a/i", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4942(a)-3», "ii", some 3⟩], quote := "effective on and apply with respect" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s53_4942_b__1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4942(b)-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "a/i", some 1⟩, rules := [{ kind := .definition, who := "operating foundation", what := "private foundation meeting specified distribution and § 53.4942(b)-2 tests", when := "taxable years before January 1, 1982", refs := [⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "a", some 0⟩], quote := "substantially all of the foundation's adjusted" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "a/ii", some 2⟩, rules := [{ kind := .definition, who := "operating foundation", what := "private foundation meeting specified distribution and § 53.4942(b)-2 tests", when := "taxable years after December 31, 1981", refs := [⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "a/ii/A", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "a/ii/B", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "a", some 0⟩], quote := "substantially all of the lesser of" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "a/ii/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "a/ii/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "ii", some 5⟩, rules := [{ kind := .definition, who := "principal functional purpose", what := "operating and maintaining specified residential facilities with primary direct engagement", refs := [⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "a/ii", some 2⟩], quote := "operating and maintaining residential facilities for" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "ii/A", some 6⟩, rules := [{ kind := .definition, who := "significant involvement", what := "direct poverty relief activities supervised continuously by foundation staff", refs := [⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "ii", some 5⟩], quote := "relief of poverty or human distress" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "ii/B", some 7⟩, rules := [{ kind := .definition, who := "significant involvement", what := "staff-supervised discipline activities where foundation makes grants furthering individual involvement", refs := [⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "ii", some 5⟩], quote := "specialized skills, expertise, or involvement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s53_4942_b__2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4942(b)-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "a/i", some 1⟩, rules := [{ kind := .effect, who := "private foundation", what := "satisfy assets test", cond := ["substantially more than half assets devoted directly", "directly to active exempt purpose or functionally related businesses"], quote := "satisfy the assets test under the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "a/ii", some 2⟩, rules := [{ kind := .effect, who := "private foundation", what := "satisfy assets test", cond := ["substantially more than half assets are controlled stock", "substantially all assets of controlled corporation so devoted"], refs := [⟨UsLaw.Usc.T26.«s368», "c", some 54⟩], quote := "stock of a corporation which is controlled" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "a/iii", some 3⟩, rules := [{ kind := .effect, who := "private foundation", what := "satisfy assets test", cond := ["substantially more than half assets are described combination"], quote := "are in part assets which are described" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "ii/A", some 5⟩, rules := [{ kind := .effect, who := "assets held for extending credit or making funds available", what := "not considered assets devoted directly to active conduct", quote := "not considered assets devoted directly to the active" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "ii/B", some 6⟩, rules := [{ kind := .effect, who := "amount set aside under 53.4942(b)-1(b)(1)", what := "not treated as asset devoted directly to active conduct", quote := "shall not be treated as an asset" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "ii/B/i", some 7⟩, rules := [{ kind := .effect, who := "private foundation", what := "satisfy support test", cond := ["substantially all support from public and five exempt organizations"], refs := [⟨UsLaw.Usc.T26.«s509», "e", some 26⟩, ⟨UsLaw.Usc.T26.«s4946», "a/1/H", some 12⟩], quote := "satisfy the support test under the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "ii/B/ii", some 8⟩, rules := [{ kind := .effect, who := "private foundation", what := "satisfy support test", cond := ["not over 25 percent from any one exempt organization"], quote := "Not more than 25 percent of its" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "ii/B/iii", some 9⟩, rules := [{ kind := .effect, who := "private foundation", what := "satisfy support test", cond := ["not over half from gross investment income"], refs := [⟨UsLaw.Usc.T26.«s509», "d", some 19⟩], quote := "Not more than half of its support" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "ii/B/iv", some 10⟩, rules := [{ kind := .effect, who := "foundation", what := "treat individual trust or corporate support exceeding 1 percent as limited", refs := [⟨UsLaw.Cfr.T26.«s53.4942(b)-3», "", none⟩, ⟨UsLaw.Usc.T26.«s4946», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T26.«s170», "c/1", some 84⟩], quote := "taken into account as support from the general public" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s53_4942_b__3 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4942(b)-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-3», "a", some 0⟩, rules := [{ kind := .permission, who := "foundation", what := "satisfy tests on 3-out-of-4-year or aggregation basis", refs := [⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "", none⟩], quote := "satisfy the income test and either the assets" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-3», "b", some 1⟩, rules := [{ kind := .effect, who := "organization organized after December 31, 1969", what := "treated as operating foundation", cond := ["satisfies tests for first taxable year of existence"], refs := [⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "", none⟩], quote := "treated as an operating foundation only if" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-3», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-3», "c/1", some 3⟩, rules := [{ kind := .effect, who := "organization organized before December 31, 1969", what := "treated as new organization for paragraph (b)", cond := ["changes methods of operation prior to first taxable year after 1972"], refs := [⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "", none⟩], quote := "treated as a new organization for purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-3», "c/2", some 4⟩, rules := [{ kind := .effect, who := "organization organized before December 31, 1969", what := "treated as new organization for paragraph (b)", cond := ["made good faith determination of likelihood to satisfy tests"], refs := [⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "", none⟩], quote := "made a good faith determination" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-3», "c/3", some 5⟩, rules := [{ kind := .effect, who := "organization organized before December 31, 1969", what := "treated as new organization for paragraph (b)", cond := ["attaches good faith determination to return under section 6033"], refs := [⟨UsLaw.Usc.T26.«s6033», "", none⟩], quote := "Such good faith determination is attached to" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-3», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-3», "d/i", some 7⟩, rules := [{ kind := .effect, who := "grants or contributions to operating foundation", what := "status not affected until public notice unless made after disqualifying act", refs := [⟨UsLaw.Usc.T26.«s170», "", none⟩, ⟨UsLaw.Usc.T26.«s4942», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "", none⟩], quote := "will not be affected until notice of change" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4942(b)-3», "d/ii", some 8⟩, rules := [{ kind := .effect, who := "grants or contributions to operating foundation", what := "status not affected until public notice unless contributor knew of notice", refs := [⟨UsLaw.Cfr.T26.«s53.4942(b)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4942(b)-2», "", none⟩, ⟨UsLaw.Usc.T26.«s4946», "b", some 19⟩], quote := "acquired knowledge that the Commissioner has given notice" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s53_4943_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4943-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-1», "", none⟩, rules := [{ kind := .effect, who := "private foundation and disqualified persons", what := "holdings limited to 20 percent or zero in sole proprietorship", refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩, ⟨UsLaw.Usc.T26.«s4946», "a", some 0⟩], quote := "combined holdings of a private foundation and all" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3112-1», "", none⟩, rules := [{ kind := .effect, who := "federal instrumentality exemption", what := "ineffectual as to employer tax unless expressly referencing section 3111 or 1410", exc := ["provision grants specific exemption referencing 3111 or 1410"], refs := [⟨UsLaw.Usc.T26.«s3111», "", none⟩, ⟨UsLaw.Usc.T26.«s3112», "", none⟩], quote := "makes ineffectual as to the employer" }] }],
     worded := [none] }
 
-noncomputable def c_s53_4943_10 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4943-10»,
+noncomputable def c_s31_3121_a__1__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(1)-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-10», "a/1", some 1⟩, rules := [{ kind := .definition, who := "business enterprise", what := "includes active conduct of trade or business regularly carried on", refs := [⟨UsLaw.Usc.T26.«s513», "", none⟩, ⟨UsLaw.Usc.T26.«s4943», "d/4", some 58⟩, ⟨UsLaw.Cfr.T26.«s53.4943-10», "b", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4943-10», "c", some 4⟩], quote := "term “business enterprise” includes" },
-        { kind := .effect, who := "trade or business activity", what := "not excluded from business enterprise merely because lacking profit", refs := [⟨UsLaw.Usc.T26.«s513», "", none⟩], quote := "no part of such trade or" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-10», "a/2", some 2⟩, rules := [{ kind := .effect, who := "bond or evidence of indebtedness", what := "does not constitute holding in enterprise unless determined equitable interest", quote := "does not constitute a holding in" },
-        { kind := .effect, who := "leasehold interest in real property", what := "not interest in business enterprise unless interest in unrelated business profits", refs := [⟨UsLaw.Usc.T26.«s513», "", none⟩], quote := "lease-hold interest in real property" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-10», "b", some 3⟩, rules := [{ kind := .exemption, who := "functionally related business", what := "excluded from definition of business enterprise", refs := [⟨UsLaw.Usc.T26.«s4942», "j/5", some 99⟩, ⟨UsLaw.Usc.T26.«s4943», "d/4", some 58⟩], quote := "does not include a functionally related" },
-        { kind := .exemption, who := "program-related investments", what := "excluded from business holdings", refs := [⟨UsLaw.Usc.T26.«s4944», "c", some 6⟩], quote := "business holdings do not include program-related" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-10», "c", some 4⟩, rules := [{ kind := .exemption, who := "trade or business with passive source income", what := "excluded from business enterprise", cond := ["at least 95 percent of gross income is passive"], refs := [⟨UsLaw.Usc.T26.«s4943», "d/4", some 58⟩], quote := "does not include a trade or" },
-        { kind := .permission, who := "private foundation", what := "may substitute 10-year average passive source gross income percentage", cond := ["less than 95 percent of income is from passive sources"], quote := "foundation may, in applying this 95" },
-        { kind := .effect, who := "stock in passive holding company", what := "not considered holding in business enterprise", refs := [⟨UsLaw.Usc.T26.«s4943», "d/1", some 51⟩], quote := "not to be considered a holding" },
-        { kind := .definition, who := "gross income from passive sources", what := "includes dividends, interest, royalties, rent, and property disposition gains", refs := [⟨UsLaw.Usc.T26.«s512», "b/1", some 35⟩, ⟨UsLaw.Usc.T26.«s512», "b/2", some 36⟩, ⟨UsLaw.Usc.T26.«s512», "b/3", some 37⟩, ⟨UsLaw.Usc.T26.«s512», "b/5", some 46⟩, ⟨UsLaw.Usc.T26.«s514», "", none⟩], quote := "Gross income from passive sources, for" },
-        { kind := .definition, who := "gross income from passive sources", what := "includes goods sale markup where seller performs no physical functions", quote := "income from the sale of goods" },
-        { kind := .effect, who := "common parent in affiliated group", what := "substitute consolidated gross income in passive source test", quote := "substitute “consolidated gross income” in subparagraph" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-10», "ii", some 5⟩, rules := [{ kind := .definition, who := "affiliated group", what := "defined as in section 1504(a) without regard to subsections (b)-(e)", refs := [⟨UsLaw.Usc.T26.«s1504», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s1504», "b", some 26⟩], quote := "term affiliated group shall have the" },
-        { kind := .effect, who := "formerly program-related interest", what := "treated as acquired other than by purchase", cond := ["fails paragraph (b) requirements"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩, ⟨UsLaw.Cfr.T26.«s53.4943-10», "b", some 3⟩], quote := "treated as having been acquired other" },
-        { kind := .effect, who := "formerly non-enterprise interest", what := "treated as acquired by purchase by disqualified person", exc := ["readjustment under § 53.4943-7(d)(1)", "not effectively controlled by foundation"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩, ⟨UsLaw.Cfr.T26.«s53.4943-6», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4943-7», "", none⟩], quote := "treated as having been acquired by" },
-        { kind := .effect, who := "non-effectively controlled interest becoming business enterprise", what := "treated as acquired other than by purchase", cond := ["foundation establishes lack of effective control"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩], quote := "treated as acquired other than by" },
-        { kind := .definition, who := "sole proprietorship", what := "business enterprise meeting specified ownership requirements", refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4943-10», "ii/1", some 6⟩, ⟨UsLaw.Cfr.T26.«s53.4943-10», "ii/2", some 7⟩, ⟨UsLaw.Cfr.T26.«s53.4943-10», "ii/3", some 8⟩], quote := "term “sole proprietorship” means any" },
-        { kind := .effect, who := "sole proprietorship sold in part", what := "treated as partnership under section 4943", cond := ["foundation sells equity interest"], refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩], quote := "treated as a partnership under section" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-10», "ii/1", some 6⟩, rules := [{ kind := .effect, who := "sole proprietorship", what := "business enterprise actually and directly owned by private foundation", refs := [⟨UsLaw.Cfr.T26.«s53.4943-10», "ii", some 5⟩], quote := "actually and directly owned by" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-10», "ii/2", some 7⟩, rules := [{ kind := .effect, who := "sole proprietorship", what := "business enterprise in which foundation has 100 percent equity interest", refs := [⟨UsLaw.Cfr.T26.«s53.4943-10», "ii", some 5⟩], quote := "100 percent equity interest" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-10», "ii/3", some 8⟩, rules := [{ kind := .effect, who := "sole proprietorship", what := "business enterprise not held by corporation, trust, or other entity", refs := [⟨UsLaw.Cfr.T26.«s53.4943-10», "ii", some 5⟩], quote := "not held by a corporation, trust" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "a/1/i", some 2⟩, rules := [{ kind := .exemption, who := "employer remuneration to employee", what := "excluded from wages for excess over $4,200", when := "after 1954 and before 1959", amt := "$4,200", quote := "which exceeds the first $4,200" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "a/1/ii", some 3⟩, rules := [{ kind := .exemption, who := "employer remuneration to employee", what := "excluded from wages for excess over $4,800", when := "after 1958 and before 1966", amt := "$4,800", quote := "which exceeds the first $4,800" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "a/1/iii", some 4⟩, rules := [{ kind := .exemption, who := "employer remuneration to employee", what := "excluded from wages for excess over $6,600", when := "after 1965 and before 1968", amt := "$6,600", quote := "which exceeds the first $6,600" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "a/1/iv", some 5⟩, rules := [{ kind := .exemption, who := "employer remuneration to employee", what := "excluded from wages for excess over $7,800", when := "after 1967 and before 1972", amt := "$7,800", quote := "which exceeds the first $7,800" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "a/1/v", some 6⟩, rules := [{ kind := .exemption, who := "employer remuneration to employee", what := "excluded from wages for excess over $9,000", when := "after 1971 and before 1973", amt := "$9,000", quote := "which exceeds the first $9,000" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "a/1/vi", some 7⟩, rules := [{ kind := .exemption, who := "employer remuneration to employee", what := "excluded from wages for excess over $10,800", when := "after 1972 and before 1974", amt := "$10,800", quote := "which exceeds the first $10,800" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "a/1/vii", some 8⟩, rules := [{ kind := .exemption, who := "employer remuneration to employee", what := "excluded from wages for excess over $13,200", when := "after 1973 and before 1975", amt := "$13,200", quote := "which exceeds the first $13,200" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "a/1/viii", some 9⟩, rules := [{ kind := .exemption, who := "employer remuneration to employee", what := "excluded from wages for excess over contribution and benefit base", when := "after 1974", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "j", some 11⟩, ⟨UsLaw.Cfr.T26.«s31.3121(q)-1», "", none⟩], quote := "which exceeds the amount equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "a/2", some 10⟩, rules := [{ kind := .effect, who := "annual wage limitation", what := "applies only to remuneration from same employer exceeding limitation in calendar year", quote := "annual wage limitation applies only if" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "a/3", some 11⟩, rules := [{ kind := .effect, who := "annual wage limitation", what := "applies separately to remuneration received from each employer in calendar year", refs := [⟨UsLaw.Usc.T26.«s6413», "c", some 7⟩, ⟨UsLaw.Cfr.T26.«s31.6413(c)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3121(s)-1», "", none⟩], quote := "applies to the remuneration received during" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "b/1", some 13⟩, rules := [{ kind := .effect, who := "predecessor remuneration paid to employee", what := "considered paid by successor for annual wage limitation", cond := ["successor acquires trade or business property and immediately employs individual"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "j", some 11⟩], quote := "considered as having been paid by" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "b/2", some 14⟩, rules := [{ kind := .effect, who := "predecessor wages", what := "treated as paid by successor if acquisition, employment, and timing conditions met", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "b/2/i", some 15⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "b/2/ii", some 16⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "b/2/iii", some 17⟩], quote := "treated as having been paid to" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "b/2/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "b/2/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "b/2/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "b/3", some 18⟩, rules := [{ kind := .effect, who := "method of property acquisition", what := "immaterial for attributing predecessor wages to successor", quote := "method of acquisition by an employer" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "b/4", some 19⟩, rules := [{ kind := .definition, who := "substantially all property of separate unit", what := "essential operation property or relatively self-sustaining entity property", quote := "Substantially all the property used in" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "b/5", some 20⟩, rules := [{ kind := .effect, who := "successor", what := "receives credit for predecessor wages only if employment contiguity requirements are satisfied", quote := "successor may receive credit for wages" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "b/6", some 21⟩, rules := [{ kind := .effect, who := "exempt section 501(c)(3) corporation activity", what := "considered trade or business if waiver certificate was in effect", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3121», "k", some 191⟩], quote := "considered to be its trade or business" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
-noncomputable def c_s53_4943_11 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4943-11»,
+noncomputable def c_s31_3121_a__10__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(10)-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-11», "a", some 0⟩, rules := [{ kind := .effect, who := "§ 53.4943-1 through 53.4943-11", what := "take effect for taxable years beginning after December 31, 1969", exc := ["otherwise provided by such sections"], refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩], quote := "shall take effect for taxable years" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-11», "b", some 1⟩, rules := [{ kind := .exemption, who := "acquisition of excess holdings", what := "section 4943(a)(1) does not apply", cond := ["acquisition prior to February 2, 1973", "correction occurs within prescribed period"], refs := [⟨UsLaw.Usc.T26.«s4943», "a/1", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4943-9», "c", some 5⟩, ⟨UsLaw.Cfr.T26.«s53.4943-9», "b", some 4⟩], quote := "section 4943(a)(1) shall not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-11», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "holdings not held by decedent", what := "§ 53.4943-6(b)(1) decedent acquisition rule does not apply", cond := ["after-acquired property acquisition on or before May 22, 1984"], quote := "shall not apply to acquisitions of" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-11», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "purchase by estate", what := "§ 53.4943-6(b)(1) disqualified person purchase rule does not apply", cond := ["purchases occurring on or before May 22, 1984"], quote := "shall not apply to purchases occurring" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-11», "d", some 5⟩, rules := [{ kind := .permission, who := "private foundation", what := "elect that § 53.4943-8(c)(4) and § 53.4943-10(c)(3) not apply", cond := ["interest held on or before May 22, 1984"], when := "prior to February 22, 1985", quote := "may elect to have both" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-11», "e", some 6⟩, rules := [{ kind := .effect, who := "non-business enterprise interest", what := "treated as acquired other than by purchase for section 4943(c)(6)", cond := ["becomes business enterprise interest prior to May 22, 1984"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩], quote := "will be treated as having been acquired" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-11», "f", some 7⟩, rules := [{ kind := .effect, who := "private foundation present holdings", what := "determined using same rules applying under section 4943(f)(7)", cond := ["Type III supporting organization immediately before August 17, 2006", "reclassified solely under Pension Protection Act section 1241"], refs := [⟨UsLaw.Usc.T26.«s509», "a/3", some 9⟩, ⟨UsLaw.Usc.T26.«s509», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4943», "f/7", some 94⟩], quote := "will be determined using the same rules" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-11», "g", some 8⟩, rules := [{ kind := .effect, who := "trust qualifying under section 509(a)(3)", what := "treated as functionally integrated Type III supporting organization", cond := ["meets requirements of § 1.509(a)-4(i)(9)"], refs := [⟨UsLaw.Usc.T26.«s509», "a/3", some 9⟩, ⟨UsLaw.Usc.T26.«s4943», "f/3/A", some 72⟩], quote := "will be treated as a “functionally integrated" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(10)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "wages", what := "excludes calendar year home worker remuneration", exc := ["cash remuneration paid is $100 or more"], amt := "$100", refs := [⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(10)-1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(10)-1», "c", some 2⟩, rules := [{ kind := .effect, who := "home worker exception", what := "applies separately per employer and excludes common law employees", refs := [⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "c", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(10)-1», "d", some 3⟩, rules := [{ kind := .effect, who := "home worker remuneration", what := "noncash disregarded for test but included if cash is $100+", amt := "$100", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(10)-1», "e/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(10)-1», "e/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(10)-1», "e/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(10)-1», "f", some 8⟩, rules := [{ kind := .effect, who := "section provisions", what := "apply to section 3121(d)(3)(C) home worker payments from 1978", when := "on or after January 1, 1978", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(10)-1», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s53_4943_2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4943-2»,
+noncomputable def c_s31_3121_a__11__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(11)-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-2», "a", some 0⟩, rules := [{ kind := .penalty, who := "private foundation", what := "pay initial excise tax on excess business holdings", amt := "5 percent of total value", refs := [⟨UsLaw.Usc.T26.«s4943», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4943», "d/2", some 52⟩, ⟨UsLaw.Cfr.T26.«s20.2031-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s20.2031-3», "", none⟩], quote := "imposes an initial excise tax" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-2», "ii", some 1⟩, rules := [{ kind := .exemption, who := "private foundation", what := "exempt from section 4943 tax", cond := ["disposes of excess holdings within 90 days", "not acquired by foundation purchase"], refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩], quote := "shall not be subject to the taxes" },
-        { kind := .exemption, who := "private foundation", what := "exempt from section 4943 tax", cond := ["lacked knowledge of prior disqualified acquisitions", "disposes within 90 days", "purchase without prior acquisitions created no excess"], refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩], quote := "shall not be subject to the taxes" },
-        { kind := .effect, who := "disqualified person disposition", what := "disregarded in determining 90-day disposition of excess", refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩], quote := "any disposition of holdings, by a disqualified" },
-        { kind := .effect, who := "90-day disposition period", what := "extended while securities laws prevent disposition", quote := "extended to include the period during which" },
-        { kind := .effect, who := "transferor foundation", what := "treated as owning interest until restrictions eliminated", cond := ["imposes material restrictions preventing transferee disposition"], quote := "transferor foundation will be treated as owning" },
-        { kind := .effect, who := "securities law or bequest restriction", what := "not considered material restriction imposed by foundation", quote := "shall not be considered a material restriction" },
-        { kind := .other, who := "IRS", what := "consider facts and circumstances determining foundation knowledge", quote := "depend on the facts and circumstances of each" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-2», "ii/i", some 2⟩, rules := [{ kind := .effect, who := "section 4943(a)(1) tax", what := "imposed on last day of foundation's taxable year", refs := [⟨UsLaw.Usc.T26.«s4943», "a/1", some 1⟩], quote := "Shall be imposed on the last day" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-2», "ii/ii", some 3⟩, rules := [{ kind := .effect, who := "initial tax and excess holding value", what := "determined on day excess holdings were greatest", refs := [⟨UsLaw.Usc.T26.«s4943», "a/1", some 1⟩], quote := "when the foundation's excess holdings in such" },
-        { kind := .effect, who := "excess holdings value", what := "determined at greatest value among greatest excess days", cond := ["greatest excess maintained for 2 or more days"], refs := [⟨UsLaw.Usc.T26.«s4943», "a/1", some 1⟩], quote := "shall be the greatest value of such" },
-        { kind := .penalty, who := "private foundation", what := "pay tax on remaining excess business holdings", cond := ["excess holdings remain at taxable period close"], amt := "200 percent of value", refs := [⟨UsLaw.Usc.T26.«s4943», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4943», "b", some 5⟩, ⟨UsLaw.Usc.T26.«s4943», "d/2", some 52⟩, ⟨UsLaw.Cfr.T26.«s53.4943-9», "", none⟩], quote := "imposed a tax under section 4943(b)" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(11)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "wages", what := "excludes moving expense payments reasonably believed deductible under section 217", when := "on or after November 1, 1964", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(11)-1», "b", some 1⟩, rules := [{ kind := .effect, who := "moving expense payments", what := "constitute wages unless provided otherwise", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(11)-1», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s31_3121_a__12__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(12)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(12)-1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(12)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "wages", what := "excludes tips paid in any medium other than cash", when := "after December 1965", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(12)-1», "b", some 1⟩, rules := [{ kind := .exemption, who := "wages", what := "excludes tips received by employee under $20 in calendar month", when := "after December 1965", amt := "$20", refs := [⟨UsLaw.Cfr.T26.«s31.3121(q)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "", none⟩], quote := "" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s31_3121_a__13__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(13)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(13)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "wages", what := "excludes termination payments under employer plan for death, disability, retirement", when := "after January 2, 1968", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(13)-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(13)-1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(13)-1», "a/3", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(13)-1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(13)-1», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(13)-1», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(13)-1», "b", some 4⟩, rules := [{ kind := .effect, who := "employer plan", what := "may provide payments for any qualifying termination reasons", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(13)-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(13)-1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(13)-1», "a/3", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(13)-1», "c", some 5⟩, rules := [{ kind := .definition, who := "dependents of an employee", what := "includes spouse, children, and immediate family members", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(13)-1», "d", some 6⟩, rules := [{ kind := .effect, who := "benefit payments", what := "excludable regardless of service consideration or contractual requirement", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(13)-1», "e", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s31_3121_a__14__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(14)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(14)-1», "", none⟩, rules := [{ kind := .exemption, who := "wages", what := "excludes payments to survivor or estate of deceased former employee", when := "after 1972 and post-death year", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3121_a__15__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(15)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(15)-1», "", none⟩, rules := [{ kind := .exemption, who := "wages", what := "excludes payments to disabled former employee entitled to disability benefits", cond := ["entitlement commenced prior to year", "employee performed no service in period"], when := "after 1972", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3121_a__18__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(18)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(18)-1», "", none⟩, rules := [{ kind := .exemption, who := "wages", what := "excludes educational assistance reasonably believed excludable under section 127", when := "taxable years beginning after December 31, 1978", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3121_a__2__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(2)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "employer", what := "payment for disability excluded from wages", cond := ["under qualifying employer plan", "under workers' compensation law"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "d/1", some 7⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "d/2", some 8⟩], quote := "only if payment is received under" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "employer", what := "medical/hospitalization expense payment excluded from wages", cond := ["under qualifying employer plan"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "a", some 0⟩], quote := "Medical or hospitalization expenses in connection" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "employer", what := "death payment excluded from wages", cond := ["under qualifying employer plan"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "a", some 0⟩], quote := "Death of an employee or any" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "b", some 4⟩, rules := [{ kind := .effect, who := "qualifying plan", what := "plan may cover any specified item", exc := ["established solely for employee dependents"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "a/3", some 3⟩], quote := "need not provide for payments on" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "c", some 5⟩, rules := [{ kind := .definition, who := "dependents of an employee", what := "spouse, children, and immediate family members", quote := "Dependents of an employee include the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "d/1", some 7⟩, rules := [{ kind := .definition, who := "payment made under a workers' compensation law", what := "payment under statute in nature of workers' compensation", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "a/1", some 1⟩], quote := "includes a payment made pursuant to" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "d/2", some 8⟩, rules := [{ kind := .effect, who := "payment made under a workers' compensation law", what := "excludes payment under State temporary disability insurance", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "a/1", some 1⟩], quote := "does not include a payment made" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "d/3", some 9⟩, rules := [{ kind := .effect, who := "sickness/accident disability payment", what := "not excluded from wages", cond := ["not under workers' compensation law"], refs := [⟨UsLaw.Usc.T26.«s3121», "a/2/A", some 3⟩], quote := "payment is not excluded from wages" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "d/4", some 10⟩, rules := [{ kind := .effect, who := "non-occupational injury sickness or disability payment", what := "not excluded from wages", refs := [⟨UsLaw.Usc.T26.«s3121», "a/2/A", some 3⟩], quote := "payment on account of non-occupational injury" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "e", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "f", some 12⟩, rules := [{ kind := .effect, who := "exclusion from wages", what := "unaffected by remuneration fixing or employment contract", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(2)-1», "a", some 0⟩], quote := "immaterial for purposes of this exclusion" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s31_3121_a__3__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(3)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(3)-1», "", none⟩, rules := [{ kind := .exemption, who := "employer", what := "retirement payment excluded from wages", quote := "does not include any payment made" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3121_a__4__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(4)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(4)-1», "", none⟩, rules := [{ kind := .exemption, who := "employer", what := "post-six-month sickness/accident payment excluded from wages", when := "after 6 months following last work month", quote := "does not include any payment made" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3121_a__5__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(5)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-1», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "employer", what := "payment into qualifying trust excluded from wages", cond := ["trust tax-exempt under section 501(a)"], refs := [⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩], quote := "into a trust, or" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-1», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "trust", what := "payment to/for beneficiary excluded from wages", cond := ["trust tax-exempt under section 501(a)"], exc := ["paid to employee for services rendered"], refs := [⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩], quote := "from a trust. If at the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-1», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-1», "b/1/i", some 5⟩, rules := [{ kind := .exemption, who := "employer", what := "payment into annuity plan excluded from wages", when := "after December 31, 1962", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-1», "b/1/ii", some 6⟩, ⟨UsLaw.Usc.T26.«s403», "a", some 0⟩], quote := "into an annuity plan, or" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-1», "b/1/ii", some 6⟩, rules := [{ kind := .exemption, who := "payor", what := "payment under section 403(a) plan excluded", cond := ["plan described in section 403(a)"], when := "after December 31, 1962", refs := [⟨UsLaw.Usc.T26.«s403», "a", some 0⟩], quote := "under an annuity plan, if at" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-1», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-1», "b/2/i", some 8⟩, rules := [{ kind := .exemption, who := "employer", what := "payment into annuity plan excluded from wages", when := "before January 1, 1963", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-1», "b/2/ii", some 9⟩, ⟨UsLaw.Usc.T26.«s401», "a/3", some 3⟩], quote := "into an annuity plan, or" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-1», "b/2/ii", some 9⟩, rules := [{ kind := .exemption, who := "payor", what := "payment under qualifying annuity plan excluded", cond := ["plan meets section 401(a)(3)-(6) requirements"], when := "before January 1, 1963", refs := [⟨UsLaw.Usc.T26.«s401», "a/3", some 3⟩, ⟨UsLaw.Usc.T26.«s401», "a/4", some 4⟩, ⟨UsLaw.Usc.T26.«s401», "a/5", some 5⟩, ⟨UsLaw.Usc.T26.«s401», "a/6", some 23⟩], quote := "under an annuity plan, if at" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-1», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-1», "c/1", some 11⟩, rules := [{ kind := .exemption, who := "employer", what := "payment into bond purchase plan excluded", when := "after December 31, 1962", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-1», "c/2", some 12⟩], quote := "into a bond purchase plan, or" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-1», "c/2", some 12⟩, rules := [{ kind := .exemption, who := "payor", what := "payment under section 405(a) plan excluded", cond := ["plan described in section 405(a)"], when := "after December 31, 1962", quote := "under a bond purchase plan, if" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s31_3121_a__5__2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(5)-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-2», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-2», "a/1", some 1⟩, rules := [{ kind := .definition, who := "salary reduction agreement", what := "arrangement where contribution made via cash/deferred election", refs := [⟨UsLaw.Cfr.T26.«s1.401(k)-1», "a/3", some 7⟩, ⟨UsLaw.Usc.T26.«s403», "b", some 12⟩, ⟨UsLaw.Usc.T26.«s3121», "a/5/D", some 12⟩], quote := "cash or deferred election as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-2», "a/2", some 2⟩, rules := [{ kind := .definition, who := "salary reduction agreement", what := "arrangement where contribution made via one-time irrevocable election", refs := [⟨UsLaw.Usc.T26.«s403», "b", some 12⟩, ⟨UsLaw.Usc.T26.«s3121», "a/5/D", some 12⟩], quote := "one-time irrevocable election made at or" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-2», "a/3", some 3⟩, rules := [{ kind := .definition, who := "salary reduction agreement", what := "arrangement where contribution required as condition of employment", refs := [⟨UsLaw.Usc.T26.«s403», "b", some 12⟩, ⟨UsLaw.Usc.T26.«s3121», "a/5/D", some 12⟩], quote := "condition of employment (whether such condition" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(5)-2», "b", some 4⟩, rules := [{ kind := .effect, who := "this section", what := "applicable on November 15, 2007", when := "on November 15, 2007", quote := "applicable on November 15, 2007." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s31_3121_a__6__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(6)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(6)-1», "", none⟩, rules := [{ kind := .exemption, who := "employer", what := "unreimbursed payment of employee taxes excluded", refs := [⟨UsLaw.Usc.T26.«s3101», "", none⟩], quote := "does not include any payment by" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3121_a__7__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(7)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "a", some 0⟩, rules := [{ kind := .definition, who := "services not in the course of employer's trade or business", what := "services not promoting or advancing employer's business", exc := ["corporate services", "farm services", "domestic service"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "f", some 30⟩], quote := "includes services that do not promote" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "b", some 3⟩, rules := [{ kind := .exemption, who := "employer", what := "non-cash remuneration excluded from wages", scope := "nonbusiness or domestic service", quote := "remuneration paid in any medium other" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "c/1/i", some 6⟩, rules := [{ kind := .exemption, who := "employer", what := "domestic cash remuneration excluded from wages", exc := ["annual cash remuneration reaches section 3121(x) threshold"], refs := [⟨UsLaw.Usc.T26.«s3121», "x", some 294⟩], quote := "equals or exceeds the applicable dollar" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "c/1/ii", some 7⟩, rules := [{ kind := .exemption, who := "employer", what := "nonbusiness cash remuneration excluded from wages", exc := ["annual cash remuneration equals or exceeds $100"], amt := "$100", quote := "equals or exceeds $100." }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "c/2", some 8⟩, rules := [{ kind := .effect, who := "cash-remuneration tests", what := "applied to remuneration paid during calendar year", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "c/1/i", some 6⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "c/1/ii", some 7⟩], quote := "based on the remuneration paid in" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "c/3", some 9⟩, rules := [{ kind := .procedure, who := "payor", what := "compute cash tests separately by service and employer", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "c/1/i", some 6⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "c/1/ii", some 7⟩], quote := "applied separately to each type of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "d/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "d/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "d/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "e/1", some 15⟩, rules := [{ kind := .effect, who := "this section", what := "applies to cash payments from specified dates", when := "on or after January 1, 1978", quote := "apply to any cash payment for" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "e/2", some 16⟩, rules := [] }],
+    worded := [some 0, some 3, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 15, some 16] }
+
+noncomputable def c_s31_3121_a__8__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)(8)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "a", some 0⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "agricultural labor constituting or deemed employment under section 3121(c)", refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3121(c)-1», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "b", some 1⟩, rules := [{ kind := .effect, who := "wages", what := "excludes noncash remuneration paid for agricultural labor", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "f", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "c/1/i", some 4⟩, rules := [{ kind := .exemption, who := "wages", what := "excludes calendar year cash remuneration for agricultural labor", exc := ["cash paid to employee is $150+"], amt := "$150", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "c/1/ii", some 5⟩, rules := [{ kind := .exemption, who := "wages", what := "excludes calendar year cash remuneration for agricultural labor", exc := ["employer expenditures for agricultural labor equal $2,500+"], amt := "$2,500", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "c/1/ii/A", some 6⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "c/1/ii/B", some 7⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "c/1/ii/C", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "c/1/ii/A", some 6⟩, rules := [{ kind := .effect, who := "employee", what := "exempts hand-harvest piece rate laborer from expenditure test", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "c/1/ii/B", some 7⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "c/1/ii/C", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "c/1/ii/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "c/1/ii/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "d/1", some 11⟩, rules := [{ kind := .effect, who := "agricultural labor cash remuneration", what := "includes only agricultural remuneration toward $150 test", amt := "$150", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "d/2", some 12⟩, rules := [{ kind := .effect, who := "$150 cash-remuneration test", what := "based on calendar year paid not year earned", amt := "$150", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "d/3", some 13⟩, rules := [{ kind := .effect, who := "cash-remuneration test", what := "applied separately to remuneration from each employer", amt := "$150", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "e/1", some 15⟩, rules := [{ kind := .effect, who := "employer agricultural expenditures test", what := "includes only agricultural labor expenditures toward $2,500 test", amt := "$2,500", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "e/2", some 16⟩, rules := [{ kind := .effect, who := "$2,500 employer-expenditures test", what := "based on calendar year paid not year incurred", amt := "$2,500", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "f", some 17⟩, rules := [{ kind := .definition, who := "cash remuneration", what := "includes checks and monetary media, excludes goods and commodities", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "g/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "g/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "g/3", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "h", some 22⟩, rules := [{ kind := .effect, who := "section provisions", what := "apply to agricultural labor payments made on/after January 1, 1988", when := "on or after January 1, 1988", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 15, some 16, some 17, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s31_3121_a__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "remuneration", what := "determined as wages under section 3121(a) for employment after 1936", when := "paid after 1954 for employment after 1936", refs := [⟨UsLaw.Usc.T26.«s3121», "a", some 0⟩], quote := "constitutes wages is determined under section" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "a/2", some 2⟩, rules := [{ kind := .definition, who := "compensation", what := "wages under section 3121(a) without regard to 3121(b)(9) except as limited", refs := [⟨UsLaw.Usc.T26.«s3231», "e", some 11⟩, ⟨UsLaw.Usc.T26.«s3121», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3121», "b/9", some 110⟩], quote := "term compensation as used in section" },
+        { kind := .power, who := "Commissioner", what := "provide guidance in applying sections 3121(a) and 3231(e) definitions", refs := [⟨UsLaw.Usc.T26.«s3121», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3231», "e", some 11⟩], quote := "Commissioner may provide any additional guidance" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "b", some 3⟩, rules := [{ kind := .definition, who := "wages", what := "all remuneration for employment unless specifically excepted", exc := ["excepted under section 3121(a) or paragraph (j)"], refs := [⟨UsLaw.Usc.T26.«s3121», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "j", some 11⟩], quote := "term “wages” means all remuneration" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "c", some 4⟩, rules := [{ kind := .effect, who := "remuneration", what := "constitutes wages if paid as compensation regardless of designation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "d", some 5⟩, rules := [{ kind := .effect, who := "remuneration", what := "constitutes wages regardless of basis of payment", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "", none⟩], quote := "basis upon which the remuneration is" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "e", some 6⟩, rules := [{ kind := .effect, who := "remuneration", what := "constitutes wages regardless of medium of payment", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(10)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(12)-1», "", none⟩], quote := "medium in which the remuneration is" },
+        { kind := .procedure, who := "employer", what := "compute noncash remuneration at fair value at time of payment", quote := "Remuneration paid in items other than" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "f", some 7⟩, rules := [{ kind := .exemption, who := "facilities or privileges", what := "not remuneration if relatively small value and furnished to promote efficiency", exc := ["meals or lodging furnished to restaurant, hotel, vessel workers"], quote := "not considered as remuneration for employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "g", some 8⟩, rules := [{ kind := .effect, who := "vacation allowances", what := "amounts paid to an employee constitute wages", quote := "“vacation allowances” paid to an employee" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "h", some 9⟩, rules := [{ kind := .exemption, who := "ordinary and necessary business expenses", what := "advances or reimbursements for business expenses are not wages", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-3», "", none⟩], quote := "incurred in the business of the" },
+        { kind := .duty, who := "employer", what := "identify expenses by separate payment or specifically indicating separate amounts", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-3», "", none⟩], quote := "Traveling and other reimbursed expenses must" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "i", some 10⟩, rules := [{ kind := .effect, who := "remuneration", what := "constitutes wages even if employment relationship ceased before payment", refs := [⟨UsLaw.Usc.T26.«s3121», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "j", some 11⟩], quote := "constitutes wages even though at the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "j", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "j/1", some 12⟩, rules := [{ kind := .exemption, who := "services", what := "remuneration for non-employment services not deemed employment is excluded", refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩, ⟨UsLaw.Usc.T26.«s3121», "c", some 141⟩], quote := "services which do not constitute employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "j/2", some 13⟩, rules := [{ kind := .exemption, who := "services", what := "remuneration for services deemed not employment is excluded", refs := [⟨UsLaw.Usc.T26.«s3121», "c", some 141⟩], quote := "deemed not to be employment under" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "j/3", some 14⟩, rules := [{ kind := .exemption, who := "tips", what := "tips paid directly by customer and unaccounted before 1966 excluded", when := "paid prior to January 1, 1966", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(12)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3121(q)-1», "", none⟩], quote := "Tips or gratuities paid, prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "k", some 15⟩, rules := [{ kind := .procedure, who := "employer", what := "apply §§ 1.61-22 and 1.7872-15 for split-dollar life insurance", exc := ["otherwise provided under section 3121(v)"], refs := [⟨UsLaw.Usc.T26.«s3121», "v", some 272⟩, ⟨UsLaw.Cfr.T26.«s1.61-22», "", none⟩, ⟨UsLaw.Cfr.T26.«s1.7872-15», "", none⟩], quote := "see §§ 1.61-22 and 1.7872-15" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s31_3121_a__1T : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)-1T»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-1T», "", none⟩, rules := [{ kind := .definition, who := "fringe benefits", what := "included in wages under section 3121(a)", exc := ["excluded under section 3121(a)(1) through (20)"], quote := "Are fringe benefits included in the definition" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3121_a__2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "a", some 0⟩, rules := [{ kind := .effect, who := "wages", what := "received when paid by employer to employee and paid when actually or constructively paid", exc := ["deemed subsequently paid under paragraph (c)"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3121(q)-1», "", none⟩], quote := "wages are received by an employee" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "b", some 1⟩, rules := [{ kind := .effect, who := "wages", what := "constructively paid when credited or set apart without substantial limitation", refs := [⟨UsLaw.Cfr.T26.«s31.3123-1», "", none⟩], quote := "Wages are constructively paid when they are" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/1/i", some 4⟩, rules := [{ kind := .effect, who := "first $100 of nonbusiness cash remuneration", what := "deemed paid at first moment calendar year cash payments equal $100", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/1", some 3⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "", none⟩], quote := "shall be deemed to be paid" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/1/ii", some 5⟩, rules := [{ kind := .effect, who := "first $100 of home worker cash remuneration", what := "deemed paid at first moment calendar year cash payments equal $100", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/1", some 3⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(10)-1», "", none⟩, ⟨UsLaw.Usc.T26.«s3121», "d/3/C", some 148⟩], quote := "shall be deemed to be paid" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/2", some 6⟩, rules := [{ kind := .effect, who := "domestic service cash remuneration", what := "deemed paid at first moment year cash payments equal or exceed threshold", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "", none⟩, ⟨UsLaw.Usc.T26.«s3121», "x", some 294⟩], quote := "shall be deemed to be paid by the employer" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/3/i", some 8⟩, rules := [{ kind := .effect, who := "agricultural cash remuneration", what := "deemed paid when sum of payments reaches $150", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/3", some 7⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "", none⟩], quote := "sum of the payments of such remuneration" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/3/ii", some 9⟩, rules := [{ kind := .effect, who := "agricultural cash remuneration", what := "deemed paid when employer annual agricultural expenditures equal or exceed $2,500", exc := ["employee meets hand-harvest piece-rate commuter exception"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/3", some 7⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/3/ii/A", some 10⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/3/ii/B", some 11⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/3/ii/C", some 12⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "", none⟩], quote := "employer's expenditures for agricultural labor" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/3/ii/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/3/ii/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/3/ii/C", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/4", some 13⟩, rules := [{ kind := .procedure, who := "employer", what := "apply paragraph (c) separately to remuneration attributable to each service type", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/1", some 3⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/2", some 6⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/3", some 7⟩], quote := "applied separately to the amount of remuneration" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "d/1", some 15⟩, rules := [{ kind := .effect, who := "paragraphs (a) and (b)", what := "apply to wage payments made on or after January 1, 1955", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "b", some 1⟩], quote := "apply to any payment of wages made" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "d/2", some 16⟩, rules := [{ kind := .effect, who := "paragraph (c) provisions", what := "apply on specified effective dates according to service type", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/1", some 3⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/2", some 6⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "c/3", some 7⟩], quote := "apply to any such payment made on" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16] }
+
+noncomputable def c_s31_3121_a__3 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(a)-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-3», "a", some 0⟩, rules := [{ kind := .effect, who := "expense reimbursement not exceeding substantiated expenses", what := "treated as paid under accountable plan and not wages", cond := ["arrangement meets section 62(c) and section 1.62-2", "expenses substantiated within reasonable period"], refs := [⟨UsLaw.Usc.T26.«s62», "c", some 49⟩, ⟨UsLaw.Cfr.T26.«s1.62-2», "", none⟩], quote := "treated as paid under an accountable plan" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-3», "b", some 1⟩, rules := [{ kind := .effect, who := "unsubstantiated accountable plan excess", what := "treated as nonaccountable plan payment, included in wages, subject to withholding", exc := ["per diem or mileage allowance under paragraph (b)(1)(ii)"], when := "no later than first payroll period following reasonable period", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-3», "b/1/ii", some 4⟩, ⟨UsLaw.Usc.T26.«s62», "c", some 49⟩, ⟨UsLaw.Cfr.T26.«s1.62-2», "", none⟩], quote := "treated as paid under a nonaccountable plan" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(a)-3», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "per diem or mileage allowance excess", what := "treated as nonaccountable plan payment, included in wages, and subject to withholding", refs := [⟨UsLaw.Usc.T26.«s62», "c", some 49⟩, ⟨UsLaw.Cfr.T26.«s1.62-2», "", none⟩], quote := "excess portion is treated as paid under" },
+        { kind := .power, who := "Commissioner", what := "prescribe special rules regarding timing of withholding on travel allowances", quote := "Commissioner may, in his discretion, prescribe" },
+        { kind := .effect, who := "nonaccountable plan payments", what := "treated as paid under nonaccountable plan, included in wages, and withheld when paid", cond := ["arrangement does not satisfy section 62(c) and section 1.62-2"], refs := [⟨UsLaw.Usc.T26.«s62», "c", some 49⟩, ⟨UsLaw.Cfr.T26.«s1.62-2», "", none⟩], quote := "all amounts paid under the arrangement are" },
+        { kind := .effect, who := "this section", what := "applies to expense reimbursement payments received on or after July 1, 1990", quote := "This section generally applies to payments made" }] }],
+    worded := [some 0, some 1, some 4] }
+
+noncomputable def c_s31_3121_b__1__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(1)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(1)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "Mexican foreign agricultural worker services before 1965", what := "excepted from employment", cond := ["under Agricultural Act of 1949 title V"], refs := [⟨UsLaw.Usc.T26.«s3121», "g", some 155⟩, ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "", none⟩], quote := "are excepted from employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(1)-1», "b", some 1⟩, rules := [{ kind := .exemption, who := "British West Indies foreign agricultural worker services", what := "excepted from employment", cond := ["admitted to US on temporary basis"], quote := "are excepted from employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(1)-1», "c", some 2⟩, rules := [{ kind := .exemption, who := "post-1956 foreign agricultural worker services", what := "excepted from employment", cond := ["admitted from foreign country on temporary basis"], quote := "are excepted from employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(1)-1», "d", some 3⟩, rules := [{ kind := .exemption, who := "pre-1959 oleoresinous product production or harvesting services", what := "excepted from employment", cond := ["processing carried on by original producer"], refs := [⟨UsLaw.Usc.T26.«s3121», "a/8/B", some 27⟩, ⟨UsLaw.Usc.T26.«s3121», "c", some 141⟩, ⟨UsLaw.Usc.T26.«s3121», "g", some 155⟩], quote := "are expected from employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(1)-1», "e", some 4⟩, rules := [{ kind := .other, who := "person", what := "see referenced section for pre-1955 services paid post-1954", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "b", some 8⟩], quote := "See paragraph (b) of § 31.3121(b)-2" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s31_3121_b__10__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(10)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "employee of tax-exempt organization", what := "services in calendar quarter are excepted from employment", cond := ["organization exempt under section 501(a) or 521", "remuneration earned is under $50"], exc := ["organization described in section 401(a)"], amt := "$50", refs := [⟨UsLaw.Usc.T26.«s501», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s521», "", none⟩], quote := "are excepted from employment if the remuneration" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-1», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s31_3121_b__10__2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(10)-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "student services", what := "excepted from employment", cond := ["student enrolled and regularly attending classes", "employer is school, college, or university"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "c", some 9⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d", some 10⟩], quote := "are excepted from employment, if" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "a/2/iii", some 5⟩, rules := [{ kind := .exemption, who := "student services", what := "excepted from employment", cond := ["employer meets described statutory auxiliary requirements", "student enrolled and regularly attending classes"], exc := ["covered under section 218 agreement"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "c", some 9⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d", some 10⟩, ⟨UsLaw.Usc.T42.«s418», "c/5", some 16⟩, ⟨UsLaw.Usc.T42.«s418», "", none⟩], quote := "are excepted from employment, if" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "b", some 6⟩, rules := [{ kind := .effect, who := "student remuneration, type, and place", what := "are not material for employment exception", cond := ["employee has student status"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d", some 10⟩], quote := "are not material. The statutory tests" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "c", some 9⟩, rules := [{ kind := .definition, who := "school, college, or university", what := "organization whose primary function is presentation of formal instruction", refs := [⟨UsLaw.Usc.T26.«s170», "b/1/A/ii", some 10⟩, ⟨UsLaw.Usc.T26.«s3121», "b/10", some 111⟩], quote := "An organization is a school, college," }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d", some 10⟩, rules := [{ kind := .effect, who := "student status", what := "requires enrollment, attendance, and services incident to study", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "c", some 9⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/1", some 11⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/2", some 12⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3", some 13⟩], quote := "In order to have the status" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/1", some 11⟩, rules := [{ kind := .definition, who := "enrolled", what := "registered for course creditable toward educational credential", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "c", some 9⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/2", some 12⟩, ⟨UsLaw.Usc.T26.«s3121», "b/10", some 111⟩], quote := "An employee is enrolled within the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/2", some 12⟩, rules := [{ kind := .definition, who := "course of study", what := "courses fulfilling requirements for educational credential or certification exam", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "c", some 9⟩], quote := "A course of study is one" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/i", some 14⟩, rules := [{ kind := .effect, who := "services incident to study", what := "educational aspect of relationship must be predominant over service aspect", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/iii", some 16⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/iv", some 17⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/v", some 18⟩], quote := "educational aspect of the relationship between" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/ii", some 15⟩, rules := [{ kind := .procedure, who := "student status determination", what := "determined separately with respect to each academic term", quote := "determined separately with respect to each" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/iii", some 16⟩, rules := [{ kind := .effect, who := "full-time employee services", what := "are not incident to and for pursuing course of study", quote := "services of a full-time employee are" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/iv", some 17⟩, rules := [{ kind := .procedure, who := "educational aspect evaluation", what := "evaluated based on employee's course workload relative to full-time workload", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "c", some 9⟩], quote := "generally evaluated based on the employee's" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/v", some 18⟩, rules := [{ kind := .procedure, who := "service aspect evaluation", what := "evaluated based on employee's work schedule, status, and benefits", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/iii", some 16⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/v/A", some 19⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/v/B/1", some 21⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/v/C", some 26⟩], quote := "evaluated based on the facts and" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/v/A", some 19⟩, rules := [{ kind := .effect, who := "normal work schedule and hours", what := "relevant factor in evaluating service aspect of relationship", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/iii", some 16⟩], quote := "normal work schedule and number of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/v/B/1", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/v/B/1/i", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/v/B/1/ii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/v/B/1/iii", some 24⟩, rules := [{ kind := .definition, who := "professional employee", what := "employee whose work requires advanced knowledge, discretion, and intellectual output", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/v/B/1/i", some 22⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/v/B/1/ii", some 23⟩], quote := "A professional employee is an employee" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/v/B/2", some 25⟩, rules := [{ kind := .definition, who := "licensed, professional employee", what := "professional employee required to be licensed under state or local law", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/v/B/1", some 21⟩], quote := "An employee is a licensed, professional" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d/3/v/C", some 26⟩, rules := [{ kind := .effect, who := "employment benefits eligibility", what := "relevant factor suggesting service aspect of relationship is predominant", exc := ["health insurance employment benefits"], refs := [⟨UsLaw.Usc.T26.«s79», "", none⟩, ⟨UsLaw.Usc.T26.«s117», "d/5", some 19⟩, ⟨UsLaw.Usc.T26.«s127», "", none⟩, ⟨UsLaw.Usc.T26.«s129», "", none⟩, ⟨UsLaw.Usc.T26.«s137», "", none⟩, ⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s403», "b", some 12⟩, ⟨UsLaw.Usc.T26.«s457», "a", some 0⟩], quote := "Whether an employee is eligible to" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "e", some 27⟩, rules := [{ kind := .other, who := "student exception principles", what := "illustrated by examples 1 through 8", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "b", some 6⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "c", some 9⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d", some 10⟩], quote := "The following examples illustrate the principles" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "f", some 28⟩, rules := [{ kind := .effect, who := "paragraphs (a) through (e)", what := "apply to services performed on or after April 1, 2005", when := "on or after April 1, 2005", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "b", some 6⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "c", some 9⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "d", some 10⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "e", some 27⟩], quote := "apply to services performed on or" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(10)-2», "g", some 29⟩, rules := [{ kind := .other, who := "student domestic service provisions", what := "governed by § 31.3121(b)(2)-1", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(2)-1», "", none⟩], quote := "For provisions relating to domestic service" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s31_3121_b__11__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(11)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(11)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "employee in employ of foreign government", what := "services are excepted from employment", quote := "are excepted from employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(11)-1», "b", some 1⟩, rules := [{ kind := .effect, who := "citizenship or residence of employee", what := "is immaterial for the foreign government exception", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(11)-1», "a", some 0⟩], quote := "the citizenship or residence of the employee is immaterial" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s31_3121_b__12__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(12)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(12)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "employee of instrumentality of foreign government", what := "services are excepted from employment", cond := ["instrumentality wholly owned by foreign government", "services similar to US employee services", "Secretary of State certifies equivalent exemption"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(12)-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(12)-1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(12)-1», "a/3", some 3⟩], quote := "are excepted from employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(12)-1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(12)-1», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(12)-1», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(12)-1», "b", some 4⟩, rules := [{ kind := .effect, who := "citizenship or residence of employee", what := "is immaterial for foreign instrumentality exception", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(12)-1», "a", some 0⟩], quote := "the citizenship or residence of the employee is immaterial" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s31_3121_b__13__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(13)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(13)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "student nurse", what := "services are excepted from employment", cond := ["employed by hospital or training school", "enrolled and regularly attending classes", "training school chartered or approved by State"], quote := "are excepted from employment, if" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(13)-1», "b", some 1⟩, rules := [{ kind := .exemption, who := "intern", what := "services performed before 1966 are excepted from employment", cond := ["employed by hospital", "completed 4 years medical school", "medical school chartered or approved by State"], when := "before 1966", quote := "are excepted from employment, if the intern" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s31_3121_b__14__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(14)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(14)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "employee under age 18", what := "delivery or distribution of newspapers or shopping news excepted", exc := ["delivery to any point for subsequent distribution"], quote := "are excepted from employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(14)-1», "b", some 1⟩, rules := [{ kind := .exemption, who := "employee selling to ultimate consumers", what := "sale of newspapers or magazines at fixed price excepted", exc := ["services performed other than at sale time"], quote := "are excepted from employment" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s31_3121_b__15__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(15)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(15)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "employee of international organization", what := "services performed in employ are excepted from employment", refs := [⟨UsLaw.Usc.T22.«s288», "", none⟩, ⟨UsLaw.Usc.T26.«s7701», "a/18", some 24⟩], quote := "are excepted from employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(15)-1», "b", some 1⟩, rules := [{ kind := .definition, who := "international organization", what := "defined by incorporated statutory provisions", refs := [⟨UsLaw.Usc.T26.«s7701», "a/18", some 24⟩, ⟨UsLaw.Usc.T22.«s288», "", none⟩], quote := "The term “international organization” means" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s31_3121_b__16__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(16)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(16)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "share farmer", what := "services under share-farming arrangement excluded from employment", cond := ["undertakes to produce commodities on land", "commodities or proceeds divided with owner", "share depends on amount produced"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(16)-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(16)-1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(16)-1», "a/3", some 3⟩], quote := "does not include services performed by an individual" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(16)-1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(16)-1», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(16)-1», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(16)-1», "b", some 4⟩, rules := [{ kind := .effect, who := "services under fixed-compensation arrangement", what := "services not within share-farming exception", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(16)-1», "a", some 0⟩], quote := "is not within the exception" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(16)-1», "c", some 5⟩, rules := [{ kind := .other, who := "person", what := "see regulations under section 1402(a) for SECA status", refs := [⟨UsLaw.Usc.T26.«s1402», "a", some 0⟩], quote := "see the regulations under section 1402(a)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s31_3121_b__17__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(17)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(17)-1», "", none⟩, rules := [{ kind := .exemption, who := "employee of Communist organization", what := "services excluded from employment in certain calendar quarters", cond := ["organization registered or ordered to register"], when := "calendar quarter beginning after June 30, 1956", refs := [⟨UsLaw.Usc.T50.«s781», "", none⟩], quote := "does not include services performed in the employ" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3121_b__18__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(18)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(18)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "resident of Republic of Philippines", what := "temporary services in Guam are excepted from employment", when := "after 1960", scope := "Guam", quote := "are excepted from employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(18)-1», "b", some 1⟩, rules := [{ kind := .definition, who := "immigrant / nonimmigrant alien", what := "quoted definition under INA section 101(a)(15)(H)", refs := [⟨UsLaw.Usc.T8.«s1101», "a/15/H", some 47⟩], quote := "The term “immigrant” means every alien" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s31_3121_b__19__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(19)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(19)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "nonresident alien individual", what := "services carrying out admission purpose are excepted from employment", when := "after 1961", refs := [⟨UsLaw.Usc.T8.«s1101», "a/15/F", some 39⟩, ⟨UsLaw.Usc.T8.«s1101», "a/15/J", some 49⟩, ⟨UsLaw.Usc.T26.«s7701», "b", some 328⟩], quote := "are excepted from employment if the services" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(19)-1», "b", some 1⟩, rules := [{ kind := .definition, who := "nonimmigrant under F or J", what := "quoted definition under INA section 101(a)(15)(F) and (J)", refs := [⟨UsLaw.Usc.T8.«s1101», "a/15/F", some 39⟩, ⟨UsLaw.Usc.T8.«s1101», "a/15/J", some 49⟩], quote := "The term “immigrant” means every alien" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s31_3121_b__2__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(2)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(2)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "household services performed by enrolled regular student", what := "excepted from employment", cond := ["in or about local college club house"], refs := [⟨UsLaw.Usc.T26.«s3121», "b/2", some 53⟩], quote := "are excepted from employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(2)-1», "b", some 1⟩, rules := [{ kind := .definition, who := "services of a household nature", what := "include listed domestic services in college club rooms", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(2)-1», "a", some 0⟩], quote := "include services rendered by cooks, waiters" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(2)-1», "c", some 2⟩, rules := [{ kind := .definition, who := "local college club or local chapter", what := "excludes alumni clubs and commercial lodging enterprises", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(2)-1», "a", some 0⟩], quote := "does not include an alumni club" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(2)-1», "d", some 3⟩, rules := [{ kind := .definition, who := "school, college, or university", what := "formal instruction entity with faculty curriculum and students", refs := [⟨UsLaw.Usc.T26.«s170», "b/1/A/ii", some 10⟩, ⟨UsLaw.Usc.T26.«s3121», "b/2", some 53⟩], quote := "An organization is a school, college, or" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(2)-1», "e", some 4⟩, rules := [{ kind := .exemption, who := "household services", what := "not within exception", cond := ["in commercial lodging, hospitals, or commercial establishments"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(2)-1», "a", some 0⟩], quote := "are not within the exception if performed" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(2)-1», "f", some 5⟩, rules := [{ kind := .other, who := "person", what := "see referenced section for private home domestic service", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "", none⟩], quote := "see § 31.3121(a)(7)-1" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s31_3121_b__20__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(20)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "individual on fishing boat", what := "services are excepted from employment", cond := ["receives share of catch or proceeds", "share depends solely on catch size", "receives no other cash remuneration", "crew normally fewer than 10 individuals"], when := "on or after December 31, 1954", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "a/1/iv", some 5⟩], quote := "are excepted from employment if" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "a/2", some 6⟩, rules := [{ kind := .effect, who := "individual on fishing boat", what := "exception fails if remuneration determined by non-catch factors", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "a/1/ii", some 3⟩], quote := "requirement of paragraph (a)(1)(ii) is not satisfied" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "a/3", some 7⟩, rules := [{ kind := .definition, who := "operating crew of a boat", what := "all persons on boat receiving remuneration for services", refs := [⟨UsLaw.Cfr.T26.«s1.6050A-1», "", none⟩], quote := "includes all persons on the boat" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "a/4", some 8⟩, rules := [{ kind := .effect, who := "service by crew member", what := "may be excepted for one voyage but not another", refs := [⟨UsLaw.Usc.T26.«s3121», "b/20", some 130⟩], quote := "may be excepted from employment by section 3121(b)(20)" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "a/5", some 9⟩, rules := [{ kind := .effect, who := "service by crew member", what := "may be excepted while another crew member's is not", refs := [⟨UsLaw.Usc.T26.«s3121», "b/20", some 130⟩], quote := "service performed by one crew member may be excepted" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "b", some 10⟩, rules := [{ kind := .effect, who := "individual engaged in catching fish", what := "services not excepted if owner treated individual as employee", cond := ["Form 941 filed, tax withheld, or paid"], when := "after December 31, 1954, and before October 4, 1976", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "b/1", some 11⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "b/2", some 12⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "b/3", some 13⟩], quote := "are not excepted from employment for any voyage" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "b/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "b/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(20)-1», "b/3", some 13⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s31_3121_b__3__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(3)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(3)-1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(3)-1», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "services performed by individual in employ of spouse", what := "excepted from employment", refs := [⟨UsLaw.Usc.T26.«s3121», "b/3", some 54⟩], quote := "Services performed by an individual in the employ" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(3)-1», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "pre-1961 parental services for son or daughter", what := "excepted from employment", refs := [⟨UsLaw.Usc.T26.«s3121», "b/3", some 54⟩], quote := "Services performed before 1961 by a father" },
+        { kind := .exemption, who := "parent nonbusiness or domestic services for offspring", what := "excepted from employment", refs := [⟨UsLaw.Usc.T26.«s3121», "b/3", some 54⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s301.7701-2», "c/2/iv/B", some 34⟩], quote := "domestic service in a private home of the employer" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(3)-1», "a/2/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(3)-1», "a/2/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(3)-1», "a/2/3", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s31_3121_b__4__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(4)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(4)-1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(4)-1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(4)-1», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "employee", what := "services are excepted from employment", cond := ["employee employed outside US", "employee not citizen or employer not American"], scope := "within the United States", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(4)-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(4)-1», "a/2", some 2⟩], quote := "are excepted from employment if" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(4)-1», "b", some 3⟩, rules := [{ kind := .definition, who := "services on and in connection with vessel/aircraft", what := "services on vessel/aircraft outside US also in connection with it", quote := "performs services on and in connection" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(4)-1», "c", some 4⟩, rules := [{ kind := .definition, who := "on or in connection with", what := "services on or connected with vessel or aircraft", quote := "refers not only to services performed" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(4)-1», "d", some 5⟩, rules := [{ kind := .effect, who := "employee", what := "services within US governed by rules of paragraph (a)", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(4)-1», "a", some 0⟩], quote := "are excepted from employment, irrespective" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(4)-1», "e", some 6⟩, rules := [{ kind := .effect, who := "employee", what := "services outside US on non-American vessel/aircraft governed by rules", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)-3», "c", some 2⟩], quote := "do not, in any event, constitute employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(4)-1», "f", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s31_3121_b__5__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(5)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(5)-1», "", none⟩, rules := [{ kind := .exemption, who := "employee", what := "services in employ of US instrumentality are excepted from employment", cond := ["instrumentality exempt by statute referring specifically to 3111"], refs := [⟨UsLaw.Usc.T26.«s3111», "", none⟩], quote := "Services performed in the employ of an instrumentality" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3121_b__6__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(6)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "b", some 1⟩, rules := [{ kind := .exemption, who := "employee", what := "services in employ of US or instrumentality are excepted", cond := ["covered under Federal law establishing retirement system"], refs := [⟨UsLaw.Usc.T26.«s3121», "b/6/A", some 86⟩], quote := "are excepted from employment under section 3121(b)(6)(A)" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/1/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/1/ii", some 5⟩, rules := [{ kind := .exemption, who := "employee", what := "services in employ of US instrumentality are excepted", cond := ["instrumentality not subject to employer tax 1950-12-31", "services covered by its retirement system"], exc := ["services described in paragraph (c)(4)"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/4", some 10⟩, ⟨UsLaw.Usc.T26.«s3121», "b/6/B", some 87⟩], quote := "are excepted from employment under section 3121(b)(6)(B)" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/2/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/2/ii", some 8⟩, rules := [{ kind := .exemption, who := "employee", what := "services in employ of post-1950 instrumentality are excepted", cond := ["would not have been subject to tax", "services covered by its retirement system"], exc := ["services described in paragraph (c)(4)"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/2/i", some 7⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/4", some 10⟩], quote := "are excepted from employment (unless otherwise provided" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/3", some 9⟩, rules := [{ kind := .effect, who := "employee", what := "determination of retirement coverage made when services performed", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/1", some 3⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/2", some 6⟩], quote := "are to be made as of the time" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/4/i", some 11⟩, rules := [{ kind := .effect, who := "corporation wholly owned by US", what := "exception under section 3121(b)(6)(B) has no application", refs := [⟨UsLaw.Usc.T26.«s3121», "b/6/B", some 87⟩], quote := "Services performed in the employ of a corporation" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/4/ii", some 12⟩, rules := [{ kind := .effect, who := "specified credit, banking, and farm loan entities", what := "exception under section 3121(b)(6)(B) has no application", refs := [⟨UsLaw.Usc.T26.«s3121», "b/6/B", some 87⟩], quote := "Services performed in the employ of a production" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/4/iii", some 13⟩, rules := [{ kind := .effect, who := "State, county, or community committee", what := "exception under section 3121(b)(6)(B) has no application", refs := [⟨UsLaw.Usc.T26.«s3121», "b/6/B", some 87⟩], quote := "Services performed in the employ of a State," }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/4/iv", some 14⟩, rules := [{ kind := .effect, who := "nonappropriated fund civilian employee", what := "exception under section 3121(b)(6)(B) has no application", refs := [⟨UsLaw.Usc.T26.«s3121», "b/6/B", some 87⟩], quote := "Services performed by a civilian employee, not compensated" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "c/4/v", some 15⟩, rules := [{ kind := .effect, who := "Coast Guard nonappropriated fund civilian employee", what := "exception under section 3121(b)(6)(B) has no application", refs := [⟨UsLaw.Usc.T26.«s3121», "b/6/B", some 87⟩], quote := "Services performed by a civilian employee, not compensated" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "d", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "d/1", some 17⟩, rules := [{ kind := .exemption, who := "President, Vice President, or Member of Congress", what := "services are excepted from employment", refs := [⟨UsLaw.Usc.T26.«s3121», "b/6/C", some 88⟩], quote := "Services performed as the President or Vice President" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "d/2", some 18⟩, rules := [{ kind := .exemption, who := "legislative branch employee", what := "services are excepted from employment", refs := [⟨UsLaw.Usc.T26.«s3121», "b/6/C", some 88⟩], quote := "Services performed in the legislative branch" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "d/3", some 19⟩, rules := [{ kind := .exemption, who := "penal institution inmate", what := "services are excepted from employment", refs := [⟨UsLaw.Usc.T26.«s3121», "b/6/C", some 88⟩], quote := "Services performed in a penal institution" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "d/4", some 20⟩, rules := [{ kind := .exemption, who := "specified medical student or student employee", what := "services are excepted from employment", exc := ["services performed after 1965 by intern or resident"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(6)-1», "d/4", some 20⟩, ⟨UsLaw.Usc.T5.«s5351», "2", some 1⟩], quote := "services performed by student nurses, medical or dental" },
+        { kind := .exemption, who := "employee", what := "emergency or alternate-retirement-covered services excepted", exc := ["TVA service subject to 1956 approved plan"], refs := [⟨UsLaw.Usc.T5.«s8331», "", none⟩], quote := "Services performed by an individual as an employee" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s31_3121_b__7__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(7)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "employee", what := "services for State or wholly owned instrumentality are excepted", exc := ["provided in other paragraphs of this section"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "c", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "d", some 3⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "e", some 8⟩], quote := "services performed in the employ of any State," }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "b", some 1⟩, rules := [{ kind := .effect, who := "covered transportation service", what := "exception from employment does not apply", refs := [⟨UsLaw.Usc.T26.«s3121», "j", some 176⟩], quote := "exception from employment under section 3121(b)(7) does not" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "c", some 2⟩, rules := [{ kind := .effect, who := "officer or employee of American Samoa", what := "exception from employment does not apply", when := "after 1960", refs := [⟨UsLaw.Usc.T26.«s3121», "b/7", some 89⟩], quote := "exception from employment under section 3121(b)(7) does not apply to services performed after 1960" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "d", some 3⟩, rules := [{ kind := .effect, who := "DC employee", what := "exception from employment does not apply", cond := ["not covered by Federal retirement system"], exc := ["classes excepted under paragraphs (d)(1) through (d)(4)"], when := "after 1965-09-30", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "d/1", some 4⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "d/2", some 5⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "d/3", some 6⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "d/4", some 7⟩], quote := "exception from employment under section 3121(b)(7) does not apply to services performed after September 30, 1965," }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "d/1", some 4⟩, rules := [{ kind := .exemption, who := "patient or inmate", what := "DC hospital or penal institution services are excepted", quote := "Services performed in a hospital or penal institution" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "d/2", some 5⟩, rules := [{ kind := .exemption, who := "student nurse, dietitian, therapist, or student employee", what := "services in DC facility are excepted", exc := ["intern or resident in training"], refs := [⟨UsLaw.Usc.T5.«s5351», "2", some 1⟩], quote := "Services performed by student nurses, student dietitians," }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "d/3", some 6⟩, rules := [{ kind := .exemption, who := "temporary emergency employee", what := "emergency services for DC are excepted", quote := "Services performed by an individual as an employee" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "d/4", some 7⟩, rules := [{ kind := .exemption, who := "member of DC board, committee, or council", what := "services paid on fee basis are excepted", quote := "Services performed by a member of a board," }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "e", some 8⟩, rules := [{ kind := .effect, who := "temporary or intermittent employee of Guam", what := "exception from employment does not apply", cond := ["not covered by Guam retirement system"], exc := ["elected official, legislator, patient, or inmate"], when := "after 1972", refs := [⟨UsLaw.Usc.T26.«s3121», "b/7", some 89⟩], quote := "exception from employment under section 3121(b)(7) does not apply to services performed after 1972" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "e/1", some 9⟩, rules := [{ kind := .effect, who := "person", what := "not regarded as employee of US or agency", cond := ["not covered by Federal retirement system"], scope := "Government of Guam or instrumentality", quote := "shall not, with respect to such service," }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "e/2", some 10⟩, rules := [{ kind := .effect, who := "remuneration", what := "deemed paid by Government of Guam or instrumentality", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-1», "e/1", some 9⟩], quote := "shall be deemed to have been paid" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s31_3121_b__7__2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(7)-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "c", some 2⟩, rules := [{ kind := .effect, who := "service", what := "is not excepted from employment", exc := ["employee is member of employer's retirement system", "service described in 3121(b)(7)(F)(i)-(v)"], when := "after July 1, 1991", refs := [⟨UsLaw.Usc.T26.«s3121», "b/7", some 89⟩, ⟨UsLaw.Usc.T26.«s3121», "b/7/F", some 101⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "d", some 5⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "e", some 26⟩], quote := "" },
+        { kind := .definition, who := "member of a retirement system", what := "qualified participant in system meeting paragraph (e) requirements", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "d", some 5⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "e", some 26⟩], quote := "" },
+        { kind := .effect, who := "employee", what := "treated as member for all positions in same entity", cond := ["employee is member in one entity position"], refs := [⟨UsLaw.Usc.T26.«s3121», "b/7/F", some 101⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "e/2", some 28⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "d", some 5⟩, rules := [{ kind := .definition, who := "qualified participant", what := "actual participant having total accrued benefit meeting minimum requirement", cond := ["participant in defined benefit system on day"], exc := ["participation or benefit subject to unsatisfied conditions"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "e/1", some 27⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "e/2", some 28⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "d/1/ii", some 8⟩, rules := [{ kind := .definition, who := "qualified participant", what := "employee satisfying conditions for minimum allocation to account on given day", refs := [⟨UsLaw.Usc.T26.«s3121», "b/7/F", some 101⟩], quote := "" },
+        { kind := .effect, who := "part-time, seasonal, or temporary employee", what := "generally not qualified participant unless benefit relied upon is 100-percent nonforfeitable", refs := [⟨UsLaw.Usc.T26.«s411», "a/11", some 96⟩, ⟨UsLaw.Cfr.T26.«s1.411(a)-11», "c/3/ii", some 19⟩], quote := "" },
+        { kind := .permission, who := "employer or system", what := "apply 100-percent nonforfeitability solely to benefit portion from part-time/seasonal/temporary service", cond := ["service taken into account for vesting"], quote := "" },
+        { kind := .effect, who := "part-time, seasonal, or temporary employee", what := "benefit considered nonforfeitable if unconditionally entitled to qualifying single-sum distribution", amt := "at least 7.5 percent of participant's compensation", quote := "" },
+        { kind := .definition, who := "part-time employee", what := "employee who normally works 20 hours or less per week", quote := "" },
+        { kind := .effect, who := "post-secondary teacher", what := "not part-time employee if classroom hours meet institutional full-time ratio", cond := ["classroom hours one-half or more full-time"], quote := "" },
+        { kind := .effect, who := "elected officials and certain election workers", what := "not considered part-time, seasonal or temporary employees", amt := "paid in excess of $100 annually", refs := [⟨UsLaw.Usc.T26.«s3121», "b/7/F/iv", some 105⟩], quote := "" },
+        { kind := .definition, who := "seasonal employee", what := "employee who normally works on full-time basis under 5 months yearly", amt := "less than 5 months in a year", quote := "" },
+        { kind := .definition, who := "temporary employee", what := "employee performing services under contractual arrangement of 2 years or less", amt := "2 years or less duration", quote := "" },
+        { kind := .permission, who := "employer or system", what := "aggregate employee service across other state or local positions", cond := ["service is covered", "aggregated for benefits", "treated as favorable as full-time"], quote := "" },
+        { kind := .permission, who := "employer", what := "treat employee as qualified participant throughout calendar year under lookback rule", cond := ["qualified participant at prior plan year end"], refs := [⟨UsLaw.Usc.T26.«s3121», "b/7/F", some 101⟩], quote := "" },
+        { kind := .permission, who := "employer", what := "treat first-year participating employee as qualified participant on reasonable belief", cond := ["reasonable belief employee will qualify at year-end"], exc := ["employee not actually participating"], refs := [⟨UsLaw.Usc.T26.«s3121», "b/7", some 89⟩], quote := "" },
+        { kind := .permission, who := "employer", what := "treat new employee as qualified participant under 1-month administrative rule", exc := ["part-time, seasonal, or temporary employee"], when := "until first day of first month after commencing", quote := "" },
+        { kind := .permission, who := "employer", what := "treat employee in final participation year as qualified participant", cond := ["reasonable belief employee will qualify on last day"], quote := "" },
+        { kind := .prohibition, who := "defined contribution retirement system", what := "treat employee as qualified participant under lookback rule", cond := ["less than full plan year regularly considered"], exc := ["arrangement not a device to avoid FICA"], quote := "" },
+        { kind := .duty, who := "State, political subdivision, or instrumentality", what := "use alternative lookback rule consistently from year to year for all employees", when := "beginning with calendar year 1992", quote := "" },
+        { kind := .effect, who := "former participant", what := "rules of paragraph (d) apply upon continuing or resuming service", quote := "" },
+        { kind := .effect, who := "re-hired annuitant", what := "deemed qualified participant in retirement system", cond := ["in pay status or reached normal retirement age"], quote := "" },
+        { kind := .definition, who := "retirement system", what := "fund or system under Social Security Act section 218 providing retirement benefits", refs := [⟨UsLaw.Usc.T26.«s3121», "b/7/F", some 101⟩, ⟨UsLaw.Usc.T42.«s418», "", none⟩], quote := "" },
+        { kind := .effect, who := "Social Security system", what := "is not a retirement system", refs := [⟨UsLaw.Usc.T26.«s3121», "b/7/F", some 101⟩], quote := "" },
+        { kind := .effect, who := "retirement system", what := "must provide retirement benefit comparable to Social Security Old-Age benefit", quote := "" },
+        { kind := .effect, who := "defined benefit retirement system", what := "satisfies minimum benefit requirement if accrued benefit equals annual Social Security PIA", refs := [⟨UsLaw.Usc.T42.«s414», "a", some 0⟩], quote := "" },
+        { kind := .effect, who := "defined contribution retirement system", what := "satisfies minimum benefit requirement if allocations are at least 7.5 percent compensation", amt := "at least 7.5 percent of compensation", quote := "" },
+        { kind := .effect, who := "defined contribution retirement system", what := "must use compensation definition no less inclusive than base pay", quote := "" },
+        { kind := .effect, who := "defined contribution retirement system", what := "must credit account earnings at reasonable interest rate or trust actuals", quote := "" },
+        { kind := .permission, who := "employer", what := "determine minimum benefit requirement solely by reference to single full-time position", cond := ["employee employed simultaneously in multiple positions"], exc := ["part-time, seasonal or temporary position"], quote := "" },
+        { kind := .permission, who := "employer or system", what := "aggregate employee allocations or benefits under multi-entity retirement system", cond := ["additional service considered", "aggregated for benefits", "part-time treated as full-time"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "e/2/v/A", some 37⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "e/2/v/B", some 38⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "e/2/v/C", some 39⟩], quote := "" },
+        { kind := .power, who := "Commissioner", what := "designate additional testing methods in revenue procedures, rulings, or notices", quote := "" },
+        { kind := .permission, who := "employer", what := "treat employee as qualified participant during July 1 through December 31, 1991", cond := ["reasonable belief employee will qualify by 1992"], when := "July 1 through December 31, 1991", refs := [⟨UsLaw.Usc.T26.«s3121», "b/7/F", some 101⟩], quote := "" },
+        { kind := .effect, who := "reliance period", what := "extended to last day of first legislative session convening after December 31, 1991", cond := ["legislative action required and legislature did not convene"], when := "after December 31, 1991", quote := "" },
+        { kind := .exemption, who := "defined benefit retirement system", what := "exempt from minimum benefit requirement for plan years beginning before January 1, 1993", cond := ["maintained on November 5, 1990", "covered or covered-position participant"], exc := ["material decrease in retirement benefits"], when := "plan years beginning before January 1, 1993", quote := "" },
+        { kind := .effect, who := "defined benefit retirement system", what := "deemed to comply with minimum benefit requirement for pre-1993 accrued benefits", cond := ["in existence November 5, 1990", "future accruals comply"], when := "plan years beginning after 1992", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "f/2/i/A", some 47⟩], quote := "" },
+        { kind := .effect, who := "defined benefit retirement system", what := "not exempt for part-time, seasonal, temporary employee unless benefit 100-percent nonforfeitable", amt := "reduced to 6 percent", quote := "" },
+        { kind := .effect, who := "defined contribution retirement system", what := "meets minimum benefit requirement for plan years before 1993 if allocations 6 percent", cond := ["in existence November 5, 1990", "nonforfeitable for part-time/seasonal/temporary"], exc := ["material decrease in retirement benefits"], when := "plan years beginning before January 1, 1993", amt := "at least 6 percent", quote := "" },
+        { kind := .permission, who := "employer", what := "treat participant relieved under paragraph (f)(2)(i)(A) as qualified participant", cond := ["reasonable belief participant will accrue benefit before year end"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "f/2/i/A", some 47⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "e/2/v/A", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "e/2/v/B", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(7)-2», "e/2/v/C", some 39⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 5, some 8, some 37, some 38, some 39] }
+
+noncomputable def c_s31_3121_b__8__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(8)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(8)-1», "a", some 0⟩, rules := [{ kind := .exemption, who := "minister or member of religious order", what := "services in ministry or required duties are excluded from employment", exc := ["election of coverage in effect"], refs := [⟨UsLaw.Usc.T26.«s3121», "r", some 228⟩, ⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "", none⟩], quote := "are excluded from employment, except" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(8)-1», "b", some 1⟩, rules := [{ kind := .definition, who := "service by a minister in the exercise of his ministry", what := "includes sacerdotal functions, religious worship, and control of religious organizations", exc := ["service performed as government employee"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(8)-1», "b/3", some 4⟩], quote := "includes the ministration of sacerdotal functions" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(8)-1», "b/1", some 2⟩, rules := [{ kind := .effect, who := "service by minister", what := "worship or sacerdotal status depends on church tenets and practices", quote := "depends on the tenets and practices" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(8)-1», "b/2", some 3⟩, rules := [{ kind := .definition, who := "control, conduct, and maintenance of a religious organization", what := "relates to directing, managing, or promoting organization activities", quote := "relates to directing, managing, or promoting" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(8)-1», "b/3", some 4⟩, rules := [{ kind := .effect, who := "service by minister", what := "worship or sacerdotal functions are in exercise of ministry", quote := "such service is in the exercise" },
+        { kind := .effect, who := "service by minister", what := "rules on integral agencies, assignment, government employment, and religious order duties", quote := "is in the exercise of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s31_3121_b__9__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)(9)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)(9)-1», "", none⟩, rules := [{ kind := .exemption, who := "employee or employee representative", what := "services as defined in section 3231 are excepted from employment", refs := [⟨UsLaw.Usc.T26.«s3231», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3231(c)-1», "", none⟩], quote := "are excepted from employment" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3121_b__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-1», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart regulations", what := "apply to employment services performed after 1954", when := "after 1954", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3121(c)-1», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-1», "b", some 1⟩, rules := [{ kind := .effect, who := "employment taxes", what := "apply to post-1954 remuneration constituting wages and employment", when := "after 1954", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s31_3121_b__2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "services performed after 1936 and before 1955", what := "constitute employment under section 3121(b)", cond := ["were employment under applicable law before 1955"], exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "b", some 8⟩], quote := "constitute employment under section 3121(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "services performed after 1936 and before 1955", what := "do not constitute employment under section 3121(b)", cond := ["not employment under applicable law before 1955"], exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "b", some 8⟩], quote := "do not constitute employment under section 3121(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "a/2", some 4⟩, rules := [{ kind := .procedure, who := "internal revenue service", what := "determine pre-1955 employment status under pre-1955 law and regulations", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "b", some 8⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "a/2/i", some 5⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "a/2/ii", some 6⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "a/2/iii", some 7⟩], quote := "determination of whether services performed before 1955" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "a/2/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "a/2/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "a/2/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "b/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "b/1/i", some 10⟩, rules := [{ kind := .effect, who := "certain agricultural labor performed before 1955", what := "constitutes employment under section 3121(b)", cond := ["remuneration paid after 1954", "constituted employment under 1939 Code section 1426(b)"], refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩, ⟨UsLaw.Usc.T26.«s3121», "g", some 155⟩, ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "", none⟩], quote := "constitute employment under section 3121(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "b/1/ii", some 11⟩, rules := [{ kind := .effect, who := "nonbusiness services performed before 1955", what := "constitute employment under section 3121(b)", cond := ["remuneration paid after 1954", "constituted employment under 1939 Code section 1426(b)"], refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "a/1", some 1⟩], quote := "constitute employment under section 3121(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "b/2", some 12⟩, rules := [{ kind := .effect, who := "certain foreign agricultural worker services before 1955", what := "do not constitute employment under section 3121(b)", cond := ["remuneration is paid after 1954"], refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(1)-1», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(1)-1», "b", some 1⟩], quote := "do not constitute employment under section 3121(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "b/3", some 13⟩, rules := [{ kind := .effect, who := "paragraph (b)", what := "does not apply", cond := ["services and remuneration paid before 1955"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "b/1", some 9⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)-2», "b/2", some 12⟩], quote := "has no application to services performed before" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s31_3121_b__3 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-3», "a", some 0⟩, rules := [{ kind := .procedure, who := "internal revenue service", what := "determine post-1954 employment status under section 3121(b)", refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩], quote := "Whether services performed after 1954 constitute employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-3», "b", some 1⟩, rules := [{ kind := .effect, who := "services performed after 1954 within United States", what := "constitute employment", exc := ["specifically excepted by section 3121(b)"], refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩, ⟨UsLaw.Cfr.T26.«s31.3121(e)-1», "", none⟩], quote := "constitute employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-3», "c", some 2⟩, rules := [{ kind := .effect, who := "services performed outside United States", what := "do not constitute employment", exc := ["provided in paragraphs (c)(2) and (3)"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(e)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)-3», "c/2/ii", some 9⟩], quote := "do not constitute employment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-3», "c/2/ii", some 9⟩, rules := [{ kind := .effect, who := "services performed outside United States", what := "constitute employment", cond := ["on or for American vessel or aircraft", "other conditions in paragraph (c)(2) met"], exc := ["excepted under section 3121(b)"], refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩, ⟨UsLaw.Cfr.T26.«s31.3121(e)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3121(f)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3121(h)-1», "", none⟩], quote := "constitute employment" }] }],
+    worded := [some 0, some 1, some 2, some 9] }
+
+noncomputable def c_s31_3121_b__4 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(b)-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-4», "a", some 0⟩, rules := [{ kind := .exemption, who := "services specifically excepted under section 3121(b)", what := "do not constitute employment for taxes", refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩], quote := "do not constitute employment for purposes of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-4», "b", some 1⟩, rules := [{ kind := .effect, who := "exception from employment", what := "attaches to services performed not to employee individually", refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "", none⟩], quote := "attaches to the services performed by the employee" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(b)-4», "c", some 2⟩, rules := [{ kind := .other, who := "person", what := "see referenced section for deemed employment rules", refs := [⟨UsLaw.Cfr.T26.«s31.3121(c)-1», "", none⟩], quote := "see § 31.3121(c)-1" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s31_3121_c__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(c)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(c)-1», "a", some 0⟩, rules := [{ kind := .effect, who := "employee services in a pay period", what := "all services treated alike as included or excluded", refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩], quote := "shall for purposes of the taxes be treated alike" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(c)-1», "b", some 1⟩, rules := [{ kind := .effect, who := "employee services in a pay period", what := "all services deemed employment", cond := ["one-half or more time spent in employment"], quote := "all the services of that employee for that person" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(c)-1», "c", some 2⟩, rules := [{ kind := .effect, who := "employee services in a pay period", what := "none of services deemed employment", cond := ["less than one-half time spent in employment"], quote := "none of the services of that employee" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(c)-1», "d", some 3⟩, rules := [{ kind := .other, who := "employee and employer", what := "example illustrating inclusion and exclusion rules", refs := [⟨UsLaw.Cfr.T26.«s31.3121(c)-1», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3121(c)-1», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s31.3121(c)-1», "c", some 2⟩], quote := "application of the provisions of paragraphs (a), (b), and (c)" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(c)-1», "e", some 4⟩, rules := [{ kind := .definition, who := "pay period", what := "period of at most 31 days for ordinary payment", amt := "<= 31 consecutive calendar days", quote := "a “pay period” is the period" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(c)-1», "f", some 5⟩, rules := [{ kind := .definition, who := "pay period", what := "single period not exceeding 31 days deemed pay period", amt := "<= 31 consecutive calendar days", quote := "is deemed to be a “pay period”" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(c)-1», "g", some 6⟩, rules := [{ kind := .exemption, who := "employee services in pay period", what := "rules in this section do not apply", cond := ["payment periods vary without ordinary period", "period exceeds 31 days", "or service excepted under section 3121(b)(9)"], refs := [⟨UsLaw.Usc.T26.«s3121», "b/9", some 110⟩], quote := "The rules set forth in this section do not apply" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(c)-1», "h", some 7⟩, rules := [{ kind := .effect, who := "employee services", what := "taxes attach to employment services when rules inapplicable", refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩], quote := "the taxes attach with respect to such services" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s31_3121_d__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(d)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "individual", what := "employee status determined under section 3121 and 3506", when := "after 1954", refs := [⟨UsLaw.Usc.T26.«s3121», "d", some 142⟩, ⟨UsLaw.Usc.T26.«s3121», "o", some 225⟩, ⟨UsLaw.Usc.T26.«s3506», "", none⟩], quote := "Whether an individual is an employee" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "a/2", some 2⟩, rules := [{ kind := .effect, who := "individual", what := "deemed employee if meeting any of three tests", refs := [⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "b", some 6⟩, ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "c", some 7⟩, ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d", some 11⟩], quote := "If an individual is an employee" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "a/3", some 3⟩, rules := [{ kind := .effect, who := "relationship of employer and employee", what := "description by parties as otherwise is immaterial", cond := ["relationship of employer and employee exists"], quote := "designation or description of the relationship" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "a/4", some 4⟩, rules := [{ kind := .definition, who := "employee", what := "includes all classes or grades of employees", quote := "All classes or grades of employees" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "a/5", some 5⟩, rules := [{ kind := .other, who := "individual", what := "services may not constitute employment despite employee status", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)-3», "", none⟩], quote := "services may be of such a nature" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "b", some 6⟩, rules := [{ kind := .effect, who := "corporate officer", what := "deemed employee of corporation", exc := ["performs minor or no services and unremunerated"], quote := "Generally, an officer of a corporation" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "c/1", some 8⟩, rules := [{ kind := .effect, who := "individual", what := "deemed employee if legal relationship under common law", quote := "Every individual is an employee if" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "c/2", some 9⟩, rules := [{ kind := .effect, who := "individual", what := "deemed independent contractor if control only over result", quote := "if an individual is subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "c/3", some 10⟩, rules := [{ kind := .procedure, who := "employer and employee relationship", what := "determined upon examination of particular facts in doubtful cases", quote := "determined upon an examination of the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/1/i", some 13⟩, rules := [{ kind := .definition, who := "employee", what := "agent-driver or commission-driver distributing specified products", refs := [⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/4/i", some 24⟩], quote := "agent-driver or commission-driver engaged in distributing" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/1/ii", some 14⟩, rules := [{ kind := .definition, who := "employee", what := "full-time life insurance salesman", refs := [⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/4/i", some 24⟩], quote := "As a full-time life insurance salesman" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/1/iii", some 15⟩, rules := [{ kind := .definition, who := "employee", what := "home worker performing work under specifications on materials", refs := [⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/4/i", some 24⟩], quote := "As a home worker performing work" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/1/iv", some 16⟩, rules := [{ kind := .definition, who := "employee", what := "full-time traveling or city salesman transmitting qualifying orders", refs := [⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/4/i", some 24⟩], quote := "As a traveling or city salesman" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/2", some 17⟩, rules := [{ kind := .effect, who := "individual", what := "not employee under paragraph d unless in designated group", refs := [⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/1", some 12⟩], quote := "In order for an individual to" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/3/i", some 19⟩, rules := [{ kind := .definition, who := "agent-driver or commission-driver", what := "includes driver operating own or principal's truck on commission", refs := [⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/1/i", some 13⟩], quote := "This occupational group includes agent-drivers" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/3/ii", some 20⟩, rules := [{ kind := .definition, who := "full-time life insurance salesman", what := "individual whose entire principal business solicits insurance for one company", refs := [⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/1/ii", some 14⟩], quote := "An individual whose entire or principal" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/3/iii", some 21⟩, rules := [{ kind := .definition, who := "home workers", what := "worker performing services off premises according to specifications", refs := [⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/1/iii", some 15⟩], quote := "This occupational group includes a worker" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/3/iv", some 22⟩, rules := [{ kind := .definition, who := "traveling or city salesman", what := "full-time salesman soliciting orders from wholesalers retailers contractors operators", refs := [⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/1/iv", some 16⟩], quote := "This occupational group includes a city" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/4/i", some 24⟩, rules := [{ kind := .effect, who := "individual", what := "not employee under paragraph d unless meeting personal service investment criteria", refs := [⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/1", some 12⟩], quote := "does not make such individual an" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/4/ii", some 25⟩, rules := [{ kind := .definition, who := "contract of service", what := "arrangement under which particular services are performed", quote := "The term “contract of service”, as" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/4/iii", some 26⟩, rules := [{ kind := .effect, who := "individual", what := "substantial investment in facilities excludes individual from employee status", quote := "If an individual has a substantial" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "d/4/iv", some 27⟩, rules := [{ kind := .effect, who := "individual", what := "single-transaction services exclude individual from employee status under paragraph", quote := "If the services are not performed" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s31_3121_d__2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(d)-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-2», "a", some 0⟩, rules := [{ kind := .definition, who := "employer", what := "person who employs one or more employees", quote := "Every person is an employer if" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-2», "b", some 1⟩, rules := [{ kind := .effect, who := "trust or estate", what := "trust or estate rather than fiduciary generally is employer", quote := "A trust or estate, rather than" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(d)-2», "c", some 2⟩, rules := [{ kind := .other, who := "person", what := "services performed may not constitute employment despite employer status", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)-3», "", none⟩], quote := "Although a person may be an" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s31_3121_e__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(e)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(e)-1», "a", some 0⟩, rules := [{ kind := .definition, who := "State", what := "includes DC, PR, VI, pre-statehood AK and HI, post-1960 GU and AS", quote := "the term “State” includes the District" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(e)-1», "b", some 1⟩, rules := [{ kind := .definition, who := "United States", what := "includes States, DC, PR, VI, and post-1960 GU and AS", quote := "the term “United States”, when used" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s31_3121_f__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(f)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(f)-1», "a", some 0⟩, rules := [{ kind := .definition, who := "American vessel", what := "vessel documented or numbered under US laws or qualifying crew", refs := [⟨UsLaw.Cfr.T26.«s31.3121(e)-1», "", none⟩], quote := "The term “American vessel” means any" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(f)-1», "b", some 1⟩, rules := [{ kind := .definition, who := "American aircraft", what := "aircraft registered under the laws of the United States", quote := "The term “American aircraft” means any" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(f)-1», "c", some 2⟩, rules := [{ kind := .other, who := "individual", what := "services outside US on American vessel or aircraft see regulations", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)-3», "c/2", some 4⟩], quote := "For provisions relating to services performed" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s31_3121_g__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(g)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "services described in paragraphs (b), (c), (d), (e), and (f)", refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "b", some 4⟩, ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "c", some 10⟩, ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "d", some 16⟩, ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e", some 20⟩, ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "f", some 30⟩], quote := "“agricultural labor” as defined in section 3121(g)" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "a/2", some 2⟩, rules := [{ kind := .definition, who := "farm", what := "farms, plantations, ranches, nurseries, ranges, orchards, and certain greenhouses", scope := "/us/cfr/t26/s31", quote := "The term “farm” as used" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "a/3", some 3⟩, rules := [{ kind := .other, who := "employer", what := "see cross-referenced provisions for certain exceptions and wage exclusions", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)(1)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "", none⟩], quote := "see § 31.3121(b)(1)-1" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "b/1/i", some 6⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "services performed on a farm in cultivation of the soil", refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "b/1", some 5⟩], quote := "The cultivation of the soil" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "b/1/ii", some 7⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "services on a farm in raising, caring for, or managing livestock", refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "b/1", some 5⟩], quote := "The raising, shearing, feeding, caring" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "b/1/iii", some 8⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "services on a farm in raising or harvesting any commodity", refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "b/1", some 5⟩], quote := "The raising or harvesting of any" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "b/2", some 9⟩, rules := [{ kind := .effect, who := "services in maple sap, mushrooms, or poultry hatching", what := "constitutes agricultural labor only if performed on a farm", quote := "constitute agricultural labor only if" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "c/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "c/1/i", some 12⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "services in operation, management, conservation, or maintenance of farms or equipment", cond := ["major part is performed on farm", "in employ of owner or operator"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "c/1", some 11⟩], quote := "Services performed in connection with the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "c/1/ii", some 13⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "services in salvaging timber or clearing debris left by a hurricane", cond := ["major part is performed on farm", "in employ of owner or operator"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "c/1", some 11⟩], quote := "Services performed in salvaging timber, or" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "c/2", some 14⟩, rules := [{ kind := .other, who := "employee", what := "examples of skilled and semiskilled services included in farm maintenance", refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "c/1/i", some 12⟩], quote := "may include, for example, services performed" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "c/3", some 15⟩, rules := [{ kind := .exemption, who := "services by commercial painting concern employees", what := "excluded from agricultural labor", quote := "does not include services performed by" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "d", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "d/1", some 17⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "services in the ginning of cotton", refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "d", some 16⟩], quote := "The ginning of cotton" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "d/2", some 18⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "services in nonprofit operation of irrigation systems used exclusively for farming", refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "d", some 16⟩], quote := "The operation or maintenance of ditches" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "d/3", some 19⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "services in production, harvesting, or producer processing of crude gum", refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "d", some 16⟩], quote := "The production or harvesting of crude" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e/1", some 21⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "services in handling, packaging, processing, or delivering agricultural commodities", cond := ["conditions in paragraphs (e)(1)(i), (ii), and (iii) met"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e/1/i", some 22⟩, ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e/1/ii", some 23⟩, ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e/1/iii", some 24⟩], quote := "Services performed by an employee in" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e/1/i", some 22⟩, rules := [{ kind := .effect, who := "services under paragraph (e)(1)", what := "must be in employ of farm operator or non-cooperative operator group", refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e/1", some 21⟩], quote := "in the employ of an operator" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e/1/ii", some 23⟩, rules := [{ kind := .effect, who := "services under paragraph (e)(1)", what := "must be performed with respect to commodity in unmanufactured state", refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e/1", some 21⟩], quote := "with respect to the commodity in" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e/1/iii", some 24⟩, rules := [{ kind := .effect, who := "services under paragraph (e)(1)", what := "operator produced over half or group produced all of commodity", refs := [⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e/1", some 21⟩], quote := "produced more than one-half of the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e/2", some 25⟩, rules := [{ kind := .definition, who := "operator of a farm", what := "owner, tenant, or other person in possession and operating farm", scope := "e", quote := "The term “operator of a farm”" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e/3", some 26⟩, rules := [{ kind := .exemption, who := "services performed in employ of a cooperative organization", what := "excluded from agricultural labor", scope := "e", quote := "do not constitute agricultural labor if" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e/4", some 27⟩, rules := [{ kind := .exemption, who := "processing services changing commodity from its raw or natural state", what := "excluded from agricultural labor", scope := "e", quote := "Processing services which change the commodity" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e/5", some 28⟩, rules := [{ kind := .definition, who := "commodity", what := "a single agricultural or horticultural product", scope := "e", quote := "The term “commodity” refers to a" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "e/6", some 29⟩, rules := [{ kind := .exemption, who := "services in commercial canning, freezing, or after delivery to terminal market", what := "excluded from agricultural labor", scope := "e", quote := "do not include services performed in" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "f/1", some 31⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "non-business service or domestic service on a farm operated for profit", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(8)-1», "", none⟩], quote := "constitutes agricultural labor if such service" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(g)-1», "f/2", some 32⟩, rules := [{ kind := .effect, who := "farm", what := "generally not operated for profit if primarily residential or for pleasure", scope := "f", quote := "Generally, a farm is not operated" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32] }
+
+noncomputable def c_s31_3121_h__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(h)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(h)-1», "a", some 0⟩, rules := [{ kind := .definition, who := "American employer", what := "an employer meeting one of five specified US nexus categories", refs := [⟨UsLaw.Cfr.T26.«s31.3121(e)-1», "", none⟩], quote := "The term “American employer” means" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(h)-1», "b", some 1⟩, rules := [{ kind := .other, who := "employer", what := "see cross-referenced provisions for services performed outside the United States", refs := [⟨UsLaw.Cfr.T26.«s31.3121(b)-3», "c/3", some 14⟩, ⟨UsLaw.Cfr.T26.«s31.3121(b)(4)-1», "e", some 6⟩], quote := "see paragraph (c)(3) of § 31.3121(b)-3" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s31_3121_i__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(i)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(i)-1», "a", some 0⟩, rules := [{ kind := .permission, who := "employer", what := "elect to compute cash remuneration for domestic service to nearest dollar", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(7)-1», "", none⟩], quote := "elect to compute to the nearest" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(i)-1», "b", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "applies to domestic service cash payments made on or after January 1, 1994", when := "on or after January 1, 1994", refs := [⟨UsLaw.Cfr.T26.«s31.3121(i)-1», "a", some 0⟩], quote := "apply to any cash payment for" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s31_3121_i__2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(i)-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(i)-2», "", none⟩, rules := [{ kind := .effect, who := "wages", what := "includes as remuneration for uniformed service only basic pay", when := "service performed after December 31, 1956", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "", none⟩], quote := "include as the individual's remuneration for" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3121_i__3 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(i)-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(i)-3», "", none⟩, rules := [{ kind := .effect, who := "wages", what := "includes as Peace Corps volunteer remuneration only amounts paid under specified sections", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-1», "", none⟩], quote := "include as such individual's remuneration for" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3121_i__4 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(i)-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(i)-4», "", none⟩, rules := [{ kind := .effect, who := "wages", what := "includes fair market value of perquisites, but not under $100 monthly", amt := "$100 a month minimum", refs := [⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "", none⟩], quote := "include as such individual's remuneration for" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3121_j__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(j)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(j)-1», "a", some 0⟩, rules := [{ kind := .effect, who := "service", what := "constitutes covered transportation service", cond := ["acquired from private ownership after 1936 and before 1951"], exc := ["substantially all service covered under protected general retirement system"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(j)-1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3121(j)-1», "a/3", some 3⟩], quote := "constitutes covered transportation service if any part" },
+        { kind := .effect, who := "service", what := "does not constitute covered transportation service", cond := ["substantially all service was covered under protected general retirement system"], exc := ["covered by paragraph (a)(3)"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(j)-1», "a/3", some 3⟩], quote := "does not constitute covered transportation service, if substantially" },
+        { kind := .effect, who := "service", what := "constitutes covered transportation service", cond := ["acquisition after 1950 of addition to system under subparagraph (2)", "performed by qualifying employee of acquired addition"], exc := ["covered by non-special general retirement system on specified date"], when := "first day of third quarter following acquisition quarter", refs := [⟨UsLaw.Cfr.T26.«s31.3121(j)-1», "a/2", some 2⟩], quote := "constitutes covered transportation service commencing with the first" },
+        { kind := .effect, who := "service", what := "does not constitute covered transportation service", cond := ["covered by general retirement system lacking special provisions for such employees"], when := "first day of third quarter following acquisition quarter", quote := "does not constitute covered transportation service if, on the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(j)-1», "b", some 4⟩, rules := [{ kind := .effect, who := "service", what := "does not constitute covered transportation service", cond := ["system operated on December 31, 1950 with no part acquired 1937–1950"], exc := ["covered by paragraph (b)(2)"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(j)-1», "b/2", some 6⟩], quote := "no service performed in the employ of a State" },
+        { kind := .effect, who := "service", what := "constitutes covered transportation service", cond := ["acquisition after 1950 of addition to system under paragraph (b)(1)", "performed by qualifying employee of acquired addition"], exc := ["covered by non-special general retirement system on specified date"], when := "first day of third quarter following acquisition quarter", refs := [⟨UsLaw.Cfr.T26.«s31.3121(j)-1», "b/1", some 5⟩], quote := "constitutes covered transportation service commencing with the first day" },
+        { kind := .effect, who := "service", what := "does not constitute covered transportation service", cond := ["covered by general retirement system lacking special provisions for such employees"], when := "first day of third quarter following acquisition quarter", quote := "does not constitute covered transportation service if, on the first" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(j)-1», "c", some 7⟩, rules := [{ kind := .effect, who := "service", what := "constitutes covered transportation service", cond := ["system not operated before 1951", "no general retirement system covering substantially all service upon first acquisition"], quote := "constitutes covered transportation service if the transportation" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(j)-1», "d", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(j)-1», "d/1", some 9⟩, rules := [{ kind := .definition, who := "general retirement system", what := "fund or system for employees of State or political subdivision", exc := ["covers only positions connected with public transportation system"], quote := "means any pension, annuity, retirement, or" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(j)-1», "d/2", some 10⟩, rules := [{ kind := .effect, who := "transportation system or part", what := "deemed acquired from private ownership", cond := ["prior service was employment or covered by 218 agreement", "some employees transitioned upon acquisition"], refs := [⟨UsLaw.Usc.T42.«s418», "", none⟩], quote := "considered to have been acquired by a State" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(j)-1», "d/3", some 11⟩, rules := [{ kind := .definition, who := "political subdivision", what := "includes an instrumentality of State or political subdivisions", quote := "includes an instrumentality of a State, of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(j)-1», "d/4", some 12⟩, rules := [{ kind := .definition, who := "employment", what := "includes service covered by an agreement under section 218", refs := [⟨UsLaw.Usc.T42.«s418», "", none⟩], quote := "includes service covered by an agreement entered" }] }],
+    worded := [some 0, some 4, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s31_3121_l__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(l)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(l)-1», "", none⟩, rules := [{ kind := .other, who := "citizen employee", what := "see part 36 for contract coverage regulations", quote := "see the Regulations Relating to Contract Coverage" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3121_o__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(o)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(o)-1», "", none⟩, rules := [{ kind := .definition, who := "crew leader", what := "individual furnishing agricultural workers who pays them and lacks employee agreement", quote := "means an individual who furnishes individuals to" },
+        { kind := .effect, who := "crew leader", what := "deemed employer of furnished individuals and not employee of other person", when := "after 1956", quote := "deemed to be the employer of the" },
+        { kind := .effect, who := "individual", what := "not a crew leader", cond := ["does not pay workers, or has employee agreement with person"], quote := "is not a crew leader within the" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3121_q__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(q)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(q)-1», "a", some 0⟩, rules := [{ kind := .effect, who := "tips", what := "considered remuneration for employment", exc := ["provided in paragraph (b)"], when := "received after 1965", refs := [⟨UsLaw.Cfr.T26.«s31.3121(q)-1», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s3121», "d", some 142⟩, ⟨UsLaw.Cfr.T26.«s31.3121(d)-1», "", none⟩], quote := "shall be considered remuneration for employment" },
+        { kind := .effect, who := "reported tips", what := "deemed paid when written statement is furnished to employer", refs := [⟨UsLaw.Usc.T26.«s6053», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.6053-1», "", none⟩], quote := "deemed to be paid to the employee" },
+        { kind := .effect, who := "unreported tips", what := "deemed paid when actually received by employee", refs := [⟨UsLaw.Usc.T26.«s6053», "a", some 0⟩], quote := "deemed to be paid to the employee at" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(q)-1», "b", some 1⟩, rules := [{ kind := .effect, who := "tips", what := "do not constitute remuneration for computing wages subject to section 3111", when := "received after 1965", refs := [⟨UsLaw.Usc.T26.«s3111», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3111», "b", some 1⟩], quote := "do not constitute remuneration for employment for" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(q)-1», "c", some 2⟩, rules := [{ kind := .effect, who := "tips", what := "considered received in course of employment regardless of payor", quote := "considered to be received by an employee" },
+        { kind := .effect, who := "tips", what := "considered remuneration only if received by employee on own behalf", quote := "only those tips which are received by" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(q)-1», "d", some 3⟩, rules := [{ kind := .procedure, who := "employer", what := "take reported tips into account for section 3101 annual wage limitation", refs := [⟨UsLaw.Usc.T26.«s3101», "", none⟩, ⟨UsLaw.Usc.T26.«s6053», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "", none⟩], quote := "shall be taken into account for purposes" },
+        { kind := .procedure, who := "employer", what := "disregard tips for section 3111 annual wage limitation", refs := [⟨UsLaw.Usc.T26.«s3111», "", none⟩], quote := "disregarded for purposes of the annual wage" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s53_4943_3 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4943-3»,
+noncomputable def c_s31_3121_r__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(r)-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-3», "a", some 0⟩, rules := [{ kind := .definition, who := "excess business holdings", what := "stock or interest foundation or disqualified person must dispose of", refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩, ⟨UsLaw.Usc.T26.«s4943», "d/4", some 58⟩, ⟨UsLaw.Usc.T26.«s4946», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.4943-3», "b", some 1⟩], quote := "" },
-        { kind := .procedure, who := "private foundation", what := "charge stock disposed of first against shorter-period required dispositions", cond := ["required to dispose in different periods"], refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-3», "b/A", some 2⟩, rules := [{ kind := .effect, who := "permitted holdings", what := "20 percent of voting stock reduced by disqualified persons percentage", refs := [⟨UsLaw.Cfr.T26.«s53.4943-3», "b/B", some 3⟩, ⟨UsLaw.Usc.T26.«s4943», "c/2", some 8⟩, ⟨UsLaw.Usc.T26.«s4943», "c/4", some 20⟩, ⟨UsLaw.Usc.T26.«s856», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-3», "b/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-3», "ii", some 4⟩, rules := [{ kind := .procedure, who := "private foundation", what := "determine percentage of voting stock by power to elect directors", refs := [⟨UsLaw.Cfr.T26.«s53.4943-3», "b/A", some 2⟩], quote := "" },
-        { kind := .effect, who := "permitted holdings", what := "includes nonvoting stock if disqualified persons hold 20 percent or less", cond := ["disqualified persons hold no more than 20 percent", "or third persons control enterprise and hold under 35 percent"], refs := [⟨UsLaw.Cfr.T26.«s53.4943-3», "b/A", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4943-3», "ii/B", some 6⟩], quote := "" },
-        { kind := .definition, who := "nonvoting stock", what := "all equity interests without voting power attributable to them", refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩], quote := "" },
-        { kind := .effect, who := "nonvoting stock", what := "debt warrants and options to acquire stock are not equity interests", refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩], quote := "" },
-        { kind := .effect, who := "contingent voting stock", what := "treated as nonvoting stock until indeterminate vesting conditions occur", refs := [⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩], quote := "" },
-        { kind := .effect, who := "contingent voting stock", what := "treated as nonpurchased voting stock upon vesting if conditions uncontrolled", cond := ["foundation or disqualified persons had no control"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩], quote := "" },
-        { kind := .effect, who := "convertible nonvoting stock", what := "treated as nonvoting stock until conversion into voting stock occurs", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-3», "ii/A", some 5⟩, rules := [{ kind := .effect, who := "permitted holdings", what := "substitute 35 percent for 20 percent in voting stock threshold", cond := ["foundation and disqualified persons hold at most 35 percent", "effective control is in non-disqualified persons"], refs := [⟨UsLaw.Cfr.T26.«s53.4943-3», "b/A", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4943-3», "ii/B", some 6⟩, ⟨UsLaw.Usc.T26.«s4943», "c/4", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-3», "ii/B", some 6⟩, rules := [{ kind := .definition, who := "effective control", what := "possession directly or indirectly of power to direct management and policies", quote := "" },
-        { kind := .effect, who := "private foundation", what := "treated as having no excess holdings if holding under 2 percent", cond := ["foundation and related foundations own under 2 percent"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/2/C", some 15⟩, ⟨UsLaw.Usc.T26.«s4946», "a/1/H", some 12⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "" },
-        { kind := .effect, who := "private foundation", what := "treat stock held by disqualified persons as actually owned by foundation", refs := [⟨UsLaw.Usc.T26.«s4943», "c/4/B", some 28⟩, ⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩, ⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩], quote := "" },
-        { kind := .effect, who := "private foundation", what := "determine unincorporated enterprise permitted holdings under corporate principles", refs := [⟨UsLaw.Cfr.T26.«s53.4943-3», "b", some 1⟩], quote := "" },
-        { kind := .effect, who := "partnership or joint venture", what := "substitute profits interest for voting stock and capital for nonvoting", refs := [⟨UsLaw.Cfr.T26.«s53.4943-3», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s704», "b", some 1⟩], quote := "" },
-        { kind := .prohibition, who := "private foundation", what := "must have no permitted holdings in a sole proprietorship", refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4943-4», "", none⟩], quote := "" },
-        { kind := .effect, who := "unincorporated business enterprise", what := "substitute beneficial interest for voting stock and disregard nonvoting rules", refs := [⟨UsLaw.Cfr.T26.«s53.4943-3», "b", some 1⟩], quote := "" },
-        { kind := .definition, who := "beneficial interest", what := "beneficial remainder interest determined under section 53.4943-8 paragraph (b)", scope := "trusts", refs := [⟨UsLaw.Cfr.T26.«s53.4943-8», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s4943», "", none⟩], quote := "" },
-        { kind := .definition, who := "beneficial interest", what := "right to receive profit distributions or assets upon liquidation", scope := "non-trust non-partnership unincorporated enterprises", refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "a", some 0⟩, rules := [{ kind := .permission, who := "religious order or autonomous subdivision", what := "elect coverage under Social Security Act title II", quote := "may elect to have the Federal" },
+        { kind := .definition, who := "autonomous subdivision of a religious order", what := "subdivision directing members, responsible for maintenance, under superior", refs := [⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "a", some 0⟩], quote := "a subdivision of a religious order is autonomous" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "b", some 1⟩, rules := [{ kind := .definition, who := "member of a religious order", what := "vow of poverty, active tasks, not retired", refs := [⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "b/3", some 10⟩], quote := "a member of a religious order means" },
+        { kind := .definition, who := "retired because of old age", what := "reasonable to consider retired and by reason of old age", refs := [⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "b/2/ii", some 5⟩], quote := "considered retired because of old age" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "b/2/ii/A", some 6⟩, rules := [{ kind := .effect, who := "determination of retirement", what := "consideration given to nature of services performed", quote := "Consideration is given to the nature" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "b/2/ii/B", some 7⟩, rules := [{ kind := .effect, who := "determination of retirement", what := "consideration given to amount of time devoted to services", quote := "Consideration is also given to the amount" },
+        { kind := .effect, who := "individual performing services under 45 hours monthly", what := "considered retired", cond := ["solely by reason of advanced age"], quote := "performs services of less than 45 hours" },
+        { kind := .effect, who := "individual performing services under 15 hours monthly", what := "considered retired", cond := ["solely by reason of advanced age"], quote := "In no event shall an individual who" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "b/2/ii/C", some 8⟩, rules := [{ kind := .effect, who := "determination of retirement", what := "consideration given to reduction in services rendered", quote := "consideration is given to the nature" },
+        { kind := .effect, who := "individual reducing services by at least 75 percent", what := "considered retired", quote := "reduces by at least 75 percent" },
+        { kind := .effect, who := "determination of retirement", what := "consider all other factors if listed factors not decisive", refs := [⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "b/2/ii/A", some 6⟩, ⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "b/2/ii/B", some 7⟩, ⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "b/2/ii/C", some 8⟩], quote := "Where consideration of the factors described" },
+        { kind := .definition, who := "retired because of total disability", what := "unable to perform active tasks due to impairment", quote := "considered retired because of total disability" },
+        { kind := .duty, who := "religious order or autonomous subdivision", what := "attach summary of retired members to tax return", refs := [⟨UsLaw.Usc.T26.«s3121», "r", some 228⟩], quote := "There shall be attached to the return" },
+        { kind := .duty, who := "religious order or autonomous subdivision", what := "maintain records of member retirements", quote := "Such order or subdivision shall maintain records" },
+        { kind := .duty, who := "religious order or autonomous subdivision", what := "file certificate of election on Form SS-16", refs := [⟨UsLaw.Usc.T26.«s3121», "r", some 228⟩], quote := "shall file a certificate of election" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "c/2/i", some 15⟩, rules := [{ kind := .effect, who := "election of coverage", what := "irrevocable", quote := "Such election of coverage by such order" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "c/2/ii", some 16⟩, rules := [{ kind := .effect, who := "election of coverage", what := "applies to all current and future members", quote := "Such election shall apply to all current" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "c/2/iii", some 17⟩, rules := [{ kind := .effect, who := "member services", what := "deemed performed as employee of order or subdivision", quote := "deemed to have been performed by such" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "c/2/iv", some 18⟩, rules := [{ kind := .effect, who := "member wages", what := "determined pursuant to section 3121(i)(4)", refs := [⟨UsLaw.Usc.T26.«s3121», "i/4", some 174⟩], quote := "will be determined as provided in section" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "d", some 19⟩, rules := [{ kind := .effect, who := "certificate of election", what := "in effect for designated calendar quarter period", quote := "shall be in effect, for purposes" },
+        { kind := .effect, who := "retroactive election", what := "applies to past services of living members", cond := ["member living on first day of filing quarter"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "d", some 19⟩], quote := "only if the member performing such services" },
+        { kind := .effect, who := "tax return and payment due date", what := "last day of month following certificate filing quarter", when := "retroactive election designated", refs := [⟨UsLaw.Usc.T26.«s6651», "", none⟩], quote := "the due date for the return and" },
+        { kind := .effect, who := "assessment statutory period", what := "expires no earlier than 3 years from due date", refs := [⟨UsLaw.Cfr.T26.«s31.3121(r)-1», "d", some 19⟩], quote := "shall not expire before the expiration of" }] }],
+    worded := [some 0, some 1, some 5, some 6, some 7, some 8, some 15, some 16, some 17, some 18, some 19] }
 
-noncomputable def c_s53_4943_4 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4943-4»,
+noncomputable def c_s31_3121_s__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(s)-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-4», "a", some 0⟩, rules := [{ kind := .effect, who := "private foundation interest", what := "treated as held by disqualified persons during first phase", refs := [⟨UsLaw.Usc.T26.«s4943», "c/4/B", some 28⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-4», "a/A", some 1⟩, rules := [{ kind := .other, who := "substituted level", what := "equals combined holdings on May 26, 1969 minus disqualified holdings", refs := [⟨UsLaw.Cfr.T26.«s53.4943-4», "a/B", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-4», "a/B", some 2⟩, rules := [{ kind := .effect, who := "substituted level", what := "reduced by downward ratchet rule or to 35 percent maximum", refs := [⟨UsLaw.Usc.T26.«s4943», "c/4/A/ii", some 23⟩, ⟨UsLaw.Usc.T26.«s4943», "c/4/D", some 33⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-4», "ii", some 3⟩, rules := [{ kind := .other, who := "private foundation", what := "disposes first of holdings required disposed in shortest period", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-4», "ii/i", some 4⟩, rules := [{ kind := .effect, who := "private foundation interest", what := "treated as held by disqualified person", cond := ["foundation existed on May 26, 1969"], refs := [⟨UsLaw.Cfr.T26.«s53.4943-4», "ii/ii", some 5⟩, ⟨UsLaw.Cfr.T26.«s53.4943-4», "ii/iii", some 6⟩, ⟨UsLaw.Usc.T26.«s4943», "c/4/B", some 28⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-4», "ii/ii", some 5⟩, rules := [{ kind := .effect, who := "private foundation interest", what := "treated as held by disqualified person", cond := ["interest owned on May 26, 1969"], refs := [⟨UsLaw.Cfr.T26.«s53.4943-4», "ii/i", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4943-4», "ii/iii", some 6⟩, ⟨UsLaw.Usc.T26.«s4943», "c/4/B", some 28⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-4», "ii/iii", some 6⟩, rules := [{ kind := .effect, who := "private foundation interest", what := "treated as held by disqualified person", cond := ["entity had holdings exceeding permitted holdings on May 26, 1969"], refs := [⟨UsLaw.Cfr.T26.«s53.4943-4», "ii/i", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4943-4», "ii/ii", some 5⟩, ⟨UsLaw.Usc.T26.«s4943», "c/2", some 8⟩, ⟨UsLaw.Usc.T26.«s4943», "c/3", some 16⟩, ⟨UsLaw.Usc.T26.«s4943», "c/4/B", some 28⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-4», "ii/c", some 7⟩, rules := [{ kind := .effect, who := "private foundation interest", what := "deemed held by disqualified person for first phase", refs := [⟨UsLaw.Usc.T26.«s4943», "c/2", some 8⟩, ⟨UsLaw.Usc.T26.«s4943», "c/4/B", some 28⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-4», "ii/d", some 8⟩, rules := [{ kind := .effect, who := "private foundation", what := "permitted holdings equal excess of substituted over disqualified levels", refs := [⟨UsLaw.Usc.T26.«s4943», "c/4", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-4», "ii/d/A", some 9⟩, rules := [{ kind := .effect, who := "substituted combined level", what := "must not exceed 50 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-4», "ii/d/B", some 10⟩, rules := [{ kind := .effect, who := "substituted combined level", what := "increased for interests acquired under pre-existing will or trust", refs := [⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩, ⟨UsLaw.Cfr.T26.«s53.4943-5», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-4», "ii/d/C", some 11⟩, rules := [{ kind := .effect, who := "substituted combined voting or value level", what := "decreased when sum of foundation and disqualified levels decreases", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-4», "ii/d/D", some 12⟩, rules := [{ kind := .effect, who := "substituted combined voting or value level", what := "adjusted for transfers between foundation and disqualified persons", refs := [⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩, ⟨UsLaw.Cfr.T26.«s53.4943-5», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(s)-1», "a", some 0⟩, rules := [{ kind := .effect, who := "each of the corporations", what := "considered to have paid only the remuneration it actually disburses", cond := ["concurrently employ individual", "compensated through common paymaster"], refs := [⟨UsLaw.Usc.T26.«s3102», "", none⟩, ⟨UsLaw.Usc.T26.«s3111», "", none⟩, ⟨UsLaw.Usc.T26.«s3121», "a/1", some 1⟩], quote := "considered to have paid only the remuneration" },
+        { kind := .duty, who := "common paymaster", what := "file returns and issue Forms W-2 for wages paid", quote := "responsible for filing information and tax returns" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(s)-1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(s)-1», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(s)-1», "b/1/i", some 3⟩, rules := [{ kind := .definition, who := "related corporations", what := "members of controlled group under section 1563 with 50 percent threshold", scope := "/us/cfr/t26/s31.3121(s)-1, /us/cfr/t26/s31.3306(p)-1", refs := [⟨UsLaw.Usc.T26.«s1563», "", none⟩], quote := "members of a “controlled group of corporations”" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(s)-1», "b/1/ii", some 4⟩, rules := [{ kind := .definition, who := "related corporations", what := "corporations with 50 percent shared directors or voting power", scope := "/us/cfr/t26/s31.3121(s)-1, /us/cfr/t26/s31.3306(p)-1", quote := "fifty percent or more of the members" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(s)-1», "b/1/iii", some 5⟩, rules := [{ kind := .definition, who := "related corporations", what := "corporations sharing 50 percent or more of officers concurrently", scope := "/us/cfr/t26/s31.3121(s)-1, /us/cfr/t26/s31.3306(p)-1", quote := "Fifty percent or more of one corporation's" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(s)-1», "b/1/iv", some 6⟩, rules := [{ kind := .definition, who := "related corporations", what := "corporations sharing 30 percent or more of employees concurrently", scope := "/us/cfr/t26/s31.3121(s)-1, /us/cfr/t26/s31.3306(p)-1", quote := "Thirty percent or more of one corporation's" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(s)-1», "b/2", some 7⟩, rules := [{ kind := .definition, who := "common paymaster", what := "related group member disbursing remuneration and keeping payroll records", scope := "/us/cfr/t26/s31.3121(s)-1, /us/cfr/t26/s31.3306(p)-1", quote := "any member thereof that disburses remuneration" },
+        { kind := .permission, who := "common paymaster", what := "pay concurrently employed individuals by combined paycheck or separate paychecks", quote := "pay concurrently employed individuals under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(s)-1», "b/2/ii", some 9⟩, rules := [{ kind := .permission, who := "related corporations", what := "have more than one common paymaster", quote := "may have more than one common paymaster" },
+        { kind := .definition, who := "concurrent employment", what := "contemporaneous existence of employment relationship between individual and corporations", scope := "/us/cfr/t26/s31.3121(s)-1, /us/cfr/t26/s31.3306(p)-1", refs := [⟨UsLaw.Usc.T26.«s3121», "b", some 51⟩], quote := "contemporaneous existence of an employment relationship" },
+        { kind := .duty, who := "common paymaster", what := "remit taxes under sections 3102 and 3111 on disbursed remuneration", cond := ["requirements of section met"], refs := [⟨UsLaw.Usc.T26.«s3102», "", none⟩, ⟨UsLaw.Usc.T26.«s3111», "", none⟩], quote := "primary responsibility for remitting taxes" },
+        { kind := .effect, who := "common paymaster", what := "remains liable for full amount of unpaid taxes", cond := ["common paymaster fails to remit taxes"], quote := "remains liable for the full amount" },
+        { kind := .effect, who := "related corporation", what := "jointly and severally liable for its appropriate share of unpaid taxes", cond := ["common paymaster fails to remit taxes"], quote := "jointly and severally liable for its appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(s)-1», "c/1/i", some 14⟩, rules := [{ kind := .effect, who := "appropriate share of taxes", what := "lesser of common paymaster liability or liability under clause (ii)", refs := [⟨UsLaw.Cfr.T26.«s31.3121(s)-1», "c/1/ii", some 15⟩, ⟨UsLaw.Usc.T26.«s3121», "s", some 244⟩], quote := "amount of the liability of the common" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(s)-1», "c/1/ii", some 15⟩, rules := [{ kind := .effect, who := "appropriate share of taxes", what := "corporation's hypothetical liability reduced by allocable paid taxes", refs := [⟨UsLaw.Usc.T26.«s3102», "", none⟩, ⟨UsLaw.Usc.T26.«s3111», "", none⟩, ⟨UsLaw.Usc.T26.«s3121», "s", some 244⟩], quote := "would have existed with respect to the" },
+        { kind := .effect, who := "related corporation", what := "allocated tax per formula in paragraph (c)(2)(ii)", cond := ["related corporations maintain remuneration records"], quote := "Under the remuneration-based method of allocation" },
+        { kind := .power, who := "district director", what := "adjust remuneration records of related corporations to reflect appropriate remuneration", refs := [⟨UsLaw.Cfr.T26.«s1.482-2», "b", some 49⟩], quote := "adjust the remuneration records of the related" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(s)-1», "c/2/iii", some 19⟩, rules := [{ kind := .power, who := "Commissioner", what := "allocate taxes under sections 3102 and 3111 in appropriate manner", cond := ["common paymaster fails to remit taxes", "no remuneration record maintained"], refs := [⟨UsLaw.Usc.T26.«s3102», "", none⟩, ⟨UsLaw.Usc.T26.«s3111», "", none⟩], quote := "allocate the taxes imposed by sections 3102" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(s)-1», "d", some 20⟩, rules := [{ kind := .effect, who := "section", what := "applies with respect to wages paid after December 31, 1978", when := "after 1978-12-31", quote := "applicable with respect to wages paid after" },
+        { kind := .permission, who := "person", what := "elect to apply fifth sentence of (c)(2)(iii) to earlier years", quote := "elect to apply the fifth sentence of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 14, some 15, some 19, some 20] }
 
-noncomputable def c_s53_4943_5 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4943-5»,
+noncomputable def c_s31_3121_v__2__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(v)(2)-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-5», "a", some 0⟩, rules := [{ kind := .effect, who := "business interest acquired under qualifying trust or will", what := "treated as held on May 26, 1969", exc := ["foundation has no excess business holdings", "acquired after May 26, 1969 without decedent death"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/4", some 20⟩, ⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-5», "a/A", some 1⟩, rules := [{ kind := .effect, who := "reduced business interest under amended will", what := "remains treated as present holding", refs := [⟨UsLaw.Usc.T26.«s4943», "c/4", some 20⟩, ⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩, ⟨UsLaw.Cfr.T26.«s53.4943-5», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-5», "a/B", some 2⟩, rules := [{ kind := .effect, who := "business interest under will amended for section 508(e)", what := "remains treated as present holding", refs := [⟨UsLaw.Usc.T26.«s4943», "c/4", some 20⟩, ⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩, ⟨UsLaw.Usc.T26.«s508», "e", some 19⟩, ⟨UsLaw.Cfr.T26.«s53.4943-5», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-5», "a/C", some 3⟩, rules := [{ kind := .effect, who := "business interest under will changing executor", what := "remains treated as present holding", refs := [⟨UsLaw.Usc.T26.«s4943», "c/4", some 20⟩, ⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩, ⟨UsLaw.Cfr.T26.«s53.4943-5», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-5», "a/D", some 4⟩, rules := [{ kind := .effect, who := "business interest under other will changes", what := "remains treated as present holding", exc := ["amendment or republication increases interest"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/4", some 20⟩, ⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩, ⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩, ⟨UsLaw.Cfr.T26.«s53.4943-6», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4943-5», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-5», "ii", some 5⟩, rules := [{ kind := .effect, who := "holdings acquired by trust or will", what := "phases and holding periods determined under section 4943(c)(5) rules", refs := [⟨UsLaw.Usc.T26.«s4943», "c/4", some 20⟩, ⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩, ⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩, ⟨UsLaw.Cfr.T26.«s53.4943-4», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4943-6», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-5», "", none⟩, rules := [{ kind := .effect, who := "interest acquired after May 26, 1969", what := "treated as held on May 26, 1969", refs := [⟨UsLaw.Usc.T26.«s4943», "c/4", some 20⟩, ⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩, ⟨UsLaw.Cfr.T26.«s53.4943-5», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-1», "a", some 0⟩, rules := [{ kind := .effect, who := "remuneration for employment", what := "taken into account for FICA when actually or constructively paid", refs := [⟨UsLaw.Usc.T26.«s3101», "", none⟩, ⟨UsLaw.Usc.T26.«s3111», "", none⟩, ⟨UsLaw.Usc.T26.«s3121», "a", some 0⟩], quote := "generally is taken into account for purposes" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-1», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "take deferred amount into account as wages as of later specified date", refs := [⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-1», "a/2/ii/A", some 5⟩, ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-1», "a/2/ii/B", some 6⟩], quote := "is required to be taken into account" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-1», "a/2/ii/A", some 5⟩, rules := [{ kind := .effect, who := "date", what := "date services creating right to amount are performed", quote := "The date on which the services creating" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-1», "a/2/ii/B", some 6⟩, rules := [{ kind := .effect, who := "date", what := "date right is no longer subject to substantial risk of forfeiture", quote := "The date on which the right to" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-1», "b/4/iv/C", some 27⟩, rules := [{ kind := .effect, who := "death benefits", what := "payments exceeding lifetime benefits payable under plan are death benefits", quote := "are death benefits within the meaning" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-1», "b/4/v/C/1", some 40⟩, rules := [{ kind := .effect, who := "impending termination benefit", what := "employee termination occurs within 12 months of establishment", quote := "termination of employment occurs within 12 months" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-1», "b/4/v/C/2", some 41⟩, rules := [{ kind := .effect, who := "impending termination benefit", what := "plan established in contemplation of impending termination of employment", quote := "established in contemplation of the employee's impending" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-1», "c/2/iii/B/3", some 64⟩, rules := [{ kind := .effect, who := "nonaccount balance plan", what := "assumptions revised to be reasonable if ceasing to be reasonable", quote := "provides for those assumptions to be revised" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-1», "c/2/iii/D", some 66⟩, rules := [{ kind := .definition, who := "normal form of benefit commencing at normal commencement date", what := "form and date payments are expressed prior to adjustments", quote := "is the form, and date of commencement" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-1», "c/2/iii/E", some 67⟩, rules := [{ kind := .effect, who := "employee", what := "treated as obtaining right to excess benefits from unreasonable assumption", quote := "will be treated as obtaining a legally binding" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 27, some 40, some 41, some 64, some 66, some 67] }
 
-noncomputable def c_s53_4943_6 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4943-6»,
+noncomputable def c_s31_3121_v__2__2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3121(v)(2)-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-6», "a", some 0⟩, rules := [{ kind := .effect, who := "foundation's interest", what := "treated as held by disqualified person", cond := ["foundation had no excess business holdings immediately prior"], when := "during 5-year period beginning date of change", refs := [⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩, ⟨UsLaw.Usc.T26.«s4943», "c/6/A", some 40⟩], quote := "Paragraph (6) of section 4943(c) prescribes transition rules" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-6», "ii", some 1⟩, rules := [{ kind := .effect, who := "foundation's interest", what := "treated as held by disqualified person", cond := ["foundation had no excess business holdings immediately prior"], when := "during five-year period beginning date of change", refs := [⟨UsLaw.Usc.T26.«s4943», "c/6/A", some 40⟩], quote := "treated as held by a disqualified person (rather than by the foundation)" },
-        { kind := .effect, who := "foundation's interest", what := "treated as held by disqualified person", cond := ["foundation has excess business holdings immediately prior"], when := "during five-year period beginning date of change", refs := [⟨UsLaw.Usc.T26.«s4943», "c/6/B", some 41⟩], quote := "treated as held by a disqualified person (rather than the foundation)" },
-        { kind := .effect, who := "enterprise holdings", what := "cease being treated as held by disqualified person", cond := ["holdings become excess business holdings during period"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩], quote := "shall no longer be treated as held" },
-        { kind := .effect, who := "enterprise holdings", what := "treated as subject to 25 percent limit", cond := ["holdings would be subject after first phase"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/4/D", some 33⟩], quote := "treated as subject to such percentage limitation" },
-        { kind := .exemption, who := "enterprise holdings", what := "section 4943(c)(6) does not apply", cond := ["change is result of purchase"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩], quote := "does not apply if a change in holdings" },
-        { kind := .definition, who := "purchase", what := "excludes acquisition by gift, devise, bequest, legacy, intestate succession", quote := "the term “purchase” shall not include" },
-        { kind := .effect, who := "enterprise holdings", what := "period commences upon distribution from estate or trust", cond := ["acquired under terms of will or trust"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩], quote := "shall not commence until the date on which" },
-        { kind := .effect, who := "enterprise holdings", what := "five-year period commences on date of acquisition", cond := ["property not held by decedent"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩], quote := "five-year period described in section 4943(c)(6) and this section shall commence" },
-        { kind := .effect, who := "constructively held interest", what := "treated as held by disqualified person prior to distribution", refs := [⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩, ⟨UsLaw.Usc.T26.«s4943», "d/1", some 51⟩, ⟨UsLaw.Cfr.T26.«s53.4943-8», "", none⟩], quote := "treated as held by a disqualified person prior to such date" },
-        { kind := .effect, who := "section 4943(c)(5) holdings", what := "treated as held by disqualified person", cond := ["acquired from nondisqualified person"], when := "until end of fifth year following distribution", refs := [⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩, ⟨UsLaw.Usc.T26.«s4943», "c/6/B", some 41⟩], quote := "treated as held by a disqualified person (rather than the foundation) under section 4943(c)(6)(B)" },
-        { kind := .effect, who := "section 4943(c)(5) holdings", what := "treated as held by disqualified person until first phase ends", when := "after fifth year following date of distribution", refs := [⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩], quote := "continue to be treated as held by a disqualified person" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-6», "ii/i", some 2⟩, rules := [{ kind := .effect, who := "readjustment increase", what := "treated as occurring by purchase by disqualified person", cond := ["attributable to prior excess business holdings"], quote := "treated as occurring by purchase by a disqualified person" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-6», "ii/ii", some 3⟩, rules := [{ kind := .effect, who := "readjustment increase", what := "treated as occurring by purchase by disqualified person", cond := ["readjustment includes prohibited transaction"], exc := ["control was in non-disqualified persons"], quote := "treated as occurring by purchase by a disqualified person" },
-        { kind := .effect, who := "readjustment exchange holdings", what := "treated as surrendered holdings", cond := ["received in exchange for section 4943(c)(6) holdings"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩, ⟨UsLaw.Cfr.T26.«s53.4943-7», "", none⟩], quote := "treated as the holdings surrendered in the exchange" },
-        { kind := .exemption, who := "corporate redemption", what := "not treated as purchase solely from disqualified person status", cond := ["foundation holds interest in disqualified person corporation"], quote := "shall not be treated as acquired by purchase" },
-        { kind := .procedure, who := "foundation", what := "determine excess business holdings at close of taxable year", cond := ["annual redemption increases under one percent"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩], quote := "determination of whether such increases cause the foundation" },
-        { kind := .procedure, who := "foundation", what := "determine excess business holdings when increases reach one percent", cond := ["aggregate redemption increases equal or exceed one percent"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/6", some 39⟩], quote := "determination of whether such increases cause the foundation to have excess business holdings shall be made" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "a", some 0⟩, rules := [{ kind := .effect, who := "section 3121(v)(2) and specified amendments", what := "apply to amounts deferred and benefits paid after December 31, 1983", exc := ["otherwise provided in paragraphs (b) through (e)"], refs := [⟨UsLaw.Usc.T26.«s3121», "v/2", some 276⟩, ⟨UsLaw.Usc.T26.«s3121», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s3121», "a/3", some 6⟩, ⟨UsLaw.Usc.T26.«s3121», "a/13", some 36⟩, ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "c", some 10⟩, ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "d", some 16⟩, ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "e", some 17⟩], quote := "apply to amounts deferred and benefits paid" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "b/1", some 2⟩, rules := [{ kind := .definition, who := "FICA", what := "the Federal Insurance Contributions Act", refs := [⟨UsLaw.Usc.T26.«s3101», "", none⟩], quote := "FICA means the Federal Insurance Contributions Act" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "b/2", some 3⟩, rules := [{ kind := .definition, who := "457(a) plan", what := "eligible deferred compensation plan of government or tax-exempt organization under section 457(a)", refs := [⟨UsLaw.Usc.T26.«s457», "a", some 0⟩], quote := "457(a) plan means an eligible deferred compensation" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Gap agreement", what := "agreement adopted after March 24, 1983, and on or before December 31, 1983", refs := [⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-1», "b", some 10⟩], quote := "Gap agreement means an agreement adopted after" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "b/4", some 5⟩, rules := [{ kind := .definition, who := "Individual party to a gap agreement", what := "individual eligible to participate in gap agreement on December 31, 1983", quote := "Individual party to a gap agreement means an" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "b/5", some 6⟩, rules := [{ kind := .definition, who := "Individual party to a March 24, 1983 agreement", what := "individual eligible to participate in agreement on March 24, 1983", quote := "Individual party to a March 24, 1983" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "b/6", some 7⟩, rules := [{ kind := .definition, who := "March 24, 1983 agreement", what := "agreement in existence on March 24, 1983 under nonqualified deferred compensation plan", refs := [⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-1», "b", some 10⟩], quote := "March 24, 1983 agreement means an agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "b/7", some 8⟩, rules := [{ kind := .definition, who := "Retirement payment exclusions", what := "exclusions from wages for retirement payments under specified provisions on April 19, 1983", refs := [⟨UsLaw.Usc.T26.«s3121», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T26.«s3121», "a/3", some 6⟩], quote := "Retirement payment exclusions are the exclusions from" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "b/8", some 9⟩, rules := [{ kind := .definition, who := "Transition benefits", what := "payments made after December 31, 1983, attributable to pre-1984 services", quote := "Transition benefits are payments made after December" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "c", some 10⟩, rules := [{ kind := .effect, who := "general statutory effective date", what := "applies to benefit payments after December 31, 1983", exc := ["provided in paragraph (c)(2) or (3)"], refs := [⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "c/3/i", some 14⟩, ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "c/3/ii", some 15⟩], quote := "applies to benefit payments after December 31," }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "c/3/i", some 14⟩, rules := [{ kind := .procedure, who := "payor of transition benefits", what := "take transition benefits into account as wages when paid", refs := [⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "c", some 10⟩], quote := "Take the transition benefits into account as wages" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "c/3/ii", some 15⟩, rules := [{ kind := .procedure, who := "payor of transition benefits", what := "take deferred amount into account as wages under section 3121(v)(2)", refs := [⟨UsLaw.Usc.T26.«s3121», "v/2", some 276⟩, ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-1», "c", some 46⟩, ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "c", some 10⟩], quote := "Take the amount deferred (within the meaning" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "d", some 16⟩, rules := [{ kind := .permission, who := "employer", what := "use any reasonable method to determine transition benefit portion", cond := ["benefit payments not attributed to specific years"], quote := "the employer may use any reasonable method" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "e", some 17⟩, rules := [{ kind := .duty, who := "employer", what := "treat benefit payment as transition benefits in proportion of unpaid transition benefits", refs := [⟨UsLaw.Cfr.T26.«s31.3121(v)(2)-2», "d", some 16⟩], quote := "the employer must treat each benefit payment" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s31_3123_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3123-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3123-1», "", none⟩, rules := [{ kind := .effect, who := "amount deducted by employer", what := "considered part of employee's remuneration and paid at deduction time", quote := "Any amount deducted by an employer from the" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3127_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3127-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3127-1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3127-1», "a/1/i", some 2⟩, rules := [{ kind := .exemption, who := "employer", what := "exempt from taxes imposed by section 3111 on wages paid", cond := ["employer and employee belong to sect under 1402(g)(1)", "tenets adhered to", "approved applications under 3127(b)"], exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Usc.T26.«s3111», "", none⟩, ⟨UsLaw.Usc.T26.«s1402», "g/1", some 63⟩, ⟨UsLaw.Usc.T26.«s3127», "b", some 3⟩, ⟨UsLaw.Usc.T26.«s3101», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3127-1», "b", some 6⟩, ⟨UsLaw.Cfr.T26.«s31.3127-1», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T26.«s31.3127-1», "a/1/iii", some 4⟩], quote := "an employer is exempt from the taxes imposed" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3127-1», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3127-1», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3127-1», "b", some 6⟩, rules := [{ kind := .effect, who := "services in employ of corporation", what := "not exempt under paragraph (a) unless disregarded entity under specified regulation", refs := [⟨UsLaw.Cfr.T26.«s301.7701-2», "c/2/iv/B", some 34⟩, ⟨UsLaw.Usc.T26.«s3127», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3127-1», "a", some 0⟩], quote := "Services performed in the employ of a corporation" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3127-1», "c", some 7⟩, rules := [{ kind := .effect, who := "this section", what := "applies to wages paid on or after November 1, 2011", when := "on or after November 1, 2011", quote := "This section applies to wages paid on or" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7] }
+
+noncomputable def c_s31_3131_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3131-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3131-1», "a", some 0⟩, rules := [{ kind := .effect, who := "erroneously refunded credits under section 3131", what := "treated as underpayment of section 3111(b) and 3221(a) taxes assessable by Secretary", refs := [⟨UsLaw.Usc.T26.«s3131», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3131», "d", some 17⟩, ⟨UsLaw.Usc.T26.«s3131», "e", some 21⟩, ⟨UsLaw.Usc.T26.«s3133», "", none⟩, ⟨UsLaw.Usc.T26.«s6402», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6413», "b", some 6⟩, ⟨UsLaw.Usc.T26.«s3111», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s3221», "a", some 0⟩], quote := "shall be treated as an underpayment of the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3131-1», "b", some 1⟩, rules := [{ kind := .duty, who := "Internal Revenue Service", what := "take into account advance credits when determining erroneously refunded credits", refs := [⟨UsLaw.Usc.T26.«s3131», "b/4/B", some 9⟩, ⟨UsLaw.Usc.T26.«s3131», "g/6", some 69⟩, ⟨UsLaw.Cfr.T26.«s31.3131-1», "a", some 0⟩], quote := "must take into account any amount of credits" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3131-1», "c", some 2⟩, rules := [{ kind := .definition, who := "employers subject to recapture", what := "include statutory employers under sections 3401(d), 3504, 3511, and common law clients", refs := [⟨UsLaw.Usc.T26.«s3401», "d", some 43⟩, ⟨UsLaw.Usc.T26.«s3504», "", none⟩, ⟨UsLaw.Usc.T26.«s3511», "", none⟩, ⟨UsLaw.Usc.T26.«s3111», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s3221», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3131», "", none⟩, ⟨UsLaw.Usc.T26.«s3133», "", none⟩], quote := "include persons treated as the employer under sections" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3131-1», "d", some 3⟩, rules := [{ kind := .effect, who := "this section", what := "applies to refunds advanced or paid on or after September 8, 2021", when := "on or after September 8, 2021", refs := [⟨UsLaw.Usc.T26.«s3131», "", none⟩, ⟨UsLaw.Usc.T26.«s3133», "", none⟩], quote := "applies to all credit refunds under section 3131" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s53_4943_7 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4943-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-7», "a", some 0⟩, rules := [{ kind := .effect, who := "stock of a corporation received", what := "treated as stock surrendered in exchange", cond := ["section 4943(c)(4) or (5) applies"], exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/4", some 20⟩, ⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩], quote := "shall be treated, for purposes of section 4943" },
-        { kind := .effect, who := "stock held before readjustment", what := "treated as surrendered in readjustment", quote := "all stock held (directly or indirectly) before a readjustment" },
-        { kind := .effect, who := "stock held after readjustment", what := "treated as received in readjustment", quote := "all stock held (directly or indirectly) after the readjustment" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-7», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-7», "b/A", some 2⟩, rules := [{ kind := .effect, who := "portion representing foundation voting percentage excess", what := "treated as increase in holdings", quote := "is to be treated as an increase" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-7», "b/B", some 3⟩, rules := [{ kind := .effect, who := "remaining portion of stock received", what := "treated as stock surrendered", quote := "Only the remaining portion of the stock received" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-7», "ii", some 4⟩, rules := [{ kind := .effect, who := "portion representing foundation value percentage excess", what := "treated as increase in holdings", quote := "That portion of the stock received by the private foundation in the exchange which represents such excess is to be treated as an increase" },
-        { kind := .effect, who := "remaining foundation stock received by value", what := "treated as stock surrendered", quote := "Only the remaining portion of the stock received by the private foundation in the exchange shall be treated as the stock surrendered" },
-        { kind := .effect, who := "portion representing disqualified persons value excess", what := "treated as increase in holdings", quote := "That portion of the stock received by the disqualified persons in the exchange which represents such excess is to be treated as an increase" },
-        { kind := .effect, who := "remaining disqualified persons stock received by value", what := "treated as stock surrendered", quote := "Only the remaining portion of the stock received by the disqualified persons in the exchange is to be treated as the stock surrendered" },
-        { kind := .effect, who := "stock representing larger foundation excess", what := "treated as increase in holdings", quote := "That portion of the stock received by the private foundation in the exchange that represents the larger excess is to be treated as an increase" },
-        { kind := .effect, who := "remaining foundation stock under both excesses", what := "treated as stock surrendered", quote := "Only the remaining portion of the stock received by the private foundation in the exchange is to be treated as the stock surrendered" },
-        { kind := .effect, who := "stock representing larger disqualified persons excess", what := "treated as increase in holdings", quote := "That portion of the stock received by the disqualified persons in the exchange that represents the larger excess is to be treated as an increase" },
-        { kind := .effect, who := "remaining disqualified persons stock under both excesses", what := "treated as stock surrendered", quote := "Only the remaining portion of the stock received by disqualified persons in the exchange is to be treated as the stock surrendered" },
-        { kind := .effect, who := "lowest percentage of voting power or value", what := "substituted for greatest percentage owned", cond := ["readjustment includes a prohibited transaction"], quote := "substituting, for purposes of paragraph (b)(1) and (b)(2), the lowest percentage" },
-        { kind := .effect, who := "private foundation voting and value levels", what := "set to lesser of prior and post-exchange", quote := "shall be the lesser of each respective level" },
-        { kind := .effect, who := "level immediately prior to exchange", what := "set to highest prior level among corporations", cond := ["stock of multiple corporations surrendered"], quote := "highest of each voting or value level determined immediately prior to the exchange" },
-        { kind := .effect, who := "stock treated as surrendered under paragraph (b)", what := "subject to same phases as surrendered stock", quote := "treated as subject to the same first, second, and third phases" },
-        { kind := .effect, who := "stock received in an exchange", what := "treated as exchanged based on exchange terms", quote := "treated as received in exchange for particular holdings" },
-        { kind := .effect, who := "portion of stock treated as surrendered", what := "treated as exchanged in same proportions", quote := "treated as exchanged for particular holdings of stock surrendered in the same proportions" },
-        { kind := .effect, who := "longest first phase applicable", what := "applied to holdings received in consolidation", cond := ["holdings consolidated prior to May 22, 1984"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/4", some 20⟩, ⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩], quote := "longest first phase applicable to any of the holdings" },
-        { kind := .definition, who := "consolidation", what := "any readjustment reducing entities with direct holdings", quote := "consolidation is any readjustment that results in a reduction" },
-        { kind := .effect, who := "stock received in readjustment", what := "treated as held by disqualified persons", cond := ["under approved disposition plan"], refs := [⟨UsLaw.Usc.T26.«s4943», "c/4", some 20⟩, ⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩, ⟨UsLaw.Usc.T26.«s4943», "c/2", some 8⟩], quote := "all of the stock received in the readjustment shall be treated as held" },
-        { kind := .prohibition, who := "private foundation", what := "not increase foundation and substituted combined levels", when := "on account of readjustment under disposition plan", quote := "foundation and substituted combined voting and value levels shall not be increased" },
-        { kind := .definition, who := "approved plan", what := "plan approved by the Commissioner", quote := "plan is an approved plan only if it is approved by the Commissioner" },
-        { kind := .duty, who := "applicant", what := "obtain approval before exchange or distribution", exc := ["showing of good cause"], quote := "plan must be approved prior to any exchange" },
-        { kind := .definition, who := "readjustment", what := "corporate mergers, reorganizations, recapitalizations, and distributions", quote := "term “readjustment” includes, but is not limited" },
-        { kind := .definition, who := "prohibited transaction", what := "transactions meeting capital, loan, or net-asset tests", quote := "prohibited transaction is any transaction involving a private foundation" },
-        { kind := .definition, who := "insubstantial ratio", what := "ratio that is 15% or less", quote := "insubstantial ratio means a ratio that is 15% or less" },
-        { kind := .effect, who := "business enterprise", what := "presumed used to expand excess business holdings", cond := ["acquiring 40 percent primarily for nonvoting stock"], quote := "presumed to have been used as a device" },
-        { kind := .definition, who := "corporation involved in a readjustment", what := "corporation whose stock or assets transferred", quote := "treated as involved in a readjustment if, as part of the readjustment" },
-        { kind := .effect, who := "rules of this section", what := "apply equally to partnerships and unincorporated enterprises", quote := "apply equally to partnerships and other unincorporated business enterprises" },
-        { kind := .other, who := "taxpayer", what := "observe nonbinding illustrative examples", quote := "provisions of this section and § 53.4943-6(d) are illustrated" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/A", some 5⟩, rules := [{ kind := .effect, who := "portion representing disqualified persons voting excess", what := "treated as increase in holdings", quote := "is to be treated as an increase" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/B", some 6⟩, rules := [{ kind := .effect, who := "remaining portion received by disqualified persons", what := "treated as stock surrendered", quote := "Only the remaining portion of the stock received" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/B/i", some 7⟩, rules := [{ kind := .definition, who := "readjustment", what := "includes a merger or consolidation", scope := "this section", refs := [⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/B", some 6⟩], quote := "A merger or consolidation" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/B/ii", some 8⟩, rules := [{ kind := .definition, who := "readjustment", what := "includes a recapitalization", scope := "this section", refs := [⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/B", some 6⟩], quote := "A recapitalization" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/B/iii", some 9⟩, rules := [{ kind := .definition, who := "readjustment", what := "includes an acquisition of stock or assets", scope := "this section", refs := [⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/B", some 6⟩], quote := "An acquisition of stock or assets" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/B/iv", some 10⟩, rules := [{ kind := .definition, who := "readjustment", what := "includes a transfer of assets", scope := "this section", refs := [⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/B", some 6⟩], quote := "A transfer of assets" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/B/v", some 11⟩, rules := [{ kind := .definition, who := "readjustment", what := "includes a change in identity, form, or place of organization", scope := "this section", refs := [⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/B", some 6⟩], quote := "A change in identity, form, or place" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/B/vi", some 12⟩, rules := [{ kind := .definition, who := "readjustment", what := "includes a redemption", scope := "this section", refs := [⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/B", some 6⟩], quote := "A redemption" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/B/vii", some 13⟩, rules := [{ kind := .definition, who := "readjustment", what := "includes a distribution of assets or stock", scope := "this section", refs := [⟨UsLaw.Cfr.T26.«s53.4943-7», "ii/B", some 6⟩], quote := "A distribution of assets or of stock" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s53_4943_8 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4943-8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-8», "a", some 0⟩, rules := [{ kind := .effect, who := "entity interest", what := "considered owned proportionately by shareholders, partners, or beneficiaries", exc := ["provided in paragraphs (b), (c), (d)"], refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩, ⟨UsLaw.Usc.T26.«s4946», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4943-8», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4943-8», "ii/ii", some 6⟩, ⟨UsLaw.Cfr.T26.«s53.4943-8», "ii/d", some 7⟩], quote := "considered as being owned proportionately" },
-        { kind := .effect, who := "interest in enterprise", what := "not considered constructively held by corporation, partnership, trust, estate", refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩], quote := "not be considered as constructively held" },
-        { kind := .effect, who := "entity option to acquire enterprise interest", what := "interest not deemed constructively owned until option exercised", quote := "not deemed to be constructively owned" },
-        { kind := .effect, who := "power of appointment over enterprise interest", what := "considered owned by holder exercising in favor of self", quote := "considered owned by the foundation" },
-        { kind := .effect, who := "constructive ownership proportion", what := "computed on basis of voting stock in corporation", quote := "computed on the basis of the voting" },
-        { kind := .effect, who := "constructive ownership proportion", what := "computed also on basis of value", scope := "/us/usc/t26/s4943/c/4, /us/usc/t26/s4943/c/5", refs := [⟨UsLaw.Usc.T26.«s4943», "c/4", some 20⟩, ⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩], quote := "also be computed on the basis of" },
-        { kind := .effect, who := "nonvoting stock in parent corporation", what := "treated as nonvoting stock of held corporation", refs := [⟨UsLaw.Usc.T26.«s4943», "c/2/A", some 9⟩, ⟨UsLaw.Usc.T26.«s4943», "d/1", some 51⟩], quote := "treated as nonvoting stock of any corporation" },
-        { kind := .effect, who := "disqualified person entity holdings", what := "considered held by disqualified person only to extent constructively owned", exc := ["entity described in section 4946(a)(1)(H)"], refs := [⟨UsLaw.Usc.T26.«s4946», "a/1/H", some 12⟩], quote := "only to the extent such holdings" },
-        { kind := .effect, who := "holdings of section 4946(a)(1)(H) or unpassed entity", what := "all holdings treated as held by disqualified person if entity is", refs := [⟨UsLaw.Usc.T26.«s4946», "a/1/H", some 12⟩], quote := "all holdings of such entity shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-8», "b", some 1⟩, rules := [{ kind := .effect, who := "interest owned by estate or trust", what := "deemed constructively owned by beneficiaries or remainder beneficiaries", exc := ["provided in paragraphs (b)(2), (3), (4)"], refs := [⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4943-8», "b/A", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4943-8», "b/B", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4943-8», "ii", some 4⟩], quote := "deemed constructively owned, in the case" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-8», "b/A", some 2⟩, rules := [{ kind := .effect, who := "foundation's interest in split-interest trust", what := "no portion considered owned by private foundation", cond := ["foundation holds only income interest", "transferred after May 26, 1969"], refs := [⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "no portion of such interest shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-8», "b/B", some 3⟩, rules := [{ kind := .effect, who := "foundation's interest in split-interest trust", what := "no portion considered owned by private foundation until trust ceases", cond := ["foundation holds only remainder interest", "transferred after May 26, 1969"], exc := ["foundation can exercise primary investment discretion"], refs := [⟨UsLaw.Usc.T26.«s4946», "a/1/G", some 11⟩, ⟨UsLaw.Usc.T26.«s4946», "a/1/H", some 12⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s4947», "b/3", some 10⟩], quote := "no portion of such interest shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-8», "ii", some 4⟩, rules := [{ kind := .effect, who := "pre-May 27, 1969 split-interest trust interest", what := "no portion considered owned by foundation until distributed or ceases", refs := [⟨UsLaw.Usc.T26.«s4943», "c/5", some 38⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4943-5», "", none⟩], quote := "no portion of such interest shall be" },
-        { kind := .effect, who := "interest owned by section 401(a) trust", what := "not considered owned by beneficiaries", exc := ["disqualified persons control investment of assets"], refs := [⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4946», "", none⟩], quote := "shall not be considered as owned" },
-        { kind := .effect, who := "interest owned by revocable trust", what := "treated as owned by grantor of trust", quote := "treated as owned by the grantor" },
-        { kind := .definition, who := "beneficiary", what := "person entitled to receive decedent's property pursuant to will or law", refs := [⟨UsLaw.Usc.T26.«s4943», "d/1", some 51⟩], quote := "term “beneficiary” includes any person" },
-        { kind := .effect, who := "status as estate beneficiary", what := "person ceases to be beneficiary upon receiving all property and claims", quote := "person shall no longer be considered" },
-        { kind := .effect, who := "interest owned by estate", what := "not considered owned by person after ceasing to be beneficiary", quote := "shall not thereafter be considered owned" },
-        { kind := .effect, who := "date of constructive ownership from estate", what := "first day is date of death of testator or decedent", quote := "date of death of the testator" },
-        { kind := .effect, who := "interest owned by actively engaged corporation", what := "not deemed constructively owned by shareholders", exc := ["provided in paragraphs (c)(2) and (3)"], refs := [⟨UsLaw.Cfr.T26.«s53.4943-8», "ii/i", some 5⟩, ⟨UsLaw.Cfr.T26.«s53.4943-8», "ii/ii", some 6⟩], quote := "not be deemed to be constructively" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-8», "ii/i", some 5⟩, rules := [{ kind := .effect, who := "corporation", what := "not considered actively engaged if not business enterprise", refs := [⟨UsLaw.Usc.T26.«s4943», "d/3/A", some 56⟩, ⟨UsLaw.Usc.T26.«s4943», "d/3/B", some 57⟩, ⟨UsLaw.Cfr.T26.«s53.4943-10», "b", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4943-10», "c", some 4⟩], quote := "not be considered to be actively" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-8», "ii/ii", some 6⟩, rules := [{ kind := .effect, who := "corporation with passive holdings", what := "not considered actively engaged if business net assets insubstantial", quote := "net assets used in such trade" },
-        { kind := .effect, who := "corporation involved in prohibited transaction", what := "interest in business enterprise treated as constructively owned by shareholders", quote := "treated as constructively owned by its" },
-        { kind := .effect, who := "common parent in affiliated group", what := "assets and activities of affiliated group treated as common parent's", quote := "assets and activities of the affiliated" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-8», "ii/d", some 7⟩, rules := [{ kind := .effect, who := "enterprise interest owned by partnership", what := "deemed constructively owned by partners in partnership", quote := "deemed to be constructively owned by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s53_4943_9 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4943-9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-9», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-9», "a/i", some 1⟩, rules := [{ kind := .definition, who := "taxable period", what := "period from first day of excess holdings to deficiency mailing date", refs := [⟨UsLaw.Usc.T26.«s4943», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6212», "", none⟩], quote := "term “taxable period” means" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-9», "a/ii", some 2⟩, rules := [{ kind := .definition, who := "taxable period", what := "period from first day of excess holdings to excess elimination date", refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩], quote := "date on which the excess is" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-9», "a/iii", some 3⟩, rules := [{ kind := .definition, who := "taxable period", what := "period from first day of excess holdings to assessment date", refs := [⟨UsLaw.Usc.T26.«s4943», "a", some 0⟩], quote := "date on which the tax imposed" },
-        { kind := .effect, who := "taxable period end date", what := "filing date of waiver or date of deficiency payment", cond := ["notice of deficiency not mailed due to waiver or payment"], quote := "date of filing of the waiver" },
-        { kind := .procedure, who := "taxable period", what := "suspended for 90 days from date foundation knows of acquisition", cond := ["holdings excess solely under § 53.4943-2(a)(1)(ii) or (iii)", "excess disposed"], quote := "taxable period described in paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-9», "b", some 4⟩, rules := [{ kind := .other, who := "Internal Revenue Service", what := "cross reference to taxable events corrected within correction period", refs := [⟨UsLaw.Usc.T26.«s4961», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4963», "e", some 9⟩], quote := "For rules relating to taxable events" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4943-9», "c", some 5⟩, rules := [{ kind := .effect, who := "correction", what := "considered made when no interest held is excess business holdings", refs := [⟨UsLaw.Usc.T26.«s4943», "c/1", some 7⟩], quote := "correction shall be considered as made" },
-        { kind := .effect, who := "constructive correction", what := "considered made when entity or person disposes of sufficient interest", refs := [⟨UsLaw.Usc.T26.«s4943», "c/1", some 7⟩], quote := "correction shall be considered made when" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s53_4944_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4944-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-1», "a", some 0⟩, rules := [{ kind := .penalty, who := "private foundation", what := "pay excise tax of 5 percent of amount invested per year", cond := ["foundation invests amount jeopardizing exempt purposes"], amt := "5 percent", refs := [⟨UsLaw.Usc.T26.«s509», "", none⟩, ⟨UsLaw.Usc.T26.«s4944», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4944», "e/1", some 11⟩], quote := "imposes an excise tax on the making" }] }],
-    worded := [some 0] }
-
-noncomputable def c_s53_4944_2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4944-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-2», "a", some 0⟩, rules := [{ kind := .penalty, who := "private foundation", what := "pay excise tax of 25 percent of unremoved investment", cond := ["initial tax imposed", "investment not removed from jeopardy within taxable period"], amt := "25 percent", refs := [⟨UsLaw.Usc.T26.«s4944», "b/1", some 4⟩, ⟨UsLaw.Usc.T26.«s4944», "a/1", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4944-1», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4944», "e/1", some 11⟩], quote := "imposes an excise tax in any case" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-2», "b", some 1⟩, rules := [{ kind := .penalty, who := "foundation manager", what := "pay tax of 5 percent of unremoved investment", cond := ["additional foundation tax imposed", "manager refused to agree to removal from jeopardy"], amt := "5 percent", refs := [⟨UsLaw.Usc.T26.«s4944», "b/2", some 5⟩, ⟨UsLaw.Usc.T26.«s4944», "b/1", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4944-2», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4944», "d", some 7⟩, ⟨UsLaw.Cfr.T26.«s53.4944-4», "", none⟩], quote := "imposes an excise tax in any case" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-2», "c", some 2⟩, rules := [] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s53_4944_3 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4944-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "program-related investment", what := "not classified as investment jeopardizing exempt purposes of private foundation", refs := [⟨UsLaw.Usc.T26.«s4944», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4944-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4944-6», "", none⟩], quote := "shall not be classified as an investment" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-3», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "program-related investment", what := "investment whose primary purpose accomplishes section 170(c)(2)(B) purposes", refs := [⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩], quote := "primary purpose of the investment is" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-3», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "program-related investment", what := "investment having no significant purpose of producing income or appreciating property", quote := "No significant purpose of the investment" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-3», "a/1/iii", some 4⟩, rules := [{ kind := .definition, who := "program-related investment", what := "investment having no purpose to accomplish section 170(c)(2)(D) purposes", refs := [⟨UsLaw.Usc.T26.«s170», "c/2/D", some 89⟩], quote := "No purpose of the investment is" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-3», "a/2/i", some 6⟩, rules := [{ kind := .effect, who := "investment", what := "considered made primarily to accomplish section 170(c)(2)(B) purposes", cond := ["significantly furthers private foundation's exempt activities", "would not be made but for relationship"], refs := [⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩], quote := "considered as made primarily to accomplish" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-3», "a/2/ii", some 7⟩, rules := [{ kind := .effect, who := "investment in section 4942(j)(4)(B) activity", what := "considered made primarily to accomplish section 170(c)(2)(B) purposes", refs := [⟨UsLaw.Usc.T26.«s4942», "j/4/B", some 98⟩, ⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩], quote := "shall be considered, for purposes of" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-3», "a/2/iii", some 8⟩, rules := [{ kind := .effect, who := "relevant factor", what := "whether profit-seeking investors would make investment on same terms", quote := "it shall be relevant whether investors" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-3», "a/2/iv", some 9⟩, rules := [{ kind := .effect, who := "investment", what := "not considered made to accomplish section 170(c)(2)(D) purposes", cond := ["recipient appears or communicates regarding direct-interest legislation", "expense qualifies as section 162 deduction"], refs := [⟨UsLaw.Usc.T26.«s170», "c/2/D", some 89⟩, ⟨UsLaw.Usc.T26.«s162», "", none⟩], quote := "not be considered as made to" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-3», "a/3/i", some 11⟩, rules := [{ kind := .effect, who := "program-related investment", what := "continues to qualify despite form or terms changes made for exempt purposes", refs := [⟨UsLaw.Usc.T26.«s4944», "a/1", some 1⟩], quote := "shall not cease to qualify as" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-3», "a/3/ii", some 12⟩, rules := [{ kind := .procedure, who := "private foundation", what := "determine whether investment jeopardizes exempt purposes pursuant to § 53.4944-1(a)(2)", cond := ["changes in form or terms disqualify investment"], refs := [⟨UsLaw.Cfr.T26.«s53.4944-3», "a/3/i", some 11⟩], quote := "determination whether the investment jeopardizes the" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-3», "b", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-3», "c", some 14⟩, rules := [{ kind := .effect, who := "paragraphs (a)(2)(ii) and (b), Examples 11-19", what := "apply on or after April 25, 2016", when := "on or after April 25, 2016", refs := [⟨UsLaw.Cfr.T26.«s53.4944-3», "a/2/ii", some 7⟩, ⟨UsLaw.Cfr.T26.«s53.4944-3», "b", some 13⟩], quote := "apply on or after April 25, 2016" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s53_4944_4 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4944-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-4», "a", some 0⟩, rules := [{ kind := .effect, who := "liable foundation managers", what := "be jointly and severally liable for tax under 4944(a)(2) or (b)(2)", refs := [⟨UsLaw.Usc.T26.«s4944», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s4944», "b/2", some 5⟩], quote := "all such foundation managers shall be jointly" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-4», "b", some 1⟩, rules := [{ kind := .effect, who := "all foundation managers", what := "aggregate section 4944(a)(2) tax collectible shall not exceed $5,000", amt := "$5000", refs := [⟨UsLaw.Usc.T26.«s4944», "a/2", some 2⟩], quote := "maximum aggregate amount of tax collectible" },
-        { kind := .effect, who := "all foundation managers", what := "aggregate section 4944(b)(2) tax collectible shall not exceed $10,000", amt := "$10000", refs := [⟨UsLaw.Usc.T26.«s4944», "b/2", some 5⟩], quote := "maximum aggregate amount of tax collectible under section 4944(b)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-4», "c", some 2⟩, rules := [] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s53_4944_5 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4944-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-5», "a", some 0⟩, rules := [{ kind := .definition, who := "taxable period", what := "period from investment date to earliest specified statutory event", refs := [⟨UsLaw.Cfr.T26.«s53.4944-5», "a/i", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4944-5», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4944-5», "a/iii", some 3⟩, ⟨UsLaw.Usc.T26.«s4944», "", none⟩], quote := "term “taxable period” means, with respect" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-5», "a/i", some 1⟩, rules := [{ kind := .definition, who := "taxable period", what := "date of mailing section 6212 notice of deficiency", refs := [⟨UsLaw.Usc.T26.«s6212», "", none⟩, ⟨UsLaw.Usc.T26.«s4944», "a/1", some 1⟩], quote := "date of mailing of a notice of deficiency" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-5», "a/ii", some 2⟩, rules := [{ kind := .definition, who := "taxable period", what := "date amount invested is removed from jeopardy", quote := "date on which the amount invested is removed" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-5», "a/iii", some 3⟩, rules := [{ kind := .definition, who := "taxable period", what := "date on which section 4944(a)(1) tax is assessed", refs := [⟨UsLaw.Usc.T26.«s4944», "a/1", some 1⟩], quote := "date on which the tax imposed" },
-        { kind := .effect, who := "taxable period", what := "waiver filing date or deficiency payment date ends taxable period", cond := ["notice of deficiency not mailed due to waiver or payment"], refs := [⟨UsLaw.Cfr.T26.«s53.4944-5», "a/i", some 1⟩], quote := "date of filing of the waiver" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-5», "b", some 4⟩, rules := [{ kind := .definition, who := "removed from jeopardy", what := "investment sold or disposed and proceeds not jeopardizing", refs := [⟨UsLaw.Cfr.T26.«s53.4944-5», "b/1", some 5⟩, ⟨UsLaw.Cfr.T26.«s53.4944-5», "b/2", some 6⟩], quote := "considered to be removed from jeopardy when" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-5», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-5», "b/2", some 6⟩, rules := [{ kind := .effect, who := "jeopardizing investment", what := "change in form or terms removes jeopardy if no longer jeopardizing", quote := "change by a private foundation in the form" },
-        { kind := .effect, who := "private foundation", what := "exchange for another jeopardizing investment treated as only one jeopardizing investment", exc := ["§ 53.4944-6(b) or (c) applies"], refs := [⟨UsLaw.Cfr.T26.«s53.4944-6», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4944-6», "c", some 2⟩, ⟨UsLaw.Usc.T26.«s4944», "", none⟩], quote := "treated as only one jeopardizing investment" },
-        { kind := .prohibition, who := "private foundation", what := "cannot remove from jeopardy by transfer to related foundation", exc := ["program-related investment in hands of transferee foundation"], refs := [⟨UsLaw.Usc.T26.«s4946», "a/1/H/i", some 13⟩, ⟨UsLaw.Usc.T26.«s4946», "a/1/H/ii", some 14⟩], quote := "cannot be removed from jeopardy by a transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-5», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-5», "d", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s53_4944_6 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4944-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-6», "a", some 0⟩, rules := [{ kind := .exemption, who := "private foundation investment", what := "investment made prior to January 1, 1970 not subject to 4944", exc := ["paragraph (b) or (c) applies"], when := "prior to January 1, 1970", refs := [⟨UsLaw.Cfr.T26.«s53.4944-6», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4944-6», "c", some 2⟩, ⟨UsLaw.Usc.T26.«s4944», "", none⟩], quote := "shall not be subject to the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-6», "b", some 1⟩, rules := [{ kind := .effect, who := "private foundation investment", what := "section 53.4944-1(a)(2)(iii) applies if form or terms changed post-1969", exc := ["described in paragraph (c)"], when := "on or after January 1, 1970", refs := [⟨UsLaw.Cfr.T26.«s53.4944-6», "c", some 2⟩], quote := "provisions of § 53.4944-1(a)(2)(iii) shall apply" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4944-6», "c", some 2⟩, rules := [{ kind := .effect, who := "private foundation", what := "pre-1970 investment exchanged post-1969 considered new investment at exchange date", exc := ["described in § 53.4944-1(a)(2)(ii)(b)"], when := "on or after January 1, 1970", refs := [⟨UsLaw.Usc.T26.«s4944», "", none⟩], quote := "considered to have made a new investment" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s53_4945_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4945-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-1», "a", some 0⟩, rules := [{ kind := .duty, who := "private foundation", what := "pay 10 percent excise tax on each taxable expenditure", amt := "10%", refs := [⟨UsLaw.Usc.T26.«s4945», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4945», "d", some 9⟩], quote := "paid by the private foundation and is at" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-1», "b", some 1⟩, rules := [{ kind := .penalty, who := "foundation manager", what := "pay excise tax on agreeing to taxable expenditure", cond := ["manager knows, acts willfully, without reasonable cause, and authorized"], refs := [⟨UsLaw.Usc.T26.«s4945», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4945», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s4946», "b", some 19⟩], quote := "tax with respect to any particular expenditure" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-1», "ii", some 2⟩, rules := [{ kind := .definition, who := "agreement", what := "manifestation of approval sufficient to constitute exercise of approval authority", quote := "agreement of any foundation manager" },
-        { kind := .definition, who := "knowing", what := "actual knowledge of facts, awareness of tax law, and negligence/awareness", refs := [⟨UsLaw.Usc.T26.«s4945», "", none⟩], quote := "agreed to an expenditure “knowing”" },
-        { kind := .definition, who := "willful", what := "voluntary, conscious, and intentional agreement", exc := ["foundation manager does not know expenditure is taxable"], quote := "agreement to a taxable expenditure is willful" },
-        { kind := .definition, who := "due to reasonable cause", what := "exercised foundation responsibility with ordinary business care and prudence", quote := "actions are due to reasonable cause" },
-        { kind := .effect, who := "foundation manager", what := "reliance on reasoned written legal opinion ordinarily negates knowing or willful", refs := [⟨UsLaw.Usc.T26.«s4945», "", none⟩, ⟨UsLaw.Usc.T26.«s4945», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s4945», "h", some 33⟩], quote := "relies on the advice of such counsel" },
-        { kind := .duty, who := "foundation manager", what := "pay 2.5 percent tax on agreed taxable expenditure", amt := "2.5%", refs := [⟨UsLaw.Usc.T26.«s4945», "a/2", some 2⟩], quote := "rate of 2 1/2 percent" },
-        { kind := .duty, who := "private foundation", what := "pay 100 percent additional excise tax if expenditure uncorrected", cond := ["initial tax imposed under section 4945(a)(1)"], amt := "100%", refs := [⟨UsLaw.Usc.T26.«s4945», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4945», "b/1", some 4⟩, ⟨UsLaw.Usc.T26.«s4945», "i/2", some 39⟩], quote := "rate of 100 percent of the amount" },
-        { kind := .duty, who := "foundation manager", what := "pay 50 percent additional tax if refusing to agree to correction", cond := ["tax imposed under section 4945(b)(1)"], amt := "50%", refs := [⟨UsLaw.Usc.T26.«s4945», "b/1", some 4⟩, ⟨UsLaw.Usc.T26.«s4945», "b/2", some 5⟩], quote := "rate of 50 percent of the amount" },
-        { kind := .effect, who := "foundation managers", what := "be jointly and severally liable for tax under 4945(a)(2) or (b)(2)", refs := [⟨UsLaw.Usc.T26.«s4945», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s4945», "b/2", some 5⟩], quote := "jointly and severally liable for the tax imposed" },
-        { kind := .effect, who := "foundation managers", what := "aggregate section 4945(a)(2) tax collectible shall not exceed $5,000", amt := "$5000", refs := [⟨UsLaw.Usc.T26.«s4945», "a/2", some 2⟩], quote := "maximum aggregate amount of tax collectible under section 4945(a)(2)" },
-        { kind := .effect, who := "foundation managers", what := "aggregate section 4945(b)(2) tax collectible shall not exceed $10,000", amt := "$10000", refs := [⟨UsLaw.Usc.T26.«s4945», "b/2", some 5⟩], quote := "maximum aggregate amount of tax collectible under section 4945(b) (2)" },
-        { kind := .procedure, who := "private foundation", what := "correct taxable expenditure by recovering expenditure and taking additional action", refs := [⟨UsLaw.Cfr.T26.«s53.4945-1», "ii/i", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4945-1», "ii/vi", some 8⟩], quote := "correction of a taxable expenditure shall be accomplished" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-1», "ii/i", some 3⟩, rules := [{ kind := .power, who := "Commissioner", what := "require unpaid funds due grantee be withheld", quote := "Requiring that any unpaid funds due the grantee" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-1», "ii/ii", some 4⟩, rules := [{ kind := .power, who := "Commissioner", what := "require no further grants be made to particular grantee", quote := "Requiring that no further grants be made" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-1», "ii/iii", some 5⟩, rules := [{ kind := .power, who := "Commissioner", what := "require periodic reports on all expenditures", refs := [⟨UsLaw.Usc.T26.«s4945», "h/3", some 36⟩], quote := "requiring periodic (e.g., quarterly) reports from the foundation" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-1», "ii/iv", some 6⟩, rules := [{ kind := .power, who := "Commissioner", what := "require improved methods of exercising expenditure responsibility", quote := "Requiring improved methods of exercising expenditure responsibility" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-1», "ii/v", some 7⟩, rules := [{ kind := .power, who := "Commissioner", what := "require improved methods of selecting individual grant recipients", quote := "Requiring improved methods of selecting recipients" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-1», "ii/vi", some 8⟩, rules := [{ kind := .power, who := "Commissioner", what := "require other corrective measures in a particular case", quote := "Requiring such other measures as the Commissioner" },
-        { kind := .exemption, who := "private foundation", what := "not obligated to attempt recovery by legal action if judgment unlikely", quote := "not be under any obligation to attempt" },
-        { kind := .procedure, who := "private foundation", what := "correct reporting failure by obtaining, making, or reporting efforts on report", refs := [⟨UsLaw.Usc.T26.«s4945», "h/2", some 35⟩, ⟨UsLaw.Usc.T26.«s4945», "h/3", some 36⟩], quote := "correction may be accomplished by obtaining or making" },
-        { kind := .procedure, who := "private foundation", what := "correct unapproved grant procedures by obtaining approval and establishing requirements", refs := [⟨UsLaw.Usc.T26.«s4945», "d/3", some 12⟩, ⟨UsLaw.Usc.T26.«s4945», "g", some 29⟩], quote := "correction may be accomplished by obtaining approval" },
-        { kind := .definition, who := "taxable period", what := "period from taxable expenditure date to deficiency mailing or assessment", refs := [⟨UsLaw.Usc.T26.«s4945», "", none⟩, ⟨UsLaw.Usc.T26.«s4945», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s6212», "", none⟩], quote := "term “taxable period” means, with respect" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s53_4945_2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4945-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-2», "a", some 0⟩, rules := [{ kind := .effect, who := "taxable expenditure", what := "includes foundation amounts to attempt to influence legislation", refs := [⟨UsLaw.Usc.T26.«s4945», "d/1", some 10⟩, ⟨UsLaw.Cfr.T26.«s56.4911-2», "", none⟩, ⟨UsLaw.Cfr.T26.«s56.4911-3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-2», "a/i", some 1⟩, rules := [{ kind := .effect, who := "private foundation", what := "not treated as making taxable expenditures in governmental discussions", cond := ["a/i", "a/ii", "a/iii"], refs := [⟨UsLaw.Cfr.T26.«s53.4945-2», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4945-2», "a/iii", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-2», "a/ii", some 2⟩, rules := [{ kind := .other, who := "governmental discussions", what := "exchange data and information on program subject matter", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-2», "a/iii", some 3⟩, rules := [{ kind := .prohibition, who := "foundation managers", what := "must not attempt to persuade officials on specific legislative issues", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-2», "i", some 4⟩, rules := [{ kind := .effect, who := "investing foundation", what := "recipient investment expenditures not attributed to investing foundation", cond := ["i", "ii"], refs := [⟨UsLaw.Cfr.T26.«s53.4944-3», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4945-2», "ii", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-2», "ii", some 5⟩, rules := [{ kind := .other, who := "recipient", what := "deduction under section 162 is allowable for expenditure amount", refs := [⟨UsLaw.Usc.T26.«s162», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-2», "ii/A", some 6⟩, rules := [{ kind := .effect, who := "private foundation", what := "specific project grant to public charity is not taxable expenditure", cond := ["ii/A", "ii/B"], refs := [⟨UsLaw.Usc.T26.«s4945», "d/1", some 10⟩, ⟨UsLaw.Cfr.T26.«s53.4945-2», "ii/B", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-2», "ii/B", some 7⟩, rules := [{ kind := .other, who := "grant amount", what := "together with same-project grants cannot exceed nonlobbying budget", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-2», "ii/C", some 8⟩, rules := [{ kind := .effect, who := "private foundation", what := "grant to disqualified 501(c)(3) not taxable expenditure", cond := ["ii/C", "ii/D"], refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Cfr.T26.«s53.4945-2», "ii/D", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-2», "ii/D", some 9⟩, rules := [{ kind := .other, who := "recipient organization", what := "must not be controlled directly or indirectly by foundation", refs := [⟨UsLaw.Usc.T26.«s4946», "a/1", some 1⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s53_4945_3 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4945-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-3», "a", some 0⟩, rules := [{ kind := .effect, who := "taxable expenditure", what := "includes payments by private foundation to influence elections or register voters", exc := ["paid or incurred by section 4945(f) organization"], refs := [⟨UsLaw.Usc.T26.«s4945», "d/2", some 11⟩, ⟨UsLaw.Usc.T26.«s4945», "f", some 23⟩, ⟨UsLaw.Cfr.T26.«s53.4945-3», "b/v", some 9⟩], quote := "Under section 4945(d) (2), the term" },
-        { kind := .effect, who := "organization", what := "considered to influence election outcome if participating or intervening in political campaign", refs := [⟨UsLaw.Cfr.T26.«s53.4945-3», "a/i", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4945-3», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4945-3», "a/iii", some 3⟩], quote := "considered to be influencing the outcome" },
-        { kind := .definition, who := "candidate for public office", what := "individual offering himself or proposed as contestant for elective public office", quote := "candidate for public office means an individual" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-3», "a/i", some 1⟩, rules := [{ kind := .effect, who := "activity", what := "constitutes political campaign participation or intervention", quote := "Publishing or distributing written or printed" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-3», "a/ii", some 2⟩, rules := [{ kind := .effect, who := "activity", what := "constitutes political campaign participation or intervention", quote := "Paying salaries or expenses of campaign workers" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-3», "a/iii", some 3⟩, rules := [{ kind := .effect, who := "activity", what := "constitutes political campaign participation or intervention", quote := "Conducting or paying the expenses of conducting" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-3», "b", some 4⟩, rules := [{ kind := .effect, who := "amount paid or incurred", what := "not considered taxable expenditure", cond := ["organization meets requirements described in section 4945(f)"], refs := [⟨UsLaw.Usc.T26.«s4945», "d/2", some 11⟩, ⟨UsLaw.Usc.T26.«s4945», "f", some 23⟩, ⟨UsLaw.Cfr.T26.«s53.4945-3», "b/i", some 5⟩, ⟨UsLaw.Cfr.T26.«s53.4945-3», "b/ii", some 6⟩, ⟨UsLaw.Cfr.T26.«s53.4945-3», "b/iii", some 7⟩, ⟨UsLaw.Cfr.T26.«s53.4945-3», "b/iv", some 8⟩, ⟨UsLaw.Cfr.T26.«s53.4945-3», "b/v", some 9⟩], quote := "not be considered a taxable expenditure" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-3», "b/i", some 5⟩, rules := [{ kind := .definition, who := "section 4945(f) requirement", what := "being described in section 501(c)(3) and exempt under section 501(a)", refs := [⟨UsLaw.Usc.T26.«s501», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "The organization is described in section 501(c) (3)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-3», "b/ii", some 6⟩, rules := [{ kind := .definition, who := "section 4945(f) requirement", what := "nonpartisan activities in five or more States and not confined to one election", quote := "The activities of the organization are nonpartisan" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-3», "b/iii", some 7⟩, rules := [{ kind := .definition, who := "section 4945(f) requirement", what := "expending at least 85 percent of income directly for active exempt purpose conduct", amt := ">= 85%", refs := [⟨UsLaw.Usc.T26.«s4942», "j/3", some 88⟩], quote := "expends at least 85 percent of its income" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-3», "b/iv", some 8⟩, rules := [{ kind := .definition, who := "section 4945(f) requirement", what := "meeting 85% public/exempt support, 25% single exempt org, and 50% investment caps", amt := ">= 85%, <= 25%, <= 50%", refs := [⟨UsLaw.Usc.T26.«s170», "c/1", some 84⟩, ⟨UsLaw.Usc.T26.«s509», "e", some 26⟩, ⟨UsLaw.Usc.T26.«s4946», "a/1/H", some 12⟩], quote := "receives at least 85 percent of its support" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-3», "b/v", some 9⟩, rules := [{ kind := .definition, who := "section 4945(f) requirement", what := "voter registration contributions not conditioned on specified geographic areas or single election period", quote := "Contributions to the organization for voter registration" },
-        { kind := .effect, who := "grant by private foundation", what := "not treated as taxable expenditure under section 4945(d)(2) or (4)", cond := ["grantee described in section 4945(f)", "earmarking does not violate section 4945(f)(5)"], refs := [⟨UsLaw.Usc.T26.«s4945», "d/2", some 11⟩, ⟨UsLaw.Usc.T26.«s4945», "d/4", some 13⟩, ⟨UsLaw.Usc.T26.«s4945», "f/5", some 28⟩, ⟨UsLaw.Usc.T26.«s509», "a", some 0⟩], quote := "will not be treated as a taxable expenditure" },
-        { kind := .procedure, who := "Internal Revenue Service", what := "determine section 4945(f)(4) support by aggregating current and prior four taxable years", exc := ["taxable year begins before January 1, 1970"], refs := [⟨UsLaw.Usc.T26.«s4945», "f/4", some 27⟩], quote := "aggregating all amounts of support received" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-3», "ii", some 10⟩, rules := [{ kind := .effect, who := "support test in section 4945(f)(4)", what := "considered met for taxable year if met by end of taxable year", cond := ["organization has no preceding taxable years beginning after December 31, 1969"], exc := ["provided in subparagraph (4)"], refs := [⟨UsLaw.Usc.T26.«s4945», "f/4", some 27⟩], quote := "will be considered as met for the taxable" },
-        { kind := .procedure, who := "Internal Revenue Service", what := "determine support by taking into account taxable year and each preceding post-1969 taxable year", cond := ["in existence for 1 to 3 preceding taxable years post-1969"], refs := [⟨UsLaw.Usc.T26.«s4945», "f/4", some 27⟩], quote := "taking into account all the support received" },
-        { kind := .right, who := "organization", what := "obtain advance ruling of section 4945(f) status for first taxable year of operation", cond := ["submits evidence establishing reasonable expectation of meeting tests"], when := "first taxable year beginning after 10/30/1972 or 12/31/1969", refs := [⟨UsLaw.Usc.T26.«s4945», "f", some 23⟩], quote := "will be given an advance ruling" },
-        { kind := .effect, who := "organization", what := "not treated as section 4945(f) organization as of first day of next taxable year", cond := ["actually fails section 4945(f) requirements for advance ruling year", "IRS did not withdraw notification during year"], refs := [⟨UsLaw.Usc.T26.«s4945», "f", some 23⟩], quote := "will not be treated as an organization described" },
-        { kind := .effect, who := "grant or contribution status", what := "not affected for grantors until public notice of change of status", exc := ["grantor responsible, aware of failure, or knew of IRS deletion notice"], refs := [⟨UsLaw.Usc.T26.«s4945», "f", some 23⟩], quote := "will not be affected until notice of change" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s53_4945_4 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4945-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-4», "a", some 0⟩, rules := [{ kind := .definition, who := "taxable expenditure", what := "grant to individual for travel, study, or similar purposes", exc := ["grant satisfies section 4945(g)"], refs := [⟨UsLaw.Usc.T26.«s4945», "d/3", some 12⟩, ⟨UsLaw.Usc.T26.«s4945», "g", some 29⟩], quote := "" },
-        { kind := .definition, who := "grants", what := "scholarships, fellowships, internships, prizes, awards, loans, program related investments", refs := [⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩, ⟨UsLaw.Usc.T26.«s4945», "", none⟩], quote := "" },
-        { kind := .effect, who := "grant to individual", what := "not taxable expenditure under section 4945(d)(3)", cond := ["for other than section 4945(d)(3) purposes"], refs := [⟨UsLaw.Usc.T26.«s4945», "d/3", some 12⟩, ⟨UsLaw.Usc.T26.«s4945», "g", some 29⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-4», "ii", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-4», "ii/1", some 2⟩, rules := [{ kind := .effect, who := "grant to an individual", what := "not a taxable expenditure", cond := ["awarded objectively and nondiscriminatorily", "made pursuant to approved procedure", "section 117(a) scholarship or fellowship"], refs := [⟨UsLaw.Usc.T26.«s117», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4945», "g/1", some 30⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-4», "ii/2", some 3⟩, rules := [{ kind := .effect, who := "grant to an individual", what := "not a taxable expenditure", cond := ["awarded objectively and nondiscriminatorily", "made pursuant to approved procedure", "section 74(b) prize or award"], refs := [⟨UsLaw.Usc.T26.«s74», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s4941», "d/2/G/i", some 25⟩, ⟨UsLaw.Usc.T26.«s4945», "g/2", some 31⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-4», "ii/3", some 4⟩, rules := [{ kind := .effect, who := "grant to an individual", what := "not a taxable expenditure", cond := ["awarded objectively and nondiscriminatorily", "made pursuant to approved procedure", "purpose achieves specific objective or enhances skill"], refs := [⟨UsLaw.Usc.T26.«s4945», "g/3", some 32⟩], quote := "" },
-        { kind := .exemption, who := "renewal of a grant", what := "exempt from requirements of this section", cond := ["grantor has no diversion information", "required reports furnished", "renewal criteria objective and nondiscriminatory"], quote := "" },
-        { kind := .effect, who := "extension of payment period", what := "not regarded as grant or renewal", quote := "" },
-        { kind := .effect, who := "grant to another organization", what := "not regarded as grant to individual grantee", cond := ["foundation does not earmark for named individual", "no agreement causing selection", "grantee controls selection independently"], refs := [⟨UsLaw.Usc.T26.«s4945», "d/3", some 12⟩], quote := "" },
-        { kind := .effect, who := "grant to section 509(a)(1), (2), or (3) organization", what := "not regarded as grant to individual grantee", cond := ["for project supervised by grantee", "grantee controls selection"], refs := [⟨UsLaw.Usc.T26.«s509», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s509», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s509», "a/3", some 9⟩], quote := "" },
-        { kind := .exemption, who := "grant to section 170(c)(1) organization", what := "exempt from section 4945(d)(3) and (g) and this section", cond := ["grantee satisfies Commissioner program furthers 170(c)(2)(B)", "requires grantee reports", "investigates jeopardized grants"], refs := [⟨UsLaw.Usc.T26.«s170», "c/1", some 84⟩, ⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩, ⟨UsLaw.Usc.T26.«s4945», "d/3", some 12⟩, ⟨UsLaw.Usc.T26.«s4945», "g", some 29⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-4», "ii/3/i", some 5⟩, rules := [{ kind := .effect, who := "grant to an individual", what := "taxable expenditure under section 4945(d)", cond := ["earmarked for activity violating section 4945(d)"], refs := [⟨UsLaw.Usc.T26.«s4945», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-4», "ii/3/ii", some 6⟩, rules := [{ kind := .effect, who := "grant to an individual", what := "taxable expenditure under section 4945(d)", cond := ["agreement causes grantee to engage in prohibited activity", "grant in fact used in violation"], refs := [⟨UsLaw.Usc.T26.«s4945», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-4», "ii/3/iii", some 7⟩, rules := [{ kind := .effect, who := "grant to an individual", what := "taxable expenditure under section 4945(d)", cond := ["made for purpose other than section 170(c)(2)(B) purpose"], refs := [⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩, ⟨UsLaw.Usc.T26.«s4945», "d", some 9⟩], quote := "" },
-        { kind := .definition, who := "earmarked grant", what := "grant given pursuant to agreement that grant will be used for specific purposes", quote := "" },
-        { kind := .procedure, who := "private foundation", what := "award grants under program consistent with exempt status and nondiscriminatory criteria", refs := [⟨UsLaw.Usc.T26.«s170», "", none⟩, ⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-4», "ii/3/c", some 8⟩, rules := [{ kind := .procedure, who := "private foundation", what := "demonstrate objective selection, calculated performance, and plan to obtain reports", refs := [⟨UsLaw.Usc.T26.«s4945», "g", some 29⟩], quote := "" },
-        { kind := .duty, who := "private foundation", what := "receive verified report of grantee courses and grades at least annually", exc := ["subparagraph (5) applies"], quote := "" },
-        { kind := .duty, who := "private foundation", what := "require annual reports and final report on funds use and progress", scope := "section 4945(g)(3) grants", refs := [⟨UsLaw.Usc.T26.«s4945», "g/3", some 32⟩], quote := "" },
-        { kind := .duty, who := "private foundation", what := "investigate and withhold further payments when report indicates nonfurtherance", quote := "" },
-        { kind := .effect, who := "diversion of grant funds", what := "not treated as taxable expenditure solely because of diversion", cond := ["grantor takes reasonable recovery steps", "withholds payments until assurances and precautions taken"], quote := "" },
-        { kind := .effect, who := "repeat diversion of grant funds", what := "not treated as taxable expenditure solely by reason of diversion", cond := ["grantor takes reasonable recovery steps", "withholds payments until recovered, assured, and precautions taken"], quote := "" },
-        { kind := .effect, who := "subparagraphs (2) and (4) reporting requirements", what := "considered satisfied", cond := ["section 4945(g)(1) grant paid to educational institution", "institution agrees to monitor"], refs := [⟨UsLaw.Usc.T26.«s4945», "g/1", some 30⟩], quote := "" },
-        { kind := .duty, who := "private foundation", what := "retain records pertaining to all grants to individuals under section 4945(d)(3)", refs := [⟨UsLaw.Usc.T26.«s4945», "d/3", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-4», "ii/3/d", some 9⟩, rules := [{ kind := .duty, who := "applicant private foundation", what := "submit request for approval describing selection, terms, supervision, and diversion procedures", refs := [⟨UsLaw.Usc.T26.«s4945», "g", some 29⟩], quote := "" },
-        { kind := .procedure, who := "applicant private foundation", what := "submit request for approval of grant procedures to District Director", quote := "" },
-        { kind := .effect, who := "grant procedures", what := "considered approved from submission date until actual notice of unacceptability", cond := ["45 days elapse without notice that procedures are unacceptable"], quote := "" },
-        { kind := .effect, who := "grant to individual", what := "taxable expenditure under this section", cond := ["made after notification that procedures are not acceptable"], refs := [⟨UsLaw.Usc.T26.«s4945», "d/3", some 12⟩], quote := "" },
-        { kind := .effect, who := "this section", what := "applies to individual travel, study, or similar grants", when := "made more than 90 days after October 30, 1972", quote := "" },
-        { kind := .exemption, who := "grant for section 170(c)(2)(B) purposes", what := "exempt from section 4945(d)(3), (g), and this section", cond := ["commitment entered into prior to January 1, 1970", "usual practice", "reasonable amount"], refs := [⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩, ⟨UsLaw.Usc.T26.«s4945», "d/3", some 12⟩, ⟨UsLaw.Usc.T26.«s4945», "g", some 29⟩], quote := "" },
-        { kind := .effect, who := "individual grant", what := "section 4945(g) advance approval requirements deemed satisfied", cond := ["awarded between January 1, 1970 and 90 days post-October 30, 1972", "paid within 48 months", "good faith procedure"], refs := [⟨UsLaw.Usc.T26.«s4945», "g", some 29⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s53_4945_5 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4945-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-5», "a", some 0⟩, rules := [{ kind := .effect, who := "taxable expenditure", what := "includes grant by private foundation to nonpublic organization", exc := ["foundation exercises expenditure responsibility", "granted to section 4945(f) organization"], refs := [⟨UsLaw.Usc.T26.«s4945», "d/4", some 13⟩, ⟨UsLaw.Usc.T26.«s4945», "h", some 33⟩, ⟨UsLaw.Usc.T26.«s4945», "f", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-5», "a/i", some 1⟩, rules := [{ kind := .effect, who := "organization", what := "treated as section 509(a)(1) organization", cond := ["qualifies under 26 CFR 1.509(a)-2(a)"], refs := [⟨UsLaw.Cfr.T26.«s1.509(a)-2», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-5», "a/ii", some 2⟩, rules := [{ kind := .effect, who := "organization", what := "treated as section 509(a)(1) organization", cond := ["described in section 170(c)(1) or 511(a)(2)(B)"], refs := [⟨UsLaw.Usc.T26.«s170», "c/1", some 84⟩, ⟨UsLaw.Usc.T26.«s511», "a/2/B", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-5», "a/iii", some 3⟩, rules := [{ kind := .effect, who := "organization", what := "treated as section 509(a)(1) organization", cond := ["foreign government, instrumentality, or designated international organization"], refs := [⟨UsLaw.Usc.T22.«s288», "", none⟩], quote := "" },
-        { kind := .duty, who := "grantor private foundation", what := "make grant exclusively for charitable purposes", cond := ["grant made to organization under a/iii"], refs := [⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩], quote := "" },
-        { kind := .effect, who := "grant to foreign organization", what := "treated as grant to section 509(a)(1), (2), or (3) organization", cond := ["good faith determination made grantee is so described"], refs := [⟨UsLaw.Usc.T26.«s509», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4940», "d/2", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii", some 4⟩, rules := [{ kind := .definition, who := "foreign organization", what := "any organization not described in section 170(c)(2)(A)", scope := "paragraph (a)(5)", refs := [⟨UsLaw.Usc.T26.«s170», "c/2/A", some 86⟩], quote := "" },
-        { kind := .definition, who := "qualified tax practitioner", what := "attorney, CPA, or enrolled agent under 31 CFR part 10", scope := "paragraph (a)(5)", refs := [⟨UsLaw.Cfr.T31.«s10.2», "", none⟩, ⟨UsLaw.Cfr.T31.«s10.3», "", none⟩], quote := "" },
-        { kind := .effect, who := "grant through grantee to secondary grantee", what := "not regarded as grant to secondary grantee", cond := ["foundation does not earmark for named secondary grantee", "no agreement foundation may cause selection"], quote := "" },
-        { kind := .exemption, who := "granting foundation", what := "need not exercise expenditure responsibility for earmarked grant to section 170(c)(1) entity", cond := ["agency satisfies Commissioner regarding grantmaking and expenditure responsibility"], refs := [⟨UsLaw.Usc.T26.«s170», "c/1", some 84⟩, ⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩], quote := "" },
-        { kind := .duty, who := "granting foundation", what := "make reports required by section 4945(h)(3) and paragraph (d)", exc := ["earmarked for section 509(a)(1), (2), (3) or 4940(d)(2) entity"], refs := [⟨UsLaw.Usc.T26.«s4945», "h/3", some 36⟩, ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/d", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/i", some 5⟩, rules := [{ kind := .duty, who := "private foundation", what := "see that grant is spent solely for grant purpose", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/ii", some 6⟩, rules := [{ kind := .duty, who := "private foundation", what := "obtain full and complete reports from grantee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/iii", some 7⟩, rules := [{ kind := .duty, who := "private foundation", what := "make full and detailed reports to the Commissioner", quote := "" },
-        { kind := .procedure, who := "private foundation", what := "satisfy reporting obligation by obtaining reports from secondary grantee", cond := ["grant considered made to secondary grantee"], refs := [⟨UsLaw.Usc.T26.«s4945», "h/2", some 35⟩, ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii", some 4⟩], quote := "" },
-        { kind := .procedure, who := "private foundation", what := "conduct limited inquiry concerning potential grantee before grant", quote := "" },
-        { kind := .duty, who := "private foundation", what := "require written commitment signed by grantee officer, director, or trustee", exc := ["program-related investments under subparagraph (4)"], refs := [⟨UsLaw.Usc.T26.«s4945», "h", some 33⟩, ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/iv", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/iv", some 8⟩, rules := [{ kind := .duty, who := "grantee organization", what := "agree to terms specified in written commitment", refs := [⟨UsLaw.Usc.T26.«s4945», "d", some 9⟩, ⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩, ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/c", some 9⟩], quote := "" },
-        { kind := .duty, who := "private foundation", what := "require written commitment signed by recipient officer for program-related investment", refs := [⟨UsLaw.Usc.T26.«s4944», "", none⟩, ⟨UsLaw.Usc.T26.«s4945», "h", some 33⟩], quote := "" },
-        { kind := .effect, who := "grant agreement with foreign organization", what := "restriction requirements deemed satisfied", cond := ["agreement imposes restrictions substantially equivalent under section 4945(d)"], refs := [⟨UsLaw.Usc.T26.«s4945», "d", some 9⟩], quote := "" },
-        { kind := .exemption, who := "foreign private foundation", what := "failure to comply with grant terms is not prohibited transaction", cond := ["activities outside jurisdictions in section 170(c)(2)(A)"], refs := [⟨UsLaw.Usc.T26.«s4948», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s4948», "c/2", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/c", some 9⟩, rules := [{ kind := .duty, who := "granting private foundation", what := "require periodic and final reports from grantee", exc := ["capital endowment grants under subparagraph (2)"], refs := [⟨UsLaw.Usc.T26.«s4945», "d/4", some 13⟩], quote := "" },
-        { kind := .duty, who := "grantee", what := "make reports at close of accounting periods and final report", quote := "" },
-        { kind := .duty, who := "grantor foundation", what := "require reports on principal and income for 3 taxable years", cond := ["grant is for endowment, capital equipment, or capital purposes"], refs := [⟨UsLaw.Usc.T26.«s4945», "d/4", some 13⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩], quote := "" },
-        { kind := .permission, who := "grantor foundation", what := "allow capital endowment reports to be discontinued", cond := ["apparent before end of second year funds not used improperly"], refs := [⟨UsLaw.Usc.T26.«s4945», "d", some 9⟩], quote := "" },
-        { kind := .exemption, who := "private foundation grantee", what := "need not physically segregate nor separately account for grant funds", exc := ["grantor requires segregated treatment"], refs := [⟨UsLaw.Usc.T26.«s501», "a", some 0⟩], quote := "" },
-        { kind := .duty, who := "grantee", what := "retain records of expenditures and reports for at least 4 years", quote := "" },
-        { kind := .permission, who := "private foundation", what := "rely on adequate records or sufficient evidence supplied by grantee", refs := [⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/d", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/d", some 10⟩, rules := [{ kind := .duty, who := "granting foundation", what := "provide required grant information on annual information return", refs := [⟨UsLaw.Usc.T26.«s4945», "h/3", some 36⟩, ⟨UsLaw.Usc.T26.«s6033», "", none⟩], quote := "" },
-        { kind := .duty, who := "granting foundation", what := "make agreement, grantee reports, and audit reports available to IRS", quote := "" },
-        { kind := .permission, who := "private foundation", what := "report late-received reports on subsequent year's information return", when := "received after accounting year ends but before return due", quote := "" },
-        { kind := .effect, who := "diverted grant portion", what := "treated as taxable expenditure of grantor", exc := ["grantor takes reasonable steps and withholds further payments"], refs := [⟨UsLaw.Usc.T26.«s4945», "d/4", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/d/1", some 11⟩, rules := [{ kind := .duty, who := "grantee", what := "provide assurances that future diversions will not occur", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/d/2", some 12⟩, rules := [{ kind := .other, who := "taxable expenditure", what := "diverted amount plus further payments, or further payments alone", cond := ["foundation treated as making taxable expenditure for diversion"], quote := "" },
-        { kind := .effect, who := "grantee failure to report", what := "results in grant treated as taxable expenditure", exc := ["grantor satisfies procedure, reporting, reasonable effort, and withholding"], refs := [⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/c", some 9⟩, ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/d", some 10⟩], quote := "" },
-        { kind := .duty, who := "grantee", what := "take extraordinary precautions to prevent future diversions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/d/3", some 13⟩, rules := [{ kind := .effect, who := "grant subject to expenditure responsibility", what := "considered taxable expenditure of granting foundation", cond := ["grantor fails inquiry, required terms, or IRS reporting"], refs := [⟨UsLaw.Usc.T26.«s4945», "h", some 33⟩, ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/iii", some 7⟩, ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/iv", some 8⟩, ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/d", some 10⟩], quote := "" },
-        { kind := .effect, who := "this section", what := "applies to expenditure responsibility grants made after 90 days post-10/30/1972", when := "more than 90 days after October 30, 1972", refs := [⟨UsLaw.Usc.T26.«s4945», "d/4", some 13⟩, ⟨UsLaw.Usc.T26.«s4945», "h", some 33⟩], quote := "" },
-        { kind := .exemption, who := "grant to uncontrolled private foundation", what := "section 4945(d)(4), (h), and this section do not apply", cond := ["binding written commitment on May 26, 1969", "paid by 12/31/1974"], refs := [⟨UsLaw.Usc.T26.«s4945», "d/4", some 13⟩, ⟨UsLaw.Usc.T26.«s4945», "h", some 33⟩], quote := "" },
-        { kind := .exemption, who := "grant or expenditure for charitable purposes", what := "section 4945 does not apply", cond := ["commitment entered into prior to January 1, 1970", "reasonable in amount"], refs := [⟨UsLaw.Usc.T26.«s4945», "", none⟩, ⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩], quote := "" },
-        { kind := .exemption, who := "grant awarded between January 1, 1970 and 90 days post-10/30/1972", what := "paragraphs (b), (c), and (d) do not apply", cond := ["grantor made reasonable efforts and established adequate prudent procedures"], refs := [⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/iii", some 7⟩, ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/c", some 9⟩, ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/d", some 10⟩], quote := "" },
-        { kind := .effect, who := "paragraphs (a)(1), (a)(5), (a)(6)(ii), and (b)(5)", what := "apply to grants paid after September 25, 2015", when := "after September 25, 2015", refs := [⟨UsLaw.Cfr.T26.«s53.4945-5», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4945-5», "ii/iv", some 8⟩], quote := "" },
-        { kind := .permission, who := "foundation", what := "rely on former paragraph (a)(5) for qualifying grants", when := "grants paid on or before December 24, 2015", quote := "" },
-        { kind := .permission, who := "foundation", what := "rely on former paragraph (a)(5) for committed grants paid in 5 years", cond := ["commitment and good faith determination on or before 9/25/2015"], quote := "" },
-        { kind := .duty, who := "grantee", what := "take extraordinary precautions to prevent future diversions", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s53_4945_6 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4945-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-6», "a", some 0⟩, rules := [{ kind := .definition, who := "taxable expenditure", what := "includes payments by private foundation for non-section 170(c)(2)(B) purposes", refs := [⟨UsLaw.Usc.T26.«s4945», "d/5", some 19⟩, ⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩, ⟨UsLaw.Usc.T26.«s170», "c", some 83⟩], quote := "term “taxable expenditure” includes any amount" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-6», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-6», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "expenditure to acquire income-producing investment", what := "ordinarily not treated as a taxable expenditure", refs := [⟨UsLaw.Usc.T26.«s4945», "d/5", some 19⟩, ⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩], quote := "Expenditures to acquire investments entered into" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-6», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "reasonable investment expense", what := "ordinarily not treated as a taxable expenditure", refs := [⟨UsLaw.Usc.T26.«s4945», "d/5", some 19⟩, ⟨UsLaw.Cfr.T26.«s53.4945-6», "b/1/i", some 3⟩], quote := "Reasonable expenses with respect to investments" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-6», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "payment of taxes", what := "ordinarily not treated as a taxable expenditure", refs := [⟨UsLaw.Usc.T26.«s4945», "d/5", some 19⟩], quote := "Payment of taxes" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-6», "b/1/iv", some 6⟩, rules := [{ kind := .effect, who := "expense deductible under section 511", what := "ordinarily not treated as a taxable expenditure", refs := [⟨UsLaw.Usc.T26.«s4945», "d/5", some 19⟩, ⟨UsLaw.Usc.T26.«s511», "", none⟩], quote := "deductions in the computation of unrelated" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-6», "b/1/v", some 7⟩, rules := [{ kind := .effect, who := "qualifying distribution or deductible payment", what := "ordinarily not treated as a taxable expenditure", refs := [⟨UsLaw.Usc.T26.«s4945», "d/5", some 19⟩, ⟨UsLaw.Usc.T26.«s4942», "g", some 40⟩, ⟨UsLaw.Usc.T26.«s4940», "", none⟩], quote := "qualifying distribution under section 4942(g)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-6», "b/1/vi", some 8⟩, rules := [{ kind := .effect, who := "reasonable expense for program-related investments", what := "ordinarily not treated as a taxable expenditure", refs := [⟨UsLaw.Usc.T26.«s4945», "d/5", some 19⟩], quote := "Reasonable expenditures to evaluate, acquire, modify" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-6», "b/1/vii", some 9⟩, rules := [{ kind := .effect, who := "recipient business expense", what := "ordinarily not treated as a taxable expenditure", refs := [⟨UsLaw.Usc.T26.«s4945», "d/5", some 19⟩], quote := "Business expenditures by the recipient of" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-6», "b/2", some 10⟩, rules := [{ kind := .effect, who := "unreasonable administrative expense", what := "ordinarily a taxable expenditure under section 4945(d)(5)", exc := ["paid in good faith belief of reasonableness"], refs := [⟨UsLaw.Usc.T26.«s4945», "d/5", some 19⟩], quote := "expenditures for unreasonable administrative expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-6», "c", some 11⟩, rules := [{ kind := .prohibition, who := "private foundation", what := "make grant to non-501(c)(3) organization", exc := ["c/i", "c/ii"], refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩], quote := "may not make a grant to" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-6», "c/i", some 12⟩, rules := [{ kind := .permission, who := "private foundation", what := "make grant if direct charitable act or program-related", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "constitutes a direct charitable act" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-6», "c/ii", some 13⟩, rules := [{ kind := .duty, who := "private foundation grantor", what := "comply with expenditure responsibility provisions", cond := ["grantee maintains separate dedicated fund"], refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩, ⟨UsLaw.Usc.T26.«s4945», "d", some 9⟩, ⟨UsLaw.Usc.T26.«s4945», "h", some 33⟩, ⟨UsLaw.Cfr.T26.«s53.4945-5», "", none⟩], quote := "grantor of a grant described in" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4945-6», "ii", some 14⟩, rules := [{ kind := .effect, who := "foreign organization", what := "treated as 501(c)(3) on reasonable judgment of manager", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s509», "a/4", some 16⟩], quote := "treated as an organization described in section" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s53_4946_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4946-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "disqualified person", what := "substantial contributors to the foundation under 507(d)(2)", scope := "chapter 42", refs := [⟨UsLaw.Usc.T26.«s507», "d/2", some 21⟩], quote := "All substantial contributors to the foundation" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "disqualified person", what := "foundation managers of the foundation", scope := "chapter 42", refs := [⟨UsLaw.Usc.T26.«s4946», "b/1", some 20⟩], quote := "All foundation managers of the foundation" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "a/1/iii", some 4⟩, rules := [{ kind := .definition, who := "disqualified person", what := "owner of over 20 percent combined corporate voting power", cond := ["corporation is substantial contributor"], scope := "chapter 42", quote := "An owner of more than 20 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "b", some 5⟩, rules := [{ kind := .definition, who := "disqualified person", what := "owner of over 20 percent interest in enterprise", cond := ["entity is substantial contributor"], scope := "chapter 42", refs := [⟨UsLaw.Usc.T26.«s507», "d/2", some 21⟩], quote := "The profits interest of a partnership" },
-        { kind := .definition, who := "disqualified person", what := "family member of substantial contributor, manager, or owner", scope := "chapter 42", refs := [⟨UsLaw.Cfr.T26.«s53.4946-1», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4946-1», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4946-1», "a/1/iii", some 4⟩], quote := "A member of the family" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "v", some 6⟩, rules := [{ kind := .definition, who := "disqualified person", what := "entity owned over 35 percent by disqualified persons", scope := "chapter 42", refs := [⟨UsLaw.Cfr.T26.«s53.4946-1», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4946-1», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4946-1», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4946-1», "b", some 5⟩], quote := "A corporation of which more than 35" },
-        { kind := .effect, who := "profits interest of a partner", what := "distributive share of income under 707(b)(3) and 4946(a)(4)", refs := [⟨UsLaw.Usc.T26.«s707», "b/3", some 18⟩, ⟨UsLaw.Usc.T26.«s4946», "a/4", some 18⟩], quote := "profits interest of a partner shall be equal" },
-        { kind := .definition, who := "beneficial interest in unincorporated enterprise", what := "rights to distributions of profits or liquidation assets", quote := "beneficial interest in an unincorporated enterprise" },
-        { kind := .effect, who := "trust beneficial interest", what := "determined in proportion to actuarial interest", quote := "person's beneficial interest in a trust" },
-        { kind := .definition, who := "combined voting power", what := "includes actual or constructive stock voting power", refs := [⟨UsLaw.Usc.T26.«s4946», "a/3", some 17⟩], quote := "" },
-        { kind := .definition, who := "voting power, profits or beneficial interest", what := "includes outstanding interests but not obtainable interests", quote := "" },
-        { kind := .exemption, who := "disqualified person", what := "excludes section 509(a)(1), (2), or (3) organizations", refs := [⟨UsLaw.Usc.T26.«s509», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s509», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s509», "a/3", some 9⟩], quote := "" },
-        { kind := .exemption, who := "disqualified person", what := "excludes 501(c)(3) organizations except 509(a)(4)", scope := "section 4941", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s509», "a/4", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "v/i", some 7⟩, rules := [{ kind := .definition, who := "disqualified person", what := "private foundation controlled by same persons", scope := "section 4943", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "v/ii", some 8⟩, rules := [{ kind := .definition, who := "disqualified person", what := "private foundation funded by same substantial contributors", scope := "section 4943", quote := "Substantially all the contributions to which were" },
-        { kind := .effect, who := "substantially all contributions", what := "85 percent total and 2 percent per person", scope := "section 4943", refs := [⟨UsLaw.Usc.T26.«s507», "d/2", some 21⟩], quote := "contributed or bequeathed at least 85 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "v/c", some 9⟩, rules := [{ kind := .definition, who := "disqualified person", what := "government official", scope := "section 4941", refs := [⟨UsLaw.Usc.T26.«s4946», "c", some 22⟩], quote := "government official, as defined in section 4946(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "v/d/1", some 11⟩, rules := [{ kind := .effect, who := "indirect stockholdings", what := "attributed under section 267(c) with family modifications", refs := [⟨UsLaw.Usc.T26.«s267», "c", some 26⟩, ⟨UsLaw.Usc.T26.«s4946», "d", some 32⟩], quote := "indirect stockholdings shall be taken into account" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "ii", some 12⟩, rules := [{ kind := .prohibition, who := "constructive stock", what := "counted stockholdings must not be counted a second time", refs := [⟨UsLaw.Usc.T26.«s4946», "a/1/E", some 9⟩], quote := "shall not be counted a second time" },
-        { kind := .effect, who := "profits and beneficial interests attribution", what := "attributed under section 267(c) rules", refs := [⟨UsLaw.Usc.T26.«s267», "c", some 26⟩], quote := "ownership of profits or beneficial interests shall" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "ii/i", some 13⟩, rules := [{ kind := .effect, who := "family attribution", what := "family defined pursuant to 4946(d) under 267(c)(4)", refs := [⟨UsLaw.Usc.T26.«s267», "c/4", some 30⟩, ⟨UsLaw.Usc.T26.«s4946», "d", some 32⟩], quote := "Section 267(c)(4) shall be treated as though" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "ii/ii", some 14⟩, rules := [{ kind := .prohibition, who := "constructive interest", what := "counted interest must not be counted a second time", refs := [⟨UsLaw.Usc.T26.«s4946», "a/1/F", some 10⟩, ⟨UsLaw.Usc.T26.«s4946», "a/1/G", some 11⟩], quote := "shall not be counted a second time" },
-        { kind := .definition, who := "foundation manager", what := "officer, director, trustee, or responsible employee", scope := "chapter 42", refs := [⟨UsLaw.Usc.T26.«s3121», "d/2", some 144⟩], quote := "" },
-        { kind := .definition, who := "officer", what := "designated person or regular administrative or policy decisionmaker", quote := "person shall be considered an officer of" },
-        { kind := .effect, who := "foundation manager definition scope", what := "disqualified person excludes managers under 4946(b)(2) alone", refs := [⟨UsLaw.Usc.T26.«s4946», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T26.«s4946», "b/2", some 21⟩], quote := "do not constitute references to persons who" },
-        { kind := .definition, who := "government official", what := "elective official or presidential appointee in US Government", exc := ["special Government employee"], scope := "section 4941", refs := [⟨UsLaw.Usc.T18.«s202», "a", some 0⟩], quote := "elective public office in the executive or" },
-        { kind := .definition, who := "government official", what := "federal Schedule C employee or GS-16 level", exc := ["special Government employee"], scope := "section 4941", refs := [⟨UsLaw.Usc.T5.«s5332», "", none⟩, ⟨UsLaw.Usc.T18.«s202», "a", some 0⟩], quote := "listed in schedule C of rule VI" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "ii/iii", some 15⟩, rules := [{ kind := .definition, who := "government official", what := "congressional employee earning gross compensation of at least $15,000", exc := ["special Government employee"], amt := "$15,000 or more", scope := "section 4941", refs := [⟨UsLaw.Usc.T18.«s202», "a", some 0⟩], quote := "gross compensation therefrom at an annual rate" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "ii/iv", some 16⟩, rules := [{ kind := .definition, who := "government official", what := "state or local public official earning at least $15,000", exc := ["special Government employee"], amt := "$15,000 or more", scope := "section 4941", refs := [⟨UsLaw.Usc.T18.«s202», "a", some 0⟩], quote := "gross compensation is at an annual rate" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "ii/v", some 17⟩, rules := [{ kind := .definition, who := "government official", what := "assistant or secretary to covered government official", exc := ["special Government employee"], scope := "section 4941", refs := [⟨UsLaw.Usc.T18.«s202», "a", some 0⟩], quote := "personal or executive assistant or secretary" },
-        { kind := .definition, who := "public office", what := "employment involving independent performance of policymaking functions", scope := "section 4946(c)(5)", refs := [⟨UsLaw.Usc.T26.«s4946», "c/5", some 29⟩], quote := "essential element is whether a significant part" },
-        { kind := .exemption, who := "government official", what := "official on leave of absence on December 31, 1969", when := "between 1969-12-31 and 1971-01-01", quote := "not to be treated as holding such" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "ii/v/1", some 18⟩, rules := [{ kind := .definition, who := "members of the family", what := "spouse of individual", quote := "His spouse" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "ii/v/2", some 19⟩, rules := [{ kind := .definition, who := "members of the family", what := "ancestors of individual", quote := "His ancestors" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "ii/v/3", some 20⟩, rules := [{ kind := .definition, who := "members of the family", what := "lineal descendants of individual", quote := "His lineal descendants" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4946-1», "ii/v/4", some 21⟩, rules := [{ kind := .definition, who := "members of the family", what := "spouses of lineal descendants", quote := "Spouses of his lineal descendants" },
-        { kind := .effect, who := "adopted child", what := "treated as child of individual by blood", quote := "legally adopted child of an individual shall" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s53_4947_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4947-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4947-1», "a", some 0⟩, rules := [{ kind := .effect, who := "trust", what := "treated as having deductible amounts if deduction allowable", refs := [⟨UsLaw.Usc.T26.«s170», "", none⟩, ⟨UsLaw.Usc.T26.«s545», "b/2", some 3⟩, ⟨UsLaw.Usc.T26.«s642», "c", some 17⟩, ⟨UsLaw.Usc.T26.«s2055», "", none⟩, ⟨UsLaw.Usc.T26.«s2106», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s2522», "", none⟩], quote := "" },
-        { kind := .definition, who := "purposes described in section 170(c)(2)(B)", what := "includes purposes described in section 170(c)(1)", refs := [⟨UsLaw.Usc.T26.«s170», "c/1", some 84⟩, ⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩, ⟨UsLaw.Cfr.T26.«s53.4947-2», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4947-1», "b", some 1⟩, rules := [{ kind := .definition, who := "charitable trust", what := "trust meeting nonexempt, charitable interests, and deduction criteria", refs := [⟨UsLaw.Usc.T26.«s170», "", none⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s642», "c", some 17⟩, ⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩], quote := "" },
-        { kind := .effect, who := "charitable trust", what := "treated as section 501(c)(3) organization subject to private foundation rules", exc := ["section 508(a), (b), and (c)", "exemption under section 501(a)"], refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s508», "", none⟩, ⟨UsLaw.Usc.T26.«s509», "", none⟩], quote := "" },
-        { kind := .effect, who := "charitable trust", what := "subject to excise tax under section 4940(b)", refs := [⟨UsLaw.Usc.T26.«s4940», "b", some 1⟩], quote := "" },
-        { kind := .effect, who := "charitable trust", what := "considered organized on day first subject to 4947(a)(1)", scope := "§ 1.501(c)(3)-1(b) organizational test", refs := [⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩], quote := "" },
-        { kind := .effect, who := "charitable trust", what := "considered organized on first day having deductible amounts", scope := "section 4940(c)(4)(B) and specified transitional rules", refs := [⟨UsLaw.Usc.T26.«s4940», "c/4/B", some 14⟩, ⟨UsLaw.Usc.T26.«s4942», "f/4", some 39⟩, ⟨UsLaw.Usc.T26.«s4943», "c/4/A/i", some 22⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4947-1», "ii", some 2⟩, rules := [{ kind := .effect, who := "nonexempt trust", what := "section 4947(a)(1) applies if all unexpired interests charitable", refs := [⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s170», "c/2/B", some 87⟩], quote := "" },
-        { kind := .exemption, who := "estate", what := "not considered charitable trust during administration or settlement", exc := ["paragraph (b)(2)(ii) applies"], refs := [⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩], quote := "" },
-        { kind := .effect, who := "charitable trust created by will", what := "considered charitable trust as of date of grantor's death", exc := ["paragraph (b)(2)(v) applies"], refs := [⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩], quote := "" },
-        { kind := .effect, who := "terminated estate", what := "treated as charitable trust until final distribution of assets", cond := ["considered terminated under § 1.641(b)-3(a)"], refs := [⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩], quote := "" },
-        { kind := .effect, who := "winding-up split-interest trust", what := "continues as split-interest trust until final net asset distribution", exc := ["considered terminated under § 1.641(b)-3(b)"], refs := [⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "" },
-        { kind := .effect, who := "terminated split-interest trust", what := "treated as charitable trust from termination until final distribution", cond := ["considered terminated under § 1.641(b)-3(b)"], refs := [⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "" },
-        { kind := .effect, who := "split-interest trust becoming charitable", what := "treated as split-interest trust during reasonable settlement period", refs := [⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "" },
-        { kind := .definition, who := "reasonable period of settlement", what := "period reasonably or actually required to perform settlement duties", quote := "" },
-        { kind := .exemption, who := "revocable or testamentary trust", what := "not charitable trust during reasonable settlement period upon death", refs := [⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩], quote := "" },
-        { kind := .effect, who := "revocable or testamentary trust", what := "considered charitable trust after reasonable period of settlement", refs := [⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩], quote := "" },
-        { kind := .exemption, who := "revocable trust holding assets", what := "not section 4947(a)(1) trust during reasonable settlement period", exc := ["section 4941 applies under § 53.4941(d)-1(b)(3)"], refs := [⟨UsLaw.Usc.T26.«s4941», "", none⟩, ⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩], quote := "" },
-        { kind := .effect, who := "trust for 170(c)(3) or (5)", what := "considered charitable trust and payments qualify under section 4942", refs := [⟨UsLaw.Usc.T26.«s170», "c/3", some 90⟩, ⟨UsLaw.Usc.T26.«s170», "c/5", some 94⟩, ⟨UsLaw.Usc.T26.«s4942», "", none⟩, ⟨UsLaw.Usc.T26.«s4945», "d/5", some 19⟩], quote := "" },
-        { kind := .effect, who := "section 509(a)(3) charitable trust", what := "treated as organized when first subject to section 4947(a)(1)", scope := "section 509(a)(3)(A)", refs := [⟨UsLaw.Usc.T26.«s509», "a/3/A", some 10⟩, ⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩], quote := "" },
-        { kind := .permission, who := "charitable trust", what := "may obtain recognition of section 509(a)(3) status by IRS ruling", refs := [⟨UsLaw.Usc.T26.«s509», "a/3", some 9⟩], quote := "" },
-        { kind := .definition, who := "split-interest trust", what := "nonexempt trust having noncharitable and charitable interests and deductions", refs := [⟨UsLaw.Usc.T26.«s170», "", none⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "" },
-        { kind := .effect, who := "split-interest trust", what := "subject to private foundation provisions as specified", refs := [⟨UsLaw.Usc.T26.«s507», "", none⟩, ⟨UsLaw.Usc.T26.«s508», "e", some 19⟩, ⟨UsLaw.Usc.T26.«s4941», "", none⟩, ⟨UsLaw.Usc.T26.«s4943», "", none⟩, ⟨UsLaw.Usc.T26.«s4944», "", none⟩, ⟨UsLaw.Usc.T26.«s4945», "", none⟩], quote := "" },
-        { kind := .effect, who := "newly created trust", what := "treated as having deductible amounts from date of creation", refs := [⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "" },
-        { kind := .exemption, who := "split-interest trust", what := "private foundation rules inapplicable to amounts payable to income beneficiaries", exc := ["deduction allowed under section 170(f)(2)(B), 2055(e)(2)(B), 2522(c)(2)(B)", "all interests deductible"], refs := [⟨UsLaw.Usc.T26.«s170», "f/2/B", some 197⟩, ⟨UsLaw.Usc.T26.«s2055», "e/2/B", some 13⟩, ⟨UsLaw.Usc.T26.«s2522», "c/2/B", some 15⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2/A", some 3⟩], quote := "" },
-        { kind := .exemption, who := "segregated asset", what := "private foundation rules inapplicable to segregated noncharitable assets and income", refs := [⟨UsLaw.Usc.T26.«s4947», "a/2/B", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4947-1», "ii/A", some 3⟩, rules := [{ kind := .effect, who := "amounts", what := "considered segregated if non-deduction assets separately accounted from deduction assets", refs := [⟨UsLaw.Usc.T26.«s4947», "a/3", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4947-1», "ii/B", some 4⟩, rules := [{ kind := .effect, who := "noncharitable segregated amount", what := "not subject to split-interest trust rules", cond := ["separate accounting allows treating trust as two separate trusts"], refs := [⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2/B", some 4⟩], quote := "" },
-        { kind := .effect, who := "segregated exclusively charitable amount", what := "treated as charitable trust under section 4947(a)(1)", refs := [⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2/B", some 4⟩], quote := "" },
-        { kind := .effect, who := "segregated mixed amount", what := "treated as split-interest trust under section 4947(a)(2)", refs := [⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2/B", some 4⟩], quote := "" },
-        { kind := .duty, who := "trust with segregated amounts", what := "must separately account for items and account to each beneficiary", refs := [⟨UsLaw.Usc.T26.«s4947», "a/2/B", some 4⟩], quote := "" },
-        { kind := .procedure, who := "trust", what := "must make separate accounting by regularly employed or reasonable method", refs := [⟨UsLaw.Usc.T26.«s4947», "a/2/B", some 4⟩], quote := "" },
-        { kind := .duty, who := "trust", what := "must keep permanent records relating to segregated amounts", refs := [⟨UsLaw.Usc.T26.«s4947», "a/2/B", some 4⟩], quote := "" },
-        { kind := .exemption, who := "pre-May 27, 1969 transfer", what := "private foundation provisions inapplicable to amounts transferred before May 27, 1969", refs := [⟨UsLaw.Usc.T26.«s4947», "a/2/C", some 5⟩], quote := "" },
-        { kind := .exemption, who := "pre-May 27, 1969 transfer", what := "pre-May 27, 1969 exemption applies only if later transfers separately accounted", cond := ["amounts transferred after May 26, 1969"], refs := [⟨UsLaw.Usc.T26.«s4947», "a/2/C", some 5⟩], quote := "" },
-        { kind := .effect, who := "pre-May 27, 1969 transfer", what := "includes certain testamentary transfers where testator died or executed will prior", refs := [⟨UsLaw.Usc.T26.«s4947», "a/2/C", some 5⟩], quote := "" },
-        { kind := .effect, who := "nonexempt trust", what := "section 4947(a)(2) applies to trusts with some unexpired charitable interests", refs := [⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "" },
-        { kind := .exemption, who := "estate", what := "not split-interest trust during estate administration or settlement period", exc := ["paragraph (c)(6)(ii) applies"], refs := [⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "" },
-        { kind := .effect, who := "testamentary split-interest trust", what := "considered split-interest trust as of decedent-grantor's date of death", exc := ["paragraph (c)(6)(iv) applies"], refs := [⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "" },
-        { kind := .effect, who := "terminated estate", what := "treated as split-interest or charitable trust until final charitable distribution", cond := ["considered terminated under § 1.641(b)-3(a)"], refs := [⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "" },
-        { kind := .exemption, who := "revocable trust becoming split-interest", what := "not split-interest trust during reasonable settlement period upon death", exc := ["section 4941 applies under § 53.4941(d)-1(b)(3)"], refs := [⟨UsLaw.Usc.T26.«s4941», "", none⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "" },
-        { kind := .effect, who := "revocable trust becoming split-interest", what := "considered split-interest trust after reasonable settlement period", refs := [⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "" },
-        { kind := .exemption, who := "revocable or testamentary winding-up trust", what := "not split-interest trust during reasonable settlement period upon death", refs := [⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "" },
-        { kind := .effect, who := "revocable or testamentary winding-up trust", what := "considered split-interest or charitable trust after reasonable settlement period", refs := [⟨UsLaw.Usc.T26.«s4947», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s53_4947_2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4947-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4947-2», "a", some 0⟩, rules := [{ kind := .effect, who := "value of the net assets", what := "limited to segregated amounts with deduction allowed", cond := ["amounts held in trust are segregated"], scope := "for purposes of section 507(c)(2) and (g)", quote := "value of the net assets for purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4947-2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4947-2», "b/i", some 2⟩, rules := [{ kind := .exemption, who := "split-interest trust described in section 4947(a)(2)", what := "sections 4943 and 4944 do not apply", cond := ["income interest devoted solely to 170(c)(2)(B) purposes", "deduction amounts not over 60 percent value"], refs := [⟨UsLaw.Cfr.T26.«s53.4947-2», "b", some 1⟩], quote := "section 4943 and 4944 do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4947-2», "b/ii", some 3⟩, rules := [{ kind := .exemption, who := "split-interest trust described in section 4947(a)(2)", what := "sections 4943 and 4944 do not apply", cond := ["deduction allowed for every remainder beneficiary", "amounts payable devoted solely to 170(c)(2)(B) purposes"], exc := ["income interests in trust have expired"], refs := [⟨UsLaw.Cfr.T26.«s53.4947-2», "b", some 1⟩], quote := "but not to any income beneficiary" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4947-2», "ii", some 4⟩, rules := [{ kind := .effect, who := "§§ 53.4947-1 and 53.4947-2", what := "take effect on January 1, 1970", exc := ["otherwise provided in regulations"], when := "January 1, 1970", refs := [⟨UsLaw.Cfr.T26.«s53.4947-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4947-2», "", none⟩], quote := "take effect on January 1, 1970" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s53_4948_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4948-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4948-1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "foreign organization", what := "4 percent tax imposed on gross investment income", exc := ["treaty exempts income under subparagraph (3)"], amt := "4 percent", quote := "tax equal to 4 percent of such" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4948-1», "a/2", some 2⟩, rules := [{ kind := .other, who := "person", what := "see section 1443(b) for withholding of tax", quote := "see section 1443(b) and the regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4948-1», "a/3", some 3⟩, rules := [{ kind := .effect, who := "gross investment income", what := "not taken into account in computing section 4948(a) tax", cond := ["treaty provides item shall be exempt"], refs := [⟨UsLaw.Cfr.T26.«s53.4948-1», "a/1", some 1⟩], quote := "not be taken into account by such" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4948-1», "b", some 4⟩, rules := [{ kind := .exemption, who := "foreign organization", what := "section 507, section 508, and Chapter 42 do not apply", cond := ["85 percent of support from foreign sources"], exc := ["section 4948"], quote := "shall not apply to any foreign organization" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4948-1», "c", some 5⟩, rules := [{ kind := .effect, who := "foreign private foundation", what := "not exempt from taxation under section 501(a)", cond := ["engaged in prohibited transaction after December 31, 1969"], when := "after December 31, 1969", refs := [⟨UsLaw.Cfr.T26.«s53.4948-1», "b", some 4⟩], quote := "shall not be exempt from taxation" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4948-1», "ii", some 6⟩, rules := [{ kind := .procedure, who := "Commissioner", what := "publish notice of prohibited transaction in Federal Register", when := "day foreign private foundation is notified", refs := [⟨UsLaw.Cfr.T26.«s53.4948-1», "c", some 5⟩], quote := "publish such notice in the Federal Register" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4948-1», "ii/1", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "no charitable deduction allowed for transfer to foundation", cond := ["made after notice published", "made in nonexempt taxable year"], refs := [⟨UsLaw.Cfr.T26.«s53.4948-1», "ii", some 6⟩, ⟨UsLaw.Cfr.T26.«s53.4948-1», "ii/2", some 8⟩], quote := "No gift, bequest, legacy, devise, or" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4948-1», "ii/2", some 8⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s53_4951_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4951-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4951-1», "a", some 0⟩, rules := [{ kind := .effect, who := "regulations and rulings", what := "apply to section 4951 where appropriate", refs := [⟨UsLaw.Usc.T26.«s4941», "", none⟩, ⟨UsLaw.Usc.T26.«s4946», "", none⟩, ⟨UsLaw.Usc.T26.«s4951», "", none⟩], quote := "apply to section 4951 where appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4951-1», "b", some 1⟩, rules := [{ kind := .effect, who := "transfer of personal property", what := "not sale or exchange unless subject to lien", exc := ["property is subject to mortgage or lien"], refs := [⟨UsLaw.Usc.T26.«s192», "", none⟩, ⟨UsLaw.Usc.T26.«s4951», "d/2/A", some 15⟩], quote := "does not constitute a sale or exchange" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4951-1», "c", some 2⟩, rules := [{ kind := .effect, who := "deposit with bank or credit union", what := "constitutes lending of money under section 4951(d)(1)(B)", cond := ["bank or credit union is disqualified person"], refs := [⟨UsLaw.Usc.T26.«s4951», "d/1/B", some 10⟩], quote := "constitutes a lending of money for purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4951-1», "d", some 3⟩, rules := [{ kind := .definition, who := "trustee", what := "person having powers or responsibilities similar to trustees", quote := "includes any person having powers or responsibilities" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4951-1», "e", some 4⟩, rules := [{ kind := .effect, who := "misallocated premium amount", what := "constitutes use of trust assets for disqualified person", cond := ["insurance company misallocates total premium to benefit disqualified person"], refs := [⟨UsLaw.Usc.T26.«s4951», "d/1/D", some 12⟩], quote := "constitutes a use of trust assets for" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4951-1», "f", some 5⟩, rules := [{ kind := .effect, who := "section 4951", what := "applies to acts after December 31, 1977", when := "after December 31, 1977", refs := [⟨UsLaw.Usc.T26.«s4951», "", none⟩], quote := "applies with respect to acts that occur" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s53_4952_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4952-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4952-1», "a", some 0⟩, rules := [{ kind := .effect, who := "regulations and rulings", what := "apply to section 4952 where appropriate", refs := [⟨UsLaw.Usc.T26.«s4945», "", none⟩, ⟨UsLaw.Usc.T26.«s4946», "", none⟩, ⟨UsLaw.Usc.T26.«s4952», "", none⟩], quote := "apply to section 4952 where appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4952-1», "b", some 1⟩, rules := [{ kind := .definition, who := "taxable expenditure", what := "includes investment not authorized under section 501(c)(21)(B)(ii)", refs := [⟨UsLaw.Usc.T26.«s4952», "d", some 7⟩], quote := "includes an investment that is not authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4952-1», "c", some 2⟩, rules := [{ kind := .effect, who := "section 4952", what := "applies to expenditures after December 31, 1977", when := "after December 31, 1977", refs := [⟨UsLaw.Usc.T26.«s4952», "", none⟩], quote := "applies with respect to expenditures made after" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s53_4955_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4955-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4955-1», "a", some 0⟩, rules := [{ kind := .effect, who := "excise taxes imposed by section 4955", what := "do not affect substantive standards for section 501(c)(3) exemption", refs := [⟨UsLaw.Usc.T26.«s4955», "", none⟩, ⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "excise taxes imposed by section 4955 do not affect" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4955-1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4955-1», "b/i", some 2⟩, rules := [{ kind := .effect, who := "excise tax under section 4955(a)(2)", what := "applies only if section 4955(a)(1) tax is imposed", refs := [⟨UsLaw.Usc.T26.«s4955», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4955», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4955-1», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4955-1», "b/iii", some 4⟩], quote := "A tax is imposed by section 4955(a)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4955-1», "b/ii", some 3⟩, rules := [{ kind := .effect, who := "excise tax under section 4955(a)(2)", what := "applies only if organization manager knows expenditure is political", refs := [⟨UsLaw.Usc.T26.«s4955», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4955-1», "b/i", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4955-1», "b/iii", some 4⟩], quote := "manager knows that the expenditure" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4955-1», "b/iii", some 4⟩, rules := [{ kind := .effect, who := "excise tax under section 4955(a)(2)", what := "applies only if manager agreement is willful and lacks reasonable cause", refs := [⟨UsLaw.Usc.T26.«s4955», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4955-1», "b/i", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4955-1», "b/ii", some 3⟩], quote := "agreement is willful and is not due to reasonable cause" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4955-1», "ii", some 5⟩, rules := [{ kind := .definition, who := "officer", what := "designated under constitutive documents or regularly exercising general authority", refs := [⟨UsLaw.Usc.T26.«s4955», "f/2/A", some 21⟩, ⟨UsLaw.Cfr.T26.«s53.4955-1», "ii/A", some 6⟩, ⟨UsLaw.Cfr.T26.«s53.4955-1», "ii/B", some 7⟩], quote := "person is an officer of an organization if" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4955-1», "ii/A", some 6⟩, rules := [{ kind := .definition, who := "officer", what := "specifically designated under constitutive documents of the foundation", refs := [⟨UsLaw.Usc.T26.«s4955», "f/2/A", some 21⟩], quote := "specifically so designated under the certificate" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4955-1», "ii/B", some 7⟩, rules := [{ kind := .definition, who := "officer", what := "regularly exercises general authority to make administrative or policy decisions", refs := [⟨UsLaw.Usc.T26.«s4955», "f/2/A", some 21⟩], quote := "regularly exercises general authority to make administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4955-1», "ii/C", some 8⟩, rules := [{ kind := .definition, who := "knowing", what := "manager has actual knowledge, awareness, and negligent failure or awareness", refs := [⟨UsLaw.Usc.T26.«s4955», "", none⟩], quote := "manager negligently fails to make reasonable attempts" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4955-1», "ii/C/1", some 9⟩, rules := [{ kind := .exemption, who := "initial tax under section 4955(a)", what := "not imposed, or abated or refunded", cond := ["expenditure not willful and flagrant", "expenditure was corrected"], refs := [⟨UsLaw.Usc.T26.«s4955», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.4955-1», "ii/C/2", some 10⟩], quote := "political expenditure was not willful and flagrant" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4955-1», "ii/C/2", some 10⟩, rules := [{ kind := .exemption, who := "initial tax under section 4955(a)", what := "not imposed, or abated or refunded", cond := ["expenditure corrected", "expenditure not willful and flagrant"], refs := [⟨UsLaw.Usc.T26.«s4955», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.4955-1», "ii/C/1", some 9⟩], quote := "political expenditure was corrected" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s53_4958_0 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4958-0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-0», "", none⟩, rules := [] }],
-    worded := [none] }
-
-noncomputable def c_s53_4958_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4958-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-1», "a", some 0⟩, rules := [{ kind := .penalty, who := "disqualified person", what := "liable for tax equal to 25 percent of excess benefit", refs := [⟨UsLaw.Usc.T26.«s4958», "a/1", some 1⟩], quote := "liable for payment of a section 4958(a)(1) excise" },
-        { kind := .penalty, who := "disqualified person", what := "liable for additional tax of 200 percent of benefit", cond := ["initial tax imposed", "transaction not corrected within taxable period"], refs := [⟨UsLaw.Usc.T26.«s4958», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4958», "f/5", some 49⟩, ⟨UsLaw.Usc.T26.«s4958», "f/6", some 52⟩, ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4958-7», "", none⟩], quote := "liable for an additional tax of 200 percent" },
-        { kind := .penalty, who := "organization manager", what := "liable for tax equal to 10 percent of excess benefit", cond := ["manager participates knowing it was such transaction"], exc := ["participation was not willful", "due to reasonable cause"], refs := [⟨UsLaw.Usc.T26.«s4958», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s4958», "f/2", some 41⟩, ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/B", some 5⟩], quote := "liable for payment of a section 4958(a)(2) excise" },
-        { kind := .effect, who := "organization manager", what := "may be liable for both section 4958(a) taxes", cond := ["manager also receives an excess benefit"], refs := [⟨UsLaw.Usc.T26.«s4958», "a", some 0⟩], quote := "manager may be liable for both taxes" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-1», "b", some 1⟩, rules := [{ kind := .definition, who := "excess benefit", what := "amount economic benefit provided exceeds value of consideration received", refs := [⟨UsLaw.Cfr.T26.«s53.4958-2», "", none⟩], quote := "excess benefit is the amount by which" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-1», "c", some 2⟩, rules := [{ kind := .penalty, who := "disqualified person", what := "liable for 25 percent tax on excess benefit transaction", refs := [⟨UsLaw.Usc.T26.«s4958», "a/1", some 1⟩], quote := "imposes a tax equal to 25 percent" },
-        { kind := .effect, who := "disqualified person", what := "jointly and severally liable for initial tax", cond := ["more than one disqualified person is liable"], refs := [⟨UsLaw.Usc.T26.«s4958», "a/1", some 1⟩], quote := "all such persons are jointly and severally liable" },
-        { kind := .penalty, who := "disqualified person", what := "liable for 200 percent tax on excess benefit", cond := ["initial tax imposed", "transaction not corrected within taxable period"], refs := [⟨UsLaw.Usc.T26.«s4958», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4958», "b", some 3⟩, ⟨UsLaw.Usc.T26.«s4958», "f/5", some 49⟩, ⟨UsLaw.Usc.T26.«s4958», "f/6", some 52⟩, ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4958-7», "", none⟩], quote := "imposes a tax equal to 200 percent" },
-        { kind := .effect, who := "disqualified person", what := "200-percent tax imposed only on unpaid portion", cond := ["disqualified person pays less than full correction amount"], quote := "imposed only on the unpaid portion" },
-        { kind := .effect, who := "disqualified person", what := "jointly and severally liable for additional tax", cond := ["more than one disqualified person is liable"], refs := [⟨UsLaw.Usc.T26.«s4958», "b", some 3⟩], quote := "jointly and severally liable for that tax" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii", some 3⟩, rules := [{ kind := .definition, who := "taxable period", what := "period beginning on transaction date and ending on earlier specified date", refs := [⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/A", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/B", some 5⟩], quote := "Taxable period means, with respect to" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/B", some 5⟩, rules := [{ kind := .effect, who := "taxable period", what := "ends on date tax imposed by section 4958(a)(1) is assessed", refs := [⟨UsLaw.Usc.T26.«s4958», "a/1", some 1⟩], quote := "date on which the tax imposed" },
-        { kind := .effect, who := "200-percent tax", what := "shall not be assessed, shall be abated, or credited", cond := ["excess benefit is corrected during 90-day correction period"], refs := [⟨UsLaw.Usc.T26.«s4958», "b", some 3⟩, ⟨UsLaw.Usc.T26.«s4961», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4962», "", none⟩, ⟨UsLaw.Usc.T26.«s4963», "e", some 9⟩, ⟨UsLaw.Usc.T26.«s6212», "", none⟩], quote := "200-percent tax imposed shall not be assessed" },
-        { kind := .penalty, who := "organization manager", what := "must pay 10 percent tax on excess benefit", cond := ["manager knowingly participated in excess benefit transaction"], exc := ["participation was not willful", "due to reasonable cause"], refs := [⟨UsLaw.Usc.T26.«s4958», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4958», "a/2", some 2⟩], quote := "Any organization manager who so participated" },
-        { kind := .definition, who := "organization manager", what := "officer, director, trustee, or individual with similar powers or responsibilities", quote := "organization manager is, with respect to" },
-        { kind := .definition, who := "officer", what := "person specifically designated or regularly exercising general administrative/policy decision authority", quote := "A person is an officer of an organization" },
-        { kind := .definition, who := "officer", what := "contractor acting solely as attorney, accountant, or investment manager/advisor excluded", quote := "contractor who acts solely in a capacity" },
-        { kind := .definition, who := "officer", what := "person having authority merely to recommend decisions excluded", quote := "authority merely to recommend particular administrative" },
-        { kind := .definition, who := "organization manager", what := "includes certain committee member or designee attempting rebuttable presumption", refs := [⟨UsLaw.Usc.T26.«s4958», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4958-6», "", none⟩], quote := "is an organization manager for purposes of" },
-        { kind := .definition, who := "participation", what := "includes silence or inaction under duty, and affirmative action", refs := [⟨UsLaw.Usc.T26.«s4958», "a/2", some 2⟩], quote := "participation includes silence or inaction" },
-        { kind := .exemption, who := "organization manager", what := "not considered to participate if opposing transaction consistently with responsibilities", refs := [⟨UsLaw.Usc.T26.«s4958», "a/2", some 2⟩], quote := "not considered to have participated in an excess" },
-        { kind := .definition, who := "knowingly", what := "manager has actual knowledge and is aware transaction may violate tax law", refs := [⟨UsLaw.Usc.T26.«s4958», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/C", some 6⟩], quote := "manager participates in a transaction knowingly only if" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/C", some 6⟩, rules := [{ kind := .definition, who := "knowingly", what := "manager negligently fails reasonable attempts or is aware of transaction", refs := [⟨UsLaw.Usc.T26.«s4958», "a/2", some 2⟩], quote := "Negligently fails to make reasonable attempts" },
-        { kind := .definition, who := "knowing", what := "does not mean having reason to know", refs := [⟨UsLaw.Usc.T26.«s4958», "a/2", some 2⟩], quote := "Knowing does not mean having reason to know" },
-        { kind := .effect, who := "evidence", what := "tending to show reason to know is relevant to actual knowledge", quote := "evidence tending to show that a manager" },
-        { kind := .exemption, who := "organization manager", what := "participation ordinarily not knowing if relying on reasoned written professional opinion", refs := [⟨UsLaw.Usc.T26.«s4958», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/C/1", some 7⟩, ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/C/2", some 8⟩, ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/C/3", some 9⟩, ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/C/4", some 10⟩], quote := "ordinarily not considered knowing within the meaning" },
-        { kind := .definition, who := "appropriate professionals", what := "limited to legal counsel, CPAs/accounting firms, and qualified independent valuation experts", refs := [⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/C/1", some 7⟩, ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/C/2", some 8⟩, ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/C/3", some 9⟩, ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/C/4", some 10⟩], quote := "appropriate professionals on whose written opinion an organization" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/C/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/C/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/C/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-1», "ii/C/4", some 10⟩, rules := [{ kind := .exemption, who := "organization manager", what := "participation ordinarily not knowing if rebuttable presumption requirements met", refs := [⟨UsLaw.Usc.T26.«s4958», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4958-6», "a", some 0⟩], quote := "ordinarily not considered knowing within the meaning of section 4958(a)(2), even though the transaction is subsequently held to be an excess benefit transaction, if" },
-        { kind := .definition, who := "willful", what := "voluntary, conscious, and intentional participation", refs := [⟨UsLaw.Usc.T26.«s4958», "a/2", some 2⟩], quote := "participation by an organization manager is willful" },
-        { kind := .exemption, who := "organization manager", what := "participation not willful if manager does not know transaction is excess benefit", refs := [⟨UsLaw.Usc.T26.«s4958», "a/2", some 2⟩], quote := "not willful if the manager does not know" },
-        { kind := .definition, who := "due to reasonable cause", what := "manager exercised responsibility with ordinary business care and prudence", refs := [⟨UsLaw.Usc.T26.«s4958», "a/2", some 2⟩], quote := "due to reasonable cause if the manager" },
-        { kind := .effect, who := "organization manager", what := "maximum aggregate tax collectible from managers for one transaction is $10,000", amt := "$10,000", refs := [⟨UsLaw.Usc.T26.«s4958», "a/2", some 2⟩], quote := "maximum aggregate amount of tax collectible under" },
-        { kind := .effect, who := "organization manager", what := "jointly and severally liable for section 4958(a)(2) taxes on transaction", refs := [⟨UsLaw.Usc.T26.«s4958», "a/2", some 2⟩], quote := "all such persons shall be jointly and" },
-        { kind := .procedure, who := "Commissioner", what := "bears burden of proof regarding knowing participation by organization manager", refs := [⟨UsLaw.Usc.T26.«s7454», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s301.7454-2», "", none⟩], quote := "Commissioner bears the burden of proof" },
-        { kind := .effect, who := "excess benefit transaction", what := "occurs on date disqualified person receives economic benefit for income tax", quote := "transaction occurs on the date on which" },
-        { kind := .effect, who := "excess benefit transaction", what := "deemed to occur on last day of taxable year or last payment", cond := ["series of payments over taxable year under single contract"], quote := "deemed to occur on the last day" },
-        { kind := .effect, who := "excess benefit transaction", what := "occurs on date benefit is vested", cond := ["benefit provided pursuant to qualified plan"], quote := "transaction occurs on the date the benefit" },
-        { kind := .effect, who := "excess benefit transaction", what := "occurs on date property or rights are not subject to forfeiture", cond := ["transfer of property or rights subject to risk of forfeiture"], exc := ["disqualified person elects under section 83(b)"], refs := [⟨UsLaw.Usc.T26.«s83», "b", some 3⟩], quote := "transaction occurs on the date the property" },
-        { kind := .effect, who := "excess benefit transaction", what := "deemed to occur on last day of taxable year of vesting", cond := ["benefits under deferred compensation plan vest during taxable year"], quote := "deemed to occur on the last day of such taxable year" },
-        { kind := .effect, who := "section 4958 taxes", what := "apply to transactions occurring on or after September 14, 1995", when := "on or after September 14, 1995", refs := [⟨UsLaw.Usc.T26.«s4958», "", none⟩], quote := "apply to transactions occurring on or after" },
-        { kind := .exemption, who := "section 4958 taxes", what := "do not apply to transaction pursuant to contract binding on September 13, 1995", refs := [⟨UsLaw.Usc.T26.«s4958», "", none⟩], quote := "do not apply to any transaction occurring" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s53_4958_2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4958-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-2», "a", some 0⟩, rules := [{ kind := .definition, who := "applicable tax-exempt organization", what := "organization described in 501(c)(3) or (4) and exempt under 501(a), including 5-year lookback", refs := [⟨UsLaw.Usc.T26.«s501», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s501», "c/4", some 10⟩], quote := "applicable tax-exempt organization is any organization" },
-        { kind := .exemption, who := "private foundation", what := "not an applicable tax-exempt organization for section 4958 purposes", refs := [⟨UsLaw.Usc.T26.«s4958», "", none⟩, ⟨UsLaw.Usc.T26.«s509», "a", some 0⟩], quote := "private foundation as defined in section 509(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-2», "ii", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-2», "ii/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-2», "ii/B", some 3⟩, rules := [{ kind := .exemption, who := "governmental unit or affiliate", what := "not an applicable tax-exempt organization if tax-exempt or relieved from filing return", refs := [⟨UsLaw.Usc.T26.«s4958», "", none⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s1.6033-2», "g/6", some 88⟩, ⟨UsLaw.Cfr.T26.«s53.4958-2», "ii/A", some 2⟩], quote := "governmental unit or an affiliate of a governmental" },
-        { kind := .definition, who := "organization described in section 501(c)(3)", what := "organization that provides section 508 notice or is specifically excluded", refs := [⟨UsLaw.Usc.T26.«s4958», "", none⟩, ⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s508», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4958-2», "ii/B/i", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4958-2», "ii/B/ii", some 5⟩], quote := "described in section 501(c)(3) for purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-2», "ii/B/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-2», "ii/B/ii", some 5⟩, rules := [{ kind := .definition, who := "organization described in section 501(c)(4)", what := "organization receiving recognition, applying, filing annual return, or holding itself out", refs := [⟨UsLaw.Usc.T26.«s4958», "", none⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s501», "c/4", some 10⟩], quote := "described in section 501(c)(4) for purposes" },
-        { kind := .effect, who := "organization", what := "not described in 501(c)(3) or (4) during period covered by final non-exempt determination", exc := ["determination based upon inurement or excess benefit transactions"], refs := [⟨UsLaw.Cfr.T26.«s53.4958-2», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s501», "c/4", some 10⟩, ⟨UsLaw.Cfr.T26.«s53.4958-2», "ii/B", some 3⟩], quote := "not described in paragraph (a)(3) or" },
-        { kind := .effect, who := "lookback period", what := "begins September 14, 1995 and ends on transaction date", cond := ["transaction occurred before September 14, 2000"], when := "before September 14, 2000", refs := [⟨UsLaw.Cfr.T26.«s53.4958-2», "a", some 0⟩], quote := "lookback period described in paragraph (a)(1)" },
-        { kind := .exemption, who := "foreign organization", what := "not described in section 501(c)(3) or (4) for section 4958", cond := ["receives substantially all support from outside United States"], refs := [⟨UsLaw.Usc.T26.«s4958», "", none⟩, ⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s501», "c/4", some 10⟩], quote := "not an organization described in section 501(c)(3)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s53_4958_3 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4958-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "a", some 0⟩, rules := [{ kind := .definition, who := "lookback period", what := "5-year period ending on date of the transaction", refs := [⟨UsLaw.Usc.T26.«s4958», "f/1", some 34⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "b", some 1⟩, rules := [{ kind := .effect, who := "member of the family", what := "disqualified person with respect to transaction with organization", refs := [⟨UsLaw.Cfr.T26.«s53.4958-3», "b/i", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/iii", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/iv", some 5⟩, ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/v", some 6⟩, ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/vi", some 7⟩, ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/vii", some 8⟩, ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/viii", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/i", some 2⟩, rules := [{ kind := .definition, who := "person's family", what := "spouse", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/ii", some 3⟩, rules := [{ kind := .definition, who := "person's family", what := "brothers or sisters by whole or half blood", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/iii", some 4⟩, rules := [{ kind := .definition, who := "person's family", what := "spouses of brothers or sisters", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/iv", some 5⟩, rules := [{ kind := .definition, who := "person's family", what := "ancestors", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/v", some 6⟩, rules := [{ kind := .definition, who := "person's family", what := "children, treating legally adopted child as by blood", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/vi", some 7⟩, rules := [{ kind := .definition, who := "person's family", what := "grandchildren", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/vii", some 8⟩, rules := [{ kind := .definition, who := "person's family", what := "great grandchildren", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/viii", some 9⟩, rules := [{ kind := .effect, who := "35-percent controlled entity", what := "disqualified person with respect to transaction with organization", refs := [⟨UsLaw.Cfr.T26.«s53.4958-3», "b/viii/A", some 10⟩, ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/viii/B", some 11⟩, ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/viii/C", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/viii/A", some 10⟩, rules := [{ kind := .definition, who := "35-percent controlled entity", what := "corporation with disqualified persons owning over 35% voting power", refs := [⟨UsLaw.Cfr.T26.«s53.4958-3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/viii/B", some 11⟩, rules := [{ kind := .definition, who := "35-percent controlled entity", what := "partnership with disqualified persons owning over 35% profits interest", refs := [⟨UsLaw.Cfr.T26.«s53.4958-3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "b/viii/C", some 12⟩, rules := [{ kind := .definition, who := "35-percent controlled entity", what := "trust or estate with disqualified persons owning over 35% beneficial interest", refs := [⟨UsLaw.Cfr.T26.«s53.4958-3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "ii", some 13⟩, rules := [{ kind := .effect, who := "indirect stockholdings or interests", what := "determined under section 267(c) with modified family rules", refs := [⟨UsLaw.Usc.T26.«s267», "c", some 26⟩, ⟨UsLaw.Usc.T26.«s4958», "f/4", some 48⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "ii/1", some 14⟩, rules := [{ kind := .effect, who := "voting member of governing body", what := "in position to exercise substantial influence over organization", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "ii/2", some 15⟩, rules := [{ kind := .effect, who := "president, CEO, or COO", what := "in position to exercise substantial influence over organization", exc := ["person demonstrates otherwise"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "ii/3", some 16⟩, rules := [{ kind := .effect, who := "treasurer or CFO", what := "in position to exercise substantial influence over organization", exc := ["person demonstrates otherwise"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "ii/4", some 17⟩, rules := [{ kind := .effect, who := "person with material financial interest in PSO", what := "in position to exercise substantial influence over hospital", cond := ["hospital participates in provider-sponsored organization"], refs := [⟨UsLaw.Usc.T42.«s1395w–25», "", none⟩, ⟨UsLaw.Usc.T26.«s501», "o", some 319⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "ii/4/i", some 18⟩, rules := [{ kind := .exemption, who := "employee", what := "deemed not in position to exercise substantial influence", cond := ["benefits below highly compensated employee amount", "not described in (b) or (c)", "not substantial contributor"], refs := [⟨UsLaw.Usc.T26.«s414», "q/1/B/i", some 242⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "ii/4/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "ii/4/iii", some 20⟩, rules := [{ kind := .effect, who := "employee", what := "deemed not in position to exercise substantial influence", cond := ["not described in paragraph (b) or (c)", "not substantial contributor to organization"], refs := [⟨UsLaw.Usc.T26.«s507», "d/2/A", some 22⟩], quote := "Is not a substantial contributor" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "ii/4/iv", some 21⟩, rules := [{ kind := .other, who := "facts and circumstances", what := "considered in determining substantial influence", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "ii/4/v", some 22⟩, rules := [{ kind := .effect, who := "person", what := "tends to show substantial influence over organization", cond := ["manages discrete segment or activity representing substantial portion"], quote := "manages a discrete segment or activity" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "ii/4/vi", some 23⟩, rules := [{ kind := .effect, who := "person", what := "tends to show substantial influence over organization", cond := ["owns controlling interest in disqualified person entity"], quote := "owns a controlling interest (measured by" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-3», "ii/4/vii", some 24⟩, rules := [{ kind := .procedure, who := "disqualified person determination", what := "made separately for each applicable tax-exempt organization", scope := "affiliated organizations", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s53_4958_4 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4958-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "a", some 0⟩, rules := [{ kind := .definition, who := "excess benefit transaction", what := "transaction where economic benefit exceeds consideration received", quote := "" },
-        { kind := .effect, who := "IRS", what := "treat indirect transaction as excess benefit transaction if direct transaction qualifies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii", some 1⟩, rules := [{ kind := .effect, who := "IRS", what := "treat controlled entity economic benefits as provided by applicable tax-exempt organization", refs := [⟨UsLaw.Usc.T26.«s4958», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/i", some 2⟩, rules := [{ kind := .definition, who := "control", what := "ownership of more than 50 percent of stock", scope := "stock corporation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/ii", some 3⟩, rules := [{ kind := .definition, who := "control", what := "ownership of more than 50 percent profits or capital interests", scope := "partnership", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iii", some 4⟩, rules := [{ kind := .definition, who := "control", what := "at least 50 percent directors or trustees are representatives or controlled", scope := "nonstock organization", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv", some 5⟩, rules := [{ kind := .definition, who := "control", what := "ownership of more than 50 percent of beneficial interest", scope := "any other entity", quote := "" },
-        { kind := .effect, who := "IRS", what := "apply section 318 constructive ownership principles to determine ownership", refs := [⟨UsLaw.Usc.T26.«s318», "", none⟩], quote := "" },
-        { kind := .definition, who := "intermediary", what := "any person participating in transaction with organization disqualified persons", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv/A", some 6⟩, rules := [{ kind := .effect, who := "IRS", what := "treat intermediary benefits as provided by organization if receipt conditions met", refs := [⟨UsLaw.Usc.T26.«s4958», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv/B", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv/B/1", some 8⟩, rules := [{ kind := .effect, who := "IRS", what := "treat intermediary benefits as provided by organization", cond := ["oral or written agreement to benefit disqualified person exists"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv/B/2", some 9⟩, rules := [{ kind := .effect, who := "IRS", what := "treat intermediary benefits as provided by organization", cond := ["intermediary lacks significant business or exempt purpose of own"], quote := "" },
-        { kind := .exemption, who := "person", what := "exempt fixed payment made pursuant to initial contract from section 4958", exc := ["person fails to substantially perform contract obligations"], refs := [⟨UsLaw.Usc.T26.«s4958», "", none⟩], quote := "" },
-        { kind := .definition, who := "fixed payment", what := "contract amount or fixed formula in exchange for services or property", quote := "" },
-        { kind := .effect, who := "IRS", what := "treat specified qualified plan and nondiscriminatory program payments as fixed payments", refs := [⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s127», "", none⟩, ⟨UsLaw.Usc.T26.«s137», "", none⟩, ⟨UsLaw.Usc.T26.«s9802», "", none⟩], quote := "" },
-        { kind := .definition, who := "initial contract", what := "binding written contract with person not disqualified immediately prior", refs := [⟨UsLaw.Usc.T26.«s4958», "f/1", some 34⟩, ⟨UsLaw.Cfr.T26.«s53.4958-3», "", none⟩], quote := "" },
-        { kind := .effect, who := "IRS", what := "treat terminable contract or materially changed contract as new contract", quote := "" },
-        { kind := .effect, who := "IRS", what := "evaluate non-fixed payment under section 4958 considering all exchanged consideration", refs := [⟨UsLaw.Usc.T26.«s4958», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv/B/2/i", some 10⟩, rules := [{ kind := .exemption, who := "disqualified person", what := "disregard section 132 nontaxable fringe benefits from section 4958", exc := ["liability insurance premium or reimbursement under (b)(1)(ii)(B)(2)"], refs := [⟨UsLaw.Usc.T26.«s132», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv/B/2/ii", some 11⟩, rules := [{ kind := .exemption, who := "disqualified person", what := "disregard accountable plan expense reimbursement payments from section 4958", refs := [⟨UsLaw.Cfr.T26.«s1.62-2», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv/B/2/iii", some 12⟩, rules := [{ kind := .exemption, who := "volunteer", what := "disregard public volunteer benefits from section 4958", amt := "<= $75 per year", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv/B/2/iv", some 13⟩, rules := [{ kind := .exemption, who := "disqualified person", what := "disregard member or donor benefits provided on non-disqualified parity", refs := [⟨UsLaw.Usc.T26.«s170», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv/B/2/v", some 14⟩, rules := [{ kind := .exemption, who := "disqualified person", what := "disregard benefits provided solely as charitable class beneficiary", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv/B/2/vi", some 15⟩, rules := [{ kind := .exemption, who := "governmental unit", what := "disregard benefit transfer to governmental unit for public purposes", refs := [⟨UsLaw.Usc.T26.«s170», "c/1", some 84⟩], quote := "" },
-        { kind := .exemption, who := "plan", what := "exempt payment under DOL ERISA individual prohibited transaction exemption", refs := [⟨UsLaw.Usc.T26.«s4958», "", none⟩], quote := "" },
-        { kind := .definition, who := "fair market value", what := "price property changes hands between willing informed uncompelled buyer and seller", quote := "" },
-        { kind := .definition, who := "reasonable compensation", what := "amount ordinarily paid for like services by like enterprises under like circumstances", refs := [⟨UsLaw.Usc.T26.«s162», "", none⟩], quote := "" },
-        { kind := .effect, who := "IRS", what := "include all compensatory economic benefits when determining reasonableness of compensation", refs := [⟨UsLaw.Usc.T26.«s132», "a/4", some 4⟩, ⟨UsLaw.Usc.T26.«s4958», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv/B/3", some 16⟩, rules := [{ kind := .effect, who := "IRS", what := "include all other compensatory benefits in compensation reasonableness valuation", refs := [⟨UsLaw.Usc.T26.«s132», "", none⟩, ⟨UsLaw.Cfr.T26.«s1.62-2», "c", some 4⟩, ⟨UsLaw.Usc.T26.«s7872», "e/1", some 42⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv/C", some 17⟩, rules := [{ kind := .effect, who := "IRS", what := "determine gross income inclusion without regard to section 4958 reasonableness", quote := "" },
-        { kind := .procedure, who := "IRS", what := "determine fixed payment reasonableness at contract date unless substantial non-performance occurs", quote := "" },
-        { kind := .effect, who := "IRS", what := "treat terminable contract or materially changed contract as new contract", quote := "" },
-        { kind := .prohibition, who := "IRS", what := "must not treat economic benefit as consideration for services without clear intent", exc := ["contemporaneous written substantiation provided"], quote := "" },
-        { kind := .prohibition, who := "IRS", what := "must not treat benefit obtained by theft or fraud as consideration", quote := "" },
-        { kind := .exemption, who := "applicable tax-exempt organization", what := "exempt from indicating intent for benefits excluded from disqualified person gross income", refs := [⟨UsLaw.Usc.T26.«s4958», "c/1/A", some 6⟩, ⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s127», "", none⟩, ⟨UsLaw.Usc.T26.«s137», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv/C/1", some 18⟩, rules := [{ kind := .effect, who := "applicable tax-exempt organization", what := "substantiates intent by reporting benefit on original or pre-examination amended return", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-4», "ii/iv/C/2", some 19⟩, rules := [{ kind := .effect, who := "applicable tax-exempt organization", what := "substantiates intent if recipient reports benefit on return prior to examination/notice", quote := "" },
-        { kind := .effect, who := "applicable tax-exempt organization", what := "treat as clearly indicating intent if failure to report is due to reasonable cause", refs := [⟨UsLaw.Cfr.T26.«s301.6724-1», "", none⟩], quote := "" },
-        { kind := .permission, who := "applicable tax-exempt organization", what := "demonstrate intent to treat benefit as compensation through other contemporaneous written evidence", refs := [⟨UsLaw.Cfr.T26.«s53.4958-6», "a/3", some 3⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s53_4958_6 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4958-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "a", some 0⟩, rules := [{ kind := .effect, who := "payments under compensation arrangement", what := "presumed reasonable", cond := ["conditions of (1)-(3) are satisfied"], refs := [⟨UsLaw.Cfr.T26.«s53.4958-6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4958-6», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4958-6», "a/3", some 3⟩], quote := "Payments under a compensation arrangement are presumed" },
-        { kind := .effect, who := "property transfer or right to use", what := "presumed to be at fair market value", cond := ["conditions of (1)-(3) are satisfied"], refs := [⟨UsLaw.Cfr.T26.«s53.4958-6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4958-6», "a/2", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4958-6», "a/3", some 3⟩], quote := "a transfer of property, or the right" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "a/1", some 1⟩, rules := [{ kind := .effect, who := "condition 1", what := "arrangement or transfer approved in advance by conflict-free authorized body", refs := [⟨UsLaw.Cfr.T26.«s53.4958-6», "ii", some 9⟩, ⟨UsLaw.Cfr.T26.«s53.4958-6», "c", some 5⟩], quote := "The compensation arrangement or the terms of" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "a/2", some 2⟩, rules := [{ kind := .effect, who := "condition 2", what := "authorized body obtained and relied upon appropriate comparability data", refs := [⟨UsLaw.Cfr.T26.«s53.4958-6», "ii", some 9⟩], quote := "The authorized body obtained and relied upon" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "a/3", some 3⟩, rules := [{ kind := .effect, who := "condition 3", what := "authorized body adequately documented basis concurrently with determination", refs := [⟨UsLaw.Cfr.T26.«s53.4958-6», "ii", some 9⟩], quote := "The authorized body adequately documented the basis" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "b", some 4⟩, rules := [{ kind := .power, who := "Internal Revenue Service", what := "rebut presumption by developing sufficient contrary evidence", cond := ["requirements of (a) are satisfied"], refs := [⟨UsLaw.Cfr.T26.«s53.4958-6», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.4958-6», "ii/E", some 14⟩], quote := "Internal Revenue Service may rebut the presumption" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "c/A", some 6⟩, rules := [{ kind := .definition, who := "authorized body", what := "governing body of the organization", quote := "The governing body (i.e., the board" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "c/B", some 7⟩, rules := [{ kind := .definition, who := "authorized body", what := "committee of governing body permitted to act under State law", quote := "A committee of the governing body, which" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "c/C", some 8⟩, rules := [{ kind := .definition, who := "authorized body", what := "other parties authorized under State law and governing body procedures", quote := "other parties authorized by the governing body" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "ii", some 9⟩, rules := [{ kind := .effect, who := "individual reviewing transaction", what := "not included on authorized body", cond := ["meets only to answer questions", "recuses and is not present during debate"], refs := [⟨UsLaw.Cfr.T26.«s53.4958-6», "a", some 0⟩], quote := "an individual is not included on the" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "ii/A", some 10⟩, rules := [{ kind := .effect, who := "member of authorized body", what := "conflict of interest absent", cond := ["not disqualified person benefitting and not family member"], refs := [⟨UsLaw.Usc.T26.«s4958», "f/4", some 48⟩], quote := "Is not a disqualified person participating in" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "ii/B", some 11⟩, rules := [{ kind := .effect, who := "member of authorized body", what := "conflict of interest absent", cond := ["not in employment relationship directed by benefitting disqualified person"], quote := "Is not in an employment relationship subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "ii/C", some 12⟩, rules := [{ kind := .effect, who := "member of authorized body", what := "conflict of interest absent", cond := ["does not receive compensation approved by benefitting disqualified person"], quote := "Does not receive compensation or other payments" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "ii/D", some 13⟩, rules := [{ kind := .effect, who := "member of authorized body", what := "conflict of interest absent", cond := ["has no material financial interest affected"], quote := "Has no material financial interest affected by" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "ii/E", some 14⟩, rules := [{ kind := .effect, who := "member of authorized body", what := "conflict of interest absent", cond := ["does not engage in reciprocal approval of economic benefits"], quote := "Does not approve a transaction providing economic" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "ii/E/i", some 15⟩, rules := [{ kind := .effect, who := "condition for presumption for capped non-fixed payment", what := "obtains comparability data indicating fixed payment represents reasonable compensation", quote := "the authorized body obtains appropriate comparability data" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "ii/E/ii", some 16⟩, rules := [{ kind := .effect, who := "condition for presumption for capped non-fixed payment", what := "maximum payable does not exceed comparability amount", refs := [⟨UsLaw.Cfr.T26.«s53.4958-6», "ii/E/i", some 15⟩], quote := "The maximum amount payable under the contract" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-6», "ii/E/iii", some 17⟩, rules := [{ kind := .effect, who := "condition for presumption for capped non-fixed payment", what := "other requirements under (a) are satisfied", refs := [⟨UsLaw.Cfr.T26.«s53.4958-6», "a", some 0⟩], quote := "The other requirements for the rebuttable presumption" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s53_4958_7 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4958-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-7», "a", some 0⟩, rules := [{ kind := .effect, who := "applicable tax-exempt organization", what := "excess benefit transaction is corrected by undoing benefit and protecting organization", quote := "An excess benefit transaction is corrected" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-7», "b", some 1⟩, rules := [{ kind := .procedure, who := "disqualified person", what := "pay correction amount in cash or cash equivalents", exc := ["paragraph (b)(3) or (4) applies"], refs := [⟨UsLaw.Cfr.T26.«s53.4958-7», "b/A", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4958-7», "b/B", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4958-7», "ii", some 4⟩], quote := "corrects an excess benefit only by making" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-7», "b/A", some 2⟩, rules := [{ kind := .effect, who := "disqualified person", what := "return of property payment treated as property fair market value on return", quote := "The fair market value of the property" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-7», "b/B", some 3⟩, rules := [{ kind := .effect, who := "disqualified person", what := "return of property payment treated as fair market value on transaction date", quote := "The fair market value of the property" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-7», "ii", some 4⟩, rules := [{ kind := .duty, who := "disqualified person", what := "pay difference in cash if returned property value is less", cond := ["property payment is less than correction amount"], quote := "the disqualified person must make an additional" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-7», "ii/i", some 5⟩, rules := [{ kind := .effect, who := "applicable tax-exempt organization", what := "organization must be continuous 60-month section 170(b)(1)(A) entity", refs := [⟨UsLaw.Usc.T26.«s170», "b/1/A", some 8⟩], quote := "The organization receiving the correction amount is" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-7», "ii/ii", some 6⟩, rules := [{ kind := .prohibition, who := "disqualified person", what := "not be disqualified person with respect to receiving organization", refs := [⟨UsLaw.Cfr.T26.«s53.4958-3», "", none⟩], quote := "The disqualified person is not also a" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-7», "ii/iii", some 7⟩, rules := [{ kind := .prohibition, who := "disqualified person", what := "not make or recommend grants or distributions by receiving organization", refs := [⟨UsLaw.Cfr.T26.«s53.4958-3», "b", some 1⟩], quote := "does not allow the disqualified person" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s53_4958_8 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4958-8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-8», "a", some 0⟩, rules := [{ kind := .effect, who := "substantive standards for tax exemption", what := "section 4958 does not affect substantive exemption standards under 501(c)(3) or (4)", refs := [⟨UsLaw.Usc.T26.«s4958», "", none⟩, ⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s501», "c/4", some 10⟩], quote := "Section 4958 does not affect the" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-8», "b", some 1⟩, rules := [{ kind := .procedure, who := "Commissioner", what := "church tax inquiry or examination uses section 7611 procedures", refs := [⟨UsLaw.Usc.T26.«s7611», "", none⟩], quote := "The procedures of section 7611 will" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4958-8», "c", some 2⟩, rules := [{ kind := .effect, who := "applicable tax-exempt organizations", what := "specific substantiation compliance does not relieve organization of other tax requirements", quote := "Compliance with the specific substantiation rules" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s53_4959_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4959-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4959-1», "a", some 0⟩, rules := [{ kind := .penalty, who := "hospital organization", what := "tax imposed for failure to meet section 501(r)(3) requirements", amt := "$50000 per facility per year", refs := [⟨UsLaw.Usc.T26.«s501», "r/3", some 393⟩], quote := "there is imposed on the hospital organization" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4959-1», "b", some 1⟩, rules := [{ kind := .effect, who := "hospital organization", what := "tax imposed despite correction and disclosure unless omission corrected under regulations", refs := [⟨UsLaw.Cfr.T26.«s1.501(r)-2», "b", some 10⟩, ⟨UsLaw.Cfr.T26.«s1.501(r)-2», "c", some 13⟩], quote := "a failure to meet the requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4959-1», "c", some 2⟩, rules := [{ kind := .effect, who := "hospital organization", what := "paragraph (a) applies on and after December 29, 2014", when := "on and after December 29, 2014", refs := [⟨UsLaw.Cfr.T26.«s53.4959-1», "a", some 0⟩], quote := "Paragraph (a) of this section applies" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s53_4960_0 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4960-0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-0», "", none⟩, rules := [{ kind := .other, who := "table of contents", what := "outlines topics covered in section 53.4960 regulations", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s53_4960_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4960-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "a", some 0⟩, rules := [{ kind := .other, who := "individual or entity", what := "definitions apply solely for purposes of section 4960", exc := ["specified otherwise"], quote := "apply solely for purposes of section 4960" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "b/i", some 2⟩, rules := [{ kind := .definition, who := "Applicable tax-exempt organization or ATEO", what := "organization exempt from taxation under section 501(a)", exc := ["provided in paragraph (b)(2) or (b)(3)"], refs := [⟨UsLaw.Usc.T26.«s501», "a", some 0⟩], quote := "exempt from taxation under section 501(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "b/ii", some 3⟩, rules := [{ kind := .definition, who := "Applicable tax-exempt organization or ATEO", what := "farmers' cooperative organization described in section 521(b)(1)", refs := [⟨UsLaw.Usc.T26.«s521», "b/1", some 2⟩], quote := "farmers' cooperative organization described in" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "b/iii", some 4⟩, rules := [{ kind := .definition, who := "Applicable tax-exempt organization or ATEO", what := "organization having income excluded from taxation under section 115(1)", refs := [⟨UsLaw.Usc.T26.«s115», "1", some 0⟩], quote := "income excluded from taxation under section 115(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "b/iv", some 5⟩, rules := [{ kind := .definition, who := "Applicable tax-exempt organization or ATEO", what := "political organization described in section 527(e)(1)", refs := [⟨UsLaw.Usc.T26.«s527», "e/1", some 20⟩], quote := "political organization described in section 527(e)(1)" },
-        { kind := .exemption, who := "section 4948(b) organization", what := "foreign organization described in section 4948(b) is not an ATEO", refs := [⟨UsLaw.Usc.T26.«s4948», "b", some 1⟩], quote := "is not an ATEO" },
-        { kind := .definition, who := "foreign organization", what := "organization not created or organized in US, State, DC, or possession", quote := "organization not created or organized in" },
-        { kind := .procedure, who := "organization", what := "status as section 4948(b) organization determined at taxable year end", refs := [⟨UsLaw.Usc.T26.«s4948», "b", some 1⟩], quote := "determined at the end of its taxable year" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "c", some 6⟩, rules := [{ kind := .definition, who := "Applicable year", what := "calendar year ending with or within the ATEO's taxable year", quote := "calendar year ending with or within" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "c/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "c/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "ii", some 9⟩, rules := [{ kind := .definition, who := "applicable year", what := "period from ATEO status date to calendar year end or termination", when := "taxable year in which ATEO first becomes ATEO", quote := "beginning on the date the ATEO first becomes" },
-        { kind := .effect, who := "ATEO", what := "has no applicable year for first taxable year", cond := ["initial taxable year ends before calendar year end"], quote := "there is no applicable year for the ATEO's" },
-        { kind := .definition, who := "applicable year", what := "period from initial ATEO date to December 31 or termination", when := "next taxable year after year with no applicable year", quote := "however, for the ATEO's next taxable year" },
-        { kind := .definition, who := "applicable year", what := "period from January 1 of termination calendar year to termination date", cond := ["termination on or before close of calendar year in taxable year"], quote := "starting January 1 of the calendar year of" },
-        { kind := .definition, who := "applicable year", what := "calendar year ending within taxable year and period to termination date", cond := ["termination after close of calendar year in taxable year"], quote := "both the calendar year ending within such taxable" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/d", some 14⟩, rules := [{ kind := .definition, who := "covered employee", what := "individual among five highest-compensated employees or covered for prior taxable year", refs := [⟨UsLaw.Usc.T26.«s4960», "", none⟩], quote := "covered employee means any individual who is" },
-        { kind := .effect, who := "individual", what := "is five highest-compensated employee if among top five by applicable year remuneration", quote := "among the five employees of the ATEO" },
-        { kind := .effect, who := "ATEO", what := "includes section 162(m) disallowed remuneration to determine top five employees", refs := [⟨UsLaw.Usc.T26.«s162», "m", some 94⟩], quote := "remuneration for which the deduction is disallowed" },
-        { kind := .effect, who := "ATEO", what := "identifies five highest-compensated employees on total remuneration from ATEO or related", quote := "identified on the basis of the total remuneration" },
-        { kind := .effect, who := "legally binding right", what := "vested remuneration right treated as remuneration paid at grant date", quote := "considered to be remuneration paid as of" },
-        { kind := .exemption, who := "employee", what := "disregarded for five highest-compensated employees if neither ATEO nor related paid remuneration", quote := "employee is disregarded for purposes of determining" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/d/1", some 15⟩, rules := [{ kind := .exemption, who := "individual", what := "disregarded from five highest-compensated employees under limited hours exception", cond := ["no remuneration paid by ATEO or related ATEO", "hours requirement met"], refs := [⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/d/2", some 16⟩], quote := "individual is disregarded for purposes of determining" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/d/2", some 16⟩, rules := [{ kind := .procedure, who := "ATEO", what := "may determine hours percentage based on days worked", quote := "may instead make this determination based on" },
-        { kind := .effect, who := "remuneration payment", what := "unreimbursed payment by related employer not considered paid by ATEO", refs := [⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/d/1", some 15⟩], quote := "not considered remuneration paid by the ATEO" },
-        { kind := .effect, who := "individual", what := "treated as meeting 10 percent hours threshold if working at most 100 hours", quote := "performed no more than 100 hours of service" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/d/3", some 17⟩, rules := [{ kind := .exemption, who := "individual", what := "disregarded from five highest-compensated employees under nonexempt funds exception", cond := ["remuneration requirement met", "hours requirement met", "related organizations requirement met"], quote := "disregarded for purposes of determining an ATEO's five highest-compensated" },
-        { kind := .effect, who := "remuneration payment", what := "unreimbursed payment by related employer not considered paid by ATEO", refs := [⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/d/3", some 17⟩], quote := "not treated as paid by the ATEO" },
-        { kind := .exemption, who := "individual", what := "disregarded from five highest-compensated employees under limited services exception", cond := ["remuneration requirement met", "related ATEO requirement met"], refs := [⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/d/3/A", some 18⟩, ⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/d/3/B", some 19⟩], quote := "individual is disregarded for purposes of determining" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/d/3/A", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/d/3/B", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/d/3/C", some 20⟩, rules := [{ kind := .definition, who := "employee", what := "employee as defined in section 3401(c) and regulations", refs := [⟨UsLaw.Usc.T26.«s3401», "c", some 42⟩], quote := "employee as defined in section 3401(c)" },
-        { kind := .exemption, who := "officer of corporation", what := "officer performing no or minor services without remuneration is not employee", quote := "not considered to be an employee of the" },
-        { kind := .exemption, who := "director of corporation", what := "director in capacity as such is not an employee", quote := "in the individual's capacity as such is not" },
-        { kind := .exemption, who := "trustee of trust", what := "trustee in capacity as such is not an employee", refs := [⟨UsLaw.Cfr.T26.«s301.7701-4», "a", some 0⟩], quote := "principles of paragraph (e)(2) of this section apply" },
-        { kind := .definition, who := "employer", what := "employer within meaning of section 3401(d) without regard to paragraphs (1)-(2)", refs := [⟨UsLaw.Usc.T26.«s3401», "d", some 43⟩], quote := "employer within the meaning of section 3401(d)" },
-        { kind := .effect, who := "employer", what := "person does not cease to be employer through payroll agent or common paymaster", refs := [⟨UsLaw.Usc.T26.«s3504», "", none⟩, ⟨UsLaw.Usc.T26.«s3121», "s", some 244⟩, ⟨UsLaw.Usc.T26.«s7705», "", none⟩], quote := "does not cease to be the employer through" },
-        { kind := .effect, who := "sole owner", what := "sole owner of disregarded entity treated as employer of entity's employees", refs := [⟨UsLaw.Cfr.T26.«s301.7701-3», "", none⟩], quote := "sole owner of the disregarded entity is treated" },
-        { kind := .definition, who := "Medical services", what := "direct licensed medical professional services for diagnosis, cure, mitigation, treatment, prevention", quote := "services directly performed by a licensed medical professional" },
-        { kind := .effect, who := "teaching and research services", what := "not medical services unless directly diagnosing, curing, mitigating, treating, or preventing", quote := "teaching and research services are not medical services" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/d/3/D", some 21⟩, rules := [{ kind := .definition, who := "Licensed medical professional", what := "individual licensed under state or local law to perform medical services", quote := "licensed under applicable state or local law to" },
-        { kind := .effect, who := "target ATEO", what := "target is predecessor of acquiror ATEO acquiring at least 80 percent assets", cond := ["covered employee commences service within 12 months of transaction"], quote := "target is a predecessor of the acquiror" },
-        { kind := .effect, who := "separate ATEO", what := "predecessor includes ATEO whose stock or assets acquired in reorganization", refs := [⟨UsLaw.Usc.T26.«s368», "a/1", some 1⟩], quote := "predecessor of an ATEO includes another separate" },
-        { kind := .effect, who := "ATEO", what := "restructured ATEO includes former ATEO changing organizational form or place", quote := "predecessor of the restructured ATEO" },
-        { kind := .effect, who := "organization", what := "predecessor of ATEO if becoming ATEO again by predecessor end date", quote := "organization is a predecessor of an ATEO if" },
-        { kind := .definition, who := "predecessor end date", what := "date 36 months following due date of Federal return for last ATEO year", refs := [⟨UsLaw.Usc.T26.«s6033», "", none⟩, ⟨UsLaw.Usc.T26.«s6011», "a", some 0⟩], quote := "predecessor end date is the date that is" },
-        { kind := .effect, who := "former ATEO", what := "treated as separate organization and not predecessor if re-qualifying after end date", quote := "treated as a separate organization that is not" },
-        { kind := .effect, who := "former ATEO", what := "is predecessor of successor ATEO through intervening entities qualifying under rules", quote := "former ATEO is a predecessor of the" },
-        { kind := .effect, who := "predecessor", what := "reference to predecessor includes predecessor of such predecessor", quote := "includes any predecessor or predecessors of such predecessor" },
-        { kind := .effect, who := "corporation", what := "treated as same corporation before and after section 336(e) or 338 election", refs := [⟨UsLaw.Usc.T26.«s336», "e", some 20⟩, ⟨UsLaw.Usc.T26.«s338», "", none⟩], quote := "treated as the same corporation both before and" },
-        { kind := .definition, who := "date that a transaction is treated as having occurred", what := "date on which all events necessary to complete transaction have occurred", quote := "date on which all events necessary to complete" },
-        { kind := .definition, who := "Related organization", what := "person or governmental entity meeting control, supported, supporting, or VEBA test", refs := [⟨UsLaw.Usc.T26.«s509», "f/3", some 41⟩, ⟨UsLaw.Usc.T26.«s509», "a/3", some 9⟩, ⟨UsLaw.Usc.T26.«s501», "c/9", some 19⟩], quote := "person or governmental entity, domestic or foreign, that" },
-        { kind := .effect, who := "person or governmental entity", what := "controls stock corporation if owning more than 50 percent stock", quote := "owns (by vote or value) more than" },
-        { kind := .effect, who := "person or governmental entity", what := "controls partnership if owning more than 50 percent profits or capital", quote := "owns more than 50 percent of the" },
-        { kind := .effect, who := "person or governmental entity", what := "controls trust if owning over 50 percent beneficial interests by value", quote := "owns more than 50 percent of the" },
-        { kind := .effect, who := "person or governmental entity", what := "controls nonstock organization if over 50 percent trustees/directors are representatives/controlled", quote := "controls a nonstock organization if more than" },
-        { kind := .effect, who := "person or governmental entity", what := "controls trustee or director if having power to remove and replace", quote := "power (either at will or at regular" },
-        { kind := .effect, who := "trustees, directors, officers, employees, or agents", what := "deemed representatives of person or governmental entity", exc := ["employee does not act as representative and reports such fact"], quote := "deemed representatives of the person or governmental" },
-        { kind := .effect, who := "organizations", what := "related if controlled by same group of one or more persons", quote := "related organization with respect to an ATEO if" },
-        { kind := .effect, who := "section 318 principles", what := "apply to determine ownership of corporate stock, partnership, or trust interests", refs := [⟨UsLaw.Usc.T26.«s318», "", none⟩], quote := "Section 318 (relating to constructive ownership of" },
-        { kind := .effect, who := "controlling person", what := "treated as owning percentage of nonstock organization's stock or interests", quote := "treated as owning a percentage of the stock" },
-        { kind := .effect, who := "nonstock organization", what := "treated as owning percentage of controlling person's stock or interests", quote := "nonstock organization is treated as owning a" },
-        { kind := .effect, who := "person or governmental entity", what := "controls second nonstock organization if multiplied representative/control percentage exceeds 50 percent", quote := "exceeds 50 percent. Similar principles apply" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-1», "ii/d/4", some 22⟩, rules := [{ kind := .effect, who := "individual", what := "control of nonstock organization or trustee/director attributed to family members", refs := [⟨UsLaw.Usc.T26.«s318», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s318», "a/5/B", some 21⟩], quote := "attributed to the members of the individual's family" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s53_4960_2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4960-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-2», "a", some 0⟩, rules := [{ kind := .definition, who := "remuneration", what := "wages under 3401(a) with specified inclusions and exclusions", scope := "section 4960", refs := [⟨UsLaw.Usc.T26.«s3401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s402A», "c", some 10⟩, ⟨UsLaw.Usc.T26.«s457», "f", some 104⟩, ⟨UsLaw.Usc.T26.«s7872», "c/1/B/i", some 16⟩, ⟨UsLaw.Usc.T26.«s7872», "c/3", some 26⟩], quote := "remuneration means any amount that is wages" },
-        { kind := .exemption, who := "director's fees", what := "corporate director fees excluded from remuneration under specified conditions", quote := "Director's fees paid by a corporation" },
-        { kind := .exemption, who := "pre-2018 amounts", what := "pre-2018 vested or paid amounts excluded from remuneration", refs := [⟨UsLaw.Cfr.T26.«s53.4960-2», "a", some 0⟩], quote := "Remuneration does not include any amount" },
-        { kind := .exemption, who := "medical services remuneration", what := "remuneration for medical services by licensed medical professional", refs := [⟨UsLaw.Cfr.T26.«s53.4960-2», "a", some 0⟩], quote := "Remuneration does not include the portion" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-2», "ii", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "allocate remuneration reasonably between medical and non-medical services", cond := ["employer pays covered employee for both services"], refs := [⟨UsLaw.Cfr.T26.«s53.4960-2», "a", some 0⟩], quote := "the employer must make a reasonable, good" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-2», "ii/A", some 2⟩, rules := [{ kind := .other, who := "taxpayer", what := "example illustrating allocation based on employment agreement", refs := [⟨UsLaw.Cfr.T26.«s53.4960-2», "ii", some 1⟩], quote := "Example 1 (Allocation based on employment" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-2», "ii/B", some 3⟩, rules := [{ kind := .other, who := "taxpayer", what := "example illustrating allocation based on billing records", refs := [⟨UsLaw.Cfr.T26.«s53.4960-2», "ii", some 1⟩], quote := "Example 2 (Allocation based on billing" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-2», "ii/B/1", some 4⟩, rules := [{ kind := .effect, who := "third-party payor remuneration", what := "third-party remuneration for employee treated as paid by employer", exc := ["provided in § 53.4960-1(d)(2)(ii) and (iii)"], quote := "is remuneration paid (or payable) by" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-2», "ii/B/2", some 5⟩, rules := [{ kind := .effect, who := "related organization remuneration", what := "related organization remuneration treated as paid by the ATEO", exc := ["provided in § 53.4960-1(d)(2)(ii) and (iii)"], refs := [⟨UsLaw.Usc.T26.«s4960», "c/4/A", some 15⟩], quote := "treated as remuneration paid (or payable)" },
-        { kind := .effect, who := "regular wage remuneration", what := "regular wage treated as paid when actually or constructively paid", quote := "regular wage within the meaning of § 31.3402(g)-1(a)(1)(ii)" },
-        { kind := .effect, who := "non-regular wage remuneration", what := "non-regular remuneration treated as paid on first vesting date", quote := "treated as paid on the first date" },
-        { kind := .definition, who := "vested remuneration", what := "remuneration not subject to substantial risk of forfeiture", refs := [⟨UsLaw.Usc.T26.«s457», "f/3/B", some 117⟩], quote := "Remuneration is vested if it is not" },
-        { kind := .effect, who := "net earnings on previously paid remuneration", what := "vested net earnings treated as paid at earlier of payment or year-end", refs := [⟨UsLaw.Cfr.T26.«s53.4960-2», "ii/B/3", some 6⟩], quote := "Net earnings on previously paid remuneration" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-2», "ii/B/3", some 6⟩, rules := [{ kind := .effect, who := "remuneration upon status change", what := "only remuneration during related status period is treated as paid by ATEO", cond := ["taxpayer becomes or ceases related organization status"], quote := "only the remuneration paid by the taxpayer" },
-        { kind := .effect, who := "remuneration treated as paid by employer", what := "sum of regular wages paid and present value of remuneration vested", quote := "For each applicable year, the amount" },
-        { kind := .procedure, who := "employer", what := "determine net earnings or losses per employee and aggregated per employer", quote := "" },
-        { kind := .definition, who := "previously paid remuneration", what := "present value of vested unpaid remuneration for covered employee", quote := "previously paid remuneration means, for each applicable" },
-        { kind := .definition, who := "earnings", what := "increase in vested present value of previously paid remuneration", quote := "Earnings means any increase in the vested" },
-        { kind := .definition, who := "losses", what := "decrease in vested present value of previously paid remuneration", quote := "Losses means any decrease in the vested" },
-        { kind := .definition, who := "net earnings", what := "excess of earnings over losses and carried forward net losses", quote := "Net earnings means, for each applicable" },
-        { kind := .definition, who := "net losses", what := "excess of losses and carryforwards over earnings for applicable year", quote := "Net losses means, for each applicable" },
-        { kind := .permission, who := "employer", what := "carry net losses forward to offset subsequent vested earnings", quote := "employer may carry net losses forward to" },
-        { kind := .effect, who := "pre-covered employee remuneration", what := "pre-coverage vested unpaid remuneration is treated as previously paid remuneration", refs := [⟨UsLaw.Cfr.T26.«s53.4960-2», "ii/B/2", some 5⟩], quote := "any remuneration that is vested but is" },
-        { kind := .prohibition, who := "employer", what := "must not carry forward net losses from pre-coverage applicable years", quote := "do not carry forward to subsequent applicable" },
-        { kind := .duty, who := "employer", what := "determine present value using reasonable actuarial assumptions", quote := "The employer must determine present value using" },
-        { kind := .prohibition, who := "employer", what := "must not discount present value for specified risks or contingencies", quote := "The present value may not be discounted" },
-        { kind := .permission, who := "employer", what := "treat scheduled payment within 90 days of vesting as present value", quote := "employer may treat the future amount that" },
-        { kind := .other, who := "taxpayer", what := "example illustrating account balance plan earnings and losses", quote := "Example 1 (Account balance plan)" },
-        { kind := .other, who := "taxpayer", what := "example illustrating nonaccount balance plan with earnings", quote := "Example 2 (Nonaccount balance plan with" },
-        { kind := .other, who := "taxpayer", what := "example illustrating payment within 90 days treated as present value", quote := "Example 3 (Treatment of amount payable" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-2», "ii/B/4", some 7⟩, rules := [{ kind := .other, who := "taxpayer", what := "example illustrating aggregation of remuneration from related organizations", quote := "Example 4 (Aggregation of remuneration from" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-2», "ii/B/5", some 8⟩, rules := [{ kind := .other, who := "taxpayer", what := "example illustrating treatment of regular wages spanning applicable years", quote := "Example 5 (Treatment of regular wages for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s53_4960_3 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4960-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "a", some 0⟩, rules := [{ kind := .definition, who := "parachute payment", what := "compensation contingent on separation reaching 3-times base amount", exc := ["refs a/i, a/ii, a/iii, a/iv"], refs := [⟨UsLaw.Cfr.T26.«s53.4960-3», "a/i", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4960-3», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4960-3», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4960-3», "a/iv", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4960-3», "d", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "a/i", some 1⟩, rules := [{ kind := .exemption, who := "contribution or distribution", what := "payment from or to specified retirement plans", refs := [⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s403», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s408», "k", some 140⟩, ⟨UsLaw.Usc.T26.«s408», "p", some 253⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "a/ii", some 2⟩, rules := [{ kind := .exemption, who := "payment", what := "payment under or to 403(b) or 457(b)", refs := [⟨UsLaw.Usc.T26.«s403», "b", some 12⟩, ⟨UsLaw.Usc.T26.«s457», "b", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "a/iii", some 3⟩, rules := [{ kind := .exemption, who := "payment", what := "payment to licensed medical professional for medical services", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "a/iv", some 4⟩, rules := [{ kind := .definition, who := "highly compensated employee", what := "individual determined under section 414(q) principles", refs := [⟨UsLaw.Usc.T26.«s414», "q", some 238⟩, ⟨UsLaw.Cfr.T26.«s1.414(q)-1T», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "b", some 5⟩, rules := [{ kind := .definition, who := "payment in the nature of compensation", what := "payment arising out of an employment relationship", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "c", some 6⟩, rules := [{ kind := .effect, who := "payment in nature of compensation", what := "deemed made when includible in gross income", refs := [⟨UsLaw.Usc.T26.«s83», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "d", some 7⟩, rules := [{ kind := .effect, who := "payment", what := "contingent if not made absent involuntary separation", refs := [⟨UsLaw.Usc.T26.«s457», "f/3/B", some 117⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "ii", some 8⟩, rules := [{ kind := .effect, who := "breach damages", what := "damages paid pursuant to employment agreement are contingent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "ii/A", some 9⟩, rules := [{ kind := .definition, who := "involuntary separation from employment", what := "termination due to employer's unilateral authority", refs := [⟨UsLaw.Usc.T26.«s457», "f/1/A", some 106⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "ii/B", some 10⟩, rules := [{ kind := .effect, who := "voluntary separation", what := "treated as involuntary upon material diminution of responsibility", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "ii/C", some 11⟩, rules := [{ kind := .effect, who := "voluntary separation", what := "treated as involuntary upon diminution of supervisor's authority", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "ii/D", some 12⟩, rules := [{ kind := .effect, who := "voluntary separation", what := "treated as involuntary upon material diminution of budget", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "ii/E", some 13⟩, rules := [{ kind := .effect, who := "voluntary separation", what := "treated as involuntary upon material change of location", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "ii/F", some 14⟩, rules := [{ kind := .effect, who := "voluntary separation", what := "treated as involuntary upon employer's material breach", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "ii/F/i", some 15⟩, rules := [{ kind := .effect, who := "covered employee", what := "payment exceeding 3-times base amount is parachute payment", amt := "$800,000, 3 x $200,000 = $600,000", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "ii/F/ii", some 16⟩, rules := [{ kind := .effect, who := "covered employee", what := "payment below 3-times base amount is not parachute", amt := "$580,000, $600,000", refs := [⟨UsLaw.Cfr.T26.«s53.4960-3», "ii/F/i", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-3», "ii/F/l", some 17⟩, rules := [{ kind := .definition, who := "base period", what := "5 most-recent taxable years ending before separation date", refs := [⟨UsLaw.Usc.T26.«s911», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s53_4960_4 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4960-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-4», "a", some 0⟩, rules := [{ kind := .duty, who := "taxpayer", what := "pay tax on excess remuneration and excess parachute payment", refs := [⟨UsLaw.Usc.T26.«s11», "", none⟩, ⟨UsLaw.Usc.T26.«s4960», "", none⟩], quote := "the taxpayer is liable for tax" },
-        { kind := .procedure, who := "taxpayer", what := "report and pay section 4960 excise tax", refs := [⟨UsLaw.Cfr.T26.«s53.6011-1», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.6071-1», "i", some 8⟩, ⟨UsLaw.Usc.T26.«s4960», "", none⟩], quote := "The excise tax imposed by section 4960" },
-        { kind := .effect, who := "section 4960 tax liability", what := "unaffected by arrangement between ATEO and related organization", refs := [⟨UsLaw.Usc.T26.«s4960», "", none⟩], quote := "is separate from, and unaffected by" },
-        { kind := .exemption, who := "section 4948(b) related organization", what := "exempt from excise tax imposed by section 4960", refs := [⟨UsLaw.Usc.T26.«s4948», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4960», "", none⟩], quote := "is not liable for the excise tax" },
-        { kind := .definition, who := "foreign organization", what := "organization not created or organized under United States law", refs := [⟨UsLaw.Usc.T26.«s4948», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4948-1», "", none⟩], quote := "A foreign organization is an organization" },
-        { kind := .duty, who := "ATEO and related organizations", what := "take into account remuneration paid by foreign related organization", refs := [⟨UsLaw.Usc.T26.«s4960», "", none⟩], quote := "must be taken into account by" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-4», "b", some 1⟩, rules := [{ kind := .definition, who := "excess remuneration", what := "remuneration paid to covered employee over $1 million", refs := [⟨UsLaw.Cfr.T26.«s53.4960-2», "", none⟩], quote := "Excess remuneration means the amount of remuneration" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-4», "ii", some 2⟩, rules := [{ kind := .exemption, who := "excess parachute payment", what := "excluded from excess remuneration", refs := [⟨UsLaw.Cfr.T26.«s53.4960-4», "ii", some 2⟩], quote := "Excess remuneration does not include any amount" },
-        { kind := .definition, who := "excess parachute payment", what := "excess of parachute payment over allocated base amount", quote := "Excess parachute payment means an amount equal" },
-        { kind := .duty, who := "employer", what := "pay tax on excess remuneration in applicable year", refs := [⟨UsLaw.Usc.T26.«s4960», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.4960-2», "", none⟩], quote := "an employer is liable for the tax" },
-        { kind := .effect, who := "employer", what := "liable only in capacity of greatest tax amount", cond := ["liability allocated from multiple ATEOs"], quote := "the employer is liable for the tax only" },
-        { kind := .effect, who := "employer", what := "calculate allocated liability avoiding duplication of excise tax", cond := ["liability allocated from short applicable year"], quote := "allocated in accordance with the principles" },
-        { kind := .power, who := "Commissioner", what := "provide guidance on short applicable year allocation", quote := "Commissioner may provide additional guidance" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-4», "ii/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-4», "ii/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-4», "ii/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-4», "ii/d", some 6⟩, rules := [{ kind := .effect, who := "excess parachute payments", what := "subject to tax only if made by/for ATEO", exc := ["paragraph (d)(3) applies"], quote := "only excess parachute payments made by" },
-        { kind := .duty, who := "taxpayer", what := "calculate excess parachute payment under proportional base amount", quote := "The amount of an excess parachute payment" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-4», "ii/d/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-4», "ii/d/B", some 8⟩, rules := [{ kind := .power, who := "Commissioner", what := "treat parachute payment as paid by ATEO", cond := ["structured primarily to avoid section 4960 liability"], refs := [⟨UsLaw.Usc.T26.«s4960», "d", some 38⟩], quote := "Commissioner may treat a parachute payment" },
-        { kind := .permission, who := "ATEO", what := "prepay excise tax on excess parachute payment", exc := ["un-ascertainable cash payment or health coverage"], refs := [⟨UsLaw.Cfr.T26.«s53.4960-4», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s1274», "d", some 44⟩, ⟨UsLaw.Usc.T26.«s11», "", none⟩], quote := "An ATEO may prepay the excise tax" },
-        { kind := .duty, who := "ATEO", what := "reapply 3-times-base-amount test if prior estimate was incorrect", refs := [⟨UsLaw.Cfr.T26.«s1.280G-1», "", none⟩], quote := "it must reapply the 3-times-base-amount test" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s53_4960_6 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4960-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-6», "a", some 0⟩, rules := [{ kind := .effect, who := "§§ 53.4960-0 through 53.4960-4", what := "apply to taxable years beginning after December 31 2021", when := "taxable years beginning after December 31 2021", refs := [⟨UsLaw.Cfr.T26.«s53.4960-0», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4960-4», "", none⟩], quote := "apply to taxable years beginning after" },
-        { kind := .permission, who := "taxpayers", what := "apply §§ 53.4960-0 through 53.4960-4 early", cond := ["applied in entirety and consistently"], when := "taxable years after 2017-12-31 and on/before 2021-12-31", refs := [⟨UsLaw.Cfr.T26.«s53.4960-0», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4960-4», "", none⟩], quote := "Taxpayers may choose to apply §§ 53.4960-0" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4960-6», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s53_4961_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4961-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4961-1», "", none⟩, rules := [{ kind := .prohibition, who := "IRS", what := "assess second tier tax", cond := ["taxable event is corrected during correction period"], refs := [⟨UsLaw.Cfr.T26.«s53.4963-1», "", none⟩], quote := "shall not be assessed" },
-        { kind := .duty, who := "IRS", what := "abate assessed second tier tax", cond := ["taxable event is corrected during correction period"], refs := [⟨UsLaw.Cfr.T26.«s53.4963-1», "", none⟩], quote := "it shall be abated" },
-        { kind := .duty, who := "IRS", what := "credit or refund collected second tier tax", cond := ["taxable event is corrected during correction period"], refs := [⟨UsLaw.Cfr.T26.«s53.4963-1», "", none⟩], quote := "shall be credited or refunded as an overpayment" },
-        { kind := .effect, who := "tax imposed", what := "includes interest additions to tax and additional amounts", refs := [⟨UsLaw.Cfr.T26.«s53.4963-1», "", none⟩], quote := "the tax imposed includes interest" }] }],
-    worded := [none] }
-
-noncomputable def c_s53_4961_2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4961-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4961-2», "a", some 0⟩, rules := [{ kind := .purpose, who := "court proceedings", what := "provide rules on suspended limitations and prohibited collection", quote := "Under section 4961 (b) and" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4961-2», "b", some 1⟩, rules := [{ kind := .definition, who := "initial proceeding", what := "Tax Court proceeding or refund proceeding before correction period ends", scope := "/us/cfr/t26/s53/subpart_K", refs := [⟨UsLaw.Usc.T26.«s6213», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s7422», "", none⟩], quote := "an initial proceeding means a proceeding" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4961-2», "c", some 2⟩, rules := [{ kind := .power, who := "court", what := "conduct supplemental proceeding to determine whether taxable event was corrected", cond := ["initial determination of liability became final"], when := "day after determination until 90 days after correction", refs := [⟨UsLaw.Cfr.T26.«s53.4961-2», "b", some 1⟩], quote := "shall have jurisdiction to conduct" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4961-2», "d", some 3⟩, rules := [{ kind := .effect, who := "deficiency in second tier tax", what := "apply assessment restriction rules until Tax Court decision is final", cond := ["supplemental proceeding is commenced in Tax Court"], refs := [⟨UsLaw.Usc.T26.«s4961», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4961-2», "c", some 2⟩, ⟨UsLaw.Usc.T26.«s6213», "a", some 0⟩], quote := "apply with respect to a deficiency" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4961-2», "e", some 4⟩, rules := [{ kind := .prohibition, who := "IRS", what := "levy or court proceeding for collection of second tier tax", exc := ["collection in jeopardy", "claim for refund not timely filed"], when := "during collection prohibition period", refs := [⟨UsLaw.Usc.T26.«s6502», "", none⟩, ⟨UsLaw.Usc.T26.«s7421», "a", some 0⟩], quote := "No levy or proceeding in court" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4961-2», "e/i", some 5⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "pay full amount of first tier tax", when := "no later than 90 days after assessment", quote := "Pays the full amount of first tier" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4961-2», "e/ii", some 6⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "file claim for refund of amount paid", when := "no later than 90 days after assessment", quote := "Files a claim for refund of the" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4961-2», "i", some 7⟩, rules := [{ kind := .effect, who := "collection prohibition period", what := "ends on day refund proceeding decision becomes final", cond := ["refund proceeding commenced within 90 days of denial"], refs := [⟨UsLaw.Cfr.T26.«s53.4961-2», "c", some 2⟩], quote := "The day a decision in a" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4961-2», "ii", some 8⟩, rules := [{ kind := .effect, who := "collection prohibition period", what := "ends on 90th day after claim denial or assessment", refs := [⟨UsLaw.Usc.T26.«s7481», "", none⟩, ⟨UsLaw.Cfr.T26.«s301.7422-1», "", none⟩], quote := "The 90th day after the claim" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s53_4963_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4963-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "a", some 0⟩, rules := [{ kind := .definition, who := "first tier tax", what := "tax imposed by listed section subsections (a)", scope := "/us/cfr/t26/s53/subpart_K", refs := [⟨UsLaw.Usc.T26.«s4941», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4942», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4943», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4944», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4945», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4951», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4952», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4955», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4958», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4966», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4967», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4971», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4975», "a", some 0⟩], quote := "the term first tier tax means" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "b", some 1⟩, rules := [{ kind := .definition, who := "second tier tax", what := "tax imposed by listed section subsections (b)", scope := "/us/cfr/t26/s53/subpart_K", refs := [⟨UsLaw.Usc.T26.«s4941», "b", some 3⟩, ⟨UsLaw.Usc.T26.«s4942», "b", some 7⟩, ⟨UsLaw.Usc.T26.«s4943», "b", some 5⟩, ⟨UsLaw.Usc.T26.«s4944», "b", some 3⟩, ⟨UsLaw.Usc.T26.«s4945», "b", some 3⟩, ⟨UsLaw.Usc.T26.«s4951», "b", some 3⟩, ⟨UsLaw.Usc.T26.«s4952», "b", some 3⟩, ⟨UsLaw.Usc.T26.«s4955», "b", some 3⟩, ⟨UsLaw.Usc.T26.«s4958», "b", some 3⟩, ⟨UsLaw.Usc.T26.«s4971», "b", some 4⟩, ⟨UsLaw.Usc.T26.«s4975», "b", some 1⟩], quote := "the term second tier tax means" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "c", some 2⟩, rules := [{ kind := .definition, who := "taxable event", what := "act or failure giving rise to liability under listed sections", scope := "/us/cfr/t26/s53/subpart_K", refs := [⟨UsLaw.Usc.T26.«s4941», "", none⟩, ⟨UsLaw.Usc.T26.«s4942», "", none⟩, ⟨UsLaw.Usc.T26.«s4943», "", none⟩, ⟨UsLaw.Usc.T26.«s4944», "", none⟩, ⟨UsLaw.Usc.T26.«s4945», "", none⟩, ⟨UsLaw.Usc.T26.«s4951», "", none⟩, ⟨UsLaw.Usc.T26.«s4952», "", none⟩, ⟨UsLaw.Usc.T26.«s4955», "", none⟩, ⟨UsLaw.Usc.T26.«s4958», "", none⟩, ⟨UsLaw.Usc.T26.«s4966», "", none⟩, ⟨UsLaw.Usc.T26.«s4967», "", none⟩, ⟨UsLaw.Usc.T26.«s4971», "", none⟩, ⟨UsLaw.Usc.T26.«s4975», "", none⟩], quote := "the term taxable event means any" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "d", some 3⟩, rules := [{ kind := .definition, who := "correct", what := "meaning under imposing section or regulations thereunder", exc := ["special rules of paragraph apply"], scope := "/us/cfr/t26/s53/subpart_K", quote := "the term correct has the same" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "d/i", some 4⟩, rules := [{ kind := .definition, who := "correct", what := "reducing the amount of undistributed income to zero", cond := ["tax imposed by section 4942(b)"], refs := [⟨UsLaw.Usc.T26.«s4942», "b", some 7⟩], quote := "reducing the amount of the undistributed" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "d/ii", some 5⟩, rules := [{ kind := .definition, who := "correct", what := "reducing the amount of excess business holdings to zero", cond := ["tax imposed by section 4943(b)"], refs := [⟨UsLaw.Usc.T26.«s4943», "b", some 5⟩], quote := "reducing the amount of the excess" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "d/iii", some 6⟩, rules := [{ kind := .definition, who := "correct", what := "removing the investment from jeopardy", cond := ["tax imposed by section 4944(b)"], refs := [⟨UsLaw.Usc.T26.«s4944», "b", some 3⟩], quote := "removing the investment from jeopardy" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "e", some 7⟩, rules := [{ kind := .power, who := "Commissioner", what := "extend correction period by period determined reasonable and necessary", exc := ["Tax Court petition filed under 6213(a)"], refs := [⟨UsLaw.Usc.T26.«s6212», "", none⟩, ⟨UsLaw.Usc.T26.«s6213», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4975», "", none⟩], quote := "may be extended by any period" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "e/i", some 8⟩, rules := [{ kind := .other, who := "Commissioner", what := "evaluate good faith correction efforts when deciding extension", refs := [⟨UsLaw.Usc.T26.«s4975», "", none⟩, ⟨UsLaw.Usc.T26.«s6104», "c/2", some 24⟩], quote := "actively seeking in good faith to" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "e/ii", some 9⟩, rules := [{ kind := .other, who := "Commissioner", what := "evaluate whether corrective action reasonably expected during unextended period", quote := "Adequate corrective action cannot reasonably be" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "e/iii", some 10⟩, rules := [{ kind := .other, who := "Commissioner", what := "evaluate whether Secretary of Labor requests extension", cond := ["tax imposed by section 4975"], refs := [⟨UsLaw.Usc.T26.«s4975», "", none⟩], quote := "the Secretary of Labor requests the" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "e/iv", some 11⟩, rules := [{ kind := .other, who := "Commissioner", what := "extend correction period for unexpected payment of first tier tax", quote := "isolated occurrence so that it appears" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "i", some 12⟩, rules := [{ kind := .duty, who := "Commissioner", what := "extend correction period to 90 days after first tier payment", cond := ["later than last day of unextended correction period"], quote := "Ninety days after the payment of" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "ii", some 13⟩, rules := [{ kind := .duty, who := "Commissioner", what := "extend correction period to last day without regard to paragraph", cond := ["later than 90 days after first tier payment"], refs := [⟨UsLaw.Usc.T26.«s7422», "g", some 8⟩, ⟨UsLaw.Usc.T26.«s4961», "b", some 1⟩], quote := "The last day of the correction" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "ii/i", some 14⟩, rules := [{ kind := .effect, who := "taxable event under section 4942", what := "treated as occurring on first day of taxable year", refs := [⟨UsLaw.Usc.T26.«s4942», "", none⟩], quote := "on the first day of the" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "ii/ii", some 15⟩, rules := [{ kind := .effect, who := "taxable event under section 4943", what := "treated as occurring on first day of excess holdings", refs := [⟨UsLaw.Usc.T26.«s4943», "", none⟩], quote := "on the first day on which" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "ii/iii", some 16⟩, rules := [{ kind := .effect, who := "taxable event under section 4971", what := "treated as occurring on last day of plan year", refs := [⟨UsLaw.Usc.T26.«s4971», "", none⟩], quote := "on the last day of the" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4963-1», "ii/iv", some 17⟩, rules := [{ kind := .effect, who := "taxable event", what := "treated as occurring on date on which event occurred", when := "in all other cases", quote := "In all other cases, the date" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s53_4965_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4965-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-1», "a", some 0⟩, rules := [{ kind := .effect, who := "tax-exempt entity", what := "entity-level excise tax imposed on net income or proceeds", refs := [⟨UsLaw.Usc.T26.«s4965», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4965», "e", some 32⟩, ⟨UsLaw.Cfr.T26.«s53.4965-2», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4965-3», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4965-4», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4965-6», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4965-7», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.4965-8», "", none⟩], quote := "Section 4965(a)(1) imposes an entity-level" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-1», "b", some 1⟩, rules := [{ kind := .effect, who := "entity manager", what := "manager-level excise tax imposed", refs := [⟨UsLaw.Usc.T26.«s4965», "a/2", some 4⟩, ⟨UsLaw.Usc.T26.«s4965», "d", some 27⟩, ⟨UsLaw.Cfr.T26.«s53.4965-5», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4965-6», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4965-7», "b", some 7⟩], quote := "Section 4965(a)(2) imposes a manager-level" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-1», "c", some 2⟩, rules := [] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s53_4965_2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4965-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "a", some 0⟩, rules := [{ kind := .definition, who := "tax-exempt entity", what := "non-plan entities and plan entities described in section 4965(c)", refs := [⟨UsLaw.Usc.T26.«s4965», "c", some 18⟩, ⟨UsLaw.Usc.T26.«s501», "c", some 2⟩, ⟨UsLaw.Usc.T26.«s501», "d", some 218⟩, ⟨UsLaw.Usc.T26.«s170», "c", some 83⟩, ⟨UsLaw.Usc.T26.«s7701», "a/40", some 92⟩, ⟨UsLaw.Usc.T26.«s4979», "e", some 6⟩, ⟨UsLaw.Usc.T26.«s529», "", none⟩, ⟨UsLaw.Usc.T26.«s457», "b", some 6⟩, ⟨UsLaw.Usc.T26.«s4973», "a", some 0⟩], quote := "the term “tax-exempt entity” refers to" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "b/1", some 2⟩, rules := [{ kind := .definition, who := "non-plan entity", what := "entities described in section 501(c)", refs := [⟨UsLaw.Usc.T26.«s501», "c", some 2⟩], quote := "Entities described in section 501(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "b/2", some 3⟩, rules := [{ kind := .definition, who := "non-plan entity", what := "religious or apostolic associations or corporations under 501(d)", refs := [⟨UsLaw.Usc.T26.«s501», "d", some 218⟩], quote := "Religious or apostolic associations or corporations" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "b/3", some 4⟩, rules := [{ kind := .definition, who := "non-plan entity", what := "entities described in section 170(c) other than United States", refs := [⟨UsLaw.Usc.T26.«s170», "c", some 83⟩], quote := "Entities described in section 170(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "b/4", some 5⟩, rules := [{ kind := .definition, who := "non-plan entity", what := "Indian tribal governments under section 7701(a)(40)", refs := [⟨UsLaw.Usc.T26.«s7701», "a/40", some 92⟩], quote := "Indian tribal governments within the meaning" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c/1", some 7⟩, rules := [{ kind := .definition, who := "plan entity", what := "entities described in section 4979(e)(1)", refs := [⟨UsLaw.Usc.T26.«s4979», "e/1", some 7⟩, ⟨UsLaw.Usc.T26.«s401», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s401», "k", some 387⟩], quote := "Entities described in section 4979(e)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c/2", some 8⟩, rules := [{ kind := .definition, who := "plan entity", what := "annuity plans described in section 403(a)", refs := [⟨UsLaw.Usc.T26.«s4979», "e/2", some 8⟩, ⟨UsLaw.Usc.T26.«s403», "a", some 0⟩], quote := "Entities described in section 4979(e)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c/3", some 9⟩, rules := [{ kind := .definition, who := "plan entity", what := "annuity contracts described in section 403(b)", refs := [⟨UsLaw.Usc.T26.«s4979», "e/3", some 9⟩, ⟨UsLaw.Usc.T26.«s403», "b", some 12⟩], quote := "Entities described in section 4979(e)(3)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c/4", some 10⟩, rules := [{ kind := .definition, who := "plan entity", what := "qualified tuition programs described in section 529", refs := [⟨UsLaw.Usc.T26.«s529», "", none⟩], quote := "Qualified tuition programs described in section" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c/5", some 11⟩, rules := [{ kind := .definition, who := "plan entity", what := "eligible governmental deferred compensation plans under 457(b)", refs := [⟨UsLaw.Usc.T26.«s457», "b", some 6⟩, ⟨UsLaw.Usc.T26.«s457», "e/1/A", some 43⟩], quote := "Eligible deferred compensation plans under section" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c/6", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c/6/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c/6/i/A", some 14⟩, rules := [{ kind := .definition, who := "plan entity", what := "simplified employee pensions under section 408(k)", refs := [⟨UsLaw.Usc.T26.«s408», "k", some 140⟩, ⟨UsLaw.Usc.T26.«s4973», "a", some 0⟩], quote := "Simplified employee pensions (SEPs) under section" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c/6/i/B", some 15⟩, rules := [{ kind := .definition, who := "plan entity", what := "simple individual retirement accounts under section 408(p)", refs := [⟨UsLaw.Usc.T26.«s408», "p", some 253⟩, ⟨UsLaw.Usc.T26.«s4973», "a", some 0⟩], quote := "Simple individual retirement accounts (SIMPLEs) under" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c/6/i/C", some 16⟩, rules := [{ kind := .definition, who := "plan entity", what := "deemed individual retirement accounts or annuities under 408(q)", refs := [⟨UsLaw.Usc.T26.«s408», "q", some 346⟩, ⟨UsLaw.Usc.T26.«s4973», "a", some 0⟩], quote := "Deemed individual retirement accounts or annuities" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c/6/i/D", some 17⟩, rules := [{ kind := .definition, who := "plan entity", what := "Roth IRAs under section 408A", refs := [⟨UsLaw.Usc.T26.«s408A», "", none⟩, ⟨UsLaw.Usc.T26.«s4973», "a", some 0⟩], quote := "Roth IRAs under section 408A" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c/6/ii", some 18⟩, rules := [{ kind := .definition, who := "plan entity", what := "Archer Medical Savings Accounts under section 220(d)", refs := [⟨UsLaw.Usc.T26.«s220», "d", some 64⟩, ⟨UsLaw.Usc.T26.«s4973», "a", some 0⟩], quote := "Arrangements described in section 220(d)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c/6/iii", some 19⟩, rules := [{ kind := .definition, who := "plan entity", what := "custodial accounts treated as annuity contracts under 403(b)(7)", refs := [⟨UsLaw.Usc.T26.«s403», "b/7", some 31⟩, ⟨UsLaw.Usc.T26.«s4973», "a", some 0⟩], quote := "Arrangements described in section 403(b)(7)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c/6/iv", some 20⟩, rules := [{ kind := .definition, who := "plan entity", what := "Coverdell education savings accounts under section 530", refs := [⟨UsLaw.Usc.T26.«s530», "", none⟩, ⟨UsLaw.Usc.T26.«s4973», "a", some 0⟩], quote := "Arrangements described in section 530" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "c/6/v", some 21⟩, rules := [{ kind := .definition, who := "plan entity", what := "health savings accounts under section 223(d)", refs := [⟨UsLaw.Usc.T26.«s223», "d", some 87⟩, ⟨UsLaw.Usc.T26.«s4973», "a", some 0⟩], quote := "Arrangements described in section 223(d)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-2», "d", some 22⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s53_4965_3 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4965-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-3», "a/1", some 1⟩, rules := [{ kind := .definition, who := "prohibited tax shelter transaction", what := "listed transactions within section 6707A(c)(2) including subsequently listed transactions", refs := [⟨UsLaw.Usc.T26.«s4965», "e", some 32⟩, ⟨UsLaw.Usc.T26.«s6707A», "c/2", some 9⟩, ⟨UsLaw.Cfr.T26.«s53.4965-3», "b", some 5⟩], quote := "Listed transactions within the meaning of" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-3», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-3», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "prohibited reportable transaction", what := "confidential transactions described in § 1.6011-4(b)(3)", refs := [⟨UsLaw.Usc.T26.«s6707A», "c/1", some 8⟩], quote := "Confidential transactions, as described in §" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-3», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "prohibited reportable transaction", what := "transactions with contractual protection described in § 1.6011-4(b)(4)", refs := [⟨UsLaw.Usc.T26.«s6707A», "c/1", some 8⟩], quote := "Transactions with contractual protection, as described" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-3», "b", some 5⟩, rules := [{ kind := .definition, who := "subsequently listed transaction", what := "transaction identified as listed after entity entered and not prohibited", refs := [⟨UsLaw.Usc.T26.«s4965», "e/1/C", some 38⟩, ⟨UsLaw.Cfr.T26.«s53.4965-3», "a/2", some 2⟩], quote := "A subsequently listed transaction for purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-3», "c", some 6⟩, rules := [{ kind := .effect, who := "listed or prohibited reportable transaction", what := "determined under law applicable to section 6707A(c)(1) and (c)(2)", refs := [⟨UsLaw.Usc.T26.«s4965», "", none⟩, ⟨UsLaw.Usc.T26.«s6707A», "c/1", some 8⟩, ⟨UsLaw.Usc.T26.«s6707A», "c/2", some 9⟩], quote := "The determination of whether a transaction" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-3», "d", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s53_4965_4 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4965-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-4», "a/1", some 1⟩, rules := [{ kind := .definition, who := "party to a prohibited tax shelter transaction", what := "tax-exempt entity facilitating transaction by reason of tax status", refs := [⟨UsLaw.Usc.T26.«s4965», "", none⟩, ⟨UsLaw.Usc.T26.«s6033», "a/2", some 2⟩], quote := "Facilitates a prohibited tax shelter transaction" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-4», "a/2", some 2⟩, rules := [{ kind := .definition, who := "party to a prohibited tax shelter transaction", what := "tax-exempt entity identified in published guidance as party", refs := [⟨UsLaw.Usc.T26.«s4965», "", none⟩, ⟨UsLaw.Usc.T26.«s6033», "a/2", some 2⟩], quote := "Is identified in published guidance, by" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-4», "b", some 3⟩, rules := [{ kind := .power, who := "IRS", what := "identify tax-exempt entities not treated as party", scope := "published guidance", quote := "Published guidance may identify which tax-exempt" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-4», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-4», "d", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s53_4965_5 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4965-5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-5», "a/i", some 1⟩, rules := [{ kind := .definition, who := "entity manager of a non-plan entity", what := "person with authority or responsibility similar to officer, director, or trustee", refs := [⟨UsLaw.Usc.T26.«s4965», "d/1", some 28⟩], quote := "authority or responsibility similar to that exercised" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-5», "a/ii", some 2⟩, rules := [{ kind := .definition, who := "entity manager of a non-plan entity", what := "person with final authority or responsibility for that act", refs := [⟨UsLaw.Usc.T26.«s4965», "d/1", some 28⟩], quote := "person who has final authority or responsibility" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-5», "i", some 3⟩, rules := [{ kind := .definition, who := "officer of the non-plan entity", what := "person specifically designated under constitutive documents", refs := [⟨UsLaw.Cfr.T26.«s53.4965-5», "a/i", some 1⟩], quote := "specifically designated as such under the certificate" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-5», "ii", some 4⟩, rules := [{ kind := .definition, who := "officer of the non-plan entity", what := "person regularly exercising general authority over administrative or policy decisions", exc := ["person has authority merely to recommend"], refs := [⟨UsLaw.Cfr.T26.«s53.4965-5», "a/i", some 1⟩], quote := "Regularly exercises general authority to make administrative" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s53_4965_6 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4965-6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-6», "a", some 0⟩, rules := [{ kind := .effect, who := "entity", what := "treated as knowing or having reason to know", cond := ["entity manager knew or had reason to know"], refs := [⟨UsLaw.Usc.T26.«s4965», "", none⟩], quote := "treated as knowing or having reason to know" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-6», "b", some 1⟩, rules := [{ kind := .effect, who := "entity manager", what := "has reason to know if reasonable person would conclude prohibited", refs := [⟨UsLaw.Cfr.T26.«s53.4965-6», "b/i", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4965-6», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4965-6», "b/iii", some 4⟩], quote := "reasonable person in the entity manager's circumstances would conclude" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-6», "b/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-6», "b/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-6», "b/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-6», "i", some 5⟩, rules := [{ kind := .effect, who := "tax shelter indicia", what := "transaction is extraordinary considering prior investment activity", quote := "transaction is extraordinary for the entity considering prior investment" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-6», "ii", some 6⟩, rules := [{ kind := .effect, who := "tax shelter indicia", what := "transaction promises exceptional economic return or significant relative size", quote := "transaction promises an economic return for the organization" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-6», "ii/i", some 7⟩, rules := [{ kind := .effect, who := "advice", what := "must consider all pertinent facts, circumstances, and law", quote := "advice must be based upon all pertinent facts" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-6», "ii/ii", some 8⟩, rules := [{ kind := .effect, who := "advice", what := "must not be based on unreasonable assumptions or unreasonable reliance", refs := [⟨UsLaw.Usc.T26.«s6111», "", none⟩, ⟨UsLaw.Usc.T26.«s6112», "", none⟩], quote := "advice must not be based on unreasonable factual or legal assumptions" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-6», "ii/iii", some 9⟩, rules := [{ kind := .effect, who := "written opinion", what := "must conclude not prohibited at more-likely-than-not certainty level", quote := "conclude that the transaction was not a prohibited tax shelter transaction at a “more likely than not” level" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-6», "ii/d", some 10⟩, rules := [{ kind := .effect, who := "entity manager", what := "not treated as knowing if transaction entered before listing date", exc := ["prohibited reportable transaction"], refs := [⟨UsLaw.Usc.T26.«s4965», "e/1/C", some 38⟩, ⟨UsLaw.Cfr.T26.«s53.4965-3», "a/2", some 2⟩], quote := "will not be treated as knowing or having reason to know" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s53_4965_7 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4965-7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-7», "a", some 0⟩, rules := [{ kind := .penalty, who := "non-plan entity", what := "subject to entity-level excise taxes on prohibited transactions", refs := [⟨UsLaw.Cfr.T26.«s53.4965-2», "b", some 1⟩], quote := "Entity-level excise taxes apply to non-plan entities" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-7», "a/i", some 1⟩, rules := [{ kind := .penalty, who := "non-plan entity", what := "tax equals section 11 highest rate times greater of net income or proceeds", cond := ["entity did not know or have reason to know"], amt := "75% of proceeds", refs := [⟨UsLaw.Usc.T26.«s11», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4965-7», "a/i/1", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4965-7», "a/i/2", some 3⟩], quote := "tax is the highest rate of tax under section 11" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-7», "a/i/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-7», "a/i/2", some 3⟩, rules := [{ kind := .penalty, who := "non-plan entity", what := "tax equals greater of 100% net income or 75% proceeds", cond := ["entity knew or had reason to know"], amt := "100% net income, 75% proceeds", refs := [⟨UsLaw.Usc.T26.«s11», "", none⟩], quote := "If the tax-exempt entity knew or had reason to know" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-7», "a/ii", some 4⟩, rules := [{ kind := .penalty, who := "non-plan entity", what := "tax equals section 11 rate times greater of post-listing net income or proceeds", amt := "75% of proceeds", scope := "subsequently listed transactions", refs := [⟨UsLaw.Usc.T26.«s11», "", none⟩, ⟨UsLaw.Usc.T26.«s4965», "e/2", some 39⟩, ⟨UsLaw.Cfr.T26.«s53.4965-3», "b", some 5⟩, ⟨UsLaw.Cfr.T26.«s53.4965-8», "", none⟩], quote := "highest rate of tax under section 11 multiplied by the greater of" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-7», "a/ii/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-7», "a/ii/2", some 6⟩, rules := [{ kind := .exemption, who := "non-plan entity", what := "100% net income tax does not apply to subsequently listed transaction", cond := ["entered before transaction identified as listed"], refs := [⟨UsLaw.Usc.T26.«s4965», "b/1/B", some 14⟩, ⟨UsLaw.Cfr.T26.«s53.4965-7», "a/i/2", some 3⟩, ⟨UsLaw.Usc.T26.«s4965», "e/2", some 39⟩, ⟨UsLaw.Cfr.T26.«s53.4965-3», "b", some 5⟩], quote := "100 percent tax under section 4965(b)(1)(B) and § 53.4965-7(a)(1)(i)(B) does not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-7», "b", some 7⟩, rules := [{ kind := .penalty, who := "entity manager", what := "liable for $20,000 tax for taxable year entity entered transaction", cond := ["approved or caused transaction and knew or had reason to know"], amt := "$20,000", refs := [⟨UsLaw.Cfr.T26.«s53.4965-6», "", none⟩], quote := "such entity manager is liable for the $20,000 tax" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-7», "c", some 8⟩, rules := [{ kind := .procedure, who := "entity manager", what := "see § 53.4965-9 for effective and applicability dates", refs := [⟨UsLaw.Cfr.T26.«s53.4965-9», "", none⟩], quote := "relevant effective and applicability dates" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s53_4965_8 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4965-8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-8», "a", some 0⟩, rules := [{ kind := .procedure, who := "IRS", what := "compute amount and timing consistent with substance of transaction", refs := [⟨UsLaw.Usc.T26.«s4965», "a", some 0⟩], quote := "amount and the timing of the net income" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-8», "b", some 1⟩, rules := [{ kind := .effect, who := "IRS", what := "compute net income and proceeds per definition", refs := [⟨UsLaw.Usc.T26.«s4965», "", none⟩], quote := "net income attributable to a prohibited tax shelter" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-8», "ii", some 2⟩, rules := [{ kind := .procedure, who := "tax-exempt entity", what := "allocate net income and proceeds using established or cash method", refs := [⟨UsLaw.Usc.T26.«s4965», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s446», "", none⟩], quote := "must be allocated in a manner consistent" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-8», "ii/i", some 3⟩, rules := [{ kind := .permission, who := "tax-exempt entity", what := "use cash method to determine net income and proceeds", cond := ["established method is not cash method"], refs := [⟨UsLaw.Usc.T26.«s4965», "a", some 0⟩], quote := "may nevertheless use the cash method" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-8», "ii/ii", some 4⟩, rules := [{ kind := .permission, who := "tax-exempt entity", what := "use cash method for subsequently listed transaction amounts", cond := ["established method is not cash method"], quote := "Attributable to a subsequently listed transaction" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-8», "ii/d", some 5⟩, rules := [{ kind := .effect, who := "IRS", what := "treat transition year periods as deemed short taxable years", when := "taxable year includes August 16, 2006", refs := [⟨UsLaw.Usc.T26.«s4965», "", none⟩], quote := "will treat the period beginning on the first day" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-8», "ii/d/1", some 6⟩, rules := [{ kind := .exemption, who := "tax-exempt entity", what := "exempt transition year pre-August 16, 2006 amounts from tax", refs := [⟨UsLaw.Usc.T26.«s4965», "a", some 0⟩], quote := "not subject to tax under section 4965(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-8», "ii/d/2", some 7⟩, rules := [{ kind := .effect, who := "tax-exempt entity", what := "subject transition year post-August 15, 2006 amounts to tax", refs := [⟨UsLaw.Usc.T26.«s4965», "a", some 0⟩], quote := "subject to tax under section 4965(a)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s53_4965_9 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4965-9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-9», "a", some 0⟩, rules := [{ kind := .effect, who := "IRS", what := "apply taxes for taxable years ending after May 17, 2006", exc := ["income allocable on or before August 15, 2006"], refs := [⟨UsLaw.Usc.T26.«s4965», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.4965-7», "", none⟩], quote := "effective for taxable years ending after May 17, 2006" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-9», "b", some 1⟩, rules := [{ kind := .effect, who := "IRS", what := "apply regulations to taxable years ending after July 6, 2007", exc := ["paragraph (c) applies"], refs := [⟨UsLaw.Cfr.T26.«s53.4965-9», "c", some 2⟩, ⟨UsLaw.Cfr.T26.«s53.4965-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4965-8», "", none⟩], quote := "will apply to taxable years ending after July 6, 2007" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4965-9», "c", some 2⟩, rules := [{ kind := .exemption, who := "tax-exempt entity", what := "exempt entity-level and manager taxes for transactions pre-May 17, 2006", refs := [⟨UsLaw.Usc.T26.«s4965», "b/1/B", some 14⟩, ⟨UsLaw.Usc.T26.«s4965», "b/2", some 17⟩], quote := "does not apply to prohibited tax shelter transactions" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s53_4968_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4968-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "a", some 0⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "pay 1.4 percent excise tax on net investment income", when := "taxable years beginning after December 31, 2017", amt := "1.4%", refs := [⟨UsLaw.Usc.T26.«s4968», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4968-2», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4968-1», "b/1", some 2⟩], quote := "imposes a tax equal to 1.4 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "b/1", some 2⟩, rules := [{ kind := .definition, who := "applicable educational institution", what := "eligible institution meeting student count, location, non-state, asset tests", refs := [⟨UsLaw.Usc.T26.«s25A», "f/2", some 44⟩, ⟨UsLaw.Cfr.T26.«s1.25A-2», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4968-1», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T26.«s53.4968-1», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T26.«s53.4968-1», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T26.«s53.4968-1», "b/1/iv", some 6⟩], quote := "term applicable educational institution means any eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "have at least 500 tuition-paying students preceding year", amt := "500 students", quote := "at least 500 tuition-paying students during" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "have more than 50 percent tuition-paying students in US", amt := ">50%", quote := "More than 50 percent of whose tuition-paying" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "not be described in section 511(a)(2)(B) first sentence", refs := [⟨UsLaw.Usc.T26.«s511», "a/2/B", some 4⟩], quote := "not described in the first sentence of section" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "b/1/iv", some 6⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "have nonexempt assets of at least $500,000 per student", amt := "$500,000 per student", quote := "is at least $500,000 per student" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "b/2", some 7⟩, rules := [{ kind := .definition, who := "student", what := "person enrolled and attending course for credit with tuition charged", refs := [⟨UsLaw.Usc.T20.«s1088», "", none⟩], quote := "term student means a person who is enrolled" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "b/3", some 8⟩, rules := [{ kind := .definition, who := "tuition-paying", what := "payment of tuition or fees required for enrollment or attendance", quote := "term tuition-paying means the payment of any" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "ii", some 9⟩, rules := [{ kind := .definition, who := "located in the United States", what := "student resided in US during institution's preceding taxable year", quote := "student is located in the United States if" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "ii/A", some 10⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "treat administrative assets as used directly in exempt purpose", quote := "Administrative assets, such as office equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "ii/B", some 11⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "treat real estate used directly in exempt activities as exempt", quote := "Real estate or the portion of any building" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "ii/C", some 12⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "treat qualifying physical property as used directly in exempt purpose", quote := "Physical property such as paintings or other works" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "ii/D", some 13⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "treat reasonable cash balance as used directly in exempt purpose", quote := "The reasonable cash balance, determined using any" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "ii/E", some 14⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "treat qualifying leased property as used directly in exempt purpose", quote := "Any property the educational institution leases to" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "ii/F", some 15⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "treat intellectual property excluded from NII as used directly", quote := "Patents, copyrights, and other intellectual property" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "ii/F/1", some 16⟩, rules := [{ kind := .procedure, who := "educational institution", what := "substitute educational institution for private foundation in section 53.4942(a)-2(c)(4)", quote := "Substitute “educational institution” for “private foundation”" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-1», "ii/F/2", some 17⟩, rules := [{ kind := .procedure, who := "educational institution", what := "adjust value of assets to last day of preceding year", quote := "as of the last day of the preceding" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s53_4968_2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4968-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "a", some 0⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "net investment income is sum of gross investment income and capital gain net income less deductions", refs := [⟨UsLaw.Cfr.T26.«s53.4968-2», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s53.4968-2», "c", some 5⟩, ⟨UsLaw.Cfr.T26.«s53.4968-2», "ii", some 10⟩, ⟨UsLaw.Usc.T26.«s4968», "a", some 0⟩], quote := "" },
-        { kind := .effect, who := "applicable educational institution", what := "determine net investment income by applying sections 103 and 265", refs := [⟨UsLaw.Usc.T26.«s103», "", none⟩, ⟨UsLaw.Usc.T26.«s265», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "b", some 1⟩, rules := [{ kind := .definition, who := "gross investment income", what := "gross amounts from interest, dividends, rents, securities loan payments, and royalties", exc := ["b/i", "b/ii", "b/iii"], refs := [⟨UsLaw.Usc.T26.«s511», "", none⟩, ⟨UsLaw.Usc.T26.«s512», "a/5", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "b/i", some 2⟩, rules := [{ kind := .exemption, who := "interest income from student loan", what := "student loan interest excluded from gross investment income", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "b/ii", some 3⟩, rules := [{ kind := .exemption, who := "housing rental income", what := "rental income from student or contingent faculty/staff housing excluded from gross investment income", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "b/iii", some 4⟩, rules := [{ kind := .exemption, who := "qualifying royalty income", what := "royalty income from student or faculty intellectual property excluded from gross investment income", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "c/i", some 6⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "deduction allowed for ordinary and necessary expenses for producing gross investment income", refs := [⟨UsLaw.Cfr.T26.«s53.4968-2», "i", some 9⟩, ⟨UsLaw.Cfr.T26.«s53.4968-2», "ii", some 10⟩], quote := "" },
-        { kind := .duty, who := "applicable educational institution", what := "allocate compensation and salaries between net investment income and non-net-investment income activities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "c/ii", some 7⟩, rules := [{ kind := .duty, who := "applicable educational institution", what := "apportion property deductions between taxable and other uses", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "c/iii", some 8⟩, rules := [{ kind := .prohibition, who := "applicable educational institution", what := "must not deduct expenses incurred for unauthorized purposes", refs := [⟨UsLaw.Cfr.T26.«s53.4968-2», "c/i", some 6⟩, ⟨UsLaw.Usc.T26.«s170», "", none⟩, ⟨UsLaw.Usc.T26.«s172», "", none⟩, ⟨UsLaw.Usc.T26.«s642», "c", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "i", some 9⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "depreciation deduction allowed only under straight-line method", refs := [⟨UsLaw.Usc.T26.«s168», "b/3", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "ii", some 10⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "depletion deduction determined without regard to percentage depletion", refs := [⟨UsLaw.Usc.T26.«s613», "", none⟩, ⟨UsLaw.Usc.T26.«s613A», "", none⟩], quote := "" },
-        { kind := .effect, who := "applicable educational institution", what := "depreciation or depletion basis determined under subchapter O subject to modifications", refs := [⟨UsLaw.Cfr.T26.«s53.4968-2», "i", some 9⟩], quote := "" },
-        { kind := .duty, who := "applicable educational institution", what := "reduce basis by straight-line depreciation or cost depletion", quote := "" },
-        { kind := .effect, who := "applicable educational institution", what := "expenses for gross investment income incidental to charitable function limited to that income", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "ii/i", some 11⟩, rules := [{ kind := .effect, who := "educational institution", what := "exclude gain or loss taken into account under section 511", refs := [⟨UsLaw.Usc.T26.«s511», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "ii/ii", some 12⟩, rules := [{ kind := .effect, who := "educational institution", what := "disregard capital gain from exempt use property", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "ii/iii", some 13⟩, rules := [{ kind := .effect, who := "educational institution", what := "disregard pre-donation appreciation in value of donated property", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "ii/iv", some 14⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "net property losses reduce net property gains among related organizations not below zero", quote := "" },
-        { kind := .prohibition, who := "applicable educational institution", what := "must not deduct excess net capital losses from gross investment income or prior gains", quote := "" },
-        { kind := .permission, who := "applicable educational institution", what := "may carry over capital losses to deduct from capital gains in future year", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "ii/iv/A", some 15⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "basis for gain on non-partnership property held continuous from December 31 2017 is greater of FMV or basis", refs := [⟨UsLaw.Cfr.T26.«s53.4968-2», "ii/iv/B", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "ii/iv/B", some 16⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "basis for gain or loss on non-partnership property determined under subchapter O", refs := [⟨UsLaw.Cfr.T26.«s53.4968-2», "ii/iv/A", some 15⟩], quote := "" },
-        { kind := .effect, who := "applicable educational institution", what := "partner basis in partnership asset or interest generally determined under subchapter K", refs := [⟨UsLaw.Cfr.T26.«s53.4968-2», "ii/iv/C", some 17⟩], quote := "" },
-        { kind := .duty, who := "applicable educational institution", what := "reduce distributive share of capital gain net income from partnership by least of specified amounts", refs := [⟨UsLaw.Cfr.T26.«s53.4968-2», "ii/iv/C", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-2», "ii/iv/C", some 17⟩, rules := [{ kind := .duty, who := "applicable educational institution", what := "reduce partnership interest capital gain net income proportionally to adjusted step-up", quote := "" },
-        { kind := .definition, who := "applicable capital gain", what := "share of capital gains and losses subject to section 4968 from partnership", quote := "" },
-        { kind := .definition, who := "unadjusted step-up", what := "excess of December 31 2017 FMV over adjusted basis in partnership interest", quote := "" },
-        { kind := .definition, who := "adjusted step-up", what := "unadjusted step-up reduced by capital gain net income reductions under d/3/i and ii", refs := [⟨UsLaw.Cfr.T26.«s53.4968-2», "ii/iv/B", some 16⟩], quote := "" },
-        { kind := .other, who := "partner", what := "partnership examples illustrating paragraph d/3 rules", refs := [⟨UsLaw.Cfr.T26.«s53.4968-2», "ii/iv/B", some 16⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s53_4968_3 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4968-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "a/i", some 1⟩, rules := [{ kind := .definition, who := "related organization", what := "organization that controls the educational institution", exc := ["/us/cfr/t26/s53.4968-3/a/v"], refs := [⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/i", some 8⟩, ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/ii", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "a/ii", some 2⟩, rules := [{ kind := .definition, who := "related organization", what := "organization controlled by the educational institution", exc := ["/us/cfr/t26/s53.4968-3/a/v"], refs := [⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/ii/C", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "a/iii", some 3⟩, rules := [{ kind := .definition, who := "related organization", what := "organization controlled by persons controlling the educational institution", exc := ["/us/cfr/t26/s53.4968-3/a/v"], refs := [⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/iii/C", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "a/iv", some 4⟩, rules := [{ kind := .definition, who := "related organization", what := "supported organization under section 509(f)(3) during taxable year", exc := ["/us/cfr/t26/s53.4968-3/a/v"], refs := [⟨UsLaw.Usc.T26.«s509», "f/3", some 41⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "a/v", some 5⟩, rules := [{ kind := .definition, who := "related organization", what := "supporting organization under section 509(a)(3) during taxable year", refs := [⟨UsLaw.Usc.T26.«s509», "a/3", some 9⟩, ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/c", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "i", some 6⟩, rules := [{ kind := .exemption, who := "taxable corporation", what := "not treated as related organization", refs := [⟨UsLaw.Cfr.T26.«s53.4968-3», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii", some 7⟩, rules := [{ kind := .exemption, who := "taxable trust or non-grantor lead trust", what := "not treated as related organization", exc := ["controlled by educational institution under (b)(2)(ii)"], refs := [⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/ii/C", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/i", some 8⟩, rules := [{ kind := .effect, who := "organization", what := "controls educational institution if owning over 50 percent stock", refs := [⟨UsLaw.Cfr.T26.«s53.4968-3», "a/i", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/ii/A", some 10⟩, rules := [{ kind := .effect, who := "organization", what := "controls institution if able to appoint majority of governing body", refs := [⟨UsLaw.Cfr.T26.«s53.4968-3», "a/i", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/ii/B", some 11⟩, rules := [{ kind := .effect, who := "organization", what := "controls institution if able to require or prevent expenditure", refs := [⟨UsLaw.Cfr.T26.«s53.4968-3», "a/i", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/ii/C", some 12⟩, rules := [{ kind := .effect, who := "organization", what := "controls institution if able to require or prevent significant acts", refs := [⟨UsLaw.Cfr.T26.«s53.4968-3», "a/i", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/ii/C/1", some 13⟩, rules := [{ kind := .effect, who := "trust", what := "controlled by institution if institution is substantially sole permissible beneficiary", refs := [⟨UsLaw.Cfr.T26.«s53.4968-3», "a/ii", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/ii/C/2", some 14⟩, rules := [{ kind := .effect, who := "trust", what := "controlled by institution if trust is pooled income fund", refs := [⟨UsLaw.Usc.T26.«s642», "c/3", some 27⟩, ⟨UsLaw.Usc.T26.«s642», "c/5", some 29⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/ii/C/3", some 15⟩, rules := [{ kind := .effect, who := "trust", what := "controlled by institution to extent assets contributed by institution", refs := [⟨UsLaw.Cfr.T26.«s53.4968-3», "a/ii", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/ii/C/4", some 16⟩, rules := [{ kind := .effect, who := "trust", what := "controlled by institution to extent institution can demand principal distribution", refs := [⟨UsLaw.Cfr.T26.«s53.4968-3», "a/ii", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/iii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/iii/A", some 18⟩, rules := [{ kind := .effect, who := "educational institution", what := "controls nonstock organization if appointing majority of governing body", refs := [⟨UsLaw.Cfr.T26.«s53.4968-3», "a/ii", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/iii/B", some 19⟩, rules := [{ kind := .effect, who := "educational institution", what := "controls nonstock organization if able to require or prevent expenditure", refs := [⟨UsLaw.Cfr.T26.«s53.4968-3», "a/ii", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/iii/C", some 20⟩, rules := [{ kind := .effect, who := "educational institution", what := "controls nonstock organization if able to direct significant operations", refs := [⟨UsLaw.Cfr.T26.«s53.4968-3», "a/ii", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/c", some 21⟩, rules := [{ kind := .definition, who := "supporting organization", what := "organization meeting section 509(a)(3)(B) and 1.509(a)-4 tests", refs := [⟨UsLaw.Usc.T26.«s509», "a/3/B", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-3», "ii/d", some 22⟩, rules := [{ kind := .effect, who := "applicable educational institution", what := "related organization assets and net investment income taken into account", exc := ["/us/cfr/t26/s53.4968-1/b/5/iv"], refs := [⟨UsLaw.Usc.T26.«s4968», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s53_4968_4 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.4968-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.4968-4», "", none⟩, rules := [{ kind := .effect, who := "educational institution", what := "rules of §§ 53.4968-1 through 53.4968-3 apply", when := "taxable years beginning after October 15, 2020", refs := [⟨UsLaw.Cfr.T26.«s53.4968-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4968-2», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.4968-3», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s53_6001_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6001-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6001-1», "a", some 0⟩, rules := [{ kind := .duty, who := "person subject to Chapter 42 tax", what := "keep records enabling district director to determine tax liability", refs := [⟨UsLaw.Usc.T26.«stD», "ch42", some 53⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6001-1», "b", some 1⟩, rules := [{ kind := .power, who := "district director", what := "require returns, statements, or recordkeeping by notice", refs := [⟨UsLaw.Usc.T26.«stD», "ch42", some 53⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6001-1», "c", some 2⟩, rules := [{ kind := .duty, who := "person subject to Chapter 42 tax", what := "keep required records available for inspection until no longer material", refs := [⟨UsLaw.Cfr.T26.«s53.6001-1», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s53_6011_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6011-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6011-1», "a", some 0⟩, rules := [{ kind := .duty, who := "private foundation liable under section 4940 or 4948(a)", what := "file annual return on prescribed form", refs := [⟨UsLaw.Usc.T26.«s4940», "", none⟩, ⟨UsLaw.Usc.T26.«s4948», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6011-1», "b", some 1⟩, rules := [{ kind := .duty, who := "person liable for specified excise taxes", what := "file annual return on Form 4720", refs := [⟨UsLaw.Usc.T26.«s4941», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4942», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4943», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4944», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4945», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4955», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4958», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4959», "", none⟩, ⟨UsLaw.Usc.T26.«s4960», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4965», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4966», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4967», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4968», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6011-1», "c", some 2⟩, rules := [{ kind := .duty, who := "section 4947(a)(2) trust subject to Chapter 42", what := "file annual return on Form 5227", when := "taxable years ending on or after December 31, 1975", refs := [⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«stD», "ch42", some 53⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6011-1», "d", some 3⟩, rules := [{ kind := .duty, who := "person liable under section 4951, 4952, or 4953", what := "file annual return on prescribed form", when := "taxable years beginning after December 31, 1977", refs := [⟨UsLaw.Usc.T26.«s4951», "", none⟩, ⟨UsLaw.Usc.T26.«s4952», "", none⟩, ⟨UsLaw.Usc.T26.«s4953», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6011-1», "e", some 4⟩, rules := [{ kind := .effect, who := "filer under section", what := "section rules apply to returns required on or after January 11, 2021", when := "on or after January 11, 2021", refs := [⟨UsLaw.Cfr.T26.«s53.6011-1», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s53_6011_4 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6011-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6011-4», "a", some 0⟩, rules := [{ kind := .duty, who := "taxpayer participating in listed transaction or transaction of interest", what := "disclose transaction in manner stated in published guidance", cond := ["transaction involves Chapter 42 excise tax"], refs := [⟨UsLaw.Cfr.T26.«s1.6011-4», "", none⟩, ⟨UsLaw.Usc.T26.«stD», "ch42", some 53⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6011-4», "b", some 1⟩, rules := [{ kind := .effect, who := "taxpayer participating in listed transaction or transaction of interest", what := "section applies to listed transactions from 2003 and interest from 2006", refs := [⟨UsLaw.Cfr.T26.«s53.6011-4», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s53_6060_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6060-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6060-1», "a", some 0⟩, rules := [{ kind := .duty, who := "employer of Chapter 42 tax return preparer", what := "satisfy recordkeeping and inspection requirements under § 1.6060-1", refs := [⟨UsLaw.Cfr.T26.«s1.6060-1», "", none⟩, ⟨UsLaw.Usc.T26.«stD», "ch42", some 53⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6060-1», "b", some 1⟩, rules := [{ kind := .effect, who := "employer of Chapter 42 tax return preparer", what := "section applies to returns and refund claims filed after December 31, 2008", when := "after December 31, 2008", refs := [⟨UsLaw.Cfr.T26.«s53.6060-1», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s53_6061_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6061-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6061-1», "", none⟩, rules := [{ kind := .duty, who := "person required to file Chapter 42 return or document", what := "sign return, statement, or document", refs := [⟨UsLaw.Usc.T26.«stD», "ch42", some 53⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s53_6065_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6065-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6065-1», "a", some 0⟩, rules := [{ kind := .duty, who := "person required to sign", what := "verify document under penalties of perjury", cond := ["document requires verification under penalties of perjury"], refs := [⟨UsLaw.Cfr.T26.«s53.6065-1», "a", some 0⟩], quote := "it must be so verified by" },
-        { kind := .power, who := "IRS", what := "require verification under penalties of perjury", scope := "Chapter 42 or Subtitle F submissions", quote := "may be required to contain or" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6065-1», "b", some 1⟩, rules := [{ kind := .power, who := "IRS", what := "require verification by oath", scope := "Chapter 42 or Subtitle F submissions", quote := "may be required to be verified" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s53_6071_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6071-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6071-1», "a", some 0⟩, rules := [{ kind := .procedure, who := "filer", what := "file return required by § 53.6011-1", exc := ["otherwise provided in this section"], when := "at time annual return is due", refs := [⟨UsLaw.Cfr.T26.«s53.6011-1», "", none⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩, ⟨UsLaw.Usc.T26.«s6033», "", none⟩, ⟨UsLaw.Usc.T26.«s6012», "", none⟩], quote := "shall be filed at the time" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6071-1», "b", some 1⟩, rules := [{ kind := .procedure, who := "filer with different taxable year", what := "file Form 4720", when := "on or before 15th day fifth month", quote := "shall be filed on or before" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6071-1», "c", some 2⟩, rules := [{ kind := .procedure, who := "4947(a) trust filer", what := "file Form 5227", when := "on or before 15th day fourth month", refs := [⟨UsLaw.Cfr.T26.«s53.6011-1», "d", some 3⟩, ⟨UsLaw.Usc.T26.«s4947», "a", some 0⟩], quote := "shall be filed on or before" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6071-1», "d", some 3⟩, rules := [{ kind := .procedure, who := "black lung benefit trust filer", what := "file Forms 990-BL and 6069", when := "on or before 15th day fifth month", quote := "shall be filed on or before" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6071-1», "e", some 4⟩, rules := [{ kind := .procedure, who := "501(c)(3) organization", what := "file Form 4720 for 4955(a) tax", when := "by unextended annual return due date", refs := [⟨UsLaw.Cfr.T26.«s53.6011-1», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s4955», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6033», "", none⟩], quote := "must be filed by the unextended" },
-        { kind := .procedure, who := "person with different taxable year", what := "file Form 4720 for 4955(a) tax", when := "on or before 15th day fifth month", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "must be filed on or before" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6071-1», "f", some 5⟩, rules := [{ kind := .procedure, who := "disqualified person or manager", what := "file Form 4720 for 4958(a) tax", when := "on or before 15th day fifth month", refs := [⟨UsLaw.Cfr.T26.«s53.6011-1», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s4958», "a", some 0⟩], quote := "shall be filed by that person" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6071-1», "g", some 6⟩, rules := [{ kind := .procedure, who := "tax-exempt entity", what := "file Form 4720 for 4965(a)(1) tax", when := "by unextended annual return due date", refs := [⟨UsLaw.Cfr.T26.«s53.6011-1», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s4965», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s6033», "a/1", some 1⟩], quote := "shall be filed on or before" },
-        { kind := .procedure, who := "entity manager", what := "file Form 4720 for 4965(a)(2) tax", when := "on or before 15th day fifth month", refs := [⟨UsLaw.Cfr.T26.«s53.6011-1», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s4965», "a/2", some 4⟩], quote := "shall be filed on or before" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6071-1», "h", some 7⟩, rules := [{ kind := .procedure, who := "hospital organization", what := "file Form 4720 for 4959 tax", when := "on or before 15th day fifth month", refs := [⟨UsLaw.Cfr.T26.«s53.6011-1», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s4959», "", none⟩, ⟨UsLaw.Usc.T26.«s501», "r/3", some 393⟩], quote := "must file a Form 4720" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6071-1», "i", some 8⟩, rules := [{ kind := .procedure, who := "person liable for specified taxes", what := "file Form 4720", when := "on or before 15th day fifth month", refs := [⟨UsLaw.Cfr.T26.«s53.6011-1», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s4960», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4966», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4967», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4968», "a", some 0⟩], quote := "must file the Form 4720" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6071-1», "j", some 9⟩, rules := [{ kind := .effect, who := "paragraph (g)", what := "apply on and after July 6 2007", when := "on and after July 6, 2007", refs := [⟨UsLaw.Cfr.T26.«s53.6071-1», "g", some 6⟩], quote := "applies on and after July 6," },
-        { kind := .effect, who := "paragraph (h)", what := "apply on and after August 15 2013", when := "on and after August 15, 2013", refs := [⟨UsLaw.Cfr.T26.«s53.6071-1», "h", some 7⟩], quote := "applies on and after August 15," },
-        { kind := .effect, who := "paragraph (i)", what := "apply on and after April 9 2019", when := "on and after April 9, 2019", refs := [⟨UsLaw.Cfr.T26.«s53.6071-1», "i", some 8⟩], quote := "applies on and after April 9," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s53_6081_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6081-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6081-1», "a", some 0⟩, rules := [{ kind := .right, who := "disqualified person", what := "receive automatic 6-month extension to file Form 1120-ND", cond := ["application filed in accordance with paragraph (b)"], refs := [⟨UsLaw.Cfr.T26.«s53.6081-1», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s4951», "e/4", some 27⟩, ⟨UsLaw.Usc.T26.«s4951», "", none⟩], quote := "will be allowed an automatic 6-month" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6081-1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6081-1», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "disqualified person", what := "submit complete extension application on Form 7004", refs := [⟨UsLaw.Cfr.T26.«s53.6081-1», "b", some 1⟩], quote := "Submit a complete application on Form" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6081-1», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "disqualified person", what := "file extension application on or before return deadline", when := "on or before return filing deadline", refs := [⟨UsLaw.Cfr.T26.«s53.6081-1», "b", some 1⟩], quote := "File the application on or before" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6081-1», "b/3", some 4⟩, rules := [{ kind := .duty, who := "disqualified person", what := "remit estimated unpaid tax on or before payment date", when := "on or before payment due date", refs := [⟨UsLaw.Cfr.T26.«s53.6081-1», "b", some 1⟩], quote := "Remit the amount of the properly" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6081-1», "c", some 5⟩, rules := [{ kind := .effect, who := "filing extension", what := "not extend time for payment of tax", refs := [⟨UsLaw.Cfr.T26.«s53.6081-1», "a", some 0⟩], quote := "will not extend the time for" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6081-1», "d", some 6⟩, rules := [{ kind := .power, who := "Commissioner", what := "terminate automatic extension by notice at least 10 days prior", refs := [⟨UsLaw.Cfr.T26.«s53.6081-1», "a", some 0⟩], quote := "may terminate an automatic extension at" },
-        { kind := .duty, who := "Commissioner", what := "mail termination notice to Form 7004 or last address", refs := [⟨UsLaw.Cfr.T26.«s301.6212-2», "", none⟩], quote := "must mail the notice of termination" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6081-1», "e", some 7⟩, rules := [{ kind := .other, who := "taxpayer", what := "see section 6651 for failure to file penalties", refs := [⟨UsLaw.Usc.T26.«s6651», "", none⟩], quote := "See section 6651 for failure" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6081-1», "f", some 8⟩, rules := [{ kind := .effect, who := "section 53.6081-1", what := "apply to applications filed after July 1 2008", when := "after July 1, 2008", refs := [⟨UsLaw.Usc.T26.«s4951», "", none⟩], quote := "is applicable for applications for an" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s53_6091_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6091-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6091-1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6091-1», "a", some 0⟩, rules := [{ kind := .procedure, who := "person other than corporation", what := "file Chapter 42 returns with designated local IRS office", exc := ["provided in § 53.6091-2", "provided in paragraph (c)"], refs := [⟨UsLaw.Cfr.T26.«s53.6091-2», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.6091-1», "c", some 2⟩], quote := "shall be filed with any person" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6091-1», "b", some 1⟩, rules := [{ kind := .procedure, who := "corporation", what := "file Chapter 42 returns with designated local IRS office", exc := ["provided in § 53.6091-2", "provided in paragraph (c)"], refs := [⟨UsLaw.Cfr.T26.«s53.6091-2», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.6091-1», "c", some 2⟩], quote := "shall be filed with any person" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6091-1», "c", some 2⟩, rules := [{ kind := .procedure, who := "filer", what := "file returns with service center in accordance with instructions", exc := ["return is filed by hand carrying"], refs := [⟨UsLaw.Cfr.T26.«s53.6091-1», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.6091-1», "b", some 1⟩], quote := "the returns must be so filed" },
-        { kind := .procedure, who := "hand carrying filer", what := "file returns with designated person in local IRS office", refs := [⟨UsLaw.Cfr.T26.«s53.6091-1», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.6091-1», "b", some 1⟩], quote := "Returns which are filed by hand" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6091-1», "d", some 3⟩, rules := [{ kind := .procedure, who := "person assessed under section 6852(a)", what := "file income tax returns with local IRS office", refs := [⟨UsLaw.Cfr.T26.«s53.6091-1», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s53.6091-1», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s6852», "a", some 0⟩], quote := "must be filed with any person" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s53_6091_2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6091-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6091-2», "", none⟩, rules := [{ kind := .power, who := "Commissioner", what := "permit filing Chapter 42 return in any local office", refs := [⟨UsLaw.Cfr.T26.«s53.6091-1», "", none⟩], quote := "may permit the filing of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s53_6107_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6107-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6107-1», "a", some 0⟩, rules := [{ kind := .duty, who := "signing tax return preparer", what := "furnish copy to taxpayer and retain copy or record", refs := [⟨UsLaw.Cfr.T26.«s1.6107-1», "", none⟩], quote := "shall furnish a completed copy of" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6107-1», "b", some 1⟩, rules := [{ kind := .effect, who := "section 53.6107-1", what := "apply to returns and claims filed after 2008", when := "after December 31, 2008", quote := "applicable to returns and claims for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s53_6109_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6109-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6109-1», "a", some 0⟩, rules := [{ kind := .duty, who := "signing tax return preparer", what := "include preparer identifying number on return or claim", refs := [⟨UsLaw.Cfr.T26.«s1.6695-1», "b", some 5⟩, ⟨UsLaw.Cfr.T26.«s1.6109-2», "", none⟩], quote := "must include the identifying number of" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6109-1», "b", some 1⟩, rules := [{ kind := .effect, who := "paragraph (a)", what := "apply to returns and claims filed after 2008", when := "after December 31, 2008", refs := [⟨UsLaw.Cfr.T26.«s53.6109-1», "a", some 0⟩], quote := "applicable to returns and claims for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s53_6151_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6151-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6151-1», "", none⟩, rules := [{ kind := .duty, who := "taxpayer", what := "pay Chapter 42 tax without assessment or notice", when := "at time and place for filing", refs := [⟨UsLaw.Cfr.T26.«s53.6071-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.6091-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s53.6161-1», "", none⟩], quote := "shall, without assessment or notice and" }] }],
-    worded := [none] }
-
-noncomputable def c_s53_6161_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6161-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6161-1», "a", some 0⟩, rules := [{ kind := .power, who := "IRS directors", what := "grant extension to pay Chapter 42 tax shown", amt := "up to 6 months", refs := [⟨UsLaw.Cfr.T26.«s53.6161-1», "b", some 1⟩], quote := "may be granted by the district" },
-        { kind := .power, who := "internal revenue officer", what := "extend time to pay deficiency", exc := ["deficiency due to negligence or fraud"], amt := "up to 18 months", quote := "may, at the request of the" },
-        { kind := .effect, who := "extension of time to file", what := "not extend time for payment unless specified", quote := "does not operate to extend the" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6161-1», "b", some 1⟩, rules := [{ kind := .definition, who := "undue hardship", what := "more than convenience requiring substantial financial loss", quote := "means more than an inconvenience to" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6161-1», "c", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit extension application on Form 1127 with evidence", when := "on or before payment date", quote := "must be filed on or before" },
-        { kind := .procedure, who := "applicant", what := "request additional extension before expiration of prior extension", when := "on or before expiration of prior", quote := "request therefor must be made on" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6161-1», "d", some 3⟩, rules := [{ kind := .duty, who := "taxpayer granted extension", what := "pay extended tax on or before extension expiration", when := "on or before expiration of extension", quote := "shall be paid on or before" },
-        { kind := .duty, who := "taxpayer granted extension", what := "pay interest during period of extension", refs := [⟨UsLaw.Usc.T26.«s6601», "", none⟩, ⟨UsLaw.Cfr.T26.«s301.6601-1», "", none⟩], quote := "does not relieve the taxpayer from" }] }],
+noncomputable def c_s31_3132_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3132-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3132-1», "a", some 0⟩, rules := [{ kind := .effect, who := "erroneously refunded credits under section 3132", what := "treated as underpayment of section 3111(b) and 3221(a) taxes assessable by Secretary", refs := [⟨UsLaw.Usc.T26.«s3132», "", none⟩, ⟨UsLaw.Usc.T26.«s3132», "d", some 19⟩, ⟨UsLaw.Usc.T26.«s3132», "e", some 23⟩, ⟨UsLaw.Usc.T26.«s3133», "", none⟩, ⟨UsLaw.Usc.T26.«s6402», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6413», "b", some 6⟩, ⟨UsLaw.Usc.T26.«s3111», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s3221», "a", some 0⟩], quote := "shall be treated as an underpayment of the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3132-1», "b", some 1⟩, rules := [{ kind := .duty, who := "Internal Revenue Service", what := "take into account advance credits when determining erroneously refunded credits", refs := [⟨UsLaw.Usc.T26.«s3132», "b/3/B", some 8⟩, ⟨UsLaw.Usc.T26.«s3132», "g/6", some 62⟩, ⟨UsLaw.Cfr.T26.«s31.3132-1», "a", some 0⟩], quote := "must take into account any amount of credits" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3132-1», "c", some 2⟩, rules := [{ kind := .definition, who := "employers subject to recapture", what := "include statutory employers under sections 3401(d), 3504, 3511, and common law clients", refs := [⟨UsLaw.Usc.T26.«s3401», "d", some 43⟩, ⟨UsLaw.Usc.T26.«s3504», "", none⟩, ⟨UsLaw.Usc.T26.«s3511», "", none⟩, ⟨UsLaw.Usc.T26.«s3111», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s3221», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3132», "", none⟩, ⟨UsLaw.Usc.T26.«s3133», "", none⟩], quote := "include persons treated as the employer under sections" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3132-1», "d", some 3⟩, rules := [{ kind := .effect, who := "this section", what := "applies to refunds advanced or paid on or after September 8, 2021", when := "on or after September 8, 2021", refs := [⟨UsLaw.Usc.T26.«s3132», "", none⟩, ⟨UsLaw.Usc.T26.«s3133», "", none⟩], quote := "applies to all credit refunds under section 3132" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s53_6165_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6165-1»,
+noncomputable def c_s31_3134_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3134-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6165-1», "", none⟩, rules := [{ kind := .power, who := "district director or service center director", what := "require bond where tax payment time extended", amt := "up to double extended amount", refs := [⟨UsLaw.Usc.T26.«s6161», "", none⟩, ⟨UsLaw.Usc.T26.«s7101», "", none⟩], quote := "may, if he deems it necessary," }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3134-1», "a", some 0⟩, rules := [{ kind := .effect, who := "erroneously refunded credits under section 3134", what := "treated as underpayment of section 3111(b) and 3221(a) taxes assessable by Secretary", refs := [⟨UsLaw.Usc.T26.«s3134», "", none⟩, ⟨UsLaw.Usc.T26.«s6402», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6413», "b", some 6⟩, ⟨UsLaw.Usc.T26.«s3111», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s3221», "a", some 0⟩], quote := "shall be treated as an underpayment of the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3134-1», "b", some 1⟩, rules := [{ kind := .duty, who := "Internal Revenue Service", what := "take into account advance credits when determining erroneously refunded credits", refs := [⟨UsLaw.Usc.T26.«s3134», "j", some 65⟩, ⟨UsLaw.Usc.T26.«s3134», "m", some 83⟩, ⟨UsLaw.Cfr.T26.«s31.3134-1», "a", some 0⟩], quote := "must take into account any amount of credits" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3134-1», "c", some 2⟩, rules := [{ kind := .definition, who := "employers subject to recapture", what := "include statutory employers under sections 3401(d), 3504, 3511, and common law clients", refs := [⟨UsLaw.Usc.T26.«s3401», "d", some 43⟩, ⟨UsLaw.Usc.T26.«s3504», "", none⟩, ⟨UsLaw.Usc.T26.«s3511», "", none⟩, ⟨UsLaw.Usc.T26.«s3111», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s3221», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3134», "", none⟩], quote := "include persons treated as the employer under sections" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3134-1», "d", some 3⟩, rules := [{ kind := .effect, who := "this section", what := "applies to refunds advanced or paid on or after September 8, 2021", when := "on or after September 8, 2021", refs := [⟨UsLaw.Usc.T26.«s3134», "", none⟩], quote := "applies to all credit refunds under section 3134" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s31_3201_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3201-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3201-1», "", none⟩, rules := [{ kind := .effect, who := "employee tax", what := "measured by amount of compensation received for services rendered as employee", refs := [⟨UsLaw.Cfr.T26.«s31.3231(e)-1», "", none⟩], quote := "employee tax is measured by the amount of" }] }],
     worded := [none] }
 
-noncomputable def c_s53_6601_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6601-1»,
+noncomputable def c_s31_3201_2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3201-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6601-1», "", none⟩, rules := [{ kind := .other, who := "taxpayer", what := "see section 301.6601-1 for interest on underpayments and extensions", refs := [⟨UsLaw.Cfr.T26.«s301.6601-1», "", none⟩], quote := "see § 301.6601-1 of this chapter" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3201-2», "a", some 0⟩, rules := [{ kind := .effect, who := "Tier 1 employee tax rate", what := "sum of tax rates under section 3101(a) and section 3101(b)", amt := "up to contribution base in section 3231(e)(2)(B)(i)", refs := [⟨UsLaw.Usc.T26.«s3101», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3101», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s3231», "e/2/B/i", some 21⟩], quote := "Tier 1 employee tax rate equals the sum" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3201-2», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "employee tax", what := "computed by multiplying taxable compensation by rate applicable when received", refs := [⟨UsLaw.Cfr.T26.«s31.3201-2», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3201», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s3231», "e/2/B/ii", some 22⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "b", some 1⟩], quote := "computed by multiplying the amount of the employee's" }] }],
+    worded := [some 0, some 3] }
+
+noncomputable def c_s31_3202_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3202-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3202-1», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "collect employee tax by deducting from compensation as paid", refs := [⟨UsLaw.Cfr.T26.«s31.3201-1», "", none⟩], quote := "employer shall collect from each" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3202-1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3202-1», "c", some 2⟩, rules := [{ kind := .procedure, who := "employer", what := "correct undercollection or overcollection under Subpart G provisions", quote := "shall be corrected in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3202-1», "d", some 3⟩, rules := [{ kind := .procedure, who := "employer", what := "round fractional cent to one cent if one-half cent or more", quote := "disregard any fractional part of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3202-1», "e", some 4⟩, rules := [{ kind := .effect, who := "employer", what := "liable for employee tax on compensation paid whether or not collected", quote := "employer is liable for the" },
+        { kind := .effect, who := "employee", what := "liable for employee tax until collected from him", quote := "employee is also liable for" },
+        { kind := .effect, who := "employer", what := "holds collected employee tax in special trust fund for US", refs := [⟨UsLaw.Usc.T26.«s7501», "", none⟩], quote := "special fund in trust for" },
+        { kind := .exemption, who := "employer", what := "not liable to any person for tax deducted and paid", quote := "not liable to any person" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3202-1», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3202-1», "g/1", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "collect Additional Medicare Tax on compensation exceeding $200,000", when := "calendar year", amt := "$200,000", refs := [⟨UsLaw.Usc.T26.«s3201», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3101», "b/2", some 3⟩], quote := "required to collect from each" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3202-1», "g/2", some 8⟩, rules := [{ kind := .effect, who := "employee", what := "liable to pay Additional Medicare Tax uncollected by employer", refs := [⟨UsLaw.Usc.T26.«s3201», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3101», "b/2", some 3⟩], quote := "employee is liable to pay" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3202-1», "g/3", some 9⟩, rules := [{ kind := .effect, who := "employer", what := "liable for unwithheld Additional Medicare Tax until employee pays", exc := ["employee pays the tax"], refs := [⟨UsLaw.Usc.T26.«s3201», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3101», "b/2", some 3⟩], quote := "liable for the correct amount" },
+        { kind := .effect, who := "employer", what := "remains subject to penalties for failure to withhold", quote := "remain subject to any applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3202-1», "h", some 10⟩, rules := [{ kind := .effect, who := "paragraph (g)", what := "applies to quarters beginning on or after November 29, 2013", when := "on or after November 29, 2013", refs := [⟨UsLaw.Cfr.T26.«s31.3202-1», "g", some 6⟩], quote := "applies to quarters beginning on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s31_3211_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3211-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3211-1», "", none⟩, rules := [{ kind := .effect, who := "employee representative tax", what := "measured by compensation received for services as employee representative", refs := [⟨UsLaw.Cfr.T26.«s31.3231(e)-1», "", none⟩], quote := "measured by the amount of" }] }],
     worded := [none] }
 
-noncomputable def c_s53_6651_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6651-1»,
+noncomputable def c_s31_3211_2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3211-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6651-1», "a", some 0⟩, rules := [{ kind := .other, who := "taxpayer", what := "see part 301 regulations under section 6651", refs := [⟨UsLaw.Usc.T26.«s6651», "", none⟩], quote := "see the regulations under section 6651" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6651-1», "b/1", some 2⟩, rules := [{ kind := .effect, who := "disqualified person", what := "reasonable cause presumed if foundation filed good-faith return", exc := ["paragraph (b)(2) applies"], refs := [⟨UsLaw.Cfr.T26.«s53.6651-1», "b/2", some 3⟩, ⟨UsLaw.Usc.T26.«s4941», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s6651», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s4947», "a/2", some 2⟩], quote := "reasonable cause shall be presumed, for" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6651-1», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "disqualified person", what := "presumption denied where person knew facts precluding good faith", refs := [⟨UsLaw.Cfr.T26.«s53.6651-1», "b/1", some 2⟩], quote := "Paragraph (b)(1) of this section shall" }] }],
-    worded := [some 0, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3211-2», "a", some 0⟩, rules := [{ kind := .effect, who := "Tier 1 employee representative tax rate", what := "equals sum of section 3101(a), 3111(a), 3101(b), and 3111(b) rates", refs := [⟨UsLaw.Usc.T26.«s3101», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3111», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3101», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s3111», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s3231», "e/2/B/i", some 21⟩], quote := "Tier 1 employee representative tax" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3211-2», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "Tier 2 employee representative tax rate", what := "equals percentage set forth in section 3211(a)(2) up to base", refs := [⟨UsLaw.Usc.T26.«s3231», "e/2/B/ii", some 22⟩], quote := "Tier 2 employee representative tax" },
+        { kind := .effect, who := "supplemental annuity tax", what := "imposed at same rate as employer excise tax under section 3221(c)", refs := [⟨UsLaw.Usc.T26.«s3221», "c", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3211-3», "", none⟩], quote := "supplemental annuity tax for each" },
+        { kind := .effect, who := "employee representative tax", what := "computed by multiplying compensation by applicable rate in effect when received", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "a", some 0⟩], quote := "computed by multiplying the amount" },
+        { kind := .effect, who := "employee representative tax", what := "imposed on contribution base minus employee compensation if total exceeds base", cond := ["total compensation exceeds contribution base"], refs := [⟨UsLaw.Cfr.T26.«s31.3201-2», "", none⟩], quote := "imposed on the amount equal" }] }],
+    worded := [some 0, some 3] }
 
-noncomputable def c_s53_6694_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6694-1»,
+noncomputable def c_s31_3211_3 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3211-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6694-1», "a", some 0⟩, rules := [{ kind := .other, who := "tax return preparer", what := "see section 1.6694-1 for section 6694 penalty definitions", refs := [⟨UsLaw.Cfr.T26.«s1.6694-1», "", none⟩, ⟨UsLaw.Usc.T26.«s6694», "", none⟩], quote := "see § 1.6694-1 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6694-1», "b", some 1⟩, rules := [{ kind := .effect, who := "paragraph (a)", what := "apply to returns claims and advice after 2008", when := "after December 31, 2008", refs := [⟨UsLaw.Cfr.T26.«s53.6694-1», "a", some 0⟩], quote := "applicable to returns and claims for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s53_6694_2 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6694-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6694-2», "a", some 0⟩, rules := [{ kind := .penalty, who := "tax return preparer", what := "subject to penalties under section 6694(a)", refs := [⟨UsLaw.Usc.T26.«s6694», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s1.6694-2», "", none⟩], quote := "shall be subject to penalties under" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6694-2», "b", some 1⟩, rules := [{ kind := .effect, who := "section 53.6694-2", what := "apply to returns claims and advice after 2008", when := "after December 31, 2008", quote := "applicable to returns and claims for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s53_6694_3 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6694-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6694-3», "a", some 0⟩, rules := [{ kind := .penalty, who := "tax return preparer", what := "subject to penalties under section 6694(b)", refs := [⟨UsLaw.Usc.T26.«s6694», "b", some 9⟩, ⟨UsLaw.Cfr.T26.«s1.6694-3», "", none⟩], quote := "shall be subject to penalties under" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6694-3», "b", some 1⟩, rules := [{ kind := .effect, who := "section 53.6694-3", what := "apply to returns claims and advice after 2008", when := "after December 31, 2008", quote := "applicable to returns and claims for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s53_6694_4 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6694-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6694-4», "a", some 0⟩, rules := [{ kind := .effect, who := "tax return preparer", what := "apply section 1.6694-4 rules upon paying 15 percent penalty", refs := [⟨UsLaw.Cfr.T26.«s1.6694-4», "", none⟩, ⟨UsLaw.Usc.T26.«s6694», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6694», "b", some 9⟩], quote := "the rules under § 1.6694-4 of" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6694-4», "b", some 1⟩, rules := [{ kind := .effect, who := "section 53.6694-4", what := "apply to returns claims and advice after 2008", when := "after December 31, 2008", quote := "applicable to returns and claims for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s53_6695_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6695-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6695-1», "a", some 0⟩, rules := [{ kind := .penalty, who := "tax return preparer", what := "subject to assessable penalties under section 6695", refs := [⟨UsLaw.Usc.T26.«s6695», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6695», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s6695», "c", some 2⟩, ⟨UsLaw.Usc.T26.«s6695», "d", some 3⟩, ⟨UsLaw.Usc.T26.«s6695», "e", some 4⟩, ⟨UsLaw.Usc.T26.«s6695», "f", some 7⟩, ⟨UsLaw.Cfr.T26.«s1.6695-1», "", none⟩], quote := "shall be subject to penalties for" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6695-1», "b", some 1⟩, rules := [{ kind := .effect, who := "section 53.6695-1", what := "apply to returns and claims filed after 2008", when := "after December 31, 2008", quote := "applicable to returns and claims for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s53_6696_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.6696-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6696-1», "a", some 0⟩, rules := [{ kind := .effect, who := "tax return preparer", what := "apply section 1.6696-1 rules for credit or refund", refs := [⟨UsLaw.Cfr.T26.«s1.6696-1», "", none⟩], quote := "the rules under § 1.6696-1 of" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s53.6696-1», "b", some 1⟩, rules := [{ kind := .effect, who := "section 53.6696-1", what := "apply to returns claims and advice after 2008", when := "after December 31, 2008", quote := "applicable to returns and claims for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s53_7101_1 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s53.7101-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s53.7101-1», "", none⟩, rules := [{ kind := .other, who := "person required to post bond", what := "see part 301 regulations under section 7101", refs := [⟨UsLaw.Usc.T26.«s7101», "", none⟩], quote := "see the regulations under section 7101" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3211-3», "", none⟩, rules := [{ kind := .effect, who := "employee representative supplemental tax", what := "governed by paragraphs (a), (b), and (c) of § 31.3221-3", refs := [⟨UsLaw.Cfr.T26.«s31.3221-3», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3221-3», "b", some 3⟩, ⟨UsLaw.Cfr.T26.«s31.3221-3», "c", some 14⟩], quote := "rules applicable to the supplemental" }] }],
     worded := [none] }
 
-noncomputable def c_s141_4975_13 : Coverage :=
-  { sec := UsLaw.Cfr.T26.«s141.4975-13»,
+noncomputable def c_s31_3212_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3212-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s141.4975-13», "", none⟩, rules := [{ kind := .effect, who := "26 CFR 53.4941(e)-1", what := "controls shared terms until superseded by permanent section 4975 regulations", refs := [⟨UsLaw.Usc.T26.«s4941», "e", some 36⟩, ⟨UsLaw.Usc.T26.«s4975», "f/4", some 146⟩, ⟨UsLaw.Usc.T26.«s4975», "f/5", some 149⟩, ⟨UsLaw.Cfr.T26.«s53.4941(e)-1», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3212-1», "", none⟩, rules := [{ kind := .effect, who := "compensation", what := "determined under § 31.3231(e)-1", refs := [⟨UsLaw.Cfr.T26.«s31.3231(e)-1», "", none⟩], quote := "regulations applicable to compensation" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s51_10, c_s51_11, c_s51_2, c_s51_3, c_s51_4, c_s51_5, c_s51_6, c_s51_6302_1, c_s51_7, c_s51_8, c_s51_9, c_s52_0_1, c_s52_4681_1, c_s52_4682_1, c_s52_4682_2, c_s52_4682_3, c_s52_4682_4, c_s52_4682_5, c_s53_4940_1, c_s53_4941_a__1, c_s53_4941_b__1, c_s53_4941_c__1, c_s53_4941_d__1, c_s53_4941_d__2, c_s53_4941_d__3, c_s53_4941_d__4, c_s53_4941_e__1, c_s53_4941_f__1, c_s53_4942_a__1, c_s53_4942_a__2, c_s53_4942_a__3, c_s53_4942_b__1, c_s53_4942_b__2, c_s53_4942_b__3, c_s53_4943_1, c_s53_4943_10, c_s53_4943_11, c_s53_4943_2, c_s53_4943_3, c_s53_4943_4, c_s53_4943_5, c_s53_4943_6, c_s53_4943_7, c_s53_4943_8, c_s53_4943_9, c_s53_4944_1, c_s53_4944_2, c_s53_4944_3, c_s53_4944_4, c_s53_4944_5, c_s53_4944_6, c_s53_4945_1, c_s53_4945_2, c_s53_4945_3, c_s53_4945_4, c_s53_4945_5, c_s53_4945_6, c_s53_4946_1, c_s53_4947_1, c_s53_4947_2, c_s53_4948_1, c_s53_4951_1, c_s53_4952_1, c_s53_4955_1, c_s53_4958_0, c_s53_4958_1, c_s53_4958_2, c_s53_4958_3, c_s53_4958_4, c_s53_4958_6, c_s53_4958_7, c_s53_4958_8, c_s53_4959_1, c_s53_4960_0, c_s53_4960_1, c_s53_4960_2, c_s53_4960_3, c_s53_4960_4, c_s53_4960_6, c_s53_4961_1, c_s53_4961_2, c_s53_4963_1, c_s53_4965_1, c_s53_4965_2, c_s53_4965_3, c_s53_4965_4, c_s53_4965_5, c_s53_4965_6, c_s53_4965_7, c_s53_4965_8, c_s53_4965_9, c_s53_4968_1, c_s53_4968_2, c_s53_4968_3, c_s53_4968_4, c_s53_6001_1, c_s53_6011_1, c_s53_6011_4, c_s53_6060_1, c_s53_6061_1, c_s53_6065_1, c_s53_6071_1, c_s53_6081_1, c_s53_6091_1, c_s53_6091_2, c_s53_6107_1, c_s53_6109_1, c_s53_6151_1, c_s53_6161_1, c_s53_6165_1, c_s53_6601_1, c_s53_6651_1, c_s53_6694_1, c_s53_6694_2, c_s53_6694_3, c_s53_6694_4, c_s53_6695_1, c_s53_6696_1, c_s53_7101_1, c_s141_4975_13]
+noncomputable def c_s31_3221_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3221-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-1», "a", some 0⟩, rules := [{ kind := .effect, who := "employer tax", what := "measured by amount of compensation paid by employer to employees", refs := [⟨UsLaw.Cfr.T26.«s31.3231(e)-1», "", none⟩], quote := "measured by the amount of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-1», "c", some 2⟩, rules := [{ kind := .procedure, who := "employer", what := "correct underpayment or overpayment under Subpart G provisions", quote := "shall be corrected in accordance" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s31_3221_2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3221-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-2», "a", some 0⟩, rules := [{ kind := .effect, who := "Tier 1 employer tax rate", what := "equals sum of tax rates under sections 3111(a) and 3111(b)", refs := [⟨UsLaw.Usc.T26.«s3111», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3111», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s3231», "e/2/B/i", some 21⟩], quote := "Tier 1 employer tax rate" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-2», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "Tier 2 employer tax rate", what := "equals percentage in section 3221(b) applied up to contribution base", refs := [⟨UsLaw.Usc.T26.«s3221», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s3231», "e/2/B/ii", some 22⟩], quote := "Tier 2 employer tax rate" },
+        { kind := .effect, who := "supplemental annuity tax", what := "imposed at rate determined each calendar quarter by Railroad Retirement Board", refs := [⟨UsLaw.Cfr.T26.«s31.3221-3», "", none⟩], quote := "supplemental annuity tax for each" },
+        { kind := .effect, who := "employer tax", what := "computed by multiplying compensation by applicable rate in effect when paid", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)-2», "a", some 0⟩], quote := "computed by multiplying the amount" }] }],
+    worded := [some 0, some 3] }
+
+noncomputable def c_s31_3221_3 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3221-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-3», "a", some 0⟩, rules := [{ kind := .effect, who := "employer", what := "liable for excise tax on work-hours of compensation", refs := [⟨UsLaw.Usc.T26.«s3221», "c", some 2⟩, ⟨UsLaw.Usc.T26.«s3231», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3231», "e", some 11⟩], quote := "Section 3221(c) imposes an excise tax" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-3», "b", some 3⟩, rules := [{ kind := .definition, who := "work-hours", what := "hours for which employee is compensated", refs := [⟨UsLaw.Usc.T26.«s3221», "c", some 2⟩], quote := "work-hours are hours for which" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-3», "b/1/i", some 5⟩, rules := [{ kind := .effect, who := "work-hours", what := "include regular time, overtime, paid time, and conversion hours", quote := "Work-hours include regular time worked" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-3», "b/1/ii", some 6⟩, rules := [{ kind := .effect, who := "work-hours", what := "exclude statutory compensation exclusions, traveling expenses, bonuses, and severance", refs := [⟨UsLaw.Usc.T26.«s3231», "e", some 11⟩], quote := "Payments excluded from work-hours" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-3», "b/3/ii", some 10⟩, rules := [{ kind := .procedure, who := "employer", what := "calculate work-hours under specific hourly, periodic, conversion, or safe-harbor rules", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-3», "d/2/i", some 20⟩, rules := [{ kind := .definition, who := "safe harbor number", what := "number established in guidance promulgated by Commissioner", quote := "safe harbor number is the number" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-3», "d/2/ii", some 21⟩, rules := [{ kind := .definition, who := "employee", what := "individual paid compensation during the month", scope := "paragraph (d)", refs := [⟨UsLaw.Cfr.T26.«s31.3231(e)-1», "", none⟩], quote := "employee is any individual who is" }] }],
+    worded := [some 0, some 3, some 5, some 6, some 10, some 20, some 21] }
+
+noncomputable def c_s31_3221_4 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3221-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-4», "a", some 0⟩, rules := [{ kind := .exemption, who := "employer", what := "exempt from section 3221(c) tax for employees covered by supplemental pension", cond := ["plan meets paragraphs (b) and (c)"], refs := [⟨UsLaw.Usc.T26.«s3221», "c", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3221-4», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s31.3221-4», "c", some 6⟩], quote := "excise tax imposed by section 3221(c) does not apply" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-4», "b", some 1⟩, rules := [{ kind := .definition, who := "supplemental pension plan", what := "pension plan providing determinable retirement benefits with RRB private-pension determination", refs := [⟨UsLaw.Cfr.T26.«s1.401-1», "b/1/i", some 19⟩, ⟨UsLaw.Cfr.T20.«s216.42», "d", some 6⟩, ⟨UsLaw.Usc.T45.«s231a», "b", some 10⟩], quote := "plan is a supplemental pension plan" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-4», "c", some 6⟩, rules := [{ kind := .definition, who := "plan established pursuant to collective bargaining", what := "employee in unit covered by agreement found collective bargaining by Secretary of Labor", refs := [⟨UsLaw.Cfr.T26.«s1.410(b)-6», "d/2", some 15⟩], quote := "plan is established pursuant to a collective" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-4», "d", some 7⟩, rules := [{ kind := .effect, who := "employer", what := "liable for substitute excise tax equal to supplemental annuity plus administrative costs", cond := ["employer excepted under section 3221(d)"], refs := [⟨UsLaw.Usc.T45.«s231a», "b", some 10⟩, ⟨UsLaw.Cfr.T26.«s31.3221-4», "a", some 0⟩], quote := "imposes an excise tax on any employer" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-4», "e", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 6, some 7, some 8] }
+
+noncomputable def c_s31_3221_5 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3221-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-5», "a", some 0⟩, rules := [{ kind := .effect, who := "employer", what := "erroneous FFCRA credit refund treated as section 3221(a) tax underpayment", refs := [⟨UsLaw.Usc.T26.«s3221», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6402», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6413», "b", some 6⟩], quote := "shall be treated as an underpayment" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-5», "b", some 1⟩, rules := [{ kind := .effect, who := "employer", what := "erroneous CARES Act credit refund treated as section 3221(a) tax underpayment", refs := [⟨UsLaw.Usc.T26.«s3221», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6402», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s6413», "b", some 6⟩], quote := "shall be treated as an underpayment of the taxes" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-5», "c", some 2⟩, rules := [{ kind := .procedure, who := "Secretary", what := "account for advance credit amounts in determining erroneously refunded credits", quote := "must take into account any amount" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-5», "d", some 3⟩, rules := [{ kind := .definition, who := "employer", what := "includes statutory third party payors and common law employer clients", refs := [⟨UsLaw.Usc.T26.«s3221», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3401», "d", some 43⟩, ⟨UsLaw.Usc.T26.«s3504», "", none⟩, ⟨UsLaw.Usc.T26.«s3511», "", none⟩], quote := "include persons treated as the employer" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3221-5», "e", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s31_3231_a__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3231(a)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "employer", what := "carrier subject to 49 U.S.C. subtitle IV part A", quote := "Any carrier, that is, any" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "employer", what := "company directly or indirectly owned, controlled by, or under common control with carrier", refs := [⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/1", some 1⟩], quote := "Which is directly or indirectly owned" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "employer", what := "controlled company operating equipment/facility or performing non-casual service connected to rail transport", refs := [⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/2/i", some 3⟩], quote := "Which operates any equipment or facility" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/2/ii/b", some 6⟩, rules := [{ kind := .definition, who := "employer", what := "receiver, trustee, or organization controlled by carriers, or national railway labor organization", refs := [⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/2", some 2⟩], quote := "(b) The receipt, delivery, elevation, transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "c", some 12⟩, rules := [{ kind := .definition, who := "casual", what := "service or operation irregular, infrequent, or insubstantial", scope := "paragraph (a)(2)", refs := [⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/2", some 2⟩], quote := "casual applies when the service rendered" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "d", some 13⟩, rules := [{ kind := .exemption, who := "street, interurban, or suburban electric railway", what := "not an employer", exc := ["operating as part of general steam-railroad system"], quote := "does not include any street, interurban" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "e", some 14⟩, rules := [{ kind := .exemption, who := "coal mining or supplying company", what := "not an employer by reason of coal mining or tipple delivery", quote := "does not include any company by reason" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "f", some 15⟩, rules := [{ kind := .power, who := "Internal Revenue Service", what := "segregate rail service business from nonrail service business of controlled company", refs := [⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/2", some 2⟩], quote := "appropriate to segregate those businesses engaged" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s31_3231_b__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3231(b)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "employee", what := "individual in service of employers for compensation", refs := [⟨UsLaw.Usc.T26.«s3231», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3231», "d", some 3⟩, ⟨UsLaw.Usc.T26.«s3231», "e", some 11⟩], quote := "is an employee within the meaning" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "individual in service of employer", what := "individual subject to continuing supervisory authority", quote := "subject to the continuing authority of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "individual in service of employer", what := "individual rendering professional services integrated into staff", quote := "rendering professional or technical services and" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/1/iii", some 4⟩, rules := [{ kind := .definition, who := "individual in service of employer", what := "individual rendering operational personal services on property", quote := "rendering, on the property used in" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/2", some 5⟩, rules := [{ kind := .effect, who := "right of employer to direct manner", what := "right to control suffices without actual direction", refs := [⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/1/i", some 2⟩], quote := "sufficient if the employer has the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/3", some 6⟩, rules := [{ kind := .effect, who := "independent contractor", what := "not in service of employer under (a)(1)(i)", refs := [⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/1/iii", some 4⟩], quote := "is not, as to such services," }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/4", some 7⟩, rules := [{ kind := .procedure, who := "IRS", what := "determine employee status upon examination of facts", quote := "determined upon an examination of the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/5", some 8⟩, rules := [{ kind := .effect, who := "employee designation", what := "partner or contractor designation is immaterial", quote := "of no consequence that he is" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/6", some 9⟩, rules := [{ kind := .effect, who := "classes of employees", what := "superintendents, managers, and officers are employees; directors not", quote := "superintendents, managers, and other supervisory" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/7", some 10⟩, rules := [{ kind := .effect, who := "domestic service", what := "citizenship, residence, or contract location immaterial", scope := "United States", quote := "citizenship or residence of the individual," }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/8", some 11⟩, rules := [{ kind := .effect, who := "foreign employer's worker", what := "in service only for US services", exc := ["local lodge or general committee"], scope := "United States", quote := "deemed to be in the service" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/9", some 12⟩, rules := [{ kind := .effect, who := "domestic employer's worker", what := "in service whether services rendered within or without US", exc := ["foreign resident required by foreign law"], quote := "in the service of such employer" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a/10", some 13⟩, rules := [{ kind := .exemption, who := "coal mining worker", what := "excluded from employee while in specified coal operations", quote := "does not include any individual while" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "b/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "b/1/i", some 16⟩, rules := [{ kind := .definition, who := "worker of local lodge", what := "in service if members work for domestic employer", refs := [⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/6", some 10⟩], quote := "All, or substantially all, the individuals" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "b/1/ii", some 17⟩, rules := [{ kind := .definition, who := "worker of local lodge", what := "in service if lodge headquarters in US", scope := "United States", refs := [⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/6", some 10⟩], quote := "headquarters of such local lodge or" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "b/2", some 18⟩, rules := [{ kind := .effect, who := "worker of local lodge", what := "not employee unless in carrier service on/after 1935-08-29", when := "on or after August 29, 1935", refs := [⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "b/2", some 18⟩], quote := "not an employee within the meaning" },
+        { kind := .effect, who := "individual", what := "deemed in employment relation to carrier on 1935-08-29", cond := ["qualifying under (a), (b), (c), or (d)"], exc := ["pension granted before date", "not in service"], when := "August 29, 1935", refs := [⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/6", some 10⟩], quote := "deemed to have been in the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "c/1", some 20⟩, rules := [{ kind := .definition, who := "worker of general committee", what := "in service if representing qualifying local lodge", refs := [⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "b/1", some 15⟩], quote := "representing a local lodge or division" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "c/2", some 21⟩, rules := [{ kind := .definition, who := "worker of general committee", what := "in service if represented members work for domestic employer", quote := "All, or substantially all, the individuals" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "c/3", some 22⟩, rules := [{ kind := .effect, who := "general chairman", what := "remuneration prorated by US mileage formula", amt := "proportional or zero if under 10%", refs := [⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "b/1", some 15⟩], quote := "only a part of his remuneration" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 20, some 21, some 22] }
+
+noncomputable def c_s31_3231_c__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3231(c)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(c)-1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(c)-1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "employee representative", what := "non-employer rail organization officer in service and authorized", refs := [⟨UsLaw.Usc.T26.«s3231», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/5", some 9⟩, ⟨UsLaw.Cfr.T26.«s31.3231(a)-1», "a/6", some 10⟩], quote := "Any officer or official representative of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(c)-1», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(c)-1», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(c)-1», "a/2", some 4⟩, rules := [{ kind := .definition, who := "employee representative", what := "individual regularly assigned to or employed by employee representative", refs := [⟨UsLaw.Cfr.T26.«s31.3231(c)-1», "a/1", some 1⟩], quote := "regularly assigned to or regularly employed" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(c)-1», "b", some 5⟩, rules := [{ kind := .effect, who := "individual", what := "citizenship or residence material only to service status", refs := [⟨UsLaw.Cfr.T26.«s31.3231(b)-1», "a", some 0⟩], quote := "citizenship or residence is material only" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s31_3231_d__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3231(d)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(d)-1», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s31_3231_e__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3231(e)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(e)-1», "a", some 0⟩, rules := [{ kind := .definition, who := "compensation", what := "wages under section 3121(a) with RRTA modifications", refs := [⟨UsLaw.Usc.T26.«s3121», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3121», "b/9", some 110⟩, ⟨UsLaw.Usc.T26.«s3231», "e", some 11⟩, ⟨UsLaw.Cfr.T26.«s31.3123-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-3», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3121(a)-1T», "", none⟩, ⟨UsLaw.Cfr.T26.«s1.61-22», "", none⟩, ⟨UsLaw.Cfr.T26.«s1.7872-15», "", none⟩], quote := "has the same meaning as the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(e)-1», "b/1", some 8⟩, rules := [{ kind := .effect, who := "compensation", what := "disregard monthly local lodge pay under $25", cond := ["monthly compensation under $25"], amt := "$25", refs := [⟨UsLaw.Usc.T26.«s3201», "", none⟩, ⟨UsLaw.Usc.T26.«s3221», "", none⟩], quote := "is less than $25, the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(e)-1», "b/2", some 9⟩, rules := [{ kind := .effect, who := "convention delegate", what := "disregard compensation if no prior qualifying service", refs := [⟨UsLaw.Usc.T26.«s3201», "", none⟩, ⟨UsLaw.Usc.T26.«s3221», "", none⟩], quote := "delegate to a national or international" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(e)-1», "b/3", some 10⟩, rules := [] }],
+    worded := [some 0, some 8, some 9, some 10] }
+
+noncomputable def c_s31_3231_e__2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3231(e)-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3231(e)-2», "", none⟩, rules := [{ kind := .effect, who := "compensation", what := "excludes remuneration in excess of applicable contribution base", refs := [⟨UsLaw.Cfr.T26.«s31.3121(a)(1)-1», "", none⟩], quote := "does not include any remuneration paid" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3301_1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3301-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3301-1», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "pay tax", refs := [⟨UsLaw.Usc.T26.«s3306», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s31.3306(a)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3302(a)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3302(c)-1», "", none⟩], quote := "Every person who is an employer" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3301_2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3301-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3301-2», "", none⟩, rules := [{ kind := .effect, who := "tax", what := "measured by wages paid during calendar year", when := "after December 31, 1938", refs := [⟨UsLaw.Cfr.T26.«s31.3306(b)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3306(c)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3306(c)-3», "", none⟩], quote := "measured by the amount of wages" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3301_3 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3301-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3301-3», "a", some 0⟩, rules := [{ kind := .effect, who := "rate of tax", what := "tax rate on wages paid after 1954", when := "1964 and subsequent calendar years", amt := "3.1 percent", quote := "rates of tax with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3301-3», "b", some 1⟩, rules := [{ kind := .procedure, who := "employer", what := "compute tax by applying rate to calendar wages", when := "after December 31, 1938", quote := "computed by applying to the wages" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s31_3301_4 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3301-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3301-4», "", none⟩, rules := [{ kind := .definition, who := "wages paid", what := "wages actually or constructively paid without substantial restriction", refs := [⟨UsLaw.Cfr.T26.«s31.6011(a)-3», "", none⟩], quote := "paid when actually or constructively paid" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3302_a__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3302(a)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(a)-1», "a", some 0⟩, rules := [{ kind := .right, who := "taxpayer", what := "credit total contributions paid into certified State unemployment fund", exc := ["State not duly certified for calendar year"], refs := [⟨UsLaw.Usc.T26.«s3304», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3306», "c", some 47⟩, ⟨UsLaw.Cfr.T26.«s31.3302(b)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3302(c)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3302(a)-1», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s31.3302(a)-1», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(a)-1», "b", some 1⟩, rules := [{ kind := .effect, who := "contributions", what := "allowable as credit only if paid with respect to year", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(a)-1», "c", some 2⟩, rules := [{ kind := .effect, who := "credit", what := "disallowed if contributions not paid prior to expiration of limitation", refs := [⟨UsLaw.Cfr.T26.«s301.6511(a)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s301.6402-2», "", none⟩, ⟨UsLaw.Cfr.T26.«s301.6404-1», "", none⟩], quote := "" },
+        { kind := .right, who := "taxpayer", what := "credit timely contributions paid up to total allowable credits", cond := ["paid on or before last filing day"], refs := [⟨UsLaw.Cfr.T26.«s31.3302(c)-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.6071(a)-1», "", none⟩], quote := "" },
+        { kind := .right, who := "taxpayer", what := "credit late contributions up to 90 percent of timely amount", cond := ["paid after last filing day"], refs := [⟨UsLaw.Cfr.T26.«s301.6402-2», "", none⟩, ⟨UsLaw.Cfr.T26.«s301.6404-1», "", none⟩], quote := "" },
+        { kind := .effect, who := "contributions", what := "deemed paid at time of erroneous payment", refs := [⟨UsLaw.Cfr.T26.«s31.6011(a)-3», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s31_3302_a__2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3302(a)-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(a)-2», "", none⟩, rules := [{ kind := .duty, who := "taxpayer", what := "advise district director of refund and pay resulting tax and interest", cond := ["State refunds contribution credited against tax"], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s31_3302_a__3 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3302(a)-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(a)-3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(a)-3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(a)-3», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "submit State officer certificate showing contributions paid timely", refs := [⟨UsLaw.Cfr.T26.«s31.3302(a)-3», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(a)-3», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "submit State officer certificate showing amounts and dates paid late", refs := [⟨UsLaw.Cfr.T26.«s31.3302(a)-3», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(a)-3», "b", some 3⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "submit verified statement that no contribution was deducted from remuneration", refs := [⟨UsLaw.Cfr.T26.«s31.3302(a)-3», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(a)-3», "c", some 4⟩, rules := [{ kind := .power, who := "Commissioner or district director", what := "require additional proof to establish right to section 3302(a) credit", refs := [⟨UsLaw.Cfr.T26.«s31.3302(a)-3», "", none⟩, ⟨UsLaw.Usc.T26.«s3302», "a", some 0⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s31_3302_b__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3302(b)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(b)-1», "a", some 0⟩, rules := [{ kind := .right, who := "taxpayer", what := "additional credit for relieved contributions under certified State law", exc := ["State law not certified under section 3303"], refs := [⟨UsLaw.Usc.T26.«s3302», "b", some 6⟩, ⟨UsLaw.Usc.T26.«s3303», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3302(a)-1», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(b)-1», "b", some 1⟩, rules := [{ kind := .power, who := "Commissioner", what := "determine computation of additional credit when certification covers particular provisions", cond := ["certification covers particular provisions"], refs := [⟨UsLaw.Usc.T26.«s3303», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(b)-1», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(b)-1», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "additional credit", what := "equals amount under (b)(1)(i) minus amount under (b)(1)(ii)", refs := [⟨UsLaw.Cfr.T26.«s31.3302(b)-1», "b/1/i", some 3⟩, ⟨UsLaw.Usc.T26.«s3303», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(b)-1», "c", some 6⟩, rules := [{ kind := .effect, who := "additional credit", what := "aggregate of separate computations for each State law", refs := [⟨UsLaw.Cfr.T26.«s31.3302(b)-1», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s31.3302(c)-1», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 6] }
+
+noncomputable def c_s31_3302_b__2 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3302(b)-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(b)-2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(b)-2», "a", some 0⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "submit to Commissioner State certificate showing highest contribution rate", refs := [⟨UsLaw.Cfr.T26.«s31.3302(b)-2», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(b)-2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(b)-2», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "submit to district director State certificate showing total subject remuneration", refs := [⟨UsLaw.Cfr.T26.«s31.3302(b)-2», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(b)-2», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "submit to district director State certificate showing applied contribution rates", refs := [⟨UsLaw.Cfr.T26.«s31.3302(b)-2», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(b)-2», "c", some 4⟩, rules := [{ kind := .power, who := "Commissioner or district director", what := "require additional proof to establish right to section 3302(b) credit", refs := [⟨UsLaw.Cfr.T26.«s31.3302(b)-2», "", none⟩, ⟨UsLaw.Usc.T26.«s3302», "b", some 6⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s31_3302_c__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3302(c)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(c)-1», "a", some 0⟩, rules := [{ kind := .effect, who := "credit reductions", what := "apply separately from each other", quote := "applies separately from, and in addition" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(c)-1», "b", some 1⟩, rules := [{ kind := .effect, who := "credit", what := "aggregate under 3302(a)-(b) <= 2.7% wages", refs := [⟨UsLaw.Usc.T26.«s3302», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3302», "b", some 6⟩], quote := "shall not exceed 90 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(c)-1», "c", some 2⟩, rules := [{ kind := .effect, who := "credits", what := "reduced for Alaska or Michigan", when := "1961, 1962", refs := [⟨UsLaw.Usc.T26.«s3302», "", none⟩], quote := "total credits otherwise allowable under section" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(c)-1», "c/1/ii", some 7⟩, rules := [{ kind := .effect, who := "credits", what := "reduced for title XII advances after 1962", exc := ["balance repaid before Nov 10", "certified payment made"], refs := [⟨UsLaw.Usc.T26.«s3302», "c/2", some 9⟩], quote := "shall be reduced for the taxable" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(c)-1», "c/3/i", some 15⟩, rules := [{ kind := .effect, who := "credits", what := "reduced for 1958 Act compensation", exc := ["Treasury restored or State pays certified amount"], refs := [⟨UsLaw.Usc.T26.«s3302», "", none⟩], quote := "shall be reduced unless prior" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(c)-1», "c/3/ii", some 16⟩, rules := [{ kind := .effect, who := "credits", what := "reduced by specified percentage of attributable wages", refs := [⟨UsLaw.Usc.T26.«s3302», "", none⟩], quote := "credit reduction for a taxable year" }] }],
+    worded := [some 0, some 1, some 2, some 7, some 15, some 16] }
+
+noncomputable def c_s31_3302_d__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3302(d)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(d)-1», "a", some 0⟩, rules := [{ kind := .effect, who := "tax imposed", what := "computed at rate of 3 percent", refs := [⟨UsLaw.Usc.T26.«s3301», "", none⟩, ⟨UsLaw.Usc.T26.«s3302», "c", some 7⟩], quote := "computed at the rate of 3" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(d)-1», "b", some 1⟩, rules := [{ kind := .definition, who := "wages attributable to a particular State", what := "wages subject to State unemployment law", refs := [⟨UsLaw.Usc.T26.«s3302», "c/2", some 9⟩, ⟨UsLaw.Usc.T26.«s3302», "c/3", some 19⟩], quote := "wages are attributable to a particular" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(d)-1», "c", some 2⟩, rules := [{ kind := .definition, who := "Employment Security Act of 1960", what := "title V of Social Security Amendments of 1960", refs := [⟨UsLaw.Usc.T26.«s3302», "c/2", some 9⟩], quote := "means title V of the Social" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s31_3302_e__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3302(e)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(e)-1», "a", some 0⟩, rules := [{ kind := .right, who := "taxpayer", what := "credit under 3302(e) as successor employer", cond := ["acquires substantially all predecessor property", "employs predecessor employees immediately after"], refs := [⟨UsLaw.Usc.T26.«s3302», "e", some 36⟩], quote := "taxpayer may be entitled to an" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(e)-1», "b/1", some 2⟩, rules := [{ kind := .effect, who := "credit under 3302(e)", what := "predecessor credit without regard to 3302(c) limits", exc := ["remuneration paid to other employees"], refs := [⟨UsLaw.Usc.T26.«s3302», "e", some 36⟩, ⟨UsLaw.Usc.T26.«s3302», "c", some 7⟩, ⟨UsLaw.Cfr.T26.«s31.3302(e)-1», "b/2", some 3⟩], quote := "amount of credit to which the" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(e)-1», "b/2", some 3⟩, rules := [{ kind := .effect, who := "credit under 3302(e)", what := "predecessor credit multiplied by qualifying remuneration fraction", cond := ["predecessor paid remuneration to other employees"], refs := [⟨UsLaw.Usc.T26.«s3302», "e", some 36⟩, ⟨UsLaw.Cfr.T26.«s31.3302(e)-1», "b/1", some 2⟩], quote := "entitled only to a portion of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(e)-1», "b/3", some 4⟩, rules := [{ kind := .effect, who := "credit", what := "aggregate under 3302(a), (b), (e) subject to 3302(c)", refs := [⟨UsLaw.Usc.T26.«s3302», "c", some 7⟩], quote := "subject to the limits in section" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(e)-1», "c", some 5⟩, rules := [{ kind := .duty, who := "taxpayer", what := "submit required proof to district director", refs := [⟨UsLaw.Usc.T26.«s3302», "e", some 36⟩], quote := "Credit under section 3302(e) shall" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3302(e)-1», "d", some 6⟩, rules := [] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s31_3306_a__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3306(a)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3306(a)-1», "a", some 0⟩, rules := [{ kind := .definition, who := "employer", what := "person employing 4+ individuals on 20+ days", refs := [⟨UsLaw.Usc.T26.«s3306», "c", some 47⟩, ⟨UsLaw.Usc.T26.«s3306», "d", some 91⟩], quote := "is with respect to such year" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3306(a)-1», "b", some 4⟩, rules := [{ kind := .effect, who := "employment days count", what := "days need not be consecutive; employees vary", quote := "need not be consecutive weeks" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3306(a)-1», "c", some 5⟩, rules := [{ kind := .effect, who := "employee count", what := "count each employee performing employment services", refs := [⟨UsLaw.Usc.T26.«s3306», "c", some 47⟩], quote := "each employee is counted with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3306(a)-1», "d", some 6⟩, rules := [{ kind := .effect, who := "employee count", what := "subject to inclusion and exclusion under 3306(d)", refs := [⟨UsLaw.Usc.T26.«s3306», "d", some 91⟩], quote := "employee is counted with respect to" }] }],
+    worded := [some 0, some 4, some 5, some 6] }
+
+noncomputable def c_s31_3306_b__1__1 : Coverage :=
+  { sec := UsLaw.Cfr.T26.«s31.3306(b)(1)-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3306(b)(1)-1», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "remuneration", what := "excluded from wages above first $3,000 paid yearly", amt := "$3,000", quote := "exceeds the first $3,000 of remuneration" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3306(b)(1)-1», "a/2", some 2⟩, rules := [{ kind := .effect, who := "$3,000 limitation", what := "applies if remuneration paid during calendar year exceeds $3,000", amt := "$3,000", quote := "applies only if the remuneration paid during" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3306(b)(1)-1», "a/3", some 3⟩, rules := [{ kind := .effect, who := "$3,000 limitation", what := "applies separately to remuneration paid by each employer", amt := "$3,000", quote := "remuneration paid during such calendar year by" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3306(b)(1)-1», "b/1", some 5⟩, rules := [{ kind := .effect, who := "successor employer", what := "predecessor remuneration considered paid by successor", cond := ["successor acquires business property and continues employee"], refs := [⟨UsLaw.Cfr.T26.«s31.3306(b)(1)-1», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s3306», "a", some 0⟩], quote := "considered as having been paid by such" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3306(b)(1)-1», "b/2", some 6⟩, rules := [{ kind := .effect, who := "predecessor wages", what := "treated as paid to employee by successor", cond := ["property acquired", "employee continued", "wages paid calendar year"], refs := [⟨UsLaw.Cfr.T26.«s31.3306(b)(1)-1», "b/2/i", some 7⟩, ⟨UsLaw.Cfr.T26.«s31.3306(b)(1)-1», "b/2/ii", some 8⟩, ⟨UsLaw.Cfr.T26.«s31.3306(b)(1)-1», "b/2/iii", some 9⟩], quote := "treated as having been paid to such" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3306(b)(1)-1», "b/2/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3306(b)(1)-1», "b/2/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3306(b)(1)-1», "b/2/iii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3306(b)(1)-1», "b/3", some 10⟩, rules := [{ kind := .effect, who := "property acquisition", what := "method of acquisition by employer is immaterial", quote := "method of acquisition by an employer of" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3306(b)(1)-1», "b/4", some 11⟩, rules := [{ kind := .definition, who := "separate unit property", what := "all property used in essential operation or self-sustaining entity", quote := "Substantially all the property used in a" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3306(b)(1)-1», "b/5", some 12⟩, rules := [{ kind := .right, who := "successor employer", what := "receives credit for predecessor wages paid to employee", cond := ["employee employed immediately prior and immediately after"], quote := "successor may receive credit for wages paid" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def all : List Coverage := [c_s31_0_1, c_s31_0_2, c_s31_0_3, c_s31_0_4, c_s31_3101_1, c_s31_3101_2, c_s31_3101_3, c_s31_3102_1, c_s31_3102_2, c_s31_3102_3, c_s31_3102_4, c_s31_3111_1, c_s31_3111_2, c_s31_3111_3, c_s31_3111_4, c_s31_3111_5, c_s31_3111_6, c_s31_3112_1, c_s31_3121_a__1__1, c_s31_3121_a__10__1, c_s31_3121_a__11__1, c_s31_3121_a__12__1, c_s31_3121_a__13__1, c_s31_3121_a__14__1, c_s31_3121_a__15__1, c_s31_3121_a__18__1, c_s31_3121_a__2__1, c_s31_3121_a__3__1, c_s31_3121_a__4__1, c_s31_3121_a__5__1, c_s31_3121_a__5__2, c_s31_3121_a__6__1, c_s31_3121_a__7__1, c_s31_3121_a__8__1, c_s31_3121_a__1, c_s31_3121_a__1T, c_s31_3121_a__2, c_s31_3121_a__3, c_s31_3121_b__1__1, c_s31_3121_b__10__1, c_s31_3121_b__10__2, c_s31_3121_b__11__1, c_s31_3121_b__12__1, c_s31_3121_b__13__1, c_s31_3121_b__14__1, c_s31_3121_b__15__1, c_s31_3121_b__16__1, c_s31_3121_b__17__1, c_s31_3121_b__18__1, c_s31_3121_b__19__1, c_s31_3121_b__2__1, c_s31_3121_b__20__1, c_s31_3121_b__3__1, c_s31_3121_b__4__1, c_s31_3121_b__5__1, c_s31_3121_b__6__1, c_s31_3121_b__7__1, c_s31_3121_b__7__2, c_s31_3121_b__8__1, c_s31_3121_b__9__1, c_s31_3121_b__1, c_s31_3121_b__2, c_s31_3121_b__3, c_s31_3121_b__4, c_s31_3121_c__1, c_s31_3121_d__1, c_s31_3121_d__2, c_s31_3121_e__1, c_s31_3121_f__1, c_s31_3121_g__1, c_s31_3121_h__1, c_s31_3121_i__1, c_s31_3121_i__2, c_s31_3121_i__3, c_s31_3121_i__4, c_s31_3121_j__1, c_s31_3121_l__1, c_s31_3121_o__1, c_s31_3121_q__1, c_s31_3121_r__1, c_s31_3121_s__1, c_s31_3121_v__2__1, c_s31_3121_v__2__2, c_s31_3123_1, c_s31_3127_1, c_s31_3131_1, c_s31_3132_1, c_s31_3134_1, c_s31_3201_1, c_s31_3201_2, c_s31_3202_1, c_s31_3211_1, c_s31_3211_2, c_s31_3211_3, c_s31_3212_1, c_s31_3221_1, c_s31_3221_2, c_s31_3221_3, c_s31_3221_4, c_s31_3221_5, c_s31_3231_a__1, c_s31_3231_b__1, c_s31_3231_c__1, c_s31_3231_d__1, c_s31_3231_e__1, c_s31_3231_e__2, c_s31_3301_1, c_s31_3301_2, c_s31_3301_3, c_s31_3301_4, c_s31_3302_a__1, c_s31_3302_a__2, c_s31_3302_a__3, c_s31_3302_b__1, c_s31_3302_b__2, c_s31_3302_c__1, c_s31_3302_d__1, c_s31_3302_e__1, c_s31_3306_a__1, c_s31_3306_b__1__1]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s51_10, c_s51_11, c_s51_2, c_s51_3, c_s51_4, c_s51_5, c_s51_6, c_s51_6302_1, c_s51_7, c_s51_8, c_s51_9, c_s52_0_1, c_s52_4681_1, c_s52_4682_1, c_s52_4682_2, c_s52_4682_3, c_s52_4682_4, c_s52_4682_5, c_s53_4940_1, c_s53_4941_a__1, c_s53_4941_b__1, c_s53_4941_c__1, c_s53_4941_d__1, c_s53_4941_d__2, c_s53_4941_d__3, c_s53_4941_d__4, c_s53_4941_e__1, c_s53_4941_f__1, c_s53_4942_a__1].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s53_4942_a__2, c_s53_4942_a__3, c_s53_4942_b__1, c_s53_4942_b__2, c_s53_4942_b__3, c_s53_4943_1, c_s53_4943_10, c_s53_4943_11, c_s53_4943_2, c_s53_4943_3, c_s53_4943_4, c_s53_4943_5, c_s53_4943_6, c_s53_4943_7, c_s53_4943_8, c_s53_4943_9, c_s53_4944_1, c_s53_4944_2, c_s53_4944_3, c_s53_4944_4, c_s53_4944_5, c_s53_4944_6, c_s53_4945_1, c_s53_4945_2, c_s53_4945_3, c_s53_4945_4, c_s53_4945_5, c_s53_4945_6, c_s53_4946_1, c_s53_4947_1, c_s53_4947_2, c_s53_4948_1, c_s53_4951_1, c_s53_4952_1, c_s53_4955_1, c_s53_4958_0, c_s53_4958_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s53_4958_2, c_s53_4958_3, c_s53_4958_4, c_s53_4958_6, c_s53_4958_7, c_s53_4958_8, c_s53_4959_1, c_s53_4960_0, c_s53_4960_1, c_s53_4960_2, c_s53_4960_3, c_s53_4960_4, c_s53_4960_6, c_s53_4961_1, c_s53_4961_2, c_s53_4963_1, c_s53_4965_1, c_s53_4965_2, c_s53_4965_3, c_s53_4965_4, c_s53_4965_5, c_s53_4965_6, c_s53_4965_7, c_s53_4965_8, c_s53_4965_9, c_s53_4968_1, c_s53_4968_2, c_s53_4968_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s53_4968_4, c_s53_6001_1, c_s53_6011_1, c_s53_6011_4, c_s53_6060_1, c_s53_6061_1, c_s53_6065_1, c_s53_6071_1, c_s53_6081_1, c_s53_6091_1, c_s53_6091_2, c_s53_6107_1, c_s53_6109_1, c_s53_6151_1, c_s53_6161_1, c_s53_6165_1, c_s53_6601_1, c_s53_6651_1, c_s53_6694_1, c_s53_6694_2, c_s53_6694_3, c_s53_6694_4, c_s53_6695_1, c_s53_6696_1, c_s53_7101_1, c_s141_4975_13].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s31_0_1, c_s31_0_2, c_s31_0_3, c_s31_0_4, c_s31_3101_1, c_s31_3101_2, c_s31_3101_3, c_s31_3102_1, c_s31_3102_2, c_s31_3102_3, c_s31_3102_4, c_s31_3111_1, c_s31_3111_2, c_s31_3111_3, c_s31_3111_4, c_s31_3111_5, c_s31_3111_6, c_s31_3112_1, c_s31_3121_a__1__1, c_s31_3121_a__10__1, c_s31_3121_a__11__1, c_s31_3121_a__12__1, c_s31_3121_a__13__1, c_s31_3121_a__14__1, c_s31_3121_a__15__1, c_s31_3121_a__18__1, c_s31_3121_a__2__1, c_s31_3121_a__3__1, c_s31_3121_a__4__1, c_s31_3121_a__5__1, c_s31_3121_a__5__2, c_s31_3121_a__6__1, c_s31_3121_a__7__1, c_s31_3121_a__8__1, c_s31_3121_a__1, c_s31_3121_a__1T, c_s31_3121_a__2, c_s31_3121_a__3, c_s31_3121_b__1__1, c_s31_3121_b__10__1, c_s31_3121_b__10__2, c_s31_3121_b__11__1, c_s31_3121_b__12__1, c_s31_3121_b__13__1, c_s31_3121_b__14__1, c_s31_3121_b__15__1, c_s31_3121_b__16__1, c_s31_3121_b__17__1, c_s31_3121_b__18__1, c_s31_3121_b__19__1, c_s31_3121_b__2__1, c_s31_3121_b__20__1, c_s31_3121_b__3__1, c_s31_3121_b__4__1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s31_3121_b__5__1, c_s31_3121_b__6__1, c_s31_3121_b__7__1, c_s31_3121_b__7__2, c_s31_3121_b__8__1, c_s31_3121_b__9__1, c_s31_3121_b__1, c_s31_3121_b__2, c_s31_3121_b__3, c_s31_3121_b__4, c_s31_3121_c__1, c_s31_3121_d__1, c_s31_3121_d__2, c_s31_3121_e__1, c_s31_3121_f__1, c_s31_3121_g__1, c_s31_3121_h__1, c_s31_3121_i__1, c_s31_3121_i__2, c_s31_3121_i__3, c_s31_3121_i__4, c_s31_3121_j__1, c_s31_3121_l__1, c_s31_3121_o__1, c_s31_3121_q__1, c_s31_3121_r__1, c_s31_3121_s__1, c_s31_3121_v__2__1, c_s31_3121_v__2__2, c_s31_3123_1, c_s31_3127_1, c_s31_3131_1, c_s31_3132_1, c_s31_3134_1, c_s31_3201_1, c_s31_3201_2, c_s31_3202_1, c_s31_3211_1, c_s31_3211_2, c_s31_3211_3, c_s31_3212_1, c_s31_3221_1, c_s31_3221_2, c_s31_3221_3, c_s31_3221_4, c_s31_3221_5, c_s31_3231_a__1, c_s31_3231_b__1, c_s31_3231_c__1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s31_3231_d__1, c_s31_3231_e__1, c_s31_3231_e__2, c_s31_3301_1, c_s31_3301_2, c_s31_3301_3, c_s31_3301_4, c_s31_3302_a__1, c_s31_3302_a__2, c_s31_3302_a__3, c_s31_3302_b__1, c_s31_3302_b__2, c_s31_3302_c__1, c_s31_3302_d__1, c_s31_3302_e__1, c_s31_3306_a__1, c_s31_3306_b__1__1].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T26.N21

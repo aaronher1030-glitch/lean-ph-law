@@ -1,5 +1,4 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T43.S1
 import UsLaw.Cfr.T43.S10
 import UsLaw.Cfr.T43.S11
 import UsLaw.Cfr.T43.S12
@@ -8,10 +7,10 @@ import UsLaw.Cfr.T43.S14
 import UsLaw.Cfr.T43.S15
 import UsLaw.Cfr.T43.S16
 import UsLaw.Cfr.T43.S17
-import UsLaw.Cfr.T43.S2
 import UsLaw.Cfr.T43.S3
 import UsLaw.Cfr.T43.S4
 import UsLaw.Cfr.T43.S5
+import UsLaw.Cfr.T43.S6
 import UsLaw.Cfr.T43.S7
 import UsLaw.Cfr.T43.S8
 import UsLaw.Cfr.T43.S9
@@ -42,7 +41,7 @@ noncomputable def f_7ab426c7045d : Fault := { id := "7ab426c7045d", kind := .typ
 /-- /us/cfr/t43/s2812.0-5/i: "right-of-way of land" is a typo for "right-of-way or land", as used earlier in the same sentence. -/
 noncomputable def f_8725317830a4 : Fault := { id := "8725317830a4", kind := .typo, site := ⟨UsLaw.Cfr.T43.«s2812.0-5», "i", some 8⟩, words := "right-of-way of land in accordance", evidence := .reading "right-of-way of land in accordance" "\"right-of-way of land\" is a typo for \"right-of-way or land\", as used earlier in the same sentence.", note := "\"right-of-way of land\" is a typo for \"right-of-way or land\", as used earlier in the same sentence." }
 /-- /us/cfr/t43/s2885.11/b/12: The phrase 'Certify that your compliance with' is ungrammatical due to an extraneous 'that' or missing verb. -/
-noncomputable def f_b40056e6b338 : Fault := { id := "b40056e6b338", kind := .typo, site := ⟨UsLaw.Cfr.T43.«s2885.11», "b/12", some 22⟩, words := "Certify that your compliance with all", evidence := .reading "Certify that your compliance with all" "The phrase 'Certify that your compliance with' is ungrammatical due to an extraneous 'that' or missing verb.", note := "The phrase 'Certify that your compliance with' is ungrammatical due to an extraneous 'that' or missing verb." }
+noncomputable def f_b40056e6b338 : Fault := { id := "b40056e6b338", kind := .typo, site := ⟨UsLaw.Cfr.T43.«s2885.11», "b/12", some 23⟩, words := "Certify that your compliance with all", evidence := .reading "Certify that your compliance with all" "The phrase 'Certify that your compliance with' is ungrammatical due to an extraneous 'that' or missing verb.", note := "The phrase 'Certify that your compliance with' is ungrammatical due to an extraneous 'that' or missing verb." }
 /-- /us/cfr/t43/s29.2/a: Paragraph (a) misspells 'strictly' as 'strickly' in 'are strickly liable'. -/
 noncomputable def f_29d58bb5c357 : Fault := { id := "29d58bb5c357", kind := .typo, site := ⟨UsLaw.Cfr.T43.«s29.2», "a", some 0⟩, words := "are strickly liable", evidence := .reading "are strickly liable" "Paragraph (a) misspells 'strictly' as 'strickly' in 'are strickly liable'.", note := "Paragraph (a) misspells 'strictly' as 'strickly' in 'are strickly liable'." }
 /-- /us/cfr/t43/s2920.2-5/c/2: "with the land use plan," is erroneously duplicated immediately after "with an approved land use plan,". -/

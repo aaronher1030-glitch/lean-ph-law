@@ -1,17 +1,16 @@
 import UsLaw.Kernel.Fault
+import UsLaw.Cfr.T7.S10
+import UsLaw.Cfr.T7.S11
+import UsLaw.Cfr.T7.S12
 import UsLaw.Cfr.T7.S13
-import UsLaw.Cfr.T7.S2
-import UsLaw.Cfr.T7.S39
-import UsLaw.Cfr.T7.S40
-import UsLaw.Cfr.T7.S41
-import UsLaw.Cfr.T7.S42
-import UsLaw.Cfr.T7.S43
+import UsLaw.Cfr.T7.S14
+import UsLaw.Cfr.T7.S9
 
 namespace UsLaw.Faults.Cfr.Typo.F113
 open UsLaw
 
 /-- /us/cfr/t7/s1416.110/r: Paragraph (s) is missing its closing parenthesis, merging it into paragraph (r). -/
-noncomputable def f_7b7fab083ca3 : Fault := { id := "7b7fab083ca3", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1416.110», "r", some 64⟩, words := "(s Payments calculated in this section", evidence := .reading "(s Payments calculated in this section" "Paragraph (s) is missing its closing parenthesis, merging it into paragraph (r).", note := "Paragraph (s) is missing its closing parenthesis, merging it into paragraph (r)." }
+noncomputable def f_7b7fab083ca3 : Fault := { id := "7b7fab083ca3", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1416.110», "r", some 66⟩, words := "(s Payments calculated in this section", evidence := .reading "(s Payments calculated in this section" "Paragraph (s) is missing its closing parenthesis, merging it into paragraph (r).", note := "Paragraph (s) is missing its closing parenthesis, merging it into paragraph (r)." }
 /-- /us/cfr/t7/s1416.302/2: The definition of continuous livestock beginning inventory reports ends abruptly without a closing noun or period before 'Contract means'. -/
 noncomputable def f_2a76effc4b74 : Fault := { id := "2a76effc4b74", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1416.302», "2", some 1⟩, words := "involved in the unweaned livestock Contract means", evidence := .reading "involved in the unweaned livestock Contract means" "The definition of continuous livestock beginning inventory reports ends abruptly without a closing noun or period before 'Contract means'.", note := "The definition of continuous livestock beginning inventory reports ends abruptly without a closing noun or period before 'Contract means'." }
 /-- /us/cfr/t7/s1416.303/a/2: Uses the wrong preposition 'on' instead of 'in' before '§ 1416.304(b)'. -/
@@ -123,7 +122,7 @@ noncomputable def f_e20feb442d80 : Fault := { id := "e20feb442d80", kind := .typ
 /-- /us/cfr/t7/s1468.32/c/2: Stray word 'and' in 'and such land and is farmed wetland'. -/
 noncomputable def f_c02e0d7f3010 : Fault := { id := "c02e0d7f3010", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1468.32», "c/2", some 23⟩, words := "and such land and is farmed wetland", evidence := .reading "and such land and is farmed wetland" "Stray word 'and' in 'and such land and is farmed wetland'.", note := "Stray word 'and' in 'and such land and is farmed wetland'." }
 /-- /us/cfr/t7/s1468.33/d/3: Subject-verb agreement error: plural 'terms' paired with singular verb 'includes'. -/
-noncomputable def f_bb9e2be596f5 : Fault := { id := "bb9e2be596f5", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1468.33», "d/3", some 14⟩, words := "terms of the easement identified in paragraph (d)(2)(i) of this section includes", evidence := .reading "terms of the easement identified in paragraph (d)(2)(i) of this section includes" "Subject-verb agreement error: plural 'terms' paired with singular verb 'includes'.", note := "Subject-verb agreement error: plural 'terms' paired with singular verb 'includes'." }
+noncomputable def f_bb9e2be596f5 : Fault := { id := "bb9e2be596f5", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1468.33», "d/3", some 16⟩, words := "terms of the easement identified in paragraph (d)(2)(i) of this section includes", evidence := .reading "terms of the easement identified in paragraph (d)(2)(i) of this section includes" "Subject-verb agreement error: plural 'terms' paired with singular verb 'includes'.", note := "Subject-verb agreement error: plural 'terms' paired with singular verb 'includes'." }
 /-- /us/cfr/t7/s1469.21/c/2/i: Stray semicolon in "NRCS'; quality criteria" is a clear punctuation typo. -/
 noncomputable def f_4cccbb0e1a48 : Fault := { id := "4cccbb0e1a48", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1469.21», "c/2/i", some 5⟩, words := "with NRCS'; quality criteria", evidence := .reading "with NRCS'; quality criteria" "Stray semicolon in \"NRCS'; quality criteria\" is a clear punctuation typo.", note := "Stray semicolon in \"NRCS'; quality criteria\" is a clear punctuation typo." }
 /-- /us/cfr/t7/s1484.52/b/15: "revels" is a clear typographical error for "reveals". -/
@@ -146,8 +145,8 @@ noncomputable def f_0ecfced7d5c9 : Fault := { id := "0ecfced7d5c9", kind := .typ
 noncomputable def f_8b060909223f : Fault := { id := "8b060909223f", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s15.101», "b", some 1⟩, words := "extention of time", evidence := .reading "extention of time" "\"Extension\" is misspelled as \"extention\".", note := "\"Extension\" is misspelled as \"extention\"." }
 /-- /us/cfr/t7/s15.138: "Notice or review" is a clear typo for "notice of review". -/
 noncomputable def f_42ec66e12f6e : Fault := { id := "42ec66e12f6e", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s15.138», "", none⟩, words := "notice or review", evidence := .reading "notice or review" "\"Notice or review\" is a clear typo for \"notice of review\".", note := "\"Notice or review\" is a clear typo for \"notice of review\"." }
-/-- /us/cfr/t7/s15.3/ii: "applicattions" is a clear misspelling of "applications". -/
-noncomputable def f_57ec7d255530 : Fault := { id := "57ec7d255530", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s15.3», "ii", some 62⟩, words := "upon such applicattions, where such membership", evidence := .reading "upon such applicattions, where such membership" "\"applicattions\" is a clear misspelling of \"applications\".", note := "\"applicattions\" is a clear misspelling of \"applications\"." }
+/-- /us/cfr/t7/s15.3/d/9/ii: "applicattions" is a clear misspelling of "applications". -/
+noncomputable def f_57ec7d255530 : Fault := { id := "57ec7d255530", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s15.3», "d/9/ii", some 63⟩, words := "upon such applicattions, where such membership", evidence := .reading "upon such applicattions, where such membership" "\"applicattions\" is a clear misspelling of \"applications\".", note := "\"applicattions\" is a clear misspelling of \"applications\"." }
 /-- /us/cfr/t7/s15.74: 'initial notice a hearing' is missing the preposition 'of'. -/
 noncomputable def f_bd52b8925174 : Fault := { id := "bd52b8925174", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s15.74», "", none⟩, words := "initial notice a hearing", evidence := .reading "initial notice a hearing" "'initial notice a hearing' is missing the preposition 'of'.", note := "'initial notice a hearing' is missing the preposition 'of'." }
 /-- /us/cfr/t7/s15.83: 'wiave' is a misspelling of 'waive'. -/

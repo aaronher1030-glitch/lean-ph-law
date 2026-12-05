@@ -1,11 +1,11 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T29.S0
+import UsLaw.Usc.T29.S1
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T38.S0
-import UsLaw.Usc.T42.S14
+import UsLaw.Usc.T42.S20
+import UsLaw.Usc.T42.S25
+import UsLaw.Usc.T42.S4
 import UsLaw.Usc.T42.S5
-import UsLaw.Usc.T42.S6
-import UsLaw.Usc.T42.S7
 
 namespace UsLaw.Rules.Usc.T38.N1
 open UsLaw
@@ -132,7 +132,7 @@ noncomputable def c_s1703E : Coverage :=
       { loc := ⟨UsLaw.Usc.T38.«s1703E», "g/2/B/ii", some 76⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T38.«s1703E», "g/2/B/iii", some 77⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T38.«s1703E», "g/3", some 78⟩, rules := [{ kind := .effect, who := "subsection (f) waiver provisions", what := "not apply unless first pilot proposal submitted within 18 months of enactment", refs := [⟨UsLaw.Usc.T38.«s1703E», "f", some 29⟩], quote := "The waiver provisions in subsection (f)" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s1703E», "g/4", some 79⟩, rules := [{ kind := .effect, who := "Secretary decisions under this section", what := "final, conclusive, and unreviewable by any official or court", quote := "Notwithstanding [ref], decisions by the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1703E», "g/4", some 79⟩, rules := [{ kind := .effect, who := "Secretary decisions under this section", what := "final, conclusive, and unreviewable by any official or court", quote := "Notwithstanding section 502 of this title, decisions by the Secretary" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1703E», "g/5/A", some 81⟩, rules := [{ kind := .duty, who := "Secretary", what := "propose modification in interim report or terminate pilot within 30 days", cond := ["pilot not improving quality or saving costs"], refs := [⟨UsLaw.Usc.T38.«s1703E», "f/2", some 31⟩, ⟨UsLaw.Usc.T38.«s1703E», "g/5/A/i", some 82⟩, ⟨UsLaw.Usc.T38.«s1703E», "g/5/A/ii", some 83⟩], quote := "If the Secretary determines that a" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1703E», "g/5/A/i", some 82⟩, rules := [{ kind := .duty, who := "Secretary", what := "propose pilot program modification in interim report subject to subsection (f)(2)", cond := ["pilot not improving quality or producing savings"], quote := "propose a modification to the pilot" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1703E», "g/5/A/ii", some 83⟩, rules := [{ kind := .duty, who := "Secretary", what := "terminate pilot program", cond := ["pilot not improving quality or producing savings"], when := "not later than 30 days after interim report", quote := "terminate such pilot program not later" }] },
@@ -286,8 +286,8 @@ noncomputable def c_s1705 : Coverage :=
       { loc := ⟨UsLaw.Usc.T38.«s1705», "a/4", some 4⟩, rules := [{ kind := .effect, who := "patient enrollment priority", what := "veterans receiving increased pension for aid/attendance/housebound or catastrophically disabled", scope := "priority 4", quote := "Veterans who are in receipt of increased pension" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1705», "a/5", some 5⟩, rules := [{ kind := .effect, who := "patient enrollment priority", what := "veterans unable to defray expenses of necessary care", scope := "priority 5", quote := "Veterans not covered by paragraphs (1) through (4)" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1705», "a/6", some 6⟩, rules := [{ kind := .effect, who := "patient enrollment priority", what := "all other veterans eligible for hospital, medical, and nursing home care", scope := "priority 6", quote := "All other veterans eligible for hospital care" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s1705», "a/7", some 7⟩, rules := [{ kind := .effect, who := "patient enrollment priority", what := "low-income family veterans under Housing Act", scope := "priority 7", quote := "Veterans described in [ref] who are eligible" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s1705», "a/8", some 8⟩, rules := [{ kind := .effect, who := "patient enrollment priority", what := "other veterans described in cross-reference not covered by paragraph (7)", scope := "priority 8", refs := [⟨UsLaw.Usc.T38.«s1705», "a/7", some 7⟩], quote := "Veterans described in [ref] who are not covered" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1705», "a/7", some 7⟩, rules := [{ kind := .effect, who := "patient enrollment priority", what := "low-income family veterans under Housing Act", scope := "priority 7", quote := "Veterans described in section 1710(a)(3) of this title who are eligible" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1705», "a/8", some 8⟩, rules := [{ kind := .effect, who := "patient enrollment priority", what := "other veterans described in cross-reference not covered by paragraph (7)", scope := "priority 8", refs := [⟨UsLaw.Usc.T38.«s1705», "a/7", some 7⟩], quote := "Veterans described in section 1710(a)(3) of this title who are not covered" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1705», "b", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T38.«s1705», "b/1", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "manage enrollment system ensuring timely and acceptable quality care", refs := [⟨UsLaw.Usc.T38.«s1705», "a", some 0⟩], quote := "shall ensure that the system will be managed" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1705», "b/2", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "establish additional priorities within each priority group", refs := [⟨UsLaw.Usc.T38.«s1705», "a", some 0⟩], quote := "may establish additional priorities within each priority group" }] },
@@ -624,7 +624,7 @@ noncomputable def c_s1710 : Coverage :=
 noncomputable def c_s1710A : Coverage :=
   { sec := UsLaw.Usc.T38.«s1710A»,
     items := [
-      { loc := ⟨UsLaw.Usc.T38.«s1710A», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide needed nursing home care", refs := [⟨UsLaw.Usc.T38.«s1710A», "d", some 5⟩], quote := "Secretary (subject to [ref]) shall provide" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1710A», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide needed nursing home care", refs := [⟨UsLaw.Usc.T38.«s1710A», "d", some 5⟩], quote := "Secretary (subject to section 1710(a)(4) of this title) shall provide" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1710A», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "prevent transfer of veteran without informed consent", refs := [⟨UsLaw.Usc.T38.«s1710A», "a", some 0⟩], quote := "Secretary shall ensure that a veteran" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1710A», "b/2", some 3⟩, rules := [{ kind := .effect, who := "subsection (a)", what := "does not authorize displacement of current nursing home residents", refs := [⟨UsLaw.Usc.T38.«s1710A», "a", some 0⟩], quote := "Nothing in subsection (a) may be" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1710A», "c", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure nursing home care is provided age-appropriately", refs := [⟨UsLaw.Usc.T38.«s1710A», "a", some 0⟩], quote := "Secretary shall ensure that nursing home" }] },
@@ -1026,7 +1026,7 @@ noncomputable def c_s1720 : Coverage :=
       { loc := ⟨UsLaw.Usc.T38.«s1720», "h/1/B", some 48⟩, rules := [{ kind := .permission, who := "Secretary", what := "pay for veteran's care placed in qualifying medical foster home", when := "five-year period beginning December 29, 2022", refs := [⟨UsLaw.Usc.T38.«s1720», "h/3", some 50⟩], quote := "Secretary may pay for care of a" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1720», "h/2", some 49⟩, rules := [{ kind := .duty, who := "veteran", what := "agree to accept VA home health services as payment condition", refs := [⟨UsLaw.Usc.T38.«s1720», "h/1", some 46⟩], quote := "shall agree, as a condition of such" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1720», "h/3", some 50⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "cover medical foster home care exceeding 900 daily average veterans", amt := "900 daily average", refs := [⟨UsLaw.Usc.T38.«s1720», "h/1", some 46⟩], quote := "not more than a daily average of" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s1720», "h/4", some 51⟩, rules := [{ kind := .exemption, who := "veteran", what := "prohibition on certain payments does not apply to covered foster care", refs := [⟨UsLaw.Usc.T38.«s1720», "h/1", some 46⟩], quote := "prohibition under [ref] shall not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1720», "h/4", some 51⟩, rules := [{ kind := .exemption, who := "veteran", what := "prohibition on certain payments does not apply to covered foster care", refs := [⟨UsLaw.Usc.T38.«s1720», "h/1", some 46⟩], quote := "prohibition under section 1730(b)(3) of this title shall not apply to" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1720», "h/5", some 52⟩, rules := [{ kind := .definition, who := "medical foster home", what := "home providing non-institutional long-term supportive care in family setting", quote := "term “medical foster home” means a home" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 41, some 42, some 43, some 44, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
 
@@ -1433,7 +1433,7 @@ noncomputable def c_s1720J : Coverage :=
       { loc := ⟨UsLaw.Usc.T38.«s1720J», "f/1/B", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay for costs of emergency transportation to facility for emergent suicide care", quote := "shall pay for any costs of" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1720J», "f/2/A", some 26⟩, rules := [{ kind := .duty, who := "Secretary", what := "reimburse non-Department facility for reasonable value of emergent suicide care", refs := [⟨UsLaw.Usc.T38.«s1720J», "a", some 0⟩], quote := "the Secretary shall reimburse the facility" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1720J», "f/2/B/i", some 28⟩, rules := [{ kind := .permission, who := "Secretary", what := "determine non-Department reimbursement in manner similar to other chapter care", refs := [⟨UsLaw.Usc.T38.«s1720J», "f/2/A", some 26⟩], quote := "the Secretary may determine the amount" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s1720J», "f/2/B/ii", some 29⟩, rules := [{ kind := .effect, who := "Secretary", what := "payments under subparagraph (A) subject to referenced requirements", refs := [⟨UsLaw.Usc.T38.«s1720J», "f/2/A", some 26⟩], quote := "The requirements of [ref] shall apply" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1720J», "f/2/B/ii", some 29⟩, rules := [{ kind := .effect, who := "Secretary", what := "payments under subparagraph (A) subject to referenced requirements", refs := [⟨UsLaw.Usc.T38.«s1720J», "f/2/A", some 26⟩], quote := "The requirements of section 1725(c)(3) of this title shall apply" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1720J», "f/3", some 30⟩, rules := [{ kind := .permission, who := "Secretary", what := "recover costs of emergent suicide care from health-plan contract", exc := ["care is for service-connected disability"], quote := "the Secretary may recover the costs" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1720J», "f/4", some 31⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "charge individual for emergent suicide care solely for lack of notification", refs := [⟨UsLaw.Usc.T38.«s1720J», "a", some 0⟩, ⟨UsLaw.Usc.T38.«s1720J», "d", some 12⟩], quote := "the Secretary may not charge an" }] },
       { loc := ⟨UsLaw.Usc.T38.«s1720J», "g", some 32⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit annual report on emergent suicide care to congressional committees", when := "not less than once each year", refs := [⟨UsLaw.Usc.T38.«s1720J», "g/1", some 33⟩, ⟨UsLaw.Usc.T38.«s1720J», "g/2", some 34⟩, ⟨UsLaw.Usc.T38.«s1720J», "g/3", some 35⟩, ⟨UsLaw.Usc.T38.«s1720J», "g/4", some 36⟩], quote := "the Secretary shall submit to the" }] },
@@ -2245,606 +2245,393 @@ noncomputable def c_s1785 : Coverage :=
       { loc := ⟨UsLaw.Usc.T38.«s1785», "f", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe regulations governing exercise of authority", quote := "Secretary shall prescribe regulations governing the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s301 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s301»,
+noncomputable def c_s1786 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1786»,
     items := [
-      { loc := ⟨UsLaw.Usc.T38.«s301», "a", some 0⟩, rules := [{ kind := .establishment, who := "Department of Veterans Affairs", what := "executive department of the United States", quote := "The Department of Veterans Affairs is an" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s301», "b", some 1⟩, rules := [{ kind := .purpose, who := "Department of Veterans Affairs", what := "administer laws providing benefits and services to veterans", quote := "The purpose of the Department is to" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s301», "c", some 2⟩, rules := [{ kind := .establishment, who := "Department of Veterans Affairs", what := "composed of specified administrations, offices, boards, services, and agencies", refs := [⟨UsLaw.Usc.T38.«s301», "c/1", some 3⟩, ⟨UsLaw.Usc.T38.«s301», "c/2", some 4⟩, ⟨UsLaw.Usc.T38.«s301», "c/3", some 5⟩, ⟨UsLaw.Usc.T38.«s301», "c/4", some 6⟩, ⟨UsLaw.Usc.T38.«s301», "c/5", some 7⟩, ⟨UsLaw.Usc.T38.«s301», "c/6", some 8⟩, ⟨UsLaw.Usc.T38.«s301», "c/7", some 9⟩, ⟨UsLaw.Usc.T38.«s301», "c/8", some 10⟩, ⟨UsLaw.Usc.T38.«s301», "c/9", some 11⟩], quote := "The Department is composed of the following:" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s301», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s301», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s301», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s301», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s301», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s301», "c/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s301», "c/7", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s301», "c/8", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s301», "c/9", some 11⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "furnish post-delivery health care services and necessary transportation", cond := ["veteran delivered child in authorized facility or location"], exc := ["subsection (c) applies"], when := "not more than 7 days after birth", amt := "7 days", refs := [⟨UsLaw.Usc.T38.«s1786», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s1786», "a/2", some 2⟩, ⟨UsLaw.Usc.T38.«s1786», "a/3", some 3⟩, ⟨UsLaw.Usc.T38.«s1786», "b", some 4⟩, ⟨UsLaw.Usc.T38.«s1786», "c", some 5⟩], quote := "may furnish health care services described" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "b", some 4⟩, rules := [{ kind := .definition, who := "post-delivery care services", what := "routine care and necessary services by receiving facility", quote := "all post-delivery care services, including" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "c", some 5⟩, rules := [{ kind := .permission, who := "Secretary", what := "furnish more than seven days of services and transportation", cond := ["based on medical necessity"], refs := [⟨UsLaw.Usc.T38.«s1786», "b", some 4⟩], quote := "may furnish more than seven days" },
+        { kind := .power, who := "Secretary", what := "prescribe regulations to carry out section", quote := "regulations as the Secretary shall prescribe" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "d/1", some 7⟩, rules := [{ kind := .effect, who := "newborn child and parents", what := "transportation furnished includes costs for child or parents", refs := [⟨UsLaw.Usc.T38.«s1786», "a", some 0⟩], quote := "includes costs for either or both" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "d/2", some 8⟩, rules := [{ kind := .effect, who := "transportation furnished", what := "includes ambulance or medically staffed modes", refs := [⟨UsLaw.Usc.T38.«s1786», "a", some 0⟩, ⟨UsLaw.Usc.T38.«s1786», "d/2/A", some 9⟩, ⟨UsLaw.Usc.T38.«s1786», "d/2/B", some 10⟩], quote := "includes transportation by ambulance, including air" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "d/2/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "d/2/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "d/3", some 11⟩, rules := [{ kind := .effect, who := "transportation costs", what := "derived from Medical Services appropriations account", quote := "derived from the Medical Services appropriations" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "e", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "e/1", some 13⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations establishing rates of reimbursement and limitations", quote := "Secretary shall prescribe to establish rates" },
+        { kind := .duty, who := "Secretary", what := "directly reimburse covered entity for services or transportation", exc := ["cost covered by established agreement or contract"], quote := "directly reimburse a covered entity for" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "e/2/A", some 15⟩, rules := [{ kind := .effect, who := "individual", what := "liability extinguished by Secretary reimbursement or payment", exc := ["rejected and refunded within 30 days"], when := "within 30 days of receipt", quote := "extinguish any liability on the part" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "e/2/B", some 16⟩, rules := [{ kind := .effect, who := "requirements of subparagraph (A)", what := "unaffected by absence of contract or contrary contract terms", refs := [⟨UsLaw.Usc.T38.«s1786», "e/2/A", some 15⟩], quote := "Neither the absence of a contract" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1786», "e/3", some 17⟩, rules := [{ kind := .definition, who := "covered entity", what := "entity that furnished or paid for services or transportation", quote := "entity that furnished or paid for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17] }
 
-noncomputable def c_s302 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s302»,
+noncomputable def c_s1787 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1787»,
     items := [
-      { loc := ⟨UsLaw.Usc.T38.«s302», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "cause seal of office to be made for Department", quote := "shall cause a seal of office to" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s302», "b", some 1⟩, rules := [{ kind := .effect, who := "Department of Veterans Affairs", what := "authenticated and certified copies of documents equal evidence with original", refs := [⟨UsLaw.Usc.T38.«s302», "a", some 0⟩], quote := "shall be evidence equal with the original" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Usc.T38.«s1787», "a", some 0⟩, rules := [{ kind := .right, who := "family member of veteran described in 38 USC 1710(e)(1)(F)", what := "eligible for hospital care and medical services", cond := ["resided at Camp Lejeune not fewer than 30 days"], refs := [⟨UsLaw.Usc.T38.«s1787», "b", some 1⟩, ⟨UsLaw.Usc.T38.«s1710», "e/1/F", some 34⟩], quote := "shall be eligible for hospital care" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1787», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1787», "b/1", some 2⟩, rules := [{ kind := .permission, who := "Secretary", what := "furnish care only to extent provided in advance in appropriations", refs := [⟨UsLaw.Usc.T38.«s1787», "a", some 0⟩], quote := "only furnish hospital care and medical" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1787», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "furnish care for illness resulting from other causes", refs := [⟨UsLaw.Usc.T38.«s1787», "a", some 0⟩], quote := "may not be furnished under subsection" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1787», "b/3", some 4⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide reimbursement only after non-VA third-party remedies exhausted", refs := [⟨UsLaw.Usc.T38.«s1729», "i", some 40⟩], quote := "only after the family member or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s303 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s303»,
+noncomputable def c_s1788 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1788»,
     items := [
-      { loc := ⟨UsLaw.Usc.T38.«s303», "", none⟩, rules := [{ kind := .establishment, who := "Secretary of Veterans Affairs", what := "head of Department appointed by President with Senate consent", quote := "There is a Secretary of Veterans Affairs" }] }],
-    worded := [none] }
-
-noncomputable def c_s304 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s304»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s304», "", none⟩, rules := [{ kind := .establishment, who := "Deputy Secretary of Veterans Affairs", what := "appointed by President with Senate advice and consent", quote := "There is in the Department a Deputy" }] }],
-    worded := [none] }
-
-noncomputable def c_s305 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s305»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s305», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Under Secretary for Health", what := "appointed by President with Senate advice and consent", quote := "There is in the Department an Under" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s305», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "President", what := "appoint Under Secretary for Health solely on demonstrated ability", refs := [⟨UsLaw.Usc.T38.«s305», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T38.«s305», "a/2/B", some 4⟩], quote := "shall be appointed without regard to political" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s305», "a/2/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s305», "a/2/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s305», "b", some 5⟩, rules := [{ kind := .duty, who := "Under Secretary for Health", what := "head and operate Veterans Health Administration under Secretary", quote := "is the head of, and is directly" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s305», "c/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish commission to recommend individuals for Under Secretary", when := "vacancy occurs or is anticipated", quote := "shall establish a commission to recommend" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s305», "c/2", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint specified members of commission", refs := [⟨UsLaw.Usc.T38.«s305», "c/2/A", some 9⟩, ⟨UsLaw.Usc.T38.«s305», "c/2/B", some 10⟩, ⟨UsLaw.Usc.T38.«s305», "c/2/C", some 11⟩, ⟨UsLaw.Usc.T38.«s305», "c/2/D", some 12⟩, ⟨UsLaw.Usc.T38.«s305», "c/2/E", some 13⟩, ⟨UsLaw.Usc.T38.«s305», "c/2/F", some 14⟩], quote := "shall be composed of the following members" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s305», "c/2/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s305», "c/2/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s305», "c/2/C", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s305», "c/2/D", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s305», "c/2/E", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s305», "c/2/F", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s305», "c/3", some 15⟩, rules := [{ kind := .duty, who := "commission", what := "recommend at least three individuals to Secretary", refs := [⟨UsLaw.Usc.T38.«s305», "c/1", some 7⟩], quote := "shall recommend at least three individuals" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s305», "c/4", some 16⟩, rules := [{ kind := .duty, who := "Assistant Secretary of Veterans Affairs", what := "serve as executive secretary of commission", refs := [⟨UsLaw.Usc.T38.«s305», "c/1", some 7⟩], quote := "shall serve as the executive secretary" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s306 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s306»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s306», "a", some 0⟩, rules := [{ kind := .establishment, who := "Under Secretary for Benefits", what := "appointed by President with Senate advice and consent", refs := [⟨UsLaw.Usc.T38.«s306», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s306», "a/2", some 2⟩], quote := "There is in the Department an Under" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s306», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s306», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s306», "b", some 3⟩, rules := [{ kind := .duty, who := "Under Secretary for Benefits", what := "head and operate Veterans Benefits Administration under Secretary", quote := "is the head of, and is directly" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s306», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish commission to recommend individuals for Under Secretary", when := "vacancy occurs or is anticipated", quote := "shall establish a commission to recommend" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s306», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint specified members of commission", refs := [⟨UsLaw.Usc.T38.«s306», "c/2/A", some 7⟩, ⟨UsLaw.Usc.T38.«s306», "c/2/B", some 8⟩, ⟨UsLaw.Usc.T38.«s306», "c/2/C", some 9⟩, ⟨UsLaw.Usc.T38.«s306», "c/2/D", some 10⟩, ⟨UsLaw.Usc.T38.«s306», "c/2/E", some 11⟩, ⟨UsLaw.Usc.T38.«s306», "c/2/F", some 12⟩], quote := "shall be composed of the following members" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s306», "c/2/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s306», "c/2/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s306», "c/2/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s306», "c/2/D", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s306», "c/2/E", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s306», "c/2/F", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s306», "c/3", some 13⟩, rules := [{ kind := .duty, who := "commission", what := "recommend at least three individuals to Secretary", refs := [⟨UsLaw.Usc.T38.«s306», "c/1", some 5⟩], quote := "shall recommend at least three individuals" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s306», "c/4", some 14⟩, rules := [{ kind := .duty, who := "Assistant Secretary of Veterans Affairs", what := "serve as executive secretary of commission", refs := [⟨UsLaw.Usc.T38.«s306», "c/1", some 5⟩], quote := "shall serve as the executive secretary" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s307 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s307»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s307», "", none⟩, rules := [{ kind := .establishment, who := "Under Secretary for Memorial Affairs", what := "appointed by President with Senate consent to head Administration", quote := "There is in the Department an Under" }] }],
-    worded := [none] }
-
-noncomputable def c_s308 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s308»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s308», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Assistant Secretaries", what := "not more than seven Assistant Secretaries in Department", amt := "<= 7", quote := "not more than seven Assistant Secretaries" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "President", what := "appoint Assistant Secretaries with advice and consent of Senate", exc := ["paragraph (3) applies"], refs := [⟨UsLaw.Usc.T38.«s308», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s308», "a/3", some 3⟩], quote := "each Assistant Secretary appointed under paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "a/3", some 3⟩, rules := [{ kind := .permission, who := "President", what := "appoint specified Assistant Secretaries without advice and consent of Senate", refs := [⟨UsLaw.Usc.T38.«s308», "a/3/A", some 4⟩, ⟨UsLaw.Usc.T38.«s308», "a/3/B", some 5⟩, ⟨UsLaw.Usc.T38.«s308», "a/3/C", some 6⟩, ⟨UsLaw.Usc.T38.«s308», "a/3/D", some 7⟩], quote := "may be appointed without the advice" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "a/3/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "a/3/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "a/3/C", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "a/3/D", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "b", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "assign responsibility for administration of functions to Assistant Secretaries", refs := [⟨UsLaw.Usc.T38.«s308», "b/1", some 9⟩, ⟨UsLaw.Usc.T38.«s308», "b/2", some 10⟩, ⟨UsLaw.Usc.T38.«s308», "b/3", some 11⟩, ⟨UsLaw.Usc.T38.«s308», "b/4", some 12⟩, ⟨UsLaw.Usc.T38.«s308», "b/5", some 13⟩, ⟨UsLaw.Usc.T38.«s308», "b/6", some 14⟩, ⟨UsLaw.Usc.T38.«s308», "b/7", some 15⟩, ⟨UsLaw.Usc.T38.«s308», "b/8", some 16⟩, ⟨UsLaw.Usc.T38.«s308», "b/9", some 17⟩, ⟨UsLaw.Usc.T38.«s308», "b/10", some 18⟩, ⟨UsLaw.Usc.T38.«s308», "b/11", some 19⟩, ⟨UsLaw.Usc.T38.«s308», "b/12", some 20⟩], quote := "The Secretary shall assign to the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "b/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "b/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "b/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "b/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "b/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "b/6", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "b/7", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "b/8", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "b/9", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "b/10", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "b/11", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "b/12", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "c", some 21⟩, rules := [{ kind := .duty, who := "President", what := "include statement of intended functions in nomination communication", when := "nominating individual as Assistant Secretary", refs := [⟨UsLaw.Usc.T38.«s308», "b", some 8⟩], quote := "shall include in the communication to" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "d/1", some 23⟩, rules := [{ kind := .power, who := "Secretary", what := "determine number of and appoint Deputy Assistant Secretaries", amt := "<= 19", quote := "not exceeding 19, as the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "d/2", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "fill at least two-thirds of positions with experienced civil servants", amt := ">= 2/3", refs := [⟨UsLaw.Usc.T38.«s308», "d/1", some 23⟩, ⟨UsLaw.Usc.T38.«s308», "d/2/A", some 25⟩, ⟨UsLaw.Usc.T38.«s308», "d/2/B", some 26⟩, ⟨UsLaw.Usc.T38.«s308», "d/2/C", some 27⟩], quote := "At least two-thirds of the number" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "d/2/A", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "d/2/B", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s308», "d/2/C", some 27⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s309 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s309»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s309», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "designate budgetary Assistant Secretary as Chief Financial Officer", quote := "The Secretary shall designate the Assistant" }] }],
-    worded := [none] }
-
-noncomputable def c_s310 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s310»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s310», "a", some 0⟩, rules := [{ kind := .procedure, who := "Secretary", what := "designate Chief Information Officer for Department pursuant to referenced statute", quote := "designated pursuant to" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s310», "b", some 1⟩, rules := [{ kind := .duty, who := "Chief Information Officer", what := "perform statutory duties under chapter 35 title 44 and subtitle III", quote := "The Chief Information Officer performs the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s311 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s311»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s311», "", none⟩, rules := [{ kind := .establishment, who := "General Counsel", what := "chief legal officer appointed by President with Senate consent", quote := "There is in the Department the Office" }] }],
-    worded := [none] }
-
-noncomputable def c_s312 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s312»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s312», "a", some 0⟩, rules := [{ kind := .establishment, who := "Inspector General", what := "established in Department, appointed by President with Senate consent", quote := "There is in the Department an Inspector General" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide not less than 40 full-time positions beyond March 15, 1989 level", quote := "provide for not less than 40 full-time positions" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "b/2", some 3⟩, rules := [{ kind := .duty, who := "President", what := "include estimate for OIG full-time positions baseline plus 40 in budget", quote := "include in the budget transmitted to the Congress" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "c/1/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "c/1/A/i", some 7⟩, rules := [{ kind := .duty, who := "Inspector General", what := "submit work product to Secretary", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "c/1/A/ii", some 8⟩, rules := [{ kind := .duty, who := "Inspector General", what := "submit work product to specified Senate committees", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "c/1/A/iii", some 9⟩, rules := [{ kind := .duty, who := "Inspector General", what := "submit work product to specified House committees", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "c/1/A/iv", some 10⟩, rules := [{ kind := .duty, who := "Inspector General", what := "submit work product to requesting individual or entity", cond := ["work product initiated upon request"], quote := "if the work product was initiated upon request" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "c/1/A/v", some 11⟩, rules := [{ kind := .duty, who := "Inspector General", what := "submit work product to any Member of Congress upon request", quote := "any Member of Congress upon request; and" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "c/1/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "c/1/B/i", some 13⟩, rules := [{ kind := .duty, who := "Inspector General", what := "submit all final work products to requesting individual or entity", cond := ["work product initiated upon request"], quote := "if the work product was initiated upon request" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "c/1/B/ii", some 14⟩, rules := [{ kind := .duty, who := "Inspector General", what := "submit all final work products to any requesting Member of Congress", quote := "any Member of Congress upon request; and" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "c/1/C", some 15⟩, rules := [{ kind := .duty, who := "Inspector General", what := "post work product on website within 3 days of submission", when := "not later than 3 days after submission", quote := "not later than 3 days after the work product" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "c/2", some 16⟩, rules := [{ kind := .other, who := "public disclosure", what := "not authorized if specifically prohibited from disclosure by law", quote := "Nothing in this subsection shall be construed" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/1/A", some 19⟩, rules := [{ kind := .power, who := "Inspector General", what := "require attendance and testimony of witnesses by subpoena", quote := "may require by subpoena the attendance and testimony" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/1/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/1/B/i", some 21⟩, rules := [{ kind := .prohibition, who := "Inspector General", what := "require by subpoena testimony of current Federal employee", quote := "may not require by subpoena the attendance and testimony" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/1/B/ii", some 22⟩, rules := [{ kind := .prohibition, who := "Inspector General", what := "require by subpoena testimony of witness in criminal proceeding", quote := "any witness as part of any criminal proceeding" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/2", some 23⟩, rules := [{ kind := .prohibition, who := "Inspector General", what := "delegate authority to issue subpoena under paragraph (1)", refs := [⟨UsLaw.Usc.T38.«s312», "d/1", some 18⟩], quote := "authority to issue a subpoena under paragraph (1) may not be delegated" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/3/A", some 25⟩, rules := [{ kind := .duty, who := "Inspector General", what := "notify Attorney General of intent to issue subpoena", refs := [⟨UsLaw.Usc.T38.«s312», "d/1", some 18⟩], quote := "notify the Attorney General of the intent" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/3/B", some 26⟩, rules := [{ kind := .power, who := "Attorney General", what := "object in writing to subpoena within 10 days if interfering", when := "not later than 10 days after notification", refs := [⟨UsLaw.Usc.T38.«s312», "d/3/A", some 25⟩], quote := "may object in writing to the issuance" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/3/C", some 27⟩, rules := [{ kind := .permission, who := "Inspector General", what := "issue subpoena if Attorney General does not object in writing", cond := ["Attorney General does not object during 10-day period"], refs := [⟨UsLaw.Usc.T38.«s312», "d/3/B", some 26⟩], quote := "If the Attorney General does not object" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/4", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/4/A", some 29⟩, rules := [{ kind := .duty, who := "Inspector General", what := "notify witness of intent to issue subpoena to degree practicable", when := "before requiring attendance and testimony by subpoena", refs := [⟨UsLaw.Usc.T38.«s312», "d/1", some 18⟩], quote := "notify the witness of the intent" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/4/B", some 30⟩, rules := [{ kind := .duty, who := "Inspector General", what := "provide witness opportunity to attend and testify voluntarily", when := "before requiring attendance and testimony by subpoena", refs := [⟨UsLaw.Usc.T38.«s312», "d/1", some 18⟩], quote := "provide the witness an opportunity to attend" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/5", some 31⟩, rules := [{ kind := .duty, who := "Inspector General", what := "travel to residence, business, or nearby location of witness", quote := "travel to residence of the witness" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/6/A", some 33⟩, rules := [{ kind := .duty, who := "Inspector General", what := "include report on subpoena authority exercise with semiannual report", refs := [⟨UsLaw.Usc.T38.«s312», "d/1", some 18⟩], quote := "include a report on the exercise of the authority" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/6/B", some 34⟩, rules := [{ kind := .duty, who := "Inspector General", what := "include specified metrics and discussions in six-month report", refs := [⟨UsLaw.Usc.T38.«s312», "d/6/A", some 33⟩, ⟨UsLaw.Usc.T38.«s312», "d/3/B", some 26⟩, ⟨UsLaw.Usc.T38.«s312», "d/1", some 18⟩], quote := "Each report submitted under subparagraph (A) shall include" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/6/B/i", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/6/B/ii", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/6/B/iii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/6/B/iv", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/7/A", some 40⟩, rules := [{ kind := .effect, who := "subpoena authority", what := "terminates on December 11, 2026", refs := [⟨UsLaw.Usc.T38.«s312», "d/1/A", some 19⟩], quote := "authority provided by paragraph (1)(A) shall terminate" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312», "d/7/B", some 41⟩, rules := [{ kind := .effect, who := "subpoena enforceability", what := "unaffected by termination if issued before termination date", refs := [⟨UsLaw.Usc.T38.«s312», "d/1/A", some 19⟩, ⟨UsLaw.Usc.T38.«s312», "d/7/A", some 40⟩], quote := "termination of authority by subparagraph (A) shall not affect" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 33, some 34, some 35, some 36, some 37, some 38, some 40, some 41] }
-
-noncomputable def c_s312A : Coverage :=
-  { sec := UsLaw.Usc.T38.«s312A»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Director of Construction and Facilities Management", what := "established in Department, appointed by Secretary", quote := "There is in the Department a Director" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Director of Construction and Facilities Management", what := "position is a career reserved position", quote := "position of Director of Construction and Facilities Management is a career reserved position" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Director of Construction and Facilities Management", what := "provide direct support to Secretary on subsection (c) responsibilities", refs := [⟨UsLaw.Usc.T38.«s312A», "c", some 8⟩], quote := "provide direct support to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Director of Construction and Facilities Management", what := "report to Deputy Secretary in discharging subsection (c) responsibilities", refs := [⟨UsLaw.Usc.T38.«s312A», "c", some 8⟩], quote := "report to the Deputy Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "b", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint individual holding required degree and construction management experience", refs := [⟨UsLaw.Usc.T38.«s312A», "b/1", some 6⟩, ⟨UsLaw.Usc.T38.«s312A», "b/2", some 7⟩], quote := "Each individual appointed as Director of Construction and Facilities Management shall" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "c/1/A", some 10⟩, rules := [{ kind := .duty, who := "Director of Construction and Facilities Management", what := "oversee and manage planning, design, construction, and operation of facilities", quote := "be responsible for overseeing and managing" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "c/1/B", some 11⟩, rules := [{ kind := .duty, who := "Director of Construction and Facilities Management", what := "perform other functions prescribed by Secretary", quote := "perform such other functions as the Secretary shall prescribe" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "c/2", some 12⟩, rules := [{ kind := .duty, who := "Director of Construction and Facilities Management", what := "carry out listed facility, leasing, maintenance, and procurement responsibilities", refs := [⟨UsLaw.Usc.T38.«s312A», "c/2/A", some 13⟩, ⟨UsLaw.Usc.T38.«s312A», "c/2/B", some 14⟩, ⟨UsLaw.Usc.T38.«s312A», "c/2/C", some 15⟩, ⟨UsLaw.Usc.T38.«s312A», "c/2/D", some 16⟩, ⟨UsLaw.Usc.T38.«s312A», "c/2/E", some 17⟩], quote := "responsible for the following:" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "c/2/A", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "c/2/B", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "c/2/C", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "c/2/D", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s312A», "c/2/E", some 17⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s313 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s313»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s313», "a", some 0⟩, rules := [{ kind := .effect, who := "Department appropriated funds", what := "may remain available until expended", quote := "Funds appropriated to the Department may remain available" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s313», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Department", what := "use appropriated funds for construction settlement over $1,000,000", exc := ["audited by outside entity", "provided specifically in appropriation law"], amt := "$1,000,000", refs := [⟨UsLaw.Usc.T38.«s313», "b/1", some 2⟩, ⟨UsLaw.Usc.T38.«s313», "b/2", some 3⟩], quote := "may not be used for a settlement of more than $1,000,000" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s313», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s313», "b/2", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s314 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s314»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s314», "", none⟩, rules := [{ kind := .effect, who := "Central Office of Department", what := "located in District of Columbia", scope := "District of Columbia", quote := "Central Office of the Department shall be in the District of Columbia" }] }],
-    worded := [none] }
-
-noncomputable def c_s315 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s315»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s315», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "establish regional and other field offices within United States territory", quote := "may establish such regional offices and such other field offices" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s315», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary", what := "maintain regional office in Republic of the Philippines until December 11, 2026", when := "until December 11, 2026", scope := "Republic of the Philippines", quote := "maintain a regional office in the Republic of the Philippines" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s316 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s316»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s316», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide for colocation of at least three regional offices with medical centers", refs := [⟨UsLaw.Usc.T38.«s316», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s316», "a/2", some 2⟩], quote := "provide for the colocation of at least three regional offices" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "b/1", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "lease described real property to another party at up to seven locations", amt := "up to 7 locations, not to exceed 35 years", refs := [⟨UsLaw.Usc.T38.«s316», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s316», "a/2", some 2⟩], quote := "may lease, with or without compensation" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "b/2", some 5⟩, rules := [{ kind := .duty, who := "lessee", what := "use real property for constructed facility leased back to Department", refs := [⟨UsLaw.Usc.T38.«s316», "c/1", some 9⟩, ⟨UsLaw.Usc.T38.«s316», "b/2/A", some 6⟩, ⟨UsLaw.Usc.T38.«s316», "b/2/B", some 7⟩], quote := "Such real property shall be used as the site" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "b/2/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "b/2/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "c/1", some 9⟩, rules := [{ kind := .power, who := "Secretary", what := "lease subsection (b)(2) facility for not more than 35 years", amt := "not more than 35 years", refs := [⟨UsLaw.Usc.T38.«s316», "b/2", some 5⟩], quote := "may enter into a lease for the use" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "c/2/A", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "include provision that payments are subject to available appropriations", quote := "obligation of the United States to make payments" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "c/2/B", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "include provision that facility ownership vests in United States at lease end", quote := "ownership of the facility shall vest in the United States" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "d/1", some 14⟩, rules := [{ kind := .power, who := "Secretary", what := "sublease space in facility at not less than rental rate plus admin costs", refs := [⟨UsLaw.Usc.T38.«s316», "c", some 8⟩, ⟨UsLaw.Usc.T38.«s316», "d/1/A", some 15⟩, ⟨UsLaw.Usc.T38.«s316», "d/1/B", some 16⟩], quote := "may sublease any space in such a facility" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "d/1/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "d/1/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "d/2", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "include terms relating to default and nonperformance in sublease", quote := "include such terms relating to default and nonperformance" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "e", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "use receipts from property lease under subsection (b) for facility lease payments", refs := [⟨UsLaw.Usc.T38.«s316», "b", some 3⟩, ⟨UsLaw.Usc.T38.«s316», "c", some 8⟩], quote := "use the receipts of any payment for the lease" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "f/1", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue invitation for offers for three colocations", when := "not later than April 18, 1990", refs := [⟨UsLaw.Usc.T38.«s316», "f/3/A", some 33⟩, ⟨UsLaw.Usc.T38.«s316», "f/1/A", some 21⟩, ⟨UsLaw.Usc.T38.«s316», "f/1/B", some 22⟩, ⟨UsLaw.Usc.T38.«s316», "f/1/C", some 23⟩, ⟨UsLaw.Usc.T38.«s316», "f/1/D", some 24⟩, ⟨UsLaw.Usc.T38.«s316», "f/1/E", some 25⟩, ⟨UsLaw.Usc.T38.«s316», "f/1/F", some 26⟩, ⟨UsLaw.Usc.T38.«s316», "f/1/G", some 27⟩, ⟨UsLaw.Usc.T38.«s316», "f/1/H", some 28⟩], quote := "issue an invitation for offers with respect to three colocations" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "f/1/A", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "f/1/B", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "f/1/C", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "f/1/D", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "f/1/E", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "f/1/F", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "f/1/G", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "f/1/H", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "f/2", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "f/2/A", some 30⟩, rules := [{ kind := .duty, who := "Secretary", what := "enter into agreement for one colocation", exc := ["not economically feasible"], when := "not later than one year after invitation", refs := [⟨UsLaw.Usc.T38.«s316», "f/1", some 20⟩, ⟨UsLaw.Usc.T38.«s316», "f/3/B", some 34⟩], quote := "enter into an agreement to carry out one colocation" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "f/2/B", some 31⟩, rules := [{ kind := .duty, who := "Secretary", what := "enter into agreements for two additional colocations", exc := ["not economically feasible"], when := "within 180 days after first agreement", refs := [⟨UsLaw.Usc.T38.«s316», "f/2/A", some 30⟩, ⟨UsLaw.Usc.T38.«s316», "f/3/B", some 34⟩], quote := "enter into agreements to carry out two additional colocations" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "f/3", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "f/3/A", some 33⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit copy of invitation to congressional committees at least 10 days prior", when := "at least 10 days before issuance", refs := [⟨UsLaw.Usc.T38.«s316», "f/1", some 20⟩], quote := "submit a copy of the invitation" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "f/3/B", some 34⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit selected proposals to congressional committees at least 30 days prior", when := "at least 30 days before agreement", refs := [⟨UsLaw.Usc.T38.«s316», "f/2", some 29⟩], quote := "submit a copy to the Committees on Veterans’ Affairs" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s316», "g", some 35⟩, rules := [{ kind := .effect, who := "agreement authority", what := "expires on September 30, 1992", when := "September 30, 1992", quote := "authority to enter into an agreement under this section shall expire" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
-
-noncomputable def c_s317 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s317»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s317», "a", some 0⟩, rules := [{ kind := .establishment, who := "Center for Minority Veterans", what := "established in Department, headed by Director", quote := "There is in the Department a Center for Minority Veterans" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "b", some 1⟩, rules := [{ kind := .effect, who := "Director, Center for Minority Veterans", what := "appointed for six-year term as SES career or noncareer appointee", quote := "Director shall be a career or noncareer appointee" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "c", some 2⟩, rules := [{ kind := .duty, who := "Director, Center for Minority Veterans", what := "report directly to Secretary or Deputy Secretary", quote := "Director reports directly to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "d", some 3⟩, rules := [{ kind := .duty, who := "Director, Center for Minority Veterans", what := "perform specified advisory, research, evaluation, and outreach functions", refs := [⟨UsLaw.Usc.T38.«s317», "d/1", some 4⟩, ⟨UsLaw.Usc.T38.«s317», "d/2", some 5⟩, ⟨UsLaw.Usc.T38.«s317», "d/3", some 6⟩, ⟨UsLaw.Usc.T38.«s317», "d/4", some 7⟩, ⟨UsLaw.Usc.T38.«s317», "d/5", some 8⟩, ⟨UsLaw.Usc.T38.«s317», "d/6", some 9⟩, ⟨UsLaw.Usc.T38.«s317», "d/7", some 10⟩, ⟨UsLaw.Usc.T38.«s317», "d/8", some 11⟩, ⟨UsLaw.Usc.T38.«s317», "d/9", some 12⟩, ⟨UsLaw.Usc.T38.«s317», "d/10", some 13⟩, ⟨UsLaw.Usc.T38.«s317», "d/11", some 14⟩, ⟨UsLaw.Usc.T38.«s317», "d/12", some 15⟩], quote := "Director shall perform the following functions" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "d/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "d/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "d/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "d/7", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "d/8", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "d/9", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "d/10", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "d/11", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "d/12", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "e", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "furnish Director sufficient resources to carry out functions timely", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "f", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "include budget details, adequacy opinion, and activity report in annual budget documents", refs := [⟨UsLaw.Usc.T38.«s317», "f/1", some 18⟩, ⟨UsLaw.Usc.T38.«s317», "f/2", some 19⟩, ⟨UsLaw.Usc.T38.«s317», "f/3", some 20⟩], quote := "include in documents submitted to Congress by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "f/1", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "f/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "f/3", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "g", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "g/1", some 22⟩, rules := [{ kind := .definition, who := "veterans who are minorities", what := "veterans who are minority group members", quote := "“veterans who are minorities” means veterans" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s317», "g/2", some 23⟩, rules := [{ kind := .definition, who := "minority group member", what := "meaning given in referenced section", quote := "“minority group member” has the meaning given" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s318 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s318»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s318», "a", some 0⟩, rules := [{ kind := .establishment, who := "Center for Women Veterans", what := "established in Department, headed by Director", quote := "There is in the Department a Center for Women Veterans" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "b", some 1⟩, rules := [{ kind := .effect, who := "Director, Center for Women Veterans", what := "appointed for six-year term as SES career or noncareer appointee", quote := "Director shall be a career or noncareer appointee" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "c", some 2⟩, rules := [{ kind := .duty, who := "Director, Center for Women Veterans", what := "report directly to Secretary or Deputy Secretary", quote := "Director reports directly to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "d", some 3⟩, rules := [{ kind := .duty, who := "Director, Center for Women Veterans", what := "perform specified advisory, research, evaluation, and outreach functions", refs := [⟨UsLaw.Usc.T38.«s318», "d/1", some 4⟩, ⟨UsLaw.Usc.T38.«s318», "d/2", some 5⟩, ⟨UsLaw.Usc.T38.«s318», "d/3", some 6⟩, ⟨UsLaw.Usc.T38.«s318», "d/4", some 7⟩, ⟨UsLaw.Usc.T38.«s318», "d/5", some 8⟩, ⟨UsLaw.Usc.T38.«s318», "d/6", some 9⟩, ⟨UsLaw.Usc.T38.«s318», "d/7", some 10⟩, ⟨UsLaw.Usc.T38.«s318», "d/8", some 11⟩, ⟨UsLaw.Usc.T38.«s318», "d/9", some 12⟩, ⟨UsLaw.Usc.T38.«s318», "d/10", some 13⟩, ⟨UsLaw.Usc.T38.«s318», "d/11", some 14⟩, ⟨UsLaw.Usc.T38.«s318», "d/12", some 15⟩], quote := "Director shall perform the following functions" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "d/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "d/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "d/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "d/7", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "d/8", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "d/9", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "d/10", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "d/11", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "d/12", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "e", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "furnish Director sufficient resources to carry out functions timely", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "f", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "include budget details, adequacy opinion, and activity report in annual budget documents", refs := [⟨UsLaw.Usc.T38.«s318», "f/1", some 18⟩, ⟨UsLaw.Usc.T38.«s318», "f/2", some 19⟩, ⟨UsLaw.Usc.T38.«s318», "f/3", some 20⟩], quote := "include in documents submitted to Congress by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "f/1", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "f/2", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s318», "f/3", some 20⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s319 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s319»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s319», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Office of Employment Discrimination Complaint Adjudication", what := "established in Department, headed by Director", quote := "There is in the Department an Office of Employment Discrimination Complaint Adjudication" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s319», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Director", what := "career appointee in Senior Executive Service", quote := "Director shall be a career appointee" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s319», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "report directly to Secretary or Deputy Secretary", quote := "Director reports directly to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s319», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Director", what := "make final agency employment discrimination decisions impartially and objectively", quote := "responsible for making the final agency decision" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s319», "b/2", some 6⟩, rules := [{ kind := .prohibition, who := "any person", what := "make ex parte communication to Director or Office employee on final decisions", quote := "No person may make any ex parte communication" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s319», "c", some 7⟩, rules := [{ kind := .duty, who := "Director", what := "report suspected retaliation against employee directly to Secretary or Deputy Secretary", cond := ["reason to believe retaliation occurred"], quote := "report the suspected retaliatory action directly" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s319», "d/1", some 9⟩, rules := [{ kind := .duty, who := "Office of Employment Discrimination Complaint Adjudication", what := "employ sufficient attorneys compensated commensurate with General Counsel attorneys", quote := "Office shall employ a sufficient number of attorneys" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s319», "d/2", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "furnish Director sufficient additional resources to carry out functions timely", refs := [⟨UsLaw.Usc.T38.«s319», "d/1", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s319», "d/3", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure performance appraisals exclude decision record for or against Department", quote := "ensure that any performance appraisal of the Director" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 9, some 10, some 11] }
-
-noncomputable def c_s320 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s320»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s320», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "interagency committee", what := "establish Department of Veterans Affairs-Department of Defense Joint Executive Committee", quote := "There is established an interagency committee" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "a/2/A", some 3⟩, rules := [{ kind := .other, who := "Committee", what := "compose of Deputy Secretary and designated VA officers", quote := "the Deputy Secretary of Veterans Affairs" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "a/2/B", some 4⟩, rules := [{ kind := .other, who := "Committee", what := "compose of Under Secretary of Defense and designated DOD officers", quote := "the Under Secretary of Defense for Personnel" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "a/2/C", some 5⟩, rules := [{ kind := .other, who := "Committee", what := "compose of Assistant Secretary of Labor and designated DOL officers", quote := "the Assistant Secretary of Labor for Veterans’" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "a/2/D", some 6⟩, rules := [{ kind := .other, who := "Committee", what := "compose of designated officers of other Executive agencies", quote := "such officers and employees of other Executive" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "a/3", some 7⟩, rules := [{ kind := .other, who := "Deputy Secretary and Under Secretary", what := "co-chair the Committee", quote := "The co-chairs of the Committee are" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "b/1", some 9⟩, rules := [{ kind := .power, who := "Deputy Secretary and Under Secretary", what := "determine Committee size, structure, and operational guidelines", quote := "determine the size and structure of the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "b/2", some 10⟩, rules := [{ kind := .duty, who := "VA and DOD", what := "supply staff and resources for efficient Committee operation", quote := "The two Departments shall supply appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "c/1", some 12⟩, rules := [{ kind := .duty, who := "Committee", what := "recommend strategic direction and oversee joint coordination efforts", refs := [⟨UsLaw.Usc.T38.«s320», "c/2", some 13⟩], quote := "The Committee shall recommend to the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "c/2", some 13⟩, rules := [{ kind := .duty, who := "Committee", what := "submit annual report with recommendations to Secretaries and Congress", quote := "The Committee shall submit to the two" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "d", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "d/1", some 15⟩, rules := [{ kind := .duty, who := "Committee", what := "review policies, procedures, and practices for resource sharing", refs := [⟨UsLaw.Usc.T38.«s320», "c/2", some 13⟩], quote := "Review existing policies, procedures, and practices" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "d/2", some 16⟩, rules := [{ kind := .duty, who := "Committee", what := "identify policy changes to promote beneficial coordination and exchange", refs := [⟨UsLaw.Usc.T38.«s320», "c/2", some 13⟩], quote := "Identify changes in policies, procedures, and" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "d/3", some 17⟩, rules := [{ kind := .duty, who := "Committee", what := "identify and assess opportunities for coordination and collaboration", refs := [⟨UsLaw.Usc.T38.«s320», "c/2", some 13⟩], quote := "Identify and assess further opportunities for" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "d/4", some 18⟩, rules := [{ kind := .duty, who := "Committee", what := "review Departments' resource acquisition plans", refs := [⟨UsLaw.Usc.T38.«s320», "c/2", some 13⟩], quote := "Review the plans of both Departments" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "d/5", some 19⟩, rules := [{ kind := .duty, who := "Committee", what := "review implementation of resource coordination and sharing activities", refs := [⟨UsLaw.Usc.T38.«s320», "c/2", some 13⟩], quote := "Review the implementation of activities designed" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "d/6", some 20⟩, rules := [{ kind := .duty, who := "Committee", what := "develop, implement, and oversee joint actions approved by Secretaries", refs := [⟨UsLaw.Usc.T38.«s320», "c/2", some 13⟩], quote := "Develop, implement, and oversee such other" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "e", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "e/1", some 22⟩, rules := [{ kind := .duty, who := "Transition Executive Committee", what := "review policies and practices regarding job training and placement", refs := [⟨UsLaw.Usc.T38.«s320», "b/2", some 10⟩, ⟨UsLaw.Usc.T38.«s320», "d/6", some 20⟩], quote := "review existing policies, procedures, and practices" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s320», "e/2", some 23⟩, rules := [{ kind := .duty, who := "Transition Executive Committee", what := "identify changes to improve job training, transition, and placement", refs := [⟨UsLaw.Usc.T38.«s320», "b/2", some 10⟩, ⟨UsLaw.Usc.T38.«s320», "d/6", some 20⟩], quote := "identify changes to such policies, procedures," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s321 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s321»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s321», "a", some 0⟩, rules := [{ kind := .establishment, who := "Secretary", what := "establish Office of Survivors Assistance in Department", quote := "The Secretary shall establish in the Department" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s321», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Office", what := "serve as resource regarding benefits for survivors of deceased veterans", refs := [⟨UsLaw.Usc.T38.«s321», "a", some 0⟩], quote := "to survivors and dependents of deceased" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s321», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Office", what := "serve as resource for survivors of deceased Armed Forces members", refs := [⟨UsLaw.Usc.T38.«s321», "a", some 0⟩], quote := "to survivors and dependents of deceased members" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s321», "b", some 3⟩, rules := [{ kind := .duty, who := "Office", what := "serve as primary advisor on policies affecting survivors and dependents", refs := [⟨UsLaw.Usc.T38.«s321», "a", some 0⟩], quote := "The Office shall serve as a primary" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s321», "c", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "seek guidance from interested stakeholders when establishing Office", quote := "the Secretary shall seek guidance from interested" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s321», "d", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure appropriate personnel, funding, and resources provided to Office", quote := "The Secretary shall ensure that appropriate personnel," }] },
-      { loc := ⟨UsLaw.Usc.T38.«s321», "e", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "include Office activities in annual Performance and Accountability report", quote := "The Secretary shall include in each annual" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s322 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s322»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s322», "a", some 0⟩, rules := [{ kind := .establishment, who := "Office", what := "establish Office of National Veterans Sports Programs and Special Events", quote := "There is in the Department an Office" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "establish and carry out qualifying programs and events", quote := "shall establish and carry out qualifying programs" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "b/2", some 3⟩, rules := [{ kind := .permission, who := "Director", what := "provide for VA sponsorship of qualifying programs and events", quote := "may provide for sponsorship by the Department" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "b/3", some 4⟩, rules := [{ kind := .permission, who := "Director", what := "facilitate and encourage disabled veterans' participation in qualifying events", quote := "may provide for, facilitate, and encourage" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Director", what := "cooperate with experienced adaptive sports program entities", quote := "shall, to the extent feasible, cooperate" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Director", what := "seek sponsorships and donations from private sector to defray costs", quote := "shall seek sponsorships and donations from the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "b/6", some 7⟩, rules := [{ kind := .permission, who := "Director", what := "carry out other responsibilities determined appropriate by Secretary", quote := "may carry out such other responsibilities as" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "c", some 8⟩, rules := [{ kind := .definition, who := "qualifying program or event", what := "sports program or event approved by Secretary involving disabled veterans", quote := "a qualifying program or event is a" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "d/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "d/1/A", some 11⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide monthly assistance allowance to disabled veteran training for Paralympics", quote := "a veteran with a disability invited by" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "d/1/B", some 12⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide monthly allowance to disabled veteran selected for Olympic Team", quote := "a veteran with a VA service-connected disability" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "d/2", some 13⟩, rules := [{ kind := .effect, who := "monthly assistance allowance", what := "equal monthly subsistence allowance payable under chapter 31", refs := [⟨UsLaw.Usc.T38.«s322», "d/1", some 10⟩], quote := "The amount of the monthly assistance payable" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "d/3", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "give priority to veterans with service-connected disabilities", refs := [⟨UsLaw.Usc.T38.«s322», "d/1", some 10⟩], quote := "the Secretary shall give priority to veterans" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "d/4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "d/4/A", some 16⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations to carry out subsection d", when := "fiscal years 2010 through 2023", amt := "$2,000,000", refs := [⟨UsLaw.Usc.T38.«s322», "d", some 9⟩], quote := "For each of fiscal years 2010" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "d/4/B", some 17⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations to carry out subsection d", when := "fiscal years 2024 through 2027", amt := "$2,500,000", refs := [⟨UsLaw.Usc.T38.«s322», "d", some 9⟩], quote := "For each of fiscal years 2024" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "e", some 18⟩, rules := [{ kind := .effect, who := "subsection d", what := "apply to designated Paralympic sport entities representing specified territories", refs := [⟨UsLaw.Usc.T38.«s322», "d", some 9⟩, ⟨UsLaw.Usc.T38.«s322», "e/1", some 19⟩, ⟨UsLaw.Usc.T38.«s322», "e/2", some 20⟩, ⟨UsLaw.Usc.T38.«s322», "e/3", some 21⟩, ⟨UsLaw.Usc.T38.«s322», "e/4", some 22⟩, ⟨UsLaw.Usc.T38.«s322», "e/5", some 23⟩], quote := "The provisions of this subsection shall apply" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "e/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "e/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "e/3", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "e/4", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "e/5", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s322», "f", some 24⟩, rules := [{ kind := .effect, who := "section 322", what := "not limit disabled sports and special events supported at enactment", refs := [⟨UsLaw.Usc.T38.«s322», "", none⟩], quote := "Nothing in this section shall be construed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s323 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s323»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s323», "a", some 0⟩, rules := [{ kind := .establishment, who := "Office", what := "establish Office of Accountability and Whistleblower Protection", quote := "There is established in the Department an" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "head Office and be appointed by President", quote := "The head of the Office shall be" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "b/2", some 3⟩, rules := [{ kind := .effect, who := "head of the Office", what := "known as Assistant Secretary for Accountability and Whistleblower Protection", quote := "The head of the Office shall be known" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "report directly to Secretary on Office matters", quote := "The Assistant Secretary shall report directly to" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "assign responsibilities to Assistant Secretary outside functions in subsection c", refs := [⟨UsLaw.Usc.T38.«s323», "c", some 6⟩], quote := "the Secretary may only assign to the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c/1/A", some 8⟩, rules := [{ kind := .duty, who := "Office", what := "advise Secretary on Department accountability and whistleblower retaliation matters", quote := "Advising the Secretary on all matters of" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c/1/B", some 9⟩, rules := [{ kind := .duty, who := "Office", what := "issue reports and recommendations related to accountability duties", refs := [⟨UsLaw.Usc.T38.«s323», "c/1/A", some 8⟩], quote := "Issuing reports and providing recommendations related" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c/1/C", some 10⟩, rules := [{ kind := .duty, who := "Office", what := "receive whistleblower disclosures", quote := "Receiving whistleblower disclosures." }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c/1/D", some 11⟩, rules := [{ kind := .duty, who := "Office", what := "refer whistleblower disclosures for investigation if evidence of violation exists", refs := [⟨UsLaw.Usc.T38.«s323», "c/1/C", some 10⟩], quote := "Referring whistleblower disclosures received under subparagraph" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c/1/E", some 12⟩, rules := [{ kind := .duty, who := "Office", what := "receive and refer disclosures from Special Counsel for investigation", quote := "Receiving and referring disclosures from the Special" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c/1/F", some 13⟩, rules := [{ kind := .duty, who := "Office", what := "track and confirm implementation of recommendations from audits and investigations", quote := "Recording, tracking, reviewing, and confirming implementation" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c/1/G", some 14⟩, rules := [{ kind := .duty, who := "Office", what := "analyze hotline and disclosure data to identify trends and report", refs := [⟨UsLaw.Usc.T38.«s323», "c/1/C", some 10⟩], quote := "Analyzing data from the Office and the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c/1/H", some 15⟩, rules := [{ kind := .duty, who := "Office", what := "receive, review, and investigate misconduct allegations against specified personnel", refs := [⟨UsLaw.Usc.T38.«s323», "c/1/H/i", some 16⟩, ⟨UsLaw.Usc.T38.«s323», "c/1/H/ii", some 17⟩, ⟨UsLaw.Usc.T38.«s323», "c/1/H/iii", some 18⟩], quote := "Receiving, reviewing, and investigating allegations of" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c/1/H/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c/1/H/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c/1/H/iii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c/1/I", some 19⟩, rules := [{ kind := .duty, who := "Office", what := "make recommendations to Secretary for disciplinary action after investigation", refs := [⟨UsLaw.Usc.T38.«s323», "c/1/F", some 13⟩, ⟨UsLaw.Usc.T38.«s323», "c/1/H", some 15⟩], quote := "Making such recommendations to the Secretary for" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c/2", some 20⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "maintain toll-free telephone number and website for anonymous disclosures", quote := "the Assistant Secretary shall ensure that the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "c/3", some 21⟩, rules := [{ kind := .prohibition, who := "Assistant Secretary", what := "disclose identity of employee submitting disclosure without consent", exc := ["in accordance with [ref]", "required by applicable Federal law"], refs := [⟨UsLaw.Usc.T38.«s323», "c/1/C", some 10⟩], quote := "the Assistant Secretary may not disclose the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "d", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure Assistant Secretary has necessary staff, resources, and access", quote := "The Secretary shall ensure that the Assistant" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "e", some 23⟩, rules := [{ kind := .prohibition, who := "VA", what := "establish Office under General Counsel or have Assistant Secretary report", quote := "The Office shall not be established as" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "f", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "f/1/A", some 26⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "submit annual report on Office activities to Veterans' Affairs Committees", when := "not later than June 30 of each calendar year", refs := [⟨UsLaw.Usc.T38.«s323», "f/1/B", some 27⟩], quote := "Not later than June 30 of each" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "f/1/B", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "f/1/B/i", some 28⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "include analysis and statistical information of Office activities in report", refs := [⟨UsLaw.Usc.T38.«s323», "f/1/A", some 26⟩], quote := "A full and substantive analysis of the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "f/1/B/ii", some 29⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "include identified issues and trends reported to Secretary in report", refs := [⟨UsLaw.Usc.T38.«s323», "f/1/A", some 26⟩, ⟨UsLaw.Usc.T38.«s323», "c/1/G", some 14⟩], quote := "Identification of any issues reported to the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "f/1/B/iii", some 30⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "include staffing concerns and legislative recommendations in annual report", refs := [⟨UsLaw.Usc.T38.«s323», "f/1/A", some 26⟩], quote := "Identification of such concerns as the Assistant" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "f/1/B/iv", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "f/1/B/iv/I", some 32⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "include recommendations to improve concerns reporting process in annual report", refs := [⟨UsLaw.Usc.T38.«s323», "f/1/A", some 26⟩], quote := "the process by which concerns are reported" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "f/1/B/iv/II", some 33⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "include recommendations to improve whistleblower protection in annual report", refs := [⟨UsLaw.Usc.T38.«s323», "f/1/A", some 26⟩], quote := "the protection of whistleblowers within the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "f/1/B/v", some 34⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "include other appropriate Office matters in annual report", refs := [⟨UsLaw.Usc.T38.«s323», "f/1/A", some 26⟩], quote := "Such other matters as the Assistant Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "f/2", some 35⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit justification to Congressional committees if disciplinary action not taken", cond := ["recommended action not taken within 60 days"], refs := [⟨UsLaw.Usc.T38.«s323», "c/1/I", some 19⟩], quote := "the Secretary shall submit to the Committee" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "g", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "g/1", some 37⟩, rules := [{ kind := .definition, who := "supervisory employee", what := "employee of Department who is a supervisor under [ref]", quote := "The term “supervisory employee” means an" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "g/2", some 38⟩, rules := [{ kind := .definition, who := "whistleblower", what := "one who makes a whistleblower disclosure", refs := [⟨UsLaw.Usc.T38.«s323», "g/3", some 39⟩], quote := "The term “whistleblower” means one who" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "g/3", some 39⟩, rules := [{ kind := .definition, who := "whistleblower disclosure", what := "disclosure by employee or applicant reasonably evidencing violation or misconduct", refs := [⟨UsLaw.Usc.T38.«s323», "g/3/A", some 40⟩, ⟨UsLaw.Usc.T38.«s323», "g/3/B", some 41⟩], quote := "The term “whistleblower disclosure” means any" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "g/3/A", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s323», "g/3/B", some 41⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
-
-noncomputable def c_s324 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s324»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s324», "a", some 0⟩, rules := [{ kind := .establishment, who := "Treasury", what := "establish Cost of War Toxic Exposures Fund administered by Secretary", quote := "There is hereby established in the Treasury" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s324», "b", some 1⟩, rules := [{ kind := .duty, who := "Treasury", what := "deposit in Fund amounts appropriated pursuant to subsection c", refs := [⟨UsLaw.Usc.T38.«s324», "c", some 2⟩], quote := "There shall be deposited in the Fund" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s324», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s324», "c/1", some 3⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for veterans' environmental hazard health care programs", when := "fiscal year 2023 and each subsequent fiscal year", quote := "the delivery of veterans’ health care associated" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s324», "c/2", some 4⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for expenses incident to environmental hazard care and benefits", when := "fiscal year 2023 and each subsequent fiscal year", quote := "any expenses incident to the delivery of" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s324», "c/3", some 5⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for medical and other environmental hazard exposure research", when := "fiscal year 2023 and each subsequent fiscal year", quote := "medical and other research relating to exposure" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s324», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s324», "d/1", some 7⟩, rules := [{ kind := .effect, who := "Fund authorized expenses", what := "estimated and treated as direct spending budget authority", when := "immediately upon enactment", refs := [⟨UsLaw.Usc.T38.«s324», "c", some 2⟩, ⟨UsLaw.Usc.T38.«s324», "d/1/A", some 8⟩, ⟨UsLaw.Usc.T38.«s324», "d/1/B", some 9⟩, ⟨UsLaw.Usc.T38.«s324», "d/1/C", some 10⟩, ⟨UsLaw.Usc.T38.«s324», "d/1/D", some 11⟩], quote := "expenses authorized to be appropriated to the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s324», "d/1/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s324», "d/1/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s324», "d/1/C", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s324», "d/1/D", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s324», "d/2", some 12⟩, rules := [{ kind := .effect, who := "appropriations to Fund", what := "not counted as discretionary budget authority, outlays, or direct spending", when := "fiscal year 2023 or subsequent fiscal years", quote := "No amount appropriated to the Fund in" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s324», "d/3", some 13⟩, rules := [{ kind := .effect, who := "Fund", what := "treated as Appropriated Entitlements and Mandatories account for scorekeeping purposes", quote := "the Fund shall be treated as if" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s324», "e", some 14⟩, rules := [{ kind := .duty, who := "Secretary", what := "include detailed estimates of sums in President's budget submissions", refs := [⟨UsLaw.Usc.T38.«s324», "c", some 2⟩], quote := "The Secretary shall include in documents submitted" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s324», "f", some 15⟩, rules := [{ kind := .power, who := "Secretary", what := "establish policies and procedures for developing annual estimates after consultation", refs := [⟨UsLaw.Usc.T38.«s324», "e", some 14⟩], quote := "The Secretary may, after consultation with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s325 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s325»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s325», "a", some 0⟩, rules := [{ kind := .establishment, who := "Veterans Experience Office", what := "established in the Department within the Office of the Secretary", quote := "There is established in the Department" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Chief Veterans Experience Officer", what := "head of the Office", quote := "head of the Office shall be" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint Chief Veterans Experience Officer from qualified individuals", quote := "be appointed by the Secretary from" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "b/2/B", some 5⟩, rules := [{ kind := .duty, who := "Chief Veterans Experience Officer", what := "report directly to the Secretary", quote := "report directly to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "b/2/C", some 6⟩, rules := [{ kind := .duty, who := "Chief Veterans Experience Officer", what := "carry out the functions of the Office under subsection (c)", refs := [⟨UsLaw.Usc.T38.«s325», "c", some 7⟩], quote := "responsible for carrying out the functions" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "c/1", some 8⟩, rules := [{ kind := .purpose, who := "Office", what := "carry out customer experience initiatives and set strategy", refs := [⟨UsLaw.Usc.T38.«s325», "b/2/C", some 6⟩], quote := "Carrying out the key customer experience" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "c/2", some 9⟩, rules := [{ kind := .purpose, who := "Office", what := "require Department organization heads to report customer experience metrics", refs := [⟨UsLaw.Usc.T38.«s325», "b/2/C", some 6⟩], quote := "Requiring the heads of other organizations" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "c/3/A", some 11⟩, rules := [{ kind := .purpose, who := "Office", what := "collect veteran-derived data to determine satisfaction and usage", refs := [⟨UsLaw.Usc.T38.«s325», "b/2/C", some 6⟩], quote := "Collecting veteran-derived data" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "c/3/B", some 12⟩, rules := [{ kind := .purpose, who := "Office", what := "collect veteran-derived data to be considered during policymaking", refs := [⟨UsLaw.Usc.T38.«s325», "b/2/C", some 6⟩], quote := "to be considered during policymaking" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "c/4", some 13⟩, rules := [{ kind := .purpose, who := "Office", what := "provide strategic guidance to Department entities for engaging veterans", refs := [⟨UsLaw.Usc.T38.«s325», "b/2/C", some 6⟩], quote := "Providing strategic guidance and strategies" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "c/5", some 14⟩, rules := [{ kind := .purpose, who := "Office", what := "assess and advise Secretary on customer-facing information", refs := [⟨UsLaw.Usc.T38.«s325», "b/2/C", some 6⟩], quote := "Assessing and advising the Secretary on" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "c/6", some 15⟩, rules := [{ kind := .purpose, who := "Office", what := "assess and advise Secretary on customer service efforts", refs := [⟨UsLaw.Usc.T38.«s325», "b/2/C", some 6⟩], quote := "Assessing and advising the Secretary on" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "d", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "d/1", some 17⟩, rules := [{ kind := .duty, who := "Chief Veterans Experience Officer", what := "submit annual summary of data received under subsection (c)(2)", when := "each year", refs := [⟨UsLaw.Usc.T38.«s325», "c/2", some 9⟩], quote := "Chief Veterans Experience Officer shall submit" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "d/2", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit annual summary and analysis to Congress", when := "each year, within 180 days of receipt", refs := [⟨UsLaw.Usc.T38.«s325», "d/1", some 17⟩], quote := "Secretary shall submit to Congress an" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "d/3", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "d/3/A", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "include customer service and experience feedback data disaggregated", refs := [⟨UsLaw.Usc.T38.«s325», "d/2", some 18⟩], quote := "Data regarding customer service and experience" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "d/3/B", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "include veteran satisfaction and usage data disaggregated", refs := [⟨UsLaw.Usc.T38.«s325», "d/2", some 18⟩, ⟨UsLaw.Usc.T38.«s325», "d/3/B/i", some 22⟩, ⟨UsLaw.Usc.T38.«s325», "d/3/B/ii", some 27⟩], quote := "Data regarding veteran and beneficiary satisfaction" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "d/3/B/i", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "include potential reasons for not using benefits or services", refs := [⟨UsLaw.Usc.T38.«s325», "d/3/B", some 21⟩], quote := "potential reasons for not using the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "d/3/B/i/I", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "d/3/B/i/II", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "d/3/B/i/III", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "d/3/B/i/IV", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "d/3/B/ii", some 27⟩, rules := [{ kind := .duty, who := "Secretary", what := "include analysis of how such reasons may be addressed", refs := [⟨UsLaw.Usc.T38.«s325», "d/3/B", some 21⟩], quote := "analysis of how such reasons may" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "e", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "e/1", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "e/1/A", some 30⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure Office has necessary staff, resources, and access", quote := "Office has such staff, resources, and" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "e/1/B", some 31⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure provided info excludes personally identifiable info without consent", quote := "any information provided to the Office" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "e/2", some 32⟩, rules := [{ kind := .permission, who := "Department organizations", what := "reimburse Office for services using basic pay and expense funds", cond := ["Secretary determines costs will not undermine ability"], quote := "may be available to reimburse the Office" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "e/3", some 33⟩, rules := [{ kind := .other, who := "subsection (e)", what := "does not authorize increase in authorized full-time employees", scope := "e", quote := "Nothing in this subsection shall be" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "f", some 34⟩, rules := [{ kind := .other, who := "Chief Veterans Experience Officer", what := "not authorized to disclose record in contravention of Privacy Act", quote := "Nothing in this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s325», "g", some 35⟩, rules := [{ kind := .effect, who := "section 325", what := "requirements and authorities terminate on September 30, 2028", when := "September 30, 2028", scope := "§", quote := "requirements and authorities of this section" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
-
-noncomputable def c_s501 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s501»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s501», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe rules and regulations necessary or appropriate", quote := "authority to prescribe all rules and" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s501», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations on proof, evidence, and method of furnishing", refs := [⟨UsLaw.Usc.T38.«s501», "a", some 0⟩], quote := "regulations with respect to the nature" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s501», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe forms of application by claimants under laws", refs := [⟨UsLaw.Usc.T38.«s501», "a", some 0⟩], quote := "forms of application by claimants under" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s501», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe methods of making investigations and medical examinations", refs := [⟨UsLaw.Usc.T38.«s501», "a", some 0⟩], quote := "methods of making investigations and medical" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s501», "a/4", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe manner and form of adjudications and awards", refs := [⟨UsLaw.Usc.T38.«s501», "a", some 0⟩], quote := "manner and form of adjudications and" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s501», "b", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "include citations to statutory law following each substantive provision", quote := "shall contain citations to the particular" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s501», "c", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure compliance with 5 USC 552(a)(2)(C)-(E)", quote := "Secretary shall ensure that subparagraphs" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s501», "d", some 7⟩, rules := [{ kind := .effect, who := "5 USC 553", what := "applies without regard to subsection (a)(2) to Department matters", quote := "provisions of [ref] shall apply, without" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s502 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s502»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s502», "", none⟩, rules := [{ kind := .procedure, who := "person", what := "seek review of Secretary action in Federal Circuit under APA", exc := ["appeal brought under chapter 72 applies"], quote := "subject to judicial review. Such review" }] }],
-    worded := [none] }
-
-noncomputable def c_s503 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s503»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s503», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide equitable relief for administrative error denying benefits", quote := "Secretary may provide such relief on" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s503», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide equitable relief for loss from reliance on erroneous determination", quote := "Secretary may provide such relief on" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s503», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report to Congress on cases recommended for equitable relief", when := "annually by April 1 until December 31, 2026", quote := "Secretary shall submit to Congress a" }] }],
+      { loc := ⟨UsLaw.Usc.T38.«s1788», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide operation on live donor for eligible veteran", refs := [⟨UsLaw.Usc.T38.«s1788», "b", some 1⟩, ⟨UsLaw.Usc.T38.«s1788», "c", some 2⟩], quote := "may provide for an operation on" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1788», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "furnish care and services required before and after procedure", cond := ["appropriations available for such purpose"], refs := [⟨UsLaw.Usc.T38.«s1788», "a", some 0⟩], quote := "Secretary shall furnish to a live" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1788», "c", some 2⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide operation and furnish care at non-Department facility", refs := [⟨UsLaw.Usc.T38.«s1788», "a", some 0⟩, ⟨UsLaw.Usc.T38.«s1788», "b", some 1⟩], quote := "provide for the operation described in" },
+        { kind := .effect, who := "live donor", what := "deemed eligible for hospital care and services at non-Department facility", refs := [⟨UsLaw.Usc.T38.«s1788», "a", some 0⟩, ⟨UsLaw.Usc.T38.«s1788», "b", some 1⟩], quote := "deemed to be an individual eligible" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s505 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s505»,
+noncomputable def c_s1789 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1789»,
     items := [
-      { loc := ⟨UsLaw.Usc.T38.«s505», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "require opinion of Attorney General on question of law", quote := "Secretary may require the opinion of" }] }],
+      { loc := ⟨UsLaw.Usc.T38.«s1789», "", none⟩, rules := [{ kind := .permission, who := "Secretary", what := "furnish mental health services to reserve component members", quote := "may furnish mental health services to" }] }],
     worded := [none] }
 
-noncomputable def c_s510 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s510»,
+noncomputable def c_s1802 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1802»,
     items := [
-      { loc := ⟨UsLaw.Usc.T38.«s510», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "consolidate, eliminate, abolish, or redistribute Department functions", exc := ["inconsistent with law"], quote := "consolidate, eliminate, abolish, or redistribute" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "a/2", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "create new Administrations, offices, facilities, or activities", exc := ["inconsistent with law"], quote := "create new Administrations, offices, facilities" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "a/3", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "fix functions and duties of Administrations, offices, facilities", exc := ["inconsistent with law"], quote := "fix the functions of any such" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "b", some 4⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "implement covered reorganization without plan and 45-day wait", refs := [⟨UsLaw.Usc.T38.«s510», "c", some 5⟩], quote := "Secretary may not in any fiscal" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "c", some 5⟩, rules := [{ kind := .definition, who := "administrative reorganization described in subsection (c)", what := "covered field office reorganization reducing permanent FTEs by specified percentages", refs := [⟨UsLaw.Usc.T38.«s510», "c/1", some 6⟩, ⟨UsLaw.Usc.T38.«s510», "c/2", some 7⟩], quote := "administrative reorganization of a covered field" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "c/1", some 6⟩, rules := [{ kind := .effect, who := "administrative reorganization described in subsection (c)", what := "reduction in permanent duty station FTEs by 15% or more", amt := "15 percent or more", refs := [⟨UsLaw.Usc.T38.«s510», "c", some 5⟩], quote := "by 15 percent or more" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "c/2", some 7⟩, rules := [{ kind := .effect, who := "administrative reorganization described in subsection (c)", what := "reduction in permanent FTEs when added to prior year is 25%+", amt := "25 percent or more", refs := [⟨UsLaw.Usc.T38.«s510», "c", some 5⟩], quote := "is 25 percent or more" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "d/1", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "transmit reorganization notification to congressional committees", when := "30+ days before Central Office reorganization begins", refs := [⟨UsLaw.Usc.T38.«s510», "d/2", some 10⟩], quote := "Secretary shall transmit to the Committees" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "d/2", some 10⟩, rules := [{ kind := .effect, who := "paragraph (1)", what := "applies to Central Office unit of 30+ employees reducing 50%+", amt := "50 percent or more", refs := [⟨UsLaw.Usc.T38.«s510», "d/1", some 9⟩], quote := "Paragraph (1) applies to an administrative" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "e", some 11⟩, rules := [{ kind := .definition, who := "administrative reorganization", what := "excludes field office or medical center consolidation maintaining same FTE count", quote := "term “administrative reorganization” does not include" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "f", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "f/1", some 13⟩, rules := [{ kind := .definition, who := "covered field office or facility", what := "Department office/facility outside Central Office with 25+ staff or clinic", amt := "25 or more employees", quote := "term “covered field office or facility”" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "f/2", some 14⟩, rules := [{ kind := .definition, who := "detailed plan and justification", what := "written report on administrative reorganization containing minimum specified items", refs := [⟨UsLaw.Usc.T38.«s510», "f/2/A", some 15⟩, ⟨UsLaw.Usc.T38.«s510», "f/2/B", some 16⟩, ⟨UsLaw.Usc.T38.«s510», "f/2/C", some 17⟩, ⟨UsLaw.Usc.T38.«s510», "f/2/D", some 18⟩, ⟨UsLaw.Usc.T38.«s510», "f/2/E", some 19⟩, ⟨UsLaw.Usc.T38.«s510», "f/2/F", some 20⟩], quote := "term “detailed plan and justification” means" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "f/2/A", some 15⟩, rules := [{ kind := .duty, who := "Secretary", what := "specify employee reduction counts, responsibilities, and reduction means", refs := [⟨UsLaw.Usc.T38.«s510», "f/2", some 14⟩], quote := "Specification of the number of employees" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "f/2/B", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify facilities increasing employees and specify numbers and responsibilities", refs := [⟨UsLaw.Usc.T38.«s510», "f/2", some 14⟩], quote := "Identification of any existing or planned" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "f/2/C", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "describe function changes at existing facilities and new facilities", refs := [⟨UsLaw.Usc.T38.«s510», "f/2", some 14⟩], quote := "description of the changes in the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "f/2/D", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "explain reasons reorganization is appropriate in terms of statutory missions", refs := [⟨UsLaw.Usc.T38.«s510», "f/2", some 14⟩], quote := "explanation of the reasons for the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "f/2/E", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "describe reorganization effects on benefits and services to veterans", refs := [⟨UsLaw.Usc.T38.«s510», "f/2", some 14⟩], quote := "description of the effects that the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s510», "f/2/F", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide reorganization cost estimates, cost impact, and supporting analyses", refs := [⟨UsLaw.Usc.T38.«s510», "f/2", some 14⟩], quote := "Estimates of the costs of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+      { loc := ⟨UsLaw.Usc.T38.«s1802», "", none⟩, rules := [{ kind := .effect, who := "subchapter I of chapter 18", what := "applies to all spina bifida forms except spina bifida occulta", exc := ["spina bifida occulta"], quote := "applies with respect to all forms" }] }],
+    worded := [none] }
 
-noncomputable def c_s511 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s511»,
+noncomputable def c_s1803 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1803»,
     items := [
-      { loc := ⟨UsLaw.Usc.T38.«s511», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "decide all questions of law and fact affecting benefits", quote := "Secretary shall decide all questions of" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s511», "b", some 1⟩, rules := [{ kind := .exemption, who := "matters listed in subsection (b)", what := "finality and non-reviewability rule of subsection (a) does not apply", refs := [⟨UsLaw.Usc.T38.«s511», "a", some 0⟩, ⟨UsLaw.Usc.T38.«s511», "b/1", some 2⟩, ⟨UsLaw.Usc.T38.«s511», "b/2", some 3⟩, ⟨UsLaw.Usc.T38.«s511», "b/3", some 4⟩, ⟨UsLaw.Usc.T38.«s511», "b/4", some 5⟩], quote := "second sentence of subsection (a) does" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s511», "b/1", some 2⟩, rules := [{ kind := .effect, who := "matters subject to 5 USC 552(a)(1) or 553", what := "exempted from finality rule of subsection (a)", refs := [⟨UsLaw.Usc.T38.«s511», "b", some 1⟩], quote := "matters subject to [ref]" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s511», "b/2", some 3⟩, rules := [{ kind := .effect, who := "matters covered by sections 1975 and 1984", what := "exempted from finality rule of subsection (a)", refs := [⟨UsLaw.Usc.T38.«s511», "b", some 1⟩], quote := "matters covered by sections 1975 and" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s511», "b/3", some 4⟩, rules := [{ kind := .effect, who := "matters arising under chapter 37", what := "exempted from finality rule of subsection (a)", refs := [⟨UsLaw.Usc.T38.«s511», "b", some 1⟩], quote := "matters arising under chapter 37 of" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s511», "b/4", some 5⟩, rules := [{ kind := .effect, who := "matters covered by chapter 72", what := "exempted from finality rule of subsection (a)", refs := [⟨UsLaw.Usc.T38.«s511», "b", some 1⟩], quote := "matters covered by chapter 72 of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide health care to child with spina bifida", quote := "Secretary shall provide a child of" },
+        { kind := .power, who := "Secretary", what := "prescribe regulations for health care", quote := "In accordance with regulations which the" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide health care directly or by contract", quote := "may provide health care under this" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "c/1/A", some 4⟩, rules := [{ kind := .definition, who := "health care", what := "home, hospital, nursing home, outpatient, preventive, rehabilitative, and respite care", quote := "means home care, hospital care, nursing" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "c/1/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "c/1/B/i", some 6⟩, rules := [{ kind := .definition, who := "health care", what := "includes training appropriate family or household members", quote := "training of appropriate members of a" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "c/1/B/ii", some 7⟩, rules := [{ kind := .definition, who := "health care", what := "includes pharmaceuticals, supplies, equipment, assistive technology, and transportation", quote := "provision of such pharmaceuticals, supplies, equipment" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "c/2", some 8⟩, rules := [{ kind := .definition, who := "health care provider", what := "entity or individual furnishing authorized health care services", quote := "entity or individual furnishing health care" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "c/3", some 9⟩, rules := [{ kind := .definition, who := "home care", what := "outpatient, rehabilitative, preventive, and health-related services furnished at home", quote := "furnished to an individual in the" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "c/4", some 10⟩, rules := [{ kind := .definition, who := "hospital care", what := "disability care and treatment for admitted hospital patient", quote := "care and treatment for a disability" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "c/5", some 11⟩, rules := [{ kind := .definition, who := "nursing home care", what := "disability care and treatment for admitted nursing home resident", quote := "furnished to an individual who has" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "c/6", some 12⟩, rules := [{ kind := .definition, who := "outpatient care", what := "disability care and preventive services other than hospital or nursing", refs := [⟨UsLaw.Usc.T38.«s1803», "c/4", some 10⟩, ⟨UsLaw.Usc.T38.«s1803», "c/5", some 11⟩], quote := "care and treatment of a disability" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "c/7", some 13⟩, rules := [{ kind := .definition, who := "preventive care", what := "care furnished to prevent disability or illness", quote := "care and treatment furnished to prevent" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "c/8", some 14⟩, rules := [{ kind := .definition, who := "habilitative and rehabilitative care", what := "services and programs necessary to develop, maintain, or restore functioning", refs := [⟨UsLaw.Usc.T38.«s1804», "", none⟩], quote := "services and treatment programs (other than" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1803», "c/9", some 15⟩, rules := [{ kind := .definition, who := "respite care", what := "intermittent care helping individual continue residing in private residence", quote := "care furnished on an intermittent basis" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s512 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s512»,
+noncomputable def c_s1804 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1804»,
     items := [
-      { loc := ⟨UsLaw.Usc.T38.«s512», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "delegate authority, assign functions, and authorize redelegation", exc := ["otherwise provided by law"], quote := "Secretary may assign functions and duties" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s512», "b", some 1⟩, rules := [{ kind := .establishment, who := "technical and administrative staff", what := "staff officers, experts, inspectors, and assistants prescribed by Secretary", quote := "There shall be included on the" }] }],
+      { loc := ⟨UsLaw.Usc.T38.«s1804», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide vocational training to child with spina bifida", cond := ["achievement of vocational goal is reasonably feasible"], refs := [⟨UsLaw.Usc.T38.«s1803», "", none⟩], quote := "may provide vocational training under this" },
+        { kind := .power, who := "Secretary", what := "prescribe regulations for vocational training", quote := "Pursuant to such regulations as the" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1804», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1804», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "design training program in consultation with child", quote := "designed in consultation with the child" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1804», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "set forth program in individualized written plan", quote := "set forth in an individualized written" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1804», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "design and develop program before date specified in subsection (d)(3)", refs := [⟨UsLaw.Usc.T38.«s1804», "d/3", some 13⟩], quote := "designed and developed before the date" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1804», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1804», "c/1/A", some 7⟩, rules := [{ kind := .duty, who := "vocational training program", what := "consist of vocationally oriented services and assistance", quote := "shall consist of such vocationally oriented" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1804», "c/1/B", some 8⟩, rules := [{ kind := .permission, who := "Secretary", what := "include education program predominantly vocational in content", quote := "may include a program of education" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1804», "c/2", some 9⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "include loan, subsistence allowance, or automobile adaptive equipment", quote := "may not include the provision of" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1804», "d/1", some 11⟩, rules := [{ kind := .prohibition, who := "vocational training program", what := "exceed 24 months", exc := ["extension granted under paragraph (2)"], amt := "24 months", refs := [⟨UsLaw.Usc.T38.«s1804», "d/2", some 12⟩, ⟨UsLaw.Usc.T38.«s1804», "e/2", some 16⟩], quote := "may not exceed 24 months" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1804», "d/2", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "grant extension of vocational training up to 24 additional months", cond := ["extension necessary to achieve vocational goal identified in plan"], amt := "24 months", refs := [⟨UsLaw.Usc.T38.«s1804», "b", some 1⟩], quote := "grant an extension of a vocational" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1804», "d/3", some 13⟩, rules := [{ kind := .effect, who := "vocational training program", what := "begins on 18th birthday or secondary schooling completion", exc := ["Secretary determines child's best interests served by earlier start"], quote := "may begin on the child’s 18th" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1804», "e/1", some 15⟩, rules := [{ kind := .prohibition, who := "child", what := "receive concurrent assistance under section and chapter 35", quote := "may not receive assistance under both" },
+        { kind := .duty, who := "child", what := "elect program under which child receives assistance", quote := "child shall elect (in such form" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1804», "e/2", some 16⟩, rules := [{ kind := .effect, who := "child", what := "aggregate assistance period limited to 48 months", amt := "48 months", quote := "aggregate period for which a child" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 15, some 16] }
+
+noncomputable def c_s1805 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1805»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1805», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay monthly allowance to Vietnam veteran's child for spina bifida", quote := "shall pay a monthly allowance under" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1805», "b/1", some 2⟩, rules := [{ kind := .effect, who := "allowance amount", what := "based on child's degree of disability under prescribed schedule", quote := "based on the degree of disability" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1805», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish three levels of disability in rating schedule", quote := "establish three levels of disability upon" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1805», "b/3", some 4⟩, rules := [{ kind := .effect, who := "allowance amounts", what := "set at $200, $700, or $1,200 monthly subject to adjustment", amt := "$200, $700, $1,200", quote := "amounts of the allowance shall be" }] }],
+    worded := [some 0, some 2, some 3, some 4] }
+
+noncomputable def c_s1811 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1811»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1811», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1811», "1", some 0⟩, rules := [{ kind := .definition, who := "eligible child", what := "child of woman Vietnam veteran born with covered birth defects", refs := [⟨UsLaw.Usc.T38.«s1811», "1/A", some 1⟩, ⟨UsLaw.Usc.T38.«s1811», "1/B", some 2⟩], quote := "The term “eligible child” means" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1811», "1/A", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1811», "1/B", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1811», "2", some 3⟩, rules := [{ kind := .definition, who := "covered birth defect", what := "birth defect identified by Secretary under referenced authority", quote := "The term “covered birth defect” means" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1812 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1812»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1812», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "identify birth defects of children of women Vietnam veterans", refs := [⟨UsLaw.Usc.T38.«s1812», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s1812», "a/2", some 2⟩], quote := "Secretary shall identify the birth defects" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1812», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1812», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1812», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1812», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "include birth defects resulting from specified conditions", refs := [⟨UsLaw.Usc.T38.«s1812», "b/1/A", some 5⟩, ⟨UsLaw.Usc.T38.«s1812», "b/1/B", some 6⟩, ⟨UsLaw.Usc.T38.«s1812», "b/1/C", some 7⟩], quote := "may not include birth defects resulting" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1812», "b/1/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1812», "b/1/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1812», "b/1/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1812», "b/2", some 8⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "provide benefits if covered birth defect results from other cause", quote := "no benefits or assistance may be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s1813 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1813»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1813», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide needed health care for child's covered birth defects", quote := "shall provide an eligible child such" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1813», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide health care directly or by contract", quote := "may provide health care under this" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1813», "c", some 2⟩, rules := [{ kind := .effect, who := "referenced definitions", what := "apply to health care provision under this section with modifications", refs := [⟨UsLaw.Usc.T38.«s1813», "c/1", some 3⟩, ⟨UsLaw.Usc.T38.«s1813», "c/2", some 4⟩], quote := "definitions in section 1803(c) of this title shall apply" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1813», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1813», "c/2", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1814 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1814»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1814», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide vocational training program if vocational goal is reasonably feasible", quote := "may provide a program of vocational" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1814», "b", some 1⟩, rules := [{ kind := .effect, who := "referenced provisions", what := "apply to vocational training program provided under subsection (a)", refs := [⟨UsLaw.Usc.T38.«s1814», "a", some 0⟩], quote := "Subsections (b) through (e) of" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s513 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s513»,
+noncomputable def c_s1815 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1815»,
     items := [
-      { loc := ⟨UsLaw.Usc.T38.«s513», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "accept uncompensated services and contract for services or passenger vehicles", quote := "Secretary may, for purposes of all" }] }],
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay monthly allowance to eligible child for covered birth defects", quote := "shall pay a monthly allowance to" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "b/1", some 2⟩, rules := [{ kind := .effect, who := "allowance amount", what := "based on degree of disability under prescribed rating schedule", quote := "based on the degree of disability" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish four levels of disability taking into account functional limitations", quote := "establish four levels of disability upon" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "c/1", some 5⟩, rules := [{ kind := .effect, who := "allowance amount", what := "$100 for lowest level of disability", amt := "$100", quote := "lowest level of disability prescribed in" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "c/2", some 6⟩, rules := [{ kind := .effect, who := "allowance amount", what := "greater of $214 or referenced lowest level amount", amt := "$214", refs := [⟨UsLaw.Usc.T38.«s1815», "c/2/A", some 7⟩, ⟨UsLaw.Usc.T38.«s1815», "c/2/B", some 8⟩], quote := "lower intermediate level of disability prescribed" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "c/2/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "c/2/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "c/3", some 9⟩, rules := [{ kind := .effect, who := "allowance amount", what := "greater of $743 or referenced intermediate level amount", amt := "$743", refs := [⟨UsLaw.Usc.T38.«s1815», "c/3/A", some 10⟩, ⟨UsLaw.Usc.T38.«s1815», "c/3/B", some 11⟩], quote := "higher intermediate level of disability prescribed" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "c/3/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "c/3/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "c/4", some 12⟩, rules := [{ kind := .effect, who := "allowance amount", what := "greater of $1,272 or referenced highest level amount", amt := "$1,272", refs := [⟨UsLaw.Usc.T38.«s1815», "c/4/A", some 13⟩, ⟨UsLaw.Usc.T38.«s1815», "c/4/B", some 14⟩], quote := "highest level of disability prescribed in" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "c/4/A", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "c/4/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1815», "d", some 15⟩, rules := [{ kind := .effect, who := "allowance amounts", what := "subject to adjustment under referenced authority", refs := [⟨UsLaw.Usc.T38.«s1815», "c/1", some 5⟩, ⟨UsLaw.Usc.T38.«s1815», "c/2/A", some 7⟩, ⟨UsLaw.Usc.T38.«s1815», "c/3/A", some 10⟩, ⟨UsLaw.Usc.T38.«s1815», "c/4/A", some 13⟩], quote := "shall be subject to adjustment from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s1816 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1816»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1816», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe regulations for administration of this subchapter", quote := "Secretary shall prescribe regulations for purposes" }] }],
     worded := [none] }
 
-noncomputable def c_s515 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s515»,
+noncomputable def c_s1821 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1821»,
     items := [
-      { loc := ⟨UsLaw.Usc.T38.«s515», "a/1", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "settle tort claims against US as delegated by Attorney General", quote := "Secretary may settle a claim for" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s515», "a/2", some 2⟩, rules := [{ kind := .definition, who := "settle", what := "consider, ascertain, adjust, determine, and dispose of claim", scope := "a", quote := "term “settle”, with respect to" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s515», "b", some 3⟩, rules := [{ kind := .power, who := "Secretary", what := "pay foreign tort claims if presented in writing within two years", when := "within 2 years after accrual", quote := "Secretary may pay tort claims, in" }] }],
-    worded := [some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Usc.T38.«s1821», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide subchapter I benefits to child of Korea service veteran", quote := "may provide to any child of" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1821», "b", some 1⟩, rules := [{ kind := .other, who := "section", what := "applies to all spina bifida forms except spina bifida occulta", quote := "applies with respect to all forms" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1821», "c", some 2⟩, rules := [{ kind := .definition, who := "veteran of covered service in Korea", what := "individual who served in DMZ and was exposed to herbicide", refs := [⟨UsLaw.Usc.T38.«s1821», "c/1", some 3⟩, ⟨UsLaw.Usc.T38.«s1821», "c/2", some 4⟩], quote := "veteran of covered service in Korea" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1821», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1821», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1821», "d", some 5⟩, rules := [{ kind := .definition, who := "herbicide agent", what := "chemical in herbicide used in or near Korean DMZ", quote := "term “herbicide agent” means a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def all : List Coverage := [c_s1703D, c_s1703E, c_s1703F, c_s1703G, c_s1704, c_s1704A, c_s1705, c_s1705A, c_s1706, c_s1706A, c_s1707, c_s1708, c_s1709, c_s1709A, c_s1709B, c_s1709C, c_s1710, c_s1710A, c_s1710B, c_s1710C, c_s1710D, c_s1710E, c_s1711, c_s1712, c_s1712A, c_s1712B, c_s1712C, c_s1714, c_s1715, c_s1716, c_s1717, c_s1718, c_s1719, c_s1720, c_s1720A, c_s1720B, c_s1720C, c_s1720D, c_s1720E, c_s1720F, c_s1720G, c_s1720H, c_s1720I, c_s1720J, c_s1720K, c_s1720L, c_s1721, c_s1722, c_s1722A, c_s1722B, c_s1722C, c_s1723, c_s1724, c_s1725, c_s1725A, c_s1726, c_s1727, c_s1728, c_s1729, c_s1729A, c_s1729B, c_s1730, c_s1730A, c_s1730B, c_s1730C, c_s1731, c_s1732, c_s1733, c_s1734, c_s1735, c_s1741, c_s1742, c_s1743, c_s1744, c_s1745, c_s1751, c_s1752, c_s1753, c_s1754, c_s1781, c_s1782, c_s1783, c_s1784, c_s1784A, c_s1785, c_s301, c_s302, c_s303, c_s304, c_s305, c_s306, c_s307, c_s308, c_s309, c_s310, c_s311, c_s312, c_s312A, c_s313, c_s314, c_s315, c_s316, c_s317, c_s318, c_s319, c_s320, c_s321, c_s322, c_s323, c_s324, c_s325, c_s501, c_s502, c_s503, c_s505, c_s510, c_s511, c_s512, c_s513, c_s515]
+noncomputable def c_s1822 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1822»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1822», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide subchapter I benefits to child of Thailand service veteran", quote := "may provide to any child of" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1822», "b", some 1⟩, rules := [{ kind := .other, who := "section", what := "applies to all spina bifida forms except spina bifida occulta", quote := "applies with respect to all forms" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1822», "c", some 2⟩, rules := [{ kind := .definition, who := "veteran of covered service in Thailand", what := "individual who served in Thailand and was exposed to herbicide", refs := [⟨UsLaw.Usc.T38.«s1822», "c/1", some 3⟩, ⟨UsLaw.Usc.T38.«s1822», "c/2", some 4⟩], quote := "veteran of covered service in Thailand" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1822», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1822», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1822», "d", some 5⟩, rules := [{ kind := .definition, who := "herbicide agent", what := "chemical in a herbicide used in Thailand during period", quote := "term “herbicide agent” means a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1831 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1831»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "1/A", some 1⟩, rules := [{ kind := .definition, who := "child", what := "natural child conceived after veteran entered Vietnam", scope := "subchapters I and II", refs := [⟨UsLaw.Usc.T38.«s1831», "1/A/i", some 2⟩, ⟨UsLaw.Usc.T38.«s1831», "1/A/ii", some 3⟩], quote := "natural child of a Vietnam veteran" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "1/A/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "1/A/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "1/B", some 4⟩, rules := [{ kind := .definition, who := "child", what := "natural child conceived after veteran entered Korea covered service", refs := [⟨UsLaw.Usc.T38.«s1831», "1/B/i", some 5⟩, ⟨UsLaw.Usc.T38.«s1831», "1/B/ii", some 6⟩], quote := "natural child of a veteran of" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "1/B/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "1/B/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "1/C", some 7⟩, rules := [{ kind := .definition, who := "child", what := "natural child conceived after veteran entered Thailand covered service", refs := [⟨UsLaw.Usc.T38.«s1831», "1/C/i", some 8⟩, ⟨UsLaw.Usc.T38.«s1831», "1/C/ii", some 9⟩], quote := "natural child of a veteran of" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "1/C/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "1/C/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "2", some 10⟩, rules := [{ kind := .definition, who := "covered child", what := "child eligible for health care and benefits under this chapter", quote := "term “covered child” means a" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "3", some 11⟩, rules := [{ kind := .definition, who := "covered veteran", what := "individual whose children are eligible for chapter health care and benefits", quote := "term “covered veteran” means an" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "4", some 12⟩, rules := [{ kind := .definition, who := "Vietnam veteran", what := "individual who performed active service in Republic of Vietnam during era", quote := "term “Vietnam veteran” means an" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "5", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "5/A", some 14⟩, rules := [{ kind := .definition, who := "Vietnam era", what := "period beginning January 9, 1962, and ending May 7, 1975", scope := "subchapter I", quote := "beginning on January 9, 1962" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1831», "5/B", some 15⟩, rules := [{ kind := .definition, who := "Vietnam era", what := "period beginning February 28, 1961, and ending May 7, 1975", scope := "subchapter II", quote := "beginning on February 28, 1961" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s1832 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1832»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1832», "a", some 0⟩, rules := [{ kind := .effect, who := "specified provisions", what := "apply to benefits and assistance under chapter like chapter 11 compensation", refs := [⟨UsLaw.Usc.T38.«s1832», "b", some 1⟩], quote := "provisions of this title specified in" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1832», "b", some 1⟩, rules := [{ kind := .other, who := "Congress", what := "specify provisions applicable under subsection (a)", refs := [⟨UsLaw.Usc.T38.«s1832», "b/1", some 2⟩, ⟨UsLaw.Usc.T38.«s1832», "b/2", some 3⟩, ⟨UsLaw.Usc.T38.«s1832», "b/3", some 4⟩, ⟨UsLaw.Usc.T38.«s1832», "b/4", some 5⟩], quote := "provisions of this title referred to" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1832», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1832», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1832», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1832», "b/4", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1833 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1833»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1833», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "receive other benefits unimpaired by receipt of chapter monetary allowance", quote := "shall not impair, infringe, or otherwise" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1833», "b", some 1⟩, rules := [{ kind := .right, who := "other individual", what := "receive relationship-based benefits unimpaired by recipient's monetary allowance", quote := "shall not impair, infringe, or otherwise" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1833», "c", some 2⟩, rules := [{ kind := .effect, who := "monetary allowance", what := "not considered income or resources for Federal program eligibility", quote := "shall not be considered as income" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1834 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1834»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1834», "a", some 0⟩, rules := [{ kind := .effect, who := "monetary allowance", what := "paid under subchapter I, II, or child's elected subchapter", quote := "monetary allowance shall be paid under" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1834», "b", some 1⟩, rules := [{ kind := .prohibition, who := "individual", what := "receive more than one vocational training program under this chapter", quote := "may only be provided one program" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1835 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1835»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1835», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish advisory council on health care and benefits for covered children", quote := "Secretary shall establish an advisory council" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1835», "b", some 1⟩, rules := [{ kind := .effect, who := "advisory council", what := "composed of Federal employees", quote := "shall be composed of Federal employees" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1835», "c", some 2⟩, rules := [{ kind := .duty, who := "advisory council", what := "solicit feedback from covered children and veterans and communicate to Secretary", quote := "shall solicit feedback from covered children" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1836 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1836»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1836», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish care and coordination teams for covered children", quote := "Secretary shall establish care and coordination" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1836», "b", some 1⟩, rules := [{ kind := .duty, who := "care and coordination team", what := "attempt to contact each covered child periodically and upon condition", refs := [⟨UsLaw.Usc.T38.«s1836», "b/1", some 2⟩, ⟨UsLaw.Usc.T38.«s1836», "b/2", some 3⟩], quote := "shall attempt to contact each covered" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1836», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1836», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1836», "c", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report listing conditions triggering outreach", when := "not later than 180 days after enactment", quote := "Secretary shall submit to the Committee" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1837 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1837»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1837», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide covered child health care and benefits for life notwithstanding death", refs := [⟨UsLaw.Usc.T38.«s1837», "1", some 0⟩, ⟨UsLaw.Usc.T38.«s1837», "2", some 1⟩], quote := "Secretary shall provide a covered child" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1837», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1837», "2", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1838 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1838»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1838», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit biennial report to Congress on covered children and outreach", when := "once every two years", refs := [⟨UsLaw.Usc.T38.«s1838», "1", some 0⟩, ⟨UsLaw.Usc.T38.«s1838», "2", some 1⟩, ⟨UsLaw.Usc.T38.«s1838», "3", some 2⟩], quote := "Secretary shall submit to Congress a" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1838», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1838», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1838», "3", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1901 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1901»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1901», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s1901», "1", some 0⟩, rules := [{ kind := .definition, who := "insurance", what := "National Service Life Insurance", quote := "term “insurance” means National Service" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1901», "2", some 1⟩, rules := [{ kind := .definition, who := "widow or widower", what := "person who was lawful spouse of insured at insurance maturity", quote := "terms “widow” or “widower” mean" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1901», "3", some 2⟩, rules := [{ kind := .definition, who := "child", what := "legitimate child, adopted child, and designated stepchild or illegitimate child", quote := "term “child” means a legitimate" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1901», "4", some 3⟩, rules := [{ kind := .definition, who := "parent, father, and mother", what := "natural, adoptive, qualifying in loco parentis, and designated stepparent", quote := "terms “parent”, “father”, and “mother”" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1902 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1902»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1902», "", none⟩, rules := [{ kind := .effect, who := "insurance values and premium rates", what := "based on American Experience Table of Mortality and 3 percent interest", quote := "Premium rates for insurance shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s1903 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1903»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1903», "", none⟩, rules := [{ kind := .effect, who := "insurance amount", what := "issued in multiples of $500, between $1,000 and $10,000", exc := ["authorized under referenced authority"], amt := "$500, $1,000 to $10,000", quote := "Insurance shall be issued in any" }] }],
+    worded := [none] }
+
+noncomputable def c_s1904 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1904»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1904», "a", some 0⟩, rules := [{ kind := .permission, who := "insured", what := "obtain insurance on specified plans and convert level premium term", exc := ["totally disabled converting to endowment"], quote := "Insurance may be issued on the" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1904», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "promulgate regulations for converting participating insurance to modified life plan", quote := "Under such regulations as the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1904», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "promulgate regulations for converting nonparticipating insurance to modified life plan", quote := "Under such regulations as the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1904», "d", some 3⟩, rules := [{ kind := .right, who := "insured", what := "obtain ordinary life insurance upon reaching age 65 under conditions", cond := ["policy in force day before 65th birthday"], amt := "$500 to half face amount", quote := "Any insured whose modified life insurance" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1904», "e", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "promulgate regulations for conversion to modified life plan reducing at 70", when := "after June 30, 1972", quote := "After June 30, 1972, and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1905 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1905»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1905», "", none⟩, rules := [{ kind := .effect, who := "level premium term policy", what := "cease and terminate at expiration of term period", exc := ["otherwise provided in this section"], quote := "shall cease and terminate at the expiration" },
+        { kind := .effect, who := "five-year level premium term policy", what := "renews for successive five-year period without application", cond := ["not exchanged or converted", "not lapsed"], refs := [⟨UsLaw.Usc.T38.«s1905», "", none⟩], quote := "shall be renewed as level premium term" },
+        { kind := .effect, who := "lapsed level premium term policy", what := "renews only if insured applies within five years", refs := [⟨UsLaw.Usc.T38.«s1905», "", none⟩], quote := "renewal will be effected in cases where" },
+        { kind := .duty, who := "Secretary", what := "prescribe terms and conditions for reinstatement", refs := [⟨UsLaw.Usc.T38.«s1905», "", none⟩], quote := "reinstatement in such cases shall be under" },
+        { kind := .effect, who := "level premium term policy", what := "automatically renews for additional five-year period", cond := ["totally disabled at expiration", "entitled to continued protection", "subject to renewal under this section"], exc := ["insured elected insurance on other available plan"], refs := [⟨UsLaw.Usc.T38.«s1905», "", none⟩], quote := "shall be automatically renewed for an additional" }] }],
+    worded := [none] }
+
+noncomputable def c_s1906 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1906»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1906», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "provide policy provisions by regulation", quote := "may be provided for in the policy" }] }],
+    worded := [none] }
+
+noncomputable def c_s1907 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1907»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1907», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "apply dividend accumulations and unpaid dividends to premiums", exc := ["insured requested or directed other dividend option"], when := "subsequent to payable date after January 1, 1952", quote := "any dividend accumulations and unpaid dividends shall" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1907», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "process claim for cash payment of special dividend", exc := ["claim received within six years after declaration"], when := "dividend declared prior to January 1, 1952", quote := "No claim by an insured for payment" },
+        { kind := .duty, who := "Secretary", what := "return barred special dividend claim with copy", quote := "it shall be returned to the claimant" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s1907», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "apply due dividend to purchase paid up insurance", cond := ["insured applies in writing", "without proof of good health"], quote := "is authorized to apply any dividend due" },
+        { kind := .power, who := "Secretary", what := "apply dividend credits and deposits to paid up insurance", cond := ["insured applied during one-year period from 1991-09-01", "without proof of good health"], quote := "is authorized to apply any national service" },
+        { kind := .power, who := "Secretary", what := "provide further one-year periods for paid-up insurance purchases", cond := ["actuarially and administratively sound"], when := "after September 1, 1992", quote := "may, from time to time, provide" },
+        { kind := .prohibition, who := "insured", what := "use endowment dividends except for paid-up endowment insurance", quote := "may be used under this subsection only" },
+        { kind := .prohibition, who := "insured", what := "use non-endowment dividends except for paid-up whole life", refs := [⟨UsLaw.Usc.T38.«s1907», "c", some 2⟩], quote := "may be used under this section only" },
+        { kind := .effect, who := "paid up insurance", what := "is in addition to other authorized insurance", refs := [⟨UsLaw.Usc.T38.«s1907», "c", some 2⟩], quote := "paid up insurance granted under this subsection" },
+        { kind := .effect, who := "paid up insurance", what := "issued on same terms as standard policies", refs := [⟨UsLaw.Usc.T38.«s1907», "c", some 2⟩], quote := "issued on the same terms and conditions" },
+        { kind := .power, who := "Secretary", what := "prescribe mortality table and interest rate for paid-up", refs := [⟨UsLaw.Usc.T38.«s1907», "c", some 2⟩], quote := "as may be prescribed by the Secretary" },
+        { kind := .prohibition, who := "Secretary", what := "add total disability income provision to paid-up insurance", refs := [⟨UsLaw.Usc.T38.«s1907», "c", some 2⟩], quote := "provision authorized under section 1915 of this title may not be" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1908 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1908»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1908», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe time and method of premium payments", quote := "The Secretary shall, by regulations, prescribe" },
+        { kind := .prohibition, who := "Secretary", what := "require advance premium payments for over one month", quote := "advance shall not be required for periods" },
+        { kind := .permission, who := "insured", what := "have premiums deducted from active-service pay", quote := "may at the election of the insured" },
+        { kind := .power, who := "armed forces", what := "advance first premium from active-service pay appropriations", quote := "may be advanced from current appropriations for" },
+        { kind := .effect, who := "first premium advance", what := "constitutes lien upon accrued service or other pay", refs := [⟨UsLaw.Usc.T38.«s1908», "", none⟩], quote := "amount shall constitute a lien upon any" },
+        { kind := .exemption, who := "disbursing or certifying officer", what := "not responsible for loss incurred from advance", refs := [⟨UsLaw.Usc.T38.«s1908», "", none⟩], quote := "No disbursing or certifying officer shall be" },
+        { kind := .effect, who := "excess premium advance", what := "constitutes lien on policy", quote := "shall constitute a lien on the policy" }] }],
+    worded := [none] }
+
+noncomputable def c_s1909 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1909»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1909», "", none⟩, rules := [{ kind := .effect, who := "insurance", what := "effective not later than first of following month", quote := "Insurance may be made effective, as specified" },
+        { kind := .exemption, who := "United States", what := "not liable for death occurring before effective date", quote := "United States shall not be liable thereunder" }] }],
+    worded := [none] }
+
+noncomputable def c_s1910 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1910»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1910», "", none⟩, rules := [{ kind := .effect, who := "insurance contract or policy", what := "incontestable from date of issue, reinstatement, conversion", exc := ["fraud", "nonpayment", "applicant not in military or naval"], quote := "all contracts or policies of insurance heretofore" },
+        { kind := .duty, who := "Secretary", what := "refund premiums paid subsequent to two years after fraud", cond := ["contract canceled or voided after March 16, 1954"], quote := "the Secretary shall refund to the insured" }] }],
+    worded := [none] }
+
+noncomputable def c_s1911 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s1911»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s1911», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "forfeits all rights to National Service Life Insurance", cond := ["guilty of mutiny, treason, spying, desertion", "refuses service or uniform from conscientious objections"], quote := "shall forfeit all rights to National Service" },
+        { kind := .prohibition, who := "Secretary", what := "pay insurance for death inflicted as lawful punishment", exc := ["inflicted by an enemy of United States"], quote := "No insurance shall be payable for death" },
+        { kind := .duty, who := "Secretary", what := "pay cash surrender value to beneficiary upon lawful execution", quote := "cash surrender value, if any, of" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s1703D, c_s1703E, c_s1703F, c_s1703G, c_s1704, c_s1704A, c_s1705, c_s1705A, c_s1706, c_s1706A, c_s1707, c_s1708, c_s1709, c_s1709A, c_s1709B, c_s1709C, c_s1710, c_s1710A, c_s1710B, c_s1710C, c_s1710D, c_s1710E, c_s1711, c_s1712, c_s1712A, c_s1712B, c_s1712C, c_s1714, c_s1715, c_s1716, c_s1717, c_s1718, c_s1719, c_s1720, c_s1720A, c_s1720B, c_s1720C, c_s1720D, c_s1720E, c_s1720F, c_s1720G, c_s1720H, c_s1720I, c_s1720J, c_s1720K, c_s1720L, c_s1721, c_s1722, c_s1722A, c_s1722B, c_s1722C, c_s1723, c_s1724, c_s1725, c_s1725A, c_s1726, c_s1727, c_s1728, c_s1729, c_s1729A, c_s1729B, c_s1730, c_s1730A, c_s1730B, c_s1730C, c_s1731, c_s1732, c_s1733, c_s1734, c_s1735, c_s1741, c_s1742, c_s1743, c_s1744, c_s1745, c_s1751, c_s1752, c_s1753, c_s1754, c_s1781, c_s1782, c_s1783, c_s1784, c_s1784A, c_s1785, c_s1786, c_s1787, c_s1788, c_s1789, c_s1802, c_s1803, c_s1804, c_s1805, c_s1811, c_s1812, c_s1813, c_s1814, c_s1815, c_s1816, c_s1821, c_s1822, c_s1831, c_s1832, c_s1833, c_s1834, c_s1835, c_s1836, c_s1837, c_s1838, c_s1901, c_s1902, c_s1903, c_s1904, c_s1905, c_s1906, c_s1907, c_s1908, c_s1909, c_s1910, c_s1911]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
 theorem ok0 : [c_s1703D, c_s1703E, c_s1703F, c_s1703G, c_s1704, c_s1704A, c_s1705, c_s1705A, c_s1706, c_s1706A].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s1707, c_s1708, c_s1709, c_s1709A, c_s1709B, c_s1709C, c_s1710, c_s1710A, c_s1710B, c_s1710C, c_s1710D].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s1710E, c_s1711, c_s1712, c_s1712A, c_s1712B, c_s1712C, c_s1714, c_s1715, c_s1716, c_s1717, c_s1718, c_s1719, c_s1720, c_s1720A, c_s1720B, c_s1720C, c_s1720D, c_s1720E, c_s1720F].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s1720G, c_s1720H, c_s1720I, c_s1720J, c_s1720K].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s1720L, c_s1721, c_s1722, c_s1722A, c_s1722B, c_s1722C, c_s1723, c_s1724, c_s1725, c_s1725A, c_s1726, c_s1727, c_s1728, c_s1729, c_s1729A, c_s1729B, c_s1730, c_s1730A, c_s1730B].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s1730C, c_s1731, c_s1732, c_s1733, c_s1734, c_s1735, c_s1741, c_s1742, c_s1743, c_s1744, c_s1745, c_s1751, c_s1752, c_s1753, c_s1754, c_s1781, c_s1782, c_s1783, c_s1784, c_s1784A, c_s1785, c_s301, c_s302, c_s303, c_s304, c_s305, c_s306, c_s307, c_s308, c_s309, c_s310, c_s311, c_s312].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok6 : [c_s312A, c_s313, c_s314, c_s315, c_s316, c_s317, c_s318, c_s319, c_s320, c_s321, c_s322, c_s323, c_s324, c_s325, c_s501, c_s502, c_s503, c_s505, c_s510, c_s511, c_s512].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok7 : [c_s513, c_s515].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s1730C, c_s1731, c_s1732, c_s1733, c_s1734, c_s1735, c_s1741, c_s1742, c_s1743, c_s1744, c_s1745, c_s1751, c_s1752, c_s1753, c_s1754, c_s1781, c_s1782, c_s1783, c_s1784, c_s1784A, c_s1785, c_s1786, c_s1787, c_s1788, c_s1789, c_s1802, c_s1803, c_s1804, c_s1805, c_s1811, c_s1812, c_s1813, c_s1814, c_s1815, c_s1816, c_s1821].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok6 : [c_s1822, c_s1831, c_s1832, c_s1833, c_s1834, c_s1835, c_s1836, c_s1837, c_s1838, c_s1901, c_s1902, c_s1903, c_s1904, c_s1905, c_s1906, c_s1907, c_s1908, c_s1909, c_s1910, c_s1911].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T38.N1

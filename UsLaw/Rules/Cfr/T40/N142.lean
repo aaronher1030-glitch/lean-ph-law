@@ -1,1181 +1,2506 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T40.S42
-import UsLaw.Cfr.T40.S43
-import UsLaw.Cfr.T40.S58
-import UsLaw.Cfr.T40.S62
-import UsLaw.Cfr.T40.S63
+import UsLaw.Cfr.T40.S5
+import UsLaw.Cfr.T40.S6
+import UsLaw.Cfr.T40.S7
+import UsLaw.Usc.T42.S20
 
 namespace UsLaw.Rules.Cfr.T40.N142
 open UsLaw
 
-noncomputable def c_s419_11 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.11», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.11», "a", some 0⟩, rules := [{ kind := .effect, who := "40 CFR part 401 provisions", what := "apply to topping subcategory", scope := "/us/cfr/t40/s419/subpartA", quote := "general definitions, abbreviations, and methods of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.11», "b", some 1⟩, rules := [{ kind := .definition, who := "runoff", what := "storm water flow contacting petroleum refinery property", scope := "/us/cfr/t40/s419/subpartA", quote := "mean the flow of storm water" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.11», "c", some 2⟩, rules := [{ kind := .definition, who := "ballast", what := "flow of ship waters treated in refinery main treatment system", scope := "/us/cfr/t40/s419/subpartA", quote := "mean the flow of waters, from" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.11», "d", some 3⟩, rules := [{ kind := .definition, who := "feedstock", what := "crude oil and natural gas liquids fed to topping units", scope := "/us/cfr/t40/s419/subpartA", quote := "mean the crude oil and natural" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.11», "e", some 4⟩, rules := [{ kind := .definition, who := "once-through cooling water", what := "heat removal water without direct contact with materials or product", scope := "/us/cfr/t40/s419/subpartA", quote := "mean those waters discharged that are" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.11», "f", some 5⟩, rules := [{ kind := .definition, who := "Mgal and Mbbl", what := "Mgal means 1,000 gallons; Mbbl means 1,000 42-gallon barrels", scope := "/us/cfr/t40/s419/subpartA", quote := "Mgal means one thousand gallons; (2)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.11», "g", some 6⟩, rules := [{ kind := .definition, who := "contaminated runoff", what := "runoff contacting raw, intermediate, finished, by-product, or waste product on refinery", scope := "/us/cfr/t40/s419/subpartA", quote := "mean runoff which comes into contact" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s419_12 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.12», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified BPT effluent limitations", exc := ["/us/cfr/t40/s125.30 to /us/cfr/t40/s125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.12», "b", some 1⟩, rules := [{ kind := .effect, who := "effluent limits", what := "multiply paragraph (a) limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.12», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.12», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.12», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.12», "b/1", some 2⟩, rules := [{ kind := .effect, who := "size factor", what := "size factor determined by feedstock stream day volume", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.12», "b/2", some 3⟩, rules := [{ kind := .effect, who := "process factor", what := "process factor determined by process configuration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.12», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.12», "c", some 5⟩, rules := [{ kind := .permission, who := "point source", what := "discharge specified BPT ballast water pollutant allocations", refs := [⟨UsLaw.Cfr.T40.«s419.12», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.12», "d", some 6⟩, rules := [{ kind := .permission, who := "point source", what := "discharge once-through cooling water with TOC at most 5 mg/l", amt := "<= 5 mg/l", refs := [⟨UsLaw.Cfr.T40.«s419.12», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.12», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.12», "e/1", some 8⟩, rules := [{ kind := .permission, who := "point source", what := "discharge uncontaminated runoff wastewater without commingling or treatment", cond := ["oil and grease <= 15 mg/l", "TOC <= 110 mg/l"], amt := "<= 15 mg/l, <= 110 mg/l", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.12», "e/2", some 9⟩, rules := [{ kind := .duty, who := "point source", what := "limit commingled or high-pollutant runoff discharge to calculated quantity", refs := [⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s419_13 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.13», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified BAT effluent limitations", exc := ["/us/cfr/t40/s125.30 to /us/cfr/t40/s125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.13», "b", some 1⟩, rules := [{ kind := .effect, who := "effluent limits", what := "multiply paragraph (a) limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.13», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.13», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.13», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.13», "b/1", some 2⟩, rules := [{ kind := .effect, who := "size factor", what := "size factor determined by feedstock stream day volume", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.13», "b/2", some 3⟩, rules := [{ kind := .effect, who := "process factor", what := "process factor determined by process configuration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.13», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.13», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.13», "c/1/i", some 7⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve BAT limitations calculated from process feedstock rates", refs := [⟨UsLaw.Cfr.T40.«s122.45», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.13», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩, rules := [{ kind := .permission, who := "point source", what := "discharge specified BAT ballast water pollutant allocations", refs := [⟨UsLaw.Cfr.T40.«s419.13», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.13», "e", some 10⟩, rules := [{ kind := .permission, who := "point source", what := "discharge once-through cooling water with TOC at most 5 mg/l", amt := "<= 5 mg/l", refs := [⟨UsLaw.Cfr.T40.«s419.13», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.13», "f", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.13», "f/1", some 12⟩, rules := [{ kind := .permission, who := "point source", what := "discharge uncommingled contaminated runoff wastewater", cond := ["TOC <= 110 mg/l"], amt := "<= 110 mg/l", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.13», "f/2", some 13⟩, rules := [{ kind := .duty, who := "point source", what := "limit commingled or high-pollutant runoff discharge to calculated quantity", refs := [⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s419_14 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.14», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified BCT effluent limitations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.14», "b", some 1⟩, rules := [{ kind := .effect, who := "effluent limits", what := "multiply paragraph (a) limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.14», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.14», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.14», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.14», "b/1", some 2⟩, rules := [{ kind := .effect, who := "size factor", what := "size factor determined by feedstock stream day volume", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.14», "b/2", some 3⟩, rules := [{ kind := .effect, who := "process factor", what := "process factor determined by process configuration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.14», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.14», "c", some 5⟩, rules := [{ kind := .permission, who := "point source", what := "discharge specified BCT ballast water pollutant allocations", refs := [⟨UsLaw.Cfr.T40.«s419.14», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.14», "d", some 6⟩, rules := [{ kind := .effect, who := "once-through cooling water", what := "once-through cooling water pollutants excluded from paragraph (b) discharge", refs := [⟨UsLaw.Cfr.T40.«s419.14», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.14», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.14», "e/1", some 8⟩, rules := [{ kind := .permission, who := "point source", what := "discharge uncommingled contaminated runoff wastewater", cond := ["oil and grease <= 15 mg/l"], amt := "<= 15 mg/l", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.14», "e/2", some 9⟩, rules := [{ kind := .duty, who := "point source", what := "limit commingled or high-pollutant runoff discharge to calculated quantity", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_p419_app_Appendix_A_to_Part_419 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«p419/app-Appendix-A-to-Part-419»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p419/app-Appendix-A-to-Part-419», "", none⟩, rules := [{ kind := .definition, who := "processes included for BAT limitations", what := "lists refinery processes included under crude, cracking, asphalt, lube, reforming", refs := [⟨UsLaw.Cfr.T40.«s419.53», "c/1/i", some 7⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s419_15 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.15», "", none⟩, rules := [{ kind := .duty, who := "existing source", what := "comply with Part 403 and achieve specified PSES", exc := ["/us/cfr/t40/s403.7 or /us/cfr/t40/s403.13 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.13», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.13», "b", some 1⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s419_16 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.16», "a", some 0⟩, rules := [{ kind := .duty, who := "new source", what := "achieve specified NSPS effluent limitations", refs := [⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.16», "b", some 1⟩, rules := [{ kind := .effect, who := "effluent limits", what := "multiply paragraph (a) limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.16», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.16», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.16», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.16», "b/1", some 2⟩, rules := [{ kind := .effect, who := "size factor", what := "size factor determined by feedstock stream day volume", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.16», "b/2", some 3⟩, rules := [{ kind := .effect, who := "process factor", what := "process factor determined by process configuration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.16», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.16», "c", some 5⟩, rules := [{ kind := .permission, who := "point source", what := "discharge specified NSPS ballast water pollutant allocations", refs := [⟨UsLaw.Cfr.T40.«s419.16», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.16», "d", some 6⟩, rules := [{ kind := .permission, who := "point source", what := "discharge once-through cooling water with TOC at most 5 mg/l", amt := "<= 5 mg/l", refs := [⟨UsLaw.Cfr.T40.«s419.16», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.16», "e", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s419_17 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.17», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.17», "a", some 0⟩, rules := [{ kind := .duty, who := "new source", what := "achieve specified PSNS for total refinery flow", exc := ["/us/cfr/t40/s403.7 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.16», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.16», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.17», "b", some 1⟩, rules := [{ kind := .duty, who := "new source", what := "achieve specified PSNS for cooling tower discharge flow", exc := ["/us/cfr/t40/s403.7 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s419_20 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.20», "", none⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to petroleum topping and cracking discharges", exc := ["facility includes processes in subparts C, D, or E"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s419_21 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.21», "", none⟩, rules := [{ kind := .effect, who := "definitions", what := "apply Part 401 definitions and § 419.11 specialized definitions", refs := [⟨UsLaw.Cfr.T40.«s419.11», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s419_22 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.22», "a", some 0⟩, rules := [{ kind := .duty, who := "any existing point source", what := "achieve specified BPT effluent limitations", exc := ["provided in 40 CFR 125.30-125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "any existing point source subject" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.22», "b", some 1⟩, rules := [{ kind := .effect, who := "effluent limits", what := "multiply paragraph (a) limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.22», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.22», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.22», "b/2", some 3⟩], quote := "limits set forth in paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.22», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.22», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.22», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.22», "c", some 5⟩, rules := [{ kind := .effect, who := "point source", what := "apply § 419.12(c) to ballast water process wastewater discharges", refs := [⟨UsLaw.Cfr.T40.«s419.12», "c", some 5⟩], quote := "provisions of § 419.12(c) apply" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.22», "d", some 6⟩, rules := [{ kind := .permission, who := "point source", what := "discharge once-through cooling water with TOC not exceeding 5 mg/l", amt := "5 mg/l", refs := [⟨UsLaw.Cfr.T40.«s419.22», "b", some 1⟩], quote := "Once-through cooling water may be discharged" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.22», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.22», "e/1", some 8⟩, rules := [{ kind := .permission, who := "point source", what := "discharge solely contaminated runoff not exceeding specified pollutant concentrations", cond := ["not commingled or treated with process wastewater"], amt := "15 mg/l, 110 mg/l", quote := "wastewater consists solely of contaminated runoff" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.22», "e/2", some 9⟩, rules := [{ kind := .duty, who := "point source", what := "limit contaminated runoff pollutants to calculated flow-times-concentration quantity", cond := ["commingled or exceeding 15 mg/l or 110 mg/l"], refs := [⟨UsLaw.Cfr.T40.«s419.22», "e/1", some 8⟩], quote := "quantity of pollutants discharged shall not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s419_23 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.23», "a", some 0⟩, rules := [{ kind := .duty, who := "any existing point source", what := "achieve specified BAT effluent limitations for COD, ammonia, sulfide", exc := ["provided in 40 CFR 125.30-125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "any existing point source subject" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.23», "b", some 1⟩, rules := [{ kind := .effect, who := "effluent limits", what := "multiply paragraph (a) limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.23», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.23», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.23», "b/2", some 3⟩], quote := "limits set forth in paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.23», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.23», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.23», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.23», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.23», "c/1/i", some 7⟩, rules := [{ kind := .duty, who := "any existing point source", what := "achieve BAT limitations calculated from process factors and feedstock rates", refs := [⟨UsLaw.Cfr.T40.«s122.45», "b", some 1⟩], quote := "effluent limitation for a given refinery" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.23», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.23», "d", some 9⟩, rules := [{ kind := .effect, who := "point source", what := "apply § 419.13(d) to ballast water process wastewater discharges", refs := [⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "provisions of § 419.13(d) apply" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.23», "e", some 10⟩, rules := [{ kind := .permission, who := "point source", what := "discharge once-through cooling water with TOC not exceeding 5 mg/l", amt := "5 mg/l", refs := [⟨UsLaw.Cfr.T40.«s419.23», "b", some 1⟩], quote := "Once-through cooling water may be discharged" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.23», "f", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.23», "f/1", some 12⟩, rules := [{ kind := .permission, who := "point source", what := "discharge solely contaminated runoff not exceeding 110 mg/l TOC", cond := ["not commingled or treated with process wastewater"], amt := "110 mg/l", quote := "wastewater consists solely of contaminated runoff" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.23», "f/2", some 13⟩, rules := [{ kind := .duty, who := "point source", what := "limit contaminated runoff pollutants to calculated flow-times-concentration quantity", cond := ["commingled or runoff exceeds 110 mg/l TOC"], refs := [⟨UsLaw.Cfr.T40.«s419.23», "f/1", some 12⟩], quote := "quantity of pollutants discharged shall not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s419_24 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.24», "a", some 0⟩, rules := [{ kind := .duty, who := "any existing point source", what := "achieve specified BCT effluent limitations", quote := "any existing point source subject" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.24», "b", some 1⟩, rules := [{ kind := .effect, who := "effluent limits", what := "multiply paragraph (a) limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.24», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.24», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.24», "b/2", some 3⟩], quote := "limits set forth in paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.24», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.24», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.24», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.24», "c", some 5⟩, rules := [{ kind := .effect, who := "point source", what := "apply § 419.14(c) to ballast water process wastewater discharges", refs := [⟨UsLaw.Cfr.T40.«s419.14», "c", some 5⟩], quote := "provisions of § 419.14(c) apply" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.24», "d", some 6⟩, rules := [{ kind := .effect, who := "once-through cooling water", what := "exclude once-through cooling water pollutants from paragraph (b) allowance", refs := [⟨UsLaw.Cfr.T40.«s419.24», "b", some 1⟩], quote := "attributable to once-through cooling water" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.24», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.24», "e/1", some 8⟩, rules := [{ kind := .permission, who := "point source", what := "discharge solely contaminated runoff not exceeding 15 mg/l oil and grease", cond := ["not commingled or treated with process wastewater"], amt := "15 mg/l", quote := "wastewater consists solely of contaminated runoff" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.24», "e/2", some 9⟩, rules := [{ kind := .duty, who := "point source", what := "limit contaminated runoff pollutants to calculated flow-times-concentration quantity", cond := ["commingled or exceeding 15 mg/l oil and grease"], refs := [⟨UsLaw.Cfr.T40.«s419.24», "e/1", some 8⟩], quote := "quantity of pollutants discharged shall not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s419_25 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.25», "", none⟩, rules := [{ kind := .duty, who := "existing source", what := "comply with part 403 and achieve specified PSES daily maximum standards", exc := ["provided in 40 CFR 403.7 or 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.23», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.23», "b", some 1⟩], quote := "any existing source subject to this" }] }],
-    worded := [none] }
-
-noncomputable def c_s419_26 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.26», "a", some 0⟩, rules := [{ kind := .duty, who := "any new source", what := "achieve specified NSPS effluent limitations", refs := [⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "Any new source subject to this" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.26», "b", some 1⟩, rules := [{ kind := .effect, who := "effluent limits", what := "multiply paragraph (a) limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.26», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.26», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.26», "b/2", some 3⟩], quote := "limits set forth in paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.26», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.26», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.26», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.26», "c", some 5⟩, rules := [{ kind := .effect, who := "point source", what := "apply § 419.16(c) to ballast water process wastewater discharges", refs := [⟨UsLaw.Cfr.T40.«s419.16», "c", some 5⟩], quote := "provisions of § 419.16(c) apply" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.26», "d", some 6⟩, rules := [{ kind := .permission, who := "point source", what := "discharge once-through cooling water with TOC not exceeding 5 mg/l", amt := "5 mg/l", refs := [⟨UsLaw.Cfr.T40.«s419.26», "b", some 1⟩], quote := "Once-through cooling water may be discharged" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.26», "e", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s419_27 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.27», "", none⟩, rules := [{ kind := .duty, who := "any new source", what := "comply with 40 CFR part 403 and achieve PSNS standards", exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.27», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.27», "b", some 1⟩], quote := "any new source subject to this" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.27», "a", some 0⟩, rules := [{ kind := .duty, who := "any new source", what := "achieve specified daily maximum standards for total refinery flow contribution", refs := [⟨UsLaw.Cfr.T40.«s419.26», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.26», "b", some 1⟩], quote := "standards apply to the total refinery" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.27», "b", some 1⟩, rules := [{ kind := .duty, who := "any new source", what := "achieve specified total chromium standard adjusted for cooling tower discharge flow", amt := "1 mg/l", quote := "standard is applied to the cooling" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s419_30 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.30», "", none⟩, rules := [{ kind := .effect, who := "subpart C", what := "applies to discharges from topping, cracking, and petrochemical facilities", exc := ["facility includes processes specified in subpart D or E"], quote := "applicable to all discharges from any" }] }],
-    worded := [none] }
-
-noncomputable def c_s419_31 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.31», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.31», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart C", what := "part 401 definitions, abbreviations, methods and § 419.11 definitions apply", refs := [⟨UsLaw.Cfr.T40.«s419.11», "", none⟩], quote := "definitions, abbreviations, and methods of analysis" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.31», "b", some 1⟩, rules := [{ kind := .definition, who := "petrochemical operations", what := "production of specified petrochemicals meeting minimum production percentage threshold", quote := "term petrochemical operations shall mean" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s419_32 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.32», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BPT effluent limitations in table", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "any existing point source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.32», "b", some 1⟩, rules := [{ kind := .effect, who := "effluent limitation", what := "calculate limits by multiplying by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.32», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.32», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.32», "b/2", some 3⟩], quote := "limits set forth in paragraph (a) of this section" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.32», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.32», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.32», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.32», "c", some 5⟩, rules := [{ kind := .effect, who := "point source subject to this subpart", what := "apply provisions of § 419.12(c) to ballast water discharges", refs := [⟨UsLaw.Cfr.T40.«s419.12», "c", some 5⟩], quote := "provisions of § 419.12(c) apply to discharges" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.32», "d", some 6⟩, rules := [{ kind := .exemption, who := "once-through cooling water pollutants", what := "exclude from discharge allowed by paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.32», "b", some 1⟩], quote := "are excluded from the discharge allowed by paragraph" },
-        { kind := .permission, who := "point source subject to this subpart", what := "discharge once-through cooling water", cond := ["total organic carbon concentration does not exceed 5 mg/l"], amt := "5 mg/l", quote := "Once-through cooling water may be discharged" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.32», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.32», "e/1", some 8⟩, rules := [{ kind := .permission, who := "point source subject to this subpart", what := "discharge uncontaminated runoff", cond := ["wastewater consists solely of contaminated runoff", "not commingled or treated with process wastewater", "oil and grease does not exceed 15 mg/l", "total organic carbon does not exceed 110 mg/l"], amt := "15 mg/l, 110 mg/l", quote := "it may be discharged if it does not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.32», "e/2", some 9⟩, rules := [{ kind := .prohibition, who := "point source subject to this subpart", what := "not discharge pollutants exceeding flow times table concentrations", cond := ["contaminated runoff is commingled or exceeds 15 mg/l or 110 mg/l"], refs := [⟨UsLaw.Cfr.T40.«s419.32», "e/1", some 8⟩], quote := "quantity of pollutants discharged shall not exceed" },
-        { kind := .power, who := "permitting authority", what := "substitute TOC for COD", cond := ["chloride ion concentration in effluent exceeds 1,000 mg/l"], amt := "1000 mg/l", quote := "permitting authority may substitute TOC as a parameter" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s419_33 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.33», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BAT effluent limitations in table", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "any existing point source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.33», "b", some 1⟩, rules := [{ kind := .effect, who := "effluent limitation", what := "calculate limits by multiplying by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.33», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.33», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.33», "b/2", some 3⟩], quote := "limits set forth in paragraph (a) of this section" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.33», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.33», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.33», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.33», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.33», "c/1/i", some 7⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BAT effluent limitations calculated from limitation factors and rates", refs := [⟨UsLaw.Cfr.T40.«s122.45», "b", some 1⟩], quote := "must achieve the following effluent limitations representing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.33», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.33», "d", some 9⟩, rules := [{ kind := .effect, who := "point source subject to this subpart", what := "apply provisions of § 419.13(d) to ballast water discharges", refs := [⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "provisions of § 419.13(d) apply to discharges" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.33», "e", some 10⟩, rules := [{ kind := .exemption, who := "once-through cooling water pollutants", what := "exclude from discharge allowed by paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.33», "b", some 1⟩], quote := "are excluded from the discharge allowed by paragraph" },
-        { kind := .permission, who := "point source subject to this subpart", what := "discharge once-through cooling water", cond := ["total organic carbon concentration does not exceed 5 mg/l"], amt := "5 mg/l", quote := "Once-through cooling water may be discharged" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.33», "f", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.33», "f/1", some 12⟩, rules := [{ kind := .permission, who := "point source subject to this subpart", what := "discharge uncontaminated runoff", cond := ["wastewater consists solely of contaminated runoff", "not commingled or treated with process wastewater", "total organic carbon does not exceed 110 mg/l"], amt := "110 mg/l", quote := "it may be discharged if it does not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.33», "f/2", some 13⟩, rules := [{ kind := .prohibition, who := "point source subject to this subpart", what := "not discharge pollutants exceeding flow times table concentrations", cond := ["contaminated runoff is commingled or exceeds 110 mg/l TOC"], refs := [⟨UsLaw.Cfr.T40.«s419.33», "f/1", some 12⟩], quote := "quantity of pollutants discharged shall not exceed" },
-        { kind := .power, who := "permitting authority", what := "substitute TOC for COD", cond := ["chloride ion concentration in effluent exceeds 1,000 mg/l"], amt := "1000 mg/l", quote := "permitting authority may substitute TOC as a parameter" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s419_34 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.34», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BCT effluent limitations in table", quote := "Any existing point source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.34», "b", some 1⟩, rules := [{ kind := .effect, who := "effluent limitation", what := "calculate limits by multiplying by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.34», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.34», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.34», "b/2", some 3⟩], quote := "limits set forth in paragraph (a) of this section" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.34», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.34», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.34», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.34», "c", some 5⟩, rules := [{ kind := .effect, who := "point source subject to this subpart", what := "apply provisions of § 419.14(c) to ballast water discharges", refs := [⟨UsLaw.Cfr.T40.«s419.14», "c", some 5⟩], quote := "provisions of § 419.14(c) apply to discharges" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.34», "d", some 6⟩, rules := [{ kind := .exemption, who := "once-through cooling water pollutants", what := "exclude from discharge allowed by paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.34», "b", some 1⟩], quote := "are excluded from the discharge allowed by paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.34», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.34», "e/1", some 8⟩, rules := [{ kind := .permission, who := "point source subject to this subpart", what := "discharge uncontaminated runoff", cond := ["wastewater consists solely of contaminated runoff", "not commingled or treated with process wastewater", "oil and grease does not exceed 15 mg/l"], amt := "15 mg/l", quote := "it may be discharged if it does not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.34», "e/2", some 9⟩, rules := [{ kind := .prohibition, who := "point source subject to this subpart", what := "not discharge pollutants exceeding flow times table concentrations", cond := ["contaminated runoff is commingled or exceeds 15 mg/l oil and grease"], refs := [⟨UsLaw.Cfr.T40.«s419.34», "e/1", some 8⟩], quote := "quantity of pollutants discharged shall not exceed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s419_35 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.35», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403 and achieve PSES standards", cond := ["introduces pollutants into publicly owned treatment works"], exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "must comply with 40 CFR part 403" },
-        { kind := .permission, who := "owner or operator", what := "comply with alternative ammonia mass limit", cond := ["discharge to POTW consists solely of sour waters"], refs := [⟨UsLaw.Cfr.T40.«s419.33», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.33», "b", some 1⟩], quote := "owner or operator has the option of complying" }] }],
-    worded := [none] }
-
-noncomputable def c_s419_36 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.36», "a", some 0⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "achieve NSPS effluent limitations in table", refs := [⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "Any new source subject to this subpart must" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.36», "b", some 1⟩, rules := [{ kind := .effect, who := "effluent limitation", what := "calculate limits by multiplying by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.36», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.36», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.36», "b/2", some 3⟩], quote := "limits set forth in paragraph (a) of this section" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.36», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.36», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.36», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.36», "c", some 5⟩, rules := [{ kind := .effect, who := "point source subject to this subpart", what := "apply provisions of § 419.16(c) to ballast water discharges", refs := [⟨UsLaw.Cfr.T40.«s419.16», "c", some 5⟩], quote := "provisions of § 419.16(c) apply to discharges" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.36», "d", some 6⟩, rules := [{ kind := .exemption, who := "once-through cooling water pollutants", what := "exclude from discharge allowed by paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.36», "b", some 1⟩], quote := "are excluded from the discharge allowed by paragraph" },
-        { kind := .permission, who := "point source subject to this subpart", what := "discharge once-through cooling water", cond := ["total organic carbon concentration does not exceed 5 mg/l"], amt := "5 mg/l", quote := "Once-through cooling water may be discharged" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.36», "e", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s419_37 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.37», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403 and achieve PSNS standards", cond := ["introduces pollutants into publicly owned treatment works"], exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "must comply with 40 CFR part 403" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.37», "a", some 0⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "achieve PSNS standards for total refinery flow to POTW", quote := "following standards apply to the total refinery flow" },
-        { kind := .permission, who := "owner or operator", what := "comply with alternative ammonia mass limit", cond := ["discharge to POTW consists solely of sour waters"], refs := [⟨UsLaw.Cfr.T40.«s419.36», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.36», "b", some 1⟩], quote := "owner or operator has the option of complying" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.37», "b", some 1⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "achieve cooling tower discharge total chromium standard as calculated", amt := "1 mg/l", quote := "standard is applied to the cooling tower discharge" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s419_40 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.40», "", none⟩, rules := [{ kind := .effect, who := "subpart D of part 419", what := "applies to discharges from facilities producing petroleum via specified lube processes", scope := "/us/cfr/t40/p419/sD", quote := "provisions of this subpart are applicable to all" },
-        { kind := .exemption, who := "facility that includes processes specified in subpart C or E", what := "exempt from provisions of this subpart", scope := "/us/cfr/t40/p419/sD", quote := "not applicable, however, to facilities that include" }] }],
-    worded := [none] }
-
-noncomputable def c_s419_41 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.41», "", none⟩, rules := [{ kind := .effect, who := "subpart D of part 419", what := "apply general definitions in part 401 and definitions in § 419.11", scope := "/us/cfr/t40/p419/sD", refs := [⟨UsLaw.Cfr.T40.«s419.11», "", none⟩], quote := "definitions set forth in § 419.11 shall apply" }] }],
-    worded := [none] }
-
-noncomputable def c_s419_42 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.42», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified BPT effluent limitations", exc := ["/us/cfr/t40/s125.30 to /us/cfr/t40/s125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.42», "b", some 1⟩, rules := [{ kind := .effect, who := "paragraph (a) limits", what := "multiplied by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.42», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.42», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.42», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.42», "b/1", some 2⟩, rules := [{ kind := .effect, who := "size factor", what := "determined by feedstock per stream day", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.42», "b/2", some 3⟩, rules := [{ kind := .effect, who := "process factor", what := "determined by process configuration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.42», "b/3", some 4⟩, rules := [{ kind := .other, who := "point source", what := "example illustrating calculation of factors", refs := [⟨UsLaw.Cfr.T40.«s419.42», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.42», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.42», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.42», "c", some 5⟩, rules := [{ kind := .effect, who := "ballast water discharges", what := "governed by provisions of § 419.12(c)", refs := [⟨UsLaw.Cfr.T40.«s419.12», "c", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.42», "d", some 6⟩, rules := [{ kind := .prohibition, who := "point source", what := "discharge once-through cooling water under paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.42», "b", some 1⟩], quote := "" },
-        { kind := .permission, who := "point source", what := "discharge once-through cooling water with TOC up to 5 mg/l", amt := "<= 5 mg/l TOC", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.42», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.42», "e/1", some 8⟩, rules := [{ kind := .permission, who := "point source", what := "discharge uncommingled contaminated runoff meeting limits", cond := ["wastewater solely contaminated runoff", "oil and grease <= 15 mg/l", "TOC <= 110 mg/l"], amt := "<= 15 mg/l oil/grease, <= 110 mg/l TOC", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.42», "e/2", some 9⟩, rules := [{ kind := .duty, who := "point source", what := "limit contaminated runoff pollutant discharge to flow times table concentrations", cond := ["commingled with process wastewater", "or uncommingled and exceeding e/1 limits"], refs := [⟨UsLaw.Cfr.T40.«s419.42», "e/1", some 8⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s419_43 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.43», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified BAT effluent limitations for COD, ammonia, sulfide", exc := ["/us/cfr/t40/s125.30 to /us/cfr/t40/s125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.43», "b", some 1⟩, rules := [{ kind := .effect, who := "paragraph (a) limits", what := "multiplied by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.43», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.43», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.43», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.43», "b/1", some 2⟩, rules := [{ kind := .effect, who := "size factor", what := "determined by feedstock per stream day", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.43», "b/2", some 3⟩, rules := [{ kind := .effect, who := "process factor", what := "determined by process configuration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.43», "b/3", some 4⟩, rules := [{ kind := .other, who := "point source", what := "cross-reference example in § 419.42(b)(3)", refs := [⟨UsLaw.Cfr.T40.«s419.42», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.43», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.43», "c/1/i", some 7⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve BAT limitations calculated as sum of factor times process rate", refs := [⟨UsLaw.Cfr.T40.«s122.45», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.43», "c/2", some 8⟩, rules := [{ kind := .other, who := "point source", what := "example application for phenolic compounds, hexavalent and total chromium", refs := [⟨UsLaw.Cfr.T40.«s419.43», "c/1/i", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.43», "d", some 9⟩, rules := [{ kind := .effect, who := "ballast water discharges", what := "governed by provisions of § 419.13(d)", refs := [⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.43», "e", some 10⟩, rules := [{ kind := .prohibition, who := "point source", what := "discharge once-through cooling water under paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.43», "b", some 1⟩], quote := "" },
-        { kind := .permission, who := "point source", what := "discharge once-through cooling water with TOC up to 5 mg/l", amt := "<= 5 mg/l TOC", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.43», "f", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.43», "f/1", some 12⟩, rules := [{ kind := .permission, who := "point source", what := "discharge uncommingled contaminated runoff meeting TOC limit", cond := ["wastewater solely contaminated runoff", "TOC <= 110 mg/l"], amt := "<= 110 mg/l TOC", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.43», "f/2", some 13⟩, rules := [{ kind := .duty, who := "point source", what := "limit contaminated runoff pollutant discharge to flow times table concentrations", cond := ["commingled with process wastewater", "or uncommingled and exceeding 110 mg/l TOC"], refs := [⟨UsLaw.Cfr.T40.«s419.43», "f/1", some 12⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s419_44 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.44», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified BCT effluent limitations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.44», "b", some 1⟩, rules := [{ kind := .effect, who := "paragraph (a) limits", what := "multiplied by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.44», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.44», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.44», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.44», "b/1", some 2⟩, rules := [{ kind := .effect, who := "size factor", what := "determined by feedstock per stream day", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.44», "b/2", some 3⟩, rules := [{ kind := .effect, who := "process factor", what := "determined by process configuration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.44», "c", some 4⟩, rules := [{ kind := .effect, who := "ballast water discharges", what := "governed by provisions of § 419.14(c)", refs := [⟨UsLaw.Cfr.T40.«s419.14», "c", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.44», "d", some 5⟩, rules := [{ kind := .prohibition, who := "point source", what := "discharge once-through cooling water under paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.44», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.44», "e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.44», "e/1", some 7⟩, rules := [{ kind := .permission, who := "point source", what := "discharge uncommingled contaminated runoff meeting oil and grease limit", cond := ["wastewater solely contaminated runoff", "oil and grease <= 15 mg/l"], amt := "<= 15 mg/l oil and grease", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.44», "e/2", some 8⟩, rules := [{ kind := .duty, who := "point source", what := "limit contaminated runoff pollutant discharge to flow times table concentrations", cond := ["commingled with process wastewater", "or uncommingled and exceeding 15 mg/l oil/grease"], refs := [⟨UsLaw.Cfr.T40.«s419.44», "e/1", some 7⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s419_45 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.45», "", none⟩, rules := [{ kind := .duty, who := "existing source introducing pollutants into POTW", what := "comply with 40 CFR part 403 and achieve PSES limits", exc := ["/us/cfr/t40/s403.7 or /us/cfr/t40/s403.13 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.43», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.43», "b", some 1⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s419_46 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.46», "a", some 0⟩, rules := [{ kind := .duty, who := "new source", what := "achieve specified NSPS effluent limitations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.46», "b", some 1⟩, rules := [{ kind := .effect, who := "paragraph (a) limits", what := "multiplied by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.46», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.46», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.46», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.46», "b/1", some 2⟩, rules := [{ kind := .effect, who := "size factor", what := "determined by feedstock per stream day", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.46», "b/2", some 3⟩, rules := [{ kind := .effect, who := "process factor", what := "determined by process configuration", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.46», "b/3", some 4⟩, rules := [{ kind := .other, who := "new source", what := "cross-reference example in § 419.42(b)(3)", refs := [⟨UsLaw.Cfr.T40.«s419.42», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.46», "c", some 5⟩, rules := [{ kind := .effect, who := "ballast water discharges", what := "governed by provisions of § 419.16(c)", refs := [⟨UsLaw.Cfr.T40.«s419.16», "c", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.46», "d", some 6⟩, rules := [{ kind := .prohibition, who := "new source", what := "discharge once-through cooling water under paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.46», "b", some 1⟩], quote := "" },
-        { kind := .permission, who := "new source", what := "discharge once-through cooling water with TOC up to 5 mg/l", amt := "<= 5 mg/l TOC", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.46», "e", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s419_47 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.47»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.47», "", none⟩, rules := [{ kind := .duty, who := "new source introducing pollutants into POTW", what := "comply with 40 CFR part 403 and achieve PSNS limits", exc := ["/us/cfr/t40/s403.7 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.47», "a", some 0⟩, rules := [{ kind := .duty, who := "new source introducing pollutants into POTW", what := "achieve specified standards on total refinery flow contribution", refs := [⟨UsLaw.Cfr.T40.«s419.46», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.46», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.47», "b", some 1⟩, rules := [{ kind := .duty, who := "new source introducing pollutants into POTW", what := "achieve total chromium standard on cooling tower discharge", amt := "1 mg/l standard", quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s419_50 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.50», "", none⟩, rules := [{ kind := .effect, who := "subpart D provisions", what := "apply to discharges from facilities producing petroleum products via specified processes", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s419_51 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.51», "", none⟩, rules := [{ kind := .definition, who := "specialized definitions", what := "mean definitions set forth in 40 CFR part 401 and § 419.31", refs := [⟨UsLaw.Cfr.T40.«s419.31», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s419_52 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BPT effluent limitations in table", exc := ["/us/cfr/t40/s125.30 ... /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "b", some 1⟩, rules := [{ kind := .effect, who := "limits set forth in paragraph (a)", what := "multiply limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.52», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.52», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.52», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "b/3", some 4⟩, rules := [{ kind := .other, who := "user", what := "see comprehensive example in § 419.42(b)(3)", refs := [⟨UsLaw.Cfr.T40.«s419.42», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "c", some 5⟩, rules := [{ kind := .effect, who := "point source subject to this subpart", what := "apply § 419.12(c) to ballast water discharges", refs := [⟨UsLaw.Cfr.T40.«s419.12», "c", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "d", some 6⟩, rules := [{ kind := .effect, who := "once-through cooling water", what := "pollutants are excluded from discharge allowed by paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.52», "b", some 1⟩], quote := "" },
-        { kind := .permission, who := "point source subject to this subpart", what := "discharge once-through cooling water with TOC not exceeding 5 mg/l", amt := "<= 5 mg/l TOC", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "e/1", some 8⟩, rules := [{ kind := .permission, who := "point source subject to this subpart", what := "discharge uncontaminated/solely contaminated runoff meeting limits", cond := ["wastewater consists solely of contaminated runoff", "not commingled or treated with process wastewater"], amt := "<= 15 mg/l oil and grease, <= 110 mg/l TOC", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.52», "e/2", some 9⟩, rules := [{ kind := .prohibition, who := "point source subject to this subpart", what := "discharge pollutants in runoff exceeding flow times tabulated concentrations", cond := ["runoff commingled or treated with process wastewater", "or uncommingled runoff exceeds 15 mg/l oil/grease or 110 mg/l TOC"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s419_53 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BAT effluent limitations in table", exc := ["/us/cfr/t40/s125.30 ... /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "b", some 1⟩, rules := [{ kind := .effect, who := "limits set forth in paragraph (a)", what := "multiply limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.53», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.53», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.53», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "b/3", some 4⟩, rules := [{ kind := .other, who := "user", what := "see comprehensive example in § 419.42(b)(3)", refs := [⟨UsLaw.Cfr.T40.«s419.42», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "c/1/i", some 7⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BAT effluent limitations per process feedstock rate formula", refs := [⟨UsLaw.Cfr.T40.«s122.45», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«p419/app-Appendix-A-to-Part-419», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "c/2", some 8⟩, rules := [{ kind := .other, who := "user", what := "see comprehensive example in § 419.43(c)(2)", refs := [⟨UsLaw.Cfr.T40.«s419.43», "c/2", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "d", some 9⟩, rules := [{ kind := .effect, who := "point source subject to this subpart", what := "apply § 419.13(d) to ballast water discharges", refs := [⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "e", some 10⟩, rules := [{ kind := .effect, who := "once-through cooling water", what := "pollutants are excluded from discharge allowed by paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.53», "b", some 1⟩], quote := "" },
-        { kind := .permission, who := "point source subject to this subpart", what := "discharge once-through cooling water with TOC not exceeding 5 mg/l", amt := "<= 5 mg/l TOC", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "f", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "f/1", some 12⟩, rules := [{ kind := .permission, who := "point source subject to this subpart", what := "discharge uncontaminated/solely contaminated runoff meeting TOC limit", cond := ["wastewater consists solely of contaminated runoff", "not commingled or treated with process wastewater"], amt := "<= 110 mg/l TOC", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.53», "f/2", some 13⟩, rules := [{ kind := .prohibition, who := "point source subject to this subpart", what := "discharge pollutants in runoff exceeding flow times tabulated concentrations", cond := ["runoff commingled or treated with process wastewater", "or uncommingled runoff exceeds 110 mg/l TOC"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s419_54 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BCT effluent limitations in table", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "b", some 1⟩, rules := [{ kind := .effect, who := "limits set forth in paragraph (a)", what := "multiply limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.54», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.54», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.54», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "b/3", some 4⟩, rules := [{ kind := .other, who := "user", what := "see comprehensive example in § 419.42(b)(3)", refs := [⟨UsLaw.Cfr.T40.«s419.42», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "c", some 5⟩, rules := [{ kind := .effect, who := "point source subject to this subpart", what := "apply § 419.14(c) to ballast water discharges", refs := [⟨UsLaw.Cfr.T40.«s419.14», "c", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "d", some 6⟩, rules := [{ kind := .effect, who := "once-through cooling water", what := "pollutants are excluded from discharge allowed by paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.54», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "e/1", some 8⟩, rules := [{ kind := .permission, who := "point source subject to this subpart", what := "discharge uncontaminated/solely contaminated runoff meeting oil and grease limit", cond := ["wastewater consists solely of contaminated runoff", "not commingled or treated with process wastewater"], amt := "<= 15 mg/l oil and grease", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.54», "e/2", some 9⟩, rules := [{ kind := .prohibition, who := "point source subject to this subpart", what := "discharge pollutants in runoff exceeding flow times tabulated concentrations", cond := ["runoff commingled or treated with process wastewater", "or uncommingled runoff exceeds 15 mg/l oil and grease"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s419_55 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.55», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR 403 and achieve PSES standards", exc := ["/us/cfr/t40/s403.7", "/us/cfr/t40/s403.13"], when := "introducing pollutants into a publicly owned treatment works", refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩, ⟨UsLaw.Cfr.T40.«s419.53», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.53», "b", some 1⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s419_56 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.56»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "a", some 0⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "achieve NSPS effluent limitations in table", refs := [⟨UsLaw.Cfr.T40.«s419.13», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "b", some 1⟩, rules := [{ kind := .effect, who := "limits set forth in paragraph (a)", what := "multiply limits by size and process factors", refs := [⟨UsLaw.Cfr.T40.«s419.56», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.56», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s419.56», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "b/3", some 4⟩, rules := [{ kind := .other, who := "user", what := "see comprehensive example in § 419.42(b)(3)", refs := [⟨UsLaw.Cfr.T40.«s419.42», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "c", some 5⟩, rules := [{ kind := .effect, who := "point source subject to this subpart", what := "apply § 419.16(c) to ballast water discharges", refs := [⟨UsLaw.Cfr.T40.«s419.16», "c", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "d", some 6⟩, rules := [{ kind := .effect, who := "once-through cooling water", what := "pollutants are excluded from discharge allowed by paragraph (b)", refs := [⟨UsLaw.Cfr.T40.«s419.56», "b", some 1⟩], quote := "" },
-        { kind := .permission, who := "point source subject to this subpart", what := "discharge once-through cooling water with TOC not exceeding 5 mg/l", amt := "<= 5 mg/l TOC", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.56», "e", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s419_57 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s419.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s419.57», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403 and achieve PSNS standards", exc := ["/us/cfr/t40/s403.7"], when := "introducing pollutants into a POTW", refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.57», "a", some 0⟩, rules := [{ kind := .effect, who := "total refinery flow contribution to POTW", what := "meet tabulated standards for oil and grease and ammonia", refs := [⟨UsLaw.Cfr.T40.«s419.56», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s419.56», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s419.57», "b", some 1⟩, rules := [{ kind := .effect, who := "cooling tower discharge flow to POTW", what := "calculate standard by multiplying standard, total flow, and cooling ratio", amt := "1 mg/l Total chromium", quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s420_01 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.01»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "a", some 0⟩, rules := [{ kind := .other, who := "Iron and Steel Point Source Category", what := "provisions apply to discharges and pollutant introductions to POTWs", quote := "provisions of this part apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "specified central treatment facilities", what := "temporarily excluded from provisions of this part", cond := ["owner requests alternative effluent limitations", "owner provides information in (b)(2)"], when := "on or before July 26, 1982", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/2", some 3⟩], quote := "are temporarily excluded from the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit schematic diagram of existing wastewater treatment facility", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩], quote := "schematic diagram of the existing wastewater" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit existing monitoring data for discharges to and from facility", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩], quote := "Existing monitoring data relating to discharges" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit scale map of plant area served by treatment facility", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩], quote := "scale map of the area of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit estimate of least costly investment and treatment description", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩], quote := "estimate of the least costly investment" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/2/v", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit effluent limitations achievable with Agency's model cost estimate", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s420.01», "b/2/iv", some 7⟩], quote := "effluent limitations or standards which could" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/2/vi", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit production rates in tons per day for contributing processes", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩], quote := "Production rates in tons per day" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.01», "b/3", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "base alternative effluent limitations request on high compliance expenditure belief", refs := [⟨UsLaw.Cfr.T40.«s420.01», "b/1", some 2⟩], quote := "request described in subsection (b)(1) of" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s420_02 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.02»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "a", some 0⟩, rules := [{ kind := .definition, who := "TSS", what := "value obtained by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "value obtained by the method specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "b", some 1⟩, rules := [{ kind := .definition, who := "oil and grease", what := "value obtained by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "value obtained by the method specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "c", some 2⟩, rules := [{ kind := .definition, who := "ammonia-N", what := "value obtained by distillation and Nesslerization method in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "value obtained by manual distillation" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "d", some 3⟩, rules := [{ kind := .definition, who := "cyanide", what := "total cyanide determined by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "determined by the method specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "e", some 4⟩, rules := [{ kind := .definition, who := "phenols 4AAP", what := "value obtained by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "value obtained by the method specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "f", some 5⟩, rules := [{ kind := .definition, who := "TRC", what := "value obtained by iodometric titration method in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "value obtained by the iodometric titration" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "g", some 6⟩, rules := [{ kind := .definition, who := "chromium", what := "total chromium determined by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "determined by the method specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "h", some 7⟩, rules := [{ kind := .definition, who := "hexavalent chromium", what := "value obtained by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "value obtained by the method specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "i", some 8⟩, rules := [{ kind := .definition, who := "copper", what := "total copper determined by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "determined by the method specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "j", some 9⟩, rules := [{ kind := .definition, who := "lead", what := "total lead determined by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "determined by the method specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "k", some 10⟩, rules := [{ kind := .definition, who := "nickel", what := "total nickel determined by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "determined by the method specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "l", some 11⟩, rules := [{ kind := .definition, who := "zinc", what := "total zinc determined by method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "determined by the method specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "m", some 12⟩, rules := [{ kind := .definition, who := "benzene", what := "value obtained by standard method 602 in 44 FR 69464", quote := "value obtained by the standard method" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "n", some 13⟩, rules := [{ kind := .definition, who := "benzo(a)pyrene", what := "value obtained by standard method 610 in 44 FR 69464", quote := "value obtained by the standard method" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "o", some 14⟩, rules := [{ kind := .definition, who := "naphthalene", what := "value obtained by standard method 610 in 44 FR 69464", quote := "value obtained by the standard method" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "p", some 15⟩, rules := [{ kind := .definition, who := "tetrachloroethylene", what := "value obtained by standard method 610 in 44 FR 69464", quote := "value obtained by the standard method" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "q", some 16⟩, rules := [{ kind := .definition, who := "pH", what := "value obtained by standard method specified in 40 CFR 136.3", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "value obtained by the standard method" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "r", some 17⟩, rules := [{ kind := .definition, who := "non-process wastewaters", what := "utility, remediation, dewatering, and non-production associated wastewaters", quote := "utility wastewaters (for example, water" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩, rules := [{ kind := .definition, who := "nitrification", what := "oxidation of ammonium salts to nitrites and then nitrates via bacteria", refs := [⟨UsLaw.Cfr.T40.«s420.02», "s/1", some 19⟩, ⟨UsLaw.Cfr.T40.«s420.02», "s/2", some 20⟩], quote := "oxidation of ammonium salts to nitrites" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "s/1", some 19⟩, rules := [{ kind := .other, who := "nitrification system", what := "single or two-stage activated sludge wastewater treatment system", refs := [⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩], quote := "single or two-stage activated sludge" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "s/2", some 20⟩, rules := [{ kind := .other, who := "nitrification system", what := "marsh/pond wetlands maintained to remove ammonia-N", refs := [⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩], quote := "Wetlands specifically developed with a marsh/pond" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "t", some 21⟩, rules := [{ kind := .definition, who := "storm water from the immediate process area", what := "outdoor process contact, containment, and wastewater treatment storm water", quote := "storm water that comes into contact" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.02», "u", some 22⟩, rules := [{ kind := .definition, who := "2,3,7,8-TCDF", what := "2,3,7,8-tetrachlorodibenzofuran", quote := "2,3,7,8-TCDF means 2,3,7,8-tetrachlorodibenzofuran" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s420_03 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.03»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "a", some 0⟩, rules := [{ kind := .permission, who := "direct discharging point source", what := "qualify for alternative effluent limitations calculated by totaling mass limitations", exc := ["disqualified under paragraphs (c) through (f)"], refs := [⟨UsLaw.Cfr.T40.«s420.03», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s420.03», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s420.03», "f/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s420.03», "f/2", some 7⟩, ⟨UsLaw.Cfr.T40.«s420.03», "f/3", some 8⟩], quote := "may qualify for alternative effluent limitations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "b", some 1⟩, rules := [{ kind := .procedure, who := "direct discharging point source", what := "use water bubble only for identical pollutants", refs := [⟨UsLaw.Cfr.T40.«s420.03», "a", some 0⟩], quote := "only for identical pollutants (e.g., lead" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "d", some 3⟩, rules := [{ kind := .prohibition, who := "discharger", what := "qualify for alternative limits if causing or contributing to WQS exceedance", refs := [⟨UsLaw.Cfr.T40.«s420.03», "a", some 0⟩], quote := "cannot qualify for alternative effluent limitations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "e", some 4⟩, rules := [{ kind := .duty, who := "direct discharging point source", what := "have specific fixed effluent limitations for each outfall discharging process wastewater", quote := "must have specific, fixed effluent limitations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "f/1", some 6⟩, rules := [{ kind := .prohibition, who := "direct discharging point source", what := "establish alternative effluent limitations for cokemaking unless more stringent than subpart A", quote := "no alternate effluent limitations for cokemaking" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "f/2", some 7⟩, rules := [{ kind := .prohibition, who := "direct discharging point source", what := "establish alternative effluent limitations for 2,3,7,8-TCDF in sintering process wastewater", quote := "no alternate effluent limitations for 2,3,7,8-TCDF" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.03», "f/3", some 8⟩, rules := [{ kind := .prohibition, who := "direct discharging point source", what := "establish alternative effluent limitations for O&G in sintering unless more stringent", quote := "no alternate effluent limitations for O&G" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8] }
-
-noncomputable def c_s420_04 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.04»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.04», "a", some 0⟩, rules := [{ kind := .duty, who := "Control Authority", what := "calculate pretreatment standards using reported average rate of production", refs := [⟨UsLaw.Cfr.T40.«s403.12», "b/3", some 4⟩], quote := "Pretreatment standards shall be calculated for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.04», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "base reported average production rate on reasonable measure of actual production", refs := [⟨UsLaw.Cfr.T40.«s403.12», "b/3", some 4⟩], quote := "shall be based not upon the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.04», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit modified average rate of production to Control Authority upon circumstance change", refs := [⟨UsLaw.Cfr.T40.«s403.12», "b/3", some 4⟩], quote := "must submit to the Control Authority" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s420_05 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.05»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.05», "", none⟩, rules := [{ kind := .duty, who := "sources subject to part 420", what := "achieve final compliance with categorical pretreatment standards", when := "by July 10, 1985", quote := "final compliance date for the categorical" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_06 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.06»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.06», "", none⟩, rules := [{ kind := .permission, who := "control authority", what := "grant removal allowances for phenols (4AAP) used as indicator pollutant", quote := "Removal allowances pursuant to 40 CFR" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_07 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.07»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.07», "a", some 0⟩, rules := [{ kind := .duty, who := "regulated source", what := "maintain pH level in process wastewaters within range 6.0 to 9.0", amt := "6.0 to 9.0 pH", quote := "shall be within the range of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.07», "b", some 1⟩, rules := [{ kind := .duty, who := "regulated source", what := "monitor pH level at point of discharge or wastewater treatment exit", quote := "pH level shall be monitored at" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s420_08 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.08»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.08», "", none⟩, rules := [{ kind := .power, who := "permit and pretreatment control authorities", what := "provide increased loadings for non-process wastewater and immediate area storm water", cond := ["non-process wastewaters result in increased flow"], refs := [⟨UsLaw.Cfr.T40.«s420.02», "", none⟩], quote := "may provide for increased loadings for" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_10 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.10», "", none⟩, rules := [{ kind := .other, who := "subpart A", what := "applies to discharges and POTW introductions from cokemaking operations", quote := "provisions of this subpart are applicable" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_100 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.100», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart J", what := "applies to specified discharges and introductions to POTWs", scope := "cold rolling and cold working operations", quote := "The provisions of this subpart are applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.100», "b", some 1⟩, rules := [{ kind := .effect, who := "standards for cold worked pipe and tube operations", what := "apply only to blowdown discharged at steel plant sites", scope := "cold worked pipe and tube operations", quote := "shall be applicable only where cold worked pipe" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s420_101 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.101», "a", some 0⟩, rules := [{ kind := .definition, who := "recirculation", what := "cold rolling operations with solution recirculation at all stands", quote := "recirculation means those cold rolling operations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.101», "b", some 1⟩, rules := [{ kind := .definition, who := "combination", what := "cold rolling with recirculation at some stands and once-through at remainder", quote := "combination means those cold rolling operations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.101», "c", some 2⟩, rules := [{ kind := .definition, who := "direct application", what := "cold rolling operations with once-through use at all stands", quote := "direct application means those cold rolling" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.101», "d", some 3⟩, rules := [{ kind := .definition, who := "single stand", what := "recirculation or direct application mills with one roll stand", quote := "single stand means those recirculation" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.101», "e", some 4⟩, rules := [{ kind := .definition, who := "multiple stands", what := "recirculation or direct application mills with more than one roll stand", quote := "multiple stands means those recirculation" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.101», "f", some 5⟩, rules := [{ kind := .definition, who := "cold worked pipe and tube", what := "cold forming operations processing unheated pipe and tube using water or oil", quote := "cold worked pipe and tube means" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s420_102 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.102», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.102», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "meet cold rolling mills BPT effluent limitations", exc := ["provided in 40 CFR 125.30-125.32"], scope := "subpart J", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.102», "b", some 1⟩, rules := [{ kind := .duty, who := "existing point source", what := "meet cold worked pipe and tube BPT effluent limitations", exc := ["provided in 40 CFR 125.30-125.32"], scope := "subpart J", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s420_103 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.103», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.103», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "meet cold rolling mills BAT effluent limitations", exc := ["provided in 40 CFR 125.30-125.32"], scope := "subpart J", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.103», "b", some 1⟩, rules := [{ kind := .duty, who := "existing point source", what := "meet cold worked pipe and tube BAT effluent limitations", exc := ["provided in 40 CFR 125.30-125.32"], scope := "subpart J", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s420_104 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.104», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.104», "a", some 0⟩, rules := [{ kind := .prohibition, who := "new source", what := "discharge pollutants exceeding cold rolling mills standards", scope := "subpart J", quote := "shall not exceed the standards set forth" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.104», "b", some 1⟩, rules := [{ kind := .prohibition, who := "new source", what := "discharge pollutants exceeding cold worked pipe and tube mills standards", scope := "subpart J", quote := "shall not exceed the standards set forth" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s420_105 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.105», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403 and achieve pretreatment standards", exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "any existing source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.105», "a", some 0⟩, rules := [{ kind := .effect, who := "existing source cold rolling operations", what := "standards for cold rolling pollutants as specified in table", quote := "Cold rolling—(1) Recirculation—single stand." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.105», "b", some 1⟩, rules := [{ kind := .effect, who := "existing source cold worked pipe and tube mills", what := "standards for cold worked pipe and tube pollutants as specified", quote := "Cold worked pipe and tube mills—(1) Using water." }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s420_106 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.106»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.106», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403 and achieve pretreatment standards", exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "any new source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.106», "a", some 0⟩, rules := [{ kind := .effect, who := "new source cold rolling operations", what := "standards for cold rolling pollutants as specified in table", quote := "Cold rolling—(1) Recirculation—single stand." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.106», "b", some 1⟩, rules := [{ kind := .effect, who := "new source cold worked pipe and tube mills", what := "standards for cold worked pipe and tube pollutants as specified", quote := "Cold worked pipe and tube mills—(1) Using water." }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s420_107 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.107», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BCT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.107», "a", some 0⟩, rules := [{ kind := .effect, who := "existing cold rolling mills", what := "BCT limitations for cold rolling mills as specified in table", quote := "Cold rolling mills—(1) Recirculation—single stand." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.107», "b", some 1⟩, rules := [{ kind := .effect, who := "existing cold worked pipe and tube", what := "BCT limitations for cold worked pipe and tube as specified", quote := "Cold worked pipe and tube—(1) Using water." }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s420_11 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "a", some 0⟩, rules := [{ kind := .definition, who := "product", what := "production of coke plus coke breeze", scope := "cokemaking subcategory", quote := "product means the production of coke" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "b", some 1⟩, rules := [{ kind := .definition, who := "by-product cokemaking", what := "coal heating to produce metallurgical coke and recover gas/liquid by-products", quote := "by-product cokemaking means operations in which" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "c", some 2⟩, rules := [{ kind := .definition, who := "cokemaking—non-recovery", what := "cokemaking operations for metallurgical coke production without recovery of by-products", quote := "cokemaking—non-recovery means cokemaking operations for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "d", some 3⟩, rules := [{ kind := .definition, who := "coke", what := "processed coal serving as basic fuel for iron ore smelting", refs := [⟨UsLaw.Cfr.T40.«s420.11», "d/1", some 4⟩, ⟨UsLaw.Cfr.T40.«s420.11», "d/2", some 5⟩], quote := "coke means a processed form of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "d/1", some 4⟩, rules := [{ kind := .definition, who := "foundry coke", what := "coke produced for foundry operations", quote := "foundry coke means coke produced for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "d/2", some 5⟩, rules := [{ kind := .definition, who := "furnace coke", what := "coke produced for blast furnace operations", quote := "furnace coke means coke produced for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "e", some 6⟩, rules := [{ kind := .definition, who := "merchant coke plant", what := "by-product cokemaking operations providing over fifty percent coke to non-blast-furnace operations", quote := "merchant coke plant means by-product cokemaking" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "f", some 7⟩, rules := [{ kind := .definition, who := "iron and steel coke plant", what := "by-product cokemaking operations other than those at merchant coke plants", refs := [⟨UsLaw.Cfr.T40.«s420.11», "e", some 6⟩], quote := "iron and steel coke plant means" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "g", some 8⟩, rules := [{ kind := .definition, who := "coke oven gas wet desulfurization system", what := "systems removing sulfur from coke oven gas and generating process wastewater", quote := "coke oven gas wet desulfurization system" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "h", some 9⟩, rules := [{ kind := .definition, who := "coke breeze", what := "fine coke particles", quote := "coke breeze means fine coke particles" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "i", some 10⟩, rules := [{ kind := .definition, who := "indirect ammonia recovery system", what := "systems recovering ammonium hydroxide as by-product from gases and liquors", quote := "indirect ammonia recovery system means those" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "j", some 11⟩, rules := [{ kind := .definition, who := "iron and steel", what := "by-product cokemaking operations other than merchant cokemaking operations", refs := [⟨UsLaw.Cfr.T40.«s420.11», "k", some 12⟩], quote := "iron and steel means those by-product" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "k", some 12⟩, rules := [{ kind := .definition, who := "merchant", what := "by-product cokemaking operations providing over fifty percent coke to non-blast-furnace operations", quote := "merchant means those by-product cokemaking" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "l", some 13⟩, rules := [{ kind := .definition, who := "O&G (as HEM)", what := "total recoverable oil and grease measured as n-hexane extractable material", quote := "O&G (as HEM) means total" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.11», "m", some 14⟩, rules := [{ kind := .definition, who := "wet desulfurization system", what := "systems removing sulfur compounds from coke oven gases and producing wastewater", quote := "wet desulfurization system means those systems" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s420_110 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.110», "", none⟩, rules := [{ kind := .effect, who := "provisions of this subpart", what := "apply to discharges and POTW introductions from alkaline cleaning operations", quote := "The provisions of this subpart are applicable" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_111 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.111», "a", some 0⟩, rules := [{ kind := .definition, who := "batch", what := "alkaline cleaning operations processing steel products in discrete batches or bundles", quote := "batch means those alkaline cleaning operations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.111», "b", some 1⟩, rules := [{ kind := .definition, who := "continuous", what := "alkaline cleaning operations processing steel products other than discrete batches", quote := "continuous means those alkaline cleaning operations" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s420_112 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.112», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BPT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.112», "a", some 0⟩, rules := [{ kind := .effect, who := "existing batch alkaline cleaning operations", what := "BPT effluent limitations as specified in table", quote := "Batch. Subpart K Pollutant or pollutant property" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.112», "b", some 1⟩, rules := [{ kind := .effect, who := "existing continuous alkaline cleaning operations", what := "BPT effluent limitations as specified in table", quote := "Continuous. Subpart K Pollutant or pollutant property" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s420_113 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.113»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.113», "", none⟩, rules := [{ kind := .purpose, who := "the Agency", what := "not promulgating more stringent BAT limitations for alkaline cleaning wastewaters", quote := "the Agency is not promulgating more stringent" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_114 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.114»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.114», "", none⟩, rules := [{ kind := .prohibition, who := "any new source subject to this subpart", what := "discharge wastewater pollutants exceeding standards", quote := "The discharge of wastewater pollutants from any new" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.114», "a", some 0⟩, rules := [{ kind := .effect, who := "new source alkaline cleaning operations", what := "NSPS standards as specified in table", quote := "Batch and continuous. Subpart K Pollutant" }] }],
-    worded := [none, some 0] }
-
-noncomputable def c_s420_115 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.115», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403", quote := "any existing source subject to this subpart" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_116 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.116»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.116», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403", quote := "any new source subject to this subpart" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_117 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.117»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.117», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BCT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.117», "a", some 0⟩, rules := [{ kind := .effect, who := "existing batch alkaline cleaning operations", what := "BCT effluent limitations as specified in table", quote := "Batch. Subpart K Pollutant or pollutant property" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.117», "b", some 1⟩, rules := [{ kind := .effect, who := "existing continuous alkaline cleaning operations", what := "BCT effluent limitations as specified in table", quote := "Continuous. Subpart K Pollutant or pollutant property" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s420_12 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified BPT daily and 30-day effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], scope := "by-product cokemaking—iron and steel", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "a/1", some 1⟩, rules := [{ kind := .effect, who := "existing point source", what := "increased loadings allowed up to 11 percent for wet desulfurization", cond := ["systems generate increased effluent volume"], amt := "11 percent", refs := [⟨UsLaw.Cfr.T40.«s420.12», "a", some 0⟩], quote := "Increased loadings, not to exceed 11" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "a/2", some 2⟩, rules := [{ kind := .effect, who := "existing point source", what := "increased loadings allowed up to 27 percent for indirect ammonia recovery", cond := ["systems generate increased effluent volume"], amt := "27 percent", refs := [⟨UsLaw.Cfr.T40.«s420.12», "a", some 0⟩], quote := "Increased loadings, not to exceed 27" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "b", some 3⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified BPT daily and 30-day effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], scope := "by-product cokemaking—merchant", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "b/1", some 4⟩, rules := [{ kind := .effect, who := "existing point source", what := "increased loadings allowed up to 10 percent for wet desulfurization", cond := ["systems generate increased effluent volume"], amt := "10 percent", refs := [⟨UsLaw.Cfr.T40.«s420.12», "b", some 3⟩], quote := "Increased loadings, not to exceed 10" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "b/2", some 5⟩, rules := [{ kind := .effect, who := "existing point source", what := "increased loadings allowed up to 25 percent for indirect ammonia recovery", cond := ["systems generate increased effluent volume"], amt := "25 percent", refs := [⟨UsLaw.Cfr.T40.«s420.12», "b", some 3⟩], quote := "Increased loadings, not to exceed 25" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.12», "c", some 6⟩, rules := [{ kind := .prohibition, who := "existing point source", what := "discharge process wastewater pollutants to waters of the U.S.", exc := ["provided in 40 CFR 125.30 through 125.32"], scope := "cokemaking—non-recovery", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "no discharge of process wastewater pollutants" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s420_120 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.120», "a", some 0⟩, rules := [{ kind := .effect, who := "provisions of this subpart", what := "apply to discharges and POTW introductions from hot coating operations", quote := "The provisions of this subpart are applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.120», "b", some 1⟩, rules := [{ kind := .exemption, who := "hot coating operations achieving more stringent zinc discharge levels", what := "BPT and BAT limitations for zinc not applicable", refs := [⟨UsLaw.Cfr.T40.«s420.122», "", none⟩, ⟨UsLaw.Cfr.T40.«s420.123», "", none⟩, ⟨UsLaw.Cfr.T40.«s420.03», "", none⟩], quote := "The BPT and BAT limitations for zinc" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s420_121 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.121», "a", some 0⟩, rules := [{ kind := .definition, who := "galvanizing", what := "coating steel products with zinc by hot dip process and related operations", quote := "galvanizing means coating steel products with zinc" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.121», "b", some 1⟩, rules := [{ kind := .definition, who := "terne coating", what := "coating steel products with terne metal by hot dip process and related", quote := "terne coating means coating steel products" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.121», "c", some 2⟩, rules := [{ kind := .definition, who := "other coatings", what := "coating steel products with metals other than zinc or terne metal", quote := "other coatings means coating steel products" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.121», "d", some 3⟩, rules := [{ kind := .definition, who := "fume scrubber", what := "wet air pollution control devices removing fumes from hot coating operations", quote := "fume scrubber means wet air pollution control" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.121», "e", some 4⟩, rules := [{ kind := .definition, who := "strip, sheet, and miscellaneous products", what := "steel products other than wire products and fasteners", quote := "strip, sheet, and miscellaneous products means" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.121», "f", some 5⟩, rules := [{ kind := .definition, who := "wire products and fasteners", what := "steel wire, products manufactured from steel wire, and steel fasteners", quote := "wire products and fasteners means steel wire" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s420_122 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.122», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BPT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.122», "a", some 0⟩, rules := [{ kind := .effect, who := "existing strip, sheet, and miscellaneous products coating", what := "BPT effluent limitations as specified in table", quote := "Galvanizing, terne coating, and other coatings" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.122», "b", some 1⟩, rules := [{ kind := .effect, who := "existing wire products and fasteners coating", what := "BPT effluent limitations as specified in table", quote := "Galvanizing and other coatings—(1) Wire products" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.122», "c", some 2⟩, rules := [{ kind := .effect, who := "each fume scrubber associated with coating operations", what := "BPT effluent limitations as specified in table", quote := "Fume scrubbers. Subpart L Pollutant or" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s420_123 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.123»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.123», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BAT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.123», "a", some 0⟩, rules := [{ kind := .effect, who := "existing strip, sheet, and miscellaneous products scrubbers", what := "BAT effluent limitations as specified in table", quote := "Galvanizing, terne coating and other coatings" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.123», "b", some 1⟩, rules := [{ kind := .effect, who := "existing wire products and fasteners coating", what := "BAT effluent limitations as specified in table", quote := "Galvanizing and other coatings—(1) Wire products" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.123», "c", some 2⟩, rules := [{ kind := .effect, who := "each fume scrubber associated with coating operations", what := "BAT effluent limitations as specified in table", quote := "Fume scrubbers. Subpart L Pollutant or" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s420_124 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.124»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.124», "", none⟩, rules := [{ kind := .prohibition, who := "any new source subject to this subpart", what := "discharge wastewater pollutants exceeding standards", quote := "The discharge of wastewater pollutants from any new" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.124», "a", some 0⟩, rules := [{ kind := .effect, who := "new source strip, sheet, and miscellaneous products coating", what := "NSPS standards as specified in table", quote := "Galvanizing, terne coating and other coatings" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.124», "b", some 1⟩, rules := [{ kind := .effect, who := "new source wire products and fasteners coating", what := "NSPS standards as specified in table", quote := "Galvanizing and other coatings—(1) Wire products" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.124», "c", some 2⟩, rules := [{ kind := .effect, who := "each fume scrubber associated with coating operations", what := "NSPS standards as specified in table", quote := "Fume scrubbers. Subpart L New source" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s420_125 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.125», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "achieve pretreatment standards for existing sources", exc := ["provided in 40 CFR 403.7", "provided in 40 CFR 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "any existing source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.125», "a", some 0⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with PSES for strip, sheet, and miscellaneous products", scope := "/us/cfr/t40/s420.125/a", quote := "Galvanizing, terne coating and other coatings" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.125», "b", some 1⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with PSES for wire products and fasteners", scope := "/us/cfr/t40/s420.125/b", quote := "Galvanizing and other coatings" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.125», "c", some 2⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with PSES for fume scrubbers", scope := "/us/cfr/t40/s420.125/c", quote := "Fume scrubbers. Subpart L Pollutant or" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s420_126 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.126»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.126», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "achieve pretreatment standards for new sources", exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "any new source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.126», "a", some 0⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with PSNS for strip, sheet, and miscellaneous products", scope := "/us/cfr/t40/s420.126/a", quote := "Galvanizing, terne coatings and other coatings" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.126», "b", some 1⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with PSNS for wire products and fasteners", scope := "/us/cfr/t40/s420.126/b", quote := "Galvanizing and other coatings" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.126», "c", some 2⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with PSNS for fume scrubbers", scope := "/us/cfr/t40/s420.126/c", quote := "Fume scrubbers. Subpart L Pollutant or" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s420_127 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.127»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.127», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve effluent limitations representing BCT", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.127», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "comply with BCT for strip, sheet, and miscellaneous products", scope := "/us/cfr/t40/s420.127/a", quote := "Galvanizing, terne coating, and other coatings" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.127», "b", some 1⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "comply with BCT for wire products and fasteners", scope := "/us/cfr/t40/s420.127/b", quote := "Galvanizing and other coatings" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.127», "c", some 2⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "comply with BCT for fume scrubbers", scope := "/us/cfr/t40/s420.127/c", quote := "Fume scrubbers. Subpart LBAT Effluent Limitations" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s420_13 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.13», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.13», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified BAT daily and monthly average effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], scope := "by-product cokemaking", refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.13», "a/1", some 1⟩, rules := [{ kind := .effect, who := "existing point source", what := "increased loadings provided up to 13.3 percent for wet desulfurization", cond := ["systems generate process wastewaters"], amt := "13.3 percent", refs := [⟨UsLaw.Cfr.T40.«s420.13», "a", some 0⟩], quote := "Increased loadings, not to exceed 13.3" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.13», "a/2", some 2⟩, rules := [{ kind := .effect, who := "existing point source", what := "increased loadings provided for other wet APC, tar, and remediation", cond := ["systems generate wastewater co-treated with cokemaking wastewater"], refs := [⟨UsLaw.Cfr.T40.«s420.13», "a", some 0⟩], quote := "Increased loadings shall be provided for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.13», "a/3", some 3⟩, rules := [{ kind := .effect, who := "existing point source", what := "increased loadings provided up to 44.2 percent for biological optimization", amt := "44.2 percent", refs := [⟨UsLaw.Cfr.T40.«s420.13», "a", some 0⟩], quote := "Increased loadings, not to exceed 44.2" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.13», "b", some 4⟩, rules := [{ kind := .prohibition, who := "existing point source", what := "discharge process wastewater pollutants to waters of the U.S.", scope := "cokemaking—non-recovery", quote := "no discharge of process wastewater pollutants" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s420_130 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.130», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to direct-reduced iron, briquetting, and forging operations", quote := "The provisions of this subpart are applicable" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_131 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.131»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "a", some 0⟩, rules := [{ kind := .definition, who := "briquetting operations", what := "hot or cold process agglomerating iron-bearing materials into lumps", quote := "The term briquetting operations means" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "b", some 1⟩, rules := [{ kind := .definition, who := "direct-reduced iron (DRI)", what := "iron produced by reduction of iron ore using gaseous/solid reactants", quote := "The term direct-reduced iron (DRI) means" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "c", some 2⟩, rules := [{ kind := .definition, who := "forging", what := "hot-working of heated steel shapes by hammering or hydraulic presses", quote := "The term forging means the hot-working of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "d", some 3⟩, rules := [{ kind := .definition, who := "product", what := "amount in tons of briquettes manufactured by agglomeration processes", scope := "briquetting operations", quote := "For briquetting operations, the term product means" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "e", some 4⟩, rules := [{ kind := .definition, who := "product", what := "amount of direct reduced iron and sold fines produced commercially", scope := "direct reduced iron (DRI)", quote := "For direct reduced iron (DRI), the term" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "f", some 5⟩, rules := [{ kind := .definition, who := "product", what := "tons of finished steel forgings produced by hot working", scope := "forging", quote := "For forging, the term product means the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.131», "g", some 6⟩, rules := [{ kind := .definition, who := "O&G (as HEM)", what := "total recoverable oil & grease measured as n-hexane extractable materials", quote := "The term O&G (as HEM) means" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s420_132 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.132»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.132», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve effluent limitations representing BPT for each applicable segment", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.132», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "comply with direct-reduced iron BPT limitations", scope := "/us/cfr/t40/s420.132/a", quote := "Direct-reduced iron. Subpart M—Effluent Limitations (BPT)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.132», "b", some 1⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "comply with forging operations BPT limitations", scope := "/us/cfr/t40/s420.132/b", quote := "Forging operations. Subpart M—Effluent Limitations (BPT)" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.132», "c", some 2⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge process wastewater pollutants to waters of the U.S.", scope := "briquetting", quote := "There shall be no discharge of process" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s420_133 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.133»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.133», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve effluent limitations representing BAT", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to this" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.133», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.133», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.133», "c", some 2⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge process wastewater pollutants", scope := "briquetting", quote := "There shall be no discharge of process" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s420_134 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.134»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.134», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "achieve new source performance standards as applicable", quote := "New sources subject to this subpart must" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.134», "a", some 0⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with direct-reduced iron NSPS limitations", scope := "/us/cfr/t40/s420.134/a", quote := "Direct-reduced iron. Subpart M—New Source" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.134», "b", some 1⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with forging operations NSPS limitations", scope := "/us/cfr/t40/s420.134/b", quote := "Forging operations. Subpart M—New Source" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.134», "c", some 2⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "discharge process wastewater pollutants to waters of the U.S.", scope := "briquetting", quote := "There shall be no discharge of process" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s420_135 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.135»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.135», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403 and achieve PSES", exc := ["provided in 40 CFR 403.7", "provided in 40 CFR 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "any existing source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.135», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.135», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.135», "c", some 2⟩, rules := [{ kind := .prohibition, who := "existing source subject to this subpart", what := "discharge process wastewater pollutants to POTWs", scope := "briquetting", quote := "There shall be no discharge of process" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s420_136 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.136»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.136», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403 and achieve PSNS", exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "any new source subject to this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.136», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.136», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.136», "c", some 2⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "discharge process wastewater pollutants to POTWs", scope := "briquetting", quote := "There shall be no discharge of process" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s420_137 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.137»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.137», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve BCT limitations specified for conventional pollutants in § 420.132", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s420.132», "", none⟩, ⟨UsLaw.Cfr.T40.«s401.16», "", none⟩], quote := "any existing point source subject to this" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_14 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.14», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.14», "a/1", some 1⟩, rules := [{ kind := .duty, who := "new source discharging between 1992 and 2002", what := "achieve prior NSPS until 40 CFR 122.29(d)(1) expiration, then 420.13(a) limits", refs := [⟨UsLaw.Cfr.T40.«s122.29», "d/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s420.13», "a", some 0⟩], quote := "must continue to achieve the standards" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.14», "a/2", some 2⟩, rules := [{ kind := .duty, who := "new source commencing construction after November 18, 2002", what := "achieve specified NSPS daily and monthly average standards", when := "commenced construction after November 18, 2002", scope := "by-product cokemaking", quote := "standards apply with respect to each" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.14», "a/2/A", some 3⟩, rules := [{ kind := .effect, who := "new source", what := "increased loadings provided up to 13.3 percent for wet desulfurization", cond := ["systems generate process wastewaters"], amt := "13.3 percent", refs := [⟨UsLaw.Cfr.T40.«s420.14», "a/2", some 2⟩], quote := "Increased loadings, not to exceed 13.3" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.14», "a/2/B", some 4⟩, rules := [{ kind := .effect, who := "new source", what := "increased loadings provided for other wet APC, tar, and remediation", cond := ["systems generate wastewater co-treated with cokemaking wastewater"], refs := [⟨UsLaw.Cfr.T40.«s420.14», "a/2", some 2⟩], quote := "Increased loadings shall be provided for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.14», "a/2/C", some 5⟩, rules := [{ kind := .effect, who := "new source", what := "increased loadings provided up to 44.2 percent for biological optimization", amt := "44.2 percent", refs := [⟨UsLaw.Cfr.T40.«s420.14», "a/2", some 2⟩], quote := "Increased loadings, not to exceed 44.2" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.14», "b", some 6⟩, rules := [{ kind := .prohibition, who := "new source", what := "discharge process wastewater pollutants to waters of the U.S.", scope := "cokemaking—non-recovery", quote := "no discharge of process wastewater pollutants" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s420_15 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.15», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.15», "a", some 0⟩, rules := [{ kind := .duty, who := "existing source introducing pollutants into POTW", what := "achieve specified PSES daily and monthly average standards", exc := ["provided in 40 CFR 403.7 and 403.13"], scope := "by-product cokemaking", refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "must achieve the following pretreatment standards" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.15», "a/1", some 1⟩, rules := [{ kind := .effect, who := "existing source", what := "increased loadings provided up to 13.3 percent for wet desulfurization", cond := ["systems generate process wastewaters"], amt := "13.3 percent", refs := [⟨UsLaw.Cfr.T40.«s420.15», "a", some 0⟩], quote := "Increased loadings, not to exceed 13.3" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.15», "a/2", some 2⟩, rules := [{ kind := .effect, who := "existing source", what := "increased loadings provided for other wet APC, tar, and remediation", cond := ["systems generate wastewater co-treated with cokemaking wastewater"], refs := [⟨UsLaw.Cfr.T40.«s420.15», "a", some 0⟩], quote := "Increased loadings shall be provided for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.15», "a/3", some 3⟩, rules := [{ kind := .effect, who := "existing source", what := "increased loadings provided up to 44.2 percent for biological optimization", amt := "44.2 percent", refs := [⟨UsLaw.Cfr.T40.«s420.15», "a", some 0⟩], quote := "Increased loadings, not to exceed 44.2" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.15», "b", some 4⟩, rules := [{ kind := .prohibition, who := "existing source", what := "discharge process wastewater pollutants to POTWs", scope := "cokemaking—non-recovery", quote := "no discharge of process wastewater pollutants" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s420_16 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.16», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart A", what := "comply with 40 CFR 403 and achieve PSNS", exc := ["/us/cfr/t40/s403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "must comply with 40 CFR part 403" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.16», "a/1", some 1⟩, rules := [{ kind := .duty, who := "new source discharging Nov 18 1992-Nov 18 2002", what := "achieve July 1 2001 standards then 420.15(a) standards", refs := [⟨UsLaw.Cfr.T40.«s420.15», "a", some 0⟩], quote := "must continue to achieve the standards specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.16», "a/2", some 2⟩, rules := [{ kind := .duty, who := "new source commencing construction after Nov 18 2002", what := "achieve specified cokemaking PSNS", exc := ["/us/cfr/t40/s403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩], quote := "following standards apply with respect to each" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.16», "a/2/A", some 3⟩, rules := [{ kind := .right, who := "by-product cokemaking new source", what := "increased loadings up to 13.3 percent for desulfurization", amt := "<= 13.3%", quote := "Increased loadings, not to exceed 13.3 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.16», "a/2/B", some 4⟩, rules := [{ kind := .right, who := "by-product cokemaking new source", what := "increased loadings for other wet air pollution systems", quote := "Increased loadings shall be provided for process" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.16», "a/2/C", some 5⟩, rules := [{ kind := .right, who := "by-product cokemaking new source", what := "increased loadings up to 44.2 percent for biological systems", amt := "<= 44.2%", quote := "Increased loadings, not to exceed 44.2 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.16», "b", some 6⟩, rules := [{ kind := .prohibition, who := "new source commencing construction after Nov 18 2002", what := "discharge process wastewater pollutants to POTWs", exc := ["/us/cfr/t40/s403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "There shall be no discharge of process" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s420_17 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart A", what := "achieve specified BCT effluent limitations", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations representing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "a", some 0⟩, rules := [{ kind := .duty, who := "iron and steel by-product cokemaking source", what := "achieve specified BCT effluent limitations for TSS, O&G, pH", quote := "By-product cokemaking—iron and steel." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "a/1", some 1⟩, rules := [{ kind := .permission, who := "iron and steel by-product coke plant", what := "increase loadings up to 11 percent for wet desulfurization", amt := "<= 11%", quote := "Increased loadings, not to exceed 11 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "a/2", some 2⟩, rules := [{ kind := .permission, who := "iron and steel by-product coke plant", what := "increase loadings up to 27 percent for indirect ammonia", amt := "<= 27%", quote := "Increased loadings, not to exceed 27 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "b", some 3⟩, rules := [{ kind := .duty, who := "merchant by-product cokemaking source", what := "achieve specified BCT effluent limitations for TSS, O&G, pH", quote := "By-product cokemaking—merchant." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "b/1", some 4⟩, rules := [{ kind := .permission, who := "merchant by-product coke plant", what := "increase loadings up to 10 percent for wet desulfurization", amt := "<= 10%", quote := "Increased loadings, not to exceed 10 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "b/2", some 5⟩, rules := [{ kind := .permission, who := "merchant by-product coke plant", what := "increase loadings up to 25 percent for indirect ammonia", amt := "<= 25%", quote := "Increased loadings, not to exceed 25 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.17», "c", some 6⟩, rules := [{ kind := .prohibition, who := "existing point source subject to segment", what := "discharge process wastewater pollutants to waters of US", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of process" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s420_18 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.18», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to subpart A", what := "comply with 420.15 PSES not later than October 17 2005", when := "<= 2005-10-17", refs := [⟨UsLaw.Cfr.T40.«s420.15», "", none⟩], quote := "Compliance with the pretreatment standards for existing" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_20 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.20», "", none⟩, rules := [{ kind := .purpose, who := "EPA", what := "provisions apply to sintering operations discharges and indirect discharges", quote := "The provisions of this subpart are applicable" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_21 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.21», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.21», "a", some 0⟩, rules := [{ kind := .definition, who := "product", what := "sinter agglomerated from iron-bearing materials", scope := "sintering subcategory", quote := "product means sinter agglomerated from iron-bearing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.21», "b", some 1⟩, rules := [{ kind := .definition, who := "dry air pollution control system", what := "emission control system utilizing filters to remove fines", quote := "dry air pollution control system means an emission" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.21», "c", some 2⟩, rules := [{ kind := .definition, who := "minimum level (ML)", what := "level giving recognizable signals and acceptable calibration point", quote := "minimum level (ML) means the level" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.21», "d", some 3⟩, rules := [{ kind := .definition, who := "pg/L", what := "picograms per liter", quote := "pg/L means picograms per liter" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.21», "e", some 4⟩, rules := [{ kind := .definition, who := "sintering", what := "process agglomerating iron-bearing materials into small pellets", quote := "sintering means a process for agglomerating iron-bearing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.21», "f", some 5⟩, rules := [{ kind := .definition, who := "wet air pollution control system", what := "emission control system that utilizes water to clean gases", quote := "wet air pollution control system means an emission" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s420_22 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.22», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart B", what := "achieve specified BPT effluent limitations", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations representing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.22», "a", some 0⟩, rules := [{ kind := .duty, who := "wet air sintering point source", what := "achieve specified BPT limitations for TSS, O&G, pH", quote := "following table presents BPT limitations for sintering" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.22», "b", some 1⟩, rules := [{ kind := .prohibition, who := "dry air sintering point source", what := "discharge process wastewater pollutants to waters of the US", quote := "There shall be no discharge of process" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s420_23 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.23», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart B", what := "achieve specified BAT effluent limitations", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations representing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.23», "a", some 0⟩, rules := [{ kind := .duty, who := "wet air sintering point source", what := "achieve specified BAT effluent limitations", quote := "following table presents BAT limitations for sintering" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.23», "b", some 1⟩, rules := [{ kind := .prohibition, who := "dry air sintering point source", what := "discharge process wastewater pollutants to waters of the US", quote := "There shall be no discharge of process" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s420_24 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.24», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart B", what := "achieve applicable new source performance standards", quote := "New sources subject to this subpart must" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.24», "a", some 0⟩, rules := [{ kind := .duty, who := "new source discharging Nov 18 1992-Nov 18 2002", what := "achieve 2001 NSPS and eventually 420.23 2,3,7,8-TCDF limits", refs := [⟨UsLaw.Cfr.T40.«s122.29», "d/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s420.23», "", none⟩], quote := "must continue to achieve the applicable standards" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.24», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.24», "b/1", some 2⟩, rules := [{ kind := .duty, who := "wet air sintering source constructed after Nov 18 2002", what := "achieve specified NSPS effluent limitations", quote := "following table presents NSPS for sintering operations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.24», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "dry air sintering source constructed after Nov 18 2002", what := "discharge process wastewater pollutants to waters of the US", quote := "There shall be no discharge of process" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s420_25 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.25», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to subpart B", what := "comply with 40 CFR 403 and achieve PSES", exc := ["/us/cfr/t40/s403.7, /us/cfr/t40/s403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "must comply with 40 CFR part 403" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.25», "a", some 0⟩, rules := [{ kind := .duty, who := "wet air sintering indirect discharger", what := "achieve specified PSES pretreatment standards", refs := [⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩], quote := "following table presents PSES for sintering operations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.25», "b", some 1⟩, rules := [{ kind := .prohibition, who := "dry air sintering indirect discharger", what := "discharge process wastewater pollutants to POTWs", quote := "There shall be no discharge of process" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s420_26 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.26», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart B", what := "comply with 40 CFR 403 and achieve PSNS", exc := ["/us/cfr/t40/s403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "must comply with 40 CFR part 403" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.26», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.26», "a/1", some 1⟩, rules := [{ kind := .duty, who := "wet air source discharging Nov 18 1992-Nov 18 2002", what := "achieve 2001 standards then 420.25 standard for 2,3,7,8-TCDF", refs := [⟨UsLaw.Cfr.T40.«s420.25», "", none⟩], quote := "must continue to achieve the standards specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.26», "a/2", some 2⟩, rules := [{ kind := .duty, who := "wet air source commencing construction after Nov 18 2002", what := "achieve specified PSNS pretreatment standards", exc := ["/us/cfr/t40/s403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩], quote := "following table presents PSNS for sintering operations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.26», "b", some 3⟩, rules := [{ kind := .prohibition, who := "dry air sintering new source", what := "discharge process wastewater pollutants to POTWs", quote := "There shall be no discharge of process" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s420_28 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.28», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to subpart B", what := "comply with 420.25(a) 2,3,7,8-TCDF PSES by October 17 2005", when := "<= 2005-10-17", refs := [⟨UsLaw.Cfr.T40.«s420.25», "a", some 0⟩], quote := "Compliance with the pretreatment standards for 2,3,7,8-TCDF" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_29 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.29», "a", some 0⟩, rules := [{ kind := .duty, who := "sintering direct discharger", what := "monitor 2,3,7,8-TCDF compliance prior to mixing specified wastewaters", refs := [⟨UsLaw.Cfr.T40.«s122.44», "i", some 49⟩, ⟨UsLaw.Cfr.T40.«s122.45», "h", some 39⟩], quote := "must demonstrate compliance with the effluent limitations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.29», "b", some 1⟩, rules := [{ kind := .duty, who := "sintering indirect discharger", what := "monitor 2,3,7,8-TCDF compliance prior to mixing specified wastewaters", quote := "must demonstrate compliance with the pretreatment standards" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s420_30 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.30», "", none⟩, rules := [{ kind := .purpose, who := "EPA", what := "provisions apply to ironmaking operations blast furnace discharges", quote := "The provisions of this subpart are applicable" }] }],
-    worded := [none] }
-
-noncomputable def c_s420_31 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.31», "a", some 0⟩, rules := [{ kind := .definition, who := "product", what := "amount of molten iron produced", scope := "ironmaking blast furnaces", quote := "product means the amount of molten iron" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.31», "b", some 1⟩, rules := [{ kind := .definition, who := "molten iron", what := "iron produced in blast furnace as measured there", quote := "molten iron means iron produced in a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.31», "c", some 2⟩, rules := [{ kind := .definition, who := "iron blast furnace", what := "all blast furnaces except ferromanganese blast furnaces", quote := "iron blast furnace means all blast furnaces" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.31», "d", some 3⟩, rules := [{ kind := .definition, who := "existing indirect dischargers", what := "two iron blast furnace operations discharging to POTWs", when := "< 1982-05-27", quote := "existing indirect dischargers means only those two" }] }],
+noncomputable def c_s141_41 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.41», "a", some 0⟩, rules := [{ kind := .duty, who := "suppliers of water for community public water systems", what := "collect and analyze one sodium sample per plant", quote := "shall collect and analyze one sample" },
+        { kind := .duty, who := "suppliers of water for community public water systems", what := "collect and analyze sodium samples annually", cond := ["utilizing surface water sources in whole or in part"], quote := "must be collected and analyzed annually" },
+        { kind := .duty, who := "suppliers of water for community public water systems", what := "collect and analyze sodium samples at least every three years", cond := ["utilizing solely ground water sources"], quote := "at least every three years" },
+        { kind := .effect, who := "multiple wells drawing from a single aquifer", what := "may be considered one treatment plant for minimum sample determination", cond := ["approved by State"], quote := "considered one treatment plant for determining" },
+        { kind := .power, who := "State", what := "require supplier to sample sodium more frequently", cond := ["sodium content is variable"], quote := "required by the State to collect" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.41», "b", some 1⟩, rules := [{ kind := .duty, who := "supplier of water", what := "report sodium analysis results to EPA and/or State", exc := ["State adopted regulation and results reported to State"], when := "within first 10 days of following month or monitoring period", quote := "shall report to EPA and/or the State" },
+        { kind := .duty, who := "supplier of water", what := "report average sodium concentration", cond := ["more than annual sampling required"], when := "within 10 days of month following last analytical results", quote := "shall report the average sodium concentration" },
+        { kind := .duty, who := "supplier of water", what := "report results to EPA", cond := ["State has not adopted this regulation"], quote := "shall report the results to EPA where" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.41», "c", some 2⟩, rules := [{ kind := .duty, who := "supplier of water", what := "notify public health officials of sodium levels by direct mail", exc := ["State provides such notices"], when := "within three months", quote := "shall notify appropriate local and State" },
+        { kind := .duty, who := "supplier of water", what := "send copy of notice to EPA and/or State", when := "within 10 days of issuance", quote := "shall be sent to EPA and/or the State" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.41», "d", some 3⟩, rules := [{ kind := .procedure, who := "any person", what := "conduct sodium analyses as directed in § 141.23(k)(1)", refs := [⟨UsLaw.Cfr.T40.«s141.23», "k/1", some 59⟩], quote := "Analyses for sodium shall be conducted" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s420_32 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.32»,
+noncomputable def c_s141_42 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.42»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.32», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart C", what := "achieve specified BPT effluent limitations", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations representing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.32», "a", some 0⟩, rules := [{ kind := .duty, who := "iron blast furnace point source", what := "achieve specified BPT effluent limitations", quote := "Iron blast furnace. Subpart C Pollutant" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.32», "b", some 1⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s141.42», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.42», "d", some 3⟩, rules := [{ kind := .duty, who := "community water supply systems", what := "identify whether specified construction materials are present and report to State", quote := "shall identify whether the following construction" },
+        { kind := .power, who := "States", what := "require identification and reporting of other distribution system construction materials", quote := "States may require identification and reporting" }] }],
+    worded := [some 0, some 3] }
+
+noncomputable def c_s141_5 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.5», "", none⟩, rules := [{ kind := .duty, who := "person", what := "notify State and avoid locating facility at prohibited site", when := "before financial commitment or initiating construction", refs := [⟨UsLaw.Cfr.T40.«s141.5», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.5», "b", some 1⟩], quote := "Before a person may enter into" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.5», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "avoid site subject to significant disaster risk", quote := "Is subject to a significant risk" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.5», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "avoid site within 100-year floodplain or high tide", exc := ["intake structures"], quote := "is within the floodplain of a" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s420_33 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.33»,
+noncomputable def c_s141_50 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.50»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.33», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart C", what := "achieve specified BAT effluent limitations", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations representing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.33», "a", some 0⟩, rules := [{ kind := .duty, who := "iron blast furnace point source", what := "achieve specified BAT effluent limitations", quote := "Iron blast furnace. Subpart C Pollutant" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.33», "b", some 1⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a", some 0⟩, rules := [{ kind := .effect, who := "specified organic contaminants", what := "have MCLGs of zero", refs := [⟨UsLaw.Cfr.T40.«s141.50», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/4", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/5", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/6", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/7", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/8", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/9", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/10", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/11", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/12", some 12⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/13", some 13⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/14", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/15", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/16", some 16⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/17", some 17⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/18", some 18⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/19", some 19⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/20", some 20⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/21", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/22", some 22⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/23", some 23⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/24", some 24⟩, ⟨UsLaw.Cfr.T40.«s141.50», "a/25", some 25⟩], quote := "MCLGs are zero for the following" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/11", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/12", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/13", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/14", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/15", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/16", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/17", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/18", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/19", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/20", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/21", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/22", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/23", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/24", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "a/25", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.50», "b", some 26⟩, rules := [{ kind := .effect, who := "specified organic contaminants", what := "have indicated MCLGs", quote := "MCLGs for the following contaminants are" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s141_500 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.500», "", none⟩, rules := [{ kind := .purpose, who := "EPA", what := "establish filtration and disinfection requirements for specific contaminants", scope := "subpart T", quote := "The requirements of this subpart constitute" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.500», "a", some 0⟩, rules := [{ kind := .duty, who := "public water system", what := "achieve at least 99 percent Cryptosporidium removal or control", amt := "99%", scope := "subpart T", quote := "At least 99 percent (2" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.500», "b", some 1⟩, rules := [{ kind := .duty, who := "public water system", what := "comply with profiling and benchmark requirements", scope := "subpart T", refs := [⟨UsLaw.Cfr.T40.«s141.530», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.544», "", none⟩], quote := "Compliance with the profiling and benchmark" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s420_34 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.34»,
+noncomputable def c_s141_501 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.501»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.34», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to subpart C", what := "exceed specified wastewater pollutant discharge standards", quote := "discharge of wastewater pollutants from any new" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.34», "a", some 0⟩, rules := [{ kind := .duty, who := "iron blast furnace new source", what := "achieve specified new source performance standards", quote := "Iron blast furnace. Subpart C Pollutant" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.34», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s420_35 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.35», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to subpart C", what := "comply with 40 CFR 403 and achieve PSES", exc := ["/us/cfr/t40/s403.7, /us/cfr/t40/s403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "must comply with 40 CFR part 403" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.35», "a", some 0⟩, rules := [{ kind := .duty, who := "iron blast furnace existing indirect source", what := "achieve specified PSES pretreatment standards", refs := [⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩], quote := "Iron blast furnace. Subpart C Pollutant" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.35», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.35», "c", some 2⟩, rules := [{ kind := .duty, who := "existing indirect dischargers", what := "achieve specified iron blast furnace pretreatment standards", quote := "Existing indirect dischargers. Subpart C Pollutant" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s141.501», "", none⟩, rules := [{ kind := .effect, who := "public water system", what := "subject to requirements of subpart T", cond := ["uses surface water or GWUDI", "serves fewer than 10,000 persons"], refs := [⟨UsLaw.Cfr.T40.«s141.501», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.501», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.501», "c", some 2⟩], quote := "You are subject to these requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.501», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.501», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.501», "c", some 2⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s420_36 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.36»,
+noncomputable def c_s141_502 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.502»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.36», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart C", what := "comply with 40 CFR 403 and achieve PSNS", exc := ["/us/cfr/t40/s403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "must comply with 40 CFR part 403" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.36», "a", some 0⟩, rules := [{ kind := .duty, who := "iron blast furnace new indirect source", what := "achieve specified PSNS pretreatment standards", refs := [⟨UsLaw.Cfr.T40.«s420.02», "s", some 18⟩], quote := "Iron blast furnace. Subpart C Pollutant" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.36», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s420_40 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.40», "", none⟩, rules := [{ kind := .purpose, who := "EPA", what := "provisions apply to steelmaking operations in BOF and EAF", quote := "The provisions of this subpart are applicable" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s141.502», "", none⟩, rules := [{ kind := .duty, who := "public water system", what := "comply with subpart T requirements", when := "beginning January 1, 2005", scope := "subpart T", quote := "You must comply with these requirements" }] }],
     worded := [none] }
 
-noncomputable def c_s420_41 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.41»,
+noncomputable def c_s141_503 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.503»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.41», "a", some 0⟩, rules := [{ kind := .definition, who := "basic oxygen furnace steelmaking", what := "steel production from molten iron, scrap, fluxes with oxygen", quote := "basic oxygen furnace steelmaking means the production" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.41», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.41», "c", some 2⟩, rules := [{ kind := .definition, who := "electric arc furnace steelmaking", what := "steel production principally from scrap, fluxes using electric current", quote := "electric arc furnace steelmaking means the production" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.41», "d", some 3⟩, rules := [{ kind := .definition, who := "wet", what := "steelmaking air cleaning systems primarily using water for cleaning", quote := "wet means those steelmaking air cleaning systems" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.41», "e", some 4⟩, rules := [{ kind := .definition, who := "semi-wet", what := "systems using water solely to condition gas temperature/humidity", quote := "semi-wet means those steelmaking air cleaning" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.41», "f", some 5⟩, rules := [{ kind := .definition, who := "open combustion", what := "BOF wet air cleaning systems designed for carbon monoxide combustion", quote := "open combustion means those basic oxygen furnace" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.41», "g", some 6⟩, rules := [{ kind := .definition, who := "suppressed combustion", what := "BOF wet air cleaning systems restricting excess air", quote := "suppressed combustion means those basic oxygen furnace" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s141.503», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.503», "a", some 0⟩, rules := [{ kind := .duty, who := "public water system", what := "cover finished water reservoir constructed on or after March 15, 2002", refs := [⟨UsLaw.Cfr.T40.«s141.510», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.511», "", none⟩], quote := "You must cover any finished water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.503», "b", some 1⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "comply with updated watershed control requirements", refs := [⟨UsLaw.Cfr.T40.«s141.520», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.522», "", none⟩], quote := "must comply with the updated watershed" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.503», "c", some 2⟩, rules := [{ kind := .duty, who := "public water system", what := "develop a disinfection profile", cond := ["community or non-transient non-community system"], refs := [⟨UsLaw.Cfr.T40.«s141.530», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.536», "", none⟩], quote := "must develop a disinfection profile as" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.503», "d", some 3⟩, rules := [{ kind := .duty, who := "public water system", what := "develop disinfection benchmark and consult State for approval", cond := ["considering significant change to disinfection practices"], refs := [⟨UsLaw.Cfr.T40.«s141.540», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.544», "", none⟩], quote := "develop a disinfection benchmark and consult" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.503», "e", some 4⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "comply with combined filter effluent requirements", refs := [⟨UsLaw.Cfr.T40.«s141.550», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.553», "", none⟩], quote := "comply with the combined filter effluent" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.503», "f", some 5⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "comply with individual filter turbidity requirements", cond := ["uses conventional or direct filtration"], refs := [⟨UsLaw.Cfr.T40.«s141.560», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.564», "", none⟩], quote := "comply with the individual filter turbidity" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.503», "g", some 6⟩, rules := [{ kind := .duty, who := "public water system", what := "comply with reporting and recordkeeping requirements", refs := [⟨UsLaw.Cfr.T40.«s141.570», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.571», "", none⟩], quote := "comply with the applicable reporting and" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s141_51 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.51», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.51», "b", some 1⟩, rules := [{ kind := .effect, who := "specified inorganic contaminants", what := "have indicated MCLGs", quote := "MCLGs for the following contaminants are" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s141_510 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.510»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.510», "", none⟩, rules := [{ kind := .effect, who := "subpart H system", what := "subject to finished water reservoir requirement", cond := ["serves fewer than 10,000 persons"], amt := "10,000 persons", quote := "All subpart H systems which serve" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_511 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.511»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.511», "", none⟩, rules := [{ kind := .duty, who := "public water system", what := "cover finished water reservoir constructed on or after March 15, 2002", quote := "reservoir must be covered" },
+        { kind := .exemption, who := "public water system", what := "reservoir coverage requirement does not apply", cond := ["construction began prior to March 15, 2002"], quote := "are not subject to this requirement" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_52 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.52», "a", some 0⟩, rules := [{ kind := .effect, who := "specified microbiological contaminants", what := "have indicated MCLGs", quote := "MCLGs for the following contaminants are" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.52», "b", some 1⟩, rules := [{ kind := .effect, who := "§ 141.52(a)(4) MCLG", what := "applies until March 31, 2016", when := "until March 31, 2016", refs := [⟨UsLaw.Cfr.T40.«s141.52», "a", some 0⟩], quote := "applicable until March 31, 2016" },
+        { kind := .effect, who := "§ 141.52(a)(6) MCLG", what := "applies beginning April 1, 2016", when := "beginning April 1, 2016", refs := [⟨UsLaw.Cfr.T40.«s141.52», "a", some 0⟩], quote := "applicable beginning April 1, 2016" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s141_520 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.520»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.520», "", none⟩, rules := [{ kind := .duty, who := "subpart H system", what := "comply with filtration avoidance criteria and additional watershed requirements", cond := ["serves fewer than 10,000", "does not provide filtration"], refs := [⟨UsLaw.Cfr.T40.«s141.71», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.521», "", none⟩], quote := "must continue to comply with all" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_521 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.521»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.521», "", none⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "minimize potential for Cryptosporidium contamination in source water", quote := "must take any additional steps necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.521», "a", some 0⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "identify watershed characteristics and activities affecting source water quality", quote := "Identify watershed characteristics and activities which" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.521», "b", some 1⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "monitor occurrence of activities affecting source water quality", quote := "Monitor the occurrence of activities which" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s141_522 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.522»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.522», "", none⟩, rules := [{ kind := .duty, who := "State", what := "determine adequacy of watershed control program during onsite inspection", refs := [⟨UsLaw.Cfr.T40.«s141.71», "b/3", some 13⟩], quote := "the State must determine whether your" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_53 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.53», "", none⟩, rules := [{ kind := .effect, who := "specified disinfection byproducts", what := "have indicated MCLGs", quote := "MCLGs for the following disinfection byproducts" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_530 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.530»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.530», "", none⟩, rules := [{ kind := .definition, who := "disinfection profile", what := "graphical representation of Giardia lamblia or virus inactivation", quote := "A disinfection profile is a graphical" },
+        { kind := .duty, who := "subpart H system", what := "develop disinfection profile", cond := ["community or non-transient non-community", "serves fewer than 10,000"], exc := ["State determines profile is unnecessary"], quote := "must develop a disinfection profile unless" },
+        { kind := .power, who := "State", what := "approve use of more representative data set for profiling", refs := [⟨UsLaw.Cfr.T40.«s141.532», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.536», "", none⟩], quote := "State may approve the use of" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_531 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.531»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.531», "", none⟩, rules := [{ kind := .power, who := "State", what := "determine system disinfection profile unnecessary", cond := ["TTHM below 0.064 mg/L", "HAA5 below 0.048 mg/L"], amt := "0.064 mg/L, 0.048 mg/L", quote := "States may only determine that a" },
+        { kind := .procedure, who := "public water system", what := "collect TTHM and HAA5 samples during warmest month", when := "after January 1, 1998", quote := "samples must be collected after January" },
+        { kind := .power, who := "State", what := "approve more representative TTHM and HAA5 data set", quote := "State may approve a more representative" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_532 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.532»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.532», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.532», "a", some 0⟩, rules := [{ kind := .duty, who := "system", what := "collect data for parameters over 12 months", refs := [⟨UsLaw.Cfr.T40.«s141.533», "", none⟩], quote := "system must collect data for several parameters" },
+        { kind := .duty, who := "system serving between 500 and 9,999 persons", what := "begin collecting data no later than July 1, 2003", when := "by July 1, 2003", quote := "begin to collect data no later than July" },
+        { kind := .duty, who := "system serving fewer than 500 persons", what := "begin collecting data no later than January 1, 2004", when := "by January 1, 2004", quote := "begin to collect data no later than January" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.532», "b", some 1⟩, rules := [{ kind := .duty, who := "system", what := "calculate weekly log inactivation using data", refs := [⟨UsLaw.Cfr.T40.«s141.534», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.535», "", none⟩], quote := "calculate weekly log inactivation as discussed" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.532», "c", some 2⟩, rules := [{ kind := .duty, who := "system", what := "develop disinfection profile using weekly log inactivations", refs := [⟨UsLaw.Cfr.T40.«s141.536», "", none⟩], quote := "develop a disinfection profile as specified" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s141_533 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.533»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.533», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.533», "a", some 0⟩, rules := [{ kind := .duty, who := "system", what := "monitor temperature at each sampling point during peak flow", when := "weekly for 12 months", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a", some 0⟩], quote := "temperature of the disinfected water at each residual" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.533», "b", some 1⟩, rules := [{ kind := .duty, who := "system", what := "monitor pH at each sampling point during peak flow", cond := ["system uses chlorine"], when := "weekly for 12 months", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a", some 0⟩], quote := "pH of the disinfected water at each residual" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.533», "c", some 2⟩, rules := [{ kind := .duty, who := "system", what := "monitor disinfectant contact time during peak hourly flow", when := "weekly for 12 months", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a", some 0⟩], quote := "disinfectant contact time(s) (“T”) during peak hourly" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.533», "d", some 3⟩, rules := [{ kind := .duty, who := "system", what := "monitor residual disinfectant concentration during peak hourly flow", when := "weekly for 12 months", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a", some 0⟩], quote := "residual disinfectant concentration(s) (“C”) of the water" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s141_534 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.534»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.534», "", none⟩, rules := [{ kind := .duty, who := "system", what := "determine CT99.9 and multiply total inactivation ratio by 3.0", refs := [⟨UsLaw.Cfr.T40.«s141.74», "b/3/v", some 11⟩], quote := "multiply the value by 3.0 to determine" },
+        { kind := .duty, who := "system using one disinfectant application point", what := "determine inactivation ratio or successive ratios during peak flow", cond := ["uses only one point of disinfectant application"], quote := "One inactivation ratio (CTcalc/CT99.9) before or at" },
+        { kind := .duty, who := "system using multiple disinfectant application points", what := "determine CTcalc/CT99.9 of each disinfection segment during peak flow", cond := ["uses more than one point of disinfectant application"], quote := "value of each disinfection segment immediately prior" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_535 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.535»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.535», "", none⟩, rules := [{ kind := .duty, who := "system", what := "calculate log virus inactivation and develop viral profile", cond := ["uses chloramines, ozone, or chlorine dioxide"], quote := "calculate the logs of inactivation for viruses" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_536 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.536»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.536», "", none⟩, rules := [{ kind := .effect, who := "log inactivation", what := "serve as data point in disinfection profile", quote := "Each log inactivation serves as a data point" },
+        { kind := .duty, who := "system", what := "retain Disinfection Profile data in graphic form for review", quote := "retain the Disinfection Profile data in graphic form" },
+        { kind := .duty, who := "system", what := "calculate benchmark using data if considering disinfection changes", cond := ["considering changes to disinfection practices"], quote := "calculate a benchmark if you are considering changes" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_54 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.54», "", none⟩, rules := [{ kind := .effect, who := "specified disinfectants", what := "have indicated MRDLGs", quote := "MRDLGs for disinfectants are as follows" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_540 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.540»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.540», "", none⟩, rules := [{ kind := .duty, who := "subpart H system", what := "develop Disinfection Benchmark if changing disinfection practice significantly", cond := ["decide to make significant change to practice"], refs := [⟨UsLaw.Cfr.T40.«s141.530», "", none⟩], quote := "develop a Disinfection Benchmark if you decide" },
+        { kind := .duty, who := "subpart H system", what := "consult with State for approval before implementing significant change", quote := "consult with the State for approval before you" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_541 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.541»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.541», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.541», "a", some 0⟩, rules := [{ kind := .definition, who := "significant changes to disinfection practice", what := "changes to the point of disinfection", quote := "Changes to the point of disinfection" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.541», "b", some 1⟩, rules := [{ kind := .definition, who := "significant changes to disinfection practice", what := "changes to the disinfectant used in the treatment plant", quote := "Changes to the disinfectant(s) used in the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.541», "c", some 2⟩, rules := [{ kind := .definition, who := "significant changes to disinfection practice", what := "changes to the disinfection process", quote := "Changes to the disinfection process" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.541», "d", some 3⟩, rules := [{ kind := .definition, who := "significant changes to disinfection practice", what := "any other modification identified by the State", quote := "Any other modification identified by the State" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s141_542 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.542»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.542», "", none⟩, rules := [{ kind := .duty, who := "system", what := "calculate benchmark and provide to State before significant change", cond := ["considering significant change to disinfection practice"], refs := [⟨UsLaw.Cfr.T40.«s141.543», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.544», "", none⟩], quote := "calculate a disinfection benchmark(s) as described" },
+        { kind := .duty, who := "system", what := "consult with State for approval before making significant change", quote := "only make a significant disinfection practice change after" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.542», "a", some 0⟩, rules := [{ kind := .duty, who := "system", what := "submit description of proposed change to State", quote := "description of the proposed change" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.542», "b", some 1⟩, rules := [{ kind := .duty, who := "system", what := "submit disinfection profile and benchmark to State", quote := "disinfection profile for Giardia lamblia (and, if" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.542», "c", some 2⟩, rules := [{ kind := .duty, who := "system", what := "submit analysis of effects on current disinfection levels", quote := "analysis of how the proposed change will affect" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.542», "d", some 3⟩, rules := [{ kind := .duty, who := "system", what := "submit any additional information requested by State", quote := "Any additional information requested by the State" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s141_543 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.543»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.543», "", none⟩, rules := [{ kind := .duty, who := "system", what := "calculate disinfection benchmark using specified monthly average method", cond := ["making a significant change to disinfection practice"], quote := "calculate a disinfection benchmark using the procedure specified" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_544 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.544»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.544», "", none⟩, rules := [{ kind := .duty, who := "system", what := "calculate viral benchmark from virus data like Giardia benchmark", cond := ["uses chloramines, ozone or chlorine dioxide"], refs := [⟨UsLaw.Cfr.T40.«s141.543», "", none⟩], quote := "calculate the disinfection benchmark from the data your" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_55 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.55», "", none⟩, rules := [{ kind := .effect, who := "specified radionuclides", what := "have indicated MCLGs", quote := "MCLGs for radionuclides are as indicated" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_550 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.550»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.550», "", none⟩, rules := [{ kind := .duty, who := "subpart H system serving fewer than 10,000", what := "meet combined filter effluent turbidity requirements", cond := ["required to filter", "not slow sand or diatomaceous earth"], refs := [⟨UsLaw.Cfr.T40.«s141.551», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.552», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.553», "", none⟩], quote := "meet the combined filter effluent turbidity requirements of" },
+        { kind := .exemption, who := "system using slow sand or diatomaceous earth filtration", what := "subpart T combined filter effluent turbidity limits", cond := ["uses slow sand or diatomaceous earth filtration"], refs := [⟨UsLaw.Cfr.T40.«s141.73», "", none⟩], quote := "not required to meet the combined filter effluent" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_551 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.551»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.551», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.551», "a", some 0⟩, rules := [{ kind := .duty, who := "system using conventional or direct filtration", what := "meet 0.3 NTU combined filter effluent limit 95% monthly", amt := "0.3 NTU", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.570», "", none⟩], quote := "Conventional Filtration or Direct Filtration 0.3 NTU" },
+        { kind := .duty, who := "system using alternative filtration", what := "meet State-determined 95th percentile limit not exceeding 1 NTU", amt := "<= 1 NTU", refs := [⟨UsLaw.Cfr.T40.«s141.552», "", none⟩], quote := "A value determined by the State (not to exceed 1 NTU)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.551», "b", some 1⟩, rules := [{ kind := .duty, who := "system using conventional or direct filtration", what := "not exceed 1 NTU maximum combined filter effluent turbidity", amt := "1 NTU", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.570», "", none⟩], quote := "Conventional Filtration or Direct Filtration 1 NTU" },
+        { kind := .duty, who := "system using alternative filtration", what := "not exceed State-determined maximum turbidity limit up to 5 NTU", amt := "<= 5 NTU", refs := [⟨UsLaw.Cfr.T40.«s141.552», "", none⟩], quote := "A value determined by the State (not to exceed 5 NTU)" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s141_552 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.552»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.552», "a", some 0⟩, rules := [{ kind := .duty, who := "system consisting of alternative filtration", what := "demonstrate filtration and disinfection achieve required pathogen removals", refs := [⟨UsLaw.Cfr.T40.«s141.551», "", none⟩], quote := "conduct a demonstration (see tables in § 141.551)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.552», "a/1", some 1⟩, rules := [{ kind := .duty, who := "system consisting of alternative filtration", what := "demonstrate filtration and disinfection consistently achieve 99% Cryptosporidium removal", amt := "99%", quote := "99 percent removal of Cryptosporidium oocysts" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.552», "a/2", some 2⟩, rules := [{ kind := .duty, who := "system consisting of alternative filtration", what := "demonstrate 99.9% Giardia lamblia removal and/or inactivation", amt := "99.9%", quote := "99.9 percent removal and/or inactivation of Giardia" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.552», "a/3", some 3⟩, rules := [{ kind := .duty, who := "system consisting of alternative filtration", what := "demonstrate 99.99% virus removal and/or inactivation", amt := "99.99%", quote := "99.99 percent removal and/or inactivation of viruses" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.552», "b", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s141_553 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.553»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.553», "", none⟩, rules := [{ kind := .permission, who := "system practicing lime softening", what := "acidify representative combined filter effluent turbidity samples before analysis", cond := ["system practices lime softening"], quote := "acidify representative combined filter effluent turbidity samples" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_560 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.560»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.560», "", none⟩, rules := [{ kind := .duty, who := "subpart H system serving <10,000", what := "conduct continuous monitoring of turbidity for each individual filter", cond := ["utilizes conventional filtration or direct filtration"], quote := "conduct continuous monitoring of turbidity for each individual" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.560», "a", some 0⟩, rules := [{ kind := .duty, who := "subpart H system serving <10,000", what := "conduct continuous turbidity monitoring using approved method", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a", some 0⟩], quote := "conducted using an approved method in § 141.74(a)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.560», "b", some 1⟩, rules := [{ kind := .duty, who := "subpart H system serving <10,000", what := "calibrate turbidimeters using procedures specified by manufacturer", quote := "Calibration of turbidimeters must be conducted using" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.560», "c", some 2⟩, rules := [{ kind := .duty, who := "subpart H system serving <10,000", what := "record results of turbidity monitoring at least every 15 minutes", when := "at least every 15 minutes", quote := "recorded at least every 15 minutes" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.560», "d", some 3⟩, rules := [{ kind := .duty, who := "subpart H system serving <10,000", what := "complete monthly reporting according to § 141.570", refs := [⟨UsLaw.Cfr.T40.«s141.570», "", none⟩], quote := "Monthly reporting must be completed according to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.560», "e", some 4⟩, rules := [{ kind := .duty, who := "subpart H system serving <10,000", what := "maintain records according to § 141.571", refs := [⟨UsLaw.Cfr.T40.«s141.571», "", none⟩], quote := "Records must be maintained according to § 141.571" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s141_561 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.561»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.561», "", none⟩, rules := [{ kind := .duty, who := "system", what := "conduct grab sampling every 4 hours if continuous monitor fails", cond := ["failure in continuous turbidity monitoring equipment"], when := "every 4 hours", quote := "conduct grab sampling every four hours in lieu" },
+        { kind := .duty, who := "system", what := "resume continuous turbidity monitoring within 14 days of failure", when := "within 14 days", quote := "resume continuous monitoring before a violation is incurred" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_562 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.562»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.562», "", none⟩, rules := [{ kind := .permission, who := "system with two or fewer filters", what := "monitor combined filter effluent continuously in lieu of individual filters", cond := ["system only consists of two or fewer filters"], refs := [⟨UsLaw.Cfr.T40.«s141.560», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.561», "", none⟩], quote := "conduct continuous monitoring of combined filter effluent turbidity" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_563 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.563»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.563», "", none⟩, rules := [{ kind := .duty, who := "system exceeding 1.0 NTU consecutively", what := "report exceedance details to State by 10th of following month", cond := ["turbidity exceeds 1.0 NTU in two consecutive recordings"], when := "by 10th of following month", amt := "> 1.0 NTU", quote := "Report to the State by the 10th" },
+        { kind := .duty, who := "system exceeding 1.0 NTU three straight months", what := "conduct self-assessment of filter within 14 days", cond := ["exceeded 1.0 NTU consecutively for three months"], exc := ["CPE was required under paragraph (c)"], when := "within 14 days", quote := "Conduct a self-assessment of the filter(s) within" },
+        { kind := .duty, who := "system exceeding 2.0 NTU two straight months", what := "arrange CPE within 60 days unless recently completed or CTA ongoing", cond := ["exceeded 2.0 NTU consecutively for two months"], exc := ["CPE completed within 12 months", "participating in ongoing CTA"], when := "within 60 days", quote := "Arrange to have a comprehensive performance evaluation (CPE)" },
+        { kind := .duty, who := "system conducting CPE", what := "complete and submit CPE to State within 120 days", cond := ["CPE conducted"], when := "within 120 days", quote := "completed and submitted to the State no later" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_564 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.564»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.564», "", none⟩, rules := [{ kind := .permission, who := "system utilizing lime softening", what := "apply to State for alternative turbidity exceedance levels", cond := ["demonstrates higher turbidity is due to lime carryover only"], refs := [⟨UsLaw.Cfr.T40.«s141.563», "", none⟩], quote := "apply to the State for alternative turbidity exceedance" }] }],
+    worded := [none] }
+
+noncomputable def c_s141_570 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.570»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.570», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s141_571 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.571»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.571», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s141_6 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.6», "a", some 0⟩, rules := [{ kind := .effect, who := "regulations in this part", what := "take effect on June 24, 1977", exc := ["provided in paragraphs (b) through (l)"], when := "June 24, 1977", refs := [⟨UsLaw.Cfr.T40.«s141.6», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.6», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.6», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.6», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.6», "f", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.6», "g", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.6», "h", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.6», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.6», "j", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.6», "k", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.6», "l", some 11⟩], quote := "the regulations set forth in this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.6», "b", some 1⟩, rules := [{ kind := .effect, who := "total trihalomethanes regulations", what := "take effect 2 or 4 years after promulgation", quote := "regulations for total trihalomethanes set forth" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.6», "c", some 2⟩, rules := [{ kind := .effect, who := "listed regulations", what := "take effect immediately upon promulgation", refs := [⟨UsLaw.Cfr.T40.«s141.11», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.21», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.22», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.23», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.24», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.25», "e", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.27», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.28», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.31», "a", some 0⟩], quote := "shall take effect immediately upon promulgation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.6», "d", some 3⟩, rules := [{ kind := .effect, who := "regulations in § 141.41", what := "take effect 18 months from date of promulgation", refs := [⟨UsLaw.Cfr.T40.«s141.41», "", none⟩], quote := "regulations set forth in § 141.41" },
+        { kind := .duty, who := "suppliers", what := "complete first round of sampling and reporting", when := "within 12 months following effective date", refs := [⟨UsLaw.Cfr.T40.«s141.41», "", none⟩], quote := "Suppliers must complete the first round" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.6», "e", some 4⟩, rules := [{ kind := .effect, who := "regulations in § 141.42", what := "take effect 18 months from date of promulgation", refs := [⟨UsLaw.Cfr.T40.«s141.42», "", none⟩], quote := "regulations set forth in § 141.42" },
+        { kind := .duty, who := "suppliers", what := "complete all requirements in § 141.42", when := "within 12 months following effective date", refs := [⟨UsLaw.Cfr.T40.«s141.42», "", none⟩], quote := "All requirements in § 141.42 must" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.6», "f", some 5⟩, rules := [{ kind := .effect, who := "regulations in §§ 141.11(c) and 141.23(g)", what := "effective on May 2, 1986 or October 2, 1987", refs := [⟨UsLaw.Cfr.T40.«s141.11», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.23», "g", some 50⟩], quote := "The regulations set forth in § 141.11(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.6», "g", some 6⟩, rules := [{ kind := .effect, who := "listed regulations", what := "effective on specified dates or postponed", refs := [⟨UsLaw.Cfr.T40.«s141.12», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.11», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.23», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.24», "", none⟩, ⟨UsLaw.Cfr.T40.«s142.57», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.61», "c", some 2⟩], quote := "regulations contained in § 141.6, paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.6», "h", some 7⟩, rules := [{ kind := .effect, who := "analytic methods regulations", what := "effective August 17, 1992", when := "August 17, 1992", refs := [⟨UsLaw.Cfr.T40.«s141.24», "f/16", some 53⟩, ⟨UsLaw.Cfr.T40.«s141.24», "h/12", some 106⟩], quote := "Regulations for the analytic methods listed" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.6», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.6», "j", some 9⟩, rules := [{ kind := .effect, who := "arsenic requirements", what := "effective for compliance on specified dates", refs := [⟨UsLaw.Cfr.T40.«s141.62», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.23», "i/4", some 56⟩, ⟨UsLaw.Cfr.T40.«s141.51», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s142.62», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.154», "b", some 1⟩], quote := "arsenic maximum contaminant levels (MCL) listed" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.6», "k", some 10⟩, rules := [{ kind := .effect, who := "listed regulations", what := "effective for compliance on January 22, 2004", when := "January 22, 2004", refs := [⟨UsLaw.Cfr.T40.«s141.23», "i/1", some 53⟩, ⟨UsLaw.Cfr.T40.«s141.24», "f/15", some 47⟩, ⟨UsLaw.Cfr.T40.«s141.24», "h/11", some 100⟩, ⟨UsLaw.Cfr.T40.«s142.16», "e", some 94⟩], quote := "Regulations set forth in §§ 141.23(i)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.6», "l", some 11⟩, rules := [{ kind := .effect, who := "PFAS regulations in subpart Z", what := "effective June 25, 2024", when := "June 25, 2024", refs := [⟨UsLaw.Cfr.T40.«s141.900», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.203», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.61», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.60», "", none⟩], quote := "regulations pertaining to the per- and" },
+        { kind := .duty, who := "public water systems", what := "comply with reporting requirements under subpart Z", when := "April 26, 2027", refs := [⟨UsLaw.Cfr.T40.«s141.203», "", none⟩], quote := "Compliance with reporting requirements under subpart" },
+        { kind := .duty, who := "public water systems", what := "comply with PFAS MCLs and violation notifications", when := "April 26, 2029", refs := [⟨UsLaw.Cfr.T40.«s141.61», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.60», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.203», "", none⟩], quote := "compliance date for the PFAS MCLs" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s141_60 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.60», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.60», "a/1", some 1⟩, rules := [{ kind := .effect, who := "§ 141.61(a)(1) through (a)(8)", what := "took effect January 9, 1989", when := "January 9, 1989", refs := [⟨UsLaw.Cfr.T40.«s141.61», "a", some 0⟩], quote := "effective date for paragraphs (a)(1) through" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.60», "a/2", some 2⟩, rules := [{ kind := .effect, who := "§ 141.61(a)(9) through (a)(18) and (c)(1) through (c)(18)", what := "took effect July 30, 1992", when := "July 30, 1992", refs := [⟨UsLaw.Cfr.T40.«s141.61», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.61», "c/1", some 3⟩], quote := "effective date for paragraphs (a)(9) through" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.60», "a/3", some 3⟩, rules := [{ kind := .effect, who := "§ 141.61(a)(19)-(21), (c)(19)-(25), and (c)(27)-(33)", what := "took effect January 17, 1994", when := "January 17, 1994", refs := [⟨UsLaw.Cfr.T40.«s141.61», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.61», "c/1", some 3⟩], quote := "effective date for paragraphs (a)(19) through" },
+        { kind := .effect, who := "§ 141.61(c)(26)", what := "took effect August 17, 1992", when := "August 17, 1992", refs := [⟨UsLaw.Cfr.T40.«s141.61», "c/1", some 3⟩], quote := "effective date of § 141.61(c)(26) is" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.60», "a/4", some 4⟩, rules := [{ kind := .effect, who := "§ 141.61(c)(2)(i) through (vii)", what := "takes effect April 26, 2029", when := "April 26, 2029", refs := [⟨UsLaw.Cfr.T40.«s141.61», "c/2", some 4⟩], quote := "effective date for § 141.61(c)(2)(i) through" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.60», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.60», "b/1", some 6⟩, rules := [{ kind := .effect, who := "§ 141.62(b)(1)", what := "took effect October 2, 1987", when := "October 2, 1987", refs := [⟨UsLaw.Cfr.T40.«s141.62», "b", some 1⟩], quote := "effective date of paragraph (b)(1) of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.60», "b/2", some 7⟩, rules := [{ kind := .effect, who := "§ 141.62(b)(2) and (b)(4) through (b)(10)", what := "took effect July 30, 1992", when := "July 30, 1992", refs := [⟨UsLaw.Cfr.T40.«s141.62», "b", some 1⟩], quote := "effective date for paragraphs (b)(2) and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.60», "b/3", some 8⟩, rules := [{ kind := .effect, who := "§ 141.62(b)(11) through (b)(15)", what := "took effect January 17, 1994", when := "January 17, 1994", refs := [⟨UsLaw.Cfr.T40.«s141.62», "b", some 1⟩], quote := "effective date for paragraphs (b)(11) through" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.60», "b/4", some 9⟩, rules := [{ kind := .effect, who := "§ 141.62(b)(16)", what := "took effect January 23, 2006", when := "January 23, 2006", refs := [⟨UsLaw.Cfr.T40.«s141.62», "b", some 1⟩], quote := "effective date for § 141.62(b)(16) is" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s141_600 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.600»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.600», "a", some 0⟩, rules := [{ kind := .duty, who := "system", what := "use IDSE to determine high TTHM and HAA5 locations", refs := [⟨UsLaw.Cfr.T40.«s141.64», "", none⟩], quote := "use an Initial Distribution System Evaluation (IDSE)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.600», "b", some 1⟩, rules := [{ kind := .effect, who := "subpart U requirements", what := "apply to specified CWS and NTNCWS using non-UV disinfectant", quote := "You are subject to these requirements if your" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.600», "c/1", some 3⟩, rules := [{ kind := .duty, who := "system", what := "comply with subpart U requirements according to specified schedule", quote := "comply with the requirements of this subpart on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.600», "c/2", some 4⟩, rules := [{ kind := .power, who := "State", what := "determine combined distribution system excludes certain consecutive or wholesale systems", quote := "State may determine that the combined distribution system" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.600», "d", some 5⟩, rules := [{ kind := .duty, who := "system", what := "conduct standard monitoring, study, certify 40/30, or get waiver", refs := [⟨UsLaw.Cfr.T40.«s141.601», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.602», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.603», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.604», "", none⟩], quote := "conduct standard monitoring that meets the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.600», "d/1", some 6⟩, rules := [{ kind := .duty, who := "system", what := "have taken full complement of subpart L compliance samples", refs := [⟨UsLaw.Cfr.T40.«s141.131», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.132», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.603», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.604», "", none⟩], quote := "taken the full complement of routine TTHM" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.600», "d/2", some 7⟩, rules := [{ kind := .duty, who := "system not having taken required samples", what := "conduct standard monitoring or system specific study", refs := [⟨UsLaw.Cfr.T40.«s141.601», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.602», "", none⟩], quote := "conduct standard monitoring that meets the requirements in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.600», "e", some 8⟩, rules := [{ kind := .duty, who := "system", what := "use only analytical methods in § 141.131 or approved by EPA", refs := [⟨UsLaw.Cfr.T40.«s141.131», "", none⟩], quote := "use only the analytical methods specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.600», "f", some 9⟩, rules := [{ kind := .prohibition, who := "EPA and State", what := "must not use IDSE results to determine compliance with MCLs", refs := [⟨UsLaw.Cfr.T40.«s141.64», "", none⟩], quote := "IDSE results will not be used for" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s141_601 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.601», "a", some 0⟩, rules := [{ kind := .duty, who := "public water system", what := "prepare and submit standard monitoring plan to State", refs := [⟨UsLaw.Cfr.T40.«s141.600», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.601», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.601», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.601», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.601», "a/4", some 4⟩], quote := "prepare and submit your standard monitoring" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.601», "a/1", some 1⟩, rules := [{ kind := .duty, who := "public water system", what := "include distribution schematic with projected monitoring dates", refs := [⟨UsLaw.Cfr.T40.«s141.601», "a", some 0⟩], quote := "include a schematic of your distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.601», "a/2", some 2⟩, rules := [{ kind := .duty, who := "public water system", what := "include monitoring location selection justification and data summary", refs := [⟨UsLaw.Cfr.T40.«s141.601», "a", some 0⟩], quote := "include justification of standard monitoring" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.601», "a/3", some 3⟩, rules := [{ kind := .duty, who := "public water system", what := "specify population served and system type", refs := [⟨UsLaw.Cfr.T40.«s141.601», "a", some 0⟩], quote := "specify the population served and system" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.601», "a/4", some 4⟩, rules := [{ kind := .duty, who := "public water system", what := "retain standard monitoring plan copy for required IDSE retention", refs := [⟨UsLaw.Cfr.T40.«s141.601», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.601», "c/4", some 14⟩], quote := "retain a complete copy of your" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.601», "b/1", some 6⟩, rules := [{ kind := .duty, who := "public water system", what := "monitor and collect dual sample sets per table", refs := [⟨UsLaw.Cfr.T40.«s141.601», "b/2", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.601», "b/3", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.601», "b/4", some 9⟩], quote := "monitor as indicated in the table" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.601», "b/2", some 7⟩, rules := [{ kind := .duty, who := "public water system", what := "sample at locations other than existing subpart L locations", refs := [⟨UsLaw.Cfr.T40.«s141.601», "b/1", some 6⟩], quote := "take samples at locations other than" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.601», "b/3", some 8⟩, rules := [{ kind := .duty, who := "public water system", what := "replace or select entry point monitoring locations as prescribed", refs := [⟨UsLaw.Cfr.T40.«s141.601», "b/1", some 6⟩], quote := "excess entry point samples must be replaced" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.601», "b/4", some 9⟩, rules := [{ kind := .prohibition, who := "public water system", what := "reduce monitoring under § 141.29 or § 142.16(m)", refs := [⟨UsLaw.Cfr.T40.«s141.29», "", none⟩, ⟨UsLaw.Cfr.T40.«s142.16», "m", some 143⟩], quote := "monitoring under this paragraph (b) may" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.601», "c", some 10⟩, rules := [{ kind := .duty, who := "public water system", what := "submit IDSE report to State containing required elements", refs := [⟨UsLaw.Cfr.T40.«s141.600», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.601», "c/1", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.601», "c/2", some 12⟩, ⟨UsLaw.Cfr.T40.«s141.601», "c/3", some 13⟩, ⟨UsLaw.Cfr.T40.«s141.601», "c/4", some 14⟩], quote := "submit your IDSE report to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.601», "c/1", some 11⟩, rules := [{ kind := .duty, who := "public water system", what := "include subpart L and standard monitoring results and LRAAs", refs := [⟨UsLaw.Cfr.T40.«s141.601», "c", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.601», "a", some 0⟩], quote := "include all TTHM and HAA5 analytical" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.601», "c/2", some 12⟩, rules := [{ kind := .duty, who := "public water system", what := "include explanation of deviations from standard monitoring plan", refs := [⟨UsLaw.Cfr.T40.«s141.601», "c", some 10⟩], quote := "include an explanation of any deviations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.601», "c/3", some 13⟩, rules := [{ kind := .duty, who := "public water system", what := "recommend and justify subpart V compliance monitoring locations", refs := [⟨UsLaw.Cfr.T40.«s141.601», "c", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.605», "", none⟩], quote := "recommend and justify subpart V compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.601», "c/4", some 14⟩, rules := [{ kind := .duty, who := "public water system", what := "retain IDSE report and State notifications for 10 years", amt := "10 years", refs := [⟨UsLaw.Cfr.T40.«s141.601», "c", some 10⟩], quote := "retain a complete copy of your IDSE" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s141_602 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.602»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a", some 0⟩, rules := [{ kind := .duty, who := "public water system", what := "prepare and submit system specific study plan to State", refs := [⟨UsLaw.Cfr.T40.«s141.600», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/2", some 12⟩], quote := "prepare and submit your system specific" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/1", some 1⟩, rules := [{ kind := .permission, who := "public water system", what := "comply by submitting qualifying existing monitoring results", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/1/i/A", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/1/ii", some 5⟩], quote := "comply by submitting monitoring results collected" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/1/i/A", some 3⟩, rules := [{ kind := .duty, who := "public water system", what := "analyze samples under § 141.131 collected within five years", amt := "5 years", refs := [⟨UsLaw.Cfr.T40.«s141.131», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/1", some 1⟩], quote := "samples collected and analyzed in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/1/i/B", some 4⟩, rules := [{ kind := .duty, who := "public water system", what := "sample locations and frequency meeting specified minimum requirements", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/1", some 1⟩], quote := "monitoring locations and frequency must meet" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/1/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/1/ii/A", some 6⟩, rules := [{ kind := .duty, who := "public water system", what := "report previously collected results and certify completeness", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/1/ii", some 5⟩], quote := "report previously collected monitoring results and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/1/ii/B", some 7⟩, rules := [{ kind := .duty, who := "public water system", what := "certify samples representative and treatment and system unchanged", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/1/ii", some 5⟩], quote := "certify that the samples were representative" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/1/ii/C", some 8⟩, rules := [{ kind := .duty, who := "public water system", what := "include distribution system schematic indicating study monitoring", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/1/ii", some 5⟩], quote := "include a schematic of your distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/1/ii/D", some 9⟩, rules := [{ kind := .duty, who := "public water system", what := "specify population served and system type", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/1/ii", some 5⟩], quote := "specify the population served and system" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/1/ii/E", some 10⟩, rules := [{ kind := .duty, who := "public water system", what := "retain study plan copy for required IDSE retention", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/1/ii", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.602», "b/7", some 38⟩], quote := "retain a complete copy of your system" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/1/ii/F", some 11⟩, rules := [{ kind := .duty, who := "public water system", what := "conduct additional monitoring or conduct standard monitoring", cond := ["State rejects some previously collected data"], refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.601», "", none⟩], quote := "conduct additional monitoring to replace rejected" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/2", some 12⟩, rules := [{ kind := .permission, who := "public water system", what := "comply through extended period simulation hydraulic model", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/2/i/A", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/2/i/B", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/9", some 22⟩], quote := "comply through analysis of an extended" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/2/i/A", some 14⟩, rules := [{ kind := .duty, who := "public water system", what := "simulate 24 hour variation and repeating residence pattern", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/2", some 12⟩], quote := "simulate 24 hour variation in demand" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/2/i/B", some 15⟩, rules := [{ kind := .duty, who := "public water system", what := "represent criteria listed in (a)(2)(i)(B)(1) through (9) and calibrate", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/3", some 16⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/4", some 17⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/5", some 18⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/6", some 19⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/7", some 20⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/8", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/9", some 22⟩], quote := "represent the criteria listed in paragraphs" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/3", some 16⟩, rules := [{ kind := .duty, who := "public water system", what := "represent all pressure zones in hydraulic model", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/2/i/B", some 15⟩], quote := "All pressure zones;" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/4", some 17⟩, rules := [{ kind := .duty, who := "public water system", what := "represent all 12-inch and larger pipes in model", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/2/i/B", some 15⟩], quote := "All 12-inch diameter and larger" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/5", some 18⟩, rules := [{ kind := .duty, who := "public water system", what := "represent specified 8-inch and larger pipes in model", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/2/i/B", some 15⟩], quote := "All 8-inch and larger pipes" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/6", some 19⟩, rules := [{ kind := .duty, who := "public water system", what := "represent specified 6-inch and larger pipes in model", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/2/i/B", some 15⟩], quote := "All 6-inch and larger pipes" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/7", some 20⟩, rules := [{ kind := .duty, who := "public water system", what := "represent all storage facilities with standard operations", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/2/i/B", some 15⟩], quote := "All storage facilities with standard operations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/8", some 21⟩, rules := [{ kind := .duty, who := "public water system", what := "represent all active pump stations with controls", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/2/i/B", some 15⟩], quote := "All active pump stations with controls" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/9", some 22⟩, rules := [{ kind := .duty, who := "public water system", what := "represent active control valves and calibrate model within 12 months", amt := "12 months", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/2/i/B", some 15⟩], quote := "All active control valves." },
+        { kind := .duty, who := "public water system", what := "include modeling information required in (a)(2)(ii) in plan", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/9/A", some 23⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/9/B", some 24⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/9/C", some 25⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/9/D", some 26⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/9/E", some 27⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/9/F", some 28⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/9/G", some 29⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/9/H", some 30⟩], quote := "plan must include the information in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/9/A", some 23⟩, rules := [{ kind := .duty, who := "public water system", what := "include data demonstrating model meets (a)(2)(i)(B) criteria", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/2/i/B", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/9", some 22⟩], quote := "data demonstrating that the model meets" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/9/B", some 24⟩, rules := [{ kind := .duty, who := "public water system", what := "describe calibration activities and include predicted versus measured graphs", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/9", some 22⟩], quote := "description of all calibration activities undertaken," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/9/C", some 25⟩, rules := [{ kind := .duty, who := "public water system", what := "include model output showing preliminary 24 hour residence predictions", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/9", some 22⟩], quote := "Model output showing preliminary 24 hour" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/9/D", some 26⟩, rules := [{ kind := .duty, who := "public water system", what := "include planned timing and number of dual samples", refs := [⟨UsLaw.Cfr.T40.«s141.601», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/9", some 22⟩], quote := "Timing and number of samples representative" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/9/E", some 27⟩, rules := [{ kind := .duty, who := "public water system", what := "describe how requirements will be completed within 12 months", amt := "12 months", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/9", some 22⟩], quote := "Description of how all requirements will" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/9/F", some 28⟩, rules := [{ kind := .duty, who := "public water system", what := "include schematic showing entry points, sources, storage, and monitoring", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/9", some 22⟩], quote := "Schematic of your distribution system (including" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/9/G", some 29⟩, rules := [{ kind := .duty, who := "public water system", what := "include population served and system type", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/9", some 22⟩], quote := "Population served and system type (subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "a/9/H", some 30⟩, rules := [{ kind := .duty, who := "public water system", what := "retain study plan, correct model deficiencies, and submit IDSE", refs := [⟨UsLaw.Cfr.T40.«s141.602», "b/7", some 38⟩, ⟨UsLaw.Cfr.T40.«s141.601», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.600», "c", some 2⟩], quote := "retain a complete copy of your system" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "b/1", some 32⟩, rules := [{ kind := .duty, who := "public water system", what := "include subpart L and study monitoring results in IDSE", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/9/H", some 30⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a", some 0⟩], quote := "include all TTHM and HAA5 analytical" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "b/2", some 33⟩, rules := [{ kind := .duty, who := "public water system", what := "include final modeling information and 24-hour residence time graphs", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/9/H", some 30⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/2", some 12⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a/9", some 22⟩], quote := "include final information for the elements" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "b/3", some 34⟩, rules := [{ kind := .duty, who := "public water system", what := "recommend and justify subpart V compliance monitoring locations", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/9/H", some 30⟩, ⟨UsLaw.Cfr.T40.«s141.605», "", none⟩], quote := "recommend and justify subpart V compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "b/4", some 35⟩, rules := [{ kind := .duty, who := "public water system", what := "include explanation of deviations from approved study plan", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/9/H", some 30⟩], quote := "include an explanation of any deviations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "b/5", some 36⟩, rules := [{ kind := .duty, who := "public water system", what := "include basis and justification for subpart V monitoring locations", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/9/H", some 30⟩], quote := "include the basis (analytical and modeling" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "b/6", some 37⟩, rules := [{ kind := .permission, who := "public water system", what := "submit IDSE report in lieu of study plan", refs := [⟨UsLaw.Cfr.T40.«s141.600», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.602», "a", some 0⟩], quote := "submit your IDSE report in lieu" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.602», "b/7", some 38⟩, rules := [{ kind := .duty, who := "public water system", what := "retain IDSE report and State notifications for 10 years", amt := "10 years", refs := [⟨UsLaw.Cfr.T40.«s141.602», "a/9/H", some 30⟩], quote := "retain a complete copy of your IDSE" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s141_603 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.603»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.603», "a", some 0⟩, rules := [{ kind := .effect, who := "public water system", what := "eligible for 40/30 certification", when := "eight consecutive calendar quarters", amt := "0.040 mg/L TTHM, 0.030 mg/L HAA5", quote := "eligible for 40/30 certification if" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.603», "b/1", some 2⟩, rules := [{ kind := .duty, who := "public water system", what := "certify every sample met limits and no monitoring violations", refs := [⟨UsLaw.Cfr.T40.«s141.603», "a", some 0⟩], quote := "certify to your State that every" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.603», "b/2", some 3⟩, rules := [{ kind := .power, who := "State", what := "require compliance monitoring results, schematics, or subpart V locations", refs := [⟨UsLaw.Cfr.T40.«s141.601», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.602», "", none⟩], quote := "require you to submit compliance monitoring" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.603», "b/3", some 4⟩, rules := [{ kind := .power, who := "State", what := "require standard monitoring or system specific study", refs := [⟨UsLaw.Cfr.T40.«s141.603», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.601», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.602», "", none⟩], quote := "require standard monitoring under § 141.601" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.603», "b/4", some 5⟩, rules := [{ kind := .duty, who := "public water system", what := "retain certification and supporting data for 10 years", amt := "10 years", refs := [⟨UsLaw.Cfr.T40.«s141.603», "b/1", some 2⟩], quote := "retain a complete copy of your certification" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s141_604 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.604»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.604», "a", some 0⟩, rules := [{ kind := .exemption, who := "public water system", what := "exempt from subpart unless State notifies system to comply", cond := ["serves fewer than 500 people", "has taken subpart L samples"], exc := ["State notifies system to monitor"], refs := [⟨UsLaw.Cfr.T40.«s141.601», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.602», "", none⟩], quote := "not required to comply with this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.604», "b", some 1⟩, rules := [{ kind := .duty, who := "public water system", what := "conduct standard monitoring or system specific study", cond := ["not taken subpart L samples", "State notifies system"], refs := [⟨UsLaw.Cfr.T40.«s141.601», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.602», "", none⟩], quote := "conduct standard monitoring under § 141.601" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s141_605 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.605»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.605», "a", some 0⟩, rules := [{ kind := .duty, who := "public water system", what := "include subpart V monitoring locations and timing recommendations", refs := [⟨UsLaw.Cfr.T40.«s141.605», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.605», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.605», "d", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.605», "e", some 12⟩], quote := "include your recommendations and justification for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.605», "b", some 1⟩, rules := [{ kind := .duty, who := "public water system", what := "select specified number of monitoring locations per table", exc := ["State requires different or additional locations"], refs := [⟨UsLaw.Cfr.T40.«s141.605», "a", some 0⟩], quote := "select the number of monitoring locations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.605», "c", some 2⟩, rules := [{ kind := .duty, who := "public water system", what := "recommend subpart V monitoring locations following eight-step protocol", refs := [⟨UsLaw.Cfr.T40.«s141.605», "c/1", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.605», "c/2", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.605», "c/3", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.605», "c/4", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.605», "c/5", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.605», "c/6", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.605», "c/7", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.605», "c/8", some 10⟩], quote := "recommend subpart V compliance monitoring locations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.605», "c/1", some 3⟩, rules := [{ kind := .duty, who := "public water system", what := "select location with highest unselected TTHM LRAA", refs := [⟨UsLaw.Cfr.T40.«s141.605», "c", some 2⟩], quote := "highest TTHM LRAA not previously selected" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.605», "c/2", some 4⟩, rules := [{ kind := .duty, who := "public water system", what := "select location with highest unselected HAA5 LRAA", refs := [⟨UsLaw.Cfr.T40.«s141.605», "c", some 2⟩], quote := "highest HAA5 LRAA not previously selected" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.605», "c/3", some 5⟩, rules := [{ kind := .duty, who := "public water system", what := "select existing subpart L residence time location with highest HAA5", refs := [⟨UsLaw.Cfr.T40.«s141.605», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.605», "c/4", some 6⟩, rules := [{ kind := .duty, who := "public water system", what := "select location with highest unselected TTHM LRAA", refs := [⟨UsLaw.Cfr.T40.«s141.605», "c", some 2⟩], quote := "highest TTHM LRAA not previously selected" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.605», "c/5", some 7⟩, rules := [{ kind := .duty, who := "public water system", what := "select location with highest unselected TTHM LRAA", refs := [⟨UsLaw.Cfr.T40.«s141.605», "c", some 2⟩], quote := "highest TTHM LRAA not previously selected" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.605», "c/6", some 8⟩, rules := [{ kind := .duty, who := "public water system", what := "select location with highest unselected HAA5 LRAA", refs := [⟨UsLaw.Cfr.T40.«s141.605», "c", some 2⟩], quote := "highest HAA5 LRAA not previously selected" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.605», "c/7", some 9⟩, rules := [{ kind := .duty, who := "public water system", what := "select existing subpart L residence time location with highest TTHM", refs := [⟨UsLaw.Cfr.T40.«s141.605», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.605», "c/8", some 10⟩, rules := [{ kind := .duty, who := "public water system", what := "select location with highest unselected HAA5 LRAA", refs := [⟨UsLaw.Cfr.T40.«s141.605», "c", some 2⟩], quote := "highest HAA5 LRAA not previously selected" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.605», "d", some 11⟩, rules := [{ kind := .permission, who := "public water system", what := "recommend alternate monitoring locations with rationale", refs := [⟨UsLaw.Cfr.T40.«s141.605», "c", some 2⟩], quote := "recommend locations other than those specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.605», "e", some 12⟩, rules := [{ kind := .duty, who := "public water system", what := "schedule monitoring during peak historical month and set frequency", amt := "90 days", refs := [⟨UsLaw.Cfr.T40.«s141.605», "a", some 0⟩], quote := "schedule must include subpart V monitoring" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s141_61 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.61», "a", some 0⟩, rules := [{ kind := .effect, who := "volatile organic contaminants", what := "have indicated MCLs", scope := "community and non-transient, non-community water systems", quote := "following maximum contaminant levels for volatile" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.61», "b", some 1⟩, rules := [{ kind := .effect, who := "Administrator", what := "identifies BAT for organic contaminants", refs := [⟨UsLaw.Cfr.T40.«s141.61», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.61», "c", some 2⟩], quote := "identifies as indicated in table 2" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.61», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.61», "c/1", some 3⟩, rules := [{ kind := .effect, who := "synthetic organic contaminants except PFAS", what := "have indicated MCLs", scope := "community and non-transient, non-community water systems", quote := "MCLs for Synthetic Organic Contaminants" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.61», "c/2", some 4⟩, rules := [{ kind := .effect, who := "PFAS contaminants", what := "have indicated MCLs and HBWCs", scope := "community and non-transient, non-community water systems", quote := "MCLs and HBWCs for PFAS" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.61», "d", some 5⟩, rules := [{ kind := .effect, who := "Administrator", what := "identifies BAT for regulated PFAS", refs := [⟨UsLaw.Cfr.T40.«s141.61», "c", some 2⟩], quote := "identifies in table 3 to this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.61», "e", some 6⟩, rules := [{ kind := .effect, who := "Administrator", what := "identifies small system compliance technologies for PFAS", refs := [⟨UsLaw.Cfr.T40.«s141.61», "c", some 2⟩], quote := "identifies in table 4 to this" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s420_42 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.42»,
+noncomputable def c_s141_62 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.62»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.42», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart D", what := "achieve specified BPT effluent limitations", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations representing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.42», "a", some 0⟩, rules := [{ kind := .prohibition, who := "semi-wet electric arc furnace point source", what := "discharge process wastewater pollutants to navigable waters", quote := "No discharge of process wastewater pollutants to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.42», "b", some 1⟩, rules := [{ kind := .duty, who := "wet-suppressed combustion BOF point source", what := "achieve specified BPT effluent limitations for TSS and pH", quote := "Basic oxygen furnace steelmaking—wet-suppressed combustion." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.42», "c", some 2⟩, rules := [{ kind := .duty, who := "wet BOF open combustion or EAF source", what := "achieve specified BPT effluent limitations for TSS and pH", quote := "Basic oxygen furnace steelmaking—wet open combustion;" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.42», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "semi-wet basic oxygen furnace point source", what := "discharge process wastewater pollutants to navigable waters", quote := "No discharge of process wastewater pollutants to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.42», "d/2", some 5⟩, rules := [{ kind := .power, who := "permitting authority", what := "establish alternative limitations on best professional judgment basis", cond := ["safety considerations prevent attainment"], refs := [⟨UsLaw.Cfr.T40.«s420.42», "d/1", some 4⟩], quote := "permitting authority may establish alternative limitations" }] }],
-    worded := [none, some 0, some 1, some 2, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T40.«s141.62», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.62», "b", some 1⟩, rules := [{ kind := .effect, who := "specified inorganic contaminants", what := "have indicated MCLs", quote := "maximum contaminant levels for inorganic contaminants" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.62», "c", some 2⟩, rules := [{ kind := .effect, who := "Administrator", what := "identifies BAT for inorganic contaminants except fluoride", refs := [⟨UsLaw.Cfr.T40.«s141.62», "b", some 1⟩], quote := "identifies the following as the best" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.62», "d", some 3⟩, rules := [{ kind := .effect, who := "Administrator", what := "identifies small system compliance technologies for arsenic", refs := [⟨UsLaw.Cfr.T40.«s141.62», "b", some 1⟩], quote := "identifies in the following table the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s420_43 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.43»,
+noncomputable def c_s141_620 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.620»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.43», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart D", what := "achieve specified BAT effluent limitations", exc := ["/us/cfr/t40/s125.30, /us/cfr/t40/s125.31, /us/cfr/t40/s125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations representing" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.43», "a", some 0⟩, rules := [{ kind := .prohibition, who := "semi-wet electric arc furnace point source", what := "discharge process wastewater pollutants to navigable waters", quote := "No discharge of process wastewater pollutants to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.43», "b", some 1⟩, rules := [{ kind := .duty, who := "wet-suppressed combustion BOF point source", what := "achieve specified BAT limitations for lead and zinc", quote := "Basic oxygen furnace steelmaking—wet-suppressed combustion." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.43», "c", some 2⟩, rules := [{ kind := .duty, who := "wet BOF open combustion or EAF source", what := "achieve specified BAT limitations for lead and zinc", quote := "Basic oxygen furnace steelmaking—wet open combustion;" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.43», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "semi-wet basic oxygen furnace point source", what := "discharge process wastewater pollutants to navigable waters", quote := "No discharge of process wastewater pollutants to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.43», "d/2", some 5⟩, rules := [{ kind := .power, who := "permitting authority", what := "establish alternative limitations on best professional judgment basis", cond := ["safety considerations prevent attainment"], refs := [⟨UsLaw.Cfr.T40.«s420.43», "d/1", some 4⟩], quote := "permitting authority may establish alternative limitations" }] }],
-    worded := [none, some 0, some 1, some 2, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T40.«s141.620», "a", some 0⟩, rules := [{ kind := .purpose, who := "EPA", what := "establish monitoring and requirements for TTHM and HAA5 compliance", quote := "The regulations in this subpart establish" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.620», "b", some 1⟩, rules := [{ kind := .effect, who := "community or nontransient noncommunity water system", what := "system is subject to subpart V requirements", cond := ["uses or delivers water treated with disinfectant", "disinfectant is not ultraviolet light"], refs := [⟨UsLaw.Cfr.T40.«s141.620», "b", some 1⟩], quote := "You are subject to these requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.620», "c", some 2⟩, rules := [{ kind := .duty, who := "public water system", what := "comply with subpart V requirements on specified schedule", refs := [⟨UsLaw.Cfr.T40.«s141.621», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.701», "a/4", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.701», "a/6", some 12⟩], quote := "You must comply with the requirements" },
+        { kind := .power, who := "State", what := "grant up to additional 24 months for MCL compliance", cond := ["capital improvements required to comply with MCL"], amt := "24 months", quote := "The State may grant up to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.620», "c/i", some 3⟩, rules := [{ kind := .duty, who := "public water system", what := "begin quarterly monitoring in first full calendar quarter", cond := ["required to conduct quarterly monitoring"], quote := "you must begin monitoring in the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.620», "c/ii", some 4⟩, rules := [{ kind := .duty, who := "public water system", what := "begin monitoring in recommended month within 12 months", cond := ["required to monitor less than quarterly"], when := "within 12 months after compliance date", refs := [⟨UsLaw.Cfr.T40.«s141.601», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.602», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.622», "", none⟩], quote := "you must begin monitoring in the calendar" },
+        { kind := .duty, who := "public water system", what := "make compliance calculations at end of quarters", cond := ["required to conduct quarterly monitoring"], quote := "you must make compliance calculations at the" },
+        { kind := .duty, who := "public water system", what := "make compliance calculations beginning with first compliance sample", cond := ["required to monitor less than quarterly"], quote := "you must make compliance calculations beginning" },
+        { kind := .power, who := "State", what := "determine combined distribution system excludes certain systems", quote := "the State may determine that the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.620», "d", some 5⟩, rules := [{ kind := .duty, who := "public water system", what := "calculate LRAAs and determine each does not exceed MCL", cond := ["required to monitor quarterly"], quote := "you must calculate LRAAs for TTHM" },
+        { kind := .duty, who := "public water system", what := "average available data from most recent four quarters", cond := ["failed to complete four consecutive monitoring quarters"], quote := "you must calculate compliance with the MCL" },
+        { kind := .duty, who := "public water system", what := "average samples taken in quarter at monitoring location", cond := ["taking more than one sample per quarter"], quote := "you must average all samples taken" },
+        { kind := .duty, who := "public water system", what := "determine each sample taken is less than MCL", cond := ["required to monitor yearly or less frequently"], refs := [⟨UsLaw.Cfr.T40.«s141.625», "", none⟩], quote := "you must determine that each sample taken" },
+        { kind := .effect, who := "sample result", what := "sample result is considered LRAA for location", cond := ["no sample exceeds the MCL", "required to monitor yearly or less frequently"], quote := "the sample result for each monitoring location" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.620», "e", some 8⟩, rules := [{ kind := .penalty, who := "public water system", what := "violation of monitoring requirements for each quarterly failure", cond := ["system fails to monitor"], quote := "You are in violation of the monitoring" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 8] }
 
-noncomputable def c_s420_44 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.44»,
+noncomputable def c_s141_621 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.621»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.44», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.44», "a", some 0⟩, rules := [{ kind := .prohibition, who := "new source semi-wet steelmaking operations", what := "not discharge process wastewater pollutants to navigable waters", quote := "No discharge of process wastewater" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.44», "b", some 1⟩, rules := [{ kind := .duty, who := "new source wet-suppressed combustion BOF operations", what := "meet specified daily and 30-day TSS, Lead, Zinc, pH standards", quote := "Subpart D Pollutant or pollutant" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.44», "c", some 2⟩, rules := [{ kind := .duty, who := "new source wet open combustion BOF and wet EAF operations", what := "meet specified daily and 30-day TSS, Lead, Zinc, pH standards", quote := "Subpart D Pollutant or pollutant" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T40.«s141.621», "a/1", some 1⟩, rules := [{ kind := .duty, who := "public water system", what := "begin monitoring at IDSE recommended locations and months", cond := ["submitted an IDSE report"], exc := ["State requires other or additional locations"], refs := [⟨UsLaw.Cfr.T40.«s141.605», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.620», "c", some 2⟩], quote := "you must begin monitoring at the locations" },
+        { kind := .duty, who := "public water system", what := "monitor at locations and dates in updated plan", cond := ["submitted 40/30 certification, waived, or small NTNCWS"], refs := [⟨UsLaw.Cfr.T40.«s141.132», "f", some 39⟩, ⟨UsLaw.Cfr.T40.«s141.603», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.604», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.622», "", none⟩], quote := "you must monitor at the location(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.621», "a/2", some 2⟩, rules := [{ kind := .duty, who := "public water system", what := "monitor at no fewer than specified locations and frequency", quote := "You must monitor at no fewer than" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.621», "a/3", some 3⟩, rules := [{ kind := .duty, who := "undisinfected system", what := "consult with State and develop plan with locations", cond := ["begins disinfectant other than UV after subpart U"], refs := [⟨UsLaw.Cfr.T40.«s141.622», "", none⟩], quote := "you must consult with the State to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.621», "b", some 4⟩, rules := [{ kind := .duty, who := "public water system", what := "use approved method listed in § 141.131 for analyses", refs := [⟨UsLaw.Cfr.T40.«s141.131», "", none⟩], quote := "You must use an approved method listed" },
+        { kind := .duty, who := "public water system", what := "ensure analyses are conducted by certified laboratories", refs := [⟨UsLaw.Cfr.T40.«s141.131», "", none⟩], quote := "Analyses must be conducted by laboratories that" }] }],
+    worded := [some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s420_45 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.45»,
+noncomputable def c_s141_622 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.622»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.45», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.45», "a", some 0⟩, rules := [{ kind := .prohibition, who := "existing semi-wet EAF steelmaking operations", what := "not discharge process wastewater pollutants to navigable waters", exc := ["40 CFR 403.7 or 403.13 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "No discharge of process wastewater" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.45», "b", some 1⟩, rules := [{ kind := .duty, who := "existing wet-suppressed combustion BOF operations", what := "meet specified daily and 30-day Lead and Zinc standards", exc := ["40 CFR 403.7 or 403.13 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "Subpart D Pollutant or pollutant" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.45», "c", some 2⟩, rules := [{ kind := .duty, who := "existing wet open combustion BOF and wet EAF operations", what := "meet specified daily and 30-day Lead and Zinc standards", exc := ["40 CFR 403.7 or 403.13 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "Subpart D Pollutant or pollutant" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.45», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "existing semi-wet BOF steelmaking operations", what := "not discharge process wastewater pollutants to navigable waters", exc := ["40 CFR 403.7 or 403.13 applies", "alternative limitations established"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩, ⟨UsLaw.Cfr.T40.«s420.45», "d/2", some 5⟩], quote := "No discharge of process wastewater" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.45», "d/2", some 5⟩, rules := [{ kind := .power, who := "pretreatment control authority", what := "establish alternative limitations on best professional judgment basis", cond := ["permittee demonstrates safety considerations prevent attainment"], quote := "establish alternative limitations on a best" }] }],
-    worded := [none, some 0, some 1, some 2, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T40.«s141.622», "a/1", some 1⟩, rules := [{ kind := .duty, who := "public water system", what := "develop and implement monitoring plan complete before initial monitoring", refs := [⟨UsLaw.Cfr.T40.«s141.622», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.622», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.622», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.622», "a/1/iv", some 5⟩], quote := "You must develop and implement a monitoring" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.622», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.622», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.622», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.622», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.622», "a/2", some 6⟩, rules := [{ kind := .duty, who := "public water system", what := "identify additional compliance monitoring locations by alternating high levels", cond := ["no IDSE required and insufficient subpart L locations"], refs := [⟨UsLaw.Cfr.T40.«s141.601», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.602», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.605», "b", some 1⟩], quote := "you must identify additional locations by alternating" },
+        { kind := .duty, who := "public water system", what := "provide rationale for identifying high TTHM or HAA5 locations", cond := ["identifying additional locations under paragraph (a)(2)"], quote := "You must also provide the rationale for" },
+        { kind := .duty, who := "public water system", what := "identify compliance monitoring locations by alternating high levels", cond := ["more subpart L locations than required"], refs := [⟨UsLaw.Cfr.T40.«s141.605», "b", some 1⟩], quote := "you must identify which locations you will" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.622», "b", some 7⟩, rules := [{ kind := .duty, who := "subpart H system", what := "submit copy of monitoring plan to State", cond := ["serving >3,300 people"], exc := ["IDSE report contains all required information"], when := "prior to initial monitoring date", refs := [⟨UsLaw.Cfr.T40.«s141.622», "", none⟩], quote := "you must submit a copy of your" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.622», "c", some 8⟩, rules := [{ kind := .permission, who := "public water system", what := "revise monitoring plan after State consultation", quote := "You may revise your monitoring plan to" },
+        { kind := .duty, who := "public water system", what := "replace lowest LRAA locations with expected high level locations", cond := ["changing monitoring locations"], quote := "you must replace existing compliance monitoring locations" },
+        { kind := .power, who := "State", what := "require modifications in monitoring plan", quote := "The State may also require modifications in" },
+        { kind := .duty, who := "subpart H system", what := "submit copy of modified monitoring plan to State", cond := ["serving >3,300 people"], when := "prior to compliance date for revised plan", quote := "you must submit a copy of your modified" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s420_46 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.46»,
+noncomputable def c_s141_623 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.623»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.46», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.46», "a", some 0⟩, rules := [{ kind := .prohibition, who := "new source semi-wet BOF and semi-wet EAF operations", what := "not discharge process wastewater pollutants to navigable waters", exc := ["40 CFR 403.7 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "No discharge of process wastewater" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.46», "b", some 1⟩, rules := [{ kind := .duty, who := "new source wet-suppressed combustion BOF operations", what := "meet specified daily and 30-day Lead and Zinc standards", exc := ["40 CFR 403.7 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "Subpart D Pollutant or pollutant" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.46», "c", some 2⟩, rules := [{ kind := .duty, who := "new source wet open combustion BOF and wet EAF operations", what := "meet specified daily and 30-day Lead and Zinc standards", exc := ["40 CFR 403.7 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "Subpart D Pollutant or pollutant" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T40.«s141.623», "a", some 0⟩, rules := [{ kind := .permission, who := "public water system", what := "reduce monitoring to specified table levels", cond := ["LRAA ≤0.040 TTHM and ≤0.030 HAA5", "source TOC ≤4.0 mg/L"], amt := "≤0.040 mg/L TTHM; ≤0.030 mg/L HAA5; ≤4.0 mg/L TOC", refs := [⟨UsLaw.Cfr.T40.«s141.132», "b/1/iii", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.132», "d", some 35⟩], quote := "You may reduce monitoring to the level" },
+        { kind := .duty, who := "public water system", what := "use only subpart V or subpart L data", quote := "You may only use data collected under" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.623», "b", some 1⟩, rules := [{ kind := .permission, who := "public water system", what := "remain on reduced monitoring while meeting specified levels", cond := ["TTHM, HAA5, and TOC thresholds maintained"], refs := [⟨UsLaw.Cfr.T40.«s141.132», "b/1/iii", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.132», "d", some 35⟩], quote := "You may remain on reduced monitoring as" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.623», "c", some 2⟩, rules := [{ kind := .duty, who := "public water system", what := "resume routine monitoring or begin increased monitoring", cond := ["monitoring levels or source TOC exceed specified thresholds"], refs := [⟨UsLaw.Cfr.T40.«s141.621», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.625», "", none⟩], quote := "you must resume routine monitoring under §" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.623», "d", some 3⟩, rules := [{ kind := .power, who := "State", what := "return system to routine monitoring at discretion", refs := [⟨UsLaw.Cfr.T40.«s141.621», "", none⟩], quote := "The State may return your system to" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s420_47 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.47»,
+noncomputable def c_s141_624 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.624»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.47», "a", some 0⟩, rules := [{ kind := .prohibition, who := "semi-wet EAF steelmaking operations", what := "not discharge process wastewater pollutants to navigable waters", quote := "No discharge of process wastewater" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.47», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.47», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.47», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "semi-wet BOF steelmaking operations", what := "not discharge process wastewater pollutants to navigable waters", exc := ["alternative limitations established"], refs := [⟨UsLaw.Cfr.T40.«s420.47», "d/2", some 5⟩], quote := "No discharge of process wastewater" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s420.47», "d/2", some 5⟩, rules := [{ kind := .power, who := "permitting authority", what := "establish alternative limitations on best professional judgment basis", cond := ["permittee demonstrates safety considerations prevent attainment"], quote := "establish alternative limitations on a best" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5] }
-
-noncomputable def c_s420_48 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.48»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.48», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to § 420.45(d)", what := "achieve compliance with pretreatment standards", when := "not later than October 17, 2005", refs := [⟨UsLaw.Cfr.T40.«s420.45», "d", some 3⟩], quote := "is required not later than October" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s141.624», "", none⟩, rules := [{ kind := .duty, who := "consecutive system", what := "comply with disinfectant monitoring and compliance requirements", cond := ["delivers water treated with non-UV disinfectant"], when := "beginning April 1, 2009", refs := [⟨UsLaw.Cfr.T40.«s141.131», "c", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.132», "c/1", some 28⟩, ⟨UsLaw.Cfr.T40.«s141.133», "c/1", some 13⟩, ⟨UsLaw.Cfr.T40.«s141.134», "c", some 2⟩], quote := "you must comply with analytical and monitoring" }] }],
     worded := [none] }
 
-noncomputable def c_s420_50 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.50»,
+noncomputable def c_s141_625 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.625»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.50», "", none⟩, rules := [{ kind := .effect, who := "vacuum degassing operations subpart", what := "applies to discharges and POTW introductions from vacuum degassing", quote := "The provisions of this subpart are" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s141.625», "a", some 0⟩, rules := [{ kind := .duty, who := "public water system", what := "increase monitoring to quarterly dual sample sets", cond := ["TTHM >0.080 mg/L or HAA5 >0.060 mg/L"], amt := ">0.080 mg/L TTHM; >0.060 mg/L HAA5", refs := [⟨UsLaw.Cfr.T40.«s141.621», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.623», "", none⟩], quote := "you must increase monitoring to dual sample" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.625», "b", some 1⟩, rules := [{ kind := .penalty, who := "public water system", what := "violation of MCL when LRAA exceeds subpart V MCLs", quote := "You are in violation of the MCL" },
+        { kind := .penalty, who := "public water system", what := "violation of monitoring requirements for failure to monitor", quote := "You are in violation of the monitoring" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.625», "c", some 2⟩, rules := [{ kind := .permission, who := "public water system", what := "return to routine monitoring", cond := ["increased monitoring for 4 quarters", "LRAAs ≤0.060 TTHM, ≤0.045 HAA5"], amt := "≤0.060 mg/L TTHM; ≤0.045 mg/L HAA5", quote := "You may return to routine monitoring once" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s141_626 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.626»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.626», "a", some 0⟩, rules := [{ kind := .effect, who := "operational evaluation level", what := "operational evaluation level exceeded when calculated average exceeds thresholds", amt := ">0.080 mg/L TTHM; >0.060 mg/L HAA5", quote := "You have exceeded the operational evaluation level" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.626», "b/1", some 2⟩, rules := [{ kind := .duty, who := "public water system", what := "conduct operational evaluation and submit written report", cond := ["operational evaluation level exceeded"], when := "within 90 days after analytical notification", quote := "you must conduct an operational evaluation and" },
+        { kind := .duty, who := "public water system", what := "make written report available to public upon request", quote := "The written report must be made available" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.626», "b/2", some 3⟩, rules := [{ kind := .duty, who := "public water system", what := "include required treatment and distribution practice examinations in report", quote := "Your operational evaluation must include an examination" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.626», "b/2/i", some 4⟩, rules := [{ kind := .permission, who := "public water system", what := "request to limit scope of evaluation", cond := ["able to identify exceedance cause"], quote := "You may request and the State may" },
+        { kind := .power, who := "State", what := "allow system to limit scope of evaluation", quote := "the State may allow you to limit" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.626», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "evaluation scope request", what := "request does not extend 90-day submission schedule", refs := [⟨UsLaw.Cfr.T40.«s141.626», "b/1", some 2⟩], quote := "Your request to limit the scope of" },
+        { kind := .duty, who := "State", what := "approve limited scope of evaluation in writing", quote := "The State must approve this limited scope" },
+        { kind := .duty, who := "public water system", what := "keep written State approval with completed report", quote := "you must keep that approval with the" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s141_627 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.627»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.627», "", none⟩, rules := [{ kind := .permission, who := "public water system", what := "remain on reduced monitoring after compliance dates", cond := ["40/30 certified or waived", "meets reduced criteria", "locations unchanged"], refs := [⟨UsLaw.Cfr.T40.«s141.603», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.604», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.620», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.623», "a", some 0⟩], quote := "You may remain on reduced monitoring after" },
+        { kind := .prohibition, who := "public water system", what := "remain on reduced monitoring after compliance dates", cond := ["monitoring locations differ from subpart L locations"], refs := [⟨UsLaw.Cfr.T40.«s141.620», "c", some 2⟩], quote := "you may not remain on reduced monitoring" }] }],
     worded := [none] }
 
-noncomputable def c_s420_52 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.52»,
+noncomputable def c_s141_628 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.628»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.52», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve specified daily and 30-day TSS and pH limitations", exc := ["40 CFR 125.30 through 125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s141.628», "", none⟩, rules := [{ kind := .duty, who := "public water system", what := "remain on increased monitoring until qualifying for routine return", cond := ["system was on increased monitoring under § 141.132(b)(1)"], refs := [⟨UsLaw.Cfr.T40.«s141.132», "b/1", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.625», "c", some 2⟩], quote := "you must remain on increased monitoring until" },
+        { kind := .duty, who := "public water system", what := "conduct increased monitoring at plan locations beginning compliance date", refs := [⟨UsLaw.Cfr.T40.«s141.620», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.622», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.625», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.625», "c", some 2⟩], quote := "You must conduct increased monitoring under §" }] }],
     worded := [none] }
 
-noncomputable def c_s420_53 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.53»,
+noncomputable def c_s141_629 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.629»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.53», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve specified daily and 30-day Lead and Zinc limitations", exc := ["40 CFR 125.30 through 125.32 applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s141.629», "a/1", some 1⟩, rules := [{ kind := .duty, who := "public water system", what := "report specified quarterly monitoring information to State", when := "within 10 days of end of quarter", refs := [⟨UsLaw.Cfr.T40.«s141.629», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.629», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.629», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.629», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.629», "a/1/v", some 6⟩], quote := "You must report the following information for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.629», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.629», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.629», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.629», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.629», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.629», "a/2", some 7⟩, rules := [{ kind := .duty, who := "subpart H system", what := "report source water TOC information to State", cond := ["seeking to qualify or remain on reduced monitoring"], when := "within 10 days of end of quarter", refs := [⟨UsLaw.Cfr.T40.«s141.629», "a/2/i", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.629», "a/2/ii", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.629», "a/2/iii", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.629», "a/2/iv", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.629», "a/2/v", some 12⟩], quote := "you must report the following source water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.629», "a/2/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.629», "a/2/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.629», "a/2/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.629», "a/2/iv", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.629», "a/2/v", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.629», "a/3", some 13⟩, rules := [{ kind := .power, who := "State", what := "perform calculations and determine compliance in lieu of system", quote := "The State may choose to perform calculations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.629», "b", some 14⟩, rules := [{ kind := .duty, who := "public water system", what := "retain subpart V monitoring plans and results under § 141.33", refs := [⟨UsLaw.Cfr.T40.«s141.33», "", none⟩], quote := "You must retain any subpart V monitoring" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s141_63 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.63»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "a", some 0⟩, rules := [{ kind := .effect, who := "total coliform MCL", what := "is based on presence or absence of total coliforms", when := "until March 31, 2016", quote := "total coliform MCL is based" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "a/1", some 1⟩, rules := [{ kind := .effect, who := "system collecting ≥40 samples per month", what := "complies with total coliform MCL", cond := ["≤5.0 percent monthly samples are total coliform-positive"], when := "until March 31, 2016", refs := [⟨UsLaw.Cfr.T40.«s141.63», "a", some 0⟩], quote := "no more than 5.0 percent of the samples" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "a/2", some 2⟩, rules := [{ kind := .effect, who := "system collecting <40 samples per month", what := "complies with total coliform MCL", cond := ["≤1 monthly sample is total coliform-positive"], when := "until March 31, 2016", refs := [⟨UsLaw.Cfr.T40.«s141.63», "a", some 0⟩], quote := "no more than one sample collected" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "b", some 3⟩, rules := [{ kind := .effect, who := "repeat sample results", what := "constitutes a violation of the MCL for total coliforms", when := "until March 31, 2016", quote := "constitutes a violation of the MCL" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "c", some 4⟩, rules := [{ kind := .effect, who := "system", what := "complies with MCL for E. coli", exc := ["any condition in c/1 through c/4 occurs"], when := "beginning April 1, 2016", refs := [⟨UsLaw.Cfr.T40.«s141.63», "c/1", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.63», "c/2", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.63», "c/3", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.63», "c/4", some 8⟩], quote := "system is in compliance with the MCL" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "c/1", some 5⟩, rules := [{ kind := .effect, who := "repeat sample condition", what := "causes violation of MCL for E. coli", refs := [⟨UsLaw.Cfr.T40.«s141.63», "c", some 4⟩], quote := "E. coli-positive repeat sample following" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "c/2", some 6⟩, rules := [{ kind := .effect, who := "repeat sample condition", what := "causes violation of MCL for E. coli", refs := [⟨UsLaw.Cfr.T40.«s141.63», "c", some 4⟩], quote := "total coliform-positive repeat sample following" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "c/3", some 7⟩, rules := [{ kind := .effect, who := "failure to take repeat samples", what := "causes violation of MCL for E. coli", refs := [⟨UsLaw.Cfr.T40.«s141.63», "c", some 4⟩], quote := "fails to take all required repeat samples" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "c/4", some 8⟩, rules := [{ kind := .effect, who := "failure to test for E. coli", what := "causes violation of MCL for E. coli", refs := [⟨UsLaw.Cfr.T40.«s141.63», "c", some 4⟩], quote := "fails to test for E. coli" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "d", some 9⟩, rules := [{ kind := .duty, who := "public water system", what := "determine compliance with total coliform or E. coli MCL", refs := [⟨UsLaw.Cfr.T40.«s141.63», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.63», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.63», "c", some 4⟩], quote := "public water system must determine compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "e", some 10⟩, rules := [{ kind := .power, who := "Administrator", what := "identifies best available technology for achieving compliance with microbiological MCLs", refs := [⟨UsLaw.Cfr.T40.«s141.63», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.63», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.63», "c", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.63», "e/1", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.63», "e/2", some 12⟩, ⟨UsLaw.Cfr.T40.«s141.63», "e/3", some 13⟩, ⟨UsLaw.Cfr.T40.«s141.63», "e/4", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.63», "e/5", some 15⟩], quote := "Administrator, pursuant to section 1412 of the Act" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "e/1", some 11⟩, rules := [{ kind := .other, who := "BAT", what := "includes protection of wells from fecal contamination", refs := [⟨UsLaw.Cfr.T40.«s141.63», "e", some 10⟩], quote := "Protection of wells from fecal contamination" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "e/2", some 12⟩, rules := [{ kind := .other, who := "BAT", what := "includes maintenance of disinfectant residual throughout distribution system", refs := [⟨UsLaw.Cfr.T40.«s141.63», "e", some 10⟩], quote := "Maintenance of a disinfectant residual" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "e/3", some 13⟩, rules := [{ kind := .other, who := "BAT", what := "includes proper maintenance of distribution system", refs := [⟨UsLaw.Cfr.T40.«s141.63», "e", some 10⟩], quote := "Proper maintenance of the distribution system" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "e/4", some 14⟩, rules := [{ kind := .other, who := "BAT", what := "includes filtration or disinfection of surface or ground water", refs := [⟨UsLaw.Cfr.T40.«s141.63», "e", some 10⟩], quote := "Filtration and/or disinfection of surface water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "e/5", some 15⟩, rules := [{ kind := .other, who := "BAT", what := "includes compliance with EPA-approved State Wellhead Protection Program", refs := [⟨UsLaw.Cfr.T40.«s141.63», "e", some 10⟩], quote := "compliance with the requirements of an EPA-approved" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.63», "f", some 16⟩, rules := [{ kind := .power, who := "Administrator", what := "identifies paragraph (e) technologies as affordable for systems serving ≤10,000", refs := [⟨UsLaw.Cfr.T40.«s141.63», "e", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.63», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.63», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.63», "c", some 4⟩], quote := "identifies the technology, treatment techniques, or other" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s141_64 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.64»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.64», "a", some 0⟩, rules := [{ kind := .effect, who := "bromate and chlorite", what := "MCLs are 0.010 mg/L and 1.0 mg/L respectively", amt := "bromate 0.010 mg/L, chlorite 1.0 mg/L", quote := "maximum contaminant levels (MCLs) for bromate" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.64», "a/1", some 1⟩, rules := [{ kind := .duty, who := "CWSs and NTNCWSs", what := "comply with paragraph (a)", refs := [⟨UsLaw.Cfr.T40.«s141.64», "a", some 0⟩], quote := "must comply with this paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.64», "a/2", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "identifies BAT for achieving compliance with bromate and chlorite MCLs", refs := [⟨UsLaw.Cfr.T40.«s141.64», "a", some 0⟩], quote := "identifies the following as the best technology" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.64», "b", some 3⟩, rules := [{ kind := .duty, who := "CWSs and NTNCWSs", what := "comply with TTHM and HAA5 MCLs under subpart L", amt := "TTHM 0.080 mg/L, HAA5 0.060 mg/L", refs := [⟨UsLaw.Cfr.T40.«s141.620», "c", some 2⟩], quote := "must comply with this paragraph (b)(1)" },
+        { kind := .power, who := "Administrator", what := "identifies BATs for TTHM and HAA5 compliance", amt := "TTHM 0.080 mg/L, HAA5 0.060 mg/L", refs := [⟨UsLaw.Cfr.T40.«s141.620», "c", some 2⟩], quote := "identifies the following as the best technology" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s141_65 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.65»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.65», "a", some 0⟩, rules := [{ kind := .effect, who := "disinfectant residuals", what := "MRDLs are chlorine 4.0, chloramines 4.0, chlorine dioxide 0.8 mg/L", amt := "chlorine 4.0 mg/L, chloramines 4.0 mg/L, chlorine dioxide 0.8 mg/L", quote := "Maximum residual disinfectant levels (MRDLs) are" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.65», "b", some 1⟩, rules := [{ kind := .duty, who := "public water systems", what := "comply with MRDLs", refs := [⟨UsLaw.Cfr.T40.«s141.65», "a", some 0⟩], quote := "must comply with this section beginning" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.65», "c", some 4⟩, rules := [{ kind := .power, who := "Administrator", what := "identifies BAT for achieving compliance with MRDLs", refs := [⟨UsLaw.Cfr.T40.«s141.65», "a", some 0⟩], quote := "Administrator, pursuant to Section 1412 of the Act" }] }],
+    worded := [some 0, some 1, some 4] }
+
+noncomputable def c_s141_66 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.66»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.66», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.66», "b", some 1⟩, rules := [{ kind := .effect, who := "combined radium-226 and radium-228", what := "MCL is 5 pCi/L determined by sum of analyses", amt := "5 pCi/L", quote := "maximum contaminant level for combined radium-226" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.66», "c", some 2⟩, rules := [{ kind := .effect, who := "gross alpha particle activity", what := "MCL is 15 pCi/L", amt := "15 pCi/L", quote := "maximum contaminant level for gross alpha" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.66», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "community water systems", what := "average annual concentration must not exceed 4 mrem/year", amt := "4 mrem/year", quote := "must not produce an annual dose equivalent" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.66», "d/2", some 5⟩, rules := [{ kind := .procedure, who := "community water systems", what := "calculate man-made radionuclide concentrations causing 4 mrem dose equivalents", amt := "4 mrem/year", refs := [⟨UsLaw.Cfr.T40.«s141.66», "d/1", some 4⟩], quote := "concentration of man-made radionuclides causing 4 mrem" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.66», "e", some 6⟩, rules := [{ kind := .effect, who := "uranium", what := "MCL is 30 µg/L", amt := "30 µg/L", quote := "maximum contaminant level for uranium is 30" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.66», "f/1", some 8⟩, rules := [{ kind := .duty, who := "community water systems", what := "comply with radionuclide MCLs and reporting requirements", refs := [⟨UsLaw.Cfr.T40.«s141.66», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.66», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.66», "d/1", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.66», "d/2", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.66», "e", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.25», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.26», "", none⟩], quote := "Community water systems must comply with the MCLs" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.66», "f/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.66», "g", some 10⟩, rules := [{ kind := .power, who := "Administrator", what := "identifies BATs for achieving compliance with radionuclide MCLs", refs := [⟨UsLaw.Cfr.T40.«s141.66», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.66», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.66», "d/1", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.66», "e", some 6⟩], quote := "Administrator, pursuant to section 1412 of the Act" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.66», "h", some 11⟩, rules := [{ kind := .other, who := "small systems compliance technologies", what := "lists compliance technologies and limitations for radionuclides", refs := [⟨UsLaw.Cfr.T40.«s141.66», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.66», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.66», "d/1", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.66», "e", some 6⟩], quote := "List of Small Systems Compliance Technologies" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s141_70 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.70», "a", some 0⟩, rules := [{ kind := .duty, who := "public water system with surface water or GWUDI", what := "provide treatment complying with treatment technique requirements", refs := [⟨UsLaw.Cfr.T40.«s141.70», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.70», "a/2", some 2⟩], quote := "must provide treatment of that source water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.70», "a/1", some 1⟩, rules := [{ kind := .effect, who := "treatment process", what := "reliably achieve ≥99.9 percent removal or inactivation of Giardia cysts", amt := "99.9 percent", refs := [⟨UsLaw.Cfr.T40.«s141.70», "a", some 0⟩], quote := "At least 99.9 percent (3-log) removal" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.70», "a/2", some 2⟩, rules := [{ kind := .effect, who := "treatment process", what := "reliably achieve ≥99.99 percent removal or inactivation of viruses", amt := "99.99 percent", refs := [⟨UsLaw.Cfr.T40.«s141.70», "a", some 0⟩], quote := "At least 99.99 percent (4-log) removal" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.70», "b", some 3⟩, rules := [{ kind := .effect, who := "public water system with surface water or GWUDI", what := "considered in compliance with paragraph (a)", cond := ["meets b/1 or b/2"], refs := [⟨UsLaw.Cfr.T40.«s141.70», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.70», "b/1", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.70», "b/2", some 5⟩], quote := "considered to be in compliance with the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.70», "b/1", some 4⟩, rules := [{ kind := .effect, who := "public water system", what := "satisfies paragraph (b) compliance condition", refs := [⟨UsLaw.Cfr.T40.«s141.71», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.72», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.70», "b", some 3⟩], quote := "meets the requirements for avoiding filtration" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.70», "b/2", some 5⟩, rules := [{ kind := .effect, who := "public water system", what := "satisfies paragraph (b) compliance condition", refs := [⟨UsLaw.Cfr.T40.«s141.73», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.72», "b", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.70», "b", some 3⟩], quote := "meets the filtration requirements in § 141.73" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.70», "c", some 6⟩, rules := [{ kind := .duty, who := "public water system with surface water or GWUDI", what := "be operated by qualified personnel meeting State requirements", quote := "must be operated by qualified personnel" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.70», "d", some 7⟩, rules := [{ kind := .duty, who := "systems serving ≥10,000 people", what := "comply with subpart P in addition to this subpart", quote := "must also comply with the requirements in subpart P" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.70», "e", some 8⟩, rules := [{ kind := .duty, who := "systems serving <10,000 people", what := "comply with subpart T in addition to this subpart", quote := "must also comply with the requirements in subpart T" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s141_700 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.700»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.700», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart W requirements", what := "constitute national primary drinking water regulations", quote := "national primary drinking water regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.700», "b", some 1⟩, rules := [{ kind := .effect, who := "subpart W", what := "applies to all subpart H systems", refs := [⟨UsLaw.Cfr.T40.«s141.700», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.700», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.700», "b/3", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.700», "b/1", some 2⟩, rules := [{ kind := .duty, who := "wholesale systems", what := "comply based on largest combined distribution population", refs := [⟨UsLaw.Cfr.T40.«s141.2», "", none⟩], quote := "comply with the requirements of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.700», "b/2", some 3⟩, rules := [{ kind := .effect, who := "requirements for filtered systems", what := "apply to systems required to filter", quote := "apply to systems required by National" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.700», "b/3", some 4⟩, rules := [{ kind := .effect, who := "requirements for unfiltered systems", what := "apply only to systems meeting avoidance criteria", quote := "apply only to unfiltered systems that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.700», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.700», "c/1", some 6⟩, rules := [{ kind := .duty, who := "systems subject to subpart W", what := "conduct two rounds of source monitoring", refs := [⟨UsLaw.Cfr.T40.«s141.701», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.706», "", none⟩], quote := "must conduct an initial and a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.700», "c/2", some 7⟩, rules := [{ kind := .duty, who := "systems planning significant disinfection changes", what := "develop disinfection profiles and calculate benchmarks", refs := [⟨UsLaw.Cfr.T40.«s141.708», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.709», "", none⟩], quote := "must develop disinfection profiles and calculate" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.700», "c/3", some 8⟩, rules := [{ kind := .duty, who := "filtered and unfiltered systems", what := "determine bin classification and provide required treatment", refs := [⟨UsLaw.Cfr.T40.«s141.710», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.711», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.712», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.713», "", none⟩], quote := "must determine their Cryptosporidium treatment bin" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.700», "c/4", some 9⟩, rules := [{ kind := .duty, who := "systems with uncovered finished storage", what := "cover facility or treat discharge", refs := [⟨UsLaw.Cfr.T40.«s141.714», "", none⟩], quote := "must comply with the requirements to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.700», "c/5", some 10⟩, rules := [{ kind := .duty, who := "systems requiring additional treatment", what := "implement designed and operated microbial toolbox options", refs := [⟨UsLaw.Cfr.T40.«s141.715», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.720», "", none⟩], quote := "must implement microbial toolbox options that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.700», "c/6", some 11⟩, rules := [{ kind := .duty, who := "systems subject to subpart W", what := "comply with recordkeeping and reporting requirements", refs := [⟨UsLaw.Cfr.T40.«s141.721», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.722», "", none⟩], quote := "must comply with the applicable recordkeeping" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.700», "c/7", some 12⟩, rules := [{ kind := .duty, who := "systems subject to subpart W", what := "address significant deficiencies identified in surveys", refs := [⟨UsLaw.Cfr.T40.«s141.723», "", none⟩], quote := "must address significant deficiencies identified in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s141_701 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.701»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩, rules := [{ kind := .duty, who := "systems", what := "conduct initial source monitoring on schedule", exc := ["meeting monitoring exemption criteria"], refs := [⟨UsLaw.Cfr.T40.«s141.701», "c", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.701», "d", some 16⟩], quote := "must conduct the following monitoring on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "a/1", some 1⟩, rules := [{ kind := .duty, who := "filtered systems serving >= 10,000", what := "sample Cryptosporidium, E. coli, turbidity monthly", amt := "24 months", quote := "must sample their source water for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "a/2", some 2⟩, rules := [{ kind := .duty, who := "unfiltered systems serving >= 10,000", what := "sample Cryptosporidium monthly for 24 months", amt := "24 months", quote := "must sample their source water for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "filtered systems serving < 10,000", what := "sample source water for E. coli biweekly", amt := "12 months", quote := "must sample their source water for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "a/3/ii", some 5⟩, rules := [{ kind := .permission, who := "filtered system serving < 10,000", what := "avoid E. coli monitoring by notifying State", cond := ["notifies State 3 months before start"], refs := [⟨UsLaw.Cfr.T40.«s141.701», "a/4", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.701», "c", some 15⟩], quote := "may avoid E. coli monitoring if" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "a/4", some 6⟩, rules := [{ kind := .duty, who := "filtered systems serving < 10,000", what := "sample Cryptosporidium on schedule", cond := ["meeting triggering conditions"], refs := [⟨UsLaw.Cfr.T40.«s141.701», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.701», "a/4/i", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.701», "a/4/iv", some 10⟩], quote := "must sample their source water for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "a/4/i", some 7⟩, rules := [{ kind := .effect, who := "lake/reservoir systems", what := "trigger Cryptosporidium monitoring if E. coli > 10/100mL", amt := "10 E. coli/100 mL", quote := "annual mean E. coli concentration is" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "a/4/ii", some 8⟩, rules := [{ kind := .effect, who := "flowing stream systems", what := "trigger Cryptosporidium monitoring if E. coli > 50/100mL", amt := "50 E. coli/100 mL", quote := "annual mean E. coli concentration is" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "a/4/iii", some 9⟩, rules := [{ kind := .effect, who := "systems", what := "trigger Cryptosporidium monitoring if omitting E. coli", refs := [⟨UsLaw.Cfr.T40.«s141.701», "a/3", some 3⟩], quote := "does not conduct E. coli monitoring" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "a/4/iv", some 10⟩, rules := [{ kind := .effect, who := "GWUDI systems", what := "comply based on nearest surface water level", quote := "comply with the requirements of paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "a/5", some 11⟩, rules := [{ kind := .power, who := "State", what := "approve alternative indicator or trigger level", refs := [⟨UsLaw.Cfr.T40.«s141.701», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.701», "a/4", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.710», "", none⟩], quote := "may approve monitoring for an indicator" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "a/6", some 12⟩, rules := [{ kind := .duty, who := "unfiltered systems serving < 10,000", what := "sample Cryptosporidium biweekly 12mo or monthly 24mo", amt := "12 or 24 months", quote := "must sample their source water for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "a/7", some 13⟩, rules := [{ kind := .permission, who := "systems", what := "sample more frequently than required", cond := ["frequency is evenly spaced"], quote := "may sample more frequently than required" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "b", some 14⟩, rules := [{ kind := .duty, who := "systems", what := "conduct second round of source water monitoring", exc := ["meeting monitoring exemption criteria"], refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.701», "c", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.701», "d", some 16⟩], quote := "must conduct a second round of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "c", some 15⟩, rules := [{ kind := .duty, who := "systems", what := "begin source water monitoring by scheduled dates", refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.701», "b", some 14⟩], quote := "must begin the monitoring required in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "d/1", some 17⟩, rules := [{ kind := .exemption, who := "filtered systems", what := "exempt from monitoring if providing 5.5-log treatment", refs := [⟨UsLaw.Cfr.T40.«s141.711», "", none⟩], quote := "are not required to conduct source" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "d/2", some 18⟩, rules := [{ kind := .exemption, who := "unfiltered systems", what := "exempt from monitoring if providing 3-log inactivation", refs := [⟨UsLaw.Cfr.T40.«s141.712», "", none⟩], quote := "are not required to conduct source" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "d/3", some 19⟩, rules := [{ kind := .procedure, who := "system", what := "notify State in writing and install treatment", refs := [⟨UsLaw.Cfr.T40.«s141.701», "d/1", some 17⟩, ⟨UsLaw.Cfr.T40.«s141.701», "d/2", some 18⟩, ⟨UsLaw.Cfr.T40.«s141.702», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.713», "", none⟩], quote := "must notify the State in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "e", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "e/1", some 21⟩, rules := [{ kind := .duty, who := "systems with part-year plants", what := "sample source water only during operating months", exc := ["State specifies another monitoring period"], quote := "must sample their source water only" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "e/2", some 22⟩, rules := [{ kind := .duty, who := "systems with plants operating <6 months/year", what := "collect at least six Cryptosporidium samples yearly", amt := "6 samples/year", quote := "must collect at least six Cryptosporidium" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "f/1", some 24⟩, rules := [{ kind := .duty, who := "system using new source", what := "monitor new source on State-approved schedule", refs := [⟨UsLaw.Cfr.T40.«s141.701», "c", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.710», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.711», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.712», "", none⟩], quote := "must monitor the new source on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "f/2", some 25⟩, rules := [{ kind := .effect, who := "requirements of paragraph (f)", what := "apply to subpart H systems beginning later", refs := [⟨UsLaw.Cfr.T40.«s141.701», "c", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.701», "f/1", some 24⟩], quote := "apply to subpart H systems that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "f/3", some 26⟩, rules := [{ kind := .duty, who := "system using new source", what := "begin second monitoring round within 6 years", when := "within 6 years", refs := [⟨UsLaw.Cfr.T40.«s141.710», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.712», "", none⟩], quote := "must begin a second round of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "g", some 27⟩, rules := [{ kind := .effect, who := "uncollected source water sample", what := "constitutes a monitoring violation", refs := [⟨UsLaw.Cfr.T40.«s141.702», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.706», "", none⟩], quote := "is a monitoring violation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.701», "h", some 28⟩, rules := [{ kind := .permission, who := "systems", what := "grandfather previously collected monitoring data", refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.701», "c", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.707», "", none⟩], quote := "may use (grandfather) monitoring data collected" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s141_702 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.702»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.702», "a", some 0⟩, rules := [{ kind := .duty, who := "systems required to monitor", what := "submit sampling schedule specifying calendar dates", refs := [⟨UsLaw.Cfr.T40.«s141.701», "", none⟩], quote := "must submit a sampling schedule that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.702», "a/1", some 1⟩, rules := [{ kind := .duty, who := "systems required to monitor", what := "submit schedule >= 3 months before start", when := "3 months prior", refs := [⟨UsLaw.Cfr.T40.«s141.701», "c", some 15⟩], quote := "must submit sampling schedules no later" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.702», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "systems serving >= 10,000", what := "submit initial schedule electronically to EPA", refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩], quote := "must submit their sampling schedule for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.702», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "system unable to submit electronically", what := "use EPA-approved alternative schedule submission approach", quote := "may use an alternative approach for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.702», "a/3", some 5⟩, rules := [{ kind := .duty, who := "systems serving < 10,000", what := "submit initial sampling schedule to State", refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩], quote := "must submit their sampling schedules for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.702», "a/4", some 6⟩, rules := [{ kind := .duty, who := "systems", what := "submit second round sampling schedule to State", refs := [⟨UsLaw.Cfr.T40.«s141.701», "b", some 14⟩], quote := "must submit sampling schedules for the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.702», "a/5", some 7⟩, rules := [{ kind := .duty, who := "system", what := "sample at reported schedule if no response", quote := "must sample at the reported schedule" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.702», "b", some 8⟩, rules := [{ kind := .duty, who := "systems", what := "collect samples within two days of schedule", exc := ["paragraph (b)(1) or (b)(2) applies"], amt := "5-day period", refs := [⟨UsLaw.Cfr.T40.«s141.702», "b/1", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.702», "b/2", some 10⟩], quote := "must collect samples within two days" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.702», "b/1", some 9⟩, rules := [{ kind := .duty, who := "system facing extreme condition", what := "sample as close as feasible and report", refs := [⟨UsLaw.Cfr.T40.«s141.702», "b", some 8⟩], quote := "must sample as close to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.702», "b/2/i", some 11⟩, rules := [{ kind := .duty, who := "system unable to report valid result", what := "collect replacement sample", refs := [⟨UsLaw.Cfr.T40.«s141.704», "", none⟩], quote := "must collect a replacement sample" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.702», "b/2/ii", some 12⟩, rules := [{ kind := .duty, who := "system collecting replacement sample", what := "collect within 21 days and report explanation", when := "within 21 days", quote := "must collect the replacement sample not" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.702», "c", some 13⟩, rules := [{ kind := .duty, who := "systems failing sampling criteria", what := "submit revised schedule to State before resampling", refs := [⟨UsLaw.Cfr.T40.«s141.701», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.702», "b", some 8⟩], quote := "must revise their sampling schedules to" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13] }
+
+noncomputable def c_s141_703 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.703»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.703», "a", some 0⟩, rules := [{ kind := .duty, who := "systems required to monitor", what := "collect samples for each plant treating source", refs := [⟨UsLaw.Cfr.T40.«s141.701», "", none⟩], quote := "must collect samples for each plant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.703», "b/1", some 2⟩, rules := [{ kind := .duty, who := "systems", what := "collect source samples prior to chemical treatment", exc := ["paragraph (b)(2) condition met"], refs := [⟨UsLaw.Cfr.T40.«s141.703», "b/2", some 3⟩], quote := "must collect source water samples prior" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.703», "b/2", some 3⟩, rules := [{ kind := .power, who := "State", what := "approve sample collection after chemical treatment", quote := "may approve a system to collect" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.703», "c", some 4⟩, rules := [{ kind := .duty, who := "systems recycling filter backwash", what := "collect samples prior to backwash addition", quote := "must collect source water samples prior" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.703», "d/1", some 6⟩, rules := [{ kind := .duty, who := "systems receiving bank filtration credit", what := "collect samples in surface water before filtration", refs := [⟨UsLaw.Cfr.T40.«s141.173», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.552», "a", some 0⟩], quote := "must collect source water samples in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.703», "d/2", some 7⟩, rules := [{ kind := .duty, who := "systems using bank filtration pretreatment", what := "collect source water samples from the well", refs := [⟨UsLaw.Cfr.T40.«s141.717», "c", some 7⟩], quote := "must collect source water samples from" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.703», "e", some 8⟩, rules := [{ kind := .duty, who := "systems using multiple water sources", what := "collect samples under paragraph (e)(1) or (e)(2)", refs := [⟨UsLaw.Cfr.T40.«s141.703», "e/1", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.703», "e/2", some 10⟩], quote := "must collect samples as specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.703», "e/1", some 9⟩, rules := [{ kind := .duty, who := "systems with available tap", what := "collect samples from combined source tap", quote := "must collect samples from the tap" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.703», "e/2", some 10⟩, rules := [{ kind := .duty, who := "systems without available combined tap", what := "collect samples at each source intake same day", refs := [⟨UsLaw.Cfr.T40.«s141.703», "e/2/i", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.703», "e/2/ii", some 12⟩], quote := "must collect samples at each source" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.703», "e/2/i", some 11⟩, rules := [{ kind := .permission, who := "systems", what := "composite samples weighted by total flow proportion", quote := "may composite samples from each source" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.703», "e/2/ii", some 12⟩, rules := [{ kind := .permission, who := "systems", what := "analyze separately and calculate flow-weighted average", quote := "may analyze samples from each source" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.703», "f", some 13⟩, rules := [{ kind := .duty, who := "systems", what := "submit sampling location description to State", refs := [⟨UsLaw.Cfr.T40.«s141.702», "", none⟩], quote := "must submit a description of their" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s141_704 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.704»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.704», "a", some 0⟩, rules := [{ kind := .duty, who := "systems", what := "analyze Cryptosporidium using approved methods", quote := "must analyze for Cryptosporidium using Method" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.704», "a/1", some 1⟩, rules := [{ kind := .duty, who := "systems", what := "analyze at least 10L or 2mL pellet", amt := "10 L or 2 mL", refs := [⟨UsLaw.Cfr.T40.«s141.704», "a", some 0⟩], quote := "must analyze at least a 10" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.704», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "approved laboratory", what := "spike and filter matrix spike samples", refs := [⟨UsLaw.Cfr.T40.«s141.704», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.705», "", none⟩], quote := "must be spiked and filtered by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.704», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "system", what := "filter all but 10L of MS sample", cond := ["MS volume > 10 L"], quote := "may filter all but 10 L" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.704», "a/3", some 5⟩, rules := [{ kind := .duty, who := "systems", what := "use flow cytometer-counted spiking suspensions for MS/OPR", quote := "spiking suspensions must be used for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.704», "b", some 6⟩, rules := [{ kind := .duty, who := "systems", what := "use approved methods for E. coli enumeration", refs := [⟨UsLaw.Cfr.T40.«s136.3», "a", some 0⟩], quote := "must use methods for enumeration of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.704», "b/1", some 7⟩, rules := [{ kind := .duty, who := "systems", what := "initiate E. coli analysis within 30 hours", exc := ["paragraph (b)(2) applies"], amt := "30 hours", refs := [⟨UsLaw.Cfr.T40.«s141.704», "b/2", some 8⟩], quote := "may not exceed 30 hours unless" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.704», "b/2", some 8⟩, rules := [{ kind := .power, who := "State", what := "approve holding E. coli up to 48 hours", amt := "48 hours", refs := [⟨UsLaw.Cfr.T40.«s136.3», "a", some 0⟩], quote := "may approve on a case-by-case basis" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.704», "b/3", some 9⟩, rules := [{ kind := .duty, who := "systems", what := "maintain samples between 0 °C and 10 °C", amt := "0 °C to 10 °C", quote := "must maintain samples between 0 °C" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.704», "c", some 10⟩, rules := [{ kind := .duty, who := "systems", what := "use approved methods for turbidity measurement", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩], quote := "must use methods for turbidity measurement" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s141_705 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.705»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.705», "a", some 0⟩, rules := [{ kind := .duty, who := "systems", what := "have Cryptosporidium analyzed by approved/certified laboratory", quote := "must have Cryptosporidium samples analyzed by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.705», "b", some 1⟩, rules := [{ kind := .effect, who := "laboratory certified for total/fecal coliform", what := "approved for E. coli if using same technique", refs := [⟨UsLaw.Cfr.T40.«s141.74», "", none⟩], quote := "is approved for E. coli analysis" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.705», "c", some 2⟩, rules := [{ kind := .duty, who := "systems", what := "ensure turbidity measurements made by approved party", quote := "must be made by a party" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s141_706 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.706»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.706», "a", some 0⟩, rules := [{ kind := .duty, who := "Systems", what := "report source water monitoring results under § 141.701", when := "<= 10 days after next month", refs := [⟨UsLaw.Cfr.T40.«s141.701», "", none⟩], quote := "Systems must report results from the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.706», "b/1", some 2⟩, rules := [{ kind := .duty, who := "All systems serving at least 10,000 people", what := "report initial source water monitoring results to EPA electronically", refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩], quote := "All systems serving at least 10,000" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.706», "b/2", some 3⟩, rules := [{ kind := .permission, who := "a system", what := "use an EPA-approved alternative reporting approach", cond := ["unable to report monitoring results electronically"], quote := "the system may use an alternative" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.706», "c", some 4⟩, rules := [{ kind := .duty, who := "Systems serving fewer than 10,000 people", what := "report initial source water monitoring results to State", refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩], quote := "Systems serving fewer than 10,000 people" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.706», "d", some 5⟩, rules := [{ kind := .duty, who := "All systems", what := "report second round source water monitoring results to State", refs := [⟨UsLaw.Cfr.T40.«s141.701», "b", some 14⟩], quote := "All systems must report results from" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.706», "e", some 6⟩, rules := [{ kind := .duty, who := "Systems", what := "report applicable information in (e)(1) and (2)", refs := [⟨UsLaw.Cfr.T40.«s141.706», "e/1", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.706», "e/2", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.701», "", none⟩], quote := "Systems must report the applicable information" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.706», "e/1", some 7⟩, rules := [{ kind := .duty, who := "Systems", what := "report specified data elements for each Cryptosporidium analysis", quote := "Systems must report the following data" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.706», "e/1/i", some 8⟩, rules := [{ kind := .duty, who := "systems", what := "report spiked volume and estimated oocysts spiked", cond := ["sample is matrix spike sample"], quote := "systems must also report the sample" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.706», "e/1/ii", some 9⟩, rules := [{ kind := .duty, who := "systems", what := "report number of filters used and packed pellet volume", cond := ["< 10 L filtered or < 100% examined"], quote := "systems must also report the number" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.706», "e/1/iii", some 10⟩, rules := [{ kind := .duty, who := "systems", what := "report resuspended concentrate volume and volume processed through IMS", cond := ["< 100% of sample volume is examined"], quote := "systems must also report the volume" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.706», "e/2", some 11⟩, rules := [{ kind := .duty, who := "Systems", what := "report specified data elements for each E. coli analysis", exc := ["serving < 10,000 and not monitoring turbidity"], refs := [⟨UsLaw.Cfr.T40.«s141.701», "", none⟩], quote := "Systems must report the following data" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s141_707 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.707»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Systems", what := "comply with initial source water monitoring by grandfathering", cond := ["criteria met", "State approves"], refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩], quote := "Systems may comply with the initial" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "a/2", some 2⟩, rules := [{ kind := .permission, who := "A filtered system", what := "grandfather Cryptosporidium samples without corresponding E. coli and turbidity", refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩], quote := "A filtered system may grandfather Cryptosporidium" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "b", some 3⟩, rules := [{ kind := .duty, who := "Systems", what := "analyze E. coli samples meeting analytical and approved laboratory requirements", refs := [⟨UsLaw.Cfr.T40.«s141.704», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.705», "", none⟩], quote := "The analysis of E. coli samples" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Laboratories", what := "analyze Cryptosporidium samples using an approved method", refs := [⟨UsLaw.Cfr.T40.«s141.707», "c/1/i", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.707», "c/1/ii", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.707», "c/1/iii", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.707», "c/1/iv", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.707», "c/1/v", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.707», "c/1/vi", some 11⟩], quote := "Laboratories analyzed Cryptosporidium samples using" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "c/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "c/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "c/1/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "c/1/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "c/1/v", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "c/1/vi", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "c/2", some 12⟩, rules := [{ kind := .duty, who := "the laboratory", what := "analyze at least 10 L, 2 mL pellet, or 2 filters", refs := [⟨UsLaw.Cfr.T40.«s141.707», "c/1", some 5⟩], quote := "the laboratory analyzed at least 10" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "d", some 13⟩, rules := [{ kind := .duty, who := "Systems", what := "locate sampling according to § 141.703", refs := [⟨UsLaw.Cfr.T40.«s141.703», "", none⟩], quote := "The sampling location must meet the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "e", some 14⟩, rules := [{ kind := .duty, who := "Systems", what := "collect Cryptosporidium samples at least monthly beginning no earlier than 1999", refs := [⟨UsLaw.Cfr.T40.«s141.702», "b/1", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.702», "b/2", some 10⟩], quote := "Cryptosporidium samples were collected no less" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "e/1", some 15⟩, rules := [{ kind := .power, who := "The State", what := "approve grandfathering of data with sampling frequency gaps", cond := ["system conducts specified additional monitoring"], refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩], quote := "The State may approve grandfathering of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "e/2", some 16⟩, rules := [{ kind := .permission, who := "Systems", what := "grandfather previously collected data where monthly frequency varied", refs := [⟨UsLaw.Cfr.T40.«s141.710», "b/5", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.712», "a/3", some 3⟩], quote := "Systems may grandfather previously collected data" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "f", some 17⟩, rules := [{ kind := .duty, who := "Systems requesting grandfathering", what := "report specified information to EPA or State by applicable dates", quote := "Systems that request to grandfather previously" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "f/1", some 18⟩, rules := [{ kind := .duty, who := "Systems", what := "report intent to submit previously collected results for grandfathering", when := "<= sampling schedule deadline", refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.702», "", none⟩], quote := "Systems must report that they intend" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "f/2", some 19⟩, rules := [{ kind := .duty, who := "Systems", what := "report previously collected monitoring results and documentation", when := "<= 2 months after § 141.701(c) date", refs := [⟨UsLaw.Cfr.T40.«s141.707», "f/2/i", some 20⟩, ⟨UsLaw.Cfr.T40.«s141.707», "f/2/ii", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.707», "f/2/iii", some 22⟩, ⟨UsLaw.Cfr.T40.«s141.707», "f/2/iv", some 23⟩, ⟨UsLaw.Cfr.T40.«s141.701», "c", some 15⟩], quote := "Systems must report previously collected monitoring" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "f/2/i", some 20⟩, rules := [{ kind := .duty, who := "systems", what := "report applicable data elements in § 141.706 for each result", refs := [⟨UsLaw.Cfr.T40.«s141.706», "", none⟩], quote := "systems must report the applicable data" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "f/2/ii", some 21⟩, rules := [{ kind := .duty, who := "Systems", what := "certify reported results include all generated results during specified period", quote := "Systems must certify that the reported" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "f/2/iii", some 22⟩, rules := [{ kind := .duty, who := "Systems", what := "certify samples were representative of source and report location description", quote := "Systems must certify that the samples" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "f/2/iv", some 23⟩, rules := [{ kind := .duty, who := "the laboratory or laboratories", what := "provide certification letter or bench sheets and report forms", refs := [⟨UsLaw.Cfr.T40.«s141.707», "c/1", some 5⟩], quote := "provide a letter certifying that the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "g", some 24⟩, rules := [{ kind := .power, who := "the State", what := "disapprove data generated during non-normal source conditions, or approve conditionally", refs := [⟨UsLaw.Cfr.T40.«s141.710», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.712», "", none⟩], quote := "the State may disapprove the data" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.707», "h", some 25⟩, rules := [{ kind := .duty, who := "systems", what := "conduct additional monitoring to replace rejected data on State-approved schedule", when := "after 2 months from rejection notification", refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩], quote := "systems must conduct additional monitoring to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s141_708 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.708»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.708», "a", some 0⟩, rules := [{ kind := .duty, who := "a system planning significant disinfection change", what := "develop profiles, calculate benchmarks, and notify State", when := "prior to changing disinfection practice", refs := [⟨UsLaw.Cfr.T40.«s141.708», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.708», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.708», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.708», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.709», "", none⟩], quote := "must develop disinfection profiles and calculate" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.708», "a/1", some 1⟩, rules := [{ kind := .duty, who := "the system", what := "include completed disinfection profile and benchmark in notice", refs := [⟨UsLaw.Cfr.T40.«s141.709», "", none⟩], quote := "A completed disinfection profile and disinfection" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.708», "a/2", some 2⟩, rules := [{ kind := .duty, who := "the system", what := "include description of proposed change in notice", quote := "A description of the proposed change" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.708», "a/3", some 3⟩, rules := [{ kind := .duty, who := "the system", what := "include analysis of effect on disinfection level in notice", quote := "An analysis of how the proposed" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.708», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.708», "b/1", some 5⟩, rules := [{ kind := .definition, who := "Significant changes to disinfection practice", what := "changes to the point of disinfection", quote := "Changes to the point of disinfection" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.708», "b/2", some 6⟩, rules := [{ kind := .definition, who := "Significant changes to disinfection practice", what := "changes to the disinfectant(s) used in the treatment plant", quote := "Changes to the disinfectant(s) used in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.708», "b/3", some 7⟩, rules := [{ kind := .definition, who := "Significant changes to disinfection practice", what := "changes to the disinfection process", quote := "Changes to the disinfection process" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.708», "b/4", some 8⟩, rules := [{ kind := .definition, who := "Significant changes to disinfection practice", what := "any other modification identified by the State", quote := "Any other modification identified by the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s141_709 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.709»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "a", some 0⟩, rules := [{ kind := .duty, who := "Systems required to develop disinfection profiles", what := "monitor weekly for 12 consecutive months and determine log inactivation", refs := [⟨UsLaw.Cfr.T40.«s141.74», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.708», "", none⟩], quote := "Systems must monitor at least weekly" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "b", some 1⟩, rules := [{ kind := .duty, who := "Systems", what := "conduct specified monitoring at each point or segment using § 141.74(a) methods", refs := [⟨UsLaw.Cfr.T40.«s141.709», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.709», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.709», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.709», "b/4", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.74», "a", some 0⟩], quote := "must conduct the monitoring in paragraphs" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "b/1", some 2⟩, rules := [{ kind := .duty, who := "systems using a disinfectant other than UV", what := "measure water temperature at residual sampling point during peak flow", quote := "the temperature of the disinfected water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "b/2", some 3⟩, rules := [{ kind := .duty, who := "systems using chlorine", what := "measure pH of disinfected water at residual point during peak flow", quote := "the pH of the disinfected water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "b/3", some 4⟩, rules := [{ kind := .duty, who := "systems", what := "determine disinfectant contact time(s) (t) during peak hourly flow", quote := "The disinfectant contact time(s) (t)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "b/4", some 5⟩, rules := [{ kind := .duty, who := "systems", what := "measure residual disinfectant concentration(s) (C) during peak hourly flow", quote := "The residual disinfectant concentration(s) (C)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "c/1", some 7⟩, rules := [{ kind := .permission, who := "Systems with >= 1 year equivalent existing data", what := "use existing data up to three years to develop profile", cond := ["no significant treatment change", "no source change"], refs := [⟨UsLaw.Cfr.T40.«s141.709», "b", some 1⟩], quote := "may use these data to develop" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "c/2", some 8⟩, rules := [{ kind := .permission, who := "Systems", what := "use existing disinfection profile developed under § 141.172 or §§ 141.530-141.536", cond := ["no significant treatment change", "no source change"], refs := [⟨UsLaw.Cfr.T40.«s141.172», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.530», "", none⟩], quote := "Systems may use disinfection profile(s) developed" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "d/1/i", some 11⟩, rules := [{ kind := .permission, who := "Systems using only one point of disinfectant application", what := "determine one inactivation ratio (CTcalc/CT99.9) during peak flow", quote := "Determine one inactivation ratio (CTcalc/CT99.9) before" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "d/1/ii", some 12⟩, rules := [{ kind := .permission, who := "Systems using only one point of disinfectant application", what := "determine successive CTcalc/CT99.9 values and sum them", quote := "Determine successive CTcalc/CT99.9 values, representing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "d/2", some 13⟩, rules := [{ kind := .duty, who := "Systems using multiple application points", what := "determine segment CT and calculate ratio using paragraph (d)(1)(ii) method", refs := [⟨UsLaw.Cfr.T40.«s141.709», "d/1/ii", some 12⟩], quote := "must determine the CT value of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "d/3", some 14⟩, rules := [{ kind := .duty, who := "The system", what := "determine total logs of inactivation by multiplying ratio by 3.0", refs := [⟨UsLaw.Cfr.T40.«s141.709», "d/1", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.709», "d/2", some 13⟩], quote := "determine the total logs of inactivation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "d/4", some 15⟩, rules := [{ kind := .duty, who := "Systems", what := "calculate virus log inactivation using State-approved protocol", quote := "Systems must calculate the log of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "e", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "e/1", some 17⟩, rules := [{ kind := .duty, who := "systems", what := "determine lowest mean monthly level of Giardia lamblia and virus inactivation", refs := [⟨UsLaw.Cfr.T40.«s141.709», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.709», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.709», "c", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.709», "d", some 9⟩], quote := "systems must determine the lowest mean" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.709», "e/2", some 18⟩, rules := [{ kind := .definition, who := "disinfection benchmark", what := "lowest monthly mean value or mean of lowest monthly mean values", quote := "The disinfection benchmark is the lowest" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s141_71 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "", none⟩, rules := [{ kind := .duty, who := "surface water system", what := "meet source water and site-specific conditions", exc := ["State requires filtration in writing"], when := "beginning December 30, 1991", refs := [⟨UsLaw.Cfr.T40.«s141.71», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.71», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.71», "c", some 24⟩], quote := "must meet all of the conditions" },
+        { kind := .duty, who := "ground water system under surface influence", what := "meet source water and site-specific conditions", exc := ["State requires filtration in writing"], when := "18 months post-determination or December 30, 1991", refs := [⟨UsLaw.Cfr.T40.«s141.71», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.71», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.71», "c", some 24⟩], quote := "must meet all of the conditions" },
+        { kind := .duty, who := "system required to filter before December 30, 1991", what := "install filtration and meet filtered criteria", when := "by June 29, 1993", refs := [⟨UsLaw.Cfr.T40.«s141.72», "b", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.73», "", none⟩], quote := "must have installed filtration and meet" },
+        { kind := .duty, who := "system failing avoidance requirements", what := "install filtration and meet filtered criteria", when := "within 18 months or June 29, 1993", refs := [⟨UsLaw.Cfr.T40.«s141.71», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.71», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.72», "b", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.73», "", none⟩], quote := "must have installed filtration and meet" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "a/1", some 1⟩, rules := [{ kind := .duty, who := "public water system", what := "maintain source fecal or total coliform limits", when := "in 90 percent of prior 6 months", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.74», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.74», "b/1", some 4⟩], quote := "fecal coliform concentration must be equal" },
+        { kind := .duty, who := "system measuring both fecal and total coliforms", what := "meet fecal coliform criterion only", refs := [⟨UsLaw.Cfr.T40.«s141.71», "a/1", some 1⟩], quote := "fecal coliform criterion, but not the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "public water system", what := "allow source turbidity to exceed 5 NTU", exc := ["State determines event unusual and within limits"], refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.74», "b/2", some 5⟩], quote := "turbidity level cannot exceed 5 NTU" },
+        { kind := .definition, who := "event", what := "consecutive days with at least one turbidity >5 NTU", quote := "An “event” is a series" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "public water system", what := "meet disinfection inactivation requirements", exc := ["2 failed months and 1 unusual"], when := "11 of 12 previous months", refs := [⟨UsLaw.Cfr.T40.«s141.72», "a/1", some 1⟩], quote := "must meet the requirements of § 141.72(a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "public water system", what := "meet redundant or shut-off disinfection requirements", when := "at all times serving water", refs := [⟨UsLaw.Cfr.T40.«s141.72», "a/2", some 2⟩], quote := "must meet the requirements of § 141.72(a)(2)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/1/iii", some 7⟩, rules := [{ kind := .duty, who := "public water system", what := "maintain entry residual disinfectant >= 0.2 mg/l", exc := ["State determines failure unusual and unpredictable"], when := "at all times serving water", refs := [⟨UsLaw.Cfr.T40.«s141.72», "a/3", some 3⟩], quote := "must meet the requirements of § 141.72(a)(3)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/1/iv", some 8⟩, rules := [{ kind := .duty, who := "public water system", what := "maintain distribution residual disinfectant concentration", exc := ["State determines failure not treatment deficiency"], when := "on an ongoing basis", refs := [⟨UsLaw.Cfr.T40.«s141.72», "a/4", some 4⟩], quote := "must meet the requirements of § 141.72(a)(4)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/2", some 9⟩, rules := [{ kind := .duty, who := "public water system", what := "maintain watershed control program", refs := [⟨UsLaw.Cfr.T40.«s141.71», "b/2/i", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.71», "b/2/ii", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.71», "b/2/iii", some 12⟩], quote := "must maintain a watershed control program" },
+        { kind := .duty, who := "State", what := "determine adequacy of watershed control program", quote := "State must determine whether the watershed" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/2/i", some 10⟩, rules := [{ kind := .duty, who := "watershed control program", what := "characterize watershed hydrology and land ownership", quote := "Characterize the watershed hydrology and land" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/2/ii", some 11⟩, rules := [{ kind := .duty, who := "watershed control program", what := "identify adverse watershed characteristics and activities", quote := "Identify watershed characteristics and activities which" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/2/iii", some 12⟩, rules := [{ kind := .duty, who := "watershed control program", what := "monitor adverse activities", quote := "Monitor the occurrence of activities which" },
+        { kind := .duty, who := "public water system", what := "demonstrate control of adverse human activities", quote := "must demonstrate through ownership and/or written" },
+        { kind := .duty, who := "public water system", what := "submit annual watershed report to State", quote := "must submit an annual report to" },
+        { kind := .permission, who := "ground water system under surface influence", what := "use approved wellhead protection program", cond := ["State deems appropriate"], quote := "wellhead protection program developed under section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/3", some 13⟩, rules := [{ kind := .duty, who := "public water system", what := "undergo annual on-site inspection", refs := [⟨UsLaw.Cfr.T40.«s141.71», "b/3/i", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.71», "b/3/vii", some 20⟩], quote := "must be subject to an annual" },
+        { kind := .duty, who := "State or approved party", what := "conduct on-site inspection with competent individuals", quote := "Either the State or a party" },
+        { kind := .duty, who := "State or approved party", what := "prepare annual report summarizing inspection findings", quote := "report of the on-site inspection summarizing" },
+        { kind := .duty, who := "on-site inspection", what := "demonstrate adequate design and maintenance", quote := "on-site inspection must indicate to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/3/i", some 14⟩, rules := [{ kind := .duty, who := "on-site inspection", what := "review effectiveness of watershed control program", quote := "review of the effectiveness of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/3/ii", some 15⟩, rules := [{ kind := .duty, who := "on-site inspection", what := "review intake physical condition and protection", quote := "review of the physical condition of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/3/iii", some 16⟩, rules := [{ kind := .duty, who := "on-site inspection", what := "review equipment maintenance program", quote := "review of the system's equipment maintenance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/3/iv", some 17⟩, rules := [{ kind := .duty, who := "on-site inspection", what := "inspect disinfection equipment for physical deterioration", quote := "inspection of the disinfection equipment for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/3/v", some 18⟩, rules := [{ kind := .duty, who := "on-site inspection", what := "review operating procedures", quote := "review of operating procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/3/vi", some 19⟩, rules := [{ kind := .duty, who := "on-site inspection", what := "review data records", quote := "review of data records to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/3/vii", some 20⟩, rules := [{ kind := .duty, who := "on-site inspection", what := "identify needed improvements", quote := "Identification of any improvements which are" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/4", some 21⟩, rules := [{ kind := .duty, who := "public water system", what := "avoid waterborne disease outbreaks or modify system", quote := "must not have been identified as" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/5", some 22⟩, rules := [{ kind := .duty, who := "public water system", what := "comply with total coliform and E. coli MCLs", exc := ["State determines failure not treatment deficiency"], when := "at least 11 of 12 months", refs := [⟨UsLaw.Cfr.T40.«s141.63», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.63», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.63», "c", some 4⟩], quote := "must comply with the maximum contaminant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "b/6", some 23⟩, rules := [{ kind := .duty, who := "public water system", what := "comply with trihalomethanes requirements", when := "until December 31, 2001", refs := [⟨UsLaw.Cfr.T40.«s141.12», "", none⟩], quote := "must comply with the requirements for" },
+        { kind := .duty, who := "public water system", what := "comply with subpart L disinfectant and DBP requirements", when := "after December 31, 2001", quote := "must comply with the requirements for total" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "c/1", some 25⟩, rules := [{ kind := .effect, who := "noncomplying system failing to install filtration", what := "deemed in violation of treatment technique requirement", refs := [⟨UsLaw.Cfr.T40.«s141.71», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.71», "b", some 3⟩], quote := "is in violation of a treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "c/2", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "c/2/i", some 27⟩, rules := [{ kind := .effect, who := "unfiltered system with source turbidity >5 NTU", what := "deemed in violation of treatment technique requirement", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.74», "b/2", some 5⟩], quote := "is in violation of a treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.71», "c/2/ii", some 28⟩, rules := [{ kind := .effect, who := "unfiltered system identified in waterborne disease outbreak", what := "deemed in violation of treatment technique requirement", quote := "is in violation of a treatment" }] }],
+    worded := [none, some 1, some 2, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s141_710 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.710»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.710», "a", some 0⟩, rules := [{ kind := .duty, who := "filtered systems", what := "calculate initial Cryptosporidium bin concentration for each required plant", refs := [⟨UsLaw.Cfr.T40.«s141.710», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.710», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.710», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.710», "b/4", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.710», "b/5", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩], quote := "filtered systems must calculate an initial" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.710», "b/1", some 2⟩, rules := [{ kind := .effect, who := "bin concentration", what := "arithmetic mean of all sample concentrations", cond := ["system collects at least 48 samples"], quote := "the bin concentration is equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.710», "b/2", some 3⟩, rules := [{ kind := .effect, who := "bin concentration", what := "highest arithmetic mean of sample concentrations in any consecutive 12 months", cond := ["system collects 24 to 47 samples"], quote := "the bin concentration is equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.710», "b/3", some 4⟩, rules := [{ kind := .effect, who := "bin concentration", what := "arithmetic mean of all sample concentrations", cond := ["serving < 10,000", "monitoring for only one year"], quote := "the bin concentration is equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.710», "b/4", some 5⟩, rules := [{ kind := .effect, who := "bin concentration", what := "highest arithmetic mean of concentrations during any year of monitoring", cond := ["plant operates part-year monitoring < 12 months"], refs := [⟨UsLaw.Cfr.T40.«s141.701», "e", some 20⟩], quote := "the bin concentration is equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.710», "b/5", some 6⟩, rules := [{ kind := .duty, who := "systems", what := "calculate and use monthly average concentrations", cond := ["monthly Cryptosporidium sampling frequency varies"], refs := [⟨UsLaw.Cfr.T40.«s141.710», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.710», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.710», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.710», "b/4", some 5⟩], quote := "systems must first calculate a monthly" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.710», "c", some 7⟩, rules := [{ kind := .duty, who := "Filtered systems", what := "determine initial bin classification from table using bin concentration", refs := [⟨UsLaw.Cfr.T40.«s141.710», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.710», "b", some 1⟩], quote := "Filtered systems must determine their initial" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.710», "d", some 8⟩, rules := [{ kind := .duty, who := "filtered systems", what := "recalculate bin concentration under (b)(1)-(4) and redetermine bin classification", refs := [⟨UsLaw.Cfr.T40.«s141.710», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.710», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.710», "b/3", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.710», "b/4", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.710», "c", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.701», "b", some 14⟩], quote := "filtered systems must recalculate their Cryptosporidium" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.710», "e/1", some 10⟩, rules := [{ kind := .duty, who := "Filtered systems", what := "report initial bin classification to State for approval", when := "<= 6 months after initial monitoring completion", refs := [⟨UsLaw.Cfr.T40.«s141.710», "c", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.701», "c", some 15⟩], quote := "Filtered systems must report their initial" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.710», "e/2", some 11⟩, rules := [{ kind := .duty, who := "Systems", what := "report second round bin classification to State for approval", when := "<= 6 months after second round completion", refs := [⟨UsLaw.Cfr.T40.«s141.710», "d", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.701», "c", some 15⟩], quote := "Systems must report their bin classification" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.710», "e/3", some 12⟩, rules := [{ kind := .duty, who := "Systems", what := "include monitoring summary and calculation procedure in report", quote := "The bin classification report to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.710», "f", some 13⟩, rules := [{ kind := .penalty, who := "non-compliant system", what := "violation of the treatment technique requirement", cond := ["failure to comply with paragraph (e) conditions"], refs := [⟨UsLaw.Cfr.T40.«s141.710», "e/1", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.710», "e/2", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.710», "e/3", some 12⟩], quote := "Failure to comply with the conditions" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s141_711 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.711»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.711», "a", some 0⟩, rules := [{ kind := .duty, who := "Filtered systems", what := "provide additional Cryptosporidium treatment specified in table", refs := [⟨UsLaw.Cfr.T40.«s141.710», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.713», "", none⟩], quote := "Filtered systems must provide the level" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.711», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Filtered systems", what := "use microbial toolbox options in § 141.715 for additional treatment", refs := [⟨UsLaw.Cfr.T40.«s141.711», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.715», "", none⟩], quote := "Filtered systems must use one or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.711», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Systems classified in Bin 3 and Bin 4", what := "achieve >= 1-log additional treatment using specified technologies", refs := [⟨UsLaw.Cfr.T40.«s141.711», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.716», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.720», "", none⟩], quote := "Systems classified in Bin 3 and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.711», "c", some 4⟩, rules := [{ kind := .penalty, who := "non-compliant system", what := "violation of the treatment technique requirement", cond := ["failure in any month to achieve required treatment credit"], refs := [⟨UsLaw.Cfr.T40.«s141.711», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.716», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.720», "", none⟩], quote := "Failure by a system in any" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.711», "d", some 5⟩, rules := [{ kind := .duty, who := "the system", what := "take State-specified actions to address source water contamination", cond := ["watershed changes could increase Cryptosporidium contamination"], refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.701», "b", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.715», "", none⟩], quote := "the system must take actions specified" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s141_712 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.712»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.712», "a/1", some 1⟩, rules := [{ kind := .duty, who := "unfiltered systems", what := "calculate arithmetic mean of Cryptosporidium sample concentrations", when := "after initial source water monitoring", refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩], quote := "calculate the arithmetic mean of all Cryptosporidium" },
+        { kind := .duty, who := "unfiltered systems", what := "report mean Cryptosporidium value to State for approval", when := "within 6 months after required monitoring completion", refs := [⟨UsLaw.Cfr.T40.«s141.701», "c", some 15⟩], quote := "report this value to the State for approval" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.712», "a/2", some 2⟩, rules := [{ kind := .duty, who := "unfiltered systems", what := "calculate arithmetic mean of Cryptosporidium sample concentrations", when := "after second round source water monitoring", refs := [⟨UsLaw.Cfr.T40.«s141.701», "b", some 14⟩], quote := "calculate the arithmetic mean of all Cryptosporidium" },
+        { kind := .duty, who := "unfiltered systems", what := "report mean Cryptosporidium value to State for approval", when := "within 6 months after required monitoring completion", refs := [⟨UsLaw.Cfr.T40.«s141.701», "c", some 15⟩], quote := "report this value to the State for approval" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.712», "a/3", some 3⟩, rules := [{ kind := .duty, who := "systems", what := "calculate monthly average for each month of monitoring", cond := ["monthly Cryptosporidium sampling frequency varies"], quote := "calculate a monthly average for each month" },
+        { kind := .duty, who := "systems", what := "use monthly averages to calculate mean Cryptosporidium level", cond := ["monthly Cryptosporidium sampling frequency varies"], refs := [⟨UsLaw.Cfr.T40.«s141.712», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.712», "a/2", some 2⟩], quote := "use these monthly average concentrations, rather than" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.712», "a/4", some 4⟩, rules := [{ kind := .duty, who := "systems", what := "include summary of source water monitoring data in report", refs := [⟨UsLaw.Cfr.T40.«s141.712», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.712», "a/2", some 2⟩], quote := "include a summary of the source water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.712», "a/5", some 5⟩, rules := [{ kind := .penalty, who := "noncompliant systems", what := "commit violation of treatment technique requirement", cond := ["failing to comply with paragraph (a)"], refs := [⟨UsLaw.Cfr.T40.«s141.712», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.712», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.712», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.712», "a/4", some 4⟩], quote := "is a violation of the treatment technique" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.712», "b", some 6⟩, rules := [{ kind := .duty, who := "unfiltered systems", what := "provide specified Cryptosporidium inactivation", refs := [⟨UsLaw.Cfr.T40.«s141.712», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.712», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.713», "", none⟩], quote := "provide the level of inactivation for Cryptosporidium" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.712», "b/1", some 7⟩, rules := [{ kind := .duty, who := "unfiltered systems", what := "provide at least 2-log Cryptosporidium inactivation", cond := ["mean Cryptosporidium level is 0.01 oocysts/L or less"], amt := "2-log", quote := "provide at least 2-log Cryptosporidium inactivation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.712», "b/2", some 8⟩, rules := [{ kind := .duty, who := "unfiltered systems", what := "provide at least 3-log Cryptosporidium inactivation", cond := ["mean Cryptosporidium level is greater than 0.01 oocysts/L"], amt := "3-log", quote := "provide at least 3-log Cryptosporidium inactivation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.712», "c", some 9⟩, rules := [{ kind := .duty, who := "unfiltered systems", what := "use chlorine dioxide, ozone, or UV for Cryptosporidium", refs := [⟨UsLaw.Cfr.T40.«s141.720», "", none⟩], quote := "use chlorine dioxide, ozone, or UV" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.712», "c/1", some 10⟩, rules := [{ kind := .penalty, who := "systems using chlorine dioxide or ozone", what := "commit violation of treatment technique requirement", cond := ["failing inactivation on more than one day monthly"], refs := [⟨UsLaw.Cfr.T40.«s141.712», "b", some 6⟩], quote := "are in violation of the treatment technique" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.712», "c/2", some 11⟩, rules := [{ kind := .penalty, who := "systems using UV light", what := "commit violation of treatment technique requirement", cond := ["failing inactivation criteria under § 141.720(d)(3)(ii)"], refs := [⟨UsLaw.Cfr.T40.«s141.712», "b", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.720», "d/3/ii", some 15⟩], quote := "are in violation of the treatment technique" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.712», "d", some 12⟩, rules := [{ kind := .duty, who := "unfiltered systems", what := "meet combined inactivation requirements using minimum two disinfectants", refs := [⟨UsLaw.Cfr.T40.«s141.72», "a", some 0⟩], quote := "using a minimum of two disinfectants" },
+        { kind := .duty, who := "unfiltered systems", what := "achieve total required inactivation for a pathogen with each", refs := [⟨UsLaw.Cfr.T40.«s141.72», "a", some 0⟩], quote := "each of two disinfectants must separately achieve" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s141_713 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.713»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.713», "a", some 0⟩, rules := [{ kind := .duty, who := "filtered systems", what := "provide required Cryptosporidium treatment on compliance schedule", refs := [⟨UsLaw.Cfr.T40.«s141.710», "c", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.711», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.713», "c", some 2⟩], quote := "provide the level of treatment for Cryptosporidium" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.713», "b", some 1⟩, rules := [{ kind := .duty, who := "unfiltered systems", what := "provide required Cryptosporidium treatment on compliance schedule", refs := [⟨UsLaw.Cfr.T40.«s141.712», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.712», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.713», "c", some 2⟩], quote := "provide the level of treatment for Cryptosporidium" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.713», "c", some 2⟩, rules := [{ kind := .duty, who := "systems serving at least 100,000 people", what := "comply with Cryptosporidium treatment requirements", exc := ["State allows up to two additional years"], when := "no later than April 1, 2012", quote := "At least 100,000 people (i) April" },
+        { kind := .duty, who := "systems serving 50,000 to 99,999 people", what := "comply with Cryptosporidium treatment requirements", exc := ["State allows up to two additional years"], when := "no later than October 1, 2012", quote := "From 50,000 to 99,999 people (i)" },
+        { kind := .duty, who := "systems serving 10,000 to 49,999 people", what := "comply with Cryptosporidium treatment requirements", exc := ["State allows up to two additional years"], when := "no later than October 1, 2013", quote := "From 10,000 to 49,999 people (i)" },
+        { kind := .duty, who := "systems serving fewer than 10,000 people", what := "comply with Cryptosporidium treatment requirements", exc := ["State allows up to two additional years"], when := "no later than October 1, 2014", quote := "Fewer than 10,000 people (i) October" },
+        { kind := .power, who := "States", what := "allow up to additional two years for compliance", cond := ["systems making capital improvements"], amt := "2 years", quote := "States may allow up to an additional" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.713», "d", some 3⟩, rules := [{ kind := .duty, who := "filtered systems", what := "provide required Cryptosporidium treatment on State-approved schedule", cond := ["bin classification changes following second round monitoring"], refs := [⟨UsLaw.Cfr.T40.«s141.710», "d", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.711», "", none⟩], quote := "provide the level of treatment for Cryptosporidium" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.713», "e", some 4⟩, rules := [{ kind := .duty, who := "unfiltered systems", what := "meet Cryptosporidium treatment requirement on State-approved schedule", cond := ["mean Cryptosporidium level changes requiring different treatment"], refs := [⟨UsLaw.Cfr.T40.«s141.712», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.712», "a/2", some 2⟩], quote := "meet this treatment requirement on a schedule" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s141_714 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.714»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.714», "a", some 0⟩, rules := [{ kind := .duty, who := "systems using uncovered finished water storage facilities", what := "comply with conditions of this section", refs := [⟨UsLaw.Cfr.T40.«s141.714», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.714», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.714», "d", some 5⟩], quote := "comply with the conditions of this section" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.714», "b", some 1⟩, rules := [{ kind := .duty, who := "systems", what := "notify State of each uncovered finished water storage facility", when := "no later than April 1, 2008", quote := "notify the State of the use of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.714», "c", some 2⟩, rules := [{ kind := .duty, who := "systems", what := "meet paragraph (c)(1) or (c)(2) or comply with State schedule", when := "no later than April 1, 2009", refs := [⟨UsLaw.Cfr.T40.«s141.714», "c/1", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.714», "c/2", some 4⟩], quote := "meet the conditions of paragraph (c)(1) or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.714», "c/1", some 3⟩, rules := [{ kind := .duty, who := "systems", what := "cover any uncovered finished water storage facility", quote := "cover any uncovered finished water storage facility" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.714», "c/2", some 4⟩, rules := [{ kind := .duty, who := "systems", what := "treat discharge from uncovered storage facility to distribution system", amt := "4-log virus, 3-log Giardia, 2-log Crypto", quote := "treat the discharge from the uncovered finished" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.714», "d", some 5⟩, rules := [{ kind := .penalty, who := "noncompliant systems", what := "commit violation of treatment technique requirement", cond := ["failing to comply with requirements of this section"], quote := "is a violation of the treatment technique" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s141_715 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.715»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.715», "a/1", some 1⟩, rules := [{ kind := .effect, who := "systems", what := "receive treatment credits by meeting microbial toolbox conditions", refs := [⟨UsLaw.Cfr.T40.«s141.715», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.716», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.717», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.718», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.719», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.720», "", none⟩], quote := "receive the treatment credits listed in the" },
+        { kind := .duty, who := "systems", what := "apply treatment credits to meet Cryptosporidium treatment requirements", refs := [⟨UsLaw.Cfr.T40.«s141.711», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.712», "", none⟩], quote := "apply these treatment credits to meet the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.715», "a/2", some 2⟩, rules := [{ kind := .effect, who := "unfiltered systems", what := "eligible for microbial toolbox treatment credits under § 141.720 only", refs := [⟨UsLaw.Cfr.T40.«s141.720», "", none⟩], quote := "eligible for treatment credits for the microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.715», "b", some 3⟩, rules := [{ kind := .effect, who := "systems", what := "receive specified treatment credits for meeting summarized toolbox criteria", refs := [⟨UsLaw.Cfr.T40.«s141.716», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.717», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.718», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.719», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.720», "", none⟩], quote := "The following table summarizes options in the" }] }],
+    worded := [some 1, some 2, some 3] }
+
+noncomputable def c_s141_716 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.716»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a", some 0⟩, rules := [{ kind := .effect, who := "systems", what := "receive 0.5-log Cryptosporidium credit for compliant watershed control", amt := "0.5-log", quote := "receive 0.5-log Cryptosporidium treatment credit for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a/1", some 1⟩, rules := [{ kind := .duty, who := "systems applying for watershed credit", what := "notify State of intent", when := "at least 2 years before compliance date", refs := [⟨UsLaw.Cfr.T40.«s141.713», "", none⟩], quote := "notify the State of this intent no" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a/2", some 2⟩, rules := [{ kind := .duty, who := "systems", what := "submit proposed watershed control plan to State", when := "at least 1 year before compliance date", refs := [⟨UsLaw.Cfr.T40.«s141.716», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.716», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.716», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.716», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.713», "", none⟩], quote := "submit to the State a proposed watershed" },
+        { kind := .effect, who := "systems", what := "receive watershed control credit only if State approves plan", quote := "State must approve the watershed control plan" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "watershed control plan", what := "identify area of influence for future surveys", refs := [⟨UsLaw.Cfr.T40.«s141.716», "a/5/ii", some 11⟩], quote := "Identification of an “area of influence” outside" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "watershed control plan", what := "identify Cryptosporidium contamination sources and assess impact", quote := "Identification of both potential and actual sources" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "watershed control plan", what := "include analysis of effectiveness and feasibility of controls", quote := "An analysis of the effectiveness and feasibility" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "watershed control plan", what := "include statement of goals, actions, partners, resources, and schedule", quote := "statement of goals and specific actions the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a/3", some 7⟩, rules := [{ kind := .right, who := "systems with existing watershed control programs", what := "eligible to seek watershed control credit", cond := ["plan meets criteria and specifies reduction actions"], refs := [⟨UsLaw.Cfr.T40.«s141.716», "a/2", some 2⟩], quote := "programs in place on January 5," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a/4", some 8⟩, rules := [{ kind := .effect, who := "systems", what := "plan deemed approved and 0.5-log credit awarded", cond := ["State does not respond and other requirements met"], exc := ["State subsequently withdraws approval"], amt := "0.5-log", quote := "watershed control program will be considered approved" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a/5", some 9⟩, rules := [{ kind := .duty, who := "systems", what := "maintain 0.5-log Cryptosporidium credit by completing actions", refs := [⟨UsLaw.Cfr.T40.«s141.716», "a/5/i", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.716», "a/5/ii", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.716», "a/5/iii", some 14⟩], quote := "complete the actions in paragraphs (a)(5)(i)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a/5/i", some 10⟩, rules := [{ kind := .duty, who := "systems", what := "submit annual watershed control program status report to State", refs := [⟨UsLaw.Cfr.T40.«s141.716», "a/5/ii", some 11⟩], quote := "Submit an annual watershed control program status" },
+        { kind := .duty, who := "systems", what := "notify State prior to making significant changes to program", quote := "notify the State prior to making any" },
+        { kind := .duty, who := "systems", what := "list mitigation actions if change reduces source protection", quote := "list in its notification the actions the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a/5/ii", some 11⟩, rules := [{ kind := .duty, who := "systems", what := "undergo watershed sanitary survey and submit report to State", when := "every 3 years for CWS, 5 for noncommunity", quote := "Undergo a watershed sanitary survey every three" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a/5/ii/A", some 12⟩, rules := [{ kind := .duty, who := "watershed sanitary survey", what := "encompass area of influence, assess actions, identify new sources", quote := "watershed sanitary survey must meet the following" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a/5/ii/B", some 13⟩, rules := [{ kind := .duty, who := "systems", what := "undergo another watershed sanitary survey by State-required date", cond := ["State determines significant changes may have occurred"], refs := [⟨UsLaw.Cfr.T40.«s141.716», "a/5/ii", some 11⟩], quote := "undergo another watershed sanitary survey by a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a/5/iii", some 14⟩, rules := [{ kind := .duty, who := "systems", what := "make plan, annual reports, and survey reports publicly available", exc := ["State approves withholding for water supply security"], quote := "make the watershed control plan, annual status" },
+        { kind := .power, who := "State", what := "approve systems to withhold portions based on security considerations", quote := "State may approve systems to withhold from" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "a/6", some 15⟩, rules := [{ kind := .power, who := "State", what := "withdraw watershed control program treatment credit", cond := ["system is not carrying out approved plan"], quote := "State may withdraw the watershed control program" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "b/1", some 17⟩, rules := [{ kind := .permission, who := "systems", what := "conduct alternative source monitoring", refs := [⟨UsLaw.Cfr.T40.«s141.710», "", none⟩], quote := "system may conduct source water monitoring that" },
+        { kind := .permission, who := "systems", what := "determine bin classification based on alternative source monitoring", cond := ["State approves"], refs := [⟨UsLaw.Cfr.T40.«s141.710», "", none⟩], quote := "system may determine its bin classification under" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "b/2", some 18⟩, rules := [{ kind := .duty, who := "systems conducting alternative source monitoring", what := "monitor current plant intake concurrently", refs := [⟨UsLaw.Cfr.T40.«s141.716», "b/1", some 17⟩, ⟨UsLaw.Cfr.T40.«s141.701», "", none⟩], quote := "monitor their current plant intake concurrently as" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "b/3", some 19⟩, rules := [{ kind := .duty, who := "systems", what := "comply with source monitoring requirements for alternative source monitoring", refs := [⟨UsLaw.Cfr.T40.«s141.716», "b/1", some 17⟩, ⟨UsLaw.Cfr.T40.«s141.701», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.702», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.703», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.704», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.705», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.706», "", none⟩], quote := "must meet the requirements for source monitoring" },
+        { kind := .duty, who := "systems", what := "report alternative source monitoring results and supporting operating info", refs := [⟨UsLaw.Cfr.T40.«s141.716», "b/1", some 17⟩], quote := "report the alternative source monitoring results to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.716», "b/4", some 20⟩, rules := [{ kind := .duty, who := "systems", what := "relocate intake or permanently adopt withdrawal procedure", cond := ["bin classification determined using alternative source monitoring"], when := "no later than treatment compliance date", refs := [⟨UsLaw.Cfr.T40.«s141.710», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.713», "", none⟩], quote := "relocate the intake or permanently adopt the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s141_717 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.717»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "a", some 0⟩, rules := [{ kind := .effect, who := "systems", what := "receive 0.5-log Cryptosporidium credit for compliant presedimentation basin", amt := "0.5-log", refs := [⟨UsLaw.Cfr.T40.«s141.717», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.717», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.717», "a/3", some 3⟩], quote := "receive 0.5-log Cryptosporidium treatment credit for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "a/1", some 1⟩, rules := [{ kind := .duty, who := "presedimentation basin", what := "be in continuous operation treating entire plant flow", quote := "presedimentation basin must be in continuous" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "a/2", some 2⟩, rules := [{ kind := .duty, who := "systems", what := "continuously add coagulant to presedimentation basin", quote := "continuously add a coagulant to the presedimentation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "presedimentation basin", what := "meet performance criteria with 0.5-log mean turbidity reduction", amt := "0.5-log", quote := "Demonstrates at least 0.5-log mean reduction" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "presedimentation basin", what := "meet performance criteria by complying with State-approved removal criteria", amt := "0.5-log", quote := "Complies with State-approved performance criteria that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "b", some 6⟩, rules := [{ kind := .effect, who := "systems", what := "receive additional 0.5-log Cryptosporidium credit for two-stage lime softening", cond := ["chemical addition, precipitation separate, and all flow treated"], amt := "0.5-log", quote := "receive an additional 0.5-log Cryptosporidium" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "c", some 7⟩, rules := [{ kind := .effect, who := "systems", what := "receive Cryptosporidium treatment credit for bank filtration pretreatment", exc := ["using bank filtration when source monitoring began"], refs := [⟨UsLaw.Cfr.T40.«s141.717», "c/1", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.717», "c/2", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.717», "c/3", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.717», "c/4", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.717», "c/5", some 12⟩], quote := "receive Cryptosporidium treatment credit for bank" },
+        { kind := .duty, who := "systems using bank filtration when source monitoring begins", what := "collect samples as described in § 141.703(d)", refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.703», "d", some 5⟩], quote := "collect samples as described in § 141.703(d)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "c/1", some 8⟩, rules := [{ kind := .effect, who := "wells with ground water flow path of 25 to 49 feet", what := "receive 0.5-log treatment credit", amt := "0.5-log", refs := [⟨UsLaw.Cfr.T40.«s141.717», "c/4", some 11⟩], quote := "Wells with a ground water flow path" },
+        { kind := .effect, who := "wells with ground water flow path of at least 50 feet", what := "receive 1.0-log treatment credit", amt := "1.0-log", refs := [⟨UsLaw.Cfr.T40.«s141.717», "c/4", some 11⟩], quote := "wells with a ground water flow path" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "c/2", some 9⟩, rules := [{ kind := .effect, who := "wells", what := "eligible for bank filtration credit only if in granular aquifer", quote := "Only wells in granular aquifers are eligible" },
+        { kind := .duty, who := "systems", what := "characterize aquifer and demonstrate 90% core length has 10% fines", amt := "90 percent", quote := "characterize the aquifer at the well site" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "c/3", some 10⟩, rules := [{ kind := .effect, who := "wells", what := "eligible for treatment credit only if horizontal or vertical", quote := "Only horizontal and vertical wells are eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "c/4", some 11⟩, rules := [{ kind := .definition, who := "ground water flow path for vertical wells", what := "measured distance from high flow surface water edge to well screen", quote := "ground water flow path is the measured" },
+        { kind := .definition, who := "ground water flow path for horizontal wells", what := "measured distance from river bed under normal flow to closest screen", quote := "ground water flow path is the measured" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "c/5", some 12⟩, rules := [{ kind := .duty, who := "systems", what := "monitor each wellhead for turbidity at least every four hours", when := "while bank filtration process is in operation", quote := "monitor each wellhead for turbidity at least" },
+        { kind := .duty, who := "systems", what := "report to State and assess within 30 days", cond := ["monthly average turbidity exceeds 1 NTU"], when := "within 30 days", amt := "1 NTU", quote := "report this result to the State and" },
+        { kind := .power, who := "State", what := "revoke treatment credit until approved corrective actions implemented", cond := ["State determines microbial removal has been compromised"], quote := "State may revoke treatment credit until the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "c/6", some 13⟩, rules := [{ kind := .exemption, who := "springs and infiltration galleries", what := "not eligible for bank filtration treatment credit under this section", refs := [⟨UsLaw.Cfr.T40.«s141.718», "c", some 7⟩], quote := "Springs and infiltration galleries are not eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "c/7", some 14⟩, rules := [{ kind := .power, who := "State", what := "approve bank filtration Cryptosporidium credit based on demonstration study", amt := "> 1.0-log", refs := [⟨UsLaw.Cfr.T40.«s141.717», "c/1", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.717», "c/2", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.717», "c/3", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.717», "c/4", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.717», "c/5", some 12⟩, ⟨UsLaw.Cfr.T40.«s141.717», "c/7/i", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.717», "c/7/ii", some 16⟩], quote := "State may approve Cryptosporidium treatment credit" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "c/7/i", some 15⟩, rules := [{ kind := .duty, who := "demonstration study", what := "follow State protocol and collect Cryptosporidium or surrogate removal data", quote := "study must follow a State-approved protocol" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.717», "c/7/ii", some 16⟩, rules := [{ kind := .duty, who := "demonstration study", what := "sample production well and monitoring wells along shortest flow path", quote := "study must include sampling both from the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s141_718 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.718»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.718», "a", some 0⟩, rules := [{ kind := .effect, who := "conventional or direct filtration systems", what := "receive additional 0.5-log Cryptosporidium treatment credit", cond := ["meets criteria in this paragraph"], when := "during any qualifying month", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.74», "c", some 22⟩], quote := "receive an additional 0.5-log Cryptosporidium treatment" },
+        { kind := .duty, who := "conventional or direct filtration systems", what := "keep CFE turbidity <= 0.15 NTU in >= 95% measurements", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.74», "c", some 22⟩], quote := "Combined filter effluent (CFE) turbidity must" },
+        { kind := .procedure, who := "conventional or direct filtration systems", what := "measure turbidity as described in § 141.74(a) and (c)", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.74», "c", some 22⟩], quote := "Turbidity must be measured as described" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.718», "b", some 1⟩, rules := [{ kind := .effect, who := "conventional or direct filtration systems", what := "receive 0.5-log Cryptosporidium treatment credit", cond := ["meets criteria in this paragraph"], when := "during any qualifying month", refs := [⟨UsLaw.Cfr.T40.«s141.718», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.174», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.560», "", none⟩], quote := "receive 0.5-log Cryptosporidium treatment credit" },
+        { kind := .procedure, who := "conventional or direct filtration systems", what := "base compliance on individual filter turbidity monitoring", refs := [⟨UsLaw.Cfr.T40.«s141.174», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.560», "", none⟩], quote := "Compliance with these criteria must be" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.718», "b/1", some 2⟩, rules := [{ kind := .duty, who := "conventional or direct filtration systems", what := "keep individual filter turbidity <= 0.15 NTU in >= 95% measurements", when := "recorded each month", quote := "filtered water turbidity for each individual" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.718», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "conventional or direct filtration systems", what := "have measured turbidity > 0.3 NTU in two consecutive measurements", quote := "No individual filter may have a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.718», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "system failing b/1 or b/2", what := "does not receive treatment technique violation under § 141.711(c)", cond := ["State makes determinations in (i) and (ii)"], refs := [⟨UsLaw.Cfr.T40.«s141.718», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.718», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.718», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.718», "b/3/ii", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.711», "c", some 4⟩], quote := "does not receive a treatment technique" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.718», "b/3/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.718», "b/3/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.718», "c", some 7⟩, rules := [{ kind := .power, who := "State", what := "approve Cryptosporidium treatment credit for treatment processes", cond := ["study meets criteria in this paragraph"], refs := [⟨UsLaw.Cfr.T40.«s141.711», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.717», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.720», "", none⟩], quote := "State may approve Cryptosporidium treatment credit" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.718», "c/1", some 8⟩, rules := [{ kind := .prohibition, who := "systems", what := "receive prescribed treatment credit for toolbox option in demonstration study", refs := [⟨UsLaw.Cfr.T40.«s141.717», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.720», "", none⟩], quote := "Systems cannot receive the prescribed treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.718», "c/2", some 9⟩, rules := [{ kind := .duty, who := "systems", what := "follow State-approved protocol demonstrating Cryptosporidium reduction", quote := "demonstration of performance study must follow" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.718», "c/3", some 10⟩, rules := [{ kind := .procedure, who := "State", what := "approve demonstration of performance credit in writing", quote := "Approval by the State must be" },
+        { kind := .power, who := "State", what := "include ongoing monitoring and treatment performance criteria", quote := "State may designate such criteria where" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s141_719 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.719»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "a", some 0⟩, rules := [{ kind := .effect, who := "systems", what := "receive Cryptosporidium treatment credit up to 2.0-log or 2.5-log", cond := ["meeting criteria in paragraphs (a)(1) through (10)"], refs := [⟨UsLaw.Cfr.T40.«s141.719», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.719», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.719», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.719», "a/4", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.719», "a/5", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.719», "a/6", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.719», "a/7", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.719», "a/8", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.719», "a/9", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.719», "a/10", some 10⟩], quote := "receive Cryptosporidium treatment credit of up" },
+        { kind := .duty, who := "systems", what := "report challenge testing results to the State", refs := [⟨UsLaw.Cfr.T40.«s141.719», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.719», "a/9", some 9⟩], quote := "systems must report the results of" },
+        { kind := .duty, who := "systems", what := "treat entire plant flow taken from subpart H source", quote := "filters must treat the entire plant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "State", what := "base credit on challenge testing removal efficiency minus safety factor", amt := "1-log individual, 0.5-log series", refs := [⟨UsLaw.Cfr.T40.«s141.719», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.719», "a/9", some 9⟩], quote := "Cryptosporidium treatment credit awarded to bag" },
+        { kind := .permission, who := "systems", what := "use results from challenge testing conducted prior to January 5, 2006", refs := [⟨UsLaw.Cfr.T40.«s141.719», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.719», "a/9", some 9⟩], quote := "Systems may use results from challenge" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "a/2", some 2⟩, rules := [{ kind := .duty, who := "systems", what := "challenge test full-scale filters and housing in used configuration", quote := "Challenge testing must be performed on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "a/3", some 3⟩, rules := [{ kind := .duty, who := "systems", what := "conduct challenge testing using Cryptosporidium or equivalent surrogate", quote := "Challenge testing must be conducted using" },
+        { kind := .definition, who := "challenge particulate", what := "microorganism or surrogate used during challenge testing", quote := "used during challenge testing is referred" },
+        { kind := .duty, who := "systems", what := "determine challenge particulate concentration via discrete quantification", quote := "concentration of the challenge particulate must" },
+        { kind := .prohibition, who := "systems", what := "use gross measurements such as turbidity for challenge particulate", quote := "gross measurements such as turbidity may" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "a/4", some 4⟩, rules := [{ kind := .duty, who := "systems", what := "calculate maximum feed water concentration using specified equation", quote := "maximum feed water concentration that can" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "a/5", some 5⟩, rules := [{ kind := .duty, who := "systems", what := "conduct challenge testing at manufacturer maximum design flow rate", quote := "Challenge testing must be conducted at" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "a/6", some 6⟩, rules := [{ kind := .duty, who := "systems", what := "test each filter to reach 100 percent terminal pressure drop", quote := "Each filter evaluated must be tested" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "a/7", some 7⟩, rules := [{ kind := .procedure, who := "systems", what := "determine removal efficiency using LRV equation", quote := "Removal efficiency of a filter must" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "a/8", some 8⟩, rules := [{ kind := .duty, who := "systems", what := "challenge filter during three specified filtration cycle periods", quote := "Each filter tested must be challenged" },
+        { kind := .procedure, who := "systems", what := "assign filter LRV to minimum LRV observed across periods", quote := "LRV for the filter (LRVfilter) must" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "a/9", some 9⟩, rules := [{ kind := .procedure, who := "systems", what := "determine product line removal efficiency by minimum or 10th percentile", quote := "overall removal efficiency for the filter" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "a/10", some 10⟩, rules := [{ kind := .duty, who := "systems", what := "conduct and submit challenge testing if filter modification changes efficiency", quote := "challenge testing to demonstrate the removal" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/1", some 12⟩, rules := [{ kind := .effect, who := "systems", what := "receive membrane filtration Cryptosporidium credit equal to lower value", refs := [⟨UsLaw.Cfr.T40.«s141.719», "b/1/i", some 13⟩, ⟨UsLaw.Cfr.T40.«s141.719», "b/1/ii", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.2», "", none⟩], quote := "Systems receive Cryptosporidium treatment credit for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/1/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/1/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/2", some 15⟩, rules := [{ kind := .duty, who := "systems", what := "undergo challenge testing for membrane and report results to State", refs := [⟨UsLaw.Cfr.T40.«s141.719», "b/2/i", some 16⟩, ⟨UsLaw.Cfr.T40.«s141.719», "b/2/vii", some 22⟩], quote := "membrane used by the system must" },
+        { kind := .permission, who := "systems", what := "use challenge testing data prior to January 5, 2006", refs := [⟨UsLaw.Cfr.T40.«s141.719», "b/2/i", some 16⟩, ⟨UsLaw.Cfr.T40.«s141.719», "b/2/vii", some 22⟩], quote := "Systems may use data from challenge" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/2/i", some 16⟩, rules := [{ kind := .duty, who := "systems", what := "conduct challenge testing on full-scale or similar smaller-scale module", quote := "Challenge testing must be conducted on" },
+        { kind := .definition, who := "module", what := "smallest component housing specific membrane area with filtrate outlet", quote := "module is defined as the smallest" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/2/ii", some 17⟩, rules := [{ kind := .duty, who := "systems", what := "conduct challenge testing with Cryptosporidium oocysts or equivalent surrogate", quote := "Challenge testing must be conducted using Cryptosporidium" },
+        { kind := .definition, who := "challenge particulate", what := "organism or surrogate used during challenge testing", quote := "organism or surrogate used during challenge" },
+        { kind := .duty, who := "systems", what := "discretely quantify challenge particulate concentration in feed and filtrate", quote := "concentration of the challenge particulate, in" },
+        { kind := .prohibition, who := "systems", what := "use gross measurements like turbidity for membrane challenge particulate", quote := "gross measurements such as turbidity may not" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/2/iii", some 18⟩, rules := [{ kind := .duty, who := "systems", what := "calculate maximum feed concentration by formula: 3.16 × 10^6 × detection limit", quote := "Maximum Feed Concentration = 3.16 ×" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/2/iv", some 19⟩, rules := [{ kind := .duty, who := "systems", what := "conduct challenge testing at maximum design flux and process recovery", quote := "Challenge testing must be conducted under" },
+        { kind := .definition, who := "flux", what := "throughput of pressure driven membrane process per membrane area", quote := "Flux is defined as the throughput" },
+        { kind := .definition, who := "recovery", what := "volumetric percent of feed water converted to filtrate uninterrupted", quote := "Recovery is defined as the volumetric" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/2/v", some 20⟩, rules := [{ kind := .procedure, who := "systems", what := "calculate membrane module removal efficiency using LRV equation", quote := "Removal efficiency of a membrane module" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/2/vi", some 21⟩, rules := [{ kind := .procedure, who := "systems", what := "calculate LRVC-Test as lowest LRV or 10th percentile", quote := "removal efficiency of a membrane filtration" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/2/vii", some 22⟩, rules := [{ kind := .duty, who := "systems", what := "establish QCRV for non-destructive performance test via challenge test", quote := "challenge test must establish a quality" },
+        { kind := .duty, who := "systems", what := "apply performance test to un-challenge-tested production membrane modules", quote := "performance test must be applied to" },
+        { kind := .effect, who := "production modules", what := "ineligible for credit if not meeting established QCRV", quote := "Production modules that do not meet" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/2/viii", some 23⟩, rules := [{ kind := .duty, who := "systems", what := "conduct and submit additional challenge testing upon membrane modification", quote := "additional challenge testing to demonstrate the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/3", some 24⟩, rules := [{ kind := .duty, who := "systems", what := "conduct direct integrity testing meeting paragraphs (b)(3)(i) through (vi)", refs := [⟨UsLaw.Cfr.T40.«s141.719», "b/3/i", some 25⟩, ⟨UsLaw.Cfr.T40.«s141.719», "b/3/vi", some 32⟩], quote := "Systems must conduct direct integrity testing" },
+        { kind := .definition, who := "direct integrity test", what := "physical test applied to membrane unit to identify breaches", quote := "direct integrity test is defined as" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/3/i", some 25⟩, rules := [{ kind := .duty, who := "systems", what := "apply direct integrity test independently to each operating membrane unit", quote := "direct integrity test must be independently" },
+        { kind := .definition, who := "membrane unit", what := "group of membrane modules sharing common isolating valving", quote := "membrane unit is defined as a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/3/ii", some 26⟩, rules := [{ kind := .duty, who := "systems", what := "use direct integrity method with resolution of 3 micrometers or less", quote := "direct integrity method must have a" },
+        { kind := .definition, who := "resolution", what := "size of smallest integrity breach contributing to test response", quote := "resolution is defined as the size" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/3/iii", some 27⟩, rules := [{ kind := .duty, who := "systems", what := "use direct integrity test with sensitivity sufficient to verify credit", refs := [⟨UsLaw.Cfr.T40.«s141.719», "b/3/iii/A", some 28⟩, ⟨UsLaw.Cfr.T40.«s141.719», "b/3/iii/B", some 29⟩], quote := "direct integrity test must have a" },
+        { kind := .definition, who := "sensitivity", what := "maximum log removal value reliably verified by direct integrity test", quote := "sensitivity is defined as the maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/3/iii/A", some 28⟩, rules := [{ kind := .procedure, who := "systems", what := "calculate pressure or vacuum direct integrity test sensitivity by formula", quote := "direct integrity test sensitivity must be" },
+        { kind := .definition, who := "volumetric concentration factor", what := "ratio of suspended solids concentration on high-pressure side to feed", quote := "volumetric concentration factor is the ratio" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/3/iii/B", some 29⟩, rules := [{ kind := .procedure, who := "systems", what := "calculate marker direct integrity test sensitivity using LRVDIT formula", quote := "marker, the direct integrity test sensitivity" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/3/iv", some 30⟩, rules := [{ kind := .duty, who := "systems", what := "establish control limit within sensitivity limits indicative of integral unit", quote := "Systems must establish a control limit" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/3/v", some 31⟩, rules := [{ kind := .duty, who := "systems", what := "remove membrane unit from service if test exceeds control limit", refs := [⟨UsLaw.Cfr.T40.«s141.719», "b/3/iv", some 30⟩], quote := "system must remove the membrane unit" },
+        { kind := .duty, who := "systems", what := "conduct direct integrity test to verify membrane unit repairs", refs := [⟨UsLaw.Cfr.T40.«s141.719», "b/3/iv", some 30⟩], quote := "conduct a direct integrity test to" },
+        { kind := .permission, who := "systems", what := "return membrane unit to service only if test within limit", refs := [⟨UsLaw.Cfr.T40.«s141.719», "b/3/iv", some 30⟩], quote := "may return the membrane unit to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/3/vi", some 32⟩, rules := [{ kind := .duty, who := "systems", what := "conduct direct integrity testing on each unit at least daily", exc := ["State approves less frequent testing"], when := "each day unit is in operation", quote := "conduct direct integrity testing on each" },
+        { kind := .power, who := "State", what := "approve less frequent direct integrity testing", quote := "State may approve less frequent testing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/4", some 33⟩, rules := [{ kind := .duty, who := "systems", what := "conduct continuous indirect integrity monitoring on each membrane unit", exc := ["system implements continuous direct integrity testing"], refs := [⟨UsLaw.Cfr.T40.«s141.719», "b/3/i", some 25⟩, ⟨UsLaw.Cfr.T40.«s141.719», "b/3/v", some 31⟩, ⟨UsLaw.Cfr.T40.«s141.719», "b/4/i", some 34⟩, ⟨UsLaw.Cfr.T40.«s141.719», "b/4/v", some 38⟩], quote := "conduct continuous indirect integrity monitoring on" },
+        { kind := .definition, who := "indirect integrity monitoring", what := "monitoring aspect of filtrate water quality indicative of particulate removal", quote := "Indirect integrity monitoring is defined as" },
+        { kind := .duty, who := "systems", what := "submit monthly report to State of indirect monitoring triggers", quote := "Systems must submit a monthly report" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/4/i", some 34⟩, rules := [{ kind := .duty, who := "systems", what := "include continuous filtrate turbidity monitoring in indirect integrity monitoring", exc := ["State approves an alternative parameter"], quote := "continuous indirect integrity monitoring must include" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/4/ii", some 35⟩, rules := [{ kind := .duty, who := "systems", what := "conduct continuous monitoring at least once every 15 minutes", quote := "Continuous monitoring must be conducted at" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/4/iii", some 36⟩, rules := [{ kind := .duty, who := "systems", what := "conduct continuous monitoring separately on each membrane unit", quote := "Continuous monitoring must be separately conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/4/iv", some 37⟩, rules := [{ kind := .duty, who := "systems", what := "perform immediate direct integrity testing if turbidity > 0.15 NTU over 15 minutes", refs := [⟨UsLaw.Cfr.T40.«s141.719», "b/3/i", some 25⟩, ⟨UsLaw.Cfr.T40.«s141.719», "b/3/v", some 31⟩], quote := "direct integrity testing must immediately be" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "b/4/v", some 38⟩, rules := [{ kind := .duty, who := "systems", what := "perform immediate direct integrity testing if alternative parameter exceeds limit", refs := [⟨UsLaw.Cfr.T40.«s141.719», "b/3/i", some 25⟩, ⟨UsLaw.Cfr.T40.«s141.719», "b/3/v", some 31⟩], quote := "direct integrity testing must immediately be performed on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "c", some 39⟩, rules := [{ kind := .effect, who := "systems", what := "receive 0.5-log Cryptosporidium treatment credit for second stage filtration", cond := ["approved by State", "meets criteria"], amt := "0.5-log", quote := "Systems receive 0.5-log Cryptosporidium treatment" },
+        { kind := .duty, who := "State", what := "approve treatment credit based on assessment of filtration design", quote := "State must approve the treatment credit" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.719», "d", some 40⟩, rules := [{ kind := .effect, who := "systems", what := "receive 2.5-log Cryptosporidium credit for slow sand secondary filtration", cond := ["meets criteria", "approved by State"], exc := ["slow sand used as primary filtration"], amt := "2.5-log", quote := "Systems are eligible to receive 2.5-log" },
+        { kind := .duty, who := "State", what := "approve credit based on assessment of filtration design characteristics", quote := "State must approve the treatment credit based" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
+
+noncomputable def c_s141_72 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.72», "", none⟩, rules := [{ kind := .duty, who := "unfiltered surface water system", what := "provide required disinfection treatment", exc := ["State determines filtration required"], when := "beginning December 30, 1991", refs := [⟨UsLaw.Cfr.T40.«s141.72», "a", some 0⟩], quote := "must provide the disinfection treatment specified" },
+        { kind := .duty, who := "unfiltered ground water system under surface influence", what := "provide required disinfection treatment", exc := ["State determines filtration required"], when := "December 30, 1991 or 18 months post-determination", refs := [⟨UsLaw.Cfr.T40.«s141.72», "a", some 0⟩], quote := "must provide disinfection treatment specified in" },
+        { kind := .duty, who := "system required to filter", what := "comply with interim State disinfection requirements", when := "before filtration is installed", quote := "must comply with any interim disinfection" },
+        { kind := .duty, who := "filtered surface water system", what := "provide disinfection treatment", when := "June 29, 1993 or when installed", refs := [⟨UsLaw.Cfr.T40.«s141.72», "b", some 7⟩], quote := "must provide the disinfection treatment specified" },
+        { kind := .duty, who := "filtered ground water system under surface influence", what := "provide disinfection treatment", when := "by June 29, 1993 or when installed", refs := [⟨UsLaw.Cfr.T40.«s141.72», "b", some 7⟩], quote := "must provide disinfection treatment as specified" },
+        { kind := .effect, who := "noncomplying system", what := "deemed in treatment technique violation", quote := "is a treatment technique violation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.72», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.72», "a/1", some 1⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "ensure 3-log Giardia and 4-log virus inactivation", when := "daily except one day monthly", refs := [⟨UsLaw.Cfr.T40.«s141.74», "b/3", some 6⟩], quote := "must be sufficient to ensure at" },
+        { kind := .duty, who := "unfiltered public water system", what := "calculate daily CT values from parameters", when := "each day serving water", refs := [⟨UsLaw.Cfr.T40.«s141.74», "b/3", some 6⟩], quote := "must calculate the CT value(s) from" },
+        { kind := .permission, who := "system using disinfectant other than chlorine", what := "demonstrate alternative CT99.9 or operational parameters", refs := [⟨UsLaw.Cfr.T40.«s141.72», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.74», "b/3", some 6⟩], quote := "system may demonstrate to the State" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.72», "a/2", some 2⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "maintain redundant disinfection components or automatic shut-off", quote := "must have either (i) redundant components" },
+        { kind := .duty, who := "unfiltered public water system", what := "provide redundant components with auxiliary power and alarm", cond := ["State determines shut-off causes risk or fire interference"], quote := "system must comply with paragraph (a)(2)(i)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.72», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "unfiltered public water system", what := "allow entering residual disinfectant <0.2 mg/l over 4 hours", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.74», "b/5", some 18⟩], quote := "cannot be less than 0.2 mg/l" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.72», "a/4/i", some 5⟩, rules := [{ kind := .prohibition, who := "unfiltered public water system", what := "allow undetectable distribution disinfectant in >5% samples", when := "in 2 consecutive months", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.74», "b/6", some 19⟩], quote := "cannot be undetectable in more than" },
+        { kind := .effect, who := "distribution water with HPC <= 500/ml", what := "deemed to have detectable disinfectant residual", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩], quote := "deemed to have a detectable disinfectant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.72», "a/4/ii", some 6⟩, rules := [{ kind := .exemption, who := "system without HPC transport means", what := "distribution disinfectant residual requirements", cond := ["State determines adequate disinfection provided"], refs := [⟨UsLaw.Cfr.T40.«s141.72», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩], quote := "requirements of paragraph (a)(4)(i) of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.72», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.72», "b/1", some 8⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "ensure 3-log Giardia and 4-log virus inactivation/removal", quote := "must be sufficient to ensure that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.72», "b/2", some 9⟩, rules := [{ kind := .prohibition, who := "filtered public water system", what := "allow entering residual disinfectant <0.2 mg/l over 4 hours", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.74», "c/2", some 24⟩], quote := "cannot be less than 0.2 mg/l" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.72», "b/3/i", some 11⟩, rules := [{ kind := .prohibition, who := "filtered public water system", what := "allow undetectable distribution disinfectant in >5% samples", when := "in 2 consecutive months", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.74», "c/3", some 25⟩], quote := "cannot be undetectable in more than" },
+        { kind := .effect, who := "distribution water with HPC <= 500/ml", what := "deemed to have detectable disinfectant residual", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩], quote := "deemed to have a detectable disinfectant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.72», "b/3/ii", some 12⟩, rules := [{ kind := .exemption, who := "system without HPC transport means", what := "distribution disinfectant residual requirements", cond := ["State determines adequate disinfection provided"], refs := [⟨UsLaw.Cfr.T40.«s141.72», "b/3/i", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩], quote := "requirements of paragraph (b)(3)(i) of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 11, some 12] }
+
+noncomputable def c_s141_720 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.720»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.720», "a/1", some 1⟩, rules := [{ kind := .definition, who := "CT", what := "product of disinfectant contact time and concentration", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.74», "b", some 3⟩], quote := "CT is the product of the disinfectant" },
+        { kind := .duty, who := "systems with treatment credit for chlorine dioxide or ozone", what := "calculate CT at least once each day", refs := [⟨UsLaw.Cfr.T40.«s141.720», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.720», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.720», "c", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.74», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.74», "b", some 3⟩], quote := "must calculate CT at least once each day" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.720», "a/2", some 2⟩, rules := [{ kind := .permission, who := "systems with several disinfection segments in sequence", what := "calculate CT for each segment", refs := [⟨UsLaw.Cfr.T40.«s141.720», "a/2", some 2⟩], quote := "may calculate CT for each segment" },
+        { kind := .duty, who := "systems calculating CT for each segment", what := "add Cryptosporidium CT values to determine total plant CT", refs := [⟨UsLaw.Cfr.T40.«s141.720», "a/2", some 2⟩], quote := "systems must add the Cryptosporidium CT values" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.720», "b/1", some 4⟩, rules := [{ kind := .effect, who := "systems", what := "receive Cryptosporidium treatment credit by meeting chlorine dioxide CT value", refs := [⟨UsLaw.Cfr.T40.«s141.720», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.720», "b/1", some 4⟩], quote := "receive the Cryptosporidium treatment credit listed" },
+        { kind := .permission, who := "systems", what := "use equation to determine log credit between indicated values", refs := [⟨UsLaw.Cfr.T40.«s141.720», "b/1", some 4⟩], quote := "Systems may use this equation to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.720», "b/2", some 5⟩, rules := [{ kind := .effect, who := "systems", what := "receive Cryptosporidium treatment credit by meeting ozone CT values", refs := [⟨UsLaw.Cfr.T40.«s141.720», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.720», "b/2", some 5⟩], quote := "receive the Cryptosporidium treatment credit listed" },
+        { kind := .permission, who := "systems", what := "use equation to determine log credit between indicated values", refs := [⟨UsLaw.Cfr.T40.«s141.720», "b/2", some 5⟩], quote := "Systems may use this equation to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.720», "c", some 6⟩, rules := [{ kind := .power, who := "State", what := "approve alternative chlorine dioxide or ozone CT values", refs := [⟨UsLaw.Cfr.T40.«s141.720», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.720», "c", some 6⟩], quote := "State may approve alternative chlorine dioxide or" },
+        { kind := .duty, who := "State", what := "base approval on site-specific study following State-approved protocol", refs := [⟨UsLaw.Cfr.T40.«s141.720», "c", some 6⟩], quote := "State must base this approval on a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.720», "d", some 7⟩, rules := [{ kind := .effect, who := "systems", what := "receive pathogen treatment credits for UV reactors by achieving dose", refs := [⟨UsLaw.Cfr.T40.«s141.720», "d/1", some 8⟩], quote := "Systems receive Cryptosporidium, Giardia lamblia, and" },
+        { kind := .duty, who := "systems", what := "validate and monitor UV reactors to demonstrate achieving UV dose", refs := [⟨UsLaw.Cfr.T40.«s141.720», "d/2", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.720», "d/3", some 13⟩], quote := "Systems must validate and monitor UV reactors" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.720», "d/1", some 8⟩, rules := [{ kind := .effect, who := "systems", what := "treatment credits are for UV light at 254 nm", scope := "post-filter in filtered systems; unfiltered systems", refs := [⟨UsLaw.Cfr.T40.«s141.720», "d/1", some 8⟩], quote := "treatment credits listed in this table are" },
+        { kind := .duty, who := "systems seeking treatment credit for other lamp types", what := "demonstrate equivalent germicidal dose through reactor validation testing", refs := [⟨UsLaw.Cfr.T40.«s141.720», "d/2", some 9⟩], quote := "systems must demonstrate an equivalent germicidal dose" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.720», "d/2", some 9⟩, rules := [{ kind := .duty, who := "systems", what := "use UV reactors that underwent validation testing for operating conditions", refs := [⟨UsLaw.Cfr.T40.«s141.720», "d/1", some 8⟩], quote := "Systems must use UV reactors that have" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.720», "d/2/i", some 10⟩, rules := [{ kind := .duty, who := "systems", what := "account for specified factors when determining validated operating conditions", refs := [⟨UsLaw.Cfr.T40.«s141.720», "d/2", some 9⟩], quote := "systems must account for the following factors" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.720», "d/2/ii", some 11⟩, rules := [{ kind := .duty, who := "systems", what := "include full scale testing and test microorganism inactivation in validation", refs := [⟨UsLaw.Cfr.T40.«s141.720», "d/2", some 9⟩], quote := "Validation testing must include the following" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.720», "d/2/iii", some 12⟩, rules := [{ kind := .power, who := "State", what := "approve alternative approach to validation testing", refs := [⟨UsLaw.Cfr.T40.«s141.720», "d/2", some 9⟩], quote := "State may approve an alternative approach to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.720», "d/3/i", some 14⟩, rules := [{ kind := .duty, who := "systems", what := "monitor UV reactors to determine if operating within validated conditions", refs := [⟨UsLaw.Cfr.T40.«s141.720», "d/2", some 9⟩], quote := "Systems must monitor their UV reactors to" },
+        { kind := .duty, who := "systems", what := "verify calibration of UV sensors and recalibrate under approved protocol", refs := [⟨UsLaw.Cfr.T40.«s141.720», "d/3/i", some 14⟩], quote := "Systems must verify the calibration of UV" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.720», "d/3/ii", some 15⟩, rules := [{ kind := .duty, who := "systems seeking treatment credit for UV light", what := "treat at least 95 percent of delivered water within validated conditions", when := "each month", refs := [⟨UsLaw.Cfr.T40.«s141.720», "d/1", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.720», "d/2", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.720», "d/3/i", some 14⟩], quote := "systems must treat at least 95 percent" },
+        { kind := .duty, who := "systems", what := "demonstrate compliance by required monitoring", refs := [⟨UsLaw.Cfr.T40.«s141.720», "d/3/i", some 14⟩], quote := "Systems must demonstrate compliance with this condition" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15] }
+
+noncomputable def c_s141_721 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.721»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.721», "a", some 0⟩, rules := [{ kind := .duty, who := "systems", what := "report sampling schedules and source water monitoring results", exc := ["notify State of meeting § 141.701(d) criteria"], refs := [⟨UsLaw.Cfr.T40.«s141.701», "d", some 16⟩, ⟨UsLaw.Cfr.T40.«s141.702», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.706», "", none⟩], quote := "Systems must report sampling schedules under § 141.702" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.721», "b", some 1⟩, rules := [{ kind := .duty, who := "systems", what := "report use of uncovered finished water storage facilities to State", refs := [⟨UsLaw.Cfr.T40.«s141.714», "", none⟩], quote := "Systems must report the use of uncovered" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.721», "c", some 2⟩, rules := [{ kind := .duty, who := "filtered systems", what := "report Cryptosporidium bin classification", refs := [⟨UsLaw.Cfr.T40.«s141.710», "", none⟩], quote := "Filtered systems must report their Cryptosporidium bin" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.721», "d", some 3⟩, rules := [{ kind := .duty, who := "unfiltered systems", what := "report mean source water Cryptosporidium level", refs := [⟨UsLaw.Cfr.T40.«s141.712», "", none⟩], quote := "Unfiltered systems must report their mean source" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.721», "e", some 4⟩, rules := [{ kind := .duty, who := "systems", what := "report disinfection profiles and benchmarks to State", when := "prior to significant change in disinfection practice", refs := [⟨UsLaw.Cfr.T40.«s141.708», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.709», "", none⟩], quote := "Systems must report disinfection profiles and benchmarks" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.721», "f", some 5⟩, rules := [{ kind := .duty, who := "systems using microbial toolbox options", what := "report to State in accordance with table", refs := [⟨UsLaw.Cfr.T40.«s141.711», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.712», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.713», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.720», "", none⟩], quote := "Systems must report to the State in" },
+        { kind := .power, who := "State", what := "approve system to certify operation rather than reporting monthly data", refs := [⟨UsLaw.Cfr.T40.«s141.721», "f", some 5⟩], quote := "State may approve a system to certify" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s141_722 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.722»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.722», "a", some 0⟩, rules := [{ kind := .duty, who := "systems", what := "keep initial and second round source water monitoring results", when := "until 3 years after bin classification or mean determination", refs := [⟨UsLaw.Cfr.T40.«s141.701», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.701», "b", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.710», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.712», "", none⟩], quote := "Systems must keep results from the initial" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.722», "b", some 1⟩, rules := [{ kind := .duty, who := "systems", what := "keep notification of not conducting source water monitoring", when := "for 3 years", refs := [⟨UsLaw.Cfr.T40.«s141.701», "d", some 16⟩], quote := "Systems must keep any notification to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.722», "c", some 2⟩, rules := [{ kind := .duty, who := "systems", what := "keep microbial toolbox and uncovered reservoir treatment monitoring results", when := "for 3 years", refs := [⟨UsLaw.Cfr.T40.«s141.714», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.716», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.720», "", none⟩], quote := "Systems must keep the results of treatment" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s141_723 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.723»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.723», "a", some 0⟩, rules := [{ kind := .definition, who := "sanitary survey", what := "onsite review of water source, facilities, equipment, operation, maintenance, compliance", refs := [⟨UsLaw.Cfr.T40.«s141.723», "a", some 0⟩], quote := "sanitary survey is an onsite review of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.723», "b", some 1⟩, rules := [{ kind := .definition, who := "significant deficiency", what := "defect, failure, or malfunction causing or risking contamination introduction", refs := [⟨UsLaw.Cfr.T40.«s141.723», "b", some 1⟩], quote := "significant deficiency includes a defect in design" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.723», "c", some 2⟩, rules := [{ kind := .duty, who := "systems", what := "respond in writing to significant deficiencies identified in survey reports", when := "no later than 45 days after receipt", refs := [⟨UsLaw.Cfr.T40.«s141.723», "c", some 2⟩], quote := "systems must respond in writing to significant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.723», "d", some 3⟩, rules := [{ kind := .duty, who := "systems", what := "correct significant deficiencies according to approved or reported schedule", cond := ["deficiencies are within control of system"], refs := [⟨UsLaw.Cfr.T40.«s141.723», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.723», "d", some 3⟩], quote := "Systems must correct significant deficiencies identified in" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s141_73 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.73», "", none⟩, rules := [{ kind := .duty, who := "non-avoiding surface or ground water system", what := "provide required disinfection and filtration treatment", when := "June 29, 1993 or 18 months post-failure", refs := [⟨UsLaw.Cfr.T40.«s141.71», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.71», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.72», "b", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.73», "a", some 0⟩], quote := "must provide treatment consisting of both" },
+        { kind := .effect, who := "noncomplying system", what := "deemed in treatment technique violation", quote := "is a treatment technique violation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.73», "a/1", some 1⟩, rules := [{ kind := .duty, who := "conventional or direct filtration system", what := "maintain filtered water turbidity <= 0.5 NTU", when := "in >= 95% monthly measurements", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.74», "c/1", some 23⟩], quote := "turbidity level of representative samples of" },
+        { kind := .power, who := "State", what := "substitute higher turbidity limit for qualified system", amt := "<= 1 NTU in 95% samples", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.74», "c/1", some 23⟩], quote := "State may substitute this higher turbidity" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.73», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "conventional or direct filtration system", what := "allow filtered water turbidity to exceed 5 NTU", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.74», "c/1", some 23⟩], quote := "must at no time exceed 5" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.73», "a/3", some 3⟩, rules := [{ kind := .duty, who := "conventional/direct system serving >= 10,000", what := "meet enhanced turbidity requirements", when := "beginning January 1, 2002", refs := [⟨UsLaw.Cfr.T40.«s141.173», "a", some 0⟩], quote := "systems serving at least 10,000" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.73», "a/4", some 4⟩, rules := [{ kind := .duty, who := "conventional/direct system serving < 10,000", what := "meet small system turbidity requirements", when := "beginning January 1, 2005", refs := [⟨UsLaw.Cfr.T40.«s141.550», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.553», "", none⟩], quote := "systems serving fewer than 10,000" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.73», "b/1", some 6⟩, rules := [{ kind := .duty, who := "slow sand filtration system", what := "maintain filtered water turbidity <= 1 NTU", when := "in >= 95% monthly measurements", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.74», "c/1", some 23⟩], quote := "turbidity level of representative samples of" },
+        { kind := .power, who := "State", what := "substitute higher turbidity limit if no disinfection interference", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.74», "c/1", some 23⟩], quote := "State may substitute this higher turbidity" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.73», "b/2", some 7⟩, rules := [{ kind := .prohibition, who := "slow sand filtration system", what := "allow filtered water turbidity to exceed 5 NTU", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.74», "c/1", some 23⟩], quote := "must at no time exceed 5" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.73», "c/1", some 9⟩, rules := [{ kind := .duty, who := "diatomaceous earth filtration system", what := "maintain filtered water turbidity <= 1 NTU", when := "in >= 95% monthly measurements", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.74», "c/1", some 23⟩], quote := "turbidity level of representative samples of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.73», "c/2", some 10⟩, rules := [{ kind := .prohibition, who := "diatomaceous earth filtration system", what := "allow filtered water turbidity to exceed 5 NTU", refs := [⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.74», "c/1", some 23⟩], quote := "must at no time exceed 5" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.73», "d", some 11⟩, rules := [{ kind := .permission, who := "public water system", what := "use alternative filtration technology", cond := ["demonstrates pathogen inactivation/removal to State"], refs := [⟨UsLaw.Cfr.T40.«s141.72», "b", some 7⟩], quote := "may use a filtration technology not" },
+        { kind := .duty, who := "system demonstrating alternative filtration", what := "meet slow sand filtration requirements", refs := [⟨UsLaw.Cfr.T40.«s141.73», "b", some 5⟩], quote := "requirements of paragraph (b) of this" },
+        { kind := .duty, who := "alternative system serving >= 10,000", what := "meet enhanced other filtration requirements", when := "beginning January 1, 2002", refs := [⟨UsLaw.Cfr.T40.«s141.173», "b", some 4⟩], quote := "systems serving at least 10,000" },
+        { kind := .duty, who := "alternative system serving < 10,000", what := "meet small system other filtration requirements", when := "beginning January 14, 2005", refs := [⟨UsLaw.Cfr.T40.«s141.550», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.553», "", none⟩], quote := "systems serving fewer than 10,000" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11] }
+
+noncomputable def c_s141_74 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.74»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "a", some 0⟩, rules := [{ kind := .permission, who := "public water system", what := "use only specified or approved methods for compliance", refs := [⟨UsLaw.Cfr.T40.«s141.71», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.72», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.73», "", none⟩], quote := "Only the analytical method(s) specified in this" },
+        { kind := .duty, who := "public water system", what := "conduct pH, turbidity, temperature, and residual measurements by State-approved person", quote := "must be conducted by a person approved" },
+        { kind := .duty, who := "public water system", what := "conduct total coliforms, fecal coliforms, and HPC measurements by certified laboratory", quote := "must be conducted by a laboratory certified" },
+        { kind := .effect, who := "laboratory certified for total coliforms", what := "deemed certified for fecal coliforms and HPC analysis | until: laboratory certification criteria are developed", quote := "is deemed certified for fecal coliforms" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩, rules := [{ kind := .duty, who := "public water system", what := "conduct pH and temperature analysis per § 141.23(k)(1)", refs := [⟨UsLaw.Cfr.T40.«s141.23», "k/1", some 59⟩], quote := "must conduct analysis of pH and temperature" },
+        { kind := .duty, who := "public water system", what := "conduct coliforms, heterotrophic bacteria, and turbidity analysis per specified methods", quote := "must conduct analysis of total coliforms" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "a/2", some 2⟩, rules := [{ kind := .duty, who := "public water system", what := "measure residual disinfectant concentrations with specified analytical methods", quote := "must measure residual disinfectant concentrations with" },
+        { kind := .permission, who := "public water system", what := "measure free and combined chlorine with DPD colorimetric test kits", cond := ["approved by the State"], quote := "also may be measured by using" },
+        { kind := .power, who := "State", what := "approve use of ITS free chlorine test strip", quote := "States may approve the use of" },
+        { kind := .permission, who := "public water system", what := "measure free and total chlorine residuals continuously", cond := ["chemistry, accuracy, and precision remain the same"], quote := "may be measured continuously by adapting" },
+        { kind := .duty, who := "public water system", what := "calibrate continuous monitoring instruments at least every five days", quote := "must be calibrated with a grab sample" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b", some 3⟩, rules := [{ kind := .duty, who := "public water system", what := "begin monitoring under paragraph (b)", exc := ["State determined filtration required in writing"], when := "December 31, 1990, or 6 months post-determination", quote := "must begin monitoring, as specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/1", some 4⟩, rules := [{ kind := .duty, who := "public water system", what := "perform fecal or total coliform density measurements on source water", refs := [⟨UsLaw.Cfr.T40.«s141.71», "a/1", some 1⟩], quote := "measurements as required by § 141.71(a)(1) must" },
+        { kind := .duty, who := "public water system", what := "sample fecal or total coliforms at minimum weekly frequency", quote := "must sample for fecal or total coliforms" },
+        { kind := .duty, who := "public water system", what := "measure coliform density daily when source water turbidity exceeds 1 NTU", exc := ["State determines logistical reasons prevent analysis in 30h"], quote := "one fecal or total coliform density measurement" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/2", some 5⟩, rules := [{ kind := .duty, who := "public water system", what := "perform turbidity measurements on source water grab samples every four hours", refs := [⟨UsLaw.Cfr.T40.«s141.71», "a/2", some 2⟩], quote := "measurements as required by § 141.71(a)(2) must" },
+        { kind := .permission, who := "public water system", what := "substitute continuous turbidity monitoring for grab sample monitoring", cond := ["validated for accuracy using State-approved protocol"], quote := "may substitute continuous turbidity monitoring for grab" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/3", some 6⟩, rules := [{ kind := .duty, who := "public water system", what := "determine total inactivation ratio daily based on CT99.9 values", quote := "total inactivation ratio for each day that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/3/i", some 7⟩, rules := [{ kind := .duty, who := "public water system", what := "measure disinfected water temperature at least once per day", quote := "temperature of the disinfected water must be" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/3/ii", some 8⟩, rules := [{ kind := .duty, who := "public water system", what := "measure disinfected water pH daily at each chlorine sampling point", cond := ["system uses chlorine"], quote := "pH of the disinfected water must" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/3/iii", some 9⟩, rules := [{ kind := .duty, who := "public water system", what := "determine disinfectant contact time(s) daily during peak hourly flow", quote := "contact time(s) (“T”) must be determined" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/3/iv", some 10⟩, rules := [{ kind := .duty, who := "public water system", what := "measure residual disinfectant concentration daily during peak hourly flow", quote := "residual disinfectant concentration(s) (“C”) of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/3/v", some 11⟩, rules := [{ kind := .permission, who := "public water system", what := "demonstrate adequate CT99.9 values or operational parameters to State", cond := ["system uses disinfectant other than chlorine"], refs := [⟨UsLaw.Cfr.T40.«s141.72», "a/1", some 1⟩], quote := "system may demonstrate to the State" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/4/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/4/i/A", some 14⟩, rules := [{ kind := .effect, who := "public water system", what := "achieve 99.9 percent Giardia lamblia inactivation requirement", cond := ["CTcalc/CT99.9 ≥ 1.0 at first customer"], quote := "99.9 percent Giardia lamblia inactivation requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/4/i/B", some 15⟩, rules := [{ kind := .duty, who := "public water system", what := "calculate total inactivation ratio using sequential CTcalc/CT99.9 values", quote := "following method must be used to calculate" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/4/ii", some 16⟩, rules := [{ kind := .duty, who := "public water system", what := "determine CT value of each sequence and calculate total inactivation ratio", cond := ["system uses multiple disinfectant application points"], refs := [⟨UsLaw.Cfr.T40.«s141.72», "a", some 0⟩], quote := "must determine the CT value of each" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/4/iii", some 17⟩, rules := [{ kind := .permission, who := "public water system", what := "calculate total percent inactivation using equation", quote := "total percent inactivation for a system with" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/5", some 18⟩, rules := [{ kind := .duty, who := "public water system", what := "monitor residual disinfectant concentration entering distribution system continuously", quote := "entering the distribution system must be monitored" },
+        { kind := .permission, who := "public water system", what := "conduct grab sampling every 4 hours for up to 5 days", cond := ["continuous monitoring equipment fails"], quote := "grab sampling every 4 hours may be" },
+        { kind := .permission, who := "public water system serving ≤3,300 persons", what := "take grab samples in lieu of continuous monitoring on ongoing basis", quote := "may take grab samples in lieu of" },
+        { kind := .duty, who := "public water system", what := "take grab sample every 4 hours | until: residual concentration is ≥ 0.2 mg/l", when := "residual disinfectant concentration falls below 0.2 mg/l", quote := "must take a grab sample every 4" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/6/i", some 20⟩, rules := [{ kind := .duty, who := "public water system", what := "measure residual disinfectant concentration at coliform sampling points and times", when := "beginning April 1, 2016", refs := [⟨UsLaw.Cfr.T40.«s141.854», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.855», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.856», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.857», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.858», "", none⟩], quote := "residual disinfectant concentration must be measured at" },
+        { kind := .power, who := "State", what := "allow disinfectant residual sampling at alternative distribution system points", cond := ["system uses surface/GWUDI and groundwater sources"], quote := "State may allow a public water system" },
+        { kind := .permission, who := "public water system", what := "measure HPC in lieu of residual disinfectant concentration", refs := [⟨UsLaw.Cfr.T40.«s141.74», "b/6/i", some 20⟩, ⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩], quote := "may be measured in lieu of residual" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "b/6/ii", some 21⟩, rules := [{ kind := .exemption, who := "public water system", what := "requirements of paragraph (b)(6)(i) do not apply", cond := ["no means to transport/analyze HPC and adequate disinfection provided"], refs := [⟨UsLaw.Cfr.T40.«s141.74», "b/6/i", some 20⟩, ⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩], quote := "requirements of paragraph (b)(6)(i) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "c", some 22⟩, rules := [{ kind := .duty, who := "public water system", what := "monitor under paragraph (c)", when := "beginning June 29, 1993, or when filtration installed", quote := "must monitor in accordance with this paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "c/1", some 23⟩, rules := [{ kind := .duty, who := "public water system", what := "perform filtered water turbidity measurements every four hours", refs := [⟨UsLaw.Cfr.T40.«s141.73», "", none⟩], quote := "measurements as required by § 141.73 must" },
+        { kind := .permission, who := "public water system", what := "substitute continuous turbidity monitoring for grab sample monitoring", cond := ["validated for accuracy using State-approved protocol"], quote := "may substitute continuous turbidity monitoring for grab" },
+        { kind := .power, who := "State", what := "reduce turbidity sampling frequency to once per day", cond := ["slow sand/other filtration and monitoring indicates effective performance"], quote := "State may reduce the sampling frequency" },
+        { kind := .power, who := "State", what := "reduce turbidity sampling frequency to once per day for systems serving ≤500 persons", cond := ["State determines monitoring indicates effective performance"], quote := "State may reduce the turbidity sampling" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "c/2", some 24⟩, rules := [{ kind := .duty, who := "public water system", what := "monitor residual disinfectant concentration entering distribution system continuously", quote := "entering the distribution system must be monitored" },
+        { kind := .permission, who := "public water system", what := "conduct grab sampling every 4 hours for up to 5 days", cond := ["continuous monitoring equipment fails"], quote := "grab sampling every 4 hours may be" },
+        { kind := .permission, who := "public water system serving ≤3,300 persons", what := "take grab samples daily in lieu of continuous monitoring", quote := "may take grab samples in lieu of" },
+        { kind := .duty, who := "public water system", what := "take grab sample every 4 hours | until: residual concentration is ≥ 0.2 mg/l", when := "residual disinfectant concentration falls below 0.2 mg/l", quote := "must take a grab sample every 4" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "c/3/i", some 26⟩, rules := [{ kind := .duty, who := "public water system", what := "measure residual disinfectant concentration at coliform sampling points and times", when := "beginning April 1, 2016", refs := [⟨UsLaw.Cfr.T40.«s141.854», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.855», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.856», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.857», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.858», "", none⟩], quote := "residual disinfectant concentration must be measured at" },
+        { kind := .power, who := "State", what := "allow disinfectant residual sampling at alternative distribution system points", cond := ["system uses surface/GWUDI and groundwater sources"], quote := "State may allow a public water system" },
+        { kind := .permission, who := "public water system", what := "measure HPC in lieu of residual disinfectant concentration", refs := [⟨UsLaw.Cfr.T40.«s141.74», "c/3/i", some 26⟩, ⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩], quote := "may be measured in lieu of residual" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.74», "c/3/ii", some 27⟩, rules := [{ kind := .exemption, who := "public water system", what := "requirements of paragraph (c)(3)(i) do not apply", cond := ["no means to transport/analyze HPC and adequate disinfection provided"], refs := [⟨UsLaw.Cfr.T40.«s141.74», "c/3/i", some 26⟩, ⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩], quote := "requirements of paragraph (c)(3)(i) of this" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 26, some 27] }
+
+noncomputable def c_s141_75 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a", some 0⟩, rules := [{ kind := .duty, who := "unfiltered surface water system", what := "report monthly to State information in paragraph (a)", exc := ["State determined filtration required in writing"], when := "beginning December 31, 1990", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/3", some 30⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/4", some 31⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/5/i", some 33⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/5/ii", some 34⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/5/iii", some 35⟩], quote := "must report monthly to the State" },
+        { kind := .power, who := "State", what := "specify alternative reporting requirements until filtration in place", cond := ["State determined filtration required in writing"], quote := "State may specify alternative reporting requirements" },
+        { kind := .duty, who := "unfiltered groundwater under direct surface influence system", what := "report monthly to State information in paragraph (a)", exc := ["State determined filtration required in writing"], when := "later of Dec 31, 1990 or 6 mos after determination", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/3", some 30⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/4", some 31⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/5/i", some 33⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/5/ii", some 34⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/5/iii", some 35⟩], quote := "must report monthly to the State" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/1", some 1⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report source water quality information to State", when := "within 10 days after end of month", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/1/v", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/1/vi", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/1/vii", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/1/viii", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/1/ix", some 10⟩], quote := "must be reported to the State within 10 days" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report cumulative number of months results reported", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/1", some 1⟩], quote := "cumulative number of months for which results are reported" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report coliform sample counts, collection dates, turbidity exceedances", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/1", some 1⟩], quote := "number of fecal and/or total coliform samples" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report monthly samples meeting coliform limits", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/1", some 1⟩], quote := "number of samples during the month" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report cumulative coliform samples during previous six months", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/1", some 1⟩], quote := "cumulative number of fecal or total coliform samples" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report cumulative samples meeting coliform limits in past six months", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/1", some 1⟩], quote := "cumulative number of samples that had equal" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/1/vi", some 7⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report percentage of samples meeting coliform limits past six months", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/1", some 1⟩], quote := "percentage of samples that had equal" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/1/vii", some 8⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report maximum turbidity, exceedance dates over 5 NTU, reporting dates", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/1", some 1⟩], quote := "maximum turbidity level measured during the month" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/1/viii", some 9⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report dates and counts of turbidity exceedances over 5 NTU", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/1", some 1⟩], quote := "dates and cumulative number of events" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/1/ix", some 10⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report dates and counts of turbidity exceedances over 120 months", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/1", some 1⟩], quote := "For the first 120 months of recordkeeping" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2", some 11⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report specified disinfection information to State", when := "within 10 days after end of month", refs := [⟨UsLaw.Cfr.T40.«s141.74», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/i", some 12⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/ii", some 13⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/iii", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/iv", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/v", some 16⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/vi", some 17⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/vii", some 18⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii", some 19⟩], quote := "must be reported to the State within 10 days" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/i", some 12⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report daily lowest residual disinfectant concentration", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2", some 11⟩], quote := "lowest measurement of residual disinfectant concentration" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/ii", some 13⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report dates and duration residual fell below 0.2 mg/l", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2", some 11⟩], quote := "date and duration of each period" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/iii", some 14⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report daily residual disinfectant concentrations and contact times", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2", some 11⟩], quote := "daily residual disinfectant concentration(s) (in mg/l)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/iv", some 15⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report daily pH measurements following chlorine disinfection", cond := ["chlorine is used"], refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2", some 11⟩], quote := "daily measurement(s) of pH of disinfected water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/v", some 16⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report daily water temperature in degrees C following disinfection", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2", some 11⟩], quote := "daily measurement(s) of water temperature" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/vi", some 17⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report daily CTcalc and CTcalc/CT99.9 values", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2", some 11⟩], quote := "daily CTcalc and CTcalc/CT99.9 values" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/vii", some 18⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report daily determination of adequate cyst and virus inactivation", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2", some 11⟩], quote := "daily determination of whether disinfection achieves adequate" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/A", some 20⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report number of instances residual disinfectant measured", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii", some 19⟩], quote := "residual disinfectant concentration is measured" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/B", some 21⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report instances residual not measured but HPC measured", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii", some 19⟩], quote := "residual disinfectant concentration is not measured but" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/C", some 22⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report instances residual measured not detected and no HPC measured", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii", some 19⟩], quote := "residual disinfectant concentration is measured but not" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/D", some 23⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report instances residual detected and HPC > 500/ml", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii", some 19⟩], quote := "residual disinfectant concentration is detected and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/E", some 24⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report instances residual not measured and HPC > 500/ml", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii", some 19⟩], quote := "residual disinfectant concentration is not measured and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/F", some 25⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "report V value for current and previous month", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii", some 19⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/A", some 20⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/B", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/C", some 22⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/D", some 23⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/E", some 24⟩], quote := "value of “V” in the following formula" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/G", some 26⟩, rules := [{ kind := .exemption, who := "public water system", what := "paragraph (a)(2)(viii)(A)-(F) reporting requirements", cond := ["State determines no transport means and adequate disinfection"], refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/A", some 20⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/B", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/C", some 22⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/D", some 23⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/E", some 24⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/viii/F", some 25⟩, ⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩], quote := "requirements of paragraph (a)(2)(viii) (A)-(F) of this section do not apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/ix", some 27⟩, rules := [{ kind := .exemption, who := "public water system", what := "reporting data in paragraphs (a)(2)(i) and (iii)-(vi)", cond := ["all data on file", "State criteria met"], refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2/i", some 12⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/iii", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/iv", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/v", some 16⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/vi", some 17⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/ix/A", some 28⟩, ⟨UsLaw.Cfr.T40.«s141.75», "a/2/ix/B", some 29⟩], quote := "need not report the data listed" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/ix/A", some 28⟩, rules := [{ kind := .effect, who := "State criteria", what := "requires submission of (a)(2)(i)-(viii) data for at least 12 months", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2/ix", some 27⟩], quote := "submitted to the State all the information" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/2/ix/B", some 29⟩, rules := [{ kind := .effect, who := "State criteria", what := "requires State determination that filtration treatment is not required", refs := [⟨UsLaw.Cfr.T40.«s141.75», "a/2/ix", some 27⟩], quote := "State has determined that the system is not required" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/3", some 30⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "provide report summarizing watershed control program compliance", when := "within 10 days after federal fiscal year", refs := [⟨UsLaw.Cfr.T40.«s141.71», "b/2", some 9⟩], quote := "must provide to the State a report" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/4", some 31⟩, rules := [{ kind := .duty, who := "unfiltered public water system", what := "provide report on annual on-site inspection", exc := ["inspection was conducted by the State"], when := "within 10 days after federal fiscal year", refs := [⟨UsLaw.Cfr.T40.«s141.71», "b/3", some 13⟩], quote := "must provide to the State a report" },
+        { kind := .duty, who := "State", what := "provide copy of inspection report to public water system", cond := ["inspection was conducted by the State"], quote := "State must provide a copy of its report" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/5/i", some 33⟩, rules := [{ kind := .duty, who := "public water system", what := "report waterborne disease outbreak to State", when := "as soon as possible, no later than next business day", quote := "must report that occurrence to the State" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/5/ii", some 34⟩, rules := [{ kind := .duty, who := "public water system", what := "consult with primacy agency regarding turbidity exceedance over 5 NTU", when := "as soon as practical, no later than 24 hours", refs := [⟨UsLaw.Cfr.T40.«s141.203», "b/3", some 4⟩], quote := "must consult with the primacy agency as soon" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "a/5/iii", some 35⟩, rules := [{ kind := .duty, who := "public water system", what := "notify State when residual falls below 0.2 mg/l", when := "as soon as possible, no later than next business day", quote := "must notify the State as soon as possible" },
+        { kind := .duty, who := "public water system", what := "notify State whether residual restored to 0.2 mg/l in 4 hours", when := "by end of next business day", quote := "notify the State by the end of the next" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b", some 36⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "report monthly to State information in paragraph (b)", when := "beginning June 29, 1993, or when filtration installed", refs := [⟨UsLaw.Cfr.T40.«s141.75», "b/1", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2", some 41⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/3/i", some 54⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/3/ii", some 55⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/3/iii", some 56⟩], quote := "must report monthly to the State the information" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/1", some 37⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "report turbidity measurements under § 141.74(c)(1) to State", when := "within 10 days after end of month", refs := [⟨UsLaw.Cfr.T40.«s141.74», "c/1", some 23⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/1/i", some 38⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/1/ii", some 39⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/1/iii", some 40⟩], quote := "must be reported within 10 days after" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/1/i", some 38⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "report total number of filtered water turbidity measurements", refs := [⟨UsLaw.Cfr.T40.«s141.75», "b/1", some 37⟩], quote := "total number of filtered water turbidity measurements" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/1/ii", some 39⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "report number and percentage of turbidity measurements meeting limits", refs := [⟨UsLaw.Cfr.T40.«s141.75», "b/1", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.73», "", none⟩], quote := "number and percentage of filtered water turbidity" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/1/iii", some 40⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "report date and value of turbidity measurements exceeding 5 NTU", refs := [⟨UsLaw.Cfr.T40.«s141.75», "b/1", some 37⟩], quote := "date and value of any turbidity measurements" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/2", some 41⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "report specified disinfection information to State", when := "within 10 days after end of month", refs := [⟨UsLaw.Cfr.T40.«s141.74», "c", some 22⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2/i", some 42⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2/ii", some 43⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii", some 44⟩], quote := "must be reported to the State within 10 days" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/2/i", some 42⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "report daily lowest residual disinfectant concentration", refs := [⟨UsLaw.Cfr.T40.«s141.75», "b/2", some 41⟩], quote := "lowest measurement of residual disinfectant concentration" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/2/ii", some 43⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "report date and duration residual fell below 0.2 mg/l", refs := [⟨UsLaw.Cfr.T40.«s141.75», "b/2", some 41⟩], quote := "date and duration of each period when" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/A", some 45⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "report instances residual disinfectant concentration measured", refs := [⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii", some 44⟩], quote := "residual disinfectant concentration is measured" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/B", some 46⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "report instances residual not measured but HPC measured", refs := [⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii", some 44⟩], quote := "residual disinfectant concentration is not measured but" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/C", some 47⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "report instances residual measured not detected and no HPC measured", refs := [⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii", some 44⟩], quote := "residual disinfectant concentration is measured but not" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/D", some 48⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "report instances no residual detected and HPC > 500/ml", refs := [⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii", some 44⟩], quote := "no residual disinfectant concentration is detected and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/E", some 49⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "report instances residual not measured and HPC > 500/ml", refs := [⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii", some 44⟩], quote := "residual disinfectant concentration is not measured and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/F", some 50⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "report V value for current and previous month", refs := [⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii", some 44⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/A", some 45⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/B", some 46⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/C", some 47⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/D", some 48⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/E", some 49⟩], quote := "value of “V” in the following formula" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/G", some 51⟩, rules := [{ kind := .exemption, who := "filtered public water system", what := "paragraph (b)(2)(iii)(A)-(F) requirements", cond := ["State determines no transport means and adequate disinfection"], refs := [⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/A", some 45⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/B", some 46⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/C", some 47⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/D", some 48⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/E", some 49⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii/F", some 50⟩, ⟨UsLaw.Cfr.T40.«s141.74», "a/1", some 1⟩], quote := "requirements of paragraph (b)(2)(iii) (A)-(F) of this section do not apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iv", some 52⟩, rules := [{ kind := .exemption, who := "filtered public water system", what := "reporting data in paragraph (b)(2)(i)", cond := ["all data on file and submitted for 12 months"], refs := [⟨UsLaw.Cfr.T40.«s141.75», "b/2/i", some 42⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2/ii", some 43⟩, ⟨UsLaw.Cfr.T40.«s141.75», "b/2/iii", some 44⟩], quote := "need not report the data listed in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/3/i", some 54⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "report waterborne disease outbreak to State", when := "as soon as possible, no later than next business day", quote := "must report that occurrence to the State" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/3/ii", some 55⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "consult with primacy agency regarding turbidity exceedance over 5 NTU", when := "as soon as practical, no later than 24 hours", refs := [⟨UsLaw.Cfr.T40.«s141.203», "b/3", some 4⟩], quote := "must consult with the primacy agency as soon" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.75», "b/3/iii", some 56⟩, rules := [{ kind := .duty, who := "filtered public water system", what := "notify State when residual falls below 0.2 mg/l", when := "as soon as possible, no later than next business day", quote := "must notify the State as soon as possible" },
+        { kind := .duty, who := "filtered public water system", what := "notify State whether residual restored to 0.2 mg/l in 4 hours", when := "by end of next business day", quote := "notify the State by the end of the next" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 54, some 55, some 56] }
+
+noncomputable def c_s141_76 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.76»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.76», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart H recycling systems using conventional/direct filtration", what := "subject to paragraphs (b) through (d) of this section", refs := [⟨UsLaw.Cfr.T40.«s141.76», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.76», "c", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.76», "d", some 5⟩], quote := "must meet the requirements in paragraphs (b)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.76», "b", some 1⟩, rules := [{ kind := .duty, who := "subpart H recycling system", what := "notify State in writing of recycling practices", when := "by December 8, 2003", refs := [⟨UsLaw.Cfr.T40.«s141.76», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.76», "b/2", some 3⟩], quote := "must notify the State in writing by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.76», "b/1", some 2⟩, rules := [{ kind := .duty, who := "subpart H recycling system", what := "submit plant schematic showing origin, conveyance, and re-introduction location", refs := [⟨UsLaw.Cfr.T40.«s141.76», "b", some 1⟩], quote := "plant schematic showing the origin of all" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.76», "b/2", some 3⟩, rules := [{ kind := .duty, who := "subpart H recycling system", what := "report recycle flow, highest flow, design flow, and capacity", refs := [⟨UsLaw.Cfr.T40.«s141.76», "b", some 1⟩], quote := "Typical recycle flow in gallons per minute" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.76», "c", some 4⟩, rules := [{ kind := .duty, who := "recycling system", what := "return recycle flows through existing filtration processes or approved location", when := "by June 8, 2004", refs := [⟨UsLaw.Cfr.T40.«s141.2», "", none⟩], quote := "must return these flows through the processes" },
+        { kind := .duty, who := "recycling system requiring capital improvements", what := "complete all capital improvements to modify recycle location", when := "no later than June 8, 2006", refs := [⟨UsLaw.Cfr.T40.«s141.76», "c", some 4⟩], quote := "capital improvements must be completed no later" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.76», "d", some 5⟩, rules := [{ kind := .duty, who := "recycling system", what := "collect and retain on file specified recycle flow information", when := "beginning June 8, 2004", refs := [⟨UsLaw.Cfr.T40.«s141.76», "d/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.76», "d/2", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.76», "d/3", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.76», "d/4", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.76», "d/5", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.76», "d/6", some 11⟩], quote := "must collect and retain on file recycle" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.76», "d/1", some 6⟩, rules := [{ kind := .duty, who := "recycling system", what := "retain copy of notification and information submitted to State", refs := [⟨UsLaw.Cfr.T40.«s141.76», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.76», "d", some 5⟩], quote := "Copy of the recycle notification and information" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.76», "d/2", some 7⟩, rules := [{ kind := .duty, who := "recycling system", what := "retain list of recycle flows and return frequency", refs := [⟨UsLaw.Cfr.T40.«s141.76», "d", some 5⟩], quote := "List of all recycle flows and the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.76», "d/3", some 8⟩, rules := [{ kind := .duty, who := "recycling system", what := "retain filter backwash flow rates and duration data", refs := [⟨UsLaw.Cfr.T40.«s141.76», "d", some 5⟩], quote := "Average and maximum backwash flow rate through" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.76», "d/4", some 9⟩, rules := [{ kind := .duty, who := "recycling system", what := "retain typical filter run length and determination summary", refs := [⟨UsLaw.Cfr.T40.«s141.76», "d", some 5⟩], quote := "Typical filter run length and a written" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.76», "d/5", some 10⟩, rules := [{ kind := .duty, who := "recycling system", what := "retain type of treatment provided for recycle flow", refs := [⟨UsLaw.Cfr.T40.«s141.76», "d", some 5⟩], quote := "type of treatment provided for the recycle" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.76», "d/6", some 11⟩, rules := [{ kind := .duty, who := "recycling system", what := "retain unit dimensions, loading rates, chemicals, and solids removal", refs := [⟨UsLaw.Cfr.T40.«s141.76», "d", some 5⟩], quote := "Data on the physical dimensions of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s141_80 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "a", some 0⟩, rules := [{ kind := .purpose, who := "water systems", what := "subpart requirements constitute national primary drinking water regulations", quote := "constitute the national primary drinking" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "a/1", some 1⟩, rules := [{ kind := .effect, who := "water systems", what := "provisions of subpart apply to CWSs and NTNCWSs", refs := [⟨UsLaw.Cfr.T40.«s141.2», "", none⟩], quote := "provisions of this subpart apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "a/2", some 2⟩, rules := [{ kind := .effect, who := "water systems", what := "requirements of subpart are effective December 30, 2024", when := "on or after 2024-12-30", quote := "effective as of December 30, 2024" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "a/3", some 3⟩, rules := [{ kind := .duty, who := "community water systems and non-transient non-community water systems", what := "comply with requirements of subpart", exc := ["otherwise specified", "exemption issued under part 142"], when := "by 2027-11-01", refs := [⟨UsLaw.Cfr.T40.«s141.81», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.84», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.85», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.86», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.90», "", none⟩], quote := "must comply with the requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "community water systems and non-transient non-community water systems", what := "comply with specified 2020 rules and specified 2024 rules", when := "between 2024-10-30 and 2027-11-01", refs := [⟨UsLaw.Cfr.T40.«s141.2», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.31», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.80», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.84», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.90», "e/1", some 37⟩], quote := "must comply with 40 CFR 141.2" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "water systems", what := "comply with 2020 codified rules until expiration of exemption", cond := ["exemption issued under part 142 before 2021-12-16"], refs := [⟨UsLaw.Cfr.T40.«s141.80», "", none⟩], quote := "must comply with 40 CFR 141.80" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "b", some 7⟩, rules := [{ kind := .purpose, who := "water systems", what := "subpart constitutes treatment technique rule to control lead and copper", quote := "constitute a treatment technique rule that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c", some 8⟩, rules := [{ kind := .procedure, who := "water systems", what := "determine action levels from eligible tap samples using specified methods", refs := [⟨UsLaw.Cfr.T40.«s141.86», "e", some 48⟩, ⟨UsLaw.Cfr.T40.«s141.89», "", none⟩], quote := "Action levels must be determined based" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/1", some 9⟩, rules := [{ kind := .effect, who := "water systems", what := "lead action level is exceeded if 90th percentile exceeds 0.010 mg/L", amt := "> 0.010 mg/L", refs := [⟨UsLaw.Cfr.T40.«s141.80», "c/3", some 11⟩], quote := "lead action level is exceeded if" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/2", some 10⟩, rules := [{ kind := .effect, who := "water systems", what := "copper action level is exceeded if 90th percentile exceeds 1.3 mg/L", amt := "> 1.3 mg/L", refs := [⟨UsLaw.Cfr.T40.«s141.80», "c/3", some 11⟩], quote := "copper action level is exceeded if" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/i/A", some 13⟩, rules := [{ kind := .procedure, who := "water systems", what := "rank eligible samples in ascending order and number from 1", cond := ["system only has Tier 3, 4, or 5 sites"], refs := [⟨UsLaw.Cfr.T40.«s141.86», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.86», "e", some 48⟩], quote := "must be placed in ascending order" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/i/B", some 14⟩, rules := [{ kind := .procedure, who := "water systems", what := "multiply total number of samples by 0.9", cond := ["system only has Tier 3, 4, or 5 sites"], quote := "must be multiplied by 0.9" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/i/C", some 15⟩, rules := [{ kind := .effect, who := "90th percentile concentration", what := "concentration in the numbered sample from 0.9 product", cond := ["system only has Tier 3, 4, or 5 sites"], refs := [⟨UsLaw.Cfr.T40.«s141.80», "c/3/i/B", some 14⟩], quote := "is the concentration of lead or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/i/D", some 16⟩, rules := [{ kind := .effect, who := "90th percentile concentration", what := "average of highest and second highest concentration", cond := ["system collects five samples per tap sampling period"], refs := [⟨UsLaw.Cfr.T40.«s141.80», "c/3/i/A", some 13⟩], quote := "is the average of the highest" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/i/E", some 17⟩, rules := [{ kind := .effect, who := "90th percentile concentration", what := "sample result with the highest concentration", cond := ["allowed to or fails and collects fewer than five samples"], refs := [⟨UsLaw.Cfr.T40.«s141.86», "a/2", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.80», "c/3/i/A", some 13⟩], quote := "is considered the 90th percentile value" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/ii/A", some 19⟩, rules := [{ kind := .procedure, who := "water systems", what := "include higher of 1st and 5th liter lead and all 1st-liter copper", cond := ["sufficient Tier 1 and 2 sites"], refs := [⟨UsLaw.Cfr.T40.«s141.86», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.86», "c", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.86», "d", some 38⟩, ⟨UsLaw.Cfr.T40.«s141.80», "c/3/ii/B", some 20⟩], quote := "must include the higher of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/ii/B", some 20⟩, rules := [{ kind := .procedure, who := "water systems", what := "rank eligible Tier 1 and 2 samples ascending and number from 1", cond := ["sufficient Tier 1 and 2 sites"], refs := [⟨UsLaw.Cfr.T40.«s141.86», "e", some 48⟩, ⟨UsLaw.Cfr.T40.«s141.80», "c/3/ii/A", some 19⟩], quote := "must be placed in ascending order" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/ii/C", some 21⟩, rules := [{ kind := .procedure, who := "water systems", what := "multiply total number of samples by 0.9", cond := ["sufficient Tier 1 and 2 sites"], refs := [⟨UsLaw.Cfr.T40.«s141.80», "c/3/ii/B", some 20⟩], quote := "must be multiplied by 0.9" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/ii/D", some 22⟩, rules := [{ kind := .effect, who := "90th percentile concentration", what := "concentration in the numbered sample from 0.9 product", cond := ["sufficient Tier 1 and 2 sites"], refs := [⟨UsLaw.Cfr.T40.«s141.80», "c/3/ii/C", some 21⟩], quote := "is the concentration of lead or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/ii/E", some 23⟩, rules := [{ kind := .effect, who := "90th percentile concentration", what := "average of highest and second highest concentration", cond := ["system collects samples from five sites"], refs := [⟨UsLaw.Cfr.T40.«s141.80», "c/3/ii/B", some 20⟩], quote := "is the average of the highest" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/ii/F", some 24⟩, rules := [{ kind := .effect, who := "90th percentile concentration", what := "sample result with the highest concentration", cond := ["allowed to or fails and collects under five copper/paired lead samples"], refs := [⟨UsLaw.Cfr.T40.«s141.86», "a/2", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.80», "c/3/ii/B", some 20⟩], quote := "is considered the 90th percentile value" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/iii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/iii/A", some 26⟩, rules := [{ kind := .procedure, who := "water systems", what := "use Tier 1-2 samples plus higher tier 1st-liter samples", cond := ["insufficient Tier 1 or 2 sites"], refs := [⟨UsLaw.Cfr.T40.«s141.86», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.86», "c", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.86», "d", some 38⟩, ⟨UsLaw.Cfr.T40.«s141.80», "c/3/iii/B", some 27⟩], quote := "must use the higher value of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/iii/B", some 27⟩, rules := [{ kind := .procedure, who := "water systems", what := "rank samples ascending, reduce to required minimum, and number from 1", cond := ["insufficient Tier 1 or 2 sites"], refs := [⟨UsLaw.Cfr.T40.«s141.86», "c", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.86», "d", some 38⟩, ⟨UsLaw.Cfr.T40.«s141.80», "c/3/iii/A", some 26⟩], quote := "must reduce this list to only" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/iii/C", some 28⟩, rules := [{ kind := .procedure, who := "water systems", what := "multiply number of samples by 0.9", cond := ["insufficient Tier 1 or 2 sites"], refs := [⟨UsLaw.Cfr.T40.«s141.80», "c/3/iii/B", some 27⟩], quote := "must be multiplied by 0.9" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/iii/D", some 29⟩, rules := [{ kind := .effect, who := "90th percentile concentration", what := "concentration in the numbered sample yielded from 0.9 product", cond := ["insufficient Tier 1 or 2 sites"], refs := [⟨UsLaw.Cfr.T40.«s141.80», "c/3/iii/C", some 28⟩], quote := "is the concentration of lead or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/iii/E", some 30⟩, rules := [{ kind := .effect, who := "90th percentile concentration", what := "average of highest and second highest concentration", cond := ["system collects samples from five sites"], refs := [⟨UsLaw.Cfr.T40.«s141.80», "c/3/iii/B", some 27⟩], quote := "is the average of the highest" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/iii/F", some 31⟩, rules := [{ kind := .effect, who := "90th percentile concentration", what := "sample result with the highest concentration", cond := ["allowed to or fails and collects under five copper/paired lead samples"], refs := [⟨UsLaw.Cfr.T40.«s141.86», "a/2", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.80», "c/3/iii/B", some 27⟩], quote := "is considered the 90th percentile value" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.80», "c/3/iii/G", some 32⟩, rules := [{ kind := .duty, who := "water systems", what := "calculate 90th percentile following (c)(3)(i)(A) through (C)", cond := ["system does not collect sufficient samples to meet required minimum"], refs := [⟨UsLaw.Cfr.T40.«s141.86», "c", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.86», "d", some 38⟩, ⟨UsLaw.Cfr.T40.«s141.80», "c/3/i/A", some 13⟩, ⟨UsLaw.Cfr.T40.«s141.80», "c/3/i/B", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.80», "c/3/i/C", some 15⟩], quote := "must calculate the 90th percentile lead" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s141_800 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.800»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.800», "a", some 0⟩, rules := [{ kind := .effect, who := "aircraft public water systems", what := "subpart constitutes NPDWRs and governs in conflict", refs := [⟨UsLaw.Cfr.T40.«s141.800», "a", some 0⟩], quote := "requirements of this subpart constitute the National" },
+        { kind := .definition, who := "aircraft public water systems", what := "transient non-community water systems", refs := [⟨UsLaw.Cfr.T40.«s141.800», "a", some 0⟩], quote := "Aircraft public water systems are considered transient" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.800», "b", some 1⟩, rules := [{ kind := .duty, who := "aircraft public water systems", what := "comply with requirements of this subpart", exc := ["otherwise noted"], when := "beginning October 19, 2011", refs := [⟨UsLaw.Cfr.T40.«s141.800», "b", some 1⟩], quote := "Aircraft public water systems must comply, unless" },
+        { kind := .duty, who := "air carriers", what := "remain subject to existing national primary drinking water regulations", when := "until October 19, 2011", refs := [⟨UsLaw.Cfr.T40.«s141.800», "b", some 1⟩], quote := "air carriers remain subject to existing national" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s141_801 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.801»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.801», "", none⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of the EPA or authorized representative", refs := [⟨UsLaw.Cfr.T40.«s141.801», "", none⟩], quote := "Administrator means the Administrator of the United" },
+        { kind := .definition, who := "Air carrier", what := "person undertaking air transportation responsible for aircraft water system compliance", refs := [⟨UsLaw.Cfr.T40.«s141.801», "", none⟩], quote := "Air carrier means a person who undertakes" },
+        { kind := .definition, who := "Aircraft", what := "device used or intended to be used for flight", refs := [⟨UsLaw.Cfr.T40.«s141.801», "", none⟩], quote := "Aircraft means a device that is used" },
+        { kind := .definition, who := "Aircraft water system", what := "aircraft qualifying as public water system including specified water components", refs := [⟨UsLaw.Cfr.T40.«s141.801», "", none⟩], quote := "Aircraft water system means an aircraft that" },
+        { kind := .definition, who := "Aircraft water system operations and maintenance plan", what := "schedules and procedures in FAA-accepted operation and maintenance program", refs := [⟨UsLaw.Cfr.T40.«s141.801», "", none⟩], quote := "Aircraft water system operations and maintenance plan" },
+        { kind := .definition, who := "Finished water", what := "water introduced into distribution system intended for consumption without further treatment", refs := [⟨UsLaw.Cfr.T40.«s141.801», "", none⟩], quote := "Finished water means water that is introduced" },
+        { kind := .definition, who := "Human consumption", what := "drinking, bathing, showering, hand washing, teeth brushing, food prep, dishwashing, oral hygiene", refs := [⟨UsLaw.Cfr.T40.«s141.801», "", none⟩], quote := "Human consumption means drinking, bathing, showering," },
+        { kind := .definition, who := "Self inspection", what := "onsite review of aircraft water system components, operations, maintenance, monitoring, recordkeeping", refs := [⟨UsLaw.Cfr.T40.«s141.801», "", none⟩], quote := "Self inspection means an onsite review of" },
+        { kind := .definition, who := "Watering point", what := "water supply, methods, and facilities for delivering finished water to aircraft", refs := [⟨UsLaw.Cfr.T40.«s141.801», "", none⟩], quote := "Watering point means the water supply, methods," }] }],
     worded := [none] }
 
-noncomputable def c_s420_54 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.54»,
+noncomputable def c_s141_802 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.802»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.54», "", none⟩, rules := [{ kind := .duty, who := "new source subject to subpart", what := "not exceed specified daily and 30-day TSS, Lead, Zinc, pH standards", quote := "The discharge of wastewater pollutants from" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s141.802», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.802», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each air carrier", what := "identify coliform sample collection procedures in sampling plan", refs := [⟨UsLaw.Cfr.T40.«s141.802», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.803», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.803», "b", some 7⟩], quote := "Coliform sample collection procedures that are consistent" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.802», "a/2", some 2⟩, rules := [{ kind := .duty, who := "each air carrier", what := "identify representative sample tap locations in sampling plan", refs := [⟨UsLaw.Cfr.T40.«s141.802», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.803», "b/2", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.803», "b/4", some 11⟩], quote := "Sample tap location(s) representative of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.802», "a/3", some 3⟩, rules := [{ kind := .duty, who := "each air carrier", what := "identify frequency and number of routine coliform samples in plan", refs := [⟨UsLaw.Cfr.T40.«s141.802», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.803», "b/3", some 10⟩], quote := "Frequency and number of routine coliform samples" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.802», "a/4", some 4⟩, rules := [{ kind := .duty, who := "each air carrier", what := "identify frequency of routine disinfection and flushing in plan", refs := [⟨UsLaw.Cfr.T40.«s141.802», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.804», "", none⟩], quote := "Frequency of routine disinfection and flushing as" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.802», "a/5", some 5⟩, rules := [{ kind := .duty, who := "each air carrier", what := "identify procedures for communicating sample results promptly in plan", refs := [⟨UsLaw.Cfr.T40.«s141.802», "a", some 0⟩], quote := "Procedures for communicating sample results promptly so" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.802», "b", some 6⟩, rules := [{ kind := .duty, who := "each air carrier", what := "develop coliform sampling plan for each qualifying aircraft water system", when := "by April 19, 2011", refs := [⟨UsLaw.Cfr.T40.«s141.802», "b", some 6⟩], quote := "Each air carrier must develop a coliform" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.802», "c", some 7⟩, rules := [{ kind := .duty, who := "each air carrier", what := "include coliform sampling plan and changes in O&M plan", refs := [⟨UsLaw.Cfr.T40.«s141.802», "c", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.804», "", none⟩], quote := "coliform sampling plan must be included in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s420_55 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.55»,
+noncomputable def c_s141_803 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.803»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.55», "", none⟩, rules := [{ kind := .duty, who := "existing source introducing pollutants into POTW", what := "comply with part 403 and meet specified Lead and Zinc standards", exc := ["40 CFR 403.7 or 403.13 applies"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "any existing source subject to this" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "a", some 0⟩, rules := [{ kind := .duty, who := "Air carriers", what := "follow sampling and analysis requirements under this section", quote := "Air carriers must follow the sampling" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "a/1", some 1⟩, rules := [{ kind := .effect, who := "standard sample volume", what := "100 mL for total coliform analysis", amt := "100 mL", quote := "standard sample volume required for total" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Air carriers", what := "determine only presence or absence of organisms", quote := "need determine only the presence or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Air carriers", what := "conduct analyses in accordance with approved methods", when := "beginning April 1, 2016", refs := [⟨UsLaw.Cfr.T40.«s141.852», "", none⟩], quote := "must conduct analyses for total coliform" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "Systems", what := "not exceed 30 hours from collection to analysis", amt := "30 hours", quote := "may not exceed 30 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "a/5", some 5⟩, rules := [{ kind := .power, who := "Administrator", what := "invalidate total coliform sample result", when := "beginning April 1, 2016", refs := [⟨UsLaw.Cfr.T40.«s141.853», "c", some 13⟩], quote := "invalidation of a total coliform sample" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Air carriers", what := "use samples analyzed only by certified laboratory", refs := [⟨UsLaw.Usc.T42.«s300g–2», "", none⟩], quote := "samples may be considered only if" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "b", some 7⟩, rules := [{ kind := .duty, who := "Air carriers", what := "determine sampling frequency by disinfection and flushing frequency", refs := [⟨UsLaw.Cfr.T40.«s141.804», "", none⟩], quote := "sampling frequency must be determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "b/1", some 8⟩, rules := [{ kind := .duty, who := "air carrier", what := "collect two 100 mL total coliform routine samples", exc := ["aircraft meets paragraph (b)(2)"], amt := "2 100 mL samples", refs := [⟨UsLaw.Cfr.T40.«s141.803», "b/2", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.803», "b/3", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.802», "", none⟩], quote := "air carrier must collect two 100" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "b/2", some 9⟩, rules := [{ kind := .permission, who := "air carrier", what := "collect one 100 mL total coliform routine sample", cond := ["removable tank drained daily and one tap"], amt := "1 100 mL sample", refs := [⟨UsLaw.Cfr.T40.«s141.803», "b/4", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.802», "", none⟩], quote := "air carrier may collect one 100" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "b/3", some 10⟩, rules := [{ kind := .duty, who := "Air carriers", what := "perform routine monitoring at frequency corresponding to flushing", refs := [⟨UsLaw.Cfr.T40.«s141.804», "", none⟩], quote := "perform routine monitoring for total coliform" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "b/4", some 11⟩, rules := [{ kind := .duty, who := "Air carriers", what := "take one sample from lavatory and one galley", amt := "2 samples", quote := "One sample must be taken from" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "b/5", some 12⟩, rules := [{ kind := .duty, who := "air carrier", what := "analyze total coliform-positive medium for E. coli", cond := ["any coliform sample is total coliform-positive"], quote := "must analyze that total coliform-positive culture" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "b/6", some 13⟩, rules := [{ kind := .prohibition, who := "Air carriers", what := "not collect routine samples within 72 hours of flushing", amt := "72 hours", quote := "must not be collected within 72" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "c", some 14⟩, rules := [{ kind := .duty, who := "air carrier", what := "maintain routine monitoring frequency for total coliform", cond := ["all routine sample results are negative"], refs := [⟨UsLaw.Cfr.T40.«s141.802», "", none⟩], quote := "air carrier must maintain the routine" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "c/2/i", some 17⟩, rules := [{ kind := .duty, who := "air carrier", what := "restrict public access to aircraft water system", cond := ["any routine sample is E. coli-positive"], when := "within 24 hours", refs := [⟨UsLaw.Cfr.T40.«s141.803», "c/2/ii", some 18⟩, ⟨UsLaw.Cfr.T40.«s141.803», "c/2/iii", some 19⟩], quote := "Restrict public access to the aircraft" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "c/2/ii", some 18⟩, rules := [{ kind := .duty, who := "air carrier", what := "conduct disinfection and flushing of water system", cond := ["any routine sample is E. coli-positive"], refs := [⟨UsLaw.Cfr.T40.«s141.804», "b/2", some 3⟩], quote := "Conduct disinfection and flushing in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "c/2/iii", some 19⟩, rules := [{ kind := .duty, who := "air carrier", what := "collect follow-up samples before providing drinking water", cond := ["any routine sample is E. coli-positive"], refs := [⟨UsLaw.Cfr.T40.«s141.802», "", none⟩], quote := "Collect follow-up samples in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "c/3/i", some 21⟩, rules := [{ kind := .duty, who := "air carrier", what := "conduct disinfection and flushing or alternative corrective action", cond := ["routine sample total coliform-positive and E. coli-negative"], when := "within 72 hours", refs := [⟨UsLaw.Cfr.T40.«s141.804», "b/2", some 3⟩], quote := "conduct disinfection and flushing of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "c/3/ii", some 22⟩, rules := [{ kind := .duty, who := "air carrier", what := "restrict public access or repeat sampling", cond := ["routine sample total coliform-positive and E. coli-negative"], when := "within 72 hours", refs := [⟨UsLaw.Cfr.T40.«s141.804», "b/2", some 3⟩], quote := "restrict public access to the aircraft" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "c/3/iii/A", some 24⟩, rules := [{ kind := .duty, who := "air carrier", what := "maintain routine monitoring frequency", cond := ["all repeat samples are total coliform-negative"], refs := [⟨UsLaw.Cfr.T40.«s141.802», "", none⟩], quote := "maintain the routine monitoring frequency for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "c/3/iii/B", some 25⟩, rules := [{ kind := .duty, who := "air carrier", what := "perform E. coli corrective actions", cond := ["any repeat sample is E. coli-positive"], refs := [⟨UsLaw.Cfr.T40.«s141.803», "c/2/i", some 17⟩, ⟨UsLaw.Cfr.T40.«s141.803», "c/2/ii", some 18⟩, ⟨UsLaw.Cfr.T40.«s141.803», "c/2/iii", some 19⟩], quote := "perform all the corrective actions as" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "c/3/iii/C", some 26⟩, rules := [{ kind := .duty, who := "air carrier", what := "perform corrective actions until follow-up samples negative", cond := ["repeat sample total coliform-positive E. coli-negative"], refs := [⟨UsLaw.Cfr.T40.«s141.803», "c/3/i", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.803», "c/3/ii", some 22⟩], quote := "perform the corrective actions specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "d/1", some 28⟩, rules := [{ kind := .procedure, who := "air carrier", what := "disconnect shut-off or prevent flow through taps", quote := "Physically disconnecting or shutting off the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "d/2", some 29⟩, rules := [{ kind := .duty, who := "air carrier", what := "provide public notification to passengers and crew", refs := [⟨UsLaw.Cfr.T40.«s141.805», "", none⟩], quote := "Providing public notification to passengers and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "d/3", some 30⟩, rules := [{ kind := .procedure, who := "air carrier", what := "provide alternatives to aircraft water system water", quote := "Providing alternatives to water from the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "e/4", some 35⟩, rules := [{ kind := .duty, who := "air carrier", what := "perform corrective actions specified for E. coli", cond := ["any follow-up sample is E. coli-positive"], refs := [⟨UsLaw.Cfr.T40.«s141.803», "c/2/i", some 17⟩, ⟨UsLaw.Cfr.T40.«s141.803», "c/2/ii", some 18⟩, ⟨UsLaw.Cfr.T40.«s141.803», "c/2/iii", some 19⟩], quote := "perform all the corrective actions as" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "e/5", some 36⟩, rules := [{ kind := .duty, who := "air carrier", what := "restrict public access until disinfected flushed and negative", cond := ["follow-up total coliform-positive and E. coli-negative"], when := "within 72 hours", refs := [⟨UsLaw.Cfr.T40.«s141.802», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.804», "b/2", some 3⟩], quote := "restrict public access to the aircraft" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.803», "i", some 43⟩, rules := [{ kind := .duty, who := "air carrier", what := "perform corrective actions for non-E. coli-positive event", refs := [⟨UsLaw.Cfr.T40.«s141.803», "c/3/ii", some 22⟩, ⟨UsLaw.Cfr.T40.«s141.62», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.63», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.804», "b/6", some 14⟩], quote := "perform all the corrective actions specified" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 17, some 18, some 19, some 21, some 22, some 24, some 25, some 26, some 28, some 29, some 30, some 35, some 36, some 43] }
 
-noncomputable def c_s420_56 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s420.56»,
+noncomputable def c_s141_804 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.804»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s420.56», "", none⟩, rules := [{ kind := .duty, who := "new source introducing pollutants into POTW", what := "comply with part 403 and meet specified Lead and Zinc standards", quote := "Any new source subject to this" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "a", some 0⟩, rules := [{ kind := .duty, who := "air carrier", what := "develop and implement operations and maintenance plan", quote := "Each air carrier must develop and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/1", some 2⟩, rules := [{ kind := .duty, who := "air carrier", what := "select watering points under FDA regulations", quote := "All watering points must be selected" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "air carrier", what := "conduct disinfection and flushing consistent with manufacturer recommendations", quote := "must conduct disinfection and flushing of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "air carrier", what := "identify disinfection frequency agents concentration time and volume | in: plan", quote := "operations and maintenance plan must identify" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "air carrier", what := "choose frequency from § 141.803(b)(3) when unspecified", cond := ["manufacturer does not specify frequency"], refs := [⟨UsLaw.Cfr.T40.«s141.803», "b/3", some 10⟩], quote := "air carrier must choose a disinfection" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/3", some 7⟩, rules := [{ kind := .duty, who := "air carrier", what := "include follow-up sampling procedures in plan", refs := [⟨UsLaw.Cfr.T40.«s141.803», "e", some 31⟩], quote := "plan must include the procedures for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/4/i", some 9⟩, rules := [{ kind := .duty, who := "air carrier", what := "include boarding water procedures in personnel training | in: plan", quote := "Boarding water procedures;" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/4/ii", some 10⟩, rules := [{ kind := .duty, who := "air carrier", what := "include sample collection procedures in personnel training | in: plan", quote := "Sample collection procedures;" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/4/iii", some 11⟩, rules := [{ kind := .duty, who := "air carrier", what := "include disinfection and flushing procedures in training | in: plan", quote := "Disinfection and flushing procedures;" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/4/iv", some 12⟩, rules := [{ kind := .duty, who := "air carrier", what := "include public health and safety reasons in training | in: plan", quote := "Public health and safety reasons for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/5", some 13⟩, rules := [{ kind := .duty, who := "air carrier", what := "include self-inspection procedures in plan | in: plan", quote := "Procedures must include, but are not" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/6", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/6/i", some 15⟩, rules := [{ kind := .duty, who := "air carrier", what := "board water from FDA-compliant watering points", scope := "United States", quote := "air carrier must board water from" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/6/ii", some 16⟩, rules := [{ kind := .duty, who := "air carrier", what := "describe water transfer preventing contamination during transfer | in: plan", quote := "A description of how the water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/6/iii", some 17⟩, rules := [{ kind := .duty, who := "air carrier", what := "describe how carrier ensures foreign boarded water safe | in: plan", scope := "outside United States", quote := "A description of how the carrier" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/6/iv", some 18⟩, rules := [{ kind := .duty, who := "air carrier", what := "describe emergency procedures meeting § 141.803(h) and (i) | in: plan", refs := [⟨UsLaw.Cfr.T40.«s141.62», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.63», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.803», "h", some 39⟩, ⟨UsLaw.Cfr.T40.«s141.803», "c/3/i", some 21⟩], quote := "A description of emergency procedures that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/7", some 19⟩, rules := [{ kind := .duty, who := "air carrier", what := "include coliform sampling plan in plan", refs := [⟨UsLaw.Cfr.T40.«s141.802», "", none⟩], quote := "air carrier must include the coliform" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "b/8", some 20⟩, rules := [{ kind := .duty, who := "air carrier", what := "explain whether aircraft water system can be disconnected | in: plan", quote := "An explanation of whether the aircraft" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "c", some 21⟩, rules := [{ kind := .duty, who := "air carrier", what := "develop plan for existing aircraft by April 19, 2011", when := "by April 19, 2011", quote := "develop the water system operations and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "d", some 22⟩, rules := [{ kind := .duty, who := "air carrier", what := "develop plan within first calendar quarter of operation", when := "first calendar quarter of initial operation", quote := "develop the operations and maintenance plan" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.804», "e", some 23⟩, rules := [{ kind := .duty, who := "air carrier", what := "include plan changes in FAA-accepted program", quote := "Any changes to the aircraft water" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
-noncomputable def all : List Coverage := [c_s419_11, c_s419_12, c_s419_13, c_s419_14, c_p419_app_Appendix_A_to_Part_419, c_s419_15, c_s419_16, c_s419_17, c_s419_20, c_s419_21, c_s419_22, c_s419_23, c_s419_24, c_s419_25, c_s419_26, c_s419_27, c_s419_30, c_s419_31, c_s419_32, c_s419_33, c_s419_34, c_s419_35, c_s419_36, c_s419_37, c_s419_40, c_s419_41, c_s419_42, c_s419_43, c_s419_44, c_s419_45, c_s419_46, c_s419_47, c_s419_50, c_s419_51, c_s419_52, c_s419_53, c_s419_54, c_s419_55, c_s419_56, c_s419_57, c_s420_01, c_s420_02, c_s420_03, c_s420_04, c_s420_05, c_s420_06, c_s420_07, c_s420_08, c_s420_10, c_s420_100, c_s420_101, c_s420_102, c_s420_103, c_s420_104, c_s420_105, c_s420_106, c_s420_107, c_s420_11, c_s420_110, c_s420_111, c_s420_112, c_s420_113, c_s420_114, c_s420_115, c_s420_116, c_s420_117, c_s420_12, c_s420_120, c_s420_121, c_s420_122, c_s420_123, c_s420_124, c_s420_125, c_s420_126, c_s420_127, c_s420_13, c_s420_130, c_s420_131, c_s420_132, c_s420_133, c_s420_134, c_s420_135, c_s420_136, c_s420_137, c_s420_14, c_s420_15, c_s420_16, c_s420_17, c_s420_18, c_s420_20, c_s420_21, c_s420_22, c_s420_23, c_s420_24, c_s420_25, c_s420_26, c_s420_28, c_s420_29, c_s420_30, c_s420_31, c_s420_32, c_s420_33, c_s420_34, c_s420_35, c_s420_36, c_s420_40, c_s420_41, c_s420_42, c_s420_43, c_s420_44, c_s420_45, c_s420_46, c_s420_47, c_s420_48, c_s420_50, c_s420_52, c_s420_53, c_s420_54, c_s420_55, c_s420_56]
+noncomputable def c_s141_805 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.805»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "a/1", some 1⟩, rules := [{ kind := .duty, who := "air carriers", what := "give public notice for aircraft", cond := ["public access restricted per § 141.803(d)"], refs := [⟨UsLaw.Cfr.T40.«s141.803», "d", some 27⟩, ⟨UsLaw.Cfr.T40.«s141.805», "a", some 0⟩], quote := "Air carriers must give public notice" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "a/2", some 2⟩, rules := [{ kind := .duty, who := "air carriers", what := "give public notice for aircraft", cond := ["routine disinfection or sampling failed"], refs := [⟨UsLaw.Cfr.T40.«s141.803», "f", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.805», "a", some 0⟩], quote := "Failure to perform required routine disinfection" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "a/3", some 3⟩, rules := [{ kind := .duty, who := "air carriers", what := "give public notice for aircraft", cond := ["follow-up sampling for E. coli-positive failed"], refs := [⟨UsLaw.Cfr.T40.«s141.803», "g", some 38⟩, ⟨UsLaw.Cfr.T40.«s141.805», "a", some 0⟩], quote := "Failure to collect the required follow-up" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "a/4", some 4⟩, rules := [{ kind := .duty, who := "air carriers", what := "give public notice for aircraft", cond := ["repeat or follow-up sampling failed"], refs := [⟨UsLaw.Cfr.T40.«s141.803», "g", some 38⟩, ⟨UsLaw.Cfr.T40.«s141.805», "a", some 0⟩], quote := "Failure to collect the required repeat" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "a/5", some 5⟩, rules := [{ kind := .duty, who := "air carriers", what := "give public notice for aircraft", cond := ["aware of noncompliant E. coli-positive event"], refs := [⟨UsLaw.Cfr.T40.«s141.803», "h", some 39⟩, ⟨UsLaw.Cfr.T40.«s141.804», "b/6", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.805», "a", some 0⟩], quote := "becomes aware of an E. coli-positive" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "a/6", some 6⟩, rules := [{ kind := .duty, who := "air carriers", what := "give public notice for aircraft", cond := ["aware of noncompliant non-E. coli-positive event"], refs := [⟨UsLaw.Cfr.T40.«s141.803», "c/3/i", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.804», "b/6", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.805», "a", some 0⟩], quote := "becomes aware of a non-E. coli-positive" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "a/7", some 7⟩, rules := [{ kind := .duty, who := "air carriers", what := "give public notice for aircraft", cond := ["notification determined necessary to protect health"], refs := [⟨UsLaw.Cfr.T40.«s141.805», "a", some 0⟩], quote := "determines that notification is necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "b/1", some 9⟩, rules := [{ kind := .duty, who := "air carriers", what := "display public notice conspicuously when printed", quote := "Must be displayed in a conspicuous" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "b/2", some 10⟩, rules := [{ kind := .prohibition, who := "air carriers", what := "use overly technical language or very small print", quote := "Must not contain overly technical language" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "b/3", some 11⟩, rules := [{ kind := .prohibition, who := "air carriers", what := "format notice defeating its purpose", quote := "Must not be formatted in a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "b/4", some 12⟩, rules := [{ kind := .prohibition, who := "air carriers", what := "include language nullifying notice purpose", quote := "Must not contain language that nullifies" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "b/5", some 13⟩, rules := [{ kind := .duty, who := "air carriers", what := "include notice importance in appropriate languages", quote := "Must contain information in the appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "c", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "c/1", some 15⟩, rules := [{ kind := .duty, who := "air carriers", what := "display non-potable statement in each lavatory", refs := [⟨UsLaw.Cfr.T40.«s141.805», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.805», "b", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.805», "c", some 14⟩], quote := "Public notification must include a prominently" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "c/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "c/2/i", some 17⟩, rules := [{ kind := .duty, who := "air carriers", what := "provide prominent non-potable notice in galley", refs := [⟨UsLaw.Cfr.T40.«s141.805», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.805», "b", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.805», "c", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.805», "c/2", some 16⟩], quote := "A prominent notice in the galley" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "c/2/ii", some 18⟩, rules := [{ kind := .duty, who := "air carriers", what := "describe violation or situation triggering notice", refs := [⟨UsLaw.Cfr.T40.«s141.805», "c/2", some 16⟩], quote := "A description of the violation or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "c/2/iii", some 19⟩, rules := [{ kind := .duty, who := "air carriers", what := "state when violation or situation occurred", refs := [⟨UsLaw.Cfr.T40.«s141.805», "c/2", some 16⟩], quote := "When the violation or situation occurred" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "c/2/iv", some 20⟩, rules := [{ kind := .duty, who := "air carriers", what := "state potential adverse health effects", refs := [⟨UsLaw.Cfr.T40.«s141.805», "c/2", some 16⟩, ⟨UsLaw.Cfr.T40.«s141.805», "g", some 57⟩], quote := "Any potential adverse health effects from" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "c/2/v", some 21⟩, rules := [{ kind := .duty, who := "air carriers", what := "identify population at risk", refs := [⟨UsLaw.Cfr.T40.«s141.805», "c/2", some 16⟩], quote := "The population at risk, including sensitive" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "c/2/vi", some 22⟩, rules := [{ kind := .duty, who := "air carriers", what := "describe corrective action being taken", refs := [⟨UsLaw.Cfr.T40.«s141.805», "c/2", some 16⟩], quote := "What the air carrier is doing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "c/2/vii", some 23⟩, rules := [{ kind := .duty, who := "air carriers", what := "state expected return to unrestricted access", refs := [⟨UsLaw.Cfr.T40.«s141.805», "c/2", some 16⟩], quote := "When the air carrier expects to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "c/3", some 24⟩, rules := [{ kind := .exemption, who := "air carriers", what := "lavatory notice requirement", cond := ["passenger water access is physically prevented"], refs := [⟨UsLaw.Cfr.T40.«s141.805», "c/1", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.805», "c/2", some 16⟩], quote := "only the notice specified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "c/4", some 25⟩, rules := [{ kind := .duty, who := "air carriers", what := "initiate notice when restricting access until restored", refs := [⟨UsLaw.Cfr.T40.«s141.803», "d", some 27⟩], quote := "Air carriers must initiate public notification" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "d", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "d/1", some 27⟩, rules := [{ kind := .duty, who := "air carriers", what := "display non-potable statement in each lavatory", refs := [⟨UsLaw.Cfr.T40.«s141.805», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.805», "a/4", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.805», "a/6", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.805», "b", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.805», "d", some 26⟩], quote := "Public notification must include a prominently" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "d/2", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "d/2/i", some 29⟩, rules := [{ kind := .duty, who := "air carriers", what := "provide non-potable notice in galley", refs := [⟨UsLaw.Cfr.T40.«s141.805», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.805», "a/4", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.805», "a/6", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.805», "b", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.805», "d", some 26⟩, ⟨UsLaw.Cfr.T40.«s141.805», "d/2", some 28⟩], quote := "A prominent notice in the galley" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "d/2/ii", some 30⟩, rules := [{ kind := .duty, who := "air carriers", what := "state water contamination status unknown and why", refs := [⟨UsLaw.Cfr.T40.«s141.804», "b/6", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.805», "d/2", some 28⟩], quote := "A clear statement that it is" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "d/2/iii", some 31⟩, rules := [{ kind := .duty, who := "air carriers", what := "state when and where failure occurred", refs := [⟨UsLaw.Cfr.T40.«s141.805», "d/2", some 28⟩], quote := "When and where the unsafe water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "d/2/iv", some 32⟩, rules := [{ kind := .duty, who := "air carriers", what := "state potential adverse health effects", refs := [⟨UsLaw.Cfr.T40.«s141.805», "d/2", some 28⟩, ⟨UsLaw.Cfr.T40.«s141.805», "g", some 57⟩], quote := "Any potential adverse health effects from" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "d/2/v", some 33⟩, rules := [{ kind := .duty, who := "air carriers", what := "identify population at risk", refs := [⟨UsLaw.Cfr.T40.«s141.805», "d/2", some 28⟩], quote := "The population at risk, including sensitive" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "d/2/vi", some 34⟩, rules := [{ kind := .duty, who := "air carriers", what := "state when system will be disinfected", refs := [⟨UsLaw.Cfr.T40.«s141.805», "d/2", some 28⟩], quote := "A statement indicating when the system" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "d/3", some 35⟩, rules := [{ kind := .exemption, who := "air carriers", what := "lavatory notice requirement", cond := ["passenger water access is physically prevented"], refs := [⟨UsLaw.Cfr.T40.«s141.805», "d/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s141.805», "d/2", some 28⟩], quote := "only the notice specified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "d/4", some 36⟩, rules := [{ kind := .duty, who := "air carriers", what := "initiate notice when restricting access until restored", refs := [⟨UsLaw.Cfr.T40.«s141.803», "d", some 27⟩], quote := "Air carriers must initiate public notification" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "e", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "e/1", some 38⟩, rules := [{ kind := .duty, who := "air carriers", what := "display non-potable statement in each lavatory", refs := [⟨UsLaw.Cfr.T40.«s141.805», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.805», "a/5", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.805», "b", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.805», "e", some 37⟩], quote := "Public notification must include a prominently" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "e/2", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "e/2/i", some 40⟩, rules := [{ kind := .duty, who := "air carriers", what := "provide non-potable notice in galley", refs := [⟨UsLaw.Cfr.T40.«s141.805», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.805», "a/5", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.805», "b", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.805», "e", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.805», "e/2", some 39⟩], quote := "A prominent notice in the galley" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "e/2/ii", some 41⟩, rules := [{ kind := .duty, who := "air carriers", what := "state water is contaminated and why", refs := [⟨UsLaw.Cfr.T40.«s141.804», "b/6", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.805», "e/2", some 39⟩], quote := "A clear statement that the water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "e/2/iii", some 42⟩, rules := [{ kind := .duty, who := "air carriers", what := "describe contaminants of concern", refs := [⟨UsLaw.Cfr.T40.«s141.805», "e/2", some 39⟩], quote := "A description of the contaminant(s) of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "e/2/iv", some 43⟩, rules := [{ kind := .duty, who := "air carriers", what := "state when and where failure occurred", refs := [⟨UsLaw.Cfr.T40.«s141.805», "e/2", some 39⟩], quote := "When and where the unsafe water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "e/2/v", some 44⟩, rules := [{ kind := .duty, who := "air carriers", what := "state potential adverse health effects", refs := [⟨UsLaw.Cfr.T40.«s141.805», "e/2", some 39⟩, ⟨UsLaw.Cfr.T40.«s141.805», "g", some 57⟩], quote := "Any potential adverse health effects from" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "e/2/vi", some 45⟩, rules := [{ kind := .duty, who := "air carriers", what := "identify population at risk", refs := [⟨UsLaw.Cfr.T40.«s141.805», "e/2", some 39⟩], quote := "The population at risk, including sensitive" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "e/2/vii", some 46⟩, rules := [{ kind := .duty, who := "air carriers", what := "describe corrective action being taken", refs := [⟨UsLaw.Cfr.T40.«s141.805», "e/2", some 39⟩], quote := "A statement indicating what the air" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "e/2/viii", some 47⟩, rules := [{ kind := .duty, who := "air carriers", what := "state expected return to unrestricted access", refs := [⟨UsLaw.Cfr.T40.«s141.805», "e/2", some 39⟩], quote := "When the air carrier expects to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "e/3", some 48⟩, rules := [{ kind := .exemption, who := "air carriers", what := "lavatory notice requirement", cond := ["passenger water access is physically prevented"], refs := [⟨UsLaw.Cfr.T40.«s141.805», "e/1", some 38⟩, ⟨UsLaw.Cfr.T40.«s141.805», "e/2", some 39⟩], quote := "only the notice specified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "e/4", some 49⟩, rules := [{ kind := .duty, who := "air carriers", what := "initiate notice on restriction until coliform-negative", refs := [⟨UsLaw.Cfr.T40.«s141.803», "d", some 27⟩], quote := "Air carriers must initiate public notification" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "f", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "f/1", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "f/1/i", some 52⟩, rules := [{ kind := .permission, who := "air carriers", what := "notify passengers and crew via aircraft PA", refs := [⟨UsLaw.Cfr.T40.«s141.805», "a/7", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.805», "b", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.805», "f", some 50⟩, ⟨UsLaw.Cfr.T40.«s141.805», "f/1", some 51⟩], quote := "Broadcast over public announcement system on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "f/1/ii", some 53⟩, rules := [{ kind := .permission, who := "air carriers", what := "notify passengers and crew via postings", refs := [⟨UsLaw.Cfr.T40.«s141.805», "a/7", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.805», "b", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.805», "f", some 50⟩, ⟨UsLaw.Cfr.T40.«s141.805», "f/1", some 51⟩], quote := "Posting of the notice in conspicuous" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "f/1/iii", some 54⟩, rules := [{ kind := .permission, who := "air carriers", what := "notify passengers and crew via hand delivery", refs := [⟨UsLaw.Cfr.T40.«s141.805», "a/7", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.805», "b", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.805», "f", some 50⟩, ⟨UsLaw.Cfr.T40.«s141.805», "f/1", some 51⟩], quote := "Hand delivery of the notice to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "f/1/iv", some 55⟩, rules := [{ kind := .permission, who := "air carriers", what := "notify passengers and crew via approved method", refs := [⟨UsLaw.Cfr.T40.«s141.805», "a/7", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.805», "b", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.805», "f", some 50⟩, ⟨UsLaw.Cfr.T40.«s141.805», "f/1", some 51⟩], quote := "Another delivery method approved in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "f/2", some 56⟩, rules := [{ kind := .duty, who := "air carriers", what := "initiate notice within 24 hours of EPA order", when := "within 24 hours of EPA notice", refs := [⟨UsLaw.Cfr.T40.«s141.805», "a/7", some 7⟩], quote := "Air carriers must initiate public notification" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "g", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "g/1", some 58⟩, rules := [{ kind := .duty, who := "air carriers", what := "use specified total coliforms health effects language", cond := ["notice initiated per paragraph (a)(1)"], refs := [⟨UsLaw.Cfr.T40.«s141.805», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.805», "g", some 57⟩], quote := "Health effects language to be used" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "g/2", some 59⟩, rules := [{ kind := .duty, who := "air carriers", what := "use specified E. coli health effects language", cond := ["notice initiated per paragraph (a)(1)"], refs := [⟨UsLaw.Cfr.T40.«s141.805», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.805», "g", some 57⟩], quote := "Health effects language to be used" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "g/3", some 60⟩, rules := [{ kind := .duty, who := "air carriers", what := "use specified health effects language", cond := ["notice initiated per (a)(2), (a)(4), or (a)(6)"], refs := [⟨UsLaw.Cfr.T40.«s141.805», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.805», "a/4", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.805», "a/6", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.805», "g", some 57⟩], quote := "Health effects language to be used" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.805», "g/4", some 61⟩, rules := [{ kind := .duty, who := "air carriers", what := "use specified E. coli follow-up health language", cond := ["notice initiated per (a)(3) or (a)(5)"], refs := [⟨UsLaw.Cfr.T40.«s141.805», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.805», "a/5", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.805», "g", some 57⟩], quote := "Health effects language to be used" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61] }
+
+noncomputable def c_s141_806 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.806»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "a/1", some 1⟩, rules := [{ kind := .duty, who := "air carriers", what := "report sampling plan and frequencies to Administrator", when := "by April 19, 2011", refs := [⟨UsLaw.Cfr.T40.«s141.802», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.804», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.806», "a", some 0⟩], quote := "The air carrier must report to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "a/2", some 2⟩, rules := [{ kind := .duty, who := "air carriers", what := "report sampling plan and frequencies for new aircraft", when := "within first calendar quarter of operation", refs := [⟨UsLaw.Cfr.T40.«s141.802», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.804», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.806», "a", some 0⟩], quote := "For each new aircraft meeting the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "b/1", some 4⟩, rules := [{ kind := .duty, who := "air carriers", what := "report aircraft inventory to Administrator", when := "by April 19, 2011", refs := [⟨UsLaw.Cfr.T40.«s141.806», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.806», "b/1/i", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.806», "b/1/ii", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.806», "b/1/iii", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.806», "b/1/iv", some 8⟩], quote := "A complete inventory of aircraft that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "b/1/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "b/1/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "b/1/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "b/1/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "b/2", some 9⟩, rules := [{ kind := .duty, who := "air carriers", what := "report aircraft inventory changes to Administrator", when := "within 10 days following month", refs := [⟨UsLaw.Cfr.T40.«s141.806», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.806», "b/2/i", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.806», "b/2/ii", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.806», "b/2/iii", some 12⟩, ⟨UsLaw.Cfr.T40.«s141.806», "b/2/iv", some 13⟩], quote := "Changes in aircraft inventory no later" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "b/2/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "b/2/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "b/2/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "b/2/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "b/3", some 14⟩, rules := [{ kind := .duty, who := "air carriers", what := "report sampling results and disinfection events", when := "within 10 days following period", refs := [⟨UsLaw.Cfr.T40.«s141.802», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.804», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.806», "b", some 3⟩], quote := "All sampling results no later than" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "b/4", some 15⟩, rules := [{ kind := .duty, who := "air carriers", what := "report public notification and non-routine events", when := "within 10 days of event", refs := [⟨UsLaw.Cfr.T40.«s141.806», "b", some 3⟩], quote := "All events requiring notification to passengers" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "b/5", some 16⟩, rules := [{ kind := .duty, who := "air carriers", what := "report failure to comply with monitoring/disinfection", when := "within 10 days of discovery", refs := [⟨UsLaw.Cfr.T40.«s141.806», "b", some 3⟩], quote := "Failure to comply with the monitoring" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "b/6", some 17⟩, rules := [{ kind := .duty, who := "air carriers", what := "report changes in disinfection and sampling frequencies", when := "within 10 days following month", refs := [⟨UsLaw.Cfr.T40.«s141.804», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.806», "b", some 3⟩], quote := "Changes in disinfection and flushing and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "c", some 18⟩, rules := [{ kind := .duty, who := "air carriers", what := "report self-inspection evidence and audit deficiency corrections", when := "within 90 days", refs := [⟨UsLaw.Cfr.T40.«s141.808», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.808», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.808», "c", some 5⟩], quote := "The air carrier must provide evidence" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.806», "d", some 19⟩, rules := [{ kind := .duty, who := "air carriers", what := "report required information electronically", exc := ["Administrator approves alternative approach"], quote := "All information required to be reported" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s141_807 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.807»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "a", some 0⟩, rules := [{ kind := .duty, who := "air carriers", what := "keep bacteriological analysis records for 5 years", refs := [⟨UsLaw.Cfr.T40.«s141.807», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.807», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.807», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.807», "a/4", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.807», "a/5", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.807», "a/6", some 6⟩], quote := "The air carrier must keep records" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "b", some 7⟩, rules := [{ kind := .duty, who := "air carriers", what := "keep disinfection and flushing records for 5 years", refs := [⟨UsLaw.Cfr.T40.«s141.807», "b/1", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.807», "b/2", some 9⟩], quote := "The air carrier must keep records" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "c", some 10⟩, rules := [{ kind := .duty, who := "air carriers", what := "keep self-inspection records for 10 years", refs := [⟨UsLaw.Cfr.T40.«s141.807», "c/1", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.807», "c/2", some 12⟩], quote := "The air carrier must keep records" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "c/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "d", some 13⟩, rules := [{ kind := .duty, who := "air carriers", what := "maintain and make sampling plans available to Administrator", quote := "The air carrier must maintain sampling" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "e", some 14⟩, rules := [{ kind := .duty, who := "air carriers", what := "maintain O&M plans and make available to Administrator", quote := "The air carrier must maintain aircraft" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.807», "f", some 15⟩, rules := [{ kind := .duty, who := "air carriers", what := "keep copies of public notices for 3 years", quote := "The air carrier must keep copies" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s141_808 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.808»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.808», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "conduct routine compliance audits of aircraft water systems", refs := [⟨UsLaw.Cfr.T40.«s141.808», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.808», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.808», "a/3", some 3⟩], quote := "The Administrator may conduct routine compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.808», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.808», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.808», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.808», "b", some 4⟩, rules := [{ kind := .duty, who := "air carriers or their representatives", what := "inspect all water system components every 5 years", quote := "Air carriers or their representatives must" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.808», "c", some 5⟩, rules := [{ kind := .duty, who := "air carriers", what := "address identified deficiencies within 90 days or maintenance", quote := "The air carrier must address any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s141_809 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.809»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.809», "a", some 0⟩, rules := [{ kind := .duty, who := "air carriers", what := "ensure supplemental treatment units meet FAA/FDA requirements", quote := "Any supplemental drinking water treatment units" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.809», "b", some 1⟩, rules := [{ kind := .duty, who := "air carriers", what := "ensure supplemental treatment equipment produces compliant water", quote := "Water supplemental treatment and production equipment" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s141_81 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a", some 0⟩, rules := [{ kind := .duty, who := "all water systems", what := "install optimize or re-optimize optimal corrosion control treatment", refs := [⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "large water systems with corrosion control treatment", what := "complete re-optimized OCCT steps in paragraph (d)", cond := ["exceed lead action level or copper action level"], exc := ["a/1/i/A, a/1/i/B, a/1/i/C"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/1/i/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/1/i/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/1/i/C", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/1/ii", some 6⟩, rules := [{ kind := .power, who := "State", what := "require large water system to re-optimize under § 141.82(h)", cond := ["system does not have to re-optimize under a/1/i"], refs := [⟨UsLaw.Cfr.T40.«s141.82», "h", some 51⟩, ⟨UsLaw.Cfr.T40.«s141.81», "a/1/i", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/1/iii", some 7⟩, rules := [{ kind := .duty, who := "large water system", what := "meet requirements under paragraph (d)", cond := ["exceeds lead action level after completing replacement", "no lead unknown or GRR lines remain"], when := "end of tap sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d", some 71⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/1/iv", some 8⟩, rules := [{ kind := .power, who := "State", what := "require large water system to complete re-optimized OCCT steps", cond := ["lead 90th percentile exceeds 0.005 mg/L", "lead and copper action levels not exceeded"], refs := [⟨UsLaw.Cfr.T40.«s141.80», "c/3", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/1/v", some 9⟩, rules := [{ kind := .duty, who := "large water systems without corrosion control treatment", what := "complete steps to study and install OCCT under paragraph (e)", cond := ["exceeds lead 0.005 mg/L or copper action level"], refs := [⟨UsLaw.Cfr.T40.«s141.80», "c/3", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/2/i", some 11⟩, rules := [{ kind := .duty, who := "medium water systems with corrosion control treatment", what := "complete re-optimized OCCT steps in paragraph (d)", cond := ["exceed lead action level or copper action level"], exc := ["a/2/i/A, a/2/i/B, a/2/i/C"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/2/i/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/2/i/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/2/i/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/2/ii", some 15⟩, rules := [{ kind := .power, who := "State", what := "require medium water system to re-optimize under § 141.82(h)", cond := ["system does not have to re-optimize under a/2/i"], refs := [⟨UsLaw.Cfr.T40.«s141.82», "h", some 51⟩, ⟨UsLaw.Cfr.T40.«s141.81», "a/2/i", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/2/iii", some 16⟩, rules := [{ kind := .duty, who := "medium water systems with corrosion control treatment", what := "meet requirements under paragraph (d)", cond := ["exceeds lead action level after completing replacement", "no lead unknown or GRR lines remain"], when := "end of subsequent tap sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d", some 71⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/2/iv", some 17⟩, rules := [{ kind := .duty, who := "medium water systems with corrosion control treatment", what := "complete steps in paragraph (d) starting with step 6", cond := ["do not exceed action levels and lack OWQPs"], exc := ["system is deemed optimized under paragraph (b)(3)"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "d/6", some 51⟩, ⟨UsLaw.Cfr.T40.«s141.81», "b/3", some 32⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/2/v", some 18⟩, rules := [{ kind := .duty, who := "medium water systems without corrosion control treatment", what := "complete OCCT steps specified in paragraph (e)", cond := ["exceed lead action level or copper action level"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/3/i", some 20⟩, rules := [{ kind := .duty, who := "small and non-transient non-community water systems with CCT", what := "complete re-optimized OCCT steps in paragraph (d)", cond := ["exceed lead action level or copper action level"], exc := ["a/3/i/A, a/3/i/B, a/3/i/C"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/3/i/A", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/3/i/B", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/3/i/C", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/3/ii", some 24⟩, rules := [{ kind := .power, who := "State", what := "require small water system to re-optimize under § 141.82(h)", cond := ["system does not have to re-optimize under a/3/i"], refs := [⟨UsLaw.Cfr.T40.«s141.82», "h", some 51⟩, ⟨UsLaw.Cfr.T40.«s141.81», "a/3/i", some 20⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/3/iii", some 25⟩, rules := [{ kind := .duty, who := "small water system with corrosion control treatment", what := "meet requirements under paragraph (d)", cond := ["exceeds lead action level after completing replacement", "no lead unknown or GRR lines remain"], when := "end of subsequent tap sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d", some 71⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "a/3/iv", some 26⟩, rules := [{ kind := .duty, who := "small and non-transient non-community water systems without CCT", what := "complete corrosion control treatment steps in paragraph (e)", cond := ["exceed lead action level or copper action level"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "b", some 27⟩, rules := [{ kind := .duty, who := "water systems", what := "submit documentation of meeting applicable requirements to State", when := "by applicable tap sampling results deadline", refs := [⟨UsLaw.Cfr.T40.«s141.2», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.90», "c/1", some 28⟩, ⟨UsLaw.Cfr.T40.«s141.90», "a/2", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "b/1", some 28⟩, rules := [{ kind := .effect, who := "medium system without CCT or small water system", what := "deemed to have OCCT", cond := ["not exceeding action levels for two periods", "remains at or below action levels thereafter"], refs := [⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "b/1/i", some 29⟩, rules := [{ kind := .exemption, who := "small water system with corrosion control treatment", what := "ineligible to be deemed to have OCCT under paragraph (b)(1)", cond := ["State has set OWQPs under (d) or (e)"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "b/1/ii", some 30⟩, rules := [{ kind := .duty, who := "medium system without CCT or small system deemed optimized", what := "follow requirements in paragraph (a)", cond := ["exceeds lead action level or copper action level"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "b/2", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "b/3", some 32⟩, rules := [{ kind := .effect, who := "water system", what := "deemed to have optimized or re-optimized corrosion control treatment", cond := ["lead <= 0.005 mg/L and no copper exceedance for two periods", "no OWQPs designated"], refs := [⟨UsLaw.Cfr.T40.«s141.86», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "b/3/i", some 33⟩, rules := [{ kind := .exemption, who := "water system", what := "ineligible to be deemed to have optimized OCCT under (b)(3)", cond := ["90th percentile tap sampling exceeds 0.005 mg/L or copper action level"], exc := ["completed treatment steps in (d) or (e)"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "b/3/ii", some 34⟩, rules := [{ kind := .duty, who := "water system deemed to have OCCT under (b)(3)", what := "continue monitoring for lead and copper at tap", when := "no less frequently than triennially", refs := [⟨UsLaw.Cfr.T40.«s141.86», "d/1", some 39⟩, ⟨UsLaw.Cfr.T40.«s141.86», "d/2/iii", some 43⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "b/4", some 35⟩, rules := [{ kind := .duty, who := "system with corrosion control treatment deemed to have OCCT", what := "continue to operate and maintain CCT and meet State requirements", refs := [⟨UsLaw.Cfr.T40.«s141.81», "b", some 27⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "c", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩, rules := [{ kind := .duty, who := "water systems with corrosion control treatment", what := "conduct tap sampling while completing steps and complete steps indicated", cond := ["required to re-optimize OCCT under paragraph (a)"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.82», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.86», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.87», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "d/1/i", some 39⟩, rules := [{ kind := .duty, who := "large or medium water systems with lead service lines", what := "harvest lead lines, construct and operate pipe rigs/loops", cond := ["exceed lead action level"], when := "within one year after tap sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.81», "d/3/i", some 47⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "d/1/ii", some 40⟩, rules := [{ kind := .duty, who := "large water systems without lead service lines", what := "conduct corrosion control studies for re-optimization under (d)(3)(ii)", cond := ["exceed lead action level or copper action level"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "d/3/ii", some 48⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "d/1/iii", some 41⟩, rules := [{ kind := .duty, who := "water system other than covered in (d)(1)(i) or (ii)", what := "recommend re-optimized optimal corrosion control treatment", cond := ["exceeded lead action level or copper action level"], when := "within six months after tap sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.82», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "d/1/iv", some 42⟩, rules := [{ kind := .permission, who := "water system", what := "recommend existing corrosion control treatment modification to State", when := "within six months after tap sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.81», "d/6", some 51⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "d/2", some 43⟩, rules := [{ kind := .power, who := "State", what := "require medium system without LSLs or small system to perform studies", when := "within one year after tap sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.82», "c/2", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "d/2/i", some 44⟩, rules := [{ kind := .duty, who := "State", what := "specify in writing re-optimized OCCT for medium water system", when := "within one year after tap sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.82», "d", some 32⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "d/2/ii", some 45⟩, rules := [{ kind := .duty, who := "State", what := "specify in writing re-optimized OCCT for small water system", when := "within 18 months after tap sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.82», "d", some 32⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "d/3/i", some 47⟩, rules := [{ kind := .duty, who := "water system with lead service lines exceeding lead action level", what := "complete pipe rig/loop CCT studies and recommend re-optimized OCCT", when := "within 30 months after tap sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.81», "d/1/i", some 39⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "d/3/ii", some 48⟩, rules := [{ kind := .duty, who := "water system required to perform studies under (d)(1)(ii) or (d)(2)", what := "complete studies and recommend re-optimized OCCT", when := "within 18 months after tap sampling or requirement", refs := [⟨UsLaw.Cfr.T40.«s141.82», "c", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "d/4", some 49⟩, rules := [{ kind := .duty, who := "State", what := "designate re-optimized OCCT", when := "within six months after water system completes step 3", refs := [⟨UsLaw.Cfr.T40.«s141.82», "d", some 32⟩, ⟨UsLaw.Cfr.T40.«s141.81», "d/3", some 46⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "d/5", some 50⟩, rules := [{ kind := .duty, who := "water systems", what := "install re-optimized OCCT", when := "within one year after State completes step 4 or step 2", refs := [⟨UsLaw.Cfr.T40.«s141.82», "e", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.81», "d/4", some 49⟩, ⟨UsLaw.Cfr.T40.«s141.81», "d/2", some 43⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "d/6", some 51⟩, rules := [{ kind := .duty, who := "water systems", what := "complete standard monitoring and water quality parameter monitoring", when := "after completing step 5; starting Jan 1 or Jul 1", refs := [⟨UsLaw.Cfr.T40.«s141.86», "c/2/iii/D", some 33⟩, ⟨UsLaw.Cfr.T40.«s141.87», "b/3", some 27⟩, ⟨UsLaw.Cfr.T40.«s141.81», "d/5", some 50⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "d/7", some 52⟩, rules := [{ kind := .duty, who := "State", what := "review re-optimized OCCT and designate OWQPs", when := "within six months after completing step 6", refs := [⟨UsLaw.Cfr.T40.«s141.82», "f", some 38⟩, ⟨UsLaw.Cfr.T40.«s141.81», "d/6", some 51⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "d/8", some 53⟩, rules := [{ kind := .duty, who := "water systems", what := "comply with OWQPs and conduct tap sampling and WQP monitoring", refs := [⟨UsLaw.Cfr.T40.«s141.82», "g", some 45⟩, ⟨UsLaw.Cfr.T40.«s141.86», "c/2/iii/E", some 34⟩, ⟨UsLaw.Cfr.T40.«s141.87», "b/4", some 31⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩, rules := [{ kind := .duty, who := "water systems without corrosion control treatment", what := "complete treatment steps and conduct tap sampling", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "b", some 27⟩, ⟨UsLaw.Cfr.T40.«s141.82», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.86», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.87», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "e/1/i", some 56⟩, rules := [{ kind := .duty, who := "medium or large water system with lead service lines", what := "harvest lead pipes, construct and operate pipe rigs/loops", cond := ["exceeds lead action level"], when := "within one year after tap sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.81», "e/3/i", some 63⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "e/1/ii", some 57⟩, rules := [{ kind := .duty, who := "large water systems under paragraph (a)(1)(v)", what := "conduct corrosion control studies for optimization under (e)(3)", refs := [⟨UsLaw.Cfr.T40.«s141.81», "a/1/v", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/3", some 62⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "e/1/iii", some 58⟩, rules := [{ kind := .duty, who := "water system", what := "recommend optimal corrosion control treatment", when := "within 6 months after sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.82», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/1/i", some 56⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/1/ii", some 57⟩], quote := "must recommend optimal corrosion control treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "e/2", some 59⟩, rules := [{ kind := .power, who := "State", what := "require water system to perform corrosion control studies", when := "within 1 year after sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.82», "b/1", some 5⟩], quote := "State may require the water system" },
+        { kind := .duty, who := "State", what := "notify system in writing of study requirement", refs := [⟨UsLaw.Cfr.T40.«s141.82», "b/1", some 5⟩], quote := "State must notify the system in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "e/2/i", some 60⟩, rules := [{ kind := .duty, who := "State", what := "specify OCCT in writing to medium water system", exc := ["State requires system to perform studies"], when := "within 18 months after sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.82», "d", some 32⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/2", some 59⟩], quote := "within 18 months after the end" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "e/2/ii", some 61⟩, rules := [{ kind := .duty, who := "State", what := "specify OCCT in writing to small water system", exc := ["State requires system to perform studies"], when := "within 24 months after sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.82», "d", some 32⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/2", some 59⟩], quote := "within 24 months after the end" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "e/3/i", some 63⟩, rules := [{ kind := .duty, who := "large and medium water systems", what := "complete studies and recommend OCCT", cond := ["system has lead service lines exceeding AL"], when := "within 30 months after sampling period", quote := "must complete the corrosion control treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "e/3/ii", some 64⟩, rules := [{ kind := .duty, who := "water system", what := "complete studies and recommend OCCT", cond := ["required under paragraph (e)(1)(ii) or (e)(2)"], when := "within 18 months after trigger event", refs := [⟨UsLaw.Cfr.T40.«s141.82», "c", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/1/ii", some 57⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/2", some 59⟩], quote := "must complete the studies (§ 141.82(c))" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "e/4", some 65⟩, rules := [{ kind := .duty, who := "State", what := "designate OCCT", when := "within 6 months after step 3", refs := [⟨UsLaw.Cfr.T40.«s141.82», "d", some 32⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/3/i", some 63⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/3/ii", some 64⟩], quote := "State must designate OCCT (§ 141.82(d))" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "e/5", some 66⟩, rules := [{ kind := .duty, who := "water systems", what := "install OCCT", when := "within 24 months after OCCT designation", refs := [⟨UsLaw.Cfr.T40.«s141.82», "e", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/2", some 59⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/4", some 65⟩], quote := "Water systems must install OCCT" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "e/6", some 67⟩, rules := [{ kind := .duty, who := "water systems", what := "complete standard monitoring and water quality parameter monitoring", when := "for at least two consecutive periods", refs := [⟨UsLaw.Cfr.T40.«s141.86», "c/2/iii/D", some 33⟩, ⟨UsLaw.Cfr.T40.«s141.87», "b/3", some 27⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/5", some 66⟩], quote := "Water systems must complete standard monitoring" },
+        { kind := .procedure, who := "water systems", what := "begin first standard monitoring period on January 1 or July 1", when := "sooner date after completing step 5", refs := [⟨UsLaw.Cfr.T40.«s141.81», "e/5", some 66⟩], quote := "first tap monitoring period for standard" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "e/7", some 68⟩, rules := [{ kind := .duty, who := "State", what := "review treatment installation and designate OWQPs", when := "within 6 months after completing step 6", refs := [⟨UsLaw.Cfr.T40.«s141.82», "f", some 38⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/6", some 67⟩], quote := "State must review the water system's" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "e/8", some 69⟩, rules := [{ kind := .duty, who := "water systems", what := "comply with OWQPs and conduct tap sampling and WQP monitoring", refs := [⟨UsLaw.Cfr.T40.«s141.82», "g", some 45⟩, ⟨UsLaw.Cfr.T40.«s141.86», "c/2/iii/E", some 34⟩, ⟨UsLaw.Cfr.T40.«s141.87», "b/4", some 31⟩], quote := "Water systems must comply with the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "f/1", some 71⟩, rules := [{ kind := .exemption, who := "water system", what := "not required to complete steps under paragraph (d) or (e)", cond := ["has lead/galvanized service lines and meets requirements"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩, ⟨UsLaw.Cfr.T40.«s141.81», "f/1/i", some 72⟩, ⟨UsLaw.Cfr.T40.«s141.81», "f/1/ii", some 76⟩, ⟨UsLaw.Cfr.T40.«s141.81», "f/1/iii", some 77⟩, ⟨UsLaw.Cfr.T40.«s141.81», "f/1/iv", some 78⟩], quote := "is not required to complete the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "f/1/i", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "f/1/i/A", some 73⟩, rules := [{ kind := .duty, who := "water system", what := "complete service line replacement in 5 years or less", when := "within 5 years after exceeding AL", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d", some 71⟩], quote := "must complete the service line replacement" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "f/1/i/B", some 74⟩, rules := [{ kind := .duty, who := "large water system", what := "complete service line replacement in 5 years or less", cond := ["without CCT and exceeds lead PQL"], when := "within 5 years after exceeding PQL", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d", some 71⟩], quote := "must complete the service line replacement" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "f/1/i/C", some 75⟩, rules := [{ kind := .duty, who := "water system", what := "complete service line replacement by existing mandatory deadline", cond := ["less than 5 years remaining"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "d", some 71⟩, ⟨UsLaw.Cfr.T40.«s141.81», "f/1/i", some 72⟩], quote := "must complete the service line replacement" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "f/1/ii", some 76⟩, rules := [{ kind := .duty, who := "water system", what := "replace lead or galvanized service lines at required annual rate", refs := [⟨UsLaw.Cfr.T40.«s141.81», "f/1/i", some 72⟩], quote := "system must replace the total number" },
+        { kind := .duty, who := "water system", what := "replace service lines by State-determined feasible deadline and rate", cond := ["State determines deadline under 5 years feasible"], quote := "system must replace service lines by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "f/1/iii", some 77⟩, rules := [{ kind := .duty, who := "water system", what := "replace all lead/galvanized lines and validate inventory", when := "by end of period in (f)(1)(i)", refs := [⟨UsLaw.Cfr.T40.«s141.84», "b/5", some 41⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/6", some 99⟩, ⟨UsLaw.Cfr.T40.«s141.81», "f/1/i", some 72⟩], quote := "system must have replaced all lead" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "f/1/iv", some 78⟩, rules := [{ kind := .effect, who := "§ 141.84(d)", what := "applies to water system except as provided in this section", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d", some 71⟩], quote := "all other requirements in § 141.84(d) apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "f/2", some 79⟩, rules := [{ kind := .duty, who := "systems with CCT", what := "continue to operate and maintain CCT", when := "throughout period in (f)(1)(i)", refs := [⟨UsLaw.Cfr.T40.«s141.81», "f/1/i", some 72⟩], quote := "must continue to operate and maintain" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "f/3", some 80⟩, rules := [{ kind := .duty, who := "water system", what := "meet requirements under paragraph (d) or (e)", cond := ["fails to meet annual rate or (f)(1)(iii)"], when := "starting immediately after failure", refs := [⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩, ⟨UsLaw.Cfr.T40.«s141.81», "f/1/i", some 72⟩, ⟨UsLaw.Cfr.T40.«s141.81», "f/1/ii", some 76⟩, ⟨UsLaw.Cfr.T40.«s141.81», "f/1/iii", some 77⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d", some 71⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/6", some 99⟩], quote := "must meet the requirements under paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "f/4", some 81⟩, rules := [{ kind := .duty, who := "water system", what := "submit written documentation of service lines removed to State", when := "at end of each year", refs := [⟨UsLaw.Cfr.T40.«s141.81», "f/1/i", some 72⟩, ⟨UsLaw.Cfr.T40.«s141.81», "f/1/ii", some 76⟩], quote := "system must submit written documentation to" },
+        { kind := .duty, who := "water system", what := "meet requirements under paragraph (d) or (e)", cond := ["fails to meet minimum annual replacement rate"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩], quote := "system is no longer eligible to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "f/5", some 82⟩, rules := [{ kind := .duty, who := "water system", what := "meet requirements under paragraph (d) or (e)", cond := ["subsequent sampling exceeds AL or PQL"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩, ⟨UsLaw.Cfr.T40.«s141.81», "f", some 70⟩], quote := "water system must meet the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "g/1", some 84⟩, rules := [{ kind := .permission, who := "small or medium water system", what := "stop completing steps and not complete step 3 or 5", cond := ["meets criteria during two consecutive periods"], exc := ["medium system with lead service lines"], refs := [⟨UsLaw.Cfr.T40.«s141.86», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/3", some 62⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/3/i", some 63⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/4", some 65⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/5", some 66⟩], quote := "may stop completing the steps and" },
+        { kind := .duty, who := "medium water systems", what := "complete corrosion control treatment study under (e)(3)(i)", cond := ["without CCT and with lead service lines"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "e/3/i", some 63⟩], quote := "medium water systems without corrosion control" },
+        { kind := .effect, who := "90th percentile level", what := "cannot be used if based on insufficient samples", refs := [⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "cannot be used to meet the" },
+        { kind := .effect, who := "exception in paragraph (g)(1)", what := "may only be used once by eligible systems", quote := "Eligible systems can only use the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "g/2", some 85⟩, rules := [{ kind := .duty, who := "water system", what := "complete steps 6 through 8 and not stop steps", cond := ["starts step 5"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "e/5", some 66⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/6", some 67⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/7", some 68⟩, ⟨UsLaw.Cfr.T40.«s141.81», "e/8", some 69⟩], quote := "must complete all remaining steps" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "g/3", some 86⟩, rules := [{ kind := .duty, who := "small or medium water system", what := "resume paragraph (e) steps at first incomplete step", cond := ["stopped steps and subsequently exceeds AL"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩, ⟨UsLaw.Cfr.T40.«s141.81», "g/1", some 84⟩], quote := "must complete the corrosion control treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "g/4", some 87⟩, rules := [{ kind := .power, who := "State", what := "require water system to repeat treatment steps", cond := ["necessary to implement treatment requirements"], quote := "State may require a water system" },
+        { kind := .duty, who := "State", what := "notify system in writing and explain decision basis", cond := ["State requires system to repeat steps"], quote := "State must notify the system in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.81», "h", some 88⟩, rules := [{ kind := .duty, who := "water system", what := "submit written documentation of new source or treatment change", when := "as early as possible or State-specified time", quote := "water system must submit written documentation" },
+        { kind := .prohibition, who := "water system", what := "implement addition of new source or long-term treatment change", exc := ["approved by State"], quote := "Systems may not implement the addition" },
+        { kind := .duty, who := "State", what := "review and approve new source or treatment change before implementation", quote := "State must review and approve the" },
+        { kind := .power, who := "State", what := "require water system to take actions regarding treatment change", quote := "State may require any such water" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 56, some 57, some 58, some 59, some 60, some 61, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 84, some 85, some 86, some 87, some 88] }
+
+noncomputable def c_s141_810 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.810»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.810», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.810», "a", some 0⟩, rules := [{ kind := .effect, who := "air carrier", what := "is in violation of subpart", refs := [⟨UsLaw.Cfr.T40.«s141.803», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.804», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.810», "b", some 1⟩, rules := [{ kind := .effect, who := "air carrier", what := "is in violation of subpart", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.810», "c", some 2⟩, rules := [{ kind := .effect, who := "air carrier", what := "is in violation of subpart", refs := [⟨UsLaw.Cfr.T40.«s141.805», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.810», "d", some 3⟩, rules := [{ kind := .effect, who := "air carrier", what := "is in violation of subpart", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.810», "e", some 4⟩, rules := [{ kind := .effect, who := "air carrier", what := "is in violation of subpart", refs := [⟨UsLaw.Cfr.T40.«s141.808», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.810», "f", some 5⟩, rules := [{ kind := .effect, who := "air carrier", what := "is in violation of subpart", refs := [⟨UsLaw.Cfr.T40.«s141.802», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.804», "", none⟩], quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s141_82 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.82»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "", none⟩, rules := [{ kind := .duty, who := "All systems", what := "complete applicable corrosion control treatment requirements", refs := [⟨UsLaw.Cfr.T40.«s141.81», "", none⟩], quote := "All systems must complete the corrosion control" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Any system without corrosion control treatment", what := "recommend designating corrosion control treatments listed in paragraph (c)(1)", cond := ["required to recommend a treatment option"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "e/1/iii", some 58⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/1", some 8⟩], quote := "must, based on the results of lead" },
+        { kind := .power, who := "State", what := "require system conduct additional water quality parameter monitoring", quote := "State may require the system to conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Any system with corrosion control treatment", what := "recommend designating corrosion control treatments listed in paragraph (c)(2)", cond := ["exceeds lead action level", "required to recommend treatment option"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "d/1/iii", some 41⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/2", some 13⟩], quote := "must recommend designating one or more of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "a/3", some 3⟩, rules := [{ kind := .power, who := "States", what := "waive requirement for a system to recommend OCCT", cond := ["State requires system complete study within three months"], refs := [⟨UsLaw.Cfr.T40.«s141.82», "c", some 7⟩], quote := "States may waive the requirement for a" },
+        { kind := .duty, who := "These systems", what := "proceed directly to paragraph (c) and complete study", cond := ["State waives requirement under paragraph (a)(3)"], refs := [⟨UsLaw.Cfr.T40.«s141.82», "c", some 7⟩], quote := "These systems must proceed directly to paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "b/1", some 5⟩, rules := [{ kind := .power, who := "State", what := "require small or medium system perform studies under (c)(1)", cond := ["without corrosion control treatment", "exceeds lead or copper action level"], refs := [⟨UsLaw.Cfr.T40.«s141.82», "c/1", some 8⟩], quote := "State may require any small or medium" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "b/2", some 6⟩, rules := [{ kind := .power, who := "State", what := "require small or medium system perform studies under (c)(2)", cond := ["with corrosion control treatment", "exceeds lead or copper action level"], refs := [⟨UsLaw.Cfr.T40.«s141.82», "c/2", some 13⟩], quote := "State may require any small or medium" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/1", some 8⟩, rules := [{ kind := .duty, who := "Systems without corrosion control treatment", what := "evaluate effectiveness of treatments to identify OCCT", cond := ["required to conduct studies under § 141.81(e)"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/1/i", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/1/ii", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/1/iii", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/1/iv", some 12⟩], quote := "must evaluate the effectiveness of each of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/1/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/1/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/1/iii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/1/iv", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/2", some 13⟩, rules := [{ kind := .duty, who := "Systems with corrosion control treatment", what := "evaluate effectiveness of treatments to identify re-optimized OCCT", cond := ["required to conduct studies under § 141.81(d)"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "d", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/2/i", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/2/ii", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/2/iii", some 16⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/2/iv", some 17⟩], quote := "must evaluate the effectiveness of the following" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/2/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/2/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/2/iii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/2/iv", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/3", some 18⟩, rules := [{ kind := .duty, who := "Systems", what := "evaluate treatments individually or in combinations using specified tests", refs := [⟨UsLaw.Cfr.T40.«s141.82», "c/1", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/2", some 13⟩], quote := "Systems must evaluate each of the corrosion" },
+        { kind := .duty, who := "Large and medium systems with lead service lines", what := "conduct pipe rig/loop studies using harvested lead service lines", cond := ["exceeding lead action level"], quote := "must conduct pipe rig/loop studies using harvested" },
+        { kind := .permission, who := "Systems", what := "use metal coupon tests as a screen", quote := "Metal coupon tests can be used as" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/4", some 19⟩, rules := [{ kind := .duty, who := "Systems", what := "measure specified water quality parameters before and after evaluating treatments", refs := [⟨UsLaw.Cfr.T40.«s141.82», "c/3", some 18⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/1", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/2", some 13⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/4/i", some 20⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/4/ii", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/4/iii", some 22⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/4/iv", some 23⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/4/v", some 24⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/4/vi", some 25⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/4/vii", some 26⟩], quote := "Systems must measure the following water quality" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/4/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/4/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/4/iii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/4/iv", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/4/v", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/4/vi", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/4/vii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/5", some 27⟩, rules := [{ kind := .duty, who := "Systems", what := "identify and document chemical or physical constraints", refs := [⟨UsLaw.Cfr.T40.«s141.82», "c/5/i", some 28⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/5/ii", some 29⟩], quote := "Systems must identify all chemical or physical" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/5/i", some 28⟩, rules := [{ kind := .prohibition, who := "Systems using coupon tests or pipe rig studies", what := "exclude treatment strategies based on constraints under (c)(5)(i)", quote := "cannot exclude treatment strategies from the studies" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/5/ii", some 29⟩, rules := [{ kind := .prohibition, who := "Systems using coupon tests or pipe rig studies", what := "exclude treatment strategies based on constraints under (c)(5)(ii)", exc := ["treatment found ineffective in previous pipe rig/loop study"], quote := "cannot exclude treatment strategies from the studies" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/6", some 30⟩, rules := [{ kind := .duty, who := "Systems", what := "evaluate chemical effect on other drinking water processes", quote := "Systems must evaluate the effect of the" },
+        { kind := .prohibition, who := "Systems using coupon tests or pipe rig studies", what := "exclude required treatment strategies based on identified effects", refs := [⟨UsLaw.Cfr.T40.«s141.82», "c/1", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/2", some 13⟩], quote := "cannot exclude any of the required treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "c/7", some 31⟩, rules := [{ kind := .duty, who := "systems", what := "recommend in writing the treatment option that constitutes OCCT", refs := [⟨UsLaw.Cfr.T40.«s141.2», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/1", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/2", some 13⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/3", some 18⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/4", some 19⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/5", some 27⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/6", some 30⟩], quote := "must recommend to the State, in writing" },
+        { kind := .duty, who := "Systems", what := "provide State rationale for recommendation and supporting documentation", refs := [⟨UsLaw.Cfr.T40.«s141.82», "c/1", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/2", some 13⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/3", some 18⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/4", some 19⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/5", some 27⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/6", some 30⟩], quote := "Systems must provide the State with a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "d", some 32⟩, rules := [{ kind := .duty, who := "State", what := "approve recommended option or designate alternative corrosion control treatment", refs := [⟨UsLaw.Cfr.T40.«s141.82», "c/1", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c/2", some 13⟩], quote := "State must either approve the corrosion control" },
+        { kind := .duty, who := "State", what := "notify water system in writing of OCCT designation", quote := "State must notify the water system, in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "d/1/i", some 34⟩, rules := [{ kind := .duty, who := "State", what := "consider effects of additional treatment on water quality parameters", when := "designating OCCT", quote := "State must consider the effects that additional" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "d/1/ii", some 35⟩, rules := [{ kind := .duty, who := "water system", what := "provide requested additional information to State", cond := ["State requests additional information"], quote := "water system must provide that information." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "e", some 37⟩, rules := [{ kind := .duty, who := "Each system", what := "install and operate OCCT designated by State", refs := [⟨UsLaw.Cfr.T40.«s141.82», "d", some 32⟩], quote := "Each system must install and operate the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "f", some 38⟩, rules := [{ kind := .duty, who := "State", what := "evaluate sampling and determine if system installed designated OCCT", refs := [⟨UsLaw.Cfr.T40.«s141.82», "d", some 32⟩], quote := "State must evaluate the results of all" },
+        { kind := .duty, who := "State", what := "designate optimal water quality parameters", refs := [⟨UsLaw.Cfr.T40.«s141.82», "f/1", some 39⟩, ⟨UsLaw.Cfr.T40.«s141.82», "f/2", some 40⟩, ⟨UsLaw.Cfr.T40.«s141.82», "f/3", some 41⟩, ⟨UsLaw.Cfr.T40.«s141.82», "f/4", some 42⟩, ⟨UsLaw.Cfr.T40.«s141.82», "f/5", some 43⟩], quote := "State must designate each of the following" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "f/1", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "f/2", some 40⟩, rules := [{ kind := .effect, who := "minimum pH value", what := "must be equal to or greater than 7.0", exc := ["technologically feasible or not necessary for OCCT"], amt := "7.0", quote := "value must be equal to or greater" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "f/3", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "f/4", some 42⟩, rules := [{ kind := .effect, who := "minimum orthophosphate concentration", what := "must be equal to or greater than 0.5 mg/L", cond := ["previously without corrosion control treatment", "orthophosphate used"], exc := ["technologically feasible or not necessary for OCCT"], amt := "0.5 mg/L", quote := "orthophosphate concentration must be equal to or" },
+        { kind := .effect, who := "minimum orthophosphate concentration", what := "must be equal to or greater than 1.0 mg/L", cond := ["previously with corrosion control treatment", "orthophosphate used"], exc := ["technologically feasible or not necessary for OCCT"], amt := "1.0 mg/L", quote := "orthophosphate concentration must be equal to or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "f/5", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "f/6", some 44⟩, rules := [{ kind := .effect, who := "parameter values in paragraphs (f)(1) through (5)", what := "must reflect OCCT or re-optimized OCCT", refs := [⟨UsLaw.Cfr.T40.«s141.82», "f/1", some 39⟩, ⟨UsLaw.Cfr.T40.«s141.82», "f/2", some 40⟩, ⟨UsLaw.Cfr.T40.«s141.82», "f/3", some 41⟩, ⟨UsLaw.Cfr.T40.«s141.82», "f/4", some 42⟩, ⟨UsLaw.Cfr.T40.«s141.82», "f/5", some 43⟩], quote := "must be the values the State determines" },
+        { kind := .power, who := "State", what := "designate values for additional water quality parameters", quote := "State may designate values for additional water" },
+        { kind := .duty, who := "State", what := "notify system in writing of determinations with explanation", quote := "State must notify the system, in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "g", some 45⟩, rules := [{ kind := .duty, who := "All systems", what := "continue to operate, maintain OCCT and water quality parameters", scope := "all systems including consecutive systems", refs := [⟨UsLaw.Cfr.T40.«s141.82», "f", some 38⟩, ⟨UsLaw.Cfr.T40.«s141.87», "b/4", some 31⟩, ⟨UsLaw.Cfr.T40.«s141.87», "d", some 44⟩], quote := "All systems, including those optimizing or re-optimizing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "g/1", some 46⟩, rules := [{ kind := .duty, who := "State", what := "determine compliance every six months", refs := [⟨UsLaw.Cfr.T40.«s141.87», "b/4", some 31⟩], quote := "Compliance with the requirements of this paragraph" },
+        { kind := .effect, who := "water system", what := "is out of compliance if excursions occur on over 9 days", amt := "9 days", quote := "water system is out of compliance with" },
+        { kind := .definition, who := "excursion", what := "daily value below minimum or outside designated range", quote := "An excursion occurs whenever the daily value" },
+        { kind := .power, who := "States", what := "exclude obvious sampling error results from calculation", quote := "States have discretion to not include results" },
+        { kind := .duty, who := "water system", what := "record sampling errors even when not included in calculations", quote := "Sampling errors must still be recorded even" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "g/2/i", some 48⟩, rules := [{ kind := .effect, who := "daily value", what := "is average of all results collected during same day", cond := ["more than one measurement collected"], exc := ["EPA approved alternative formula under § 142.16(d)(1)(ii)"], refs := [⟨UsLaw.Cfr.T40.«s142.16», "d/1/ii", some 79⟩, ⟨UsLaw.Cfr.T40.«s142.12», "", none⟩], quote := "daily value must be the average of" },
+        { kind := .duty, who := "water system", what := "use approved alternative State formula to aggregate multiple measurements", cond := ["EPA approved alternative formula under § 142.16(d)(1)(ii)"], refs := [⟨UsLaw.Cfr.T40.«s142.16», "d/1/ii", some 79⟩], quote := "State's formula must be used to aggregate" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "g/2/ii", some 49⟩, rules := [{ kind := .effect, who := "daily value", what := "is the result of that measurement", cond := ["only one measurement collected at sampling location"], quote := "daily value must be the result of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "g/2/iii", some 50⟩, rules := [{ kind := .effect, who := "daily value", what := "is daily value calculated on most recent measurement day", cond := ["no measurement collected at sampling location"], quote := "daily value must be the daily value" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "h", some 51⟩, rules := [{ kind := .power, who := "State", what := "modify its determination of OCCT or water quality parameters", refs := [⟨UsLaw.Cfr.T40.«s141.82», "d", some 32⟩, ⟨UsLaw.Cfr.T40.«s141.82», "f", some 38⟩], quote := "State may modify its determination of OCCT" },
+        { kind := .duty, who := "water system or other interested party", what := "submit modification request in writing with explanation and documentation", quote := "request for modification by a system or" },
+        { kind := .power, who := "State", what := "require system conduct CCT study to support modification", quote := "State may require a system to conduct" },
+        { kind := .duty, who := "State", what := "make revised designation in writing with schedule and explanation", quote := "revised designation must be made in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "i", some 52⟩, rules := [{ kind := .power, who := "EPA Regional Administrator", what := "review State OCCT determinations and issue Federal determinations", cond := ["State failed deadline, abused discretion, or indefensible"], refs := [⟨UsLaw.Cfr.T40.«s142.19», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.82», "d", some 32⟩, ⟨UsLaw.Cfr.T40.«s141.82», "f", some 38⟩, ⟨UsLaw.Cfr.T40.«s141.82», "h", some 51⟩, ⟨UsLaw.Cfr.T40.«s141.82», "i/1", some 53⟩, ⟨UsLaw.Cfr.T40.«s141.82», "i/2", some 54⟩, ⟨UsLaw.Cfr.T40.«s141.82», "i/3", some 55⟩], quote := "EPA Regional Administrator may review OCCT determinations" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "i/1", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "i/2", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "i/3", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j", some 56⟩, rules := [{ kind := .duty, who := "water system", what := "conduct specified steps for tap sites exceeding 0.010 mg/L", cond := ["tap lead result exceeds 0.010 mg/L"], amt := "0.010 mg/L", refs := [⟨UsLaw.Cfr.T40.«s141.86», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.86», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.82», "j/1", some 57⟩, ⟨UsLaw.Cfr.T40.«s141.82», "j/2", some 66⟩, ⟨UsLaw.Cfr.T40.«s141.82», "j/3", some 67⟩, ⟨UsLaw.Cfr.T40.«s141.82», "j/4", some 68⟩, ⟨UsLaw.Cfr.T40.«s141.82», "j/5", some 69⟩, ⟨UsLaw.Cfr.T40.«s141.82», "j/6", some 70⟩, ⟨UsLaw.Cfr.T40.«s141.82», "j/7", some 71⟩, ⟨UsLaw.Cfr.T40.«s141.82», "j/8", some 72⟩], quote := "water system must conduct the following steps" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/1", some 57⟩, rules := [{ kind := .duty, who := "water system", what := "sample at water quality parameter site within five days", exc := ["water system is without corrosion control treatment"], when := "within 5 days of tap results", amt := "0.010 mg/L", refs := [⟨UsLaw.Cfr.T40.«s141.82», "j/1/ii", some 63⟩], quote := "water system must sample at a water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/1/i", some 58⟩, rules := [{ kind := .duty, who := "water system", what := "measure pH, alkalinity, and orthophosphate or silica", refs := [⟨UsLaw.Cfr.T40.«s141.82», "j/1/i/A", some 59⟩, ⟨UsLaw.Cfr.T40.«s141.82», "j/1/i/B", some 60⟩, ⟨UsLaw.Cfr.T40.«s141.82», "j/1/i/C", some 61⟩, ⟨UsLaw.Cfr.T40.«s141.82», "j/1/i/D", some 62⟩], quote := "water system must measure the following water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/1/i/A", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/1/i/B", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/1/i/C", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/1/i/D", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/1/ii", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/1/ii/A", some 64⟩, rules := [{ kind := .permission, who := "Water systems", what := "conduct sampling at existing compliant site", refs := [⟨UsLaw.Cfr.T40.«s141.82», "j/1", some 57⟩], quote := "can conduct this sampling at that site." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/1/ii/B", some 65⟩, rules := [{ kind := .duty, who := "All water systems", what := "add new sites until system has twice minimum number", cond := ["required to meet OWQP and lacking compliant site"], refs := [⟨UsLaw.Cfr.T40.«s141.82», "j/1", some 57⟩, ⟨UsLaw.Cfr.T40.«s141.87», "b/1/i", some 18⟩], quote := "must add new sites to the minimum" },
+        { kind := .power, who := "State", what := "determine if newer sites better assess effectiveness or remove", when := "system exceeds twice number of sites", quote := "State has discretion to determine if these" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/2", some 66⟩, rules := [{ kind := .duty, who := "water systems", what := "collect and analyze follow-up lead sample within 30 days", when := "within 30 days of receiving results", amt := "0.010 mg/L", quote := "water systems must collect and analyze a" },
+        { kind := .permission, who := "water systems", what := "use different sample volumes or procedures for follow-up", quote := "follow-up samples may use different sample" },
+        { kind := .duty, who := "water systems", what := "submit collected samples to State", refs := [⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "Samples collected under this section must be" },
+        { kind := .prohibition, who := "water systems", what := "include follow-up samples in 90th percentile calculation", refs := [⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "cannot be included in the 90th" },
+        { kind := .duty, who := "water system", what := "provide documentation explaining inability to collect follow-up sample", cond := ["unable to collect follow-up sample"], refs := [⟨UsLaw.Cfr.T40.«s141.90», "g/2", some 103⟩], quote := "water system must provide documentation to the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/3", some 67⟩, rules := [{ kind := .duty, who := "Water systems", what := "evaluate results and submit recommendation to State within 6 months", exc := ["optimizing or re-optimizing OCCT under (a)-(f)"], when := "within 6 months after tap period ends", amt := "0.010 mg/L", refs := [⟨UsLaw.Cfr.T40.«s141.82», "j/1", some 57⟩, ⟨UsLaw.Cfr.T40.«s141.82», "j/2", some 66⟩, ⟨UsLaw.Cfr.T40.«s141.82», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.82», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.82», "c", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.82», "d", some 32⟩, ⟨UsLaw.Cfr.T40.«s141.82», "e", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.82», "f", some 38⟩], quote := "Water systems must evaluate the results of" },
+        { kind := .duty, who := "Water systems", what := "note cause of elevated lead level in recommendation", cond := ["known from site assessment"], quote := "Water systems must note the cause of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/4", some 68⟩, rules := [{ kind := .duty, who := "State", what := "approve recommendation or specify different approach within six months", when := "within 6 months of step 3", refs := [⟨UsLaw.Cfr.T40.«s141.82», "j/3", some 67⟩], quote := "State must approve the treatment recommendation or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/5", some 69⟩, rules := [{ kind := .duty, who := "water system", what := "complete corrosion control treatment modifications within 12 months", cond := ["State-approved recommendation requires adjusting OCCT"], when := "within 12 months of State notification", refs := [⟨UsLaw.Cfr.T40.«s141.82», "j/4", some 68⟩], quote := "water system must complete modifications to its" },
+        { kind := .duty, who := "Systems without corrosion control treatment", what := "follow schedule in § 141.81(e)", cond := ["required to install OCCT"], refs := [⟨UsLaw.Cfr.T40.«s141.81», "e", some 54⟩], quote := "Systems without corrosion control treatment required to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/6", some 70⟩, rules := [{ kind := .duty, who := "Water systems adjusting OCCT", what := "complete follow-up sampling within 12 months after step 5", when := "within 12 months after completing step 5", refs := [⟨UsLaw.Cfr.T40.«s141.86», "c/2/iii/D", some 33⟩, ⟨UsLaw.Cfr.T40.«s141.87», "b/3", some 27⟩, ⟨UsLaw.Cfr.T40.«s141.82», "j/5", some 69⟩, ⟨UsLaw.Cfr.T40.«s141.86», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.87», "", none⟩], quote := "Water systems adjusting OCCT must complete" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/7", some 71⟩, rules := [{ kind := .duty, who := "State", what := "review treatment modification and designate OWQP within six months", when := "within 6 months of receiving results", refs := [⟨UsLaw.Cfr.T40.«s141.82», "f", some 38⟩, ⟨UsLaw.Cfr.T40.«s141.82», "j/6", some 70⟩], quote := "State must review the water system's" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.82», "j/8", some 72⟩, rules := [{ kind := .duty, who := "water system adjusting OCCT", what := "operate in compliance with OWQPs and continue tap sampling", refs := [⟨UsLaw.Cfr.T40.«s141.82», "g", some 45⟩, ⟨UsLaw.Cfr.T40.«s141.86», "c/2/iii/E", some 34⟩, ⟨UsLaw.Cfr.T40.«s141.87», "b/4", some 31⟩], quote := "water system must operate in compliance with" }] }],
+    worded := [none, some 1, some 2, some 3, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72] }
+
+noncomputable def c_s141_83 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.83»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.83», "", none⟩, rules := [{ kind := .duty, who := "systems", what := "complete applicable source water monitoring and treatment requirements", refs := [⟨UsLaw.Cfr.T40.«s141.83», "b", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.86», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.88», "", none⟩], quote := "complete the applicable source water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.83», "a", some 0⟩, rules := [{ kind := .duty, who := "system exceeding lead or copper action level", what := "complete source water monitoring and recommend treatment", when := "within 180 days after monitoring period", refs := [⟨UsLaw.Cfr.T40.«s141.88», "b", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.83», "b/1", some 8⟩], quote := "complete lead and copper source water" },
+        { kind := .duty, who := "State", what := "make determination regarding source water treatment", when := "within 6 months after monitoring submission", refs := [⟨UsLaw.Cfr.T40.«s141.83», "b/2", some 9⟩], quote := "make a determination regarding source water" },
+        { kind := .duty, who := "system", what := "install required source water treatment", cond := ["State requires installation of source water treatment"], when := "within 24 months after step 2", refs := [⟨UsLaw.Cfr.T40.«s141.83», "b/3", some 10⟩], quote := "install the treatment (§ 141.83(b)(3))" },
+        { kind := .duty, who := "system", what := "complete follow-up tap and source water monitoring", when := "within 36 months after step 2", refs := [⟨UsLaw.Cfr.T40.«s141.86», "c/2/iii/F", some 35⟩, ⟨UsLaw.Cfr.T40.«s141.88», "c", some 15⟩], quote := "complete follow-up tap water monitoring" },
+        { kind := .duty, who := "State", what := "review treatment and specify maximum permissible levels", when := "within 6 months after step 4", refs := [⟨UsLaw.Cfr.T40.«s141.83», "b/4", some 11⟩], quote := "specify maximum permissible source water levels" },
+        { kind := .duty, who := "system", what := "operate complying with maximum permissible levels and monitor", refs := [⟨UsLaw.Cfr.T40.«s141.83», "b/4", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.88», "d", some 18⟩], quote := "operate in compliance with the State-specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.83», "b", some 7⟩, rules := [{ kind := .power, who := "EPA Regional Administrator", what := "review State determinations and issue Federal treatment determinations", cond := ["finding under (i), (ii), or (iii)"], refs := [⟨UsLaw.Cfr.T40.«s142.19», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.83», "b/2", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.83», "b/4", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.83», "b/6", some 13⟩, ⟨UsLaw.Cfr.T40.«s141.83», "b/7/i", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.83», "b/7/ii", some 16⟩, ⟨UsLaw.Cfr.T40.«s141.83», "b/7/iii", some 17⟩], quote := "review treatment determinations made by a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.83», "b/7/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.83», "b/7/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.83», "b/7/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.83», "b/1", some 8⟩, rules := [{ kind := .duty, who := "system exceeding action level", what := "recommend in writing installation and operation of treatment", refs := [⟨UsLaw.Cfr.T40.«s141.83», "b/2", some 9⟩], quote := "recommend in writing to the State" },
+        { kind := .permission, who := "system", what := "recommend no treatment be installed", quote := "recommend that no treatment be installed" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.83», "b/2", some 9⟩, rules := [{ kind := .duty, who := "State", what := "evaluate source water samples to determine treatment necessity", quote := "complete an evaluation of the results" },
+        { kind := .duty, who := "State", what := "require recommended treatment or specified alternative treatment", cond := ["State determines treatment is needed"], quote := "require installation and operation of the" },
+        { kind := .duty, who := "water system", what := "provide requested additional information by specified date", cond := ["State requests additional information"], quote := "provide the information by the date" },
+        { kind := .duty, who := "State", what := "notify system in writing of determination with basis", quote := "notify the system in writing of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.83», "b/3", some 10⟩, rules := [{ kind := .duty, who := "each system", what := "properly install and operate designated source water treatment", refs := [⟨UsLaw.Cfr.T40.«s141.83», "b/2", some 9⟩], quote := "properly install and operate the source" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.83», "b/4", some 11⟩, rules := [{ kind := .duty, who := "State", what := "review source water samples and determine proper operation", quote := "review the source water samples taken" },
+        { kind := .duty, who := "State", what := "designate maximum permissible lead and copper concentrations", quote := "designate the maximum permissible lead and" },
+        { kind := .duty, who := "State", what := "notify system in writing and explain decision basis", quote := "notify the system in writing and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.83», "b/5", some 12⟩, rules := [{ kind := .duty, who := "each water system", what := "maintain lead and copper levels below permissible concentrations", refs := [⟨UsLaw.Cfr.T40.«s141.88», "", none⟩], quote := "maintain lead and copper levels below" },
+        { kind := .effect, who := "system", what := "out of compliance", cond := ["level at any sampling point exceeds maximum"], quote := "out of compliance with this paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.83», "b/6", some 13⟩, rules := [{ kind := .power, who := "State", what := "modify determination of treatment or maximum permissible concentrations", refs := [⟨UsLaw.Cfr.T40.«s141.83», "b/2", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.83», "b/4", some 11⟩], quote := "modify its determination of the source" },
+        { kind := .procedure, who := "system or other interested party", what := "request modification in writing with explanation and documentation", quote := "request for modification by a system" },
+        { kind := .procedure, who := "State", what := "make revised determination in writing with requirements and schedule", quote := "revised determination shall be made in" }] }],
+    worded := [none, some 0, some 7, some 15, some 16, some 17] }
+
+noncomputable def c_s141_84 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.84»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a", some 0⟩, rules := [{ kind := .duty, who := "water systems", what := "develop service line inventory of materials and locations", quote := "must develop a service line inventory" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/1", some 1⟩, rules := [{ kind := .duty, who := "water systems", what := "develop initial inventory and submit to State", when := "by October 16, 2024", refs := [⟨UsLaw.Cfr.T40.«s141.80», "a/4/i", some 5⟩], quote := "develop an initial inventory and submit it" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/2", some 2⟩, rules := [{ kind := .duty, who := "water systems", what := "submit baseline inventory to the State", when := "by compliance date in § 141.80(a)(3)", refs := [⟨UsLaw.Cfr.T40.«s141.80», "a/3", some 3⟩], quote := "submit the baseline inventory to the State" },
+        { kind := .duty, who := "newly regulated public water systems", what := "develop baseline inventory on State schedule", when := "within 3 years of regulation", refs := [⟨UsLaw.Cfr.T40.«s141.2», "", none⟩], quote := "develop a baseline inventory on a schedule" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "water systems", what := "review connector information to identify materials and locations", refs := [⟨UsLaw.Cfr.T40.«s141.84», "b/2/i", some 26⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/2/ii", some 27⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/2/iii", some 28⟩, ⟨UsLaw.Cfr.T40.«s141.42», "d", some 3⟩], quote := "must conduct a review of any information" },
+        { kind := .permission, who := "water system", what := "use other sources of connector information", cond := ["approved or required by State"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "b/2/i", some 26⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/2/ii", some 27⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/2/iii", some 28⟩], quote := "may use other sources of information" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "water systems", what := "include identified connectors in baseline inventory", refs := [⟨UsLaw.Cfr.T40.«s141.84», "a/2/i", some 3⟩], quote := "must include each connector identified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/2/ii/A", some 5⟩, rules := [{ kind := .definition, who := "Lead connector", what := "connector made of lead", quote := "“Lead” where the connector is made" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/2/ii/B", some 6⟩, rules := [{ kind := .definition, who := "Non-Lead connector", what := "connector determined by evidence not made of lead", quote := "“Non-Lead” where the connector is determined" },
+        { kind := .permission, who := "water systems", what := "use specific material name instead of Non-Lead", quote := "may use the material (e.g., copper" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/2/ii/C", some 7⟩, rules := [{ kind := .definition, who := "Unknown connector", what := "connector whose material is not known", quote := "“Unknown” where the material of the connector" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/2/ii/D", some 8⟩, rules := [{ kind := .definition, who := "No connector present", what := "location having no connector", quote := "“No connector present” where there is no" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/2/iii", some 9⟩, rules := [{ kind := .duty, who := "water systems", what := "include new service line material information in baseline inventory", refs := [⟨UsLaw.Cfr.T40.«s141.84», "b/2", some 25⟩], quote := "must include any new information" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/3/i", some 11⟩, rules := [{ kind := .definition, who := "Lead service line", what := "service line defined in § 141.2", refs := [⟨UsLaw.Cfr.T40.«s141.2», "", none⟩], quote := "“Lead” where the service line is" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/3/ii", some 12⟩, rules := [{ kind := .definition, who := "Galvanized Requiring Replacement service line", what := "galvanized requiring replacement service line defined in § 141.2", refs := [⟨UsLaw.Cfr.T40.«s141.2», "", none⟩], quote := "“Galvanized Requiring Replacement” where the service" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/3/iii", some 13⟩, rules := [{ kind := .definition, who := "Non-Lead service line", what := "service line determined not lead or galvanized requiring replacement", quote := "“Non-Lead” where the service line is determined" },
+        { kind := .permission, who := "water systems", what := "use specific material instead of Non-Lead", quote := "may use the material (e.g., plastic" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/3/iv", some 14⟩, rules := [{ kind := .definition, who := "Lead Status Unknown service line", what := "service line whose material is not known", quote := "“Lead Status Unknown” or “Unknown” where the" },
+        { kind := .permission, who := "water systems", what := "provide more information regarding unknown service lines", refs := [⟨UsLaw.Cfr.T40.«s141.84», "b/2", some 25⟩], quote := "may elect to provide more information" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/4", some 15⟩, rules := [{ kind := .duty, who := "water systems", what := "include street address or unique locational identifier in inventory", quote := "must include a street address associated" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/5", some 16⟩, rules := [{ kind := .duty, who := "water systems", what := "make inventory publicly accessible", quote := "inventory must be publicly accessible" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/5/i", some 17⟩, rules := [{ kind := .duty, who := "water systems", what := "include required details and updates in public inventory", refs := [⟨UsLaw.Cfr.T40.«s141.84», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.84», "a/3", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.84», "a/4", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩], quote := "publicly accessible inventory must include the information" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/5/ii", some 18⟩, rules := [{ kind := .duty, who := "water systems serving >50,000 persons", what := "make publicly accessible inventory available online", quote := "must make the publicly accessible inventory available online" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/6", some 19⟩, rules := [{ kind := .permission, who := "water system", what := "use written statement in lieu of public inventory", cond := ["system has no lead or unknown lines or connectors"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s141.84», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.84», "a/5", some 16⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/2", some 25⟩], quote := "may comply with the requirements in paragraph (a)(5)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "a/7", some 20⟩, rules := [{ kind := .duty, who := "water systems", what := "include public inventory access instructions in Consumer Confidence Report", refs := [⟨UsLaw.Cfr.T40.«s141.84», "a/6", some 19⟩, ⟨UsLaw.Cfr.T40.«s141.153», "h/8/ii", some 121⟩], quote := "Instructions to access the publicly accessible inventory" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/1", some 22⟩, rules := [{ kind := .duty, who := "water systems", what := "update baseline inventory and submit annually to State", when := "annually, starting 1 year post-compliance date", refs := [⟨UsLaw.Cfr.T40.«s141.84», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.80», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.90», "e/4", some 54⟩], quote := "must update the baseline inventory of service lines" },
+        { kind := .duty, who := "water systems", what := "reflect updates in public inventory by State submission deadline", quote := "publicly accessible inventory must reflect any updates" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/1/i", some 23⟩, rules := [{ kind := .duty, who := "water systems", what := "identify material of lead status unknown service lines", when := "by mandatory replacement deadline in paragraph (d)(4)", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/4", some 79⟩], quote := "must identify the material of all lead status unknown" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/1/ii", some 24⟩, rules := [{ kind := .exemption, who := "water systems", what := "update inventory if containing only non-lead lines and connectors", quote := "are not required to provide updated inventories" },
+        { kind := .duty, who := "water systems", what := "notify State within 60 days of discovering lead components", when := "within 60 days after discovery", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/4/ii", some 81⟩, ⟨UsLaw.Cfr.T40.«s141.84», "e", some 116⟩], quote := "must notify the State no later than 60 days" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/2", some 25⟩, rules := [{ kind := .duty, who := "water systems", what := "update inventory annually with new information from applicable sources", refs := [⟨UsLaw.Cfr.T40.«s141.84», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/2", some 25⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/3", some 39⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/4", some 40⟩], quote := "must update the inventory annually with any new information" },
+        { kind := .permission, who := "water system", what := "update inventory using other State-approved or required sources", refs := [⟨UsLaw.Cfr.T40.«s141.84», "b/2/i", some 26⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/2/ii", some 27⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/2/iii", some 28⟩], quote := "may update the inventory using other sources" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/2/i", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/2/ii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/2/iii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/2/iv", some 29⟩, rules := [{ kind := .duty, who := "water systems", what := "update inventory annually based on replacements and inspections", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/5/iii", some 87⟩], quote := "must update their inventory annually based on any" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/2/iv/A", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/2/iv/B", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/2/iv/C", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/2/iv/D", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/2/iv/E", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/2/iv/F", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/2/iv/G", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/2/iv/H", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/2/v", some 38⟩, rules := [{ kind := .duty, who := "water systems", what := "identify materials and addresses encountered during normal operations", refs := [⟨UsLaw.Cfr.T40.«s141.84», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.84», "a/3", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.84», "a/4", some 15⟩], quote := "must identify service line material in accordance with" },
+        { kind := .duty, who := "water systems", what := "update inventory annually based on materials identified in operations", quote := "must update the inventory annually based on the identified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/3", some 39⟩, rules := [{ kind := .duty, who := "water systems", what := "update inventory upon discovering lead line previously inventoried non-lead", refs := [⟨UsLaw.Cfr.T40.«s141.84», "b/1/ii", some 24⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/2", some 25⟩], quote := "must update their inventory in accordance with" },
+        { kind := .duty, who := "water systems", what := "notify State and comply with additional required actions", refs := [⟨UsLaw.Cfr.T40.«s141.90», "e", some 36⟩], quote := "must notify the State in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/4", some 40⟩, rules := [{ kind := .duty, who := "system", what := "respond within 30 days to offer service line inspection", when := "within 30 days of notification", quote := "must respond to the consumer or customer within" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/5", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/5/i", some 42⟩, rules := [{ kind := .duty, who := "water system", what := "identify validation pool of non-lead service lines", quote := "must identify a validation pool consisting of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/5/ii", some 43⟩, rules := [{ kind := .duty, who := "water system", what := "confirm service line material of random sample via visual inspection", refs := [⟨UsLaw.Cfr.T40.«s141.84», "b/5/i", some 42⟩], quote := "must confirm the service line material of a random" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/5/iii", some 44⟩, rules := [{ kind := .exemption, who := "system", what := "conduct validation at private property site without access", quote := "is not required to conduct a validation at that site" },
+        { kind := .duty, who := "system", what := "replace inaccessible validation site with randomly selected service line", refs := [⟨UsLaw.Cfr.T40.«s141.84», "b/5/i", some 42⟩], quote := "must replace the site by randomly selecting" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/5/iv", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/5/iv/A", some 46⟩, rules := [{ kind := .procedure, who := "water systems", what := "validate inventory by December 31 seven years post-compliance date", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/4", some 79⟩, ⟨UsLaw.Cfr.T40.«s141.80», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.90», "e/9", some 79⟩], quote := "No later than December 31 following seven" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/5/iv/B", some 47⟩, rules := [{ kind := .procedure, who := "water systems on shortened replacement deadline", what := "complete validation by State-established deadline", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/5/v", some 91⟩], quote := "A deadline established by the State for water systems" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/5/iv/C", some 48⟩, rules := [{ kind := .procedure, who := "water systems on deferred deadline or variance", what := "complete validation at least 3 years before replacement deadline", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/5/vi", some 94⟩], quote := "deadline established by the State to be no later than three" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/5/v", some 49⟩, rules := [{ kind := .duty, who := "water systems", what := "complete validation, submit results and inventory version used", refs := [⟨UsLaw.Cfr.T40.«s141.84», "b/5", some 41⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/5/iv", some 45⟩, ⟨UsLaw.Cfr.T40.«s141.90», "e/9", some 79⟩], quote := "must complete the validation by the applicable deadline" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "b/5/vi", some 50⟩, rules := [{ kind := .permission, who := "water systems", what := "request State waiver of inventory validation requirements", refs := [⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/5/i", some 42⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/5/ii", some 43⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/5/iii", some 44⟩, ⟨UsLaw.Cfr.T40.«s141.80», "a/3", some 3⟩], quote := "may make a written request to the State" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c", some 51⟩, rules := [{ kind := .duty, who := "water systems with lead, galvanized, or unknown lines", what := "create replacement plan and submit to State", when := "by compliance date in § 141.80(a)(3)", refs := [⟨UsLaw.Cfr.T40.«s141.80», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.90», "e", some 36⟩], quote := "must create a service line replacement plan" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/1", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/1/i", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/1/ii", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/1/iii", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/1/iv", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/1/v", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/1/vi", some 58⟩, rules := [{ kind := .duty, who := "water system", what := "include assistance plan if charging customers for replacement", cond := ["water system intends to charge customers"], quote := "funding strategy must include a description of whether" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/1/vii", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/1/viii", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/1/ix", some 61⟩, rules := [{ kind := .duty, who := "water system identifying lead-lined galvanized lines", what := "include strategy to determine lead-lined galvanized line extent", refs := [⟨UsLaw.Cfr.T40.«s141.84», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/6/iii/A", some 107⟩], quote := "strategy to determine the extent of the use" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/1/x", some 62⟩, rules := [{ kind := .duty, who := "water system using deferred deadline", what := "include documentation supporting deferred deadline eligibility and rate", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/5/vi", some 94⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/5/vi/A", some 95⟩], quote := "For any water system that is eligible for and plans" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/1/x/A", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/1/x/B", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/1/x/C", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/2", some 66⟩, rules := [{ kind := .duty, who := "water systems", what := "make service line replacement plan accessible to public", quote := "replacement plan must be made accessible to the public" },
+        { kind := .duty, who := "water systems serving >50,000 persons", what := "make service line replacement plan available online", quote := "must make the plan available to the public online" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/3", some 67⟩, rules := [{ kind := .duty, who := "water systems", what := "update replacement plan annually and submit to State", refs := [⟨UsLaw.Cfr.T40.«s141.90», "e", some 36⟩], quote := "must annually update the service line replacement plan" },
+        { kind := .duty, who := "water system", what := "make updated replacement plan publicly accessible", when := "no later than submission deadline to State", quote := "must make the updated plan publicly accessible no later" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/3/i", some 68⟩, rules := [{ kind := .permission, who := "water system", what := "certify no updates in lieu of resubmitting plan", exc := ["replacing lines under deferred deadline"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "c/3/ii", some 69⟩], quote := "may certify to the State that the plan has no updates" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/3/ii", some 69⟩, rules := [{ kind := .duty, who := "water system using deferred deadline", what := "resubmit updated deferred deadline info every three years", when := "every 3 years after initial submission", refs := [⟨UsLaw.Cfr.T40.«s141.84», "c/1/x", some 62⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/5/vi", some 94⟩], quote := "must update the information specified in paragraph (c)(1)(x)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "c/3/iii", some 70⟩, rules := [{ kind := .exemption, who := "water systems", what := "resubmit plan or certify no updates", cond := ["no lead, galvanized, or unknown lines remain"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩], quote := "are not required to resubmit the service line replacement" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/1", some 72⟩, rules := [{ kind := .duty, who := "water systems", what := "replace all controlled lead and galvanized lines", exc := ["replacement would leave partial lead service line"], quote := "must replace all lead and galvanized requiring replacement" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/2", some 73⟩, rules := [{ kind := .duty, who := "water system", what := "replace service line if water system has access", quote := "where a water system has access" },
+        { kind := .exemption, who := "water system", what := "replace line if water system lacks access", quote := "is not required by this subpart to replace" },
+        { kind := .duty, who := "water system lacking access", what := "document lack of access and submit to State", refs := [⟨UsLaw.Cfr.T40.«s141.90», "e/10", some 80⟩], quote := "must document the reasons that the water system does" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/2/i", some 74⟩, rules := [{ kind := .purpose, who := "water systems", what := "State or local laws determine access criteria", refs := [⟨UsLaw.Cfr.T40.«s141.84», "c", some 51⟩], quote := "subpart does not establish the criteria for determining" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/2/ii", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/3", some 76⟩, rules := [{ kind := .duty, who := "water system", what := "make reasonable effort to obtain property owner consent", cond := ["legal access requires property owner consent"], quote := "must make a “reasonable effort” to obtain" },
+        { kind := .exemption, who := "water system", what := "replace service line if consent not obtained after effort", exc := ["property ownership changes"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/3/ii", some 78⟩], quote := "is not required by this subpart to replace any portion" },
+        { kind := .duty, who := "water system", what := "document reasonable effort to State", refs := [⟨UsLaw.Cfr.T40.«s141.90», "e/10", some 80⟩], quote := "must provide documentation of the reasonable effort" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/3/i", some 77⟩, rules := [{ kind := .duty, who := "water system", what := "make at least four attempts using two communication methods", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/4", some 79⟩], quote := "must include at least four attempts to engage" },
+        { kind := .power, who := "State", what := "require additional attempts and specific outreach methods", quote := "State may require systems to conduct additional attempts" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/3/ii", some 78⟩, rules := [{ kind := .duty, who := "water system", what := "offer full replacement within six months of property ownership change", when := "within 6 months of change", quote := "must offer full service line replacement to any" },
+        { kind := .duty, who := "system", what := "make reasonable effort for consent within one year of change", when := "within 1 year of ownership change", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/3/i", some 77⟩], quote := "must make a “reasonable effort” to obtain" },
+        { kind := .exemption, who := "water system", what := "replace line if current owner consent not obtained", quote := "is not required under this subpart to replace" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/4", some 79⟩, rules := [{ kind := .duty, who := "water systems", what := "replace all controlled lead and galvanized lines", when := "within 10 program years of compliance date", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/5/v", some 91⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/5/vi", some 94⟩, ⟨UsLaw.Cfr.T40.«s141.80», "a/3", some 3⟩], quote := "deadline for water systems to replace all lead" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/4/i", some 80⟩, rules := [{ kind := .duty, who := "water systems", what := "start mandatory replacement program by compliance date", refs := [⟨UsLaw.Cfr.T40.«s141.80», "a/3", some 3⟩], quote := "must start mandatory service line replacement programs no" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/4/ii", some 81⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/4/ii/A", some 82⟩, rules := [{ kind := .duty, who := "system", what := "update replacement pool upon discovery of lead line", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/6/i", some 100⟩], quote := "Update the replacement pool calculated under paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/4/ii/B", some 83⟩, rules := [{ kind := .duty, who := "system", what := "replace discovered line within 180 days", exc := ["State approves extension"], when := "within 180 days of discovery", quote := "Conduct a full service line replacement of the affected" },
+        { kind := .permission, who := "system", what := "request State extension up to one year to replace line", when := "within 90 days after discovery", quote := "may request State approval for an extension" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/5", some 84⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/5/i", some 85⟩, rules := [{ kind := .duty, who := "water system", what := "replace lines at minimum 10 percent cumulative average rate", exc := ["subject to shortened or deferred replacement rate"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/5/v", some 91⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/5/vi", some 94⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/6", some 99⟩], quote := "must replace lead and galvanized requiring replacement service" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/5/ii", some 86⟩, rules := [{ kind := .procedure, who := "water systems", what := "calculate cumulative percent of service lines replaced annually", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/5/iii", some 87⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/6/i", some 100⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/6/iii", some 106⟩], quote := "divide the total number of lead and galvanized" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/5/iii", some 87⟩, rules := [{ kind := .definition, who := "program year", what := "initial period to calendar year end, then calendar years", refs := [⟨UsLaw.Cfr.T40.«s141.80», "a/3", some 3⟩], quote := "first mandatory service line replacement “program year” is" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/5/iv", some 88⟩, rules := [{ kind := .duty, who := "water systems", what := "maintain cumulative average replacement rate of at least 10 percent", exc := ["paragraph (d)(5)(iv)(A) applies"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/4", some 79⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/5/i", some 85⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/5/ii", some 86⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/5/iv/A", some 89⟩], quote := "cumulative average replacement rate must be 10 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/5/iv/A", some 89⟩, rules := [{ kind := .exemption, who := "water system", what := "meet cumulative replacement rate", cond := ["all controlled lines replaced and unknowns identified"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/2", some 73⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/3", some 76⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/6/i", some 100⟩, ⟨UsLaw.Cfr.T40.«s141.80», "a/3", some 3⟩], quote := "is not required by this section to meet" },
+        { kind := .duty, who := "water system", what := "replace lines when they come under system control", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d", some 71⟩], quote := "required to replace the service lines as described" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/5/iv/B", some 90⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/5/v", some 91⟩, rules := [{ kind := .duty, who := "system", what := "replace lines by shortened deadline and faster replacement rate", cond := ["State determines shortened replacement deadline is feasible"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/5/v/A", some 92⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/5/vi", some 94⟩], quote := "system must replace service lines by the State-determined" },
+        { kind := .power, who := "State", what := "set shortened deadline for replacement program", quote := "State must set a shortened deadline at any" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/5/v/A", some 92⟩, rules := [{ kind := .procedure, who := "systems", what := "calculate shortened replacement rate and assess cumulative average", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/5/iv", some 88⟩], quote := "Systems must replace lead and galvanized requiring replacement" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/5/v/B", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/5/vi", some 94⟩, rules := [{ kind := .permission, who := "water system", what := "defer service line replacement past deadline", cond := ["system meets paragraph (d)(5)(vi) criteria"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/4", some 79⟩], quote := "may defer service line replacement past the deadline" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/5/vi/A", some 95⟩, rules := [{ kind := .procedure, who := "system", what := "calculate deferred deadline and cumulative average replacement rate", amt := "39 replacements per 1000 connections", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/5/iv", some 88⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/5/iv/A", some 89⟩], quote := "system may complete replacement of all lead and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/5/vi/B", some 96⟩, rules := [{ kind := .duty, who := "water system", what := "include deferred deadline info in replacement plan and updates", amt := "at least 39 annual replacements per 1,000 connections", refs := [⟨UsLaw.Cfr.T40.«s141.84», "c", some 51⟩, ⟨UsLaw.Cfr.T40.«s141.84», "c/1/x", some 62⟩], quote := "must include information, in accordance with paragraph (c)(1)(x)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/5/vi/C", some 97⟩, rules := [{ kind := .duty, who := "State", what := "determine if deferred deadline is fastest feasible every 3 years", when := "by end of second program year, then every 3 years", refs := [⟨UsLaw.Cfr.T40.«s141.84», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.84», "c", some 51⟩, ⟨UsLaw.Cfr.T40.«s141.84», "c/1/x/B", some 64⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d/5/iii", some 87⟩], quote := "State must determine in writing whether the deferred" },
+        { kind := .power, who := "State", what := "require additional information for deferred deadline assessment", quote := "State may require the system to provide additional" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/5/vi/D", some 98⟩, rules := [{ kind := .duty, who := "system", what := "comply with initial plan rate, then State-determined deferred rate", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/5/vi/C", some 97⟩], quote := "system must comply with the annual replacement rate" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6", some 99⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/i", some 100⟩, rules := [{ kind := .procedure, who := "systems", what := "calculate replacement pool from baseline inventory and annual updates", refs := [⟨UsLaw.Cfr.T40.«s141.80», "a/3", some 3⟩], quote := "add the total number of lead, galvanized requiring" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/i/A", some 101⟩, rules := [{ kind := .procedure, who := "systems", what := "adjust replacement pool for unknown lines identified as non-lead", quote := "Unknown service lines that are identified as non-lead" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/i/B", some 102⟩, rules := [{ kind := .procedure, who := "systems", what := "add discovered lead or galvanized lines to replacement pool", quote := "Non-lead service lines discovered to be lead or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/i/C", some 103⟩, rules := [{ kind := .procedure, who := "systems", what := "subtract discovered non-lead lines from replacement pool", quote := "Lead or galvanized requiring replacement service lines discovered" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/i/D", some 104⟩, rules := [{ kind := .procedure, who := "systems", what := "count each entire service line once in replacement pool", quote := "Each entire service line must count only once" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/ii", some 105⟩, rules := [{ kind := .procedure, who := "systems", what := "calculate annual required replacements by dividing pool by years", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/4", some 79⟩], quote := "divide the number of service lines in the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/iii", some 106⟩, rules := [{ kind := .procedure, who := "water system", what := "count full replacements only when line becomes non-lead", refs := [⟨UsLaw.Cfr.T40.«s141.84», "a/3/iii", some 13⟩], quote := "replacement counts as a full service line replacement" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/iii/A", some 107⟩, rules := [{ kind := .procedure, who := "systems", what := "count entire service line once according to Table 2", quote := "systems must count each entire service line once" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/iii/B", some 108⟩, rules := [{ kind := .procedure, who := "water systems", what := "count disconnected line as full replacement if preclusion exists", quote := "full service line replacement is counted where a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/iii/C", some 109⟩, rules := [{ kind := .procedure, who := "water system", what := "count disconnected inactive line as full replacement if preclusion exists", quote := "full service line replacement may be counted where" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/iii/D", some 110⟩, rules := [{ kind := .prohibition, who := "water systems", what := "count listed partial or lining replacements as full replacements", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/2", some 73⟩, ⟨UsLaw.Cfr.T40.«s141.2», "", none⟩], quote := "must not count the following as a full" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/iii/D/1", some 111⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/iii/D/2", some 112⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/iii/D/3", some 113⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/iii/D/4", some 114⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "d/6/iii/D/5", some 115⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "e/1", some 117⟩, rules := [{ kind := .duty, who := "water system", what := "replace encountered lead connector during infrastructure work", exc := ["connector is not under system control"], quote := "must replace any lead connector when encountered during" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "e/1/i", some 118⟩, rules := [{ kind := .duty, who := "water system", what := "follow disturbance risk mitigation measures upon connector replacement", refs := [⟨UsLaw.Cfr.T40.«s141.85», "f/2", some 105⟩], quote := "must follow risk mitigation measures for disturbances as" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "e/1/ii", some 119⟩, rules := [{ kind := .duty, who := "water system", what := "update connector material and location in inventory after replacement", refs := [⟨UsLaw.Cfr.T40.«s141.84», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b/2", some 25⟩], quote := "must update the information on the connector material" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "e/2", some 120⟩, rules := [{ kind := .duty, who := "water system", what := "comply with State or local connector replacement laws", quote := "must comply with any State or local laws" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "f", some 121⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "f/1", some 122⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "f/1/i", some 123⟩, rules := [{ kind := .duty, who := "water system", what := "replace remaining portion of service line", when := "within 45 days of customer replacement", refs := [⟨UsLaw.Cfr.T40.«s141.84», "f/1", some 122⟩], quote := "Replace the remaining portion of the lead" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "f/1/ii", some 124⟩, rules := [{ kind := .duty, who := "water system", what := "provide notification and risk mitigation", when := "before affected service line returned to service", refs := [⟨UsLaw.Cfr.T40.«s141.84», "h", some 134⟩, ⟨UsLaw.Cfr.T40.«s141.84», "f/1", some 122⟩], quote := "Provide notification and risk mitigation measures in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "f/1/iii", some 125⟩, rules := [{ kind := .duty, who := "water system", what := "notify State and complete replacement within 180 days", cond := ["system cannot meet deadline in (f)(1)(i)"], when := "notify State within 30 days", refs := [⟨UsLaw.Cfr.T40.«s141.84», "f/1/i", some 123⟩, ⟨UsLaw.Cfr.T40.«s141.84», "f/1", some 122⟩], quote := "Notify the State within 30 days if" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "f/2", some 126⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "f/2/i", some 127⟩, rules := [{ kind := .duty, who := "water system", what := "replace remaining portion of affected service line", when := "within 45 days of becoming aware", refs := [⟨UsLaw.Cfr.T40.«s141.84», "f/2", some 126⟩], quote := "Replace any remaining portion of the affected" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "f/2/ii", some 128⟩, rules := [{ kind := .duty, who := "water system", what := "provide notification and risk mitigation measures", when := "within 24 hours of becoming aware", refs := [⟨UsLaw.Cfr.T40.«s141.84», "h", some 134⟩, ⟨UsLaw.Cfr.T40.«s141.84», "f/2", some 126⟩], quote := "Provide notification and risk mitigation measures in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "f/2/iii", some 129⟩, rules := [{ kind := .duty, who := "water system", what := "notify State and complete replacement within 180 days", cond := ["system cannot meet deadline in (f)(2)(i)"], when := "notify State within 30 days", refs := [⟨UsLaw.Cfr.T40.«s141.84», "f/2/i", some 127⟩, ⟨UsLaw.Cfr.T40.«s141.84», "f/2", some 126⟩], quote := "Notify the State within 30 days if" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "f/3", some 130⟩, rules := [{ kind := .exemption, who := "water system", what := "replacement under paragraph (f) not required", cond := ["customer replacement occurred over 6 months past"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "f", some 121⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d", some 71⟩], quote := "this section does not require the water" },
+        { kind := .duty, who := "water system", what := "identify remaining line in inventory and replace under paragraph (d)", cond := ["customer replacement occurred over 6 months past"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d", some 71⟩], quote := "remaining portion of the lead or galvanized" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "g", some 131⟩, rules := [{ kind := .prohibition, who := "water system", what := "conduct partial service line replacement", exc := ["emergency repair", "coordinated planned infrastructure work"], refs := [⟨UsLaw.Cfr.T40.«s141.2», "", none⟩], quote := "prohibits water systems from conducting a partial" },
+        { kind := .duty, who := "water system", what := "fully replace service line", cond := ["system has access under paragraph (d)(2)"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/2", some 73⟩], quote := "water system must fully replace the service" },
+        { kind := .duty, who := "water system", what := "comply with notification and mitigation requirements", cond := ["system conducts partial service line replacement"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "h/1", some 135⟩, ⟨UsLaw.Cfr.T40.«s141.84», "h", some 134⟩], quote := "system must comply with the notification and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "g/1", some 132⟩, rules := [{ kind := .duty, who := "water system", what := "include dielectric coupling separating remaining and replaced service line", exc := ["replaced service line is made of plastic"], quote := "system must include a dielectric coupling separating" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "g/2", some 133⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "h", some 134⟩, rules := [{ kind := .duty, who := "water system", what := "provide written notice 45 days prior to replacement", when := "at least 45 days prior to replacement", quote := "water system must provide written notice to" },
+        { kind := .duty, who := "water system", what := "make reasonable effort to obtain property owner consent", cond := ["full replacement requires property owner consent"], when := "before partial lead service line replacement", refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/3/i", some 77⟩], quote := "water system must make a reasonable effort" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "h/1/i", some 136⟩, rules := [{ kind := .duty, who := "water system", what := "provide written notification of temporary lead level increase", when := "before affected service line returned to service", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv", some 8⟩], quote := "Before the affected service line is returned" },
+        { kind := .permission, who := "water system", what := "post information at conspicuous location", cond := ["multi-family dwellings or multiple non-residential occupants served"], quote := "water system may elect to post the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "h/1/ii", some 137⟩, rules := [{ kind := .duty, who := "water system", what := "provide written flushing procedure information", when := "before affected service line returned to service", quote := "water system must provide written information about" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "h/1/iii", some 138⟩, rules := [{ kind := .duty, who := "water system", what := "provide certified filter device, cartridges, and instructions", when := "before affected service line returned to service", quote := "water system must provide the consumer with" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "h/1/iv", some 139⟩, rules := [{ kind := .duty, who := "water system", what := "offer follow-up tap sampling", when := "between 3 and 6 months after replacement", refs := [⟨UsLaw.Cfr.T40.«s141.86», "b", some 13⟩, ⟨UsLaw.Cfr.T40.«s141.85», "d", some 79⟩], quote := "water system must offer to the consumer" },
+        { kind := .duty, who := "water system", what := "provide notice and risk mitigation measures", cond := ["partial replacement due to emergency repair"], when := "before affected line returned to service", refs := [⟨UsLaw.Cfr.T40.«s141.84», "h/1/i", some 136⟩, ⟨UsLaw.Cfr.T40.«s141.84», "h/1/ii", some 137⟩, ⟨UsLaw.Cfr.T40.«s141.84», "h/1/iii", some 138⟩, ⟨UsLaw.Cfr.T40.«s141.84», "h/1/iv", some 139⟩], quote := "Any water system that creates a partial" },
+        { kind := .duty, who := "water system", what := "offer to replace partial service line created by emergency", when := "within 45 days", quote := "water system must offer to the property" },
+        { kind := .duty, who := "water system", what := "provide written notice for full service line replacement", when := "before return to service; to owner within 30 days", quote := "Any water system that conducts a full" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "h/3/i", some 142⟩, rules := [{ kind := .duty, who := "water system", what := "provide written notification of temporary lead level increase", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv", some 8⟩], quote := "written notification must explain that consumers may" },
+        { kind := .permission, who := "water system", what := "post information at conspicuous location", cond := ["multi-family dwellings or multiple non-residential occupants served"], quote := "water system may elect to post the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "h/3/ii", some 143⟩, rules := [{ kind := .duty, who := "water system", what := "provide written flushing procedure information", when := "before replaced service line returned to service", quote := "Before the replaced service line is returned to service, the water system must provide written" },
+        { kind := .duty, who := "water system", what := "provide certified filter device, replacement cartridges, and instructions", when := "before replaced service line returned to service", quote := "Before the replaced service line is returned to service, the water system must provide the consumer" },
+        { kind := .duty, who := "water system", what := "offer follow-up tap sampling", when := "between 3 and 6 months after completion", refs := [⟨UsLaw.Cfr.T40.«s141.86», "b", some 13⟩, ⟨UsLaw.Cfr.T40.«s141.85», "d", some 79⟩], quote := "water system must offer to the consumer to collect" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.84», "i", some 146⟩, rules := [{ kind := .duty, who := "water system", what := "report compliance information to the State", refs := [⟨UsLaw.Cfr.T40.«s141.90», "e", some 36⟩, ⟨UsLaw.Cfr.T40.«s141.84», "", none⟩], quote := "water system must report to the State" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 127, some 128, some 129, some 130, some 131, some 132, some 133, some 134, some 136, some 137, some 138, some 139, some 142, some 143, some 146] }
+
+noncomputable def c_s141_85 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.85»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "", none⟩, rules := [{ kind := .duty, who := "water system", what := "distribute public education materials", cond := ["exceeds lead action level"], refs := [⟨UsLaw.Cfr.T40.«s141.85», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b", some 28⟩, ⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "must distribute the public education materials" },
+        { kind := .duty, who := "water system", what := "offer to sample requester tap water", cond := ["exceeds lead action level"], refs := [⟨UsLaw.Cfr.T40.«s141.85», "c", some 75⟩, ⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "must offer to sample the tap water" },
+        { kind := .duty, who := "water system", what := "offer to sample requester tap water", cond := ["served by lead or unknown line"], refs := [⟨UsLaw.Cfr.T40.«s141.85», "c", some 75⟩], quote := "must offer to sample for lead" },
+        { kind := .duty, who := "all water systems", what := "deliver consumer notice of monitoring results", refs := [⟨UsLaw.Cfr.T40.«s141.85», "d", some 79⟩], quote := "must deliver a consumer notice" },
+        { kind := .duty, who := "water system", what := "deliver public education materials to persons served", cond := ["has lead or unknown service lines"], refs := [⟨UsLaw.Cfr.T40.«s141.85», "e", some 86⟩, ⟨UsLaw.Cfr.T40.«s141.85», "f", some 101⟩], quote := "must deliver public education materials to persons" },
+        { kind := .duty, who := "community water system", what := "conduct outreach activities", cond := ["fails minimum replacement rate"], refs := [⟨UsLaw.Cfr.T40.«s141.85», "h", some 111⟩, ⟨UsLaw.Cfr.T40.«s141.84», "d", some 71⟩], quote := "must conduct outreach activities as specified" },
+        { kind := .duty, who := "community water system", what := "conduct annual outreach to health agencies", refs := [⟨UsLaw.Cfr.T40.«s141.85», "i", some 122⟩], quote := "must conduct annual outreach to local" },
+        { kind := .duty, who := "water system", what := "conduct outreach and provide certified filters", cond := ["multiple lead action level exceedances"], refs := [⟨UsLaw.Cfr.T40.«s141.85», "j", some 126⟩], quote := "must conduct public outreach and make filters" },
+        { kind := .duty, who := "water system", what := "comply with language requirements", cond := ["large proportion limited English proficiency"], refs := [⟨UsLaw.Cfr.T40.«s141.85», "b/1", some 29⟩], quote := "must comply with the language requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a", some 0⟩, rules := [{ kind := .duty, who := "water system", what := "include required elements in specified order", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iii/A", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iii/B", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iii/C", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/v", some 17⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/vi", some 18⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/vii", some 26⟩], quote := "must include the following elements" },
+        { kind := .duty, who := "water system", what := "include specified bracketed text exactly as written", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/vii", some 26⟩], quote := "must be included in the materials, exactly" },
+        { kind := .power, who := "State", what := "approve changes to content requirements", cond := ["more protective of human health"], quote := "States may approve changes to the content" },
+        { kind := .duty, who := "water system", what := "ensure additional information is consistent and plain", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iii/A", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iii/B", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iii/C", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/v", some 17⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/vi", some 18⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/vii", some 26⟩], quote := "must be consistent with the information" },
+        { kind := .duty, who := "water system", what := "submit public education materials before delivery", when := "prior to delivery", quote := "must submit a copy of all written" },
+        { kind := .power, who := "State", what := "require approval of materials before delivery", quote := "State may require the system to obtain approval" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "water system", what := "include Figure 1 text with system name", quote := "Figure 1 to Paragraph (a)(1)(i) Important" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "water system", what := "include Figure 2 health effects text", quote := "Figure 2 to Paragraph (a)(1)(ii) There is no" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iii/A", some 5⟩, rules := [{ kind := .duty, who := "water system", what := "explain what lead is", quote := "Explain what lead is." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iii/B", some 6⟩, rules := [{ kind := .duty, who := "water system", what := "explain lead sources and lead free definition", quote := "Explain possible sources of lead in drinking" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iii/C", some 7⟩, rules := [{ kind := .duty, who := "water system", what := "discuss other lead exposure sources", quote := "Discuss other important sources of lead exposure" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv", some 8⟩, rules := [{ kind := .duty, who := "water system", what := "discuss steps consumer can take", quote := "Discuss the steps the consumer can take" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv/A", some 9⟩, rules := [{ kind := .duty, who := "water system", what := "explain filter effectiveness and availability", refs := [⟨UsLaw.Cfr.T40.«s141.85», "j/2", some 128⟩], quote := "Explain that using a filter, certified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv/B", some 10⟩, rules := [{ kind := .duty, who := "water system", what := "encourage water flushing and explain mechanics", quote := "Encourage running the water to flush out" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv/C", some 11⟩, rules := [{ kind := .duty, who := "water system", what := "explain hot water concerns and baby formula", quote := "Explain concerns with using hot water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv/D", some 12⟩, rules := [{ kind := .duty, who := "water system", what := "explain boiling water does not reduce lead", quote := "Explain that boiling water does not reduce" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv/E", some 13⟩, rules := [{ kind := .duty, who := "water system", what := "encourage regular cleaning of faucet aerators", quote := "Encourage regular cleaning of faucet aerators." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv/F", some 14⟩, rules := [{ kind := .duty, who := "water system", what := "discuss other exposure reduction steps", quote := "Discuss other steps consumers can take" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv/G", some 15⟩, rules := [{ kind := .duty, who := "water system", what := "suggest blood testing and give contact info", quote := "Suggest that parents have their child's blood" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv/H", some 16⟩, rules := [{ kind := .duty, who := "water system", what := "explain how to get water tested", refs := [⟨UsLaw.Cfr.T40.«s141.85», "c", some 75⟩], quote := "Tell consumers how to get their water" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/v", some 17⟩, rules := [{ kind := .duty, who := "water system", what := "explain elevated lead levels and remedial actions", quote := "Explain why there are elevated levels" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/vi", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/vi/A", some 19⟩, rules := [{ kind := .duty, who := "water system", what := "discuss opportunities to replace service lines", cond := ["has lead or unknown service lines"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩], quote := "Discuss opportunities to replace lead and galvanized" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/vi/B", some 20⟩, rules := [{ kind := .duty, who := "water system", what := "discuss opportunities to identify line material", cond := ["has lead or unknown service lines"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩], quote := "Discuss opportunities to have the material" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/vi/C", some 21⟩, rules := [{ kind := .duty, who := "water system", what := "provide info on obtaining service line inventory", cond := ["has lead/unknown service lines or connectors"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩], quote := "Include information on how to obtain a copy" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/vi/D", some 22⟩, rules := [{ kind := .duty, who := "water system", what := "provide info on obtaining replacement plan", cond := ["has lead or unknown service lines"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩], quote := "Include information on how to obtain a copy of the service line replacement" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/vi/E", some 23⟩, rules := [{ kind := .duty, who := "water system", what := "include replacement opportunities and financing info", cond := ["has lead or unknown service lines"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩], quote := "Include information about opportunities to replace lead" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/vi/F", some 24⟩, rules := [{ kind := .duty, who := "water system", what := "include statement on required replacement of utility portion", cond := ["has lead or unknown service lines"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩], quote := "Include a statement that the water system" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/vi/G", some 25⟩, rules := [{ kind := .duty, who := "water system", what := "include instructions for disagreeing with categorization", cond := ["has lead or unknown service lines"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩], quote := "Include a statement that provides instructions" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "a/1/vii", some 26⟩, rules := [{ kind := .duty, who := "water system", what := "include Figure 3 contact information", quote := "Figure 3 to Paragraph (a)(1)(vii) For more" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/1", some 29⟩, rules := [{ kind := .duty, who := "water system", what := "provide translated info or non-English materials", cond := ["large proportion limited English proficiency"], quote := "must contain information in the appropriate language(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2", some 30⟩, rules := [{ kind := .duty, who := "community water system", what := "conduct public education tasks", cond := ["exceeds lead action level"], when := "within 60 days after sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.86», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/i", some 31⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/A", some 33⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B", some 34⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/iii", some 42⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/iv", some 43⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/v", some 44⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi", some 45⟩], quote := "must conduct the public education tasks" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/i", some 31⟩, rules := [{ kind := .duty, who := "community water system", what := "deliver written materials to billed customers", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a", some 0⟩], quote := "Deliver written materials meeting the content" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/A", some 33⟩, rules := [{ kind := .duty, who := "community water system", what := "deliver education materials to local health agencies", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a", some 0⟩], quote := "Contact consumers who are most at risk" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B", some 34⟩, rules := [{ kind := .duty, who := "community water system", what := "deliver materials to listed organizations", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B/1", some 35⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B/2", some 36⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B/3", some 37⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B/4", some 38⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B/5", some 39⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B/6", some 40⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B/7", some 41⟩], quote := "Contact consumers who are most at risk by delivering" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B/1", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B/2", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B/3", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B/4", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B/5", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B/6", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii/B/7", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/iii", some 42⟩, rules := [{ kind := .duty, who := "community water system", what := "include Figure 4 lead statement with bill", cond := ["exceeds action level"], amt := "at least quarterly", quote := "provide information with each water bill" },
+        { kind := .power, who := "State", what := "allow separate mailing instead of water bill", quote := "State may allow a separate mailing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/iv", some 43⟩, rules := [{ kind := .duty, who := "community water system", what := "post education material on website", cond := ["serves population greater than 50,000"], refs := [⟨UsLaw.Cfr.T40.«s141.85», "a", some 0⟩], quote := "Post material meeting the content requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/v", some 44⟩, rules := [{ kind := .duty, who := "community water system", what := "submit lead exceedance press release to media", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a", some 0⟩], quote := "Submit a press release to media" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi", some 45⟩, rules := [{ kind := .duty, who := "community water system", what := "implement at least three additional activities", amt := "at least 3 activities", refs := [⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/A", some 46⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/B", some 47⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/C", some 48⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/D", some 49⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/E", some 50⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/F", some 51⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/G", some 52⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/H", some 53⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/I", some 54⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/J", some 55⟩], quote := "Implement at least three additional activities" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/A", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/B", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/C", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/D", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/E", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/F", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/G", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/H", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/I", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi/J", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vii", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/3", some 57⟩, rules := [{ kind := .duty, who := "community water system", what := "repeat public education activities until compliant", when := "within 60 days after sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.85», "b/2", some 30⟩, ⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "must repeat the activities in paragraph" },
+        { kind := .prohibition, who := "community water system", what := "use fewer than minimum samples for compliance", refs := [⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "cannot be used to meet the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/4", some 58⟩, rules := [{ kind := .duty, who := "non-transient non-community water system", what := "deliver public education materials", cond := ["lead action level exceedance occurs"], when := "within 60 days after sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/4/i", some 59⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/4/ii", some 60⟩], quote := "must deliver the public education materials" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/4/i", some 59⟩, rules := [{ kind := .duty, who := "non-transient non-community water system", what := "post informational posters in public common areas", refs := [⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "Post informational posters on lead" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/4/ii", some 60⟩, rules := [{ kind := .duty, who := "non-transient non-community water system", what := "distribute pamphlets to each person served", quote := "Distribute informational pamphlets and/or brochures" },
+        { kind := .power, who := "State", what := "allow electronic transmission instead of print", quote := "State may allow the system to utilize" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/4/iii", some 61⟩, rules := [{ kind := .effect, who := "non-transient non-community water system", what := "tap sampling period end dates defined", quote := "end of the tap sampling period is" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/5", some 62⟩, rules := [{ kind := .duty, who := "non-transient non-community water system", what := "repeat public education tasks until compliant", when := "within 60 days after sampling period", refs := [⟨UsLaw.Cfr.T40.«s141.85», "b/4", some 58⟩, ⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "must repeat the tasks contained in" },
+        { kind := .prohibition, who := "non-transient non-community water system", what := "use fewer than minimum samples for compliance", refs := [⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "cannot be used to meet the requirements of this provision" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/6", some 63⟩, rules := [{ kind := .permission, who := "water system", what := "discontinue delivery of public education materials", cond := ["at or below lead action level"], refs := [⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "may discontinue delivery of public education" },
+        { kind := .duty, who := "water system", what := "recommence public education upon subsequent exceedance", cond := ["subsequently exceeds lead action level"], quote := "must recommence public education in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/7", some 64⟩, rules := [{ kind := .permission, who := "water system", what := "request extension from State in writing", refs := [⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii", some 32⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/iii", some 42⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/iv", some 43⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/v", some 44⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi", some 45⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/4/i", some 59⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/4/ii", some 60⟩], quote := "may request an extension from the State" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/7/i", some 65⟩, rules := [{ kind := .procedure, who := "State", what := "approve extension in writing before deadline", when := "before the 60-day deadline", quote := "must be approved in writing by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/7/ii", some 66⟩, rules := [{ kind := .power, who := "State", what := "grant case-by-case extension upon demonstrated infeasibility", refs := [⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii", some 32⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/iii", some 42⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/iv", some 43⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/v", some 44⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi", some 45⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/4/i", some 59⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/4/ii", some 60⟩], quote := "State may only grant the extension" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/7/iii", some 67⟩, rules := [{ kind := .procedure, who := "water system", what := "complete extended activities within six months", when := "no later than six months", refs := [⟨UsLaw.Cfr.T40.«s141.85», "b/2", some 30⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/4", some 58⟩], quote := "must be completed no later than" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/8", some 68⟩, rules := [{ kind := .permission, who := "community water system", what := "apply to perform NTNCWS tasks instead", cond := ["institutional population", "free water service"], refs := [⟨UsLaw.Cfr.T40.«s141.85», "b/4", some 58⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/5", some 62⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/8/i", some 69⟩, ⟨UsLaw.Cfr.T40.«s141.85», "b/8/ii", some 70⟩], quote := "may apply to the State, in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/8/i", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/8/ii", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/9", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/9/i", some 72⟩, rules := [{ kind := .permission, who := "community water system", what := "limit health agency distribution to target facilities", cond := ["serves 3,300 or fewer persons"], refs := [⟨UsLaw.Cfr.T40.«s141.85», "b/2/ii", some 32⟩], quote := "may limit the distribution of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/9/ii", some 73⟩, rules := [{ kind := .power, who := "State", what := "waive press release requirement", cond := ["serves 3,300 or fewer", "notices every household"], refs := [⟨UsLaw.Cfr.T40.«s141.85», "b/2/v", some 44⟩], quote := "State may waive this requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "b/9/iii", some 74⟩, rules := [{ kind := .duty, who := "community water system", what := "implement at least one additional activity", cond := ["serves 3,300 or fewer persons"], amt := "at least 1 activity", refs := [⟨UsLaw.Cfr.T40.«s141.85», "b/2/vi", some 45⟩], quote := "must implement at least one of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "c/1", some 76⟩, rules := [{ kind := .duty, who := "water system", what := "offer to sample tap water upon request", cond := ["exceeds lead action level"], refs := [⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "must offer to sample for lead" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "c/2", some 77⟩, rules := [{ kind := .duty, who := "water system", what := "offer to sample tap water upon request", cond := ["served by lead or unknown service line"], quote := "must offer to sample for lead in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "c/3", some 78⟩, rules := [{ kind := .duty, who := "all water systems", what := "provide consumer notice of supplemental results", refs := [⟨UsLaw.Cfr.T40.«s141.85», "d/2", some 81⟩, ⟨UsLaw.Cfr.T40.«s141.85», "d/3", some 82⟩, ⟨UsLaw.Cfr.T40.«s141.85», "d/4", some 85⟩], quote := "must provide a consumer notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "d", some 79⟩, rules := [{ kind := .duty, who := "all water systems", what := "provide consumer notice of tap monitoring results", refs := [⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "must provide a consumer notice of the individual" },
+        { kind := .procedure, who := "water system", what := "provide consumer notice within three business days", when := "within three business days", quote := "must provide the consumer notice as" },
+        { kind := .duty, who := "water system", what := "include required elements in lead consumer notice", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iii/B", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.153», "c", some 6⟩], quote := "consumer notice for lead must include" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "d/3/ii", some 84⟩, rules := [{ kind := .duty, who := "water system", what := "include required elements in copper consumer notice", refs := [⟨UsLaw.Cfr.T40.«s141.153», "c", some 6⟩], quote := "consumer notice for copper must include" },
+        { kind := .duty, who := "water system", what := "deliver consumer notice by approved method", refs := [⟨UsLaw.Cfr.T40.«s141.85», "d", some 79⟩], quote := "must provide consumer notice to persons" },
+        { kind := .duty, who := "water system", what := "follow up phone notice in writing within 30 days", cond := ["notice delivered by phone"], when := "within 30 days of learning", quote := "must follow up with a written" },
+        { kind := .permission, who := "water system", what := "combine lead and copper tap sampling notices", quote := "lead and copper tap sampling results may be combined" },
+        { kind := .duty, who := "water system", what := "notify persons served by lead/unknown service lines", cond := ["has lead or unknown service lines"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.84», "b", some 21⟩], quote := "must provide notification of a service" },
+        { kind := .duty, who := "water system", what := "provide service line notification within 30 days", when := "within 30 days after inventory", refs := [⟨UsLaw.Cfr.T40.«s141.84», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.90», "e/4", some 54⟩], quote := "must provide notification no later than" },
+        { kind := .duty, who := "water system", what := "provide service line notice at service initiation", cond := ["notification to new customers"], when := "at time of service initiation", quote := "must provide the notice at the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "e/3/i/A", some 91⟩, rules := [{ kind := .duty, who := "water system", what := "state that line is lead or galvanized", quote := "statement that the person's service line" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "e/3/i/B", some 92⟩, rules := [{ kind := .duty, who := "water system", what := "explain lead health effects in notice", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a/1/ii", some 3⟩], quote := "explanation of the health effects of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "e/3/i/C", some 93⟩, rules := [{ kind := .duty, who := "water system", what := "provide lead exposure reduction steps in notice", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv", some 8⟩], quote := "Steps persons at the service connection" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "e/3/i/D", some 94⟩, rules := [{ kind := .duty, who := "water system", what := "state consumer can request tap sampling", refs := [⟨UsLaw.Cfr.T40.«s141.85», "c", some 75⟩], quote := "statement that the consumer can request" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "e/3/i/E", some 95⟩, rules := [{ kind := .duty, who := "water system", what := "provide info on viewing replacement plan", quote := "Include information on how to obtain" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "e/3/i/F", some 96⟩, rules := [{ kind := .duty, who := "water system", what := "provide replacement opportunities and financing info", quote := "Information about opportunities to replace lead" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "e/3/i/G", some 97⟩, rules := [{ kind := .duty, who := "water system", what := "state utility must replace its line portion", quote := "statement that the water system is" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "e/3/i/H", some 98⟩, rules := [{ kind := .duty, who := "water system", what := "provide instructions to dispute line categorization", quote := "statement that provides instructions for the" },
+        { kind := .duty, who := "water system", what := "include unknown status statement and verify options", cond := ["served by unknown service line"], refs := [⟨UsLaw.Cfr.T40.«s141.85», "e/3/i/B", some 92⟩, ⟨UsLaw.Cfr.T40.«s141.85», "e/3/i/C", some 93⟩, ⟨UsLaw.Cfr.T40.«s141.85», "e/3/i/D", some 94⟩, ⟨UsLaw.Cfr.T40.«s141.85», "e/3/i/E", some 95⟩], quote := "notice must include a statement that" },
+        { kind := .duty, who := "water system", what := "deliver line notice by mail or approved method", quote := "notice must be provided to customers" },
+        { kind := .duty, who := "water system", what := "provide notice of disturbance to service lines", cond := ["causes disturbance to lead/unknown line"], quote := "must provide customers and the persons" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "f/1/i", some 103⟩, rules := [{ kind := .duty, who := "water system", what := "provide public education materials and contact info", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iii/A", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iii/B", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iii/C", some 7⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/vi", some 18⟩], quote := "Public education materials that meet the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "f/1/ii", some 104⟩, rules := [{ kind := .duty, who := "water system", what := "provide flushing instructions for particulate lead", quote := "Instructions for a flushing procedure to" },
+        { kind := .duty, who := "water system", what := "provide filter, replacement cartridges, and instructions", cond := ["disturbance from meter, connector, or cut"], amt := "6 months of cartridges", refs := [⟨UsLaw.Cfr.T40.«s141.85», "f/1/i", some 103⟩, ⟨UsLaw.Cfr.T40.«s141.85», "f/1/ii", some 104⟩], quote := "must provide the persons served by" },
+        { kind := .duty, who := "water system", what := "comply before returning shut off line to service", when := "before returned to service", quote := "before any service line that has" },
+        { kind := .duty, who := "water system", what := "comply within 24 hours if not shut off", when := "within 24 hours following disturbance", quote := "not to exceed 24 hours" },
+        { kind := .duty, who := "water system", what := "notify non-occupant customers within 30 days", when := "no later than 30 days", refs := [⟨UsLaw.Cfr.T40.«s141.85», "e/3/i/H", some 98⟩], quote := "no later than 30 days following" },
+        { kind := .duty, who := "water system", what := "follow replacement procedures in § 141.84(h)", cond := ["conducts partial or full replacement"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "h", some 134⟩], quote := "must follow procedures in accordance with" },
+        { kind := .effect, who := "partial or full replacement", what := "replacement is not a disturbance", quote := "is not considered a “disturbance” for" },
+        { kind := .duty, who := "community water system", what := "conduct outreach on mandatory replacement program", cond := ["fails cumulative replacement rate"], refs := [⟨UsLaw.Cfr.T40.«s141.84», "d/5", some 84⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.85», "a/1/v", some 17⟩, ⟨UsLaw.Cfr.T40.«s141.85», "h/2/iii", some 116⟩, ⟨UsLaw.Cfr.T40.«s141.85», "h/2/iv", some 117⟩, ⟨UsLaw.Cfr.T40.«s141.85», "h/2/v", some 118⟩, ⟨UsLaw.Cfr.T40.«s141.85», "h/2/vi", some 119⟩, ⟨UsLaw.Cfr.T40.«s141.85», "h/2/vii", some 120⟩, ⟨UsLaw.Cfr.T40.«s141.85», "h/2/viii", some 121⟩], quote := "must conduct at least one outreach" },
+        { kind := .duty, who := "community water system", what := "conduct one or two required outreach activities", refs := [⟨UsLaw.Cfr.T40.«s141.85», "h/2/iii", some 116⟩, ⟨UsLaw.Cfr.T40.«s141.85», "h/2/iv", some 117⟩, ⟨UsLaw.Cfr.T40.«s141.85», "h/2/v", some 118⟩, ⟨UsLaw.Cfr.T40.«s141.85», "h/2/vi", some 119⟩, ⟨UsLaw.Cfr.T40.«s141.85», "h/2/vii", some 120⟩, ⟨UsLaw.Cfr.T40.«s141.85», "h/2/viii", some 121⟩], quote := "outreach activity must be one of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "h/2/iii", some 116⟩, rules := [{ kind := .permission, who := "community water system", what := "contact customers by phone, text, or email", quote := "Contact customers by phone call or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "h/2/iv", some 117⟩, rules := [{ kind := .permission, who := "community water system", what := "use another State-approved outreach method", quote := "Use another method approved by the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "h/2/v", some 118⟩, rules := [{ kind := .permission, who := "community water system", what := "send certified mail regarding replacement program", quote := "Send certified mail to customers and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "h/2/vi", some 119⟩, rules := [{ kind := .permission, who := "community water system", what := "conduct a social media campaign", quote := "Conduct a social media campaign." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "h/2/vii", some 120⟩, rules := [{ kind := .permission, who := "community water system", what := "conduct outreach via media", quote := "Conduct outreach via the media including" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.85», "h/2/viii", some 121⟩, rules := [{ kind := .permission, who := "community water system", what := "visit targeted customers regarding replacement", quote := "Visit targeted customers (e.g., customers in" },
+        { kind := .duty, who := "community water system", what := "report assessment info to health agencies", refs := [⟨UsLaw.Cfr.T40.«s141.82», "j", some 56⟩], quote := "must provide information to local and" },
+        { kind := .duty, who := "community water system", what := "send health agency outreach annually", when := "no later than July 1", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.85», "f/1/ii", some 104⟩], quote := "must annually send Distribution System and" },
+        { kind := .duty, who := "community water system", what := "deliver health agency info by approved method", quote := "must send public education materials and" },
+        { kind := .duty, who := "water system", what := "conduct activities upon multiple action exceedances", cond := ["exceeds action level three times"], refs := [⟨UsLaw.Cfr.T40.«s141.80», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "must conduct the activities in this" },
+        { kind := .duty, who := "water system", what := "provide filters, cartridges, and instructions", cond := ["three lead exceedances in rolling 5-yr"], when := "within 60 days after period", amt := "6 months replacement cartridges", refs := [⟨UsLaw.Cfr.T40.«s141.85», "h/2/viii", some 121⟩], quote := "must make available to all consumers" },
+        { kind := .duty, who := "water system", what := "submit filter plan to State", cond := ["second lead exceedance in 5 years"], when := "within 60 days after exceedance", quote := "must submit a filter plan to" },
+        { kind := .duty, who := "State", what := "review and approve filter plan", when := "within 60 days", quote := "State must review and approve the" },
+        { kind := .duty, who := "water system", what := "conduct outreach regarding multiple exceedances", cond := ["three lead exceedances in rolling 5-yr"], amt := "at least 1 every 6 months", refs := [⟨UsLaw.Cfr.T40.«s141.85», "a/1/iv", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.85», "h/2/viii", some 121⟩], quote := "must conduct a community outreach activity" },
+        { kind := .permission, who := "water system", what := "combine multiple exceedance outreach with replacement outreach", cond := ["conducting replacement outreach under (h)"], refs := [⟨UsLaw.Cfr.T40.«s141.85», "f/1/ii", some 104⟩, ⟨UsLaw.Cfr.T40.«s141.85», "h/2/viii", some 121⟩], quote := "may conduct one activity that meets" },
+        { kind := .permission, who := "water system", what := "discontinue multiple exceedance requirements", cond := ["no longer three exceedances in 5-yr"], refs := [⟨UsLaw.Cfr.T40.«s141.86», "", none⟩], quote := "may discontinue the requirements of this" },
+        { kind := .power, who := "State", what := "allow earlier discontinuance of multiple exceedance requirements", cond := ["remedial actions and two clean periods"], quote := "discretion to allow a water system" }] }],
+    worded := [none, some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 29, some 30, some 31, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 76, some 77, some 78, some 79, some 84, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 103, some 104, some 116, some 117, some 118, some 119, some 120, some 121] }
+
+noncomputable def c_s141_851 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.851»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.851», "a", some 0⟩, rules := [{ kind := .purpose, who := "EPA", what := "provisions include maximum contaminant level and treatment technique requirements", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.851», "b", some 1⟩, rules := [{ kind := .other, who := "public water system", what := "subpart applies to all public water systems", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.851», "c", some 2⟩, rules := [{ kind := .duty, who := "public water system", what := "comply with provisions of subpart", exc := ["otherwise specified in this subpart"], when := "beginning April 1, 2016", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.851», "d", some 3⟩, rules := [{ kind := .duty, who := "public water system", what := "comply with EPA decisions for subpart Y implementation", cond := ["under direct oversight of EPA acting as State"], quote := "" },
+        { kind := .power, who := "EPA", what := "establish procedures and criteria to implement subpart Y", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.851», "e", some 4⟩, rules := [{ kind := .effect, who := "person", what := "failure to comply is violation of national primary drinking water regulations", refs := [⟨UsLaw.Cfr.T40.«s141.851», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.861», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s141_852 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.852»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "a/1", some 1⟩, rules := [{ kind := .effect, who := "standard sample volume", what := "is 100 ml for analysis", amt := "100 ml", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "a/2", some 2⟩, rules := [{ kind := .permission, who := "public water system", what := "determine only presence or absence of total coliforms and E. coli", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "sample collection to incubation initiation must not exceed 30 hours", amt := "30 hours", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "a/4", some 4⟩, rules := [{ kind := .duty, who := "person", what := "add sufficient sodium thiosulfate before sterilization", cond := ["water has residual chlorine"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "a/5", some 5⟩, rules := [{ kind := .duty, who := "public water system", what := "conduct total coliform and E. coli analyses per specified methods", refs := [⟨UsLaw.Cfr.T40.«s141.852», "c", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "b", some 6⟩, rules := [{ kind := .duty, who := "public water system", what := "have compliance samples analyzed by certified laboratory", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c", some 7⟩, rules := [{ kind := .effect, who := "Director of the Federal Register", what := "standards are incorporated by reference", refs := [⟨UsLaw.Cfr.T40.«s141.852», "c/1", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.852», "c/2", some 33⟩, ⟨UsLaw.Cfr.T40.«s141.852», "c/3", some 36⟩, ⟨UsLaw.Cfr.T40.«s141.852», "c/4", some 39⟩, ⟨UsLaw.Cfr.T40.«s141.852», "c/5", some 42⟩, ⟨UsLaw.Cfr.T40.«s141.852», "c/6", some 45⟩], quote := "" },
+        { kind := .duty, who := "EPA", what := "publish notice of change in Federal Register to enforce other edition", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/i/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/i/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/i/C", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/i/D", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/i/E", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/i/F", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/i/G", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/i/H", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/ii/A", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/ii/B", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/ii/C", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/ii/D", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/ii/E", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/ii/F", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/ii/G", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/ii/H", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/iii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/iii/A", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/iii/B", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/iii/C", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/iii/D", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/1/iii/E", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/2", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/2/i", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/2/ii", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/3", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/3/i", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/3/ii", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/4", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/4/i", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/4/ii", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/5", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/5/i", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/5/ii", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/6", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/6/i", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.852», "c/6/ii", some 47⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47] }
+
+noncomputable def c_s141_853 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.853»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Systems", what := "develop written sample siting plan identifying representative sites", when := "not later than March 31, 2016", quote := "develop a written sample siting plan" },
+        { kind := .effect, who := "sample siting plans", what := "subject to State review and revision", quote := "subject to State review and revision" },
+        { kind := .duty, who := "Systems", what := "collect total coliform samples according to plan", refs := [⟨UsLaw.Cfr.T40.«s141.853», "a/1", some 1⟩], quote := "collect total coliform samples according to" },
+        { kind := .permission, who := "Systems", what := "monitor at premise, dedicated station, or designated location", refs := [⟨UsLaw.Cfr.T40.«s141.854», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.858», "", none⟩], quote := "may take place at a customer's premise" },
+        { kind := .duty, who := "Systems", what := "reflect routine, repeat, and subpart S sites in plan", quote := "must be reflected in the sampling plan" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Systems", what := "collect samples at regular intervals throughout the month", exc := ["ground water <= 4,900 people"], quote := "collect samples at regular time intervals" },
+        { kind := .permission, who := "ground water systems <= 4,900 people", what := "collect all required samples on a single day", cond := ["taken from different sites"], amt := "4,900 or fewer people", quote := "may collect all required samples on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Systems", what := "take minimum required samples", cond := ["E. coli violation or triggers exceeded"], refs := [⟨UsLaw.Cfr.T40.«s141.859», "a", some 0⟩], quote := "must take at least the minimum" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "a/4", some 4⟩, rules := [{ kind := .permission, who := "A system", what := "conduct more compliance monitoring to investigate problems", quote := "may conduct more compliance monitoring than" },
+        { kind := .duty, who := "A system", what := "include extra samples in coliform trigger calculations", cond := ["taken under plan and representative"], refs := [⟨UsLaw.Cfr.T40.«s141.859», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T40.«s141.859», "a/1/ii", some 3⟩], quote := "must include the results in calculating" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Systems", what := "identify repeat monitoring locations in siting plan", quote := "identify repeat monitoring locations in the" },
+        { kind := .duty, who := "system", what := "collect repeat samples from original, upstream, downstream taps", amt := "at least 3 repeat samples", refs := [⟨UsLaw.Cfr.T40.«s141.853», "a/5/i", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.853», "a/5/ii", some 7⟩], quote := "must collect at least one repeat sample" },
+        { kind := .duty, who := "system", what := "take all required repeat samples", cond := ["original sample at or near end"], quote := "must still take all required repeat" },
+        { kind := .power, who := "State", what := "allow alternative sampling location instead of upstream/downstream", quote := "may allow an alternative sampling location" },
+        { kind := .duty, who := "systems required under § 141.402(a)", what := "take ground water source samples plus repeat samples", exc := ["paragraph (a)(5)(ii) applies"], refs := [⟨UsLaw.Cfr.T40.«s141.402», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.853», "a/5/ii", some 7⟩], quote := "must take ground water source sample(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "a/5/i", some 6⟩, rules := [{ kind := .permission, who := "Systems", what := "propose repeat monitoring locations representative of pathway", quote := "may propose repeat monitoring locations to" },
+        { kind := .permission, who := "A system", what := "specify alternative fixed locations or criteria in SOP", quote := "may elect to specify either alternative" },
+        { kind := .duty, who := "system", what := "design SOP to focus repeat samples on situations", quote := "must design its SOP to focus" },
+        { kind := .power, who := "State", what := "modify SOP or require alternative monitoring locations", quote := "may modify the SOP or require" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "a/5/ii", some 7⟩, rules := [{ kind := .permission, who := "Ground water systems <= 1,000 people", what := "propose repeat locations differentiating source and distribution contamination", amt := "1,000 or fewer people", quote := "may propose repeat sampling locations to" },
+        { kind := .permission, who := "single well ground water system", what := "take repeat sample at triggered source location", cond := ["written State approval", "representative plan"], refs := [⟨UsLaw.Cfr.T40.«s141.402», "a", some 0⟩], quote := "may, with written State approval, take" },
+        { kind := .permission, who := "system", what := "use sample result for both sections", cond := ["approved by the State"], refs := [⟨UsLaw.Cfr.T40.«s141.402», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.853», "", none⟩], quote := "may use that sample result to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "a/5/ii/A", some 8⟩, rules := [{ kind := .effect, who := "system", what := "violates E. coli MCL and must comply", cond := ["triggered source repeat sample is E. coli-positive"], refs := [⟨UsLaw.Cfr.T40.«s141.402», "a/3", some 10⟩], quote := "has violated the E. coli MCL" },
+        { kind := .permission, who := "system", what := "reduce additional source samples by non-positive repeat samples", cond := ["multiple repeat samples taken at location"], refs := [⟨UsLaw.Cfr.T40.«s141.402», "a/3", some 10⟩], quote := "may reduce the number of additional" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "a/5/ii/B", some 9⟩, rules := [{ kind := .effect, who := "system", what := "violates E. coli MCL and must comply", cond := ["multiple repeat samples are E. coli-positive"], refs := [⟨UsLaw.Cfr.T40.«s141.402», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.403», "a/1", some 1⟩], quote := "has violated the E. coli MCL" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "a/5/ii/C", some 10⟩, rules := [{ kind := .effect, who := "system", what := "violates E. coli MCL but exempt from § 141.402(a)(3)", cond := ["source repeat negative and other repeat positive"], refs := [⟨UsLaw.Cfr.T40.«s141.402», "a/3", some 10⟩], quote := "but is not required to comply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "a/6", some 11⟩, rules := [{ kind := .power, who := "States", what := "review, revise, and approve proposed repeat sampling", refs := [⟨UsLaw.Cfr.T40.«s141.853», "a/5/i", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.853», "a/5/ii", some 7⟩], quote := "may review, revise, and approve" },
+        { kind := .duty, who := "system", what := "demonstrate sample siting plan remains representative", quote := "must demonstrate that the sample siting" },
+        { kind := .power, who := "State", what := "determine entry point monitoring is effective", quote := "may determine that monitoring at the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "b", some 12⟩, rules := [{ kind := .prohibition, who := "systems", what := "use special purpose samples for coliform trigger calculations", quote := "must not be used to determine" },
+        { kind := .duty, who := "systems", what := "use § 141.858 repeat samples for trigger calculations", refs := [⟨UsLaw.Cfr.T40.«s141.858», "", none⟩], quote := "must be used to determine whether" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "c", some 13⟩, rules := [{ kind := .effect, who := "invalidated total coliform-positive sample", what := "does not count toward minimum monitoring requirements", refs := [⟨UsLaw.Cfr.T40.«s141.853», "c", some 13⟩], quote := "does not count toward meeting the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "c/1", some 14⟩, rules := [{ kind := .power, who := "State", what := "invalidate total coliform-positive sample", cond := ["conditions of (c)(1)(i), (ii), or (iii) met"], refs := [⟨UsLaw.Cfr.T40.«s141.853», "c/1/i", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.853», "c/1/ii", some 16⟩, ⟨UsLaw.Cfr.T40.«s141.853», "c/1/iii", some 17⟩], quote := "may invalidate a total coliform-positive sample" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "c/1/i", some 15⟩, rules := [{ kind := .effect, who := "total coliform-positive result", what := "invalidated if laboratory establishes improper sample analysis", quote := "laboratory establishes that improper sample analysis" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "c/1/ii", some 16⟩, rules := [{ kind := .power, who := "State", what := "invalidate sample for non-distribution plumbing problem", cond := ["repeat same-tap positive, other taps negative"], refs := [⟨UsLaw.Cfr.T40.«s141.858», "a", some 0⟩], quote := "determines that the total coliform-positive sample" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "c/1/iii", some 17⟩, rules := [{ kind := .power, who := "State", what := "invalidate sample for circumstance not reflecting distribution water", cond := ["documented in writing, approved, and publicized"], refs := [⟨UsLaw.Cfr.T40.«s141.859», "", none⟩], quote := "has substantial grounds to believe that" },
+        { kind := .duty, who := "system", what := "collect all required repeat samples", cond := ["State invalidates under paragraph (c)(1)(iii)"], refs := [⟨UsLaw.Cfr.T40.«s141.858», "a", some 0⟩], quote := "must still collect all repeat samples" },
+        { kind := .duty, who := "State", what := "make invalidation document available to EPA and public", quote := "must make this document available to" },
+        { kind := .duty, who := "State", what := "state specific cause and corrective action in document", quote := "written documentation must state the specific" },
+        { kind := .prohibition, who := "State", what := "invalidate sample solely because all repeats negative", quote := "may not invalidate a total coliform-positive" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.853», "c/2", some 18⟩, rules := [{ kind := .duty, who := "laboratory", what := "invalidate total coliform sample for interference", exc := ["total coliforms are detected"], quote := "must invalidate a total coliform sample" },
+        { kind := .duty, who := "system", what := "collect another sample within 24 hours of notification", when := "within 24 hours of notification", quote := "must collect another sample from the" },
+        { kind := .duty, who := "system", what := "continue re-sampling within 24 hours until valid", when := "within 24 hours", quote := "must continue to re-sample within" },
+        { kind := .power, who := "State", what := "waive or establish waiver criteria for 24-hour limit", quote := "may waive the 24-hour time" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s141_854 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.854»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "applies to ground water non-community systems <= 1,000 people", amt := "1,000 or fewer people", refs := [⟨UsLaw.Cfr.T40.«s141.2», "", none⟩], quote := "The provisions of this section apply" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "a/2", some 2⟩, rules := [{ kind := .duty, who := "systems", what := "comply with repeat monitoring and E. coli requirements", when := "following total coliform-positive sample", refs := [⟨UsLaw.Cfr.T40.«s141.858», "", none⟩], quote := "must comply with the repeat monitoring" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "a/3", some 3⟩, rules := [{ kind := .duty, who := "systems", what := "determine if coliform treatment technique triggers exceeded", when := "once monthly monitoring completed", refs := [⟨UsLaw.Cfr.T40.«s141.858», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.859», "", none⟩], quote := "must determine whether any coliform treatment" },
+        { kind := .duty, who := "systems", what := "complete assessments required by § 141.859", cond := ["any trigger has been exceeded"], refs := [⟨UsLaw.Cfr.T40.«s141.859», "", none⟩], quote := "must complete assessments as required by" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "a/4", some 4⟩, rules := [{ kind := .power, who := "State", what := "exclude monitoring violations under § 141.860(c)(1) for eligibility", cond := ["make-up collected by end of next period"], scope := "transient non-community systems", refs := [⟨UsLaw.Cfr.T40.«s141.860», "c/1", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.854», "f/4", some 18⟩, ⟨UsLaw.Cfr.T40.«s141.854», "g/2", some 22⟩], quote := "may elect to not count monitoring" },
+        { kind := .duty, who := "system", what := "collect make-up sample in different week than routine", quote := "must collect the make-up sample in" },
+        { kind := .prohibition, who := "State", what := "use provision for paragraph (h) eligibility", refs := [⟨UsLaw.Cfr.T40.«s141.854», "h", some 23⟩], quote := "may not use this provision under" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "b", some 5⟩, rules := [{ kind := .duty, who := "Systems", what := "monitor total coliforms each calendar quarter water provided", exc := ["seasonal or paragraphs (c)-(h), (j) apply"], refs := [⟨UsLaw.Cfr.T40.«s141.854», "c", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.854», "d", some 9⟩, ⟨UsLaw.Cfr.T40.«s141.854», "e", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.854», "f", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.854», "g", some 20⟩, ⟨UsLaw.Cfr.T40.«s141.854», "h", some 23⟩, ⟨UsLaw.Cfr.T40.«s141.854», "j", some 38⟩], quote := "must monitor each calendar quarter that" },
+        { kind := .duty, who := "Seasonal systems", what := "meet monitoring requirements of paragraph (i)", refs := [⟨UsLaw.Cfr.T40.«s141.854», "i", some 31⟩], quote := "Seasonal systems must meet the monitoring" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "c/1", some 7⟩, rules := [{ kind := .duty, who := "Systems", what := "continue monitoring under § 141.21 schedules", exc := ["paragraph (f) triggered or State directs"], refs := [⟨UsLaw.Cfr.T40.«s141.21», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.854», "f", some 14⟩], quote := "must continue to monitor according to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "c/2", some 8⟩, rules := [{ kind := .duty, who := "State", what := "perform special monitoring evaluation during each sanitary survey", when := "beginning April 1, 2016", quote := "State must perform a special monitoring" },
+        { kind := .power, who := "State", what := "modify or maintain system monitoring schedule", quote := "may modify the system's monitoring schedule" },
+        { kind := .prohibition, who := "State", what := "allow less frequent monitoring unless applicable criteria met", quote := "may not allow systems to begin" },
+        { kind := .duty, who := "State", what := "review approved sample siting plan designating monitoring periods", scope := "seasonal systems on quarterly or annual", quote := "this evaluation must include review of" },
+        { kind := .duty, who := "seasonal system", what := "collect compliance samples during designated time periods", quote := "seasonal system must collect compliance samples" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "d", some 9⟩, rules := [{ kind := .duty, who := "systems on annual monitoring", what := "have annual site visit or voluntary Level 2 assessment", when := "beginning calendar year 2017", refs := [⟨UsLaw.Cfr.T40.«s141.859», "b", some 9⟩], quote := "must have an initial and recurring" },
+        { kind := .permission, who := "systems", what := "use sanitary survey to meet annual site visit requirement", quote := "periodic required sanitary survey may be" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "e", some 10⟩, rules := [{ kind := .power, who := "State", what := "reduce monitoring frequency from quarterly to annual", cond := ["criteria in (e)(1) through (e)(3) met"], exc := ["on increased monitoring under (f)"], when := "beginning April 1, 2016", refs := [⟨UsLaw.Cfr.T40.«s141.854», "e/1", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.854», "e/2", some 12⟩, ⟨UsLaw.Cfr.T40.«s141.854», "e/3", some 13⟩, ⟨UsLaw.Cfr.T40.«s141.854», "f", some 14⟩], quote := "may reduce the monitoring frequency for" },
+        { kind := .duty, who := "system on increased monitoring", what := "meet paragraph (g) for quarterly or (h) for annual", refs := [⟨UsLaw.Cfr.T40.«s141.854», "f", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.854», "g", some 20⟩, ⟨UsLaw.Cfr.T40.«s141.854», "h", some 23⟩], quote := "must meet the provisions of paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "e/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "e/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "e/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "f", some 14⟩, rules := [{ kind := .duty, who := "system on quarterly or annual monitoring", what := "begin monthly monitoring following triggering event", when := "month following event", refs := [⟨UsLaw.Cfr.T40.«s141.854», "f/1", some 15⟩, ⟨UsLaw.Cfr.T40.«s141.854», "f/2", some 16⟩, ⟨UsLaw.Cfr.T40.«s141.854», "f/3", some 17⟩, ⟨UsLaw.Cfr.T40.«s141.854», "f/4", some 18⟩], quote := "must begin monthly monitoring the month" },
+        { kind := .duty, who := "system on annual monitoring", what := "begin quarterly monitoring following violation event", when := "quarter following event", refs := [⟨UsLaw.Cfr.T40.«s141.854», "f/5", some 19⟩], quote := "must begin quarterly monitoring the quarter" },
+        { kind := .duty, who := "system", what := "continue increased monitoring until quarterly or annual criteria met", refs := [⟨UsLaw.Cfr.T40.«s141.854», "g", some 20⟩, ⟨UsLaw.Cfr.T40.«s141.854», "h", some 23⟩], quote := "must continue monthly or quarterly monitoring" },
+        { kind := .effect, who := "system on monthly monitoring for other reasons", what := "not considered on increased monitoring for (g) and (h)", refs := [⟨UsLaw.Cfr.T40.«s141.854», "g", some 20⟩, ⟨UsLaw.Cfr.T40.«s141.854», "h", some 23⟩], quote := "is not considered to be on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "f/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "f/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "f/3", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "f/4", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "f/5", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "g", some 20⟩, rules := [{ kind := .power, who := "State", what := "reduce monitoring from monthly under (f) to quarterly", cond := ["criteria in (g)(1) and (g)(2) met"], refs := [⟨UsLaw.Cfr.T40.«s141.854», "f", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.854», "g/1", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.854», "g/2", some 22⟩], quote := "may reduce the monitoring frequency for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "g/1", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "g/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "h", some 23⟩, rules := [{ kind := .power, who := "State", what := "reduce monitoring from increased to annual", cond := ["criteria in (g), (h)(1), (h)(2) met"], refs := [⟨UsLaw.Cfr.T40.«s141.854», "f", some 14⟩, ⟨UsLaw.Cfr.T40.«s141.854», "g", some 20⟩, ⟨UsLaw.Cfr.T40.«s141.854», "h/1", some 24⟩, ⟨UsLaw.Cfr.T40.«s141.854», "h/2", some 25⟩], quote := "may reduce the monitoring frequency for" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "h/1", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "h/2", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "h/2/i", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "h/2/ii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "h/2/iii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "h/2/iv", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "h/2/v", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "i/1", some 32⟩, rules := [{ kind := .duty, who := "seasonal systems", what := "demonstrate completion of State-approved start-up procedure", when := "beginning April 1, 2016", quote := "must demonstrate completion of a State-approved" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "i/2", some 33⟩, rules := [{ kind := .duty, who := "seasonal system", what := "monitor every month in operation", exc := ["criteria in (i)(2)(i)-(iii) or (c) met"], refs := [⟨UsLaw.Cfr.T40.«s141.854», "c", some 6⟩, ⟨UsLaw.Cfr.T40.«s141.854», "i/2/i", some 34⟩, ⟨UsLaw.Cfr.T40.«s141.854», "i/2/ii", some 35⟩, ⟨UsLaw.Cfr.T40.«s141.854», "i/2/iii", some 36⟩], quote := "must monitor every month that it" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "i/2/i", some 34⟩, rules := [{ kind := .duty, who := "Seasonal systems monitoring less than monthly", what := "have approved plan designating periods and collect samples", quote := "must have an approved sample siting" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "i/2/ii", some 35⟩, rules := [{ kind := .duty, who := "system", what := "meet paragraph (g) criteria for quarterly monitoring", refs := [⟨UsLaw.Cfr.T40.«s141.854», "g", some 20⟩], quote := "must meet the criteria in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "i/2/iii", some 36⟩, rules := [{ kind := .duty, who := "system", what := "meet paragraph (h) criteria for annual monitoring", refs := [⟨UsLaw.Cfr.T40.«s141.854», "h", some 23⟩], quote := "must meet the criteria under paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "i/3", some 37⟩, rules := [{ kind := .power, who := "State", what := "exempt seasonal system from requirements", cond := ["distribution system remains pressurized when not operating"], quote := "may exempt any seasonal system from" },
+        { kind := .duty, who := "seasonal systems monitoring less than monthly", what := "monitor during designated vulnerable period", quote := "must still monitor during the vulnerable" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "j", some 38⟩, rules := [{ kind := .duty, who := "Systems on quarterly or annual monitoring", what := "conduct additional routine monitoring next month", exc := ["State waives under (j)(1)-(3)"], when := "month following total coliform-positive sample", amt := "at least 3 routine samples", refs := [⟨UsLaw.Cfr.T40.«s141.854», "j/1", some 39⟩, ⟨UsLaw.Cfr.T40.«s141.854», "j/2", some 40⟩, ⟨UsLaw.Cfr.T40.«s141.854», "j/3", some 41⟩], quote := "must conduct additional routine monitoring the" },
+        { kind := .permission, who := "Systems", what := "collect samples at intervals or on single day", cond := ["different sites for single day"], quote := "may either collect samples at regular" },
+        { kind := .duty, who := "Systems", what := "use additional routine samples in trigger calculations", refs := [⟨UsLaw.Cfr.T40.«s141.859», "a", some 0⟩], quote := "must use the results of additional" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "j/1", some 39⟩, rules := [{ kind := .power, who := "State", what := "waive three routine samples requirement upon site visit", when := "before end of next month", quote := "may waive the requirement to collect" },
+        { kind := .prohibition, who := "State", what := "approve system employee to perform site visit", quote := "cannot approve an employee of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "j/2", some 40⟩, rules := [{ kind := .power, who := "State", what := "waive additional monitoring if cause determined and corrected", cond := ["written rationale approved, signed, and published"], quote := "may waive the requirement to collect" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.854», "j/3", some 41⟩, rules := [{ kind := .prohibition, who := "State", what := "waive additional routine samples solely because repeats negative", quote := "may not waive the requirement to" },
+        { kind := .power, who := "State", what := "waive additional monitoring if contamination corrected before repeats", refs := [⟨UsLaw.Cfr.T40.«s141.858», "", none⟩], quote := "may waive the requirement for additional" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
+
+noncomputable def c_s141_855 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.855»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "a/1", some 1⟩, rules := [{ kind := .effect, who := "community water systems", what := "section applies to specified small ground water systems", refs := [⟨UsLaw.Cfr.T40.«s141.2», "", none⟩], quote := "provisions of this section apply to community" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "a/2", some 2⟩, rules := [{ kind := .duty, who := "systems", what := "comply with repeat monitoring and analytical requirements in § 141.858", when := "following any total coliform-positive sample", refs := [⟨UsLaw.Cfr.T40.«s141.858», "", none⟩], quote := "systems must comply with the repeat monitoring" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "a/3", some 3⟩, rules := [{ kind := .duty, who := "systems", what := "determine whether triggers in § 141.859 exceeded and complete assessments", when := "once all monitoring for calendar month completed", refs := [⟨UsLaw.Cfr.T40.«s141.859», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.858», "", none⟩], quote := "systems must determine whether any coliform treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "b", some 4⟩, rules := [{ kind := .duty, who := "systems", what := "monitor for total coliforms at one sample per month", exc := ["provided under paragraphs (c) through (f)"], amt := "1 sample/month", refs := [⟨UsLaw.Cfr.T40.«s141.855», "c", some 5⟩, ⟨UsLaw.Cfr.T40.«s141.855», "d", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.855», "e", some 19⟩, ⟨UsLaw.Cfr.T40.«s141.855», "f", some 24⟩], quote := "monitoring frequency for total coliforms is one" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "c/1", some 6⟩, rules := [{ kind := .duty, who := "systems", what := "monitor according to total coliform monitoring schedules under § 141.21", exc := ["conditions in (e) triggered on/after April 1, 2016", "directed by State"], refs := [⟨UsLaw.Cfr.T40.«s141.21», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.855», "e", some 19⟩], quote := "systems must continue to monitor according to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "c/2", some 7⟩, rules := [{ kind := .duty, who := "State", what := "perform special monitoring evaluation during each sanitary survey", when := "beginning April 1, 2016", quote := "State must perform a special monitoring evaluation" },
+        { kind := .power, who := "State", what := "modify system monitoring schedule or allow existing schedule", when := "after performing special monitoring evaluation", quote := "State may modify the system's monitoring schedule" },
+        { kind := .prohibition, who := "State", what := "allow less frequent monitoring under evaluation without meeting criteria", quote := "State may not allow systems to begin" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "d/1", some 9⟩, rules := [{ kind := .power, who := "State", what := "reduce monitoring frequency to no less than quarterly", cond := ["system complies with certified operator provisions and (d)(1)(i)–(iii)"], refs := [⟨UsLaw.Cfr.T40.«s141.855», "d/1/i", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.855», "d/1/ii", some 11⟩, ⟨UsLaw.Cfr.T40.«s141.855», "d/1/iii", some 12⟩], quote := "State may reduce the monitoring frequency from" },
+        { kind := .duty, who := "system", what := "return to monthly monitoring the month following loss of operator", when := "system loses its certified operator", quote := "system that loses its certified operator must" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "d/1/i", some 10⟩, rules := [{ kind := .other, who := "system", what := "clean compliance history for minimum of 12 months", amt := "12 months", quote := "clean compliance history for a minimum of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "d/1/ii", some 11⟩, rules := [{ kind := .other, who := "system", what := "sanitary survey shows no defects, protected source, approved standards", quote := "most recent sanitary survey shows the system" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "d/1/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "d/1/iii/A", some 13⟩, rules := [{ kind := .other, who := "system", what := "annual site visit equivalent to Level 2 assessment", refs := [⟨UsLaw.Cfr.T40.«s141.855», "d/1/iii", some 12⟩], quote := "annual site visit by the State that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "d/1/iii/B", some 14⟩, rules := [{ kind := .other, who := "system", what := "cross connection control approved by State", refs := [⟨UsLaw.Cfr.T40.«s141.855», "d/1/iii", some 12⟩], quote := "Cross connection control, as approved by the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "d/1/iii/C", some 15⟩, rules := [{ kind := .other, who := "system", what := "continuous disinfection entering distribution and residual specified by State", refs := [⟨UsLaw.Cfr.T40.«s141.855», "d/1/iii", some 12⟩], quote := "Continuous disinfection entering the distribution system and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "d/1/iii/D", some 16⟩, rules := [{ kind := .other, who := "system", what := "maintenance of at least 4-log removal/inactivation of viruses", amt := "4-log", refs := [⟨UsLaw.Cfr.T40.«s141.855», "d/1/iii", some 12⟩, ⟨UsLaw.Cfr.T40.«s141.403», "b/3", some 28⟩], quote := "Demonstration of maintenance of at least a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "d/1/iii/E", some 17⟩, rules := [{ kind := .other, who := "system", what := "other equivalent enhancements to water system barriers approved by State", refs := [⟨UsLaw.Cfr.T40.«s141.855», "d/1/iii", some 12⟩], quote := "Other equivalent enhancements to water system barriers" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "d/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "e", some 19⟩, rules := [{ kind := .duty, who := "systems", what := "begin monthly monitoring the month following event until meeting (d)", cond := ["experiencing any events in (e)(1) through (e)(4)"], refs := [⟨UsLaw.Cfr.T40.«s141.855», "d", some 8⟩, ⟨UsLaw.Cfr.T40.«s141.855», "e/1", some 20⟩, ⟨UsLaw.Cfr.T40.«s141.855», "e/2", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.855», "e/3", some 22⟩, ⟨UsLaw.Cfr.T40.«s141.855», "e/4", some 23⟩], quote := "must begin monthly monitoring the month following" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "e/1", some 20⟩, rules := [{ kind := .other, who := "system", what := "triggers Level 2 assessment or two Level 1 assessments", when := "rolling 12-month period", amt := "12 months", refs := [⟨UsLaw.Cfr.T40.«s141.855», "e", some 19⟩], quote := "triggers a Level 2 assessment or two" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "e/2", some 21⟩, rules := [{ kind := .other, who := "system", what := "E. coli MCL violation", refs := [⟨UsLaw.Cfr.T40.«s141.855», "e", some 19⟩], quote := "system has an E. coli MCL violation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "e/3", some 22⟩, rules := [{ kind := .other, who := "system", what := "coliform treatment technique violation", refs := [⟨UsLaw.Cfr.T40.«s141.855», "e", some 19⟩], quote := "system has a coliform treatment technique violation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "e/4", some 23⟩, rules := [{ kind := .other, who := "system", what := "two subpart Y monitoring violations in rolling 12-month period", when := "rolling 12-month period", amt := "2 violations, 12 months", refs := [⟨UsLaw.Cfr.T40.«s141.855», "e", some 19⟩], quote := "two subpart Y monitoring violations in a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "f", some 24⟩, rules := [{ kind := .duty, who := "systems", what := "collect at least three routine samples the next month", cond := ["quarterly frequency and one or more total coliform-positive"], exc := ["State waives under (f)(1), (2), or (3)"], amt := "3 samples", refs := [⟨UsLaw.Cfr.T40.«s141.855», "f/1", some 25⟩, ⟨UsLaw.Cfr.T40.«s141.855», "f/2", some 26⟩, ⟨UsLaw.Cfr.T40.«s141.855», "f/3", some 27⟩], quote := "Systems must collect at least three routine" },
+        { kind := .permission, who := "systems", what := "collect routine samples at regular intervals or on single day", quote := "Systems may either collect samples at regular" },
+        { kind := .duty, who := "systems", what := "use results of additional routine samples in trigger calculations", quote := "Systems must use the results of additional" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "f/1", some 25⟩, rules := [{ kind := .power, who := "State", what := "waive requirement to collect three routine samples next month", cond := ["State or agent performs detailed site visit before month-end"], amt := "3 samples", refs := [⟨UsLaw.Cfr.T40.«s141.855», "f", some 24⟩], quote := "State may waive the requirement to collect" },
+        { kind := .prohibition, who := "State", what := "approve employee of system to perform site visit", refs := [⟨UsLaw.Cfr.T40.«s141.855», "f/1", some 25⟩], quote := "State cannot approve an employee of the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "f/2", some 26⟩, rules := [{ kind := .power, who := "State", what := "waive requirement to collect three routine samples next month", cond := ["State determines cause and system corrected or will correct"], amt := "3 samples", refs := [⟨UsLaw.Cfr.T40.«s141.855», "f", some 24⟩], quote := "" },
+        { kind := .duty, who := "State", what := "document waiver decision in writing, signed, and make available", refs := [⟨UsLaw.Cfr.T40.«s141.855», "f/2", some 26⟩], quote := "State must document this decision to waive" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.855», "f/3", some 27⟩, rules := [{ kind := .prohibition, who := "State", what := "waive three additional routine samples solely because repeat negative", amt := "3 samples", refs := [⟨UsLaw.Cfr.T40.«s141.855», "f", some 24⟩], quote := "State may not waive the requirement to" },
+        { kind := .power, who := "State", what := "waive additional routine monitoring next month", cond := ["contamination corrected before repeat samples and all repeats negative"], refs := [⟨UsLaw.Cfr.T40.«s141.855», "f", some 24⟩, ⟨UsLaw.Cfr.T40.«s141.858», "", none⟩], quote := "State may waive the requirement for additional" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s141_856 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.856»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.856», "a/1", some 1⟩, rules := [{ kind := .effect, who := "subpart H public water systems", what := "section applies to small subpart H public water systems", quote := "provisions of this section apply to subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.856», "a/2", some 2⟩, rules := [{ kind := .duty, who := "systems", what := "comply with repeat monitoring and analytical requirements in § 141.858", when := "following any total coliform-positive sample", refs := [⟨UsLaw.Cfr.T40.«s141.858», "", none⟩], quote := "systems must comply with the repeat monitoring" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.856», "a/3", some 3⟩, rules := [{ kind := .duty, who := "systems", what := "determine whether triggers in § 141.859 exceeded and complete assessments", when := "once monitoring for calendar month completed", refs := [⟨UsLaw.Cfr.T40.«s141.859», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.858», "", none⟩], quote := "systems must determine whether any coliform treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.856», "a/4", some 4⟩, rules := [{ kind := .duty, who := "seasonal systems", what := "demonstrate completion of State-approved start-up procedure", when := "beginning April 1, 2016", quote := "seasonal systems must demonstrate completion of a" },
+        { kind := .power, who := "State", what := "exempt seasonal system from requirements if distribution system remains pressurized", quote := "State may exempt any seasonal system from" },
+        { kind := .duty, who := "subpart H systems", what := "monitor monthly", quote := "Subpart H systems of this part (including" },
+        { kind := .prohibition, who := "systems", what := "reduce monitoring", quote := "Systems may not reduce monitoring." },
+        { kind := .duty, who := "subpart H system", what := "collect at least one coliform sample daily source exceeds 1 NTU", cond := ["system does not practice filtration in compliance", "turbidity exceeds 1 NTU"], amt := "1 sample, 1 NTU", refs := [⟨UsLaw.Cfr.T40.«s141.74», "b/2", some 5⟩], quote := "collect at least one total coliform sample" },
+        { kind := .duty, who := "system", what := "collect coliform sample within 24 hours of first exceedance", exc := ["State determines logistical reasons and identifies alternative schedule"], amt := "24 hours, 30 hours", refs := [⟨UsLaw.Cfr.T40.«s141.859», "", none⟩], quote := "system must collect this coliform sample within" }] }],
+    worded := [some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s141_857 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s141.857»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s141.857», "a/1", some 1⟩, rules := [{ kind := .effect, who := "public water systems", what := "section applies to systems serving more than 1,000 persons", amt := "1,000 persons", quote := "provisions of this section apply to public" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.857», "a/2", some 2⟩, rules := [{ kind := .duty, who := "systems", what := "comply with repeat monitoring and analytical requirements in § 141.858", when := "following any total coliform-positive sample", refs := [⟨UsLaw.Cfr.T40.«s141.858», "", none⟩], quote := "systems must comply with the repeat monitoring" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.857», "a/3", some 3⟩, rules := [{ kind := .duty, who := "systems", what := "determine whether triggers in § 141.859 exceeded and complete assessments", when := "once monitoring for calendar month completed", refs := [⟨UsLaw.Cfr.T40.«s141.859», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.858», "", none⟩], quote := "systems must determine whether any coliform treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.857», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "seasonal systems", what := "demonstrate completion of State-approved start-up procedure", when := "beginning April 1, 2016", quote := "seasonal systems must demonstrate completion of a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.857», "a/4/ii", some 6⟩, rules := [{ kind := .power, who := "State", what := "exempt seasonal system from requirements if distribution system remains pressurized", quote := "State may exempt any seasonal system from" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.857», "b", some 7⟩, rules := [{ kind := .duty, who := "public water systems", what := "monitor for total coliforms at frequency based on population", quote := "monitoring frequency for total coliforms is based" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.857», "c", some 8⟩, rules := [{ kind := .duty, who := "subpart H system", what := "collect at least one coliform sample daily source exceeds 1 NTU", cond := ["system does not practice filtration in compliance", "turbidity exceeds 1 NTU"], amt := "1 sample, 1 NTU", refs := [⟨UsLaw.Cfr.T40.«s141.74», "b/2", some 5⟩], quote := "collect at least one total coliform sample" },
+        { kind := .duty, who := "system", what := "collect coliform sample within 24 hours of first exceedance", exc := ["State determines logistical reasons and identifies alternative schedule"], amt := "24 hours, 30 hours", refs := [⟨UsLaw.Cfr.T40.«s141.859», "", none⟩], quote := "system must collect this coliform sample within" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s141.857», "d", some 9⟩, rules := [{ kind := .prohibition, who := "systems", what := "reduce monitoring", exc := ["non-community ground water systems serving varying population"], refs := [⟨UsLaw.Cfr.T40.«s141.857», "a", some 0⟩], quote := "Systems may not reduce monitoring, except for" },
+        { kind := .duty, who := "non-community ground water systems", what := "monitor at frequency in paragraph (a) when serving >1,000 persons", when := "months when more than 1,000 persons served", amt := "1,000 persons", refs := [⟨UsLaw.Cfr.T40.«s141.857», "a", some 0⟩], quote := "systems must monitor at the frequency specified" },
+        { kind := .power, who := "State", what := "reduce monitoring frequency to frequency allowed under § 141.854", when := "months when 1,000 or fewer people served", amt := "1,000 people", refs := [⟨UsLaw.Cfr.T40.«s141.854», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.854», "e", some 10⟩, ⟨UsLaw.Cfr.T40.«s141.854», "g", some 20⟩], quote := "State may reduce the monitoring frequency, in" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def all : List Coverage := [c_s141_41, c_s141_42, c_s141_5, c_s141_50, c_s141_500, c_s141_501, c_s141_502, c_s141_503, c_s141_51, c_s141_510, c_s141_511, c_s141_52, c_s141_520, c_s141_521, c_s141_522, c_s141_53, c_s141_530, c_s141_531, c_s141_532, c_s141_533, c_s141_534, c_s141_535, c_s141_536, c_s141_54, c_s141_540, c_s141_541, c_s141_542, c_s141_543, c_s141_544, c_s141_55, c_s141_550, c_s141_551, c_s141_552, c_s141_553, c_s141_560, c_s141_561, c_s141_562, c_s141_563, c_s141_564, c_s141_570, c_s141_571, c_s141_6, c_s141_60, c_s141_600, c_s141_601, c_s141_602, c_s141_603, c_s141_604, c_s141_605, c_s141_61, c_s141_62, c_s141_620, c_s141_621, c_s141_622, c_s141_623, c_s141_624, c_s141_625, c_s141_626, c_s141_627, c_s141_628, c_s141_629, c_s141_63, c_s141_64, c_s141_65, c_s141_66, c_s141_70, c_s141_700, c_s141_701, c_s141_702, c_s141_703, c_s141_704, c_s141_705, c_s141_706, c_s141_707, c_s141_708, c_s141_709, c_s141_71, c_s141_710, c_s141_711, c_s141_712, c_s141_713, c_s141_714, c_s141_715, c_s141_716, c_s141_717, c_s141_718, c_s141_719, c_s141_72, c_s141_720, c_s141_721, c_s141_722, c_s141_723, c_s141_73, c_s141_74, c_s141_75, c_s141_76, c_s141_80, c_s141_800, c_s141_801, c_s141_802, c_s141_803, c_s141_804, c_s141_805, c_s141_806, c_s141_807, c_s141_808, c_s141_809, c_s141_81, c_s141_810, c_s141_82, c_s141_83, c_s141_84, c_s141_85, c_s141_851, c_s141_852, c_s141_853, c_s141_854, c_s141_855, c_s141_856, c_s141_857]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s419_11, c_s419_12, c_s419_13, c_s419_14, c_p419_app_Appendix_A_to_Part_419, c_s419_15, c_s419_16, c_s419_17, c_s419_20, c_s419_21, c_s419_22, c_s419_23, c_s419_24, c_s419_25, c_s419_26, c_s419_27, c_s419_30, c_s419_31, c_s419_32, c_s419_33, c_s419_34, c_s419_35, c_s419_36, c_s419_37, c_s419_40, c_s419_41, c_s419_42, c_s419_43, c_s419_44, c_s419_45, c_s419_46, c_s419_47, c_s419_50, c_s419_51, c_s419_52, c_s419_53, c_s419_54, c_s419_55, c_s419_56, c_s419_57, c_s420_01, c_s420_02, c_s420_03, c_s420_04, c_s420_05, c_s420_06, c_s420_07, c_s420_08, c_s420_10, c_s420_100, c_s420_101].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s420_102, c_s420_103, c_s420_104, c_s420_105, c_s420_106, c_s420_107, c_s420_11, c_s420_110, c_s420_111, c_s420_112, c_s420_113, c_s420_114, c_s420_115, c_s420_116, c_s420_117, c_s420_12, c_s420_120, c_s420_121, c_s420_122, c_s420_123, c_s420_124, c_s420_125, c_s420_126, c_s420_127, c_s420_13, c_s420_130, c_s420_131, c_s420_132, c_s420_133, c_s420_134, c_s420_135, c_s420_136, c_s420_137, c_s420_14, c_s420_15, c_s420_16, c_s420_17, c_s420_18, c_s420_20, c_s420_21, c_s420_22, c_s420_23, c_s420_24, c_s420_25, c_s420_26, c_s420_28, c_s420_29, c_s420_30, c_s420_31, c_s420_32, c_s420_33, c_s420_34, c_s420_35, c_s420_36, c_s420_40, c_s420_41, c_s420_42, c_s420_43, c_s420_44, c_s420_45, c_s420_46, c_s420_47, c_s420_48, c_s420_50, c_s420_52, c_s420_53, c_s420_54, c_s420_55, c_s420_56].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s141_41, c_s141_42, c_s141_5, c_s141_50, c_s141_500, c_s141_501, c_s141_502, c_s141_503, c_s141_51, c_s141_510, c_s141_511, c_s141_52, c_s141_520, c_s141_521, c_s141_522, c_s141_53, c_s141_530, c_s141_531, c_s141_532, c_s141_533, c_s141_534, c_s141_535, c_s141_536, c_s141_54, c_s141_540, c_s141_541, c_s141_542, c_s141_543, c_s141_544, c_s141_55, c_s141_550, c_s141_551, c_s141_552, c_s141_553, c_s141_560, c_s141_561, c_s141_562, c_s141_563, c_s141_564, c_s141_570, c_s141_571, c_s141_6, c_s141_60, c_s141_600, c_s141_601, c_s141_602, c_s141_603, c_s141_604, c_s141_605, c_s141_61, c_s141_62, c_s141_620, c_s141_621, c_s141_622, c_s141_623, c_s141_624, c_s141_625, c_s141_626, c_s141_627, c_s141_628, c_s141_629, c_s141_63, c_s141_64, c_s141_65, c_s141_66].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s141_70, c_s141_700, c_s141_701, c_s141_702, c_s141_703, c_s141_704, c_s141_705, c_s141_706, c_s141_707, c_s141_708, c_s141_709, c_s141_71, c_s141_710, c_s141_711, c_s141_712, c_s141_713, c_s141_714, c_s141_715, c_s141_716, c_s141_717, c_s141_718, c_s141_719].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s141_72, c_s141_720, c_s141_721, c_s141_722, c_s141_723, c_s141_73, c_s141_74, c_s141_75, c_s141_76, c_s141_80, c_s141_800, c_s141_801, c_s141_802, c_s141_803, c_s141_804, c_s141_805, c_s141_806].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s141_807, c_s141_808, c_s141_809, c_s141_81, c_s141_810, c_s141_82, c_s141_83, c_s141_84].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s141_85, c_s141_851, c_s141_852, c_s141_853, c_s141_854, c_s141_855, c_s141_856, c_s141_857].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N142

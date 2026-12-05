@@ -1,12 +1,10 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T40.S3
-import UsLaw.Cfr.T40.S63
-import UsLaw.Cfr.T40.S64
-import UsLaw.Cfr.T40.S65
-import UsLaw.Cfr.T40.S66
-import UsLaw.Cfr.T40.S67
-import UsLaw.Cfr.T40.S68
-import UsLaw.Cfr.T40.S69
+import UsLaw.Cfr.T40.S30
+import UsLaw.Cfr.T40.S31
+import UsLaw.Cfr.T40.S32
+import UsLaw.Cfr.T40.S33
+import UsLaw.Cfr.T40.S34
+import UsLaw.Cfr.T40.S35
 
 namespace UsLaw.Faults.Cfr.Typo.F64
 open UsLaw
@@ -81,8 +79,8 @@ noncomputable def f_74fb3a1dc034 : Fault := { id := "74fb3a1dc034", kind := .typ
 noncomputable def f_82e9731003b3 : Fault := { id := "82e9731003b3", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s423.12», "b/8", some 9⟩, words := "at or below this level or chlorination", evidence := .reading "at or below this level or chlorination" "\"level or chlorination\" is a typo for \"level of chlorination\".", note := "\"level or chlorination\" is a typo for \"level of chlorination\"." }
 /-- /us/cfr/t40/s423.16/a: 'polychlorinated biphenol' misspells 'polychlorinated biphenyl' (PCBs), naming a different chemical group. -/
 noncomputable def f_0febd3055320 : Fault := { id := "0febd3055320", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s423.16», "a", some 0⟩, words := "polychlorinated biphenol compounds", evidence := .reading "polychlorinated biphenol compounds" "'polychlorinated biphenol' misspells 'polychlorinated biphenyl' (PCBs), naming a different chemical group.", note := "'polychlorinated biphenol' misspells 'polychlorinated biphenyl' (PCBs), naming a different chemical group." }
-/-- /us/cfr/t40/s423.16/ii/iii/B/1: The phrase 'on a case-by-case.' is missing the noun 'basis'. -/
-noncomputable def f_5e1ef4b25d1b : Fault := { id := "5e1ef4b25d1b", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s423.16», "ii/iii/B/1", some 17⟩, words := "established by the control authority on a case-by-case.", evidence := .reading "established by the control authority on a case-by-case." "The phrase 'on a case-by-case.' is missing the noun 'basis'.", note := "The phrase 'on a case-by-case.' is missing the noun 'basis'." }
+/-- /us/cfr/t40/s423.16/j/1: The phrase 'on a case-by-case.' is missing the noun 'basis'. -/
+noncomputable def f_5e1ef4b25d1b : Fault := { id := "5e1ef4b25d1b", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s423.16», "j/1", some 45⟩, words := "established by the control authority on a case-by-case.", evidence := .reading "established by the control authority on a case-by-case." "The phrase 'on a case-by-case.' is missing the noun 'basis'.", note := "The phrase 'on a case-by-case.' is missing the noun 'basis'." }
 /-- /us/cfr/t40/s425.05: The word 'to' replaces the verb 'is', leaving the sentence without a main verb. -/
 noncomputable def f_2168184cbd2b : Fault := { id := "2168184cbd2b", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s425.05», "", none⟩, words := "guidelines and pretreatment standards for existing sources to", evidence := .reading "guidelines and pretreatment standards for existing sources to" "The word 'to' replaces the verb 'is', leaving the sentence without a main verb.", note := "The word 'to' replaces the verb 'is', leaving the sentence without a main verb." }
 /-- /us/cfr/t40/s427.45: 0.55 kg/kkg equals 1.10 lb/ton, not .110 lb/ton, which is also below the 0.70 30-day average. -/
@@ -105,8 +103,8 @@ noncomputable def f_919a0cde68b1 : Fault := { id := "919a0cde68b1", kind := .typ
 noncomputable def f_70bd3326baf8 : Fault := { id := "70bd3326baf8", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s430.54», "b", some 8⟩, words := "previous subcatgorization scheme", evidence := .reading "previous subcatgorization scheme" "\"subcatgorization\" is a misspelling of \"subcategorization\".", note := "\"subcatgorization\" is a misspelling of \"subcategorization\"." }
 /-- /us/cfr/t40/s430.56/a/2/ii: Section 430.56 governs existing sources (PSES), making 'new source fiber line' in (a)(2)(ii) a clear drafting error that alters applicability. -/
 noncomputable def f_0c7748128058 : Fault := { id := "0c7748128058", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s430.56», "a/2/ii", some 4⟩, words := "with respect to each new source fiber line", evidence := .reading "with respect to each new source fiber line" "Section 430.56 governs existing sources (PSES), making 'new source fiber line' in (a)(2)(ii) a clear drafting error that alters applicability.", note := "Section 430.56 governs existing sources (PSES), making 'new source fiber line' in (a)(2)(ii) a clear drafting error that alters applicability." }
-/-- /us/cfr/t40/s430.57/ii: The singular determiner "each" is paired with the plural noun "dischargers" in "each new source indirect dischargers". -/
-noncomputable def f_e1e2c9b5c281 : Fault := { id := "e1e2c9b5c281", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s430.57», "ii", some 1⟩, words := "apply to each new source indirect dischargers unless", evidence := .reading "apply to each new source indirect dischargers unless" "The singular determiner \"each\" is paired with the plural noun \"dischargers\" in \"each new source indirect dischargers\".", note := "The singular determiner \"each\" is paired with the plural noun \"dischargers\" in \"each new source indirect dischargers\"." }
+/-- /us/cfr/t40/s430.57/a: The singular determiner "each" is paired with the plural noun "dischargers" in "each new source indirect dischargers". -/
+noncomputable def f_e1e2c9b5c281 : Fault := { id := "e1e2c9b5c281", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s430.57», "a", some 0⟩, words := "apply to each new source indirect dischargers unless", evidence := .reading "apply to each new source indirect dischargers unless" "The singular determiner \"each\" is paired with the plural noun \"dischargers\" in \"each new source indirect dischargers\".", note := "The singular determiner \"each\" is paired with the plural noun \"dischargers\" in \"each new source indirect dischargers\"." }
 /-- /us/cfr/t40/s430.76/a: Third table header says 'PSNS' instead of 'PSES' in a section governing existing sources. -/
 noncomputable def f_013c64ba3522 : Fault := { id := "013c64ba3522", kind := .typo, site := ⟨UsLaw.Cfr.T40.«s430.76», "a", some 0⟩, words := "Subpart G[PSNS for mechanical pulp facilities where the integrated", evidence := .reading "Subpart G[PSNS for mechanical pulp facilities where the integrated" "Third table header says 'PSNS' instead of 'PSES' in a section governing existing sources.", note := "Third table header says 'PSNS' instead of 'PSES' in a section governing existing sources." }
 /-- /us/cfr/t40/s432.15/a/4: The phrase 'case of' is mistakenly duplicated in 'in the case of case of process wastewater'. -/

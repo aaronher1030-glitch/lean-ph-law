@@ -4,1446 +4,1479 @@ import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T18.S2
 import UsLaw.Usc.T18.S3
 import UsLaw.Usc.T18.S4
-import UsLaw.Usc.T26.S3
-import UsLaw.Usc.T47.S0
-import UsLaw.Usc.T8.S0
+import UsLaw.Usc.T26.S5
+import UsLaw.Usc.T31.S1
 
 namespace UsLaw.Rules.Usc.T18.N2
 open UsLaw
 
-noncomputable def c_s655 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s655»,
+noncomputable def c_s1696 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1696»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s655», "", none⟩, rules := [{ kind := .penalty, who := "bank examiner or assistant examiner", what := "fine under title 18, imprisonment, and disqualification", cond := ["examiner steals bank property or safe deposit property"], amt := "max 5 years; max 1 year if <= $1000", quote := "shall be fined under this title" }] }],
-    worded := [none] }
-
-noncomputable def c_s656 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s656»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s656», "", none⟩, rules := [{ kind := .penalty, who := "officer, director, agent, employee, or receiver", what := "fine, imprisonment not more than 30 years, or both", cond := ["embezzles, abstracts, purloins, or misapplies bank funds"], amt := "max $1000000; max 1 year if <= $1000", quote := "shall be fined not more than $1,000,000" }] }],
-    worded := [none] }
-
-noncomputable def c_s657 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s657»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s657», "", none⟩, rules := [{ kind := .penalty, who := "officer, agent, employee, or receiver", what := "fine, imprisonment not more than 30 years, or both", cond := ["embezzles, abstracts, purloins, or misapplies institution funds"], amt := "max $1000000; max 1 year if <= $1000", quote := "shall be fined not more than $1,000,000" }] }],
-    worded := [none] }
-
-noncomputable def c_s658 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s658»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s658», "", none⟩, rules := [{ kind := .penalty, who := "person acting with intent to defraud", what := "fine under title 18 or imprisonment or both", cond := ["conceals, removes, disposes, or converts mortgaged property"], amt := "max 5 years; max 1 year if <= $1000", quote := "shall be fined under this title" }] }],
-    worded := [none] }
-
-noncomputable def c_s659 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s659»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s659», "", none⟩, rules := [{ kind := .penalty, who := "person committing interstate or foreign shipment theft offenses", what := "fine under title 18 or imprisonment or both", amt := "max 10 years; max 3 years if < $1000", quote := "Shall be fined under this title" }] }],
-    worded := [none] }
-
-noncomputable def c_s660 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s660»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s660», "", none⟩, rules := [{ kind := .penalty, who := "president, director, officer, manager, or riding employee", what := "fine under title 18 or imprisonment not more than 10 years", cond := ["embezzles, steals, misapplies, or converts carrier funds"], quote := "shall be fined under this title" }] }],
-    worded := [none] }
-
-noncomputable def c_s661 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s661»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s661», "", none⟩, rules := [{ kind := .penalty, who := "person within special maritime and territorial jurisdiction", what := "fine under title 18 or imprisonment or both", cond := ["takes and carries away personal property of another"], amt := "max 5 years if > $1000; else max 1 year", quote := "shall be punished as follows" }] }],
-    worded := [none] }
-
-noncomputable def c_s662 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s662»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s662», "", none⟩, rules := [{ kind := .penalty, who := "person within special maritime and territorial jurisdiction", what := "fine under title 18 or imprisonment or both", cond := ["buys, receives, or conceals feloniously taken property"], amt := "max 3 years; max 1 year if <= $1000", quote := "shall be fined under this title" }] }],
-    worded := [none] }
-
-noncomputable def c_s663 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s663»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s663», "", none⟩, rules := [{ kind := .penalty, who := "person soliciting or possessing gifts for United States", what := "fine under title 18 or imprisonment not more than five years", cond := ["steals, embezzles, purloins, or converts donated property"], quote := "shall be fined under this title" }] }],
-    worded := [none] }
-
-noncomputable def c_s664 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s664»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s664», "", none⟩, rules := [{ kind := .penalty, who := "any person", what := "fine under title 18 or imprisonment not more than five years", cond := ["embezzles, steals, or converts employee benefit plan assets"], quote := "shall be fined under this title" }] }],
-    worded := [none] }
-
-noncomputable def c_s665 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s665»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s665», "a", some 0⟩, rules := [{ kind := .penalty, who := "officer, director, agent, employee, or connected person", what := "fine under title 18 or imprisonment or both", cond := ["enrolls ineligible participant or steals program funds"], amt := "max 2 years; max 1 year if <= $1000", quote := "shall be fined under this title" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s665», "b", some 1⟩, rules := [{ kind := .penalty, who := "whoever", what := "fine under title 18 or imprisonment not more than 1 year", cond := ["improperly induces giving up money by employment threat"], quote := "shall be fined under this title" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s665», "c", some 2⟩, rules := [{ kind := .penalty, who := "whoever", what := "fine under title 18 or imprisonment not more than 1 year", cond := ["willfully obstructs or impedes inquiry or investigation"], quote := "shall be punished by a fine" }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s1696», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fined up to $500, imprisoned up to 6 months, or both", cond := ["establishes private express for letters over post routes"], amt := "$500", quote := "fined not more than $500 or" },
+        { kind := .exemption, who := "person", what := "may deliver properly stamped mail to post office or depository", quote := "This section shall not prohibit any person" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1696», "b", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "fined under this title", cond := ["transmits letters by private express or unlawful means"], quote := "shall be fined under this title" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1696», "c", some 2⟩, rules := [{ kind := .exemption, who := "person", what := "may transmit letters by private hands uncompensated or special messenger", quote := "This chapter shall not prohibit the conveyance" },
+        { kind := .duty, who := "sender or messenger", what := "observe referenced requirements for each piece", cond := ["transmitting more than twenty-five letters by special messenger"], quote := "the requirements of section 601 of title 39, shall be observed" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s666 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s666»,
+noncomputable def c_s1697 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1697»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s666», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s666», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s666», "a/1/A", some 2⟩, rules := [{ kind := .penalty, who := "agent of organization, State, local, or Indian tribal government", what := "fine under title 18 or imprisonment not more than 10 years", cond := ["embezzles, steals, or misapplies covered property valued $5,000+", "subsection (b) circumstance exists"], exc := ["payment is bona fide salary, wages, or expenses"], amt := "max 10 years", refs := [⟨UsLaw.Usc.T18.«s666», "b", some 7⟩, ⟨UsLaw.Usc.T18.«s666», "c", some 8⟩], quote := "shall be fined under this title" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s666», "a/1/A/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s666», "a/1/A/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s666», "a/1/B", some 5⟩, rules := [{ kind := .penalty, who := "agent of organization, State, local, or Indian tribal government", what := "fine under title 18 or imprisonment not more than 10 years", cond := ["corruptly solicits or accepts bribe regarding transaction valued $5,000+", "subsection (b) circumstance exists"], exc := ["payment is bona fide salary, wages, or expenses"], amt := "max 10 years", refs := [⟨UsLaw.Usc.T18.«s666», "b", some 7⟩, ⟨UsLaw.Usc.T18.«s666», "c", some 8⟩], quote := "shall be fined under this title" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s666», "a/2", some 6⟩, rules := [{ kind := .penalty, who := "whoever", what := "fine under title 18 or imprisonment not more than 10 years", cond := ["corruptly gives or agrees to give bribe to agent", "subsection (b) circumstance exists"], exc := ["payment is bona fide salary, wages, or expenses"], amt := "max 10 years", refs := [⟨UsLaw.Usc.T18.«s666», "b", some 7⟩, ⟨UsLaw.Usc.T18.«s666», "c", some 8⟩], quote := "shall be fined under this title" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s666», "b", some 7⟩, rules := [{ kind := .effect, who := "organization, government, or agency", what := "establishes jurisdictional federal assistance benefit threshold", amt := "in excess of $10000", quote := "receives, in any one year period" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s666», "c", some 8⟩, rules := [{ kind := .exemption, who := "bona fide compensation or expenses", what := "exempt from this section", quote := "This section does not apply" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s666», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s666», "d/1", some 10⟩, rules := [{ kind := .definition, who := "agent", what := "person authorized to act on behalf of another or government", quote := "the term “agent” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s666», "d/2", some 11⟩, rules := [{ kind := .definition, who := "government agency", what := "subdivision of executive, legislative, judicial, or other government branch", quote := "the term “government agency” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s666», "d/3", some 12⟩, rules := [{ kind := .definition, who := "local", what := "of or pertaining to a political subdivision within State", quote := "the term “local” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s666», "d/4", some 13⟩, rules := [{ kind := .definition, who := "State", what := "includes State of the United States, DC, territories, possessions", quote := "the term “State” includes" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s666», "d/5", some 14⟩, rules := [{ kind := .definition, who := "in any one-year period", what := "continuous period commencing no earlier than 12 months before offense", quote := "the term “in any one-year period”" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s667 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s667»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s667», "", none⟩, rules := [{ kind := .penalty, who := "whoever", what := "fine under title 18 or imprisonment not more than five years", cond := ["obtains or uses property valued $10,000+ marketing livestock"], amt := "max 5 years", quote := "shall be fined under this title" }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s1697», "", none⟩, rules := [{ kind := .penalty, who := "person in charge of conveyance", what := "fined under this title", cond := ["knowingly transports person acting as unlawful private express"], quote := "shall be fined under this title" }] }],
     worded := [none] }
 
-noncomputable def c_s668 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s668»,
+noncomputable def c_s1698 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1698»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s668», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s668», "a/1", some 1⟩, rules := [{ kind := .definition, who := "museum", what := "organized permanent institution affecting commerce satisfying statutory criteria", quote := "“museum” means an organized and permanent" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s668», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s668», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s668», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s668», "a/1/D", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s668», "a/2", some 6⟩, rules := [{ kind := .definition, who := "object of cultural heritage", what := "object over 100 years old worth $5,000+, or worth $100,000+", quote := "“object of cultural heritage” means an" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s668», "a/2/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s668», "a/2/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s668», "b", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s668», "b/1", some 10⟩, rules := [{ kind := .penalty, who := "person who steals or obtains by fraud", what := "fine under title 18, imprisonment not more than 10 years, both", cond := ["steals or obtains museum object of cultural heritage"], refs := [⟨UsLaw.Usc.T18.«s668», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s668», "a/2", some 6⟩], quote := "shall be fined under this title" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s668», "b/2", some 11⟩, rules := [{ kind := .penalty, who := "person who receives, conceals, exhibits, or disposes", what := "fine under title 18, imprisonment not more than 10 years, both", cond := ["handles stolen museum object of cultural heritage knowingly"], refs := [⟨UsLaw.Usc.T18.«s668», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s668», "a/2", some 6⟩], quote := "shall be fined under this title" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Usc.T18.«s1698», "", none⟩, rules := [{ kind := .penalty, who := "person in charge of vessel", what := "fined under this title", cond := ["fails to promptly deliver non-cargo mail after arrival"], quote := "shall be fined under this title" }] }],
+    worded := [none] }
 
-noncomputable def c_s669 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s669»,
+noncomputable def c_s1699 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1699»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s669», "a", some 0⟩, rules := [{ kind := .penalty, who := "whoever", what := "fine under title 18 or imprisonment or both", cond := ["knowingly embezzles, steals, converts, or misapplies health care assets"], amt := "max 10 years; max 1 year if <= $100", quote := "shall be fined under this title" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s669», "b", some 1⟩, rules := [{ kind := .definition, who := "health care benefit program", what := "has the meaning given such term in referenced section", quote := "the term “health care benefit program”" }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s1699», "", none⟩, rules := [{ kind := .prohibition, who := "vessel arriving at US port", what := "must not make entry or break bulk until letters delivered", exc := ["waybilled for other scheduled US ports without unreasonable delay"], quote := "No vessel arriving within a port or" },
+        { kind := .penalty, who := "master or person in charge of vessel", what := "fined under this title", cond := ["breaks bulk before arranging delivery or onward carriage"], quote := "breaks bulk before he has arranged for" }] }],
+    worded := [none] }
+
+noncomputable def c_s17 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s17»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s17», "a", some 0⟩, rules := [{ kind := .effect, who := "defendant", what := "affirmative defense of severe mental disease or defect precluding appreciation", quote := "It is an affirmative defense to" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s17», "b", some 1⟩, rules := [{ kind := .duty, who := "defendant", what := "prove defense of insanity by clear and convincing evidence", quote := "burden of proving the defense of" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s670 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s670»,
+noncomputable def c_s1700 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1700»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s670», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "be punished under subsection (c) and other sanctions", quote := "embezzles, steals, or by fraud or deception" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "person", what := "be punished under subsection (c) and other sanctions", quote := "knowingly and falsely makes, alters, forges" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "a/3", some 3⟩, rules := [{ kind := .penalty, who := "person", what := "be punished under subsection (c) and other sanctions", refs := [⟨UsLaw.Usc.T18.«s670», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s670», "a/2", some 2⟩], quote := "knowingly possesses, transports, or traffics" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "a/4", some 4⟩, rules := [{ kind := .penalty, who := "person", what := "be punished under subsection (c) and other sanctions", quote := "with intent to defraud, buys" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "a/5", some 5⟩, rules := [{ kind := .penalty, who := "person", what := "be punished under subsection (c) and other sanctions", quote := "with intent to defraud, sells" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "a/6", some 6⟩, rules := [{ kind := .penalty, who := "person", what := "be punished under subsection (c) and other sanctions", refs := [⟨UsLaw.Usc.T18.«s670», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s670», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s670», "a/3", some 3⟩, ⟨UsLaw.Usc.T18.«s670», "a/4", some 4⟩, ⟨UsLaw.Usc.T18.«s670», "a/5", some 5⟩], quote := "attempts or conspires to violate" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "b/1", some 8⟩, rules := [{ kind := .effect, who := "offense under this section", what := "deemed an aggravated offense", cond := ["defendant employed by or agent of supply chain"], quote := "defendant is employed by, or is an" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "b/2/A", some 10⟩, rules := [{ kind := .effect, who := "offense under this section", what := "deemed an aggravated offense", cond := ["violation involves violence, force, or threat thereof"], quote := "involves the use of violence, force" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "b/2/B", some 11⟩, rules := [{ kind := .effect, who := "offense under this section", what := "deemed an aggravated offense", cond := ["violation involves use of deadly weapon"], quote := "involves the use of a deadly weapon" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "b/2/C", some 12⟩, rules := [{ kind := .effect, who := "offense under this section", what := "deemed an aggravated offense", cond := ["violation results in serious bodily injury or death"], quote := "results in serious bodily injury or death" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "b/2/D", some 13⟩, rules := [{ kind := .effect, who := "offense under this section", what := "deemed an aggravated offense", cond := ["subsequent to prior conviction under this section"], quote := "subsequent to a prior conviction for" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "c", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "c/1", some 15⟩, rules := [{ kind := .penalty, who := "person violating subsection (a)", what := "fined under title 18 or imprisoned not over 30 years", cond := ["aggravated offense under subsection (b)(2)(C)"], refs := [⟨UsLaw.Usc.T18.«s670», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s670», "b/2/C", some 12⟩], quote := "fined under this title or imprisoned not more than 30 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "c/2", some 16⟩, rules := [{ kind := .penalty, who := "person violating subsection (a)", what := "fined, imprisoned up to 15 years, or up to 20 years", cond := ["value of medical products is $5,000 or greater"], amt := "$5,000", refs := [⟨UsLaw.Usc.T18.«s670», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s670», "b/2/C", some 12⟩], quote := "value of the medical products involved in" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "c/3", some 17⟩, rules := [{ kind := .penalty, who := "person violating subsection (a)", what := "fined, imprisoned up to 3 years, or up to 5 years", exc := ["covered by paragraph (1) or (2)"], refs := [⟨UsLaw.Usc.T18.«s670», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s670», "b/2/C", some 12⟩], quote := "in any other case, shall be fined" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "d", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "d/1", some 19⟩, rules := [{ kind := .penalty, who := "person violating subsection (a)", what := "subject to civil penalty up to triple economic loss", refs := [⟨UsLaw.Usc.T18.«s670», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s670», "d/2", some 20⟩], quote := "three times the economic loss attributable" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "d/2", some 20⟩, rules := [{ kind := .penalty, who := "person violating subsection (a)", what := "subject to civil penalty up to $1,000,000", amt := "$1,000,000", refs := [⟨UsLaw.Usc.T18.«s670», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s670», "d/1", some 19⟩], quote := "$1,000,000." }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "e", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "e/1", some 22⟩, rules := [{ kind := .definition, who := "pre-retail medical product", what := "medical product not yet available for retail purchase by consumer", quote := "“pre-retail medical product” means a medical product" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "e/2", some 23⟩, rules := [{ kind := .definition, who := "medical product", what := "drug, biological product, device, medical food, or infant formula", quote := "“medical product” means a drug, biological product" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "e/3", some 24⟩, rules := [{ kind := .definition, who := "device, drug, infant formula, labeling", what := "meanings given in section 201 of FD&C Act", quote := "meanings given those terms in section 201" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "e/4", some 25⟩, rules := [{ kind := .definition, who := "biological product", what := "meaning given in section 351 of PHS Act", quote := "meaning given the term in section 351" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "e/5", some 26⟩, rules := [{ kind := .definition, who := "medical food", what := "meaning given in section 5(b) of Orphan Drug Act", quote := "meaning given the term in section 5(b)" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s670», "e/6", some 27⟩, rules := [{ kind := .definition, who := "supply chain", what := "includes manufacturer, wholesaler, repacker, distributor, broker, hospital, pharmacy, etc.", quote := "“supply chain” includes manufacturer, wholesaler, repacker" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s7 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s7»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s7», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s7», "1", some 0⟩, rules := [{ kind := .definition, who := "special maritime and territorial jurisdiction of the United States", what := "high seas, admiralty waters, and US vessels outside State jurisdiction", scope := "title 18", quote := "The high seas, any other waters" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s7», "2", some 1⟩, rules := [{ kind := .definition, who := "special maritime and territorial jurisdiction of the United States", what := "registered US vessel on Great Lakes waters or Saint Lawrence River", scope := "title 18", quote := "Any vessel registered, licensed, or enrolled" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s7», "3", some 2⟩, rules := [{ kind := .definition, who := "special maritime and territorial jurisdiction of the United States", what := "federal lands reserved, acquired, or purchased with State legislative consent", scope := "title 18", quote := "Any lands reserved or acquired for" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s7», "4", some 3⟩, rules := [{ kind := .definition, who := "special maritime and territorial jurisdiction of the United States", what := "island, rock, or key containing guano considered appertaining to US", scope := "title 18", quote := "Any island, rock, or key" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s7», "5", some 4⟩, rules := [{ kind := .definition, who := "special maritime and territorial jurisdiction of the United States", what := "US aircraft in flight over high seas or waters outside State", scope := "title 18", quote := "Any aircraft belonging in whole or" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s7», "6", some 5⟩, rules := [{ kind := .definition, who := "special maritime and territorial jurisdiction of the United States", what := "US registry space vehicle while in flight", scope := "title 18", quote := "Any vehicle used or designed for" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s7», "7", some 6⟩, rules := [{ kind := .definition, who := "special maritime and territorial jurisdiction of the United States", what := "place outside national jurisdiction for offense involving US national", scope := "title 18", quote := "Any place outside the jurisdiction of" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s7», "8", some 7⟩, rules := [{ kind := .definition, who := "special maritime and territorial jurisdiction of the United States", what := "foreign vessel during US voyage for offense involving US national", scope := "title 18", quote := "any foreign vessel during a voyage" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s7», "9", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s7», "9/A", some 9⟩, rules := [{ kind := .definition, who := "special maritime and territorial jurisdiction of the United States", what := "premises of US missions or entities in foreign States", scope := "title 18", quote := "premises of United States diplomatic, consular" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s7», "9/B", some 10⟩, rules := [{ kind := .definition, who := "special maritime and territorial jurisdiction of the United States", what := "residences in foreign States used by US personnel or missions", scope := "title 18", quote := "residences in foreign States and the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s700 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s700»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s700», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "fined under title 18 or imprisoned not over one year", quote := "Whoever knowingly mutilates, defaces, physically defiles" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s700», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "person", what := "disposal of worn or soiled flag not prohibited", refs := [⟨UsLaw.Usc.T18.«s700», "a/1", some 1⟩], quote := "disposal of a flag when it has" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s700», "b", some 3⟩, rules := [{ kind := .definition, who := "flag of the United States", what := "flag of US or part made of any substance commonly displayed", quote := "“flag of the United States” means any" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s700», "c", some 4⟩, rules := [{ kind := .effect, who := "section 700", what := "does not deprive States or territories of criminal jurisdiction", quote := "deprive any State, territory, possession, or" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s700», "d/1", some 6⟩, rules := [{ kind := .right, who := "party", what := "direct appeal to Supreme Court on constitutionality of subsection (a)", refs := [⟨UsLaw.Usc.T18.«s700», "a", some 0⟩], quote := "appeal may be taken directly to the" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s700», "d/2", some 7⟩, rules := [{ kind := .duty, who := "Supreme Court", what := "accept jurisdiction, advance on docket, and expedite appeal", cond := ["Court has not previously ruled on question"], refs := [⟨UsLaw.Usc.T18.«s700», "d/1", some 6⟩], quote := "Supreme Court shall, if it has not" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7] }
-
-noncomputable def c_s701 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s701»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s701», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined under title 18 or imprisoned not over six months", exc := ["authorized under regulations made pursuant to law"], quote := "manufactures, sells, or possesses any badge" }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s1700», "", none⟩, rules := [{ kind := .penalty, who := "person taking charge of mail", what := "fined under this title, imprisoned up to 1 year, or both", cond := ["voluntarily quits or deserts mail before delivery"], quote := "fined under this title or imprisoned not" }] }],
     worded := [none] }
 
-noncomputable def c_s702 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s702»,
+noncomputable def c_s1701 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1701»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s702», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined under title 18 or imprisoned not over six months", exc := ["authorized"], scope := "US or Canal Zone", quote := "wears the uniform or a distinctive part" }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s1701», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined under this title, imprisoned up to 6 months, or both", cond := ["knowingly and willfully obstructs or retards mail passage"], quote := "fined under this title or imprisoned not" }] }],
     worded := [none] }
 
-noncomputable def c_s703 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s703»,
+noncomputable def c_s1702 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1702»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s703», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined under title 18 or imprisoned not over six months", scope := "US jurisdiction", quote := "with intent to deceive or mislead, wears" }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s1702», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined under this title, imprisoned up to 5 years, or both", cond := ["obstructs correspondence or opens, secretes, destroys taking from depository"], quote := "fined under this title or imprisoned not" }] }],
     worded := [none] }
 
-noncomputable def c_s704 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s704»,
+noncomputable def c_s1703 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1703»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s704», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fined under title 18 or imprisoned not over six months", exc := ["authorized under regulations made pursuant to law"], quote := "knowingly purchases, attempts to purchase, solicits" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s704», "b", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "fined under title 18 or imprisoned not over one year", refs := [⟨UsLaw.Usc.T18.«s704», "c/2", some 4⟩, ⟨UsLaw.Usc.T18.«s704», "d", some 8⟩], quote := "fraudulently holds oneself out to be a" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s704», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s704», "c/1", some 3⟩, rules := [{ kind := .penalty, who := "offender", what := "fined under title 18, imprisoned not over 1 year, or both", cond := ["medal involved in subsection (a) is Medal of Honor"], refs := [⟨UsLaw.Usc.T18.«s704», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s704», "c/2", some 4⟩], quote := "offender shall be fined under this title, imprisoned not more than 1 year" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s704», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s704», "c/2/A", some 5⟩, rules := [{ kind := .definition, who := "Congressional Medal of Honor", what := "medal of honor awarded under specified title 10 or 14 provisions", quote := "medal of honor awarded under section 7271" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s704», "c/2/B", some 6⟩, rules := [{ kind := .definition, who := "Congressional Medal of Honor", what := "duplicate medal of honor issued under specified title 10 or 14 provisions", quote := "duplicate medal of honor issued under section" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s704», "c/2/C", some 7⟩, rules := [{ kind := .definition, who := "Congressional Medal of Honor", what := "replacement medal of honor provided under specified title 10 or 14 provisions", quote := "replacement of a medal of honor provided" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s704», "d", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s704», "d/1", some 9⟩, rules := [{ kind := .penalty, who := "offender", what := "fined under title 18, imprisoned not over 1 year, or both", cond := ["medal involved in subsection (a) is specified medal or badge"], refs := [⟨UsLaw.Usc.T18.«s704», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s704», "d/2", some 10⟩], quote := "offender shall be fined under this title, imprisoned not more than 1" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s704», "d/2", some 10⟩, rules := [{ kind := .definition, who := "combat badge", what := "Combat Infantryman’s, Combat Action, Combat Medical Badge, Ribbon, or Medal", quote := "“combat badge” means a Combat Infantryman’s" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s705 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s705»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s705», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined under title 18 or imprisoned not over six months", exc := ["authorized under rules and regulations prescribed by organization"], quote := "manufactures, reproduces, sells or purchases for" }] }],
-    worded := [none] }
-
-noncomputable def c_s706 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s706»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s706», "", none⟩, rules := [{ kind := .penalty, who := "person or entity", what := "fined under title 18 or imprisoned not over six months", exc := ["use was lawful on date of enactment of title"], quote := "wears or displays the sign of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s706a : Coverage :=
-  { sec := UsLaw.Usc.T18.«s706a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s706a», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fined under title 18 or imprisoned not over 6 months", quote := "wears or displays the sign of the" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s706a», "b", some 1⟩, rules := [{ kind := .penalty, who := "person or entity", what := "fined under title 18 or imprisoned not over 6 months", exc := ["permitted under subsection (c) or (d)"], refs := [⟨UsLaw.Usc.T18.«s706a», "c", some 2⟩, ⟨UsLaw.Usc.T18.«s706a», "d", some 7⟩], quote := "uses the emblem of the Red Crescent" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s706a», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s706a», "c/1", some 3⟩, rules := [{ kind := .permission, who := "member national societies and employees", what := "use Red Crescent or Third Protocol emblems and designations", refs := [⟨UsLaw.Usc.T18.«s706a», "b", some 1⟩], quote := "Authorized national societies that are members of" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s706a», "c/2", some 4⟩, rules := [{ kind := .permission, who := "International Committee of the Red Cross", what := "use Red Crescent or Third Protocol emblems and designations", refs := [⟨UsLaw.Usc.T18.«s706a», "b", some 1⟩], quote := "International Committee of the Red Cross and" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s706a», "c/3", some 5⟩, rules := [{ kind := .permission, who := "International Federation of Red Cross and Red Crescent Societies", what := "use Red Crescent or Third Protocol emblems and designations", refs := [⟨UsLaw.Usc.T18.«s706a», "b", some 1⟩], quote := "International Federation of Red Cross and Red" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s706a», "c/4", some 6⟩, rules := [{ kind := .permission, who := "sanitary and hospital authorities of armed forces", what := "use Red Crescent or Third Protocol emblems and designations", refs := [⟨UsLaw.Usc.T18.«s706a», "b", some 1⟩], quote := "sanitary and hospital authorities of the armed" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s706a», "d", some 7⟩, rules := [{ kind := .exemption, who := "person or entity", what := "section does not ban uses lawful on or before December 8, 2005", when := "use would not appear to confer Geneva protections", refs := [⟨UsLaw.Usc.T18.«s706a», "b", some 1⟩], quote := "lawful on or before December 8, 2005" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s706a», "e", some 8⟩, rules := [{ kind := .power, who := "Attorney General", what := "bring civil suit to enjoin violation of section 706 or 706a", refs := [⟨UsLaw.Usc.T18.«s706», "", none⟩], quote := "enjoined at the civil suit of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s709 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s709»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s709», "", none⟩, rules := [{ kind := .penalty, who := "person or business entity", what := "fine under title 18, and individuals up to 1 year imprisonment", exc := ["lawful on date of enactment or permitted by laws"], quote := "Shall be punished as follows: a corporation" },
-        { kind := .power, who := "United States Attorney", what := "bring suit to enjoin violation upon agency complaint", quote := "enjoined at the suit of the United" }] }],
-    worded := [none] }
-
-noncomputable def c_s710 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s710»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s710», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 6 months", exc := ["authorized under regulation made pursuant to law"], quote := "fined under this title or imprisoned for not" }] }],
-    worded := [none] }
-
-noncomputable def c_s712 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s712»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s712», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 1 year", quote := "fined under this title or imprisoned not more" }] }],
-    worded := [none] }
-
-noncomputable def c_s713 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s713»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s713», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 6 months", quote := "fined under this title or imprisoned not more" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s713», "b", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 6 months", exc := ["authorized under regulations promulgated by President", "manufacture or sale for official US use"], quote := "fined under this title or imprisoned not more" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s713», "c", some 2⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 6 months", exc := ["directed by Senate or Secretary", "manufacture or sale for official US use"], quote := "fined under this title or imprisoned not more" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s713», "d", some 3⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 6 months", exc := ["directed by House or Clerk", "manufacture or sale for official US use"], quote := "fined under this title or imprisoned not more" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s713», "e", some 4⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 6 months", exc := ["directed by Congress or joint officers", "manufacture or sale for official US use"], quote := "fined under this title or imprisoned not more" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s713», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s713», "f/1", some 6⟩, rules := [{ kind := .power, who := "Attorney General", what := "enjoin violation at suit upon complaint by authorized representative", refs := [⟨UsLaw.Usc.T18.«s713», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s713», "b", some 1⟩], quote := "enjoined at the suit of the Attorney" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s713», "f/2", some 7⟩, rules := [{ kind := .power, who := "Attorney General", what := "enjoin violation at suit upon complaint by Secretary of Senate", refs := [⟨UsLaw.Usc.T18.«s713», "c", some 2⟩], quote := "enjoined at the suit of the Attorney" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s713», "f/3", some 8⟩, rules := [{ kind := .power, who := "Attorney General", what := "enjoin violation at suit upon complaint by Clerk of House", refs := [⟨UsLaw.Usc.T18.«s713», "d", some 3⟩], quote := "enjoined at the suit of the Attorney" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s713», "f/4", some 9⟩, rules := [{ kind := .power, who := "Attorney General", what := "enjoin violation at suit upon complaint by Secretary and Clerk jointly", refs := [⟨UsLaw.Usc.T18.«s713», "e", some 4⟩], quote := "enjoined at the suit of the Attorney" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s716 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s716»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s716», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 6 months", quote := "shall be fined under this title or" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 6 months", quote := "shall be fined under this title or" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "a/3", some 3⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 6 months", refs := [⟨UsLaw.Usc.T18.«s716», "a/2", some 2⟩], quote := "shall be fined under this title or" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "a/4", some 4⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 6 months", quote := "shall be fined under this title or" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "b", some 5⟩, rules := [{ kind := .exemption, who := "defendant", what := "defense if insignia genuine, not deceptive, or exclusively for listed use", refs := [⟨UsLaw.Usc.T18.«s716», "b/1", some 6⟩, ⟨UsLaw.Usc.T18.«s716», "b/2", some 7⟩, ⟨UsLaw.Usc.T18.«s716», "b/3", some 8⟩, ⟨UsLaw.Usc.T18.«s716», "b/4", some 9⟩], quote := "It is a defense to a prosecution" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "b/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "c/1", some 11⟩, rules := [{ kind := .definition, who := "genuine police badge", what := "official badge identifying individual as law enforcement officer with police powers", quote := "the term “genuine police badge” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "c/2", some 12⟩, rules := [{ kind := .definition, who := "counterfeit police badge", what := "item resembling police badge so as to deceive ordinary individual", quote := "the term “counterfeit police badge” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "c/3", some 13⟩, rules := [{ kind := .definition, who := "official insignia or uniform", what := "distinctive clothing or insignia indicating public employee authority", quote := "the term “official insignia or uniform” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "c/4", some 14⟩, rules := [{ kind := .definition, who := "public employee", what := "officer or employee of Federal, State, or local government", quote := "the term “public employee” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "c/5", some 15⟩, rules := [{ kind := .definition, who := "uniform", what := "distinctive clothing worn performing official duties identifying public agency employee", quote := "the term “uniform” means distinctive clothing" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "d", some 16⟩, rules := [{ kind := .exemption, who := "defendant", what := "defense if not deceptive, or counterfeit for drama or law enforcement", refs := [⟨UsLaw.Usc.T18.«s716», "d/1", some 17⟩, ⟨UsLaw.Usc.T18.«s716», "d/2", some 18⟩], quote := "It is a defense to a prosecution" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "d/1", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s716», "d/2", some 18⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s751 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s751»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s751», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 5 years, or 1 year", quote := "fined under this title or imprisoned not" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s751», "b", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 1 year", quote := "fined under this title or imprisoned not" }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s1703», "a", some 0⟩, rules := [{ kind := .penalty, who := "Postal Service officer or employee", what := "fined under this title, imprisoned up to 5 years, or both", cond := ["unlawfully secretes, destroys, detains, delays, or opens mail"], quote := "fined under this title or imprisoned not" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1703», "b", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "fined under this title, imprisoned up to 1 year, or both", cond := ["improperly detains, destroys, or unauthorizedly opens newspapers"], quote := "fined under this title or imprisoned not" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s752 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s752»,
+noncomputable def c_s1704 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1704»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s752», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 5 years, or 1 year", quote := "fined under this title or imprisoned not" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s752», "b", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 1 year", quote := "fined under this title or imprisoned not" }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s1704», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined under this title, imprisoned up to 10 years, or both", cond := ["steals, counterfeits, unlawfully possesses, or improperly delivers mail keys/locks"], quote := "Shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1705 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1705»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1705», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined under this title, imprisoned up to 3 years, or both", cond := ["willfully or maliciously injures letter box or mail therein"], quote := "fined under this title or imprisoned not" }] }],
+    worded := [none] }
+
+noncomputable def c_s1706 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1706»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1706», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined under this title, imprisoned up to 3 years, or both", cond := ["injures mail bag or lock with intent to rob"], quote := "fined under this title or imprisoned not" }] }],
+    worded := [none] }
+
+noncomputable def c_s1707 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1707»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1707», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined under this title, imprisoned up to 3 years, or both", cond := ["steals, embezzles, misapplies, or detriments Postal Service property"], exc := ["value does not exceed $1,000"], quote := "fined under this title or imprisoned not" },
+        { kind := .penalty, who := "person", what := "fined under this title, imprisoned up to 1 year, or both", cond := ["Postal Service property offense involves value not exceeding $1,000"], amt := "$1,000", quote := "imprisoned not more than one year, or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1708 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1708»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1708», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined under this title, imprisoned up to 5 years, or both", cond := ["steals, embezzles, or knowingly receives stolen mail matter"], quote := "Shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1709 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1709»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1709», "", none⟩, rules := [{ kind := .penalty, who := "Postal Service officer or employee", what := "fined under this title, imprisoned up to 5 years, or both", cond := ["embezzles, steals, or removes contents of mail"], quote := "fined under this title or imprisoned not" }] }],
+    worded := [none] }
+
+noncomputable def c_s1710 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1710»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1710», "", none⟩, rules := [{ kind := .penalty, who := "Postal Service officer or employee", what := "fined under this title, imprisoned up to 1 year, or both", cond := ["takes or steals newspaper or package from custody"], quote := "fined under this title or imprisoned not" }] }],
+    worded := [none] }
+
+noncomputable def c_s1711 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1711»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1711», "", none⟩, rules := [{ kind := .penalty, who := "Postal Service officer or employee", what := "fined greater of title amount or embezzled value, imprisoned to 10y", cond := ["misappropriates postal funds or property"], exc := ["value does not exceed $1,000"], quote := "shall be fined under this title or" },
+        { kind := .penalty, who := "Postal Service officer or employee", what := "fined under this title, imprisoned up to 1 year, or both", cond := ["postal funds misappropriated do not exceed $1,000"], amt := "$1,000", quote := "imprisoned not more than one year, or" },
+        { kind := .exemption, who := "Postal Service officer or employee", what := "may deposit funds in designated bank or negotiate drafts", cond := ["directed by Postal Service to remit surplus funds"], quote := "This section shall not prohibit any Postal" }] }],
+    worded := [none] }
+
+noncomputable def c_s1712 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1712»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1712», "", none⟩, rules := [{ kind := .penalty, who := "Postal Service officer or employee", what := "fined under this title, imprisoned up to 2 years, or both", cond := ["falsifies postal returns or induces improper local mailings"], quote := "Shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1713 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1713»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1713», "", none⟩, rules := [{ kind := .penalty, who := "Postal Service officer or employee", what := "fined under this title", cond := ["issues money order without receiving payment"], quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1715 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1715»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1715», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "must not deposit in mail concealable firearms", quote := "Pistols, revolvers, and other firearms capable" },
+        { kind := .power, who := "Postal Service", what := "prescribe regulations for conveying concealable firearms to authorized officers", quote := "under such regulations as the Postal Service" },
+        { kind := .permission, who := "person", what := "may convey concealable firearms in mails between manufacturers and dealers", quote := "Such articles also may be conveyed in" },
+        { kind := .penalty, who := "person", what := "fined under this title, imprisoned up to 2 years, or both", cond := ["knowingly deposits or delivers nonmailable concealable firearm"], quote := "shall be fined under this title or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1716 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1716»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not convey or deliver nonmailable injurious articles", quote := "are nonmailable matter and shall not" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "b", some 1⟩, rules := [{ kind := .power, who := "Postal Service", what := "permit transmission of non-outwardly dangerous articles", quote := "The Postal Service may permit the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "c", some 2⟩, rules := [{ kind := .duty, who := "Postal Service", what := "permit transmission of research live scorpions", quote := "authorized and directed to permit the transmission" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "d", some 3⟩, rules := [{ kind := .power, who := "Postal Service", what := "limit transmission of poisonous drugs and medicines", quote := "The transmission in the mails of poisonous" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "e", some 4⟩, rules := [{ kind := .power, who := "Postal Service", what := "limit transmission of poisons for scientific use", quote := "may be limited by the Postal Service" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "f", some 5⟩, rules := [{ kind := .prohibition, who := "any person", what := "not deposit or carry intoxicating liquors in mails", quote := "are nonmailable and shall not be" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "g", some 6⟩, rules := [{ kind := .power, who := "Postal Service", what := "require written explanation before conveying automatic knives", quote := "Postal Service may require, as a condition" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "g/1", some 7⟩, rules := [{ kind := .permission, who := "Postal Service", what := "convey automatic knives to federal procurement officers", refs := [⟨UsLaw.Usc.T18.«s1716», "g", some 6⟩], quote := "to civilian or Armed Forces supply" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "g/2", some 8⟩, rules := [{ kind := .permission, who := "Postal Service", what := "convey automatic knives to National Guard procurement officers", refs := [⟨UsLaw.Usc.T18.«s1716», "g", some 6⟩], quote := "to supply or procurement officers of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "g/3", some 9⟩, rules := [{ kind := .permission, who := "Postal Service", what := "convey automatic knives to State or Territory officers", refs := [⟨UsLaw.Usc.T18.«s1716», "g", some 6⟩], quote := "to supply or procurement officers or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "g/4", some 10⟩, rules := [{ kind := .permission, who := "Postal Service", what := "convey automatic knives to manufacturers or dealers", refs := [⟨UsLaw.Usc.T18.«s1716», "g", some 6⟩, ⟨UsLaw.Usc.T18.«s1716», "g/1", some 7⟩, ⟨UsLaw.Usc.T18.«s1716», "g/2", some 8⟩, ⟨UsLaw.Usc.T18.«s1716», "g/3", some 9⟩], quote := "to manufacturers of such knives or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "h", some 11⟩, rules := [{ kind := .effect, who := "advertising matter", what := "deemed nonmailable if soliciting nonmailable matter", exc := ["contains conforming packaging instructions"], quote := "Any advertising, promotional, or sales matter" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "i/1", some 13⟩, rules := [{ kind := .effect, who := "ballistic knife", what := "subject to subsection (g) restrictions and penalties", refs := [⟨UsLaw.Usc.T18.«s1716», "g", some 6⟩], quote := "Any ballistic knife shall be subject" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "i/2", some 14⟩, rules := [{ kind := .definition, who := "ballistic knife", what := "knife with detachable blade propelled by spring mechanism", quote := "the term “ballistic knife” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "j/1", some 16⟩, rules := [{ kind := .penalty, who := "any person", what := "fine under title or imprisonment up to 1 year", cond := ["knowingly mails nonmailable matter"], exc := ["in accordance with Postal Service regulations"], refs := [⟨UsLaw.Usc.T18.«s1716», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1716», "f", some 5⟩, ⟨UsLaw.Usc.T18.«s1716», "g", some 6⟩, ⟨UsLaw.Usc.T18.«s1716», "h", some 11⟩, ⟨UsLaw.Usc.T18.«s1716», "i/1", some 13⟩], quote := "shall be fined under this title" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "j/2", some 17⟩, rules := [{ kind := .penalty, who := "any person", what := "fine under title or imprisonment up to 20 years", cond := ["knowingly mails nonmailable matter with intent to kill"], refs := [⟨UsLaw.Usc.T18.«s1716», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1716», "f", some 5⟩, ⟨UsLaw.Usc.T18.«s1716», "g", some 6⟩, ⟨UsLaw.Usc.T18.«s1716», "h", some 11⟩, ⟨UsLaw.Usc.T18.«s1716», "i/1", some 13⟩], quote := "shall be fined under this title" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "j/3", some 18⟩, rules := [{ kind := .penalty, who := "any person", what := "death penalty or imprisonment for life", cond := ["prohibited crime results in death"], quote := "subject also to the death penalty" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716», "k", some 19⟩, rules := [{ kind := .definition, who := "State", what := "includes State, DC, and any US territory", quote := "the term “State” includes a State" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s1716A : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1716A»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1716A», "a", some 0⟩, rules := [{ kind := .penalty, who := "any person", what := "fine under title or imprisonment up to 1 year", cond := ["knowingly mails matter declared nonmailable by ref"], quote := "shall be fined under this title" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716A», "b", some 1⟩, rules := [{ kind := .penalty, who := "any person", what := "fine under title or imprisonment up to 1 year", cond := ["knowingly sends nonmailable locksmithing devices"], quote := "shall be fined under this title" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s753 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s753»,
+noncomputable def c_s1716B : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1716B»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s753», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 25 years", quote := "fined under this title or imprisoned not" }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s1716B», "", none⟩, rules := [{ kind := .penalty, who := "any person", what := "fine under title or imprisonment up to 1 year", cond := ["knowingly mails nonmailable plants"], exc := ["in accordance with Postal Service regulations"], quote := "shall be fined under this title" }] }],
     worded := [none] }
 
-noncomputable def c_s8 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s8»,
+noncomputable def c_s1716C : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1716C»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s8», "", none⟩, rules := [{ kind := .definition, who := "obligation or other security of the United States", what := "bonds, currency, notes, certificates, coupons, checks, stamps, and value representatives", quote := "includes all bonds, certificates of indebtedness" }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s1716C», "", none⟩, rules := [{ kind := .penalty, who := "any person", what := "fine under title or imprisonment up to 1 year", cond := ["forges or counterfeits agricultural certifications"], quote := "shall be fined under this title" }] }],
     worded := [none] }
 
-noncomputable def c_s81 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s81»,
+noncomputable def c_s1716D : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1716D»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s81», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not willfully burn building, vessel, or property, or conspire or attempt", scope := "special maritime and territorial jurisdiction", quote := "willfully and maliciously sets fire to" }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s1716D», "", none⟩, rules := [{ kind := .penalty, who := "any person", what := "fine under title or imprisonment up to 1 year", cond := ["knowingly mails nonmailable injurious animals or plants"], quote := "shall be fined under this title" }] }],
     worded := [none] }
 
-noncomputable def c_s9 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s9»,
+noncomputable def c_s1716E : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1716E»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s9», "", none⟩, rules := [{ kind := .definition, who := "vessel of the United States", what := "vessel owned in whole or part by US, citizens, or corporations", scope := "title 18", quote := "means a vessel belonging in whole" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not deposit or carry cigarettes or smokeless tobacco in mails", quote := "shall not be deposited in or" },
+        { kind := .prohibition, who := "United States Postal Service", what := "not accept or transmit package believed containing nonmailable tobacco", quote := "shall not accept for delivery or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "a/2/A", some 3⟩, rules := [{ kind := .definition, who := "reasonable cause", what := "includes statement on website or advertisement offering nonmailable mailing", refs := [⟨UsLaw.Usc.T18.«s1716E», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "a/2/B", some 4⟩, rules := [{ kind := .definition, who := "reasonable cause", what := "includes fact that person is on Jenkins Act list", refs := [⟨UsLaw.Usc.T18.«s1716E», "a", some 0⟩], quote := "the fact that the person is" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/1", some 6⟩, rules := [{ kind := .exemption, who := "cigars", what := "exempt from subsection (a)", scope := "subsection (a)", refs := [⟨UsLaw.Usc.T18.«s1716E», "a", some 0⟩], quote := "Subsection (a) shall not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/2", some 7⟩, rules := [{ kind := .exemption, who := "mailings within Alaska or Hawaii", what := "exempt from subsection (a)", scope := "subsection (a)", refs := [⟨UsLaw.Usc.T18.«s1716E», "a", some 0⟩], quote := "Subsection (a) shall not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/3/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/3/A/i", some 10⟩, rules := [{ kind := .exemption, who := "business mailings", what := "exempt from subsection (a)", cond := ["between licensed operating tobacco businesses", "for business purposes"], scope := "subsection (a)", refs := [⟨UsLaw.Usc.T18.«s1716E», "a", some 0⟩], quote := "Subsection (a) shall not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/3/A/ii", some 11⟩, rules := [{ kind := .exemption, who := "regulatory mailings", what := "exempt from subsection (a)", cond := ["between qualifying business and government agency", "for regulatory purposes"], scope := "subsection (a)", refs := [⟨UsLaw.Usc.T18.«s1716E», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1716E», "b/3/A/i", some 10⟩], quote := "for regulatory purposes between any business" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/3/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/3/B/i", some 13⟩, rules := [{ kind := .duty, who := "Postmaster General", what := "issue final rule establishing standards for business mailings", when := "not later than 180 days after enactment", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/3/A", some 9⟩], quote := "Postmaster General shall issue a final" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/3/B/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/3/B/ii/I", some 15⟩, rules := [{ kind := .duty, who := "final rule", what := "require USPS to verify sender is permitted business or agency", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/3/B/i", some 13⟩], quote := "verify that any person submitting an" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/3/B/ii/II", some 16⟩, rules := [{ kind := .duty, who := "final rule", what := "require USPS to ensure recipient is lawful business or agency", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/3/B/i", some 13⟩], quote := "ensure that any recipient of an" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/3/B/ii/III", some 17⟩, rules := [{ kind := .duty, who := "final rule", what := "require tracking and delivery confirmation systems for mailings", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/3/B/i", some 13⟩, ⟨UsLaw.Usc.T18.«s1716E», "b/3/A", some 9⟩], quote := "provide for the tracking and confirmation" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/3/B/ii/IV", some 18⟩, rules := [{ kind := .duty, who := "final rule", what := "require sender and recipient identities clearly set forth on package", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/3/B/i", some 13⟩], quote := "clearly set forth on the package" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/3/B/ii/V", some 19⟩, rules := [{ kind := .duty, who := "final rule", what := "require USPS maintain sender and recipient information for 3 years", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/3/B/i", some 13⟩, ⟨UsLaw.Usc.T18.«s1716E», "b/3/B/ii/IV", some 18⟩], quote := "maintain identifying information described in subclause" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/3/B/ii/VI", some 20⟩, rules := [{ kind := .duty, who := "final rule", what := "require marking showing permitted business or agency delivery only", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/3/B/i", some 13⟩, ⟨UsLaw.Usc.T18.«s1716E», "b/3/A", some 9⟩], quote := "marked with a United States Postal" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/3/B/ii/VII", some 21⟩, rules := [{ kind := .duty, who := "final rule", what := "require delivery only to verified adult employee signing for mailing", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/3/B/i", some 13⟩, ⟨UsLaw.Usc.T18.«s1716E», "b/3/A", some 9⟩], quote := "delivered only to a verified employee" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/3/C", some 22⟩, rules := [{ kind := .definition, who := "minor", what := "individual less than minimum legal tobacco sale or purchase age", scope := "b/3", quote := "the term “minor” means an individual" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/4", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/4/A", some 24⟩, rules := [{ kind := .exemption, who := "individual noncommercial mailings", what := "exempt from subsection (a)", cond := ["mailed by non-minor", "for noncommercial purposes"], scope := "subsection (a)", refs := [⟨UsLaw.Usc.T18.«s1716E», "a", some 0⟩], quote := "Subsection (a) shall not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/4/B", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/4/B/i", some 26⟩, rules := [{ kind := .duty, who := "Postmaster General", what := "issue final rule establishing standards for individual noncommercial mailings", when := "not later than 180 days after enactment", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/4/A", some 24⟩], quote := "Postmaster General shall issue a final" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/4/B/ii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/4/B/ii/I", some 28⟩, rules := [{ kind := .duty, who := "final rule", what := "require USPS verify sender matches return label and is non-minor", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/4/B/i", some 26⟩], quote := "verify that any person submitting an" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/4/B/ii/II", some 29⟩, rules := [{ kind := .duty, who := "final rule", what := "require sender affirm recipient is not a minor", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/4/B/i", some 26⟩], quote := "require the person submitting the otherwise" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/4/B/ii/III", some 30⟩, rules := [{ kind := .duty, who := "final rule", what := "require package weigh not more than 10 ounces", amt := "<= 10 ounces", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/4/B/i", some 26⟩], quote := "weigh not more than 10 ounces" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/4/B/ii/IV", some 31⟩, rules := [{ kind := .duty, who := "final rule", what := "require tracking and confirmation of delivery systems", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/4/B/i", some 26⟩, ⟨UsLaw.Usc.T18.«s1716E», "b/4/A", some 24⟩], quote := "provide for the tracking and confirmation" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/4/B/ii/V", some 32⟩, rules := [{ kind := .duty, who := "final rule", what := "require no delivery to unverified minor", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/4/B/i", some 26⟩, ⟨UsLaw.Usc.T18.«s1716E», "b/4/A", some 24⟩], quote := "shall not be delivered or placed" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/4/B/ii/VI", some 33⟩, rules := [{ kind := .duty, who := "final rule", what := "require delivery only to verified adult recipient or APO/FPO", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/4/B/i", some 26⟩, ⟨UsLaw.Usc.T18.«s1716E», "b/4/A", some 24⟩], quote := "deliver the package only to a" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/4/B/ii/VII", some 34⟩, rules := [{ kind := .duty, who := "final rule", what := "require no person initiate more than 10 mailings per 30 days", amt := "<= 10 mailings per 30 days", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/4/B/i", some 26⟩, ⟨UsLaw.Usc.T18.«s1716E», "b/4/A", some 24⟩], quote := "no person may initiate more than" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/4/C", some 35⟩, rules := [{ kind := .definition, who := "minor", what := "individual less than minimum legal tobacco sale or purchase age", scope := "b/4", quote := "the term “minor” means an individual" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/A", some 37⟩, rules := [{ kind := .exemption, who := "cigarette manufacturer or agent", what := "may mail cigarettes to verified adult smoker for consumer testing", exc := ["conditions under clauses (i) through (v) not met"], scope := "subsection (a)", refs := [⟨UsLaw.Usc.T18.«s1716E», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1716E», "b/5/B", some 46⟩], quote := "shall not preclude a legally operating" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/A/i", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/A/ii", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/A/iii", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/A/iv", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/A/v/I", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/A/v/II", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/A/v/III", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/B", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/B/i", some 47⟩, rules := [{ kind := .prohibition, who := "manufacturer or agent", what := "not mail to individuals in States prohibiting delivery or shipment", scope := "b/5/A", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/5/A", some 37⟩], quote := "permit a mailing of cigarettes to" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/B/ii", some 48⟩, rules := [{ kind := .prohibition, who := "manufacturer or agent", what := "not mail over 1 percent of prior calendar year sales", amt := "<= 1 percent of sales", scope := "b/5/A", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/5/A", some 37⟩], quote := "mail cigarettes in any calendar year" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/C", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/C/i", some 50⟩, rules := [{ kind := .duty, who := "Postmaster General", what := "issue final rule establishing standards for consumer testing mailings", when := "not later than 180 days after enactment", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/5/A", some 37⟩], quote := "Postmaster General shall issue a final" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/C/ii", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/C/ii/I", some 52⟩, rules := [{ kind := .duty, who := "final rule", what := "require USPS verify sender is permitted manufacturer or authorized agent", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/5/C/i", some 50⟩], quote := "verify that any person submitting a" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/C/ii/II", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/C/ii/II/aa", some 54⟩, rules := [{ kind := .duty, who := "final rule", what := "require manufacturer affirm recipient verified as adult established smoker", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/5/C/i", some 50⟩], quote := "recipient is an adult established smoker" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/C/ii/II/bb", some 55⟩, rules := [{ kind := .duty, who := "final rule", what := "require manufacturer affirm recipient has not paid for cigarettes", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/5/C/i", some 50⟩], quote := "recipient has not made any payment" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/C/ii/II/cc", some 56⟩, rules := [{ kind := .duty, who := "final rule", what := "require manufacturer affirm recipient signed effective written consent statement", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/5/C/i", some 50⟩], quote := "recipient has signed a written statement" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/C/ii/II/dd", some 57⟩, rules := [{ kind := .duty, who := "final rule", what := "require manufacturer affirm quarterly withdrawal opportunity offered", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/5/C/i", some 50⟩], quote := "offered the opportunity for the recipient" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/C/ii/III", some 58⟩, rules := [{ kind := .duty, who := "final rule", what := "require affirmation that package contains <= 12 packs and taxes paid", amt := "<= 12 packs (240 cigarettes)", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/5/C/i", some 50⟩], quote := "affirm that any package mailed under" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/C/ii/IV", some 59⟩, rules := [{ kind := .duty, who := "final rule", what := "require tracking and confirmation of delivery systems", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/5/C/i", some 50⟩, ⟨UsLaw.Usc.T18.«s1716E», "b/5/A", some 37⟩], quote := "provide for the tracking and confirmation" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/C/ii/V", some 60⟩, rules := [{ kind := .duty, who := "final rule", what := "require USPS maintain records for 3 years and provide to enforcers", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/5/C/i", some 50⟩, ⟨UsLaw.Usc.T18.«s1716E», "b/5/A", some 37⟩], quote := "maintain records relating to a mailing" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/C/ii/VI", some 61⟩, rules := [{ kind := .duty, who := "final rule", what := "require marking indicating delivery only to verified adult recipient", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/5/C/i", some 50⟩, ⟨UsLaw.Usc.T18.«s1716E», "b/5/A", some 37⟩], quote := "marked with a United States Postal" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/C/ii/VII", some 62⟩, rules := [{ kind := .duty, who := "final rule", what := "require USPS deliver only to named recipient after adult verification", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/5/C/i", some 50⟩, ⟨UsLaw.Usc.T18.«s1716E», "b/5/A", some 37⟩], quote := "deliver a mailing described in subparagraph" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/D", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/D/i", some 64⟩, rules := [{ kind := .definition, who := "adult", what := "individual who is not less than 21 years of age", scope := "b/5", quote := "the term “adult” means an individual" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/5/D/ii", some 65⟩, rules := [{ kind := .definition, who := "consumer testing", what := "testing limited to formal evaluation of product quality and benchmarking", scope := "b/5", quote := "the term “consumer testing” means testing" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "b/6", some 66⟩, rules := [{ kind := .permission, who := "Federal Government agency", what := "may mail cigarettes for public health consumer testing under paragraph (5)", refs := [⟨UsLaw.Usc.T18.«s1716E», "b/5", some 36⟩], quote := "may mail cigarettes under the same" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "c", some 67⟩, rules := [{ kind := .effect, who := "nonmailable cigarettes or smokeless tobacco", what := "subject to seizure, forfeiture, and destruction", quote := "subject to seizure and forfeiture, pursuant" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "d", some 68⟩, rules := [{ kind := .penalty, who := "violator", what := "additional civil penalty equal to 10 times retail value including taxes", amt := "10 * retail value", quote := "additional civil penalty in the amount" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "e", some 69⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under this title, imprisonment up to 1 year, or both", amt := "<= 1 year", quote := "fined under this title, imprisoned not" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "f", some 70⟩, rules := [{ kind := .establishment, who := "Treasury", what := "PACT Postal Service Fund", quote := "separate account in the Treasury, to" },
+        { kind := .appropriation, who := "Postmaster General", what := "50 percent of collected penalties available to enforce subsection", amt := "50 percent of penalties", quote := "50 percent of any criminal fines" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "g", some 71⟩, rules := [{ kind := .duty, who := "Postmaster General", what := "cooperate and coordinate enforcement with other Federal, State, local, tribal agencies", quote := "Postmaster General shall cooperate and coordinate" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "h", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "h/1", some 73⟩, rules := [{ kind := .right, who := "State, local government, or Indian tribe", what := "obtain appropriate relief in district court for violation of section", quote := "may in a civil action in" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "h/2", some 74⟩, rules := [{ kind := .other, who := "State, local government, or Indian tribe", what := "sovereign immunity not abrogated, waived, or modified", refs := [⟨UsLaw.Usc.T18.«s1716E», "h/1", some 73⟩], quote := "deemed to abrogate or constitute a" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "h/3", some 75⟩, rules := [{ kind := .power, who := "State, local government, or Indian tribe", what := "refer commercial violation evidence to Attorney General of the United States", quote := "provide evidence of a violation of" },
+        { kind := .duty, who := "Attorney General of the United States", what := "take appropriate actions to enforce this section upon referral", refs := [⟨UsLaw.Usc.T18.«s1716E», "h/3", some 75⟩], quote := "who shall take appropriate actions to" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "h/4", some 76⟩, rules := [{ kind := .other, who := "remedies", what := "remedies under subsection are nonexclusive and do not modify court rights", scope := "h", quote := "remedies available under this subsection are" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "h/5", some 77⟩, rules := [{ kind := .other, who := "State official", what := "subsection does not prohibit proceeding in State court under general statutes", scope := "h", quote := "Nothing in this subsection shall be" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1716E», "i", some 78⟩, rules := [{ kind := .definition, who := "State", what := "has meaning given term in section 1716(k)", quote := "term “State” has the meaning given" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78] }
 
-noncomputable def c_s1001 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1001»,
+noncomputable def c_s1717 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1717»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1001», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 8 years", amt := "up to 8 years", refs := [⟨UsLaw.Usc.T18.«s1001», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1001», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s1001», "a/3", some 3⟩], quote := "shall be fined under this title" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1001», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1001», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1001», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1001», "b", some 4⟩, rules := [{ kind := .exemption, who := "judicial proceeding party or counsel", what := "subsection (a) does not apply to submissions", refs := [⟨UsLaw.Usc.T18.«s1001», "a", some 0⟩], quote := "Subsection (a) does not apply" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1001», "c", some 5⟩, rules := [{ kind := .effect, who := "subsection (a)", what := "applies in legislative branch only to specified matters", refs := [⟨UsLaw.Usc.T18.«s1001», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1001», "c/1", some 6⟩, ⟨UsLaw.Usc.T18.«s1001», "c/2", some 7⟩], quote := "subsection (a) shall apply only to" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1001», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1001», "c/2", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1002 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1002»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1002», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 5 years", amt := "up to 5 years", quote := "shall be fined under this title" }] }],
-    worded := [none] }
-
-noncomputable def c_s1003 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1003»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1003», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 5 years", amt := "up to 5 years", quote := "shall be fined under this title" }] }],
-    worded := [none] }
-
-noncomputable def c_s1004 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1004»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1004», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 5 years", amt := "up to 5 years", quote := "shall be fined under this title" }] }],
-    worded := [none] }
-
-noncomputable def c_s1005 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1005»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1005», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine up to $1,000,000, imprisonment up to 30 years", amt := "$1,000,000, up to 30 years", quote := "Shall be fined not more than" }] }],
-    worded := [none] }
-
-noncomputable def c_s1006 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1006»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1006», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine up to $1,000,000, imprisonment up to 30 years", amt := "$1,000,000, up to 30 years", quote := "shall be fined not more than" }] }],
-    worded := [none] }
-
-noncomputable def c_s1007 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1007»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1007», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine up to $1,000,000, imprisonment up to 30 years", amt := "$1,000,000, up to 30 years", quote := "shall be fined not more than" }] }],
-    worded := [none] }
-
-noncomputable def c_s1010 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1010»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1010», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 2 years", amt := "up to 2 years", quote := "shall be fined under this title" }] }],
-    worded := [none] }
-
-noncomputable def c_s1011 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1011»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1011», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 1 year", amt := "up to 1 year", quote := "Shall be fined under this title" }] }],
-    worded := [none] }
-
-noncomputable def c_s1012 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1012»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1012», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 1 year", amt := "up to 1 year", quote := "Shall be fined under this title" }] }],
-    worded := [none] }
-
-noncomputable def c_s1013 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1013»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1013», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 1 year", amt := "up to 1 year", quote := "shall be fined under this title" }] }],
-    worded := [none] }
-
-noncomputable def c_s1014 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1014»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1014», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine up to $1,000,000, imprisonment up to 30 years", amt := "$1,000,000, up to 30 years", quote := "shall be fined not more than" }] }],
-    worded := [none] }
-
-noncomputable def c_s1015 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1015»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1015», "a", some 0⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not knowingly make false statement under oath", scope := "/us/usc/t18/s1015", refs := [⟨UsLaw.Usc.T18.«s1015», "a", some 0⟩], quote := "knowingly makes any false statement under oath" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1015», "b", some 1⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not knowingly deny naturalization or admission to citizenship", cond := ["naturalized or admitted", "intent to avoid legal duty"], scope := "/us/usc/t18/s1015", refs := [⟨UsLaw.Usc.T18.«s1015», "b", some 1⟩], quote := "denies that he has been naturalized" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1015», "c", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not use or attempt to use citizenship documents", cond := ["knowing procured unlawfully or by fraud"], scope := "/us/usc/t18/s1015", refs := [⟨UsLaw.Usc.T18.«s1015», "c", some 2⟩], quote := "uses or attempts to use any certificate" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1015», "d", some 3⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not knowingly make false certificate concerning appearance or oath", scope := "/us/usc/t18/s1015", refs := [⟨UsLaw.Usc.T18.«s1015», "d", some 3⟩], quote := "knowingly makes any false certificate" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1015», "e", some 4⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not knowingly claim false citizenship to obtain benefit", scope := "/us/usc/t18/s1015", refs := [⟨UsLaw.Usc.T18.«s1015», "e", some 4⟩], quote := "knowingly makes any false statement or claim" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1015», "f", some 5⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not knowingly claim false citizenship to register or vote", exc := ["parent citizen", "resided before 16", "reasonably believed citizen"], scope := "/us/usc/t18/s1015", refs := [⟨UsLaw.Usc.T18.«s1015», "f", some 5⟩], quote := "knowingly makes any false statement or claim" },
-        { kind := .penalty, who := "convicted person", what := "fine under title 18 or imprisonment up to 5 years", refs := [⟨UsLaw.Usc.T18.«s1015», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1015», "b", some 1⟩, ⟨UsLaw.Usc.T18.«s1015», "c", some 2⟩, ⟨UsLaw.Usc.T18.«s1015», "d", some 3⟩, ⟨UsLaw.Usc.T18.«s1015», "e", some 4⟩, ⟨UsLaw.Usc.T18.«s1015», "f", some 5⟩], quote := "Shall be fined under this title or imprisoned" },
-        { kind := .exemption, who := "alien", what := "section 1015(f) does not apply", cond := ["parents citizens", "resided before 16", "reasonable belief"], refs := [⟨UsLaw.Usc.T18.«s1015», "f", some 5⟩], quote := "Subsection (f) does not apply to an alien" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1016 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1016»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1016», "", none⟩, rules := [{ kind := .penalty, who := "officer authorized to administer oaths", what := "fine under title 18 or imprisonment up to 2 years", cond := ["knowingly makes false acknowledgment or certificate"], scope := "/us/usc/t18/s1016", refs := [⟨UsLaw.Usc.T18.«s1016», "", none⟩], quote := "shall be fined under this title or imprisoned" }] }],
-    worded := [none] }
-
-noncomputable def c_s1017 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1017»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1017», "", none⟩, rules := [{ kind := .penalty, who := "person wrongfully sealing or using seals", what := "fine under title 18 or imprisonment up to 5 years", cond := ["fraudulently affixes or uses US department seal"], scope := "/us/usc/t18/s1017", refs := [⟨UsLaw.Usc.T18.«s1017», "", none⟩], quote := "shall be fined under this title or imprisoned" }] }],
-    worded := [none] }
-
-noncomputable def c_s1018 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1018»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1018», "", none⟩, rules := [{ kind := .penalty, who := "public officer", what := "fine under title 18 or imprisonment up to 1 year", cond := ["knowingly delivers false certificate as true"], exc := ["punishment elsewhere expressly provided"], scope := "/us/usc/t18/s1018", refs := [⟨UsLaw.Usc.T18.«s1018», "", none⟩], quote := "shall be fined under this title or imprisoned" }] }],
-    worded := [none] }
-
-noncomputable def c_s1019 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1019»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1019», "", none⟩, rules := [{ kind := .penalty, who := "consular officer or employee", what := "fine under title 18 or imprisonment up to 3 years", cond := ["knowingly certifies falsely to invoice or paper"], scope := "/us/usc/t18/s1019", refs := [⟨UsLaw.Usc.T18.«s1019», "", none⟩], quote := "shall be fined under this title or imprisoned" }] }],
-    worded := [none] }
-
-noncomputable def c_s1020 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1020»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1020», "", none⟩, rules := [{ kind := .penalty, who := "officer, agent, employee, person, or entity", what := "fine under title 18 or imprisonment up to 5 years", cond := ["knowingly makes false statement regarding highway project"], scope := "/us/usc/t18/s1020", refs := [⟨UsLaw.Usc.T18.«s1020», "", none⟩], quote := "Shall be fined under this title or imprisoned" }] }],
-    worded := [none] }
-
-noncomputable def c_s1021 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1021»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1021», "", none⟩, rules := [{ kind := .penalty, who := "recording officer", what := "fine under title 18 or imprisonment up to 5 years", cond := ["knowingly certifies falsely that conveyance was recorded"], scope := "/us/usc/t18/s1021", refs := [⟨UsLaw.Usc.T18.«s1021», "", none⟩], quote := "shall be fined under this title or imprisoned" }] }],
-    worded := [none] }
-
-noncomputable def c_s1022 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1022»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1022», "", none⟩, rules := [{ kind := .penalty, who := "person authorized to deliver certificate", what := "fine under title 18 or imprisonment up to 10 years", cond := ["delivers certificate without knowledge with intent to defraud"], scope := "/us/usc/t18/s1022", refs := [⟨UsLaw.Usc.T18.«s1022», "", none⟩], quote := "shall be fined under this title or imprisoned" }] }],
-    worded := [none] }
-
-noncomputable def c_s1023 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1023»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1023», "", none⟩, rules := [{ kind := .penalty, who := "person having control of military property", what := "fine under title 18 or imprisonment up to 10 years", cond := ["delivers less than receipted with intent to defraud"], scope := "/us/usc/t18/s1023", refs := [⟨UsLaw.Usc.T18.«s1023», "", none⟩], quote := "shall be fined under this title or imprisoned" }] }],
-    worded := [none] }
-
-noncomputable def c_s1024 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1024»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1024», "", none⟩, rules := [{ kind := .penalty, who := "purchaser or pledgee", what := "fine under title 18 or imprisonment up to 2 years", cond := ["knowingly buys or pledges military property"], scope := "/us/usc/t18/s1024", refs := [⟨UsLaw.Usc.T18.«s1024», "", none⟩], quote := "shall be fined under this title or imprisoned" }] }],
-    worded := [none] }
-
-noncomputable def c_s1025 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1025»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1025», "", none⟩, rules := [{ kind := .penalty, who := "person committing fraud on waters", what := "fine under title 18 or imprisonment up to 5 years", cond := ["value exceeds $1,000"], scope := "special maritime and territorial jurisdiction", refs := [⟨UsLaw.Usc.T18.«s1025», "", none⟩], quote := "shall be fined under this title or imprisoned not more than five" },
-        { kind := .penalty, who := "person committing fraud on waters", what := "fine under title 18 or imprisonment up to 1 year", cond := ["value does not exceed $1,000"], amt := "$1,000", scope := "special maritime and territorial jurisdiction", refs := [⟨UsLaw.Usc.T18.«s1025», "", none⟩], quote := "shall be fined under this title or imprisoned not more than one" }] }],
-    worded := [none] }
-
-noncomputable def c_s1026 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1026»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1026», "", none⟩, rules := [{ kind := .penalty, who := "person making false statement", what := "fine under title 18 or imprisonment up to 1 year", cond := ["to influence Secretary regarding farm indebtedness"], scope := "/us/usc/t18/s1026", refs := [⟨UsLaw.Usc.T18.«s1026», "", none⟩], quote := "shall be fined under this title or imprisoned" }] }],
-    worded := [none] }
-
-noncomputable def c_s1027 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1027»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1027», "", none⟩, rules := [{ kind := .penalty, who := "person making false ERISA statement", what := "fine under title 18 or imprisonment up to 5 years", cond := ["knowingly falsifies or conceals required ERISA document fact"], scope := "/us/usc/t18/s1027", refs := [⟨UsLaw.Usc.T18.«s1027», "", none⟩], quote := "shall be fined under this title, or imprisoned" }] }],
-    worded := [none] }
-
-noncomputable def c_s1028 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1028»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not knowingly produce identification document without authority", scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "c", some 27⟩, ⟨UsLaw.Usc.T18.«s1028», "b", some 9⟩], quote := "knowingly and without lawful authority produces" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not knowingly transfer stolen or unauthorized identification document", scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "c", some 27⟩, ⟨UsLaw.Usc.T18.«s1028», "b", some 9⟩], quote := "knowingly transfers an identification document" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not knowingly possess with intent 5 or more documents", scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "c", some 27⟩, ⟨UsLaw.Usc.T18.«s1028», "b", some 9⟩], quote := "knowingly possesses with intent to use unlawfully" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not possess identification document with intent to defraud US", scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "c", some 27⟩, ⟨UsLaw.Usc.T18.«s1028», "b", some 9⟩], quote := "knowingly possesses an identification document" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not produce, transfer, or possess document-making implement", scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "c", some 27⟩, ⟨UsLaw.Usc.T18.«s1028», "b", some 9⟩], quote := "knowingly produces, transfers, or possesses" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "a/6", some 6⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not knowingly possess stolen or unauthorized official document", scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "c", some 27⟩, ⟨UsLaw.Usc.T18.«s1028», "b", some 9⟩], quote := "knowingly possesses an identification document or authentication" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "a/7", some 7⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not transfer, possess, or use means of identification", cond := ["intent to commit Federal crime or State felony"], scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "c", some 27⟩, ⟨UsLaw.Usc.T18.«s1028», "b", some 9⟩], quote := "knowingly transfers, possesses, or uses" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "a/8", some 8⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not knowingly traffic in false authentication features", scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "c", some 27⟩, ⟨UsLaw.Usc.T18.«s1028», "b", some 9⟩], quote := "knowingly traffics in false or actual" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/1/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/1/A/i", some 12⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)", what := "fine under title 18 or imprisonment up to 15 years", exc := ["paragraph (3) or (4) applies"], refs := [⟨UsLaw.Usc.T18.«s1028», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1028», "b/3", some 20⟩, ⟨UsLaw.Usc.T18.«s1028», "b/4", some 24⟩], quote := "fine under this title or imprisonment for not more than 15 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/1/A/ii", some 13⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)", what := "fine under title 18 or imprisonment up to 15 years", exc := ["paragraph (3) or (4) applies"], refs := [⟨UsLaw.Usc.T18.«s1028», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1028», "b/3", some 20⟩, ⟨UsLaw.Usc.T18.«s1028», "b/4", some 24⟩], quote := "fine under this title or imprisonment for not more than 15 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/1/B", some 14⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)", what := "fine under title 18 or imprisonment up to 15 years", exc := ["paragraph (3) or (4) applies"], refs := [⟨UsLaw.Usc.T18.«s1028», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1028», "b/3", some 20⟩, ⟨UsLaw.Usc.T18.«s1028», "b/4", some 24⟩], quote := "fine under this title or imprisonment for not more than 15 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/1/C", some 15⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)(5)", what := "fine under title 18 or imprisonment up to 15 years", exc := ["paragraph (3) or (4) applies"], refs := [⟨UsLaw.Usc.T18.«s1028», "a/5", some 5⟩, ⟨UsLaw.Usc.T18.«s1028», "b/3", some 20⟩, ⟨UsLaw.Usc.T18.«s1028», "b/4", some 24⟩], quote := "fine under this title or imprisonment for not more than 15 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/1/D", some 16⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)(7)", what := "fine under title 18 or imprisonment up to 15 years", cond := ["value obtained aggregates $1,000 or more"], exc := ["paragraph (3) or (4) applies"], amt := "$1,000", refs := [⟨UsLaw.Usc.T18.«s1028», "a/7", some 7⟩, ⟨UsLaw.Usc.T18.«s1028», "b/3", some 20⟩, ⟨UsLaw.Usc.T18.«s1028», "b/4", some 24⟩], quote := "fine under this title or imprisonment for not more than 15 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/2/A", some 18⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)", what := "fine under title 18 or imprisonment up to 5 years", exc := ["paragraph (3) or (4) applies"], refs := [⟨UsLaw.Usc.T18.«s1028», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1028», "b/3", some 20⟩, ⟨UsLaw.Usc.T18.«s1028», "b/4", some 24⟩], quote := "fine under this title or imprisonment for not more than 5 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/2/B", some 19⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)(3) or (a)(7)", what := "fine under title 18 or imprisonment up to 5 years", exc := ["paragraph (3) or (4) applies"], refs := [⟨UsLaw.Usc.T18.«s1028», "a/3", some 3⟩, ⟨UsLaw.Usc.T18.«s1028», "a/7", some 7⟩, ⟨UsLaw.Usc.T18.«s1028», "b/3", some 20⟩, ⟨UsLaw.Usc.T18.«s1028», "b/4", some 24⟩], quote := "fine under this title or imprisonment for not more than 5 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/3", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/3/A", some 21⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)", what := "fine under title 18 or imprisonment up to 20 years", cond := ["committed to facilitate drug trafficking crime"], refs := [⟨UsLaw.Usc.T18.«s1028», "a", some 0⟩], quote := "fine under this title or imprisonment for not more than 20 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/3/B", some 22⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)", what := "fine under title 18 or imprisonment up to 20 years", cond := ["committed in connection with crime of violence"], refs := [⟨UsLaw.Usc.T18.«s1028», "a", some 0⟩], quote := "fine under this title or imprisonment for not more than 20 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/3/C", some 23⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)", what := "fine under title 18 or imprisonment up to 20 years", cond := ["committed after prior conviction becomes final"], refs := [⟨UsLaw.Usc.T18.«s1028», "a", some 0⟩], quote := "fine under this title or imprisonment for not more than 20 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/4", some 24⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)", what := "fine under title 18 or imprisonment up to 30 years", cond := ["committed to facilitate domestic or international terrorism"], refs := [⟨UsLaw.Usc.T18.«s1028», "a", some 0⟩], quote := "fine under this title or imprisonment for not more than 30 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/5", some 25⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)", what := "forfeiture to United States of personal property used", refs := [⟨UsLaw.Usc.T18.«s1028», "a", some 0⟩], quote := "forfeiture to the United States of any personal" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "b/6", some 26⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)", what := "fine under title 18 or imprisonment up to 1 year", scope := "in any other case", refs := [⟨UsLaw.Usc.T18.«s1028», "a", some 0⟩], quote := "fine under this title or imprisonment for not more than one year" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "c", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "c/1", some 28⟩, rules := [{ kind := .effect, who := "jurisdictional circumstance", what := "circumstance exists if document or feature relates to US", scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "a", some 0⟩], quote := "circumstance referred to in subsection (a)" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "c/2", some 29⟩, rules := [{ kind := .effect, who := "jurisdictional circumstance", what := "circumstance exists if offense is under subsection (a)(4)", scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "a/4", some 4⟩], quote := "offense is an offense under subsection (a)(4)" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "c/3", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "c/3/A", some 31⟩, rules := [{ kind := .effect, who := "jurisdictional circumstance", what := "circumstance exists if prohibited activity affects interstate commerce", scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "a", some 0⟩], quote := "is in or affects interstate or foreign" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "c/3/B", some 32⟩, rules := [{ kind := .effect, who := "jurisdictional circumstance", what := "circumstance exists if item is transported in the mail", scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "a", some 0⟩], quote := "transported in the mail in the course" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/1", some 34⟩, rules := [{ kind := .definition, who := "authentication feature", what := "feature used by issuing authority to verify document authenticity", scope := "/us/usc/t18/s1028", quote := "the term “authentication feature” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/2", some 35⟩, rules := [{ kind := .definition, who := "document-making implement", what := "implement configured or primarily used for making identification documents", scope := "/us/usc/t18/s1028", quote := "the term “document-making implement” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/3", some 36⟩, rules := [{ kind := .definition, who := "identification document", what := "document issued by governmental or sponsoring entity identifying individuals", scope := "/us/usc/t18/s1028", quote := "the term “identification document” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/4", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/4/A", some 38⟩, rules := [{ kind := .definition, who := "false identification document", what := "unauthorized or altered individual identification document", scope := "/us/usc/t18/s1028", quote := "the term “false identification document” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/4/B", some 39⟩, rules := [{ kind := .definition, who := "false identification document", what := "document appearing issued by governmental or sponsoring authority", scope := "/us/usc/t18/s1028", quote := "appears to be issued by or under" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/5", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/5/A", some 41⟩, rules := [{ kind := .definition, who := "false authentication feature", what := "tampered or altered genuine authentication feature", scope := "/us/usc/t18/s1028", quote := "the term “false authentication feature” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/5/B", some 42⟩, rules := [{ kind := .definition, who := "false authentication feature", what := "genuine feature unauthorizedly distributed without document", scope := "/us/usc/t18/s1028", quote := "genuine, but has been distributed, or is" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/5/C", some 43⟩, rules := [{ kind := .definition, who := "false authentication feature", what := "feature appearing to be genuine but not genuine", scope := "/us/usc/t18/s1028", quote := "appears to be genuine, but is not" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/6", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/6/A", some 45⟩, rules := [{ kind := .definition, who := "issuing authority", what := "governmental entity authorized to issue identification items", scope := "/us/usc/t18/s1028", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/6/B", some 46⟩, rules := [{ kind := .definition, who := "issuing authority", what := "US, State, sponsoring entity, or foreign/international government", scope := "/us/usc/t18/s1028", quote := "includes the United States Government, a State" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/7", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/7/A", some 48⟩, rules := [{ kind := .definition, who := "means of identification", what := "name, SSN, birth date, driver's license, or identification number", scope := "/us/usc/t18/s1028", quote := "the term “means of identification” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/7/B", some 49⟩, rules := [{ kind := .definition, who := "means of identification", what := "unique biometric data", scope := "/us/usc/t18/s1028", quote := "unique biometric data, such as fingerprint" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/7/C", some 50⟩, rules := [{ kind := .definition, who := "means of identification", what := "unique electronic identification number, address, or routing code", scope := "/us/usc/t18/s1028", quote := "unique electronic identification number, address, or routing" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/7/D", some 51⟩, rules := [{ kind := .definition, who := "means of identification", what := "telecommunication identifying information or access device", scope := "/us/usc/t18/s1028", quote := "telecommunication identifying information or access device" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/8", some 52⟩, rules := [{ kind := .definition, who := "personal identification card", what := "identification document issued solely for identification purposes", scope := "/us/usc/t18/s1028", quote := "the term “personal identification card” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/9", some 53⟩, rules := [{ kind := .definition, who := "produce", what := "includes alter, authenticate, or assemble", scope := "/us/usc/t18/s1028", quote := "the term “produce” includes alter, authenticate" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/10", some 54⟩, rules := [{ kind := .definition, who := "transfer", what := "includes placing document on online location available to others", scope := "/us/usc/t18/s1028", quote := "the term “transfer” includes selecting an identification" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/11", some 55⟩, rules := [{ kind := .definition, who := "State", what := "includes States, DC, Puerto Rico, and US territories", scope := "/us/usc/t18/s1028", quote := "the term “State” includes any State" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/12", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/12/A", some 57⟩, rules := [{ kind := .definition, who := "traffic", what := "transport, transfer, or dispose of for value", scope := "/us/usc/t18/s1028", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "d/12/B", some 58⟩, rules := [{ kind := .definition, who := "traffic", what := "make or obtain control of with intent to dispose", scope := "/us/usc/t18/s1028", quote := "to make or obtain control of with" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "e", some 59⟩, rules := [{ kind := .exemption, who := "law enforcement or intelligence agency", what := "section does not prohibit authorized investigative or intelligence activity", scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "", none⟩], quote := "This section does not prohibit any lawfully" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "f", some 60⟩, rules := [{ kind := .penalty, who := "attempt or conspiracy offender", what := "same penalties as prescribed for underlying offense", scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "", none⟩], quote := "subject to the same penalties as those" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "g", some 61⟩, rules := [{ kind := .procedure, who := "court or executing authority", what := "follow Comprehensive Drug Abuse Prevention Act forfeiture provisions", scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "b/5", some 25⟩], quote := "governed by the provisions of section 413" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "h", some 62⟩, rules := [{ kind := .duty, who := "court", what := "order forfeiture and destruction of illicit items", cond := ["person convicted under subsection (a)"], scope := "/us/usc/t18/s1028", refs := [⟨UsLaw.Usc.T18.«s1028», "a", some 0⟩], quote := "the court shall order, in addition" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028», "i", some 63⟩, rules := [{ kind := .effect, who := "reader", what := "document containing multiple identifications construed as one means", scope := "/us/usc/t18/s1028/a/7", refs := [⟨UsLaw.Usc.T18.«s1028», "a/7", some 7⟩], quote := "shall be construed to be 1 means" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63] }
-
-noncomputable def c_s1028A : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1028A»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "be sentenced to imprisonment of 2 years", cond := ["during and relating to subsection (c) felony", "knowingly transfers, possesses, uses another's identification unlawfully"], amt := "2 years", refs := [⟨UsLaw.Usc.T18.«s1028A», "c", some 8⟩], quote := "be sentenced to a term of imprisonment" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "person", what := "be sentenced to imprisonment of 5 years", cond := ["during and relating to section 2332b(g)(5)(B) felony", "knowingly transfers, possesses, uses identification or false document unlawfully"], amt := "5 years", quote := "be sentenced to a term of imprisonment" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "court", what := "not place on probation person convicted under this section", quote := "shall not place on probation any person" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "court", what := "not run sentence concurrently with any other term", exc := ["as provided in paragraph (4)"], refs := [⟨UsLaw.Usc.T18.«s1028A», "b/4", some 7⟩], quote := "no term of imprisonment imposed on a" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "court", what := "not reduce term for underlying felony to compensate", quote := "shall not in any way reduce the" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "b/4", some 7⟩, rules := [{ kind := .power, who := "court", what := "run sentence concurrently with another sentence under this section", quote := "may, in the discretion of the" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "c/1", some 9⟩, rules := [{ kind := .definition, who := "felony violation enumerated in subsection (c)", what := "felony violation of section 641, 656, or 664", quote := "“felony violation enumerated in subsection (c)” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "c/2", some 10⟩, rules := [{ kind := .definition, who := "felony violation enumerated in subsection (c)", what := "felony violation of section 911", quote := "section 911 (relating to false personation" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "c/3", some 11⟩, rules := [{ kind := .definition, who := "felony violation enumerated in subsection (c)", what := "felony violation of section 922(a)(6)", quote := "section 922(a)(6) (relating to false" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "c/4", some 12⟩, rules := [{ kind := .definition, who := "felony violation enumerated in subsection (c)", what := "felony violation of chapter 47 other than 1028A or 1028(a)(7)", quote := "any provision contained in this chapter" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "c/5", some 13⟩, rules := [{ kind := .definition, who := "felony violation enumerated in subsection (c)", what := "felony violation of chapter 63", quote := "any provision contained in chapter 63" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "c/6", some 14⟩, rules := [{ kind := .definition, who := "felony violation enumerated in subsection (c)", what := "felony violation of chapter 69", quote := "any provision contained in chapter 69" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "c/7", some 15⟩, rules := [{ kind := .definition, who := "felony violation enumerated in subsection (c)", what := "felony violation of chapter 75", quote := "any provision contained in chapter 75" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "c/8", some 16⟩, rules := [{ kind := .definition, who := "felony violation enumerated in subsection (c)", what := "felony violation of section 523 of Gramm-Leach-Bliley Act", quote := "section 523 of the Gramm-Leach-Bliley Act" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "c/9", some 17⟩, rules := [{ kind := .definition, who := "felony violation enumerated in subsection (c)", what := "felony violation of section 243 or 266 of INA", quote := "section 243 or 266 of the" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "c/10", some 18⟩, rules := [{ kind := .definition, who := "felony violation enumerated in subsection (c)", what := "felony violation of chapter 8 of title II of INA", quote := "chapter 8 of title II of the" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1028A», "c/11", some 19⟩, rules := [{ kind := .definition, who := "felony violation enumerated in subsection (c)", what := "felony violation of specified sections of Social Security Act", quote := "section 208, 811, 1107(b), 1128B(a), or 1632" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1029 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1029»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not produce, use, or traffic in counterfeit access devices", cond := ["knowingly and with intent to defraud", "affects interstate or foreign commerce"], refs := [⟨UsLaw.Usc.T18.«s1029», "c", some 16⟩], quote := "knowingly and with intent to defraud produces" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "not traffic in or use unauthorized access devices obtaining $1,000+", cond := ["knowingly and with intent to defraud", "affects interstate or foreign commerce"], amt := "$1,000", refs := [⟨UsLaw.Usc.T18.«s1029», "c", some 16⟩], quote := "knowingly and with intent to defraud traffics" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "not possess 15 or more counterfeit or unauthorized access devices", cond := ["knowingly and with intent to defraud", "affects interstate or foreign commerce"], amt := "15 devices", refs := [⟨UsLaw.Usc.T18.«s1029», "c", some 16⟩], quote := "knowingly and with intent to defraud possesses" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "not produce, traffic in, control, or possess device-making equipment", cond := ["knowingly and with intent to defraud", "affects interstate or foreign commerce"], refs := [⟨UsLaw.Usc.T18.«s1029», "c", some 16⟩], quote := "knowingly, and with intent to defraud, produces" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "not effect transactions with another's access device for $1,000+", cond := ["knowingly and with intent to defraud", "affects interstate or foreign commerce"], amt := "$1,000", refs := [⟨UsLaw.Usc.T18.«s1029», "c", some 16⟩], quote := "knowingly and with intent to defraud effects" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "a/6/A", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "not solicit a person to offer an access device", cond := ["without authorization of issuer", "knowingly and with intent to defraud", "affects interstate or foreign commerce"], refs := [⟨UsLaw.Usc.T18.«s1029», "c", some 16⟩], quote := "without the authorization of the issuer" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "a/6/B", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "not solicit a person to sell access device information/application", cond := ["without authorization of issuer", "knowingly and with intent to defraud", "affects interstate or foreign commerce"], refs := [⟨UsLaw.Usc.T18.«s1029», "c", some 16⟩], quote := "selling information regarding or an application" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "a/7", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "not use, produce, traffic, control, or possess modified telecommunications instrument", cond := ["knowingly and with intent to defraud", "affects interstate or foreign commerce"], refs := [⟨UsLaw.Usc.T18.«s1029», "c", some 16⟩], quote := "knowingly and with intent to defraud uses" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "a/8", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "not use, produce, traffic, control, or possess scanning receiver", cond := ["knowingly and with intent to defraud", "affects interstate or foreign commerce"], refs := [⟨UsLaw.Usc.T18.«s1029», "c", some 16⟩], quote := "possesses a scanning receiver" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "a/9", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "not use, produce, traffic, control, or possess unauthorized telecommunications hardware/software", cond := ["knowingly", "affects interstate or foreign commerce"], refs := [⟨UsLaw.Usc.T18.«s1029», "c", some 16⟩], quote := "knowingly uses, produces, traffics in" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "a/10", some 12⟩, rules := [{ kind := .prohibition, who := "person", what := "not arrange presentation of transaction records to credit card member", cond := ["without authorization", "knowingly and with intent to defraud", "affects interstate or foreign commerce"], refs := [⟨UsLaw.Usc.T18.«s1029», "c", some 16⟩], quote := "without the authorization of the credit card" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "b/1", some 14⟩, rules := [{ kind := .penalty, who := "person attempting offense under subsection (a)", what := "subject to same penalties as prescribed for attempted offense", refs := [⟨UsLaw.Usc.T18.«s1029», "a", some 0⟩], quote := "subject to the same penalties as those" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "b/2", some 15⟩, rules := [{ kind := .penalty, who := "party to conspiracy to commit offense under subsection (a)", what := "fine up to maximum and imprisonment up to half maximum", cond := ["any party engages in conduct in furtherance"], refs := [⟨UsLaw.Usc.T18.«s1029», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1029», "c", some 16⟩], quote := "fined an amount not greater than" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "c", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "c/1", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "c/1/A", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "c/1/A/i", some 19⟩, rules := [{ kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 10 years", cond := ["offense under (a)(1), (2), (3), (6), (7), or (10)", "no prior conviction"], amt := "10 years", refs := [⟨UsLaw.Usc.T18.«s1029», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1029», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s1029», "a/3", some 3⟩, ⟨UsLaw.Usc.T18.«s1029», "a/6/A", some 7⟩, ⟨UsLaw.Usc.T18.«s1029», "a/6/B", some 8⟩, ⟨UsLaw.Usc.T18.«s1029», "a/7", some 9⟩, ⟨UsLaw.Usc.T18.«s1029», "a/10", some 12⟩], quote := "imprisonment for not more than 10 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "c/1/A/ii", some 20⟩, rules := [{ kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 15 years", cond := ["offense under (a)(4), (5), (8), or (9)", "no prior conviction"], amt := "15 years", refs := [⟨UsLaw.Usc.T18.«s1029», "a/4", some 4⟩, ⟨UsLaw.Usc.T18.«s1029», "a/5", some 5⟩, ⟨UsLaw.Usc.T18.«s1029», "a/8", some 10⟩, ⟨UsLaw.Usc.T18.«s1029», "a/9", some 11⟩], quote := "imprisonment for not more than 15 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "c/1/B", some 21⟩, rules := [{ kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 20 years", cond := ["offense occurs after prior conviction under this section"], amt := "20 years", quote := "imprisonment for not more than 20 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "c/1/C", some 22⟩, rules := [{ kind := .penalty, who := "person", what := "forfeit personal property used or intended to commit offense", quote := "forfeiture to the United States of any" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "c/2", some 23⟩, rules := [{ kind := .procedure, who := "United States", what := "govern forfeiture under section 413 CSA except subsection (d)", quote := "governed by section 413 of the" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "d", some 24⟩, rules := [{ kind := .power, who := "United States Secret Service", what := "investigate offenses under this section pursuant to Treasury-AG agreement", quote := "have the authority to investigate offenses" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "e", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "e/1", some 26⟩, rules := [{ kind := .definition, who := "access device", what := "card, code, or means of account access obtaining value", quote := "the term “access device” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "e/2", some 27⟩, rules := [{ kind := .definition, who := "counterfeit access device", what := "counterfeit, fictitious, altered, or forged access device or component", quote := "the term “counterfeit access device” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "e/3", some 28⟩, rules := [{ kind := .definition, who := "unauthorized access device", what := "access device lost, stolen, expired, revoked, canceled, or fraudulent", quote := "the term “unauthorized access device” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "e/4", some 29⟩, rules := [{ kind := .definition, who := "produce", what := "design, alter, authenticate, duplicate, or assemble", quote := "the term “produce” includes design" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "e/5", some 30⟩, rules := [{ kind := .definition, who := "traffic", what := "transfer, dispose of to another, or obtain with such intent", quote := "the term “traffic” means transfer" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "e/6", some 31⟩, rules := [{ kind := .definition, who := "device-making equipment", what := "equipment, mechanism, or impression primarily used for making access devices", quote := "the term “device-making equipment” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "e/7", some 32⟩, rules := [{ kind := .definition, who := "credit card system member", what := "financial institution or other entity member of credit card system", quote := "the term “credit card system member” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "e/8", some 33⟩, rules := [{ kind := .definition, who := "scanning receiver", what := "device intercepting wire/electronic communication or telecommunications identifiers", quote := "the term “scanning receiver” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "e/9", some 34⟩, rules := [{ kind := .definition, who := "telecommunications service", what := "meaning given in section 3 of Communications Act of 1934", quote := "the term “telecommunications service” has" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "e/10", some 35⟩, rules := [{ kind := .definition, who := "facilities-based carrier", what := "entity owning transmission facilities, operating them, and holding FCC license", quote := "the term “facilities-based carrier” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "e/11", some 36⟩, rules := [{ kind := .definition, who := "telecommunication identifying information", what := "number or signal identifying telecommunications instrument, account, or communication", quote := "the term “telecommunication identifying information” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "f", some 37⟩, rules := [{ kind := .exemption, who := "law enforcement or intelligence agency", what := "section does not prohibit authorized investigative, protective, intelligence activities", quote := "This section does not prohibit any lawfully" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "g/1", some 39⟩, rules := [{ kind := .exemption, who := "carrier personnel or business partner", what := "non-trafficking conduct under (a)(9) to protect carrier property/rights", exc := ["conduct is to obtain unauthorized service from another carrier"], refs := [⟨UsLaw.Usc.T18.«s1029», "a/9", some 11⟩], quote := "It is not a violation of subsection" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "g/2", some 40⟩, rules := [{ kind := .right, who := "defendant", what := "affirmative defense that conduct was for research/development for lawful purpose", cond := ["prosecution under (a)(9) not consisting of producing or trafficking"], refs := [⟨UsLaw.Usc.T18.«s1029», "a/9", some 11⟩], quote := "is an affirmative defense (which the" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1029», "h", some 41⟩, rules := [{ kind := .effect, who := "person acting extraterritorially", what := "subject to fines, imprisonment, forfeiture under title 18", cond := ["acts outside US", "access device issued/controlled by US entity"], scope := "outside jurisdiction of the United States", refs := [⟨UsLaw.Usc.T18.«s1029», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1029», "b", some 13⟩], quote := "shall be subject to the fines" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 39, some 40, some 41] }
-
-noncomputable def c_s1030 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1030»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not obtain protected information and transmit or retain it", refs := [⟨UsLaw.Usc.T18.«s1030», "c", some 20⟩], quote := "having knowingly accessed a computer without authorization" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/2/A", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "not access computer without authorization to obtain financial records", refs := [⟨UsLaw.Usc.T18.«s1030», "c", some 20⟩], quote := "information contained in a financial record" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/2/B", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "not access computer without authorization to obtain agency information", refs := [⟨UsLaw.Usc.T18.«s1030», "c", some 20⟩], quote := "information from any department or agency" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/2/C", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "not access computer without authorization to obtain protected information", refs := [⟨UsLaw.Usc.T18.«s1030», "c", some 20⟩], quote := "information from any protected computer" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/3", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "not intentionally access nonpublic US government computer", refs := [⟨UsLaw.Usc.T18.«s1030», "c", some 20⟩], quote := "intentionally, without authorization to access any nonpublic" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/4", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "not access protected computer to further fraud", exc := ["object use only and under $5000"], refs := [⟨UsLaw.Usc.T18.«s1030», "c", some 20⟩], quote := "knowingly and with intent to defraud" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/5/A", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "not transmit code to intentionally cause damage", refs := [⟨UsLaw.Usc.T18.«s1030», "c", some 20⟩], quote := "knowingly causes the transmission of a program" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/5/B", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "not access protected computer and recklessly cause damage", refs := [⟨UsLaw.Usc.T18.«s1030», "c", some 20⟩], quote := "intentionally accesses a protected computer without authorization" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/5/C", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "not access protected computer and cause damage and loss", refs := [⟨UsLaw.Usc.T18.«s1030», "c", some 20⟩], quote := "causes damage and loss" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/6", some 12⟩, rules := [{ kind := .prohibition, who := "person", what := "not traffic in unauthorized computer access password", cond := ["a/6/A", "a/6/B"], refs := [⟨UsLaw.Usc.T18.«s1030», "c", some 20⟩], quote := "knowingly and with intent to defraud traffics" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/6/A", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/6/B", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/7", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "not transmit extortion threat relating to protected computer", refs := [⟨UsLaw.Usc.T18.«s1030», "c", some 20⟩], quote := "with intent to extort from any person" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/7/A", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/7/B", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "a/7/C", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "b", some 19⟩, rules := [{ kind := .penalty, who := "person", what := "punished as provided in subsection c", refs := [⟨UsLaw.Usc.T18.«s1030», "c", some 20⟩], quote := "conspires to commit or attempts to commit" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/1/A", some 22⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title or imprisonment up to 10 years", refs := [⟨UsLaw.Usc.T18.«s1030», "a/1", some 1⟩], quote := "imprisonment for not more than ten years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/1/B", some 23⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title or imprisonment up to 20 years", cond := ["after conviction for another offense"], refs := [⟨UsLaw.Usc.T18.«s1030», "a/1", some 1⟩], quote := "imprisonment for not more than twenty years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/2/A", some 25⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title or imprisonment up to 1 year", exc := ["c/2/B"], refs := [⟨UsLaw.Usc.T18.«s1030», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s1030», "a/3", some 6⟩, ⟨UsLaw.Usc.T18.«s1030», "a/6", some 12⟩], quote := "imprisonment for not more than one year" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/2/B", some 26⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title or imprisonment up to 5 years", cond := ["c/2/B/i", "c/2/B/ii", "c/2/B/iii"], refs := [⟨UsLaw.Usc.T18.«s1030», "a/2", some 2⟩], quote := "imprisonment for not more than 5 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/2/B/i", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/2/B/ii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/2/B/iii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/2/C", some 30⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title or imprisonment up to 10 years", cond := ["after conviction for another offense"], refs := [⟨UsLaw.Usc.T18.«s1030», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s1030», "a/3", some 6⟩, ⟨UsLaw.Usc.T18.«s1030», "a/6", some 12⟩], quote := "imprisonment for not more than ten years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/3/A", some 32⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title or imprisonment up to 5 years", refs := [⟨UsLaw.Usc.T18.«s1030», "a/4", some 7⟩, ⟨UsLaw.Usc.T18.«s1030», "a/7", some 15⟩], quote := "imprisonment for not more than five years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/3/B", some 33⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title or imprisonment up to 10 years", cond := ["after conviction for another offense"], refs := [⟨UsLaw.Usc.T18.«s1030», "a/4", some 7⟩, ⟨UsLaw.Usc.T18.«s1030», "a/7", some 15⟩], quote := "imprisonment for not more than ten years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/A", some 35⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title or imprisonment up to 5 years", cond := ["c/4/A/i", "c/4/A/ii"], exc := ["c/4/E", "c/4/F"], refs := [⟨UsLaw.Usc.T18.«s1030», "a/5/B", some 10⟩], quote := "imprisonment for not more than 5 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/A/i", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/A/i/I", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/A/i/II", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/A/i/III", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/A/i/IV", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/A/i/V", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/A/i/VI", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/A/ii", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/B", some 44⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title or imprisonment up to 10 years", cond := ["c/4/B/i", "c/4/B/ii"], exc := ["c/4/E", "c/4/F"], refs := [⟨UsLaw.Usc.T18.«s1030», "a/5/A", some 9⟩], quote := "imprisonment for not more than 10 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/B/i", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/B/ii", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/C", some 47⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title or imprisonment up to 20 years", cond := ["c/4/C/i", "c/4/C/ii"], exc := ["c/4/E", "c/4/F"], refs := [⟨UsLaw.Usc.T18.«s1030», "a/5/A", some 9⟩, ⟨UsLaw.Usc.T18.«s1030», "a/5/B", some 10⟩], quote := "imprisonment for not more than 20 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/C/i", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/C/ii", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/D", some 50⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title or imprisonment up to 10 years", cond := ["c/4/D/i", "c/4/D/ii"], refs := [⟨UsLaw.Usc.T18.«s1030», "a/5/C", some 11⟩], quote := "imprisonment for not more than 10 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/D/i", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/D/ii", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/E", some 53⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title or imprisonment up to 20 years", cond := ["attempts or causes serious bodily injury"], refs := [⟨UsLaw.Usc.T18.«s1030», "a/5/A", some 9⟩], quote := "imprisonment for not more than 20 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/F", some 54⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title or life imprisonment", cond := ["attempts or causes death"], refs := [⟨UsLaw.Usc.T18.«s1030», "a/5/A", some 9⟩], quote := "imprisonment for any term of years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/G", some 55⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title or imprisonment up to 1 year", cond := ["c/4/G/i", "c/4/G/ii"], refs := [⟨UsLaw.Usc.T18.«s1030», "a/5", some 8⟩], quote := "imprisonment for not more than 1 year" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/G/i", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "c/4/G/ii", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "d/1", some 59⟩, rules := [{ kind := .power, who := "United States Secret Service", what := "investigate offenses under this section", quote := "authority to investigate offenses under this section" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "d/2", some 60⟩, rules := [{ kind := .power, who := "Federal Bureau of Investigation", what := "primary authority to investigate subsection a/1 offenses", refs := [⟨UsLaw.Usc.T18.«s1030», "a/1", some 1⟩], quote := "primary authority to investigate offenses under subsection" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "d/3", some 61⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury and Attorney General", what := "enter agreement governing investigative authority", quote := "agreement which shall be entered into" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/1", some 63⟩, rules := [{ kind := .definition, who := "“computer”", what := "electronic or high-speed data processing device", quote := "electronic, magnetic, optical, electrochemical, or other" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/2", some 64⟩, rules := [{ kind := .definition, who := "“protected computer”", what := "computer used by government, bank, commerce, or voting", refs := [⟨UsLaw.Usc.T18.«s1030», "e/2/A", some 65⟩, ⟨UsLaw.Usc.T18.«s1030», "e/2/B", some 66⟩, ⟨UsLaw.Usc.T18.«s1030», "e/2/C", some 67⟩], quote := "the term “protected computer” means a computer" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/2/A", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/2/B", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/2/C", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/2/C/i", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/2/C/ii/I", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/2/C/ii/II", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/3", some 72⟩, rules := [{ kind := .definition, who := "“State”", what := "includes DC, Puerto Rico, and any commonwealth or territory", quote := "includes the District of Columbia, the Commonwealth" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/4", some 73⟩, rules := [{ kind := .definition, who := "“financial institution”", what := "institution meeting specified banking categories", refs := [⟨UsLaw.Usc.T18.«s1030», "e/4/A", some 74⟩, ⟨UsLaw.Usc.T18.«s1030», "e/4/B", some 75⟩, ⟨UsLaw.Usc.T18.«s1030», "e/4/C", some 76⟩, ⟨UsLaw.Usc.T18.«s1030», "e/4/D", some 77⟩, ⟨UsLaw.Usc.T18.«s1030», "e/4/E", some 78⟩, ⟨UsLaw.Usc.T18.«s1030», "e/4/F", some 79⟩, ⟨UsLaw.Usc.T18.«s1030», "e/4/G", some 80⟩, ⟨UsLaw.Usc.T18.«s1030», "e/4/H", some 81⟩, ⟨UsLaw.Usc.T18.«s1030», "e/4/I", some 82⟩], quote := "the term “financial institution” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/4/A", some 74⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/4/B", some 75⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/4/C", some 76⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/4/D", some 77⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/4/E", some 78⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/4/F", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/4/G", some 80⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/4/H", some 81⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/4/I", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/5", some 83⟩, rules := [{ kind := .definition, who := "“financial record”", what := "information derived from bank records pertaining to customer", quote := "derived from any record held by" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/6", some 84⟩, rules := [{ kind := .definition, who := "“exceeds authorized access”", what := "access computer with authority and obtain unauthorized info", quote := "to access a computer with authorization" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/7", some 85⟩, rules := [{ kind := .definition, who := "“department of the United States”", what := "legislative, judicial branch or enumerated executive department", quote := "the legislative or judicial branch" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/8", some 86⟩, rules := [{ kind := .definition, who := "“damage”", what := "impairment to integrity or availability of data or systems", quote := "any impairment to the integrity or availability" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/9", some 87⟩, rules := [{ kind := .definition, who := "“government entity”", what := "includes US, State, and foreign government entities", quote := "includes the Government of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/10", some 88⟩, rules := [{ kind := .definition, who := "“conviction”", what := "includes state felony conviction for unauthorized computer access", quote := "shall include a conviction under the law" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/11", some 89⟩, rules := [{ kind := .definition, who := "“loss”", what := "reasonable cost to victim including responding and damage", quote := "any reasonable cost to any victim" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/12", some 90⟩, rules := [{ kind := .definition, who := "“person”", what := "any individual, firm, corporation, or entity", quote := "any individual, firm, corporation, educational institution" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/13", some 91⟩, rules := [{ kind := .definition, who := "“Federal election”", what := "election for Federal office under FECA", quote := "any election (as defined in section 301(1)" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "e/14", some 92⟩, rules := [{ kind := .definition, who := "“voting system”", what := "meaning given in section 301(b) HAVA", quote := "has the meaning given the term" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "f", some 93⟩, rules := [{ kind := .exemption, who := "law enforcement and intelligence agency", what := "section does not prohibit authorized investigative or intelligence activities", quote := "does not prohibit any lawfully authorized investigative" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "g", some 94⟩, rules := [{ kind := .right, who := "person suffering damage or loss", what := "maintain civil action against violator", cond := ["conduct involves specified factors"], refs := [⟨UsLaw.Usc.T18.«s1030», "c/4/A/i", some 36⟩], quote := "maintain a civil action against the violator" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "h", some 95⟩, rules := [{ kind := .duty, who := "Attorney General and Secretary of the Treasury", what := "report annually to Congress on subsection a/5", when := "first 3 years following enactment", refs := [⟨UsLaw.Usc.T18.«s1030», "a/5", some 8⟩], quote := "report to the Congress annually" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "i/1", some 97⟩, rules := [{ kind := .duty, who := "court", what := "order criminal forfeiture of personal property and proceeds", refs := [⟨UsLaw.Usc.T18.«s1030», "i/1/A", some 98⟩, ⟨UsLaw.Usc.T18.«s1030», "i/1/B", some 99⟩], quote := "shall order, in addition to any" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "i/1/A", some 98⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "i/1/B", some 99⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "i/2", some 100⟩, rules := [{ kind := .procedure, who := "United States", what := "govern forfeiture under section 413 of CDAPCA", refs := [⟨UsLaw.Usc.T18.«s1030», "i/1", some 97⟩], quote := "governed by the provisions of section 413" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "j", some 101⟩, rules := [{ kind := .effect, who := "specified property", what := "subject to forfeiture to the United States", refs := [⟨UsLaw.Usc.T18.«s1030», "j/1", some 102⟩, ⟨UsLaw.Usc.T18.«s1030», "j/2", some 103⟩, ⟨UsLaw.Usc.T18.«s1030», "i/1", some 97⟩], quote := "subject to forfeiture to the United States" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "j/1", some 102⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1030», "j/2", some 103⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 97, some 98, some 99, some 100, some 101, some 102, some 103] }
-
-noncomputable def c_s1031 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1031»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fine up to $1,000,000, imprisonment up to 10 years, or both", cond := ["a/1", "a/2"], amt := "$1,000,000", refs := [⟨UsLaw.Usc.T18.«s1031», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1031», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s1031», "c", some 6⟩], quote := "fined not more than $1,000,000" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "b", some 3⟩, rules := [{ kind := .power, who := "court", what := "impose fine exceeding maximum up to $5,000,000", cond := ["b/1", "b/2"], amt := "$5,000,000", refs := [⟨UsLaw.Usc.T18.«s1031», "b/1", some 4⟩, ⟨UsLaw.Usc.T18.«s1031», "b/2", some 5⟩], quote := "may exceed the maximum otherwise provided" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "c", some 6⟩, rules := [{ kind := .effect, who := "defendant", what := "maximum fine for prosecution not exceed $10,000,000", amt := "$10,000,000", quote := "shall not exceed $10,000,000" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "d", some 7⟩, rules := [{ kind := .effect, who := "court", what := "may impose sentences available including twice gross loss/gain", quote := "Nothing in this section shall preclude" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "e", some 8⟩, rules := [{ kind := .duty, who := "court", what := "consider statutory factors and sentencing guidelines in setting fine", refs := [⟨UsLaw.Usc.T18.«s1031», "e/1", some 9⟩, ⟨UsLaw.Usc.T18.«s1031», "e/2", some 10⟩, ⟨UsLaw.Usc.T18.«s1031», "e/3", some 11⟩], quote := "court shall consider the factors set forth" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "e/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "e/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "e/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "f", some 12⟩, rules := [{ kind := .procedure, who := "United States", what := "commence prosecution within 7 years after offense", when := "not later than 7 years", quote := "commenced any time not later than 7" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "g/1", some 14⟩, rules := [{ kind := .power, who := "Attorney General", what := "make payments up to $250,000 to persons furnishing information", amt := "$250,000", quote := "authorized to make payments from funds" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "g/2", some 15⟩, rules := [{ kind := .exemption, who := "individual", what := "ineligible for informant payment", cond := ["g/2/A", "g/2/B", "g/2/C", "g/2/D"], refs := [⟨UsLaw.Usc.T18.«s1031», "g/1", some 14⟩], quote := "An individual is not eligible for" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "g/2/A", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "g/2/B", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "g/2/C", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "g/2/D", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "g/3", some 20⟩, rules := [{ kind := .effect, who := "Attorney General", what := "failure to authorize informant payment not subject to review", refs := [⟨UsLaw.Usc.T18.«s1031», "g/1", some 14⟩], quote := "not be subject to judicial review" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "h", some 21⟩, rules := [{ kind := .right, who := "individual", what := "obtain civil relief for discrimination due to prosecution assistance", cond := ["h/1", "h/2"], refs := [⟨UsLaw.Usc.T18.«s1031», "h/1", some 22⟩, ⟨UsLaw.Usc.T18.«s1031», "h/2", some 23⟩], quote := "obtain all relief necessary to make" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "h/1", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1031», "h/2", some 23⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s1032 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1032»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1032», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fine under title or imprisonment up to 5 years", cond := ["1", "2", "3"], refs := [⟨UsLaw.Usc.T18.«s1032», "1", some 0⟩, ⟨UsLaw.Usc.T18.«s1032», "2", some 1⟩, ⟨UsLaw.Usc.T18.«s1032», "3", some 2⟩], quote := "fined under this title or imprisoned" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1032», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1032», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1032», "3", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1033 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1033»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person engaged in insurance business", what := "not make false material statement or overvalue property", refs := [⟨UsLaw.Usc.T18.«s1033», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T18.«s1033», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T18.«s1033», "a/2", some 4⟩], quote := "Whoever is engaged in the business of insurance" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "a/1/A", some 2⟩, rules := [{ kind := .other, who := "person engaged in insurance business", what := "statement made in financial reports to regulatory official", quote := "in connection with any financial reports" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "a/1/B", some 3⟩, rules := [{ kind := .other, who := "person engaged in insurance business", what := "statement made to influence regulatory official or agency", quote := "for the purpose of influencing the actions" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "a/2", some 4⟩, rules := [{ kind := .penalty, who := "violator of paragraph (1)", what := "fined under title, imprisoned up to 10 years, or both", refs := [⟨UsLaw.Usc.T18.«s1033», "a/1", some 1⟩], quote := "The punishment for an offense under paragraph (1)" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "b/1", some 6⟩, rules := [{ kind := .prohibition, who := "covered person", what := "not willfully embezzle, abstract, purloin, or misappropriate property", refs := [⟨UsLaw.Usc.T18.«s1033», "b/1/A", some 7⟩, ⟨UsLaw.Usc.T18.«s1033», "b/1/B", some 8⟩, ⟨UsLaw.Usc.T18.«s1033», "b/2", some 9⟩], quote := "Whoever— willfully embezzles, abstracts, purloins" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "b/1/A", some 7⟩, rules := [{ kind := .other, who := "covered person", what := "acting as officer, director, agent, or employee", quote := "acting as, or being an officer" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "b/1/B", some 8⟩, rules := [{ kind := .other, who := "covered person", what := "engaged in business or involved in affairs transaction", quote := "is engaged in the business of insurance" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "b/2", some 9⟩, rules := [{ kind := .penalty, who := "violator of paragraph (1)", what := "fine, imprisonment up to 10 years, or both", refs := [⟨UsLaw.Usc.T18.«s1033», "b/1", some 6⟩], quote := "The punishment for an offense under paragraph (1)" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "c/1", some 11⟩, rules := [{ kind := .prohibition, who := "covered person", what := "not make false entry of material fact", refs := [⟨UsLaw.Usc.T18.«s1033», "c/2", some 12⟩], quote := "Whoever is engaged in the business of insurance" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "c/2", some 12⟩, rules := [{ kind := .penalty, who := "violator of paragraph (1)", what := "fine, imprisonment up to 10 years, or both", refs := [⟨UsLaw.Usc.T18.«s1033», "c/1", some 11⟩], quote := "The punishment for an offense under paragraph (1)" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "d", some 13⟩, rules := [{ kind := .prohibition, who := "whoever", what := "not corruptly influence, obstruct, or impede insurance proceeding", quote := "corruptly influences, obstructs, or impedes" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "e/1/A", some 16⟩, rules := [{ kind := .prohibition, who := "convicted individual", what := "not willfully engage or participate in insurance business", exc := ["e/2"], refs := [⟨UsLaw.Usc.T18.«s1033», "e/2", some 18⟩], quote := "Any individual who has been convicted" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "e/1/B", some 17⟩, rules := [{ kind := .prohibition, who := "person in insurance business", what := "not willfully permit prohibited participation", refs := [⟨UsLaw.Usc.T18.«s1033», "e/1/A", some 16⟩], quote := "Any individual who is engaged" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "e/2", some 18⟩, rules := [{ kind := .permission, who := "person convicted under paragraph (1)(A)", what := "engage or participate in insurance business with consent", refs := [⟨UsLaw.Usc.T18.«s1033», "e/1/A", some 16⟩], quote := "A person described in paragraph (1)(A) may engage" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "f", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "f/1", some 20⟩, rules := [{ kind := .definition, who := "business of insurance", what := "writing of insurance, reinsuring risks, and incidental acts", refs := [⟨UsLaw.Usc.T18.«s1033», "f/1/A", some 21⟩, ⟨UsLaw.Usc.T18.«s1033», "f/1/B", some 22⟩], quote := "the term “business of insurance” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "f/1/A", some 21⟩, rules := [{ kind := .other, who := "business of insurance", what := "writing of insurance", quote := "the writing of insurance" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "f/1/B", some 22⟩, rules := [{ kind := .other, who := "business of insurance", what := "reinsuring of risks", quote := "the reinsuring of risks" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "f/2", some 23⟩, rules := [{ kind := .definition, who := "insurer", what := "entity writing insurance or reinsuring risks, including personnel", quote := "the term “insurer” means any entity" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "f/3", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "f/3/A", some 25⟩, rules := [{ kind := .definition, who := "interstate commerce", what := "commerce within DC, territory, or possession", scope := "/us/usc/t18/s1033", quote := "commerce within the District of Columbia" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "f/3/B", some 26⟩, rules := [{ kind := .definition, who := "interstate commerce", what := "commerce between State/territory/possession/DC and outside point", scope := "/us/usc/t18/s1033", quote := "all commerce between any point" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "f/3/C", some 27⟩, rules := [{ kind := .definition, who := "interstate commerce", what := "commerce between State points through outside place", scope := "/us/usc/t18/s1033", quote := "all commerce between points within" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "f/3/D", some 28⟩, rules := [{ kind := .definition, who := "interstate commerce", what := "all other commerce under United States jurisdiction", scope := "/us/usc/t18/s1033", quote := "all other commerce over which" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1033», "f/4", some 29⟩, rules := [{ kind := .definition, who := "State", what := "any State, DC, PR, MP, VI, AS, TTPI", scope := "/us/usc/t18/s1033", quote := "the term “State” includes any State" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s1034 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1034»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1034», "a", some 0⟩, rules := [{ kind := .power, who := "Attorney General", what := "bring civil action against person violating section 1033", amt := "up to $50,000", refs := [⟨UsLaw.Usc.T18.«s1033», "", none⟩], quote := "The Attorney General may bring a civil action" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1034», "b", some 1⟩, rules := [{ kind := .power, who := "Attorney General", what := "petition district court for order prohibiting offending conduct", refs := [⟨UsLaw.Usc.T18.«s1033», "", none⟩], quote := "Attorney General may petition an appropriate United States" }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s1717», "a", some 0⟩, rules := [{ kind := .effect, who := "prohibited publication or writing", what := "is nonmailable and shall not be conveyed or delivered", quote := "is nonmailable and shall not be" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1717», "b", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under this title, imprisonment up to 10 years, or both", amt := "<= 10 years", quote := "fined under this title or imprisoned" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1035 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1035»,
+noncomputable def c_s1719 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1719»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1035», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1035», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "whoever", what := "not falsify, conceal, or cover up material fact", quote := "falsifies, conceals, or covers up" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1035», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "whoever", what := "not make materially false, fictitious, or fraudulent statements", quote := "makes any materially false, fictitious, or fraudulent" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1035», "b", some 3⟩, rules := [{ kind := .definition, who := "health care benefit program", what := "meaning given such term in referenced section", refs := [⟨UsLaw.Usc.T18.«s24», "b", some 3⟩], quote := "the term “health care benefit program” has the meaning" }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s1719», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under this title for unauthorized use of franking privilege", quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1720 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1720»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1720», "", none⟩, rules := [{ kind := .penalty, who := "Postal Service employee", what := "fine under this title, imprisonment up to 3 years, or both", cond := ["offender is employed in Postal Service"], amt := "<= 3 years", quote := "he shall be fined under this" },
+        { kind := .penalty, who := "violator", what := "fine under this title, imprisonment up to 1 year, or both", exc := ["employed in Postal Service"], amt := "<= 1 year", quote := "Shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1721 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1721»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1721», "", none⟩, rules := [{ kind := .penalty, who := "Postal Service officer or employee", what := "fine under this title, imprisonment up to 1 year, or both", amt := "<= 1 year", quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1722 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1722»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1722», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under this title for false evidence to secure second-class rate", quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1723 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1723»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1723», "", none⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "not admit or deliver higher-class matter without first-class postage", exc := ["authorized officer remits postage"], quote := "shall not be admitted to the" },
+        { kind := .penalty, who := "violator", what := "fine under this title for concealing higher-class matter in lower-class", quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1724 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1724»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1724», "", none⟩, rules := [{ kind := .power, who := "Postal Service", what := "require steamship mail transportation between United States and foreign ports", exc := ["otherwise provided by treaty or convention"], quote := "Postal Service may require the transportation" },
+        { kind := .duty, who := "port collector or clearance officer", what := "withhold clearance on steamship upon notice of refusal to accept mail", quote := "shall withhold clearance, until the collector" }] }],
+    worded := [none] }
+
+noncomputable def c_s1725 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1725»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1725», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under this title for depositing unpaid mail matter in letterbox", quote := "shall for each such offense be" }] }],
+    worded := [none] }
+
+noncomputable def c_s1726 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1726»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1726», "", none⟩, rules := [{ kind := .penalty, who := "postmaster or authorized receiver", what := "fine under this title, imprisonment up to 6 months, or both", amt := "<= 6 months", quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1728 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1728»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1728», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under this title, imprisonment up to 5 years, or both", amt := "<= 5 years", quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1729 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1729»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1729», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under this title for keeping unauthorized post office", quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1730 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1730»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1730», "", none⟩, rules := [{ kind := .penalty, who := "unauthorized person", what := "fine under this title, imprisonment up to 6 months, or both", amt := "<= 6 months", quote := "shall be fined under this title" },
+        { kind := .exemption, who := "theatrical, television, or motion-picture actor", what := "exempt from penalty while portraying letter carrier in production", quote := "provisions of the preceding paragraph shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s1731 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1731»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1731», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not place false mail markings on conveyances or falsely advertise mail carriage", quote := "unlawful to paint, print" },
+        { kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to six months or both", amt := "up to 6 months imprisonment", quote := "shall be fined under this title or imprisoned" }] }],
+    worded := [none] }
+
+noncomputable def c_s1732 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1732»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1732», "", none⟩, rules := [{ kind := .prohibition, who := "postmaster", what := "not improperly approve bonds, certify sureties, or make false certificates", quote := "affixes his signature to the approval" },
+        { kind := .penalty, who := "postmaster", what := "fine under title 18, imprisonment up to one year, dismissal, and disqualification", amt := "up to 1 year imprisonment", quote := "dismissed from office and disqualified" }] }],
+    worded := [none] }
+
+noncomputable def c_s1733 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1733»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1733», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly mail periodicals without prepayment of postage", exc := ["permitted by law"], quote := "knowingly mails any periodical publication without" },
+        { kind := .prohibition, who := "Postal Service officer or employee", what := "not knowingly permit mailing of periodicals without postage prepayment", exc := ["permitted by law"], quote := "knowingly permits any periodical publication to" },
+        { kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to one year or both", amt := "up to 1 year imprisonment", quote := "fined under this title, or imprisoned not" }] }],
+    worded := [none] }
+
+noncomputable def c_s1734 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1734»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1734», "", none⟩, rules := [{ kind := .prohibition, who := "editor or publisher", what := "not publish paid reading matter in second class mail without advertisement mark", quote := "prints in a publication entered as" },
+        { kind := .penalty, who := "violator", what := "fine under title 18", quote := "shall be fined under this title." }] }],
+    worded := [none] }
+
+noncomputable def c_s1735 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1735»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1735», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 5 or 10 years", amt := "up to 5 or 10 years imprisonment", refs := [⟨UsLaw.Usc.T18.«s1735», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1735», "a/2", some 2⟩], quote := "fined under this title or imprisoned not" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1735», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not willfully use mails for unlawful sexually oriented advertisements or violate regulations", quote := "willfully uses the mails for" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1735», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "not improperly transfer or use Board of Governors mailing list", quote := "sells, leases, rents, lends, exchanges" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1735», "b", some 3⟩, rules := [{ kind := .definition, who := "sexually oriented advertisement", what := "meaning given in referenced section", quote := "term “sexually oriented advertisement” shall have" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1036 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1036»,
+noncomputable def c_s1736 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1736»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1036», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1036», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "whoever", what := "not enter or attempt entering United States real property", refs := [⟨UsLaw.Usc.T18.«s1036», "b", some 5⟩], quote := "any real property belonging in whole" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1036», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "whoever", what := "not enter or attempt entering United States vessel or aircraft", refs := [⟨UsLaw.Usc.T18.«s1036», "b", some 5⟩], quote := "any vessel or aircraft belonging in whole" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1036», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "whoever", what := "not enter or attempt entering seaport secure area", refs := [⟨UsLaw.Usc.T18.«s1036», "b", some 5⟩], quote := "any secure or restricted area of any seaport" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1036», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "whoever", what := "not enter or attempt entering airport secure area", refs := [⟨UsLaw.Usc.T18.«s1036», "b", some 5⟩], quote := "any secure area of any airport" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1036», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1036», "b/1", some 6⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title, imprisonment up to 10 years, or both", cond := ["committed with intent to commit felony"], refs := [⟨UsLaw.Usc.T18.«s1036», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1036», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s1036», "a/3", some 3⟩, ⟨UsLaw.Usc.T18.«s1036», "a/4", some 4⟩], quote := "fine under this title or imprisonment for not more than 10 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1036», "b/2", some 7⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title, imprisonment up to 6 months, or both", refs := [⟨UsLaw.Usc.T18.«s1036», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1036», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s1036», "a/3", some 3⟩, ⟨UsLaw.Usc.T18.«s1036», "a/4", some 4⟩], quote := "fine under this title or imprisonment for not more than 6 months" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1036», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1036», "c/1", some 9⟩, rules := [{ kind := .definition, who := "secure area", what := "area access to which is restricted by authority", scope := "/us/usc/t18/s1036", quote := "the term “secure area” means an area" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1036», "c/2", some 10⟩, rules := [{ kind := .definition, who := "airport", what := "meaning given such term in referenced section", scope := "/us/usc/t18/s1036", quote := "the term “airport” has the meaning given" }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s1736», "a", some 0⟩, rules := [{ kind := .prohibition, who := "criminal prosecution", what := "not use natural person's compliance information as evidence against that person", exc := ["false information prosecution under subsection (c)"], refs := [⟨UsLaw.Usc.T18.«s1736», "c", some 2⟩], quote := "No information or evidence obtained by reason" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1736», "b", some 1⟩, rules := [{ kind := .effect, who := "natural person", what := "compliance act not deemed admission or used as evidence against person", exc := ["false information prosecution under subsection (c)"], refs := [⟨UsLaw.Usc.T18.«s1736», "c", some 2⟩], quote := "shall not be deemed the admission of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1736», "c", some 2⟩, rules := [{ kind := .exemption, who := "prosecutor", what := "false information prosecution may use compliance information or evidence", refs := [⟨UsLaw.Usc.T18.«s1736», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1736», "b", some 1⟩], quote := "shall not preclude the use of any" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1737 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1737»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1737», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not print, reproduce, or manufacture illicit sexually related mail matter", quote := "print, reproduce, or manufacture any sexually" },
+        { kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 5 or 10 years", amt := "up to 5 or 10 years imprisonment", quote := "fined under this title or imprisoned not" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1737», "b", some 1⟩, rules := [{ kind := .definition, who := "sexually related mail matter", what := "matter within scope of 39 U.S.C. 3008(a) or 3010(d)", quote := "term “sexually related mail matter” means" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s175 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s175»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s175», "a", some 0⟩, rules := [{ kind := .penalty, who := "whoever", what := "fine under title 18, imprisonment for life or any years, or both", cond := ["knowingly develops, produces, stockpiles, transfers, acquires, retains, or possesses biological weapon"], quote := "shall be fined under this title" },
+        { kind := .effect, who := "United States", what := "has extraterritorial jurisdiction over offense committed by or against US national", quote := "extraterritorial Federal jurisdiction over an offense" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175», "b", some 1⟩, rules := [{ kind := .penalty, who := "whoever", what := "fine under title 18, imprisonment up to 10 years, or both", cond := ["knowingly possesses agent, toxin, or delivery system not peacefully justified"], quote := "shall be fined under this title," },
+        { kind := .definition, who := "biological agent and toxin", what := "does not encompass naturally occurring uncultivated agent or toxin", quote := "do not encompass any biological agent" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175», "c", some 2⟩, rules := [{ kind := .definition, who := "for use as a weapon", what := "development, production, transfer, acquisition, retention, or possession for non-peaceful purposes", quote := "“for use as a weapon” includes" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1751 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1751»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1751», "a", some 0⟩, rules := [{ kind := .penalty, who := "killer", what := "punishment under sections 1111 and 1112 of title 18", refs := [⟨UsLaw.Usc.T18.«s1111», "", none⟩, ⟨UsLaw.Usc.T18.«s1112», "", none⟩], quote := "punished as provided by sections 1111" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1751», "b", some 1⟩, rules := [{ kind := .penalty, who := "kidnapper", what := "imprisonment for any term or life, or death if victim dies", amt := "any term, life, or death", refs := [⟨UsLaw.Usc.T18.«s1751», "a", some 0⟩], quote := "punished (1) by imprisonment for any" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1751», "c", some 2⟩, rules := [{ kind := .penalty, who := "person", what := "imprisonment for any term of years or for life for attempt", amt := "any term of years or life", refs := [⟨UsLaw.Usc.T18.«s1751», "a", some 0⟩], quote := "punished by imprisonment for any term of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1751», "d", some 3⟩, rules := [{ kind := .penalty, who := "conspirator", what := "imprisonment for any term, life, or death if victim dies", amt := "any term, life, or death", refs := [⟨UsLaw.Usc.T18.«s1751», "a", some 0⟩], quote := "each shall be punished (1) by" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1751», "e", some 4⟩, rules := [{ kind := .penalty, who := "assailant of subsection (a)(1) person", what := "fine under title 18, imprisonment up to ten years, or both", amt := "up to 10 years imprisonment", refs := [⟨UsLaw.Usc.T18.«s1751», "a", some 0⟩], quote := "fined under this title, or imprisoned" },
+        { kind := .penalty, who := "assailant of subsection (a)(2) person", what := "fine under title 18 and imprisonment up to 1 or 10 years", amt := "up to 1 or 10 years imprisonment", refs := [⟨UsLaw.Usc.T18.«s1751», "a", some 0⟩], quote := "fined under this title, or imprisoned not more than one year" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1751», "f", some 5⟩, rules := [{ kind := .definition, who := "President-elect and Vice-President-elect", what := "apparent successful candidates ascertained from general election results", quote := "terms “President-elect” and “Vice-President-elect” as used" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1751», "g", some 6⟩, rules := [{ kind := .power, who := "Attorney General", what := "pay up to $100,000 for violation information and services", amt := "up to $100,000", refs := [⟨UsLaw.Usc.T18.«s1751», "a", some 0⟩], quote := "authorized to pay an amount not" },
+        { kind := .exemption, who := "government officer or employee", what := "ineligible for payment for info furnished in performance of official duties", quote := "shall not be eligible for payment" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1751», "h", some 7⟩, rules := [{ kind := .effect, who := "State or local authority jurisdiction", what := "suspended upon assertion of Federal jurisdiction until Federal action terminated", quote := "shall suspend the exercise of jurisdiction by" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1751», "i", some 8⟩, rules := [{ kind := .duty, who := "Federal Bureau of Investigation", what := "investigate violations of this section", quote := "Violations of this section shall be investigated" },
+        { kind := .permission, who := "Federal Bureau of Investigation", what := "request assistance from any Federal, State, or local agency", quote := "Assistance may be requested from any Federal" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1751», "j", some 9⟩, rules := [{ kind := .effect, who := "Government", what := "need not prove defendant knew victim was protected official", quote := "Government need not prove that the defendant" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1751», "k", some 10⟩, rules := [{ kind := .effect, who := "United States", what := "extraterritorial jurisdiction exists over conduct prohibited by this section", quote := "extraterritorial jurisdiction over the conduct prohibited" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s1037 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1037»,
+noncomputable def c_s1752 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1752»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "whoever", what := "not access protected computer without authorization sending commercial email", refs := [⟨UsLaw.Usc.T18.«s1037», "b", some 6⟩], quote := "accesses a protected computer without authorization" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "whoever", what := "not use protected computer to relay deceptive commercial email", refs := [⟨UsLaw.Usc.T18.«s1037», "b", some 6⟩], quote := "uses a protected computer to relay or retransmit" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "whoever", what := "not materially falsify header info sending commercial email", refs := [⟨UsLaw.Usc.T18.«s1037», "b", some 6⟩], quote := "materially falsifies header information" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "whoever", what := "not register falsified accounts/domains and transmit commercial email", refs := [⟨UsLaw.Usc.T18.«s1037», "b", some 6⟩], quote := "registers, using information that materially falsifies" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "whoever", what := "not falsely claim 5+ IP addresses and transmit commercial email", refs := [⟨UsLaw.Usc.T18.«s1037», "b", some 6⟩], quote := "falsely represents oneself to be the registrant" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "b/1", some 7⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)", what := "fine, imprisonment up to 5 years, or both", cond := ["felony furtherance or prior conviction"], refs := [⟨UsLaw.Usc.T18.«s1037», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1037», "b/1/A", some 8⟩, ⟨UsLaw.Usc.T18.«s1037», "b/1/B", some 9⟩], quote := "a fine under this title, imprisonment for not more than 5 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "b/1/A", some 8⟩, rules := [{ kind := .other, who := "offender under subsection (a)", what := "offense committed in furtherance of felony", quote := "the offense is committed in furtherance" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "b/1/B", some 9⟩, rules := [{ kind := .other, who := "offender under subsection (a)", what := "defendant has qualifying prior conviction", quote := "the defendant has previously been convicted" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "b/2", some 10⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)", what := "fine, imprisonment up to 3 years, or both", cond := ["specified condition met"], refs := [⟨UsLaw.Usc.T18.«s1037», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1037», "b/2/A", some 11⟩, ⟨UsLaw.Usc.T18.«s1037», "b/2/B", some 12⟩, ⟨UsLaw.Usc.T18.«s1037», "b/2/C", some 13⟩, ⟨UsLaw.Usc.T18.«s1037», "b/2/D", some 14⟩, ⟨UsLaw.Usc.T18.«s1037», "b/2/E", some 15⟩, ⟨UsLaw.Usc.T18.«s1037», "b/2/F", some 16⟩], quote := "a fine under this title, imprisonment for not more than 3 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "b/2/A", some 11⟩, rules := [{ kind := .other, who := "offender under subsection (a)", what := "offense is under subsection (a)(1)", refs := [⟨UsLaw.Usc.T18.«s1037», "a/1", some 1⟩], quote := "the offense is an offense under subsection (a)(1)" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "b/2/B", some 12⟩, rules := [{ kind := .other, who := "offender under subsection (a)", what := "offense under (a)(4) involved threshold falsified registrations", refs := [⟨UsLaw.Usc.T18.«s1037», "a/4", some 4⟩], quote := "involved 20 or more falsified electronic mail" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "b/2/C", some 13⟩, rules := [{ kind := .other, who := "offender under subsection (a)", what := "volume exceeded 2,500/day, 25,000/month, or 250,000/year", amt := ">2,500/day; >25,000/30-days; >250,000/yr", quote := "volume of electronic mail messages transmitted" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "b/2/D", some 14⟩, rules := [{ kind := .other, who := "offender under subsection (a)", what := "offense caused aggregate loss of $5,000 or more", amt := ">= $5,000", quote := "caused loss to one or more persons aggregating $5,000" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "b/2/E", some 15⟩, rules := [{ kind := .other, who := "offender under subsection (a)", what := "individual obtained anything of value aggregating $5,000+", amt := ">= $5,000", quote := "obtained anything of value aggregating $5,000" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "b/2/F", some 16⟩, rules := [{ kind := .other, who := "offender under subsection (a)", what := "defendant was organizer or leader of 3+ persons", quote := "undertaken by the defendant in concert with three" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "b/3", some 17⟩, rules := [{ kind := .penalty, who := "offender under subsection (a)", what := "fine under title, imprisonment up to 1 year, or both", refs := [⟨UsLaw.Usc.T18.«s1037», "a", some 0⟩], quote := "a fine under this title or imprisonment for not more than 1 year" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "c", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "c/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "c/1/A", some 20⟩, rules := [{ kind := .duty, who := "court", what := "order defendant forfeit gross proceeds of offense", quote := "any property, real or personal, constituting or traceable" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "c/1/B", some 21⟩, rules := [{ kind := .duty, who := "court", what := "order defendant forfeit equipment/software used to facilitate offense", quote := "any equipment, software, or other technology used" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "c/2", some 22⟩, rules := [{ kind := .procedure, who := "United States", what := "criminal forfeiture procedures apply to proceedings under section", quote := "The procedures set forth in section 413" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "d", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "d/1", some 24⟩, rules := [{ kind := .definition, who := "loss", what := "meaning given that term in referenced section", scope := "/us/usc/t18/s1037", quote := "The term “loss” has the meaning given" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "d/2", some 25⟩, rules := [{ kind := .definition, who := "materially", what := "header or registration information altered impairing ability to identify", scope := "/us/usc/t18/s1037", refs := [⟨UsLaw.Usc.T18.«s1037», "a/3", some 3⟩, ⟨UsLaw.Usc.T18.«s1037», "a/4", some 4⟩], quote := "header information or registration information is materially falsified" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "d/3", some 26⟩, rules := [{ kind := .definition, who := "multiple", what := "100 messages/24h, >1,000 messages/30d, or >10,000 messages/year", scope := "/us/usc/t18/s1037", quote := "The term “multiple” means more than 100" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1037», "d/4", some 27⟩, rules := [{ kind := .definition, who := "other terms", what := "meaning given by section 3 of CAN-SPAM Act", scope := "/us/usc/t18/s1037", quote := "Any other term has the meaning given" }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly enter or remain in restricted building or grounds without authority", quote := "knowingly enters or remains in any" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly engage in disruptive conduct impeding Government business at restricted grounds", quote := "engages in disorderly or disruptive conduct" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly obstruct ingress or egress to or from restricted grounds", quote := "obstructs or impedes ingress or egress" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly engage in physical violence in restricted building or grounds", quote := "knowingly engages in any act of physical" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "not intentionally operate unmanned aircraft system within or above restricted grounds", quote := "operates an unmanned aircraft system with" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "b/1/A", some 8⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 10 years or both", amt := "up to 10 years imprisonment", refs := [⟨UsLaw.Usc.T18.«s1752», "a", some 0⟩], quote := "uses or carries a deadly or dangerous" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "b/1/B", some 9⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 10 years or both", amt := "up to 10 years imprisonment", refs := [⟨UsLaw.Usc.T18.«s1752», "a", some 0⟩], quote := "offense results in significant bodily injury" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "b/2", some 10⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to one year or both", amt := "up to 1 year imprisonment", refs := [⟨UsLaw.Usc.T18.«s1752», "a", some 0⟩], quote := "fine under this title or imprisonment for not more than one year" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "c/1", some 12⟩, rules := [{ kind := .definition, who := "restricted buildings or grounds", what := "posted, cordoned off, or otherwise restricted area described in subparagraphs", refs := [⟨UsLaw.Usc.T18.«s1752», "c/1/A", some 13⟩, ⟨UsLaw.Usc.T18.«s1752», "c/1/B", some 14⟩, ⟨UsLaw.Usc.T18.«s1752», "c/1/C", some 15⟩], quote := "term “restricted buildings or grounds” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "c/1/A", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "c/1/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "c/1/C", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1752», "c/2", some 16⟩, rules := [{ kind := .definition, who := "other person protected by the Secret Service", what := "person authorized for Secret Service protection who has not declined it", quote := "term “other person protected by the Secret" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s175a : Coverage :=
+  { sec := UsLaw.Usc.T18.«s175a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s175a», "", none⟩, rules := [{ kind := .power, who := "Attorney General", what := "request Secretary of Defense assistance in biological weapon emergency", quote := "Attorney General may request the Secretary" }] }],
+    worded := [none] }
+
+noncomputable def c_s175b : Coverage :=
+  { sec := UsLaw.Usc.T18.«s175b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "a/1/A", some 2⟩, rules := [{ kind := .prohibition, who := "restricted person", what := "ship, transport, or possess covered agent or toxin in commerce", refs := [⟨UsLaw.Usc.T18.«s175b», "a/2", some 4⟩], quote := "ship, transport, or possess in or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "a/1/B", some 3⟩, rules := [{ kind := .prohibition, who := "restricted person", what := "receive covered agent or toxin shipped or transported in commerce", refs := [⟨UsLaw.Usc.T18.«s175b», "a/2", some 4⟩], quote := "receive any biological agent or toxin" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "a/2/A", some 5⟩, rules := [{ kind := .definition, who := "biological agent or toxin described in this paragraph", what := "listed select biological agent or toxin under 42 CFR part 73", quote := "listed as a non-overlap or overlap" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "a/2/B", some 6⟩, rules := [{ kind := .definition, who := "biological agent or toxin described in this paragraph", what := "agent not excluded or exempted under 42 CFR part 73", quote := "not excluded or exempted under part" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "a/3", some 7⟩, rules := [{ kind := .penalty, who := "whoever", what := "fine under title 18, imprisonment up to 10 years, or both", cond := ["knowingly violates section 175b"], exc := ["duly authorized United States governmental activity"], refs := [⟨UsLaw.Usc.T18.«s175b», "", none⟩], quote := "shall be fined as provided in" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "b", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "b/1", some 9⟩, rules := [{ kind := .penalty, who := "whoever", what := "fine under title 18, imprisonment up to 5 years, or both", cond := ["transfers select agent to person known or believed unregistered"], quote := "transfers a select agent to a" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "b/2", some 10⟩, rules := [{ kind := .penalty, who := "whoever", what := "fine under title 18, imprisonment up to 5 years, or both", cond := ["transfers listed agricultural agent/toxin to known/believed unregistered person"], quote := "transfers a biological agent or toxin" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "c/1", some 12⟩, rules := [{ kind := .penalty, who := "whoever", what := "fine under title 18, imprisonment up to 5 years, or both", cond := ["knowingly possesses unregistered select agent"], quote := "knowingly possesses a biological agent or toxin where such agent or toxin is a select agent" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "c/2", some 13⟩, rules := [{ kind := .penalty, who := "whoever", what := "fine under title 18, imprisonment up to 5 years, or both", cond := ["knowingly possesses unregistered listed agricultural agent or toxin"], quote := "knowingly possesses a biological agent or toxin where such agent or toxin is a biological agent or toxin listed" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "d/1", some 15⟩, rules := [{ kind := .definition, who := "select agent", what := "biological agent or toxin to which subsection (a) applies, excluding uncultivated", refs := [⟨UsLaw.Usc.T18.«s175b», "a", some 0⟩], quote := "“select agent” means a biological agent" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "d/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "d/2/A", some 17⟩, rules := [{ kind := .definition, who := "restricted person", what := "individual under indictment for crime punishable by imprisonment exceeding 1 year", quote := "under indictment for a crime punishable" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "d/2/B", some 18⟩, rules := [{ kind := .definition, who := "restricted person", what := "individual convicted of crime punishable by imprisonment exceeding 1 year", quote := "convicted in any court of a" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "d/2/C", some 19⟩, rules := [{ kind := .definition, who := "restricted person", what := "fugitive from justice", quote := "is a fugitive from justice" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "d/2/D", some 20⟩, rules := [{ kind := .definition, who := "restricted person", what := "unlawful user of any controlled substance", quote := "unlawful user of any controlled substance" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "d/2/E", some 21⟩, rules := [{ kind := .definition, who := "restricted person", what := "alien illegally or unlawfully in the United States", quote := "alien illegally or unlawfully in the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "d/2/F", some 22⟩, rules := [{ kind := .definition, who := "restricted person", what := "individual adjudicated as mental defective or committed to mental institution", quote := "adjudicated as a mental defective or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "d/2/G/i", some 24⟩, rules := [{ kind := .definition, who := "restricted person", what := "non-LPR alien national or agent of state sponsor of terrorism", quote := "alien (other than an alien lawfully" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "d/2/H", some 25⟩, rules := [{ kind := .definition, who := "restricted person", what := "individual discharged from Armed Services under dishonorable conditions", quote := "discharged from the Armed Services of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "d/2/I", some 26⟩, rules := [{ kind := .definition, who := "restricted person", what := "member or agent of terrorist organization", quote := "member of, acts for or on" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "d/3", some 27⟩, rules := [{ kind := .definition, who := "alien", what := "has same meaning as in INA section 101(a)(3)", quote := "“alien” has the same meaning as" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175b», "d/4", some 28⟩, rules := [{ kind := .definition, who := "lawfully admitted for permanent residence", what := "has same meaning as in INA section 101(a)(20)", quote := "“lawfully admitted for permanent residence” has" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s175c : Coverage :=
+  { sec := UsLaw.Usc.T18.«s175c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s175c», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s175c», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "knowingly produce, engineer, acquire, transfer, receive, possess, import, export, use variola", exc := ["/us/usc/t18/s175c/a/2"], refs := [⟨UsLaw.Usc.T18.«s175c», "a/2", some 2⟩], quote := "unlawful for any person to knowingly" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175c», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "Secretary of Health and Human Services", what := "subsection (a) does not apply to conduct by or under authority", refs := [⟨UsLaw.Usc.T18.«s175c», "a", some 0⟩], quote := "conduct by, or under the authority" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175c», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s175c», "b/1", some 4⟩, rules := [{ kind := .effect, who := "United States", what := "has jurisdiction over subsection (a) conduct", cond := ["offense occurs in or affects interstate or foreign commerce"], refs := [⟨UsLaw.Usc.T18.«s175c», "a", some 0⟩], quote := "offense occurs in or affects interstate" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175c», "b/2", some 5⟩, rules := [{ kind := .effect, who := "United States", what := "has jurisdiction over subsection (a) conduct", cond := ["offense occurs outside US and committed by US national"], refs := [⟨UsLaw.Usc.T18.«s175c», "a", some 0⟩], quote := "offense occurs outside of the United" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175c», "b/3", some 6⟩, rules := [{ kind := .effect, who := "United States", what := "has jurisdiction over subsection (a) conduct", cond := ["offense committed against US national outside US"], refs := [⟨UsLaw.Usc.T18.«s175c», "a", some 0⟩], quote := "offense is committed against a national" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175c», "b/4", some 7⟩, rules := [{ kind := .effect, who := "United States", what := "has jurisdiction over subsection (a) conduct", cond := ["offense committed against property owned, leased, or used by US"], refs := [⟨UsLaw.Usc.T18.«s175c», "a", some 0⟩], quote := "offense is committed against any property" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175c», "b/5", some 8⟩, rules := [{ kind := .effect, who := "United States", what := "has jurisdiction over subsection (a) conduct", cond := ["offender aids, abets, or conspires with person subject to jurisdiction"], refs := [⟨UsLaw.Usc.T18.«s175c», "a", some 0⟩], quote := "offender aids or abets any person" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175c», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s175c», "c/1", some 10⟩, rules := [{ kind := .penalty, who := "any person", what := "fine up to $2,000,000, imprisonment 25 years to life", cond := ["violates, attempts or conspires to violate subsection (a)"], amt := "$2,000,000", refs := [⟨UsLaw.Usc.T18.«s175c», "a", some 0⟩], quote := "shall be fined not more than $2,000,000 and shall be sentenced to a term of imprisonment not less than 25" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175c», "c/2", some 11⟩, rules := [{ kind := .penalty, who := "any person", what := "fine up to $2,000,000, imprisonment 30 years to life", cond := ["uses, attempts/conspires to use, or threatens with variola virus"], amt := "$2,000,000", refs := [⟨UsLaw.Usc.T18.«s175c», "a", some 0⟩], quote := "shall be fined not more than $2,000,000 and imprisoned for not less than 30" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175c», "c/3", some 12⟩, rules := [{ kind := .penalty, who := "person", what := "fine up to $2,000,000 and imprisonment for life", cond := ["death of another results from violation of subsection (a)"], amt := "$2,000,000", refs := [⟨UsLaw.Usc.T18.«s175c», "a", some 0⟩], quote := "fined not more than $2,000,000 and punished by imprisonment for life" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s175c», "d", some 13⟩, rules := [{ kind := .definition, who := "variola virus", what := "smallpox-causing virus or derivative containing >85% gene sequence of variola", quote := "“variola virus” means a virus that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s176 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s176»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s176», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s176», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s176», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "Attorney General", what := "request warrant authorizing seizure of biological agent, toxin, or delivery system", cond := ["pertains to conduct prohibited under ref"], refs := [⟨UsLaw.Usc.T18.«s176», "a/2", some 4⟩], quote := "may request the issuance, in the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s176», "a/1/B", some 3⟩, rules := [{ kind := .power, who := "Attorney General", what := "request warrant authorizing seizure of biological agent, toxin, or delivery system", cond := ["has no apparent justification for peaceful purposes"], refs := [⟨UsLaw.Usc.T18.«s176», "a/2", some 4⟩], quote := "may request the issuance, in the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s176», "a/2", some 4⟩, rules := [{ kind := .power, who := "Attorney General", what := "seize and destroy biological agent, toxin, or delivery system", cond := ["in exigent circumstances", "upon probable cause without warrant"], refs := [⟨UsLaw.Usc.T18.«s176», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T18.«s176», "a/1/B", some 3⟩], quote := "seizure and destruction of any biological" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s176», "b", some 5⟩, rules := [{ kind := .effect, who := "property seized pursuant to subsection (a)", what := "forfeited to United States after notice and hearing opportunity", refs := [⟨UsLaw.Usc.T18.«s176», "a", some 0⟩], quote := "shall be forfeited to the United States" },
+        { kind := .procedure, who := "Government", what := "bear burden of persuasion by preponderance of evidence at hearing", quote := "Government shall bear the burden of persuasion" },
+        { kind := .procedure, who := "customs laws forfeiture provisions", what := "extend to seizure or forfeiture under this section", exc := ["inconsistent herewith"], quote := "same procedures and provisions of law" },
+        { kind := .power, who := "Attorney General", what := "provide for destruction or disposition of seized and forfeited property", quote := "Attorney General may provide for the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s176», "c", some 6⟩, rules := [{ kind := .right, who := "potential claimant", what := "assert affirmative defense against forfeiture", cond := ["property for peaceful purpose and reasonable type/quantity"], refs := [⟨UsLaw.Usc.T18.«s176», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T18.«s176», "c/1", some 7⟩, ⟨UsLaw.Usc.T18.«s176», "c/2", some 8⟩], quote := "It is an affirmative defense against" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s176», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s176», "c/2", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s1761 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1761»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1761», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly transport convict-made goods in interstate commerce or import them", exc := ["goods made by paroled, supervised, or probation convicts"], quote := "transports in interstate commerce or from any" },
+        { kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to two years or both", amt := "up to 2 years imprisonment", quote := "fined under this title or imprisoned not" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1761», "b", some 1⟩, rules := [{ kind := .exemption, who := "agricultural commodities and institutional government goods", what := "chapter does not apply to specified commodities and institutional goods", quote := "This chapter shall not apply to agricultural" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1761», "c", some 2⟩, rules := [{ kind := .exemption, who := "qualifying prison work pilot project goods", what := "chapter does not apply to goods made by qualifying prisoners", refs := [⟨UsLaw.Usc.T18.«s1761», "c/1", some 3⟩, ⟨UsLaw.Usc.T18.«s1761», "c/2", some 4⟩, ⟨UsLaw.Usc.T18.«s1761», "c/3", some 9⟩, ⟨UsLaw.Usc.T18.«s1761», "c/4", some 10⟩], quote := "this chapter shall not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1761», "c/1", some 3⟩, rules := [{ kind := .definition, who := "qualifying prison work pilot projects", what := "not more than 50 pilot projects designated by BJA Director", amt := "not more than 50", quote := "not more than 50 prison work" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1761», "c/2", some 4⟩, rules := [{ kind := .effect, who := "qualifying wages", what := "must meet local prevailing rate; aggregate deductions capped at 80 percent", amt := "deductions capped at 80 percent", refs := [⟨UsLaw.Usc.T18.«s1761», "c/2/A", some 5⟩, ⟨UsLaw.Usc.T18.«s1761», "c/2/B", some 6⟩, ⟨UsLaw.Usc.T18.«s1761», "c/2/C", some 7⟩, ⟨UsLaw.Usc.T18.«s1761», "c/2/D", some 8⟩], quote := "received wages at a rate which is" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1761», "c/2/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1761», "c/2/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1761», "c/2/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1761», "c/2/D", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1761», "c/3", some 9⟩, rules := [{ kind := .right, who := "participating convict", what := "participate in employment benefits, but not unemployment compensation while incarcerated", quote := "right to participate in benefits made available" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1761», "c/4", some 10⟩, rules := [{ kind := .effect, who := "prisoner participation", what := "must be voluntary with advance agreement to deductions and financial arrangements", quote := "participated in such employment voluntarily and" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1761», "d", some 11⟩, rules := [{ kind := .exemption, who := "FPI Board pilot project goods", what := "section does not apply to qualifying FPI Board pilot project goods", quote := "This section shall not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1761», "e", some 12⟩, rules := [{ kind := .definition, who := "State", what := "State, commonwealth, territory, or possession of the United States", quote := "term “State” means a State of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s1762 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1762»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1762», "a", some 0⟩, rules := [{ kind := .duty, who := "shipper or transporter", what := "plainly mark outside of packages containing convict-made goods in commerce", exc := ["goods made by convicts on parole or probation"], quote := "packages containing any goods, wares, or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1762», "b", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 and forfeiture of illegally transported goods", quote := "Whoever violates this section shall be fined" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s177 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s177»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s177», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s177», "a/1", some 1⟩, rules := [{ kind := .right, who := "United States", what := "obtain civil injunction against prohibited conduct", quote := "United States may obtain in a" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s177», "a/2", some 2⟩, rules := [{ kind := .right, who := "United States", what := "obtain civil injunction against preparation, solicitation, attempt, threat, or conspiracy", quote := "United States may obtain in a" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s177», "a/3", some 3⟩, rules := [{ kind := .right, who := "United States", what := "obtain civil injunction against development, production, stockpiling, acquisition, or possession", cond := ["no apparent justification for peaceful purposes"], quote := "United States may obtain in a" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s177», "b", some 4⟩, rules := [{ kind := .right, who := "defendant", what := "assert affirmative defense against injunction", cond := ["conduct for peaceful purpose and reasonable type/quantity"], refs := [⟨UsLaw.Usc.T18.«s177», "a/3", some 3⟩, ⟨UsLaw.Usc.T18.«s177», "b/1", some 5⟩, ⟨UsLaw.Usc.T18.«s177», "b/2", some 6⟩], quote := "It is an affirmative defense against" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s177», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s177», "b/2", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s178 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s178»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s178», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s178», "1", some 0⟩, rules := [{ kind := .definition, who := "biological agent", what := "microorganism, infectious substance, or component causing organism damage or deterioration", refs := [⟨UsLaw.Usc.T18.«s178», "1/A", some 1⟩, ⟨UsLaw.Usc.T18.«s178», "1/B", some 2⟩, ⟨UsLaw.Usc.T18.«s178», "1/C", some 3⟩], quote := "the term “biological agent” means any" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s178», "1/A", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s178», "1/B", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s178», "1/C", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s178», "2", some 4⟩, rules := [{ kind := .definition, who := "toxin", what := "toxic material or product of organisms or recombinant or synthesized molecules", refs := [⟨UsLaw.Usc.T18.«s178», "2/A", some 5⟩, ⟨UsLaw.Usc.T18.«s178», "2/B", some 6⟩], quote := "the term “toxin” means the toxic" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s178», "2/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s178», "2/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s178», "3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s178», "3/A", some 8⟩, rules := [{ kind := .definition, who := "delivery system", what := "apparatus, equipment, device, or means designed to deliver biological agent, toxin, or vector", quote := "any apparatus, equipment, device, or means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s178», "3/B", some 9⟩, rules := [{ kind := .definition, who := "delivery system", what := "any vector", quote := "any vector" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s178», "4", some 10⟩, rules := [{ kind := .definition, who := "vector", what := "living organism or molecule capable of carrying biological agent or toxin", quote := "the term “vector” means a living" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s178», "5", some 11⟩, rules := [{ kind := .definition, who := "national of the United States", what := "meaning prescribed in section 101(a)(22) of Immigration and Nationality Act", quote := "the term “national of the United" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s1791 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1791»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not unlawfully provide or attempt to provide prohibited object to inmate", quote := "provides to an inmate of a prison" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "prison inmate", what := "not make, possess, obtain, or attempt to make or obtain prohibited object", quote := "makes, possesses, or obtains, or attempts" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "b/1", some 4⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 20 years or both", amt := "up to 20 years imprisonment", refs := [⟨UsLaw.Usc.T18.«s1791», "d/1/C", some 14⟩], quote := "imprisonment for not more than 20 years" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "b/2", some 5⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 10 years or both", amt := "up to 10 years imprisonment", refs := [⟨UsLaw.Usc.T18.«s1791», "d/1/A", some 12⟩], quote := "imprisonment for not more than 10 years" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "b/3", some 6⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 5 years or both", amt := "up to 5 years imprisonment", refs := [⟨UsLaw.Usc.T18.«s1791», "d/1/B", some 13⟩], quote := "imprisonment for not more than 5 years" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "b/4", some 7⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to one year or both", amt := "up to 1 year imprisonment", refs := [⟨UsLaw.Usc.T18.«s1791», "d/1/D", some 15⟩, ⟨UsLaw.Usc.T18.«s1791», "d/1/E", some 16⟩, ⟨UsLaw.Usc.T18.«s1791», "d/1/F", some 17⟩], quote := "imprisonment for not more than one year" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "b/5", some 8⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 6 months or both", amt := "up to 6 months imprisonment", refs := [⟨UsLaw.Usc.T18.«s1791», "d/1/G", some 18⟩], quote := "imprisonment for not more than 6 months" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "c", some 9⟩, rules := [{ kind := .effect, who := "sentence", what := "controlled substance violation sentence must be consecutive to other drug sentences", refs := [⟨UsLaw.Usc.T18.«s1791», "b", some 3⟩], quote := "shall be consecutive to any other sentence" },
+        { kind := .effect, who := "inmate sentence", what := "sentence for violation by inmate must run consecutive to current sentence", refs := [⟨UsLaw.Usc.T18.«s1791», "b", some 3⟩], quote := "consecutive to the sentence being served" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "d/1", some 11⟩, rules := [{ kind := .definition, who := "prohibited object", what := "object specified in subparagraphs (A) through (G)", refs := [⟨UsLaw.Usc.T18.«s1791», "d/1/A", some 12⟩, ⟨UsLaw.Usc.T18.«s1791», "d/1/B", some 13⟩, ⟨UsLaw.Usc.T18.«s1791», "d/1/C", some 14⟩, ⟨UsLaw.Usc.T18.«s1791», "d/1/D", some 15⟩, ⟨UsLaw.Usc.T18.«s1791», "d/1/E", some 16⟩, ⟨UsLaw.Usc.T18.«s1791», "d/1/F", some 17⟩, ⟨UsLaw.Usc.T18.«s1791», "d/1/G", some 18⟩], quote := "term “prohibited object” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "d/1/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "d/1/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "d/1/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "d/1/D", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "d/1/E", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "d/1/F", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "d/1/G", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "d/2", some 19⟩, rules := [{ kind := .definition, who := "ammunition, firearm, and destructive device", what := "meanings given in referenced section", quote := "terms “ammunition”, “firearm”, and “destructive device”" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "d/3", some 20⟩, rules := [{ kind := .definition, who := "controlled substance and narcotic drug", what := "meanings given in section 102 of Controlled Substances Act", quote := "terms “controlled substance” and “narcotic drug”" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1791», "d/4", some 21⟩, rules := [{ kind := .definition, who := "prison", what := "Federal correctional, detention, penal facility, or Attorney General contract facility", quote := "term “prison” means a Federal correctional" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s1792 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1792»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1792», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not instigate, assist, or conspire to cause mutiny or riot in Federal facility", quote := "instigates, connives, willfully attempts to cause" },
+        { kind := .penalty, who := "violator", what := "imprisonment up to ten years or fine under title 18 or both", amt := "up to 10 years imprisonment", quote := "imprisoned not more than ten years or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1793 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1793»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1793», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not go upon Bureau of Prisons land or facility without authority", quote := "goes upon a reservation, land, or" },
+        { kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to six months or both", amt := "up to 6 months imprisonment", quote := "fined under this title or imprisoned not" }] }],
+    worded := [none] }
+
+noncomputable def c_s18 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s18»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s18», "", none⟩, rules := [{ kind := .definition, who := "organization", what := "person other than an individual", scope := "title 18", quote := "means a person other than an" }] }],
+    worded := [none] }
+
+noncomputable def c_s1801 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1801»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1801», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly capture image of private area without consent where privacy expected", scope := "special maritime and territorial jurisdiction", quote := "intent to capture an image of a" },
+        { kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to one year or both", amt := "up to 1 year imprisonment", quote := "fined under this title or imprisoned not" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1801», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1801», "b/1", some 2⟩, rules := [{ kind := .definition, who := "capture", what := "videotape, photograph, film, record by any means, or broadcast", quote := "term “capture”, with respect to an" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1801», "b/2", some 3⟩, rules := [{ kind := .definition, who := "broadcast", what := "electronically transmit visual image intending it be viewed by persons", quote := "term “broadcast” means to electronically transmit" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1801», "b/3", some 4⟩, rules := [{ kind := .definition, who := "a private area of the individual", what := "naked or undergarment clad genitals, pubic area, buttocks, or female breast", quote := "term “a private area of the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1801», "b/4", some 5⟩, rules := [{ kind := .definition, who := "female breast", what := "any portion of the female breast below top of areola", quote := "term “female breast” means any portion" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1801», "b/5", some 6⟩, rules := [{ kind := .definition, who := "under circumstances in which that individual has a reasonable expectation of privacy", what := "circumstances described in subparagraph (A) or (B)", refs := [⟨UsLaw.Usc.T18.«s1801», "b/5/A", some 7⟩, ⟨UsLaw.Usc.T18.«s1801», "b/5/B", some 8⟩], quote := "term “under circumstances in which that" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1801», "b/5/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1801», "b/5/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1801», "c", some 9⟩, rules := [{ kind := .exemption, who := "law enforcement, correctional, or intelligence activity", what := "section does not prohibit lawful law enforcement, correctional, or intelligence activity", quote := "section does not prohibit any lawful law" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s1831 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1831»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1831», "a", some 0⟩, rules := [{ kind := .penalty, who := "individual violator", what := "fine up to $5,000,000 or imprisonment up to 15 years or both", exc := ["organization violator under subsection (b)"], amt := "up to $5,000,000 fine, up to 15 years imprisonment", refs := [⟨UsLaw.Usc.T18.«s1831», "b", some 6⟩], quote := "fined not more than $5,000,000 or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1831», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly misappropriate trade secret intending or knowing benefit to foreign entity", quote := "steals, or without authorization appropriates, takes" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1831», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly copy, replicate, or transmit trade secret to benefit foreign entity", quote := "without authorization copies, duplicates, sketches" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1831», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly receive, buy, or possess stolen trade secret to benefit foreign entity", quote := "receives, buys, or possesses a trade" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1831», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "not attempt to commit economic espionage offenses", refs := [⟨UsLaw.Usc.T18.«s1831», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1831», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s1831», "a/3", some 3⟩], quote := "attempts to commit any offense described" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1831», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "not conspire to commit economic espionage offenses", refs := [⟨UsLaw.Usc.T18.«s1831», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1831», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s1831», "a/3", some 3⟩], quote := "conspires with one or more other" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1831», "b", some 6⟩, rules := [{ kind := .penalty, who := "organization", what := "fine up to greater of $10,000,000 or 3 times value of stolen trade secret", amt := "greater of $10,000,000 or 3x value", refs := [⟨UsLaw.Usc.T18.«s1831», "a", some 0⟩], quote := "fined not more than the greater of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s1832 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1832»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1832», "a", some 0⟩, rules := [{ kind := .penalty, who := "individual violator", what := "fine under title 18 or imprisonment up to 10 years or both", exc := ["organization violator under subsection (b)"], amt := "up to 10 years imprisonment", refs := [⟨UsLaw.Usc.T18.«s1832», "b", some 6⟩], quote := "fined under this title or imprisoned not" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1832», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly steal trade secret with intent to convert and injure owner", quote := "steals, or without authorization appropriates, takes" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1832», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly duplicate or transmit commerce trade secret without authorization", quote := "without authorization copies, duplicates, sketches, draws" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1832», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly receive commerce trade secret knowing it was misappropriated", quote := "receives, buys, or possesses such information" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1832», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "not attempt to commit trade secret theft offenses", refs := [⟨UsLaw.Usc.T18.«s1832», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1832», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s1832», "a/3", some 3⟩], quote := "attempts to commit any offense described in" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1832», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "not conspire to commit trade secret theft offenses", refs := [⟨UsLaw.Usc.T18.«s1832», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1832», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s1832», "a/3", some 3⟩], quote := "conspires with one or more other persons" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1832», "b", some 6⟩, rules := [{ kind := .penalty, who := "organization", what := "fine up to greater of $5,000,000 or 3 times value of stolen trade secret", amt := "greater of $5,000,000 or 3x value", refs := [⟨UsLaw.Usc.T18.«s1832», "a", some 0⟩], quote := "fined not more than the greater of $5,000,000" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s1833 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1833»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "governmental entity", what := "chapter does not prohibit or create private action", quote := "This chapter does not prohibit or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "person", what := "chapter does not prohibit trade secret disclosure", refs := [⟨UsLaw.Usc.T18.«s1833», "b", some 3⟩], quote := "disclosure of a trade secret in" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b/1", some 4⟩, rules := [{ kind := .exemption, who := "individual", what := "not liable under trade secret law for disclosure", refs := [⟨UsLaw.Usc.T18.«s1833», "b/1/A", some 5⟩, ⟨UsLaw.Usc.T18.«s1833», "b/1/B", some 8⟩], quote := "shall not be held criminally or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b/1/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b/1/A/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b/1/A/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b/1/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b/2", some 9⟩, rules := [{ kind := .permission, who := "individual", what := "disclose trade secret to attorney and court", cond := ["individual files anti-retaliation suit", "satisfies seal and non-disclosure conditions"], refs := [⟨UsLaw.Usc.T18.«s1833», "b/2/A", some 10⟩, ⟨UsLaw.Usc.T18.«s1833», "b/2/B", some 11⟩], quote := "may disclose the trade secret to" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b/2/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b/2/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b/3/A", some 13⟩, rules := [{ kind := .duty, who := "employer", what := "provide notice of immunity in trade secret agreements", quote := "shall provide notice of the immunity" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b/3/B", some 14⟩, rules := [{ kind := .effect, who := "employer", what := "cross-reference to policy document satisfies notice requirement", quote := "considered to be in compliance with" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b/3/C", some 15⟩, rules := [{ kind := .prohibition, who := "employer", what := "not awarded exemplary damages or attorney fees", cond := ["employer failed to provide required notice"], refs := [⟨UsLaw.Usc.T18.«s1833», "b/3/A", some 13⟩, ⟨UsLaw.Usc.T18.«s1836», "b/3/C", some 58⟩, ⟨UsLaw.Usc.T18.«s1836», "b/3/D", some 59⟩], quote := "may not be awarded exemplary damages" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b/3/D", some 16⟩, rules := [{ kind := .effect, who := "paragraph (b)(3)", what := "applies to contracts entered or updated after enactment", quote := "shall apply to contracts and agreements" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b/4", some 17⟩, rules := [{ kind := .definition, who := "employee", what := "includes individual working as contractor or consultant", quote := "term “employee” includes any individual" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1833», "b/5", some 18⟩, rules := [{ kind := .other, who := "subsection (b)", what := "does not authorize otherwise prohibited acts", quote := "nothing in this subsection shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s1834 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1834»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1834», "", none⟩, rules := [{ kind := .effect, who := "chapter remedies", what := "forfeiture, destruction, and restitution subject to section 2323", refs := [⟨UsLaw.Usc.T18.«s2323», "", none⟩], quote := "shall be subject to section 2323" }] }],
+    worded := [none] }
+
+noncomputable def c_s1835 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1835»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1835», "a", some 0⟩, rules := [{ kind := .duty, who := "court", what := "enter orders to preserve confidentiality of trade secrets", scope := "proceedings under this chapter", quote := "court shall enter such orders and" },
+        { kind := .right, who := "United States", what := "bring interlocutory appeal from disclosure order", quote := "interlocutory appeal by the United States" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1835», "b", some 1⟩, rules := [{ kind := .prohibition, who := "court", what := "not authorize disclosure without opportunity for sealed submission", quote := "may not authorize or direct the" },
+        { kind := .prohibition, who := "United States", what := "not use sealed submission for unauthorized prosecution purposes", quote := "No submission under seal made under" },
+        { kind := .effect, who := "provision of trade secret", what := "does not constitute waiver of protection", exc := ["trade secret owner expressly consents"], quote := "shall not constitute a waiver of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1836 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1836»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "a", some 0⟩, rules := [{ kind := .power, who := "Attorney General", what := "obtain appropriate injunctive relief against chapter violations", quote := "Attorney General may, in a civil" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/1", some 2⟩, rules := [{ kind := .right, who := "owner", what := "bring civil action for misappropriated trade secret", cond := ["related to interstate or foreign commerce"], quote := "owner of a trade secret that" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/i", some 5⟩, rules := [{ kind := .power, who := "court", what := "issue ex parte order seizing property", cond := ["extraordinary circumstances", "prevents trade secret propagation"], quote := "court may, upon ex parte application" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii", some 6⟩, rules := [{ kind := .prohibition, who := "court", what := "not grant seizure order unless specific facts shown", refs := [⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/I", some 7⟩, ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/II", some 8⟩, ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/III", some 9⟩, ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/IV", some 10⟩, ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/V", some 15⟩, ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/VI", some 18⟩, ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/VII", some 19⟩, ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/VIII", some 20⟩], quote := "may not grant an application under" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/I", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/II", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/III", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/IV", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/IV/aa", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/IV/bb", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/IV/bb/AA", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/IV/bb/BB", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/V", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/V/aa", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/V/bb", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/VI", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/VII", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/A/ii/VIII", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/B", some 21⟩, rules := [{ kind := .duty, who := "court", what := "include required findings, protections, and instructions in order", refs := [⟨UsLaw.Usc.T18.«s1836», "b/2/B/i", some 22⟩, ⟨UsLaw.Usc.T18.«s1836», "b/2/B/ii", some 23⟩, ⟨UsLaw.Usc.T18.«s1836», "b/2/B/iii/I", some 25⟩, ⟨UsLaw.Usc.T18.«s1836», "b/2/B/iii/II", some 26⟩, ⟨UsLaw.Usc.T18.«s1836», "b/2/B/iv", some 27⟩, ⟨UsLaw.Usc.T18.«s1836», "b/2/B/v", some 30⟩, ⟨UsLaw.Usc.T18.«s1836», "b/2/B/vi", some 31⟩], quote := "If an order is issued under" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/B/i", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/B/ii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/B/iii/I", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/B/iii/II", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/B/iv", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/B/iv/I", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/B/iv/II", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/B/v", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/B/vi", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/C", some 32⟩, rules := [{ kind := .duty, who := "court", what := "protect target of order from publicity", quote := "court shall take appropriate action to" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/D", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/D/i", some 34⟩, rules := [{ kind := .duty, who := "court", what := "take custody of seized materials and secure them", quote := "Any materials seized under this paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/D/ii", some 35⟩, rules := [{ kind := .duty, who := "court", what := "prohibit seized storage medium network connection pending hearing", exc := ["both parties consent"], refs := [⟨UsLaw.Usc.T18.«s1836», "b/2/B/v", some 30⟩, ⟨UsLaw.Usc.T18.«s1836», "b/2/F", some 39⟩], quote := "court shall prohibit the medium from" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/D/iii", some 36⟩, rules := [{ kind := .duty, who := "court", what := "protect confidentiality of unrelated seized materials", exc := ["person against whom order entered consents"], quote := "take appropriate measures to protect the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/D/iv", some 37⟩, rules := [{ kind := .power, who := "court", what := "appoint special master to isolate trade secret information", quote := "court may appoint a special master" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/E", some 38⟩, rules := [{ kind := .duty, who := "court", what := "order federal officer to serve and execute seizure", quote := "court shall order that service of" },
+        { kind := .permission, who := "court", what := "allow state or local officials or technical expert", refs := [⟨UsLaw.Usc.T18.«s1836», "b/2/E", some 38⟩], quote := "may allow State or local law" },
+        { kind := .prohibition, who := "court", what := "not permit applicant or applicant's agent to participate", quote := "may not permit the applicant or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/F", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/F/i", some 40⟩, rules := [{ kind := .duty, who := "court", what := "hold hearing on date set under subparagraph (B)(v)", refs := [⟨UsLaw.Usc.T18.«s1836», "b/2/B/v", some 30⟩], quote := "shall hold a hearing on the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/F/ii", some 41⟩, rules := [{ kind := .duty, who := "applicant", what := "prove facts supporting seizure order", quote := "party who obtained the order under" },
+        { kind := .effect, who := "seizure order", what := "dissolved or modified if burden of proof unmet", quote := "seizure order shall be dissolved or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/F/iii", some 42⟩, rules := [{ kind := .right, who := "party", what := "move to dissolve or modify seizure order", when := "at any time after notice", quote := "may move the court at any" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/F/iv", some 43⟩, rules := [{ kind := .power, who := "court", what := "modify discovery time limits under Federal Rules", quote := "may make such orders modifying the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/G", some 44⟩, rules := [{ kind := .right, who := "person damaged by wrongful seizure", what := "cause of action against applicant for relief", refs := [⟨UsLaw.Usc.T18.«s1836», "b/2/B/vi", some 31⟩], quote := "has a cause of action against" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/2/H", some 45⟩, rules := [{ kind := .right, who := "interested person", what := "move ex parte to encrypt seized storage medium", quote := "may make a motion at any" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/3", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/3/A", some 47⟩, rules := [{ kind := .power, who := "court", what := "grant injunction against actual or threatened misappropriation", refs := [⟨UsLaw.Usc.T18.«s1836», "b/3/A/i", some 48⟩, ⟨UsLaw.Usc.T18.«s1836», "b/3/A/ii", some 51⟩, ⟨UsLaw.Usc.T18.«s1836», "b/3/A/iii", some 52⟩], quote := "grant an injunction" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/3/A/i", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/3/A/i/I", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/3/A/i/II", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/3/A/ii", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/3/A/iii", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/3/B", some 53⟩, rules := [{ kind := .power, who := "court", what := "award damages for actual loss, unjust enrichment, or royalty", refs := [⟨UsLaw.Usc.T18.«s1836», "b/3/B/i/I", some 55⟩, ⟨UsLaw.Usc.T18.«s1836», "b/3/B/i/II", some 56⟩, ⟨UsLaw.Usc.T18.«s1836», "b/3/B/ii", some 57⟩], quote := "award" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/3/B/i/I", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/3/B/i/II", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/3/B/ii", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/3/C", some 58⟩, rules := [{ kind := .power, who := "court", what := "award exemplary damages up to double damages", cond := ["trade secret willfully and maliciously misappropriated"], amt := "max 2x damages", refs := [⟨UsLaw.Usc.T18.«s1836», "b/3/B", some 53⟩], quote := "award exemplary damages in an amount" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "b/3/D", some 59⟩, rules := [{ kind := .power, who := "court", what := "award reasonable attorney's fees to prevailing party", cond := ["bad faith claim, motion, or willful misappropriation"], quote := "award reasonable attorney’s fees to the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "c", some 60⟩, rules := [{ kind := .effect, who := "district courts", what := "original jurisdiction of civil actions under section", quote := "district courts of the United States" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1836», "d", some 61⟩, rules := [{ kind := .prohibition, who := "plaintiff", what := "not commence civil action later than 3 years", when := "3 years after discovery", quote := "may not be commenced later than" },
+        { kind := .effect, who := "continuing misappropriation", what := "constitutes single claim of misappropriation", quote := "continuing misappropriation constitutes a single claim" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 55, some 56, some 57, some 58, some 59, some 60, some 61] }
+
+noncomputable def c_s1837 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1837»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1837», "", none⟩, rules := [{ kind := .effect, who := "chapter", what := "applies to conduct occurring outside United States", cond := ["offender US national/entity or act in US"], refs := [⟨UsLaw.Usc.T18.«s1837», "1", some 0⟩, ⟨UsLaw.Usc.T18.«s1837», "2", some 1⟩], quote := "chapter also applies to conduct occurring" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1837», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1837», "2", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1838 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1838»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1838», "", none⟩, rules := [{ kind := .other, who := "chapter", what := "does not preempt other remedies or affect FOIA disclosures", exc := ["as provided in section 1833(b)"], refs := [⟨UsLaw.Usc.T18.«s1833», "b", some 3⟩], quote := "shall not be construed to preempt" }] }],
+    worded := [none] }
+
+noncomputable def c_s1839 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1839»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "1", some 0⟩, rules := [{ kind := .definition, who := "foreign instrumentality", what := "agency, organization, or entity substantially controlled by foreign government", quote := "term “foreign instrumentality” means any agency" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "2", some 1⟩, rules := [{ kind := .definition, who := "foreign agent", what := "officer, employee, proxy, servant, delegate, or representative", quote := "term “foreign agent” means any officer" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "3", some 2⟩, rules := [{ kind := .definition, who := "trade secret", what := "financial, business, technical information meeting secrecy and value criteria", refs := [⟨UsLaw.Usc.T18.«s1839», "3/A", some 3⟩, ⟨UsLaw.Usc.T18.«s1839», "3/B", some 4⟩], quote := "term “trade secret” means all forms" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "3/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "3/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "4", some 5⟩, rules := [{ kind := .definition, who := "owner", what := "person or entity holding rightful title or license", quote := "term “owner”, with respect to a" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "5", some 6⟩, rules := [{ kind := .definition, who := "misappropriation", what := "improper acquisition or unauthorized disclosure or use of trade secret", refs := [⟨UsLaw.Usc.T18.«s1839», "5/A", some 7⟩, ⟨UsLaw.Usc.T18.«s1839», "5/B", some 8⟩], quote := "term “misappropriation” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "5/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "5/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "5/B/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "5/B/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "5/B/ii/I", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "5/B/ii/II", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "5/B/ii/III", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "5/B/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "5/B/iii/I", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "5/B/iii/II", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "6", some 17⟩, rules := [{ kind := .definition, who := "improper means", what := "includes theft, bribery, breach of duty; excludes lawful acquisition", refs := [⟨UsLaw.Usc.T18.«s1839», "6/A", some 18⟩, ⟨UsLaw.Usc.T18.«s1839», "6/B", some 19⟩], quote := "term “improper means”" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "6/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "6/B", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1839», "7", some 20⟩, rules := [{ kind := .definition, who := "Trademark Act of 1946", what := "Act to provide for registration and protection of trademarks", quote := "term “Trademark Act of 1946” means" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s1841 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1841»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "person committing predicate offense", what := "guilty of separate offense for unborn child injury/death", refs := [⟨UsLaw.Usc.T18.«s1841», "b", some 9⟩], quote := "guilty of a separate offense under" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "a/2/A", some 3⟩, rules := [{ kind := .penalty, who := "person convicted", what := "same punishment as if injury occurred to mother", exc := ["otherwise provided in paragraph (2)"], refs := [⟨UsLaw.Usc.T18.«s1841», "a/2/C", some 7⟩, ⟨UsLaw.Usc.T18.«s1841», "a/2/D", some 8⟩], quote := "punishment for that separate offense is" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "a/2/B", some 4⟩, rules := [{ kind := .effect, who := "offense under section", what := "does not require proof of knowledge of pregnancy or intent", refs := [⟨UsLaw.Usc.T18.«s1841», "a/2/B/i", some 5⟩, ⟨UsLaw.Usc.T18.«s1841», "a/2/B/ii", some 6⟩], quote := "does not require proof that" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "a/2/B/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "a/2/B/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "a/2/C", some 7⟩, rules := [{ kind := .penalty, who := "person intentionally killing child in utero", what := "punished under sections 1111, 1112, and 1113", refs := [⟨UsLaw.Usc.T18.«s1111», "", none⟩, ⟨UsLaw.Usc.T18.«s1112», "", none⟩, ⟨UsLaw.Usc.T18.«s1113», "", none⟩], quote := "punished as provided under sections 1111" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "a/2/D", some 8⟩, rules := [{ kind := .prohibition, who := "court", what := "death penalty shall not be imposed under this section", quote := "death penalty shall not be imposed" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "b/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "b/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "b/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "c", some 13⟩, rules := [{ kind := .exemption, who := "person", what := "prosecution barred for consensual abortion, treatment, or mother's acts", refs := [⟨UsLaw.Usc.T18.«s1841», "c/1", some 14⟩, ⟨UsLaw.Usc.T18.«s1841», "c/2", some 15⟩, ⟨UsLaw.Usc.T18.«s1841», "c/3", some 16⟩], quote := "Nothing in this section shall be" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "c/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "c/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "c/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1841», "d", some 17⟩, rules := [{ kind := .definition, who := "unborn child", what := "child in utero", quote := "term “unborn child” means a" },
+        { kind := .definition, who := "child in utero", what := "member of species homo sapiens carried in the womb", quote := "term “child in utero” or “child" }] }],
+    worded := [some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s1851 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1851»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1851», "", none⟩, rules := [{ kind := .penalty, who := "person mining coal wrongfully", what := "fined under title, imprisoned not more than one year", amt := "max 1 year imprisonment", quote := "shall be fined under this title" },
+        { kind := .effect, who := "section", what := "shall not interfere with existing rights or privileges", quote := "This section shall not interfere with" }] }],
+    worded := [none] }
+
+noncomputable def c_s1852 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1852»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1852», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not cut, remove, or knowingly transport timber", exc := ["miner, agriculturist clearing land", "existing law cuts timber"], quote := "Whoever cuts, or wantonly destroys any" },
+        { kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 1 year", cond := ["violates timber removal or transportation prohibitions"], quote := "Shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1853 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1853»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1853», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not unlawfully cut or injure trees on federal/Indian land", quote := "Whoever unlawfully cuts, or wantonly injures" },
+        { kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 1 year", cond := ["unlawfully cuts or injures federal/Indian trees"], quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1854 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1854»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1854», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not box trees or acquire illegally obtained pitch/turpentine", quote := "Whoever cuts, chips, chops, or boxes" },
+        { kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 1 year", cond := ["boxes tree or acquires illegal pitch"], quote := "Shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1855 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1855»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1855», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not willfully set on fire timber on federal/Indian land", exc := ["allottee reasonably exercises proprietary rights"], quote := "Whoever, willfully and without authority, sets" },
+        { kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 5 years", cond := ["willfully sets timber on fire"], quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1856 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1856»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1856», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not leave kindled fire unattended or unextinguished", quote := "leaves said fire without totally extinguishing" },
+        { kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 6 months", cond := ["leaves fire unattended or unextinguished"], quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1857 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1857»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1857», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not break federal inclosure or permit livestock entry", exc := ["unreserved public lands"], quote := "Whoever knowingly and unlawfully breaks, opens" },
+        { kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 1 year", cond := ["breaks inclosure or drives livestock"], quote := "Shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1858 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1858»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1858», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not willfully destroy, deface, or remove survey marks", quote := "Whoever willfully destroys, defaces, changes, or" },
+        { kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 6 months", cond := ["destroys or alters government survey marks"], quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1859 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1859»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1859», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not interrupt, hinder, or prevent public land surveys", quote := "Whoever, by threats or force, interrupts" },
+        { kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 3 years", cond := ["forcibly interrupts or prevents authorized surveys"], quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1860 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1860»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1860», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not bargain against bidding or hinder public land bidders", quote := "Whoever bargains, contracts, or agrees, or" },
+        { kind := .penalty, who := "person", what := "fine up to $1,000 or imprisonment up to 1 year", cond := ["agrees not to bid or hinders bidder"], amt := "$1,000", quote := "Shall be fined not more than $1,000" }] }],
+    worded := [none] }
+
+noncomputable def c_s1861 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1861»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1861», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not falsely represent public land tracts for reward", quote := "willfully and falsely represents to such intending" },
+        { kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 1 year", cond := ["falsely represents public lands for reward"], quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1863 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1863»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1863», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not enter closed national-forest land without authority", quote := "Whoever, without lawful authority or permission, goes" },
+        { kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 6 months", cond := ["enters closed national-forest land without authority"], quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1864 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1864»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not use hazardous or injurious device on specified lands", refs := [⟨UsLaw.Usc.T18.«s1864», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1864», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s1864», "a/3", some 3⟩, ⟨UsLaw.Usc.T18.«s1864», "b", some 4⟩], quote := "uses a hazardous or injurious device on" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "b/1", some 5⟩, rules := [{ kind := .penalty, who := "individual", what := "fine under title 18 or imprisonment for years/life", cond := ["death results from violation"], refs := [⟨UsLaw.Usc.T18.«s1864», "a", some 0⟩], quote := "if death of an individual results" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "b/2", some 6⟩, rules := [{ kind := .penalty, who := "individual", what := "fine under title 18 or imprisonment up to 40 years", cond := ["serious bodily injury results"], refs := [⟨UsLaw.Usc.T18.«s1864», "a", some 0⟩], quote := "if serious bodily injury to any individual" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "b/3", some 7⟩, rules := [{ kind := .penalty, who := "individual", what := "fine under title 18 or imprisonment up to 20 years", cond := ["bodily injury results"], refs := [⟨UsLaw.Usc.T18.«s1864», "a", some 0⟩], quote := "if bodily injury to any individual results" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "b/4", some 8⟩, rules := [{ kind := .penalty, who := "individual", what := "fine under title 18 or imprisonment up to 20 years", cond := ["property damage results or avoidance costs exceed $10,000"], amt := "$10,000", refs := [⟨UsLaw.Usc.T18.«s1864», "a", some 0⟩], quote := "if damage to the property of any" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "b/5", some 9⟩, rules := [{ kind := .penalty, who := "individual", what := "fine under title 18 or imprisonment up to 1 year", cond := ["violates subsection (a) without specified harm"], refs := [⟨UsLaw.Usc.T18.«s1864», "a", some 0⟩], quote := "in any other case, be fined under" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "c", some 10⟩, rules := [{ kind := .penalty, who := "individual", what := "fine under title 18 or imprisonment up to 20 years", cond := ["punished under (b)(5) after prior conviction"], refs := [⟨UsLaw.Usc.T18.«s1864», "b/5", some 9⟩], quote := "punished under subsection (b)(5) after one" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d/1", some 12⟩, rules := [{ kind := .definition, who := "serious bodily injury", what := "bodily injury involving substantial risk of death, pain, disfigurement", refs := [⟨UsLaw.Usc.T18.«s1864», "d/1/A", some 13⟩, ⟨UsLaw.Usc.T18.«s1864», "d/1/B", some 14⟩, ⟨UsLaw.Usc.T18.«s1864», "d/1/C", some 15⟩, ⟨UsLaw.Usc.T18.«s1864», "d/1/D", some 16⟩], quote := "the term “serious bodily injury” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d/1/A", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d/1/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d/1/C", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d/1/D", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d/2", some 17⟩, rules := [{ kind := .definition, who := "bodily injury", what := "specified physical trauma, pain, illness, impairment, or other injury", refs := [⟨UsLaw.Usc.T18.«s1864», "d/2/A", some 18⟩, ⟨UsLaw.Usc.T18.«s1864», "d/2/B", some 19⟩, ⟨UsLaw.Usc.T18.«s1864», "d/2/C", some 20⟩, ⟨UsLaw.Usc.T18.«s1864», "d/2/D", some 21⟩, ⟨UsLaw.Usc.T18.«s1864», "d/2/E", some 22⟩], quote := "the term “bodily injury” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d/2/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d/2/B", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d/2/C", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d/2/D", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d/2/E", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d/3", some 23⟩, rules := [{ kind := .definition, who := "hazardous or injurious device", what := "assembled device capable of causing bodily injury or property damage", quote := "the term “hazardous or injurious device” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d/4", some 24⟩, rules := [{ kind := .definition, who := "avoidance costs", what := "costs to detect device or prevent resulting bodily harm/damage", refs := [⟨UsLaw.Usc.T18.«s1864», "d/4/A", some 25⟩, ⟨UsLaw.Usc.T18.«s1864», "d/4/B", some 26⟩, ⟨UsLaw.Usc.T18.«s1864», "a", some 0⟩], quote := "the term “avoidance costs” means costs" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d/4/A", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "d/4/B", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1864», "e", some 27⟩, rules := [{ kind := .right, who := "person injured", what := "sue violator of subsection (a) in district court", refs := [⟨UsLaw.Usc.T18.«s1864», "a", some 0⟩], quote := "may commence a civil action on his" },
+        { kind := .power, who := "district court", what := "award damages and litigation costs to prevailing party", refs := [⟨UsLaw.Usc.T18.«s1864», "a", some 0⟩], quote := "The court may award, in addition to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
 
-noncomputable def c_s1038 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1038»,
+noncomputable def c_s1865 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1865»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1038», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1038», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1038», "a/1/A", some 2⟩, rules := [{ kind := .penalty, who := "violator of paragraph (1)", what := "fined under title, imprisoned up to 5 years, or both", refs := [⟨UsLaw.Usc.T18.«s1038», "a/1", some 1⟩], quote := "be fined under this title or imprisoned not more than 5 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1038», "a/1/B", some 3⟩, rules := [{ kind := .penalty, who := "violator of paragraph (1)", what := "fine under title, imprisoned up to 20 years, or both", cond := ["serious bodily injury results"], refs := [⟨UsLaw.Usc.T18.«s1038», "a/1", some 1⟩], quote := "if serious bodily injury results, be fined" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1038», "a/1/C", some 4⟩, rules := [{ kind := .penalty, who := "violator of paragraph (1)", what := "fined, imprisoned up to life, or both", cond := ["death results"], refs := [⟨UsLaw.Usc.T18.«s1038», "a/1", some 1⟩], quote := "if death results, be fined under this title" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1038», "a/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1038», "a/2/A", some 6⟩, rules := [{ kind := .penalty, who := "person making false military casualty statement", what := "fined under title, imprisoned up to 5 years, or both", refs := [⟨UsLaw.Usc.T18.«s1038», "a/2", some 5⟩], quote := "shall be fined under this title, imprisoned not more than 5 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1038», "a/2/B", some 7⟩, rules := [{ kind := .penalty, who := "person making false military casualty statement", what := "fined, imprisoned up to 20 years, or both", cond := ["serious bodily injury results"], refs := [⟨UsLaw.Usc.T18.«s1038», "a/2", some 5⟩], quote := "if serious bodily injury results, shall be fined" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1038», "a/2/C", some 8⟩, rules := [{ kind := .penalty, who := "person making false military casualty statement", what := "fined, imprisoned for any years or life, or both", cond := ["death results"], refs := [⟨UsLaw.Usc.T18.«s1038», "a/2", some 5⟩], quote := "if death results, shall be fined under this title, imprisoned" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1038», "b", some 9⟩, rules := [{ kind := .effect, who := "violator", what := "liable in civil action for emergency/investigative expenses incurred", quote := "liable in a civil action to any party" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1038», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1038», "c/1", some 11⟩, rules := [{ kind := .duty, who := "court", what := "order convicted defendant reimburse emergency response expenses", refs := [⟨UsLaw.Usc.T18.«s1038», "a", some 0⟩], quote := "The court, in imposing a sentence on a defendant" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1038», "c/2", some 12⟩, rules := [{ kind := .effect, who := "person ordered to reimburse", what := "jointly and severally liable with other ordered persons", refs := [⟨UsLaw.Usc.T18.«s1038», "c/1", some 11⟩], quote := "shall be jointly and severally liable for such expenses" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1038», "c/3", some 13⟩, rules := [{ kind := .effect, who := "reimbursement order", what := "treated as civil judgment for enforcement purposes", refs := [⟨UsLaw.Usc.T18.«s1038», "c/1", some 11⟩], quote := "treated as a civil judgment" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1038», "d", some 14⟩, rules := [{ kind := .exemption, who := "law enforcement or intelligence agency", what := "section does not prohibit authorized activities", scope := "/us/usc/t18/s1038", quote := "This section does not prohibit any lawfully authorized" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Usc.T18.«s1865», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fine under title 18, imprisonment up to 6 months, costs", cond := ["violates regulation authorized by referenced section"], quote := "shall be imprisoned not more than 6" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1865», "b", some 1⟩, rules := [{ kind := .penalty, who := "officer or employee", what := "fine under title 18 or imprisonment up to 1 year", cond := ["knowingly violates referenced section or regulation"], quote := "shall be imprisoned not more than one" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1865», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "not willfully destroy/remove park structures, trees, shrubs", scope := "national military park", quote := "A person that willfully destroys, mutilates, defaces" },
+        { kind := .penalty, who := "person", what := "fine under title 18 (min $10/item), imprisonment 15-365 days", cond := ["willfully destroys/removes military park structure/tree"], amt := "$10", quote := "shall be imprisoned not less than 15" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1865», "d", some 3⟩, rules := [{ kind := .prohibition, who := "individual", what := "not trespass to hunt/shoot or trap in military park", scope := "national military park", quote := "An individual who trespasses in a national" },
+        { kind := .penalty, who := "individual", what := "fine under title 18 or imprisonment for 5 to 30 days", cond := ["hunts, shoots, or traps in military park"], quote := "shall be imprisoned not less than 5" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1039 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1039»,
+noncomputable def c_s1866 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1866»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 10 years, or both", refs := [⟨UsLaw.Usc.T18.«s1039», "a", some 0⟩], quote := "shall be fined under this title," }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 10 years, or both", refs := [⟨UsLaw.Usc.T18.«s1039», "a", some 0⟩], quote := "shall be fined under this title," }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "a/3", some 3⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 10 years, or both", refs := [⟨UsLaw.Usc.T18.«s1039», "a", some 0⟩], quote := "shall be fined under this title," }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "a/4", some 4⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 10 years, or both", refs := [⟨UsLaw.Usc.T18.«s1039», "a", some 0⟩], quote := "shall be fined under this title," }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "b/1", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "not sell or transfer confidential phone records information", exc := ["permitted by applicable law"], quote := "knowingly and intentionally sells or transfers," }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "b/2", some 7⟩, rules := [{ kind := .effect, who := "covered entity", what := "Communications Act section 222(d) exceptions apply to use of phone records", refs := [⟨UsLaw.Usc.T47.«s222», "d", some 6⟩, ⟨UsLaw.Usc.T18.«s1039», "h", some 17⟩], quote := "exceptions specified in section 222(d)" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "c/1", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "not purchase or receive confidential phone records information", exc := ["permitted by applicable law"], quote := "knowingly and intentionally purchases or receives," }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "c/2", some 10⟩, rules := [{ kind := .effect, who := "covered entity", what := "Communications Act section 222(d) exceptions apply to use of phone records", refs := [⟨UsLaw.Usc.T47.«s222», "d", some 6⟩, ⟨UsLaw.Usc.T18.«s1039», "h", some 17⟩], quote := "exceptions specified in section 222(d)" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "d", some 11⟩, rules := [{ kind := .penalty, who := "violator", what := "additional double fine and imprisonment up to 5 years, or both", cond := ["violating another federal law or illegal pattern"], refs := [⟨UsLaw.Usc.T18.«s1039», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1039», "b", some 5⟩, ⟨UsLaw.Usc.T18.«s1039», "c", some 8⟩], quote := "fined twice the amount provided" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "e", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "e/1", some 13⟩, rules := [{ kind := .penalty, who := "violator", what := "additional fine under title 18 and imprisonment up to 5 years", cond := ["knowing information may further violent crime"], refs := [⟨UsLaw.Usc.T18.«s1039», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1039», "b", some 5⟩, ⟨UsLaw.Usc.T18.«s1039», "c", some 8⟩, ⟨UsLaw.Usc.T18.«s2261», "", none⟩, ⟨UsLaw.Usc.T18.«s2261A», "", none⟩, ⟨UsLaw.Usc.T18.«s2262», "", none⟩], quote := "fined under this title and imprisoned" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "e/2", some 14⟩, rules := [{ kind := .penalty, who := "violator", what := "additional fine under title 18 and imprisonment up to 5 years", cond := ["knowing information may further offenses against officers"], refs := [⟨UsLaw.Usc.T18.«s1039», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1039», "b", some 5⟩, ⟨UsLaw.Usc.T18.«s1039», "c", some 8⟩, ⟨UsLaw.Usc.T18.«s111», "", none⟩, ⟨UsLaw.Usc.T18.«s115», "", none⟩, ⟨UsLaw.Usc.T18.«s1114», "", none⟩, ⟨UsLaw.Usc.T18.«s1503», "", none⟩, ⟨UsLaw.Usc.T18.«s1512», "", none⟩, ⟨UsLaw.Usc.T18.«s1513», "", none⟩], quote := "fined under this title and imprisoned" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "f", some 15⟩, rules := [{ kind := .effect, who := "United States", what := "extraterritorial jurisdiction applies over offenses under this section", quote := "extraterritorial jurisdiction over an offense" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "g", some 16⟩, rules := [{ kind := .exemption, who := "law enforcement or intelligence agency", what := "section does not prohibit lawful investigative, protective, or intelligence activity", scope := "United States, State, or political subdivision", quote := "does not prohibit any lawfully authorized" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "h", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "h/1", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "h/1/A", some 19⟩, rules := [{ kind := .definition, who := "confidential phone records information", what := "information relating to quantity, configuration, type, destination, location, or use", refs := [⟨UsLaw.Usc.T18.«s1039», "h/2", some 22⟩], quote := "“confidential phone records information” means information" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "h/1/B", some 20⟩, rules := [{ kind := .definition, who := "confidential phone records information", what := "information made available to covered entity solely by customer relationship", refs := [⟨UsLaw.Usc.T18.«s1039», "h/2", some 22⟩], quote := "made available to a covered entity" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "h/1/C", some 21⟩, rules := [{ kind := .definition, who := "confidential phone records information", what := "information contained in bill, itemization, or account statement", refs := [⟨UsLaw.Usc.T18.«s1039», "h/2", some 22⟩], quote := "contained in any bill, itemization," }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "h/2", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "h/2/A", some 23⟩, rules := [{ kind := .definition, who := "covered entity", what := "telecommunications carrier under section 3 of Communications Act", refs := [⟨UsLaw.Usc.T47.«s153», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "h/2/B", some 24⟩, rules := [{ kind := .definition, who := "covered entity", what := "includes any provider of IP-enabled voice service", refs := [⟨UsLaw.Usc.T18.«s1039», "h/4", some 26⟩], quote := "includes any provider of IP-enabled" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "h/3", some 25⟩, rules := [{ kind := .definition, who := "customer", what := "person or authorized representative provided product or service by covered entity", refs := [⟨UsLaw.Usc.T18.«s1039», "h/2", some 22⟩], quote := "“customer” means, with respect to" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1039», "h/4", some 26⟩, rules := [{ kind := .definition, who := "IP-enabled voice service", what := "real-time voice communications offered to public using TCP/IP protocol", quote := "“IP-enabled voice service” means the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+      { loc := ⟨UsLaw.Usc.T18.«s1866», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fine under title 18 and costs of proceedings", cond := ["violates regulations authorized by chapter 3201"], quote := "shall be fined under this title and" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1866», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not appropriate/damage historic ruin, monument, or antiquity without permission", scope := "Federal Government land", quote := "A person that appropriates, excavates, injures" },
+        { kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 90 days", cond := ["appropriates or damages antiquities without permission"], quote := "shall be imprisoned not more than 90" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s1040 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1040»,
+noncomputable def c_s19 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s19»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1040», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1040», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 30 years, or both", cond := ["circumstance described in subsection (b)"], refs := [⟨UsLaw.Usc.T18.«s1040», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1040», "b", some 3⟩], quote := "shall be fined under this title," }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1040», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 30 years, or both", cond := ["circumstance described in subsection (b)"], refs := [⟨UsLaw.Usc.T18.«s1040», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1040», "b", some 3⟩], quote := "shall be fined under this title," }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1040», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1040», "b/1", some 4⟩, rules := [{ kind := .effect, who := "circumstance", what := "benefit authorization, transport, transmission, transfer, or payment affects commerce", quote := "is in or affects interstate or" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1040», "b/2", some 5⟩, rules := [{ kind := .effect, who := "circumstance", what := "benefit is transported in mail at any point", quote := "benefit is transported in the mail" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1040», "b/3", some 6⟩, rules := [{ kind := .effect, who := "circumstance", what := "benefit is record, voucher, payment, money, or United States thing", quote := "benefit is a record, voucher, payment," }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1040», "c", some 7⟩, rules := [{ kind := .definition, who := "benefit", what := "record, voucher, payment, money, thing, good, service, right, or privilege", quote := "“benefit” means any record, voucher," }] }],
+      { loc := ⟨UsLaw.Usc.T18.«s19», "", none⟩, rules := [{ kind := .definition, who := "petty offense", what := "Class B/C misdemeanor or infraction within section 3571 fine limits", scope := "title 18", refs := [⟨UsLaw.Usc.T18.«s3571», "b/6", some 7⟩, ⟨UsLaw.Usc.T18.«s3571», "b/7", some 8⟩, ⟨UsLaw.Usc.T18.«s3571», "c/6", some 15⟩, ⟨UsLaw.Usc.T18.«s3571», "c/7", some 16⟩], quote := "means a Class B misdemeanor, a" }] }],
+    worded := [none] }
+
+noncomputable def c_s1901 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1901»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1901», "", none⟩, rules := [{ kind := .prohibition, who := "officer of the United States", what := "not trade in public funds, debts, or property", cond := ["concerned in revenue collection or disbursement"], quote := "carries on any trade or business in" },
+        { kind := .penalty, who := "officer of the United States", what := "fine, imprisonment up to 1 year, removal, disqualification", cond := ["trades in public funds, debts, or property"], quote := "shall be fined under this title or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1902 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1902»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1902», "", none⟩, rules := [{ kind := .prohibition, who := "officer, employee, or agent", what := "not disclose nonpublic crop information or speculate in crops", exc := ["prior actual knowledge of withholding rule absent"], quote := "willfully imparts, directly or indirectly, such information" },
+        { kind := .penalty, who := "officer, employee, or agent", what := "fine under title 18 or imprisonment up to 10 years", cond := ["discloses crop info or speculates in crops"], quote := "shall be fined under this title or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1903 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1903»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1903», "", none⟩, rules := [{ kind := .prohibition, who := "person acting in official capacity", what := "not speculate in regulated agricultural commodities, contracts, or stock", cond := ["administering Acts relating to crop insurance"], quote := "speculates in any agricultural commodity or product" },
+        { kind := .penalty, who := "person acting in official capacity", what := "fine under title 18 or imprisonment up to 2 years", cond := ["speculates in crop insurance commodities"], quote := "shall be fined under this title or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1905 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1905»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1905», "", none⟩, rules := [{ kind := .prohibition, who := "officer, employee, or agent", what := "not disclose unauthorized confidential trade secrets, financial/income information", quote := "publishes, divulges, discloses, or makes known" },
+        { kind := .penalty, who := "officer, employee, or agent", what := "fine, imprisonment up to 1 year, removal from office", cond := ["discloses unauthorized confidential trade/financial information"], quote := "shall be fined under this title, or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1906 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1906»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1906», "", none⟩, rules := [{ kind := .prohibition, who := "examiner or GAO employee", what := "not disclose bank borrower names or loan collateral", exc := ["written permission obtained, court-ordered, or congressional direction"], quote := "discloses the names of borrowers or the" },
+        { kind := .penalty, who := "examiner or GAO employee", what := "fine under title 18 or imprisonment up to 1 year", cond := ["unauthorized disclosure of borrower or collateral info"], quote := "shall be fined under this title or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1907 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1907»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1907», "", none⟩, rules := [{ kind := .prohibition, who := "farm credit examiner", what := "not disclose names of borrowers of examined organization", exc := ["express written permission, court order, or congressional direction"], quote := "discloses the names of borrowers of any" },
+        { kind := .penalty, who := "farm credit examiner", what := "fine, imprisonment up to 1 year, and disqualification", cond := ["unauthorized disclosure of borrower names"], quote := "shall be fined under this title or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1909 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1909»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1909», "", none⟩, rules := [{ kind := .prohibition, who := "bank examiner", what := "not perform compensated service for banking entity or affiliate", quote := "performs any other service, for compensation" },
+        { kind := .penalty, who := "bank examiner", what := "fine under title 18 or imprisonment up to 1 year", cond := ["performs compensated service for banking entity"], quote := "shall be fined under this title or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1910 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1910»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1910», "", none⟩, rules := [{ kind := .prohibition, who := "judge of United States court", what := "not appoint relative within fourth degree as receiver/trustee", quote := "appoints as receiver, or trustee, any" },
+        { kind := .penalty, who := "judge of United States court", what := "fine under title 18 or imprisonment up to 5 years", cond := ["appoints relative within fourth degree"], quote := "Shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1911 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1911»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1911», "", none⟩, rules := [{ kind := .duty, who := "receiver, trustee, or manager", what := "manage property according to valid State laws", scope := "pending cause in US court", quote := "manage and operate such property according" },
+        { kind := .penalty, who := "receiver, trustee, or manager", what := "fine under title 18 or imprisonment up to 1 year", cond := ["willfully fails to manage under State laws"], quote := "shall be fined under this title or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1912 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1912»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1912», "", none⟩, rules := [{ kind := .prohibition, who := "officer, employee, or agent", what := "not receive vessel inspection fee not allowed by law", quote := "receives any fee or reward for his" },
+        { kind := .penalty, who := "officer, employee, or agent", what := "fine, imprisonment up to 6 months, and forfeiture", cond := ["receives unauthorized vessel inspection fee"], quote := "shall be fined under this title or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1913 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1913»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1913», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "not use appropriated funds to lobby government officials", exc := ["express congressional authorization or proper official communications"], quote := "No part of the money appropriated" },
+        { kind := .effect, who := "violator of section", what := "violation constitutes a violation of referenced section", quote := "Violations of this section shall constitute" }] }],
+    worded := [none] }
+
+noncomputable def c_s1915 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1915»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1915», "", none⟩, rules := [{ kind := .prohibition, who := "officer of the United States", what := "not compromise customs claims or relieve liabilities without authority", quote := "compromises or abates or attempts to compromise" },
+        { kind := .penalty, who := "officer of the United States", what := "fine under title 18 or imprisonment up to 2 years", cond := ["compromises customs claims without authority"], quote := "shall be fined under this title or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1916 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1916»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1916», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1916», "1", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 1 year", cond := ["violates civil service employment and appropriation restrictions"], quote := "shall be fined under this title or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1916», "2", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 1 year", cond := ["violates requirement to cover lapsed salaries into Treasury"], quote := "violates the provision of section 5501 of title 5 that money" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1917 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1917»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1917», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1917», "1", some 0⟩, rules := [{ kind := .penalty, who := "member, employee of OPM, or public servant", what := "be fined under title 18, imprisoned 10 days to 1 year, or both", cond := ["willfully and corruptly defeats, deceives, or obstructs examination rights"], quote := "defeats, deceives, or obstructs an individual" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1917», "2", some 1⟩, rules := [{ kind := .penalty, who := "member, employee of OPM, or public servant", what := "be fined under title 18, imprisoned 10 days to 1 year, or both", cond := ["falsely marks, grades, estimates, or reports examination standing"], quote := "falsely marks, grades, estimates, or reports" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1917», "3", some 2⟩, rules := [{ kind := .penalty, who := "member, employee of OPM, or public servant", what := "be fined under title 18, imprisoned 10 days to 1 year, or both", cond := ["makes false representation concerning mark, grade, or individual"], quote := "makes a false representation concerning" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1917», "4", some 3⟩, rules := [{ kind := .penalty, who := "member, employee of OPM, or public servant", what := "be fined under title 18, imprisoned 10 days to 1 year, or both", cond := ["furnishes secret information to improve or injure candidate prospects"], quote := "furnishes to an individual any special" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1918 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1918»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1918», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1918», "1", some 0⟩, rules := [{ kind := .penalty, who := "person violating cited provision", what := "be fined under title 18, imprisoned up to 1 year and a day, or both", cond := ["advocates overthrow of constitutional government"], quote := "advocates the overthrow of our" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1918», "2", some 1⟩, rules := [{ kind := .penalty, who := "person violating cited provision", what := "be fined under title 18, imprisoned up to 1 year and a day, or both", cond := ["is member of organization advocating constitutional overthrow"], quote := "is a member of an organization" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1918», "3", some 2⟩, rules := [{ kind := .penalty, who := "person violating cited provision", what := "be fined under title 18, imprisoned up to 1 year and a day, or both", cond := ["strikes or asserts right to strike against government"], quote := "participates in a strike, or asserts" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1918», "4", some 3⟩, rules := [{ kind := .penalty, who := "person violating cited provision", what := "be fined under title 18, imprisoned up to 1 year and a day, or both", cond := ["belongs to employee organization asserting right to strike"], quote := "is a member of an organization" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1919 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1919»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1919», "", none⟩, rules := [{ kind := .penalty, who := "person making false statement or concealing fact", what := "be fined up to $1,000, imprisoned up to 1 year, or both", cond := ["done to obtain or increase unemployment compensation payments"], amt := "$1,000", quote := "shall be fined not more than" }] }],
+    worded := [none] }
+
+noncomputable def c_s1920 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1920»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1920», "", none⟩, rules := [{ kind := .penalty, who := "person committing fraud or false statement", what := "be fined under title 18, imprisoned up to 5 years, or both", cond := ["regarding chapter 81 compensation", "falsely obtained benefits exceed $1,000"], quote := "shall be guilty of perjury, and" },
+        { kind := .penalty, who := "person committing fraud or false statement", what := "be fined under title 18, imprisoned up to 1 year, or both", cond := ["regarding chapter 81 compensation", "falsely obtained benefits do not exceed $1,000"], amt := "$1,000", quote := "but if the amount of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s1922 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1922»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1922», "", none⟩, rules := [{ kind := .penalty, who := "officer or employee charged with superior's reports", what := "be fined under title 18, imprisoned up to 1 year, or both", cond := ["willfully fails reports, files false report, deters claims, or retains papers"], quote := "shall be fined under this title" }] }],
+    worded := [none] }
+
+noncomputable def c_s1923 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1923»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1923», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1923», "1", some 0⟩, rules := [{ kind := .penalty, who := "person fraudulently obtaining money", what := "be fined under title 18, imprisoned up to 1 year, or both", cond := ["obtained under subchapter VII of chapter 55 of title 5"], quote := "subchapter VII of chapter 55" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1923», "2", some 1⟩, rules := [{ kind := .penalty, who := "person fraudulently obtaining money", what := "be fined under title 18, imprisoned up to 1 year, or both", cond := ["obtained under chapter 10 of title 37"], quote := "chapter 10 of title 37" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1924 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1924»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1924», "a", some 0⟩, rules := [{ kind := .penalty, who := "US officer, employee, contractor, or consultant", what := "be fined under title 18, imprisoned up to 5 years, or both", cond := ["unauthorized removal of classified documents intending retention at unauthorized location"], quote := "shall be fined under this title" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1924», "b", some 1⟩, rules := [{ kind := .exemption, who := "person providing documents or materials", what := "subsection (a) offense does not apply", cond := ["provided to Congress"], refs := [⟨UsLaw.Usc.T18.«s1924», "a", some 0⟩], quote := "provision of documents and materials to" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1924», "c", some 2⟩, rules := [{ kind := .definition, who := "classified information of the United States", what := "US information on national defense or foreign relations requiring national security protection", quote := "“classified information of the United States” means" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1951 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1951»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1951», "a", some 0⟩, rules := [{ kind := .penalty, who := "person affecting commerce by robbery or extortion", what := "be fined under title 18, imprisoned up to 20 years, or both", quote := "shall be fined under this title" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1951», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1951», "b/1", some 2⟩, rules := [{ kind := .definition, who := "robbery", what := "unlawful taking of personal property by actual or threatened force", quote := "The term “robbery” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1951», "b/2", some 3⟩, rules := [{ kind := .definition, who := "extortion", what := "obtaining property from another with consent induced by force, fear, or official right", quote := "The term “extortion” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1951», "b/3", some 4⟩, rules := [{ kind := .definition, who := "commerce", what := "commerce within DC, territories, possessions, between States/territories, or federal jurisdiction", quote := "The term “commerce” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1951», "c", some 5⟩, rules := [{ kind := .effect, who := "section 1951", what := "does not repeal, modify, or affect specified labor provisions", quote := "This section shall not be construed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1952 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1952»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1952», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1952», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1952», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1952», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1952», "a/A", some 4⟩, rules := [{ kind := .penalty, who := "person traveling or using interstate facility", what := "be fined under title 18, imprisoned up to 5 years, or both", cond := ["intended to distribute proceeds or promote unlawful activity, and performed act"], refs := [⟨UsLaw.Usc.T18.«s1952», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1952», "a/3", some 3⟩], quote := "an act described in paragraph (1)" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1952», "a/B", some 5⟩, rules := [{ kind := .penalty, who := "person traveling or using interstate facility", what := "be fined under title 18, imprisoned up to 20 years, or both", cond := ["intended crime of violence for unlawful activity, and performed act"], refs := [⟨UsLaw.Usc.T18.«s1952», "a/2", some 2⟩], quote := "an act described in paragraph (2)" },
+        { kind := .penalty, who := "person traveling or using interstate facility", what := "be imprisoned for any term of years or life", cond := ["crime of violence committed and death results"], refs := [⟨UsLaw.Usc.T18.«s1952», "a/2", some 2⟩], quote := "and if death results shall be" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1952», "b", some 6⟩, rules := [{ kind := .definition, who := "unlawful activity", what := "specified gambling, liquor, narcotics, prostitution, extortion, bribery, arson, or monetary offenses", quote := "“unlawful activity” means" },
+        { kind := .definition, who := "State", what := "State of US, District of Columbia, commonwealth, territory, or possession", quote := "the term “State” includes" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1952», "c", some 7⟩, rules := [{ kind := .duty, who := "Attorney General", what := "supervise investigations under this section involving liquor", quote := "Investigations of violations under this section" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1952», "d", some 8⟩, rules := [{ kind := .effect, who := "punishment for offense", what := "same as section 670 penalty unless subsection (a) punishment is greater", cond := ["involves paragraph (a)(1) or (a)(3) act and pre-retail medical product"], refs := [⟨UsLaw.Usc.T18.«s1952», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1952», "a/3", some 3⟩], quote := "punishment for the offense shall be" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1952», "e/1", some 10⟩, rules := [{ kind := .exemption, who := "savings promotion raffle", what := "section 1952 does not apply", cond := ["conducted by insured depository institution or credit union"], quote := "This section shall not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1952», "e/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1952», "e/2/A", some 12⟩, rules := [{ kind := .definition, who := "insured credit union", what := "meaning given in section 101 of Federal Credit Union Act", quote := "“insured credit union” shall have the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1952», "e/2/B", some 13⟩, rules := [{ kind := .definition, who := "insured depository institution", what := "meaning given in section 3 of Federal Deposit Insurance Act", quote := "“insured depository institution” shall have the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1952», "e/2/C", some 14⟩, rules := [{ kind := .definition, who := "savings promotion raffle", what := "savings account deposit contest with equal ticket chances for winning prizes", quote := "“savings promotion raffle” means a contest" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s1953 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1953»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1953», "a", some 0⟩, rules := [{ kind := .penalty, who := "person carrying or sending wagering paraphernalia interstate", what := "be fined under title 18, imprisoned up to 5 years, or both", exc := ["common carrier in usual course of business"], quote := "shall be fined under this title" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1953», "b", some 1⟩, rules := [{ kind := .exemption, who := "wagering materials carriage", what := "section 1953 does not apply", cond := ["legal parimutuel, legal sports betting, newspaper, state/foreign lottery, or savings raffle"], quote := "This section shall not apply to" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1953», "c", some 2⟩, rules := [{ kind := .effect, who := "section 1953", what := "creates no immunity from criminal prosecution under State or territorial laws", quote := "Nothing contained in this section shall" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1953», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1953», "d/1", some 4⟩, rules := [{ kind := .definition, who := "foreign country", what := "any empire, country, dominion, colony, protectorate, or subdivision outside US", quote := "the term “foreign country” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1953», "d/2", some 5⟩, rules := [{ kind := .definition, who := "insured credit union", what := "meaning given in section 101 of Federal Credit Union Act", quote := "the term “insured credit union” shall" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1953», "d/3", some 6⟩, rules := [{ kind := .definition, who := "insured depository institution", what := "meaning given in section 3 of Federal Deposit Insurance Act", quote := "the term “insured depository institution” shall" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1953», "d/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1953», "d/4/A", some 8⟩, rules := [{ kind := .definition, who := "lottery", what := "pooling ticket proceeds and allotting them by chance to purchasers", quote := "means the pooling of proceeds" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1953», "d/4/B", some 9⟩, rules := [{ kind := .effect, who := "lottery", what := "does not include placing or accepting bets on sporting events", quote := "does not include the placing or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1953», "d/5", some 10⟩, rules := [{ kind := .definition, who := "savings promotion raffle", what := "savings deposit contest with equal ticket chance under prudential regulations", quote := "the term “savings promotion raffle” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1953», "d/6", some 11⟩, rules := [{ kind := .definition, who := "State", what := "State of US, District of Columbia, Puerto Rico, territory, or possession", quote := "the term “State” means a State" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s1954 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1954»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1954», "", none⟩, rules := [{ kind := .penalty, who := "plan fiduciary, employer, union officer, or service provider", what := "be fined under title 18, imprisoned up to 3 years, or both", cond := ["receives or solicits thing of value to influence plan actions"], quote := "shall be fined under this title or" },
+        { kind := .penalty, who := "person giving or offering thing of value", what := "be fined under title 18, imprisoned up to 3 years, or both", cond := ["given or promised to influence employee benefit plan operations"], quote := "or any person who directly or" },
+        { kind := .exemption, who := "person receiving or paying bona fide compensation", what := "prohibition does not apply", cond := ["bona fide compensation or payments for goods/services in regular course"], quote := "Provided, That this section shall not" },
+        { kind := .definition, who := "any employee welfare benefit plan or employee pension benefit plan", what := "employee welfare or pension benefit plan subject to ERISA title I", quote := "“any employee welfare benefit plan” or" },
+        { kind := .definition, who := "employee organization and administrator", what := "meaning defined in sections 3(4) and 3(16) of ERISA", quote := "“employee organization” and “administrator” as defined" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1954», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1954», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1954», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1954», "4", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1955 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1955»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "a", some 0⟩, rules := [{ kind := .penalty, who := "person operating illegal gambling business", what := "be fined under title 18, imprisoned up to 5 years, or both", quote := "shall be fined under this title" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "b/1/i", some 3⟩, rules := [{ kind := .definition, who := "illegal gambling business", what := "gambling business violating law of State or political subdivision where conducted", quote := "is a violation of the law" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "b/1/ii", some 4⟩, rules := [{ kind := .definition, who := "illegal gambling business", what := "gambling business involving 5 or more persons conducting, financing, managing", quote := "involves five or more persons who" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "b/1/iii", some 5⟩, rules := [{ kind := .definition, who := "illegal gambling business", what := "gambling business operating over 30 days or grossing $2,000 single day", amt := "$2,000", quote := "has been or remains in substantially" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "b/2", some 6⟩, rules := [{ kind := .definition, who := "insured credit union", what := "meaning given in section 101 of Federal Credit Union Act", quote := "“insured credit union” shall have the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "b/3", some 7⟩, rules := [{ kind := .definition, who := "insured depository institution", what := "meaning given in section 3 of Federal Deposit Insurance Act", quote := "“insured depository institution” shall have the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "b/4", some 8⟩, rules := [{ kind := .definition, who := "gambling", what := "pool-selling, bookmaking, slot machines, roulette, dice, lotteries, policy, bolita, or numbers", quote := "“gambling” includes but is not" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "b/5", some 9⟩, rules := [{ kind := .definition, who := "savings promotion raffle", what := "savings deposit contest with equal ticket chances under prudential regulations", quote := "“savings promotion raffle” means a contest" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "b/6", some 10⟩, rules := [{ kind := .definition, who := "State", what := "any US State, DC, Puerto Rico, territory, or possession", quote := "“State” means any State of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "c", some 11⟩, rules := [{ kind := .effect, who := "probable cause of $2,000 daily gross revenue", what := "deemed established for warrants", cond := ["5+ persons operate business for 2+ successive days"], amt := "$2,000", quote := "probable cause that the business receives" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "d", some 12⟩, rules := [{ kind := .effect, who := "property used in violation", what := "subject to seizure and forfeiture under customs laws", quote := "Any property, including money, used" },
+        { kind := .power, who := "Attorney General", what := "designate officers to perform seizure and forfeiture duties under customs laws", quote := "designated for that purpose by the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "e", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "e/1", some 14⟩, rules := [{ kind := .exemption, who := "tax-exempt organization game of chance", what := "section 1955 does not apply", cond := ["501(c)(3) organization with no private net earnings inurement"], quote := "any bingo game, lottery, or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1955», "e/2", some 15⟩, rules := [{ kind := .exemption, who := "savings promotion raffle", what := "section 1955 does not apply", quote := "any savings promotion raffle" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s1956 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1956»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "a/1", some 1⟩, rules := [{ kind := .effect, who := "financial transaction", what := "considered involving proceeds of specified unlawful activity", cond := ["part of parallel or dependent transactions"], quote := "a financial transaction shall be considered" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "a/1/A/i", some 3⟩, rules := [{ kind := .penalty, who := "offender", what := "fine up to $500,000 or 2x value, or imprisonment up to 20 years", cond := ["conducting transaction involving proceeds with promotional intent"], amt := "$500,000", refs := [⟨UsLaw.Usc.T18.«s1956», "a/1", some 1⟩], quote := "shall be sentenced to a fine" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "a/1/A/ii", some 4⟩, rules := [{ kind := .penalty, who := "offender", what := "fine up to $500,000 or 2x value, or imprisonment up to 20 years", cond := ["conducting transaction involving proceeds with tax evasion intent"], amt := "$500,000", refs := [⟨UsLaw.Usc.T18.«s1956», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s7201», "", none⟩, ⟨UsLaw.Usc.T26.«s7206», "", none⟩], quote := "shall be sentenced to a fine" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "a/1/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "a/1/B/i", some 6⟩, rules := [{ kind := .penalty, who := "offender", what := "fine up to $500,000 or 2x value, or imprisonment up to 20 years", cond := ["conducting transaction designed to conceal proceeds attributes"], amt := "$500,000", refs := [⟨UsLaw.Usc.T18.«s1956», "a/1", some 1⟩], quote := "shall be sentenced to a fine" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "a/1/B/ii", some 7⟩, rules := [{ kind := .penalty, who := "offender", what := "fine up to $500,000 or 2x value, or imprisonment up to 20 years", cond := ["conducting transaction designed to avoid reporting requirements"], amt := "$500,000", refs := [⟨UsLaw.Usc.T18.«s1956», "a/1", some 1⟩], quote := "shall be sentenced to a fine" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "a/2", some 8⟩, rules := [{ kind := .effect, who := "defendant knowledge", what := "established by proof officer represented matter as true", refs := [⟨UsLaw.Usc.T18.«s1956», "a/2/B", some 10⟩], quote := "defendant’s knowledge may be established" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "a/2/A", some 9⟩, rules := [{ kind := .penalty, who := "offender", what := "fine up to $500,000 or 2x value, or imprisonment up to 20 years", cond := ["international transport of funds with promotional intent"], amt := "$500,000", refs := [⟨UsLaw.Usc.T18.«s1956», "a/2", some 8⟩], quote := "shall be sentenced to a fine" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "a/2/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "a/2/B/i", some 11⟩, rules := [{ kind := .penalty, who := "offender", what := "fine up to $500,000 or 2x value, or imprisonment up to 20 years", cond := ["international transport of proceeds designed to conceal"], amt := "$500,000", refs := [⟨UsLaw.Usc.T18.«s1956», "a/2", some 8⟩], quote := "shall be sentenced to a fine" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "a/2/B/ii", some 12⟩, rules := [{ kind := .penalty, who := "offender", what := "fine up to $500,000 or 2x value, or imprisonment up to 20 years", cond := ["international transport of proceeds designed to avoid reporting"], amt := "$500,000", refs := [⟨UsLaw.Usc.T18.«s1956», "a/2", some 8⟩], quote := "shall be sentenced to a fine" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "a/3", some 13⟩, rules := [{ kind := .definition, who := "represented", what := "representation made by law enforcement or directed authorized person", refs := [⟨UsLaw.Usc.T18.«s1956», "a/2", some 8⟩], quote := "the term “represented” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "a/3/A", some 14⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title 18, imprisonment up to 20 years, or both", cond := ["transaction involving represented proceeds with promotional intent"], refs := [⟨UsLaw.Usc.T18.«s1956», "a/3", some 13⟩], quote := "shall be fined under this title" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "a/3/B", some 15⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title 18, imprisonment up to 20 years, or both", cond := ["transaction involving represented proceeds with concealment intent"], refs := [⟨UsLaw.Usc.T18.«s1956», "a/3", some 13⟩], quote := "shall be fined under this title" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "a/3/C", some 16⟩, rules := [{ kind := .penalty, who := "offender", what := "fine under title 18, imprisonment up to 20 years, or both", cond := ["transaction involving represented proceeds with reporting avoidance intent"], refs := [⟨UsLaw.Usc.T18.«s1956», "a/3", some 13⟩], quote := "shall be fined under this title" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/1/A", some 19⟩, rules := [{ kind := .penalty, who := "person", what := "liable for civil penalty up to value of property involved", refs := [⟨UsLaw.Usc.T18.«s1956», "b/1", some 18⟩], quote := "the value of the property, funds" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/1/B", some 20⟩, rules := [{ kind := .penalty, who := "person", what := "liable for civil penalty up to $10,000", amt := "$10,000", refs := [⟨UsLaw.Usc.T18.«s1956», "b/1", some 18⟩], quote := "liable to the United States" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/2", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/2/A", some 22⟩, rules := [{ kind := .power, who := "district courts", what := "have jurisdiction over foreign person", cond := ["foreign person commits offense involving US financial transaction", "service of process made"], refs := [⟨UsLaw.Usc.T18.«s1956», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1956», "b/2", some 21⟩], quote := "district courts shall have jurisdiction" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/2/B", some 23⟩, rules := [{ kind := .power, who := "district courts", what := "have jurisdiction over foreign person", cond := ["foreign person converts forfeited US property", "service of process made"], refs := [⟨UsLaw.Usc.T18.«s1956», "b/2", some 21⟩], quote := "district courts shall have jurisdiction" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/2/C", some 24⟩, rules := [{ kind := .power, who := "district courts", what := "have jurisdiction over foreign person", cond := ["foreign financial institution maintains bank account in US", "service of process made"], refs := [⟨UsLaw.Usc.T18.«s1956», "b/2", some 21⟩], quote := "district courts shall have jurisdiction" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/3", some 25⟩, rules := [{ kind := .power, who := "court", what := "issue pretrial restraining order or secure defendant property", quote := "court may issue a pretrial restraining" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/4", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/4/A", some 27⟩, rules := [{ kind := .power, who := "court", what := "appoint Federal Receiver to take custody of assets", refs := [⟨UsLaw.Usc.T18.«s1956», "b/4/B", some 28⟩, ⟨UsLaw.Usc.T18.«s981», "", none⟩, ⟨UsLaw.Usc.T18.«s982», "", none⟩, ⟨UsLaw.Usc.T18.«s1957», "", none⟩, ⟨UsLaw.Usc.T18.«s1956», "a", some 0⟩], quote := "court may appoint a Federal Receiver" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/4/B", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/4/B/i", some 29⟩, rules := [{ kind := .power, who := "court", what := "appoint Federal Receiver upon prosecutor or regulator application", refs := [⟨UsLaw.Usc.T18.«s1956», "b/4/A", some 27⟩], quote := "may be appointed upon application" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/4/B/ii", some 30⟩, rules := [{ kind := .effect, who := "Federal Receiver", what := "is officer of court with statutory powers", quote := "shall be an officer of the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/4/B/iii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/4/B/iii/I", some 32⟩, rules := [{ kind := .power, who := "Federal Receiver", what := "submit requests to FinCEN for defendant asset information", quote := "shall have standing equivalent to that" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "b/4/B/iii/II", some 33⟩, rules := [{ kind := .power, who := "Federal Receiver", what := "submit foreign requests for defendant asset information", cond := ["requests accord with Attorney General policies"], quote := "shall have standing equivalent to that" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/1", some 35⟩, rules := [{ kind := .definition, who := "knowing that the property involved in a financial transaction represents the proceeds of some form of unlawful activity", what := "knew property represented felony proceeds under State, Federal, foreign law", refs := [⟨UsLaw.Usc.T18.«s1956», "c/7", some 43⟩], quote := "the term “knowing that the property" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/2", some 36⟩, rules := [{ kind := .definition, who := "conducts", what := "initiating, concluding, or participating in initiating or concluding transaction", quote := "the term “conducts” includes initiating" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/3", some 37⟩, rules := [{ kind := .definition, who := "transaction", what := "specified dispositions and transactions by, through, or to financial institutions", quote := "the term “transaction” includes a purchase" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/4", some 38⟩, rules := [{ kind := .definition, who := "financial transaction", what := "transaction affecting commerce with funds movement, instruments, title, or institution", quote := "the term “financial transaction” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/5", some 39⟩, rules := [{ kind := .definition, who := "monetary instruments", what := "coin, currency, travelers checks, checks, money orders, investment securities, negotiable instruments", quote := "the term “monetary instruments” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/6", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/6/A", some 41⟩, rules := [{ kind := .definition, who := "financial institution", what := "financial institution defined in cited statute or regulations", quote := "any financial institution, as defined" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/6/B", some 42⟩, rules := [{ kind := .definition, who := "financial institution", what := "foreign bank defined in International Banking Act of 1978", quote := "any foreign bank, as defined" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/A", some 44⟩, rules := [{ kind := .definition, who := "specified unlawful activity", what := "offense listed in cited statute, excluding subchapter II chapter 53", quote := "any act or activity constituting" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/B", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/B/i", some 46⟩, rules := [{ kind := .definition, who := "specified unlawful activity", what := "foreign offense involving controlled substance manufacture, importation, sale, distribution", refs := [⟨UsLaw.Usc.T18.«s1956», "c/7/B", some 45⟩], quote := "the manufacture, importation, sale, or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/B/ii", some 47⟩, rules := [{ kind := .definition, who := "specified unlawful activity", what := "foreign offense involving murder, kidnapping, robbery, extortion, destruction, violent crime", refs := [⟨UsLaw.Usc.T18.«s1956», "c/7/B", some 45⟩, ⟨UsLaw.Usc.T18.«s16», "", none⟩], quote := "murder, kidnapping, robbery, extortion, destruction" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/B/iii", some 48⟩, rules := [{ kind := .definition, who := "specified unlawful activity", what := "foreign bank fraud, scheme, or attempt to defraud", refs := [⟨UsLaw.Usc.T18.«s1956», "c/7/B", some 45⟩], quote := "fraud, or any scheme or attempt" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/B/iv", some 49⟩, rules := [{ kind := .definition, who := "specified unlawful activity", what := "foreign offense involving public official bribery, misappropriation, theft, embezzlement", refs := [⟨UsLaw.Usc.T18.«s1956», "c/7/B", some 45⟩], quote := "bribery of a public official, or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/B/v", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/B/v/I", some 51⟩, rules := [{ kind := .definition, who := "specified unlawful activity", what := "foreign smuggling or export violation of US Munitions List item", refs := [⟨UsLaw.Usc.T18.«s1956», "c/7/B", some 45⟩], quote := "an item controlled on the United" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/B/v/II", some 52⟩, rules := [{ kind := .definition, who := "specified unlawful activity", what := "foreign smuggling or export violation under Export Administration Regulations", refs := [⟨UsLaw.Usc.T18.«s1956», "c/7/B", some 45⟩], quote := "an item controlled under regulations under" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/B/vi", some 53⟩, rules := [{ kind := .definition, who := "specified unlawful activity", what := "foreign offense triggering multilateral treaty obligation to extradite or prosecute", refs := [⟨UsLaw.Usc.T18.«s1956», "c/7/B", some 45⟩], quote := "an offense with respect to which" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/B/vii", some 54⟩, rules := [{ kind := .definition, who := "specified unlawful activity", what := "foreign offense of trafficking persons, child exploitation, commercial sex", refs := [⟨UsLaw.Usc.T18.«s1956», "c/7/B", some 45⟩], quote := "trafficking in persons, selling or buying" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/C", some 55⟩, rules := [{ kind := .definition, who := "specified unlawful activity", what := "act constituting continuing criminal enterprise under Controlled Substances Act", quote := "any act or acts constituting a" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/D", some 56⟩, rules := [{ kind := .definition, who := "specified unlawful activity", what := "enumerated Title 18 offenses and specified federal statutory violations", quote := "an offense under section 32" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/E", some 57⟩, rules := [{ kind := .definition, who := "specified unlawful activity", what := "felony violation of enumerated environmental protection Acts", quote := "a felony violation of the Federal" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/F", some 58⟩, rules := [{ kind := .definition, who := "specified unlawful activity", what := "act or activity constituting offense involving Federal health care offense", quote := "any act or activity constituting an" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/7/G", some 59⟩, rules := [{ kind := .definition, who := "specified unlawful activity", what := "criminal violation of enumerated wildlife statutes exceeding $10,000 value", amt := "$10,000", quote := "any act that is a criminal" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/8", some 60⟩, rules := [{ kind := .definition, who := "State", what := "State of United States, DC, commonwealth, territory, or possession", quote := "the term “State” includes a State" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "c/9", some 61⟩, rules := [{ kind := .definition, who := "proceeds", what := "property derived, obtained, or retained through unlawful activity, including gross receipts", quote := "the term “proceeds” means any property" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "d", some 62⟩, rules := [{ kind := .effect, who := "section 1956", what := "does not supersede other laws imposing criminal penalties or remedies", refs := [⟨UsLaw.Usc.T18.«s1956», "", none⟩], quote := "Nothing in this section shall supersede" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "e", some 63⟩, rules := [{ kind := .power, who := "designated DOJ, Treasury, DHS, Postal Service components, and NEIC", what := "investigate violations of this section", refs := [⟨UsLaw.Usc.T18.«s1956», "c/7/E", some 57⟩], quote := "Violations of this section may be" },
+        { kind := .duty, who := "Treasury Secretary, DHS Secretary, Postal Service, Attorney General", what := "enter into interagency investigation agreement", refs := [⟨UsLaw.Usc.T18.«s1956», "", none⟩], quote := "agreement which shall be entered into" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "f", some 64⟩, rules := [{ kind := .effect, who := "United States", what := "has extraterritorial jurisdiction", cond := ["citizen involved or partial US conduct", "value exceeds $10,000"], amt := "$10,000", refs := [⟨UsLaw.Usc.T18.«s1956», "f/1", some 65⟩, ⟨UsLaw.Usc.T18.«s1956», "f/2", some 66⟩], quote := "There is extraterritorial jurisdiction over" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "f/1", some 65⟩, rules := [{ kind := .effect, who := "United States", what := "extraterritorial jurisdiction exists if conduct is by citizen or partly domestic", refs := [⟨UsLaw.Usc.T18.«s1956», "f/1", some 65⟩], quote := "the conduct is by a United States" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "f/2", some 66⟩, rules := [{ kind := .effect, who := "United States", what := "extraterritorial jurisdiction exists if transaction involves over $10,000", amt := "> $10000", refs := [⟨UsLaw.Usc.T18.«s1956», "f/2", some 66⟩], quote := "involves funds or monetary instruments of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "g", some 67⟩, rules := [{ kind := .duty, who := "Attorney General", what := "provide written notice of conviction to appropriate regulatory agency", cond := ["financial institution or officer convicted under listed sections"], refs := [⟨UsLaw.Usc.T18.«s1956», "", none⟩, ⟨UsLaw.Usc.T18.«s1957», "", none⟩, ⟨UsLaw.Usc.T18.«s1960», "", none⟩, ⟨UsLaw.Usc.T31.«s5322», "", none⟩, ⟨UsLaw.Usc.T31.«s5324», "", none⟩], quote := "Attorney General shall provide written notice" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "h", some 68⟩, rules := [{ kind := .penalty, who := "conspirator", what := "subject to same penalties as prescribed for target offense", refs := [⟨UsLaw.Usc.T18.«s1956», "", none⟩, ⟨UsLaw.Usc.T18.«s1957», "", none⟩], quote := "subject to the same penalties as" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "i", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "i/1", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "i/1/A", some 71⟩, rules := [{ kind := .power, who := "United States", what := "bring prosecution in district where transaction is conducted", refs := [⟨UsLaw.Usc.T18.«s1956», "i/1", some 70⟩, ⟨UsLaw.Usc.T18.«s1957», "", none⟩], quote := "any district in which the financial" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "i/1/B", some 72⟩, rules := [{ kind := .power, who := "United States", what := "bring prosecution in district where underlying offense could be prosecuted", cond := ["defendant participated in transfer from that district"], refs := [⟨UsLaw.Usc.T18.«s1956», "i/1", some 70⟩, ⟨UsLaw.Usc.T18.«s1957», "", none⟩], quote := "any district where a prosecution for" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "i/2", some 73⟩, rules := [{ kind := .power, who := "United States", what := "bring attempt or conspiracy prosecution in completed-offense or act district", refs := [⟨UsLaw.Usc.T18.«s1956», "i/1", some 70⟩, ⟨UsLaw.Usc.T18.«s1957», "", none⟩], quote := "A prosecution for an attempt or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "i/3", some 74⟩, rules := [{ kind := .effect, who := "transfer of funds", what := "constitutes single, continuing transaction chargeable where transaction occurs", refs := [⟨UsLaw.Usc.T18.«s1956», "c/2", some 36⟩], quote := "constitute a single, continuing transaction" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1956», "j", some 75⟩, rules := [{ kind := .prohibition, who := "United States", what := "must not prosecute or punish foreign-offense violations after 7 years", exc := ["indictment found or information instituted within 7 years"], when := "7 years after offense committed", refs := [⟨UsLaw.Usc.T18.«s3282», "", none⟩, ⟨UsLaw.Usc.T18.«s1957», "", none⟩, ⟨UsLaw.Usc.T18.«s1956», "c/7/B", some 45⟩], quote := "no person shall be prosecuted, tried" }] }],
+    worded := [some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75] }
+
+noncomputable def c_s1957 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1957»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1957», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not engage or attempt monetary transaction in derived property", cond := ["circumstance under d applies", "value greater than $10,000", "derived from specified unlawful activity"], refs := [⟨UsLaw.Usc.T18.«s1957», "d", some 5⟩, ⟨UsLaw.Usc.T18.«s1957», "b", some 1⟩], quote := "knowingly engages or attempts to engage" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1957», "b/1", some 2⟩, rules := [{ kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 10 years or both", exc := ["paragraph (2) applies"], refs := [⟨UsLaw.Usc.T18.«s1957», "b/2", some 3⟩], quote := "fine under title 18, United States" },
+        { kind := .penalty, who := "person", what := "section 670 punishment unless subsection (b) punishment is greater", cond := ["offense involves pre-retail medical product"], refs := [⟨UsLaw.Usc.T18.«s670», "", none⟩], quote := "punishment for the offense shall be" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1957», "b/2", some 3⟩, rules := [{ kind := .power, who := "court", what := "impose alternate fine up to twice criminally derived property amount", refs := [⟨UsLaw.Usc.T18.«s1957», "b/1", some 2⟩], quote := "The court may impose an alternate fine" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1957», "c", some 4⟩, rules := [{ kind := .effect, who := "Government", what := "need not prove defendant knew offense was specified unlawful activity", quote := "Government is not required to prove" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1957», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1957», "d/1", some 6⟩, rules := [{ kind := .effect, who := "circumstance", what := "offense takes place in United States or special jurisdiction", refs := [⟨UsLaw.Usc.T18.«s1957», "a", some 0⟩], quote := "takes place in the United States" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1957», "d/2", some 7⟩, rules := [{ kind := .effect, who := "circumstance", what := "offense outside US and special jurisdiction but defendant US person", refs := [⟨UsLaw.Usc.T18.«s1957», "a", some 0⟩], quote := "defendant is a United States person" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1957», "e", some 8⟩, rules := [{ kind := .power, who := "Attorney General", what := "direct components of Department of Justice to investigate violations", quote := "Attorney General may direct" },
+        { kind := .power, who := "Secretary of the Treasury", what := "direct components of Treasury to investigate violations", quote := "Secretary of the Treasury may direct" },
+        { kind := .power, who := "Secretary of Homeland Security", what := "direct DHS components to investigate violations within DHS jurisdiction", quote := "Secretary of Homeland Security may direct" },
+        { kind := .power, who := "United States Postal Service", what := "investigate violations over which Postal Service has jurisdiction", quote := "Postal Service has jurisdiction, by the Postal" },
+        { kind := .duty, who := "Secretary of Treasury, Secretary of Homeland Security, Postal Service, Attorney General", what := "enter into agreement governing investigative authority", quote := "shall be entered into by the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1957», "f", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1957», "f/1", some 10⟩, rules := [{ kind := .definition, who := "monetary transaction", what := "deposit, withdrawal, transfer, or exchange of funds or monetary instrument", quote := "the term “monetary transaction” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1957», "f/2", some 11⟩, rules := [{ kind := .definition, who := "criminally derived property", what := "property constituting or derived from proceeds from criminal offense", quote := "the term “criminally derived property” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1957», "f/3", some 12⟩, rules := [{ kind := .definition, who := "specified unlawful activity and proceeds", what := "meanings given those terms in referenced section", quote := "terms “specified unlawful activity” and “proceeds”" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s1958 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1958»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1958», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 10 years or both", quote := "fined under this title or imprisoned" },
+        { kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 20 years or both", cond := ["personal injury results"], quote := "if personal injury results, shall be" },
+        { kind := .penalty, who := "person", what := "death or life imprisonment, or fine up to $250,000, or both", cond := ["death results"], amt := "$250,000", quote := "if death results, shall be punished" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1958», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1958», "b/1", some 2⟩, rules := [{ kind := .definition, who := "anything of pecuniary value", what := "thing of value in money, instrument, commercial interest, or economic advantage", quote := "“anything of pecuniary value” means" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1958», "b/2", some 3⟩, rules := [{ kind := .definition, who := "facility of interstate or foreign commerce", what := "includes means of transportation and communication", quote := "“facility of interstate or foreign commerce” includes" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1958», "b/3", some 4⟩, rules := [{ kind := .definition, who := "State", what := "includes State, DC, and any commonwealth, territory, or possession", quote := "“State” includes a State of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1959 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1959»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1959», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1959», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "person", what := "death, life imprisonment, or fine under title 18, or both", cond := ["offense is murder"], refs := [⟨UsLaw.Usc.T18.«s1959», "a", some 0⟩], quote := "for murder, by death or life" },
+        { kind := .penalty, who := "person", what := "imprisonment for any term or life, or fine, or both", cond := ["offense is kidnapping"], refs := [⟨UsLaw.Usc.T18.«s1959», "a", some 0⟩], quote := "kidnapping, by imprisonment for any term" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1959», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "person", what := "imprisonment up to thirty years or fine under title 18 or both", cond := ["offense is maiming"], refs := [⟨UsLaw.Usc.T18.«s1959», "a", some 0⟩], quote := "for maiming, by imprisonment for not" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1959», "a/3", some 3⟩, rules := [{ kind := .penalty, who := "person", what := "imprisonment up to twenty years or fine under title 18 or both", cond := ["offense is assault with weapon or serious injury"], refs := [⟨UsLaw.Usc.T18.«s1959», "a", some 0⟩], quote := "for assault with a dangerous weapon" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1959», "a/4", some 4⟩, rules := [{ kind := .penalty, who := "person", what := "imprisonment up to five years or fine under title 18 or both", cond := ["offense is threatening crime of violence"], refs := [⟨UsLaw.Usc.T18.«s1959», "a", some 0⟩], quote := "threatening to commit a crime of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1959», "a/5", some 5⟩, rules := [{ kind := .penalty, who := "person", what := "imprisonment up to ten years or fine under title 18 or both", cond := ["offense is attempting or conspiring murder or kidnapping"], refs := [⟨UsLaw.Usc.T18.«s1959», "a", some 0⟩], quote := "attempting or conspiring to commit murder" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1959», "a/6", some 6⟩, rules := [{ kind := .penalty, who := "person", what := "imprisonment up to three years or fine under title 18 or both", cond := ["attempting or conspiring maiming or assault"], refs := [⟨UsLaw.Usc.T18.«s1959», "a", some 0⟩], quote := "attempting or conspiring to commit a" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1959», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1959», "b/1", some 8⟩, rules := [{ kind := .definition, who := "racketeering activity", what := "meaning set forth in referenced section", quote := "“racketeering activity” has the meaning set" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1959», "b/2", some 9⟩, rules := [{ kind := .definition, who := "enterprise", what := "entity or group associated in fact affecting interstate or foreign commerce", quote := "“enterprise” includes any partnership, corporation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s1960 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1960»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T18.«s1960», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fine under title 18 or imprisonment up to 5 years or both", cond := ["knowingly conducts unlicensed money transmitting business"], refs := [⟨UsLaw.Usc.T18.«s1960», "b/1", some 2⟩], quote := "fined in accordance with this title" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1960», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1960», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1960», "b/1/A", some 3⟩, rules := [{ kind := .definition, who := "unlicensed money transmitting business", what := "business operated without license where operation is punishable under State law", refs := [⟨UsLaw.Usc.T18.«s1960», "b/1", some 2⟩], quote := "operated without an appropriate money transmitting" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1960», "b/1/B", some 4⟩, rules := [{ kind := .definition, who := "unlicensed money transmitting business", what := "business failing to comply with money transmitting registration requirements", refs := [⟨UsLaw.Usc.T18.«s1960», "b/1", some 2⟩], quote := "fails to comply with the money" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1960», "b/1/C", some 5⟩, rules := [{ kind := .definition, who := "unlicensed money transmitting business", what := "business transmitting funds known derived from offense or to support unlawful activity", refs := [⟨UsLaw.Usc.T18.«s1960», "b/1", some 2⟩], quote := "otherwise involves the transportation or transmission" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1960», "b/2", some 6⟩, rules := [{ kind := .definition, who := "money transmitting", what := "includes transferring funds on behalf of public by any means", quote := "the term “money transmitting” includes" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1960», "b/3", some 7⟩, rules := [{ kind := .definition, who := "State", what := "any State, DC, Northern Mariana Islands, commonwealth, territory, or possession", quote := "the term “State” means any State" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s1071 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1071»,
+noncomputable def c_s1961 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1961»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1071», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 1 year, or both", quote := "fined under this title or imprisoned" },
-        { kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 5 years, or both", cond := ["warrant or process issued on felony charge or conviction"], quote := "imprisonment for not more than five" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T18.«s1961», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1961», "1", some 0⟩, rules := [{ kind := .definition, who := "racketeering activity", what := "specified State offenses, indictable federal offenses, or federal bankruptcy/security frauds", quote := "“racketeering activity” means (A) any" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1961», "2", some 1⟩, rules := [{ kind := .definition, who := "State", what := "any State, DC, Puerto Rico, territory, possession, or instrumentality thereof", quote := "“State” means any State of the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1961», "3", some 2⟩, rules := [{ kind := .definition, who := "person", what := "individual or entity capable of holding interest in property", quote := "“person” includes any individual or entity" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1961», "4", some 3⟩, rules := [{ kind := .definition, who := "enterprise", what := "legal entity or group associated in fact", quote := "“enterprise” includes any individual, partnership" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1961», "5", some 4⟩, rules := [{ kind := .definition, who := "pattern of racketeering activity", what := "at least two acts of racketeering within ten years", quote := "“pattern of racketeering activity” requires at" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1961», "6", some 5⟩, rules := [{ kind := .definition, who := "unlawful debt", what := "debt incurred in gambling activity or usurious lending", quote := "“unlawful debt” means a debt (A)" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1961», "7", some 6⟩, rules := [{ kind := .definition, who := "racketeering investigator", what := "attorney or investigator designated by Attorney General to enforce chapter", quote := "“racketeering investigator” means any attorney" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1961», "8", some 7⟩, rules := [{ kind := .definition, who := "racketeering investigation", what := "inquiry to ascertain violation of chapter or order arising thereunder", quote := "“racketeering investigation” means any inquiry conducted" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1961», "9", some 8⟩, rules := [{ kind := .definition, who := "documentary material", what := "includes book, paper, document, record, recording, or other material", quote := "“documentary material” includes any book, paper" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1961», "10", some 9⟩, rules := [{ kind := .definition, who := "Attorney General", what := "Attorney General, Deputy, Associate, Assistant, or designated employee", quote := "“Attorney General” includes the Attorney General" },
+        { kind := .power, who := "department or agency", what := "use investigative provisions of chapter or other investigative power", cond := ["designated by Attorney General"], quote := "Any department or agency so designated" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s1072 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1072»,
+noncomputable def c_s1962 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1962»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1072», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "imprisonment for not more than three years", quote := "imprisoned not more than three years." }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T18.«s1962», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not use or invest racketeering or unlawful debt income in enterprise", refs := [⟨UsLaw.Usc.T18.«s2», "", none⟩], quote := "unlawful for any person who has" },
+        { kind := .exemption, who := "purchaser", what := "open market securities purchase up to 1 percent without control intent", quote := "purchase of securities on the open" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1962», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not acquire or maintain enterprise interest or control through racketeering pattern", quote := "unlawful for any person through a" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1962», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "not conduct or participate in enterprise affairs through racketeering or debt", quote := "unlawful for any person employed by" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1962», "d", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "not conspire to violate subsections (a), (b), or (c)", refs := [⟨UsLaw.Usc.T18.«s1962», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1962», "b", some 1⟩, ⟨UsLaw.Usc.T18.«s1962», "c", some 2⟩], quote := "unlawful for any person to conspire" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1073 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1073»,
+noncomputable def c_s1963 : Coverage :=
+  { sec := UsLaw.Usc.T18.«s1963»,
     items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1073», "", none⟩, rules := [{ kind := .penalty, who := "fugitive", what := "fine under title 18, imprisonment up to 5 years, or both", quote := "fined under this title or imprisoned" },
-        { kind := .definition, who := "State", what := "State of United States, DC, and any commonwealth, territory, or possession", quote := "“State” includes a State of the" },
-        { kind := .procedure, who := "Federal court", what := "prosecution only in designated district upon formal nondelegable written approval", quote := "prosecuted only in the Federal judicial" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator of section 1962", what := "fine under this title, imprisonment up to 20 years or life, or both", refs := [⟨UsLaw.Usc.T18.«s1962», "", none⟩], quote := "fined under this title or imprisoned" },
+        { kind := .penalty, who := "violator of section 1962", what := "forfeit to the United States all property described in subsection (a)", refs := [⟨UsLaw.Usc.T18.«s1962», "", none⟩, ⟨UsLaw.Usc.T18.«s1963», "a", some 0⟩], quote := "shall forfeit to the United States" },
+        { kind := .penalty, who := "defendant deriving proceeds", what := "fine up to twice gross profits or other proceeds", quote := "fined not more than twice the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "a/1", some 1⟩, rules := [{ kind := .definition, who := "property subject to forfeiture", what := "interest acquired or maintained in violation of section 1962", refs := [⟨UsLaw.Usc.T18.«s1962», "", none⟩], quote := "interest the person has acquired or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "a/2/A", some 3⟩, rules := [{ kind := .definition, who := "property subject to forfeiture", what := "interest in enterprise established, operated, or controlled in violation", refs := [⟨UsLaw.Usc.T18.«s1962», "", none⟩], quote := "interest in" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "a/2/B", some 4⟩, rules := [{ kind := .definition, who := "property subject to forfeiture", what := "security of enterprise established, operated, or controlled in violation", refs := [⟨UsLaw.Usc.T18.«s1962», "", none⟩], quote := "security of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "a/2/C", some 5⟩, rules := [{ kind := .definition, who := "property subject to forfeiture", what := "claim against enterprise established, operated, or controlled in violation", refs := [⟨UsLaw.Usc.T18.«s1962», "", none⟩], quote := "claim against; or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "a/2/D", some 6⟩, rules := [{ kind := .definition, who := "property subject to forfeiture", what := "property or contractual right affording influence over enterprise", refs := [⟨UsLaw.Usc.T18.«s1962», "", none⟩], quote := "property or contractual right of any" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "a/3", some 7⟩, rules := [{ kind := .definition, who := "property subject to forfeiture", what := "property derived from proceeds obtained from racketeering or unlawful debt", refs := [⟨UsLaw.Usc.T18.«s1962», "", none⟩], quote := "property constituting, or derived from" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "b", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "b/1", some 9⟩, rules := [{ kind := .definition, who := "property subject to criminal forfeiture", what := "real property, including things growing on, affixed to, or in land", quote := "real property, including things growing" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "b/2", some 10⟩, rules := [{ kind := .definition, who := "property subject to criminal forfeiture", what := "tangible and intangible personal property", quote := "tangible and intangible personal property, including" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "c", some 11⟩, rules := [{ kind := .effect, who := "property described in subsection (a)", what := "right, title, and interest vests in United States upon act", refs := [⟨UsLaw.Usc.T18.«s1963», "a", some 0⟩], quote := "vests in the United States upon" },
+        { kind := .effect, who := "subsequently transferred property", what := "subject of special verdict and ordered forfeited", exc := ["transferee is bona fide purchaser under subsection (l)"], refs := [⟨UsLaw.Usc.T18.«s1963», "l", some 40⟩], quote := "thereafter shall be ordered forfeited to" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "d/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "d/1/A", some 14⟩, rules := [{ kind := .power, who := "court", what := "enter restraining order or injunction to preserve property", cond := ["indictment or information filed alleging property subject to forfeiture"], refs := [⟨UsLaw.Usc.T18.«s1963», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1962», "", none⟩], quote := "court may enter a restraining order" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "d/1/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "d/1/B/i", some 16⟩, rules := [{ kind := .power, who := "court", what := "enter restraining order or injunction to preserve property", cond := ["notice, hearing, substantial probability US prevails, risk of loss"], refs := [⟨UsLaw.Usc.T18.«s1963», "a", some 0⟩], quote := "substantial probability that the United States" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "d/1/B/ii", some 17⟩, rules := [{ kind := .power, who := "court", what := "enter restraining order or injunction to preserve property", cond := ["notice, hearing, need preserves availability outweighing hardship"], refs := [⟨UsLaw.Usc.T18.«s1963», "a", some 0⟩], quote := "need to preserve the availability of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "d/2", some 18⟩, rules := [{ kind := .power, who := "court", what := "enter temporary restraining order without notice or hearing", cond := ["probable cause property forfeitable and notice jeopardizes availability"], quote := "temporary restraining order under this subsection" },
+        { kind := .effect, who := "temporary restraining order", what := "expires within 14 days", exc := ["extended for good cause or with consent"], amt := "14 days", quote := "expire not more than fourteen days" },
+        { kind := .procedure, who := "court", what := "hold requested hearing concerning temporary order at earliest possible time", when := "prior to expiration of temporary order", quote := "hearing requested concerning an order entered" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "d/3", some 19⟩, rules := [{ kind := .permission, who := "court", what := "receive and consider inadmissible evidence under Federal Rules of Evidence", quote := "receive and consider, at a hearing" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "e", some 20⟩, rules := [{ kind := .duty, who := "court", what := "enter judgment of forfeiture and authorize Attorney General to seize", when := "upon conviction of person under this section", quote := "court shall enter a judgment of" },
+        { kind := .power, who := "court", what := "enter protective orders, require bonds, appoint receivers, take protective actions", when := "following entry of forfeiture order", quote := "court may, upon application of the" },
+        { kind := .permission, who := "United States", what := "use income derived from forfeited enterprise to offset necessary expenses", quote := "may be used to offset ordinary" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "f", some 21⟩, rules := [{ kind := .duty, who := "Attorney General", what := "direct disposition of forfeited property by sale or feasible means", when := "following seizure of property ordered forfeited", quote := "Attorney General shall direct the disposition" },
+        { kind := .effect, who := "unexercisable or non-transferable property right", what := "expires and does not revert to defendant", quote := "shall expire and shall not revert" },
+        { kind := .prohibition, who := "defendant or acting concert party", what := "eligible to purchase forfeited property at sale by United States", quote := "nor shall the defendant or any" },
+        { kind := .power, who := "court", what := "restrain or stay sale pending appeal", cond := ["applicant innocent and demonstrates irreparable injury"], quote := "court may restrain or stay the" },
+        { kind := .duty, who := "United States", what := "use proceeds of sale to pay proper expenses for forfeiture", quote := "shall be used to pay all" },
+        { kind := .duty, who := "Attorney General", what := "deposit in Treasury remaining proceeds or moneys", when := "after payment of expenses", quote := "Attorney General shall deposit in the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "g", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "g/1", some 23⟩, rules := [{ kind := .power, who := "Attorney General", what := "grant mitigation or remission, restore property to victims, protect innocent", refs := [⟨UsLaw.Usc.T18.«s1963», "g", some 22⟩], quote := "grant petitions for mitigation or remission" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "g/2", some 24⟩, rules := [{ kind := .power, who := "Attorney General", what := "compromise claims arising under this section", refs := [⟨UsLaw.Usc.T18.«s1963», "g", some 22⟩], quote := "compromise claims arising under this section" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "g/3", some 25⟩, rules := [{ kind := .power, who := "Attorney General", what := "award compensation to persons providing information resulting in forfeiture", refs := [⟨UsLaw.Usc.T18.«s1963», "g", some 22⟩], quote := "award compensation to persons providing information" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "g/4", some 26⟩, rules := [{ kind := .power, who := "Attorney General", what := "direct disposition of forfeited property by public sale or feasible means", refs := [⟨UsLaw.Usc.T18.«s1963», "g", some 22⟩], quote := "direct the disposition by the United" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "g/5", some 27⟩, rules := [{ kind := .power, who := "Attorney General", what := "take appropriate measures to safeguard and maintain forfeited property", refs := [⟨UsLaw.Usc.T18.«s1963», "g", some 22⟩], quote := "take appropriate measures necessary to safeguard" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "h", some 28⟩, rules := [{ kind := .power, who := "Attorney General", what := "promulgate regulations regarding forfeited property", refs := [⟨UsLaw.Usc.T18.«s1963», "h/1", some 29⟩, ⟨UsLaw.Usc.T18.«s1963», "h/2", some 30⟩, ⟨UsLaw.Usc.T18.«s1963», "h/3", some 31⟩, ⟨UsLaw.Usc.T18.«s1963», "h/4", some 32⟩, ⟨UsLaw.Usc.T18.«s1963», "h/5", some 33⟩, ⟨UsLaw.Usc.T18.«s1963», "h/6", some 34⟩], quote := "Attorney General may promulgate regulations with" },
+        { kind := .effect, who := "customs forfeiture laws", what := "apply pending promulgation of regulations under this section", quote := "Pending the promulgation of such regulations" },
+        { kind := .duty, who := "Attorney General", what := "perform duties imposed upon Customs Service under customs law", quote := "performed under this chapter by the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "h/1", some 29⟩, rules := [{ kind := .purpose, who := "Attorney General", what := "regulations on reasonable notice to persons having interest in property", refs := [⟨UsLaw.Usc.T18.«s1963», "h", some 28⟩], quote := "making reasonable efforts to provide notice" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "h/2", some 30⟩, rules := [{ kind := .purpose, who := "Attorney General", what := "regulations on granting petitions for remission or mitigation", refs := [⟨UsLaw.Usc.T18.«s1963», "h", some 28⟩], quote := "granting petitions for remission or mitigation" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "h/3", some 31⟩, rules := [{ kind := .purpose, who := "Attorney General", what := "regulations on restitution of property to victims petitioning", refs := [⟨UsLaw.Usc.T18.«s1963», "h", some 28⟩], quote := "the restitution of property to victims" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "h/4", some 32⟩, rules := [{ kind := .purpose, who := "Attorney General", what := "regulations on disposition of forfeited property by public sale", refs := [⟨UsLaw.Usc.T18.«s1963», "h", some 28⟩], quote := "disposition by the United States of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "h/5", some 33⟩, rules := [{ kind := .purpose, who := "Attorney General", what := "regulations on maintenance and safekeeping of forfeited property", refs := [⟨UsLaw.Usc.T18.«s1963», "h", some 28⟩], quote := "maintenance and safekeeping of any property" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "h/6", some 34⟩, rules := [{ kind := .purpose, who := "Attorney General", what := "regulations on compromise of claims arising under this chapter", refs := [⟨UsLaw.Usc.T18.«s1963», "h", some 28⟩], quote := "the compromise of claims arising under" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "i", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "i/1", some 36⟩, rules := [{ kind := .prohibition, who := "party claiming interest in forfeitable property", what := "intervene in trial or appeal of criminal case involving forfeiture", exc := ["as provided in subsection (l)"], refs := [⟨UsLaw.Usc.T18.«s1963», "l", some 40⟩], quote := "intervene in a trial or appeal" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "i/2", some 37⟩, rules := [{ kind := .prohibition, who := "party claiming interest in forfeitable property", what := "commence action at law or equity against United States", exc := ["as provided in subsection (l)"], when := "subsequent to filing indictment or information", refs := [⟨UsLaw.Usc.T18.«s1963», "l", some 40⟩], quote := "commence an action at law or" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "j", some 38⟩, rules := [{ kind := .power, who := "district courts of the United States", what := "enter orders under section without regard to location of property", quote := "jurisdiction to enter orders as provided" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "k", some 39⟩, rules := [{ kind := .power, who := "court", what := "order witness testimony and production of documents by deposition", when := "after entry of order declaring property forfeited", quote := "court may, upon application of the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "l/1", some 41⟩, rules := [{ kind := .duty, who := "United States", what := "publish notice of forfeiture order and intent to dispose", when := "following entry of forfeiture order", quote := "United States shall publish notice of" },
+        { kind := .permission, who := "Government", what := "provide direct written notice as substitute for published notice", quote := "provide direct written notice to any" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "l/2", some 42⟩, rules := [{ kind := .right, who := "non-defendant asserting legal interest", what := "petition court for hearing to adjudicate validity of alleged interest", when := "within 30 days of notice", amt := "30 days", refs := [⟨UsLaw.Usc.T18.«s1963», "l/1", some 41⟩], quote := "petition the court for a hearing" },
+        { kind := .procedure, who := "court", what := "hearing shall be held before court alone without jury", quote := "held before the court alone, without" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "l/3", some 43⟩, rules := [{ kind := .procedure, who := "petitioner", what := "sign petition under penalty of perjury and set forth details", quote := "petition shall be signed by the" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "l/4", some 44⟩, rules := [{ kind := .procedure, who := "court", what := "hold hearing within 30 days of filing to extent practicable", amt := "30 days", quote := "held within thirty days of the" },
+        { kind := .power, who := "court", what := "consolidate hearing on petition with any other petition under subsection", refs := [⟨UsLaw.Usc.T18.«s1963», "l", some 40⟩], quote := "court may consolidate the hearing on" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "l/5", some 45⟩, rules := [{ kind := .right, who := "petitioner", what := "testify, present evidence, call witnesses, cross-examine at hearing", quote := "petitioner may testify and present evidence" },
+        { kind := .right, who := "United States", what := "present evidence and witnesses in rebuttal and cross-examine", quote := "United States may present evidence and" },
+        { kind := .duty, who := "court", what := "consider relevant portions of criminal case record at hearing", quote := "court shall consider the relevant portions" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "l/6", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "l/6/A", some 47⟩, rules := [{ kind := .duty, who := "court", what := "amend order of forfeiture", cond := ["petitioner had superior or vested right at commission"], refs := [⟨UsLaw.Usc.T18.«s1963», "l/6", some 46⟩], quote := "court shall amend the order of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "l/6/B", some 48⟩, rules := [{ kind := .duty, who := "court", what := "amend order of forfeiture", cond := ["petitioner is bona fide purchaser for value without cause"], refs := [⟨UsLaw.Usc.T18.«s1963», "l/6", some 46⟩], quote := "court shall amend the order of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "l/7", some 49⟩, rules := [{ kind := .effect, who := "United States", what := "has clear title to forfeited property and may warrant title", when := "following disposition or expiration of petition period", refs := [⟨UsLaw.Usc.T18.«s1963», "l/2", some 42⟩], quote := "United States shall have clear title" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "m", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "m/1", some 51⟩, rules := [{ kind := .duty, who := "court", what := "order forfeiture of substitute property up to value of missing", cond := ["property cannot be located upon exercise of due diligence"], refs := [⟨UsLaw.Usc.T18.«s1963», "a", some 0⟩], quote := "court shall order the forfeiture of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "m/2", some 52⟩, rules := [{ kind := .duty, who := "court", what := "order forfeiture of substitute property up to value of missing", cond := ["property transferred, sold, or deposited with third party"], refs := [⟨UsLaw.Usc.T18.«s1963», "a", some 0⟩], quote := "court shall order the forfeiture of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "m/3", some 53⟩, rules := [{ kind := .duty, who := "court", what := "order forfeiture of substitute property up to value of missing", cond := ["property placed beyond jurisdiction of court"], refs := [⟨UsLaw.Usc.T18.«s1963», "a", some 0⟩], quote := "court shall order the forfeiture of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "m/4", some 54⟩, rules := [{ kind := .duty, who := "court", what := "order forfeiture of substitute property up to value of missing", cond := ["property substantially diminished in value"], refs := [⟨UsLaw.Usc.T18.«s1963», "a", some 0⟩], quote := "court shall order the forfeiture of" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s1963», "m/5", some 55⟩, rules := [{ kind := .duty, who := "court", what := "order forfeiture of substitute property up to value of missing", cond := ["property commingled with other property"], refs := [⟨UsLaw.Usc.T18.«s1963», "a", some 0⟩], quote := "court shall order the forfeiture of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55] }
 
-noncomputable def c_s1074 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1074»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1074», "a", some 0⟩, rules := [{ kind := .penalty, who := "fugitive", what := "fine under title 18, imprisonment up to 5 years, or both", quote := "fined under this title or imprisoned" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1074», "b", some 1⟩, rules := [{ kind := .procedure, who := "Federal court", what := "prosecution allowed in district where crime committed or person held", quote := "prosecuted in the Federal judicial district" },
-        { kind := .effect, who := "State or territory", what := "section does not preempt State or territorial criminal jurisdiction", scope := "State, Territory, Commonwealth, or possession", quote := "not be construed as indicating an" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1081 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1081»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1081», "", none⟩, rules := [{ kind := .definition, who := "gambling ship", what := "vessel used principally for operation of gambling establishments excluding covered voyages", refs := [⟨UsLaw.Usc.T26.«s4472», "", none⟩], quote := "“gambling ship” means a vessel" },
-        { kind := .definition, who := "gambling establishment", what := "common gaming or gambling establishment operated for gaming or gambling", quote := "“gambling establishment” means any common" },
-        { kind := .definition, who := "vessel", what := "craft or contrivance used or capable of transportation on water", quote := "“vessel” includes every kind of" },
-        { kind := .definition, who := "American vessel", what := "vessel documented under US law or owned by US persons", quote := "“American vessel” means any vessel" },
-        { kind := .definition, who := "wire communication facility", what := "instrumentalities, personnel, and services useful in wire transmission of communications", quote := "“wire communication facility” means any and" }] }],
-    worded := [none] }
-
-noncomputable def c_s1082 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1082»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1082», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1082», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person subject to US jurisdiction", what := "not operate, set up, or own interest in gambling ship", exc := ["within jurisdiction of any State"], refs := [⟨UsLaw.Usc.T18.«s1082», "a", some 0⟩], quote := "set up, operate, or own" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1082», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person subject to US jurisdiction", what := "not conduct gambling game, operate device, or entice betting", exc := ["within jurisdiction of any State"], refs := [⟨UsLaw.Usc.T18.«s1082», "a", some 0⟩], quote := "conduct or deal any gambling game," }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1082», "b", some 3⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 2 years, or both", refs := [⟨UsLaw.Usc.T18.«s1082», "a", some 0⟩], quote := "fined under this title or imprisoned" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1082», "c", some 4⟩, rules := [{ kind := .penalty, who := "vessel owner", what := "forfeit vessel, tackle, apparel, and furniture to United States", refs := [⟨UsLaw.Usc.T18.«s1082», "a", some 0⟩], quote := "forfeit such vessel, together with her" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1083 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1083»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1083», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not transport passengers between United States and gambling ship outside State jurisdiction", exc := ["emergency involving safety or protection of life or property"], quote := "unlawful to operate or use, or" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1083», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "prescribe rules and regulations to enforce section and prevent violations", quote := "prescribe necessary and reasonable rules and" },
-        { kind := .penalty, who := "owner or charterer", what := "civil penalty of $200 per passenger carried in violation", amt := "$200 per passenger", quote := "civil penalty of $200 for" },
-        { kind := .penalty, who := "master or person in charge", what := "civil penalty of $300", amt := "$300", quote := "civil penalty of $300." },
-        { kind := .effect, who := "penalty", what := "penalty constitutes lien enforceable by libel in federal court", quote := "penalty shall constitute a lien on" },
-        { kind := .power, who := "Secretary of the Treasury", what := "mitigate or remit penalties on terms deemed proper", quote := "mitigate or remit any of the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1084 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1084»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1084», "a", some 0⟩, rules := [{ kind := .penalty, who := "betting business person", what := "fine under title 18, imprisonment up to 2 years, or both", quote := "fined under this title or imprisoned" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1084», "b", some 1⟩, rules := [{ kind := .exemption, who := "person", what := "transmission of sports news or legal betting information not prevented", quote := "Nothing in this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1084», "c", some 2⟩, rules := [{ kind := .effect, who := "State laws", what := "section creates no immunity from state criminal prosecution", quote := "Nothing contained in this section shall" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1084», "d", some 3⟩, rules := [{ kind := .duty, who := "common carrier", what := "discontinue or refuse facility upon written law enforcement notice", when := "after reasonable notice to subscriber", quote := "it shall discontinue or refuse, the" },
-        { kind := .exemption, who := "common carrier", what := "immune from damages, penalty, or forfeiture for compliance with notice", quote := "no damages, penalty or forfeiture, civil" },
-        { kind := .right, who := "affected person", what := "seek judicial or administrative determination regarding facility discontinuance or removal", quote := "right of any person affected thereby" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1084», "e", some 4⟩, rules := [{ kind := .definition, who := "State", what := "State of United States, DC, Puerto Rico, commonwealth, territory, or possession", quote := "“State” means a State of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1091 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1091»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not kill members of protected group with intent to destroy", refs := [⟨UsLaw.Usc.T18.«s1091», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1091», "b", some 7⟩], quote := "kills members of that group;" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "not cause serious bodily injury to group members", refs := [⟨UsLaw.Usc.T18.«s1091», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1091», "b", some 7⟩], quote := "causes serious bodily injury to members" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "not permanently impair mental faculties of group members", refs := [⟨UsLaw.Usc.T18.«s1091», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1091», "b", some 7⟩], quote := "causes the permanent impairment of the" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "not subject group to conditions intended to physically destroy it", refs := [⟨UsLaw.Usc.T18.«s1091», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1091», "b", some 7⟩], quote := "subjects the group to conditions of" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "not impose measures intended to prevent births within group", refs := [⟨UsLaw.Usc.T18.«s1091», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1091», "b", some 7⟩], quote := "imposes measures intended to prevent births" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "a/6", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "not forcibly transfer children of group to another group", refs := [⟨UsLaw.Usc.T18.«s1091», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1091», "b", some 7⟩], quote := "transfers by force children of the" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "b/1", some 8⟩, rules := [{ kind := .penalty, who := "violator", what := "death or life imprisonment, and fine up to $1,000,000, or both", cond := ["offense under subsection (a)(1) where death results"], amt := "$1,000,000", refs := [⟨UsLaw.Usc.T18.«s1091», "a/1", some 1⟩], quote := "death or imprisonment for life and" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "b/2", some 9⟩, rules := [{ kind := .penalty, who := "violator", what := "fine up to $1,000,000, imprisonment up to 20 years, or both", amt := "$1,000,000", refs := [⟨UsLaw.Usc.T18.«s1091», "a", some 0⟩], quote := "fine of not more than $1,000,000" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "c", some 10⟩, rules := [{ kind := .penalty, who := "inciter", what := "fine up to $500,000, imprisonment up to 5 years, or both", amt := "$500,000", refs := [⟨UsLaw.Usc.T18.«s1091», "a", some 0⟩], quote := "fined not more than $500,000" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "d", some 11⟩, rules := [{ kind := .penalty, who := "attempter or conspirator", what := "punished in same manner as person completing offense", refs := [⟨UsLaw.Usc.T18.«s1091», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1091», "c", some 10⟩], quote := "punished in the same manner as" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "e", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "e/1", some 13⟩, rules := [{ kind := .effect, who := "United States", what := "jurisdiction exists if offense committed in whole or part within US", scope := "United States", refs := [⟨UsLaw.Usc.T18.«s1091», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1091», "c", some 10⟩, ⟨UsLaw.Usc.T18.«s1091», "d", some 11⟩], quote := "committed in whole or in part" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "e/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "e/2/A", some 15⟩, rules := [{ kind := .effect, who := "United States", what := "jurisdiction exists if alleged offender is US national", refs := [⟨UsLaw.Usc.T18.«s1091», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1091», "c", some 10⟩, ⟨UsLaw.Usc.T18.«s1091», "d", some 11⟩, ⟨UsLaw.Usc.T8.«s1101», "", none⟩], quote := "national of the United States (as" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "e/2/B", some 16⟩, rules := [{ kind := .effect, who := "United States", what := "jurisdiction exists if offender is lawful permanent resident alien", refs := [⟨UsLaw.Usc.T18.«s1091», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1091», "c", some 10⟩, ⟨UsLaw.Usc.T18.«s1091», "d", some 11⟩, ⟨UsLaw.Usc.T8.«s1101», "", none⟩], quote := "alien lawfully admitted for permanent residence" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "e/2/C", some 17⟩, rules := [{ kind := .effect, who := "United States", what := "jurisdiction exists if offender is US habitual resident stateless person", refs := [⟨UsLaw.Usc.T18.«s1091», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1091», "c", some 10⟩, ⟨UsLaw.Usc.T18.«s1091», "d", some 11⟩], quote := "stateless person whose habitual residence is" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "e/2/D", some 18⟩, rules := [{ kind := .effect, who := "United States", what := "jurisdiction exists if offender is present in United States", scope := "United States", refs := [⟨UsLaw.Usc.T18.«s1091», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1091», "c", some 10⟩, ⟨UsLaw.Usc.T18.«s1091», "d", some 11⟩], quote := "present in the United States." }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1091», "f", some 19⟩, rules := [{ kind := .effect, who := "United States", what := "indictment or information may be instituted at any time without limitation", refs := [⟨UsLaw.Usc.T18.«s3282», "", none⟩], quote := "found, or information instituted, at any" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1092 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1092»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1092», "", none⟩, rules := [{ kind := .effect, who := "State or local laws", what := "chapter does not preclude application of State or local laws", quote := "precluding the application of State or" },
-        { kind := .effect, who := "private party", what := "chapter creates no enforceable substantive or procedural right", quote := "creating any substantive or procedural right" }] }],
-    worded := [none] }
-
-noncomputable def c_s1093 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1093»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1093», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1093», "1", some 0⟩, rules := [{ kind := .definition, who := "children", what := "plural, meaning individuals under eighteen years of age", quote := "“children” means the plural and" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1093», "2", some 1⟩, rules := [{ kind := .definition, who := "ethnic group", what := "individuals distinct by common cultural traditions or heritage", quote := "“ethnic group” means a set" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1093», "3", some 2⟩, rules := [{ kind := .definition, who := "incites", what := "urges another to engage imminently in conduct with substantial likelihood", quote := "“incites” means urges another to" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1093», "4", some 3⟩, rules := [{ kind := .definition, who := "members", what := "plural", quote := "“members” means the plural;" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1093», "5", some 4⟩, rules := [{ kind := .definition, who := "national group", what := "individuals distinct in terms of nationality or national origins", quote := "“national group” means a set" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1093», "6", some 5⟩, rules := [{ kind := .definition, who := "racial group", what := "individuals distinct by physical characteristics or biological descent", quote := "“racial group” means a set" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1093», "7", some 6⟩, rules := [{ kind := .definition, who := "religious group", what := "individuals distinct by common religious creed, beliefs, doctrines, or rituals", quote := "“religious group” means a set" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1093», "8", some 7⟩, rules := [{ kind := .definition, who := "substantial part", what := "part of numerical significance causing group destruction as viable entity", quote := "“substantial part” means a part" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1111 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1111»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1111», "a", some 0⟩, rules := [{ kind := .definition, who := "Murder", what := "unlawful killing of human being with malice aforethought", quote := "Murder is the unlawful killing" },
-        { kind := .definition, who := "murder in the first degree", what := "premeditated, felony murder, child torture, or transferred intent", quote := "is murder in the first degree" },
-        { kind := .definition, who := "murder in the second degree", what := "any murder that is not first degree", quote := "Any other murder is murder" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1111», "b", some 1⟩, rules := [{ kind := .penalty, who := "offender", what := "punished by death or imprisonment for life", cond := ["guilty of first degree murder"], scope := "special maritime and territorial jurisdiction", quote := "punished by death or by imprisonment" },
-        { kind := .penalty, who := "offender", what := "imprisoned for any term of years or life", cond := ["guilty of second degree murder"], scope := "special maritime and territorial jurisdiction", quote := "imprisoned for any term of years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1111», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1111», "c/1", some 3⟩, rules := [{ kind := .definition, who := "assault", what := "meaning given in section 113", refs := [⟨UsLaw.Usc.T18.«s113», "", none⟩], quote := "has the same meaning as given" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1111», "c/2", some 4⟩, rules := [{ kind := .definition, who := "child", what := "person under 18 meeting care or age condition", quote := "person who has not attained" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1111», "c/2/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1111», "c/2/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1111», "c/3", some 7⟩, rules := [{ kind := .definition, who := "child abuse", what := "intentionally or knowingly causing death or serious bodily injury", quote := "intentionally or knowingly causing death" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1111», "c/4", some 8⟩, rules := [{ kind := .definition, who := "pattern or practice of assault or torture", what := "assault or torture engaged in on two or more occasions", quote := "assault or torture engaged in" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1111», "c/5", some 9⟩, rules := [{ kind := .definition, who := "serious bodily injury", what := "meaning set forth in section 1365", refs := [⟨UsLaw.Usc.T18.«s1365», "", none⟩], quote := "meaning set forth in section 1365" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1111», "c/6", some 10⟩, rules := [{ kind := .definition, who := "torture", what := "conduct satisfying definition set forth in section 2340(1)", refs := [⟨UsLaw.Usc.T18.«s2340», "1", some 0⟩], quote := "definition set forth in section 2340(1)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1112 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1112»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1112», "a", some 0⟩, rules := [{ kind := .definition, who := "Manslaughter", what := "unlawful killing of human being without malice", quote := "unlawful killing of a human being" },
-        { kind := .definition, who := "Voluntary manslaughter", what := "manslaughter upon a sudden quarrel or heat of passion", quote := "sudden quarrel or heat of passion" },
-        { kind := .definition, who := "Involuntary manslaughter", what := "manslaughter in unlawful act or without due caution", quote := "commission of an unlawful act" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1112», "b", some 1⟩, rules := [{ kind := .penalty, who := "offender", what := "fined under title 18, imprisoned up to 15 years, both", cond := ["guilty of voluntary manslaughter"], scope := "special maritime and territorial jurisdiction", quote := "fined under this title or imprisoned not more than 15" },
-        { kind := .penalty, who := "offender", what := "fined under title 18, imprisoned up to 8 years, both", cond := ["guilty of involuntary manslaughter"], scope := "special maritime and territorial jurisdiction", quote := "fined under this title or imprisoned not more than 8" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1113 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1113»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1113», "", none⟩, rules := [{ kind := .penalty, who := "offender", what := "imprisoned up to 20 years, fined, or both", cond := ["attempts to commit murder"], scope := "special maritime and territorial jurisdiction", quote := "imprisoned not more than twenty years" },
-        { kind := .penalty, who := "offender", what := "imprisoned up to 7 years, fined, or both", cond := ["attempts to commit manslaughter"], scope := "special maritime and territorial jurisdiction", quote := "imprisoned not more than seven years" }] }],
-    worded := [none] }
-
-noncomputable def c_s1114 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1114»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1114», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1114», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "offender", what := "punished as provided under section 1111", cond := ["kills protected person", "murder"], refs := [⟨UsLaw.Usc.T18.«s1111», "", none⟩], quote := "in the case of murder" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1114», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "offender", what := "punished as provided under section 1112", cond := ["kills protected person", "manslaughter"], refs := [⟨UsLaw.Usc.T18.«s1112», "", none⟩], quote := "in the case of manslaughter" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1114», "a/3", some 3⟩, rules := [{ kind := .penalty, who := "offender", what := "punished as provided in section 1113", cond := ["attempts to kill protected person"], refs := [⟨UsLaw.Usc.T18.«s1113», "", none⟩], quote := "case of attempted murder or manslaughter" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1114», "b", some 4⟩, rules := [{ kind := .effect, who := "United States", what := "has extraterritorial jurisdiction over prohibited conduct", quote := "extraterritorial jurisdiction over the conduct" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1115 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1115»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1115», "", none⟩, rules := [{ kind := .penalty, who := "ship officer or employee", what := "fined under title 18, imprisoned up to 10 years, both", cond := ["misconduct or negligence destroys human life"], quote := "fined under this title or imprisoned not more than ten years, or both. When" },
-        { kind := .penalty, who := "corporate executive officer", what := "fined under title 18, imprisoned up to 10 years, both", cond := ["willfully allowed misconduct destroying human life"], quote := "fined under this title or imprisoned not more than ten years, or both." }] }],
-    worded := [none] }
-
-noncomputable def c_s1116 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1116»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1116», "a", some 0⟩, rules := [{ kind := .penalty, who := "offender", what := "punished as provided under sections 1111, 1112, 1113", cond := ["kills or attempts to kill protected person"], refs := [⟨UsLaw.Usc.T18.«s1111», "", none⟩, ⟨UsLaw.Usc.T18.«s1112», "", none⟩, ⟨UsLaw.Usc.T18.«s1113», "", none⟩], quote := "punished as provided under sections 1111" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1116», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1116», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Family", what := "spouse, parent, sibling, child, in loco parentis, cohabiting relative", quote := "includes (a) a spouse, parent" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1116», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Foreign government", what := "government of foreign country, irrespective of recognition", quote := "government of a foreign country" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1116», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1116», "b/3/A", some 5⟩, rules := [{ kind := .definition, who := "Foreign official", what := "designated foreign official or former official in US, and family", scope := "United States", quote := "Chief of State or the political" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1116», "b/3/B", some 6⟩, rules := [{ kind := .definition, who := "Foreign official", what := "notified foreign officer in US on official business, and family", scope := "United States", quote := "duly notified to the United States" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1116», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1116», "b/4/A", some 8⟩, rules := [{ kind := .definition, who := "Internationally protected person", what := "Chief of State, head of government, foreign minister outside homeland", quote := "Chief of State or the political" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1116», "b/4/B", some 9⟩, rules := [{ kind := .definition, who := "Internationally protected person", what := "representative entitled under international law to special protection, and family", quote := "entitled pursuant to international law" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1116», "b/5", some 10⟩, rules := [{ kind := .definition, who := "International organization", what := "public international organization designated under IOIA or international agreement", quote := "public international organization designated" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1116», "b/6", some 11⟩, rules := [{ kind := .definition, who := "Official guest", what := "foreign citizen in US designated by Secretary of State", scope := "United States", quote := "present in the United States as" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1116», "b/7", some 12⟩, rules := [{ kind := .definition, who := "National of the United States", what := "meaning prescribed in section 101(a)(22) of INA", quote := "meaning prescribed in section 101(a)(22)" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1116», "c", some 13⟩, rules := [{ kind := .effect, who := "United States", what := "may exercise jurisdiction over offense against victim outside US", cond := ["victim is US agent", "offender US national or found in US"], refs := [⟨UsLaw.Usc.T18.«s1116», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s5», "", none⟩, ⟨UsLaw.Usc.T18.«s7», "", none⟩], quote := "United States may exercise jurisdiction" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1116», "d", some 14⟩, rules := [{ kind := .power, who := "Attorney General", what := "may request assistance from Federal, State, or local agencies", refs := [⟨UsLaw.Usc.T18.«s1116», "a", some 0⟩], quote := "Attorney General may request assistance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s1117 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1117»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1117», "", none⟩, rules := [{ kind := .penalty, who := "conspirator", what := "imprisoned for any term of years or life", cond := ["two or more conspire", "overt act committed"], refs := [⟨UsLaw.Usc.T18.«s1111», "", none⟩, ⟨UsLaw.Usc.T18.«s1114», "", none⟩, ⟨UsLaw.Usc.T18.«s1116», "", none⟩, ⟨UsLaw.Usc.T18.«s1119», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1118 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1118»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1118», "a", some 0⟩, rules := [{ kind := .penalty, who := "person under life sentence", what := "punished by death or life imprisonment", cond := ["commits murder while confined in Federal correctional institution"], quote := "punished by death or by life" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1118», "b", some 1⟩, rules := [{ kind := .definition, who := "Federal correctional institution", what := "Federal prison, correctional facility, program center, or halfway house", quote := "any Federal prison, Federal correctional" },
-        { kind := .definition, who := "murder", what := "first degree or second degree murder defined in section 1111", refs := [⟨UsLaw.Usc.T18.«s1111», "", none⟩], quote := "first degree or second degree murder" },
-        { kind := .definition, who := "term of life imprisonment", what := "natural life, commuted, indeterminate 15-to-life, or unexecuted death sentence", quote := "sentence for the term of natural" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1119 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1119»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1119», "a", some 0⟩, rules := [{ kind := .definition, who := "national of the United States", what := "meaning in section 101(a)(22) of INA", quote := "has the meaning stated in section" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1119», "b", some 1⟩, rules := [{ kind := .penalty, who := "US national", what := "punished under sections 1111, 1112, and 1113", cond := ["kills or attempts to kill US national abroad"], refs := [⟨UsLaw.Usc.T18.«s1111», "", none⟩, ⟨UsLaw.Usc.T18.«s1112», "", none⟩, ⟨UsLaw.Usc.T18.«s1113», "", none⟩], quote := "punished as provided under sections 1111" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1119», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1119», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "United States", what := "must not prosecute under this section", exc := ["written approval by AG, Deputy AG, or Assistant AG"], quote := "No prosecution may be instituted" },
-        { kind := .prohibition, who := "United States", what := "must not approve prosecution", cond := ["foreign country previously prosecuted same conduct"], quote := "No prosecution shall be approved if" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1119», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "United States", what := "must not approve prosecution", exc := ["AG determines person absent from country and return unsecurable"], quote := "No prosecution shall be approved under" },
-        { kind := .effect, who := "AG determination", what := "is not subject to judicial review", quote := "not subject to judicial review" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1120 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1120»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1120», "a", some 0⟩, rules := [{ kind := .definition, who := "Federal correctional institution and term of life imprisonment", what := "meanings stated in section 1118", refs := [⟨UsLaw.Usc.T18.«s1118», "", none⟩], quote := "meanings stated in section 1118" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1120», "b", some 1⟩, rules := [{ kind := .penalty, who := "escaped life-sentenced prisoner", what := "punished as provided in sections 1111 and 1112", cond := ["kills another person"], refs := [⟨UsLaw.Usc.T18.«s1111», "", none⟩, ⟨UsLaw.Usc.T18.«s1112», "", none⟩], quote := "punished as provided in sections 1111" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1121 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1121»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1121», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1121», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1121», "a/1/A", some 2⟩, rules := [{ kind := .penalty, who := "offender", what := "sentenced according to section 1111", cond := ["intentionally kills official working on Federal criminal investigation"], refs := [⟨UsLaw.Usc.T18.«s1111», "", none⟩], quote := "sentenced according to the terms of" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1121», "a/1/B", some 3⟩, rules := [{ kind := .penalty, who := "offender", what := "sentenced according to section 1111", cond := ["kills official because of official duties"], refs := [⟨UsLaw.Usc.T18.«s1111», "", none⟩], quote := "because of the performance of the" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1121», "a/1/C", some 4⟩, rules := [{ kind := .penalty, who := "offender", what := "sentenced according to section 1111", cond := ["kills official because of public servant status"], refs := [⟨UsLaw.Usc.T18.«s1111», "", none⟩], quote := "because of the victim’s status" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1121», "a/2", some 5⟩, rules := [{ kind := .penalty, who := "offender", what := "sentenced according to section 1111", cond := ["kills person assisting Federal investigation"], refs := [⟨UsLaw.Usc.T18.«s1111», "", none⟩], quote := "assisting a Federal criminal investigation" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1121», "b/1", some 7⟩, rules := [{ kind := .penalty, who := "incarcerated person", what := "imprisoned at least 20 years, life, or death", cond := ["intentionally kills State correctional officer on duty", "b/3 circumstance"], amt := ">= 20 years", refs := [⟨UsLaw.Usc.T18.«s1121», "b/3", some 9⟩], quote := "sentenced to a term of imprisonment" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1121», "b/2", some 8⟩, rules := [{ kind := .definition, who := "State correctional officer", what := "officer or employee of detention facility providing custody of inmates", quote := "includes any officer or employee of" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1121», "b/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1121», "b/3/A", some 10⟩, rules := [{ kind := .effect, who := "circumstance", what := "correctional officer is transporting incarcerated person interstate", refs := [⟨UsLaw.Usc.T18.«s1121», "b/1", some 7⟩], quote := "correctional officer is engaged in transporting" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1121», "b/3/B", some 11⟩, rules := [{ kind := .effect, who := "circumstance", what := "person incarcerated pursuant to Federal conviction", refs := [⟨UsLaw.Usc.T18.«s1121», "b/1", some 7⟩], quote := "incarcerated pursuant to a conviction" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1121», "c", some 12⟩, rules := [{ kind := .definition, who := "State", what := "State of US, DC, commonwealth, territory, or possession", quote := "State of the United States, the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1122 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1122»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1122», "a", some 0⟩, rules := [{ kind := .prohibition, who := "HIV-positive person with notice", what := "must not donate or sell bodily fluids for another's use", exc := ["research, testing, or HHS guidelines under PHSA 377E"], refs := [⟨UsLaw.Usc.T18.«s1122», "c", some 2⟩], quote := "knowingly donates or sells, or knowingly" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1122», "b", some 1⟩, rules := [{ kind := .effect, who := "conviction", what := "does not require transmission of HIV", quote := "Transmission of the Human Immunodeficiency Virus" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1122», "c", some 2⟩, rules := [{ kind := .penalty, who := "violator of subsection (a)", what := "fined at least $10,000, imprisoned 1 to 10 years, both", amt := "fine >= $10,000; prison 1-10 years", refs := [⟨UsLaw.Usc.T18.«s1122», "a", some 0⟩], quote := "fine under this title of not" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1151 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1151»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1151», "", none⟩, rules := [{ kind := .definition, who := "Indian country", what := "lands of reservation, dependent communities, and unextinguished Indian allotments", exc := ["otherwise provided in sections 1154 and 1156"], refs := [⟨UsLaw.Usc.T18.«s1154», "", none⟩, ⟨UsLaw.Usc.T18.«s1156», "", none⟩], quote := "Indian country”, as used in this" }] }],
-    worded := [none] }
-
-noncomputable def c_s1152 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1152»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1152», "", none⟩, rules := [{ kind := .effect, who := "US general laws for exclusive jurisdiction places", what := "extend to offenses in Indian country", exc := ["Indian vs Indian, tribal punishment, or treaty reservation"], scope := "Indian country", quote := "general laws of the United States" }] }],
-    worded := [none] }
-
-noncomputable def c_s1153 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1153»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1153», "a", some 0⟩, rules := [{ kind := .effect, who := "Indian offender", what := "subject to same laws and penalties as exclusive jurisdiction offenses", cond := ["commits enumerated offense in Indian country"], scope := "Indian country", quote := "subject to the same law and" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1153», "b", some 1⟩, rules := [{ kind := .effect, who := "offense not defined by Federal law", what := "defined and punished under laws of State where committed", quote := "defined and punished in accordance with" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1154 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1154»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1154», "a", some 0⟩, rules := [{ kind := .penalty, who := "offender", what := "fined, imprisoned up to 1 year, or both", cond := ["dispenses liquor to protected Indian or into Indian country", "first offense"], quote := "fined under this title or imprisoned not more than one year, or both; and, for each" },
-        { kind := .penalty, who := "offender", what := "fined, imprisoned up to 5 years, or both", cond := ["subsequent offense"], quote := "fined under this title or imprisoned not more than five" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1154», "b", some 1⟩, rules := [{ kind := .right, who := "defendant", what := "written Department of Army authority is sufficient defense", exc := ["Army personnel furnishing intoxicants to Indian"], quote := "sufficient defense to any charge of" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1154», "c", some 2⟩, rules := [{ kind := .definition, who := "Indian country", what := "excludes fee-patented lands in non-Indian communities and reservation rights-of-way", quote := "does not include fee-patented lands" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1155 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1155»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1155», "", none⟩, rules := [{ kind := .penalty, who := "offender", what := "fined under title 18, imprisoned up to 5 years, both", cond := ["dispenses or carries intoxicants on Indian school tract"], exc := ["scientific, sacramental, medicinal or mechanical purposes"], quote := "fined under this title or imprisoned not more than five years, or both." }] }],
-    worded := [none] }
-
-noncomputable def c_s1156 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1156»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1156», "", none⟩, rules := [{ kind := .penalty, who := "offender", what := "fined, imprisoned up to 1 year, or both", cond := ["unlawfully possesses intoxicants in Indian country", "first offense"], exc := ["scientific, sacramental, medicinal, or mechanical purposes"], quote := "fined under this title or imprisoned not more than one year, or both; and, for each subsequent" },
-        { kind := .penalty, who := "offender", what := "fined, imprisoned up to 5 years, or both", cond := ["subsequent offense"], quote := "fined under this title or imprisoned not more than five years, or both. The" },
-        { kind := .definition, who := "Indian country", what := "excludes fee-patented lands in non-Indian communities and reservation rights-of-way", quote := "does not include fee-patented lands" }] }],
-    worded := [none] }
-
-noncomputable def c_s1158 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1158»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1158», "", none⟩, rules := [{ kind := .penalty, who := "individual violator", what := "fined under title 18, imprisoned up to 5 years, both", cond := ["first violation"], quote := "fined under this title or imprisoned not more than five years, or both, and, if a person other" },
-        { kind := .penalty, who := "non-individual violator", what := "fined not more than $1,000,000", cond := ["first violation"], amt := "fine <= $1,000,000", quote := "fined not more than $1,000,000;" },
-        { kind := .penalty, who := "individual violator", what := "fined up to $1,000,000, imprisoned up to 15 years, both", cond := ["subsequent violation"], amt := "fine <= $1,000,000", quote := "fined not more than $1,000,000 or imprisoned not more than fifteen" },
-        { kind := .penalty, who := "non-individual violator", what := "fined not more than $5,000,000", cond := ["subsequent violation"], amt := "fine <= $5,000,000", quote := "fined not more than $5,000,000;" },
-        { kind := .penalty, who := "violator", what := "enjoined from further carrying on complained acts", quote := "enjoined from further carrying on" }] }],
-    worded := [none] }
-
-noncomputable def c_s1159 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1159»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "a", some 0⟩, rules := [{ kind := .prohibition, who := "seller", what := "must not falsely suggest goods are Indian produced", scope := "United States", quote := "unlawful to offer or display for" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "b/1/A/i", some 4⟩, rules := [{ kind := .penalty, who := "individual", what := "fined up to $250,000, imprisoned up to 5 years, both", cond := ["first violation", "goods price >= $1,000"], amt := "fine <= $250,000", refs := [⟨UsLaw.Usc.T18.«s1159», "a", some 0⟩], quote := "fined not more than $250,000, imprisoned" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "b/1/A/ii", some 5⟩, rules := [{ kind := .penalty, who := "non-individual", what := "fined not more than $1,000,000", cond := ["first violation", "goods price >= $1,000"], amt := "fine <= $1,000,000", refs := [⟨UsLaw.Usc.T18.«s1159», "a", some 0⟩], quote := "fined not more than $1,000,000; and" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "b/1/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "b/1/B/i", some 7⟩, rules := [{ kind := .penalty, who := "individual", what := "fined up to $25,000, imprisoned up to 1 year, both", cond := ["first violation", "goods price < $1,000"], amt := "fine <= $25,000", refs := [⟨UsLaw.Usc.T18.«s1159», "a", some 0⟩], quote := "fined not more than $25,000, imprisoned" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "b/1/B/ii", some 8⟩, rules := [{ kind := .penalty, who := "non-individual", what := "fined not more than $100,000", cond := ["first violation", "goods price < $1,000"], amt := "fine <= $100,000", refs := [⟨UsLaw.Usc.T18.«s1159», "a", some 0⟩], quote := "fined not more than $100,000; and" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "b/2/A", some 10⟩, rules := [{ kind := .penalty, who := "individual", what := "fined under title 18, imprisoned up to 15 years, both", cond := ["subsequent violation"], refs := [⟨UsLaw.Usc.T18.«s1159», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "b/2/B", some 11⟩, rules := [{ kind := .penalty, who := "non-individual", what := "fined not more than $5,000,000", cond := ["subsequent violation"], amt := "fine <= $5,000,000", refs := [⟨UsLaw.Usc.T18.«s1159», "a", some 0⟩], quote := "fined not more than $5,000,000." }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "c/1", some 13⟩, rules := [{ kind := .definition, who := "Indian", what := "member of Indian tribe or certified Indian artisan", quote := "individual who is a member of" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "c/2", some 14⟩, rules := [{ kind := .definition, who := "Indian product and related terms", what := "meaning given in regulations promulgated by Secretary of the Interior", quote := "meaning given such term in regulations" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "c/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "c/3/A", some 16⟩, rules := [{ kind := .definition, who := "Indian tribe", what := "meaning given in section 4 of ISDEAA", quote := "meaning given the term in section" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "c/3/B", some 17⟩, rules := [{ kind := .definition, who := "Indian tribe", what := "includes group formally recognized by State legislature, commission, or organization", quote := "includes, for purposes of this section" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "c/3/B/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "c/3/B/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "c/3/B/iii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "c/4", some 21⟩, rules := [{ kind := .definition, who := "Indian arts and crafts organization", what := "legally established arts and crafts marketing organization of tribal members", quote := "legally established arts and crafts marketing" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1159», "d", some 22⟩, rules := [{ kind := .effect, who := "remaining provisions", what := "continue in full force if any provision held invalid", quote := "remaining provisions of this section shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s1160 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1160»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1160», "", none⟩, rules := [{ kind := .duty, who := "court", what := "sentence defendant to pay twice property just value", cond := ["non-Indian damaged friendly Indian property committing offense"], quote := "judgment of conviction shall include a sentence" },
-        { kind := .duty, who := "United States Treasury", what := "pay shortfall below property just value", cond := ["offender unable to pay just value amount"], quote := "shall be paid out of the Treasury" },
-        { kind := .duty, who := "United States Treasury", what := "pay amount of property", cond := ["offender cannot be apprehended and brought to trial"], quote := "amount of such property shall be paid" },
-        { kind := .prohibition, who := "Indian", what := "receive payment out of United States Treasury", cond := ["Indian or nation sought revenge or used force"], quote := "no Indian shall be entitled to any" }] }],
-    worded := [none] }
-
-noncomputable def c_s1161 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1161»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1161», "", none⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from specified Indian liquor laws", cond := ["outside Indian country or compliant with State and tribal law"], refs := [⟨UsLaw.Usc.T18.«s1154», "", none⟩, ⟨UsLaw.Usc.T18.«s1156», "", none⟩, ⟨UsLaw.Usc.T18.«s3113», "", none⟩, ⟨UsLaw.Usc.T18.«s3488», "", none⟩, ⟨UsLaw.Usc.T18.«s3669», "", none⟩], quote := "shall not apply within any area" }] }],
-    worded := [none] }
-
-noncomputable def c_s1162 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1162»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1162», "a", some 0⟩, rules := [{ kind := .power, who := "listed State or Territory", what := "exercise jurisdiction over offenses by or against Indians", scope := "listed areas of Indian country", quote := "shall have jurisdiction over offenses committed" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1162», "b", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "does not authorize alienation, encumbrance, taxation, or inconsistent regulation", quote := "Nothing in this section shall authorize" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1162», "c", some 2⟩, rules := [{ kind := .effect, who := "sections 1152 and 1153", what := "do not apply in areas of exclusive State jurisdiction", exc := ["subsection (d) applies"], refs := [⟨UsLaw.Usc.T18.«s1152», "", none⟩, ⟨UsLaw.Usc.T18.«s1153», "", none⟩, ⟨UsLaw.Usc.T18.«s1162», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1162», "d", some 3⟩], quote := "shall not be applicable within the areas" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1162», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1162», "d/1", some 4⟩, rules := [{ kind := .effect, who := "sections 1152 and 1153", what := "apply in areas of Indian country of tribe", cond := ["tribe requests and Attorney General consents"], refs := [⟨UsLaw.Usc.T18.«s1152», "", none⟩, ⟨UsLaw.Usc.T18.«s1153», "", none⟩, ⟨UsLaw.Usc.T18.«s1162», "c", some 2⟩], quote := "sections 1152 and 1153 shall apply" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1162», "d/2", some 5⟩, rules := [{ kind := .effect, who := "jurisdiction", what := "becomes concurrent among Federal, State, and tribal governments", cond := ["tribe requests and Attorney General consents"], quote := "jurisdiction over those areas shall be concurrent" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1163 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1163»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1163», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 5 years", cond := ["property value exceeds $1,000"], quote := "imprisoned not more than five years" },
-        { kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 1 year", cond := ["property value does not exceed $1,000"], amt := "$1,000", quote := "imprisoned not more than one year" },
-        { kind := .definition, who := "Indian tribal organization", what := "tribe, band, community, or organized group under Federal Indian laws", quote := "term “Indian tribal organization” means any" }] }],
-    worded := [none] }
-
-noncomputable def c_s1164 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1164»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1164», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 6 months", quote := "fined under this title or imprisoned not" }] }],
-    worded := [none] }
-
-noncomputable def c_s1165 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1165»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1165», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 90 days, forfeiture", quote := "fined under this title or imprisoned not" }] }],
-    worded := [none] }
-
-noncomputable def c_s1166 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1166»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1166», "a", some 0⟩, rules := [{ kind := .effect, who := "State gambling laws", what := "apply in Indian country as elsewhere in State", exc := ["subsection (c) applies"], refs := [⟨UsLaw.Usc.T18.«s1166», "c", some 2⟩], quote := "all State laws pertaining to the licensing" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1166», "b", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "like offense and like punishment under State gambling law", quote := "guilty of a like offense and subject" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1166», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1166», "c/1", some 3⟩, rules := [{ kind := .definition, who := "gambling", what := "does not include IGRA regulated class I or II gaming", quote := "term “gambling” does not include" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1166», "c/2", some 4⟩, rules := [{ kind := .definition, who := "gambling", what := "does not include compact-approved class III gaming", quote := "class III gaming conducted under a Tribal-State" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1166», "d", some 5⟩, rules := [{ kind := .power, who := "United States", what := "exercise exclusive jurisdiction over criminal prosecutions of applicable gambling laws", exc := ["tribe consented to State jurisdiction in compact"], quote := "exclusive jurisdiction over criminal prosecutions" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1167 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1167»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1167», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 1 year", cond := ["property value is $1,000 or less"], amt := "$1,000", quote := "fined under this title or be imprisoned" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1167», "b", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 10 years", cond := ["property value exceeds $1,000"], amt := "$1,000", quote := "imprisoned for not more than ten years" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1168 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1168»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1168», "a", some 0⟩, rules := [{ kind := .penalty, who := "officer, employee, or licensee", what := "fine up to $250,000 or imprisonment up to 5 years", cond := ["property value is $1,000 or less"], amt := "$250,000", quote := "fined not more than $250,000 or" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1168», "b", some 1⟩, rules := [{ kind := .penalty, who := "officer, employee, or licensee", what := "fine up to $1,000,000 or imprisonment up to 20 years", cond := ["property value exceeds $1,000"], amt := "$1,000,000", quote := "fined not more than $1,000,000 or" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1169 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1169»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "a", some 0⟩, rules := [{ kind := .penalty, who := "covered professional", what := "fine under title 18 or imprisonment up to 6 months", cond := ["fails immediately to report known or suspected child abuse"], refs := [⟨UsLaw.Usc.T18.«s1169», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1169», "a/2", some 10⟩, ⟨UsLaw.Usc.T18.«s1169», "a/3", some 13⟩], quote := "fined under this title or imprisoned for" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "a/1/D", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "a/1/E", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "a/1/F", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "a/1/G", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "a/1/H", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "a/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "a/2/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "a/2/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "a/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "b", some 14⟩, rules := [{ kind := .penalty, who := "supervisor", what := "fine under title 18 or imprisonment up to 6 months", cond := ["inhibits or prevents covered professional from reporting child abuse"], refs := [⟨UsLaw.Usc.T18.«s1169», "b/1", some 15⟩, ⟨UsLaw.Usc.T18.«s1169», "b/2", some 16⟩, ⟨UsLaw.Usc.T18.«s1169», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1169», "a", some 0⟩], quote := "fined under this title or imprisoned for" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "b/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "b/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "c", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "c/1", some 18⟩, rules := [{ kind := .definition, who := "abuse", what := "specified physical harm without justification or accident, or sexual abuse", refs := [⟨UsLaw.Usc.T18.«s1169», "c/1/A", some 19⟩, ⟨UsLaw.Usc.T18.«s1169», "c/1/B", some 22⟩], quote := "“abuse” includes" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "c/1/A", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "c/1/A/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "c/1/A/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "c/1/B", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "c/2", some 23⟩, rules := [{ kind := .definition, who := "child", what := "individual who is not married and under 18 years", refs := [⟨UsLaw.Usc.T18.«s1169», "c/2/A", some 24⟩, ⟨UsLaw.Usc.T18.«s1169», "c/2/B", some 25⟩], quote := "“child” means an individual who" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "c/2/A", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "c/2/B", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "c/3", some 26⟩, rules := [{ kind := .definition, who := "local child protective services agency", what := "Federal, State, or tribal agency primarily responsible for child protection", quote := "“local child protective services agency” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "c/4", some 27⟩, rules := [{ kind := .definition, who := "local law enforcement agency", what := "Federal, tribal, or State agency responsible for child abuse investigation", quote := "“local law enforcement agency” means" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1169», "d", some 28⟩, rules := [{ kind := .exemption, who := "reporter", what := "immune from civil or criminal liability for making report", cond := ["based upon reasonable belief and made in good faith"], refs := [⟨UsLaw.Usc.T18.«s1169», "a", some 0⟩], quote := "immune from civil or criminal liability" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s1170 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1170»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1170», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 1 year and 1 day, or both", cond := ["trafficking human remains", "up to 10 years if second violation"], quote := "imprisoned not more than 1 year and" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1170», "b", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18, imprisonment up to 1 year, or both", cond := ["trafficking cultural items", "up to 10 years if second violation"], quote := "imprisoned not more than one year, or" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1201 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1201»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "imprisonment for any term or life, or death if death results", cond := ["jurisdictional nexus met under paragraphs (1)-(5)"], exc := ["minor seized by parent"], refs := [⟨UsLaw.Usc.T18.«s1201», "a/1", some 1⟩, ⟨UsLaw.Usc.T18.«s1201», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s1201», "a/3", some 3⟩, ⟨UsLaw.Usc.T18.«s1201», "a/4", some 4⟩, ⟨UsLaw.Usc.T18.«s1201», "a/5", some 5⟩], quote := "punished by imprisonment for any term" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "b", some 6⟩, rules := [{ kind := .effect, who := "failure to release victim within 24 hours", what := "creates rebuttable presumption of interstate or foreign transport", refs := [⟨UsLaw.Usc.T18.«s1201», "a/1", some 1⟩], quote := "create a rebuttable presumption that such" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "c", some 7⟩, rules := [{ kind := .penalty, who := "conspirator", what := "imprisonment for any term of years or for life", cond := ["two or more conspire and commit overt act"], quote := "each shall be punished by imprisonment" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "d", some 8⟩, rules := [{ kind := .penalty, who := "violator", what := "imprisonment for not more than twenty years", cond := ["attempts to violate subsection (a)"], refs := [⟨UsLaw.Usc.T18.«s1201», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "e", some 9⟩, rules := [{ kind := .power, who := "United States", what := "exercise extraterritorial jurisdiction over kidnapping of internationally protected person", cond := ["specified nexus exists"], refs := [⟨UsLaw.Usc.T18.«s1201», "a", some 0⟩], quote := "United States may exercise jurisdiction" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "f", some 10⟩, rules := [{ kind := .power, who := "Attorney General", what := "request assistance from any Federal, State, or local agency", refs := [⟨UsLaw.Usc.T18.«s1201», "a/4", some 4⟩], quote := "Attorney General may request assistance" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "g", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "g/1", some 12⟩, rules := [{ kind := .penalty, who := "offender", what := "imprisonment for not less than 20 years", cond := ["victim under 18 and non-relative adult offender"], refs := [⟨UsLaw.Usc.T18.«s1201», "g/1/A", some 13⟩, ⟨UsLaw.Usc.T18.«s1201», "g/1/B", some 14⟩], quote := "imprisonment for not less than 20" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "g/1/A", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "g/1/B", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "g/1/B/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "g/1/B/ii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "g/1/B/ii/I", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "g/1/B/ii/II", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "g/1/B/ii/III", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "g/1/B/ii/IV", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "g/1/B/ii/V", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "g/1/B/ii/VI", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "g/1/B/ii/VII", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1201», "h", some 25⟩, rules := [{ kind := .definition, who := "parent", what := "excludes person whose parental rights were terminated by final court order", quote := "term “parent” does not include" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25] }
-
-noncomputable def c_s1202 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1202»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1202», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 10 years", quote := "fined under this title or imprisoned not" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1202», "b", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 10 years", quote := "imprisoned not more than 10 years" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1202», "c", some 2⟩, rules := [{ kind := .definition, who := "State", what := "meaning set forth in referenced section", quote := "term “State” has the meaning" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1203 : Coverage :=
-  { sec := UsLaw.Usc.T18.«s1203»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T18.«s1203», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "imprisonment for any term or life, or death if death results", exc := ["subsection (b) applies"], refs := [⟨UsLaw.Usc.T18.«s1203», "b/1", some 2⟩, ⟨UsLaw.Usc.T18.«s1203», "b/2", some 6⟩], quote := "punished by imprisonment for any term" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1203», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "person", what := "exempt if extraterritorial conduct lacks required US nexus", refs := [⟨UsLaw.Usc.T18.«s1203», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T18.«s1203», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T18.«s1203», "b/1/C", some 5⟩], quote := "It is not an offense under this" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1203», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1203», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1203», "b/1/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T18.«s1203», "b/2", some 6⟩, rules := [{ kind := .exemption, who := "person", what := "exempt if domestic conduct lacks federal nexus and all parties nationals", quote := "It is not an offense under this" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s1203», "c", some 7⟩, rules := [{ kind := .definition, who := "national of the United States", what := "meaning given in section 101(a)(22) of Immigration and Nationality Act", quote := "term “national of the United States”" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def all : List Coverage := [c_s655, c_s656, c_s657, c_s658, c_s659, c_s660, c_s661, c_s662, c_s663, c_s664, c_s665, c_s666, c_s667, c_s668, c_s669, c_s670, c_s7, c_s700, c_s701, c_s702, c_s703, c_s704, c_s705, c_s706, c_s706a, c_s709, c_s710, c_s712, c_s713, c_s716, c_s751, c_s752, c_s753, c_s8, c_s81, c_s9, c_s1001, c_s1002, c_s1003, c_s1004, c_s1005, c_s1006, c_s1007, c_s1010, c_s1011, c_s1012, c_s1013, c_s1014, c_s1015, c_s1016, c_s1017, c_s1018, c_s1019, c_s1020, c_s1021, c_s1022, c_s1023, c_s1024, c_s1025, c_s1026, c_s1027, c_s1028, c_s1028A, c_s1029, c_s1030, c_s1031, c_s1032, c_s1033, c_s1034, c_s1035, c_s1036, c_s1037, c_s1038, c_s1039, c_s1040, c_s1071, c_s1072, c_s1073, c_s1074, c_s1081, c_s1082, c_s1083, c_s1084, c_s1091, c_s1092, c_s1093, c_s1111, c_s1112, c_s1113, c_s1114, c_s1115, c_s1116, c_s1117, c_s1118, c_s1119, c_s1120, c_s1121, c_s1122, c_s1151, c_s1152, c_s1153, c_s1154, c_s1155, c_s1156, c_s1158, c_s1159, c_s1160, c_s1161, c_s1162, c_s1163, c_s1164, c_s1165, c_s1166, c_s1167, c_s1168, c_s1169, c_s1170, c_s1201, c_s1202, c_s1203]
+noncomputable def all : List Coverage := [c_s1696, c_s1697, c_s1698, c_s1699, c_s17, c_s1700, c_s1701, c_s1702, c_s1703, c_s1704, c_s1705, c_s1706, c_s1707, c_s1708, c_s1709, c_s1710, c_s1711, c_s1712, c_s1713, c_s1715, c_s1716, c_s1716A, c_s1716B, c_s1716C, c_s1716D, c_s1716E, c_s1717, c_s1719, c_s1720, c_s1721, c_s1722, c_s1723, c_s1724, c_s1725, c_s1726, c_s1728, c_s1729, c_s1730, c_s1731, c_s1732, c_s1733, c_s1734, c_s1735, c_s1736, c_s1737, c_s175, c_s1751, c_s1752, c_s175a, c_s175b, c_s175c, c_s176, c_s1761, c_s1762, c_s177, c_s178, c_s1791, c_s1792, c_s1793, c_s18, c_s1801, c_s1831, c_s1832, c_s1833, c_s1834, c_s1835, c_s1836, c_s1837, c_s1838, c_s1839, c_s1841, c_s1851, c_s1852, c_s1853, c_s1854, c_s1855, c_s1856, c_s1857, c_s1858, c_s1859, c_s1860, c_s1861, c_s1863, c_s1864, c_s1865, c_s1866, c_s19, c_s1901, c_s1902, c_s1903, c_s1905, c_s1906, c_s1907, c_s1909, c_s1910, c_s1911, c_s1912, c_s1913, c_s1915, c_s1916, c_s1917, c_s1918, c_s1919, c_s1920, c_s1922, c_s1923, c_s1924, c_s1951, c_s1952, c_s1953, c_s1954, c_s1955, c_s1956, c_s1957, c_s1958, c_s1959, c_s1960, c_s1961, c_s1962, c_s1963]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s655, c_s656, c_s657, c_s658, c_s659, c_s660, c_s661, c_s662, c_s663, c_s664, c_s665, c_s666, c_s667, c_s668, c_s669, c_s670, c_s7, c_s700, c_s701, c_s702, c_s703, c_s704, c_s705, c_s706, c_s706a, c_s709, c_s710, c_s712, c_s713, c_s716, c_s751, c_s752, c_s753, c_s8, c_s81, c_s9, c_s1001, c_s1002, c_s1003, c_s1004, c_s1005, c_s1006, c_s1007, c_s1010, c_s1011, c_s1012, c_s1013, c_s1014, c_s1015, c_s1016, c_s1017, c_s1018, c_s1019, c_s1020, c_s1021, c_s1022, c_s1023, c_s1024, c_s1025, c_s1026, c_s1027, c_s1028, c_s1028A, c_s1029].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1030, c_s1031, c_s1032, c_s1033, c_s1034, c_s1035, c_s1036, c_s1037, c_s1038, c_s1039, c_s1040, c_s1071, c_s1072, c_s1073, c_s1074, c_s1081, c_s1082, c_s1083, c_s1084, c_s1091, c_s1092, c_s1093, c_s1111].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s1112, c_s1113, c_s1114, c_s1115, c_s1116, c_s1117, c_s1118, c_s1119, c_s1120, c_s1121, c_s1122, c_s1151, c_s1152, c_s1153, c_s1154, c_s1155, c_s1156, c_s1158, c_s1159, c_s1160, c_s1161, c_s1162, c_s1163, c_s1164, c_s1165, c_s1166, c_s1167, c_s1168, c_s1169, c_s1170, c_s1201, c_s1202, c_s1203].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1696, c_s1697, c_s1698, c_s1699, c_s17, c_s1700, c_s1701, c_s1702, c_s1703, c_s1704, c_s1705, c_s1706, c_s1707, c_s1708, c_s1709, c_s1710, c_s1711, c_s1712, c_s1713, c_s1715, c_s1716, c_s1716A, c_s1716B, c_s1716C, c_s1716D, c_s1716E, c_s1717, c_s1719, c_s1720, c_s1721, c_s1722, c_s1723, c_s1724, c_s1725, c_s1726, c_s1728, c_s1729, c_s1730, c_s1731, c_s1732, c_s1733, c_s1734, c_s1735, c_s1736, c_s1737, c_s175, c_s1751, c_s1752, c_s175a, c_s175b, c_s175c, c_s176, c_s1761, c_s1762, c_s177, c_s178, c_s1791, c_s1792, c_s1793, c_s18, c_s1801].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s1831, c_s1832, c_s1833, c_s1834, c_s1835, c_s1836, c_s1837, c_s1838, c_s1839, c_s1841, c_s1851, c_s1852, c_s1853, c_s1854, c_s1855, c_s1856, c_s1857, c_s1858, c_s1859, c_s1860, c_s1861, c_s1863, c_s1864, c_s1865, c_s1866, c_s19, c_s1901, c_s1902, c_s1903, c_s1905, c_s1906, c_s1907, c_s1909, c_s1910, c_s1911, c_s1912, c_s1913, c_s1915, c_s1916, c_s1917, c_s1918, c_s1919, c_s1920, c_s1922, c_s1923, c_s1924, c_s1951, c_s1952, c_s1953, c_s1954, c_s1955, c_s1956].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s1957, c_s1958, c_s1959, c_s1960, c_s1961, c_s1962, c_s1963].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T18.N2

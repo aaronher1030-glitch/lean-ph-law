@@ -1,10 +1,10 @@
 import UsLaw.Kernel.Fault
 import UsLaw.Cfr.T22.S0
-import UsLaw.Cfr.T22.S10
-import UsLaw.Cfr.T22.S11
+import UsLaw.Cfr.T22.S1
+import UsLaw.Cfr.T22.S2
 import UsLaw.Cfr.T22.S3
 import UsLaw.Cfr.T22.S4
-import UsLaw.Cfr.T22.S9
+import UsLaw.Cfr.T22.S5
 
 namespace UsLaw.Faults.Cfr.Typo.F24
 open UsLaw
@@ -88,7 +88,7 @@ noncomputable def f_e9d60dbbe801 : Fault := { id := "e9d60dbbe801", kind := .typ
 /-- /us/cfr/t22/s142.4/b/5: 'assistance of (ii)' is a typographical error for 'assistance or (ii)'. -/
 noncomputable def f_e308bdc93cc1 : Fault := { id := "e308bdc93cc1", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s142.4», "b/5", some 13⟩, words := "receives Federal financial assistance of (ii) that", evidence := .reading "receives Federal financial assistance of (ii) that" "'assistance of (ii)' is a typographical error for 'assistance or (ii)'.", note := "'assistance of (ii)' is a typographical error for 'assistance or (ii)'." }
 /-- /us/cfr/t22/s1422.2/e/3: The verb 'be' is omitted in 'shall not furnished to any other person'. -/
-noncomputable def f_75100b218806 : Fault := { id := "75100b218806", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s1422.2», "e/3", some 21⟩, words := "shall not furnished to any other", evidence := .reading "shall not furnished to any other" "The verb 'be' is omitted in 'shall not furnished to any other person'.", note := "The verb 'be' is omitted in 'shall not furnished to any other person'." }
+noncomputable def f_75100b218806 : Fault := { id := "75100b218806", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s1422.2», "e/3", some 23⟩, words := "shall not furnished to any other", evidence := .reading "shall not furnished to any other" "The verb 'be' is omitted in 'shall not furnished to any other person'.", note := "The verb 'be' is omitted in 'shall not furnished to any other person'." }
 /-- /us/cfr/t22/s1422.20/e: The section citation is omitted between 'in accordance with' and 'of this subchapter'. -/
 noncomputable def f_9a656bf65984 : Fault := { id := "9a656bf65984", kind := .typo, site := ⟨UsLaw.Cfr.T22.«s1422.20», "e", some 4⟩, words := "in accordance with of this subchapter", evidence := .reading "in accordance with of this subchapter" "The section citation is omitted between 'in accordance with' and 'of this subchapter'.", note := "The section citation is omitted between 'in accordance with' and 'of this subchapter'." }
 /-- /us/cfr/t22/s1422.3/d/1: The spelled-out word 'sixty' is omitted before '(60)'. -/

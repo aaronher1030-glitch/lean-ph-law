@@ -1,800 +1,939 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T40.S35
+import UsLaw.Cfr.T40.S25
+import UsLaw.Cfr.T40.S31
+import UsLaw.Cfr.T40.S32
+import UsLaw.Cfr.T40.S4
 import UsLaw.Cfr.T40.S5
-import UsLaw.Usc.T42.S18
 
 namespace UsLaw.Rules.Cfr.T40.N71
 open UsLaw
 
-noncomputable def c_s81_204 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.204»,
+noncomputable def c_s428_66 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.66»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.204», "", none⟩, rules := [{ kind := .definition, who := "Wilmington-Chillicothe-Logan Intrastate Air Quality Control Region", what := "consists of specified territorial area in Ohio", scope := "/us/state/oh", quote := "The Wilmington-Chillicothe-Logan Intrastate Air Quality Control Region" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s428.66», "", none⟩, rules := [{ kind := .duty, who := "new source introducing process wastewater pollutants into POTW", what := "comply with 40 CFR part 403 and paragraphs (a) and (b)", refs := [⟨UsLaw.Cfr.T40.«s428.66», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s428.66», "b", some 1⟩], quote := "must comply with 40 CFR part 403," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.66», "a", some 0⟩, rules := [{ kind := .effect, who := "new point source subject to subpart", what := "discharges to POTW must comply with specified pretreatment standards", quote := "discharged to a publicly owned treatment works" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.66», "b", some 1⟩, rules := [{ kind := .effect, who := "new point source subject to subpart", what := "discharges to POTW must comply with specified lead standards", refs := [⟨UsLaw.Cfr.T40.«s428.66», "a", some 0⟩], quote := "attributable to lead-sheathed hose production, which" }] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s81_205 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.205»,
+noncomputable def c_s428_70 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.70»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.205», "", none⟩, rules := [{ kind := .definition, who := "Zanesville-Cambridge Intrastate Air Quality Control Region", what := "consists of specified territorial area in Ohio", scope := "/us/state/oh", quote := "The Zanesville-Cambridge Intrastate Air Quality Control Region" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s428.70», "", none⟩, rules := [{ kind := .effect, who := "subpart provisions", what := "apply to process waste water from large-sized plants producing specified rubber products", exc := ["producing latex-based products, tires, inner tubes, or textile discharges"], quote := "applicable to process waste water discharges" }] }],
     worded := [none] }
 
-noncomputable def c_s81_213 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.213»,
+noncomputable def c_s428_71 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.71»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.213», "", none⟩, rules := [{ kind := .definition, who := "Casper Intrastate Air Quality Control Region", what := "consists of specified territorial area in Wyoming", scope := "/us/state/wy", quote := "The Casper Intrastate Air Quality Control Region" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s428.71», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.71», "a", some 0⟩, rules := [{ kind := .effect, who := "general definitions, abbreviations and methods of analysis in part 401", what := "apply to this subpart", exc := ["provided below"], quote := "part 401 of this chapter shall" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.71», "b", some 1⟩, rules := [{ kind := .definition, who := "raw material", what := "all rubber, carbon black, oils, chemical compounds, and fabric used", scope := "/us/cfr/t40/s428.71", quote := "raw material” shall mean all natural" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.71», "c", some 2⟩, rules := [{ kind := .definition, who := "raw material equivalent", what := "raw material usage multiplied by wet-scrubbed air divided by total air", scope := "/us/cfr/t40/s428.71", quote := "raw material equivalent” shall be equal" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.71», "d", some 3⟩, rules := [{ kind := .definition, who := "large-sized plants", what := "plants processing more than 10,430 kg/day (23,000 lbs/day) of raw materials", amt := "> 10,430 kg/day", scope := "/us/cfr/t40/s428.71", quote := "large-sized plants” shall mean plants which" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s81_214 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.214»,
+noncomputable def c_s428_72 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.72»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.214», "", none⟩, rules := [{ kind := .definition, who := "Black Hills-Rapid City Intrastate Air Quality Control Region", what := "consists of specified territorial area in South Dakota", scope := "/us/state/sd", quote := "has been renamed the Black Hills-Rapid City" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s428.72», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.72», "a", some 0⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve specified general BPT effluent limitations", exc := ["provided in §§ 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "achieve the following effluent limitations representing" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.72», "b", some 1⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve specified BPT lead limitations for lead-sheathed hose production", exc := ["provided in §§ 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s428.72», "a", some 0⟩], quote := "attributable to lead-sheathed hose production" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.72», "c", some 2⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve specified BPT limitations attributable to wet scrubbers", exc := ["provided in §§ 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s428.72», "a", some 0⟩], quote := "attributable to wet scrubbers, which may" }] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s81_215 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.215»,
+noncomputable def c_s428_73 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.73»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.215», "", none⟩, rules := [{ kind := .definition, who := "East Central Indiana Intrastate Air Quality Control Region", what := "consists of specified territorial area in Indiana", scope := "/us/state/in", quote := "The East Central Indiana Intrastate Air Quality" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s428.73», "a", some 0⟩, rules := [{ kind := .effect, who := "point source subject to subpart", what := "discharges after BAT must not exceed specified general effluent limitations", quote := "discharged by a point source subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.73», "b", some 1⟩, rules := [{ kind := .effect, who := "point source subject to subpart", what := "discharges after BAT must not exceed specified lead limitations", refs := [⟨UsLaw.Cfr.T40.«s428.73», "a", some 0⟩], quote := "attributable to lead-sheathed hose production, which" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.73», "c", some 2⟩, rules := [{ kind := .effect, who := "point source subject to subpart", what := "discharges after BAT must not exceed specified wet scrubber limitations", refs := [⟨UsLaw.Cfr.T40.«s428.73», "a", some 0⟩], quote := "attributable to wet scrubbers, which may" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s81_216 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.216»,
+noncomputable def c_s428_75 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.75»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.216», "", none⟩, rules := [{ kind := .definition, who := "Northeast Indiana Intrastate Air Quality Control Region", what := "consists of specified territorial area in Indiana", scope := "/us/state/in", quote := "The Northeast Indiana Intrastate Air Quality Control" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s428.75», "a", some 0⟩, rules := [{ kind := .effect, who := "new source subject to subpart", what := "establish quantity or quality of pollutants discharged", quote := "The following standards of performance establish" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.75», "b", some 1⟩, rules := [{ kind := .effect, who := "new source subject to subpart", what := "establish quantity or quality of pollutants discharged", refs := [⟨UsLaw.Cfr.T40.«s428.75», "a", some 0⟩], quote := "The following standards of performance establish" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s81_217 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.217»,
+noncomputable def c_s428_76 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.76»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.217», "", none⟩, rules := [{ kind := .definition, who := "Southern Indiana Intrastate Air Quality Control Region", what := "consists of specified territorial area in Indiana", scope := "/us/state/in", quote := "The Southern Indiana Intrastate Air Quality Control" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s428.76», "", none⟩, rules := [{ kind := .duty, who := "any new source subject to subpart", what := "comply with part 403 and additional limitations", refs := [⟨UsLaw.Cfr.T40.«s428.76», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s428.76», "b", some 1⟩], quote := "must comply with 40 CFR part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.76», "a", some 0⟩, rules := [{ kind := .effect, who := "new point source subject to subpart", what := "establish quantity or quality of pollutants discharged", quote := "The following pretreatment standard establishes" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.76», "b", some 1⟩, rules := [{ kind := .effect, who := "new point source subject to subpart", what := "establish quantity or quality of pollutants discharged", refs := [⟨UsLaw.Cfr.T40.«s428.76», "a", some 0⟩], quote := "The following pretreatment standard establishes" }] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s81_218 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.218»,
+noncomputable def c_s428_80 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.80»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.218», "", none⟩, rules := [{ kind := .definition, who := "Wabash Valley Intrastate Air Quality Control Region", what := "consists of specified territorial area in Indiana", scope := "/us/state/in", quote := "The Wabash Valley Intrastate Air Quality Control" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s428.80», "", none⟩, rules := [{ kind := .purpose, who := "the provisions of this subpart", what := "apply to wet digestion reclaimed rubber process discharges", quote := "The provisions of this subpart are" }] }],
     worded := [none] }
 
-noncomputable def c_s81_219 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.219»,
+noncomputable def c_s428_81 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.81»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.219», "", none⟩, rules := [{ kind := .definition, who := "Central Oregon Intrastate Air Quality Control Region", what := "consists of specified territorial area in Oregon", scope := "/us/state/or", quote := "The Central Oregon Intrastate Air Quality Control" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s428.81», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.81», "a", some 0⟩, rules := [{ kind := .effect, who := "general definitions part 401", what := "apply to this subpart", quote := "the general definitions, abbreviations and methods" }] }],
+    worded := [none, some 0] }
 
-noncomputable def c_s81_220 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.220»,
+noncomputable def c_s428_82 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.82»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.220», "", none⟩, rules := [{ kind := .definition, who := "Eastern Oregon Intrastate Air Quality Control Region", what := "consists of specified territorial area in Oregon", scope := "/us/state/or", quote := "The Eastern Oregon Intrastate Air Quality Control" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s428.82», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve specified BPT effluent limitations", exc := ["provided in 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "any existing point source subject to" }] }],
     worded := [none] }
 
-noncomputable def c_s81_221 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.221»,
+noncomputable def c_s428_83 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.83»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.221», "", none⟩, rules := [{ kind := .definition, who := "Southwest Oregon Intrastate Air Quality Control Region", what := "consists of specified territorial area in Oregon", scope := "/us/state/or", quote := "The Southwest Oregon Intrastate Air Quality Control" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s428.83», "", none⟩, rules := [{ kind := .effect, who := "point source subject to subpart", what := "establish quantity or quality of pollutants discharged", quote := "The following limitations establish the quantity" }] }],
     worded := [none] }
 
-noncomputable def c_s81_226 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.226»,
+noncomputable def c_s428_85 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.85»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.226», "", none⟩, rules := [{ kind := .definition, who := "Lincoln-Beatrice-Fairbury Intrastate Air Quality Control Region", what := "consists of specified territorial area in Nebraska", scope := "/us/state/ne", quote := "The Lincoln-Beatrice-Fairbury Intrastate Air Quality Control Region" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s428.85», "", none⟩, rules := [{ kind := .effect, who := "new source subject to subpart", what := "establish quantity or quality of pollutants discharged", quote := "The following standards of performance establish" }] }],
     worded := [none] }
 
-noncomputable def c_s81_230 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.230»,
+noncomputable def c_s428_86 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.86»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.230», "", none⟩, rules := [{ kind := .definition, who := "Allegheny Intrastate Air Quality Control Region", what := "consists of specified territorial area in West Virginia", scope := "/us/state/wv", quote := "The Allegheny Intrastate Air Quality Control Region" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s428.86», "", none⟩, rules := [{ kind := .duty, who := "any new source subject to subpart", what := "comply with part 403 and pretreatment standards", quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_231 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.231»,
+noncomputable def c_s428_90 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.90»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.231», "", none⟩, rules := [{ kind := .definition, who := "Central West Virginia Intrastate Air Quality Control Region", what := "consists of specified territorial area in West Virginia", scope := "/us/state/wv", quote := "The Central West Virginia Intrastate Air Quality" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s428.90», "", none⟩, rules := [{ kind := .purpose, who := "the provisions of this subpart", what := "apply to non-wet digestion reclaimed rubber discharges", quote := "The provisions of this subpart are" }] }],
     worded := [none] }
 
-noncomputable def c_s81_232 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.232»,
+noncomputable def c_s428_91 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.91»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.232», "", none⟩, rules := [{ kind := .definition, who := "Eastern Panhandle Intrastate Air Quality Control Region", what := "consists of specified territorial area in West Virginia", scope := "/us/state/wv", quote := "The Eastern Panhandle Intrastate Air Quality Control" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s428.91», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.91», "a", some 0⟩, rules := [{ kind := .effect, who := "general definitions part 401", what := "apply to this subpart", quote := "the general definitions, abbreviations and methods" }] }],
+    worded := [none, some 0] }
 
-noncomputable def c_s81_233 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.233»,
+noncomputable def c_s428_92 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.92»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.233», "", none⟩, rules := [{ kind := .definition, who := "Kanawha Valley Intrastate Air Quality Control Region", what := "consists of specified territorial area in West Virginia", scope := "/us/state/wv", quote := "The Kanawha Valley Intrastate Air Quality Control" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s428.92», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.92», "a", some 0⟩, rules := [{ kind := .effect, who := "point source subject to subpart", what := "establish quantity or quality of pollutants discharged", quote := "The following limitations establish the quantity" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.92», "b", some 1⟩, rules := [{ kind := .effect, who := "point source subject to subpart", what := "establish quantity or quality of pollutants discharged", refs := [⟨UsLaw.Cfr.T40.«s428.92», "a", some 0⟩], quote := "The following limitations establish the quantity" }] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s81_234 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.234»,
+noncomputable def c_s428_93 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.93»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.234», "", none⟩, rules := [{ kind := .definition, who := "North Central West Virginia Intrastate Air Quality Control Region", what := "consists of specified territorial area in West Virginia", scope := "/us/state/wv", quote := "The North Central West Virginia Intrastate Air" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s428.93», "a", some 0⟩, rules := [{ kind := .effect, who := "point source subject to subpart", what := "establish quantity or quality of pollutants discharged", quote := "The following limitations establish the quantity" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.93», "b", some 1⟩, rules := [{ kind := .effect, who := "point source subject to subpart", what := "establish quantity or quality of pollutants discharged", refs := [⟨UsLaw.Cfr.T40.«s428.93», "a", some 0⟩], quote := "The following limitations establish the quantity" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s81_235 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.235»,
+noncomputable def c_s428_95 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.95»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.235», "", none⟩, rules := [{ kind := .definition, who := "Southern West Virginia Intrastate Air Quality Control Region", what := "consists of specified territorial area in West Virginia", scope := "/us/state/wv", quote := "The Southern West Virginia Intrastate Air Quality" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s428.95», "a", some 0⟩, rules := [{ kind := .effect, who := "new source subject to subpart", what := "establish quantity or quality of pollutants discharged", quote := "The following standards of performance establish" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.95», "b", some 1⟩, rules := [{ kind := .effect, who := "new source subject to subpart", what := "establish quantity or quality of pollutants discharged", refs := [⟨UsLaw.Cfr.T40.«s428.95», "a", some 0⟩], quote := "The following standards of performance establish" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s81_236 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.236»,
+noncomputable def c_s428_96 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s428.96»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.236», "", none⟩, rules := [{ kind := .definition, who := "Central Georgia Intrastate Air Quality Control Region", what := "consists of specified territorial area in Georgia", scope := "/us/state/ga", quote := "The Central Georgia Intrastate Air Quality Control" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s428.96», "", none⟩, rules := [{ kind := .duty, who := "any new source subject to subpart", what := "comply with part 403 and additional limitations", refs := [⟨UsLaw.Cfr.T40.«s428.96», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s428.96», "b", some 1⟩], quote := "must comply with 40 CFR part" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.96», "a", some 0⟩, rules := [{ kind := .effect, who := "new point source subject to subpart", what := "establish quantity or quality of pollutants discharged", quote := "The following pretreatment standard establishes" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s428.96», "b", some 1⟩, rules := [{ kind := .effect, who := "new point source subject to subpart", what := "establish quantity or quality of pollutants discharged", refs := [⟨UsLaw.Cfr.T40.«s428.96», "a", some 0⟩], quote := "The following pretreatment standard establishes" }] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s81_237 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.237»,
+noncomputable def c_s429_10 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.237», "", none⟩, rules := [{ kind := .definition, who := "Northeast Georgia Intrastate Air Quality Control Region", what := "consists of specified territorial area in Georgia", scope := "/us/state/ga", quote := "The Northeast Georgia Intrastate Air Quality Control" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.10», "", none⟩, rules := [{ kind := .purpose, who := "this part", what := "applies to timber processing and insulation board plants", quote := "This part applies to any timber" }] }],
     worded := [none] }
 
-noncomputable def c_s81_238 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.238»,
+noncomputable def c_s429_100 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.100»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.238», "", none⟩, rules := [{ kind := .definition, who := "Southwest Georgia Intrastate Air Quality Control Region", what := "consists of specified territorial area in Georgia", scope := "/us/state/ga", quote := "The Southwest Georgia Intrastate Air Quality Control" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.100», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to wet storage subcategory discharges", quote := "This subpart applies to discharges" }] }],
     worded := [none] }
 
-noncomputable def c_s81_239 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.239»,
+noncomputable def c_s429_101 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.239», "", none⟩, rules := [{ kind := .definition, who := "Upper Rio Grande Valley Intrastate Air Quality Control Region", what := "consists of specified territorial area in New Mexico", scope := "/us/state/nm", quote := "The Upper Rio Grande Valley Intrastate Air" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.101», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no debris", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no debris discharged" },
+        { kind := .duty, who := "existing point source subject to this subpart", what := "maintain pH within range of 6.0 to 9.0", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "pH shall be within the range" }] }],
     worded := [none] }
 
-noncomputable def c_s81_240 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.240»,
+noncomputable def c_s429_103 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.240», "", none⟩, rules := [{ kind := .definition, who := "Northeastern Plains Intrastate Air Quality Control Region", what := "consists of specified territorial area in New Mexico", scope := "/us/state/nm", quote := "The Northeastern Plains Intrastate Air Quality Control" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.103», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no debris", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no debris discharged" },
+        { kind := .duty, who := "existing point source subject to this subpart", what := "maintain pH within range of 6.0 to 9.0", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "pH shall be within the range" }] }],
     worded := [none] }
 
-noncomputable def c_s81_241 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.241»,
+noncomputable def c_s429_104 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.104»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.241», "", none⟩, rules := [{ kind := .definition, who := "Southwestern Mountains-Augustine Plains Intrastate Air Quality Control Region", what := "consists of specified territorial area in New Mexico", scope := "/us/state/nm", quote := "The Southwestern Mountains-Augustine Plains Intrastate Air Quality" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.104», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "discharge no debris", quote := "There shall be no debris discharged" },
+        { kind := .duty, who := "new source subject to this subpart", what := "maintain pH within range of 6.0 to 9.0", quote := "pH shall be within the range" }] }],
     worded := [none] }
 
-noncomputable def c_s81_242 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.242»,
+noncomputable def c_s429_105 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.105»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.242», "", none⟩, rules := [{ kind := .definition, who := "Pecos-Permian Basin Intrastate Air Quality Control Region", what := "consists of specified territorial area in New Mexico", scope := "/us/state/nm", quote := "The Pecos-Permian Basin Intrastate Air Quality" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.105», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_243 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.243»,
+noncomputable def c_s429_106 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.106»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.243», "", none⟩, rules := [{ kind := .definition, who := "Central Minnesota Intrastate Air Quality Control Region", what := "consists of specified territorial area in Minnesota", scope := "/us/state/mn", quote := "The Central Minnesota Intrastate Air Quality Control" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.106», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_244 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.244»,
+noncomputable def c_s429_11 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.244», "", none⟩, rules := [{ kind := .definition, who := "Northwest Minnesota Intrastate Air Quality Control Region", what := "consists of specified territorial area in Minnesota", scope := "/us/state/mn", quote := "The Northwest Minnesota Intrastate Air Quality Control" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s429.11», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.11», "a", some 0⟩, rules := [{ kind := .definition, who := "hydraulic barking", what := "wood processing operation removing bark using pressurized water", quote := "The term “hydraulic barking” means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.11», "b", some 1⟩, rules := [{ kind := .definition, who := "cubic feet or cubic meters of production in subpart A", what := "cubic feet or meters of barked logs", quote := "The terms “cubic feet” or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.11», "c", some 2⟩, rules := [{ kind := .definition, who := "process wastewater", what := "wastewater excluding non-contact cooling water, runoff, and specified waters", quote := "The term “process wastewater” specifically" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.11», "d", some 3⟩, rules := [{ kind := .definition, who := "gross production of fiberboard products", what := "air dry weight of board following mat formation", quote := "The term “gross production of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.11», "e", some 4⟩, rules := [{ kind := .definition, who := "hardboard", what := "panel manufactured from fibers consolidated to density specified", quote := "The term “hardboard” means a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.11», "f", some 5⟩, rules := [{ kind := .definition, who := "insulation board", what := "panel manufactured from fibers consolidated to specified density", quote := "The term “insulation board” means" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.11», "g", some 6⟩, rules := [{ kind := .definition, who := "smooth-one-side (S1S) hardboard", what := "hardboard produced by wet-matting, wet-pressing process", quote := "The term “smooth-one-side (S1S) hardboard”" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.11», "h", some 7⟩, rules := [{ kind := .definition, who := "smooth-two-sides (S2S) hardboard", what := "hardboard produced by wet-matting, dry-pressing process", quote := "The term “smooth-two-sides (S2S) hardboard”" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.11», "i", some 8⟩, rules := [{ kind := .definition, who := "debris", what := "woody material not passing 2.54 cm opening", quote := "The term “debris” means woody" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.11», "j", some 9⟩, rules := [{ kind := .definition, who := "daily maximum limitation and 30-day limitation", what := "daily max not exceeded; 30-day average not exceeded", quote := "the daily maximum limitation is a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s81_245 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.245»,
+noncomputable def c_s429_110 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.110»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.245», "", none⟩, rules := [{ kind := .definition, who := "Southwest Minnesota Intrastate Air Quality Control Region", what := "consists of specified territorial area in Minnesota", scope := "/us/state/mn", quote := "The Southwest Minnesota Intrastate Air Quality Control" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.110», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to log washing process discharges", quote := "This subpart applies to discharges" }] }],
     worded := [none] }
 
-noncomputable def c_s81_246 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.246»,
+noncomputable def c_s429_111 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.111»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.246», "", none⟩, rules := [{ kind := .definition, who := "Northern Alaska Intrastate Air Quality Control Region", what := "consists of specified territorial area in Alaska", scope := "/us/state/ak", quote := "The Northern Alaska Intrastate Air Quality Control" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.111», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge wastewater with TSS concentration greater than 50 mg/l", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "suspended solids concentration greater than 50" },
+        { kind := .duty, who := "existing point source subject to this subpart", what := "maintain pH within range of 6.0 to 9.0", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "pH shall be within the range" }] }],
     worded := [none] }
 
-noncomputable def c_s81_247 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.247»,
+noncomputable def c_s429_113 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.113»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.247», "", none⟩, rules := [{ kind := .definition, who := "South Central Alaska Intrastate Air Quality Control Region", what := "consists of specified territorial area in Alaska", scope := "/us/state/ak", quote := "The South Central Alaska Intrastate Air Quality" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.113», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_248 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.248»,
+noncomputable def c_s429_114 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.114»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.248», "", none⟩, rules := [{ kind := .definition, who := "Southeastern Alaska Intrastate Air Quality Control Region", what := "consists of specified territorial area in Alaska", scope := "/us/state/ak", quote := "The Southeastern Alaska Intrastate Air Quality Control" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.114», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_249 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.249»,
+noncomputable def c_s429_115 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.115»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.249», "", none⟩, rules := [{ kind := .definition, who := "Northwest Oregon Intrastate Air Quality Control Region", what := "specified counties in Oregon", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.115», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_250 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.250»,
+noncomputable def c_s429_116 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.116»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.250», "", none⟩, rules := [{ kind := .definition, who := "North Central Kansas Intrastate Air Quality Control Region", what := "specified counties in Kansas", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.116», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_251 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.251»,
+noncomputable def c_s429_120 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.120»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.251», "", none⟩, rules := [{ kind := .definition, who := "Northeast Kansas Intrastate Air Quality Control Region", what := "specified counties in Kansas", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.120», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to sawmills and planing mills subcategory discharges", refs := [⟨UsLaw.Cfr.T40.«s429.11», "", none⟩], quote := "This subpart applies to discharges" }] }],
     worded := [none] }
 
-noncomputable def c_s81_252 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.252»,
+noncomputable def c_s429_121 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.121»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.252», "", none⟩, rules := [{ kind := .definition, who := "Northwest Kansas Intrastate Air Quality Control Region", what := "specified counties in Kansas", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.121», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_253 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.253»,
+noncomputable def c_s429_123 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.123»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.253», "", none⟩, rules := [{ kind := .definition, who := "South Central Kansas Intrastate Air Quality Control Region", what := "specified counties in Kansas", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.123», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_254 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.254»,
+noncomputable def c_s429_124 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.124»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.254», "", none⟩, rules := [{ kind := .definition, who := "Southeast Kansas Intrastate Air Quality Control Region", what := "specified counties in Kansas", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.124», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_255 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.255»,
+noncomputable def c_s429_125 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.125»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.255», "", none⟩, rules := [{ kind := .definition, who := "Southwest Kansas Intrastate Air Quality Control Region", what := "specified counties in Kansas", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.125», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_256 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.256»,
+noncomputable def c_s429_126 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.126»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.256», "", none⟩, rules := [{ kind := .definition, who := "Northeast Iowa Intrastate Air Quality Control Region", what := "specified counties in Iowa", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.126», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_257 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.257»,
+noncomputable def c_s429_130 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.130»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.257», "", none⟩, rules := [{ kind := .definition, who := "North Central Iowa Intrastate Air Quality Control Region", what := "specified counties in Iowa", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.130», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to finishing subcategory timber processing discharges", quote := "This subpart applies to discharges" }] }],
     worded := [none] }
 
-noncomputable def c_s81_258 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.258»,
+noncomputable def c_s429_131 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.131»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.258», "", none⟩, rules := [{ kind := .definition, who := "Northwest Iowa Intrastate Air Quality Control Region", what := "specified counties in Iowa", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.131», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_259 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.259»,
+noncomputable def c_s429_133 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.133»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.259», "", none⟩, rules := [{ kind := .definition, who := "Southwest Iowa Intrastate Air Quality Control Region", what := "specified counties in Iowa", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.133», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_260 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.260»,
+noncomputable def c_s429_134 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.134»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.260», "", none⟩, rules := [{ kind := .definition, who := "South Central Iowa Intrastate Air Quality Control Region", what := "specified counties in Iowa", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.134», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_261 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.261»,
+noncomputable def c_s429_135 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.135»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.261», "", none⟩, rules := [{ kind := .definition, who := "Southeast Iowa Intrastate Air Quality Control Region", what := "specified counties in Iowa", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.135», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_262 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.262»,
+noncomputable def c_s429_136 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.136»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.262», "", none⟩, rules := [{ kind := .definition, who := "North Central Illinois Intrastate Air Quality Control Region", what := "specified counties in Illinois", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.136», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_263 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.263»,
+noncomputable def c_s429_140 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.140»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.263», "", none⟩, rules := [{ kind := .definition, who := "East Central Illinois Intrastate Air Quality Control Region", what := "specified counties in Illinois", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.140», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to particleboard manufacturing subcategory discharges", quote := "This subpart applies to discharges" }] }],
     worded := [none] }
 
-noncomputable def c_s81_264 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.264»,
+noncomputable def c_s429_141 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.141»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.264», "", none⟩, rules := [{ kind := .definition, who := "West Central Illinois Intrastate Air Quality Control Region", what := "specified counties in Illinois", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.141», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to subpart", what := "not discharge process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30-125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_265 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.265»,
+noncomputable def c_s429_143 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.143»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.265», "", none⟩, rules := [{ kind := .definition, who := "Southeast Illinois Intrastate Air Quality Control Region", what := "specified counties in Illinois", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.143», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to subpart", what := "not discharge process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30-125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_266 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.266»,
+noncomputable def c_s429_144 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.144»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.266», "", none⟩, rules := [{ kind := .definition, who := "Alabama and Tombigbee Rivers Intrastate Air Quality Control Region", what := "specified counties in Alabama", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.144», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to subpart", what := "not discharge process wastewater pollutants into navigable waters", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_267 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.267»,
+noncomputable def c_s429_145 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.145»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.267», "", none⟩, rules := [{ kind := .definition, who := "Southeast Alabama Intrastate Air Quality Control Region", what := "specified counties in Alabama", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.145», "", none⟩, rules := [{ kind := .duty, who := "existing source introducing wastewater into POTW", what := "comply with 40 CFR part 403", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_268 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.268»,
+noncomputable def c_s429_146 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.146»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.268», "", none⟩, rules := [{ kind := .definition, who := "Mohave-Yuma Intrastate Air Quality Control Region", what := "specified counties in Arizona", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.146», "", none⟩, rules := [{ kind := .duty, who := "new source introducing wastewater into POTW", what := "comply with 40 CFR part 403", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_269 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.269»,
+noncomputable def c_s429_150 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.150»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.269», "", none⟩, rules := [{ kind := .definition, who := "Pima Intrastate Air Quality Control Region", what := "Pima County, Arizona", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.150», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to wood insulation board discharges and introductions", exc := ["manufacture from primary raw material bagasse"], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_270 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.270»,
+noncomputable def c_s429_151 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.151»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.270», "", none⟩, rules := [{ kind := .definition, who := "Northern Arizona Intrastate Air Quality Control Region", what := "specified counties in Arizona", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.151», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "achieve specified BPT effluent limitations", exc := ["provided in 40 CFR 125.30-125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_271 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.271»,
+noncomputable def c_s429_154 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.154»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.271», "", none⟩, rules := [{ kind := .definition, who := "Central Arizona Intrastate Air Quality Control Region", what := "specified counties in Arizona", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.154», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "not discharge process wastewater pollutants into navigable waters", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_272 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.272»,
+noncomputable def c_s429_155 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.155»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.272», "", none⟩, rules := [{ kind := .definition, who := "Southeast Arizona Intrastate Air Quality Control Region", what := "specified counties in Arizona", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.155», "", none⟩, rules := [{ kind := .duty, who := "existing source introducing wastewater into POTW", what := "comply with 40 CFR part 403", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_273 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.273»,
+noncomputable def c_s429_156 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.156»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.273», "", none⟩, rules := [{ kind := .definition, who := "Lake County Intrastate Air Quality Control Region", what := "Lake County, California", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.156», "", none⟩, rules := [{ kind := .duty, who := "new source introducing wastewater into POTW", what := "comply with 40 CFR part 403", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_274 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.274»,
+noncomputable def c_s429_160 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.160»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.274», "", none⟩, rules := [{ kind := .definition, who := "Mountain Counties Intrastate Air Quality Control Region", what := "specified counties and areas in California", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.160», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to furniture manufacture without wash booths or laundry", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_275 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.275»,
+noncomputable def c_s429_161 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.161»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.275», "", none⟩, rules := [{ kind := .definition, who := "Lake Tahoe Intrastate Air Quality Control Region", what := "specified areas in California", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.161», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to subpart", what := "not discharge process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30-125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_276 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.276»,
+noncomputable def c_s429_163 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.163»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.276», "", none⟩, rules := [{ kind := .definition, who := "Nevada Intrastate Air Quality Control Region", what := "specified counties in Nevada", quote := "consists of the territorial area encompassed" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.163», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to subpart", what := "not discharge process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30-125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_300 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.300»,
+noncomputable def c_s429_164 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.164»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "a", some 0⟩, rules := [{ kind := .duty, who := "state", what := "submit redesignation request to EPA for concurrence", cond := ["state initiates redesignation changes"], quote := "state redesignation request must be submitted" },
-        { kind := .effect, who := "TSP area designations", what := "remain in effect until Administrator determines no longer necessary", quote := "TSP area designations will also remain" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "b", some 1⟩, rules := [{ kind := .effect, who := "listed attainment or unclassifiable areas for TSP, SO2, NO2", what := "represent potential PSD baseline areas", quote := "represent potential baseline areas or portions" },
-        { kind := .effect, who := "areas identified as Rest of State", what := "comprise single area designation for PSD baseline purposes", quote := "reference comprises a single area designation" },
-        { kind := .effect, who := "Rest of State for PM-10", what := "designates as unclassifiable locations not originally nonattainment", quote := "interim measure to designate as unclassifiable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "c/1", some 3⟩, rules := [{ kind := .definition, who := "boundary of PM-10 nonattainment area for cities and towns", what := "municipal boundary limits as of November 15, 1990", exc := ["formerly categorized as Group I areas"], quote := "municipal boundary limits as of November" },
-        { kind := .definition, who := "boundary of PM-10 nonattainment area for Group I cities and towns", what := "municipal boundary limits as of October 31, 1990", cond := ["formerly categorized as Group I areas"], quote := "municipal boundary limits as of October" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "c/2", some 4⟩, rules := [{ kind := .definition, who := "boundary of PM-10 nonattainment area for planning areas, etc.", what := "entire area, basin, or boundary as of November 15, 1990", exc := ["formerly Group I"], quote := "defined by the entire planning area" },
-        { kind := .definition, who := "boundary of PM-10 nonattainment area for Group I planning areas", what := "entire area, basin, or boundary as of October 31, 1990", cond := ["formerly Group I"], quote := "boundary is defined by the entire" },
-        { kind := .effect, who := "geographical descriptors of PM-10 nonattainment boundaries", what := "remain fixed part of nonattainment boundaries", quote := "geographical descriptors remain a fixed part" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "c/3", some 5⟩, rules := [{ kind := .definition, who := "boundaries of PM-10 areas subsequently redesignated", what := "boundary in effect date designation is promulgated", quote := "defined by the city, town, planning" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "d/1", some 7⟩, rules := [{ kind := .effect, who := "preenactment ozone and CO nonattainment areas", what := "effective date of designation and classification is November 15, 1990", quote := "effective date is November 15, 1990" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "d/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "d/2/i", some 9⟩, rules := [{ kind := .effect, who := "preenactment attainment portion included in nonattainment area", what := "effective date is November 15, 1990 for 5-percent adjustment eligibility", refs := [⟨UsLaw.Usc.T42.«s7511», "a/4", some 4⟩, ⟨UsLaw.Usc.T42.«s7512», "a/3", some 3⟩], quote := "effective date of the designation to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "d/2/ii", some 10⟩, rules := [{ kind := .effect, who := "preenactment attainment portion included in nonattainment area", what := "effective date is November 15, 1990 for triggering C/MSA adjustment", refs := [⟨UsLaw.Usc.T42.«s7407», "d/4/A/iv", some 40⟩], quote := "Triggering the process for determining the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "d/2/iii", some 11⟩, rules := [{ kind := .effect, who := "preenactment attainment portion included in nonattainment area", what := "effective date is November 15, 1990 for covered area scope", refs := [⟨UsLaw.Usc.T42.«s7545», "k/10/D", some 196⟩, ⟨UsLaw.Usc.T42.«s7545», "k/6", some 159⟩, ⟨UsLaw.Usc.T42.«s7511a», "b/1", some 17⟩], quote := "Determining the scope of a “covered" },
-        { kind := .effect, who := "preenactment attainment portion included in nonattainment area", what := "effective date is January 6, 1992 for all other purposes", exc := ["listed towns or counties in NY"], quote := "For all other purposes the effective" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "d/3", some 12⟩, rules := [{ kind := .effect, who := "nonattainment areas designated attainment preenactment", what := "effective date for all purposes is date of designation", quote := "effective date for all purposes is" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e/1/i", some 15⟩, rules := [{ kind := .definition, who := "early action compact", what := "agreement entered on or before December 31, 2002 by Administrator, State, official", refs := [⟨UsLaw.Cfr.T40.«s81.300», "e/1/i/A", some 16⟩, ⟨UsLaw.Cfr.T40.«s81.300», "e/1/i/B", some 17⟩, ⟨UsLaw.Cfr.T40.«s81.300», "e/1/i/C", some 18⟩], quote := "agreement entered into on or before" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e/1/i/A", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e/1/i/B", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e/1/i/C", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e/1/i/C/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e/1/i/C/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e/1/i/C/3", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e/1/ii", some 22⟩, rules := [{ kind := .definition, who := "State", what := "term as defined in Clean Air Act section 302", refs := [⟨UsLaw.Usc.T42.«s7602», "", none⟩], quote := "meaning given the term in section" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e/1/iii", some 23⟩, rules := [{ kind := .definition, who := "area", what := "one or more counties, parishes, or towns participating in compact", quote := "one or more counties, parishes, or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e/1/iv", some 24⟩, rules := [{ kind := .definition, who := "State implementation plan", what := "plan required to be submitted under Clean Air Act section 110", refs := [⟨UsLaw.Usc.T42.«s7410», "", none⟩], quote := "plan required to be submitted to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e/1/v", some 25⟩, rules := [{ kind := .definition, who := "8-hour National Ambient Air Quality Standard", what := "air quality standards under Clean Air Act codified at 40 CFR 50.10", refs := [⟨UsLaw.Cfr.T40.«s50.10», "", none⟩], quote := "codified at 40 CFR 50.10" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e/2", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e/2/A", some 27⟩, rules := [{ kind := .duty, who := "local area", what := "submit list identifying and describing considered local control measures", when := "not later than June 16, 2003", quote := "Submit to the Administrator a list" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "e/2/B", some 28⟩, rules := [{ kind := .duty, who := "local area", what := "provide to public clear information on measures under consideration", when := "not later than June 16, 2003", quote := "Provide to the public clear information" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "ii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "ii/A", some 30⟩, rules := [{ kind := .duty, who := "local area", what := "complete and submit local plan to State with Administrator copy", when := "not later than March 31, 2004", quote := "local plan shall be completed and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "ii/B", some 31⟩, rules := [{ kind := .duty, who := "State", what := "submit SIP revision with local plan and attainment demonstration", when := "not later than December 31, 2004", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "ii/C", some 32⟩, rules := [{ kind := .duty, who := "area subject to early action compact", what := "implement expeditiously local control measures incorporated in SIP", when := "not later than December 31, 2005", quote := "implement expeditiously, but not later than" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s81.300», "ii/D", some 33⟩, rules := [{ kind := .duty, who := "State", what := "submit progress report since December 31, 2005 to Administrator", when := "not later than June 30, 2006", quote := "State shall submit to the Administrator" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+      { loc := ⟨UsLaw.Cfr.T40.«s429.164», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "not discharge process wastewater pollutants into navigable waters", quote := "" }] }],
+    worded := [none] }
 
-noncomputable def c_s81_301 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.301»,
+noncomputable def c_s429_165 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.165»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.301», "", none⟩, rules := [{ kind := .effect, who := "Alabama areas", what := "designated attainment, nonattainment, or unclassifiable under Clean Air Act NAAQS", quote := "Alabama—TSP Designated area Does not meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.165», "", none⟩, rules := [{ kind := .duty, who := "existing source introducing wastewater into POTW", what := "comply with 40 CFR part 403", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_302 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.302»,
+noncomputable def c_s429_166 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.166»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.302», "", none⟩, rules := [{ kind := .effect, who := "EPA", what := "designated Alaska air quality control regions attain national ambient air standards", quote := "Alaska—TSP Designated area Does not meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.166», "", none⟩, rules := [{ kind := .duty, who := "new source introducing wastewater into POTW", what := "comply with 40 CFR part 403", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_303 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.303»,
+noncomputable def c_s429_170 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.170»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.303», "", none⟩, rules := [{ kind := .effect, who := "Arizona areas", what := "designated for air quality standards under Clean Air Act", scope := "Arizona", quote := "Arizona—TSP Designated area" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.170», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "applies to furniture manufacture with wash booths or laundry", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_304 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.304»,
+noncomputable def c_s429_171 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.171»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.304», "", none⟩, rules := [{ kind := .effect, who := "Arkansas areas", what := "designated for air quality standards under Clean Air Act", quote := "Designated area Does not meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.171», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart", what := "keep settleable solids <= 0.2 ml/l and pH 6.0-9.0", exc := ["provided in 40 CFR 125.30-125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_305 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.305»,
+noncomputable def c_s429_173 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.173»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.305», "", none⟩, rules := [{ kind := .effect, who := "California areas", what := "attainment and nonattainment designations established across various NAAQS air pollutants", scope := "California", quote := "California—TSP Designated area Does not" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.173», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to subpart", what := "not discharge process wastewater pollutants", exc := ["provided in 40 CFR 125.30-125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_306 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.306»,
+noncomputable def c_s429_174 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.174»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.306», "", none⟩, rules := [{ kind := .effect, who := "Colorado", what := "designated area attainment status for national ambient air quality standards in Colorado", quote := "Colorado—1971 Sulfur Dioxide NAAQS" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.174», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "not discharge process wastewater pollutants", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_307 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.307»,
+noncomputable def c_s429_175 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.175»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.307», "", none⟩, rules := [{ kind := .effect, who := "State of Connecticut", what := "designated air quality attainment status per pollutant and air quality control region", scope := "Connecticut", quote := "Connecticut—TSP Designated area Does not meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.175», "", none⟩, rules := [{ kind := .duty, who := "existing source introducing wastewater into POTW", what := "comply with 40 CFR part 403", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_308 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.308»,
+noncomputable def c_s429_176 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.176»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.308», "", none⟩, rules := [{ kind := .effect, who := "State of Delaware", what := "designated air quality attainment status per pollutant and air quality control region", scope := "Delaware", quote := "Delaware—TSP Designated area Does not meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.176», "", none⟩, rules := [{ kind := .duty, who := "new source introducing wastewater into POTW", what := "comply with 40 CFR part 403", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s81_309 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.309»,
+noncomputable def c_s429_20 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.309», "", none⟩, rules := [{ kind := .effect, who := "District of Columbia", what := "designated air quality attainment status per pollutant and air quality control region", scope := "District of Columbia", quote := "District of Columbia—TSP Designated area Does" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.20», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to specified discharges from barking of logs", quote := "This subpart applies to discharges" }] }],
     worded := [none] }
 
-noncomputable def c_s81_310 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.310»,
+noncomputable def c_s429_21 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.21»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.310», "", none⟩, rules := [{ kind := .effect, who := "Florida air quality regions", what := "designated for NAAQS attainment status per tables", quote := "Florida—TSP Designated area—does not meet" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s429.21», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.21», "a", some 0⟩, rules := [{ kind := .prohibition, who := "existing mechanical barking installations", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.21», "b", some 1⟩, rules := [{ kind := .duty, who := "existing hydraulic barking installations", what := "achieve specified BPT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "The following limitations constitute the maximum" }] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s81_311 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.311»,
+noncomputable def c_s429_24 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.24»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.311», "", none⟩, rules := [{ kind := .effect, who := "Georgia", what := "air quality designations are established for Georgia as tabulated", quote := "Designated area Does not meet" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s429.24», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.24», "a", some 0⟩, rules := [{ kind := .prohibition, who := "new mechanical barking installations", what := "discharge no process wastewater pollutants into navigable waters", quote := "There shall be no discharge of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.24», "b", some 1⟩, rules := [{ kind := .duty, who := "new hydraulic barking installations", what := "achieve specified NSPS effluent limitations", quote := "The following limitations constitute the maximum" }] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s81_312 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.312»,
+noncomputable def c_s429_25 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.25»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.312», "", none⟩, rules := [{ kind := .effect, who := "EPA", what := "designated Hawaii areas for air quality standards under Clean Air Act", scope := "Hawaii", quote := "Hawaii—TSP Designated area Does not meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.25», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_313 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.313»,
+noncomputable def c_s429_26 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.26»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.313», "", none⟩, rules := [{ kind := .effect, who := "EPA", what := "designated Idaho areas under NAAQS standards for air quality", quote := "Idaho—1971 Sulfur Dioxide NAAQS[Primary and" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.26», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_314 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.314»,
+noncomputable def c_s429_30 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.30»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.314», "", none⟩, rules := [{ kind := .effect, who := "Illinois areas", what := "designated and classified under Clean Air Act for national ambient air quality standards", scope := "Illinois", quote := "Illinois—TSP Designated area Does not meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.30», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to specified veneer manufacturing discharges", quote := "This subpart applies to discharges" }] }],
     worded := [none] }
 
-noncomputable def c_s81_315 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.315»,
+noncomputable def c_s429_31 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.31»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.315», "", none⟩, rules := [{ kind := .effect, who := "Indiana areas", what := "attainment status designated for national ambient air quality standards", quote := "Indiana—1971 Sulfur Dioxide NAAQS[Primary and Secondary]" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s429.31», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.31», "a", some 0⟩, rules := [{ kind := .prohibition, who := "existing veneer manufacturing installations", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32", "referred to in paragraphs (b) and (c)"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩, ⟨UsLaw.Cfr.T40.«s429.31», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s429.31», "c", some 2⟩], quote := "There shall be no discharge of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.31», "b", some 1⟩, rules := [{ kind := .duty, who := "existing softwood direct steaming veneer processes", what := "achieve specified BPT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "The following limitations constitute the maximum permissible discharge for softwood" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.31», "c", some 2⟩, rules := [{ kind := .duty, who := "existing hardwood direct steaming veneer processes", what := "achieve specified BPT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "The following limitations constitute the maximum permissible discharge for hardwood" }] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s81_316 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.316»,
+noncomputable def c_s429_33 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.33»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.316», "", none⟩, rules := [{ kind := .effect, who := "Iowa air quality control regions", what := "designated area attainment status specified for Iowa air quality control regions", scope := "Iowa", quote := "Iowa—TSP Designated area Does not meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.33», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_317 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.317»,
+noncomputable def c_s429_34 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.34»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.317», "", none⟩, rules := [{ kind := .effect, who := "Kansas designated areas", what := "designated per tables for NAAQS pollutants", quote := "Kansas—TSP Designated area (county)" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.34», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_318 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.318»,
+noncomputable def c_s429_35 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.35»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.318», "", none⟩, rules := [{ kind := .effect, who := "Kentucky air quality areas", what := "designated for NAAQS standards", quote := "Kentucky—TSP Designated area" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.35», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_319 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.319»,
+noncomputable def c_s429_36 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.36»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.319», "", none⟩, rules := [{ kind := .effect, who := "Louisiana air quality areas", what := "designated for NAAQS attainment status", scope := "Louisiana", quote := "Louisiana—1971 Sulfur Dioxide NAAQS" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.36», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_320 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.320»,
+noncomputable def c_s429_40 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.40»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.320», "", none⟩, rules := [{ kind := .effect, who := "Maine air quality control regions", what := "designated under national ambient air quality standards", scope := "Maine", quote := "Maine—TSP Designated areas Does not meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.40», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to specified plywood producing plant discharges", quote := "This subpart applies to discharges" }] }],
     worded := [none] }
 
-noncomputable def c_s81_321 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.321»,
+noncomputable def c_s429_41 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.41»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.321», "", none⟩, rules := [{ kind := .effect, who := "Maryland air quality control areas", what := "designations and classifications apply for national ambient air standards", scope := "Maryland", quote := "Maryland—TSP Designated area Does not meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.41», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_322 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.322»,
+noncomputable def c_s429_43 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.43»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.322», "", none⟩, rules := [{ kind := .effect, who := "Massachusetts air quality areas", what := "designated attainment, nonattainment, or unclassifiable per tables", scope := "Massachusetts", quote := "Massachusetts—TSP Designated area" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.43», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_323 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.323»,
+noncomputable def c_s429_44 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.44»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.323», "", none⟩, rules := [{ kind := .effect, who := "EPA", what := "designate Michigan areas for National Ambient Air Quality Standards", quote := "Michigan—1971 Sulfur Dioxide NAAQS[Primary and Secondary]" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.44», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_324 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.324»,
+noncomputable def c_s429_45 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.45»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.324», "", none⟩, rules := [{ kind := .effect, who := "Minnesota air quality regions", what := "designated under national ambient air standards", scope := "Minnesota", quote := "Minnesota—1971 Sulfur Dioxide NAAQS" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.45», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_325 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.325»,
+noncomputable def c_s429_46 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.46»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.325», "", none⟩, rules := [{ kind := .effect, who := "Mississippi air quality designations", what := "designations and classifications for national ambient air quality standards in Mississippi", scope := "Mississippi", quote := "Mississippi—TSP Designated area" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.46», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_326 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.326»,
+noncomputable def c_s429_50 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.50»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.326», "", none⟩, rules := [{ kind := .effect, who := "EPA", what := "designated Missouri air quality control areas", scope := "Missouri", quote := "Missouri—TSP Designated area Does not meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.50», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to dry process hardboard manufacturing discharges", quote := "This subpart applies to discharges" }] }],
     worded := [none] }
 
-noncomputable def c_s81_327 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.327»,
+noncomputable def c_s429_51 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.51»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.327», "", none⟩, rules := [{ kind := .effect, who := "Montana areas", what := "designated and classified under national ambient air quality standards", scope := "Montana", quote := "Montana—1971 Sulfur Dioxide NAAQS[Primary and Secondary]" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.51», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_328 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.328»,
+noncomputable def c_s429_53 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.53»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.328», "", none⟩, rules := [{ kind := .effect, who := "Nebraska air quality areas", what := "attainment and unclassifiable designations established under Clean Air Act", scope := "Nebraska", refs := [⟨UsLaw.Usc.T42.«s7407», "d", some 5⟩], quote := "Nebraska—TSP Designated area Does not meet primary standards" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.53», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_329 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.329»,
+noncomputable def c_s429_54 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.54»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.329», "", none⟩, rules := [{ kind := .effect, who := "EPA", what := "designated Nevada areas classified under NAAQS attainment statuses", quote := "Nevada—1971 Sulfur Dioxide NAAQS[Primary and Secondary]" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.54», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_330 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.330»,
+noncomputable def c_s429_55 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.55»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.330», "", none⟩, rules := [{ kind := .effect, who := "EPA", what := "designated air quality areas in New Hampshire", quote := "New Hampshire—TSP Designated area Does" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.55», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_331 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.331»,
+noncomputable def c_s429_56 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.56»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.331», "", none⟩, rules := [{ kind := .effect, who := "New Jersey air quality regions", what := "attain national primary and secondary ambient air quality standards", quote := "Better than national standards" },
-        { kind := .effect, who := "New Jersey", what := "designated attainment or unclassifiable for 2010 sulfur dioxide NAAQS", when := "April 9, 2018", scope := "Entire State", quote := "Entire State Attainment/Unclassifiable" },
-        { kind := .effect, who := "1-hour ozone standard", what := "revoked for all areas in New Jersey", when := "June 15, 2005", scope := "all areas in New Jersey", quote := "1-hour ozone standard is revoked effective June 15, 2005" },
-        { kind := .effect, who := "State of New Jersey", what := "designated unclassifiable or attainment for 2010 NO2 standard", scope := "State of New Jersey", quote := "State of New Jersey Unclassifiable/Attainment" },
-        { kind := .effect, who := "New York-Northern New Jersey-Long Island area", what := "classified serious nonattainment for 2015 8-hour ozone NAAQS", when := "July 25, 2024", quote := "Nonattainment 7/25/2024 Serious" },
-        { kind := .effect, who := "Philadelphia-Atlantic City area", what := "classified serious nonattainment for 2015 8-hour ozone NAAQS", when := "July 30, 2024", quote := "Philadelphia-Atlantic City, PA-NJ Nonattainment 7/30/2024 Serious" },
-        { kind := .effect, who := "State of New Jersey", what := "designated unclassifiable or attainment for 2008 lead NAAQS", when := "December 31, 2011", scope := "Whole State", quote := "Whole State Unclassifiable/Attainment" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.56», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_332 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.332»,
+noncomputable def c_s429_60 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.60»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.332», "", none⟩, rules := [{ kind := .effect, who := "New Mexico areas", what := "Air quality designations and classifications for New Mexico are established", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.60», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to wet process hardboard manufacturing discharges", quote := "This subpart applies to discharges" }] }],
     worded := [none] }
 
-noncomputable def c_s81_333 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.333»,
+noncomputable def c_s429_61 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.61»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.333», "", none⟩, rules := [{ kind := .effect, who := "New York air quality control regions and areas", what := "designated under national ambient air quality standards as specified in tables", scope := "New York", quote := "Designated area Does not meet primary standards" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s429.61», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.61», "a", some 0⟩, rules := [{ kind := .duty, who := "smooth-one-side hardboard plants", what := "achieve specified BPT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "The following limitations apply to plants" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s429.61», "b", some 1⟩, rules := [{ kind := .duty, who := "smooth-two-sides hardboard plants", what := "achieve specified BPT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "The following limitations apply to plants" }] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s81_334 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.334»,
+noncomputable def c_s429_64 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.64»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.334», "", none⟩, rules := [{ kind := .effect, who := "North Carolina areas", what := "air quality designations and classifications are established for specified pollutants", scope := "North Carolina", quote := "North Carolina—TSP Designated area" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.64», "", none⟩, rules := [{ kind := .definition, who := "new source", what := "source constructed at site with no other part-covered source", scope := "this section", quote := "“new source” means a source which is" },
+        { kind := .prohibition, who := "new source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_335 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.335»,
+noncomputable def c_s429_65 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.65»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.335», "", none⟩, rules := [{ kind := .effect, who := "North Dakota air quality control regions", what := "designated with attainment status for specified pollutants and NAAQS", scope := "North Dakota", quote := "North Dakota—1971 Sulfur Dioxide NAAQS[Primary and Secondary]" },
-        { kind := .effect, who := "1-hour ozone standard", what := "revoked effective June 15, 2005 for all areas in North Dakota", when := "effective June 15, 2005", scope := "North Dakota", quote := "1-hour ozone standard is revoked effective June 15, 2005" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.65», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_336 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.336»,
+noncomputable def c_s429_66 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.66»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.336», "", none⟩, rules := [{ kind := .effect, who := "Ohio designated areas", what := "designated per Clean Air Act national ambient air quality standards", scope := "Ohio", quote := "Ohio—1971 Sulfur Dioxide NAAQS[Primary and Secondary]" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.66», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], quote := "must comply with 40 CFR part" }] }],
     worded := [none] }
 
-noncomputable def c_s81_337 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.337»,
+noncomputable def c_s429_70 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.70»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.337», "", none⟩, rules := [{ kind := .effect, who := "Oklahoma air quality control regions", what := "are designated under Clean Air Act national ambient air quality standards", quote := "Designated area Does not meet primary" },
-        { kind := .effect, who := "1-hour ozone standard", what := "is revoked for all areas in Oklahoma", when := "effective June 15, 2005", quote := "1-hour ozone standard is revoked effective June 15, 2005" },
-        { kind := .effect, who := "2008 Lead NAAQS designation", what := "for Whole State is Unclassifiable/Attainment", when := "December 31, 2011", scope := "Whole State", quote := "Whole State Unclassifiable/Attainment." }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.70», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to specified wood preserving processes discharges", quote := "This subpart applies to discharges" }] }],
     worded := [none] }
 
-noncomputable def c_s81_338 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.338»,
+noncomputable def c_s429_71 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.71»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.338», "", none⟩, rules := [{ kind := .effect, who := "Oregon", what := "air quality designations and classifications established", quote := "Oregon—1971 Sulfur Dioxide NAAQS" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.71», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_339 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.339»,
+noncomputable def c_s429_73 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.73»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.339», "", none⟩, rules := [{ kind := .effect, who := "air quality designations in Pennsylvania", what := "attain national ambient air quality standards", scope := "Pennsylvania", quote := "Pennsylvania—TSP Designated area Does not meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.73», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_340 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.340»,
+noncomputable def c_s429_74 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.74»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.340», "", none⟩, rules := [{ kind := .effect, who := "EPA", what := "establish air quality attainment designations and classifications for Rhode Island", scope := "Rhode Island", quote := "Rhode Island—TSP Designated area Does not meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.74», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_341 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.341»,
+noncomputable def c_s429_75 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.75»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.341», "", none⟩, rules := [{ kind := .effect, who := "South Carolina areas", what := "designated for air quality standards under Clean Air Act", scope := "South Carolina", refs := [⟨UsLaw.Usc.T42.«s7407», "d", some 5⟩], quote := "South Carolina—TSP Designated area" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.75», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "must comply with 40 CFR part" },
+        { kind := .prohibition, who := "existing source subject to this subpart", what := "introduce no process wastewater pollutants into POTWs", cond := ["introduces process wastewater pollutants into POTW"], exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "There shall be no introduction of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_342 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.342»,
+noncomputable def c_s429_76 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.76»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.342», "", none⟩, rules := [{ kind := .effect, who := "South Dakota air quality designations", what := "establish designations and classifications for South Dakota areas under NAAQS", quote := "South Dakota—1971 Sulfur Dioxide NAAQS" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.76», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "must comply with 40 CFR part" },
+        { kind := .prohibition, who := "new source subject to this subpart", what := "introduce no process wastewater pollutants into POTWs", cond := ["introduces process wastewater pollutants into POTW"], exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "There shall be no introduction of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_343 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.343»,
+noncomputable def c_s429_80 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.80»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.343», "", none⟩, rules := [{ kind := .effect, who := "Tennessee areas", what := "classified as specified for various National Ambient Air Quality Standards", scope := "Tennessee", quote := "Tennessee—TSP Designated area" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.80», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to specified wood preserving-steam discharges", quote := "This subpart applies to discharges" }] }],
     worded := [none] }
 
-noncomputable def c_s81_344 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.344»,
+noncomputable def c_s429_81 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.81»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.344», "", none⟩, rules := [{ kind := .effect, who := "Texas air quality areas", what := "Texas air quality designations and classifications apply for National Ambient Air Quality Standards", quote := "Designated area Does not meet primary standards" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.81», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to this subpart", what := "achieve specified BPT effluent limitations", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "must achieve the following effluent limitations" }] }],
     worded := [none] }
 
-noncomputable def c_s81_345 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.345»,
+noncomputable def c_s429_84 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.84»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.345», "", none⟩, rules := [{ kind := .effect, who := "Salt Lake County and Tooele County portions", what := "designated as not meeting national primary and secondary SO2 standards", scope := "Salt Lake and Tooele portions", quote := "Does not meet primary standards" },
-        { kind := .effect, who := "EPA", what := "replaces State designation for specified 1971 SO2 areas", quote := "EPA designation replaces State designation." },
-        { kind := .effect, who := "Utah areas", what := "designated under 2010 SO2 NAAQS as attainment or unclassifiable", scope := "Utah", quote := "Statewide: Beaver County Attainment/Unclassifiable." },
-        { kind := .exemption, who := "Navajo Nation lands", what := "excluded from Utah designation and separately designated under 81.303", refs := [⟨UsLaw.Cfr.T40.«s81.303», "", none⟩], quote := "separately designated under Section 81.303." },
-        { kind := .effect, who := "Utah areas", what := "designated and classified for carbon monoxide NAAQS", scope := "Utah", quote := "Utah—Carbon Monoxide Designated Area" },
-        { kind := .effect, who := "1-hour ozone standard", what := "revoked effective June 15, 2005 for all Utah areas", when := "June 15, 2005", scope := "Utah", quote := "revoked effective June 15, 2005" },
-        { kind := .effect, who := "Salt Lake City area", what := "deemed maintenance area for 1-hour ozone NAAQS under subpart X", scope := "Salt Lake City area", quote := "maintenance area for the 1-hour NAAQS" },
-        { kind := .effect, who := "Utah areas", what := "designated and classified for PM-10 NAAQS", scope := "Utah", quote := "Utah—PM-10 Designated Area" },
-        { kind := .effect, who := "Utah areas", what := "designated and classified for 1997 annual PM2.5 NAAQS", scope := "Utah", quote := "Utah—1997 Annual PM2.5 NAAQS" },
-        { kind := .effect, who := "Utah areas", what := "designated and classified for 2012 annual PM2.5 NAAQS", scope := "Utah", quote := "Utah—2012 Annual PM2.5 NAAQS" },
-        { kind := .effect, who := "Utah areas", what := "designated and classified for 1997 24-hour PM2.5 NAAQS", scope := "Utah", quote := "Utah—1997 24-Hour PM2.5 NAAQS" },
-        { kind := .effect, who := "Utah areas", what := "designated and classified for 2006 24-hour PM2.5 NAAQS", scope := "Utah", quote := "Utah—2006 24-Hour PM2.5 NAAQS" },
-        { kind := .effect, who := "Utah", what := "designated as cannot be classified or better than national standards", scope := "Utah", quote := "Utah—NO2 (1971 Annual Standard)" },
-        { kind := .effect, who := "Utah areas", what := "designated for 2010 1-hour NO2 NAAQS", scope := "Utah", quote := "Utah—NO2 (2010 1-Hour Standard)" },
-        { kind := .effect, who := "Utah areas", what := "designated and classified for 1997 8-hour ozone NAAQS", scope := "Utah", quote := "Utah—1997 8-Hour Ozone NAAQS" },
-        { kind := .effect, who := "Utah areas", what := "designated and classified for 2008 8-hour ozone NAAQS", scope := "Utah", quote := "Utah—2008 8-Hour Ozone NAAQS" },
-        { kind := .effect, who := "Utah areas", what := "designated and classified for 2015 8-hour ozone NAAQS", scope := "Utah", quote := "Utah—2015 8-Hour Ozone NAAQS" },
-        { kind := .effect, who := "Ute Tribe and State of Utah", what := "have air quality planning jurisdiction in respective Uinta Basin lands", scope := "Uinta Basin", quote := "air quality planning jurisdiction in the areas" },
-        { kind := .effect, who := "Whole State", what := "designated unclassifiable/attainment for 2008 Lead NAAQS", scope := "Utah", quote := "Utah—2008 Lead NAAQS Designated area" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.84», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_346 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.346»,
+noncomputable def c_s429_85 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.85»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.346», "", none⟩, rules := [{ kind := .effect, who := "Vermont areas", what := "designate attainment status for national ambient air quality standards", quote := "Vermont—TSP Designated area Does not meet primary" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.85», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "must comply with 40 CFR part" },
+        { kind := .duty, who := "existing source subject to this subpart", what := "meet specified pretreatment standards for existing sources", cond := ["introduces process wastewater pollutants into POTW"], exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "meet the following pretreatment standards for" }] }],
     worded := [none] }
 
-noncomputable def c_s81_347 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.347»,
+noncomputable def c_s429_86 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.86»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.347», "", none⟩, rules := [{ kind := .effect, who := "Virginia areas", what := "air quality designations specified for Virginia pollutants", quote := "Virginia—TSP Designated area Does not meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.86», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "must comply with 40 CFR part" },
+        { kind := .prohibition, who := "new source subject to this subpart", what := "introduce no process wastewater pollutants into POTWs", cond := ["introduces process wastewater pollutants into POTW"], exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "There shall be no introduction of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_348 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.348»,
+noncomputable def c_s429_90 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.90»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.348», "", none⟩, rules := [{ kind := .effect, who := "Washington air quality control regions", what := "air quality designations and classifications for national ambient air quality standards", scope := "Washington", quote := "Washington—TSP Designated area Does not meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.90», "", none⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to wood preserving Boulton process discharges", quote := "This subpart applies to discharges" }] }],
     worded := [none] }
 
-noncomputable def c_s81_349 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.349»,
+noncomputable def c_s429_91 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.91»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.349», "", none⟩, rules := [{ kind := .effect, who := "EPA", what := "specify West Virginia air quality designations and classifications", scope := "West Virginia", quote := "West Virginia—TSP Designated area" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.91», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_350 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.350»,
+noncomputable def c_s429_93 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.93»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.350», "", none⟩, rules := [{ kind := .effect, who := "EPA", what := "designated Wisconsin air quality control regions under national ambient air standards", quote := "Wisconsin—1971 Sulfur Dioxide NAAQS(Primary" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.93», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_351 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.351»,
+noncomputable def c_s429_94 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.94»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.351», "", none⟩, rules := [{ kind := .effect, who := "Wyoming air quality areas", what := "designated and classified for national ambient air quality standards", quote := "Wyoming—1971 Sulfur Dioxide NAAQS" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.94», "", none⟩, rules := [{ kind := .prohibition, who := "new source subject to this subpart", what := "discharge no process wastewater pollutants into navigable waters", quote := "There shall be no discharge of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_352 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.352»,
+noncomputable def c_s429_95 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.95»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.352», "", none⟩, rules := [{ kind := .effect, who := "American Samoa", what := "designated attainment, unclassifiable, or better for national air quality standards", quote := "Better than national standards Whole State" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.95», "", none⟩, rules := [{ kind := .duty, who := "existing source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "must comply with 40 CFR part" },
+        { kind := .duty, who := "existing source subject to this subpart", what := "meet specified pretreatment standards for existing sources", cond := ["introduces process wastewater pollutants into POTW"], exc := ["provided in 40 CFR 403.7 and 403.13"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s403.13», "", none⟩], quote := "meet the following pretreatment standards for" }] }],
     worded := [none] }
 
-noncomputable def c_s81_353 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.353»,
+noncomputable def c_s429_96 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s429.96»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.353», "", none⟩, rules := [{ kind := .effect, who := "Guam", what := "designated attainment, unclassifiable, or nonattainment for national air quality standards", quote := "Better than national standards Whole State" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s429.96», "", none⟩, rules := [{ kind := .duty, who := "new source subject to this subpart", what := "comply with 40 CFR part 403", cond := ["introduces process wastewater pollutants into POTW"], exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "must comply with 40 CFR part" },
+        { kind := .prohibition, who := "new source subject to this subpart", what := "introduce no process wastewater pollutants into POTWs", cond := ["introduces process wastewater pollutants into POTW"], exc := ["provided in 40 CFR 403.7"], refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩], quote := "There shall be no introduction of" }] }],
     worded := [none] }
 
-noncomputable def c_s81_354 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.354»,
+noncomputable def c_s430_00 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s430.00»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.354», "", none⟩, rules := [{ kind := .effect, who := "Northern Mariana Islands", what := "designated attainment, unclassifiable, or better for national air quality standards", quote := "Better than national standards Whole State" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s430.00», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "applies to pulp, paper, or paperboard mills discharging wastewater", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.00», "b", some 1⟩, rules := [{ kind := .other, who := "this part", what := "sets forth subcategorization scheme with 1997 former subparts references", quote := "" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s81_355 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.355»,
+noncomputable def c_s430_01 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s430.01»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.355», "", none⟩, rules := [{ kind := .effect, who := "EPA", what := "specifies air quality designations and classifications for Puerto Rico", scope := "Puerto Rico", quote := "Puerto Rico—1971 Sulfur Dioxide NAAQS" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "a", some 0⟩, rules := [{ kind := .definition, who := "adsorbable organic halides (AOX)", what := "bulk parameter measuring chlorinated organic matter analyzed via Method 1650", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "b", some 1⟩, rules := [{ kind := .definition, who := "annual average", what := "mean concentration or loading over 365 days or approved period", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "c", some 2⟩, rules := [{ kind := .definition, who := "bleach plant", what := "process equipment used for bleaching stages or designated pulping", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "d", some 3⟩, rules := [{ kind := .definition, who := "bleach plant effluent", what := "total process wastewater discharge from bleach lines operated at mill", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "e", some 4⟩, rules := [{ kind := .definition, who := "chemical oxygen demand (COD)", what := "bulk parameter measuring oxygen-consuming capacity of water or wastewater", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "f", some 5⟩, rules := [{ kind := .definition, who := "elemental chlorine-free (ECF)", what := "bleaching process using exclusively chlorine dioxide as chlorine-containing agent", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "g", some 6⟩, rules := [{ kind := .definition, who := "end of the pipe", what := "point where mill effluent discharges to waters or POTW", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "h", some 7⟩, rules := [{ kind := .definition, who := "fiber line", what := "series of operations converting fibrous raw material into pulp", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "i", some 8⟩, rules := [{ kind := .definition, who := "minimum level (ML)", what := "level analytical system gives recognizable signals and acceptable calibration", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "j/1", some 10⟩, rules := [{ kind := .definition, who := "new source", what := "subpart B or E source meeting 40 CFR 122.2 criteria", refs := [⟨UsLaw.Cfr.T40.«s122.2», "", none⟩, ⟨UsLaw.Cfr.T40.«s122.29», "b/1", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "j/1/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "j/1/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "j/1/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "j/2", some 14⟩, rules := [{ kind := .other, who := "mills subject to subpart B or E", what := "listed changes alone do not cause source to become new", refs := [⟨UsLaw.Cfr.T40.«s430.24», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "j/2/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "j/2/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "j/2/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "j/2/iv", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "j/2/v", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "k/1", some 21⟩, rules := [{ kind := .definition, who := "non-continuous discharger", what := "mill prohibited from discharging for >= 24-hour non-upset periods", exc := ["paragraph (k)(2) applies"], refs := [⟨UsLaw.Cfr.T40.«s430.01», "k/2", some 22⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "k/2", some 22⟩, rules := [{ kind := .definition, who := "non-continuous discharger", what := "subpart B or E mill prohibited or restricted on variable rate", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "l", some 23⟩, rules := [{ kind := .definition, who := "POTW", what := "publicly owned treatment works defined at 40 CFR 403.3(o)", refs := [⟨UsLaw.Cfr.T40.«s403.3», "o", some 28⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "m", some 24⟩, rules := [{ kind := .definition, who := "process wastewater", what := "manufacturing contact water excluding groundwater remediation for subparts B and E", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "n/1", some 26⟩, rules := [{ kind := .definition, who := "production", what := "annual off-the-machine production divided by annual operating days", exc := ["AOX and chloroform limitations"], refs := [⟨UsLaw.Cfr.T40.«s430.01», "n/2", some 27⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "n/2", some 27⟩, rules := [{ kind := .definition, who := "production", what := "annual unbleached pulp entering first bleach stage per operating day", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "o", some 28⟩, rules := [{ kind := .definition, who := "TCDD", what := "2,3,7,8-tetrachlorodibenzo-p-dioxin", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "p", some 29⟩, rules := [{ kind := .definition, who := "TCDF", what := "2,3,7,8-tetrachlorodibenzofuran", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "q", some 30⟩, rules := [{ kind := .definition, who := "totally chlorine-free (TCF) bleaching", what := "pulp bleaching operations performed without chlorine-containing compounds", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "r", some 31⟩, rules := [{ kind := .definition, who := "wet barking", what := "hydraulic and wet drum barking using substantial water", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "s", some 32⟩, rules := [{ kind := .definition, who := "TCDD", what := "2,3,7,8-tetrachlorodibenzo-p-dioxin analyzed by Method 1613B", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "t", some 33⟩, rules := [{ kind := .definition, who := "TCDF", what := "2,3,7,8-tetrachlorodibenzofuran analyzed by Method 1613B", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "u", some 34⟩, rules := [{ kind := .procedure, who := "regulated entities", what := "analyze chloroform using methods listed in 40 CFR 136.3 Table IC", refs := [⟨UsLaw.Cfr.T40.«s136.3», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "v", some 35⟩, rules := [{ kind := .procedure, who := "regulated entities", what := "analyze specified chlorinated phenolic compounds using Method 1653", refs := [⟨UsLaw.Cfr.T40.«s430.01», "v/1", some 36⟩, ⟨UsLaw.Cfr.T40.«s430.01», "v/2", some 37⟩, ⟨UsLaw.Cfr.T40.«s430.01», "v/3", some 38⟩, ⟨UsLaw.Cfr.T40.«s430.01», "v/4", some 39⟩, ⟨UsLaw.Cfr.T40.«s430.01», "v/5", some 40⟩, ⟨UsLaw.Cfr.T40.«s430.01», "v/6", some 41⟩, ⟨UsLaw.Cfr.T40.«s430.01», "v/7", some 42⟩, ⟨UsLaw.Cfr.T40.«s430.01», "v/8", some 43⟩, ⟨UsLaw.Cfr.T40.«s430.01», "v/9", some 44⟩, ⟨UsLaw.Cfr.T40.«s430.01», "v/10", some 45⟩, ⟨UsLaw.Cfr.T40.«s430.01», "v/11", some 46⟩, ⟨UsLaw.Cfr.T40.«s430.01», "v/12", some 47⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "v/1", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "v/2", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "v/3", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "v/4", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "v/5", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "v/6", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "v/7", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "v/8", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "v/9", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "v/10", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "v/11", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.01», "v/12", some 47⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47] }
 
-noncomputable def c_s81_356 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.356»,
+noncomputable def c_s430_02 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s430.02»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.356», "", none⟩, rules := [{ kind := .effect, who := "Virgin Islands", what := "designated air quality attainment and classification status", quote := "Virgin Islands—1971 Sulfur Dioxide NAAQS" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "", none⟩, rules := [{ kind := .duty, who := "permit writer or pretreatment control authority", what := "determine appropriate monitoring frequency under 122.44(i) or part 403", cond := ["no frequency specified or duration expired"], refs := [⟨UsLaw.Cfr.T40.«s122.44», "i/1/i", some 49⟩, ⟨UsLaw.Cfr.T40.«s430.02», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s430.02», "c", some 5⟩, ⟨UsLaw.Cfr.T40.«s430.02», "d", some 6⟩, ⟨UsLaw.Cfr.T40.«s430.02», "e", some 7⟩], quote := "shall determine the appropriate monitoring frequency" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "a", some 0⟩, rules := [{ kind := .effect, who := "discharges subject to subpart B or E", what := "subject to specified minimum monitoring frequencies", quote := "following monitoring frequencies apply to discharges" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "b/1", some 2⟩, rules := [{ kind := .effect, who := "direct dischargers", what := "monitoring frequencies apply for 5 years from inclusion", refs := [⟨UsLaw.Cfr.T40.«s430.02», "a", some 0⟩], quote := "duration of 5 years commencing on the date" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "b/2", some 3⟩, rules := [{ kind := .effect, who := "existing indirect dischargers", what := "monitoring frequencies apply until April 17, 2006", refs := [⟨UsLaw.Cfr.T40.«s430.02», "a", some 0⟩], quote := "For existing indirect dischargers, until April 17, 2006" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "b/3", some 4⟩, rules := [{ kind := .effect, who := "new indirect dischargers", what := "monitoring frequencies apply for 5 years from operation", refs := [⟨UsLaw.Cfr.T40.«s430.02», "a", some 0⟩], quote := "duration of 5 years commencing on the date" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "c", some 5⟩, rules := [{ kind := .effect, who := "mills enrolled in Voluntary Advanced Technology Incentives Program", what := "subject to specified reduced monitoring frequencies for 5 years", refs := [⟨UsLaw.Cfr.T40.«s430.24», "b/3", some 8⟩, ⟨UsLaw.Cfr.T40.«s430.25», "c/1", some 5⟩], quote := "following monitoring frequencies apply to mills enrolled" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "d", some 6⟩, rules := [{ kind := .effect, who := "direct dischargers enrolled in Voluntary Advanced Technology Incentives Program", what := "subject to specified AOX monitoring frequencies for year one", refs := [⟨UsLaw.Cfr.T40.«s430.24», "b/4/i", some 12⟩, ⟨UsLaw.Cfr.T40.«s430.25», "c/2", some 6⟩], quote := "following monitoring frequencies apply to direct dischargers" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "e", some 7⟩, rules := [{ kind := .effect, who := "mills enrolled in Voluntary Advanced Technology Incentives Program", what := "subject to specified AOX monitoring frequencies for years 2-5", refs := [⟨UsLaw.Cfr.T40.«s430.24», "b/4/i", some 12⟩, ⟨UsLaw.Cfr.T40.«s430.25», "c/2", some 6⟩], quote := "following monitoring frequencies apply to mills enrolled" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f", some 8⟩, rules := [{ kind := .exemption, who := "discharger meeting requirements of this section", what := "exempt from minimum monitoring requirements for chloroform", scope := "subpart B fiber line", refs := [⟨UsLaw.Cfr.T40.«s430.02», "f/2/i", some 11⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/2/ii", some 12⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/2/iii", some 17⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/2/iv", some 18⟩], quote := "not subject to the minimum monitoring requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/2/i", some 11⟩, rules := [{ kind := .procedure, who := "discharger", what := "demonstrate compliance based on 104 measurements over two years", refs := [⟨UsLaw.Cfr.T40.«s430.02», "a", some 0⟩], quote := "Demonstrate, based on 104 measurements taken" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/2/ii", some 12⟩, rules := [{ kind := .procedure, who := "discharger", what := "certify maintenance of records of maximum process condition values", refs := [⟨UsLaw.Cfr.T40.«s430.02», "f/2/i", some 11⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/2/ii/A", some 13⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/2/ii/B", some 14⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/2/ii/C", some 15⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/2/ii/D", some 16⟩], quote := "Certify that you will maintain a record" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/2/ii/A", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/2/ii/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/2/ii/C", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/2/ii/D", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/2/iii", some 17⟩, rules := [{ kind := .procedure, who := "discharger", what := "identify chlorine-containing compound used during sample collection", refs := [⟨UsLaw.Cfr.T40.«s430.02», "f/2/i", some 11⟩], quote := "Identify the chlorine-containing compound used for bleaching" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/2/iv", some 18⟩, rules := [{ kind := .procedure, who := "discharger", what := "certify fiber line uses neither elemental chlorine nor hypochlorite", quote := "Certify that the fiber line does not use" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/3/i", some 20⟩, rules := [{ kind := .procedure, who := "discharger", what := "demonstrate compliance based on monitoring directed by authority", cond := ["process and operating conditions exceed maximum value"], refs := [⟨UsLaw.Cfr.T40.«s430.02», "a", some 0⟩], quote := "Demonstrate, based on monitoring conducted at a frequency" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/3/ii", some 21⟩, rules := [{ kind := .procedure, who := "discharger", what := "certify maintenance of records of maximum process condition values", cond := ["process and operating conditions exceed maximum value"], refs := [⟨UsLaw.Cfr.T40.«s430.02», "f/3/ii/A", some 22⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/3/ii/B", some 23⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/3/ii/C", some 24⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/3/ii/D", some 25⟩], quote := "Certify that you will maintain a record" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/3/ii/A", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/3/ii/B", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/3/ii/C", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/3/ii/D", some 25⟩, rules := [{ kind := .procedure, who := "discharger", what := "certify chlorine-containing compounds unchanged and conditions not exceeded", refs := [⟨UsLaw.Cfr.T40.«s122.41», "l/4", some 39⟩, ⟨UsLaw.Cfr.T40.«s403.12», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/2/iii", some 17⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/2/i", some 11⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/3/i", some 20⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/4/i", some 29⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/4/ii", some 30⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/4/iii", some 31⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/4/iv", some 32⟩], quote := "You must certify in reports required under" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/4/i", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/4/ii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/4/iii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.02», "f/4/iv", some 32⟩, rules := [{ kind := .penalty, who := "discharger failing to maintain records", what := "must comply with minimum monitoring requirements for chloroform", refs := [⟨UsLaw.Cfr.T40.«s430.02», "f/2/ii", some 12⟩, ⟨UsLaw.Cfr.T40.«s430.02», "f/3/ii", some 21⟩], quote := "You will be required to comply with" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 29, some 30, some 31, some 32] }
 
-noncomputable def c_s81_400 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.400»,
+noncomputable def c_s430_03 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s430.03»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.400», "", none⟩, rules := [{ kind := .effect, who := "Subpart D", what := "lists mandatory Federal Class I areas where visibility is an important value", refs := [⟨UsLaw.Cfr.T40.«s81.401», "", none⟩, ⟨UsLaw.Cfr.T40.«s81.437», "", none⟩], quote := "lists those mandatory Federal Class I" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "a", some 0⟩, rules := [{ kind := .effect, who := "/us/cfr/t40/s430.03", what := "section applies to specified pulp, paper, and paperboard mills", quote := "This section applies to direct" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "b", some 1⟩, rules := [{ kind := .definition, who := "Action Level", what := "daily pollutant loading triggering investigative or corrective action when exceeded", refs := [⟨UsLaw.Cfr.T40.«s430.03», "b/1", some 2⟩], quote := "A daily pollutant loading that" },
+        { kind := .definition, who := "Equipment Items in Spent Pulping Liquor, Soap, and Turpentine Service", what := "device containing, processing, transporting, or contacting specified spent materials", refs := [⟨UsLaw.Cfr.T40.«s430.03», "b/2", some 3⟩], quote := "Any process vessel, storage tank" },
+        { kind := .definition, who := "Immediate Process Area", what := "mill pulping, recovery, or related facility locations and storage tanks", refs := [⟨UsLaw.Cfr.T40.«s430.03», "b/3", some 4⟩], quote := "The location at the mill" },
+        { kind := .definition, who := "Intentional Diversion", what := "planned removal of spent materials from designated equipment items", refs := [⟨UsLaw.Cfr.T40.«s430.03», "b/4", some 5⟩], quote := "The planned removal of spent" },
+        { kind := .definition, who := "Mill", what := "owner or operator of manufacturing facility subject to this section", refs := [⟨UsLaw.Cfr.T40.«s430.03», "b/5", some 6⟩], quote := "The owner or operator of" },
+        { kind := .definition, who := "Senior Technical Manager", what := "person designated by mill manager to review BMP Plan", refs := [⟨UsLaw.Cfr.T40.«s430.03», "b/6", some 7⟩], quote := "The person designated by the" },
+        { kind := .duty, who := "Senior Technical Manager", what := "be mill chief engineer, operations manager, or responsible designee", refs := [⟨UsLaw.Cfr.T40.«s430.03», "b/6", some 7⟩], quote := "The senior technical manager shall" },
+        { kind := .definition, who := "Soap", what := "product of reaction between alkali in kraft liquor and fatty acids", refs := [⟨UsLaw.Cfr.T40.«s430.03», "b/7", some 8⟩], quote := "The product of reaction between" },
+        { kind := .definition, who := "Spent Pulping Liquor", what := "black liquor or intermediate/final/used chemical solution in recovery processes", refs := [⟨UsLaw.Cfr.T40.«s430.03», "b/8", some 9⟩], quote := "black liquor that is used" },
+        { kind := .definition, who := "Turpentine", what := "terpene mixture obtained by steam distillation of pine gum", refs := [⟨UsLaw.Cfr.T40.«s430.03», "b/9", some 10⟩], quote := "A mixture of terpenes, principally" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "c", some 11⟩, rules := [{ kind := .duty, who := "mill", what := "implement specified Best Management Practices", refs := [⟨UsLaw.Cfr.T40.«s430.03», "c/1", some 12⟩, ⟨UsLaw.Cfr.T40.«s430.03», "c/2", some 13⟩, ⟨UsLaw.Cfr.T40.«s430.03», "c/3", some 18⟩, ⟨UsLaw.Cfr.T40.«s430.03», "c/4", some 19⟩, ⟨UsLaw.Cfr.T40.«s430.03», "c/5", some 20⟩, ⟨UsLaw.Cfr.T40.«s430.03», "c/6", some 21⟩, ⟨UsLaw.Cfr.T40.«s430.03», "c/7", some 22⟩, ⟨UsLaw.Cfr.T40.«s430.03», "c/8", some 23⟩, ⟨UsLaw.Cfr.T40.«s430.03», "c/9", some 24⟩, ⟨UsLaw.Cfr.T40.«s430.03», "c/10", some 25⟩], quote := "Each mill subject to this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "c/1", some 12⟩, rules := [{ kind := .duty, who := "mill", what := "return spilled or diverted materials, recover them, or discharge safely", quote := "The mill must return spilled" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "c/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "c/2/i", some 14⟩, rules := [{ kind := .duty, who := "mill", what := "conduct regular visual inspections of designated process areas", quote := "Regular visual inspections (e.g., once" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "c/2/ii", some 15⟩, rules := [{ kind := .duty, who := "mill", what := "immediately repair leaking equipment items when possible or mitigate", quote := "Immediate repairs of leaking equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "c/2/iii", some 16⟩, rules := [{ kind := .duty, who := "mill", what := "identify conditions requiring curtailed or halted production to repair leaks", quote := "Identification of conditions under which" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "c/2/iv", some 17⟩, rules := [{ kind := .duty, who := "mill", what := "maintain means for tracking equipment repairs over time", quote := "A means for tracking repairs" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "c/3", some 18⟩, rules := [{ kind := .duty, who := "mill", what := "operate continuous automatic monitoring systems determined necessary by mill", quote := "The mill must operate continuous" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "c/4", some 19⟩, rules := [{ kind := .duty, who := "mill", what := "establish documented initial and annual refresher training program", quote := "The mill must establish a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "c/5", some 20⟩, rules := [{ kind := .duty, who := "mill", what := "prepare spill evaluation report and discuss in annual training", quote := "The mill must prepare a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "c/6", some 21⟩, rules := [{ kind := .duty, who := "mill", what := "establish program to review planned facility modifications and construction", quote := "The mill must establish a" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "c/7", some 22⟩, rules := [{ kind := .duty, who := "mill", what := "install and maintain secondary containment or integrity testing program", quote := "The mill must install and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "c/8", some 23⟩, rules := [{ kind := .duty, who := "mill", what := "install and maintain secondary containment for turpentine bulk tanks", quote := "The mill must install and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "c/9", some 24⟩, rules := [{ kind := .duty, who := "mill", what := "install and maintain means isolating soap and turpentine processing areas", quote := "The mill must install and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "c/10", some 25⟩, rules := [{ kind := .duty, who := "mill", what := "conduct wastewater monitoring to detect leaks, spills, and trends", refs := [⟨UsLaw.Cfr.T40.«s430.03», "h/6", some 59⟩], quote := "The mill must conduct wastewater" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "d/1", some 27⟩, rules := [{ kind := .duty, who := "mill", what := "prepare and implement BMP Plan based on engineering review", refs := [⟨UsLaw.Cfr.T40.«s430.03», "c", some 11⟩, ⟨UsLaw.Cfr.T40.«s430.03», "d/2", some 28⟩, ⟨UsLaw.Cfr.T40.«s430.03», "d/3", some 35⟩, ⟨UsLaw.Cfr.T40.«s430.03», "h/1", some 52⟩, ⟨UsLaw.Cfr.T40.«s430.03», "h/6", some 59⟩], quote := "Each mill subject to this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "d/2", some 28⟩, rules := [{ kind := .duty, who := "mill", what := "conduct detailed engineering review of pulping and chemical recovery", refs := [⟨UsLaw.Cfr.T40.«s430.03», "d/2/i", some 29⟩, ⟨UsLaw.Cfr.T40.«s430.03», "d/2/ii", some 30⟩, ⟨UsLaw.Cfr.T40.«s430.03», "d/2/iii", some 31⟩, ⟨UsLaw.Cfr.T40.«s430.03», "d/2/iv", some 32⟩, ⟨UsLaw.Cfr.T40.«s430.03», "d/2/v", some 33⟩, ⟨UsLaw.Cfr.T40.«s430.03», "d/2/vi", some 34⟩], quote := "Each mill subject to this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "d/2/i", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "d/2/ii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "d/2/iii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "d/2/iv", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "d/2/v", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "d/2/vi", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "d/3", some 35⟩, rules := [{ kind := .duty, who := "mill", what := "determine adequacy of containment facilities and consider specified factors", refs := [⟨UsLaw.Cfr.T40.«s430.03», "d/3/i", some 36⟩, ⟨UsLaw.Cfr.T40.«s430.03», "d/3/ii", some 37⟩, ⟨UsLaw.Cfr.T40.«s430.03», "d/3/iii", some 38⟩, ⟨UsLaw.Cfr.T40.«s430.03», "d/3/iv", some 39⟩], quote := "As part of the engineering" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "d/3/i", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "d/3/ii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "d/3/iii", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "d/3/iv", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "e/1", some 41⟩, rules := [{ kind := .duty, who := "mill", what := "amend BMP Plan whenever material operational or design changes occur", quote := "Each mill subject to this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "e/2", some 42⟩, rules := [{ kind := .duty, who := "mill", what := "review BMP Plan every five years and amend if necessary", when := "within 3 months of review", quote := "Each mill subject to this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "f", some 43⟩, rules := [{ kind := .duty, who := "Senior Technical Manager", what := "review BMP Plan and any amendments thereto", quote := "The BMP Plan, and any" },
+        { kind := .duty, who := "mill manager", what := "approve and sign BMP Plan and any amendments thereto", quote := "approved and signed by the" },
+        { kind := .duty, who := "person", what := "certify under penalty of law that BMP Plan satisfies regulations", quote := "Any person signing the BMP" },
+        { kind := .exemption, who := "mill", what := "need not obtain authority approval of BMP Plan or amendments", quote := "The mill is not required" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "g/1", some 45⟩, rules := [{ kind := .duty, who := "mill", what := "maintain current BMP Plan and records on premises and furnish", refs := [⟨UsLaw.Cfr.T40.«s430.03», "g/2", some 46⟩], quote := "Each mill subject to this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "g/2", some 46⟩, rules := [{ kind := .duty, who := "mill", what := "maintain specified records for 3 years from creation date", amt := "3 years", refs := [⟨UsLaw.Cfr.T40.«s430.03», "g/2/i", some 47⟩, ⟨UsLaw.Cfr.T40.«s430.03», "g/2/ii", some 48⟩, ⟨UsLaw.Cfr.T40.«s430.03», "g/2/iii", some 49⟩, ⟨UsLaw.Cfr.T40.«s430.03», "g/2/iv", some 50⟩], quote := "The mill must maintain the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "g/2/i", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "g/2/ii", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "g/2/iii", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "g/2/iv", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "h/1", some 52⟩, rules := [{ kind := .duty, who := "mill", what := "conduct monitoring program to define wastewater influent action levels", refs := [⟨UsLaw.Cfr.T40.«s430.03», "h/2", some 53⟩, ⟨UsLaw.Cfr.T40.«s430.03», "h/3", some 56⟩], quote := "Each mill subject to this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "h/2", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "h/2/i", some 54⟩, rules := [{ kind := .duty, who := "mill", what := "collect 24-hour composite samples or continuous alternative measure", quote := "The mill must collect 24-hour" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "h/2/ii", some 55⟩, rules := [{ kind := .duty, who := "mill", what := "conduct influent monitoring at designated points or alternate points", quote := "For direct dischargers, monitoring must" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "h/3", some 56⟩, rules := [{ kind := .duty, who := "existing discharger", what := "complete initial 6-month monitoring program and establish action levels", refs := [⟨UsLaw.Cfr.T40.«s430.03», "h/2", some 53⟩, ⟨UsLaw.Cfr.T40.«s430.03», "h/6", some 59⟩, ⟨UsLaw.Cfr.T40.«s430.03», "j/1/iii", some 69⟩], quote := "By the date prescribed in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "h/4", some 57⟩, rules := [{ kind := .duty, who := "existing discharger", what := "complete second 6-month monitoring and establish revised action levels", refs := [⟨UsLaw.Cfr.T40.«s430.03», "h/2", some 53⟩, ⟨UsLaw.Cfr.T40.«s430.03», "j/1/vi", some 72⟩], quote := "By the date prescribed in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "h/5", some 58⟩, rules := [{ kind := .duty, who := "new source", what := "complete 6-month monitoring program and establish action levels", refs := [⟨UsLaw.Cfr.T40.«s430.03», "h/2", some 53⟩, ⟨UsLaw.Cfr.T40.«s430.03», "j/1/vi", some 72⟩], quote := "By the date prescribed in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "h/6", some 59⟩, rules := [{ kind := .duty, who := "mill", what := "revise action levels using 6 months data after material changes", quote := "Action levels developed under this" },
+        { kind := .duty, who := "mill", what := "conduct daily wastewater monitoring to detect leaks and track BMPs", refs := [⟨UsLaw.Cfr.T40.«s430.03», "h/2", some 53⟩], quote := "Each mill subject to this" },
+        { kind := .duty, who := "mill", what := "investigate cause when monitoring results exceed lower action level", quote := "Whenever monitoring results exceed the" },
+        { kind := .duty, who := "mill", what := "complete corrective action when monitoring exceeds upper action level", quote := "mill must complete corrective action" },
+        { kind := .effect, who := "person", what := "exceedances are not permit violations but failure to act is", refs := [⟨UsLaw.Cfr.T40.«s430.03», "h/6", some 59⟩], quote := "Although exceedances of the action" },
+        { kind := .duty, who := "mill", what := "report daily monitoring results to permitting or pretreatment authority", refs := [⟨UsLaw.Cfr.T40.«s430.03», "h/6", some 59⟩], quote := "Each mill subject to this" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "j", some 65⟩, rules := [{ kind := .duty, who := "indirect discharging mill", what := "meet specified BMP compliance deadlines", exc := ["new source"], refs := [⟨UsLaw.Cfr.T40.«s430.03», "j/1/i", some 67⟩, ⟨UsLaw.Cfr.T40.«s430.03», "j/1/ii", some 68⟩, ⟨UsLaw.Cfr.T40.«s430.03», "j/1/iii", some 69⟩, ⟨UsLaw.Cfr.T40.«s430.03», "j/1/iv", some 70⟩, ⟨UsLaw.Cfr.T40.«s430.03», "j/1/v", some 71⟩, ⟨UsLaw.Cfr.T40.«s430.03», "j/1/vi", some 72⟩], quote := "indirect discharging mills subject to" },
+        { kind := .duty, who := "permitting authority", what := "require direct discharging mills meet specified deadlines in permits", exc := ["new source"], refs := [⟨UsLaw.Cfr.T40.«s430.03», "j/1/i", some 67⟩, ⟨UsLaw.Cfr.T40.«s430.03», "j/1/ii", some 68⟩, ⟨UsLaw.Cfr.T40.«s430.03», "j/1/iii", some 69⟩, ⟨UsLaw.Cfr.T40.«s430.03», "j/1/iv", some 70⟩, ⟨UsLaw.Cfr.T40.«s430.03», "j/1/v", some 71⟩, ⟨UsLaw.Cfr.T40.«s430.03», "j/1/vi", some 72⟩], quote := "NPDES permits must require direct" },
+        { kind := .duty, who := "permitting authority", what := "require immediate compliance in permit if deadline has passed", quote := "If a deadline set forth" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "j/1/i", some 67⟩, rules := [{ kind := .duty, who := "mill", what := "prepare BMP Plans and certify compliance", when := "not later than April 15, 1999", refs := [⟨UsLaw.Cfr.T40.«s430.03», "f", some 43⟩], quote := "Prepare BMP Plans and certify" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "j/1/ii", some 68⟩, rules := [{ kind := .duty, who := "mill", what := "implement specified BMPs not requiring construction or monitoring systems", when := "not later than April 15, 1999", refs := [⟨UsLaw.Cfr.T40.«s430.03», "c", some 11⟩], quote := "Implement all BMPs specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "j/1/iii", some 69⟩, rules := [{ kind := .duty, who := "mill", what := "establish initial action levels", when := "not later than April 15, 1999", refs := [⟨UsLaw.Cfr.T40.«s430.03», "h/3", some 56⟩], quote := "Establish initial action levels required" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "j/1/iv", some 70⟩, rules := [{ kind := .duty, who := "mill", what := "commence operation of determined continuous automatic monitoring systems", when := "not later than April 17, 2000", refs := [⟨UsLaw.Cfr.T40.«s430.03», "c/3", some 18⟩], quote := "Commence operation of any new" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "j/1/v", some 71⟩, rules := [{ kind := .duty, who := "mill", what := "complete construction and commence operation of necessary containment facilities", when := "not later than April 16, 2001", refs := [⟨UsLaw.Cfr.T40.«s430.03», "c", some 11⟩], quote := "Complete construction and commence operation" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "j/1/vi", some 72⟩, rules := [{ kind := .duty, who := "mill", what := "establish revised action levels after implementing BMPs", when := "not later than January 15, 2002", refs := [⟨UsLaw.Cfr.T40.«s430.03», "c", some 11⟩, ⟨UsLaw.Cfr.T40.«s430.03», "h/4", some 57⟩], quote := "Establish revised action levels required" },
+        { kind := .duty, who := "new source", what := "implement BMPs, prepare BMP Plan, and certify upon commencing discharge", refs := [⟨UsLaw.Cfr.T40.«s430.03», "c", some 11⟩, ⟨UsLaw.Cfr.T40.«s430.03», "d/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s430.03», "f", some 43⟩], quote := "Upon commencing discharge, new sources" },
+        { kind := .duty, who := "new source", what := "establish action levels based on 6 months monitoring data", when := "not later than 12 months after commencement", refs := [⟨UsLaw.Cfr.T40.«s430.03», "h/2", some 53⟩, ⟨UsLaw.Cfr.T40.«s430.03», "h/5", some 58⟩], quote := "except that the action levels" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.03», "k", some 74⟩, rules := [{ kind := .exemption, who := "Androscoggin Mill", what := "paragraphs (c) through (j) do not apply", scope := "Jay, Maine", refs := [⟨UsLaw.Cfr.T40.«s430.03», "c", some 11⟩, ⟨UsLaw.Cfr.T40.«s430.03», "d/1", some 27⟩, ⟨UsLaw.Cfr.T40.«s430.03», "e/1", some 41⟩, ⟨UsLaw.Cfr.T40.«s430.03», "e/2", some 42⟩, ⟨UsLaw.Cfr.T40.«s430.03», "f", some 43⟩, ⟨UsLaw.Cfr.T40.«s430.03», "g/1", some 45⟩, ⟨UsLaw.Cfr.T40.«s430.03», "h/1", some 52⟩, ⟨UsLaw.Cfr.T40.«s430.03», "j", some 65⟩], quote := "The provisions of paragraphs (c)" },
+        { kind := .duty, who := "permitting authority", what := "establish discharge conditions for COD and color using professional judgment", scope := "Androscoggin Mill, Jay, Maine", quote := "permitting authority shall establish conditions" }] }],
+    worded := [some 0, some 1, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 41, some 42, some 43, some 45, some 46, some 47, some 48, some 49, some 50, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 65, some 67, some 68, some 69, some 70, some 71, some 72, some 74] }
 
-noncomputable def c_s81_401 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.401»,
+noncomputable def c_s430_10 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s430.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.401», "", none⟩, rules := [{ kind := .effect, who := "Sipsey Wild", what := "designated mandatory Class I Federal area", scope := "Alabama", quote := "Sipsey Wild 12,646 93-622 USDA-FS" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s430.10», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t40/s430", what := "subpart applies to discharges from dissolving pulp production", scope := "kraft mills", quote := "The provisions of this subpart" }] }],
     worded := [none] }
 
-noncomputable def c_s81_402 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.402»,
+noncomputable def c_s430_100 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s430.100»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.402», "", none⟩, rules := [{ kind := .effect, who := "Alaska Federal areas", what := "designated mandatory Class I Federal areas", scope := "Alaska", quote := "Bering Sea Wild 41,113 91-622" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s430.100», "", none⟩, rules := [{ kind := .effect, who := "subpart provisions", what := "apply to specified discharges from wastepaper production", quote := "applicable to discharges resulting from the production" }] }],
     worded := [none] }
 
-noncomputable def c_s81_403 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s81.403»,
+noncomputable def c_s430_101 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s430.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s81.403», "", none⟩, rules := [{ kind := .effect, who := "Arizona Federal areas", what := "designated mandatory Class I Federal areas", scope := "Arizona", quote := "Chiricahua National Monument Wild 9,440" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T40.«s430.101», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.101», "a", some 0⟩, rules := [{ kind := .effect, who := "definitions, abbreviations, and methods of analysis", what := "apply to this subpart", refs := [⟨UsLaw.Cfr.T40.«s430.01», "", none⟩], quote := "shall apply to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.101», "b", some 1⟩, rules := [{ kind := .definition, who := "Noncorrugating medium furnish subdivision mills", what := "mills where recycled corrugating medium not used in paperboard", quote := "Noncorrugating medium furnish subdivision mills are" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s430.101», "c", some 2⟩, rules := [{ kind := .definition, who := "Corrugating medium furnish subdivision mills", what := "mills where only recycled corrugating medium used in paperboard", quote := "Corrugating medium furnish subdivision mills are" }] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def all : List Coverage := [c_s81_204, c_s81_205, c_s81_213, c_s81_214, c_s81_215, c_s81_216, c_s81_217, c_s81_218, c_s81_219, c_s81_220, c_s81_221, c_s81_226, c_s81_230, c_s81_231, c_s81_232, c_s81_233, c_s81_234, c_s81_235, c_s81_236, c_s81_237, c_s81_238, c_s81_239, c_s81_240, c_s81_241, c_s81_242, c_s81_243, c_s81_244, c_s81_245, c_s81_246, c_s81_247, c_s81_248, c_s81_249, c_s81_250, c_s81_251, c_s81_252, c_s81_253, c_s81_254, c_s81_255, c_s81_256, c_s81_257, c_s81_258, c_s81_259, c_s81_260, c_s81_261, c_s81_262, c_s81_263, c_s81_264, c_s81_265, c_s81_266, c_s81_267, c_s81_268, c_s81_269, c_s81_270, c_s81_271, c_s81_272, c_s81_273, c_s81_274, c_s81_275, c_s81_276, c_s81_300, c_s81_301, c_s81_302, c_s81_303, c_s81_304, c_s81_305, c_s81_306, c_s81_307, c_s81_308, c_s81_309, c_s81_310, c_s81_311, c_s81_312, c_s81_313, c_s81_314, c_s81_315, c_s81_316, c_s81_317, c_s81_318, c_s81_319, c_s81_320, c_s81_321, c_s81_322, c_s81_323, c_s81_324, c_s81_325, c_s81_326, c_s81_327, c_s81_328, c_s81_329, c_s81_330, c_s81_331, c_s81_332, c_s81_333, c_s81_334, c_s81_335, c_s81_336, c_s81_337, c_s81_338, c_s81_339, c_s81_340, c_s81_341, c_s81_342, c_s81_343, c_s81_344, c_s81_345, c_s81_346, c_s81_347, c_s81_348, c_s81_349, c_s81_350, c_s81_351, c_s81_352, c_s81_353, c_s81_354, c_s81_355, c_s81_356, c_s81_400, c_s81_401, c_s81_402, c_s81_403]
+noncomputable def all : List Coverage := [c_s428_66, c_s428_70, c_s428_71, c_s428_72, c_s428_73, c_s428_75, c_s428_76, c_s428_80, c_s428_81, c_s428_82, c_s428_83, c_s428_85, c_s428_86, c_s428_90, c_s428_91, c_s428_92, c_s428_93, c_s428_95, c_s428_96, c_s429_10, c_s429_100, c_s429_101, c_s429_103, c_s429_104, c_s429_105, c_s429_106, c_s429_11, c_s429_110, c_s429_111, c_s429_113, c_s429_114, c_s429_115, c_s429_116, c_s429_120, c_s429_121, c_s429_123, c_s429_124, c_s429_125, c_s429_126, c_s429_130, c_s429_131, c_s429_133, c_s429_134, c_s429_135, c_s429_136, c_s429_140, c_s429_141, c_s429_143, c_s429_144, c_s429_145, c_s429_146, c_s429_150, c_s429_151, c_s429_154, c_s429_155, c_s429_156, c_s429_160, c_s429_161, c_s429_163, c_s429_164, c_s429_165, c_s429_166, c_s429_170, c_s429_171, c_s429_173, c_s429_174, c_s429_175, c_s429_176, c_s429_20, c_s429_21, c_s429_24, c_s429_25, c_s429_26, c_s429_30, c_s429_31, c_s429_33, c_s429_34, c_s429_35, c_s429_36, c_s429_40, c_s429_41, c_s429_43, c_s429_44, c_s429_45, c_s429_46, c_s429_50, c_s429_51, c_s429_53, c_s429_54, c_s429_55, c_s429_56, c_s429_60, c_s429_61, c_s429_64, c_s429_65, c_s429_66, c_s429_70, c_s429_71, c_s429_73, c_s429_74, c_s429_75, c_s429_76, c_s429_80, c_s429_81, c_s429_84, c_s429_85, c_s429_86, c_s429_90, c_s429_91, c_s429_93, c_s429_94, c_s429_95, c_s429_96, c_s430_00, c_s430_01, c_s430_02, c_s430_03, c_s430_10, c_s430_100, c_s430_101]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s81_204, c_s81_205, c_s81_213, c_s81_214, c_s81_215, c_s81_216, c_s81_217, c_s81_218, c_s81_219, c_s81_220, c_s81_221, c_s81_226, c_s81_230, c_s81_231, c_s81_232, c_s81_233, c_s81_234, c_s81_235, c_s81_236, c_s81_237, c_s81_238, c_s81_239, c_s81_240, c_s81_241, c_s81_242, c_s81_243, c_s81_244, c_s81_245, c_s81_246, c_s81_247, c_s81_248, c_s81_249, c_s81_250, c_s81_251, c_s81_252, c_s81_253, c_s81_254, c_s81_255, c_s81_256, c_s81_257, c_s81_258, c_s81_259, c_s81_260, c_s81_261, c_s81_262, c_s81_263, c_s81_264, c_s81_265, c_s81_266, c_s81_267, c_s81_268, c_s81_269, c_s81_270, c_s81_271, c_s81_272, c_s81_273, c_s81_274, c_s81_275, c_s81_276, c_s81_300, c_s81_301, c_s81_302, c_s81_303, c_s81_304, c_s81_305, c_s81_306, c_s81_307, c_s81_308, c_s81_309, c_s81_310, c_s81_311, c_s81_312, c_s81_313, c_s81_314, c_s81_315, c_s81_316, c_s81_317, c_s81_318, c_s81_319, c_s81_320, c_s81_321, c_s81_322, c_s81_323, c_s81_324, c_s81_325, c_s81_326, c_s81_327, c_s81_328, c_s81_329, c_s81_330, c_s81_331, c_s81_332, c_s81_333, c_s81_334, c_s81_335, c_s81_336, c_s81_337, c_s81_338, c_s81_339, c_s81_340, c_s81_341, c_s81_342, c_s81_343, c_s81_344, c_s81_345, c_s81_346, c_s81_347, c_s81_348, c_s81_349, c_s81_350, c_s81_351, c_s81_352, c_s81_353, c_s81_354, c_s81_355, c_s81_356, c_s81_400, c_s81_401, c_s81_402, c_s81_403].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s428_66, c_s428_70, c_s428_71, c_s428_72, c_s428_73, c_s428_75, c_s428_76, c_s428_80, c_s428_81, c_s428_82, c_s428_83, c_s428_85, c_s428_86, c_s428_90, c_s428_91, c_s428_92, c_s428_93, c_s428_95, c_s428_96, c_s429_10, c_s429_100, c_s429_101, c_s429_103, c_s429_104, c_s429_105, c_s429_106, c_s429_11, c_s429_110, c_s429_111, c_s429_113, c_s429_114, c_s429_115, c_s429_116, c_s429_120, c_s429_121, c_s429_123, c_s429_124, c_s429_125, c_s429_126, c_s429_130, c_s429_131, c_s429_133, c_s429_134, c_s429_135, c_s429_136, c_s429_140, c_s429_141, c_s429_143, c_s429_144, c_s429_145, c_s429_146, c_s429_150, c_s429_151, c_s429_154, c_s429_155, c_s429_156, c_s429_160, c_s429_161, c_s429_163, c_s429_164, c_s429_165, c_s429_166, c_s429_170, c_s429_171, c_s429_173, c_s429_174, c_s429_175, c_s429_176, c_s429_20, c_s429_21, c_s429_24, c_s429_25, c_s429_26, c_s429_30, c_s429_31, c_s429_33, c_s429_34, c_s429_35, c_s429_36, c_s429_40, c_s429_41, c_s429_43, c_s429_44, c_s429_45, c_s429_46, c_s429_50, c_s429_51, c_s429_53, c_s429_54, c_s429_55, c_s429_56, c_s429_60, c_s429_61, c_s429_64, c_s429_65, c_s429_66, c_s429_70, c_s429_71, c_s429_73, c_s429_74, c_s429_75, c_s429_76, c_s429_80, c_s429_81, c_s429_84, c_s429_85, c_s429_86, c_s429_90, c_s429_91, c_s429_93, c_s429_94, c_s429_95, c_s429_96, c_s430_00, c_s430_01, c_s430_02, c_s430_03, c_s430_10, c_s430_100, c_s430_101].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N71

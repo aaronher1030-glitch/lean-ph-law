@@ -1,416 +1,10 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T20.S2
-import UsLaw.Usc.T5.S1
+import UsLaw.Cfr.T20.S5
+import UsLaw.Cfr.T20.S6
 
 namespace UsLaw.Rules.Cfr.T20.N27
 open UsLaw
-
-noncomputable def c_s218_3 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.3», "a", some 0⟩, rules := [{ kind := .effect, who := "employee annuity", what := "end on last day of month before disappearance", when := "employee disappears", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.3», "b/1", some 2⟩, rules := [{ kind := .power, who := "Board", what := "pay survivor benefits from month of disappearance", cond := ["b/1/i", "b/1/ii"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.3», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "employee", what := "satisfy current connection condition", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.3», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "spouse", what := "satisfy spouse entitlement condition", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.3», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "recover incorrect survivor payment", cond := ["employee later found alive"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.3», "c", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "continue paying spouse annuity | until: c/1; c/2", cond := ["no current connection", "spouse entitled at disappearance"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.3», "c/1", some 7⟩, rules := [{ kind := .effect, who := "employee", what := "establish death", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.3», "c/2", some 8⟩, rules := [{ kind := .effect, who := "spouse annuity", what := "end for another reason", quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s218_30 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.30», "a", some 0⟩, rules := [{ kind := .effect, who := "annuity beginning date", what := "depends on whether payments are separation allowance or monthly compensation", refs := [⟨UsLaw.Cfr.T20.«s218.30», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s218.30», "c", some 2⟩], quote := "annuity beginning date depends on whether" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.30», "b", some 1⟩, rules := [{ kind := .effect, who := "employee accepting separation allowance", what := "gives up job rights", quote := "employee gives up his or her" },
-        { kind := .effect, who := "annuity", what := "can begin as early as day after separation allowance is credited", quote := "can begin as early as the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.30», "c", some 2⟩, rules := [{ kind := .effect, who := "employee receiving monthly compensation", what := "keeps job rights while payments are being made", quote := "keeps his or her job rights" },
-        { kind := .effect, who := "annuity", what := "cannot begin until after end of monthly compensation payment period", quote := "cannot begin until after the end" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s218_35 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.35», "", none⟩, rules := [{ kind := .effect, who := "employee age annuity", what := "ends last day of month before month employee dies", quote := "ends with the last day of" }] }],
-    worded := [none] }
-
-noncomputable def c_s218_36 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.36», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.36», "a/1", some 1⟩, rules := [{ kind := .effect, who := "employee disability annuity", what := "ends last day of month before month employee dies", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.36», "a/2", some 2⟩, rules := [{ kind := .effect, who := "employee disability annuity", what := "ends last day of second month following disability end", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.36», "a/3", some 3⟩, rules := [{ kind := .effect, who := "employee disability annuity", what := "ends last day of month before month attaining full retirement age", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.36», "b", some 4⟩, rules := [{ kind := .effect, who := "ended disability annuity", what := "does not affect rights to receive later annuity", quote := "will not affect an employee's rights" },
-        { kind := .permission, who := "RRB", what := "may credit additional service after disability annuity ends", cond := ["disability annuity ends before full retirement age"], quote := "additional railroad service the employee has" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s218_37 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.37», "", none⟩, rules := [{ kind := .effect, who := "supplemental annuity", what := "ends when employee age or disability annuity ends", quote := "ends when the employee age or" }] }],
-    worded := [none] }
-
-noncomputable def c_s218_38 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "a/1", some 1⟩, rules := [{ kind := .effect, who := "spouse annuity", what := "ends last day of month before month spouse dies", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "a/2", some 2⟩, rules := [{ kind := .effect, who := "spouse annuity", what := "ends last day of month before employee death or entitlement end", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "a/3", some 3⟩, rules := [{ kind := .effect, who := "spouse annuity", what := "ends last day of month before marriage ends by divorce", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "b/1", some 6⟩, rules := [{ kind := .effect, who := "child-in-care spouse annuity", what := "ends as provided in paragraphs (a) and (d)", refs := [⟨UsLaw.Cfr.T20.«s218.38», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s218.38», "d", some 19⟩], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "b/2", some 7⟩, rules := [{ kind := .effect, who := "child-in-care spouse annuity", what := "ends last day of month before child leaves spouse's care", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "b/3", some 8⟩, rules := [{ kind := .effect, who := "child-in-care spouse annuity", what := "ends last day of month before non-disabled child turns 18", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "b/4", some 9⟩, rules := [{ kind := .effect, who := "child-in-care spouse annuity", what := "ends last day of month before child marries", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "b/5", some 10⟩, rules := [{ kind := .effect, who := "child-in-care spouse annuity", what := "ends last day of month before child dies", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "b/6", some 11⟩, rules := [{ kind := .effect, who := "child-in-care spouse annuity", what := "ends last day of second month after child's disability ends", cond := ["child is over age 18"], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "c/1", some 13⟩, rules := [{ kind := .effect, who := "child-in-care spouse tier I benefit", what := "ends as provided in paragraphs (a) and (d)", refs := [⟨UsLaw.Cfr.T20.«s218.38», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s218.38», "d", some 19⟩], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "c/2", some 14⟩, rules := [{ kind := .effect, who := "child-in-care spouse tier I benefit", what := "ends last day of month before child leaves spouse's care", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "c/3", some 15⟩, rules := [{ kind := .effect, who := "child-in-care spouse tier I benefit", what := "ends last day of month before non-disabled child turns 16", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "c/4", some 16⟩, rules := [{ kind := .effect, who := "child-in-care spouse tier I benefit", what := "ends last day of month before child marries", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "c/5", some 17⟩, rules := [{ kind := .effect, who := "child-in-care spouse tier I benefit", what := "ends last day of month before child dies", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "c/6", some 18⟩, rules := [{ kind := .effect, who := "child-in-care spouse tier I benefit", what := "ends last day of second month after child's disability ends", cond := ["child is over age 16"], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "d", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "d/1", some 20⟩, rules := [{ kind := .effect, who := "deemed marriage spouse annuity", what := "ends as provided in paragraphs (a) and (b)", refs := [⟨UsLaw.Cfr.T20.«s218.38», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s218.38», "b", some 5⟩], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "d/2", some 21⟩, rules := [{ kind := .effect, who := "deemed marriage spouse annuity", what := "ends last day of month before deemed spouse validly remarries", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.38», "d/3", some 22⟩, rules := [{ kind := .effect, who := "deemed marriage spouse annuity", what := "ends last day of month before Board awards legal spouse", quote := "ends with the earliest of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s218_39 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.39»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.39», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.39», "a", some 0⟩, rules := [{ kind := .effect, who := "divorced spouse annuity", what := "ends last day of month before month divorced spouse dies", quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.39», "b", some 1⟩, rules := [{ kind := .effect, who := "divorced spouse annuity", what := "ends last day of month before employee entitlement ends", quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.39», "c", some 2⟩, rules := [{ kind := .effect, who := "divorced spouse annuity", what := "ends last day of month before divorced spouse marries", quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.39», "d", some 3⟩, rules := [{ kind := .effect, who := "divorced spouse annuity", what := "ends last day of month before month employee dies", quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.39», "e", some 4⟩, rules := [{ kind := .effect, who := "divorced spouse annuity", what := "ends last day of month before qualifying SSA entitlement", quote := "ends with the earliest of the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s218_40 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "a/1", some 1⟩, rules := [{ kind := .effect, who := "age widow(er) annuity", what := "ends last day of month before widow(er) dies", quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "a/2", some 2⟩, rules := [{ kind := .effect, who := "age widow(er) annuity", what := "ends last day of month before widow(er) remarries", quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "a/3", some 3⟩, rules := [{ kind := .effect, who := "age widow(er) annuity", what := "ends last day of month before larger survivor annuity entitlement", exc := ["elects smaller annuity"], quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "a/4", some 4⟩, rules := [{ kind := .effect, who := "deemed widow(er) annuity", what := "ends last day of month before Board awards legal widow(er)", quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "b/1", some 6⟩, rules := [{ kind := .effect, who := "disabled widow(er) annuity", what := "ends at time shown in paragraph (a)", refs := [⟨UsLaw.Cfr.T20.«s218.40», "a", some 0⟩], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "b/2", some 7⟩, rules := [{ kind := .effect, who := "disabled widow(er) annuity", what := "ends last day of second month following disability end", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "b/3", some 8⟩, rules := [{ kind := .effect, who := "disabled widow(er) annuity", what := "ends last day of month before widow(er) attains age 60", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "c/1", some 10⟩, rules := [{ kind := .effect, who := "child-in-care widow(er) annuity", what := "ends at time shown in paragraph (a)", refs := [⟨UsLaw.Cfr.T20.«s218.40», "a", some 0⟩], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "c/2", some 11⟩, rules := [{ kind := .effect, who := "child-in-care widow(er) annuity", what := "is suspended for months child is not in care", quote := "no annuity is payable while the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "c/3", some 12⟩, rules := [{ kind := .effect, who := "child-in-care widow(er) annuity", what := "ends last day of month before non-disabled child turns 18", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "c/4", some 13⟩, rules := [{ kind := .effect, who := "child-in-care widow(er) annuity", what := "changes to age annuity month before attaining full retirement age", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "c/5", some 14⟩, rules := [{ kind := .effect, who := "child-in-care widow(er) annuity", what := "ends last day of month before child marries", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "c/6", some 15⟩, rules := [{ kind := .effect, who := "child-in-care widow(er) annuity", what := "ends last day of month before child dies", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "c/7", some 16⟩, rules := [{ kind := .effect, who := "child-in-care widow(er) annuity", what := "ends last day of second month after child disability ends", cond := ["child over age 18"], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "d", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "d/1", some 18⟩, rules := [{ kind := .effect, who := "child-in-care widow(er) tier I benefit", what := "ends at time shown in paragraph (a)", refs := [⟨UsLaw.Cfr.T20.«s218.40», "a", some 0⟩], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "d/2", some 19⟩, rules := [{ kind := .effect, who := "child-in-care widow(er) tier I benefit", what := "ends last day of month before child leaves care", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "d/3", some 20⟩, rules := [{ kind := .effect, who := "child-in-care widow(er) tier I benefit", what := "ends last day of month before non-disabled child turns 16", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "d/4", some 21⟩, rules := [{ kind := .effect, who := "child-in-care widow(er) tier I benefit", what := "ends last day of month before child marries", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "d/5", some 22⟩, rules := [{ kind := .effect, who := "child-in-care widow(er) tier I benefit", what := "ends last day of month before child dies", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.40», "d/6", some 23⟩, rules := [{ kind := .effect, who := "child-in-care widow(er) tier I benefit", what := "ends last day of second month after child disability ends", cond := ["child over age 16"], quote := "ends with the earliest of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s218_41 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.41», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.41», "a", some 0⟩, rules := [{ kind := .effect, who := "child annuity", what := "ends last day of month before month child marries", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.41», "b", some 1⟩, rules := [{ kind := .effect, who := "child annuity", what := "ends last day of month before month child dies", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.41», "c", some 2⟩, rules := [{ kind := .effect, who := "child annuity", what := "ends month before age 18 if not disabled or student", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.41», "d", some 3⟩, rules := [{ kind := .effect, who := "child annuity", what := "ends last day of last month considered full-time student", cond := ["student age 18 through 19"], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.41», "e", some 4⟩, rules := [{ kind := .effect, who := "child annuity", what := "ends last day of second month after disability ends", cond := ["child over age 18"], quote := "ends with the earliest of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s218_42 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.42», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.42», "a/1", some 1⟩, rules := [{ kind := .effect, who := "parent annuity tier I benefit", what := "ends last day of month before month parent dies", quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.42», "a/2", some 2⟩, rules := [{ kind := .effect, who := "parent annuity tier I benefit", what := "ends month before larger SSA old age benefit entitlement", exc := ["entitled to tier II benefit"], quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.42», "a/3", some 3⟩, rules := [{ kind := .effect, who := "parent annuity tier I benefit", what := "ends month before larger survivor annuity entitlement", exc := ["elects smaller annuity"], quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.42», "a/4", some 4⟩, rules := [{ kind := .effect, who := "parent annuity tier I benefit", what := "ends month before post-death remarriage", exc := ["marries entitled beneficiary specified"], quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.42», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.42», "b/1", some 6⟩, rules := [{ kind := .effect, who := "parent annuity tier II benefit", what := "ends last day of month before month parent dies", quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.42», "b/2", some 7⟩, rules := [{ kind := .effect, who := "parent annuity tier II benefit", what := "ends last day of month before post-death remarriage", quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.42», "b/3", some 8⟩, rules := [{ kind := .effect, who := "parent annuity tier II benefit", what := "ends month before larger survivor annuity entitlement", exc := ["elects smaller annuity"], quote := "ends with the earliest of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s218_43 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.43», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.43», "a/1", some 1⟩, rules := [{ kind := .effect, who := "age surviving divorced spouse annuity", what := "ends last day of month before surviving divorced spouse dies", quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.43», "a/2", some 2⟩, rules := [{ kind := .effect, who := "age surviving divorced spouse annuity", what := "ends month before larger SSA old age benefit entitlement", quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.43», "a/3", some 3⟩, rules := [{ kind := .effect, who := "age surviving divorced spouse annuity", what := "ends month before larger spouse or survivor annuity entitlement", exc := ["elects smaller annuity"], quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.43», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.43», "b/1", some 5⟩, rules := [{ kind := .effect, who := "disability surviving divorced spouse annuity", what := "ends at time shown in paragraph (a)", refs := [⟨UsLaw.Cfr.T20.«s218.43», "a", some 0⟩], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.43», "b/2", some 6⟩, rules := [{ kind := .effect, who := "disability surviving divorced spouse annuity", what := "ends last day of second month following disability end", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.43», "b/3", some 7⟩, rules := [{ kind := .effect, who := "disability surviving divorced spouse annuity", what := "ends month before attaining full retirement age", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.43», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.43», "c/1", some 9⟩, rules := [{ kind := .effect, who := "child-in-care surviving divorced spouse annuity", what := "ends at time shown in paragraph (a)", refs := [⟨UsLaw.Cfr.T20.«s218.43», "a", some 0⟩], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.43», "c/2", some 10⟩, rules := [{ kind := .effect, who := "child-in-care surviving divorced spouse annuity", what := "is suspended for months child is not in care", quote := "no annuity is payable while the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.43», "c/3", some 11⟩, rules := [{ kind := .effect, who := "child-in-care surviving divorced spouse annuity", what := "ends month before non-disabled child turns 16", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.43», "c/4", some 12⟩, rules := [{ kind := .effect, who := "child-in-care surviving divorced spouse annuity", what := "ends month before remarriage", exc := ["marries entitled beneficiary specified"], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.43», "c/5", some 13⟩, rules := [{ kind := .effect, who := "child-in-care surviving divorced spouse annuity", what := "ends second month after child disability ends", cond := ["child over age 16"], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.43», "c/6", some 14⟩, rules := [{ kind := .effect, who := "child-in-care surviving divorced spouse annuity", what := "ends month before surviving divorced spouse attains full retirement age", quote := "ends with the earliest of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s218_44 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.44», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.44», "a/1", some 1⟩, rules := [{ kind := .effect, who := "age remarried widow(er) annuity", what := "ends last day of month before remarried widow(er) dies", quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.44», "a/2", some 2⟩, rules := [{ kind := .effect, who := "age remarried widow(er) annuity", what := "ends month before larger SSA old age benefit entitlement", quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.44», "a/3", some 3⟩, rules := [{ kind := .effect, who := "age remarried widow(er) annuity", what := "ends month before larger spouse or survivor annuity entitlement", exc := ["elects smaller annuity"], quote := "ends with the earliest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.44», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.44», "b/1", some 5⟩, rules := [{ kind := .effect, who := "disability remarried widow(er) annuity", what := "ends at time shown in paragraph (a)", refs := [⟨UsLaw.Cfr.T20.«s218.44», "a", some 0⟩], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.44», "b/2", some 6⟩, rules := [{ kind := .effect, who := "disability remarried widow(er) annuity", what := "ends last day of second month following disability end", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.44», "b/3", some 7⟩, rules := [{ kind := .effect, who := "disability remarried widow(er) annuity", what := "ends month before remarried widow(er) attains full retirement age", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.44», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.44», "c/1", some 9⟩, rules := [{ kind := .effect, who := "child-in-care remarried widow(er) annuity", what := "ends at time shown in paragraph (a)", refs := [⟨UsLaw.Cfr.T20.«s218.44», "a", some 0⟩], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.44», "c/2", some 10⟩, rules := [{ kind := .effect, who := "child-in-care remarried widow(er) annuity", what := "is suspended for months child is not in care", quote := "no annuity is payable while the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.44», "c/3", some 11⟩, rules := [{ kind := .effect, who := "child-in-care remarried widow(er) annuity", what := "ends month before non-disabled child turns 16", quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.44», "c/4", some 12⟩, rules := [{ kind := .effect, who := "child-in-care remarried widow(er) annuity", what := "ends month before remarriage", exc := ["marries entitled beneficiary specified"], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.44», "c/5", some 13⟩, rules := [{ kind := .effect, who := "child-in-care remarried widow(er) annuity", what := "ends second month after child disability ends", cond := ["child over age 16"], quote := "ends with the earliest of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.44», "c/6", some 14⟩, rules := [{ kind := .effect, who := "child-in-care remarried widow(er) annuity", what := "ends month before remarried widow(er) attains full retirement age", quote := "ends with the earliest of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s218_5 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.5», "a", some 0⟩, rules := [{ kind := .effect, who := "annuity beginning date", what := "be earliest date permitted by law or applicant's date", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.5», "b", some 1⟩, rules := [{ kind := .prohibition, who := "annuity", what := "begin on thirty-first day of month", exc := ["claimant loses benefits on first of following month"], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s218_6 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.6», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "choose beginning date when application filed", cond := ["a/1", "a/2"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.6», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "name month, day, and year in application", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.6», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "include signed statement of date with application", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.6», "b", some 3⟩, rules := [{ kind := .permission, who := "claimant", what := "choose beginning date by signed statement after filing", when := "after application is filed", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s218_7 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.7», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "deny application choosing date over three months after filing", exc := ["disability or spouse disability annuity"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s218_8 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.8», "a", some 0⟩, rules := [{ kind := .permission, who := "claimant", what := "change annuity beginning date before award", cond := ["a/1", "a/2"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.8», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "claimant", what := "request change in signed statement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.8», "a/2", some 2⟩, rules := [{ kind := .effect, who := "statement", what := "be received on or before death", when := "on or before claimant's death", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.8», "b", some 3⟩, rules := [{ kind := .power, who := "Board", what := "reopen award to change date to later date", cond := ["b/1", "b/2", "b/3", "b/4"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.8», "b/1", some 4⟩, rules := [{ kind := .procedure, who := "annuitant", what := "request change in signed statement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.8», "b/2", some 5⟩, rules := [{ kind := .effect, who := "statement", what := "be received on or before death", when := "on or before annuitant's death", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.8», "b/3", some 6⟩, rules := [{ kind := .effect, who := "annuitant", what := "show advantage of later beginning date", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.8», "b/4", some 7⟩, rules := [{ kind := .effect, who := "prior payments", what := "recover by cash refund or setoff", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s218_9 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s218.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "a", some 0⟩, rules := [{ kind := .effect, who := "employee full-age annuity", what := "begin on later of chosen date or earliest lawful date", cond := ["10 to 29 years service"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "a/1", some 1⟩, rules := [{ kind := .effect, who := "earliest date", what := "include day after last worked for railroad", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "a/2", some 2⟩, rules := [{ kind := .effect, who := "earliest date", what := "include first day of month attaining full retirement age", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "a/3", some 3⟩, rules := [{ kind := .effect, who := "earliest date", what := "include first day of sixth month before filing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "b", some 4⟩, rules := [{ kind := .effect, who := "employee reduced-age annuity", what := "begin on later of chosen date or earliest lawful date", cond := ["10 to 29 years service"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "b/1", some 5⟩, rules := [{ kind := .effect, who := "earliest date", what := "include day after last worked for railroad", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "b/2", some 6⟩, rules := [{ kind := .effect, who := "earliest date", what := "include first day of month claimant is age 62", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "b/3", some 7⟩, rules := [{ kind := .effect, who := "earliest date", what := "include first day of application or spouse annuity month", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "c", some 8⟩, rules := [{ kind := .effect, who := "employee disability annuity", what := "begin on later of chosen date or earliest lawful date", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "c/1", some 9⟩, rules := [{ kind := .effect, who := "earliest date", what := "include day after last worked for railroad", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "c/2", some 10⟩, rules := [{ kind := .effect, who := "earliest date", what := "include first day of twelfth month before filing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "c/3", some 11⟩, rules := [{ kind := .effect, who := "earliest date", what := "include first day of sixth month after disability", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "c/4", some 12⟩, rules := [{ kind := .effect, who := "earliest date", what := "include first day of disability onset month", cond := ["prior disability annuity ended within five years"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "d", some 13⟩, rules := [{ kind := .effect, who := "employee annuity with 30 years service", what := "begin on later of chosen date or earliest lawful date", cond := ["at least 30 years service"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "d/1", some 14⟩, rules := [{ kind := .effect, who := "earliest date", what := "include day after last worked for railroad", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "d/2", some 15⟩, rules := [{ kind := .effect, who := "earliest date", what := "include first day of month claimant is age 60", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s218.9», "d/3", some 16⟩, rules := [{ kind := .effect, who := "earliest date", what := "include first day of sixth month before filing", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s219_1 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s219.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s219.1», "", none⟩, rules := [{ kind := .purpose, who := "part 219", what := "contains basic rules for evidence required to support claims", quote := "contains the basic rules for evidence" },
-        { kind := .purpose, who := "part 219", what := "describes when evidence is required and document types usable", quote := "describes when evidence is required and" }] }],
-    worded := [none] }
-
-noncomputable def c_s219_2 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s219.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s219.2», "", none⟩, rules := [{ kind := .definition, who := "Annuity", what := "recurring monthly payment to entitled person", quote := "Annuity means a recurring payment" },
-        { kind := .definition, who := "Apply", what := "sign form or statement accepted as application", quote := "Apply means to sign a form" },
-        { kind := .definition, who := "Claimant", what := "person filing application for annuity or payment", quote := "Claimant means the person who files" },
-        { kind := .definition, who := "Benefit", what := "annuity or lump-sum payment under RRA", quote := "Benefit means any employee annuity" },
-        { kind := .definition, who := "Convincing evidence", what := "evidence proving individual meets eligibility requirement", refs := [⟨UsLaw.Cfr.T20.«s219.7», "", none⟩], quote := "Convincing evidence means one or more" },
-        { kind := .definition, who := "Eligible", what := "meets payment requirements but has not applied", quote := "Eligible means that a person meets" },
-        { kind := .definition, who := "Entitled", what := "applied and proved right to benefit payment", quote := "Entitled means that a person has" },
-        { kind := .definition, who := "Evidence", what := "record, document, or testimony showing eligibility/entitlement", quote := "Evidence means any record or document" },
-        { kind := .definition, who := "Representative", what := "person acting for claimant regarding benefit claim", quote := "Representative means a person who acts" }] }],
-    worded := [none] }
-
-noncomputable def c_s219_20 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s219.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s219.20», "a", some 0⟩, rules := [{ kind := .duty, who := "employee", what := "furnish evidence of age", when := "applying for RRA annuity or Medicare", quote := "Evidence of age is required when" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.20», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish evidence of age", when := "applying for survivor/spouse annuity or Medicare", quote := "Evidence of age is also required" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s219_21 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s219.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "a", some 0⟩, rules := [{ kind := .definition, who := "preferred evidence of age", what := "early birth record, church record, or notification", refs := [⟨UsLaw.Cfr.T20.«s219.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s219.21», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s219.21», "a/3", some 3⟩], quote := "The best type of evidence to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b", some 4⟩, rules := [{ kind := .duty, who := "individual", what := "submit other convincing evidence to prove age", cond := ["preferred evidence cannot be obtained"], refs := [⟨UsLaw.Cfr.T20.«s219.21», "b/1", some 5⟩, ⟨UsLaw.Cfr.T20.«s219.21», "b/2", some 6⟩, ⟨UsLaw.Cfr.T20.«s219.21», "b/3", some 7⟩, ⟨UsLaw.Cfr.T20.«s219.21», "b/4", some 8⟩, ⟨UsLaw.Cfr.T20.«s219.21», "b/5", some 9⟩, ⟨UsLaw.Cfr.T20.«s219.21», "b/6", some 10⟩, ⟨UsLaw.Cfr.T20.«s219.21», "b/7", some 11⟩, ⟨UsLaw.Cfr.T20.«s219.21», "b/8", some 12⟩, ⟨UsLaw.Cfr.T20.«s219.21», "b/9", some 13⟩, ⟨UsLaw.Cfr.T20.«s219.21», "b/10", some 14⟩, ⟨UsLaw.Cfr.T20.«s219.21», "b/11", some 15⟩, ⟨UsLaw.Cfr.T20.«s219.21», "b/12", some 16⟩, ⟨UsLaw.Cfr.T20.«s219.21», "b/13", some 17⟩, ⟨UsLaw.Cfr.T20.«s219.21», "b/14", some 18⟩, ⟨UsLaw.Cfr.T20.«s219.21», "b/15", some 19⟩, ⟨UsLaw.Cfr.T20.«s219.21», "b/16", some 20⟩], quote := "will be asked to submit other" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/8", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/9", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/10", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/11", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/12", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/13", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/14", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/15", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.21», "b/16", some 20⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s219_22 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s219.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s219.22», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "provide evidence of employee death", when := "applying for survivor benefits", quote := "Evidence to prove the employee's death" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.22», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "provide evidence of death of other person", refs := [⟨UsLaw.Cfr.T20.«s219.22», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s219.22», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s219.22», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T20.«s219.22», "b/3/ii", some 6⟩, ⟨UsLaw.Cfr.T20.«s219.22», "b/3/iii", some 7⟩], quote := "Evidence to prove the death of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.22», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.22», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.22», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.22», "b/3/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.22», "b/3/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.22», "b/3/iii", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s219_23 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s219.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s219.23», "a", some 0⟩, rules := [{ kind := .definition, who := "preferred evidence of death", what := "specified death certificates, statements, or reports", refs := [⟨UsLaw.Cfr.T20.«s219.23», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s219.23», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s219.23», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s219.23», "a/4", some 4⟩], quote := "The best evidence of a person's" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.23», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.23», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.23», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.23», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.23», "b", some 5⟩, rules := [{ kind := .duty, who := "individual", what := "explain reason and submit other convincing evidence", cond := ["preferred evidence of death unobtainable"], quote := "will be asked to explain the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s219_24 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s219.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s219.24», "", none⟩, rules := [{ kind := .power, who := "Railroad Retirement Board", what := "presume missing person died", refs := [⟨UsLaw.Cfr.T20.«s219.24», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s219.24», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s219.24», "c", some 2⟩], quote := "Board may presume he or she" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.24», "a", some 0⟩, rules := [{ kind := .duty, who := "Railroad Retirement Board", what := "use missing date as death date", cond := ["certified federal report under 5 USC 5565", "unless: actual date of death shown"], refs := [⟨UsLaw.Usc.T5.«s5565», "", none⟩], quote := "Board will use the date on" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.24», "b", some 1⟩, rules := [{ kind := .duty, who := "Railroad Retirement Board", what := "use disappearance date as death date", cond := ["absent 7 years without apparent reason"], exc := ["evidence shows person continued in life"], quote := "Board will use as the date" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.24», "c", some 2⟩, rules := [{ kind := .effect, who := "Railroad Retirement Board", what := "consider applicant and witness statements best evidence", when := "missing less than 7 years", quote := "The best evidence is statements from" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s219_3 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s219.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s219.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Railroad Retirement Board", what := "ask for evidence to prove initial eligibility", when := "claimant applies for benefits", quote := "Board will ask for evidence to" },
-        { kind := .power, who := "Railroad Retirement Board", what := "deny application if evidence not timely received", quote := "Board may decide that the claimant" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.3», "b", some 1⟩, rules := [{ kind := .power, who := "Railroad Retirement Board", what := "require annuitant produce information by specified date", when := "after establishing entitlement", quote := "Board may ask that annuitant to" },
-        { kind := .power, who := "Railroad Retirement Board", what := "stop or reduce annuity if unreceived timely", quote := "Board may decide that the person" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s219_30 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s219.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s219.30», "a", some 0⟩, rules := [{ kind := .duty, who := "individual", what := "provide documentary evidence of marriage", when := "filing for spouse, widow, or stepchild", quote := "Documentary evidence of marriage is required" },
-        { kind := .duty, who := "claimant", what := "submit evidence of another's marriage", when := "necessary to determine entitlement", quote := "claimant may also be required to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.30», "b", some 1⟩, rules := [{ kind := .duty, who := "Railroad Retirement Board", what := "apply state law where employee resided", quote := "Board will follow the law of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.30», "c", some 2⟩, rules := [] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s219_31 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s219.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s219.31», "a", some 0⟩, rules := [{ kind := .definition, who := "preferred evidence of ceremonial marriage", what := "certified public record, church record, or certificate", refs := [⟨UsLaw.Cfr.T20.«s219.31», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s219.31», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s219.31», "a/3", some 3⟩], quote := "Preferred evidence of a ceremonial marriage" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.31», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.31», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.31», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.31», "b", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "state reason in writing and submit evidence", cond := ["preferred evidence cannot be obtained"], refs := [⟨UsLaw.Cfr.T20.«s219.31», "b/1", some 5⟩, ⟨UsLaw.Cfr.T20.«s219.31», "b/2", some 6⟩], quote := "applicant must state the reason therefor" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.31», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.31», "b/2", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s219_32 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s219.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s219.32», "a", some 0⟩, rules := [{ kind := .duty, who := "informant", what := "provide reasons and sworn statement", exc := ["furnished on Board form"], quote := "Evidence of a common-law marriage must" },
-        { kind := .definition, who := "preferred evidence of common-law marriage", what := "required signed statements from parties or relatives", exc := ["ceremonial marriage cured under state law"], refs := [⟨UsLaw.Cfr.T20.«s219.32», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s219.32», "a/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s219.32», "a/3", some 6⟩], quote := "Preferred evidence of a common-law marriage" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.32», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.32», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.32», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.32», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.32», "a/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.32», "a/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.32», "a/4", some 7⟩, rules := [{ kind := .exemption, who := "applicant", what := "relative statements requirement", cond := ["void ceremonial marriage cured by cohabitation"], refs := [⟨UsLaw.Cfr.T20.«s219.32», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s219.32», "a/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s219.32», "a/3", some 6⟩, ⟨UsLaw.Cfr.T20.«s219.32», "a/4/i", some 8⟩, ⟨UsLaw.Cfr.T20.«s219.32», "a/4/ii", some 9⟩, ⟨UsLaw.Cfr.T20.«s219.32», "a/4/iii", some 10⟩], quote := "Statements by relatives and other individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.32», "a/4/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.32», "a/4/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.32», "a/4/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.32», "b", some 11⟩, rules := [{ kind := .duty, who := "claimant", what := "explain reason and furnish other evidence", when := "preferred common-law evidence unobtainable", quote := "claimant will be asked to explain" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s219_33 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s219.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s219.33», "a", some 0⟩, rules := [{ kind := .definition, who := "preferred evidence of deemed valid marriage", what := "ceremonial evidence, statement, and cohabitation evidence", refs := [⟨UsLaw.Cfr.T20.«s219.33», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s219.33», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s219.33», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s219.33», "a/4", some 4⟩, ⟨UsLaw.Cfr.T20.«s219.31», "", none⟩, ⟨UsLaw.Cfr.T20.«s219.51», "", none⟩], quote := "Preferred evidence of a deemed valid" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.33», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.33», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.33», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.33», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.33», "b", some 5⟩, rules := [{ kind := .duty, who := "claimant", what := "explain reason and submit other convincing evidence", cond := ["preferred evidence cannot be obtained"], quote := "claimant must explain the reason therefor" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s219_34 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s219.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s219.34», "", none⟩, rules := [{ kind := .power, who := "Railroad Retirement Board", what := "require evidence showing previous marriage ended", quote := "Evidence of how a previous marriage" },
-        { kind := .duty, who := "widow or widower", what := "submit evidence of annulment", when := "remarried after employee death and annulled", quote := "evidence of the annulment is required" },
-        { kind := .power, who := "Railroad Retirement Board", what := "require proof of final or absolute divorce", cond := ["claimant is divorced spouse"], quote := "evidence to prove a final or" }] }],
-    worded := [none] }
-
-noncomputable def c_s219_35 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s219.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s219.35», "a", some 0⟩, rules := [{ kind := .definition, who := "preferred evidence that marriage ended", what := "certified divorce/annulment decree or death evidence", refs := [⟨UsLaw.Cfr.T20.«s219.35», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s219.35», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s219.23», "", none⟩], quote := "Preferred evidence that a marriage has" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.35», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.35», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.35», "b", some 3⟩, rules := [{ kind := .duty, who := "claimant", what := "explain reason and submit other evidence", cond := ["preferred evidence cannot be obtained"], quote := "claimant must explain the reason therefor" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s219_36 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s219.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s219.36», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit evidence of relationship to employee", when := "applying for parent's, child's, Medicare", quote := "required to submit evidence of his" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.36», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit evidence of child's relationship", when := "applying for child in care annuity", quote := "required to submit evidence of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s219.36», "c", some 2⟩, rules := [] }],
-    worded := [some 0, some 1, some 2] }
 
 noncomputable def c_s219_37 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s219.37»,
@@ -819,20 +413,20 @@ noncomputable def c_s220_114 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s220.114», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "evaluate intensity and persistence of claimant symptoms", cond := ["signs show determinable impairment producing symptoms"], quote := "the Board must then evaluate" },
         { kind := .definition, who := "objective medical evidence", what := "evidence obtained from clinical and laboratory diagnostic techniques", quote := "Objective medical evidence is evidence obtained" },
         { kind := .prohibition, who := "Board", what := "not reject symptom statements solely for lacking objective evidence", quote := "will not reject the claimant's statements" },
-        { kind := .effect, who := "reported symptom-related functional limitations", what := "taken into account under paragraph c 4", cond := ["reasonably consistent with objective and other evidence"], refs := [⟨UsLaw.Cfr.T20.«s220.114», "c/vii", some 9⟩], quote := "will be taken into account" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "c/i", some 3⟩, rules := [{ kind := .other, who := "Board", what := "consider claimant daily activities", quote := "The claimant's daily activities;" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "c/ii", some 4⟩, rules := [{ kind := .other, who := "Board", what := "consider location, duration, frequency, and intensity of symptoms", quote := "The location, duration, frequency, and intensity" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "c/iii", some 5⟩, rules := [{ kind := .other, who := "Board", what := "consider precipitating and aggravating factors", quote := "Precipitating and aggravating factors;" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "c/iv", some 6⟩, rules := [{ kind := .other, who := "Board", what := "consider medication type, dosage, effectiveness, and side effects", quote := "The type, dosage, effectiveness, and side" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "c/v", some 7⟩, rules := [{ kind := .other, who := "Board", what := "consider non-medication treatment for symptom relief", quote := "Treatment, other than medication, the claimant" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "c/vi", some 8⟩, rules := [{ kind := .other, who := "Board", what := "consider measures claimant uses to relieve symptoms", quote := "Any measures the claimant uses or has" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "c/vii", some 9⟩, rules := [{ kind := .effect, who := "claimant's symptoms", what := "diminish capacity for basic work activities to consistent extent", quote := "will be determined to diminish the claimant's" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "d", some 10⟩, rules := [{ kind := .procedure, who := "Board", what := "consider symptoms to evaluate severe impairment and remaining steps", cond := ["claimant not doing substantial gainful activity"], refs := [⟨UsLaw.Cfr.T20.«s220.100», "", none⟩], quote := "considers the claimant's symptoms, such as pain" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "d/1", some 11⟩, rules := [{ kind := .procedure, who := "Board", what := "consider symptoms in determining whether impairment is severe", refs := [⟨UsLaw.Cfr.T20.«s220.100», "b/2", some 3⟩], quote := "symptoms, such as pain, fatigue, shortness" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "d/2", some 12⟩, rules := [{ kind := .prohibition, who := "Board", what := "not substitute symptom allegations for missing signs or findings", quote := "will not substitute the claimant's allegations" },
+        { kind := .effect, who := "reported symptom-related functional limitations", what := "taken into account under paragraph c 4", cond := ["reasonably consistent with objective and other evidence"], refs := [⟨UsLaw.Cfr.T20.«s220.114», "c/3/vii", some 12⟩], quote := "will be taken into account" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "c/3/i", some 6⟩, rules := [{ kind := .other, who := "Board", what := "consider claimant daily activities", quote := "The claimant's daily activities;" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "c/3/ii", some 7⟩, rules := [{ kind := .other, who := "Board", what := "consider location, duration, frequency, and intensity of symptoms", quote := "The location, duration, frequency, and intensity" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "c/3/iii", some 8⟩, rules := [{ kind := .other, who := "Board", what := "consider precipitating and aggravating factors", quote := "Precipitating and aggravating factors;" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "c/3/iv", some 9⟩, rules := [{ kind := .other, who := "Board", what := "consider medication type, dosage, effectiveness, and side effects", quote := "The type, dosage, effectiveness, and side" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "c/3/v", some 10⟩, rules := [{ kind := .other, who := "Board", what := "consider non-medication treatment for symptom relief", quote := "Treatment, other than medication, the claimant" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "c/3/vi", some 11⟩, rules := [{ kind := .other, who := "Board", what := "consider measures claimant uses to relieve symptoms", quote := "Any measures the claimant uses or has" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "c/3/vii", some 12⟩, rules := [{ kind := .effect, who := "claimant's symptoms", what := "diminish capacity for basic work activities to consistent extent", quote := "will be determined to diminish the claimant's" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "d", some 14⟩, rules := [{ kind := .procedure, who := "Board", what := "consider symptoms to evaluate severe impairment and remaining steps", cond := ["claimant not doing substantial gainful activity"], refs := [⟨UsLaw.Cfr.T20.«s220.100», "", none⟩], quote := "considers the claimant's symptoms, such as pain" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "d/1", some 15⟩, rules := [{ kind := .procedure, who := "Board", what := "consider symptoms in determining whether impairment is severe", refs := [⟨UsLaw.Cfr.T20.«s220.100», "b/2", some 3⟩], quote := "symptoms, such as pain, fatigue, shortness" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "d/2", some 16⟩, rules := [{ kind := .prohibition, who := "Board", what := "not substitute symptom allegations for missing signs or findings", quote := "will not substitute the claimant's allegations" },
         { kind := .effect, who := "claimant", what := "deemed disabled", cond := ["symptoms, signs, findings prevent substantial gainful activity"], quote := "the Board will find the claimant disabled" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "d/3", some 13⟩, rules := [{ kind := .duty, who := "Board", what := "consider impact of symptoms on residual functional capacity", cond := ["severe impairment exists", "impairment not medically disabling"], refs := [⟨UsLaw.Cfr.T20.«s220.120», "", none⟩], quote := "will consider the impact of the claimant's" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T20.«s220.114», "d/3", some 17⟩, rules := [{ kind := .duty, who := "Board", what := "consider impact of symptoms on residual functional capacity", cond := ["severe impairment exists", "impairment not medically disabling"], refs := [⟨UsLaw.Cfr.T20.«s220.120», "", none⟩], quote := "will consider the impact of the claimant's" }] }],
+    worded := [some 0, some 1, some 2, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s220_115 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s220.115»,
@@ -1040,12 +634,12 @@ noncomputable def c_s220_133 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s220.133», "d/5", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s220.133», "d/6", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s220.133», "d/7", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.133», "e", some 19⟩, rules := [{ kind := .definition, who := "transferable skills", what := "past skilled or semi-skilled activities usable in other jobs", refs := [⟨UsLaw.Cfr.T20.«s220.133», "e/i", some 20⟩, ⟨UsLaw.Cfr.T20.«s220.133», "e/ii", some 21⟩, ⟨UsLaw.Cfr.T20.«s220.133», "e/iii", some 22⟩], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.133», "e", some 19⟩, rules := [{ kind := .definition, who := "transferable skills", what := "past skilled or semi-skilled activities usable in other jobs", refs := [⟨UsLaw.Cfr.T20.«s220.133», "e/2/i", some 22⟩, ⟨UsLaw.Cfr.T20.«s220.133», "e/2/ii", some 23⟩, ⟨UsLaw.Cfr.T20.«s220.133», "e/2/iii", some 24⟩], quote := "" },
         { kind := .effect, who := "skills", what := "considered not transferable", cond := ["specialized or acquired in isolated vocational setting not usable elsewhere"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.133», "e/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.133», "e/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.133», "e/iii", some 22⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+      { loc := ⟨UsLaw.Cfr.T20.«s220.133», "e/2/i", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.133», "e/2/ii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.133», "e/2/iii", some 24⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 22, some 23, some 24] }
 
 noncomputable def c_s220_134 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s220.134»,
@@ -1130,40 +724,40 @@ noncomputable def c_s220_143 : Coverage :=
         { kind := .duty, who := "Board", what := "investigate value of subsidized work if subsidy unexplained", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s220.143», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "Board", what := "evaluate military therapy or limited duty work by comparison", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s220.143», "b", some 4⟩, rules := [{ kind := .effect, who := "Board", what := "consider employed claimant earnings above table 1 as SGA", cond := ["before January 1, 2001"], when := "before 2001-01-01", quote := "" },
-        { kind := .effect, who := "Board", what := "consider employed claimant earnings at or below limit as non-SGA", cond := ["beginning January 1, 2001"], when := "after 2000-12-31", refs := [⟨UsLaw.Cfr.T20.«s220.143», "b/ii", some 6⟩], quote := "" },
+        { kind := .effect, who := "Board", what := "consider employed claimant earnings at or below limit as non-SGA", cond := ["beginning January 1, 2001"], when := "after 2000-12-31", refs := [⟨UsLaw.Cfr.T20.«s220.143», "b/2/ii", some 8⟩], quote := "" },
         { kind := .effect, who := "Board", what := "consider employed claimant earnings below table 2 as non-SGA", cond := ["before January 1, 2001"], when := "before 2001-01-01", quote := "" },
-        { kind := .procedure, who := "Board", what := "apply comparability and value criteria if SGA evidence exists", cond := ["evidence shows claimant may have done SGA"], refs := [⟨UsLaw.Cfr.T20.«s220.143», "ii", some 9⟩], quote := "" },
-        { kind := .procedure, who := "Board", what := "consider other information if earnings between table amounts", cond := ["before January 1, 2001"], when := "before 2001-01-01", refs := [⟨UsLaw.Cfr.T20.«s220.143», "ii", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.143», "b/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.143», "b/ii", some 6⟩, rules := [{ kind := .effect, who := "Board", what := "consider employed claimant earnings above larger amount as SGA", cond := ["beginning January 1, 2001"], when := "after 2000-12-31", refs := [⟨UsLaw.Cfr.T20.«s220.143», "b/ii/A", some 7⟩, ⟨UsLaw.Cfr.T20.«s220.143», "b/ii/B", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.143», "b/ii/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.143», "b/ii/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.143», "ii", some 9⟩, rules := [{ kind := .prohibition, who := "Board", what := "must not consider other info unless SGA evidence or suppressed", cond := ["beginning January 1, 2001", "earnings equal or less than threshold"], when := "after 2000-12-31", refs := [⟨UsLaw.Cfr.T20.«s220.143», "b/ii", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.143», "ii/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.143», "ii/B", some 11⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+        { kind := .procedure, who := "Board", what := "apply comparability and value criteria if SGA evidence exists", cond := ["evidence shows claimant may have done SGA"], refs := [⟨UsLaw.Cfr.T20.«s220.143», "b/6/ii", some 16⟩], quote := "" },
+        { kind := .procedure, who := "Board", what := "consider other information if earnings between table amounts", cond := ["before January 1, 2001"], when := "before 2001-01-01", refs := [⟨UsLaw.Cfr.T20.«s220.143», "b/6/ii", some 16⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.143», "b/2/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.143», "b/2/ii", some 8⟩, rules := [{ kind := .effect, who := "Board", what := "consider employed claimant earnings above larger amount as SGA", cond := ["beginning January 1, 2001"], when := "after 2000-12-31", refs := [⟨UsLaw.Cfr.T20.«s220.143», "b/2/ii/A", some 9⟩, ⟨UsLaw.Cfr.T20.«s220.143», "b/2/ii/B", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.143», "b/2/ii/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.143», "b/2/ii/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.143», "b/6/ii", some 16⟩, rules := [{ kind := .prohibition, who := "Board", what := "must not consider other info unless SGA evidence or suppressed", cond := ["beginning January 1, 2001", "earnings equal or less than threshold"], when := "after 2000-12-31", refs := [⟨UsLaw.Cfr.T20.«s220.143», "b/2/ii", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.143», "b/6/iii/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.143», "b/6/iii/B", some 19⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 7, some 8, some 9, some 10, some 16, some 18, some 19] }
 
 noncomputable def c_s220_144 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s220.144»,
     items := [
       { loc := ⟨UsLaw.Cfr.T20.«s220.144», "a", some 0⟩, rules := [{ kind := .procedure, who := "Board", what := "evaluate self-employed work activity on value to business", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s220.144», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Board", what := "consider self-employed claimant engaged in SGA", cond := ["work activity comparable to unimpaired persons' livelihood"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Board", what := "consider self-employed claimant engaged in SGA", cond := ["work activity worth section 220.143(b)(2) amounts"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Board", what := "consider self-employed claimant engaged in SGA", cond := ["work activity worth section 220.143(b)(2) amounts"], refs := [⟨UsLaw.Cfr.T20.«s220.143», "b/2", some 6⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s220.144», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Board", what := "consider self-employed claimant engaged in SGA", cond := ["renders significant services and receives substantial income"], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s220.144», "b", some 4⟩, rules := [{ kind := .definition, who := "significant services", what := "sole operation, over half management time, or over 45 hours", cond := ["claimant not a farm landlord"], quote := "" },
         { kind := .definition, who := "significant services", what := "material participation in production or management of production", cond := ["claimant is a farm landlord"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "ii/A", some 6⟩, rules := [{ kind := .effect, who := "claimant", what := "establishes material participation by furnishing machinery, livestock, or expenses", refs := [⟨UsLaw.Cfr.T20.«s220.144», "ii/A/1", some 7⟩, ⟨UsLaw.Cfr.T20.«s220.144», "ii/A/2", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "ii/A/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "ii/A/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "ii/B", some 9⟩, rules := [{ kind := .effect, who := "claimant", what := "presents strong evidence of material participation", cond := ["periodically advises, consults, and inspects production"], refs := [⟨UsLaw.Cfr.T20.«s220.144», "ii/B/1", some 10⟩, ⟨UsLaw.Cfr.T20.«s220.144», "ii/B/2", some 11⟩], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "b/2/ii/A", some 9⟩, rules := [{ kind := .effect, who := "claimant", what := "establishes material participation by furnishing machinery, livestock, or expenses", refs := [⟨UsLaw.Cfr.T20.«s220.144», "b/2/ii/A/1", some 10⟩, ⟨UsLaw.Cfr.T20.«s220.144», "b/2/ii/A/2", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "b/2/ii/A/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "b/2/ii/A/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "b/2/ii/B", some 12⟩, rules := [{ kind := .effect, who := "claimant", what := "presents strong evidence of material participation", cond := ["periodically advises, consults, and inspects production"], refs := [⟨UsLaw.Cfr.T20.«s220.144», "b/2/ii/B/1", some 13⟩, ⟨UsLaw.Cfr.T20.«s220.144», "b/2/ii/B/2", some 14⟩], quote := "" },
         { kind := .definition, who := "production", what := "physical work performed and expenses incurred in farm production", quote := "" },
         { kind := .definition, who := "management of the production", what := "services performed making managerial decisions about crop production", quote := "" },
         { kind := .procedure, who := "Board", what := "deduct unpaid help, soil bank payments, and IRWE", refs := [⟨UsLaw.Cfr.T20.«s220.145», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "ii/B/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "ii/B/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "ii/B/2/1", some 12⟩, rules := [{ kind := .definition, who := "substantial income", what := "business income averaging more than section 220.143(b)(2) amounts", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "ii/B/2/2", some 13⟩, rules := [{ kind := .definition, who := "substantial income", what := "business income yielding livelihood comparable to unimpaired or prior", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "b/2/ii/B/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "b/2/ii/B/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "c/1", some 18⟩, rules := [{ kind := .definition, who := "substantial income", what := "business income averaging more than section 220.143(b)(2) amounts", refs := [⟨UsLaw.Cfr.T20.«s220.143», "b/2", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.144», "c/2", some 19⟩, rules := [{ kind := .definition, who := "substantial income", what := "business income yielding livelihood comparable to unimpaired or prior", refs := [⟨UsLaw.Cfr.T20.«s220.143», "b/2", some 6⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 9, some 10, some 11, some 12, some 13, some 14, some 18, some 19] }
 
 noncomputable def c_s220_145 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s220.145»,
@@ -1176,11 +770,11 @@ noncomputable def c_s220_145 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s220.145», "b/4", some 5⟩, rules := [{ kind := .effect, who := "claimant", what := "deduction condition met", cond := ["claimant pays in month claimant is working"], quote := "in a month he or she is working" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s220.145», "b/5", some 6⟩, rules := [{ kind := .effect, who := "claimant", what := "deduction condition met", cond := ["claimant payment is in cash"], quote := "payment is in cash (including checks" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s220.145», "c", some 7⟩, rules := [{ kind := .permission, who := "claimant", what := "deduct payments for attendant care, travel, or work-related functions", cond := ["impairment causes need for assistance"], quote := "payments the claimant makes for those services" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.145», "ii", some 8⟩, rules := [{ kind := .permission, who := "claimant", what := "deduct payments for deductible impairment-related items, devices, and services", quote := "payments the claimant makes for those devices" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.145», "ii/A", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "deduct cost of critical vehicle modifications and mileage allowance", quote := "Board will deduct the cost of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.145», "ii/B", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "deduct driver amounts and mileage allowance for claimant's vehicle", quote := "Board will deduct amounts paid" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s220.145», "ii/C", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "deduct mileage allowance for unmodified vehicle trip", cond := ["verified impairment prevents public transit"], refs := [⟨UsLaw.Cfr.T20.«s220.145», "ii/A", some 9⟩], quote := "Board will deduct a mileage allowance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T20.«s220.145», "c/1/ii", some 10⟩, rules := [{ kind := .permission, who := "claimant", what := "deduct payments for deductible impairment-related items, devices, and services", quote := "payments the claimant makes for those devices" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.145», "c/6/iii/A", some 29⟩, rules := [{ kind := .duty, who := "Board", what := "deduct cost of critical vehicle modifications and mileage allowance", quote := "Board will deduct the cost of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.145», "c/6/iii/B", some 30⟩, rules := [{ kind := .duty, who := "Board", what := "deduct driver amounts and mileage allowance for claimant's vehicle", quote := "Board will deduct amounts paid" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.145», "c/6/iii/C", some 31⟩, rules := [{ kind := .duty, who := "Board", what := "deduct mileage allowance for unmodified vehicle trip", cond := ["verified impairment prevents public transit"], refs := [⟨UsLaw.Cfr.T20.«s220.145», "c/6/iii/A", some 29⟩], quote := "Board will deduct a mileage allowance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 10, some 29, some 30, some 31] }
 
 noncomputable def c_s220_15 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s220.15»,
@@ -1486,10 +1080,399 @@ noncomputable def c_s220_185 : Coverage :=
         { kind := .duty, who := "Board", what := "notify annuitant and give opportunity to appeal", cond := ["review shows Board should stop cash benefits"], quote := "Board will notify the annuitant in" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s218_3, c_s218_30, c_s218_35, c_s218_36, c_s218_37, c_s218_38, c_s218_39, c_s218_40, c_s218_41, c_s218_42, c_s218_43, c_s218_44, c_s218_5, c_s218_6, c_s218_7, c_s218_8, c_s218_9, c_s219_1, c_s219_2, c_s219_20, c_s219_21, c_s219_22, c_s219_23, c_s219_24, c_s219_3, c_s219_30, c_s219_31, c_s219_32, c_s219_33, c_s219_34, c_s219_35, c_s219_36, c_s219_37, c_s219_38, c_s219_39, c_s219_4, c_s219_40, c_s219_41, c_s219_42, c_s219_43, c_s219_44, c_s219_5, c_s219_50, c_s219_51, c_s219_52, c_s219_53, c_s219_54, c_s219_55, c_s219_56, c_s219_57, c_s219_58, c_s219_59, c_s219_6, c_s219_60, c_s219_61, c_s219_62, c_s219_63, c_s219_64, c_s219_65, c_s219_7, c_s219_8, c_s219_9, c_s220_1, c_s220_10, c_s220_100, c_s220_101, c_s220_102, c_s220_103, c_s220_104, c_s220_105, c_s220_11, c_s220_110, c_s220_112, c_s220_113, c_s220_114, c_s220_115, c_s220_12, c_s220_120, c_s220_121, c_s220_125, c_s220_126, c_s220_127, c_s220_128, c_s220_129, c_s220_13, c_s220_130, c_s220_131, c_s220_132, c_s220_133, c_s220_134, c_s220_135, c_s220_14, c_s220_140, c_s220_141, c_s220_142, c_s220_143, c_s220_144, c_s220_145, c_s220_15, c_s220_16, c_s220_160, c_s220_161, c_s220_162, c_s220_163, c_s220_164, c_s220_17, c_s220_170, c_s220_171, c_s220_175, c_s220_176, c_s220_177, c_s220_178, c_s220_179, c_s220_18, c_s220_180, c_s220_181, c_s220_182, c_s220_183, c_s220_184, c_s220_185]
+noncomputable def c_s220_186 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.186»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "a", some 0⟩, rules := [{ kind := .effect, who := "payment of cash benefits", what := "ends", cond := ["evidence shows annuitant is not disabled"], quote := "Payment of cash benefits or a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "start continuing disability review", cond := ["scheduled for medical improvement expected diary review"], quote := "continuing disability review will be started" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "start continuing disability review", cond := ["scheduled for periodic review under paragraph (d)"], quote := "annuitant has been scheduled for a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "start continuing disability review", cond := ["Board needs current report on disability continuance"], quote := "Board needs a current medical or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "start continuing disability review", cond := ["annuitant completes period of trial work"], quote := "annuitant returns to work and successfully" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "start continuing disability review", cond := ["substantial earnings reported to wage record"], quote := "Substantial earnings are reported to the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "start continuing disability review", cond := ["annuitant reports recovery or return to work"], quote := "annuitant tells the Board that he" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "b/7", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "start continuing disability review", cond := ["State Vocational Rehabilitation Agency tells Board"], quote := "continuing disability review will be started" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "b/7/i", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "start continuing disability review", cond := ["State VR Agency reports services completed"], quote := "services have been completed; or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "b/7/ii", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "start continuing disability review", cond := ["State VR Agency reports annuitant is working"], quote := "annuitant is now working; or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "b/7/iii", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "start continuing disability review", cond := ["State VR Agency reports annuitant able to work"], quote := "annuitant is able to work;" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "b/8", some 12⟩, rules := [{ kind := .duty, who := "Board", what := "start continuing disability review", cond := ["knowledgeable person reports non-disability or non-compliance"], quote := "Someone in a position to know" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "b/9", some 13⟩, rules := [{ kind := .duty, who := "Board", what := "start continuing disability review", cond := ["received evidence raises question of continuing disability"], quote := "Evidence the Board receives raises a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "c", some 14⟩, rules := [{ kind := .definition, who := "Medical improvement expected diary", what := "case scheduled for review because impairment expected improvement", quote := "Medical improvement expected diary— refers to" },
+        { kind := .definition, who := "Permanent impairment medical improvement not expected", what := "case where medical improvement is not expected", quote := "Permanent impairment medical improvement not expected—refers" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "c/1", some 15⟩, rules := [{ kind := .definition, who := "Parkinsonian syndrome", what := "example of permanent impairment", quote := "Parkinsonian syndrome with significant rigidity" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "c/2", some 16⟩, rules := [{ kind := .definition, who := "Amyotrophic lateral sclerosis", what := "example of permanent impairment", quote := "Amyotrophic lateral sclerosis, based on" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "c/3", some 17⟩, rules := [{ kind := .definition, who := "Diffuse pulmonary fibrosis", what := "example of permanent impairment", cond := ["individual age 55 or older"], quote := "Diffuse pulmonary fibrosis in an individual" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "c/4", some 18⟩, rules := [{ kind := .definition, who := "Nonpermanent impairment", what := "case where any medical improvement is possible", quote := "Nonpermanent impairment refers to a case" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "d", some 19⟩, rules := [{ kind := .duty, who := "Board", what := "review eligibility at intervals from 6 to 18 months", cond := ["impairment is expected to improve"], quote := "Board will review the annuitant's continuing" },
+        { kind := .duty, who := "Board", what := "review continuing eligibility at least every 3 years", cond := ["impairment nonpermanent and improvement not accurately predicted"], quote := "review the annuitant's continuing eligibility for" },
+        { kind := .duty, who := "Board", what := "not routinely review continuing eligibility", cond := ["no medical improvement is expected"], quote := "Board will not routinely review the" },
+        { kind := .duty, who := "Board", what := "conduct immediate review", cond := ["question of continuing disability raised under (b)"], quote := "Board will conduct an immediate continuing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "e", some 20⟩, rules := [{ kind := .power, who := "Board", what := "reclassify annuitant's impairment to reflect severity change", cond := ["evidence shows impairment improved, expected, or worsened"], quote := "Board may reclassify the annuitant's" },
+        { kind := .power, who := "Board", what := "reclassify impairments because of technical advances", quote := "Board may also reclassify certain impairments" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "f", some 21⟩, rules := [{ kind := .prohibition, who := "agency", what := "conduct review earlier than 3 years after decision", cond := ["found eligible on administrative appeal or court"], exc := ["diary review scheduled or question under (b)"], quote := "agency will not conduct a continuing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.186», "g", some 22⟩, rules := [{ kind := .duty, who := "Board", what := "review nonpermanent impairment cases every 3 years", exc := ["Board waives to ensure appropriate case numbers"], quote := "All cases involving a nonpermanent impairment" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s220_187 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.187»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.187», "", none⟩, rules := [{ kind := .power, who := "Board", what := "find disability ended month annuitant returned", cond := ["recovery expected", "full-time work", "acknowledged improvement"], quote := "Board may find that the annuitant's" },
+        { kind := .duty, who := "Board", what := "determine non-disability from file and return", cond := ["recovery expected", "full-time work", "acknowledged improvement"], exc := ["evidence shows disability has not ended"], quote := "Board will use the medical and" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_19 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.19», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Board", what := "pay occupational disability annuity for disqualifying work month", refs := [⟨UsLaw.Cfr.T20.«s220.145», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.160», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.161», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.164», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.19», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s220.19», "a/2", some 2⟩], quote := "will not be paid an annuity" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.19», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.19», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.19», "b", some 3⟩, rules := [{ kind := .power, who := "Board", what := "restart disability annuity without new application upon discontinuation", quote := "disability annuity may be started again" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s220_2 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "base disability decisions on Board or SSA regulations", quote := "Board makes disability decisions for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.2», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "make disability decision only if basic eligibility requirements met", quote := "disability decision is made only if" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s220_20 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.20», "", none⟩, rules := [{ kind := .other, who := "Board", what := "notice responsibilities governed by section 220.183", refs := [⟨UsLaw.Cfr.T20.«s220.183», "", none⟩], quote := "responsibilities in notifying the annuitant, and" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_21 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.21», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "determine claimant previously disabled for specified past period", cond := ["application filed timely under paragraph a 1 or 2"], refs := [⟨UsLaw.Cfr.T20.«s220.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s220.21», "a/2", some 2⟩], quote := "Board may determine that a claimant" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.21», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.21», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.21», "b", some 3⟩, rules := [{ kind := .procedure, who := "Board", what := "follow sections 220.13, 220.16, and 220.17 for previous disability", refs := [⟨UsLaw.Cfr.T20.«s220.13», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.16», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.17», "", none⟩], quote := "the Board follows the steps in" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s220_25 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.25», "", none⟩, rules := [{ kind := .other, who := "claimant", what := "definition and discussion found in sections 220.26-220.184", refs := [⟨UsLaw.Cfr.T20.«s220.26», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.184», "", none⟩], quote := "definition and discussion of disability for" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_26 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.26», "", none⟩, rules := [{ kind := .definition, who := "disabled for any regular employment", what := "inability to do substantial gainful activity from impairment", refs := [⟨UsLaw.Cfr.T20.«s220.28», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.30», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.100», "", none⟩], quote := "disabled for any regular employment if he" },
+        { kind := .exemption, who := "surviving divorced spouses or remarried widow(er)s", what := "evaluation process does not apply", quote := "This process does not apply to" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_27 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.27», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "prove impairment with anatomical abnormalities and medical findings", refs := [⟨UsLaw.Cfr.T20.«s220.112», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.113», "", none⟩], quote := "A physical or mental impairment must" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_28 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.28»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.28», "", none⟩, rules := [{ kind := .effect, who := "impairment", what := "must last or be expected to last continuous 12 months", exc := ["claimant's impairment is expected to result in death"], quote := "must have lasted or must be" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_29 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.29», "", none⟩, rules := [{ kind := .definition, who := "substantial gainful activity", what := "significant productive work done or intended for pay", refs := [⟨UsLaw.Cfr.T20.«s220.141», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.29», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s220.29», "b", some 1⟩], quote := "Work is considered to be substantial" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.29», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.29», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s220_3 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.3», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "consider other agency disability determinations without being bound", quote := "shall be considered by the Board" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_30 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.30», "", none⟩, rules := [{ kind := .duty, who := "widow(er)", what := "have impairment preventing work before end of specific period", quote := "In order to be found disabled" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_35 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.35», "", none⟩, rules := [{ kind := .power, who := "Board", what := "decide disability as defined under Social Security Act", quote := "Board has authority in certain instances" },
+        { kind := .duty, who := "Board", what := "apply Social Security Administration regulations in Social Security decisions", quote := "Board must apply the regulations of" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_36 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.36», "a", some 0⟩, rules := [{ kind := .duty, who := "Railroad Retirement Board", what := "determine if employee disabled under Social Security Act", cond := ["employee found disabled under Railroad Retirement Act"], quote := "the Board will determine whether he is" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.36», "b", some 1⟩, rules := [{ kind := .definition, who := "period of disability", what := "continuous period during which employee is disabled", refs := [⟨UsLaw.Cfr.T20.«s404.1505», "", none⟩], quote := "A period of disability is a continuous" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.36», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "period of disability", what := "preserves disabled employee's earnings record as when period begins", quote := "Preserves the disabled employee's earnings record" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.36», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "period of disability", what := "protects insured status required for social security overall minimum", quote := "Protects the insured status required for entitlement" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.36», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "period of disability", what := "may increase rate of employee, spouse, or survivor annuity", quote := "May cause an increase in the rate" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.36», "b/1/iv", some 6⟩, rules := [{ kind := .effect, who := "period of disability", what := "may permit disabled employee to receive Medicare benefits", quote := "May permit a disabled employee to receive" },
+        { kind := .effect, who := "period of disability", what := "never causes denial or reduction in Railroad Retirement or SSA benefits", quote := "will never cause a denial or reduction" },
+        { kind := .effect, who := "period of disability", what := "always establishes Medicare entitlement before age 65", quote := "will always be used to establish Medicare" },
+        { kind := .power, who := "Railroad Retirement Board or Social Security Administration", what := "establish a period of disability", quote := "Railroad Retirement Board or the Social Security" },
+        { kind := .effect, who := "decision of one agency", what := "does not bind other agency regarding period of disability", quote := "decision of one agency is not binding" },
+        { kind := .power, who := "Railroad Retirement Board", what := "decide whether to establish period of disability", cond := ["awarded Railroad Retirement annuity or meets application criteria"], quote := "has independent authority to decide whether" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.36», "b/4/i", some 10⟩, rules := [{ kind := .effect, who := "employee", what := "meets threshold for Board period of disability decision", cond := ["has applied for disability annuity"], quote := "Has applied for a disability annuity" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.36», "b/4/ii", some 11⟩, rules := [{ kind := .effect, who := "employee", what := "meets threshold for Board period of disability decision", cond := ["has at least 10 years railroad service"], quote := "Has at least 10 years of" },
+        { kind := .right, who := "employee", what := "entitled to a period of disability", cond := ["meets requirements of paragraphs (i) through (iv)"], quote := "An employee is entitled to a period" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.36», "b/5/i", some 13⟩, rules := [{ kind := .effect, who := "employee", what := "meets requirement for period of disability", cond := ["disabled under Social Security Act"], refs := [⟨UsLaw.Cfr.T20.«s404.1505», "", none⟩], quote := "employee is disabled under the Social Security" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.36», "b/5/ii", some 14⟩, rules := [{ kind := .effect, who := "employee", what := "meets requirement for period of disability", cond := ["insured for period of disability"], refs := [⟨UsLaw.Cfr.T20.«s404.130», "", none⟩], quote := "employee is insured for a period of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.36», "b/5/iii", some 15⟩, rules := [{ kind := .effect, who := "employee", what := "meets requirement for period of disability", cond := ["files application under paragraph (b)(6)"], refs := [⟨UsLaw.Cfr.T20.«s220.36», "b/1/iv", some 6⟩], quote := "employee files an application as shown" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.36», "b/5/iv", some 16⟩, rules := [{ kind := .effect, who := "employee", what := "meets requirement for period of disability", cond := ["at least 5 consecutive months elapse from beginning"], quote := "At least 5 consecutive months elapse" },
+        { kind := .effect, who := "application for employee disability benefits", what := "constitutes application for a period of disability", quote := "is also an application for a period" },
+        { kind := .duty, who := "employee", what := "file separate application for period of disability", cond := ["receiving age annuity or previously denied period of disability"], quote := "must file a separate application for a" },
+        { kind := .duty, who := "employee", what := "apply while disabled or within 12 months after period ends", quote := "must apply while he or she is" },
+        { kind := .permission, who := "employee", what := "apply up to 36 months after period ends", cond := ["physical limitation or mental incompetence prevented timely application"], quote := "may apply no later than 36 months" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.36», "b/6/v", some 22⟩, rules := [{ kind := .effect, who := "period of disability", what := "may be established on application filed within 3 months of death", quote := "established on the basis of an application" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.36», "c", some 23⟩, rules := [{ kind := .effect, who := "total monthly annuities", what := "guaranteed not less than total monthly Social Security benefit", quote := "will not be less than the total" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 10, some 11, some 13, some 14, some 15, some 16, some 22, some 23] }
+
+noncomputable def c_s220_37 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.37», "a", some 0⟩, rules := [{ kind := .effect, who := "child of deceased employee", what := "must be found disabled under both Acts for annuity and Medicare", quote := "must be found disabled under the Railroad" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.37», "b", some 1⟩, rules := [{ kind := .right, who := "child of living employee", what := "may qualify for social security overall minimum inclusion or Medicare", cond := ["found disabled under Social Security Act"], quote := "may qualify for the following" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.37», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.37», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s220_38 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.38»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.38», "", none⟩, rules := [{ kind := .effect, who := "widow(er)", what := "must be found disabled under both Acts for annuity and early Medicare", quote := "must be found disabled under the Railroad" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_39 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.39»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.39», "", none⟩, rules := [{ kind := .effect, who := "surviving divorced spouse or remarried widow(er)", what := "must be found disabled under Social Security Act for annuity and Medicare", refs := [⟨UsLaw.Cfr.T20.«s404.1577», "", none⟩], quote := "must be found disabled under the Social" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_45 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.45», "a", some 0⟩, rules := [{ kind := .duty, who := "claimant", what := "provide all evidence of claimed disability and work effect", quote := "You are responsible for providing all evidence" },
+        { kind := .duty, who := "claimant", what := "inform Board of or submit all known disability evidence", quote := "You must inform the Board about or" },
+        { kind := .duty, who := "claimant", what := "disclose additional related evidence as it becomes known", when := "through hearings officer's decision", quote := "duty is ongoing and requires you to" },
+        { kind := .duty, who := "Railroad Retirement Board", what := "assist claimant in obtaining required evidence when necessary", quote := "Board will assist you, when necessary" },
+        { kind := .power, who := "Railroad Retirement Board", what := "arrange consultant examination at Board expense", refs := [⟨UsLaw.Cfr.T20.«s220.50», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.51», "", none⟩], quote := "arrange for an examination by a consultant" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.45», "b/1", some 2⟩, rules := [{ kind := .duty, who := "claimant", what := "provide medical evidence of impairment and severity", quote := "You must provide medical evidence proving that" },
+        { kind := .effect, who := "Railroad Retirement Board", what := "considers only claimed impairments or impairments with evidence", quote := "Board will consider only impairment(s) you claim" },
+        { kind := .duty, who := "Railroad Retirement Board", what := "develop complete medical history covering at least preceding 12 months", exc := ["claimant alleges disability began less than 12 months prior"], quote := "Board will develop a complete medical history" },
+        { kind := .duty, who := "Railroad Retirement Board", what := "make reasonable effort to get records from medical sources", cond := ["claimant gives permission"], quote := "make every reasonable effort to help you" },
+        { kind := .procedure, who := "medical source", what := "has 10 days from follow-up request to reply", quote := "will have 10 days from the" },
+        { kind := .power, who := "Railroad Retirement Board", what := "order consultative exam while awaiting medical source evidence", quote := "Board may order a consultative exam from" },
+        { kind := .duty, who := "claimant", what := "contact medical sources to help get reports", cond := ["Board asks claimant to do so"], quote := "you must contact the medical sources" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.45», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "evidence", what := "excludes attorney-client communications and attorney work product", refs := [⟨UsLaw.Cfr.T20.«s220.45», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T20.«s220.45», "b/2/ii", some 5⟩], quote := "evidence does not include" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.45», "b/2/i", some 4⟩, rules := [{ kind := .exemption, who := "attorney-client communications", what := "excluded from evidence", exc := ["voluntarily disclosed to Board"], quote := "communications between you and your representative" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.45», "b/2/ii", some 5⟩, rules := [{ kind := .exemption, who := "representative's analysis of claim", what := "excluded from evidence", exc := ["voluntarily disclosed to Board"], refs := [⟨UsLaw.Cfr.T20.«s220.45», "b/2/iv", some 7⟩], quote := "Your representative's analysis of your claim" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.45», "b/2/iii", some 6⟩, rules := [{ kind := .effect, who := "non-attorney representative communications and analysis", what := "treated as privileged or work product if attorney standard met", refs := [⟨UsLaw.Cfr.T20.«s220.45», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T20.«s220.45», "b/2/ii", some 5⟩], quote := "apply to communications between you and your" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.45», "b/2/iv", some 7⟩, rules := [{ kind := .prohibition, who := "claimant or representative", what := "withhold factual info, medical source opinions, or medical evidence", quote := "neither the attorney-client privilege nor the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.45», "c", some 8⟩, rules := [{ kind := .duty, who := "claimant", what := "inform Board of or submit all known blindness or disability evidence", quote := "You must inform us about or submit" },
+        { kind := .duty, who := "claimant", what := "submit entire evidence received from another source", exc := ["previously submitted or instructed otherwise"], quote := "submit that evidence in its entirety" },
+        { kind := .power, who := "Railroad Retirement Board", what := "request evidence on age, education, work, activities, efforts", refs := [⟨UsLaw.Cfr.T20.«s220.45», "c/1", some 9⟩, ⟨UsLaw.Cfr.T20.«s220.45», "c/2", some 10⟩, ⟨UsLaw.Cfr.T20.«s220.45», "c/3", some 11⟩, ⟨UsLaw.Cfr.T20.«s220.45», "c/4", some 12⟩, ⟨UsLaw.Cfr.T20.«s220.45», "c/5", some 13⟩, ⟨UsLaw.Cfr.T20.«s220.45», "c/6", some 14⟩], quote := "Board may also ask you to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.45», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.45», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.45», "c/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.45», "c/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.45», "c/5", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.45», "c/6", some 14⟩, rules := [] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s220_46 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.46»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "a", some 0⟩, rules := [{ kind := .definition, who := "acceptable medical sources", what := "specified licensed physicians, psychologists, optometrists, podiatrists, speech pathologists, audiologists, nurses, PAs", refs := [⟨UsLaw.Cfr.T20.«s220.46», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s220.46», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s220.46», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s220.46», "a/4", some 4⟩, ⟨UsLaw.Cfr.T20.«s220.46», "a/5", some 5⟩, ⟨UsLaw.Cfr.T20.«s220.46», "a/6", some 6⟩, ⟨UsLaw.Cfr.T20.«s220.46», "a/7", some 7⟩, ⟨UsLaw.Cfr.T20.«s220.46», "a/8", some 8⟩, ⟨UsLaw.Cfr.T20.«s220.46», "a/9", some 9⟩, ⟨UsLaw.Cfr.T20.«s220.46», "a/10", some 10⟩], quote := "Acceptable medical sources are" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "b", some 11⟩, rules := [{ kind := .definition, who := "other medical sources", what := "non-acceptable licensed healthcare workers practicing under State or Federal law", quote := "other medical sources" },
+        { kind := .effect, who := "Railroad Retirement Board", what := "accepts and considers evidence from other medical sources", quote := "Board will accept and consider evidence from" },
+        { kind := .effect, who := "medically determinable impairment", what := "must be established by objective evidence from acceptable medical source", refs := [⟨UsLaw.Cfr.T20.«s220.46», "a", some 0⟩], quote := "must be established with objective medical evidence" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "c", some 12⟩, rules := [{ kind := .other, who := "medical reports", what := "should include history, clinical and lab findings, diagnosis, prognosis", refs := [⟨UsLaw.Cfr.T20.«s220.46», "c/1", some 13⟩, ⟨UsLaw.Cfr.T20.«s220.46», "c/2", some 14⟩, ⟨UsLaw.Cfr.T20.«s220.46», "c/3", some 15⟩, ⟨UsLaw.Cfr.T20.«s220.46», "c/4", some 16⟩, ⟨UsLaw.Cfr.T20.«s220.46», "c/5", some 17⟩, ⟨UsLaw.Cfr.T20.«s220.46», "c/6/i", some 19⟩, ⟨UsLaw.Cfr.T20.«s220.46», "c/6/ii", some 20⟩], quote := "Medical reports should include" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "c/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "c/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "c/3", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "c/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "c/5", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "c/6/i", some 19⟩, rules := [{ kind := .other, who := "medical source", what := "should state what claimant can do despite impairment", exc := ["claim for remarried widow or surviving divorced spouse"], refs := [⟨UsLaw.Cfr.T20.«s220.112», "", none⟩], quote := "Statements about what the claimant can still" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "c/6/ii", some 20⟩, rules := [{ kind := .other, who := "medical source", what := "should describe ability to perform work activities and mental adjustments", refs := [⟨UsLaw.Cfr.T20.«s220.46», "c/6/ii/A", some 21⟩, ⟨UsLaw.Cfr.T20.«s220.46», "c/6/ii/B", some 22⟩, ⟨UsLaw.Cfr.T20.«s220.112», "", none⟩], quote := "should describe" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "c/6/ii/A", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "c/6/ii/B", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "d", some 23⟩, rules := [{ kind := .effect, who := "medical evidence", what := "must be complete enough to determine impairment nature, duration, RFC", refs := [⟨UsLaw.Cfr.T20.«s220.46», "d/1", some 24⟩, ⟨UsLaw.Cfr.T20.«s220.46», "d/2", some 25⟩, ⟨UsLaw.Cfr.T20.«s220.46», "d/3", some 26⟩], quote := "must be complete and detailed enough" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "d/1", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "d/2", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "d/3", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "e", some 27⟩, rules := [{ kind := .effect, who := "treating medical source statement", what := "does not determine whether claimant is disabled", quote := "will not determine whether the claimant is" },
+        { kind := .effect, who := "Railroad Retirement Board", what := "considers medical evidence provided by treating medical source", quote := "will be considered by the Board" },
+        { kind := .definition, who := "treating medical source", what := "medical source providing treatment on a continuing basis", quote := "treating medical source is a medical source" },
+        { kind := .power, who := "Railroad Retirement Board", what := "use consulting physicians or consultants for specialized examinations", refs := [⟨UsLaw.Cfr.T20.«s220.50», "", none⟩], quote := "Board may use consulting physicians or" },
+        { kind := .definition, who := "consulting physician", what := "doctor to whom claimant is referred once or limitedly", quote := "consulting physician is a doctor" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "f", some 28⟩, rules := [{ kind := .effect, who := "Railroad Retirement Board", what := "may use information from specified non-medical sources", refs := [⟨UsLaw.Cfr.T20.«s220.46», "f/1", some 29⟩, ⟨UsLaw.Cfr.T20.«s220.46», "f/2", some 30⟩, ⟨UsLaw.Cfr.T20.«s220.46», "f/3", some 31⟩, ⟨UsLaw.Cfr.T20.«s220.46», "f/4", some 32⟩, ⟨UsLaw.Cfr.T20.«s220.46», "f/5", some 33⟩], quote := "Information from other sources may also help" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "f/1", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "f/2", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "f/3", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "f/4", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.46», "f/5", some 33⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s220_47 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.47»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.47», "", none⟩, rules := [{ kind := .power, who := "Railroad Retirement Board", what := "pay reasonable cost to obtain needed medical evidence", quote := "Board will pay the reasonable cost to" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_48 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.48»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.48», "", none⟩, rules := [{ kind := .power, who := "Railroad Retirement Board", what := "request claimant to submit medical or other evidence", quote := "Board may request a claimant to submit" },
+        { kind := .effect, who := "Railroad Retirement Board", what := "decides based on available or developed evidence", cond := ["claimant fails to submit requested evidence"], quote := "Board will make a decision on other" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_5 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.5», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Railroad Retirement Act of 1974", quote := "Act means the Railroad Retirement" },
+        { kind := .definition, who := "Application", what := "form described in part 217 of this chapter", quote := "Application refers only to a form" },
+        { kind := .definition, who := "Board", what := "Railroad Retirement Board", quote := "Board means the Railroad Retirement Board" },
+        { kind := .definition, who := "Claimant", what := "person for whom application is filed", quote := "Claimant means the person for whom" },
+        { kind := .definition, who := "Eligible", what := "person would meet all payment requirements but has not applied", quote := "Eligible means that a person would" },
+        { kind := .definition, who := "Employee", what := "employee as defined in part 203 of this title", quote := "Employee is defined in part 203" },
+        { kind := .definition, who := "Entitled", what := "person has applied and proven right to benefits", quote := "Entitled means that a person has" },
+        { kind := .definition, who := "Medical source", what := "both treating source and source of record", quote := "Medical source refers to both" },
+        { kind := .definition, who := "Review physician", what := "Board doctor who reviews medical evidence and advises", quote := "Review physician means a medical doctor" },
+        { kind := .definition, who := "Social security overall minimum", what := "RRA provision guaranteeing monthly annuities at least SSA equivalent", quote := "Social security overall minimum refers to" },
+        { kind := .definition, who := "Source of record", what := "medical provider or non-treating physician evaluating claimant", quote := "Source of record means a hospital" },
+        { kind := .definition, who := "Treating source", what := "claimant's physician or psychologist with ongoing treatment relationship", quote := "Treating source means the claimant's own" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_50 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.50», "", none⟩, rules := [{ kind := .definition, who := "consultative examination", what := "examination or test purchased for claimant at Board request and expense", quote := "consultative examination is a physical or mental" },
+        { kind := .power, who := "Railroad Retirement Board", what := "ask claimant to have consultative examinations or tests", cond := ["medical sources cannot provide sufficient medical evidence"], refs := [⟨UsLaw.Cfr.T20.«s220.53», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.54», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.55», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.56», "", none⟩, ⟨UsLaw.Cfr.T20.«s220.64», "", none⟩], quote := "Board may ask the claimant to have" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_51 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.51», "", none⟩, rules := [{ kind := .right, who := "claimant", what := "reasonable notice of exam date, time, place, and examiner name", cond := ["Board arranges examination or test"], quote := "claimant will be provided with reasonable notice" },
+        { kind := .duty, who := "Railroad Retirement Board", what := "give examiner necessary background info about claimant's impairment", quote := "Board will also give the examiner any" }] }],
+    worded := [none] }
+
+noncomputable def c_s220_52 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.52», "a", some 0⟩, rules := [{ kind := .power, who := "Railroad Retirement Board", what := "find claimant not disabled", cond := ["claimant lacks good reason for missing consultative exam"], quote := "Board may find that the claimant is" },
+        { kind := .power, who := "Railroad Retirement Board", what := "determine individual's disability has stopped", cond := ["annuitant lacks good reason for missing consultative exam"], quote := "determine that the individual's disability has" },
+        { kind := .duty, who := "claimant", what := "notify Board before scheduled date if unable to attend exam", quote := "notify the Board as soon as possible" },
+        { kind := .duty, who := "Railroad Retirement Board", what := "schedule another exam or test", cond := ["claimant has good reason for failure to appear"], quote := "another examination or test will be scheduled" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.52», "b", some 1⟩, rules := [{ kind := .other, who := "claimant", what := "good reasons for failure to appear include illness, lack of notice, bereavement", refs := [⟨UsLaw.Cfr.T20.«s220.52», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s220.52», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s220.52», "b/3", some 4⟩, ⟨UsLaw.Cfr.T20.«s220.52», "b/4", some 5⟩], quote := "Some examples of good reasons for not" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.52», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.52», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.52», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.52», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.52», "c", some 6⟩, rules := [{ kind := .duty, who := "claimant", what := "notify Board immediately if treating physician advises against exam", quote := "Board should be notified immediately if the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s220_53 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.53», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Railroad Retirement Board", what := "consider whether additional info is readily available from medical sources", when := "deciding to purchase consultative exam", quote := "decision to purchase a consultative examination for" },
+        { kind := .duty, who := "claimant", what := "obtain information regarding claimed impairments from medical sources", when := "filing application for disability annuity", quote := "claimant will be required to obtain from" },
+        { kind := .duty, who := "Railroad Retirement Board", what := "seek clarification from medical source", cond := ["report has conflict, ambiguity, or lacks necessary info"], exc := ["source cannot or will not provide findings"], quote := "Board will seek clarification from a medical" },
+        { kind := .prohibition, who := "Railroad Retirement Board", what := "seek clarification from medical source", cond := ["clear source cannot or will not provide findings"], quote := "Board will not, however, seek clarification" },
+        { kind := .duty, who := "Railroad Retirement Board", what := "consider existing medical reports, background report, vocational history", when := "before purchasing consultative exam", quote := "Board will consider not only existing medical" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.53», "a/2", some 2⟩, rules := [{ kind := .power, who := "Railroad Retirement Board", what := "use consultative examination report to resolve conflicts or ambiguities", quote := "use the report from the consultative examination" },
+        { kind := .power, who := "Railroad Retirement Board", what := "use consultative exam to secure needed missing medical evidence", quote := "use a consultative examination to secure needed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.53», "b", some 3⟩, rules := [{ kind := .power, who := "Railroad Retirement Board", what := "purchase consultative examination", cond := ["evidence as a whole is insufficient to decide claim"], refs := [⟨UsLaw.Cfr.T20.«s220.53», "b/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s220.53», "b/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s220.53», "b/3", some 6⟩, ⟨UsLaw.Cfr.T20.«s220.53», "b/4", some 7⟩, ⟨UsLaw.Cfr.T20.«s220.53», "b/5", some 8⟩, ⟨UsLaw.Cfr.T20.«s220.53», "b/6", some 9⟩, ⟨UsLaw.Cfr.T20.«s220.53», "b/7", some 10⟩], quote := "consultative examination may be purchased when" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.53», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.53», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.53», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.53», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.53», "b/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.53», "b/6", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.53», "b/7", some 10⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s220_54 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.54», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.54», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Board", what := "not purchase consultative examination", cond := ["disabled widow(er) claim", "alleged month after 7-year period", "no earlier onset possible"], quote := "A consultative examination will not be purchased" },
+        { kind := .prohibition, who := "Board", what := "not purchase consultative examination", cond := ["disabled widow(er) claim", "7-year period expired", "file establishes not disabled before expiration"], quote := "A consultative examination will not be purchased" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.54», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board", what := "not purchase consultative examination", cond := ["substantial gainful activity performance issues unresolved"], quote := "A consultative examination will not be purchased" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.54», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Board", what := "not purchase consultative examination", cond := ["childhood disability claim", "alleged disability began after age 22"], quote := "A consultative examination will not be purchased" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.54», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Board", what := "not purchase consultative examination", cond := ["apparent impairment has at most minimal effect"], quote := "A consultative examination will not be purchased" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.54», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Board", what := "not purchase consultative examination", cond := ["childhood claim concurrent with employee's", "employee entitlement cannot be established"], quote := "A consultative examination will not be purchased" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.54», "f", some 5⟩, rules := [{ kind := .prohibition, who := "Board", what := "not purchase consultative examination", cond := ["survivors childhood disability claim", "entitlement precluded by non-disability factors"], quote := "A consultative examination will not be purchased" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s220_55 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.55», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "obtain consultative medical examinations when needed", when := "claimant requests review at reconsideration level", quote := "consultative medical examinations will be obtained" },
+        { kind := .prohibition, who := "Board", what := "not routinely obtain consultative examinations", when := "claimant requests review at reconsideration level", quote := "but not routinely." },
+        { kind := .prohibition, who := "Board", what := "avoid using initial claim physician or psychologist", exc := ["not possible"], when := "obtaining consultative examination at reconsideration", quote := "will not, if possible, be performed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.55», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "assist claimant securing treating physician medical records", cond := ["evidence substantiates denial affirmation", "claimant states treating physician considers disabled"], quote := "the Board will assist the claimant" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s220_56 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.56», "a", some 0⟩, rules := [{ kind := .duty, who := "hearings officer", what := "try resolving conflicting medical evidence", when := "medical evidence conflicts at hearing level", quote := "the hearings officer will try to resolve" },
+        { kind := .duty, who := "hearings officer", what := "explain reasoning in decision rationale", when := "resolving conflicting medical evidence", quote := "reasoning will be explained in the decision" },
+        { kind := .duty, who := "hearings officer", what := "secure additional medical evidence to resolve conflict", cond := ["resolution by comparing persuasiveness not possible"], quote := "will secure additional medical evidence" },
+        { kind := .duty, who := "hearings officer", what := "secure additional medical evidence", cond := ["file lacks necessary findings or tests"], quote := "will also secure additional medical evidence" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.56», "b", some 1⟩, rules := [{ kind := .duty, who := "hearings officer", what := "ascertain if information available from recent examination | before: requesting a consultative examination", quote := "the hearings officer will ascertain whether" },
+        { kind := .duty, who := "hearings officer", what := "request evidence from medical practitioner", cond := ["information available from recent examination"], quote := "the hearings officer will request the evidence" },
+        { kind := .duty, who := "hearings officer", what := "obtain consultative examination", cond := ["practitioner contact unproductive or no recent examination"], quote := "the hearings officer will obtain a consultative" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s220_57 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.57», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Board", what := "purchase only specific evidence needed", quote := "The Board will purchase only the specific" },
+        { kind := .prohibition, who := "Board", what := "not authorize comprehensive examination", cond := ["special tests furnish needed additional evidence"], quote := "a more comprehensive medical examination will not" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.57», "b", some 1⟩, rules := [{ kind := .duty, who := "physician or psychologist", what := "be licensed in State with appropriate qualifications", when := "selected to do examination or test", refs := [⟨UsLaw.Cfr.T20.«s220.64», "", none⟩], quote := "must indicate that the physician or psychologist" },
+        { kind := .permission, who := "physician or psychologist", what := "use support staff to help perform examination", quote := "The physician or psychologist may use support" },
+        { kind := .duty, who := "support staff", what := "meet State licensing or certification requirements", when := "helping perform examination", quote := "Any such support staff must meet" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.57», "c", some 2⟩, rules := [{ kind := .permission, who := "Board", what := "use video teleconferencing technology for psychiatric examination", cond := ["requirements of c/1 through c/7 met"], refs := [⟨UsLaw.Cfr.T20.«s220.57», "c/1", some 3⟩, ⟨UsLaw.Cfr.T20.«s220.57», "c/2", some 4⟩, ⟨UsLaw.Cfr.T20.«s220.57», "c/3", some 5⟩, ⟨UsLaw.Cfr.T20.«s220.57», "c/4", some 6⟩, ⟨UsLaw.Cfr.T20.«s220.57», "c/5", some 7⟩, ⟨UsLaw.Cfr.T20.«s220.57», "c/6", some 8⟩, ⟨UsLaw.Cfr.T20.«s220.57», "c/7", some 9⟩], quote := "Video teleconferencing technology (VTT) may be" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.57», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.57», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.57», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.57», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.57», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.57», "c/6", some 8⟩, rules := [{ kind := .right, who := "claimant", what := "refuse VTT examination without penalty", quote := "The claimant has the right to refuse" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s220.57», "c/7", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s220_58 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s220.58»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s220.58», "", none⟩, rules := [{ kind := .right, who := "claimant or representative", what := "object to examination by designated professional", quote := "A claimant or his or her representative" },
+        { kind := .duty, who := "Board", what := "schedule examination with another physician or psychologist", cond := ["good reason for objection exists"], quote := "the Board will schedule the examination with" },
+        { kind := .duty, who := "Board", what := "review allegations", cond := ["objection is physician allegedly lacks objectivity"], quote := "the Board will review the allegations." },
+        { kind := .duty, who := "Board", what := "change consultative examination to another professional", exc := ["Board or SSA previously approved professional"], when := "review of alleged lack of objectivity pending", quote := "consultative examination in such a case will" },
+        { kind := .prohibition, who := "Board", what := "not change examination", cond := ["Board or SSA previously found reports conforming"], quote := "then the Board will not change the" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s219_37, c_s219_38, c_s219_39, c_s219_4, c_s219_40, c_s219_41, c_s219_42, c_s219_43, c_s219_44, c_s219_5, c_s219_50, c_s219_51, c_s219_52, c_s219_53, c_s219_54, c_s219_55, c_s219_56, c_s219_57, c_s219_58, c_s219_59, c_s219_6, c_s219_60, c_s219_61, c_s219_62, c_s219_63, c_s219_64, c_s219_65, c_s219_7, c_s219_8, c_s219_9, c_s220_1, c_s220_10, c_s220_100, c_s220_101, c_s220_102, c_s220_103, c_s220_104, c_s220_105, c_s220_11, c_s220_110, c_s220_112, c_s220_113, c_s220_114, c_s220_115, c_s220_12, c_s220_120, c_s220_121, c_s220_125, c_s220_126, c_s220_127, c_s220_128, c_s220_129, c_s220_13, c_s220_130, c_s220_131, c_s220_132, c_s220_133, c_s220_134, c_s220_135, c_s220_14, c_s220_140, c_s220_141, c_s220_142, c_s220_143, c_s220_144, c_s220_145, c_s220_15, c_s220_16, c_s220_160, c_s220_161, c_s220_162, c_s220_163, c_s220_164, c_s220_17, c_s220_170, c_s220_171, c_s220_175, c_s220_176, c_s220_177, c_s220_178, c_s220_179, c_s220_18, c_s220_180, c_s220_181, c_s220_182, c_s220_183, c_s220_184, c_s220_185, c_s220_186, c_s220_187, c_s220_19, c_s220_2, c_s220_20, c_s220_21, c_s220_25, c_s220_26, c_s220_27, c_s220_28, c_s220_29, c_s220_3, c_s220_30, c_s220_35, c_s220_36, c_s220_37, c_s220_38, c_s220_39, c_s220_45, c_s220_46, c_s220_47, c_s220_48, c_s220_5, c_s220_50, c_s220_51, c_s220_52, c_s220_53, c_s220_54, c_s220_55, c_s220_56, c_s220_57, c_s220_58]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s218_3, c_s218_30, c_s218_35, c_s218_36, c_s218_37, c_s218_38, c_s218_39, c_s218_40, c_s218_41, c_s218_42, c_s218_43, c_s218_44, c_s218_5, c_s218_6, c_s218_7, c_s218_8, c_s218_9, c_s219_1, c_s219_2, c_s219_20, c_s219_21, c_s219_22, c_s219_23, c_s219_24, c_s219_3, c_s219_30, c_s219_31, c_s219_32, c_s219_33, c_s219_34, c_s219_35, c_s219_36, c_s219_37, c_s219_38, c_s219_39, c_s219_4, c_s219_40, c_s219_41, c_s219_42, c_s219_43, c_s219_44, c_s219_5, c_s219_50, c_s219_51, c_s219_52, c_s219_53, c_s219_54, c_s219_55, c_s219_56, c_s219_57, c_s219_58, c_s219_59, c_s219_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s219_60, c_s219_61, c_s219_62, c_s219_63, c_s219_64, c_s219_65, c_s219_7, c_s219_8, c_s219_9, c_s220_1, c_s220_10, c_s220_100, c_s220_101, c_s220_102, c_s220_103, c_s220_104, c_s220_105, c_s220_11, c_s220_110, c_s220_112, c_s220_113, c_s220_114, c_s220_115, c_s220_12, c_s220_120, c_s220_121, c_s220_125, c_s220_126, c_s220_127, c_s220_128, c_s220_129, c_s220_13, c_s220_130, c_s220_131, c_s220_132, c_s220_133, c_s220_134, c_s220_135, c_s220_14, c_s220_140, c_s220_141, c_s220_142, c_s220_143, c_s220_144, c_s220_145].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s220_15, c_s220_16, c_s220_160, c_s220_161, c_s220_162, c_s220_163, c_s220_164, c_s220_17, c_s220_170, c_s220_171, c_s220_175, c_s220_176, c_s220_177, c_s220_178, c_s220_179, c_s220_18, c_s220_180, c_s220_181, c_s220_182, c_s220_183, c_s220_184, c_s220_185].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s219_37, c_s219_38, c_s219_39, c_s219_4, c_s219_40, c_s219_41, c_s219_42, c_s219_43, c_s219_44, c_s219_5, c_s219_50, c_s219_51, c_s219_52, c_s219_53, c_s219_54, c_s219_55, c_s219_56, c_s219_57, c_s219_58, c_s219_59, c_s219_6, c_s219_60, c_s219_61, c_s219_62, c_s219_63, c_s219_64, c_s219_65, c_s219_7, c_s219_8, c_s219_9, c_s220_1, c_s220_10, c_s220_100, c_s220_101, c_s220_102, c_s220_103, c_s220_104, c_s220_105, c_s220_11, c_s220_110, c_s220_112, c_s220_113, c_s220_114, c_s220_115, c_s220_12, c_s220_120, c_s220_121, c_s220_125, c_s220_126, c_s220_127, c_s220_128, c_s220_129, c_s220_13, c_s220_130, c_s220_131, c_s220_132, c_s220_133].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s220_134, c_s220_135, c_s220_14, c_s220_140, c_s220_141, c_s220_142, c_s220_143, c_s220_144, c_s220_145, c_s220_15, c_s220_16, c_s220_160, c_s220_161, c_s220_162, c_s220_163, c_s220_164, c_s220_17, c_s220_170, c_s220_171, c_s220_175, c_s220_176, c_s220_177, c_s220_178, c_s220_179, c_s220_18, c_s220_180, c_s220_181, c_s220_182, c_s220_183, c_s220_184, c_s220_185, c_s220_186, c_s220_187, c_s220_19, c_s220_2, c_s220_20, c_s220_21, c_s220_25, c_s220_26, c_s220_27, c_s220_28, c_s220_29, c_s220_3, c_s220_30, c_s220_35, c_s220_36, c_s220_37, c_s220_38, c_s220_39, c_s220_45].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s220_46, c_s220_47, c_s220_48, c_s220_5, c_s220_50, c_s220_51, c_s220_52, c_s220_53, c_s220_54, c_s220_55, c_s220_56, c_s220_57, c_s220_58].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T20.N27

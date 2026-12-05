@@ -4,19 +4,26 @@ import UsLaw.Cfr.T13.S1
 import UsLaw.Cfr.T13.S2
 import UsLaw.Cfr.T13.S3
 import UsLaw.Cfr.T37.S0
+import UsLaw.Cfr.T37.S1
 import UsLaw.Usc.T10.S0
-import UsLaw.Usc.T12.S3
-import UsLaw.Usc.T15.S2
-import UsLaw.Usc.T15.S4
+import UsLaw.Usc.T12.S2
+import UsLaw.Usc.T15.S1
+import UsLaw.Usc.T15.S6
 import UsLaw.Usc.T26.S1
-import UsLaw.Usc.T28.S2
-import UsLaw.Usc.T42.S20
-import UsLaw.Usc.T43.S3
-import UsLaw.Usc.T43.S4
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T28.S1
+import UsLaw.Usc.T42.S32
+import UsLaw.Usc.T43.S1
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T13.N7
 open UsLaw
+
+noncomputable def c_s121_602 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s121.602»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s121.602», "", none⟩, rules := [{ kind := .duty, who := "8(a) BD applicant", what := "be small for primary industry when certified", when := "at time SBA certifies for admission", quote := "must be small for its primary" }] }],
+    worded := [none] }
 
 noncomputable def c_s121_603 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s121.603»,
@@ -214,139 +221,6 @@ noncomputable def c_s123_10 : Coverage :=
         { kind := .effect, who := "borrower", what := "reduce disaster loan eligibility by amount of voluntary payment to lienholder", cond := ["voluntarily paying insurance proceeds to lienholder"], quote := "your loan eligibility is reduced by" }] }],
     worded := [none] }
 
-noncomputable def c_s123_11 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s123.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "borrower", what := "pledge collateral for economic injury disaster loan of $50,000 or less", amt := "$50,000", quote := "not require the borrower to pledge" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "a/2/i", some 3⟩, rules := [{ kind := .exemption, who := "borrower", what := "pledge collateral for physical disaster loan of $50,000 or less", cond := ["declared major disaster under § 123.3(a)(1) or (2)"], amt := "$50,000", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T13.«s123.3», "a/2", some 2⟩], quote := "physical disaster business loan of $50,000" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "a/2/ii", some 4⟩, rules := [{ kind := .exemption, who := "borrower", what := "pledge collateral for physical disaster loan of $14,000 or less", cond := ["declared disaster under § 123.3(a)(3) or (6)"], amt := "$14,000", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T13.«s123.3», "a/6", some 9⟩], quote := "physical disaster business loan of $14,000" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "a/3", some 5⟩, rules := [{ kind := .other, who := "borrower", what := "apply collateral requirements for IDAP loans under Subpart H", refs := [⟨UsLaw.Cfr.T13.«s123.11», "a/3", some 5⟩], quote := "Collateral requirements for IDAP loans are" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "a/4", some 6⟩, rules := [{ kind := .exemption, who := "borrower", what := "pledge collateral for Military Reservist EIDL of $50,000 or less", amt := "$50,000", refs := [⟨UsLaw.Cfr.T13.«s123.513», "", none⟩], quote := "pledge collateral to secure a loan" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "b", some 7⟩, rules := [{ kind := .duty, who := "borrower", what := "provide available collateral determined by SBA for loans exceeding threshold amounts", quote := "you will be required to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "c", some 8⟩, rules := [{ kind := .duty, who := "SBA", what := "aggregate physical loans and aggregate economic injury loans across single disaster", quote := "SBA will add up all physical" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "d", some 9⟩, rules := [{ kind := .prohibition, who := "SBA", what := "not decline loan for lacking collateral if reasonably sure of repayment", quote := "SBA will not decline a loan" },
-        { kind := .power, who := "SBA", what := "decline or cancel loan if borrower refuses to pledge available collateral", quote := "SBA may decline or cancel your" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s123_12 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s123.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s123.12», "", none⟩, rules := [{ kind := .duty, who := "borrower", what := "retain records of SBA loan financed transactions for 3 years", when := "3 years after final disbursement", quote := "You must retain complete records of" },
-        { kind := .duty, who := "borrower", what := "maintain current and accurate books of account", cond := ["physical disaster business or economic injury loan"], quote := "you must also maintain current and" },
-        { kind := .duty, who := "borrower", what := "retain books and records for 3 years after maturity or payoff", when := "earlier of maturity plus extensions or payoff", quote := "You must retain applicable books and" },
-        { kind := .duty, who := "borrower", what := "make books and records available for inspection and permit asset appraisal", quote := "You must make available to SBA" }] }],
-    worded := [none] }
-
-noncomputable def c_s123_13 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s123.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "a", some 0⟩, rules := [{ kind := .duty, who := "SBA", what := "notify applicant in writing with specific reasons for denial", cond := ["denying loan application"], quote := "SBA will notify you in writing" },
-        { kind := .right, who := "applicant", what := "present overcoming information and request reconsideration in writing", exc := ["declined due to size"], quote := "has the right to present information" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "appeal size decline only under part 121", quote := "can only be appealed as set" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "c", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "deliver reconsideration request to DAPDC within six months of notice", when := "within six months of notice", quote := "within six months of the date" },
-        { kind := .duty, who := "applicant", what := "submit new loan application if reconsideration requested after six months", when := "after six months", quote := "a new loan application is required" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include all significant new overcoming information in reconsideration request", quote := "A request for reconsideration must contain" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "e", some 4⟩, rules := [{ kind := .right, who := "applicant", what := "appeal second decline in writing to DAPDC Director within 30 days", when := "within 30 days of decline", quote := "have the right to appeal in" },
-        { kind := .duty, who := "applicant", what := "state appeal and provide specific reversal reasons in appeal request", quote := "Your request must state that you" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "f/1", some 6⟩, rules := [{ kind := .effect, who := "DAPDC Director decision", what := "not final if DAPDC Director lacks authority to approve loan", quote := "does not have the authority to" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "f/2", some 7⟩, rules := [{ kind := .effect, who := "DAPDC Director decision", what := "not final if DAPDC Director refers matter to AA/DA", quote := "refers the matter to the SBA" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "f/3", some 8⟩, rules := [{ kind := .effect, who := "DAPDC Director decision", what := "not final if AA/DA requests matter forwarded for final consideration", quote := "forward the matter to him or" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "f/4", some 9⟩, rules := [{ kind := .effect, who := "DAPDC Director decision", what := "not final if SBA Administrator chooses to review and decide", quote := "Administrator, solely within the Administrator's discretion," }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "g", some 10⟩, rules := [{ kind := .exemption, who := "IDAP loan", what := "apply section 123.13", refs := [⟨UsLaw.Cfr.T13.«s123.13», "", none⟩], quote := "This section does not apply to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s123_2 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s123.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s123.2», "a", some 0⟩, rules := [{ kind := .power, who := "SBA", what := "offer low interest loans and IDAP loans", refs := [⟨UsLaw.Cfr.T13.«s123.2», "a", some 0⟩], quote := "SBA offers low interest, fixed rate" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.2», "b", some 1⟩, rules := [{ kind := .definition, who := "disaster declarations", what := "official notices that geographic areas have been damaged", refs := [⟨UsLaw.Cfr.T13.«s123.2», "b", some 1⟩], quote := "Disaster declarations are official notices recognizing" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s123_3 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s123.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/1", some 1⟩, rules := [{ kind := .power, who := "President", what := "declare Major Disaster authorizing Federal Assistance", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/1", some 1⟩], quote := "The President declares a Major Disaster" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "private nonprofit facility", what := "apply to SBA for loan assistance before FEMA grant", cond := ["Major Disaster limited to public assistance"], refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/2", some 2⟩], quote := "must first apply to SBA for" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/3", some 3⟩, rules := [{ kind := .power, who := "SBA", what := "make physical disaster declaration based on physical damage", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T13.«s123.3», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T13.«s123.3», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T13.«s123.3», "a/3/iii", some 6⟩], quote := "SBA makes a physical disaster declaration" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/3/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/3/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/3/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/4", some 7⟩, rules := [{ kind := .power, who := "SBA", what := "make economic injury disaster declaration upon USDA determination", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/4", some 7⟩], quote := "SBA makes an economic injury disaster" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/5", some 8⟩, rules := [{ kind := .power, who := "SBA", what := "make economic injury disaster declaration based on state certification", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/5", some 8⟩], quote := "SBA makes an economic injury declaration" },
-        { kind := .duty, who := "SBA", what := "respond in writing with decision within 30 days", when := "within 30 days of certification", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/5", some 8⟩], quote := "it shall respond in writing with" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/6", some 9⟩, rules := [{ kind := .power, who := "SBA", what := "make physical disaster declaration in rural area", cond := ["President declared Major Disaster without individual assistance", "significant damage incurred"], refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/6", some 9⟩, ⟨UsLaw.Cfr.T13.«s123.3», "a/6/i", some 10⟩, ⟨UsLaw.Cfr.T13.«s123.3», "a/6/ii", some 11⟩], quote := "SBA makes a physical disaster declaration" },
-        { kind := .definition, who := "rural area", what := "county or political subdivision designated rural by Census", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/6", some 9⟩], quote := "Rural area means any county or" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/6/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/6/ii", some 11⟩, rules := [{ kind := .definition, who := "significant damage", what := "uninsured losses of at least 40 percent", amt := "40%", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/6/ii", some 11⟩], quote := "Significant damage means uninsured losses of" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/7", some 12⟩, rules := [{ kind := .power, who := "SBA", what := "make economic injury declaration upon Presidential emergency determination", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/7", some 12⟩], quote := "response to a determination of an" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "b", some 13⟩, rules := [{ kind := .duty, who := "SBA", what := "publish notice of disaster declaration in Federal Register", refs := [⟨UsLaw.Cfr.T13.«s123.3», "b", some 13⟩], quote := "SBA publishes notice of any disaster" },
-        { kind := .duty, who := "SBA", what := "inform potential loan applicants using local media", refs := [⟨UsLaw.Cfr.T13.«s123.3», "b", some 13⟩], quote := "SBA will use the local media" },
-        { kind := .permission, who := "SBA", what := "accept late applications resulting from substantial causes", refs := [⟨UsLaw.Cfr.T13.«s123.3», "b", some 13⟩], quote := "SBA will accept applications after the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s123_4 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s123.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s123.4», "", none⟩, rules := [{ kind := .effect, who := "disaster declaration", what := "define affected geographical areas", refs := [⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "Each disaster declaration defines the geographical" },
-        { kind := .right, who := "survivors in declared disaster area", what := "eligible to apply for SBA disaster loans", refs := [⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "Only those survivors located in the" },
-        { kind := .power, who := "FEMA", what := "define disaster area for presidential major disaster", refs := [⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "Federal Emergency Management Agency defines the" },
-        { kind := .permission, who := "SBA", what := "make economic injury and IDAP loans in contiguous counties", exc := ["major disaster authorizes public assistance only"], refs := [⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "may be made for survivors in" },
-        { kind := .effect, who := "SBA disaster declarations", what := "include contiguous counties", exc := ["rural disaster declarations"], refs := [⟨UsLaw.Cfr.T13.«s123.3», "", none⟩, ⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "include contiguous counties for both physical" },
-        { kind := .definition, who := "contiguous counties or other political subdivisions", what := "land areas abutting declared area without exceeding 5 miles separation", amt := "5 miles", refs := [⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "Contiguous counties or other political subdivisions" },
-        { kind := .effect, who := "isolated island chains", what := "designated as contiguous to each other", refs := [⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "island chains, including Hawai'i, the" },
-        { kind := .effect, who := "disaster area for Presidential emergency", what := "include each State or subdivision in emergency determination", refs := [⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "disaster area shall include each State" }] }],
-    worded := [none] }
-
-noncomputable def c_s123_5 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s123.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s123.5», "a", some 0⟩, rules := [{ kind := .power, who := "SBA", what := "offer Section 7(b) disaster loans", refs := [⟨UsLaw.Usc.T15.«s636», "b", some 647⟩, ⟨UsLaw.Cfr.T13.«s123.5», "a", some 0⟩], quote := "SBA offers four kinds of disaster" },
-        { kind := .prohibition, who := "SBA", what := "exceed 90 percent share in participation loan", amt := "90%", refs := [⟨UsLaw.Cfr.T13.«s123.5», "a", some 0⟩], quote := "share in that loan may not" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.5», "b", some 1⟩, rules := [{ kind := .power, who := "SBA", what := "offer IDAP loans under Section 42", refs := [⟨UsLaw.Usc.T15.«s657n», "", none⟩, ⟨UsLaw.Cfr.T13.«s123.5», "b", some 1⟩], quote := "SBA also offers IDAP loans as" },
-        { kind := .effect, who := "SBA share in IDAP loan", what := "equal 85 percent", amt := "85%", refs := [⟨UsLaw.Cfr.T13.«s123.5», "b", some 1⟩], quote := "share in an IDAP loan is" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s123_6 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s123.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s123.6», "", none⟩, rules := [{ kind := .duty, who := "SBA", what := "require assurance borrower can repay loan and has satisfactory character", quote := "There must be reasonable assurance that" },
-        { kind := .prohibition, who := "SBA", what := "not make loan if repayment depends upon sale of collateral", quote := "SBA will not make a loan" },
-        { kind := .prohibition, who := "SBA", what := "not make loan if engaged in producing or distributing obscene product", quote := "SBA is prohibited by statute from" }] }],
-    worded := [none] }
-
-noncomputable def c_s123_7 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s123.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s123.7», "", none⟩, rules := [{ kind := .duty, who := "borrower", what := "use disaster loans to restore or replace damaged property", quote := "You must use disaster loans to" }] }],
-    worded := [none] }
-
-noncomputable def c_s123_8 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s123.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s123.8», "", none⟩, rules := [{ kind := .prohibition, who := "SBA", what := "not charge points, closing, or servicing fees on 7(b) loans", refs := [⟨UsLaw.Cfr.T13.«s123.8», "", none⟩], quote := "SBA does not charge points, closing," },
-        { kind := .duty, who := "borrower", what := "pay third-party closing costs on disaster loans", quote := "You will be responsible for payment" },
-        { kind := .duty, who := "SBA", what := "charge guarantee fee to participating financial institution on 7(b) loan", quote := "SBA will charge a guarantee fee" },
-        { kind := .permission, who := "financial institution", what := "recover SBA guarantee fee from borrower", quote := "which then may recover the guarantee" },
-        { kind := .prohibition, who := "SBA", what := "not charge guarantee fee for section 42 IDAP loan", quote := "SBA does not charge a guarantee fee" }] }],
-    worded := [none] }
-
-noncomputable def c_s123_9 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s123.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s123.9», "a", some 0⟩, rules := [{ kind := .duty, who := "SBA", what := "issue loan authorization specifying amount, terms, collateral, and permitted use", when := "upon approving application", quote := "it issues a loan authorization which" },
-        { kind := .penalty, who := "borrower", what := "pay SBA 1.5 times disbursed proceeds", cond := ["wrongfully misapplying 7(b) disaster loan proceeds"], amt := "1.5 * disbursed proceeds", quote := "liable to SBA for one and" },
-        { kind := .definition, who := "wrongful misapplication", what := "willful use of loan proceeds without approval contrary to loan authorization", quote := "Wrongful misapplication means the willful use" },
-        { kind := .effect, who := "borrower", what := "deem failure to use proceeds for 60 days wrongful misapplication", when := "60 days after disbursement check", quote := "non-use also is considered a wrongful" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.9», "b", some 1⟩, rules := [{ kind := .duty, who := "SBA", what := "notify borrower by certified mail at last known address", when := "learning of possible misapplication", quote := "SBA will notify you at your" },
-        { kind := .right, who := "borrower", what := "receive at least 30 days to submit evidence disproving misapplication", amt := "at least 30 days", quote := "You will be given at least" },
-        { kind := .effect, who := "borrower", what := "deem failure to respond in time an admission of misapplied proceeds", quote := "Any failure to respond in time" },
-        { kind := .duty, who := "SBA", what := "cancel undisbursed proceeds, call loan, and begin collection measures", cond := ["finding wrongful misapplication"], quote := "it will cancel any undisbursed loan" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.9», "c", some 2⟩, rules := [{ kind := .penalty, who := "borrower", what := "face criminal prosecution or civil or administrative action", cond := ["misapplying loan proceeds under this Part"], quote := "you may face criminal prosecution or" }] }],
-    worded := [some 0, some 1, some 2] }
-
 noncomputable def c_s123_100 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s123.100»,
     items := [
@@ -449,6 +323,49 @@ noncomputable def c_s123_108 : Coverage :=
         { kind := .permission, who := "SBA", what := "refer applicant to state, local, or other agencies", cond := ["additional disaster assistance is available"], quote := "SBA may refer you to the appropriate agency" }] }],
     worded := [none] }
 
+noncomputable def c_s123_11 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s123.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "borrower", what := "pledge collateral for economic injury disaster loan of $50,000 or less", amt := "$50,000", quote := "not require the borrower to pledge" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "a/2/i", some 3⟩, rules := [{ kind := .exemption, who := "borrower", what := "pledge collateral for physical disaster loan of $50,000 or less", cond := ["declared major disaster under § 123.3(a)(1) or (2)"], amt := "$50,000", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T13.«s123.3», "a/2", some 2⟩], quote := "physical disaster business loan of $50,000" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "a/2/ii", some 4⟩, rules := [{ kind := .exemption, who := "borrower", what := "pledge collateral for physical disaster loan of $14,000 or less", cond := ["declared disaster under § 123.3(a)(3) or (6)"], amt := "$14,000", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T13.«s123.3», "a/6", some 9⟩], quote := "physical disaster business loan of $14,000" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "a/3", some 5⟩, rules := [{ kind := .other, who := "borrower", what := "apply collateral requirements for IDAP loans under Subpart H", refs := [⟨UsLaw.Cfr.T13.«s123.11», "a/3", some 5⟩], quote := "Collateral requirements for IDAP loans are" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "a/4", some 6⟩, rules := [{ kind := .exemption, who := "borrower", what := "pledge collateral for Military Reservist EIDL of $50,000 or less", amt := "$50,000", refs := [⟨UsLaw.Cfr.T13.«s123.513», "", none⟩], quote := "pledge collateral to secure a loan" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "b", some 7⟩, rules := [{ kind := .duty, who := "borrower", what := "provide available collateral determined by SBA for loans exceeding threshold amounts", quote := "you will be required to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "c", some 8⟩, rules := [{ kind := .duty, who := "SBA", what := "aggregate physical loans and aggregate economic injury loans across single disaster", quote := "SBA will add up all physical" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.11», "d", some 9⟩, rules := [{ kind := .prohibition, who := "SBA", what := "not decline loan for lacking collateral if reasonably sure of repayment", quote := "SBA will not decline a loan" },
+        { kind := .power, who := "SBA", what := "decline or cancel loan if borrower refuses to pledge available collateral", quote := "SBA may decline or cancel your" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s123_12 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s123.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s123.12», "", none⟩, rules := [{ kind := .duty, who := "borrower", what := "retain records of SBA loan financed transactions for 3 years", when := "3 years after final disbursement", quote := "You must retain complete records of" },
+        { kind := .duty, who := "borrower", what := "maintain current and accurate books of account", cond := ["physical disaster business or economic injury loan"], quote := "you must also maintain current and" },
+        { kind := .duty, who := "borrower", what := "retain books and records for 3 years after maturity or payoff", when := "earlier of maturity plus extensions or payoff", quote := "You must retain applicable books and" },
+        { kind := .duty, who := "borrower", what := "make books and records available for inspection and permit asset appraisal", quote := "You must make available to SBA" }] }],
+    worded := [none] }
+
+noncomputable def c_s123_13 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s123.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "a", some 0⟩, rules := [{ kind := .duty, who := "SBA", what := "notify applicant in writing with specific reasons for denial", cond := ["denying loan application"], quote := "SBA will notify you in writing" },
+        { kind := .right, who := "applicant", what := "present overcoming information and request reconsideration in writing", exc := ["declined due to size"], quote := "has the right to present information" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "appeal size decline only under part 121", quote := "can only be appealed as set" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "c", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "deliver reconsideration request to DAPDC within six months of notice", when := "within six months of notice", quote := "within six months of the date" },
+        { kind := .duty, who := "applicant", what := "submit new loan application if reconsideration requested after six months", when := "after six months", quote := "a new loan application is required" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include all significant new overcoming information in reconsideration request", quote := "A request for reconsideration must contain" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "e", some 4⟩, rules := [{ kind := .right, who := "applicant", what := "appeal second decline in writing to DAPDC Director within 30 days", when := "within 30 days of decline", quote := "have the right to appeal in" },
+        { kind := .duty, who := "applicant", what := "state appeal and provide specific reversal reasons in appeal request", quote := "Your request must state that you" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "f/1", some 6⟩, rules := [{ kind := .effect, who := "DAPDC Director decision", what := "not final if DAPDC Director lacks authority to approve loan", quote := "does not have the authority to" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "f/2", some 7⟩, rules := [{ kind := .effect, who := "DAPDC Director decision", what := "not final if DAPDC Director refers matter to AA/DA", quote := "refers the matter to the SBA" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "f/3", some 8⟩, rules := [{ kind := .effect, who := "DAPDC Director decision", what := "not final if AA/DA requests matter forwarded for final consideration", quote := "forward the matter to him or" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "f/4", some 9⟩, rules := [{ kind := .effect, who := "DAPDC Director decision", what := "not final if SBA Administrator chooses to review and decide", quote := "Administrator, solely within the Administrator's discretion," }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.13», "g", some 10⟩, rules := [{ kind := .exemption, who := "IDAP loan", what := "apply section 123.13", refs := [⟨UsLaw.Cfr.T13.«s123.13», "", none⟩], quote := "This section does not apply to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
 noncomputable def c_s123_14 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s123.14»,
     items := [
@@ -497,6 +414,13 @@ noncomputable def c_s123_19 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s123.19», "", none⟩, rules := [{ kind := .power, who := "SBA", what := "consider loan increase request essential for continuation due to unforeseen events", quote := "SBA will consider your request for" },
         { kind := .duty, who := "borrower", what := "relate economic injury loan increase request to original disaster", quote := "increase in the loan amount must" }] }],
     worded := [none] }
+
+noncomputable def c_s123_2 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s123.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s123.2», "a", some 0⟩, rules := [{ kind := .power, who := "SBA", what := "offer low interest loans and IDAP loans", refs := [⟨UsLaw.Cfr.T13.«s123.2», "a", some 0⟩], quote := "SBA offers low interest, fixed rate" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.2», "b", some 1⟩, rules := [{ kind := .definition, who := "disaster declarations", what := "official notices that geographic areas have been damaged", refs := [⟨UsLaw.Cfr.T13.«s123.2», "b", some 1⟩], quote := "Disaster declarations are official notices recognizing" }] }],
+    worded := [some 0, some 1] }
 
 noncomputable def c_s123_20 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s123.20»,
@@ -588,6 +512,29 @@ noncomputable def c_s123_22 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s123.22», "", none⟩, rules := [{ kind := .effect, who := "invalid or unenforceable provision", what := "construed to give maximum lawful effect or severed from remainder", quote := "construed so as to continue to" }] }],
     worded := [none] }
 
+noncomputable def c_s123_3 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s123.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/1", some 1⟩, rules := [{ kind := .power, who := "President", what := "declare Major Disaster authorizing Federal Assistance", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/1", some 1⟩], quote := "The President declares a Major Disaster" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "private nonprofit facility", what := "apply to SBA for loan assistance before FEMA grant", cond := ["Major Disaster limited to public assistance"], refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/2", some 2⟩], quote := "must first apply to SBA for" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/3", some 3⟩, rules := [{ kind := .power, who := "SBA", what := "make physical disaster declaration based on physical damage", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/3", some 3⟩, ⟨UsLaw.Cfr.T13.«s123.3», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T13.«s123.3», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T13.«s123.3», "a/3/iii", some 6⟩], quote := "SBA makes a physical disaster declaration" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/3/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/4", some 7⟩, rules := [{ kind := .power, who := "SBA", what := "make economic injury disaster declaration upon USDA determination", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/4", some 7⟩], quote := "SBA makes an economic injury disaster" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/5", some 8⟩, rules := [{ kind := .power, who := "SBA", what := "make economic injury disaster declaration based on state certification", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/5", some 8⟩], quote := "SBA makes an economic injury declaration" },
+        { kind := .duty, who := "SBA", what := "respond in writing with decision within 30 days", when := "within 30 days of certification", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/5", some 8⟩], quote := "it shall respond in writing with" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/6", some 9⟩, rules := [{ kind := .power, who := "SBA", what := "make physical disaster declaration in rural area", cond := ["President declared Major Disaster without individual assistance", "significant damage incurred"], refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/6", some 9⟩, ⟨UsLaw.Cfr.T13.«s123.3», "a/6/i", some 10⟩, ⟨UsLaw.Cfr.T13.«s123.3», "a/6/ii", some 11⟩], quote := "SBA makes a physical disaster declaration" },
+        { kind := .definition, who := "rural area", what := "county or political subdivision designated rural by Census", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/6", some 9⟩], quote := "Rural area means any county or" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/6/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/6/ii", some 11⟩, rules := [{ kind := .definition, who := "significant damage", what := "uninsured losses of at least 40 percent", amt := "40%", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/6/ii", some 11⟩], quote := "Significant damage means uninsured losses of" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "a/7", some 12⟩, rules := [{ kind := .power, who := "SBA", what := "make economic injury declaration upon Presidential emergency determination", refs := [⟨UsLaw.Cfr.T13.«s123.3», "a/7", some 12⟩], quote := "response to a determination of an" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.3», "b", some 13⟩, rules := [{ kind := .duty, who := "SBA", what := "publish notice of disaster declaration in Federal Register", refs := [⟨UsLaw.Cfr.T13.«s123.3», "b", some 13⟩], quote := "SBA publishes notice of any disaster" },
+        { kind := .duty, who := "SBA", what := "inform potential loan applicants using local media", refs := [⟨UsLaw.Cfr.T13.«s123.3», "b", some 13⟩], quote := "SBA will use the local media" },
+        { kind := .permission, who := "SBA", what := "accept late applications resulting from substantial causes", refs := [⟨UsLaw.Cfr.T13.«s123.3», "b", some 13⟩], quote := "SBA will accept applications after the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
 noncomputable def c_s123_300 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s123.300»,
     items := [
@@ -650,6 +597,28 @@ noncomputable def c_s123_304 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s123.304», "", none⟩, rules := [{ kind := .effect, who := "single corporate group", what := "aggregate COVID EIDL loans capped at $10,000,000", amt := "$10,000,000", quote := "Entities that are part of a single" },
         { kind := .definition, who := "single corporate group", what := "entities majority owned directly or indirectly by common parent", quote := "entities are part of a single corporate" }] }],
     worded := [none] }
+
+noncomputable def c_s123_4 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s123.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s123.4», "", none⟩, rules := [{ kind := .effect, who := "disaster declaration", what := "define affected geographical areas", refs := [⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "Each disaster declaration defines the geographical" },
+        { kind := .right, who := "survivors in declared disaster area", what := "eligible to apply for SBA disaster loans", refs := [⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "Only those survivors located in the" },
+        { kind := .power, who := "FEMA", what := "define disaster area for presidential major disaster", refs := [⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "Federal Emergency Management Agency defines the" },
+        { kind := .permission, who := "SBA", what := "make economic injury and IDAP loans in contiguous counties", exc := ["major disaster authorizes public assistance only"], refs := [⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "may be made for survivors in" },
+        { kind := .effect, who := "SBA disaster declarations", what := "include contiguous counties", exc := ["rural disaster declarations"], refs := [⟨UsLaw.Cfr.T13.«s123.3», "", none⟩, ⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "include contiguous counties for both physical" },
+        { kind := .definition, who := "contiguous counties or other political subdivisions", what := "land areas abutting declared area without exceeding 5 miles separation", amt := "5 miles", refs := [⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "Contiguous counties or other political subdivisions" },
+        { kind := .effect, who := "isolated island chains", what := "designated as contiguous to each other", refs := [⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "island chains, including Hawai'i, the" },
+        { kind := .effect, who := "disaster area for Presidential emergency", what := "include each State or subdivision in emergency determination", refs := [⟨UsLaw.Cfr.T13.«s123.4», "", none⟩], quote := "disaster area shall include each State" }] }],
+    worded := [none] }
+
+noncomputable def c_s123_5 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s123.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s123.5», "a", some 0⟩, rules := [{ kind := .power, who := "SBA", what := "offer Section 7(b) disaster loans", refs := [⟨UsLaw.Usc.T15.«s636», "b", some 647⟩, ⟨UsLaw.Cfr.T13.«s123.5», "a", some 0⟩], quote := "SBA offers four kinds of disaster" },
+        { kind := .prohibition, who := "SBA", what := "exceed 90 percent share in participation loan", amt := "90%", refs := [⟨UsLaw.Cfr.T13.«s123.5», "a", some 0⟩], quote := "share in that loan may not" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.5», "b", some 1⟩, rules := [{ kind := .power, who := "SBA", what := "offer IDAP loans under Section 42", refs := [⟨UsLaw.Usc.T15.«s657n», "", none⟩, ⟨UsLaw.Cfr.T13.«s123.5», "b", some 1⟩], quote := "SBA also offers IDAP loans as" },
+        { kind := .effect, who := "SBA share in IDAP loan", what := "equal 85 percent", amt := "85%", refs := [⟨UsLaw.Cfr.T13.«s123.5», "b", some 1⟩], quote := "share in an IDAP loan is" }] }],
+    worded := [some 0, some 1] }
 
 noncomputable def c_s123_500 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s123.500»,
@@ -783,6 +752,20 @@ noncomputable def c_s123_513 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s123.513», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "provide available collateral for loans over $50,000", cond := ["loan > $50,000"], amt := "> $50,000", quote := "required to provide available collateral such" }] }],
     worded := [none] }
 
+noncomputable def c_s123_6 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s123.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s123.6», "", none⟩, rules := [{ kind := .duty, who := "SBA", what := "require assurance borrower can repay loan and has satisfactory character", quote := "There must be reasonable assurance that" },
+        { kind := .prohibition, who := "SBA", what := "not make loan if repayment depends upon sale of collateral", quote := "SBA will not make a loan" },
+        { kind := .prohibition, who := "SBA", what := "not make loan if engaged in producing or distributing obscene product", quote := "SBA is prohibited by statute from" }] }],
+    worded := [none] }
+
+noncomputable def c_s123_7 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s123.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s123.7», "", none⟩, rules := [{ kind := .duty, who := "borrower", what := "use disaster loans to restore or replace damaged property", quote := "You must use disaster loans to" }] }],
+    worded := [none] }
+
 noncomputable def c_s123_700 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s123.700»,
     items := [
@@ -852,12 +835,12 @@ noncomputable def c_s123_703 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s123.703», "b/1", some 2⟩, rules := [{ kind := .effect, who := "IDAP loan", what := "principal limited to losses minus Other Recoveries", cond := ["disaster losses <= $25,000"], amt := "<= $25,000", quote := "must not exceed the amount of" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s123.703», "b/2", some 3⟩, rules := [{ kind := .effect, who := "IDAP loan", what := "principal limited to $25,000 minus Other Recoveries", cond := ["disaster losses > $25,000"], amt := "<= $25,000", quote := "must not exceed $25,000 minus" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s123.703», "c", some 4⟩, rules := [{ kind := .duty, who := "IDAP Lender", what := "disburse loan and adjust for Other Recoveries", quote := "decrease the approved amount of the" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.703», "d", some 5⟩, rules := [{ kind := .procedure, who := "IDAP Borrower", what := "repay interest during Initial Period and amortize later", refs := [⟨UsLaw.Cfr.T13.«s123.703», "h", some 9⟩], quote := "pay interest only on the disbursed" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.703», "e", some 6⟩, rules := [{ kind := .power, who := "SBA", what := "publish maximum interest rates in Federal Register", quote := "published by SBA in the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.703», "f", some 7⟩, rules := [{ kind := .prohibition, who := "small business", what := "obtain more than one IDAP loan per disaster", refs := [⟨UsLaw.Cfr.T13.«s120.151», "", none⟩], quote := "obtain more than one IDAP loan" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.703», "g", some 8⟩, rules := [{ kind := .duty, who := "owner", what := "guarantee loan if holding 20 percent interest", amt := ">= 20%", quote := "least a 20 percent ownership" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s123.703», "h", some 9⟩, rules := [{ kind := .duty, who := "IDAP Borrower", what := "promptly remit Other Recoveries to IDAP Lender", quote := "promptly remit the proceeds of Other" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T13.«s123.703», "d", some 5⟩, rules := [{ kind := .procedure, who := "IDAP Borrower", what := "repay interest during Initial Period and amortize later", refs := [⟨UsLaw.Cfr.T13.«s123.703», "h", some 13⟩], quote := "pay interest only on the disbursed" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.703», "e", some 8⟩, rules := [{ kind := .power, who := "SBA", what := "publish maximum interest rates in Federal Register", quote := "published by SBA in the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.703», "f", some 11⟩, rules := [{ kind := .prohibition, who := "small business", what := "obtain more than one IDAP loan per disaster", refs := [⟨UsLaw.Cfr.T13.«s120.151», "", none⟩], quote := "obtain more than one IDAP loan" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.703», "g", some 12⟩, rules := [{ kind := .duty, who := "owner", what := "guarantee loan if holding 20 percent interest", amt := ">= 20%", quote := "least a 20 percent ownership" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.703», "h", some 13⟩, rules := [{ kind := .duty, who := "IDAP Borrower", what := "promptly remit Other Recoveries to IDAP Lender", quote := "promptly remit the proceeds of Other" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 8, some 11, some 12, some 13] }
 
 noncomputable def c_s123_704 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s123.704»,
@@ -925,6 +908,16 @@ noncomputable def c_s123_706 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s123.706», "h/i", some 8⟩, rules := [{ kind := .other, who := "IDAP Lender", what := "subject to supervision and enforcement in subpart I", refs := [⟨UsLaw.Cfr.T13.«s120.1000», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.1600», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.460», "", none⟩, ⟨UsLaw.Cfr.T13.«s120.490», "", none⟩], quote := "subject to the supervision and enforcement" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
+noncomputable def c_s123_8 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s123.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s123.8», "", none⟩, rules := [{ kind := .prohibition, who := "SBA", what := "not charge points, closing, or servicing fees on 7(b) loans", refs := [⟨UsLaw.Cfr.T13.«s123.8», "", none⟩], quote := "SBA does not charge points, closing," },
+        { kind := .duty, who := "borrower", what := "pay third-party closing costs on disaster loans", quote := "You will be responsible for payment" },
+        { kind := .duty, who := "SBA", what := "charge guarantee fee to participating financial institution on 7(b) loan", quote := "SBA will charge a guarantee fee" },
+        { kind := .permission, who := "financial institution", what := "recover SBA guarantee fee from borrower", quote := "which then may recover the guarantee" },
+        { kind := .prohibition, who := "SBA", what := "not charge guarantee fee for section 42 IDAP loan", quote := "SBA does not charge a guarantee fee" }] }],
+    worded := [none] }
+
 noncomputable def c_s123_800 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s123.800»,
     items := [
@@ -984,6 +977,20 @@ noncomputable def c_s123_808 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T13.«s123.808», "", none⟩, rules := [{ kind := .effect, who := "rule", what := "applies to disaster loans approved on or after 2025-01-01", when := "on or after January 1, 2025", quote := "applies to disaster loans approved on" }] }],
     worded := [none] }
+
+noncomputable def c_s123_9 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s123.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s123.9», "a", some 0⟩, rules := [{ kind := .duty, who := "SBA", what := "issue loan authorization specifying amount, terms, collateral, and permitted use", when := "upon approving application", quote := "it issues a loan authorization which" },
+        { kind := .penalty, who := "borrower", what := "pay SBA 1.5 times disbursed proceeds", cond := ["wrongfully misapplying 7(b) disaster loan proceeds"], amt := "1.5 * disbursed proceeds", quote := "liable to SBA for one and" },
+        { kind := .definition, who := "wrongful misapplication", what := "willful use of loan proceeds without approval contrary to loan authorization", quote := "Wrongful misapplication means the willful use" },
+        { kind := .effect, who := "borrower", what := "deem failure to use proceeds for 60 days wrongful misapplication", when := "60 days after disbursement check", quote := "non-use also is considered a wrongful" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.9», "b", some 1⟩, rules := [{ kind := .duty, who := "SBA", what := "notify borrower by certified mail at last known address", when := "learning of possible misapplication", quote := "SBA will notify you at your" },
+        { kind := .right, who := "borrower", what := "receive at least 30 days to submit evidence disproving misapplication", amt := "at least 30 days", quote := "You will be given at least" },
+        { kind := .effect, who := "borrower", what := "deem failure to respond in time an admission of misapplied proceeds", quote := "Any failure to respond in time" },
+        { kind := .duty, who := "SBA", what := "cancel undisbursed proceeds, call loan, and begin collection measures", cond := ["finding wrongful misapplication"], quote := "it will cancel any undisbursed loan" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s123.9», "c", some 2⟩, rules := [{ kind := .penalty, who := "borrower", what := "face criminal prosecution or civil or administrative action", cond := ["misapplying loan proceeds under this Part"], quote := "you may face criminal prosecution or" }] }],
+    worded := [some 0, some 1, some 2] }
 
 noncomputable def c_s124_1 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s124.1»,
@@ -1106,26 +1113,25 @@ noncomputable def c_s124_105 : Coverage :=
         { kind := .power, who := "SBA", what := "initiate proceedings to terminate firm from 8(a) BD program", cond := ["undisclosed or post-admittance connections exist between firms"], quote := "may initiate proceedings to terminate a firm" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.105», "h/1", some 17⟩, rules := [{ kind := .prohibition, who := "non-disadvantaged individual or non-Participant concern", what := "own more than 20 percent developmental or 30 percent transitional interest", exc := ["licensed financial institutions"], amt := "20 percent, 30 percent", quote := "may not own more than a 20" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.105», "h/2", some 18⟩, rules := [{ kind := .prohibition, who := "non-Participant business concern or principal", what := "own more than 20 percent developmental or 30 percent transitional interest", exc := ["approved mentor owning up to 40 percent"], amt := "20 percent, 30 percent, 40 percent", quote := "generally not own more than a 20" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "h/2/i", some 19⟩, rules := [{ kind := .permission, who := "Participant", what := "change ownership or business structure", cond := ["disadvantaged individuals own and control it", "SBA approves prior"], quote := "may change its ownership or business" },
+      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "i", some 19⟩, rules := [{ kind := .permission, who := "Participant", what := "change ownership or business structure", cond := ["disadvantaged individuals own and control it", "SBA approves prior"], quote := "may change its ownership or business" },
         { kind := .power, who := "AA/BD", what := "approve or deny Participant request for ownership change", quote := "decision to approve or deny a Participant's" },
         { kind := .duty, who := "AA/BD", what := "issue decision within 60 days from complete request receipt", when := "within 60 days or as soon thereafter", quote := "will issue a decision within 60 days" },
         { kind := .permission, who := "Participant or former Participant", what := "substitute disadvantaged individual or entity without contract termination", cond := ["receives SBA approval prior to change"], quote := "may substitute one disadvantaged individual or entity" },
         { kind := .exemption, who := "Participant", what := "prior approval by AA/BD not needed for ownership change", cond := ["conditions in (A), (B), (C), or (D) met"], quote := "Prior approval by the AA/BD is" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "h/2/i/A", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "h/2/i/B", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "h/2/i/C", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "h/2/i/D", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "h/2/ii", some 24⟩, rules := [{ kind := .procedure, who := "SBA", what := "aggregate immediate family interests and identity of interest affiliates", quote := "SBA will aggregate the interests" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "h/2/iii", some 25⟩, rules := [{ kind := .duty, who := "concern", what := "notify SBA of ownership change", cond := ["prior approval is not required"], when := "within 60 days or before contract offer", quote := "must notify SBA within 60 days" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "h/3", some 26⟩, rules := [{ kind := .duty, who := "concern and new owners", what := "obtain SBA determination of eligibility for continued participation", quote := "requires SBA's determination that all eligibility" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "h/4", some 27⟩, rules := [{ kind := .power, who := "SBA", what := "suspend Participant from program benefits pending resolution", cond := ["changed ownership prior to approval or due to death/incapacity"], quote := "may suspend the Participant from program" },
+      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "i/2/A", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "i/2/B", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "i/2/C", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "i/2/D", some 25⟩, rules := [{ kind := .procedure, who := "SBA", what := "aggregate immediate family interests and identity of interest affiliates", quote := "SBA will aggregate the interests" },
+        { kind := .duty, who := "concern", what := "notify SBA of ownership change", cond := ["prior approval is not required"], when := "within 60 days or before contract offer", quote := "must notify SBA within 60 days" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "i/3", some 26⟩, rules := [{ kind := .duty, who := "concern and new owners", what := "obtain SBA determination of eligibility for continued participation", quote := "requires SBA's determination that all eligibility" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "i/4", some 27⟩, rules := [{ kind := .power, who := "SBA", what := "suspend Participant from program benefits pending resolution", cond := ["changed ownership prior to approval or due to death/incapacity"], quote := "may suspend the Participant from program" },
         { kind := .duty, who := "SBA", what := "restore suspension length to Participant program term", cond := ["change approved and due to death/incapacity or 60 days lapsed"], quote := "length of the suspension will be restored" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "h/5", some 28⟩, rules := [{ kind := .effect, who := "change in ownership", what := "does not provide new owner with new program term", quote := "does not provide the new owner(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s124.105», "i/5", some 28⟩, rules := [{ kind := .effect, who := "change in ownership", what := "does not provide new owner with new program term", quote := "does not provide the new owner(s)" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.105», "j", some 29⟩, rules := [{ kind := .effect, who := "request for public offering approval", what := "treated as request for change of ownership", quote := "will be treated as a request for" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.105», "k", some 30⟩, rules := [{ kind := .effect, who := "right of first refusal", what := "does not affect unconditional nature of ownership", cond := ["terms follow normal commercial practices"], quote := "does not affect the unconditional nature" },
         { kind := .duty, who := "Participant", what := "notify SBA if right of first refusal exercised", when := "after certification", quote := "the Participant must notify SBA" },
         { kind := .duty, who := "SBA", what := "initiate termination pursuant to §§ 124.303 and 124.304", cond := ["exercise results in disadvantaged individuals owning under 51%"], amt := "less than 51%", quote := "will initiate termination pursuant to" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
 
 noncomputable def c_s124_106 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s124.106»,
@@ -1218,7 +1224,7 @@ noncomputable def c_s124_108 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s124.108», "b/4", some 9⟩, rules := [{ kind := .effect, who := "concern", what := "ineligible for program entry", cond := ["at least 50% of assets match former Participant"], amt := "50%", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.108», "b/5", some 10⟩, rules := [{ kind := .permission, who := "Participant", what := "change business organization form and transfer assets/liabilities without affecting eligibility", cond := ["previous business dissolved and eligibility criteria met"], quote := "" },
         { kind := .effect, who := "new business organization", what := "may complete remaining program term of previous organization", cond := ["changing business form under paragraph (b)(5)"], quote := "" },
-        { kind := .effect, who := "request for change in business form", what := "treated as change of ownership", quote := "" }] },
+        { kind := .effect, who := "request for change in business form", what := "treated as change of ownership", refs := [⟨UsLaw.Cfr.T13.«s124.105», "i", some 19⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.108», "c", some 11⟩, rules := [{ kind := .exemption, who := "wholesaler applicant", what := "nonmanufacturer rule requirements for primary industry classification", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.108», "d", some 12⟩, rules := [{ kind := .effect, who := "brokers", what := "ineligible to participate in 8(a) BD program", quote := "" },
         { kind := .definition, who := "broker", what := "concern adding no material value or not taking possession or handling item", quote := "" }] },
@@ -1237,7 +1243,7 @@ noncomputable def c_s124_109 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s124.109», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "individual controlling ANC-owned concern", what := "need not establish personal social and economic disadvantage", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.109», "a/5", some 5⟩, rules := [{ kind := .exemption, who := "ANC", what := "paragraphs (b)(3)(i), (ii), and (iv) do not apply", cond := ["ANC status clearly shown in articles of incorporation"], refs := [⟨UsLaw.Cfr.T13.«s124.109», "b/3/i", some 19⟩, ⟨UsLaw.Cfr.T13.«s124.109», "b/3/ii", some 20⟩, ⟨UsLaw.Cfr.T13.«s124.109», "b/3/iv", some 22⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.109», "a/6", some 6⟩, rules := [{ kind := .exemption, who := "ANC-owned concern", what := "sovereign immunity waiver or sue-and-be-sued requirement does not apply", refs := [⟨UsLaw.Cfr.T13.«s124.109», "c/1", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.109», "a/7", some 7⟩, rules := [{ kind := .exemption, who := "Participant", what := "need not request change of ownership from SBA", cond := ["ANC reorganizes by inserting/removing wholly-owned entity"], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T13.«s124.109», "a/7", some 7⟩, rules := [{ kind := .exemption, who := "Participant", what := "need not request change of ownership from SBA", cond := ["ANC reorganizes by inserting/removing wholly-owned entity"], refs := [⟨UsLaw.Cfr.T13.«s124.105», "i", some 19⟩], quote := "" },
         { kind := .duty, who := "Participant", what := "notify SBA of ownership change", when := "within 60 days of transfer", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.109», "b", some 8⟩, rules := [{ kind := .duty, who := "Indian Tribe", what := "establish economic disadvantaged status under paragraph (b)(2)", refs := [⟨UsLaw.Cfr.T13.«s124.109», "b/2", some 10⟩], quote := "" },
         { kind := .exemption, who := "Indian Tribe", what := "need not reestablish economic disadvantage for other businesses it owns", exc := ["specifically requested by AA/BD"], quote := "" },
@@ -1275,7 +1281,7 @@ noncomputable def c_s124_109 : Coverage :=
         { kind := .permission, who := "tribally-owned concern", what := "receive follow-on sole source 8(a) contract to requirement it performed", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.109», "c/3/ii/B", some 36⟩, rules := [{ kind := .permission, who := "Tribe", what := "apply to qualify another firm under Participant's previous primary NAICS", cond := ["Participant primary NAICS changed pursuant to § 124.112(e)"], refs := [⟨UsLaw.Cfr.T13.«s124.112», "e", some 23⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.109», "c/3/iii", some 37⟩, rules := [{ kind := .exemption, who := "Tribe", what := "restrictions of § 124.105(h) do not apply to tribes", refs := [⟨UsLaw.Cfr.T13.«s124.105», "h", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.109», "c/3/iv", some 38⟩, rules := [{ kind := .exemption, who := "Participant", what := "need not request change of ownership from SBA", cond := ["Tribe reorganizes by inserting/removing wholly-owned entity"], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T13.«s124.109», "c/3/iv", some 38⟩, rules := [{ kind := .exemption, who := "Participant", what := "need not request change of ownership from SBA", cond := ["Tribe reorganizes by inserting/removing wholly-owned entity"], refs := [⟨UsLaw.Cfr.T13.«s124.105», "i", some 19⟩], quote := "" },
         { kind := .duty, who := "Participant", what := "notify SBA of ownership change", when := "within 30 days of transfer", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.109», "c/4/i", some 40⟩, rules := [{ kind := .duty, who := "Tribally-owned concern", what := "ensure management and daily business operations are controlled by Tribe", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.109», "c/4/i/A", some 41⟩, rules := [{ kind := .permission, who := "Tribally-owned concern", what := "provide management by boards or committees controlled by disadvantaged tribal members", quote := "" }] },
@@ -1353,7 +1359,7 @@ noncomputable def c_s124_111 : Coverage :=
         { kind := .duty, who := "SBA", what := "determine size independently without affiliation with CDC", exc := ["substantial unfair competitive advantage obtained or likely"], quote := "SBA will determine the concern's size" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.111», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "SBA", what := "consider national market share and relevant factors", quote := "SBA will consider the firm's percentage" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.111», "c/2", some 4⟩, rules := [{ kind := .effect, who := "SBA", what := "does not contemplate affiliation finding for local advantage", cond := ["competitive but not dominant nationally"], quote := "SBA does not contemplate a finding" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.111», "c/3", some 5⟩, rules := [{ kind := .exemption, who := "Participant", what := "need not request change of ownership for CDC reorganization", quote := "Participant need not request a change" },
+      { loc := ⟨UsLaw.Cfr.T13.«s124.111», "c/3", some 5⟩, rules := [{ kind := .exemption, who := "Participant", what := "need not request change of ownership for CDC reorganization", refs := [⟨UsLaw.Cfr.T13.«s124.105», "i", some 19⟩], quote := "Participant need not request a change" },
         { kind := .duty, who := "Participant", what := "notify SBA of change within 30 days of transfer", when := "within 30 days of transfer", amt := "30 days", quote := "Participant must, however, notify SBA" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.111», "d", some 6⟩, rules := [{ kind := .prohibition, who := "CDC", what := "own 51 percent or more of another same-NAICS firm", amt := "51%", quote := "cannot own 51% or more of" },
         { kind := .definition, who := "same primary NAICS code", what := "six-digit NAICS code having same size standard", quote := "same primary NAICS code means the" },
@@ -1419,11 +1425,11 @@ noncomputable def c_s124_2 : Coverage :=
         { kind := .duty, who := "Participant", what := "maintain eligibility and inform SBA of adverse changes", quote := "Participant must maintain its program eligibility" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.2», "b", some 1⟩, rules := [{ kind := .permission, who := "small business concern", what := "elect to extend participation by one year", cond := ["participating in program on March 13, 2020"], refs := [⟨UsLaw.Cfr.T13.«s124.305», "h/1/iii", some 21⟩], quote := "may elect to extend such participation" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.2», "b/1", some 2⟩, rules := [{ kind := .duty, who := "SBA", what := "extend program term by one year", cond := ["participant on 2020-03-13 through 2021-01-13", "not declined in writing"], quote := "SBA will extend a Participant's program" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.2», "b/2", some 3⟩, rules := [{ kind := .permission, who := "concern", what := "elect readmission for one year from term expiration", cond := ["participant on 2020-03-13 and left before 2021-01-13"], exc := ["terminated or early graduated per (b)(2)(iii)"], when := "notified SBA by March 15, 2021", quote := "may elect to be readmitted to" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.2», "ii", some 4⟩, rules := [{ kind := .duty, who := "concern", what := "certify ongoing compliance with 8(a) eligibility rules", when := "notifying SBA of intent to readmit", refs := [⟨UsLaw.Cfr.T13.«s124.101», "", none⟩, ⟨UsLaw.Cfr.T13.«s124.111», "", none⟩], quote := "concern must certify that it continues" },
+      { loc := ⟨UsLaw.Cfr.T13.«s124.2», "b/2", some 3⟩, rules := [{ kind := .permission, who := "concern", what := "elect readmission for one year from term expiration", cond := ["participant on 2020-03-13 and left before 2021-01-13"], exc := ["terminated or early graduated per (b)(2)(iii)"], when := "notified SBA by March 15, 2021", quote := "may elect to be readmitted to" },
+        { kind := .duty, who := "concern", what := "certify ongoing compliance with 8(a) eligibility rules", when := "notifying SBA of intent to readmit", refs := [⟨UsLaw.Cfr.T13.«s124.101», "", none⟩, ⟨UsLaw.Cfr.T13.«s124.111», "", none⟩], quote := "concern must certify that it continues" },
         { kind := .power, who := "SBA", what := "request information to assess readmittance eligibility", quote := "SBA may, in its discretion, request" },
         { kind := .exemption, who := "business concern", what := "readmittance disregarded for specified entity ownership restrictions", refs := [⟨UsLaw.Cfr.T13.«s124.109», "c/3/ii", some 34⟩, ⟨UsLaw.Cfr.T13.«s124.110», "e", some 19⟩, ⟨UsLaw.Cfr.T13.«s124.111», "d", some 6⟩], quote := "will be disregarded for purposes of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+    worded := [some 0, some 1, some 2, some 3] }
 
 noncomputable def c_s124_201 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s124.201»,
@@ -1481,9 +1487,9 @@ noncomputable def c_s124_206 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s124.206», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "appeal denial of admission to OHA", cond := ["denial based solely on social/economic disadvantage, ownership, control"], refs := [⟨UsLaw.Cfr.T13.«s124.206», "", none⟩], quote := "applicant may appeal a denial of program admission" },
         { kind := .effect, who := "partial other-basis denial", what := "not appealable and is final decision of SBA", quote := "failure to meet any other eligibility criterion is" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.206», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "initiate appeal by filing petition with OHA", when := "within 45 days after receiving Agency decision", quote := "filing a petition in accordance with part 134" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.206», "c", some 2⟩, rules := [{ kind := .effect, who := "ALJ written decision", what := "final Agency decision", cond := ["appeal is filed with OHA"], quote := "written decision of the Administrative Law Judge is" },
+      { loc := ⟨UsLaw.Cfr.T13.«s124.206», "c", some 3⟩, rules := [{ kind := .effect, who := "ALJ written decision", what := "final Agency decision", cond := ["appeal is filed with OHA"], quote := "written decision of the Administrative Law Judge is" },
         { kind := .effect, who := "AA/BD decision", what := "final Agency decision", cond := ["appealable decision is not appealed"], quote := "decision of the AA/BD is the final Agency" }] }],
-    worded := [some 0, some 1, some 2] }
+    worded := [some 0, some 1, some 3] }
 
 noncomputable def c_s124_207 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s124.207»,
@@ -1675,27 +1681,10 @@ noncomputable def c_s124_402 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s124.402», "c/7", some 9⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s124_403 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s124.403»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s124.403», "a", some 0⟩, rules := [{ kind := .duty, who := "Participant", what := "annually review business plan with assigned BOS and modify", quote := "Each Participant must annually review its" },
-        { kind := .exemption, who := "Participant", what := "resubmit business plan", cond := ["no changes in business plan"], quote := "Participant need not resubmit its business" },
-        { kind := .duty, who := "Participant", what := "submit modified plan and updated information to BOS", cond := ["plan has changed from previous year"], when := "within 30 days after program year", quote := "Participant must submit a modified plan" },
-        { kind := .duty, who := "Participant", what := "submit capability statement as part of updated plan", when := "updating business plan", quote := "also must submit a capability statement" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.403», "b", some 1⟩, rules := [{ kind := .duty, who := "Participant", what := "annually forecast in writing contract needs for next year", when := "as part of annual review", quote := "each Participant must annually forecast in" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.403», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.403», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.403», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.403», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.403», "c", some 6⟩, rules := [{ kind := .duty, who := "Participant", what := "annually submit transition management strategy in business plan", when := "beginning first year of transitional stage", quote := "each Participant must annually submit a" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.403», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.403», "c/2", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def all : List Coverage := [c_s121_603, c_s121_604, c_s121_701, c_s121_702, c_s121_703, c_s121_704, c_s121_705, c_s121_801, c_s121_802, c_s121_803, c_s121_804, c_s121_805, c_s121_901, c_s121_902, c_s121_903, c_s121_904, c_s123_1, c_s123_10, c_s123_11, c_s123_12, c_s123_13, c_s123_2, c_s123_3, c_s123_4, c_s123_5, c_s123_6, c_s123_7, c_s123_8, c_s123_9, c_s123_100, c_s123_101, c_s123_102, c_s123_103, c_s123_104, c_s123_105, c_s123_106, c_s123_107, c_s123_108, c_s123_14, c_s123_15, c_s123_16, c_s123_17, c_s123_18, c_s123_19, c_s123_20, c_s123_200, c_s123_201, c_s123_202, c_s123_203, c_s123_204, c_s123_21, c_s123_22, c_s123_300, c_s123_301, c_s123_302, c_s123_303, c_s123_304, c_s123_500, c_s123_501, c_s123_502, c_s123_503, c_s123_504, c_s123_505, c_s123_506, c_s123_507, c_s123_508, c_s123_509, c_s123_510, c_s123_511, c_s123_512, c_s123_513, c_s123_700, c_s123_701, c_s123_702, c_s123_703, c_s123_704, c_s123_705, c_s123_706, c_s123_800, c_s123_801, c_s123_802, c_s123_803, c_s123_804, c_s123_805, c_s123_806, c_s123_807, c_s123_808, c_s124_1, c_s124_1001, c_s124_1002, c_s124_101, c_s124_102, c_s124_103, c_s124_104, c_s124_105, c_s124_106, c_s124_107, c_s124_108, c_s124_109, c_s124_110, c_s124_111, c_s124_112, c_s124_2, c_s124_201, c_s124_202, c_s124_203, c_s124_204, c_s124_205, c_s124_206, c_s124_207, c_s124_3, c_s124_300, c_s124_301, c_s124_302, c_s124_303, c_s124_304, c_s124_305, c_s124_401, c_s124_402, c_s124_403]
+noncomputable def all : List Coverage := [c_s121_602, c_s121_603, c_s121_604, c_s121_701, c_s121_702, c_s121_703, c_s121_704, c_s121_705, c_s121_801, c_s121_802, c_s121_803, c_s121_804, c_s121_805, c_s121_901, c_s121_902, c_s121_903, c_s121_904, c_s123_1, c_s123_10, c_s123_100, c_s123_101, c_s123_102, c_s123_103, c_s123_104, c_s123_105, c_s123_106, c_s123_107, c_s123_108, c_s123_11, c_s123_12, c_s123_13, c_s123_14, c_s123_15, c_s123_16, c_s123_17, c_s123_18, c_s123_19, c_s123_2, c_s123_20, c_s123_200, c_s123_201, c_s123_202, c_s123_203, c_s123_204, c_s123_21, c_s123_22, c_s123_3, c_s123_300, c_s123_301, c_s123_302, c_s123_303, c_s123_304, c_s123_4, c_s123_5, c_s123_500, c_s123_501, c_s123_502, c_s123_503, c_s123_504, c_s123_505, c_s123_506, c_s123_507, c_s123_508, c_s123_509, c_s123_510, c_s123_511, c_s123_512, c_s123_513, c_s123_6, c_s123_7, c_s123_700, c_s123_701, c_s123_702, c_s123_703, c_s123_704, c_s123_705, c_s123_706, c_s123_8, c_s123_800, c_s123_801, c_s123_802, c_s123_803, c_s123_804, c_s123_805, c_s123_806, c_s123_807, c_s123_808, c_s123_9, c_s124_1, c_s124_1001, c_s124_1002, c_s124_101, c_s124_102, c_s124_103, c_s124_104, c_s124_105, c_s124_106, c_s124_107, c_s124_108, c_s124_109, c_s124_110, c_s124_111, c_s124_112, c_s124_2, c_s124_201, c_s124_202, c_s124_203, c_s124_204, c_s124_205, c_s124_206, c_s124_207, c_s124_3, c_s124_300, c_s124_301, c_s124_302, c_s124_303, c_s124_304, c_s124_305, c_s124_401, c_s124_402]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s121_603, c_s121_604, c_s121_701, c_s121_702, c_s121_703, c_s121_704, c_s121_705, c_s121_801, c_s121_802, c_s121_803, c_s121_804, c_s121_805, c_s121_901, c_s121_902, c_s121_903, c_s121_904, c_s123_1, c_s123_10, c_s123_11, c_s123_12, c_s123_13, c_s123_2, c_s123_3, c_s123_4, c_s123_5, c_s123_6, c_s123_7, c_s123_8, c_s123_9, c_s123_100, c_s123_101, c_s123_102, c_s123_103, c_s123_104, c_s123_105, c_s123_106, c_s123_107, c_s123_108, c_s123_14, c_s123_15, c_s123_16, c_s123_17, c_s123_18, c_s123_19, c_s123_20, c_s123_200, c_s123_201, c_s123_202, c_s123_203, c_s123_204, c_s123_21, c_s123_22, c_s123_300, c_s123_301, c_s123_302, c_s123_303, c_s123_304, c_s123_500, c_s123_501, c_s123_502, c_s123_503, c_s123_504].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s123_505, c_s123_506, c_s123_507, c_s123_508, c_s123_509, c_s123_510, c_s123_511, c_s123_512, c_s123_513, c_s123_700, c_s123_701, c_s123_702, c_s123_703, c_s123_704, c_s123_705, c_s123_706, c_s123_800, c_s123_801, c_s123_802, c_s123_803, c_s123_804, c_s123_805, c_s123_806, c_s123_807, c_s123_808, c_s124_1, c_s124_1001, c_s124_1002, c_s124_101, c_s124_102, c_s124_103, c_s124_104, c_s124_105, c_s124_106, c_s124_107, c_s124_108, c_s124_109].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s124_110, c_s124_111, c_s124_112, c_s124_2, c_s124_201, c_s124_202, c_s124_203, c_s124_204, c_s124_205, c_s124_206, c_s124_207, c_s124_3, c_s124_300, c_s124_301, c_s124_302, c_s124_303, c_s124_304, c_s124_305, c_s124_401, c_s124_402, c_s124_403].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s121_602, c_s121_603, c_s121_604, c_s121_701, c_s121_702, c_s121_703, c_s121_704, c_s121_705, c_s121_801, c_s121_802, c_s121_803, c_s121_804, c_s121_805, c_s121_901, c_s121_902, c_s121_903, c_s121_904, c_s123_1, c_s123_10, c_s123_100, c_s123_101, c_s123_102, c_s123_103, c_s123_104, c_s123_105, c_s123_106, c_s123_107, c_s123_108, c_s123_11, c_s123_12, c_s123_13, c_s123_14, c_s123_15, c_s123_16, c_s123_17, c_s123_18, c_s123_19, c_s123_2, c_s123_20, c_s123_200, c_s123_201, c_s123_202, c_s123_203, c_s123_204, c_s123_21, c_s123_22, c_s123_3, c_s123_300, c_s123_301, c_s123_302, c_s123_303, c_s123_304, c_s123_4, c_s123_5, c_s123_500, c_s123_501, c_s123_502, c_s123_503, c_s123_504, c_s123_505].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s123_506, c_s123_507, c_s123_508, c_s123_509, c_s123_510, c_s123_511, c_s123_512, c_s123_513, c_s123_6, c_s123_7, c_s123_700, c_s123_701, c_s123_702, c_s123_703, c_s123_704, c_s123_705, c_s123_706, c_s123_8, c_s123_800, c_s123_801, c_s123_802, c_s123_803, c_s123_804, c_s123_805, c_s123_806, c_s123_807, c_s123_808, c_s123_9, c_s124_1, c_s124_1001, c_s124_1002, c_s124_101, c_s124_102, c_s124_103, c_s124_104, c_s124_105, c_s124_106, c_s124_107, c_s124_108, c_s124_109].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s124_110, c_s124_111, c_s124_112, c_s124_2, c_s124_201, c_s124_202, c_s124_203, c_s124_204, c_s124_205, c_s124_206, c_s124_207, c_s124_3, c_s124_300, c_s124_301, c_s124_302, c_s124_303, c_s124_304, c_s124_305, c_s124_401, c_s124_402].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T13.N7

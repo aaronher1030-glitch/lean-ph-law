@@ -2,7 +2,7 @@ import UsLaw.Kernel.Norm
 import UsLaw.Usc.T3.S0
 import UsLaw.Usc.T39.S0
 import UsLaw.Usc.T40.S0
-import UsLaw.Usc.T42.S9
+import UsLaw.Usc.T42.S12
 import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
 

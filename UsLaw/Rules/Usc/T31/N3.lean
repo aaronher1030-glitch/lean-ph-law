@@ -1,808 +1,24 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T2.S1
+import UsLaw.Cfr.T2.S3
 import UsLaw.Usc.T12.S0
-import UsLaw.Usc.T12.S1
 import UsLaw.Usc.T12.S2
-import UsLaw.Usc.T12.S3
-import UsLaw.Usc.T15.S0
-import UsLaw.Usc.T15.S4
-import UsLaw.Usc.T16.S11
-import UsLaw.Usc.T25.S6
-import UsLaw.Usc.T26.S0
-import UsLaw.Usc.T26.S5
+import UsLaw.Usc.T12.S5
+import UsLaw.Usc.T12.S7
+import UsLaw.Usc.T15.S8
+import UsLaw.Usc.T16.S17
+import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T26.S4
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T31.S1
 import UsLaw.Usc.T40.S0
-import UsLaw.Usc.T47.S0
-import UsLaw.Usc.T7.S0
+import UsLaw.Usc.T41.S0
+import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T5.S2
+import UsLaw.Usc.T5.S3
 
 namespace UsLaw.Rules.Usc.T31.N3
 open UsLaw
-
-noncomputable def c_s5341 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s5341»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "a/1", some 1⟩, rules := [{ kind := .duty, who := "President", what := "develop national strategy for combating financial crimes", quote := "shall develop a national strategy for combating money" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "a/2", some 2⟩, rules := [{ kind := .duty, who := "President", what := "submit national strategy to Congress", when := "By August 1 of specified years", refs := [⟨UsLaw.Usc.T31.«s5341», "a/1", some 1⟩], quote := "President shall submit a national strategy developed" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "President", what := "submit classified part of strategy separately", quote := "shall be submitted to the Congress separately in" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "President", what := "address comprehensive goals, objectives, and priorities", refs := [⟨UsLaw.Usc.T31.«s5341», "b", some 4⟩], quote := "Comprehensive, research-based goals, objectives, and priorities" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/2/A", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "regularly review enforcement efforts and modify regulations", refs := [⟨UsLaw.Usc.T31.«s5341», "b", some 4⟩], quote := "regularly review enforcement efforts under this subchapter" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/2/B", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "coordinate prevention efforts with specified Federal agencies", refs := [⟨UsLaw.Usc.T31.«s5341», "b", some 4⟩], quote := "coordinate prevention efforts and other enforcement action" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/3", some 9⟩, rules := [{ kind := .procedure, who := "President", what := "describe operational initiatives to improve detection", refs := [⟨UsLaw.Usc.T31.«s5341», "b", some 4⟩], quote := "A description of operational initiatives to improve" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/4", some 10⟩, rules := [{ kind := .procedure, who := "President", what := "address enhancement of public-private partnerships", refs := [⟨UsLaw.Usc.T31.«s5341», "b", some 4⟩], quote := "The enhancement of partnerships between the private" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/5", some 11⟩, rules := [{ kind := .procedure, who := "President", what := "address enhancement of intergovernmental cooperation", refs := [⟨UsLaw.Usc.T31.«s5341», "b/5/A", some 12⟩, ⟨UsLaw.Usc.T31.«s5341», "b/5/B", some 13⟩], quote := "The enhancement of— for financial crimes" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/5/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/5/B", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/6", some 14⟩, rules := [{ kind := .procedure, who := "President", what := "include 3-year projection for budget priorities", refs := [⟨UsLaw.Usc.T31.«s5341», "b", some 4⟩], quote := "A 3-year projection for program and budget" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/7", some 15⟩, rules := [{ kind := .procedure, who := "President", what := "include assessment of proposed budget sufficiency", refs := [⟨UsLaw.Usc.T31.«s5341», "b", some 4⟩], quote := "A complete assessment of how the proposed budget" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/8", some 16⟩, rules := [{ kind := .procedure, who := "President", what := "describe high-risk money laundering designated areas", refs := [⟨UsLaw.Usc.T31.«s5342», "", none⟩, ⟨UsLaw.Usc.T31.«s5341», "b", some 4⟩], quote := "A description of geographical areas designated as" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/9", some 17⟩, rules := [{ kind := .procedure, who := "President", what := "list persons or officers consulted", refs := [⟨UsLaw.Usc.T31.«s5341», "d", some 22⟩, ⟨UsLaw.Usc.T31.«s5341», "b", some 4⟩], quote := "Persons or officers consulted by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/10", some 18⟩, rules := [{ kind := .procedure, who := "President", what := "address need for additional trend data", refs := [⟨UsLaw.Usc.T31.«s5341», "b", some 4⟩], quote := "The need for additional information necessary for" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/11", some 19⟩, rules := [{ kind := .procedure, who := "President", what := "include plan for enhancing automated communications systems", refs := [⟨UsLaw.Usc.T31.«s5341», "b", some 4⟩], quote := "A plan for enhancing the compatibility of" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "b/12", some 20⟩, rules := [{ kind := .procedure, who := "President", what := "address data regarding funding of international terrorism", refs := [⟨UsLaw.Usc.T31.«s5341», "b", some 4⟩], quote := "Data concerning money laundering efforts related to" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "c", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit report evaluating effectiveness of policies", when := "At time national strategy transmitted (after first)", refs := [⟨UsLaw.Usc.T31.«s5341», "a", some 0⟩], quote := "Secretary shall submit a report containing an evaluation" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "d", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult with specified entities in developing strategy", refs := [⟨UsLaw.Usc.T31.«s5341», "d/1", some 23⟩, ⟨UsLaw.Usc.T31.«s5341», "d/2", some 24⟩, ⟨UsLaw.Usc.T31.«s5341», "d/3", some 25⟩, ⟨UsLaw.Usc.T31.«s5341», "d/4", some 26⟩, ⟨UsLaw.Usc.T31.«s5341», "d/5", some 27⟩, ⟨UsLaw.Usc.T31.«s5341», "d/6", some 28⟩, ⟨UsLaw.Usc.T31.«s5341», "d/7", some 29⟩, ⟨UsLaw.Usc.T31.«s5341», "d/8", some 30⟩, ⟨UsLaw.Usc.T31.«s5341», "d/9", some 31⟩, ⟨UsLaw.Usc.T31.«s5341», "d/10", some 32⟩], quote := "the Secretary shall consult with—" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "d/1", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "d/2", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "d/3", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "d/4", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "d/5", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "d/6", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "d/7", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "d/8", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "d/9", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5341», "d/10", some 32⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s5342 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s5342»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on money laundering concentration and effects", quote := "The Congress finds the following:" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "a/2", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "purpose to provide mechanism for designating high-risk areas", quote := "It is the purpose of this section to provide" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "a/2/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "a/2/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "b", some 7⟩, rules := [{ kind := .effect, who := "designation of certain areas", what := "element of national strategy under section 5341(b)", refs := [⟨UsLaw.Usc.T31.«s5341», "b", some 4⟩], quote := "shall be an element of the national strategy" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "c/1", some 9⟩, rules := [{ kind := .power, who := "Secretary", what := "designate high-risk money laundering and financial crimes areas", refs := [⟨UsLaw.Usc.T31.«s5342», "d", some 14⟩], quote := "shall designate any geographical area, industry, sector, or institution" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "c/2", some 10⟩, rules := [{ kind := .procedure, who := "Secretary", what := "make designation in consultation with Attorney General", refs := [⟨UsLaw.Usc.T31.«s5342», "c/1", some 9⟩, ⟨UsLaw.Usc.T31.«s5342», "d", some 14⟩], quote := "any designation of any area under paragraph (1) shall be made" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "c/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "c/3/A", some 12⟩, rules := [{ kind := .right, who := "agency head or prosecutor", what := "submit written request for area designation", refs := [⟨UsLaw.Usc.T31.«s5342», "c/1", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "c/3/B", some 13⟩, rules := [{ kind := .right, who := "agency head or prosecutor", what := "submit written request for funding under section 5351", refs := [⟨UsLaw.Usc.T31.«s5351», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d", some 14⟩, rules := [{ kind := .procedure, who := "Secretary", what := "take into account specified factors in considering designation", refs := [⟨UsLaw.Usc.T31.«s5342», "d/1", some 15⟩, ⟨UsLaw.Usc.T31.«s5342», "d/2", some 16⟩, ⟨UsLaw.Usc.T31.«s5342», "d/3", some 17⟩, ⟨UsLaw.Usc.T31.«s5342», "d/4", some 18⟩, ⟨UsLaw.Usc.T31.«s5342», "d/5", some 19⟩, ⟨UsLaw.Usc.T31.«s5342», "d/6", some 20⟩, ⟨UsLaw.Usc.T31.«s5342», "d/7", some 21⟩, ⟨UsLaw.Usc.T31.«s5342», "d/8", some 24⟩, ⟨UsLaw.Usc.T31.«s5342», "d/9", some 25⟩, ⟨UsLaw.Usc.T31.«s5342», "d/10", some 26⟩, ⟨UsLaw.Usc.T31.«s5342», "d/11", some 27⟩, ⟨UsLaw.Usc.T31.«s5342», "d/12", some 28⟩, ⟨UsLaw.Usc.T31.«s5342», "d/13", some 29⟩, ⟨UsLaw.Usc.T31.«s5342», "d/14", some 30⟩, ⟨UsLaw.Usc.T31.«s5342», "d/15", some 31⟩, ⟨UsLaw.Usc.T31.«s5342», "d/16", some 32⟩], quote := "take into account the following factors:" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/5", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/6", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/7", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/7/A", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/7/B", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/8", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/9", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/10", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/11", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/12", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/13", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/14", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/15", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5342», "d/16", some 32⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s5351 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s5351»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s5351», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "establish financial crime-free communities support program", quote := "shall establish a program to support local law" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5351», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5351», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "make and track grants to grant recipients", refs := [⟨UsLaw.Usc.T31.«s5351», "b", some 1⟩], quote := "make and track grants to grant recipients" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5351», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "provide technical assistance, training, and information dissemination", refs := [⟨UsLaw.Usc.T31.«s5351», "b", some 1⟩], quote := "provide for technical assistance and training, data" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5351», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "provide for general administration of the program", refs := [⟨UsLaw.Usc.T31.«s5351», "b", some 1⟩], quote := "provide for the general administration of the program" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5351», "c", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "appoint administrator to carry out program", quote := "Secretary shall appoint an administrator to carry out" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5351», "d", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "employ staff and contract with law enforcement agencies", quote := "Secretary may employ any necessary staff and may" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s5352 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s5352»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State or local law enforcement agency or prosecutor", what := "submit an application to the Secretary", refs := [⟨UsLaw.Usc.T31.«s5353», "a/2", some 2⟩], quote := "shall submit an application to the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "a/2/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "a/2/A/i", some 4⟩, rules := [{ kind := .duty, who := "State or local law enforcement agency or prosecutor", what := "establish outcome measurement system consistent with indicators and protocols", quote := "establish a system to measure and report outcomes" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "a/2/A/ii", some 5⟩, rules := [{ kind := .duty, who := "State or local law enforcement agency or prosecutor", what := "establish outcome measurement system approved by Secretary", quote := "approved by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "a/2/B", some 6⟩, rules := [{ kind := .duty, who := "State or local law enforcement agency or prosecutor", what := "conduct biennial surveys measuring coalition progress and effectiveness", quote := "conduct biennial surveys (or incorporate local surveys" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "a/2/C", some 7⟩, rules := [{ kind := .duty, who := "State or local law enforcement agency or prosecutor", what := "provide assurances that evaluation entity has required experience", quote := "provide assurances that the entity conducting an evaluation" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "b/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "b/1/A", some 10⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "grant appropriate amount to eligible applicant", refs := [⟨UsLaw.Usc.T31.«s5352», "b/1/D", some 13⟩], quote := "may grant to an eligible applicant under this section" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "b/1/B", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "suspend grant after written notice and appeal opportunity", cond := ["recipient fails to meet criteria in subsection (a)"], refs := [⟨UsLaw.Usc.T31.«s5352», "a", some 0⟩], quote := "may suspend the grant, after providing written notice" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "b/1/C", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "award renewal grant for following fiscal year", refs := [⟨UsLaw.Usc.T31.«s5352», "b/1/D", some 13⟩], quote := "may award a renewal grant to a grant recipient" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "b/1/D", some 13⟩, rules := [{ kind := .effect, who := "grant award", what := "grant award may not exceed $750,000 for fiscal year", amt := "$750,000", quote := "may not exceed $750,000 for a fiscal year" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "b/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "b/2/A", some 15⟩, rules := [{ kind := .power, who := "Secretary", what := "make grant to one eligible applicant representing community", exc := ["provided in subparagraph (B)"], refs := [⟨UsLaw.Usc.T31.«s5352», "b/2/B", some 16⟩], quote := "may, with respect to a community, make a grant" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "b/2/B", some 16⟩, rules := [{ kind := .power, who := "Secretary", what := "make grant to multiple eligible applicants representing community", cond := ["coalitions collaborate and each meets subsection (a) requirements"], refs := [⟨UsLaw.Usc.T31.«s5352», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s5352», "b/2/B/i", some 17⟩, ⟨UsLaw.Usc.T31.«s5352», "b/2/B/ii", some 18⟩], quote := "may make a grant to more than one eligible applicant" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "b/2/B/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "b/2/B/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "c", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "c/1", some 20⟩, rules := [{ kind := .prohibition, who := "Secretary of the Treasury", what := "make or renew grant", exc := ["recipient agrees to donate specified forfeiture proceeds"], refs := [⟨UsLaw.Usc.T31.«s5352», "c/2", some 21⟩], quote := "No grant may be made or renewed under this part" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "c/2", some 21⟩, rules := [{ kind := .exemption, who := "recipient forfeiture proceeds", what := "forfeiture proceeds donation requirement does not apply to excess amounts", refs := [⟨UsLaw.Usc.T31.«s5352», "c/1", some 20⟩], quote := "Paragraph (1) shall not apply to any amount" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "d", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "d/1", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure grant applications may be filed anytime during fiscal year", quote := "take such action as may be necessary to ensure" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5352», "d/2", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure portion of appropriated funds remains available later in fiscal year", quote := "some portion of the funds appropriated under this part" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s5353 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s5353»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s5353», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5353», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue requests for proposal regarding application process, renewal, and suspension", refs := [⟨UsLaw.Usc.T31.«s5352», "", none⟩], quote := "shall issue requests for proposal, as necessary" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5353», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "minimize reporting requirements and expedite renewal grant applications", quote := "shall, to the maximum extent practicable" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5353», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5353», "b/1", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "evaluate utility of specific program initiatives", quote := "evaluate the utility of specific initiatives" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5353», "b/2", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "conduct evaluation of program", quote := "conduct an evaluation of the program" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5353», "b/3", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "disseminate evaluation information to eligible agencies, prosecutors, and public", refs := [⟨UsLaw.Usc.T31.«s5353», "b/3/A", some 7⟩, ⟨UsLaw.Usc.T31.«s5353», "b/3/B", some 8⟩], quote := "disseminate information described in this subsection" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5353», "b/3/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5353», "b/3/B", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s5354 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s5354»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s5354», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "review, select, and award grants to investigate and prosecute financial crimes", refs := [⟨UsLaw.Usc.T31.«s5341», "", none⟩, ⟨UsLaw.Usc.T31.«s5354», "b", some 1⟩], quote := "may review, select, and award grants" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5354», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "give special preference to collaborative applications with cooperative history", quote := "Special preference shall be given to applications" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s5355 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s5355»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s5355», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorizes appropriations for fiscal years 1999 through 2005", amt := "$75,000,000", quote := "authorized to be appropriated the following amounts" }] }],
-    worded := [none] }
-
-noncomputable def c_s5361 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s5361»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s5361», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5361», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on Internet gambling funding sources", quote := "Internet gambling is primarily funded through personal use" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5361», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on 1999 National Gambling Impact Study Commission recommendation", quote := "National Gambling Impact Study Commission in 1999 recommended" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5361», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on Internet gambling debt collection problems", quote := "Internet gambling is a growing cause of debt collection" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5361», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "findings on necessity of new enforcement mechanisms for Internet gambling", quote := "New mechanisms for enforcing gambling laws on the Internet" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5361», "b", some 5⟩, rules := [{ kind := .effect, who := "subchapter", what := "subchapter does not alter, limit, or extend gambling laws or compacts", quote := "No provision of this subchapter shall be construed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s5362 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s5362»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/A", some 1⟩, rules := [{ kind := .definition, who := "bet or wager", what := "staking or risking value upon outcome of contest, event, or chance", quote := "means the staking or risking by any person" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/B", some 2⟩, rules := [{ kind := .definition, who := "bet or wager", what := "includes purchase of chance or opportunity to win predominantly chance prize", quote := "includes the purchase of a chance or opportunity" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/C", some 3⟩, rules := [{ kind := .definition, who := "bet or wager", what := "includes any scheme of described type", quote := "includes any scheme of a type described" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/D", some 4⟩, rules := [{ kind := .definition, who := "bet or wager", what := "includes instructions or information on fund movement with betting business", quote := "includes any instructions or information pertaining to" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/i", some 6⟩, rules := [{ kind := .definition, who := "bet or wager", what := "excludes activity governed by securities laws for purchase or sale", refs := [⟨UsLaw.Usc.T15.«s78c», "a/10", some 92⟩, ⟨UsLaw.Usc.T15.«s78c», "a/47", some 213⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/ii", some 7⟩, rules := [{ kind := .definition, who := "bet or wager", what := "excludes transaction on or subject to registered entity or exempt board", quote := "any transaction conducted on or subject to the rules" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/iii", some 8⟩, rules := [{ kind := .definition, who := "bet or wager", what := "excludes over-the-counter derivative instrument", quote := "any over-the-counter derivative instrument" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/iv", some 9⟩, rules := [{ kind := .definition, who := "bet or wager", what := "excludes transactions exempt under Commodity Exchange Act or Securities Exchange Act", refs := [⟨UsLaw.Usc.T7.«s16», "e", some 8⟩, ⟨UsLaw.Usc.T15.«s78bb», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/iv/I", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/iv/II", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/v", some 12⟩, rules := [{ kind := .definition, who := "bet or wager", what := "excludes contract of indemnity or guarantee", quote := "any contract of indemnity or guarantee" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/vi", some 13⟩, rules := [{ kind := .definition, who := "bet or wager", what := "excludes contract for insurance", quote := "any contract for insurance" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/vii", some 14⟩, rules := [{ kind := .definition, who := "bet or wager", what := "excludes deposit or other transaction with insured depository institution", quote := "any deposit or other transaction with an insured" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/viii", some 15⟩, rules := [{ kind := .definition, who := "bet or wager", what := "excludes game or contest where participants risk only personal effort or free points", refs := [⟨UsLaw.Usc.T31.«s5362», "1/E/viii/I", some 16⟩, ⟨UsLaw.Usc.T31.«s5362», "1/E/viii/II", some 17⟩], quote := "participation in any game or contest in which" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/viii/I", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/viii/II", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/ix", some 18⟩, rules := [{ kind := .definition, who := "bet or wager", what := "excludes qualifying fantasy or educational games meeting specified statutory conditions", refs := [⟨UsLaw.Usc.T31.«s5362», "1/E/ix/I", some 19⟩, ⟨UsLaw.Usc.T31.«s5362», "1/E/ix/II", some 20⟩, ⟨UsLaw.Usc.T31.«s5362», "1/E/ix/III", some 21⟩], quote := "participation in any fantasy or simulation sports game" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/ix/I", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/ix/II", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/ix/III", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/ix/III/aa", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "1/E/ix/III/bb", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "2", some 24⟩, rules := [{ kind := .definition, who := "business of betting or wagering", what := "excludes activities of financial transaction provider, interactive computer or telecommunications service", quote := "does not include the activities of a financial" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "3", some 25⟩, rules := [{ kind := .definition, who := "designated payment system", what := "system utilized by financial transaction provider determined capable of restricted transactions", quote := "means any system utilized by a financial transaction" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "4", some 26⟩, rules := [{ kind := .definition, who := "financial transaction provider", what := "creditor, credit card issuer, financial institution, operator, or payment network participant", quote := "means a creditor, credit card issuer, financial institution" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "5", some 27⟩, rules := [{ kind := .definition, who := "Internet", what := "international computer network of interoperable packet switched data networks", quote := "means the international computer network of interoperable packet" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "6", some 28⟩, rules := [{ kind := .definition, who := "interactive computer service", what := "has meaning given in section 230(f) of Communications Act", refs := [⟨UsLaw.Usc.T47.«s230», "f", some 27⟩], quote := "has the meaning given the term in section" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "7", some 29⟩, rules := [{ kind := .definition, who := "restricted transaction", what := "transaction or transmittal involving credit, funds, instrument, or prohibited proceeds", refs := [⟨UsLaw.Usc.T31.«s5363», "", none⟩], quote := "means any transaction or transmittal involving any credit" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "8", some 30⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Treasury", quote := "means the Secretary of the Treasury" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "9", some 31⟩, rules := [{ kind := .definition, who := "State", what := "any State, District of Columbia, commonwealth, territory, or possession", quote := "means any State of the United States, the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/A", some 33⟩, rules := [{ kind := .definition, who := "unlawful Internet gambling", what := "knowingly transmitting bet or wager via Internet unlawful where initiated or received", quote := "means to place, receive, or otherwise knowingly" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/B", some 34⟩, rules := [{ kind := .definition, who := "unlawful Internet gambling", what := "excludes intrastate bet or wager authorized by State meeting verification standards", refs := [⟨UsLaw.Usc.T31.«s5362», "10/B/i", some 35⟩, ⟨UsLaw.Usc.T31.«s5362», "10/B/ii", some 36⟩, ⟨UsLaw.Usc.T31.«s5362», "10/B/iii", some 39⟩], quote := "does not include placing, receiving, or otherwise" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/B/i", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/B/ii", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/B/ii/I", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/B/ii/II", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/B/iii", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/B/iii/I", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/B/iii/II", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/B/iii/III", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/B/iii/IV", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/C", some 44⟩, rules := [{ kind := .definition, who := "unlawful Internet gambling", what := "excludes intratribal bet or wager authorized by ordinance or compact meeting standards", refs := [⟨UsLaw.Usc.T31.«s5362», "10/C/i", some 45⟩, ⟨UsLaw.Usc.T31.«s5362», "10/C/ii", some 48⟩, ⟨UsLaw.Usc.T31.«s5362», "10/C/iii", some 51⟩, ⟨UsLaw.Usc.T31.«s5362», "10/C/iv", some 54⟩], quote := "does not include placing, receiving, or otherwise" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/C/i", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/C/i/I", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/C/i/II", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/C/ii", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/C/ii/I", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/C/ii/II", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/C/iii", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/C/iii/I", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/C/iii/II", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/C/iv", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/C/iv/I", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/C/iv/II", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/C/iv/III", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/C/iv/IV", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/D", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/D/i", some 60⟩, rules := [{ kind := .definition, who := "unlawful Internet gambling", what := "excludes activity allowed under Interstate Horseracing Act of 1978", quote := "shall not include any activity that is allowed" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/D/ii", some 61⟩, rules := [{ kind := .effect, who := "subchapter", what := "nothing in subchapter preempts State law prohibiting gambling", quote := "Nothing in this subchapter may be construed to" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/D/iii", some 62⟩, rules := [{ kind := .purpose, who := "Congress", what := "horse racing activity legality unchanged by subchapter", quote := "It is the sense of Congress that this" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "10/E", some 63⟩, rules := [{ kind := .effect, who := "electronic data", what := "intermediate routing does not determine location where bet or wager is made", quote := "intermediate routing of electronic data shall not determine" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "11", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "11/A", some 65⟩, rules := [{ kind := .definition, who := "credit; creditor; credit card; and card issuer", what := "meanings given in section 103 of Truth in Lending Act", refs := [⟨UsLaw.Usc.T15.«s1602», "", none⟩], quote := "have the meanings given the terms in section" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "11/B", some 66⟩, rules := [{ kind := .definition, who := "electronic fund transfer", what := "meaning in Electronic Fund Transfer Act and UCC Article 4A transfers", refs := [⟨UsLaw.Usc.T31.«s5362», "11/B/i", some 67⟩, ⟨UsLaw.Usc.T31.«s5362», "11/B/ii", some 68⟩], quote := "has the meaning given the term in section" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "11/B/i", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "11/B/ii", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "11/C", some 69⟩, rules := [{ kind := .definition, who := "financial institution", what := "meaning in Electronic Fund Transfer Act excluding casino or betting businesses", refs := [⟨UsLaw.Usc.T15.«s1693a», "", none⟩], quote := "has the meaning given the term in section" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "11/D", some 70⟩, rules := [{ kind := .definition, who := "insured depository institution", what := "meaning in Federal Deposit Insurance Act and includes insured credit union", refs := [⟨UsLaw.Usc.T12.«s1813», "c", some 17⟩, ⟨UsLaw.Usc.T12.«s1752», "1", some 0⟩], quote := "has the meaning given the term in section" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "11/D/i", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "11/D/ii", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5362», "11/E", some 73⟩, rules := [{ kind := .definition, who := "money transmitting business and money transmitting service", what := "meanings given in section 5330(d) without regard to regulations", refs := [⟨UsLaw.Usc.T31.«s5330», "d", some 21⟩], quote := "have the meanings given the terms in section" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73] }
-
-noncomputable def c_s5363 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s5363»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s5363», "", none⟩, rules := [{ kind := .prohibition, who := "person engaged in business of betting or wagering", what := "accept prohibited financial instruments for unlawful Internet gambling", refs := [⟨UsLaw.Usc.T31.«s5363», "1", some 0⟩, ⟨UsLaw.Usc.T31.«s5363», "2", some 1⟩, ⟨UsLaw.Usc.T31.«s5363», "3", some 2⟩, ⟨UsLaw.Usc.T31.«s5363», "4", some 3⟩], quote := "No person engaged in the business of betting" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5363», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5363», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5363», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5363», "4", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s5364 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s5364»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary and Federal Reserve Board", what := "prescribe regulations requiring designated payment systems to block restricted transactions", refs := [⟨UsLaw.Usc.T31.«s5364», "a/1", some 1⟩, ⟨UsLaw.Usc.T31.«s5364», "a/2", some 4⟩], quote := "shall prescribe regulations (which the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "Secretary and Federal Reserve Board", what := "prescribe policies allowing identification of restricted transactions by codes", refs := [⟨UsLaw.Usc.T31.«s5364», "a", some 0⟩], quote := "allow the payment system and any person" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "a/1/B", some 3⟩, rules := [{ kind := .power, who := "Secretary and Federal Reserve Board", what := "prescribe policies blocking restricted transactions identified under subparagraph (A)", refs := [⟨UsLaw.Usc.T31.«s5364», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s5364», "a/1/A", some 2⟩], quote := "block restricted transactions identified as a result" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "a/2", some 4⟩, rules := [{ kind := .power, who := "Secretary and Federal Reserve Board", what := "prescribe policies preventing acceptance of products for restricted transactions", refs := [⟨UsLaw.Usc.T31.«s5364», "a", some 0⟩], quote := "prevent or prohibit the acceptance of the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Secretary and Federal Reserve Board", what := "identify types and examples of qualifying policies and procedures", refs := [⟨UsLaw.Usc.T31.«s5364», "a", some 0⟩], quote := "identify types of policies and procedures, including" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "b/2", some 7⟩, rules := [{ kind := .duty, who := "Secretary and Federal Reserve Board", what := "permit participant to choose among alternative identification/blocking means", refs := [⟨UsLaw.Usc.T31.«s5364», "a", some 0⟩], quote := "permit any participant in a payment system" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "b/3", some 8⟩, rules := [{ kind := .power, who := "Secretary and Federal Reserve Board", what := "exempt restricted transactions or designated payment systems from regulations", cond := ["jointly find identification not reasonably practical"], refs := [⟨UsLaw.Usc.T31.«s5364», "a", some 0⟩], quote := "exempt certain restricted transactions or designated payment" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "b/4", some 9⟩, rules := [{ kind := .duty, who := "Secretary and Federal Reserve Board", what := "ensure excluded activities under section 5362(10) are not blocked", refs := [⟨UsLaw.Usc.T31.«s5364», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s5362», "10/B", some 34⟩, ⟨UsLaw.Usc.T31.«s5362», "10/C", some 44⟩, ⟨UsLaw.Usc.T31.«s5362», "10/D/i", some 60⟩], quote := "ensure that transactions in connection with any" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "c", some 10⟩, rules := [{ kind := .effect, who := "financial transaction provider", what := "deemed in compliance with subsection (a) regulations", cond := ["c/1", "c/2"], refs := [⟨UsLaw.Usc.T31.«s5364», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s5364», "c/1", some 11⟩, ⟨UsLaw.Usc.T31.«s5364», "c/2", some 14⟩], quote := "shall be considered to be in compliance" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "c/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "c/1/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "c/1/B", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "c/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "d", some 15⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from liability for blocking or refusing restricted transactions", cond := ["d/1", "d/2", "d/3"], refs := [⟨UsLaw.Usc.T31.«s5364», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s5364», "d/1", some 16⟩, ⟨UsLaw.Usc.T31.«s5364», "d/2", some 17⟩, ⟨UsLaw.Usc.T31.«s5364», "d/3", some 18⟩], quote := "shall not be liable to any party" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "d/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "d/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "d/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "e", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "e/1", some 20⟩, rules := [{ kind := .power, who := "Federal functional regulators", what := "enforce requirements of this section under respective statutory jurisdictions", scope := "subject payment systems and providers", refs := [⟨UsLaw.Usc.T31.«s5364», "", none⟩], quote := "The requirements under this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5364», "e/2", some 21⟩, rules := [{ kind := .power, who := "Federal Trade Commission", what := "enforce requirements of this section for entities not subject to regulators", scope := "other payment systems and providers", refs := [⟨UsLaw.Usc.T31.«s5364», "", none⟩, ⟨UsLaw.Usc.T31.«s5364», "e/1", some 20⟩], quote := "the Federal Trade Commission, with respect to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s5365 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s5365»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "a", some 0⟩, rules := [{ kind := .power, who := "district courts of the United States", what := "exercise original and exclusive jurisdiction to restrain restricted transactions", refs := [⟨UsLaw.Usc.T31.«s5365», "", none⟩], quote := "the district courts of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "b/1/A", some 3⟩, rules := [{ kind := .permission, who := "United States", what := "institute proceedings to prevent or restrain a restricted transaction", refs := [⟨UsLaw.Usc.T31.«s5365», "", none⟩], quote := "may institute proceedings under this section to" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "b/1/B", some 4⟩, rules := [{ kind := .power, who := "district court", what := "enter temporary restraining order, preliminary injunction, or injunction", refs := [⟨UsLaw.Usc.T31.«s5365», "b/1/A", some 3⟩], quote := "may enter a temporary restraining order, a" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "b/2/A", some 6⟩, rules := [{ kind := .permission, who := "State attorney general", what := "institute proceedings to prevent or restrain restricted transaction violation", scope := "State where transaction initiated, received, or made", refs := [⟨UsLaw.Usc.T31.«s5365», "", none⟩], quote := "may institute proceedings under this section to" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "b/2/B", some 7⟩, rules := [{ kind := .power, who := "district court", what := "enter temporary restraining order, preliminary injunction, or injunction", refs := [⟨UsLaw.Usc.T31.«s5365», "b/2/A", some 6⟩], quote := "may enter a temporary restraining order, a" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "b/3/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "b/3/A/i", some 10⟩, rules := [{ kind := .power, who := "United States", what := "exercise enforcement authority under paragraph (1) on Indian lands", scope := "Indian lands", refs := [⟨UsLaw.Usc.T31.«s5365», "b/1", some 2⟩, ⟨UsLaw.Usc.T25.«s2703», "4", some 3⟩], quote := "the United States shall have the enforcement" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "b/3/A/ii", some 11⟩, rules := [{ kind := .duty, who := "enforcement authorities", what := "carry out authorities specified in applicable Tribal-State Compact", scope := "Indian lands", refs := [⟨UsLaw.Usc.T25.«s2710», "", none⟩], quote := "the enforcement authorities specified in an applicable" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "b/3/B", some 12⟩, rules := [{ kind := .effect, who := "§", what := "does not alter, supersede, or affect Indian Gaming Regulatory Act", refs := [⟨UsLaw.Usc.T31.«s5365», "", none⟩], quote := "No provision of this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "c", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "c/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "c/1/A", some 15⟩, rules := [{ kind := .effect, who := "relief granted against interactive computer service", what := "limited to removal of or disabling access to violating site", exc := ["service subject to liability under section 5367"], refs := [⟨UsLaw.Usc.T31.«s5365», "", none⟩, ⟨UsLaw.Usc.T31.«s5363», "", none⟩, ⟨UsLaw.Usc.T31.«s5367», "", none⟩], quote := "be limited to the removal of, or" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "c/1/B", some 16⟩, rules := [{ kind := .effect, who := "relief granted against interactive computer service", what := "available only after notice and opportunity to appear", refs := [⟨UsLaw.Usc.T31.«s5365», "", none⟩], quote := "be available only after notice to the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "c/1/C", some 17⟩, rules := [{ kind := .prohibition, who := "district court", what := "not impose obligation on service to monitor or affirmatively seek facts", refs := [⟨UsLaw.Usc.T31.«s5365», "", none⟩], quote := "not impose any obligation on an interactive" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "c/1/D", some 18⟩, rules := [{ kind := .effect, who := "relief granted against interactive computer service", what := "must specify the interactive computer service to which it applies", refs := [⟨UsLaw.Usc.T31.«s5365», "", none⟩], quote := "specify the interactive computer service to which" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "c/1/E", some 19⟩, rules := [{ kind := .effect, who := "relief granted against interactive computer service", what := "must specifically identify location of site or link disabled", refs := [⟨UsLaw.Usc.T31.«s5365», "", none⟩], quote := "specifically identify the location of the online" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "c/2", some 20⟩, rules := [{ kind := .exemption, who := "interactive computer service", what := "exempt from liability under specified law if not violating subchapter", exc := ["has actual knowledge, control of bets, and c/2/A or c/2/B"], refs := [⟨UsLaw.Usc.T31.«s5365», "c/2/A", some 21⟩, ⟨UsLaw.Usc.T31.«s5365», "c/2/B", some 22⟩], quote := "shall not be liable under" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "c/2/A", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "c/2/B", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5365», "d", some 23⟩, rules := [{ kind := .prohibition, who := "Attorney General and State officials", what := "not institute proceedings against financial transaction provider acting as such", exc := ["subject to section 5367"], refs := [⟨UsLaw.Usc.T31.«s5365», "", none⟩, ⟨UsLaw.Usc.T31.«s5367», "", none⟩], quote := "no provision of this subchapter shall be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s5366 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s5366»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s5366», "a", some 0⟩, rules := [{ kind := .penalty, who := "person violating section 5363", what := "fined under title 18, imprisoned not more than 5 years, or both", refs := [⟨UsLaw.Usc.T31.«s5363», "", none⟩], quote := "Any person who violates section 5363 shall" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5366», "b", some 1⟩, rules := [{ kind := .power, who := "court", what := "enter permanent injunction enjoining person from betting activities", when := "upon conviction under this section", refs := [⟨UsLaw.Usc.T31.«s5366», "a", some 0⟩], quote := "the court may enter a permanent injunction" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s5367 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s5367»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s5367», "", none⟩, rules := [{ kind := .effect, who := "financial transaction provider or service", what := "may be liable under this subchapter", cond := ["has knowledge, control of bets, and 1 or 2"], refs := [⟨UsLaw.Usc.T31.«s5362», "2", some 24⟩, ⟨UsLaw.Usc.T31.«s5367», "1", some 0⟩, ⟨UsLaw.Usc.T31.«s5367», "2", some 1⟩], quote := "may be liable under this subchapter if" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s5367», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s5367», "2", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s6101 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6101»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "1", some 0⟩, rules := [{ kind := .definition, who := "administering office", what := "lowest unit of agency responsible for managing domestic assistance program", quote := "“administering office” means the lowest unit of" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "2", some 1⟩, rules := [{ kind := .definition, who := "agency", what := "same meaning given that term in 41 U.S.C. 403", quote := "“agency” has the same meaning given that" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "3/A", some 3⟩, rules := [{ kind := .definition, who := "assistance", what := "transfer of value for public purpose of support or stimulation", refs := [⟨UsLaw.Usc.T31.«s6101», "3/B", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "3/A/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "3/A/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "3/A/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "3/B", some 7⟩, rules := [{ kind := .exemption, who := "assistance", what := "excludes conventional public information services or direct procurement", refs := [⟨UsLaw.Usc.T31.«s6101», "3/A", some 3⟩], quote := "does not include conventional public information services" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "4/A", some 9⟩, rules := [{ kind := .definition, who := "domestic assistance program", what := "assistance from an agency for specified domestic entities", refs := [⟨UsLaw.Usc.T31.«s6101», "4/B", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "4/A/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "4/A/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "4/A/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "4/A/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "4/A/v", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "4/A/vi", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "4/A/vii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "4/A/viii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "4/A/ix", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "4/B", some 19⟩, rules := [{ kind := .exemption, who := "domestic assistance program", what := "excludes assistance from an agency for an agency", refs := [⟨UsLaw.Usc.T31.«s6101», "4/A", some 9⟩], quote := "does not include assistance from an agency" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "5", some 20⟩, rules := [{ kind := .definition, who := "Director", what := "Director of the Office of Management and Budget", quote := "“Director” means the Director of the Office" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "6", some 21⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of General Services", quote := "“Administrator” means the Administrator of General Services." }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "7", some 22⟩, rules := [{ kind := .definition, who := "formula", what := "prescribed method employing data/estimates to determine funding eligibility/allocations", refs := [⟨UsLaw.Usc.T31.«s6101», "7/A", some 23⟩, ⟨UsLaw.Usc.T31.«s6101», "7/B", some 24⟩], quote := "“formula” means any prescribed method employing objective" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "7/A", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6101», "7/B", some 24⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s6102 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6102»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "collect and review domestic assistance program information and provide to Administrator", refs := [⟨UsLaw.Usc.T31.«s6102», "a/1", some 1⟩, ⟨UsLaw.Usc.T31.«s6102», "a/2", some 6⟩, ⟨UsLaw.Usc.T31.«s6102», "a/3", some 15⟩, ⟨UsLaw.Usc.T31.«s6102», "a/4", some 19⟩, ⟨UsLaw.Usc.T31.«s6102», "a/5", some 20⟩, ⟨UsLaw.Usc.T31.«s6102», "a/6", some 23⟩, ⟨UsLaw.Usc.T31.«s6102», "a/7", some 24⟩], quote := "The Director shall collect and review information" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/1/D", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/2/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/2/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/2/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/2/D", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/2/E", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/2/F", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/2/G", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/2/H", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/3/A", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/3/B", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/3/C", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/4", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/5", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/5/A", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/5/B", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/6", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/7", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/7/A", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "a/7/B", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "b", some 27⟩, rules := [{ kind := .duty, who := "agency", what := "give Director current domestic assistance program information on request", refs := [⟨UsLaw.Usc.T31.«s6102», "a", some 0⟩], quote := "an agency shall give to the Director" },
-        { kind := .duty, who := "Director", what := "ensure Administrator incorporates all relevant information received on regular basis", refs := [⟨UsLaw.Usc.T31.«s6102», "a", some 0⟩], quote := "The Director shall be responsible for ensuring" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "c", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "c/1", some 29⟩, rules := [{ kind := .duty, who := "Administrator", what := "ensure information and catalogs are available to public at reasonable prices", refs := [⟨UsLaw.Usc.T31.«s6102», "", none⟩], quote := "shall ensure that information and catalogs under" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "c/2", some 30⟩, rules := [{ kind := .permission, who := "Administrator", what := "develop information services to assist State and local governments", quote := "may develop information services to assist State" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "c/3", some 31⟩, rules := [{ kind := .duty, who := "Administrator", what := "ensure computerized system is current and printings contain most current data", refs := [⟨UsLaw.Usc.T31.«s6102», "", none⟩], quote := "shall ensure that the information in the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102», "c/4", some 32⟩, rules := [{ kind := .duty, who := "Administrator", what := "transmit annually compiled formula information to specified congressional committees", refs := [⟨UsLaw.Usc.T31.«s6102», "a/3", some 15⟩, ⟨UsLaw.Usc.T31.«s6102», "a/4", some 19⟩], quote := "shall transmit annually the information compiled under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s6102a : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6102a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6102a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102a», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "maintain United States Government assistance awards information system", quote := "maintain the United States Government assistance awards" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102a», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "update the assistance awards information system on quarterly basis", refs := [⟨UsLaw.Usc.T31.«s6102a», "a/1", some 1⟩], quote := "update the system on a quarterly basis." }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102a», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102a», "b/1", some 4⟩, rules := [{ kind := .permission, who := "Director", what := "delegate responsibility for carrying out subsection (a) to executive agency head", refs := [⟨UsLaw.Usc.T31.«s6102a», "a", some 0⟩], quote := "may delegate the responsibility for carrying out" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102a», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Director", what := "review report submitted by agency head on carrying out subsection (a)", refs := [⟨UsLaw.Usc.T31.«s6102a», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s6102a», "b/1", some 4⟩], quote := "shall review a report the head of" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102a», "b/3", some 6⟩, rules := [{ kind := .power, who := "Director", what := "validate by appropriate means method by which agency prepares report", refs := [⟨UsLaw.Usc.T31.«s6102a», "b/2", some 5⟩], quote := "may validate, by appropriate means, the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6102a», "c", some 7⟩, rules := [{ kind := .duty, who := "Director", what := "transmit system data quarterly free of charge to specified congressional committees", refs := [⟨UsLaw.Usc.T31.«s6102a», "a", some 0⟩], quote := "The Director shall transmit promptly after the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s6103 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6103»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6103», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "maintain computerized information system providing access to specified program information", refs := [⟨UsLaw.Usc.T31.«s6103», "a/1", some 1⟩, ⟨UsLaw.Usc.T31.«s6103», "a/2", some 2⟩, ⟨UsLaw.Usc.T31.«s6102», "a", some 0⟩], quote := "The Administrator shall maintain a computerized information" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6103», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6103», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6103», "b", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "provide for widespread availability of information by available computer terminals", refs := [⟨UsLaw.Usc.T31.«s6103», "a", some 0⟩], quote := "the Administrator shall provide for the widespread" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6103», "c", some 4⟩, rules := [{ kind := .power, who := "Administrator", what := "contract with private organizations for computer time-sharing services", when := "efficiency of information system under subsection (a) requires", refs := [⟨UsLaw.Usc.T31.«s6103», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s6103», "c/1", some 5⟩, ⟨UsLaw.Usc.T31.«s6103», "c/2", some 6⟩, ⟨UsLaw.Usc.T31.«s6103», "c/3", some 7⟩], quote := "the Administrator may make contracts with private" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6103», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6103», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6103», "c/3", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s6104 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6104»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "prepare and publish each year catalog of domestic assistance programs", refs := [⟨UsLaw.Usc.T31.«s6104», "b", some 1⟩], quote := "The Administrator shall prepare and publish each" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "include specified program information, helpful information, and index in catalog", refs := [⟨UsLaw.Usc.T31.«s6104», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T31.«s6104», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T31.«s6104», "b/2", some 5⟩, ⟨UsLaw.Usc.T31.«s6104», "b/3", some 6⟩, ⟨UsLaw.Usc.T31.«s6102», "a", some 0⟩], quote := "the catalog shall contain—" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "b/1/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "b/1/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "c", some 7⟩, rules := [{ kind := .power, who := "Administrator", what := "prepare and publish catalog supplements and specialized compilations by function", when := "Administrator decides it is necessary", refs := [⟨UsLaw.Usc.T31.«s6104», "a", some 0⟩], quote := "the Administrator shall prepare and publish—" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "d", some 10⟩, rules := [{ kind := .permission, who := "Administrator", what := "distribute catalog without cost to specified officials and entities", refs := [⟨UsLaw.Usc.T31.«s6104», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s6104», "d/1", some 11⟩, ⟨UsLaw.Usc.T31.«s6104», "d/2", some 12⟩, ⟨UsLaw.Usc.T31.«s6104», "d/3", some 13⟩, ⟨UsLaw.Usc.T31.«s6104», "d/4", some 14⟩, ⟨UsLaw.Usc.T31.«s6104», "d/5", some 15⟩, ⟨UsLaw.Usc.T31.«s6104», "d/6", some 16⟩, ⟨UsLaw.Usc.T31.«s6104», "d/7", some 17⟩], quote := "The Administrator may distribute a catalog without" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "d/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "d/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "d/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "d/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "d/5", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "d/6", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6104», "d/7", some 17⟩, rules := [] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s6105 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6105»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6105», "", none⟩, rules := [{ kind := .duty, who := "Director", what := "exercise oversight responsibility for chapter authorities not specifically assigned", refs := [⟨UsLaw.Usc.T31.«s6105», "", none⟩], quote := "The Director shall have oversight responsibility for" }] }],
-    worded := [none] }
-
-noncomputable def c_s6106 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6106»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6106», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorizes necessary appropriations to Administrator to carry out chapter responsibilities", when := "after October 1, 1983", refs := [⟨UsLaw.Usc.T31.«s6106», "", none⟩], quote := "there may be appropriated to the Administrator" }] }],
-    worded := [none] }
-
-noncomputable def c_s6201 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6201»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6201», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6201», "1", some 0⟩, rules := [{ kind := .definition, who := "Director", what := "Director of the Office of Management and Budget", quote := "“Director” means the Director of the Office" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6201», "2", some 1⟩, rules := [{ kind := .definition, who := "State", what := "any State, Puerto Rico, DC, territories, and Pacific Trust Territory", quote := "“State” means any State, the Commonwealth" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6201», "3", some 2⟩, rules := [{ kind := .definition, who := "municipality", what := "subcounty general local government receiving Federal assistance in reported fiscal year", quote := "“municipality” means any subcounty unit of" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s6202 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6202»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "prepare Consolidated Federal Funds Report within 180 days after fiscal year", when := "for fiscal years 1986 through 1990", refs := [⟨UsLaw.Usc.T31.«s6202», "b", some 1⟩, ⟨UsLaw.Usc.T31.«s6202», "c", some 4⟩], quote := "the Director shall prepare a Consolidated Federal" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "c/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "c/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "c/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "c/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "c/8", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "c/9", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "c/10", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "c/11", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "c/12", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6202», "d", some 17⟩, rules := [{ kind := .duty, who := "Director", what := "include specified general categories of Federal funds in report", refs := [⟨UsLaw.Usc.T31.«s6202», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s6202», "b", some 1⟩], quote := "the general categories of Federal funds presented" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s6203 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6203»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6203», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6203», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6203», "a/1/A/i", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "prepare printed copies of reports required by chapter", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6203», "a/1/A/ii", some 4⟩, rules := [{ kind := .duty, who := "Director", what := "prepare machine-readable records of such reports", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6203», "a/1/B", some 5⟩, rules := [{ kind := .duty, who := "Director", what := "make reports and records publicly available for purchase", refs := [⟨UsLaw.Usc.T31.«s6203», "b", some 12⟩], quote := "make the printed copies of the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6203», "a/2", some 6⟩, rules := [{ kind := .duty, who := "Director", what := "transmit free printed copies of required reports", refs := [⟨UsLaw.Usc.T31.«s6203», "a/2/A", some 7⟩, ⟨UsLaw.Usc.T31.«s6203», "a/2/B", some 8⟩, ⟨UsLaw.Usc.T31.«s6203», "a/2/C", some 9⟩], quote := "transmit free of charge one of" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6203», "a/2/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6203», "a/2/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6203», "a/2/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6203», "a/3", some 10⟩, rules := [{ kind := .duty, who := "Director", what := "transmit free machine-readable record of section 6202 report", when := "promptly after end of calendar year", refs := [⟨UsLaw.Usc.T31.«s6202», "", none⟩], quote := "transmit promptly after the end of" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6203», "a/4", some 11⟩, rules := [{ kind := .permission, who := "Director", what := "waive all or part of fee", refs := [⟨UsLaw.Usc.T31.«s6203», "a/1/B", some 5⟩, ⟨UsLaw.Usc.T31.«s6203», "b", some 12⟩], quote := "waive all or part of the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6203», "b", some 12⟩, rules := [{ kind := .duty, who := "Director", what := "fix price to cover incremental costs", refs := [⟨UsLaw.Usc.T31.«s6203», "a/1/B", some 5⟩, ⟨UsLaw.Usc.T31.«s6203», "b/1", some 13⟩, ⟨UsLaw.Usc.T31.«s6203», "b/2", some 14⟩], quote := "fix the price of each printed" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6203», "b/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6203», "b/2", some 14⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s6204 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6204»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6204», "", none⟩, rules := [{ kind := .permission, who := "Director", what := "delegate section 6202 and 6203 responsibilities", refs := [⟨UsLaw.Usc.T31.«s6202», "", none⟩, ⟨UsLaw.Usc.T31.«s6203», "", none⟩], quote := "delegate to any authority of the" },
-        { kind := .duty, who := "Director", what := "oversee delegated activities and monitor section 6205 compliance", refs := [⟨UsLaw.Usc.T31.«s6205», "", none⟩], quote := "oversee the activities of any authority" }] }],
-    worded := [none] }
-
-noncomputable def c_s6205 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6205»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6205», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6205», "1", some 0⟩, rules := [{ kind := .duty, who := "agency head", what := "provide requested information to Director or delegate", refs := [⟨UsLaw.Usc.T31.«s6202», "c", some 4⟩], quote := "make available to the Director" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6205», "2", some 1⟩, rules := [{ kind := .power, who := "agency head", what := "provide administrative services and facilities to Director", refs := [⟨UsLaw.Usc.T31.«s6202», "c", some 4⟩], quote := "authorized to make available to the" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s6206 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6206»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6206», "", none⟩, rules := [{ kind := .duty, who := "Director", what := "designate single unit for data consistency and uniformity", quote := "designate a single organizational unit to" }] }],
-    worded := [none] }
-
-noncomputable def c_s6207 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6207»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6207», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize appropriations for fiscal years 1986 through 1990", when := "fiscal years 1986 through 1990", quote := "authorized to be appropriated to carry" }] }],
-    worded := [none] }
-
-noncomputable def c_s6301 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6301»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6301», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6301», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "promote understanding of expenditures and eliminate unnecessary requirements", quote := "promote a better understanding of United" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6301», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "prescribe criteria for selecting legal instruments", refs := [⟨UsLaw.Usc.T31.«s6301», "2/A", some 2⟩, ⟨UsLaw.Usc.T31.«s6301», "2/B", some 3⟩, ⟨UsLaw.Usc.T31.«s6301», "2/C", some 4⟩], quote := "prescribe criteria for executive agencies in" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6301», "2/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6301», "2/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6301», "2/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6301», "3", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "promote discipline and competition in contracts and agreements", quote := "promote increased discipline in selecting and" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s6302 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6302»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6302», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6302», "1", some 0⟩, rules := [{ kind := .definition, who := "executive agency", what := "excludes mixed-ownership Government corporations", quote := "“executive agency” does not include a" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6302», "2", some 1⟩, rules := [{ kind := .definition, who := "grant agreement and cooperative agreement", what := "excludes agreements providing only specified assistance types", refs := [⟨UsLaw.Usc.T31.«s6302», "2/A", some 2⟩, ⟨UsLaw.Usc.T31.«s6302», "2/B", some 3⟩, ⟨UsLaw.Usc.T31.«s6302», "2/C", some 4⟩, ⟨UsLaw.Usc.T31.«s6302», "2/D", some 5⟩, ⟨UsLaw.Usc.T31.«s6302», "2/E", some 6⟩], quote := "“grant agreement” and “cooperative agreement”" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6302», "2/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6302», "2/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6302», "2/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6302», "2/D", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6302», "2/E", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6302», "3", some 7⟩, rules := [{ kind := .definition, who := "local government", what := "unit of government in State and local instrumentalities", quote := "“local government” means a unit of" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6302», "4", some 8⟩, rules := [{ kind := .definition, who := "other recipient", what := "person or recipient authorized to receive assistance", quote := "“other recipient” means a person or" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6302», "5", some 9⟩, rules := [{ kind := .definition, who := "State", what := "State, DC, territory, instrumentality, or regional entity", quote := "“State” means a State of the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s6303 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6303»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6303», "", none⟩, rules := [{ kind := .duty, who := "executive agency", what := "use procurement contract when acquiring property or services", cond := ["1", "2"], refs := [⟨UsLaw.Usc.T31.«s6303», "1", some 0⟩, ⟨UsLaw.Usc.T31.«s6303», "2", some 1⟩], quote := "use a procurement contract as the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6303», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6303», "2", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s6304 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6304»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6304», "", none⟩, rules := [{ kind := .duty, who := "executive agency", what := "use grant agreement for support without substantial involvement", cond := ["1", "2"], refs := [⟨UsLaw.Usc.T31.«s6304», "1", some 0⟩, ⟨UsLaw.Usc.T31.«s6304», "2", some 1⟩], quote := "use a grant agreement as the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6304», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6304», "2", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s6305 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6305»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6305», "", none⟩, rules := [{ kind := .duty, who := "executive agency", what := "use cooperative agreement for support with substantial involvement", cond := ["1", "2"], refs := [⟨UsLaw.Usc.T31.«s6305», "1", some 0⟩, ⟨UsLaw.Usc.T31.«s6305», "2", some 1⟩], quote := "use a cooperative agreement as the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6305», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6305», "2", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s6306 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6306»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6306», "", none⟩, rules := [{ kind := .power, who := "head of executive agency", what := "vest personal property title in research institution", cond := ["1", "2"], refs := [⟨UsLaw.Usc.T31.«s6306», "1", some 0⟩, ⟨UsLaw.Usc.T31.«s6306», "2", some 1⟩, ⟨UsLaw.Usc.T31.«s6306», "3", some 2⟩, ⟨UsLaw.Usc.T31.«s6306», "4", some 3⟩], quote := "vest title in tangible personal property" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6306», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6306», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6306», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6306», "4", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s6307 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6307»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6307», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6307», "1", some 0⟩, rules := [{ kind := .power, who := "Director of the Office of Management and Budget", what := "issue supplementary interpretative guidelines", quote := "issue supplementary interpretative guidelines to promote" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6307», "2", some 1⟩, rules := [{ kind := .power, who := "Director of the Office of Management and Budget", what := "exempt agency transaction or program from chapter", quote := "exempt a transaction or program of" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s6308 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6308»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6308», "", none⟩, rules := [{ kind := .exemption, who := "executive agency", what := "use of multiple relationships for jointly financed projects", quote := "does not require an executive agency" }] }],
-    worded := [none] }
-
-noncomputable def c_s6309 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6309»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6309», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6309», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "domestic assistance program", what := "core-based statistical area changes shall not propagate automatically", refs := [⟨UsLaw.Usc.T31.«s6309», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T31.«s6309», "a/1/B", some 3⟩], quote := "shall not propagate automatically for any" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6309», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6309», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6309», "a/2", some 4⟩, rules := [{ kind := .permission, who := "domestic assistance program", what := "propagate changes only upon agency determination and rulemaking", refs := [⟨UsLaw.Usc.T31.«s6309», "a/2/A", some 5⟩, ⟨UsLaw.Usc.T31.«s6309», "a/2/B", some 8⟩], quote := "shall propagate for any non-statistical use" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6309», "a/2/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6309», "a/2/A/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6309», "a/2/A/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6309», "a/2/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6309», "b", some 9⟩, rules := [{ kind := .effect, who := "this section", what := "MAPS Act of 2021 definitions apply", quote := "definitions in section 4 of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s6401 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6401»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "1", some 0⟩, rules := [{ kind := .definition, who := "Agency", what := "has assigned statutory meaning", quote := "“agency” has the meaning given the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "2", some 1⟩, rules := [{ kind := .definition, who := "Core data elements", what := "data elements relating to financial management or administration", refs := [⟨UsLaw.Usc.T31.«s6401», "2/A", some 2⟩, ⟨UsLaw.Usc.T31.«s6401», "2/B", some 3⟩], quote := "“core data elements” means data elements" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "2/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "2/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "3", some 4⟩, rules := [{ kind := .definition, who := "Director", what := "Director of the Office of Management and Budget", quote := "“Director” means the Director of the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "4", some 5⟩, rules := [{ kind := .definition, who := "Executive department", what := "has assigned statutory meaning", quote := "“Executive department” has the meaning given" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "5", some 6⟩, rules := [{ kind := .definition, who := "Federal award", what := "transfer of value for public purpose of support", refs := [⟨UsLaw.Usc.T31.«s6401», "5/A", some 7⟩, ⟨UsLaw.Usc.T31.«s6401», "5/B", some 8⟩, ⟨UsLaw.Usc.T31.«s6401», "5/C", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "5/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "5/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "5/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "5/C/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "5/C/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "5/C/ii/I", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "5/C/ii/II", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "5/C/ii/III", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "5/C/ii/IV", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "5/C/ii/V", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "6", some 17⟩, rules := [{ kind := .definition, who := "Secretary", what := "head of standard-setting agency", quote := "“Secretary” means the head of the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "7", some 18⟩, rules := [{ kind := .definition, who := "Standard-setting agency", what := "Executive department designated under section 6402(a)(1)", refs := [⟨UsLaw.Usc.T31.«s6402», "a/1", some 1⟩], quote := "“standard-setting agency” means the Executive department" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6401», "8", some 19⟩, rules := [{ kind := .definition, who := "State", what := "State, DC, commonwealth, territory, or Indian Tribe", quote := "“State” means each State of the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s6402 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6402»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "designate department with greatest Federal awards as standard-setting agency", quote := "designate the Executive department that administers" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary and Director", what := "establish Governmentwide data standards for Federal award reporting", when := "within 2 years of enactment", quote := "establish Governmentwide data standards for information" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Secretary and Director", what := "include standard definitions and unique identifiers in standards", refs := [⟨UsLaw.Usc.T31.«s6402», "a/2", some 2⟩, ⟨UsLaw.Usc.T31.«s6402», "a/3/A", some 4⟩, ⟨UsLaw.Usc.T31.«s6402», "a/3/B", some 5⟩], quote := "data standards established under paragraph (2)" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "a/3/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "a/3/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "b/1", some 7⟩, rules := [{ kind := .duty, who := "Secretary and Director", what := "include core data elements in data standards", refs := [⟨UsLaw.Usc.T31.«s6402», "a", some 0⟩], quote := "shall include core data elements" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "b/2", some 8⟩, rules := [{ kind := .permission, who := "Secretary and Director", what := "cover legally required award reporting information in standards", refs := [⟨UsLaw.Usc.T31.«s6402», "a", some 0⟩], quote := "may cover information required by law" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "b/3", some 9⟩, rules := [{ kind := .prohibition, who := "Director or agency", what := "use data standards to require non-mandated data collection", refs := [⟨UsLaw.Usc.T31.«s6402», "a", some 0⟩], quote := "may not be used by the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "c", some 10⟩, rules := [{ kind := .duty, who := "Secretary and Director", what := "meet specified technical and consistency requirements", refs := [⟨UsLaw.Usc.T31.«s6402», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s6402», "c/1", some 11⟩, ⟨UsLaw.Usc.T31.«s6402», "c/2", some 12⟩, ⟨UsLaw.Usc.T31.«s6402», "c/3", some 13⟩, ⟨UsLaw.Usc.T31.«s6402», "c/4", some 14⟩, ⟨UsLaw.Usc.T31.«s6402», "c/5", some 15⟩], quote := "data standards established under subsection (a)" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "c/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "c/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "c/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "c/5", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "d", some 16⟩, rules := [{ kind := .duty, who := "Secretary and Director", what := "consult with specified officials and stakeholders", refs := [⟨UsLaw.Usc.T31.«s6402», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s6402», "d/1", some 17⟩, ⟨UsLaw.Usc.T31.«s6402», "d/2", some 18⟩, ⟨UsLaw.Usc.T31.«s6402», "d/3", some 19⟩, ⟨UsLaw.Usc.T31.«s6402», "d/4", some 20⟩, ⟨UsLaw.Usc.T31.«s6402», "d/5", some 21⟩, ⟨UsLaw.Usc.T31.«s6402», "d/6", some 22⟩], quote := "Secretary and the Director shall consult" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "d/1", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "d/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "d/3", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "d/4", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "d/5", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6402», "d/6", some 22⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s6403 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6403»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6403», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6403», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary and Director", what := "issue guidance directing agencies to apply data standards", when := "within 3 years of enactment", refs := [⟨UsLaw.Usc.T31.«s6402», "a", some 0⟩], quote := "jointly issue guidance to all agencies" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6403», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "prescribe guidance applying data standards to chapter 75 audits", when := "within 3 years of enactment", refs := [⟨UsLaw.Usc.T31.«s6402», "a", some 0⟩], quote := "prescribe guidance applying the data standards" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6403», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6403», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary and Director", what := "minimize disruption and explore modern technologies in guidance", refs := [⟨UsLaw.Usc.T31.«s6403», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s6403», "b/1/A", some 5⟩, ⟨UsLaw.Usc.T31.«s6403», "b/1/B", some 6⟩], quote := "minimize the disruption of existing reporting" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6403», "b/1/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6403», "b/1/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6403», "b/2", some 7⟩, rules := [{ kind := .power, who := "Director", what := "permit exceptions for award classes upon published notice", refs := [⟨UsLaw.Usc.T31.«s6403», "a", some 0⟩], quote := "allow the Director to permit exceptions" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6403», "b/3", some 8⟩, rules := [{ kind := .duty, who := "Secretary and Director", what := "consider required section 6402(d) consultation", refs := [⟨UsLaw.Usc.T31.«s6403», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s6402», "d", some 16⟩], quote := "take into consideration the consultation required" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6403», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6403», "c/1", some 10⟩, rules := [{ kind := .duty, who := "Director", what := "update issued guidance", when := "at least once every 10 years", refs := [⟨UsLaw.Usc.T31.«s6403», "a", some 0⟩], quote := "update the guidance issued under subsection" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6403», "c/2", some 11⟩, rules := [{ kind := .duty, who := "Director", what := "follow prescribed standard-setting procedures when updating guidance", refs := [⟨UsLaw.Usc.T31.«s6403», "c/1", some 10⟩, ⟨UsLaw.Usc.T31.«s6403», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s6402», "", none⟩], quote := "follow the procedures for the development" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s6404 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6404»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6404», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6404», "1", some 0⟩, rules := [{ kind := .duty, who := "head of agency", what := "ensure Federal awards use data standards for future requests", when := "within 1 year of guidance", refs := [⟨UsLaw.Usc.T31.«s6403», "b", some 3⟩, ⟨UsLaw.Usc.T31.«s6403», "c", some 9⟩], quote := "ensure that all of the Federal" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6404», "2", some 1⟩, rules := [{ kind := .duty, who := "head of agency", what := "amend existing information collection requests under PRA", when := "within 1 year of guidance", refs := [⟨UsLaw.Usc.T31.«s6402», "", none⟩, ⟨UsLaw.Usc.T31.«s6403», "", none⟩], quote := "amend existing information collection requests under" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s6501 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6501»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "1", some 0⟩, rules := [{ kind := .definition, who := "assistance", what := "transfer of value for public purpose under Federal law", refs := [⟨UsLaw.Usc.T31.«s6501», "1/A", some 1⟩, ⟨UsLaw.Usc.T31.«s6501», "1/B", some 2⟩, ⟨UsLaw.Usc.T31.«s6501», "1/C", some 3⟩], quote := "“assistance” means the transfer of anything" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "1/A", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "1/B", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "1/C", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "2", some 4⟩, rules := [{ kind := .definition, who := "comprehensive planning", what := "general, physical, fiscal, and coordination plans", refs := [⟨UsLaw.Usc.T31.«s6501», "2/A", some 5⟩, ⟨UsLaw.Usc.T31.«s6501», "2/B", some 9⟩, ⟨UsLaw.Usc.T31.«s6501», "2/C", some 10⟩, ⟨UsLaw.Usc.T31.«s6501», "2/D", some 11⟩, ⟨UsLaw.Usc.T31.«s6501», "2/E", some 12⟩], quote := "“comprehensive planning” includes, to the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "2/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "2/A/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "2/A/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "2/A/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "2/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "2/C", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "2/D", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "2/E", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "3", some 13⟩, rules := [{ kind := .definition, who := "executive agency", what := "excludes mixed-ownership Government corporations", quote := "“executive agency” does not include a" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "4/A", some 15⟩, rules := [{ kind := .definition, who := "grant", what := "money or property provided under authorization to State", refs := [⟨UsLaw.Usc.T31.«s6501», "4/A/i", some 16⟩, ⟨UsLaw.Usc.T31.«s6501», "4/A/ii", some 17⟩, ⟨UsLaw.Usc.T31.«s6501», "4/C", some 19⟩], quote := "“grant” (except as provided in subparagraph" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "4/A/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "4/A/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "4/B", some 18⟩, rules := [{ kind := .definition, who := "grant", what := "includes assistance to Community Services Block Grant organizations", refs := [⟨UsLaw.Usc.T31.«s6501», "4/C", some 19⟩], quote := "“grant” (except as provided in subparagraph" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "4/C", some 19⟩, rules := [{ kind := .definition, who := "grant", what := "excludes shared revenue, taxes, loans, and specified reimbursements", refs := [⟨UsLaw.Usc.T31.«s6501», "4/C/i", some 20⟩, ⟨UsLaw.Usc.T31.«s6501», "4/C/ii", some 21⟩, ⟨UsLaw.Usc.T31.«s6501», "4/C/iii", some 22⟩, ⟨UsLaw.Usc.T31.«s6501», "4/C/iv", some 23⟩, ⟨UsLaw.Usc.T31.«s6501», "4/C/v", some 24⟩, ⟨UsLaw.Usc.T31.«s6501», "4/C/vi", some 25⟩, ⟨UsLaw.Usc.T31.«s6501», "4/C/vii", some 26⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "4/C/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "4/C/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "4/C/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "4/C/iv", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "4/C/v", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "4/C/vi", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "4/C/vii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "5", some 27⟩, rules := [{ kind := .definition, who := "head of a State agency", what := "includes designated delegate of agency head", quote := "“head of a State agency” includes" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "6", some 28⟩, rules := [{ kind := .definition, who := "local government", what := "unit of general local government or special district", quote := "“local government” means a unit of" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "7", some 29⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Treasury", quote := "“Secretary” means the Secretary of the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "8", some 30⟩, rules := [{ kind := .definition, who := "special-purpose unit of local government", what := "special district or public-purpose local government excluding schools", quote := "“special-purpose unit of local government” means" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "9", some 31⟩, rules := [{ kind := .definition, who := "State", what := "State, DC, territory, or State agency excluding local governments", quote := "“State” means a State of the" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6501», "10", some 32⟩, rules := [{ kind := .definition, who := "unit of general local government", what := "county, city, town, village, or general purpose subdivision", quote := "“unit of general local government” means" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s6502 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6502»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6502», "", none⟩, rules := [{ kind := .duty, who := "executive agency", what := "provide written grant information to requesting State official", quote := "provide the requesting officer or legislature" }] }],
-    worded := [none] }
-
-noncomputable def c_s6503 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6503»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "a/1", some 1⟩, rules := [{ kind := .duty, who := "head of an executive agency", what := "schedule transfers of funds to minimize time before issuance or redemption", exc := ["the agency is Tennessee Valley Authority"], refs := [⟨UsLaw.Usc.T31.«s6503», "b", some 3⟩], quote := "shall schedule transfers of funds" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State", what := "minimize time between fund transfer and payment issuance or redemption", refs := [⟨UsLaw.Usc.T31.«s6503», "b", some 3⟩], quote := "the State shall minimize the time" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "enter into agreement with each State establishing procedures and requirements", quote := "The Secretary shall enter into an agreement" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "b/2/A", some 6⟩, rules := [{ kind := .duty, who := "agreement under this subsection", what := "specify procedures chosen by the State for carrying out transfers", refs := [⟨UsLaw.Usc.T31.«s6503», "b", some 3⟩], quote := "specify procedures chosen by the State" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "b/2/B", some 7⟩, rules := [{ kind := .duty, who := "agreement under this subsection", what := "describe review and approval process for State transfer procedures", refs := [⟨UsLaw.Usc.T31.«s6503», "b/2/A", some 6⟩], quote := "describe the process by which the Federal Government" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "b/2/C", some 8⟩, rules := [{ kind := .duty, who := "agreement under this subsection", what := "establish methods for calculating and documenting interest payments", quote := "establish the methods to be used" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "b/2/D", some 9⟩, rules := [{ kind := .duty, who := "agreement under this subsection", what := "specify State interest calculation costs and require Secretary consideration", quote := "specify those types of costs directly incurred" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "b/3", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue regulations establishing procedures for States lacking an agreement", quote := "The Secretary shall issue regulations establishing" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "c/1", some 12⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue regulations requiring State to pay interest on deposited funds", quote := "issue regulations that shall require a State" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "c/2", some 13⟩, rules := [{ kind := .duty, who := "United States", what := "deposit interest received into Treasury as miscellaneous receipts", exc := ["provided in paragraph (3)"], refs := [⟨UsLaw.Usc.T31.«s6503», "c/3", some 14⟩], quote := "shall be deposited in the Treasury" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "c/3/A", some 15⟩, rules := [{ kind := .effect, who := "interest paid on trust fund moneys", what := "be credited to the trust fund for which Secretary is trustee", refs := [⟨UsLaw.Usc.T31.«s6503», "c/1", some 12⟩], quote := "shall be credited to such trust fund" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "c/3/B", some 16⟩, rules := [{ kind := .effect, who := "interest on Unemployment Trust Fund draws", what := "be deposited into account, equal actual earnings less banking costs", quote := "shall be deposited into that account" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "d/1", some 18⟩, rules := [{ kind := .right, who := "State", what := "interest from time own funds paid out until Federal funds deposited", cond := ["State disburses own funds for program purposes"], quote := "the State shall be entitled to interest" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "d/2", some 19⟩, rules := [{ kind := .effect, who := "interest paid under subsection", what := "be charged against trust fund if paid before trust fund receipt", refs := [⟨UsLaw.Usc.T31.«s6503», "d/1", some 18⟩], quote := "such interest shall be charged against such trust fund" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "e", some 20⟩, rules := [{ kind := .duty, who := "President", what := "include statement of accrued and paid interest in annual budget submission", refs := [⟨UsLaw.Usc.T31.«s6503», "c", some 11⟩, ⟨UsLaw.Usc.T31.«s6503», "d", some 17⟩], quote := "shall include a statement specifying" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "f", some 21⟩, rules := [{ kind := .duty, who := "State", what := "return program refunds to agency or reduce Federal funds owed", quote := "the State shall return those refunds" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "g", some 22⟩, rules := [{ kind := .effect, who := "payment on behalf of State", what := "be considered transfer of funds between Federal Government and State", quote := "shall be considered to be a transfer" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "h", some 23⟩, rules := [{ kind := .exemption, who := "State", what := "not be required to deposit received funds in separate bank account", quote := "A State may not be required" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "i", some 24⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe methods for annual payment of interest and offsetting amounts", quote := "The Secretary shall prescribe methods for the payment" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6503», "j", some 25⟩, rules := [{ kind := .duty, who := "head of a Federal executive agency", what := "execute grant awards to States on a timely basis", refs := [⟨UsLaw.Usc.T31.«s6503», "a", some 0⟩], quote := "shall execute grant awards to States" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s6504 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6504»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6504», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6504», "1", some 0⟩, rules := [{ kind := .power, who := "head of the executive agency", what := "waive one State agency or multimember agency provision", cond := ["requested by authorized State authority", "adequate showing made"], quote := "waive the one State agency or multimember agency" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6504», "2", some 1⟩, rules := [{ kind := .power, who := "head of the executive agency", what := "approve another State administrative structure or arrangement", cond := ["requested by authorized State authority", "program objectives not endangered"], quote := "approve another State administrative structure" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s6505 : Coverage :=
-  { sec := UsLaw.Usc.T31.«s6505»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T31.«s6505», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "prescribe statistical studies, development projects, technical evaluations, and other services", quote := "The President may prescribe statistical and other studies" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6505», "b", some 1⟩, rules := [{ kind := .power, who := "head of an executive agency", what := "provide prescribed services to a State or local government", cond := ["written request made", "payment of pay and identifiable costs made"], refs := [⟨UsLaw.Usc.T31.«s6505», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s6505», "b/1", some 2⟩, ⟨UsLaw.Usc.T31.«s6505», "b/2", some 3⟩], quote := "may provide services prescribed by the President" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6505», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6505», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T31.«s6505», "c", some 4⟩, rules := [{ kind := .effect, who := "payment received for services", what := "be deposited to credit of principal appropriation charging service costs", quote := "shall be deposited to the credit of the principal appropriation" }] },
-      { loc := ⟨UsLaw.Usc.T31.«s6505», "d", some 5⟩, rules := [{ kind := .effect, who := "authority under section", what := "be in addition to authority under other law on October 16, 1968", quote := "authority under this section is in addition" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
 noncomputable def c_s6506 : Coverage :=
   { sec := UsLaw.Usc.T31.«s6506»,
@@ -1394,6 +610,130 @@ noncomputable def c_s6907 : Coverage :=
       { loc := ⟨UsLaw.Usc.T31.«s6907», "c", some 2⟩, rules := [{ kind := .permission, who := "qualified recipients", what := "use fiscal year appropriations to correct prior fiscal year underpayments", quote := "Appropriations made for payments in lieu" }] }],
     worded := [some 0, some 1, some 2] }
 
+noncomputable def c_s701 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s701»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s701», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s701», "1", some 0⟩, rules := [{ kind := .definition, who := "agency", what := "includes DC government, excludes legislative branch and Supreme Court", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s701», "2", some 1⟩, rules := [{ kind := .definition, who := "appropriations", what := "appropriated amounts, funds, and contract or spending authority", refs := [⟨UsLaw.Usc.T31.«s701», "2/A", some 2⟩, ⟨UsLaw.Usc.T31.«s701», "2/B", some 3⟩, ⟨UsLaw.Usc.T31.«s701», "2/C", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s701», "2/A", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s701», "2/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s701», "2/C", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s702 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s702»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s702», "a", some 0⟩, rules := [{ kind := .establishment, who := "Government Accountability Office", what := "independent instrumentality of the United States Government", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s702», "b", some 1⟩, rules := [{ kind := .effect, who := "Government Accountability Office", what := "headed by Comptroller General, has Deputy Comptroller General", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s702», "c", some 2⟩, rules := [{ kind := .power, who := "Comptroller General of the United States", what := "adopt seal for Office", quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s703 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s703»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s703», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "President", what := "appoint Comptroller General and Deputy Comptroller General with Senate consent", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "a/2", some 2⟩, rules := [{ kind := .establishment, who := "commission", what := "commission to recommend individuals to President upon vacancy", refs := [⟨UsLaw.Usc.T31.«s703», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T31.«s703», "a/2/B", some 4⟩, ⟨UsLaw.Usc.T31.«s703», "a/2/C", some 5⟩, ⟨UsLaw.Usc.T31.«s703», "a/2/D", some 6⟩, ⟨UsLaw.Usc.T31.«s703», "a/2/E", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "a/2/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "a/2/C", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "a/2/D", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "a/2/E", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "a/3", some 8⟩, rules := [{ kind := .duty, who := "commission", what := "recommend at least 3 individuals for Comptroller General vacancy", amt := "min 3 individuals", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "b", some 9⟩, rules := [{ kind := .effect, who := "Comptroller General of the United States", what := "term is 15 years, no reappointment", exc := ["e/1"], amt := "15 years", refs := [⟨UsLaw.Usc.T31.«s703», "e/1", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "c/1", some 11⟩, rules := [{ kind := .duty, who := "Deputy Comptroller General of the United States", what := "carry out duties and powers prescribed by Comptroller General", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "c/2", some 12⟩, rules := [{ kind := .effect, who := "Deputy Comptroller General of the United States", what := "acts for Comptroller General when absent, unable, or vacant", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "d", some 13⟩, rules := [{ kind := .duty, who := "Comptroller General of the United States", what := "designate officer or employee to act as Comptroller General", when := "Comptroller General and Deputy absent, unable, or vacant", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "e/1", some 15⟩, rules := [{ kind := .permission, who := "Comptroller General of the United States", what := "retire after age 70 and 10 years of service", cond := ["age 70", "10 years of service"], amt := "70 years, 10 years", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "e/1/A", some 16⟩, rules := [{ kind := .power, who := "Congress", what := "remove Comptroller General or Deputy Comptroller General by impeachment", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "e/1/B", some 17⟩, rules := [{ kind := .power, who := "Congress", what := "remove Comptroller General or Deputy Comptroller General by joint resolution", refs := [⟨UsLaw.Usc.T31.«s703», "e/1/B/i", some 18⟩, ⟨UsLaw.Usc.T31.«s703», "e/1/B/ii", some 19⟩, ⟨UsLaw.Usc.T31.«s703», "e/1/B/iii", some 20⟩, ⟨UsLaw.Usc.T31.«s703», "e/1/B/iv", some 21⟩, ⟨UsLaw.Usc.T31.«s703», "e/1/B/v", some 22⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "e/1/B/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "e/1/B/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "e/1/B/iii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "e/1/B/iv", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "e/1/B/v", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "e/2", some 23⟩, rules := [{ kind := .prohibition, who := "Comptroller General of the United States", what := "reappointed to office if removed under paragraph (1)", refs := [⟨UsLaw.Usc.T31.«s703», "e/1", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "f", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "f/1", some 25⟩, rules := [{ kind := .effect, who := "Comptroller General of the United States", what := "annual basic pay equals level II of Executive Schedule", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s703», "f/2", some 26⟩, rules := [{ kind := .effect, who := "Deputy Comptroller General of the United States", what := "annual basic pay equals level III of Executive Schedule", quote := "" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s704 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s704»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s704», "a", some 0⟩, rules := [{ kind := .effect, who := "Comptroller General of the United States", what := "general agency administrative laws apply to extent applicable", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s704», "b", some 1⟩, rules := [{ kind := .effect, who := "certified copy or transcript", what := "admitted as evidence under seal with full statutory effect", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s705 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s705»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s705», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Office of the Inspector General", what := "conduct and supervise audits and investigations relating to GAO", quote := "conduct and supervise audits consistent with" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "a/2", some 2⟩, rules := [{ kind := .establishment, who := "Office of the Inspector General", what := "provide leadership and coordination and recommend policies for GAO", quote := "provide leadership and coordination and recommend" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "a/3", some 3⟩, rules := [{ kind := .establishment, who := "Office of the Inspector General", what := "keep Comptroller General and Congress informed concerning problems", quote := "keep the Comptroller General and Congress" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/1", some 5⟩, rules := [{ kind := .power, who := "Comptroller General", what := "appoint Inspector General without regard to political affiliation", quote := "appointed by the Comptroller General without" },
+        { kind := .duty, who := "Inspector General", what := "report to and be under general supervision of Comptroller General", quote := "report to, and be under the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/2/A", some 7⟩, rules := [{ kind := .power, who := "Comptroller General", what := "remove the Inspector General from office", quote := "may be removed from office by" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/2/B", some 8⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "communicate written substantive rationale for removal or transfer to Congress", when := "not later than 30 days before removal or transfer", quote := "communicate in writing the substantive rationale," }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/2/C", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/2/C/i", some 10⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "identify each entity conducting or that conducted inquiry", cond := ["inquiry relates to removal or transfer"], refs := [⟨UsLaw.Usc.T31.«s705», "b/2/A", some 7⟩, ⟨UsLaw.Usc.T31.«s705», "b/2/B", some 8⟩], quote := "identify each entity that is conducting," }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/2/C/ii", some 11⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "contain findings made during completed inquiry", cond := ["inquiry relates to removal or transfer"], refs := [⟨UsLaw.Usc.T31.«s705», "b/2/A", some 7⟩, ⟨UsLaw.Usc.T31.«s705», "b/2/B", some 8⟩], quote := "contain the findings made during the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/2/D", some 12⟩, rules := [{ kind := .effect, who := "personnel action", what := "is not prohibited if authorized by law other than transfer or removal", quote := "Nothing in this paragraph shall prohibit" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/3/A", some 14⟩, rules := [{ kind := .power, who := "Comptroller General", what := "place the Inspector General on non-duty status", quote := "only the Comptroller General may place" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/3/B", some 15⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "communicate written substantive rationale for non-duty status to Congress", exc := ["threat determination made under clause (i)"], when := "not later than 15 days before effective date", refs := [⟨UsLaw.Usc.T31.«s705», "b/3/B/i", some 16⟩], quote := "communicate in writing the substantive rationale," }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/3/B/i", some 16⟩, rules := [{ kind := .power, who := "Comptroller General", what := "submit communication by effective date if workplace threat determination made", quote := "submit that communication not later than" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/3/B/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/3/B/ii/I", some 18⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include substantive rationale for determination in communication", refs := [⟨UsLaw.Usc.T31.«s705», "b/3/B/i", some 16⟩], quote := "substantive rationale, including detailed and" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/3/B/ii/II", some 19⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "identify each entity conducting inquiry upon which determination made", refs := [⟨UsLaw.Usc.T31.«s705», "b/3/B/i", some 16⟩], quote := "identification of each entity that is" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/3/B/ii/III", some 20⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include findings made during completed inquiry", refs := [⟨UsLaw.Usc.T31.«s705», "b/3/B/ii/II", some 19⟩], quote := "findings made during that inquiry." }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/3/C", some 21⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "place Inspector General on non-duty status during 30-day pre-removal period", exc := ["threat determined and written communication submitted by effective date"], refs := [⟨UsLaw.Usc.T31.«s705», "b/2/A", some 7⟩, ⟨UsLaw.Usc.T31.«s705», "b/3/B", some 15⟩, ⟨UsLaw.Usc.T31.«s705», "b/3/C/i", some 22⟩, ⟨UsLaw.Usc.T31.«s705», "b/3/C/ii", some 23⟩], quote := "may not place the Inspector General" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/3/C/i", some 22⟩, rules := [{ kind := .other, who := "Comptroller General", what := "make determination that presence poses specific threat", refs := [⟨UsLaw.Usc.T31.«s705», "b/3/C", some 21⟩], quote := "continued presence of the Inspector General" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/3/C/ii", some 23⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "submit written communication containing required information to Congress", when := "not later than date change takes effect", refs := [⟨UsLaw.Usc.T31.«s705», "b/3/B", some 15⟩, ⟨UsLaw.Usc.T31.«s705», "b/3/C", some 21⟩], quote := "submits to both Houses of Congress" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/3/D", some 24⟩, rules := [{ kind := .effect, who := "statutory protection or personnel action", what := "not limited or modified by this paragraph", quote := "Nothing in this paragraph may be" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "b/4", some 25⟩, rules := [{ kind := .effect, who := "Inspector General", what := "annual pay is $5,000 less than Comptroller General rate", amt := "$5,000 less than Comptroller General", quote := "paid at an annual rate of" },
+        { kind := .prohibition, who := "Inspector General", what := "receive any cash award or bonus", quote := "may not receive any cash award" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "c", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "c/1", some 27⟩, rules := [{ kind := .right, who := "Inspector General", what := "have access to all GAO records, reports, audits, and materials", quote := "have access to all records, reports," }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "c/2", some 28⟩, rules := [{ kind := .power, who := "Inspector General", what := "make investigations and reports relating to GAO programs and operations", quote := "make such investigations and reports relating" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "c/3", some 29⟩, rules := [{ kind := .power, who := "Inspector General", what := "request necessary documents and information from any Federal agency", quote := "request such documents and information as" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "c/4", some 30⟩, rules := [{ kind := .power, who := "Inspector General", what := "obtain data and evidence under authorities available to Comptroller General", quote := "obtain all information, documents, reports," }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "c/5", some 31⟩, rules := [{ kind := .power, who := "Inspector General", what := "administer to or take oaths, affirmations, or affidavits", quote := "administer to or take from any" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "c/6", some 32⟩, rules := [{ kind := .right, who := "Inspector General", what := "have direct and prompt access to the Comptroller General", quote := "have direct and prompt access to" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "c/7", some 33⟩, rules := [{ kind := .duty, who := "Inspector General", what := "report expeditiously to Attorney General suspected federal criminal violations", quote := "report expeditiously to the Attorney General" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "c/8", some 34⟩, rules := [{ kind := .duty, who := "Inspector General", what := "provide copies of reports and requested information to Audit Advisory Committee", quote := "provide copies of all reports to" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "d", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "d/1", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "d/1/A", some 37⟩, rules := [{ kind := .permission, who := "Inspector General", what := "receive, review, and investigate employee complaints concerning violations or waste", exc := ["complaints concern personnel law under subparagraph (B)"], refs := [⟨UsLaw.Usc.T31.«s705», "d/1/B", some 38⟩], quote := "may receive, review, and investigate," }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "d/1/B", some 38⟩, rules := [{ kind := .duty, who := "Inspector General", what := "refer complaints concerning personnel violations to established GAO entities", quote := "shall refer complaints or information concerning" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "d/2", some 39⟩, rules := [{ kind := .prohibition, who := "Inspector General", what := "disclose employee identity without consent", exc := ["disclosure is unavoidable during course of investigation"], quote := "shall not, after receipt of a" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "d/3", some 40⟩, rules := [{ kind := .prohibition, who := "any employee", what := "take or threaten personnel action reprisal against complaining employee", exc := ["complaint made with knowledge of falsity or willful disregard"], quote := "shall not, with respect to such" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "e", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "e/1", some 42⟩, rules := [{ kind := .duty, who := "Inspector General", what := "submit semiannual activity reports to the Comptroller General", refs := [⟨UsLaw.Usc.T31.«s705», "e/1/A", some 43⟩, ⟨UsLaw.Usc.T31.«s705», "e/1/B", some 44⟩, ⟨UsLaw.Usc.T31.«s705», "e/1/C", some 45⟩, ⟨UsLaw.Usc.T31.«s705», "e/1/D", some 46⟩], quote := "submit semiannual reports summarizing the activities" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "e/1/A", some 43⟩, rules := [{ kind := .duty, who := "Inspector General", what := "include summary of significant reports and disclosed problems", refs := [⟨UsLaw.Usc.T31.«s705», "e/1", some 42⟩], quote := "summary of each significant report made" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "e/1/B", some 44⟩, rules := [{ kind := .duty, who := "Inspector General", what := "include description of recommendations for corrective action", refs := [⟨UsLaw.Usc.T31.«s705», "e/1", some 42⟩, ⟨UsLaw.Usc.T31.«s705», "e/1/A", some 43⟩], quote := "description of the recommendations for corrective" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "e/1/C", some 45⟩, rules := [{ kind := .duty, who := "Inspector General", what := "include summary of progress made implementing corrective action", refs := [⟨UsLaw.Usc.T31.«s705», "e/1", some 42⟩, ⟨UsLaw.Usc.T31.«s705», "e/1/B", some 44⟩], quote := "summary of the progress made in" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "e/1/D", some 46⟩, rules := [{ kind := .duty, who := "Inspector General", what := "include information concerning Comptroller General disagreements with recommendations", refs := [⟨UsLaw.Usc.T31.«s705», "e/1", some 42⟩], quote := "information concerning any disagreement the Comptroller" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "e/2", some 47⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "transmit semiannual reports to Congress", when := "within 30 days after receipt", refs := [⟨UsLaw.Usc.T31.«s705», "e/1", some 42⟩], quote := "transmit the semiannual reports of the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "f", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "f/1", some 49⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "prevent or prohibit Inspector General from carrying out duties", quote := "may not prevent or prohibit the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "f/2", some 50⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include Inspector General annual budget request in GAO budget without change", quote := "include the annual budget request of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "g", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "g/1", some 52⟩, rules := [{ kind := .power, who := "Inspector General", what := "select, appoint, and employ necessary personnel on merit and fitness", quote := "select, appoint, and employ (including" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "g/2", some 53⟩, rules := [{ kind := .power, who := "Inspector General", what := "procure temporary and intermittent services under cited ref", amt := "<= daily equivalent of Executive Schedule level IV", refs := [⟨UsLaw.Usc.T5.«s5315», "", none⟩], quote := "procure temporary and intermittent services under" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "g/3", some 54⟩, rules := [{ kind := .prohibition, who := "individual", what := "carry out OIG duties unless appointed or procured by Inspector General", refs := [⟨UsLaw.Usc.T31.«s705», "g/3", some 54⟩], quote := "No individual may carry out any" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "g/4", some 55⟩, rules := [{ kind := .prohibition, who := "Inspector General and OIG staff", what := "perform any program responsibilities", quote := "prohibited from performing any program responsibilities." }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "g/5", some 56⟩, rules := [{ kind := .duty, who := "Inspector General", what := "obtain legal advice from counsel reporting to IG or another IG", quote := "obtain legal advice from a counsel" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "h", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "h/1", some 58⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide Office of Inspector General appropriate and adequate office space", quote := "appropriate and adequate office space;" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "h/2", some 59⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide equipment, office supplies, and communications facilities and services", quote := "such equipment, office supplies, and communications" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "h/3", some 60⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide necessary maintenance services for office space and equipment", quote := "necessary maintenance services for such office" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "h/4", some 61⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide equipment and facilities located in such office space", quote := "equipment and facilities located in such" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s705», "i", some 62⟩, rules := [{ kind := .definition, who := "Federal agency", what := "department, agency, instrumentality, or unit thereof, of the Federal Government", quote := "“Federal agency” means a department," }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62] }
+
 noncomputable def c_s7101 : Coverage :=
   { sec := UsLaw.Usc.T31.«s7101»,
     items := [
@@ -1509,6 +849,16 @@ noncomputable def c_s7109 : Coverage :=
       { loc := ⟨UsLaw.Usc.T31.«s7109», "", none⟩, rules := [{ kind := .effect, who := "appropriation for technical assistance or training", what := "available for joint financing technical assistance and training", quote := "appropriation available for technical assistance or" }] }],
     worded := [none] }
 
+noncomputable def c_s711 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s711»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s711», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s711», "1", some 0⟩, rules := [{ kind := .power, who := "Comptroller General", what := "prescribe regulations to carry out duties and powers", quote := "prescribe regulations to carry out the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s711», "2", some 1⟩, rules := [{ kind := .power, who := "Comptroller General", what := "delegate duties and powers to GAO officers and employees", quote := "delegate the duties and powers of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s711», "3", some 2⟩, rules := [{ kind := .power, who := "Comptroller General", what := "regulate practice of representatives of persons before the Office", quote := "regulate the practice of representatives of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s711», "4", some 3⟩, rules := [{ kind := .power, who := "Comptroller General", what := "administer oaths to witnesses when auditing and settling accounts", quote := "administer oaths to witnesses when auditing" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
 noncomputable def c_s7110 : Coverage :=
   { sec := UsLaw.Usc.T31.«s7110»,
     items := [
@@ -1526,6 +876,218 @@ noncomputable def c_s7112 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T31.«s7112», "", none⟩, rules := [{ kind := .effect, who := "chapter 71", what := "chapter expires on February 3, 1985", when := "February 3, 1985", quote := "This chapter expires on February 3," }] }],
     worded := [none] }
+
+noncomputable def c_s712 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s712»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s712», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s712», "1", some 0⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "investigate matters related to receipt, disbursement, and use of money", quote := "investigate all matters related to the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s712», "2", some 1⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "estimate cost of complying with expenditure restrictions and report to Congress", quote := "estimate the cost to the United" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s712», "3", some 2⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "analyze executive agency expenditures to help Congress decide economic efficiency", quote := "analyze expenditures of each executive agency" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s712», "4", some 3⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "make investigation and report ordered by either House or specified committee", quote := "make an investigation and report ordered" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s712», "5", some 4⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "give requested help and information to congressional revenue, appropriations, or expenditure committees", quote := "give a committee of Congress having" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s713 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s713»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s713», "a", some 0⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "audit IRS, Tax and Trade Bureau, and ATF under regulations", quote := "Under regulations of the Comptroller General," },
+        { kind := .effect, who := "audit under this section", what := "does not affect final decision of Secretary of the Treasury", quote := "An audit under this section does" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s713», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s713», "b/1/A", some 3⟩, rules := [{ kind := .right, who := "Comptroller General", what := "receive returns and return information to carry out section", quote := "returns and return information (as defined" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s713», "b/1/B", some 4⟩, rules := [{ kind := .right, who := "Comptroller General", what := "receive records and property of or used by Service or Bureau", quote := "records and property of, or used" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s713», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "designate GAO officers and employees permitted access to identifying taxpayer information", when := "at least once every 6 months", refs := [⟨UsLaw.Usc.T31.«s713», "b/2", some 5⟩], quote := "designate each officer and employee of" },
+        { kind := .duty, who := "Comptroller General", what := "send each designation or certified copy to specified congressional committees and officials", refs := [⟨UsLaw.Usc.T31.«s713», "b/2", some 5⟩], quote := "Each designation or a certified copy" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s713», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "officer or employee of the Office", what := "disclose identifying taxpayer information", exc := ["expressly provided by law or to authorized Office personnel"], quote := "make known information derived from a" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s714 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s714»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s714», "a", some 0⟩, rules := [{ kind := .definition, who := "agency", what := "specified federal financial regulatory bodies", refs := [⟨UsLaw.Usc.T31.«s714», "", none⟩], quote := "“agency” means the Financial Institutions" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "b", some 1⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "audit an agency under regulations", refs := [⟨UsLaw.Usc.T31.«s714», "a", some 0⟩], quote := "the Comptroller General shall audit" },
+        { kind := .permission, who := "Comptroller General", what := "carry out onsite examination of open institution", cond := ["appropriate agency has consented in writing"], quote := "may carry out an onsite examination" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "include foreign central bank or government transactions", scope := "Board and Federal reserve banks", refs := [⟨UsLaw.Usc.T31.«s714», "b", some 1⟩], quote := "Audits of the Board and Federal" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "include deliberations or actions on monetary policy", scope := "Board and Federal reserve banks", refs := [⟨UsLaw.Usc.T31.«s714», "b", some 1⟩], quote := "deliberations, decisions, or actions on monetary" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "include transactions directed by Open Market Committee", scope := "Board and Federal reserve banks", refs := [⟨UsLaw.Usc.T31.«s714», "b", some 1⟩], quote := "transactions made under the direction of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "include discussions among Board or System employees", scope := "Board and Federal reserve banks", refs := [⟨UsLaw.Usc.T31.«s714», "b/1", some 2⟩, ⟨UsLaw.Usc.T31.«s714», "b/2", some 3⟩, ⟨UsLaw.Usc.T31.«s714», "b/3", some 4⟩], quote := "a part of a discussion or" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "c/1", some 7⟩, rules := [{ kind := .prohibition, who := "Government Accountability Office officer or employee", what := "disclose identifying information on bank or customer", exc := ["as provided in this subsection"], quote := "may not disclose information identifying an" },
+        { kind := .permission, who := "Comptroller General", what := "disclose closed bank customer identifying information", cond := ["believed customer had controlling influence"], quote := "The Comptroller General may disclose information" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "c/2", some 8⟩, rules := [{ kind := .permission, who := "Office officer or employee", what := "discuss customer or bank with agency official", refs := [⟨UsLaw.Usc.T31.«s714», "a", some 0⟩], quote := "may discuss a customer, bank, or" },
+        { kind := .permission, who := "Office officer or employee", what := "report apparent criminal violation to law enforcement", quote := "may report an apparent criminal violation" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "c/3", some 9⟩, rules := [{ kind := .prohibition, who := "Government Accountability Office officer or employee", what := "disclose confidential subsection (e) audit information", exc := ["as provided under paragraph (4)"], refs := [⟨UsLaw.Usc.T31.«s714», "c/4", some 10⟩, ⟨UsLaw.Usc.T31.«s714», "e", some 23⟩], quote := "may not disclose to any person" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "c/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "c/4/A", some 11⟩, rules := [{ kind := .effect, who := "subsection (c)", what := "not authorize agency officer to withhold from Congress", refs := [⟨UsLaw.Usc.T31.«s714», "c", some 6⟩], quote := "authorize an officer or employee of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "c/4/B", some 12⟩, rules := [{ kind := .effect, who := "subsection (c)", what := "not limit disclosure by GAO to Congress", refs := [⟨UsLaw.Usc.T31.«s714», "c", some 6⟩], quote := "limit any disclosure by the Government" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "d/1", some 14⟩, rules := [{ kind := .duty, who := "agency", what := "make all records and property available", quote := "all records and property of or" },
+        { kind := .right, who := "Comptroller General", what := "have access to agency personnel and agents", quote := "shall have access to the officers," },
+        { kind := .permission, who := "Comptroller General", what := "copy and retain determined agency records", quote := "may make and retain copies of" },
+        { kind := .duty, who := "Comptroller General", what := "give agency current list of authorized personnel", quote := "shall give an agency a current" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "d/2", some 15⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "prevent unauthorized access to obtained audit records", refs := [⟨UsLaw.Usc.T31.«s714», "d/3/A", some 17⟩], quote := "shall prevent unauthorized access to records," }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "d/3/A", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "d/3/A/i", some 18⟩, rules := [{ kind := .right, who := "Comptroller General", what := "have access to records of established entity", when := "upon request", refs := [⟨UsLaw.Usc.T31.«s714», "e", some 23⟩, ⟨UsLaw.Usc.T31.«s714», "f", some 24⟩], quote := "shall have access, upon request, to" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "d/3/A/ii", some 19⟩, rules := [{ kind := .right, who := "Comptroller General", what := "have access to assisting records of participant", when := "upon request", refs := [⟨UsLaw.Usc.T31.«s714», "e", some 23⟩, ⟨UsLaw.Usc.T31.«s714», "f", some 24⟩], quote := "any entity participating in or receiving" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "d/3/A/iii", some 20⟩, rules := [{ kind := .right, who := "Comptroller General", what := "have access to representatives of assisted entities", when := "upon request", refs := [⟨UsLaw.Usc.T31.«s714», "d/3/A/i", some 18⟩, ⟨UsLaw.Usc.T31.«s714», "d/3/A/ii", some 19⟩], quote := "the officers, directors, employees, independent" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "d/3/B", some 21⟩, rules := [{ kind := .right, who := "Comptroller General", what := "have access under subparagraph (A) upon request", refs := [⟨UsLaw.Usc.T31.«s714», "d/3/A", some 17⟩], quote := "shall have access as provided under" },
+        { kind := .permission, who := "Comptroller General", what := "copy and retain records under subparagraph (A)", refs := [⟨UsLaw.Usc.T31.«s714», "d/3/A", some 17⟩], quote := "may make and retain copies of" },
+        { kind := .duty, who := "Comptroller General", what := "provide current list of authorized audit personnel", refs := [⟨UsLaw.Usc.T31.«s714», "d/3/A", some 17⟩], quote := "shall provide to any person or" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "d/3/C", some 22⟩, rules := [{ kind := .duty, who := "Board and Federal reserve bank", what := "provide in agreements for Comptroller General access", refs := [⟨UsLaw.Usc.T31.«s714», "d/3", some 16⟩], quote := "shall provide for access by the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "e", some 23⟩, rules := [{ kind := .permission, who := "Comptroller General", what := "conduct audits of section 13 actions", cond := ["with respect to specific entity"], refs := [⟨UsLaw.Usc.T31.«s714», "b", some 1⟩], quote := "may conduct audits, including onsite examinations" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/1", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/1/A", some 26⟩, rules := [{ kind := .definition, who := "credit facility", what := "program or facility authorized under section 13(3)", refs := [⟨UsLaw.Usc.T31.«s714», "e", some 23⟩], quote := "The term “credit facility” means a" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/1/B", some 27⟩, rules := [{ kind := .definition, who := "covered transaction", what := "open market transaction or discount window advance", quote := "The term “covered transaction” means any" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/2", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/2/A", some 29⟩, rules := [{ kind := .permission, who := "Comptroller General", what := "audit operational integrity and internal controls", cond := ["determines appropriate"], refs := [⟨UsLaw.Usc.T31.«s714», "f/3", some 33⟩, ⟨UsLaw.Usc.T31.«s714», "b", some 1⟩], quote := "may conduct audits, including onsite examinations," }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/2/B", some 30⟩, rules := [{ kind := .permission, who := "Comptroller General", what := "audit effectiveness of risk-mitigating collateral policies", cond := ["determines appropriate"], refs := [⟨UsLaw.Usc.T31.«s714», "f/3", some 33⟩, ⟨UsLaw.Usc.T31.«s714», "b", some 1⟩], quote := "the effectiveness of the security and" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/2/C", some 31⟩, rules := [{ kind := .permission, who := "Comptroller General", what := "audit whether facility favors specific participants", cond := ["determines appropriate"], refs := [⟨UsLaw.Usc.T31.«s714», "f/3", some 33⟩, ⟨UsLaw.Usc.T31.«s714», "b", some 1⟩], quote := "whether the credit facility or the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/2/D", some 32⟩, rules := [{ kind := .permission, who := "Comptroller General", what := "audit policies governing third-party contractors", cond := ["determines appropriate"], refs := [⟨UsLaw.Usc.T31.«s714», "f/3", some 33⟩, ⟨UsLaw.Usc.T31.«s714», "b", some 1⟩], quote := "the policies governing the use, selection," }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/3", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/3/A", some 34⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "submit report to Congress on audit", when := "within 90 days after audit completion", refs := [⟨UsLaw.Usc.T31.«s714», "f/2", some 28⟩], quote := "shall be submitted by the Comptroller" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/3/B", some 35⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include findings, conclusions, and recommendations", refs := [⟨UsLaw.Usc.T31.«s714», "f/3/A", some 34⟩, ⟨UsLaw.Usc.T31.«s714», "f/2", some 28⟩], quote := "The report under subparagraph (A) shall" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/3/C", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/3/C/i", some 37⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "disclose participant names, amounts, or collateral details", refs := [⟨UsLaw.Usc.T31.«s714», "f/3/A", some 34⟩], quote := "shall not disclose to any person" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/3/C/ii", some 38⟩, rules := [{ kind := .effect, who := "nondisclosure obligation", what := "expire upon public disclosure by Board", refs := [⟨UsLaw.Usc.T31.«s714», "f/3/C/i", some 37⟩], quote := "nondisclosure obligation under clause (i) shall" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/3/C/iii", some 39⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "release nonredacted report 1 year after termination", refs := [⟨UsLaw.Usc.T31.«s714», "f/3/C/i", some 37⟩], quote := "shall release a nonredacted version of" },
+        { kind := .effect, who := "credit facility", what := "deemed terminated 24 months after credit ceases", exc := ["otherwise terminated by Board of Governors"], quote := "deemed to have terminated 24 months" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/3/C/iv", some 40⟩, rules := [{ kind := .exemption, who := "Maiden Lane facilities", what := "nondisclosure obligation under clause (i)", refs := [⟨UsLaw.Usc.T31.«s714», "f/3/C/i", some 37⟩], quote := "shall not apply to the credit" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s714», "f/3/C/v", some 41⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "release nonredacted report upon Board release", quote := "shall release a nonredacted version of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
+
+noncomputable def c_s715 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s715»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s715», "a", some 0⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "audit District of Columbia accounts and operations", when := "each year", refs := [⟨UsLaw.Usc.T31.«s715», "", none⟩], quote := "Comptroller General each year shall audit" },
+        { kind := .power, who := "Comptroller General", what := "prescribe audit principles, regulations, and procedures", quote := "under regulations, and in a way" },
+        { kind := .duty, who := "Comptroller General", what := "consider generally accepted principles of auditing", when := "prescribing procedures and inspection extent", quote := "Comptroller General shall consider generally accepted" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s715», "b", some 1⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "submit audit report to Congress, Mayor, Council", quote := "shall submit each audit report to" },
+        { kind := .duty, who := "Comptroller General", what := "include scope, operational information, and recommendations", quote := "report shall include the scope of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s715», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Mayor", what := "state compliance measures in writing to Council", when := "by 90th day after receiving", quote := "Mayor shall state in writing to" },
+        { kind := .duty, who := "Mayor", what := "send copy of statement to Congress", quote := "copy of the statement shall be" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s715», "c/2", some 4⟩, rules := [{ kind := .permission, who := "Council", what := "make audit report and pertinent material public", when := "after receiving statement of the Mayor", refs := [⟨UsLaw.Usc.T31.«s715», "c/1", some 3⟩], quote := "Council may make available for public" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s715», "d", some 5⟩, rules := [{ kind := .duty, who := "District of Columbia government", what := "make records and property available", quote := "records and property of or used" },
+        { kind := .duty, who := "Mayor", what := "provide facilities to carry out audit", quote := "Mayor shall provide facilities to carry" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s715», "e", some 6⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "submit review of revenue breakdown report", when := "not later than March 1 annually", quote := "Comptroller General shall submit to the" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s716 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s716»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s716», "a/1", some 1⟩, rules := [{ kind := .power, who := "Comptroller General", what := "obtain agency records including through civil actions", quote := "authorized to obtain such agency records" },
+        { kind := .duty, who := "court", what := "recognize continuing force of Comptroller General authorization", when := "reviewing civil action under section", refs := [⟨UsLaw.Usc.T31.«s716», "", none⟩], quote := "court shall recognize the continuing force" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "a/2", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "give Comptroller General required agency information", exc := ["expenditures under section 3524 or 3526(e)"], refs := [⟨UsLaw.Usc.T31.«s3524», "", none⟩, ⟨UsLaw.Usc.T31.«s3526», "e", some 11⟩], quote := "Each agency shall give the Comptroller" },
+        { kind := .permission, who := "Comptroller General", what := "inspect agency record to get information", quote := "Comptroller General may inspect an agency" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "b/1", some 4⟩, rules := [{ kind := .permission, who := "Comptroller General", what := "request records in writing from agency head", when := "record not made available reasonably", quote := "Comptroller General may make a written" },
+        { kind := .duty, who := "agency head", what := "respond describing withheld record and reasons", when := "within 20 days after receiving", refs := [⟨UsLaw.Usc.T31.«s716», "b/1", some 4⟩], quote := "head of the agency has 20" },
+        { kind := .permission, who := "Comptroller General", what := "file non-inspection report with specified officials", when := "inspection denied within 20-day period", refs := [⟨UsLaw.Usc.T31.«s716», "b/1", some 4⟩], quote := "Comptroller General may file a report" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "b/2", some 5⟩, rules := [{ kind := .permission, who := "Comptroller General", what := "bring civil action to produce records", when := "after 20 days after report", refs := [⟨UsLaw.Usc.T31.«s716», "b/1", some 4⟩, ⟨UsLaw.Usc.T31.«s716», "d", some 12⟩], quote := "Comptroller General may bring a civil" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "b/2/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "b/2/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "b/3", some 8⟩, rules := [{ kind := .permission, who := "Attorney General", what := "represent head of agency", refs := [⟨UsLaw.Usc.T31.«s716», "b/2", some 5⟩], quote := "Attorney General may represent the head" },
+        { kind := .power, who := "court", what := "punish failure to obey order as contempt", refs := [⟨UsLaw.Usc.T31.«s716», "b/2", some 5⟩], quote := "court may punish a failure to" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "c/1", some 10⟩, rules := [{ kind := .power, who := "Comptroller General", what := "subpena record of non-Government person", cond := ["access authorized by law or agreement"], exc := ["subject to subsection (d)"], refs := [⟨UsLaw.Usc.T31.«s716», "d", some 12⟩], quote := "Comptroller General may subpena a record" },
+        { kind := .permission, who := "Comptroller General", what := "have individual serve subpena by personal/mail service", refs := [⟨UsLaw.Usc.T31.«s716», "c/1", some 10⟩], quote := "may have an individual serve a" },
+        { kind := .effect, who := "verified return or signed receipt", what := "establishes proof of service of subpena", refs := [⟨UsLaw.Usc.T31.«s716», "c/1", some 10⟩], quote := "Proof of service is shown by" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "c/2", some 11⟩, rules := [{ kind := .power, who := "Comptroller General", what := "bring civil action to enforce subpena", cond := ["person refuses to comply"], refs := [⟨UsLaw.Usc.T31.«s716», "c/1", some 10⟩], quote := "may bring a civil action in" },
+        { kind := .power, who := "district court", what := "enforce subpena and punish disobedience as contempt", refs := [⟨UsLaw.Usc.T31.«s716», "c/2", some 11⟩], quote := "court has jurisdiction of the action" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "d/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "d/1/A", some 14⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "sue or issue subpena for intelligence records", refs := [⟨UsLaw.Usc.T31.«s716», "b", some 3⟩, ⟨UsLaw.Usc.T31.«s716», "c", some 9⟩], quote := "record related to activities the President" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "d/1/B", some 15⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "sue or subpena statute-exempted records", refs := [⟨UsLaw.Usc.T31.«s716», "b", some 3⟩, ⟨UsLaw.Usc.T31.«s716», "c", some 9⟩, ⟨UsLaw.Usc.T31.«s716», "d/1/B/i", some 16⟩, ⟨UsLaw.Usc.T31.«s716», "d/1/B/ii", some 17⟩, ⟨UsLaw.Usc.T31.«s716», "d/1/B/iii", some 18⟩], quote := "record is specifically exempted from disclosure" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "d/1/B/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "d/1/B/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "d/1/B/iii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "d/1/C", some 19⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "sue or subpena if impairing certified", when := "by 20th day after report", refs := [⟨UsLaw.Usc.T31.«s716», "b", some 3⟩, ⟨UsLaw.Usc.T31.«s716», "c", some 9⟩, ⟨UsLaw.Usc.T31.«s716», "b/1", some 4⟩, ⟨UsLaw.Usc.T5.«s552», "b/5", some 128⟩, ⟨UsLaw.Usc.T5.«s552», "b/7", some 130⟩], quote := "President or the Director certifies to" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "d/2", some 20⟩, rules := [{ kind := .prohibition, who := "President or Director", what := "delegate certification under paragraph (1)(C)", refs := [⟨UsLaw.Usc.T31.«s716», "d/1/C", some 19⟩], quote := "President or the Director may not" },
+        { kind := .duty, who := "President or Director", what := "include complete explanation in certification", refs := [⟨UsLaw.Usc.T31.«s716», "d/1/C", some 19⟩], quote := "certification shall include a complete explanation" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "e/1", some 22⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "maintain agency-level record confidentiality", refs := [⟨UsLaw.Usc.T31.«s716», "", none⟩], quote := "Comptroller General shall maintain the same" },
+        { kind := .penalty, who := "Government Accountability Office personnel", what := "statutory penalties for unauthorized disclosure or use", quote := "Officers and employees of the Government" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "e/2", some 23⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "prevent unwarranted privacy invasions regarding obtained records", quote := "keep information described in section 552(b)(6) of title 5 that" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s716», "e/3", some 24⟩, rules := [{ kind := .effect, who := "section 716", what := "not authorize withholding information from Congress", refs := [⟨UsLaw.Usc.T31.«s716», "", none⟩], quote := "does not authorize information to be" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24] }
+
+noncomputable def c_s717 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s717»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s717», "a", some 0⟩, rules := [{ kind := .definition, who := "agency", what := "department, agency, instrumentality, or DC government", refs := [⟨UsLaw.Usc.T31.«s717», "", none⟩], quote := "“agency” means a department, agency," }] },
+      { loc := ⟨UsLaw.Usc.T31.«s717», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s717», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "evaluate program results on own initiative", quote := "on the initiative of the Comptroller" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s717», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "evaluate program results ordered by congressional House", quote := "when either House of Congress orders" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s717», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "evaluate program results requested by congressional committee", quote := "when a committee of Congress with" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s717», "c", some 5⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "develop and recommend evaluation methods to Congress", quote := "shall develop and recommend to Congress" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s717», "d/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s717», "d/1/A", some 8⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "help committee develop legislative goals and assessments", when := "on request of committee", quote := "develop a statement of legislative goals" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s717», "d/1/B", some 9⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "help committee assess agency program evaluations", when := "on request of committee", quote := "assess program evaluations prepared by and" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s717», "d/2", some 10⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "give member copies of committee-released compilation material", when := "on request of member", refs := [⟨UsLaw.Usc.T31.«s717», "d/1", some 7⟩], quote := "Comptroller General shall give the member" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s718 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s718»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s718», "a", some 0⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "submit draft audit report for 30-day comment", quote := "draft report of an audit under" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s718», "b/1", some 2⟩, rules := [{ kind := .power, who := "Comptroller General", what := "extend draft report comment period beyond 30 days", cond := ["agency shows necessity and greater accuracy"], quote := "may submit a part of a" },
+        { kind := .prohibition, who := "Comptroller General", what := "delay report because agency fails to comment", quote := "report may not be delayed because" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s718», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s718», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "make draft report available to requesting requester", when := "draft report submitted for comment", refs := [⟨UsLaw.Usc.T31.«s718», "b/1", some 2⟩], quote := "make the draft report available on" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s718», "b/2/B", some 5⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "make unrequested draft report available to committees", when := "draft report submitted for comment", refs := [⟨UsLaw.Usc.T31.«s718», "b/1", some 2⟩], quote := "Committee on Governmental Affairs of the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s718», "b/3", some 6⟩, rules := [{ kind := .effect, who := "subsection (b)", what := "subject to classified information handling guidelines", refs := [⟨UsLaw.Usc.T31.«s718», "b", some 1⟩], quote := "This subsection is subject to statutory" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s718», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s718», "c/1", some 8⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include significant changes resulting from agency comments", scope := "final report", quote := "statement of significant changes of a" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s718», "c/2", some 9⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include statement of reasons for draft changes", scope := "final report", quote := "statement of the reasons the changes" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s718», "c/3", some 10⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include written agency comments submitted during period", scope := "final report", refs := [⟨UsLaw.Usc.T31.«s718», "a", some 0⟩], quote := "written comments of the agency submitted" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s719 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s719»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s719», "a", some 0⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "report to Congress and President on work", when := "beginning of each regular session", quote := "Comptroller General shall report to Congress" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "recommend legislation needed for prompt making and settling accounts", refs := [⟨UsLaw.Usc.T31.«s719», "a", some 0⟩], quote := "legislation the Comptroller General considers" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "recommend other matters related to public money", refs := [⟨UsLaw.Usc.T31.«s719», "a", some 0⟩], quote := "other matters related to the receipt" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "b/1/A", some 5⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include review of activities under sections 717 and 731", refs := [⟨UsLaw.Usc.T31.«s719», "a", some 0⟩], quote := "review of activities under sections 717(b)–(d)" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "b/1/B", some 6⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include information on carrying out specified duties and powers", refs := [⟨UsLaw.Usc.T31.«s719», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s719», "b/1/A", some 5⟩, ⟨UsLaw.Usc.T31.«s719», "b/1/C", some 7⟩, ⟨UsLaw.Usc.T31.«s719», "g", some 26⟩, ⟨UsLaw.Usc.T31.«s719», "h", some 31⟩], quote := "information on carrying out duties and" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "b/1/C", some 7⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include details of personnel assigned to congressional committees", refs := [⟨UsLaw.Usc.T31.«s719», "a", some 0⟩], quote := "name of each officer and employee" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "recommend greater economy and efficiency in public expenditures", refs := [⟨UsLaw.Usc.T31.«s719», "a", some 0⟩], quote := "include recommendations on greater economy and" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "b/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "b/3/A", some 10⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "report staff hours and cost for work requested by Congress", refs := [⟨UsLaw.Usc.T31.«s719», "a", some 0⟩], quote := "category for work requested by the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "b/3/B", some 11⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "report staff hours and cost for work required by law", refs := [⟨UsLaw.Usc.T31.«s719», "a", some 0⟩], quote := "category for work required by law" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "b/3/C", some 12⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "report staff hours and cost for work initiated by Comptroller General", refs := [⟨UsLaw.Usc.T31.«s719», "a", some 0⟩], quote := "category for work initiated by the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "c/1", some 14⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "report specially on unlawful expenditures and contracts by agencies", quote := "specially on expenditures and contracts an" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "c/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "c/2/A", some 16⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "report on adequacy of administrative audits of accounts and claims", quote := "administrative audits of accounts and claims" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "c/2/B", some 17⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "report on adequacy of agency inspections of fiscal offices", quote := "inspections by an agency of offices" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "c/3", some 18⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "report as frequently as practicable on specified audits", quote := "as frequently as practicable on audits" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "d", some 19⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "report on analyses to specified Senate and House committees", quote := "Comptroller General shall report on analyses" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "e", some 20⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "give President requested information on expenditures and accounting", quote := "give the President information on expenditures" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "f", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "f/1", some 22⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "deliver report copies to Senate Governmental Affairs and Appropriations", when := "submits report to Congress", quote := "deliver copies of the report to" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "f/2", some 23⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "deliver report copies to House Government Operations and Appropriations", when := "submits report to Congress", quote := "Committees on Government Operations and Appropriations" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "f/3", some 24⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "deliver report copies to congressional committee requesting subject information", when := "submits report to Congress", quote := "committee of Congress that requested information" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "f/4", some 25⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "deliver report copies to any other requesting congressional committee", when := "submits report to Congress", quote := "any other committee of Congress requesting" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "g/1", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "g/1/A", some 28⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "prepare monthly list of reports issued during prior month", quote := "each month a list of reports" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "g/1/B", some 29⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "prepare annual list of reports issued during prior year", quote := "at least once each year a" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "g/2", some 30⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "publish lists online and promptly provide report copies on request", quote := "make each list available through the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "h", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "h/1", some 32⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "discuss report evaluating program within committee's jurisdiction on request", quote := "explain to and discuss with the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s719», "h/2", some 33⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "discuss report helping consideration of proposed legislation on request", quote := "in its consideration of proposed legislation" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s720 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s720»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s720», "a", some 0⟩, rules := [{ kind := .definition, who := "agency", what := "department, agency, instrumentality of US Government or DC government", exc := ["mixed-ownership Government corporation"], quote := "“agency” means a department, agency, or" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s720», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s720», "b/1", some 2⟩, rules := [{ kind := .duty, who := "head of an agency", what := "submit statement on recommendations to specified committees and GAO", when := "before 181st day after report", refs := [⟨UsLaw.Usc.T31.«s720», "a", some 0⟩], quote := "statement shall be submitted to" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s720», "b/2", some 3⟩, rules := [{ kind := .duty, who := "head of an agency", what := "submit statement on recommendations in first appropriations request", when := "first request submitted over 180 days after report", refs := [⟨UsLaw.Usc.T31.«s720», "a", some 0⟩], quote := "Committees on Appropriations of both Houses" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s721 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s721»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s721», "a", some 0⟩, rules := [{ kind := .effect, who := "Social Security Act", what := "shall not be construed to limit Comptroller General inspection authority", refs := [⟨UsLaw.Usc.T31.«s721», "b", some 1⟩], quote := "No provision of the Social Security" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s721», "b", some 1⟩, rules := [{ kind := .effect, who := "specific statutory reference", what := "shall not affect GAO access under non-referenced statutes", refs := [⟨UsLaw.Usc.T31.«s721», "a", some 0⟩], quote := "specific reference to a statute in" }] }],
+    worded := [some 0, some 1] }
 
 noncomputable def c_s7301 : Coverage :=
   { sec := UsLaw.Usc.T31.«s7301»,
@@ -1569,6 +1131,172 @@ noncomputable def c_s7305 : Coverage :=
       { loc := ⟨UsLaw.Usc.T31.«s7305», "a", some 0⟩, rules := [{ kind := .duty, who := "chief executive officer of each State", what := "conduct biennial financial and compliance audits of block grant amounts", when := "every 2-year period", quote := "chief executive officer of each State" }] },
       { loc := ⟨UsLaw.Usc.T31.«s7305», "b", some 1⟩, rules := [{ kind := .effect, who := "audit under subsection (a)", what := "replaces other required audits under Omnibus Reconciliation Act", exc := ["other provision explicitly provides otherwise"], refs := [⟨UsLaw.Usc.T31.«s7305», "a", some 0⟩], quote := "audit under subsection (a) of this" }] }],
     worded := [some 0, some 1] }
+
+noncomputable def c_s731 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s731»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s731», "a", some 0⟩, rules := [{ kind := .power, who := "Comptroller General", what := "appoint, pay, assign, and remove GAO officers and employees", exc := ["Deputy Comptroller General"], quote := "appoint, pay, assign, and remove" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "b", some 1⟩, rules := [{ kind := .power, who := "Comptroller General", what := "establish merit pay system consistent with referenced law", when := "as in effect on October 31, 1993", quote := "establish for appropriate officers and employees" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "c", some 2⟩, rules := [{ kind := .effect, who := "basic pay of GAO General Counsel", what := "equal to rate for level IV of Executive Schedule", quote := "annual rate of basic pay of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "e", some 4⟩, rules := [{ kind := .power, who := "Comptroller General", what := "procure services of experts and consultants", amt := "<= 20 experts; <= level IV Executive Schedule; <= 3-year renewable terms", quote := "procure the services of experts and" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "f", some 5⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "prescribe regulations for reimbursing relocation expenses", cond := ["transfer gives sufficient benefit to Office"], quote := "prescribe regulations under which officers and" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "g", some 6⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "prescribe regulations on leave accrual for key officers and employees", quote := "prescribe regulations under which key officers" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "h", some 7⟩, rules := [{ kind := .power, who := "Comptroller General", what := "establish executive exchange program with private sector organizations", quote := "establish an executive exchange program under" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "h/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "h/1/A", some 9⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include executive exchange regulations on assignment duration and termination", refs := [⟨UsLaw.Usc.T31.«s731», "h", some 7⟩], quote := "duration and termination of assignments" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "h/1/B", some 10⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include executive exchange regulations on reimbursements", refs := [⟨UsLaw.Usc.T31.«s731», "h", some 7⟩], quote := "reimbursements" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "h/1/C", some 11⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include executive exchange regulations on participant status and benefits", refs := [⟨UsLaw.Usc.T31.«s731», "h", some 7⟩], quote := "status, entitlements, benefits, and obligations" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "h/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "h/2/A", some 13⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "limit GAO assignees to private sector to <= 15", amt := "<= 15", refs := [⟨UsLaw.Usc.T31.«s731», "h", some 7⟩], quote := "assigned to private sector organizations at" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "h/2/B", some 14⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "limit private sector assignees to GAO to <= 30", amt := "<= 30", refs := [⟨UsLaw.Usc.T31.«s731», "h", some 7⟩], quote := "employees from private sector organizations who" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "h/3", some 15⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "prohibit private sector assignees from accessing commercial trade secrets", refs := [⟨UsLaw.Usc.T31.«s731», "h", some 7⟩], quote := "not have access to any trade" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "h/4", some 16⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "require determination that assignment effectively uses Office funds", refs := [⟨UsLaw.Usc.T31.«s731», "h", some 7⟩], quote := "assignment is an effective use of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "h/5", some 17⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "allow executive exchange assignment to commence after 5-year period", when := "after 5-year period from enactment", refs := [⟨UsLaw.Usc.T31.«s731», "h", some 7⟩], quote := "not allow any assignment under this" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "i/1", some 19⟩, rules := [{ kind := .effect, who := "private sector assignee", what := "considered employee of GAO for chapter 73 of title 5", refs := [⟨UsLaw.Usc.T31.«s731», "h", some 7⟩], quote := "chapter 73 of title 5" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "i/2", some 20⟩, rules := [{ kind := .effect, who := "private sector assignee", what := "considered employee of GAO for specified title 18 sections", refs := [⟨UsLaw.Usc.T31.«s731», "h", some 7⟩], quote := "sections 201, 203, 205, 207" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "i/3", some 21⟩, rules := [{ kind := .effect, who := "private sector assignee", what := "considered employee of GAO for specified sections of this title", refs := [⟨UsLaw.Usc.T31.«s731», "h", some 7⟩], quote := "sections 1343, 1344, and 1349(b)" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "i/4", some 22⟩, rules := [{ kind := .effect, who := "private sector assignee", what := "considered employee of GAO for Federal Tort Claims Act", refs := [⟨UsLaw.Usc.T31.«s731», "h", some 7⟩], quote := "chapter 171 of title 28" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "i/5", some 23⟩, rules := [{ kind := .effect, who := "private sector assignee", what := "considered employee of GAO for chapter 131 of title 5", refs := [⟨UsLaw.Usc.T31.«s731», "h", some 7⟩], quote := "chapter 131 of title 5" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "i/6", some 24⟩, rules := [{ kind := .effect, who := "private sector assignee", what := "considered employee of GAO for section 1043 of IRC", refs := [⟨UsLaw.Usc.T31.«s731», "h", some 7⟩], quote := "section 1043 of the Internal" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "i/7", some 25⟩, rules := [{ kind := .effect, who := "private sector assignee", what := "considered employee of GAO for chapter 21 of title 41", refs := [⟨UsLaw.Usc.T31.«s731», "h", some 7⟩], quote := "chapter 21 of title 41" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "j", some 26⟩, rules := [{ kind := .appropriation, who := "appropriated funds", what := "available for recruitment meals and related reasonable expenses", quote := "available for meals and other related" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s731», "k", some 27⟩, rules := [{ kind := .power, who := "Comptroller General", what := "receive details of personnel from other Federal Government offices", quote := "activities of the Government Accountability Office" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s732 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s732»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s732», "a", some 0⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "maintain a personnel management system", quote := "Comptroller General shall maintain a personnel" },
+        { kind := .power, who := "Comptroller General", what := "prescribe a regulation about the system", cond := ["notice and opportunity for public comment"], quote := "may prescribe a regulation about the" },
+        { kind := .prohibition, who := "anyone", what := "reprisal or threat against officer or employee", cond := ["comments on proposed regulation"], quote := "reprisal or threat of reprisal may" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include the statutory principles in system", refs := [⟨UsLaw.Usc.T5.«s2301», "b", some 3⟩], quote := "include the principles of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "prohibit prohibited personnel practices", refs := [⟨UsLaw.Usc.T5.«s2302», "b", some 28⟩], quote := "prohibit personnel practices prohibited under" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "prohibit prohibited political activities", quote := "prohibit political activities prohibited under subchapter" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "ensure merit and fitness appointments promotions assignments", quote := "ensure that officers and employees of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "give preference consistent with executive branch preference", quote := "give a preference to an individual" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "fix basic pay consistent with statutory title", exc := ["provided under subsection (c)(3) or ref"], refs := [⟨UsLaw.Usc.T31.«s732», "c/3", some 11⟩, ⟨UsLaw.Usc.T5.«s5341», "", none⟩], quote := "provide that the Comptroller General shall" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "c/1", some 9⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "publish basic pay rates schedule", quote := "Comptroller General shall publish a schedule" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "c/2", some 10⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "set highest basic pay exceeding Executive Level III", exc := ["provided in clause (4) and ref"], refs := [⟨UsLaw.Usc.T31.«s732», "c/4", some 18⟩, ⟨UsLaw.Usc.T5.«s5307», "", none⟩], quote := "highest basic pay rate under the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "c/3", some 11⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "adjust basic pay rates annually", exc := ["provided under ref", "performance not satisfactory"], refs := [⟨UsLaw.Usc.T31.«s732», "j", some 68⟩], quote := "basic rates of officers and employees" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "c/3/A", some 12⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "consider equal pay for equal value principle", scope := "c/3", quote := "principle that equal pay should be" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "c/3/B", some 13⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "consider purchasing power protection and price indices", scope := "c/3", quote := "need to protect the purchasing power" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "c/3/C", some 14⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "consider existing local pay disparities", scope := "c/3", quote := "any existing pay disparities between officers" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "c/3/D", some 15⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "consider local comparative pay rates", scope := "c/3", quote := "pay rates for the same levels" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "c/3/E", some 16⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "consider distribution between annual adjustments and performance pay", scope := "c/3", quote := "appropriate distribution of agency funds between" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "c/3/F", some 17⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "consider other appropriate criteria including office funding", scope := "c/3", quote := "such other criteria as the Comptroller" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "c/4", some 18⟩, rules := [{ kind := .permission, who := "Comptroller General", what := "provide basic pay up to GS-18 rates", amt := "max 129 positions", refs := [⟨UsLaw.Usc.T31.«s732a», "", none⟩, ⟨UsLaw.Usc.T31.«s733», "", none⟩], quote := "basic pay rates for not more" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "c/5", some 19⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "prescribe pay retention entitlement regulations", quote := "Comptroller General shall prescribe regulations under" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "c/5/A", some 20⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide continued retained rate until maximum rate exceeds", scope := "c/5", quote := "provide that the officer or employee" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "c/5/B", some 21⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include minimum service time and termination events", scope := "c/5", refs := [⟨UsLaw.Usc.T5.«s5362», "", none⟩, ⟨UsLaw.Usc.T5.«s5363», "", none⟩], quote := "shall include provisions relating to the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "d", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "d/1", some 23⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide performance appraisal system meeting statutory requirements", refs := [⟨UsLaw.Usc.T5.«s4302», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "d/1/A", some 24⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "link performance system to strategic plan", scope := "d/1", quote := "link between the performance management system" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "d/1/B", some 25⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide adequate training and retraining", scope := "d/1", quote := "adequate training and retraining for supervisors" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "d/1/C", some 26⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "ensure ongoing feedback and timetables", scope := "d/1", quote := "process for ensuring ongoing performance feedback" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "d/1/D", some 27⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide transparency and accountability measures", scope := "d/1", quote := "effective transparency and accountability measures to" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "d/1/E", some 28⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "allocate adequate resources for performance system", scope := "d/1", quote := "means to ensure that adequate agency" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "d/2", some 29⟩, rules := [{ kind := .effect, who := "Comptroller General", what := "has same performance appraisal responsibility as OPM Director", refs := [⟨UsLaw.Usc.T5.«s4302», "", none⟩], quote := "Comptroller General has the same responsibility" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "d/3", some 30⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide for reduction in grade or removal", refs := [⟨UsLaw.Usc.T5.«s4303», "", none⟩], quote := "reduction in grade or removal of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "d/4", some 31⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide other actions consistent with title 5", refs := [⟨UsLaw.Usc.T5.«s7501», "", none⟩], quote := "other personnel actions consistent with chapter" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "d/5", some 32⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide procedure for processing complaints and grievances", quote := "procedure for processing complaints and grievances" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "e", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "e/1", some 34⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide procedure ensuring freedom to join organizations", quote := "procedure that ensures that each officer" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "e/2", some 35⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide labor-management relations program", refs := [⟨UsLaw.Usc.T5.«s7101», "", none⟩], quote := "for a labor-management relations program consistent" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "f/1", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "f/1/A", some 38⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide nondiscrimination in personnel actions", quote := "provide that all personnel actions affecting" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "f/1/B", some 39⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "include minority recruitment program", refs := [⟨UsLaw.Usc.T5.«s7201», "", none⟩], quote := "include a minority recruitment program consistent" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "f/2", some 40⟩, rules := [{ kind := .exemption, who := "officer, employee, or applicant", what := "statutory employment discrimination rights and remedies unaffected", quote := "do not affect a right or" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "f/2/A", some 41⟩, rules := [{ kind := .power, who := "Personnel Appeals Board", what := "has same oversight and appeals authority as agency", quote := "General Accounting Office Personnel Appeals Board" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "f/2/B", some 42⟩, rules := [{ kind := .power, who := "Comptroller General", what := "has same authority over non-appeals matters as agency", quote := "Comptroller General has the same authority" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "f/3", some 43⟩, rules := [{ kind := .exemption, who := "Comptroller General", what := "section does not affect affirmative action efforts", quote := "does not affect a lawful effort" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "g", some 44⟩, rules := [{ kind := .right, who := "officer or employee", what := "acquires competitive status for competitive service appointment", cond := ["completing one year continuous nontemporary service"], quote := "acquires a competitive status for appointment" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/1/A", some 47⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "prescribe regulations for separation during force reductions", refs := [⟨UsLaw.Usc.T5.«s3502», "", none⟩], quote := "Comptroller General shall prescribe regulations, consistent" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/1/B", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/1/B/i", some 49⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "give priority effect to employment tenure", scope := "h/1", quote := "tenure of employment;" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/1/B/ii", some 50⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "give priority effect to military preference", scope := "h/1", refs := [⟨UsLaw.Usc.T5.«s3501», "", none⟩], quote := "military preference subject to" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/1/B/iii", some 51⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "give priority effect to veterans' preference", scope := "h/1", refs := [⟨UsLaw.Usc.T5.«s3502», "b", some 12⟩, ⟨UsLaw.Usc.T5.«s3502», "c", some 13⟩], quote := "veterans’ preference under sections 3502(b)" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/1/B/iv", some 52⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "give priority effect to performance ratings", scope := "h/1", quote := "performance ratings;" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/1/B/v", some 53⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "give priority effect to computed service length", scope := "h/1", refs := [⟨UsLaw.Usc.T5.«s3502», "a", some 0⟩], quote := "length of service computed in accordance" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/1/B/vi", some 54⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "give priority effect to other objective factors", scope := "h/1", quote := "other objective factors such as skills" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/1/C", some 55⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "align Senior Executive Service removals with ref", scope := "h/1", refs := [⟨UsLaw.Usc.T31.«s733», "a/6", some 8⟩], quote := "regulations relating to removal from the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/2/A", some 57⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide appeal right to Personnel Appeals Board", scope := "h/1", refs := [⟨UsLaw.Usc.T31.«s753», "", none⟩], quote := "regulations shall provide a right of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/2/B", some 58⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide for Federal Circuit judicial review", scope := "h/1", refs := [⟨UsLaw.Usc.T31.«s755», "", none⟩], quote := "final decision by the General Accounting" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/3/A", some 60⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "release employee due to reduction in force", exc := ["written notice given at least 60 days before"], refs := [⟨UsLaw.Usc.T31.«s732», "h/3/B", some 66⟩], quote := "employee may not be released, due" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/3/A/i", some 61⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "state personnel action to be taken in notice", scope := "h/3/A", quote := "personnel action to be taken with" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/3/A/ii", some 62⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "state effective date of action in notice", scope := "h/3/A", quote := "effective date of the action;" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/3/A/iii", some 63⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "state procedures identifying employees for release in notice", scope := "h/3/A", quote := "description of the procedures applicable in" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/3/A/iv", some 64⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "state employee relative ranking and determination in notice", scope := "h/3/A", quote := "employee’s ranking relative to other competing" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/3/A/v", some 65⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "state available appeal or other rights in notice", scope := "h/3/A", quote := "description of any appeal or other" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "h/3/B", some 66⟩, rules := [{ kind := .power, who := "Comptroller General", what := "shorten advance notice period in writing", cond := ["circumstances not reasonably foreseeable"], amt := "min 30 days", quote := "shorten the period of advance notice" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "i", some 67⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide voluntary separation opportunity under reduction-in-force regulations", refs := [⟨UsLaw.Usc.T31.«s732», "h", some 45⟩, ⟨UsLaw.Usc.T5.«s3502», "f", some 37⟩], quote := "include provisions under which, at the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "j/1", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "j/1/A", some 70⟩, rules := [{ kind := .definition, who := "pay increase", what := "total increase in rate of basic pay percentage", refs := [⟨UsLaw.Usc.T31.«s731», "b", some 1⟩, ⟨UsLaw.Usc.T31.«s732», "c/3", some 11⟩], quote := "term “pay increase”, as used with" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "j/1/B", some 71⟩, rules := [{ kind := .definition, who := "required minimum percentage", what := "total General Schedule basic pay increase percentage", refs := [⟨UsLaw.Usc.T5.«s5303», "", none⟩, ⟨UsLaw.Usc.T5.«s5304», "", none⟩, ⟨UsLaw.Usc.T5.«s5304», "a", some 0⟩], quote := "term “required minimum percentage”, as used" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "j/1/C", some 72⟩, rules := [{ kind := .definition, who := "covered officer or employee", what := "GAO officer or employee meeting satisfactory performance", refs := [⟨UsLaw.Usc.T31.«s732», "j/1/C/i", some 73⟩, ⟨UsLaw.Usc.T31.«s732», "j/1/C/ii", some 74⟩], quote := "term “covered officer or employee”, as" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "j/1/C/i", some 73⟩, rules := [{ kind := .definition, who := "covered officer or employee", what := "GAO officer or employee not described in specified provisions", scope := "/us/usc/t31/s732/j", quote := "officer or employee of the Government Accountability Office" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "j/1/C/ii", some 74⟩, rules := [{ kind := .definition, who := "covered officer or employee", what := "individual whose performance is at least satisfactory", scope := "/us/usc/t31/s732/j", refs := [⟨UsLaw.Usc.T31.«s732», "c/3", some 11⟩], quote := "performance is at least at a satisfactory level" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "j/1/D", some 75⟩, rules := [{ kind := .definition, who := "nonpermanent merit pay", what := "amount payable under section 731(b) not basic pay", refs := [⟨UsLaw.Usc.T31.«s731», "b", some 1⟩], quote := "term “nonpermanent merit pay” means" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "j/2/A", some 77⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide further increase in basic pay rate", cond := ["pay increase less than required minimum percentage"], refs := [⟨UsLaw.Usc.T31.«s732», "j/2/B", some 78⟩], quote := "Comptroller General shall provide for a" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "j/2/B", some 78⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "j/2/B/i", some 79⟩, rules := [{ kind := .effect, who := "further increase", what := "equal to amount necessary to cover shortfall", scope := "j/2", quote := "shall be equal to the amount" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "j/2/B/ii", some 80⟩, rules := [{ kind := .effect, who := "further increase", what := "takes effect same date as pay increase", scope := "j/2", quote := "take effect as of the same" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "j/2/C", some 81⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "increase basic pay inconsistent with subsection (c)(2) limitation", refs := [⟨UsLaw.Usc.T31.«s732», "c/2", some 10⟩], quote := "permit or require that a rate" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "j/2/D", some 82⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "decrease nonpermanent merit pay by further increase amount", amt := "min zero", quote := "nonpermanent merit pay shall be decreased" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732», "j/3", some 83⟩, rules := [{ kind := .effect, who := "effective date of pay increase", what := "same as statutory pay system adjustment date", refs := [⟨UsLaw.Usc.T31.«s732», "j/1/A", some 70⟩, ⟨UsLaw.Usc.T5.«s5303», "", none⟩], quote := "effective date of any pay increase" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 57, some 58, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 77, some 78, some 79, some 80, some 81, some 82, some 83] }
+
+noncomputable def c_s732a : Coverage :=
+  { sec := UsLaw.Usc.T31.«s732a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s732a», "a", some 0⟩, rules := [{ kind := .power, who := "Comptroller General", what := "establish senior-level positions for critical needs", quote := "Comptroller General may establish senior-level positions" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732a», "a/1", some 1⟩, rules := [{ kind := .duty, who := "individual serving in senior-level position", what := "subject to Senior Executive Service laws and regulations", refs := [⟨UsLaw.Usc.T31.«s733», "", none⟩], quote := "subject to the laws and regulations" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732a», "a/2", some 2⟩, rules := [{ kind := .right, who := "individual serving in senior-level position", what := "appeal to Personnel Appeals Board as SES", refs := [⟨UsLaw.Usc.T31.«s753», "", none⟩], quote := "have the same rights of appeal" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732a», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "individual serving in senior-level position", what := "exempt from laws inapplicable to SES", exc := ["exception under ref applies"], refs := [⟨UsLaw.Usc.T31.«s733», "d", some 13⟩, ⟨UsLaw.Usc.T31.«s732», "e/2", some 35⟩], quote := "exempt from the same provisions of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732a», "a/4", some 4⟩, rules := [{ kind := .right, who := "individual serving in senior-level position", what := "discontinued service retirement as if SES member", refs := [⟨UsLaw.Usc.T5.«s8301», "", none⟩, ⟨UsLaw.Usc.T5.«s8401», "", none⟩], quote := "entitled to discontinued service retirement under" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732a», "a/5", some 5⟩, rules := [{ kind := .effect, who := "individual serving in senior-level position", what := "subject to reassignment to SES position", refs := [⟨UsLaw.Usc.T31.«s733», "", none⟩], quote := "subject to reassignment by the Comptroller" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s732a», "b", some 6⟩, rules := [{ kind := .permission, who := "Comptroller General", what := "include designated section 731 positions", refs := [⟨UsLaw.Usc.T31.«s731», "e", some 4⟩], quote := "positions under this section may include" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s733 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s733»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s733», "a", some 0⟩, rules := [{ kind := .power, who := "Comptroller General", what := "establish Senior Executive Service", refs := [⟨UsLaw.Usc.T31.«s733», "a/1", some 1⟩, ⟨UsLaw.Usc.T31.«s733», "a/2", some 2⟩, ⟨UsLaw.Usc.T31.«s733», "a/3", some 3⟩, ⟨UsLaw.Usc.T31.«s733», "a/4", some 6⟩, ⟨UsLaw.Usc.T31.«s733», "a/5", some 7⟩, ⟨UsLaw.Usc.T31.«s733», "a/6", some 8⟩, ⟨UsLaw.Usc.T31.«s733», "a/7", some 9⟩, ⟨UsLaw.Usc.T31.«s733», "a/8", some 10⟩], quote := "Comptroller General may establish a General" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s733», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "meet requirements of ref", scope := "a", refs := [⟨UsLaw.Usc.T5.«s3131», "", none⟩], quote := "meeting the requirements of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s733», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide position requirements consistent with ref", scope := "a", refs := [⟨UsLaw.Usc.T5.«s3132», "a/2", some 8⟩], quote := "providing requirements for positions consistent with" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s733», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s733», "a/3/A", some 4⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide basic pay within statutory SES limits", scope := "a", refs := [⟨UsLaw.Usc.T5.«s5382», "", none⟩], quote := "not more than the maximum rate" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s733», "a/3/B", some 5⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "adjust basic pay annually considering statutory factors", exc := ["performance is not at satisfactory level"], scope := "a", refs := [⟨UsLaw.Usc.T31.«s732», "c/3", some 11⟩], quote := "adjusted annually by the Comptroller General" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s733», "a/4", some 6⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide performance appraisal system", scope := "a", refs := [⟨UsLaw.Usc.T5.«s4311», "", none⟩], quote := "providing a performance appraisal system consistent" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s733», "a/5", some 7⟩, rules := [{ kind := .power, who := "Comptroller General", what := "award ranks to SES officers and employees", scope := "a", refs := [⟨UsLaw.Usc.T5.«s4507», "", none⟩], quote := "allowing the Comptroller General to award" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s733», "a/6", some 8⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "provide for removal or suspension consistent with law", scope := "a", refs := [⟨UsLaw.Usc.T5.«s3592», "", none⟩, ⟨UsLaw.Usc.T5.«s7543», "", none⟩], quote := "providing for removal consistent with" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s733», "a/7", some 9⟩, rules := [{ kind := .power, who := "Comptroller General", what := "reassign SES officer or employee to senior-level position", scope := "a", refs := [⟨UsLaw.Usc.T31.«s732a», "", none⟩], quote := "reassign an officer or employee in" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s733», "a/8", some 10⟩, rules := [{ kind := .power, who := "Comptroller General", what := "pay performance awards consistent with ref", scope := "a", refs := [⟨UsLaw.Usc.T5.«s5384», "", none⟩], quote := "pay performance awards to officers and" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s733», "b", some 11⟩, rules := [{ kind := .power, who := "Comptroller General", what := "apply title 5 SES provisions to Office SES", exc := ["provided in subsection (a)"], refs := [⟨UsLaw.Usc.T31.«s733», "a", some 0⟩], quote := "Comptroller General may apply any part" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s733», "c", some 12⟩, rules := [{ kind := .permission, who := "Comptroller General", what := "include section 731 positions in Office SES", refs := [⟨UsLaw.Usc.T31.«s731», "c", some 2⟩], quote := "Office Senior Executive Service may include" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s733», "d", some 13⟩, rules := [{ kind := .exemption, who := "Office Senior Executive Service", what := "section 732 pay and grievance provisions inapplicable", refs := [⟨UsLaw.Usc.T31.«s732», "b/6", some 7⟩, ⟨UsLaw.Usc.T31.«s732», "c", some 8⟩, ⟨UsLaw.Usc.T31.«s732», "d", some 22⟩, ⟨UsLaw.Usc.T31.«s732», "e", some 33⟩], quote := "does not apply to the Office" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s734 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s734»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s734», "", none⟩, rules := [{ kind := .power, who := "Comptroller General", what := "assign or detail employee to congressional committee", amt := "max 1 year", quote := "Comptroller General may assign or detail" }] }],
+    worded := [none] }
+
+noncomputable def c_s735 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s735»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s735», "a", some 0⟩, rules := [{ kind := .exemption, who := "officers and employees", what := "subchapters do not affect enumerated provisions", exc := ["provided in ref"], refs := [⟨UsLaw.Usc.T31.«s733», "a/3/B", some 5⟩, ⟨UsLaw.Usc.T31.«s702», "b", some 1⟩, ⟨UsLaw.Usc.T31.«s703», "", none⟩, ⟨UsLaw.Usc.T31.«s731», "c", some 2⟩, ⟨UsLaw.Usc.T31.«s731», "e", some 4⟩, ⟨UsLaw.Usc.T31.«s772», "", none⟩, ⟨UsLaw.Usc.T31.«s775», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s775», "d", some 5⟩], quote := "do not affect sections 702(b), 703" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s735», "b", some 1⟩, rules := [{ kind := .exemption, who := "officers and employees", what := "subchapters do not change applicable laws", exc := ["specifically provided in subchapters"], quote := "do not change the application of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s736 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s736»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s736», "", none⟩, rules := [{ kind := .appropriation, who := "Comptroller General", what := "amounts necessary to carry out subchapters authorized", quote := "Amounts necessary to carry out this" }] }],
+    worded := [none] }
 
 noncomputable def c_s7501 : Coverage :=
   { sec := UsLaw.Usc.T31.«s7501»,
@@ -1721,6 +1449,85 @@ noncomputable def c_s7506 : Coverage :=
       { loc := ⟨UsLaw.Usc.T31.«s7506», "", none⟩, rules := [{ kind := .effect, who := "chapter", what := "applies to non-Federal entities for fiscal years starting after June 1996", when := "fiscal years after June 30, 1996", quote := "This chapter shall apply to any" }] }],
     worded := [none] }
 
+noncomputable def c_s751 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s751»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s751», "a", some 0⟩, rules := [{ kind := .establishment, who := "Personnel Appeals Board", what := "5-member General Accounting Office Personnel Appeals Board", quote := "Government Accountability Office has a General" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "appoint current or former employee of designated entities", scope := "a", quote := "is not a current or former" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "appoint individual with demonstrated ability background experience", scope := "a", quote := "has the demonstrated ability, background, training" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "appoint individual demonstrating capacity and willingness", scope := "a", quote := "demonstrates a capacity and willingness to" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "appoint members only after considering recommended candidates", scope := "a", quote := "after considering any candidates who are" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "appoint members only after required consultations", scope := "a", refs := [⟨UsLaw.Usc.T31.«s732», "", none⟩], quote := "after the Comptroller General consults with" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "c/1", some 8⟩, rules := [{ kind := .effect, who := "Board member", what := "5-year term without reappointment", exc := ["provided in paragraph (2)"], amt := "5 years", refs := [⟨UsLaw.Usc.T31.«s751», "c/2", some 9⟩], quote := "term of a member of the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "c/2/A", some 10⟩, rules := [{ kind := .effect, who := "Board member", what := "term lengths established for 1988 serving members", quote := "term of a member serving on" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "c/2/A/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "c/2/A/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "c/2/A/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "c/2/B", some 14⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "determine which members have which staggered terms", when := "within 60 days after 1988 enactment", refs := [⟨UsLaw.Usc.T31.«s751», "c/2/A", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "c/2/B/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "c/2/B/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "c/2/C", some 17⟩, rules := [{ kind := .procedure, who := "Board member", what := "term measured from original appointment date", scope := "c/2", quote := "term established for a member under" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "c/2/C/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "c/2/C/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "d", some 20⟩, rules := [{ kind := .power, who := "Personnel Appeals Board", what := "remove member by majority vote for specified causes", refs := [⟨UsLaw.Usc.T31.«s751», "d", some 20⟩], quote := "member may be removed by a" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s751», "e", some 21⟩, rules := [{ kind := .right, who := "member not federal officer or employee", what := "basic pay equal to GS-18 daily rate", amt := "GS-18 daily rate", quote := "entitled to basic pay at a" },
+        { kind := .right, who := "each member", what := "travel expenses and per diem allowances", refs := [⟨UsLaw.Usc.T5.«s5701», "", none⟩], quote := "Each member is entitled to travel" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s752 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s752»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s752», "a", some 0⟩, rules := [{ kind := .power, who := "Personnel Appeals Board", what := "select one member as Chairman", quote := "select one of its members as" },
+        { kind := .effect, who := "Chairman", what := "chief executive and administrative officer of Board", quote := "Chairman is the chief executive and" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s752», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "appoint General Counsel selected by Chairman", quote := "Comptroller General shall appoint as General" },
+        { kind := .effect, who := "General Counsel", what := "serves at Chairman's pleasure", quote := "General Counsel serves at the pleasure" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s752», "b/2", some 3⟩, rules := [{ kind := .power, who := "Chairman", what := "fix basic pay rate of General Counsel", amt := "max GS-16 maximum rate", quote := "Chairman shall fix the pay of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s752», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s752», "b/3/A", some 5⟩, rules := [{ kind := .duty, who := "General Counsel", what := "investigate prohibited personnel practice allegations", refs := [⟨UsLaw.Usc.T31.«s732», "b/2", some 3⟩], quote := "investigate an allegation about a prohibited" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s752», "b/3/B", some 6⟩, rules := [{ kind := .duty, who := "General Counsel", what := "investigate prohibited political activity allegations", refs := [⟨UsLaw.Usc.T31.«s732», "b/3", some 4⟩], quote := "investigate an allegation about a prohibited political" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s752», "b/3/C", some 7⟩, rules := [{ kind := .duty, who := "General Counsel", what := "investigate matter within Board jurisdiction upon request", quote := "investigate a matter under the jurisdiction" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s752», "b/3/D", some 8⟩, rules := [{ kind := .duty, who := "General Counsel", what := "help Board carry out duties and powers", quote := "help the Board carry out its" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s753 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s753»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s753», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s753», "a/1", some 1⟩, rules := [{ kind := .power, who := "Board", what := "consider and order corrective or disciplinary action", refs := [⟨UsLaw.Usc.T31.«s753», "a", some 0⟩], quote := "may consider and order corrective" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s753», "a/2", some 2⟩, rules := [{ kind := .power, who := "Board", what := "consider and order corrective or disciplinary action", refs := [⟨UsLaw.Usc.T31.«s753», "a", some 0⟩], quote := "may consider and order corrective" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s753», "a/3", some 3⟩, rules := [{ kind := .power, who := "Board", what := "consider and order corrective or disciplinary action", refs := [⟨UsLaw.Usc.T31.«s753», "a", some 0⟩], quote := "may consider and order corrective" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s753», "a/4", some 4⟩, rules := [{ kind := .power, who := "Board", what := "consider and order corrective or disciplinary action", refs := [⟨UsLaw.Usc.T31.«s753», "a", some 0⟩], quote := "may consider and order corrective" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s753», "a/5", some 5⟩, rules := [{ kind := .power, who := "Board", what := "consider and order corrective or disciplinary action", refs := [⟨UsLaw.Usc.T31.«s753», "a", some 0⟩], quote := "may consider and order corrective" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s753», "a/6", some 6⟩, rules := [{ kind := .power, who := "Board", what := "consider and order corrective or disciplinary action", refs := [⟨UsLaw.Usc.T31.«s753», "a", some 0⟩], quote := "may consider and order corrective" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s753», "a/7", some 7⟩, rules := [{ kind := .power, who := "Board", what := "consider and order corrective or disciplinary action", refs := [⟨UsLaw.Usc.T31.«s753», "a", some 0⟩], quote := "may consider and order corrective" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s753», "a/8", some 8⟩, rules := [{ kind := .power, who := "Board", what := "consider and order corrective or disciplinary action", refs := [⟨UsLaw.Usc.T31.«s753», "a", some 0⟩], quote := "may consider and order corrective" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s753», "a/9", some 9⟩, rules := [{ kind := .power, who := "Board", what := "consider and order corrective or disciplinary action", refs := [⟨UsLaw.Usc.T31.«s753», "a", some 0⟩], quote := "may consider and order corrective" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s753», "b", some 10⟩, rules := [{ kind := .prohibition, who := "Board", what := "not issue stay of any reduction in force action", quote := "has no authority to issue a stay" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s753», "c", some 11⟩, rules := [{ kind := .power, who := "Board", what := "delegate authority under subsection (a) to member or panel", refs := [⟨UsLaw.Usc.T31.«s753», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s753», "d", some 12⟩], quote := "may delegate to a member" },
+        { kind := .effect, who := "decision of member or panel", what := "deemed final decision of Board", exc := ["reconsidered under subsection (d)"], refs := [⟨UsLaw.Usc.T31.«s753», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s753», "d", some 12⟩], quote := "deemed to be a final decision" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s753», "d", some 12⟩, rules := [{ kind := .power, who := "Board", what := "reconsider decision under subsection (a) within 30 days", when := "within 30 days of decision", refs := [⟨UsLaw.Usc.T31.«s753», "a", some 0⟩], quote := "may reconsider a decision" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s753», "e", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s753», "e/1", some 14⟩, rules := [{ kind := .duty, who := "Board", what := "prescribe regulations providing for appeals consistent with title 5", refs := [⟨UsLaw.Usc.T5.«s7701», "", none⟩, ⟨UsLaw.Usc.T5.«s7702», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s753», "e/2", some 15⟩, rules := [{ kind := .duty, who := "Board", what := "prescribe regulations on operating procedure of Board", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s754 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s754»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s754», "", none⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "promptly carry out action ordered by Board under section 753", cond := ["Comptroller General has authority"], refs := [⟨UsLaw.Usc.T31.«s753», "", none⟩], quote := "promptly shall carry out action" }] }],
+    worded := [none] }
+
+noncomputable def c_s755 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s755»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s755», "a", some 0⟩, rules := [{ kind := .right, who := "aggrieved party", what := "obtain judicial review of final decision in Federal Circuit", when := "filed within 30 days of notice", refs := [⟨UsLaw.Usc.T31.«s755», "a/1", some 1⟩, ⟨UsLaw.Usc.T31.«s755», "a/2", some 2⟩, ⟨UsLaw.Usc.T31.«s755», "a/3", some 3⟩, ⟨UsLaw.Usc.T31.«s753», "a/1", some 1⟩, ⟨UsLaw.Usc.T31.«s753», "a/2", some 2⟩, ⟨UsLaw.Usc.T31.«s753», "a/3", some 3⟩, ⟨UsLaw.Usc.T31.«s753», "a/6", some 6⟩, ⟨UsLaw.Usc.T31.«s753», "a/7", some 7⟩, ⟨UsLaw.Usc.T31.«s753», "a/9", some 9⟩], quote := "may be reviewed by the United States" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s755», "a/1", some 1⟩, rules := [{ kind := .duty, who := "court", what := "set aside arbitrary, capricious, abusive or unlawful decision", refs := [⟨UsLaw.Usc.T31.«s755», "a", some 0⟩], quote := "shall set aside a final decision" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s755», "a/2", some 2⟩, rules := [{ kind := .duty, who := "court", what := "set aside decision not made consistent with required procedures", refs := [⟨UsLaw.Usc.T31.«s755», "a", some 0⟩], quote := "shall set aside a final decision" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s755», "a/3", some 3⟩, rules := [{ kind := .duty, who := "court", what := "set aside decision unsupported by substantial evidence", refs := [⟨UsLaw.Usc.T31.«s755», "a", some 0⟩], quote := "shall set aside a final decision" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s755», "b", some 4⟩, rules := [{ kind := .permission, who := "court", what := "allow attorney's fees to prevailing party under discrimination standards", cond := ["prevailing party under proceeding involving prohibited discrimination"], refs := [⟨UsLaw.Usc.T31.«s732», "f/2", some 40⟩], quote := "attorney’s fees may be allowed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
 noncomputable def c_s7701 : Coverage :=
   { sec := UsLaw.Usc.T31.«s7701»,
     items := [
@@ -1741,6 +1548,295 @@ noncomputable def c_s7701 : Coverage :=
         { kind := .duty, who := "Department of Health and Human Services and Labor", what := "release information to creditor agencies", quote := "shall release that information to" },
         { kind := .permission, who := "Department of Health and Human Services and Labor", what := "charge reasonable fees sufficient to pay release costs", quote := "may charge reasonable fees sufficient" }] }],
     worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s771 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s771»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s771», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s771», "1", some 0⟩, rules := [{ kind := .definition, who := "dependent child", what := "unmarried dependent stepchild, adopted, or natural child meeting specified conditions", refs := [⟨UsLaw.Usc.T31.«s771», "1/A", some 1⟩, ⟨UsLaw.Usc.T31.«s771», "1/B", some 2⟩, ⟨UsLaw.Usc.T31.«s771», "1/C", some 3⟩], quote := "“dependent child” means an unmarried" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s771», "1/A", some 1⟩, rules := [{ kind := .definition, who := "dependent child", what := "unmarried dependent child under 18 years of age", refs := [⟨UsLaw.Usc.T31.«s771», "1", some 0⟩], quote := "under 18 years of age" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s771», "1/B", some 2⟩, rules := [{ kind := .definition, who := "dependent child", what := "unmarried dependent child incapable of self-support from disability", refs := [⟨UsLaw.Usc.T31.«s771», "1", some 0⟩], quote := "incapable of self-support because of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s771», "1/C", some 3⟩, rules := [{ kind := .definition, who := "dependent child", what := "unmarried dependent student child between 18 and 22 years", refs := [⟨UsLaw.Usc.T31.«s771», "1", some 0⟩], quote := "between 18 and 22 years" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s771», "2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s771», "2/A", some 5⟩, rules := [{ kind := .definition, who := "surviving spouse", what := "surviving spouse married to Comptroller General at least 1 year", refs := [⟨UsLaw.Usc.T31.«s771», "2", some 4⟩], quote := "was married to the individual for" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s771», "2/B", some 6⟩, rules := [{ kind := .definition, who := "surviving spouse", what := "surviving spouse not remarried before 55 and parent of issue", refs := [⟨UsLaw.Usc.T31.«s771», "2", some 4⟩], quote := "has not remarried before age 55" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s771», "3", some 7⟩, rules := [{ kind := .effect, who := "service as a Comptroller General", what := "equals number of years and complete months served", quote := "equals the number of years and" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s772 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s772»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s772», "a", some 0⟩, rules := [{ kind := .right, who := "Comptroller General", what := "receive annuity for life equal to pay on completion or retirement", exc := ["subject to subsection (c)"], refs := [⟨UsLaw.Usc.T31.«s772», "c", some 4⟩, ⟨UsLaw.Usc.T31.«s703», "e", some 14⟩], quote := "entitled to receive an annuity for" },
+        { kind := .effect, who := "annuity of Comptroller General", what := "reduced by .25 percent per month under age 65", cond := ["completes term before age 65"], amt := "0.25% per month", quote := "reduced by .25 percent for each" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s772», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s772», "b/1", some 2⟩, rules := [{ kind := .right, who := "Comptroller General", what := "receive annuity for life equal to full pay if permanently disabled", cond := ["served at least 10 years"], exc := ["subject to subsection (c)"], refs := [⟨UsLaw.Usc.T31.«s772», "c", some 4⟩], quote := "entitled to receive an annuity for" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s772», "b/2", some 3⟩, rules := [{ kind := .right, who := "Comptroller General", what := "receive annuity for life equal to 50 percent pay if disabled", cond := ["served less than 10 years"], exc := ["subject to subsection (c)"], amt := "50% of pay", refs := [⟨UsLaw.Usc.T31.«s772», "c", some 4⟩], quote := "50 percent of the pay" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s772», "c", some 4⟩, rules := [{ kind := .effect, who := "Comptroller General", what := "remains subject to chapter 83 or 84 unless electing under section", refs := [⟨UsLaw.Usc.T31.«s772», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s772», "b", some 1⟩], quote := "remains subject to such subchapter III" },
+        { kind := .power, who := "Comptroller General", what := "elect in writing to receive annuity under this section", when := "within 10 years and 60 days of service start", refs := [⟨UsLaw.Usc.T31.«s772», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s772», "b", some 1⟩], quote := "elects in writing to receive an" },
+        { kind := .right, who := "Comptroller General", what := "receive refund of lump-sum credit in CSRDF upon election", cond := ["elects to receive annuity under this section"], refs := [⟨UsLaw.Usc.T31.«s772», "a", some 0⟩], quote := "entitled to a refund of the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s772», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s772», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s772», "d/1/A", some 7⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "deposit 3.5 percent of pay received plus 3 percent interest", cond := ["electing survivor benefits"], amt := "3.5% pay + 3% interest", refs := [⟨UsLaw.Usc.T31.«s772», "d/2/A", some 10⟩], quote := "3.5 percent of the pay" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s772», "d/1/B", some 8⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "deposit 8 percent of pay received plus 3 percent interest", cond := ["not electing survivor benefits"], amt := "8% pay + 3% interest", refs := [⟨UsLaw.Usc.T31.«s772», "d/2/B", some 11⟩], quote := "8 percent of the pay" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s772», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s772», "d/2/A", some 10⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "have 3.5 percent of pay deducted as annuity contribution", cond := ["electing survivor benefits"], amt := "3.5% of pay", quote := "3.5 percent of the pay" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s772», "d/2/B", some 11⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "have 8 percent of pay deducted as annuity contribution", cond := ["not electing survivor benefits"], amt := "8% of pay", quote := "8 percent of the pay" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s772», "e", some 12⟩, rules := [{ kind := .prohibition, who := "Comptroller General", what := "not receive retirement or disability benefits under other federal law", cond := ["receiving benefits under this section"], quote := "may not receive retirement or disability" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s773 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s773»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s773», "a", some 0⟩, rules := [{ kind := .power, who := "Comptroller General", what := "elect in writing to reduce pay and annuity for survivor benefits", when := "within 6 months of office or 60 days of election", refs := [⟨UsLaw.Usc.T31.«s772», "c", some 4⟩], quote := "may elect in writing to reduce" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s773», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s773», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "have 4.5 percent of pay and 5 percent of annuity deducted", cond := ["electing to provide survivor benefits"], amt := "4.5% pay, 5% annuity", quote := "have 4.5 percent of the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s773», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s773», "b/2/A", some 4⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "deposit 4.5 percent of prior pay and annuity received", cond := ["electing to provide survivor benefits"], amt := "4.5% pay and annuity", quote := "4.5 percent of the pay" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s773», "b/2/B", some 5⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "deposit 4.5 percent of basic pay for prior civilian service", cond := ["electing to provide survivor benefits"], amt := "4.5% basic pay", refs := [⟨UsLaw.Usc.T31.«s774», "d", some 18⟩], quote := "4.5 percent of basic pay" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s773», "b/2/C", some 6⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "deposit 4 percent or 3 percent interest compounded on deposits", cond := ["electing to provide survivor benefits"], amt := "4% pre-1948, 3% post-1947", quote := "4 percent interest before January 1" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s773», "c", some 7⟩, rules := [{ kind := .permission, who := "surviving spouse or dependent child", what := "receive another annuity while receiving annuity under section 774", refs := [⟨UsLaw.Usc.T31.«s774», "", none⟩], quote := "does not prevent a surviving spouse" },
+        { kind := .prohibition, who := "surviving spouse or dependent child", what := "not use service credited under section 774 for other annuity", refs := [⟨UsLaw.Usc.T31.«s774», "", none⟩], quote := "may not be used in computing" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s773», "d", some 8⟩, rules := [{ kind := .effect, who := "annuity reduction", what := "terminated for each full month after death of spouse", refs := [⟨UsLaw.Usc.T31.«s773», "b/1", some 2⟩], quote := "shall be terminated for each full" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s774 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s774»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s774», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "a/1", some 1⟩, rules := [{ kind := .definition, who := "allowable military service", what := "honorable active military service under 5 years not creditable elsewhere", quote := "“allowable military service” means honorable" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "a/2", some 2⟩, rules := [{ kind := .definition, who := "other prior allowable service", what := "federal or DC civilian service not covered by subsection (d)(1)", refs := [⟨UsLaw.Usc.T31.«s774», "d/1", some 19⟩], quote := "“other prior allowable service” means" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "a/3", some 3⟩, rules := [{ kind := .definition, who := "congressional employee", what := "congressional employee under 5 U.S.C. 2107", refs := [⟨UsLaw.Usc.T5.«s2107», "", none⟩], quote := "“congressional employee” has the same" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "b", some 4⟩, rules := [{ kind := .effect, who := "survivor annuity", what := "paid when statutory election, death, and 18-month service conditions met", refs := [⟨UsLaw.Usc.T31.«s774», "b/1", some 5⟩, ⟨UsLaw.Usc.T31.«s774», "b/2", some 6⟩, ⟨UsLaw.Usc.T31.«s774», "b/3", some 7⟩, ⟨UsLaw.Usc.T31.«s774», "b/4", some 8⟩], quote := "shall be paid under this subchapter" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "b/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "c/1", some 10⟩, rules := [{ kind := .right, who := "surviving spouse", what := "receive annuity under subsection (d) from death or age 50", cond := ["survived only by spouse"], refs := [⟨UsLaw.Usc.T31.«s774», "d", some 18⟩], quote := "surviving spouse shall receive an annuity" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "c/2/A", some 12⟩, rules := [{ kind := .right, who := "surviving spouse and dependent child", what := "spouse receives annuity; each child receives smaller of statutory amounts", cond := ["survived by spouse and dependent child"], amt := "min(10% pay, 20% pay/n)", refs := [⟨UsLaw.Usc.T31.«s774», "c/2/B", some 13⟩, ⟨UsLaw.Usc.T31.«s774», "d", some 18⟩, ⟨UsLaw.Usc.T31.«s774», "d/1", some 19⟩], quote := "surviving spouse shall receive an immediate" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "c/2/B", some 13⟩, rules := [{ kind := .right, who := "surviving spouse and dependent child", what := "spouse receives annuity; each child receives smaller of statutory amounts", cond := ["survived by spouse and dependent child"], amt := "min(10% pay, 20% pay/n)", refs := [⟨UsLaw.Usc.T31.«s774», "c/2/A", some 12⟩, ⟨UsLaw.Usc.T31.«s774», "d", some 18⟩, ⟨UsLaw.Usc.T31.«s774», "d/1", some 19⟩], quote := "20 percent of the average" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "c/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "c/3/A", some 15⟩, rules := [{ kind := .right, who := "dependent child", what := "receive immediate annuity equal to smallest of three statutory amounts", cond := ["survived only by dependent child"], amt := "min(spouse-annuity/n, 20% pay, 40% pay/n)", refs := [⟨UsLaw.Usc.T31.«s774», "c/2", some 11⟩, ⟨UsLaw.Usc.T31.«s774», "c/3/B", some 16⟩, ⟨UsLaw.Usc.T31.«s774», "c/3/C", some 17⟩, ⟨UsLaw.Usc.T31.«s774», "d/1", some 19⟩], quote := "each dependent child shall receive" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "c/3/B", some 16⟩, rules := [{ kind := .right, who := "dependent child", what := "receive immediate annuity equal to smallest of three statutory amounts", cond := ["survived only by dependent child"], amt := "min(spouse-annuity/n, 20% pay, 40% pay/n)", refs := [⟨UsLaw.Usc.T31.«s774», "c/3/A", some 15⟩, ⟨UsLaw.Usc.T31.«s774», "c/3/C", some 17⟩, ⟨UsLaw.Usc.T31.«s774», "d/1", some 19⟩], quote := "20 percent of the average" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "c/3/C", some 17⟩, rules := [{ kind := .right, who := "dependent child", what := "receive immediate annuity equal to smallest of three statutory amounts", cond := ["survived only by dependent child"], amt := "min(spouse-annuity/n, 20% pay, 40% pay/n)", refs := [⟨UsLaw.Usc.T31.«s774», "c/3/A", some 15⟩, ⟨UsLaw.Usc.T31.«s774», "c/3/B", some 16⟩, ⟨UsLaw.Usc.T31.«s774», "d/1", some 19⟩], quote := "40 percent of the average" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "d", some 18⟩, rules := [{ kind := .effect, who := "annuity of a surviving spouse", what := "formula based on 1.5% and .75% of average pay times years", refs := [⟨UsLaw.Usc.T31.«s774», "d/1", some 19⟩, ⟨UsLaw.Usc.T31.«s774», "d/2", some 24⟩], quote := "annuity of a surviving spouse is" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "d/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "d/1/A", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "d/1/A/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "d/1/A/ii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "d/1/B", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "d/2", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s774», "e", some 25⟩, rules := [{ kind := .effect, who := "surviving spouse's annuity", what := "bounded between 25 percent and 50 percent of average pay", amt := "25% to 50%", refs := [⟨UsLaw.Usc.T31.«s774», "d/1", some 19⟩], quote := "may not be more than 50" },
+        { kind := .effect, who := "surviving spouse's annuity", what := "credited for non-deposited service but reduced by 10 percent of unpaid deposit", exc := ["spouse elects not to credit service"], amt := "reduced by 10% unpaid deposit", refs := [⟨UsLaw.Usc.T31.«s773», "b", some 1⟩], quote := "shall be credited with the service" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s775 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s775»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s775», "a", some 0⟩, rules := [{ kind := .right, who := "separated Comptroller General", what := "receive lump-sum refund of deductions and deposits with 3 percent interest", amt := "contributions + 3% interest", refs := [⟨UsLaw.Usc.T31.«s772», "", none⟩], quote := "entitled to a lump-sum refund" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s775», "b", some 1⟩, rules := [{ kind := .right, who := "separated Comptroller General", what := "receive lump-sum refund under section 773 with compound interest", amt := "4% pre-1948, 3% post-1947", refs := [⟨UsLaw.Usc.T31.«s772», "", none⟩, ⟨UsLaw.Usc.T31.«s773», "", none⟩], quote := "entitled to a lump-sum refund" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s775», "c", some 2⟩, rules := [{ kind := .right, who := "beneficiaries", what := "receive lump-sum refund under subsection (d) if no eligible survivor", refs := [⟨UsLaw.Usc.T31.«s775», "c/1", some 3⟩, ⟨UsLaw.Usc.T31.«s775», "c/2", some 4⟩, ⟨UsLaw.Usc.T31.«s775», "d", some 5⟩, ⟨UsLaw.Usc.T31.«s772», "", none⟩, ⟨UsLaw.Usc.T31.«s773», "", none⟩, ⟨UsLaw.Usc.T31.«s774», "b", some 4⟩, ⟨UsLaw.Usc.T31.«s774», "c", some 9⟩], quote := "shall be paid under subsection (d)" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s775», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s775», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s775», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s775», "d/1", some 6⟩, rules := [{ kind := .right, who := "designated beneficiary", what := "receive refund under section 775 in order of precedence", refs := [⟨UsLaw.Usc.T31.«s775», "d", some 5⟩], quote := "to a beneficiary the Comptroller General" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s775», "d/2", some 7⟩, rules := [{ kind := .right, who := "surviving spouse", what := "receive refund under section 775 in order of precedence", refs := [⟨UsLaw.Usc.T31.«s775», "d", some 5⟩], quote := "to a surviving spouse." }] },
+      { loc := ⟨UsLaw.Usc.T31.«s775», "d/3", some 8⟩, rules := [{ kind := .right, who := "children and descendants", what := "receive refund under section 775 in order of precedence", refs := [⟨UsLaw.Usc.T31.«s775», "d", some 5⟩], quote := "to the children and to a" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s775», "d/4", some 9⟩, rules := [{ kind := .right, who := "surviving parents", what := "receive refund under section 775 in order of precedence", refs := [⟨UsLaw.Usc.T31.«s775», "d", some 5⟩], quote := "to the parents equally or, if" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s775», "d/5", some 10⟩, rules := [{ kind := .right, who := "estate executor or administrator", what := "receive refund under section 775 in order of precedence", refs := [⟨UsLaw.Usc.T31.«s775», "d", some 5⟩], quote := "to the executor or administrator of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s775», "d/6", some 11⟩, rules := [{ kind := .right, who := "next of kin", what := "receive refund under section 775 in order of precedence", refs := [⟨UsLaw.Usc.T31.«s775», "d", some 5⟩], quote := "to the next of kin that" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s775», "e", some 12⟩, rules := [{ kind := .exemption, who := "General Counsel", what := "exempt from section 771(1) and (2) when determining spouse or child", refs := [⟨UsLaw.Usc.T31.«s775», "c", some 2⟩, ⟨UsLaw.Usc.T31.«s775», "d", some 5⟩, ⟨UsLaw.Usc.T31.«s771», "1", some 0⟩, ⟨UsLaw.Usc.T31.«s771», "2", some 4⟩], quote := "General Counsel is not subject to" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s775», "f", some 13⟩, rules := [{ kind := .right, who := "beneficiaries", what := "receive remainder under subsection (d) if survivor annuities end early", refs := [⟨UsLaw.Usc.T31.«s775», "d", some 5⟩, ⟨UsLaw.Usc.T31.«s772», "", none⟩, ⟨UsLaw.Usc.T31.«s773», "", none⟩], quote := "remainder shall be paid under subsection" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s776 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s776»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s776», "a", some 0⟩, rules := [{ kind := .effect, who := "survivor annuity", what := "accrues monthly and is paid first business day of next month", refs := [⟨UsLaw.Usc.T31.«s774», "", none⟩], quote := "accrues monthly and is paid monthly" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s776», "b/1", some 2⟩, rules := [{ kind := .effect, who := "surviving spouse's annuity", what := "ends when spouse dies or remarries before age 55", quote := "ends when the spouse remarries before" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s776», "b/2", some 3⟩, rules := [{ kind := .effect, who := "dependent child's annuity", what := "ends at age 18, marriage, death, or recovery from disability", refs := [⟨UsLaw.Usc.T31.«s771», "1/C", some 3⟩], quote := "ends when the child becomes 18" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s776», "b/3", some 4⟩, rules := [{ kind := .effect, who := "dependent child's annuity", what := "recomputed under section 774(c)(3) upon death of surviving spouse", refs := [⟨UsLaw.Usc.T31.«s774», "c/3", some 14⟩], quote := "child’s annuity is recomputed under" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s776», "b/4", some 5⟩, rules := [{ kind := .effect, who := "surviving dependent child's annuity", what := "recomputed when another dependent child's annuity ends", quote := "annuity of another dependent child is" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s776», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s776», "c/1", some 7⟩, rules := [{ kind := .right, who := "survivor", what := "receive unpaid accrued annuity when annuity ends other than by death", refs := [⟨UsLaw.Usc.T31.«s776», "c", some 6⟩], quote := "shall be paid to the survivor" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s776», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s776», "c/2/A", some 9⟩, rules := [{ kind := .right, who := "executor or administrator of estate", what := "receive unpaid accrued annuity upon death of survivor", refs := [⟨UsLaw.Usc.T31.«s776», "c", some 6⟩], quote := "to the executor or administrator of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s776», "c/2/B", some 10⟩, rules := [{ kind := .right, who := "legally entitled individual", what := "receive unpaid accrued annuity if no executor after 30 days", when := "after 30 days after death", refs := [⟨UsLaw.Usc.T31.«s776», "c", some 6⟩], quote := "to an individual the General Counsel" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s776», "d/1", some 12⟩, rules := [{ kind := .effect, who := "payment under subsection (c)(2)(B) or 775", what := "bars recovery by another individual", refs := [⟨UsLaw.Usc.T31.«s776», "c/2/B", some 10⟩, ⟨UsLaw.Usc.T31.«s775», "", none⟩], quote := "is a bar to recovery by" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s776», "d/2", some 13⟩, rules := [{ kind := .exemption, who := "survivor benefit", what := "not assignable or subject to legal process", refs := [⟨UsLaw.Usc.T31.«s773», "", none⟩, ⟨UsLaw.Usc.T31.«s774», "", none⟩, ⟨UsLaw.Usc.T31.«s775», "", none⟩], quote := "not assignable or subject to legal" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13] }
+
+noncomputable def c_s777 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s777»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s777», "a", some 0⟩, rules := [{ kind := .effect, who := "annuity payable under subchapter", what := "increased at same time and percent as CSRS annuities", refs := [⟨UsLaw.Usc.T5.«s8340», "b", some 3⟩], quote := "shall be increased at the same" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s777», "b", some 1⟩, rules := [{ kind := .effect, who := "annuity under section 772", what := "capped at basic pay of Comptroller General", refs := [⟨UsLaw.Usc.T31.«s772», "", none⟩], quote := "may not be more than the" },
+        { kind := .effect, who := "surviving spouse's annuity", what := "increased under section without regard to section 774(e) cap", refs := [⟨UsLaw.Usc.T31.«s774», "e", some 25⟩], quote := "may be increased under this section" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s778 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s778»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s778», "", none⟩, rules := [{ kind := .power, who := "General Counsel", what := "decide question of dependency or disability under sections 773–776", refs := [⟨UsLaw.Usc.T31.«s773», "", none⟩, ⟨UsLaw.Usc.T31.«s774», "", none⟩, ⟨UsLaw.Usc.T31.«s775», "", none⟩, ⟨UsLaw.Usc.T31.«s776», "", none⟩], quote := "shall decide a question of dependency" },
+        { kind := .effect, who := "General Counsel decision on dependency or disability", what := "final and conclusive", quote := "A decision under this section is" }] }],
+    worded := [none] }
+
+noncomputable def c_s779 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s779»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s779», "", none⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "pay annuities and refunds from appropriations of GAO", quote := "shall be paid by the Comptroller" }] }],
+    worded := [none] }
+
+noncomputable def c_s781 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s781»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s781», "a", some 0⟩, rules := [{ kind := .power, who := "Comptroller General", what := "exclusive custody and control over General Accounting Office Building", quote := "exclusive custody and control over the" },
+        { kind := .power, who := "Comptroller General", what := "perform Administrator of General Services functions for alteration prospectus", refs := [⟨UsLaw.Usc.T40.«s3307», "", none⟩], quote := "shall perform the functions assigned to" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s781», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "provide necessary protection services for GAO Building upon request", cond := ["resources are available"], quote := "shall provide, to the extent resources" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s781», "c/1", some 3⟩, rules := [{ kind := .power, who := "Comptroller General", what := "contract for property or services without regard to 41 U.S.C. 6101", refs := [⟨UsLaw.Usc.T41.«s6101», "b", some 3⟩], quote := "authorized to enter into agreements or" },
+        { kind := .prohibition, who := "Comptroller General", what := "not acquire real property unless specifically authorized by law", quote := "may not acquire real property unless" },
+        { kind := .duty, who := "Comptroller General", what := "obtain full and open competition under CICA principles", quote := "shall obtain full and open competition" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s781», "c/2", some 4⟩, rules := [{ kind := .permission, who := "Comptroller General", what := "enter contracts for utility services for up to 10 years", cond := ["funds are otherwise available for obligation"], quote := "may be made for periods not" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s781», "c/3", some 5⟩, rules := [{ kind := .power, who := "Comptroller General", what := "make advance and progress payments under contracts under section", refs := [⟨UsLaw.Usc.T31.«s3324», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s3324», "b", some 1⟩], quote := "may make advance, progress, and other" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5] }
+
+noncomputable def c_s782 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s782»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s782», "", none⟩, rules := [{ kind := .power, who := "Comptroller General", what := "lease or provide space and services in GAO Building", quote := "authorized to lease or otherwise provide" },
+        { kind := .duty, who := "Comptroller General", what := "establish rental rate equivalent to prevailing commercial rate", quote := "shall establish a rental rate for" },
+        { kind := .power, who := "Comptroller General", what := "lease auditoriums, rooms, and lobbies for cultural or educational activities", refs := [⟨UsLaw.Usc.T40.«s3306», "a/4", some 4⟩], quote := "may make available, on occasion, or" },
+        { kind := .duty, who := "Comptroller General", what := "consult with Administrator and give priority to Federal agencies", quote := "will consult with the Administrator of" },
+        { kind := .effect, who := "payments for space or services", what := "deposited to special account and available for GAO Building maintenance", quote := "shall be deposited to a special" }] }],
+    worded := [none] }
+
+noncomputable def c_s783 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s783»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s783», "a", some 0⟩, rules := [{ kind := .power, who := "Comptroller General", what := "make rules and regulations and annex penalties for GAO Building", refs := [⟨UsLaw.Usc.T31.«s783», "b", some 1⟩], quote := "authorized to make all needful rules" },
+        { kind := .duty, who := "Comptroller General", what := "post and keep posted rules and regulations in conspicuous place", quote := "shall be posted and kept posted" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s783», "b", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "fine not more than $500 or imprisonment not over 6 months", amt := "fine up to $500, prison up to 6 months", refs := [⟨UsLaw.Usc.T31.«s783», "a", some 0⟩], quote := "fined not more than $500" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s791 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s791»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s791», "a", some 0⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "establish, maintain, and operate Center for Audit Excellence", quote := "establish, maintain, and operate a center" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s791», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s791», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Center", what := "build auditing capacity and promote governance by providing training and services", quote := "build institutional auditing capacity and promote" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s791», "b/2", some 3⟩, rules := [{ kind := .power, who := "Comptroller General", what := "establish and publish criteria for qualified personnel and entities", quote := "establish and publish" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s791», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s791», "c/1", some 5⟩, rules := [{ kind := .permission, who := "Comptroller General", what := "establish, charge, and collect fees for Center services", refs := [⟨UsLaw.Usc.T31.«s791», "b/1", some 2⟩], quote := "establish, charge, and collect fees" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s791», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "deposit all collected fees into Center for Audit Excellence Account", refs := [⟨UsLaw.Usc.T31.«s791», "c/1", some 5⟩, ⟨UsLaw.Usc.T31.«s792», "", none⟩], quote := "deposit all fees collected under paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s791», "d", some 7⟩, rules := [{ kind := .permission, who := "Comptroller General", what := "accept and use conditional or non-conditional gifts", exc := ["acceptance or use compromises GAO integrity"], quote := "accept and use conditional or non-conditional" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s791», "e", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "Center should be staffed primarily by personnel not otherwise engaged", quote := "sense of Congress that the Center" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s792 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s792»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s792», "a", some 0⟩, rules := [{ kind := .establishment, who := "Center for Audit Excellence Account", what := "separate Treasury account for GAO consisting of deposited fees and appropriations", refs := [⟨UsLaw.Usc.T31.«s791», "c", some 4⟩], quote := "established in the Treasury as a" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s792», "b", some 1⟩, rules := [{ kind := .effect, who := "Amounts in Center for Audit Excellence Account", what := "available to Comptroller General without fiscal year limitation to carry out subchapter", cond := ["specified in appropriations Acts"], quote := "available to the Comptroller General, in" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s793 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s793»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s793», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "such sums as may be necessary to carry out this subchapter", quote := "authorized to be appropriated such sums" }] }],
+    worded := [none] }
+
+noncomputable def c_s901 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s901»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s901», "a", some 0⟩, rules := [{ kind := .establishment, who := "agency Chief Financial Officer", what := "office within each agency described in subsection (b)", refs := [⟨UsLaw.Usc.T31.«s901», "b", some 9⟩], quote := "within each agency described in subsection" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "a/1/A", some 2⟩, rules := [{ kind := .effect, who := "agency Chief Financial Officer", what := "appointed by President with advice and consent of Senate", scope := "/us/usc/t31/s901/b/1", quote := "appointed by the President, by and" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "a/1/B", some 3⟩, rules := [{ kind := .effect, who := "agency Chief Financial Officer", what := "designated by President from Senate-confirmed agency officials", scope := "/us/usc/t31/s901/b/1", quote := "designated by the President, in consultation" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "a/2/A", some 5⟩, rules := [{ kind := .effect, who := "agency Chief Financial Officer", what := "appointed by head of agency", scope := "/us/usc/t31/s901/b/2", quote := "appointed by the head of the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "a/2/B", some 6⟩, rules := [{ kind := .effect, who := "agency Chief Financial Officer", what := "be in competitive service or senior executive service", scope := "/us/usc/t31/s901/b/2", quote := "competitive service or the senior executive" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "a/2/C", some 7⟩, rules := [{ kind := .effect, who := "agency Chief Financial Officer", what := "be career appointees", scope := "/us/usc/t31/s901/b/2", quote := "be career appointees" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "a/3", some 8⟩, rules := [{ kind := .effect, who := "agency Chief Financial Officer", what := "selected from individuals with demonstrated financial and general management ability", quote := "demonstrated ability in general management of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/C", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/D", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/E", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/F", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/G", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/H", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/I", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/J", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/K", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/L", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/M", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/N", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/O", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/P", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/1/Q", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/2", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/2/A", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/2/B", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/2/C", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/2/D", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/2/E", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/2/F", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "b/2/G", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "c/1", some 37⟩, rules := [{ kind := .establishment, who := "Chief Financial Officer", what := "office within Executive Office of President designated or appointed by President", refs := [⟨UsLaw.Usc.T31.«s901», "a/3", some 8⟩], quote := "within the Executive Office of the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "c/2", some 38⟩, rules := [{ kind := .effect, who := "Chief Financial Officer of EOP", what := "have same authority and perform same functions as agency CFO", cond := ["President determines appropriate and in US interest"], refs := [⟨UsLaw.Usc.T31.«s901», "b", some 9⟩], quote := "have the same authority and perform" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "c/3", some 39⟩, rules := [{ kind := .duty, who := "President", what := "submit notification to Congress regarding non-applicable provisions of section 902", refs := [⟨UsLaw.Usc.T31.«s902», "", none⟩], quote := "submit to Congress notification with respect" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s901», "c/4", some 40⟩, rules := [{ kind := .power, who := "President", what := "designate non-CFO EOP employee deemed head of agency for section 902", refs := [⟨UsLaw.Usc.T31.«s902», "", none⟩], quote := "designate an employee of the Executive" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40] }
+
+noncomputable def c_s902 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s902»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency Chief Financial Officer", what := "report directly to agency head regarding financial management matters", quote := "report directly to the head of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/2", some 2⟩, rules := [{ kind := .duty, who := "agency Chief Financial Officer", what := "oversee all financial management activities of agency programs and operations", quote := "oversee all financial management activities relating" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/3", some 3⟩, rules := [{ kind := .duty, who := "agency Chief Financial Officer", what := "develop and maintain integrated agency accounting and financial management system", quote := "develop and maintain an integrated agency" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/3/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/3/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/3/C", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/3/D", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/3/D/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/3/D/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/3/D/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/3/D/iv", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/4", some 12⟩, rules := [{ kind := .duty, who := "agency Chief Financial Officer", what := "make recommendations to agency head regarding selection of Deputy CFO", quote := "make recommendations to the head of" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/5", some 13⟩, rules := [{ kind := .duty, who := "agency Chief Financial Officer", what := "direct, manage, and provide guidance and oversight of financial management", quote := "direct, manage, and provide policy guidance" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/5/A", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/5/A/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/5/A/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/5/B", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/5/C", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/5/D", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/5/E", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/6", some 21⟩, rules := [{ kind := .duty, who := "agency Chief Financial Officer", what := "prepare and transmit annual financial management report within 60 days of audit", when := "not later than 60 days after audit submission", quote := "prepare and transmit, by not later" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/6/A", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/6/B", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/6/C", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/6/D", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/6/E", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/7", some 27⟩, rules := [{ kind := .duty, who := "agency Chief Financial Officer", what := "monitor budget execution versus actual expenditures and submit timely performance reports", quote := "monitor the financial execution of the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "a/8", some 28⟩, rules := [{ kind := .duty, who := "agency Chief Financial Officer", what := "review agency fees and charges biennially and recommend cost-reflective revisions", quote := "review, on a biennial basis, the" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "b/1", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "b/1/A", some 31⟩, rules := [{ kind := .right, who := "agency Chief Financial Officer", what := "access all relevant agency property records, reports, audits, and documents", exc := ["/us/usc/t31/s902/b/2"], quote := "shall have access to all records" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "b/1/B", some 32⟩, rules := [{ kind := .permission, who := "agency Chief Financial Officer", what := "request necessary information or assistance from governmental entities", quote := "request such information or assistance as" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "b/1/C", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "b/1/C/i", some 34⟩, rules := [{ kind := .power, who := "agency Chief Financial Officer", what := "contract for preparation of financial statements, studies, analyses, and services", cond := ["provided in advance by appropriations Acts"], quote := "enter into contracts and other arrangements" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "b/1/C/ii", some 35⟩, rules := [{ kind := .power, who := "agency Chief Financial Officer", what := "make payments necessary to carry out provisions of section", cond := ["provided in advance by appropriations Acts"], quote := "make such payments as may be" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s902», "b/2", some 36⟩, rules := [{ kind := .effect, who := "agency Chief Financial Officer", what := "granted no greater access to Inspector General materials than permitted by law", exc := ["/us/usc/t31/s902/b/1/B"], quote := "does not provide to an agency" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
+
+noncomputable def c_s903 : Coverage :=
+  { sec := UsLaw.Usc.T31.«s903»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T31.«s903», "a", some 0⟩, rules := [{ kind := .establishment, who := "agency Deputy Chief Financial Officer", what := "career reserved SES position within each 901(b) agency reporting to CFO", refs := [⟨UsLaw.Usc.T31.«s901», "b", some 9⟩], quote := "within each agency described in section" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s903», "b", some 1⟩, rules := [{ kind := .duty, who := "head of each agency", what := "appoint qualified individual with demonstrated experience as Deputy Chief Financial Officer", quote := "head of each agency shall appoint" }] }],
+    worded := [some 0, some 1] }
 
 noncomputable def c_s9101 : Coverage :=
   { sec := UsLaw.Usc.T31.«s9101»,
@@ -2027,12 +2123,12 @@ noncomputable def c_s9310 : Coverage :=
       { loc := ⟨UsLaw.Usc.T31.«s9310», "2", some 1⟩, rules := [{ kind := .duty, who := "Government official", what := "deposit pledged obligations as described under section 9303(b)", refs := [⟨UsLaw.Usc.T31.«s9303», "b", some 4⟩], quote := "who shall deposit the obligations as described" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s5341, c_s5342, c_s5351, c_s5352, c_s5353, c_s5354, c_s5355, c_s5361, c_s5362, c_s5363, c_s5364, c_s5365, c_s5366, c_s5367, c_s6101, c_s6102, c_s6102a, c_s6103, c_s6104, c_s6105, c_s6106, c_s6201, c_s6202, c_s6203, c_s6204, c_s6205, c_s6206, c_s6207, c_s6301, c_s6302, c_s6303, c_s6304, c_s6305, c_s6306, c_s6307, c_s6308, c_s6309, c_s6401, c_s6402, c_s6403, c_s6404, c_s6501, c_s6502, c_s6503, c_s6504, c_s6505, c_s6506, c_s6507, c_s6508, c_s6701, c_s6702, c_s6703, c_s6704, c_s6705, c_s6706, c_s6707, c_s6708, c_s6709, c_s6710, c_s6711, c_s6712, c_s6713, c_s6714, c_s6715, c_s6716, c_s6717, c_s6718, c_s6719, c_s6720, c_s6901, c_s6902, c_s6903, c_s6904, c_s6905, c_s6906, c_s6907, c_s7101, c_s7102, c_s7103, c_s7104, c_s7105, c_s7106, c_s7107, c_s7108, c_s7109, c_s7110, c_s7111, c_s7112, c_s7301, c_s7302, c_s7303, c_s7304, c_s7305, c_s7501, c_s7502, c_s7503, c_s7504, c_s7505, c_s7506, c_s7701, c_s9101, c_s9102, c_s9103, c_s9104, c_s9105, c_s9106, c_s9107, c_s9108, c_s9109, c_s9110, c_s9301, c_s9302, c_s9303, c_s9304, c_s9305, c_s9306, c_s9307, c_s9308, c_s9309, c_s9310]
+noncomputable def all : List Coverage := [c_s6506, c_s6507, c_s6508, c_s6701, c_s6702, c_s6703, c_s6704, c_s6705, c_s6706, c_s6707, c_s6708, c_s6709, c_s6710, c_s6711, c_s6712, c_s6713, c_s6714, c_s6715, c_s6716, c_s6717, c_s6718, c_s6719, c_s6720, c_s6901, c_s6902, c_s6903, c_s6904, c_s6905, c_s6906, c_s6907, c_s701, c_s702, c_s703, c_s704, c_s705, c_s7101, c_s7102, c_s7103, c_s7104, c_s7105, c_s7106, c_s7107, c_s7108, c_s7109, c_s711, c_s7110, c_s7111, c_s7112, c_s712, c_s713, c_s714, c_s715, c_s716, c_s717, c_s718, c_s719, c_s720, c_s721, c_s7301, c_s7302, c_s7303, c_s7304, c_s7305, c_s731, c_s732, c_s732a, c_s733, c_s734, c_s735, c_s736, c_s7501, c_s7502, c_s7503, c_s7504, c_s7505, c_s7506, c_s751, c_s752, c_s753, c_s754, c_s755, c_s7701, c_s771, c_s772, c_s773, c_s774, c_s775, c_s776, c_s777, c_s778, c_s779, c_s781, c_s782, c_s783, c_s791, c_s792, c_s793, c_s901, c_s902, c_s903, c_s9101, c_s9102, c_s9103, c_s9104, c_s9105, c_s9106, c_s9107, c_s9108, c_s9109, c_s9110, c_s9301, c_s9302, c_s9303, c_s9304, c_s9305, c_s9306, c_s9307, c_s9308, c_s9309, c_s9310]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s5341, c_s5342, c_s5351, c_s5352, c_s5353, c_s5354, c_s5355, c_s5361, c_s5362, c_s5363, c_s5364, c_s5365, c_s5366, c_s5367, c_s6101, c_s6102].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s6102a, c_s6103, c_s6104, c_s6105, c_s6106, c_s6201, c_s6202, c_s6203, c_s6204, c_s6205, c_s6206, c_s6207, c_s6301, c_s6302, c_s6303, c_s6304, c_s6305, c_s6306, c_s6307, c_s6308, c_s6309, c_s6401, c_s6402, c_s6403, c_s6404, c_s6501, c_s6502, c_s6503, c_s6504, c_s6505, c_s6506, c_s6507, c_s6508, c_s6701].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s6702, c_s6703, c_s6704, c_s6705, c_s6706, c_s6707, c_s6708, c_s6709, c_s6710, c_s6711, c_s6712, c_s6713, c_s6714, c_s6715, c_s6716, c_s6717, c_s6718, c_s6719, c_s6720, c_s6901, c_s6902].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s6903, c_s6904, c_s6905, c_s6906, c_s6907, c_s7101, c_s7102, c_s7103, c_s7104, c_s7105, c_s7106, c_s7107, c_s7108, c_s7109, c_s7110, c_s7111, c_s7112, c_s7301, c_s7302, c_s7303, c_s7304, c_s7305, c_s7501, c_s7502, c_s7503, c_s7504, c_s7505, c_s7506, c_s7701, c_s9101, c_s9102, c_s9103, c_s9104].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s9105, c_s9106, c_s9107, c_s9108, c_s9109, c_s9110, c_s9301, c_s9302, c_s9303, c_s9304, c_s9305, c_s9306, c_s9307, c_s9308, c_s9309, c_s9310].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s6506, c_s6507, c_s6508, c_s6701, c_s6702, c_s6703, c_s6704, c_s6705, c_s6706, c_s6707, c_s6708, c_s6709, c_s6710, c_s6711, c_s6712, c_s6713, c_s6714, c_s6715, c_s6716, c_s6717, c_s6718].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s6719, c_s6720, c_s6901, c_s6902, c_s6903, c_s6904, c_s6905, c_s6906, c_s6907, c_s701, c_s702, c_s703, c_s704, c_s705, c_s7101, c_s7102, c_s7103, c_s7104, c_s7105, c_s7106, c_s7107, c_s7108, c_s7109, c_s711, c_s7110, c_s7111, c_s7112, c_s712, c_s713, c_s714].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s715, c_s716, c_s717, c_s718, c_s719, c_s720, c_s721, c_s7301, c_s7302, c_s7303, c_s7304, c_s7305, c_s731, c_s732, c_s732a, c_s733, c_s734, c_s735, c_s736, c_s7501, c_s7502].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s7503, c_s7504, c_s7505, c_s7506, c_s751, c_s752, c_s753, c_s754, c_s755, c_s7701, c_s771, c_s772, c_s773, c_s774, c_s775, c_s776, c_s777, c_s778, c_s779, c_s781, c_s782, c_s783, c_s791, c_s792, c_s793, c_s901, c_s902, c_s903, c_s9101].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s9102, c_s9103, c_s9104, c_s9105, c_s9106, c_s9107, c_s9108, c_s9109, c_s9110, c_s9301, c_s9302, c_s9303, c_s9304, c_s9305, c_s9306, c_s9307, c_s9308, c_s9309, c_s9310].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T31.N3
